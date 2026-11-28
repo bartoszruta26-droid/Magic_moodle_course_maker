@@ -1000,7 +1000,7 @@ Dorosły pacjent z rozpoznanym mózgowym porażeniem dziecięcym dotychczas chod
 
 ## 19. Algorytm badania osoby z niepełnosprawnością
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A["Przyjęcie pacjenta"] --> B["Ocena bezpieczeństwa i pilności"]
     B --> C{"Czy występują czerwone flagi?"}
@@ -1013,7 +1013,7 @@ flowchart TD
     I --> J["Ocena barier środowiskowych"]
     J --> K["Integracja wyników i diagnostyka różnicowa"]
     K --> L["Plan, konsultacje, dokumentacja i kontrola"]
-\`\`\`
+```
 
 **Interpretacja:** algorytm nie zastępuje procedur ratunkowych ani decyzji klinicznych. Jeżeli na dowolnym etapie pojawi się nagłe pogorszenie, należy wrócić do oceny pilności.
 
