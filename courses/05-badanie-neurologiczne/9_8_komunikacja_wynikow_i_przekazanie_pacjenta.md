@@ -1565,7 +1565,7 @@ Poniższe źródła służą jako podstawa do dalszej nauki i projektowania proc
 3. Agency for Healthcare Research and Quality (AHRQ). **TeamSTEPPS Tools.** SBAR, closed-loop communication, check-back, teach-back, handoff, I-PASS and mutual-support tools.  
    https://www.ahrq.gov/teamstepps-program/resources/modules/index.html
 
-4. Starmer AJ, Spector ND, Srivastava R, West DC, Rosenbluth G, Allen AD, Noble EL, Tse LL, Dalal AK, Keohane CA, Lipsitz SR, Rothschild JM, Wien MF, Yoon CS, Zigmont KR, Wilson KM, O'Toole JK, Solan LG, Aylor M, Bismilla Z, Coffey M, Mahant S, Blankenburg RL, Destino LA, Everhart JL, Patel SJ, Bale JF Jr, Spackman JB, Stevenson AT, Calaman S, Cole FS, Balmer DF, Hepps JH, Lopreiato JO, Sectish TC, Landrigan CP. **Changes in Medical Errors after Implementation of a Handoff Program.** N Engl J Med. 2014;371:1803–1812.  
+4. Starmer AJ, Spector ND, Srivastava R, West DC, Rosenbluth G, Allen AD, Noble EL, Tse LL, Dalal AK, Keohane CA, Lipsitz SR, Rothschild JM, Wien MF, Yoon CS, Zigmont KR, Wilson KM, O'Toole JK, Solan LG, Aylor M, Bismilla Z, Coffey M, Mahant S, Blankenburg RL, Destino LA, Everhart JL, Patel SJ, Bale JF Jr, Spackman JB, Stevenson AT, Calaman S, Cole FS, Balmer DF, Hepps JH, Lopreiato JO, Yu CE, Sectish TC, Landrigan CP. **Changes in Medical Errors after Implementation of a Handoff Program.** N Engl J Med. 2014;371:1803–1812.  
    https://www.nejm.org/doi/full/10.1056/NEJMsa1405556
 
 5. National Institute for Health and Care Excellence (NICE). **Stroke rehabilitation in adults. NICE guideline NG236.** Published 18 October 2023.  
