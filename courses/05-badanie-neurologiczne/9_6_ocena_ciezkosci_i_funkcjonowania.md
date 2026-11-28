@@ -796,6 +796,8 @@ Wynik należy rozpatrywać w serii pomiarów, a nie tylko jako pojedynczą liczb
 
 W przypadku nagłego pogorszenia nie należy czekać na zaplanowany termin kolejnej skali. Należy ponownie ocenić pacjenta i uruchomić odpowiednią ścieżkę diagnostyczną.
 
+Wytyczne AHA/ASA dotyczące rehabilitacji po udarze z 2026 r. podkreślają stosowanie standaryzowanych miar na poziomie funkcji i struktur ciała, aktywności oraz uczestnictwa, a także okresową ponowną ocenę po zakończeniu rehabilitacji, aby wykrywać pogorszenie lub nowe potrzeby [21].
+
 ---
 
 ## 13. Ustalanie celów opieki i rehabilitacji
@@ -804,7 +806,7 @@ W przypadku nagłego pogorszenia nie należy czekać na zaplanowany termin kolej
 
 Cel rehabilitacji nie powinien ograniczać się do poprawy wyniku testu. Powinien opisywać zmianę, która ma znaczenie dla pacjenta: samodzielne przejście do łazienki, bezpieczne zjedzenie posiłku, komunikowanie potrzeb, powrót do określonej aktywności lub zmniejszenie zależności od opiekuna.
 
-Wytyczna NICE NG236 dotycząca rehabilitacji po udarze zaleca, aby cele były istotne dla osoby, koncentrowały się na aktywności i uczestnictwie, były ambitne, ale osiągalne, obejmowały perspektywę krótko- i długoterminową oraz były regularnie omawiane z pacjentem i – odpowiednio do sytuacji – z rodziną lub opiekunami [3].
+Wytyczna NICE NG236 dotycząca rehabilitacji po udarze zaleca, aby cele były istotne dla osoby, koncentrowały się na aktywności i uczestnictwie, były ambitne, ale osiągalne, obejmowały perspektywę krótko- i długoterminową oraz były regularnie omawiane z pacjentem i – odpowiednio do sytuacji – z rodziną lub opiekunami [3]. Zbieżny kierunek przedstawiają wytyczne AHA/ASA z 2026 r., które akcentują rehabilitację wielodyscyplinarną, łączenie odzyskiwania funkcji z kompensacją, standaryzowany pomiar wyników i ciągłą koordynację opieki [21].
 
 ### 13.2. Struktura celu SMART
 
@@ -906,6 +908,24 @@ Nie wolno samodzielnie tłumaczyć skali i przedstawiać jej jako zwalidowanej w
 ### 14.5. Ograniczenie liczby testów
 
 Zbyt duża liczba skal może obciążać pacjenta, zwiększać ryzyko zmęczenia i generować dane, które nie prowadzą do decyzji. Lepiej wybrać niewielki zestaw narzędzi obejmujących kluczowe domeny i uzupełnić go opisem jakościowym niż wykonywać wiele testów bez określonego celu.
+
+
+### 14.6. Normy, punkty odcięcia i interpretacja
+
+W ocenie funkcjonalnej nie istnieje jeden uniwersalny zestaw wartości prawidłowych, który można bezpośrednio zastosować do wszystkich osób z chorobami neurologicznymi. Wynik zależy od konstruktu mierzonego przez narzędzie, wieku, rozpoznania, etapu choroby, poziomu wyjściowego, wersji językowej, sposobu wykonania i warunków badania. Wartości referencyjne dla osób zdrowych, progi przesiewowe, punkty odcięcia służące do klasyfikacji oraz wartości MCID lub MDC odpowiadają na różne pytania i nie mogą być stosowane zamiennie.
+
+Przy interpretacji należy rozróżnić:
+
+- **zakres punktacji narzędzia** – minimalną i maksymalną wartość możliwą do uzyskania;
+- **wartości referencyjne** – wyniki opisane w określonej populacji odniesienia;
+- **próg przesiewowy** – wartość wskazującą na potrzebę dalszej oceny, a nie samodzielne rozpoznanie;
+- **próg decyzyjny** – wartość, która w określonym algorytmie może wpływać na dalsze postępowanie;
+- **MDC** – zmianę przekraczającą błąd pomiaru;
+- **MCID** – zmianę uznawaną za klinicznie ważną w określonym kontekście.
+
+Przykładowo czas uzyskany w TUG zależy od wieku, populacji, sposobu używania pomocy technicznej, wysokości krzesła, długości trasy, instrukcji i kryteriów zatrzymania. Nie należy przenosić pojedynczego progu z badania populacyjnego na każdego pacjenta neurologicznego. Podobnie wynik Barthel Index bliski maksimum może oznaczać zachowaną podstawową samoobsługę, ale nie wyklucza ograniczeń IADL, komunikacji, funkcji poznawczych lub uczestnictwa.
+
+W dokumentacji należy podać nazwę i wersję narzędzia, wynik, warunki wykonania, poziom pomocy oraz źródło przyjętego progu, jeśli próg jest stosowany. Jeżeli brak adekwatnych danych normatywnych dla danej populacji, należy opisać wynik i ograniczenie interpretacji zamiast tworzyć pozornie precyzyjną kategorię „normy”.
 
 ---
 
@@ -1400,7 +1420,7 @@ Najważniejsze zasady praktyczne:
 
 8. Brennan PM, Whittingham C, Sinha VD, Teasdale G. Assessment of level of consciousness using Glasgow Coma Scale tools. *BMJ.* 2024;384:e077538. doi:10.1136/bmj-2023-077538. Dostęp: https://www.bmj.com/content/384/bmj-2023-077538
 
-9. Mahoney FI, Barthel DW. Functional Evaluation: The Barthel Index. *Maryland State Medical Journal.* 1965;14:61–65. Informacje bibliograficzne: https://pubmed.ncbi.nlm.nih.gov/?term=Mahoney+Barthel+Functional+Evaluation+1965
+9. Mahoney FI, Barthel DW. Functional Evaluation: The Barthel Index. *Maryland State Medical Journal.* 1965;14:61–65. Dostęp: https://pubmed.ncbi.nlm.nih.gov/14258950/
 
 10. Wilson JTL, Hareendran A, Grant M, Baird T, Schulz UGR, Muir KW, Bone I. Improving the assessment of outcomes in stroke: use of a structured interview to assign grades on the modified Rankin Scale. *Stroke.* 2002;33(9):2243–2246. Dostęp: https://pubmed.ncbi.nlm.nih.gov/12215594/
 
@@ -1414,17 +1434,17 @@ Najważniejsze zasady praktyczne:
 
 15. Hsieh YW, Wang CH, Wu SC, Chen PC, Sheu CF, Hsieh CL. Establishing the minimal clinically important difference of the Barthel Index in stroke patients. *Neurorehabilitation and Neural Repair.* 2007;21(3):233–238. Dostęp: https://pubmed.ncbi.nlm.nih.gov/?term=Establishing+the+minimal+clinically+important+difference+of+the+Barthel+Index+in+stroke+patients
 
-16. Quinn TJ, Dawson J, Walters MR, Lees KR. Reliability of the modified Rankin Scale: a systematic review. *Stroke.* 2009;40(10):3393–3395. Dostęp: https://pubmed.ncbi.nlm.nih.gov/?term=Quinn+Dawson+Walters+Lees+Reliability+modified+Rankin+Scale+2009
+16. Quinn TJ, Dawson J, Walters MR, Lees KR. Reliability of the modified Rankin Scale: a systematic review. *Stroke.* 2009;40(10):3393–3395. doi:10.1161/STROKEAHA.109.557256. Dostęp: https://pubmed.ncbi.nlm.nih.gov/19679846/
 
 17. Duncan PW, Bode RK, Min Lai S, Perera S. Rasch analysis of a new stroke-specific outcome scale: the Stroke Impact Scale. *Archives of Physical Medicine and Rehabilitation.* 2003;84(7):950–963. Informacje bibliograficzne: https://pubmed.ncbi.nlm.nih.gov/?term=Duncan+Bode+Stroke+Impact+Scale+Rasch+2003
 
-18. Lin KC, Fu T, Wu CY, Hsieh YW, Chen CL, Lee PC. Minimal detectable change and clinically important difference of the Stroke Impact Scale. *Quality of Life Research.* 2011;20: (dane i pełny opis dostępne w PubMed Central). Dostęp: https://pmc.ncbi.nlm.nih.gov/articles/PMC3034658/
+18. Lin KC, Fu T, Wu CY, Hsieh CJ. Assessing the Stroke-Specific Quality of Life for Outcome Measurement in Stroke Rehabilitation: Minimal Detectable Change and Clinically Important Difference. *Health and Quality of Life Outcomes.* 2011;9:5. doi:10.1186/1477-7525-9-5. Dostęp: https://pubmed.ncbi.nlm.nih.gov/21247433/
 
 19. National Institute for Health and Care Excellence. *Falls: assessment and prevention in older people and in people 50 and over at higher risk. Evidence and recommendations.* NICE NG249; 2025. Dostęp: https://www.nice.org.uk/guidance/ng249/chapter/recommendations
 
 20. World Health Organization. *International Classification of Functioning, Disability and Health: ICF.* Materiały klasyfikacyjne, aktualizacje i przegląd online. Dostęp: https://icd.who.int/dev11/l-icf/en
 
-21. American Heart Association/American Stroke Association. *Guidelines for Adult Stroke Rehabilitation and Recovery.* Materiały i aktualne zasoby dotyczące rehabilitacji poudarowej. Dostęp: https://professional.heart.org/
+21. Richards LG, Ifejika NL, Stein J, Bahouth MN, Abshire-Saylor M, Barrett AM, Chen P, Deutsch AF, Dusenbury W, Ellis C Jr, Eng J, Fleet J, Ford HR, Grattan ES, Harvey RL, Jones CA, Krishnan C, Kutzle S, Matthews D, Mazwi N, Minga J, Nilsen DM, Noser E, Porter HR, Raghavan P, Rose DK, Skidmore ER, St-Onge MP, Stoykov ME, Schettini AT, Terrill AL, Tirschwell DL, Vilar P, Whitaker-Hilbig A, Zorowitz R. 2026 Guideline for Adult Stroke Rehabilitation and Recovery: A Guideline From the American Heart Association/American Stroke Association. *Stroke.* 2026;57(10):e514–e658. doi:10.1161/STR.0000000000000536. Dostęp: https://pubmed.ncbi.nlm.nih.gov/42657476/
 
 22. National Institute for Health and Care Excellence. *Patient experience in adult NHS services: improving the experience of care for people using adult NHS services.* NICE CG138. Dostęp: https://www.nice.org.uk/guidance/cg138
 
