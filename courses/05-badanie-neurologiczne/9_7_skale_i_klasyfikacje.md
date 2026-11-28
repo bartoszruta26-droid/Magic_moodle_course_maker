@@ -205,7 +205,7 @@ Wartości referencyjne należy interpretować zgodnie z populacją, dla której 
 
 ### 5.2. Schemat doboru
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A["Pytanie kliniczne"] --> B["Określenie mierzonego konstruktu"]
     B --> C{"Czy istnieje właściwa skala?"}
@@ -219,7 +219,7 @@ flowchart TD
     J --> K["Interpretacja w kontekście klinicznym"]
     K --> L["Decyzja, plan i termin ponownej oceny"]
     D --> K
-\`\`\`
+```
 
 ### 5.3. Zasada minimalnego, ale wystarczającego zestawu
 
@@ -1034,7 +1034,7 @@ Każdy zapis powinien zawierać:
 
 ### 19.2. Przykładowy szablon
 
-\`\`\`text
+```text
 Narzędzie:
 Wersja/język:
 Cel pomiaru:
@@ -1051,7 +1051,7 @@ Porównanie z poprzednią oceną:
 Interpretacja w kontekście badania neurologicznego:
 Ograniczenia wyniku:
 Plan i termin ponownej oceny:
-\`\`\`
+```
 
 ### 19.3. Przykłady poprawnego zapisu
 
