@@ -405,7 +405,7 @@ Wybierz narzędzie odpowiadające domenie i celowi. Określ, kto wykona ocenę, 
 
 ### 6.13. Schemat postępowania
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
  A[Określenie celu oceny] --> B[Ocena stabilności i bezpieczeństwa]
  B --> C{Czy można bezpiecznie wykonać próby?}
@@ -419,7 +419,7 @@ flowchart TD
  J --> K[Interpretacja w kontekście ICF]
  K --> L[Uzgodnienie celów i planu]
  L --> M[Dokumentacja i termin ponownej oceny]
-\`\`\`
+```
 
 ---
 
