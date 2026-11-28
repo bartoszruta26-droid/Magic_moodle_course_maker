@@ -1601,7 +1601,7 @@ Poniższe źródła służą jako podstawa do dalszej nauki i projektowania proc
 15. Agency for Healthcare Research and Quality (AHRQ). **TeamSTEPPS Pocket Guide.** Materiał pomocniczy dotyczący narzędzi komunikacji zespołowej i przekazania pacjenta.  
     https://www.ahrq.gov/sites/default/files/wysiwyg/teamstepps-program/teamstepps-pocket-guide.pdf
 
-16. Agency for Healthcare Research and Quality (AHRQ). **Teach-Back: A Tool for Improving Patient Understanding.** Materiały programu TeamSTEPPS – komunikacja i weryfikacja zrozumienia.  
+16. Agency for Healthcare Research and Quality (AHRQ). **TeamSTEPPS Communication Tools: Teach-Back.** Materiały programu TeamSTEPPS dotyczące komunikacji i weryfikacji zrozumienia.  
     https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html
 
 17. Agency for Healthcare Research and Quality (AHRQ). **Changes in Medical Errors after Implementation of a Handoff Program.** PSNet – omówienie badania I-PASS.  
