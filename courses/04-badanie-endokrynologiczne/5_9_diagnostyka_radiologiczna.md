@@ -598,7 +598,7 @@ Przed sformułowaniem wniosku warto odpowiedzieć na następujące pytania:
 6. Czy widoczne są zmiany ogniskowe?
 7. Czy mineralizacja jest jednorodna?
 8. Czy układ beleczek jest zachowany?
-9. Czy u dziecka chrząstki wzrostowe i przynysady odpowiadają etapowi rozwoju?
+9. Czy u dziecka chrząstki wzrostowe i przynasady odpowiadają etapowi rozwoju?
 10. Czy są cechy złamania, deformacji lub przebudowy?
 11. Czy tkanki miękkie wykazują obrzęk, zwapnienie lub masę?
 12. Czy obraz różni się od poprzedniego badania?
@@ -825,7 +825,7 @@ D. wyłącznie sklerotyzację trzonów kręgów.
 
 A. typowymi osteofitami;  
 B. zwapnieniami tkanek miękkich;  
-C. pasmami odpowiadającymi pseud złamaniom / złamaniom niewydolnościowym w osteomalacji;  
+C. pasmami odpowiadającymi pseudozłamaniom i złamaniom niewydolnościowym w osteomalacji;  
 D. liniami wzrostowymi w kości.
 
 **4. Charakterystycznym miejscem resorpcji podokostnowej w nadczynności przytarczyc są:**
@@ -951,7 +951,7 @@ D. obserwacji bez badania.
 | Osteodystrofia nerkowa | Zespół zmian kostnych związanych z przewlekłą chorobą nerek i zaburzeniami gospodarki mineralnej. |
 | Osteomalacja | Zaburzenie mineralizacji osteoidu w kości dojrzałej. |
 | Osteopenia | Zmniejszona masa lub mineralizacja kości; termin wymaga określenia metody i kontekstu. |
-| Osteoporosis | Osteoporoza – choroba zwiększonej kruchości kości i ryzyka złamań. |
+| Osteoporoza | Choroba szkieletu związana ze zwiększoną kruchością kości i ryzykiem złamań. |
 | Osteitis fibrosa cystica | Zaawansowana postać przebudowy kostnej w ciężkiej nadczynności przytarczyc. |
 | Osteoid | Niezmineralizowana macierz organiczna kości. |
 | Pseudozłamanie | Strefa Loosera – obraz złamania niewydolnościowego w osteomalacji. |
