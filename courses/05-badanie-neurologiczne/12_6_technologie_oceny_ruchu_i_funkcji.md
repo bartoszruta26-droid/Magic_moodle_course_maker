@@ -828,7 +828,7 @@ Norma z jednej pracowni może być nieodpowiednia dla innego urządzenia lub pop
 
 W populacji dorosłych prędkość chodu jest zależna od wieku, wzrostu i warunków. W literaturze spotyka się orientacyjne wartości około 1,2–1,4 m/s dla wielu zdrowych dorosłych chodzących swobodnie, ale zakres ten nie jest kryterium rozpoznania choroby. W praktyce klinicznej należy korzystać z norm właściwych dla wieku i protokołu.
 
-W rehabilitacji poudarowej historycznie stosowano podział na ograniczoną i pełną lokomocję środowiskową oparty między innymi na prędkości 0,8 m/s. Nie jest to uniwersalny próg bezpieczeństwa ani samodzielna decyzja o zdolności do chodzenia poza domem. Należy uwzględnić równowagę, wytrzymałość, zwroty, przeszkody, funkcje poznawcze i środowisko.
+U osób po udarze historycznie wykorzystywano klasyfikację Perry i wsp.: <0,4 m/s – chodzenie głównie w domu; 0,4–0,8 m/s – ograniczona lokomocja środowiskowa; >0,8 m/s – kategoria chodzenia środowiskowego w badanej populacji. Są to progi opracowane dla określonej populacji poudarowej i nie stanowią uniwersalnych norm ani samodzielnej decyzji o bezpieczeństwie chodzenia poza domem. Należy uwzględnić równowagę, wytrzymałość, zwroty, przeszkody, funkcje poznawcze i środowisko.
 
 ### 11.3. Normy stabilometryczne
 
@@ -1378,7 +1378,6 @@ flowchart TD
 | ICC | Intraclass Correlation Coefficient |
 | RMS | Root Mean Square |
 | FFT | Fast Fourier Transform |
-| APDM | Akronim stosowany w nazwach systemów i narzędzi do pomiaru ruchu; znaczenie zależy od kontekstu producenta |
 
 ---
 
@@ -1472,6 +1471,8 @@ Poniższe pozycje obejmują standardy, wytyczne, przeglądy systematyczne, badan
 32. European Society for Movement Analysis in Adults and Children (ESMAC). [Materiały i standardy analizy ruchu](https://www.esmac.org/).
 
 33. International Society of Posture and Gait Research (ISPGR). [Materiały dotyczące kontroli posturalnej i lokomocji](https://www.ispgr.org/).
+
+34. Perry J, Garrett M, Gronley JK, Mulroy SJ. Classification of walking handicap in the stroke population. *Stroke*. 1995;26(6):982–989. DOI: [10.1161/01.STR.26.6.982](https://doi.org/10.1161/01.STR.26.6.982). Klasyfikacja prędkości chodu opracowana w populacji osób po udarze; nie należy jej traktować jako uniwersalnej normy dla wszystkich chorób neurologicznych.
 
 ---
 
