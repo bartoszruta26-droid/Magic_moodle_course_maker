@@ -102,7 +102,7 @@ W obu wielkościach należy używać tych samych jednostek. Wartość około 0,5
 
 ### 2.3. Współczesne podejście kliniczne
 
-Europejskie ramy EASO podkreślają, że rozpoznanie otyłości powinno łączyć komponent antropometryczny z oceną wpływu nadmiernej adiposity na zdrowie, funkcjonowanie i jakość życia. Oznacza to, że sam BMI nie opisuje w pełni ciężkości choroby. Należy ustalić, czy występują powikłania metaboliczne, mechaniczne, sercowo-naczyniowe, oddechowe, wątrobowe, reprodukcyjne, psychiczne lub funkcjonalne.
+Europejskie ramy EASO z 2024 r. podkreślają, że rozpoznanie otyłości powinno łączyć komponent antropometryczny z oceną wpływu nadmiernej lub nieprawidłowo rozmieszczonej adiposity na zdrowie, funkcjonowanie i dobrostan psychiczny. W proponowanym podejściu BMI ≥30 kg/m² wskazuje na otyłość, natomiast u części dorosłych z BMI 25–29,9 kg/m² zwiększony obwód brzuszny (w tym WHtR około ≥0,5) wraz z medycznymi, funkcjonalnymi lub psychicznymi następstwami może uzasadniać kliniczne rozpoznanie choroby związanej z nadmierną adiposity. Kryteria należy stosować z uwzględnieniem populacji i oceny klinicznej, a nie jako automatyczny kalkulator rozpoznania. Sam BMI nie opisuje w pełni ciężkości choroby. Należy ustalić, czy występują powikłania metaboliczne, mechaniczne, sercowo-naczyniowe, oddechowe, wątrobowe, reprodukcyjne, psychiczne lub funkcjonalne.
 
 Przykładowe powikłania:
 
@@ -1140,7 +1140,7 @@ D. Wykonać wyłącznie badanie lipidów.
 3. Umpierrez GE, Davis GM, ElSayed NA, i wsp. **Hyperglycemic Crises in Adults With Diabetes: A Consensus Report.** Diabetes Care. 2024;47(8):1257–1275. DOI: [10.2337/dci24-0032](https://doi.org/10.2337/dci24-0032). Pełny tekst: [PMC11272983](https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/).
 4. European Association for the Study of the Liver, European Association for the Study of Diabetes, European Association for the Study of Obesity. **EASL–EASD–EASO Clinical Practice Guidelines on the management of metabolic dysfunction-associated steatotic liver disease (MASLD).** Journal of Hepatology. 2024;81:492–542. DOI: [10.1016/j.jhep.2024.04.031](https://doi.org/10.1016/j.jhep.2024.04.031). Pełny tekst: [PMC11299976](https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/).
 5. Pasquali R, Casanueva F, Haluzik M, i wsp. **European Society of Endocrinology Clinical Practice Guideline: Endocrine work-up in obesity.** European Journal of Endocrinology. 2020;182:G1–G32. DOI: [10.1530/EJE-19-0893](https://doi.org/10.1530/EJE-19-0893).
-6. European Association for the Study of Obesity. **A new framework for the diagnosis, staging and management of obesity in adults.** Materiały i publikacje EASO: [easo.org](https://easo.org/).
+6. Busetto L, Dicker D, Frühbeck G, Halford JCG, Sbraccia P, Yumuk V, Goossens GH. **A new framework for the diagnosis, staging and management of obesity in adults.** Nature Medicine. 2024;30:2395–2399. DOI: [10.1038/s41591-024-03095-3](https://doi.org/10.1038/s41591-024-03095-3).
 7. Alberti KGMM, Eckel RH, Grundy SM, i wsp. **Harmonizing the Metabolic Syndrome: A Joint Interim Statement.** Circulation. 2009;120:1640–1645. DOI: [10.1161/CIRCULATIONAHA.109.192644](https://doi.org/10.1161/CIRCULATIONAHA.109.192644).
 8. Cryer PE, Axelrod L, Grossman AB, i wsp. **Evaluation and Management of Adult Hypoglycemic Disorders: An Endocrine Society Clinical Practice Guideline.** Journal of Clinical Endocrinology & Metabolism. 2009;94(3):709–728. DOI: [10.1210/jc.2008-1410](https://doi.org/10.1210/jc.2008-1410).
 
