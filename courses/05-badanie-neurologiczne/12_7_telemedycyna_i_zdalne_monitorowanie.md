@@ -618,7 +618,7 @@ Pacjent musi wiedzieć, że brak komunikatu z aplikacji nie oznacza, iż zespó�
 
 ### 11.6. Przepływ danych
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A[Pacjent i urządzenie] --> B[Pomiar w środowisku domowym]
     B --> C[Kontrola jakości i kompletności]
@@ -634,7 +634,7 @@ flowchart TD
     H --> M[Okresowa ocena skuteczności programu]
     K --> M
     L --> M
-\`\`\`
+```
 
 ### 11.7. Harmonogram przeglądu danych
 
