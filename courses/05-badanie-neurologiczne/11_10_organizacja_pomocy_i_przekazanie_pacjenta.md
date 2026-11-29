@@ -1534,7 +1534,7 @@ Czy wynik FAST ujemny wyklucza udar?
 **Odpowiedź:** nie. FAST jest narzędziem przesiewowym. Ujemny wynik nie wyklucza udaru, zwłaszcza w krążeniu tylnym lub przy nietypowych objawach.
 
 ### Pytanie 4
-Co powinno znaleźć się w prealerccie udarowym?
+Co powinno znaleźć się w powiadomieniu przed przybyciem w przypadku udaru?
 
 **Odpowiedź:** identyfikacja, wiek, LKW i źródło, czas zauważenia, objawy ogniskowe, stan wyjściowy, glikemia, parametry, leki przeciwkrzepliwe, interwencje i przewidywany czas dotarcia.
 
