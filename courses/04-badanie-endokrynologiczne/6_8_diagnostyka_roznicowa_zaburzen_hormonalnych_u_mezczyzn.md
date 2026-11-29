@@ -500,7 +500,7 @@ flowchart TD
 
 ### 12.1. Różnica między leczeniem substytucyjnym a używaniem dopingowym
 
-Testosteron może być stosowany jako leczenie substytucyjne u mężczyzn z potwierdzonym hipogonadyzmem i odpowiednimi wskazaniami. Nie jest to tożsame z używaniem androgenów w celu zwiększania masy mięśniowej, wydolności, wyglądu lub libido bez rozpoznanej choroby. Preparaty anaboliczno-androgenne mogą być przyjmowane w dawkach supr fizjologicznych, w cyklach, łącznie z innymi substancjami i bez kontroli medycznej.
+Testosteron może być stosowany jako leczenie substytucyjne u mężczyzn z potwierdzonym hipogonadyzmem i odpowiednimi wskazaniami. Nie jest to tożsame z używaniem androgenów w celu zwiększania masy mięśniowej, wydolności, wyglądu lub libido bez rozpoznanej choroby. Preparaty anaboliczno-androgenne mogą być przyjmowane w dawkach supraphysiologicznych, w cyklach, łącznie z innymi substancjami i bez kontroli medycznej.
 
 ### 12.2. Mechanizm supresji osi
 
