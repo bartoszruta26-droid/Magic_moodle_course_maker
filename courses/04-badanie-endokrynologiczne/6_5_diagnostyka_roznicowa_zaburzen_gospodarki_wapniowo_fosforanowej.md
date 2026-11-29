@@ -533,7 +533,7 @@ Typowe objawy:
 
 W badaniach może występować wzrost ALP, obniżenie fosforanów, obniżenie lub prawidłowy wapń, wzrost PTH i obniżenie 25(OH)D. Wzorzec zależy od mechanizmu. Nie każdy pacjent z niską 25(OH)D ma osteomalację, a prawidłowy wapń nie wyklucza choroby.
 
-### 10.3. Strefy Loosera i pseud złamania
+### 10.3. Strefy Loosera i pseudozłamania
 
 Strefy Loosera to charakterystyczne pasma przejaśnienia w kości, często z obustronnym lub symetrycznym rozmieszczeniem, związane z nieprawidłową mineralizacją. Mogą być widoczne w żebrach, miednicy, szyjkach kości udowych i łopatkach. Ich obecność powinna skłonić do oceny metabolizmu wapniowo-fosforanowego, ale nie zastępuje różnicowania z innymi zmianami osteolitycznymi.
 
@@ -1209,7 +1209,7 @@ D. zastępowanie badań laboratoryjnych obrazowaniem
 - **25(OH)D** – 25-hydroksywitamina D, podstawowy marker zaopatrzenia w witaminę D.
 - **1,25(OH)2D** – 1,25-dihydroksywitamina D, aktywny metabolit witaminy D.
 - **Zespół głodnych kości** – pooperacyjny stan zwiększonego wychwytu składników mineralnych przez kość, mogący powodować hipokalcemię, hipofosfatemię i hipomagnezemię.
-- **Strefy Loosera** – pasma przejaśnienia w kości związane z osteomalacją, określane także jako pseud złamania.
+- **Strefy Loosera** – pasma przejaśnienia w kości związane z osteomalacją, określane także jako pseudozłamania.
 
 ## 28. Podsumowanie dydaktyczne
 
