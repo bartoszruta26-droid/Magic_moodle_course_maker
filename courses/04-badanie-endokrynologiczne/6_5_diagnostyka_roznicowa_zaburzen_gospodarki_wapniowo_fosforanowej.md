@@ -210,7 +210,7 @@ Orientacyjne kategorie stosowane w wielu opracowaniach:
 | Umiarkowana | około 3,00–3,50 mmol/l | Częściej objawowa; pilna ocena zależna od tempa wzrostu i stanu pacjenta |
 | Ciężka | powyżej około 3,50 mmol/l | Potencjalnie stan nagły, zwłaszcza przy objawach neurologicznych, odwodnieniu, zaburzeniach rytmu lub niewydolności nerek |
 
-Granice nie są uniwersalnym substytutem oceny klinicznej. Objawy, szybkość narastania, wapń zjonizowany, czynność nerek i choroby współistniejące mogą mieć większe znaczenie niż sama kategoria liczbową.
+Granice nie są uniwersalnym substytutem oceny klinicznej. Objawy, szybkość narastania, wapń zjonizowany, czynność nerek i choroby współistniejące mogą mieć większe znaczenie niż sama kategoria liczbowa.
 
 ### 5.1. Objawy hiperkalcemii
 
@@ -476,7 +476,7 @@ Diagnostyka obejmuje:
 
 TIO wymaga skierowania do ośrodka mającego doświadczenie w rzadkich chorobach metabolicznych kości. Nie należy rozpoczynać szerokiego obrazowania całego ciała bez wcześniejszego potwierdzenia wzorca biochemicznego i ustalenia strategii lokalizacji.
 
-### 9.6. Hiperkalcemia? Nie — hiperfosfatemia
+### 9.6. Hiperfosfatemia
 
 Hiperfosfatemia oznacza wzrost fosforanów powyżej zakresu właściwego dla wieku. Najczęstsza przyczyna u dorosłych z chorobami przewlekłymi to zmniejszone wydalanie nerkowe. Inne przyczyny obejmują uwalnianie fosforanów z komórek w zespole lizy guza i rabdomiolizie, nadmierną podaż fosforanów, wybrane leki i rzadkie zaburzenia hormonalne.
 
@@ -516,7 +516,7 @@ DXA mierzy gęstość mineralną kości, ale nie rozpoznaje samodzielnie osteoma
 | ALP | Często prawidłowa | Często podwyższona | Często podwyższona |
 | Wapń i fosforany | Zwykle prawidłowe | Zmienne, zależne od przyczyny | Zmienne |
 | 25(OH)D | Może być prawidłowa lub niska | Często niska w niedoborze żywieniowym | Często niska w krzywicy żywieniowej |
-| Obrazowanie | Ubytek gęstości, złamania | Strefy Loosera, pseud złamania | Poszerzenie i nieregularność chrząstki wzrostowej, czarka i strzępienie przynasad |
+| Obrazowanie | Ubytek gęstości, złamania | Strefy Loosera, pseudozłamania | Poszerzenie i nieregularność chrząstki wzrostowej, czarka i strzępienie przynasad |
 
 ### 10.2. Osteomalacja
 
@@ -528,7 +528,7 @@ Typowe objawy:
 - tkliwość kostna;
 - osłabienie mięśni proksymalnych;
 - trudności we wstawaniu, wchodzeniu po schodach i chodzeniu;
-- złamania i pseud złamania;
+- złamania i pseudozłamania;
 - deformacje w zaawansowanej chorobie.
 
 W badaniach może występować wzrost ALP, obniżenie fosforanów, obniżenie lub prawidłowy wapń, wzrost PTH i obniżenie 25(OH)D. Wzorzec zależy od mechanizmu. Nie każdy pacjent z niską 25(OH)D ma osteomalację, a prawidłowy wapń nie wyklucza choroby.
@@ -1233,7 +1233,7 @@ D. zastępowanie badań laboratoryjnych obrazowaniem
 5. Ralston SH, Corral-Gudino L, Cooper C, Francis RM, Fraser WD, Gennari L, et al. Diagnosis and Management of Paget's Disease of Bone in Adults: A Clinical Guideline. J Bone Miner Res. 2019;34(4):579-604. doi:10.1002/jbmr.3657. Dostęp: https://doi.org/10.1002/jbmr.3657
 6. Munns CF, Shaw N, Kiely M, Specker BL, Thacher TD, Ozono K, et al. Global Consensus Recommendations on Prevention and Management of Nutritional Rickets. J Clin Endocrinol Metab. 2016;101(2):394-415. doi:10.1210/jc.2015-2175. Dostęp: https://doi.org/10.1210/jc.2015-2175
 7. Jan de Beur SM, Minisola S, Xia WB, Abrahamsen B, Body JJ, Brandi ML, et al. Global guidance for the recognition, diagnosis, and management of tumor-induced osteomalacia. J Intern Med. 2023;293(3):309-328. doi:10.1111/joim.13593. Dostęp: https://doi.org/10.1111/joim.13593
-8. Minisola S, et al. Osteomalacia and Vitamin D Status: A Clinical Update. W diagnostyce osteomalacji należy korzystać z aktualnych przeglądów i wytycznych dotyczących mineralizacji kości oraz z lokalnych standardów ośrodka.
+8. Minisola S, Colangelo L, Pepe J, Diacinti D, Cipriani C, Rao SD. Osteomalacia and Vitamin D Status: A Clinical Update 2020. JBMR Plus. 2021;5(1):e10447. doi:10.1002/jbm4.10447. Dostęp: https://doi.org/10.1002/jbm4.10447
 9. National Institute for Health and Care Excellence. Hyperparathyroidism (primary): diagnosis, assessment and initial management. NICE guideline NG132. Dostęp: https://www.nice.org.uk/guidance/ng132
 10. Endocrine Society. Vitamin D for the Prevention of Disease: Guideline Resources. 2024. Dostęp: https://www.endocrine.org/clinical-practice-guidelines/vitamin-d-for-prevention-of-disease
 
