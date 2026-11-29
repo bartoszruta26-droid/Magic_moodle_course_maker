@@ -79,223 +79,119 @@ Biomarker jest mierzalną cechą biologiczną związaną z procesem fizjologiczn
 
 ---
 
-## 3. Podstawy neuroanatomiczne i neurofizjologiczne
+## 3. Podstawy neuroanatomiczne i neurofizjologiczne istotne dla interpretacji PMR
 
-### 3.1. Wytwarzanie i krążenie PMR
+### 3.1. Dynamika płynu i znaczenie próbki lędźwiowej
 
-PMR jest wytwarzany głównie przez sploty naczyniówkowe komór bocznych, komory trzeciej i czwartej. Przepływa przez układ komorowy, otwory komory czwartej, zbiorniki podstawy i przestrzeń podpajęczynówkową wokół mózgowia oraz rdzenia. Odpływ zachodzi wieloma drogami, obejmującymi struktury oponowe, układ żylny i limfatyczny.
+PMR jest środowiskiem dynamicznym, a jego skład zależy od miejsca pobrania, przepływu, wymiany z przestrzenią zewnątrzkomórkową OUN, aktywności barier oraz czasu od początku choroby. U dorosłego objętość krążącego PMR wynosi orientacyjnie 125–150 ml, a dobowa produkcja jest kilkukrotnie większa. Wartości te opisują fizjologię populacyjną, nie są samodzielnymi parametrami diagnostycznymi.
 
-Schemat orientacyjny:
+Próbka pobrana w odcinku lędźwiowym nie jest idealnym odpowiednikiem płynu komorowego ani bezpośrednim wycinkiem tkanki mózgowej. W chorobach o nierównomiernym rozmieszczeniu zmian, przy blokadzie przepływu lub nasilonym procesie oponowym skład PMR może różnić się w zależności od poziomu pobrania.
 
-~~~mermaid
-flowchart TD
- A[Sploty naczyniówkowe] --> B[Komory boczne]
- B --> C[Otwory międzykomorowe]
- C --> D[Komora trzecia]
- D --> E[Akwedukt mózgu]
- E --> F[Komora czwarta]
- F --> G[Otwory komory czwartej]
- G --> H[Zbiorniki i przestrzeń podpajęczynówkowa]
- H --> I[Drogi odpływu żylnego i limfatycznego]
-~~~
+### 3.2. Bariery i transport białek
 
-Zaburzenie produkcji, przepływu lub wchłaniania może prowadzić do wodogłowia, zmian ciśnienia śródczaszkowego i modyfikacji składu PMR. Wynik punkcji lędźwiowej nie jest jednak bezpośrednim pomiarem ciśnienia we wszystkich przedziałach czaszkowo-rdzeniowych w każdej sytuacji klinicznej.
+Bariera krew–mózg oraz bariera krew–PMR regulują przechodzenie komórek, białek i metabolitów. Albumina w PMR pochodzi zasadniczo z krwi, dlatego jej porównanie ze stężeniem w surowicy jest użyteczne w ocenie bariery i przepływu. IgG, IgA i IgM mogą pochodzić z krwi lub być syntetyzowane lokalnie; rozdzielenie tych mechanizmów wymaga analizy sparowanych próbek i odpowiednich modeli ilościowych.
 
-### 3.2. Funkcje PMR
+### 3.3. Wskaźnik albuminowy i gradient białkowy
 
-PMR:
-- amortyzuje mechaniczne oddziaływania na mózgowie i rdzeń;
-- uczestniczy w utrzymaniu środowiska jonowego i chemicznego neuronów;
-- ułatwia transport wybranych metabolitów i cząsteczek sygnałowych;
-- uczestniczy w usuwaniu produktów przemiany materii;
-- odzwierciedla część procesów immunologicznych i metabolicznych zachodzących w OUN.
+Wskaźnik QAlb oblicza się jako stosunek stężenia albuminy w PMR do stężenia albuminy w surowicy, z użyciem zgodnych jednostek. Wynik należy interpretować w odniesieniu do wieku i zakresu referencyjnego laboratorium. Wzrost QAlb może odzwierciedlać zaburzenie bariery, zmianę przepływu PMR lub oba mechanizmy.
 
-### 3.3. Znaczenie barier biologicznych
+### 3.4. Wpływ wieku, czasu i chorób współistniejących
 
-Wzrost stężenia białka w PMR może wynikać z zaburzenia przepuszczalności bariery, zmniejszenia przepływu PMR, miejscowej syntezy immunoglobulin, krwawienia, nowotworu, zakażenia lub zastoju poniżej przeszkody w kanale kręgowym. Dlatego samo stężenie białka całkowitego nie określa mechanizmu patologii.
+Wiek, masa ciała, funkcja nerek, stan zapalny, krwawienie, wcześniejsze leczenie, zaburzenia metaboliczne i czas od początku objawów mogą modyfikować stężenia analitów. Szczególnie istotne jest wiekowe różnicowanie górnej granicy białka całkowitego oraz uwzględnienie dynamiki biomarkerów neuroaksonalnych.
 
-### 3.4. Znaczenie porównania PMR i surowicy
+## 4. Wskazania, kwalifikacja i granice bezpieczeństwa
 
-W wielu badaniach konieczne jest jednoczesne pobranie krwi:
-- glukoza w surowicy lub osoczu służy do obliczenia stosunku glukozy PMR do glukozy krwi;
-- albumina w surowicy i PMR umożliwia wyliczenie wskaźnika albuminowego;
-- IgG, IgA i IgM w obu materiałach pozwalają oceniać syntezę wewnątrzoponową;
-- prążki oligoklonalne wymagają równoległej analizy PMR i surowicy;
-- w diagnostyce neuroinfekcji mogą być potrzebne indeksy przeciwciał swoistych.
+### 4.1. Dobór badania do pytania klinicznego
 
----
+Szczegółowe ścieżki kliniczne w neuroinfekcjach opisano w rozdziale 11.6, a diagnostykę krwawienia podpajęczynówkowego i wzrostu ciśnienia śródczaszkowego – w rozdziale 11.3. W tym miejscu nacisk położono na wybór zakresu analiz PMR.
 
-## 4. Wskazania do punkcji lędźwiowej
+| Pytanie kliniczne | Materiał i badania, które należy rozważyć |
+|---|---|
+| Czy występuje ostre zapalenie OUN? | PMR: komórki z rozmazem, białko, glukoza, stosunek PMR/krew, mleczany, Gram, posiew, PCR |
+| Czy występuje przewlekły proces zapalny? | PMR i surowica: OCB, IgG, albumina, QAlb, indeks IgG, κ-FLC |
+| Czy podejrzewa się neuroinfekcję swoistą? | Testy ukierunkowane na patogen, indeks przeciwciał, PCR, antygeny i posiewy |
+| Czy podejrzewa się autoimmunologiczne zapalenie mózgu? | Sparowane PMR i surowica, przeciwciała neuronalne, OCB, indeksy immunoglobulin, badania dodatkowe |
+| Czy podejrzewa się zajęcie opon przez nowotwór? | Cytologia, cytometria przepływowa, odpowiednio dobrany panel immunofenotypowy |
+| Czy rozważa się chorobę Alzheimera? | Zwalidowany panel Aβ42/Aβ40, p-tau i t-tau, ewentualnie inne markery zgodnie z celem |
+| Czy podejrzewa się chorobę prionową? | RT-QuIC, 14-3-3, tau i badania uzupełniające zgodnie z fenotypem |
 
-### 4.1. Najważniejsze wskazania diagnostyczne
+### 4.2. Wskazania ogólne
 
-Punkcję lędźwiową rozważa się między innymi w przypadku:
+Punkcja może być uzasadniona w diagnostyce zakażeń, chorób zapalnych i demielinizacyjnych, poliradikuloneuropatii, chorób autoimmunologicznych, nowotworowego zajęcia opon, wybranych zespołów bólowych i chorób neurodegeneracyjnych, jeżeli wynik może zmienić postępowanie. Wskazanie powinno być sformułowane przed pobraniem, a zakres analiz dopasowany do hipotezy.
 
-1. podejrzenia zapalenia opon mózgowo-rdzeniowych;
-2. podejrzenia zapalenia mózgu lub rdzenia;
-3. diagnostyki wybranych chorób zapalnych i demielinizacyjnych, w tym stwardnienia rozsianego;
-4. podejrzenia poliradikuloneuropatii, w tym zespołu Guillaina–Barrégo;
-5. diagnostyki krwawienia podpajęczynówkowego w określonym kontekście klinicznym, gdy diagnostyka obrazowa nie rozstrzyga problemu;
-6. podejrzenia chorób autoimmunologicznych OUN;
-7. podejrzenia nacieku nowotworowego opon lub przestrzeni podpajęczynówkowej;
-8. diagnostyki wybranych chorób neurodegeneracyjnych, jeżeli wynik może wpłynąć na decyzję kliniczną;
-9. pomiaru ciśnienia otwarcia w uzasadnionym wskazaniu;
-10. określonych procedur terapeutycznych wykonywanych przez uprawniony zespół.
+### 4.3. Przeciwwskazania i objawy alarmowe – przypomnienie
 
-### 4.2. Zasada pytania klinicznego
+Przed PL należy ocenić stabilność krążeniową i oddechową, ryzyko krwawienia, leki przeciwkrzepliwe, skórę w miejscu wkłucia, nowe objawy ogniskowe, reakcje źrenic, stan świadomości i prawdopodobieństwo zmiany zajmującej przestrzeń. Szczegółową kwalifikację i algorytm postępowania w podejrzeniu neuroinfekcji przedstawiono w 11.6. Nie należy powtarzać badania inwazyjnego, jeżeli pytanie kliniczne można rozstrzygnąć bezpieczniejszą metodą.
 
-Przed zleceniem badania należy odpowiedzieć na cztery pytania:
+### 4.4. Neuroobrazowanie przed PL
 
-- Jaką hipotezę kliniczną ma zweryfikować badanie?
-- Który wynik może zmienić postępowanie?
-- Jakie próbki, objętości i metody są wymagane przez laboratorium?
-- Czy ryzyko procedury jest akceptowalne i czy istnieje bezpieczniejsza alternatywa?
+Nie wykonuje się rutynowo TK przed każdą punkcją. Neuroobrazowanie należy rozważyć przy klinicznych przesłankach ryzyka efektu masy, przemieszczenia struktur lub innego zagrożenia. Prawidłowy obraz TK nie zastępuje oceny klinicznej i nie znosi wszystkich przeciwwskazań.
 
-Pobieranie PMR bez określonego celu zwiększa ryzyko niepotrzebnych badań, przypadkowych wyników i trudnych do interpretacji odchyleń.
+### 4.5. Hemostaza i leczenie przeciwkrzepliwe
 
-### 4.3. Sytuacje, w których PL należy odroczyć lub zmodyfikować
+Ocena ryzyka krwawienia obejmuje leki, dawkę, czas ostatniego przyjęcia, czynność nerek, liczbę płytek, koagulogram oraz indywidualne ryzyko zakrzepowe. Nie istnieje jedna przerwa obowiązująca dla wszystkich antykoagulantów i leków przeciwpłytkowych. Decyzję podejmuje uprawniony lekarz według aktualnych wytycznych i lokalnej procedury.
 
-Do najważniejszych przeciwwskazań lub powodów odroczenia należą:
-- niestabilność krążeniowa lub oddechowa wymagająca najpierw stabilizacji;
-- zakażenie skóry lub tkanek miękkich w miejscu planowanego wkłucia;
-- istotne zaburzenia hemostazy, niekontrolowana skaza krwotoczna lub niebezpieczne stężenie leków przeciwkrzepliwych;
-- podejrzenie zmiany zajmującej przestrzeń, istotnego efektu masy, przemieszczenia struktur pośrodkowych lub zagrożenia wgłobieniem;
-- objawy sugerujące istotnie podwyższone ciśnienie śródczaszkowe z ryzykiem przemieszczenia struktur;
-- niektóre wady anatomiczne, przebyte operacje lub zmiany w obrębie kręgosłupa utrudniające bezpieczny dostęp.
+## 5. Planowanie diagnostyki i zleceń laboratoryjnych
 
-Decyzja wymaga oceny klinicznej i odniesienia do lokalnego protokołu. Nie każda choroba neurologiczna, ból głowy ani samo rozpoznanie nadciśnienia śródczaszkowego oznacza automatyczny zakaz punkcji. Znaczenie ma mechanizm, anatomia, obrazowanie i aktualny stan pacjenta.
+### 5.1. Zasada pytania klinicznego
 
-### 4.4. Kiedy rozważyć neuroobrazowanie przed PL
+Przed pobraniem należy określić, czy celem jest diagnostyka pilna, immunologiczna, nowotworowa, neurodegeneracyjna czy mieszana. Zamawianie szerokich paneli bez uzasadnienia zwiększa ryzyko wyników przypadkowych, kosztów i błędnych rozpoznań.
 
-Nie wykonuje się rutynowo tomografii komputerowej u każdej osoby przed punkcją. Neuroobrazowanie przed PL należy rozważyć, gdy występują czynniki ryzyka zmiany zajmującej przestrzeń lub przemieszczenia struktur, w szczególności:
-- nowy ogniskowy deficyt neurologiczny;
-- nowe napady padaczkowe lub nieprawidłowe postawy sugerujące uszkodzenie ogniskowe;
-- nieprawidłowe reakcje źrenic;
-- znaczne lub szybko narastające zaburzenia świadomości;
-- znane zmiany wewnątrzczaszkowe, guz, ropień lub istotny obrzęk;
-- inne objawy wskazujące na ryzyko wgłobienia według aktualnych wytycznych.
+### 5.2. Uzgodnienie z laboratorium
 
-W podejrzeniu bakteryjnego zapalenia opon mózgowo-rdzeniowych pobranie krwi, stabilizacja, antybiotykoterapia i inne pilne działania nie mogą być opóźniane z powodu oczekiwania na obrazowanie lub PL.
+Przed procedurą należy potwierdzić:
+- wymagany rodzaj probówki i materiału;
+- minimalną objętość dla każdej metody;
+- kolejność probówek zgodną z lokalnym laboratorium;
+- wymagania dotyczące próbki sparowanej surowicy;
+- czas i temperaturę transportu;
+- potrzebę natychmiastowego opracowania cytologii lub mikrobiologii;
+- możliwość przechowania materiału do badań uzupełniających.
 
-### 4.5. Ocena ryzyka krwawienia i leków
+### 5.3. Próbki sparowane
 
-Przed procedurą należy zebrać dokładny wywiad dotyczący:
-- warfaryny, heparyn, heparyn drobnocząsteczkowych;
-- bezpośrednich doustnych antykoagulantów;
-- leków przeciwpłytkowych;
-- małopłytkowości, skaz krwotocznych i chorób wątroby;
-- wcześniejszych krwawień po zabiegach;
-- niewydolności nerek, która może zmieniać eliminację niektórych leków.
+Do oznaczeń wymagających porównania z krwią należy zaplanować próbkę surowicy pobraną w odpowiednim czasie. Dotyczy to przede wszystkim:
+- glukozy PMR i glukozy krwi;
+- albuminy i immunoglobulin w PMR oraz surowicy;
+- prążków oligoklonalnych;
+- indeksów przeciwciał swoistych;
+- wybranych badań immunologicznych i neuroinfekcyjnych.
 
-Nie istnieje jedna uniwersalna przerwa w stosowaniu wszystkich leków przeciwkrzepliwych. Czas odstawienia, potrzeba oznaczeń laboratoryjnych i możliwość wznowienia leczenia zależą od konkretnego preparatu, dawki, funkcji nerek, ryzyka zakrzepowego i rodzaju procedury. Należy korzystać z aktualnych wytycznych anestezjologicznych, hematologicznych i lokalnych procedur. Nie wolno samodzielnie odstawiać leku pacjentowi bez decyzji lekarza prowadzącego.
+### 5.4. Zgoda, informacja i kompetencje
 
----
+Pacjent powinien znać cel, korzyści, ryzyka i możliwe alternatywy. Procedurę wykonuje wyłącznie przeszkolony i uprawniony personel. Szczegółowa technika nakłucia i ocena bezpieczeństwa klinicznego są omówione w rozdziale 11.6; niniejszy rozdział koncentruje się na jakości materiału i doborze analiz.
 
-## 5. Przygotowanie pacjenta i zespołu
+## 6. Pobranie, alokacja i obieg próbek
 
-### 5.1. Weryfikacja przed zabiegiem
+### 6.1. Zasady ogólne
 
-Przed rozpoczęciem należy:
-1. potwierdzić tożsamość pacjenta co najmniej dwoma identyfikatorami;
-2. potwierdzić wskazanie, planowane badania i oczekiwaną wartość diagnostyczną;
-3. sprawdzić zgodę pacjenta oraz jego zdolność do jej udzielenia;
-4. ocenić stan ogólny, parametry życiowe i ewentualną potrzebę monitorowania;
-5. zebrać wywiad dotyczący alergii, leków przeciwkrzepliwych, zaburzeń krzepnięcia i wcześniejszych powikłań;
-6. ocenić skórę w miejscu wkłucia i warunki anatomiczne;
-7. sprawdzić, czy wykonano wymagane badania obrazowe i laboratoryjne;
-8. uzgodnić z laboratorium rodzaj probówek, objętości, kolejność i sposób transportu;
-9. przygotować materiał do równoległego pobrania krwi, jeśli jest potrzebny;
-10. zapewnić warunki aseptyczne, odpowiednie oświetlenie, asekurację i dostęp do pomocy w razie powikłań.
+Pobranie i technikę PL należy prowadzić według procedury placówki opisanej w rozdziale 11.6. Z perspektywy diagnostyki laboratoryjnej kluczowe są: właściwa identyfikacja, dobór probówek, uzgodniona objętość, ograniczenie zanieczyszczenia krwią, szybki transport i zachowanie warunków wymaganych dla danego analitu.
 
-### 5.2. Informowanie i zgoda
+### 6.2. Alokacja materiału
 
-Pacjent powinien otrzymać zrozumiałą informację o:
-- celu i spodziewanej korzyści;
-- przebiegu procedury i możliwych odczuciach;
-- ryzyku bólu, bólu głowy po punkcji, krwawienia, zakażenia i innych rzadkich powikłań;
-- alternatywach, jeżeli są dostępne;
-- sposobie postępowania po zabiegu;
-- możliwości zadawania pytań i wycofania zgody.
+Nie istnieje uniwersalny układ probówek obowiązujący we wszystkich laboratoriach. Typowy plan może obejmować:
+1. probówkę do biochemii i badań immunologicznych;
+2. probówkę do mikrobiologii;
+3. probówkę do liczenia komórek i cytologii;
+4. probówkę rezerwową lub do badań specjalistycznych.
 
-Należy uwzględnić barierę językową, słuchową, poznawczą, lęk i ból. Zgoda nie może być traktowana jako formalność pozbawiona rzeczywistego wyjaśnienia.
+Ostateczny podział należy uzgodnić z laboratorium. W podejrzeniu zakażenia priorytet mają badania pilne. W podejrzeniu choroby nowotworowej objętość i szybkość dostarczenia materiału mogą istotnie wpływać na czułość cytologii i cytometrii.
 
-### 5.3. Wyposażenie
+### 6.3. Próbka do badań komórkowych
 
-Zestaw powinien obejmować:
-- jałowe rękawiczki i materiał ochronny;
-- środek do antyseptyki skóry zgodny z procedurą;
-- jałowe obłożenie i gaziki;
-- igłę do punkcji z mandrynem, preferencyjnie atraumatyczną, o dobranym rozmiarze;
-- strzykawkę i środek do znieczulenia miejscowego, jeśli jest wskazany;
-- manometr i łącznik, jeżeli planowany jest pomiar ciśnienia otwarcia;
-- jałowe probówki opisane zgodnie z wymaganiami laboratorium;
-- pojemnik na odpady ostre;
-- opatrunek;
-- sprzęt do monitorowania i udzielania pomocy odpowiedni do stanu pacjenta.
+Liczbę i rodzaj komórek należy oznaczyć możliwie szybko. Opóźnienie prowadzi do rozpadu komórek i może zaniżać pleocytozę. Materiał do cytologii powinien być przekazany zgodnie z instrukcją laboratorium; nie należy samodzielnie stosować konserwantów ani utrwalać próbki bez uzgodnienia.
 
-### 5.4. Pozycjonowanie
+### 6.4. Próbka do mikrobiologii
 
-Najczęściej stosuje się:
-- pozycję leżącą na boku, z osią kręgosłupa możliwie równoległą do podłoża;
-- pozycję siedzącą z pochyleniem do przodu, jeśli pomiar ciśnienia otwarcia nie jest wymagany lub istnieją inne wskazania.
+Materiał do posiewu powinien być jałowy i szybko przekazany. Warunki transportu zależą od podejrzewanego patogenu. W przypadku prątków, grzybów lub rzadkich patogenów należy wcześniej skontaktować się z laboratorium, ponieważ mogą być wymagane większa objętość, specjalne podłoża lub dłuższy czas inkubacji.
 
-Do wiarygodnego pomiaru ciśnienia otwarcia preferuje się pozycję leżącą na boku. Należy unikać nadmiernego zgięcia kończyn, napinania mięśni brzucha, kaszlu i parcia podczas odczytu.
+### 6.5. Próbka do biomarkerów
 
-### 5.5. Dobór poziomu wkłucia
+Do oznaczania Aβ i tau należy stosować probówki o zwalidowanej, niskiej adsorpcji białek. Należy unikać nieuzasadnionego przelewania materiału między probówkami, ponieważ może to zmieniać stężenie analitu. Wymagania dotyczące wypełnienia, transportu, wirowania i przechowywania muszą być zgodne z instrukcją konkretnej platformy.
 
-U dorosłych dostęp uzyskuje się zwykle w przestrzeni międzykręgowej L3–L4 lub L4–L5, poniżej typowego zakończenia rdzenia kręgowego. Wyznaczenie poziomu na podstawie linii łączącej grzebienie biodrowe jest orientacyjne i może być niedokładne. W trudnych warunkach anatomicznych można rozważyć ultrasonograficzną lokalizację przestrzeni lub kontrolę obrazową.
+### 6.6. Łańcuch identyfikowalności
 
----
-
-## 6. Punkcja lędźwiowa – ogólna procedura krok po kroku
-
-Poniższy opis jest schematem edukacyjnym dla osób uprawnionych. Nie zastępuje szkolenia praktycznego, nadzoru ani procedury obowiązującej w placówce.
-
-### 6.1. Etap przed wkłuciem
-
-1. Przeprowadzić końcową weryfikację pacjenta, wskazania, zgody i planu badań.
-2. Ustawić pacjenta w bezpiecznej i możliwie wygodnej pozycji.
-3. Zapewnić asekurację, zwłaszcza u osób starszych, osłabionych lub z zaburzeniami równowagi.
-4. Wykonać higienę rąk i przygotować pole zgodnie z zasadami aseptyki.
-5. Zlokalizować planowaną przestrzeń międzykręgową.
-6. Przeprowadzić antyseptykę skóry i pozostawić środek do wyschnięcia zgodnie z instrukcją.
-7. Znieczulić miejscowo, jeżeli jest to przewidziane.
-8. Utrzymywać jałowe pole i nie dotykać jałowych elementów niejałowymi powierzchniami.
-
-### 6.2. Etap uzyskania dostępu
-
-1. Wprowadzać igłę zgodnie z anatomią i techniką właściwą dla używanego typu igły.
-2. W razie odczucia promieniującego bólu lub parestezji przerwać postęp i ocenić położenie igły.
-3. Nie wykonywać gwałtownych ruchów bocznych końcówką igły w głębokich tkankach.
-4. W razie trudności wycofać igłę do bezpiecznego poziomu przed korektą kierunku.
-5. Po uzyskaniu dostępu sprawdzić swobodny wypływ PMR.
-6. Jeżeli planowany jest pomiar ciśnienia otwarcia, wykonać go przed pobraniem większej objętości płynu.
-
-### 6.3. Pobranie próbek
-
-- Pobrać PMR do kolejnych jałowych probówek zgodnie z uzgodnionym planem.
-- Nie stosować jednej sztywnej kolejności dla wszystkich laboratoriów; rozdział materiału powinien odpowiadać wymaganiom lokalnego laboratorium i priorytetowi klinicznemu.
-- W podejrzeniu zakażenia zapewnić materiał do cytologii, biochemii, barwienia, posiewu i badań molekularnych.
-- W diagnostyce immunologicznej lub neurodegeneracyjnej pobrać odpowiednią objętość do probówki o niskiej adsorpcji białek.
-- Pobrać równoległą próbkę krwi, gdy wymaga tego interpretacja stosunku glukozy, wskaźnika albuminowego, indeksów immunoglobulin lub przeciwciał.
-- Oznaczyć każdą probówkę przy pacjencie, podając wymagane identyfikatory, czas i kolejność.
-
-### 6.4. Zakończenie procedury
-
-1. Usunąć igłę zgodnie z techniką dla danego zestawu.
-2. Założyć jałowy opatrunek.
-3. Ocenić samopoczucie pacjenta, ból, objawy neurologiczne i parametry życiowe stosownie do stanu.
-4. Zabezpieczyć i niezwłocznie przekazać próbki do laboratorium.
-5. Udokumentować liczbę prób, trudności, wygląd płynu, ciśnienie otwarcia i ewentualne powikłania.
-6. Przekazać pacjentowi zalecenia dotyczące objawów wymagających pilnego kontaktu z personelem.
-
-### 6.5. Wybór igły i profilaktyka bólu głowy po punkcji
-
-Igły atraumatyczne typu pencil-point zmniejszają ryzyko popunkcyjnego bólu głowy w porównaniu z klasycznymi igłami tnącymi, jeżeli są właściwie stosowane. Należy używać rozmiaru odpowiedniego do pacjenta i procedury. Ważne są także ograniczenie liczby prób, prawidłowa technika i doświadczenie wykonującego.
-
-Rutynowe wielogodzinne leżenie po zabiegu ani przymusowe przyjmowanie dużych ilości płynów nie stanowią niezawodnej profilaktyki popunkcyjnego bólu głowy. Mobilizację należy dostosować do stanu pacjenta i zaleceń zespołu.
-
----
+Każda próbka musi być możliwa do powiązania z pacjentem, czasem pobrania, numerem probówki, zleceniem, osobą pobierającą i warunkami transportu. Rozbieżność identyfikatorów wymaga wyjaśnienia przed analizą, a nie domyślnego przypisania wyniku.
 
 ## 7. Pomiar ciśnienia otwarcia
 
@@ -400,82 +296,70 @@ Mleczany PMR mogą wzrastać w bakteryjnym zapaleniu opon, niedokrwieniu, stanie
 
 ---
 
-## 9. Interpretacja profili PMR w zakażeniach
+## 9. Zakażenia OUN – zaawansowana interpretacja laboratoryjna
 
-### 9.1. Bakteryjne zapalenie opon mózgowo-rdzeniowych
+### 9.1. Zakres rozdziału
 
-Typowy profil może obejmować:
-- zwiększoną liczbę leukocytów, często z przewagą neutrofili;
-- zwiększone stężenie białka;
-- obniżoną glukozę PMR lub obniżony stosunek PMR/krew;
-- podwyższone mleczany;
-- dodatni wynik barwienia metodą Grama, posiewu lub testu molekularnego.
+Kliniczne rozpoznawanie zapalenia opon i mózgu, izolację, pilne leczenie empiryczne oraz podstawowe profile PMR opisano w rozdziale 11.6. Tutaj przedstawiono zagadnienia laboratoryjne, które najczęściej prowadzą do błędów: dobór testu, czas pobrania, wpływ wcześniejszego leczenia, ograniczenia PCR i znaczenie materiału sparowanego.
 
-Profil klasyczny nie występuje u każdego chorego. U osób starszych, z immunosupresją, we wczesnej fazie choroby lub po antybiotykoterapii wyniki mogą być nietypowe.
+### 9.2. Barwienie, posiew i testy molekularne
 
-### 9.2. Wirusowe zapalenie opon i mózgu
+Barwienie metodą Grama może szybko wskazać grupę drobnoustroju, lecz ujemny wynik nie wyklucza zakażenia. Posiew umożliwia identyfikację i ocenę lekowrażliwości, ale jego czułość spada po antybiotykoterapii. PCR może zwiększać wykrywalność po rozpoczęciu leczenia, lecz wynik zależy od patogenu, czasu pobrania, jakości próbki i metody.
 
-Często występuje limfocytarna pleocytoza, prawidłowa lub nieznacznie zwiększona ilość białka i względnie zachowana glukoza. We wczesnym okresie może przeważać neutrofilowy rozmaz. Rozpoznanie etiologiczne wymaga odpowiednio dobranego PCR, serologii lub innych testów.
+### 9.3. Panele wielopatogenowe
 
-W podejrzeniu zapalenia mózgu HSV ujemny PCR we wczesnej fazie nie zawsze zamyka diagnostykę. Przy wysokim prawdopodobieństwie klinicznym należy postępować zgodnie z wytycznymi i rozważyć powtórne badanie w odpowiednim odstępie.
+Panele multiplex wykrywają wyłącznie patogeny i cele uwzględnione w danym zestawie. Ujemny wynik nie wyklucza zakażenia drobnoustrojem spoza panelu, niskiej liczby kopii kwasu nukleinowego ani zakażenia, w którym lepszą metodą jest badanie przeciwciał. Dodatni wynik wymaga oceny prawdopodobieństwa klinicznego, możliwości kontaminacji i zgodności z innymi danymi.
 
-### 9.3. Gruźlicze zapalenie opon
+### 9.4. HSV i VZV – zależność od czasu
 
-Może występować:
-- przewaga limfocytów, choć początkowo możliwy jest rozmaz mieszany;
-- zwiększone białko;
-- obniżona glukoza i jej stosunek do krwi;
-- podwyższone ciśnienie otwarcia;
-- dodatni wynik PCR, posiewu lub innych badań ukierunkowanych na Mycobacterium tuberculosis.
+W bardzo wczesnym okresie zapalenia mózgu PCR HSV może być ujemny mimo wysokiego podejrzenia klinicznego. Przy utrzymującym się podejrzeniu należy postępować zgodnie z aktualnymi wytycznymi, w tym rozważyć powtórzenie badania. W wybranych postaciach zakażenia VZV, zwłaszcza zapalenia naczyń, PCR może być mniej czuły niż badanie wewnątrzoponowej syntezy przeciwciał.
 
-Ujemny pojedynczy test nie wyklucza gruźliczego zapalenia opon. Czułość zależy od objętości materiału, metody, czasu choroby i wcześniejszego leczenia. Dobór objętości oraz postępowanie z próbką powinny być uzgodnione z laboratorium.
+### 9.5. Gruźlica i zakażenia grzybicze
 
-### 9.4. Grzybicze zapalenie opon
+W gruźliczym zapaleniu opon czułość badań zależy od objętości PMR, czasu choroby, metody molekularnej i posiewu. W kryptokokozie ważne jest oznaczenie antygenu kryptokokowego i ocena ciśnienia otwarcia, a wynik należy interpretować z uwzględnieniem odporności pacjenta. Ujemny pojedynczy test nie zawsze wyklucza zakażenie.
 
-W zakażeniach grzybiczych, zwłaszcza kryptokokowych, mogą występować podwyższone ciśnienie otwarcia, pleocytoza limfocytarna, zwiększone białko i obniżona glukoza. U pacjentów z immunosupresją pleocytoza może być niewielka. Przy podejrzeniu kryptokokozy należy rozważyć antygen kryptokokowy w PMR i surowicy, badanie mikroskopowe oraz posiew zgodnie z wytycznymi.
+### 9.6. Neuroborelioza i neurosyfilis
 
-### 9.5. Neuroborelioza
+W neuroboreliozie należy interpretować indeks przeciwciał w PMR i surowicy, a nie samą serologię krwi. W neurosyfilis testy niekrętkowe i krętkowe w PMR różnią się czułością i swoistością; ujemny wynik jednego testu nie zamyka diagnostyki, jeżeli prawdopodobieństwo kliniczne pozostaje wysokie.
 
-Diagnostyka neuroboreliozy wymaga powiązania objawów klinicznych z badaniami surowicy i PMR. W odpowiednich sytuacjach oznacza się wewnątrzoponowy indeks przeciwciał przeciw Borrelia, obliczany z uwzględnieniem stężeń swoistych przeciwciał i albuminy lub całkowitej IgG. Sama dodatnia serologia surowicy nie dowodzi aktywnego zakażenia OUN.
+### 9.7. Pacjent z immunosupresją
 
-### 9.6. Neurosyfilis
+U osób z ciężką immunosupresją odpowiedź komórkowa może być słaba, a typowy profil PMR nieobecny. Zakres badań należy dostosować do rodzaju immunosupresji, ekspozycji, transplantacji, terapii biologicznej i lokalnej epidemiologii. Wskazane jest wczesne uzgodnienie badań z mikrobiologiem lub laboratorium referencyjnym.
 
-W zależności od obrazu klinicznego i serologii można oznaczać testy niekrętkowe i krętkowe w PMR. VDRL w PMR jest relatywnie swoisty, lecz jego czułość jest ograniczona. Ujemny wynik nie wyklucza wszystkich postaci neurosyfilis; wynik należy zestawić z badaniem neurologicznym, serologią krwi i parametrami PMR.
+### 9.8. Interpretacja wyniku ujemnego
 
-### 9.7. Zasady doboru badań mikrobiologicznych
+Ujemny wynik testu należy ocenić w kontekście:
+- czułości i swoistości metody;
+- czasu od początku objawów;
+- wcześniejszej terapii;
+- objętości i jakości materiału;
+- miejsca pobrania;
+- statusu immunologicznego;
+- prawdopodobieństwa przedtestowego.
 
-| Podejrzenie | Przykładowe badania |
-|---|---|
-| Bakteryjne zapalenie opon | Barwienie Grama, posiew, PCR lub panel molekularny |
-| HSV/VZV | PCR, a w wybranych sytuacjach indeks przeciwciał |
-| Enterowirusy | PCR |
-| Gruźlica OUN | PCR o odpowiedniej czułości, posiew, badania dodatkowe |
-| Kryptokokoza | Antygen kryptokokowy, mikroskopia i posiew |
-| Neuroborelioza | Indeks przeciwciał PMR/surowica |
-| Neurosyfilis | Testy krętkowe i niekrętkowe dobrane do sytuacji |
-| Zakażenie u osoby z immunosupresją | Diagnostyka rozszerzona według ekspozycji i obrazu klinicznego |
+Wynik ujemny nie może automatycznie przeważać nad silnym obrazem klinicznym.
 
----
+## 10. Krwawienie do PMR – analiza laboratoryjna i pułapki
 
-## 10. Krwawienie podpajęczynówkowe i nakłucie urazowe
+### 10.1. Powiązanie z rozdziałem klinicznym
 
-### 10.1. Problem diagnostyczny
+Kliniczny algorytm diagnostyki krwawienia podpajęczynówkowego, dobór TK i angiografii oraz decyzje o dalszym obrazowaniu przedstawiono w rozdziale 11.3. W niniejszej części omówiono wyłącznie laboratoryjne ograniczenia interpretacji erytrocytów i ksantochromii.
 
-Erytrocyty w PMR mogą pochodzić z krwawienia do przestrzeni podpajęczynówkowej albo z urazu naczynia podczas wkłucia. Sam spadek liczby erytrocytów w kolejnych probówkach nie pozwala bezpiecznie wykluczyć krwawienia podpajęczynówkowego.
+### 10.2. Erytrocyty w kolejnych probówkach
 
-### 10.2. Ksantochromia
+Erytrocyty mogą wynikać z krwawienia do przestrzeni podpajęczynówkowej lub z urazu naczynia podczas PL. Spadek liczby erytrocytów w kolejnych probówkach nie jest samodzielnym kryterium wykluczającym SAH. Wynik należy zestawić z czasem od początku objawów, obrazowaniem, wyglądem supernatantu i prawdopodobieństwem klinicznym.
 
-Ksantochromia oznacza żółtawe zabarwienie supernatantu, związane między innymi z obecnością bilirubiny powstałej w wyniku rozpadu erytrocytów w PMR. Jej wykrywanie zależy od czasu od krwawienia, metody laboratoryjnej i jakości próbki. W wybranych sytuacjach stosuje się ocenę spektrofotometryczną.
+### 10.3. Ksantochromia
 
-### 10.3. Ograniczenia korygowania liczby leukocytów
+Ksantochromia może powstawać w wyniku rozpadu erytrocytów i tworzenia bilirubiny w PMR. Jej wykrywanie zależy od czasu, metody i jakości próbki. Ocena wizualna jest mniej czuła i bardziej podatna na zakłócenia niż spektrofotometria. Na zabarwienie mogą wpływać także bilirubina, wysokie stężenie białka, leki i inne barwniki.
 
-W literaturze spotyka się przeliczniki szacujące liczbę leukocytów przypadających na określoną liczbę erytrocytów w nakłuciu urazowym. Są to przybliżenia, które mogą prowadzić do błędnego uspokojenia diagnostycznego. Nie wolno używać korekty jako samodzielnej metody wykluczenia zapalenia opon, krwawienia ani innej patologii.
+### 10.4. Ograniczenia progów liczbowych
 
-### 10.4. Integracja z neuroobrazowaniem
+Nie należy stosować pojedynczego progu erytrocytów ani uniwersalnego przelicznika leukocytów do rozstrzygnięcia, czy doszło do SAH. Kryteria zależą od metody, czasu pobrania i populacji, a korekty nakłucia urazowego mogą maskować prawdziwą pleocytozę.
 
-W przypadku piorunującego bólu głowy i podejrzenia krwawienia podpajęczynówkowego decyzja o dalszym postępowaniu zależy od czasu początku objawów, wyniku i jakości TK, badania neurologicznego, prawdopodobieństwa klinicznego oraz aktualnego protokołu. Ujemna TK wykonana we właściwym oknie czasowym u odpowiednio dobranego pacjenta może mieć wysoką wartość wykluczającą, ale nie należy uogólniać tej zasady na wszystkie sytuacje.
+### 10.5. Wniosek laboratoryjny
 
----
+Raport powinien zawierać liczbę erytrocytów, opis ksantochromii i zastosowaną metodę jej oceny. Interpretacja powinna być ostrożna i nie może zastępować klinicznego algorytmu opisanego w rozdziale 11.3.
 
 ## 11. Ocena bariery krew–PMR i syntezy immunoglobulin
 
@@ -631,7 +515,7 @@ Obniżenie Aβ42 w PMR może odzwierciedlać odkładanie amyloidu w mózgu. Stos
 
 W praktyce korzysta się z zestawów biomarkerów, np. Aβ42/Aβ40, p-tau/Aβ42 lub t-tau/Aβ42. Wynik powinien być interpretowany jako profil biologiczny, a nie jako pojedyncza liczba oderwana od obrazu klinicznego.
 
-W kryteriach Alzheimer's Association z 2024 r. określone biomarkery Core 1 mogą wspierać biologiczne rozpoznanie patologii choroby Alzheimera. Dokument jest ramą diagnostyczno-stagingową, a nie uniwersalnym algorytmem klinicznym dla każdego pacjenta. Stosowanie biomarkerów powinno odpowiadać wskazaniom, dostępności zwalidowanego testu i możliwości wykorzystania wyniku w decyzji klinicznej.
+W kryteriach Alzheimer's Association z 2024 r. określone biomarkery Core 1 mogą wspierać biologiczne rozpoznanie patologii choroby Alzheimera. Dokument jest ramą diagnostyczno-stagingową, a nie uniwersalnym algorytmem klinicznym dla każdego pacjenta. Stosowanie biomarkerów powinno odpowiadać wskazaniom, dostępności zwalidowanego testu i możliwości wykorzystania wyniku w decyzji klinicznej. W USA 16 maja 2025 r. FDA dopuściła do obrotu pierwszy test krwi wspierający diagnostykę patologii amyloidowej u objawowych dorosłych w wieku co najmniej 55 lat. Nie oznacza to automatycznej dostępności ani takiego samego statusu regulacyjnego w Polsce i Unii Europejskiej. Test krwi nie jest samodzielnym badaniem przesiewowym ani zamiennikiem pełnej oceny klinicznej.
 
 ### 14.5. Neurofilamenty lekkie – NfL
 
@@ -753,48 +637,33 @@ Krew może wpływać na liczbę komórek, białko, glukozę, markery immunologic
 
 ---
 
-## 18. Czerwone flagi i bezpieczeństwo pacjenta
+## 18. Bezpieczeństwo pobrania i monitorowanie powikłań
 
-### 18.1. Objawy wymagające pilnej oceny przed PL
+### 18.1. Odniesienie do kwalifikacji klinicznej
 
-- szybko narastające zaburzenia świadomości;
-- nowe ogniskowe objawy neurologiczne;
-- nieprawidłowa reakcja źrenic;
-- objawy wgłobienia lub istotnego wzrostu ciśnienia śródczaszkowego;
-- nowe napady padaczkowe lub stan padaczkowy;
-- niestabilność oddechowa lub krążeniowa;
-- wstrząs;
-- rozległa lub szybko szerząca się plamica w podejrzeniu zakażenia meningokokowego;
-- podejrzenie skazy krwotocznej;
-- zakażenie skóry w miejscu wkłucia.
+Objawy alarmowe przed PL, takie jak niestabilność, nowe deficyty ogniskowe, nieprawidłowe źrenice, znaczne zaburzenia świadomości, podejrzenie efektu masy i skaza krwotoczna, zostały opisane w rozdziale 11.6. Ich ponowne wymienianie nie zastępuje kwalifikacji przez uprawniony zespół. Najważniejszą zasadą jest niewykonywanie procedury, jeżeli ryzyko nie zostało wyjaśnione lub pacjent wymaga najpierw stabilizacji.
 
-### 18.2. Powikłania punkcji lędźwiowej
+### 18.2. Powikłania wymagające pilnej reakcji
 
-| Powikłanie | Objawy | Postępowanie ogólne |
-|---|---|---|
-| Popunkcyjny ból głowy | Ból nasilający się w pozycji pionowej, łagodniejący na leżąco | Ocena kliniczna, leczenie objawowe, konsultacja przy utrzymywaniu się |
-| Krwiak kanału kręgowego | Nowy ból pleców, deficyt ruchowy lub czuciowy, zaburzenia zwieraczy | Natychmiastowa pilna diagnostyka i konsultacja neurochirurgiczna |
-| Zakażenie | Gorączka, ból, objawy oponowe lub miejscowe | Pilna ocena i diagnostyka |
-| Uszkodzenie korzenia | Promieniujący ból lub parestezje | Przerwanie manipulacji, ocena i dokumentacja |
-| Krwawienie | Narastający ból, objawy neurologiczne lub niestabilność | Pilna ocena |
-| Wyciek PMR | Uporczywy ból ortostatyczny lub wyciek z miejsca wkłucia | Ocena lekarska i dalsze postępowanie |
-
-### 18.3. Objawy po zabiegu wymagające pilnego kontaktu
-
-Pacjent powinien pilnie zgłosić:
-- silny lub narastający ból głowy, zwłaszcza z objawami neurologicznymi;
-- gorączkę i sztywność karku;
-- nowy niedowład, drętwienie lub zaburzenia chodu;
+Po PL pilnej oceny wymagają:
+- nowy niedowład, zaburzenia czucia lub postępujące zaburzenia chodu;
+- silny ból pleców z objawami korzeniowymi;
 - zaburzenia oddawania moczu lub stolca;
-- silny ból pleców z promieniowaniem;
-- utratę przytomności lub drgawki;
-- krwawienie lub wyciek z miejsca wkłucia.
+- gorączka, narastający ból miejscowy lub objawy zakażenia;
+- zaburzenia świadomości, drgawki lub nowe objawy ogniskowe;
+- krwawienie albo utrzymujący się wyciek PMR.
 
-### 18.4. Popunkcyjny ból głowy
+Nowy deficyt neurologiczny po PL wymaga pilnego wykluczenia krwiaka kanału kręgowego i innych powikłań uciskowych.
 
-Typowo pojawia się w ciągu kilku dni po nakłuciu opony i nasila w pozycji pionowej. W diagnostyce różnicowej należy uwzględnić inne przyczyny bólu głowy, w tym krwawienie, zakrzepicę zatok żylnych, zapalenie opon i samoistne zaburzenia ciśnienia PMR. Utrzymujące się ciężkie dolegliwości mogą wymagać konsultacji anestezjologicznej i rozważenia łaty z krwi własnej zgodnie z wytycznymi.
+### 18.3. Popunkcyjny ból głowy
 
----
+Typowy ból popunkcyjny nasila się po przyjęciu pozycji pionowej i łagodnieje w pozycji leżącej. Należy jednak różnicować go z innymi przyczynami bólu głowy, zwłaszcza gdy występują objawy ogniskowe, gorączka, zaburzenia świadomości, nietypowy przebieg lub brak poprawy.
+
+Profilaktyka obejmuje właściwy dobór igły atraumatycznej, ograniczenie liczby prób i prawidłową technikę. Rutynowe długotrwałe leżenie ani przymusowe przyjmowanie dużych ilości płynów nie są skuteczną, uniwersalną profilaktyką. Utrzymujące się ciężkie dolegliwości mogą wymagać konsultacji anestezjologicznej i rozważenia łaty z krwi własnej zgodnie z wytycznymi.
+
+### 18.4. Informacja dla pacjenta
+
+Pacjent powinien otrzymać jasne zalecenia dotyczące objawów alarmowych, sposobu kontaktu z placówką i planu dalszego postępowania. Informacja musi być dostosowana do stanu poznawczego, języka, wieku i możliwości uzyskania pomocy.
 
 ## 19. Dokumentacja badania i wyniku
 
@@ -1209,8 +1078,8 @@ Pacjent ma podostre zaburzenia pamięci, napady padaczkowe i objawy psychiatrycz
 19. Abboud H, Probasco JC, Irani S, et al. Autoimmune encephalitis: proposed best practice recommendations for diagnosis and acute management. *J Neurol Neurosurg Psychiatry.* 2021;92:757–768.  
     https://doi.org/10.1136/jnnp-2020-325300
 
-20. Positive cerebrospinal fluid in the 2024 McDonald criteria for multiple sclerosis. *Multiple Sclerosis and Related Disorders / review resource.* 2025.  
-    https://pmc.ncbi.nlm.nih.gov/articles/PMC12571584/
+20. Deisenhammer F, Hegen H, Arrambide G, et al. Positive cerebrospinal fluid in the 2024 McDonald criteria for multiple sclerosis. *EBioMedicine.* 2025;120:105905.  
+    https://doi.org/10.1016/j.ebiom.2025.105905
 
 ### Biomarkery neurodegeneracji
 
@@ -1220,8 +1089,8 @@ Pacjent ma podostre zaburzenia pamięci, napady padaczkowe i objawy psychiatrycz
 22. Teunissen CE, Otto M, Engelborghs S, et al. White paper by the Society for CSF Analysis and Clinical Neurochemistry on the pre-analytical phase for cerebrospinal fluid. *Alzheimers Dement.* 2014.  
     https://doi.org/10.1016/j.jalz.2013.10.018
 
-23. Hansson O, Seibyl J, Stomrud E, et al. CSF biomarkers of Alzheimer's disease: current status and future directions. *Alzheimers Dement.* 2022.  
-    https://doi.org/10.1002/alz.12556
+23. Teunissen CE, Otto M, Engelborghs S, et al. White paper by the Society for CSF Analysis and Clinical Neurochemistry: Overcoming barriers in biomarker development and clinical translation. *Alzheimers Res Ther.* 2018;10:30.  
+    https://doi.org/10.1186/s13195-018-0359-x
 
 24. Vanderstichele H, Bibl M, Engelborghs S, et al. Standardization of preanalytical aspects of cerebrospinal fluid biomarker testing for Alzheimer's disease diagnosis. *Alzheimers Dement.* 2012;8:65–73.  
     https://doi.org/10.1016/j.jalz.2011.07.004
@@ -1232,7 +1101,7 @@ Pacjent ma podostre zaburzenia pamięci, napady padaczkowe i objawy psychiatrycz
 26. Koleske JP, Pan S, Meehan T, et al. Time-of-day and age-related patterns in cerebrospinal fluid glucose and protein. *Fluids Barriers CNS.* 2025;22:102.  
     https://doi.org/10.1186/s12987-025-00686-1
 
-27. Kappa Free Light Chain for Diagnosis and Neurofilament Light Chain for Prognosis in Autoimmune Encephalitis. *Neurology: Neuroimmunology & Neuroinflammation.* 2026.  
+27. Konen FF, Bucak E, Bachhuber F, et al. Kappa Free Light Chain for Diagnosis and Neurofilament Light Chain for Prognosis in Autoimmune Encephalitis. *Neurol Neuroimmunol Neuroinflamm.* 2026;13(5):e200630.  
     https://doi.org/10.1212/NXI.0000000000200630
 
 28. Neurofilament light chain levels in neuronal surface antibody-associated autoimmune encephalitis: a systematic review and meta-analysis. *PubMed record.* 2025.  
@@ -1246,8 +1115,8 @@ Pacjent ma podostre zaburzenia pamięci, napady padaczkowe i objawy psychiatrycz
 30. Merck Manual Professional Edition. **How to Do Lumbar Puncture.**  
     https://www.merckmanuals.com/en-ca/professional/neurologic-disorders/how-to-do-lumbar-puncture/how-to-do-lumbar-puncture
 
-31. National Library of Medicine. **Cerebrospinal Fluid Analysis – StatPearls.**  
-    https://www.ncbi.nlm.nih.gov/books/NBK541023/
+31. Margetis K, Baker S. **Physiology, Cerebral Spinal Fluid.** StatPearls [Internet]. Updated 9 August 2025.  
+    https://www.ncbi.nlm.nih.gov/books/NBK519007/
 
 32. International Society for Neurochemistry. **Resources and educational materials.**  
     https://www.neurochemistry.org/
