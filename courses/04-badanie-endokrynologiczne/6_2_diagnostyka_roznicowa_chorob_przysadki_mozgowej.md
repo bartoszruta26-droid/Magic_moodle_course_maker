@@ -92,7 +92,7 @@ Nie zawsze można rozdzielić uszkodzenie podwzgórza i przysadki wyłącznie na
 
 ### 2.4. Schemat lokalizacji
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A[Objawy i odchylenie hormonalne] --> B[Potwierdzenie wyniku i warunków pobrania]
     B --> C[Ocena hormonu przysadkowego oraz obwodowego]
@@ -104,7 +104,7 @@ flowchart TD
     H --> I[Badania ukierunkowane i MRI przysadki, gdy wskazane]
     I --> J[Ocena zespołu specjalistycznego]
     F --> J
-\`\`\`
+```
 
 ---
 
@@ -229,7 +229,7 @@ Umiarkowane podwyższenie PRL u osoby z dużą zmianą nie przesądza o prolacti
 
 ### 4.7. Algorytm diagnostyczny hiperprolaktynemii
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A[Podwyższona PRL] --> B[Weryfikacja jednostek, zakresu i warunków pobrania]
     B --> C[Powtórzenie oznaczenia, jeśli wynik nieoczekiwany]
@@ -244,7 +244,7 @@ flowchart TD
     J -->|Nie| L[Ocena prolactinoma, efektu uszypułowania i innych zmian]
     K --> L
     L --> M[Ocena pozostałych osi i konsultacja specjalistyczna]
-\`\`\`
+```
 
 ### 4.8. Prolactinoma a inne guzy
 
@@ -599,7 +599,7 @@ Konsensus SVIN z 2026 r. standaryzuje wskazania, pobieranie próbek, obsługę m
 
 ### 11.7. Schemat różnicowania
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A[Podejrzenie zespołu Cushinga] --> B[Wykluczenie ekspozycji na steroidy]
     B --> C[Testy potwierdzające hiperkortyzolizm]
@@ -615,7 +615,7 @@ flowchart TD
     K -->|Nie| M[BIPSS/IPSS w ośrodku referencyjnym]
     M --> N[Różnicowanie źródła przysadkowego i ektopowego]
     E --> O[Kontrola endokrynologiczna]
-\`\`\`
+```
 
 ---
 
@@ -936,7 +936,7 @@ Formalna perymetria jest wskazana, gdy zmiana przylega do nerwów wzrokowych lub
 
 ## 19. Zintegrowany algorytm diagnostyki chorób przysadki
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A[Objawy, odchylenie hormonalne lub zmiana w MRI] --> B{Czy występują objawy alarmowe?}
     B -->|Tak| C[Pilna ocena szpitalna i konsultacja specjalistyczna]
@@ -954,7 +954,7 @@ flowchart TD
     L --> M[Ocena pola widzenia, jeśli wskazana]
     M --> N[Zespół endokrynologiczno-neurochirurgiczno-radiologiczny]
     N --> O[Plan dalszej diagnostyki, kontroli i dokumentacji]
-\`\`\`
+```
 
 ### 19.1. Minimalny zestaw pytań przy nowej zmianie przysadki
 
