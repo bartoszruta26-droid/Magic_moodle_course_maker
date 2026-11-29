@@ -9,7 +9,7 @@ Współczesna diagnostyka PMR obejmuje trzy uzupełniające się poziomy:
 2. **Analizę podstawową i immunologiczną** – ocenę bariery krew–PMR, syntezy wewnątrzoponowej immunoglobulin, prążków oligoklonalnych i wybranych markerów zapalenia.
 3. **Analizę specjalistyczną** – oznaczanie przeciwciał neuronalnych, biomarkerów neurodegeneracji, markerów uszkodzenia aksonów, badań cytologicznych, cytometrii przepływowej oraz testów ukierunkowanych na określone patogeny.
 
-Wynik laboratoryjny nie jest samodzielnym rozpoznaniem. Musi być interpretowany łącznie z obrazem klinicznym, badaniem neurologicznym, neuroobrazowaniem, czasem pobrania, leczeniem zastosowanym przed pobraniem oraz jakością materiału. Prawidłowy wynik pojedynczego parametru nie wyklucza wszystkich chorób OUN, a nieprawidłowość może mieć więcej niż jedną przyczynę.
+Wynik laboratoryjny nie jest samodzielnym rozpoznaniem. Musi być interpretowany łącznie z obrazem klinicznym, badaniem neurologicznym, neuroobrazowaniem, czasem pobrania, leczeniem zastosowanym przed pobraniem oraz jakością materiału. Prawidłowy wynik pojedynczego parametru nie wyklucza wszystkich chorób OUN, a nieprawidłowość może mieć więcej niż jedną przyczynę. Rozdział uzupełnia kliniczne ścieżki neuroinfekcji opisane w 11.6 oraz diagnostykę krwawienia podpajęczynówkowego z 11.3; koncentruje się na analizie laboratoryjnej, biomarkerach, jakości materiału i pułapkach interpretacyjnych.
 
 > **Zasada bezpieczeństwa:** punkcja lędźwiowa jest procedurą inwazyjną. Może ją wykonywać wyłącznie osoba z odpowiednimi kwalifikacjami, w warunkach zapewniających aseptykę, monitorowanie i możliwość leczenia powikłań. W podejrzeniu bakteryjnego zapalenia opon mózgowo-rdzeniowych pobranie PMR nie może opóźniać pilnego leczenia przeciwdrobnoustrojowego ani stabilizacji pacjenta.
 
@@ -163,9 +163,9 @@ Pacjent powinien znać cel, korzyści, ryzyka i możliwe alternatywy. Procedurę
 
 ## 6. Pobranie, alokacja i obieg próbek
 
-### 6.1. Zasady ogólne
+### 6.1. Zasady ogólne i skrócony przebieg
 
-Pobranie i technikę PL należy prowadzić według procedury placówki opisanej w rozdziale 11.6. Z perspektywy diagnostyki laboratoryjnej kluczowe są: właściwa identyfikacja, dobór probówek, uzgodniona objętość, ograniczenie zanieczyszczenia krwią, szybki transport i zachowanie warunków wymaganych dla danego analitu.
+Pobranie i szczegółową technikę PL należy prowadzić według procedury placówki opisanej w rozdziale 11.6. Skrócony porządek obejmuje: potwierdzenie wskazania i tożsamości, ocenę przeciwwskazań, wyjaśnienie i zgodę, przygotowanie aseptyczne, bezpieczne uzyskanie dostępu przez uprawnioną osobę, ewentualny pomiar ciśnienia otwarcia, pobranie i oznaczenie próbek, a następnie ocenę pacjenta i dokumentację. Z perspektywy diagnostyki laboratoryjnej kluczowe są: właściwa identyfikacja, dobór probówek, uzgodniona objętość, ograniczenie zanieczyszczenia krwią, szybki transport i zachowanie warunków wymaganych dla danego analitu.
 
 ### 6.2. Alokacja materiału
 
@@ -249,7 +249,7 @@ Wygląd nie jest wystarczający do rozpoznania ani wykluczenia krwawienia czy za
 |---|---:|---|
 | Leukocyty | 0–5 komórek/µl | Wiek, metoda i laboratorium mają znaczenie |
 | Erytrocyty | zwykle brak | Obecność wymaga wyjaśnienia |
-| Białko całkowite | orientacyjnie 0,15–0,45 g/l | Górna granica wzrasta z wiekiem; konieczne zakresy lokalne |
+| Białko całkowite | tradycyjnie około 0,15–0,45 g/l u młodszych dorosłych | Nie jest to uniwersalna granica; po 50. r.ż. zakres górny może przekraczać 0,60 g/l; stosować przedziały zależne od wieku i laboratorium |
 | Glukoza PMR | zwykle około 60–70% glukozy krwi | Najlepiej interpretować z równoczesną glikemią |
 | Stosunek glukozy PMR/krew | często około 0,5–0,8 | Wartości zależą od czasu pobrania i stanu metabolicznego |
 | Mleczany | najczęściej około 1,2–2,4 mmol/l | Zakres zależy od metody i laboratorium |
@@ -276,7 +276,7 @@ Wzrost białka może występować w:
 - zaburzeniach przepływu PMR;
 - uszkodzeniu bariery krew–PMR.
 
-Białko należy interpretować w kontekście wieku. U osoby starszej górna granica może być wyższa niż u młodego dorosłego. Samo niewielkie podwyższenie nie jest dowodem określonej choroby.
+Białko należy interpretować w kontekście wieku. Systematyczny przegląd badań referencyjnych wykazał, że klasyczna granica 0,45 g/l może być zbyt niska dla części dorosłych, a górna granica w badaniach o wysokiej jakości przekraczała 0,60 g/l po 50. roku życia. Samo niewielkie podwyższenie nie jest dowodem określonej choroby; należy stosować zakres zwalidowany dla wieku i metody laboratorium.
 
 ### 8.5. Glukoza i stosunek PMR/krew
 
@@ -1086,8 +1086,8 @@ Pacjent ma podostre zaburzenia pamięci, napady padaczkowe i objawy psychiatrycz
 21. Jack CR Jr, Andrews JS, Beach TG, et al. Revised criteria for diagnosis and staging of Alzheimer's disease: Alzheimer's Association Workgroup. *Alzheimers Dement.* 2024;20:5143–5169.  
     https://doi.org/10.1002/alz.13859
 
-22. Teunissen CE, Otto M, Engelborghs S, et al. White paper by the Society for CSF Analysis and Clinical Neurochemistry on the pre-analytical phase for cerebrospinal fluid. *Alzheimers Dement.* 2014.  
-    https://doi.org/10.1016/j.jalz.2013.10.018
+22. Teunissen CE, Tumani H, Engelborghs S, Mollenhauer B. Biobanking of CSF: international standardization to optimize biomarker development. *Clin Biochem.* 2014;47(4–5):288–292.  
+    https://doi.org/10.1016/j.clinbiochem.2013.12.024
 
 23. Teunissen CE, Otto M, Engelborghs S, et al. White paper by the Society for CSF Analysis and Clinical Neurochemistry: Overcoming barriers in biomarker development and clinical translation. *Alzheimers Res Ther.* 2018;10:30.  
     https://doi.org/10.1186/s13195-018-0359-x
@@ -1120,6 +1120,9 @@ Pacjent ma podostre zaburzenia pamięci, napady padaczkowe i objawy psychiatrycz
 
 32. International Society for Neurochemistry. **Resources and educational materials.**  
     https://www.neurochemistry.org/
+
+33. Breiner A, Moher D, Brooks J, et al. Adult CSF total protein upper reference limits should be age-partitioned and significantly higher than 0.45 g/L: a systematic review. *J Neurol.* 2019;266:616–624.  
+    https://doi.org/10.1007/s00415-018-09174-z
 
 ---
 
