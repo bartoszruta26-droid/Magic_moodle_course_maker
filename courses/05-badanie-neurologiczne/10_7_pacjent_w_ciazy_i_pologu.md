@@ -1062,7 +1062,7 @@ Poniższe źródła dobrano z uwzględnieniem wytycznych krajowych i międzynaro
     https://www.neurology.org/doi/full/10.1212/WNL.0000000000214483
 
 26. **European Society of Cardiology.** 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy. Dokument przydatny w ocenie współistniejących powikłań sercowo-naczyniowych i nadciśnieniowych.  
-    https://ptkardio.pl/resources/data/wytyczne/5/wytyczne_esc_2025_dotyczace_postepowania_w_chorobach ukladu_krazenia_w_ciazy.pdf
+    https://ptkardio.pl/resources/data/wytyczne/5/wytyczne_esc_2025_dotyczace_postepowania_w_chorobach_ukladu_krazenia_w_ciazy.pdf
 
 27. **National Library of Medicine – StatPearls.** Postpartum Headache. Aktualizowany przegląd różnicowania i czerwonych flag.  
     https://www.ncbi.nlm.nih.gov/books/NBK537101/
