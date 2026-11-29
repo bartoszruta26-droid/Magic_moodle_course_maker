@@ -1371,8 +1371,8 @@ Poniższe źródła dobrano z uwzględnieniem wytycznych metodologicznych, organ
 15. Tautan AM, Andrei AG, Smeralda CL, Vatti G, Rossi S, Ionescu B. Unsupervised learning from EEG data for epilepsy: A systematic literature review. Artif Intell Med. 2025;162:103095. [https://doi.org/10.1016/j.artmed.2025.103095](https://doi.org/10.1016/j.artmed.2025.103095)
 16. Franco A, Russo M, Amboni M, Ponsiglione AM, Di Filippo F, Romano M, et al. The Role of Deep Learning and Gait Analysis in Parkinson’s Disease: A Systematic Review. Sensors. 2024;24(18):5957. [https://doi.org/10.3390/s24185957](https://doi.org/10.3390/s24185957)
 17. Hossain MA, Traini E, Amenta F. Machine Learning Applications for Diagnosing Parkinson’s Disease via Speech, Language, and Voice Changes: A Systematic Review. Inventions. 2025;10(4):48. [https://doi.org/10.3390/inventions10040048](https://doi.org/10.3390/inventions10040048)
-18. De Rosa AP, Benedetto M, Tagliaferri S, Bardozzo F, D’Ambrosio A, Bisecco A, et al. Consensus of algorithms for lesion segmentation in brain MRI studies of multiple sclerosis. Sci Rep. 2024;14:21348. [https://doi.org/10.1038/s41598-024-71879-7](https://doi.org/10.1038/s41598-024-71879-7)
-19. Gait assessment using wearable technologies in neurological disorders: a rapid umbrella review. J Neuroeng Rehabil / source journal record. 2025. [https://doi.org/10.1080/17582024.2025.2560775](https://doi.org/10.1080/17582024.2025.2560775)
+18. De Rosa AP, Benedetto M, Tagliaferri S, Bardozzo F, D’Ambrosio A, Bisecco A, et al. Consensus of algorithms for lesion segmentation in brain MRI studies of multiple sclerosis. Sci Rep. 2024;14:21348. [https://doi.org/10.1038/s41598-024-72649-9](https://doi.org/10.1038/s41598-024-71879-7)
+19. Gait assessment using wearable technologies in neurological disorders: a rapid umbrella review. 2025. [https://doi.org/10.1080/17582024.2025.2560775](https://doi.org/10.1080/17582024.2025.2560775)
 
 ### 32.4. Prawo i regulacje Unii Europejskiej
 
