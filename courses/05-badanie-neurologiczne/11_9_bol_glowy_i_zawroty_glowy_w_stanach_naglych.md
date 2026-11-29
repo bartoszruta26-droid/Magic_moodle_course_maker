@@ -1204,7 +1204,7 @@ Poniższe źródła stanowią podstawę merytoryczną rozdziału. Zalecenia nale
 10. American College of Radiology. **ACR Appropriateness Criteria: Headache – 2022 Update.** J Am Coll Radiol. 2023;20(5 Suppl):S70–S93.  
     https://doi.org/10.1016/j.jacr.2023.02.018
 
-11. Anburajan G, Kattah J, Wang Z, Mantokoudis G, Newman-Toker DE, Tarnutzer AA, et al. **Impact of Clinician Training Background and Stroke Location on Bedside Diagnostic Test Accuracy in the Acute Vestibular Syndrome – A Meta-Analysis.** Ann Neurol. 2023.  
+11. Tarnutzer AA, Gold DR, Wang Z, Robinson KA, Kattah JC, Mantokoudis G, Saber Tehrani AS, Zee DS, Edlow JA, Newman-Toker DE. **Impact of Clinician Training Background and Stroke Location on Bedside Diagnostic Test Accuracy in the Acute Vestibular Syndrome – A Meta-Analysis.** Ann Neurol. 2023;94:295–308.  
     https://doi.org/10.1002/ana.26661
 
 12. Strupp M, Kim JS, Murofushi T, Straumann D, Jen JC, Rosengren S, et al. **Acute unilateral vestibulopathy/vestibular neuritis: Diagnostic criteria.** J Vestib Res. 2022;32(5):389–406.  
@@ -1229,8 +1229,8 @@ Poniższe źródła stanowią podstawę merytoryczną rozdziału. Zalecenia nale
 18. American Heart Association. **Diagnosis and Management of Cerebral Venous Thrombosis – Top Things to Know.** Professional Heart Daily; 2024.  
     https://professional.heart.org/en/science-news/diagnosis-and-management-of-cerebral-venous-thrombosis/top-things-to-know
 
-19. Bárány Society. **Acute unilateral vestibulopathy/vestibular neuritis: Diagnostic criteria – consensus document.**  
-    https://pmc.ncbi.nlm.nih.gov/articles/PMC9661346/
+19. International Headache Society. **Headache attributed to reversible cerebral vasoconstriction syndrome (RCVS).** ICHD-3, section 6.7.3.  
+    https://ichd-3.org/6-headache-attributed-to-cranial-or-cervical-vascular-disorder/6-7-headache-attributed-to-other-acute-intracranial-arterial-disorder/6-7-3-headache-attributed-to-reversible-cerebral-vasoconstriction-syndrome-rcvs/
 
 20. Johns Hopkins Medicine. **Headaches: Imaging Appropriateness Criteria.**  
     https://www.hopkinsmedicine.org/imaging/provider-information/order-wisely/headache
