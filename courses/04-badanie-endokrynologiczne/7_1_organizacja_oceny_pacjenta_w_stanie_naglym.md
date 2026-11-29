@@ -173,7 +173,7 @@ Nie należy odkładać wezwania pomocy ani czynności ratujących życie w celu 
 
 ABCDE porządkuje ocenę, ale nie jest sztywną sekwencją zakazującą równoległych czynności. Jeżeli podczas oceny B pacjent nagle traci przytomność, zespół wraca do A i D, uruchamia odpowiedni algorytm oraz ponownie ocenia całość. Jeżeli problem w jednym obszarze bezpośrednio zagraża życiu, należy go rozwiązać lub rozpocząć właściwą interwencję przed przejściem dalej.
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A["Bezpieczeństwo miejsca i pierwsze wrażenie"] --> B["Wezwanie pomocy / aktywacja zespołu"]
     B --> C["A – drożność dróg oddechowych"]
@@ -187,7 +187,7 @@ flowchart TD
     J -- "Nie" --> B
     J -- "Tak, ale wymaga diagnostyki" --> K["Diagnostyka przyczynowa i plan poziomu opieki"]
     K --> L["Ustrukturyzowane przekazanie i dokumentacja"]
-\`\`\`
+```
 
 ### 3.1. A – Airway: drożność dróg oddechowych
 
@@ -455,7 +455,7 @@ Najbezpieczniejszy model to dwutorowa ocena:
 
 Nie należy czekać na pełne rozpoznanie etiologiczne, aby uruchomić pomoc. Jednocześnie nie należy zakładać, że każda nieprawidłowa glikemia lub historia choroby endokrynnej wyjaśnia pogorszenie.
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A["Nagłe pogorszenie stanu pacjenta"] --> B["ABCDE i ocena zagrożenia życia"]
     B --> C{"Niestabilność lub czerwona flaga?"}
@@ -469,7 +469,7 @@ flowchart TD
     H --> I
     I --> J["Ponowna ocena ABCDE i odpowiedzi na interwencje"]
     J --> K["Decyzja o poziomie opieki i przekazanie"]
-\`\`\`
+```
 
 ### 6.2. Pytania różnicujące w pierwszej ocenie
 
