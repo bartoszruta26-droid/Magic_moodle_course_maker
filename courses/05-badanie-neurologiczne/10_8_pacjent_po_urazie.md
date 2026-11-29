@@ -474,9 +474,9 @@ Wyniki nieprawidłowe, na które wpływa choroba lub uraz niezwiązany z rdzenie
 | Stopień | Znaczenie |
 |---|---|
 | AIS A | Uszkodzenie całkowite: brak funkcji czuciowej i ruchowej w segmentach krzyżowych S4–S5 |
-| AIS B | Uszkodzenie czuciowo niecałkowite: zachowane czucie poniżej poziomu neurologicznego, w tym w S4–S5, bez zachowania funkcji ruchowej spełniającej kryteria uszkodzenia ruchowo niecałkowitego |
-| AIS C | Uszkodzenie ruchowo niecałkowite; mniej niż połowa kluczowych funkcji mięśniowych poniżej NLI ma siłę co najmniej 3 |
-| AIS D | Uszkodzenie ruchowo niecałkowite; co najmniej połowa kluczowych funkcji mięśniowych poniżej NLI ma siłę co najmniej 3 |
+| AIS B | Uszkodzenie czuciowo niecałkowite: zachowane czucie, ale nie funkcja ruchowa poniżej poziomu neurologicznego, obejmujące S4–S5 (dotyk lekki lub ukłucie w S4–S5 albo DAP), oraz brak zachowanej funkcji ruchowej ponad trzy segmenty poniżej poziomu ruchowego po żadnej ze stron |
+| AIS C | Uszkodzenie ruchowo niecałkowite: obecny VAC albo oszczędzenie czuciowe S4–S5/DAP z zachowaniem funkcji ruchowej ponad trzy poziomy poniżej ipsilateralnego poziomu ruchowego; mniej niż połowa kluczowych funkcji mięśniowych poniżej NLI ma siłę co najmniej 3 |
+| AIS D | Uszkodzenie ruchowo niecałkowite spełniające kryteria AIS C, przy czym co najmniej połowa kluczowych funkcji mięśniowych poniżej pojedynczego NLI ma siłę co najmniej 3 |
 | AIS E | Prawidłowy wynik ISNCSCI u osoby z wcześniej udokumentowanym uszkodzeniem rdzenia, która odzyskała prawidłowe funkcje |
 
 **Oszczędzenie krzyżowe** oznacza zachowanie czucia lub funkcji ruchowej w najniższych segmentach krzyżowych. Ocena obejmuje czucie dotyku lekkiego i ukłucia w S4–S5, DAP oraz VAC. Brak oszczędzenia krzyżowego jest podstawą klasyfikacji uszkodzenia jako całkowitego w rozumieniu AIS, ale nie oznacza anatomicznego przecięcia całego rdzenia.
@@ -695,7 +695,7 @@ Zalecenia AO Spine/Praxis sugerują utrzymywanie MAP w zakresie z dolną granic�
 
 ### 10.6. Ograniczenia badania i prognozowania
 
-- GCS jest zależny od wielu czynników poz neurologicznych.
+- GCS jest zależny od wielu czynników pozaneurologicznych.
 - Prawidłowa TK nie wyklucza wstrząśnienia, rozlanego uszkodzenia aksonalnego ani wszystkich uszkodzeń rdzenia.
 - Wczesny brak odruchów może być związany ze wstrząsem rdzeniowym.
 - Deficyt może być maskowany przez ból, złamanie, sedację i uraz nerwu obwodowego.
