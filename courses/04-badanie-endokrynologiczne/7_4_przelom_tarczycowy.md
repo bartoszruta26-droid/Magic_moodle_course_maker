@@ -1298,7 +1298,7 @@ Poniższe źródła dobrano z uwzględnieniem aktualności, rangi organizacji na
 
 2. Kopp PA, Giordani I, Feldt-Rasmussen U, Forget-Renaud A. Approach to the patient with thyroid storm. *The Journal of Clinical Endocrinology & Metabolism*. 2026;111(5):1484–1494. doi:10.1210/clinem/dgag054. https://academic.oup.com/jcem/article/111/5/1484/8467124
 
-3. Satoh T, Isozaki O, Suzuki A, Wakino S, Iburi T, Tsuboi K, Kanamoto N, Hizuka N, Saito Y, Takamoto S, Hanafusa T, Teramoto A, Yoshino G, Nakamura H, Nagai H, Sugawara A, Okamura K, Kuroda T, Oki Y, Kihara M, Noh JY, Itoh H, Sasano H, Watanabe T, Yoshimura Noh J, Hashimoto K, Miyauchi A, Kobayashi H, Miyazaki S, Miyake N, Sugino K, Shimatsu A. 2016 Guidelines for the management of thyroid storm from The Japan Thyroid Association and Japan Endocrine Society (First edition). *Endocrine Journal*. 2016;63(12):1025–1064. doi:10.1507/endocrj.EJ16-0336. https://www.jstage.jst.go.jp/article/endocrj/advpub/0/advpub_EJ16-0336/_article
+3. Satoh T, Isozaki O, Suzuki A, Wakino S, Iburi T, Tsuboi K, Kanamoto N, Otani H, Furukawa Y, Teramukai S, Akamizu T. 2016 Guidelines for the management of thyroid storm from The Japan Thyroid Association and Japan Endocrine Society (First edition). *Endocrine Journal*. 2016;63(12):1025–1064. doi:10.1507/endocrj.EJ16-0336. https://www.jstage.jst.go.jp/article/endocrj/advpub/0/advpub_EJ16-0336/_article
 
 4. Ross DS, Burch HB, Cooper DS, Greenlee MC, Laurberg P, Maia AL, Rivkees SA, Samuels M, Sosa JA, Stan MN, Walter MA, Bahn RS. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. *Thyroid*. 2016;26(10):1343–1421. doi:10.1089/thy.2016.0229. https://pubmed.ncbi.nlm.nih.gov/27521067/
 
@@ -1316,7 +1316,7 @@ Poniższe źródła dobrano z uwzględnieniem aktualności, rangi organizacji na
 
 11. Bourcier S, Coutrot M, Kimmoun A, et al. Thyroid storm in the ICU: a retrospective multicenter study. *Critical Care Medicine*. 2020;48(1):83–90. doi:10.1097/CCM.0000000000004078.
 
-12. Thyroid storm in pregnancy: a review. *Endocrine*. 2024. https://link.springer.com/article/10.1186/s13044-024-00190-y
+12. Vadini V, Vasistha P, Shalit A, et al. Thyroid storm in pregnancy: a review. *Thyroid Research*. 2024;17:2. doi:10.1186/s13044-024-00190-y. https://link.springer.com/article/10.1186/s13044-024-00190-y
 
 13. Society for Endocrinology. Endocrine Emergency Guidance: Thyroid and thyrotoxic emergencies. Materiały edukacyjne i aktualizacje należy sprawdzać na stronie organizacji: https://www.endocrinology.org/
 
