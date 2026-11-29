@@ -742,7 +742,7 @@ Jeżeli pacjent nie odzyskuje kontaktu w oczekiwanym czasie, stan się pogarsza 
 
 Poniższy schemat ma charakter dydaktyczny. Nie zastępuje lokalnego algorytmu ratunkowego i nie jest instrukcją samodzielnego ordynowania leków.
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A["Napad drgawkowy lub podejrzenie napadu"] --> B["Zabezpiecz miejsce, mierz czas, wezwij pomoc"]
     B --> C["ABCDE, monitorowanie, glikemia, dostęp naczyniowy"]
@@ -760,7 +760,7 @@ flowchart TD
     I --> N["Dokumentacja i plan dalszej opieki"]
     E --> N
     M --> N
-\`\`\`
+```
 
 ### 15.1. Oś czasu postępowania w obustronnym stanie toniczno-klonicznym
 
