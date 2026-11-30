@@ -471,7 +471,7 @@ Magnez w surowicy nie jest doskonałym wskaźnikiem całkowitych zasobów ustroj
 
 Różne sole magnezu różnią się zawartością pierwiastka i tolerancją przewodu pokarmowego. Na etykiecie należy szukać ilości magnezu elementarnego, a nie wyłącznie masy całej soli.
 
-EFSA ustaliła górny tolerowany poziom 250 mg na dobę dla magnezu z łatwo dysocjujących soli stosowanych w suplementach i dodawanych do żywności lub wody; magnez naturalnie obecny w żywności nie jest wliczany do tej wartości. Amerykański NIH ODS podaje odmienny limit 350 mg na dobę dla magnezu z suplementów i leków u dorosłych. Różnica wynika z odmiennych ocen i zakresów przyjętych przez instytucje. Nie należy łączyć tych wartości ani traktować ich jako dawki leczniczej.
+Scientific Committee on Food (SCF) Komisji Europejskiej ustalił w 2001 r. górny tolerowany poziom 250 mg na dobę dla magnezu z łatwo dysocjujących soli stosowanych w suplementach i dodawanych do żywności lub wody; magnez naturalnie obecny w żywności nie jest wliczany do tej wartości. Wartość ta jest przywoływana w późniejszych opracowaniach europejskich, ale jej pierwotnym źródłem jest opinia SCF, a nie nowa ocena EFSA. Amerykański NIH ODS podaje odmienny limit 350 mg na dobę dla magnezu z suplementów i leków u dorosłych. Różnica wynika z odmiennych ocen i zakresów przyjętych przez instytucje. Nie należy łączyć tych wartości ani traktować ich jako dawki leczniczej.
 
 Przy upośledzonej funkcji nerek nawet dawki zwykle tolerowane przez zdrową osobę mogą prowadzić do kumulacji. Wysokie dawki doustne często powodują biegunkę, a ciężka hipermagnezemia może wywołać hipotensję, osłabienie odruchów, zaburzenia oddychania i rytmu serca.
 
@@ -542,7 +542,7 @@ Poniższa tabela przedstawia wybrane górne poziomy tolerowanego spożycia dla d
 | Witamina D | 100 µg/dobę (4000 IU) | Łączne spożycie ze wszystkich źródeł; nie jest dawką terapeutyczną |
 | Witamina B6 | 12,5 mg/dobę | EFSA obniżyła UL w 2023 r.; nadmiar może powodować neuropatię |
 | Kwas foliowy | 1000 µg/dobę | Dotyczy określonych form folianów dodawanych do żywności i suplementów; nie jest limitem naturalnych folianów w zwykłej żywności |
-| Magnez | 250 mg/dobę | Dotyczy łatwo dysocjujących soli z suplementów i źródeł dodanych, nie magnezu naturalnie obecnego w żywności |
+| Magnez | 250 mg/dobę (SCF 2001) | Dotyczy łatwo dysocjujących soli z suplementów i źródeł dodanych, nie magnezu naturalnie obecnego w żywności |
 | Żelazo | 40 mg/dobę – bezpieczny poziom spożycia | EFSA określa go jako safe level, a nie klasyczny UL; nie jest to dawka leczenia niedokrwistości |
 | Omega-3 | Brak jednego UL dla wszystkich kwasów | Brak UL nie oznacza braku ryzyka przy wysokich dawkach |
 
@@ -914,7 +914,7 @@ Nie należy powtarzać badań wyłącznie po to, aby uzyskać „ładniejszy wyn
 
 Poniższy schemat przedstawia kolejność myślenia, a nie automatyczny algorytm zlecania badań lub przepisywania suplementów.
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A["Objaw neurologiczny lub czynnik ryzyka niedoboru"] --> B{"Czy występują czerwone flagi?"}
     B -->|Tak| C["Pilna pomoc i diagnostyka przyczyny"]
@@ -931,7 +931,7 @@ flowchart TD
     M -->|Tak| N["Kontynuacja lub zakończenie według wskazań"]
     M -->|Nie| O["Weryfikacja rozpoznania, wchłaniania, adherencji i interakcji"]
     O --> G
-\`\`\`
+```
 
 ### 19.1. Schemat skrócony
 
@@ -1197,11 +1197,11 @@ Rzetelna opieka wymaga uczciwego przedstawiania zarówno możliwości, jak i ogr
 26. European Commission. **Food supplements – European Union food law and consumer information.**  
     https://food.ec.europa.eu/food-safety/labelling-and-nutrition/food-supplements_en
 
-27. World Health Organization. **Guideline: Fortification of food-grade salt with iodine for the prevention and control of iodine deficiency disorders.** Materiał ogólny dotyczący polityki żywieniowej i profilaktyki niedoborów.  
-    https://www.who.int/publications/i/item/9789241507929
+27. EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA). **Scientific opinion on the tolerable upper intake level for folate.** EFSA Journal. 2023;21(11):8353. Aktualizacja/amendment: 21 listopada 2024 r.  
+    https://doi.org/10.2903/j.efsa.2023.8353
 
-28. European Food Safety Authority. **Tolerable upper intake levels for vitamins and minerals.**  
-    https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values
+28. EFSA Scientific Committee. **Guidance for establishing and applying tolerable upper intake levels for vitamins and essential minerals.** EFSA Journal. 2022.  
+    https://doi.org/10.2903/j.efsa.2022.e200102
 
 29. National Institute for Health and Care Excellence. **Epilepsies in children, young people and adults. NICE guideline NG217.**  
     https://www.nice.org.uk/guidance/ng217
@@ -1214,6 +1214,9 @@ Rzetelna opieka wymaga uczciwego przedstawiania zarówno możliwości, jak i ogr
 
 32. U.S. Food and Drug Administration. **Dietary Supplements.**  
     https://www.fda.gov/food/dietary-supplements
+
+33. European Commission, Scientific Committee on Food. **Opinion on the Tolerable Upper Intake Level of Magnesium.** 26 September 2001.  
+    https://food.ec.europa.eu/system/files/2020-12/sci-com_scf_out105_en.pdf
 
 ### 24.1. Materiały uzupełniające dla uczestnika
 
