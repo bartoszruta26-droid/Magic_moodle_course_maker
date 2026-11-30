@@ -300,6 +300,8 @@ Według karty informacyjnej WHO z 19 grudnia 2025 r., odnoszącej się do danych
 - udar był trzecią główną przyczyną zgonu i niepełnosprawności na świecie;
 - szacowane ryzyko wystąpienia udaru w ciągu życia wynosi około 1 na 4 dorosłych. [4]
 
+World Stroke Organization oszacowała, że 87,2% zgonów i 89,4% DALY związanych z udarem przypadało na kraje o niskich i niższych średnich dochodach. Roczny globalny koszt udaru oszacowano na ponad 890 mld dolarów amerykańskich, czyli około 0,66% światowego produktu krajowego brutto. Są to wartości modelowe i ekonomiczne, zależne od przyjętej metody wyceny kosztów bezpośrednich i pośrednich. [5]
+
 W analizie GBD 2021 udar był największym pojedynczym wkładem do globalnego obciążenia neurologicznego i pozostawał wśród głównych przyczyn DALY w 19 z 21 regionów GBD. [1]
 
 ### 6.2. Typy udaru
@@ -1219,13 +1221,13 @@ Ministerstwo dysponuje danymi o dużej liczbie DALY, ale brakuje mu danych o cza
 2. World Health Organization. *Global status report on neurology*. Geneva: WHO; 2025. ISBN 978-92-4-011613-9. [Publikacja WHO](https://www.who.int/publications/i/item/9789240116139).
 3. World Health Organization. 11 million lives lost each year: urgent action needed on neurological care. 14 October 2025. [Komunikat WHO](https://www.who.int/news/item/14-10-2025-11-million-lives-lost-each-year-urgent-action-needed-on-neurological-care).
 4. World Health Organization. Stroke. Fact sheet. 19 December 2025. [WHO – Stroke](https://www.who.int/news-room/fact-sheets/detail/stroke).
-5. Feigin VL, Brainin M, Norrving B, Martins S, Sacco RL, Hacke W, Fisher M, Pandian J, Lindsay P. World Stroke Organization: Global Stroke Fact Sheet 2025. *Int J Stroke*. 2025. [Publikacja](https://journals.sagepub.com/doi/full/10.1177/17474930241308142).
+5. Valery L Feigin, Michael Brainin, Bo Norrving, Sheila O Martins, Jeyaraj Pandian, Patrice Lindsay, Maria F Grupper, Ilari Rautalin, et al. World Stroke Organization: Global Stroke Fact Sheet 2025. *Int J Stroke*. 2025;20(2):132–144. DOI: [10.1177/17474930241308142](https://doi.org/10.1177/17474930241308142). [Pełny tekst](https://journals.sagepub.com/doi/full/10.1177/17474930241308142).
 6. World Health Organization. Epilepsy. Fact sheet. 7 February 2024. [WHO – Epilepsy](https://www.who.int/news-room/fact-sheets/detail/epilepsy).
 7. World Health Organization. Dementia. Fact sheet. 26 October 2026. [WHO – Dementia](https://www.who.int/news-room/fact-sheets/detail/dementia).
 8. World Health Organization. *Risk reduction of cognitive decline and dementia: WHO guidelines. Second edition*. Geneva: WHO; 2026. [Publikacja WHO](https://www.who.int/publications-detail-redirect/9789240123557).
 9. World Health Organization. New WHO guidelines: up to 45% of dementia risk could be prevented or delayed. 15 July 2026. [Komunikat WHO](https://www.who.int/news/item/15-07-2026-new-who-guidelines--up-to-45--of-dementia-risk-could-be-prevented-or-delayed).
 10. World Health Organization. Parkinson disease. Fact sheet. [WHO – Parkinson disease](https://www.who.int/en/news-room/fact-sheets/detail/parkinson-disease).
-11. Dorsey ER, Elbaz A, Nichols E, Abbasi N, Abd-Allah F, Abdelalim A, et al. Projections for prevalence of Parkinson’s disease and its driving factors in 195 countries and territories to 2050: modelling study of Global Burden of Disease Study 2021. *BMJ*. 2025;388:e080952. DOI: [10.1136/bmj-2024-080952](https://doi.org/10.1136/bmj-2024-080952). [Pełny tekst BMJ](https://www.bmj.com/content/388/bmj-2024-080952).
+11. Dongning Su, Yusha Cui, Chengzhang He, Peng Yin, Ruhai Bai, Jinqiao Zhu, Joyce S T Lam, Junjiao Zhang, Rui Yan, Xiaoqing Zheng, Jiayi Wu, Dong Zhao, Anxin Wang, Maigeng Zhou, Tao Feng. Projections for prevalence of Parkinson’s disease and its driving factors in 195 countries and territories to 2050: modelling study of Global Burden of Disease Study 2021. *BMJ*. 2025;388:e080952. DOI: [10.1136/bmj-2024-080952](https://doi.org/10.1136/bmj-2024-080952). [Pełny tekst BMJ](https://www.bmj.com/content/388/bmj-2024-080952).
 12. World Health Organization. *WHO guidelines on meningitis diagnosis, treatment and care*. Geneva: WHO; 2025. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK614833/).
 13. Narodowy Fundusz Zdrowia. Profilaktyka udaru mózgu – Środa z Profilaktyką w OW NFZ. 29 października 2024. [NFZ](https://www.nfz.gov.pl/aktualnosci/aktualnosci-oddzialow/profilaktyka-udaru-mozgu-sroda-z-profilaktyka-w-ow-nfz,632.html).
 14. Najwyższa Izba Kontroli. Osoby starsze z chorobami neurodegeneracyjnymi wciąż bez kompleksowej opieki. 21 maja 2026. [NIK](https://www.nik.gov.pl/aktualnosci/sprawy-spoleczne/osoby-starsze-z-chorobami-neurodegeneracyjnymi-wciaz-bez-kompleksowej-opieki.html).
@@ -1233,7 +1235,7 @@ Ministerstwo dysponuje danymi o dużej liczbie DALY, ale brakuje mu danych o cza
 16. World Health Organization. *Intersectoral global action plan on epilepsy and other neurological disorders 2022–2031: implementation toolkit*. Geneva: WHO; 2024. [Narzędziownik WHO](https://www.who.int/publications/i/item/9789240096356).
 17. World Health Organization. WHO calls for better access to medicines to reduce vast treatment gap for neurological disorders. 22 July 2024. [Komunikat WHO](https://www.who.int/news/item/22-07-2024-who-calls-for-better-access-to-medicines-to-reduce-vast-treatment-gap-for-neurological-disorders).
 18. World Health Organization. Defeating meningitis by 2030: a global road map. [WHO](https://www.who.int/initiatives/defeating-meningitis-by-2030).
-19. Livingston G, Huntley J, Liu KY, Costafreda SG, Selbæk G, Alladi S, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404(10452):572–628. DOI: [10.1016/S0140-6736(24)01296-0](https://doi.org/10.1016/S0140-6736(24)01296-0).
+19. Gill Livingston, Jonathan Huntley, Kathy Y Liu, Sergi G Costafreda, Geir Selbæk, Suvarna Alladi, David Ames, Sube Banerjee, Alistair Burns, Carol Brayne, Nick C Fox, Cleusa P Ferri, Laura N Gitlin, Robert Howard, Helen C Kales, Mika Kivimäki, Eric B Larson, Noeline Nakasujja, Kenneth Rockwood, Quincy Samus, Kokoro Shirai, Archana Singh-Manoux, Lon S Schneider, Sebastian Walsh, Yao Yao, Andrew Sommerlad, Naaheed Mukadam. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404(10452):572–628. DOI: [10.1016/S0140-6736(24)01296-0](https://doi.org/10.1016/S0140-6736(24)01296-0).
 20. Institute for Health Metrics and Evaluation. Global Burden of Disease Results Tool. [GBD Results](https://vizhub.healthdata.org/gbd-results/).
 
 ### Materiały uzupełniające
