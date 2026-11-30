@@ -583,7 +583,7 @@ Należy rozróżniać trening funkcjonalny o określonym celu od metod reklamowa
 
 ### 13.2. Schemat Mermaid
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A["Pacjent zgłasza zainteresowanie metodą komplementarną"] --> B{"Czy występują objawy alarmowe?"}
     B -- "Tak" --> C["Pilna diagnostyka lub pomoc ratunkowa"]
@@ -601,7 +601,7 @@ flowchart TD
     M --> N{"Czy cel osiągnięto bez nieakceptowalnej szkody?"}
     N -- "Tak" --> O["Kontynuacja lub planowe zakończenie"]
     N -- "Nie" --> P["Przerwanie, ponowna ocena i modyfikacja planu"]
-\`\`\`
+```
 
 ### 13.3. Schemat ASCII
 
