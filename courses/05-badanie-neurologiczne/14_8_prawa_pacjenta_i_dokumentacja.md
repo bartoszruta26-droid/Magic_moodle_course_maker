@@ -328,7 +328,7 @@ Po śmierci pacjenta dokumentacja może być udostępniana:
 - osobie, która w chwili zgonu była jego przedstawicielem ustawowym;
 - osobie bliskiej, chyba że udostępnieniu sprzeciwiła się inna osoba bliska lub pacjent sprzeciwił się temu za życia.
 
-W razie sporu między osobami bliskimi o dostęp do dokumentacji zgodę może wyrazić sąd w postępowaniu nieprocesowym. Osoba wykonująca zawód medyczny może zwrócić się do sądu również wtedy, gdy ma uzasadnione wątpliwości, czy osoba żądająca dostępu albo sprzeciwiająca się udostępnieniu jest osobą bliską.
+W razie sporu między osobami bliskimi o dostęp do dokumentacji zgodę może wyrazić sąd w postępowaniu nieprocesowym. Jeżeli sprzeciw złożył sam pacjent za życia, sąd może zezwolić na udostępnienie tylko w przypadkach wskazanych w art. 26 ust. 2b: gdy jest to niezbędne do dochodzenia odszkodowania lub zadośćuczynienia z tytułu śmierci pacjenta albo dla ochrony życia lub zdrowia osoby bliskiej. Osoba wykonująca zawód medyczny może zwrócić się do sądu również wtedy, gdy ma uzasadnione wątpliwości, czy osoba żądająca dostępu albo sprzeciwiająca się udostępnieniu jest osobą bliską.
 
 **Przykład:** po śmierci pacjenta z chorobą neurodegeneracyjną o dokumentację występuje jego dorosłe dziecko. W dokumentacji znajduje się sprzeciw pacjenta złożony za życia. Nie wolno automatycznie wydać całej dokumentacji na podstawie samego aktu urodzenia. Należy sprawdzić przesłanki ustawowe i ewentualną drogę sądową.
 
