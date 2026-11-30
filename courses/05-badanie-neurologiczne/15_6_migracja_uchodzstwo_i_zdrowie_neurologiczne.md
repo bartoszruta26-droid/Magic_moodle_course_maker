@@ -1041,7 +1041,7 @@ W sytuacji zagrożenia należy uruchomić odpowiednią ścieżkę ratunkową, oc
 
 ## 20. Algorytm postępowania
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A["Pierwszy kontakt z pacjentem"] --> B["Ocena ABCDE i parametrów życiowych"]
     B --> C{"Stan nagły lub czerwone flagi?"}
@@ -1056,7 +1056,7 @@ flowchart TD
     K --> L["Dokumentacja, skierowanie i koordynacja"]
     F --> K
     L --> M["Potwierdzenie przyjęcia i kontroli"]
-\`\`\`
+```
 
 ## 21. Przypadki kliniczne
 
