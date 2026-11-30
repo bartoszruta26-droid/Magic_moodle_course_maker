@@ -375,7 +375,7 @@ Nie wolno zwiększać czasu ani mocy tylko dlatego, że pacjent nie odczuwa ciep
 
 **Stwardnienie rozsiane, urazy rdzenia i inne choroby.** Dowody kliniczne są ograniczone i nie uzasadniają rutynowego stosowania w celu modyfikowania przebiegu choroby.
 
-Przegląd z 2026 r. opisuje obiecujące mechanizmy i różnice między drogami podania, ale wskazuje również na niespójność translacji klinicznej. Należy uwzględniać konflikty interesów i nie traktować przeglądu jako dowodu skuteczności dla każdego urządzenia.
+Przegląd z 2026 r. opisuje obiecujące mechanizmy i różnice między drogami podania, ale wskazuje również na niespójność translacji klinicznej. Jeden ze współautorów deklaruje afiliację przy PBM Healing International, co należy uwzględnić w krytycznej ocenie możliwego konfliktu interesów. Nie należy traktować tego przeglądu jako dowodu skuteczności dla każdego urządzenia.
 
 ### 6.8. Przeciwwskazania i środki ostrożności PBM
 
@@ -1486,7 +1486,7 @@ Bibliografię opracowano w stylu Vancouver. Źródła obejmują przeglądy syste
 22. Adjunctive hyperbaric oxygen therapy for post-stroke cognitive impairment: a systematic review and meta-analysis of randomized controlled trials. Front Neurol. 2026. doi: [10.3389/fneur.2026.1982226](https://doi.org/10.3389/fneur.2026.1982226).
 23. National Institute for Health and Care Excellence. Repetitive transcranial magnetic stimulation for depression. HealthTech guidance HTG396. [https://www.nice.org.uk/guidance/htg396](https://www.nice.org.uk/guidance/htg396).
 24. Transcranial direct current stimulation in psychiatry: what psychiatrists need to know. [https://pmc.ncbi.nlm.nih.gov/articles/PMC6493146/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6493146/).
-25. U.S. Food and Drug Administration. Hyperbaric oxygen therapy: get the facts. [https://www.fda.gov/consumers/consumer-updates/hyperbaric-oxygen-therapy-get-facts](https://www.fda.gov/consumers/consumer-updates/hyperbaric-oxygen-therapy-get-facts).
+25. U.S. Food and Drug Administration. Hyperbaric oxygen therapy: get the facts. [https://content.govdelivery.com/accounts/USFDA/bulletins/2e9bfc7](https://content.govdelivery.com/accounts/USFDA/bulletins/2e9bfc7).
 
 ---
 
