@@ -207,7 +207,7 @@ Ważne jest rozróżnienie formalnej zgody od etycznego udziału dziecka w decyz
 
 ### 4.5. Pacjent dorosły, który nie może świadomie wyrazić zgody
 
-W odniesieniu do lekarza art. 32 ustawy o zawodach lekarza i lekarza dentysty reguluje między innymi zgodę przedstawiciela ustawowego, udział opiekuna faktycznego przy samym badaniu oraz konieczność uzyskania zezwolenia sądu opiekuńczego w określonych sytuacjach przed dalszymi świadczeniami. Ustawa przewiduje również szczególne zasady dla osoby całkowicie ubezwłasnowolnionej, która może z rozeznaniem wypowiedzieć opinię w sprawie badania.
+W odniesieniu do lekarza art. 32 ustawy o zawodach lekarza i lekarza dentysty reguluje między innymi zgodę przedstawiciela ustawowego, udział opiekuna faktycznego przy samym badaniu oraz konieczność uzyskania zezwolenia sądu opiekuńczego w określonych sytuacjach przed dalszymi świadczeniami. Zgodnie z art. 32 ust. 4, w przypadku osoby całkowicie ubezwłasnowolnionej zgodę wyraża przedstawiciel ustawowy, ale jeżeli osoba ta potrafi z rozeznaniem wypowiedzieć opinię w sprawie badania, konieczne jest ponadto uzyskanie jej zgody. Art. 32 ust. 6 przewiduje też szczególny tryb w razie sprzeciwu małoletniego, który ukończył 16 lat, osoby ubezwłasnowolnionej lub pacjenta z chorobą psychiczną albo niepełnosprawnością intelektualną, jeżeli dysponuje on dostatecznym rozeznaniem. W takich sytuacjach nie wolno samodzielnie pomijać sprzeciwu; należy zastosować przepisy o zezwoleniu sądu opiekuńczego i właściwe regulacje dotyczące konkretnego świadczenia.
 
 Nie wolno przyjmować, że małżonek, dorosłe dziecko, rodzeństwo lub inna osoba bliska automatycznie staje się przedstawicielem ustawowym dorosłego pacjenta. Należy zweryfikować podstawę reprezentacji i zakres uprawnienia.
 
