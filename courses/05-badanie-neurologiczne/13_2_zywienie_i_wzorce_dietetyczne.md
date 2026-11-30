@@ -1008,7 +1008,7 @@ Ocena żywienia musi uwzględniać wszystkie równoległe mechanizmy.
 
 ## 21. Bibliografia i źródła
 
-1. Cederholm T, Jensen GL, Correia MITD, Gonzalez MC, Fukushima R, Higashiguchi T, et al. GLIM consensus approach to diagnosis of malnutrition: A 5-year update. JPEN J Parenter Enteral Nutr. 2025;49(4):414–427. DOI: [10.1002/jpen.2756](https://doi.org/10.1002/jpen.2756).
+1. Jensen GL, Cederholm T, Correia MITD, Gonzalez MC, Fukushima R, Pisprasert V, et al. GLIM consensus approach to diagnosis of malnutrition: A 5-year update. JPEN J Parenter Enteral Nutr. 2025;49(4):414–427. DOI: [10.1002/jpen.2756](https://doi.org/10.1002/jpen.2756).
 2. Cederholm T, Barazzoni R, Austin P, Ballmer P, Biolo G, Bischoff SC, et al. ESPEN guidelines on definitions and terminology of clinical nutrition. Clin Nutr. 2017;36(1):49–64. DOI: [10.1016/j.clnu.2016.09.004](https://doi.org/10.1016/j.clnu.2016.09.004).
 3. Burgos R, Bretón I, Cereda E, Desport JC, Dziewas R, Genton L, et al. ESPEN guideline clinical nutrition in neurology. Clin Nutr. 2018;37(1):354–396. DOI: [10.1016/j.clnu.2017.09.003](https://doi.org/10.1016/j.clnu.2017.09.003). [Pełny tekst i zalecenia](https://www.espen.org/files/ESPEN-Guidelines/ESPEN-guideline_clinical_nutrition_in_neurology.pdf).
 4. Volkert D, Beck AM, Cederholm T, Cruz-Jentoft A, Goisser S, Hooper L, et al. ESPEN practical guideline: Clinical nutrition and hydration in geriatrics. Clin Nutr. 2022;41(4):958–989. DOI: [10.1016/j.clnu.2022.01.024](https://doi.org/10.1016/j.clnu.2022.01.024).
