@@ -506,7 +506,7 @@ Zakres karty obejmuje m.in.:
 - znane wyniki lub informacje o badaniach;
 - identyfikator karty.
 
-Karta pacjenta jest dokumentem podsumowującym wybrane dane, a nie pełnym odwzorowaniem całej dokumentacji. Brak informacji w karcie nie zawsze oznacza, że dana choroba, alergia lub procedura nie występowała. Może oznaczać, że dane nie są dostępne, nie zostały potwierdzone albo nie zostały uwzględnione w danym zakresie.
+Karta pacjenta została włączona do ustawowego katalogu elektronicznej dokumentacji medycznej w ustawie o systemie informacji w ochronie zdrowia. Jest dokumentem podsumowującym wybrane dane, a nie pełnym odwzorowaniem całej dokumentacji. Brak informacji w karcie nie zawsze oznacza, że dana choroba, alergia lub procedura nie występowała. Może oznaczać, że dane nie są dostępne, nie zostały potwierdzone albo nie zostały uwzględnione w danym zakresie.
 
 Przekazanie karty pacjenta do innego państwa UE lub EFTA w ramach transgranicznej opieki zdrowotnej wymaga zgody pacjenta za pośrednictwem Internetowego Konta Pacjenta, zgodnie z przepisami. Treść karty w języku polskim jest rozstrzygająca w razie stwierdzenia niezgodności z tłumaczeniem.
 
