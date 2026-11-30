@@ -1213,7 +1213,7 @@ Poniższe źródła dobrano z uwzględnieniem regulatorów, instytucji państwow
 26. **Kiliś-Pstrusińska K, Wiela-Hojeńska A.** Nephrotoxicity of Herbal Products in Europe—A Review of an Underestimated Problem. International Journal of Molecular Sciences. 2021;22(8):4132.  
     https://doi.org/10.3390/ijms22084132
 
-27. **Hatfield J, Saad S, Housewright C.** Dietary supplements and bleeding. Baylor University Medical Center Proceedings. 2022.  
+27. **Jess Hatfield, Saadeddine Saad, Chad Housewright.** Dietary supplements and bleeding. Baylor University Medical Center Proceedings. 2022.  
     https://doi.org/10.1080/08998280.2022.2121575
 
 28. **European Medicines Agency.** Implementation of the pharmacovigilance legislation.  
