@@ -192,7 +192,7 @@ Zaleca się zasadę minimalizacji: rejestrować tylko te dane, które mogą odpo
 
 ### 5.1. Czas trwania snu – zalecenia i indywidualizacja
 
-Wspólny konsensus American Academy of Sleep Medicine i Sleep Research Society wskazuje, że dorośli powinni regularnie spać co najmniej 7 godzin na dobę dla utrzymania zdrowia [3]. Nie oznacza to, że każda osoba potrzebuje identycznej liczby godzin. Potrzeby zależą od wieku, stanu zdrowia, obciążenia, rytmu dobowego i indywidualnej zmienności.
+Wspólny konsensus American Academy of Sleep Medicine i Sleep Research Society wskazuje, że dorośli powinni regularnie spać co najmniej 7 godzin na dobę dla utrzymania zdrowia [3]. Zestawienie National Institutes of Health podaje zakresy zależne od wieku i podkreśla, że potrzeby snu zmieniają się w cyklu życia [25]. Nie oznacza to, że każda osoba potrzebuje identycznej liczby godzin. Potrzeby zależą od wieku, stanu zdrowia, obciążenia, rytmu dobowego i indywidualnej zmienności.
 
 W praktyce należy oceniać nie tylko czas snu, lecz także jego regularność, jakość, ciągłość, senność dzienną i wpływ na funkcjonowanie. Dłuższy sen może być uzasadniony u osób młodych, w okresie rekonwalescencji lub podczas choroby. Nadmierna senność może jednak wskazywać na zaburzenie snu, działanie leków albo chorobę ogólnoustrojową.
 
@@ -248,7 +248,7 @@ Wymagają oceny klinicznej między innymi:
 - znacznie przesunięta lub nieregularna pora snu;
 - nagłe pojawienie się nietypowych epizodów ruchowych, utraty kontaktu lub splątania w nocy.
 
-Dzienniczek i aktygrafia mogą wspierać ocenę wybranych zaburzeń, ale nie zastępują badań wskazanych przez specjalistę. Wytyczne AASM opisują określone zastosowania aktygrafii w ocenie bezsenności, zaburzeń rytmu okołodobowego i niewystarczającej ilości snu; nie zalecają jej zamiast EMG w rozpoznawaniu okresowych ruchów kończyn podczas snu [5].
+Dzienniczek i aktygrafia mogą wspierać ocenę wybranych zaburzeń, ale nie zastępują badań wskazanych przez specjalistę. Wytyczne AASM opisują określone zastosowania aktygrafii w ocenie bezsenności, zaburzeń rytmu okołodobowego i niewystarczającej ilości snu; nie zalecają jej zamiast EMG w rozpoznawaniu okresowych ruchów kończyn podczas snu [5]. Przegląd systematyczny dotyczący klasyfikowania faz snu na podstawie aktygrafii dodatkowo uzasadnia ostrożność w traktowaniu takich szacunków jako równoważnych zapisowi polisomnograficznemu [24].
 
 ---
 
@@ -260,7 +260,7 @@ Monitorowanie aktywności powinno odpowiadać na pytanie, czy pacjent podejmuje 
 
 ### 6.2. Zalecenia populacyjne WHO
 
-Wytyczne WHO z 2020 r. zalecają dorosłym, w tym wielu osobom z chorobami przewlekłymi i niepełnosprawnością, dążenie do 150–300 minut tygodniowo aktywności aerobowej o umiarkowanej intensywności albo 75–150 minut aktywności intensywnej, lub równoważnej kombinacji, oraz ćwiczenia wzmacniające główne grupy mięśni co najmniej 2 dni w tygodniu [1]. Zalecenia podkreślają również ograniczanie zachowań sedenteryjnych i zastępowanie ich ruchem o dowolnej intensywności, stosownie do możliwości.
+Wytyczne WHO z 2020 r. zalecają dorosłym, w tym wielu osobom z chorobami przewlekłymi i niepełnosprawnością, dążenie do 150–300 minut tygodniowo aktywności aerobowej o umiarkowanej intensywności albo 75–150 minut aktywności intensywnej, lub równoważnej kombinacji, oraz ćwiczenia wzmacniające główne grupy mięśni co najmniej 2 dni w tygodniu [1]. Aktualna karta informacyjna WHO podkreśla także znaczenie ograniczania zachowań sedenteryjnych i uwzględniania aktywności osób z niepełnosprawnościami [2]. Zalecenia podkreślają również ograniczanie zachowań sedenteryjnych i zastępowanie ich ruchem o dowolnej intensywności, stosownie do możliwości.
 
 Wartości te są zaleceniami dla zdrowia populacyjnego, a nie automatycznym celem dla każdej osoby z chorobą neurologiczną. U pacjentów z ciężkim niedowładem, niestabilnością autonomiczną, zaostrzeniem choroby, bólem, niewydolnością krążenia lub wysokim ryzykiem upadku plan musi być indywidualny. Nawet niewielka aktywność może przynosić korzyści, jeśli jest bezpieczna i dostosowana.
 
@@ -268,7 +268,7 @@ Wartości te są zaleceniami dla zdrowia populacyjnego, a nie automatycznym cele
 
 Liczba kroków jest wskaźnikiem przybliżonym. Nie istnieje uniwersalny próg 10 000 kroków, który byłby konieczny dla każdej osoby. Algorytmy mogą niedoszacowywać kroki przy wolnym chodzie, krótkim kroku, korzystaniu z balkonika, chodzika lub wózka, ograniczonym ruchu ramienia, drżeniu i zamrożeniu chodu. Mogą również zaliczać ruchy niezwiązane z chodzeniem jako aktywność.
 
-W rehabilitacji należy łączyć liczbę kroków z obserwacją chodu, testami funkcjonalnymi, dystansem, prędkością, czasem aktywności, poziomem pomocy i liczbą upadków. Wzrost liczby kroków nie zawsze oznacza poprawę bezpieczeństwa lub jakości chodu.
+W rehabilitacji należy łączyć liczbę kroków z obserwacją chodu, testami funkcjonalnymi, dystansem, prędkością, czasem aktywności, poziomem pomocy i liczbą upadków. Przeglądy urządzeń ubieralnych wskazują, że trafność szacowania kroków, tętna i wydatku energetycznego zależy od urządzenia i warunków pomiaru; szacowanie wydatku energetycznego bywa szczególnie niedokładne [23]. Wzrost liczby kroków nie zawsze oznacza poprawę bezpieczeństwa lub jakości chodu.
 
 ### 6.4. Intensywność aktywności
 
@@ -765,7 +765,7 @@ U osób z zaburzeniami poznawczymi należy uwzględnić zdolność do podejmowan
 
 ### 16.2. Dane o zdrowiu
 
-Dane ujawniające stan zdrowia należą do szczególnych kategorii danych osobowych w rozumieniu art. 9 RODO [22]. Ich przetwarzanie wymaga odpowiedniej podstawy prawnej i zabezpieczeń. Należy ograniczać zakres zbieranych informacji, dostęp, czas przechowywania i możliwość identyfikacji, zgodnie z zasadami obowiązującymi w danej placówce.
+Dane ujawniające stan zdrowia należą do szczególnych kategorii danych osobowych w rozumieniu art. 9 RODO [12,22]. Ich przetwarzanie wymaga odpowiedniej podstawy prawnej i zabezpieczeń. Należy ograniczać zakres zbieranych informacji, dostęp, czas przechowywania i możliwość identyfikacji, zgodnie z zasadami obowiązującymi w danej placówce.
 
 ### 16.3. Bezpieczeństwo cyfrowe
 
