@@ -1303,7 +1303,7 @@ Dobra praktyka łączy ochronę pacjenta przed szkodą z poszanowaniem jego auto
 
 1. Rzeczpospolita Polska. Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta. Tekst jednolity: Dz.U. 2024 poz. 581, z późniejszymi zmianami. ELI. Dostęp: https://eli.gov.pl/api/acts/DU/2024/581/text.html
 2. Rzeczpospolita Polska. Ustawa z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty. Aktualny tekst jednolity i zmiany należy weryfikować w ELI; tekst jednolity Dz.U. 2026 poz. 37. ELI: https://eli.gov.pl/eli/DU/2026/37/ogl
-3. Rzeczpospolita Polska. Ustawa z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy. Tekst jednolity Dz.U. 2026 poz. 236. ELI: https://eli.gov.pl/eli/DU/1964/59/ogl
+3. Rzeczpospolita Polska. Ustawa z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy. Tekst jednolity Dz.U. 2026 poz. 236. ELI: https://eli.gov.pl/eli/DU/2026/236/ogl
 4. Rzecznik Praw Pacjenta. Prawo do wyrażenia zgody – pacjent małoletni. Gov.pl. https://www.gov.pl/web/rpp/prawo-do-wyrazenia-zgody-pacjent-maloletni2
 5. Rzecznik Praw Pacjenta. Prawa pacjenta – informacje i materiały edukacyjne. https://www.gov.pl/web/rpp
 6. Rzeczpospolita Polska. Ustawa z dnia 19 sierpnia 1994 r. o ochronie zdrowia psychicznego. ELI: https://eli.gov.pl/api/acts/DU/1994/535/text.html
@@ -1328,15 +1328,15 @@ Dobra praktyka łączy ochronę pacjenta przed szkodą z poszanowaniem jego auto
 
 ### 25.4. Afazja i komunikacja wspomagająca
 
-19. Communication strategies to support decision-making by persons with aphasia: a scoping review. International Journal of Language & Communication Disorders. 2023;58(6):1955–1976. DOI: https://doi.org/10.1111/1460-6984.12925
+19. Alexandra M. Stipinovich, Kerstin Tönsing, Shakila Dada. Communication strategies to support decision-making by persons with aphasia: a scoping review. International Journal of Language & Communication Disorders. 2023;58(6):1955–1976. DOI: https://doi.org/10.1111/1460-6984.12925
 20. American Speech-Language-Hearing Association. Aphasia – Practice Portal. https://www.asha.org/practice-portal/clinical-topics/aphasia/
 21. American Speech-Language-Hearing Association. Augmentative and Alternative Communication – Practice Portal. https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/
 22. Stroke Association. Aphasia and communication support. https://www.stroke.org.uk/
 
 ### 25.5. Narzędzia i ocena poznawcza
 
-23. Nasreddine Ziad S., Phillips Natalie A., Bédirian Valérie, Charbonneau Simon, Whitehead Victor, Collin Isabelle, Cummings Jeffrey L., Chertkow Howard. The Montreal Cognitive Assessment, MoCA: a brief screening tool for mild cognitive impairment. Journal of the American Geriatrics Society. 2005;53(4):695–699. DOI: https://doi.org/10.1111/j.1532-5415.2005.53221.x
-24. MacArthur Competence Assessment Tool for Treatment (MacCAT-T). Informacje o narzędziu i jego zastosowaniu: https://www.macarthurcompetenceassessment.com/
+23. Ziad S. Nasreddine, Natalie A. Phillips, Valérie Bédirian, Simon Charbonneau, Victor Whitehead, Isabelle Collin, Jeffrey L. Cummings, Howard Chertkow. The Montreal Cognitive Assessment, MoCA: a brief screening tool for mild cognitive impairment. Journal of the American Geriatrics Society. 2005;53(4):695–699. DOI: https://doi.org/10.1111/j.1532-5415.2005.53221.x
+24. Thomas Grisso, Paul S. Appelbaum. Using the MacArthur Competence Assessment Tool–Treatment. In: Assessing Competence to Consent to Treatment: A Guide for Physicians and Other Health Professionals. Oxford University Press; 1998. p. 101–126. DOI: https://doi.org/10.1093/oso/9780195103724.003.0006
 25. 4AT. Rapid clinical test for delirium. https://www.the4at.com/
 26. Confusion Assessment Method (CAM). Informacje o narzędziu i szkoleniach: https://www.hospitalelderlifeprogram.org/
 
