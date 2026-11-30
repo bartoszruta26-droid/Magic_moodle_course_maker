@@ -1,4 +1,4 @@
-# 14.6. Etyka badań naukowych i nowych technologii w neurologii
+# 14.6. Etyka badań naukowych i nowych technologii
 
 **Moduł:** 14. Etyka i komunikacja w neurologii  
 **Stan odniesień prawnych, regulacyjnych i piśmiennictwa:** 30 listopada 2026 r.  
