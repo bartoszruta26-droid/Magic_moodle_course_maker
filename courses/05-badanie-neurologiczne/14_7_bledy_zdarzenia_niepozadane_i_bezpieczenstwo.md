@@ -1482,7 +1482,7 @@ Pacjent z bólem kręgosłupa i osłabieniem kończyn dolnych zgłasza trudnoś�
 12. World Health Organization. Medication safety in high-risk situations. Geneva: World Health Organization; 2019. WHO/UHC/SDS/2019.10.  
     https://www.who.int/publications-detail-redirect/medication-safety-in-high-risk-situations
 
-13. Tan Sheryn, Tang Charis, Ng Jeng Swen, Ng Cleo, Kovoor Joshua, Gupta Aashray, Goh Rudy, Bacchi Stephen, Jannes Jim, Kleinig Jim. Delays in the diagnosis of ischaemic stroke presenting with persistent reduced level of consciousness: A systematic review. J Clin Neurosci. 2023;115:14-19. doi:10.1016/j.jocn.2023.07.009.  
+13. Tan Sheryn, Tang Charis, Ng Jeng Swen, Ng Cleo, Kovoor Joshua, Gupta Aashray, Goh Rudy, Bacchi Stephen, Jannes Jim, Kleinig Timothy. Delays in the diagnosis of ischaemic stroke presenting with persistent reduced level of consciousness: A systematic review. J Clin Neurosci. 2023;115:14-19. doi:10.1016/j.jocn.2023.07.009.  
     https://doi.org/10.1016/j.jocn.2023.07.009
 
 14. Agency for Healthcare Research and Quality. Measure Dx: A Resource To Identify, Analyze, and Learn From Diagnostic Safety Events. Rockville, MD: AHRQ.  
@@ -1491,8 +1491,8 @@ Pacjent z bólem kręgosłupa i osłabieniem kończyn dolnych zgłasza trudnoś�
 15. Agency for Healthcare Research and Quality. Calibrate Dx: A Resource To Improve Diagnostic Decisions. Rockville, MD: AHRQ.  
     https://www.ahrq.gov/diagnostic-safety/tools/calibrate-dx.html
 
-16. Sejm Rzeczypospolitej Polskiej. Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta. Aktualne brzmienie należy sprawdzić w Elektronicznym Dzienniku Ustaw.  
-    https://eli.gov.pl/
+16. Sejm Rzeczypospolitej Polskiej. Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta. Tekst jednolity: Dz.U. 2024 poz. 581, z późniejszymi zmianami; przed zastosowaniem należy sprawdzić aktualne brzmienie w ELI.  
+    https://eli.gov.pl/eli/DU/2024/581/ogl
 
 17. Rzecznik Praw Pacjenta. Prawo pacjenta do informacji – fundament świadomego leczenia. 6 listopada 2025 r.  
     https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia
