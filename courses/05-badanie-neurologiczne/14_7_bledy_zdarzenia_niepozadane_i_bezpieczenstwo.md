@@ -1526,7 +1526,7 @@ Pacjent z bólem kręgosłupa i osłabieniem kończyn dolnych zgłasza trudnoś�
 ## 25. Materiały edukacyjne i zasoby do dalszej nauki
 
 - **Rzecznik Praw Pacjenta – raport o gromadzeniu i analizie zdarzeń niepożądanych w Polsce, 2026:**  
-  https://www.gov.pl/web/rpp/raporty-za-rok-2027
+  https://www.gov.pl/attachment/5c0fe00f-7683-4aba-ab97-8c6fad76ab9c
 
 - **WHO – systemy zgłaszania i uczenia się na zdarzeniach:**  
   https://www.who.int/publications-detail-redirect/9789240010338
