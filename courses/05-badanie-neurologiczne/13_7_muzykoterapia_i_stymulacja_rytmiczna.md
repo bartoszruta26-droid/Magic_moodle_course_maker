@@ -1007,7 +1007,7 @@ Nie istnieje jedna lista bezwzględnych przeciwwskazań do każdej formy muzyki.
 - niestabilność krążeniowo-oddechowa;
 - niekontrolowane zawroty głowy;
 - bardzo wysokie ryzyko upadku;
-- znana padaczka muzykogenną lub indywidualna reakcja napadowa;
+- pacjenci z rozpoznaną padaczką muzykogenną lub indywidualną reakcją napadową;
 - silna nadwrażliwość słuchowa;
 - aktywna reakcja pourazowa na dźwięk;
 - ciężkie zaburzenia zachowania;
@@ -1297,7 +1297,7 @@ flowchart TD
 
 1. American Music Therapy Association. What Is Music Therapy? Definicja i opis zakresu profesjonalnej muzykoterapii. Dostęp: https://www.musictherapy.org/what-is-music-therapy/
 2. Academy of Neurologic Music Therapy. NMT System of Standardized Techniques. Opis domen sensomotorycznych, językowych i poznawczych oraz technik RAS, PSE, TIMP, MIT, MUSTIM i innych. Dostęp: https://nmtacademy.co/nmt-system-of-standardized-techniques/
-3. Thaut MH, Hoemberg V, editors. Handbook of Neurologic Music Therapy. Oxford University Press; 2014. Informacje wydawnicze: https://global.oup.com/academic/product/handbook-of-neurologic-music-therapy-9780199695462
+3. Thaut MH, Hoemberg V, editors. Handbook of Neurologic Music Therapy. Oxford University Press; 2014. ISBN 978-0-19-969546-1. Katalog biblioteczny: https://openlibrary.org/books/OL28534548M/Handbook_of_Neurologic_Music_Therapy
 
 ### 22.2. Choroba Parkinsona i rytmiczny cueing
 
@@ -1326,8 +1326,8 @@ flowchart TD
 
 ### 22.6. Nastrój, otępienie i dobrostan
 
-17. The Effect of Music Therapy on Psychological Outcomes for Neurological Conditions: A Systematic Review. PubMed PMID: 41011002. Dostęp: https://pubmed.ncbi.nlm.nih.gov/41011002/
-18. The impact of music therapy on agitation in elderly patients with dementia: A systematic review and meta-analysis. PubMed PMID: 41046571. Dostęp: https://pubmed.ncbi.nlm.nih.gov/41046571/
+17. Gardener SH, Mukaetova-Ladinska EB, Perera NA. The Effect of Music Therapy on Psychological Outcomes for Neurological Conditions: A Systematic Review. Medicina. 2025;61(9):1611. DOI: https://doi.org/10.3390/medicina61091611. PubMed PMID: 41011002.
+18. Hu J, Xu L. The impact of music therapy on agitation in elderly patients with dementia: A systematic review and meta-analysis. Archives of Gerontology and Geriatrics. 2026;140:106048. DOI: https://doi.org/10.1016/j.archger.2025.106048. PubMed PMID: 41046571.
 19. Särkämö T, Tervaniemi M, Laitinen S, Forsblom A, Soinila S, Mikkonen M, et al. Music listening enhances cognitive recovery and mood after middle cerebral artery stroke. Brain. 2008;131(3):866–876. DOI: https://doi.org/10.1093/brain/awn013
 
 ### 22.7. Bezpieczeństwo słuchu
