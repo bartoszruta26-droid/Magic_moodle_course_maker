@@ -1474,56 +1474,30 @@ Komunikacja nie jest jedynie techniką osiągania zgodności pacjenta z zaleceni
 ## 28. Bibliografia
 
 1. Rzecznik Praw Pacjenta. **Poradnik Dobrej Komunikacji**. Warszawa: Biuro Rzecznika Praw Pacjenta; wydanie udostępnione na portalu gov.pl. Dostęp: 30.11.2026. [https://www.gov.pl/web/rpp/poradnik-dobrej-komunikacji](https://www.gov.pl/web/rpp/poradnik-dobrej-komunikacji).
-
 2. Rzecznik Praw Pacjenta. **Poznaj prawa pacjenta – prawo do informacji**. Gov.pl; 2023. Dostęp: 30.11.2026. [https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji).
-
 3. Rzecznik Praw Pacjenta. **Prawo pacjenta do informacji – fundament świadomego leczenia**. Gov.pl; 06.11.2025. Dostęp: 30.11.2026. [https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia).
-
 4. Warszawski Uniwersytet Medyczny. **Powstała strategia zawierająca rekomendacje na temat komunikacji w medycynie**. 03.06.2022. Dostęp: 30.11.2026. [https://www.wum.edu.pl/node/17132](https://www.wum.edu.pl/node/17132).
-
 5. Narodowy Instytut Zdrowia Publicznego PZH – Państwowy Instytut Badawczy. **Komunikacja z pacjentem**. Szczepienia.Info. Dostęp: 30.11.2026. [https://szczepienia.pzh.gov.pl/dla-lekarzy/komunikacja-z-pacjentem/](https://szczepienia.pzh.gov.pl/dla-lekarzy/komunikacja-z-pacjentem/).
-
 6. NICE. **Shared decision making. NICE guideline NG197**. London: National Institute for Health and Care Excellence; 2021. Dostęp: 30.11.2026. [https://www.nice.org.uk/guidance/ng197](https://www.nice.org.uk/guidance/ng197).
-
 7. NICE. **Patient experience in adult NHS services: improving the experience of care for people using adult NHS services. Clinical guideline CG138**. London: National Institute for Health and Care Excellence; 2012, aktualizacja 2021. Dostęp: 30.11.2026. [https://www.nice.org.uk/guidance/cg138](https://www.nice.org.uk/guidance/cg138).
-
 8. Agency for Healthcare Research and Quality. **Health Literacy Universal Precautions Toolkit. 3rd edition. Tool 5: Use the Teach-Back Method**. Rockville, MD: AHRQ. Dostęp: 30.11.2026. [https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html).
-
 9. Agency for Healthcare Research and Quality. **Health Literacy Universal Precautions Toolkit. Tool 4: Communicate Clearly**. Rockville, MD: AHRQ. Dostęp: 30.11.2026. [https://www.ahrq.gov/health-literacy/improve/precautions/guide/spoken.html](https://www.ahrq.gov/health-literacy/improve/precautions/guide/spoken.html).
-
 10. Baile WF, Buckman R, Lenzi R, Glober G, Beale EA, Kudelka AP. SPIKES—A six-step protocol for delivering bad news: application to the patient with cancer. **Oncologist**. 2000;5(4):302–311. doi:10.1634/theoncologist.5-4-302. [https://pubmed.ncbi.nlm.nih.gov/10964998/](https://pubmed.ncbi.nlm.nih.gov/10964998/).
-
 11. VitalTalk. **Responding to Emotion: Respecting – NURSE statements for articulating empathy**. Dostęp: 30.11.2026. [https://vitaltalk.org/responding-to-emotion-respecting/](https://vitaltalk.org/responding-to-emotion-respecting/).
-
 12. American Speech-Language-Hearing Association. **Aphasia. ASHA Practice Portal**. Dostęp: 30.11.2026. [https://www.asha.org/practice-portal/clinical-topics/aphasia/](https://www.asha.org/practice-portal/clinical-topics/aphasia/).
-
 13. National Aphasia Association. **Communication Supports: Communication Tips for Aphasia**. Dostęp: 30.11.2026. [https://aphasia.org/communication-supports/](https://aphasia.org/communication-supports/).
-
 14. Hillen MA, Kurpershoek E, Huisman MHB, Pleizier CM, Vlaar A, Blankevoort J, Zoons E, Roos DS, de Visser M, de Bie RMA, Dijk JM. Clinician Communication About Uncertainty During Parkinson Disease Diagnostic Consultations. **Neurology: Clinical Practice**. 2026;16(3):e200613. doi:10.1212/CPJ.0000000000200613. [https://doi.org/10.1212/CPJ.0000000000200613](https://doi.org/10.1212/CPJ.0000000000200613).
-
 15. Ariadne Labs. **Serious Illness Conversation Guide**. Updated 18.05.2023. Dostęp: 30.11.2026. [https://www.ariadnelabs.org/resources/downloads/serious-illness-conversation-guide/](https://www.ariadnelabs.org/resources/downloads/serious-illness-conversation-guide/).
-
 16. General Medical Council. **Decision making and consent**. London: GMC; guidance effective 09.11.2020, aktualizacje wskazane na stronie. Dostęp: 30.11.2026. [https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent](https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent).
-
 17. Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 kwietnia 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta. Dz.U. 2024 poz. 581, z późniejszymi zmianami. Elektroniczny Dziennik Ustaw. [https://eli.gov.pl/eli/DU/2024/581](https://eli.gov.pl/eli/DU/2024/581).
-
 18. World Health Organization. **International Classification of Functioning, Disability and Health (ICF)**. Geneva: WHO; 2001. [https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).
-
 19. Silverman J, Kurtz S, Draper J. **Skills for Communicating with Patients**. 3rd ed. London: Radcliffe Publishing; 2013.
-
 20. Elwyn G, Durand MA, Song J, Aarts J, Barr PJ, Berger Z, Cochran N, Frosch D, Galasiński D, Gulbrandsen P, Han PKJ, Härter M, Kinnersley P, Lloyd A, Mishra M, Perestelo-Pérez L, Scholl I, Tomori K, Trevena L, Witteman HO, Van der Weijden T. A three-talk model for shared decision making: multistage consultation process. **BMJ**. 2017;359:j4891. doi:10.1136/bmj.j4891. [https://www.bmj.com/content/359/bmj.j4891](https://www.bmj.com/content/359/bmj.j4891).
-
-21. Hillen MA, Medendorp NM, Daams JG, Smets EMA. Patient-driven approaches to uncertainty communication during medical consultations: a scoping review. **Patient Education and Counseling**. 2019;102(10):1825–1837. Weryfikacja danych bibliograficznych przed wykorzystaniem w pracy naukowej jest zalecana; przegląd nowszych zaleceń opisano także w pozycji 22.
-
-22. **A scoping review of practice recommendations for clinicians’ communication of uncertainty**. **Health Expectations**. 2021;24(4):1025–1043. doi:10.1111/hex.13255. [https://doi.org/10.1111/hex.13255](https://doi.org/10.1111/hex.13255).
-
-23. National Health Service England. **Accessible Information Standard: Why it’s important**. Dostęp: 30.11.2026. [https://www.england.nhs.uk/accessible-information-standard/why-its-important/](https://www.england.nhs.uk/accessible-information-standard/why-its-important/).
-
-24. National Institute for Health and Care Excellence. **Shared decision making – recommendations**. NICE NG197. [https://www.nice.org.uk/guidance/NG197/chapter/recommendations](https://www.nice.org.uk/guidance/NG197/chapter/recommendations).
-
-25. National Institute for Health and Care Excellence. **Patient experience in adult NHS services – recommendations**. NICE CG138. [https://www.nice.org.uk/guidance/cg138/chapter/Recommendations](https://www.nice.org.uk/guidance/cg138/chapter/Recommendations).
-
-26. Rzecznik Praw Pacjenta. **Poradnik Dobrej Komunikacji – materiały dla pracowników placówek medycznych**. Portal publikacji i materiałów edukacyjnych. [https://www.gov.pl/web/rpp/poradnik-dobrej-komunikacji](https://www.gov.pl/web/rpp/poradnik-dobrej-komunikacji).
+Niki M. Medendorp, Anne M. Stiggelbout, Cora M. Aalfs, Paul K. J. Han, Ellen M. A. Smets, Marij A. Hillen. A scoping review of practice recommendations for clinicians’ communication of uncertainty. **Health Expectations**. 2021;24(4):1025–1043. doi:10.1111/hex.13255. [https://pubmed.ncbi.nlm.nih.gov/34101951/](https://pubmed.ncbi.nlm.nih.gov/34101951/).
+22. National Health Service England. **Accessible Information Standard: Why it’s important**. Dostęp: 30.11.2026. [https://www.england.nhs.uk/accessible-information-standard/why-its-important/](https://www.england.nhs.uk/accessible-information-standard/why-its-important/).
+23. National Institute for Health and Care Excellence. **Shared decision making – recommendations**. NICE NG197. [https://www.nice.org.uk/guidance/NG197/chapter/recommendations](https://www.nice.org.uk/guidance/NG197/chapter/recommendations).
+24. National Institute for Health and Care Excellence. **Patient experience in adult NHS services – recommendations**. NICE CG138. [https://www.nice.org.uk/guidance/cg138/chapter/Recommendations](https://www.nice.org.uk/guidance/cg138/chapter/Recommendations).
+25. Rzecznik Praw Pacjenta. **Poradnik Dobrej Komunikacji – materiały dla pracowników placówek medycznych**. Portal publikacji i materiałów edukacyjnych. [https://www.gov.pl/web/rpp/poradnik-dobrej-komunikacji](https://www.gov.pl/web/rpp/poradnik-dobrej-komunikacji).
 
 ## 29. Materiały edukacyjne i narzędzia do dalszej nauki
 
