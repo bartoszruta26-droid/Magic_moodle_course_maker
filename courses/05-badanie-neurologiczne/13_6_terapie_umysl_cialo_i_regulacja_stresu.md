@@ -159,7 +159,7 @@ Nerw błędny przewodzi informacje czuciowe z narządów i uczestniczy w przywsp
 
 ### 3.12. Schemat funkcjonalny
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A[Stresor lub wymaganie] --> B[Ocena poznawcza i pamięć]
     B --> C[Kora przedczołowa, zakręt obręczy, wyspa]
@@ -175,7 +175,7 @@ flowchart TD
     K --> C
     L[Sen, ból, choroba, leki, wsparcie społeczne] --> B
     L --> E
-\`\`\`
+```
 
 Schemat jest uproszczeniem dydaktycznym. Poszczególne struktury działają w rozległych, wzajemnie połączonych sieciach, a kierunek wpływu może być obustronny.
 
@@ -328,7 +328,7 @@ Przykładowe pytania:
 
 ### 6.2. Schemat decyzyjny
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A[Zgłoszenie stresu lub napięcia] --> B[Ocena stanu klinicznego i objawów alarmowych]
     B -->|Objawy alarmowe| C[Pilna diagnostyka lub pomoc ratunkowa]
@@ -341,7 +341,7 @@ flowchart TD
     H --> J[Ocena efektu i dokumentacja]
     I --> J
     J --> K[Kontrola lub skierowanie do specjalisty]
-\`\`\`
+```
 
 ### 6.3. Dobór metody do dominującego problemu
 
