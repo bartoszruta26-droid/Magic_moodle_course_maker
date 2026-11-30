@@ -1181,7 +1181,7 @@ Poniższe źródła dobrano z uwzględnieniem regulatorów, instytucji państwow
     https://www.ema.europa.eu/en/scientific-guidelines/quality-herbal-medicinal-products-traditional-herbal-medicinal-products
 
 16. **European Medicines Agency.** Questions and answers on quality of herbal medicinal products/traditional herbal medicinal products, Revision 7, 2024.  
-    https://www.ema.europa.eu/en/documents/scientific-guideline/questions-and-answers-quality-herbal-medicinal-products-traditional-herbal-medicinal-products-revision-7_en.pdf
+    https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/herbal-medicinal-products-questions-answers
 
 17. **World Health Organization.** WHO Guidelines for Assessing Quality of Herbal Medicines with Reference to Contaminants and Residues. WHO, 2007.  
     https://www.who.int/publications/i/item/9789241594448
