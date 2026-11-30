@@ -12,7 +12,7 @@ W neurologii należy szczególnie wyraźnie rozdzielać trzy poziomy postępowan
 2. **Ustrukturyzowane programy wspierające:** na przykład program redukcji stresu oparty na uważności (MBSR), terapia poznawcza oparta na uważności (MBCT), trening relaksacyjny lub biofeedback prowadzony według określonego protokołu.
 3. **Leczenie psychologiczne i psychiatryczne:** psychoterapia, interwencje kryzysowe, leczenie zaburzeń lękowych, depresyjnych, pourazowych lub innych zaburzeń psychicznych. Wymaga ono odpowiednich kwalifikacji i nie może być zastępowane samym instruktażem relaksacji.
 
-Współczesne dane wskazują, że część interwencji psychologicznych i praktyk umysł–ciało może przynosić korzyści w wybranych obszarach dobrostanu, lęku, nastroju, jakości życia lub odczuwania bólu. Wielkość efektu zależy jednak od populacji, rodzaju programu, jakości wykonania, czasu obserwacji i zastosowanej grupy porównawczej. W chorobach neurologicznych dowody są nierówne: niektóre badania sugerują korzyści psychologiczne, ale nie potwierdzają poprawy parametrów ruchowych; inne mają małe próby, krótki okres obserwacji lub istotną heterogeniczność. Nie wolno zatem przedstawiać medytacji, jogi ani ćwiczeń oddechowych jako metod leczenia przyczynowego udaru, padaczki, choroby Parkinsona, stwardnienia rozsianego, neuropatii lub chorób neuronu ruchowego.
+Współczesne dane wskazują, że część interwencji psychologicznych i praktyk umysł–ciało może przynosić korzyści w wybranych obszarach dobrostanu, lęku, nastroju, jakości życia lub odczuwania bólu. Wielkość efektu zależy jednak od populacji, rodzaju programu, jakości wykonania, czasu obserwacji i zastosowanej grupy porównawczej. W chorobach neurologicznych dowody są nierówne: niektóre badania sugerują korzyści psychologiczne, ale nie potwierdzają poprawy parametrów ruchowych; inne mają małe próby, krótki okres obserwacji lub istotną heterogeniczność. Nie wolno zatem przedstawiać medytacji, jogi ani ćwiczeń oddechowych jako metod leczenia przyczynowego udaru, padaczki, choroby Parkinsona, stwardnienia rozsianego, neuropatii lub chorób neuronu ruchowego [8,13–18,20,21,36].
 
 > **Zasada nadrzędna:** praktyka umysł–ciało jest propozycją wspierającą, a nie obowiązkiem pacjenta. Powinna być dobrowolna, dostosowana do jego stanu neurologicznego, oddechowego, krążeniowego, poznawczego, psychicznego i kulturowego. Jeżeli wywołuje zawroty głowy, duszność, ból, narastający lęk, dezorientację, dysocjację lub inne niepokojące objawy, należy ją przerwać i ocenić przyczynę.
 
@@ -210,7 +210,7 @@ Przewlekły stres nie jest jedynym wyjaśnieniem zmęczenia, zaburzeń snu, ból
 
 ### 4.4. Oddychanie i regulacja autonomiczna
 
-Oddychanie jest funkcją automatyczną, ale może być także częściowo kontrolowane świadomie. Zmiana częstości i objętości oddechu wpływa na ciśnienie śródpiersiowe, powrót żylny, wymianę gazową, stężenie dwutlenku węgla i oscylacje rytmu serca. Powolne, wygodne oddychanie może u części osób krótkotrwale zmniejszać pobudzenie i modyfikować HRV.
+Oddychanie jest funkcją automatyczną, ale może być także częściowo kontrolowane świadomie. Zmiana częstości i objętości oddechu wpływa na ciśnienie śródpiersiowe, powrót żylny, wymianę gazową, stężenie dwutlenku węgla i oscylacje rytmu serca. Powolne, wygodne oddychanie może u części osób krótkotrwale zmniejszać pobudzenie i modyfikować HRV [9,10,22].
 
 Nie należy utożsamiać „głębokiego oddychania” z maksymalnym nabieraniem powietrza. Nadmiernie duża wentylacja może obniżyć stężenie CO2, powodując zawroty głowy, mrowienie, uczucie nierealności, ucisk w klatce piersiowej lub nasilenie lęku. Celem jest łagodny, niewymuszony oddech, a nie osiągnięcie określonej liczby oddechów za wszelką cenę.
 
@@ -505,6 +505,10 @@ Nie należy obiecywać, że wyobrażenie ruchu wywoła taki sam efekt jak aktywn
 
 W dokumentacji należy opisać, które grupy mięśni ćwiczono, czy stosowano napięcie aktywne czy wyobrażeniowe, czas i liczbę powtórzeń, reakcję bólową, spastyczność, zmęczenie i subiektywną tolerancję.
 
+### 8.8. Aktualne dane dotyczące skuteczności relaksacji mięśniowej
+
+Metaanaliza opublikowana w 2026 r. objęła 20 randomizowanych badań z udziałem 1354 osób z różnych populacji klinicznych. Autorzy odnotowali korzystne wyniki dla jakości życia, snu, objawów depresyjnych, lękowych i bólu, ale pewność dowodów według GRADE była bardzo niska dla pięciu wyników i niska dla bólu. Nie można więc uznać tych rezultatów za dowód skuteczności PMR w każdej chorobie neurologicznej ani przewidywać wielkości efektu u konkretnego pacjenta. Wcześniejszy przegląd dotyczący relaksacji mięśniowej również podkreślał znaczenie sposobu prowadzenia i ograniczenia badań [16,25,26].
+
 ---
 
 ## 9. Trening autogenny Schultza
@@ -588,13 +592,25 @@ Jest to praktyka orientowania uwagi na bieżące otoczenie, a nie test diagnosty
 
 ### 10.6. WHO – „Doing What Matters in Times of Stress”
 
-Przewodnik WHO „Doing What Matters in Times of Stress” przedstawia umiejętności radzenia sobie z trudnymi doświadczeniami, między innymi uziemianie, zauważanie i nazywanie myśli, odklejanie się od niepomocnych myśli, robienie miejsca emocjom, działanie zgodne z wartościami i życzliwość wobec siebie. Materiał może być użytecznym źródłem edukacyjnym, ale nie zastępuje profesjonalnej pomocy w ciężkich zaburzeniach psychicznych ani interwencji kryzysowej.
+Przewodnik WHO „Doing What Matters in Times of Stress” przedstawia umiejętności radzenia sobie z trudnymi doświadczeniami, między innymi uziemianie, zauważanie i nazywanie myśli, odklejanie się od niepomocnych myśli, robienie miejsca emocjom, działanie zgodne z wartościami i życzliwość wobec siebie. Materiał może być użytecznym źródłem edukacyjnym, ale nie zastępuje profesjonalnej pomocy w ciężkich zaburzeniach psychicznych ani interwencji kryzysowej [1].
 
 ### 10.7. Możliwe niekorzystne reakcje
 
-U części osób medytacja może nasilać lęk, smutek, wspomnienia traumatyczne, depersonalizację, derealizację, dezorientację lub zaburzenia snu. W przeglądzie Farias i współpracowników oszacowano łączną częstość zgłaszanych działań niepożądanych na około 8%, przy znacznej różnicy między rodzajami badań i ograniczeniach raportowania. Wartość ta nie jest uniwersalnym ryzykiem dla każdego programu ani każdego pacjenta.
+U części osób medytacja może nasilać lęk, smutek, wspomnienia traumatyczne, depersonalizację, derealizację, dezorientację lub zaburzenia snu. W przeglądzie Farias i współpracowników oszacowano łączną częstość zgłaszanych działań niepożądanych na około 8%, przy znacznej różnicy między rodzajami badań i ograniczeniach raportowania. Wartość ta nie jest uniwersalnym ryzykiem dla każdego programu ani każdego pacjenta [2,8].
 
 W przypadku pogorszenia należy przerwać praktykę, ocenić bezpieczeństwo i dobrać neutralną alternatywę lub skierować pacjenta do specjalisty.
+
+### 10.8. Stan dowodów w chorobach neurologicznych
+
+W metaanalizie z 2026 r. dotyczącej interwencji opartych na uważności u dorosłych z chorobami neurologicznymi uwzględniono osiem badań randomizowanych i 479 uczestników w analizie głównego wyniku poznawczego. Oszacowanie efektu poznawczego było dodatnie, lecz heterogeniczność była bardzo duża (I² = 90%), a przedział predykcji obejmował brak efektu. Autorzy ocenili pewność dowodów jako niską i wskazali, że nie ma podstaw do rekomendowania tych programów jako swoistego leczenia zaburzeń poznawczych [15].
+
+W chorobie Parkinsona dwa przeglądy przyniosły nie w pełni zgodne wyniki. Metaanaliza ośmiu prób z 337 uczestnikami wykazała sygnał korzyści w wybranych wynikach ruchowych i poznawczych, lecz nie potwierdziła istotnej poprawy prędkości chodu, codziennego funkcjonowania, lęku, depresji ani jakości życia mierzonej PDQ-39. Inny przegląd 12 badań wskazywał na poprawę części wyników psychologicznych i jakości życia, ale nie wykazał istotnego wpływu na objawy ruchowe. Rozbieżności, małe próby i zróżnicowanie interwencji wymagają ostrożności [20,36].
+
+W stwardnieniu rozsianym badania nad MBCT i szerszymi interwencjami psychologicznymi wskazują na możliwe korzyści w zakresie wybranych objawów psychicznych i jakości życia. Metaanaliza sieciowa 111 badań randomizowanych obejmująca 3911 osób dotyczyła jednak wielu rodzajów psychoterapii, a nie wyłącznie medytacji lub relaksacji. Jej wyników nie wolno przypisywać jednej technice umysł–ciało [13,14].
+
+Po udarze wyniki są również zróżnicowane. W pojedynczym badaniu MBCT włączonym do rehabilitacji nie wykazano istotnej przewagi nad standardową opieką w głównych wynikach depresji i lęku. Przegląd metod niefarmakologicznych po udarze opisał wstępne sygnały korzyści dla medytacji uważności, ale pewność tych danych była bardzo niska. Bardziej ugruntowane dowody dotyczą niektórych interwencji psychologicznych, w tym terapii poznawczo-behawioralnej [17,18].
+
+Wnioski praktyczne: uważność może być rozważana jako dobrowolny dodatek wspierający, jeśli pacjent ją toleruje i preferuje, ale nie należy obiecywać poprawy pamięci, chodu, siły, samodzielności ani zahamowania progresji choroby.
 
 ---
 
@@ -674,7 +690,7 @@ Lista nie jest zamknięta. Ostateczny dobór wymaga indywidualnej oceny.
 
 ### 12.5. Joga a dowody w neurologii
 
-Przegląd systematyczny dotyczący jakości życia w chorobach ośrodkowego układu nerwowego wykazał, że dane były ograniczone i niejednorodne. Korzyści dla jakości życia wydawały się bardziej prawdopodobne w chorobie Parkinsona, natomiast dla stwardnienia rozsianego, udaru, otępienia, padaczki i guza mózgu jakość dowodów była niewystarczająca do stanowczego wniosku. Nie wolno więc przenosić wyników jednej populacji na wszystkie choroby neurologiczne.
+Przegląd systematyczny dotyczący jakości życia w chorobach ośrodkowego układu nerwowego wykazał, że dane były ograniczone i niejednorodne. Korzyści dla jakości życia wydawały się bardziej prawdopodobne w chorobie Parkinsona, natomiast dla stwardnienia rozsianego, udaru, otępienia, padaczki i guza mózgu jakość dowodów była niewystarczająca do stanowczego wniosku. Nie wolno więc przenosić wyników jednej populacji na wszystkie choroby neurologiczne [3,19,30].
 
 ---
 
@@ -686,7 +702,7 @@ Samopomoc obejmuje proste działania edukacyjne i ćwiczenia, które pacjent mo�
 
 ### 13.2. Terapia poznawczo-behawioralna
 
-CBT koncentruje się na powiązaniach między myślami, emocjami, zachowaniem i reakcjami fizjologicznymi. Może być stosowana w leczeniu określonych zaburzeń lękowych, depresyjnych, bezsenności, przewlekłego bólu i trudności adaptacyjnych. U pacjenta neurologicznego wymaga adaptacji do możliwości poznawczych, męczliwości, afazji, zaburzeń pamięci i tempa przetwarzania informacji.
+CBT koncentruje się na powiązaniach między myślami, emocjami, zachowaniem i reakcjami fizjologicznymi. Może być stosowana w leczeniu określonych zaburzeń lękowych, depresyjnych, bezsenności, przewlekłego bólu i trudności adaptacyjnych. Wytyczne NICE opisują CBT i stosowaną relaksację jako ustrukturyzowane opcje leczenia zaburzenia lękowego uogólnionego, a w depresji wskazują między innymi na CBT i wybrane programy uważności jako interwencje prowadzone według określonych standardów [6,7]. U pacjenta neurologicznego wymaga adaptacji do możliwości poznawczych, męczliwości, afazji, zaburzeń pamięci i tempa przetwarzania informacji.
 
 ### 13.3. Terapia akceptacji i zaangażowania
 
@@ -791,7 +807,7 @@ Jeżeli pacjent wyraża zgodę, można ułatwić kontakt z kapelanem, duchownym,
 
 ### 16.1. Udar mózgu
 
-Po udarze pacjent może doświadczać lęku, depresji, zmęczenia, bólu, zaburzeń snu, zmian obrazu ciała i obaw przed kolejnym incydentem. Uważność, ćwiczenia oddechowe lub wsparcie psychologiczne mogą być rozważane jako element szerszej opieki, ale nie zastępują rehabilitacji, leczenia naczyniowego ani diagnostyki nowych objawów.
+Po udarze pacjent może doświadczać lęku, depresji, zmęczenia, bólu, zaburzeń snu, zmian obrazu ciała i obaw przed kolejnym incydentem. Uważność, ćwiczenia oddechowe lub wsparcie psychologiczne mogą być rozważane jako element szerszej opieki, ale nie zastępują rehabilitacji, leczenia naczyniowego ani diagnostyki nowych objawów. Badanie randomizowane MBCT w rehabilitacji poudarowej nie wykazało istotnej przewagi nad standardową opieką w głównych wynikach depresji i lęku; szerszy przegląd interwencji niefarmakologicznych wskazał jedynie wstępne dane o możliwej korzyści medytacji, przy bardzo niskiej pewności [17,18,31].
 
 Należy uwzględnić afazję, zaniedbywanie stronne, zaburzenia poznawcze, dysfagię, osłabienie tułowia i ryzyko upadku. Instrukcje powinny być krótkie, konkretne, wspierane gestem lub demonstracją. Nie należy wymagać długiej medytacji od pacjenta z zaburzeniami uwagi i męczliwością.
 
@@ -799,13 +815,13 @@ Należy uwzględnić afazję, zaniedbywanie stronne, zaburzenia poznawcze, dysfa
 
 Pacjent może doświadczać lęku, depresji, apatii, bólu, zaburzeń snu i fluktuacji autonomicznych. Należy uwzględnić okres działania leków, hipotonię ortostatyczną, freezing, dyskinezy, ślinienie i zaburzenia połykania. Praktyki w pozycji stojącej wymagają asekuracji, a ćwiczenia w siadzie mogą być bezpieczniejszym punktem wyjścia.
 
-Dane dotyczące uważności i medytacji w chorobie Parkinsona są niejednorodne. Przeglądy sugerują możliwe korzyści psychologiczne i dotyczące jakości życia, ale wyniki w zakresie objawów ruchowych są niespójne. Nie należy obiecywać poprawy chodu ani ograniczenia progresji choroby.
+Dane dotyczące uważności i medytacji w chorobie Parkinsona są niejednorodne. Metaanaliza Lin, Tam i Kuan obejmująca osiem prób i 337 uczestników wykazała sygnał poprawy wybranych wyników ruchowych i poznawczych, ale nie potwierdziła istotnej poprawy prędkości chodu, codziennego funkcjonowania, lęku, depresji ani PDQ-39. Metaanaliza Yi i współpracowników wskazywała na poprawę części wyników psychologicznych i jakości życia, lecz nie objawów ruchowych. Nie należy obiecywać poprawy chodu ani ograniczenia progresji choroby [20,21,33,36].
 
 ### 16.3. Stwardnienie rozsiane
 
 Należy uwzględnić zmęczenie, zaburzenia czucia, ból neuropatyczny, zaburzenia równowagi, termowrażliwość, zaburzenia poznawcze i wahania sprawności. Krótkie sesje, przerwy, chłodne pomieszczenie i możliwość ćwiczeń w pozycji siedzącej mogą poprawić tolerancję.
 
-Badania nad interwencjami psychologicznymi w stwardnieniu rozsianym wskazują na potencjalne korzyści w zakresie zdrowia psychicznego i jakości życia. W randomizowanym badaniu MBCT u osób z objawami poznawczymi wykazano poprawę części wyników psychologicznych i jakości życia psychicznego, ale nie wszystkich wskaźników lęku, funkcjonowania i jakości życia fizycznego. Nie należy utożsamiać poprawy subiektywnego samopoczucia z odwróceniem uszkodzeń demielinizacyjnych.
+Badania nad interwencjami psychologicznymi w stwardnieniu rozsianym wskazują na potencjalne korzyści w zakresie zdrowia psychicznego i jakości życia. W randomizowanym badaniu MBCT u osób z objawami poznawczymi wykazano poprawę części wyników psychologicznych i jakości życia psychicznego, ale nie wszystkich wskaźników lęku, funkcjonowania i jakości życia fizycznego. Metaanaliza sieciowa obejmująca różne psychoterapie wykazała poprawę wielu domen, przy czym nie można jej wyniku przypisać wyłącznie uważności. Nie należy utożsamiać poprawy subiektywnego samopoczucia z odwróceniem uszkodzeń demielinizacyjnych [13,14,32].
 
 ### 16.4. Padaczka
 
@@ -972,7 +988,7 @@ W obserwacji należy uwzględnić:
 
 ### 18.5. HRV jako wskaźnik pomocniczy
 
-HRV może być wykorzystywana w określonych protokołach badawczych lub biofeedbacku, ale nie ma jednego uniwersalnego progu, który rozpoznaje stres, „przewagę współczulną” lub skuteczność terapii. Wynik powinien być interpretowany przez osoby znające metodologię pomiaru. Nie należy opierać decyzji klinicznych na wskaźniku z zegarka bez oceny jego wiarygodności.
+HRV może być wykorzystywana w określonych protokołach badawczych lub biofeedbacku, ale nie ma jednego uniwersalnego progu, który rozpoznaje stres, „przewagę współczulną” lub skuteczność terapii. Wynik powinien być interpretowany przez osoby znające metodologię pomiaru. Nie należy opierać decyzji klinicznych na wskaźniku z zegarka bez oceny jego wiarygodności [11,12,24].
 
 ---
 
@@ -1390,9 +1406,9 @@ Poniższe źródła obejmują wytyczne, materiały instytucji publicznych, badan
 
 18. Udvardi V, Szabo G, Takacs J, Fazekas G. The effectiveness of mindfulness-based cognitive therapy during poststroke rehabilitation: a randomized controlled trial. *Int J Rehabil Res*. 2024;47(3):169–175. doi:10.1097/MRR.0000000000000639. https://doi.org/10.1097/MRR.0000000000000639
 
-19. Lenoir dit Caron R, Coquart J, Gilliaux M, et al. Effect of yoga on health-related quality of life in central nervous system disorders: a systematic review. *Clin Rehabil*. 2021;35(11):1530–1543. doi:10.1177/02692155211018429. https://doi.org/10.1177/02692155211018429
+19. Lenoir dit Caron R, Coquart J, Gilliaux M. Effect of yoga on health-related quality of life in central nervous system disorders: a systematic review. *Clin Rehabil*. 2021;35(11):1530–1543. doi:10.1177/02692155211018429. https://doi.org/10.1177/02692155211018429
 
-20. Kuo YC, et al. Mindfulness or meditation therapy for Parkinson's disease: a systematic review and meta-analysis of randomized controlled trials. *Eur J Neurol*. 2023. doi:10.1111/ene.15839. https://doi.org/10.1111/ene.15839
+20. Lin HW, Tam KW, Kuan YC. Mindfulness or meditation therapy for Parkinson's disease: a systematic review and meta-analysis of randomized controlled trials. *Eur J Neurol*. 2023;30(8):2250–2260. doi:10.1111/ene.15839. https://doi.org/10.1111/ene.15839
 
 21. Kwok JYY, Chan LML, Lai CA, Ho PWL, Choi ZYK, Auyeung M, Pang SYY, Choi EPH, Fong DYT, Yu DSF, Lin CC, Walker R, et al. Effects of meditation and yoga on anxiety, depression and chronic inflammation in patients with Parkinson’s disease: a randomized clinical trial. *Psychother Psychosom*. 2025;94(2):101–118. doi:10.1159/000543457. https://doi.org/10.1159/000543457
 
@@ -1423,6 +1439,8 @@ Poniższe źródła obejmują wytyczne, materiały instytucji publicznych, badan
 34. World Health Organization. *Guidelines on Mental Health at Work*. Geneva: WHO; 2022. Dostęp: https://www.who.int/publications/i/item/9789240053052
 
 35. World Health Organization. *World Mental Health Report: Transforming Mental Health for All*. Geneva: WHO; 2022. Dostęp: https://www.who.int/publications/i/item/9789240049338
+
+36. Yi M, Zhang W, Zhao B, Wang Z. The effects of mindfulness-based interventions in people with Parkinson’s disease: a systematic review and meta-analysis. *Clin Gerontol*. 2025;48(4):570–588. doi:10.1080/07317115.2024.2314192. https://doi.org/10.1080/07317115.2024.2314192
 
 ### Materiały edukacyjne do wykorzystania podczas warsztatów
 
