@@ -1516,7 +1516,7 @@ Gdy występuje nagłe pogorszenie neurologiczne, zagrożenie życia lub zdrowia,
 14. Kirstine Shrubsole, Emma Power, Marie-Christine Hallé. **Communication partner training with familiar partners of people with aphasia: A systematic review and synthesis of barriers and facilitators to implementation.** International Journal of Language & Communication Disorders. 2023;58(2):601–628.  
     https://doi.org/10.1111/1460-6984.12805
 
-15. Aura Kagan, D. Black, N. Duchan, L. Simmons-Mackie, M. Square. **Training volunteers as conversation partners using supported conversation for adults with aphasia (SCA): a controlled trial.** Journal of Speech, Language, and Hearing Research. 2001;44(3):624–638.  
+15. Aura Kagan, Sandra E. Black, Judith Felson Duchan, Nina Simmons-Mackie, Paula Square. **Training volunteers as conversation partners using supported conversation for adults with aphasia (SCA): a controlled trial.** Journal of Speech, Language, and Hearing Research. 2001;44(3):624–638. doi:10.1044/1092-4388(2001/051).
     https://doi.org/10.1044/1092-4388(2001/051)
 
 16. Aphasia Institute. **Supported Conversation for Adults with Aphasia – materiały edukacyjne.**  
@@ -1527,13 +1527,13 @@ Gdy występuje nagłe pogorszenie neurologiczne, zagrożenie życia lub zdrowia,
 17. Dariusz Walkowiak, Piotr Jabkowski, Jan Domaradzki. **Validation of the Zarit Burden Interview for Polish caregivers of individuals with rare diseases: a multidimensional approach to assessing caregiver burden.** BMC Psychology. 2025;13:1024.  
     https://doi.org/10.1186/s40359-025-03391-8
 
-18. **Caregiver Burden and Dementia: A Systematic Review of Self-Report Instruments.** Journal of Alzheimer's Disease. 2022.  
+18. Jennifer Young Tu, Grace Jin, Jen-Hau Chen, Yen-Ching Chen. **Caregiver Burden and Dementia: A Systematic Review of Self-Report Instruments.** Journal of Alzheimer's Disease. 2022;86(4):1527–1543. doi:10.3233/JAD-215082.
     https://pubmed.ncbi.nlm.nih.gov/35253744/
 
-19. **The reliability, validity and feasibility of tools used to screen for caregiver burden: a systematic review.**  
+19. Kimberly J. Whalen, Susan W. Buchholz. **The reliability, validity and feasibility of tools used to screen for caregiver burden: a systematic review.** JBI Library of Systematic Reviews. 2009;7(32):1373–1430. doi:10.11124/01938924-200907320-00001.
     https://pubmed.ncbi.nlm.nih.gov/27820461/
 
-20. Ryouhei Ishii. **Re-Evaluating the Zarit Caregiver Burden Interview: Limitations of the Unitary Construct and the Promise of Network Pluralism.** Psychology and Aging / review article; 2026.  
+20. Ryouhei Ishii. **Re-Evaluating the Zarit Caregiver Burden Interview: Limitations of the Unitary Construct and the Promise of Network Pluralism.** Psychogeriatrics. 2026;26(3):e70168. doi:10.1111/psyg.70168.
     https://doi.org/10.1111/psyg.70168
 
 ### 28.5. Dodatkowe materiały do nauki
