@@ -95,7 +95,7 @@ Pojęcia te nie są zamienne.
 
 | Pojęcie | Znaczenie praktyczne |
 |---|---|
-| Osoba bliska | Osoba określona w ustawie, m.in. małżonek, krewny lub powinowaty w określonym stopniu, osoba pozostająca we wspólnym pożyciu albo osoba wskazana przez pacjenta |
+| Osoba bliska | Osoba określona w ustawie: małżonek, krewny do drugiego stopnia lub powinowaty do drugiego stopnia w linii prostej, przedstawiciel ustawowy, osoba pozostająca we wspólnym pożyciu albo osoba wskazana przez pacjenta |
 | Opiekun faktyczny | Osoba sprawująca stałą opiekę bez obowiązku ustawowego nad pacjentem wymagającym takiej opieki |
 | Przedstawiciel ustawowy | Osoba uprawniona do reprezentowania pacjenta na podstawie ustawy lub orzeczenia sądu |
 | Osoba upoważniona | Osoba wskazana przez pacjenta w zakresie określonego upoważnienia |
@@ -448,7 +448,7 @@ Po upływie ustawowego okresu dokumentacja jest niszczona w sposób uniemożliwi
 
 Zakończenie działalności przez placówkę, lekarza lub inną osobę prowadzącą działalność leczniczą nie oznacza, że dokumentacja może zostać porzucona lub zniszczona. Ustawa przewiduje szczególne zasady przejęcia, przechowywania i udostępniania dokumentacji po zakończeniu działalności.
 
-Nowelizacja z 15 maja 2026 r., Dz.U. z 2026 r. poz. 791, zmieniła art. 30a ustawy o prawach pacjenta. Elektroniczna dokumentacja medyczna prowadzona przez podmioty udzielające świadczeń, po zaprzestaniu działalności leczniczej, jest przechowywana i udostępniana przez jednostkę podległą ministrowi właściwemu do spraw zdrowia, właściwą w zakresie systemów informacyjnych ochrony zdrowia, w Systemie Informacji Medycznej. Podmiot przed zaprzestaniem działalności informuje pacjentów o miejscu przechowywania i udostępniania dokumentacji.
+Nowelizacja z 15 maja 2026 r., Dz.U. z 2026 r. poz. 791, zmieniła art. 30a ustawy o prawach pacjenta. Dokumentacja medyczna prowadzona w postaci elektronicznej przez podmioty udzielające świadczeń zdrowotnych, o której mowa w przepisach wydanych na podstawie art. 30 ustawy o prawach pacjenta, po zaprzestaniu działalności leczniczej jest przechowywana i udostępniana przez jednostkę podległą ministrowi właściwemu do spraw zdrowia, właściwą w zakresie systemów informacyjnych ochrony zdrowia, w Systemie Informacji Medycznej. Podmiot przed zaprzestaniem działalności informuje pacjentów o miejscu przechowywania i udostępniania tej dokumentacji. Zakres tej szczególnej regulacji należy ustalać na podstawie dokumentów objętych przepisami wydanymi na podstawie art. 30; nie należy bez sprawdzenia rozciągać jej na każdy plik, notatkę lub materiał cyfrowy.
 
 W przypadku papierowej dokumentacji należy stosować właściwe przepisy dotyczące jej przejęcia i dalszego przechowywania. Nie wolno zakładać, że wszystkie dokumenty papierowe automatycznie trafiają do tego samego repozytorium co dokumentacja elektroniczna.
 
