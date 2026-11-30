@@ -1129,7 +1129,7 @@ Rzetelna praktyka neurologiczna łączy prawdę o rokowaniu z pokorą wobec niep
 1. Rzecznik Praw Pacjenta. **Terapie medyczne w okresie kończącego się życia – standardy opracowane przez ekspertów i Rzecznika Praw Pacjenta.** Publikacja przypominająca standardy z 2021 r., 14 lutego 2025 r.  
    https://www.gov.pl/web/rpp/terapie-medyczne-w-okresie-konczacego-sie-zycia--standardy-opracowane-przez-ekspertow-i-rzecznika-praw-pacjenta
 
-2. Szczeklik W, Krajnik M, Pawlikowski J, Szeroczyńska M, Gajewski P, Kotlińska-Lemieszek A, Aszyk P, Muszala A, Imiela J, Imiela T, Górka J, Kübler A, Owczuk R, Tycińska A, Duława J. **Avoiding medical futility in adult patients dying in a hospital who are incapable of making informed decisions: 2026 position statement of the Polish Society of Internal Medicine Working Group on Medical Futility.** Pol Arch Intern Med. Published online 27 November 2026. DOI: 10.20452/pamw.17459.  
+2. Wojciech Szczeklik, Małgorzata Krajnik, Jakub Pawlikowski, Małgorzata Szeroczyńska, Piotr Gajewski, Aleksandra Kotlińska-Lemieszek, Piotr Aszyk, Andrzej Muszala, Jacek Imiela, Tomasz Imiela, Jacek Górka, Andrzej Kübler, Radosław Owczuk, Agnieszka Tycińska, Jan Duława. **Avoiding medical futility in adult patients dying in a hospital who are incapable of making informed decisions: 2026 position statement of the Polish Society of Internal Medicine Working Group on Medical Futility.** Pol Arch Intern Med. Published online 27 November 2026. DOI: 10.20452/pamw.17459.  
    https://doi.org/10.20452/pamw.17459
 
 3. Sąd Najwyższy, Izba Cywilna. **Postanowienie z 27 października 2005 r., III CK 155/05.** Znaczenie jednoznacznego oświadczenia pacjenta na wypadek utraty przytomności.  
@@ -1147,7 +1147,7 @@ Rzetelna praktyka neurologiczna łączy prawdę o rokowaniu z pokorą wobec niep
 7. Rzeczpospolita Polska. **Ustawa z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty.** Tekst jednolity: Dz.U. 2024 poz. 1287, z późniejszymi zmianami.  
    https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240001287/O/D20241287.pdf
 
-8. Kubiak R, Filipczak-Bryniarska I. **Wykonanie zabiegu u pacjenta niemającego kompetencji faktycznej do wyrażenia zgody – opis przypadku i analiza medycznoprawna.** Medycyna Paliatywna. 2025;17(4):262–272. DOI: 10.5114/pm.2025.156694.  
+8. Rafał Kubiak, Iwona Filipczak-Bryniarska. **Wykonanie zabiegu u pacjenta niemającego kompetencji faktycznej do wyrażenia zgody – opis przypadku i analiza medycznoprawna.** Medycyna Paliatywna. 2025;17(4):262–272. DOI: 10.5114/pm.2025.156694.  
    https://doi.org/10.5114/pm.2025.156694
 
 ### 27.2. Wytyczne i organizacje międzynarodowe
@@ -1170,10 +1170,10 @@ Rzetelna praktyka neurologiczna łączy prawdę o rokowaniu z pokorą wobec niep
 14. European Association for Palliative Care. **White paper defining optimal palliative care in older people with dementia: a Delphi study and recommendations from the European Association for Palliative Care.** Palliat Med. 2014;28(3):197–209. DOI: 10.1177/0269216313493685.  
     https://doi.org/10.1177/0269216313493685
 
-15. van der Steen JT, Nakanishi M, Van den Block L, Di Giulio P, Gonella S, in der Schmitten J, Sudore RL, Harrison Dening K, Parker D, Mimica N, Holmerova I, Larkin P, Martins Pereira S, Rietjens JAC, Korfage IJ, European Association for Palliative Care. **Consensus definition of advance care planning in dementia: a 33-country Delphi study.** Alzheimers Dement. 2024;20(2):1309–1320. DOI: 10.1002/alz.13526.  
+15. Jenny T. van der Steen, Miharu Nakanishi, Lieve Van den Block, Paola Di Giulio, Silvia Gonella, Jürgen in der Schmitten, Rebecca L. Sudore, Karen Harrison Dening, Deborah Parker, Ninoslav Mimica, Iva Holmerova, Philip Larkin, Sandra Martins Pereira, Judith A. C. Rietjens, Ida J. Korfage, European Association for Palliative Care. **Consensus definition of advance care planning in dementia: a 33-country Delphi study.** Alzheimers Dement. 2024;20(2):1309–1320. DOI: 10.1002/alz.13526.  
     https://doi.org/10.1002/alz.13526
 
-16. Oliver DJ, Borasio GD, Caraceni A, de Visser M, Grisold W, Lorenzl S, Veronese S, Voltz R. **A consensus review on the development of palliative care for patients with chronic and progressive neurological disease.** Eur J Neurol. 2016. DOI: 10.1111/ene.12889.  
+16. David J. Oliver, Gian Domenico Borasio, Augusto Caraceni, Marike de Visser, Wolfgang Grisold, Stefan Lorenzl, Sandra Veronese, Raymond Voltz. **A consensus review on the development of palliative care for patients with chronic and progressive neurological disease.** Eur J Neurol. 2016. DOI: 10.1111/ene.12889.  
     https://doi.org/10.1111/ene.12889
 
 17. European Academy of Neurology. **EAN Guideline on Palliative Care of People with Severe, Progressive Multiple Sclerosis.** J Palliat Med. 2020.  
@@ -1181,14 +1181,14 @@ Rzetelna praktyka neurologiczna łączy prawdę o rokowaniu z pokorą wobec niep
 
 ### 27.3. Piśmiennictwo dotyczące chorób neurologicznych
 
-18. Adamczyk A, Kwiatkowska M, Filipczak-Bryniarska I. **Stanowisko Polskiego Towarzystwa Medycyny Paliatywnej dotyczące kwalifikacji do opieki paliatywnej i postępowania z pacjentem ze stwardnieniem zanikowym bocznym i stwardnieniem rozsianym.** Medycyna Paliatywna. 2018;10(3):115–130.  
+18. Anna Adamczyk, Magdalena Kwiatkowska, Iwona Filipczak-Bryniarska. **Stanowisko Polskiego Towarzystwa Medycyny Paliatywnej dotyczące kwalifikacji do opieki paliatywnej i postępowania z pacjentem ze stwardnieniem zanikowym bocznym i stwardnieniem rozsianym.** Medycyna Paliatywna. 2018;10(3):115–130.  
     https://ppm.edu.pl/info/article/UJCM02aa8edb556a47b895e94c0341f604b7/
 
-19. Garon M, Weck C, Rosqvist K, Odin P, Schrag A, Krikmann Ü, Pedrosa DJ, Antonini A, Lorenzl S, Martins Pereira S, Paal P. **A systematic practice review: providing palliative care for people with Parkinson’s disease and their caregivers.** Palliat Med. 2024;38(1). DOI: 10.1177/02692163231214408.  
+19. Michela Garon, Christiane Weck, Kristina Rosqvist, Per Odin, Anette Schrag, Ülle Krikmann, David J. Pedrosa, Angelo Antonini, Stefan Lorenzl, Sandra Martins Pereira, Piret Paal. **A systematic practice review: providing palliative care for people with Parkinson’s disease and their caregivers.** Palliat Med. 2024;38(1). DOI: 10.1177/02692163231214408.  
     https://doi.org/10.1177/02692163231214408
 
-20. van der Steen JT, Radbruch L, Hertogh C, de Boer ME, Hughes JC, Larkin P, Francke AL, Jünger S, Gove D, Firth P, Koopmans RTCM, Volicer L, European Association for Palliative Care. **White paper defining optimal palliative care in older people with dementia.** Palliat Med. 2014;28(3):197–209.  
-    https://doi.org/10.1177/0269216313493685
+20. Agnieszka Toczek-Wasiak, Rafał Kubiak, Tomasz Dzierżanowski. **Practices to overcome the inexistence of Advance Care Planning in Poland.** Z Evid Fortbild Qual Gesundhwes. 2023;180:139–142. DOI: 10.1016/j.zefq.2023.04.015.  
+    https://doi.org/10.1016/j.zefq.2023.04.015
 
 21. National Institute for Health and Care Excellence. **Motor neurone disease: quality statement 5 – planning for end of life care.** NICE QS126.  
     https://www.nice.org.uk/guidance/qs126/chapter/quality-statement-5-planning-for-end-of-life-care
