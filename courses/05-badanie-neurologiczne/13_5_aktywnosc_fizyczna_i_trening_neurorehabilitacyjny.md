@@ -156,7 +156,7 @@ Nie ma jednego uniwersalnego progu liczby powtórzeń, po którym każdy pacjent
 
 ### 3.9. Schemat zależności funkcjonalnych
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
  A[Cel pacjenta i problem funkcjonalny] --> B[Ocena neurologiczna i ogólna]
  B --> C[Ocena ryzyka i możliwości]
@@ -171,7 +171,7 @@ flowchart TD
  I -->|Pogorszenie lub objawy alarmowe| L[Przerwanie i ocena kliniczna]
  K --> D
  J --> H
-\`\`\`
+```
 
 ---
 
@@ -823,7 +823,7 @@ Po ustalonym okresie powtórzyć wybrane pomiary w podobnych warunkach. Ocenić 
 
 ### 15.8. Algorytm decyzyjny
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
  A[Pacjent zgłasza ograniczenie funkcjonalne] --> B{Czy występują objawy alarmowe?}
  B -->|Tak| C[Przerwij aktywność i uruchom właściwą pomoc]
@@ -843,7 +843,7 @@ flowchart TD
  O -->|Cel osiągnięty| P[Utrzymanie i transfer do codzienności]
  O -->|Nie| Q[Analiza przyczyn i modyfikacja programu]
  Q --> I
-\`\`\`
+```
 
 ---
 
