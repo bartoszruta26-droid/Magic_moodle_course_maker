@@ -1086,6 +1086,32 @@ Po niezaliczeniu uczestnik otrzymuje opis konkretnych braków, materiał do powt
 Odpowiedzialna komplementarność łączy otwartość na różnorodne tradycje z wymaganiem rzetelnej oceny ich zastosowania. Prawda wymaga odróżnienia dowodu od hipotezy; piękno wyraża się w godnym sposobie sprawowania opieki; sprawiedliwość obejmuje dostępność i uczciwe gospodarowanie zasobami; pokój i miłość bliźniego wymagają dobrowolności, bezpieczeństwa oraz troski o człowieka niezależnie od jego przekonań. Kolejnym etapem opracowania jest przyporządkowanie wiarygodnych źródeł i materiałów multimedialnych do poszczególnych efektów uczenia się.
 
 
+
+## Bibliografia rozszerzona — kwerenda VII.A: WHO, NCCIH i EMA
+
+Poniższe odnośniki prowadzą do publicznych zasobów instytucjonalnych; ich istnienie i podstawowy opis sprawdzono w wyszukiwaniu 1 grudnia 2026 r. Weryfikacja odnośnika nie oznacza niezależnej recenzji każdego twierdzenia w niniejszym rozdziale ani zgody na reprodukowanie materiałów.
+
+| Podrozdziały | Źródło instytucjonalne | Zadanie analityczne |
+|---|---|---|
+| 1.4.1–6, 18–20 | [WHO — Global traditional medicine strategy 2025–2034](https://www.who.int/publications/i/item/9789240113176) | Oddzielić cele polityki zdrowotnej od dowodów klinicznych |
+| 1.4.16, 25, 35, 44 | [WHO — Global research priorities and agenda for TCIM 2025–2034](https://www.who.int/publications/i/item/9789240124738) | Zidentyfikować luki badawcze |
+| 1.4.35, 40, 48 | [WHO — Global reference list of TCIM indicators](https://www.who.int/publications/i/item/9789240118386) | Zestawić mierniki procesu i wyniku |
+| 1.4.3, 6, 19, 40 | [WHO — Global report on TCIM 2024](https://www.who.int/publications/i/item/9789240111387) | Przeanalizować różnice między systemami opieki |
+| 1.4.17, 18, 19 | [NCCIH — Safe Use of Complementary Health Products and Practices](https://www.nccih.nih.gov/health/safety/) | Zbudować kartę ryzyka |
+| 1.4.9, 17, 41–45 | [NCCIH — Are You Considering a Complementary Health Approach?](https://www.nccih.nih.gov/health/are-you-considering-a-complementary-health-approach?nav=govd) | Opracować rozmowę o suplementach i lekach |
+| 1.4.9, 17, 46 | [EMA — Herbal medicinal products](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products) | Rozróżnić jakość farmaceutyczną i rodzaj dowodów |
+| 1.4.9, 16, 41 | [EMA — EU herbal monographs and list entries](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries) | Porównać wskazania tradycyjne i dobrze ugruntowane |
+| 1.4.9, 17 | [EMA — Herbal medicinal products: questions and answers](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/herbal-medicinal-products-questions-answers) | Wyjaśnić znaczenie rejestracji tradycyjnej |
+
+### Seminarium VII.A. Porównanie trzech modeli uzasadnienia
+
+Student wybiera jedno zastosowanie roślinnego produktu leczniczego i opisuje trzy różne uzasadnienia: przekaz tradycyjny, charakterystykę jakościową surowca i wynik badania klinicznego. Odróżnia dokumentację rejestracyjną od metaanalizy efektywności. Zapisuje, jakich danych brakuje, by wyciągnąć wniosek o korzyści dla konkretnej osoby.
+
+### Seminarium VII.B. Sprawiedliwość w dostępie do opieki
+
+Student wykorzystuje zestaw wskaźników WHO do zaprojektowania trzech miar dostępności programu społecznego. Oddziela liczbę świadczeń od korzyści zdrowotnej. Rozważa koszty alternatywne, brak dojazdu oraz ograniczenia wynikające z niepełnosprawności. Nie przyjmuje, że sama instytucjonalna akceptacja praktyki jest dowodem jej skuteczności.
+
+
 ## Materiały zewnętrzne — drugi przebieg
 
 | Sekcja | Materiał (EN) | Zastosowanie |
