@@ -14,17 +14,54 @@ Katecheza katolicka przedstawia własne wyznanie jako określoną tradycję wiar
 
 ### 2. Wolność aktu wiary
 
+
+#### Przekonanie i przymus
+
+| Element | Znaczenie | Zastosowanie |
+|---|---|---|
+| Wyjaśnienie | Argumenty i pytania | Dobrowolna odpowiedź |
+| Przymus | Groźba sankcji za niewiarę | Niedopuszczalny w akcie wiary |
+
+```mermaid
+flowchart TD
+ A[Zaproszenie] --> B{Dobrowolna odpowiedź?}
+ B -->|Tak| C[Dialog]
+ B -->|Odmowa| D[Uszanowanie decyzji]
+```
+
+**Studium przypadku:** Uczeń odmawia recytacji Credo. Oceń wiedzę na podstawie parafrazy artykułów wiary, bez wymogu osobistego wyznania.
+
+
 Dignitatis humanae 2 i 10 oraz KPK kan. 748 §2 wykluczają przymuszanie do przyjęcia wiary katolickiej. Wolność od przymusu nie oznacza twierdzenia, że wszystkie doktryny są równoważne. Katecheta może argumentować na rzecz nauki Kościoła, ale nie może wymuszać osobistej deklaracji. W grupie szkolnej należy ponadto respektować właściwe przepisy i zasady uczestnictwa.
 
 **Ćwiczenie:** Opracuj odpowiedź na odmowę wypowiedzenia wyznania wiary podczas zadania poznawczego.
 
 ### 3. Dialog ekumeniczny
 
+
+#### Materiał do analizy
+
+[Pope: Christians’ restless search for Truth leads us to interreligious dialogue](https://www.youtube.com/watch?v=rb8PjPmUinc) — Vatican News – English. Wskaż związek poszukiwania prawdy z dialogiem i porównaj z Nostra aetate 2.
+
+Status: tytuł, adres i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełnego nagrania nie obejrzano. Materiał obcojęzyczny; dostępność polskich napisów do sprawdzenia.
+
+
 Unitatis redintegratio 3–4 wskazuje na istniejące więzi między chrześcijanami oraz potrzebę uczciwego poznawania różnic. Wspólny chrzest nie usuwa rozbieżności dotyczących Eucharystii, urzędu czy rozumienia Tradycji. Nie należy utożsamiać wspólnego spotkania edukacyjnego z automatycznym dopuszczeniem do wszystkich sakramentów.
 
 **Ćwiczenie:** Porównaj katolickie i luterańskie źródło o chrzcie, osobno zapisując zgodności i rozbieżności.
 
 ### 4. Judaizm
+
+
+#### Porównanie świąt
+
+| Element | Znaczenie | Zastosowanie |
+|---|---|---|
+| Pesach | Pamięć wyjścia z Egiptu | Tradycja żydowska |
+| Wielkanoc | Zmartwychwstanie Syna Bożego | Tradycja chrześcijańska |
+
+**Studium przypadku:** Uczeń utożsamia oba święta. Wyjaśnij historyczne związki i odrębne znaczenia bez sugerowania, że współczesny judaizm jest niepełną wersją chrześcijaństwa.
+
 
 Nostra aetate 4 przypomina o duchowej więzi chrześcijaństwa z narodem żydowskim i odrzuca antysemityzm. Interpretacja tekstów pasyjnych nie może przypisywać zbiorowej odpowiedzialności wszystkim Żydom dawniej ani obecnie. Judaizm współczesny nie jest wyłącznie tłem historycznym chrześcijaństwa; ma własne żywe tradycje interpretacyjne.
 
@@ -74,47 +111,27 @@ KPK kan. 844 reguluje określone sytuacje udzielania sakramentów poza zwykłymi
 
 ### 12. Ocena wiedzy
 
-Uczestnik może poprawnie przedstawić naukę, której osobiście nie podziela. Egzamin powinien oceniać znajomość źródła, rozumowanie i rzetelność porównania, nie osobiste wyznanie. Wymagania należy przedstawić przed zajęciami.
 
-**Ćwiczenie:** Przygotuj rubrykę oceny porównania dwóch stanowisk bez oceniania przekonań.
+#### Ocena
 
-## 2. Przebieg analityczny
-
-| Zagadnienie | Zadanie praktyczne | Kryterium |
+| Element | Znaczenie | Zastosowanie |
 |---|---|---|
-| Tożsamość konfesyjna | Porównaj wyznanie wiary z opisem jego historii; wskaż różnicę celu i kryterium poprawności. | Poprawność źródłowa i uzasadnienie |
-| Wolność aktu wiary | Opracuj odpowiedź na odmowę wypowiedzenia wyznania wiary podczas zadania poznawczego. | Poprawność źródłowa i uzasadnienie |
-| Dialog ekumeniczny | Porównaj katolickie i luterańskie źródło o chrzcie, osobno zapisując zgodności i rozbieżności. | Poprawność źródłowa i uzasadnienie |
-| Judaizm | Przygotuj lekcję o Paschach, rozróżniając żydowski Pesach i chrześcijańską Wielkanoc. | Poprawność źródłowa i uzasadnienie |
-| Islam | Porównaj sposób przedstawiania Syna Bożego w chrześcijaństwie i islamie bez zacierania różnic. | Poprawność źródłowa i uzasadnienie |
-| Religie azjatyckie | Zbuduj słownik trzech terminów z podaniem tradycji i granic analogii. | Poprawność źródłowa i uzasadnienie |
-| Ateizm i agnostycyzm | Zaprojektuj dyskusję o źródłach norm moralnych bez wymagania deklaracji światopoglądowej. | Poprawność źródłowa i uzasadnienie |
-| Hierarchia prawd | Ułóż mapę zależności między nauką o Trójcy, wcieleniu i sakramentach. | Poprawność źródłowa i uzasadnienie |
-| Język i stereotypy | Popraw pięć stereotypowych zdań, zastępując je sprawdzalnymi opisami. | Poprawność źródłowa i uzasadnienie |
-| Wspólne działanie | Zaprojektuj międzyreligijną akcję pomocy sąsiedzkiej z równym dostępem. | Poprawność źródłowa i uzasadnienie |
-| Granice uczestnictwa liturgicznego | Oddziel zaproszenie na spotkanie edukacyjne od informacji o przyjmowaniu sakramentów. | Poprawność źródłowa i uzasadnienie |
-| Ocena wiedzy | Przygotuj rubrykę oceny porównania dwóch stanowisk bez oceniania przekonań. | Poprawność źródłowa i uzasadnienie |
-
-### Schemat pracy ze źródłem
+| Wiedza | Poprawne przedstawienie nauczania | Oceniana |
+| Przekonanie | Osobista identyfikacja | Nie jest kryterium testu |
 
 ```mermaid
 flowchart TD
- A[Pytanie] --> B[Źródło pierwotne]
- B --> C[Kontekst]
- C --> D[Interpretacja]
- D --> E[Zastosowanie]
- E --> F[Kontrola i korekta]
-```
-
-### Schemat planowania lekcji
-
-```mermaid
-flowchart LR
- A[Cel] --> B[Materiał]
- B --> C[Ćwiczenie]
+ A[Zadanie] --> B[Analiza źródła]
+ B --> C[Ocena argumentu]
  C --> D[Informacja zwrotna]
- D --> E[Poprawa]
 ```
+
+**Studium przypadku:** Osoba niewierząca poprawnie wyjaśnia dogmat. Przyznaj wynik według kryteriów wiedzy, niezależnie od deklaracji.
+
+
+Uczestnik może poprawnie przedstawić naukę, której osobiście nie podziela. Egzamin powinien oceniać znajomość źródła, rozumowanie i rzetelność porównania, nie osobiste wyznanie. Wymagania należy przedstawić przed zajęciami.
+
+**Ćwiczenie:** Przygotuj rubrykę oceny porównania dwóch stanowisk bez oceniania przekonań.
 
 ## 3. Przebieg dydaktyczny
 
@@ -184,9 +201,9 @@ flowchart LR
 
 ### Stan jakości
 
-- 12 zagadnień, 12 ćwiczeń warsztatowych, 12 pytań, 2 diagramy Mermaid i tabela.
+- 12 zagadnień, 12 ćwiczeń, 12 pytań, 2 diagramy i 3 tabele rozmieszczone kontekstowo.
 - Bibliografia wstępna; adresy i wydania wymagają weryfikacji.
-- Brak zweryfikowanych bezpośrednich nagrań, odrębnych studiów przypadków i testu Moodle.
+- Dodano trzy krótkie przypadki i konkretny materiał wideo; pełna recenzja nagrań i test Moodle pozostają otwarte.
 - Nie osiągnięto docelowej objętości 50 000 znaków; materiał pozostaje w opracowaniu.
 
 [Spis treści](course.md)
