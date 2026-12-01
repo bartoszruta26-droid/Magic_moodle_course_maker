@@ -281,3 +281,146 @@ W sytuacjach szkolnych lub parafialnych należy dostosować czas, liczbę osób,
 ### Zadanie kończące pierwszy przebieg
 
 Opracuj jedną kartę celu nadrzędnego i pięć kart celów szczegółowych, zgodnych z modelem rozdziału. Dołącz tabelę oceny, jeden fikcyjny przypadek oraz trzy alternatywne metody pracy. Dla każdej metody podaj mierzalny rezultat i granicę oceny. Osobno zaznacz, które twierdzenia pochodzą z Biblii, Katechizmu, nauczania papieskiego i Ksiąg Objawienia, a które są propozycją dydaktyczną autora.
+
+## 15. Cele integralnej katechezy w świetle nauczania Kościoła
+
+*Dyrektorium ogólne o katechizacji* opisuje współzależne zadania katechezy: rozwijanie poznania wiary, wychowanie liturgiczne, formację moralną, nauczanie modlitwy, wychowanie do życia wspólnotowego i do misji. To ważne doprecyzowanie przyjętego w tej lekcji pięciowymiarowego modelu: model ten ma funkcję dydaktyczną i nie zastępuje pełnego katalogu zadań katechezy przedstawionego w dokumentach kościelnych. W szczególności liturgia i misyjność nie powinny rozpłynąć się w ogólnych kategoriach „praktyka” i „społeczność”.
+
+### 15.1. Konkordancja modelu pięciu celów z sześcioma zadaniami katechezy
+
+| Zadanie opisane w Dyrektorium | Dominujący wymiar pięciowymiarowego modelu | Wymiar współpracujący | Przykładowy sprawdzalny rezultat |
+|---|---|---|---|
+| Poznanie wiary | Poznawczy | Duchowy | Uczestnik objaśnia treść wyznania wiary, wskazując źródło |
+| Wychowanie liturgiczne | Duchowy | Poznawczy i praktyczny | Rozpoznaje części obrzędu i odpowiedzialność uczestników |
+| Formacja moralna | Moralny | Społeczny | Analizuje przedmiot, intencje i okoliczności działania |
+| Nauczanie modlitwy | Duchowy | Poznawczy | Rozróżnia formy modlitwy i potrafi przygotować rozważanie |
+| Wychowanie do życia wspólnotowego | Społeczny | Moralny | Opracowuje zasady dialogu i ochrony uczestników |
+| Wprowadzenie w misję | Praktyczny i społeczny | Poznawczy | Projektuje pomoc lub świadectwo bez naruszania wolności odbiorców |
+
+Żadne przyporządkowanie nie jest jednoznaczne. Jedna dobrze skonstruowana lekcja może realizować kilka zadań, lecz nie należy z tego wyciągać wniosku, że każde zadanie występuje automatycznie. Jeśli w scenariuszu nie ma kontaktu z liturgią lub modlitwą, nie wystarczy nazwać zajęć „formacją integralną”, by wykazać osiągnięcie tych celów.
+
+Źródła: [Dyrektorium ogólne o katechizacji — tekst opublikowany przez Stolicę Apostolską](https://www.vatican.va/roman_curia/congregations/cclergy/documents/rc_con_cclergy_doc_11081997_gdc_en.html); [Catechesi tradendae — tekst polski](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html), zwłaszcza numer 20.
+
+### 15.2. Dlaczego cel katechezy nie może sprowadzać się do egzaminu
+
+Wyobraźmy sobie uczestnika, który uzyskuje maksymalny wynik w teście z definicji, ale podczas spotkań systematycznie zawstydza innych i ignoruje ich pytania. Egzamin potwierdził znajomość treści, nie zaś zdolność dialogu i zastosowania zasad moralnych. Z drugiej strony osoba spokojna, uczynna i aktywna może jeszcze wymagać pomocy w rozumieniu podstawowych pojęć. Należy więc stosować zróżnicowane narzędzia oceny, a nie klasyfikować uczestników na „dobrych” i „złych” na podstawie jednej aktywności.
+
+Rzetelny pomiar powinien zachowywać trzy granice. Po pierwsze, ocenia tylko to, co zadanie rzeczywiście ujawnia. Po drugie, uwzględnia dostępność narzędzia: trudność z pisaniem nie dowodzi braku rozumienia. Po trzecie, nie przekształca praktyk religijnych, intencji i wrażliwych doświadczeń w dane rankingowe. W katechezie ochrona sumienia uczestnika jest warunkiem prawidłowej pedagogiki.
+
+## 16. Cele poznawcze pogłębione: kompetencja czytania źródeł i rozumowania
+
+Wiedza religijna obejmuje przynajmniej cztery różne typy treści: opis wydarzenia, interpretację teologiczną, normę i propozycję praktyki. Częstym błędem jest przenoszenie wypowiedzi z jednej kategorii do drugiej bez odpowiedniego uzasadnienia. Opowiadanie o obmyciu nie jest jeszcze samo w sobie kompletnym prawem sakramentalnym, a współczesna analogia katechetyczna nie jest automatycznie wypowiedzią doktrynalną.
+
+### 16.1. Ćwiczenie czterech kolumn
+
+Uczestnik otrzymuje fragment Pisma, tekst Katechizmu, przepis prawny oraz akapit materiału szkoleniowego. Ma wskazać: kto mówi, jaki jest rodzaj tekstu, jakie jest podstawowe twierdzenie i do jakiej kwestii tekst może zostać zastosowany. Gdy nie potrafi ustalić daty lub kontekstu, powinien zgłosić potrzebę weryfikacji. Wysoka jakość pracy obejmuje rozpoznanie własnej niewiedzy, a nie tylko szybkie udzielenie odpowiedzi.
+
+| Rodzaj tekstu | Pytanie krytyczne | Typowy błąd |
+|---|---|---|
+| Perykopa biblijna | Jaki jest kontekst i gatunek? | Cytat oderwany od adresata i sytuacji |
+| Wypowiedź doktrynalna | Czy dotyczy definicji, interpretacji czy praktyki? | Przypisanie dokumentowi tezy, której nie zawiera |
+| Norma kanoniczna | Kto jest adresatem i w jakim porządku obowiązuje? | Rozszerzenie obowiązku na inne osoby lub wspólnoty |
+| Materiał formacyjny | Czy jest źródłem czy opracowaniem? | Uznanie autorskiego scenariusza za normę |
+| Zapis z Ksiąg Objawienia | Jak brzmi aktualna redakcja i jej kontekst? | Cytowanie dawnego wariantu mimo późniejszej korekty |
+
+### 16.2. Algorytm kontroli cytatu
+
+```mermaid
+flowchart TD
+ A["Twierdzenie wymagające źródła"] --> B["Ustal dokument i autora"]
+ B --> C["Sprawdź numer, wersję i kontekst"]
+ C --> D{"Czy tekst rzeczywiście wspiera twierdzenie?"}
+ D -->|Tak| E["Zapisz wniosek i odsyłacz"]
+ D -->|Nie| F["Skoryguj twierdzenie lub odrzuć cytat"]
+ F --> B
+ E --> G["Sprawdź zakres interpretacji"]
+```
+
+Dla dokumentów zmienianych w repozytorium zapisuje się numer księgi i kanonu, a przy szczególnie istotnych analizach także identyfikator wersji pliku. Jest to metoda odtwarzalności pracy, nie dowód prawdziwości dowolnej interpretacji.
+
+## 17. Cele moralne pogłębione: sumienie, odpowiedzialność i sprawiedliwość naprawcza
+
+Kształcenie sumienia jest czymś więcej niż zapamiętaniem katalogu zakazów. Uczestnik powinien umieć rozpoznać dobro chronione przez normę, rzeczywiste podmioty działania, zakres odpowiedzialności, możliwe alternatywy i obowiązek naprawienia szkody. W sytuacjach konfliktowych szczególne znaczenie ma odróżnienie winy moralnej, odpowiedzialności prawnej i obowiązku pomocy. Są to powiązane, ale nie identyczne zagadnienia.
+
+### 17.1. Pięć pytań analizy moralnej
+
+1. **Co się wydarzyło?** Oddziel fakty potwierdzone od przypuszczeń oraz relacji pośrednich.
+2. **Kogo to dotyczy?** Rozpoznaj osoby pokrzywdzone, sprawcę, świadków i osoby zależne.
+3. **Jakie dobro lub prawo jest zagrożone?** Nie redukuj problemu do emocjonalnej oceny sytuacji.
+4. **Jakie środki są dopuszczalne i proporcjonalne?** Dobry zamiar nie legalizuje każdego środka.
+5. **Co przywraca sprawiedliwość i bezpieczeństwo?** Naprawa szkody nie zawsze oznacza pojednanie; odbudowa zaufania wymaga dodatkowych podstaw.
+
+Model ma charakter dydaktyczny. W praktyce prawnej, medycznej i psychologicznej mogą być potrzebne procedury specjalistyczne oraz kompetentna pomoc. Nie wolno zastępować ich ogólną katechezą.
+
+### 17.2. Przypadek: pomówienie w grupie internetowej
+
+Wspólnota publikuje krytyczną informację dotyczącą uczestnika. Informacja okazuje się błędna. Jedna osoba proponuje natychmiastowe usunięcie wpisu i milczenie; druga żąda publicznego wskazania każdego, kto udostępnił treść. Uczestnicy mają zaproponować rozwiązanie, które powstrzyma dalszą szkodę, sprostuje nieprawdę, uwzględni prawa zainteresowanych i nie wywoła zbędnej eskalacji. Rozważają różnicę między usunięciem informacji, sprostowaniem, przeprosinami, naprawieniem wymiernej szkody i dochodzeniem odpowiedzialności.
+
+Kryterium oceny: każda proponowana czynność ma określonego adresata, uzasadnienie i realistyczny skutek. Zadanie nie wymaga wskazywania prawdziwych osób ani publicznej spowiedzi. Prowadzący zachowuje szczególną ostrożność, gdy uczestnik ujawnia realną krzywdę.
+
+## 18. Cele duchowe pogłębione: mistagogia, modlitwa i rozeznawanie
+
+Wymiar duchowy wymaga rozróżnienia trzech rzeczy: treści nauczania o modlitwie, umiejętności uczestniczenia w proponowanej praktyce oraz osobistego życia religijnego. Pierwsze dwie mogą być przedmiotem dydaktycznej informacji zwrotnej w granicach dobrowolności; trzecia nie nadaje się do zewnętrznej punktacji. Ta granica chroni zarówno autentyczność modlitwy, jak i wolność sumienia.
+
+Wprowadzenie mistagogiczne może rozpoczynać się od symbolu, lecz prowadzi ku znaczeniu obrzędu i ku odpowiedzialnemu życiu, a nie jedynie ku zapamiętaniu barw, przedmiotów i gestów. Przykładowo praca z wodą nie kończy się pytaniem, jaki ma kolor lub właściwości fizyczne. Uczestnik bada znaczenie znaku w odpowiedniej tradycji, jego związek z tekstami biblijnymi i granice analogii.
+
+### 18.1. Projekt ciszy i medytacji słowa
+
+Przygotuj dziesięciominutowy moduł zawierający: wprowadzenie do tekstu biblijnego, możliwość dobrowolnego pozostania w ciszy, krótkie pytanie do refleksji i alternatywne zadanie interpretacyjne. Uczestnik może wykonać zadanie bez ujawniania osobistych przeżyć. Nie używa się sugestii, że brak odczuć dowodzi braku wiary, winy lub niewłaściwego stanu duchowego.
+
+### 18.2. Ochrona osób w kryzysie
+
+Ćwiczenia duchowe nie zastępują leczenia ani interwencji kryzysowej. Gdy treść dotyczy cierpienia, żałoby lub winy, prowadzący dopuszcza przerwę i rezygnację z aktywności, nie interpretuje objawów choroby jako moralnego upadku i w razie potrzeby kieruje uczestnika do właściwej pomocy. W planie dydaktycznym określa się sposób postępowania w razie ujawnienia zagrożenia życia lub zdrowia.
+
+## 19. Cele społeczne pogłębione: od miłosierdzia do projektowania instytucji pomocowych
+
+Uczynki miłosierdzia mają wymiar osobisty, ale nie znoszą konieczności prawidłowego organizowania pomocy. Dobry program społeczny powinien umieć odpowiedzieć na pytania o zasoby, kompetencje, bezpieczeństwo, dostępność, ochronę danych i sposób rozliczenia działań. Pomoc, która nie dociera do adresata, pozostaje niewystarczająca niezależnie od szlachetnych deklaracji.
+
+### 19.1. Projekt: punkt wymiany materiałów dydaktycznych
+
+Grupa planuje nieodpłatną wymianę podręczników, narzędzi edukacyjnych i pomocy do katechezy. Potrzeba wynika z kosztów uczestnictwa w zajęciach oraz nierównego dostępu do materiałów.
+
+| Obszar | Pytanie organizacyjne | Przykład kontroli |
+|---|---|---|
+| Dostępność | Czy uczestnik może skorzystać bez telefonu lub konta? | Alternatywny zapis papierowy |
+| Równość | Czy zasady są jednakowe i jawne? | Regulamin przydziału |
+| Odpowiedzialność | Kto odpowiada za stan i zwrot materiałów? | Karta zasobów |
+| Prywatność | Jakie dane są rzeczywiście potrzebne? | Minimalizacja zakresu |
+| Bezpieczeństwo | Czy materiały są sprawne i odpowiednie dla wieku? | Kontrola przed wydaniem |
+| Trwałość | Co stanie się po odejściu organizatora? | Plan przekazania obowiązków |
+
+Praktyczne sprawozdanie powinno opisywać liczbę osób, które skorzystały z programu, charakter faktycznie usuniętej bariery i zgłoszone trudności. Nie należy publikować danych pozwalających identyfikować osoby w szczególnie trudnej sytuacji.
+
+## 20. Cele praktyczne pogłębione: odpowiedzialność za produkt katechetyczny
+
+Produktem edukacyjnym może być scenariusz, karta pracy, nagranie, plansza SVG, diagram Mermaid, zestaw źródeł lub plan zajęć. Jego jakość nie wynika wyłącznie z estetyki. Materiał musi być poprawny, dostępny, możliwy do wykorzystania i aktualizowania oraz odpowiedzialny wobec praw innych osób.
+
+### 20.1. Lista kontroli produktu
+
+- Zgodność tytułu, numeracji i odsyłaczy ze spisem treści.
+- Wyraźne rozróżnienie źródła, streszczenia i komentarza autorskiego.
+- Sprawdzalność cytatów i wersji dokumentów.
+- Czytelność tabel i diagramów także przy niewielkiej szerokości ekranu.
+- Dostępna alternatywa dla filmu lub grafiki.
+- Prawidłowe oznaczenie zakresu praw do materiału.
+- Brak fałszywych deklaracji dotyczących ważności sakramentów i kompetencji urzędowych.
+- Kontrola powtarzanych akapitów oraz zbędnych parafraz z wcześniejszych lekcji.
+- Zadania wymagające rozumienia i zastosowania, a nie wyłącznie przepisywania.
+- Możliwość poprawy błędu bez utraty oryginalnego źródła.
+
+### 20.2. Warsztat: poprawa wadliwej karty pracy
+
+Uczestnik otrzymuje kartę z trzema typowymi błędami: fragment Pisma bez odniesienia, nieczytelny schemat oraz zadanie polegające na publicznym ujawnieniu osobistych przekonań. Poprawia kartę, uzasadniając każdą zmianę. Dodatkowo wykrywa zdanie przekazujące prawidłowe twierdzenie, ale niedostosowane do poziomu grupy. Prawidłowa korekta nie powinna usuwać treści teologicznej tylko dlatego, że pierwotna redakcja była trudna.
+
+### Pytania kontrolne 21–30
+
+21. Jak sześć zadań katechezy opisanych w Dyrektorium mieści się w pięciu dydaktycznych wymiarach tej lekcji?
+22. Dlaczego przygotowanie do liturgii wymaga więcej niż pamięciowego opanowania symboli?
+23. Jak rozróżnić normę od komentarza w opracowaniu źródłowym?
+24. Czy brak odpowiedzi na pytanie o intymne przeżycie może być podstawą negatywnej oceny?
+25. Jakie są pierwsze kroki naprawy szkody po publikacji fałszywej informacji?
+26. Dlaczego można oceniać strukturę rozważania, ale nie działanie łaski?
+27. Jak postępować, gdy zadanie katechetyczne ujawnia potrzebę pomocy specjalistycznej?
+28. Który wskaźnik najlepiej opisuje powodzenie punktu wymiany materiałów?
+29. Co trzeba sprawdzić przed opublikowaniem ilustracji i filmu w kursie?
+30. Jak ocenić poprawność opracowania, które jest estetyczne, ale nie ma identyfikowalnych źródeł?
