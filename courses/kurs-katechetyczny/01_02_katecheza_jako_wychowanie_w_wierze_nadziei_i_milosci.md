@@ -976,3 +976,16 @@ Dobór obejmuje publicznie dostępne materiały Stolicy Apostolskiej i Vatican N
 **Zadanie:** zestawić nagranie z oficjalnym tekstem katechezy o nadziei z 8 maja 2024 (jednostka 50.1). Rozróżnić nadzieję teologalną, oczekiwanie konkretnego rezultatu oraz plan działania. Zaproponować przykład współdziałania Nadziei, Roztropności i Męstwa w macierzy Księgi IVa. Nie przypisywać tej macierzy autorowi audiencji.
 
 **Dostępność:** pełny odsłuch, napisy i język faktycznej ścieżki audio pozostają do sprawdzenia. W Moodle udostępnić również tekst źródłowy. Zgodnie z [instrukcją YouTube](https://help.youtube.com/support/youtube/bin/answer.py?answer=57788&topic=16647) można stosować odtwarzacz w trybie rozszerzonej prywatności; dla treści kierowanych do dzieci należy uwzględnić wymagania platformy. Nie kopiować plików filmowych bez odpowiedniej podstawy.
+
+### 50.5. Biblioteka multimedialna — sprawiedliwość oraz walka z pychą
+
+| Nagranie | Wydawca i data | Zastosowanie |
+|---|---|---|
+| [April 3 2024 General Audience Pope Francis](https://www.youtube.com/watch?v=Icc64_z8zhE) | Vatican News, 3.04.2024 | Audiencja z cyklu o wadach i cnotach: sprawiedliwość; zestawić z [tekstem audiencji](https://www.vatican.va/content/francesco/en/audiences/2024/documents/20240403-udienza-generale.html). |
+| [March 6 2024 General Audience Pope Francis](https://www.youtube.com/watch?v=HYxgbneqM9E) | Vatican News – English, 6.03.2024 | Audiencja z cyklu o wadach i cnotach: pycha; zestawić z [tekstem audiencji](https://www.vatican.va/content/francesco/en/audiences/2024/documents/20240306-udienza-generale.html) oraz Księgą XCIX, kan. 790–797. |
+
+**Warsztat sprawiedliwości:** uczestnicy opisują fikcyjny spór o podział obowiązków. Rozróżniają należne dobro, uprawnienie, zobowiązanie i możliwość naprawy. Odnoszą rozwiązanie do macierzy Księgi IVa: Sprawiedliwość — Miłosierdzie — Uzdrawianie. Nie utożsamiają uzdrawiania relacji z leczeniem medycznym ani nie uzależniają naprawienia szkody od przebaczenia.
+
+**Warsztat godności i dumy:** uczestnicy porównują uzasadnioną dumę z osiągnięcia, wdzięczność za otrzymane wsparcie i pychę przejawiającą się poniżaniem innych. Wykorzystują rozróżnienia Księgi XCIX. Przypominają, że szacunek do siebie nie wymaga umniejszania drugiej osoby. Wskazują, gdzie kończy się uzasadniona ocena działania, a zaczyna nieuprawniona ocena człowieka.
+
+**Stan weryfikacji 1.12.2026:** wyszukiwarka potwierdziła dwa konkretne nagrania, daty i oficjalne kanały wydawcy. Nie przeprowadzono odsłuchu; odsyłacze do tekstów audiencji wymagają osobnego sprawdzenia. Napisy i możliwość osadzenia w Moodle pozostają do kontroli. Łącznie dziewięć unikatowych adresów YouTube, w tym warianty tego samego wydarzenia.
