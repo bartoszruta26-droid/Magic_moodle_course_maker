@@ -320,6 +320,9 @@ Literatura apokaliptyczna wykorzystuje obrazy, liczby i wizje do przedstawienia 
 
 ### 25. Praktyka lectio divina
 
+**Warsztat specjalistyczny:** Lectio divina obejmuje tradycyjnie lekturę, medytację, modlitwę i kontemplację. W dydaktyce należy rozróżnić analizę tekstu od osobistej praktyki modlitewnej. Uczestnik może wykazać znajomość etapów bez ujawniania treści swojej modlitwy.
+
+
 **Materiał multimedialny:** [Reading the Bible as Meditation Literature](https://bibleproject.com/classroom/meditation-literature/) — BibleProject, język angielski. Wybierz sesję o Ps 1,1–3 i rozpoznaj paralelizm; odróżnij analizę literacką od modlitwy. Strona i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełny materiał wymaga recenzji. Źródło pomocnicze, nie Magisterium.
 
 
@@ -328,6 +331,9 @@ Tradycyjny model lectio divina obejmuje czytanie, medytację, modlitwę i kontem
 
 
 ### 26. Geografia i historia narracji biblijnej
+
+**Warsztat specjalistyczny:** Mapa biblijna powinna oznaczać różnicę między lokalizacją poświadczoną a hipotetyczną rekonstrukcją. W analizie podróży Pawła uczestnik porównuje kolejność miejsc w Dziejach Apostolskich z geografią świata śródziemnomorskiego. Nie utożsamia współczesnych granic państw z granicami starożytnych prowincji.
+
 
 Nazwy miejsc w Biblii mają znaczenie historyczne i literackie. Wędrówki patriarchów, wyjście z Egiptu, wygnanie babilońskie i działalność apostolska należą do odmiennych kontekstów. Mapa dydaktyczna powinna rozróżniać lokalizacje dobrze poświadczone od identyfikacji dyskusyjnych. Nie należy przedstawiać rekonstrukcji trasy jako pewnego wyniku badań, gdy źródła pozostają niejednoznaczne.
 
@@ -339,19 +345,31 @@ Nazwy miejsc w Biblii mają znaczenie historyczne i literackie. Wędrówki patri
 
 ### 27. Chronologia a kolejność kanoniczna
 
+**Warsztat specjalistyczny:** Chronologia wymaga osobnego oznaczenia czasu wydarzenia, powstania tradycji i redakcji tekstu. Przykładowo listy Pawłowe mogą poprzedzać ostateczną redakcję Ewangelii mimo późniejszego miejsca w kanonie. Daty sporne należy przedstawiać jako zakresy lub hipotezy.
+
+
 Kolejność ksiąg nie jest prostym kalendarzem ich powstawania. Listy Pawłowe umieszczono po Dziejach Apostolskich, choć część z nich powstała wcześniej niż ostateczna redakcja Ewangelii. Należy odróżniać czas opisywanego wydarzenia, powstawania tradycji i redakcji tekstu. Datowania historycznoliterackie często mają charakter przybliżony.
 
 ### 28. Cytaty Starego Testamentu w Nowym
 
+**Warsztat specjalistyczny:** Cytat starotestamentowy może pełnić funkcję argumentu, aluzji lub interpretacji wydarzenia. W Mt 2,15 przywołanie Oz 11,1 wymaga uwzględnienia pierwotnego odniesienia do Izraela i późniejszego zastosowania chrystologicznego. Oba konteksty należy zachować.
+
+
 Autorzy Nowego Testamentu wykorzystują teksty wcześniejsze w argumentacji i interpretacji wydarzeń. Cytat może odpowiadać greckiej tradycji Septuaginty, a nie dosłownie współczesnemu przekładowi hebrajskiego tekstu. Porównanie Hbr 10,5–7 z Ps 40 pomaga dostrzec znaczenie tradycji tekstualnej. Wniosek teologiczny wymaga uwzględnienia sposobu użycia cytatu przez autora.
 
 ### 29. Rozróżnienie przekładu i parafrazy
+
+**Warsztat specjalistyczny:** Parafraza może ułatwiać rozumienie, lecz nie powinna być oznaczana jako dosłowny cytat. W ćwiczeniu uczestnik porównuje dwa przekłady i własne streszczenie, wskazując miejsca, w których interpretacja wykracza poza brzmienie tekstu.
+
 
 Przekład dąży do oddania znaczenia tekstu w innym języku; parafraza może świadomie upraszczać lub rozwijać wypowiedź. W katechezie dla dzieci parafraza bywa pomocna, lecz powinna być oznaczona. Przy analizie dogmatycznej należy wrócić do uznanego wydania i sprawdzić kontekst.
 
 **Przypadek:** Uczestnik cytuje popularną grafikę jako werset biblijny. Prowadzący prosi o siglum i porównanie z wydaniem Biblii. Jeżeli grafika zawiera parafrazę, oznacza ją jako taką.
 
 ### 30. Pismo Święte i Tradycja apostolska
+
+**Warsztat specjalistyczny:** Dei Verbum 9–10 ujmuje Pismo i Tradycję w relacji do jednego depozytu wiary. Urząd Nauczycielski służy słowu Bożemu. W analizie należy odróżnić Tradycję apostolską od zmiennych zwyczajów lokalnych oraz od prywatnych interpretacji autora kursu.
+
 
 | Pojęcie | Odniesienie |
 |---|---|
