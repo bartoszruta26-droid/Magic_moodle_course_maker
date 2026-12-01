@@ -505,6 +505,12 @@ Zalecany układ pracy obejmuje lekturę, krótkie sprawdzenie rozumienia, analiz
 - Dei Verbum, 12.
 - Katechizm Kościoła Katolickiego, 1131, 1536–1600, 1735, 1750–1756.
 
-## 44. Stan prac
+## 44. Synteza i samodzielna praca uczestnika
 
-Pogłębiono chrystocentryzm, pedagogikę patrystyczną, epistemologię, warsztaty i organizację Moodle. Weryfikacja bibliografii, multimedia i audyt końcowy pozostają do wykonania.
+Definicja katechezy staje się operacyjna, gdy uczestnik potrafi wskazać związek między źródłem wiary, celem formacji, metodą i odpowiedzialnym działaniem. Zadanie końcowe polega na przygotowaniu własnej definicji w pięciu zdaniach, uzasadnieniu jej za pomocą trzech dokumentów oraz zaprojektowaniu krótkiej aktywności dydaktycznej. W uzasadnieniu należy odróżnić treść dokumentu od własnego wniosku.
+
+Uczestnik następnie analizuje konspekt pod kątem prawdy, piękna, sprawiedliwości, pokoju i miłości. Sprawdza, czy odnośniki prowadzą do rzeczywistych źródeł, czy język chroni godność adresata, czy zadanie jest dostępne i czy proponowana praktyka respektuje wolność oraz bezpieczeństwo. Jeżeli wykryje problem, przedstawia poprawioną wersję i wyjaśnia przyczynę zmiany. Tak rozumiana korekta jest ćwiczeniem odpowiedzialności za przekaz, a nie jedynie poprawianiem wyniku sprawdzianu.
+
+## 45. Stan prac
+
+Pogłębiono chrystocentryzm, pedagogikę patrystyczną, epistemologię, warsztaty i organizację Moodle. Osiągnięto minimalną objętość tekstu. Preferowana objętość 80 000 znaków pozostaje celem dalszego pogłębienia. Weryfikacja bibliografii, multimedia i audyt końcowy pozostają do wykonania.
