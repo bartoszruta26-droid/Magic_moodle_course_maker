@@ -539,6 +539,19 @@ Metadane i opisy obu publikacji odnaleziono w publicznym indeksie 1.12.2026. Pe�
 
 **Ćwiczenie 2. Rozwój dyrektorium.** Materiał konferencji episkopatu USA wskazuje na kolejne wydania dyrektorium z lat 1971, 1997 i 2020. Uczestnik opracowuje oś historyczną, następnie analizuje rolę Soboru Watykańskiego II, KKK i ewangelizacji w rozwoju katechezy. Odnotowuje, które twierdzenia pochodzą z nagrania, a które z dokumentów źródłowych. Film wprowadzający nie zastępuje lektury dyrektorium.
 
+### Przykłady katechezy papieskiej — dokumentacja dźwiękowa Vatican News
+
+| Materiał | Wydawca, data publikacji | Zastosowanie |
+|---|---|---|
+| [Jan Paweł II, Teologia ciała: 1. W rozmowie z Chrystusem o podstawach rodziny](https://www.youtube.com/watch?v=ASuIXRn-boM) | Vatican News – Polski, 2.12.2023 | Chrystocentryzm, antropologia, katecheza rodzinna |
+| [Jan Paweł II, Teologia ciała: 39. Pożądliwość a sens oblubieńczy i rodzicielski ciała](https://www.youtube.com/watch?v=Kc_v4EfRvrg) | Vatican News – Polski, 19.01.2024 | Hermeneutyka, antropologia, rozeznawanie moralne |
+
+Obie publikacje zawierają według opisu polskie streszczenie papieskie oraz katechezę z polskim tłumaczeniem. Daty dotyczą publikacji nagrań, nie wygłoszenia katechez. Metadane sprawdzono w publicznym indeksie 1.12.2026; pełnego odsłuchu nie wykonano.
+
+**Zadanie A — metoda chrystocentryczna.** Po odsłuchaniu pierwszego materiału uczestnik wskazuje tekst biblijny stanowiący podstawę rozważania, sposób przejścia od tekstu do antropologii i znaczenie wniosku dla życia rodzinnego. Porównuje ten sposób nauczania z Catechesi tradendae 5–6 oraz Księgą Ia, kan. 5a i 8a–9a. Oddziela słowa autora od własnego komentarza.
+
+**Zadanie B — język moralny.** Drugi materiał jest rozszerzeniem dla dorosłych uczestników i katechetów. Należy rozpoznać różnicę między pojęciami antropologicznymi, moralnymi i psychologicznymi oraz zestawić ją z kan. 780–789 Księgi XCIX. Praca ma charakter analizy pojęć: uczestnik nie ujawnia prywatnych doświadczeń ani nie dokonuje publicznej oceny sumienia innych osób. Dla małoletnich prowadzący dobiera materiał adekwatny do wieku.
+
 ## 46. Stan prac
 
-Pogłębiono chrystocentryzm, pedagogikę patrystyczną, epistemologię, warsztaty i organizację Moodle. Osiągnięto minimalną objętość tekstu. Preferowana objętość 80 000 znaków pozostaje celem dalszego pogłębienia. Rozpoczęto przebieg multimedialny: cztery materiały z rozpoznanymi metadanymi. Pełna weryfikacja nagrań, dalsza selekcja, bibliografia i audyt końcowy pozostają do wykonania.
+Pogłębiono chrystocentryzm, pedagogikę patrystyczną, epistemologię, warsztaty i organizację Moodle. Osiągnięto minimalną objętość tekstu. Preferowana objętość 80 000 znaków pozostaje celem dalszego pogłębienia. Rozpoczęto przebieg multimedialny: sześć materiałów z rozpoznanymi metadanymi. Pełna weryfikacja nagrań, dalsza selekcja, bibliografia i audyt końcowy pozostają do wykonania.
