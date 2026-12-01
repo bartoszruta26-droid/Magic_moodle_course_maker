@@ -326,6 +326,139 @@ Dostęp do opieki zależy m.in. od geografii, transportu, języka, niepełnospra
 Uczestnik przygotowuje plan zajęć dla grupy obejmującej osobę z ograniczoną mobilnością, osobę niesłyszącą i opiekuna samotnie wychowującego dziecko. Określa dostępność sali, sposób przekazywania informacji, godziny i możliwość odmowy udziału. Nie uzależnia pomocy od nabycia dodatkowych produktów ani od uczestnictwa religijnego.
 
 
+
+## 1.6.29. Zintegrowane zarządzanie chorobami przewlekłymi
+
+Plan osoby z wielochorobowością wymaga priorytetyzacji celów, ponieważ pojedyncze wytyczne dla każdej choroby mogą prowadzić do nadmiernej liczby działań. Warto rozróżniać wynik biomedyczny, funkcjonalny oraz odczuwane obciążenie leczeniem. Przykładowo osoba z niewydolnością serca i chorobą nerek może otrzymywać indywidualne zalecenia dotyczące płynów, których nie wolno zastępować ogólnym hasłem „pij więcej wody”.
+
+| Problem | Priorytet koordynacyjny |
+|---|---|
+| Sprzeczne zalecenia | Wspólne uzgodnienie przez właściwy zespół |
+| Duża liczba wizyt | Racjonalny harmonogram |
+| Problemy z lekami | Aktualna lista, konsultacja farmaceutyczna |
+| Koszty dojazdu | Wsparcie organizacyjne |
+| Brak czasu | Ustalenie wykonalnego minimum |
+
+### Studium przypadku
+
+Osoba z cukrzycą, niewydolnością serca i przewlekłym bólem chce rozpocząć restrykcyjną dietę oraz intensywny trening. Uczestnik identyfikuje konieczność oceny ryzyka i indywidualizacji. Nie opracowuje samodzielnie leczenia ani dawkowania płynów. Przygotowuje pytania do lekarza, dietetyka i fizjoterapeuty oraz proponuje monitorowanie celu funkcjonalnego.
+
+## 1.6.30. Zdrowie kobiety i opieka okołoporodowa
+
+Integracja opieki w ciąży i połogu wymaga odrębnej oceny ryzyka. Brak danych o szkodliwości metody nie oznacza potwierdzonego bezpieczeństwa. Preparaty roślinne, zabiegi cieplne, intensywny wysiłek i techniki manualne mogą mieć specyficzne przeciwwskazania.
+
+Wsparcie emocjonalne, dostosowana aktywność i pomoc rodzinna mogą uzupełniać opiekę położniczą. Nie należy samodzielnie indukować porodu ani zastępować diagnostyki powikłań praktykami naturalnymi. Krwawienie, ciężki ból głowy z zaburzeniami widzenia, drgawki, silny ból brzucha lub nagła duszność wymagają pilnego kontaktu z odpowiednią pomocą.
+
+## 1.6.31. Prehabilitacja i przygotowanie do leczenia
+
+Prehabilitacja obejmuje przygotowanie osoby do planowanego leczenia, np. operacji, przez ocenę potrzeb oraz odpowiednio dobrane działania ruchowe, żywieniowe i psychospołeczne. Nie jest synonimem suplementacji ani obietnicą eliminacji powikłań. Zakres programu zależy od stanu klinicznego i terminu procedury.
+
+| Obszar | Pytanie |
+|---|---|
+| Wydolność | Czy możliwe są bezpieczne ćwiczenia przed zabiegiem? |
+| Odżywienie | Czy istnieje ryzyko niedożywienia? |
+| Palenie tytoniu | Jak wesprzeć zaprzestanie używania? |
+| Lęk | Jak zapewnić zrozumiałe informacje i pomoc? |
+| Opieka po zabiegu | Czy istnieją bariery domowe i transportowe? |
+
+Uczestnik kursu może wspierać organizację uzgodnionego programu, ale nie podejmuje samodzielnych decyzji o dopuszczeniu do operacji ani o modyfikacji farmakoterapii przed zabiegiem.
+
+## 1.6.32. Rehabilitacja i przejście między etapami opieki
+
+Przejście ze szpitala do domu lub opieki ambulatoryjnej jest momentem podatnym na błędy komunikacyjne. Istotna jest zgodność listy leków, zaleceń dotyczących obciążania kończyn, planu kontroli oraz informacji o objawach alarmowych. Interwencje wspomagające mogą być rozważane dopiero w odpowiednim kontekście klinicznym.
+
+### Karta przekazania
+
+| Pole | Treść |
+|---|---|
+| Cel | Czynność istotna dla pacjenta |
+| Ograniczenia | Aktualne przeciwwskazania i zalecenia |
+| Zespół | Osoby odpowiedzialne |
+| Pomoc domowa | Sprzęt, transport, opiekun |
+| Monitorowanie | Wynik funkcjonalny i termin kontroli |
+
+## 1.6.33. Zdrowie psychiczne i przeciwdziałanie stygmatyzacji
+
+Objawy psychiczne są częścią rzeczywistego doświadczenia zdrowotnego i wymagają takiego samego szacunku jak objawy somatyczne. Program integracyjny może zapewniać aktywność społeczną, dostosowany ruch i dostęp do pomocy psychologicznej, ale nie powinien przypisywać zaburzeń psychicznych słabości charakteru lub braku wiary.
+
+Przy ocenie programu należy rozróżniać poprawę komfortu od remisji objawów. Powtarzalność relacji pozytywnych nie zastępuje badań z odpowiednią grupą porównawczą. W przypadku bezpośredniego zagrożenia dla życia lub zdrowia niezbędna jest pilna pomoc.
+
+## 1.6.34. Integracja z opieką społeczną i wolontariatem
+
+W wielu sytuacjach ograniczenie sprawności wynika częściowo z barier środowiskowych, a nie tylko z choroby. Brak transportu może uniemożliwiać udział w leczeniu, a samotność zwiększać obciążenie psychiczne. Właściwa współpraca z pomocą społeczną, organizacjami pozarządowymi i wolontariuszami może poprawiać dostępność.
+
+Wolontariat nie daje prawa do wykonywania procedur zastrzeżonych dla zawodów regulowanych. Zakres zadań, przygotowanie, zasady bezpieczeństwa i ochrona danych muszą zostać określone przed rozpoczęciem pomocy.
+
+### Projekt organizacyjny
+
+Student przygotowuje plan wsparcia dla osoby z ograniczoną mobilnością, wskazując transport, możliwość kontaktu z właściwym specjalistą, pomoc sąsiedzką i dobrowolne wsparcie duszpasterskie. Ocenia dostępność rozwiązania także dla osób innych wyznań i niewierzących.
+
+## 1.6.35. Medycyna personalizowana w ujęciu integracyjnym
+
+Personalizacja nie oznacza przypisywania pacjentowi dowolnego typu „energii” lub temperamentu. Oznacza wykorzystanie istotnych, możliwych do zweryfikowania informacji: rozpoznania, wieku, farmakoterapii, funkcjonowania, preferencji i warunków życia. Nie każda cecha, którą można zmierzyć, ma potwierdzoną wartość predykcyjną.
+
+### Przewidywanie efektu
+
+Biomarker prognostyczny opisuje prawdopodobny przebieg choroby, natomiast predykcyjny pomaga oceniać różnicę odpowiedzi na interwencję. Rozróżnienie wymaga badań. Wynik komercyjnego testu bez potwierdzonej walidacji nie powinien służyć do wyboru leczenia.
+
+## 1.6.36. Badania pragmatyczne i ocena rzeczywistej opieki
+
+Badania pragmatyczne zmierzają do oceny interwencji w warunkach zbliżonych do zwykłej praktyki. Mogą być przydatne dla złożonych programów obejmujących kilka elementów, lecz wymagają jasnego komparatora i uprzednio określonych wyników. Niewystarczające jest porównanie rezultatów wyłącznie u osób, które ukończyły cały program, ponieważ może to pomijać tych, którzy zrezygnowali z powodu obciążenia lub działań niepożądanych.
+
+### Minimalna dokumentacja badania
+
+- Grupa i kryteria włączenia.
+- Opis każdej interwencji i jej wykonawcy.
+- Wynik główny oraz okres obserwacji.
+- Sposób postępowania z brakującymi danymi.
+- Rejestr zdarzeń niepożądanych.
+- Konflikty interesów i finansowanie.
+
+## 1.6.37. Wskaźniki jakości i wyników
+
+Jakość opieki może obejmować strukturę, proces i wynik. Dostępność pomieszczenia jest cechą struktury; odsetek terminowo przekazanych informacji jest miarą procesu; poprawa funkcjonowania może być wynikiem. Nie wolno przedstawiać liczby wykonanych zabiegów jako automatycznego dowodu poprawy zdrowia.
+
+| Typ | Przykład miernika |
+|---|---|
+| Struktura | Odsetek dostępnych stanowisk |
+| Proces | Kompletność aktualnej listy leków |
+| Wynik | Zmiana uzgodnionego poziomu samodzielności |
+| Bezpieczeństwo | Liczba zgłoszonych zdarzeń i sposób ich analizy |
+| Doświadczenie | Ocena zrozumiałości informacji |
+
+Warto unikać mechanicznego porównywania placówek o odmiennym profilu pacjentów bez korekty różnic ryzyka.
+
+## 1.6.38. Nauka o wdrażaniu interwencji
+
+Metoda o wykazanej skuteczności może nie przynosić oczekiwanych efektów, jeżeli jest wdrażana bez odpowiedniego szkolenia, sprzętu lub organizacji. Z kolei wysoka frekwencja nie potwierdza skuteczności samej metody. Nauka o wdrażaniu bada bariery i ułatwienia w przenoszeniu wiedzy do praktyki.
+
+### Cykl jakości
+
+```mermaid
+flowchart TD
+ A[Potrzeba i dowód] --> B[Analiza zasobów]
+ B --> C[Projekt wdrożenia]
+ C --> D[Szkolenie i uruchomienie]
+ D --> E[Pomiar procesu i wyników]
+ E --> F[Korekta programu]
+ F --> C
+```
+
+Należy rozdzielać zmianę skuteczności interwencji od zmiany jej dostępności i prawidłowości wykonania.
+
+## 1.6.39. Zarządzanie informacją i prywatnością
+
+Wspólna opieka wymaga dostępu do potrzebnych danych, ale nie uzasadnia przekazywania pełnej dokumentacji wszystkim uczestnikom. Należy stosować minimalizację danych, odpowiednie podstawy przetwarzania i kontrolę dostępu. Informacje o praktykach duchowych mogą być szczególnie wrażliwe i nie powinny być zbierane bez rzeczywistej potrzeby.
+
+System teleinformatyczny musi odróżniać informację podaną przez pacjenta od rozpoznania medycznego. Nie należy wpisywać niepotwierdzonych diagnoz jako faktów klinicznych. Przy szkoleniach wykorzystuje się dane syntetyczne lub właściwie zanonimizowane.
+
+## 1.6.40. Etyka konfliktu interesów i odpowiedzialność zawodowa
+
+Naturopata, który sprzedaje suplementy lub urządzenia, może pozostawać w konflikcie interesów, jeśli uzyskuje korzyść finansową z rekomendowania procedury. Samo ujawnienie interesu nie zawsze usuwa zagrożenie dla obiektywności. Możliwe zabezpieczenia obejmują rozdział doradztwa od sprzedaży, niezależną ocenę i prawo pacjenta do odmowy.
+
+W opiece charytatywnej obowiązuje szczególna troska o osoby zależne, ubogie i ciężko chore. Nie można przedstawiać praktyk o nieustalonej skuteczności jako warunku uzyskania pomocy. Wartości prawdy, sprawiedliwości i miłości bliźniego wymagają przejrzystego uzasadniania decyzji oraz nieukrywania własnych ograniczeń.
+
+
 ## Literatura ramowa do dalszego opracowania
 
 - [WHO — Global traditional medicine strategy 2025–2034](https://www.who.int/publications/i/item/9789240113176): ramy jakości, bezpieczeństwa, badań i integracji.
@@ -333,4 +466,4 @@ Uczestnik przygotowuje plan zajęć dla grupy obejmującej osobę z ograniczoną
 - [NCCIH — Safe Use of Complementary Health Products and Practices](https://www.nccih.nih.gov/health/safety/): ryzyko produktów i praktyk.
 - [EMA — Herbal medicinal products](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products): ramy oceny produktów roślinnych.
 
-**Status:** rozdział w opracowaniu; kolejne podrozdziały, materiały multimedialne i pełna recenzja naukowa pozostają do wykonania.
+**Status:** 50 podrozdziałów zasadniczych opracowanych; rozszerzona literatura, multimedia i pełna recenzja naukowa pozostają do wykonania.
