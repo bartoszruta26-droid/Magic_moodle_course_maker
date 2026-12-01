@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="309" viewBox="0 0 720 309" role="img" aria-labelledby="title description">
+  <title id="title">Siedem sakramentów według KKK</title>
+  <desc id="description">Wtajemniczenie: chrzest, bierzmowanie, Eucharystia. Uzdrowienie: pokuta i pojednanie, namaszczenie chorych. Służba komunii: święcenia, małżeństwo.</desc>
+  <g font-family="system-ui, DejaVu Sans, sans-serif">
+    <rect x="1" y="1" width="718" height="307" rx="21" fill="#FCFAF5" stroke="#BCCDCD"/>
+    <rect x="27" y="30" width="6" height="29" rx="3" fill="#70487D" stroke="none"/>
+    <text x="45" y="53" text-anchor="start" font-size="26" font-weight="700" fill="#172A38">Siedem sakramentów według KKK</text>
+        <rect x="27" y="76" width="666" height="63" rx="12" fill="#E9F0FA" stroke="none"/>
+    <text x="43" y="99" text-anchor="start" font-size="18" font-weight="700" fill="#315F9B">Wtajemniczenie chrześcijańskie</text>
+    <text x="43" y="123" text-anchor="start" font-size="16" font-weight="400" fill="#172A38">Chrzest · Bierzmowanie · Eucharystia</text>
+    <text x="676" y="114" text-anchor="end" font-size="14" font-weight="700" fill="#315F9B">KKK 1212</text>
+    <rect x="27" y="150" width="666" height="63" rx="12" fill="#E7F3ED" stroke="none"/>
+    <text x="43" y="173" text-anchor="start" font-size="18" font-weight="700" fill="#176653">Uzdrowienie</text>
+    <text x="43" y="197" text-anchor="start" font-size="16" font-weight="400" fill="#172A38">Pokuta i pojednanie · Namaszczenie chorych</text>
+    <text x="676" y="188" text-anchor="end" font-size="14" font-weight="700" fill="#176653">KKK 1420–1421</text>
+    <rect x="27" y="224" width="666" height="63" rx="12" fill="#F1E9F5" stroke="none"/>
+    <text x="43" y="247" text-anchor="start" font-size="18" font-weight="700" fill="#70487D">Służba komunii</text>
+    <text x="43" y="271" text-anchor="start" font-size="16" font-weight="400" fill="#172A38">Święcenia · Małżeństwo</text>
+    <text x="676" y="262" text-anchor="end" font-size="14" font-weight="700" fill="#70487D">KKK 1534–1535</text>
+  </g>
+</svg>

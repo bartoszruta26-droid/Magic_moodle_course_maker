@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="242" viewBox="0 0 720 242" role="img" aria-labelledby="title description">
+  <title id="title">Źródła i pytania katechety</title>
+  <desc id="description">Dokumenty katolickie wyjaśniają znaczenie sakramentu. Kodeks autorski opisuje praktykę Rodu. Badania i wytyczne wspierają metody pracy.</desc>
+  <g font-family="system-ui, DejaVu Sans, sans-serif">
+    <rect x="1" y="1" width="718" height="240" rx="21" fill="#FCFAF5" stroke="#BCCDCD"/>
+    <rect x="27" y="30" width="6" height="29" rx="3" fill="#176653" stroke="none"/>
+    <text x="45" y="53" text-anchor="start" font-size="26" font-weight="700" fill="#172A38">Źródła i pytania katechety</text>
+        <rect x="26" y="82" width="216" height="132" rx="15" fill="#E7F3ED" stroke="none"/>
+    <text x="39" y="115" text-anchor="start" font-size="18" font-weight="700" fill="#176653">Nauczanie katolickie</text>
+    <text x="39" y="150" text-anchor="start" font-size="16" font-weight="400" fill="#172A38">Znaczenie sakramentu</text>
+    <text x="39" y="178" text-anchor="start" font-size="15" font-weight="400" fill="#425F70">KKK i dokumenty Kościoła</text>
+    <rect x="252" y="82" width="216" height="132" rx="15" fill="#F1E9F5" stroke="none"/>
+    <text x="265" y="115" text-anchor="start" font-size="18" font-weight="700" fill="#70487D">Kodeks autorski</text>
+    <text x="265" y="150" text-anchor="start" font-size="16" font-weight="400" fill="#172A38">Rodzinna praktyka</text>
+    <text x="265" y="178" text-anchor="start" font-size="15" font-weight="400" fill="#425F70">Księgi Ia, IVa i XIII</text>
+    <rect x="478" y="82" width="216" height="132" rx="15" fill="#E9F0FA" stroke="none"/>
+    <text x="491" y="115" text-anchor="start" font-size="18" font-weight="700" fill="#315F9B">Badania i metodyka</text>
+    <text x="491" y="150" text-anchor="start" font-size="16" font-weight="400" fill="#172A38">Warunki uczenia się</text>
+    <text x="491" y="178" text-anchor="start" font-size="15" font-weight="400" fill="#425F70">Badania i wytyczne</text>
+  </g>
+</svg>

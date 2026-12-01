@@ -38,7 +38,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.6. Katecheza dzieci, młodzieży, dorosłych, seniorów i rodzin wielopokoleniowych
 - Plik: `01_06_katecheza_dzieci_mlodziezy_doroslych_seniorow_i_rodzin_wielopokoleniowych.md`
-- Status: w opracowaniu — pierwszy przebieg merytoryczny
+- Status: opracowano i sprawdzono redakcyjnie. [Lekcja 1.6](01_06_katecheza_dzieci_mlodziezy_doroslych_seniorow_i_rodzin_wielopokoleniowych.md) · [Audyt](audit/01_06_audyt.md)
 
 #### 1.7. Katecheza osób wcześniej ochrzczonych, nieochrzczonych, poszukujących i powracających do praktyk religijnych
 - Plik: `01_07_katecheza_osob_wczesniej_ochrzczonych_nieochrzczonych_poszukujacych_i_powracajacych_do_praktyk_religijnych.md`
@@ -5869,13 +5869,13 @@ Standard docelowy dla samodzielnego opracowania dydaktycznego (lekcji NN_PP); je
 | Parametr | Standard |
 |---|---|
 | Objętość minimalna | 50 000 znaków |
-| Objętość preferowana | 80 000–120 000 znaków |
-| Rozbudowane zagadnienia teologiczne, kanoniczne, kliniczne i bioetyczne | 120 000–200 000 znaków |
+| Objętość preferowana | 70 000–100 000 znaków |
+| Rozbudowane zagadnienia teologiczne, kanoniczne, kliniczne i bioetyczne | 100 000–200 000 znaków |
 | Jednostki tematyczne wewnętrzne | 25–50 |
 | Tabele | 8–20 |
 | Schematy i diagramy | 3–10 |
 | Studia przypadków | 5–15 |
-| Pytania kontrolne | 20–40 |
+| Pytania kontrolne | 10–20 |
 | Źródła naukowe i dokumenty źródłowe | 15–40 |
 | Materiały multimedialne | 10–30 |
 
