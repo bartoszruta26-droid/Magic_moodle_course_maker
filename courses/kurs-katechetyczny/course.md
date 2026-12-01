@@ -4067,17 +4067,229 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ### Rozdział 76. Formacja ludzka, moralna i społeczna kapłana
 - Plik: `76_00_formacja_ludzka_moralna_i_spoleczna_kaplana.md`
 
+#### 76.1. Dojrzałość osobowa i odpowiedzialność
+- Plik: `76_01_dojrzalosc_osobowa_i_odpowiedzialnosc.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 76.2. Samopoznanie i granice kompetencji
+- Plik: `76_02_samopoznanie_i_granice_kompetencji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 76.3. Zdrowie fizyczne i psychiczne
+- Plik: `76_03_zdrowie_fizyczne_i_psychiczne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 76.4. Komunikacja interpersonalna
+- Plik: `76_04_komunikacja_interpersonalna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 76.5. Cnoty i charakter
+- Plik: `76_05_cnoty_i_charakter.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 76.6. Odpowiedzialność materialna
+- Plik: `76_06_odpowiedzialnosc_materialna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 76.7. Ochrona osób zależnych
+- Plik: `76_07_ochrona_osob_zaleznych.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 76.8. Zapobieganie nadużyciom władzy
+- Plik: `76_08_zapobieganie_naduzyciom_wladzy.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 76.9. Służba społeczna
+- Plik: `76_09_sluzba_spoleczna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 76.10. Współpraca z rodzinami i specjalistami
+- Plik: `76_10_wspolpraca_z_rodzinami_i_specjalistami.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 77. Formacja duchowa, intelektualna i teologiczna kapłana
 - Plik: `77_00_formacja_duchowa_intelektualna_i_teologiczna_kaplana.md`
+
+#### 77.1. Modlitwa osobista i wspólnotowa
+- Plik: `77_01_modlitwa_osobista_i_wspolnotowa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 77.2. Lectio divina
+- Plik: `77_02_lectio_divina.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 77.3. Teologia fundamentalna
+- Plik: `77_03_teologia_fundamentalna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 77.4. Teologia dogmatyczna
+- Plik: `77_04_teologia_dogmatyczna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 77.5. Teologia moralna
+- Plik: `77_05_teologia_moralna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 77.6. Teologia pastoralna
+- Plik: `77_06_teologia_pastoralna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 77.7. Historia Kościoła
+- Plik: `77_07_historia_kosciola.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 77.8. Prawo kanoniczne
+- Plik: `77_08_prawo_kanoniczne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 77.9. Katolicka nauka społeczna
+- Plik: `77_09_katolicka_nauka_spoleczna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 77.10. Rozeznawanie duchowe
+- Plik: `77_10_rozeznawanie_duchowe.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 77.11. Formacja permanentna
+- Plik: `77_11_formacja_permanentna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 77.12. Pastores dabo vobis
+- Plik: `77_12_pastores_dabo_vobis.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ### Rozdział 78. Posługa kapłańska w Kościele Domowym i triarchii Rodu
 - Plik: `78_00_posluga_kaplanska_w_kosciele_domowym_i_triarchii_rodu.md`
 
+#### 78.1. Ród jako wspólnota rodzinna
+- Plik: `78_01_rod_jako_wspolnota_rodzinna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 78.2. Triarchia w Księdze Va
+- Plik: `78_02_triarchia_w_ksiedze_va.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 78.3. Odpowiedzialność rodziców i potomstwa
+- Plik: `78_03_odpowiedzialnosc_rodzicow_i_potomstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 78.4. Posługa słowa
+- Plik: `78_04_posluga_slowa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 78.5. Modlitwa domowa
+- Plik: `78_05_modlitwa_domowa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 78.6. Błogosławieństwa domowe
+- Plik: `78_06_blogoslawienstwa_domowe.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 78.7. Gościnność i pomoc potrzebującym
+- Plik: `78_07_goscinnosc_i_pomoc_potrzebujacym.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 78.8. Granice posługi domowej
+- Plik: `78_08_granice_poslugi_domowej.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 78.9. Dobrowolność uczestnictwa
+- Plik: `78_09_dobrowolnosc_uczestnictwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 78.10. Porównanie z katolicką koncepcją Kościoła domowego
+- Plik: `78_10_porownanie_z_katolicka_koncepcja_kosciola_domowego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 79. Prawo Boże, naturalne, rodowe, osobowe i kanoniczne w posłudze kapłańskiej
 - Plik: `79_00_prawo_boze_naturalne_rodowe_osobowe_i_kanoniczne_w_posludze_kaplanskiej.md`
 
+#### 79.1. Prawo Boże i naturalne
+- Plik: `79_01_prawo_boze_i_naturalne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 79.2. Godność i wolność osoby
+- Plik: `79_02_godnosc_i_wolnosc_osoby.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 79.3. Prawa rodziny i Rodu
+- Plik: `79_03_prawa_rodziny_i_rodu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 79.4. Prawo wewnętrzne wspólnoty
+- Plik: `79_04_prawo_wewnetrzne_wspolnoty.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 79.5. Prawo kanoniczne
+- Plik: `79_05_prawo_kanoniczne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 79.6. Prawo państwowe
+- Plik: `79_06_prawo_panstwowe.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 79.7. Granice jurysdykcji
+- Plik: `79_07_granice_jurysdykcji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 79.8. Poufność i ochrona danych
+- Plik: `79_08_poufnosc_i_ochrona_danych.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 79.9. Odpowiedzialność za szkody
+- Plik: `79_09_odpowiedzialnosc_za_szkody.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 79.10. Rozwiązywanie konfliktów norm
+- Plik: `79_10_rozwiazywanie_konfliktow_norm.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 79.11. Księga XIII i zasady rozeznawania
+- Plik: `79_11_ksiega_xiii_i_zasady_rozeznawania.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 80. Warsztaty przygotowujące do pasterzowania Ludowi Bożemu
 - Plik: `80_00_warsztaty_przygotowujace_do_pasterzowania_ludowi_bozemu.md`
+
+#### 80.1. Warsztat interpretacji Pisma Świętego
+- Plik: `80_01_warsztat_interpretacji_pisma_swietego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 80.2. Przygotowanie katechezy
+- Plik: `80_02_przygotowanie_katechezy.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 80.3. Przygotowanie homilii jako ćwiczenia dydaktycznego
+- Plik: `80_03_przygotowanie_homilii_jako_cwiczenia_dydaktycznego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 80.4. Rozmowa duszpasterska
+- Plik: `80_04_rozmowa_duszpasterska.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 80.5. Rozeznawanie powołania
+- Plik: `80_05_rozeznawanie_powolania.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 80.6. Ochrona małoletnich
+- Plik: `80_06_ochrona_maloletnich.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 80.7. Towarzyszenie chorym
+- Plik: `80_07_towarzyszenie_chorym.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 80.8. Organizacja pomocy społecznej
+- Plik: `80_08_organizacja_pomocy_spolecznej.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 80.9. Analiza przypadków etycznych
+- Plik: `80_09_analiza_przypadkow_etycznych.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 80.10. Plan formacji permanentnej
+- Plik: `80_10_plan_formacji_permanentnej.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ## Tom 8
 
@@ -4086,41 +4298,577 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ### Rozdział 81. Małżeństwo w historii zbawienia
 - Plik: `81_00_malzenstwo_w_historii_zbawienia.md`
 
+#### 81.1. Stworzenie człowieka i wspólnota małżeńska
+- Plik: `81_01_stworzenie_czlowieka_i_wspolnota_malzenska.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 81.2. Małżeństwo patriarchów
+- Plik: `81_02_malzenstwo_patriarchow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 81.3. Przymierze jako obraz wierności
+- Plik: `81_03_przymierze_jako_obraz_wiernosci.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 81.4. Pieśń nad Pieśniami
+- Plik: `81_04_piesn_nad_piesniami.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 81.5. Wesele w Kanie
+- Plik: `81_05_wesele_w_kanie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 81.6. Nauczanie Chrystusa o małżeństwie
+- Plik: `81_06_nauczanie_chrystusa_o_malzenstwie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 81.7. Małżeństwo w listach apostolskich
+- Plik: `81_07_malzenstwo_w_listach_apostolskich.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 81.8. Rozwój chrześcijańskiej teologii małżeństwa
+- Plik: `81_08_rozwoj_chrzescijanskiej_teologii_malzenstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 82. Teologia sakramentu małżeństwa
 - Plik: `82_00_teologia_sakramentu_malzenstwa.md`
+
+#### 82.1. Małżeństwo jako przymierze
+- Plik: `82_01_malzenstwo_jako_przymierze.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 82.2. Jedność i nierozerwalność
+- Plik: `82_02_jednosc_i_nierozerwalnosc.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 82.3. Dobro małżonków
+- Plik: `82_03_dobro_malzonkow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 82.4. Zrodzenie i wychowanie potomstwa
+- Plik: `82_04_zrodzenie_i_wychowanie_potomstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 82.5. Zgoda małżeńska
+- Plik: `82_05_zgoda_malzenska.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 82.6. Łaska sakramentalna
+- Plik: `82_06_laska_sakramentalna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 82.7. Wierność i wzajemna służba
+- Plik: `82_07_wiernosc_i_wzajemna_sluzba.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 82.8. Małżeństwo jako droga świętości
+- Plik: `82_08_malzenstwo_jako_droga_swietosci.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 82.9. Familiaris consortio
+- Plik: `82_09_familiaris_consortio.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 82.10. Porównanie Księgi XIII z KKK
+- Plik: `82_10_porownanie_ksiegi_xiii_z_kkk.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ### Rozdział 83. Miłość, przyjaźń i dojrzałość emocjonalna
 - Plik: `83_00_milosc_przyjazn_i_dojrzalosc_emocjonalna.md`
 
+#### 83.1. Miłość jako postawa i decyzja
+- Plik: `83_01_milosc_jako_postawa_i_decyzja.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 83.2. Przyjaźń małżeńska
+- Plik: `83_02_przyjazn_malzenska.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 83.3. Dojrzałość emocjonalna
+- Plik: `83_03_dojrzalosc_emocjonalna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 83.4. Rozpoznawanie potrzeb
+- Plik: `83_04_rozpoznawanie_potrzeb.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 83.5. Zaufanie
+- Plik: `83_05_zaufanie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 83.6. Empatia
+- Plik: `83_06_empatia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 83.7. Granice osobowe
+- Plik: `83_07_granice_osobowe.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 83.8. Odpowiedzialność za emocje
+- Plik: `83_08_odpowiedzialnosc_za_emocje.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 83.9. Wzajemne wsparcie
+- Plik: `83_09_wzajemne_wsparcie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 83.10. Rozpoznawanie zachowań przemocowych
+- Plik: `83_10_rozpoznawanie_zachowan_przemocowych.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 84. Prawa osobowe małżonków
 - Plik: `84_00_prawa_osobowe_malzonkow.md`
+
+#### 84.1. Równa godność małżonków
+- Plik: `84_01_rowna_godnosc_malzonkow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 84.2. Wolność sumienia
+- Plik: `84_02_wolnosc_sumienia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 84.3. Prawo do bezpieczeństwa
+- Plik: `84_03_prawo_do_bezpieczenstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 84.4. Prawo do prywatności
+- Plik: `84_04_prawo_do_prywatnosci.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 84.5. Dobrowolność relacji intymnych
+- Plik: `84_05_dobrowolnosc_relacji_intymnych.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 84.6. Prawo do pracy i rozwoju
+- Plik: `84_06_prawo_do_pracy_i_rozwoju.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 84.7. Współdecydowanie o sprawach rodziny
+- Plik: `84_07_wspoldecydowanie_o_sprawach_rodziny.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 84.8. Ochrona przed przemocą
+- Plik: `84_08_ochrona_przed_przemoca.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 84.9. Wzajemne obowiązki
+- Plik: `84_09_wzajemne_obowiazki.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 84.10. Granice posłuszeństwa
+- Plik: `84_10_granice_posluszenstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ### Rozdział 85. Komunikacja i rozwiązywanie konfliktów
 - Plik: `85_00_komunikacja_i_rozwiazywanie_konfliktow.md`
 
+#### 85.1. Aktywne słuchanie
+- Plik: `85_01_aktywne_sluchanie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 85.2. Komunikacja potrzeb
+- Plik: `85_02_komunikacja_potrzeb.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 85.3. Komunikacja bez przemocy
+- Plik: `85_03_komunikacja_bez_przemocy.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 85.4. Rozpoznawanie źródeł konfliktu
+- Plik: `85_04_rozpoznawanie_zrodel_konfliktu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 85.5. Negocjacje
+- Plik: `85_05_negocjacje.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 85.6. Ustalanie granic
+- Plik: `85_06_ustalanie_granic.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 85.7. Przebaczenie i naprawa szkody
+- Plik: `85_07_przebaczenie_i_naprawa_szkody.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 85.8. Odbudowa zaufania
+- Plik: `85_08_odbudowa_zaufania.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 85.9. Mediacja rodzinna
+- Plik: `85_09_mediacja_rodzinna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 85.10. Bezpieczeństwo w sytuacji przemocy
+- Plik: `85_10_bezpieczenstwo_w_sytuacji_przemocy.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 86. Etyka życia małżeńskiego i seksualnego
 - Plik: `86_00_etyka_zycia_malzenskiego_i_seksualnego.md`
+
+#### 86.1. Teologia ciała Jana Pawła II
+- Plik: `86_01_teologia_ciala_jana_pawla_ii.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 86.2. Godność cielesności
+- Plik: `86_02_godnosc_cielesnosci.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 86.3. Miłość małżeńska i seksualność
+- Plik: `86_03_milosc_malzenska_i_seksualnosc.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 86.4. Wzajemna zgoda
+- Plik: `86_04_wzajemna_zgoda.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 86.5. Odpowiedzialne rodzicielstwo
+- Plik: `86_05_odpowiedzialne_rodzicielstwo.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 86.6. Płodność i zdrowie reprodukcyjne
+- Plik: `86_06_plodnosc_i_zdrowie_reprodukcyjne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 86.7. Naturalne metody rozpoznawania płodności
+- Plik: `86_07_naturalne_metody_rozpoznawania_plodnosci.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 86.8. Nauczanie katolickie o antykoncepcji
+- Plik: `86_08_nauczanie_katolickie_o_antykoncepcji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 86.9. Problemy niepłodności
+- Plik: `86_09_problemy_nieplodnosci.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 86.10. Etyka wspomaganego rozrodu
+- Plik: `86_10_etyka_wspomaganego_rozrodu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 86.11. Poszanowanie intymności
+- Plik: `86_11_poszanowanie_intymnosci.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 86.12. Konsultacje medyczne
+- Plik: `86_12_konsultacje_medyczne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ### Rozdział 87. Rodzicielstwo i prawa potomstwa
 - Plik: `87_00_rodzicielstwo_i_prawa_potomstwa.md`
 
+#### 87.1. Odpowiedzialność rodzicielska
+- Plik: `87_01_odpowiedzialnosc_rodzicielska.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 87.2. Ochrona życia dziecka
+- Plik: `87_02_ochrona_zycia_dziecka.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 87.3. Prawa potomstwa
+- Plik: `87_03_prawa_potomstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 87.4. Więź i bezpieczne przywiązanie
+- Plik: `87_04_wiez_i_bezpieczne_przywiazanie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 87.5. Wychowanie bez przemocy
+- Plik: `87_05_wychowanie_bez_przemocy.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 87.6. Rozwój poznawczy i emocjonalny
+- Plik: `87_06_rozwoj_poznawczy_i_emocjonalny.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 87.7. Wychowanie religijne
+- Plik: `87_07_wychowanie_religijne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 87.8. Współpraca rodziców
+- Plik: `87_08_wspolpraca_rodzicow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 87.9. Opieka nad dzieckiem z niepełnosprawnością
+- Plik: `87_09_opieka_nad_dzieckiem_z_niepelnosprawnoscia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 87.10. Rodzina wielopokoleniowa
+- Plik: `87_10_rodzina_wielopokoleniowa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 87.11. Adopcja i piecza zastępcza
+- Plik: `87_11_adopcja_i_piecza_zastepcza.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 88. Gospodarstwo domowe i ekonomia rodziny
 - Plik: `88_00_gospodarstwo_domowe_i_ekonomia_rodziny.md`
+
+#### 88.1. Budżet domowy
+- Plik: `88_01_budzet_domowy.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 88.2. Wspólne i osobiste środki finansowe
+- Plik: `88_02_wspolne_i_osobiste_srodki_finansowe.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 88.3. Oszczędzanie
+- Plik: `88_03_oszczedzanie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 88.4. Zadłużenie
+- Plik: `88_04_zadluzenie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 88.5. Praca zarobkowa i opiekuńcza
+- Plik: `88_05_praca_zarobkowa_i_opiekuncza.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 88.6. Podział obowiązków
+- Plik: `88_06_podzial_obowiazkow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 88.7. Majątek i dziedziczenie
+- Plik: `88_07_majatek_i_dziedziczenie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 88.8. Zabezpieczenie potrzeb dziecka
+- Plik: `88_08_zabezpieczenie_potrzeb_dziecka.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 88.9. Solidarność z potrzebującymi
+- Plik: `88_09_solidarnosc_z_potrzebujacymi.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 88.10. Etyka gospodarowania dobrami
+- Plik: `88_10_etyka_gospodarowania_dobrami.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ### Rozdział 89. Ród i Kościół Domowy
 - Plik: `89_00_rod_i_kosciol_domowy.md`
 
+#### 89.1. Rodzina jako Kościół domowy
+- Plik: `89_01_rodzina_jako_kosciol_domowy.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 89.2. Ród i pamięć pokoleń
+- Plik: `89_02_rod_i_pamiec_pokolen.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 89.3. Triarchia Rodu w autorskim kodeksie
+- Plik: `89_03_triarchia_rodu_w_autorskim_kodeksie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 89.4. Modlitwa małżonków
+- Plik: `89_04_modlitwa_malzonkow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 89.5. Wychowanie duchowe potomstwa
+- Plik: `89_05_wychowanie_duchowe_potomstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 89.6. Tradycje rodzinne
+- Plik: `89_06_tradycje_rodzinne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 89.7. Błogosławieństwa domowe
+- Plik: `89_07_blogoslawienstwa_domowe.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 89.8. Gościnność
+- Plik: `89_08_goscinnosc.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 89.9. Ochrona autonomii członków rodziny
+- Plik: `89_09_ochrona_autonomii_czlonkow_rodziny.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 89.10. Porównanie norm wewnętrznych i prawa kanonicznego
+- Plik: `89_10_porownanie_norm_wewnetrznych_i_prawa_kanonicznego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 90. Sakrament małżeństwa w prawie kanonicznym
 - Plik: `90_00_sakrament_malzenstwa_w_prawie_kanonicznym.md`
+
+#### 90.1. Zdolność do zawarcia małżeństwa
+- Plik: `90_01_zdolnosc_do_zawarcia_malzenstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 90.2. Zgoda małżeńska
+- Plik: `90_02_zgoda_malzenska.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 90.3. Przeszkody zrywające
+- Plik: `90_03_przeszkody_zrywajace.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 90.4. Wady zgody
+- Plik: `90_04_wady_zgody.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 90.5. Forma kanoniczna
+- Plik: `90_05_forma_kanoniczna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 90.6. Małżeństwa mieszane
+- Plik: `90_06_malzenstwa_mieszane.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 90.7. Różnica religii
+- Plik: `90_07_roznica_religii.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 90.8. Dyspensy
+- Plik: `90_08_dyspensy.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 90.9. Przygotowanie i dokumentacja
+- Plik: `90_09_przygotowanie_i_dokumentacja.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 90.10. Uważnienie małżeństwa
+- Plik: `90_10_uwaznienie_malzenstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 90.11. Stwierdzenie nieważności
+- Plik: `90_11_stwierdzenie_niewaznosci.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 90.12. Rozróżnienie prawa cywilnego i kanonicznego
+- Plik: `90_12_rozroznienie_prawa_cywilnego_i_kanonicznego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ### Rozdział 91. Obrzęd zawarcia małżeństwa
 - Plik: `91_00_obrzed_zawarcia_malzenstwa.md`
 
+#### 91.1. Przygotowanie celebracji
+- Plik: `91_01_przygotowanie_celebracji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 91.2. Liturgia słowa
+- Plik: `91_02_liturgia_slowa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 91.3. Pytania przed wyrażeniem zgody
+- Plik: `91_03_pytania_przed_wyrazeniem_zgody.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 91.4. Wyrażenie zgody małżeńskiej
+- Plik: `91_04_wyrazenie_zgody_malzenskiej.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 91.5. Przyjęcie zgody
+- Plik: `91_05_przyjecie_zgody.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 91.6. Błogosławieństwo obrączek
+- Plik: `91_06_blogoslawienstwo_obraczek.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 91.7. Modlitwa powszechna
+- Plik: `91_07_modlitwa_powszechna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 91.8. Błogosławieństwo małżonków
+- Plik: `91_08_blogoslawienstwo_malzonkow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 91.9. Dokumentacja małżeństwa
+- Plik: `91_09_dokumentacja_malzenstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 91.10. Tradycje rodzinne i ich granice
+- Plik: `91_10_tradycje_rodzinne_i_ich_granice.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 92. Kryzysy małżeńskie i pomoc rodzinie
 - Plik: `92_00_kryzysy_malzenskie_i_pomoc_rodzinie.md`
 
+#### 92.1. Kryzys komunikacji
+- Plik: `92_01_kryzys_komunikacji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 92.2. Kryzys zaufania
+- Plik: `92_02_kryzys_zaufania.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 92.3. Problemy finansowe
+- Plik: `92_03_problemy_finansowe.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 92.4. Choroba i niepełnosprawność
+- Plik: `92_04_choroba_i_niepelnosprawnosc.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 92.5. Niepłodność i utrata dziecka
+- Plik: `92_05_nieplodnosc_i_utrata_dziecka.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 92.6. Uzależnienia
+- Plik: `92_06_uzaleznienia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 92.7. Przemoc domowa i plan bezpieczeństwa
+- Plik: `92_07_przemoc_domowa_i_plan_bezpieczenstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 92.8. Pomoc psychologiczna
+- Plik: `92_08_pomoc_psychologiczna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 92.9. Poradnictwo rodzinne
+- Plik: `92_09_poradnictwo_rodzinne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 92.10. Separacja i ochrona dzieci
+- Plik: `92_10_separacja_i_ochrona_dzieci.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 92.11. Duszpasterstwo osób po rozpadzie związku
+- Plik: `92_11_duszpasterstwo_osob_po_rozpadzie_zwiazku.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 93. Warsztaty przedmałżeńskie
 - Plik: `93_00_warsztaty_przedmalzenskie.md`
+
+#### 93.1. Warsztat komunikacji
+- Plik: `93_01_warsztat_komunikacji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 93.2. Plan budżetu rodzinnego
+- Plik: `93_02_plan_budzetu_rodzinnego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 93.3. Uzgodnienie obowiązków
+- Plik: `93_03_uzgodnienie_obowiazkow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 93.4. Rozmowa o rodzicielstwie
+- Plik: `93_04_rozmowa_o_rodzicielstwie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 93.5. Rozmowa o wartościach i wierze
+- Plik: `93_05_rozmowa_o_wartosciach_i_wierze.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 93.6. Analiza sytuacji konfliktowych
+- Plik: `93_06_analiza_sytuacji_konfliktowych.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 93.7. Plan bezpieczeństwa rodziny
+- Plik: `93_07_plan_bezpieczenstwa_rodziny.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 93.8. Przygotowanie celebracji
+- Plik: `93_08_przygotowanie_celebracji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 93.9. Plan rozwoju małżeństwa
+- Plik: `93_09_plan_rozwoju_malzenstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 93.10. Podsumowanie gotowości do zawarcia małżeństwa
+- Plik: `93_10_podsumowanie_gotowosci_do_zawarcia_malzenstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ## Tom 9
 
@@ -4205,7 +4953,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 ## Procedura opracowania
 
-Identyfikator rozdziału głównego: `NN_00`; identyfikator lekcji: `NN_PP`, gdzie NN jest globalnym numerem rozdziału, a PP numerem podrozdziału. Pliki przekrojowe nie stanowią dowodu ukończenia lekcji. Pozycje bez pliku należy wyświetlać jako „w opracowaniu”. Podrozdziały 76–116 oczekują odzyskania dokładnego pierwotnego programu; dotychczasowe pozycje szczegółowe wymagają porównania z oryginałem przed zatwierdzeniem kompletności.
+Identyfikator rozdziału głównego: `NN_00`; identyfikator lekcji: `NN_PP`, gdzie NN jest globalnym numerem rozdziału, a PP numerem podrozdziału. Pliki przekrojowe nie stanowią dowodu ukończenia lekcji. Pozycje bez pliku należy wyświetlać jako „w opracowaniu”. Podrozdziały 76–93 stanowią rekonstrukcję roboczą; podrozdziały 94–116 oczekują odzyskania dokładnego pierwotnego programu; dotychczasowe pozycje szczegółowe wymagają porównania z oryginałem przed zatwierdzeniem kompletności.
 
 1. Opracowanie merytoryczne kolejnego brakującego rozdziału.
 2. Osobny przebieg: dobór i weryfikacja odnośników do publicznych materiałów edukacyjnych i społecznościowych; oznaczenie języka, źródła i zakresu. Linkowanie nie oznacza zgody na kopiowanie materiałów.
