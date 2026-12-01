@@ -1,0 +1,80 @@
+# 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
+
+> Status: pierwsze opracowanie rozszerzone; wymaga dalszej rozbudowy i recenzji.
+
+## 1. Przebieg merytoryczny
+
+**Cel:** uczestnik objaśnia podstawowe pojęcia, odróżnia źródła normatywne od interpretacji oraz stosuje wiedzę w zadaniach katechetycznych.
+
+### 1. Tożsamość konfesyjna
+
+Katecheza katolicka przedstawia własne wyznanie jako określoną tradycję wiary. Nie jest neutralnym religioznawstwem, ale może korzystać z jego metod opisu. Prowadzący powinien jasno określić, kiedy relacjonuje naukę Kościoła, kiedy przedstawia stanowisko innej wspólnoty, a kiedy formułuje własną interpretację. Rozróżnienie chroni zarówno tożsamość nauczania, jak i uczciwość dialogu.
+
+**Ćwiczenie:** Porównaj wyznanie wiary z opisem jego historii; wskaż różnicę celu i kryterium poprawności.
+
+### 2. Wolność aktu wiary
+
+Dignitatis humanae 2 i 10 oraz KPK kan. 748 §2 wykluczają przymuszanie do przyjęcia wiary katolickiej. Wolność od przymusu nie oznacza twierdzenia, że wszystkie doktryny są równoważne. Katecheta może argumentować na rzecz nauki Kościoła, ale nie może wymuszać osobistej deklaracji. W grupie szkolnej należy ponadto respektować właściwe przepisy i zasady uczestnictwa.
+
+**Ćwiczenie:** Opracuj odpowiedź na odmowę wypowiedzenia wyznania wiary podczas zadania poznawczego.
+
+### 3. Dialog ekumeniczny
+
+Unitatis redintegratio 3–4 wskazuje na istniejące więzi między chrześcijanami oraz potrzebę uczciwego poznawania różnic. Wspólny chrzest nie usuwa rozbieżności dotyczących Eucharystii, urzędu czy rozumienia Tradycji. Nie należy utożsamiać wspólnego spotkania edukacyjnego z automatycznym dopuszczeniem do wszystkich sakramentów.
+
+**Ćwiczenie:** Porównaj katolickie i luterańskie źródło o chrzcie, osobno zapisując zgodności i rozbieżności.
+
+### 4. Judaizm
+
+Nostra aetate 4 przypomina o duchowej więzi chrześcijaństwa z narodem żydowskim i odrzuca antysemityzm. Interpretacja tekstów pasyjnych nie może przypisywać zbiorowej odpowiedzialności wszystkim Żydom dawniej ani obecnie. Judaizm współczesny nie jest wyłącznie tłem historycznym chrześcijaństwa; ma własne żywe tradycje interpretacyjne.
+
+**Ćwiczenie:** Przygotuj lekcję o Paschach, rozróżniając żydowski Pesach i chrześcijańską Wielkanoc.
+
+### 5. Islam
+
+Nostra aetate 3 wskazuje na szacunek wobec muzułmanów, nie znosząc różnic chrystologicznych. Koran i tradycje muzułmańskie należy opisywać na podstawie wiarygodnych źródeł, z uwzględnieniem wewnętrznej różnorodności. Nie należy utożsamiać jednostki z działaniami politycznymi grup odwołujących się do religii.
+
+**Ćwiczenie:** Porównaj sposób przedstawiania Syna Bożego w chrześcijaństwie i islamie bez zacierania różnic.
+
+### 6. Religie azjatyckie
+
+Nostra aetate 2 odnosi się do hinduizmu i buddyzmu, uznając obecność poszukiwań religijnych. Pojęcia karmy, wyzwolenia i odrodzenia mają odmienne znaczenia w różnych szkołach. Nie wolno automatycznie utożsamiać karmy z chrześcijańskim sądem, łaską ani osobą boską. Autorska symbolika wymaga osobnego oznaczenia.
+
+**Ćwiczenie:** Zbuduj słownik trzech terminów z podaniem tradycji i granic analogii.
+
+### 7. Ateizm i agnostycyzm
+
+Gaudium et spes 19–21 omawia różnorodne postacie ateizmu. Niewiara może mieć podstawy filozoficzne, biograficzne lub wynikać z braku przekonania o istnieniu Boga. Nie należy przypisywać osobom niewierzącym braku moralności. Agnostycyzm dotyczy przede wszystkim możliwości poznania lub zawieszenia sądu.
+
+**Ćwiczenie:** Zaprojektuj dyskusję o źródłach norm moralnych bez wymagania deklaracji światopoglądowej.
+
+### 8. Hierarchia prawd
+
+Unitatis redintegratio 11 mówi o hierarchii prawd ze względu na ich związek z fundamentem wiary chrześcijańskiej. Nie oznacza to dowolnego odrzucania dogmatów. W praktyce porównawczej pozwala najpierw ustalić wspólny rdzeń, a następnie przejść do kwestii spornych.
+
+**Ćwiczenie:** Ułóż mapę zależności między nauką o Trójcy, wcieleniu i sakramentach.
+
+### 9. Język i stereotypy
+
+Sformułowania zbiorowe typu «wszyscy wyznawcy» często pomijają różnorodność praktyk i przekonań. Rozróżnia się stanowisko normatywne instytucji, praktykę grupy oraz przekonania jednostki. W dialogu należy pytać o znaczenie terminu, zanim zacznie się go oceniać.
+
+**Ćwiczenie:** Popraw pięć stereotypowych zdań, zastępując je sprawdzalnymi opisami.
+
+### 10. Wspólne działanie
+
+Współpraca na rzecz chorych, ubogich i środowiska może odbywać się bez wspólnego wyznania wiary. Pomoc nie powinna być uzależniana od uczestnictwa w obrzędzie. Projekt wymaga jasnego celu, przejrzystych kryteriów i dobrowolności.
+
+**Ćwiczenie:** Zaprojektuj międzyreligijną akcję pomocy sąsiedzkiej z równym dostępem.
+
+### 11. Granice uczestnictwa liturgicznego
+
+KPK kan. 844 reguluje określone sytuacje udzielania sakramentów poza zwykłymi granicami wspólnoty katolickiej. Nie wolno z samego uczestnictwa w katechezie wyprowadzać uprawnienia do przyjęcia Eucharystii. Szczegółowe przypadki wymagają kompetentnego rozeznania.
+
+**Ćwiczenie:** Oddziel zaproszenie na spotkanie edukacyjne od informacji o przyjmowaniu sakramentów.
+
+### 12. Ocena wiedzy
+
+Uczestnik może poprawnie przedstawić naukę, której osobiście nie podziela. Egzamin powinien oceniać znajomość źródła, rozumowanie i rzetelność porównania, nie osobiste wyznanie. Wymagania należy przedstawić przed zajęciami.
+
+**Ćwiczenie:** Przygotuj rubrykę oceny porównania dwóch stanowisk bez oceniania przekonań.
+
