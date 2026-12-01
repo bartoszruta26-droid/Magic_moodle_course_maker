@@ -727,6 +727,19 @@ Personalizacja oznacza dostosowanie decyzji do cech biologicznych, funkcjonalnyc
 
 **Warsztat:** dwie osoby z podobnym ograniczeniem ruchowym mają odmienne warunki mieszkaniowe i cele. Przygotuj dwa plany wsparcia, zachowując te same kryteria bezpieczeństwa. Wyjaśnij, które różnice są uzasadnione, a które byłyby arbitralne.
 
+
+#### Personalizacja funkcjonalna
+
+ICF opisuje funkcje i struktury ciała, aktywność, uczestnictwo oraz czynniki środowiskowe. WHODAS 2.0 pozwala oceniać ograniczenia funkcjonowania w sześciu domenach. Narzędzia te uzupełniają rozpoznanie kliniczne, lecz go nie zastępują. Cele ustala się wspólnie z pacjentem, uwzględniając jego możliwości, preferencje i warunki życia.
+
+| Etap | Przykład | Kryterium |
+|---|---|---|
+| Ocena wyjściowa | Tolerancja marszu | Powtarzalne warunki |
+| Uzgodnienie celu | Samodzielne przygotowanie posiłku | Bezpieczeństwo i wykonalność |
+| Ewaluacja | Zmiana ograniczeń aktywności | Uzgodniony termin |
+
+Subiektywna poprawa samopoczucia jest ważnym wynikiem, ale nie dowodzi ustąpienia choroby. Personalizacja nie uzasadnia stosowania niezwalidowanych testów.
+
 ### 1.2.42. Filozofia medycyny rodzinnej i domowej
 
 Dom jest miejscem życia, nie tylko potencjalnym miejscem świadczeń. Opieka domowa może ograniczać bariery transportowe i sprzyjać ciągłości pomocy, ale wymaga oceny warunków sanitarnych, bezpieczeństwa, prywatności i dostępności profesjonalnego wsparcia.
@@ -756,6 +769,13 @@ flowchart TD
 
 **Przypadek:** po wypisie ze szpitala pacjent wymaga pomocy w codziennych czynnościach. Rodzina chce samodzielnie modyfikować farmakoterapię. Należy rozdzielić wsparcie organizacyjne od decyzji medycznych i zapewnić kontakt z osobą uprawnioną do oceny leczenia.
 
+
+#### Organizacja opieki domowej
+
+Rodzina stanowi ważne środowisko wsparcia, jednak zakres pomocy musi uwzględniać zgodę pacjenta i możliwości opiekunów. Plan obejmuje podział obowiązków, odpoczynek, zastępstwo oraz procedurę zgłaszania pogorszenia. Trudności w połykaniu, upadki i zaburzenia świadomości wymagają oceny medycznej. Informacje zdrowotne przekazuje się wyłącznie osobom uprawnionym.
+
+**Ćwiczenie:** przygotuj tygodniowy harmonogram opieki, wskazując zadania możliwe do wykonania przez rodzinę oraz czynności wymagające specjalistycznych kwalifikacji. Uwzględnij czas odpoczynku opiekuna i prawo pacjenta do odmowy.
+
 ### 1.2.43. Filozofia medycyny środowiskowej i społecznej
 
 Zdrowie populacji zależy od warunków życia oraz rozkładu zasobów. Interwencja skierowana wyłącznie do jednostki może mieć ograniczony efekt, jeżeli utrzymuje się przyczyna środowiskowa. Przykładowo edukacja o aktywności nie usuwa braku bezpiecznych chodników, a porada żywieniowa nie rozwiązuje problemu niedostępności żywności.
@@ -773,6 +793,13 @@ Należy określić populację, problem, mechanizm interwencji, zasoby, wskaźnik
 | Bezpieczeństwo | Zdarzenia niepożądane i reakcja na nie |
 
 **Zadanie:** zaprojektuj lokalny program zapobiegania upadkom. Uwzględnij edukację, dostępność transportu, ocenę zagrożeń mieszkaniowych i współpracę z profesjonalistami. Nie obiecuj zmniejszenia liczby upadków bez późniejszej ewaluacji.
+
+
+#### One Health i ekspozycja środowiskowa
+
+Podejście One Health łączy zdrowie ludzi, zwierząt i ekosystemów. Obejmuje bezpieczeństwo żywności, zoonozy, oporność przeciwdrobnoustrojową oraz jakość środowiska. Ocena narażenia wymaga uwzględnienia dawki, czasu, drogi ekspozycji i podatności organizmu. Nie każda choroba ma jedną przyczynę środowiskową. Zamiast nieokreślonych kuracji oczyszczających należy identyfikować rzeczywiste zagrożenia i ograniczać ekspozycję.
+
+**Ćwiczenie:** porównaj zagrożenie związane z wilgocią w mieszkaniu, zanieczyszczeniem powietrza i niewłaściwym przechowywaniem żywności. Dla każdego określ źródło, drogę narażenia, metodę ograniczenia ryzyka i sposób kontroli efektów.
 
 ### 1.2.44. Filozofia medycyny charytatywno-opiekuńczej
 
@@ -792,6 +819,13 @@ Rozdzielenie darowizn, kosztów programu i indywidualnych decyzji o przyznaniu w
 
 Chrześcijańskie miłosierdzie może stanowić motywację służby, ale nie zastępuje wymogów prawnych dotyczących działalności leczniczej, ochrony danych czy kwalifikacji zawodowych. Działania organizacji należy oceniać według ich rzeczywistego charakteru, a nie wyłącznie deklarowanej nazwy.
 
+
+#### Sprawiedliwość dystrybucyjna
+
+Pomoc charytatywna powinna opierać się na przejrzystych kryteriach potrzeb, bez uzależniania świadczenia od przekonań religijnych, wdzięczności czy zakupu preparatów. Ocena programu obejmuje dostępność, bezpieczeństwo, ciągłość i możliwość zgłoszenia skargi. Liczbę beneficjentów należy uzupełniać oceną niezaspokojonych potrzeb. Dokumentacja medyczna nie powinna być udostępniana darczyńcom bez właściwej podstawy.
+
+**Przypadek:** organizacja dysponuje ograniczoną liczbą konsultacji. Słuchacz projektuje jawne kryteria pierwszeństwa, uwzględniające potrzeby i pilność, a nie status społeczny.
+
 ### 1.2.45. Filozofia medycyny paliatywnej
 
 Opieka paliatywna koncentruje się na jakości życia osób z ciężką chorobą i ich bliskich. Może współistnieć z leczeniem ukierunkowanym na chorobę. Koncepcja bólu totalnego obejmuje cierpienie fizyczne, psychiczne, społeczne i duchowe.
@@ -809,6 +843,13 @@ Priorytety mogą się zmieniać wraz z przebiegiem choroby. Działanie wymagają
 | Obciążenie rodziny | Informacja, odpoczynek i pomoc praktyczna |
 
 **Przypadek:** pacjent odmawia kolejnej sesji masażu, ponieważ jest zmęczony. Należy respektować odmowę i zapytać o preferowaną formę wsparcia. Nie należy traktować rezygnacji z zabiegu jako braku woli życia.
+
+
+#### Komfort i godność w opiece paliatywnej
+
+Celem opieki paliatywnej jest jakość życia osoby chorej i jej bliskich. Dobrowolna muzyka, relaksacja i delikatny dotyk mogą wspierać komfort, ale nie zastępują leczenia bólu, duszności ani innych objawów. Nasilona duszność, nagłe zaburzenia świadomości i nieopanowany ból wymagają kontaktu z zespołem medycznym odpowiednio do planu opieki. Potrzeby duchowe rozpoznaje się poprzez otwarte pytania, bez przypisywania cierpienia niedostatecznej wierze.
+
+W ocenie komfortu należy uwzględnić preferencje dotyczące ciszy, obecności bliskich, praktyk religijnych i dotyku. Zgoda na jedną praktykę nie oznacza zgody na wszystkie pozostałe.
 
 ### 1.2.46. Filozofia długowieczności i zdrowego starzenia
 
@@ -828,6 +869,13 @@ Zmiany związane ze starzeniem obejmują między innymi zaburzenia proteostazy, 
 | Farmakoterapia | Przegląd leków przez uprawnionego specjalistę |
 
 Biologiczny wiek szacowany na podstawie markerów nie jest tożsamy z rokowaniem konkretnej osoby. Należy unikać reklam obiecujących odmłodzenie narządów lub gwarantowane wydłużenie życia.
+
+
+#### Zdolność funkcjonalna w zdrowym starzeniu
+
+Zdrowe starzenie obejmuje utrzymywanie zdolności funkcjonalnej umożliwiającej dobrostan. Zależy ona od możliwości człowieka i środowiska. Ocena ryzyka upadków, niedożywienia, izolacji i trudności w samoobsłudze jest użyteczniejsza niż obietnice odmłodzenia oparte na niezwalidowanych wskaźnikach. Program wsparcia łączy dostosowaną aktywność, żywienie, sen, uczestnictwo społeczne i koordynację opieki. Nie należy samodzielnie modyfikować leków w celu realizacji programu długowieczności.
+
+**Zadanie:** zaproponuj trzy mierzalne cele funkcjonalne dla seniora, uwzględniając jego preferencje oraz warunki mieszkaniowe.
 
 ### 1.2.47. Integracja medycyny naturalnej, tradycyjnej i konwencjonalnej
 
@@ -856,6 +904,24 @@ flowchart TD
 
 Plan integracyjny powinien określać, kto odpowiada za diagnostykę, farmakoterapię, rehabilitację, pielęgnację i wsparcie duchowe. Wspólny cel nie znosi odrębności kwalifikacji.
 
+
+#### Algorytm bezpiecznej integracji
+
+```mermaid
+flowchart TD
+ A[Cel pacjenta] --> B[Ocena ryzyka i kompetencji]
+ B --> C{Objawy alarmowe?}
+ C -->|Tak| D[Pilna ocena medyczna]
+ C -->|Nie| E[Ocena dowodów i interakcji]
+ E --> F[Wspólna decyzja i zgoda]
+ F --> G[Monitorowanie korzyści i szkód]
+ G --> H{Czy plan pozostaje bezpieczny?}
+ H -->|Tak| F
+ H -->|Nie| I[Przerwanie metody i konsultacja]
+```
+
+Integracja nie oznacza równoważności dowodowej wszystkich metod. Każdą interwencję ocenia się dla określonego wskazania, populacji i wyniku klinicznego. Koszt alternatywny obejmuje czas i środki, które mogłyby zostać przeznaczone na potrzebne leczenie.
+
 ### 1.2.48. Etyka i odpowiedzialność zawodowa naturopaty
 
 Odpowiedzialność obejmuje jakość informacji, granice kompetencji, bezpieczeństwo, poufność i sposób reagowania na błędy. Uczciwa reklama nie może wykorzystywać lęku ani przedstawiać niepewnych efektów jako gwarantowanych.
@@ -873,6 +939,13 @@ Sprzedaż preparatu rekomendowanego podczas konsultacji może tworzyć konflikt 
 | Autonomia | Poszanowanie odmowy i wyboru |
 
 **Ćwiczenie:** przeanalizuj reklamę obiecującą wyleczenie wielu chorób jednym urządzeniem. Wskaż twierdzenia wymagające dowodów, ryzyko opóźnienia leczenia i sposób poprawienia komunikatu. Szczegółowe obowiązki prawne wymagają odrębnej aktualnej analizy.
+
+
+#### Dokumentacja i granice kompetencji
+
+Dokumentacja obejmuje cel konsultacji, zakres kompetencji, informacje o bezpieczeństwie, źródła zaleceń, zgodę i plan kontroli. Reklama usług powinna odróżniać edukację, wsparcie dobrostanu i świadczenia zdrowotne. Klasyfikacja zawodu nie przesądza sama o uprawnieniach do wykonywania czynności zastrzeżonych dla zawodów regulowanych. Zakres uprawnień ocenia się według właściwych przepisów i kwalifikacji.
+
+W razie konfliktu interesów należy ujawnić powiązania finansowe ze sprzedawcą preparatu i przedstawić dostępne alternatywy. Odmowa zakupu nie może prowadzić do pogorszenia jakości opieki.
 
 ### 1.2.49. Zintegrowane studia przypadków
 
@@ -901,6 +974,13 @@ Osoba zgłasza nagły ból w klatce piersiowej i ciężką duszność. Należy p
 #### Karta analizy
 
 Dla każdego przypadku określ: potrzeby, ryzyko, granice kompetencji, wymagane konsultacje, zgodę, miernik wyniku i kryteria zakończenia wsparcia.
+
+
+#### Przypadek wielochorobowości
+
+Osoba starsza stosuje lek przeciwkrzepliwy i zamierza rozpocząć kilka preparatów roślinnych. Słuchacz sporządza listę produktów, ustala składniki i przekazuje informacje lekarzowi lub farmaceucie. Nie wolno samodzielnie odstawiać leku. Kryterium poprawnego rozwiązania jest rozpoznanie możliwości interakcji, uzgodnienie bezpiecznej konsultacji i udokumentowanie decyzji.
+
+Drugi przypadek: osoba z przewlekłym bólem chce zastąpić diagnostykę masażem. Należy ustalić charakter objawów, rozpoznać sygnały alarmowe i wyjaśnić różnicę między wsparciem objawowym a leczeniem przyczynowym.
 
 ### 1.2.50. Repetytorium i walidacja kompetencji
 
@@ -958,6 +1038,21 @@ Dla każdego przypadku określ: potrzeby, ryzyko, granice kompetencji, wymagane 
 | Rozpoznanie ryzyka i właściwa reakcja | 20 |
 
 Proponowany próg zaliczenia wynosi 70 punktów ze 100. Błąd krytyczny dotyczący bezpieczeństwa wymaga korekty i ponownej walidacji odpowiedniej umiejętności niezależnie od wyniku sumarycznego. Jest to wewnętrzna propozycja dydaktyczna, nie państwowy egzamin zawodowy.
+
+
+#### Walidacja rozumowania według PICO
+
+Słuchacz przygotowuje pytanie według PICO: populacja, interwencja, porównanie i wynik. Następnie ocenia jakość dowodów, ryzyko błędu systematycznego, znaczenie kliniczne efektu i możliwość zastosowania wyników do konkretnej osoby.
+
+| Kryterium | Oczekiwany rezultat |
+|---|---|
+| Populacja | Jasne kryteria włączenia |
+| Interwencja | Powtarzalny opis metody |
+| Porównanie | Adekwatna grupa kontrolna |
+| Wynik | Mierzalny i istotny dla pacjenta |
+| Bezpieczeństwo | Uwzględnienie szkód i niepewności |
+
+Ocena obejmuje umiejętność przyznania, że dostępne dane nie pozwalają rozstrzygnąć pytania. Nie przyznaje się punktów za deklarowanie pewności bez podstaw źródłowych.
 
 ## Zestawienie krytyczne
 
