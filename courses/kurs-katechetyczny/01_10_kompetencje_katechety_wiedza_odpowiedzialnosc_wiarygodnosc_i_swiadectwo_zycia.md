@@ -370,6 +370,9 @@ Narzędzia AI mogą ułatwiać organizację materiałów, wstępne porządkowani
 
 ### 25. Zasady naukowej bibliografii
 
+**Warsztat specjalistyczny:** Bibliografia powinna umożliwiać odtworzenie drogi od twierdzenia do źródła. Przy dokumentach kościelnych należy podawać numer akapitu lub kanonu, przy monografiach wydanie i stronę, a przy artykułach identyfikator DOI, jeżeli istnieje. Samo zestawienie tytułów nie dowodzi poprawności wniosków. W ćwiczeniu uczestnik sprawdza trzy twierdzenia i oznacza, czy źródło potwierdza je bezpośrednio, pośrednio czy wcale.
+
+
 #### Diagram 4. Kontrola źródła
 
 ```mermaid
@@ -387,6 +390,9 @@ flowchart TD
 **Praktyczne zadanie katechety.** Sprawdź pięć wpisów bibliografii i określ, czy dotyczą źródeł pierwotnych, recenzowanych publikacji, podręczników czy materiałów popularyzatorskich.
 
 ### 26. Krytyka źródeł społecznościowych
+
+**Warsztat specjalistyczny:** Materiał społecznościowy należy oceniać także pod kątem montażu, daty publikacji i reprezentatywności autora. Popularność nagrania nie stanowi dowodu jego zgodności z nauczaniem Kościoła. W przypadku krótkiego klipu warto odnaleźć pełną wypowiedź i porównać kontekst. Zadanie polega na sporządzeniu karty weryfikacji z bezpośrednim adresem i uzasadnieniem przydatności dydaktycznej.
+
 
 ![Krytyka multimediów — Popularność filmu nie zastępuje sprawdzenia jego twierdzeń.](assets/01_10_26_schemat.svg)
 
@@ -419,6 +425,9 @@ Filmy z YouTube, Vimeo, Dailymotion i serwisów społecznościowych mogą przybl
 
 ### 27. Profesjonalna superwizja i ocena koleżeńska
 
+**Warsztat specjalistyczny:** Superwizja powinna rozdzielać obserwację zachowania od interpretacji motywów. Obserwator zapisuje konkretne wypowiedzi prowadzącego, ich kontekst oraz reakcję grupy. Następnie uzgadnia jedno działanie naprawcze i termin ponownej obserwacji. Dane uczestników należy ograniczyć do niezbędnego zakresu.
+
+
 #### Tabela. Mierniki jakości
 
 | Miernik | Dopuszczalny wniosek | Niedopuszczalny wniosek |
@@ -437,6 +446,9 @@ Katecheta nie powinien pracować w izolacji od informacji zwrotnej. Hospitacja k
 **Praktyczne zadanie katechety.** Dwóch katechetów wymienia się konspektami i ocenia je według tej samej rubryki: źródła, aktywność uczestnika, bezpieczeństwo, dostępność i ewaluacja.
 
 ### 28. Samokształcenie przez całe życie
+
+**Warsztat specjalistyczny:** Plan samokształcenia może obejmować kwartalny przegląd dokumentów, analizę jednej publikacji specjalistycznej i przygotowanie zadania transferowego. Rezultatem jest zmiana konkretnego materiału, a nie wyłącznie liczba przeczytanych stron. Prowadzący dokumentuje także kwestie wymagające konsultacji.
+
 
 #### Tabela. Cykl rozwoju katechety
 
@@ -466,6 +478,9 @@ Wiedza teologiczna i dydaktyczna wymaga stałej aktualizacji, szczególnie w zak
 
 ### 29. Odpowiedzialność za program i proporcję treści
 
+**Warsztat specjalistyczny:** Proporcja programu wynika z efektów kształcenia. Rozbudowany opis historii obrzędu nie powinien wypierać wyjaśnienia jego znaczenia teologicznego i warunków celebracji. Macierz programu wiąże każdy efekt z treścią, zadaniem i sposobem oceny. Luki i nadmiar powtórzeń należy rozpoznawać przed publikacją.
+
+
 #### Studium 9. Presja na szybkie wyniki
 
 **Sytuacja.** Organizator wymaga wzrostu liczby osób deklarujących wiarę. Katecheta proponuje mierniki oparte na jakości edukacji, ochronie uczestników i rzetelności.
@@ -475,6 +490,9 @@ Program kursu obejmuje wiele tematów i łatwo ulec pokusie rozbudowy przez powt
 **Praktyczne zadanie katechety.** Sporządź matrycę tematyczną dla 1.8, 1.9 i 1.10. Wskaż główny przedmiot każdej lekcji i trzy powiązania, które wystarczy podać jako odsyłacz.
 
 ### 30. Nadużycie autorytetu i potrzeba rozliczalności
+
+**Warsztat specjalistyczny:** Rozliczalność autorytetu wymaga niezależnego kanału skarg i możliwości korekty decyzji. Prowadzący nie może być jedyną osobą oceniającą zarzut dotyczący własnego zachowania. Ochrona uczestnika i rzetelne ustalenie faktów stanowią odrębne zadania. Nie należy utożsamiać krytyki decyzji organizacyjnej z odrzuceniem wiary.
+
 
 #### Studium 14. Nadużycie władzy organizacyjnej
 
