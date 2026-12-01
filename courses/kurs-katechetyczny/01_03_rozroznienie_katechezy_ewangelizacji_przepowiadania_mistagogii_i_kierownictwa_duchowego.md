@@ -637,3 +637,90 @@ Rodzina zgłasza, że dziecko potrafi powtórzyć definicje, ale nie rozumie ró
 Zespół otrzymuje przykładowy scenariusz, w którym wykład, świadectwo, modlitwa i indywidualna rozmowa nie zostały rozróżnione. Zadaniem jest wskazanie celu każdego elementu, usunięcie niepotrzebnego przymusu, sprawdzenie źródeł i przygotowanie dostępnej alternatywy. Następnie zespół ocenia projekt według siedmiu cnót oraz siedmiu stopni jednego aktu. Wynik przedstawia w postaci krótkiego uzasadnienia zmian, nie oceny duchowości autora scenariusza.
 
 Podstawy dalszego audytu: Księga IVa, Księga XII, Księga XCIX; Catechesi tradendae 18–20; KKK 4–10 i 1075. Model wiedzy deklaratywnej, proceduralnej i warunkowej oraz nauczanie spiralne wymagają uzupełnienia bibliografii pedagogicznej. Przedstawione scenariusze są propozycjami dydaktycznymi.
+
+## 50. Zintegrowane przygotowanie do siedmiu sakramentów
+
+### 50.1. Zasada integracji formacyjnej
+
+KKK 1072–1075 wiąże ewangelizację, liturgię i formację, zaś numery 1210–1211 przedstawiają sakramenty inicjacji, uzdrowienia oraz służby komunii i posłaniu. Z tego wynika pedagogiczna potrzeba łączenia przygotowania, wyjaśniania znaków i refleksji nad życiem po celebracji. Nie wynika z tego obowiązek realizowania identycznego kursu przed każdym sakramentem. Szczególnie w chorobie i zagrożeniu życia nie należy uzależniać pomocy duszpasterskiej od zaliczenia programu.
+
+Poniższe projekty są propozycjami dydaktycznymi. W każdej jednostce należy oddzielić normy sakramentalne właściwego porządku kościelnego od metod nauczania i symboliki Księgi IVa.
+
+### 50.2. Chrzest — Nadzieja, Woda, Mądrość, Proroctwo
+
+Ewangelizacja przedstawia sens nowego życia w Chrystusie, nie wykorzystując lęku rodziców o los dziecka jako narzędzia nacisku. Katecheza porządkuje wiadomości o wierze, chrzcie, zobowiązaniach rodziców i odpowiedzialności wspólnoty. Przepowiadanie czerpie z Mt 28,19–20 i Rz 6,3–4. Mistagogia wyjaśnia znaczenie wody, wyznania wiary i pozostałych znaków rzeczywistej celebracji. Kierownictwo duchowe może wspierać dorosłego kandydata w dobrowolnym rozeznawaniu dalszej drogi.
+
+Ćwiczenie: rodzina przygotowuje plan przekazywania wiary, obejmujący czas rozmowy, poznawanie Pisma i przykład wzajemnej troski. Uczestnicy rozróżniają obrzęd chrzcielny, domowe przypomnienie chrztu i codzienną higienę. W symbolice IVa woda wskazuje Nadzieję, dar Mądrości i charyzmat Proroctwa; nie oznacza to automatycznego posiadania zdolności przewidywania przyszłości.
+
+Rezultat dydaktyczny: uczestnik opisuje sens chrztu własnymi słowami i wskazuje odpowiedzialność rodziny bez przypisywania dziecku obowiązków przekraczających jego wiek.
+
+### 50.3. Bierzmowanie — Roztropność, Sól, Rozum, Rozróżnianie duchów
+
+Ewangelizacja przybliża chrześcijańskie świadectwo i działanie Ducha Świętego. Katecheza obejmuje sakrament bierzmowania, dary, cnoty, sumienie oraz odpowiedzialność społeczną. Przepowiadanie wykorzystuje Dz 2 i 1 Kor 12. Mistagogia powraca do rzeczywistych modlitw oraz znaków celebracji. Kierownictwo duchowe pozwala dobrowolnie rozmawiać o wyborach życiowych, bez wymuszania ujawniania prywatnych przeżyć.
+
+Ćwiczenie: grupa otrzymuje trzy wypowiedzi o rzekomym natchnieniu. Wskazuje w każdej treść religijną, twierdzenia wymagające sprawdzenia oraz możliwe konsekwencje działania. Wykorzystuje kryteria Księgi XIII, kan. 672. Sól w macierzy IVa jest znakiem formacyjnym Roztropności, nie zastępuje materii sakramentalnej bierzmowania.
+
+Rezultat: uczestnik odróżnia duchowe rozeznawanie od pochopnego przypisywania ludziom nadprzyrodzonych właściwości.
+
+### 50.4. Eucharystia — Skrupulatność, Chleb, Rada, Języki
+
+Ewangelizacja przedstawia centralne znaczenie osoby i dzieła Chrystusa. Katecheza wyjaśnia misterium Eucharystii, strukturę Mszy i warunki uczestnictwa według właściwego prawa. Przepowiadanie odwołuje się do Łk 22,14–20 i 1 Kor 11,23–29. Mistagogia prowadzi od znaków i modlitw do rozumienia misterium oraz jego konsekwencji społecznych. Kierownictwo duchowe może pomagać w rozeznawaniu trudności życia religijnego.
+
+Ćwiczenie: uczestnicy porównują wspólny posiłek, domowe błogosławieństwo chleba i celebrację eucharystyczną. Wskazują podobieństwa symboliczne oraz istotne różnice. Nie przeprowadzają symulacji konsekracji. Skrupulatność oznacza troskę o prawdę i sumienie, a nie wzmacnianie lęku przed każdym drobnym uchybieniem.
+
+Rezultat: uczestnik wyjaśnia, dlaczego gesty podobne zewnętrznie nie są automatycznie tożsame sakramentalnie, i proponuje konkretny uczynek solidarności.
+
+### 50.5. Pokuta — Sprawiedliwość, Popiół, Miłosierdzie, Uzdrawianie
+
+Ewangelizacja przedstawia miłosierdzie i możliwość nawrócenia. Katecheza rozróżnia grzech, poczucie winy, szkodę, zadośćuczynienie i pojednanie. Przepowiadanie wykorzystuje Łk 15 oraz J 20,19–23. Mistagogia pomaga rozumieć otrzymane pojednanie i odpowiedzialność za naprawę krzywdy. Kierownictwo duchowe nie zastępuje sakramentalnej spowiedzi ani profesjonalnego wsparcia psychologicznego.
+
+Ćwiczenie: fikcyjny przypadek uszkodzenia cudzej rzeczy analizuje się według kan. 784 Księgi XCIX. Grupa oddziela ocenę czynu, odpowiedzialność i naprawę. Opracowuje propozycję przeprosin i proporcjonalnego zadośćuczynienia. Uczestnicy nie ujawniają własnych grzechów na forum. Popiół jest znakiem pokutnym i formacyjnym; sam nie udziela rozgrzeszenia.
+
+Rezultat: uczestnik potrafi odróżnić przebaczenie, bezpieczne pojednanie i odbudowę zaufania. Nie oczekuje od osoby skrzywdzonej natychmiastowego przywracania relacji.
+
+### 50.6. Namaszczenie chorych — Męstwo, Olej, Moc, Czyny mocy
+
+Ewangelizacja ukazuje godność człowieka chorego oraz nadzieję chrześcijańską. Katecheza wyjaśnia duchowy cel namaszczenia i rozróżnia je od procedur medycznych. Przepowiadanie wykorzystuje Jk 5,14–16 oraz ewangeliczne świadectwa troski o chorych. Mistagogia dostosowuje formę rozmowy do sił chorego, także przez krótkie wyjaśnienie i modlitwę. Kierownictwo duchowe jest możliwe tylko za zgodą osoby i z uwzględnieniem jej stanu.
+
+Ćwiczenie: grupa projektuje odwiedziny u chorego. Ustala zgodę, dostępność, czas, ochronę prywatności i możliwość wezwania właściwego szafarza. W sytuacji nagłego zagrożenia zdrowia zapewnienie pomocy ratunkowej ma pierwszeństwo. Dar Mocy i charyzmat Czynów mocy nie stanowią dowodu skuteczności terapii ani podstawy odstawiania leczenia.
+
+Rezultat: uczestnik rozróżnia wsparcie duchowe, opiekę społeczną, sakrament i świadczenie zdrowotne.
+
+### 50.7. Kapłaństwo — Umiarkowanie, Świeca i ogień, Dociekliwość, Kreatywna inspiracja
+
+W ujęciu Księgi XIII, kan. 712–715, sakrament kapłaństwa pochodzi z Bożego nadania przez natchnienie i działanie Ducha Świętego. Katecheza wyjaśnia rozróżnienie tego daru, obrzędów przygotowawczych, publicznego potwierdzenia powołania i powierzenia urzędu. W odniesieniu do oficjalnej doktryny katolickiej należy równolegle wyjaśnić znaczenie sakramentu święceń oraz odrębność ustanowienia na urzędzie. KKK 1119–1121 ujmuje posługę wyświęconych w relacji do kapłaństwa chrzcielnego.
+
+Ewangelizacja ukazuje powołanie do służby. Przepowiadanie odwołuje się do Mk 10,42–45 i 1 P 5,2–3. Mistagogia odpowiada na pytania o symbole i znaczenie rzeczywiście przeżytych obrzędów. Kierownictwo duchowe wspiera rozeznawanie powołania, bez zastępowania właściwych procedur formacyjnych i bez poświadczania niezweryfikowanego statusu kościelnego.
+
+Ćwiczenie: kandydat projektuje tygodniowy plan nauki, modlitwy, odpoczynku i służby potrzebującym. Określa kompetencje wymagające dalszego kształcenia. Umiarkowanie chroni przed nadmiernym obciążeniem, zaś Dociekliwość wspiera sprawdzanie twierdzeń. Świeca i ogień są znakami formacyjnymi; należy zapewnić bezpieczeństwo pożarowe.
+
+Rezultat: uczestnik odróżnia powołanie, formację, kompetencje, szafarstwo i urząd oraz potrafi wskazać różnice obu omawianych porządków.
+
+### 50.8. Małżeństwo — Pobożność, Ziemia, Cierpliwość, Służenie
+
+Ewangelizacja przedstawia miłość jako odpowiedzialny dar, nie jako podporządkowanie osoby. Katecheza omawia zgodę małżeńską, odpowiedzialność, wierność, rodzicielstwo i prawa osobowe. Przepowiadanie wykorzystuje Rdz 2 i 1 Kor 13. Mistagogia pomaga małżonkom powracać do znaczenia złożonej zgody i praktycznych zobowiązań. Kierownictwo duchowe może wspierać indywidualne rozeznanie, bez zastępowania terapii par ani porady prawnej.
+
+Ćwiczenie: narzeczeni otrzymują fikcyjny budżet rodzinny i zestaw obowiązków. Projektują uczciwy podział pracy, odpoczynku i opieki, a także sposób rozwiązywania sporów. Każda osoba zachowuje prawo do swobodnej decyzji o małżeństwie. Symbol ziemi wskazuje troskę o dom, stworzenie i trwałość dobra; nie ustanawia prawa własności do współmałżonka ani potomstwa.
+
+Rezultat: uczestnik rozpoznaje znaczenie wolnej zgody i równej godności oraz proponuje konkretne praktyki współodpowiedzialności.
+
+### 50.9. Macierz praw i ochrony uczestników
+
+| Wymiar | Zastosowanie we wszystkich siedmiu cyklach |
+|---|---|
+| Prawo Boże | Odniesienie do Pisma, miłości Boga i bliźniego oraz rozróżnienie interpretacji |
+| Prawo naturalne | Ochrona życia, zdrowia, integralności i rozumnego działania |
+| Prawo rodowe | Przekazywanie dobra, pamięci i odpowiedzialności między pokoleniami |
+| Prawo rodzinne | Wolna zgoda, bezpieczeństwo dzieci, wzajemna troska |
+| Prawo osobowe | Godność, sumienie, prywatność, możliwość odmowy |
+| Prawo kanoniczne | Ustalenie właściwych norm oraz kompetencji, bez utożsamiania odmiennych porządków |
+
+Macierz stanowi syntezę dydaktyczną, a nie samodzielny katalog uprawnień cywilnych. W szczególności nie można wyprowadzać z niej jurysdykcji nad osobami trzecimi. Weryfikacja poszczególnych norm wymaga odpowiednich źródeł i ustalenia ich zakresu obowiązywania.
+
+### 50.10. Konkordancja sprawdzona w obecnym przebiegu
+
+- [KKK 1072–1075 — liturgia i katecheza](https://www.vatican.va/content/catechism/en/part_two.html).
+- [KKK 1210–1211 — siedem sakramentów](https://www.vatican.va/content/catechism/en/part_two/section_two.html).
+- [KKK 1117–1121 — sakramenty Kościoła](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_one/article_2/ii_the_sacraments_of_the_church.html).
+
+Powyższe trzy odniesienia sprawdzono w oficjalnym serwisie watykańskim. Macierz cnót, znaków, darów i charyzmatów pochodzi z Księgi IVa; szczegółowe projekty ćwiczeń są opracowaniem dydaktycznym. Pozostałe odwołania biblijne i kanoniczne podlegają końcowemu audytowi.
