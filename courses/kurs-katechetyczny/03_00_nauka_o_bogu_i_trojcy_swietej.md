@@ -53,7 +53,7 @@ W katolickiej teologii (KKK 232–267) Ojciec, Syn i Duch Święty są jednym Bo
 
 *Ousia* oznacza istotę lub naturę, *hypostasis* — w utrwalonej terminologii trynitarnej osobę. Łacińskie *consubstantialis* oznacza współistotność. Pojęcie osoby w tym kontekście nie oznacza trzech niezależnych jednostek psychologicznych.
 
-~~~mermaid
+```mermaid
 flowchart TD
  O["Ojciec"] --- N["Jedna natura Boża"]
  S["Syn"] --- N
@@ -61,7 +61,7 @@ flowchart TD
  O ---|"odrębność Osób"| S
  S ---|"odrębność Osób"| D
  D ---|"odrębność Osób"| O
-~~~
+```
 
 Schemat służy wyłącznie pokazaniu jedności i odrębności. Nie przedstawia przestrzennego rozmieszczenia Boga.
 
