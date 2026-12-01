@@ -467,3 +467,38 @@ Współpraca obejmuje określenie odpowiedzialności, kanału komunikacji i spos
 Nagranie z demonstracją techniki może wspierać edukację, ale nie dowodzi skuteczności ani bezpieczeństwa. Oceniając multimedia, sprawdź autora, datę, konflikt interesów, zgodność z wytycznymi i ewentualne ryzyko naśladowania. **Zadanie:** opisz film o „oczyszczaniu organizmu”, odróżniając twierdzenia fizjologiczne od reklamowych i przypisując wymagany rodzaj badania.
 
 **Sprawdzenie wiedzy:** Czy liczba odsłon dowodzi efektu klinicznego? Co zrobić, jeśli film nie podaje przeciwwskazań?
+
+
+## 1.10.46. Studium przypadku: powrót do samodzielności
+
+Osoba po długiej hospitalizacji ma problemy z chodzeniem, nasilony lęk przed wyjściem i brak transportu. Ustal oddzielne obszary: ocenę lekarską i rehabilitacyjną, indywidualne cele uczestnictwa, kwestie bezpieczeństwa domu oraz wsparcie społeczne. **Zadanie:** sporządź plan w języku ICF: aktywności, uczestniczenie i bariery. Nie utożsamiaj subiektywnej poprawy samopoczucia z pełną odbudową sprawności.
+
+**Sprawdzenie wiedzy:** W jakiej kolejności rozwiązać problemy? Jak monitorować wynik funkcjonalny?
+
+
+## 1.10.47. Studium przypadku: choroba przewlekła i praktyki tradycyjne
+
+Osoba przyjmuje przewlekle leki i chce rozpocząć mieszankę ziołową polecaną w rodzinie. Zbierz dokładną nazwę preparatu, skład, sposób używania i powód zainteresowania. Nie zalecaj nagłego odstawienia leków. Skieruj do lekarza lub farmaceuty ocenę interakcji. **Zadanie:** zaproponuj rozmowę bez oceniania tradycji, wskazując kryteria przerwania i zgłoszenia zdarzeń niepożądanych.
+
+**Sprawdzenie wiedzy:** Dlaczego naturalne pochodzenie nie gwarantuje bezpieczeństwa? Jak przekazać informację zespołowi?
+
+
+## 1.10.48. Projekt praktyczny: karta holistycznego planu wsparcia
+
+Uczestnik przygotowuje zanonimizowaną kartę: priorytet pacjenta, problemy potwierdzone, potrzeby zgłoszone, bariery środowiskowe, aktualne preparaty, bezpieczeństwo, odpowiedzialność, termin kontroli i miernik sukcesu. **Kryteria oceniania:** kompletność 0–3, bezpieczeństwo 0–3, trafność celów 0–2, zrozumiałość 0–2. Brak identyfikacji nagłego zagrożenia stanowi błąd krytyczny niezależnie od sumy.
+
+**Sprawdzenie wiedzy:** Jak ograniczyć niepotrzebne dane? Czy każdy cel ma właściciela i termin?
+
+
+## 1.10.49. Pytania egzaminacyjne i interpretacja odpowiedzi
+
+**Pytania:** (1) Wskaż cztery komponenty ICF. (2) Czym różnią się PROM i PREM? (3) Jak postąpić z nowym bólem w klatce piersiowej? (4) Dlaczego świadectwo pacjenta nie dowodzi skuteczności interwencji? (5) Jak ocenić interakcje preparatu roślinnego? (6) Jak ustalić cel istotny dla pacjenta? (7) Co oznacza teach-back? (8) Jak przeprowadzić cykl PDSA? (9) Kiedy potrzebne jest skierowanie do osoby z odpowiednimi kwalifikacjami? (10) Jak chronić wrażliwe dane? **Klucz:** 1 – funkcje/struktury ciała, aktywności, uczestniczenie, czynniki kontekstowe; 2 – wynik i doświadczenie; 3 – pilna pomoc; 4 – brak wiarygodnego porównania; 5 – specjalista; 6 – uzgodnienie; 7 – odtworzenie własnymi słowami; 8 – plan–wykonanie–analiza–korekta; 9 – poza kompetencją; 10 – minimalizacja i właściwa podstawa prawna.
+
+**Sprawdzenie wiedzy:** Która odpowiedź wymaga pilnego działania? Czy potrafisz uzasadnić wybór miary wyniku?
+
+
+## 1.10.50. Synteza końcowa i walidacja kompetencji
+
+Holistyczna perspektywa łączy biomedycynę, indywidualne potrzeby i warunki życia, lecz sama nie jest oddzielną metodą leczenia ani uprawnieniem zawodowym. **Zaliczenie:** symulowana rozmowa (20 minut), karta celów ICF, identyfikacja zagrożeń, krytyczna analiza jednej metody komplementarnej oraz wskazanie odpowiedzialności zespołu. Ocena 0–20: bezpieczeństwo 0–6, rozumowanie 0–5, wspólna decyzja 0–5, dokumentacja 0–4; próg dydaktyczny 15/20 przy obowiązkowym poprawnym rozpoznaniu sytuacji alarmowych.
+
+**Sprawdzenie wiedzy:** Które elementy wymagają dalszej pracy? Jak udokumentować niepewność?
