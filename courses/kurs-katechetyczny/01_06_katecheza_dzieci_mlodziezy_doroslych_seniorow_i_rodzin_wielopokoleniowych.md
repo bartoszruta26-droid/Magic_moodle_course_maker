@@ -127,3 +127,54 @@ Przypadek: senior preferuje dłuższe spotkanie, rodzice potrzebują krótkiego 
 8. Jak zapewnić wzajemność przekazu między pokoleniami?
 9. Jak dostosować ćwiczenie cnoty do różnych kompetencji?
 10. Jak rozróżnić konflikt doktrynalny od organizacyjnego?
+
+## 11. Rozwój języka religijnego i rozumienia metafory
+
+Dziecko może interpretować metaforę dosłownie, dlatego obraz pasterza, ojca czy królestwa wymaga objaśnienia. Prowadzący pyta, jakie cechy obrazu pomagają zrozumieć tekst, a których nie należy przenosić na jego przedmiot. Przykładowo obraz pasterza wskazuje troskę i prowadzenie, ale nie oznacza, że człowiek traci podmiotowość. W starszych grupach można porównywać metafory biblijne, ich kontekst historyczny i zakres zastosowania.
+
+| Metoda | Zadanie | Oczekiwany rezultat |
+|---|---|---|
+| Obraz i opowieść | Wskazać czyn troski | Rozpoznanie sensu narracji |
+| Porównanie | Wskazać podobieństwo i różnicę | Odróżnienie metafory od opisu dosłownego |
+| Analiza kontekstu | Porównać dwie perykopy | Uzasadnienie interpretacji |
+| Dyskusja | Ocenić granice analogii | Unikanie błędnego uogólnienia |
+
+## 12. Katecheza a rozwój samodzielności moralnej
+
+Rozwijanie samodzielności wymaga stopniowego przechodzenia od wspólnego wykonywania zadania do uzasadniania własnych decyzji. Nie oznacza to rezygnacji z odpowiedzialności opiekuna za bezpieczeństwo dziecka. Dorosły wyjaśnia powód ograniczenia, oferuje wybór w bezpiecznych granicach i stopniowo zwiększa zakres samodzielności. U nastolatków szczególnie ważna jest możliwość przedstawienia argumentu odmiennego od stanowiska grupy.
+
+### 12.1. Studium przypadku: odmowa udziału w publicznej wypowiedzi
+
+Nastolatek nie chce opowiedzieć przed grupą o swojej relacji z rodziną. Prowadzący może zaoferować analizę fikcyjnego przypadku lub pisemną odpowiedź dotyczącą tekstu źródłowego. Nie należy karać za odmowę ujawnienia osobistej informacji. Jeżeli pojawiają się sygnały zagrożenia, potrzebne jest właściwe postępowanie ochronne, a nie publiczne dochodzenie.
+
+## 13. Organizacja katechezy domowej w rytmie tygodnia
+
+Program domowy powinien być wykonalny dla rodziny o rzeczywistych obowiązkach. Krótkie spotkania można powiązać z codziennymi czynnościami, zachowując możliwość odpoczynku i indywidualnej modlitwy. W Księdze IVa kan. 84–86 opisano rytm formacji; poniższy harmonogram stanowi propozycję metodyczną, a nie cytat z normy.
+
+| Dzień | Aktywność | Czas orientacyjny |
+|---|---|---:|
+| Poniedziałek | Opowieść i jedno pytanie | 10 min |
+| Wtorek | Wspólna czynność pomocowa | 15 min |
+| Środa | Rozpoznawanie znaczenia symbolu | 10 min |
+| Czwartek | Rozmowa o sprawiedliwym wyborze | 15 min |
+| Piątek | Dobrowolna refleksja lub modlitwa | 10 min |
+| Sobota | Projekt rodzinny | 30 min |
+| Niedziela | Podsumowanie i plan następnego tygodnia | 15 min |
+
+Rodzina może zmienić kolejność i czas. Harmonogram nie zastępuje liturgii ani przygotowania wymaganego przez właściwą wspólnotę kościelną.
+
+## 14. Trzy obrządki i różnicowanie metod pokoleniowych
+
+W obrządku Marii Magdaleny można wykorzystać opowieść, słuchanie i świadectwo; w Pawłowym zadanie zespołowe i służbę; w Tomaszowym porównywanie źródeł i pytania. Nie przypisuje się żadnego obrządku wyłącznie określonej grupie wiekowej.
+
+### 14.1. Wspólny warsztat o gościnności
+
+Na podstawie Łk 10,38–42 rodzina analizuje różne formy przyjęcia gościa. Dziecko przedstawia scenę obrazem, młodzież porównuje interpretacje, dorośli przygotowują dostępny plan spotkania, senior może opisać tradycję gościnności. Każda osoba może wybrać inną rolę. Wspólnym rezultatem jest plan spotkania, który uwzględnia potrzeby gościa i domowników, a nie wymusza jednostronnego poświęcenia.
+
+### Pytania kontrolne 11–15
+
+11. Jak wyjaśnić dziecku granice metafory?
+12. Jak rozwijać samodzielność przy zachowaniu bezpieczeństwa?
+13. Jakie alternatywy przewidzieć dla osobistych wypowiedzi?
+14. Dlaczego harmonogram domowy powinien być elastyczny?
+15. Jak połączyć trzy drogi formacji w jednym projekcie rodzinnym?
