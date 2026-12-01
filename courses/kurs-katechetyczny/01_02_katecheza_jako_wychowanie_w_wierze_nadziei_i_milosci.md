@@ -1010,3 +1010,19 @@ Dobór obejmuje publicznie dostępne materiały Stolicy Apostolskiej i Vatican N
 ![Ciągłość formacji osobowej, rodzinnej i międzypokoleniowej](assets/01_02_ciaglosc_formacji.svg)
 
 **Kontrola 1.12.2026:** indeks YouTube potwierdza tytuły, daty, opisy i zweryfikowany kanał Vatican News – Español obu nagrań. Nie przeprowadzono pełnego odsłuchu; język ścieżki, napisy i odtwarzanie w Moodle wymagają sprawdzenia. Udostępniać odsyłacze bez kopiowania nagrań. Łącznie 12 różnych adresów YouTube; trzy adresy dotyczą audiencji z 8 maja 2024, zatem 10 odrębnych pozycji po pogrupowaniu tego wydarzenia. Materiał o męstwie i inne platformy pozostają do uzupełnienia.
+
+### 50.8. Męstwo i cierpliwość — uzupełnienie źródeł
+
+- [Franciszek, katecheza o męstwie, 10.04.2024](https://www.vatican.va/content/francesco/en/audiences/2024/documents/20240410-udienza-generale.html) — tekst angielski; porównanie KKK 1808 z Księgą IVa, kan. 38. Męstwo wspiera wytrwałość w dobru i przezwyciężanie przeszkód; nie wymaga ignorowania zagrożenia.
+- [Franciszek, katecheza o cierpliwości, 27.03.2024](https://www.vatican.va/content/francesco/pl/audiences/2024/documents/20240327-udienza-generale.html) — polskie streszczenie; porównanie cierpliwości jako owocu miłości z jej miejscem w macierzy Księgi IVa.
+- [Archiwum audiencji z 27.03.2024 — wideo](https://www.vatican.va/content/francesco/en/events/event.dir.html/content/vaticanevents/en/2024/3/27/udienza-generale.html) — oficjalna strona wydarzenia zawierająca odtwarzacz i odsyłacz do wersji ASL. Odtwarzanie nie zostało przetestowane.
+
+### 50.9. Audyt strukturalny — 1.12.2026
+
+Przed niniejszym uzupełnieniem: 92645 znaków (jednostki UTF-16), 50 numerowanych nagłówków drugiego poziomu, 5 diagramów Mermaid, 10 znaczników ogrodzenia bloków kodu, 12 różnych adresów YouTube. Zweryfikowano obecność następujących plików SVG w main:
+- assets/01_02_macierz_siedmiu_cnot.svg: istnieje
+- assets/01_02_trzy_obrzadki.svg: istnieje
+- assets/01_02_slowo_rozeznanie_czyn.svg: istnieje
+- assets/01_02_ciaglosc_formacji.svg: istnieje
+
+Sprawdzono rzeczywistą treść oficjalnych katechez o męstwie i cierpliwości oraz istnienie strony wydarzenia z odtwarzaczem. Nie potwierdzono ponownie metadanych wszystkich wcześniejszych filmów; wcześniejsze deklaracje kontroli wymagają niezależnej weryfikacji. Sama obecność adresu nie dowodzi dostępności filmu. Parzystość ogrodzeń kodu nie zastępuje walidacji składni Mermaid. Nie wykonano testu Moodle ani pełnego audytu bibliografii. Status: w opracowaniu — audyt rozpoczęty.
