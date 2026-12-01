@@ -873,3 +873,30 @@ Kontrola 1.12.2026: wyniki wyszukiwania potwierdzają istnienie powyższych stro
 ### 47.1. Uzupełnienie konkordancji
 
 Polska wersja CT 31 potwierdza dopuszczalność dostosowania kolejności, języka i metod przy zachowaniu integralności przekazu. CT 32 wiąże wymiar ekumeniczny z rzetelnym przedstawianiem innych wspólnot i zachowaniem tożsamości doktrynalnej. W warsztacie z jednostki 41 uczestnik powinien zatem sprawdzić zarówno zgodność parafrazy z dokumentem danej wspólnoty, jak i rzeczywiste różnice doktrynalne. Jest to zastosowanie pedagogiczne, a nie dodatkowa norma prawna.
+
+## 48. Pracownia katechez papieskich — lektury źródłowe
+
+Poniższe adresy i tematykę potwierdzono w wynikach wyszukiwania oficjalnych stron Stolicy Apostolskiej 1 grudnia 2026 r. Są to materiały tekstowe, nie należy ich zaliczać do zweryfikowanych filmów ani nagrań.
+
+| Dokument | Zadanie |
+|---|---|
+| [Angelo Amato, John Paul II's Christological Catechesis](https://www.vatican.va/jubilee_2000/magazine/documents/ju_mag_01101998_p-08_en.html) | Zrekonstruuj osiem etapów cyklu chrystologicznego |
+| [Jan Paweł II, 17.12.1997](https://www.vatican.va/content/john-paul-ii/en/audiences/1997/documents/hf_jp-ii_aud_17121997.html) | Wyjaśnij relację wcielenia i Paschy |
+| [Jan Paweł II, 16.12.1998](https://www.vatican.va/content/john-paul-ii/en/audiences/1998/documents/hf_jp-ii_aud_16121998.html) | Przedstaw trynitarny porządek przygotowania jubileuszu |
+| [Jan Paweł II, 10.03.1999](https://www.vatican.va/content/john-paul-ii/en/audiences/1999/documents/hf_jp-ii_aud_10031999.html) | Przeanalizuj relację Syna i Ojca w Ewangelii Jana |
+| [Jan Paweł II, 9.08.2000](https://www.vatican.va/content/john-paul-ii/en/audiences/2000/documents/hf_jp-ii_aud_20000809.html) | Omów spotkanie człowieka ze Słowem wcielonym |
+| [Jan Paweł II, 27.09.2000](https://www.vatican.va/content/john-paul-ii/en/audiences/2000/documents/hf_jp-ii_aud_20000927.html) | Powiąż obecność Chrystusa z Eucharystią |
+| [Benedykt XVI, 15.03.2006](https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060315.html) | Wyjaśnij relację Chrystusa i wspólnoty apostolskiej |
+| [Franciszek, 8.09.2021](https://www.vatican.va/content/francesco/en/audiences/2021/documents/papa-francesco_20210908_udienza-generale.html) | Rozróżnij stworzenie człowieka i przybrane synostwo |
+| [Leon XIV, 21.01.2026](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20260121-udienza-generale.html) | Wyjaśnij objawienie Ojca przez Syna w Duchu Świętym |
+| [Leon XIV, 4.03.2026](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20260304-udienza-generale.html) | Rozróżnij analogię eklezjologiczną od tożsamości chrystologicznej |
+
+### 48.1. Osiem etapów historycznego cyklu Jana Pawła II
+
+Angelo Amato opisuje cykl 85 katechez wygłoszonych między 7 stycznia 1987 a 19 kwietnia 1989: świadectwo obu Testamentów (1–13), synostwo Boże (14–33), znaki i cuda (34–40), człowieczeństwo (41–44), wyznanie wiary Kościoła (45–49), misja (50–64), ofiara (65–76), zmartwychwstanie i uwielbienie (77–85). Jest to historyczny podział cyklu, nie numeracja naszego kursu.
+
+Zadanie badawcze: uczestnik wybiera jeden etap, odnajduje oryginalną audiencję w archiwum papieskim, identyfikuje jej datę i główną tezę, a następnie przedstawia własny komentarz z odniesieniem do dwóch perykop. Nie zastępuje źródłowej argumentacji samym streszczeniem.
+
+### 48.2. Kontrola jakości
+
+Odnaleziono dziesięć konkretnych materiałów tekstowych. Nie potwierdzono nowych nagrań audiowizualnych w tym przebiegu. Nie należy traktować liczby odsyłaczy tekstowych jako realizacji wymogu dziesięciu filmów. Wcześniejsza nota jednostki 46 o ponownym odczycie CT wymaga niezależnego potwierdzenia; obecne wyszukiwanie zwróciło bezpośrednio fragment CT 5, a nie pełny zakres 1–23.
