@@ -127,6 +127,140 @@ Wybierz jedną praktykę i przygotuj kartę: nazwa lokalna, pochodzenie, najstar
 
 Kryteria: poprawność historyczna, rozróżnienie kategorii poznawczych, bezpieczeństwo, uczciwość i szacunek dla człowieka. Pominięcie stanu alarmowego jest błędem krytycznym.
 
+
+## 1.5.23. Źródłoznawstwo i krytyka świadectw historycznych
+
+Tekst historyczny może pełnić funkcję normatywnego zalecenia, opisu praktyki, narracji religijnej, reklamy lub świadectwa osobistego. Każdy rodzaj źródła odpowiada na inne pytania. Zachowany rękopis jest dowodem, że określony pogląd funkcjonował w danym środowisku; nie dowodzi sam przez się skuteczności opisywanej procedury. Również współczesna relacja o dawnej praktyce może odzwierciedlać selekcję pamięci oraz późniejsze reinterpretacje.
+
+### Krytyka zewnętrzna i wewnętrzna
+
+Krytyka zewnętrzna obejmuje autorstwo, datowanie, pochodzenie, język, stan zachowania i historię przekazu. Krytyka wewnętrzna dotyczy znaczenia terminów, intencji autora, gatunku, struktury argumentacji i możliwych błędów. Przy przekładzie należy odnotować, czy terminy odpowiadają współczesnym pojęciom medycznym, czy są jedynie ich przybliżonymi odpowiednikami. Przykładowo opis „gorąca” w dawnym systemie humoralnym nie może zostać bez dodatkowej argumentacji utożsamiony z gorączką mierzoną termometrem.
+
+| Pytanie badawcze | Przykładowa odpowiedź | Znaczenie |
+|---|---|---|
+| Kto jest autorem? | Lekarz, kronikarz, praktyk, tłumacz | Możliwe kompetencje i interesy |
+| Kiedy powstał tekst? | Epoka i miejsce | Dostępność metod diagnostycznych |
+| Co oznaczają terminy? | Słownik danej tradycji | Unikanie anachronizmów |
+| Jak opisano wynik? | Opis przypadku lub ogólnik | Wiarygodność obserwacji |
+| Czy istnieją świadectwa niezależne? | Inne rękopisy lub badania | Możliwość kontroli twierdzeń |
+
+### Seminarium z dokumentem źródłowym
+
+Student porównuje dawny opis naparu z współczesną monografią surowca. Oznacza nazwy roślin, części wykorzystywane do przygotowania, drogę podania i deklarowane wskazania. Jeśli nie można jednoznacznie ustalić gatunku, należy odnotować niepewność. Nie odtwarza preparatu do spożycia na podstawie historycznej receptury.
+
+## 1.5.24. Antropologia medyczna i pluralizm terapeutyczny
+
+Pluralizm medyczny polega na współistnieniu różnych sposobów rozumienia choroby i poszukiwania pomocy. W jednym gospodarstwie domowym mogą być wykorzystywane porady lekarza, praktyki rodzinne, środki roślinne, modlitwa i doświadczenie sąsiadów. Badacz powinien opisać te wybory bez uprzedzeń, a następnie odrębnie ocenić bezpieczeństwo każdego działania.
+
+### Emiczne i etyczne podejście do wiedzy
+
+Perspektywa emiczna rekonstruuje pojęcia i znaczenia właściwe badanej społeczności. Perspektywa etyczna posługuje się kategoriami analitycznymi stosowanymi przez badacza. Obie są użyteczne, lecz nie wolno podmieniać jednej drugą. Dla rozmówcy rytuał może być świadectwem wspólnoty i nadziei; badacz kliniczny musi natomiast osobno ocenić roszczenie, że rytuał leczy zakażenie.
+
+### Wywiad szanujący kulturę
+
+Pytania można formułować neutralnie: „Z jakich sposobów wsparcia korzysta Pan/Pani poza leczeniem?”, „Jakie znaczenie ma ta praktyka?”, „Czy stosuje Pan/Pani preparaty lub suplementy?”. Odpowiedzi o praktykach rodzinnych nie powinny prowadzić do zawstydzania. Jednocześnie prowadzący nie może ukrywać informacji o zagrożeniach. Szacunek oznacza uczciwą rozmowę, nie bezwarunkową aprobatę.
+
+## 1.5.25. Historyczne modele choroby a współczesna patofizjologia
+
+Dawne modele wyjaśniające chorobę powstawały przed odkryciem mikroorganizmów, hormonów i mechanizmów odpornościowych. Opis „nierównowagi humorów”, „zastoju qi” lub „zaburzenia dosz” stanowi element określonej tradycji i nie jest równoważny diagnozie laboratoryjnej. Kategorie historyczne mogą mieć walor kulturowy oraz heurystyczny, lecz nie należy przedstawiać ich jako zweryfikowanej anatomii.
+
+| Model | Podstawowa kategoria historyczna | Współczesne ograniczenie |
+|---|---|---|
+| Humoralny | Proporcja płynów ustrojowych | Nie wyjaśnia współczesnej patofizjologii |
+| Chiński | Qi, yin-yang, wzorce funkcjonalne | Meridiany nie są ustalonymi strukturami anatomicznymi |
+| Ajurwedyjski | Dosze i koncepcja równowagi | Brak prostej odpowiedniości z biomarkerami |
+| Słowiański ludowy | Zioła, zabiegi i obrzędy | Duża zmienność regionalna i przekazu |
+
+### Odróżnienie wzorca od rozpoznania
+
+W badaniach nad tradycyjną klasyfikacją objawów należy osobno oceniać zgodność ocen między praktykami, trafność względem uznanych kryteriów oraz przydatność kliniczną. Nawet wysoka zgodność klasyfikacji nie dowodzi, że wskazuje ona przyczynę choroby. Rozpoznanie cukrzycy, nadczynności tarczycy lub zapalenia płuc wymaga właściwych procedur medycznych.
+
+## 1.5.26. Etnobotanika, nazewnictwo i ryzyko pomylenia gatunków
+
+Jedna nazwa ludowa może obejmować kilka gatunków, a jeden gatunek może występować pod wieloma nazwami regionalnymi. Bez precyzyjnej identyfikacji botanicznej nie można bezpiecznie przenosić informacji o skuteczności i toksyczności. Nazwa łacińska, autor nazwy, używana część rośliny oraz sposób przygotowania są zasadniczymi elementami dokumentacji naukowej.
+
+### Łańcuch identyfikacji surowca
+
+```mermaid
+flowchart TD
+ A[Nazwa ludowa] --> B[Identyfikacja botaniczna]
+ B --> C[Potwierdzenie gatunku i części rośliny]
+ C --> D[Ocena zanieczyszczeń i jakości]
+ D --> E[Charakterystyka preparatu]
+ E --> F[Ocena bezpieczeństwa i dowodów]
+```
+
+Zagrożenia obejmują pomylenie gatunków, obecność alkaloidów o działaniu toksycznym, metali ciężkich, pestycydów, mikroorganizmów i zafałszowanie produktu. Dodatkowe znaczenie ma pochodzenie geograficzne i sposób przechowywania. Identyfikacja przez aplikację fotograficzną nie daje wystarczającej pewności do samodzielnego spożywania nieznanej rośliny.
+
+### Karta etnobotaniczna
+
+| Pole | Sposób zapisu |
+|---|---|
+| Nazwa miejscowa | Oryginalny zapis i miejsce użycia |
+| Nazwa naukowa | Gatunek i źródło identyfikacji |
+| Część rośliny | Liść, korzeń, kwiat itd. |
+| Kontekst | Obrzęd, żywienie, leczenie tradycyjne |
+| Źródło przekazu | Wywiad, rękopis, publikacja |
+| Niepewność | Sprzeczności, braki i ograniczenia |
+
+Ćwiczenie polega na opracowaniu karty na podstawie materiału archiwalnego, bez zbierania i przyjmowania nieznanych roślin.
+
+## 1.5.27. Farmakognozja historyczna i przejście do badań klinicznych
+
+Farmakognozja bada naturalne surowce wykorzystywane do otrzymywania substancji o działaniu biologicznym. Odkrycie związku aktywnego nie dowodzi skuteczności wszystkich tradycyjnych postaci preparatu. Ekstrakt standaryzowany i domowy napar mogą znacząco różnić się profilem składników oraz ekspozycją organizmu.
+
+### Łańcuch translacyjny
+
+Obserwacja etnobotaniczna może prowadzić do wyodrębnienia związku, badań farmakodynamicznych, oceny toksyczności, farmakokinetyki i badań klinicznych. Na każdym etapie możliwe jest niepowodzenie. Wartość tradycyjnej wiedzy jako źródła pytań badawczych nie oznacza potwierdzenia odpowiedzi.
+
+| Etap | Główne pytanie |
+|---|---|
+| Opis tradycji | Co rzeczywiście stosowano i w jakim celu? |
+| Analiza jakościowa | Jakie związki występują w materiale? |
+| Badanie mechanizmu | Jakie zjawisko zachodzi w określonym modelu? |
+| Ocena bezpieczeństwa | Czy występuje toksyczność lub interakcja? |
+| Badanie kliniczne | Czy wynik jest istotny dla człowieka? |
+| Nadzór | Jakie szkody ujawniają się w praktyce? |
+
+Nie powinno się proponować samodzielnych prób leczniczych z toksycznymi roślinami w ramach kursu. Zajęcia laboratoryjne wymagają odpowiednich kwalifikacji, zaplecza i nadzoru.
+
+## 1.5.28. Tradycyjna medycyna chińska — pojęcia, źródła i ograniczenia
+
+Tradycyjna medycyna chińska obejmuje zróżnicowane praktyki i wielowiekową historię komentowania tekstów. Nie stanowi jednolitego, niezmiennego systemu. Pojęcia yin i yang, pięciu przemian, qi oraz wzorców narządowych pełnią role w obrębie tradycyjnej teorii. Nie odpowiadają wprost współczesnym jednostkom anatomicznym i fizjologicznym.
+
+### Modalności i ich ocena
+
+Do praktyk zalicza się m.in. akupunkturę, techniki ruchowe, masaż tuina oraz farmakoterapię tradycyjną. Każdą modalność ocenia się oddzielnie. Dowody dotyczące wybranego zespołu bólowego nie uzasadniają deklaracji leczenia wszystkich chorób. Produkty ziołowe wymagają oceny jakości, interakcji i zanieczyszczeń. Zabiegi inwazyjne mogą powodować krwawienie, zakażenie oraz poważne powikłania przy niewłaściwym wykonaniu.
+
+### Studium historyczne
+
+Student wybiera fragment tekstu opisującego jeden wzorzec tradycyjny. Porównuje znaczenie pojęć w różnych tłumaczeniach i rozważa, w jakim zakresie współczesny badacz może operacjonalizować opis. Nie dokonuje diagnostyki klinicznej za pomocą tradycyjnych kategorii na podstawie samego szkolenia teoretycznego.
+
+## 1.5.29. Ajurweda — tradycja pisemna i współczesna weryfikacja
+
+Ajurweda jest zróżnicowanym zbiorem tradycji medycznych Azji Południowej. Klasyczne pojęcia, takie jak wata, pitta i kapha, pełnią funkcję interpretacyjną w obrębie tego systemu. Nie wolno przedstawiać ich jako potwierdzonych odpowiedników układu nerwowego, hormonów lub procesów zapalnych.
+
+### Dieta, aktywność i preparaty
+
+Zalecenia dotyczące rytmu dnia, jedzenia i aktywności należy analizować pod kątem konkretnych zachowań, a nie wyłącznie nazwy tradycji. Interwencja korzystna dla jednej osoby może szkodzić innej. Szczególnej uwagi wymagają wieloskładnikowe produkty, możliwość obecności metali ciężkich oraz interakcje z lekami.
+
+### Etyka badań międzykulturowych
+
+Badacz powinien dokumentować pochodzenie wiedzy, uwzględniać prawa społeczności i unikać zawłaszczania dorobku kulturowego. Uznanie wartości dziedzictwa nie zwalnia z oceny bezpieczeństwa. Z kolei rygor naukowy nie wymaga lekceważenia języka, symboliki ani doświadczeń użytkowników tradycji.
+
+## 1.5.30. Tradycyjna medycyna europejska i słowiańska — między źródłem a rekonstrukcją
+
+Medycyna ludowa na ziemiach europejskich obejmowała ziołolecznictwo, praktyki pielęgnacyjne, kąpiele, okłady oraz obrzędy. Materiały pochodzą z różnych epok i regionów, dlatego nie istnieje jeden kompletny i historycznie jednolity „słowiański system medycyny”. Współczesne rekonstrukcje religijne i terapeutyczne należy odróżniać od praktyk udokumentowanych w źródłach.
+
+### Opis praktyki i interpretacja kulturowa
+
+Dawne zabiegi mogły łączyć działanie materialne z modlitwą, zwyczajem rodzinnym i wsparciem wspólnoty. W badaniu historycznym istotny jest sens tego połączenia. W ocenie medycznej trzeba osobno rozważyć ryzyko infekcji, zatrucia, oparzenia i opóźnienia skutecznego leczenia. Niektóre praktyki higieniczne mogą być pożyteczne w zmodyfikowanej formie, ale ich użyteczność wynika z konkretnego działania, nie z etykiety historycznej.
+
+### Warsztat źródłowy
+
+Uczestnik porównuje trzy opisy tego samego zwyczaju: źródło etnograficzne, współczesny artykuł popularny i opracowanie medyczne. Oznacza twierdzenia historyczne, interpretacje symboliczne i hipotezy kliniczne. Zaznacza, których praktyk nie należy odtwarzać ze względów bezpieczeństwa. Ocena dotyczy argumentacji, a nie deklarowanego światopoglądu.
+
+
 ## Materiały zewnętrzne
 
 | Sekcje | Źródło | Cel dydaktyczny |
@@ -143,4 +277,4 @@ Odnośniki oraz opisy zweryfikowano w publicznych wynikach wyszukiwania 01.12.20
 
 **Zadanie multimedialne:** po zapoznaniu się z oboma filmami porównaj deklaracje instytucjonalne z celami strategii WHO. Wskaż, które dotyczą badań, bezpieczeństwa, integracji oraz ochrony wiedzy tradycyjnej. Deklaracja polityki zdrowotnej nie jest dowodem skuteczności konkretnej terapii.
 
-**Status:** dwa przebiegi redakcyjne zakończone.
+**Status:** rozszerzanie merytoryczne w toku; źródła i multimedia wymagają dalszej kontroli.
