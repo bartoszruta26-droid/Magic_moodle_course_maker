@@ -97,5 +97,72 @@ flowchart LR
 
 Odnośniki społecznościowe są wyszukiwaniami tematycznymi. Konkretne nagrania, aktualność i licencje wymagają odrębnej kontroli.
 
+## 1.9.16. Od pytania klinicznego do wskazania do testu
 
-**Status:** pierwsza wersja w toku.
+Punktem wyjścia jest decyzja z określonym celem, osobą odpowiedzialną i terminem. „Czy warto zbadać geny?” nie wskazuje takiej decyzji. Operacyjne pytanie brzmi na przykład: „Czy w tej udokumentowanej sytuacji historia rodzinna uzasadnia konsultację w poradni genetycznej?”. Zdefiniowanie pytania przed zamówieniem testu zmniejsza ryzyko, że przypadkowe odchylenie stanie się pretekstem do leczenia. Znane wskazanie do szybkiej oceny medycznej ma pierwszeństwo przed poszukiwaniem markera predyspozycji.
+
+| Element kwalifikacji | Przykład zapisu ucznia |
+|---|---|
+| Pytanie i osoba, której dotyczy | „Czy wywiad rodzinny uzasadnia ocenę predyspozycji nowotworowej u tej osoby?” |
+| Dane wejściowe | Rodzaj udokumentowanego rozpoznania, wiek w chwili zachorowania, pokrewieństwo, dostępność wyniku w rodzinie |
+| Możliwe wyniki | Wynik wyjaśniający, ujemny w zakresie metody, niejednoznaczny, technicznie niewystarczający |
+| Decyzja dla każdego wyniku | Kto interpretuje wynik i jakie działania może on zmienić? |
+| Koszty i następstwa | Czas oczekiwania, dostęp do poradni, obciążenie emocjonalne, znaczenie dla krewnych |
+
+W konsultacji edukacyjnej można pomóc sporządzić listę pytań i zebrać dokumenty należące do pacjenta. O kwalifikacji do badania i postępowaniu klinicznym decyduje właściwy specjalista według rozpoznania, lokalnych zasad i zakresu testu. Użyteczność obejmuje również przypadek, w którym odpowiednio wiarygodny wynik pozwala uniknąć niepotrzebnej interwencji.
+
+```mermaid
+flowchart TD
+    A["Pytanie o decyzję"] --> B["Dostępne dane kliniczne"]
+    B --> C{"Czy wynik może zmienić decyzję?"}
+    C -->|Tak| D["Ocena testu i konsekwencji"]
+    C -->|Nie| E["Uzgodnienie dalszej oceny bez testu"]
+    D --> F["Kwalifikacja przez właściwy zespół"]
+```
+
+**Ćwiczenie.** Przepisz hasło „geny zdradzą przyczynę zmęczenia” jako pytanie o konkretną decyzję. Wymień następnie aktualne objawy i informacje o leczeniu, które należy przekazać osobie prowadzącej, oraz ryzyko odkładania zwykłej oceny przyczyn zmęczenia.
+
+## 1.9.17. Wywiad rodzinny, rodowód i wynik ujemny
+
+W wywiadzie rodzinnym znaczenie mają obie strony rodziny biologicznej, wiek rozpoznania i wiarygodność informacji. Jeśli klinicznie uzasadnione, poradnia może poprosić o informacje o kilku pokoleniach. Należy odróżnić osobę zdrową w danym wieku od osoby o nieznanym stanie zdrowia. Termin „rak kobiecy” nie zawsze określa narząd i rozpoznanie. W zapisie warto zachować źródło informacji, na przykład „według relacji pacjenta” lub „z przedstawionego wypisu”. Brak danych, między innymi w małej rodzinie, przy adopcji, przy wczesnych zgonach lub ograniczonym kontakcie z krewnymi, zmniejsza informacyjność rodowodu.
+
+Gdy w rodzinie potwierdzono określony wariant patogenny, ujemny wynik ukierunkowany na ten wariant ma inne znaczenie niż ujemny panel u osoby z obciążonym wywiadem i bez ustalonej przyczyny rodzinnej. W drugim przypadku wynik obowiązuje w zakresie badanej metody i sam nie usuwa ryzyka wynikającego z rodowodu. Gdy to możliwe, o rozpoczęciu procesu od badania osoby chorej może zdecydować zespół poradni. Dokumentacja rodzinna powinna zawierać wyłącznie informacje potrzebne do ustalonego celu.
+
+**Studium przypadku.** Osoba bez objawów zgłasza zachorowania na raka jajnika u dwóch bliskich krewnych po stronie ojca, a wynik komercyjnego panelu wskazuje „brak wykrytych wariantów”. Student ocenia, że należy przekazać wywiad lekarzowi i omówić zasadność poradnictwa, zweryfikować dokumenty oraz pokrycie testu i zachować aktualny plan kontroli do czasu decyzji klinicznej. W wywiadzie rozdziela rozpoznania zgłoszone od potwierdzonych. Nie kontaktuje się w imieniu pacjenta z rodziną.
+
+## 1.9.18. Wariant o niepewnym znaczeniu i ponowna interpretacja
+
+Klasyfikacja ACMG/AMP wyróżnia wariant patogenny, prawdopodobnie patogenny, wariant o niepewnym znaczeniu klinicznym (VUS), wariant prawdopodobnie łagodny i łagodny. Stopień dowodów dotyczy interpretacji wariantu w określonym związku genu z chorobą. Patogenność wariantu i prawdopodobieństwo wystąpienia objawów u nosiciela są osobnymi zagadnieniami. Na wystąpienie i obraz choroby mogą wpływać między innymi penetracja zależna od wieku oraz zmienna ekspresja. Obecność wariantu patogennego wymaga ustalenia kontekstu klinicznego, sposobu dziedziczenia i znaczenia wyniku dla danej osoby.
+
+VUS nie stanowi podstawy decyzji klinicznej, takiej jak zabieg profilaktyczny. Plan opieki nadal może wynikać z fenotypu i wywiadu rodzinnego. Znaczenie wariantu może się zmienić po uzyskaniu nowych danych przez laboratorium. Dla zespołu interpretującego przydatne są nazwa genu, transkrypt, opis HGVS, wersja i data raportu oraz dane kontaktowe ośrodka. Zapytanie o zasady ponownego kontaktu jest częścią edukacji pacjenta. Student nie rozstrzyga sprzecznych wpisów w bazach wariantów na podstawie samego koloru lub liczby zgłoszeń.
+
+**Pytanie egzaminacyjne.** Z którego powodu ten sam zapis wariantu w dwóch raportach może otrzymać różne klasyfikacje? Podaj dwie możliwości oraz bezpieczny sposób wyjaśnienia rozbieżności. **Klucz:** uwzględnij datę i zestaw dowodów, a także kontekst kliniczny klasyfikacji lub transkrypt. Przekaż obie wersje do oceny właściwemu zespołowi.
+
+## 1.9.19. Testy konsumenckie i potwierdzanie znalezisk
+
+Testy wykonywane bezpośrednio na zamówienie konsumenta mogą się znacząco różnić zakresem i przeznaczeniem. Panel wybranych wariantów odpowiada na pytanie o warianty objęte pomiarem. Wynik może nie ujawniać, jakiego obszaru nie zbadano ani jaka była czułość dla określonej klasy zmian. Surowe dane interpretowane przez zewnętrzne algorytmy mogą ulegać błędnemu przypisaniu wariantu lub błędnej klasyfikacji. Z kolei ujemny wynik ograniczonego panelu może dawać fałszywe poczucie bezpieczeństwa. Wyniki potencjalnie zmieniające opiekę wymagają oceny i, jeśli ją zalecono, odpowiedniego potwierdzenia klinicznego.
+
+| Co odczytać z raportu | Pułapka interpretacyjna |
+|---|---|
+| Deklarowany cel i populacja | Skuteczność w grupie badanej może się różnić od skuteczności w odmiennej populacji |
+| Warianty i techniczne pokrycie | Brak wskazania na liście wyników może oznaczać brak pomiaru |
+| Raport pierwotny a wtórna interpretacja | Komentarz innej firmy może mieć inne ograniczenia niż sam pomiar |
+| Potwierdzenie i dalsza ścieżka | Zmiana leczenia na podstawie samodzielnego odczytu może zaszkodzić |
+
+**Studium przypadku.** Osoba przynosi plik danych surowych i wydruk z aplikacji „odżywianie według genu”. Zaproponuj odpowiedź: „Sprawdźmy, co rzeczywiście zmierzono i jaką decyzję chciałby Pan podjąć. Jeśli raport sugeruje istotne ryzyko zdrowotne, skonsultuje je Pan z właściwym specjalistą. Do tego czasu oprzemy edukację żywieniową na aktualnym stanie zdrowia, tolerancji, celach i dostępnych produktach”. W badaniu Tandy-Connor i wsp. analizowano próbki skierowane do potwierdzenia po niepokojących wynikach. Odsetka niezgodności z tej wyselekcjonowanej grupy nie należy ekstrapolować na wszystkich użytkowników testów konsumenckich.
+
+## 1.9.20. Ryzyko bezwzględne, kalibracja i progi decyzji
+
+Ryzyko można wyrazić jako prawdopodobieństwo zdarzenia w danym okresie. „Pięć na sto osób w ciągu 10 lat” przekazuje więcej niż „podwyższone ryzyko”. Dwa wyniki można porównać, kiedy dotyczą tego samego wyniku zdrowotnego, podobnych warunków oraz wspólnego horyzontu czasowego. Jeżeli w fikcyjnej populacji przewidywane ryzyko wynosi 2 na 100, a w innej kategorii 4 na 100, różnica wynosi 2 punkty procentowe. Samo podwojenie ryzyka nie uzasadnia decyzji o leczeniu. Częstotliwości przedstawiaj z tym samym mianownikiem, z uwzględnieniem niepewności.
+
+Dyskryminacja modelu oznacza zdolność porządkowania osób według ryzyka. Kalibracja opisuje zgodność przewidywań z częstością zdarzenia w porównywalnych grupach, w określonym czasie. Dobra dyskryminacja może współistnieć z zawyżonymi prognozami. Zmiana częstości choroby, kwalifikacji pacjentów lub dostępu do leczenia może pogorszyć kalibrację w nowym miejscu. Analiza użyteczności ocenia, czy model poprawia decyzje w realnym zakresie progów i po uwzględnieniu konsekwencji wyników błędnych.
+
+**Ćwiczenie z kluczem.** W zaślepionej kohorcie edukacyjnej model przewiduje 20 zdarzeń na 100 osób przy ustalonym horyzoncie, a zaobserwowano 10. Uczeń powinien wskazać sygnał zawyżania prognozy w tej grupie, uwzględnić niepewność małej próby oraz wskazać, że z tego porównania nie da się ustalić jakości indywidualnego porządkowania przypadków.
+
+### Piśmiennictwo do 1.9.16–1.9.20
+
+1. Richards S i wsp. Standards and guidelines for the interpretation of sequence variants. *Genet Med*. 2015;17:405–424. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25741868/).
+2. US Preventive Services Task Force. BRCA-related cancer: risk assessment, genetic counseling, and genetic testing. [Zalecenie dotyczące kwalifikacji](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/brca-related-cancer-risk-assessment-genetic-counseling-and-genetic-testing).
+3. CDC. Family Health History and Cancer. [Wywiad i ryzyko rodzinne](https://www.cdc.gov/breast-ovarian-cancer-hereditary/risk-factors/family-health-history-and-the-brca1-and-brca2-genes.html).
+4. Tandy-Connor S i wsp. False-positive results released by direct-to-consumer genetic tests highlight the importance of clinical confirmation testing for appropriate patient care. *Genet Med*. 2018;20:1515–1521. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29565420/).
+5. Riley RD i wsp. Evaluation of clinical prediction models (part 2): how to undertake an external validation study. *BMJ*. 2024;384:e074820. [Artykuł](https://www.bmj.com/content/384/bmj-2023-074820).
