@@ -302,11 +302,17 @@ Prowadzący wyznacza czas wypowiedzi, zakazuje ataków osobistych i prosi o uzas
 
 ### 25. Projekt zajęć międzywyznaniowych
 
+**Warsztat specjalistyczny:** Projekt międzywyznaniowy powinien zawierać wspólnie uzgodniony cel, źródła reprezentujące uczestniczące tradycje i kryteria oceny. Przykładowy warsztat o chrzcie obejmuje analizę Mt 28,19, porównanie dokumentów i przygotowanie słownika. Uczestnicy mogą wskazać różnice bez obowiązku uzgadniania wspólnej deklaracji doktrynalnej.
+
+
 Projekt obejmuje cel poznawczy, dobór reprezentatywnych dokumentów, reguły dialogu, zadanie porównawcze oraz ocenę. Przed spotkaniem goście otrzymują informację o konfesyjnym charakterze kursu. Po spotkaniu uczestnicy sporządzają notatkę rozróżniającą stanowiska, argumenty i pytania otwarte. Ocena dotyczy poprawności rekonstrukcji stanowiska i kultury argumentacji.
 
 
 
 ### 26. Analiza wspólnego wyznania chrzcielnego
+
+**Warsztat specjalistyczny:** Wspólne wyznanie trynitarne nie przesądza o wszystkich warunkach uznania konkretnego chrztu. Należy odróżnić analizę dokumentu od oceny indywidualnej celebracji. Wątpliwości dotyczące materii, formy i intencji wymagają właściwego postępowania kanonicznego. Uczestnik wskazuje informacje niezbędne do konsultacji, nie wydaje orzeczenia.
+
 
 W porównaniu tradycji chrześcijańskich należy zacząć od tekstu Mt 28,19 oraz dokumentów konkretnej wspólnoty. Formuła trynitarna jest ważnym elementem rozpoznania chrztu, lecz sama obecność słów w nagraniu nie wystarcza do rozstrzygnięcia ważności konkretnej celebracji. Wątpliwości dotyczące materii, formy i intencji wymagają oceny kompetentnej władzy kościelnej. Katecheza przedstawia zasady, a nie wydaje orzeczeń o indywidualnych przypadkach.
 
@@ -318,19 +324,31 @@ W porównaniu tradycji chrześcijańskich należy zacząć od tekstu Mt 28,19 or
 
 ### 27. Spotkanie z przedstawicielem innej wspólnoty
 
+**Warsztat specjalistyczny:** Spotkanie z gościem wymaga wcześniejszego ustalenia zakresu wypowiedzi i zasad pytań. Po spotkaniu uczestnicy porównują przedstawione stanowisko z dokumentem źródłowym. Jeżeli wypowiedź odzwierciedla prywatną opinię gościa, należy ją tak oznaczyć, zamiast przypisywać całej wspólnocie.
+
+
 Zaproszony gość powinien otrzymać jasny opis celu spotkania i możliwość przedstawienia własnej tradycji bez konieczności przyjmowania tez organizatora. Pytania uczestników można wcześniej uporządkować według zagadnień: źródła, praktyka, historia i etyka. Prowadzący interweniuje, gdy pytanie zawiera nieuzasadnione oskarżenie zbiorowe. Po spotkaniu rozróżnia wypowiedź gościa od oficjalnego stanowiska instytucji, które wymaga osobnego źródła.
 
 ### 28. Rozpoznawanie argumentu z autorytetu
 
+**Warsztat specjalistyczny:** Argument z autorytetu jest oceniany w odniesieniu do kompetencji autora i rodzaju twierdzenia. Ekspert od historii liturgii nie staje się przez to specjalistą od skuteczności leczenia. W ćwiczeniu uczestnik dobiera właściwe źródło do twierdzenia historycznego, kanonicznego i klinicznego.
+
+
 Autorytet może być właściwym źródłem wiedzy o normach własnej instytucji, ale nie rozstrzyga automatycznie każdego zagadnienia empirycznego. Dokument liturgiczny określa normy celebracji; nie jest sam przez się badaniem skuteczności klinicznej. W dyskusji należy wskazać dziedzinę kompetencji autora, rodzaj twierdzenia i właściwą metodę sprawdzenia.
 
 ### 29. Uczestnictwo osób o mieszanej tożsamości rodzinnej
+
+**Warsztat specjalistyczny:** Osoba wychowana w rodzinie wielowyznaniowej nie musi wybierać publicznie między lojalnością wobec bliskich a udziałem w zajęciach. Zadania porównawcze powinny opierać się na udostępnionych tekstach. Informacje o rodzinie pozostają dobrowolne i nie stanowią kryterium oceny.
+
 
 Dziecko wychowywane w rodzinie wielowyznaniowej może znać kilka tradycji. Nie należy zmuszać go do reprezentowania całej grupy ani publicznego rozstrzygania sporów dorosłych. W zadaniu porównawczym otrzymuje te same źródła co pozostali uczestnicy. Prowadzący nie wykorzystuje informacji o rodzinie jako materiału bez zgody.
 
 **Przypadek:** Uczestnik jest proszony przez grupę o wyjaśnienie wszystkich zwyczajów religijnych swoich rodziców. Katecheta odciąża go od roli rzecznika i przedstawia źródła dostępne dla całej grupy.
 
 ### 30. Ocena materiału polemicznego
+
+**Warsztat specjalistyczny:** Materiał polemiczny można wykorzystać do nauki rozpoznawania błędów argumentacyjnych. Uczestnik identyfikuje tezę, przesłanki i sposób przedstawienia przeciwnika, następnie porównuje cytaty z pełnym dokumentem. Ocena obejmuje również gotowość do skorygowania własnej interpretacji.
+
 
 | Sygnał | Pytanie kontrolne |
 |---|---|
