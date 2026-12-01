@@ -115,3 +115,56 @@ flowchart LR
  C --> D[Informacja zwrotna]
  D --> E[Poprawa]
 ```
+
+## 3. Przebieg dydaktyczny
+
+### Warsztaty i pytania kontrolne
+
+**Warsztat 1: Godność osoby.** Przeanalizuj regulamin zajęć pod kątem języka stygmatyzującego. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 1:** Jak wyjaśnić zagadnienie „Godność osoby” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 2: Wolność sumienia.** Zaprojektuj ćwiczenie o sumieniu oparte na fikcyjnym kazusie. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 2:** Jak wyjaśnić zagadnienie „Wolność sumienia” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 3: Prawa dziecka.** Przygotuj dostosowaną do wieku informację o prawie zgłoszenia problemu. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 3:** Jak wyjaśnić zagadnienie „Prawa dziecka” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 4: Ochrona przed przemocą.** Przećwicz neutralny zapis faktów bez sugerowania odpowiedzi dziecku. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 4:** Jak wyjaśnić zagadnienie „Ochrona przed przemocą” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 5: Granice kontaktu.** Opracuj zasady komunikacji grupowej i indywidualnej. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 5:** Jak wyjaśnić zagadnienie „Granice kontaktu” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 6: Dane osobowe.** Zredukuj formularz rejestracji do danych niezbędnych. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 6:** Jak wyjaśnić zagadnienie „Dane osobowe” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 7: Dostępność.** Przygotuj tekstową alternatywę diagramu i sprawdź kolejność nagłówków. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 7:** Jak wyjaśnić zagadnienie „Dostępność” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 8: Ocena bez upokorzenia.** Zamień trzy oceny personalne na komentarze do konkretnych zadań. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 8:** Jak wyjaśnić zagadnienie „Ocena bez upokorzenia” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 9: Prawo do skargi.** Zaprojektuj mapę zgłoszeń z alternatywną drogą kontaktu. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 9:** Jak wyjaśnić zagadnienie „Prawo do skargi” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 10: Granice pomocy duchowej.** Rozpoznaj właściwe skierowanie w trzech fikcyjnych sytuacjach. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 10:** Jak wyjaśnić zagadnienie „Granice pomocy duchowej” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 11: Dobrowolność świadectwa.** Przygotuj alternatywne zadanie oparte na tekście źródłowym. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 11:** Jak wyjaśnić zagadnienie „Dobrowolność świadectwa” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 12: Audyt organizacyjny.** Opracuj kwartalną kartę kontroli i przypisz odpowiedzialność za poprawki. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 12:** Jak wyjaśnić zagadnienie „Audyt organizacyjny” i jakie ograniczenia ma jego zastosowanie?
+
