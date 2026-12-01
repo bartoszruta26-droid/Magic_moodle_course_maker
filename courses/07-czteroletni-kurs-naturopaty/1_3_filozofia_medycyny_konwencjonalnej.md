@@ -1410,3 +1410,40 @@ Porównaj dokumenty z Chin, Korei i Japonii wskazane w materiale NI-KOM. Zapisz 
 | 康复医学 | Medycyna rehabilitacyjna |
 
 Zakres tej kwerendy obejmuje Chiny i porównania wschodnioazjatyckie. Źródła indyjskie wymagają osobnej kwerendy. Nie ukończono pełnego audytu licencyjnego ani recenzji wszystkich tekstów. Nie reprodukowano tabel i ilustracji źródłowych.
+
+
+## Bibliografia rozszerzona — kwerenda VI: Indie i międzynarodowa etyka integracji
+
+Kwerenda 1 grudnia 2026 r. Źródła sprawdzono na poziomie dostępnych wyników wyszukiwania. Dokumenty organizacyjne opisują cele i procedury, nie potwierdzają skuteczności wszystkich badanych metod.
+
+| Materiał | Charakter i zastosowanie |
+|---|---|
+| [NAMS, Evidence-based traditional medicine for health care in India](https://nams-annals.in/npr/nams-task-force-report-on-evidence-based-traditional-medicine-for-health-care-in-india/), DOI 10.25259/ANAMS_TFR_05_2024 | Raport zespołu ekspertów, oznaczony jako nierecenzowany; analiza luk badawczych |
+| [AIIMS Delhi — Centre for Integrative Medicine and Research](https://cimrdelhi.aiims.gov.in/about-cimr) | Opis misji ośrodka i współpracy naukowej |
+| [ICMR — raport roczny 2023–2024](https://www.icmr.gov.in/icmrobject/uploads/Documents/1744706555_icmr_annualreport_2023-24_78804328_1.pdf#page=74) | Organizacja sieci badań integracyjnych |
+| [ICMR — wymagania etyczne badań integracyjnych, uzupełnienie z 2025 r.](https://www.icmr.gov.in/icmrobject/uploads/Guidelines/1740984016_icmraddendumethicalrequirementsforresearchinintegrativemedicine.pdf) | Komisje etyczne, świadoma zgoda i regulacje indyjskie |
+| [WHO — tradycyjna medycyna: pytania i odpowiedzi](https://www.who.int/news-room/questions-and-answers/item/traditional-medicine) | Bezpieczeństwo, walidacja naukowa, integracja |
+| [WHO — medycyna tradycyjna, komplementarna i integracyjna](https://www.who.int/Health-Topics/Traditional-Complementary-and-Integrative-Medicine) | Definicje i rozróżnienie modeli opieki |
+
+### Seminarium Q — od instytucji do dowodu klinicznego
+
+Porównaj misję AIIMS z raportem ICMR. Rozdziel deklarowane cele, rozpoczęte projekty, ukończone badania i opublikowane wyniki. Dla hipotetycznego programu jogi wspierającego rehabilitację określ populację, standard opieki, komparator, miernik funkcjonalny oraz sposób rejestrowania szkód. Samo utworzenie ośrodka badawczego nie przesądza o skuteczności jego interwencji.
+
+### Seminarium R — etyka badań wielosystemowych
+
+Przeanalizuj dokument ICMR z 2025 r. pod względem niezależności oceny etycznej, kompetencji ekspertów i jakości informacji przekazywanej uczestnikom. Rozróżnij wymagania formalne konkretnego kraju od ogólnego obowiązku ograniczania ryzyka. Brak wymogu dodatkowego badania przedklinicznego w określonym systemie regulacyjnym nie oznacza braku ryzyka klinicznego. Przygotuj przykładową kartę informacji dla uczestnika badania porównawczego, bez obietnic korzyści.
+
+### Seminarium S — przenoszenie wyników między systemami opieki
+
+| Wymiar | Pytanie kontrolne |
+|---|---|
+| Populacja | Czy uczestnicy badania odpowiadają osobom, którym ma służyć interwencja? |
+| Produkt | Czy skład i jakość preparatu są porównywalne? |
+| Personel | Czy kwalifikacje wykonawców i zakres nadzoru są równoważne? |
+| Komparator | Czy standard leczenia jest podobny? |
+| Prawo | Czy interwencja jest dopuszczalna w miejscu realizacji? |
+| Wyniki | Czy efekt jest istotny dla pacjenta i czy oceniono szkody? |
+
+Zadanie końcowe: na podstawie definicji WHO i dokumentów indyjskich opracuj model współpracy konwencjonalnego zespołu medycznego z osobami oferującymi metody komplementarne. Określ zasady przekazywania informacji, monitorowania skutków i kierowania do specjalisty. Uwzględnij wolność sumienia i dobrowolność praktyk duchowych.
+
+Raport NAMS udostępniono na licencji CC BY-NC-SA 4.0 według strony wydawcy; pozostałych licencji nie zweryfikowano szczegółowo. Dodano odsyłacze i autorskie ćwiczenia, bez reprodukcji materiałów źródłowych. Indyjskich przepisów nie należy stosować jako podstawy uprawnień zawodowych w Polsce.
