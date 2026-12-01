@@ -562,7 +562,7 @@ Rodzina pielęgnuje zwyczaj wspólnej modlitwy i pracy w ogrodzie. Jeden z domow
 
 Uczestnik powołuje się na przepis religijny, aby uzasadnić decyzję dotyczącą majątku innego członka rodziny. Katecheta odczytuje kan. 3a, 4a i 11a Księgi Ia. Grupa rozróżnia duchowy sens gospodarowania, faktyczne uprawnienia właściciela oraz kompetencje właściwych organów. Uczestnicy wskazują, jakie dokumenty i informacje należałoby ustalić, zamiast przyjmować, że sama deklaracja religijna zmienia stan prawny.
 
-## 47. Źródła i stan opracowania
+## 47. Źródła do wcześniejszych jednostek
 
 - [Księga Ia](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/01a_ksiega_Ia_podstawy_i_normy.md), kan. 1a–11a.
 - Księga IVa, kan. 34–43, 46–52, 82.
@@ -572,3 +572,85 @@ Uczestnik powołuje się na przepis religijny, aby uzasadnić decyzję dotycząc
 - Mt 22,34–40; 1 Kor 12–14.
 
 Rozwinięto relacje prawa, godności, Rodu, pracy, darów i charyzmatów z siedmioma cnotami. Rozwinięto również pełną macierz kan. 82, siedem znaków i metodykę według wieku. Rozwinięto trzy obrządki i warsztat integracyjny. Pozostaje pogłębienie egzegezy, weryfikacja odsyłaczy oraz multimedia.
+
+## 48. Fundament biblijny wychowania w wierze, nadziei i miłości
+
+![Cykl słuchania Słowa, rozumienia, działania i refleksji](assets/01_02_slowo_rozeznanie_czyn.svg)
+
+*Rycina 3. Cykl formacji biblijnej — opracowanie dydaktyczne.*
+
+### 48.1. Droga do Emaus: słuchanie przed wyjaśnianiem
+
+Łk 24,13–35 przedstawia spotkanie uczniów ze Zmartwychwstałym w kontekście rozczarowania, utraty nadziei i ponownego odczytania wydarzeń paschalnych. Narracja nie jest instrukcją psychoterapeutyczną, ale pozwala dostrzec znaczenie słuchania, interpretacji Pisma i wspólnoty. Chrystus podejmuje rozmowę z uczniami, zanim wyjaśnia im znaczenie wydarzeń. Katecheta może wykorzystać tę strukturę jako analogię pedagogiczną: najpierw rozpoznaje pytania uczestnika, następnie proponuje lekturę źródła, a wreszcie pomaga połączyć rozumienie z życiem.
+
+Należy rozróżnić trzy poziomy interpretacji: wydarzenie opowiedziane w Ewangelii, jego sens teologiczny oraz zastosowanie wychowawcze. Nie każde doświadczenie rozczarowania ma taki sam sens jak doświadczenie uczniów. Nie należy też wymagać od osoby cierpiącej natychmiastowego odnalezienia pozytywnego znaczenia straty. Nadzieja chrześcijańska może współistnieć z żałobą i potrzebą pomocy.
+
+### 48.2. Wiara działająca przez miłość
+
+Ga 5,6 umieszcza wiarę działającą przez miłość w kontekście sporu o obrzezanie i przynależność do wspólnoty Chrystusa. Fragmentu nie należy interpretować jako odrzucenia znaczenia wszelkich norm ani jako prostego przeciwstawienia wiary i rozumu. Paweł wskazuje na znaczenie życia w Chrystusie, którego owocem jest odpowiedzialna miłość.
+
+Jk 2,14–26 rozwija zagadnienie relacji wiary i uczynków, przywołując między innymi sytuację człowieka pozbawionego odzienia i codziennego pokarmu. Sama deklaracja życzliwości nie odpowiada na jego potrzebę. W dydaktyce oba teksty można zestawić jako wezwanie do spójności wyznania i postępowania, bez rozstrzygania całej historii sporów o usprawiedliwienie na podstawie pojedynczych zdań.
+
+Praktyczne zadanie polega na porównaniu trzech sposobów reakcji na potrzebę: deklaracji współczucia, nieuzgodnionej pomocy oraz pomocy odpowiadającej rzeczywistym potrzebom. Uczestnicy oceniają dostępność zasobów, zgodę odbiorcy i trwałość efektu. Miłość nie jest utożsamiana z samą skutecznością organizacyjną, lecz skuteczność i bezpieczeństwo stanowią istotne kryteria odpowiedzialnego działania.
+
+### 48.3. Hymn o miłości i porządek charyzmatów
+
+1 Kor 13 należy czytać wraz z rozdziałami 12 i 14, dotyczącymi różnorodności darów i budowania wspólnoty. Paweł nie przeciwstawia miłości darom, lecz wskazuje na jej nadrzędne znaczenie dla sposobu ich używania. Wychowawca powinien wyjaśnić, że zdolność przemawiania, organizowania czy przekazywania wiedzy nie dowodzi sama w sobie dojrzałości moralnej.
+
+| Kryterium z 1 Kor 13 | Zastosowanie wychowawcze | Błędne zastosowanie |
+|---|---|---|
+| Cierpliwość | Dostosowanie tempa nauczania | Tolerowanie przemocy |
+| Dobroć | Pomoc odpowiadająca potrzebie | Narzucanie pomocy |
+| Radość z prawdy | Uczciwa korekta błędu | Ukrywanie niewygodnych faktów |
+| Wytrwałość | Kontynuowanie odpowiedzialnej pracy | Ignorowanie wyczerpania |
+| Miłość | Poszanowanie dobra osoby | Uzależnianie pomocy od posłuszeństwa |
+
+Zestawienie ma charakter dydaktyczny. W odniesieniu do Księgi IVa cierpliwość jest darem powiązanym z Pobożnością, a miłość pozostaje zasadą integrującą praktykę cnót. Nie należy mieszać tych dwóch klasyfikacji.
+
+### 48.4. Przemiana umysłu i owoce Ducha
+
+Rz 12,1–2 ukazuje przemianę życia i rozeznawanie woli Bożej. Dalsza część rozdziału przedstawia różnorodność posług, wzajemny szacunek i odpowiedzialność za relacje. Ga 5,22–23 opisuje owoc Ducha w kontekście przeciwstawienia życia według Ducha uczynkom ciała. Owoce, dary, charyzmaty i cnoty nie są terminami zamiennymi. W katechezie należy wskazać ich źródło, znaczenie i funkcję przed zestawianiem katalogów.
+
+Wychowanie do rozeznania obejmuje zdolność do zmiany wcześniejszej decyzji po uzyskaniu nowych informacji. Uczestnik, który koryguje błędne twierdzenie, nie powinien być karany za sam fakt korekty. Skrupulatność wspiera prawdomówność, męstwo przyznanie się do błędu, a roztropność wybór dalszego postępowania.
+
+## 49. Nauczanie Jana Pawła II i społeczny wymiar formacji
+
+### 49.1. Wiara i rozum
+
+Fides et ratio, szczególnie nr 1–6 oraz 43–48, stanowi podstawę refleksji nad relacją poznania filozoficznego i wiary. Wychowanie katechetyczne powinno rozwijać umiejętność zadawania pytań, rozumienia argumentów i dostrzegania granic własnej wiedzy. Nie oznacza to, że każdą prawdę teologiczną można rozstrzygnąć eksperymentem ani że przekonanie religijne zastępuje badania empiryczne.
+
+W obrządku Tomaszowym można stosować arkusz analizy twierdzenia: treść, źródło, rodzaj uzasadnienia, możliwe zastrzeżenia i wniosek. Uczestnik uczy się odróżniać brak dowodu od dowodu fałszywości oraz autorytet kompetentny od autorytetu powoływanego poza zakresem kompetencji. W przypadku rozbieżności źródeł nauczyciel przedstawia ich rzeczywiste brzmienie i nie przypisuje im twierdzeń, których nie zawierają.
+
+### 49.2. Rodzina jako środowisko wychowania
+
+Familiaris consortio, nr 36–40, omawia zadanie wychowawcze rodziców i jego związek z miłością. Rodzina przekazuje wartości przez codzienne relacje, a nie wyłącznie przez formalne nauczanie. Wychowanie do odpowiedzialności obejmuje stopniowe zwiększanie samodzielności dziecka, dostosowanie wymagań do rozwoju i respektowanie godności. Współpraca z innymi wychowawcami nie znosi odpowiedzialności rodziców, ale umożliwia korzystanie z wiedzy i wsparcia.
+
+W perspektywie Księgi Ia pamięć Rodu i współodpowiedzialność międzypokoleniowa mogą być realizowane przez wspólne uczenie się, troskę o osoby starsze i przekazywanie umiejętności. Dziecko nie jest jednak zasobem gospodarczym ani przedmiotem władzy dorosłych. Jego bezpieczeństwo, edukacja i odpoczynek wyznaczają granice obowiązków.
+
+### 49.3. Solidarność i dobro wspólne
+
+Sollicitudo rei socialis, nr 38–40, przedstawia solidarność jako trwałe zaangażowanie na rzecz dobra wspólnego. Katecheza społeczna nie może ograniczać się do okazjonalnych zbiórek. Powinna uwzględniać przyczyny trudności, dostępność usług, sprawiedliwość instytucjonalną oraz możliwość uczestniczenia osób potrzebujących w decyzjach, które ich dotyczą.
+
+| Zasada | Pytanie projektowe | Przykład realizacji |
+|---|---|---|
+| Godność | Czy osoba zachowuje podmiotowość? | Uzgodnienie zakresu pomocy |
+| Solidarność | Czy odpowiadamy na rzeczywistą potrzebę? | Stałe wsparcie zamiast jednorazowego gestu |
+| Pomocniczość | Czy wzmacniamy samodzielność? | Nauka umiejętności i dostęp do usług |
+| Dobro wspólne | Czy działanie uwzględnia innych? | Dostępność zajęć dla różnych uczestników |
+| Sprawiedliwość | Czy respektujemy prawa i zobowiązania? | Przejrzyste rozliczenie środków |
+
+### 49.4. Miłosierdzie i sprawiedliwość
+
+Dives in misericordia, nr 12–14, pozwala rozważać relację sprawiedliwości i miłosierdzia. Wychowawca powinien rozróżniać uznanie godności osoby, odpowiedzialność za czyn i odbudowę relacji. Miłosierdzie nie wymaga zaniechania ochrony pokrzywdzonego. Sprawiedliwość nie powinna przyjmować postaci odwetu ani poniżenia.
+
+W praktyce naprawczej uczestnicy analizują, czy proponowana restytucja odpowiada szkodzie, czy osoba pokrzywdzona może swobodnie odmówić kontaktu oraz czy zmieniono warunki sprzyjające powtórzeniu naruszenia. W sprawach poważnych nie zastępuje się właściwych procedur prawnych i ochronnych warsztatem katechetycznym.
+
+### 49.5. Zadanie integracyjne i kryteria oceny
+
+Uczestnik przygotowuje projekt pomocy rodzinie lub wspólnocie na podstawie fikcyjnego opisu potrzeb. Projekt zawiera uzasadnienie biblijne, odniesienie do dwóch dokumentów Jana Pawła II, macierz siedmiu cnót, plan zasobów oraz kryteria bezpieczeństwa. Ocenia się jakość argumentacji, wykonalność i poszanowanie godności, a nie deklarowaną świętość.
+
+Źródła do dalszej kontroli: [Fides et ratio](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), [Familiaris consortio](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_22111981_familiaris-consortio.html), [Sollicitudo rei socialis](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_30121987_sollicitudo-rei-socialis.html), [Dives in misericordia](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html). Odsyłacze wymagają sprawdzenia dostępności przed publikacją końcową.
+
+## 50. Stan redakcyjny
+
+Przekroczono minimalny próg objętości. Rozwinięto egzegezę i nauczanie społeczne; pozostaje dalsze pogłębienie, selekcja multimediów, sprawdzenie bibliografii oraz test eksportu grafik do Moodle.
