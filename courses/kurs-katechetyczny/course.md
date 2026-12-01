@@ -1438,91 +1438,1399 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 ## Moduł 9. Chrzest
 
-### 9.26. Chrzest w historii zbawienia
+### Rozdział 26. Chrzest w historii zbawienia
 - Plik: `09_26_chrzest_w_historii_zbawienia.md`
 
-### 9.27. Teologia sakramentu chrztu
+#### 26.1. Znaczenie wody w opowiadaniu o stworzeniu
+- Plik: `26_01_znaczenie_wody_w_opowiadaniu_o_stworzeniu.md`
+- Status: do opracowania
+
+#### 26.2. Potop i przymierze z Noem
+- Plik: `26_02_potop_i_przymierze_z_noem.md`
+- Status: do opracowania
+
+#### 26.3. Przejście Izraelitów przez Morze Czerwone
+- Plik: `26_03_przejscie_izraelitow_przez_morze_czerwone.md`
+- Status: do opracowania
+
+#### 26.4. Przejście przez Jordan jako symbol nowego etapu życia
+- Plik: `26_04_przejscie_przez_jordan_jako_symbol_nowego_etapu_zycia.md`
+- Status: do opracowania
+
+#### 26.5. Oczyszczenia rytualne w judaizmie
+- Plik: `26_05_oczyszczenia_rytualne_w_judaizmie.md`
+- Status: do opracowania
+
+#### 26.6. Działalność Jana Chrzciciela
+- Plik: `26_06_dzialalnosc_jana_chrzciciela.md`
+- Status: do opracowania
+
+#### 26.7. Chrzest Syna Bożego w Jordanie
+- Plik: `26_07_chrzest_syna_bozego_w_jordanie.md`
+- Status: do opracowania
+
+#### 26.8. Nakaz chrzcielny w Ewangelii według Mateusza
+- Plik: `26_08_nakaz_chrzcielny_w_ewangelii_wedlug_mateusza.md`
+- Status: do opracowania
+
+#### 26.9. Chrzest w nauczaniu Apostołów
+- Plik: `26_09_chrzest_w_nauczaniu_apostolow.md`
+- Status: do opracowania
+
+#### 26.10. Praktyka chrztu w Kościele pierwotnym
+- Plik: `26_10_praktyka_chrztu_w_kosciele_pierwotnym.md`
+- Status: do opracowania
+
+#### 26.11. Historia katechumenatu
+- Plik: `26_11_historia_katechumenatu.md`
+- Status: do opracowania
+
+#### 26.12. Rozwój obrzędu chrztu dzieci i dorosłych
+- Plik: `26_12_rozwoj_obrzedu_chrztu_dzieci_i_doroslych.md`
+- Status: do opracowania
+
+### Rozdział 27. Teologia sakramentu chrztu
 - Plik: `09_27_teologia_sakramentu_chrztu.md`
 
-### 9.28. Przygotowanie rodziców do chrztu dziecka
+#### 27.1. Chrzest jako pierwszy sakrament inicjacji chrześcijańskiej
+- Plik: `27_01_chrzest_jako_pierwszy_sakrament_inicjacji_chrzescijanskiej.md`
+- Status: do opracowania
+
+#### 27.2. Nowe narodzenie z wody i Ducha Świętego
+- Plik: `27_02_nowe_narodzenie_z_wody_i_ducha_swietego.md`
+- Status: do opracowania
+
+#### 27.3. Łaska uświęcająca
+- Plik: `27_03_laska_uswiecajaca.md`
+- Status: do opracowania
+
+#### 27.4. Włączenie do Ciała Chrystusa
+- Plik: `27_04_wlaczenie_do_ciala_chrystusa.md`
+- Status: do opracowania
+
+#### 27.5. Odpuszczenie grzechów w nauczaniu katolickim
+- Plik: `27_05_odpuszczenie_grzechow_w_nauczaniu_katolickim.md`
+- Status: do opracowania
+
+#### 27.6. Grzech pierworodny i jego znaczenie teologiczne
+- Plik: `27_06_grzech_pierworodny_i_jego_znaczenie_teologiczne.md`
+- Status: do opracowania
+
+#### 27.7. Charakter sakramentalny chrztu
+- Plik: `27_07_charakter_sakramentalny_chrztu.md`
+- Status: do opracowania
+
+#### 27.8. Niezatarty znak przynależności do Chrystusa
+- Plik: `27_08_niezatarty_znak_przynaleznosci_do_chrystusa.md`
+- Status: do opracowania
+
+#### 27.9. Udział ochrzczonych w powszechnym kapłaństwie wiernych
+- Plik: `27_09_udzial_ochrzczonych_w_powszechnym_kaplanstwie_wiernych.md`
+- Status: do opracowania
+
+#### 27.10. Chrzest a godność dziecka Bożego
+- Plik: `27_10_chrzest_a_godnosc_dziecka_bozego.md`
+- Status: do opracowania
+
+#### 27.11. Chrzest a wolność i odpowiedzialność moralna
+- Plik: `27_11_chrzest_a_wolnosc_i_odpowiedzialnosc_moralna.md`
+- Status: do opracowania
+
+#### 27.12. Chrzest, wiara i przynależność do wspólnoty Kościoła
+- Plik: `27_12_chrzest_wiara_i_przynaleznosc_do_wspolnoty_kosciola.md`
+- Status: do opracowania
+
+### Rozdział 28. Przygotowanie rodziców do chrztu dziecka
 - Plik: `09_28_przygotowanie_rodzicow_do_chrztu_dziecka.md`
 
-### 9.29. Prawa dziecka i jego godność
+#### 28.1. Odpowiedzialne rodzicielstwo
+- Plik: `28_01_odpowiedzialne_rodzicielstwo.md`
+- Status: do opracowania
+
+#### 28.2. Znaczenie rodziny jako pierwszego środowiska religijnego
+- Plik: `28_02_znaczenie_rodziny_jako_pierwszego_srodowiska_religijnego.md`
+- Status: do opracowania
+
+#### 28.3. Prawo i obowiązek rodziców do wychowania dziecka
+- Plik: `28_03_prawo_i_obowiazek_rodzicow_do_wychowania_dziecka.md`
+- Status: do opracowania
+
+#### 28.4. Wychowanie do wiary przez świadectwo życia
+- Plik: `28_04_wychowanie_do_wiary_przez_swiadectwo_zycia.md`
+- Status: do opracowania
+
+#### 28.5. Budowanie więzi emocjonalnej rodzic–dziecko
+- Plik: `28_05_budowanie_wiezi_emocjonalnej_rodzic_dziecko.md`
+- Status: do opracowania
+
+#### 28.6. Miłość bezwarunkowa i poczucie bezpieczeństwa
+- Plik: `28_06_milosc_bezwarunkowa_i_poczucie_bezpieczenstwa.md`
+- Status: do opracowania
+
+#### 28.7. Szacunek dla osobowej odrębności dziecka
+- Plik: `28_07_szacunek_dla_osobowej_odrebnosci_dziecka.md`
+- Status: do opracowania
+
+#### 28.8. Znaczenie relacji ojca i matki
+- Plik: `28_08_znaczenie_relacji_ojca_i_matki.md`
+- Status: do opracowania
+
+#### 28.9. Współpraca rodziców w wychowaniu
+- Plik: `28_09_wspolpraca_rodzicow_w_wychowaniu.md`
+- Status: do opracowania
+
+#### 28.10. Wychowanie dziecka w rodzinie niepełnej
+- Plik: `28_10_wychowanie_dziecka_w_rodzinie_niepelnej.md`
+- Status: do opracowania
+
+#### 28.11. Rola dziadków i dalszych krewnych
+- Plik: `28_11_rola_dziadkow_i_dalszych_krewnych.md`
+- Status: do opracowania
+
+#### 28.12. Wychowanie religijne w rodzinie wielowyznaniowej
+- Plik: `28_12_wychowanie_religijne_w_rodzinie_wielowyznaniowej.md`
+- Status: do opracowania
+
+#### 28.13. Unikanie przemocy i przymusu religijnego
+- Plik: `28_13_unikanie_przemocy_i_przymusu_religijnego.md`
+- Status: do opracowania
+
+#### 28.14. Obowiązki rodziców wynikające z kan. 851 i 868 KPK
+- Plik: `28_14_obowiazki_rodzicow_wynikajace_z_kan_851_i_868_kpk.md`
+- Status: do opracowania
+
+#### 28.15. Realna nadzieja wychowania dziecka w wierze katolickiej
+- Plik: `28_15_realna_nadzieja_wychowania_dziecka_w_wierze_katolickiej.md`
+- Status: do opracowania
+
+### Rozdział 29. Prawa dziecka i jego godność
 - Plik: `09_29_prawa_dziecka_i_jego_godnosc.md`
 
-### 9.30. Rola rodziców chrzestnych
+#### 29.1. Dziecko jako osoba posiadająca przyrodzoną godność
+- Plik: `29_01_dziecko_jako_osoba_posiadajaca_przyrodzona_godnosc.md`
+- Status: do opracowania
+
+#### 29.2. Ochrona życia od jego początku
+- Plik: `29_02_ochrona_zycia_od_jego_poczatku.md`
+- Status: do opracowania
+
+#### 29.3. Prawo dziecka do opieki i miłości
+- Plik: `29_03_prawo_dziecka_do_opieki_i_milosci.md`
+- Status: do opracowania
+
+#### 29.4. Prawo do tożsamości i poznawania własnego pochodzenia
+- Plik: `29_04_prawo_do_tozsamosci_i_poznawania_wlasnego_pochodzenia.md`
+- Status: do opracowania
+
+#### 29.5. Znaczenie imienia
+- Plik: `29_05_znaczenie_imienia.md`
+- Status: do opracowania
+
+#### 29.6. Imię chrzcielne i tradycja patronów
+- Plik: `29_06_imie_chrzcielne_i_tradycja_patronow.md`
+- Status: do opracowania
+
+#### 29.7. Prawo do rozwoju psychofizycznego
+- Plik: `29_07_prawo_do_rozwoju_psychofizycznego.md`
+- Status: do opracowania
+
+#### 29.8. Ochrona zdrowia dziecka
+- Plik: `29_08_ochrona_zdrowia_dziecka.md`
+- Status: do opracowania
+
+#### 29.9. Zapewnienie bezpieczeństwa materialnego
+- Plik: `29_09_zapewnienie_bezpieczenstwa_materialnego.md`
+- Status: do opracowania
+
+#### 29.10. Prawo do rozwoju duchowego
+- Plik: `29_10_prawo_do_rozwoju_duchowego.md`
+- Status: do opracowania
+
+#### 29.11. Wychowanie religijne a rozwijająca się autonomia dziecka
+- Plik: `29_11_wychowanie_religijne_a_rozwijajaca_sie_autonomia_dziecka.md`
+- Status: do opracowania
+
+#### 29.12. Poszanowanie godności dziecka z niepełnosprawnością
+- Plik: `29_12_poszanowanie_godnosci_dziecka_z_niepelnosprawnoscia.md`
+- Status: do opracowania
+
+#### 29.13. Odpowiedzialność rodziców chrzestnych i wspólnoty
+- Plik: `29_13_odpowiedzialnosc_rodzicow_chrzestnych_i_wspolnoty.md`
+- Status: do opracowania
+
+#### 29.14. Prawa potomka w autorskim modelu Rodu
+- Plik: `29_14_prawa_potomka_w_autorskim_modelu_rodu.md`
+- Status: do opracowania
+
+### Rozdział 30. Rola rodziców chrzestnych
 - Plik: `09_30_rola_rodzicow_chrzestnych.md`
 
-### 9.31. Liturgia chrztu
+#### 30.1. Geneza instytucji rodzica chrzestnego
+- Plik: `30_01_geneza_instytucji_rodzica_chrzestnego.md`
+- Status: do opracowania
+
+#### 30.2. Wymogi prawa kanonicznego
+- Plik: `30_02_wymogi_prawa_kanonicznego.md`
+- Status: do opracowania
+
+#### 30.3. Wiek i przygotowanie chrzestnych
+- Plik: `30_03_wiek_i_przygotowanie_chrzestnych.md`
+- Status: do opracowania
+
+#### 30.4. Znaczenie bierzmowania i praktykowania wiary
+- Plik: `30_04_znaczenie_bierzmowania_i_praktykowania_wiary.md`
+- Status: do opracowania
+
+#### 30.5. Chrzestny jako świadek życia chrześcijańskiego
+- Plik: `30_05_chrzestny_jako_swiadek_zycia_chrzescijanskiego.md`
+- Status: do opracowania
+
+#### 30.6. Współpraca z rodzicami dziecka
+- Plik: `30_06_wspolpraca_z_rodzicami_dziecka.md`
+- Status: do opracowania
+
+#### 30.7. Odpowiedzialność za przekaz wiary
+- Plik: `30_07_odpowiedzialnosc_za_przekaz_wiary.md`
+- Status: do opracowania
+
+#### 30.8. Chrzestny a relacje rodzinne i rodowe
+- Plik: `30_08_chrzestny_a_relacje_rodzinne_i_rodowe.md`
+- Status: do opracowania
+
+#### 30.9. Różnica pomiędzy rodzicem chrzestnym a opiekunem prawnym
+- Plik: `30_09_roznica_pomiedzy_rodzicem_chrzestnym_a_opiekunem_prawnym.md`
+- Status: do opracowania
+
+#### 30.10. Wspieranie dziecka w sytuacji kryzysu rodzinnego
+- Plik: `30_10_wspieranie_dziecka_w_sytuacji_kryzysu_rodzinnego.md`
+- Status: do opracowania
+
+#### 30.11. Relacja chrzestnego z dzieckiem w kolejnych etapach życia
+- Plik: `30_11_relacja_chrzestnego_z_dzieckiem_w_kolejnych_etapach_zycia.md`
+- Status: do opracowania
+
+### Rozdział 31. Liturgia chrztu
 - Plik: `09_31_liturgia_chrztu.md`
 
-### 9.32. Prawo kanoniczne chrztu
+#### 31.1. Przyjęcie dziecka lub katechumena
+- Plik: `31_01_przyjecie_dziecka_lub_katechumena.md`
+- Status: do opracowania
+
+#### 31.2. Znak krzyża
+- Plik: `31_02_znak_krzyza.md`
+- Status: do opracowania
+
+#### 31.3. Liturgia słowa
+- Plik: `31_03_liturgia_slowa.md`
+- Status: do opracowania
+
+#### 31.4. Modlitwa egzorcyzmu chrzcielnego
+- Plik: `31_04_modlitwa_egzorcyzmu_chrzcielnego.md`
+- Status: do opracowania
+
+#### 31.5. Namaszczenie olejem katechumenów, jeżeli przewiduje je dany obrzęd
+- Plik: `31_05_namaszczenie_olejem_katechumenow_jezeli_przewiduje_je_dany_obrzed.md`
+- Status: do opracowania
+
+#### 31.6. Poświęcenie wody chrzcielnej
+- Plik: `31_06_poswiecenie_wody_chrzcielnej.md`
+- Status: do opracowania
+
+#### 31.7. Wyrzeczenie się zła
+- Plik: `31_07_wyrzeczenie_sie_zla.md`
+- Status: do opracowania
+
+#### 31.8. Wyznanie wiary
+- Plik: `31_08_wyznanie_wiary.md`
+- Status: do opracowania
+
+#### 31.9. Polanie wodą lub zanurzenie
+- Plik: `31_09_polanie_woda_lub_zanurzenie.md`
+- Status: do opracowania
+
+#### 31.10. Formuła trynitarna
+- Plik: `31_10_formula_trynitarna.md`
+- Status: do opracowania
+
+#### 31.11. Namaszczenie krzyżmem
+- Plik: `31_11_namaszczenie_krzyzmem.md`
+- Status: do opracowania
+
+#### 31.12. Biała szata
+- Plik: `31_12_biala_szata.md`
+- Status: do opracowania
+
+#### 31.13. Świeca chrzcielna
+- Plik: `31_13_swieca_chrzcielna.md`
+- Status: do opracowania
+
+#### 31.14. Obrzęd Effatha w odpowiedniej formie liturgicznej
+- Plik: `31_14_obrzed_effatha_w_odpowiedniej_formie_liturgicznej.md`
+- Status: do opracowania
+
+#### 31.15. Błogosławieństwo końcowe
+- Plik: `31_15_blogoslawienstwo_koncowe.md`
+- Status: do opracowania
+
+#### 31.16. Zapis chrztu w księdze metrykalnej
+- Plik: `31_16_zapis_chrztu_w_ksiedze_metrykalnej.md`
+- Status: do opracowania
+
+### Rozdział 32. Prawo kanoniczne chrztu
 - Plik: `09_32_prawo_kanoniczne_chrztu.md`
 
-### 9.33. Chrzest w duchowości rodzinnej i rodowej
+#### 32.1. Materia i forma sakramentu
+- Plik: `32_01_materia_i_forma_sakramentu.md`
+- Status: do opracowania
+
+#### 32.2. Zwyczajny szafarz chrztu
+- Plik: `32_02_zwyczajny_szafarz_chrztu.md`
+- Status: do opracowania
+
+#### 32.3. Chrzest w niebezpieczeństwie śmierci
+- Plik: `32_03_chrzest_w_niebezpieczenstwie_smierci.md`
+- Status: do opracowania
+
+#### 32.4. Możliwość udzielenia chrztu przez inną osobę w sytuacji konieczności
+- Plik: `32_04_mozliwosc_udzielenia_chrztu_przez_inna_osobe_w_sytuacji_koniecznosci.md`
+- Status: do opracowania
+
+#### 32.5. Chrzest dziecka i chrzest osoby dorosłej
+- Plik: `32_05_chrzest_dziecka_i_chrzest_osoby_doroslej.md`
+- Status: do opracowania
+
+#### 32.6. Zasady przygotowania katechumena
+- Plik: `32_06_zasady_przygotowania_katechumena.md`
+- Status: do opracowania
+
+#### 32.7. Zgoda rodziców w przypadku chrztu dziecka
+- Plik: `32_07_zgoda_rodzicow_w_przypadku_chrztu_dziecka.md`
+- Status: do opracowania
+
+#### 32.8. Wymóg właściwej intencji
+- Plik: `32_08_wymog_wlasciwej_intencji.md`
+- Status: do opracowania
+
+#### 32.9. Chrzest warunkowy i wątpliwość co do wcześniejszego chrztu
+- Plik: `32_09_chrzest_warunkowy_i_watpliwosc_co_do_wczesniejszego_chrztu.md`
+- Status: do opracowania
+
+#### 32.10. Jednorazowość sakramentu chrztu
+- Plik: `32_10_jednorazowosc_sakramentu_chrztu.md`
+- Status: do opracowania
+
+#### 32.11. Uznawanie chrztu w innych wspólnotach chrześcijańskich
+- Plik: `32_11_uznawanie_chrztu_w_innych_wspolnotach_chrzescijanskich.md`
+- Status: do opracowania
+
+#### 32.12. Dokumentowanie chrztu
+- Plik: `32_12_dokumentowanie_chrztu.md`
+- Status: do opracowania
+
+#### 32.13. Chrzest w porządku wewnętrznym Kościoła Domowego
+- Plik: `32_13_chrzest_w_porzadku_wewnetrznym_kosciola_domowego.md`
+- Status: do opracowania
+
+#### 32.14. Porównanie norm KPK z Księgą XIII
+- Plik: `32_14_porownanie_norm_kpk_z_ksiega_xiii.md`
+- Status: do opracowania
+
+### Rozdział 33. Chrzest w duchowości rodzinnej i rodowej
 - Plik: `09_33_chrzest_w_duchowosci_rodzinnej_i_rodowej.md`
 
-### 9.34. Warsztaty przygotowania chrzcielnego
+#### 33.1. Przyjęcie dziecka do wspólnoty rodzinnej
+- Plik: `33_01_przyjecie_dziecka_do_wspolnoty_rodzinnej.md`
+- Status: do opracowania
+
+#### 33.2. Błogosławieństwo rodziców nad dzieckiem
+- Plik: `33_02_blogoslawienstwo_rodzicow_nad_dzieckiem.md`
+- Status: do opracowania
+
+#### 33.3. Pamięć przodków i przekaz wartości
+- Plik: `33_03_pamiec_przodkow_i_przekaz_wartosci.md`
+- Status: do opracowania
+
+#### 33.4. Modlitwa w intencji potomstwa
+- Plik: `33_04_modlitwa_w_intencji_potomstwa.md`
+- Status: do opracowania
+
+#### 33.5. Godność rodu i godność każdej osoby
+- Plik: `33_05_godnosc_rodu_i_godnosc_kazdej_osoby.md`
+- Status: do opracowania
+
+#### 33.6. Symbolika wody, światła i białej szaty w liturgii domowej
+- Plik: `33_06_symbolika_wody_swiatla_i_bialej_szaty_w_liturgii_domowej.md`
+- Status: do opracowania
+
+#### 33.7. Rodzinne świętowanie rocznicy chrztu
+- Plik: `33_07_rodzinne_swietowanie_rocznicy_chrztu.md`
+- Status: do opracowania
+
+#### 33.8. Obrządki Marii Magdaleny, Pawłowy i Tomaszowy jako propozycje duchowości rodzinnej
+- Plik: `33_08_obrzadki_marii_magdaleny_pawlowy_i_tomaszowy_jako_propozycje_duchowosci_rodzinnej.md`
+- Status: do opracowania
+
+#### 33.9. Chrzest a siedem stopni formacyjnych Księgi XII
+- Plik: `33_09_chrzest_a_siedem_stopni_formacyjnych_ksiegi_xii.md`
+- Status: do opracowania
+
+#### 33.10. Ochrona dziecka jako praktyczny owoc wiary
+- Plik: `33_10_ochrona_dziecka_jako_praktyczny_owoc_wiary.md`
+- Status: do opracowania
+
+### Rozdział 34. Warsztaty przygotowania chrzcielnego
 - Plik: `09_34_warsztaty_przygotowania_chrzcielnego.md`
+
+#### 34.1. Analiza symboli chrzcielnych
+- Plik: `34_01_analiza_symboli_chrzcielnych.md`
+- Status: do opracowania
+
+#### 34.2. Czytanie fragmentów Nowego Testamentu o chrzcie
+- Plik: `34_02_czytanie_fragmentow_nowego_testamentu_o_chrzcie.md`
+- Status: do opracowania
+
+#### 34.3. Opracowanie rodzinnego planu wychowania
+- Plik: `34_03_opracowanie_rodzinnego_planu_wychowania.md`
+- Status: do opracowania
+
+#### 34.4. Sporządzenie drzewa genealogicznego
+- Plik: `34_04_sporzadzenie_drzewa_genealogicznego.md`
+- Status: do opracowania
+
+#### 34.5. Przygotowanie modlitwy rodziców za dziecko
+- Plik: `34_05_przygotowanie_modlitwy_rodzicow_za_dziecko.md`
+- Status: do opracowania
+
+#### 34.6. Praktyczne omówienie przebiegu celebracji
+- Plik: `34_06_praktyczne_omowienie_przebiegu_celebracji.md`
+- Status: do opracowania
+
+#### 34.7. Rozwiązywanie sytuacji konfliktowych w rodzinie
+- Plik: `34_07_rozwiazywanie_sytuacji_konfliktowych_w_rodzinie.md`
+- Status: do opracowania
+
+#### 34.8. Plan opieki rodziców chrzestnych
+- Plik: `34_08_plan_opieki_rodzicow_chrzestnych.md`
+- Status: do opracowania
+
+#### 34.9. Rozmowa podsumowująca przygotowanie
+- Plik: `34_09_rozmowa_podsumowujaca_przygotowanie.md`
+- Status: do opracowania
+
+#### 34.10. Formacja mistagogiczna po chrzcie
+- Plik: `34_10_formacja_mistagogiczna_po_chrzcie.md`
+- Status: do opracowania
 
 ## Tom 3
 
 ## Moduł 10. Bierzmowanie
 
-### 10.35. Duch Święty w historii zbawienia
+### Rozdział 35. Duch Święty w historii zbawienia
 - Plik: `10_35_duch_swiety_w_historii_zbawienia.md`
 
-### 10.36. Teologia bierzmowania
+#### 35.1. Duch Boży w Starym Testamencie
+- Plik: `35_01_duch_bozy_w_starym_testamencie.md`
+- Status: do opracowania
+
+#### 35.2. Natchnienie prorockie
+- Plik: `35_02_natchnienie_prorockie.md`
+- Status: do opracowania
+
+#### 35.3. Zapowiedź wylania Ducha
+- Plik: `35_03_zapowiedz_wylania_ducha.md`
+- Status: do opracowania
+
+#### 35.4. Duch Święty w życiu Syna Bożego
+- Plik: `35_04_duch_swiety_w_zyciu_syna_bozego.md`
+- Status: do opracowania
+
+#### 35.5. Zesłanie Ducha Świętego w Pięćdziesiątnicę
+- Plik: `35_05_zeslanie_ducha_swietego_w_piecdziesiatnice.md`
+- Status: do opracowania
+
+#### 35.6. Duch Święty w Dziejach Apostolskich
+- Plik: `35_06_duch_swiety_w_dziejach_apostolskich.md`
+- Status: do opracowania
+
+#### 35.7. Udzielanie Ducha przez modlitwę i włożenie rąk
+- Plik: `35_07_udzielanie_ducha_przez_modlitwe_i_wlozenie_rak.md`
+- Status: do opracowania
+
+#### 35.8. Duch Święty a misja Kościoła
+- Plik: `35_08_duch_swiety_a_misja_kosciola.md`
+- Status: do opracowania
+
+#### 35.9. Tradycja bierzmowania na Wschodzie i Zachodzie
+- Plik: `35_09_tradycja_bierzmowania_na_wschodzie_i_zachodzie.md`
+- Status: do opracowania
+
+#### 35.10. Chryzmacja w Kościołach wschodnich
+- Plik: `35_10_chryzmacja_w_kosciolach_wschodnich.md`
+- Status: do opracowania
+
+### Rozdział 36. Teologia bierzmowania
 - Plik: `10_36_teologia_bierzmowania.md`
 
-### 10.37. Siedem darów Ducha Świętego
+#### 36.1. Bierzmowanie jako sakrament inicjacji
+- Plik: `36_01_bierzmowanie_jako_sakrament_inicjacji.md`
+- Status: do opracowania
+
+#### 36.2. Umocnienie łaski chrzcielnej
+- Plik: `36_02_umocnienie_laski_chrzcielnej.md`
+- Status: do opracowania
+
+#### 36.3. Charakter sakramentalny
+- Plik: `36_03_charakter_sakramentalny.md`
+- Status: do opracowania
+
+#### 36.4. Więź z Kościołem i jego misją
+- Plik: `36_04_wiez_z_kosciolem_i_jego_misja.md`
+- Status: do opracowania
+
+#### 36.5. Świadectwo wiary
+- Plik: `36_05_swiadectwo_wiary.md`
+- Status: do opracowania
+
+#### 36.6. Znaczenie krzyżma świętego
+- Plik: `36_06_znaczenie_krzyzma_swietego.md`
+- Status: do opracowania
+
+#### 36.7. Gest włożenia rąk
+- Plik: `36_07_gest_wlozenia_rak.md`
+- Status: do opracowania
+
+#### 36.8. Formuła sakramentalna
+- Plik: `36_08_formula_sakramentalna.md`
+- Status: do opracowania
+
+#### 36.9. Rola biskupa w tradycji łacińskiej
+- Plik: `36_09_rola_biskupa_w_tradycji_lacinskiej.md`
+- Status: do opracowania
+
+#### 36.10. Znaczenie szafarstwa prezbiterów w określonych przypadkach
+- Plik: `36_10_znaczenie_szafarstwa_prezbiterow_w_okreslonych_przypadkach.md`
+- Status: do opracowania
+
+#### 36.11. Bierzmowanie a odpowiedzialność moralna
+- Plik: `36_11_bierzmowanie_a_odpowiedzialnosc_moralna.md`
+- Status: do opracowania
+
+#### 36.12. Bierzmowanie a dojrzałość chrześcijańska
+- Plik: `36_12_bierzmowanie_a_dojrzalosc_chrzescijanska.md`
+- Status: do opracowania
+
+### Rozdział 37. Siedem darów Ducha Świętego
 - Plik: `10_37_siedem_darow_ducha_swietego.md`
 
-### 10.38. Charyzmaty i służba wspólnocie
+#### 37.1. Dar mądrości — poznawanie wartości i celu życia
+- Plik: `37_01_dar_madrosci_poznawanie_wartosci_i_celu_zycia.md`
+- Status: do opracowania
+
+#### 37.2. Dar rozumu — zgłębianie prawd wiary
+- Plik: `37_02_dar_rozumu_zglebianie_prawd_wiary.md`
+- Status: do opracowania
+
+#### 37.3. Dar rady — podejmowanie odpowiedzialnych decyzji
+- Plik: `37_03_dar_rady_podejmowanie_odpowiedzialnych_decyzji.md`
+- Status: do opracowania
+
+#### 37.4. Dar męstwa — wytrwałość wobec zagrożeń
+- Plik: `37_04_dar_mestwa_wytrwalosc_wobec_zagrozen.md`
+- Status: do opracowania
+
+#### 37.5. Dar umiejętności — rozeznawanie rzeczywistości stworzonej
+- Plik: `37_05_dar_umiejetnosci_rozeznawanie_rzeczywistosci_stworzonej.md`
+- Status: do opracowania
+
+#### 37.6. Dar pobożności — budowanie więzi z Bogiem
+- Plik: `37_06_dar_poboznosci_budowanie_wiezi_z_bogiem.md`
+- Status: do opracowania
+
+#### 37.7. Dar bojaźni Bożej — szacunek i zachwyt wobec świętości
+- Plik: `37_07_dar_bojazni_bozej_szacunek_i_zachwyt_wobec_swietosci.md`
+- Status: do opracowania
+
+#### 37.8. Relacja darów Ducha do cnót kardynalnych
+- Plik: `37_08_relacja_darow_ducha_do_cnot_kardynalnych.md`
+- Status: do opracowania
+
+#### 37.9. Relacja darów Ducha do cnót teologalnych
+- Plik: `37_09_relacja_darow_ducha_do_cnot_teologalnych.md`
+- Status: do opracowania
+
+#### 37.10. Dary Ducha Świętego w Księdze XII
+- Plik: `37_10_dary_ducha_swietego_w_ksiedze_xii.md`
+- Status: do opracowania
+
+#### 37.11. Praktyczne ćwiczenia rozwijania postaw zgodnych z darami
+- Plik: `37_11_praktyczne_cwiczenia_rozwijania_postaw_zgodnych_z_darami.md`
+- Status: do opracowania
+
+### Rozdział 38. Charyzmaty i służba wspólnocie
 - Plik: `10_38_charyzmaty_i_sluzba_wspolnocie.md`
 
-### 10.39. Formacja sumienia i charakteru
+#### 38.1. Definicja charyzmatu
+- Plik: `38_01_definicja_charyzmatu.md`
+- Status: do opracowania
+
+#### 38.2. Charyzmaty w listach świętego Pawła
+- Plik: `38_02_charyzmaty_w_listach_swietego_pawla.md`
+- Status: do opracowania
+
+#### 38.3. Charyzmat nauczania
+- Plik: `38_03_charyzmat_nauczania.md`
+- Status: do opracowania
+
+#### 38.4. Charyzmat służby
+- Plik: `38_04_charyzmat_sluzby.md`
+- Status: do opracowania
+
+#### 38.5. Charyzmat miłosierdzia
+- Plik: `38_05_charyzmat_milosierdzia.md`
+- Status: do opracowania
+
+#### 38.6. Charyzmat rozeznawania
+- Plik: `38_06_charyzmat_rozeznawania.md`
+- Status: do opracowania
+
+#### 38.7. Charyzmat przewodzenia
+- Plik: `38_07_charyzmat_przewodzenia.md`
+- Status: do opracowania
+
+#### 38.8. Charyzmat modlitwy i wstawiennictwa
+- Plik: `38_08_charyzmat_modlitwy_i_wstawiennictwa.md`
+- Status: do opracowania
+
+#### 38.9. Charyzmaty nadzwyczajne i zasady ich oceny
+- Plik: `38_09_charyzmaty_nadzwyczajne_i_zasady_ich_oceny.md`
+- Status: do opracowania
+
+#### 38.10. Charyzmat a odpowiedzialność za drugiego człowieka
+- Plik: `38_10_charyzmat_a_odpowiedzialnosc_za_drugiego_czlowieka.md`
+- Status: do opracowania
+
+#### 38.11. Charyzmat a kompetencje zawodowe
+- Plik: `38_11_charyzmat_a_kompetencje_zawodowe.md`
+- Status: do opracowania
+
+#### 38.12. Charyzmat a władza kościelna
+- Plik: `38_12_charyzmat_a_wladza_koscielna.md`
+- Status: do opracowania
+
+#### 38.13. Charyzmaty w Kościele Domowym
+- Plik: `38_13_charyzmaty_w_kosciele_domowym.md`
+- Status: do opracowania
+
+#### 38.14. Rozeznawanie darów bez przypisywania sobie nieomylności
+- Plik: `38_14_rozeznawanie_darow_bez_przypisywania_sobie_nieomylnosci.md`
+- Status: do opracowania
+
+### Rozdział 39. Formacja sumienia i charakteru
 - Plik: `10_39_formacja_sumienia_i_charakteru.md`
 
-### 10.40. Katolicka nauka społeczna dla kandydatów do bierzmowania
+#### 39.1. Wolność i odpowiedzialność
+- Plik: `39_01_wolnosc_i_odpowiedzialnosc.md`
+- Status: do opracowania
+
+#### 39.2. Uczciwość w życiu prywatnym
+- Plik: `39_02_uczciwosc_w_zyciu_prywatnym.md`
+- Status: do opracowania
+
+#### 39.3. Odpowiedzialność za słowa i czyny
+- Plik: `39_03_odpowiedzialnosc_za_slowa_i_czyny.md`
+- Status: do opracowania
+
+#### 39.4. Odwaga cywilna
+- Plik: `39_04_odwaga_cywilna.md`
+- Status: do opracowania
+
+#### 39.5. Pokora i uzasadniona duma
+- Plik: `39_05_pokora_i_uzasadniona_duma.md`
+- Status: do opracowania
+
+#### 39.6. Stanowczość bez przemocy
+- Plik: `39_06_stanowczosc_bez_przemocy.md`
+- Status: do opracowania
+
+#### 39.7. Umiarkowanie w korzystaniu z dóbr
+- Plik: `39_07_umiarkowanie_w_korzystaniu_z_dobr.md`
+- Status: do opracowania
+
+#### 39.8. Higiena cyfrowa i ochrona prywatności
+- Plik: `39_08_higiena_cyfrowa_i_ochrona_prywatnosci.md`
+- Status: do opracowania
+
+#### 39.9. Odpowiedzialne korzystanie z mediów społecznościowych
+- Plik: `39_09_odpowiedzialne_korzystanie_z_mediow_spolecznosciowych.md`
+- Status: do opracowania
+
+#### 39.10. Przeciwdziałanie dyskryminacji
+- Plik: `39_10_przeciwdzialanie_dyskryminacji.md`
+- Status: do opracowania
+
+#### 39.11. Przeciwdziałanie przemocy rówieśniczej
+- Plik: `39_11_przeciwdzialanie_przemocy_rowiesniczej.md`
+- Status: do opracowania
+
+#### 39.12. Ochrona zdrowia fizycznego i psychicznego
+- Plik: `39_12_ochrona_zdrowia_fizycznego_i_psychicznego.md`
+- Status: do opracowania
+
+#### 39.13. Znaczenie przyjaźni i wspólnoty
+- Plik: `39_13_znaczenie_przyjazni_i_wspolnoty.md`
+- Status: do opracowania
+
+#### 39.14. Kształtowanie charakteru w świetle Księgi XCIX
+- Plik: `39_14_ksztaltowanie_charakteru_w_swietle_ksiegi_xcix.md`
+- Status: do opracowania
+
+### Rozdział 40. Katolicka nauka społeczna dla kandydatów do bierzmowania
 - Plik: `10_40_katolicka_nauka_spoleczna_dla_kandydatow_do_bierzmowania.md`
 
-### 10.41. Rozeznawanie powołania
+#### 40.1. Godność osoby ludzkiej
+- Plik: `40_01_godnosc_osoby_ludzkiej.md`
+- Status: do opracowania
+
+#### 40.2. Sprawiedliwość w szkole i pracy
+- Plik: `40_02_sprawiedliwosc_w_szkole_i_pracy.md`
+- Status: do opracowania
+
+#### 40.3. Prawa człowieka i prawa dziecka
+- Plik: `40_03_prawa_czlowieka_i_prawa_dziecka.md`
+- Status: do opracowania
+
+#### 40.4. Solidarność z osobami potrzebującymi
+- Plik: `40_04_solidarnosc_z_osobami_potrzebujacymi.md`
+- Status: do opracowania
+
+#### 40.5. Wolontariat i pomoc bliźnim
+- Plik: `40_05_wolontariat_i_pomoc_bliznim.md`
+- Status: do opracowania
+
+#### 40.6. Ochrona środowiska
+- Plik: `40_06_ochrona_srodowiska.md`
+- Status: do opracowania
+
+#### 40.7. Odpowiedzialność obywatelska
+- Plik: `40_07_odpowiedzialnosc_obywatelska.md`
+- Status: do opracowania
+
+#### 40.8. Różnorodność kultur i narodów
+- Plik: `40_08_roznorodnosc_kultur_i_narodow.md`
+- Status: do opracowania
+
+#### 40.9. Dialog międzyreligijny
+- Plik: `40_09_dialog_miedzyreligijny.md`
+- Status: do opracowania
+
+#### 40.10. Rozwiązywanie konfliktów bez przemocy
+- Plik: `40_10_rozwiazywanie_konfliktow_bez_przemocy.md`
+- Status: do opracowania
+
+#### 40.11. Świadectwo chrześcijańskie w przestrzeni publicznej
+- Plik: `40_11_swiadectwo_chrzescijanskie_w_przestrzeni_publicznej.md`
+- Status: do opracowania
+
+#### 40.12. Zadania młodego chrześcijanina w rodzinie
+- Plik: `40_12_zadania_mlodego_chrzescijanina_w_rodzinie.md`
+- Status: do opracowania
+
+### Rozdział 41. Rozeznawanie powołania
 - Plik: `10_41_rozeznawanie_powolania.md`
 
-### 10.42. Przygotowanie liturgiczne i kanoniczne
+#### 41.1. Pojęcie powołania chrześcijańskiego
+- Plik: `41_01_pojecie_powolania_chrzescijanskiego.md`
+- Status: do opracowania
+
+#### 41.2. Powołanie do świętości
+- Plik: `41_02_powolanie_do_swietosci.md`
+- Status: do opracowania
+
+#### 41.3. Powołanie do małżeństwa
+- Plik: `41_03_powolanie_do_malzenstwa.md`
+- Status: do opracowania
+
+#### 41.4. Powołanie do kapłaństwa służebnego
+- Plik: `41_04_powolanie_do_kaplanstwa_sluzebnego.md`
+- Status: do opracowania
+
+#### 41.5. Powołanie do życia konsekrowanego
+- Plik: `41_05_powolanie_do_zycia_konsekrowanego.md`
+- Status: do opracowania
+
+#### 41.6. Powołanie do życia świeckiego i apostolstwa
+- Plik: `41_06_powolanie_do_zycia_swieckiego_i_apostolstwa.md`
+- Status: do opracowania
+
+#### 41.7. Powołanie do działalności dobroczynnej
+- Plik: `41_07_powolanie_do_dzialalnosci_dobroczynnej.md`
+- Status: do opracowania
+
+#### 41.8. Powołanie zawodowe i odpowiedzialna praca
+- Plik: `41_08_powolanie_zawodowe_i_odpowiedzialna_praca.md`
+- Status: do opracowania
+
+#### 41.9. Rozeznawanie talentów
+- Plik: `41_09_rozeznawanie_talentow.md`
+- Status: do opracowania
+
+#### 41.10. Wolność wyboru drogi życiowej
+- Plik: `41_10_wolnosc_wyboru_drogi_zyciowej.md`
+- Status: do opracowania
+
+#### 41.11. Duchowość Kościoła Domowego jako środowisko rozeznawania
+- Plik: `41_11_duchowosc_kosciola_domowego_jako_srodowisko_rozeznawania.md`
+- Status: do opracowania
+
+### Rozdział 42. Przygotowanie liturgiczne i kanoniczne
 - Plik: `10_42_przygotowanie_liturgiczne_i_kanoniczne.md`
 
-### 10.43. Warsztaty i mistagogia bierzmowania
+#### 42.1. Warunki przyjęcia bierzmowania
+- Plik: `42_01_warunki_przyjecia_bierzmowania.md`
+- Status: do opracowania
+
+#### 42.2. Chrzest jako warunek uprzedni
+- Plik: `42_02_chrzest_jako_warunek_uprzedni.md`
+- Status: do opracowania
+
+#### 42.3. Przygotowanie duchowe i katechetyczne
+- Plik: `42_03_przygotowanie_duchowe_i_katechetyczne.md`
+- Status: do opracowania
+
+#### 42.4. Wiek bierzmowania w prawie Kościoła łacińskiego
+- Plik: `42_04_wiek_bierzmowania_w_prawie_kosciola_lacinskiego.md`
+- Status: do opracowania
+
+#### 42.5. Świadek bierzmowania
+- Plik: `42_05_swiadek_bierzmowania.md`
+- Status: do opracowania
+
+#### 42.6. Wybór imienia patronalnego
+- Plik: `42_06_wybor_imienia_patronalnego.md`
+- Status: do opracowania
+
+#### 42.7. Odnowienie przyrzeczeń chrzcielnych
+- Plik: `42_07_odnowienie_przyrzeczen_chrzcielnych.md`
+- Status: do opracowania
+
+#### 42.8. Modlitwa nad kandydatami
+- Plik: `42_08_modlitwa_nad_kandydatami.md`
+- Status: do opracowania
+
+#### 42.9. Namaszczenie krzyżmem
+- Plik: `42_09_namaszczenie_krzyzmem.md`
+- Status: do opracowania
+
+#### 42.10. Formuła sakramentalna
+- Plik: `42_10_formula_sakramentalna.md`
+- Status: do opracowania
+
+#### 42.11. Wymogi dokumentacyjne
+- Plik: `42_11_wymogi_dokumentacyjne.md`
+- Status: do opracowania
+
+#### 42.12. Porównanie KPK i Księgi XIII
+- Plik: `42_12_porownanie_kpk_i_ksiegi_xiii.md`
+- Status: do opracowania
+
+### Rozdział 43. Warsztaty i mistagogia bierzmowania
 - Plik: `10_43_warsztaty_i_mistagogia_bierzmowania.md`
+
+#### 43.1. Rozpoznawanie mocnych stron osobowości
+- Plik: `43_01_rozpoznawanie_mocnych_stron_osobowosci.md`
+- Status: do opracowania
+
+#### 43.2. Analiza sytuacji wymagających męstwa
+- Plik: `43_02_analiza_sytuacji_wymagajacych_mestwa.md`
+- Status: do opracowania
+
+#### 43.3. Warsztat podejmowania decyzji moralnych
+- Plik: `43_03_warsztat_podejmowania_decyzji_moralnych.md`
+- Status: do opracowania
+
+#### 43.4. Plan osobistego rozwoju duchowego
+- Plik: `43_04_plan_osobistego_rozwoju_duchowego.md`
+- Status: do opracowania
+
+#### 43.5. Przygotowanie projektu wolontariackiego
+- Plik: `43_05_przygotowanie_projektu_wolontariackiego.md`
+- Status: do opracowania
+
+#### 43.6. Praca z encykliką Dominum et vivificantem
+- Plik: `43_06_praca_z_encyklika_dominum_et_vivificantem.md`
+- Status: do opracowania
+
+#### 43.7. Praktyka modlitwy wstawienniczej
+- Plik: `43_07_praktyka_modlitwy_wstawienniczej.md`
+- Status: do opracowania
+
+#### 43.8. Rozmowa ze świadkiem bierzmowania
+- Plik: `43_08_rozmowa_ze_swiadkiem_bierzmowania.md`
+- Status: do opracowania
+
+#### 43.9. Przygotowanie świadectwa wiary
+- Plik: `43_09_przygotowanie_swiadectwa_wiary.md`
+- Status: do opracowania
+
+#### 43.10. Program aktywności apostolskiej po bierzmowaniu
+- Plik: `43_10_program_aktywnosci_apostolskiej_po_bierzmowaniu.md`
+- Status: do opracowania
 
 ## Tom 4
 
 ## Moduł 11. Eucharystia
 
-### 11.44. Eucharystia w historii zbawienia
+### Rozdział 44. Eucharystia w historii zbawienia
 - Plik: `11_44_eucharystia_w_historii_zbawienia.md`
 
-### 11.45. Teologia Eucharystii
+#### 44.1. Ofiary Starego Testamentu
+- Plik: `44_01_ofiary_starego_testamentu.md`
+- Status: do opracowania
+
+#### 44.2. Pascha żydowska
+- Plik: `44_02_pascha_zydowska.md`
+- Status: do opracowania
+
+#### 44.3. Manna na pustyni
+- Plik: `44_03_manna_na_pustyni.md`
+- Status: do opracowania
+
+#### 44.4. Chleb i wino w tradycji biblijnej
+- Plik: `44_04_chleb_i_wino_w_tradycji_biblijnej.md`
+- Status: do opracowania
+
+#### 44.5. Melchizedek i symbolika kapłaństwa
+- Plik: `44_05_melchizedek_i_symbolika_kaplanstwa.md`
+- Status: do opracowania
+
+#### 44.6. Rozmnożenie chleba
+- Plik: `44_06_rozmnozenie_chleba.md`
+- Status: do opracowania
+
+#### 44.7. Mowa eucharystyczna w Ewangelii według Jana
+- Plik: `44_07_mowa_eucharystyczna_w_ewangelii_wedlug_jana.md`
+- Status: do opracowania
+
+#### 44.8. Ostatnia Wieczerza
+- Plik: `44_08_ostatnia_wieczerza.md`
+- Status: do opracowania
+
+#### 44.9. Ustanowienie Eucharystii
+- Plik: `44_09_ustanowienie_eucharystii.md`
+- Status: do opracowania
+
+#### 44.10. Eucharystia w życiu pierwszych chrześcijan
+- Plik: `44_10_eucharystia_w_zyciu_pierwszych_chrzescijan.md`
+- Status: do opracowania
+
+#### 44.11. Rozwój liturgii eucharystycznej
+- Plik: `44_11_rozwoj_liturgii_eucharystycznej.md`
+- Status: do opracowania
+
+### Rozdział 45. Teologia Eucharystii
 - Plik: `11_45_teologia_eucharystii.md`
 
-### 11.46. Liturgia Mszy Świętej
+#### 45.1. Eucharystia jako źródło i szczyt życia chrześcijańskiego
+- Plik: `45_01_eucharystia_jako_zrodlo_i_szczyt_zycia_chrzescijanskiego.md`
+- Status: do opracowania
+
+#### 45.2. Eucharystia jako dziękczynienie
+- Plik: `45_02_eucharystia_jako_dziekczynienie.md`
+- Status: do opracowania
+
+#### 45.3. Eucharystia jako pamiątka Paschy Chrystusa
+- Plik: `45_03_eucharystia_jako_pamiatka_paschy_chrystusa.md`
+- Status: do opracowania
+
+#### 45.4. Sakramentalne uobecnienie ofiary Chrystusa
+- Plik: `45_04_sakramentalne_uobecnienie_ofiary_chrystusa.md`
+- Status: do opracowania
+
+#### 45.5. Rzeczywista obecność Chrystusa
+- Plik: `45_05_rzeczywista_obecnosc_chrystusa.md`
+- Status: do opracowania
+
+#### 45.6. Przeistoczenie i jego znaczenie dogmatyczne
+- Plik: `45_06_przeistoczenie_i_jego_znaczenie_dogmatyczne.md`
+- Status: do opracowania
+
+#### 45.7. Jedność Ciała Chrystusa
+- Plik: `45_07_jednosc_ciala_chrystusa.md`
+- Status: do opracowania
+
+#### 45.8. Komunia z Bogiem
+- Plik: `45_08_komunia_z_bogiem.md`
+- Status: do opracowania
+
+#### 45.9. Komunia z innymi wiernymi
+- Plik: `45_09_komunia_z_innymi_wiernymi.md`
+- Status: do opracowania
+
+#### 45.10. Owoce duchowe Eucharystii
+- Plik: `45_10_owoce_duchowe_eucharystii.md`
+- Status: do opracowania
+
+#### 45.11. Eucharystia a nawrócenie
+- Plik: `45_11_eucharystia_a_nawrocenie.md`
+- Status: do opracowania
+
+#### 45.12. Eucharystia a służba ubogim
+- Plik: `45_12_eucharystia_a_sluzba_ubogim.md`
+- Status: do opracowania
+
+### Rozdział 46. Liturgia Mszy Świętej
 - Plik: `11_46_liturgia_mszy_swietej.md`
 
-### 11.47. Przygotowanie do pierwszej Komunii Świętej
+#### 46.1. Struktura celebracji
+- Plik: `46_01_struktura_celebracji.md`
+- Status: do opracowania
+
+#### 46.2. Obrzędy wstępne
+- Plik: `46_02_obrzedy_wstepne.md`
+- Status: do opracowania
+
+#### 46.3. Akt pokuty
+- Plik: `46_03_akt_pokuty.md`
+- Status: do opracowania
+
+#### 46.4. Hymn Gloria
+- Plik: `46_04_hymn_gloria.md`
+- Status: do opracowania
+
+#### 46.5. Kolekta
+- Plik: `46_05_kolekta.md`
+- Status: do opracowania
+
+#### 46.6. Pierwsze czytanie
+- Plik: `46_06_pierwsze_czytanie.md`
+- Status: do opracowania
+
+#### 46.7. Psalm responsoryjny
+- Plik: `46_07_psalm_responsoryjny.md`
+- Status: do opracowania
+
+#### 46.8. Drugie czytanie
+- Plik: `46_08_drugie_czytanie.md`
+- Status: do opracowania
+
+#### 46.9. Aklamacja przed Ewangelią
+- Plik: `46_09_aklamacja_przed_ewangelia.md`
+- Status: do opracowania
+
+#### 46.10. Ewangelia
+- Plik: `46_10_ewangelia.md`
+- Status: do opracowania
+
+#### 46.11. Homilia
+- Plik: `46_11_homilia.md`
+- Status: do opracowania
+
+#### 46.12. Wyznanie wiary
+- Plik: `46_12_wyznanie_wiary.md`
+- Status: do opracowania
+
+#### 46.13. Modlitwa powszechna
+- Plik: `46_13_modlitwa_powszechna.md`
+- Status: do opracowania
+
+#### 46.14. Przygotowanie darów
+- Plik: `46_14_przygotowanie_darow.md`
+- Status: do opracowania
+
+#### 46.15. Modlitwa eucharystyczna
+- Plik: `46_15_modlitwa_eucharystyczna.md`
+- Status: do opracowania
+
+#### 46.16. Prefacja i aklamacja Sanctus
+- Plik: `46_16_prefacja_i_aklamacja_sanctus.md`
+- Status: do opracowania
+
+#### 46.17. Epikleza
+- Plik: `46_17_epikleza.md`
+- Status: do opracowania
+
+#### 46.18. Opowiadanie o ustanowieniu i konsekracja
+- Plik: `46_18_opowiadanie_o_ustanowieniu_i_konsekracja.md`
+- Status: do opracowania
+
+#### 46.19. Anamneza i ofiarowanie
+- Plik: `46_19_anamneza_i_ofiarowanie.md`
+- Status: do opracowania
+
+#### 46.20. Doksologia końcowa
+- Plik: `46_20_doksologia_koncowa.md`
+- Status: do opracowania
+
+#### 46.21. Modlitwa Pańska
+- Plik: `46_21_modlitwa_panska.md`
+- Status: do opracowania
+
+#### 46.22. Znak pokoju
+- Plik: `46_22_znak_pokoju.md`
+- Status: do opracowania
+
+#### 46.23. Łamanie chleba
+- Plik: `46_23_lamanie_chleba.md`
+- Status: do opracowania
+
+#### 46.24. Komunia Święta
+- Plik: `46_24_komunia_swieta.md`
+- Status: do opracowania
+
+#### 46.25. Modlitwa po Komunii
+- Plik: `46_25_modlitwa_po_komunii.md`
+- Status: do opracowania
+
+#### 46.26. Obrzędy zakończenia i rozesłanie
+- Plik: `46_26_obrzedy_zakonczenia_i_rozeslanie.md`
+- Status: do opracowania
+
+### Rozdział 47. Przygotowanie do pierwszej Komunii Świętej
 - Plik: `11_47_przygotowanie_do_pierwszej_komunii_swietej.md`
 
-### 11.48. Eucharystia a prawa naturalne i społeczne
+#### 47.1. Rozumienie obecności Chrystusa odpowiednio do wieku dziecka
+- Plik: `47_01_rozumienie_obecnosci_chrystusa_odpowiednio_do_wieku_dziecka.md`
+- Status: do opracowania
+
+#### 47.2. Chrzest jako fundament uczestnictwa w Eucharystii
+- Plik: `47_02_chrzest_jako_fundament_uczestnictwa_w_eucharystii.md`
+- Status: do opracowania
+
+#### 47.3. Rozróżnienie chleba zwyczajnego i eucharystycznego
+- Plik: `47_03_rozroznienie_chleba_zwyczajnego_i_eucharystycznego.md`
+- Status: do opracowania
+
+#### 47.4. Podstawowe modlitwy
+- Plik: `47_04_podstawowe_modlitwy.md`
+- Status: do opracowania
+
+#### 47.5. Znaczenie niedzieli
+- Plik: `47_05_znaczenie_niedzieli.md`
+- Status: do opracowania
+
+#### 47.6. Prawda o dobru i złu
+- Plik: `47_06_prawda_o_dobru_i_zlu.md`
+- Status: do opracowania
+
+#### 47.7. Przygotowanie do pierwszej spowiedzi
+- Plik: `47_07_przygotowanie_do_pierwszej_spowiedzi.md`
+- Status: do opracowania
+
+#### 47.8. Rachunek sumienia dostosowany do wieku
+- Plik: `47_08_rachunek_sumienia_dostosowany_do_wieku.md`
+- Status: do opracowania
+
+#### 47.9. Znaczenie przebaczenia
+- Plik: `47_09_znaczenie_przebaczenia.md`
+- Status: do opracowania
+
+#### 47.10. Zachowanie podczas liturgii
+- Plik: `47_10_zachowanie_podczas_liturgii.md`
+- Status: do opracowania
+
+#### 47.11. Przygotowanie rodziców
+- Plik: `47_11_przygotowanie_rodzicow.md`
+- Status: do opracowania
+
+#### 47.12. Warunki wymagane przez kan. 913–914 KPK
+- Plik: `47_12_warunki_wymagane_przez_kan_913_914_kpk.md`
+- Status: do opracowania
+
+#### 47.13. Indywidualizacja przygotowania dzieci z niepełnosprawnościami
+- Plik: `47_13_indywidualizacja_przygotowania_dzieci_z_niepelnosprawnosciami.md`
+- Status: do opracowania
+
+#### 47.14. Ochrona dziecka przed nadmierną presją i lękiem
+- Plik: `47_14_ochrona_dziecka_przed_nadmierna_presja_i_lekiem.md`
+- Status: do opracowania
+
+### Rozdział 48. Eucharystia a prawa naturalne i społeczne
 - Plik: `11_48_eucharystia_a_prawa_naturalne_i_spoleczne.md`
 
-### 11.49. Eucharystia w rodzinie i duchowości domowej
+#### 48.1. Chleb jako podstawowe dobro człowieka
+- Plik: `48_01_chleb_jako_podstawowe_dobro_czlowieka.md`
+- Status: do opracowania
+
+#### 48.2. Głód i obowiązek solidarności
+- Plik: `48_02_glod_i_obowiazek_solidarnosci.md`
+- Status: do opracowania
+
+#### 48.3. Sprawiedliwy podział dóbr
+- Plik: `48_03_sprawiedliwy_podzial_dobr.md`
+- Status: do opracowania
+
+#### 48.4. Gościnność jako cnota
+- Plik: `48_04_goscinnosc_jako_cnota.md`
+- Status: do opracowania
+
+#### 48.5. Wspólny posiłek i budowanie więzi
+- Plik: `48_05_wspolny_posilek_i_budowanie_wiezi.md`
+- Status: do opracowania
+
+#### 48.6. Eucharystia a godność pracy
+- Plik: `48_06_eucharystia_a_godnosc_pracy.md`
+- Status: do opracowania
+
+#### 48.7. Eucharystia a pojednanie społeczne
+- Plik: `48_07_eucharystia_a_pojednanie_spoleczne.md`
+- Status: do opracowania
+
+#### 48.8. Eucharystia a pokój
+- Plik: `48_08_eucharystia_a_pokoj.md`
+- Status: do opracowania
+
+#### 48.9. Eucharystia a szacunek dla potrzebujących
+- Plik: `48_09_eucharystia_a_szacunek_dla_potrzebujacych.md`
+- Status: do opracowania
+
+#### 48.10. Zobowiązanie do czynnej miłości bliźniego
+- Plik: `48_10_zobowiazanie_do_czynnej_milosci_blizniego.md`
+- Status: do opracowania
+
+#### 48.11. Społeczny wymiar encykliki Ecclesia de Eucharistia
+- Plik: `48_11_spoleczny_wymiar_encykliki_ecclesia_de_eucharistia.md`
+- Status: do opracowania
+
+### Rozdział 49. Eucharystia w rodzinie i duchowości domowej
 - Plik: `11_49_eucharystia_w_rodzinie_i_duchowosci_domowej.md`
 
-### 11.50. Prawo kanoniczne Eucharystii
+#### 49.1. Rodzinny stół jako miejsce jedności
+- Plik: `49_01_rodzinny_stol_jako_miejsce_jednosci.md`
+- Status: do opracowania
+
+#### 49.2. Modlitwa przed posiłkiem i po posiłku
+- Plik: `49_02_modlitwa_przed_posilkiem_i_po_posilku.md`
+- Status: do opracowania
+
+#### 49.3. Symbolika chleba w Księdze IVa
+- Plik: `49_03_symbolika_chleba_w_ksiedze_iva.md`
+- Status: do opracowania
+
+#### 49.4. Wspólnota rodzinna a wspólnota eucharystyczna
+- Plik: `49_04_wspolnota_rodzinna_a_wspolnota_eucharystyczna.md`
+- Status: do opracowania
+
+#### 49.5. Celebracja niedzieli w rodzinie
+- Plik: `49_05_celebracja_niedzieli_w_rodzinie.md`
+- Status: do opracowania
+
+#### 49.6. Praktyka wdzięczności
+- Plik: `49_06_praktyka_wdziecznosci.md`
+- Status: do opracowania
+
+#### 49.7. Odpowiedzialność za osoby samotne i głodne
+- Plik: `49_07_odpowiedzialnosc_za_osoby_samotne_i_glodne.md`
+- Status: do opracowania
+
+#### 49.8. Modlitwa domowa w tradycjach Pawłowej, Marii Magdaleny i Tomaszowej
+- Plik: `49_08_modlitwa_domowa_w_tradycjach_pawlowej_marii_magdaleny_i_tomaszowej.md`
+- Status: do opracowania
+
+#### 49.9. Rozróżnienie agapy, modlitwy domowej i Mszy Świętej
+- Plik: `49_09_rozroznienie_agapy_modlitwy_domowej_i_mszy_swietej.md`
+- Status: do opracowania
+
+#### 49.10. Zestawienie teologii eucharystycznej z Księgą XIII
+- Plik: `49_10_zestawienie_teologii_eucharystycznej_z_ksiega_xiii.md`
+- Status: do opracowania
+
+### Rozdział 50. Prawo kanoniczne Eucharystii
 - Plik: `11_50_prawo_kanoniczne_eucharystii.md`
 
-### 11.51. Warsztaty eucharystyczne
+#### 50.1. Szafarz Eucharystii
+- Plik: `50_01_szafarz_eucharystii.md`
+- Status: do opracowania
+
+#### 50.2. Zasady ważnej celebracji
+- Plik: `50_02_zasady_waznej_celebracji.md`
+- Status: do opracowania
+
+#### 50.3. Materia eucharystyczna
+- Plik: `50_03_materia_eucharystyczna.md`
+- Status: do opracowania
+
+#### 50.4. Warunki przyjmowania Komunii Świętej
+- Plik: `50_04_warunki_przyjmowania_komunii_swietej.md`
+- Status: do opracowania
+
+#### 50.5. Post eucharystyczny
+- Plik: `50_05_post_eucharystyczny.md`
+- Status: do opracowania
+
+#### 50.6. Przygotowanie duchowe
+- Plik: `50_06_przygotowanie_duchowe.md`
+- Status: do opracowania
+
+#### 50.7. Obowiązek udziału w niedzielnej Mszy Świętej
+- Plik: `50_07_obowiazek_udzialu_w_niedzielnej_mszy_swietej.md`
+- Status: do opracowania
+
+#### 50.8. Częstotliwość przyjmowania Komunii
+- Plik: `50_08_czestotliwosc_przyjmowania_komunii.md`
+- Status: do opracowania
+
+#### 50.9. Wiatyk
+- Plik: `50_09_wiatyk.md`
+- Status: do opracowania
+
+#### 50.10. Przechowywanie Najświętszego Sakramentu
+- Plik: `50_10_przechowywanie_najswietszego_sakramentu.md`
+- Status: do opracowania
+
+#### 50.11. Adoracja eucharystyczna
+- Plik: `50_11_adoracja_eucharystyczna.md`
+- Status: do opracowania
+
+#### 50.12. Eucharystia w Kościołach wschodnich
+- Plik: `50_12_eucharystia_w_kosciolach_wschodnich.md`
+- Status: do opracowania
+
+#### 50.13. Różnice kanoniczne wobec wewnętrznych norm Kościoła Domowego
+- Plik: `50_13_roznice_kanoniczne_wobec_wewnetrznych_norm_kosciola_domowego.md`
+- Status: do opracowania
+
+### Rozdział 51. Warsztaty eucharystyczne
 - Plik: `11_51_warsztaty_eucharystyczne.md`
+
+#### 51.1. Poznanie przedmiotów liturgicznych
+- Plik: `51_01_poznanie_przedmiotow_liturgicznych.md`
+- Status: do opracowania
+
+#### 51.2. Rozpoznawanie części Mszy Świętej
+- Plik: `51_02_rozpoznawanie_czesci_mszy_swietej.md`
+- Status: do opracowania
+
+#### 51.3. Praca z tekstami biblijnymi
+- Plik: `51_03_praca_z_tekstami_biblijnymi.md`
+- Status: do opracowania
+
+#### 51.4. Warsztat symboliki chleba i wina
+- Plik: `51_04_warsztat_symboliki_chleba_i_wina.md`
+- Status: do opracowania
+
+#### 51.5. Ćwiczenia wdzięczności
+- Plik: `51_05_cwiczenia_wdziecznosci.md`
+- Status: do opracowania
+
+#### 51.6. Przygotowanie rodzinnej modlitwy
+- Plik: `51_06_przygotowanie_rodzinnej_modlitwy.md`
+- Status: do opracowania
+
+#### 51.7. Wspólnotowy projekt pomocy głodnym
+- Plik: `51_07_wspolnotowy_projekt_pomocy_glodnym.md`
+- Status: do opracowania
+
+#### 51.8. Analiza tekstu Ecclesia de Eucharistia
+- Plik: `51_08_analiza_tekstu_ecclesia_de_eucharistia.md`
+- Status: do opracowania
+
+#### 51.9. Przygotowanie do pierwszego pełnego uczestnictwa
+- Plik: `51_09_przygotowanie_do_pierwszego_pelnego_uczestnictwa.md`
+- Status: do opracowania
+
+#### 51.10. Mistagogia po pierwszej Komunii
+- Plik: `51_10_mistagogia_po_pierwszej_komunii.md`
+- Status: do opracowania
 
 ## Tom 5
 
