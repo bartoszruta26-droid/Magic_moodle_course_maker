@@ -168,3 +168,25 @@ flowchart LR
 
 **Pytanie 12:** Jak wyjaśnić zagadnienie „Audyt organizacyjny” i jakie ograniczenia ma jego zastosowanie?
 
+
+## 4. Przebieg źródłowy i kontrolny
+
+### Dokumenty do dalszej kwerendy
+
+1. [Sobór Watykański II, Dei Verbum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html)
+2. [Sobór Watykański II, Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html)
+3. [Sobór Watykański II, Nostra aetate](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html)
+4. [Sobór Watykański II, Unitatis redintegratio](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html)
+5. [Katechizm Kościoła Katolickiego](https://www.vatican.va/archive/ENG0015/_INDEX.HTM)
+6. [Konwencja o prawach dziecka](https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child)
+7. [RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+8. [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/)
+
+### Stan jakości
+
+- 12 zagadnień, 12 ćwiczeń warsztatowych, 12 pytań, 2 diagramy Mermaid i tabela.
+- Bibliografia wstępna; adresy i wydania wymagają weryfikacji.
+- Brak zweryfikowanych bezpośrednich nagrań, odrębnych studiów przypadków i testu Moodle.
+- Nie osiągnięto docelowej objętości 50 000 znaków; materiał pozostaje w opracowaniu.
+
+[Spis treści](course.md)
