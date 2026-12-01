@@ -86,6 +86,9 @@ Prorocy interpretują życie wspólnoty w świetle przymierza, sprawiedliwości 
 
 ### 7. Ewangelie
 
+**Analiza zastosowania:** Ewangelie są świadectwami teologicznymi zakorzenionymi w tradycji o Jezusie. Dei Verbum 19 wskazuje na przekaz apostolski i pracę autorów, którzy wybierali oraz porządkowali materiał. Porównanie Mk 10,46–52 z Łk 18,35–43 pozwala badać narracyjne różnice bez wymuszania identycznego układu szczegółów.
+
+
 ![Ewangelie: Trzy Ewangelie synoptyczne i Ewangelia Jana stanowią cztery odrębne świadectwa.](assets/02_01_7_schemat.svg)
 
 *Interpretacja:* Trzy Ewangelie synoptyczne i Ewangelia Jana stanowią cztery odrębne świadectwa.
@@ -105,11 +108,17 @@ Cztery Ewangelie przedstawiają życie, śmierć i zmartwychwstanie Syna Bożego
 
 ### 8. Dzieje Apostolskie
 
+**Analiza zastosowania:** Dzieje Apostolskie przedstawiają rozwój wspólnoty od Jerozolimy ku szerszemu światu śródziemnomorskiemu. Dz 15 pokazuje proces rozpoznawania sporu o przyjmowanie pogan. Należy odróżnić opis wydarzenia od późniejszego zastosowania zasad synodalności. Uczestnik identyfikuje uczestników dyskusji, argumenty i treść decyzji.
+
+
 Dzieje ukazują rozwój wczesnych wspólnot, misję i spory o włączanie pogan. Narracja nie jest automatycznie kompletnym kodeksem współczesnego ustroju kościelnego. Dz 15 stanowi ważny materiał do analizy rozeznania wspólnotowego.
 
 **Ćwiczenie:** Zrekonstruuj problem, argumenty i decyzję opisaną w Dz 15.
 
 ### 9. Listy apostolskie
+
+**Analiza zastosowania:** Listy apostolskie różnią się adresatami, stylem i problematyką. W Rz 6,3–4 obraz chrztu wiąże się ze śmiercią i nowym życiem w Chrystusie. W 1 Kor 12,13 pojawia się perspektywa jedności ciała. Zestawienie tych tekstów pozwala rozpoznać komplementarne akcenty bez redukcji chrztu do jednego obrazu.
+
 
 Listy odpowiadają na konkretne problemy wspólnot, posługując się argumentacją, napomnieniem i formułami wyznania wiary. Trzeba uwzględniać adresata, sytuację i strukturę wywodu. Autorstwo niektórych listów jest przedmiotem badań historyczno-krytycznych.
 
@@ -117,11 +126,17 @@ Listy odpowiadają na konkretne problemy wspólnot, posługując się argumentac
 
 ### 10. Apokalipsa
 
+**Analiza zastosowania:** Apokalipsa zawiera listy do wspólnot, wizje i obrazy liturgiczne. W Ap 21,1–4 nadzieja nowego stworzenia wiąże się z ustaniem cierpienia. Tekst nie stanowi kalendarza współczesnych wydarzeń. W ćwiczeniu należy wskazać powiązania z Iz 65,17–19 i odróżnić obserwację literacką od spekulacji.
+
+
 Apokalipsa łączy formę listu, proroctwa i literatury apokaliptycznej. Obrazy symboliczne wymagają kontekstu biblijnego i historycznego. Nie stanowią podstawy do pewnego wyznaczania dat końca świata ani identyfikowania współczesnych osób z postaciami symbolicznymi.
 
 **Ćwiczenie:** Rozpoznaj starotestamentowe aluzje w wybranym obrazie.
 
 ### 11. Natchnienie i interpretacja
+
+**Analiza zastosowania:** Natchnienie nie oznacza, że każdy fragment należy czytać jako wypowiedź z zakresu współczesnych nauk przyrodniczych. Dei Verbum 11–12 łączy prawdę Pisma z celem zbawczym oraz koniecznością uwzględniania gatunków. Analiza powinna rozpoznać intencję autora i funkcję tekstu, zanim sformułuje się wniosek teologiczny.
+
 
 ![Interpretacja Pisma: Gatunek i kontekst pomagają ustalić sens tekstu przed jego zastosowaniem.](assets/02_01_11_schemat.svg)
 
@@ -156,6 +171,9 @@ Dei Verbum 11–12 mówi o natchnieniu oraz potrzebie badania intencji autorów,
 **Ćwiczenie:** Porównaj interpretację metafory z dosłownym odczytaniem jej słów.
 
 ### 12. Pismo i sakramenty
+
+**Analiza zastosowania:** Teksty sakramentalne należy zestawiać z całością nauczania Kościoła. J 3,5, Rz 6,3–4 i Mt 28,19 ukazują różne aspekty chrztu. Żaden pojedynczy obraz nie zastępuje pełnego wykładu doktryny. Uczestnik tworzy mapę powiązań między tekstem biblijnym, katechizmem i normą liturgiczną.
+
 
 
 #### Teksty sakramentalne
