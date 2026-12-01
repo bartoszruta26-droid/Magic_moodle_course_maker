@@ -581,3 +581,84 @@ Pytania kontrolne 31–36:
 ### 30.1. Kontrola źródła podstawowego
 
 W bieżącym przebiegu odczytano oficjalny angielski tekst Catechesi tradendae na stronie Stolicy Apostolskiej, w szczególności nr 5–9 oraz 18–23. Potwierdzono zasadę dwóch uzupełniających się znaczeń chrystocentryzmu, jedność nauczania i życia Chrystusa oraz związek katechezy z liturgią. Własne zastosowania metodyczne należy odróżniać od treści dokumentu. Pozostałe wskazania: Sacrosanctum Concilium 7, KKK 1070–1075 i Księgi IVa oraz XII wymagają ponownej konkordancji w aktualnych wydaniach.
+
+## 31. Chrystocentryczna pedagogika decyzji moralnej
+
+### 31.1. Od poznania normy do rozpoznania sytuacji
+
+Przypowieść o dwóch synach (Mt 21,28–32) pozwala odróżnić deklarację od rzeczywistego wykonania zobowiązania. W katechezie nie wystarcza zatem pytanie, czy uczestnik potrafi nazwać cnotę. Należy zaproponować sytuację, w której potrafi rozpoznać dobro, określić własne możliwości, wybrać sposób działania i ocenić jego następstwa. Nie jest to pomiar łaski ani ocena całej osoby.
+
+W analizie decyzji rozróżnia się przedmiot czynu, intencję i okoliczności (KKK 1750–1756). Dobre zamiary nie czynią każdego środka moralnie dopuszczalnym. Zarazem ocena odpowiedzialności konkretnej osoby wymaga uwzględnienia jej wiedzy, wolności i ograniczeń. Katecheta nie dysponuje pełnym dostępem do sumienia uczestnika.
+
+| Etap rozumowania | Pytanie | Typowy błąd |
+|---|---|---|
+| Opis | Co rzeczywiście nastąpiło? | Uznanie domysłu za fakt |
+| Interpretacja | Jakie dobro i obowiązek są istotne? | Pominięcie osoby poszkodowanej |
+| Wybór | Jakie środki są dopuszczalne? | Usprawiedliwianie środka celem |
+| Wykonanie | Kto ma kompetencje i zasoby? | Przekroczenie uprawnień |
+| Ocena | Czy działanie osiąga dobro? | Ocenianie wyłącznie intencji |
+| Naprawa | Co należy skorygować? | Ukrywanie błędu |
+
+### 31.2. Ćwiczenie kontrprzykładu
+
+Uczestnik otrzymuje twierdzenie: „Każda pomoc udzielona z miłości jest dobra”. Jego zadaniem jest wskazanie przykładu pomocy naruszającej autonomię, np. publicznego ujawnienia sytuacji materialnej odbiorcy bez jego zgody. Następnie formułuje precyzyjniejszą zasadę, uwzględniającą dobro, zgodę, proporcjonalność i bezpieczeństwo. Ćwiczenie rozwija roztropność i skrupulatność bez sprowadzania moralności do formalizmu.
+
+## 32. Formacja duchowa: słuchanie, milczenie i rozeznanie
+
+### 32.1. Lektura duchowa Pisma
+
+Łk 10,38–42 umożliwia refleksję nad relacją słuchania i działania. Nie należy interpretować postaci Marty i Marii jako dwóch niezmiennych typów osobowości ani przeciwstawiać pracy modlitwie. W konkretnym kontekście narracji uwagę zwraca przyjęcie słowa i uporządkowanie trosk. Katecheta proponuje lekturę, pytania o tekst, dobrowolną refleksję i praktyczne zastosowanie. Uczestnik może zachować osobiste wnioski dla siebie.
+
+### 32.2. Rozróżnienie przeżycia i jego interpretacji
+
+Silne przeżycie religijne może mieć znaczenie dla osoby, lecz jego intensywność nie stanowi samodzielnego dowodu prawdziwości wszystkich towarzyszących mu przekonań. Rozpoznanie owoców duchowych obejmuje cierpliwość, miłość, pokój i opanowanie (Ga 5,22–23), z zachowaniem potrzeby sprawdzania twierdzeń dotyczących świata i innych osób. W razie cierpienia psychicznego, zaburzeń snu lub trudności w codziennym funkcjonowaniu wsparcie duszpasterskie może współistnieć z profesjonalną pomocą zdrowotną.
+
+### 32.3. Dziennik formacyjny
+
+| Pole | Przykład zapisu |
+|---|---|
+| Tekst | Łk 10,38–42 |
+| Obserwacja | Narracja zestawia troskę i słuchanie |
+| Pytanie | Jak organizuję czas potrzebny na odpoczynek i refleksję? |
+| Działanie | Ustalam realistyczny czas odpoczynku |
+| Weryfikacja | Sprawdzam po tygodniu wykonalność planu |
+
+Dziennik należy do uczestnika. Udostępnienie jego treści nie jest warunkiem zaliczenia zajęć.
+
+## 33. Studia przypadków: zastosowanie chrystocentryzmu
+
+### 33.1. Spór o pierwszeństwo
+
+Dwie osoby ubiegają się o prowadzenie przedsięwzięcia dobroczynnego. Jedna powołuje się na staż, druga na kompetencje. Analiza Mk 9,33–37 pomaga przenieść uwagę z prestiżu na dobro odbiorców. Rozwiązanie obejmuje jawne kryteria wyboru, podział zadań i możliwość odwołania. Nie zakłada automatycznie, że osoba mniej doświadczona lub bardziej skromna jest lepszym organizatorem.
+
+### 33.2. Prawda w komunikacji publicznej
+
+Organizator publikuje niesprawdzoną informację o sukcesie projektu. Po wykryciu błędu obawia się utraty reputacji. Uczestnicy przygotowują sprostowanie zawierające prawidłowe dane, zakres błędu i sposób zapobiegania jego powtórzeniu. Punktem odniesienia jest Mt 5,37. Celem nie jest publiczne zawstydzenie organizatora, lecz przywrócenie rzetelności informacji.
+
+### 33.3. Pomoc a granice kompetencji
+
+Osoba prowadząca modlitwę otrzymuje prośbę o rozstrzygnięcie, czy chory może odstawić zalecone leczenie. Właściwa odpowiedź obejmuje wysłuchanie, uznanie granic kompetencji i skierowanie do lekarza prowadzącego. Modlitwa może towarzyszyć leczeniu, ale nie jest podstawą do samodzielnej zmiany farmakoterapii. Przypadek rozwija umiejętność służenia bez przekraczania zakresu posługi.
+
+## 34. Warsztat oceny transferu wiedzy
+
+Transfer oznacza wykorzystanie poznanej zasady w sytuacji różniącej się od przykładu omawianego podczas zajęć. Uczestnik analizuje najpierw przypadek z jednostki 33, a następnie otrzymuje nowy scenariusz dotyczący innego środowiska. Ocenia się jakość uzasadnienia, nie zgodność odpowiedzi z prywatnymi preferencjami nauczyciela.
+
+| Poziom | Obserwowalny rezultat |
+|---|---|
+| 0 | Brak uzasadnienia |
+| 1 | Przywołanie zasady bez odniesienia do faktów |
+| 2 | Zastosowanie zasady z częściowym rozpoznaniem ograniczeń |
+| 3 | Uzasadniona decyzja uwzględniająca fakty, prawa, skutki i możliwość korekty |
+
+Pytania kontrolne 37–40:
+
+37. Dlaczego dobra intencja nie wystarcza do oceny moralnej czynu?
+38. Jak odróżnić przeżycie duchowe od twierdzenia wymagającego sprawdzenia?
+39. Jak zaprojektować sprostowanie błędnej informacji w duchu odpowiedzialności?
+40. Na czym polega transfer wiedzy w katechezie?
+
+Źródła do audytu: KKK 1735, 1750–1756; Ga 5,22–23; Mt 5,37; Mt 21,28–32; Mk 9,33–37; Łk 10,38–42. Odsyłacze wymagają sprawdzenia w wydaniach źródłowych.
+
+### Nota dotycząca kontroli źródłowej
+
+Wpis 30.1 odnotowuje wcześniejszą deklarację sprawdzenia CT. W niniejszym przebiegu nie wykonano ponownego odczytu oficjalnego dokumentu, dlatego status weryfikacji należy potwierdzić podczas audytu na podstawie rzeczywiście dostępnego tekstu.
