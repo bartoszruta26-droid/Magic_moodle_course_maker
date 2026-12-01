@@ -202,3 +202,22 @@ Ocena: znajomość źródeł 30%, poprawność pojęciowa 25%, argumentacja 20%,
 6. Jan Paweł II, Redemptor hominis (1979), Dives in misericordia (1980), Redemptoris missio (1990), Evangelium vitae (1995), Familiaris consortio (1981).
 
 [Poprzedni rozdział](./01_03_nauka_o_bogu_i_trojcy_swietej.md) · [Spis treści](./course.md)
+
+
+## 19. Materiały multimedialne — drugi przebieg
+
+| Materiał | Zastosowanie |
+|---|---|
+| [Waldemar Rakocy — Katechezy mistagogiczne 37: Zmartwychwstanie Pana Jezusa](https://www.youtube.com/watch?v=sLeiCCSr5oA) | Część 10; porównanie z 1 Kor 15 i KKK 638–658 |
+| [Zmartwychwstanie w katechezie dzieci — Rekolekcje Józef33](https://www.youtube.com/watch?v=kzxyLU_boX0) | Metodyka rodzinnej katechezy paschalnej |
+| [Jan Paweł II — Dives in misericordia](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html) | Części 9, 12 i 13; szczególnie nr 7–8 |
+| [Watykan — zbiór encyklik Jana Pawła II](https://www.vatican.va/content/john-paul-ii/pl/encyclicals.index.html) | Dalsza lektura Redemptor hominis, Redemptoris missio i Evangelium vitae |
+
+### 19.1. Zadania multimedialne
+
+- Z pierwszego filmu wyodrębnić trzy twierdzenia dotyczące Zmartwychwstania, sprawdzić ich podstawy biblijne i rozróżnić od mistycznej rezurekcji z kan. 533 Księgi XII.
+- Na podstawie drugiego materiału przygotować piętnastominutową katechezę dla dzieci, skupioną na nadziei i miłości, odpowiednią do wieku.
+- Przeanalizować nr 7–8 Dives in misericordia oraz kan. 518–521; wskazać podobieństwa i odrębności terminologiczne.
+- Przygotować kartę refleksji nad miłosiernym Samarytaninem: potrzeba, działanie, zgoda, bezpieczeństwo i dalsze wsparcie.
+
+Adresy i opisy filmów odnaleziono w publicznych wynikach wyszukiwania; nie zweryfikowano pełnej treści nagrań przez odtworzenie ani licencji. Nie dodano niepotwierdzonych odnośników z pozostałych platform. Materiały pozostają u wydawców.
