@@ -812,3 +812,28 @@ Uczestnik projektuje dwa sposoby przedstawienia tego samego zagadnienia: krótk�
 Stosować odsyłacze do oryginalnych publikacji; osadzanie odtwarzacza uzależnić od zezwolenia platformy, ustawień publikacji i ochrony danych. Nie kopiować plików wideo bez odpowiedniego uprawnienia. Zapewnić alternatywne zadanie tekstowe. Przed udostępnieniem grupie sprawdzić pełną treść, dostępność napisów, ograniczenia wiekowe i regionalne. Dalsze partie powinny obejmować mistagogię, przepowiadanie i kierownictwo duchowe oraz źródła w innych językach. Nie uznawać samych wyników wyszukiwania za potwierdzenie pełnej przydatności dydaktycznej.
 
 Status: rozpoczęty przebieg multimedialny; dwa odsyłacze z potwierdzonymi metadanymi, pełna recenzja i pozostałe materiały oczekują.
+
+### 50.16. Biblioteka multimedialna — mistagogia i towarzyszenie duchowe
+
+Metadane i opisy wydawców sprawdzono 1 grudnia 2026 r. Pełny odsłuch, napisy i uprawnienia do osadzania pozostają do kontroli.
+
+| Nagranie | Wydawca, data | Język | Zastosowanie |
+|---|---|---|---|
+| [Encountering Christ: Mystagogy and the Life of the Church](https://www.youtube.com/watch?v=2erlgHKiIus) | Institute of Catholic Culture, 19.01.2022 | angielski według opisu | Mistagogia chrzcielna, patrystyka, sztuka |
+| [Catechesis and Spiritual Accompaniment: Opportunities and Challenges](https://www.youtube.com/watch?v=4JGCHJ8NBeY) | Francisco Insa, 03.06.2025 | angielski według opisu | Towarzyszenie duchowe, kompetencje, granice |
+
+Pierwsze nagranie, według opisu wydawcy, łączy interpretację chrztu z dawną sztuką chrześcijańską; drugie jest wykładem autora przygotowanym dla programu Master of Catechesis Catholic University of America. Nie należy utożsamiać kanału autora z oficjalnym kanałem uczelni.
+
+#### Karta C — mistagogia chrzcielna
+
+Przed obejrzeniem uczestnik zestawia Rz 6,3–4 i KKK 1075. Podczas oglądania wskazuje przykłady interpretacji znaku, dzieła sztuki i tekstu patrystycznego. Zapisuje znaczniki czasu, nazwę omawianego dzieła oraz źródło twierdzenia. Po obejrzeniu przygotowuje krótkie wyjaśnienie dla osoby dorosłej przyjmującej chrzest, odróżniając interpretację historyczną od współczesnej praktyki. Nie zakłada się, że każdy motyw ikonograficzny jest normą liturgiczną.
+
+#### Karta D — towarzyszenie duchowe
+
+Uczestnik rozpoznaje omawiane przez autora kompetencje, przedmiot rozmowy i granice posługi. Opracowuje fikcyjny przypadek osoby stojącej przed wyborem życiowym. Formułuje pytania otwarte, pozwalające rozmówcy samodzielnie rozważyć możliwości. Odróżnia poradę duchową od decyzji medycznej, prawnej oraz urzędowej. Wskazuje moment, w którym potrzebna jest konsultacja specjalistyczna. Zadanie nie wymaga udostępniania własnych doświadczeń.
+
+#### Kontrola techniczna i dostępność
+
+[Oficjalna instrukcja osadzania YouTube](https://help.youtube.com/support/youtube/bin/answer.py?answer=57788&topic=16647) opisuje tryb zwiększonej prywatności, ograniczenia osadzania, napisy oraz wymagania dotyczące nagłówka HTTP Referer. W kursie należy zachować odsyłacz do oryginału jako alternatywę dla odtwarzacza. Tryb zwiększonej prywatności nie oznacza całkowitego braku przetwarzania danych. Dla uczestników bez dostępu do filmu przygotować równoważne zadanie oparte na tekście źródłowym.
+
+Stan biblioteki: cztery odsyłacze; w tym przebiegu potwierdzono metadane dwóch nowych pozycji. Przepowiadanie i materiały w innych językach pozostają do uzupełnienia.
