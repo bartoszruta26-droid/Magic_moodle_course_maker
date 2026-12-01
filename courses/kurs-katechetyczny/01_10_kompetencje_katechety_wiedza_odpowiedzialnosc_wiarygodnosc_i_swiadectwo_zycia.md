@@ -12,6 +12,9 @@ Uczestnik po ukończeniu potrafi rozpoznać pięć obszarów kompetencji, okreś
 
 ### 1. Kompetencja jako połączenie wiedzy i działania
 
+**Pogłębienie analityczne:** Kompetencję można ocenić poprzez obserwację przygotowania lekcji, poprawności źródeł i reakcji na pytania. Sam staż pracy nie jest wystarczającym miernikiem.
+
+
 ![Kompetencje katechety — Kompetencja wymaga połączenia wiedzy, działania i etycznych granic.](assets/01_10_1_schemat.svg)
 
 *Interpretacja ilustracji:* Kompetencja wymaga połączenia wiedzy, działania i etycznych granic.
@@ -57,6 +60,9 @@ Katecheta wykonuje zadania w określonym środowisku wspólnotowym, przekazuje t
 
 ### 2. Biblijny obraz nauczyciela
 
+**Pogłębienie analityczne:** Jk 3,1 przypomina o odpowiedzialności nauczyciela. Nie uprawnia to do przypisywania prowadzącemu nieomylności ani do wyłączania go spod procedur skargowych.
+
+
 Nowy Testament opisuje nauczanie jako element życia wczesnych wspólnot, ale nie każdy opis charyzmatu stanowi współczesną normę urzędową. Łk 1,3–4 akcentuje uporządkowanie relacji, Ga 6,6 mówi o więzi uczącego i nauczanego, a 1 Kor 12,28 wymienia nauczycieli pośród darów wspólnoty. Rzetelna egzegeza rozróżnia znaczenie tekstu i jego późniejszą recepcję. Katecheta nie zawłaszcza autorytetu, lecz wyjaśnia podstawę własnego działania.
 
 **Praktyczne zadanie katechety.** Porównaj trzy teksty biblijne i wskaż, co mówią o rzetelności przekazu, a czego nie rozstrzygają o współczesnych obowiązkach prawnych.
@@ -65,6 +71,9 @@ Nowy Testament opisuje nauczanie jako element życia wczesnych wspólnot, ale ni
 
 ### 3. Kanoniczny obowiązek przygotowania
 
+**Pogłębienie analityczne:** KPK 780 odnosi się do odpowiedniego przygotowania katechetów. W praktyce plan doskonalenia powinien obejmować aktualizację wiedzy i ocenę sposobu nauczania.
+
+
 KPK kan. 780 zobowiązuje ordynariuszy miejsca do troski o właściwe przygotowanie katechetów i ich ustawiczną formację, uwzględniając doktrynę oraz metody nauczania. Kanony 773–779 opisują odpowiedzialność za katechezę w strukturze kościelnej. W kursie należy odróżnić ogólną informację o normie od indywidualnego rozstrzygnięcia prawnego. Kompetencje konkretnej osoby i prawo do pełnienia określonej funkcji zależą od właściwego porządku kościelnego.
 
 **Praktyczne zadanie katechety.** Zidentyfikuj kanon 780 i w dwóch zdaniach odróżnij wymaganie kompetencyjne od formalnej decyzji o powierzeniu posługi.
@@ -72,6 +81,9 @@ KPK kan. 780 zobowiązuje ordynariuszy miejsca do troski o właściwe przygotowa
 **Kryterium oceny:** poprawne rozpoznanie kompetencji i jej granicy, trafne powołanie źródła, adekwatność działania do sytuacji uczestnika oraz poszanowanie praw i bezpieczeństwa osoby. Równie ważna jest umiejętność wskazania przypadków, w których nauczyciel powinien skonsultować problem z właściwym specjalistą, duszpasterzem lub upoważnioną instytucją.
 
 ### 4. Posługa ustanowiona i funkcja wykonywana
+
+**Pogłębienie analityczne:** Posługa ustanowiona katechety i wykonywanie zadań katechetycznych nie są pojęciami tożsamymi. Należy sprawdzić właściwe normy i dokumenty powierzenia funkcji.
+
 
 
 #### Tabela. Role i uprawnienia
@@ -101,6 +113,9 @@ KPK kan. 780 zobowiązuje ordynariuszy miejsca do troski o właściwe przygotowa
 
 ### 5. Znajomość Pisma Świętego
 
+**Pogłębienie analityczne:** Przygotowanie biblijne obejmuje rozpoznanie gatunku, kontekstu i sposobu cytowania. Katecheta nie przedstawia własnej parafrazy jako dosłownego tekstu natchnionego.
+
+
 Katecheta musi potrafić czytać tekst w kontekście historycznym i literackim, wyjaśniać jego rolę w całym kanonie oraz oddzielać cytat od własnej interpretacji. Przykład wyrwany z kontekstu może prowadzić do fałszywego wniosku moralnego albo prawnego. Studium Pisma wymaga sięgania do edycji i komentarzy o rozpoznanym pochodzeniu, a w razie rozbieżności — zaznaczania przekładu i tradycji egzegetycznej.
 
 **Praktyczne zadanie katechety.** Dla fragmentu Łk 24 zapisz gatunek, osoby, kolejne działania, sens literacki i sposób odpowiedzialnego wykorzystania w katechezie.
@@ -108,6 +123,9 @@ Katecheta musi potrafić czytać tekst w kontekście historycznym i literackim, 
 **Kryterium oceny:** poprawne rozpoznanie kompetencji i jej granicy, trafne powołanie źródła, adekwatność działania do sytuacji uczestnika oraz poszanowanie praw i bezpieczeństwa osoby. Równie ważna jest umiejętność wskazania przypadków, w których nauczyciel powinien skonsultować problem z właściwym specjalistą, duszpasterzem lub upoważnioną instytucją.
 
 ### 6. Kompetencje dogmatyczne
+
+**Pogłębienie analityczne:** Kompetencja dogmatyczna obejmuje rozróżnienie definicji doktrynalnej, opinii teologicznej i analogii dydaktycznej. Wątpliwość należy jawnie oznaczyć i sprawdzić w źródłach.
+
 
 
 #### Tabela. Zakres wiedzy doktrynalnej
