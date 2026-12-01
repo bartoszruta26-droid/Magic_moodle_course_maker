@@ -997,3 +997,16 @@ Dobór obejmuje publicznie dostępne materiały Stolicy Apostolskiej i Vatican N
 **Zadanie porównawcze:** rozróżnić roztropność jako klasyczną cnotę kardynalną od jej miejsca w macierzy Księgi IVa (Roztropność — Bierzmowanie — Sól — Rozum — Rozróżnianie duchów). Uczestnik analizuje decyzję o podjęciu pomocy osobie potrzebującej: rozpoznaje fakty, sprawdza kompetencje, rozważa konsekwencje i konsultuje wątpliwości. Męstwo wspiera wykonanie uzasadnionej decyzji pomimo trudności. Roztropność nie jest unikaniem wszelkiego ryzyka, a męstwo nie oznacza lekkomyślności.
 
 **Stan biblioteki:** dziesięć unikatowych adresów filmowych, w tym warianty jednego wydarzenia. Nadal potrzebne są niezależne nagrania o męstwie i wychowaniu rodzinnym. Nie oznaczać minimum dziesięciu niezależnych filmów jako spełnionego wyłącznie na podstawie liczby adresów.
+
+### 50.7. Wychowanie rodzinne i ciągłość międzypokoleniowa — materiały filmowe
+
+| Nagranie | Wydawca i data | Zastosowanie |
+|---|---|---|
+| [The Pope: An educational pact between families, schools, and society is urgent](https://www.youtube.com/watch?v=zLOKrRo1tw4) | Vatican News – Español, 22.11.2024 | Franciszek o współpracy rodziny, szkoły i społeczeństwa oraz harmonii poznania, uczuć i działania. |
+| [A Pope with wise words for the whole family: from parents to grandparents](https://www.youtube.com/watch?v=b91RO_SvEC4) | Vatican News – Español, 23.08.2025 | Leon XIV o rodzinie jako środowisku miłości, wdzięczności i przekazywania wiary między pokoleniami. |
+
+**Warsztat:** po zapoznaniu się z materiałami uczestnicy opracowują propozycję współpracy rodziców, katechetów i szkoły. Wskazują zakres odpowiedzialności każdego środowiska, sposób komunikacji, ochronę prywatności dziecka oraz procedurę rozwiązywania rozbieżności. Wykorzystują diagram ciągłości formacji z jednostki 49.6 oraz Księgę Ia i IVa. Zadanie nie polega na przypisywaniu papieżom autorskiej macierzy cnót, lecz na porównaniu źródeł i praktycznych zastosowań.
+
+![Ciągłość formacji osobowej, rodzinnej i międzypokoleniowej](assets/01_02_ciaglosc_formacji.svg)
+
+**Kontrola 1.12.2026:** indeks YouTube potwierdza tytuły, daty, opisy i zweryfikowany kanał Vatican News – Español obu nagrań. Nie przeprowadzono pełnego odsłuchu; język ścieżki, napisy i odtwarzanie w Moodle wymagają sprawdzenia. Udostępniać odsyłacze bez kopiowania nagrań. Łącznie 12 różnych adresów YouTube; trzy adresy dotyczą audiencji z 8 maja 2024, zatem 10 odrębnych pozycji po pogrupowaniu tego wydarzenia. Materiał o męstwie i inne platformy pozostają do uzupełnienia.
