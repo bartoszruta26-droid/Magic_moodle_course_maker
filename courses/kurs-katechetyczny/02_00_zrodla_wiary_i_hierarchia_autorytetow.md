@@ -184,7 +184,7 @@ Przykład: twierdzenie, że określony tytuł posiada rangę wewnętrzną w Koś
 
 ## 8. Diagram zależności między źródłem a praktyką
 
-~~~mermaid
+```mermaid
 flowchart TD
   A["Pytanie katechetyczne"] --> B["Pismo Święte i kontekst"]
   A --> C["Księgi Objawienia: porządek wewnętrzny"]
@@ -199,7 +199,7 @@ flowchart TD
   H -->|Tak| J["Sprawdzenie właściwego prawa i decyzji"]
   I --> K["Ocena: prawda, piękno, sprawiedliwość, pokój, miłość"]
   J --> K
-~~~
+```
 
 Diagram przedstawia procedurę nauczania i weryfikacji twierdzeń, nie nadaje nikomu statusu kanonicznego.
 
