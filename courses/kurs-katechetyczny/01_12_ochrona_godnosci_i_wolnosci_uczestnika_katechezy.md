@@ -14,6 +14,14 @@ Gaudium et spes 26–27 oraz Dignitas infinita przedstawiają godność jako pod
 
 ### 2. Wolność sumienia
 
+
+#### Materiał do analizy
+
+[How to Defend Religious Freedom](https://www.youtube.com/watch?v=yR6mxnlKm30) — Bishop Robert Barron. 16:33–20:24: przeanalizuj granice wolności i różnicę między propozycją a narzucaniem.
+
+Status: tytuł, adres i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełnego nagrania nie obejrzano. Materiał obcojęzyczny; dostępność polskich napisów do sprawdzenia.
+
+
 Dignitatis humanae 2 rozróżnia wolność od przymusu i obowiązek poszukiwania prawdy. Prowadzący nie może zastępować sumienia ucznia własną decyzją. Można nauczać norm moralnych bez wymuszania ujawnienia osobistych win.
 
 **Ćwiczenie:** Zaprojektuj ćwiczenie o sumieniu oparte na fikcyjnym kazusie.
@@ -26,6 +34,26 @@ Konwencja o prawach dziecka, art. 3, 12, 14 i 19, wskazuje na dobro dziecka, jeg
 
 ### 4. Ochrona przed przemocą
 
+
+#### Reakcja na zgłoszenie
+
+| Element | Znaczenie | Zastosowanie |
+|---|---|---|
+| Bezpośrednie zagrożenie | 112 i bezpieczeństwo | Natychmiast |
+| Inny sygnał krzywdzenia | Procedura ochronna i właściwe organy | Bez zbędnej zwłoki |
+
+```mermaid
+flowchart TD
+ A[Zgłoszenie] --> B{Bezpośrednie zagrożenie?}
+ B -->|Tak| C[112]
+ B -->|Nie| D[Procedura ochronna]
+ C --> E[Dokumentacja faktów]
+ D --> E
+```
+
+**Studium przypadku:** Dziecko informuje o przemocy. Wysłuchaj bez przesłuchiwania, nie obiecuj tajemnicy, uruchom procedurę.
+
+
 Sygnał krzywdzenia wymaga spokojnego wysłuchania i uruchomienia właściwych procedur. Katecheta nie prowadzi własnego dochodzenia ani nie obiecuje absolutnej tajemnicy. Przy bezpośrednim zagrożeniu w Polsce należy korzystać z numeru 112.
 
 **Ćwiczenie:** Przećwicz neutralny zapis faktów bez sugerowania odpowiedzi dziecku.
@@ -37,6 +65,17 @@ Relacja edukacyjna jest asymetryczna. Prowadzący odpowiada za przejrzystość k
 **Ćwiczenie:** Opracuj zasady komunikacji grupowej i indywidualnej.
 
 ### 6. Dane osobowe
+
+
+#### Minimalizacja danych
+
+| Element | Znaczenie | Zastosowanie |
+|---|---|---|
+| Lista obecności | Tylko dane potrzebne | Ograniczony dostęp |
+| Wyznanie religijne | Dane szczególnej kategorii | Wymagana właściwa podstawa prawna |
+
+**Studium przypadku:** Formularz wymaga opisu życia duchowego. Usuń pole, jeśli nie jest konieczne i prawnie uzasadnione.
+
 
 RODO art. 5 wymaga minimalizacji i ograniczenia celu, a art. 9 szczególnie chroni dane o przekonaniach religijnych i zdrowiu. Podstawa przetwarzania zależy od sytuacji administratora; sama deklaracja zgody nie rozwiązuje wszystkich problemów. Kurs nie powinien gromadzić intymnych wyznań.
 
@@ -55,6 +94,25 @@ Ocena dotyczy pracy, nie wartości człowieka. Publiczne porównywanie wyników 
 **Ćwiczenie:** Zamień trzy oceny personalne na komentarze do konkretnych zadań.
 
 ### 9. Prawo do skargi
+
+
+#### Droga zgłoszenia
+
+| Element | Znaczenie | Zastosowanie |
+|---|---|---|
+| Skarga na ocenę | Tryb odwoławczy | Organizator |
+| Podejrzenie przemocy | Procedura ochrony | Właściwe służby według sytuacji |
+
+```mermaid
+flowchart TD
+ A[Zgłoszenie] --> B{Rodzaj sprawy}
+ B --> C[Ocena dydaktyczna]
+ B --> D[Ochrona osoby]
+ D --> E[Niezależna ścieżka]
+```
+
+**Studium przypadku:** Skarga dotyczy prowadzącego. Zapewnij kanał niezależny od osoby, której dotyczy zarzut.
+
 
 Organizator powinien zapewnić czytelny kanał zgłoszenia nieprawidłowości, także poza bezpośrednią relacją z prowadzącym. Skarga dotycząca przemocy nie może być sprowadzana do zwykłego konfliktu. Zakaz odwetu i ochrona danych są istotne dla skuteczności procedury.
 
@@ -77,44 +135,6 @@ Osobiste świadectwo jest odrębną formą wypowiedzi od zadania edukacyjnego. U
 Ochrona godności wymaga nie tylko deklaracji, lecz także procedur, szkoleń i okresowej kontroli. Wskaźniki obejmują dostępność kanałów zgłoszeń, aktualność zasad, reakcję na błędy i bezpieczeństwo danych. Brak zgłoszeń sam w sobie nie dowodzi braku problemów.
 
 **Ćwiczenie:** Opracuj kwartalną kartę kontroli i przypisz odpowiedzialność za poprawki.
-
-## 2. Przebieg analityczny
-
-| Zagadnienie | Zadanie praktyczne | Kryterium |
-|---|---|---|
-| Godność osoby | Przeanalizuj regulamin zajęć pod kątem języka stygmatyzującego. | Poprawność źródłowa i uzasadnienie |
-| Wolność sumienia | Zaprojektuj ćwiczenie o sumieniu oparte na fikcyjnym kazusie. | Poprawność źródłowa i uzasadnienie |
-| Prawa dziecka | Przygotuj dostosowaną do wieku informację o prawie zgłoszenia problemu. | Poprawność źródłowa i uzasadnienie |
-| Ochrona przed przemocą | Przećwicz neutralny zapis faktów bez sugerowania odpowiedzi dziecku. | Poprawność źródłowa i uzasadnienie |
-| Granice kontaktu | Opracuj zasady komunikacji grupowej i indywidualnej. | Poprawność źródłowa i uzasadnienie |
-| Dane osobowe | Zredukuj formularz rejestracji do danych niezbędnych. | Poprawność źródłowa i uzasadnienie |
-| Dostępność | Przygotuj tekstową alternatywę diagramu i sprawdź kolejność nagłówków. | Poprawność źródłowa i uzasadnienie |
-| Ocena bez upokorzenia | Zamień trzy oceny personalne na komentarze do konkretnych zadań. | Poprawność źródłowa i uzasadnienie |
-| Prawo do skargi | Zaprojektuj mapę zgłoszeń z alternatywną drogą kontaktu. | Poprawność źródłowa i uzasadnienie |
-| Granice pomocy duchowej | Rozpoznaj właściwe skierowanie w trzech fikcyjnych sytuacjach. | Poprawność źródłowa i uzasadnienie |
-| Dobrowolność świadectwa | Przygotuj alternatywne zadanie oparte na tekście źródłowym. | Poprawność źródłowa i uzasadnienie |
-| Audyt organizacyjny | Opracuj kwartalną kartę kontroli i przypisz odpowiedzialność za poprawki. | Poprawność źródłowa i uzasadnienie |
-
-### Schemat pracy ze źródłem
-
-```mermaid
-flowchart TD
- A[Pytanie] --> B[Źródło pierwotne]
- B --> C[Kontekst]
- C --> D[Interpretacja]
- D --> E[Zastosowanie]
- E --> F[Kontrola i korekta]
-```
-
-### Schemat planowania lekcji
-
-```mermaid
-flowchart LR
- A[Cel] --> B[Materiał]
- B --> C[Ćwiczenie]
- C --> D[Informacja zwrotna]
- D --> E[Poprawa]
-```
 
 ## 3. Przebieg dydaktyczny
 
@@ -184,9 +204,9 @@ flowchart LR
 
 ### Stan jakości
 
-- 12 zagadnień, 12 ćwiczeń warsztatowych, 12 pytań, 2 diagramy Mermaid i tabela.
+- 12 zagadnień, 12 ćwiczeń, 12 pytań, 2 diagramy i 3 tabele rozmieszczone kontekstowo.
 - Bibliografia wstępna; adresy i wydania wymagają weryfikacji.
-- Brak zweryfikowanych bezpośrednich nagrań, odrębnych studiów przypadków i testu Moodle.
+- Dodano trzy krótkie przypadki i konkretny materiał wideo; pełna recenzja nagrań i test Moodle pozostają otwarte.
 - Nie osiągnięto docelowej objętości 50 000 znaków; materiał pozostaje w opracowaniu.
 
 [Spis treści](course.md)
