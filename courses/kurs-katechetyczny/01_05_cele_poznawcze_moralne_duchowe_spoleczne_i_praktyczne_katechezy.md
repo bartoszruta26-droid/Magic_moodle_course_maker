@@ -163,3 +163,121 @@ Warsztat: uczestnicy otrzymują pięć nieprecyzyjnych celów, po jednym dla ka�
 12. Jakie trzy składniki powinien zawierać mierzalny cel dydaktyczny?
 
 Nota źródłowa: odniesienia do Ksiąg Ia, IVa, V, Va i XIII wykorzystują wcześniej odczytane fragmenty; aktualna redakcja i szczegółowa konkordancja wymagają ponownego sprawdzenia podczas audytu. 
+
+## 11. Trzy drogi formacji: obrządki Marii Magdaleny, Pawłowy i Tomaszowy
+
+Księga IVa opisuje trzy drogi akcentowania formacji: kontemplację, miłosierdzie i świadectwo w obrządku Marii Magdaleny; przepowiadanie, charyzmaty i służbę w obrządku Pawłowym; studiowanie, badanie i rozeznawanie w obrządku Tomaszowym. Ich dydaktyczne zastosowanie nie wymaga sztucznego rozdzielania człowieka na typy psychologiczne. Ta sama osoba może korzystać ze wszystkich trzech sposobów uczenia się, a wybór dominującej metody powinien wynikać z celu i sytuacji uczestników.
+
+| Droga | Tekst biblijny do analizy | Cel poznawczy | Cel moralny | Cel duchowy | Rezultat społeczno-praktyczny |
+|---|---|---|---|---|---|
+| Marii Magdaleny | J 20,11–18 | Odtworzyć przebieg spotkania i rozpoznać świadectwo | Odróżnić troskę od naruszania granic | Przygotować dobrowolne rozważanie | Zaprojektować rozmowę z osobą w żałobie, bez przymusu ujawniania przeżyć |
+| Pawłowy | 1 Kor 12,4–27 | Wyjaśnić obraz jednego ciała i wielu członków | Zidentyfikować wykluczanie słabszych | Rozważyć sens służby | Zaprojektować zadania dla grupy o zróżnicowanych możliwościach |
+| Tomaszowy | J 20,24–29 | Rozróżnić świadectwo, obserwację i interpretację | Uszanować pytanie i odpowiedzialność za prawdę | Przeprowadzić refleksję nad zaufaniem | Przygotować kartę weryfikacji źródeł i bezpieczną dyskusję |
+
+### 11.1. Studium przypadku: trzy metody, jeden cel
+
+Grupa dorosłych przygotowuje się do podjęcia pracy wolontariackiej w placówce opiekuńczej. Cel formacyjny jest jeden: rozpoznać godność osoby wymagającej pomocy i przełożyć ją na działania respektujące wolność, prywatność oraz bezpieczeństwo.
+
+W drodze Marii Magdaleny uczestnicy analizują scenę spotkania i świadectwa, a następnie uczą się słuchania bez zawłaszczania opowieści drugiego człowieka. W drodze Pawłowej rozdzielają zadania zespołowe, upewniając się, że osoba z niepełnosprawnością nie jest odsuwana od decyzji. W drodze Tomaszowej identyfikują informacje wymagające sprawdzenia, takie jak zakres upoważnienia wolontariusza i zasady postępowania w razie nagłego pogorszenia zdrowia.
+
+Wynik jest wspólny: szczegółowy protokół wolontariatu z określeniem granic kompetencji, zgód, osób odpowiedzialnych i trybu reagowania. Różnice metod nie mogą prowadzić do trzech sprzecznych standardów ochrony.
+
+### 11.2. Granice użyteczności typologii
+
+Obrządek nie stanowi diagnozy osobowości. Przypisanie kogoś trwale do kategorii „kontemplacyjny”, „aktywny” czy „analityczny” może zawęzić jego rozwój. Instruktor proponuje trzy opcje pracy, ale zachowuje jeden zestaw zasad bezpieczeństwa i oceny rezultatów. W dokumentacji dydaktycznej odnotowuje wybrany sposób pracy, a nie etykietę osoby.
+
+```mermaid
+flowchart TD
+ S["Jedna treść i wspólny cel formacyjny"] --> M["Marii Magdaleny: świadectwo i słuchanie"]
+ S --> P["Pawłowy: służba i współdziałanie"]
+ S --> T["Tomaszowy: analiza i rozeznawanie"]
+ M --> W["Wspólny rezultat: odpowiedzialne działanie"]
+ P --> W
+ T --> W
+ W --> K["Informacja zwrotna i korekta"]
+```
+
+## 12. Siedem etapów przygotowania według Księgi XII
+
+Nazwy Ordo, Dispositio, Completio, Benedictio, Sanctificatio, Resurrectio i Caritas można zastosować jako sekwencję rozwoju projektu. Wymaga to zachowania ich specyfiki duchowej w źródłowym tekście, ale nie usprawiedliwia traktowania etapów jako techniki automatycznego uzyskiwania łaski. W niniejszym module służą one wyłącznie do porządkowania celów formacyjnych i praktycznego zadania.
+
+| Etap | Główne pytanie dydaktyczne | Działanie uczestnika | Kryterium weryfikacji |
+|---|---|---|---|
+| Ordo | Co jest przedmiotem działania i kto jest za nie odpowiedzialny? | Ustala fakty, osoby i role | Jasny zakres odpowiedzialności |
+| Dispositio | Jakie warunki i zasoby są potrzebne? | Rozpoznaje potrzeby i ograniczenia | Realistyczna lista warunków |
+| Completio | Czy zaplanowane działanie jest kompletne? | Uzupełnia brakujące elementy | Zgodność zakresu z celem |
+| Benedictio | Jak wyrazić wdzięczność i nadzieję? | Przygotowuje dobrowolną refleksję | Spójność i wolność wypowiedzi |
+| Sanctificatio | Jak pielęgnować odpowiedzialność i wierność dobru? | Ustala rytm działania i kontroli | Utrzymywalność planu |
+| Resurrectio | Jak reagować po niepowodzeniu lub kryzysie? | Opracowuje plan naprawczy | Bezpieczeństwo i wykonalność |
+| Caritas | Komu i jak służy rezultat? | Bada skutki dla adresata pomocy | Weryfikacja rzeczywistej korzyści |
+
+### 12.1. Przykład pełnego cyklu: wspólnotowa biblioteka katechetyczna
+
+Na etapie Ordo grupa identyfikuje odbiorców, cel i odpowiedzialność za księgozbiór. Podczas Dispositio sprawdza prawo do korzystania z materiałów, dostępność pomieszczenia i potrzeby osób niedowidzących. Completio służy uzupełnieniu brakujących kategorii zasobów. Benedictio może obejmować wspólnotową modlitwę dziękczynną, lecz jej forma pozostaje dobrowolna. Sanctificatio ustala plan opieki nad zbiorem i aktualizowania źródeł. Resurrectio obejmuje postępowanie w razie utraty danych lub uszkodzenia książek. Caritas sprawdza, czy osoby starsze, dzieci i osoby z niepełnosprawnościami rzeczywiście mogą z biblioteki korzystać.
+
+**Test jakości:** biblioteka nie spełnia celu, jeśli sprawozdanie wykazuje zakup 200 książek, ale żadna z nich nie jest dostępna dla osób, dla których projekt powstał. Miarą sukcesu jest dostęp do wiedzy i sposób korzystania, a nie jedynie liczba egzemplarzy.
+
+### 12.2. Siedem etapów a koło doskonalenia nauczania
+
+```mermaid
+flowchart LR
+ O["Ordo"] --> D["Dispositio"]
+ D --> C["Completio"]
+ C --> B["Benedictio"]
+ B --> S["Sanctificatio"]
+ S --> R["Resurrectio"]
+ R --> A["Caritas"]
+ A -. "ocena skutków" .-> O
+```
+
+Kolejność pełni funkcję mapy pracy, nie bezwzględnego porządku czasowego dla każdej czynności. Na przykład obowiązek udzielenia pilnej pomocy nie może zostać odroczony do ukończenia formalnego etapu refleksji.
+
+## 13. Budowanie celów według wieku, dojrzałości i sytuacji życiowej
+
+Wymagania należy różnicować według dostępnych kompetencji, a nie samego wieku metrykalnego. To samo pojęcie — na przykład sprawiedliwość — można opracować poprzez dopasowanie obrazków w grupie najmłodszych, analizę argumentów wśród nastolatków, projekt budżetowy wśród dorosłych lub studium odpowiedzialności międzypokoleniowej w grupie seniorów.
+
+| Grupa | Przykładowy materiał | Zadanie | Ochrona uczestnika |
+|---|---|---|---|
+| Dzieci do około 7 lat | Przypowieść i ilustracja | Wskazać czyn pomocy i krzywdy | Brak publicznego przepytywania o sprawy rodzinne |
+| Dzieci 7–10 lat | Opowiadanie i proste role | Zaproponować dwa sposoby wsparcia | Dobrowolne uczestnictwo w odgrywaniu scen |
+| Młodzież 10–14 lat | Zróżnicowane relacje świadków | Rozróżnić fakt, ocenę i plotkę | Ochrona wizerunku i danych |
+| Młodzież 14–18 lat | Konflikt praw i obowiązków | Uzasadnić proporcjonalną decyzję | Poszanowanie samodzielności i granic |
+| Dorośli | Dokument źródłowy i przypadek | Zaplanować odpowiedzialne działanie | Brak nacisku na ujawnianie intymnych doświadczeń |
+| Seniorzy | Tekst i doświadczenie wspólnoty | Opracować wsparcie międzypokoleniowe | Dostępność słuchowa, wzrokowa i czasowa |
+
+### 13.1. Dostosowanie poznawcze nie jest obniżeniem godności
+
+Uproszczenie języka należy odróżnić od infantylizacji. Osobie dorosłej z trudnościami w czytaniu można udostępnić tekst łatwy do czytania, wersję dźwiękową, duży druk lub pracę w parach. Nie oznacza to zmniejszenia jej prawa do zadawania pytań, podejmowania decyzji czy wyrażania sprzeciwu.
+
+Zadanie praktyczne: przygotuj trzy wersje objaśnienia godności człowieka — prostą, popularnonaukową i specjalistyczną — oraz sprawdź, czy wszystkie przekazują to samo twierdzenie podstawowe. Poproś odbiorców o wskazanie zdań niezrozumiałych; nie traktuj ich pytań jako błędu moralnego.
+
+## 14. Organizacja łączenia celów w jednostce dziewięćdziesięciominutowej
+
+Przykładowy temat: „Dobre intencje, sprawiedliwe środki i odpowiedzialne skutki”. Perykopa: Łk 10,25–37. Cele: poznawczo odczytać strukturę przypowieści; moralnie odróżnić współczucie od zaniedbania; duchowo poznać sposób refleksji nad miłosierdziem; społecznie rozpoznać potrzebę pomocy; praktycznie przygotować plan bezpiecznej interwencji.
+
+| Minuty | Czynność | Mierzalny rezultat |
+|---|---|---|
+| 0–10 | Uzgodnienie zasad bezpieczeństwa | Zrozumienie zasad i dobrowolności |
+| 10–25 | Lektura i praca z kontekstem | Dwie poprawnie opisane obserwacje |
+| 25–40 | Rozpoznawanie racji moralnych | Argumenty i kontrargumenty |
+| 40–55 | Praca na fikcyjnym przypadku | Wybór proporcjonalnych środków |
+| 55–70 | Plan pomocy w grupie | Harmonogram działań i odpowiedzialności |
+| 70–80 | Dobrowolne rozważanie lub analiza tekstu | Wniosek bez ujawniania życia prywatnego |
+| 80–90 | Informacja zwrotna i poprawki | Zaktualizowany plan |
+
+W sytuacjach szkolnych lub parafialnych należy dostosować czas, liczbę osób, dostępność i kwalifikacje prowadzącego. Jeżeli studium przypadku obejmuje zagadnienia medyczne, pedagogiczne lub prawne, katecheta nie udziela porad przekraczających jego kompetencje.
+
+### Pytania kontrolne 13–20
+
+13. Co łączy trzy opisane drogi formacji, a co odróżnia ich metody?
+14. Dlaczego wolontariusza należy przygotować również do rozpoznawania granic własnych uprawnień?
+15. Jak odróżnić etap Caritas od prostego rozliczenia wydatków?
+16. W jakiej sytuacji nie wolno czekać na zakończenie formalnej sekwencji etapów?
+17. Jak dostosować poziom języka bez infantylizowania uczestnika?
+18. Dlaczego wiek metrykalny nie może być jedynym kryterium grupowania?
+19. W jaki sposób w scenariuszu dziewięćdziesięciominutowym sprawdza się transfer wiedzy?
+20. Co należy uczynić, gdy fikcyjny przypadek wywoła u uczestnika silne emocje?
+
+### Zadanie kończące pierwszy przebieg
+
+Opracuj jedną kartę celu nadrzędnego i pięć kart celów szczegółowych, zgodnych z modelem rozdziału. Dołącz tabelę oceny, jeden fikcyjny przypadek oraz trzy alternatywne metody pracy. Dla każdej metody podaj mierzalny rezultat i granicę oceny. Osobno zaznacz, które twierdzenia pochodzą z Biblii, Katechizmu, nauczania papieskiego i Ksiąg Objawienia, a które są propozycją dydaktyczną autora.
