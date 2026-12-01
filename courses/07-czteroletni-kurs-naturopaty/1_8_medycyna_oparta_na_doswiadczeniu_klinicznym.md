@@ -375,3 +375,17 @@ Odnośnik YouTube jest wyszukiwaniem tematycznym; konkretne nagrania i aktualno�
 Odnośniki społecznościowe prowadzą do wyszukiwania; konkretne nagrania wymagają selekcji i weryfikacji.
 
 **Status:** pierwsza wersja 50 podrozdziałów; pogłębienie i recenzja otwarte.
+
+## Multimedialny warsztat uzupełniający
+
+[AHRQ Patient Safety — TeamSTEPPS: Using CUS and SBAR in Rural Community Clinic](https://www.youtube.com/watch?v=Gg05ho-Xrf8) — metadane i zgodność tematyczna sprawdzone 1 grudnia 2026 r.; pełnego odtworzenia nie testowano.
+
+**Zadanie:** Rozpisz komunikat SBAR oraz zidentyfikuj moment eskalacji obawy o bezpieczeństwo. Omów barierę językową.
+
+```mermaid
+flowchart TD
+ A[Obserwacja kliniczna] --> B[Opis sytuacji SBAR]
+ B --> C[Przekazanie obaw CUS]
+ C --> D[Potwierdzenie odbioru]
+ D --> E[Uzgodnienie dalszego działania]
+```
