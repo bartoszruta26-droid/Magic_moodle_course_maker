@@ -115,3 +115,56 @@ flowchart LR
  C --> D[Informacja zwrotna]
  D --> E[Poprawa]
 ```
+
+## 3. Przebieg dydaktyczny
+
+### Warsztaty i pytania kontrolne
+
+**Warsztat 1: Tożsamość konfesyjna.** Porównaj wyznanie wiary z opisem jego historii; wskaż różnicę celu i kryterium poprawności. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 1:** Jak wyjaśnić zagadnienie „Tożsamość konfesyjna” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 2: Wolność aktu wiary.** Opracuj odpowiedź na odmowę wypowiedzenia wyznania wiary podczas zadania poznawczego. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 2:** Jak wyjaśnić zagadnienie „Wolność aktu wiary” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 3: Dialog ekumeniczny.** Porównaj katolickie i luterańskie źródło o chrzcie, osobno zapisując zgodności i rozbieżności. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 3:** Jak wyjaśnić zagadnienie „Dialog ekumeniczny” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 4: Judaizm.** Przygotuj lekcję o Paschach, rozróżniając żydowski Pesach i chrześcijańską Wielkanoc. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 4:** Jak wyjaśnić zagadnienie „Judaizm” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 5: Islam.** Porównaj sposób przedstawiania Syna Bożego w chrześcijaństwie i islamie bez zacierania różnic. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 5:** Jak wyjaśnić zagadnienie „Islam” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 6: Religie azjatyckie.** Zbuduj słownik trzech terminów z podaniem tradycji i granic analogii. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 6:** Jak wyjaśnić zagadnienie „Religie azjatyckie” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 7: Ateizm i agnostycyzm.** Zaprojektuj dyskusję o źródłach norm moralnych bez wymagania deklaracji światopoglądowej. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 7:** Jak wyjaśnić zagadnienie „Ateizm i agnostycyzm” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 8: Hierarchia prawd.** Ułóż mapę zależności między nauką o Trójcy, wcieleniu i sakramentach. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 8:** Jak wyjaśnić zagadnienie „Hierarchia prawd” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 9: Język i stereotypy.** Popraw pięć stereotypowych zdań, zastępując je sprawdzalnymi opisami. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 9:** Jak wyjaśnić zagadnienie „Język i stereotypy” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 10: Wspólne działanie.** Zaprojektuj międzyreligijną akcję pomocy sąsiedzkiej z równym dostępem. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 10:** Jak wyjaśnić zagadnienie „Wspólne działanie” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 11: Granice uczestnictwa liturgicznego.** Oddziel zaproszenie na spotkanie edukacyjne od informacji o przyjmowaniu sakramentów. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 11:** Jak wyjaśnić zagadnienie „Granice uczestnictwa liturgicznego” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 12: Ocena wiedzy.** Przygotuj rubrykę oceny porównania dwóch stanowisk bez oceniania przekonań. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 12:** Jak wyjaśnić zagadnienie „Ocena wiedzy” i jakie ograniczenia ma jego zastosowanie?
+
