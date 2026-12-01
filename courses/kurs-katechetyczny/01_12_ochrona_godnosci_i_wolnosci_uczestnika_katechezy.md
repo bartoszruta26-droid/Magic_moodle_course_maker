@@ -189,6 +189,9 @@ Ochrona godności wymaga nie tylko deklaracji, lecz także procedur, szkoleń i 
 
 ### 13. Ochrona godności jako kryterium organizacyjne
 
+**Rozwinięcie specjalistyczne:** Ochronę godności należy przełożyć na konkretne wymagania organizacyjne. Formularz zapisu nie powinien zbierać informacji niezwiązanych z celem kursu. Regulamin powinien opisywać sposób oceniania i skarg, a materiały powinny być dostępne w formach odpowiadających potrzebom uczestników. Przed rozpoczęciem zajęć organizator wykonuje próbę ścieżki uczestnika: zapis, dostęp do lekcji, oddanie zadania, uzyskanie oceny i zgłoszenie problemu. Każda bariera wymaga wskazania osoby odpowiedzialnej za jej usunięcie.
+
+
 Godność uczestnika nie jest jedynie deklaracją w regulaminie. Przekłada się na sposób rekrutacji, dostępność sali, zakres zbieranych danych, procedurę skargi oraz praktykę oceniania. Organizator powinien przeanalizować te obszary przed rozpoczęciem zajęć. W przypadku dzieci konieczne jest uwzględnienie ich wieku, zdolności rozumienia oraz właściwych obowiązków ochronnych.
 
 | Obszar | Ryzyko | Środek ograniczający |
@@ -199,11 +202,17 @@ Godność uczestnika nie jest jedynie deklaracją w regulaminie. Przekłada się
 
 ### 14. Rozróżnienie poufności i tajemnicy
 
+**Rozwinięcie specjalistyczne:** Tajemnica sakramentalna ma odrębny status w prawie kanonicznym, m.in. kan. 983–984. Zwykła rozmowa katechetyczna nie staje się spowiedzią przez sam fakt prowadzenia jej w kościele. W dokumentacji ochronnej należy odróżnić informacje uzyskane podczas zajęć od sytuacji wymagających specjalistycznej analizy prawnej i kanonicznej. Prowadzący nie obiecuje bezwzględnej poufności zwykłego zgłoszenia zagrożenia. Nie należy samodzielnie rozstrzygać konfliktów norm dotyczących tajemnicy sakramentalnej.
+
+
 Poufność rozmowy pedagogicznej nie jest tożsama z sakramentalną tajemnicą spowiedzi. Katecheta nie powinien obiecywać bezwarunkowej tajemnicy informacji o zagrożeniu. Przed rozmową indywidualną wyjaśnia granice poufności odpowiednio do wieku uczestnika. W razie ujawnienia krzywdzenia dokumentuje fakty bez własnych rozpoznań klinicznych i stosuje obowiązujące procedury.
 
 **Przypadek:** Uczeń prosi o zachowanie tajemnicy przed ujawnieniem przemocy. Prowadzący odpowiada, że będzie chronił prywatność, lecz może potrzebować pomocy innych osób, aby zapewnić bezpieczeństwo. Nie przeprowadza samodzielnego śledztwa.
 
 ### 15. Zgoda na publikację wizerunku
+
+**Rozwinięcie specjalistyczne:** Publikacja zdjęcia z uroczystości religijnej może ujawniać nie tylko wizerunek, ale również informacje o przekonaniach. Administrator powinien osobno ocenić podstawę przetwarzania danych i zasady rozpowszechniania wizerunku. W Polsce znaczenie ma m.in. art. 81 ustawy o prawie autorskim, przy czym wyjątki od wymogu zezwolenia nie zwalniają automatycznie z pozostałych obowiązków. Bezpieczną alternatywą jest zdjęcie przedmiotów liturgicznych lub ujęcie uniemożliwiające identyfikację uczestników.
+
 
 Uczestnictwo w kursie nie jest automatycznie zgodą na publikację fotografii w internecie. Należy rozróżnić wykonanie zdjęcia, jego przechowywanie i udostępnienie. Właściwa podstawa prawna zależy od okoliczności, a w przypadku zgody musi ona odpowiadać wymaganiom dobrowolności i konkretności. Szczególnej ostrożności wymaga wizerunek dziecka w kontekście ujawniającym przekonania religijne.
 
@@ -215,9 +224,15 @@ Uczestnictwo w kursie nie jest automatycznie zgodą na publikację fotografii w 
 
 ### 16. Dostępność poznawcza
 
+**Rozwinięcie specjalistyczne:** Dostępność poznawcza wymaga sprawdzenia instrukcji z perspektywy odbiorcy. Polecenie powinno określać czynność, oczekiwany rezultat i kryterium oceny. W materiale o sakramentach warto objaśnić terminy przed użyciem ich w złożonej definicji. Osoba korzystająca z czytnika ekranu potrzebuje logicznej hierarchii nagłówków i opisów grafik. Test dostępności obejmuje rzeczywiste wykonanie zadania, a nie tylko obecność deklaracji zgodności.
+
+
 Dostępność nie ogranicza się do podjazdu lub napisów. Uczestnik może potrzebować krótszych poleceń, dodatkowego czasu, przewidywalnego planu zajęć albo alternatywnej formy odpowiedzi. Dostosowanie sposobu wykonania zadania nie musi oznaczać obniżenia wymagań merytorycznych. Wymaganie powinno dotyczyć kompetencji będącej celem lekcji, a nie przypadkowej sprawności technicznej.
 
 ### 17. Reakcja na upokorzenie w grupie
+
+**Rozwinięcie specjalistyczne:** Reakcja na upokorzenie powinna zatrzymać zachowanie bez odtwarzania przemocy w formie publicznego zawstydzenia sprawcy. Prowadzący nazywa naruszoną zasadę, zapewnia osobie pokrzywdzonej możliwość bezpiecznego wycofania się i ustala dalszy tryb. Nie wymaga natychmiastowego przebaczenia jako warunku zakończenia sprawy. Działania wychowawcze wobec sprawcy nie zastępują ochrony osoby pokrzywdzonej ani obowiązków zgłoszeniowych.
+
 
 Prowadzący zatrzymuje zachowanie naruszające godność bez publicznego diagnozowania sprawcy. Rozróżnia krytykę argumentu od ataku na osobę. Po zabezpieczeniu uczestnika ustala dalsze działania według regulaminu i procedur ochronnych. Nie wymusza pojednania ani publicznych przeprosin osoby pokrzywdzonej.
 
@@ -230,6 +245,9 @@ flowchart TD
 ```
 
 ### 18. Granice kontaktu cyfrowego
+
+**Rozwinięcie specjalistyczne:** W komunikacji cyfrowej warto ustalić służbowe godziny kontaktu, zasady korzystania z grup oraz sposób zgłaszania treści nieodpowiednich. Konto prowadzącego powinno mieć zabezpieczenie wieloskładnikowe, jeśli system je udostępnia. Zrzuty ekranu zawierające dane uczestników nie powinny być publikowane w otwartych kanałach. W razie naruszenia danych administrator ocenia obowiązki wynikające z art. 33–34 RODO; nie każde zdarzenie wymaga identycznego trybu zawiadomienia.
+
 
 Komunikacja z małoletnimi powinna odbywać się za pomocą zatwierdzonych kanałów i według zasad organizatora. Prywatne wiadomości o charakterze intymnym, znikające wiadomości oraz nieuzasadnione kontakty nocne zwiększają ryzyko naruszeń. Organizator powinien określić sposób archiwizacji służbowej korespondencji z uwzględnieniem ochrony danych.
 
