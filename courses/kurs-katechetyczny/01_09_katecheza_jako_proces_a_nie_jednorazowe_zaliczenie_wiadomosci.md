@@ -39,6 +39,11 @@ Sprawdzian rozpoznaje zakres opanowania określonych treści w konkretnym dniu, 
 
 ### 2. Rozwój stopniowy i powroty do materiału
 
+![Spirala uczenia się — Powroty do materiału zwiększają głębokość rozumienia zamiast powtarzać identyczny wykład.](assets/01_09_2_schemat.svg)
+
+*Interpretacja ilustracji:* Powroty do materiału zwiększają głębokość rozumienia zamiast powtarzać identyczny wykład.
+
+
 
 #### Schemat 2. Spirala uczenia się
 
@@ -178,6 +183,11 @@ Błędna odpowiedź jest okazją do sprawdzenia, co uczestnik rozumie i gdzie po
 
 ### 11. Rozróżnienie oceniania kształtującego i sumującego
 
+![Dwa rodzaje oceniania — Ocena kształtująca pomaga poprawić pracę przed oceną sumującą.](assets/01_09_11_schemat.svg)
+
+*Interpretacja ilustracji:* Ocena kształtująca pomaga poprawić pracę przed oceną sumującą.
+
+
 Ocena kształtująca wspiera dalszą naukę przez informację zwrotną w trakcie procesu, a ocena sumująca przedstawia osiągnięcie ustalonego standardu na końcu etapu. Obie mogą być przydatne, ale żadna nie orzeka o duchowym stanie człowieka. Ustalony wcześniej opis kryteriów i możliwość poprawienia błędów ograniczają dowolność oceniającego. W środowisku cyfrowym warto przewidzieć prywatną informację zwrotną i ścieżkę odwoławczą.
 
 **Zadanie ćwiczeniowe.** Skonstruuj rubrykę oceny pięciominutowego wyjaśnienia dogmatu: poprawność, źródło, spójność, zrozumiałość i szacunek dla odmiennego stanowiska.
@@ -193,6 +203,11 @@ Długotrwały rozwój można dokumentować zestawem wytworów: mapą pojęć, sc
 **Kryterium weryfikacji:** prowadzący ocenia poprawność rozpoznania pojęć, uzasadnienie wyboru i jakość pracy ze źródłem. Jeśli temat obejmuje prawo, zdrowie lub ochronę osób, uczestnik musi dodatkowo wskazać granicę odpowiedzialności katechety i właściwy sposób uzyskania specjalistycznej pomocy. W żadnym z tych zadań ocena nie zależy od ujawnienia praktyk religijnych uczestnika.
 
 ### 13. Formacja po sakramencie
+
+![Mistagogia — Formacja po sakramencie łączy doświadczenie liturgiczne z rozumieniem i praktyką.](assets/01_09_13_schemat.svg)
+
+*Interpretacja ilustracji:* Formacja po sakramencie łączy doświadczenie liturgiczne z rozumieniem i praktyką.
+
 
 
 #### Tabela. Przebieg po sakramencie
