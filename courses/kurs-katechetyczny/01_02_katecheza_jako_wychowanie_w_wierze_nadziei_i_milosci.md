@@ -411,6 +411,10 @@ Macierz Księgi IVa łączy cnoty z darami i charyzmatami. Nie należy utożsami
 
 ### 44.1. Pełna macierz siedmiu poziomów symbolicznych
 
+![Siedem cnót, sakramentów, znaków, darów i charyzmatów od korony do korzenia](assets/01_02_macierz_siedmiu_cnot.svg)
+
+*Rycina 1. Macierz formacyjna według Księgi IVa, kan. 82.*
+
 Kan. 82 Księgi IVa zestawia przedmioty rzeczowe i kultowe z cnotami, darami, charyzmatami oraz odniesieniami sakramentalnymi. Poniżej zachowano kolejność cnót od Pobożności do Nadziei, czyli od korzenia do korony, odwrotnie do kierunku tabeli źródłowej.
 
 | Poziom | Cnota | Sakrament | Przedmiot rzeczowy | Przedmiot kultowy | Dar | Charyzmat |
