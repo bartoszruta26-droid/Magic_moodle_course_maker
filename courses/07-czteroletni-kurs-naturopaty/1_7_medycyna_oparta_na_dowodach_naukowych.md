@@ -139,4 +139,44 @@ Badania prognostyczne wymagają określenia momentu rozpoczęcia obserwacji, wyn
 Zmiana biomarkera może być użyteczna, lecz nie zawsze przewiduje zmianę śmiertelności, funkcjonowania lub jakości życia. W badaniach urządzeń należy odróżniać pomiar parametrów fizycznych od korzyści klinicznej. Przykładowo zmiana przewodnictwa skóry po relaksacji nie dowodzi leczenia choroby narządowej. Student identyfikuje wynik zastępczy, mechanizm hipotetyczny oraz brakujące dane kliniczne.
 
 
+## 1.7.19. Analiza zgodna z przydziałem i analiza według protokołu
+
+Analiza intention-to-treat zachowuje uczestników w grupach, do których zostali przydzieleni, i pomaga zachować korzyści randomizacji. Nie rozwiązuje automatycznie problemu brakujących danych. Analiza per-protocol może odpowiadać na inne pytanie, lecz selekcja osób przestrzegających protokołu może wprowadzić błąd. Interpretacja wymaga zrozumienia badanego efektu, przyczyn odstępstw oraz metod postępowania z brakami.
+
+## 1.7.20. Wielokrotne porównania
+
+Przy 20 niezależnych testach prawdziwych hipotez zerowych na poziomie 0,05 prawdopodobieństwo co najmniej jednego wyniku fałszywie dodatniego wynosi 1 − 0,95^20, około 64%. Dlatego należy odróżniać uprzednio określony wynik główny od analiz eksploracyjnych. Korekty wielokrotności, hierarchiczne testowanie i rejestracja protokołu pomagają ograniczać błędne wnioski.
+
+## 1.7.21. Moc badania i wielkość próby
+
+Moc statystyczna oznacza prawdopodobieństwo odrzucenia hipotezy zerowej przy określonej alternatywie. Zależy od wielkości efektu, zmienności, liczebności i poziomu istotności. Małe badanie może nie wykryć ważnej różnicy. Brak istotności statystycznej nie jest dowodem równoważności. Badania równoważności i nie mniejszej skuteczności wymagają uprzednio uzasadnionych marginesów i odpowiedniego projektu.
+
+## 1.7.22. Heterogeniczność metaanalizy
+
+Różnice między badaniami mogą dotyczyć populacji, dawki, wykonawcy, czasu obserwacji i sposobu pomiaru. I² opisuje względny udział heterogeniczności w obserwowanej zmienności oszacowań, lecz nie mierzy bezpośrednio klinicznej wielkości różnic. Model efektów losowych nie usuwa problemu nieporównywalnych badań. Przedział predykcji, jeśli jego obliczenie jest uzasadnione, może pomóc zrozumieć rozrzut efektów w przyszłych podobnych badaniach.
+
+## 1.7.23. Selektywne raportowanie i rejestracja badań
+
+Porównanie publikacji z protokołem pozwala wykrywać zmianę wyniku głównego, pomijanie szkód i wybiórcze przedstawianie punktów czasowych. Rejestracja badania nie gwarantuje jego jakości, ale zwiększa przejrzystość. Warto sprawdzić datę rejestracji, plan analizy oraz dostępność wyników nieopublikowanych.
+
+| Sygnał | Pytanie kontrolne |
+|---|---|
+| Zmieniony wynik główny | Czy zmiana została uzasadniona przed analizą? |
+| Brak danych o szkodach | Czy szkody były systematycznie zbierane? |
+| Liczne podgrupy | Czy testowano interakcję i określono hipotezę wcześniej? |
+
+## 1.7.24. Ocena dowodów o działaniach niepożądanych
+
+Rzadkie szkody mogą nie zostać wykryte w krótkich badaniach randomizowanych. Rejestry, badania obserwacyjne i nadzór po wprowadzeniu produktu do obrotu dostarczają uzupełniających informacji. Zgłoszenie spontaniczne stanowi sygnał, a nie automatyczny dowód przyczynowości. Brak zgłoszeń nie dowodzi bezpieczeństwa, zwłaszcza gdy system zgłaszania jest niepełny.
+
+```mermaid
+flowchart TD
+ A[Sygnał bezpieczeństwa] --> B[Ocena ciężkości i pilności]
+ B --> C[Dokumentacja ekspozycji]
+ C --> D[Ocena alternatywnych przyczyn]
+ D --> E[Właściwe zgłoszenie]
+ E --> F[Analiza zbiorcza i aktualizacja wiedzy]
+```
+
+
 **Status:** rozpoczęto opracowanie; materiał wymaga rozbudowy i recenzji.
