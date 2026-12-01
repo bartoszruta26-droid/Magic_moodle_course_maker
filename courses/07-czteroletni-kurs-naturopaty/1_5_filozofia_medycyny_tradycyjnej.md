@@ -431,6 +431,150 @@ Osoby ciężko chore, dzieci, osoby z ograniczoną zdolnością podejmowania dec
 Uczestnicy analizują fikcyjny projekt stosowania nieznanego wyciągu roślinnego u osób przyjmujących liczne leki. Ocena obejmuje jakość produktu, dane przedkliniczne, zasadność badań, plan nadzoru i warunki zgody. Jeżeli dane bezpieczeństwa są niewystarczające, należy odmówić zgody na proponowany projekt, zamiast organizować nieformalne próby.
 
 
+
+## 1.5.45. Dialog pomiędzy lekarzem, naturopatą i praktykiem tradycyjnym
+
+Komunikacja interdyscyplinarna wymaga wspólnego języka opisu problemu, jawnego zakresu odpowiedzialności i możliwości rozpoznania sytuacji przekraczającej kompetencje uczestnika. Wzajemny szacunek nie oznacza zrównania wszystkich twierdzeń co do trafności naukowej. Lekarz może wyjaśniać wymagania diagnostyczne, farmaceuta weryfikować interakcje, badacz rekonstruować historię praktyki, a osoba wspierająca edukację ułatwiać realizację uzgodnionego planu.
+
+### Struktura przekazania informacji
+
+| Element | Przykład |
+|---|---|
+| Sytuacja | Pacjent korzysta z nieznanego preparatu |
+| Tło | Przyjmuje leki na chorobę przewlekłą |
+| Obserwacja | Dostępna etykieta, dawka deklarowana i czas używania |
+| Potrzeba | Ocena interakcji przez właściwego specjalistę |
+
+Należy rozróżniać obserwację od diagnozy, a preferencje pacjenta od rekomendacji prowadzącego. Informacje zdrowotne przekazuje się wyłącznie na właściwej podstawie i w niezbędnym zakresie.
+
+## 1.5.46. Błędy poznawcze w ocenie tradycyjnych metod
+
+Atrakcyjność dawnych opowieści, autorytet mistrza i zgodność z wartościami badacza mogą wpływać na ocenę dowodów. Błąd potwierdzenia polega na selektywnym dostrzeganiu danych zgodnych z przekonaniem. Błąd przeżywalności pomija osoby, które nie odniosły korzyści lub doznały szkód. Błąd naturalistyczny w tym kontekście polega na nieuprawnionym wnioskowaniu, że produkt pochodzenia naturalnego jest bezpieczny.
+
+### Techniki ograniczania błędów
+
+Przed lekturą wyników należy ustalić, jakie dane mogłyby obalić hipotezę. Warto porównać doniesienia pozytywne z raportami niepowodzeń, rozdzielać opis mechanizmu od wyniku klinicznego i analizować konflikty interesów. Dwie przeciwne skrajności — romantyzowanie tradycji i odrzucanie jej wyłącznie ze względu na pochodzenie — mogą utrudniać rzetelną ocenę.
+
+## 1.5.47. Wielowymiarowa ocena bezpieczeństwa praktyki
+
+Bezpieczeństwo obejmuje zagrożenia biologiczne, chemiczne, mechaniczne, psychologiczne, społeczne i organizacyjne. Ryzyko pośrednie może być większe niż bezpośrednia toksyczność produktu, jeżeli jego stosowanie prowadzi do opóźnienia rozpoznania ciężkiej choroby.
+
+```mermaid
+flowchart TD
+ A[Praktyka tradycyjna] --> B[Identyfikacja składników i procedur]
+ B --> C[Ocena ryzyka bezpośredniego]
+ C --> D[Ocena ryzyka opóźnienia leczenia]
+ D --> E[Ocena dowodów i kompetencji]
+ E --> F{Bilans dopuszczalny?}
+ F -->|Nie| G[Odstąpienie lub skierowanie]
+ F -->|Tak| H[Dobrowolne zastosowanie tylko w odpowiednim zakresie]
+ H --> I[Monitorowanie i dokumentacja]
+```
+
+W dokumentacji należy odnotować zgłaszane objawy, przebieg zdarzeń i źródło danych. Nie należy przypisywać preparatowi działania wyłącznie na podstawie następstwa czasowego. Podejrzenie ciężkiej reakcji lub nowego objawu alarmowego wymaga właściwej pomocy medycznej.
+
+## 1.5.48. Zintegrowane studia przypadków tradycji medycznych
+
+### Przypadek A. Preparat o niepewnej identyfikacji
+
+Rodzina przynosi wysuszony surowiec oznaczony nazwą ludową. Osoba przyjmująca leki przeciwkrzepliwe chce rozpocząć kurację. Student identyfikuje brak pewności co do gatunku i składu, odstępuje od rekomendowania preparatu oraz proponuje konsultację z farmaceutą lub lekarzem. Nie wykonuje prób smakowych ani dawek testowych.
+
+### Przypadek B. Akupunktura i ciężka choroba
+
+Osoba ze świeżo rozpoznanym nowotworem rozważa zastąpienie leczenia akupunkturą. Student oddziela ewentualne wspomaganie niektórych objawów od wpływu na guz i wyjaśnia ryzyko opóźnienia leczenia onkologicznego. Respektuje autonomię, ale nie ukrywa informacji o dostępnej pomocy.
+
+### Przypadek C. Zwyczaj religijny i ostry stan
+
+Bliscy proszą o przeprowadzenie ceremonii u osoby z zaburzeniami świadomości. Priorytetem jest pilna pomoc medyczna. Ceremonia może zostać rozważona później, z uwzględnieniem woli osoby i bezpieczeństwa. Relacja rodzinna nie daje nieograniczonego prawa do decydowania za pacjenta.
+
+### Przypadek D. Etnografia i zgoda społeczności
+
+Badacz uzyskał opis obrzędu z lokalnej społeczności, ale nie ma zgody na publiczne rozpowszechnianie szczegółów. Student proponuje opracowanie zagadnienia bez ujawniania treści poufnych i ponowną konsultację zasad udostępniania. Wartość akademicka publikacji nie znosi praw rozmówców.
+
+### Przypadek E. Produkt o tradycyjnej rejestracji
+
+Sprzedawca twierdzi, że tradycyjna rejestracja dowodzi skuteczności w leczeniu każdej choroby. Student sprawdza kategorię produktu i dozwolone wskazania. Wyjaśnia różnicę między dopuszczeniem produktu na określonych zasadach a wynikami badań klinicznych dotyczących innych zastosowań.
+
+### Macierz oceny przypadków
+
+| Przypadek | Kluczowa kompetencja | Błąd krytyczny |
+|---|---|---|
+| A | Identyfikacja surowca i interakcji | Zalecenie nieznanego preparatu |
+| B | Rozróżnienie wsparcia i leczenia | Zachęcanie do zaniechania onkologii |
+| C | Pierwszeństwo bezpieczeństwa | Opóźnienie pilnej pomocy |
+| D | Etyka badań | Publikacja bez wymaganej zgody |
+| E | Interpretacja regulacji | Fałszywa obietnica skuteczności |
+
+## 1.5.49. Seminarium porównawcze tradycji medycznych świata
+
+Przedmiotem seminarium jest porównanie sposobów powstawania, przekazywania i weryfikacji wiedzy. Nie należy układać rankingu kultur według stopnia „naturalności”, ale oceniać konkretne twierdzenia odpowiednimi metodami.
+
+| Oś porównania | Pytanie |
+|---|---|
+| Historia | Kiedy i w jakich warunkach powstała praktyka? |
+| Antropologia | Jak rozumiano cierpienie, opiekę i wspólnotę? |
+| Materiał | Jaki surowiec, narzędzie lub zabieg wykorzystywano? |
+| Bezpieczeństwo | Jakie były i są możliwe szkody? |
+| Dowody | Jakie wyniki kliniczne można zweryfikować? |
+| Etyka | Czy zachowano zgodę i prawa społeczności? |
+| Współczesna rola | Czy praktyka może stanowić bezpieczne uzupełnienie opieki? |
+
+Zadanie zespołowe obejmuje przygotowanie trzech kart tradycji z różnych regionów, bibliografii oraz jawnego wykazu niepewności. Za pozytywny wynik uznaje się rzetelność i zdolność korekty własnych założeń, nie potwierdzenie z góry przyjętej tezy.
+
+## 1.5.50. Egzamin i walidacja kompetencji
+
+### Część pisemna: 30 pytań
+
+1. Zdefiniuj medycynę tradycyjną w ujęciu historycznym i społecznym.
+2. Rozróżnij przekaz ustny od świadectwa klinicznego.
+3. Wyjaśnij krytykę zewnętrzną źródła.
+4. Wyjaśnij krytykę wewnętrzną źródła.
+5. Rozróżnij perspektywę emiczną i etyczną.
+6. Omów ograniczenia modeli humoralnych.
+7. Wyjaśnij, dlaczego qi nie może być automatycznie utożsamiane z energią fizyczną.
+8. Omów rolę pojęć dosz w ajurwedzie.
+9. Wyjaśnij znaczenie identyfikacji gatunku.
+10. Wskaż trzy źródła zanieczyszczeń surowca.
+11. Rozróżnij napar i ekstrakt standaryzowany.
+12. Omów rolę farmakokinetyki.
+13. Wyjaśnij różnicę między aktywnością w modelu laboratoryjnym a skutecznością kliniczną.
+14. Omów zagrożenia wieloskładnikowych produktów.
+15. Wyjaśnij, czym różnią się tradycje rdzennych społeczności świata.
+16. Zdefiniuj zawłaszczenie wiedzy tradycyjnej.
+17. Opisz zasady uzyskiwania zgody na dokumentowanie przekazu.
+18. Wyjaśnij historyczną rolę ceremonii religijnych w opiece.
+19. Omów wolność sumienia pacjenta.
+20. Wyjaśnij ryzyko pośrednie.
+21. Rozróżnij tradycyjną rejestrację produktu i dowód kliniczny.
+22. Omów podstawy krytyki reklamy leczniczej.
+23. Wyjaśnij różnicę między badaniami jakościowymi a ilościowymi.
+24. Omów błąd potwierdzenia.
+25. Omów błąd przeżywalności.
+26. Przygotuj kartę etnobotaniczną.
+27. Zaproponuj strukturę rozmowy o stosowanych preparatach.
+28. Rozpoznaj ograniczenia kompetencji zawodowych.
+29. Omów ochronę małoletnich i kobiet ciężarnych.
+30. Zaproponuj kryteria rezygnacji z niebezpiecznej praktyki.
+
+### Stacje praktyczne
+
+| Stacja | Symulowane zadanie | Kryterium krytyczne |
+|---|---|---|
+| A | Analiza dwóch przekładów źródła | Brak utożsamiania terminów historycznych z diagnozą |
+| B | Ocena nieznanego produktu roślinnego | Brak zalecania spożycia |
+| C | Rozmowa o zastępowaniu leczenia | Jasne przedstawienie ryzyka |
+| D | Etyka publikacji wywiadu | Poszanowanie zgody i poufności |
+| E | Dobrowolne wsparcie duchowe | Prawo odmowy |
+| F | Ocena reklamy tradycyjnej metody | Rozdzielenie deklaracji i dowodów |
+
+Proponowana punktacja: 30 pytań pisemnych po 2 pkt (maksimum 60), sześć stacji po 10 pkt (maksimum 60). Próg zaliczenia każdej części: 70%, z obowiązkowym poprawnym rozpoznaniem sytuacji alarmowych. Jest to autorski projekt oceniania, wymagający walidacji dydaktycznej; kurs nie nadaje uprawnień do zawodów regulowanych.
+
+### Zakończenie merytoryczne rozdziału
+
+Szacunek dla tradycji wymaga wiernej rekonstrukcji jej historii i znaczenia. Szacunek dla człowieka wymaga równocześnie rzetelnej oceny korzyści, szkód, dostępnych alternatyw i granic kompetencji. Prawda chroni przed nieuzasadnionymi obietnicami, piękno przed odczłowieczeniem opieki, sprawiedliwość przed wykorzystywaniem potrzebujących, a pokój i miłość bliźniego prowadzą do troski wolnej od przymusu. Przed zamknięciem redakcyjnym należy przeprowadzić pogłębioną kwerendę piśmiennictwa, kontrolę odnośników, analizę licencji oraz audyt spójności.
+
+
+
 ## Materiały zewnętrzne
 
 | Sekcje | Źródło | Cel dydaktyczny |
