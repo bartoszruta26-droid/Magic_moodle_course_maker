@@ -814,3 +814,159 @@ Jakie bariery utrudniają dostęp do położnej?
 ### Bezpieczeństwo
 
 Obfite krwawienie lub duszność wymagają pilnej pomocy.
+
+## 1.11.31. Profilaktyka sercowo-naczyniowa
+
+### Podstawy
+
+Ryzyko zależy m.in. od wieku, ciśnienia, lipidów, palenia i cukrzycy.
+
+### Interpretacja
+
+Ocena ryzyka wymaga narzędzia zwalidowanego dla populacji.
+
+### Studium przypadku
+
+Osoba z obciążeniem rodzinnym prosi o suplement zamiast leczenia; skieruj do lekarza.
+
+### Warsztat
+
+Przygotuj dziennik pomiarów ciśnienia zgodnie z instrukcją urządzenia.
+
+### Pytanie kontrolne
+
+Dlaczego pojedynczy pomiar nie rozpoznaje nadciśnienia?
+
+### Bezpieczeństwo
+
+Ból w klatce z dusznością wymaga pilnej pomocy.
+
+## 1.11.32. Profilaktyka metaboliczna
+
+### Podstawy
+
+Ryzyko cukrzycy typu 2 zależy od wielu czynników biologicznych i środowiskowych.
+
+### Interpretacja
+
+Masa ciała nie jest jedynym wskaźnikiem ryzyka.
+
+### Studium przypadku
+
+Pacjent zgłasza pragnienie i częste oddawanie moczu; potrzebuje diagnostyki.
+
+### Warsztat
+
+Opracuj realistyczny plan zmiany nawyków.
+
+### Pytanie kontrolne
+
+Jak odróżnić badanie przesiewowe od diagnostycznego?
+
+### Bezpieczeństwo
+
+Nie zastępuj insuliny preparatami roślinnymi.
+
+## 1.11.33. Profilaktyka onkologiczna
+
+### Podstawy
+
+Badania przesiewowe dotyczą określonych grup i mają zarówno korzyści, jak i ograniczenia.
+
+### Interpretacja
+
+Objawy alarmowe wymagają diagnostyki niezależnie od harmonogramu przesiewu.
+
+### Studium przypadku
+
+Osoba zauważa krew w stolcu mimo wcześniejszego prawidłowego badania; skieruj do lekarza.
+
+### Warsztat
+
+Przygotuj pytania o kwalifikację do programu przesiewowego.
+
+### Pytanie kontrolne
+
+Czym jest wynik fałszywie dodatni?
+
+### Bezpieczeństwo
+
+Nie obiecuj zapobiegania nowotworom przez detoks.
+
+## 1.11.34. Zdrowie jamy ustnej
+
+### Podstawy
+
+Higiena, fluor i ograniczanie częstych ekspozycji na cukry wspierają profilaktykę próchnicy.
+
+### Interpretacja
+
+Ból zęba wymaga ustalenia przyczyny stomatologicznej.
+
+### Studium przypadku
+
+Dziecko ma obrzęk twarzy i gorączkę; potrzebuje pilnej oceny.
+
+### Warsztat
+
+Zaplanuj rutynę higieny dostosowaną do wieku.
+
+### Pytanie kontrolne
+
+Dlaczego płukanka nie zastępuje szczotkowania?
+
+### Bezpieczeństwo
+
+Nie przykładaj drażniących olejków do błon śluzowych.
+
+## 1.11.35. Zdrowie zawodowe
+
+### Podstawy
+
+Narażenia zawodowe obejmują czynniki fizyczne, chemiczne, biologiczne i psychospołeczne.
+
+### Interpretacja
+
+Hierarchia kontroli preferuje eliminację zagrożenia przed ochroną osobistą.
+
+### Studium przypadku
+
+Pracownik zgłasza kaszel nasilający się w pracy; skieruj do medycyny pracy.
+
+### Warsztat
+
+Sporządź mapę ekspozycji w fikcyjnym zakładzie.
+
+### Pytanie kontrolne
+
+Czym różni się zagrożenie od ryzyka?
+
+### Bezpieczeństwo
+
+Nie potwierdzaj choroby zawodowej bez właściwej procedury.
+
+## 1.11.36. Zdrowie szkoły i społeczności
+
+### Podstawy
+
+Warunki nauki, dostępność sanitariatów i relacje rówieśnicze wpływają na dobrostan.
+
+### Interpretacja
+
+Interwencje szkolne powinny uwzględniać głos dzieci i dostępność.
+
+### Studium przypadku
+
+Uczeń unika szkoły z powodu nękania; uruchom bezpieczne wsparcie dorosłych.
+
+### Warsztat
+
+Zaprojektuj anonimową ocenę barier szkolnych.
+
+### Pytanie kontrolne
+
+Jak uniknąć stygmatyzacji uczniów?
+
+### Bezpieczeństwo
+
+Nie ujawniaj danych zdrowotnych bez podstawy prawnej.
