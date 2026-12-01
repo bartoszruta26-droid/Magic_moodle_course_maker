@@ -281,6 +281,31 @@ Materiały do samodzielnej kwerendy:
 Zadanie: wybrać nagranie z rozpoznawalnym autorem, porównać jego treść z dokumentem instytucjonalnym, wskazać trzy obserwowalne kompetencje oraz jedno ograniczenie demonstracji. Odnośniki społecznościowe prowadzą do wyszukiwania; nie potwierdzono konkretnych nagrań ani ich licencji.
 
 
+## 1.8.41. Doświadczenie zespołowe i pamięć organizacyjna
+
+Wiedza zespołu nie jest prostą sumą wiedzy jego członków. Obejmuje również znajomość zakresu odpowiedzialności, kanałów komunikacji i sposobów reagowania na nieoczekiwane sytuacje. Przekazywanie dyżuru powinno wskazywać zadania niezakończone, istotne zmiany stanu oraz osobę odpowiedzialną za dalsze działanie. Pamięć organizacyjna wymaga aktualizowanych procedur, a nie wyłącznie ustnych przekazów.
+
+## 1.8.42. Standaryzacja i indywidualizacja
+
+Procedura ogranicza nieuzasadnioną zmienność, lecz nie zastępuje oceny sytuacji. Odstępstwo od procedury powinno mieć uzasadnienie, mieścić się w kompetencjach wykonawcy i zostać udokumentowane. W programie aktywności fizycznej można dostosować tempo do możliwości uczestnika, ale nie pomijać zasad bezpieczeństwa. Właściwa standaryzacja dotyczy przede wszystkim kryteriów kwalifikacji, pomiaru, monitorowania i eskalacji.
+
+## 1.8.43. Doskonalenie jakości metodą PDSA
+
+Cykl planowania, wykonania, badania wyniku i korekty służy testowaniu zmian organizacyjnych na ograniczoną skalę. Przykładem jest poprawa kompletności informacji o stosowanych preparatach. Należy zdefiniować wskaźnik procesu, wynik oraz potencjalne skutki uboczne zmiany, takie jak wydłużenie wizyty.
+
+```mermaid
+flowchart LR
+ A[Plan zmiany] --> B[Mały test]
+ B --> C[Analiza danych]
+ C --> D[Korekta lub wdrożenie]
+ D --> A
+```
+
+## 1.8.44. Kompetencje cyfrowe i sztuczna inteligencja
+
+System informatyczny może wspierać dokumentowanie obserwacji i wyszukiwanie literatury, lecz jego odpowiedzi mogą zawierać błędy. Wygenerowane twierdzenia wymagają sprawdzenia w źródłach. Dane pacjentów nie powinny trafiać do nieautoryzowanych usług. Odpowiedzialność za decyzję pozostaje po stronie właściwie uprawnionego człowieka.
+
+
 ## Materiały dydaktyczne
 
 - [AHRQ Patient Safety Network](https://psnet.ahrq.gov/) — bezpieczeństwo i analiza zdarzeń.
