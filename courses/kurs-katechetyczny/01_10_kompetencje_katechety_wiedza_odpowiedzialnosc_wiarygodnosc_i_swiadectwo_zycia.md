@@ -170,6 +170,9 @@ Katecheta dostosowuje strukturę i język do sytuacji osób uczących się bez u
 
 ### 13. Słuchanie jako umiejętność profesjonalna
 
+**Analiza praktyczna:** Słuchanie profesjonalne obejmuje parafrazę, pytanie otwarte i sprawdzenie rozumienia. Nie oznacza akceptacji każdego twierdzenia. W rozmowie o sporze doktrynalnym prowadzący najpierw ustala, czego dotyczy pytanie, a następnie wskazuje właściwe źródło. Unika odpowiadania na argument, którego rozmówca nie sformułował.
+
+
 #### Tabela. Zasady informacji zwrotnej
 
 | Praktyka | Przykład właściwy | Przykład błędny |
@@ -184,6 +187,9 @@ Uważne słuchanie obejmuje pozostawienie przestrzeni na wypowiedź, podsumowani
 **Praktyczne zadanie katechety.** W parach przeprowadź pięciominutową rozmowę, w której prowadzący może jedynie parafrazować, zadawać neutralne pytania i proponować źródło.
 
 ### 14. Komunikacja bez manipulacji
+
+**Analiza praktyczna:** Manipulacja może polegać na ukrywaniu rzeczywistego celu zadania, wywoływaniu nieproporcjonalnego lęku lub wykorzystywaniu zależności. Perswazja pozostaje uczciwa, gdy przesłanki są jawne i uczestnik może je zakwestionować. Katecheta odróżnia konsekwencje doktrynalne od osobistych gróźb i sankcji organizacyjnych.
+
 
 #### Tabela. Kompetencje komunikacyjne
 
@@ -205,6 +211,9 @@ Nauczanie religijne jest wyraźnie konfesyjne, ale musi respektować godność i
 
 ### 15. Uczciwość epistemiczna i umiejętność korekty
 
+**Analiza praktyczna:** Korekta błędu powinna wskazywać pierwotne twierdzenie, poprawioną informację i źródło. W kursie elektronicznym warto prowadzić historię zmian, aby uczestnik wiedział, które materiały zaktualizowano. Przy błędzie dotyczącym bezpieczeństwa należy również ustalić, czy wcześniejsza informacja spowodowała ryzyko wymagające reakcji.
+
+
 #### Studium 1. Nauczyciel podaje fałszywy cytat
 
 **Sytuacja.** Uczestnik wskazuje źródło pierwotne, które nie potwierdza cytatu. Właściwe działanie obejmuje weryfikację, publiczną erratę materiału i wyjaśnienie różnicy, bez uciszania pytającego.
@@ -219,17 +228,26 @@ Wiarygodność nauczyciela rośnie, gdy potrafi on powiedzieć, jak ustalił dan
 
 ### 16. Świadectwo życia i granice oceniania osoby
 
+**Analiza praktyczna:** Świadectwo życia może wzmacniać wiarygodność, ale nie daje podstaw do oceniania całej osoby na podstawie pojedynczego zachowania. W procedurze zawodowej analizuje się konkretne działania i obowiązki. Należy odróżnić odpowiedzialność za naruszenie od spekulacji o wewnętrznym stanie duchowym.
+
+
 W tradycji katechetycznej ważna jest spójność między słowami a działaniem. Nie oznacza to bezbłędności prowadzącego ani jego prawa do osądzania prywatnego życia uczestników. Wiarygodność moralna przejawia się w uczciwości, dotrzymywaniu zobowiązań, gotowości do przeprosin i ochronie słabszych. Prawdziwe świadectwo nie jest występem mającym wymusić wdzięczność lub posłuszeństwo.
 
 **Praktyczne zadanie katechety.** Opisz sytuację, w której katecheta źle potraktował ucznia. Zaproponuj właściwe przyznanie błędu, naprawę szkody i zmianę procedury.
 
 ### 17. Poufność i ochrona danych
 
+**Analiza praktyczna:** Poufność wymaga ustalenia celu przetwarzania danych, zakresu dostępu i okresu przechowywania. Informacje o przekonaniach religijnych mogą podlegać szczególnej ochronie na podstawie art. 9 RODO. Prowadzący nie zapisuje prywatnych wyznań w dzienniku ocen, jeśli nie istnieje właściwa podstawa i konieczność.
+
+
 Prowadzący bywa powiernikiem wrażliwych informacji o rodzinie, zdrowiu i przekonaniach. Powinien znać podstawowe zasady minimalizacji danych, kontroli dostępu i retencji. Nie należy zbierać intymnych wyznań wyłącznie w celu oceniania lub marketingu programu. Granice poufności muszą być wyjaśnione z wyprzedzeniem, szczególnie gdy ujawniane są zagrożenia dla dzieci lub innych osób.
 
 **Praktyczne zadanie katechety.** Zbadaj formularz zapisu na kurs: które pola są niezbędne, a które można usunąć? Zapisz sposób informowania o wykorzystaniu danych.
 
 ### 18. Ochrona małoletnich i osób zależnych
+
+**Analiza praktyczna:** Ochrona małoletnich wymaga znajomości procedur przed wystąpieniem zdarzenia. Katecheta powinien umieć rozpoznać sygnał zagrożenia, wysłuchać bez sugestywnych pytań i przekazać sprawę właściwym osobom lub organom. Nie prowadzi własnego dochodzenia ani nie uzależnia zgłoszenia od zgody domniemanego sprawcy.
+
 
 ![Ochrona uczestnika — Katecheta reaguje na zagrożenie i nie zastępuje właściwych organów.](assets/01_10_18_schemat.svg)
 
