@@ -900,3 +900,20 @@ Zadanie badawcze: uczestnik wybiera jeden etap, odnajduje oryginalną audiencję
 ### 48.2. Kontrola jakości
 
 Odnaleziono dziesięć konkretnych materiałów tekstowych. Nie potwierdzono nowych nagrań audiowizualnych w tym przebiegu. Nie należy traktować liczby odsyłaczy tekstowych jako realizacji wymogu dziesięciu filmów. Wcześniejsza nota jednostki 46 o ponownym odczycie CT wymaga niezależnego potwierdzenia; obecne wyszukiwanie zwróciło bezpośrednio fragment CT 5, a nie pełny zakres 1–23.
+
+## 49. Nagrania audiowizualne — analiza porównawcza
+
+Wyszukiwanie 1 grudnia 2026 r. zwróciło dwa konkretne nagrania z potwierdzonymi metadanymi tytułu, kanału i daty. Nie przeprowadzono odsłuchu ani kontroli napisów, czasu trwania i licencji.
+
+| Nagranie | Kanał i data | Zadanie |
+|---|---|---|
+| [Tajemnica Chrystusa w katechezach Jana Pawła II: Sędzia żywych i umarłych](https://www.youtube.com/watch?v=uL-NbzzCQHI) | Vatican News – Polski, 8.07.2023 | Powiąż przekaz z Dz 10,42 i Mt 25,31–46; rozróżnij sąd Chrystusa od ludzkiej oceny moralnej |
+| [Why Did Jesus Ascend to Heaven?](https://www.youtube.com/watch?v=ktH4PnwWnZ0) | Bishop Robert Barron, 20.05.2023 | Porównaj interpretację wniebowstąpienia z Dz 1,6–11 i KKK 659–667 |
+
+### 49.1. Arkusz pracy
+
+Uczestnik zapisuje trzy twierdzenia z wybranego nagrania, czas ich wystąpienia, odniesienie źródłowe oraz własne pytanie. Rozdziela wypowiedź papieską od komentarza redakcyjnego lub kaznodziejskiego. W nagraniu obcojęzycznym sprawdza poprawność tłumaczenia kluczowych terminów. Zadanie można wykonać na podstawie równoważnego tekstu źródłowego, gdy nagranie jest niedostępne.
+
+### 49.2. Kryterium publikacji
+
+Potwierdzenie metadanych nie oznacza recenzji pełnej treści. Nagrania pozostają materiałami uzupełniającymi do kontroli przez prowadzącego. Nie pobrano ani nie skopiowano plików wideo. Wymóg liczbowy nagrań nie jest jeszcze spełniony.
