@@ -42,6 +42,31 @@ Praktyka celowa wymaga konkretnego celu, zadania dostosowanego do poziomu umiej�
 | Bezpieczeństwo | Rozpoznanie potrzeby eskalacji |
 | Refleksja | Wskazanie błędu i sposobu korekty |
 
+## 1.8.6. Kalibracja osądu klinicznego
+
+Kalibracja oznacza zgodność deklarowanej pewności z częstością poprawnych ocen. Jeżeli w stu niezależnych zadaniach szkoleniowych uczestnik deklaruje pewność 80%, oczekuje się około 80 poprawnych odpowiedzi przy dobrej kalibracji. Trafność i kalibracja są odrębnymi cechami. Należy rejestrować przewidywania przed poznaniem wyniku, aby ograniczyć retrospektywne przekonanie, że wynik był oczywisty.
+
+## 1.8.7. Błąd zakotwiczenia i przedwczesne zamknięcie
+
+Pierwsza hipoteza może nadmiernie wpływać na interpretację kolejnych danych. Przykładowo przypisanie duszności stresowi może opóźnić rozpoznanie choroby somatycznej. Uczestnik powinien rozpoznawać niezgodność nowych obserwacji z wcześniejszym wyjaśnieniem i kierować osobę do właściwej oceny, zamiast samodzielnie rozstrzygać etiologię.
+
+## 1.8.8. Błąd dostępności i reprezentatywności
+
+Łatwo przywoływane przypadki mogą wydawać się częstsze niż są w rzeczywistości. Podobieństwo do stereotypowego obrazu choroby nie zastępuje uwzględnienia częstości wyjściowej i trafności testów. W szkoleniu warto zestawiać przypadki typowe z nietypowymi oraz omawiać wyniki negatywne.
+
+## 1.8.9. Błąd potwierdzenia
+
+Selektywne zbieranie danych zgodnych z hipotezą utrudnia jej falsyfikację. Przed rozpoczęciem obserwacji należy określić, jaki wynik przemawiałby przeciwko oczekiwanej korzyści. Dotyczy to również praktyk komplementarnych, w których subiektywna poprawa może współistnieć z pogorszeniem stanu klinicznego.
+
+```mermaid
+flowchart TD
+ A[Hipoteza] --> B[Przewidywanie przed obserwacją]
+ B --> C[Zbieranie danych zgodnych i niezgodnych]
+ C --> D[Ocena alternatywnych wyjaśnień]
+ D --> E[Korekta hipotezy]
+```
+
+
 ## Materiały dydaktyczne
 
 - [AHRQ Patient Safety Network](https://psnet.ahrq.gov/) — bezpieczeństwo i analiza zdarzeń.
