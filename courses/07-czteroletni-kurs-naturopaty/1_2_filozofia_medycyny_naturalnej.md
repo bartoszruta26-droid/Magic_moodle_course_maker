@@ -1170,3 +1170,39 @@ McEwen BS, Karatsoreos IN. Sleep deprivation and circadian disruption stress, al
 
 Student powinien prawidłowo oddzielić mechanizm biologiczny od efektu klinicznego, wskazać ograniczenia źródła, unikać ekstrapolacji na niebadane populacje oraz zaproponować bezpieczny sposób wykorzystania wiedzy. Nie wystarcza powołanie się na autorytet instytucji bez rozpoznania rodzaju publikacji. Komentarz WHO nie jest automatycznie wytyczną kliniczną, a streszczenie artykułu nie zastępuje krytycznej analizy pełnego tekstu.
 
+
+
+## Kwerenda II — polskie zalecenia żywieniowe, europejska fitoterapia i światowa polityka zdrowotna
+
+Data wyszukania: 1 grudnia 2026. Adresy pochodzą z wyników wyszukiwania instytucjonalnego. Materiały nie zostały w całości przeczytane; przed zastosowaniem klinicznym należy sprawdzić pełny dokument i aktualność zaleceń.
+
+| Dokument | Zastosowanie dydaktyczne |
+|---|---|
+| [NCEŻ — Talerz zdrowego żywienia](https://ncez.pzh.gov.pl/abc-zywienia-/zasady-zdrowego-zywienia/talerz-zdrowego-zywienia/) | 1.2.19, edukacja żywieniowa |
+| [NCEŻ — Praktyczny przewodnik po dietach roślinnych](https://ncez.pzh.gov.pl/wp-content/uploads/2025/09/02-Praktyczny-przewodnik-po-diecie-roslinnej.pdf) | 1.2.19, planowanie żywienia |
+| [NCEŻ — Dieta lekkostrawna](https://ncez.pzh.gov.pl/wp-content/uploads/2026/10/dieta_lekkostrawna_broszura.pdf) | 1.2.41, indywidualizacja zaleceń |
+| [EMA — Herbal medicinal products](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products) | 1.2.31, ścieżki regulacyjne |
+| [EMA — European Union monographs and list entries](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries) | 1.2.31, dokumentacja surowców |
+| [EMA — Questions and answers](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/herbal-medicinal-products-questions-answers) | 1.2.31, swoistość preparatu |
+| [EMA — ramy prawne produktów tradycyjnych, także pozaeuropejskich](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/questions-answers-european-union-framework-traditional-herbal-medicinal-products-including-those-non-european-tradition_en.pdf) | 1.2.47, analiza porównawcza |
+| [WHO — Global traditional medicine strategy 2025–2034](https://www.who.int/publications/i/item/9789240113176) | 1.2.43, 1.2.47 |
+| [WHO — katalog wersji językowych strategii, w tym rosyjskiej](https://www.who.int/publications/b/80384) | Seminarium wielojęzyczne |
+| [WHO — Global research priorities and agenda for TCIM 2025–2034](https://www.who.int/publications/i/item/9789240124738) | 1.2.7, metodologia i priorytety badań |
+| [WHO — Global Traditional Medicine Centre, Annual Report 2025](https://www.who.int/publications/i/item/9789240123656) | 1.2.43, organizacja współpracy |
+
+### Seminarium: znaczenie regulacji fitoterapii
+
+Rejestracja tradycyjnego roślinnego produktu leczniczego i pozwolenie oparte na wykazanej skuteczności nie są równoważne epistemologicznie. EMA rozróżnia monografie dotyczące zastosowania od dokumentów określających wymagania jakościowe. Student powinien ustalić, do jakiej kategorii należy konkretny preparat i jakie dane uzasadniają jego deklarowane zastosowanie. Sam fakt obecności rośliny w monografii nie pozwala przenieść wskazań na wszystkie suplementy zawierające ten gatunek.
+
+### Seminarium: żywienie populacyjne i indywidualizacja
+
+Porównaj materiały NCEŻ dotyczące żywienia ogólnego i lekkostrawnego. Wyjaśnij, dlaczego modyfikacja konsystencji, ilości błonnika i sposobu przygotowania potraw może być uzasadniona klinicznie, choć nie stanowi rekomendacji dla całej populacji. Przygotuj przykładową rozmowę edukacyjną, uwzględniającą budżet, preferencje i dostępność produktów. W przypadku choroby wymagającej dietoterapii wskaż potrzebę profesjonalnej oceny.
+
+### Seminarium: strategia międzynarodowa
+
+Strategia WHO obejmuje rozwój podstaw naukowych, bezpieczeństwo i regulację, integrację z systemami ochrony zdrowia oraz szersze wykorzystanie potencjału tradycyjnych metod. Dokument polityki zdrowotnej nie jest potwierdzeniem skuteczności każdej metody. Porównaj strategię z agendą badawczą z 2026 r. i opracuj pytanie badawcze dotyczące jednego konkretnego wskazania.
+
+### Prawa do materiałów
+
+Katalog WHO wskazuje dla strategii licencję CC BY-NC-SA 3.0 IGO, z warunkami dotyczącymi przypisania autorstwa, adaptacji i wykorzystania komercyjnego. Pozostałe materiały wymagają osobnej oceny praw. W niniejszym rozdziale zamieszczono odnośniki, bez kopiowania grafik i pełnych publikacji.
+
