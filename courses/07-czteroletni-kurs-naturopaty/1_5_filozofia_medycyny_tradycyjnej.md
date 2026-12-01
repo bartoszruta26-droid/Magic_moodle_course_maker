@@ -575,6 +575,31 @@ Szacunek dla tradycji wymaga wiernej rekonstrukcji jej historii i znaczenia. Sza
 
 
 
+
+## Bibliografia rozszerzona — kwerenda uzupełniająca
+
+Materiały poniżej zostały odnalezione w publicznych wynikach wyszukiwania 1 grudnia 2026 r. Weryfikacja istnienia strony nie zastępuje krytycznej lektury całej publikacji, potwierdzenia aktualności podstron ani kontroli praw do wykorzystania cudzych treści.
+
+| Podrozdziały | Publikacja i instytucja | Cel dydaktyczny |
+|---|---|---|
+| 1.5.1–3, 19, 40–41 | [WHO — Global traditional medicine strategy 2025–2034](https://www.who.int/publications/i/item/9789240113176) | Ramy polityki, bezpieczeństwa i dostępu |
+| 1.5.2, 16, 43–44 | [WHO — Global research priorities and agenda for TCIM 2025–2034](https://www.who.int/publications/i/item/9789240124738) | Hierarchizacja pytań badawczych |
+| 1.5.19, 40–41 | [WHO — Traditional, complementary and integrative medicine: global strategies](https://www.who.int/teams/integrated-health-services/traditional-complementary-and-integrative-medicine/global-strategies) | Integracja systemowa i prawa społeczności |
+| 1.5.9, 12–13, 27, 42 | [EMA — Herbal medicinal products](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products) | Jakość, wytwarzanie i nadzór |
+| 1.5.13, 42, 48 | [EMA — EU monographs and list entries](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries) | Interpretacja tradycyjnego stosowania |
+| 1.5.42, 48 | [EMA — Q&A on herbal medicinal products](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/herbal-medicinal-products-questions-answers) | Status prawny i wymagania jakościowe |
+| 1.5.17, 47–48 | [NCCIH — Safe Use of Complementary Health Products and Practices](https://www.nccih.nih.gov/health/safety/) | Ocena interakcji i ryzyka |
+| 1.5.17–19, 45 | [NCCIH — Considering a Complementary Health Approach](https://www.nccih.nih.gov/health/are-you-considering-a-complementary-health-approach?nav=govd) | Komunikacja i wspólne decyzje |
+
+### Seminarium bibliograficzne
+
+Student wybiera dwa dokumenty opisujące ten sam obszar: strategię WHO i dokument regulacyjny EMA. Porównuje, czy źródło opisuje cele polityki publicznej, status produktu, bezpieczeństwo czy skuteczność konkretnego leczenia. Wniosek powinien wskazywać pytania pozostające bez odpowiedzi. Dokument instytucjonalny sam w sobie nie jest dowodem skuteczności wszystkich metod należących do danej tradycji.
+
+### Karta dalszych kwerend
+
+Do opracowania pozostają: krytyczne przeglądy oryginalnych tekstów greckich, arabsko-perskich, chińskich i indyjskich; materiały źródłowe tradycji rdzennych społeczności udostępnione za zgodą; monografie farmakognostyczne; prace o toksykologii i interakcjach. W przyszłych kwerendach należy odnotować język źródła, nazwę instytucji, datę, rodzaj dowodu i status sprawdzenia adresu.
+
+
 ## Materiały zewnętrzne
 
 | Sekcje | Źródło | Cel dydaktyczny |
