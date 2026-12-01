@@ -1112,6 +1112,38 @@ Student wybiera jedno zastosowanie roślinnego produktu leczniczego i opisuje tr
 Student wykorzystuje zestaw wskaźników WHO do zaprojektowania trzech miar dostępności programu społecznego. Oddziela liczbę świadczeń od korzyści zdrowotnej. Rozważa koszty alternatywne, brak dojazdu oraz ograniczenia wynikające z niepełnosprawności. Nie przyjmuje, że sama instytucjonalna akceptacja praktyki jest dowodem jej skuteczności.
 
 
+
+## Bibliografia rozszerzona — kwerenda VII.B: metodologia i bezpieczeństwo
+
+### Mapa oceny jakości dowodu
+
+| Rodzaj dokumentu | Mocne strony | Typowe ograniczenia |
+|---|---|---|
+| Dokument strategiczny WHO | Międzynarodowy zakres i ujęcie systemowe | Nie ocenia skuteczności każdej interwencji |
+| Monografia EMA | Opis surowca, zastosowania i ryzyka | Tradycyjne stosowanie nie wymaga tych samych dowodów co dobrze ugruntowana skuteczność |
+| Informacja NCCIH | Przystępna synteza bezpieczeństwa | Nie zastępuje indywidualnej oceny lekowej |
+| Przegląd systematyczny | Jawne kryteria doboru badań i synteza | Wynik zależy od jakości badań pierwotnych |
+| Badanie randomizowane | Ograniczenie wybranych czynników zakłócających | Możliwa niepośredniość dla innej populacji |
+| Opis przypadku | Wczesne wykrywanie problemów i generowanie hipotez | Brak podstaw do oszacowania efektu przyczynowego |
+
+### Protokół kwerendy naukowej
+
+1. Określić dokładne pytanie PICO i z góry wskazać wynik istotny klinicznie.
+2. Przeszukać źródła systematyczne, wytyczne oraz badania pierwotne, zapisując datę i ciąg wyszukiwawczy.
+3. Odróżnić brak badań od badań wykazujących brak korzyści.
+4. Odnotować liczbę uczestników, okres obserwacji, wyniki, szkody oraz konflikty interesów.
+5. Oddzielnie ocenić bezpośredniość dowodów dla dzieci, kobiet ciężarnych, seniorów i osób z wielochorobowością.
+6. Zaktualizować wniosek, gdy pojawią się nowe dane; nie budować trwałej rekomendacji wyłącznie na podstawie pojedynczego streszczenia.
+
+### Przykład audytu reklamy
+
+Reklama twierdzi, że urządzenie „harmonizuje organizm” i „usuwa 95% toksyn”. Ocena powinna zawierać pytania o definicję toksyny, metody jej oznaczania, grupę porównawczą, protokół badania, działania niepożądane i podstawę prawną deklarowanego zastosowania. Samo odczytanie sygnału nie potwierdza diagnostyki ani efektu zdrowotnego.
+
+### Rozróżnienie stanu kontroli źródeł
+
+Linki do zasobów instytucjonalnych w kwerendzie VII.A zostały odszukane publicznie. Nie przeprowadzono kontroli wszystkich historycznych odnośników znajdujących się wyżej w pliku, oceny treści wszystkich publikacji źródłowych, sprawdzenia dostępności napisów ani audytu praw autorskich. Materiały multimedialne stanowią propozycje dydaktyczne, nie dowody skuteczności procedur.
+
+
 ## Materiały zewnętrzne — drugi przebieg
 
 | Sekcja | Materiał (EN) | Zastosowanie |
