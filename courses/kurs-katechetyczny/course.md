@@ -315,7 +315,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ## Moduł 2. Prawo Boże, naturalne, rodowe, rodzinne i osobowe
 
 ### Rozdział 6. Pojęcie prawa w teologii i filozofii
-- Plik: `02_06_pojecie_prawa_w_teologii_i_filozofii.md`
+- Plik: `06_00_pojecie_prawa_w_teologii_i_filozofii.md`
 
 #### 6.1. Prawo wieczne (lex aeterna)
 - Plik: `06_01_prawo_wieczne_lex_aeterna.md`
@@ -366,7 +366,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 7. Prawo naturalne i integralna godność człowieka
-- Plik: `02_07_prawo_naturalne_i_integralna_godnosc_czlowieka.md`
+- Plik: `07_00_prawo_naturalne_i_integralna_godnosc_czlowieka.md`
 
 #### 7.1. Człowiek jako osoba, a nie przedmiot władzy
 - Plik: `07_01_czlowiek_jako_osoba_a_nie_przedmiot_wladzy.md`
@@ -429,7 +429,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 8. Prawa rodowe i rodzinne
-- Plik: `02_08_prawa_rodowe_i_rodzinne.md`
+- Plik: `08_00_prawa_rodowe_i_rodzinne.md`
 
 #### 8.1. Ród jako pojęcie historyczne, antropologiczne i genealogiczne
 - Plik: `08_01_rod_jako_pojecie_historyczne_antropologiczne_i_genealogiczne.md`
@@ -496,7 +496,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 9. Prawa osobowe i odpowiedzialność moralna
-- Plik: `02_09_prawa_osobowe_i_odpowiedzialnosc_moralna.md`
+- Plik: `09_00_prawa_osobowe_i_odpowiedzialnosc_moralna.md`
 
 #### 9.1. Pojęcie osoby w personalizmie chrześcijańskim
 - Plik: `09_01_pojecie_osoby_w_personalizmie_chrzescijanskim.md`
@@ -557,7 +557,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ## Moduł 3. Katolicka nauka społeczna
 
 ### Rozdział 10. Historia katolickiej nauki społecznej
-- Plik: `03_10_historia_katolickiej_nauki_spolecznej.md`
+- Plik: `10_00_historia_katolickiej_nauki_spolecznej.md`
 
 #### 10.1. Społeczny wymiar Starego Testamentu
 - Plik: `10_01_spoleczny_wymiar_starego_testamentu.md`
@@ -624,7 +624,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 11. Fundamentalne zasady katolickiej nauki społecznej
-- Plik: `03_11_fundamentalne_zasady_katolickiej_nauki_spolecznej.md`
+- Plik: `11_00_fundamentalne_zasady_katolickiej_nauki_spolecznej.md`
 
 #### 11.1. Godność osoby ludzkiej
 - Plik: `11_01_godnosc_osoby_ludzkiej.md`
@@ -687,7 +687,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 12. Rodzina, społeczeństwo i wspólnota polityczna
-- Plik: `03_12_rodzina_spoleczenstwo_i_wspolnota_polityczna.md`
+- Plik: `12_00_rodzina_spoleczenstwo_i_wspolnota_polityczna.md`
 
 #### 12.1. Rodzina jako podstawowa komórka społeczeństwa
 - Plik: `12_01_rodzina_jako_podstawowa_komorka_spoleczenstwa.md`
@@ -748,7 +748,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ## Moduł 4. Moralność chrześcijańska
 
 ### Rozdział 13. Teologia moralna i ludzkie działanie
-- Plik: `04_13_teologia_moralna_i_ludzkie_dzialanie.md`
+- Plik: `13_00_teologia_moralna_i_ludzkie_dzialanie.md`
 
 #### 13.1. Dobro moralne i jego rozpoznawanie
 - Plik: `13_01_dobro_moralne_i_jego_rozpoznawanie.md`
@@ -807,7 +807,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 14. Siedem cnót teologalnych i kardynalnych
-- Plik: `04_14_siedem_cnot_teologalnych_i_kardynalnych.md`
+- Plik: `14_00_siedem_cnot_teologalnych_i_kardynalnych.md`
 
 #### 14.1. Wiara
 - Plik: `14_01_wiara.md`
@@ -866,7 +866,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 15. Siedem wad głównych i siedem dóbr błędnie uznawanych za wady
-- Plik: `04_15_siedem_wad_glownych_i_siedem_dobr_blednie_uznawanych_za_wady.md`
+- Plik: `15_00_siedem_wad_glownych_i_siedem_dobr_blednie_uznawanych_za_wady.md`
 
 #### 15.1. Pycha a godność osobowa i uzasadniona duma
 - Plik: `15_01_pycha_a_godnosc_osobowa_i_uzasadniona_duma.md`
@@ -917,7 +917,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 16. Dary Ducha Świętego, charyzmaty i błogosławieństwa
-- Plik: `04_16_dary_ducha_swietego_charyzmaty_i_blogoslawienstwa.md`
+- Plik: `16_00_dary_ducha_swietego_charyzmaty_i_blogoslawienstwa.md`
 
 #### 16.1. Siedem darów Ducha Świętego
 - Plik: `16_01_siedem_darow_ducha_swietego.md`
@@ -982,7 +982,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ## Moduł 5. Liturgia i duchowość
 
 ### Rozdział 17. Podstawy teologii liturgii
-- Plik: `05_17_podstawy_teologii_liturgii.md`
+- Plik: `17_00_podstawy_teologii_liturgii.md`
 
 #### 17.1. Liturgia jako działanie Chrystusa i Kościoła
 - Plik: `17_01_liturgia_jako_dzialanie_chrystusa_i_kosciola.md`
@@ -1041,7 +1041,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 18. Symbolika siedmiu przedmiotów błogosławionych w tradycji domowej
-- Plik: `05_18_symbolika_siedmiu_przedmiotow_blogoslawionych_w_tradycji_domowej.md`
+- Plik: `18_00_symbolika_siedmiu_przedmiotow_blogoslawionych_w_tradycji_domowej.md`
 
 #### 18.1. Woda — oczyszczenie, życie i chrzest
 - Plik: `18_01_woda_oczyszczenie_zycie_i_chrzest.md`
@@ -1084,7 +1084,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 19. Trzy tradycje obrzędowe Kościoła Domowego
-- Plik: `05_19_trzy_tradycje_obrzedowe_kosciola_domowego.md`
+- Plik: `19_00_trzy_tradycje_obrzedowe_kosciola_domowego.md`
 
 #### 19.1. Obrządek Marii Magdaleny — interpretacja źródłowa
 - Plik: `19_01_obrzadek_marii_magdaleny_interpretacja_zrodlowa.md`
@@ -1129,7 +1129,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ## Moduł 6. Prawo kanoniczne
 
 ### Rozdział 20. Podstawy prawa kanonicznego
-- Plik: `06_20_podstawy_prawa_kanonicznego.md`
+- Plik: `20_00_podstawy_prawa_kanonicznego.md`
 
 #### 20.1. Pojęcie normy kanonicznej
 - Plik: `20_01_pojecie_normy_kanonicznej.md`
@@ -1188,7 +1188,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 21. Prawo Kościoła Domowego — studium porównawcze
-- Plik: `06_21_prawo_kosciola_domowego_studium_porownawcze.md`
+- Plik: `21_00_prawo_kosciola_domowego_studium_porownawcze.md`
 
 #### 21.1. Geneza i struktura autorskiego kodeksu
 - Plik: `21_01_geneza_i_struktura_autorskiego_kodeksu.md`
@@ -1257,7 +1257,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ## Moduł 7. Metodyka
 
 ### Rozdział 22. Pedagogika katechetyczna
-- Plik: `07_22_pedagogika_katechetyczna.md`
+- Plik: `22_00_pedagogika_katechetyczna.md`
 
 #### 22.1. Teorie rozwoju poznawczego i moralnego
 - Plik: `22_01_teorie_rozwoju_poznawczego_i_moralnego.md`
@@ -1316,7 +1316,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 23. Ochrona uczestników i odpowiedzialność katechety
-- Plik: `07_23_ochrona_uczestnikow_i_odpowiedzialnosc_katechety.md`
+- Plik: `23_00_ochrona_uczestnikow_i_odpowiedzialnosc_katechety.md`
 
 #### 23.1. Bezpieczeństwo dziecka
 - Plik: `23_01_bezpieczenstwo_dziecka.md`
@@ -1369,7 +1369,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ## Moduł 8. Wspólne przygotowanie
 
 ### Rozdział 24. Siedem etapów przygotowania
-- Plik: `08_24_siedem_etapow_przygotowania.md`
+- Plik: `24_00_siedem_etapow_przygotowania.md`
 
 #### 24.1. Rozpoznanie sytuacji osoby i jej potrzeb duchowych
 - Plik: `24_01_rozpoznanie_sytuacji_osoby_i_jej_potrzeb_duchowych.md`
@@ -1400,7 +1400,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 25. Siedem stopni jednego aktu w Księdze XII
-- Plik: `08_25_siedem_stopni_jednego_aktu_w_ksiedze_xii.md`
+- Plik: `25_00_siedem_stopni_jednego_aktu_w_ksiedze_xii.md`
 
 #### 25.1. Ordo — porządkowanie życia
 - Plik: `25_01_ordo_porzadkowanie_zycia.md`
@@ -1439,7 +1439,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ## Moduł 9. Chrzest
 
 ### Rozdział 26. Chrzest w historii zbawienia
-- Plik: `09_26_chrzest_w_historii_zbawienia.md`
+- Plik: `26_00_chrzest_w_historii_zbawienia.md`
 
 #### 26.1. Znaczenie wody w opowiadaniu o stworzeniu
 - Plik: `26_01_znaczenie_wody_w_opowiadaniu_o_stworzeniu.md`
@@ -1490,7 +1490,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 27. Teologia sakramentu chrztu
-- Plik: `09_27_teologia_sakramentu_chrztu.md`
+- Plik: `27_00_teologia_sakramentu_chrztu.md`
 
 #### 27.1. Chrzest jako pierwszy sakrament inicjacji chrześcijańskiej
 - Plik: `27_01_chrzest_jako_pierwszy_sakrament_inicjacji_chrzescijanskiej.md`
@@ -1541,7 +1541,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 28. Przygotowanie rodziców do chrztu dziecka
-- Plik: `09_28_przygotowanie_rodzicow_do_chrztu_dziecka.md`
+- Plik: `28_00_przygotowanie_rodzicow_do_chrztu_dziecka.md`
 
 #### 28.1. Odpowiedzialne rodzicielstwo
 - Plik: `28_01_odpowiedzialne_rodzicielstwo.md`
@@ -1604,7 +1604,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 29. Prawa dziecka i jego godność
-- Plik: `09_29_prawa_dziecka_i_jego_godnosc.md`
+- Plik: `29_00_prawa_dziecka_i_jego_godnosc.md`
 
 #### 29.1. Dziecko jako osoba posiadająca przyrodzoną godność
 - Plik: `29_01_dziecko_jako_osoba_posiadajaca_przyrodzona_godnosc.md`
@@ -1663,7 +1663,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 30. Rola rodziców chrzestnych
-- Plik: `09_30_rola_rodzicow_chrzestnych.md`
+- Plik: `30_00_rola_rodzicow_chrzestnych.md`
 
 #### 30.1. Geneza instytucji rodzica chrzestnego
 - Plik: `30_01_geneza_instytucji_rodzica_chrzestnego.md`
@@ -1710,7 +1710,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 31. Liturgia chrztu
-- Plik: `09_31_liturgia_chrztu.md`
+- Plik: `31_00_liturgia_chrztu.md`
 
 #### 31.1. Przyjęcie dziecka lub katechumena
 - Plik: `31_01_przyjecie_dziecka_lub_katechumena.md`
@@ -1777,7 +1777,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 32. Prawo kanoniczne chrztu
-- Plik: `09_32_prawo_kanoniczne_chrztu.md`
+- Plik: `32_00_prawo_kanoniczne_chrztu.md`
 
 #### 32.1. Materia i forma sakramentu
 - Plik: `32_01_materia_i_forma_sakramentu.md`
@@ -1836,7 +1836,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 33. Chrzest w duchowości rodzinnej i rodowej
-- Plik: `09_33_chrzest_w_duchowosci_rodzinnej_i_rodowej.md`
+- Plik: `33_00_chrzest_w_duchowosci_rodzinnej_i_rodowej.md`
 
 #### 33.1. Przyjęcie dziecka do wspólnoty rodzinnej
 - Plik: `33_01_przyjecie_dziecka_do_wspolnoty_rodzinnej.md`
@@ -1879,7 +1879,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 34. Warsztaty przygotowania chrzcielnego
-- Plik: `09_34_warsztaty_przygotowania_chrzcielnego.md`
+- Plik: `34_00_warsztaty_przygotowania_chrzcielnego.md`
 
 #### 34.1. Analiza symboli chrzcielnych
 - Plik: `34_01_analiza_symboli_chrzcielnych.md`
@@ -1926,7 +1926,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ## Moduł 10. Bierzmowanie
 
 ### Rozdział 35. Duch Święty w historii zbawienia
-- Plik: `10_35_duch_swiety_w_historii_zbawienia.md`
+- Plik: `35_00_duch_swiety_w_historii_zbawienia.md`
 
 #### 35.1. Duch Boży w Starym Testamencie
 - Plik: `35_01_duch_bozy_w_starym_testamencie.md`
@@ -1969,7 +1969,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 36. Teologia bierzmowania
-- Plik: `10_36_teologia_bierzmowania.md`
+- Plik: `36_00_teologia_bierzmowania.md`
 
 #### 36.1. Bierzmowanie jako sakrament inicjacji
 - Plik: `36_01_bierzmowanie_jako_sakrament_inicjacji.md`
@@ -2020,7 +2020,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 37. Siedem darów Ducha Świętego
-- Plik: `10_37_siedem_darow_ducha_swietego.md`
+- Plik: `37_00_siedem_darow_ducha_swietego.md`
 
 #### 37.1. Dar mądrości — poznawanie wartości i celu życia
 - Plik: `37_01_dar_madrosci_poznawanie_wartosci_i_celu_zycia.md`
@@ -2067,7 +2067,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 38. Charyzmaty i służba wspólnocie
-- Plik: `10_38_charyzmaty_i_sluzba_wspolnocie.md`
+- Plik: `38_00_charyzmaty_i_sluzba_wspolnocie.md`
 
 #### 38.1. Definicja charyzmatu
 - Plik: `38_01_definicja_charyzmatu.md`
@@ -2126,7 +2126,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 39. Formacja sumienia i charakteru
-- Plik: `10_39_formacja_sumienia_i_charakteru.md`
+- Plik: `39_00_formacja_sumienia_i_charakteru.md`
 
 #### 39.1. Wolność i odpowiedzialność
 - Plik: `39_01_wolnosc_i_odpowiedzialnosc.md`
@@ -2185,7 +2185,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 40. Katolicka nauka społeczna dla kandydatów do bierzmowania
-- Plik: `10_40_katolicka_nauka_spoleczna_dla_kandydatow_do_bierzmowania.md`
+- Plik: `40_00_katolicka_nauka_spoleczna_dla_kandydatow_do_bierzmowania.md`
 
 #### 40.1. Godność osoby ludzkiej
 - Plik: `40_01_godnosc_osoby_ludzkiej.md`
@@ -2236,7 +2236,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 41. Rozeznawanie powołania
-- Plik: `10_41_rozeznawanie_powolania.md`
+- Plik: `41_00_rozeznawanie_powolania.md`
 
 #### 41.1. Pojęcie powołania chrześcijańskiego
 - Plik: `41_01_pojecie_powolania_chrzescijanskiego.md`
@@ -2283,7 +2283,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 42. Przygotowanie liturgiczne i kanoniczne
-- Plik: `10_42_przygotowanie_liturgiczne_i_kanoniczne.md`
+- Plik: `42_00_przygotowanie_liturgiczne_i_kanoniczne.md`
 
 #### 42.1. Warunki przyjęcia bierzmowania
 - Plik: `42_01_warunki_przyjecia_bierzmowania.md`
@@ -2334,7 +2334,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 43. Warsztaty i mistagogia bierzmowania
-- Plik: `10_43_warsztaty_i_mistagogia_bierzmowania.md`
+- Plik: `43_00_warsztaty_i_mistagogia_bierzmowania.md`
 
 #### 43.1. Rozpoznawanie mocnych stron osobowości
 - Plik: `43_01_rozpoznawanie_mocnych_stron_osobowosci.md`
@@ -2381,7 +2381,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ## Moduł 11. Eucharystia
 
 ### Rozdział 44. Eucharystia w historii zbawienia
-- Plik: `11_44_eucharystia_w_historii_zbawienia.md`
+- Plik: `44_00_eucharystia_w_historii_zbawienia.md`
 
 #### 44.1. Ofiary Starego Testamentu
 - Plik: `44_01_ofiary_starego_testamentu.md`
@@ -2428,7 +2428,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 45. Teologia Eucharystii
-- Plik: `11_45_teologia_eucharystii.md`
+- Plik: `45_00_teologia_eucharystii.md`
 
 #### 45.1. Eucharystia jako źródło i szczyt życia chrześcijańskiego
 - Plik: `45_01_eucharystia_jako_zrodlo_i_szczyt_zycia_chrzescijanskiego.md`
@@ -2479,7 +2479,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 46. Liturgia Mszy Świętej
-- Plik: `11_46_liturgia_mszy_swietej.md`
+- Plik: `46_00_liturgia_mszy_swietej.md`
 
 #### 46.1. Struktura celebracji
 - Plik: `46_01_struktura_celebracji.md`
@@ -2586,7 +2586,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 47. Przygotowanie do pierwszej Komunii Świętej
-- Plik: `11_47_przygotowanie_do_pierwszej_komunii_swietej.md`
+- Plik: `47_00_przygotowanie_do_pierwszej_komunii_swietej.md`
 
 #### 47.1. Rozumienie obecności Chrystusa odpowiednio do wieku dziecka
 - Plik: `47_01_rozumienie_obecnosci_chrystusa_odpowiednio_do_wieku_dziecka.md`
@@ -2645,7 +2645,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 48. Eucharystia a prawa naturalne i społeczne
-- Plik: `11_48_eucharystia_a_prawa_naturalne_i_spoleczne.md`
+- Plik: `48_00_eucharystia_a_prawa_naturalne_i_spoleczne.md`
 
 #### 48.1. Chleb jako podstawowe dobro człowieka
 - Plik: `48_01_chleb_jako_podstawowe_dobro_czlowieka.md`
@@ -2692,7 +2692,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 49. Eucharystia w rodzinie i duchowości domowej
-- Plik: `11_49_eucharystia_w_rodzinie_i_duchowosci_domowej.md`
+- Plik: `49_00_eucharystia_w_rodzinie_i_duchowosci_domowej.md`
 
 #### 49.1. Rodzinny stół jako miejsce jedności
 - Plik: `49_01_rodzinny_stol_jako_miejsce_jednosci.md`
@@ -2735,7 +2735,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 50. Prawo kanoniczne Eucharystii
-- Plik: `11_50_prawo_kanoniczne_eucharystii.md`
+- Plik: `50_00_prawo_kanoniczne_eucharystii.md`
 
 #### 50.1. Szafarz Eucharystii
 - Plik: `50_01_szafarz_eucharystii.md`
@@ -2790,7 +2790,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 51. Warsztaty eucharystyczne
-- Plik: `11_51_warsztaty_eucharystyczne.md`
+- Plik: `51_00_warsztaty_eucharystyczne.md`
 
 #### 51.1. Poznanie przedmiotów liturgicznych
 - Plik: `51_01_poznanie_przedmiotow_liturgicznych.md`
@@ -2837,7 +2837,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ## Moduł 12. Pokuta
 
 ### Rozdział 52. Pojednanie w Piśmie Świętym
-- Plik: `12_52_pojednanie_w_pismie_swietym.md`
+- Plik: `52_00_pojednanie_w_pismie_swietym.md`
 
 #### 52.1. Miłosierdzie Boże w Starym Testamencie
 - Plik: `52_01_milosierdzie_boze_w_starym_testamencie.md`
@@ -2880,7 +2880,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 53. Teologia grzechu i odpowiedzialności
-- Plik: `12_53_teologia_grzechu_i_odpowiedzialnosci.md`
+- Plik: `53_00_teologia_grzechu_i_odpowiedzialnosci.md`
 
 #### 53.1. Definicja grzechu w Katechizmie
 - Plik: `53_01_definicja_grzechu_w_katechizmie.md`
@@ -2939,7 +2939,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 54. Formowanie sumienia
-- Plik: `12_54_formowanie_sumienia.md`
+- Plik: `54_00_formowanie_sumienia.md`
 
 #### 54.1. Czym jest sumienie
 - Plik: `54_01_czym_jest_sumienie.md`
@@ -3006,7 +3006,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 55. Pięć warunków dobrej spowiedzi
-- Plik: `12_55_piec_warunkow_dobrej_spowiedzi.md`
+- Plik: `55_00_piec_warunkow_dobrej_spowiedzi.md`
 
 #### 55.1. Rachunek sumienia
 - Plik: `55_01_rachunek_sumienia.md`
@@ -3057,7 +3057,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 56. Sprawiedliwość naprawcza w świetle Ewangelii
-- Plik: `12_56_sprawiedliwosc_naprawcza_w_swietle_ewangelii.md`
+- Plik: `56_00_sprawiedliwosc_naprawcza_w_swietle_ewangelii.md`
 
 #### 56.1. Prawda o popełnionym czynie
 - Plik: `56_01_prawda_o_popelnionym_czynie.md`
@@ -3116,7 +3116,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 57. Sakrament pojednania a zdrowie psychiczne
-- Plik: `12_57_sakrament_pojednania_a_zdrowie_psychiczne.md`
+- Plik: `57_00_sakrament_pojednania_a_zdrowie_psychiczne.md`
 
 #### 57.1. Poczucie winy i wstydu
 - Plik: `57_01_poczucie_winy_i_wstydu.md`
@@ -3167,7 +3167,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 58. Prawo kanoniczne sakramentu pokuty
-- Plik: `12_58_prawo_kanoniczne_sakramentu_pokuty.md`
+- Plik: `58_00_prawo_kanoniczne_sakramentu_pokuty.md`
 
 #### 58.1. Szafarz sakramentu
 - Plik: `58_01_szafarz_sakramentu.md`
@@ -3222,7 +3222,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 59. Warsztaty przygotowania do pokuty
-- Plik: `12_59_warsztaty_przygotowania_do_pokuty.md`
+- Plik: `59_00_warsztaty_przygotowania_do_pokuty.md`
 
 #### 59.1. Praktyczny rachunek sumienia
 - Plik: `59_01_praktyczny_rachunek_sumienia.md`
@@ -3269,7 +3269,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ## Moduł 13. Namaszczenie chorych
 
 ### Rozdział 60. Choroba i cierpienie w Piśmie Świętym
-- Plik: `13_60_choroba_i_cierpienie_w_pismie_swietym.md`
+- Plik: `60_00_choroba_i_cierpienie_w_pismie_swietym.md`
 
 #### 60.1. Choroba w doświadczeniu biblijnym
 - Plik: `60_01_choroba_w_doswiadczeniu_biblijnym.md`
@@ -3312,7 +3312,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 61. Teologia namaszczenia chorych
-- Plik: `13_61_teologia_namaszczenia_chorych.md`
+- Plik: `61_00_teologia_namaszczenia_chorych.md`
 
 #### 61.1. Sakrament namaszczenia jako sakrament uzdrowienia
 - Plik: `61_01_sakrament_namaszczenia_jako_sakrament_uzdrowienia.md`
@@ -3367,7 +3367,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 62. Prawa człowieka chorego
-- Plik: `13_62_prawa_czlowieka_chorego.md`
+- Plik: `62_00_prawa_czlowieka_chorego.md`
 
 #### 62.1. Niezbywalna godność chorego
 - Plik: `62_01_niezbywalna_godnosc_chorego.md`
@@ -3426,7 +3426,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 63. Choroba, zdrowie i integralny rozwój człowieka
-- Plik: `13_63_choroba_zdrowie_i_integralny_rozwoj_czlowieka.md`
+- Plik: `63_00_choroba_zdrowie_i_integralny_rozwoj_czlowieka.md`
 
 #### 63.1. Zdrowie fizyczne
 - Plik: `63_01_zdrowie_fizyczne.md`
@@ -3493,7 +3493,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 64. Namaszczenie chorych a bioetyka
-- Plik: `13_64_namaszczenie_chorych_a_bioetyka.md`
+- Plik: `64_00_namaszczenie_chorych_a_bioetyka.md`
 
 #### 64.1. Świętość życia ludzkiego
 - Plik: `64_01_swietosc_zycia_ludzkiego.md`
@@ -3552,7 +3552,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 65. Duchowość cierpienia i nadziei
-- Plik: `13_65_duchowosc_cierpienia_i_nadziei.md`
+- Plik: `65_00_duchowosc_cierpienia_i_nadziei.md`
 
 #### 65.1. Cierpienie fizyczne i duchowe
 - Plik: `65_01_cierpienie_fizyczne_i_duchowe.md`
@@ -3603,7 +3603,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 66. Siedem wymiarów mistycznego odrodzenia w Księdze XII
-- Plik: `13_66_siedem_wymiarow_mistycznego_odrodzenia_w_ksiedze_xii.md`
+- Plik: `66_00_siedem_wymiarow_mistycznego_odrodzenia_w_ksiedze_xii.md`
 
 #### 66.1. Symboliczne odrodzenie człowieka w doświadczeniu kryzysu
 - Plik: `66_01_symboliczne_odrodzenie_czlowieka_w_doswiadczeniu_kryzysu.md`
@@ -3646,7 +3646,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 67. Prawo kanoniczne namaszczenia
-- Plik: `13_67_prawo_kanoniczne_namaszczenia.md`
+- Plik: `67_00_prawo_kanoniczne_namaszczenia.md`
 
 #### 67.1. Osoby uprawnione do przyjęcia sakramentu
 - Plik: `67_01_osoby_uprawnione_do_przyjecia_sakramentu.md`
@@ -3697,7 +3697,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania
 
 ### Rozdział 68. Warsztaty i przygotowanie duszpasterskie
-- Plik: `13_68_warsztaty_i_przygotowanie_duszpasterskie.md`
+- Plik: `68_00_warsztaty_i_przygotowanie_duszpasterskie.md`
 
 #### 68.1. Rozmowa z osobą chorą
 - Plik: `68_01_rozmowa_z_osoba_chora.md`
@@ -4064,145 +4064,148 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `75_10_rozroznienie_poslugi_duchowej_i_urzedu_administracyjnego.md`
 - Status: do opracowania
 
-### 14.76. Formacja ludzka, moralna i społeczna kapłana
-- Plik: `14_76_formacja_ludzka_moralna_i_spoleczna_kaplana.md`
+### Rozdział 76. Formacja ludzka, moralna i społeczna kapłana
+- Plik: `76_00_formacja_ludzka_moralna_i_spoleczna_kaplana.md`
 
-### 14.77. Formacja duchowa, intelektualna i teologiczna kapłana
-- Plik: `14_77_formacja_duchowa_intelektualna_i_teologiczna_kaplana.md`
+### Rozdział 77. Formacja duchowa, intelektualna i teologiczna kapłana
+- Plik: `77_00_formacja_duchowa_intelektualna_i_teologiczna_kaplana.md`
 
-### 14.78. Posługa kapłańska w Kościele Domowym i triarchii Rodu
-- Plik: `14_78_posluga_kaplanska_w_kosciele_domowym_i_triarchii_rodu.md`
+### Rozdział 78. Posługa kapłańska w Kościele Domowym i triarchii Rodu
+- Plik: `78_00_posluga_kaplanska_w_kosciele_domowym_i_triarchii_rodu.md`
 
-### 14.79. Prawo Boże, naturalne, rodowe, osobowe i kanoniczne w posłudze kapłańskiej
-- Plik: `14_79_prawo_boze_naturalne_rodowe_osobowe_i_kanoniczne_w_posludze_kaplanskiej.md`
+### Rozdział 79. Prawo Boże, naturalne, rodowe, osobowe i kanoniczne w posłudze kapłańskiej
+- Plik: `79_00_prawo_boze_naturalne_rodowe_osobowe_i_kanoniczne_w_posludze_kaplanskiej.md`
 
-### 14.80. Warsztaty przygotowujące do pasterzowania Ludowi Bożemu
-- Plik: `14_80_warsztaty_przygotowujace_do_pasterzowania_ludowi_bozemu.md`
+### Rozdział 80. Warsztaty przygotowujące do pasterzowania Ludowi Bożemu
+- Plik: `80_00_warsztaty_przygotowujace_do_pasterzowania_ludowi_bozemu.md`
 
 ## Tom 8
 
 ## Moduł 15. Małżeństwo
 
-### 15.81. Małżeństwo w historii zbawienia
-- Plik: `15_81_malzenstwo_w_historii_zbawienia.md`
+### Rozdział 81. Małżeństwo w historii zbawienia
+- Plik: `81_00_malzenstwo_w_historii_zbawienia.md`
 
-### 15.82. Teologia sakramentu małżeństwa
-- Plik: `15_82_teologia_sakramentu_malzenstwa.md`
+### Rozdział 82. Teologia sakramentu małżeństwa
+- Plik: `82_00_teologia_sakramentu_malzenstwa.md`
 
-### 15.83. Miłość, przyjaźń i dojrzałość emocjonalna
-- Plik: `15_83_milosc_przyjazn_i_dojrzalosc_emocjonalna.md`
+### Rozdział 83. Miłość, przyjaźń i dojrzałość emocjonalna
+- Plik: `83_00_milosc_przyjazn_i_dojrzalosc_emocjonalna.md`
 
-### 15.84. Prawa osobowe małżonków
-- Plik: `15_84_prawa_osobowe_malzonkow.md`
+### Rozdział 84. Prawa osobowe małżonków
+- Plik: `84_00_prawa_osobowe_malzonkow.md`
 
-### 15.85. Komunikacja i rozwiązywanie konfliktów
-- Plik: `15_85_komunikacja_i_rozwiazywanie_konfliktow.md`
+### Rozdział 85. Komunikacja i rozwiązywanie konfliktów
+- Plik: `85_00_komunikacja_i_rozwiazywanie_konfliktow.md`
 
-### 15.86. Etyka życia małżeńskiego i seksualnego
-- Plik: `15_86_etyka_zycia_malzenskiego_i_seksualnego.md`
+### Rozdział 86. Etyka życia małżeńskiego i seksualnego
+- Plik: `86_00_etyka_zycia_malzenskiego_i_seksualnego.md`
 
-### 15.87. Rodzicielstwo i prawa potomstwa
-- Plik: `15_87_rodzicielstwo_i_prawa_potomstwa.md`
+### Rozdział 87. Rodzicielstwo i prawa potomstwa
+- Plik: `87_00_rodzicielstwo_i_prawa_potomstwa.md`
 
-### 15.88. Gospodarstwo domowe i ekonomia rodziny
-- Plik: `15_88_gospodarstwo_domowe_i_ekonomia_rodziny.md`
+### Rozdział 88. Gospodarstwo domowe i ekonomia rodziny
+- Plik: `88_00_gospodarstwo_domowe_i_ekonomia_rodziny.md`
 
-### 15.89. Ród i Kościół Domowy
-- Plik: `15_89_rod_i_kosciol_domowy.md`
+### Rozdział 89. Ród i Kościół Domowy
+- Plik: `89_00_rod_i_kosciol_domowy.md`
 
-### 15.90. Sakrament małżeństwa w prawie kanonicznym
-- Plik: `15_90_sakrament_malzenstwa_w_prawie_kanonicznym.md`
+### Rozdział 90. Sakrament małżeństwa w prawie kanonicznym
+- Plik: `90_00_sakrament_malzenstwa_w_prawie_kanonicznym.md`
 
-### 15.91. Obrzęd zawarcia małżeństwa
-- Plik: `15_91_obrzed_zawarcia_malzenstwa.md`
+### Rozdział 91. Obrzęd zawarcia małżeństwa
+- Plik: `91_00_obrzed_zawarcia_malzenstwa.md`
 
-### 15.92. Kryzysy małżeńskie i pomoc rodzinie
-- Plik: `15_92_kryzysy_malzenskie_i_pomoc_rodzinie.md`
+### Rozdział 92. Kryzysy małżeńskie i pomoc rodzinie
+- Plik: `92_00_kryzysy_malzenskie_i_pomoc_rodzinie.md`
 
-### 15.93. Warsztaty przedmałżeńskie
-- Plik: `15_93_warsztaty_przedmalzenskie.md`
+### Rozdział 93. Warsztaty przedmałżeńskie
+- Plik: `93_00_warsztaty_przedmalzenskie.md`
 
 ## Tom 9
 
 ## Moduł 16. Mistagogia
 
-### 16.94. Mistagogia chrzcielna
-- Plik: `16_94_mistagogia_chrzcielna.md`
+### Rozdział 94. Mistagogia chrzcielna
+- Plik: `94_00_mistagogia_chrzcielna.md`
 
-### 16.95. Mistagogia bierzmowania
-- Plik: `16_95_mistagogia_bierzmowania.md`
+### Rozdział 95. Mistagogia bierzmowania
+- Plik: `95_00_mistagogia_bierzmowania.md`
 
-### 16.96. Mistagogia eucharystyczna
-- Plik: `16_96_mistagogia_eucharystyczna.md`
+### Rozdział 96. Mistagogia eucharystyczna
+- Plik: `96_00_mistagogia_eucharystyczna.md`
 
-### 16.97. Mistagogia pokuty
-- Plik: `16_97_mistagogia_pokuty.md`
+### Rozdział 97. Mistagogia pokuty
+- Plik: `97_00_mistagogia_pokuty.md`
 
-### 16.98. Mistagogia namaszczenia chorych
-- Plik: `16_98_mistagogia_namaszczenia_chorych.md`
+### Rozdział 98. Mistagogia namaszczenia chorych
+- Plik: `98_00_mistagogia_namaszczenia_chorych.md`
 
-### 16.99. Formacja po przyjęciu kapłaństwa
-- Plik: `16_99_formacja_po_przyjeciu_kaplanstwa.md`
+### Rozdział 99. Formacja po przyjęciu kapłaństwa
+- Plik: `99_00_formacja_po_przyjeciu_kaplanstwa.md`
 
-### 16.100. Mistagogia małżeńska
-- Plik: `16_100_mistagogia_malzenska.md`
+### Rozdział 100. Mistagogia małżeńska
+- Plik: `100_00_mistagogia_malzenska.md`
 
 ## Moduł 17. Katecheza porównawcza
 
-### 17.101. Tradycja łacińska
-- Plik: `17_101_tradycja_lacinska.md`
+### Rozdział 101. Tradycja łacińska
+- Plik: `101_00_tradycja_lacinska.md`
 
-### 17.102. Tradycje katolickich Kościołów wschodnich
-- Plik: `17_102_tradycje_katolickich_kosciolow_wschodnich.md`
+### Rozdział 102. Tradycje katolickich Kościołów wschodnich
+- Plik: `102_00_tradycje_katolickich_kosciolow_wschodnich.md`
 
-### 17.103. Własna tradycja Kościoła Domowego
-- Plik: `17_103_wlasna_tradycja_kosciola_domowego.md`
+### Rozdział 103. Własna tradycja Kościoła Domowego
+- Plik: `103_00_wlasna_tradycja_kosciola_domowego.md`
 
 ## Moduł 18. Prowadzenie nauk
 
-### 18.104. Organizacja kursu katechetycznego
-- Plik: `18_104_organizacja_kursu_katechetycznego.md`
+### Rozdział 104. Organizacja kursu katechetycznego
+- Plik: `104_00_organizacja_kursu_katechetycznego.md`
 
-### 18.105. Nauczanie stacjonarne, internetowe i hybrydowe
-- Plik: `18_105_nauczanie_stacjonarne_internetowe_i_hybrydowe.md`
+### Rozdział 105. Nauczanie stacjonarne, internetowe i hybrydowe
+- Plik: `105_00_nauczanie_stacjonarne_internetowe_i_hybrydowe.md`
 
-### 18.106. Ocena postępów uczestnika
-- Plik: `18_106_ocena_postepow_uczestnika.md`
+### Rozdział 106. Ocena postępów uczestnika
+- Plik: `106_00_ocena_postepow_uczestnika.md`
 
 ## Moduł 19. Źródła i konkordancje
 
-### 19.107. Biblia — teksty do nauczania sakramentalnego
-- Plik: `19_107_biblia_teksty_do_nauczania_sakramentalnego.md`
+### Rozdział 107. Biblia — teksty do nauczania sakramentalnego
+- Plik: `107_00_biblia_teksty_do_nauczania_sakramentalnego.md`
 
-### 19.108. Katechizm Kościoła Katolickiego
-- Plik: `19_108_katechizm_kosciola_katolickiego.md`
+### Rozdział 108. Katechizm Kościoła Katolickiego
+- Plik: `108_00_katechizm_kosciola_katolickiego.md`
 
-### 19.109. Jan Paweł II — nauczanie katechetyczne, społeczne i sakramentalne
-- Plik: `19_109_jan_pawel_ii_nauczanie_katechetyczne_spoleczne_i_sakramentalne.md`
+### Rozdział 109. Jan Paweł II — nauczanie katechetyczne, społeczne i sakramentalne
+- Plik: `109_00_jan_pawel_ii_nauczanie_katechetyczne_spoleczne_i_sakramentalne.md`
 
-### 19.110. Prawo kanoniczne — konkordancja sakramentalna
-- Plik: `19_110_prawo_kanoniczne_konkordancja_sakramentalna.md`
+### Rozdział 110. Prawo kanoniczne — konkordancja sakramentalna
+- Plik: `110_00_prawo_kanoniczne_konkordancja_sakramentalna.md`
 
-### 19.111. Kodeks Kościoła Domowego i Królestwa Niebieskiego — konkordancja autorska
-- Plik: `19_111_kodeks_kosciola_domowego_i_krolestwa_niebieskiego_konkordancja_autorska.md`
+### Rozdział 111. Kodeks Kościoła Domowego i Królestwa Niebieskiego — konkordancja autorska
+- Plik: `111_00_kodeks_kosciola_domowego_i_krolestwa_niebieskiego_konkordancja_autorska.md`
 
 ## Moduł 20. Aneksy
 
-### 20.112. Materiały dla katechetów
-- Plik: `20_112_materialy_dla_katechetow.md`
+### Rozdział 112. Materiały dla katechetów
+- Plik: `112_00_materialy_dla_katechetow.md`
 
-### 20.113. Materiały dla uczestników
-- Plik: `20_113_materialy_dla_uczestnikow.md`
+### Rozdział 113. Materiały dla uczestników
+- Plik: `113_00_materialy_dla_uczestnikow.md`
 
-### 20.114. Studium przypadków i analiza etyczna
-- Plik: `20_114_studium_przypadkow_i_analiza_etyczna.md`
+### Rozdział 114. Studium przypadków i analiza etyczna
+- Plik: `114_00_studium_przypadkow_i_analiza_etyczna.md`
 
-### 20.115. Tablice porównawcze i synteza nauczania
-- Plik: `20_115_tablice_porownawcze_i_synteza_nauczania.md`
+### Rozdział 115. Tablice porównawcze i synteza nauczania
+- Plik: `115_00_tablice_porownawcze_i_synteza_nauczania.md`
 
-### 20.116. Zakończenie kompendium
-- Plik: `20_116_zakonczenie_kompendium.md`
+### Rozdział 116. Zakończenie kompendium
+- Plik: `116_00_zakonczenie_kompendium.md`
 
 ## Procedura opracowania
+
+Identyfikator rozdziału głównego: `NN_00`; identyfikator lekcji: `NN_PP`, gdzie NN jest globalnym numerem rozdziału, a PP numerem podrozdziału. Pliki przekrojowe nie stanowią dowodu ukończenia lekcji. Pozycje bez pliku należy wyświetlać jako „w opracowaniu”. Podrozdziały 76–116 oczekują odzyskania dokładnego pierwotnego programu; dotychczasowe pozycje szczegółowe wymagają porównania z oryginałem przed zatwierdzeniem kompletności.
+
 1. Opracowanie merytoryczne kolejnego brakującego rozdziału.
 2. Osobny przebieg: dobór i weryfikacja odnośników do publicznych materiałów edukacyjnych i społecznościowych; oznaczenie języka, źródła i zakresu. Linkowanie nie oznacza zgody na kopiowanie materiałów.
