@@ -791,3 +791,100 @@ Uczestnik otrzymuje nieznany wcześniej przypadek i ma wskazać, który z opisan
 58. Jak odróżnić sprawiedliwy podział obowiązków rodzinnych od pozornej równości?
 59. Co trzeba zrobić, gdy warsztat małżeński ujawnia przemoc lub kontrolę ekonomiczną?
 60. Dlaczego sprawdzian transferu powinien dotyczyć nowej sytuacji, a nie powtórzenia wykładu?
+
+## 41. Różnicowanie celów w nauczaniu stacjonarnym, hybrydowym i internetowym
+
+Tryb prowadzenia zajęć jest środkiem, nie osobnym celem katechezy. Każdy format może wspierać poznanie, analizę i współdziałanie, jeśli zadania zostały dostosowane do warunków uczestników. Wersja internetowa nie powinna polegać wyłącznie na umieszczeniu nagrania z długiego wykładu, a wersja stacjonarna nie powinna opierać się jedynie na obecności w sali. Najważniejsza jest zgodność celów, czynności i dowodów uczenia się.
+
+### 41.1. Równoważność form
+
+| Element | Stacjonarnie | Hybrydowo | Internetowo |
+|---|---|---|---|
+| Poznanie źródła | Tekst drukowany i analiza grupowa | Wspólny dokument z omówieniem | Dokument z komentarzem i samokontrolą |
+| Rozeznanie moralne | Debata nad fikcyjnym przypadkiem | Dyskusja i zapis argumentów | Moderowane forum z zasadami |
+| Formacja duchowa | Dobrowolne rozważanie | Rozważanie na miejscu lub w domu | Materiał tekstowy i refleksja indywidualna |
+| Odpowiedzialność społeczna | Wspólny projekt lokalny | Projekt grup mieszanych | Działanie planowane i sprawozdane zdalnie |
+| Działanie praktyczne | Wytworzenie pomocy w grupie | Wspólna redakcja | Samodzielny produkt cyfrowy lub drukowany |
+
+### 41.2. Zasada minimalizacji zależności technologicznych
+
+Jeśli celem jest rozumowanie moralne, nie należy uzależniać osiągnięcia tego celu od posiadania nowoczesnego telefonu. Można dopuścić analizę przypadku w formie pisemnej, ustnej, cyfrowej lub w pracy z asystą. Kompetencje cyfrowe mogą stanowić odrębny cel, lecz wtedy należy go jawnie wskazać i zapewnić uczestnikom odpowiednie przygotowanie.
+
+### 41.3. Problematyka nauczania asynchronicznego
+
+Zajęcia asynchroniczne pozwalają dostosować czas nauki do pracy i opieki nad rodziną. Nie powinny jednak zakładać, że każdy uczestnik może pozostawać stale podłączony do sieci lub natychmiast odpowiadać na wiadomości. W planie podaje się realne terminy, zakres obowiązkowych czynności, dostępne formy wsparcia i ścieżkę zgłoszenia błędu. Ważne materiały powinny pozostawać możliwe do ponownego odczytania.
+
+## 42. Projektowanie materiałów wizualnych jako narzędzi rozumowania
+
+Diagram ma wartość dydaktyczną tylko wtedy, gdy pomaga dostrzec relację, którą trudno opisać samym tekstem. Schemat pięciu celów powinien pokazywać ich wspólny punkt odniesienia; schemat działań — kolejność i możliwość korekty; tabela porównawcza — podobieństwa i różnice. Stosowanie grafiki tylko po to, aby rozdział wydawał się obszerniejszy, obniża jakość materiału.
+
+### 42.1. Schemat zgodności celu, czynności i oceny
+
+```mermaid
+flowchart TD
+ Z["Źródło i problem formacyjny"] --> C["Cel: co uczestnik potrafi wykonać?"]
+ C --> T["Zadanie: w jakich warunkach?"]
+ T --> O["Obserwowalny rezultat"]
+ O --> E{"Czy rezultat odpowiada celowi?"}
+ E -->|Tak| F["Informacja zwrotna i utrwalenie"]
+ E -->|Nie| K["Korekta zadania lub wskaźnika"]
+ K --> T
+```
+
+Dla wersji SVG projektant powinien dodać odpowiednik tekstowy tego schematu. Pytanie rozstrzygające jest zapisane słowami, nie tylko kolorem; korzystanie z diagramu nie wymaga rozpoznawania samego odcienia strzałki. Jeśli kurs jest eksportowany do systemu Moodle lub witryny internetowej, należy przetestować także renderowanie, a nie ograniczyć się do sprawdzenia składni Markdown.
+
+### 42.2. Kiedy nie używać schematu
+
+Nie każde zagadnienie zyskuje na formie wizualnej. W rozważaniu nad krzywdą, cierpieniem i odpowiedzialnością zbyt prosty schemat liniowy może sugerować automatyczne następstwa. Dlatego w takich przypadkach lepiej dołączyć opis warunków, wyjątków, niepewności i roli właściwych osób. Wizualizację należy traktować jako mapę pojęć, a nie algorytm rozstrzygający osobiste sprawy człowieka.
+
+## 43. Wymagania wobec prowadzącego i standard odpowiedzialności zawodowej
+
+Jakość katechezy zależy nie tylko od programu, lecz także od kompetencji prowadzącego. Przygotowanie teologiczne, pedagogiczne i komunikacyjne obejmuje znajomość treści, zdolność dostosowania metody, prowadzenie dialogu i umiejętność przyznania, że pewne pytanie wymaga konsultacji. Prowadzący odpowiada również za bezpieczne korzystanie z danych uczestników i za reagowanie na naruszenia.
+
+### 43.1. Kompetencja merytoryczna
+
+Nauczyciel powinien umieć podać źródło ważnego twierdzenia, odróżnić obowiązującą normę od interpretacji i wskazać zakres swoich kompetencji. Nie jest konieczne udzielanie natychmiastowej odpowiedzi na każde pytanie. Prawidłowym działaniem może być zapisanie problemu, sprawdzenie dokumentu i przedstawienie później rzetelnej odpowiedzi. Jest to przejaw odpowiedzialności, a nie braku autorytetu.
+
+### 43.2. Kompetencja dydaktyczna
+
+Przygotowanie dydaktyczne obejmuje formułowanie celów, dobór pracy indywidualnej i grupowej, projektowanie oceny oraz dostosowanie materiału do wieku i możliwości odbiorców. Instruktor powinien rozpoznawać, czy brak odpowiedzi wynika z niezrozumienia, nieskutecznego polecenia, bariery komunikacyjnej, zmęczenia czy niedostępności materiału. Ocena uczestnika nie może zastępować oceny jakości samej metody.
+
+### 43.3. Kompetencja etyczna
+
+Prowadzący powinien znać granice poufności, respektować wolność sumienia i nie wykorzystywać zależności organizacyjnej do pozyskiwania osobistych deklaracji. W przypadku konfliktu interesów lub nieprawidłowości w zachowaniu przełożonych potrzebna jest dostępna droga zgłoszenia, która nie wymaga udziału osoby, której zarzut dotyczy. Ochrona osób ma pierwszeństwo przed reputacją instytucji.
+
+## 44. System utrzymywania jakości kursu i zasad wprowadzania poprawek
+
+Profesjonalny kurs powinien mieć określony sposób wersjonowania, przeglądu źródeł i audytu redakcyjnego. W przypadku dużego zbioru podrozdziałów szczególnie łatwo o duplikaty numeracji, sprzeczne wersje definicji, utracone odsyłacze oraz powielone przykłady. Nie wystarczy końcowe sprawdzenie, czy pliki istnieją.
+
+### 44.1. Cztery niezależne warstwy kontroli
+
+| Warstwa | Przedmiot kontroli | Przykład niezgodności | Działanie naprawcze |
+|---|---|---|---|
+| Merytoryczna | Twierdzenia, źródła i interpretacja | Nieistniejący paragraf dokumentu | Korekta i wskazanie źródła |
+| Dydaktyczna | Cele, zadania i ewaluacja | Zadanie nie sprawdza celu | Zmiana zadania lub wskaźnika |
+| Redakcyjna | Odrębność jednostek i zrozumiałość | Trzy powtórzone definicje w różnych lekcjach | Odsyłacz i rozwinięcie nowego zastosowania |
+| Techniczna | Markdown, Mermaid, SVG i linki | Diagram jest widoczny jako kod | Poprawa składni i test renderowania |
+
+### 44.2. Zasada zachowywania oryginalnego materiału
+
+Przed usunięciem duplikatu należy porównać pełną treść. Dwa podobne tytuły nie są jeszcze dowodem identyczności, a różna numeracja nie gwarantuje odrębności. Jeśli jeden plik zawiera dodatkowy wartościowy fragment, trzeba go przenieść lub świadomie zredagować. Usunięcie pliku wyłącznie na podstawie podobnej nazwy może spowodować utratę materiału. W historii Git pozostaje ślad zmian, ale nie powinno to zastępować ostrożności przed zapisem.
+
+### 44.3. Raport przed zatwierdzeniem rozdziału
+
+Raport końcowy powinien zawierać: identyfikator pliku, liczbę znaków właściwej treści, liczbę jednostek i materiałów, wynik kontroli powtórzeń, listę sprawdzonych źródeł, wykaz linków nieweryfikowanych oraz potwierdzenie, czy elementy wizualne prawidłowo się renderują. Należy odróżnić kontrolę automatyczną od oceny eksperckiej. Przejście testu podobieństwa tekstowego nie oznacza, że między dwiema jednostkami nie ma powtórzeń znaczeniowych.
+
+### 44.4. Kryterium gotowości do przeglądu
+
+Lekcja może zostać przekazana do przeglądu po osiągnięciu merytorycznej kompletności i przeprowadzeniu dostępnych kontroli. Jeżeli pozostały nieweryfikowane odsyłacze, nie można oznaczyć pełnego audytu jako zakończonego. Można natomiast oznaczyć etap redakcyjny jako wykonany i wyraźnie wskazać, co wymaga dalszej oceny. Taka praktyka pozwala zachować tempo pracy bez pozorowania pewności.
+
+### Pytania kontrolne 61–68
+
+61. Dlaczego tryb internetowy nie zmienia podstawowego celu formacji?
+62. Kiedy kompetencja cyfrowa staje się odrębnym celem katechezy?
+63. Jak zapewnić równoważne zadanie osobie bez stałego dostępu do sieci?
+64. Który element diagramu musi być zrozumiały również bez rozróżniania kolorów?
+65. Dlaczego w zagadnieniach moralnych nie zawsze wystarcza algorytm liniowy?
+66. Co powinien zrobić nauczyciel, gdy nie zna odpowiedzi na pytanie o normę kanoniczną?
+67. Jak odróżnić kontrolę podobieństwa tekstowego od audytu merytorycznego?
+68. Jakie informacje powinien zawierać raport gotowości rozdziału do przeglądu?
