@@ -61,4 +61,41 @@ Wskaźnik ryzyka wielogenowego agreguje informacje o licznych wariantach. Jego t
 Czynność nerek i wątroby może wpływać na ekspozycję na leki i inne substancje. Sam wiek kalendarzowy nie zastępuje oceny klinicznej. Naturopata powinien uwzględniać potrzebę konsultacji przy chorobach narządowych i nie dobierać samodzielnie dawek leków poza posiadanymi uprawnieniami.
 
 
+## 1.9.11. Personalizacja żywienia
+
+Plan żywienia uwzględnia potrzeby energetyczne, stan odżywienia, choroby, preferencje, dostępność produktów i możliwości przygotowania posiłków. Restrykcyjna dieta oparta na niezwalidowanym teście może prowadzić do niedoborów. Przy chorobach wymagających leczenia dietetycznego potrzebna jest odpowiednia współpraca specjalistyczna.
+
+## 1.9.12. Personalizacja aktywności fizycznej
+
+Dobór aktywności zależy od funkcjonowania, tolerancji wysiłku, celu i przeciwwskazań. Program powinien zawierać mierzalne cele i możliwość korekty. Nowe objawy alarmowe wymagają przerwania wysiłku i właściwej pomocy. Dane z urządzeń noszonych mogą wspierać monitorowanie, ale nie zastępują oceny medycznej.
+
+## 1.9.13. Preferencje i wspólne decyzje
+
+Osoby mogą różnie wartościować korzyści, ryzyko i obciążenia terapii. Należy przedstawiać opcje w porównywalnych jednostkach, uwzględniając niepewność. Wspólne decyzje nie oznaczają obowiązku zaoferowania metody niebezpiecznej lub nieskutecznej.
+
+## 1.9.14. Przypadek dydaktyczny
+
+Dwie osoby z podobnym celem zwiększenia aktywności mają odmienne ograniczenia: jedna pracuje zmianowo, druga opiekuje się niesamodzielnym bliskim. Personalizacja obejmuje porę, dostępność i formę aktywności, a nie koniecznie test genetyczny. Student opracowuje dwa wykonalne plany po odpowiedniej kwalifikacji i określa sposób monitorowania.
+
+```mermaid
+flowchart LR
+ A[Cel osoby] --> B[Ocena funkcji i ryzyka]
+ B --> C[Preferencje i zasoby]
+ C --> D[Plan indywidualny]
+ D --> E[Monitorowanie]
+ E --> B
+```
+
+## 1.9.15. Materiały źródłowe i multimedialne
+
+- [CPIC — wytyczne farmakogenetyczne](https://cpicpgx.org/guidelines/)
+- [NHGRI — genomika](https://www.genome.gov/)
+- [FDA — biomarkery](https://www.fda.gov/drugs/biomarker-qualification-program)
+- [YouTube — wykłady o farmakogenomice CPIC](https://www.youtube.com/results?search_query=CPIC+pharmacogenomics+lecture)
+- [YouTube — wykłady NHGRI o medycynie precyzyjnej](https://www.youtube.com/results?search_query=NHGRI+precision+medicine+lecture)
+- [Vimeo — medycyna precyzyjna](https://vimeo.com/search?q=precision%20medicine)
+
+Odnośniki społecznościowe są wyszukiwaniami tematycznymi. Konkretne nagrania, aktualność i licencje wymagają odrębnej kontroli.
+
+
 **Status:** pierwsza wersja w toku.
