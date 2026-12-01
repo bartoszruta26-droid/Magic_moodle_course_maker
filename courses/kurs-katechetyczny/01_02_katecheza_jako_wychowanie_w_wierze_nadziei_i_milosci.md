@@ -653,6 +653,10 @@ Uczestnik przygotowuje projekt pomocy rodzinie lub wspólnocie na podstawie fikc
 
 ### 49.6. Formacja w cyklu życia człowieka
 
+![Sześć okresów życia i priorytety wychowania katechetycznego](assets/01_02_ciaglosc_formacji.svg)
+
+*Rycina 4. Ciągłość formacji osobowej, rodzinnej i międzypokoleniowej.*
+
 Wychowanie katechetyczne wymaga rozróżnienia dojrzałości biologicznej, poznawczej, emocjonalnej, społecznej i religijnej. Rozwój tych wymiarów nie przebiega równomiernie. Osoba dorosła może potrzebować podstawowego wyjaśnienia pojęć religijnych, a dziecko może wykazywać dużą wrażliwość na sprawiedliwość. Wiek nie jest miarą godności ani intensywności wiary.
 
 | Okres życia | Priorytet wychowawczy | Praktyka | Kryterium dydaktyczne |
