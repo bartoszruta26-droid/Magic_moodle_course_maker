@@ -563,7 +563,7 @@ Temat: sprawiedliwość i miłosierdzie. Grupa pierwsza przygotowuje medytację 
 
 ### 49.1. Diagnoza potrzeb i dobór formy posługi
 
-Punktem wyjścia jest pytanie o rzeczywisty cel spotkania. Osoba, która po raz pierwszy styka się z chrześcijaństwem, potrzebuje przede wszystkim zrozumiałego przedstawienia orędzia i możliwości zadawania pytań. Osoba przygotowująca się do sakramentu potrzebuje uporządkowanej katechezy, natomiast uczestnik celebracji może potrzebować mistagogicznego wyjaśnienia jej znaczenia. Kierownictwo duchowe wymaga osobistej, dobrowolnej decyzji i nie stanowi obowiązkowego następstwa każdego spotkania.
+Dobór formy posługi opiera się na mapie pojęć z jednostki 2 oraz algorytmie z jednostki 26. Poniższa tabela rozszerza je o obserwowalne potrzeby i kryteria sprawdzenia efektów. Dobrowolność kierownictwa duchowego pozostaje warunkiem niezależnym od wyniku diagnozy.
 
 | Obserwowalna potrzeba | Dominująca forma | Metoda | Weryfikacja |
 |---|---|---|---|
@@ -608,7 +608,7 @@ Do tego samego zagadnienia powraca się na kolejnych poziomach z rosnącą zło�
 
 ### 49.4. Siedem cnót jako kryteria jakości dydaktycznej
 
-Katalog Księgi IVa można zastosować do oceny warsztatu katechety. Pobożność kieruje uwagę na służbę i szacunek dla osoby. Umiarkowanie pozwala dostosować ilość treści do możliwości uczestnika. Męstwo wspiera podejmowanie trudnych pytań bez agresji. Sprawiedliwość wymaga równych zasad i naprawiania błędów. Skrupulatność oznacza rzetelność źródłową, a nie przymusowe kontrolowanie każdej myśli. Roztropność pozwala ocenić adekwatność metody i własne kompetencje. Nadzieja podtrzymuje motywację bez składania obietnic, których prowadzący nie może spełnić.
+Macierz źródłową siedmiu cnót przedstawiono w jednostce 9. Poniższa tabela służy innemu celowi: ocenie warsztatu i planowaniu korekty. Męstwo nie usprawiedliwia agresji, Skrupulatność nie oznacza przymusowego kontrolowania myśli, a Nadzieja nie uzasadnia obietnic bez pokrycia.
 
 | Cnota | Wskaźnik pracy katechety | Praktyka naprawcza |
 |---|---|---|
@@ -915,3 +915,7 @@ Osiągnięcie liczby dziesięciu odsyłaczy nie jest równoznaczne z potwierdzen
 ### 50.22. Audyt redundancji — etap pierwszy
 
 Porównano 135 bloków lekcji 1.3 wewnętrznie oraz z 179 blokami lekcji 1.2 (main) i 118 blokami lekcji 1.1 (katecheza-01-01). Wybrano bloki dłuższe niż 180 znaków, rozdzielone pustymi liniami, pomijając bloki zaczynające się nagłówkiem, tabelą lub ogrodzeniem kodu. Po normalizacji tekstu wykonano 49 140 porównań zbiorów słów współczynnikiem Jaccarda. Przy progu 0,55 nie wykryto par. W dodatkowej kontroli identycznych wierszy dłuższych niż 65 znaków, z wyłączeniem nagłówków, nie wykryto duplikatów wewnątrz lekcji 1.3. Nie jest to pełna kontrola semantyczna: krótsze fragmenty, parafrazy, tabele i pozostałe rozdziały wymagają osobnego audytu. Nie usunięto treści. Powtarzanie macierzy cnót wymaga oceny funkcji dydaktycznej.
+
+### 50.23. Audyt redundancji tabel i objaśnień — etap drugi
+
+Zidentyfikowano 155 wierszy tabel z pominięciem separatorów Markdown. Przejrzano wybrane wiersze dotyczące cnót i form posługi oraz pełne jednostki 49.1 i 49.4. Skrócono dwa wprowadzenia powielające treść tabel, zachowując odrębne kryteria diagnostyczne, przykłady naprawcze i zastrzeżenia. Dodano odsyłacze do jednostek 2, 9 i 26. Zachowano macierze 25, 32, 38, 39 i 45, ponieważ zestawiają różne osie zastosowania: sakramenty, role rodzinne, etapy aktu i obrządki. Nie wykonano pełnego porównania semantycznego wszystkich tabel i lekcji. Dalsza kontrola obejmie rozwinięcia sakramentalne 50.2–50.8 oraz powtarzalność ćwiczeń.
