@@ -166,3 +166,72 @@ Dyskryminacja modelu oznacza zdolność porządkowania osób według ryzyka. Kal
 3. CDC. Family Health History and Cancer. [Wywiad i ryzyko rodzinne](https://www.cdc.gov/breast-ovarian-cancer-hereditary/risk-factors/family-health-history-and-the-brca1-and-brca2-genes.html).
 4. Tandy-Connor S i wsp. False-positive results released by direct-to-consumer genetic tests highlight the importance of clinical confirmation testing for appropriate patient care. *Genet Med*. 2018;20:1515–1521. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29565420/).
 5. Riley RD i wsp. Evaluation of clinical prediction models (part 2): how to undertake an external validation study. *BMJ*. 2024;384:e074820. [Artykuł](https://www.bmj.com/content/384/bmj-2023-074820).
+
+## 1.9.21. Badanie guza, badanie konstytucyjne i wynik przypadkowy
+
+Badanie molekularne guza może poszukiwać zmian nabytych (somatycznych) w komórkach nowotworowych, aby wesprzeć rozpoznanie, rokowanie lub kwalifikację do leczenia. Badanie konstytucyjne dotyczy cech genomu osoby i ma odmienne konsekwencje kliniczne oraz rodzinne. Wariant wykryty w guzie może być somatyczny lub konstytucyjny. Bez odpowiedniej oceny, a niekiedy porównania z materiałem właściwym do badania konstytucyjnego, nie można wnioskować o jego dziedziczności. Interpretacja zależy również od rodzaju nowotworu, zastosowanej metody i jakości materiału.
+
+| Pytanie | Dane potrzebne do odpowiedzi | Odpowiedzialność kliniczna |
+|---|---|---|
+| Czy cecha guza może pomóc wybrać leczenie? | Typ choroby, kontekst leczenia, zwalidowany test i aktualne wytyczne | Zespół onkologiczny |
+| Czy wynik może wskazywać obciążenie rodzinne? | Rodowód, rodzaj próbki, klasyfikacja i właściwe potwierdzenie | Zespół genetyki klinicznej |
+| Czy informacja wykracza poza pierwotny cel testu? | Zakres badania, uzgodnienia przed badaniem i zasady raportowania | Zespół prowadzący wraz z laboratorium |
+
+Znalezisko przypadkowe pojawia się przy realizacji innego celu badania. Wynik wtórny może pochodzić z celowego przeszukiwania ustalonej listy genów obok analizy głównego wskazania. Przed badaniem należy wyjaśnić zakres raportowania i przewidziane możliwości wyboru zgodnie z zasadami danego programu. Wynik może wpłynąć na bliskich, ale zapowiedź możliwych konsekwencji rodzinnych powinna poprzedzać przekazywanie danych.
+
+**Przypadek.** Pacjentka dowiaduje się z portalu o zmianie w guzie i prosi osobę prowadzącą warsztaty zdrowotne o interpretację dla córki. Zadaniem kursanta jest ustalić rodzaj próbki w opisie, pomóc przygotować pytania dla onkologa i poradni, a decyzje o dalszym badaniu uzależnić od oceny specjalistycznej.
+
+## 1.9.22. Od biomarkera do terapii celowanej
+
+Sama obecność receptora, białka lub wariantu nie gwarantuje korzyści z użycia leku. Decyzja kliniczna wymaga sprawdzenia konkretnego wskazania, sytuacji klinicznej i warunków, w których świadectwo działania uzyskano. Profil guza może różnić się między jego obszarami, przerzutami i punktami czasowymi. Na wynik wpływają jakość oraz typ próbki i granice oznaczenia. Profil z wcześniejszego etapu choroby może wymagać ponownej oceny przy zmianie sytuacji klinicznej.
+
+Rozpoznaj trzy poziomy wnioskowania: wykryta cecha, powiązanie z odpowiedzią i dowód korzyści w populacji o odpowiednim wskazaniu. W badaniach nad markerem predykcyjnym liczy się dowód różnicowania efektu interwencji. Jeżeli w badaniu włączono wyłącznie osoby markerowo dodatnie, można oceniać efekt w tej grupie, ale sam projekt nie rozstrzyga, jak duża jest różnica względem osób markerowo ujemnych. Przy lekturze uważaj na zastępowanie wyników istotnych dla pacjenta wyłącznie odpowiedzią w teście lub obrazowaniu.
+
+**Seminarium.** Dwie fikcyjne oferty sugerują znaczenie tej samej zmiany w różnych typach guza. W kolumnach zapisz wskazanie, populację badania, leczenie porównawcze i najważniejsze wyniki oceny bezpieczeństwa oraz skuteczności. Wskaż informacje, bez których nie można uogólnić wniosku na drugi typ guza. W pracy edukacyjnej zalecenia onkologiczne pozostają w gestii właściwego zespołu.
+
+## 1.9.23. Farmakogenomika w praktyce i ograniczenia wytycznych
+
+Zalecenia farmakogenetyczne odnoszą się do określonej pary gen–lek i określonego kontekstu klinicznego. CPIC wskazuje przede wszystkim, jak wykorzystać dostępny wynik genotypowania w decyzji o leku. Ustalenie, czy i kiedy zlecić badanie, bywa odrębnym zadaniem regulacyjnym lub organizacyjnym. Na przykład zalecenie dotyczące CYP2C19 i klopidogrelu opisuje znaczenie genotypu w kontekście poszczególnych wskazań. Zalecenie EMA dotyczące niedoboru DPD ma znaczenie przed wskazanymi postaciami leczenia fluoropirymidynami, a jego zastosowanie zależy od produktu i drogi podania.
+
+W badaniu wdrożeniowym PREPARE oceniano strategię panelu genów połączoną z określonymi zaleceniami i organizacją wspomagania decyzji. Projekt obejmował klastrową randomizację oraz podejście otwarte i krzyżowe na poziomie wdrożenia. Uzyskany wynik odnosi się do badanych leków, ośrodków i sposobu reagowania na wynik. Przy ocenie dowodu o działaniach niepożądanych warto ustalić sposób ich wykrywania i wpływ jawności interwencji na zgłoszenia.
+
+| Element przekazania wyniku | Dlaczego ma znaczenie |
+|---|---|
+| Lek, wskazanie i chronologia terapii | Ten sam gen może inaczej wpływać na różne terapie i decyzje |
+| Raport, data, zakres wykrytych wariantów | Zmniejsza ryzyko odczytu wyniku poza granicami metody |
+| Leki równoległe i preparaty dostępne bez recepty | Pomaga rozpoznać wpływ interakcji na odpowiedź |
+| Kontakt z zespołem prowadzącym | Zapewnia właściwą ścieżkę decyzji oraz ciągłość leczenia |
+
+**Pytanie egzaminacyjne.** Czy wytyczne wykorzystania wyniku dla pary gen–lek automatycznie stanowią wskazanie do wykonania panelu u każdej osoby? **Klucz:** kwalifikacja do badania i zastosowanie posiadanego wyniku odpowiadają na różne pytania. Należy ustalić wskazanie, cel decyzji oraz warunki lokalnego stosowania wytycznych.
+
+## 1.9.24. Fenokonwersja, interakcje i czynność narządów
+
+Fenokonwersja w farmakogenomice oznacza rozbieżność między fenotypem przewidywanym z genotypu a faktyczną aktywnością metaboliczną w danych warunkach. Przykładowo lek hamujący enzym CYP2D6 może obniżyć efektywną aktywność u osoby, której genotyp sugeruje prawidłowy metabolizm. Tego rodzaju zależność ma znaczenie tylko dla odpowiednich substratów i określonych warunków. Zmiany w filtracji nerkowej, czynności wątroby, wieku, odżywieniu i zakresie leczenia mogą dodatkowo zmieniać ekspozycję na lek. Z aktualnej listy leków warto zebrać nazwę, dawkę zapisaną przez osobę uprawnioną, drogę podania, daty zmian i używane dodatki.
+
+```mermaid
+flowchart TD
+    G["Raport genotypu"] --> P["Przewidywana aktywność enzymu"]
+    L["Leki i preparaty"] --> K["Aktualna ocena odpowiedzi"]
+    P --> K
+    R["Czynność narządów i stan zdrowia"] --> K
+    K --> Z["Interpretacja w zespole prowadzącym"]
+```
+
+**Studium przypadku.** Osoba leczona przewlekle zgłasza gorszą tolerancję po kilku jednoczesnych zmianach i przynosi raport „prawidłowy metabolizm”. Uczeń ustala kolejność zmian, zapisuje zgłaszane objawy, sprawdza aktualny wykaz stosowanych preparatów i kieruje informację do zespołu prowadzącego zgodnie z pilnością. Wynik genetyczny należy uwzględnić obok pozostałych danych. Przy gwałtownych, ciężkich objawach priorytetem jest natychmiastowa pomoc, bez czekania na interpretację raportu.
+
+## 1.9.25. Dopasowanie markerów do badanej populacji
+
+Walidacja zewnętrzna weryfikuje model lub marker w danych innych niż wykorzystane w opracowaniu. Do zastosowania znaczenie mają m.in. częstość choroby, profil wieku, stopień zaawansowania, aparat i materiał oraz sposób kwalifikacji. Predykcja u osób kierowanych do poradni specjalistycznej może mieć inną użyteczność w badaniu populacyjnym. Wskaźniki wielogenowe wymagają szczególnej uwagi wobec reprezentacji populacji, kalibracji lokalnej oraz konsekwencji nierównego dostępu do badań potwierdzających. Samookreślana tożsamość społeczna i pochodzenie genetyczne odnoszą się do różnych cech.
+
+**Zadanie obliczeniowe.** W fikcyjnej grupie 1000 osób z częstością choroby 10% test o czułości 90% i swoistości 90% wykrywa 90 prawdziwie dodatnich i 90 fałszywie dodatnich. Dodatnia wartość predykcyjna wynosi 50%. Przy częstości 1%, z zachowaniem tych samych założeń, przypada 9 wyników prawdziwie dodatnich i 99 fałszywie dodatnich, czyli około 8,3%. Założenie niezmienionej czułości i swoistości upraszcza przykład. W praktyce parametry mogą zmienić się również z powodu różnic klinicznych i technicznych.
+
+**Kryterium zaliczenia ćwiczenia.** Student poprawnie buduje obie tablice 2 × 2, wskazuje mianownik wartości predykcyjnej i omawia konsekwencje fałszywie dodatnich wyników przy rozszerzeniu testowania na populację niższego ryzyka.
+
+### Piśmiennictwo do 1.9.21–1.9.25
+
+1. National Cancer Institute. [Biomarker Testing for Cancer Treatment](https://www.cancer.gov/about-cancer/treatment/types/biomarker-testing-cancer-treatment).
+2. Lee CR i wsp. CPIC Guideline for CYP2C19 Genotype and Clopidogrel Therapy: 2022 Update. *Clin Pharmacol Ther*. 2022;112:959–967. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35034351/).
+3. EMA. [Zalecenia przed leczeniem fluoropirymidynami oraz odrębne informacje dotyczące flucytozyny](https://www.ema.europa.eu/en/news/ema-recommendations-dpd-testing-prior-treatment-fluorouracil-capecitabine-tegafur-and-flucytosine).
+4. Swen JJ i wsp. A 12-gene pharmacogenetic panel to prevent adverse drug reactions. *Lancet*. 2023;401:347–356. [DOI](https://doi.org/10.1016/S0140-6736(22)01841-4).
+5. Martin AR i wsp. Clinical use of current polygenic risk scores may exacerbate health disparities. *Nat Genet*. 2019;51:584–591. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30926966/).
+6. Duarte JD i wsp. CPIC Guideline for Selected Genotypes and Beta-Blocker Therapy. *Clin Pharmacol Ther*. 2024. [DOI i pełny tytuł](https://doi.org/10.1002/cpt.3351).
