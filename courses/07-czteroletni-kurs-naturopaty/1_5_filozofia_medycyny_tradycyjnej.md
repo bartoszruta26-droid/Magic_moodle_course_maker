@@ -652,3 +652,20 @@ Przykładowy kwestionariusz obejmuje miejsce i okres poznania zwyczaju, osobę p
 ### Materiał multimedialny do seminarium
 
 [Oficjalny kanał NCCIH na YouTube](https://www.youtube.com/@NIH_NCCIH) zawiera nagrania dotyczące tradycji medytacyjnych oraz badań nad praktykami komplementarnymi. W katalogu kanału odszukaj „Meditation: Origins and Traditions” oraz „Meditation: Research Challenges”. Porównaj pytania historyczne z pytaniami eksperymentalnymi. Potwierdzono obecność tytułów w publicznym katalogu kanału; nie sprawdzono pełnego nagrania ani polskich napisów.
+
+## Warsztat przekrojowy — Od tradycji do oceny naukowej
+
+```mermaid
+flowchart TD
+ A[Udokumentowana praktyka tradycyjna] --> B[Identyfikacja surowca i kontekstu]
+ B --> C[Ocena jakości i toksyczności]
+ C --> D[Badania skuteczności]
+ D --> E[Ocena pewności dowodów]
+ E --> F[Decyzja dla konkretnego wskazania]
+```
+
+**Ćwiczenie:** Rozróżnij wartość kulturową praktyki od dowodu skuteczności klinicznej.
+
+Wykorzystaj zamieszczony wcześniej film WHO o roli medycyny tradycyjnej, komplementarnej i integracyjnej.
+
+Omów cztery obszary strategii WHO 2025–2034: dowody, bezpieczeństwo i jakość, integrację systemową oraz szersze znaczenie społeczne i środowiskowe. Strategia nie jest potwierdzeniem skuteczności każdej metody.
