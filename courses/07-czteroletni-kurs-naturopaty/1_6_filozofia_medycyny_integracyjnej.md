@@ -156,6 +156,91 @@ Produkt naturalny może zawierać substancje farmakologicznie aktywne. Oceniają
 4. Sprawdzić ryzyko interakcji we właściwych źródłach i skonsultować je z lekarzem lub farmaceutą.
 5. Udokumentować wspólną decyzję bez samodzielnego odstawiania koniecznych leków.
 
+
+## 1.6.13. Opieka nad osobą z bólem przewlekłym
+
+Ból przewlekły wymaga rozróżnienia prawdopodobnego mechanizmu, chorób współistniejących, wpływu na funkcjonowanie i sytuacji społecznej. Plan integracyjny może obejmować leczenie prowadzone przez właściwy zespół, rehabilitację, edukację i odpowiednio dobrane działania wspierające. Nie należy przenosić wyniku badania jednej techniki na każdą lokalizację bólu.
+
+### Przykład pomiaru
+
+Skala intensywności bólu opisuje doświadczenie pacjenta, ale nie wystarcza do oceny skuteczności programu. Warto rozważyć miary funkcji, snu, możliwości pracy oraz udziału w życiu rodzinnym. Wymaga to ustalenia stanu wyjściowego i terminu ponownej oceny. Nowy postępujący niedowład, zaburzenia zwieraczy lub ostry uraz wymagają pilnej diagnostyki.
+
+## 1.6.14. Opieka integracyjna w onkologii
+
+Praktyki wspomagające mogą dotyczyć nudności, lęku, zmęczenia i jakości życia, ale nie są automatycznie metodami zwalczania nowotworu. Należy odróżniać wynik dotyczący samopoczucia od wyniku dotyczącego przeżycia lub progresji choroby. Współpraca z zespołem onkologicznym obejmuje weryfikację preparatów, ryzyka krwawień, stanu skóry oraz chorób współistniejących.
+
+W przypadku osoby z neutropenią i gorączką priorytetem jest pilne postępowanie według instrukcji zespołu. Program integracyjny nie może opóźniać pomocy. W sytuacji nasilonego cierpienia należy umożliwić dostęp do odpowiedniej opieki objawowej, psychoonkologicznej i — jeśli osoba tego chce — duszpasterskiej.
+
+## 1.6.15. Integracja w pediatrii i medycynie rozwojowej
+
+Dziecko wymaga odrębnej oceny skuteczności i bezpieczeństwa, ponieważ metabolizm, fizjologia i potrzeby komunikacyjne zmieniają się wraz z rozwojem. Preparat oceniany u dorosłych nie jest automatycznie właściwy dla dziecka. W praktykach wspierających należy uwzględnić zgodę wymaganą prawem oraz możliwość wyrażania preferencji przez małoletniego.
+
+Zabawy ruchowe, muzyka i przewidywalna rutyna mogą wspierać rozwój i komfort, ale nie zastępują szczepień ani leczenia chorób. Ciężka duszność, sinienie, drgawki lub zaburzenia świadomości wymagają pilnej pomocy medycznej.
+
+## 1.6.16. Integracja w geriatrii
+
+Wielochorobowość, wielolekowość, kruchość i zmienne możliwości funkcjonalne powodują, że dodanie kolejnej procedury nie zawsze jest korzystne. W planie geriatrycznym istotne mogą być dostępność transportu, komunikacja, profilaktyka upadków i ograniczenie obciążenia opiekuna. Krótkie zajęcia ruchowe mogą być bardziej dostępne niż skomplikowany harmonogram terapii.
+
+| Wyzwanie | Cel organizacyjny |
+|---|---|
+| Wielolekowość | Aktualna lista produktów i konsultacja interakcji |
+| Ograniczony słuch | Czytelna komunikacja |
+| Ryzyko upadku | Bezpieczne środowisko i odpowiednia ocena |
+| Samotność | Dobrowolny kontakt społeczny |
+| Zmęczenie opiekuna | Wsparcie wytchnieniowe |
+
+Nowe splątanie u seniora wymaga oceny medycznej; nie powinno być interpretowane jako zwykłe starzenie ani „reakcja energetyczna”.
+
+## 1.6.17. Integracja w opiece paliatywnej
+
+W opiece paliatywnej priorytetami mogą być komfort, możliwość kontaktu z bliskimi i ograniczenie uciążliwości objawów. Program wspierający powinien być krótszy i elastyczny, jeśli osoba szybko się męczy. Nie można uzależniać leczenia bólu od wykonania ćwiczeń ani modlitwy.
+
+Koncepcja cierpienia wielowymiarowego pomaga rozpoznać potrzeby fizyczne, psychiczne, społeczne i duchowe. Nie oznacza, że wszystkie objawy mają podłoże psychiczne. Właściwe leczenie objawowe pozostaje centralne, a duchowe towarzyszenie jest dobrowolne.
+
+## 1.6.18. Integracja medycyny pracy i zdrowia środowiskowego
+
+Zdrowie zależy także od warunków pracy, jakości powietrza, organizacji czasu i dostępności bezpiecznych przestrzeni. Działania indywidualne nie zastępują usuwania zagrożeń środowiskowych. Osoba narażona na szkodliwe substancje potrzebuje oceny i kontroli ekspozycji, a nie wyłącznie programu relaksacyjnego.
+
+### Hierarchia działań
+
+Pierwszeństwo mają rozwiązania organizacyjne i techniczne, następnie odpowiednio dobrane środki ochronne oraz edukacja. Program ruchowy, odpoczynku lub pracy z napięciem może uzupełniać te działania. Nie należy obarczać pracownika odpowiedzialnością za chorobę wynikającą z niebezpiecznych warunków pracy.
+
+## 1.6.19. Integracyjne programy zdrowia rodzinnego
+
+Rodzina może wspierać realizację zaleceń i opiekę długoterminową, ale jej członkowie mają odrębne potrzeby i prawa. Nie każda osoba chce ujawniać bliskim informacje zdrowotne. Praca środowiskowa wymaga rozpoznania zasobów oraz barier bez moralizowania.
+
+### Karta rodzinnego planu wsparcia
+
+| Pole | Treść |
+|---|---|
+| Cel osoby | Konkretna potrzeba |
+| Zgoda | Zakres informacji dla bliskich |
+| Obowiązki | Uzgodnione, dobrowolne zadania |
+| Instytucje | Właściwe miejsca kontaktu |
+| Ryzyko przeciążenia | Możliwość odpoczynku opiekuna |
+| Przegląd | Termin wspólnej oceny |
+
+Duszpasterstwo rodzinne może wspierać więzi i nadzieję, jeżeli jest dobrowolne i nie zastępuje dostępu do świadczeń zdrowotnych.
+
+## 1.6.20. ICF jako wspólny język funkcjonowania
+
+Międzynarodowa Klasyfikacja Funkcjonowania, Niepełnosprawności i Zdrowia pozwala analizować funkcje i struktury ciała, aktywność, uczestnictwo oraz czynniki środowiskowe. Nie jest konkurencyjnym systemem rozpoznawania przyczyn choroby, lecz narzędziem uzupełniającym opis funkcjonowania.
+
+### Przypadek dydaktyczny
+
+Osoba po zakończonym leczeniu złamania zgłasza trudność z wyjściem z domu. Zespół analizuje sprawność ruchową, dostępność schodów, wsparcie transportowe i cel społeczny. Ćwiczenia, zaopatrzenie ortopedyczne, edukacja oraz pomoc organizacyjna mogą odpowiadać na różne bariery. Nie każda z tych interwencji jest terapią medyczną, ale ich koordynacja ma znaczenie dla uczestnictwa.
+
+```mermaid
+flowchart TD
+ A[Priorytet pacjenta] --> B[Ocena choroby i funkcjonowania]
+ B --> C[Cel według ICF]
+ C --> D[Wybór właściwych świadczeń]
+ D --> E[Wsparcie środowiskowe i dobrowolne działania komplementarne]
+ E --> F[Pomiar funkcjonowania]
+ F --> C
+```
+
+
 ## Literatura ramowa do dalszego opracowania
 
 - [WHO — Global traditional medicine strategy 2025–2034](https://www.who.int/publications/i/item/9789240113176): ramy jakości, bezpieczeństwa, badań i integracji.
