@@ -12,6 +12,9 @@ Po ukończeniu uczący się potrafi: 1) odróżnić argument filozoficzny, ustal
 
 ### 1. Rozum jako zdolność poznawania i oceny
 
+**Pogłębienie analityczne:** Rozumowanie wymaga odróżnienia przesłanki od wniosku. W zadaniu o odpowiedzialności moralnej uczestnik wskazuje fakt, normę i związek między nimi; ocenia również, czy brakujące informacje zmieniają wniosek.
+
+
 Rozum w antropologii filozoficznej pozwala człowiekowi rozpoznawać związki, formułować sądy i poddawać je krytyce. W katechezie nie chodzi o porzucenie argumentacji na rzecz autorytetu, lecz o właściwe rozpoznanie, co jest twierdzeniem historycznym, interpretacją, normą, a co aktem wiary. KKK 31–35 opisuje drogi poznania Boga, nie przedstawiając ich jako wyników eksperymentu laboratoryjnego. Zdolność do rozumowania nie jest miarą godności osoby; osoby o ograniczonym dostępie do języka i edukacji mają równą wartość.
 
 **Praktyczne zastosowanie:** Uczestnik ma porównać dwa zdania: «istnieje dokument określający katechezę» oraz «jego przesłanie jest dla mnie przekonujące». Pierwsze podlega sprawdzeniu bibliograficznemu, drugie ujawnia postawę osobistą. Katecheta nie stosuje jednego kryterium wobec obu.
@@ -20,6 +23,9 @@ Rozum w antropologii filozoficznej pozwala człowiekowi rozpoznawać związki, f
 
 ### 2. Rozum, wiara i zakres metod badawczych
 
+**Pogłębienie analityczne:** Metoda eksperymentalna bada obserwowalne zależności, natomiast argument metafizyczny dotyczy innych pytań. Rozróżnienie nie zwalnia twierdzeń empirycznych formułowanych w kontekście religijnym z obowiązku sprawdzania.
+
+
 Encyklika *Fides et ratio* wskazuje na dialog wiary i rozumu. Metoda filozoficzna pyta o podstawy rozumowania, teologia interpretuje Objawienie w ramach tradycji, a nauki empiryczne badają obserwowalne zjawiska. Narzędzia tych dyscyplin współpracują, ale nie są wymienne. Nie można z przeżycia duchowego wyprowadzać medycznej skuteczności terapii, podobnie jak z wyniku pomiaru fizjologicznego bezpośrednio wnioskować o ważności sakramentu.
 
 **Praktyczne zastosowanie:** Zespół analizuje twierdzenie o wpływie modlitwy na zdrowie. Rozdziela osobiste świadectwo, pytanie o sens religijny i hipotezę o mierzalnym skutku. Dla tej ostatniej wymienia kontrolę czynników zakłócających, zgodę uczestnika i kryterium wyniku.
@@ -27,6 +33,9 @@ Encyklika *Fides et ratio* wskazuje na dialog wiary i rozumu. Metoda filozoficzn
 **Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ### 3. Granice dowodu i uczciwość epistemiczna
+
+**Pogłębienie analityczne:** Świadectwo osobiste może uzasadniać zaufanie rozmówcy, ale nie jest automatycznie dowodem uniwersalnym. Uczestnik powinien umieć wskazać alternatywne wyjaśnienia doświadczenia.
+
 
 
 #### Tabela. Typy twierdzeń
@@ -66,6 +75,9 @@ W katechezie występują różne rodzaje uzasadnień: odwołanie do tekstu bibli
 
 ### 4. Sumienie jako sąd rozumu praktycznego
 
+**Pogłębienie analityczne:** Sąd sumienia dotyczy konkretnego działania. KKK 1778 pozwala odróżnić go od ogólnego poczucia winy; w analizie przypadku należy ustalić przedmiot czynu i okoliczności.
+
+
 ![Sąd sumienia — Sumienie stosuje normę do konkretnego czynu; emocja może dostarczyć informacji, lecz nie zastępuje osądu.](assets/01_08_4_schemat.svg)
 
 *Interpretacja ilustracji:* Sumienie stosuje normę do konkretnego czynu; emocja może dostarczyć informacji, lecz nie zastępuje osądu.
@@ -99,6 +111,9 @@ KKK 1776–1802 przedstawia sumienie jako wewnętrzny sąd moralny, poprzez któ
 
 ### 5. Prawość sumienia i możliwość błędu
 
+**Pogłębienie analityczne:** Błąd sumienia i odpowiedzialność za błąd to odrębne kwestie. KKK 1790–1793 rozróżnia obowiązek postępowania zgodnie z pewnym sądem sumienia i problem zawinionej niewiedzy.
+
+
 KKK 1786–1794 omawia rozeznanie wątpliwe oraz sąd błędny. Człowiek może postępować w przekonaniu o słuszności i jednocześnie mylić się co do faktów albo obowiązków. Dlatego edukacja obejmuje rozwój poznawczy, sprawdzanie informacji i gotowość do korekty. Wychowawca powinien odróżniać błąd interpretacyjny od świadomej manipulacji, a przypisywanie złej intencji traktować jako wniosek wymagający solidnych podstaw.
 
 **Praktyczne zastosowanie:** W symulacji uczestnik otrzymuje niepełne dane o konflikcie rodzinnym. Najpierw zapisuje sąd, następnie otrzymuje nowe fakty i aktualizuje decyzję. Oceniana jest poprawność rozumowania, nie upór.
@@ -106,6 +121,9 @@ KKK 1786–1794 omawia rozeznanie wątpliwe oraz sąd błędny. Człowiek może 
 **Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ### 6. Formowanie sumienia przez słowo, dialog i praktykę
+
+**Pogłębienie analityczne:** Formacja sumienia wymaga praktyki rozważania decyzji, a nie tylko zapamiętywania zakazów. Uczestnik porównuje dwie możliwe decyzje i wskazuje dobro chronione przez każdą z nich.
+
 
 KKK 1783–1785 łączy wychowanie sumienia z nauką, modlitwą, radą innych osób i wytrwałą korektą. Należy jednak odróżnić pomoc w ocenie od odbierania sprawczości. Dobry mentor przedstawia racje, pyta o rozumienie i wspiera samodzielny wybór, bez wykorzystywania zależności emocjonalnej lub religijnej. Uczenie się odpowiedzialności dokonuje się również przez praktyczne działanie i analizę jego skutków.
 
