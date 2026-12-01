@@ -1163,3 +1163,20 @@ Materiały zidentyfikowano w publicznych wynikach wyszukiwania 1 grudnia 2026 r.
 **Zadanie:** porównaj nagrania tai chi pod względem podstawy podparcia, przenoszenia ciężaru i adaptacji dla seniora. Oddziel obserwacje od dowodów klinicznych.
 
 **Status:** gruntowna rozbudowa w toku; źródła i multimedia wymagają odrębnej kontroli.
+
+## Warsztat przekrojowy — Ocena bezpieczeństwa metody komplementarnej
+
+```mermaid
+flowchart TD
+ A[Cel pacjenta] --> B[Dowody dla wskazania]
+ B --> C[Ocena ryzyka i interakcji]
+ C --> D{Czy metoda opóźnia leczenie?}
+ D -->|Tak| E[Zmiana planu i konsultacja]
+ D -->|Nie| F[Wspólna decyzja i monitorowanie]
+```
+
+**Ćwiczenie:** Porównaj deklarowany cel metody z mierzalnym wynikiem klinicznym. Zidentyfikuj ryzyka i granice kompetencji.
+
+**Multimedia:** [WHO – Traditional, complementary and integrative medicine strengthens health systems](https://www.youtube.com/watch?v=XRjZSD7HIfo) (17.12.2025). Metadane sprawdzone 1.12.2026; odtwarzania nie testowano.
+
+Omów cztery obszary strategii WHO 2025–2034: dowody, bezpieczeństwo i jakość, integrację systemową oraz szersze znaczenie społeczne i środowiskowe. Strategia nie jest potwierdzeniem skuteczności każdej metody.
