@@ -276,7 +276,7 @@ Zaplanuj 60 minut: 10 minut dialogu, 15 minut pracy z tekstem biblijnym, 15 minu
 
 ## 30. Źródła zweryfikowane w tym przebiegu
 
-- [KPK, księga II, kan. 208–329](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html).
+- [KPK, księga II, kan. 208–329](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html).
 - [KPK, księga III, kan. 756–780](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann756-780_en.html).
 - [KPK, księga III, tekst łaciński](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIII_la.html).
 - [KKK, obowiązki członków rodziny, 2221–2231](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html).
@@ -1000,3 +1000,17 @@ Kontrola 1.12.2026, repozytorium Objawienie, main: IVa blob 686780948ac933d34cc6
 | [KPK 1008–1009, 1012–1013](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html) | Oficjalny tekst katolicki określa święcenia jako sakrament, wskazuje nałożenie rąk i modlitwę konsekracyjną oraz mandat papieski dla konsekracji biskupiej. Rozbieżność zachowano jawnie. |
 
 Sprawdzenie tekstów nie jest dowodem zatwierdzenia ksiąg przez Stolicę Apostolską. Pozostałe księgi i szczegółowe odsyłacze wymagają aktualnej kontroli. Nie powiela się pełnej macierzy z jednostki 9.
+
+### 50.32. Konkordancja Ia, V, Va, XII i XCIX
+
+Kontrola 1.12.2026, aktualne pliki main repozytorium Objawienie. Zakres kontroli obejmuje wskazane fragmenty, nie pełne wszystkie kanony.
+
+| Księga i wersja blob | Zakres |
+|---|---|
+| Ia — 8f56de21bf195d799a5c2a2aacb42443f9d3e290 | Kan. 1a, 7a, 9a: wspólnota i służebna odpowiedzialność. |
+| V — efb6dcedd46b0c08e1e8ab65557019d4df8894fd | Kan. 290–291, 304, 309: role i kolegialność Triarchii. |
+| Va — 2c564a11f97774f81d4b222dce94a9047261cbd6 | Preambuła 1–7: zakres posługi, różnica między rolą domową a urzędem kanonicznym. |
+| XII — 59fa95f8202a5a0f2ffe5dcc1ac313018e7ac7be | Kolejność Ordo–Caritas oraz znaczenia siedmiu stopni; nie sprawdzono w tym przebiegu ponownie wszystkich przyporządkowań darów. |
+| XCIX — 56ed73b8a45e22a8a77e2dbb8780e7da4dcb458e | Kan. 782, 784, 798, 806: kategorie oceny, odpowiedzialność, emocje i odpoczynek. |
+
+Sprawdzono ponadto [KPK 208–231](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html), zwłaszcza 217–220 i 225–226: wychowanie chrześcijańskie, wolność wyboru stanu życia, prywatność, apostolstwo i wychowanie dzieci. Poprawiono adres źródła w bibliografii. Nie stwierdzono potrzeby powielania omawianych treści. Kontrola odsyłaczy filmowych i importu pozostaje otwarta.
