@@ -66,7 +66,7 @@ Własny Kodeks w Księdze Ia, kan. 1a–3a, określa Kościół Domowy i Kości�
 
 Kan. 5a Księgi Ia opisuje Ród jako wspólnotę więzi, pamięci i przekazywania dobra. Kan. 8a wyróżnia Głowę Rodu, Małżonkę, Potomstwo oraz Triarchię. Księga Va, kan. 289–293, rozwija kolegialną odpowiedzialność. Pierwszeństwo funkcji oznacza większą odpowiedzialność, a nie większą wartość osoby.
 
-~~~mermaid
+```mermaid
 flowchart TD
  R["Ród — wspólne dobro"] --> O["Ojciec — troska i prowadzenie"]
  R --> M["Matka — współodpowiedzialność i nadzór"]
@@ -75,7 +75,7 @@ flowchart TD
  M --> T
  P --> T
  T --> D["Służba, modlitwa, wychowanie, ochrona"]
-~~~
+```
 
 Małżonka uczestniczy w posłudze z własnej godności i odpowiedzialności, nie wyłącznie z delegacji męża (kan. 291). Potomstwo pozostaje podmiotem praw. W sprawach zdrowia, ciała i sumienia decyzja większości nie zastępuje osobistej zgody (kan. 292). W sytuacji nagłego zagrożenia każdy może podjąć konieczne działanie ochronne (kan. 290).
 
