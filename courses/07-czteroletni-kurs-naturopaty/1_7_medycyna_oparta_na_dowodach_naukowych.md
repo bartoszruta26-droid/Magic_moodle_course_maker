@@ -288,4 +288,17 @@ Student wybiera badanie dotyczące masażu, ćwiczeń lub fitoterapii. Określa 
 Adresy społecznościowe są propozycjami wyszukiwania, nie zweryfikowanymi nagraniami. Przed wykorzystaniem należy sprawdzić autora, zgodność tematyczną i licencję.
 
 
+## 1.7.41. Transportowalność wyników badań
+
+Trafność wewnętrzna dotyczy wiarygodności oszacowania efektu w badanej populacji. Trafność zewnętrzna dotyczy możliwości zastosowania wyniku poza nią. Wykluczenie seniorów, kobiet ciężarnych i osób z wielochorobowością może ograniczyć zastosowanie nawet poprawnie przeprowadzonego badania. Należy porównać rozkład modyfikatorów efektu, warunki wykonania procedury i ryzyko wyjściowe. Nie należy utożsamiać braku dowodów w podgrupie z dowodem braku działania.
+
+## 1.7.42. Interpretacja analiz podgrup
+
+Istotny wynik w jednej podgrupie i nieistotny w drugiej nie dowodzi różnicy efektów. Potrzebny jest test interakcji oraz ocena wiarygodności hipotezy. Analizy zaplanowane przed poznaniem wyników, oparte na uzasadnieniu biologicznym i potwierdzone niezależnie mają większą wartość niż przypadkowo odkryte zależności. W małych podgrupach przedziały ufności mogą być bardzo szerokie.
+
+## 1.7.43. Badania jakościowe i doświadczenie pacjenta
+
+Wywiady pogłębione mogą wyjaśnić bariery uczestnictwa, znaczenie objawów i przyczyny rezygnacji z programu. Analiza tematyczna wymaga jawnego opisu kodowania, doboru uczestników i refleksyjności badacza. Cytat ilustruje doświadczenie, ale nie jest miarą częstości ani dowodem przyczynowym. Wyniki jakościowe pomagają projektować interwencje i dobierać istotne klinicznie punkty końcowe.
+
+
 **Status:** rozpoczęto opracowanie; materiał wymaga rozbudowy i recenzji.
