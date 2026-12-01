@@ -537,6 +537,172 @@ Fikcyjna osoba po leczeniu urazu kończyny dolnej chce powrócić do spacerów. 
 Proponowana rubryka: poprawność merytoryczna 0–4 pkt, zastosowanie do przypadku 0–3 pkt, bezpieczeństwo i autonomia 0–3 pkt. Próg 7/10 z obowiązkowym rozpoznaniem zagrożeń. Rubryka ma charakter dydaktyczny, nie jest narzędziem klinicznym. Bibliografia i multimedia zostaną uzupełnione w odrębnym przebiegu.
 
 
+
+## 1.4.38. Medycyna komplementarna w opiece paliatywnej i hospicyjnej
+
+Opieka paliatywna służy poprawie jakości życia osób z chorobami zagrażającymi życiu oraz ich bliskich. Może być prowadzona równolegle z leczeniem ukierunkowanym na chorobę. Nie oznacza rezygnacji z leczenia ani ograniczenia troski do ostatnich dni życia. Wybór metod wspomagających powinien wynikać z priorytetów osoby, aktualnego stanu klinicznego i obciążenia procedurami.
+
+### Wielowymiarowość cierpienia
+
+Koncepcja bólu totalnego zwraca uwagę na współistnienie cierpienia fizycznego, psychicznego, społecznego i duchowego. Nie oznacza, że każdy z tych wymiarów ma identyczną przyczynę lub wymaga takiej samej interwencji. Leczenie bólu, duszności, nudności i innych objawów pozostaje zadaniem właściwego zespołu medycznego. Obecność bliskich, dobrowolna modlitwa, muzyka i dostosowanie otoczenia mogą wspierać komfort, ale nie zastępują farmakoterapii objawowej.
+
+| Potrzeba | Działanie wspomagające | Warunek bezpieczeństwa |
+|---|---|---|
+| Odpoczynek | Ograniczenie hałasu i liczby wizyt | Poszanowanie preferencji chorego |
+| Kontakt | Rozmowa lub spokojna obecność | Prawo do ciszy i odmowy |
+| Komfort dotykowy | Delikatny kontakt za zgodą | Uwzględnienie zmian skórnych, bólu i kruchości kości |
+| Potrzeby egzystencjalne | Kontakt z wybranym duszpasterzem | Brak przymusu światopoglądowego |
+| Wsparcie rodziny | Pomoc organizacyjna i wytchnienie | Uzgodnienie zakresu odpowiedzialności |
+
+### Zmiana celów w przebiegu choroby
+
+W miarę postępu choroby priorytetem może stać się ograniczenie wysiłku związanego z terapią. Osoba, która wcześniej ceniła aktywne zajęcia, może preferować krótką rozmowę lub samotny odpoczynek. Nie należy interpretować zmiany preferencji jako braku motywacji. Przy nasileniu objawów trzeba skontaktować się z zespołem zgodnie z indywidualnym planem opieki; w sytuacji bezpośredniego zagrożenia życia postępować zgodnie z ustalonym planem ratunkowym i obowiązującymi zasadami pomocy.
+
+### Studium przypadku: proporcjonalność troski
+
+Fikcyjna osoba z zaawansowaną chorobą nowotworową prosi o spokojną muzykę, lecz po kilku minutach odczuwa zmęczenie. Rodzina nalega na dokończenie godzinnej sesji, wierząc, że przerwanie osłabi efekt. Uczestnik powinien uznać aktualną wolę chorego, zakończyć sesję i wyjaśnić rodzinie różnicę między wsparciem a obowiązkiem terapeutycznym. Nowe lub nasilające się objawy przekazuje zespołowi. Kryterium powodzenia jest adekwatność opieki, a nie czas wykonania zabiegu.
+
+### Duchowość i żałoba
+
+Chrześcijańskie miłosierdzie może wyrażać się przez towarzyszenie umierającemu, pomoc rodzinie i poszanowanie sumienia. Nie wolno obiecywać wyleczenia w zamian za określoną praktykę religijną. Żałoba jest zróżnicowanym doświadczeniem; nie ma obowiązkowej kolejności etapów ani uniwersalnego terminu zakończenia. Osobom z nasilonym cierpieniem należy umożliwić dostęp do odpowiedniej pomocy psychologicznej lub medycznej.
+
+## 1.4.39. Medycyna komplementarna w zdrowiu psychicznym
+
+Zdrowie psychiczne obejmuje funkcjonowanie emocjonalne, poznawcze, behawioralne i społeczne. Metody wspomagające mogą służyć odpoczynkowi, aktywności, ekspresji i budowaniu relacji. Nie należy przedstawiać ich jako zamiennika leczenia zaburzeń psychicznych. Wybór praktyki wymaga uwzględnienia objawów, preferencji, wcześniejszych doświadczeń i aktualnego leczenia.
+
+### Mechanizmy i granice zastosowania
+
+Aktywność fizyczna może wspierać dobrostan i w określonych sytuacjach stanowić element leczenia depresji. Techniki uważności mogą pomagać niektórym osobom w regulacji uwagi i reakcji na stres, lecz nie są obojętne dla każdego uczestnika. Intensywna medytacja, deprywacja snu i forsowne techniki oddechowe mogą nasilać niepokój lub destabilizować osoby podatne na określone zaburzenia. Należy odróżniać rekreacyjne zajęcia od profesjonalnej psychoterapii.
+
+| Działanie | Cel wspomagający | Ograniczenie |
+|---|---|---|
+| Dostosowana aktywność | Rytm dnia i funkcjonowanie | Ocena możliwości i przeciwwskazań |
+| Muzyka i sztuka | Ekspresja oraz kontakt społeczny | Brak obowiązku ujawniania przeżyć |
+| Relaksacja | Komfort i zmniejszenie napięcia | Możliwość przerwania |
+| Kontakt społeczny | Ograniczenie izolacji | Poszanowanie granic |
+| Opieka duchowa | Sens i nadzieja | Nie zastępuje leczenia psychiatrycznego |
+
+### Rozpoznawanie potrzeby pilnej pomocy
+
+Wypowiedzi o zamiarze samobójczym, ciężkie zaburzenia świadomości, nagłe znaczne pobudzenie lub zachowanie stwarzające bezpośrednie zagrożenie wymagają właściwej interwencji. Osoby zagrożonej samobójstwem nie należy pozostawiać bez wsparcia, jeżeli można bezpiecznie przy niej pozostać. W bezpośrednim zagrożeniu należy wezwać pomoc pod numerem 112. Nie wolno obiecywać zachowania tajemnicy, gdy konieczne jest ratowanie życia.
+
+### Warsztat komunikacji
+
+Fikcyjny uczestnik zajęć mówi, że od kilku nocy niemal nie śpi, czuje niezwykły przypływ energii i podejmuje ryzykowne decyzje. Prowadzący nie interpretuje tego jako przebudzenia duchowego ani sukcesu medytacji. Wstrzymuje intensywne praktyki, zachęca do pilnej oceny klinicznej i ustala, czy występuje bezpośrednie zagrożenie. Nie rozpoznaje samodzielnie manii i nie zaleca zmiany leków.
+
+### Ochrona autonomii
+
+Wspieranie osoby nie oznacza potwierdzania każdego jej przekonania. Można uznać cierpienie, lęk i potrzebę bezpieczeństwa, pozostając neutralnym wobec niepotwierdzonych interpretacji. Przykładowa odpowiedź: „Widzę, że to doświadczenie jest dla Ciebie bardzo obciążające. Zależy mi na Twoim bezpieczeństwie; warto omówić je z odpowiednim specjalistą”. Taki sposób komunikacji pozwala zachować szacunek bez wzmacniania potencjalnie szkodliwych przekonań.
+
+## 1.4.40. Medycyna komplementarna w opiece rodzinnej i środowiskowej
+
+Rodzina i środowisko życia wpływają na możliwość realizacji zaleceń, odpoczynek, odżywianie, aktywność i dostęp do pomocy. W podejściu środowiskowym przedmiotem analizy jest nie tylko jednostka, ale również warunki, w których funkcjonuje. Rodzina nie stanowi jednak jednolitego podmiotu decyzyjnego: każda osoba zachowuje własną godność, prywatność i uprawnienia.
+
+### Ocena zasobów i barier
+
+| Obszar | Pytanie do uzgodnienia z osobą |
+|---|---|
+| Mieszkanie | Czy warunki umożliwiają bezpieczny odpoczynek i poruszanie się? |
+| Transport | Czy można dotrzeć do właściwego specjalisty? |
+| Opiekunowie | Kto dobrowolnie pomaga i jakie ma możliwości? |
+| Finanse | Czy koszt dodatkowych działań nie ogranicza dostępu do leczenia? |
+| Komunikacja | Czy informacja jest zrozumiała i dostępna? |
+| Wytchnienie | Czy opiekun ma możliwość odpoczynku? |
+
+Ocena nie powinna polegać na moralizowaniu ani narzucaniu jednego modelu życia rodzinnego. Przykładowo zalecenie codziennej godzinnej praktyki może być nierealne dla osoby pracującej zmianowo i opiekującej się bliskim. Warto rozważyć krótsze, dostępne formy wsparcia, jeśli są odpowiednie dla ustalonego celu.
+
+### Organizacja pomocy domowej
+
+Plan powinien rozróżniać czynności życia codziennego, wsparcie społeczne, świadczenia zdrowotne i posługę duchową. Każda kategoria ma odrębne wymagania dotyczące kompetencji, odpowiedzialności i dokumentowania. Wolontariusz może pomagać w organizacji transportu lub towarzyszyć osobie, ale nie uzyskuje przez to uprawnień do wykonywania procedur medycznych. Dane zdrowotne należy udostępniać wyłącznie w zakresie niezbędnym i na właściwej podstawie.
+
+### Warsztat: mapa sieci wsparcia
+
+Uczestnik opracowuje dla fikcyjnej rodziny mapę zasobów obejmującą podstawową opiekę zdrowotną, rehabilitację, pomoc społeczną, organizacje pozarządowe, wsparcie sąsiedzkie i dobrowolne duszpasterstwo. Określa, kto koordynuje kontakt, jak zgłaszane są problemy oraz jakie zadania można bezpiecznie delegować. Nie wpisuje rzeczywistych danych osób do publicznego dokumentu.
+
+```mermaid
+flowchart TD
+ A[Potrzeby osoby i jej zgoda] --> B[Ocena zasobów i barier]
+ B --> C[Uzgodnienie zakresu pomocy]
+ C --> D[Właściwi specjaliści]
+ C --> E[Rodzina i wolontariat]
+ C --> F[Dobrowolne wsparcie duchowe]
+ D --> G[Ocena realizacji]
+ E --> G
+ F --> G
+ G --> B
+```
+
+## 1.4.41. Medycyna komplementarna w pediatrii
+
+Dziecko nie jest pomniejszonym dorosłym. Rozwój narządów, metabolizm, proporcje ciała, zdolność komunikowania objawów oraz potrzeby emocjonalne zmieniają się wraz z wiekiem. Wyników badań przeprowadzonych u dorosłych nie można automatycznie przenosić na populację pediatryczną. Dotyczy to zarówno skuteczności, jak i bezpieczeństwa preparatów oraz procedur.
+
+### Zgoda i udział dziecka
+
+Należy uwzględniać wymagania prawne dotyczące zgody przedstawiciela ustawowego i samego małoletniego, zależnie od wieku i rodzaju świadczenia. Dziecko powinno otrzymywać zrozumiałe informacje oraz mieć możliwość wyrażania obaw. W dobrowolnych zajęciach wspomagających nie należy wymuszać dotyku, zamykania oczu ani uczestnictwa w praktyce religijnej. Szczegółowe zasady prawne wymagają odrębnej analizy aktualnych przepisów.
+
+| Obszar | Możliwe wsparcie | Szczególne ryzyko |
+|---|---|---|
+| Aktywność | Zabawa dostosowana do rozwoju | Urazy i przeciążenie |
+| Muzyka | Wspólne śpiewanie i zabawy rytmiczne | Nadmierny hałas |
+| Odpoczynek | Przewidywalna rutyna | Pominięcie objawów choroby |
+| Preparaty roślinne | Ocena przez właściwego specjalistę | Toksyczność, interakcje i błędy dawkowania |
+| Dotyk | Dobrowolny kontakt wspierający | Naruszenie granic i przeciwwskazania |
+
+### Bezpieczeństwo produktów i procedur
+
+Nie należy przeliczać dawki preparatu dla dorosłych wyłącznie proporcjonalnie do masy ciała dziecka. Olejki eteryczne mogą powodować zatrucia i podrażnienia, a ich przypadkowe połknięcie wymaga odpowiedniej konsultacji toksykologicznej. Miodu nie podaje się dzieciom poniżej ukończenia pierwszego roku życia ze względu na ryzyko botulizmu niemowlęcego. Preparaty naturalne nie zastępują szczepień ani leczenia zakażeń.
+
+### Objawy alarmowe
+
+Trudności w oddychaniu, sinienie, znaczne zaburzenia świadomości, drgawki lub objawy ciężkiego odwodnienia wymagają pilnej oceny. Gorączka co najmniej 38°C u niemowlęcia poniżej trzeciego miesiąca życia wymaga pilnej oceny medycznej. Nie należy opóźniać pomocy w celu wykonania zabiegu komplementarnego. Lista ma charakter przykładowy i nie zastępuje szkolenia pediatrycznego.
+
+### Studium przypadku
+
+Rodzic chce zastosować intensywną aromaterapię u dziecka z kaszlem i świszczącym oddechem. Uczestnik wyjaśnia ryzyko podrażnienia dróg oddechowych, nie proponuje inhalacji olejkami i kieruje do właściwej oceny medycznej. Przy ciężkiej duszności wzywa pomoc. Po ustabilizowaniu stanu można rozważyć bezpieczne działania komfortowe zgodne z zaleceniami zespołu.
+
+## 1.4.42. Medycyna komplementarna w geriatrii
+
+W geriatrii szczególne znaczenie mają wielochorobowość, wielolekowość, kruchość, zmiany funkcji poznawczych oraz ryzyko utraty samodzielności. Wiek metrykalny nie jest wystarczającym kryterium doboru interwencji. Dwie osoby w tym samym wieku mogą mieć zasadniczo odmienne możliwości funkcjonalne i potrzeby.
+
+### Kruchość i rezerwa fizjologiczna
+
+Kruchość oznacza zwiększoną podatność na niekorzystne następstwa obciążeń wskutek ograniczenia rezerw organizmu. Nie jest tożsama z niepełnosprawnością ani wielochorobowością, choć może z nimi współwystępować. Nawet niewielka infekcja, zmiana leków lub odwodnienie mogą prowadzić do istotnego pogorszenia funkcjonowania. Nowej niesprawności nie należy automatycznie przypisywać starzeniu.
+
+| Ryzyko | Działanie organizacyjne |
+|---|---|
+| Upadki | Ocena otoczenia i uzgodnienie bezpiecznej aktywności |
+| Wielolekowość | Aktualna lista leków i konsultacja interakcji |
+| Zaburzenia słuchu lub wzroku | Dostosowanie instrukcji i oświetlenia |
+| Kruchość skóry | Unikanie urazowego dotyku i nieuzasadnionych zabiegów cieplnych |
+| Izolacja | Dobrowolne i dostępne formy kontaktu |
+| Nagłe splątanie | Pilna ocena medyczna |
+
+### Wielolekowość i preparaty naturalne
+
+Ryzyko interakcji zależy od konkretnych substancji, dawek i stanu narządów odpowiedzialnych za eliminację leków. Nie należy wprowadzać nowych suplementów bez sprawdzenia ich składu i uzgodnienia z właściwym specjalistą, szczególnie przy stosowaniu leków przeciwkrzepliwych, przeciwarytmicznych lub przeciwcukrzycowych. Osoba prowadząca zajęcia nie odstawia leków w celu ograniczenia wielolekowości.
+
+### Funkcje poznawcze i majaczenie
+
+Majaczenie jest ostrym zaburzeniem uwagi i świadomości o zmiennym przebiegu, wymagającym poszukiwania przyczyny. Nie jest zwykłym objawem starości ani synonimem otępienia. Spokojne otoczenie i dostęp do okularów lub aparatu słuchowego mogą wspierać orientację, lecz nie zastępują oceny klinicznej. Zdolność do podejmowania decyzji należy rozpatrywać w odniesieniu do konkretnej decyzji; nie wolno zakładać jej braku wyłącznie na podstawie wieku.
+
+### Warsztat geriatryczny
+
+Fikcyjna seniorka przyjmuje kilka leków, korzysta z balkonika i chce uczestniczyć w zajęciach tai chi. Uczestnik ustala preferencje, sprawdza dostępność stabilnego podparcia i uzgadnia z właściwym specjalistą zakres aktywności. Nie wprowadza samodzielnie ćwiczeń wymagających znacznego przenoszenia ciężaru bez oceny ryzyka upadku. Miernikiem jest bezpieczne uczestnictwo i realizacja celu funkcjonalnego, a nie opanowanie pełnej formy ruchowej.
+
+### Walidacja bloku 1.4.38–42
+
+1. Wyjaśnij różnicę między opieką paliatywną a rezygnacją z leczenia.
+2. Zaproponuj odpowiedź na odmowę dalszej sesji przez chorego.
+3. Rozpoznaj sytuację wymagającą pilnej pomocy psychiatrycznej.
+4. Rozdziel zadania wolontariusza, personelu medycznego i duszpasterza.
+5. Wyjaśnij ograniczenia przenoszenia wyników badań dorosłych na dzieci.
+6. Wskaż przykładowe pediatryczne objawy alarmowe.
+7. Rozróżnij kruchość, wielochorobowość i niepełnosprawność.
+8. Wyjaśnij znaczenie nagłego splątania u seniora.
+
+Proponowana ocena: wiedza 0–4 pkt, zastosowanie do przypadku 0–3 pkt, bezpieczeństwo i autonomia 0–3 pkt. Próg 7/10, z obowiązkowym poprawnym rozpoznaniem sytuacji alarmowych. Kryteria są autorskie i wymagają walidacji dydaktycznej. Szczegółowa bibliografia kliniczna zostanie dodana w odrębnym przebiegu źródłowym.
+
+
 ## Materiały zewnętrzne — drugi przebieg
 
 | Sekcja | Materiał (EN) | Zastosowanie |
