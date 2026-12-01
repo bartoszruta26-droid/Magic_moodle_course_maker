@@ -747,52 +747,692 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 ## Moduł 4. Moralność chrześcijańska
 
-### 4.13. Teologia moralna i ludzkie działanie
+### Rozdział 13. Teologia moralna i ludzkie działanie
 - Plik: `04_13_teologia_moralna_i_ludzkie_dzialanie.md`
 
-### 4.14. Siedem cnót teologalnych i kardynalnych
+#### 13.1. Dobro moralne i jego rozpoznawanie
+- Plik: `13_01_dobro_moralne_i_jego_rozpoznawanie.md`
+- Status: do opracowania
+
+#### 13.2. Przedmiot, intencja i okoliczności czynu
+- Plik: `13_02_przedmiot_intencja_i_okolicznosci_czynu.md`
+- Status: do opracowania
+
+#### 13.3. Czyn świadomy, dobrowolny i niedobrowolny
+- Plik: `13_03_czyn_swiadomy_dobrowolny_i_niedobrowolny.md`
+- Status: do opracowania
+
+#### 13.4. Grzech w katolickiej teologii moralnej
+- Plik: `13_04_grzech_w_katolickiej_teologii_moralnej.md`
+- Status: do opracowania
+
+#### 13.5. Rozróżnienie grzechu śmiertelnego i powszedniego
+- Plik: `13_05_rozroznienie_grzechu_smiertelnego_i_powszedniego.md`
+- Status: do opracowania
+
+#### 13.6. Skutki społeczne i osobowe czynów
+- Plik: `13_06_skutki_spoleczne_i_osobowe_czynow.md`
+- Status: do opracowania
+
+#### 13.7. Miłosierdzie i odpowiedzialność
+- Plik: `13_07_milosierdzie_i_odpowiedzialnosc.md`
+- Status: do opracowania
+
+#### 13.8. Sumienie prawidłowe, błędne i wątpliwe
+- Plik: `13_08_sumienie_prawidlowe_bledne_i_watpliwe.md`
+- Status: do opracowania
+
+#### 13.9. Formacja sumienia bez zastraszania
+- Plik: `13_09_formacja_sumienia_bez_zastraszania.md`
+- Status: do opracowania
+
+#### 13.10. Skrupuły religijne i odpowiedzialne towarzyszenie
+- Plik: `13_10_skrupuly_religijne_i_odpowiedzialne_towarzyszenie.md`
+- Status: do opracowania
+
+#### 13.11. Cnota roztropności w podejmowaniu decyzji
+- Plik: `13_11_cnota_roztropnosci_w_podejmowaniu_decyzji.md`
+- Status: do opracowania
+
+#### 13.12. Ocena czynu w świetle prawdy, sprawiedliwości i miłości
+- Plik: `13_12_ocena_czynu_w_swietle_prawdy_sprawiedliwosci_i_milosci.md`
+- Status: do opracowania
+
+#### 13.13. Księga XII i jej autorska koncepcja zniesienia grzechu
+- Plik: `13_13_ksiega_xii_i_jej_autorska_koncepcja_zniesienia_grzechu.md`
+- Status: do opracowania
+
+#### 13.14. Różnice pomiędzy katolicką hamartiologią a autorską koncepcją zniesienia grzechu
+- Plik: `13_14_roznice_pomiedzy_katolicka_hamartiologia_a_autorska_koncepcja_zniesienia_grzechu.md`
+- Status: do opracowania
+
+### Rozdział 14. Siedem cnót teologalnych i kardynalnych
 - Plik: `04_14_siedem_cnot_teologalnych_i_kardynalnych.md`
 
-### 4.15. Siedem wad głównych i siedem dóbr błędnie uznawanych za wady
+#### 14.1. Wiara
+- Plik: `14_01_wiara.md`
+- Status: do opracowania
+
+#### 14.2. Nadzieja
+- Plik: `14_02_nadzieja.md`
+- Status: do opracowania
+
+#### 14.3. Miłość
+- Plik: `14_03_milosc.md`
+- Status: do opracowania
+
+#### 14.4. Roztropność
+- Plik: `14_04_roztropnosc.md`
+- Status: do opracowania
+
+#### 14.5. Sprawiedliwość
+- Plik: `14_05_sprawiedliwosc.md`
+- Status: do opracowania
+
+#### 14.6. Męstwo
+- Plik: `14_06_mestwo.md`
+- Status: do opracowania
+
+#### 14.7. Umiarkowanie
+- Plik: `14_07_umiarkowanie.md`
+- Status: do opracowania
+
+#### 14.8. Wzajemne relacje cnót
+- Plik: `14_08_wzajemne_relacje_cnot.md`
+- Status: do opracowania
+
+#### 14.9. Cnoty jako trwałe dyspozycje do dobra
+- Plik: `14_09_cnoty_jako_trwale_dyspozycje_do_dobra.md`
+- Status: do opracowania
+
+#### 14.10. Cnota a chwilowe uczucie
+- Plik: `14_10_cnota_a_chwilowe_uczucie.md`
+- Status: do opracowania
+
+#### 14.11. Cnota a społeczny obowiązek
+- Plik: `14_11_cnota_a_spoleczny_obowiazek.md`
+- Status: do opracowania
+
+#### 14.12. Cnota a życie sakramentalne
+- Plik: `14_12_cnota_a_zycie_sakramentalne.md`
+- Status: do opracowania
+
+#### 14.13. Kształtowanie cnót u dzieci i dorosłych
+- Plik: `14_13_ksztaltowanie_cnot_u_dzieci_i_doroslych.md`
+- Status: do opracowania
+
+#### 14.14. Analiza siedmiu cnót w Księdze XCIX repozytorium
+- Plik: `14_14_analiza_siedmiu_cnot_w_ksiedze_xcix_repozytorium.md`
+- Status: do opracowania
+
+### Rozdział 15. Siedem wad głównych i siedem dóbr błędnie uznawanych za wady
 - Plik: `04_15_siedem_wad_glownych_i_siedem_dobr_blednie_uznawanych_za_wady.md`
 
-### 4.16. Dary Ducha Świętego, charyzmaty i błogosławieństwa
+#### 15.1. Pycha a godność osobowa i uzasadniona duma
+- Plik: `15_01_pycha_a_godnosc_osobowa_i_uzasadniona_duma.md`
+- Status: do opracowania
+
+#### 15.2. Gniew wadliwy a stanowczość i sprawiedliwa obrona
+- Plik: `15_02_gniew_wadliwy_a_stanowczosc_i_sprawiedliwa_obrona.md`
+- Status: do opracowania
+
+#### 15.3. Lenistwo duchowe (acedia) a odpoczynek, spokój i regeneracja
+- Plik: `15_03_lenistwo_duchowe_acedia_a_odpoczynek_spokoj_i_regeneracja.md`
+- Status: do opracowania
+
+#### 15.4. Chciwość a gospodarność i oszczędność
+- Plik: `15_04_chciwosc_a_gospodarnosc_i_oszczednosc.md`
+- Status: do opracowania
+
+#### 15.5. Nieumiarkowanie w jedzeniu i piciu a kultura stołu i koneserstwo
+- Plik: `15_05_nieumiarkowanie_w_jedzeniu_i_piciu_a_kultura_stolu_i_koneserstwo.md`
+- Status: do opracowania
+
+#### 15.6. Nieczystość w ocenie moralnej a higiena, cielesność i odpowiedzialne relacje
+- Plik: `15_06_nieczystosc_w_ocenie_moralnej_a_higiena_cielesnosc_i_odpowiedzialne_relacje.md`
+- Status: do opracowania
+
+#### 15.7. Zazdrość a podziw, aspiracja i współradość
+- Plik: `15_07_zazdrosc_a_podziw_aspiracja_i_wspolradosc.md`
+- Status: do opracowania
+
+#### 15.8. Rozróżnianie emocji, pokusy, postawy i działania
+- Plik: `15_08_rozroznianie_emocji_pokusy_postawy_i_dzialania.md`
+- Status: do opracowania
+
+#### 15.9. Znaczenie okoliczności oraz rzeczywistej szkody
+- Plik: `15_09_znaczenie_okolicznosci_oraz_rzeczywistej_szkody.md`
+- Status: do opracowania
+
+#### 15.10. Ochrona godności osób niesłusznie oskarżanych
+- Plik: `15_10_ochrona_godnosci_osob_nieslusznie_oskarzanych.md`
+- Status: do opracowania
+
+#### 15.11. Formowanie cnót bez wywoływania patologicznego poczucia winy
+- Plik: `15_11_formowanie_cnot_bez_wywolywania_patologicznego_poczucia_winy.md`
+- Status: do opracowania
+
+#### 15.12. Siedmiostopniowa metoda rozeznawania z Księgi XCIX
+- Plik: `15_12_siedmiostopniowa_metoda_rozeznawania_z_ksiegi_xcix.md`
+- Status: do opracowania
+
+### Rozdział 16. Dary Ducha Świętego, charyzmaty i błogosławieństwa
 - Plik: `04_16_dary_ducha_swietego_charyzmaty_i_blogoslawienstwa.md`
+
+#### 16.1. Siedem darów Ducha Świętego
+- Plik: `16_01_siedem_darow_ducha_swietego.md`
+- Status: do opracowania
+
+#### 16.2. Mądrość
+- Plik: `16_02_madrosc.md`
+- Status: do opracowania
+
+#### 16.3. Rozum
+- Plik: `16_03_rozum.md`
+- Status: do opracowania
+
+#### 16.4. Rada
+- Plik: `16_04_rada.md`
+- Status: do opracowania
+
+#### 16.5. Męstwo
+- Plik: `16_05_mestwo.md`
+- Status: do opracowania
+
+#### 16.6. Umiejętność
+- Plik: `16_06_umiejetnosc.md`
+- Status: do opracowania
+
+#### 16.7. Pobożność
+- Plik: `16_07_poboznosc.md`
+- Status: do opracowania
+
+#### 16.8. Bojaźń Boża i jej właściwe rozumienie
+- Plik: `16_08_bojazn_boza_i_jej_wlasciwe_rozumienie.md`
+- Status: do opracowania
+
+#### 16.9. Charyzmaty zwyczajne i nadzwyczajne
+- Plik: `16_09_charyzmaty_zwyczajne_i_nadzwyczajne.md`
+- Status: do opracowania
+
+#### 16.10. Odróżnienie charyzmatu od urzędu
+- Plik: `16_10_odroznienie_charyzmatu_od_urzedu.md`
+- Status: do opracowania
+
+#### 16.11. Owoce Ducha Świętego
+- Plik: `16_11_owoce_ducha_swietego.md`
+- Status: do opracowania
+
+#### 16.12. Błogosławieństwa z Kazania na Górze
+- Plik: `16_12_blogoslawienstwa_z_kazania_na_gorze.md`
+- Status: do opracowania
+
+#### 16.13. Siedem cnót domowych w Księdze IVa
+- Plik: `16_13_siedem_cnot_domowych_w_ksiedze_iva.md`
+- Status: do opracowania
+
+#### 16.14. Siedem charyzmatów w Księdze XII
+- Plik: `16_14_siedem_charyzmatow_w_ksiedze_xii.md`
+- Status: do opracowania
+
+#### 16.15. Kryteria odpowiedzialnego rozeznawania darów i doświadczeń religijnych
+- Plik: `16_15_kryteria_odpowiedzialnego_rozeznawania_darow_i_doswiadczen_religijnych.md`
+- Status: do opracowania
 
 ## Moduł 5. Liturgia i duchowość
 
-### 5.17. Podstawy teologii liturgii
+### Rozdział 17. Podstawy teologii liturgii
 - Plik: `05_17_podstawy_teologii_liturgii.md`
 
-### 5.18. Symbolika siedmiu przedmiotów błogosławionych w tradycji domowej
+#### 17.1. Liturgia jako działanie Chrystusa i Kościoła
+- Plik: `17_01_liturgia_jako_dzialanie_chrystusa_i_kosciola.md`
+- Status: do opracowania
+
+#### 17.2. Liturgia słowa i kult sakramentalny
+- Plik: `17_02_liturgia_slowa_i_kult_sakramentalny.md`
+- Status: do opracowania
+
+#### 17.3. Znak, symbol, gest i materia liturgiczna
+- Plik: `17_03_znak_symbol_gest_i_materia_liturgiczna.md`
+- Status: do opracowania
+
+#### 17.4. Rok liturgiczny
+- Plik: `17_04_rok_liturgiczny.md`
+- Status: do opracowania
+
+#### 17.5. Niedziela i świętowanie
+- Plik: `17_05_niedziela_i_swietowanie.md`
+- Status: do opracowania
+
+#### 17.6. Przestrzeń sakralna
+- Plik: `17_06_przestrzen_sakralna.md`
+- Status: do opracowania
+
+#### 17.7. Muzyka i śpiew liturgiczny
+- Plik: `17_07_muzyka_i_spiew_liturgiczny.md`
+- Status: do opracowania
+
+#### 17.8. Słowo Boże w obrzędach
+- Plik: `17_08_slowo_boze_w_obrzedach.md`
+- Status: do opracowania
+
+#### 17.9. Rola zgromadzenia wiernych
+- Plik: `17_09_rola_zgromadzenia_wiernych.md`
+- Status: do opracowania
+
+#### 17.10. Modlitwa rodzinna
+- Plik: `17_10_modlitwa_rodzinna.md`
+- Status: do opracowania
+
+#### 17.11. Liturgia godzin
+- Plik: `17_11_liturgia_godzin.md`
+- Status: do opracowania
+
+#### 17.12. Nabożeństwa i sakramentalia
+- Plik: `17_12_nabozenstwa_i_sakramentalia.md`
+- Status: do opracowania
+
+#### 17.13. Modlitwa domowa a celebracja sakramentu
+- Plik: `17_13_modlitwa_domowa_a_celebracja_sakramentu.md`
+- Status: do opracowania
+
+#### 17.14. Liturgia życia w Księdze IVa
+- Plik: `17_14_liturgia_zycia_w_ksiedze_iva.md`
+- Status: do opracowania
+
+### Rozdział 18. Symbolika siedmiu przedmiotów błogosławionych w tradycji domowej
 - Plik: `05_18_symbolika_siedmiu_przedmiotow_blogoslawionych_w_tradycji_domowej.md`
 
-### 5.19. Trzy tradycje obrzędowe Kościoła Domowego
+#### 18.1. Woda — oczyszczenie, życie i chrzest
+- Plik: `18_01_woda_oczyszczenie_zycie_i_chrzest.md`
+- Status: do opracowania
+
+#### 18.2. Sól — zachowanie dobra, rozeznanie i symbolika ochrony
+- Plik: `18_02_sol_zachowanie_dobra_rozeznanie_i_symbolika_ochrony.md`
+- Status: do opracowania
+
+#### 18.3. Chleb — pożywienie, gościnność i wspólnota
+- Plik: `18_03_chleb_pozywienie_goscinnosc_i_wspolnota.md`
+- Status: do opracowania
+
+#### 18.4. Popiół — przemijanie, pokuta i odnowa
+- Plik: `18_04_popiol_przemijanie_pokuta_i_odnowa.md`
+- Status: do opracowania
+
+#### 18.5. Olej — umocnienie, uzdrowienie i posługa
+- Plik: `18_05_olej_umocnienie_uzdrowienie_i_posluga.md`
+- Status: do opracowania
+
+#### 18.6. Świeca i ogień — światło, prawda i powołanie
+- Plik: `18_06_swieca_i_ogien_swiatlo_prawda_i_powolanie.md`
+- Status: do opracowania
+
+#### 18.7. Ziemia — stworzenie, zakorzenienie i odpowiedzialność
+- Plik: `18_07_ziemia_stworzenie_zakorzenienie_i_odpowiedzialnosc.md`
+- Status: do opracowania
+
+#### 18.8. Odróżnienie symboliki od materii koniecznej dla ważności sakramentu
+- Plik: `18_08_odroznienie_symboliki_od_materii_koniecznej_dla_waznosci_sakramentu.md`
+- Status: do opracowania
+
+#### 18.9. Odróżnienie sakramentaliów od sakramentów
+- Plik: `18_09_odroznienie_sakramentaliow_od_sakramentow.md`
+- Status: do opracowania
+
+#### 18.10. Analiza Ksiąg IVa i XIV Kościoła Domowego
+- Plik: `18_10_analiza_ksiag_iva_i_xiv_kosciola_domowego.md`
+- Status: do opracowania
+
+### Rozdział 19. Trzy tradycje obrzędowe Kościoła Domowego
 - Plik: `05_19_trzy_tradycje_obrzedowe_kosciola_domowego.md`
+
+#### 19.1. Obrządek Marii Magdaleny — interpretacja źródłowa
+- Plik: `19_01_obrzadek_marii_magdaleny_interpretacja_zrodlowa.md`
+- Status: do opracowania
+
+#### 19.2. Miłość, wierność i troska o cierpiących
+- Plik: `19_02_milosc_wiernosc_i_troska_o_cierpiacych.md`
+- Status: do opracowania
+
+#### 19.3. Obrządek Pawłowy — interpretacja źródłowa
+- Plik: `19_03_obrzadek_pawlowy_interpretacja_zrodlowa.md`
+- Status: do opracowania
+
+#### 19.4. Nauczanie, misja i budowanie wspólnoty
+- Plik: `19_04_nauczanie_misja_i_budowanie_wspolnoty.md`
+- Status: do opracowania
+
+#### 19.5. Obrządek Tomaszowy — interpretacja źródłowa
+- Plik: `19_05_obrzadek_tomaszowy_interpretacja_zrodlowa.md`
+- Status: do opracowania
+
+#### 19.6. Poszukiwanie prawdy, rozum i rozeznawanie
+- Plik: `19_06_poszukiwanie_prawdy_rozum_i_rozeznawanie.md`
+- Status: do opracowania
+
+#### 19.7. Wzajemna komplementarność trzech tradycji
+- Plik: `19_07_wzajemna_komplementarnosc_trzech_tradycji.md`
+- Status: do opracowania
+
+#### 19.8. Liturgia rodzinna i symboliczne praktyki wspólnotowe
+- Plik: `19_08_liturgia_rodzinna_i_symboliczne_praktyki_wspolnotowe.md`
+- Status: do opracowania
+
+#### 19.9. Porównanie z obrządkami katolickich Kościołów wschodnich
+- Plik: `19_09_porownanie_z_obrzadkami_katolickich_kosciolow_wschodnich.md`
+- Status: do opracowania
+
+#### 19.10. Różnice pomiędzy autorską tradycją domową a kanonicznie uznanym obrządkiem
+- Plik: `19_10_roznice_pomiedzy_autorska_tradycja_domowa_a_kanonicznie_uznanym_obrzadkiem.md`
+- Status: do opracowania
 
 ## Moduł 6. Prawo kanoniczne
 
-### 6.20. Podstawy prawa kanonicznego
+### Rozdział 20. Podstawy prawa kanonicznego
 - Plik: `06_20_podstawy_prawa_kanonicznego.md`
 
-### 6.21. Prawo Kościoła Domowego — studium porównawcze
+#### 20.1. Pojęcie normy kanonicznej
+- Plik: `20_01_pojecie_normy_kanonicznej.md`
+- Status: do opracowania
+
+#### 20.2. Prawo powszechne i partykularne
+- Plik: `20_02_prawo_powszechne_i_partykularne.md`
+- Status: do opracowania
+
+#### 20.3. Prawa i obowiązki wiernych
+- Plik: `20_03_prawa_i_obowiazki_wiernych.md`
+- Status: do opracowania
+
+#### 20.4. Kompetencje ustawodawcze, wykonawcze i sądownicze
+- Plik: `20_04_kompetencje_ustawodawcze_wykonawcze_i_sadownicze.md`
+- Status: do opracowania
+
+#### 20.5. Urząd kościelny i misja kanoniczna
+- Plik: `20_05_urzad_koscielny_i_misja_kanoniczna.md`
+- Status: do opracowania
+
+#### 20.6. Szafarz zwyczajny i nadzwyczajny
+- Plik: `20_06_szafarz_zwyczajny_i_nadzwyczajny.md`
+- Status: do opracowania
+
+#### 20.7. Ważność i godziwość aktu sakramentalnego
+- Plik: `20_07_waznosc_i_godziwosc_aktu_sakramentalnego.md`
+- Status: do opracowania
+
+#### 20.8. Forma, materia i intencja sakramentalna
+- Plik: `20_08_forma_materia_i_intencja_sakramentalna.md`
+- Status: do opracowania
+
+#### 20.9. Przygotowanie i zdolność przyjmującego
+- Plik: `20_09_przygotowanie_i_zdolnosc_przyjmujacego.md`
+- Status: do opracowania
+
+#### 20.10. Przeszkody kanoniczne i dyspensy
+- Plik: `20_10_przeszkody_kanoniczne_i_dyspensy.md`
+- Status: do opracowania
+
+#### 20.11. Rejestry i świadectwa sakramentalne
+- Plik: `20_11_rejestry_i_swiadectwa_sakramentalne.md`
+- Status: do opracowania
+
+#### 20.12. Ochrona dobrego imienia i prywatności
+- Plik: `20_12_ochrona_dobrego_imienia_i_prywatnosci.md`
+- Status: do opracowania
+
+#### 20.13. Prawo do korzystania z dóbr duchowych Kościoła
+- Plik: `20_13_prawo_do_korzystania_z_dobr_duchowych_kosciola.md`
+- Status: do opracowania
+
+#### 20.14. Wymogi przygotowania zgodnie z kan. 843 § 2 KPK
+- Plik: `20_14_wymogi_przygotowania_zgodnie_z_kan_843_2_kpk.md`
+- Status: do opracowania
+
+### Rozdział 21. Prawo Kościoła Domowego — studium porównawcze
 - Plik: `06_21_prawo_kosciola_domowego_studium_porownawcze.md`
+
+#### 21.1. Geneza i struktura autorskiego kodeksu
+- Plik: `21_01_geneza_i_struktura_autorskiego_kodeksu.md`
+- Status: do opracowania
+
+#### 21.2. Księgi I i Ia — normy ogólne
+- Plik: `21_02_ksiegi_i_i_ia_normy_ogolne.md`
+- Status: do opracowania
+
+#### 21.3. Księgi II i IIa — Lud Boży
+- Plik: `21_03_ksiegi_ii_i_iia_lud_bozy.md`
+- Status: do opracowania
+
+#### 21.4. Księgi III i IIIa — prawo kościelne
+- Plik: `21_04_ksiegi_iii_i_iiia_prawo_koscielne.md`
+- Status: do opracowania
+
+#### 21.5. Księgi IV i IVa — liturgia i formacja
+- Plik: `21_05_ksiegi_iv_i_iva_liturgia_i_formacja.md`
+- Status: do opracowania
+
+#### 21.6. Księgi V i Va — posługa sakramentalna i domowa
+- Plik: `21_06_ksiegi_v_i_va_posluga_sakramentalna_i_domowa.md`
+- Status: do opracowania
+
+#### 21.7. Księgi VI i VIa — subdiecezja i patriarchat
+- Plik: `21_07_ksiegi_vi_i_via_subdiecezja_i_patriarchat.md`
+- Status: do opracowania
+
+#### 21.8. Księgi VII–VIIIa — przyjęcie, oddalenie i sukcesja urzędu
+- Plik: `21_08_ksiegi_vii_viiia_przyjecie_oddalenie_i_sukcesja_urzedu.md`
+- Status: do opracowania
+
+#### 21.9. Księgi IX–Xa — dobra i nieruchomości
+- Plik: `21_09_ksiegi_ix_xa_dobra_i_nieruchomosci.md`
+- Status: do opracowania
+
+#### 21.10. Księga XI — odrębności tradycji obrzędowych
+- Plik: `21_10_ksiega_xi_odrebnosci_tradycji_obrzedowych.md`
+- Status: do opracowania
+
+#### 21.11. Księga XII — Objawienia
+- Plik: `21_11_ksiega_xii_objawienia.md`
+- Status: do opracowania
+
+#### 21.12. Księga XIII — sakramenty
+- Plik: `21_12_ksiega_xiii_sakramenty.md`
+- Status: do opracowania
+
+#### 21.13. Księga XIV — błogosławieństwa domowe
+- Plik: `21_13_ksiega_xiv_blogoslawienstwa_domowe.md`
+- Status: do opracowania
+
+#### 21.14. Księga XCIX — cnoty, wady i rozeznawanie
+- Plik: `21_14_ksiega_xcix_cnoty_wady_i_rozeznawanie.md`
+- Status: do opracowania
+
+#### 21.15. Porównawcza konkordancja norm katolickich i wewnętrznych
+- Plik: `21_15_porownawcza_konkordancja_norm_katolickich_i_wewnetrznych.md`
+- Status: do opracowania
+
+#### 21.16. Przypadki zgodności, odmienności i nierozstrzygnięte kwestie interpretacyjne
+- Plik: `21_16_przypadki_zgodnosci_odmiennosci_i_nierozstrzygniete_kwestie_interpretacyjne.md`
+- Status: do opracowania
 
 ## Moduł 7. Metodyka
 
-### 7.22. Pedagogika katechetyczna
+### Rozdział 22. Pedagogika katechetyczna
 - Plik: `07_22_pedagogika_katechetyczna.md`
 
-### 7.23. Ochrona uczestników i odpowiedzialność katechety
+#### 22.1. Teorie rozwoju poznawczego i moralnego
+- Plik: `22_01_teorie_rozwoju_poznawczego_i_moralnego.md`
+- Status: do opracowania
+
+#### 22.2. Nauczanie dostosowane do wieku
+- Plik: `22_02_nauczanie_dostosowane_do_wieku.md`
+- Status: do opracowania
+
+#### 22.3. Metody dialogiczne
+- Plik: `22_03_metody_dialogiczne.md`
+- Status: do opracowania
+
+#### 22.4. Metody problemowe i studium przypadku
+- Plik: `22_04_metody_problemowe_i_studium_przypadku.md`
+- Status: do opracowania
+
+#### 22.5. Nauczanie przez doświadczenie i działanie
+- Plik: `22_05_nauczanie_przez_doswiadczenie_i_dzialanie.md`
+- Status: do opracowania
+
+#### 22.6. Praca z tekstem biblijnym
+- Plik: `22_06_praca_z_tekstem_biblijnym.md`
+- Status: do opracowania
+
+#### 22.7. Analiza dokumentów Kościoła
+- Plik: `22_07_analiza_dokumentow_kosciola.md`
+- Status: do opracowania
+
+#### 22.8. Warsztaty rodzinne
+- Plik: `22_08_warsztaty_rodzinne.md`
+- Status: do opracowania
+
+#### 22.9. Scenki sytuacyjne i symulacje
+- Plik: `22_09_scenki_sytuacyjne_i_symulacje.md`
+- Status: do opracowania
+
+#### 22.10. Metody audiowizualne
+- Plik: `22_10_metody_audiowizualne.md`
+- Status: do opracowania
+
+#### 22.11. Katecheza cyfrowa i nauczanie zdalne
+- Plik: `22_11_katecheza_cyfrowa_i_nauczanie_zdalne.md`
+- Status: do opracowania
+
+#### 22.12. Edukacja dostępna dla osób z niepełnosprawnościami
+- Plik: `22_12_edukacja_dostepna_dla_osob_z_niepelnosprawnosciami.md`
+- Status: do opracowania
+
+#### 22.13. Ocena wiedzy, postaw i umiejętności
+- Plik: `22_13_ocena_wiedzy_postaw_i_umiejetnosci.md`
+- Status: do opracowania
+
+#### 22.14. Zasada, że ocena katechetyczna nie zastępuje wymogów kanonicznych
+- Plik: `22_14_zasada_ze_ocena_katechetyczna_nie_zastepuje_wymogow_kanonicznych.md`
+- Status: do opracowania
+
+### Rozdział 23. Ochrona uczestników i odpowiedzialność katechety
 - Plik: `07_23_ochrona_uczestnikow_i_odpowiedzialnosc_katechety.md`
+
+#### 23.1. Bezpieczeństwo dziecka
+- Plik: `23_01_bezpieczenstwo_dziecka.md`
+- Status: do opracowania
+
+#### 23.2. Zgoda rodziców i odpowiedzialność opiekunów
+- Plik: `23_02_zgoda_rodzicow_i_odpowiedzialnosc_opiekunow.md`
+- Status: do opracowania
+
+#### 23.3. Ochrona danych osobowych
+- Plik: `23_03_ochrona_danych_osobowych.md`
+- Status: do opracowania
+
+#### 23.4. Poufność rozmów duszpasterskich
+- Plik: `23_04_poufnosc_rozmow_duszpasterskich.md`
+- Status: do opracowania
+
+#### 23.5. Granice kontaktu fizycznego
+- Plik: `23_05_granice_kontaktu_fizycznego.md`
+- Status: do opracowania
+
+#### 23.6. Ochrona przed manipulacją religijną
+- Plik: `23_06_ochrona_przed_manipulacja_religijna.md`
+- Status: do opracowania
+
+#### 23.7. Rozpoznawanie przemocy domowej
+- Plik: `23_07_rozpoznawanie_przemocy_domowej.md`
+- Status: do opracowania
+
+#### 23.8. Reagowanie na sygnały wykorzystania seksualnego
+- Plik: `23_08_reagowanie_na_sygnaly_wykorzystania_seksualnego.md`
+- Status: do opracowania
+
+#### 23.9. Współpraca z lekarzem, psychologiem i właściwymi służbami
+- Plik: `23_09_wspolpraca_z_lekarzem_psychologiem_i_wlasciwymi_sluzbami.md`
+- Status: do opracowania
+
+#### 23.10. Ochrona wolności sumienia
+- Plik: `23_10_ochrona_wolnosci_sumienia.md`
+- Status: do opracowania
+
+#### 23.11. Zapobieganie uzależnieniu psychicznemu od przewodnika duchowego
+- Plik: `23_11_zapobieganie_uzaleznieniu_psychicznemu_od_przewodnika_duchowego.md`
+- Status: do opracowania
+
+#### 23.12. Procedura skarg i zgłaszania nieprawidłowości
+- Plik: `23_12_procedura_skarg_i_zglaszania_nieprawidlowosci.md`
+- Status: do opracowania
 
 ## Moduł 8. Wspólne przygotowanie
 
-### 8.24. Siedem etapów przygotowania
+### Rozdział 24. Siedem etapów przygotowania
 - Plik: `08_24_siedem_etapow_przygotowania.md`
 
-### 8.25. Siedem stopni jednego aktu w Księdze XII
+#### 24.1. Rozpoznanie sytuacji osoby i jej potrzeb duchowych
+- Plik: `24_01_rozpoznanie_sytuacji_osoby_i_jej_potrzeb_duchowych.md`
+- Status: do opracowania
+
+#### 24.2. Poznanie podstaw wiary
+- Plik: `24_02_poznanie_podstaw_wiary.md`
+- Status: do opracowania
+
+#### 24.3. Rozumienie znaczenia wybranego sakramentu
+- Plik: `24_03_rozumienie_znaczenia_wybranego_sakramentu.md`
+- Status: do opracowania
+
+#### 24.4. Formacja sumienia i odpowiedzialności
+- Plik: `24_04_formacja_sumienia_i_odpowiedzialnosci.md`
+- Status: do opracowania
+
+#### 24.5. Praktyka modlitwy i życia wspólnotowego
+- Plik: `24_05_praktyka_modlitwy_i_zycia_wspolnotowego.md`
+- Status: do opracowania
+
+#### 24.6. Rozeznanie gotowości oraz spełnienia właściwych wymagań
+- Plik: `24_06_rozeznanie_gotowosci_oraz_spelnienia_wlasciwych_wymagan.md`
+- Status: do opracowania
+
+#### 24.7. Celebracja i późniejsza mistagogia
+- Plik: `24_07_celebracja_i_pozniejsza_mistagogia.md`
+- Status: do opracowania
+
+### Rozdział 25. Siedem stopni jednego aktu w Księdze XII
 - Plik: `08_25_siedem_stopni_jednego_aktu_w_ksiedze_xii.md`
+
+#### 25.1. Ordo — porządkowanie życia
+- Plik: `25_01_ordo_porzadkowanie_zycia.md`
+- Status: do opracowania
+
+#### 25.2. Dispositio — przygotowanie i dyspozycja
+- Plik: `25_02_dispositio_przygotowanie_i_dyspozycja.md`
+- Status: do opracowania
+
+#### 25.3. Completio — dopełnienie powinności
+- Plik: `25_03_completio_dopelnienie_powinnosci.md`
+- Status: do opracowania
+
+#### 25.4. Benedictio — błogosławienie
+- Plik: `25_04_benedictio_blogoslawienie.md`
+- Status: do opracowania
+
+#### 25.5. Sanctificatio — uświęcenie
+- Plik: `25_05_sanctificatio_uswiecenie.md`
+- Status: do opracowania
+
+#### 25.6. Resurrectio — odrodzenie i podniesienie tego, co upadło
+- Plik: `25_06_resurrectio_odrodzenie_i_podniesienie_tego_co_upadlo.md`
+- Status: do opracowania
+
+#### 25.7. Caritas — miłość jako cel działania
+- Plik: `25_07_caritas_milosc_jako_cel_dzialania.md`
+- Status: do opracowania
+
+#### 25.8. Interpretacja tej struktury jako autorskiej metody formacyjnej, a nie dodatkowego warunku sakramentalnego
+- Plik: `25_08_interpretacja_tej_struktury_jako_autorskiej_metody_formacyjnej_a_nie_dodatkowego_warunku_sakramentalnego.md`
+- Status: do opracowania
 
 ## Tom 2
 
