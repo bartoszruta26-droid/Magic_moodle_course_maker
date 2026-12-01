@@ -502,3 +502,71 @@ Uczestnik przygotowuje zanonimizowaną kartę: priorytet pacjenta, problemy potw
 Holistyczna perspektywa łączy biomedycynę, indywidualne potrzeby i warunki życia, lecz sama nie jest oddzielną metodą leczenia ani uprawnieniem zawodowym. **Zaliczenie:** symulowana rozmowa (20 minut), karta celów ICF, identyfikacja zagrożeń, krytyczna analiza jednej metody komplementarnej oraz wskazanie odpowiedzialności zespołu. Ocena 0–20: bezpieczeństwo 0–6, rozumowanie 0–5, wspólna decyzja 0–5, dokumentacja 0–4; próg dydaktyczny 15/20 przy obowiązkowym poprawnym rozpoznaniu sytuacji alarmowych.
 
 **Sprawdzenie wiedzy:** Które elementy wymagają dalszej pracy? Jak udokumentować niepewność?
+
+
+## Aneks dydaktyczny — algorytm, porównania, praktyka kliniczna
+
+### Algorytm holistycznego planowania opieki
+
+```mermaid
+flowchart TD
+    A["Osoba zgłasza potrzebę"] --> B{"Objawy alarmowe?"}
+    B -->|Tak| C["Pilna pomoc / 112; przekazanie zespołowi"]
+    B -->|Nie| D["Wywiad i ocena potrzeb oraz barier"]
+    D --> E["Potwierdzone problemy i obszary niepewności"]
+    E --> F{"Czy zadanie mieści się w kompetencjach?"}
+    F -->|Nie| G["Konsultacja z uprawnionym specjalistą"]
+    F -->|Tak| H["Wspólne uzgodnienie celów i opcji"]
+    G --> H
+    H --> I["Plan: odpowiedzialność, terminy, miary PROM/PREM"]
+    I --> J["Monitorowanie, teach-back, bezpieczeństwo"]
+    J --> K{"Pogorszenie lub brak wykonalności?"}
+    K -->|Tak| L["Ponowna ocena / eskalacja"]
+    K -->|Nie| M["Kontynuacja i okresowy przegląd"]
+    L --> B
+```
+
+### Macierz porównawcza do seminariów
+
+| Obszar | Pytanie dydaktyczne | Przykładowy miernik | Ryzyko interpretacji |
+|---|---|---|---|
+| Biologiczny | Czy problem został rozpoznany i oceniony? | Wynik badania z właściwego źródła | Pomylenie korelacji z przyczynowością |
+| Funkcjonalny | Co osoba może wykonać samodzielnie? | Cel uczestnictwa ICF | Redukcja człowieka do wyniku testu |
+| Psychologiczny | Jak osoba radzi sobie z obciążeniem? | Samoocena z użyciem właściwego narzędzia | Psychologizowanie objawów somatycznych |
+| Społeczny | Co utrudnia dostęp do opieki? | Dostępność transportu i świadczeń | Przypisywanie winy pacjentowi |
+| Duchowy | Czy osoba życzy sobie wsparcia? | Preferencja i dobrowolność | Narzucanie praktyk lub przekonań |
+| Bezpieczeństwo | Co może wyrządzić szkodę? | Zgłoszenie alarmu / termin konsultacji | Opóźnienie skutecznego leczenia |
+
+### Seminarium praktyczne: trzy odrębne zadania
+
+**Zadanie A — wywiad i kontekst.** W parach przeprowadźcie dziesięciominutowy wywiad ze standaryzowaną osobą, która chce poprawić sen i zdolność do pracy. Jedna osoba obserwuje, czy padło pytanie o obowiązki opiekuńcze i godziny pracy. Podsumujcie informacje wymagające weryfikacji medycznej.
+
+**Zadanie B — ryzyko nadmiernego leczenia.** Otrzymujecie anonimowy wykaz pięciu preparatów i dwóch dolegliwości. Nie formułujcie zaleceń o odstawieniu. Ustalcie pytania o dawki, źródło produktu, przyjmowanie leków oraz wskazania do skierowania na ocenę interakcji.
+
+**Zadanie C — wspólna decyzja.** Przygotujcie dwie wykonalne możliwości wsparcia codziennej aktywności, z kosztami i ograniczeniami. Osoba symulująca pacjenta wyraża własny wybór, który ma znaleźć się w dokumentacji. Ocena obejmuje komunikację ryzyka i poszanowanie odmowy.
+
+### Materiały multimedialne i sposób ich oceny
+
+Poniższe odnośniki prowadzą do konkretnych, publicznie zidentyfikowanych nagrań. Ich treść służy analizie organizacji opieki, a nie samodzielnemu nauczaniu procedur klinicznych.
+
+1. WHO European Region. *Unpacking person-centred PHC* — [YouTube](https://www.youtube.com/watch?v=AQuzWC7LZwc). Zadanie: wskaż trzy decyzje, które powinny wynikać z priorytetów osoby.
+2. WHO. *What is people-centred care?* — [YouTube](https://www.youtube.com/watch?v=pj-AvTOdk2Q). Zadanie: porównaj model skoncentrowany na instytucjach i osobie.
+
+**Pozostałe serwisy:** Vimeo, Dailymotion, Instagram, Facebook, Pinterest, RuTube, VKontakte i Bilibili pozostają w planie dalszej weryfikacji bezpośrednich nagrań. Nie dopisuje się niepotwierdzonych identyfikatorów filmów. Wcześniejsze pozycje medialne rozdziału również wymagają okresowej kontroli dostępności, języka, prawa wykorzystania i jakości merytorycznej.
+
+### Bibliografia naukowa — rozszerzenie i źródła podstawowe
+
+1. World Health Organization. *Framework on integrated, people-centred health services*. WHA69.24, 2016. [WHO](https://www.who.int/news/item/28-05-2016-world-health-assembly-adopts-framework-on-integrated-people-centred-health-services).
+2. World Health Organization. *Integrated people-centred care*. [WHO](https://www.who.int/health-topics/integrated-people-centered-care).
+3. National Institute for Health and Care Excellence. *Shared decision making*. NG197, 2021. [NICE](https://www.nice.org.uk/guidance/ng197/chapter/recommendations).
+4. National Institute for Health and Care Excellence. *Chronic pain (primary and secondary) in over 16s*. NG193, 2021. [NICE](https://www.nice.org.uk/guidance/ng193).
+5. World Health Organization. *International Classification of Functioning, Disability and Health*. [WHO ICF](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).
+6. Agency for Healthcare Research and Quality. *Health Literacy Universal Precautions Toolkit*. [AHRQ](https://www.ahrq.gov/health-literacy/improve/precautions/toolkit.html).
+7. World Health Organization. *Social determinants of health*. [WHO](https://www.who.int/health-topics/social-determinants-of-health).
+8. Institute for Healthcare Improvement. *How to Improve*. [IHI](https://www.ihi.org/resources/how-to-improve).
+9. Engel George L. The need for a new medical model: a challenge for biomedicine. *Science*. 1977;196(4286):129–136. DOI: 10.1126/science.847460.
+10. Coulter Angela, Entwistle Vikki A, Eccles Alison i wsp. Personalised care planning for adults with chronic or long-term health conditions. *Cochrane Database of Systematic Reviews*. 2015;(3):CD010523. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25733495/).
+
+### Kontrola strukturalna i ograniczenia
+
+Rozdział zawiera 50 numerowanych podrozdziałów (1.10.1–1.10.50). Pytania kontrolne, przypadki, warsztaty, tabela i schemat stanowią materiał dydaktyczny, nie indywidualne zalecenie. Pełna recenzja kliniczna, prawna, weryfikacja wszystkich mediów, licencji i test importu Moodle pozostają zadaniami odrębnymi.
