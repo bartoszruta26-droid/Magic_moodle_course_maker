@@ -34,7 +34,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.5. Cele poznawcze, moralne, duchowe, społeczne i praktyczne katechezy
 - Plik: `01_05_cele_poznawcze_moralne_duchowe_spoleczne_i_praktyczne_katechezy.md`
-- Status: w opracowaniu — pierwszy przebieg merytoryczny
+- Status: zasadnicza treść opracowana (81 958 znaków, 45 jednostek); audyt końcowy w toku — szczegóły w `audit/01_05_audyt.md`
 
 #### 1.6. Katecheza dzieci, młodzieży, dorosłych, seniorów i rodzin wielopokoleniowych
 - Plik: `01_06_katecheza_dzieci_mlodziezy_doroslych_seniorow_i_rodzin_wielopokoleniowych.md`
