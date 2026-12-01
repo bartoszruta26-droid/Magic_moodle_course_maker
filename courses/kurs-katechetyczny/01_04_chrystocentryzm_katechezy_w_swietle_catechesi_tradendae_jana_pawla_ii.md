@@ -510,3 +510,74 @@ Uczestnik przygotowuje scenariusz na podstawie Mk 10,35–45. Najpierw określa 
 30. Jak odróżnić rezultat dydaktyczny od osobistej decyzji religijnej?
 
 Źródła do kontroli końcowej: CT 5–9, 18–23, 27, 30–31, 55–58 oraz dokumenty wymienione w jednostce 24. Numery dokumentów są roboczymi odsyłaczami wymagającymi ponownego porównania z tekstami oficjalnymi.
+
+## 27. Chrystocentryzm liturgii i modlitwy
+
+### 27.1. Liturgia jako działanie Chrystusa i Kościoła
+
+W świetle Sacrosanctum Concilium 7 i KKK 1070–1075 liturgia nie jest wyłącznie prezentacją treści religijnych. Katecheza liturgiczna pomaga zrozumieć strukturę celebracji, jej odniesienie do dzieła zbawienia oraz odpowiedź wspólnoty. W szczególności nie należy wprowadzać ćwiczeń imitujących sprawowanie sakramentu w sposób, który zaciera różnicę między demonstracją dydaktyczną a celebracją.
+
+| Element | Pytanie chrystocentryczne | Zadanie |
+|---|---|---|
+| Proklamacja słowa | Co poznajemy o Chrystusie? | Interpretacja czytania w kontekście |
+| Modlitwa | Do kogo i przez kogo kieruje się modlitwę? | Rozpoznanie struktury modlitwy |
+| Gest | Jaką treść wyraża czynność? | Opis bez przypisywania automatycznej skuteczności |
+| Milczenie | Jak umożliwia refleksję? | Dobrowolna chwila skupienia |
+| Posłanie | Jak celebracja wiąże się z życiem? | Konkretne zadanie służby |
+
+### 27.2. Modlitwa w formacji
+
+Modlitwa chrześcijańska jest związana z relacją do Ojca przez Syna w Duchu Świętym. J 17 dostarcza materiału do refleksji nad jednością, prawdą i miłością. Katecheta odróżnia interpretację tekstu modlitewnego od obietnicy uzyskania określonego skutku. Nie wymaga ujawniania modlitw osobistych ani intymnych doświadczeń duchowych.
+
+Przykład modlitwy dydaktycznej: „Panie, Twoje Słowo prowadzi nas ku prawdzie. W Duchu Świętym wzrastamy w mądrości, okazujemy sobie miłosierdzie i służymy potrzebującym”. Jest to propozycja autorska do dobrowolnego wykorzystania, nie tekst urzędowej księgi liturgicznej.
+
+## 28. Siedem przedmiotów symbolicznych w interpretacji chrystocentrycznej
+
+Księga IVa, kan. 44–52 i 82, przedstawia przedmioty związane z siedmioma cnotami. Interpretacja poniżej przyporządkowuje im perykopy i ćwiczenia, nie ustanawiając nowych obrzędów sakramentalnych.
+
+| Przedmiot | Cnota | Odniesienie sakramentalne | Perykopa | Sens dydaktyczny |
+|---|---|---|---|---|
+| Ziemia | Pobożność | Małżeństwo | Mt 13,3–9 | Troska o warunki wzrastania |
+| Świeca i ogień | Umiarkowanie | Kapłaństwo | J 8,12 | Światło nauczania i odpowiedzialność |
+| Olej | Męstwo | Namaszczenie chorych | Łk 10,34 | Troska o cierpiących |
+| Popiół | Sprawiedliwość | Pokuta | Mt 11,21 | Uznanie błędu i zmiana działania |
+| Chleb | Skrupulatność | Eucharystia | J 6,35 | Pokarm, wdzięczność i komunia |
+| Sól | Roztropność | Bierzmowanie | Mt 5,13 | Odpowiedzialność świadectwa |
+| Woda | Nadzieja | Chrzest | J 4,10–14 | Życie i odnowienie |
+
+### 28.1. Zasady bezpiecznej demonstracji
+
+Woda, ziemia i sól mogą służyć jako ilustracje bez spożywania nieznanych substancji. Świecę można zastąpić lampką elektryczną, zwłaszcza w grupach dzieci. Popiół należy prezentować w zamkniętym pojemniku, a olej bez nakładania na uczestników. Chleb wymaga uwzględnienia alergii. Żadna demonstracja nie wymaga przyjmowania substancji ani dotykania ciała. Nauczyciel wyjaśnia sens symbolu przed ćwiczeniem, nie przypisując materiałom właściwości leczniczych.
+
+## 29. Integracja cnót, darów i charyzmatów z etapami formacji
+
+Poniższe ujęcie stanowi ćwiczenie zastosowania macierzy z Księgi XII, omówionej wcześniej w lekcji 1.3. Zachowuje się różnicę między darem duchowym a sprawdzalną umiejętnością. Przyporządkowanie nie jest skalą diagnostyczną.
+
+| Etap | Cnoty wyróżnione | Dary | Charyzmaty | Zadanie katechetyczne |
+|---|---|---|---|---|
+| Ordo | Pobożność, Roztropność, Skrupulatność | Rozum, Dociekliwość | Rozróżnianie duchów | Ustalenie celu i sprawdzenie źródeł |
+| Dispositio | Roztropność, Umiarkowanie, Skrupulatność | Rada, Dociekliwość | Służenie | Przygotowanie dostępnych materiałów |
+| Completio | Sprawiedliwość, Męstwo, Skrupulatność | Rada, Moc | Kreatywna inspiracja, Służenie | Wykonanie ćwiczenia |
+| Benedictio | Nadzieja, Pobożność, Umiarkowanie | Mądrość, Cierpliwość | Proroctwo | Dobrowolne dziękczynienie |
+| Sanctificatio | Umiarkowanie, Sprawiedliwość, Pobożność | Dociekliwość, Mądrość | Języki, Kreatywna inspiracja | Refleksja nad związkiem słowa i życia |
+| Resurrectio | Męstwo, Sprawiedliwość, Nadzieja | Miłosierdzie, Moc | Uzdrawianie, Czyny mocy | Korekta błędów i naprawa szkody |
+| Caritas | Wszystkie, szczególnie Roztropność | Wszystkie | Służenie i rozeznawanie pozostałych | Ocena dobra odbiorcy |
+
+Wykorzystanie modelu na zajęciach nie oznacza, że nauczyciel udziela darów Ducha Świętego poprzez realizację scenariusza. Ocenie podlega przygotowanie, poprawność rozumowania, bezpieczeństwo i wykonanie zadania, a nie rzeczywistość łaski.
+
+## 30. Warsztat mistagogiczny: od znaku do znaczenia
+
+Uczestnicy analizują J 13,1–17. Każda grupa rozpoznaje narrację, znaczenie gestu służby i jego konsekwencje moralne. Następnie projektuje ćwiczenie niewymagające odtwarzania obrzędu ani kontaktu fizycznego. Przykładowym produktem jest plan dostępnego spotkania dla osób starszych i osób z ograniczeniami ruchowymi.
+
+Pytania kontrolne 31–36:
+
+31. Czym różni się liturgia od demonstracji dydaktycznej?
+32. Jak interpretować gest bez przypisywania mu automatycznej skuteczności?
+33. Jak zachować trynitarny charakter modlitwy?
+34. Dlaczego należy rozróżniać charyzmat i kompetencję?
+35. Jak dostosować demonstrację przedmiotów do dzieci i osób z alergiami?
+36. Jak ocenić rezultat warsztatu mistagogicznego bez oceniania indywidualnych przeżyć?
+
+### 30.1. Kontrola źródła podstawowego
+
+W bieżącym przebiegu odczytano oficjalny angielski tekst Catechesi tradendae na stronie Stolicy Apostolskiej, w szczególności nr 5–9 oraz 18–23. Potwierdzono zasadę dwóch uzupełniających się znaczeń chrystocentryzmu, jedność nauczania i życia Chrystusa oraz związek katechezy z liturgią. Własne zastosowania metodyczne należy odróżniać od treści dokumentu. Pozostałe wskazania: Sacrosanctum Concilium 7, KKK 1070–1075 i Księgi IVa oraz XII wymagają ponownej konkordancji w aktualnych wydaniach.
