@@ -430,6 +430,15 @@ Nie proponuj sedatywnych ziół bez oceny interakcji.
 
 ## 1.11.13. Aktywność fizyczna rodziny
 
+### Pogłębienie kliniczne — Dawkowanie aktywności
+
+Zasada FITT porządkuje częstotliwość, intensywność, czas i rodzaj aktywności. Zalecenia populacyjne WHO są punktem odniesienia, nie indywidualną receptą dla osoby z niestabilną chorobą. Intensywność względna zależy od wydolności, leków i warunków środowiskowych. Należy uwzględnić preferencje oraz dostępność bezpiecznej przestrzeni.
+
+### Warsztat oceniany
+
+Ułóż plan stopniowania spacerów dla fikcyjnej osoby bez objawów alarmowych. Określ sposób oceny tolerancji, warunki przerwania i termin przeglądu.
+
+
 ### Podstawy
 
 Aktywność można włączać do transportu, zabawy i obowiązków; jej dobór zależy od sprawności i chorób.
@@ -455,6 +464,15 @@ Jak odróżnić cel funkcjonalny od celu wydolnościowego?
 Ból w klatce piersiowej podczas wysiłku wymaga przerwania aktywności i pilnej oceny.
 
 ## 1.11.14. Profilaktyka upadków
+
+### Pogłębienie kliniczne — Mechanizmy upadków
+
+Upadek może wynikać z zaburzeń równowagi, hipotensji ortostatycznej, omdlenia, przeszkody lub interakcji lekowych. Wywiad powinien uwzględnić utratę świadomości, okoliczności i obrażenia. Nawracające upadki wymagają wieloczynnikowej oceny, a nie wyłącznie ćwiczeń równoważnych.
+
+### Warsztat oceniany
+
+Porównaj upadek po potknięciu z upadkiem bez pamięci zdarzenia. Wskaż różnice w pilności skierowania oraz dane, które należy przekazać lekarzowi.
+
 
 ### Podstawy
 
@@ -482,6 +500,15 @@ Uraz głowy u osoby przyjmującej antykoagulanty wymaga pilnej oceny.
 
 ## 1.11.15. Jakość powietrza
 
+### Pogłębienie kliniczne — Ekspozycja na pyły
+
+PM2,5 i PM10 określają frakcje cząstek według średnicy aerodynamicznej. Drobne cząstki mogą docierać do głębokich części układu oddechowego, a ekspozycja wiąże się także z ryzykiem sercowo-naczyniowym. Pomiary stacji zewnętrznej nie odzwierciedlają dokładnie ekspozycji osobistej. Ograniczanie emisji u źródła ma pierwszeństwo przed poleganiem wyłącznie na filtracji.
+
+### Warsztat oceniany
+
+Porównaj scenariusz palenia tytoniu w domu z napływem zanieczyszczeń zewnętrznych. Zaproponuj działania adekwatne do źródła, bez ograniczania niezbędnej wentylacji.
+
+
 ### Podstawy
 
 Pyły zawieszone, dym tytoniowy i produkty spalania wpływają na zdrowie układu oddechowego i krążenia.
@@ -507,6 +534,15 @@ Jak odróżnić stężenie zewnętrzne od ekspozycji osobistej?
 Nie stosuj ozonowania w obecności ludzi.
 
 ## 1.11.16. Wilgoć i pleśń
+
+### Pogłębienie kliniczne — Wilgotność budynku
+
+Kondensacja pary wodnej na chłodnych powierzchniach może sprzyjać zawilgoceniu, podobnie jak przecieki i niewłaściwa wentylacja. Ocena wymaga ustalenia źródła wilgoci. Widoczna pleśń nie pozwala określić indywidualnego rozpoznania medycznego ani stężenia toksyn. Długotrwałe objawy oddechowe wymagają diagnostyki.
+
+### Warsztat oceniany
+
+Sporządź plan dokumentacji przecieku, zgłoszenia zarządcy i oceny objawów. Wyjaśnij, dlaczego kosztowne niesprawdzone testy toksyn nie zastępują naprawy budynku.
+
 
 ### Podstawy
 
@@ -534,6 +570,15 @@ Nie mieszaj środków czyszczących zawierających chlor z kwasami.
 
 ## 1.11.17. Woda i higiena
 
+### Pogłębienie kliniczne — Ocena bezpieczeństwa wody
+
+Ryzyko mikrobiologiczne i chemiczne wymaga odmiennych metod kontroli. Gotowanie może ograniczać zagrożenie mikrobiologiczne, lecz nie usuwa metali ciężkich ani wielu innych zanieczyszczeń. Wynik laboratoryjny odnosi się do konkretnej próbki i czasu pobrania; po awarii potrzebne mogą być ponowne badania.
+
+### Warsztat oceniany
+
+Opracuj procedurę korzystania z alternatywnego źródła wody po powodzi, z uwzględnieniem przygotowania posiłków i zaleceń lokalnych służb sanitarnych.
+
+
 ### Podstawy
 
 Bezpieczna woda i sanitacja ograniczają transmisję zakażeń. Jakość wody z własnej studni wymaga odpowiednich badań.
@@ -559,6 +604,15 @@ Czym różni się zagrożenie mikrobiologiczne od chemicznego?
 Nie deklaruj zdatności wody na podstawie smaku lub zapachu.
 
 ## 1.11.18. Hałas i środowisko akustyczne
+
+### Pogłębienie kliniczne — Dawka hałasu
+
+Poziom dźwięku i czas ekspozycji wspólnie kształtują ryzyko uszkodzenia słuchu. Wzrost o 3 dB oznacza podwojenie natężenia akustycznego, nie podwojenie subiektywnej głośności. Ochrona słuchu wymaga przede wszystkim redukcji emisji i odpowiedniego doboru zabezpieczeń. Hałas nocny może zaburzać sen także bez uszkodzenia słuchu.
+
+### Warsztat oceniany
+
+Przygotuj mapę ekspozycji pracownika w ciągu dnia. Oddziel pomiary orientacyjne od profesjonalnej oceny narażenia i wskaż sytuacje wymagające konsultacji audiologicznej.
+
 
 ### Podstawy
 
