@@ -338,6 +338,18 @@ Po spotkaniu uczestnicy anonimowo oceniają zrozumiałość stanowisk, możliwo�
 7. [RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 8. [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/)
 
+### Literatura uzupełniająca
+
+9. Sobór Watykański II. Gaudium et spes. 1965, nr 19–21.
+10. Jan Paweł II. Ut unum sint. 1995.
+11. Papieska Rada ds. Dialogu Międzyreligijnego, Kongregacja Ewangelizacji Narodów. Dialogue and Proclamation. 1991.
+12. Światowa Rada Kościołów. Baptism, Eucharist and Ministry. Faith and Order Paper 111. Geneva; 1982.
+13. Franciszek. Fratelli tutti. 2020, rozdz. 8.
+14. OSCE/ODIHR. Toledo Guiding Principles on Teaching about Religions and Beliefs in Public Schools. Warsaw; 2007.
+15. Robert Jackson. Signposts: Policy and practice for teaching about religions and non-religious world views in intercultural education. Council of Europe; 2014.
+
+Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych twierdzeń; nie oznaczają pełnej recenzji naukowej.
+
 ### Stan jakości
 
 - 31 zagadnień, 12 pytań, 3 diagramy i 8 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
