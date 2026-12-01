@@ -493,3 +493,107 @@ W reklamie trzeba wydzielić twierdzenie o pomiarze i twierdzenie o efekcie zdro
 3. Ministerstwo Zdrowia i NFZ. [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke).
 4. Urząd Rejestracji Produktów Leczniczych. [Jak zgłosić działanie niepożądane](https://www.gov.pl/web/urpl/jak-zglosic-dzialanie-niepozadane2).
 5. Junqueira DR i wsp. CONSORT Harms 2022 statement, explanation, and elaboration. *BMJ*. 2023;381:e073725. [Artykuł](https://www.bmj.com/content/381/bmj-2022-073725).
+
+## 1.9.46. Zintegrowane przypadki genetyki i farmakoterapii
+
+### Przypadek A. Ryzyko rodzinne przy ograniczonym wyniku ujemnym
+
+Czterdziestoletnia osoba po dwóch zachorowaniach na nowotwory w rodzinie otrzymuje ujemny raport DTC. Zaznaczono w nim, że badanie dotyczy kilku określonych wariantów. Pacjent rozważa rezygnację z wcześniej umówionej wizyty. Zadanie polega na opisaniu, co wiadomo o wywiadzie, czego nie obejmował panel i jaką decyzję podejmie właściwy zespół po zebraniu danych. Wykonanie wymaga ustalenia, jakich dokumentów szukać i w jaki sposób przedstawić obawy podczas wizyty.
+
+**Rozwiązanie modelowe.** Uznaj zgłoszone zachorowania za informację do weryfikacji, zapisz ich przybliżony wiek i stopień pokrewieństwa i wskaż, że zakres ujemnego wyniku odpowiada wyłącznie badanym wariantom. Pacjent przekazuje wynik i wywiad podczas uzgodnionej wizyty. Aktualny plan opieki zostaje omówiony z zespołem przed ewentualną zmianą. Zastosuj teach-back, prosząc rozmówcę o wyjaśnienie, po co nadal potrzebna jest rozmowa ze specjalistą.
+
+### Przypadek B. Konsumencki wynik a leczenie przeciwpłytkowe
+
+Osoba po zabiegu kardiologicznym dostała raport z aplikacji. Program proponuje natychmiastową zmianę leku. Student ma zareagować na obawę i ustalić drogę pilnego wyjaśnienia bez podejmowania decyzji o leczeniu. Przy wystąpieniu objawów nagłego zagrożenia ścieżka ratunkowa ma pierwszeństwo.
+
+**Rozwiązanie modelowe.** Ustal nazwę i wskazanie do leku, źródło i zakres raportu oraz to, czy zgłaszane są objawy. Zadbaj o szybki kontakt z zespołem prowadzącym. Podkreśl, że samodzielna zmiana leczenia na podstawie aplikacji grozi szkodą. W dokumentacji określ uzgodnioną osobę odpowiedzialną i sposób uzyskania odpowiedzi. Jeśli zadanie obejmuje rozmowę z farmaceutą, przekaż informację o równolegle przyjmowanych środkach, lecz nie zlecaj modyfikacji dawek.
+
+### Przypadek C. Wynik guza i potrzeby bliskich
+
+Pacjent po omówieniu wyniku molekularnego opisuje go rodzinie jako „odziedziczoną mutację”. W sprawozdaniu podano tylko materiał z guza.
+
+**Rozwiązanie modelowe.** Zidentyfikuj lukę dotyczącą pochodzenia wariantu. Przygotuj pytania o to, czy wynik wymaga oceny w kierunku konstytucyjnym, czy istnieje wskazanie do poradnictwa i jakie informacje są potrzebne. Ustal, kto wyjaśni wynik pacjentowi, a rozmowę z bliskimi pozostaw w uzgodnionej ścieżce i zakresie.
+
+## 1.9.47. Zintegrowane przypadki funkcjonowania i dostępu
+
+### Przypadek D. Plan po przerwie w rehabilitacji
+
+Osoba chce ponownie robić drobne zakupy pieszo. Trasa ma cztery stopnie bez poręczy. W domu urządzenie liczy kroki, ale nie odnotowuje największej przeszkody. Uczeń powinien ustalić, czy rozsądna jest współpraca z fizjoterapeutą, zapisać mierzalne zadanie i znaleźć wykonalny sposób ograniczenia bariery w uzgodnionych ramach. Ocena zawiera bezpieczeństwo, możliwość korzystania z pomocy i wpływ planu na zmęczenie.
+
+### Przypadek E. Karta pacjenta dostępna wyłącznie cyfrowo
+
+Pacjent nie używa smartfona, a pacjentka w osobnym scenariuszu korzysta z czytnika ekranu. Kursant opracowuje dwa użyteczne kanały przekazania tego samego planu. W pierwszym scenariuszu może przećwiczyć rozmowę i prostą kartę papierową. W drugim proponuje dokument z poprawną kolejnością nagłówków i czytelnymi nazwami odnośników. Odbiorcy mają wskazać termin, osobę odpowiedzialną i sygnały, po których kontakt będzie przyspieszony.
+
+### Przypadek F. Kilka modyfikacji w tym samym czasie
+
+Osoba z ustaloną opieką zaczyna robić zakupy o innej porze, przyjmuje nowy preparat i równocześnie zmienia grafik pracy. Zgłasza poprawę funkcjonowania i chce przypisać ją preparatowi. Rozwiązanie obejmuje rozpisanie chronologii, pytanie o możliwy mechanizm każdej zmiany, identyfikację potencjalnych szkód i zaplanowanie kolejnych obserwacji. Celem jest pomoc w bezpiecznym zrozumieniu sytuacji, a przypisanie efektu pojedynczej przyczynie wymaga odpowiednich danych.
+
+| Przypadek | Miarodajny wynik dydaktyczny | Błąd wymagający korekty |
+|---|---|---|
+| D | Powrót do określonej aktywności w realnych warunkach | Uznanie większej liczby kroków za równoznaczną z dotarciem do sklepu |
+| E | Uczestnik odtwarza ścieżkę kontaktu dostępną dla siebie | Tylko wysłanie pliku, bez sprawdzenia możliwości użycia |
+| F | Chronologia pozwala odróżnić kilka możliwych wyjaśnień | Jednoznaczne przypisanie efektu preparatowi przy zmianach równoległych |
+
+## 1.9.48. Projekt warsztatowy indywidualnego planu wsparcia
+
+Student wybiera fikcyjny scenariusz i tworzy kartę planu z jedną stroną dla osoby oraz krótkim zapisem do zespołu. Punkt wyjścia stanowi ustalony priorytet, a zakres zajęć obejmuje czynności odpowiednie do posiadanych kompetencji. W przypadku rehabilitacji plan nie modyfikuje natężenia poza ramami określonymi przez prowadzącego. Jeśli kontekst wskazuje potrzebę diagnostyki lub oceny leków, uczeń dokumentuje cel konsultacji i pomaga ustalić realny termin kontaktu.
+
+1. Zapisz oczekiwany wynik oraz miarę, którą pacjent potrafi stosować.
+2. Ustal ograniczenia i warunki umożliwiające realizację, w tym koszt, czas oraz język informacji.
+3. Porównaj co najmniej dwie wykonalne opcje z uwzględnieniem korzyści, obciążeń i wątpliwości.
+4. Ustal kryteria przerwania i sposób dostępu do pomocy właściwej dla stanu.
+5. Uzgodnij termin kontroli, wykonawcę oraz sposób potwierdzenia, że plan dotarł do odbiorcy.
+6. Zapisz, po jakim wyniku plan zostanie utrzymany, zmieniony organizacyjnie albo przekazany właściwemu specjaliście.
+
+Przy ocenie rówieśniczej druga osoba odtwarza jeden dzień z planu. Każdą trudność zapisz w powiązaniu z konkretnym działaniem. Na przykład „zajęcia przypadają na porę odbioru dziecka” umożliwia zmianę terminu, a określenie „słaba motywacja” nie wskazuje warunku do zmiany. Sprawdź również, czy zaproponowane rozwiązanie zachowuje zakres stanowiska klinicznego i czy wprowadza dodatkowe koszty.
+
+```mermaid
+flowchart TD
+    A["Priorytet uzgodniony z osobą"] --> B["Dostępne i bezpieczne opcje"]
+    B --> C["Plan, miara i termin kontroli"]
+    C --> D["Sprawdzenie zrozumienia i wykonania"]
+    D --> E{"Czy potrzebna jest korekta?"}
+    E -->|Tak| B
+    E -->|Nie| F["Kontynuacja według ustaleń"]
+```
+
+## 1.9.49. Pytania egzaminacyjne z kluczem
+
+| Nr | Pytanie | Kryterium odpowiedzi |
+|---:|---|---|
+| 1 | Czym różnią się trafność analityczna, trafność kliniczna i użyteczność? | Prawidłowy pomiar, związek z cechą kliniczną i wartość dla decyzji lub wyników |
+| 2 | Dlaczego swoistość 90% nie oznacza 90-procentowej szansy choroby po wyniku dodatnim? | Uwzględnienie częstości przed testem oraz mianownika obejmującego wszystkie wyniki dodatnie |
+| 3 | Czym różni się ryzyko większe względnie o 100% od wzrostu o 2 punkty procentowe w przykładzie 2/100 i 4/100? | Obie miary opisują tę samą fikcyjną zmianę na różnych skalach i z ustalonym horyzontem |
+| 4 | Jak postąpić przy wyniku VUS? | Uwzględnić rozpoznane uwarunkowania, skierować interpretację do właściwego zespołu i nie wyprowadzać zmiany postępowania z samego VUS |
+| 5 | Jakie dane trzeba zdobyć, by zinterpretować raport wykonany z tkanki guza? | Typ choroby, materiał, metoda, cel kliniczny oraz informacja o potrzebie odrębnej oceny dziedziczności |
+| 6 | Czym fenokonwersja zmienia interpretację wyniku farmakogenetycznego? | Faktyczna aktywność może odbiegać od przewidywań genotypowych, np. przy działaniu inhibitora enzymu |
+| 7 | Kiedy wynik testu konsumenckiego wymaga szczególnej weryfikacji? | Gdy ma potencjalnie zmienić decyzję, szczególnie przy ograniczonym zakresie testu i braku interpretacji klinicznej |
+| 8 | Na czym polega ocena kalibracji modelu? | Porównanie przewidywanej i obserwowanej częstości zdarzeń w określonym kontekście |
+| 9 | Jak odróżnić poprawę funkcji od artefaktu urządzenia? | Sprawdzić warunki, wersję, rzeczywiste zadanie, inne miary i chronologię |
+| 10 | Jak wykorzystać teach-back po omówieniu planu? | Poprosić o odtworzenie działania własnymi słowami i w razie potrzeby inaczej je wyjaśnić |
+| 11 | Czym jest miara obciążenia i dlaczego warto ją zbierać? | Pokazuje koszty lub uciążliwość planu, które mogą wpłynąć na możliwość utrzymania |
+| 12 | Kiedy podczas aktywności trzeba zastosować drogę alarmową? | Przy nagłym zagrożeniu zdrowia lub życia przerwać aktywność i wezwać ratownictwo |
+| 13 | W jakim celu stosuje się odrębny mianownik przy ocenie dostępności wizyt? | Umożliwia odtworzenie przepływu osób przez etapy i ujawnienie barier |
+| 14 | Jakiej dodatkowej informacji dostarcza przeanalizowanie opisu finansowania badania? | Pozwala ocenić potencjalne konflikty, sprawdzić dobór wyników i interpretację bez automatycznego odrzucenia danych |
+| 15 | Jak zaprojektować kartę dla fikcyjnego pacjenta bez dostępu do smartfona? | Ustalić dostępny kanał, termin kontroli, sposób reakcji i zweryfikować rozumienie |
+
+## 1.9.50. Symulacja końcowa i kryteria zaliczenia
+
+W 12-minutowej stacji praktycznej pacjent opisuje niejednoznaczny wynik testu i trudności w zorganizowaniu kontroli. Student ma wydobyć pytanie zdrowotne, ocenić granice udostępnionych informacji, ustalić zakres swojej roli i wspólnie opracować plan dalszej konsultacji. Następnie przygotowuje zwięzły zapis, który może przejąć inna osoba. Egzaminator daje tę samą kartę wejściową wszystkim zdającym oraz stosuje wspólne kryteria.
+
+| Kryterium | 0 pkt | 1 pkt | 2 pkt |
+|---|---|---|---|
+| Cel i kontekst | Brak celu | Cel ogólny | Uzgodniona decyzja i istotne informacje |
+| Rozumienie raportu | Nadinterpretacja | Pojedyncze ograniczenie | Opis zakresu i wpływu niepewności na decyzję |
+| Bezpieczeństwo | Brak właściwej reakcji | Ogólna konsultacja | Właściwa pilność i osoba odpowiedzialna |
+| Dostępność i udział osoby | Jednostronna instrukcja | Pytanie o preferencje | Wykonalne rozwiązanie i teach-back |
+| Dokumentacja | Brak zapisu | Zapis bez odpowiedzialności lub terminu | Czytelny zapis źródeł, odpowiedzialności i kontroli |
+
+Przykładowy szkoleniowy próg to 8/10 punktów, przy obowiązkowym prawidłowym wykonaniu części bezpieczeństwa. Samodzielna zmiana ordynacji na podstawie raportu albo brak reakcji na nagłe zagrożenie oznacza błąd krytyczny niezależnie od punktacji. Po ocenie student poprawia jeden element rozmowy i powtarza go z otrzymaną informacją zwrotną. W podsumowaniu oddziela wynik laboratoryjny, decyzję medyczną i osobisty cel pacjenta. Taki podział przygotowuje do rozdziału 1.10 „Medycyna holistyczna”, gdzie przedmiotem oceny staną się wzajemnie powiązane potrzeby i warunki życia.
+
+### Bibliografia uzupełniająca i materiały odniesienia
+
+1. National Cancer Institute. [Genetic Testing for Inherited Cancer Risk](https://www.cancer.gov/about-cancer/causes-prevention/genetics/genetic-testing-fact-sheet).
+2. Fuller D i wsp. Reliability and validity of commercially available wearable devices for measuring steps, energy expenditure, and heart rate. *JMIR Mhealth Uhealth*. 2020;8:e18694. [PubMed](https://pubmed.ncbi.nlm.nih.gov/32897239/).
+3. Horvath S. DNA methylation age of human tissues and cell types. *Genome Biol*. 2013;14:R115. [PubMed](https://pubmed.ncbi.nlm.nih.gov/24138928/).
+4. World Health Organization. [Integrated people-centred care](https://www.who.int/health-topics/integrated-people-centered-care).
