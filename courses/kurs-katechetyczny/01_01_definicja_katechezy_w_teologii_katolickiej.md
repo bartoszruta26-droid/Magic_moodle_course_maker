@@ -44,6 +44,14 @@ Kategorie mogą się uzupełniać. Wykład akademicki może dostarczyć katechec
 
 Adhortacja z 16 października 1979 r., szczególnie nr 5–6 i 18–20, stanowi podstawowe źródło rozumienia chrystocentryzmu oraz miejsca katechezy w ewangelizacji. Katecheta nie przekazuje własnej osoby jako ostatecznego przedmiotu wiary. Jego zadaniem jest prowadzenie ku Chrystusowi. W praktyce oznacza to obowiązek rozróżniania tekstu źródłowego, interpretacji teologicznej, własnej opinii i norm wewnętrznych wspólnoty.
 
+### Chrystocentryzm jako zasada organizacji programu
+
+Chrystocentryzm ma konsekwencje dla doboru treści, ich kolejności i sposobu uzasadniania. Nauczanie o przykazaniach należy powiązać z życiem i nauczaniem Syna Bożego, a nauczanie o sakramentach z misterium paschalnym. W przeciwnym razie uczestnik może zapamiętać poszczególne obowiązki, lecz nie rozumieć ich związku z historią zbawienia. Catechesi tradendae 5–6 wskazuje zarówno na Chrystusa jako przedmiot katechezy, jak i na Jego rolę nauczyciela.
+
+W praktyce należy odróżniać centralność Chrystusa od jednostronnego ograniczenia programu do wybranych opowiadań ewangelicznych. Nauka o stworzeniu, przymierzu, prorokach, Duchu Świętym i Kościele zachowuje własną treść, a zarazem pozostaje związana z całością historii zbawienia. Wykład o sprawiedliwości społecznej nie staje się mniej chrystocentryczny dlatego, że zawiera analizę wynagrodzeń, ubóstwa lub praw pracowniczych. Jego związek z Ewangelią powinien być jednak wyjaśniony, a wnioski ekonomiczne uzasadnione również wiedzą właściwą tej dziedzinie.
+
+W projektowaniu programu pomocne są trzy pytania: jakie wydarzenie lub prawda wiary stanowią punkt odniesienia; jakie znaczenie mają dla rozumienia człowieka; jakie działanie może być odpowiedzią na poznaną treść. Na przykład w katechezie o nakarmieniu tłumu nie wystarcza analiza cudu ani sam projekt zbiórki żywności. Należy odróżnić znaczenie narracji ewangelicznej od współczesnego zastosowania społecznego, a następnie wykazać ich związek bez utożsamiania pomocy materialnej z działaniem sakramentalnym.
+
 ## 5. Fundament biblijny
 
 Mt 28,19–20 łączy czynienie uczniów z chrztem i nauczaniem. Dz 2,42 wskazuje na naukę apostolską, wspólnotę, łamanie chleba i modlitwę. Łk 24,13–35 przedstawia drogę uczniów do Emaus jako spotkanie, rozmowę, interpretację Pism i rozpoznanie Chrystusa. 1 P 3,15–16 łączy uzasadnienie nadziei z łagodnością i szacunkiem. Każdy tekst wymaga odczytania w kontekście literackim i historycznym; nie należy traktować pojedynczego wersetu jako samodzielnej podstawy dowolnej normy.
@@ -60,9 +68,31 @@ W warsztacie uczestnicy analizują kolejno sytuację uczniów, pytania pojawiaj�
 
 Katechezy Cyryla Jerozolimskiego ukazują związek przygotowania do inicjacji chrześcijańskiej z wyjaśnianiem symbolu wiary i mistagogią. Augustyn w De catechizandis rudibus analizuje sposób przekazywania historii zbawienia początkującym oraz znaczenie postawy nauczyciela. Tradycja patrystyczna pokazuje, że treść i metoda nie są od siebie niezależne: sposób nauczania ma odpowiadać dobru osoby, której przekazuje się wiarę.
 
+### Patrystyczna pedagogika narracji i inicjacji
+
+Augustyn w De catechizandis rudibus podejmuje problem nauczania osób rozpoczynających poznawanie chrześcijaństwa. Istotna jest nie tylko kolejność wydarzeń historii zbawienia, lecz również sposób przedstawienia ich jako całości ukierunkowanej na miłość. Dla współczesnego katechety oznacza to potrzebę odróżniania szczegółów koniecznych do zrozumienia głównego przesłania od informacji, które można pozostawić do dalszego studium. Nadmiar informacji na początku może utrudnić rozpoznanie zasadniczej struktury materiału.
+
+Katechezy Cyryla Jerozolimskiego pozwalają natomiast dostrzec związek wyjaśnienia wyznania wiary z przygotowaniem do inicjacji. Tradycja katechez mistagogicznych pokazuje znaczenie refleksji po celebracji. Nie wszystkie treści muszą być wyczerpująco omówione przed doświadczeniem liturgicznym; część może zostać lepiej zrozumiana w świetle późniejszej refleksji. Współczesny kurs powinien więc przewidywać kontynuację formacji, a nie kończyć się wyłącznie sprawdzianem przed uroczystością.
+
+Historyczne praktyki nie mogą być mechanicznie przenoszone do obecnych warunków. Zmieniły się instytucje edukacyjne, sposoby komunikacji, sytuacja prawna dzieci i dorosłych oraz dostęp do źródeł. Zachować należy zasadniczą więź między nauką, życiem i celebracją, dostosowując metody do rzeczywistych potrzeb uczestników.
+
 ## 7. Katecheza a Objawienie
 
 W świetle Dei Verbum 2 Objawienie jest samoudzielaniem się Boga i zaproszeniem człowieka do wspólnoty z Nim. Katecheza służy przekazywaniu i rozumieniu tego orędzia. Dei Verbum 9–10 przedstawia relację Pisma, Tradycji i Magisterium. KKK 66–67 odróżnia zakończone Objawienie publiczne od objawień prywatnych. Autorski Kodeks Kościoła Domowego stanowi odrębne źródło wewnętrzne, nie zastępujące katolickiego depozytu wiary.
+
+### Stopnie pewności i odpowiedzialność epistemiczna
+
+Rzetelność katechezy wymaga rozpoznawania rodzaju wypowiedzi. Inaczej uzasadnia się twierdzenie o dacie dokumentu, inaczej interpretację przypowieści, a inaczej normę obowiązującą w określonym porządku prawnym. Pomylenie tych kategorii prowadzi do błędnego przypisywania autorytetu. Przykład dydaktyczny nie staje się przepisem, a przepis nie stanowi sam przez się dowodu historycznego na wydarzenie, do którego się odnosi.
+
+| Rodzaj wypowiedzi | Sposób sprawdzania | Typowy błąd |
+|---|---|---|
+| Cytat źródłowy | Porównanie z tekstem | Zmiana sensu przez skrót |
+| Fakt historyczny | Krytyka świadectw i chronologii | Przyjęcie tradycji za udokumentowaną datę |
+| Twierdzenie doktrynalne | Ustalenie właściwego dokumentu i kontekstu | Przypisanie opinii całemu Kościołowi |
+| Norma prawna | Ustalenie zakresu i aktualności | Pominięcie adresata lub kompetencji |
+| Wniosek pedagogiczny | Analiza celu i skutków | Uznanie jednej metody za obowiązkową |
+
+Katecheta powinien umieć powiedzieć, że określone zagadnienie wymaga sprawdzenia. Jest to przejaw odpowiedzialności za prawdę, nie brak kompetencji. W środowisku cyfrowym szczególnego znaczenia nabiera odróżnianie oryginalnego dokumentu od jego streszczenia, tłumaczenia, fragmentu nagrania i treści wygenerowanej automatycznie. Każde z tych źródeł może być pomocne, ale nie ma identycznej wartości dowodowej.
 
 ## 8. Podstawy kanoniczne
 
@@ -208,6 +238,22 @@ Kan. 92–93 Księgi IVa wiążą dokumentację z pamięcią i ciągłością fo
 ## 22. Warsztat: definicja katechezy w praktyce
 
 Czas: 90 minut. Pierwsze 15 minut przeznacza się na analizę KKK 4–10, kolejne 20 na fragment Catechesi tradendae, 20 na kan. 519 Księgi XII i kan. 84 Księgi IVa, 25 na opracowanie konspektu, a ostatnie 10 na informację zwrotną. Każda grupa przedstawia cel poznawczy, praktyczny oraz sposób ochrony godności uczestnika.
+
+### Rozbudowany warsztat źródłowy: od definicji do konspektu
+
+Warsztat uzupełniający trwa 120 minut. Uczestnicy otrzymują fragment KKK 4–10, Catechesi tradendae 18–20, Księgi IVa kan. 84 oraz Księgi XII kan. 519. W pierwszej fazie samodzielnie zaznaczają wyrażenia dotyczące celu, adresata, treści i metody. Następnie w parach porównują wyniki, wskazując elementy wspólne i różnice. Prowadzący sprawdza, czy uczestnicy nie przypisują jednemu źródłu sformułowań pochodzących z innego.
+
+W drugiej fazie każda grupa przygotowuje konspekt piętnastominutowej katechezy o wybranym dobru: prawdzie, sprawiedliwości, odpoczynku lub służbie. Konspekt zawiera efekt poznawczy, fragment źródłowy, pytanie otwarte, zadanie praktyczne i sposób sprawdzenia rozumienia. Grupa określa także potencjalne ryzyko nieporozumienia i sposób jego wyjaśnienia.
+
+W trzeciej fazie następuje prezentacja konspektów i ocena koleżeńska. Oceniający wskazuje jeden mocny element, jeden konkretny problem i propozycję poprawy. Nie ocenia osobistej religijności autora. Ostatnie dziesięć minut służy indywidualnej korekcie konspektu. Efektem jest materiał nadający się do ponownego wykorzystania po sprawdzeniu źródeł.
+
+| Faza | Czas | Produkt |
+|---|---:|---|
+| Analiza indywidualna | 20 min | Notatka źródłowa |
+| Porównanie w parach | 20 min | Mapa pojęć |
+| Projektowanie | 35 min | Konspekt |
+| Prezentacja i informacja zwrotna | 35 min | Arkusz oceny |
+| Korekta | 10 min | Poprawiony konspekt |
 
 ## 23. Pytania kontrolne i klucz roboczy
 
@@ -436,6 +482,14 @@ W kursie internetowym warto przewidzieć możliwość ponownego wykonania zadani
 
 Materiał powinien być dostępny w więcej niż jednej formie, gdy pozwalają na to warunki organizacyjne: tekst z logicznymi nagłówkami, nagranie z transkrypcją, grafika z opisem alternatywnym oraz zadania niewymagające jednego rodzaju sprawności. W Moodle należy stosować semantyczne nagłówki, czytelne tabele i opisowe odnośniki. Diagram nie może być jedynym nośnikiem kluczowej treści. Dostępność nie oznacza obniżenia wymagań merytorycznych, lecz usunięcie przeszkód niezwiązanych z celem lekcji.
 
+### Organizacja materiału w środowisku Moodle
+
+Lekcja o dużej objętości powinna mieć nawigację wewnętrzną i krótsze jednostki do samodzielnej pracy. Plik Markdown pozostaje źródłem redakcyjnym; w Moodle można podzielić go na strony książki lub jednostki lekcji bez zmiany identyfikatora 1.1. Każda jednostka powinna mieć tytuł, cel, tekst zasadniczy, odnośniki oraz zadanie. Materiał dodatkowy należy oznaczać, aby uczestnik potrafił odróżnić treść wymaganą od rozszerzającej.
+
+Przy konwersji diagramów Mermaid trzeba sprawdzić, czy docelowy system obsługuje ich renderowanie. Jeżeli nie, należy przygotować dostępny odpowiednik graficzny lub tekstowy. Tabele powinny zachować nagłówki kolumn, a filmy mieć opis tematu i języka. Zewnętrzny materiał nie może być jedynym źródłem informacji koniecznej do zaliczenia, ponieważ może zostać usunięty lub ograniczony geograficznie.
+
+Zalecany układ pracy obejmuje lekturę, krótkie sprawdzenie rozumienia, analizę przypadku i zadanie końcowe. Postęp techniczny w systemie oznacza wykonanie określonej aktywności, nie osiągnięcie dojrzałości duchowej. Certyfikat kursu powinien opisywać rzeczywisty zakres ukończonego szkolenia.
+
 ## 42. Dodatkowe przypadki do analizy
 
 **Przypadek I — błędne utożsamienie odpoczynku z acedią.** Uczestnik po pracy potrzebuje snu. Katecheta rozpoznaje potrzebę regeneracji, zamiast przypisywać wadę na podstawie samego braku aktywności. Podstawa: Księga XCIX, kan. 806–807.
@@ -453,4 +507,4 @@ Materiał powinien być dostępny w więcej niż jednej formie, gdy pozwalają n
 
 ## 44. Stan prac
 
-Pogłębiono sześć istniejących jednostek, dodano kryteria rozpoznawania katechezy, analizę Emaus, kompetencje kanoniczne, projekt służby, teorię cnót i ocenę formatywną. Nadal wymagane są dalsze rozszerzenia, weryfikacja bibliografii i multimedia oraz audyt końcowy.
+Pogłębiono chrystocentryzm, pedagogikę patrystyczną, epistemologię, warsztaty i organizację Moodle. Weryfikacja bibliografii, multimedia i audyt końcowy pozostają do wykonania.
