@@ -5859,5 +5859,36 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 Identyfikator rozdziału głównego: `NN_00`; identyfikator lekcji: `NN_PP`, gdzie NN jest globalnym numerem rozdziału, a PP numerem podrozdziału. Pliki przekrojowe nie stanowią dowodu ukończenia lekcji. Pozycje bez pliku należy wyświetlać jako „w opracowaniu”. Podrozdziały 76–116 stanowią rekonstrukcję roboczą do porównania z dokładnym pierwotnym programem; dotychczasowe pozycje szczegółowe wymagają porównania z oryginałem przed zatwierdzeniem kompletności.
 
-1. Opracowanie merytoryczne kolejnego brakującego rozdziału.
-2. Osobny przebieg: dobór i weryfikacja odnośników do publicznych materiałów edukacyjnych i społecznościowych; oznaczenie języka, źródła i zakresu. Linkowanie nie oznacza zgody na kopiowanie materiałów.
+Obowiązuje procedura czterech przebiegów opisana poniżej.
+
+
+## Standard jakości i cztery przebiegi sekwencyjne
+
+Standard docelowy dla samodzielnego opracowania dydaktycznego (lekcji NN_PP); jednostki wewnętrzne nie zmieniają numeracji 116 rozdziałów i 1359 pozycji programu. Interpretacja zakresu do potwierdzenia przez autora programu.
+
+| Parametr | Standard |
+|---|---|
+| Objętość minimalna | 50 000 znaków |
+| Objętość preferowana | 80 000–120 000 znaków |
+| Rozbudowane zagadnienia teologiczne, kanoniczne, kliniczne i bioetyczne | 120 000–200 000 znaków |
+| Jednostki tematyczne wewnętrzne | 25–50 |
+| Tabele | 8–20 |
+| Schematy i diagramy | 3–10 |
+| Studia przypadków | 5–15 |
+| Pytania kontrolne | 20–40 |
+| Źródła naukowe i dokumenty źródłowe | 15–40 |
+| Materiały multimedialne | 10–30 |
+
+### Przebieg 1 — merytoryczny
+Odczytaj aktualny program, ustal pierwszy brakujący podrozdział, przeczytaj właściwe księgi Objawienie/codex/md i źródła pierwotne. Opracuj teorię, filozofię, teologię, kontekst historyczny i prawny. Rozróżniaj nauczanie katolickie i autorski kodeks. Zapisz wersję roboczą.
+
+### Przebieg 2 — rozszerzający
+Odczytaj wynik pierwszego przebiegu. Pogłęb zagadnienia, dodaj argumentację, tabele, Mermaid/SVG, przykłady, studia przypadków, warsztaty, pytania z kluczem odpowiedzi. Nie powtarzaj treści dla osiągnięcia limitu znaków.
+
+### Przebieg 3 — multimedialny
+Odczytaj rozszerzoną lekcję. Wyszukaj i sprawdź konkretne publiczne materiały naukowe, instytucjonalne i społecznościowe z różnych krajów. Zapisz tytuł, autora lub instytucję, język, URL, zakres, datę i poziom weryfikacji. Nie wymyślaj adresów ani nie deklaruj odtworzenia filmu bez faktycznego sprawdzenia. Linkowanie nie oznacza prawa do kopiowania.
+
+### Przebieg 4 — kontrolny
+Sprawdź poprawność merytoryczną, cytowania, odnośniki, powtórzenia, kompletność, numerację, dostępność i zgodność z programem. Zmierz objętość i liczebność elementów. Udokumentuj braki oraz odstępstwa. Dopiero po kontroli zaktualizuj status w course.md i opublikuj zweryfikowaną wersję w main. Wersje robocze przechowuj na gałęzi roboczej, jeśli dostępne operacje GitHub na to pozwalają. Nie oznaczaj niepełnej lekcji jako ukończonej. Następny podrozdział rozpocznij po zakończeniu kontroli poprzedniego.
+
+Zachowaj dotychczasowe opracowania przekrojowe oraz korektę tomu VII dotyczącą kapłaństwa z Bożego nadania w porządku autorskiego kodeksu; oficjalne dokumenty katolickie przedstawiaj zgodnie z ich treścią.
