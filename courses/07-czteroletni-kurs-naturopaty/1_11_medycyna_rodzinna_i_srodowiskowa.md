@@ -144,6 +144,21 @@ Nie wchodź ponownie do potencjalnie skażonego pomieszczenia.
 
 ## 1.11.5. Funkcjonowanie rodziny w ICF
 
+### Diagram — Funkcjonowanie w modelu ICF
+
+```mermaid
+flowchart TD
+ A[Stan zdrowia] --> B[Funkcje i struktury ciała]
+ A --> C[Aktywność]
+ A --> D[Uczestniczenie]
+ E[Czynniki środowiskowe] <--> C
+ E <--> D
+ F[Czynniki osobowe] <--> C
+```
+
+Model pokazuje współzależności funkcjonowania; strzałki nie dowodzą przyczynowości.
+
+
 ### Pogłębienie kliniczne — Operacjonalizacja ICF
 
 Kodowanie ICF rozdziela funkcje i struktury ciała, aktywność, uczestniczenie oraz czynniki środowiskowe. Kwalifikatory opisują nasilenie problemu, a nie jego etiologię. Różnica pomiędzy zdolnością wykonania zadania w warunkach standaryzowanych a rzeczywistym wykonaniem w domu pomaga wskazać bariery środowiskowe. Ocena powinna uwzględniać preferencje osoby, a nie wyłącznie oczekiwania opiekuna.
@@ -1436,6 +1451,20 @@ Jak odróżnić preferencję od ograniczenia medycznego?
 Nie zalecaj eliminacji wielu grup żywności bez wskazań.
 
 ## 1.11.41. Współpraca z farmaceutą
+
+### Diagram — Ocena potencjalnych interakcji
+
+```mermaid
+flowchart TD
+ A[Preparaty stosowane przez osobę] --> B[Identyfikacja substancji i dawek]
+ B --> C{Podejrzenie interakcji?}
+ C -->|Tak lub niepewność| D[Konsultacja farmaceutyczna lub lekarska]
+ C -->|Nie stwierdzono| E[Dokumentacja]
+ D --> E
+```
+
+Schemat służy koordynacji konsultacji, nie samodzielnej zmianie leczenia.
+
 
 ### Pogłębienie kliniczne — Interakcje preparatów
 
