@@ -475,3 +475,30 @@ Dlaczego aplikacja telefonu nie zastępuje kalibrowanego pomiaru?
 ### Bezpieczeństwo
 
 Nagła utrata słuchu wymaga pilnej konsultacji.
+
+## Aneks dydaktyczny — ocena środowiskowa
+
+```mermaid
+flowchart TD
+ A[Zgłoszenie potrzeby] --> B{Bezpośrednie zagrożenie?}
+ B -->|Tak| C[Pomoc alarmowa 112]
+ B -->|Nie| D[Zgoda i wywiad]
+ D --> E[Identyfikacja barier i zasobów]
+ E --> F[Uzgodnienie celu i skierowanie]
+ F --> G[Ocena efektów]
+```
+
+| Obszar | Wskaźnik procesu | Wskaźnik rezultatu |
+|---|---|---|
+| Upadki | Przegląd barier domowych | Liczba zgłoszonych upadków w ustalonym okresie |
+| Sen | Dziennik snu | Zmiana funkcjonowania dziennego |
+| Opieka | Uzgodniony harmonogram zastępstw | Czas odpoczynku opiekuna |
+| Powietrze | Identyfikacja źródeł emisji | Ograniczenie ekspozycji |
+
+### Literatura do recenzji
+
+- WHO. Guidelines on physical activity and sedentary behaviour. 2020. https://www.who.int/publications/i/item/9789240015128
+- WHO. Global air quality guidelines. 2021. https://www.who.int/publications/i/item/9789240034228
+- WHO. Housing and health guidelines. 2018. https://www.who.int/publications/i/item/9789241550376
+
+Adresy bibliograficzne wymagają kontroli dostępności przed publikacją. Wskaźniki rezultatu nie dowodzą samodzielnie związku przyczynowego.
