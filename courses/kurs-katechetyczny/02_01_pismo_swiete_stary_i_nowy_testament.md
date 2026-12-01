@@ -91,6 +91,11 @@ Prorocy interpretują życie wspólnoty w świetle przymierza, sprawiedliwości 
 
 ### 7. Ewangelie
 
+#### Materiał do analizy
+
+[The Resurrection of Jesus: Luke 24](https://bibleproject.com/videos/gospel-luke-5/) — BibleProject, język angielski. Porównaj Łk 24 z Dz 1,1–11; wskaż ciągłość narracji. Strona i opis potwierdzone 1.12.2026; pełna recenzja nagrania oczekuje. Materiał pomocniczy, nie dokument Magisterium.
+
+
 **Analiza zastosowania:** Ewangelie są świadectwami teologicznymi zakorzenionymi w tradycji o Jezusie. Dei Verbum 19 wskazuje na przekaz apostolski i pracę autorów, którzy wybierali oraz porządkowali materiał. Porównanie Mk 10,46–52 z Łk 18,35–43 pozwala badać narracyjne różnice bez wymuszania identycznego układu szczegółów.
 
 
@@ -112,6 +117,21 @@ Cztery Ewangelie przedstawiają życie, śmierć i zmartwychwstanie Syna Bożego
 **Ćwiczenie:** Porównaj dwa opisy tego samego wydarzenia i wskaż ich akcenty.
 
 ### 8. Dzieje Apostolskie
+
+#### Materiał do analizy
+
+[Spirit of God](https://bibleproject.com/videos/holy-spirit/) — BibleProject, język angielski. Porównaj Rdz 1,2 i Dz 2; odróżnij motyw biblijny od późniejszej definicji dogmatycznej. Strona i opis potwierdzone 1.12.2026; pełna recenzja nagrania oczekuje. Materiał pomocniczy, nie dokument Magisterium.
+
+
+#### Materiał do analizy
+
+[The Apostle Paul: Acts 8–12](https://bibleproject.com/videos/gospel-acts-2/) — BibleProject, język angielski. Porównaj Dz 9 i 10 pod kątem rozszerzenia misji Kościoła. Strona i opis potwierdzone 1.12.2026; pełna recenzja nagrania oczekuje. Materiał pomocniczy, nie dokument Magisterium.
+
+
+#### Materiał do analizy
+
+[Pentecost: Acts 1–7](https://bibleproject.com/videos/gospel-acts-1/) — BibleProject, język angielski. Zestaw Dz 2 z Wj 19; oddziel obserwację tekstu od interpretacji typologicznej. Strona i opis potwierdzone 1.12.2026; pełna recenzja nagrania oczekuje. Materiał pomocniczy, nie dokument Magisterium.
+
 
 **Analiza zastosowania:** Dzieje Apostolskie przedstawiają rozwój wspólnoty od Jerozolimy ku szerszemu światu śródziemnomorskiemu. Dz 15 pokazuje proces rozpoznawania sporu o przyjmowanie pogan. Należy odróżnić opis wydarzenia od późniejszego zastosowania zasad synodalności. Uczestnik identyfikuje uczestników dyskusji, argumenty i treść decyzji.
 
