@@ -542,3 +542,139 @@ Każdy program powinien określać możliwość zgłoszenia błędu merytoryczne
 38. Dlaczego przekład terminu teologicznego wymaga ustalenia kontekstu?
 39. Jak odróżnić materiał z innego państwa od normy obowiązującej lokalnie?
 40. Dlaczego publiczne wyznawanie osobistych przewinień nie jest właściwą metodą nauczania prawdomówności?
+
+## 27. Kompletna karta projektu katechetycznego
+
+Niniejszy wzór łączy wszystkie omówione wymiary, pozostając narzędziem do samodzielnego wypełnienia. Nie jest formularzem kanonicznym ani dokumentem poświadczającym udzielenie sakramentu. Jego podstawowym zadaniem jest powiązanie treści, metod, wskaźników rezultatu i odpowiedzialności.
+
+| Pole projektu | Pytanie, na które odpowiada autor |
+|---|---|
+| Temat | Jakie konkretne zagadnienie opracowujemy? |
+| Adresaci | Jakie potrzeby, kompetencje i bariery rozpoznano? |
+| Tekst główny | Na czym opiera się treść i jak ustalono kontekst? |
+| Cel nadrzędny | Jaka jest całościowa zmiana kompetencji? |
+| Cel poznawczy | Co uczestnik potrafi objaśnić i uzasadnić? |
+| Cel moralny | Jak rozpoznaje dobra, prawa i obowiązki? |
+| Cel duchowy | Jak poznaje modlitwę i znaczenie znaku? |
+| Cel społeczny | Jak projektuje troskę o innych? |
+| Cel praktyczny | Jakiego produktu lub działania potrafi dokonać? |
+| Metody | Jakie trzy formy pracy umożliwią osiągnięcie celów? |
+| Ocena | Po czym rozpoznamy poprawny rezultat? |
+| Dostępność | Jaką zapewniamy alternatywę dla obrazu, dźwięku i pisma? |
+| Ochrona osób | Jak respektujemy zgodę, prywatność i bezpieczeństwo? |
+| Źródła | Gdzie znajdują się oryginalne teksty? |
+| Korekta | Co zrobimy z wykrytym błędem lub nową wersją dokumentu? |
+
+### 27.1. Przykład wypełnienia: odpowiedzialność za słowo
+
+Temat: rozpoznawanie prawdy i przeciwdziałanie krzywdzącej informacji. Adresaci: młodzież 14–18 lat, grupa różniąca się poziomem kompetencji cyfrowych. Tekst: Ef 4,25–32. Cel poznawczy: uczestnik odróżnia fakt, cytat, opinię i insynuację. Cel moralny: ocenia możliwe szkody i obowiązek sprostowania. Cel duchowy: analizuje związek słowa z odpowiedzialnością za bliźniego i przygotowuje dobrowolną refleksję nad tekstem. Cel społeczny: układa zasady komunikacji grupowej. Cel praktyczny: redaguje krótkie sprostowanie fikcyjnego wpisu.
+
+Metody: bliska lektura perykopy, współpraca w parach i samodzielna korekta komunikatu. Dowód uczenia się: wersja poprawiona ze wskazaniem co najmniej dwóch konkretnych błędów i uzasadnieniem zmian. Dostępność: wydruk, wersja cyfrowa dostępna z czytnikiem i możliwość ustnej odpowiedzi. Ochrona osób: wyłącznie fikcyjne materiały, bez publicznego wskazywania rzeczywistych konfliktów.
+
+### 27.2. Sprawdzanie kompletności projektu
+
+Projekt należy odrzucić do korekty, jeżeli deklaruje cel formacyjny, lecz nie przewiduje żadnej czynności potwierdzającej jego osiągnięcie. Należy go również poprawić, jeśli przewidywane zadanie nie ma związku z zadeklarowanym celem. Przykładowo kolorowanie symbolu może być stosowną czynnością w wybranej grupie dzieci, lecz samo w sobie nie sprawdza jeszcze umiejętności moralnego rozeznania.
+
+## 28. Studium przypadku: granice oceny w przygotowaniu sakramentalnym
+
+Rodzina zgłasza dziecko do przygotowania sakramentalnego. Dziecko ma trudności z komunikacją werbalną, ale w inny sposób wyraża rozumienie prostych treści i aktywnie uczestniczy w życiu wspólnoty. Ktoś proponuje wyłącznie ustny test jako warunek dalszego udziału w zajęciach.
+
+Zadaniem katechety jest oddzielenie oceny osiągnięć dydaktycznych od kanonicznych przesłanek dopuszczenia do sakramentu. Nie można automatycznie utożsamiać trudności w komunikacji z brakiem dyspozycji duchowej. Konkretne decyzje związane z dopuszczeniem wymagają właściwych przepisów, oceny sytuacji i kompetencji odpowiedzialnych osób. W ramach samego kursu przygotowujemy alternatywne formy pokazania zrozumienia: wybór obrazów, gest, wspólny opis, pomoc komunikacyjną albo rozmowę z udziałem opiekunów, z zachowaniem podmiotowości dziecka.
+
+| Nieprawidłowy wniosek | Poprawiona procedura |
+|---|---|
+| Nie mówi płynnie, więc nie rozumie | Sprawdź równoważne sposoby komunikacji |
+| Nie odpowiada w grupie, więc nie uczestniczy | Rozróżnij obecność i aktywność publiczną |
+| Nie umie przepisać definicji, więc nie zna treści | Dopuść odpowiedź obrazową, ustną lub wspomaganą |
+| Nie osiągnął maksimum punktów, więc jest niedojrzały duchowo | Oddziel wynik szkolny od indywidualnego rozeznania |
+| Rodzic odpowie za dziecko w każdej sprawie | Uwzględnij głos i sprawczość samego dziecka |
+
+Przypadek jest edukacyjny. Właściwe normy dotyczące konkretnych sakramentów należy przed decyzją sprawdzić w obowiązującym prawie kościelnym.
+
+## 29. Warsztat końcowy: jeden temat, pięć celów i trzy metody
+
+### 29.1. Zadanie dla zespołu
+
+Zespół wybiera jedną perykopę i jeden problem formacyjny, np. odpowiedzialność za osobę chorą, uczciwość w gospodarowaniu darami lub ochronę godności dziecka. Na jej podstawie opracowuje pięć celów, po jednym z każdego wymiaru. Następnie tworzy trzy alternatywne sposoby prowadzenia zajęć, odnosząc je do rozmaitych dróg formacji opisanych w jednostce 11. Każda metoda musi realizować ten sam cel zasadniczy, choć posługuje się odmiennymi środkami.
+
+### 29.2. Praca na trudnościach
+
+Prowadzący przekazuje zespołowi jedną ze zmian warunków: brak internetu, uczestnik niesłyszący, znacząco mniejsza sala, brak możliwości ujawniania wrażliwych danych lub zmniejszenie czasu spotkania o jedną trzecią. Uczestnicy modyfikują scenariusz, zachowując zasadniczą treść nauczania i ochronę wszystkich osób.
+
+### 29.3. Kryteria i dokumentacja
+
+| Kryterium | Maksymalna liczba punktów |
+|---|---:|
+| Poprawność i kontekst źródeł | 20 |
+| Zgodność pięciu celów z zadaniami | 20 |
+| Odpowiedzialne rozumowanie moralne | 15 |
+| Dostępność i zróżnicowanie metod | 15 |
+| Możliwość zastosowania w praktyce | 15 |
+| Ochrona godności i prywatności | 15 |
+| **Razem** | **100** |
+
+Ocena ma charakter dydaktyczny. Wymaga udokumentowanego uzasadnienia punktów, umożliwienia poprawy i wyjaśnienia uczestnikowi, które elementy były już poprawne. Nie służy kwalifikowaniu stopnia łaski lub subiektywnej wiary.
+
+## 30. Odpowiedzialne wykorzystanie narzędzi cyfrowych i sztucznej inteligencji
+
+Systemy sztucznej inteligencji mogą pomagać w tworzeniu pytań, dostosowywaniu języka, przygotowaniu wersji łatwej do czytania, porządkowaniu bibliografii i szkicowaniu diagramów. Nie zastępują odpowiedzialności autora za wierność źródłom, prawdziwość twierdzeń ani uprawnienia do interpretacji norm kościelnych i prawnych.
+
+### 30.1. Przykładowe zastosowania z kontrolą
+
+| Czynność | Pomoc narzędzia | Konieczna kontrola człowieka |
+|---|---|---|
+| Streszczenie dokumentu | Wydobycie tez | Sprawdzenie z oryginałem i kontekstem |
+| Generowanie pytań | Różnicowanie poziomu | Kontrola poprawności i proporcjonalności |
+| Tłumaczenie | Wersja robocza | Weryfikacja terminologii |
+| Diagram Mermaid | Pierwszy szkic zależności | Sprawdzenie logiki i renderowania |
+| Grafika SVG | Projekt ilustracji | Czytelność, dostępność, autorstwo |
+| Multimedia | Lista możliwych materiałów | Weryfikacja istnienia, wydawcy, treści i praw |
+| Cytaty | Wskazówki do źródeł | Potwierdzenie każdego cytatu w źródle |
+
+Szczególne ryzyko występuje wtedy, gdy automatycznie wygenerowany tekst przypisuje dokumentowi nieistniejący paragraf albo niepotwierdzoną decyzję instytucji. Tego rodzaju materiału nie należy publikować bez poprawy.
+
+### 30.2. Ochrona danych uczestników
+
+W scenariuszach i zadaniach generowanych komputerowo należy używać danych fikcyjnych. Nie wolno przesyłać do otwartych systemów prawdziwych spowiedzi, poufnych rozmów duszpasterskich, historii medycznych ani innych danych wymagających szczególnej ochrony. Jeżeli instytucja korzysta z rozwiązania cyfrowego, powinna ustalić cel, zakres, podstawę i sposób przetwarzania danych zgodnie z właściwym prawem. Sam fakt używania narzędzia do katechezy nie znosi tych obowiązków.
+
+## 31. Kontrola spójności rozdziału i transferu do kolejnych lekcji
+
+Lekcja 1.1 wyjaśnia istotę katechezy; lekcja 1.2 rozwija wychowanie w wierze, nadziei i miłości; lekcja 1.3 rozróżnia formy posługi słowa; lekcja 1.4 koncentruje się na chrystocentryzmie. Bieżąca lekcja 1.5 odpowiada na odrębne pytanie: **jak wyprowadzić z treści katechezy odpowiedzialne, możliwe do sprawdzenia cele i zadania, nie sprowadzając formacji duchowej do pomiaru?**
+
+Z tego powodu katalog siedmiu cnót przywołano jedynie po to, aby konstruować zadania. Trzy drogi formacji służą różnicowaniu metod. Siedem etapów służy projektowaniu procesu. Opisane przypadki mają inne sytuacje wyjściowe i wymagają odmiennych produktów niż przykłady w jednostkach wcześniejszych. Rozdział nie powinien powtarzać całego nauczania o doktrynie, liturgii lub sakramentach; jego zadaniem jest tworzenie rozwiązań dydaktycznych.
+
+### 31.1. Granice wniosków z kontroli
+
+Sprawdzenie odrębności tematu nie jest jeszcze pełnym audytem semantycznym. Należy osobno przeprowadzić porównanie fragmentów wewnątrz tego pliku oraz z lekcjami 1.1–1.4. Krótkie tabelaryczne przypomnienie katalogu cnót może być zamierzone, ale wielokrotne przepisywanie jego definicji bez nowego zadania nie jest uzasadnione. Podobnie powtórzenie nazw sakramentów w matrycy jest funkcjonalne, podczas gdy powtarzanie obszernych wykładów sakramentologicznych wymagałoby redakcyjnej korekty.
+
+## 32. Podsumowanie dydaktyczne i perspektywa dalszej formacji
+
+Pięć wymiarów celów katechezy jest użytecznym narzędziem do opisywania różnorodnych rezultatów uczenia się, jeśli nie zostaje pomylone z kompletną teologią katechezy. Każdy wymiar ma własne pytanie: co uczestnik rozumie, jak rozumuje o dobru, jak poznaje praktykę duchową, w jaki sposób współdziała i co potrafi wykonać. Zintegrowane zadanie może obejmować wszystkie wymiary, lecz nie należy domniemywać ich osiągnięcia bez dowodów odpowiednich do danego celu.
+
+Najważniejsza granica przebiega między oceną kompetencji a oceną osoby. Wartość i godność uczestnika nie wynika z liczby poprawnych odpowiedzi, poziomu sprawności ani gotowości do publicznego mówienia o życiu religijnym. Wymagania merytoryczne pozostają wysokie, ale narzędzia i sposoby pracy uwzględniają różnice w wieku, zdolnościach i sytuacji życiowej. Korekta nie jest porażką, lecz częścią uczenia się.
+
+### Pytania kontrolne 41–48
+
+41. Jakie pola powinna zawierać kompletna karta projektu katechetycznego?
+42. Co świadczy o zgodności celu z zadaniem?
+43. Dlaczego ocena przygotowania dydaktycznego nie jest tożsama z decyzją kanoniczną?
+44. Jak zachować wspólny cel przy trzech różnych metodach nauczania?
+45. Co zrobić, gdy zadanie wymaga dostępu do niedostępnego uczestnikowi medium?
+46. Jakie ryzyka powstają przy automatycznym streszczaniu dokumentów teologicznych?
+47. Dlaczego nie należy wprowadzać prawdziwych danych poufnych do publicznych narzędzi cyfrowych?
+48. Jak rozróżnić użyteczne przypomnienie wcześniejszej treści od zbędnego powtórzenia?
+
+### Bibliografia metodyczna do końcowej weryfikacji
+
+1. Jan Paweł II, *Catechesi tradendae*, 16 października 1979.
+2. Kongregacja ds. Duchowieństwa, *Dyrektorium ogólne o katechizacji*, 1997.
+3. *Katechizm Kościoła Katolickiego*, zwłaszcza wstęp 4–10, 1750–1756 i 2558–2565.
+4. Sobór Watykański II, *Dei Verbum* i *Gaudium et spes*.
+5. Jan Paweł II, *Sollicitudo rei socialis* oraz *Centesimus annus*.
+6. Anderson, Lorin W.; Krathwohl, David R. (red.). *A Taxonomy for Learning, Teaching, and Assessing*. 2001.
+7. Biggs, John. „Enhancing teaching through constructive alignment”, 1996.
+8. Hattie, John; Timperley, Helen. „The Power of Feedback”, 2007.
+9. Sweller, John. „Cognitive load during problem solving: Effects on learning”, 1988.
+10. Roediger, Henry L.; Karpicke, Jeffrey D. „Test-Enhanced Learning”, 2006.
+
+Dane bibliograficzne prac metodycznych, numery DOI, wersje źródeł i konkretne konkordancje kanoniczne należy sprawdzić w audycie. Sformułowania tej lekcji służą jako tekst dydaktyczny do dalszego rozwinięcia, a nie deklaracja zakończenia redakcji.
