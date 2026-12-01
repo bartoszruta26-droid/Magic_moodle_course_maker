@@ -4877,83 +4877,987 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ### Rozdział 94. Mistagogia chrzcielna
 - Plik: `94_00_mistagogia_chrzcielna.md`
 
+#### 94.1. Pamięć chrztu
+- Plik: `94_01_pamiec_chrztu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 94.2. Tożsamość chrześcijańska
+- Plik: `94_02_tozsamosc_chrzescijanska.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 94.3. Modlitwa rodzinna
+- Plik: `94_03_modlitwa_rodzinna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 94.4. Rozwój wiary dziecka
+- Plik: `94_04_rozwoj_wiary_dziecka.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 94.5. Rola chrzestnych
+- Plik: `94_05_rola_chrzestnych.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 94.6. Rocznica chrztu
+- Plik: `94_06_rocznica_chrztu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 94.7. Wspólnota i służba
+- Plik: `94_07_wspolnota_i_sluzba.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 94.8. Ocena rozwoju formacji
+- Plik: `94_08_ocena_rozwoju_formacji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 95. Mistagogia bierzmowania
 - Plik: `95_00_mistagogia_bierzmowania.md`
+
+#### 95.1. Owoce Ducha Świętego
+- Plik: `95_01_owoce_ducha_swietego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 95.2. Rozwijanie darów
+- Plik: `95_02_rozwijanie_darow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 95.3. Świadectwo wiary
+- Plik: `95_03_swiadectwo_wiary.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 95.4. Rozeznawanie powołania
+- Plik: `95_04_rozeznawanie_powolania.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 95.5. Wolontariat
+- Plik: `95_05_wolontariat.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 95.6. Odpowiedzialność społeczna
+- Plik: `95_06_odpowiedzialnosc_spoleczna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 95.7. Wspólnota młodzieżowa
+- Plik: `95_07_wspolnota_mlodziezowa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 95.8. Plan dalszej formacji
+- Plik: `95_08_plan_dalszej_formacji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ### Rozdział 96. Mistagogia eucharystyczna
 - Plik: `96_00_mistagogia_eucharystyczna.md`
 
+#### 96.1. Regularne uczestnictwo w Eucharystii
+- Plik: `96_01_regularne_uczestnictwo_w_eucharystii.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 96.2. Wdzięczność
+- Plik: `96_02_wdziecznosc.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 96.3. Adoracja
+- Plik: `96_03_adoracja.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 96.4. Rozważanie słowa Bożego
+- Plik: `96_04_rozwazanie_slowa_bozego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 96.5. Komunia i pojednanie
+- Plik: `96_05_komunia_i_pojednanie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 96.6. Solidarność z głodnymi
+- Plik: `96_06_solidarnosc_z_glodnymi.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 96.7. Niedziela w rodzinie
+- Plik: `96_07_niedziela_w_rodzinie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 96.8. Rozwój duchowości eucharystycznej
+- Plik: `96_08_rozwoj_duchowosci_eucharystycznej.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 97. Mistagogia pokuty
 - Plik: `97_00_mistagogia_pokuty.md`
+
+#### 97.1. Codzienny rachunek sumienia
+- Plik: `97_01_codzienny_rachunek_sumienia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 97.2. Praktyka przebaczenia
+- Plik: `97_02_praktyka_przebaczenia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 97.3. Naprawianie szkód
+- Plik: `97_03_naprawianie_szkod.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 97.4. Rozwój cnót
+- Plik: `97_04_rozwoj_cnot.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 97.5. Ochrona przed skrupułami
+- Plik: `97_05_ochrona_przed_skrupulami.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 97.6. Odbudowa zaufania
+- Plik: `97_06_odbudowa_zaufania.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 97.7. Regularna formacja moralna
+- Plik: `97_07_regularna_formacja_moralna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 97.8. Wsparcie duszpasterskie
+- Plik: `97_08_wsparcie_duszpasterskie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ### Rozdział 98. Mistagogia namaszczenia chorych
 - Plik: `98_00_mistagogia_namaszczenia_chorych.md`
 
+#### 98.1. Towarzyszenie choremu
+- Plik: `98_01_towarzyszenie_choremu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 98.2. Modlitwa i nadzieja
+- Plik: `98_02_modlitwa_i_nadzieja.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 98.3. Współpraca z opiekunami
+- Plik: `98_03_wspolpraca_z_opiekunami.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 98.4. Kontynuacja leczenia
+- Plik: `98_04_kontynuacja_leczenia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 98.5. Wsparcie rodziny
+- Plik: `98_05_wsparcie_rodziny.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 98.6. Poszanowanie autonomii chorego
+- Plik: `98_06_poszanowanie_autonomii_chorego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 98.7. Opieka paliatywna
+- Plik: `98_07_opieka_paliatywna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 98.8. Towarzyszenie w żałobie
+- Plik: `98_08_towarzyszenie_w_zalobie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 99. Formacja po przyjęciu kapłaństwa
 - Plik: `99_00_formacja_po_przyjeciu_kaplanstwa.md`
 
+#### 99.1. Rozwój życia modlitewnego
+- Plik: `99_01_rozwoj_zycia_modlitewnego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 99.2. Rozeznawanie owoców powołania
+- Plik: `99_02_rozeznawanie_owocow_powolania.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 99.3. Formacja intelektualna
+- Plik: `99_03_formacja_intelektualna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 99.4. Odpowiedzialność duszpasterska
+- Plik: `99_04_odpowiedzialnosc_duszpasterska.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 99.5. Ochrona osób zależnych
+- Plik: `99_05_ochrona_osob_zaleznych.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 99.6. Superwizja i konsultacje
+- Plik: `99_06_superwizja_i_konsultacje.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 99.7. Granice kompetencji i jurysdykcji
+- Plik: `99_07_granice_kompetencji_i_jurysdykcji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 99.8. Służba Ludowi Bożemu w porządku autorskiego kodeksu
+- Plik: `99_08_sluzba_ludowi_bozemu_w_porzadku_autorskiego_kodeksu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 99.9. Formacja permanentna duchownych w katolicyzmie
+- Plik: `99_09_formacja_permanentna_duchownych_w_katolicyzmie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 99.10. Ocena jakości posługi
+- Plik: `99_10_ocena_jakosci_poslugi.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 100. Mistagogia małżeńska
 - Plik: `100_00_mistagogia_malzenska.md`
+
+#### 100.1. Odnowienie zobowiązań małżeńskich
+- Plik: `100_01_odnowienie_zobowiazan_malzenskich.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 100.2. Wspólna modlitwa
+- Plik: `100_02_wspolna_modlitwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 100.3. Komunikacja i więź
+- Plik: `100_03_komunikacja_i_wiez.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 100.4. Odpowiedzialne rodzicielstwo
+- Plik: `100_04_odpowiedzialne_rodzicielstwo.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 100.5. Gospodarowanie dobrami
+- Plik: `100_05_gospodarowanie_dobrami.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 100.6. Rozwiązywanie konfliktów
+- Plik: `100_06_rozwiazywanie_konfliktow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 100.7. Pomoc rodzinom
+- Plik: `100_07_pomoc_rodzinom.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 100.8. Rocznice i tradycje
+- Plik: `100_08_rocznice_i_tradycje.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 100.9. Plan rozwoju rodziny
+- Plik: `100_09_plan_rozwoju_rodziny.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ## Moduł 17. Katecheza porównawcza
 
 ### Rozdział 101. Tradycja łacińska
 - Plik: `101_00_tradycja_lacinska.md`
 
+#### 101.1. Geneza tradycji łacińskiej
+- Plik: `101_01_geneza_tradycji_lacinskiej.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 101.2. Ryt rzymski
+- Plik: `101_02_ryt_rzymski.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 101.3. Rok liturgiczny
+- Plik: `101_03_rok_liturgiczny.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 101.4. Sakramenty inicjacji
+- Plik: `101_04_sakramenty_inicjacji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 101.5. Sakramenty uzdrowienia
+- Plik: `101_05_sakramenty_uzdrowienia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 101.6. Sakramenty służby komunii
+- Plik: `101_06_sakramenty_sluzby_komunii.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 101.7. Prawo kanoniczne
+- Plik: `101_07_prawo_kanoniczne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 101.8. Różnorodność form liturgicznych
+- Plik: `101_08_roznorodnosc_form_liturgicznych.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 102. Tradycje katolickich Kościołów wschodnich
 - Plik: `102_00_tradycje_katolickich_kosciolow_wschodnich.md`
 
+#### 102.1. Katolickie Kościoły wschodnie sui iuris
+- Plik: `102_01_katolickie_koscioly_wschodnie_sui_iuris.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 102.2. Tradycja bizantyjska
+- Plik: `102_02_tradycja_bizantyjska.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 102.3. Tradycje aleksandryjska i antiocheńska
+- Plik: `102_03_tradycje_aleksandryjska_i_antiochenska.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 102.4. Tradycje ormiańska i chaldejska
+- Plik: `102_04_tradycje_ormianska_i_chaldejska.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 102.5. Chrzest i chryzmacja
+- Plik: `102_05_chrzest_i_chryzmacja.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 102.6. Eucharystia
+- Plik: `102_06_eucharystia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 102.7. Pokuta i namaszczenie
+- Plik: `102_07_pokuta_i_namaszczenie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 102.8. Kapłaństwo i małżeństwo
+- Plik: `102_08_kaplanstwo_i_malzenstwo.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 102.9. Kodeks kanonów Kościołów wschodnich
+- Plik: `102_09_kodeks_kanonow_kosciolow_wschodnich.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 102.10. Dialog ekumeniczny
+- Plik: `102_10_dialog_ekumeniczny.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 103. Własna tradycja Kościoła Domowego
 - Plik: `103_00_wlasna_tradycja_kosciola_domowego.md`
+
+#### 103.1. Źródła autorskiego kodeksu
+- Plik: `103_01_zrodla_autorskiego_kodeksu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 103.2. Księga IVa i liturgia domowa
+- Plik: `103_02_ksiega_iva_i_liturgia_domowa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 103.3. Tradycja Marii Magdaleny
+- Plik: `103_03_tradycja_marii_magdaleny.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 103.4. Tradycja Pawłowa
+- Plik: `103_04_tradycja_pawlowa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 103.5. Tradycja Tomaszowa
+- Plik: `103_05_tradycja_tomaszowa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 103.6. Siedem przedmiotów błogosławionych
+- Plik: `103_06_siedem_przedmiotow_blogoslawionych.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 103.7. Triarchia Rodu
+- Plik: `103_07_triarchia_rodu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 103.8. Siedem stopni formacji
+- Plik: `103_08_siedem_stopni_formacji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 103.9. Księga XIII i sakramenty
+- Plik: `103_09_ksiega_xiii_i_sakramenty.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 103.10. Granice uznania kanonicznego
+- Plik: `103_10_granice_uznania_kanonicznego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ## Moduł 18. Prowadzenie nauk
 
 ### Rozdział 104. Organizacja kursu katechetycznego
 - Plik: `104_00_organizacja_kursu_katechetycznego.md`
 
+#### 104.1. Analiza potrzeb uczestników
+- Plik: `104_01_analiza_potrzeb_uczestnikow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 104.2. Cele i efekty kształcenia
+- Plik: `104_02_cele_i_efekty_ksztalcenia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 104.3. Program i harmonogram
+- Plik: `104_03_program_i_harmonogram.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 104.4. Kwalifikacje katechetów
+- Plik: `104_04_kwalifikacje_katechetow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 104.5. Organizacja warsztatów
+- Plik: `104_05_organizacja_warsztatow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 104.6. Dostępność zajęć
+- Plik: `104_06_dostepnosc_zajec.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 104.7. Ochrona małoletnich
+- Plik: `104_07_ochrona_maloletnich.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 104.8. Dokumentacja i zgody
+- Plik: `104_08_dokumentacja_i_zgody.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 104.9. Ewaluacja programu
+- Plik: `104_09_ewaluacja_programu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 104.10. Doskonalenie jakości
+- Plik: `104_10_doskonalenie_jakosci.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 105. Nauczanie stacjonarne, internetowe i hybrydowe
 - Plik: `105_00_nauczanie_stacjonarne_internetowe_i_hybrydowe.md`
 
+#### 105.1. Katecheza stacjonarna
+- Plik: `105_01_katecheza_stacjonarna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 105.2. Katecheza synchroniczna online
+- Plik: `105_02_katecheza_synchroniczna_online.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 105.3. Katecheza asynchroniczna
+- Plik: `105_03_katecheza_asynchroniczna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 105.4. Nauczanie hybrydowe
+- Plik: `105_04_nauczanie_hybrydowe.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 105.5. Projektowanie lekcji Moodle
+- Plik: `105_05_projektowanie_lekcji_moodle.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 105.6. Materiały multimedialne
+- Plik: `105_06_materialy_multimedialne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 105.7. Dostępność cyfrowa
+- Plik: `105_07_dostepnosc_cyfrowa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 105.8. Prawa autorskie i linkowanie
+- Plik: `105_08_prawa_autorskie_i_linkowanie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 105.9. Prywatność uczestników
+- Plik: `105_09_prywatnosc_uczestnikow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 105.10. Moderacja dyskusji
+- Plik: `105_10_moderacja_dyskusji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 105.11. Zadania interaktywne
+- Plik: `105_11_zadania_interaktywne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 105.12. Archiwizacja i aktualizacja
+- Plik: `105_12_archiwizacja_i_aktualizacja.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 106. Ocena postępów uczestnika
 - Plik: `106_00_ocena_postepow_uczestnika.md`
+
+#### 106.1. Diagnoza początkowa
+- Plik: `106_01_diagnoza_poczatkowa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 106.2. Ocena wiedzy
+- Plik: `106_02_ocena_wiedzy.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 106.3. Ocena umiejętności
+- Plik: `106_03_ocena_umiejetnosci.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 106.4. Samoocena uczestnika
+- Plik: `106_04_samoocena_uczestnika.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 106.5. Portfolio
+- Plik: `106_05_portfolio.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 106.6. Studium przypadku
+- Plik: `106_06_studium_przypadku.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 106.7. Informacja zwrotna
+- Plik: `106_07_informacja_zwrotna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 106.8. Kryteria zaliczenia
+- Plik: `106_08_kryteria_zaliczenia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 106.9. Rozróżnienie zaliczenia kursu i dopuszczenia do sakramentu
+- Plik: `106_09_rozroznienie_zaliczenia_kursu_i_dopuszczenia_do_sakramentu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ## Moduł 19. Źródła i konkordancje
 
 ### Rozdział 107. Biblia — teksty do nauczania sakramentalnego
 - Plik: `107_00_biblia_teksty_do_nauczania_sakramentalnego.md`
 
+#### 107.1. Stworzenie i przymierza
+- Plik: `107_01_stworzenie_i_przymierza.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 107.2. Teksty chrzcielne
+- Plik: `107_02_teksty_chrzcielne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 107.3. Teksty o Duchu Świętym
+- Plik: `107_03_teksty_o_duchu_swietym.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 107.4. Teksty eucharystyczne
+- Plik: `107_04_teksty_eucharystyczne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 107.5. Teksty o pojednaniu
+- Plik: `107_05_teksty_o_pojednaniu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 107.6. Teksty o chorobie i uzdrowieniu
+- Plik: `107_06_teksty_o_chorobie_i_uzdrowieniu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 107.7. Teksty o kapłaństwie i służbie
+- Plik: `107_07_teksty_o_kaplanstwie_i_sluzbie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 107.8. Teksty o małżeństwie
+- Plik: `107_08_teksty_o_malzenstwie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 107.9. Teksty o sprawiedliwości i miłości
+- Plik: `107_09_teksty_o_sprawiedliwosci_i_milosci.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 107.10. Zasady interpretacji biblijnej
+- Plik: `107_10_zasady_interpretacji_biblijnej.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 108. Katechizm Kościoła Katolickiego
 - Plik: `108_00_katechizm_kosciola_katolickiego.md`
+
+#### 108.1. Struktura Katechizmu
+- Plik: `108_01_struktura_katechizmu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 108.2. Wyznanie wiary
+- Plik: `108_02_wyznanie_wiary.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 108.3. Celebracja misterium chrześcijańskiego
+- Plik: `108_03_celebracja_misterium_chrzescijanskiego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 108.4. Życie w Chrystusie
+- Plik: `108_04_zycie_w_chrystusie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 108.5. Modlitwa chrześcijańska
+- Plik: `108_05_modlitwa_chrzescijanska.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 108.6. Chrzest 1213–1284
+- Plik: `108_06_chrzest_1213_1284.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 108.7. Bierzmowanie 1285–1321
+- Plik: `108_07_bierzmowanie_1285_1321.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 108.8. Eucharystia 1322–1419
+- Plik: `108_08_eucharystia_1322_1419.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 108.9. Pokuta 1422–1498
+- Plik: `108_09_pokuta_1422_1498.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 108.10. Namaszczenie 1499–1532
+- Plik: `108_10_namaszczenie_1499_1532.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 108.11. Katolicka nauka o święceniach 1536–1600 w zestawieniu z autorskim ujęciem kapłaństwa
+- Plik: `108_11_katolicka_nauka_o_swieceniach_1536_1600_w_zestawieniu_z_autorskim_ujeciem_kaplanstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 108.12. Małżeństwo 1601–1666
+- Plik: `108_12_malzenstwo_1601_1666.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ### Rozdział 109. Jan Paweł II — nauczanie katechetyczne, społeczne i sakramentalne
 - Plik: `109_00_jan_pawel_ii_nauczanie_katechetyczne_spoleczne_i_sakramentalne.md`
 
+#### 109.1. Redemptor hominis
+- Plik: `109_01_redemptor_hominis.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.2. Dives in misericordia
+- Plik: `109_02_dives_in_misericordia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.3. Laborem exercens
+- Plik: `109_03_laborem_exercens.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.4. Slavorum apostoli
+- Plik: `109_04_slavorum_apostoli.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.5. Dominum et vivificantem
+- Plik: `109_05_dominum_et_vivificantem.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.6. Redemptoris Mater
+- Plik: `109_06_redemptoris_mater.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.7. Sollicitudo rei socialis
+- Plik: `109_07_sollicitudo_rei_socialis.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.8. Redemptoris missio
+- Plik: `109_08_redemptoris_missio.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.9. Centesimus annus
+- Plik: `109_09_centesimus_annus.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.10. Veritatis splendor
+- Plik: `109_10_veritatis_splendor.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.11. Evangelium vitae
+- Plik: `109_11_evangelium_vitae.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.12. Ut unum sint
+- Plik: `109_12_ut_unum_sint.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.13. Fides et ratio
+- Plik: `109_13_fides_et_ratio.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.14. Ecclesia de Eucharistia
+- Plik: `109_14_ecclesia_de_eucharistia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.15. Catechesi tradendae
+- Plik: `109_15_catechesi_tradendae.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.16. Familiaris consortio
+- Plik: `109_16_familiaris_consortio.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.17. Reconciliatio et paenitentia
+- Plik: `109_17_reconciliatio_et_paenitentia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.18. Pastores dabo vobis
+- Plik: `109_18_pastores_dabo_vobis.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.19. Salvifici doloris
+- Plik: `109_19_salvifici_doloris.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 109.20. Mulieris dignitatem
+- Plik: `109_20_mulieris_dignitatem.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 110. Prawo kanoniczne — konkordancja sakramentalna
 - Plik: `110_00_prawo_kanoniczne_konkordancja_sakramentalna.md`
 
+#### 110.1. Normy ogólne sakramentów 840–848
+- Plik: `110_01_normy_ogolne_sakramentow_840_848.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 110.2. Chrzest 849–878
+- Plik: `110_02_chrzest_849_878.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 110.3. Bierzmowanie 879–896
+- Plik: `110_03_bierzmowanie_879_896.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 110.4. Eucharystia 897–958
+- Plik: `110_04_eucharystia_897_958.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 110.5. Pokuta 959–997
+- Plik: `110_05_pokuta_959_997.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 110.6. Namaszczenie 998–1007
+- Plik: `110_06_namaszczenie_998_1007.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 110.7. Święcenia w KPK 1008–1054 — analiza porównawcza
+- Plik: `110_07_swiecenia_w_kpk_1008_1054_analiza_porownawcza.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 110.8. Małżeństwo 1055–1165
+- Plik: `110_08_malzenstwo_1055_1165.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 110.9. Prawa wiernych
+- Plik: `110_09_prawa_wiernych.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 110.10. Urzędy i jurysdykcja
+- Plik: `110_10_urzedy_i_jurysdykcja.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 110.11. Zasady interpretacji norm
+- Plik: `110_11_zasady_interpretacji_norm.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 111. Kodeks Kościoła Domowego i Królestwa Niebieskiego — konkordancja autorska
 - Plik: `111_00_kodeks_kosciola_domowego_i_krolestwa_niebieskiego_konkordancja_autorska.md`
+
+#### 111.1. Preambuła i normy ogólne
+- Plik: `111_01_preambula_i_normy_ogolne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 111.2. Lud Boży
+- Plik: `111_02_lud_bozy.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 111.3. Prawo wewnętrzne
+- Plik: `111_03_prawo_wewnetrzne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 111.4. Liturgia i formacja
+- Plik: `111_04_liturgia_i_formacja.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 111.5. Posługa domowa i triarchia
+- Plik: `111_05_posluga_domowa_i_triarchia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 111.6. Księga XII — Objawienia
+- Plik: `111_06_ksiega_xii_objawienia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 111.7. Księga XIII — sakramenty
+- Plik: `111_07_ksiega_xiii_sakramenty.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 111.8. Księga XIV — błogosławieństwa
+- Plik: `111_08_ksiega_xiv_blogoslawienstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 111.9. Księga XCIX — spektrum cnót i wad
+- Plik: `111_09_ksiega_xcix_spektrum_cnot_i_wad.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 111.10. Konkordancja z Pismem Świętym
+- Plik: `111_10_konkordancja_z_pismem_swietym.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 111.11. Konkordancja z KKK i KPK
+- Plik: `111_11_konkordancja_z_kkk_i_kpk.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 111.12. Rejestr rozbieżności i wersji źródeł
+- Plik: `111_12_rejestr_rozbieznosci_i_wersji_zrodel.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ## Moduł 20. Aneksy
 
 ### Rozdział 112. Materiały dla katechetów
 - Plik: `112_00_materialy_dla_katechetow.md`
 
+#### 112.1. Konspekty zajęć
+- Plik: `112_01_konspekty_zajec.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 112.2. Scenariusze warsztatów
+- Plik: `112_02_scenariusze_warsztatow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 112.3. Cele dydaktyczne
+- Plik: `112_03_cele_dydaktyczne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 112.4. Karty pracy
+- Plik: `112_04_karty_pracy.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 112.5. Pytania kontrolne
+- Plik: `112_05_pytania_kontrolne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 112.6. Klucze odpowiedzi
+- Plik: `112_06_klucze_odpowiedzi.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 112.7. Bibliografia
+- Plik: `112_07_bibliografia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 112.8. Materiały multimedialne
+- Plik: `112_08_materialy_multimedialne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 112.9. Procedury bezpieczeństwa
+- Plik: `112_09_procedury_bezpieczenstwa.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 113. Materiały dla uczestników
 - Plik: `113_00_materialy_dla_uczestnikow.md`
+
+#### 113.1. Podręcznik uczestnika
+- Plik: `113_01_podrecznik_uczestnika.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 113.2. Słownik pojęć
+- Plik: `113_02_slownik_pojec.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 113.3. Karty refleksji
+- Plik: `113_03_karty_refleksji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 113.4. Dziennik formacji
+- Plik: `113_04_dziennik_formacji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 113.5. Ćwiczenia rodzinne
+- Plik: `113_05_cwiczenia_rodzinne.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 113.6. Modlitwy
+- Plik: `113_06_modlitwy.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 113.7. Materiały do samokształcenia
+- Plik: `113_07_materialy_do_samoksztalcenia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 113.8. Plan dalszej formacji
+- Plik: `113_08_plan_dalszej_formacji.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ### Rozdział 114. Studium przypadków i analiza etyczna
 - Plik: `114_00_studium_przypadkow_i_analiza_etyczna.md`
 
+#### 114.1. Przypadki przygotowania chrzcielnego
+- Plik: `114_01_przypadki_przygotowania_chrzcielnego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 114.2. Przypadki bierzmowania
+- Plik: `114_02_przypadki_bierzmowania.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 114.3. Przypadki pierwszej Komunii
+- Plik: `114_03_przypadki_pierwszej_komunii.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 114.4. Przypadki pokuty
+- Plik: `114_04_przypadki_pokuty.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 114.5. Przypadki namaszczenia
+- Plik: `114_05_przypadki_namaszczenia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 114.6. Rozeznawanie powołania kapłańskiego
+- Plik: `114_06_rozeznawanie_powolania_kaplanskiego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 114.7. Rozróżnianie posługi i urzędu
+- Plik: `114_07_rozroznianie_poslugi_i_urzedu.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 114.8. Przypadki przedmałżeńskie
+- Plik: `114_08_przypadki_przedmalzenskie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 114.9. Konflikty norm religijnych i osobowych
+- Plik: `114_09_konflikty_norm_religijnych_i_osobowych.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 114.10. Ochrona osób pokrzywdzonych
+- Plik: `114_10_ochrona_osob_pokrzywdzonych.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ### Rozdział 115. Tablice porównawcze i synteza nauczania
 - Plik: `115_00_tablice_porownawcze_i_synteza_nauczania.md`
+
+#### 115.1. Tablica siedmiu sakramentów
+- Plik: `115_01_tablica_siedmiu_sakramentow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 115.2. Materia, forma i szafarz w doktrynie katolickiej
+- Plik: `115_02_materia_forma_i_szafarz_w_doktrynie_katolickiej.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 115.3. Porównanie z Księgą XIII
+- Plik: `115_03_porownanie_z_ksiega_xiii.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 115.4. Tablica cnót i wad
+- Plik: `115_04_tablica_cnot_i_wad.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 115.5. Tablica darów Ducha Świętego
+- Plik: `115_05_tablica_darow_ducha_swietego.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 115.6. Tablica praw i obowiązków
+- Plik: `115_06_tablica_praw_i_obowiazkow.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 115.7. Konkordancja źródeł
+- Plik: `115_07_konkordancja_zrodel.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 115.8. Mapa zależności między rozdziałami
+- Plik: `115_08_mapa_zaleznosci_miedzy_rozdzialami.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 115.9. Macierz efektów kształcenia
+- Plik: `115_09_macierz_efektow_ksztalcenia.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ### Rozdział 116. Zakończenie kompendium
 - Plik: `116_00_zakonczenie_kompendium.md`
 
+#### 116.1. Synteza teologiczna
+- Plik: `116_01_synteza_teologiczna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 116.2. Synteza moralna i społeczna
+- Plik: `116_02_synteza_moralna_i_spoleczna.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 116.3. Prawda, piękno i sprawiedliwość
+- Plik: `116_03_prawda_piekno_i_sprawiedliwosc.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 116.4. Pokój i miłość Boża
+- Plik: `116_04_pokoj_i_milosc_boza.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 116.5. Odpowiedzialność za rodzinę i wspólnotę
+- Plik: `116_05_odpowiedzialnosc_za_rodzine_i_wspolnote.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 116.6. Formacja przez całe życie
+- Plik: `116_06_formacja_przez_cale_zycie.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
+#### 116.7. Zasady aktualizacji kompendium
+- Plik: `116_07_zasady_aktualizacji_kompendium.md`
+- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+
 ## Procedura opracowania
 
-Identyfikator rozdziału głównego: `NN_00`; identyfikator lekcji: `NN_PP`, gdzie NN jest globalnym numerem rozdziału, a PP numerem podrozdziału. Pliki przekrojowe nie stanowią dowodu ukończenia lekcji. Pozycje bez pliku należy wyświetlać jako „w opracowaniu”. Podrozdziały 76–93 stanowią rekonstrukcję roboczą; podrozdziały 94–116 oczekują odzyskania dokładnego pierwotnego programu; dotychczasowe pozycje szczegółowe wymagają porównania z oryginałem przed zatwierdzeniem kompletności.
+Identyfikator rozdziału głównego: `NN_00`; identyfikator lekcji: `NN_PP`, gdzie NN jest globalnym numerem rozdziału, a PP numerem podrozdziału. Pliki przekrojowe nie stanowią dowodu ukończenia lekcji. Pozycje bez pliku należy wyświetlać jako „w opracowaniu”. Podrozdziały 76–116 stanowią rekonstrukcję roboczą do porównania z dokładnym pierwotnym programem; dotychczasowe pozycje szczegółowe wymagają porównania z oryginałem przed zatwierdzeniem kompletności.
 
 1. Opracowanie merytoryczne kolejnego brakującego rozdziału.
 2. Osobny przebieg: dobór i weryfikacja odnośników do publicznych materiałów edukacyjnych i społecznościowych; oznaczenie języka, źródła i zakresu. Linkowanie nie oznacza zgody na kopiowanie materiałów.
