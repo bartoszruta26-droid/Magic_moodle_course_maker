@@ -943,3 +943,16 @@ Dobór obejmuje publicznie dostępne materiały Stolicy Apostolskiej i Vatican N
 **Zadania:** po lekturze katechezy o wierze uczestnik wyjaśnia różnicę między zaufaniem religijnym a przymusem. Po materiale o nadziei analizuje związek cierpliwości z działaniem w trudnościach. Po katechezie o miłości wskazuje konkretne kryterium ochrony godności bliźniego. Na zakończenie porównuje klasyczną triadę cnót teologalnych z macierzą Księgi IVa, bez utożsamiania odmiennych katalogów.
 
 **Zasady udostępniania:** w Moodle stosować odsyłacze do oryginalnych publikacji; osadzanie, kopiowanie i tłumaczenie nagrań wymaga odrębnej kontroli warunków licencji. Dostępność napisów, długość filmu i faktyczne działanie odtwarzacza pozostają do sprawdzenia. Katalog zawiera jedno konkretne nagranie filmowe i pięć zasobów tekstowych; nie należy zaliczać tekstów do liczby filmów.
+
+### 50.2. Biblioteka multimedialna — część II: perspektywa międzywyznaniowa i praktyczna
+
+| Nagranie | Wydawca i data | Zastosowanie |
+|---|---|---|
+| [Вера, надежда, любовь: психологические препятствия и возможности их преодоления](https://www.youtube.com/watch?v=U7FWLboDETs) | Mińska Akademia Duchowna, Egzarchat Białoruski Rosyjskiego Kościoła Prawosławnego, 27.02.2020; rosyjski | Wykład Natalii Skuratowskiej: psychologiczne aspekty wiary, nadziei i miłości. Materiał porównawczy, nie źródło katolickiego prawa kanonicznego. |
+| [FAITH, HOPE, and CHARITY: how to practice them in daily life?](https://www.youtube.com/watch?v=j8nLnYjiQM0) | Biblioteca Católica, 27.02.2025; tytuł indeksowany po angielsku, język ścieżki audio do sprawdzenia | Praktyczne wprowadzenie do klasycznych cnót teologalnych i ich wzajemnych relacji. |
+
+**Praca z wykładem rosyjskojęzycznym:** opis wydawcy wskazuje 10:25 jako początek części o miłości, 35:15 o wierze oraz 55:05 o nadziei. Uczestnik odróżnia interpretację psychologiczną od twierdzeń teologicznych i wskazuje, kiedy potrzebna jest profesjonalna pomoc. Nie należy traktować wykładu jako instrukcji leczenia traumy lub depresji.
+
+**Praca z Biblioteca Católica:** uczestnik analizuje relację zaufania, wytrwałości i działania dla dobra innych. Następnie przyporządkowuje przykładowe działania do siedmiu cnót Księgi IVa, zachowując rozróżnienie katalogów.
+
+**Kontrola:** 1.12.2026 — potwierdzono indeksowane tytuły, wydawców, daty i opisy obydwu nagrań. Nie odsłuchano całości, nie potwierdzono polskich napisów, działania osadzania ani licencji. Udostępniać jako odsyłacze do oryginałów; [instrukcja osadzania YouTube](https://help.youtube.com/support/youtube/bin/answer.py?answer=57788&topic=16647). Dla grup dziecięcych konieczna jest uprzednia ocena adekwatności materiału przez prowadzącego.
