@@ -183,7 +183,7 @@
 - **1.4.** Filozofia medycyny komplementarnej — [50 podrozdziałów; bibliografia rozszerzona, audyt końcowy otwarty](1_4_filozofia_medycyny_komplementarnej.md)
 - **1.5.** Filozofia medycyny tradycyjnej — [50 podrozdziałów; bibliografia uzupełniona, audyt końcowy otwarty](1_5_filozofia_medycyny_tradycyjnej.md)
 - **1.6.** Filozofia medycyny integracyjnej — [50 podrozdziałów; bibliografia wstępna, audyt końcowy otwarty](1_6_filozofia_medycyny_integracyjnej.md)
-- **1.7.** Medycyna oparta na dowodach naukowych — do opracowania
+- **1.7.** Medycyna oparta na dowodach naukowych — [w opracowaniu: 12 podrozdziałów](1_7_medycyna_oparta_na_dowodach_naukowych.md)
 - **1.8.** Medycyna oparta na doświadczeniu klinicznym — do opracowania
 - **1.9.** Medycyna spersonalizowana — do opracowania
 - **1.10.** Medycyna holistyczna — do opracowania
@@ -210,3 +210,6 @@
 
 
 **Przyspieszony przebieg redakcyjny, 1 grudnia 2026 r.:** w jednym poleceniu wykonano kolejne sekwencyjne zapisy trzech rozdziałów. Rozdział 1.4: 97 597 znaków, 50 podrozdziałów; rozdział 1.5: 52 950 znaków, 50 podrozdziałów; rozdział 1.6: 47 367 znaków, 50 podrozdziałów. Numery rozdziałów 1.5 i 1.6 są ciągłe, w kontroli identycznych akapitów >250 znaków nie wykryto duplikatów po zasadniczej rozbudowie. Weryfikacja istnienia wybranych źródeł instytucjonalnych nie stanowi weryfikacji pełnej treści wszystkich odnośników. Kwerendy wielojęzyczne, recenzja kliniczna, prawna, licencyjna i test importu Moodle pozostają otwarte. Dalsza kolejność: dokończenie głębokiej rozbudowy 1.5 i 1.6 do zaplanowanej jakości, następnie 1.7; można wykonywać kilka przebiegów bez każdorazowej zgody, z raportem po całej serii.
+
+
+**Kolejna seria:** 1.5 — 55 585 znaków; 1.6 — 49 625 znaków; rozpoczęto 1.7 (12 podrozdziałów). Dodano schematy Mermaid i odnośniki do katalogów NCCIH oraz Cochrane. Rozbudowa i recenzja pozostają otwarte.
