@@ -1014,3 +1014,7 @@ Kontrola 1.12.2026, aktualne pliki main repozytorium Objawienie. Zakres kontroli
 | XCIX — 56ed73b8a45e22a8a77e2dbb8780e7da4dcb458e | Kan. 782, 784, 798, 806: kategorie oceny, odpowiedzialność, emocje i odpoczynek. |
 
 Sprawdzono ponadto [KPK 208–231](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html), zwłaszcza 217–220 i 225–226: wychowanie chrześcijańskie, wolność wyboru stanu życia, prywatność, apostolstwo i wychowanie dzieci. Poprawiono adres źródła w bibliografii. Nie stwierdzono potrzeby powielania omawianych treści. Kontrola odsyłaczy filmowych i importu pozostaje otwarta.
+
+### 50.33. Kontrola dostępności materiałów filmowych
+
+Ponowne wyszukiwanie identyfikatorów PiTpNjV3n-o, MAAgcxyAHUQ, 2erlgHKiIus i 4JGCHJ8NBeY nie zwróciło wyników. Nie dowodzi to usunięcia filmów, ale nie pozwala potwierdzić ich metadanych ani dostępności. Karty A–D pozostają propozycjami wymagającymi bezpośredniej kontroli odtwarzacza; nie należy traktować ich jako zweryfikowanych materiałów obowiązkowych. Pozostałe filmy również wymagają odrębnej kontroli. Nie usunięto materiałów ani nie zastąpiono ich niezweryfikowanymi adresami.
