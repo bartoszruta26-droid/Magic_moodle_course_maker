@@ -662,3 +662,74 @@ Pytania kontrolne 37–40:
 ### Nota dotycząca kontroli źródłowej
 
 Wpis 30.1 odnotowuje wcześniejszą deklarację sprawdzenia CT. W niniejszym przebiegu nie wykonano ponownego odczytu oficjalnego dokumentu, dlatego status weryfikacji należy potwierdzić podczas audytu na podstawie rzeczywiście dostępnego tekstu.
+
+## 35. Naukowe podstawy projektowania katechezy chrystocentrycznej
+
+### 35.1. Spójność celów, ćwiczeń i oceniania
+
+Konstruktywne dopasowanie celów i metod oceniania (John Biggs, 1996) pozwala sprawdzić, czy deklarowany cel zajęć znajduje odzwierciedlenie w aktywności uczestnika. W katechezie o Chrystusie jako nauczycielu nie wystarczy test nazw dokumentów. Jeżeli celem jest interpretacja perykopy, zadanie powinno wymagać interpretacji; jeżeli celem jest projekt odpowiedzialnej służby, ocena powinna dotyczyć projektu i jego uzasadnienia. Model pedagogiczny nie rozstrzyga o prawdziwości doktryny ani o stanie duchowym osoby.
+
+| Cel | Zadanie | Kryterium |
+|---|---|---|
+| Rozumienie CT 5–6 | Porównanie dwóch znaczeń chrystocentryzmu | Poprawne rozróżnienie |
+| Interpretacja biblijna | Komentarz do J 13,1–17 | Uwzględnienie kontekstu |
+| Rozumowanie moralne | Analiza konfliktu interesów | Uzasadnienie wyboru środków |
+| Projekt służby | Plan dostępnego spotkania | Wykonalność i bezpieczeństwo |
+
+### 35.2. Obciążenie poznawcze
+
+Teoria obciążenia poznawczego (John Sweller, 1988) uzasadnia ograniczanie zbędnych trudności związanych z prezentacją materiału. W praktyce nie należy jednocześnie wprowadzać terminologii soborowej, łacińskich nazw etapów, pełnej macierzy cnót i obszernej analizy prawnej bez wcześniejszego przygotowania. Nie oznacza to upraszczania doktryny kosztem jej poprawności. Złożony temat można rozłożyć na sekwencję: przykład, definicja, rozróżnienie, zastosowanie i synteza.
+
+Przykład: przy nauczaniu o jednej osobie i dwóch naturach Chrystusa najpierw ustala się znaczenie słów osoba i natura w danym kontekście teologicznym. Następnie przedstawia się formułę chalcedońską i analizuje dwa błędne wnioski. Dopiero potem wprowadza się historię sporów. Analogii zaczerpniętych z fizyki lub psychologii nie należy przedstawiać jako wyjaśnienia mechanizmu wcielenia.
+
+### 35.3. Aktywne przypominanie i rozłożenie nauki w czasie
+
+Badania nad praktyką wydobywania informacji z pamięci (Roediger i Karpicke, 2006) oraz rozłożeniem powtórek w czasie (Cepeda i współautorzy, 2006) wskazują na znaczenie aktywnego przypominania dla trwałości uczenia się. Nie wynika z nich jedna optymalna częstotliwość dla wszystkich grup. Proponowany harmonogram ma charakter dydaktyczny: po zajęciach uczestnik odtwarza dwa znaczenia chrystocentryzmu, po kilku dniach analizuje nową perykopę, a po dwóch tygodniach ocenia przykładowy scenariusz katechezy. Każde zadanie sprawdza inny poziom zastosowania wiedzy, zamiast powtarzać identyczny tekst.
+
+## 36. Projekt nauczania internetowego
+
+### 36.1. Moduł asynchroniczny
+
+| Segment | Orientacyjny czas | Materiał i aktywność |
+|---|---:|---|
+| Wprowadzenie | 5 min | Cel i pytanie problemowe |
+| Lektura | 15 min | CT 5–9 z komentarzem |
+| Analiza | 15 min | Porównanie dwóch interpretacji |
+| Ćwiczenie | 20 min | Projekt fragmentu katechezy |
+| Samokontrola | 10 min | Pytania z uzasadnieniem |
+| Informacja zwrotna | 10 min | Wzorzec odpowiedzi i korekta |
+
+Czasy są orientacyjne i nie stanowią normy kanonicznej. Materiał powinien być dostępny także w formie tekstowej. Nagranie wymaga napisów lub transkrypcji; grafika — opisu alternatywnego. Nie należy uzależniać zaliczenia od włączenia kamery, ujawnienia praktyk religijnych ani udostępnienia prywatnego dziennika duchowego.
+
+### 36.2. Multimedia jako narzędzie interpretacji
+
+Zasady uczenia multimedialnego Richarda Mayera pomagają projektować materiał, w którym obraz i tekst wzajemnie się uzupełniają. Diagram ma przedstawiać relacje, a nie dekorować każdą stronę. Przykładowo schemat dwóch wymiarów chrystocentryzmu powinien pokazywać ich wspólny cel, zamiast powielać cały komentarz słowo w słowo. W przypadku treści teologicznych obraz jest reprezentacją pojęciową, nie dowodem metafizycznym.
+
+```mermaid
+flowchart LR
+ A["Cel chrystologiczny"] --> B["Źródło i kontekst"]
+ B --> C["Krótki komentarz"]
+ C --> D["Zadanie interpretacyjne"]
+ D --> E["Informacja zwrotna"]
+ E --> F["Nowe zastosowanie"]
+ F --> G["Powtórka odroczona"]
+```
+
+## 37. Warsztat hybrydowy: ocena jakości scenariusza
+
+Przed spotkaniem uczestnicy czytają CT 5–6 i przygotowują krótkie wyjaśnienie. Podczas spotkania porównują dwa scenariusze: pierwszy oparty na samym przekazie definicji, drugi na interpretacji perykopy i odpowiedzialnym działaniu. Zadaniem nie jest automatyczne odrzucenie wykładu, lecz rozpoznanie, kiedy wykład dostarcza koniecznych podstaw, a kiedy potrzebne jest ćwiczenie.
+
+### 37.1. Przykład informacji zwrotnej
+
+Zamiast komunikatu „Twoja wiara jest niedojrzała” prowadzący wskazuje obserwowalny problem: „W komentarzu brakuje rozróżnienia między treścią perykopy a własnym wnioskiem. Dodaj uzasadnienie i sprawdź kontekst”. Taka informacja umożliwia poprawę pracy bez przypisywania uczestnikowi stanu moralnego. Hattie i Timperley (2007) opisują informację zwrotną w odniesieniu do celu, aktualnego wykonania i dalszych działań; zastosowanie do katechezy jest propozycją metodyczną.
+
+## 38. Bibliografia pedagogiczna — wykaz roboczy
+
+1. Biggs, John. Enhancing teaching through constructive alignment. Higher Education. 1996;32:347–364. DOI: 10.1007/BF00138871.
+2. Sweller, John. Cognitive load during problem solving: Effects on learning. Cognitive Science. 1988;12:257–285. DOI: 10.1207/s15516709cog1202_4.
+3. Roediger, Henry L. III; Karpicke, Jeffrey D. Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science. 2006;17:249–255. DOI: 10.1111/j.1467-9280.2006.01693.x.
+4. Cepeda, Nicholas J.; Pashler, Harold; Vul, Edward; Wixted, John T.; Rohrer, Doug. Distributed practice in verbal recall tasks: A review and quantitative synthesis. Psychological Bulletin. 2006;132:354–380. DOI: 10.1037/0033-2909.132.3.354.
+5. Mayer, Richard E. Multimedia Learning. 3rd ed. Cambridge University Press; 2021.
+6. Hattie, John; Timperley, Helen. The power of feedback. Review of Educational Research. 2007;77:81–112. DOI: 10.3102/003465430298487.
+
+Wykaz wykorzystuje metadane opracowane wcześniej przy lekcji 1.3. W tym przebiegu nie pobierano ponownie artykułów ani nie przeprowadzano niezależnego przeglądu systematycznego. Wyniki badań nad uczeniem się nie stanowią empirycznego potwierdzenia twierdzeń teologicznych. Przed zamknięciem lekcji należy sprawdzić poprawność metadanych i zakres wniosków oraz porównać jednostki 35–37 z lekcją 1.3, pozostawiając tylko zastosowania specyficzne dla chrystocentryzmu.
