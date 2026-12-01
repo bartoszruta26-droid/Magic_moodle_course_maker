@@ -26,7 +26,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.3. Rozróżnienie katechezy, ewangelizacji, przepowiadania, mistagogii i kierownictwa duchowego
 - Plik: `01_03_rozroznienie_katechezy_ewangelizacji_przepowiadania_mistagogii_i_kierownictwa_duchowego.md`
-- Status: w opracowaniu — pierwszy przebieg merytoryczny
+- Status: w opracowaniu — audyt końcowy: częściowa konkordancja siedmiu ksiąg, kontrola redundancji i bibliografii; multimedia i import oczekują
 
 #### 1.4. Chrystocentryzm katechezy w świetle Catechesi tradendae Jana Pawła II
 - Plik: `01_04_chrystocentryzm_katechezy_w_swietle_catechesi_tradendae_jana_pawla_ii.md`
