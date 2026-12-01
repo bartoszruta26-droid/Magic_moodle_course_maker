@@ -952,3 +952,10 @@ Kontrola 1.12.2026: zweryfikowano dane bibliograficzne oraz dostępne abstrakty 
 | [John Hattie i Helen Timperley (2007)](https://doi.org/10.3102/003465430298487) | Review of Educational Research 77(1), 81–112. Rodzaj i sposób udzielania informacji zwrotnej wpływa na jej skuteczność; jej następstwa mogą być korzystne lub niekorzystne. |
 
 Praktyka powtórek: uczestnik odtwarza pojęcia bez ponownego czytania całego rozdziału, następnie otrzymuje korektę i zadanie transferowe. W materiale źródłowym definicje pozostają w jednym miejscu, a kolejne lekcje korzystają z odsyłaczy i nowych zastosowań. W audycie nie utożsamia się powtórek rozłożonych w czasie z redundancją redakcyjną. Nie przeprowadzono pełnej recenzji metodologicznej wszystkich artykułów. Pozostają do sprawdzenia Mayer, Deci i Ryan, Bruner oraz Biggs.
+
+### 50.28. Kontrola bibliografii — autonomia i multimedia
+
+- Deci Edward L., Ryan Richard M. The What and Why of Goal Pursuits: Human Needs and the Self-Determination of Behavior. Psychological Inquiry. 2000;11(4):227–268. [DOI](https://doi.org/10.1207/S15327965PLI1104_01), [tekst autorów](https://selfdeterminationtheory.org/wp-content/uploads/2020/10/2000_DeciRyan_PIWhatWhy.pdf). Sprawdzono metadane wydawcy, abstrakt i dostępne fragmenty. Autonomia, kompetencje i więzi stanowią trzy potrzeby w omawianej teorii; zastosowanie do katechezy jest propozycją dydaktyczną.
+- Mayer Richard E. Multimedia Learning. 3rd ed. Cambridge University Press; 2021. ISBN 9781107187504. [Karta wydawnicza](https://assets.cambridge.org/97811071/87504/frontmatter/9781107187504_frontmatter.pdf). Potwierdzono wydanie, ISBN i rok wskazany przez wydawcę; rekord katalogowy cytowany w książce wskazuje 2020. Nie zweryfikowano jeszcze poszczególnych zasad projektowania na podstawie pełnych rozdziałów książki.
+
+Kontrola 1.12.2026. Bruner i Biggs pozostają do sprawdzenia. Rozróżnia się potwierdzenie metadanych od recenzji treści i metodologii.
