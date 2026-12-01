@@ -100,3 +100,102 @@ Dziecko zna nazwy części Mszy, lecz nie rozumie znaczenia znaków. Powtarzanie
 5. Jak zastosować Roztropność i Skrupulatność do doboru metody nauczania?
 6. Kiedy należy skierować uczestnika do specjalisty spoza obszaru posługi duchowej?
 
+
+## 15. Biblijne podstawy posługi słowa
+
+### 15.1. Posłanie i odpowiedzialność
+
+Mt 28,16–20 łączy posłanie uczniów, chrzest i nauczanie zachowywania przykazań. Nakaz nauczania ma wymiar praktyczny: przekazywanie treści prowadzi do życia według poznanego dobra. Nie wynika z niego jednak, że każdy uczeń otrzymuje wszystkie kompetencje właściwe poszczególnym urzędom kościelnym. W analizie należy rozróżnić powszechne powołanie do świadectwa, szczególne zadania wspólnotowe i normy dotyczące konkretnych czynności liturgicznych.
+
+Rz 10,14–17 ukazuje związek posłania, głoszenia, słuchania i wiary. Nie jest to mechanizm gwarantujący określoną reakcję odbiorcy. Słuchanie może prowadzić do pytań, wątpliwości i dalszego rozeznawania. Prowadzący odpowiada za rzetelność głoszenia, lecz nie może wymusić aktu wiary.
+
+### 15.2. Model wspólnoty apostolskiej
+
+Dz 2,42 przedstawia cztery wymiary życia wspólnoty: naukę apostolską, wspólnotę, łamanie chleba i modlitwy. Każdy z nich ma znaczenie formacyjne. Nauczanie pozbawione odniesienia do relacji i praktyki może pozostać czysto informacyjne; praktyka bez rozumienia może stać się mechanicznym nawykiem.
+
+| Tekst | Kontekst | Zastosowanie katechetyczne | Granica interpretacji |
+|---|---|---|---|
+| Mt 28,16–20 | Posłanie uczniów | Misja, nauczanie, chrzest | Nie jest samodzielną normą nadawania urzędów |
+| Rz 10,14–17 | Głoszenie i słuchanie | Znaczenie komunikacji | Brak gwarancji nawrócenia |
+| Dz 2,42–47 | Życie wspólnoty | Integracja nauki i praktyki | Nie każdy szczegół opisu jest uniwersalnym przepisem |
+| Łk 24,13–35 | Droga do Emaus | Dialog, interpretacja Pisma, rozpoznanie | Nie utożsamiać każdej rozmowy z celebracją |
+| Dz 8,26–40 | Filip i urzędnik etiopski | Wyjaśnianie tekstu na prośbę odbiorcy | Uwzględnić kontekst historyczny |
+| 1 Kor 12,4–31 | Różnorodność darów | Współpraca i podział zadań | Dar nie dowodzi kompetencji zawodowych |
+| 1 P 3,15–16 | Uzasadnienie nadziei | Dialog z łagodnością i szacunkiem | Bez wymuszania zgody |
+
+### 15.3. Droga do Emaus jako model dydaktyczny
+
+W Łk 24 uczniowie przedstawiają własne doświadczenie i rozczarowanie, zanim otrzymują wyjaśnienie Pisma. W dydaktyce odpowiada temu rozpoznanie sytuacji uczestnika przed przekazywaniem odpowiedzi. Kolejne etapy obejmują interpretację, wspólne doświadczenie i powrót do wspólnoty. Jest to analogia pedagogiczna, a nie próba odtworzenia działania Chrystusa przez katechetę.
+
+```mermaid
+flowchart LR
+ A["Wysłuchanie doświadczenia"] --> B["Rozpoznanie pytania"]
+ B --> C["Interpretacja Pisma"]
+ C --> D["Powiązanie z życiem"]
+ D --> E["Dobrowolna odpowiedź"]
+ E --> F["Refleksja we wspólnocie"]
+```
+
+## 16. Tradycja patrystyczna
+
+### 16.1. Katechumenat i stopniowanie nauczania
+
+W starożytnym chrześcijaństwie przygotowanie do chrztu przyjmowało różne formy zależne od miejsca i epoki. Nie należy przenosić jednolitego współczesnego programu na wszystkie wspólnoty pierwszych wieków. Katechezy przypisywane Cyrylowi Jerozolimskiemu pozwalają analizować nauczanie przedchrzcielne i mistagogiczne. Autorstwo katechez mistagogicznych jest przedmiotem dyskusji badawczej, dlatego należy uwzględnić tradycję ich przekazu.
+
+### 16.2. Augustyn z Hippony i pierwsze nauczanie
+
+De catechizandis rudibus powstało jako odpowiedź na pytania diakona Deogratiasa dotyczące nauczania początkujących. Augustyn zwraca uwagę na sposób przedstawiania historii zbawienia, miłość jako zasadę nauczania i dostosowanie wypowiedzi do odbiorcy. Z perspektywy dydaktycznej istotne jest rozpoznawanie znużenia, obaw i różnic w przygotowaniu słuchaczy. Nie chodzi o manipulowanie emocjami, lecz o uczynienie nauczania zrozumiałym.
+
+### 16.3. Ambroży i interpretacja znaków
+
+De mysteriis Ambrożego stanowi przykład wyjaśniania znaczenia obrzędów inicjacji chrześcijańskiej. Mistagogia wiąże doświadczenie celebracji z tekstami biblijnymi i wyznaniem wiary. Współczesny katecheta powinien odróżniać opis obrzędu starożytnego od aktualnych ksiąg liturgicznych. Zmiana formy historycznej nie musi oznaczać zmiany istoty nauczania, ale każda taka teza wymaga uzasadnienia źródłowego.
+
+## 17. Nauczanie papieskie i rozwój terminologii
+
+| Dokument | Zakres | Pytanie do analizy |
+|---|---|---|
+| Evangelii nuntiandi, 17–24 | Wielowymiarowość ewangelizacji | Dlaczego nie można jej ograniczyć do przemówienia? |
+| Catechesi tradendae, 18–20 | Katecheza i pierwsze głoszenie | Jak uwzględniać różny poziom przygotowania? |
+| Redemptoris missio, 33 | Różne sytuacje misyjne | Jak odróżnić pierwszą i nową ewangelizację? |
+| Pastores dabo vobis, 40, 43–59 | Powołanie i formacja kapłańska | Jak łączą się formacja ludzka, duchowa, intelektualna i pastoralna? |
+| Sacramentum caritatis, 64 | Katecheza mistagogiczna | Jak interpretować obrzędy w świetle historii zbawienia? |
+| Evangelii gaudium, 135–175 | Homilia, kerygmat i katecheza | Jak dostosować język bez zniekształcania treści? |
+
+Dokumenty należy czytać w ich gatunku, kontekście i zakresie obowiązywania. Adhortacja apostolska, encyklika i norma kodeksowa nie są dokumentami tego samego rodzaju. Wnioski dydaktyczne nie powinny być przedstawiane jako dosłowne przepisy.
+
+## 18. Nauczanie, uświęcanie i pasterzowanie
+
+W katolickiej eklezjologii trzy zadania Chrystusa — nauczycielskie, kapłańskie i królewskie — stanowią podstawę refleksji nad misją Kościoła. Lumen gentium 10 rozróżnia kapłaństwo wspólne wiernych i kapłaństwo urzędowe, a kan. 375 KPK omawia zadania biskupów. W Księgach V i XIII należy analizować odrębnie ujęcie kapłaństwa z Bożego nadania oraz natchnienia i uświęcenia Duchem Świętym. Porównanie nie oznacza utożsamienia obu porządków ani potwierdzenia konkretnego urzędu na podstawie samej deklaracji powołania.
+
+| Zadanie | Przykład działania | Kryterium odpowiedzialności |
+|---|---|---|
+| Nauczanie | Wyjaśnianie treści wiary | Rzetelność źródłowa i kompetencja |
+| Uświęcanie | Modlitwa i posługa liturgiczna | Rozróżnienie modlitwy, błogosławieństwa i czynności sakramentalnych |
+| Pasterzowanie | Troska o osoby i wspólnotę | Służba, poszanowanie praw, właściwy zakres uprawnień |
+
+## 19. Warsztat doboru formy posługi
+
+Uczestnicy otrzymują pięć sytuacji: pytanie osoby niewierzącej, przygotowanie do bierzmowania, głoszenie podczas liturgii, rozmowę po celebracji chrztu i indywidualne rozeznawanie powołania. Dla każdej sytuacji określają cel, adresata, kompetencje prowadzącego, właściwą metodę i granice działania. Dopuszczalne jest wskazanie kilku form, pod warunkiem uzasadnienia ich kolejności i odrębności.
+
+## 20. Pytania kontrolne — rozszerzenie
+
+7. Jakie cztery wymiary życia wspólnoty wymienia Dz 2,42?
+8. Jak wykorzystać drogę do Emaus bez utożsamiania katechety z Chrystusem?
+9. Dlaczego należy rozróżniać historyczny opis liturgii od współczesnej normy?
+10. Jakie znaczenie ma dostosowanie nauczania do odbiorcy u Augustyna?
+11. Jak rozróżnić trzy zadania posługi od pięciu form omawianych w lekcji?
+12. Dlaczego powołanie duchowe i kompetencja do konkretnej czynności wymagają odrębnego rozpatrzenia?
+
+## 21. Bibliografia rozszerzona — odsyłacze do kontroli
+
+- [Evangelii nuntiandi](https://www.vatican.va/content/paul-vi/en/apost_exhortations/documents/hf_p-vi_exh_19751208_evangelii-nuntiandi.html).
+- [Catechesi tradendae](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html).
+- [Redemptoris missio](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html).
+- Augustyn, De catechizandis rudibus.
+- Ambroży, De mysteriis.
+- Cyryl Jerozolimski, Catecheses; katechezy mistagogiczne przekazane pod jego imieniem.
+- Sobór Watykański II, Lumen gentium, 10, 25–27.
+- Benedykt XVI, Sacramentum caritatis, 64.
+- Franciszek, Evangelii gaudium, 135–175.
+
+Status: pierwszy przebieg merytoryczny trwa. Wydania tekstów patrystycznych, odsyłacze i szczegółowe odniesienia wymagają weryfikacji.
