@@ -585,6 +585,12 @@ Nie mieszaj środków czyszczących zawierających chlor z kwasami.
 
 ## 1.11.17. Woda i higiena
 
+### Materiał multimedialny — YouTube
+
+- [WHO — technika mycia rąk](https://www.youtube.com/watch?v=3PmVJQUCm4E) — oficjalny materiał WHO; metadane sprawdzone 2026-12-01.
+- Zadanie: Obejrzyj demonstrację i odtwórz kolejność czynności. Omów różnicę między higieną rąk a uzdatnianiem wody.
+
+
 ### Pogłębienie kliniczne — Ocena bezpieczeństwa wody
 
 Ryzyko mikrobiologiczne i chemiczne wymaga odmiennych metod kontroli. Gotowanie może ograniczać zagrożenie mikrobiologiczne, lecz nie usuwa metali ciężkich ani wielu innych zanieczyszczeń. Wynik laboratoryjny odnosi się do konkretnej próbki i czasu pobrania; po awarii potrzebne mogą być ponowne badania.
@@ -821,6 +827,12 @@ Czym różni się uczulenie od alergii objawowej?
 Duszność i obrzęk gardła wymagają pomocy alarmowej.
 
 ## 1.11.23. Zakażenia w rodzinie
+
+### Materiał multimedialny — YouTube
+
+- [WHO — rękawiczki nie zastępują higieny rąk](https://www.youtube.com/watch?v=8xnUk35MFdU) — oficjalny materiał WHO; metadane sprawdzone 2026-12-01.
+- Zadanie: Wskaż sytuacje wymagające higieny rąk niezależnie od stosowania rękawiczek.
+
 
 ### Pogłębienie kliniczne — Łańcuch zakażenia
 
