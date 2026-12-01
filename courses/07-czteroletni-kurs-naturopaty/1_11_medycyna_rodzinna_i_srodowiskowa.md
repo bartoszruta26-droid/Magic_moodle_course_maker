@@ -1507,6 +1507,15 @@ Nie gwarantuj przyznania świadczenia.
 
 ## 1.11.43. Plan opieki rodzinnej
 
+### Pogłębienie kliniczne — Indywidualizacja planu opieki
+
+Plan opieki powinien rozróżniać potrzeby zdrowotne, cele funkcjonalne i preferencje osoby. Cele SMART są użyteczne, jeśli odzwierciedlają rzeczywistą potrzebę, a nie wyłącznie łatwość pomiaru. Wskaźnik procesu, np. liczba wizyt, nie jest tożsamy z wynikiem zdrowotnym. Należy ustalić punkt odniesienia, termin przeglądu oraz kryteria zmiany planu.
+
+### Warsztat oceniany
+
+Osoba z ograniczoną mobilnością chce samodzielnie przygotowywać posiłki. Ustal aktualny poziom samodzielności, potrzebę oceny terapeutycznej i dostępne wyposażenie. Zapisz cel, odpowiedzialność, sposób pomiaru oraz warunki wcześniejszego przeglądu.
+
+
 ### Podstawy
 
 Plan łączy cele osoby, dostępne zasoby, odpowiedzialność i termin przeglądu.
@@ -1532,6 +1541,15 @@ Jak odróżnić rezultat od wykonanej czynności?
 Nie narzucaj rodzinie celów bez zgody.
 
 ## 1.11.44. Wizyty domowe
+
+### Pogłębienie kliniczne — Metodyka wizyty domowej
+
+Przed wizytą należy uzgodnić cel, obecność innych osób oraz zakres dostępu do pomieszczeń. Obserwacja warunków mieszkaniowych wymaga zgody i poszanowania prywatności. Dokumentacja powinna rozdzielać fakty, relację domownika i hipotezy. W razie agresji, zagrożenia pożarem lub podejrzenia niebezpiecznej atmosfery należy opuścić miejsce i uruchomić odpowiednią pomoc.
+
+### Warsztat oceniany
+
+Przygotuj protokół wizyty obejmujący kontakt przed przybyciem, higienę rąk, ocenę warunków pracy, zgodę na obserwacje i podsumowanie uzgodnień. W symulacji domownik odmawia fotografowania mieszkania; kursant proponuje opis tekstowy.
+
 
 ### Podstawy
 
@@ -1559,6 +1577,15 @@ Nie pozostawaj w miejscu bezpośredniego zagrożenia.
 
 ## 1.11.45. Teleopieka
 
+### Pogłębienie kliniczne — Bezpieczeństwo teleopieki
+
+Kontakt zdalny ogranicza możliwość wiarygodnej oceny parametrów fizjologicznych i badania przedmiotowego. Dane z urządzeń konsumenckich zależą od jakości czujnika, techniki i warunków pomiaru. Należy ustalić plan awaryjny na wypadek utraty połączenia, chronić dane i określić granice świadczenia. Objawy alarmowe wymagają odpowiedniej eskalacji niezależnie od wskazań urządzenia.
+
+### Warsztat oceniany
+
+Pacjent zgłasza nagłą duszność, a pulsoksymetr konsumencki pokazuje pozornie prawidłowy wynik. Kursant nie wyklucza stanu nagłego na podstawie pojedynczego pomiaru, ustala lokalizację i kieruje do pomocy alarmowej.
+
+
 ### Podstawy
 
 Teleopieka ułatwia kontakt, ale ogranicza możliwość badania fizykalnego.
@@ -1584,6 +1611,15 @@ Kiedy kontakt zdalny jest niewystarczający?
 Nie opóźniaj pilnej pomocy przez zbieranie danych.
 
 ## 1.11.46. Fitoterapia w rodzinie
+
+### Pogłębienie kliniczne — Ocena dowodów fitoterapii
+
+Ekstrakty z tej samej rośliny mogą różnić się rozpuszczalnikiem, proporcją surowca do ekstraktu i zawartością substancji czynnych. Wynik badania konkretnego preparatu nie uzasadnia automatycznego przenoszenia wniosków na wszystkie produkty. Monografie EMA rozróżniają m.in. tradycyjne stosowanie i ugruntowane zastosowanie medyczne. Należy uwzględniać interakcje, ciążę, wiek oraz funkcję wątroby i nerek.
+
+### Warsztat oceniany
+
+Porównaj etykiety dwóch hipotetycznych preparatów roślinnych. Zidentyfikuj brakujące dane o standaryzacji i dawce. Przygotuj pytania do farmaceuty, nie zalecając zastąpienia leczenia konwencjonalnego.
+
 
 ### Podstawy
 
@@ -1611,6 +1647,15 @@ Nie zastępuj leczenia chorób przewlekłych ziołami.
 
 ## 1.11.47. Techniki relaksacyjne
 
+### Pogłębienie kliniczne — Regulacja pobudzenia
+
+Techniki relaksacyjne mogą zmniejszać subiektywne napięcie, lecz reakcja zależy od kontekstu i indywidualnej tolerancji. Forsowanie oddechu może powodować hiperwentylację, obniżenie ciśnienia parcjalnego dwutlenku węgla i zawroty głowy. W praktyce preferuje się dobrowolność, komfort i możliwość natychmiastowego przerwania. Relaksacja nie zastępuje diagnostyki duszności ani leczenia zaburzeń psychicznych.
+
+### Warsztat oceniany
+
+Przeprowadź krótką symulację relaksacji bez wymuszania rytmu oddechowego. Uczestnik zgłasza dyskomfort; kursant przerywa ćwiczenie, ocenia potrzebę pomocy i dokumentuje tolerancję.
+
+
 ### Podstawy
 
 Ćwiczenia relaksacyjne mogą wspierać radzenie sobie ze stresem jako uzupełnienie opieki.
@@ -1636,6 +1681,15 @@ Jak ocenić tolerancję techniki?
 Nie interpretuj pogorszenia jako koniecznego etapu uzdrawiania.
 
 ## 1.11.48. Wsparcie duchowe
+
+### Pogłębienie kliniczne — Opieka duchowa i autonomia
+
+Potrzeby duchowe mogą obejmować sens życia, nadzieję, więzi i praktyki religijne. Rozmowa wymaga zgody oraz respektowania światopoglądu osoby. Narzędzia wywiadu duchowego, takie jak FICA, służą rozpoznaniu preferencji, nie diagnozowaniu chorób. Współpraca z duchownym może uzupełniać opiekę medyczną, ale nie powinna opóźniać leczenia.
+
+### Warsztat oceniany
+
+Przećwicz pytania o wartości i oczekiwaną formę wsparcia. W przypadku odmowy rozmowy duchowej uszanuj decyzję. Ocenie podlega neutralność języka i umiejętność uzgodnienia kontaktu z wybraną osobą wspierającą.
+
 
 ### Podstawy
 
