@@ -432,3 +432,38 @@ Jakość ocenia się poprzez bezpieczeństwo, możliwość dostępu, ciągłoś�
 Cykl PDSA obejmuje planowanie zmiany, próbę w ograniczonej skali, analizę i korektę. **Ćwiczenie:** opracuj pilotaż sprawdzania zrozumienia zaleceń przez teach-back u pięciu symulowanych pacjentów. Przed wdrożeniem określ mierniki procesu i bezpieczeństwa, a po teście opisz, czy zmiana zwiększyła zrozumiałość bez wydłużenia kolejki w nieakceptowalnym stopniu.
 
 **Sprawdzenie wiedzy:** Jak odróżnić test procesu od badania skuteczności klinicznej? Dlaczego cykl należy dokumentować?
+
+
+## 1.10.41. Etyka niepewności i przejrzystości
+
+Pacjent ma prawo wiedzieć, które korzyści są udokumentowane, a które jedynie postulowane. Informacja powinna zawierać także koszty, obciążenie czasowe, możliwe interakcje i dostępne alternatywy. **Przypadek:** osoba rozważa kosztowny pakiet „diagnostyki holistycznej” bez potwierdzonej trafności; prowadzący pomaga sformułować pytania o walidację, kliniczną użyteczność i potencjalne fałszywie dodatnie wyniki.
+
+**Sprawdzenie wiedzy:** Jak rozpoznać marketingowe zastąpienie dowodów? Jak omówić niepewność bez lekceważenia osoby?
+
+
+## 1.10.42. Ochrona danych i poufność narracji życiowej
+
+Wywiad holistyczny może dotyczyć wrażliwych informacji o zdrowiu, rodzinie i duchowości. Obowiązuje minimalizacja danych i jasny cel ich przetwarzania. **Ćwiczenie:** przeanalizuj formularz zbierający szczegóły życia religijnego mimo braku potrzeby klinicznej. Zaproponuj jego ograniczenie i rozdzielenie danych potrzebnych do opieki od treści dobrowolnie przekazanych.
+
+**Sprawdzenie wiedzy:** Dlaczego pytania o duchowość wymagają szczególnej wrażliwości? Jak ograniczyć zakres danych?
+
+
+## 1.10.43. Granice kompetencji i ścieżka konsultacji
+
+Zadaniem osoby wspierającej może być obserwacja, edukacja zdrowotna w zakresie kompetencji i organizacja kontaktu z właściwym specjalistą. Rozpoznawanie chorób, ordynacja leków i procedury inwazyjne wymagają odrębnych uprawnień. **Przykład:** niepokojący wynik pomiaru u osoby ze znaną chorobą serca wymaga odpowiedniej oceny, a nie autorskiego „wyrównania energii”.
+
+**Sprawdzenie wiedzy:** Jak zidentyfikować czynność zastrzeżoną? Co dokumentować przy skierowaniu?
+
+
+## 1.10.44. Zespół wielodyscyplinarny jako system
+
+Współpraca obejmuje określenie odpowiedzialności, kanału komunikacji i sposobu rozwiązywania sprzecznych zaleceń. Pacjent pozostaje partnerem zespołu, nie jego biernym odbiorcą. **Warsztat:** narysuj mapę kontaktów w przypadku osoby z ograniczeniami ruchowymi i przewlekłym bólem; do każdego zadania przypisz konkretną rolę i termin.
+
+**Sprawdzenie wiedzy:** Co oznacza ciągłość opieki? Jak uniknąć zagubienia pacjenta między placówkami?
+
+
+## 1.10.45. Media społecznościowe jako źródło hipotez, nie dowodów
+
+Nagranie z demonstracją techniki może wspierać edukację, ale nie dowodzi skuteczności ani bezpieczeństwa. Oceniając multimedia, sprawdź autora, datę, konflikt interesów, zgodność z wytycznymi i ewentualne ryzyko naśladowania. **Zadanie:** opisz film o „oczyszczaniu organizmu”, odróżniając twierdzenia fizjologiczne od reklamowych i przypisując wymagany rodzaj badania.
+
+**Sprawdzenie wiedzy:** Czy liczba odsłon dowodzi efektu klinicznego? Co zrobić, jeśli film nie podaje przeciwwskazań?
