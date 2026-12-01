@@ -14,6 +14,11 @@ Dei Verbum 2 i 9 przedstawia objawienie jako samoudzielenie Boga oraz relację P
 
 ### 2. Kanon katolicki
 
+![Kanon katolicki: Dwa Testamenty tworzą zbiór 73 ksiąg według katolickiego sposobu liczenia.](assets/02_01_2_schemat.svg)
+
+*Interpretacja:* Dwa Testamenty tworzą zbiór 73 ksiąg według katolickiego sposobu liczenia.
+
+
 
 #### Kanon
 
@@ -63,6 +68,11 @@ Prorocy interpretują życie wspólnoty w świetle przymierza, sprawiedliwości 
 
 ### 7. Ewangelie
 
+![Ewangelie: Trzy Ewangelie synoptyczne i Ewangelia Jana stanowią cztery odrębne świadectwa.](assets/02_01_7_schemat.svg)
+
+*Interpretacja:* Trzy Ewangelie synoptyczne i Ewangelia Jana stanowią cztery odrębne świadectwa.
+
+
 
 #### Materiał do analizy
 
@@ -94,6 +104,11 @@ Apokalipsa łączy formę listu, proroctwa i literatury apokaliptycznej. Obrazy 
 **Ćwiczenie:** Rozpoznaj starotestamentowe aluzje w wybranym obrazie.
 
 ### 11. Natchnienie i interpretacja
+
+![Interpretacja Pisma: Gatunek i kontekst pomagają ustalić sens tekstu przed jego zastosowaniem.](assets/02_01_11_schemat.svg)
+
+*Interpretacja:* Gatunek i kontekst pomagają ustalić sens tekstu przed jego zastosowaniem.
+
 
 **Materiał multimedialny:** [Literary Styles](https://bibleproject.com/videos/literary-styles-bible/) — BibleProject, język angielski. Porównaj gatunek Ps 23 i Łk 10,25–37; wskaż dwa skutki dla interpretacji. Strona i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełny materiał wymaga recenzji. Źródło pomocnicze, nie Magisterium.
 
