@@ -415,6 +415,242 @@ Uczestnik kursu przygotowuje portfolio obejmujące trzy wybrane dyscypliny. Dla 
 
 **Kryteria oceny:** poprawność chronologiczna (20%), krytyka źródeł (20%), wyjaśnienie mechanizmów (20%), bezpieczeństwo i etyka (20%), jasność prezentacji (20%). Zadanie nie polega na wykonywaniu zabiegów ani potwierdzaniu skuteczności praktyk historycznych.
 
+## Światowe tradycje medyczne i rozwój technologii — etap III
+
+### 1.1.29. Medycyna chińska: od tekstów klasycznych do współczesnej instytucjonalizacji
+
+#### Wielość tradycji
+
+Historia medycyny chińskiej obejmuje praktyki dworskie, rodzinne, regionalne, aptekarskie i religijne. Nie tworzyły one od początku jednolitego systemu. Huangdi Neijing, którego poszczególne warstwy powstawały w różnych okresach, jest ważnym świadectwem rozwoju koncepcji organizmu, środowiska i rytmów życia. Shanghan Lun, tradycyjnie wiązany z Zhang Zhongjingiem, dokumentuje klasyfikację zespołów objawów i dobór receptur. Bencao Gangmu Li Shizhena, wydane pod koniec XVI wieku, stanowi rozbudowane kompendium surowców leczniczych.
+
+W XX wieku w Chinach rozwijano szkolnictwo i instytucje tradycyjnej medycyny chińskiej, dokonując selekcji i systematyzacji wcześniejszych tradycji. Współczesny podręcznik TCM nie jest więc prostym zapisem niezmiennej praktyki sprzed kilku tysięcy lat. Równolegle rozwijała się medycyna biomedyczna, a współpraca obu nurtów przyjmowała różne formy.
+
+#### Kategorie interpretacyjne i pomiar biologiczny
+
+Qi, yin i yang, pięć przemian oraz tradycyjne układy narządowe należą do historycznego języka interpretacji. Nie można automatycznie utożsamiać meridianów z nerwami, naczyniami krwionośnymi lub powięzią. Wykazanie, że stymulacja określonej okolicy wpływa na aktywność układu nerwowego, nie potwierdza wszystkich twierdzeń tradycyjnego modelu.
+
+Akupunkturę można badać w odniesieniu do określonego wskazania, sposobu wykonania i grupy porównawczej. Kontrola pozorowana jest metodologicznie trudna, ponieważ sama stymulacja skóry może wywoływać reakcje fizjologiczne. Ocena skuteczności wymaga zatem rozróżnienia efektu całego programu opieki od efektu specyficznego dla techniki.
+
+| Dziedzina | Historyczny przedmiot | Współczesne pytanie badawcze |
+|---|---|---|
+| Akupunktura | Stymulacja wybranych miejsc | Czy zmienia określony wynik kliniczny? |
+| Moksoterapia | Oddziaływanie ciepła | Jakie są korzyści i ryzyko oparzenia? |
+| Fitoterapia | Receptury wieloskładnikowe | Jaki jest skład, jakość i profil interakcji? |
+| Qigong i taijiquan | Ruch, oddech, uwaga | Jak wpływają na równowagę, funkcję i samopoczucie? |
+
+#### Warsztat historyczny
+
+Porównaj fragment historycznego kompendium z aktualnym badaniem klinicznym dotyczącym konkretnej metody. Oddziel opis tradycji, hipotezę mechanizmu i wynik badania. W praktyce unikaj zabiegów naruszających ciągłość tkanek bez odpowiednich kwalifikacji, procedur sanitarnych i możliwości reagowania na powikłania.
+
+### 1.1.30. Medycyna indyjska: ajurweda, siddha i tradycje jogiczne
+
+Ajurweda rozwijała się w środowisku indyjskich tradycji filozoficznych, językowych i medycznych. Charaka Samhita koncentruje się między innymi na medycynie wewnętrznej, a Suśruta Samhita zawiera rozbudowane opisy zagadnień chirurgicznych. Oba dzieła mają złożoną historię redakcji. Ich datowania nie należy przedstawiać jako bezspornych dat powstania kompletnego tekstu.
+
+Dosze wata, pitta i kapha stanowią tradycyjne kategorie klasyfikacji. Prakriti opisuje konstytucję w obrębie tego systemu, lecz nie jest odpowiednikiem genotypu ani zwalidowanego profilu endokrynologicznego. Współczesne badania mogą oceniać powtarzalność klasyfikacji i jej wartość predykcyjną, ale wymagają jawnych kryteriów oraz niezależnej walidacji.
+
+Siddha rozwijała się szczególnie w południowych Indiach i jest związana z tradycją tamilską. Obejmuje różne praktyki dietetyczne, roślinne i mineralne. Nie należy traktować jej jako regionalnej nazwy ajurwedy. W niektórych tradycyjnych preparatach występują metale, dlatego konieczna jest ocena składu, zanieczyszczeń i toksyczności.
+
+#### Joga jako odrębna tradycja
+
+Joga obejmuje liczne szkoły filozoficzne i praktyczne. Współczesne programy ćwiczeń wykorzystujące pozycje, oddech i koncentrację są tylko częścią tego dziedzictwa. Ich popularna forma rozwijała się również pod wpływem nowoczesnej kultury fizycznej. Nie każda praktyka nazywana jogą ma ten sam cel, intensywność lub profil bezpieczeństwa.
+
+Przy ocenie programu ruchowego należy określić jego wymagania biomechaniczne, tolerancję wysiłku, ryzyko upadku i możliwość modyfikacji pozycji. Praktyka oddechowa nie powinna polegać na forsowaniu zatrzymania oddechu ani wywoływaniu objawów niedotlenienia.
+
+**Zadanie:** opracuj porównanie historycznego pojęcia konstytucji człowieka z nowoczesną oceną indywidualnych potrzeb zdrowotnych. Wskaż, które informacje pochodzą z wywiadu, które z pomiaru, a które z interpretacji kulturowej.
+
+### 1.1.31. Medycyna tybetańska i mongolska
+
+Tybetańska tradycja Sowa Rigpa rozwijała się na styku miejscowych praktyk, buddyjskiej kultury medycznej oraz kontaktów z Indiami, Chinami i innymi regionami Azji. Cztery tantry medyczne stanowią ważny korpus nauczania. Przekaz wiedzy obejmował komentarze, ilustracje, szkolenie praktyczne i tradycje instytucjonalne.
+
+Tradycyjne kategorie rlung, mkhris-pa i bad-kan organizują opis funkcjonowania oraz choroby. Ich przekład na terminy zachodnie jest przybliżony i nie powinien sugerować tożsamości z konkretnymi narządami lub substancjami biologicznymi. Ocena tętna i moczu w dawnych systemach miała inne podstawy interpretacyjne niż współczesna diagnostyka laboratoryjna.
+
+Medycyna mongolska rozwijała się w warunkach mobilności ludności, surowego klimatu i kontaktów kulturowych. Wpływy tybetańskie współistniały z miejscowymi praktykami opieki i leczenia. Analizując tradycje pasterskie, trzeba uwzględniać dostępność zasobów, sezonowość żywienia i odległość od ośrodków pomocy.
+
+**Warsztat:** rozdziel trzy poziomy opisu tętna: obserwowalną częstość i regularność, historyczną interpretację jakości pulsu oraz współczesną ocenę kliniczną. Nie wykorzystuj tradycyjnej klasyfikacji jako zamiennika EKG lub konsultacji przy zaburzeniach rytmu.
+
+### 1.1.32. Medycyna japońska i rozwój metod manualnych
+
+Kampō wywodzi się z recepcji chińskiej wiedzy medycznej, adaptowanej przez japońskich praktyków. W epoce Edo rozwijały się różne szkoły interpretacji tekstów i receptur. W okresie Meiji państwo reorganizowało edukację medyczną, uprzywilejowując model zachodni. Późniejsze funkcjonowanie preparatów Kampō w japońskim systemie ochrony zdrowia nie oznacza identycznego statusu tych preparatów w innych państwach.
+
+Istotne znaczenie ma standaryzacja produktu. Receptura o tej samej nazwie może różnić się składem i technologią w zależności od producenta oraz regulacji. Preparaty zawierające lukrecję mogą powodować zaburzenia gospodarki elektrolitowej i ciśnienia tętniczego, dlatego historia ich stosowania nie zastępuje kontroli bezpieczeństwa.
+
+Japońskie tradycje manualne obejmują między innymi anma i później rozwijane shiatsu. Współczesna ocena tych metod powinna uwzględniać nacisk, pozycję ciała, czas, stan tkanek i cel funkcjonalny. Nie można przenosić wyników badań jednej techniki na wszystkie praktyki dotykowe.
+
+**Przykład dydaktyczny:** porównaj masaż relaksacyjny z procedurą rehabilitacyjną ukierunkowaną na określoną dysfunkcję. Zidentyfikuj różnice w kwalifikacji, dokumentacji, ocenie wyniku i odpowiedzialności zawodowej.
+
+### 1.1.33. Medycyna perska, arabska i Unani
+
+Medycyna rozwijana w języku arabskim obejmowała autorów o różnym pochodzeniu, wyznaniu i języku ojczystym. Określenie medycyna arabska może odnosić się do języka nauki, niekoniecznie do etnicznego pochodzenia wszystkich twórców. Perscy uczeni, w tym Al-Razi i Ibn Sina, uczestniczyli w tym obiegu wiedzy.
+
+Rozwój farmacji, szpitalnictwa, okulistyki i kompendiów klinicznych wiązał się z przekładem wcześniejszych tekstów oraz własnymi obserwacjami. Ibn al-Hajsam rozwijał optykę, istotną dla rozumienia widzenia. Al-Zahrawi opisywał narzędzia i techniki chirurgiczne. Znaczenie tych autorów polega również na dokumentowaniu i przekazywaniu wiedzy, a nie tylko na przypisywaniu im pojedynczych odkryć.
+
+Unani rozwinęła się na podstawie tradycji grecko-arabskiej, szczególnie w Azji Południowej. Koncepcje temperamentu i humorów organizowały dietetykę i dobór praktyk. Współczesna ocena tych metod wymaga rozdzielenia ich kulturowego znaczenia od sprawdzalnych twierdzeń terapeutycznych.
+
+**Ćwiczenie źródłowe:** prześledź drogę jednego tekstu od autora greckiego przez przekład arabski do łacińskiego. Ustal, czy analizujesz przekład, komentarz, adaptację czy niezależne opracowanie. Zwróć uwagę na zmiany terminologii.
+
+### 1.1.34. Medycyna słowiańska i europejska medycyna ludowa
+
+Wiedza o przedchrześcijańskich praktykach leczniczych Słowian jest fragmentaryczna. Pochodzi między innymi z archeologii, relacji kronikarskich i późniejszych badań etnograficznych. Zapis obrzędu z XIX wieku nie jest automatycznie dowodem jego niezmiennego istnienia w okresie przedchrześcijańskim.
+
+Lecznictwo ludowe obejmowało stosowanie roślin, kąpieli, okładów, odpoczynku, zabiegów manualnych oraz praktyk symbolicznych i religijnych. Dostęp do profesjonalnej pomocy zależał od położenia miejscowości, zasobów ekonomicznych i organizacji społecznej. Wiedza domowa pełniła ważną funkcję opiekuńczą, ale jej skuteczność była zróżnicowana.
+
+Chrystianizacja i rozwój instytucji kościelnych wprowadzały nowe formy opieki, kultury piśmienniczej i interpretacji cierpienia. Tradycje rodzinne mogły łączyć elementy starszych zwyczajów z modlitwą chrześcijańską. Nie każda praktyka ludowa jest jednak obrzędem religijnym ani nie każda praktyka religijna jest zabiegiem leczniczym.
+
+| Kategoria praktyki | Przykład przedmiotu badania | Zasada interpretacji |
+|---|---|---|
+| Pielęgnacyjna | Mycie, odpoczynek, ochrona przed zimnem | Ocena rzeczywistej funkcji |
+| Roślinna | Napary i okłady | Identyfikacja gatunku i toksyczności |
+| Manualna | Tradycyjne zabiegi na kończynach | Ocena ryzyka urazu |
+| Symboliczna | Rytuał, gest, opowieść | Znaczenie kulturowe, nie dowód kliniczny |
+| Religijna | Modlitwa i nawiedzanie chorych | Dobrowolność i odrębność od leczenia |
+
+**Zadanie terenowe:** przeprowadź za zgodą rozmówcy wywiad o dawnych praktykach domowych. Zapisz miejsce, przybliżony okres, źródło przekazu i deklarowany cel. Nie zbieraj zbędnych danych zdrowotnych ani nie zachęcaj do odtwarzania potencjalnie szkodliwych procedur.
+
+### 1.1.35. Tradycje medyczne Afryki, obu Ameryk i Oceanii
+
+#### Różnorodność zamiast uogólnienia
+
+Afryka obejmuje liczne tradycje medyczne związane z odmiennymi językami, środowiskami i organizacją społeczną. Praktyki Sahelu, Afryki Wschodniej i południowej części kontynentu nie są jednym systemem. Podobnie tradycje rdzennych ludów obu Ameryk oraz Oceanii różnią się pod względem stosowanych surowców, relacji z ziemią i form opieki.
+
+Historia kory chinowca pokazuje przepływ wiedzy o surowcach z Ameryki Południowej do europejskiej farmacji. Wyizolowanie chininy umożliwiło kontrolę dawki, ale jej stosowanie wiąże się z ryzykiem działań niepożądanych. Historia ta obejmuje również kolonialne stosunki gospodarcze i nierówny podział korzyści.
+
+W Nowej Zelandii rongoā Māori obejmuje praktyki zakorzenione w kulturze Māori. Ich rozumienie wymaga uwzględnienia relacji społecznych i duchowych, a nie tylko wyodrębnienia roślin. Dokumentowanie tradycyjnej wiedzy wymaga szacunku dla zasad jej udostępniania.
+
+#### Etyka badań nad wiedzą tradycyjną
+
+Nie każda informacja dostępna badaczowi może być dowolnie publikowana lub komercjalizowana. Znaczenie mają zgoda społeczności, uznanie autorstwa, ochrona zasobów i sprawiedliwy podział korzyści. Protokół z Nagoi jest jednym z międzynarodowych instrumentów dotyczących dostępu do zasobów genetycznych i podziału korzyści; jego zastosowanie zależy od zakresu i właściwych przepisów.
+
+**Warsztat:** przygotuj projekt etycznego badania etnobotanicznego. Uwzględnij zgodę, sposób przechowywania informacji, ochronę miejsc występowania rzadkich roślin i zasady publikacji wyników.
+
+### 1.1.36. Historia diagnostyki klinicznej i laboratoryjnej
+
+#### Od opisu objawów do badania instrumentalnego
+
+Wywiad i obserwacja były podstawą rozpoznawania chorób przed rozwojem nowoczesnych narzędzi. Leopold Auenbrugger w XVIII wieku opisał opukiwanie klatki piersiowej. René Laennec w 1816 r. opracował stetoskop, umożliwiając rozwój osłuchiwania pośredniego. Wartość tych metod zależała od powiązania obserwowanych objawów z anatomią patologiczną.
+
+Rozwój pomiaru temperatury, ciśnienia tętniczego i elektrokardiografii umożliwił dokumentowanie parametrów w sposób bardziej porównywalny. Willem Einthoven przyczynił się do rozwoju praktycznej elektrokardiografii. Zapis EKG przedstawia różnice potencjałów elektrycznych związane z pracą serca, a nie bezpośredni obraz jego budowy.
+
+Diagnostyka laboratoryjna rozwijała się wraz z chemią analityczną, mikroskopią i immunologią. Oznaczenie stężenia substancji wymaga uwzględnienia materiału biologicznego, metody, jednostki i warunków pobrania. Zakres referencyjny nie jest automatycznie granicą choroby, a wynik prawidłowy nie wyklucza wszystkich zaburzeń.
+
+#### Błędy pomiaru i interpretacji
+
+| Faza | Przykład problemu | Konsekwencja |
+|---|---|---|
+| Przedanalityczna | Niewłaściwe pobranie lub przechowywanie | Wynik nieodzwierciedlający stanu osoby |
+| Analityczna | Błąd kalibracji lub interferencja | Systematyczne lub losowe odchylenie |
+| Poanalityczna | Błędna jednostka lub interpretacja | Nieprawidłowy wniosek kliniczny |
+
+W hipotetycznej populacji 1000 osób choroba występuje u 10%. Test ma czułość 90% i swoistość 90%. Wśród 100 osób chorych wynik dodatni uzyska 90, a wśród 900 osób bez choroby dodatni wynik uzyska również 90. Dodatnia wartość predykcyjna wyniesie zatem 50%. Przykład pokazuje, że nawet stosunkowo dobry test może dawać wiele wyników fałszywie dodatnich przy niskiej częstości choroby.
+
+**Zadanie:** powtórz obliczenia dla częstości choroby 1%. Wyjaśnij, dlaczego wykonywanie wielu nieuzasadnionych badań przesiewowych może prowadzić do niepotrzebnych konsultacji i procedur.
+
+### 1.1.37. Historia diagnostyki obrazowej
+
+Odkrycie promieniowania rentgenowskiego przez Wilhelma Röntgena w 1895 r. umożliwiło nieinwazyjne obrazowanie struktur wewnętrznych. Wczesne zastosowania nie uwzględniały w pełni ryzyka promieniowania jonizującego. Rozwój radiobiologii i ochrony radiologicznej doprowadził do zasad uzasadnienia i optymalizacji ekspozycji.
+
+Tomografia komputerowa wykorzystuje pomiary osłabienia promieniowania rentgenowskiego i rekonstrukcję obrazu. Ultrasonografia wykorzystuje fale mechaniczne, natomiast rezonans magnetyczny opiera się na właściwościach magnetycznych jąder atomowych i sygnałach radiowych. Metody te różnią się mechanizmem, wskazaniami i ograniczeniami.
+
+| Metoda | Zjawisko fizyczne | Wybrane ograniczenie |
+|---|---|---|
+| RTG | Promieniowanie jonizujące | Nakładanie struktur na obrazie |
+| TK | Promieniowanie i rekonstrukcja | Ekspozycja na promieniowanie |
+| USG | Propagacja i odbicie fal mechanicznych | Zależność od okna akustycznego i operatora |
+| MRI | Pole magnetyczne i fale radiowe | Konieczność oceny bezpieczeństwa implantów |
+
+Wynik obrazowania wymaga odniesienia do obrazu klinicznego. Zmiany zwyrodnieniowe mogą występować u osób bez bólu. Przypisanie każdego objawu widocznej zmianie anatomicznej może prowadzić do nadrozpoznawania.
+
+**Warsztat:** porównaj opis badania obrazowego z opisem ograniczeń funkcjonalnych hipotetycznej osoby. Wskaż, jakie informacje uzupełniają się, a jakie nie pozwalają na wnioskowanie przyczynowe.
+
+### 1.1.38. Historia elektroterapii, magnetoterapii i światłolecznictwa
+
+#### Od doświadczeń fizycznych do aparatury medycznej
+
+Luigi Galvani badał zjawiska elektryczne związane z pobudliwością tkanek, a Alessandro Volta rozwijał źródła prądu. Michael Faraday badał indukcję elektromagnetyczną. Odkrycia te stworzyły podstawy fizyczne późniejszych technologii, lecz nie stanowiły same w sobie dowodu skuteczności dowolnego zabiegu.
+
+Elektroterapia rozwijała się wraz z możliwością kontrolowania przebiegów elektrycznych. Współczesna elektrostymulacja może mieć różne cele, na przykład oddziaływanie przeciwbólowe lub wywoływanie skurczu mięśnia. Parametry i wskazania nie są zamienne. Ocena bezpieczeństwa obejmuje stan skóry, lokalizację aplikacji, czucie, implanty i dokumentację urządzenia.
+
+Niels Ryberg Finsen otrzymał w 1903 r. Nagrodę Nobla za wkład w leczenie chorób za pomocą skoncentrowanego promieniowania świetlnego, szczególnie tocznia gruźliczego skóry. Historia światłolecznictwa pokazuje konieczność rozróżniania długości fali, dawki i mechanizmu. Promieniowanie UV, światło widzialne i podczerwień mają odmienne właściwości biologiczne.
+
+#### Pola magnetyczne a historyczne koncepcje magnetyzmu
+
+Magnetyzm zwierzęcy Franza Antona Mesmera był historyczną teorią postulującą szczególny fluid. Nie jest odpowiednikiem współczesnego elektromagnetyzmu ani potwierdzonym mechanizmem klinicznym. Urządzenia wykorzystujące pola elektromagnetyczne należy oceniać według ich rzeczywistych parametrów, wskazań i dowodów, a nie przez analogię do dawnych koncepcji.
+
+| Metoda | Wielkość fizyczna istotna dla opisu | Czego nie wolno wnioskować automatycznie |
+|---|---|---|
+| Elektrostymulacja | Prąd, napięcie, przebieg, czas | Każdy prąd leczy tę samą chorobę |
+| Pole magnetyczne | Indukcja, częstotliwość, geometria | Każde pole ma efekt terapeutyczny |
+| Światłolecznictwo | Długość fali, irradiancja, ekspozycja | Każde czerwone światło jest równoważne |
+| Ultradźwięki | Częstotliwość, natężenie, czas | Każda fala mechaniczna daje korzyść |
+
+**Zadanie:** porównaj dokumentację dwóch hipotetycznych urządzeń. Sprawdź, czy podano jednostki, przeznaczenie, ograniczenia i procedury bezpieczeństwa. Brak danych nie jest podstawą do samodzielnego eksperymentowania na pacjencie.
+
+### 1.1.39. Historia psychosomatyki, biofeedbacku i muzykoterapii
+
+Psychosomatyka rozwijała się w odpowiedzi na potrzebę badania zależności między doświadczeniem psychicznym, zachowaniem i funkcjonowaniem organizmu. W XX wieku Walter Cannon badał reakcje fizjologiczne związane z zagrożeniem, a Hans Selye rozwijał koncepcję stresu. Historyczne modele stresu były później rozszerzane o ocenę poznawczą, kontekst społeczny i różnorodność odpowiedzi biologicznych.
+
+Model biopsychospołeczny George'a Engela podkreślał potrzebę uwzględniania wielu poziomów wyjaśniania choroby. Nie oznacza to, że każdy objaw somatyczny jest skutkiem emocji. Osoba z przewlekłym bólem może doświadczać lęku, zaburzeń snu i ograniczenia aktywności, a zależności między tymi zjawiskami mogą być dwukierunkowe.
+
+Biofeedback rozwijał się wraz z badaniami nad uczeniem się i pomiarem sygnałów fizjologicznych. Informacja zwrotna może dotyczyć napięcia mięśniowego, temperatury skóry lub innych parametrów. Pomiar wymaga kontroli artefaktów. Zmiana sygnału nie musi oznaczać poprawy klinicznej, dlatego należy oceniać również funkcjonowanie osoby.
+
+Muzyka od dawna towarzyszyła rytuałom, pracy i opiece. Profesjonalna muzykoterapia rozwijała się szczególnie w XX wieku wraz z programami szkolenia i praktyką kliniczną. Rozróżnia się między innymi formy aktywne i receptywne. Samo odtwarzanie muzyki nie jest równoznaczne z pełnym procesem muzykoterapeutycznym.
+
+**Warsztat:** zaprojektuj nieinwazyjne ćwiczenie edukacyjne dotyczące relacji między oddechem, uwagą i subiektywnym napięciem. Uwzględnij możliwość przerwania ćwiczenia, indywidualne preferencje oraz brak podstaw do diagnozowania chorób na podstawie pojedynczego pomiaru.
+
+### 1.1.40. Historia bioenergoterapii i krytyka koncepcji witalistycznych
+
+Witalizm był zróżnicowanym nurtem filozoficznym postulującym, że zjawiska życia wymagają szczególnej zasady wykraczającej poza znane procesy fizyczne i chemiczne. Rozwój biochemii, fizjologii i biologii molekularnej umożliwił wyjaśnianie wielu procesów bez odwoływania się do takiej zasady. Historyczna obecność witalizmu nie stanowi dowodu istnienia terapeutycznego pola przekazywanego między osobami.
+
+Bioenergoterapia obejmuje praktyki o różnych deklarowanych podstawach. Nie należy utożsamiać ich z bioelektrycznością komórek, metabolizmem energetycznym ani urządzeniami emitującymi mierzalne pola. Energia w fizyce jest wielkością mierzalną; metafory duchowe i doświadczenie subiektywne należą do innych kategorii opisu.
+
+Dotyk, spokojna obecność i warunki sprzyjające relaksacji mogą wpływać na samopoczucie. Taki efekt nie dowodzi postulowanego transferu niewykrytej energii. Ocena wymaga odpowiedniej grupy porównawczej, zdefiniowanego wyniku i uwzględnienia oczekiwań uczestnika.
+
+#### Granice praktyki duchowej
+
+Modlitwa i posługa duchowa mogą mieć znaczenie dla osoby wierzącej. Nie wymagają przedstawiania ich jako technologii medycznej. W chrześcijańskiej opiece należy szanować wolność sumienia, unikać obciążania chorego winą za brak poprawy i zapewniać dostęp do koniecznej pomocy klinicznej.
+
+**Ćwiczenie:** sklasyfikuj wypowiedzi o energii jako twierdzenia fizyczne, metafory psychologiczne, przekonania religijne lub hipotezy kliniczne. Dla twierdzeń empirycznych wskaż sposób ich potencjalnej weryfikacji.
+
+### 1.1.41. Historia medycyny społecznej, rodzinnej i środowiskowej
+
+Rozwój miast i przemysłu uwidocznił zależność między zdrowiem a warunkami mieszkaniowymi, pracą, żywieniem i dostępem do czystej wody. Rudolf Virchow podkreślał społeczne uwarunkowania chorób. Reformy sanitarne obejmowały infrastrukturę, nadzór nad żywnością i działania epidemiologiczne, a nie tylko edukowanie pojedynczych osób.
+
+Medycyna rodzinna rozwijała model ciągłości opieki, uwzględniający historię zdrowia, relacje rodzinne i koordynację konsultacji. Opieka środowiskowa zwraca uwagę na rzeczywiste warunki życia. Osoba może rozumieć zalecenia dotyczące aktywności, lecz nie mieć bezpiecznej przestrzeni do ćwiczeń lub czasu ze względu na obowiązki opiekuńcze.
+
+Deklaracja z Ałma-Aty z 1978 r. podkreślała znaczenie podstawowej opieki zdrowotnej, uczestnictwa społeczności i współpracy międzysektorowej. Karta Ottawska z 1986 r. rozwijała koncepcję promocji zdrowia, wskazując znaczenie polityki publicznej, środowiska i kompetencji osobistych.
+
+```mermaid
+flowchart TD
+ A[Warunki społeczne i środowiskowe] --> B[Dostęp do zasobów]
+ B --> C[Możliwości codziennego działania]
+ C --> D[Ekspozycje i zachowania zdrowotne]
+ D --> E[Zdrowie i funkcjonowanie]
+ E --> F[Potrzeby opieki]
+ F --> G[Interwencje indywidualne i społeczne]
+ G --> B
+```
+
+**Studium przypadku:** rodzina opiekuje się osobą niesamodzielną. Zalecenie odpoczynku dla opiekuna nie będzie wykonalne bez zastępstwa, wsparcia organizacyjnego lub dostępu do usług. Zaproponuj rozwiązania na poziomie osoby, rodziny i lokalnej społeczności.
+
+### 1.1.42. Integracja tradycji i biomedycyny w XXI wieku
+
+Współczesna integracja wymaga wspólnego języka celów, oceny bezpieczeństwa i odpowiedzialności zawodowej. Praktyka tradycyjna może stanowić przedmiot badań, źródło hipotez, element tożsamości kulturowej lub formę wspierania dobrostanu. Te funkcje należy rozróżniać.
+
+Strategie WHO dotyczące medycyny tradycyjnej wskazują na znaczenie badań, bezpieczeństwa, regulacji i odpowiedzialnej integracji. Sam fakt uwzględnienia praktyki w dokumencie strategicznym nie oznacza potwierdzenia jej skuteczności w każdym wskazaniu. Podobnie klasyfikacja lub kodowanie praktyki nie jest równoznaczne z przyznaniem uprawnień zawodowych.
+
+#### Model oceny programu integracyjnego
+
+1. Ustal potrzeby i cele osoby korzystającej z pomocy.
+2. Rozpoznaj sytuacje wymagające konsultacji medycznej.
+3. Określ zakres kwalifikacji wszystkich wykonawców.
+4. Oceń dowody dotyczące konkretnej interwencji i wskazania.
+5. Sprawdź ryzyko interakcji oraz obciążenia organizacyjne.
+6. Uzgodnij mierniki wyniku, termin oceny i warunki zakończenia.
+7. Udokumentuj zgodę oraz komunikację z zespołem.
+
+Program integracyjny nie powinien być katalogiem maksymalnej liczby zabiegów. Nadmierna liczba interwencji utrudnia identyfikację przyczyn poprawy lub szkody, zwiększa koszty i może obciążać pacjenta. Celem jest proporcjonalna pomoc, a nie realizacja wszystkich dostępnych technik.
+
+**Zadanie końcowe etapu:** opracuj porównawczą mapę pięciu tradycji medycznych oraz trzech współczesnych dyscyplin. Dla każdego elementu wskaż pochodzenie, rodzaj źródła, współczesny stan wiedzy, możliwe zastosowanie wspierające i granice kompetencji. Ocenie podlega jakość argumentacji, nie liczba pozytywnych twierdzeń o metodzie.
+
 ## Zestawienie krytyczne
 
 | Zagadnienie | Wiedza potwierdzona | Pytania wymagające badań | Standard bezpieczeństwa |
