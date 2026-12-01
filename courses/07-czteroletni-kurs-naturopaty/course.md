@@ -216,3 +216,6 @@
 
 
 **Audyt 1 grudnia 2026 r. — bezpośrednio na `main`:** stan zaktualizowano według rzeczywistych plików. Rozdziały 1.7, 1.8, 1.9 i 1.10 mają po 50 kolejno numerowanych podrozdziałów. Rozdział 1.10 rozwinięto z 15 do 50 podrozdziałów w siedmiu sekwencyjnych zapisach treści i uzupełniono o aneks z diagramem Mermaid, tabelą, seminariami, odniesieniami naukowymi i dwoma zidentyfikowanymi nagraniami WHO. Kontrola numeracji 1.10: 50 numerów, bez luk i powtórzeń. To kontrola strukturalna, nie certyfikat jakości klinicznej ani potwierdzenie wszystkich linków, ich licencji lub pełnej zgodności z Moodle. Dalsza kolejność: rozwinięcie 1.11 „Medycyna rodzinna i środowiskowa”, następnie 1.12.
+
+
+**Audyt rozdziału 1.11:** [Medycyna rodzinna i środowiskowa](1_11_medycyna_rodzinna_i_srodowiskowa.md) — 50 kolejno numerowanych lekcji, 31072 znaków, trzy diagramy Mermaid. Struktura ukończona; pogłębienie do 80–120 tys. znaków, recenzja kliniczna, weryfikacja multimediów i import Moodle pozostają otwarte. Następny etap: rozbudowa 1.11.
