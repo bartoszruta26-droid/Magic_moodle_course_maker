@@ -63,3 +63,97 @@ Katecheta omawia miłosierdzie, po czym publicznie zawstydza uczestnika za błę
 - Pismo Święte — perykopy wskazane w jednostce 3.
 
 Dalsze jednostki obejmą chrystologię, siedem sakramentów, siedem cnót według Księgi IVa, prawa osobowe i rodowe, katolicką naukę społeczną, trzy tradycje domowe, warsztaty, ocenianie i multimedia. Odniesienia do ksiąg Objawienie zostaną sprawdzone w aktualnych plikach źródłowych; odrębność ich ujęć od oficjalnej doktryny katolickiej będzie zachowana tam, gdzie jest istotna.
+
+## 7. Chrystologia biblijna: od obietnicy do spełnienia
+
+### 7.1. Jedność historii zbawienia
+
+Chrystocentryczne czytanie Biblii nie polega na przypisywaniu każdemu zdaniu Starego Testamentu bezpośredniego znaczenia chrystologicznego. Najpierw ustala się sens tekstu w jego kontekście historycznym i literackim, następnie bada jego miejsce w historii zbawienia, a dopiero później interpretuje jego związki z Nowym Testamentem. W ten sposób zachowuje się zarówno integralność świadectwa Izraela, jak i chrześcijańskie rozumienie spełnienia obietnic.
+
+| Motyw | Tekst starotestamentowy | Tekst nowotestamentowy | Pytanie formacyjne |
+|---|---|---|---|
+| Przymierze | Wj 24,3–8 | Łk 22,19–20 | Jak wierność przymierzu wyraża się w odpowiedzialności? |
+| Wyzwolenie | Wj 12–14 | 1 Kor 5,7–8 | Czym różni się wyzwolenie od dowolności? |
+| Król i pasterz | Ez 34,11–16 | J 10,11–18 | Jak rozpoznać służebny autorytet? |
+| Sługa | Iz 52,13–53,12 | Dz 8,26–40 | Jak interpretować cierpienie bez usprawiedliwiania przemocy? |
+| Nowe serce | Ez 36,25–28 | Rz 8,1–17 | Jak przemiana wewnętrzna wpływa na postępowanie? |
+
+Typologia jest metodą interpretacji teologicznej, a nie dowolnym kojarzeniem symboli. Katecheta powinien wskazać podstawę tekstową związku i odróżnić ją od własnej ilustracji dydaktycznej.
+
+### 7.2. Tytuły chrystologiczne
+
+| Tytuł | Odniesienie | Znaczenie |
+|---|---|---|
+| Słowo | J 1,1–18 | Objawienie Ojca i wcielenie |
+| Syn Boży | Mk 1,1; Rz 1,3–4 | Wyjątkowa relacja z Ojcem |
+| Syn Człowieczy | Mk 10,45; Dn 7,13–14 | Służba, cierpienie i eschatologiczne panowanie |
+| Mesjasz | Mk 8,27–33 | Namaszczenie i spełnienie obietnic |
+| Pan | Flp 2,9–11 | Wyznanie wiary w wywyższonego Chrystusa |
+| Dobry Pasterz | J 10,11–18 | Troska i oddanie życia |
+| Pośrednik | 1 Tm 2,5–6 | Pojednanie człowieka z Bogiem |
+
+Tytułów nie należy interpretować jako zamiennych nazw urzędów administracyjnych. Ich znaczenie wynika z kontekstu biblijnego i teologicznego.
+
+## 8. Chrystologia patrystyczna i dogmatyczna
+
+### 8.1. Rozwój języka teologicznego
+
+Pierwsze wieki chrześcijaństwa przyniosły potrzebę precyzyjnego wyrażenia wiary w Chrystusa wobec konkurencyjnych interpretacji. Sobory nie zastąpiły Ewangelii nowym objawieniem, lecz formułowały normatywne rozstrzygnięcia dotyczące sposobu jej rozumienia.
+
+| Sobór | Rok | Znaczenie chrystologiczne |
+|---|---:|---|
+| Nicejski I | 325 | Współistotność Syna Ojcu |
+| Konstantynopolitański I | 381 | Rozwinięcie wyznania wiary trynitarnej |
+| Efeski | 431 | Jedność osoby Chrystusa; tytuł Bogurodzicy |
+| Chalcedoński | 451 | Jeden Chrystus w dwóch naturach |
+| Konstantynopolitański III | 680–681 | Dwie naturalne wole i działania Chrystusa |
+
+Rozróżnienie osoby i natury pozwala uniknąć zarówno rozdzielenia Chrystusa na dwa podmioty, jak i zatarcia Jego pełnego człowieczeństwa. Nie jest ono schematem psychologicznym ani klasyfikacją ludzkich stanowisk społecznych.
+
+### 8.2. Świadectwa Ojców Kościoła
+
+Ireneusz z Lyonu rozwija temat rekapitulacji: Chrystus odnawia historię człowieka przez swoje posłuszeństwo. Atanazy Aleksandryjski w dziele O wcieleniu rozważa zbawczy sens przyjęcia ludzkiej natury przez Słowo. Grzegorz z Nazjanzu w Liście 101 wiąże pełnię przyjętego człowieczeństwa z pełnią uzdrowienia. Są to trzy uzupełniające się perspektywy: historia, wcielenie i integralność zbawienia.
+
+Zastosowanie dydaktyczne: uczestnik przygotowuje trzy krótkie komentarze do J 1,14, wskazując, które elementy wynikają z tekstu biblijnego, które z interpretacji patrystycznej, a które są jego własnym zastosowaniem.
+
+## 9. Tajemnica paschalna jako oś formacji
+
+Śmierć i zmartwychwstanie Chrystusa stanowią centrum chrześcijańskiego przepowiadania (1 Kor 15,3–8). Katecheza paschalna łączy pamięć o wydarzeniu zbawczym z nadzieją i przemianą życia. Nie należy jednak utożsamiać każdego doświadczenia cierpienia z obowiązkiem jego biernego znoszenia. Ochrona życia, leczenie, pomoc osobom krzywdzonym i naprawa niesprawiedliwości są zgodne z odpowiedzialną formacją chrześcijańską.
+
+```mermaid
+flowchart LR
+ A["Wcielenie"] --> B["Życie i nauczanie"]
+ B --> C["Męka i śmierć"]
+ C --> D["Zmartwychwstanie"]
+ D --> E["Posłanie i świadectwo"]
+ E --> F["Służba i nadzieja"]
+```
+
+## 10. Warsztat interpretacyjny — 75 minut
+
+| Czas | Działanie | Rezultat |
+|---:|---|---|
+| 10 min | Odczytanie Łk 24,13–35 | Rozpoznanie przebiegu narracji |
+| 15 min | Analiza pytań i odpowiedzi uczniów | Rozróżnienie doświadczenia i interpretacji |
+| 15 min | Porównanie z CT 5–9 | Wskazanie związku treści z osobą Chrystusa |
+| 20 min | Projekt krótkiej katechezy | Scenariusz z jednym celem i ćwiczeniem |
+| 15 min | Informacja zwrotna | Korekta nieuzasadnionych twierdzeń |
+
+### Pytania kontrolne
+
+1. Dlaczego chrystocentryzm nie jest przeciwieństwem teocentryzmu trynitarnego?
+2. Jak odróżnić typologię od swobodnej analogii?
+3. Co oznacza współistotność Syna Ojcu?
+4. Dlaczego pełne człowieczeństwo Chrystusa ma znaczenie dla formacji moralnej?
+5. Jak nauczać o krzyżu bez usprawiedliwiania krzywdzenia?
+6. Jakie kryteria pozwalają odróżnić świadectwo katechety od kultu jego osoby?
+
+### Źródła do dalszej konkordancji
+
+- KKK 422–682, szczególnie 456–483 i 571–658.
+- Ireneusz z Lyonu, Adversus haereses, III, 18–23.
+- Atanazy Aleksandryjski, De incarnatione Verbi.
+- Grzegorz z Nazjanzu, Epistula 101.
+- Dokumenty soborów Nicejskiego I, Efeskiego, Chalcedońskiego i Konstantynopolitańskiego III.
+
+W tym przebiegu nie przeprowadzono bezpośredniej kontroli wydań krytycznych tekstów patrystycznych. Odniesienia pozostają do weryfikacji przed zamknięciem lekcji.
