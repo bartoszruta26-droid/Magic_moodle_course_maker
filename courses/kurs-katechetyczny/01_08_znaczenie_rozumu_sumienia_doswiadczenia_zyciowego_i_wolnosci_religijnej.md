@@ -271,6 +271,11 @@ W tradycji prawa naturalnego człowiek jest istotą rozumną i moralnie odpowied
 
 ### 20. Spór sumienia i zasada szacunku dla osoby
 
+#### Materiał do analizy
+
+[Bishop Barron on Civil Discourse (USCCB, 2024)](https://www.youtube.com/watch?v=_0ZflY7WMQ8) — język angielski. Porównaj publiczny wymiar wolności religijnej z zasadą szacunku dla rozmówcy. Metadane i opis odnaleziono 1.12.2026; pełne odsłuchanie i recenzja pozostają do wykonania.
+
+
 **Warsztat interpretacji i zastosowania:** Spór sumienia może dotyczyć zarówno oceny czynu, jak i obowiązku udziału w działaniu innej osoby. Nie należy utożsamiać odmowy współudziału z prawem do narzucania własnej decyzji wszystkim zainteresowanym. W przykładzie pracownik odmawia wykonania zadania, które uważa za moralnie niedopuszczalne. Analiza obejmuje charakter zadania, zakres obowiązków, możliwość zastępstwa, konsekwencje dla innych oraz właściwe przepisy. Wniosek teologiczny nie zastępuje rozstrzygnięcia prawnego. Katecheta pomaga nazwać konflikt, ale nie obiecuje zwolnienia z obowiązku na podstawie samego powołania się na sumienie.
 
 
