@@ -119,6 +119,43 @@ Historia medycyny jest historią poszukiwania pomocy człowiekowi cierpiącemu, 
 
 **Bezpieczeństwo i etyka.** Pacjent otrzymuje jasne wyjaśnienie poziomu pewności naukowej, potencjalnych kosztów, ryzyka interakcji preparatów i prawa do przerwania procedury. Nie wolno obiecywać wyleczenia, sugerować odstawienia leków ani opóźniać pomocy przy bólu w klatce piersiowej, duszności, nagłych niedowładach, silnym odwodnieniu czy zaburzeniach świadomości. Osobną kategorią pozostają praktyki duchowe, wykonywane dobrowolnie i bez pozorowania zabiegów medycznych.
 
+## Rozszerzenie historyczne — etap I
+
+### 1.1.11. Krytyka źródeł historycznomedycznych
+
+Historyk odróżnia datę powstania rękopisu od daty zachowanej kopii oraz datę opisanej praktyki od daty jej udokumentowania. Receptura zapisana w kompendium nie dowodzi, że była powszechnie stosowana. Szczątki kostne ujawniają niektóre urazy i choroby, lecz nie pozwalają odtworzyć pełnej chorobowości populacji. Wygojone złamanie może świadczyć o przeżyciu i opiece, ale nie identyfikuje zastosowanej terapii.
+
+### 1.1.12. Mezopotamia i Egipt
+
+Mezopotamskie tabliczki klinowe dokumentują współistnienie obserwacji objawów, receptur i rytuałów. Egipski papirus Edwina Smitha zawiera uporządkowane opisy urazów, natomiast papirus Ebersa obejmuje szeroki zbiór receptur. Warto porównać strukturę dawnych opisów z dzisiejszą dokumentacją, unikając przypisywania starożytnym autorom współczesnych rozpoznań.
+
+### 1.1.13. Anatomia i fizjologia jako nauki eksperymentalne
+
+Vesalius w 1543 r. opublikował De humani corporis fabrica, korygując część twierdzeń anatomicznych opartych na autorytecie Galena. Harvey w 1628 r. przedstawił argumentację dotyczącą krążenia krwi, a obserwacje naczyń włosowatych Malpighiego uzupełniły model. Rozwój mikroskopii umożliwił przejście od anatomii makroskopowej do histologii i patologii komórkowej. Claude Bernard rozwinął pojęcie środowiska wewnętrznego, a Walter Cannon pojęcie homeostazy. Homeostaza nie jest odpowiednikiem starożytnej teorii humorów: jej mechanizmy można mierzyć i testować.
+
+### 1.1.14. Higiena jako przełom systemowy
+
+Semmelweis w 1847 r. wprowadził dezynfekcję rąk w klinice położniczej. Snow w 1854 r. analizował zależność między zachorowaniami na cholerę a źródłami wody. Pasteur, Koch i Lister przyczynili się do rozwoju mikrobiologii oraz antyseptyki. Nightingale rozwijała statystyczną ocenę opieki i warunków sanitarnych. Wspólnym elementem tych przemian było przejście od intuicji do obserwowalnych wyników i zmian organizacyjnych.
+
+| Przełom | Znaczenie dla współczesnego gabinetu |
+|---|---|
+| Higiena rąk | Ograniczanie transmisji drobnoustrojów |
+| Epidemiologia | Ocena źródeł narażenia i czynników ryzyka |
+| Antyseptyka | Bezpieczne postępowanie z tkankami |
+| Statystyka opieki | Monitorowanie zdarzeń niepożądanych |
+
+### 1.1.15. Europejskie korzenie naturopatii
+
+Priessnitz rozwijał wodolecznictwo w Gräfenbergu, Kneipp łączył zabiegi wodne z ruchem, żywieniem i uporządkowaniem życia. Ruchy te powstawały w warunkach industrializacji oraz ograniczonej skuteczności części ówczesnych terapii. Benedict Lust uczestniczył w instytucjonalizacji naturopatii w Ameryce Północnej na początku XX wieku. Historyczny witalizm należy odróżniać od mierzalnych procesów regeneracji komórkowej. Zabiegi termiczne wymagają współczesnej oceny przeciwwskazań, szczególnie w chorobach układu krążenia.
+
+### 1.1.16. Polska tradycja profilaktyki i rehabilitacji
+
+Wojciech Oczko opisywał wody lecznicze w XVI wieku. Józef Dietl rozwijał balneologię i uzdrowiska, Henryk Jordan organizował aktywność ruchową dzieci i młodzieży. Wiktor Dega i Marian Weiss współtworzyli polską szkołę rehabilitacji, akcentującą powszechność, wczesność, kompleksowość i ciągłość. Współczesna klasyfikacja ICF rozszerza ocenę o aktywność, uczestnictwo i środowisko.
+
+### 1.1.17. Warsztat chronologiczny
+
+Uczestnik przygotowuje oś czasu obejmującą rozwój anatomii, higieny, farmakologii, rehabilitacji i metodologii badań. Dla każdego wydarzenia wskazuje źródło pierwotne, kontekst społeczny, znaczenie dla praktyki oraz ograniczenia interpretacji. Ocenia oddzielnie znaczenie historyczne i skuteczność kliniczną.
+
 ## Zestawienie krytyczne
 
 | Zagadnienie | Wiedza potwierdzona | Pytania wymagające badań | Standard bezpieczeństwa |
