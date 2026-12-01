@@ -837,3 +837,22 @@ Uczestnik rozpoznaje omawiane przez autora kompetencje, przedmiot rozmowy i gran
 [Oficjalna instrukcja osadzania YouTube](https://help.youtube.com/support/youtube/bin/answer.py?answer=57788&topic=16647) opisuje tryb zwiększonej prywatności, ograniczenia osadzania, napisy oraz wymagania dotyczące nagłówka HTTP Referer. W kursie należy zachować odsyłacz do oryginału jako alternatywę dla odtwarzacza. Tryb zwiększonej prywatności nie oznacza całkowitego braku przetwarzania danych. Dla uczestników bez dostępu do filmu przygotować równoważne zadanie oparte na tekście źródłowym.
 
 Stan biblioteki: cztery odsyłacze; w tym przebiegu potwierdzono metadane dwóch nowych pozycji. Przepowiadanie i materiały w innych językach pozostają do uzupełnienia.
+
+### 50.17. Biblioteka polskojęzyczna — wiara, rozum i odpowiedzialność moralna
+
+| Nagranie | Autor, wydawca, data | Zastosowanie |
+|---|---|---|
+| [Czy można wykazać istnienie Boga?](https://www.youtube.com/watch?v=GdH3dIVi9Zk) | Waldemar Rakocy CM, Przepełnieni Jezusem, 30.09.2025 | Dialog wiary i rozumu, ewangelizacja osób poszukujących |
+| [Zło w świecie, część 1](https://www.youtube.com/watch?v=8dZVxM1HoVA) | Waldemar Rakocy CM, Przepełnieni Jezusem, 20.04.2021 | Formacja sumienia i problem zła |
+
+Metadane sprawdzono 1.12.2026 w publicznych wynikach indeksowania YouTube. Obie pozycje należą do jednego cyklu, dlatego zwiększają liczbę nagrań, lecz nie liczbę niezależnych tradycji dydaktycznych. Tytuł cyklu używa pojęcia mistagogii w szerokim sensie wprowadzania w tajemnice wiary; uczestnik powinien porównać je z węższym liturgicznym znaczeniem KKK 1075. Nie przeprowadzono pełnego odsłuchu.
+
+#### Karta E — argumentacja i rozum
+
+Uczestnik rozróżnia przesłankę, wniosek, świadectwo osobiste i interpretację teologiczną. Wybiera fragment nagrania, zapisuje znacznik czasu i odtwarza argument własnymi słowami. Następnie wskazuje pytania, które może zadać osoba niewierząca, i przygotowuje życzliwą odpowiedź. Nie ocenia się uczestników według deklarowanego światopoglądu. W obrządku Tomaszowym ćwiczenie akcentuje dociekliwość i rozum; w Pawłowym zrozumiałość przekazu, a w obrządku Marii Magdaleny uważne słuchanie.
+
+#### Karta F — odpowiedzialność moralna
+
+Uczestnik wybiera fragment dotyczący problemu zła i oddziela twierdzenia teologiczne od opisu zdarzeń oraz oceny moralnej. Zestawia je z rozróżnieniami Księgi XCIX dotyczącymi emocji, czynów, szkody i odpowiedzialności. Nie interpretuje choroby, niepełnosprawności ani doświadczenia przemocy jako dowodu winy osoby cierpiącej. Opracowuje plan wsparcia fikcyjnej osoby, uwzględniając ochronę zdrowia, bezpieczeństwa i godności.
+
+Stan biblioteki: sześć odsyłaczy. Kolejne materiały powinny uzupełnić przepowiadanie i różnorodność językową. Pełny audyt wszystkich sześciu nagrań pozostaje otwarty.
