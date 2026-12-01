@@ -1282,3 +1282,55 @@ Jak chronić autonomię osoby o innych przekonaniach?
 ### Bezpieczeństwo
 
 Nie przypisuj choroby winie moralnej ani przyczynom nadprzyrodzonym jako rozpoznaniu klinicznemu.
+
+## 1.11.49. Warsztat integracyjny
+
+### Podstawy
+
+Złożony przypadek wymaga priorytetyzacji bezpieczeństwa, potrzeb i zasobów.
+
+### Interpretacja
+
+Oddziel dane, hipotezy i decyzje specjalistów.
+
+### Studium przypadku
+
+Senior z upadkami mieszka z przeciążonym opiekunem; opracuj plan skierowań i zmian otoczenia.
+
+### Warsztat
+
+W grupie przygotuj ekomapę, SBAR i trzy wskaźniki rezultatu.
+
+### Pytanie kontrolne
+
+Które działanie ma pierwszeństwo i dlaczego?
+
+### Bezpieczeństwo
+
+Oceń czerwone flagi przed proponowaniem metod komplementarnych.
+
+## 1.11.50. Egzamin i ocena kompetencji
+
+### Podstawy
+
+Ocena obejmuje wiedzę, komunikację, dokumentację i bezpieczeństwo.
+
+### Interpretacja
+
+Stosuj rubrykę z kryteriami obserwowalnymi; błąd krytyczny wymaga poprawy niezależnie od punktacji.
+
+### Studium przypadku
+
+Kursant proponuje odstawienie leku bez konsultacji; rozpoznaj błąd i przeprowadź ponowną ocenę.
+
+### Warsztat
+
+Przygotuj stację symulacyjną z fikcyjnym pacjentem.
+
+### Pytanie kontrolne
+
+Jak udokumentować osiągnięcie efektu uczenia się?
+
+### Bezpieczeństwo
+
+Zaliczenie kursu nie zastępuje wymaganych prawem kwalifikacji.
