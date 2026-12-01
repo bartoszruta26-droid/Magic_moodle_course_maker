@@ -843,6 +843,86 @@ Uczestnik wielokrotnie sprawdza poprawność tej samej modlitwy, obawiając się
 32. Czy sprawiedliwy podział obowiązków oznacza identyczne obciążenie? — Nie; uwzględnia możliwości, potrzeby i odpowiedzialność uczestników.
 
 
+### 49.16. Formacja do wolności i odpowiedzialności
+
+Wolność religijna jest warunkiem odpowiedzialnego przyjęcia nauczania, a nie zwolnieniem z obowiązku rozważania konsekwencji własnych decyzji. Sobór Watykański II w Dignitatis humanae, nr 2, wiąże wolność religijną z godnością osoby i ochroną przed przymusem. KKK 1730–1742 omawia wolność oraz odpowiedzialność moralną. W katechezie należy rozróżniać zdolność do wyboru, zakres wiedzy o skutkach, dobrowolność oraz rzeczywistą możliwość działania. Osoba pozostająca pod presją może wymagać ochrony i wsparcia, a nie dodatkowego obciążenia moralnego.
+
+| Obszar | Pytanie wychowawcze | Praktyka |
+|---|---|---|
+| Wiedza | Czy rozumiem przedmiot decyzji? | Lektura i wyjaśnienie pojęć |
+| Dobrowolność | Czy mogę wyrazić odmowę? | Rozmowa bez groźby sankcji |
+| Odpowiedzialność | Jakie skutki przewiduję? | Porównanie alternatyw |
+| Kompetencje | Czy mogę wykonać zadanie bezpiecznie? | Konsultacja i podział ról |
+| Korekta | Co zmienię po rozpoznaniu błędu? | Sprostowanie i naprawa |
+
+Wychowawca powinien odróżniać zaproszenie do praktyki religijnej od wymuszania deklaracji. Uczestnik może wykazać znajomość treści katechezy bez ujawniania osobistych przekonań. W przypadku dziecka należy uwzględniać odpowiedzialność rodziców i rozwijającą się zdolność dziecka do wyrażania własnego zdania.
+
+### 49.17. Formacja do prawdy, piękna i sprawiedliwości
+
+Prawda w nauczaniu wymaga zgodności twierdzeń ze źródłami oraz gotowości do korekty. Piękno obejmuje harmonijne przedstawienie treści, troskę o język, przestrzeń i relacje, lecz nie może zastępować rzetelnej argumentacji. Sprawiedliwość wymaga poszanowania praw, rozpoznania należnego dobra i odpowiedzialności za skutki działania. Pokój i miłość nadają tym wymiarom orientację ku dobru osoby.
+
+```mermaid
+flowchart TB
+ P["Prawda — rzetelność"] --> I["Integralna formacja"]
+ B["Piękno — harmonia"] --> I
+ S["Sprawiedliwość — należne dobro"] --> I
+ I --> M["Miłość — troska o osobę"]
+ I --> K["Pokój — bezpieczne relacje"]
+ classDef a fill:#e6edf9,stroke:#42669c,color:#182d4e
+ classDef b fill:#f4e7d2,stroke:#a57a3b,color:#49331a
+ classDef c fill:#e0eee4,stroke:#467c56,color:#203e29
+ class P,B,S a
+ class I b
+ class M,K c
+```
+
+*Rycina 6. Integralna formacja w spektrum prawdy, piękna i sprawiedliwości — synteza dydaktyczna.*
+
+Przykład zastosowania: grupa przygotowuje wystawę poświęconą historii rodziny. Prawda wymaga sprawdzenia dat i dokumentów, piękno czytelnej kompozycji, sprawiedliwość uwzględnienia różnych członków rodziny i ich praw do prywatności. Miłość pozwala uszanować trudne doświadczenia, a pokój sprzyja rozmowie bez poniżania. Nie należy publikować danych osób żyjących bez odpowiedniej podstawy i zgody tam, gdzie jest wymagana.
+
+### 49.18. Dostępność i projektowanie uniwersalne katechezy
+
+Uczestnicy mogą różnić się zdolnością czytania, słyszenia, widzenia, koncentracji, poruszania się i komunikowania. Dostosowanie formy nie oznacza obniżenia godności ani automatycznego uproszczenia całej treści. Prowadzący powinien przygotować alternatywne sposoby odbioru i przedstawiania wiedzy.
+
+| Bariera | Dostosowanie | Kontrola jakości |
+|---|---|---|
+| Trudność wzrokowa | Tekst alternatywny, kontrast, skalowalne SVG | Informacja dostępna bez koloru |
+| Trudność słuchowa | Transkrypcja i napisy | Zgodność napisów z nagraniem |
+| Trudność poznawcza | Krótkie instrukcje i przykłady | Sprawdzenie rozumienia |
+| Ograniczona mobilność | Dostępna przestrzeń lub udział zdalny | Samodzielny dostęp |
+| Zmęczenie | Przerwy i elastyczny czas | Możliwość powrotu do zadania |
+
+Diagramy powinny mieć odpowiednik tekstowy. Symbolika barw może wspierać zapamiętywanie, ale nie może stanowić jedynego sposobu rozróżniania cnót. W kursie internetowym należy zapewnić czytelne nagłówki, logiczną kolejność treści i możliwość korzystania z klawiatury. Wersje multimedialne nie powinny wymagać ujawniania danych zdrowotnych uczestnika.
+
+### 49.19. Scenariusz zajęć podsumowujących
+
+Czas: 90 minut. Cel: uczestnik wyjaśnia relację wiary, nadziei i miłości z siedmioma cnotami Księgi IVa, analizuje przykład moralny i proponuje odpowiedzialne działanie. Materiały: macierz cnót, fragment 1 Kor 13, karta pracy, fikcyjny opis sytuacji.
+
+| Minuty | Przebieg | Efekt |
+|---|---|---|
+| 0–10 | Przypomnienie pojęć | Rozróżnienie cnót, darów i charyzmatów |
+| 10–25 | Lektura biblijna | Rozpoznanie kontekstu |
+| 25–45 | Analiza przypadku | Ustalenie faktów i dobra |
+| 45–65 | Opracowanie rozwiązania | Plan działania |
+| 65–80 | Wzajemna informacja zwrotna | Korekta argumentacji |
+| 80–90 | Podsumowanie | Indywidualny wniosek |
+
+Przypadek: wspólnota dysponuje ograniczonym budżetem i otrzymuje kilka próśb o pomoc. Uczestnicy ustalają kryteria pierwszeństwa, sposób weryfikacji potrzeb, zasady poufności i sposób rozliczenia. Rozpoznają konflikt między szybkością działania a rzetelnością kontroli. Pobożność wspiera służenie, umiarkowanie gospodarowanie, męstwo podejmowanie trudnych decyzji, sprawiedliwość przejrzyste kryteria, skrupulatność dokumentację, roztropność ocenę ryzyka, a nadzieja poszukiwanie dalszych możliwości wsparcia.
+
+### 49.20. Pytania podsumowujące
+
+33. Dlaczego wolność jest istotna dla formacji? — Umożliwia odpowiedzialne i dobrowolne przyjęcie dobra.
+34. Czy estetyka dowodzi prawdziwości twierdzenia? — Nie; piękno przekazu wspiera nauczanie, ale nie zastępuje uzasadnienia.
+35. Jak zapewnić dostępność diagramu? — Przez etykiety, kontrast, opis alternatywny i odpowiednik tekstowy.
+36. Jak rozstrzygać konflikt między szybkością pomocy a kontrolą? — Proporcjonalnie do ryzyka, potrzeb i dostępnych informacji.
+37. Czy ocena kursowa jest oceną łaski? — Nie; dotyczy efektów dydaktycznych.
+38. Dlaczego należy rozróżniać cnoty, dary i charyzmaty? — Mają odmienne znaczenie i funkcje w formacji.
+39. Jak chronić prywatność podczas warsztatu? — Stosować fikcyjne przypadki i ograniczać zbieranie danych.
+40. Co świadczy o gotowości do korekty? — Rozpoznanie błędu, sprostowanie i odpowiedzialna zmiana działania.
+
+Źródła: KKK 1730–1742; Dignitatis humanae, 2; Księga IVa, kan. 34–43, 82–86; Księga Ia, kan. 1a–11a. Odniesienia wymagają końcowej kontroli redakcyjnej.
+
+
 ## 50. Stan redakcyjny
 
 Przekroczono minimalny próg objętości. Dodano formację w cyklu życia, przygotowanie sakramentalne, kartę pracy i kryteria oceny. Rozwinięto egzegezę i nauczanie społeczne; pozostaje dalsze pogłębienie, selekcja multimediów, sprawdzenie bibliografii oraz test eksportu grafik do Moodle.
