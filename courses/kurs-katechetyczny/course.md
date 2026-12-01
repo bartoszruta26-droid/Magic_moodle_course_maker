@@ -5908,3 +5908,13 @@ Zachowaj dotychczasowe opracowania przekrojowe oraz korektę tomu VII dotycząc�
 - Każdy merytoryczny diagram przedstawiony na czacie podczas opracowywania kursu należy również zapisać w repozytorium jako plik SVG w `assets/` lub jako diagram Mermaid w pliku Markdown (ewentualnie osobny plik `.mmd`) i osadzić w odpowiedniej jednostce lekcji. Przed zakończeniem przebiegu sprawdzić zapis i odsyłacze; zachować warianty kolorystyczne i rozmiarowe przy ponownym użyciu.
 
 - Diagramy Mermaid zapisuj wyłącznie w blokach otwieranych potrójnym backtickiem z identyfikatorem `mermaid` i zamykanych potrójnym backtickiem. Unikaj ogrodzeń tyldowych ze względu na zgodność importerów. Kontroluj zachowanie identyfikatora języka podczas eksportu do Moodle i witryn; sam poprawny Markdown nie gwarantuje renderowania.
+
+### Obowiązkowy audyt redundancji tekstowej
+
+W czwartym przebiegu każdej lekcji należy:
+- wykrywać identyczne i zbliżone akapity, zdania, tabele, przykłady, definicje i ćwiczenia wewnątrz podpunktu, między podpunktami lekcji oraz między lekcjami, rozdziałami i tomami kursu;
+- sprawdzać redundancję znaczeniową, także przy parafrazach i zmianie kolejności zdań; porównywać z aktualnymi materiałami repozytorium, a nie wyłącznie ze spisem treści;
+- stosować normalizację tekstu i porównania dokładne oraz podobieństwo leksykalne lub semantyczne, jeśli narzędzia są dostępne; wyniki automatyczne poddawać ocenie merytorycznej;
+- pozostawiać celowe powtórzenia dydaktyczne (syntezy, pytania kontrolne, cytaty źródłowe, nauczanie spiralne, niezbędne definicje i macierze) wyłącznie wtedy, gdy mają uzasadnioną funkcję; odróżniać je od sztucznego zwiększania objętości;
+- w razie zbędnej redundancji scalać treść, wskazywać miejsce podstawowego omówienia za pomocą poprawnego odsyłacza i rozwijać nowy kontekst, zamiast usuwać unikalne informacje;
+- raportować zakres porównania, wykryte powtórzenia, decyzje redakcyjne, zachowane powtórzenia celowe oraz ograniczenia audytu. Nie deklarować kontroli całego kursu, jeśli sprawdzono tylko wybrane pliki. Docelowa objętość dotyczy wartościowej treści po redakcji, nie powielonych fragmentów.
