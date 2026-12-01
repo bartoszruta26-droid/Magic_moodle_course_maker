@@ -14,7 +14,6 @@ Po ukończeniu uczący się potrafi: 1) odróżnić argument filozoficzny, ustal
 
 **Pogłębienie analityczne:** Rozumowanie wymaga odróżnienia przesłanki od wniosku. W zadaniu o odpowiedzialności moralnej uczestnik wskazuje fakt, normę i związek między nimi; ocenia również, czy brakujące informacje zmieniają wniosek.
 
-
 Rozum w antropologii filozoficznej pozwala człowiekowi rozpoznawać związki, formułować sądy i poddawać je krytyce. W katechezie nie chodzi o porzucenie argumentacji na rzecz autorytetu, lecz o właściwe rozpoznanie, co jest twierdzeniem historycznym, interpretacją, normą, a co aktem wiary. KKK 31–35 opisuje drogi poznania Boga, nie przedstawiając ich jako wyników eksperymentu laboratoryjnego. Zdolność do rozumowania nie jest miarą godności osoby; osoby o ograniczonym dostępie do języka i edukacji mają równą wartość.
 
 **Praktyczne zastosowanie:** Uczestnik ma porównać dwa zdania: «istnieje dokument określający katechezę» oraz «jego przesłanie jest dla mnie przekonujące». Pierwsze podlega sprawdzeniu bibliograficznemu, drugie ujawnia postawę osobistą. Katecheta nie stosuje jednego kryterium wobec obu.
@@ -25,18 +24,13 @@ Rozum w antropologii filozoficznej pozwala człowiekowi rozpoznawać związki, f
 
 **Pogłębienie analityczne:** Metoda eksperymentalna bada obserwowalne zależności, natomiast argument metafizyczny dotyczy innych pytań. Rozróżnienie nie zwalnia twierdzeń empirycznych formułowanych w kontekście religijnym z obowiązku sprawdzania.
 
-
 Encyklika *Fides et ratio* wskazuje na dialog wiary i rozumu. Metoda filozoficzna pyta o podstawy rozumowania, teologia interpretuje Objawienie w ramach tradycji, a nauki empiryczne badają obserwowalne zjawiska. Narzędzia tych dyscyplin współpracują, ale nie są wymienne. Nie można z przeżycia duchowego wyprowadzać medycznej skuteczności terapii, podobnie jak z wyniku pomiaru fizjologicznego bezpośrednio wnioskować o ważności sakramentu.
 
 **Praktyczne zastosowanie:** Zespół analizuje twierdzenie o wpływie modlitwy na zdrowie. Rozdziela osobiste świadectwo, pytanie o sens religijny i hipotezę o mierzalnym skutku. Dla tej ostatniej wymienia kontrolę czynników zakłócających, zgodę uczestnika i kryterium wyniku.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 3. Granice dowodu i uczciwość epistemiczna
 
 **Pogłębienie analityczne:** Świadectwo osobiste może uzasadniać zaufanie rozmówcy, ale nie jest automatycznie dowodem uniwersalnym. Uczestnik powinien umieć wskazać alternatywne wyjaśnienia doświadczenia.
-
-
 
 #### Tabela. Typy twierdzeń
 
@@ -47,8 +41,6 @@ Encyklika *Fides et ratio* wskazuje na dialog wiary i rozumu. Metoda filozoficzn
 | Hipoteza o zdrowiu | Badanie naukowe | Metodologia i wyniki |
 | Świadectwo | Relacja osoby | Zakres i ograniczenia |
 | Teza filozoficzna | Argument | Poprawność wnioskowania |
-
-
 
 #### Diagram 2. Klasyfikacja źródeł
 
@@ -66,23 +58,17 @@ flowchart LR
 
 Opis alternatywny: diagram przedstawia kolejność czynności wymienionych w nazwach węzłów i wymaga zachowania możliwości ponownej analizy przy nowych faktach.
 
-
 W katechezie występują różne rodzaje uzasadnień: odwołanie do tekstu biblijnego, autorytetu doktrynalnego, argumentu filozoficznego, historii, badań społecznych oraz indywidualnego doświadczenia. Słowo «dowód» nie oznacza tego samego w każdym z tych porządków. Rzetelna formacja uczy adekwatności metody do pytania oraz nazywania niepewności bez wstydu. Brak pewności nie musi oznaczać utraty zaufania; bywa punktem wyjścia dla dalszej lektury.
 
 **Praktyczne zastosowanie:** Każda grupa otrzymuje pięć twierdzeń i wskazuje dla każdego odpowiedni sposób weryfikacji. Nie można powoływać się na fotografię jako rozstrzygnięcie o łasce ani traktować przekonania jednostki jako normy prawa kanonicznego.
-
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ### 4. Sumienie jako sąd rozumu praktycznego
 
 **Pogłębienie analityczne:** Sąd sumienia dotyczy konkretnego działania. KKK 1778 pozwala odróżnić go od ogólnego poczucia winy; w analizie przypadku należy ustalić przedmiot czynu i okoliczności.
 
-
 ![Sąd sumienia — Sumienie stosuje normę do konkretnego czynu; emocja może dostarczyć informacji, lecz nie zastępuje osądu.](assets/01_08_4_schemat.svg)
 
 *Interpretacja ilustracji:* Sumienie stosuje normę do konkretnego czynu; emocja może dostarczyć informacji, lecz nie zastępuje osądu.
-
-
 
 #### Tabela. Sąd sumienia
 
@@ -94,42 +80,31 @@ W katechezie występują różne rodzaje uzasadnień: odwołanie do tekstu bibli
 | Norma | Co jest moralnie istotne? | Wyrwanie z kontekstu |
 | Działanie | Co należy zrobić dalej? | Nieproporcjonalność |
 
-
-
 #### Materiał do analizy
 
 [Do You Listen to Your Conscience?](https://www.youtube.com/watch?v=xpPg07-W58g) — Bishop Robert Barron. 02:29–05:21: odróżnij sąd moralny od odczucia; porównaj z KKK 1778.
 
 Status: tytuł, adres i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełnego nagrania nie obejrzano. Materiał obcojęzyczny; dostępność polskich napisów do sprawdzenia.
 
-
 KKK 1776–1802 przedstawia sumienie jako wewnętrzny sąd moralny, poprzez który człowiek rozpoznaje jakość konkretnego działania. W analizie sumienia należy rozróżnić normę moralną, wiedzę o faktach, intencję i ocenę sytuacji. Samo silne uczucie winy nie przesądza, że zaszło moralnie złe działanie, a poczucie spokoju nie jest niezawodnym potwierdzeniem słuszności decyzji. Formacja sumienia wymaga pracy nad przesłankami, nie tylko nad nastrojem.
 
 **Praktyczne zastosowanie:** Przeanalizuj przypadek osoby, która obwinia się za zdarzenie całkowicie niezależne od swojej woli. Ustal fakty, zakres wpływu, możliwość naprawy oraz sposób wsparcia. Katecheta nie diagnozuje zaburzeń psychicznych.
-
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ### 5. Prawość sumienia i możliwość błędu
 
 **Pogłębienie analityczne:** Błąd sumienia i odpowiedzialność za błąd to odrębne kwestie. KKK 1790–1793 rozróżnia obowiązek postępowania zgodnie z pewnym sądem sumienia i problem zawinionej niewiedzy.
 
-
 KKK 1786–1794 omawia rozeznanie wątpliwe oraz sąd błędny. Człowiek może postępować w przekonaniu o słuszności i jednocześnie mylić się co do faktów albo obowiązków. Dlatego edukacja obejmuje rozwój poznawczy, sprawdzanie informacji i gotowość do korekty. Wychowawca powinien odróżniać błąd interpretacyjny od świadomej manipulacji, a przypisywanie złej intencji traktować jako wniosek wymagający solidnych podstaw.
 
 **Praktyczne zastosowanie:** W symulacji uczestnik otrzymuje niepełne dane o konflikcie rodzinnym. Najpierw zapisuje sąd, następnie otrzymuje nowe fakty i aktualizuje decyzję. Oceniana jest poprawność rozumowania, nie upór.
-
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ### 6. Formowanie sumienia przez słowo, dialog i praktykę
 
 **Pogłębienie analityczne:** Formacja sumienia wymaga praktyki rozważania decyzji, a nie tylko zapamiętywania zakazów. Uczestnik porównuje dwie możliwe decyzje i wskazuje dobro chronione przez każdą z nich.
 
-
 KKK 1783–1785 łączy wychowanie sumienia z nauką, modlitwą, radą innych osób i wytrwałą korektą. Należy jednak odróżnić pomoc w ocenie od odbierania sprawczości. Dobry mentor przedstawia racje, pyta o rozumienie i wspiera samodzielny wybór, bez wykorzystywania zależności emocjonalnej lub religijnej. Uczenie się odpowiedzialności dokonuje się również przez praktyczne działanie i analizę jego skutków.
 
 **Praktyczne zastosowanie:** Uczestnicy przygotowują kartę refleksji: fakty, wartości, osoby dotknięte decyzją, dostępne warianty i konsekwencje. Wybór osobisty pozostaje po stronie zainteresowanego.
-
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ### 7. Skrupulatność a nadmierne poczucie winy
 
@@ -137,15 +112,11 @@ Skrupulatność w sensie rzetelnej troski może pomagać w uczciwej ocenie czyn�
 
 **Praktyczne zastosowanie:** Scenariusz: uczestnik wielokrotnie żąda identycznego zapewnienia, że nie popełnił grzechu. Prowadzący nie wprowadza kolejnych prób uspokajających w nieskończoność; proponuje stabilny plan kontaktu i możliwość profesjonalnej pomocy.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 8. Wolność sumienia a przymus
 
 ![Wolność religijna — Wolność od przymusu umożliwia osobisty akt wiary; nie przesądza o prawdziwości przekonań.](assets/01_08_8_schemat.svg)
 
 *Interpretacja ilustracji:* Wolność od przymusu umożliwia osobisty akt wiary; nie przesądza o prawdziwości przekonań.
-
-
 
 #### Tabela. Rozróżnienie wolności
 
@@ -156,20 +127,15 @@ Skrupulatność w sensie rzetelnej troski może pomagać w uczciwej ocenie czyn�
 | Wolność wypowiedzi | Możliwość przedstawiania przekonań | Prawa do przemocy słownej |
 | Dobrowolność udziału | Realna alternatywa i informacja | Braku asymetrii w relacji |
 
-
-
 #### Materiał do analizy
 
 [How to Defend Religious Freedom](https://www.youtube.com/watch?v=yR6mxnlKm30) — Bishop Robert Barron. 12:32–19:33: rozróżnij wolność sumienia, religii i wypowiedzi.
 
 Status: tytuł, adres i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełnego nagrania nie obejrzano. Materiał obcojęzyczny; dostępność polskich napisów do sprawdzenia.
 
-
 Deklaracja soborowa *Dignitatis humanae* 2 określa wolność religijną jako wolność od przymusu ze strony osób i zbiorowości, w granicach sprawiedliwego porządku publicznego. Wolność ta nie oznacza, że wszystkie twierdzenia religijne są uznane przez Kościół za teologicznie równoważne; dotyczy godności osoby i ochrony jej działania w sferze przekonań. Trzeba odróżniać nauczanie własnego stanowiska od wymuszania jego przyjęcia.
 
 **Praktyczne zastosowanie:** Nauczyciel prowadzi lekcję o katolickiej Eucharystii w grupie osób różnych wyznań. Może wyjaśnić naukę Kościoła, lecz nie wymagać od każdego jej wyznawania jako warunku zaliczenia wiadomości.
-
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ### 9. Wolność religijna w kontekście historycznym Soboru
 
@@ -177,10 +143,7 @@ Deklaracja soborowa *Dignitatis humanae* 2 określa wolność religijną jako wo
 
 **Praktyczne zastosowanie:** Zadanie: porównaj tekst soborowy z opracowaniem Międzynarodowej Komisji Teologicznej. Wskaż przedmiot każdej wypowiedzi, czas jej powstania i zmianę kontekstu społecznego.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 10. Autonomia uczestnika i warunki dobrowolności
-
 
 #### Diagram 3. Dobrowolna katecheza
 
@@ -193,22 +156,15 @@ flowchart TD
   E --> F[Ocena kompetencji bez oceniania wiary]
 ```
 
-Opis alternatywny: diagram przedstawia kolejność czynności wymienionych w nazwach węzłów i wymaga zachowania możliwości ponownej analizy przy nowych faktach.
-
-
-
 #### Studium 2. Wymóg publicznego wyznania
 
 **Stan faktyczny.** Prowadzący żąda od wszystkich świadectwa osobistego pod groźbą niezaliczenia. Należy wycofać warunek, zapewnić neutralny sposób realizacji celu i przywrócić reguły dobrowolności.
 
 **Pytania prowadzącego:** jakiego rodzaju twierdzenia występują w opisie; które źródło może rozstrzygnąć kwestię doktrynalną, a które wymaga specjalistycznej oceny; jak chronić osobę o słabszej pozycji; jakie są dwie proporcjonalne reakcje? **Wytwór pracy:** karta analizy obejmująca fakty, cel uczestnika, konflikty dóbr, normę i jej ograniczenia, decyzję oraz plan sprawdzenia jej skutków. **Kryteria:** rzetelność źródłowa, logika, bezpieczeństwo i dobrowolność.
 
-
 Dobrowolność wymaga nie tylko formalnej możliwości odmowy, lecz także informacji o konsekwencjach, braku groźby oraz realnej alternatywy. W relacjach nierównych — nauczyciel–uczeń, duchowny–wierny, opiekun–podopieczny — pozorna zgoda może być wynikiem zależności. Katecheta powinien przewidywać sposoby niepublicznej odmowy, alternatywne zadania i poufne zgłaszanie uwag. Szczególnej ochrony wymagają dzieci i osoby zależne.
 
 **Praktyczne zastosowanie:** Uczestnik otrzymuje dwa warianty aktywności: osobistą modlitwę dobrowolną albo neutralną analizę tekstu. Obie drogi pozwalają zrealizować ustalone cele poznawcze.
-
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ### 11. Doświadczenie życiowe jako punkt wyjścia
 
@@ -216,23 +172,15 @@ Doświadczenie uczestnika może pomóc dobrać język i pytania, ale nie powinno
 
 **Praktyczne zastosowanie:** Wychowawca proponuje fikcyjną historię solidarności sąsiedzkiej. Uczestnicy analizują dylemat i dopiero potem łączą go z odpowiednimi tekstami chrześcijańskiej nauki społecznej.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 12. Doświadczenie a pamięć autobiograficzna
-
 
 #### Studium 11. Rozbieżne wspomnienia świadków
 
 **Stan faktyczny.** Dwie osoby inaczej opisują wydarzenie. Zespół oddziela zdarzenie, pamięć, interpretację i domysł; nie tworzy arbitralnej «prawdy» przez głosowanie.
 
-**Pytania prowadzącego:** jakiego rodzaju twierdzenia występują w opisie; które źródło może rozstrzygnąć kwestię doktrynalną, a które wymaga specjalistycznej oceny; jak chronić osobę o słabszej pozycji; jakie są dwie proporcjonalne reakcje? **Wytwór pracy:** karta analizy obejmująca fakty, cel uczestnika, konflikty dóbr, normę i jej ograniczenia, decyzję oraz plan sprawdzenia jej skutków. **Kryteria:** rzetelność źródłowa, logika, bezpieczeństwo i dobrowolność.
-
-
 Wspomnienia ulegają rekonstrukcji; późniejsze interpretacje i sugestie mogą wpływać na to, co człowiek opowiada. Nie należy traktować pojedynczego świadectwa jako pełnego obrazu przeszłości ani nakłaniać do odtwarzania rzekomo zapomnianych zdarzeń metodami sugestywnymi. Katecheza może być przestrzenią narracji, ale nie zastępuje postępowania dowodowego, psychoterapii ani specjalistycznego wsparcia.
 
 **Praktyczne zastosowanie:** Jeżeli dwie osoby inaczej pamiętają to samo wydarzenie, prowadzący oddziela to, co pewne, od interpretacji i nie narzuca «jedynej ukrytej przyczyny».
-
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ### 13. Dojrzałość moralna a etap rozwoju człowieka
 
@@ -240,26 +188,17 @@ Rozwój poznawczy i społeczny wpływa na język, którym opisuje się normy mor
 
 **Praktyczne zastosowanie:** Dla młodszych dzieci wybierz zadanie rozpoznania sprawiedliwego podziału, a dla dorosłych analizę konfliktu dóbr. W obu przypadkach zachowaj tę samą zasadę godności każdej osoby.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 14. Emocje i ich rola w rozeznawaniu
-
 
 #### Studium 6. Osoba w żałobie
 
 **Stan faktyczny.** Uczestnik po stracie bliskiego pyta o cierpienie i odmawia wspólnej modlitwy. Prowadzący proponuje spokojną rozmowę lub lekturę, a w razie silnego kryzysu wskazuje pomoc specjalistyczną.
 
-**Pytania prowadzącego:** jakiego rodzaju twierdzenia występują w opisie; które źródło może rozstrzygnąć kwestię doktrynalną, a które wymaga specjalistycznej oceny; jak chronić osobę o słabszej pozycji; jakie są dwie proporcjonalne reakcje? **Wytwór pracy:** karta analizy obejmująca fakty, cel uczestnika, konflikty dóbr, normę i jej ograniczenia, decyzję oraz plan sprawdzenia jej skutków. **Kryteria:** rzetelność źródłowa, logika, bezpieczeństwo i dobrowolność.
-
-
 Emocje sygnalizują znaczenie wydarzenia i mogą pomagać w rozpoznawaniu potrzeb, ale nie są niezawodnym sądem moralnym. Lęk może ostrzegać przed niebezpieczeństwem lub wynikać z wcześniejszych doświadczeń. Entuzjazm może wspierać podjęcie działania, a zarazem zwiększać skłonność do pośpiechu. Rozsądny proces łączy opis emocji, kontrolę faktów, konsultację i przewidywanie skutków.
 
 **Praktyczne zastosowanie:** Uczestnik opisuje decyzję podjętą pod wpływem gniewu. Grupa nie ocenia go jako osoby, lecz wskazuje, co można było sprawdzić, zanim podjęto działanie.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 15. Osobista narracja wiary i jej granice
-
 
 #### Diagram 4. Analiza świadectwa
 
@@ -273,46 +212,29 @@ flowchart TD
   E --> G[Granice wniosków]
 ```
 
-Opis alternatywny: diagram przedstawia kolejność czynności wymienionych w nazwach węzłów i wymaga zachowania możliwości ponownej analizy przy nowych faktach.
-
-
 Świadectwo może opowiadać o sensie, jaki człowiek przypisuje wydarzeniom, modlitwie czy sakramentowi. Jednocześnie opowieść nie ustanawia powszechnego obowiązku ani pewności co do przeżyć innych osób. Osoba niewierząca, wątpiąca albo należąca do innej religii może uczestniczyć w analizie takiego świadectwa bez włączania go do własnej autobiografii.
 
 **Praktyczne zastosowanie:** W grupie porównuje się świadectwo uczestnika z fragmentem dokumentu kościelnego. Zadaniem jest wskazanie zdań osobistych, interpretacyjnych i doktrynalnych.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 16. Prawa rodziców i rozwijająca się autonomia dziecka
-
 
 #### Studium 3. Rodzina żąda tajnej kontroli dziecka
 
 **Stan faktyczny.** Rodzic prosi o raportowanie prywatnych deklaracji religijnych dziecka. Katecheta wyjaśnia zakres komunikacji i ogranicza raport do dozwolonych informacji o nauce, respektując ochronę dziecka.
 
-**Pytania prowadzącego:** jakiego rodzaju twierdzenia występują w opisie; które źródło może rozstrzygnąć kwestię doktrynalną, a które wymaga specjalistycznej oceny; jak chronić osobę o słabszej pozycji; jakie są dwie proporcjonalne reakcje? **Wytwór pracy:** karta analizy obejmująca fakty, cel uczestnika, konflikty dóbr, normę i jej ograniczenia, decyzję oraz plan sprawdzenia jej skutków. **Kryteria:** rzetelność źródłowa, logika, bezpieczeństwo i dobrowolność.
-
-
 Rodzice ponoszą odpowiedzialność wychowawczą, a dziecko rozwija zdolność do uczestnictwa w decyzjach odpowiednio do wieku i dojrzałości. Formacja religijna powinna łączyć szacunek dla rodziny z ochroną dobra dziecka; w sytuacji przemocy pierwszeństwo ma bezpieczeństwo. Katecheta nie może korzystać z autorytetu rodziców jako podstawy do ignorowania obawy dziecka lub ujawnionego zagrożenia.
 
 **Praktyczne zastosowanie:** Na spotkaniu dziecko zgłasza, że obawia się kary za pytania. Prowadzący nie obiecuje bezwzględnej tajemnicy, lecz wyjaśnia bezpieczną ścieżkę pomocy i odpowiedzialność osób dorosłych.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 17. Wolność w przestrzeni szkolnej i pozaszkolnej
-
 
 #### Studium 7. Nacisk instytucjonalny na deklaracje
 
 **Stan faktyczny.** Koordynator domaga się listy «nawróconych». Zespół wybiera wskaźniki procesu edukacyjnego i wyjaśnia, dlaczego nie wolno zamieniać wewnętrznego wyboru człowieka w rezultat sprawozdawczy.
 
-**Pytania prowadzącego:** jakiego rodzaju twierdzenia występują w opisie; które źródło może rozstrzygnąć kwestię doktrynalną, a które wymaga specjalistycznej oceny; jak chronić osobę o słabszej pozycji; jakie są dwie proporcjonalne reakcje? **Wytwór pracy:** karta analizy obejmująca fakty, cel uczestnika, konflikty dóbr, normę i jej ograniczenia, decyzję oraz plan sprawdzenia jej skutków. **Kryteria:** rzetelność źródłowa, logika, bezpieczeństwo i dobrowolność.
-
-
 Edukacja wyznaniowa i zajęcia o religii w środowisku pluralistycznym mogą różnić się celami i zasadami organizacji. Dlatego prowadzący powinien znać podstawę prawną i statutową konkretnego programu, zakres zgód oraz reguły oceniania. Wspólną zasadą dydaktyczną pozostaje odróżnienie wiedzy o nauczaniu danej tradycji od wymagania osobistego aktu wiary.
 
 **Praktyczne zastosowanie:** Projekt obejmuje rubrykę oceny: znajomość treści, interpretacja źródła, zdolność argumentacji i szacunek w dyskusji. Nie zawiera oceny praktyk prywatnych.
-
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ### 18. Ekumenizm i granice uczciwego porównania
 
@@ -320,15 +242,11 @@ Przy porównywaniu tradycji chrześcijańskich należy przytoczyć ich autentycz
 
 **Praktyczne zastosowanie:** Uczniowie przedstawiają rozbieżności w rozumieniu sakramentu, używając dwóch źródeł pierwotnych. Nie wolno budować odpowiedzi na stereotypach o innych wyznaniach.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 19. Prawo naturalne, godność i wolność wyboru
 
 W tradycji prawa naturalnego człowiek jest istotą rozumną i moralnie odpowiedzialną. Normy etyczne podejmują problem dobra osoby oraz wspólnoty, a konkretna ocena musi respektować fakty i granice praw. Nie należy utożsamiać autorskiej hierarchii symbolicznej ze skutkiem prawnym w porządku państwowym lub kanonicznym bez odpowiedniej podstawy prawnej.
 
 **Praktyczne zastosowanie:** Przedstawiony model rodowy porównaj z prawami indywidualnymi i obowiązkiem ochrony słabszych. Rozpoznaj część symboliczną, etyczną i prawną.
-
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ### 20. Spór sumienia i zasada szacunku dla osoby
 
@@ -336,10 +254,7 @@ W sporze moralnym prowadzący może wyjaśnić normatywne stanowisko Kościoła,
 
 **Praktyczne zastosowanie:** Dwie osoby inaczej oceniają moralny dylemat. Każda ma wskazać przesłanki i możliwe szkody. Prowadzący ocenia argumentację, nie etykietuje uczestników.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 21. Sumienie a decyzje kliniczne
-
 
 #### Tabela. Nauczanie a opieka specjalistyczna
 
@@ -351,28 +266,19 @@ W sporze moralnym prowadzący może wyjaśnić normatywne stanowisko Kościoła,
 | Zagrożenie dziecka | Uruchomienie procedury ochronnej | Właściwe służby i instytucje |
 | Kwestia prawna | Informacja ogólna | Prawnik lub uprawniony organ |
 
-
-
 #### Studium 4. Konflikt sumienia w pracy zawodowej
 
 **Stan faktyczny.** Pracownik staje przed poleceniem naruszającym dobro drugiej osoby. Analiza oddziela obowiązki zawodowe, normy prawne, ocenę moralną i możliwe legalne ścieżki sprzeciwu. Katecheta nie udziela kategorycznej porady prawnej.
 
-**Pytania prowadzącego:** jakiego rodzaju twierdzenia występują w opisie; które źródło może rozstrzygnąć kwestię doktrynalną, a które wymaga specjalistycznej oceny; jak chronić osobę o słabszej pozycji; jakie są dwie proporcjonalne reakcje? **Wytwór pracy:** karta analizy obejmująca fakty, cel uczestnika, konflikty dóbr, normę i jej ograniczenia, decyzję oraz plan sprawdzenia jej skutków. **Kryteria:** rzetelność źródłowa, logika, bezpieczeństwo i dobrowolność.
-
-
 W sprawach zdrowotnych przekonania duchowe i religijne mogą wpływać na rozumienie troski o siebie, ale decyzje medyczne wymagają informacji o ryzyku, korzyściach i możliwościach leczenia. Katecheta nie zastępuje lekarza, nie interpretuje objawów jako pewnego znaku nadprzyrodzonego i nie zachęca do rezygnacji z leczenia. W sytuacji nagłej konieczna jest niezwłoczna pomoc medyczna.
 
 **Praktyczne zastosowanie:** Osoba pyta, czy zamiast leczenia wystarczy modlitwa. Prowadzący uznaje znaczenie praktyki religijnej i wyraźnie wskazuje, że potrzebna jest odpowiednia konsultacja medyczna.
-
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ### 22. Rozum i sumienie wobec dezinformacji
 
 ![Ocena informacji — Ocena wiarygodności wymaga dotarcia do źródła, nie tylko powtórzenia popularnego przekazu.](assets/01_08_22_schemat.svg)
 
 *Interpretacja ilustracji:* Ocena wiarygodności wymaga dotarcia do źródła, nie tylko powtórzenia popularnego przekazu.
-
-
 
 #### Tabela. Weryfikacja dokumentu
 
@@ -384,55 +290,35 @@ W sprawach zdrowotnych przekonania duchowe i religijne mogą wpływać na rozumi
 | Kontekst | Czytaj akapit przed i po | Notatka |
 | Status | Odróżnij dogmat, prawo, interpretację | Klasyfikacja |
 
-
-
 #### Studium 12. Film wyrwany z kontekstu
 
 **Stan faktyczny.** Fragment nagrania przypisuje papieżowi zdanie o sumieniu. Uczestnicy sprawdzają pierwotne przemówienie i odróżniają rzeczywistą wypowiedź od podpisu dodanego przez osobę trzecią.
-
-**Pytania prowadzącego:** jakiego rodzaju twierdzenia występują w opisie; które źródło może rozstrzygnąć kwestię doktrynalną, a które wymaga specjalistycznej oceny; jak chronić osobę o słabszej pozycji; jakie są dwie proporcjonalne reakcje? **Wytwór pracy:** karta analizy obejmująca fakty, cel uczestnika, konflikty dóbr, normę i jej ograniczenia, decyzję oraz plan sprawdzenia jej skutków. **Kryteria:** rzetelność źródłowa, logika, bezpieczeństwo i dobrowolność.
-
 
 W środowisku cyfrowym przekaz religijny może być zniekształcany przez wyrwane cytaty, obrazy generowane komputerowo albo fałszywe przypisania autorstwa. Zanim katecheta powtórzy sensacyjny materiał, sprawdza jego źródło, datę, wersję językową i zgodność z pełnym dokumentem. Zachęcanie do weryfikacji umacnia odpowiedzialność sumienia i ogranicza ryzyko niezamierzonego szerzenia nieprawdy.
 
 **Praktyczne zastosowanie:** Uczniowie otrzymują fikcyjny post z przypisanym papieżowi cytatem. Sprawdzają archiwum dokumentów i opisują metodę weryfikacji bez konieczności publicznego udostępniania posta.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 23. Wolność religijna osób zależnych i zagrożonych przemocą
-
 
 #### Studium 10. Ujawnienie przemocy
 
 **Stan faktyczny.** Uczestnik mówi o zagrożeniu w domu. Katecheta respektuje granice kompetencji i uruchamia procedury ochrony; nie rozwiązuje sprawy poprzez nakaz przebaczenia i pojednania.
 
-**Pytania prowadzącego:** jakiego rodzaju twierdzenia występują w opisie; które źródło może rozstrzygnąć kwestię doktrynalną, a które wymaga specjalistycznej oceny; jak chronić osobę o słabszej pozycji; jakie są dwie proporcjonalne reakcje? **Wytwór pracy:** karta analizy obejmująca fakty, cel uczestnika, konflikty dóbr, normę i jej ograniczenia, decyzję oraz plan sprawdzenia jej skutków. **Kryteria:** rzetelność źródłowa, logika, bezpieczeństwo i dobrowolność.
-
-
 Osoba zależna od rodziny, opiekuna, instytucji lub pracodawcy może mieć ograniczoną zdolność swobodnego wyrażania przekonań. W pracy katechetycznej nie wystarczy zapewnienie, że udział jest dobrowolny. Potrzebne są niezależne kanały zgłoszenia sprzeciwu, zasady poufności i możliwość uzyskania pomocy bez represji. Pojednanie duchowe nie jest nakazem powrotu do środowiska krzywdzącego.
 
 **Praktyczne zastosowanie:** Symulacja: uczestnik przyznaje, że grozi mu kara za odmowę udziału. Prowadzący ustala bezpieczeństwo, informuje o właściwych procedurach, nie podejmuje mediacji z osobą krzywdzącą bez oceny ryzyka.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 24. Wątpliwość, pytanie i odpowiedzialny dialog
-
 
 #### Studium 1. Uczeń kwestionuje interpretację Pisma
 
 **Stan faktyczny.** Nauczyciel cytuje fragment bez kontekstu, a uczeń przedstawia inne odczytanie. Rozwiązanie obejmuje lekturę całej perykopy i rozróżnienie literalnego tekstu od interpretacji. Pytanie ucznia nie obniża oceny.
 
-**Pytania prowadzącego:** jakiego rodzaju twierdzenia występują w opisie; które źródło może rozstrzygnąć kwestię doktrynalną, a które wymaga specjalistycznej oceny; jak chronić osobę o słabszej pozycji; jakie są dwie proporcjonalne reakcje? **Wytwór pracy:** karta analizy obejmująca fakty, cel uczestnika, konflikty dóbr, normę i jej ograniczenia, decyzję oraz plan sprawdzenia jej skutków. **Kryteria:** rzetelność źródłowa, logika, bezpieczeństwo i dobrowolność.
-
-
 Pytanie jest narzędziem uczenia się, a nie automatycznym znakiem niewierności. Wątpliwości mogą dotyczyć rozumienia słowa, historii dokumentu, wiarygodności świadka lub osobistej interpretacji. Dobra odpowiedź najpierw ustala zakres pytania, następnie wskazuje odpowiednie źródło i dopuszcza czas na namysł. Czasem rzetelne «nie wiem, sprawdzę» jest lepsze niż autorytatywna pomyłka.
 
 **Praktyczne zastosowanie:** Prowadzący zbiera anonimowe pytania, grupuje je według rodzaju i przygotowuje zestaw źródeł. W odpowiedzi wyraźnie oznacza zakres swojej kompetencji.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 25. Autorski Kodeks Kościoła Domowego wobec nauczania katolickiego
-
 
 #### Tabela. Porządek katolicki a autorski
 
@@ -442,23 +328,15 @@ Pytanie jest narzędziem uczenia się, a nie automatycznym znakiem niewierności
 | Święcenia | KKK 1536–1600; KPK | Kapłaństwo z Bożego nadania | Brak automatycznej tożsamości formalnej |
 | Wolność religijna | Dignitatis humanae | Wewnętrzne postulaty wspólnoty | Bezpieczeństwo osoby |
 
-
-
 #### Studium 8. Spór o autorski kodeks
 
 **Stan faktyczny.** Uczestnik przywołuje autorski kodeks jako wiążący dla wszystkich katolików. Zadanie polega na ustaleniu autora, adresatów i statusu tekstu oraz porównaniu go z dokumentami Kościoła.
-
-**Pytania prowadzącego:** jakiego rodzaju twierdzenia występują w opisie; które źródło może rozstrzygnąć kwestię doktrynalną, a które wymaga specjalistycznej oceny; jak chronić osobę o słabszej pozycji; jakie są dwie proporcjonalne reakcje? **Wytwór pracy:** karta analizy obejmująca fakty, cel uczestnika, konflikty dóbr, normę i jej ograniczenia, decyzję oraz plan sprawdzenia jej skutków. **Kryteria:** rzetelność źródłowa, logika, bezpieczeństwo i dobrowolność.
-
 
 W kursie występują obok siebie teksty oficjalnej tradycji katolickiej i autorski Kodeks Kościoła Domowego i Królestwa Niebieskiego. Rozum i sumienie wymagają jawnego oznaczenia źródła: kto je przyjął, jaką ma rangę w danej wspólnocie oraz jakie skutki mu przypisuje. Osobiste przekonanie o powołaniu lub natchnieniu może być przedmiotem opisu religijnego; nie należy przedstawiać go jako automatycznego potwierdzenia formalnego urzędu lub władzy państwowej.
 
 **Praktyczne zastosowanie:** Ćwiczenie polega na przygotowaniu zestawienia: nauczanie KKK, postanowienie prawa kanonicznego, zapis kodeksu autorskiego, hipoteza badawcza. Każdą pozycję należy poprawnie opisać.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 26. Wolność od stygmatyzacji i dostępność
-
 
 #### Tabela. Dostępność katechezy
 
@@ -470,23 +348,15 @@ W kursie występują obok siebie teksty oficjalnej tradycji katolickiej i autors
 | Niepewność religijna | Neutralne zadanie poznawcze | Brak presji |
 | Ograniczenia mobilności | Udział zdalny | Dostępność techniczna |
 
-
-
 #### Studium 9. Osoba z ograniczoną możliwością komunikacji
 
 **Stan faktyczny.** Uczestnik korzysta z komunikacji wspomagającej. Prowadzący daje czas na odpowiedź i ocenia jej sens, nie tempo wypowiedzi.
-
-**Pytania prowadzącego:** jakiego rodzaju twierdzenia występują w opisie; które źródło może rozstrzygnąć kwestię doktrynalną, a które wymaga specjalistycznej oceny; jak chronić osobę o słabszej pozycji; jakie są dwie proporcjonalne reakcje? **Wytwór pracy:** karta analizy obejmująca fakty, cel uczestnika, konflikty dóbr, normę i jej ograniczenia, decyzję oraz plan sprawdzenia jej skutków. **Kryteria:** rzetelność źródłowa, logika, bezpieczeństwo i dobrowolność.
-
 
 Osoby z niepełnosprawnościami, odmiennym stylem komunikacji, trudnościami poznawczymi lub historią wykluczenia mogą potrzebować innego tempa, tekstu łatwego do czytania, tłumacza lub alternatywnego sposobu odpowiedzi. Adaptacja dydaktyczna nie może oznaczać uprzedniego założenia braku zdolności rozumowania moralnego. Osobista godność jest niezależna od wyniku testu.
 
 **Praktyczne zastosowanie:** Zaplanować wersję zajęć z napisami do filmu, tekstem alternatywnym do diagramu i prawem do zadania pytania w formie pisemnej.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 27. Metody wspierania rozumowania moralnego
-
 
 #### Tabela. Metody dydaktyczne
 
@@ -498,15 +368,11 @@ Osoby z niepełnosprawnościami, odmiennym stylem komunikacji, trudnościami poz
 | Praca ze źródłami | Krytyka tekstu | KKK i deklaracja soborowa |
 | Refleksja indywidualna | Świadome przeniesienie wiedzy | Karta decyzji |
 
-
 Warto stosować analizę dylematu, mapę argumentów, dialog sokratejski i refleksję po działaniu. Każda metoda wymaga jasnego celu i odróżnienia faktów od wartościowań. Konstrukcja argumentu obejmuje przesłanki, związek między nimi a konkluzją oraz możliwe zastrzeżenia. Przy trudnych tematach należy unikać sytuacji, w której uczący się musi ujawnić prywatne doświadczenia.
 
 **Praktyczne zastosowanie:** Uczestnik przedstawia mapę argumentów, w której węzły oznaczają tezy, podstawy źródłowe i kontrargumenty. Grupa ocenia logikę, a nie wyznanie autora.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 28. Praktyczne rozeznanie i proporcjonalność działania
-
 
 #### Diagram 1. Rozeznanie
 
@@ -522,10 +388,6 @@ flowchart TD
   F --> H[Refleksja po działaniu]
 ```
 
-Opis alternatywny: diagram przedstawia kolejność czynności wymienionych w nazwach węzłów i wymaga zachowania możliwości ponownej analizy przy nowych faktach.
-
-
-
 #### Diagram 5. Proces decyzji
 
 ```mermaid
@@ -538,33 +400,21 @@ flowchart TD
   F --> G[Proporcjonalne działanie]
 ```
 
-Opis alternatywny: diagram przedstawia kolejność czynności wymienionych w nazwach węzłów i wymaga zachowania możliwości ponownej analizy przy nowych faktach.
-
-
 W obliczu konfliktu dóbr potrzebne jest rozpoznanie rzeczywistej sytuacji, osób dotkniętych decyzją, dostępnych środków, możliwych szkód i ograniczeń prawnych. Działanie proporcjonalne wybiera środki adekwatne do celu, nie stosując przemocy ani manipulacji. Wątpliwości dotyczące kompetencji specjalistycznych wymagają konsultacji, a nie rozszerzania władzy katechety.
 
 **Praktyczne zastosowanie:** Przykład: organizacja pomocy rodzinie w kryzysie. Zespół ma oddzielić potrzeby materialne, bezpieczeństwo dzieci i preferencje religijne oraz zaplanować pomoc niezależnie od uczestnictwa w praktykach.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 29. Znaczenie doświadczenia w katechezie sakramentalnej
-
 
 #### Studium 5. Świadectwo o uzdrowieniu
 
 **Stan faktyczny.** Osoba chce opublikować opowieść jako naukowy dowód działania modlitwy. Grupa uznaje jej osobisty sens, ale wskazuje brak badań kontrolowanych i potrzebę nieodradzania leczenia.
 
-**Pytania prowadzącego:** jakiego rodzaju twierdzenia występują w opisie; które źródło może rozstrzygnąć kwestię doktrynalną, a które wymaga specjalistycznej oceny; jak chronić osobę o słabszej pozycji; jakie są dwie proporcjonalne reakcje? **Wytwór pracy:** karta analizy obejmująca fakty, cel uczestnika, konflikty dóbr, normę i jej ograniczenia, decyzję oraz plan sprawdzenia jej skutków. **Kryteria:** rzetelność źródłowa, logika, bezpieczeństwo i dobrowolność.
-
-
 Historia życia pomaga zrozumieć, dlaczego symbole wody, chleba, oleju, przebaczenia i przymierza są dla osoby zrozumiałe lub trudne. Nie oznacza to, że indywidualna interpretacja dowolnie zmienia doktrynę sakramentu. Katecheta objaśnia znaczenie symbolu, jego kontekst liturgiczny i właściwe źródła, a rozmówcy pozostawia przestrzeń do pytań.
 
 **Praktyczne zastosowanie:** Uczestnicy analizują symbol wody w opowiadaniu biblijnym i w obrzędzie chrztu. Osobno zapisują warstwę fizyczną, symboliczną i doktrynalną.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 30. Ocena uczenia się bez kontroli przekonań
-
 
 #### Tabela. Kryteria oceniania
 
@@ -576,15 +426,11 @@ Historia życia pomaga zrozumieć, dlaczego symbole wody, chleba, oleju, przebac
 | Bezpieczeństwo | Ryzyko | Częściowe rozpoznanie | Właściwa procedura |
 | Metoda | Nieadekwatna | Częściowa | Dopasowana do celu |
 
-
 Ocena kompetencji obejmuje poprawność pojęć, zdolność pracy ze źródłami, rozumowanie, uzasadnienie decyzji oraz umiejętność prowadzenia bezpiecznej rozmowy. Nie obejmuje ustalania wartości człowieka, natężenia łaski lub stanu jego sumienia przez egzaminatora. Nawet przy ocenie praktycznych postaw potrzebne są obserwowalne wskaźniki i poszanowanie prywatności.
 
 **Praktyczne zastosowanie:** Rubryka: 0–2 za trafne źródło, 0–2 za analizę przesłanek, 0–2 za poprawne rozróżnienie pojęć, 0–2 za ochronę granic, 0–2 za możliwe zastosowanie. Wynik nie wymaga ujawnienia praktyk religijnych.
 
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
-
 ### 31. Synteza: rozum, sumienie, doświadczenie i wolność
-
 
 #### Tabela. Cztery wymiary
 
@@ -595,12 +441,9 @@ Ocena kompetencji obejmuje poprawność pojęć, zdolność pracy ze źródłami
 | Doświadczenie | Ukazuje kontekst osoby | Uogólnienie świadectwa | Porównanie różnych historii |
 | Wolność | Chroni godną odpowiedź | Zgoda pod przymusem | Dobrowolna alternatywa |
 
-
 Cztery wymiary wspólnie tworzą ramę odpowiedzialnej katechezy. Rozum bada znaczenia i argumenty, sumienie odnosi je do decyzji moralnej, doświadczenie wskazuje ludzką sytuację, a wolność chroni uczciwą odpowiedź. Brak któregoś wymiaru grozi redukcją katechezy do wykładu bez życia, presji religijnej, dowolności interpretacyjnej lub subiektywizmu bez dialogu ze źródłami.
 
 **Praktyczne zastosowanie:** Przedstaw mini-lekcję na jeden temat sakramentalny i wykaż, w którym miejscu uwzględniasz każdy z czterech wymiarów.
-
-**Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ## Warsztaty zbiorcze
 
