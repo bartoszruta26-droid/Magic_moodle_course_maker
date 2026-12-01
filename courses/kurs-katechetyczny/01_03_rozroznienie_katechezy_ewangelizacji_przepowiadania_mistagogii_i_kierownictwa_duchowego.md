@@ -282,3 +282,82 @@ Zaplanuj 60 minut: 10 minut dialogu, 15 minut pracy z tekstem biblijnym, 15 minu
 - [KKK, obowiązki członków rodziny, 2221–2231](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html).
 
 Status: pierwszy przebieg merytoryczny nadal trwa. Macierz sakramentalna i warsztaty stanowią opracowanie dydaktyczne. Weryfikacja szczegółowych norm poszczególnych sakramentów oraz źródeł Księgi Ia i XIII pozostaje do rozwinięcia.
+
+## 31. Kapłaństwo z Bożego nadania w Księdze XIII
+
+### 31.1. Źródło i charakter posługi
+
+Kan. 712 Księgi XIII określa sakrament kapłaństwa jako dar Boga udzielany przez Ducha Świętego poprzez natchnienie osoby powołanej. Kan. 713 rozróżnia ten dar od obrzędów przygotowawczych oraz późniejszego publicznego potwierdzenia powołania. W tym ujęciu święcenia nie udzielają sakramentu kapłaństwa. Kan. 714 §1 przedstawia konsekrację biskupa tytularnego jako działanie Ducha Świętego niewymagające nałożenia rąk innego biskupa. Paragraf 7 opisuje powszechny wymiar misji duchowej, zarazem odróżniając ją od automatycznej jurysdykcji nad diecezjami i wiernymi.
+
+W nauczaniu porównawczym należy zachować rzeczywistą różnicę względem KKK 1536, 1573 oraz KPK 1008–1009, które określają święcenia jako sakrament. Nie należy przypisywać jednemu źródłu twierdzeń drugiego. Sam kan. 669 Księgi XIII wyklucza automatyczne nabycie uprawnień w Kościele katolickim.
+
+### 31.2. Konsekwencje dla katechezy
+
+| Zagadnienie | Podstawa w Księdze XIII | Zadanie formacyjne |
+|---|---|---|
+| Boże nadanie | 712 | Rozpoznawanie służebnego charakteru powołania |
+| Natchnienie | 672, 712 | Rozeznawanie owoców, odpowiedzialność za prawdę |
+| Święcenia | 713 | Rozróżnienie obrzędu i daru w ujęciu księgi |
+| Biskup tytularny | 714 §1 i §7 | Rozróżnienie misji duchowej i jurysdykcji |
+| Kompetencje | 669, 715 | Określenie właściwego porządku normatywnego |
+| Posługi wspólnotowe | 682 | Rozróżnienie katechezy, lektury, śpiewu i szafarstwa |
+
+Prowadzący nie ocenia autentyczności powołania na podstawie pojedynczej deklaracji, emocji lub osiągnięcia wieku. Kan. 672 wskazuje owoce życia, pokorę, mądrość, służbę i miłość jako kryteria rozeznawania, bez znoszenia odpowiedzialności i sprawdzania prawdy.
+
+## 32. Triarchia Domowa i współodpowiedzialność za formację
+
+Księga V, kan. 290–291, 304 i 309, opisuje udział Głowy Rodu, Małżonki i Potomka w życiu duchowym domu. Księga Va doprecyzowuje charakter kolegialnej służby: wspólną modlitwę, świadectwo, formację, wzajemne wysłuchanie i troskę. Nie należy utożsamiać wspólnej modlitwy z automatycznym otrzymaniem sakramentu kapłaństwa. Księga Va wprost wyklucza zawłaszczenie sumienia innych osób oraz przemoc, poniżanie i manipulację.
+
+| Obszar | Ojciec | Matka | Potomstwo |
+|---|---|---|---|
+| Ewangelizacja | Świadectwo życia | Świadectwo życia | Dobrowolne dzielenie się doświadczeniem |
+| Katecheza | Przygotowanie i współprowadzenie | Przygotowanie i współprowadzenie | Pytania, ćwiczenia, udział odpowiedni do wieku |
+| Głoszenie słowa w domu | Lektura i rozważanie | Lektura i rozważanie | Lektura i refleksja stosownie do dojrzałości |
+| Mistagogia | Rozmowa o znaczeniu celebracji | Rozmowa o znaczeniu celebracji | Wyrażanie własnych pytań |
+| Towarzyszenie | Wysłuchanie bez przymusu | Wysłuchanie bez przymusu | Prawo do prywatności i odpowiedniej pomocy |
+
+Tabela jest propozycją dydaktyczną, nie katalogiem wyłącznych uprawnień. Domowe rozważanie Pisma nie jest automatycznie homilią liturgiczną. Współodpowiedzialność nie oznacza przenoszenia obowiązków dorosłych na dziecko.
+
+## 33. Rozeznawanie natchnienia i granice autorytetu
+
+Natchnienie w perspektywie duchowej należy odróżnić od wiedzy empirycznej, interpretacji tekstu i decyzji organizacyjnej. Wypowiedź o osobistym doświadczeniu nie dowodzi sama przez się faktu zewnętrznego ani obowiązku posłuszeństwa innych osób. Roztropność i Skrupulatność wspierają sprawdzanie twierdzeń, a Sprawiedliwość chroni prawa rozmówcy. Kan. 672 Księgi XIII pozwala powiązać te zasady z rozeznawaniem owoców.
+
+```mermaid
+flowchart TD
+ A["Doświadczenie lub przekonanie o natchnieniu"] --> B["Rozróżnienie treści duchowej i twierdzeń o faktach"]
+ B --> C["Analiza źródeł i owoców"]
+ C --> D["Ocena praw i kompetencji"]
+ D --> E{"Czy działanie jest uzasadnione i bezpieczne?"}
+ E -->|Tak| F["Dobrowolne odpowiedzialne działanie"]
+ E -->|Nie lub niepewność| G["Wstrzymanie decyzji i konsultacja"]
+ F --> H["Refleksja nad skutkami"]
+ G --> C
+```
+
+Nie jest to test nadprzyrodzonego pochodzenia doświadczenia. Procedura służy ograniczeniu błędów interpretacyjnych i ochronie uczestników.
+
+## 34. Warsztat: odpowiedzialność za słowo
+
+Grupa analizuje trzy wypowiedzi: wyjaśnienie tekstu biblijnego, osobiste świadectwo oraz polecenie organizacyjne. Dla każdej wskazuje źródło, adresata, zakres odpowiedzialności i możliwość zakwestionowania. Następnie uczestnicy przekształcają niejasne polecenie w dobrowolną propozycję formacyjną. Kryteria oceny: prawdziwość, jasność, poszanowanie godności, rozróżnienie kompetencji i brak presji.
+
+## 35. Studium przypadku: powołanie i przygotowanie
+
+Uczestnik deklaruje powołanie do posługi kapłańskiej. Katecheta wyjaśnia ujęcie kan. 712–715 Księgi XIII, proponuje formację teologiczną, moralną i pastoralną oraz rozróżnia deklarację powołania od potwierdzenia uprawnień w konkretnym porządku kościelnym. Nie wystawia dokumentu potwierdzającego urząd, którego nie jest uprawniony nadawać. Rozmowa pozostaje dobrowolna.
+
+## 36. Pytania kontrolne
+
+19. Jak Księga XIII rozróżnia sakrament kapłaństwa i obrzędy święceń?
+20. Czym różni się powszechna misja duchowa od jurysdykcji?
+21. Jakie kryteria rozeznawania wymienia kan. 672?
+22. Jakie posługi wspólnotowe wskazuje kan. 682?
+23. Dlaczego współodpowiedzialność Triarchii nie oznacza zawłaszczenia sumienia?
+24. Jak odróżnić świadectwo, nauczanie i polecenie organizacyjne?
+
+## 37. Konkordancja źródeł repozytorium
+
+Odczytano aktualne pliki gałęzi main w niniejszym przebiegu:
+- [Księga V](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/05_ksiega_V_prawo_sakramentalne.md), kan. 290–291, 304, 309.
+- [Księga Va](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md), preambuła 4–7, rozdziały o kolegialności i współpasterzowaniu.
+- [Księga XIII](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/13_ksiega_XIII_sakramenty.md), kan. 669, 672, 682, 712–715.
+
+Status: pierwszy przebieg merytoryczny trwa. Szczegółowa analiza Ksiąg XII i XCIX oraz pełna kontrola konkordancji z KPK pozostają do wykonania.
