@@ -69,4 +69,33 @@ W hipotetycznym badaniu ryzyko zdarzenia wynosi 20% w kontroli i 15% w grupie in
 
 NNT zależy od ryzyka wyjściowego i okresu obserwacji; nie należy przenosić go automatycznie na inną populację.
 
+## 1.7.9. Przedział ufności i znaczenie kliniczne
+
+Przedział ufności opisuje niepewność oszacowania w przyjętym modelu. W klasycznej interpretacji procedura wyznaczania 95-procentowych przedziałów obejmowałaby prawdziwy parametr w około 95% powtórzeń przy spełnieniu założeń. Nie oznacza to, że każdy statystycznie istotny wynik jest klinicznie ważny. Należy porównywać efekt z uprzednio ustalonym progiem istotności klinicznej.
+
+## 1.7.10. Przegląd systematyczny i metaanaliza
+
+Przegląd systematyczny wymaga określenia kryteriów kwalifikacji, udokumentowanego wyszukiwania, oceny ryzyka błędu i transparentnej syntezy. Metaanaliza jest metodą statystycznego łączenia wyników, jeśli ich porównywalność jest dostateczna. Heterogeniczność może wynikać z różnic populacji, interwencji lub metod.
+
+```mermaid
+flowchart TD
+ A[Protokół] --> B[Wyszukiwanie]
+ B --> C[Selekcja]
+ C --> D[Ekstrakcja danych]
+ D --> E[Ocena ryzyka błędu]
+ E --> F{Porównywalność}
+ F -->|Tak| G[Synteza ilościowa]
+ F -->|Nie| H[Synteza opisowa]
+```
+
+## 1.7.11. GRADE
+
+GRADE ocenia pewność dowodów dla poszczególnych wyników. Uwzględnia ryzyko błędu, niespójność, niebezpośredniość, nieprecyzyjność i błąd publikacji. Siła rekomendacji jest odrębnym zagadnieniem, zależnym także od bilansu efektów, wartości, zasobów i wykonalności.
+
+## 1.7.12. Materiały multimedialne i ćwiczenia
+
+Na [oficjalnym kanale Cochrane](https://www.youtube.com/@CochraneCollab) odszukaj nagrania „What are systematic reviews?”, „What is the Patient, Intervention, Comparator, Outcome (PICO) framework?” oraz wykład o randomizowanych badaniach kontrolowanych. Tytuły widnieją w publicznym katalogu; odnośnik prowadzi do kanału, a nie pojedynczych filmów. Nie sprawdzono pełnej treści ani licencji.
+
+Zadanie: przygotuj pytanie PICO i porównaj dwa hipotetyczne wyniki: redukcję ryzyka z 2% do 1% oraz z 40% do 20%. W obu przypadkach RR wynosi 0,5, ale NNT odpowiednio 100 i 5. Wyjaśnij różnicę w komunikacji z pacjentem.
+
 **Status:** rozpoczęto opracowanie; materiał wymaga rozbudowy i recenzji.
