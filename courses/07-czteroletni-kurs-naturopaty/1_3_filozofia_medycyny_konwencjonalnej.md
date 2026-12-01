@@ -1447,3 +1447,29 @@ Przeanalizuj dokument ICMR z 2025 r. pod względem niezależności oceny etyczne
 Zadanie końcowe: na podstawie definicji WHO i dokumentów indyjskich opracuj model współpracy konwencjonalnego zespołu medycznego z osobami oferującymi metody komplementarne. Określ zasady przekazywania informacji, monitorowania skutków i kierowania do specjalisty. Uwzględnij wolność sumienia i dobrowolność praktyk duchowych.
 
 Raport NAMS udostępniono na licencji CC BY-NC-SA 4.0 według strony wydawcy; pozostałych licencji nie zweryfikowano szczegółowo. Dodano odsyłacze i autorskie ćwiczenia, bez reprodukcji materiałów źródłowych. Indyjskich przepisów nie należy stosować jako podstawy uprawnień zawodowych w Polsce.
+
+
+## Materiały multimedialne — kwerenda VII.A: EBM i synteza dowodów
+
+Data wyszukiwania: 1 grudnia 2026 r. Zweryfikowano tytuły, adresy i opisy dwóch filmów w publicznych wynikach wyszukiwania. Nie przeprowadzono odsłuchu całych nagrań ani kontroli napisów.
+
+| Film | Wydawca | Podrozdziały |
+|---|---|---|
+| [Evidence-Based Medicine & The GRADE Framework: The Past, Present, and Future](https://www.youtube.com/watch?v=PYpPj0RHBYw) | PSW Science, wykład Gordon Guyatt, 23.01.2026 | 1.3.17–20, 36–37 |
+| [What is evidence synthesis and why does it matter for healthcare?](https://www.youtube.com/watch?v=nZR0xQmZVQg) | Cochrane, 13.09.2019 | 1.3.17–19 |
+
+### Karta pracy — wykład profesora Guyatta
+
+Według opisu wydawcy właściwy wykład rozpoczyna się w 19:49. Podczas oglądania uczestnik zapisuje trzy osiągnięcia EBM, trzy ograniczenia wdrażania oraz przykłady uproszczenia metod oceny dowodów. Następnie odróżnia wyniki istotne dla pacjenta od zastępczych punktów końcowych i wyjaśnia, dlaczego samo istnienie wytycznych nie zapewnia ich skutecznego wdrożenia.
+
+### Karta pracy — film Cochrane
+
+Porównaj pojedyncze badanie z przeglądem systematycznym. Opisz, dlaczego wybiórcze uwzględnianie wyników może zniekształcać wnioski. Przygotuj krótkie wyjaśnienie dla pacjenta bez specjalistycznego wykształcenia. Wskaż, kiedy synteza dowodów nie pozwala na stanowczy wniosek.
+
+### Dostępność i wykorzystanie
+
+Oba materiały mają anglojęzyczne opisy. Dostępności polskich napisów nie potwierdzono. Wydawca filmu Cochrane wskazuje możliwość edukacyjnego wykorzystania niezmienionego nagrania; inne formy wykorzystania wymagają kontaktu z właścicielem praw. W kursie zamieszczono wyłącznie odsyłacze, a nie kopie nagrań. Zasady osadzania: [YouTube Help](https://help.youtube.com/support/youtube/bin/answer.py?answer=57788&topic=16647).
+
+### Kolejka dalszej selekcji
+
+Do wyszukania i sprawdzenia pozostają konkretne nagrania o ICF, bezpieczeństwie pacjenta, wspólnym podejmowaniu decyzji, historii medycyny i opiece interdyscyplinarnej, także w serwisach Vimeo, Dailymotion, RuTube i VKontakte. Nie należy oznaczać samych stron wyszukiwania jako zweryfikowanych filmów.
