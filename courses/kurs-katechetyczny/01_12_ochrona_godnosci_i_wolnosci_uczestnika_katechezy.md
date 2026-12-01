@@ -136,6 +136,58 @@ Ochrona godności wymaga nie tylko deklaracji, lecz także procedur, szkoleń i 
 
 **Ćwiczenie:** Opracuj kwartalną kartę kontroli i przypisz odpowiedzialność za poprawki.
 
+### 13. Ochrona godności jako kryterium organizacyjne
+
+Godność uczestnika nie jest jedynie deklaracją w regulaminie. Przekłada się na sposób rekrutacji, dostępność sali, zakres zbieranych danych, procedurę skargi oraz praktykę oceniania. Organizator powinien przeanalizować te obszary przed rozpoczęciem zajęć. W przypadku dzieci konieczne jest uwzględnienie ich wieku, zdolności rozumienia oraz właściwych obowiązków ochronnych.
+
+| Obszar | Ryzyko | Środek ograniczający |
+|---|---|---|
+| Rekrutacja | Ujawnienie przekonań | Minimalizacja formularza |
+| Zajęcia | Publiczne zawstydzenie | Indywidualna informacja zwrotna |
+| Skargi | Odwet | Niezależny kanał |
+
+### 14. Rozróżnienie poufności i tajemnicy
+
+Poufność rozmowy pedagogicznej nie jest tożsama z sakramentalną tajemnicą spowiedzi. Katecheta nie powinien obiecywać bezwarunkowej tajemnicy informacji o zagrożeniu. Przed rozmową indywidualną wyjaśnia granice poufności odpowiednio do wieku uczestnika. W razie ujawnienia krzywdzenia dokumentuje fakty bez własnych rozpoznań klinicznych i stosuje obowiązujące procedury.
+
+**Przypadek:** Uczeń prosi o zachowanie tajemnicy przed ujawnieniem przemocy. Prowadzący odpowiada, że będzie chronił prywatność, lecz może potrzebować pomocy innych osób, aby zapewnić bezpieczeństwo. Nie przeprowadza samodzielnego śledztwa.
+
+### 15. Zgoda na publikację wizerunku
+
+Uczestnictwo w kursie nie jest automatycznie zgodą na publikację fotografii w internecie. Należy rozróżnić wykonanie zdjęcia, jego przechowywanie i udostępnienie. Właściwa podstawa prawna zależy od okoliczności, a w przypadku zgody musi ona odpowiadać wymaganiom dobrowolności i konkretności. Szczególnej ostrożności wymaga wizerunek dziecka w kontekście ujawniającym przekonania religijne.
+
+| Cel | Minimalny zakres |
+|---|---|
+| Dokumentacja wewnętrzna | Ograniczony dostęp |
+| Promocja publiczna | Odrębna ocena podstawy prawnej |
+| Materiał szkoleniowy | Preferowana anonimizacja |
+
+### 16. Dostępność poznawcza
+
+Dostępność nie ogranicza się do podjazdu lub napisów. Uczestnik może potrzebować krótszych poleceń, dodatkowego czasu, przewidywalnego planu zajęć albo alternatywnej formy odpowiedzi. Dostosowanie sposobu wykonania zadania nie musi oznaczać obniżenia wymagań merytorycznych. Wymaganie powinno dotyczyć kompetencji będącej celem lekcji, a nie przypadkowej sprawności technicznej.
+
+### 17. Reakcja na upokorzenie w grupie
+
+Prowadzący zatrzymuje zachowanie naruszające godność bez publicznego diagnozowania sprawcy. Rozróżnia krytykę argumentu od ataku na osobę. Po zabezpieczeniu uczestnika ustala dalsze działania według regulaminu i procedur ochronnych. Nie wymusza pojednania ani publicznych przeprosin osoby pokrzywdzonej.
+
+```mermaid
+flowchart TD
+ A[Upokorzenie] --> B[Przerwanie zachowania]
+ B --> C[Wsparcie osoby]
+ C --> D[Ustalenie faktów]
+ D --> E[Proporcjonalna reakcja]
+```
+
+### 18. Granice kontaktu cyfrowego
+
+Komunikacja z małoletnimi powinna odbywać się za pomocą zatwierdzonych kanałów i według zasad organizatora. Prywatne wiadomości o charakterze intymnym, znikające wiadomości oraz nieuzasadnione kontakty nocne zwiększają ryzyko naruszeń. Organizator powinien określić sposób archiwizacji służbowej korespondencji z uwzględnieniem ochrony danych.
+
+**Przypadek:** Prowadzący otrzymuje nocną wiadomość o zagrożeniu zdrowia. Nie prowadzi długiej prywatnej rozmowy terapeutycznej; ocenia pilność, kieruje do odpowiedniej pomocy i uruchamia procedurę ochronną.
+
+### 19. Audyt skuteczności ochrony
+
+Liczba skarg nie jest samodzielnym miernikiem bezpieczeństwa. Brak skarg może oznaczać zarówno dobrą praktykę, jak i niedostępność kanału zgłoszeń. Audyt powinien sprawdzać znajomość procedury przez uczestników, czas reakcji, niezależność rozpatrywania oraz realizację działań naprawczych. Raport zbiorczy nie powinien ujawniać danych osób pokrzywdzonych.
+
 ## 3. Przebieg dydaktyczny
 
 ### Warsztaty i pytania kontrolne
@@ -204,7 +256,7 @@ Ochrona godności wymaga nie tylko deklaracji, lecz także procedur, szkoleń i 
 
 ### Stan jakości
 
-- 12 zagadnień, 12 ćwiczeń, 12 pytań, 2 diagramy i 3 tabele rozmieszczone kontekstowo.
+- 19 zagadnień, 12 pytań, 3 diagramy i 5 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
 - Bibliografia wstępna; adresy i wydania wymagają weryfikacji.
 - Dodano trzy krótkie przypadki i konkretny materiał wideo; pełna recenzja nagrań i test Moodle pozostają otwarte.
 - Nie osiągnięto docelowej objętości 50 000 znaków; materiał pozostaje w opracowaniu.
