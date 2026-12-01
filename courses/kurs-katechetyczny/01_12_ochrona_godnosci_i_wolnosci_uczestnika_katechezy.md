@@ -255,13 +255,22 @@ Komunikacja z małoletnimi powinna odbywać się za pomocą zatwierdzonych kana�
 
 ### 19. Audyt skuteczności ochrony
 
+**Analiza pogłębiona:** Audyt skuteczności wymaga dowodów wykonania procedur. Można przeprowadzić symulację zgłoszenia, sprawdzić dostępność formularza i zweryfikować uprawnienia kont testowych. Nie należy wykorzystywać rzeczywistych danych osób pokrzywdzonych do demonstracji szkoleniowej. Wyniki powinny zawierać opis usterki, jej znaczenie, odpowiedzialnego i termin ponownego testu.
+
+
 Liczba skarg nie jest samodzielnym miernikiem bezpieczeństwa. Brak skarg może oznaczać zarówno dobrą praktykę, jak i niedostępność kanału zgłoszeń. Audyt powinien sprawdzać znajomość procedury przez uczestników, czas reakcji, niezależność rozpatrywania oraz realizację działań naprawczych. Raport zbiorczy nie powinien ujawniać danych osób pokrzywdzonych.
 
 ### 20. Prawo do odpoczynku i przerwy
 
+**Analiza pogłębiona:** Plan przerw powinien uwzględniać wiek, obciążenie poznawcze i potrzeby zdrowotne. Uczestnik nie musi publicznie uzasadniać potrzeby skorzystania z toalety lub odpoczynku. W zajęciach zdalnych można udostępnić nagranie lub materiał tekstowy do samodzielnego powrotu. Ocenia się osiągnięcie celu, a nie sam czas pozostawania przed ekranem.
+
+
 Długotrwałe zajęcia mogą prowadzić do zmęczenia i ograniczenia zdolności koncentracji. Plan powinien przewidywać przerwy odpowiednie do wieku, dostęp do wody i możliwość zgłoszenia potrzeby odpoczynku. Nie należy interpretować zmęczenia jako braku pobożności. Wymagania organizacyjne powinny być proporcjonalne do celu dydaktycznego.
 
 ### 21. Granice dotyku i gestów
+
+**Analiza pogłębiona:** W ćwiczeniach dotyczących gestów liturgicznych należy rozróżnić demonstrację przedmiotu od kontaktu fizycznego z uczestnikiem. Można wykorzystać model, ilustrację lub samodzielne wykonanie gestu. Odmowa kontaktu w ćwiczeniu nie jest podstawą do obniżenia oceny wiedzy. Właściwe obrzędy sakramentalne podlegają odrębnym normom liturgicznym i ochronnym.
+
 
 Gest religijny lub wychowawczy nie znosi prawa do integralności cielesnej. W zwykłej pracy dydaktycznej należy wyjaśnić cel ewentualnego kontaktu i uszanować odmowę. W przypadku celebracji sakramentalnych stosuje się właściwe normy liturgiczne i zasady ochrony osób. Nie wolno wykorzystywać autorytetu duchowego do wymuszania kontaktu intymnego.
 
@@ -273,14 +282,23 @@ Gest religijny lub wychowawczy nie znosi prawa do integralności cielesnej. W zw
 
 ### 22. Rozpoznanie przemocy duchowej
 
+**Analiza pogłębiona:** Przemoc duchowa może wykorzystywać język posłuszeństwa do izolowania osoby od niezależnej pomocy. W analizie należy wskazać konkretne zachowania, zależność i skutki, zamiast diagnozować sprawcę na podstawie pojedynczego zdania. Osobie zgłaszającej zapewnia się dostęp do bezpiecznego kontaktu. Nie wymaga się od niej konfrontacji ani pojednania jako warunku rozpatrzenia zgłoszenia.
+
+
 Nadużycie autorytetu religijnego może obejmować grożenie karą duchową za zgłoszenie krzywdy, izolowanie od bliskich lub wymuszanie ujawniania prywatnych informacji. Ocena dotyczy konkretnych zachowań i ich skutków, nie samego istnienia wymagań moralnych. Osobie zgłaszającej zapewnia się dostęp do niezależnego wsparcia.
 
 ### 23. Dostosowanie oceny
+
+**Analiza pogłębiona:** Dostosowanie egzaminu powinno zachować mierzoną kompetencję. Jeżeli celem jest rozumienie różnicy między sakramentem a sakramentalium, odpowiedź ustna może być równoważna pisemnej. Jeżeli celem jest samodzielna analiza tekstu, dodatkowy czas nie powinien zmieniać zakresu wymaganej analizy. Kryteria i sposób dostosowania należy ustalić przed oceną.
+
 
 Uczeń z dysleksją może znać treść nauczania mimo trudności z pisownią. Jeżeli celem jest rozumienie sakramentu, odpowiedź ustna może być równoważna pisemnej. Kryteria powinny rozdzielać poprawność teologiczną, argumentację i sprawność językową. Dostosowania należy ustalać bez publicznego ujawniania diagnozy.
 
 
 ### 24. Ochrona przed odwetem
+
+**Analiza pogłębiona:** Ochrona przed odwetem obejmuje monitorowanie zmian w ocenach, dostępie do zajęć i traktowaniu społecznym po zgłoszeniu. Nie oznacza automatycznego uznania zarzutu za udowodniony. Organizator rozdziela działania zabezpieczające od ustalania odpowiedzialności. W dokumentacji należy odnotować podstawę decyzji i możliwość jej niezależnego przeglądu.
+
 
 Po zgłoszeniu nieprawidłowości należy monitorować, czy osoba nie doświadcza pogorszenia traktowania, wykluczenia lub presji na wycofanie skargi. Nie przesądza to o zasadności zarzutu. Chroni możliwość rzetelnego wyjaśnienia sprawy. Organizator rozdziela wsparcie osoby zgłaszającej od bezstronnego ustalania faktów.
 
