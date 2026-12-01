@@ -186,6 +186,9 @@ Uczestnik może poprawnie przedstawić naukę, której osobiście nie podziela. 
 
 ### 13. Rozróżnienie dialogu religijnego i negocjacji doktrynalnej
 
+**Rozwinięcie specjalistyczne:** Dialog można zaplanować w trzech fazach: rekonstrukcji stanowiska, identyfikacji różnicy i ustaleniu dalszych pytań. Przykładowo rozmowa o Eucharystii rozpoczyna się od definicji używanych przez konkretne wspólnoty. Następnie uczestnicy wskazują, czy spór dotyczy obecności Chrystusa, ofiary, urzędu czy warunków uczestnictwa. Dopiero wtedy można ocenić argumenty. Wspólne sformułowanie pytania jest wartościowym rezultatem nawet wtedy, gdy nie uzyskano zgodności doktrynalnej.
+
+
 Dialog nie polega na ustalaniu prawdziwości dogmatu przez głosowanie. W tradycji katolickiej przedmiotem dialogu jest wzajemne poznanie, współpraca oraz poszukiwanie prawdy z poszanowaniem sumienia. W rozmowie z osobą wyznającą inną religię należy ustalić, czy rozmówcy opisują przekonania, badają argumenty, czy planują wspólne działanie. Każdy z tych celów wymaga innych kryteriów powodzenia. Wspólne przygotowanie posiłku dla potrzebujących może być sukcesem mimo nierozstrzygniętego sporu metafizycznego.
 
 | Rodzaj spotkania | Oczekiwany rezultat | Kryterium |
@@ -196,11 +199,17 @@ Dialog nie polega na ustalaniu prawdziwości dogmatu przez głosowanie. W tradyc
 
 ### 14. Metoda interpretacji wypowiedzi rozmówcy
 
+**Rozwinięcie specjalistyczne:** Metoda życzliwej rekonstrukcji wymaga przedstawienia argumentu w postaci, którą jego autor może zaakceptować. Nie oznacza dopisywania mu przesłanek. Jeżeli rozmówca mówi, że doświadczenie cierpienia osłabia jego zaufanie do Boga, należy odróżnić problem egzystencjalny od formalnego argumentu przeciw teizmowi. Zadanie warsztatowe: zapisz parafrazę, pytanie sprawdzające i odpowiedź adekwatną do każdego z tych dwóch kontekstów.
+
+
 Przed sformułowaniem polemiki katecheta rekonstruuje wypowiedź rozmówcy i pyta, czy rozumie ją poprawnie. Nie należy zamieniać zdania „nie jestem przekonany” na zdanie „twierdzę, że Boga nie ma”. Pierwsze opisuje stan przekonania, drugie jest twierdzeniem o rzeczywistości. Wymóg uzasadnienia zależy od tego, jakie twierdzenie rzeczywiście zostało przedstawione.
 
 **Przypadek:** Uczestnik mówi, że nie potrafi pogodzić cierpienia dziecka z wiarą w dobroć Boga. Prowadzący rozpoznaje problem teodycei, ale nie zakłada, że uczestnik odrzuca wszelką religię. Pyta, czy chodzi o argument filozoficzny, osobiste doświadczenie czy potrzebę wysłuchania. W ostatnim przypadku nie rozpoczyna automatycznie wykładu apologetycznego.
 
 ### 15. Rozpoznawanie asymetrii władzy
+
+**Rozwinięcie specjalistyczne:** Asymetria władzy może być formalna, ekonomiczna lub społeczna. Uczestnik zależny od oceny, rekomendacji lub pomocy materialnej może odczuwać presję mimo deklarowanej dobrowolności. Organizator powinien sprawdzić, czy odmowa praktyki religijnej powoduje zmianę dostępu do świadczeń niezwiązanych z jej celem. W analizie odróżnia się wymagania wynikające z natury dobrowolnej formacji sakramentalnej od sankcji dotyczących podstawowych praw osoby.
+
 
 W relacji nauczyciel–uczeń możliwość odmowy zależy od faktycznych konsekwencji, a nie tylko od formalnego zapewnienia dobrowolności. Jeżeli odmowa modlitwy skutkuje gorszą oceną lub publicznym zawstydzeniem, dobrowolność staje się pozorna. Należy przewidzieć równoważne zadanie poznawcze oraz sposób zgłaszania trudności bez publicznego ujawniania przekonań.
 
@@ -215,6 +224,9 @@ flowchart TD
 
 ### 16. Wewnętrzne zróżnicowanie chrześcijaństwa
 
+**Rozwinięcie specjalistyczne:** W obrębie protestantyzmu rozróżnia się m.in. tradycje luterańskie, reformowane, anglikańskie i baptystyczne, których nauczanie o sakramentach nie jest jednolite. Również prawosławne Kościoły lokalne mogą różnić się praktyką przyjmowania osób z innych wspólnot. Uczestnik przygotowuje porównanie dwóch konkretnych dokumentów, wskazując datę, instytucję wydającą i zakres obowiązywania. Nie wyprowadza norm dla wszystkich chrześcijan z jednego lokalnego regulaminu.
+
+
 Katolicyzm, prawosławie i wspólnoty protestanckie nie są trzema jednolitymi blokami. W obrębie katolicyzmu istnieją różne Kościoły sui iuris i tradycje liturgiczne; prawosławie obejmuje wiele Kościołów lokalnych, a protestantyzm liczne rodziny wyznaniowe. W porównaniu należy podać konkretną wspólnotę, dokument i datę. W szczególności stanowiska luterańskiego nie należy automatycznie przypisywać wszystkim ewangelikalnym wspólnotom.
 
 | Przedmiot | Pytanie porównawcze |
@@ -225,11 +237,17 @@ Katolicyzm, prawosławie i wspólnoty protestanckie nie są trzema jednolitymi b
 
 ### 17. Gościnność i granice obrzędowe
 
+**Rozwinięcie specjalistyczne:** Przed wizytą w miejscu kultu należy ustalić zasady ubioru, fotografowania i uczestnictwa w obrzędach. Gościnność wymaga uwzględnienia zarówno norm gospodarza, jak i wolności gościa. Jeżeli określony gest ma charakter wyznania wiary, prowadzący wyjaśnia jego znaczenie i proponuje obserwację zamiast wymuszania udziału. W przypadku sakramentów katolickich stosuje się właściwe normy kanoniczne, w tym warunki wyjątków przewidzianych w kan. 844.
+
+
 Zaproszenie do obserwowania liturgii należy odróżnić od zaproszenia do przyjęcia sakramentu. Prowadzący przed wizytą wyjaśnia znaczenie gestów, sposób zachowania oraz możliwość pozostania obserwatorem. Nie wymaga od gościa czynności sprzecznych z jego przekonaniem. Kwestie dopuszczenia do sakramentów rozstrzyga się według właściwego prawa i kompetencji, nie na podstawie ogólnej zasady uprzejmości.
 
 **Przypadek:** Grupa międzywyznaniowa odwiedza kościół podczas Mszy. Organizator wcześniej informuje o zasadach uczestnictwa, nie nakazuje przystępowania do Komunii i zapewnia możliwość spokojnego pozostania na miejscu.
 
 ### 18. Kryteria doboru tekstów innych religii
+
+**Rozwinięcie specjalistyczne:** Przy wyborze źródła należy rozróżnić tekst normatywny, komentarz uczonego, wypowiedź duchownego i relację uczestnika. Każde źródło odpowiada na inne pytanie. Dokument instytucji może określać jej nauczanie, lecz nie dowodzi, że wszyscy członkowie stosują je w praktyce. Badanie społeczne może opisywać praktyki, ale nie rozstrzyga samo o treści dogmatu. W karcie źródła należy zapisać autora, wydanie, kontekst i ograniczenie wnioskowania.
+
 
 Tekst źródłowy powinien być identyfikowalny według księgi, rozdziału, wydania i tłumaczenia. Komentarz polemiczny nie zastępuje źródła danej tradycji. Należy uwzględnić, że tłumaczenia mogą różnić się terminologią. W przypadku tekstów koranicznych rozróżnia się tekst arabski i przekład znaczeń; w przypadku tradycji buddyjskich identyfikuje się konkretny zbiór i szkołę.
 
