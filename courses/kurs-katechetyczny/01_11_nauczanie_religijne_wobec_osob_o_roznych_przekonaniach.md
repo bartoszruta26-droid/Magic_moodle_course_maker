@@ -133,6 +133,59 @@ Uczestnik może poprawnie przedstawić naukę, której osobiście nie podziela. 
 
 **Ćwiczenie:** Przygotuj rubrykę oceny porównania dwóch stanowisk bez oceniania przekonań.
 
+### 13. Rozróżnienie dialogu religijnego i negocjacji doktrynalnej
+
+Dialog nie polega na ustalaniu prawdziwości dogmatu przez głosowanie. W tradycji katolickiej przedmiotem dialogu jest wzajemne poznanie, współpraca oraz poszukiwanie prawdy z poszanowaniem sumienia. W rozmowie z osobą wyznającą inną religię należy ustalić, czy rozmówcy opisują przekonania, badają argumenty, czy planują wspólne działanie. Każdy z tych celów wymaga innych kryteriów powodzenia. Wspólne przygotowanie posiłku dla potrzebujących może być sukcesem mimo nierozstrzygniętego sporu metafizycznego.
+
+| Rodzaj spotkania | Oczekiwany rezultat | Kryterium |
+|---|---|---|
+| Dialog poznawczy | Rzetelny opis stanowisk | Rozmówca rozpoznaje własne stanowisko |
+| Dyskusja filozoficzna | Ocena argumentów | Spójność i uzasadnienie |
+| Współpraca społeczna | Wykonanie zadania | Równy dostęp do pomocy |
+
+### 14. Metoda interpretacji wypowiedzi rozmówcy
+
+Przed sformułowaniem polemiki katecheta rekonstruuje wypowiedź rozmówcy i pyta, czy rozumie ją poprawnie. Nie należy zamieniać zdania „nie jestem przekonany” na zdanie „twierdzę, że Boga nie ma”. Pierwsze opisuje stan przekonania, drugie jest twierdzeniem o rzeczywistości. Wymóg uzasadnienia zależy od tego, jakie twierdzenie rzeczywiście zostało przedstawione.
+
+**Przypadek:** Uczestnik mówi, że nie potrafi pogodzić cierpienia dziecka z wiarą w dobroć Boga. Prowadzący rozpoznaje problem teodycei, ale nie zakłada, że uczestnik odrzuca wszelką religię. Pyta, czy chodzi o argument filozoficzny, osobiste doświadczenie czy potrzebę wysłuchania. W ostatnim przypadku nie rozpoczyna automatycznie wykładu apologetycznego.
+
+### 15. Rozpoznawanie asymetrii władzy
+
+W relacji nauczyciel–uczeń możliwość odmowy zależy od faktycznych konsekwencji, a nie tylko od formalnego zapewnienia dobrowolności. Jeżeli odmowa modlitwy skutkuje gorszą oceną lub publicznym zawstydzeniem, dobrowolność staje się pozorna. Należy przewidzieć równoważne zadanie poznawcze oraz sposób zgłaszania trudności bez publicznego ujawniania przekonań.
+
+```mermaid
+flowchart TD
+ A[Zadanie religijne] --> B{Czy wymaga deklaracji osobistej?}
+ B -->|Nie| C[Ocena wiedzy]
+ B -->|Tak| D[Dobrowolny udział]
+ D --> E[Równoważne zadanie poznawcze]
+ E --> C
+```
+
+### 16. Wewnętrzne zróżnicowanie chrześcijaństwa
+
+Katolicyzm, prawosławie i wspólnoty protestanckie nie są trzema jednolitymi blokami. W obrębie katolicyzmu istnieją różne Kościoły sui iuris i tradycje liturgiczne; prawosławie obejmuje wiele Kościołów lokalnych, a protestantyzm liczne rodziny wyznaniowe. W porównaniu należy podać konkretną wspólnotę, dokument i datę. W szczególności stanowiska luterańskiego nie należy automatycznie przypisywać wszystkim ewangelikalnym wspólnotom.
+
+| Przedmiot | Pytanie porównawcze |
+|---|---|
+| Chrzest | Jakie znaczenie przypisuje się znakowi i formule? |
+| Eucharystia | Jak rozumiana jest obecność Chrystusa? |
+| Urząd | Jak wspólnota rozumie ordynację i sukcesję? |
+
+### 17. Gościnność i granice obrzędowe
+
+Zaproszenie do obserwowania liturgii należy odróżnić od zaproszenia do przyjęcia sakramentu. Prowadzący przed wizytą wyjaśnia znaczenie gestów, sposób zachowania oraz możliwość pozostania obserwatorem. Nie wymaga od gościa czynności sprzecznych z jego przekonaniem. Kwestie dopuszczenia do sakramentów rozstrzyga się według właściwego prawa i kompetencji, nie na podstawie ogólnej zasady uprzejmości.
+
+**Przypadek:** Grupa międzywyznaniowa odwiedza kościół podczas Mszy. Organizator wcześniej informuje o zasadach uczestnictwa, nie nakazuje przystępowania do Komunii i zapewnia możliwość spokojnego pozostania na miejscu.
+
+### 18. Kryteria doboru tekstów innych religii
+
+Tekst źródłowy powinien być identyfikowalny według księgi, rozdziału, wydania i tłumaczenia. Komentarz polemiczny nie zastępuje źródła danej tradycji. Należy uwzględnić, że tłumaczenia mogą różnić się terminologią. W przypadku tekstów koranicznych rozróżnia się tekst arabski i przekład znaczeń; w przypadku tradycji buddyjskich identyfikuje się konkretny zbiór i szkołę.
+
+### 19. Ocena argumentacji apologetycznej
+
+Argument należy oceniać według przesłanek i wniosku. Popularność przekonania nie dowodzi jego prawdziwości, a niewłaściwe zachowanie pojedynczego wyznawcy nie rozstrzyga o prawdziwości całej doktryny. Katecheta powinien umieć wskazać ograniczenia własnego argumentu oraz rozróżnić dowód dedukcyjny od argumentu probabilistycznego i świadectwa osobistego.
+
 ## 3. Przebieg dydaktyczny
 
 ### Warsztaty i pytania kontrolne
@@ -201,7 +254,7 @@ Uczestnik może poprawnie przedstawić naukę, której osobiście nie podziela. 
 
 ### Stan jakości
 
-- 12 zagadnień, 12 ćwiczeń, 12 pytań, 2 diagramy i 3 tabele rozmieszczone kontekstowo.
+- 19 zagadnień, 12 pytań, 3 diagramy i 5 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
 - Bibliografia wstępna; adresy i wydania wymagają weryfikacji.
 - Dodano trzy krótkie przypadki i konkretny materiał wideo; pełna recenzja nagrań i test Moodle pozostają otwarte.
 - Nie osiągnięto docelowej objętości 50 000 znaków; materiał pozostaje w opracowaniu.
