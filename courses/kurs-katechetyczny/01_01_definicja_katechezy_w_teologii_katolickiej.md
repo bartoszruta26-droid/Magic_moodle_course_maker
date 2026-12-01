@@ -526,6 +526,19 @@ Poniższe odnośniki zidentyfikowano 1 grudnia 2026 r. na podstawie publicznie i
 
 W Moodle należy zachować odnośniki do oryginalnych publikacji. Dostępność odtwarzania i napisów wymaga kontroli przed wykorzystaniem podczas zajęć.
 
+### Formacja katechetów i dyrektorium katechetyczne
+
+| Materiał | Wydawca, data, język | Zastosowanie |
+|---|---|---|
+| [Directory for Catechesis Webinar Series: Formation of Catechists and Catechetical Leaders](https://www.youtube.com/watch?v=IPbDJ8pt8Yo) | Catholic Apostolate Center, 26.04.2021, angielski | Jednostki 8, 14 i 40: kompetencje oraz projektowanie formacji |
+| [New Directory for Catechesis](https://www.youtube.com/watch?v=BFoaxvYWwTg) | United States Conference of Catholic Bishops, 25.06.2020, angielski | Jednostki 3, 7 i 31: definicja, źródła i rozwój historyczny |
+
+Metadane i opisy obu publikacji odnaleziono w publicznym indeksie 1.12.2026. Pełnego odtworzenia, czasu trwania i dostępności napisów nie potwierdzono.
+
+**Ćwiczenie 1. Formacja katechety.** Webinar Katie Diltz, związanej z programem Echo Uniwersytetu Notre Dame, przedstawia według opisu zagadnienia przygotowania katechetów i osób kierujących katechizacją. Uczestnik zestawia proponowane elementy formacji z kan. 84 Księgi IVa oraz KPK 780. Przygotowuje własny plan rozwoju obejmujący wiedzę teologiczną, umiejętności dydaktyczne, ochronę uczestników oraz praktykę służby. Dla każdego celu określa sposób uzyskania informacji zwrotnej. Nie ocenia stopnia świętości na podstawie kompetencji zawodowych.
+
+**Ćwiczenie 2. Rozwój dyrektorium.** Materiał konferencji episkopatu USA wskazuje na kolejne wydania dyrektorium z lat 1971, 1997 i 2020. Uczestnik opracowuje oś historyczną, następnie analizuje rolę Soboru Watykańskiego II, KKK i ewangelizacji w rozwoju katechezy. Odnotowuje, które twierdzenia pochodzą z nagrania, a które z dokumentów źródłowych. Film wprowadzający nie zastępuje lektury dyrektorium.
+
 ## 46. Stan prac
 
-Pogłębiono chrystocentryzm, pedagogikę patrystyczną, epistemologię, warsztaty i organizację Moodle. Osiągnięto minimalną objętość tekstu. Preferowana objętość 80 000 znaków pozostaje celem dalszego pogłębienia. Rozpoczęto przebieg multimedialny: dwa materiały z rozpoznanymi metadanymi. Pełna weryfikacja nagrań, dalsza selekcja, bibliografia i audyt końcowy pozostają do wykonania.
+Pogłębiono chrystocentryzm, pedagogikę patrystyczną, epistemologię, warsztaty i organizację Moodle. Osiągnięto minimalną objętość tekstu. Preferowana objętość 80 000 znaków pozostaje celem dalszego pogłębienia. Rozpoczęto przebieg multimedialny: cztery materiały z rozpoznanymi metadanymi. Pełna weryfikacja nagrań, dalsza selekcja, bibliografia i audyt końcowy pozostają do wykonania.
