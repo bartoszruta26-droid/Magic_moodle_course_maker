@@ -1334,3 +1334,44 @@ Jak udokumentować osiągnięcie efektu uczenia się?
 ### Bezpieczeństwo
 
 Zaliczenie kursu nie zastępuje wymaganych prawem kwalifikacji.
+
+## Aneks — koordynacja i ocena kompetencji
+
+```mermaid
+flowchart LR
+ A[Osoba i jej cele] --> B[Koordynacja POZ]
+ B --> C[Pielęgniarka]
+ B --> D[Fizjoterapeuta]
+ B --> E[Farmaceuta]
+ B --> F[Wsparcie społeczne]
+ C --> G[Przegląd rezultatów]
+ D --> G
+ E --> G
+ F --> G
+ G --> A
+```
+
+```mermaid
+flowchart TD
+ A[Propozycja metody komplementarnej] --> B{Dowody dla wskazania?}
+ B --> C[Ocena niepewności]
+ C --> D{Interakcje lub przeciwwskazania?}
+ D -->|Tak lub nieznane| E[Konsultacja specjalisty]
+ D -->|Nie stwierdzono| F[Omówienie korzyści i ryzyka]
+ F --> G[Dobrowolna decyzja i monitorowanie]
+```
+
+| Kryterium egzaminu | 0 pkt | 1 pkt | 2 pkt |
+|---|---|---|---|
+| Wywiad | Brak celu | Częściowe dane | Cel, zgoda, istotne dane |
+| Bezpieczeństwo | Pominięcie zagrożenia | Niepełna eskalacja | Właściwa pilność i skierowanie |
+| Komunikacja | Narzucanie decyzji | Informacja jednostronna | Wspólna decyzja i teach-back |
+| Dokumentacja | Brak zapisu | Zapis niepełny | Fakty, źródło, plan i termin |
+
+Błąd krytyczny w bezpieczeństwie wymaga ponownego zaliczenia stacji. Punktacja jest propozycją dydaktyczną, nie zwalidowanym egzaminem zawodowym.
+
+### Źródła do pogłębienia
+
+- WHO, UNICEF. Operational framework for primary health care. 2020. https://www.who.int/publications/i/item/9789240017832
+- NCCIH. Herbs at a Glance. https://www.nccih.nih.gov/health/herbsataglance
+- AHRQ. TeamSTEPPS. https://www.ahrq.gov/teamstepps/index.html
