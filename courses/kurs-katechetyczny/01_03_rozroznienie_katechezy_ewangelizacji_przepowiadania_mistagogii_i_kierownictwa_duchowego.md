@@ -911,3 +911,7 @@ Tytuły, adresy, daty publikacji i opisy obu pozycji potwierdzono w wynikach ind
 ### 50.21. Rejestr kontroli jakości
 
 Osiągnięcie liczby dziesięciu odsyłaczy nie jest równoznaczne z potwierdzeniem dostępności i przydatności wszystkich filmów. Wcześniejsze deklaracje weryfikacji metadanych wymagają ponownego sprawdzenia na stronach publikacji. Kontrola licencji, napisów, osadzania, pełnej treści i zgodności bibliografii pozostaje otwarta. Materiałów rosyjskojęzycznych nie dodano bez potwierdzonych adresów. Przed publikacją należy również wykonać test importu do Moodle i renderowania wszystkich diagramów.
+
+### 50.22. Audyt redundancji — etap pierwszy
+
+Porównano 135 bloków lekcji 1.3 wewnętrznie oraz z 179 blokami lekcji 1.2 (main) i 118 blokami lekcji 1.1 (katecheza-01-01). Wybrano bloki dłuższe niż 180 znaków, rozdzielone pustymi liniami, pomijając bloki zaczynające się nagłówkiem, tabelą lub ogrodzeniem kodu. Po normalizacji tekstu wykonano 49 140 porównań zbiorów słów współczynnikiem Jaccarda. Przy progu 0,55 nie wykryto par. W dodatkowej kontroli identycznych wierszy dłuższych niż 65 znaków, z wyłączeniem nagłówków, nie wykryto duplikatów wewnątrz lekcji 1.3. Nie jest to pełna kontrola semantyczna: krótsze fragmenty, parafrazy, tabele i pozostałe rozdziały wymagają osobnego audytu. Nie usunięto treści. Powtarzanie macierzy cnót wymaga oceny funkcji dydaktycznej.
