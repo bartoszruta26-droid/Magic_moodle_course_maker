@@ -339,10 +339,91 @@ Dwie osoby ubiegają się o to samo stanowisko. Jedna gratuluje zwycięzcy, lecz
 21. Czy przeprosiny zawsze wystarczają do naprawy szkody? — Nie; potrzebne mogą być restytucja i zmiana postępowania.
 22. Czy pojednanie wymaga rezygnacji z ochrony? — Nie; bezpieczeństwo i prawa osoby pozostają istotne.
 
-## 39. Źródła i stan opracowania
+## 39. Źródła do jednostek 31–38
 
 - Księga XCIX, kan. 809–857.
 - Jan Paweł II, [Centesimus annus](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html), 30–35.
 - KKK 2337–2345; Rdz 18,1–8; J 2,1–11; Dz 2,42–47; Rz 12,15; Mt 25,14–30.
 
 Opracowano wszystkie siedem obszarów spektrum na podstawie Księgi XCIX. Pozostaje pogłębienie praw osobowych, rodowych i naturalnych, nauki społecznej, egzegezy oraz kontrola źródeł i selekcja multimediów.
+
+## 40. Prawo Boże i naturalne jako przedmiot formacji sumienia
+
+Księga Ia, kan. 11a, wskazuje na konieczność uwzględniania przedmiotu, adresata, zakresu i mocy normy. W katechezie prawo Boże omawia się w związku z Objawieniem, a prawo naturalne jako dostępne rozumowi zasady moralne odnoszące się do dobra osoby (KKK 1954–1960). Nie należy utożsamiać prawa naturalnego z każdym spontanicznym pragnieniem ani z prawidłowościami biologicznymi. Fakt, że określone zachowanie występuje w przyrodzie, nie przesądza o jego moralnej słuszności.
+
+Wiara pomaga odczytywać sens zobowiązań wobec Pana i bliźniego, nadzieja podtrzymuje zdolność do ich realizacji w trudnościach, miłość ukierunkowuje działanie na rzeczywiste dobro. Roztropność wymaga ustalenia, czy dana norma rzeczywiście dotyczy rozpatrywanej sytuacji. Skrupulatność wymaga uczciwego przytoczenia źródła, a sprawiedliwość poszanowania praw wszystkich zainteresowanych.
+
+| Obszar | Pytanie formacyjne | Praktyka |
+|---|---|---|
+| Prawo Boże | Jak rozumiem wezwanie do miłości Pana i bliźniego? | Lektura Mt 22,34–40 |
+| Prawo naturalne | Jakie dobro osoby podlega ochronie? | Analiza potrzeb życia i zdrowia |
+| Prawa rodowe | Jak przekazujemy dobro między pokoleniami? | Dokumentowanie pamięci rodzinnej |
+| Prawa rodzinne | Jak godzimy zobowiązania i dobro domowników? | Wspólne uzgodnienie obowiązków |
+| Prawa osobowe | Jak chronimy godność, sumienie i granice? | Ćwiczenie świadomej zgody |
+| Prawo stanowione | Kto jest adresatem i właściwym organem? | Analiza zakresu przepisu |
+
+Tabela jest narzędziem pedagogicznym, nie katalogiem samodzielnych podstaw roszczeń prawnych. Rozróżnienie skutków duchowych i prawnych odpowiada kan. 3a oraz 11a Księgi Ia.
+
+## 41. Ród, Triarchia Domowa i wychowanie międzypokoleniowe
+
+Kan. 5a oraz 8a–9a Księgi Ia opisują Ród poprzez relacje Ojca, Matki i Potomstwa. Zasadą interpretacji tych relacji jest współodpowiedzialność przy równej godności osób. Pamięć o przodkach, troska o dziedzictwo, przekazywanie umiejętności i wzajemna pomoc są przestrzeniami praktykowania cnót.
+
+Pobożność rozwija wdzięczność za otrzymane dobro; umiarkowanie porządkuje wykorzystanie zasobów; męstwo wspiera obronę słabszych; sprawiedliwość chroni należne prawa; skrupulatność służy prawdziwemu przekazowi historii; roztropność pomaga planować przyszłość; nadzieja otwiera perspektywę rozwoju następnych pokoleń. Wychowanie nie polega na powielaniu każdego zwyczaju przodków bez oceny jego skutków. Tradycję można pielęgnować, a zarazem korygować praktyki krzywdzące.
+
+### Warsztat pamięci Rodu
+
+Uczestnicy przygotowują mapę przekazywania umiejętności: wybierają jedną umiejętność, osobę mogącą ją przekazać i sposób praktycznego uczenia się. Mogą to być uprawa roślin, rzemiosło, muzyka, przygotowanie posiłku lub historia lokalna. Osoby nieznające własnych przodków mogą pracować na historii wybranej wspólnoty. Nie wymaga się publikowania danych rodzinnych ani dokumentów osobistych.
+
+## 42. Godność osobowa, wolność sumienia i odpowiedzialność wychowawcy
+
+Kan. 1a § 4 i 7a § 3 Księgi Ia chronią godność osoby niezależnie od zakresu uczestnictwa oraz jej wolność sumienia. Zasada ta współbrzmi z Dignitatis humanae 2 oraz KPK 748 § 2 w zakresie zakazu przymuszania do przyjęcia wiary katolickiej. Wychowawca ma obowiązek odróżnić przekazywanie przekonań od wymuszania deklaracji.
+
+Wolność sumienia nie oznacza, że każdy sąd jest równie trafny. Sumienie wymaga formacji, poznawania faktów, konfrontowania argumentów i gotowości do korekty. Jednocześnie nauczyciel nie może zastępować sumienia ucznia własnym osądem ani żądać ujawnienia jego prywatnych przeżyć. Ocena dydaktyczna dotyczy wiedzy, argumentacji i wykonania zadania.
+
+| Zachowanie katechety | Właściwa alternatywa |
+|---|---|
+| Żądanie deklaracji wiary pod groźbą oceny | Ocena znajomości treści i argumentacji |
+| Publiczne ujawnianie osobistych trudności ucznia | Poufna rozmowa w granicach kompetencji |
+| Utożsamianie pytań z brakiem szacunku | Zachęcanie do rzeczowego dialogu |
+| Przypisywanie winy na podstawie emocji | Rozróżnienie emocji, czynu i odpowiedzialności |
+
+## 43. Świętość trudu i pracy w świetle nauczania społecznego
+
+Kan. 6a Księgi Ia wiąże świętość trudu z godnością pracującego, sprawiedliwym wynagrodzeniem, odpoczynkiem i zakazem wyzysku. Laborem exercens 6 i 19 pozwala pogłębić podmiotowy wymiar pracy oraz jej społeczne uwarunkowania. Praca służy człowiekowi; wartość osoby nie zależy od jej wydajności ani możliwości zarobkowania.
+
+Wychowanie do pracy obejmuje także czynności opiekuńcze, naukę, twórczość i utrzymanie domu. Należy uznać wkład osób wykonujących nieodpłatną pracę domową. Uczestnik analizuje, czy podział obowiązków uwzględnia rzeczywiste możliwości, czas odpoczynku i potrzeby osób zależnych. Pomoc dziecka w domu ma charakter wychowawczy, proporcjonalny do wieku i bezpieczny.
+
+## 44. Siedem darów i charyzmatów w praktyce formacyjnej
+
+Macierz Księgi IVa łączy cnoty z darami i charyzmatami. Nie należy utożsamiać tych pojęć: cnota oznacza dyspozycję do dobrego działania, dar odnosi się do działania łaski, charyzmat zaś do służby i budowania wspólnoty. W klasycznym nauczaniu katolickim katalog darów KKK 1831 różni się od macierzy Księgi IVa; należy zachować precyzję źródłową.
+
+| Cnota | Dar | Charyzmat | Ćwiczenie formacyjne |
+|---|---|---|---|
+| Pobożność | Cierpliwość | Służenie | Regularna pomoc dostosowana do potrzeb odbiorcy |
+| Umiarkowanie | Dociekliwość | Kreatywna inspiracja | Twórcze rozwiązanie problemu przy ograniczonych zasobach |
+| Męstwo | Moc | Czyny mocy | Bezpieczna obrona dobra i wytrwałość |
+| Sprawiedliwość | Miłosierdzie | Uzdrawianie | Wsparcie pokrzywdzonego i plan naprawy |
+| Skrupulatność | Rada | Języki | Rzetelna komunikacja i słuchanie |
+| Roztropność | Rozum | Rozróżnianie duchów | Analiza argumentów i skutków decyzji |
+| Nadzieja | Mądrość | Proroctwo | Refleksja nad przyszłością w świetle wiary |
+
+Ćwiczenia służą rozwijaniu umiejętności i postaw; ich wykonanie nie potwierdza posiadania nadprzyrodzonego daru. Charyzmat uzdrawiania nie zastępuje leczenia, a proroctwo nie stanowi podstawy gwarantowania przyszłych zdarzeń. W rozeznawaniu charyzmatów istotne są dobro wspólne, odpowiedzialność i kryteria wskazane w 1 Kor 12–14 oraz KKK 799–801.
+
+## 45. Studium przypadku: tradycja a dobro osoby
+
+Rodzina pielęgnuje zwyczaj wspólnej modlitwy i pracy w ogrodzie. Jeden z domowników z powodu choroby potrzebuje zmiany rytmu zajęć. Grupa rozpoznaje wartość tradycji, stan zdrowia, dostępne formy uczestnictwa oraz potrzebę odpoczynku. Pobożność nie wymaga ignorowania ograniczeń zdrowotnych. Roztropność pozwala dostosować praktykę, sprawiedliwość rozdzielić obowiązki, a miłość zachować więź bez przymusu.
+
+## 46. Studium przypadku: spór o zakres normy
+
+Uczestnik powołuje się na przepis religijny, aby uzasadnić decyzję dotyczącą majątku innego członka rodziny. Katecheta odczytuje kan. 3a, 4a i 11a Księgi Ia. Grupa rozróżnia duchowy sens gospodarowania, faktyczne uprawnienia właściciela oraz kompetencje właściwych organów. Uczestnicy wskazują, jakie dokumenty i informacje należałoby ustalić, zamiast przyjmować, że sama deklaracja religijna zmienia stan prawny.
+
+## 47. Źródła i stan opracowania
+
+- [Księga Ia](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/01a_ksiega_Ia_podstawy_i_normy.md), kan. 1a–11a.
+- Księga IVa, kan. 34–43, 46–52, 82.
+- KKK 799–801, 1830–1832, 1954–1960; KPK 748 § 2.
+- Sobór Watykański II, Dignitatis humanae, 2.
+- Jan Paweł II, Laborem exercens, 6 i 19.
+- Mt 22,34–40; 1 Kor 12–14.
+
+Rozwinięto relacje prawa, godności, Rodu, pracy, darów i charyzmatów z siedmioma cnotami. Pozostaje pogłębienie przygotowania sakramentalnego, egzegezy i metodyki, weryfikacja odsyłaczy oraz multimedia.
