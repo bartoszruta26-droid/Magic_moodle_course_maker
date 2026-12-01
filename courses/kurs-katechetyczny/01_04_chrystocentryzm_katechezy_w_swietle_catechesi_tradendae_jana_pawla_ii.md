@@ -812,3 +812,38 @@ Karta ma być wykorzystywana przy przygotowywaniu kolejnych materiałów. Jeżel
 ### 42.1. Kryteria bibliograficzne
 
 W końcowej bibliografii należy rozdzielić źródła pierwotne, dokumenty Magisterium, księgi repozytorium Objawienie, literaturę teologiczną oraz badania pedagogiczne. Numeracja cytowań powinna być spójna z przyjętym standardem kursu. W niniejszym przebiegu przygotowano wykaz roboczy dwunastu publikacji specjalistycznych; nie potwierdzono niezależnie ich metadanych katalogowych ani dostępności pełnych tekstów.
+
+## 43. Konkordancja źródłowa adhortacji Catechesi tradendae
+
+Kontrola z 1 grudnia 2026 r.: odczytano angielską wersję dokumentu na oficjalnej stronie Stolicy Apostolskiej, nr 1–23. [Tekst źródłowy](https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html). Poniższe ujęcie stanowi syntezę i zastosowanie dydaktyczne, a nie cytat.
+
+| Numer | Potwierdzony temat | Wniosek dla kursu |
+|---|---|---|
+| 1–4 | Misja katechetyczna i geneza adhortacji | Umiejscowienie dokumentu w historii nauczania |
+| 5–6 | Osoba Chrystusa i przekazywanie Jego nauki | Rozróżnienie treści i autorytetu nauczania |
+| 7–9 | Jedność osoby, słowa i życia Nauczyciela | Ocena spójności komentarza i postępowania |
+| 10–13 | Tradycja apostolska i historia katechezy | Rozpoznanie ciągłości przekazu |
+| 14–17 | Prawo do formacji, odpowiedzialność i odnowa | Dostępność, wolność sumienia i jakość metod |
+| 18–20 | Katecheza w ewangelizacji i dojrzewanie wiary | Rozpoznanie potrzeb początkujących |
+| 21–23 | Systematyczność, doświadczenie i sakramenty | Powiązanie programu z życiem liturgicznym |
+
+### 43.1. Korekta statusu kontroli
+
+Niniejszy odczyt potwierdza podstawowe odniesienia jednostek 23 i 30.1 w zakresie numerów 5–9 oraz 18–23. Numery 27, 30–31 i 55–58 nie zostały zweryfikowane w tym przebiegu. Nie należy rozszerzać statusu kontroli na całą adhortację ani na inne dokumenty.
+
+## 44. Pracownia projektowania odpowiedzialności katechetycznej
+
+W zastosowaniu CT 14–17 organizator rozdziela zadania pomiędzy autora komentarza, recenzenta teologicznego, prowadzącego warsztaty i administratora witryny. Każdy odpowiada za inny aspekt jakości. Recenzent sprawdza poprawność interpretacji, a administrator dostępność materiału i działanie odsyłaczy. Uczestnik powinien móc zgłosić nieścisłość bez ujawniania swoich przekonań religijnych.
+
+| Zdarzenie | Odpowiedzialność | Kryterium zamknięcia |
+|---|---|---|
+| Błędne przypisanie cytatu | Autor i recenzent | Poprawny tekst i odsyłacz |
+| Niedostępny diagram | Administrator | Czytelny opis zastępczy |
+| Niejednoznaczne polecenie | Prowadzący | Zadanie z jasnym kryterium |
+| Zgłoszenie krzywdy | Osoba odpowiedzialna za ochronę uczestników | Działanie zgodne z procedurą ochronną |
+
+Ćwiczenie: zespół otrzymuje materiał, którego komentarz jest poprawny, lecz odsyłacz prowadzi do innego dokumentu. Przygotowuje kartę korekty z datą, zakresem zmiany i osobą odpowiedzialną. Nie zmienia interpretacji tylko po to, aby dopasować ją do błędnie wskazanego źródła.
+
+## 45. Kontrola redundancji — przygotowanie audytu
+
+Do końcowego porównania należy wyodrębnić jednostki 12, 21, 28 i 29 oraz porównać je z macierzami lekcji 1.2 i 1.3. Zachować należy perykopy i ćwiczenia charakterystyczne dla chrystocentryzmu. Jeżeli pełna macierz powtarza wcześniejszą lekcję bez istotnego wkładu, zastąpić ją odsyłaczem i tabelą samych nowych zastosowań. Jednostki 35–38 należy analogicznie porównać z opracowaniem pedagogicznym lekcji 1.3. Jest to plan kontroli, nie deklaracja wykonanego audytu.
