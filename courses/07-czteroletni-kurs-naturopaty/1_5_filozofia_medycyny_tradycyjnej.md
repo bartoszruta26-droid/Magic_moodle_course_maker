@@ -129,4 +129,18 @@ Kryteria: poprawność historyczna, rozróżnienie kategorii poznawczych, bezpie
 
 ## Materiały zewnętrzne
 
-Do uzupełnienia w drugim przebiegu.
+| Sekcje | Źródło | Cel dydaktyczny |
+|---|---|---|
+| 1–3, 19 | [WHO: Global traditional medicine strategy 2025–2034](https://www.who.int/publications/i/item/9789240113176) | Ramy integracji, bezpieczeństwa i oceny dowodów |
+| 2, 16 | [WHO: Global research priorities and agenda 2025–2034](https://www.who.int/publications/i/item/9789240124738) | Priorytety badawcze, publikacja z 16.09.2026 |
+| 6, 12, 17 | [NCCIH: Traditional Chinese Medicine](https://www.nccih.nih.gov/health/traditional-chinese-medicine-what-you-need-to-know) | Ryzyko preparatów i zabiegów |
+| 7, 17 | [NCCIH: Ayurvedic Medicine](https://www.nccih.nih.gov/health/ayurvedic-medicine-in-depth?uid=42f850e6b94958s16) | Toksyczność i ograniczenia dowodów |
+| 10, 19 | [WHO: Second Global Summit on Traditional Medicine](https://www.who.int/publications/m/item/second-who-global-summit-on-traditional-medicine-2025) | Wiedza rdzennych społeczności i współpraca |
+| 1, 16, 19 | [United Nations — WHO Highlights the Role of Traditional Medicine in Global Health Systems (YouTube)](https://www.youtube.com/watch?v=5ASRtgkVOxc) | Wywiady o badaniach i standardach |
+| 18–19 | [WHO — Traditional, complementary and integrative medicine strengthens health systems (YouTube)](https://www.youtube.com/watch?v=XRjZSD7HIfo) | Omówienie strategii integracji |
+
+Odnośniki oraz opisy zweryfikowano w publicznych wynikach wyszukiwania 01.12.2026. Nagrania anglojęzyczne; nie potwierdzono dostępności polskich napisów, nie odtworzono pełnych filmów i nie przeprowadzono audytu licencji. Wykorzystano wyłącznie odnośniki.
+
+**Zadanie multimedialne:** po zapoznaniu się z oboma filmami porównaj deklaracje instytucjonalne z celami strategii WHO. Wskaż, które dotyczą badań, bezpieczeństwa, integracji oraz ochrony wiedzy tradycyjnej. Deklaracja polityki zdrowotnej nie jest dowodem skuteczności konkretnej terapii.
+
+**Status:** dwa przebiegi redakcyjne zakończone.
