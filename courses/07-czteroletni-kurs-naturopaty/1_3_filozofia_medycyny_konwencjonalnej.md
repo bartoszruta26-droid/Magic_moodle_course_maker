@@ -459,9 +459,22 @@ flowchart TD
 5. NCCIH. *Are You Considering a Complementary Health Approach?* — https://www.nccih.nih.gov/health/are-you-considering-a-complementary-health-approach
 6. WHO. *Global traditional medicine strategy 2025–2034* — https://www.who.int/publications/i/item/9789240113176
 
-## Materiały multimedialne i społecznościowe
+## Materiały multimedialne i społecznościowe — przebieg drugi
 
-Drugi przebieg redakcyjny: dobór i weryfikacja materiałów do konkretnych sekcji rozdziału.
+Poniższe odnośniki prowadzą do rzeczywistych, publicznie dostępnych materiałów źródłowych ustalonych podczas redakcji. Ich przydatność dydaktyczna i zgodność licencyjna przy ponownym rozpowszechnianiu pozostają przedmiotem oceny prowadzącego; samo zamieszczenie odnośnika nie oznacza przeniesienia praw do treści.
+
+| Zagadnienie rozdziału | Materiał i język | Rodzaj wykorzystania |
+|---|---|---|
+| 1.3.1–1.3.4: organizacja ciała człowieka i podstawa modelu biomedycznego | [OpenStax Anatomy and Physiology 2e (Lecture), Chapter 1](https://www.youtube.com/watch?v=S7zotcKzHag) — wykład w języku angielskim, YouTube | Wizualizacja poziomów organizacji ciała; materiał uzupełniający do anatomii i fizjologii |
+| 1.3.1–1.3.4: pojęcia anatomiczne i fizjologiczne | [Chapter 1 Recorded Lecture — OpenStax Anatomy and Physiology](https://www.youtube.com/watch?v=BhmhqyNzLls) — wykład w języku angielskim, YouTube | Wprowadzenie do nauk biomedycznych i kontekstu nauczania |
+| 1.3.21–1.3.24: etyka, dostęp i koordynacja | [WHO — Integrated people-centred care](https://www.who.int/health-topics/integrated-people-centered-care) — język angielski, zasób publiczny | Organizacja opieki według potrzeb osoby i społeczności |
+| 1.3.15–1.3.16, 1.3.31: opieka ciągła | [WHO — Primary health care](https://www.who.int/news-room/fact-sheets/detail/primary-health-care) — język angielski | Profilaktyka, leczenie, rehabilitacja i opieka paliatywna |
+| 1.3.27–1.3.29: integracja i bezpieczeństwo | [WHO — Traditional, Complementary and Integrative Medicine](https://www.who.int/Health-Topics/Traditional-Complementary-and-Integrative-Medicine) — język angielski | Rozróżnienie systemów medycznych i zasad ich integracji |
+| 1.3.28: zioła, preparaty i bezpieczeństwo | [NCCIH — Safe Use of Complementary Health Products and Practices](https://www.nccih.nih.gov/health/safety) — język angielski | Przegląd ryzyka, interakcji i kryteriów bezpiecznego stosowania |
+| 1.3.27–1.3.30: współdecydowanie | [NCCIH — Are You Considering a Complementary Health Approach?](https://www.nccih.nih.gov/health/are-you-considering-a-complementary-health-approach) — język angielski | Krytyczne pytania do oceny metod komplementarnych |
+| 1.3.31: integracja opieki | [WHO — Integration of traditional, complementary and integrative medicine into health systems](https://www.who.int/publications/i/item/9789240110397) — język angielski | Ramy koordynacji i odpowiedzialności systemowej |
+
+**Zasady doboru kolejnych materiałów:** dostępne są również Vimeo, Dailymotion, Facebook, Instagram, Pinterest, RuTube, VK i otwarte repozytoria polskich, rosyjskich, azjatyckich i światowych uczelni; dodawać materiały także w językach obcych, ale wyłącznie po sprawdzeniu istnienia adresu i zgodności z treścią konkretnej sekcji. Nie dodawać samych wyników wyszukiwania jako potwierdzonych filmów. Preferować wykłady akademickie, demonstracje procedur, organizacje ochrony zdrowia i uzasadnione komentarze krytyczne.
 
 ---
-**Stan rozdziału:** pierwszy przebieg merytoryczny opracowany 2026-12-01; drugi przebieg do wykonania sekwencyjnie.
+**Stan rozdziału:** dwa kolejne przebiegi ukończone 2026-12-01 — merytoryczny, następnie źródłowy.
