@@ -437,3 +437,71 @@ Katecheta przypisał papieskiej encyklice katalog siedmiu cnót Księgi IVa. Ucz
 30. Jakie granice należy zachować w kierownictwie duchowym?
 
 Źródło: [Księga XII — Objawienia](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/12_ksiega_XII_objawienia.md), aktualna macierz siedmiu stopni jednego aktu, odczytana z main. Zastosowania dydaktyczne i harmonogram warsztatu stanowią propozycje opracowania. Status: pierwszy przebieg merytoryczny trwa; następnie analiza Księgi XCIX i rozwinięcie społecznej nauki Kościoła.
+
+## 41. Spektrum cnót i wad w pięciu formach posługi — Księga XCIX
+
+Kan. 780–789 ustanawiają zasadę odróżniania osoby od czynu, emocji od decyzji oraz szkody od stopnia osobistej odpowiedzialności. Dla katechety oznacza to konieczność zastąpienia etykiet moralnych analizą konkretnych zachowań. Wada główna jest dyspozycją, a nie nazwą każdego podobnego zewnętrznie działania. KKK 1750–1756 i 1735 stanowią podstawę porównania przedmiotu, intencji, okoliczności i poczytalności.
+
+| Dobro | Granica wymagająca rozeznania | Wypaczenie | Zadanie katechety |
+|---|---|---|---|
+| Duma z osiągnięcia | Potrzeba uznania za wszelką cenę | Pycha i pogarda | Uczyć wdzięczności i prawdziwej samooceny |
+| Stanowczość | Nieproporcjonalna reakcja | Zemsta i agresja | Uczyć ochrony granic bez poniżania |
+| Odpoczynek | Zaniedbanie realnego zobowiązania | Acedia | Rozróżniać regenerację i uchylanie się od dobra |
+| Gospodarność | Gromadzenie kosztem należnego dobra | Chciwość | Uczyć odpowiedzialnego gospodarowania |
+| Koneserstwo | Utrata miary | Nieumiarkowanie | Uczyć kultury stołu bez zawstydzania |
+| Higiena i troska o ciało | Instrumentalizacja osoby | Nieczystość | Chronić godność i prywatność |
+| Podziw i współradość | Porównywanie kosztem własnej wartości | Zazdrość | Uczyć uznawania dobra innych |
+
+Tabela stanowi syntezę preambuły Księgi XCIX oraz propozycję dydaktyczną. Granice nie są automatycznym rozpoznaniem grzechu. Konieczne jest uwzględnienie konkretnego czynu, wiedzy i dobrowolności.
+
+### 41.1. Osiem kategorii rozeznawania
+
+Kan. 782 rozróżnia potrzebę naturalną, cnotę, temperament, emocję, pragnienie, wadę, grzech i szkodę. Rozróżnienie jest szczególnie ważne podczas kierownictwa duchowego, gdzie uczestnik może opisywać spontaniczne przeżycia. Sama emocja nie przesądza o winie; jednocześnie szkoda może wymagać naprawy nawet wtedy, gdy odpowiedzialność sprawcy jest ograniczona. Katecheta nie wydaje diagnozy klinicznej ani nie zastępuje spowiednika.
+
+### 41.2. Duma i pokora w przepowiadaniu
+
+Kan. 790–797 wskazują, że uznanie własnych osiągnięć może odpowiadać prawdzie. Prowadzący może przedstawiać własne doświadczenie i kompetencje, podając ich rzeczywisty zakres. Wypaczenie następuje wtedy, gdy wykorzystuje autorytet do uciszania krytyki, przywłaszcza cudze zasługi lub odmawia sprostowania błędu. Pokora oznacza prawdziwe widzenie siebie, nie negowanie kwalifikacji. W homilii, konferencji i świadectwie należy odróżniać własną interpretację od treści źródła.
+
+### 41.3. Stanowczość i pokój w kierownictwie duchowym
+
+Kan. 798–805 rozróżniają spontaniczny gniew, oburzenie moralne, obronę granic, urazę, agresję i zemstę. Prowadzący nie może traktować sprzeciwu uczestnika jako dowodu nieposłuszeństwa Bogu. Osoba pokrzywdzona zachowuje prawo do ochrony także wtedy, gdy odczuwa silne emocje. Przebaczenie, pojednanie i odbudowa zaufania są odrębne; bezpieczeństwo ma pierwszeństwo przed naciskiem na przywrócenie relacji.
+
+### 41.4. Odpoczynek i dostępność katechezy
+
+Kan. 806–808 uznają odpoczynek, sen i regenerację za dobra. Harmonogram katechezy powinien uwzględniać pracę, opiekę nad bliskimi, stan zdrowia i możliwości poznawcze. Nieobecność nie dowodzi acedii. Uczestnik może potrzebować materiału asynchronicznego, krótszych zajęć lub przerwy. W przypadku utrzymujących się objawów chorobowych należy zachęcać do właściwej konsultacji, zamiast przypisywać objawom automatycznie znaczenie moralne.
+
+## 42. Warsztat rozeznawania bez etykietowania
+
+Uczestnicy analizują sytuację w trzech odrębnych wymiarach zgodnie z kan. 784: przedmiot czynu, osobista odpowiedzialność i skutki wymagające naprawy. Wypełniają kartę: fakty obserwowalne; informacje nieznane; dobro zagrożone; możliwe interpretacje; proporcjonalna odpowiedź; sposób sprawdzenia skutków. Nie przypisują rozmówcy ukrytych motywów bez podstaw.
+
+**Przypadek 7 — stanowczość:** uczestniczka odmawia ujawnienia historii rodzinnej podczas zajęć. Prowadzący respektuje odmowę i oferuje zadanie na fikcyjnym przykładzie. Ocenia wykonanie zadania, a nie gotowość do zwierzeń.
+
+**Przypadek 8 — duma:** młody uczestnik cieszy się z przygotowanej prezentacji. Katecheta uznaje wysiłek, zachęca do podziękowania współpracownikom i przyjęcia informacji zwrotnej. Sama radość z osiągnięcia nie jest podstawą zarzutu pychy.
+
+**Przypadek 9 — odpoczynek:** opiekun osoby zależnej opuszcza spotkanie z powodu wyczerpania. Katecheta proponuje materiał do samodzielnej pracy i uzgadnia realny termin, nie stawiając diagnozy moralnej.
+
+## 43. Społeczny wymiar posługi słowa
+
+Katolicka nauka społeczna pozwala powiązać formację religijną z odpowiedzialnością za warunki życia innych osób. Godność, dobro wspólne, solidarność i pomocniczość nie są jedynie tematami wykładu, lecz kryteriami organizacji samego kursu. Kompendium nauki społecznej Kościoła 160–196 stanowi podstawę dalszej konkordancji.
+
+| Zasada | Praktyka w kursie | Przykład błędu |
+|---|---|---|
+| Godność | Równy szacunek i dostępność | Publiczne zawstydzanie |
+| Dobro wspólne | Wspólne zasoby i przejrzyste reguły | Faworyzowanie wybranych |
+| Solidarność | Pomoc osobom napotykającym bariery | Obojętność wobec wykluczenia |
+| Pomocniczość | Wspieranie rodziny i samodzielności | Przejmowanie decyzji bez potrzeby |
+
+Laborem exercens 6 podkreśla podmiotowy wymiar pracy. W organizacji katechezy oznacza to szacunek dla pracy prowadzących i uczestników, realistyczne obciążenia i uczciwe uzgodnienia. Sollicitudo rei socialis 38 przedstawia solidarność jako trwałe zaangażowanie na rzecz dobra wspólnego. Zastosowaniem może być projekt pomocy, którego zakres wynika z rzeczywistych potrzeb adresatów, a nie z chęci wykazania własnej pobożności.
+
+## 44. Pytania kontrolne i źródła
+
+31. Jak odróżnić potrzebę naturalną od wady?
+32. Dlaczego szkoda i osobista wina wymagają osobnych ocen?
+33. Kiedy uzasadniona duma przechodzi w pychę?
+34. Jak chronić stanowczość uczestnika bez akceptowania agresji?
+35. Jak zasada pomocniczości wpływa na relację katechety z rodziną?
+36. Jak zaplanować dostępny kurs dla osoby obciążonej obowiązkami opiekuńczymi?
+
+Źródła: [Księga XCIX](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), preambuła i kan. 780–808, odczytane w niniejszym przebiegu; KKK 1735, 1750–1756; Kompendium nauki społecznej Kościoła 160–196; Jan Paweł II, Laborem exercens 6, Sollicitudo rei socialis 38. Odniesienia do dokumentów katolickich wymagają ponownej kontroli w audycie bibliograficznym.
+
+Status: pierwszy przebieg merytoryczny trwa. Następny etap: rozwinięcie metod trzech obrządków i scenariuszy pięciu form posługi.
