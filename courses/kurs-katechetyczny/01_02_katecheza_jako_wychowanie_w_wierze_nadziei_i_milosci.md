@@ -724,6 +724,125 @@ Informacja zwrotna powinna wskazywać konkretny element pracy, jego znaczenie i 
 28. Czy pomoc uzasadnia przejęcie decyzji odbiorcy? — Nie, należy respektować jego podmiotowość i właściwe granice prawne.
 
 
+### 49.11. Metodyka praktykowania siedmiu cnót
+
+Ćwiczenie cnoty wymaga powiązania rozumienia dobra z dobrowolnym działaniem i refleksją nad jego skutkami. Księga IVa, kan. 34–43, stanowi podstawę katalogu; poniższe ćwiczenia są propozycjami pedagogicznymi, a nie dodatkowymi normami sakramentalnymi.
+
+```mermaid
+flowchart TD
+ A["Rozpoznanie dobra"] --> B["Wybór cnoty"]
+ B --> C["Ustalenie granic i środków"]
+ C --> D["Dobrowolne działanie"]
+ D --> E["Ocena skutków"]
+ E --> F{"Czy potrzebna jest korekta?"}
+ F -->|Tak| C
+ F -->|Nie| G["Utrwalenie dobrej praktyki"]
+ G --> A
+ classDef source fill:#e1e9fa,stroke:#46649c,color:#172b50
+ classDef action fill:#e0f0df,stroke:#39734b,color:#173d25
+ classDef review fill:#fff0d3,stroke:#99722b,color:#503b16
+ class A,B source
+ class C,D,G action
+ class E,F review
+```
+
+*Rycina 5. Cykl ćwiczenia cnoty i odpowiedzialnej korekty.*
+
+#### 49.11.1. Pobożność — Cierpliwość i Służenie
+
+**Ćwiczenie:** Uzgodniona pomoc bliskiemu. Uczestnik najpierw opisuje sytuację bez przypisywania innym osobom ukrytych intencji. Następnie określa dobro, które chce chronić, oraz sprawdza własne kompetencje, dostępne środki i zgodę zainteresowanych. Wybiera jeden osiągalny krok, ustala termin i sposób rozpoznania jego skutków.
+
+**Pytanie refleksyjne:** Czy pomoc odpowiada jego potrzebie?
+
+**Ryzyko błędnego zastosowania:** Zastępowanie cudzej decyzji własną. Prowadzący omawia różnicę między zamiarem a skutkiem oraz możliwość zmiany planu. Ocena dotyczy argumentacji i wykonania zadania, nie przypisywania uczestnikowi określonego charyzmatu ani mierzenia łaski. Związek cnoty, daru i charyzmatu wynika z macierzy Księgi IVa; ćwiczenie nie jest metodą wywoływania nadprzyrodzonych zjawisk.
+
+#### 49.11.2. Umiarkowanie — Dociekliwość i Kreatywna inspiracja
+
+**Ćwiczenie:** Bilans pracy, odpoczynku i wydatków. Uczestnik najpierw opisuje sytuację bez przypisywania innym osobom ukrytych intencji. Następnie określa dobro, które chce chronić, oraz sprawdza własne kompetencje, dostępne środki i zgodę zainteresowanych. Wybiera jeden osiągalny krok, ustala termin i sposób rozpoznania jego skutków.
+
+**Pytanie refleksyjne:** Czy plan pozostawia miejsce na regenerację?
+
+**Ryzyko błędnego zastosowania:** Mylenie umiaru z wyrzeczeniem koniecznych dóbr. Prowadzący omawia różnicę między zamiarem a skutkiem oraz możliwość zmiany planu. Ocena dotyczy argumentacji i wykonania zadania, nie przypisywania uczestnikowi określonego charyzmatu ani mierzenia łaski. Związek cnoty, daru i charyzmatu wynika z macierzy Księgi IVa; ćwiczenie nie jest metodą wywoływania nadprzyrodzonych zjawisk.
+
+#### 49.11.3. Męstwo — Moc i Czyny mocy
+
+**Ćwiczenie:** Bezpieczne zgłoszenie naruszenia. Uczestnik najpierw opisuje sytuację bez przypisywania innym osobom ukrytych intencji. Następnie określa dobro, które chce chronić, oraz sprawdza własne kompetencje, dostępne środki i zgodę zainteresowanych. Wybiera jeden osiągalny krok, ustala termin i sposób rozpoznania jego skutków.
+
+**Pytanie refleksyjne:** Czy działanie chroni osobę zagrożoną?
+
+**Ryzyko błędnego zastosowania:** Podejmowanie niepotrzebnego ryzyka. Prowadzący omawia różnicę między zamiarem a skutkiem oraz możliwość zmiany planu. Ocena dotyczy argumentacji i wykonania zadania, nie przypisywania uczestnikowi określonego charyzmatu ani mierzenia łaski. Związek cnoty, daru i charyzmatu wynika z macierzy Księgi IVa; ćwiczenie nie jest metodą wywoływania nadprzyrodzonych zjawisk.
+
+#### 49.11.4. Sprawiedliwość — Miłosierdzie i Uzdrawianie
+
+**Ćwiczenie:** Naprawienie szkody i ustalenie granic. Uczestnik najpierw opisuje sytuację bez przypisywania innym osobom ukrytych intencji. Następnie określa dobro, które chce chronić, oraz sprawdza własne kompetencje, dostępne środki i zgodę zainteresowanych. Wybiera jeden osiągalny krok, ustala termin i sposób rozpoznania jego skutków.
+
+**Pytanie refleksyjne:** Czy naprawa odpowiada rzeczywistej szkodzie?
+
+**Ryzyko błędnego zastosowania:** Wymuszanie pojednania. Prowadzący omawia różnicę między zamiarem a skutkiem oraz możliwość zmiany planu. Ocena dotyczy argumentacji i wykonania zadania, nie przypisywania uczestnikowi określonego charyzmatu ani mierzenia łaski. Związek cnoty, daru i charyzmatu wynika z macierzy Księgi IVa; ćwiczenie nie jest metodą wywoływania nadprzyrodzonych zjawisk.
+
+#### 49.11.5. Skrupulatność — Rada i Języki
+
+**Ćwiczenie:** Sprawdzenie źródła i sprostowanie błędu. Uczestnik najpierw opisuje sytuację bez przypisywania innym osobom ukrytych intencji. Następnie określa dobro, które chce chronić, oraz sprawdza własne kompetencje, dostępne środki i zgodę zainteresowanych. Wybiera jeden osiągalny krok, ustala termin i sposób rozpoznania jego skutków.
+
+**Pytanie refleksyjne:** Czy zakres kontroli jest proporcjonalny?
+
+**Ryzyko błędnego zastosowania:** Powtarzanie kontroli pod wpływem lęku. Prowadzący omawia różnicę między zamiarem a skutkiem oraz możliwość zmiany planu. Ocena dotyczy argumentacji i wykonania zadania, nie przypisywania uczestnikowi określonego charyzmatu ani mierzenia łaski. Związek cnoty, daru i charyzmatu wynika z macierzy Księgi IVa; ćwiczenie nie jest metodą wywoływania nadprzyrodzonych zjawisk.
+
+#### 49.11.6. Roztropność — Rozum i Rozróżnianie duchów
+
+**Ćwiczenie:** Porównanie możliwych rozwiązań. Uczestnik najpierw opisuje sytuację bez przypisywania innym osobom ukrytych intencji. Następnie określa dobro, które chce chronić, oraz sprawdza własne kompetencje, dostępne środki i zgodę zainteresowanych. Wybiera jeden osiągalny krok, ustala termin i sposób rozpoznania jego skutków.
+
+**Pytanie refleksyjne:** Jakie fakty mogłyby zmienić decyzję?
+
+**Ryzyko błędnego zastosowania:** Odkładanie decyzji bez uzasadnienia. Prowadzący omawia różnicę między zamiarem a skutkiem oraz możliwość zmiany planu. Ocena dotyczy argumentacji i wykonania zadania, nie przypisywania uczestnikowi określonego charyzmatu ani mierzenia łaski. Związek cnoty, daru i charyzmatu wynika z macierzy Księgi IVa; ćwiczenie nie jest metodą wywoływania nadprzyrodzonych zjawisk.
+
+#### 49.11.7. Nadzieja — Mądrość i Proroctwo
+
+**Ćwiczenie:** Plan osiągalnych kroków w trudności. Uczestnik najpierw opisuje sytuację bez przypisywania innym osobom ukrytych intencji. Następnie określa dobro, które chce chronić, oraz sprawdza własne kompetencje, dostępne środki i zgodę zainteresowanych. Wybiera jeden osiągalny krok, ustala termin i sposób rozpoznania jego skutków.
+
+**Pytanie refleksyjne:** Co pozostaje w zakresie naszego działania?
+
+**Ryzyko błędnego zastosowania:** Obiecywanie pewnego wyniku. Prowadzący omawia różnicę między zamiarem a skutkiem oraz możliwość zmiany planu. Ocena dotyczy argumentacji i wykonania zadania, nie przypisywania uczestnikowi określonego charyzmatu ani mierzenia łaski. Związek cnoty, daru i charyzmatu wynika z macierzy Księgi IVa; ćwiczenie nie jest metodą wywoływania nadprzyrodzonych zjawisk.
+
+
+### 49.12. Warsztat rodzinny: podział obowiązków i ochrona odpoczynku
+
+Rodzina analizuje tygodniowy rozkład pracy zarobkowej, nauki, opieki, czynności domowych i odpoczynku. Każdy uczestnik może wskazać zadania, które wykonuje, oraz ograniczenia, których inni nie dostrzegają. Dzieci uczestniczą stosownie do wieku, bez przejmowania odpowiedzialności dorosłych za utrzymanie rodziny. Celem nie jest identyczna liczba godzin pracy każdej osoby, lecz sprawiedliwy podział uwzględniający możliwości i potrzeby.
+
+| Etap | Czynność | Rezultat |
+|---|---|---|
+| Rozpoznanie | Spis obowiązków i potrzeb | Wspólny obraz sytuacji |
+| Rozeznanie | Ustalenie ograniczeń i zasobów | Realistyczne możliwości |
+| Uzgodnienie | Podział zadań za zgodą uczestników | Plan tygodnia |
+| Weryfikacja | Rozmowa po tygodniu | Korekta obciążenia |
+
+Prowadzący nie wymaga ujawniania prywatnych finansów ani problemów zdrowotnych na forum grupy. Można posłużyć się fikcyjnym gospodarstwem domowym. W przypadku przemocy lub przymusu zwykłe negocjacje rodzinne mogą być niewłaściwe; pierwszeństwo ma bezpieczeństwo osoby zagrożonej.
+
+### 49.13. Karta obserwacji praktyki
+
+| Pytanie | Zapis uczestnika |
+|---|---|
+| Jakie dobro chronię? | |
+| Jaką cnotę ćwiczę? | |
+| Jakie działanie wybieram? | |
+| Czy respektuję zgodę i kompetencje? | |
+| Jak rozpoznam rezultat? | |
+| Co zmienię po uzyskaniu nowych informacji? | |
+
+Karta może być przechowywana przez uczestnika bez przekazywania jej katechecie. W przypadku oceny kursowej wystarczy anonimowy przykład lub opis fikcyjnej sytuacji. Wychowanie do sumienia nie wymaga publicznego ujawniania grzechów, intymnych doświadczeń ani danych medycznych.
+
+### 49.14. Studium przypadku: granice skrupulatności
+
+Uczestnik wielokrotnie sprawdza poprawność tej samej modlitwy, obawiając się, że drobne przejęzyczenie unieważnia jego praktykę. Katecheta odróżnia staranność od zachowania napędzanego lękiem, nie wzmacnia powtarzanych kontroli i nie stawia diagnozy. Jeżeli trudności utrudniają codzienne funkcjonowanie, wskazuje możliwość konsultacji ze specjalistą zdrowia psychicznego. Kan. 40 Księgi IVa pozwala omówić skrupulatność jako troskę o prawdę i sumienie bez utożsamiania jej z przymusem.
+
+### 49.15. Pytania kontrolne
+
+29. Dlaczego ocena skutków należy do ćwiczenia cnoty? — Umożliwia korektę działania i rozpoznanie jego rzeczywistego wpływu na innych.
+30. Czy odwaga wymaga podejmowania każdego ryzyka? — Nie; męstwo współdziała z roztropnością.
+31. Jak rozróżnić skrupulatność od przymusowego sprawdzania? — Staranność jest proporcjonalna do celu, a uporczywe sprawdzanie może wymagać specjalistycznego wsparcia.
+32. Czy sprawiedliwy podział obowiązków oznacza identyczne obciążenie? — Nie; uwzględnia możliwości, potrzeby i odpowiedzialność uczestników.
+
+
 ## 50. Stan redakcyjny
 
 Przekroczono minimalny próg objętości. Dodano formację w cyklu życia, przygotowanie sakramentalne, kartę pracy i kryteria oceny. Rozwinięto egzegezę i nauczanie społeczne; pozostaje dalsze pogłębienie, selekcja multimediów, sprawdzenie bibliografii oraz test eksportu grafik do Moodle.
