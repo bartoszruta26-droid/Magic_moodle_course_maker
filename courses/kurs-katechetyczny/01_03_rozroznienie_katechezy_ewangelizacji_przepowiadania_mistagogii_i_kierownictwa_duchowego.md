@@ -856,3 +856,41 @@ Uczestnik rozróżnia przesłankę, wniosek, świadectwo osobiste i interpretacj
 Uczestnik wybiera fragment dotyczący problemu zła i oddziela twierdzenia teologiczne od opisu zdarzeń oraz oceny moralnej. Zestawia je z rozróżnieniami Księgi XCIX dotyczącymi emocji, czynów, szkody i odpowiedzialności. Nie interpretuje choroby, niepełnosprawności ani doświadczenia przemocy jako dowodu winy osoby cierpiącej. Opracowuje plan wsparcia fikcyjnej osoby, uwzględniając ochronę zdrowia, bezpieczeństwa i godności.
 
 Stan biblioteki: sześć odsyłaczy. Kolejne materiały powinny uzupełnić przepowiadanie i różnorodność językową. Pełny audyt wszystkich sześciu nagrań pozostaje otwarty.
+
+### 50.18. Homiletyka — wykłady akademickie
+
+| Nagranie | Autor i publikacja | Zastosowanie |
+|---|---|---|
+| [Fr. John Meier, Spring 2019 Marten Lecture in Preaching](https://www.youtube.com/watch?v=kgbGuBj_oM8) | John Meier, John S. Marten Program in Homiletics, 21.08.2019 | Teoria i praktyka przepowiadania podczas Mszy |
+| [Recovering Our Voice: Reflections on Catholic Preaching before the Second Vatican Council](https://www.youtube.com/watch?v=_OFjProbR_w) | Guerric DeBona OSB, John S. Marten Program in Homiletics and Liturgics, 28.10.2015 | Historia homiletyki katolickiej |
+
+Oba anglojęzyczne wykłady pochodzą z programu University of Notre Dame. Metadane i opisy potwierdzono w wynikach indeksowania YouTube 1.12.2026. Pierwszy wykład odbył się 8.02.2019, drugi 26.10.2015; daty w tabeli oznaczają publikację filmów. Pełnej treści nie odsłuchano.
+
+#### Karta G — homilia i katecheza
+
+Przed odsłuchem uczestnik porównuje funkcję homilii w liturgii z funkcją wykładu katechetycznego. W trakcie nagrania Meiera identyfikuje przykłady warsztatu kaznodziei, zapisując znaczniki czasu i rozróżniając wypowiedzi autora od norm powszechnych. Po odsłuchu przygotowuje konspekt komentarza katechetycznego do Łk 24,13–35: kontekst perykopy, główna myśl, odniesienie do życia i pytanie do refleksji. Ćwiczenie nie jest symulacją sprawowania urzędu liturgicznego.
+
+#### Karta H — historia przepowiadania
+
+Na podstawie nagrania DeBony uczestnik sporządza oś przemian historycznych. Każde twierdzenie opatruje wskazaniem źródła lub znacznikiem czasu. Porównuje historyczne praktyki z nauczaniem Soboru Watykańskiego II, w szczególności Sacrosanctum Concilium 52. Rozróżnia opis dawnego zwyczaju, jego ocenę i aktualną normę. Nie zakłada jednolitości wszystkich wspólnot i epok.
+
+### 50.19. Schemat przygotowania komentarza do Pisma Świętego
+
+```mermaid
+flowchart TD
+ A["Tekst biblijny i kontekst"] --> B["Analiza gatunku i znaczenia"]
+ B --> C["Porównanie źródeł teologicznych"]
+ C --> D["Rozpoznanie celu i odbiorcy"]
+ D --> E{"Forma wypowiedzi"}
+ E --> F["Katecheza: wyjaśnienie i ćwiczenie"]
+ E --> G["Przepowiadanie: głoszenie"]
+ E --> H["Mistagogia: związek z celebracją"]
+ F --> I["Kontrola rzetelności i godności osoby"]
+ G --> I
+ H --> I
+ I --> J["Korekta i zastosowanie"]
+```
+
+Schemat wspiera tworzenie materiałów dydaktycznych. Nie nadaje uprawnień do głoszenia homilii w liturgii. Skrupulatność odpowiada za dokładność cytowania, Roztropność za dobór formy, Męstwo za gotowość do podejmowania trudnych pytań, a Sprawiedliwość za uczciwe przedstawianie odmiennych stanowisk. Pobożność, Umiarkowanie oraz Nadzieja ukierunkowują wypowiedź na służbę, odpowiednią długość i konstruktywne zakończenie.
+
+Biblioteka obejmuje obecnie osiem odsyłaczy. Konieczne pozostają weryfikacja wcześniejszych adresów, recenzja pełnych nagrań, uzupełnienie różnorodności językowej i test renderowania.
