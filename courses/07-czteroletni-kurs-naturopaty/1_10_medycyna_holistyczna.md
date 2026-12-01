@@ -327,3 +327,38 @@ PROM opisuje wynik raportowany przez pacjenta, np. funkcję lub nasilenie dolegl
 Po przekazaniu ważnej informacji poproś o opisanie własnymi słowami, co pacjent zrobi w domu i kiedy skontaktuje się z pomocą. Ocena dotyczy jakości wyjaśnienia, nie inteligencji pacjenta. **Praktyka:** uczestnik objaśnia prosty plan monitorowania, a partner odtwarza kolejność działań. Jeżeli nie rozumie, instrukcję trzeba poprawić i ponownie zweryfikować.
 
 **Pytania kontrolne:** Jak uniknąć zawstydzania pacjenta? Co jest sygnałem do ponownego objaśnienia?
+
+
+## 1.10.26. Ograniczenie kosztów i nierówności w dostępie
+
+Przed zaleceniem konsultacji, pomiaru lub zajęć ustal koszty, czas dojazdu, dostępność cyfrową i wymagane wsparcie. Drogi test bez udowodnionej przydatności może pogłębiać nierówności. **Studium:** student porównuje dwa plany dla osoby na wsi z ograniczonym transportem; wskazuje, które działania są niezbędne medycznie, a które fakultatywne. Należy odnotować, czy istnieje finansowana publicznie alternatywa, bez obiecywania refundacji.
+
+**Pytania kontrolne:** Jak uwzględnić koszt utraconego dnia pracy? Dlaczego brak internetu wpływa na wyniki opieki?
+
+
+## 1.10.27. Komplementarność jako dodatek, a nie substytut
+
+Metoda uzupełniająca powinna mieć zdefiniowany cel, analizę dowodów, ryzyka, interakcji oraz punkt przerwania. Można omówić relaksację jako wsparcie dobrostanu, lecz nie wolno podawać jej jako leczenia ostrego zakażenia lub zamiennika leczenia onkologicznego. **Przykład:** pacjent zgłasza zioła przyjmowane równolegle z lekami – dokumentuje się nazwy i dawki oraz zaleca ocenę potencjalnych interakcji u lekarza albo farmaceuty.
+
+**Pytania kontrolne:** Czym różni się działanie uzupełniające od alternatywnego? Kto powinien ocenić interakcje lekowe?
+
+
+## 1.10.28. Krytyczna ocena reklam i świadectw skuteczności
+
+Świadectwo pojedynczej osoby bywa prawdziwym opisem doświadczenia, ale nie jest wiarygodnym oszacowaniem skuteczności. Należy pytać o populację, porównanie, wynik istotny klinicznie, działania niepożądane i konflikt interesów. **Warsztat:** przeanalizuj reklamę preparatu rzekomo „wzmacniającego odporność”, oznacz twierdzenia wymagające dowodów i sformułuj neutralną informację dla pacjenta.
+
+**Pytania kontrolne:** Czemu opis przypadku nie dowodzi efektu? Co oznacza konflikt interesów?
+
+
+## 1.10.29. Kompetencja kulturowa i pokora epistemiczna
+
+Należy pytać o zwyczaje, język i preferencje bez zakładania, że każda osoba z danej społeczności ma identyczne przekonania. Niepożądane jest zarówno lekceważenie tradycji, jak i automatyczne przypisywanie tradycyjnym metodom skuteczności. **Ćwiczenie:** przygotuj wspólny plan dla osoby praktykującej post religijny i przyjmującej przewlekle leki; decyzję o bezpieczeństwie farmakoterapii kieruje się do uprawnionego personelu.
+
+**Pytania kontrolne:** Co odróżnia ciekawość od stereotypizacji? Jak uszanować praktyki religijne i bezpieczeństwo?
+
+
+## 1.10.30. Etapowa ocena skuteczności i bezpieczeństwa
+
+W ustalonym momencie pacjent i zespół porównują mierzalne wyniki z pierwotnym celem. Rozdziela się zmianę objawów, naturalną zmienność, jednoczesne interwencje i potencjalną szkodę. **Studium:** po czterech tygodniach poprawił się sen, lecz pojawiły się zawroty głowy; potrzebna jest ocena objawu i możliwych działań niepożądanych, a nie bezwarunkowa kontynuacja planu.
+
+**Pytania kontrolne:** Jak odnotować zdarzenie niepożądane? Kiedy przerwać interwencję?
