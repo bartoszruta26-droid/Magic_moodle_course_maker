@@ -563,6 +563,17 @@ Metadane i opisy odnaleziono 1.12.2026. Są to materiały agencyjne, nie pełne 
 
 **Zadanie porównawcze:** uczestnik analizuje różnicę między ewangelizacją jako szeroką misją głoszenia Ewangelii a katechezą jako uporządkowaną formacją. Na podstawie KPK 773–774 oraz Księgi Ia, kan. 2a, opracowuje przykład współodpowiedzialności rodziny i wspólnoty. Następnie odróżnia wypowiedź papieską od komentarza agencji prasowej. Zestawienie ma służyć rozwijaniu krytycznej lektury materiałów medialnych.
 
+### Polska praktyka katechetyczna — szkoła i przedszkole
+
+| Materiał | Wydawca, data, język | Zastosowanie |
+|---|---|---|
+| [Katecheza, czyli jak nie zwariować w szkole — ks. Mirosław Tykfer](https://www.youtube.com/watch?v=mmFWNxwyoYY) | 2ryby.pl, 03.12.2020, polski | Krytyczna refleksja nad nauczaniem szkolnym i dyrektorium |
+| [Metody katechetyczne w przedszkolu — Pomysłowa Katecheza](https://www.youtube.com/watch?v=s_f0d-fvI1I) | Diecezja Bielsko-Żywiecka, 26.04.2021, polski | Jednostki 14–16, aktywizacja i dostosowanie metod |
+
+Metadane i opisy sprawdzono 01.12.2026 w publicznym indeksie YouTube. Drugi materiał zawiera opis dziewięciu metod, w tym teatrzyk kamishibai (02:02), kostkę dobrych uczynków (09:16) i drewniane liczmany (14:50). Znaczniki czasu pochodzą z opisu wydawcy; nie wykonano pełnego odsłuchu.
+
+**Warsztat:** po zapoznaniu się z pierwszym materiałem uczestnik identyfikuje dwie trudności nauczania szkolnego i proponuje metody ich rozwiązania bez obwiniania dzieci. Na podstawie drugiego przygotowuje adaptację jednej metody dla grupy przedszkolnej, określając efekt poznawczy, zasady bezpieczeństwa, sposób uwzględnienia różnic rozwojowych i alternatywę dla dziecka z ograniczeniem sprawności ruchowej. Wnioski zestawia z KPK 779 oraz kan. 84–85 Księgi IVa. Ocena dotyczy adekwatności metody, nie deklaracji religijnych dziecka.
+
 ## 46. Stan prac
 
-Pogłębiono chrystocentryzm, pedagogikę patrystyczną, epistemologię, warsztaty i organizację Moodle. Osiągnięto minimalną objętość tekstu. Preferowana objętość 80 000 znaków pozostaje celem dalszego pogłębienia. Rozpoczęto przebieg multimedialny: osiem materiałów z rozpoznanymi metadanymi. Pełna weryfikacja nagrań, dalsza selekcja, bibliografia i audyt końcowy pozostają do wykonania.
+Pogłębiono chrystocentryzm, pedagogikę patrystyczną, epistemologię, warsztaty i organizację Moodle. Osiągnięto minimalną objętość tekstu. Preferowana objętość 80 000 znaków pozostaje celem dalszego pogłębienia. Rozpoczęto przebieg multimedialny: dziesięć materiałów z rozpoznanymi metadanymi. Pełna weryfikacja nagrań, dalsza selekcja, bibliografia i audyt końcowy pozostają do wykonania.
