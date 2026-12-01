@@ -21,103 +21,159 @@ Historia medycyny jest historią poszukiwania pomocy człowiekowi cierpiącemu, 
 
 ### 1.1.1. Starożytne tradycje lecznicze i ich kontekst kulturowy
 
-**Kontekst i pojęcia.** Starożytne tradycje lecznicze i ich kontekst kulturowy należy omawiać jednocześnie w wymiarze opisowym, historycznym i praktycznym. Opisujemy główne koncepcje, ich założenia i funkcje, następnie pytamy o obserwowalne mechanizmy, możliwość pomiaru oraz uwarunkowania społeczne. Nie utożsamiamy długości tradycji ze skutecznością kliniczną. Przykładowo poprawa samopoczucia po odpoczynku może wynikać z redukcji przeciążenia i zmian aktywności autonomicznej, ale nie świadczy automatycznie o skuteczności konkretnej tradycyjnej teorii.
+#### Archeologia opieki i granice rekonstrukcji
 
-**Analiza przyczyn i dowodów.** Rozpatrujemy wieloczynnikowość zdrowia: wiek, choroby współistniejące, odżywienie, sen, ruch, warunki pracy, stres, status socjoekonomiczny i dostęp do pomocy. Weryfikujemy: jaki jest mierzalny punkt końcowy, jaka grupa porównawcza, czy badanie zostało zaślepione, jaka jest wielkość efektu, czy stwierdzono zdarzenia niepożądane. Oddzielamy skuteczność objawową od wpływu na przebieg choroby, umieralność oraz jakość życia.
+Paleopatologia, archeobotanika i analiza pozostałości organicznych dostarczają odmiennych informacji o zdrowiu dawnych społeczeństw. Zmiany zwyrodnieniowe kręgosłupa mogą świadczyć o obciążeniu mechanicznym, ale ich interpretacja wymaga uwzględnienia wieku, budowy ciała i warunków zachowania materiału. Obecność pyłku roślinnego w grobie nie jest wystarczającym dowodem stosowania rośliny jako leku. Trepanacje z cechami gojenia dokumentują przeżycie zabiegu, lecz jego wskazania pozostają często nieznane.
 
-**Praktyka interdyscyplinarna.** Zadaniem ucznia jest stworzenie tabeli: twierdzenie – mechanizm postulowany – dane naukowe – przeciwwskazania – możliwa współpraca z lekarzem, pielęgniarką, fizjoterapeutą lub psychologiem. Przy przykładowym pacjencie z przewlekłym zmęczeniem priorytetem jest wykrycie objawów alarmowych i rozważenie diagnostyki, a nie przypisywanie objawów jednej niepotwierdzonej przyczynie. Działania wspierające mogą obejmować rozmowę, edukację i poprawę nawyków, lecz muszą uwzględniać stan kliniczny.
+Przejście do osiadłego rolnictwa zmieniało ekspozycję na patogeny, żywienie i warunki sanitarne. Zwiększenie gęstości zaludnienia ułatwiało transmisję niektórych zakażeń, a zależność od ograniczonej liczby upraw mogła sprzyjać niedoborom. Nie można jednak uznać wszystkich populacji zbieracko-łowieckich za zdrowsze od wszystkich społeczności rolniczych.
 
-**Bezpieczeństwo i etyka.** Pacjent otrzymuje jasne wyjaśnienie poziomu pewności naukowej, potencjalnych kosztów, ryzyka interakcji preparatów i prawa do przerwania procedury. Nie wolno obiecywać wyleczenia, sugerować odstawienia leków ani opóźniać pomocy przy bólu w klatce piersiowej, duszności, nagłych niedowładach, silnym odwodnieniu czy zaburzeniach świadomości. Osobną kategorią pozostają praktyki duchowe, wykonywane dobrowolnie i bez pozorowania zabiegów medycznych.
+#### Azjatyckie tradycje piśmiennicze
+
+Kompendia Charaki i Suśruty dokumentują rozwój indyjskich koncepcji medycznych, w tym dietetyki, klasyfikacji objawów i chirurgii. Ich zachowane wersje powstawały etapami, dlatego precyzyjne przypisywanie całości jednemu autorowi i jednemu rokowi jest problematyczne. Chiński Huangdi Neijing również jest tekstem kompilowanym, obejmującym modele zależności między organizmem, porami roku i środowiskiem. Historyczne kategorie dosz i qi należy interpretować w ich kontekście, a nie przedstawiać jako odkryte biomarkery.
+
+**Warsztat:** przygotuj trzy odrębne kolumny: obserwacja materialna, interpretacja historyczna, hipoteza biologiczna. Dla każdej informacji określ, jakie dodatkowe świadectwo mogłoby zmienić wniosek.
 
 ### 1.1.2. Medycyna grecko-rzymska i metoda obserwacji
 
-**Kontekst i pojęcia.** Medycyna grecko-rzymska i metoda obserwacji należy omawiać jednocześnie w wymiarze opisowym, historycznym i praktycznym. Opisujemy główne koncepcje, ich założenia i funkcje, następnie pytamy o obserwowalne mechanizmy, możliwość pomiaru oraz uwarunkowania społeczne. Nie utożsamiamy długości tradycji ze skutecznością kliniczną. Przykładowo poprawa samopoczucia po odpoczynku może wynikać z redukcji przeciążenia i zmian aktywności autonomicznej, ale nie świadczy automatycznie o skuteczności konkretnej tradycyjnej teorii.
+#### Korpus hipokratejski
 
-**Analiza przyczyn i dowodów.** Rozpatrujemy wieloczynnikowość zdrowia: wiek, choroby współistniejące, odżywienie, sen, ruch, warunki pracy, stres, status socjoekonomiczny i dostęp do pomocy. Weryfikujemy: jaki jest mierzalny punkt końcowy, jaka grupa porównawcza, czy badanie zostało zaślepione, jaka jest wielkość efektu, czy stwierdzono zdarzenia niepożądane. Oddzielamy skuteczność objawową od wpływu na przebieg choroby, umieralność oraz jakość życia.
+Teksty przypisywane tradycji hipokratejskiej nie są dziełem jednego autora. Traktaty o epidemiach zawierają opisy zmian objawów w kolejnych dniach, co pozwala omawiać narodziny systematycznej obserwacji przebiegu choroby. Traktat o powietrzu, wodach i miejscach uwzględnia środowisko życia. Współczesna epidemiologia środowiskowa rozwija podobne pytania, lecz wykorzystuje odmienne narzędzia pomiarowe i modele przyczynowe.
 
-**Praktyka interdyscyplinarna.** Zadaniem ucznia jest stworzenie tabeli: twierdzenie – mechanizm postulowany – dane naukowe – przeciwwskazania – możliwa współpraca z lekarzem, pielęgniarką, fizjoterapeutą lub psychologiem. Przy przykładowym pacjencie z przewlekłym zmęczeniem priorytetem jest wykrycie objawów alarmowych i rozważenie diagnostyki, a nie przypisywanie objawów jednej niepotwierdzonej przyczynie. Działania wspierające mogą obejmować rozmowę, edukację i poprawę nawyków, lecz muszą uwzględniać stan kliniczny.
+Teoria humoralna wiązała zdrowie z proporcjami czterech humorów. Z jej perspektywy dobierano dietę, kąpiele i zabiegi mające zmienić równowagę. Nie należy utożsamiać tej koncepcji z regulacją hormonalną, gospodarką wodno-elektrolitową ani homeostazą.
 
-**Bezpieczeństwo i etyka.** Pacjent otrzymuje jasne wyjaśnienie poziomu pewności naukowej, potencjalnych kosztów, ryzyka interakcji preparatów i prawa do przerwania procedury. Nie wolno obiecywać wyleczenia, sugerować odstawienia leków ani opóźniać pomocy przy bólu w klatce piersiowej, duszności, nagłych niedowładach, silnym odwodnieniu czy zaburzeniach świadomości. Osobną kategorią pozostają praktyki duchowe, wykonywane dobrowolnie i bez pozorowania zabiegów medycznych.
+#### Aleksandria i Rzym
+
+Herofilos i Erasistratos przyczynili się do rozwoju badań anatomicznych w Aleksandrii. Galen wykorzystywał obserwacje kliniczne oraz doświadczenia na zwierzętach; ograniczenia ekstrapolacji międzygatunkowej prowadziły do błędów. Rzymskie wodociągi, łaźnie i infrastruktura kanalizacyjna wpływały na warunki życia, lecz dostęp do nich był nierówny.
+
+| Dziedzictwo | Współczesna reinterpretacja |
+|---|---|
+| Obserwacja przebiegu | Dokumentacja longitudinalna |
+| Dietetyka | Ocena potrzeb żywieniowych |
+| Humory | Historyczny model, nie fizjologia |
+| Etyka zawodowa | Rozwinięta o autonomię i prawa pacjenta |
+
+**Zadanie:** wyjaśnij, dlaczego upust krwi według teorii humoralnej różni się od współczesnej flebotomii w określonych wskazaniach.
 
 ### 1.1.3. Medycyna średniowieczna, arabska, klasztorna i europejska
 
-**Kontekst i pojęcia.** Medycyna średniowieczna, arabska, klasztorna i europejska należy omawiać jednocześnie w wymiarze opisowym, historycznym i praktycznym. Opisujemy główne koncepcje, ich założenia i funkcje, następnie pytamy o obserwowalne mechanizmy, możliwość pomiaru oraz uwarunkowania społeczne. Nie utożsamiamy długości tradycji ze skutecznością kliniczną. Przykładowo poprawa samopoczucia po odpoczynku może wynikać z redukcji przeciążenia i zmian aktywności autonomicznej, ale nie świadczy automatycznie o skuteczności konkretnej tradycyjnej teorii.
+#### Przekaz wiedzy między kulturami
 
-**Analiza przyczyn i dowodów.** Rozpatrujemy wieloczynnikowość zdrowia: wiek, choroby współistniejące, odżywienie, sen, ruch, warunki pracy, stres, status socjoekonomiczny i dostęp do pomocy. Weryfikujemy: jaki jest mierzalny punkt końcowy, jaka grupa porównawcza, czy badanie zostało zaślepione, jaka jest wielkość efektu, czy stwierdzono zdarzenia niepożądane. Oddzielamy skuteczność objawową od wpływu na przebieg choroby, umieralność oraz jakość życia.
+Ruch tłumaczeniowy w świecie islamu umożliwiał przekład i rozwój tekstów greckich. Al-Razi opisywał między innymi ospę i odrę, Ibn Sina systematyzował wiedzę w Kanonie medycyny, a Ibn an-Nafis przedstawił opis przepływu krwi przez płuca. Bimaristany pełniły funkcje opiekuńcze i dydaktyczne, których zakres różnił się między instytucjami.
 
-**Praktyka interdyscyplinarna.** Zadaniem ucznia jest stworzenie tabeli: twierdzenie – mechanizm postulowany – dane naukowe – przeciwwskazania – możliwa współpraca z lekarzem, pielęgniarką, fizjoterapeutą lub psychologiem. Przy przykładowym pacjencie z przewlekłym zmęczeniem priorytetem jest wykrycie objawów alarmowych i rozważenie diagnostyki, a nie przypisywanie objawów jednej niepotwierdzonej przyczynie. Działania wspierające mogą obejmować rozmowę, edukację i poprawę nawyków, lecz muszą uwzględniać stan kliniczny.
+W Europie klasztory zapewniały schronienie, żywienie i pielęgnację. Reguła św. Benedykta poświęca szczególną uwagę trosce o chorych. Szkoła salernitańska i uniwersytety rozwijały formalne nauczanie medycyny. Hildegarda z Bingen jest istotna dla historii kultury medycznej, ale receptury przypisywane jej wymagają niezależnej oceny składu i bezpieczeństwa.
 
-**Bezpieczeństwo i etyka.** Pacjent otrzymuje jasne wyjaśnienie poziomu pewności naukowej, potencjalnych kosztów, ryzyka interakcji preparatów i prawa do przerwania procedury. Nie wolno obiecywać wyleczenia, sugerować odstawienia leków ani opóźniać pomocy przy bólu w klatce piersiowej, duszności, nagłych niedowładach, silnym odwodnieniu czy zaburzeniach świadomości. Osobną kategorią pozostają praktyki duchowe, wykonywane dobrowolnie i bez pozorowania zabiegów medycznych.
+#### Epidemie i administracja publiczna
+
+Izolacja i kwarantanna rozwijały się przed sformułowaniem teorii drobnoustrojów. Przykład ten pokazuje, że skuteczność środka może zostać dostrzeżona przed pełnym poznaniem mechanizmu. Jednocześnie izolacja nakłada koszty społeczne, dlatego współczesne działania wymagają proporcjonalności i wsparcia osób objętych ograniczeniami.
+
+**Ćwiczenie:** porównaj funkcje średniowiecznego hospicjum, klasztornego infirmarium i współczesnego szpitala. Nie utożsamiaj opieki charytatywnej z pełnym zakresem dzisiejszych świadczeń klinicznych.
 
 ### 1.1.4. Rozwój anatomii i fizjologii od renesansu
 
-**Kontekst i pojęcia.** Rozwój anatomii i fizjologii od renesansu należy omawiać jednocześnie w wymiarze opisowym, historycznym i praktycznym. Opisujemy główne koncepcje, ich założenia i funkcje, następnie pytamy o obserwowalne mechanizmy, możliwość pomiaru oraz uwarunkowania społeczne. Nie utożsamiamy długości tradycji ze skutecznością kliniczną. Przykładowo poprawa samopoczucia po odpoczynku może wynikać z redukcji przeciążenia i zmian aktywności autonomicznej, ale nie świadczy automatycznie o skuteczności konkretnej tradycyjnej teorii.
+#### Od autorytetu do pomiaru
 
-**Analiza przyczyn i dowodów.** Rozpatrujemy wieloczynnikowość zdrowia: wiek, choroby współistniejące, odżywienie, sen, ruch, warunki pracy, stres, status socjoekonomiczny i dostęp do pomocy. Weryfikujemy: jaki jest mierzalny punkt końcowy, jaka grupa porównawcza, czy badanie zostało zaślepione, jaka jest wielkość efektu, czy stwierdzono zdarzenia niepożądane. Oddzielamy skuteczność objawową od wpływu na przebieg choroby, umieralność oraz jakość życia.
+Rozwój druku umożliwił rozpowszechnianie ilustracji anatomicznych i porównywanie obserwacji. Sekcja zwłok pozwalała badać rzeczywistą topografię narządów, ale sama anatomia statyczna nie wyjaśnia ich funkcji. Fizjologia eksperymentalna wprowadzała kontrolowaną zmianę warunków i obserwację odpowiedzi.
 
-**Praktyka interdyscyplinarna.** Zadaniem ucznia jest stworzenie tabeli: twierdzenie – mechanizm postulowany – dane naukowe – przeciwwskazania – możliwa współpraca z lekarzem, pielęgniarką, fizjoterapeutą lub psychologiem. Przy przykładowym pacjencie z przewlekłym zmęczeniem priorytetem jest wykrycie objawów alarmowych i rozważenie diagnostyki, a nie przypisywanie objawów jednej niepotwierdzonej przyczynie. Działania wspierające mogą obejmować rozmowę, edukację i poprawę nawyków, lecz muszą uwzględniać stan kliniczny.
+Rozwój teorii komórkowej w XIX wieku zmienił rozumienie tkanek. Patologia komórkowa Virchowa wiązała procesy chorobowe ze zmianami na poziomie komórek. Nie oznaczało to porzucenia perspektywy całego organizmu: procesy komórkowe zależą od perfuzji, sygnalizacji hormonalnej, odporności i środowiska.
 
-**Bezpieczeństwo i etyka.** Pacjent otrzymuje jasne wyjaśnienie poziomu pewności naukowej, potencjalnych kosztów, ryzyka interakcji preparatów i prawa do przerwania procedury. Nie wolno obiecywać wyleczenia, sugerować odstawienia leków ani opóźniać pomocy przy bólu w klatce piersiowej, duszności, nagłych niedowładach, silnym odwodnieniu czy zaburzeniach świadomości. Osobną kategorią pozostają praktyki duchowe, wykonywane dobrowolnie i bez pozorowania zabiegów medycznych.
+#### Regulacja fizjologiczna
+
+Ujemne sprzężenie zwrotne ogranicza odchylenia regulowanej wielkości. W termoregulacji odpowiedź może obejmować zmiany przepływu skórnego i pocenie; w regulacji glikemii uczestniczą hormony, transportery i metabolizm narządowy. Nie każda zmiana jest patologiczna: wzrost częstości pracy serca podczas wysiłku może być prawidłową adaptacją.
+
+```mermaid
+flowchart LR
+ A[Zmiana warunków] --> B[Detekcja]
+ B --> C[Integracja sygnału]
+ C --> D[Odpowiedź efektora]
+ D --> E[Zmiana regulowanej wielkości]
+ E --> B
+```
+
+**Warsztat:** narysuj model termoregulacji i wskaż, dlaczego gorączka oraz hipertermia nie są tym samym zjawiskiem.
 
 ### 1.1.5. Przełom mikrobiologiczny, epidemiologia i higiena
 
-**Kontekst i pojęcia.** Przełom mikrobiologiczny, epidemiologia i higiena należy omawiać jednocześnie w wymiarze opisowym, historycznym i praktycznym. Opisujemy główne koncepcje, ich założenia i funkcje, następnie pytamy o obserwowalne mechanizmy, możliwość pomiaru oraz uwarunkowania społeczne. Nie utożsamiamy długości tradycji ze skutecznością kliniczną. Przykładowo poprawa samopoczucia po odpoczynku może wynikać z redukcji przeciążenia i zmian aktywności autonomicznej, ale nie świadczy automatycznie o skuteczności konkretnej tradycyjnej teorii.
+#### Od miazmatów do transmisji zakażeń
 
-**Analiza przyczyn i dowodów.** Rozpatrujemy wieloczynnikowość zdrowia: wiek, choroby współistniejące, odżywienie, sen, ruch, warunki pracy, stres, status socjoekonomiczny i dostęp do pomocy. Weryfikujemy: jaki jest mierzalny punkt końcowy, jaka grupa porównawcza, czy badanie zostało zaślepione, jaka jest wielkość efektu, czy stwierdzono zdarzenia niepożądane. Oddzielamy skuteczność objawową od wpływu na przebieg choroby, umieralność oraz jakość życia.
+Teorie miazmatyczne wiązały choroby z niezdrowym powietrzem. Poprawa kanalizacji mogła przynosić korzyści mimo błędnego wyjaśnienia mechanizmu. John Snow wykorzystywał zarówno mapowanie przypadków cholery, jak i porównania populacji korzystających z różnych dostawców wody. Uczy to odróżniania atrakcyjnej narracji od pełnej argumentacji epidemiologicznej.
 
-**Praktyka interdyscyplinarna.** Zadaniem ucznia jest stworzenie tabeli: twierdzenie – mechanizm postulowany – dane naukowe – przeciwwskazania – możliwa współpraca z lekarzem, pielęgniarką, fizjoterapeutą lub psychologiem. Przy przykładowym pacjencie z przewlekłym zmęczeniem priorytetem jest wykrycie objawów alarmowych i rozważenie diagnostyki, a nie przypisywanie objawów jednej niepotwierdzonej przyczynie. Działania wspierające mogą obejmować rozmowę, edukację i poprawę nawyków, lecz muszą uwzględniać stan kliniczny.
+Postulaty Kocha porządkowały badanie związku drobnoustroju z chorobą, lecz mają ograniczenia w przypadku nosicielstwa bezobjawowego, patogenów trudnych do hodowli i chorób wieloczynnikowych. Współczesna mikrobiologia korzysta również z metod molekularnych i oceny odpowiedzi gospodarza.
 
-**Bezpieczeństwo i etyka.** Pacjent otrzymuje jasne wyjaśnienie poziomu pewności naukowej, potencjalnych kosztów, ryzyka interakcji preparatów i prawa do przerwania procedury. Nie wolno obiecywać wyleczenia, sugerować odstawienia leków ani opóźniać pomocy przy bólu w klatce piersiowej, duszności, nagłych niedowładach, silnym odwodnieniu czy zaburzeniach świadomości. Osobną kategorią pozostają praktyki duchowe, wykonywane dobrowolnie i bez pozorowania zabiegów medycznych.
+#### Organizacja bezpieczeństwa
+
+Mycie, dezynfekcja i sterylizacja nie są synonimami. Dobór procedury zależy od rodzaju narzędzia, kontaktu z tkankami i ryzyka zakażenia. Higiena rąk wymaga właściwego momentu i techniki, a rękawiczki jej nie zastępują. Gabinet powinien mieć procedury postępowania z materiałem skażonym, sprzątania oraz zgłaszania incydentów.
+
+**Przypadek:** po serii zabiegów pielęgnacyjnych występują zakażenia skóry. Należy przerwać podejrzaną procedurę, zabezpieczyć dokumentację, skierować osoby do oceny medycznej i przeanalizować proces higieniczny, zamiast zakładać jedną przyczynę bez danych.
 
 ### 1.1.6. Narodziny naturopatii w XIX i XX wieku
 
-**Kontekst i pojęcia.** Narodziny naturopatii w XIX i XX wieku należy omawiać jednocześnie w wymiarze opisowym, historycznym i praktycznym. Opisujemy główne koncepcje, ich założenia i funkcje, następnie pytamy o obserwowalne mechanizmy, możliwość pomiaru oraz uwarunkowania społeczne. Nie utożsamiamy długości tradycji ze skutecznością kliniczną. Przykładowo poprawa samopoczucia po odpoczynku może wynikać z redukcji przeciążenia i zmian aktywności autonomicznej, ale nie świadczy automatycznie o skuteczności konkretnej tradycyjnej teorii.
+#### Ruchy reformy życia
 
-**Analiza przyczyn i dowodów.** Rozpatrujemy wieloczynnikowość zdrowia: wiek, choroby współistniejące, odżywienie, sen, ruch, warunki pracy, stres, status socjoekonomiczny i dostęp do pomocy. Weryfikujemy: jaki jest mierzalny punkt końcowy, jaka grupa porównawcza, czy badanie zostało zaślepione, jaka jest wielkość efektu, czy stwierdzono zdarzenia niepożądane. Oddzielamy skuteczność objawową od wpływu na przebieg choroby, umieralność oraz jakość życia.
+Industrializacja zmieniała rytm pracy, mieszkalnictwo i dostęp do przyrody. Ruchy reformy życia odpowiadały na te przemiany, propagując aktywność fizyczną, odpoczynek, kąpiele, dietę i kontakt ze środowiskiem naturalnym. Nie wszystkie ich postulaty były zgodne ze współczesną wiedzą; część wynikała z witalizmu lub sprzeciwu wobec ówczesnej farmakoterapii.
 
-**Praktyka interdyscyplinarna.** Zadaniem ucznia jest stworzenie tabeli: twierdzenie – mechanizm postulowany – dane naukowe – przeciwwskazania – możliwa współpraca z lekarzem, pielęgniarką, fizjoterapeutą lub psychologiem. Przy przykładowym pacjencie z przewlekłym zmęczeniem priorytetem jest wykrycie objawów alarmowych i rozważenie diagnostyki, a nie przypisywanie objawów jednej niepotwierdzonej przyczynie. Działania wspierające mogą obejmować rozmowę, edukację i poprawę nawyków, lecz muszą uwzględniać stan kliniczny.
+Koncepcja vis medicatrix naturae odwołuje się do zdolności organizmu do zdrowienia. Współczesne odpowiedniki konkretnych procesów obejmują hemostazę, odpowiedź immunologiczną, proliferację komórek i przebudowę tkanek. Procesy te mają ograniczenia: ciężka niewydolność narządu, niedobór insuliny lub zakażenie mogą wymagać leczenia, którego samoregulacja nie zastąpi.
 
-**Bezpieczeństwo i etyka.** Pacjent otrzymuje jasne wyjaśnienie poziomu pewności naukowej, potencjalnych kosztów, ryzyka interakcji preparatów i prawa do przerwania procedury. Nie wolno obiecywać wyleczenia, sugerować odstawienia leków ani opóźniać pomocy przy bólu w klatce piersiowej, duszności, nagłych niedowładach, silnym odwodnieniu czy zaburzeniach świadomości. Osobną kategorią pozostają praktyki duchowe, wykonywane dobrowolnie i bez pozorowania zabiegów medycznych.
+#### Instytucjonalizacja i zróżnicowanie zawodowe
+
+Rozwój szkół naturopatii w Ameryce Północnej i Europie nie przebiegał jednolicie. Programy różniły się zakresem, a współczesne regulacje zależą od jurysdykcji. Porównując kwalifikacje, należy badać podstawę prawną, wymagania edukacyjne, nadzór zawodowy i dopuszczalny zakres czynności, zamiast tłumaczyć tytuły jako automatycznie równoważne.
+
+**Zadanie:** zestaw historyczne filary systemu Kneippa z aktualnymi pytaniami badawczymi dotyczącymi ruchu, żywienia i hydroterapii. Dla każdego wskaż mierzalny wynik oraz ryzyko.
 
 ### 1.1.7. Rewolucja badań klinicznych i medycyny opartej na dowodach
 
-**Kontekst i pojęcia.** Rewolucja badań klinicznych i medycyny opartej na dowodach należy omawiać jednocześnie w wymiarze opisowym, historycznym i praktycznym. Opisujemy główne koncepcje, ich założenia i funkcje, następnie pytamy o obserwowalne mechanizmy, możliwość pomiaru oraz uwarunkowania społeczne. Nie utożsamiamy długości tradycji ze skutecznością kliniczną. Przykładowo poprawa samopoczucia po odpoczynku może wynikać z redukcji przeciążenia i zmian aktywności autonomicznej, ale nie świadczy automatycznie o skuteczności konkretnej tradycyjnej teorii.
+#### Porównanie zamiast anegdoty
 
-**Analiza przyczyn i dowodów.** Rozpatrujemy wieloczynnikowość zdrowia: wiek, choroby współistniejące, odżywienie, sen, ruch, warunki pracy, stres, status socjoekonomiczny i dostęp do pomocy. Weryfikujemy: jaki jest mierzalny punkt końcowy, jaka grupa porównawcza, czy badanie zostało zaślepione, jaka jest wielkość efektu, czy stwierdzono zdarzenia niepożądane. Oddzielamy skuteczność objawową od wpływu na przebieg choroby, umieralność oraz jakość życia.
+James Lind w 1747 r. porównywał sposoby leczenia szkorbutu u marynarzy. Jego badanie nie spełniało dzisiejszych standardów randomizacji, ale ilustrowało wartość porównania. Badanie streptomycyny w gruźlicy opublikowane przez brytyjską MRC w 1948 r. było ważnym etapem rozwoju kontrolowanych prób klinicznych.
 
-**Praktyka interdyscyplinarna.** Zadaniem ucznia jest stworzenie tabeli: twierdzenie – mechanizm postulowany – dane naukowe – przeciwwskazania – możliwa współpraca z lekarzem, pielęgniarką, fizjoterapeutą lub psychologiem. Przy przykładowym pacjencie z przewlekłym zmęczeniem priorytetem jest wykrycie objawów alarmowych i rozważenie diagnostyki, a nie przypisywanie objawów jednej niepotwierdzonej przyczynie. Działania wspierające mogą obejmować rozmowę, edukację i poprawę nawyków, lecz muszą uwzględniać stan kliniczny.
+Randomizacja ogranicza systematyczne różnice między grupami, ukrycie przydziału zapobiega wpływaniu na włączenie uczestnika, a zaślepienie ogranicza część błędów oceny. Przegląd systematyczny wymaga jawnych kryteriów wyszukiwania i selekcji. Metaanaliza nie naprawia automatycznie błędów badań pierwotnych.
 
-**Bezpieczeństwo i etyka.** Pacjent otrzymuje jasne wyjaśnienie poziomu pewności naukowej, potencjalnych kosztów, ryzyka interakcji preparatów i prawa do przerwania procedury. Nie wolno obiecywać wyleczenia, sugerować odstawienia leków ani opóźniać pomocy przy bólu w klatce piersiowej, duszności, nagłych niedowładach, silnym odwodnieniu czy zaburzeniach świadomości. Osobną kategorią pozostają praktyki duchowe, wykonywane dobrowolnie i bez pozorowania zabiegów medycznych.
+#### Interpretacja wielkości efektu
+
+W hipotetycznym badaniu poprawę odnotowano u 60 ze 100 osób w grupie interwencji i 45 ze 100 w grupie porównawczej. Różnica bezwzględna wynosi 15 punktów procentowych, a względne prawdopodobieństwo poprawy około 1,33. NNT wynosi po zaokrągleniu w górę 7 dla określonego wyniku i czasu obserwacji. Bez przedziału ufności nie znamy precyzji oszacowania.
+
+**Ćwiczenie:** wskaż, jak zmieni się interpretacja, jeśli wynik dotyczy subiektywnej poprawy po tygodniu, a nie utrzymania sprawności po roku.
 
 ### 1.1.8. Medycyna tradycyjna i rozwój współczesnej integracji
 
-**Kontekst i pojęcia.** Medycyna tradycyjna i rozwój współczesnej integracji należy omawiać jednocześnie w wymiarze opisowym, historycznym i praktycznym. Opisujemy główne koncepcje, ich założenia i funkcje, następnie pytamy o obserwowalne mechanizmy, możliwość pomiaru oraz uwarunkowania społeczne. Nie utożsamiamy długości tradycji ze skutecznością kliniczną. Przykładowo poprawa samopoczucia po odpoczynku może wynikać z redukcji przeciążenia i zmian aktywności autonomicznej, ale nie świadczy automatycznie o skuteczności konkretnej tradycyjnej teorii.
+#### Od wiedzy tradycyjnej do standaryzowanego produktu
 
-**Analiza przyczyn i dowodów.** Rozpatrujemy wieloczynnikowość zdrowia: wiek, choroby współistniejące, odżywienie, sen, ruch, warunki pracy, stres, status socjoekonomiczny i dostęp do pomocy. Weryfikujemy: jaki jest mierzalny punkt końcowy, jaka grupa porównawcza, czy badanie zostało zaślepione, jaka jest wielkość efektu, czy stwierdzono zdarzenia niepożądane. Oddzielamy skuteczność objawową od wpływu na przebieg choroby, umieralność oraz jakość życia.
+Artemizynina jest przykładem substancji wyodrębnionej w toku badań inspirowanych tradycyjną wiedzą o Artemisia annua. Rozwój terapii przeciwmalarycznych wymagał identyfikacji substancji, kontroli jakości i badań klinicznych. Napar z rośliny nie jest równoważny zalecanej terapii skojarzonej.
 
-**Praktyka interdyscyplinarna.** Zadaniem ucznia jest stworzenie tabeli: twierdzenie – mechanizm postulowany – dane naukowe – przeciwwskazania – możliwa współpraca z lekarzem, pielęgniarką, fizjoterapeutą lub psychologiem. Przy przykładowym pacjencie z przewlekłym zmęczeniem priorytetem jest wykrycie objawów alarmowych i rozważenie diagnostyki, a nie przypisywanie objawów jednej niepotwierdzonej przyczynie. Działania wspierające mogą obejmować rozmowę, edukację i poprawę nawyków, lecz muszą uwzględniać stan kliniczny.
+Podobnie historia salicylanów pokazuje różnicę między surowcem roślinnym a określonym związkiem chemicznym. Skład ekstraktu zależy od gatunku, części rośliny i metody przygotowania. Działanie biologiczne może oznaczać zarówno korzyść, jak i toksyczność.
 
-**Bezpieczeństwo i etyka.** Pacjent otrzymuje jasne wyjaśnienie poziomu pewności naukowej, potencjalnych kosztów, ryzyka interakcji preparatów i prawa do przerwania procedury. Nie wolno obiecywać wyleczenia, sugerować odstawienia leków ani opóźniać pomocy przy bólu w klatce piersiowej, duszności, nagłych niedowładach, silnym odwodnieniu czy zaburzeniach świadomości. Osobną kategorią pozostają praktyki duchowe, wykonywane dobrowolnie i bez pozorowania zabiegów medycznych.
+#### Integracja jako proces organizacyjny
+
+Medycyna integracyjna wymaga wspólnego celu, komunikacji między wykonawcami i monitorowania wyników. Nie polega na mechanicznym sumowaniu zabiegów. Osoba z przewlekłym bólem może korzystać z odpowiednio dobranej aktywności, edukacji i leczenia farmakologicznego, ale każdy składnik planu musi mieć uzasadnienie i warunki przerwania.
+
+**Zadanie:** przygotuj kartę integracji zawierającą cel, odpowiedzialnego wykonawcę, przeciwwskazania, miernik funkcji i termin ponownej oceny.
 
 ### 1.1.9. Wkład medycyny polskiej w profilaktykę i rehabilitację
 
-**Kontekst i pojęcia.** Wkład medycyny polskiej w profilaktykę i rehabilitację należy omawiać jednocześnie w wymiarze opisowym, historycznym i praktycznym. Opisujemy główne koncepcje, ich założenia i funkcje, następnie pytamy o obserwowalne mechanizmy, możliwość pomiaru oraz uwarunkowania społeczne. Nie utożsamiamy długości tradycji ze skutecznością kliniczną. Przykładowo poprawa samopoczucia po odpoczynku może wynikać z redukcji przeciążenia i zmian aktywności autonomicznej, ale nie świadczy automatycznie o skuteczności konkretnej tradycyjnej teorii.
+#### Polska szkoła zdrowia i ruchu
 
-**Analiza przyczyn i dowodów.** Rozpatrujemy wieloczynnikowość zdrowia: wiek, choroby współistniejące, odżywienie, sen, ruch, warunki pracy, stres, status socjoekonomiczny i dostęp do pomocy. Weryfikujemy: jaki jest mierzalny punkt końcowy, jaka grupa porównawcza, czy badanie zostało zaślepione, jaka jest wielkość efektu, czy stwierdzono zdarzenia niepożądane. Oddzielamy skuteczność objawową od wpływu na przebieg choroby, umieralność oraz jakość życia.
+Wojciech Oczko opisywał wody lecznicze w XVI wieku, a Józef Dietl rozwijał balneologię i uzdrowiska w XIX wieku. Henryk Jordan organizował przestrzenie aktywności ruchowej dzieci i młodzieży. Działania te należy rozpatrywać także w kontekście edukacji, urbanistyki i dostępności usług.
 
-**Praktyka interdyscyplinarna.** Zadaniem ucznia jest stworzenie tabeli: twierdzenie – mechanizm postulowany – dane naukowe – przeciwwskazania – możliwa współpraca z lekarzem, pielęgniarką, fizjoterapeutą lub psychologiem. Przy przykładowym pacjencie z przewlekłym zmęczeniem priorytetem jest wykrycie objawów alarmowych i rozważenie diagnostyki, a nie przypisywanie objawów jednej niepotwierdzonej przyczynie. Działania wspierające mogą obejmować rozmowę, edukację i poprawę nawyków, lecz muszą uwzględniać stan kliniczny.
+Polska szkoła rehabilitacji związana z Wiktorem Degą i Marianem Weissem akcentowała powszechność, wczesność, kompleksowość i ciągłość. Rehabilitacja nie jest wyłącznie zestawem zabiegów fizykalnych: obejmuje cele funkcjonalne, uczestnictwo społeczne i współpracę zespołu.
 
-**Bezpieczeństwo i etyka.** Pacjent otrzymuje jasne wyjaśnienie poziomu pewności naukowej, potencjalnych kosztów, ryzyka interakcji preparatów i prawa do przerwania procedury. Nie wolno obiecywać wyleczenia, sugerować odstawienia leków ani opóźniać pomocy przy bólu w klatce piersiowej, duszności, nagłych niedowładach, silnym odwodnieniu czy zaburzeniach świadomości. Osobną kategorią pozostają praktyki duchowe, wykonywane dobrowolnie i bez pozorowania zabiegów medycznych.
+#### Przełożenie na ICF
+
+U osoby po udarze rozpoznanie choroby nie opisuje samodzielności w ubieraniu, przemieszczaniu się ani możliwości powrotu do życia rodzinnego. ICF umożliwia rozróżnienie funkcji i struktur ciała, aktywności, uczestnictwa oraz czynników środowiskowych. Schody bez poręczy mogą być barierą, a odpowiednie zaopatrzenie i wsparcie bliskich ułatwieniem.
+
+**Warsztat:** opracuj opis funkcjonalny hipotetycznego seniora, bez przypisywania sobie uprawnień do rozpoznawania choroby lub prowadzenia regulowanych procedur.
 
 ### 1.1.10. Rola etyki, godności pacjenta i oceny szkód
 
-**Kontekst i pojęcia.** Rola etyki, godności pacjenta i oceny szkód należy omawiać jednocześnie w wymiarze opisowym, historycznym i praktycznym. Opisujemy główne koncepcje, ich założenia i funkcje, następnie pytamy o obserwowalne mechanizmy, możliwość pomiaru oraz uwarunkowania społeczne. Nie utożsamiamy długości tradycji ze skutecznością kliniczną. Przykładowo poprawa samopoczucia po odpoczynku może wynikać z redukcji przeciążenia i zmian aktywności autonomicznej, ale nie świadczy automatycznie o skuteczności konkretnej tradycyjnej teorii.
+#### Etyka badań i opieki
 
-**Analiza przyczyn i dowodów.** Rozpatrujemy wieloczynnikowość zdrowia: wiek, choroby współistniejące, odżywienie, sen, ruch, warunki pracy, stres, status socjoekonomiczny i dostęp do pomocy. Weryfikujemy: jaki jest mierzalny punkt końcowy, jaka grupa porównawcza, czy badanie zostało zaślepione, jaka jest wielkość efektu, czy stwierdzono zdarzenia niepożądane. Oddzielamy skuteczność objawową od wpływu na przebieg choroby, umieralność oraz jakość życia.
+Historia medycyny obejmuje eksperymenty bez świadomej zgody, dyskryminację i nierówny dostęp do świadczeń. Kodeks norymberski z 1947 r. oraz Deklaracja Helsińska rozwijały standardy ochrony uczestników badań. Zgoda nie jest jednorazowym podpisem: wymaga zrozumiałej informacji, dobrowolności i możliwości wycofania się.
 
-**Praktyka interdyscyplinarna.** Zadaniem ucznia jest stworzenie tabeli: twierdzenie – mechanizm postulowany – dane naukowe – przeciwwskazania – możliwa współpraca z lekarzem, pielęgniarką, fizjoterapeutą lub psychologiem. Przy przykładowym pacjencie z przewlekłym zmęczeniem priorytetem jest wykrycie objawów alarmowych i rozważenie diagnostyki, a nie przypisywanie objawów jednej niepotwierdzonej przyczynie. Działania wspierające mogą obejmować rozmowę, edukację i poprawę nawyków, lecz muszą uwzględniać stan kliniczny.
+Dobroczynność wymaga celu istotnego dla osoby, nieszkodzenie ograniczania ryzyka, autonomia szacunku dla decyzji, a sprawiedliwość uczciwego dostępu do pomocy. W chrześcijańskiej perspektywie miłosierdzie może motywować do opieki, lecz nie usprawiedliwia przymusu religijnego ani obietnic uzdrowienia.
 
-**Bezpieczeństwo i etyka.** Pacjent otrzymuje jasne wyjaśnienie poziomu pewności naukowej, potencjalnych kosztów, ryzyka interakcji preparatów i prawa do przerwania procedury. Nie wolno obiecywać wyleczenia, sugerować odstawienia leków ani opóźniać pomocy przy bólu w klatce piersiowej, duszności, nagłych niedowładach, silnym odwodnieniu czy zaburzeniach świadomości. Osobną kategorią pozostają praktyki duchowe, wykonywane dobrowolnie i bez pozorowania zabiegów medycznych.
+#### Konflikt interesów
+
+Sprzedaż preparatu przez osobę rekomendującą jego stosowanie może tworzyć konflikt interesów. Należy ujawnić korzyść finansową, przedstawić alternatywy i oddzielić ocenę kliniczną od reklamy. Szczególnej ochrony wymagają osoby w kryzysie, przewlekle chore i zależne od opiekunów.
+
+**Przypadek:** pacjent prosi o modlitwę przed zabiegiem. Można uszanować jego życzenie, zapewniając dobrowolność, prywatność i ciągłość koniecznej opieki. Odmowa praktyki duchowej nie może pogorszyć dostępu do świadczeń.
 
 ## Rozszerzenie historyczne — etap I
 
