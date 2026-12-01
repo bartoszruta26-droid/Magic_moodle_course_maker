@@ -325,6 +325,47 @@ System informatyczny może wspierać dokumentowanie obserwacji i wyszukiwanie li
 Dziennik obejmuje datę, rodzaj zadania, cel, zakres nadzoru, obserwacje, informację zwrotną i plan poprawy. Wersja dydaktyczna nie powinna zawierać identyfikatorów pacjentów. Mentor ocenia zarówno wykonanie, jak i uzasadnienie decyzji. Uczestnik wskazuje konkretne działanie naprawcze i termin ponownej oceny.
 
 
+## 1.8.48. Pytania egzaminacyjne
+
+1. Czym różni się doświadczenie od dowodu przyczynowego?
+2. Jak rozpoznać błąd zakotwiczenia?
+3. Co oznacza kalibracja osądu?
+4. Jak odróżnić trafność od powtarzalności?
+5. Dlaczego należy dokumentować niepowodzenia?
+6. Jakie są elementy SOAP?
+7. Jakie są elementy SBAR?
+8. Czym różni się symulacja od praktyki?
+9. Jakie są poziomy piramidy Millera?
+10. Jakie dane należy uwzględnić w opisie przypadku?
+11. Jak rozpoznać konflikt interesów?
+12. Jak stosować teach-back?
+13. Jakie są ograniczenia obserwacji bez komparatora?
+14. Jak planować audyt?
+15. Jak działa cykl PDSA?
+16. Kiedy należy przerwać sesję?
+17. Jak chronić prywatność w portfolio?
+18. Jak uwzględniać preferencje religijne?
+19. Jak weryfikować odpowiedzi AI?
+20. Jak przekazywać informację o niepewności?
+
+## 1.8.49. Walidacja praktyczna
+
+Proponuje się pięć stacji: wywiad, komunikacja SBAR, analiza przypadku, ocena materiału reklamowego i refleksja nad błędem. Każda stacja jest oceniana w skali 0–10 według uprzednio ustalonych kryteriów. Proponowany próg wynosi 35/50, z obowiązkowym zaliczeniem elementów bezpieczeństwa. Krytyczne błędy obejmują opóźnianie pilnej pomocy, przekraczanie kompetencji oraz ujawnianie danych bez podstawy. Jest to wewnętrzny projekt dydaktyczny, nie państwowa walidacja kwalifikacji.
+
+## 1.8.50. Synteza i dalsza edukacja
+
+Dojrzałość zawodowa polega na łączeniu wiedzy, doświadczenia, refleksji i szacunku dla człowieka. Uczestnik powinien potrafić wskazać granice własnej wiedzy oraz warunki zmiany stanowiska. Doświadczenie jest wartościowe wtedy, gdy podlega sprawdzaniu i korekcie.
+
+### Bibliografia uzupełniająca
+
+- [WHO — Patient safety](https://www.who.int/health-topics/patient-safety)
+- [Institute for Healthcare Improvement](https://www.ihi.org/)
+- [PubMed — Miller, assessment of clinical skills](https://pubmed.ncbi.nlm.nih.gov/?term=Miller+assessment+clinical+skills+competence+performance)
+- [YouTube — PDSA w ochronie zdrowia](https://www.youtube.com/results?search_query=IHI+PDSA+healthcare+quality+improvement)
+
+Odnośnik YouTube jest wyszukiwaniem tematycznym; konkretne nagrania i aktualność źródeł wymagają kontroli.
+
+
 ## Materiały dydaktyczne
 
 - [AHRQ Patient Safety Network](https://psnet.ahrq.gov/) — bezpieczeństwo i analiza zdarzeń.
@@ -333,4 +374,4 @@ Dziennik obejmuje datę, rodzaj zadania, cel, zakres nadzoru, obserwacje, inform
 
 Odnośniki społecznościowe prowadzą do wyszukiwania; konkretne nagrania wymagają selekcji i weryfikacji.
 
-**Status:** rozpoczęto opracowanie.
+**Status:** pierwsza wersja 50 podrozdziałów; pogłębienie i recenzja otwarte.
