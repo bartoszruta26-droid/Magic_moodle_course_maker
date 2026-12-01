@@ -68,17 +68,249 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`
 - Status: opracowanie przekrojowe; podrozdziały wymagają odtworzenia programu i osobnej oceny.
 
+#### 2.1. Pismo Święte — Stary i Nowy Testament
+- Plik: `02_01_pismo_swiete_stary_i_nowy_testament.md`
+- Status: do opracowania
+
+#### 2.2. Tradycja apostolska i historia jej przekazywania
+- Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
+- Status: do opracowania
+
+#### 2.3. Magisterium Kościoła katolickiego
+- Plik: `02_03_magisterium_kosciola_katolickiego.md`
+- Status: do opracowania
+
+#### 2.4. Sobory powszechne oraz dokumenty synodalne
+- Plik: `02_04_sobory_powszechne_oraz_dokumenty_synodalne.md`
+- Status: do opracowania
+
+#### 2.5. Katechizm Kościoła Katolickiego i jego cztery części
+- Plik: `02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md`
+- Status: do opracowania
+
+#### 2.6. Kodeks prawa kanonicznego Kościoła łacińskiego
+- Plik: `02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md`
+- Status: do opracowania
+
+#### 2.7. Kodeks kanonów Kościołów wschodnich
+- Plik: `02_07_kodeks_kanonow_kosciolow_wschodnich.md`
+- Status: do opracowania
+
+#### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
+- Plik: `02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md`
+- Status: do opracowania
+
+#### 2.9. Społeczna nauka Kościoła i jej źródła
+- Plik: `02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md`
+- Status: do opracowania
+
+#### 2.10. Teologia systematyczna, moralna, pastoralna i duchowości
+- Plik: `02_10_teologia_systematyczna_moralna_pastoralna_i_duchowosci.md`
+- Status: do opracowania
+
+#### 2.11. Pisma Ojców i Doktorów Kościoła
+- Plik: `02_11_pisma_ojcow_i_doktorow_kosciola.md`
+- Status: do opracowania
+
+#### 2.12. Objawienia prywatne, doświadczenia mistyczne i zasady ich rozeznawania
+- Plik: `02_12_objawienia_prywatne_doswiadczenia_mistyczne_i_zasady_ich_rozeznawania.md`
+- Status: do opracowania
+
+#### 2.13. Wewnętrzne kodeksy i tradycje poszczególnych wspólnot chrześcijańskich
+- Plik: `02_13_wewnetrzne_kodeksy_i_tradycje_poszczegolnych_wspolnot_chrzescijanskich.md`
+- Status: do opracowania
+
+#### 2.14. Kodeks Kościoła Domowego i Królestwa Niebieskiego jako przedmiot analizy porównawczej
+- Plik: `02_14_kodeks_kosciola_domowego_i_krolestwa_niebieskiego_jako_przedmiot_analizy_porownawczej.md`
+- Status: do opracowania
+
+#### 2.15. Zasady rozróżniania dogmatu, doktryny, normy prawnej, zwyczaju i interpretacji autorskiej
+- Plik: `02_15_zasady_rozrozniania_dogmatu_doktryny_normy_prawnej_zwyczaju_i_interpretacji_autorskiej.md`
+- Status: do opracowania
+
 ### Rozdział 3. Nauka o Bogu i Trójcy Świętej
 - Plik: `03_00_nauka_o_bogu_i_trojcy_swietej.md`
 - Status: opracowanie przekrojowe; podrozdziały wymagają odtworzenia programu i osobnej oceny.
+
+#### 3.1. Istnienie Boga i drogi poznania Boga
+- Plik: `03_01_istnienie_boga_i_drogi_poznania_boga.md`
+- Status: do opracowania
+
+#### 3.2. Bóg jako źródło bytu, dobra, prawdy i miłości
+- Plik: `03_02_bog_jako_zrodlo_bytu_dobra_prawdy_i_milosci.md`
+- Status: do opracowania
+
+#### 3.3. Jedność natury Bożej
+- Plik: `03_03_jednosc_natury_bozej.md`
+- Status: do opracowania
+
+#### 3.4. Ojciec, Syn i Duch Święty — trzy Osoby Boskie
+- Plik: `03_04_ojciec_syn_i_duch_swiety_trzy_osoby_boskie.md`
+- Status: do opracowania
+
+#### 3.5. Relacje trynitarne w tradycji łacińskiej i wschodniej
+- Plik: `03_05_relacje_trynitarne_w_tradycji_lacinskiej_i_wschodniej.md`
+- Status: do opracowania
+
+#### 3.6. Słowo Boże i teologia Logosu
+- Plik: `03_06_slowo_boze_i_teologia_logosu.md`
+- Status: do opracowania
+
+#### 3.7. Wcielenie Syna Bożego
+- Plik: `03_07_wcielenie_syna_bozego.md`
+- Status: do opracowania
+
+#### 3.8. Odkupienie, zmartwychwstanie i zbawienie
+- Plik: `03_08_odkupienie_zmartwychwstanie_i_zbawienie.md`
+- Status: do opracowania
+
+#### 3.9. Duch Święty jako Dawca życia i uświęcenia
+- Plik: `03_09_duch_swiety_jako_dawca_zycia_i_uswiecenia.md`
+- Status: do opracowania
+
+#### 3.10. Opatrzność Boża, łaska i wolna wola
+- Plik: `03_10_opatrznosc_boza_laska_i_wolna_wola.md`
+- Status: do opracowania
+
+#### 3.11. Królestwo Boże w nauczaniu ewangelicznym
+- Plik: `03_11_krolestwo_boze_w_nauczaniu_ewangelicznym.md`
+- Status: do opracowania
+
+#### 3.12. Królestwo Niebieskie i jego wymiar eschatologiczny
+- Plik: `03_12_krolestwo_niebieskie_i_jego_wymiar_eschatologiczny.md`
+- Status: do opracowania
+
+#### 3.13. Obrazy Boga i ich znaczenie wychowawcze
+- Plik: `03_13_obrazy_boga_i_ich_znaczenie_wychowawcze.md`
+- Status: do opracowania
+
+#### 3.14. Antropomorfizmy, symbole i granice języka teologicznego
+- Plik: `03_14_antropomorfizmy_symbole_i_granice_jezyka_teologicznego.md`
+- Status: do opracowania
+
+#### 3.15. Porównanie trynitologii katolickiej z autorskimi strukturami symbolicznymi Kodeksu Kościoła Domowego
+- Plik: `03_15_porownanie_trynitologii_katolickiej_z_autorskimi_strukturami_symbolicznymi_kodeksu_kosciola_domowego.md`
+- Status: do opracowania
 
 ### Rozdział 4. Chrystologia i historia zbawienia
 - Plik: `04_00_chrystologia_i_historia_zbawienia.md`
 - Status: opracowanie przekrojowe; podrozdziały wymagają odtworzenia programu i osobnej oceny.
 
+#### 4.1. Stworzenie i godność człowieka
+- Plik: `04_01_stworzenie_i_godnosc_czlowieka.md`
+- Status: do opracowania
+
+#### 4.2. Przymierza starotestamentowe
+- Plik: `04_02_przymierza_starotestamentowe.md`
+- Status: do opracowania
+
+#### 4.3. Prawo Mojżeszowe a Nowe Przymierze
+- Plik: `04_03_prawo_mojzeszowe_a_nowe_przymierze.md`
+- Status: do opracowania
+
+#### 4.4. Prorocy i zapowiedzi mesjańskie
+- Plik: `04_04_prorocy_i_zapowiedzi_mesjanskie.md`
+- Status: do opracowania
+
+#### 4.5. Narodzenie i życie Syna Bożego
+- Plik: `04_05_narodzenie_i_zycie_syna_bozego.md`
+- Status: do opracowania
+
+#### 4.6. Publiczna działalność nauczycielska i uzdrowicielska
+- Plik: `04_06_publiczna_dzialalnosc_nauczycielska_i_uzdrowicielska.md`
+- Status: do opracowania
+
+#### 4.7. Kazanie na Górze jako fundament etyki chrześcijańskiej
+- Plik: `04_07_kazanie_na_gorze_jako_fundament_etyki_chrzescijanskiej.md`
+- Status: do opracowania
+
+#### 4.8. Przykazanie miłości Boga i bliźniego
+- Plik: `04_08_przykazanie_milosci_boga_i_blizniego.md`
+- Status: do opracowania
+
+#### 4.9. Męka, śmierć i zmartwychwstanie Chrystusa
+- Plik: `04_09_meka_smierc_i_zmartwychwstanie_chrystusa.md`
+- Status: do opracowania
+
+#### 4.10. Wniebowstąpienie i zesłanie Ducha Świętego
+- Plik: `04_10_wniebowstapienie_i_zeslanie_ducha_swietego.md`
+- Status: do opracowania
+
+#### 4.11. Chrystus jako Nauczyciel, Kapłan i Król
+- Plik: `04_11_chrystus_jako_nauczyciel_kaplan_i_krol.md`
+- Status: do opracowania
+
+#### 4.12. Chrystus jako wzór życia rodzinnego, wspólnotowego i społecznego
+- Plik: `04_12_chrystus_jako_wzor_zycia_rodzinnego_wspolnotowego_i_spolecznego.md`
+- Status: do opracowania
+
+#### 4.13. Współczesne znaczenie chrystologii dla katechezy sakramentalnej
+- Plik: `04_13_wspolczesne_znaczenie_chrystologii_dla_katechezy_sakramentalnej.md`
+- Status: do opracowania
+
 ### Rozdział 5. Eklezjologia — nauka o Kościele
 - Plik: `05_00_eklezjologia_nauka_o_kosciele.md`
 - Status: opracowanie przekrojowe; podrozdziały wymagają odtworzenia programu i osobnej oceny.
+
+#### 5.1. Biblijne źródła wspólnoty kościelnej
+- Plik: `05_01_biblijne_zrodla_wspolnoty_koscielnej.md`
+- Status: do opracowania
+
+#### 5.2. Kościół jako Lud Boży
+- Plik: `05_02_kosciol_jako_lud_bozy.md`
+- Status: do opracowania
+
+#### 5.3. Kościół jako Ciało Chrystusa
+- Plik: `05_03_kosciol_jako_cialo_chrystusa.md`
+- Status: do opracowania
+
+#### 5.4. Kościół jako świątynia Ducha Świętego
+- Plik: `05_04_kosciol_jako_swiatynia_ducha_swietego.md`
+- Status: do opracowania
+
+#### 5.5. Cztery znamiona Kościoła
+- Plik: `05_05_cztery_znamiona_kosciola.md`
+- Status: do opracowania
+
+#### 5.6. Kościół powszechny, Kościoły partykularne i wspólnoty lokalne
+- Plik: `05_06_kosciol_powszechny_koscioly_partykularne_i_wspolnoty_lokalne.md`
+- Status: do opracowania
+
+#### 5.7. Powszechne kapłaństwo wiernych
+- Plik: `05_07_powszechne_kaplanstwo_wiernych.md`
+- Status: do opracowania
+
+#### 5.8. Kapłaństwo służebne i hierarchiczne
+- Plik: `05_08_kaplanstwo_sluzebne_i_hierarchiczne.md`
+- Status: do opracowania
+
+#### 5.9. Świeccy i ich misja apostolska
+- Plik: `05_09_swieccy_i_ich_misja_apostolska.md`
+- Status: do opracowania
+
+#### 5.10. Rodzina jako Kościół domowy w nauczaniu katolickim
+- Plik: `05_10_rodzina_jako_kosciol_domowy_w_nauczaniu_katolickim.md`
+- Status: do opracowania
+
+#### 5.11. Urzędy kościelne i formy sprawowania władzy
+- Plik: `05_11_urzedy_koscielne_i_formy_sprawowania_wladzy.md`
+- Status: do opracowania
+
+#### 5.12. Zasada komunii, kolegialności i synodalności
+- Plik: `05_12_zasada_komunii_kolegialnosci_i_synodalnosci.md`
+- Status: do opracowania
+
+#### 5.13. Odpowiedzialność pasterska i granice władzy religijnej
+- Plik: `05_13_odpowiedzialnosc_pasterska_i_granice_wladzy_religijnej.md`
+- Status: do opracowania
+
+#### 5.14. Kościół Królestwa Niebieskiego w ujęciu autorskiego kodeksu
+- Plik: `05_14_kosciol_krolestwa_niebieskiego_w_ujeciu_autorskiego_kodeksu.md`
+- Status: do opracowania
+
+#### 5.15. Porównanie pojęć: Kościół domowy, parafia, diecezja, subdiecezja i wspólnota sui iuris
+- Plik: `05_15_porownanie_pojec_kosciol_domowy_parafia_diecezja_subdiecezja_i_wspolnota_sui_iuris.md`
+- Status: do opracowania
 
 ## Moduł 2. Prawo Boże, naturalne, rodowe, rodzinne i osobowe
 
