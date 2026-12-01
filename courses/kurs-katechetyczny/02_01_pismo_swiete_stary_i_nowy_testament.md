@@ -95,6 +95,9 @@ Apokalipsa łączy formę listu, proroctwa i literatury apokaliptycznej. Obrazy 
 
 ### 11. Natchnienie i interpretacja
 
+**Materiał multimedialny:** [Literary Styles](https://bibleproject.com/videos/literary-styles-bible/) — BibleProject, język angielski. Porównaj gatunek Ps 23 i Łk 10,25–37; wskaż dwa skutki dla interpretacji. Strona i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełny materiał wymaga recenzji. Źródło pomocnicze, nie Magisterium.
+
+
 
 #### Gatunki literackie
 
@@ -194,9 +197,18 @@ Lekcjonarz porządkuje czytania według celebracji i okresów liturgicznych, a n
 
 ### 20. Przymierze jako kategoria biblijna
 
+**Materiał multimedialny:** [Covenants](https://bibleproject.com/videos/covenants/) — BibleProject, język angielski. Zestaw Rdz 9, Rdz 17, Wj 34 i 2 Sm 7; wskaż obietnice i zobowiązania. Strona i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełny materiał wymaga recenzji. Źródło pomocnicze, nie Magisterium.
+
+
 Przymierza z Noem, Abrahamem i Izraelem mają odrębne konteksty narracyjne i teologiczne. W chrześcijańskiej lekturze Nowe Przymierze wiąże się z osobą i dziełem Chrystusa, szczególnie z przekazem ustanowienia Eucharystii w Łk 22,20 i 1 Kor 11,25. Nie należy redukować wszystkich przymierzy do identycznej umowy prawnej.
 
 ### 21. Psalmy w modlitwie Kościoła
+
+**Materiał multimedialny:** [Psalms](https://bibleproject.com/videos/psalms/) — BibleProject, język angielski. Opracuj mapę głównych motywów Psałterza. Strona i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełny materiał wymaga recenzji. Źródło pomocnicze, nie Magisterium.
+
+
+**Materiał multimedialny:** [The Book of Psalms](https://bibleproject.com/videos/book-of-psalms/) — BibleProject, język angielski. Zidentyfikuj funkcję lamentu i dziękczynienia na przykładzie Ps 13 i 116. Strona i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełny materiał wymaga recenzji. Źródło pomocnicze, nie Magisterium.
+
 
 Psałterz obejmuje hymny, lamentacje, dziękczynienia i teksty mądrościowe. Lament pozwala wyrazić cierpienie bez założenia, że wiara wymaga stałego pozytywnego nastroju. W Liturgii godzin psalmy odczytuje się w kontekście modlitwy Kościoła. Analiza powinna uwzględniać poetykę hebrajską, zwłaszcza paralelizm.
 
@@ -220,6 +232,9 @@ Przypowieść wykorzystuje narrację do zakwestionowania utrwalonych założeń 
 Literatura apokaliptyczna wykorzystuje obrazy, liczby i wizje do przedstawienia konfliktu, sądu i nadziei. Apokalipsę Jana należy czytać z uwzględnieniem sytuacji adresatów i tradycji obrazowania Starego Testamentu. Nie jest uzasadnione automatyczne przypisywanie każdemu symbolowi współczesnej osoby lub daty. Hipotezę interpretacyjną należy odróżnić od treści tekstu.
 
 ### 25. Praktyka lectio divina
+
+**Materiał multimedialny:** [Reading the Bible as Meditation Literature](https://bibleproject.com/classroom/meditation-literature/) — BibleProject, język angielski. Wybierz sesję o Ps 1,1–3 i rozpoznaj paralelizm; odróżnij analizę literacką od modlitwy. Strona i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełny materiał wymaga recenzji. Źródło pomocnicze, nie Magisterium.
+
 
 Tradycyjny model lectio divina obejmuje czytanie, medytację, modlitwę i kontemplację. W zajęciach poznawczych można najpierw ustalić sens tekstu i jego kontekst, a następnie zaproponować dobrowolną refleksję duchową. Osobiste skojarzenie uczestnika nie zastępuje egzegezy. Prowadzący nie wymaga ujawnienia prywatnej treści modlitwy.
 
