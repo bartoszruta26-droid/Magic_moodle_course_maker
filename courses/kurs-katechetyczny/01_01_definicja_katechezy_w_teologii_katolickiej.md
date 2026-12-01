@@ -24,6 +24,22 @@ KKK 4–10 przedstawia katechezę jako wychowanie dzieci, młodzieży i dorosły
 | Systematyczność | Stopniowanie trudności i ciągłość |
 | Pełnia życia | Integracja modlitwy, moralności i wspólnoty |
 
+### Definicja a kryteria rozpoznawania katechezy
+
+Definicja teologiczna określa nie tylko zakres nazwy, lecz także relację między celem, treścią i sposobem działania. Spotkanie poświęcone historii chrześcijaństwa może mieć charakter religioznawczy, nawet gdy prowadzi je duchowny. Z kolei rozmowa rodzinna o przebaczeniu może mieć charakter katechetyczny, jeżeli świadomie odnosi doświadczenie do Ewangelii i służy wychowaniu w wierze. O klasyfikacji nie przesądza miejsce spotkania ani sam tytuł prowadzącego.
+
+Warto odróżnić cel bezpośredni, którym jest poznanie i zrozumienie określonej treści, od celu dalszego, którym jest dojrzałe życie chrześcijańskie. Pierwszy podlega ocenie dydaktycznej; drugi obejmuje wolną odpowiedź osoby i nie może być zagwarantowany przez metodę nauczania. Prowadzący odpowiada za rzetelność przekazu, dostępność materiału i uczciwość relacji, nie za wymuszenie określonego przeżycia duchowego.
+
+| Rodzaj działania | Bezpośredni cel | Kryterium odróżnienia |
+|---|---|---|
+| Religioznawstwo | Poznanie religii jako zjawiska | Metoda opisowa i porównawcza |
+| Teologia akademicka | Systematyczne badanie zagadnień wiary | Argumentacja właściwa dyscyplinie |
+| Katecheza | Wychowanie w wierze | Integracja poznania i życia |
+| Homilia | Wyjaśnienie słowa w celebracji | Kontekst liturgiczny |
+| Mistagogia | Pogłębienie rozumienia celebrowanego misterium | Odniesienie do doświadczenia liturgicznego |
+
+Kategorie mogą się uzupełniać. Wykład akademicki może dostarczyć katechecie materiału, a homilia może zawierać elementy katechetyczne. Nie oznacza to jednak tożsamości wszystkich tych form.
+
 ## 4. Catechesi tradendae Jana Pawła II
 
 Adhortacja z 16 października 1979 r., szczególnie nr 5–6 i 18–20, stanowi podstawowe źródło rozumienia chrystocentryzmu oraz miejsca katechezy w ewangelizacji. Katecheta nie przekazuje własnej osoby jako ostatecznego przedmiotu wiary. Jego zadaniem jest prowadzenie ku Chrystusowi. W praktyce oznacza to obowiązek rozróżniania tekstu źródłowego, interpretacji teologicznej, własnej opinii i norm wewnętrznych wspólnoty.
@@ -31,6 +47,14 @@ Adhortacja z 16 października 1979 r., szczególnie nr 5–6 i 18–20, stanowi 
 ## 5. Fundament biblijny
 
 Mt 28,19–20 łączy czynienie uczniów z chrztem i nauczaniem. Dz 2,42 wskazuje na naukę apostolską, wspólnotę, łamanie chleba i modlitwę. Łk 24,13–35 przedstawia drogę uczniów do Emaus jako spotkanie, rozmowę, interpretację Pism i rozpoznanie Chrystusa. 1 P 3,15–16 łączy uzasadnienie nadziei z łagodnością i szacunkiem. Każdy tekst wymaga odczytania w kontekście literackim i historycznym; nie należy traktować pojedynczego wersetu jako samodzielnej podstawy dowolnej normy.
+
+### Analiza pedagogiczna narracji o Emaus
+
+Łk 24,13–35 przedstawia uczniów rozmawiających o wydarzeniach, których znaczenia jeszcze nie rozumieją. Chrystus podejmuje rozmowę, wysłuchuje ich relacji, interpretuje Pisma i pozostaje z nimi przy stole. Narracja nie jest podręcznikiem dydaktyki, ale pozwala dostrzec kilka analogii do procesu formacji: rozpoznanie sytuacji ucznia, uwzględnienie jego dotychczasowego rozumienia, wyjaśnienie treści w szerszym kontekście i powiązanie poznania ze wspólnotą.
+
+Katecheta stosujący tę analogię nie zaczyna od przypisywania uczestnikowi błędnej intencji. Najpierw pyta, jak uczestnik rozumie zagadnienie i skąd pochodzi jego wiedza. Jeżeli odpowiedź zawiera błąd, prowadzący rozpoznaje, czy jest to nieznajomość terminu, niepoprawne wnioskowanie, czy pomieszanie dwóch źródeł. Każda przyczyna wymaga innej interwencji. Wyjaśnienie słowa nie rozwiąże problemu błędnej argumentacji, podobnie jak powtórzenie definicji nie zastąpi wskazania właściwego dokumentu.
+
+W warsztacie uczestnicy analizują kolejno sytuację uczniów, pytania pojawiające się w narracji, rolę Pism oraz przemianę ich rozumienia. Następnie projektują rozmowę katechetyczną dotyczącą rzeczywistego pytania, bez odgrywania roli Chrystusa ani przypisywania nauczycielowi Jego autorytetu.
 
 ## 6. Fundament patrystyczny
 
@@ -43,6 +67,14 @@ W świetle Dei Verbum 2 Objawienie jest samoudzielaniem się Boga i zaproszeniem
 ## 8. Podstawy kanoniczne
 
 KPK kan. 773–780 reguluje odpowiedzialność za nauczanie katechetyczne. Kan. 774 wskazuje na odpowiedzialność członków Kościoła stosownie do ich funkcji, ze szczególnym uwzględnieniem rodziców. Kan. 777 dotyczy troski proboszcza o katechezę w różnych sytuacjach. Kan. 780 podkreśla potrzebę przygotowania katechetów. Kan. 748 §2 wyklucza przymuszanie do przyjęcia wiary katolickiej wbrew sumieniu. Przepisy te należy interpretować w ramach ich rzeczywistego zakresu obowiązywania.
+
+### Odpowiedzialność kanoniczna i kompetencje dydaktyczne
+
+Kan. 773 KPK określa troskę o katechezę jako poważny obowiązek pasterzy, natomiast kan. 774 wskazuje na współodpowiedzialność członków Kościoła. W praktyce rozdzielenie odpowiedzialności pozwala uniknąć dwóch skrajności: przekonania, że wychowanie religijne jest wyłącznie zadaniem duchownych, oraz przekonania, że każda osoba prowadząca zajęcia uzyskuje przez to kompetencje właściwe urzędowi kościelnemu.
+
+Kan. 779 odnosi się do stosowania środków dydaktycznych odpowiednich do charakteru, możliwości i wieku uczestników. Kan. 780 wymaga troski o przygotowanie katechetów. Przygotowanie obejmuje znajomość doktryny oraz metod nauczania, ale praktycznie powinno obejmować także ochronę małoletnich, komunikację, dostępność cyfrową i rozpoznawanie sytuacji wymagających pomocy specjalistycznej.
+
+W przypadku wątpliwości prawnej należy ustalić właściwy porządek prawny, aktualny tekst przepisu, jego adresata oraz organ kompetentny do rozstrzygnięcia. Nie należy przenosić obowiązków proboszcza na każdą osobę prowadzącą domową formację ani utożsamiać świadectwa ukończenia kursu z dokumentem ustanawiającym urząd. Jest to konsekwencja precyzji prawnej i odpowiedzialności za informację przekazywaną uczestnikowi.
 
 ## 9. Księga IVa — liturgia życia
 
@@ -257,6 +289,14 @@ Zasady dobra wspólnego, solidarności i pomocniczości można przekładać na s
 | Pomocniczość | Wsparcie samodzielnego zadania | Zachowanie sprawczości adresata |
 | Sprawiedliwość | Analiza wynagrodzenia i odpowiedzialności | Uwzględnienie praw zainteresowanych |
 
+### Od zasady społecznej do projektu służby
+
+Praktyczny projekt katechetyczny powinien zaczynać się od rozpoznania potrzeb adresata, a nie od wyboru działania atrakcyjnego dla organizatorów. Grupa może planować pomoc osobie starszej, lecz przed rozpoczęciem powinna ustalić, czy osoba potrzebuje zakupów, rozmowy, transportu czy zupełnie innego wsparcia. Jej zgoda i preferencje są elementem sprawiedliwości, nie przeszkodą organizacyjną.
+
+Projekt obejmuje określenie celu, dostępnych zasobów, odpowiedzialności, ryzyka i sposobu oceny. Jeżeli uczestnicy przygotowują zbiórkę, należy rozdzielić ewidencję środków od publikowania danych beneficjentów. Jeżeli organizują pomoc w gospodarstwie, trzeba uwzględnić bezpieczeństwo pracy i możliwości wykonawców. Jeżeli prowadzą zajęcia dla dzieci, należy zapewnić właściwą opiekę i przestrzegać zasad ochrony małoletnich.
+
+Ocena projektu nie ogranicza się do liczby wykonanych czynności. Istotne jest, czy działanie odpowiadało potrzebie, czy nie stworzyło dodatkowego obciążenia i czy zachowało sprawczość adresata. W ten sposób zasady solidarności i pomocniczości stają się sprawdzalnymi kryteriami działania, a nie jedynie hasłami.
+
 ## 29. Wolność religijna i rozumne przyjęcie wiary
 
 Dignitatis humanae 2–3 ujmuje wolność religijną jako ochronę przed przymusem w sprawach religijnych. Księga Ia, kan. 7a §3, chroni odrębność osoby, wolność sumienia i możliwość opuszczenia wspólnoty. Z perspektywy katechetycznej wynika z tego konieczność rozróżnienia przekonywania od przymuszania. Przekonywanie przedstawia argumenty i pozwala je ocenić; przymuszanie wykorzystuje zależność, groźbę lub pozbawienie należnych dóbr.
@@ -345,6 +385,18 @@ W praktyce należy odróżniać trzy pytania wskazane w kan. 784: ocenę czynu, 
 
 Tabela syntetyzuje zasadę spektrum z preambuły Księgi XCIX. Nie stanowi automatycznego narzędzia orzekania o winie.
 
+### Rozróżnienie cnoty, emocji i odpowiedzialności
+
+Cnota jest trwałą dyspozycją do dobrego działania, a nie pojedynczym przeżyciem. Człowiek może odczuwać lęk i działać mężnie, odczuwać złość i zachować sprawiedliwość albo doświadczać zmęczenia i roztropnie odpoczywać. KKK 1803–1809 przedstawia cnoty ludzkie i kardynalne, natomiast Księga XCIX, kan. 782, dostarcza rozróżnień pomocnych przy analizie konkretnych sytuacji.
+
+Roztropność pozwala rozpoznać właściwy środek do dobra; sprawiedliwość kieruje ku oddaniu należnego; męstwo wspiera wytrwałość wobec trudności; umiarkowanie porządkuje korzystanie z dóbr. W pracy katechetycznej nie należy traktować tych cnót jako niezależnych cech punktowanych bez kontekstu. Odwaga bez roztropności może prowadzić do niepotrzebnego ryzyka, a umiarkowanie rozumiane jako bezwzględne wyrzeczenie może prowadzić do zaniedbania zdrowia.
+
+Ćwiczenie polega na analizie trzech zachowań: odmowy wykonania niebezpiecznego zadania, przyjęcia zasłużonej pochwały i przeznaczenia części dochodu na zabezpieczenie rodziny. Uczestnik wskazuje dobro chronione przez każde zachowanie, warunki jego właściwej realizacji oraz sytuację, w której podobne zachowanie mogłoby stać się krzywdzące. Nie ocenia osób na podstawie pojedynczych opisów.
+
+### Cnoty teologalne w procesie formacji
+
+Wiara, nadzieja i miłość (KKK 1812–1829) odnoszą człowieka do Boga. W dydaktyce wiara nie jest synonimem łatwowierności, nadzieja nie oznacza gwarancji pomyślnego wyniku doczesnego, a miłość nie wymaga tolerowania krzywdy. Katecheza pomaga rozumieć te różnice i stosować je w życiu, nie obiecując uczestnikom określonych rezultatów zdrowotnych, finansowych czy prawnych w zamian za praktyki religijne.
+
 ## 39. Pokój jako owoc sprawiedliwej formacji
 
 Kan. 804 Księgi XCIX odróżnia rzeczywisty pokój od milczenia wymuszonego na pokrzywdzonym. Kan. 805 rozróżnia przebaczenie, pojednanie i odbudowę zaufania. W katechezie należy więc unikać utożsamiania pokoju z brakiem widocznego konfliktu. Uczestnik może stanowczo sprzeciwiać się krzywdzie, pozostając wierny zasadzie miłości bliźniego. Prowadzący powinien wspierać bezpieczne zgłaszanie problemów, a nie wymagać zachowania pozornej harmonii.
@@ -363,6 +415,22 @@ flowchart TD
 Projektowanie rozpoczyna się od określenia tego, co uczestnik potrafi wykonać po zajęciach. Czasownik „rozumie” wymaga operacjonalizacji: uczestnik wyjaśnia, porównuje, uzasadnia lub stosuje pojęcie. Dopiero potem wybiera się materiał źródłowy, metodę i sposób oceny. Taka kolejność ogranicza ryzyko przygotowania atrakcyjnych zajęć bez jasnego celu.
 
 Przykład: efekt „uczestnik rozróżnia katechezę od celebracji sakramentalnej” sprawdza się przez klasyfikację kilku sytuacji i uzasadnienie wyboru. Nie wystarczy pytanie, czy uczestnik rozumie różnicę. Informacja zwrotna wskazuje poprawny element odpowiedzi, konkretny błąd oraz sposób jego naprawy.
+
+### Ocena formatywna i kryteria jakości odpowiedzi
+
+Ocena formatywna służy poprawie procesu uczenia się. Prowadzący zbiera informacje o rozumieniu treści, identyfikuje nieporozumienia i dostosowuje kolejne zadania. Ocena sumująca służy natomiast ustaleniu stopnia osiągnięcia efektów po zakończeniu określonej części programu. Obie powinny odnosić się do jawnych kryteriów.
+
+| Kryterium | Poziom podstawowy | Poziom rozwinięty |
+|---|---|---|
+| Definicja | Wskazuje cel katechezy | Wyjaśnia relację celu, treści i metody |
+| Źródła | Rozpoznaje dokument | Wskazuje właściwy fragment i kontekst |
+| Argumentacja | Podaje przykład | Uzasadnia wniosek i jego granice |
+| Zastosowanie | Proponuje działanie | Uwzględnia prawa, ryzyko i potrzeby |
+| Refleksja | Rozpoznaje błąd | Samodzielnie proponuje korektę |
+
+Wynik nie stanowi oceny sumienia. Uczestnik może poprawnie opisać doktrynę, której osobiście nie przyjmuje. W takim przypadku osiąga efekt poznawczy, o ile zadanie dotyczyło rozumienia doktryny. Wymaganie deklaracji osobistej wiary jako warunku zaliczenia zadania poznawczego miesza dwa odmienne cele.
+
+W kursie internetowym warto przewidzieć możliwość ponownego wykonania zadania po otrzymaniu informacji zwrotnej. Pytania zamknięte sprawdzają rozpoznawanie pojęć, lecz nie wystarczają do oceny argumentacji. Zadania otwarte i studia przypadków pozwalają sprawdzić, czy uczestnik potrafi przenieść wiedzę na nową sytuację.
 
 ## 41. Dostępność i uniwersalne projektowanie nauczania
 
@@ -385,4 +453,4 @@ Materiał powinien być dostępny w więcej niż jednej formie, gdy pozwalają n
 
 ## 44. Stan prac
 
-Rozszerzono hermeneutykę, sakramentologię, pedagogikę oraz rozeznawanie moralne. Nadal wymagane jest pogłębienie poszczególnych sekcji, osiągnięcie minimalnej objętości i przeprowadzenie przebiegów multimedialnego oraz kontrolnego.
+Pogłębiono sześć istniejących jednostek, dodano kryteria rozpoznawania katechezy, analizę Emaus, kompetencje kanoniczne, projekt służby, teorię cnót i ocenę formatywną. Nadal wymagane są dalsze rozszerzenia, weryfikacja bibliografii i multimedia oraz audyt końcowy.
