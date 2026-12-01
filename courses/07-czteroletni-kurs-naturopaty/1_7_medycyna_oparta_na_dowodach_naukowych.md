@@ -98,4 +98,45 @@ Na [oficjalnym kanale Cochrane](https://www.youtube.com/@CochraneCollab) odszuka
 
 Zadanie: przygotuj pytanie PICO i porównaj dwa hipotetyczne wyniki: redukcję ryzyka z 2% do 1% oraz z 40% do 20%. W obu przypadkach RR wynosi 0,5, ale NNT odpowiednio 100 i 5. Wyjaśnij różnicę w komunikacji z pacjentem.
 
+## 1.7.13. Trafność testów diagnostycznych
+
+Czułość to prawdopodobieństwo dodatniego wyniku u osoby z chorobą, swoistość — ujemnego wyniku u osoby bez choroby. Wartości predykcyjne zależą od częstości choroby w badanej populacji. W hipotetycznej grupie 1000 osób, przy częstości 10%, czułości 90% i swoistości 80%, otrzymamy 90 wyników prawdziwie dodatnich, 10 fałszywie ujemnych, 180 fałszywie dodatnich i 720 prawdziwie ujemnych. Dodatnia wartość predykcyjna wynosi 33,3%, ujemna 98,6%. Wynik dodatni nie jest zatem automatycznie rozpoznaniem.
+
+| Wynik | Choroba obecna | Choroba nieobecna |
+|---|---:|---:|
+| Dodatni | 90 | 180 |
+| Ujemny | 10 | 720 |
+
+## 1.7.14. Ilorazy wiarygodności i aktualizacja prawdopodobieństwa
+
+LR+ = czułość/(1 − swoistość), LR− = (1 − czułość)/swoistość. W powyższym przykładzie LR+ wynosi 4,5, a LR− 0,125. Szanse przed testem wynoszą 0,1/0,9, czyli 1/9. Po wyniku dodatnim wynoszą 0,5, co odpowiada prawdopodobieństwu 1/3. Interpretacja zależy od trafności oszacowania prawdopodobieństwa przed testem i porównywalności populacji. Nie należy stosować parametrów testu z jednej grupy do wszystkich pacjentów bez oceny bezpośredniości.
+
+## 1.7.15. Błędy w badaniach diagnostycznych
+
+Błąd spektrum występuje, gdy uczestnicy nie reprezentują zakresu ciężkości choroby spotykanego w praktyce. Błąd częściowej weryfikacji może wystąpić, gdy tylko osoby z dodatnim testem otrzymują badanie referencyjne. Błąd włączenia wyniku badanego testu do standardu referencyjnego może sztucznie zwiększyć zgodność. Ocena testu wymaga również określenia progu dodatniości, zaślepienia oceniających i sposobu postępowania z wynikami niejednoznacznymi.
+
+## 1.7.16. Badania przesiewowe i nadrozpoznawalność
+
+Wcześniejsze wykrycie choroby nie zawsze oznacza wydłużenie życia. Błąd czasu wyprzedzenia może zwiększyć obserwowany czas przeżycia od rozpoznania bez zmiany daty zgonu. Nadrozpoznawalność oznacza wykrycie choroby, która nie spowodowałaby objawów ani szkody w ciągu życia osoby. Ocena programu przesiewowego powinna uwzględniać korzyści populacyjne, szkody dalszej diagnostyki, nadmierne leczenie oraz dostępność skutecznej opieki.
+
+```mermaid
+flowchart TD
+ A[Populacja bez objawów] --> B[Test przesiewowy]
+ B --> C[Wynik dodatni]
+ B --> D[Wynik ujemny]
+ C --> E[Diagnostyka potwierdzająca]
+ E --> F[Rozpoznanie lub wykluczenie]
+ F --> G[Ocena korzyści i szkód programu]
+ D --> G
+```
+
+## 1.7.17. Ocena rokowania
+
+Badania prognostyczne wymagają określenia momentu rozpoczęcia obserwacji, wyniku, czasu obserwacji i czynników zakłócających. Model prognostyczny powinien być oceniany pod kątem dyskryminacji i kalibracji oraz walidowany w niezależnej populacji. Wysokie AUC nie gwarantuje prawidłowych prawdopodobieństw indywidualnych. Prognoza grupowa nie przesądza o przyszłości pojedynczej osoby.
+
+## 1.7.18. Wyniki zastępcze i wyniki istotne dla pacjenta
+
+Zmiana biomarkera może być użyteczna, lecz nie zawsze przewiduje zmianę śmiertelności, funkcjonowania lub jakości życia. W badaniach urządzeń należy odróżniać pomiar parametrów fizycznych od korzyści klinicznej. Przykładowo zmiana przewodnictwa skóry po relaksacji nie dowodzi leczenia choroby narządowej. Student identyfikuje wynik zastępczy, mechanizm hipotetyczny oraz brakujące dane kliniczne.
+
+
 **Status:** rozpoczęto opracowanie; materiał wymaga rozbudowy i recenzji.
