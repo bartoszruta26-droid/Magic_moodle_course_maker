@@ -959,3 +959,16 @@ Praktyka powtórek: uczestnik odtwarza pojęcia bez ponownego czytania całego r
 - Mayer Richard E. Multimedia Learning. 3rd ed. Cambridge University Press; 2021. ISBN 9781107187504. [Karta wydawnicza](https://assets.cambridge.org/97811071/87504/frontmatter/9781107187504_frontmatter.pdf). Potwierdzono wydanie, ISBN i rok wskazany przez wydawcę; rekord katalogowy cytowany w książce wskazuje 2020. Nie zweryfikowano jeszcze poszczególnych zasad projektowania na podstawie pełnych rozdziałów książki.
 
 Kontrola 1.12.2026. Bruner i Biggs pozostają do sprawdzenia. Rozróżnia się potwierdzenie metadanych od recenzji treści i metodologii.
+
+### 50.29. Audyt bibliografii — nauczanie spiralne i spójność konstruktywna
+
+- Bruner Jerome Seymour. The Process of Education. Harvard University Press; 1960. [Rekord bibliograficzny](https://books.google.com/books/about/The_Process_of_Education.html?id=5ZdpAAAAMAAJ). Sprawdzono metadane oraz fragmenty tekstu dotyczące programu spiralnego i gotowości do uczenia się. Nie należy utożsamiać hipotezy pedagogicznej Brunera z uniwersalnie potwierdzonym prawem rozwoju dziecka. Wydanie zmienione z 1977 r. jest odrębnym rekordem.
+- Biggs John. Enhancing teaching through constructive alignment. Higher Education. 1996;32(3):347–364. [DOI](https://doi.org/10.1007/BF00138871), [ERIC EJ534311](https://eric.ed.gov/?id=EJ534311). Sprawdzono metadane wydawcy i abstrakt. Cele sformułowane jako obserwowalne kompetencje wyznaczają dobór działań dydaktycznych i oceniania; zastosowanie do katechezy jest adaptacją modelu.
+
+| Cel lekcji 1.3 | Zadanie | Kryterium oceny |
+|---|---|---|
+| Rozróżnienie pięciu form posługi | Analiza sytuacji z jednostki 19 | Uzasadniony wybór i wskazanie granic kompetencji |
+| Zastosowanie cnót | Audyt scenariusza z jednostki 49.7 | Konkretna korekta i uzasadnienie źródłowe |
+| Rozróżnienie mistagogii i katechezy | Porównanie przypadków 12 i 49.6 | Rozpoznanie odmiennych celów i momentów formacji |
+
+Kontrola 1.12.2026: podstawowy wykaz ośmiu publikacji posiada odnotowane kontrole bibliograficzne. Nie oznacza to pełnej niezależnej recenzji wszystkich tekstów ani dowodu skuteczności całego kursu. Dalszy audyt obejmuje źródła teologiczne, kanoniczne i multimedia.
