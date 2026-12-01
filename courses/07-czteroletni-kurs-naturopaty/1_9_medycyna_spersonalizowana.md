@@ -235,3 +235,73 @@ Walidacja zewnętrzna weryfikuje model lub marker w danych innych niż wykorzyst
 4. Swen JJ i wsp. A 12-gene pharmacogenetic panel to prevent adverse drug reactions. *Lancet*. 2023;401:347–356. [DOI](https://doi.org/10.1016/S0140-6736(22)01841-4).
 5. Martin AR i wsp. Clinical use of current polygenic risk scores may exacerbate health disparities. *Nat Genet*. 2019;51:584–591. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30926966/).
 6. Duarte JD i wsp. CPIC Guideline for Selected Genotypes and Beta-Blocker Therapy. *Clin Pharmacol Ther*. 2024. [DOI i pełny tytuł](https://doi.org/10.1002/cpt.3351).
+
+## 1.9.26. Mikrobiom i epigenetyka jako przedmiot krytycznej lektury
+
+Badanie mikrobiomu może wykorzystać odmienne techniki, m.in. sekwencjonowanie fragmentu genu 16S rRNA lub sekwencjonowanie metagenomiczne. Wyniki zależą od pobrania, transportu, wybranej techniki i bazy użytej do przypisania odczytów. W wielu raportach podaje się udział względny. Jeśli liczebność innego składnika spada, udział procentowy danego drobnoustroju może wzrosnąć mimo stałej liczebności bezwzględnej. Na skład wpływają leki, dieta i stan chorobowy. Zależność obserwowana po zmianie leczenia może odzwierciedlać skutek zmiany, skutek choroby lub wspólną przyczynę.
+
+| Twierdzenie | Informacja potrzebna do oceny |
+|---|---|
+| „Wskaźnik dysbiozy wykrywa przyczynę dolegliwości” | Definicja wskaźnika, populacja odniesienia, odtwarzalność oraz walidacja dla tych dolegliwości |
+| „Właściwy suplement usuwa dysbiozę” | Badanie porównawcze preparatu, dawki i populacji, wyniki istotne dla pacjenta i ocena szkód |
+| „Test metylacji wyznacza wiek organizmu” | Tkanka, definicja estymowanego wyniku, dokładność, populacja i ograniczenia interpretacji |
+| „Zmiana wskaźnika dowodzi poprawy zdrowia” | Niezależny dowód związku zmiany wskaźnika z korzyścią kliniczną właściwą dla tej interwencji |
+
+Konsensus międzynarodowy dotyczący badań mikrobiomu podkreśla ograniczoną użyteczność kliniczną wielu dostępnych ofert. Pytanie o komercyjny profil trzeba odróżnić od badań z właściwym wskazaniem, takich jak diagnostyka konkretnego patogenu. W badaniach nad metylacją rozkład typów komórek w próbce może sam wpływać na uzyskany sygnał. Wynik oparty na krwi podlega interpretacji w granicach metody. Korelacja pomiędzy ekspozycją a wskaźnikiem lub różnica oznaczona po kilku tygodniach wymaga osobnego dowodu znaczenia klinicznego.
+
+**Ćwiczenie.** Dla fikcyjnego testu wybierz dwa odchylenia, którym dostawca przypisuje znaczenie kliniczne. Zapisz, jak sprawdzisz metodę pomiaru, populację odniesienia i możliwy błąd przedanalityczny. Następnie zaprojektuj badanie, które porównuje wynik zdrowotny u osób prowadzonych z testem i bez testu, przy tej samej dostępności standardowej opieki.
+
+## 1.9.27. Żywienie dopasowane do codzienności i ocena wartości dodanej testu
+
+Personalizacja żywienia powinna uwzględniać dostępność produktów, stan odżywienia, żywienie w pracy, przyjmowane leki, objawy oraz kulturowe i rodzinne zwyczaje. Wspólne planowanie może polegać na wyborze posiłku, który da się kupić w pobliżu pracy albo przygotować i przenieść przy zachowaniu wymaganej temperatury. Przy chorobach przewlekłych, niezamierzonym spadku masy ciała, podejrzeniu zaburzeń odżywiania lub ograniczeniach dotyczących składników odżywczych zakres pomocy powinien uwzględniać ocenę właściwego zespołu.
+
+W europejskim badaniu Food4Me analizowano internetową poradę, wykorzystując dane o diecie, a w części grup również pomiary fenotypowe lub dane genotypowe. Zaobserwowano przewagę strategii spersonalizowanej nad poradą ogólną w zachowaniach żywieniowych. W ramach tego projektu nie wykazano dodatkowych korzyści ze wzbogacenia personalizacji o informacje fenotypowe lub genetyczne. Odczyt tego wyniku wymaga uwzględnienia czasu obserwacji, danych deklarowanych przez uczestników oraz wyjściowego zakresu porad.
+
+**Przypadek dydaktyczny.** Osoba pracująca w terenie chce regularnie zjadać posiłek podczas długich zmian. Kursant rozpoznaje główną barierę, brak przerwy o stałej porze, i wspólnie ustala dwie opcje zależne od dostępu do lodówki. Wskaźnikiem przyjęcia planu jest liczba zmian z przygotowaną i wykorzystaną opcją. Kryterium wykonalności pacjent określa przed próbą. Objawy, koszty, uciążliwość i preferencje są omawiane podczas kontroli.
+
+## 1.9.28. Aktywność i urządzenia noszone
+
+W urządzeniach noszonych najpierw sprawdza się, co jest mierzone, a co szacowane na podstawie algorytmu. Licznik kroków może różnie reagować na wolny chód, używanie balkonika lub ograniczony ruch ręki. Szacunki wydatku energetycznego, czasu snu i innych złożonych miar zależą od urządzenia i warunków pomiaru. Ocena trendu wymaga spójnej metody, dostatecznej liczby obserwacji i odnotowania zmiany urządzenia, oprogramowania lub sposobu noszenia. Brak danych z baterii lub z okresu infekcji nie jest równoznaczny z brakiem aktywności.
+
+| Cel osoby | Możliwa obserwacja | Korekta sposobu pomiaru |
+|---|---|---|
+| Przejście krótkiej trasy w sąsiedztwie | Wykonanie uzgodnionej trasy i obciążenie po wysiłku | Stała trasa lub wcześniej opisane porównywalne warunki |
+| Częstsze wstawanie od biurka | Wykonane przerwy ruchowe | Prosty zapis na kartce, jeżeli czujnik pomija wstawanie |
+| Bezpieczny udział w zajęciach | Tolerancja, objawy i uczestnictwo | Uzgodnione zasady kontaktu i przerwania wysiłku |
+
+Zalecenia populacyjne WHO są ramą dla doboru ruchu. Przy objawach, przebytych incydentach lub potrzebie leczenia usprawniającego plan powinien uwzględniać właściwą kwalifikację. Nowy silny ból w klatce piersiowej, nagła ciężka duszność lub utrata przytomności wymagają pomocy w trybie alarmowym. Odczyt zegarka nie służy wykluczeniu zagrożenia.
+
+**Pytanie egzaminacyjne.** Urządzenie po aktualizacji pokazuje większą liczbę kroków przy tej samej wykonywanej trasie. Jakie kolejne dane zbierzesz, zanim zgłosisz poprawę funkcji? **Klucz:** odtwórz warunki i chronologię, porównaj pomiar z obserwowalnym zadaniem, uwzględnij sposób użycia i zapisz wersję urządzenia.
+
+## 1.9.29. Bezpieczna próba indywidualna i badanie N-of-1
+
+Próba zmiany zwyczaju z pomiarem przed i po jest prostą obserwacją. W formalnym badaniu N-of-1 wielokrotnie porównuje się interwencje w ramach tej samej osoby, zwykle stosując wcześniej ustaloną kolejność porównań z randomizacją, jeśli jest wykonalna. Zależnie od pytania można rozważyć zaślepienie. Projekt najlepiej służy sytuacjom ze względnie stabilnym przebiegiem i odwracalnym efektem, który można wiarygodnie mierzyć. Efekt przeniesienia na kolejny okres, trend czasowy i nieregularność pomiarów mogą zniekształcać wniosek. Sprawozdanie opisuje okresy, punkty końcowe, szkody i odstępstwa od planu.
+
+```mermaid
+flowchart TD
+    A["Wykonalny cel i stan wyjściowy"] --> B["Ustalenie miary i okresu"]
+    B --> C["Obserwacja z zapisem zakłóceń"]
+    C --> D{"Czy wystąpiły szkody lub nowe objawy?"}
+    D -->|Tak| E["Przerwanie próby i właściwa pomoc"]
+    D -->|Nie| F["Ocena korzyści, obciążeń i niepewności"]
+```
+
+W edukacji zdrowotnej można przeprowadzić symulację porównania dwóch godzin przygotowania rzeczy do spaceru, bez ingerencji w leczenie. Badanie z naprzemiennym stosowaniem leków, celowym odstawieniem leczenia lub powtarzaniem ekspozycji po podejrzeniu działania niepożądanego wymaga odpowiedniej kwalifikacji i nadzoru. Przy znanej szkodzie pierwszeństwo ma bezpieczeństwo.
+
+**Ćwiczenie.** Rozpisz dwa tygodnie obserwacji wybranego nawyku. Określ jedną miarę, granicę akceptowalnego obciążenia i rejestr wystąpienia zmian dyżurów. Po ćwiczeniu wskaż, w których warunkach obserwacja nadal nie pozwoli odróżnić skutku działania od naturalnej zmienności.
+
+## 1.9.30. Standaryzacja i dopuszczalna modyfikacja planu
+
+W planie osobistym elementem stałym może być obowiązek kwalifikacji, informacja o objawach wymagających pomocy oraz termin omówienia. Można dopasować termin spotkania, format materiału, cel pośredni oraz sposób raportowania wykonania. Osoba prowadząca powinna określić z pacjentem, które modyfikacje można wprowadzić samodzielnie, a które wymagają wcześniejszego uzgodnienia z zespołem. Ustalenie to pozwala reagować na trudności bez utraty klinicznych zabezpieczeń.
+
+**Przypadek.** Pacjent z planem ruchu ustalonym przez fizjoterapeutę zmienia grafik pracy. Zwiększenie częstości o dwa spotkania tygodniowo przekracza obecne ustalenia, ale termin i przypomnienia można dopasować w uzgodnionych ramach. Kursant zapisuje cel, wybraną porę i uzgodniony punkt kontaktu oraz przekazuje pytanie o ewentualną zmianę obciążenia fizjoterapeucie.
+
+**Sprawdzenie kompetencji.** W zapisie planu podaj jeden element, który można dostosować, jeden wymagający konsultacji, jedno kryterium monitorowania i uzgodniony termin oceny. Wyprowadź kryteria z przypadku. Samo przepisanie domyślnej listy zaleceń nie wystarcza do zaliczenia.
+
+### Piśmiennictwo do 1.9.26–1.9.30
+
+1. Porcari S i wsp. International consensus statement on microbiome testing in clinical practice. *Lancet Gastroenterol Hepatol*. 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/39647502/).
+2. Celis-Morales C i wsp. Effect of personalized nutrition on health-related behaviour change: evidence from the Food4Me European randomized controlled trial. *Int J Epidemiol*. 2017;46:578–588. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27524815/).
+3. World Health Organization. *WHO guidelines on physical activity and sedentary behaviour*. 2020. [Publikacja](https://www.who.int/publications-detail-redirect/9789240015128).
+4. Vohra S i wsp. CONSORT extension for reporting N-of-1 trials (CENT) 2015 Statement. *BMJ*. 2015;350:h1738. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25976398/).
+5. NICE. [Shared decision making: recommendations](https://www.nice.org.uk/guidance/NG197/chapter/recommendations).
