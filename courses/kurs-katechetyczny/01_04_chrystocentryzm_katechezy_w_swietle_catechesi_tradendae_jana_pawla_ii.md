@@ -238,3 +238,99 @@ Uczestnicy wybierają jedną cnotę z jednostki 12 i przygotowują dwudziestomin
 Pytania kontrolne 7–12: Jak CT 23 wiąże katechezę z sakramentami? Dlaczego symbol nie zastępuje sakramentu? Jak odróżnić dwa katalogi cnót? Jak rozumieć dociekliwość bez naruszania prywatności? Jak rozróżnić powołanie od jurysdykcji? Jak ocenić ćwiczenie bez oceniania świętości uczestnika?
 
 Źródła do kontroli końcowej: CT 23; KKK 1131, 1536, 1573, 1805–1829; KPK 1008–1009; Księga IVa kan. 82; Księga XIII kan. 672, 712–715. Wykorzystano wcześniejszą konkordancję lekcji 1.3, bez deklarowania nowej pełnej kontroli źródeł w tym przebiegu.
+
+## 15. Chrystocentryzm prawa Bożego i naturalnego
+
+### 15.1. Prawo jako porządek odpowiedzialnego działania
+
+W Mt 22,34–40 Chrystus wskazuje miłość Boga i bliźniego jako zasadę interpretacji przykazań. Nie oznacza to zniesienia konkretnych obowiązków moralnych. Miłość wymaga rozpoznania rzeczywistego dobra osoby, a nie jedynie intensywności uczuć. W tradycji katolickiej prawo naturalne oznacza uczestnictwo rozumnego stworzenia w porządku moralnym (KKK 1954–1960). Jego poznawanie wymaga rozumu, doświadczenia i rozeznania, a nie wyłącznie powołania się na autorytet nauczyciela.
+
+| Porządek | Przedmiot rozeznania | Przykład zastosowania |
+|---|---|---|
+| Prawo Boże | Relacja człowieka do Boga i bliźniego | Interpretacja przykazania miłości |
+| Prawo naturalne | Dobro osoby dostępne poznaniu rozumowemu | Ochrona życia i integralności |
+| Prawa rodowe i rodzinne | Więzi, obowiązki i odpowiedzialność międzypokoleniowa | Opieka nad niesamodzielnym krewnym |
+| Prawa osobowe | Godność, sumienie, prywatność i wolność | Dobrowolność udziału w formacji |
+| Prawo stanowione | Obowiązujące normy i kompetencje | Sprawdzenie podstawy prawnej działania |
+
+Kategorie te nie są pięcioma równoważnymi źródłami obowiązującego prawa państwowego. Katecheza powinna odróżniać uzasadnienie moralne od prawnej skuteczności konkretnej normy.
+
+### 15.2. Prawda i sumienie
+
+W J 8,31–32 poznanie prawdy jest związane z trwaniem w słowie Chrystusa. Pedagogicznie oznacza to potrzebę cierpliwego badania przesłanek, a nie wymuszania deklaracji. Veritatis splendor, nr 54–64, omawia relację sumienia i prawdy moralnej. Sumienie nie jest ani arbitralnym ustanawianiem dobra, ani bezrefleksyjnym wykonywaniem poleceń. Formacja sumienia obejmuje rozpoznanie czynu, okoliczności, możliwych następstw i obowiązków naprawczych.
+
+### 15.3. Rozstrzyganie konfliktu obowiązków
+
+Przykład: osoba opiekująca się starszym członkiem rodziny otrzymuje polecenie udziału w dodatkowej uroczystości religijnej w czasie koniecznej opieki. Należy ustalić pilność potrzeb chorego, możliwość zastępstwa, rzeczywisty charakter obowiązku religijnego oraz proporcjonalność rozwiązania. Mk 2,27 pomaga rozważyć służebny charakter normy wobec dobra człowieka, lecz nie stanowi samodzielnej podstawy do uchylania każdej normy.
+
+```mermaid
+flowchart TD
+ A["Rozpoznanie konfliktu obowiązków"] --> B["Ustalenie faktów i potrzeb"]
+ B --> C["Rozpoznanie norm i ich zakresu"]
+ C --> D["Ocena możliwej szkody"]
+ D --> E["Wybór proporcjonalnego działania"]
+ E --> F["Ocena skutków i ewentualna naprawa"]
+```
+
+## 16. Chrystocentryzm życia rodzinnego i rodowego
+
+### 16.1. Rodzina jako przestrzeń uczenia się miłości
+
+W Łk 2,41–52 relacje rodzinne ukazane są w kontekście wzrastania, poszukiwania i odpowiedzialności. Familiaris consortio, nr 17–21, przedstawia rodzinę jako wspólnotę osób. Jej jedność nie wymaga zatarcia indywidualności członków. Wychowanie obejmuje stopniowe rozwijanie samodzielności dziecka, a odpowiedzialność dorosłych jest proporcjonalna do potrzeb i wieku potomstwa.
+
+Księga Ia, kan. 5a, 7a i 9a, oraz Księga V, kan. 290–291, 304 i 309, dostarczają materiału do porównania odpowiedzialności międzypokoleniowej, uczestnictwa i współdziałania w Rodzie. Odwołania opierają się na konkordancji przeprowadzonej w lekcji 1.3.
+
+| Obszar | Zadanie dorosłych | Udział potomstwa |
+|---|---|---|
+| Pamięć rodzinna | Przekazywanie sprawdzonych informacji | Pytania i własne wspomnienia |
+| Gospodarstwo domowe | Sprawiedliwy podział obowiązków | Zadania adekwatne do wieku |
+| Formacja religijna | Świadectwo i wyjaśnianie | Dobrowolna odpowiedź i pytania |
+| Konflikty | Ochrona i mediacja | Wyrażanie potrzeb bez obawy |
+| Opieka międzypokoleniowa | Organizacja bezpiecznej pomocy | Udział bez nadmiernego obciążenia |
+
+### 16.2. Granice autorytetu rodzinnego
+
+Chrystocentryczna interpretacja autorytetu opiera się na służbie (Mk 10,42–45). Nie uzasadnia przemocy, przymusu religijnego ani pozbawiania osoby możliwości zgłoszenia krzywdy. Rozstrzygnięcia rodzinne nie zastępują kompetencji sądu, lekarza czy właściwych organów ochrony dziecka. W sytuacji zagrożenia bezpieczeństwo ma pierwszeństwo przed oczekiwaniem na wspólną decyzję.
+
+## 17. Chrystocentryzm katolickiej nauki społecznej
+
+### 17.1. Godność jako punkt wyjścia
+
+Redemptor hominis, nr 14, wiąże misję Kościoła z konkretnym człowiekiem. W dydaktyce społecznej oznacza to analizowanie skutków decyzji dla osób, a nie wyłącznie dla instytucji. Godność nie jest nagrodą za użyteczność, majątek, sprawność ani przynależność religijną.
+
+| Zasada | Źródło do analizy | Zastosowanie katechetyczne |
+|---|---|---|
+| Godność osoby | Redemptor hominis 14 | Dostępność zajęć dla osób z niepełnosprawnościami |
+| Pierwszeństwo pracy przed kapitałem | Laborem exercens 12 | Ocena warunków zatrudnienia |
+| Solidarność | Sollicitudo rei socialis 38 | Organizacja pomocy bez stygmatyzacji |
+| Pomocniczość | Centesimus annus 48 | Wspieranie samodzielności rodziny |
+| Dobro wspólne | Gaudium et spes 26 | Ocena skutków decyzji wspólnotowych |
+| Ochrona życia | Evangelium vitae 57 | Rozpoznawanie obowiązków ochronnych |
+
+### 17.2. Świętość pracy i sprawiedliwość wynagrodzenia
+
+Laborem exercens, nr 6 i 19, podkreśla podmiotowość pracownika oraz znaczenie sprawiedliwego wynagrodzenia. Religijna motywacja służby nie zwalnia organizatora z przestrzegania praw pracowniczych. Należy odróżnić dobrowolny wolontariat od zatrudnienia, którego rzeczywisty charakter wymaga oceny według obowiązującego prawa.
+
+### 17.3. Władza jako odpowiedzialność
+
+Władza służebna wymaga określenia kompetencji, przejrzystości decyzji, możliwości ich zakwestionowania i odpowiedzialności za skutki. Samo odwołanie do misji duchowej nie ustanawia kompetencji publicznoprawnej. Katecheta powinien umieć odróżnić moralny obowiązek pomocy od formalnego upoważnienia do działania w imieniu innych.
+
+## 18. Studium przypadków i warsztat społeczny
+
+### 18.1. Pomoc bez upokorzenia
+
+Wspólnota organizuje wydawanie żywności. Jeden z organizatorów proponuje publikację nazwisk odbiorców i uzależnienie pomocy od udziału w modlitwie. Uczestnicy analizują ochronę prywatności, dobrowolność praktyk religijnych, kryteria potrzeb i rozliczalność środków. Projektują procedurę pomocy, która zachowuje godność odbiorców i pozwala kontrolować wydatki bez zbędnego ujawniania danych.
+
+### 18.2. Warsztat — 90 minut
+
+| Czas | Zadanie | Produkt |
+|---:|---|---|
+| 15 min | Analiza Mt 25,31–46 | Mapa obowiązków moralnych |
+| 20 min | Rozpoznanie potrzeb lokalnych | Lista potrzeb bez danych identyfikujących |
+| 25 min | Projekt pomocy | Kryteria, zasoby i podział odpowiedzialności |
+| 20 min | Analiza ryzyka | Zabezpieczenia prywatności i dobrowolności |
+| 10 min | Ocena projektu | Plan korekty i mierniki wykonania |
+
+Pytania kontrolne 13–18: Jak odróżnić obowiązek moralny od kompetencji prawnej? Jakie znaczenie ma sumienie w interpretacji norm? Dlaczego jedność rodziny nie oznacza podporządkowania sumienia? Jak stosować pomocniczość? Czym różni się solidarność od uzależniania pomocy od posłuszeństwa? Jak ocenić sprawiedliwość organizacji pracy?
+
+Źródła do końcowej konkordancji: KKK 1954–1960; Veritatis splendor 54–64; Familiaris consortio 17–21; Redemptor hominis 14; Laborem exercens 6, 12, 19; Sollicitudo rei socialis 38; Centesimus annus 48; Gaudium et spes 26; Evangelium vitae 57; Księgi Ia i V. W tym przebiegu nie sprawdzano ponownie pełnych tekstów dokumentów.
