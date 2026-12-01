@@ -190,3 +190,22 @@ Ocena: znajomość źródeł 30%, rozróżnianie pojęć 25%, argumentacja 20%, 
 9. Jan Paweł II. Familiaris consortio; Christifideles laici; Redemptoris missio; Centesimus annus; Sollicitudo rei socialis.
 
 [Poprzedni rozdział](./01_04_chrystologia_i_historia_zbawienia.md) · [Spis treści](./course.md)
+
+
+## 19. Materiały multimedialne i źródła elektroniczne — przebieg II
+
+- [Cykl katechez mistagogicznych Waldemara Rakocego — odcinek 35 i katalog cyklu w opisie](https://www.youtube.com/watch?v=LBunjMHCEO4). Opis zawiera tytuły odcinków 14 (Kościół Boży), 15 (Pasterz i owce), 27 (Święta Rodzina). Odszukać je w kanale; adres podany tutaj prowadzi do odcinka o cierpieniu, a nie do odcinka 14.
+- [Bóg w rodzinie — Sławomir Kostrzewa, RCTV](https://www.youtube.com/watch?v=stdaz52MK5Q). Materiał porównawczy dla dorosłych, do krytycznej analizy języka religijnego; nie traktować przypisywania problemów rodzinnych demonom jako diagnozy ani podstawy przymusu.
+- [Lumen gentium — tekst soborowy, Watykan](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html). Szczególnie nr 1, 5, 9–11, 23 i 31.
+- [Familiaris consortio — Jan Paweł II](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_22111981_familiaris-consortio.html). Nr 17–21 i 49–64: rodzina, wspólnota i misja.
+- [KPK — Lud Boży, tekst łaciński](https://www.vatican.va/archive/cod-iuris-canonici/cic_index_lt.html). Sprawdzić kan. 204–223, 368–377.
+- [Kodeks Kościoła Domowego — pełny katalog ksiąg](https://github.com/bartoszruta26-droid/Objawienie/tree/main/codex/md).
+
+### 19.1. Zadania
+
+1. Zestawić Lumen gentium 11 z kan. 1a–3a Księgi Ia i zaznaczyć różnice zakresu terminologii.
+2. Porównać Familiaris consortio 21 z kan. 289–293 Księgi Va.
+3. Po zapoznaniu się z materiałami wideo wskazać różnicę między wypowiedzią doktrynalną, opinią autora i twierdzeniem wymagającym dowodów.
+4. Przygotować własną kartę gościnności, ochrony sumienia oraz współodpowiedzialności.
+
+Zweryfikowano tytuły i opisy dwóch stron YouTube w wynikach wyszukiwania, nie pełne nagrania. Pozostałe źródła to odnośniki do dokumentów pierwotnych. Nie potwierdzono trafnych bezpośrednich nagrań innych platform ani licencji; nie kopiowano materiałów.
