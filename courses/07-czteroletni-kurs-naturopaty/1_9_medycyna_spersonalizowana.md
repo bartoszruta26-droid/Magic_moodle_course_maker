@@ -365,3 +365,61 @@ flowchart TD
 3. Stacey D i wsp. Decision aids for people facing health treatment or screening decisions. *Cochrane Database Syst Rev*. 2024;1:CD001431. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38284415/).
 4. Agency for Healthcare Research and Quality. [Use the Teach-Back Method](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html).
 5. World Health Organization. *Ethics and governance of artificial intelligence for health*. 2021. [Publikacja](https://www.who.int/publications/i/item/9789240029200).
+
+## 1.9.36. Wielolekowość i wspólna lista preparatów
+
+Liczba stosowanych środków nie wystarcza do stwierdzenia, że leczenie jest nadmierne. Ryzyko rośnie między innymi wtedy, gdy pacjent nie ma aktualnej listy leków, różni świadczeniodawcy nie widzą wzajemnie zaleceń albo preparaty bez recepty nie pojawiają się w dokumentacji. Należy odróżnić uzgadnianie listy faktycznie przyjmowanych leków od przeglądu terapii, podczas którego uprawniony zespół ocenia wskazania, skuteczność, bezpieczeństwo i możliwość zmian. Uzgadnianie wspiera decyzję, ale jej nie zastępuje.
+
+| Jak zdobyć informację | Przykład |
+|---|---|
+| Odczytać nazwę i postać z opakowania za zgodą osoby | Zastrzyk, tabletka, preparat na skórę, krople |
+| Zapytać, jak środek jest rzeczywiście stosowany | Godziny, przerwy, zastosowania doraźne |
+| Odnotować źródło rozbieżności | Wypis z oddziału, instrukcja w telefonie, etykieta |
+| Zaznaczyć obowiązek wyjaśnienia | „Różna dawka w dwóch dokumentach, potrzebne potwierdzenie” |
+
+**Przypadek.** Starsza osoba pokazuje dwa opakowania o różnych nazwach handlowych, a niedawno otrzymała nowy wypis. Kursant zapisuje wszystkie dane, zaznacza możliwość dublowania oraz pomaga szybko skontaktować się z właściwym lekarzem lub farmaceutą w celu wyjaśnienia. Jeżeli występują nowe ciężkie objawy, kolejność działań zależy od pilności stanu. W sprawie planowania opieki nie ocenia się sumienności pacjenta na podstawie liczby preparatów.
+
+## 1.9.37. Zmienna czynność nerek i wątroby
+
+Wynik eGFR opisuje oszacowanie filtracji według określonej metody. Jego interpretacja zależy m.in. od stabilności stanu, wiarygodności oznaczenia kreatyniny, masy mięśniowej i jednostek. Ocena leczenia przy wartości bliskiej istotnemu progowi może wymagać dokładniejszego oszacowania, w uzasadnionych warunkach również wykorzystania cystatyny C. Wybór miary uwzględnia wytyczne i charakterystykę produktu. Pojedyncza wartość przedstawiona poza kontekstem czasowym i klinicznym nie pozwala ocenić dawki ani rozstrzygnąć, czy upośledzenie funkcji nerek jest przewlekłe.
+
+W ocenie wątroby podwyższone aminotransferazy i zaburzona czynność narządu są pojęciami o odmiennym znaczeniu. Wniosek o ryzyku ekspozycji na substancję wymaga oceny choroby, produktu i jego eliminacji. W przypadku suplementów i preparatów wieloskładnikowych dodatkowym problemem może być niezidentyfikowany skład lub zmiana produktów. Wznowienie leczenia po zmianie stanu narządu uzgadnia się z właściwym zespołem.
+
+**Ćwiczenie.** Przygotuj krótkie skierowanie informacyjne dla lekarza w fikcyjnej sytuacji ostrej zmiany samopoczucia po włączeniu produktu dostępnego bez recepty. Uwzględnij chronologię, aktualne objawy, opakowanie preparatu i datę przedstawionych wyników. Oznacz, które informacje pochodzą z dokumentów, a które z relacji osoby.
+
+## 1.9.38. Dzieci i młodzież w opiece spersonalizowanej
+
+W pediatrii znaczenie mają etap rozwoju, środowisko opieki, możliwość samodzielnego wyrażenia preferencji oraz przewidywana korzyść dla dziecka. W przypadku decyzji o badaniu genetycznym liczy się możliwość uzyskania realnej korzyści na danym etapie życia, wpływ na dziecko i rodzinę oraz zachowanie przyszłej autonomii. W stanowisku AAP/ACMG wskazano, że przewidywanie choroby ujawniającej się w wieku dorosłym co do zasady się odracza, jeśli interwencja rozpoczęta w dzieciństwie nie przynosi korzyści. Niuanse zależą od wskazania i wymagają konsultacji w genetyce klinicznej. Dokument AAP/ACMG służy analizie etycznej. Kwalifikacja i zasady zgód zależą od prawa oraz procedur obowiązujących w miejscu opieki.
+
+**Studium przypadku.** Rodzic przynosi komercyjny raport „profil sportowy dziecka” i prosi o narzucenie planu treningowego. Uczeń rozpoznaje cel rodzica, pyta również o zainteresowania dziecka, uwzględnia rozpoznane ograniczenia omawiane z pediatrą lub fizjoterapeutą i zapisuje bezpieczne, dobrane do wieku formy udziału. Wynik marketingowy nie przesądza o zdolnościach ani kierunku rozwoju.
+
+**Pytanie egzaminacyjne.** Jakie dane trzeba uwzględnić, gdy rodzic chce ustalić ryzyko choroby ujawniającej się przeciętnie w wieku dorosłym? **Klucz:** wiek wystąpienia, możliwość działania w dzieciństwie, konsekwencje wyniku, udział dziecka odpowiedni do rozwoju i ocena specjalistyczna.
+
+## 1.9.39. Starzenie, kruchość i obciążenie leczeniem
+
+Dwie osoby w tym samym wieku metrykalnym mogą różnić się zdolnością poruszania się, sprawnością poznawczą, wsparciem bliskich i tolerancją obciążeń związanych z leczeniem. Przy kilku chorobach przewlekłych stosowanie każdej wytycznej w oderwaniu od reszty może prowadzić do kolizji zaleceń albo przekroczyć możliwości osoby. Należy zapytać o liczbę wizyt, wymagania dotyczące monitorowania, narażenie na działania niepożądane oraz koszty praktyczne. Informacja o obciążeniu terapią ma wartość także wtedy, gdy leczenie jest prowadzone zgodnie z zaleceniami.
+
+| Cel seniora | Potencjalny konflikt | Działanie organizacyjne |
+|---|---|---|
+| Możliwość samodzielnego przygotowania śniadania | Objawy poranne po niedawnych zmianach w planie opieki | Udokumentowanie przebiegu dnia i skierowanie informacji do prowadzącego |
+| Mniej wyjazdów do różnych placówek | Konieczność wykonania monitorowania | Uzgodnienie wizyt i przekazania wyników z zespołem |
+| Wsparcie bez utraty samodzielności | Bliski odpowiada za pacjenta podczas wizyty | Rozmowa bezpośrednio z osobą i ustalenie zakresu pomocy |
+
+**Zadanie.** Rozpisz tydzień starszej osoby w fikcyjnym scenariuszu, oznacz trzy największe obciążenia i wskaż, które zmiany organizacyjne można uzgodnić bez modyfikowania ordynacji. Podaj, jak sprawdzisz wpływ na wybrany cel funkcjonalny.
+
+## 1.9.40. Personalizacja rehabilitacji i opieki paliatywnej
+
+W rehabilitacji pojęcia przenosi się z poziomu choroby na obserwowalne działanie. Pojedynczy pomiar siły lub zakresu ruchu może wspierać ocenę, a cel osoby często dotyczy aktywności lub uczestnictwa, np. korzystania z komunikacji publicznej. ICF pomaga opisać zdolność wykonania czynności w standardowym otoczeniu i wykonanie jej w rzeczywistych warunkach. Różnica może zależeć od otoczenia i dostępnego wsparcia. Chodzenie po równej powierzchni w gabinecie może współistnieć z niemożnością dotarcia do przystanku z powodu stopni, braku poręczy i natężenia ruchu.
+
+Opieka paliatywna obejmuje potrzeby fizyczne, psychiczne, społeczne i duchowe osób z chorobą zagrażającą życiu oraz wsparcie bliskich. Personalizacja wymaga rozmowy o priorytetach i możliwej koordynacji z zespołem. Praktyka duchowa może wynikać z życzenia osoby i być zorganizowana w wybranym przez nią zakresie. Zmiany leczenia objawów pozostają decyzjami klinicznymi. Gdy stan się zmienia, trzeba zweryfikować zarówno aktualne preferencje, jak i uzgodnioną ścieżkę kontaktu.
+
+**Studium przypadku.** Osoba w opiece paliatywnej prosi, aby umówić rozmowę z duchownym, i mówi o nasileniu bólu. Student ustala preferencję kontaktu, przekazuje wiadomość o objawach odpowiedniemu członkowi zespołu w terminie wynikającym z pilności i zapisuje wykonanie obu uzgodnień. Kompetencja obejmuje respektowanie celu duchowego oraz reagowanie na zmianę kliniczną.
+
+### Piśmiennictwo do 1.9.36–1.9.40
+
+1. NICE. [Medicines optimisation: recommendations](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations).
+2. Levin A i wsp. Executive summary of the KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. *Kidney Int*. 2024. [DOI](https://doi.org/10.1016/j.kint.2023.10.016).
+3. AAP Committee on Bioethics, AAP Committee on Genetics, ACMG Social, Ethical and Legal Issues Committee. Ethical and policy issues in genetic testing and screening of children. *Pediatrics*. 2013;131:620–622. [PubMed](https://pubmed.ncbi.nlm.nih.gov/23428972/).
+4. NICE. [Multimorbidity: clinical assessment and management](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations).
+5. World Health Organization. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).
+6. World Health Organization. [Palliative care](https://www.who.int/news-room/fact-sheets/detail/palliative-care).
