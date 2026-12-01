@@ -970,3 +970,159 @@ Jak uniknąć stygmatyzacji uczniów?
 ### Bezpieczeństwo
 
 Nie ujawniaj danych zdrowotnych bez podstawy prawnej.
+
+## 1.11.37. Współpraca z lekarzem POZ
+
+### Podstawy
+
+Przekazanie informacji powinno zawierać cel, obserwacje i pytanie kliniczne.
+
+### Interpretacja
+
+Oddziel obserwację od interpretacji.
+
+### Studium przypadku
+
+Pacjent przynosi listę suplementów; przygotuj ją do przeglądu przez lekarza.
+
+### Warsztat
+
+Napisz komunikat SBAR na fikcyjnym przypadku.
+
+### Pytanie kontrolne
+
+Co powinno znaleźć się w części rekomendacja?
+
+### Bezpieczeństwo
+
+Nie wydawaj poleceń zmiany farmakoterapii.
+
+## 1.11.38. Współpraca z pielęgniarką
+
+### Podstawy
+
+Opieka pielęgniarska obejmuje ocenę potrzeb, edukację i świadczenia w zakresie kwalifikacji.
+
+### Interpretacja
+
+Ustal odpowiedzialność za monitorowanie i kontakt.
+
+### Studium przypadku
+
+Rodzina nie rozumie instrukcji pielęgnacji rany; skieruj do pielęgniarki.
+
+### Warsztat
+
+Przygotuj kartę uzgodnionych obowiązków.
+
+### Pytanie kontrolne
+
+Jak zapobiec dublowaniu świadczeń?
+
+### Bezpieczeństwo
+
+Nie wykonuj procedur inwazyjnych bez uprawnień.
+
+## 1.11.39. Współpraca z fizjoterapeutą
+
+### Podstawy
+
+Ocena funkcjonalna i dobór terapii ruchowej wymagają odpowiednich kompetencji.
+
+### Interpretacja
+
+Cele uczestnictwa powinny wynikać z potrzeb pacjenta.
+
+### Studium przypadku
+
+Osoba po udarze chce samodzielnie wychodzić z domu; uzgodnij ocenę mobilności.
+
+### Warsztat
+
+Zapisz cel funkcjonalny i termin kontroli.
+
+### Pytanie kontrolne
+
+Dlaczego zakres ruchu nie opisuje całej sprawności?
+
+### Bezpieczeństwo
+
+Nie podejmuj ryzykownych transferów bez przeszkolenia.
+
+## 1.11.40. Współpraca z dietetykiem
+
+### Podstawy
+
+Dietoterapia uwzględnia rozpoznanie, stan odżywienia i leczenie.
+
+### Interpretacja
+
+Ryzyko niedożywienia może występować przy każdej masie ciała.
+
+### Studium przypadku
+
+Senior traci masę mimo dobrego apetytu; skieruj do diagnostyki i dietetyka.
+
+### Warsztat
+
+Zbierz trzydniowy wywiad żywieniowy.
+
+### Pytanie kontrolne
+
+Jak odróżnić preferencję od ograniczenia medycznego?
+
+### Bezpieczeństwo
+
+Nie zalecaj eliminacji wielu grup żywności bez wskazań.
+
+## 1.11.41. Współpraca z farmaceutą
+
+### Podstawy
+
+Przegląd leków obejmuje preparaty na receptę, OTC i suplementy.
+
+### Interpretacja
+
+Interakcje zależą od substancji, dawki i stanu pacjenta.
+
+### Studium przypadku
+
+Pacjent przyjmuje dziurawiec i kilka leków; skieruj do przeglądu interakcji.
+
+### Warsztat
+
+Przygotuj pełną listę preparatów z dawkami.
+
+### Pytanie kontrolne
+
+Dlaczego nazwa handlowa bywa niewystarczająca?
+
+### Bezpieczeństwo
+
+Nie odstawiaj leków samodzielnie.
+
+## 1.11.42. Współpraca z pomocą społeczną
+
+### Podstawy
+
+Bariery finansowe i mieszkaniowe mogą uniemożliwiać realizację zaleceń.
+
+### Interpretacja
+
+Kwalifikacja do świadczeń zależy od aktualnych przepisów.
+
+### Studium przypadku
+
+Osoba nie ma środków na transport do poradni; ustal dostępne formy wsparcia.
+
+### Warsztat
+
+Zbuduj mapę instytucji lokalnych.
+
+### Pytanie kontrolne
+
+Jak uzyskać zgodę na przekazanie danych?
+
+### Bezpieczeństwo
+
+Nie gwarantuj przyznania świadczenia.
