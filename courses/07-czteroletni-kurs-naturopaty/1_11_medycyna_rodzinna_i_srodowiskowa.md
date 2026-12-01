@@ -1861,3 +1861,55 @@ Zmiana wyniku skali może odzwierciedlać rzeczywistą zmianę funkcjonowania, b
 | Zgłoszony dyskomfort po interwencji | Bezpieczeństwo | Wymaga oceny i ewentualnego przerwania |
 | Satysfakcja osoby | Doświadczenie opieki | Nie dowodzi skuteczności biologicznej |
 
+
+## Aneks — algorytmy dydaktyczne
+
+```mermaid
+flowchart TD
+ A[Zgłoszenie potrzeby] --> B{Objawy alarmowe?}
+ B -->|Tak| C[Pomoc alarmowa]
+ B -->|Nie| D[Ustalenie celu i zgody]
+ D --> E[Ocena funkcjonowania i środowiska]
+ E --> F{Potrzeba diagnostyki lub terapii specjalistycznej?}
+ F -->|Tak| G[Skierowanie do właściwego specjalisty]
+ F -->|Nie| H[Edukacja w zakresie kompetencji]
+ G --> I[Potwierdzenie realizacji]
+ H --> I
+ I --> J[Ocena rezultatu i bezpieczeństwa]
+```
+
+```mermaid
+flowchart LR
+ A[Źródło zagrożenia] --> B[Droga ekspozycji]
+ B --> C[Osoba narażona]
+ A --> D[Eliminacja źródła]
+ B --> E[Kontrola techniczna]
+ C --> F[Ochrona i konsultacja]
+ D --> G[Ocena skuteczności]
+ E --> G
+ F --> G
+```
+
+```mermaid
+flowchart TD
+ A[Lista leków i suplementów] --> B[Ustalenie substancji i dawek]
+ B --> C[Porównanie z aktualnymi zaleceniami]
+ C --> D{Rozbieżność lub możliwa interakcja?}
+ D -->|Tak| E[Kontakt z farmaceutą lub lekarzem]
+ D -->|Nie stwierdzono| F[Dokumentacja i dalsza obserwacja]
+ E --> G[Potwierdzenie decyzji specjalisty]
+ G --> F
+```
+
+### Analiza błędów systemowych
+
+W przypadku nieudanego skierowania należy rozważyć, czy przyczyną był brak dostępnego terminu, koszt transportu, niejasna instrukcja, trudność językowa lub zmiana stanu zdrowia. Przypisywanie niepowodzenia wyłącznie brakowi motywacji pacjenta utrudnia rozpoznanie rzeczywistej bariery. W warsztacie kursanci analizują przyczynę bez obwiniania osoby i proponują działanie na poziomie systemu.
+
+| Błąd | Mechanizm | Zabezpieczenie |
+|---|---|---|
+| Niepotwierdzone skierowanie | Rozproszenie odpowiedzialności | Uzgodniony termin sprawdzenia |
+| Dwie listy leków | Niespójność dokumentacji | Przegląd przez uprawnionego specjalistę |
+| Niewykonalny plan żywienia | Pominięcie zasobów | Ocena budżetu i wyposażenia |
+| Nadmierna liczba zaleceń | Przeciążenie poznawcze | Priorytety i teach-back |
+| Ujawnienie danych | Nieadekwatny kanał komunikacji | Minimalizacja i kontrola dostępu |
+
