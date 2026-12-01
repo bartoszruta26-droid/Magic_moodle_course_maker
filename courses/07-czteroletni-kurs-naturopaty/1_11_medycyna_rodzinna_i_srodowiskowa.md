@@ -502,3 +502,159 @@ flowchart TD
 - WHO. Housing and health guidelines. 2018. https://www.who.int/publications/i/item/9789241550376
 
 Adresy bibliograficzne wymagają kontroli dostępności przed publikacją. Wskaźniki rezultatu nie dowodzą samodzielnie związku przyczynowego.
+
+## 1.11.19. Ubóstwo energetyczne
+
+### Podstawy
+
+Niedogrzanie mieszkania i koszty ogrzewania wpływają na zdrowie i wybory gospodarstwa.
+
+### Interpretacja
+
+Rozpoznaj konflikt między zakupem żywności, leków i energii.
+
+### Studium przypadku
+
+Senior ogrzewa pokój kuchenką gazową; omów ryzyko zatrucia i bezpieczne wsparcie socjalne.
+
+### Warsztat
+
+Opracuj mapę lokalnej pomocy mieszkaniowej.
+
+### Pytanie kontrolne
+
+Jak odróżnić barierę finansową od braku wiedzy?
+
+### Bezpieczeństwo
+
+Nie zalecaj ogrzewania urządzeniami nieprzeznaczonymi do tego celu.
+
+## 1.11.20. Ekspozycja na upał
+
+### Podstawy
+
+Wysoka temperatura zwiększa obciążenie termoregulacji, zwłaszcza u seniorów i niemowląt.
+
+### Interpretacja
+
+Uwzględnij leki i choroby wpływające na gospodarkę wodną.
+
+### Studium przypadku
+
+Splątanie podczas upału może oznaczać udar cieplny; wezwij pomoc i rozpocznij chłodzenie.
+
+### Warsztat
+
+Przygotuj plan kontaktów i chłodnych miejsc.
+
+### Pytanie kontrolne
+
+Jakie objawy wskazują na stan alarmowy?
+
+### Bezpieczeństwo
+
+Nie podawaj płynów osobie z zaburzeniami świadomości.
+
+## 1.11.21. Bezpieczeństwo chemiczne
+
+### Podstawy
+
+Ekspozycja zależy od substancji, dawki, drogi wnikania i czasu.
+
+### Interpretacja
+
+Etykieta naturalny nie jest dowodem bezpieczeństwa.
+
+### Studium przypadku
+
+Dziecko połyka detergent; skontaktuj się z pomocą medyczną, zachowaj opakowanie.
+
+### Warsztat
+
+Zaplanuj oddzielne przechowywanie chemikaliów i żywności.
+
+### Pytanie kontrolne
+
+Dlaczego nie wolno przelewać detergentów do butelek po napojach?
+
+### Bezpieczeństwo
+
+Nie wywołuj wymiotów bez instrukcji specjalisty.
+
+## 1.11.22. Alergeny domowe
+
+### Podstawy
+
+Roztocza, zwierzęta i pyłki mogą wywoływać objawy u osób uczulonych.
+
+### Interpretacja
+
+Uczulenie laboratoryjne nie zawsze oznacza kliniczną alergię.
+
+### Studium przypadku
+
+Pacjent chce pozbyć się zwierzęcia bez rozpoznania; zaproponuj ocenę alergologiczną.
+
+### Warsztat
+
+Prowadź dziennik objawów i ekspozycji.
+
+### Pytanie kontrolne
+
+Czym różni się uczulenie od alergii objawowej?
+
+### Bezpieczeństwo
+
+Duszność i obrzęk gardła wymagają pomocy alarmowej.
+
+## 1.11.23. Zakażenia w rodzinie
+
+### Podstawy
+
+Transmisja zależy od patogenu i drogi szerzenia; higiena rąk i wentylacja mają znaczenie.
+
+### Interpretacja
+
+Dobieraj środki zapobiegawcze do rozpoznanego zagrożenia.
+
+### Studium przypadku
+
+Domownik z gorączką opiekuje się osobą immunosupresyjną; omów ograniczenie kontaktu i konsultację.
+
+### Warsztat
+
+Przećwicz plan opieki podczas choroby.
+
+### Pytanie kontrolne
+
+Dlaczego antybiotyki nie leczą infekcji wirusowych?
+
+### Bezpieczeństwo
+
+Nie udostępniaj pozostałych antybiotyków innym osobom.
+
+## 1.11.24. Szczepienia i komunikacja
+
+### Podstawy
+
+Szczepienia zmniejszają ryzyko określonych zakażeń i powikłań; wskazania zależą od wieku i stanu zdrowia.
+
+### Interpretacja
+
+Rozróżniaj zdarzenie po szczepieniu od ustalonego związku przyczynowego.
+
+### Studium przypadku
+
+Rodzic obawia się działań niepożądanych; wysłuchaj i skieruj do aktualnych zaleceń i lekarza.
+
+### Warsztat
+
+Przećwicz rozmowę bez zawstydzania.
+
+### Pytanie kontrolne
+
+Jak komunikować ryzyko bezwzględne?
+
+### Bezpieczeństwo
+
+Nie przedstawiaj homeopatii jako zamiennika szczepień.
