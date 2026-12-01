@@ -177,8 +177,8 @@
 
 ## Moduł 1 — szczegółowy spis treści i postęp
 
-- **1.1.** Historia medycyny i naturopatii — [opracowano](1_1_historia_medycyny_i_naturopatii.md)
-- **1.2.** Filozofia medycyny naturalnej — [opracowano](1_2_filozofia_medycyny_naturalnej.md)
+- **1.1.** Historia medycyny i naturopatii — [rozbudowano do 50 podrozdziałów; audyt strukturalny wykonany](1_1_historia_medycyny_i_naturopatii.md)
+- **1.2.** Filozofia medycyny naturalnej — [wersja podstawowa; do rozbudowy](1_2_filozofia_medycyny_naturalnej.md)
 - **1.3.** Filozofia medycyny konwencjonalnej — [opracowano](1_3_filozofia_medycyny_konwencjonalnej.md)
 - **1.4.** Filozofia medycyny komplementarnej — [opracowano](1_4_filozofia_medycyny_komplementarnej.md)
 - **1.5.** Filozofia medycyny tradycyjnej — [opracowano](1_5_filozofia_medycyny_tradycyjnej.md)
@@ -206,4 +206,4 @@
 4. Po dwóch przebiegach zweryfikować kompletność i aktualizować odnośnik w tym spisie. Następny przebieg na polecenie użytkownika podejmuje kolejny nieopracowany rozdział. Utrzymać schemat nazw `x_y_nazwarozdzialu.md` bez polskich znaków.
 5. W rozdziałach zdrowotnych wyraźnie odróżniać procedury wymagające uprawnień, metodę komplementarną, twierdzenie historyczne i ustalone wskazanie medyczne.
 
-**Stan na 2026-12-01:** 1.1–1.2 zachowane; 1.3 opracowano merytorycznie i uzupełniono o źródła w drugim przebiegu. Rozdział 1.4 opracowany w dwóch przebiegach. Rozdział 1.5 opracowany w dwóch przebiegach. Następny temat: 1.6. Filozofia medycyny integracyjnej.
+**Stan na 2026-12-01:** 1.1–1.2 zachowane; 1.3 opracowano merytorycznie i uzupełniono o źródła w drugim przebiegu. Rozdział 1.4 opracowany w dwóch przebiegach. Rozdział 1.5 opracowany w dwóch przebiegach. Rozdział 1.1 rozbudowano do 95 033 znaków i 50 podrozdziałów, z 45 unikatowymi adresami; kontrola strukturalna nie wykazała identycznych akapitów powyżej 250 znaków. Pełna kontrola źródłowa i licencyjna pozostaje otwarta. Kolejność prac: rozbudowa 1.2, korekta 1.3, rozbudowa 1.4 i 1.5, następnie 1.6. Docelowo 80–120 tys. znaków unikatowej treści na rozdział, z odrębną kontrolą źródeł i jakości.
