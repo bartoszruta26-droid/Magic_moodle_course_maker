@@ -50,6 +50,11 @@ KKK 120 wymienia 46 ksiąg Starego Testamentu i 27 Nowego Testamentu, przy trady
 
 ### 3. Pięcioksiąg
 
+#### Materiał do analizy
+
+[The Law (BibleProject, YouVersion)](https://www.bible.com/videos/47606-the-law?video=47606) — język angielski. Rozróżnij rodzaje przepisów Pięcioksięgu i ich kontekst narracyjny. Metadane i opis odnaleziono 1.12.2026; pełne odsłuchanie i recenzja pozostają do wykonania.
+
+
 **Rozwinięcie źródłowe i praktyczne:** Pięcioksiąg łączy narracje o początkach, patriarchach, wyjściu i przymierzu z tekstami prawnymi. Rdz 1 i Rdz 2 należy analizować jako teksty o odmiennym układzie narracyjnym i akcentach teologicznych. Wj 12 ukazuje znaczenie Paschy, a Kpł 16 obrzędy Dnia Przebłagania. Chrześcijańska interpretacja sakramentalna wymaga wskazania związku z tekstami Nowego Testamentu, a nie dowolnego przypisywania symboli.
 
 
