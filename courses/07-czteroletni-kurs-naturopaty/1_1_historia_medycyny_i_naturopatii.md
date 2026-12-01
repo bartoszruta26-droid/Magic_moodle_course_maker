@@ -212,6 +212,209 @@ Wojciech Oczko opisywał wody lecznicze w XVI wieku. Józef Dietl rozwijał baln
 
 Uczestnik przygotowuje oś czasu obejmującą rozwój anatomii, higieny, farmakologii, rehabilitacji i metodologii badań. Dla każdego wydarzenia wskazuje źródło pierwotne, kontekst społeczny, znaczenie dla praktyki oraz ograniczenia interpretacji. Ocenia oddzielnie znaczenie historyczne i skuteczność kliniczną.
 
+## Rozwój dyscyplin medycznych — etap II
+
+### 1.1.18. Historia chirurgii i anestezjologii
+
+#### Od chirurgii rzemieślniczej do specjalności klinicznej
+
+Przez stulecia status chirurgów różnił się od statusu lekarzy wykształconych uniwersytecko. Leczenie urazów, ran i złamań wymagało znajomości anatomii praktycznej, narzędzi oraz sposobów ograniczania krwawienia. Rozdział między pracą manualną a wiedzą teoretyczną stopniowo ustępował wraz z rozwojem szkolnictwa klinicznego. Ambroise Paré w XVI wieku przyczynił się do zmian w postępowaniu z ranami oraz stosowaniu podwiązywania naczyń. Jego doświadczenia są przykładem korekty tradycyjnego postępowania na podstawie obserwacji, a nie gotowym współczesnym protokołem.
+
+Rozwój chirurgii zależał od rozwiązania trzech odrębnych problemów: bólu, zakażenia i utraty krwi. Pokonanie tylko jednego nie zapewniało bezpieczeństwa operacji. Znieczulenie umożliwiło dłuższe i bardziej precyzyjne zabiegi, lecz bez antyseptyki mogło zwiększać zakres ekspozycji na zakażenie. Kontrola krwawienia wymagała rozwoju technik operacyjnych, transfuzjologii i monitorowania stanu chorego.
+
+#### Narodziny nowoczesnego znieczulenia
+
+Publiczna demonstracja znieczulenia eterowego w Bostonie w 1846 r. była ważnym momentem upowszechnienia anestezji chirurgicznej. Wcześniejsze zastosowania eteru i podtlenku azotu pokazują, że historia odkrycia nie sprowadza się do pojedynczego wynalazcy. Wprowadzenie chloroformu przez Jamesa Younga Simpsona w 1847 r. rozszerzyło możliwości znieczulenia, ale późniejsze doświadczenia ujawniły poważne zagrożenia związane z jego stosowaniem.
+
+Współczesna anestezjologia obejmuje ocenę przedoperacyjną, dobór techniki znieczulenia, zabezpieczenie dróg oddechowych, monitorowanie parametrów życiowych, leczenie bólu oraz opiekę pooperacyjną. Sedacja, analgezja i znieczulenie ogólne nie są pojęciami zamiennymi. Relaksacja może wspierać komfort chorego, ale nie zapewnia warunków do bezpiecznego wykonania bolesnego zabiegu chirurgicznego.
+
+| Bariera historyczna | Przełom | Znaczenie dla opieki wspomagającej |
+|---|---|---|
+| Ból | Anestezja i analgezja | Poszanowanie bólu, unikanie przymusu |
+| Zakażenie | Antyseptyka i aseptyka | Higiena, ochrona ran, procedury sanitarne |
+| Krwotok | Hemostaza i transfuzjologia | Rozpoznawanie zagrożenia, szybka pomoc |
+| Powikłania pooperacyjne | Monitorowanie i rehabilitacja | Współpraca z zespołem prowadzącym |
+
+#### Studium przypadku
+
+Osoba po operacji jamy brzusznej zgłasza narastający ból, gorączkę i pogorszenie samopoczucia. Nie należy interpretować tych objawów jako oczyszczania organizmu ani wykonywać masażu okolicy operowanej. Wymagana jest pilna ocena medyczna. Dopiero po ustaleniu stanu chorego można rozważać działania wspomagające zgodne z zaleceniami zespołu.
+
+### 1.1.19. Historia farmakologii, farmacji i toksykologii
+
+#### Od surowca do substancji czynnej
+
+Dawna materia medica obejmowała surowce roślinne, mineralne i zwierzęce. Dioskurydes opisywał właściwości i zastosowania licznych surowców, a jego dzieło oddziaływało na europejską i bliskowschodnią tradycję farmaceutyczną. Rozwój aptekarstwa sprzyjał porządkowaniu receptur, kontroli miar i rozróżnianiu surowców.
+
+Paracelsus akcentował znaczenie dawki dla toksyczności. Współczesna toksykologia rozwija tę zasadę, uwzględniając również drogę narażenia, czas ekspozycji, metabolizm, podatność osobniczą oraz interakcje. Nie istnieje uniwersalna dawka bezpieczna dla każdej osoby i każdej drogi podania.
+
+Izolacja morfiny z opium na początku XIX wieku była jednym z etapów przejścia od mieszanin naturalnych do określonych związków. William Withering w 1785 r. opublikował opracowanie dotyczące naparstnicy, dokumentując zarówno obserwowane korzyści, jak i działania niepożądane. Glikozydy nasercowe mają wąski zakres terapeutyczny; historyczna znajomość naparstnicy nie uzasadnia domowego stosowania jej preparatów.
+
+#### Farmakologia eksperymentalna
+
+W XIX wieku Rudolf Buchheim i Oswald Schmiedeberg przyczynili się do wyodrębnienia farmakologii jako dyscypliny eksperymentalnej. Badanie działania substancji wymagało kontrolowanych warunków, porównania dawek oraz analizy reakcji narządowych. Późniejsze koncepcje receptorów i enzymów umożliwiły dokładniejsze wyjaśnianie selektywności działania.
+
+Farmakokinetyka opisuje wchłanianie, dystrybucję, metabolizm i wydalanie. Farmakodynamika dotyczy wpływu substancji na organizm. Rozróżnienie jest ważne w zielarstwie: preparat może zmieniać metabolizm leku, nawet jeśli sam nie wywołuje zauważalnego efektu objawowego.
+
+#### Rozwój nadzoru nad bezpieczeństwem
+
+Historia talidomidu pokazała znaczenie oceny bezpieczeństwa w ciąży oraz ograniczenia przedrejestracyjnej wiedzy o działaniach niepożądanych. Nadzór nad bezpieczeństwem farmakoterapii obejmuje wykrywanie, ocenę i zapobieganie szkodom związanym ze stosowaniem produktów leczniczych. Zdarzenie występujące po przyjęciu preparatu nie dowodzi automatycznie związku przyczynowego, ale może wymagać zgłoszenia i analizy.
+
+| Pojęcie | Pytanie praktyczne |
+|---|---|
+| Tożsamość surowca | Czy gatunek i część rośliny zostały poprawnie oznaczone? |
+| Standaryzacja | Czy kolejne partie mają porównywalny skład? |
+| Biodostępność | Jaka część substancji dociera do krążenia? |
+| Interakcja | Czy preparat zmienia działanie innych środków? |
+| Toksyczność | Jakie narządy i grupy osób są szczególnie narażone? |
+
+**Warsztat:** porównaj monografię surowca roślinnego, ulotkę produktu leczniczego i reklamę suplementu. Zidentyfikuj różnice w rodzaju informacji, deklarowanych wskazaniach oraz dokumentacji bezpieczeństwa.
+
+### 1.1.20. Historia pielęgniarstwa i opieki nad człowiekiem
+
+Opieka nad chorym poprzedzała powstanie formalnych zawodów medycznych. Rodziny, wspólnoty religijne i instytucje dobroczynne zapewniały pożywienie, schronienie, higienę i obecność przy cierpiącym. Nie wszystkie historyczne praktyki opiekuńcze były skuteczne, ale organizacja ciągłej pomocy stanowiła odrębne osiągnięcie społeczne.
+
+Florence Nightingale przyczyniła się do profesjonalizacji pielęgniarstwa, kładąc nacisk na warunki sanitarne, organizację pracy, obserwację pacjenta i wykorzystanie statystyki. Szkoła pielęgniarska założona w Londynie w 1860 r. stała się ważnym punktem rozwoju kształcenia zawodowego. Mary Seacole jest przykładem wkładu osób działających poza dominującymi strukturami instytucjonalnymi w opiekę nad chorymi i rannymi.
+
+W XX wieku Virginia Henderson opisywała pielęgniarstwo przez pryzmat pomocy człowiekowi w wykonywaniu czynności służących zdrowiu, zdrowieniu lub spokojnemu umieraniu. Dorothea Orem rozwijała teorię deficytu samoopieki. Modele te nie zastępują oceny klinicznej, lecz pomagają uporządkować cele i zakres wsparcia.
+
+#### Samodzielność i godność
+
+Pomoc w ubieraniu, jedzeniu i higienie może być organizowana tak, aby zachować możliwie największą samodzielność osoby. Wyręczanie nie zawsze jest korzystne: może ograniczać aktywność i poczucie sprawstwa. Z drugiej strony wymaganie samodzielności ponad aktualne możliwości zwiększa ryzyko urazu i upokorzenia.
+
+| Potrzeba | Przykładowy cel opiekuńczy | Kryterium obserwacji |
+|---|---|---|
+| Higiena | Zachowanie komfortu i integralności skóry | Stan skóry i tolerancja czynności |
+| Żywienie | Bezpieczne przyjmowanie posiłków | Trudności w połykaniu, spożycie |
+| Mobilność | Utrzymanie dostępnej aktywności | Poziom pomocy, tolerancja wysiłku |
+| Komunikacja | Umożliwienie wyrażania potrzeb | Dostępność odpowiedniej formy kontaktu |
+| Odpoczynek | Ograniczenie zbędnych zakłóceń | Subiektywna jakość snu |
+
+**Granice kompetencji:** znajomość historii pielęgniarstwa nie nadaje uprawnień pielęgniarki ani opiekuna medycznego. Zakres czynności zależy od posiadanych kwalifikacji i obowiązujących przepisów.
+
+### 1.1.21. Historia położnictwa i opieki okołoporodowej
+
+Położnictwo rozwijało się w obrębie praktyk rodzinnych, wiedzy akuszerek oraz późniejszego szkolnictwa klinicznego. Poród był wydarzeniem biologicznym i społecznym, którego bezpieczeństwo zależało między innymi od żywienia, warunków sanitarnych i możliwości uzyskania pomocy w razie powikłań.
+
+Rozwój anatomii miednicy i mechaniki porodu pozwolił lepiej rozumieć trudności porodowe. Upowszechnienie opieki szpitalnej nie od razu oznaczało zmniejszenie ryzyka: przed rozpoznaniem zasad transmisji zakażeń niektóre praktyki kliniczne sprzyjały gorączce połogowej. Historia Semmelweisa pokazuje, jak organizacja pracy może stać się źródłem szkody mimo dobrych intencji personelu.
+
+Rozwój opieki prenatalnej, transfuzjologii, antybiotykoterapii, diagnostyki obrazowej i neonatologii zmienił możliwości zapobiegania oraz leczenia powikłań. Jednocześnie współczesna opieka uwzględnia świadomą zgodę, intymność, obecność osoby bliskiej i indywidualne preferencje rodzącej w granicach bezpieczeństwa.
+
+Naturopatyczne wsparcie dobrostanu w ciąży wymaga szczególnej ostrożności. Bezpieczeństwo roślin leczniczych, olejków, zabiegów termicznych i intensywnego wysiłku nie może być wyprowadzane z samego faktu ich naturalnego pochodzenia. Krwawienie, silny ból, zaburzenia widzenia, nasilona duszność lub niepokojące zmiany ruchów płodu wymagają odpowiedniej oceny medycznej.
+
+### 1.1.22. Historia fizjoterapii, masażu i rehabilitacji
+
+#### Systematyzacja ruchu
+
+Ruch i ćwiczenia występowały w wielu dawnych kulturach jako element wychowania, przygotowania do pracy i troski o zdrowie. W XIX wieku Per Henrik Ling przyczynił się do systematyzacji gimnastyki szwedzkiej. Rozwój gimnastyki leczniczej łączył obserwację ruchu z wiedzą anatomiczną i organizacją nauczania.
+
+Masaż rozwijał się w wielu tradycjach niezależnie. Współczesna ocena technik manualnych wymaga określenia celu, obszaru pracy, tolerancji, przeciwwskazań oraz miernika wyniku. Historyczne przekonanie o usuwaniu bliżej nieokreślonych toksyn nie zastępuje znajomości fizjologii krążenia i metabolizmu.
+
+#### Rehabilitacja jako proces
+
+Rozwój rehabilitacji przyspieszał wraz ze wzrostem potrzeb osób po urazach, chorobach neurologicznych i epidemiach poliomyelitis. Programy obejmowały nie tylko usprawnianie ruchowe, lecz również adaptację środowiska, edukację i powrót do życia społecznego. Model biopsychospołeczny pozwala odróżniać uszkodzenie struktury od ograniczenia aktywności i uczestnictwa.
+
+Wprowadzenie klasyfikacji ICF przez WHO w 2001 r. uporządkowało język opisu funkcjonowania. Osoby z tym samym rozpoznaniem mogą mieć odmienne cele i bariery. Dla jednej priorytetem jest samodzielne wstawanie, dla drugiej powrót do pracy lub opieka nad dzieckiem.
+
+```mermaid
+flowchart TD
+ A[Potrzeby osoby] --> B[Ocena funkcjonowania]
+ B --> C[Cel uzgodniony z pacjentem]
+ C --> D[Interwencja odpowiednia do kwalifikacji]
+ D --> E[Pomiar wyniku]
+ E --> F{Cel osiągnięty?}
+ F -->|Tak| G[Utrzymanie i samodzielność]
+ F -->|Nie| B
+```
+
+**Studium przypadku:** dwie osoby po podobnym urazie kończyny dolnej mieszkają w odmiennych warunkach. Jedna ma dostęp do windy, druga musi pokonywać schody. Zaplanuj odrębne cele funkcjonalne, uwzględniając zalecenia fizjoterapeuty i ograniczenia obciążania.
+
+### 1.1.23. Historia dietetyki i nauki o żywieniu
+
+W dawnych systemach medycznych żywienie było elementem regulowania codziennego życia. Dobór potraw opierał się na dostępności, doświadczeniu i historycznych teoriach organizmu. Współczesna dietetyka rozwinęła się dzięki badaniom bilansu energetycznego, metabolizmu oraz niedoborów składników odżywczych.
+
+Antoine Lavoisier przyczynił się do rozwoju ilościowego rozumienia przemian energetycznych. Badania nad szkorbutem, beri-beri i pelagrą pokazały, że dostateczna podaż energii nie gwarantuje prawidłowego odżywienia. Kazimierz Funk w 1912 r. zaproponował termin związany z koncepcją witamin. Późniejsze badania wykazały różnorodność ich budowy chemicznej i funkcji.
+
+Współczesna nauka o żywieniu bada nie tylko niedobory, lecz także wzorce żywieniowe, dostępność produktów, bezpieczeństwo żywności i uwarunkowania społeczne. Wyniki badań obserwacyjnych mogą być obciążone błędami pomiaru spożycia i czynnikami zakłócającymi. Związek między spożyciem produktu a zdrowiem nie zawsze oznacza przyczynowość.
+
+#### Znaczenie dla naturopatii
+
+Historyczne posty, diety eliminacyjne i monodiety wymagają oceny ryzyka niedożywienia, hipoglikemii i zaburzeń odżywiania. Szczególnej ostrożności wymagają dzieci, kobiety w ciąży, osoby starsze oraz pacjenci przyjmujący leki wpływające na glikemię.
+
+**Ćwiczenie:** porównaj trzy hipotezy dotyczące zmęczenia: niedostateczne spożycie energii, niedobór żelaza i zaburzenie snu. Wyjaśnij, dlaczego samo zmęczenie nie pozwala rozstrzygnąć między nimi.
+
+### 1.1.24. Historia psychiatrii, psychologii klinicznej i psychoterapii
+
+Rozumienie zaburzeń psychicznych zmieniało się wraz z rozwojem instytucji opieki, neurologii, psychologii i praw człowieka. Reformy kojarzone z Philippe'em Pinelem i Williamem Tuke'em akcentowały bardziej humanitarne traktowanie osób z zaburzeniami psychicznymi, choć praktyka instytucjonalna pozostawała zróżnicowana.
+
+Emil Kraepelin rozwijał klasyfikację zaburzeń na podstawie obrazu klinicznego i przebiegu. Sigmund Freud odegrał znaczącą rolę w historii psychoanalizy; historyczne znaczenie teorii nie przesądza o skuteczności wszystkich jej twierdzeń. Rozwój psychologii uczenia się, terapii behawioralnej i poznawczej umożliwił formułowanie bardziej operacyjnych modeli interwencji. Carl Rogers podkreślał znaczenie relacji terapeutycznej i empatycznego rozumienia osoby.
+
+Psychoterapia jest czymś więcej niż życzliwą rozmową. Wymaga odpowiedniego przygotowania, kontraktu terapeutycznego, oceny ryzyka i pracy w granicach kompetencji. Wsparcie emocjonalne, edukacja zdrowotna oraz ćwiczenia relaksacyjne mogą stanowić odrębne działania wspomagające.
+
+| Historyczny nurt | Wybrane zagadnienie | Ograniczenie interpretacji |
+|---|---|---|
+| Psychoanaliza | Konflikty i procesy nieświadome | Nie każda interpretacja jest sprawdzalna |
+| Behawioryzm | Uczenie się i zachowanie | Zachowanie nie wyczerpuje doświadczenia osoby |
+| Terapia poznawcza | Interpretacje i przekonania | Wymaga dostosowania do problemu klinicznego |
+| Podejście humanistyczne | Relacja i podmiotowość | Empatia nie zastępuje leczenia kryzysu |
+
+**Przypadek:** osoba zgłasza bezsenność, nasilony lęk i myśli samobójcze. Priorytetem jest ocena bezpieczeństwa i pilna profesjonalna pomoc, a nie wyłącznie aromaterapia, medytacja lub interpretacja duchowa.
+
+### 1.1.25. Historia zielarstwa i etnofarmakologii
+
+Zielarstwo obejmuje tradycje rozpoznawania, zbierania, przechowywania i wykorzystywania roślin. Wiedza była przekazywana ustnie, w zielnikach i w praktyce aptekarskiej. Rozwój systematyki botanicznej ułatwił identyfikację gatunków, a farmakognozja wprowadziła metody badania surowców naturalnych.
+
+W polskiej tradycji ważne miejsce zajmują zielniki Marcina z Urzędowa i Szymona Syreńskiego. Ich opisy mają znaczenie dla historii języka, botaniki i praktyk leczniczych. Dawne nazwy zwyczajowe nie zawsze pozwalają jednoznacznie ustalić współczesny gatunek, dlatego odtwarzanie receptur wymaga krytyki źródła.
+
+Etnofarmakologia bada związki między praktykami kulturowymi a działaniem biologicznym surowców. Informacja o tradycyjnym zastosowaniu może wskazywać kierunek badań, lecz nie jest wystarczającym dowodem klinicznym. Istotne są także prawa społeczności będących depozytariuszami wiedzy, uczciwy podział korzyści i ochrona różnorodności biologicznej.
+
+#### Łańcuch oceny surowca
+
+1. Identyfikacja taksonomiczna i pochodzenie.
+2. Charakterystyka części rośliny i sposobu przetwarzania.
+3. Badanie składu, zanieczyszczeń i stabilności.
+4. Ocena toksykologiczna i interakcji.
+5. Badanie skuteczności w konkretnym wskazaniu.
+6. Monitorowanie bezpieczeństwa po wprowadzeniu do stosowania.
+
+Przykład dziurawca pokazuje, że surowiec o działaniu farmakologicznym może wchodzić w istotne interakcje z lekami. Informacja o tradycyjnym stosowaniu nie zwalnia z oceny przyjmowanych preparatów.
+
+### 1.1.26. Historia wodolecznictwa, balneologii i klimatoterapii
+
+Kąpiele pełniły funkcje higieniczne, społeczne, religijne i lecznicze. Rozwój uzdrowisk wiązał się z wykorzystaniem źródeł mineralnych, odpoczynku i zmiany środowiska. Efekt pobytu uzdrowiskowego może wynikać z wielu składników jednocześnie, dlatego trudno przypisać go wyłącznie jednemu zabiegowi.
+
+Hydroterapia wykorzystuje właściwości fizyczne wody, takie jak temperatura, wypór i ciśnienie hydrostatyczne. Balneologia zajmuje się między innymi wykorzystaniem naturalnych surowców leczniczych. Klimatoterapia uwzględnia oddziaływanie warunków środowiskowych. Rozróżnienie tych dyscyplin pozwala precyzyjniej opisywać interwencje.
+
+Zanurzenie wpływa na rozkład ciśnienia i powrót żylny, a temperatura zmienia reakcje naczyniowe i obciążenie termoregulacyjne. Odpowiedź zależy od głębokości zanurzenia, czasu, temperatury oraz stanu zdrowia. Nie można przyjmować, że silniejszy bodziec zawsze daje większą korzyść.
+
+**Warsztat:** opracuj kartę oceny historycznego zabiegu wodnego. Uwzględnij postulowany cel, możliwy mechanizm, populację, przeciwwskazania, ryzyko upadku i sposób oceny tolerancji. Nie wykonuj eksperymentalnych ekspozycji termicznych na osobach z nierozpoznanym ryzykiem sercowo-naczyniowym.
+
+### 1.1.27. Historia opieki duchowej i medycyny paliatywnej
+
+W wielu kulturach obecność przy chorym, modlitwa, rytuały przejścia i troska o umierających stanowiły część wspólnotowej opieki. W chrześcijaństwie uczynki miłosierdzia obejmują nawiedzanie chorych. Tradycja ta może inspirować organizację pomocy, zachowując rozróżnienie między posługą religijną a świadczeniem medycznym.
+
+Cicely Saunders przyczyniła się do rozwoju nowoczesnego ruchu hospicyjnego. Otwarte w 1967 r. St Christopher's Hospice stało się ważnym ośrodkiem opieki, edukacji i badań. Koncepcja bólu totalnego obejmuje fizyczne, psychiczne, społeczne i duchowe aspekty cierpienia. Nie oznacza ona, że ból fizyczny ma wyłącznie przyczynę duchową.
+
+Opieka paliatywna może być prowadzona równolegle z leczeniem ukierunkowanym na chorobę. Jej celem jest jakość życia osoby i rodziny, kontrola objawów oraz wsparcie w podejmowaniu decyzji. Duchowe potrzeby pacjenta mogą dotyczyć religii, sensu życia, relacji, nadziei lub pojednania. Nie należy narzucać określonej interpretacji.
+
+#### Praktyczne rozróżnienie odpowiedzialności
+
+| Obszar | Przykładowe działanie | Warunek |
+|---|---|---|
+| Kliniczny | Ocena i leczenie bólu | Właściwe kwalifikacje medyczne |
+| Opiekuńczy | Pomoc w codziennych potrzebach | Bezpieczeństwo i zgoda |
+| Psychospołeczny | Wysłuchanie, kontakt z bliskimi | Poszanowanie prywatności |
+| Duchowy | Modlitwa lub rozmowa o sensie | Dobrowolność i preferencje osoby |
+
+**Studium przypadku:** osoba u kresu życia prosi o modlitwę i jednocześnie zgłasza nasilony ból. Należy zapewnić możliwość posługi zgodnie z jej wolą oraz niezwłocznie przekazać informację zespołowi odpowiedzialnemu za leczenie objawowe. Obie formy troski mogą współistnieć.
+
+### 1.1.28. Synteza przemian i warsztat porównawczy
+
+Historia dyscyplin medycznych pokazuje, że postęp wymaga współdziałania wiedzy biologicznej, technologii, organizacji i etyki. Rozwój znieczulenia bez aseptyki nie rozwiązywał problemu zakażeń. Dostępność leków bez nadzoru nad bezpieczeństwem nie zapewniała ochrony przed działaniami niepożądanymi. Rozwój rehabilitacji bez uwzględnienia środowiska nie gwarantował uczestnictwa społecznego.
+
+Uczestnik kursu przygotowuje portfolio obejmujące trzy wybrane dyscypliny. Dla każdej przedstawia źródło historyczne, przełom metodologiczny, współczesne zastosowanie, przykład błędnej interpretacji oraz granice własnych kompetencji.
+
+**Kryteria oceny:** poprawność chronologiczna (20%), krytyka źródeł (20%), wyjaśnienie mechanizmów (20%), bezpieczeństwo i etyka (20%), jasność prezentacji (20%). Zadanie nie polega na wykonywaniu zabiegów ani potwierdzaniu skuteczności praktyk historycznych.
+
 ## Zestawienie krytyczne
 
 | Zagadnienie | Wiedza potwierdzona | Pytania wymagające badań | Standard bezpieczeństwa |
