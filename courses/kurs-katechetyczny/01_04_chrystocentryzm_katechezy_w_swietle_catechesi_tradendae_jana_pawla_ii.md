@@ -407,3 +407,106 @@ Grupy otrzymują wspólny temat: pojednanie po niesprawiedliwym oskarżeniu. Pie
 Pytania kontrolne 19–24: Jak zachować wspólny cel przy różnych metodach? Czym różni się świadectwo od nacisku? Jak ocenić projekt służby? Jak wykorzystać pytania uczestnika? Dlaczego siedem etapów formacyjnych nie jest instrukcją sakramentalną? Jak odróżnić godność od pychy w analizie konkretnego czynu?
 
 Źródła do ponownej konkordancji: Księga IVa kan. 18–29; Księga XII — siedem stopni jednego aktu; Księga XCIX kan. 782–789, 790–839; CT 5–9. W tym przebiegu zastosowano wcześniejsze ustalenia źródłowe; aktualnych wersji ksiąg nie pobierano ponownie.
+
+## 23. Hermeneutyka Catechesi tradendae: od osoby Chrystusa do programu nauczania
+
+### 23.1. Kontekst dokumentu
+
+Adhortacja z 1979 roku stanowi owoc refleksji Kościoła nad katechezą, rozwijanej m.in. podczas Synodu Biskupów w 1977 roku. Jej odczytanie wymaga uwzględnienia wcześniejszego nauczania Soboru Watykańskiego II o objawieniu, liturgii i misji Kościoła. Chrystocentryzm nie jest izolowaną techniką dydaktyczną, lecz zasadą organizującą całe nauczanie. W CT 5–6 zasadnicze znaczenie mają osoba Chrystusa oraz wierność Jego nauce. Numery 7–9 rozwijają temat Chrystusa jako nauczyciela. W numerach 18–23 dokument umieszcza katechezę w procesie ewangelizacji i życiu sakramentalnym.
+
+### 23.2. Lektura analityczna
+
+| Fragment CT | Problem interpretacyjny | Rezultat pracy uczestnika |
+|---|---|---|
+| 5 | Osoba Chrystusa jako centrum | Wyjaśnienie celu relacyjnego katechezy |
+| 6 | Przekazywanie nauki Chrystusa | Rozróżnienie źródła i komentarza |
+| 7–9 | Chrystus jako nauczyciel | Analiza zgodności słowa i życia |
+| 18–20 | Miejsce katechezy w ewangelizacji | Uzasadnienie potrzeby systematycznej formacji |
+| 21–22 | Integralność nauczania i doświadczenia | Projekt połączenia treści z praktyką |
+| 23 | Więź z sakramentami | Scenariusz przygotowania i refleksji liturgicznej |
+| 27 | Źródła katechezy | Mapa źródeł konkretnego zagadnienia |
+| 30–31 | Integralność treści | Audyt pominięć i zniekształceń |
+| 55–58 | Metody i język | Dostosowanie formy bez zmiany sensu |
+
+Tabela jest mapą roboczą do lektury dokumentu, a nie dosłownym cytatem ani ostateczną konkordancją.
+
+### 23.3. Integralność bez encyklopedyzmu
+
+Integralność nauczania nie oznacza obowiązku przedstawienia wszystkich zagadnień podczas jednego spotkania. Oznacza zachowanie ich wzajemnych relacji w całym cyklu. Katecheza o miłosierdziu nie powinna pomijać odpowiedzialności za szkodę; katecheza o sprawiedliwości nie powinna pomijać możliwości pojednania. Dobór materiału jest uzasadniony etapem rozwoju uczestnika, lecz nie może służyć ukrywaniu istotnych elementów doktryny.
+
+Praktyczne narzędzie: przed zajęciami katecheta zapisuje trzy twierdzenia zasadnicze, dwa możliwe nieporozumienia i jedno pytanie otwarte. Po zajęciach sprawdza, czy uczestnik potrafi wyjaśnić związek twierdzeń, a nie jedynie odtworzyć ich brzmienie.
+
+## 24. Chrystocentryzm w innych dokumentach Jana Pawła II
+
+### 24.1. Perspektywy uzupełniające
+
+| Dokument | Perspektywa | Zastosowanie w lekcji |
+|---|---|---|
+| Redemptor hominis (1979), 8–10 | Odkupienie i tajemnica człowieka | Interpretacja godności w świetle wcielenia |
+| Dives in misericordia (1980), 2 i 6 | Objawienie miłosierdzia | Rozróżnienie miłosierdzia od pobłażliwości |
+| Dominum et vivificantem (1986), 49–54 | Duch Święty i wcielenie | Zachowanie trynitarnej struktury katechezy |
+| Redemptoris missio (1990), 5–11 | Chrystus i misja zbawcza | Rozmowa o świadectwie i szacunku dla innych |
+| Veritatis splendor (1993), 6–27 | Spotkanie Chrystusa i odpowiedź moralna | Analiza rozmowy z bogatym młodzieńcem |
+| Fides et ratio (1998), 13–15 | Objawienie i poznanie rozumowe | Rozróżnienie wiary, argumentu i świadectwa |
+| Ecclesia de Eucharistia (2003), 11–20 | Eucharystia i tajemnica paschalna | Interpretacja związku liturgii z życiem |
+
+### 24.2. Studium porównawcze: bogaty młodzieniec
+
+Mt 19,16–22 przedstawia pytanie o życie wieczne, odniesienie do przykazań i zaproszenie do pójścia za Chrystusem. Veritatis splendor rozwija ten dialog jako punkt wyjścia do refleksji moralnej. Uczestnicy identyfikują kolejno pytanie, odpowiedź, wezwanie i reakcję rozmówcy. Szczególnej uwagi wymaga fakt, że narracja ukazuje również odejście człowieka. Katecheta nie powinien traktować odmowy jako uzasadnienia przymusu.
+
+Ćwiczenie: przygotować dwa komentarze do perykopy. Pierwszy wyjaśnia treść teologiczną, drugi opisuje możliwe zastosowanie w decyzjach dotyczących majątku. Następnie wskazać, które wnioski są bezpośrednio uzasadnione tekstem, a które wymagają dodatkowych przesłanek ekonomicznych lub prawnych.
+
+## 25. Metodyka chrystocentryczna dostosowana do odbiorcy
+
+### 25.1. Jedna treść, różne drogi poznania
+
+Dostosowanie metody nie oznacza tworzenia odmiennych prawd dla różnych grup. Zmieniają się język, liczba nowych pojęć, długość zadania, sposób reprezentacji i oczekiwany poziom samodzielności. Szczegółowa charakterystyka grup wiekowych należy do lekcji 1.6. Tutaj przedmiotem jest zachowanie centrum chrystologicznego podczas adaptacji.
+
+| Odbiorca | Przykład pracy z J 13,1–17 | Kryterium zrozumienia |
+|---|---|---|
+| Dziecko | Ilustrowana opowieść i dobrowolny gest pomocy | Wskazuje, komu i jak można pomóc |
+| Młodzież | Dyskusja o prestiżu i odpowiedzialności | Rozróżnia służbę od podporządkowania |
+| Dorosły | Analiza konfliktu w organizacji | Projektuje sprawiedliwy podział zadań |
+| Senior | Refleksja nad wzajemnością opieki | Rozpoznaje prawo do otrzymywania pomocy |
+| Grupa wielopokoleniowa | Wspólny projekt pomocy | Uzgadnia role i granice odpowiedzialności |
+
+### 25.2. Formacja integralna
+
+Wymiar intelektualny obejmuje rozumienie treści i jej źródeł. Wymiar duchowy obejmuje dobrowolną modlitwę i refleksję. Wymiar emocjonalny polega na rozpoznawaniu reakcji i potrzeb, bez wymuszania określonych przeżyć. Wymiar społeczny dotyczy odpowiedzialnego współdziałania. Żaden z tych wymiarów nie upoważnia katechety do diagnozowania stanu psychicznego ani do oceniania wartości osoby.
+
+```mermaid
+flowchart TD
+ A["Perykopa i osoba Chrystusa"] --> B["Rozumienie treści"]
+ A --> C["Dobrowolna refleksja duchowa"]
+ A --> D["Rozpoznanie emocji i potrzeb"]
+ A --> E["Odpowiedzialne współdziałanie"]
+ B --> F["Synteza i zastosowanie"]
+ C --> F
+ D --> F
+ E --> F
+ F --> G["Informacja zwrotna"]
+```
+
+## 26. Warsztat projektowania katechezy i oceny integralności
+
+Uczestnik przygotowuje scenariusz na podstawie Mk 10,35–45. Najpierw określa problem narracji: dążenie do pierwszeństwa. Następnie wyjaśnia odpowiedź Chrystusa i projektuje ćwiczenie dotyczące odpowiedzialności za grupę. Na zakończenie przedstawia sposób sprawdzenia, czy uczestnicy rozumieją różnicę między służbą a bezwarunkowym podporządkowaniem.
+
+| Element scenariusza | Kryterium jakości |
+|---|---|
+| Cel | Związek z konkretną treścią chrystologiczną |
+| Źródło | Wskazanie perykopy i jej kontekstu |
+| Komentarz | Oddzielenie tekstu od interpretacji |
+| Ćwiczenie | Dobrowolność i adekwatność do możliwości |
+| Ocena | Sprawdzenie wiedzy i umiejętności, nie sumienia |
+| Korekta | Możliwość poprawienia błędu bez upokorzenia |
+
+### Pytania kontrolne 25–30
+
+25. Czym różni się integralność katechezy od encyklopedycznego przekazu?
+26. Jak zachować sens nauczania podczas upraszczania języka?
+27. Jakie znaczenie ma dialog z bogatym młodzieńcem w refleksji moralnej?
+28. Dlaczego formacja emocjonalna nie może zastępować pomocy psychologicznej?
+29. Jak sprawdzić, czy scenariusz zachowuje centrum chrystologiczne?
+30. Jak odróżnić rezultat dydaktyczny od osobistej decyzji religijnej?
+
+Źródła do kontroli końcowej: CT 5–9, 18–23, 27, 30–31, 55–58 oraz dokumenty wymienione w jednostce 24. Numery dokumentów są roboczymi odsyłaczami wymagającymi ponownego porównania z tekstami oficjalnymi.
