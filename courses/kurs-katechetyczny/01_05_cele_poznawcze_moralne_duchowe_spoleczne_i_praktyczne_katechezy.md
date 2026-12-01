@@ -678,3 +678,116 @@ Najważniejsza granica przebiega między oceną kompetencji a oceną osoby. Wart
 10. Roediger, Henry L.; Karpicke, Jeffrey D. „Test-Enhanced Learning”, 2006.
 
 Dane bibliograficzne prac metodycznych, numery DOI, wersje źródeł i konkretne konkordancje kanoniczne należy sprawdzić w audycie. Sformułowania tej lekcji służą jako tekst dydaktyczny do dalszego rozwinięcia, a nie deklaracja zakończenia redakcji.
+
+## 33. Precyzyjne projektowanie rezultatów dla katechezy przedchrzcielnej
+
+Przygotowanie do chrztu wymaga rozdzielenia odpowiedzialności rodziców, świadomego udziału innych osób i kompetencji szafarza. Zadaniem tej części jest przygotowanie programu dydaktycznego dla rodziców i opiekunów, nie interpretowanie indywidualnych przesłanek dopuszczenia konkretnego dziecka. Punktami odniesienia są KKK 1213–1284 i kan. 849–878 Kodeksu prawa kanonicznego, przy czym szczegółowa konkordancja pozostaje przedmiotem tomu chrzcielnego.
+
+**Cel poznawczy:** rodzice potrafią własnymi słowami wyjaśnić znaczenie chrztu oraz odróżnić symbolikę wody od warunków sprawowania sakramentu. **Cel moralny:** rozpoznają osobową godność dziecka oraz obowiązek ochrony jego dobra. **Cel duchowy:** poznają formy modlitwy związane z przygotowaniem i życiem rodziny. **Cel społeczny:** identyfikują wspólnotę, która może pomagać w wychowaniu. **Cel praktyczny:** przygotowują realistyczny plan uczestnictwa w życiu religijnym z uwzględnieniem zdrowia, czasu pracy i możliwości dziecka.
+
+### 33.1. Studium przypadku: rodzina pracująca zmianowo
+
+Rodzice deklarują chęć udziału w przygotowaniu, lecz oboje pracują w różnych godzinach, a dziecko wymaga regularnych wizyt medycznych. Katecheta nie interpretuje nieregularnej obecności jako dowodu niewiary, lecz rozpoznaje barierę organizacyjną. Może zaproponować inne godziny spotkań, udostępnienie materiałów pisemnych oraz konsultację indywidualną w zakresie swojej kompetencji.
+
+Rezultat dydaktyczny: rodzice przygotowują harmonogram możliwy do zrealizowania bez szkody dla opieki nad dzieckiem. Ocena dotyczy zrozumienia treści i wykonalności planu. Nie wolno wyprowadzać z niej automatycznych decyzji kanonicznych, ponieważ wymagają one odrębnej procedury i uprawnionych osób.
+
+### 33.2. Karta korekty celu
+
+Nieprecyzyjnie: „rodzic jest dobrym katolikiem i zna wszystko o chrzcie”. Poprawnie: „po spotkaniu rodzic potrafi wskazać dwa główne znaczenia chrztu w świetle wybranych fragmentów KKK i określić trzy sposoby wspierania wychowania dziecka”. Druga redakcja określa obserwowalny rezultat bez orzekania o sumieniu i nie zakłada nierealistycznej wiedzy encyklopedycznej.
+
+## 34. Cele przygotowania do bierzmowania: rozeznanie i odpowiedzialność
+
+W przygotowaniu do bierzmowania ważne jest odróżnienie informacji o darach Ducha Świętego od dojrzałego, roztropnego korzystania z własnych zdolności. KKK 1285–1321 oraz kan. 879–896 KPK pozwalają zidentyfikować obszary wiedzy i norm, natomiast aktualna matryca siedmiu cnót Księgi IVa dostarcza w tym kursie dodatkowych powiązań formacyjnych. Oba porządki należy precyzyjnie cytować, bez mieszania ich katalogów.
+
+### 34.1. Projekt młodzieżowy
+
+Grupa przygotowuje plan wsparcia młodszych uczestników w nauce. Część osób chce prowadzić spotkania na żywo, część przygotowywać materiały cyfrowe, a jedna osoba nie chce występować publicznie. Katecheta wyjaśnia, że uczestnictwo w służbie nie wymaga identycznego zadania ani jednakowej ekspozycji społecznej. Zespół rozdziela role na podstawie umiejętności i zgody.
+
+| Wymiar | Rezultat |
+|---|---|
+| Poznawczy | Uczestnik odróżnia dar, talent i charyzmat w obrębie omawianych źródeł |
+| Moralny | Uzasadnia zasadę dobrowolności i odpowiedzialności za młodszych |
+| Duchowy | Przygotowuje refleksję o służbie bez wymuszonej deklaracji osobistej |
+| Społeczny | Uzgadnia zasady współdziałania i przeciwdziałania wykluczeniu |
+| Praktyczny | Dostarcza odpowiedni materiał lub przeprowadza bezpieczne spotkanie |
+
+Kryterium: pomoc ma być zrozumiała, dobrowolna dla adresatów i zgodna z kwalifikacjami prowadzących. Liczba wyświetleń materiału jest wskaźnikiem zasięgu, a nie wystarczającym dowodem jego wartości edukacyjnej.
+
+## 35. Cele eucharystyczne: rozumienie liturgii i odpowiedzialność społeczna
+
+Przygotowanie do Eucharystii obejmuje znajomość treści, sensu obrzędu i odpowiedniej formy uczestnictwa. KKK 1322–1419 oraz kan. 897–958 KPK dostarczają punktów odniesienia, które wymagają późniejszego szczegółowego wykładu. W tej lekcji rozwija się jedynie metodykę celów. Nie należy sprowadzać Eucharystii ani do posiłku społecznego, ani do samej wiedzy o kolejności części liturgii.
+
+### 35.1. Zadanie wielopoziomowe
+
+Dla młodszych uczestników zadaniem może być dopasowanie fragmentów liturgii do ich znaczenia. Starsi uczniowie analizują relację słuchania Słowa i odpowiedzi wspólnoty. Dorośli przygotowują program pomocy osobom, które z powodu choroby lub ograniczeń ruchowych mają trudności z uczestnictwem w życiu parafii. W każdym przypadku cel należy sformułować odmiennie, aby odpowiadał realnej aktywności uczestnika.
+
+### 35.2. Studium przypadku: wspólnota i osoba niesamodzielna
+
+Osoba poruszająca się na wózku nie może dotrzeć do miejsca celebracji ze względu na barierę architektoniczną. Zadanie społeczne nie polega na obwinianiu jej za brak obecności, lecz na zidentyfikowaniu barier i rozwiązań pozostających w kompetencjach organizatora. Uczestnicy przygotowują mapę dostępności, sposób zgłaszania problemu i propozycję kontaktu z właściwą osobą duszpasterską. Nie podejmują samodzielnie czynności zastrzeżonych szafarzom.
+
+## 36. Cele przygotowania do pokuty i pojednania: odpowiedzialność bez przymusu ujawniania
+
+W nauczaniu o pokucie trzeba rozróżnić wiedzę o sakramencie, umiejętność formowania sumienia i osobiste korzystanie z praktyki religijnej. Katecheta może wyjaśniać znaczenie żalu, wyznania grzechów, zadośćuczynienia i pojednania, lecz nie może wymagać publicznego wymieniania osobistych grzechów. Właściwe źródła: KKK 1422–1498, kan. 959–997 KPK. Szczególnej uwagi wymaga tajemnica sakramentalna, która nie jest zwykłą zasadą poufności zajęć.
+
+### 36.1. Fikcyjna sytuacja moralna
+
+Osoba podczas wspólnego projektu błędnie przypisała sobie autorstwo pracy innego uczestnika. Po ujawnieniu sytuacji przeprasza, ale nie poprawia publicznej informacji. Grupa rozróżnia żal, uznanie prawdy, naprawienie szkody i dalszą odbudowę relacji. Prowadzący nie odgrywa sakramentalnej spowiedzi ani nie żąda prywatnych wyznań. Przedmiotem oceny jest umiejętność zaproponowania właściwych środków naprawczych w sytuacji fikcyjnej.
+
+Wynik poprawny obejmuje poinformowanie odbiorców o rzeczywistym autorstwie, skorygowanie dokumentacji i rozmowę z osobą pokrzywdzoną z poszanowaniem jej wolności. Samo słowo „przepraszam” nie musi usuwać wszystkich skutków czynu. Nie można jednak również wymuszać na osobie pokrzywdzonej natychmiastowego przebaczenia lub odbudowy zaufania.
+
+## 37. Cele namaszczenia chorych: godność, opieka i nadzieja
+
+Katecheza dotycząca namaszczenia chorych powinna uwzględniać potrzebę duchowego wsparcia, a zarazem unikać fałszywych twierdzeń o leczeniu i rokowaniu. KKK 1499–1532 oraz kan. 998–1007 KPK określają podstawowy obszar wykładu teologicznego i kanonicznego. W nauczaniu praktycznym istotne jest zrozumienie, w jakich sytuacjach kontaktuje się z kapłanem, a kiedy potrzebne są świadczenia medyczne.
+
+### 37.1. Sytuacja nagła
+
+Podczas spotkania uczestnik traci przytomność. Grupa wie, że ktoś może potrzebować opieki duszpasterskiej, ale priorytetem pozostaje natychmiastowe zapewnienie bezpieczeństwa i wezwanie właściwej pomocy. Modlitwa i kontakt z osobą duchowną nie mogą opóźniać czynności ratunkowych. Ćwiczenie dotyczy wyłącznie rozpoznania właściwej kolejności odpowiedzialności i wezwania profesjonalnej pomocy, nie jest szkoleniem medycznym ani instrukcją wykonywania procedur.
+
+### 37.2. Cele pięciowymiarowe
+
+Uczestnik poznaje podstawę biblijną sakramentu (poznawczy), rozpoznaje godność i wolę osoby chorej (moralny), przygotowuje dobrowolną modlitwę wspólnoty (duchowy), planuje pomoc jej bliskim (społeczny) oraz ustala właściwy kontakt z duszpasterzem i placówką opieki (praktyczny). Ocenia się plan i poprawność źródeł, nie stan zdrowia ani skuteczność łaski w sensie medycznym.
+
+## 38. Cele dotyczące kapłaństwa: powołanie, posługa, kompetencje
+
+W tej części zachowano terminologię spisu treści dotyczącą sakramentu kapłaństwa. Opracowanie szczegółowe w tomie VII będzie analizowało nauczanie Ksiąg V, XII i XIII o Bożym ustanowieniu, natchnieniu i pasterzowaniu, a także osobno katolicką naukę o sakramencie święceń oraz normy prawa kanonicznego. Lekcja metodyczna nie ma na celu rozstrzygania statusu konkretnej osoby ani kompetencji urzędu.
+
+### 38.1. Zasada niewyprowadzania uprawnień z osiągnięcia dydaktycznego
+
+Nawet bardzo dobry wynik ze znajomości teologii nie stanowi samodzielnej podstawy do wykonywania czynności zastrzeżonych. To rozróżnienie ma znaczenie także w zawodach medycznych, edukacji i administracji. Kompetencja poznawcza, powołanie i formalne upoważnienie nie są tym samym pojęciem. Każde wymaga odrębnego uzasadnienia.
+
+### 38.2. Zadanie: plan odpowiedzialnej posługi
+
+Uczestnik projektuje roczny program opieki duchowej i formacji, wskazując źródła, odbiorców, dostępne kompetencje, zasady ochrony osób i proces zgłaszania nieprawidłowości. Dla czynności wymagających określonej funkcji lub uprawnienia zapisuje osobę bądź organ właściwy. Ocena obejmuje zgodność ról z zakresem działania i zdolność dostrzeżenia sytuacji, w których należy zwrócić się do uprawnionego szafarza lub przełożonego.
+
+## 39. Cele małżeńskie: wzajemność, odpowiedzialność i trwała współpraca
+
+Przygotowanie do małżeństwa wymaga znajomości teologii sakramentu, zasad wzajemnego szacunku, umiejętności komunikacji oraz odpowiedzialnego planowania życia rodzinnego. Punkty odniesienia to KKK 1601–1666, kan. 1055–1165 KPK oraz Familiaris consortio. Kurs powinien rozróżniać przygotowanie dydaktyczne od formalnego ustalenia przeszkód i warunków zawarcia małżeństwa.
+
+### 39.1. Warsztat negocjowania obowiązków
+
+Dwoje fikcyjnych narzeczonych ma różne godziny pracy, a jedna osoba sprawuje opiekę nad starszym krewnym. Każda strona opisuje swoje zasoby, ograniczenia i potrzeby odpoczynku. Następnie uczestnicy przygotowują plan obowiązków, w którym nikt nie jest traktowany jako nieodpłatna, nieograniczona siła robocza. Uzasadniają, w jaki sposób realizują sprawiedliwość, pomocniczość oraz odpowiedzialność międzypokoleniową.
+
+Rozwiązanie nie polega na wymuszeniu formalnej symetrii minut pracy, lecz na uzgodnieniu proporcjonalnego wkładu, możliwości zmiany ustaleń i dostępu do pomocy. W razie sygnałów przemocy albo kontroli ekonomicznej prowadzący nie ogranicza problemu do zadania o komunikacji; priorytetem staje się ochrona osoby.
+
+## 40. Przekrojowa ocena przykładów sakramentalnych
+
+Siedem przykładów nie tworzy siedmiu identycznych kart. W każdym z nich szczególny akcent pada na inne zagrożenie dla rzetelnej formacji: w chrzcie — utożsamienie obecności z wiarą; w bierzmowaniu — przypisanie ról bez zgody; w Eucharystii — bariery dostępności; w pokucie — naruszenie poufności; w namaszczeniu — opóźnienie opieki medycznej; w kapłaństwie — mylenie wiedzy z uprawnieniami; w małżeństwie — nierówny podział obciążeń.
+
+### 40.1. Test przeniesienia zasady
+
+Uczestnik otrzymuje nieznany wcześniej przypadek i ma wskazać, który z opisanych błędów mógłby wystąpić w jego sytuacji, a następnie zaproponować środek zapobiegawczy. Wysoki poziom odpowiedzi nie polega na rozpoznaniu numeru jednostki, lecz na uzasadnionym zastosowaniu zasady do nowych okoliczności.
+
+### Pytania kontrolne 49–60
+
+49. Jak odróżnić nieregularną obecność rodzica od braku rozumienia treści katechezy?
+50. Dlaczego ocena wiedzy przedchrzcielnej nie zastępuje postępowania kanonicznego?
+51. Jak rozdzielić zadania wspólnotowe w przygotowaniu do bierzmowania bez narzucania jednej formy ekspresji?
+52. Co zrobić, gdy bariera architektoniczna utrudnia uczestnictwo w życiu liturgicznym?
+53. Jak oddzielić analizę fikcyjnego przypadku od ujawniania osobistych grzechów?
+54. Dlaczego naprawienie szkody i odbudowanie zaufania nie są identyczne?
+55. Jak postępować, gdy potrzeba modlitwy i konieczność pomocy medycznej pojawiają się równocześnie?
+56. Czy opanowanie teologii daje automatyczne kompetencje do sprawowania czynności zastrzeżonych?
+57. Jakie elementy należy uwzględnić w planie odpowiedzialnej posługi?
+58. Jak odróżnić sprawiedliwy podział obowiązków rodzinnych od pozornej równości?
+59. Co trzeba zrobić, gdy warsztat małżeński ujawnia przemoc lub kontrolę ekonomiczną?
+60. Dlaczego sprawdzian transferu powinien dotyczyć nowej sytuacji, a nie powtórzenia wykładu?
