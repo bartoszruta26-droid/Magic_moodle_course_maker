@@ -207,4 +207,28 @@ Pytanie PICO należy przełożyć na synonimy, terminy indeksowane i operatory l
 Odnośniki społecznościowe są adresami wyszukiwania, a nie zweryfikowanymi pojedynczymi nagraniami. Przed wykorzystaniem należy sprawdzić autora, treść, datę, napisy i licencję.
 
 
+## 1.7.29. Przyczynowość i czynniki zakłócające
+
+Zależność statystyczna nie przesądza o przyczynowości. W badaniu aktywności fizycznej stan zdrowia wyjściowego może wpływać zarówno na możliwość ćwiczenia, jak i późniejsze ryzyko hospitalizacji. Porównanie osób aktywnych i nieaktywnych bez uwzględnienia tego czynnika może zawyżać oszacowanie korzyści. Diagram przyczynowy pomaga określić założenia analizy, lecz sam nie potwierdza ich prawdziwości.
+
+```mermaid
+flowchart LR
+ A[Stan zdrowia wyjściowego] --> B[Aktywność fizyczna]
+ A --> C[Hospitalizacja]
+ B --> C
+```
+
+## 1.7.30. Mediatory i kolidery
+
+Mediator leży na rozważanej ścieżce przyczynowej. Kontrola mediatora może usunąć część całkowitego efektu interwencji. Kolider jest wspólnym skutkiem dwóch zmiennych; warunkowanie na nim może wytworzyć pozorną zależność. Dobór zmiennych do modelu powinien wynikać z pytania przyczynowego, a nie jedynie z wartości p.
+
+## 1.7.31. Regresja do średniej
+
+Osoby często zgłaszają się po pomoc w okresie największego nasilenia objawów. Kolejny pomiar może wykazać poprawę nawet bez skutecznej interwencji. Przykładowo pacjent z wahaniami bólu zgłasza wynik 9/10, a tydzień później 6/10. Bez komparatora nie można przypisać całej zmiany zabiegowi. Powtarzane pomiary wyjściowe i odpowiednia grupa kontrolna ograniczają ten problem.
+
+## 1.7.32. Naturalny przebieg choroby
+
+Samoistna poprawa, nawroty i sezonowość mogą wpływać na wynik obserwacji. W samoograniczających się infekcjach poprawa po zastosowaniu preparatu nie jest wystarczającym dowodem jego działania. Należy odróżniać czas do ustąpienia objawów od ryzyka powikłań oraz rejestrować leczenie równoległe.
+
+
 **Status:** rozpoczęto opracowanie; materiał wymaga rozbudowy i recenzji.
