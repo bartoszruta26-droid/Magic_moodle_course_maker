@@ -1717,6 +1717,15 @@ Nie przypisuj choroby winie moralnej ani przyczynom nadprzyrodzonym jako rozpozn
 
 ## 1.11.49. Warsztat integracyjny
 
+### Pogłębienie kliniczne — Integracja przypadku wieloproblemowego
+
+W przypadku wielochorobowości należy ustalić priorytety według pilności, preferencji i wykonalności. Nadmiar zaleceń może zwiększyć obciążenie pacjenta i opiekuna. Konieczne jest rozdzielenie działań wymagających specjalistycznych kwalifikacji od edukacji i wsparcia organizacyjnego. Plan powinien zawierać mechanizm potwierdzenia realizacji skierowań.
+
+### Warsztat oceniany
+
+Senior po hospitalizacji ma trudności z chodzeniem, niejasną listę leków i przeciążonego opiekuna. Zespół przygotowuje plan obejmujący weryfikację leków przez specjalistę, ocenę funkcjonalną, pomoc społeczną oraz termin kontroli. Każda decyzja musi mieć wskazanego wykonawcę.
+
+
 ### Podstawy
 
 Złożony przypadek wymaga priorytetyzacji bezpieczeństwa, potrzeb i zasobów.
@@ -1742,6 +1751,15 @@ Które działanie ma pierwszeństwo i dlaczego?
 Oceń czerwone flagi przed proponowaniem metod komplementarnych.
 
 ## 1.11.50. Egzamin i ocena kompetencji
+
+### Pogłębienie kliniczne — Rzetelność egzaminu praktycznego
+
+Egzamin typu OSCE wykorzystuje standaryzowane stacje, instrukcje i obserwowalne kryteria. Trafność oceny zależy od zgodności z efektami uczenia się, a rzetelność od powtarzalności warunków i przygotowania oceniających. Błędy krytyczne dotyczące bezpieczeństwa powinny być określone przed egzaminem. Wynik wewnętrzny kursu nie stanowi automatycznie uprawnienia zawodowego.
+
+### Warsztat oceniany
+
+Zaprojektuj stację dotyczącą przeglądu listy preparatów. Kryteria obejmują zgodę, kompletność danych, rozpoznanie potrzeby konsultacji i dokumentację. Przeprowadź kalibrację dwóch oceniających na tym samym fikcyjnym przypadku.
+
 
 ### Podstawy
 
