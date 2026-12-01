@@ -697,3 +697,21 @@ Przykładowy projekt obejmuje 12 tygodni obserwacji, pomiar wyjściowy funkcjono
 | [Cochrane — oficjalny kanał YouTube](https://www.youtube.com/@CochraneCollab), „What are systematic reviews?” | Opisz przydatność syntezy badań w planowaniu opieki |
 
 W publicznych wynikach wyszukiwania potwierdzono kanały i wymienione tytuły. Są to odnośniki do katalogów, nie bezpośrednio do filmów; pełne nagrania, napisy i licencje nie zostały sprawdzone. Uczestnik powinien zapisać dokładny adres wybranego nagrania, datę dostępu, najważniejsze twierdzenie i odpowiadające mu źródło naukowe.
+
+## Warsztat przekrojowy — Koordynacja opieki integracyjnej
+
+```mermaid
+flowchart TD
+ A[Potrzeby osoby] --> B[Ocena kliniczna]
+ B --> C[Plan leczenia podstawowego]
+ B --> D[Ocena metod uzupełniających]
+ C --> E[Wspólny plan opieki]
+ D --> E
+ E --> F[Monitorowanie efektów i szkód]
+```
+
+**Ćwiczenie:** Przygotuj plan współpracy specjalistów z określeniem odpowiedzialności i kryteriów przerwania interwencji.
+
+**Multimedia:** [WHO – Traditional, complementary and integrative medicine strengthens health systems](https://www.youtube.com/watch?v=XRjZSD7HIfo) (17.12.2025). Metadane sprawdzone 1.12.2026; odtwarzania nie testowano.
+
+Omów cztery obszary strategii WHO 2025–2034: dowody, bezpieczeństwo i jakość, integrację systemową oraz szersze znaczenie społeczne i środowiskowe. Strategia nie jest potwierdzeniem skuteczności każdej metody.
