@@ -42,7 +42,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.7. Katecheza osób wcześniej ochrzczonych, nieochrzczonych, poszukujących i powracających do praktyk religijnych
 - Plik: `01_07_katecheza_osob_wczesniej_ochrzczonych_nieochrzczonych_poszukujacych_i_powracajacych_do_praktyk_religijnych.md`
-- Status: do opracowania
+- Status: opracowano i sprawdzono redakcyjnie. [Lekcja 1.7](01_07_katecheza_osob_wczesniej_ochrzczonych_nieochrzczonych_poszukujacych_i_powracajacych_do_praktyk_religijnych.md) · [Audyt](audit/01_07_audyt.md)
 
 #### 1.8. Znaczenie rozumu, sumienia, doświadczenia życiowego i wolności religijnej
 - Plik: `01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md`

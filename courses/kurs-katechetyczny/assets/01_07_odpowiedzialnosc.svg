@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="303" viewBox="0 0 720 303" role="img" aria-labelledby="title description">
+  <title id="title">Kto przejmuje kolejne pytanie</title>
+  <desc id="description">Pytanie edukacyjne prowadzi do katechety. Sprawa sakramentalna do właściwego duszpasterza. Sygnał zagrożenia do właściwej procedury.</desc>
+  <g font-family="system-ui, DejaVu Sans, sans-serif">
+    <rect x="1" y="1" width="718" height="301" rx="21" fill="#FCFAF5" stroke="#BCCDCD"/>
+    <rect x="27" y="30" width="6" height="29" rx="3" fill="#315F9B" stroke="none"/>
+    <text x="45" y="53" text-anchor="start" font-size="26" font-weight="700" fill="#172A38">Kto przejmuje kolejne pytanie</text>
+        <rect x="27" y="80" width="666" height="61" rx="10" fill="#E7F3ED" stroke="none"/>
+    <text x="42" y="103" text-anchor="start" font-size="16" font-weight="700" fill="#176653">Rozmowa o wierze</text>
+    <text x="42" y="126" text-anchor="start" font-size="15" font-weight="400" fill="#172A38">Katecheta · tekst, znaczenie i ćwiczenie</text>
+    <rect x="27" y="150" width="666" height="61" rx="10" fill="#E9F0FA" stroke="none"/>
+    <text x="42" y="173" text-anchor="start" font-size="16" font-weight="700" fill="#315F9B">Sprawa sakramentalna</text>
+    <text x="42" y="196" text-anchor="start" font-size="15" font-weight="400" fill="#172A38">Właściwy duszpasterz · rozeznanie i przebieg formacji</text>
+    <rect x="27" y="220" width="666" height="61" rx="10" fill="#F1E9F5" stroke="none"/>
+    <text x="42" y="243" text-anchor="start" font-size="16" font-weight="700" fill="#70487D">Bezpieczeństwo</text>
+    <text x="42" y="266" text-anchor="start" font-size="15" font-weight="400" fill="#172A38">Właściwa osoba lub instytucja · postępowanie według procedury</text>
+  </g>
+</svg>

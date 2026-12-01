@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="349" viewBox="0 0 720 349" role="img" aria-labelledby="title description">
+  <title id="title">Zajęcia otwarte dla grupy mieszanej</title>
+  <desc id="description">Sześć spotkań obejmuje Emaus, chrzest, życie wspólnoty, Eucharystię, pojednanie i samodzielny wybór następnego kroku.</desc>
+  <g font-family="system-ui, DejaVu Sans, sans-serif">
+    <rect x="1" y="1" width="718" height="347" rx="21" fill="#FCFAF5" stroke="#BCCDCD"/>
+    <rect x="27" y="30" width="6" height="29" rx="3" fill="#176653" stroke="none"/>
+    <text x="45" y="53" text-anchor="start" font-size="26" font-weight="700" fill="#172A38">Zajęcia otwarte dla grupy mieszanej</text>
+        <path d="M 60 106 L 60 318" stroke="#176653" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="60" cy="104" r="13" fill="#176653"/>
+    <text x="60" y="109" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="87" y="110" text-anchor="start" font-size="18" font-weight="700" fill="#172A38">Pytanie i droga do Emaus</text>
+    <circle cx="60" cy="146" r="13" fill="#176653"/>
+    <text x="60" y="151" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="87" y="152" text-anchor="start" font-size="18" font-weight="700" fill="#172A38">Chrzest i nowe życie</text>
+    <circle cx="60" cy="188" r="13" fill="#176653"/>
+    <text x="60" y="193" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="87" y="194" text-anchor="start" font-size="18" font-weight="700" fill="#172A38">Duch Święty i wspólnota</text>
+    <circle cx="60" cy="230" r="13" fill="#176653"/>
+    <text x="60" y="235" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="87" y="236" text-anchor="start" font-size="18" font-weight="700" fill="#172A38">Eucharystia i życie Kościoła</text>
+    <circle cx="60" cy="272" r="13" fill="#176653"/>
+    <text x="60" y="277" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">5</text>
+    <text x="87" y="278" text-anchor="start" font-size="18" font-weight="700" fill="#172A38">Nawrócenie i pojednanie</text>
+    <circle cx="60" cy="314" r="13" fill="#176653"/>
+    <text x="60" y="319" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">6</text>
+    <text x="87" y="320" text-anchor="start" font-size="18" font-weight="700" fill="#172A38">Uzgodniony dalszy krok</text>
+  </g>
+</svg>
