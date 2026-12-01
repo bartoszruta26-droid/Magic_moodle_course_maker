@@ -1126,3 +1126,159 @@ Jak uzyskać zgodę na przekazanie danych?
 ### Bezpieczeństwo
 
 Nie gwarantuj przyznania świadczenia.
+
+## 1.11.43. Plan opieki rodzinnej
+
+### Podstawy
+
+Plan łączy cele osoby, dostępne zasoby, odpowiedzialność i termin przeglądu.
+
+### Interpretacja
+
+Cel powinien być mierzalny i możliwy do zmiany po ocenie efektów.
+
+### Studium przypadku
+
+Rodzina chce poprawić samodzielność seniora; uzgodnij jeden cel funkcjonalny.
+
+### Warsztat
+
+Wypełnij kartę celu, działania, wykonawcy i terminu.
+
+### Pytanie kontrolne
+
+Jak odróżnić rezultat od wykonanej czynności?
+
+### Bezpieczeństwo
+
+Nie narzucaj rodzinie celów bez zgody.
+
+## 1.11.44. Wizyty domowe
+
+### Podstawy
+
+Wizyta wymaga uzgodnienia celu, zakresu i warunków bezpieczeństwa.
+
+### Interpretacja
+
+Obserwacje środowiskowe nie uprawniają do przeszukiwania mieszkania.
+
+### Studium przypadku
+
+Domownik odmawia dostępu do pokoju; uszanuj granicę i omów alternatywę.
+
+### Warsztat
+
+Przygotuj listę wyposażenia i zasad higieny.
+
+### Pytanie kontrolne
+
+Jak dokumentować odmowę?
+
+### Bezpieczeństwo
+
+Nie pozostawaj w miejscu bezpośredniego zagrożenia.
+
+## 1.11.45. Teleopieka
+
+### Podstawy
+
+Teleopieka ułatwia kontakt, ale ogranicza możliwość badania fizykalnego.
+
+### Interpretacja
+
+Ustal tożsamość, lokalizację na wypadek alarmu i plan utraty połączenia.
+
+### Studium przypadku
+
+Podczas rozmowy pojawia się nagła duszność; uruchom pomoc alarmową.
+
+### Warsztat
+
+Przećwicz scenariusz przerwania połączenia.
+
+### Pytanie kontrolne
+
+Kiedy kontakt zdalny jest niewystarczający?
+
+### Bezpieczeństwo
+
+Nie opóźniaj pilnej pomocy przez zbieranie danych.
+
+## 1.11.46. Fitoterapia w rodzinie
+
+### Podstawy
+
+Preparaty roślinne różnią się składem, standaryzacją i dowodami skuteczności.
+
+### Interpretacja
+
+Oceniaj konkretny preparat i wskazanie, a nie samą nazwę rośliny.
+
+### Studium przypadku
+
+Osoba przyjmuje antykoagulant i chce nowy suplement; skieruj do oceny interakcji.
+
+### Warsztat
+
+Sporządź kartę preparatu z dawką, producentem i ostrzeżeniami.
+
+### Pytanie kontrolne
+
+Dlaczego tradycyjne stosowanie nie dowodzi skuteczności klinicznej?
+
+### Bezpieczeństwo
+
+Nie zastępuj leczenia chorób przewlekłych ziołami.
+
+## 1.11.47. Techniki relaksacyjne
+
+### Podstawy
+
+Ćwiczenia relaksacyjne mogą wspierać radzenie sobie ze stresem jako uzupełnienie opieki.
+
+### Interpretacja
+
+Dobierz technikę do preferencji i tolerancji.
+
+### Studium przypadku
+
+Osoba doświadcza paniki podczas ćwiczenia oddechowego; przerwij i zaproponuj profesjonalną ocenę.
+
+### Warsztat
+
+Przećwicz krótką dobrowolną relaksację bez forsowania oddechu.
+
+### Pytanie kontrolne
+
+Jak ocenić tolerancję techniki?
+
+### Bezpieczeństwo
+
+Nie interpretuj pogorszenia jako koniecznego etapu uzdrawiania.
+
+## 1.11.48. Wsparcie duchowe
+
+### Podstawy
+
+Wsparcie duchowe może dotyczyć sensu, wartości i przynależności, zgodnie z wolą osoby.
+
+### Interpretacja
+
+Oddziel opiekę duchową od diagnozy i leczenia medycznego.
+
+### Studium przypadku
+
+Pacjent prosi o kontakt z duchownym; uzgodnij jego preferencje i zgodę.
+
+### Warsztat
+
+Przećwicz pytanie o potrzeby duchowe bez narzucania przekonań.
+
+### Pytanie kontrolne
+
+Jak chronić autonomię osoby o innych przekonaniach?
+
+### Bezpieczeństwo
+
+Nie przypisuj choroby winie moralnej ani przyczynom nadprzyrodzonym jako rozpoznaniu klinicznemu.
