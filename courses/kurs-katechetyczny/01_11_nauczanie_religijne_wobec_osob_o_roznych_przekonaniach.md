@@ -8,11 +8,17 @@
 
 ### 1. Tożsamość konfesyjna
 
+**Rozwinięcie źródłowe i praktyczne:** W praktyce rozróżnienie między katechezą a religioznawstwem ma znaczenie dla konstrukcji zadania. W pierwszym przypadku uczestnik poznaje wewnętrzną logikę wyznania, w drugim porównuje zjawiska historyczne i społeczne. Można połączyć obie perspektywy, jeśli polecenie jasno określa, która metoda jest stosowana. Przykładowo analizę Credo rozpoczyna się od jego funkcji liturgicznej, następnie bada historię sporów chrystologicznych. Ocena historyczna nie jest oceną osobistej wiary uczestnika.
+
+
 Katecheza katolicka przedstawia własne wyznanie jako określoną tradycję wiary. Nie jest neutralnym religioznawstwem, ale może korzystać z jego metod opisu. Prowadzący powinien jasno określić, kiedy relacjonuje naukę Kościoła, kiedy przedstawia stanowisko innej wspólnoty, a kiedy formułuje własną interpretację. Rozróżnienie chroni zarówno tożsamość nauczania, jak i uczciwość dialogu.
 
 **Ćwiczenie:** Porównaj wyznanie wiary z opisem jego historii; wskaż różnicę celu i kryterium poprawności.
 
 ### 2. Wolność aktu wiary
+
+**Rozwinięcie źródłowe i praktyczne:** Dignitatis humanae 2 rozpatruje wolność religijną jako wolność od przymusu w społeczeństwie. W katechezie należy odróżnić tę zasadę od kwestii prawdziwości twierdzeń teologicznych. Praktyczne zadanie polega na ocenie dwóch sytuacji: nauczyciel przedstawia wymagania doktrynalne albo grozi uczestnikowi utratą pomocy społecznej za odmowę wyznania wiary. Pierwsza sytuacja wymaga oceny kontekstu nauczania, druga wskazuje na niedopuszczalny nacisk. Nie każda krytyka poglądu jest przymusem, lecz sankcja za samą odmowę deklaracji wymaga szczególnej uwagi.
+
 
 ![Dobrowolność: Akt wiary wymaga wolności.](assets/01_11_2_schemat.svg)
 
@@ -43,6 +49,9 @@ Dignitatis humanae 2 i 10 oraz KPK kan. 748 §2 wykluczają przymuszanie do przy
 
 ### 3. Dialog ekumeniczny
 
+**Rozwinięcie źródłowe i praktyczne:** W dialogu ekumenicznym należy rozróżnić jedność już istniejącą, cel pełnej jedności i konkretne działania możliwe obecnie. Dokument Baptism, Eucharist and Ministry z 1982 r. stanowi ważny tekst konwergencji, ale nie jest automatycznie wiążącym wyznaniem wszystkich Kościołów. Uczestnik porównuje fragment dokumentu z Unitatis redintegratio 22 i zaznacza różnicę między wspólnym językiem a pełną zgodnością norm sakramentalnych.
+
+
 ![Dialog: Dialog nie znosi różnic doktrynalnych.](assets/01_11_3_schemat.svg)
 
 *Interpretacja:* Dialog nie znosi różnic doktrynalnych.
@@ -62,6 +71,9 @@ Unitatis redintegratio 3–4 wskazuje na istniejące więzi między chrześcijan
 
 ### 4. Judaizm
 
+**Rozwinięcie źródłowe i praktyczne:** W nauczaniu o judaizmie ważne jest rozróżnienie Biblii hebrajskiej, tradycji rabinicznej i współczesnych nurtów religijnych. Miszna i Talmud nie są księgami chrześcijańskiego Starego Testamentu. Opis szabatu powinien uwzględniać jego znaczenie w tradycji żydowskiej, zamiast sprowadzać go do analogii niedzieli. W analizie tekstów pasyjnych katecheta uwzględnia KKK 597 i odrzuca przypisywanie zbiorowej winy Żydom.
+
+
 
 #### Porównanie świąt
 
@@ -79,11 +91,17 @@ Nostra aetate 4 przypomina o duchowej więzi chrześcijaństwa z narodem żydows
 
 ### 5. Islam
 
+**Rozwinięcie źródłowe i praktyczne:** W porównaniu chrystologii chrześcijańskiej i islamu można zestawić J 1,1–14 z surą 4,171. Teksty należy czytać w ich własnym kontekście, z uwzględnieniem różnic przekładu. Chrześcijańskie wyznanie wcielenia nie jest równoważne muzułmańskiemu uznaniu Jezusa za proroka. Wspólny szacunek dla postaci nie oznacza wspólnej doktryny o jej naturze. Nie należy jednak przenosić różnicy teologicznej na ocenę godności rozmówcy.
+
+
 Nostra aetate 3 wskazuje na szacunek wobec muzułmanów, nie znosząc różnic chrystologicznych. Koran i tradycje muzułmańskie należy opisywać na podstawie wiarygodnych źródeł, z uwzględnieniem wewnętrznej różnorodności. Nie należy utożsamiać jednostki z działaniami politycznymi grup odwołujących się do religii.
 
 **Ćwiczenie:** Porównaj sposób przedstawiania Syna Bożego w chrześcijaństwie i islamie bez zacierania różnic.
 
 ### 6. Religie azjatyckie
+
+**Rozwinięcie źródłowe i praktyczne:** Buddyjskie koncepcje cierpienia i wyzwolenia oraz hinduistyczne koncepcje dharmy i mokszy wymagają wskazania konkretnej szkoły. Użycie jednego terminu jako wspólnego mianownika może zacierać różnice dotyczące osoby, świata i celu życia. W ćwiczeniu uczestnik tworzy dwie kolumny: znaczenie w źródle danej tradycji oraz granice chrześcijańskiej analogii. Autorskie systemy symboliczne należy wyraźnie oznaczać jako interpretacje, a nie naukę wszystkich religii.
+
 
 Nostra aetate 2 odnosi się do hinduizmu i buddyzmu, uznając obecność poszukiwań religijnych. Pojęcia karmy, wyzwolenia i odrodzenia mają odmienne znaczenia w różnych szkołach. Nie wolno automatycznie utożsamiać karmy z chrześcijańskim sądem, łaską ani osobą boską. Autorska symbolika wymaga osobnego oznaczenia.
 
