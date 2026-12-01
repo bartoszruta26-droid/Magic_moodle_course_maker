@@ -789,3 +789,26 @@ Poniższe publikacje stanowią bibliografię uzupełniającą. Nie są dokumenta
 8. Biggs, John. Enhancing teaching through constructive alignment. Higher Education. 1996;32:347–364. DOI: 10.1007/BF00138871.
 
 Status: drugi przebieg merytoryczny trwa. Bibliografia pedagogiczna dodana jako lista do audytu, bez deklarowania sprawdzenia dostępności publikacji.
+
+### 50.15. Biblioteka multimedialna — pierwsza partia
+
+Metadane dwóch nagrań sprawdzono 1 grudnia 2026 r. na podstawie publicznie indeksowanych stron YouTube. Nie przeprowadzono pełnego odsłuchu ani kontroli napisów, osadzania i licencji.
+
+| Materiał | Wydawca i data | Język | Zastosowanie |
+|---|---|---|---|
+| [Catechesis in the Process of Evangelization](https://www.youtube.com/watch?v=PiTpNjV3n-o) | Catholic Apostolate Center, 21.12.2020 | angielski | Jednostki 3–4: relacja katechezy i ewangelizacji |
+| [Catechesis and Evangelization as a Laboratory of Dialogue](https://www.youtube.com/watch?v=MAAgcxyAHUQ) | Catholic Apostolate Center, 12.02.2021 | angielski | Jednostki 45 i 50.12: dialog i środowisko cyfrowe |
+
+#### Karta pracy A — katecheza w procesie ewangelizacji
+
+Przed obejrzeniem uczestnik zapisuje własne rozumienie pierwszego głoszenia i systematycznej formacji. Podczas oglądania wyszukuje przykłady wzajemnego związku obu działań oraz zapisuje znaczniki czasu przy wypowiedziach, które zamierza omówić. Po obejrzeniu porównuje swoje notatki z Catechesi tradendae 18–20. Prowadzący ocenia zgodność interpretacji z przywołanym źródłem, nie osobiste przekonania uczestnika.
+
+#### Karta pracy B — dialog w kulturze cyfrowej
+
+Uczestnik projektuje dwa sposoby przedstawienia tego samego zagadnienia: krótką wypowiedź dla osoby poszukującej i uporządkowaną lekcję dla uczestnika kursu. Określa cel, język, sposób reagowania na pytania oraz zasady ochrony prywatności. Analizuje różnicę między skuteczną komunikacją a manipulacją emocjonalną. Materiał filmowy jest punktem wyjścia do dyskusji, nie zastępuje źródeł normatywnych.
+
+#### Zasady wdrożenia w Moodle
+
+Stosować odsyłacze do oryginalnych publikacji; osadzanie odtwarzacza uzależnić od zezwolenia platformy, ustawień publikacji i ochrony danych. Nie kopiować plików wideo bez odpowiedniego uprawnienia. Zapewnić alternatywne zadanie tekstowe. Przed udostępnieniem grupie sprawdzić pełną treść, dostępność napisów, ograniczenia wiekowe i regionalne. Dalsze partie powinny obejmować mistagogię, przepowiadanie i kierownictwo duchowe oraz źródła w innych językach. Nie uznawać samych wyników wyszukiwania za potwierdzenie pełnej przydatności dydaktycznej.
+
+Status: rozpoczęty przebieg multimedialny; dwa odsyłacze z potwierdzonymi metadanymi, pełna recenzja i pozostałe materiały oczekują.
