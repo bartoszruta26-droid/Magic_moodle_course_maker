@@ -94,6 +94,112 @@ Proces ma charakter spiralny. Uczestnik powraca do wcześniej poznanych treści,
 - [Księga IVa](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/04a_ksiega_IVa_liturgia_i_formacja.md).
 - [Księga XII](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/12_ksiega_XII_objawienia.md).
 
-## 14. Stan prac
+## 14. Formacja jako integracja wiedzy, postawy i działania
 
-Pierwszy fragment przebiegu merytorycznego. Wymaga dalszego rozwinięcia do standardu objętościowego, pełnej analizy źródeł, warsztatów, pytań kontrolnych, dodatkowych tabel i diagramów. Materiały multimedialne nie zostały jeszcze zweryfikowane. Nie publikować jako ukończonej lekcji.
+Księga IVa, kan. 84, wiąże katechezę z modlitwą, ćwiczeniem cnót, poznawaniem symboliki, rozeznawaniem darów i charyzmatów oraz służbą. Jest to model integracyjny: wiedza o sprawiedliwości stanowi warunek rozumnego działania, ale nie jest jeszcze sprawiedliwym działaniem. Umiejętność przytoczenia definicji miłości nie przesądza o zdolności do wysłuchania człowieka. Formacja wymaga stworzenia okazji do praktykowania poznanych zasad oraz refleksji nad ich skutkami.
+
+W dydaktyce rozróżnia się efekty poznawcze, afektywne i praktyczne. W katechezie należy dodatkowo uwzględnić wymiar duchowy, którego nie można sprowadzić do pomiaru psychometrycznego. Nauczyciel może ocenić poprawność interpretacji tekstu, lecz nie może zmierzyć łaski ani wydawać rozstrzygnięć o wartości duchowej uczestnika.
+
+| Wymiar | Przykładowy efekt | Sposób sprawdzenia |
+|---|---|---|
+| Poznawczy | Wyjaśnia definicję katechezy | Odpowiedź opisowa |
+| Interpretacyjny | Rozpoznaje kontekst tekstu biblijnego | Analiza fragmentu |
+| Moralny | Rozróżnia odpowiedzialność od upokorzenia | Studium przypadku |
+| Społeczny | Planuje pomoc z poszanowaniem autonomii | Projekt działania |
+| Praktyczny | Przygotowuje konspekt spotkania | Ocena konspektu |
+| Duchowy | Rozumie znaczenie modlitwy i refleksji | Dobrowolna autorefleksja |
+
+## 15. Podmiotowość uczestnika
+
+Osoba uczestnicząca w katechezie jest podmiotem formacji, a nie przedmiotem oddziaływania. Oznacza to zdolność zadawania pytań, wyrażania wątpliwości i rozumnego podejmowania decyzji. Godność nie zależy od tempa uczenia się, wieku, sprawności intelektualnej ani stopnia zaangażowania religijnego. Katecheta dostosowuje formę komunikacji, zachowując istotę przekazywanej treści.
+
+Zasada ta znajduje praktyczne rozwinięcie w Księdze IVa, kan. 83, który wyklucza hierarchizowanie osób według poziomów symbolicznych. Symbolika może organizować treść lekcji, lecz nie stanowi narzędzia diagnozowania człowieka. Uczestnika nie klasyfikuje się jako duchowo niższego dlatego, że potrzebuje dodatkowego czasu lub pomocy.
+
+## 16. Stopniowanie formacji Potomstwa
+
+Księga IVa, kan. 85–86, przewiduje stopniowanie i rytm formacji. W praktyce pedagogicznej stopniowanie oznacza dostosowanie abstrakcyjności pojęć, długości zajęć i złożoności zadań do możliwości rozwojowych. Dziecko poznaje sprawiedliwość poprzez konkretną sytuację dzielenia się, młodzież analizuje konflikt praw i obowiązków, a dorosły może porównywać normy prawne i argumenty teologiczne.
+
+| Adresat | Metoda | Przykładowe zadanie |
+|---|---|---|
+| Dziecko | Opowiadanie i obraz | Rozpoznanie uczynku pomocy |
+| Młodzież | Dyskusja i analiza sytuacji | Rozwiązanie konfliktu rówieśniczego |
+| Dorosły | Studium źródeł | Porównanie dwóch definicji |
+| Senior | Dialog i doświadczenie | Refleksja nad przemianą praktyk |
+| Rodzina | Wspólne działanie | Zaplanowanie pomocy sąsiedzkiej |
+
+## 17. Trzy wymiary formacji według Księgi IVa
+
+Kan. 17–24 opisują tradycje Marii Magdaleny i Pawłową oraz wskazują komplementarność tradycji Tomaszowej. Ich zastosowanie dydaktyczne polega na łączeniu kontemplacji i miłosierdzia, świadectwa i służby oraz rozumnego studium. Nie są to trzy odrębne stopnie godności.
+
+Przykład: lekcja o przypowieści o miłosiernym Samarytaninie obejmuje spokojne odczytanie i refleksję, analizę kontekstu społecznego oraz zaplanowanie konkretnej pomocy. Kontemplacja bez działania może pozostać deklaracją, działanie bez rozeznania może przynieść niezamierzoną szkodę, a studium bez miłości może stać się narzędziem wywyższania.
+
+```mermaid
+flowchart LR
+ A[Kontemplacja i miłosierdzie] --> D[Integralna katecheza]
+ B[Świadectwo i służba] --> D
+ C[Studium i rozeznanie] --> D
+ D --> E[Odpowiedzialne działanie]
+```
+
+## 18. Siedem stopni jednego aktu jako model dydaktyczny
+
+Preambuła Księgi XII przedstawia ordo, dispositio, completio, benedictio, sanctificatio, resurrectio i caritas jako wymiary jednego aktu. Ich zastosowanie do projektowania zajęć ma charakter interpretacji pedagogicznej, nie ustanowienia nowych sakramentów ani obowiązkowej procedury liturgicznej.
+
+| Stopień | Zastosowanie do lekcji |
+|---|---|
+| Ordo | Uporządkowanie celów i źródeł |
+| Dispositio | Przygotowanie materiałów i przestrzeni |
+| Completio | Realizacja zadania poznawczego |
+| Benedictio | Wyrażenie wdzięczności i życzliwości |
+| Sanctificatio | Odniesienie działania do życia duchowego |
+| Resurrectio | Naprawa błędu i odzyskanie możliwości rozwoju |
+| Caritas | Skierowanie zdobytej wiedzy ku dobru bliźniego |
+
+Model nie wymaga mechanicznego zaliczania etapów. Uczestnik, który potrzebuje powrotu do wcześniejszego zagadnienia, korzysta z możliwości ponownego uczenia się.
+
+## 19. Katecheza i sprawiedliwość naprawcza
+
+Księga XII, kan. 518, odróżnia godność osoby od oceny jej czynów. W sytuacji naruszenia zasad podczas zajęć pierwszym zadaniem jest zatrzymanie szkody, następnie ustalenie faktów, ochrona pokrzywdzonego i adekwatna naprawa. Nie należy wymuszać publicznych przeprosin ani ujawniania osobistych doświadczeń. Księga IVa, kan. 90, wskazuje na dobrowolność pojednania i odróżnia celebrację pojednania od sakramentu pokuty.
+
+## 20. Dokumentacja i granice oceny
+
+Kan. 92–93 Księgi IVa wiążą dokumentację z pamięcią i ciągłością formacji, wykluczając jej używanie do zawstydzania i nadzorowania życia prywatnego. Rejestr dydaktyczny może obejmować wykonanie zadania, wynik sprawdzianu oraz informację zwrotną. Nie powinien zawierać treści spowiedzi, niepotrzebnych danych zdrowotnych ani ocen domniemanej świętości.
+
+## 21. Dodatkowe studia przypadków
+
+**Przypadek D — uczestnik z dysleksją.** Zamiast obniżać ocenę za tempo czytania, prowadzący udostępnia nagranie tekstu i możliwość odpowiedzi ustnej. Cel merytoryczny pozostaje ten sam.
+
+**Przypadek E — pomoc bez zgody.** Grupa planuje opublikować zdjęcia osoby potrzebującej. Katecheta proponuje pomoc bez publicznego ujawniania jej sytuacji, chyba że osoba świadomie i dobrowolnie wyrazi odpowiednią zgodę.
+
+**Przypadek F — niezgodność źródeł.** Uczestnik zauważa rozbieżność terminologiczną. Prowadzący sprawdza aktualne brzmienie dokumentów, oznacza cytat i interpretację oraz poprawia materiał, jeżeli popełnił błąd.
+
+## 22. Warsztat: definicja katechezy w praktyce
+
+Czas: 90 minut. Pierwsze 15 minut przeznacza się na analizę KKK 4–10, kolejne 20 na fragment Catechesi tradendae, 20 na kan. 519 Księgi XII i kan. 84 Księgi IVa, 25 na opracowanie konspektu, a ostatnie 10 na informację zwrotną. Każda grupa przedstawia cel poznawczy, praktyczny oraz sposób ochrony godności uczestnika.
+
+## 23. Pytania kontrolne i klucz roboczy
+
+1. Co oznacza katecheō? — Pouczanie, nauczanie.
+2. Jaki jest cel katechezy? — Wychowanie w wierze i wprowadzenie w życie chrześcijańskie.
+3. Co oznacza organiczność? — Powiązanie treści w spójną całość.
+4. Co oznacza chrystocentryzm? — Chrystus stanowi centrum przekazu.
+5. Jaką rolę pełni Mt 28,19–20? — Łączy misję uczniowską, chrzest i nauczanie.
+6. Co pokazuje droga do Emaus? — Spotkanie, dialog i interpretację Pism.
+7. Czego dotyczy KPK 773–780? — Nauczania katechetycznego.
+8. Jak rozumieć prawdę według kan. 519? — Jako zgodność z rzeczywistością.
+9. Jak rozumieć piękno? — Jako harmonię i godność.
+10. Jak rozumieć sprawiedliwość? — Jako oddanie należnego dobra i ochronę praw.
+11. Jaką funkcję pełni miłość? — Jest źródłem i celem spektrum.
+12. Co obejmuje kan. 84 Księgi IVa? — Katechezę, modlitwę, cnoty, symbolikę, rozeznanie i służbę.
+13. Czy poziomy symboliczne wyznaczają godność? — Nie.
+14. Jak stopniować formację? — Dostosowywać metodę do rozwoju i możliwości.
+15. Czy ocena wiedzy mierzy łaskę? — Nie.
+16. Co oznacza ordo w modelu lekcji? — Uporządkowanie.
+17. Jak postąpić po wyrządzeniu szkody? — Zatrzymać ją, chronić pokrzywdzonego i dążyć do naprawy.
+18. Czy pojednanie można wymusić? — Nie.
+19. Czemu służy dokumentacja? — Ciągłości i rozwojowi formacji.
+20. Jak reagować na błąd źródłowy? — Sprawdzić dokument i dokonać jawnej korekty.
+
+## 24. Stan prac
+
+Rozwinięto materiał merytoryczny i elementy dydaktyczne. Nadal wymaga pogłębienia do 50 000 znaków, uzupełnienia bibliografii i zweryfikowanych multimediów oraz audytu końcowego.
