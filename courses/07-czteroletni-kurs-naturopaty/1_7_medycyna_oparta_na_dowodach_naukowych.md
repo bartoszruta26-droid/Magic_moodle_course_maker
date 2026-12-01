@@ -38,4 +38,35 @@ Randomizacja pozwala ograniczyć systematyczne różnice między grupami, ale ni
 
 Należy rozważyć sposób przydziału uczestników, odstępstwa od założonej interwencji, braki danych, sposób pomiaru i selektywne raportowanie. Brak zaślepienia ma różne znaczenie dla obiektywnego wyniku laboratoryjnego i subiektywnej oceny bólu. Ryzyko błędu odróżnia się od nieprecyzyjności wynikającej z małej próby.
 
+## 1.7.6. Randomizacja i ukrycie przydziału
+
+Losowy przydział ogranicza wpływ znanych i nieznanych czynników zakłócających w sensie probabilistycznym. Ukrycie sekwencji przed rekrutującym zapobiega przewidywaniu przydziału; jest odrębnym działaniem od zaślepienia. Nawet prawidłowa randomizacja nie gwarantuje identyczności cech wyjściowych w małej próbie.
+
+## 1.7.7. Badania obserwacyjne
+
+W kohorcie porównuje się występowanie wyników w zależności od ekspozycji. Badanie kliniczno-kontrolne rozpoczyna się od statusu wyniku i analizuje wcześniejszą ekspozycję. Badanie przekrojowe opisuje stan w określonym czasie. Związek statystyczny może wynikać z zakłócenia, odwróconej przyczynowości albo selekcji.
+
+```mermaid
+flowchart TD
+ C[Czynnik zakłócający] --> A[Ekspozycja]
+ C --> B[Wynik]
+ A --> B
+```
+
+Przykład: osoby aktywne fizycznie mogą różnić się od nieaktywnych dostępem do opieki, wiekiem i stanem zdrowia. Sama różnica zachorowalności nie izoluje efektu ćwiczeń.
+
+## 1.7.8. Miary efektu bezwzględnego i względnego
+
+W hipotetycznym badaniu ryzyko zdarzenia wynosi 20% w kontroli i 15% w grupie interwencji. Ryzyko względne wynosi 0,75, względna redukcja 25%, bezwzględna redukcja 5 punktów procentowych, a NNT wynosi 20 w ustalonym okresie obserwacji. Te wartości nie są wynikami rzeczywistego badania.
+
+| Miara | Wynik |
+|---|---:|
+| Ryzyko kontrolne | 20% |
+| Ryzyko interwencji | 15% |
+| RR | 0,75 |
+| ARR | 0,05 |
+| NNT | 20 |
+
+NNT zależy od ryzyka wyjściowego i okresu obserwacji; nie należy przenosić go automatycznie na inną populację.
+
 **Status:** rozpoczęto opracowanie; materiał wymaga rozbudowy i recenzji.
