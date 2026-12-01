@@ -648,7 +648,7 @@ Poniższe projekty są propozycjami dydaktycznymi. W każdej jednostce należy o
 
 ### 50.2. Chrzest — Nadzieja, Woda, Mądrość, Proroctwo
 
-Ewangelizacja przedstawia sens nowego życia w Chrystusie, nie wykorzystując lęku rodziców o los dziecka jako narzędzia nacisku. Katecheza porządkuje wiadomości o wierze, chrzcie, zobowiązaniach rodziców i odpowiedzialności wspólnoty. Przepowiadanie czerpie z Mt 28,19–20 i Rz 6,3–4. Mistagogia wyjaśnia znaczenie wody, wyznania wiary i pozostałych znaków rzeczywistej celebracji. Kierownictwo duchowe może wspierać dorosłego kandydata w dobrowolnym rozeznawaniu dalszej drogi.
+Rozwinięcie macierzy z jednostki 25: Mt 28,19–20 i Rz 6,3–4 stanowią podstawę analizy nowego życia w Chrystusie. W pracy z rodzicami należy unikać wykorzystywania lęku o los dziecka. Analiza rzeczywistej celebracji obejmuje wodę, wyznanie wiary i zobowiązania rodziców; dorosłemu kandydatowi można zaproponować dobrowolne towarzyszenie.
 
 Ćwiczenie: rodzina przygotowuje plan przekazywania wiary, obejmujący czas rozmowy, poznawanie Pisma i przykład wzajemnej troski. Uczestnicy rozróżniają obrzęd chrzcielny, domowe przypomnienie chrztu i codzienną higienę. W symbolice IVa woda wskazuje Nadzieję, dar Mądrości i charyzmat Proroctwa; nie oznacza to automatycznego posiadania zdolności przewidywania przyszłości.
 
@@ -656,7 +656,7 @@ Rezultat dydaktyczny: uczestnik opisuje sens chrztu własnymi słowami i wskazuj
 
 ### 50.3. Bierzmowanie — Roztropność, Sól, Rozum, Rozróżnianie duchów
 
-Ewangelizacja przybliża chrześcijańskie świadectwo i działanie Ducha Świętego. Katecheza obejmuje sakrament bierzmowania, dary, cnoty, sumienie oraz odpowiedzialność społeczną. Przepowiadanie wykorzystuje Dz 2 i 1 Kor 12. Mistagogia powraca do rzeczywistych modlitw oraz znaków celebracji. Kierownictwo duchowe pozwala dobrowolnie rozmawiać o wyborach życiowych, bez wymuszania ujawniania prywatnych przeżyć.
+Rozwinięcie jednostki 25: Dz 2 i 1 Kor 12 pozwalają zestawić świadectwo, dary Ducha Świętego i odpowiedzialność społeczną. Analiza modlitw celebracji powinna prowadzić do rozumienia ich treści, a rozmowa o wyborach życiowych respektować prywatność uczestnika.
 
 Ćwiczenie: grupa otrzymuje trzy wypowiedzi o rzekomym natchnieniu. Wskazuje w każdej treść religijną, twierdzenia wymagające sprawdzenia oraz możliwe konsekwencje działania. Wykorzystuje kryteria Księgi XIII, kan. 672. Sól w macierzy IVa jest znakiem formacyjnym Roztropności, nie zastępuje materii sakramentalnej bierzmowania.
 
@@ -664,7 +664,7 @@ Rezultat: uczestnik odróżnia duchowe rozeznawanie od pochopnego przypisywania 
 
 ### 50.4. Eucharystia — Skrupulatność, Chleb, Rada, Języki
 
-Ewangelizacja przedstawia centralne znaczenie osoby i dzieła Chrystusa. Katecheza wyjaśnia misterium Eucharystii, strukturę Mszy i warunki uczestnictwa według właściwego prawa. Przepowiadanie odwołuje się do Łk 22,14–20 i 1 Kor 11,23–29. Mistagogia prowadzi od znaków i modlitw do rozumienia misterium oraz jego konsekwencji społecznych. Kierownictwo duchowe może pomagać w rozeznawaniu trudności życia religijnego.
+Rozwinięcie jednostki 25: Łk 22,14–20 i 1 Kor 11,23–29 służą analizie ustanowienia Eucharystii i odpowiedzialności wspólnotowej. Uczestnik zestawia strukturę Mszy, warunki uczestnictwa według właściwego prawa oraz konsekwencje społeczne celebracji.
 
 Ćwiczenie: uczestnicy porównują wspólny posiłek, domowe błogosławieństwo chleba i celebrację eucharystyczną. Wskazują podobieństwa symboliczne oraz istotne różnice. Nie przeprowadzają symulacji konsekracji. Skrupulatność oznacza troskę o prawdę i sumienie, a nie wzmacnianie lęku przed każdym drobnym uchybieniem.
 
@@ -672,7 +672,7 @@ Rezultat: uczestnik wyjaśnia, dlaczego gesty podobne zewnętrznie nie są autom
 
 ### 50.5. Pokuta — Sprawiedliwość, Popiół, Miłosierdzie, Uzdrawianie
 
-Ewangelizacja przedstawia miłosierdzie i możliwość nawrócenia. Katecheza rozróżnia grzech, poczucie winy, szkodę, zadośćuczynienie i pojednanie. Przepowiadanie wykorzystuje Łk 15 oraz J 20,19–23. Mistagogia pomaga rozumieć otrzymane pojednanie i odpowiedzialność za naprawę krzywdy. Kierownictwo duchowe nie zastępuje sakramentalnej spowiedzi ani profesjonalnego wsparcia psychologicznego.
+Rozwinięcie jednostki 25: Łk 15 oraz J 20,19–23 stanowią podstawę analizy miłosierdzia i pojednania. Szczególnej uwagi wymaga rozróżnienie grzechu, poczucia winy, szkody i zadośćuczynienia. Towarzyszenie duchowe nie zastępuje spowiedzi ani profesjonalnego wsparcia psychologicznego.
 
 Ćwiczenie: fikcyjny przypadek uszkodzenia cudzej rzeczy analizuje się według kan. 784 Księgi XCIX. Grupa oddziela ocenę czynu, odpowiedzialność i naprawę. Opracowuje propozycję przeprosin i proporcjonalnego zadośćuczynienia. Uczestnicy nie ujawniają własnych grzechów na forum. Popiół jest znakiem pokutnym i formacyjnym; sam nie udziela rozgrzeszenia.
 
@@ -680,7 +680,7 @@ Rezultat: uczestnik potrafi odróżnić przebaczenie, bezpieczne pojednanie i od
 
 ### 50.6. Namaszczenie chorych — Męstwo, Olej, Moc, Czyny mocy
 
-Ewangelizacja ukazuje godność człowieka chorego oraz nadzieję chrześcijańską. Katecheza wyjaśnia duchowy cel namaszczenia i rozróżnia je od procedur medycznych. Przepowiadanie wykorzystuje Jk 5,14–16 oraz ewangeliczne świadectwa troski o chorych. Mistagogia dostosowuje formę rozmowy do sił chorego, także przez krótkie wyjaśnienie i modlitwę. Kierownictwo duchowe jest możliwe tylko za zgodą osoby i z uwzględnieniem jej stanu.
+Rozwinięcie jednostki 25: Jk 5,14–16 oraz ewangeliczne świadectwa troski o chorych pozwalają odróżnić duchowy cel namaszczenia od procedur medycznych. Rozmowę i modlitwę dostosowuje się do sił chorego, jego zgody oraz stanu zdrowia.
 
 Ćwiczenie: grupa projektuje odwiedziny u chorego. Ustala zgodę, dostępność, czas, ochronę prywatności i możliwość wezwania właściwego szafarza. W sytuacji nagłego zagrożenia zdrowia zapewnienie pomocy ratunkowej ma pierwszeństwo. Dar Mocy i charyzmat Czynów mocy nie stanowią dowodu skuteczności terapii ani podstawy odstawiania leczenia.
 
@@ -698,7 +698,7 @@ Rezultat: uczestnik odróżnia powołanie, formację, kompetencje, szafarstwo i 
 
 ### 50.8. Małżeństwo — Pobożność, Ziemia, Cierpliwość, Służenie
 
-Ewangelizacja przedstawia miłość jako odpowiedzialny dar, nie jako podporządkowanie osoby. Katecheza omawia zgodę małżeńską, odpowiedzialność, wierność, rodzicielstwo i prawa osobowe. Przepowiadanie wykorzystuje Rdz 2 i 1 Kor 13. Mistagogia pomaga małżonkom powracać do znaczenia złożonej zgody i praktycznych zobowiązań. Kierownictwo duchowe może wspierać indywidualne rozeznanie, bez zastępowania terapii par ani porady prawnej.
+Rozwinięcie jednostki 25: Rdz 2 i 1 Kor 13 służą analizie miłości jako odpowiedzialnego daru, a nie podporządkowania osoby. Złożoną zgodę małżeńską rozpatruje się w kontekście wierności, rodzicielstwa i praw osobowych. Towarzyszenie duchowe nie zastępuje terapii par ani porady prawnej.
 
 Ćwiczenie: narzeczeni otrzymują fikcyjny budżet rodzinny i zestaw obowiązków. Projektują uczciwy podział pracy, odpoczynku i opieki, a także sposób rozwiązywania sporów. Każda osoba zachowuje prawo do swobodnej decyzji o małżeństwie. Symbol ziemi wskazuje troskę o dom, stworzenie i trwałość dobra; nie ustanawia prawa własności do współmałżonka ani potomstwa.
 
@@ -919,3 +919,7 @@ Porównano 135 bloków lekcji 1.3 wewnętrznie oraz z 179 blokami lekcji 1.2 (ma
 ### 50.23. Audyt redundancji tabel i objaśnień — etap drugi
 
 Zidentyfikowano 155 wierszy tabel z pominięciem separatorów Markdown. Przejrzano wybrane wiersze dotyczące cnót i form posługi oraz pełne jednostki 49.1 i 49.4. Skrócono dwa wprowadzenia powielające treść tabel, zachowując odrębne kryteria diagnostyczne, przykłady naprawcze i zastrzeżenia. Dodano odsyłacze do jednostek 2, 9 i 26. Zachowano macierze 25, 32, 38, 39 i 45, ponieważ zestawiają różne osie zastosowania: sakramenty, role rodzinne, etapy aktu i obrządki. Nie wykonano pełnego porównania semantycznego wszystkich tabel i lekcji. Dalsza kontrola obejmie rozwinięcia sakramentalne 50.2–50.8 oraz powtarzalność ćwiczeń.
+
+### 50.24. Audyt rozwinięć sakramentalnych — etap trzeci
+
+Porównano jednostkę 25 z pełną treścią jednostek 50.2–50.8. Skrócono sześć wprowadzeń, zachowując odniesienia biblijne, zastrzeżenia, ćwiczenia i rezultaty dydaktyczne. Jednostkę 50.7 zachowano ze względu na konieczność rozróżnienia ujęć kapłaństwa i urzędu. Nie usunięto żadnego ćwiczenia. Nagłówki z macierzą IVa pozostawiono jako celowe przypomnienia. Kontrola nie obejmuje jeszcze wszystkich studiów przypadków ani porównań z innymi lekcjami.
