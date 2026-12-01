@@ -1235,3 +1235,28 @@ Adresy odnaleziono 1 grudnia 2026 r. Ocena dotyczy opisów dostępnych na strona
 
 Przed wykorzystaniem nagrania sprawdź autora, datę, język, napisy, zgodność z celami kursu, bezpieczeństwo demonstracji i warunki licencyjne. Powyżej podano strony instytucjonalne prowadzące do nagrań, a nie zweryfikowane osobno bezpośrednie adresy każdego filmu. Nie zakłada się dostępności napisów polskich. Materiały nie zastępują zajęć praktycznych pod nadzorem.
 
+
+
+## Kwerenda IV — nagrania społecznościowe i zadania do analizy
+
+Metadane poniższych nagrań odnaleziono w publicznych wynikach wyszukiwania 1 grudnia 2026 r. Nie przeprowadzono pełnego odsłuchu ani oceny licencji.
+
+| Materiał | Język | Zastosowanie |
+|---|---|---|
+| [Tai Chi — NCCIH, YouTube](https://www.youtube.com/watch?v=CzakexupTJI) | angielski | 1.2.40; demonstracja ruchu, nie indywidualny protokół |
+| [NCCIH — oficjalny kanał YouTube](https://www.youtube.com/channel/UCnc0W2pDuuWrUORbiF1OzpA) | angielski | 1.2.7, 1.2.31, 1.2.39, 1.2.47; wykłady o interakcjach dziurawca, muzyce, placebo i jodze |
+| [Organizacja opieki paliatywnej w Rosji — D. Niewzorowa](https://rutube.ru/video/c833c71b0cf30ab3fb29db2cd4fbe41e/) | rosyjski | 1.2.42–45; wykład konferencyjny, 23:54 |
+| [Wsparcie żywieniowe w opiece medycznej — D. Niewzorowa](https://rutube.ru/video/a4f78a325f75a299bc54c9854e707c7e/) | rosyjski | 1.2.19, 1.2.45; wykład 26:28 |
+| [Rozwój infrastruktury pediatrycznej opieki paliatywnej — E. Polewiczenko](https://rutube.ru/video/b17dcf18b4022cb28eb3d0d4453e055b/) | rosyjski | 1.2.43–45; wykład 24:52 |
+| [Uniwersytet Sieczenowa — kanał RuTube](https://rutube.ru/u/sechenov/) | rosyjski | 1.2.30, 1.2.43; materiały akademickie i popularyzatorskie |
+
+### Pracownia analizy nagrania
+
+- W demonstracji tai chi rozpoznaj przenoszenie ciężaru, zmianę podstawy podparcia i koordynację. Zaproponuj adaptację dla osoby wymagającej podparcia, bez wykonywania prób u pacjenta nieskwalifikowanego do ćwiczeń.
+- Z kanału NCCIH wybierz wykład o interakcjach dziurawca. Porównaj informacje z aktualną monografią i dokumentacją konkretnego leku; nie traktuj starszego nagrania jako aktualnej kompletnej listy interakcji.
+- Porównaj rosyjskie wykłady o opiece paliatywnej z organizacją opieki w Polsce. Rozdziel uniwersalne potrzeby pacjenta od krajowych zasad finansowania, kwalifikowania i odpowiedzialności zawodowej.
+- Przy analizie wykładu żywieniowego ustal, czy omawiana interwencja dotyczy żywienia doustnego, dojelitowego czy pozajelitowego, oraz kto odpowiada za kwalifikację kliniczną.
+- Wykład pediatryczny analizuj z uwzględnieniem potrzeb dziecka i rodziny; nie przenoś automatycznie rozwiązań dla dorosłych na pediatrię.
+
+Dostęp do nagrania nie stanowi licencji na jego kopiowanie. Dostępność napisów polskich i możliwość odtwarzania w danym regionie wymagają osobnego sprawdzenia.
+
