@@ -1270,3 +1270,49 @@ Porównaj opis prawa do zgody na stronie RPP z przepisami ustawy. Ustal, kiedy p
 Przygotuj wewnętrzny formularz zgłoszenia zdarzenia niedoszłego. Uwzględnij opis faktów, zabezpieczenie pacjenta, odpowiedzialność, analizę przyczyn i sprawdzenie skuteczności działań naprawczych. W pracy charytatywnej stosuj te same zasady ochrony godności i bezpieczeństwa jak w innych formach opieki. Bezpłatność nie stanowi uzasadnienia obniżenia jakości.
 
 Materiały instytucjonalne służą orientacji i nauce metod. Nie są równoważne niezależnym badaniom klinicznym ani kompletnemu komentarzowi prawnemu. Licencje, aktualność aktów prawnych i dostępność pełnych dokumentów wymagają oddzielnej kontroli.
+
+
+## Bibliografia rozszerzona — kwerenda III: PubMed, NIH i piśmiennictwo akademickie
+
+Data wyszukiwania: 1 grudnia 2026 r. Zweryfikowano metadane poniższych rekordów w publicznych wynikach PubMed i NCCIH. Ocena pełnych tekstów pozostaje zadaniem seminarium.
+
+### Piśmiennictwo w stylu Vancouver
+
+1. Engel GL. The need for a new medical model: a challenge for biomedicine. Science. 1977;196(4286):129–136. doi:10.1126/science.847460. [PubMed](https://pubmed.ncbi.nlm.nih.gov/847460/).
+2. Sackett DL, Rosenberg WM, Gray JA, Haynes RB, Richardson WS. Evidence based medicine: what it is and what it isn't. BMJ. 1996;312(7023):71–72. doi:10.1136/bmj.312.7023.71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/8555924/).
+3. Sackett DL. Evidence-based medicine. Semin Perinatol. 1997;21(1):3–5. doi:10.1016/S0146-0005(97)80013-4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/9190027/).
+4. Bhandari M, Giannoudis PV. Evidence-based medicine: what it is and what it is not. Injury. 2006;37(4):302–306. doi:10.1016/j.injury.2006.01.034. [PubMed](https://pubmed.ncbi.nlm.nih.gov/16487527/).
+5. Elwyn G, Frosch D, Thomson R, et al. Shared decision making: a model for clinical practice. J Gen Intern Med. 2012;27(10):1361–1367. doi:10.1007/s11606-012-2077-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/22618581/).
+6. Elwyn G, Durand MA, Song J, et al. A three-talk model for shared decision making: multistage consultation process. BMJ. 2017;359:j4891. doi:10.1136/bmj.j4891. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29109079/).
+7. Lugg W. The biopsychosocial model - history, controversy and Engel. Australas Psychiatry. 2022;30(1):55–59. doi:10.1177/10398562211037333. [PubMed](https://pubmed.ncbi.nlm.nih.gov/34748708/).
+8. Elwyn G, Gulbrandsen P, Leavitt H, et al. Shared Decision-Making. A Primer for Clinicians. J Gen Intern Med. 2025;40(16):3889–3899. doi:10.1007/s11606-025-09707-z. [PubMed](https://pubmed.ncbi.nlm.nih.gov/41055684/).
+9. National Center for Complementary and Integrative Health. [Safe Use of Complementary Health Products and Practices](https://www.nccih.nih.gov/health/safety).
+
+### Materiały uzupełniające do krytycznej lektury
+
+- [Krytyka konceptualnego modelu EBM](https://pubmed.ncbi.nlm.nih.gov/21087367/) — analiza spójności założeń modelu, a nie badanie skuteczności konkretnej terapii.
+- [Can Evidence-Based Medicine and Personalized Medicine Coexist?](https://pubmed.ncbi.nlm.nih.gov/33347141/) — relacje między dowodami populacyjnymi i indywidualizacją.
+- [Dokumentacja wspólnych decyzji w diagnostyce otępienia](https://pubmed.ncbi.nlm.nih.gov/39303506/) — przykład retrospektywnego badania dokumentacji, nie dowód przyczynowy skuteczności modelu komunikacji.
+
+### Seminarium H — nauka a filozofia człowieka
+
+Porównaj pracę Engela z późniejszym opracowaniem Lugga. Zidentyfikuj różnicę między ramą pojęciową a testowalnym modelem przyczynowym. Przygotuj schemat zależności między ograniczeniem ruchowym, bólem, snem i warunkami pracy. Dla każdej strzałki zaproponuj sposób empirycznego sprawdzenia hipotezy. Nie traktuj samej obecności czynników psychospołecznych jako dowodu psychogennej etiologii choroby.
+
+### Seminarium I — wspólna decyzja kliniczna
+
+Porównaj modele Elwyna z lat 2012 i 2017 oraz opracowanie z 2025 r. W symulacji rozmowy o dwóch uzasadnionych możliwościach postępowania ustal cel pacjenta, przedstaw alternatywy w porównywalny sposób i sprawdź zrozumienie. Dokumentuj zarówno wybór, jak i potrzebę dalszych informacji.
+
+### Seminarium J — bezpieczeństwo preparatów komplementarnych
+
+Korzystając z NCCIH, opracuj kartę identyfikacji preparatu obejmującą skład, dawkę deklarowaną przez producenta, jednoczesne leki, możliwe interakcje i potrzebę konsultacji. Uwzględnij ryzyko zanieczyszczenia produktu. Amerykańskie regulacje suplementów nie są automatycznie tożsame z polskimi i unijnymi.
+
+### Macierz zastosowania literatury
+
+| Źródła | Podrozdziały | Charakter dowodu |
+|---|---|---|
+| Engel, Lugg | 1.3.7–1.3.9 | Model teoretyczny i przegląd historyczny |
+| Sackett, Bhandari | 1.3.17–1.3.20 | Metodologia i koncepcja praktyki |
+| Elwyn i wsp. | 1.3.21, 1.3.24, 1.3.30 | Modele komunikacji klinicznej |
+| NCCIH | 1.3.27–1.3.28 | Informacja instytucjonalna o bezpieczeństwie |
+
+Włączenie publikacji do PubMed nie stanowi gwarancji poprawności jej wniosków. Należy odróżniać artykuł redakcyjny, przegląd, badanie empiryczne i materiał informacyjny. W niniejszej kwerendzie nie kopiowano pełnych tekstów ani ilustracji; status licencji pozostaje do sprawdzenia.
