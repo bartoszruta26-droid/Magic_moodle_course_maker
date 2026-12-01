@@ -5892,3 +5892,13 @@ Odczytaj rozszerzoną lekcję. Wyszukaj i sprawdź konkretne publiczne materiał
 Sprawdź poprawność merytoryczną, cytowania, odnośniki, powtórzenia, kompletność, numerację, dostępność i zgodność z programem. Zmierz objętość i liczebność elementów. Udokumentuj braki oraz odstępstwa. Dopiero po kontroli zaktualizuj status w course.md i opublikuj zweryfikowaną wersję w main. Wersje robocze przechowuj na gałęzi roboczej, jeśli dostępne operacje GitHub na to pozwalają. Nie oznaczaj niepełnej lekcji jako ukończonej. Następny podrozdział rozpocznij po zakończeniu kontroli poprzedniego.
 
 Zachowaj dotychczasowe opracowania przekrojowe oraz korektę tomu VII dotyczącą kapłaństwa z Bożego nadania w porządku autorskiego kodeksu; oficjalne dokumenty katolickie przedstawiaj zgodnie z ich treścią.
+
+
+### Standard graficzny rozdziałów
+
+- Stosować 3–10 merytorycznych diagramów na lekcję, odpowiednio do złożoności tematu, w tym kolorowe SVG oraz Mermaid.
+- Grafiki SVG zapisywać w katalogu `assets/` z prefiksem numeru lekcji i osadzać względnymi odsyłaczami Markdown przy omawianym zagadnieniu.
+- Stosować podpisy, opisy alternatywne, czytelne etykiety, spójne kolory i tekstowe odpowiedniki macierzy.
+- Wykorzystywać cykle, drzewa decyzji, mapy pojęć, osie czasu i infografiki porównawcze; unikać dekoracji bez wartości dydaktycznej.
+- Przy eksporcie do Moodle przenosić zasoby wraz z lekcją, sprawdzać renderowanie i przygotować PNG jako alternatywę, jeśli SVG lub Mermaid nie są obsługiwane.
+- Uzupełniać wcześniej opracowane lekcje podczas kolejnych audytów. Symboliczne poziomy nie są mapą anatomii ani narzędziem diagnostycznym.
