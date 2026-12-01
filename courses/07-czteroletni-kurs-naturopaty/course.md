@@ -180,7 +180,7 @@
 - **1.1.** Historia medycyny i naturopatii — [opracowano](1_1_historia_medycyny_i_naturopatii.md)
 - **1.2.** Filozofia medycyny naturalnej — [opracowano](1_2_filozofia_medycyny_naturalnej.md)
 - **1.3.** Filozofia medycyny konwencjonalnej — [opracowano](1_3_filozofia_medycyny_konwencjonalnej.md)
-- **1.4.** Filozofia medycyny komplementarnej — do opracowania
+- **1.4.** Filozofia medycyny komplementarnej — [opracowano](1_4_filozofia_medycyny_komplementarnej.md)
 - **1.5.** Filozofia medycyny tradycyjnej — do opracowania
 - **1.6.** Filozofia medycyny integracyjnej — do opracowania
 - **1.7.** Medycyna oparta na dowodach naukowych — do opracowania
@@ -206,4 +206,4 @@
 4. Po dwóch przebiegach zweryfikować kompletność i aktualizować odnośnik w tym spisie. Następny przebieg godzinowy podejmuje kolejny nieopracowany rozdział. Utrzymać schemat nazw `x_y_nazwarozdzialu.md` bez polskich znaków.
 5. W rozdziałach zdrowotnych wyraźnie odróżniać procedury wymagające uprawnień, metodę komplementarną, twierdzenie historyczne i ustalone wskazanie medyczne.
 
-**Stan na 2026-12-01:** 1.1–1.2 zachowane; 1.3 opracowano merytorycznie i uzupełniono o źródła w drugim przebiegu. Następny temat: 1.4. Filozofia medycyny komplementarnej.
+**Stan na 2026-12-01:** 1.1–1.2 zachowane; 1.3 opracowano merytorycznie i uzupełniono o źródła w drugim przebiegu. Rozdział 1.4 opracowany w dwóch przebiegach. Następny temat: 1.5. Filozofia medycyny tradycyjnej.
