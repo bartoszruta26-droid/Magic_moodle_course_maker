@@ -261,6 +261,90 @@ Dawne zabiegi mogły łączyć działanie materialne z modlitwą, zwyczajem rodz
 Uczestnik porównuje trzy opisy tego samego zwyczaju: źródło etnograficzne, współczesny artykuł popularny i opracowanie medyczne. Oznacza twierdzenia historyczne, interpretacje symboliczne i hipotezy kliniczne. Zaznacza, których praktyk nie należy odtwarzać ze względów bezpieczeństwa. Ocena dotyczy argumentacji, a nie deklarowanego światopoglądu.
 
 
+
+## 1.5.31. Unani i dziedzictwo arabsko-perskiej medycyny
+
+Medycyna Unani czerpie z tradycji greckiej, arabskiej, perskiej i późniejszych ośrodków Azji Południowej. Jej terminologia obejmuje koncepcje temperamentu, jakości i równowagi, które mają historyczne znaczenie w organizacji wiedzy. Nie należy utożsamiać klasycznego temperamentu z rozpoznaniem endokrynologicznym ani równowagi humorów z wynikami badań laboratoryjnych.
+
+### Obieg tekstów i przekład
+
+W rozwoju Unani ważną rolę odgrywały tłumaczenia, komentarze i nauczanie instytucjonalne. Wiedza była przekształcana w kolejnych środowiskach, dlatego rekonstruowanie jednej „pierwotnej” formy może być nieuprawnione. Student analizuje drogi transmisji i krytykuje uproszczone narracje o bezpośrednim przeniesieniu wiedzy z antyku do współczesności.
+
+### Zastosowanie współczesne
+
+Ocenę produktów i procedur należy prowadzić według składu, sposobu użycia, wskazania i ryzyka. Dawny opis klasyfikacji pacjenta nie stanowi uzasadnienia samodzielnej zmiany leczenia. Praktyka może mieć znaczenie tożsamościowe i wspólnotowe niezależnie od skuteczności przypisywanej jej metodzie.
+
+## 1.5.32. Medycyna tybetańska i systemy himalajskie
+
+Tradycyjne praktyki Tybetu i regionu Himalajów rozwijały się w powiązaniu z piśmiennictwem medycznym, środowiskiem naturalnym i lokalnymi systemami religijnymi. Ich opisy wykorzystują własną terminologię dotyczącą organizmu, środowiska i równowagi. Interpretacja naukowa wymaga odróżnienia pojęć historycznych od mierzalnych procesów biologicznych.
+
+Wysokość nad poziomem morza, warunki klimatyczne i zasoby roślinne wpływały na dostępność praktyk. Nie oznacza to, że każda metoda powstała w takich warunkach ma potwierdzone działanie adaptacyjne. Produkty wieloskładnikowe i mineralne wymagają oceny zanieczyszczeń, toksyczności i interakcji. Związek praktyki z tradycją duchową nie usprawiedliwia przymusu wobec osoby korzystającej z opieki.
+
+## 1.5.33. Medycyny ludowe Afryki — różnorodność i odpowiedzialność badawcza
+
+Afryka obejmuje wiele odmiennych tradycji, języków i ekosystemów. Nie istnieje jeden system medycyny afrykańskiej. Badania etnobotaniczne i antropologiczne powinny wskazywać konkretną społeczność, region, czas i sposób pozyskania informacji. Uogólnienie na cały kontynent zaciera różnice i może prowadzić do błędnej identyfikacji materiału.
+
+### Prawa do wiedzy i zasobów
+
+Pozyskiwanie danych o roślinach i praktykach powinno uwzględniać zasady etycznej współpracy, odpowiednią zgodę i właściwe uregulowania dotyczące zasobów genetycznych oraz wiedzy tradycyjnej. Nie wolno przyjmować, że publikacja wiedzy w Internecie automatycznie oznacza zgodę na komercyjne wykorzystanie. Ocenę skuteczności należy oddzielać od ochrony praw społeczności.
+
+### Przykład dydaktyczny
+
+Student otrzymuje anonimowy opis lokalnego zastosowania rośliny. Powinien odnotować brak precyzyjnej identyfikacji gatunku i brak danych klinicznych. Nie proponuje podania preparatu. Zamiast tego projektuje etyczny plan badawczy obejmujący współpracę z lokalnymi ekspertami.
+
+## 1.5.34. Medycyny rdzennych społeczności obu Ameryk
+
+Praktyki rdzennych społeczności Ameryki Północnej i Południowej są zróżnicowane historycznie i regionalnie. Mogą obejmować zioła, zabiegi fizyczne, przekazy ustne i ceremonie o znaczeniu wspólnotowym. Nie powinno się łączyć ich w jedną abstrakcyjną tradycję ani przedstawiać wybranych obrzędów jako atrakcji terapeutycznej pozbawionej kontekstu.
+
+### Zgoda społeczności i unikanie zawłaszczenia
+
+Badania powinny respektować warunki współpracy ustalone z odpowiednią społecznością, prawo do ochrony niepublicznej wiedzy oraz miejscowe regulacje. Dokumentacja kliniczna pozostaje odrębną kwestią: jeżeli preparat jest stosowany równocześnie z lekami, należy omówić bezpieczeństwo bez oceniania wartości kultury pacjenta.
+
+### Konflikt wartości
+
+Jeżeli rodzina prosi o tradycyjny rytuał dla chorego, personel powinien uwzględnić wolę samego chorego, zasady bezpieczeństwa i możliwości organizacyjne. Rytuał może być prowadzony dobrowolnie, jeśli nie opóźnia pilnej pomocy ani nie narusza praw innych osób.
+
+## 1.5.35. Medycyna ludowa Azji Południowo-Wschodniej i Oceanii
+
+Praktyki z obszaru Azji Południowo-Wschodniej i Oceanii rozwijały się na przecięciu lokalnych tradycji, migracji i wymiany handlowej. Występują w nich różnorodne formy masażu, kąpieli, preparatów roślinnych oraz rytuałów. Kategoryzacja według współczesnych granic państwowych bywa uproszczeniem.
+
+W ocenie zabiegów manualnych szczególną uwagę należy zwrócić na zakres uprawnień, urazy, przeciwwskazania i realną wielkość efektu. Preparaty z nieznanych źródeł mogą różnić się składem od produktów opisanych w badaniach. Student powinien rozpoznawać granicę między dokumentacją praktyki a udzielaniem porady zdrowotnej.
+
+## 1.5.36. Tradycyjne praktyki religijne, duszpasterstwo i uzdrawianie
+
+Religijne praktyki wspierające osoby chore mogą obejmować modlitwę, śpiew, błogosławieństwo, obecność wspólnoty i uczynki miłosierdzia. Mają wymiar duchowy, relacyjny i kulturowy. Nie należy jednak bez dowodów przypisywać im bezpośredniego działania przeciwdrobnoustrojowego, przeciwnowotworowego lub zastępującego farmakoterapię.
+
+### Dobrowolność i wolność sumienia
+
+Praktyka duchowa może odbywać się z inicjatywy osoby lub za jej zgodą. Choroby nie należy interpretować jako kary za brak wiary, a odmowy modlitwy jako zaniedbania leczenia. Osoba niewierząca, należąca do innego wyznania albo pragnąca ciszy zachowuje równą godność i prawo do opieki.
+
+### Warsztat duszpastersko-opiekuńczy
+
+Uczestnik opracowuje rozmowę z osobą, która chce skorzystać z modlitwy podczas hospitalizacji. Określa sposób uzyskania zgody, uwzględnia harmonogram niezbędnych świadczeń medycznych i zapewnia prywatność. Wyjaśnia, że posługa duchowa i leczenie medyczne odpowiadają na różne potrzeby i mogą współistnieć bez rywalizacji.
+
+## 1.5.37. Zależność od środowiska, pór roku i zasobów
+
+Dostęp do roślin, wody, pożywienia oraz miejsca schronienia miał podstawowe znaczenie dla historycznych praktyk leczniczych. Opis sezonowych rytuałów może dokumentować organizację wspólnoty i rytm pracy. Nie wynika z niego automatycznie współczesna skuteczność terapeutyczna. Badacz powinien uwzględnić zmiany klimatu, użytkowania ziemi i dostępności gatunków.
+
+### Zrównoważone korzystanie z surowców
+
+Nadmierny zbiór dziko rosnących roślin może zagrażać populacjom i siedliskom. Kurs powinien promować identyfikację gatunków, ochronę przyrody, legalność pozyskania i odpowiedzialne łańcuchy dostaw. Uprawa surowca nie usuwa ryzyka błędnej identyfikacji, zanieczyszczeń i nieodpowiedniego przygotowania.
+
+## 1.5.38. Tradycyjne praktyki higieniczne a współczesne standardy
+
+Część historycznych praktyk związanych z myciem, odpoczynkiem i organizacją wspólnoty można analizować w odniesieniu do współczesnych zasad higieny. Nie należy jednak zakładać, że historyczna skuteczność zapobiegania zakażeniom została wykazana tylko dlatego, że praktyka była powszechna. Z drugiej strony działania higieniczne mają wartość niezależnie od ich dawnego uzasadnienia symbolicznego.
+
+| Zagadnienie | Współczesne kryterium oceny |
+|---|---|
+| Higiena rąk | Redukcja transmisji czynników zakaźnych |
+| Czystość wody | Jakość mikrobiologiczna i chemiczna |
+| Przechowywanie żywności | Ryzyko wzrostu drobnoustrojów |
+| Kąpiele cieplne | Ryzyko oparzenia, odwodnienia i przeciwwskazania |
+| Praktyki kontaktowe | Zgoda, stan skóry i ryzyko zakażeń |
+
+W ćwiczeniu dydaktycznym student rekonstruuje historyczny opis kąpieli i wskazuje elementy możliwe do oceny współczesnymi metodami, a także te, które pozostają twierdzeniami symbolicznymi.
+
+
 ## Materiały zewnętrzne
 
 | Sekcje | Źródło | Cel dydaktyczny |
