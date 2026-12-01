@@ -359,6 +359,18 @@ Uczestnik wybiera Jk 5,14–15, identyfikuje adresatów, czasowniki i podmioty c
 7. [RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 8. [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/)
 
+### Literatura uzupełniająca
+
+9. Papieska Komisja Biblijna. Interpretacja Biblii w Kościele. 1993.
+10. Benedykt XVI. Verbum Domini. 2010.
+11. Papieska Komisja Biblijna. Natchnienie i prawda Pisma Świętego. 2014.
+12. Raymond Edward Brown. An Introduction to the New Testament. New York: Doubleday; 1997.
+13. John Joseph Collins. Introduction to the Hebrew Bible. 3rd ed. Fortress Press; 2018.
+14. Bruce Manning Metzger, Bart Denton Ehrman. The Text of the New Testament: Its Transmission, Corruption, and Restoration. 4th ed. Oxford University Press; 2005.
+15. Gordon Donald Fee, Douglas Stuart. How to Read the Bible for All Its Worth. 4th ed. Zondervan; 2014.
+
+Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych twierdzeń; nie oznaczają pełnej recenzji naukowej.
+
 ### Stan jakości
 
 - 31 zagadnień, 12 pytań, 3 diagramy i 8 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
