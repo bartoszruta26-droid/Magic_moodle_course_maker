@@ -8,11 +8,17 @@
 
 ### 1. Godność osoby
 
+**Rozwinięcie źródłowe i praktyczne:** Godność stanowi podstawę traktowania osoby niezależnie od jej wyniku egzaminu, sprawności lub statusu religijnego. W organizacji kursu przekłada się na zakaz poniżania, dostęp do informacji i możliwość zakwestionowania decyzji. Artykuł 30 Konstytucji RP odnosi się do przyrodzonej i niezbywalnej godności człowieka. Nie każda nieprzyjemna informacja zwrotna narusza godność; ocena musi jednak dotyczyć działania i być proporcjonalna.
+
+
 Gaudium et spes 26–27 oraz Dignitas infinita przedstawiają godność jako podstawę szacunku dla człowieka. Godność nie zależy od oceny, przynależności, zdrowia ani sprawności. W praktyce dydaktycznej oznacza zakaz poniżania i konieczność uwzględniania potrzeb uczestnika.
 
 **Ćwiczenie:** Przeanalizuj regulamin zajęć pod kątem języka stygmatyzującego.
 
 ### 2. Wolność sumienia
+
+**Rozwinięcie źródłowe i praktyczne:** Wolność sumienia obejmuje możliwość formowania przekonań oraz działania zgodnie z nimi w granicach właściwego prawa. Katecheta nie wymaga ujawniania prywatnych treści sumienia jako dowodu znajomości materiału. Zadanie o rachunku sumienia może polegać na analizie fikcyjnego przypadku. W ten sposób zachowuje się cel poznawczy bez ingerencji w intymność uczestnika.
+
 
 
 #### Materiał do analizy
@@ -28,11 +34,17 @@ Dignitatis humanae 2 rozróżnia wolność od przymusu i obowiązek poszukiwania
 
 ### 3. Prawa dziecka
 
+**Rozwinięcie źródłowe i praktyczne:** Konwencja o prawach dziecka łączy zasadę najlepszego interesu dziecka z prawem do wyrażania poglądów i wolnością myśli, sumienia i religii. Artykuł 14 uwzględnia rolę rodziców w kierowaniu dzieckiem zgodnie z jego rozwijającymi się zdolnościami. W sytuacji konfliktu nie wystarczy powołanie się na jeden przepis bez rozważenia wieku, bezpieczeństwa i właściwego prawa krajowego.
+
+
 Konwencja o prawach dziecka, art. 3, 12, 14 i 19, wskazuje na dobro dziecka, jego głos, wolność myśli i ochronę przed przemocą. Władza rodzicielska obejmuje kierowanie dzieckiem z uwzględnieniem rozwoju jego zdolności. Nie jest prawem do krzywdzenia.
 
 **Ćwiczenie:** Przygotuj dostosowaną do wieku informację o prawie zgłoszenia problemu.
 
 ### 4. Ochrona przed przemocą
+
+**Rozwinięcie źródłowe i praktyczne:** Procedura ochronna powinna być znana przed rozpoczęciem zajęć. W razie ujawnienia krzywdy prowadzący wysłuchuje, nie zadaje sugestywnych pytań i nie konfrontuje samodzielnie osoby zgłaszającej z domniemanym sprawcą. Dokumentuje niezbędne informacje i postępuje zgodnie z obowiązkami prawnymi. W przypadku bezpośredniego zagrożenia w Polsce właściwym numerem alarmowym jest 112.
+
 
 ![Ochrona: Pierwszeństwo ma bezpieczeństwo osoby.](assets/01_12_4_schemat.svg)
 
@@ -65,11 +77,17 @@ Sygnał krzywdzenia wymaga spokojnego wysłuchania i uruchomienia właściwych p
 
 ### 5. Granice kontaktu
 
+**Rozwinięcie źródłowe i praktyczne:** Granice kontaktu obejmują przestrzeń fizyczną, komunikację elektroniczną i relacje zależności. Spotkanie indywidualne powinno odbywać się zgodnie z procedurami organizatora, z zachowaniem prywatności i bezpieczeństwa. Prowadzący nie wykorzystuje zależności uczestnika do uzyskiwania korzyści osobistych. Wątpliwości dotyczące granic należy zgłaszać przed eskalacją problemu.
+
+
 Relacja edukacyjna jest asymetryczna. Prowadzący odpowiada za przejrzystość kontaktów, przestrzeganie zasad organizatora i unikanie wykorzystywania zależności. Prywatne wiadomości i spotkania z małoletnimi wymagają szczególnej ostrożności i zgodności z procedurami ochronnymi.
 
 **Ćwiczenie:** Opracuj zasady komunikacji grupowej i indywidualnej.
 
 ### 6. Dane osobowe
+
+**Rozwinięcie źródłowe i praktyczne:** Informacje ujawniające przekonania religijne należą do szczególnych kategorii danych w rozumieniu art. 9 RODO. Administrator musi ustalić właściwą podstawę przetwarzania oraz spełnić warunki dotyczące tej kategorii danych. Nie wystarczy ogólne stwierdzenie, że uczestnik zapisał się na kurs. Formularz powinien ograniczać zakres danych do celu, a dostęp do dokumentacji należy kontrolować.
+
 
 ![Dane: Dane zbiera się w niezbędnym zakresie.](assets/01_12_6_schemat.svg)
 
