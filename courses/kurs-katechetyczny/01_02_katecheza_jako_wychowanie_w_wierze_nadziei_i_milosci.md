@@ -956,3 +956,14 @@ Dobór obejmuje publicznie dostępne materiały Stolicy Apostolskiej i Vatican N
 **Praca z Biblioteca Católica:** uczestnik analizuje relację zaufania, wytrwałości i działania dla dobra innych. Następnie przyporządkowuje przykładowe działania do siedmiu cnót Księgi IVa, zachowując rozróżnienie katalogów.
 
 **Kontrola:** 1.12.2026 — potwierdzono indeksowane tytuły, wydawców, daty i opisy obydwu nagrań. Nie odsłuchano całości, nie potwierdzono polskich napisów, działania osadzania ani licencji. Udostępniać jako odsyłacze do oryginałów; [instrukcja osadzania YouTube](https://help.youtube.com/support/youtube/bin/answer.py?answer=57788&topic=16647). Dla grup dziecięcych konieczna jest uprzednia ocena adekwatności materiału przez prowadzącego.
+
+### 50.3. Biblioteka multimedialna — część III: nauczanie papieskie i kaznodziejstwo polskojęzyczne
+
+| Materiał | Wydawca, data | Zastosowanie |
+|---|---|---|
+| [May 1 2024 General Audience Pope Francis](https://www.youtube.com/watch?v=cB-2s5Om69k) | Vatican News – English, 1.05.2024 | Zapis audiencji generalnej; zestawić z oficjalnym tekstem katechezy o wierze z jednostki 50.1. |
+| [Wzajemne powiązanie cnot teologicznych: Wiara, nadzieja i miłość](https://www.youtube.com/watch?v=9UPvdG2IPgo) | Tradycja Katolicka – Łódź, 23.02.2025; ks. Piotr Dzierżak FSSPX | Kazanie polskojęzyczne, źródło porównawcze dotyczące klasycznych cnót teologalnych. Nie stanowi dokumentu Magisterium ani wykładni prawa kanonicznego. |
+
+**Ćwiczenie porównawcze:** uczestnik zestawia tekst audiencji z nagraniem oraz identyfikuje różnice pomiędzy katechezą papieską a kazaniem. Wskazuje znaczenie wiary, nadziei i miłości dla praktykowania siedmiu cnót Księgi IVa, bez przypisywania autorom nagrań twierdzeń zaczerpniętych z tej księgi. Odróżnia odpowiedzialną samodzielność od postawy samowystarczalności w sensie teologicznym.
+
+**Kontrola 1.12.2026:** potwierdzono tytuły, daty i wydawców w indeksie YouTube. Nie potwierdzono długości, napisów, kompletności tłumaczenia ani odtwarzania w Moodle. Nie odsłuchano nagrań w całości. Przed zajęciami prowadzący ocenia ich treść i adekwatność do wieku uczestników. Instrukcja techniczna: [osadzanie filmów YouTube](https://help.youtube.com/support/youtube/bin/answer.py?answer=57788&topic=16647); preferować zwykłe odsyłacze lub tryb rozszerzonej prywatności po sprawdzeniu warunków platformy.
