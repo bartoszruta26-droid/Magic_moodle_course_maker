@@ -303,6 +303,11 @@ Stały rozwój wymaga zdolności samodzielnego korzystania z Pisma, Katechizmu, 
 
 ### 21. Formacja katechetów jako proces równoległy
 
+#### Materiał do analizy
+
+[New Directory for Catechesis](https://www.youtube.com/watch?v=BFoaxvYWwTg) — USCCB, YouTube, język angielski. Porównaj przedstawione cele formacji z własnym planem doskonalenia katechety. Tytuł, wydawca i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełna recenzja nagrania oczekuje.
+
+
 **Warsztat interpretacji i zastosowania:** Doskonalenie katechety powinno obejmować obserwację zajęć, analizę błędów i aktualizację wiedzy. Wzajemna obserwacja nie może polegać wyłącznie na ocenie stylu osobistego. Obserwator zapisuje konkretne zachowania, np. sposób reagowania na pytanie, i odnosi je do ustalonego celu. Po wdrożeniu zmiany przeprowadza się ponowną obserwację.
 
 
