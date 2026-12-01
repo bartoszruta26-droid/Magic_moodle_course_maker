@@ -409,6 +409,79 @@ Macierz Księgi IVa łączy cnoty z darami i charyzmatami. Nie należy utożsami
 
 Ćwiczenia służą rozwijaniu umiejętności i postaw; ich wykonanie nie potwierdza posiadania nadprzyrodzonego daru. Charyzmat uzdrawiania nie zastępuje leczenia, a proroctwo nie stanowi podstawy gwarantowania przyszłych zdarzeń. W rozeznawaniu charyzmatów istotne są dobro wspólne, odpowiedzialność i kryteria wskazane w 1 Kor 12–14 oraz KKK 799–801.
 
+### 44.1. Pełna macierz siedmiu poziomów symbolicznych
+
+Kan. 82 Księgi IVa zestawia przedmioty rzeczowe i kultowe z cnotami, darami, charyzmatami oraz odniesieniami sakramentalnymi. Poniżej zachowano kolejność cnót od Pobożności do Nadziei, czyli od korzenia do korony, odwrotnie do kierunku tabeli źródłowej.
+
+| Poziom | Cnota | Sakrament | Przedmiot rzeczowy | Przedmiot kultowy | Dar | Charyzmat |
+|---|---|---|---|---|---|---|
+| Muladhara — korzeniowa | Pobożność | Małżeństwo | Ziemia | Szkaplerz | Cierpliwość | Służenie |
+| Svadhisthana — sakralna | Umiarkowanie | Kapłaństwo | Świeca i ogień | Różaniec | Dociekliwość | Kreatywna inspiracja |
+| Manipura — splot słoneczny | Męstwo | Namaszczenie chorych | Olej | Kadzielnica | Moc | Czyny mocy |
+| Anahata — serca | Sprawiedliwość | Pokuta | Popiół | Krucyfiks | Miłosierdzie | Uzdrawianie |
+| Vishuddha — gardłowa | Skrupulatność | Eucharystia | Chleb | Gong | Rada | Języki |
+| Ajna — trzecie oko | Roztropność | Bierzmowanie | Sól | Obraz | Rozum | Rozróżnianie duchów |
+| Sahasrara — koronna | Nadzieja | Chrzest | Woda | Ręcznik | Mądrość | Proroctwo |
+
+Zgodnie z kan. 82 § 3–4 i 83 poziomy te stanowią język symboliczny, nie mapę anatomiczną ani hierarchię wartości ludzi. Nie służą diagnozowaniu chorób. Odniesienia sakramentalne są analogiami katechetycznymi, a przedmioty nie zastępują sakramentów.
+
+### 44.2. Ziemia i pobożność — wychowanie do zakorzenienia
+
+Kan. 52 łączy ziemię z pracą, trwałością i odpowiedzialnością za stworzenie. Rdz 2,15 pozwala rozważać zadanie pielęgnowania powierzonego świata. W odniesieniu do małżeństwa ziemia przypomina o potrzebie budowania trwałych więzi, nie zaś o prawie do rozporządzania drugą osobą. Cierpliwość można ćwiczyć poprzez pielęgnację rośliny, obserwację jej wzrostu i regularną troskę. Służenie obejmuje także pomoc osobie, która nie może samodzielnie wykonywać obowiązków. Szkaplerz pozostaje znakiem religijnym, którego znaczenie omawia się w kontekście właściwej tradycji.
+
+### 44.3. Światło i umiarkowanie — wychowanie do powołania
+
+Kan. 51 wiąże świecę i ogień ze światłem Chrystusa, świadectwem oraz powołaniem. Mt 5,14–16 pozwala rozważyć widzialność dobrych uczynków bez sprowadzania ich do autopromocji. Kapłaństwo omawia się tutaj jako odniesienie do służby i powołania; szczegółowe rozróżnienia teologiczne i kanoniczne należą do tomu VII. Dociekliwość wspiera zadawanie pytań, kreatywna inspiracja — szukanie odpowiedzialnych rozwiązań. Różaniec może stanowić punkt wyjścia do rozmowy o rytmie modlitwy i kontemplacji. Przy zajęciach z dziećmi stosuje się świecę elektryczną lub ilustrację, gdy nadzór nad płomieniem nie jest możliwy.
+
+### 44.4. Olej i męstwo — wychowanie do troski o chorego
+
+Kan. 50 przedstawia olej jako znak umocnienia. Przypowieść o miłosiernym Samarytaninie (Łk 10,25–37) ukazuje konkretne działanie na rzecz osoby potrzebującej. Męstwo nie oznacza odrzucenia pomocy ani znoszenia bólu bez leczenia. Moc i czyny mocy omawia się w kontekście wiary oraz odpowiedzialnej służby. Kadzielnica jest przedmiotem kultowym; w zajęciach można wykorzystać jej fotografię, zwłaszcza gdy uczestnicy mają nadwrażliwość na dym. Domowe użycie oleju nie zastępuje sakramentu namaszczenia chorych, a dotyk wymaga zgody.
+
+### 44.5. Popiół i sprawiedliwość — wychowanie do przemiany
+
+Kan. 49 wiąże popiół z przemijaniem i nawróceniem. Mk 1,15 kieruje uwagę na przemianę życia. W praktyce formacyjnej sprawiedliwość wymaga ustalenia szkody i odpowiedzialności, miłosierdzie zaś otwiera drogę naprawy. Krucyfiks pozwala rozważać ofiarę i miłość Chrystusa bez nakładania na pokrzywdzonego obowiązku tolerowania przemocy. Uzdrawianie nie oznacza gwarancji poprawy zdrowia ani zastąpienia terapii. Popiół można omawiać bez kontaktu z ciałem; znak nie zastępuje spowiedzi.
+
+### 44.6. Chleb i skrupulatność — wychowanie do wdzięczności
+
+Kan. 48 wskazuje na codzienny pokarm, pracę i dzielenie się. Modlitwa o chleb powszedni (Mt 6,11) pozwala połączyć osobiste potrzeby z solidarnością. Skrupulatność wyraża się przez uczciwość w gospodarowaniu żywnością i prawdziwe uznanie wkładu osób pracujących. Dar Rady można omawiać w związku z odpowiedzialnym doradzaniem, a charyzmat Języków w świetle 1 Kor 14, gdzie istotne jest budowanie wspólnoty. Gong może sygnalizować rozpoczęcie refleksji, z uwzględnieniem wrażliwości słuchowej. Zwykły chleb i jego błogosławieństwo nie są konsekracją eucharystyczną.
+
+### 44.7. Sól i roztropność — wychowanie do rozeznania
+
+Kan. 47 odwołuje się do Mt 5,13. Sól przypomina o zachowywaniu dobra; nie stanowi środka gwarantującego ochronę przed nieszczęściem. Rozum wspiera rozpoznawanie znaczenia i konsekwencji decyzji. Rozróżnianie duchów wymaga ostrożności i nie uzasadnia przypisywania osobom złych intencji na podstawie wyglądu lub choroby. Obraz może wspierać interpretację tekstu biblijnego: uczestnik odróżnia elementy widoczne od własnych skojarzeń. Bierzmowanie pozostaje odniesieniem do umocnienia i odpowiedzialności za świadectwo.
+
+### 44.8. Woda i nadzieja — wychowanie do odnowy
+
+Kan. 46 wiąże wodę z życiem i chrztem. Rz 6,3–4 pozwala omawiać nowe życie w Chrystusie. Ręcznik przypomina o trosce i służbie, co można zestawić z J 13,1–15. Mądrość wspiera rozpoznawanie celów życia, a proroctwo należy omawiać w kontekście biblijnym i rozeznawania, bez gwarantowania przewidywań. Woda używana podczas zajęć powinna być bezpieczna, a symboliczne gesty nie są ponownym chrztem.
+
+### 44.9. Warsztat siedmiu znaków
+
+Na podstawie kan. 44–45 i 87–88 proponuje się zajęcia trwające 90 minut. Jest to warsztat katechetyczny, nie obrzęd udzielania sakramentów.
+
+| Czas | Zadanie | Materiał |
+|---|---|---|
+| 10 min | Wprowadzenie do pojęcia znaku | Macierz siedmiu cnót |
+| 35 min | Siedem stacji po pięć minut | Przedmioty lub ilustracje |
+| 15 min | Interpretacja fragmentów biblijnych | Teksty źródłowe |
+| 20 min | Projekt uczynku służby | Arkusz pracy |
+| 10 min | Podsumowanie i dobrowolna refleksja | Pytania kontrolne |
+
+Każda stacja zawiera nazwę cnoty, wyjaśnienie znaku, pytanie o dobro osoby i propozycję działania. Uczestnicy mogą korzystać z ilustracji zamiast przedmiotów. Nie wymaga się spożywania substancji, dotyku, kontaktu z ogniem ani ujawniania osobistych doświadczeń.
+
+### 44.10. Stopniowanie formacji według wieku
+
+Kan. 85–86 wskazują orientacyjne etapy i rytm formacji. Wychowawca dostosowuje zadania do możliwości, a nie wyłącznie do wieku metrykalnego.
+
+| Etap | Metoda | Przykładowy efekt |
+|---|---|---|
+| Do 7 lat | Opowieść, obraz, bezpieczny gest | Rozpoznanie symbolu i prostego uczynku |
+| 7–10 lat | Dopasowywanie znaków i cnót | Wyjaśnienie przykładu dobra |
+| 10–14 lat | Analiza tekstu i sytuacji | Rozróżnienie cnoty i pozoru |
+| 14–18 lat | Dyskusja, projekt społeczny | Uzasadnienie odpowiedzialnej decyzji |
+| Dorośli | Studium źródeł i samodzielna refleksja | Plan praktyki uwzględniający obowiązki |
+
+Codzienna praktyka, cotygodniowe studium, comiesięczne skupienie i coroczne podsumowanie tworzą proponowany rytm. Nie stosuje się rankingu świętości ani obowiązku dokumentowania prywatnych modlitw.
+
+
 ## 45. Studium przypadku: tradycja a dobro osoby
 
 Rodzina pielęgnuje zwyczaj wspólnej modlitwy i pracy w ogrodzie. Jeden z domowników z powodu choroby potrzebuje zmiany rytmu zajęć. Grupa rozpoznaje wartość tradycji, stan zdrowia, dostępne formy uczestnictwa oraz potrzebę odpoczynku. Pobożność nie wymaga ignorowania ograniczeń zdrowotnych. Roztropność pozwala dostosować praktykę, sprawiedliwość rozdzielić obowiązki, a miłość zachować więź bez przymusu.
@@ -426,4 +499,4 @@ Uczestnik powołuje się na przepis religijny, aby uzasadnić decyzję dotycząc
 - Jan Paweł II, Laborem exercens, 6 i 19.
 - Mt 22,34–40; 1 Kor 12–14.
 
-Rozwinięto relacje prawa, godności, Rodu, pracy, darów i charyzmatów z siedmioma cnotami. Pozostaje pogłębienie przygotowania sakramentalnego, egzegezy i metodyki, weryfikacja odsyłaczy oraz multimedia.
+Rozwinięto relacje prawa, godności, Rodu, pracy, darów i charyzmatów z siedmioma cnotami. Rozwinięto również pełną macierz kan. 82, siedem znaków i metodykę według wieku. Pozostaje pogłębienie trzech obrządków, egzegezy, weryfikacja odsyłaczy oraz multimedia.
