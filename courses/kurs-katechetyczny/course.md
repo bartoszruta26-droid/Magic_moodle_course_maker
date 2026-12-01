@@ -8,7 +8,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 ## Moduł 1. Wprowadzenie i fundamenty
 
-### 1.1. Istota katechezy i jej miejsce w życiu człowieka
+### Rozdział 1. Istota katechezy i jej miejsce w życiu człowieka
 - Plik: `01_00_istota_katechezy_i_jej_miejsce_w_zyciu_czlowieka.md`
 - Status: opracowanie przekrojowe; podrozdziały wymagają odtworzenia programu i osobnej oceny.
 - Istota, cele i adresaci katechezy
@@ -16,19 +16,67 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Formacja rodzinna, społeczna i osobowa
 - Metody, etyka, warsztaty i ocena efektów
 
-### 1.2. Źródła wiary i hierarchia autorytetów
+#### 1.1. Definicja katechezy w teologii katolickiej
+- Plik: `01_01_definicja_katechezy_w_teologii_katolickiej.md`
+- Status: do opracowania
+
+#### 1.2. Katecheza jako wychowanie w wierze, nadziei i miłości
+- Plik: `01_02_katecheza_jako_wychowanie_w_wierze_nadziei_i_milosci.md`
+- Status: do opracowania
+
+#### 1.3. Rozróżnienie katechezy, ewangelizacji, przepowiadania, mistagogii i kierownictwa duchowego
+- Plik: `01_03_rozroznienie_katechezy_ewangelizacji_przepowiadania_mistagogii_i_kierownictwa_duchowego.md`
+- Status: do opracowania
+
+#### 1.4. Chrystocentryzm katechezy w świetle Catechesi tradendae Jana Pawła II
+- Plik: `01_04_chrystocentryzm_katechezy_w_swietle_catechesi_tradendae_jana_pawla_ii.md`
+- Status: do opracowania
+
+#### 1.5. Cele poznawcze, moralne, duchowe, społeczne i praktyczne katechezy
+- Plik: `01_05_cele_poznawcze_moralne_duchowe_spoleczne_i_praktyczne_katechezy.md`
+- Status: do opracowania
+
+#### 1.6. Katecheza dzieci, młodzieży, dorosłych, seniorów i rodzin wielopokoleniowych
+- Plik: `01_06_katecheza_dzieci_mlodziezy_doroslych_seniorow_i_rodzin_wielopokoleniowych.md`
+- Status: do opracowania
+
+#### 1.7. Katecheza osób wcześniej ochrzczonych, nieochrzczonych, poszukujących i powracających do praktyk religijnych
+- Plik: `01_07_katecheza_osob_wczesniej_ochrzczonych_nieochrzczonych_poszukujacych_i_powracajacych_do_praktyk_religijnych.md`
+- Status: do opracowania
+
+#### 1.8. Znaczenie rozumu, sumienia, doświadczenia życiowego i wolności religijnej
+- Plik: `01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md`
+- Status: do opracowania
+
+#### 1.9. Katecheza jako proces, a nie jednorazowe zaliczenie wiadomości
+- Plik: `01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md`
+- Status: do opracowania
+
+#### 1.10. Kompetencje katechety: wiedza, odpowiedzialność, wiarygodność i świadectwo życia
+- Plik: `01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md`
+- Status: do opracowania
+
+#### 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
+- Plik: `01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md`
+- Status: do opracowania
+
+#### 1.12. Ochrona godności i wolności uczestnika katechezy
+- Plik: `01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md`
+- Status: do opracowania
+
+### Rozdział 2. Źródła wiary i hierarchia autorytetów
 - Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`
 - Status: opracowanie przekrojowe; podrozdziały wymagają odtworzenia programu i osobnej oceny.
 
-### 1.3. Nauka o Bogu i Trójcy Świętej
+### Rozdział 3. Nauka o Bogu i Trójcy Świętej
 - Plik: `03_00_nauka_o_bogu_i_trojcy_swietej.md`
 - Status: opracowanie przekrojowe; podrozdziały wymagają odtworzenia programu i osobnej oceny.
 
-### 1.4. Chrystologia i historia zbawienia
+### Rozdział 4. Chrystologia i historia zbawienia
 - Plik: `04_00_chrystologia_i_historia_zbawienia.md`
 - Status: opracowanie przekrojowe; podrozdziały wymagają odtworzenia programu i osobnej oceny.
 
-### 1.5. Eklezjologia — nauka o Kościele
+### Rozdział 5. Eklezjologia — nauka o Kościele
 - Plik: `05_00_eklezjologia_nauka_o_kosciele.md`
 - Status: opracowanie przekrojowe; podrozdziały wymagają odtworzenia programu i osobnej oceny.
 
