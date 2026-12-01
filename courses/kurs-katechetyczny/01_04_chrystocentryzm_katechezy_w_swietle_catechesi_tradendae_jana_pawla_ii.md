@@ -334,3 +334,76 @@ Wspólnota organizuje wydawanie żywności. Jeden z organizatorów proponuje pub
 Pytania kontrolne 13–18: Jak odróżnić obowiązek moralny od kompetencji prawnej? Jakie znaczenie ma sumienie w interpretacji norm? Dlaczego jedność rodziny nie oznacza podporządkowania sumienia? Jak stosować pomocniczość? Czym różni się solidarność od uzależniania pomocy od posłuszeństwa? Jak ocenić sprawiedliwość organizacji pracy?
 
 Źródła do końcowej konkordancji: KKK 1954–1960; Veritatis splendor 54–64; Familiaris consortio 17–21; Redemptor hominis 14; Laborem exercens 6, 12, 19; Sollicitudo rei socialis 38; Centesimus annus 48; Gaudium et spes 26; Evangelium vitae 57; Księgi Ia i V. W tym przebiegu nie sprawdzano ponownie pełnych tekstów dokumentów.
+
+## 19. Chrystocentryzm trzech obrządków Kościoła Domowego
+
+Księga IVa, kan. 18–29, opisuje trzy tradycje formacyjne. Ich zestawienie służy różnicowaniu metod nauczania przy zachowaniu wspólnego centrum chrystologicznego. Nie należy utożsamiać tych tradycji z kanonicznie ustanowionymi obrządkami katolickich Kościołów sui iuris.
+
+### 19.1. Droga Marii Magdaleny
+
+J 20,11–18 przedstawia spotkanie ze Zmartwychwstałym, rozpoznanie i posłanie do uczniów. Katecheza wykorzystująca tę perykopę rozwija zdolność słuchania, przeżywania żałoby i nadziei oraz odpowiedzialnego przekazywania świadectwa. Nie wymaga ujawniania osobistych doświadczeń uczestnika. Ćwiczenie polega na porównaniu tego, co bohaterka widzi, czego jeszcze nie rozumie i co przekazuje po spotkaniu. Pozwala odróżnić obserwację od interpretacji i świadectwo od nacisku emocjonalnego.
+
+### 19.2. Droga Pawłowa
+
+W 1 Kor 12,4–27 różnorodność darów jest podporządkowana dobru wspólnoty. Formacja misyjna nie polega na maksymalizowaniu liczby deklaracji religijnych, lecz na przygotowaniu do odpowiedzialnego świadectwa i służby. Uczestnicy identyfikują rzeczywistą potrzebę społeczną, określają dostępne kompetencje i przygotowują działanie z mierzalnym rezultatem. Weryfikacja obejmuje skutki dla odbiorcy, nie tylko intencje organizatora.
+
+### 19.3. Droga Tomaszowa
+
+J 20,24–29 stanowi punkt wyjścia do rozmowy o pytaniach, świadectwie i wierze. Nie należy sprowadzać Tomasza do karykatury człowieka pozbawionego wiary. W dydaktyce jego historia pozwala rozważyć różnicę między uzasadnionym pytaniem, świadectwem innych osób i osobistą odpowiedzią. Uczestnik przygotowuje zestaw pytań do tekstu, sprawdza odpowiedzi w źródłach i wskazuje zagadnienia, których nie potrafi rozstrzygnąć.
+
+| Droga | Dominująca metoda | Produkt uczenia się | Ryzyko wymagające kontroli |
+|---|---|---|---|
+| Marii Magdaleny | Kontemplacja i świadectwo | Komentarz do perykopy | Wymuszanie przeżyć |
+| Pawłowa | Projekt służby | Plan działania i ocena skutków | Aktywizm bez refleksji |
+| Tomaszowa | Studium i dyskusja | Uzasadniona odpowiedź źródłowa | Redukcja wiary do erudycji |
+
+![Trzy drogi formacji chrystocentrycznej](assets/01_04_trzy_drogi_formacji.svg)
+
+## 20. Siedem etapów aktu formacyjnego według Księgi XII
+
+Zastosowanie siedmiu stopni jednego aktu do projektowania katechezy jest interpretacją dydaktyczną. Nie oznacza ustanowienia nowych sakramentów ani utożsamienia etapów pedagogicznych z działaniem łaski.
+
+| Etap | Zastosowanie chrystocentryczne | Dowód wykonania zadania |
+|---|---|---|
+| Ordo | Ustalenie celu i odniesienia do nauczania Chrystusa | Cel zapisany w scenariuszu |
+| Dispositio | Przygotowanie źródeł i rozpoznanie potrzeb | Zestaw tekstów i pytań |
+| Completio | Przeprowadzenie ćwiczenia | Wykonany produkt |
+| Benedictio | Dziękczynienie i rozpoznanie dobra | Dobrowolna refleksja |
+| Sanctificatio | Rozważenie związku poznania z życiem duchowym | Plan osobistej praktyki |
+| Resurrectio | Korekta błędów i ponowne podjęcie zadania | Poprawiona wersja |
+| Caritas | Zastosowanie poznania w służbie | Ocena rzeczywistego dobra odbiorcy |
+
+### 20.1. Przykład: przypowieść o miłosiernym Samarytaninie
+
+W Ordo prowadzący ustala cel: rozpoznanie odpowiedzialności za osobę potrzebującą. W Dispositio grupa czyta Łk 10,25–37 i rozpoznaje kontekst pytania o bliźniego. W Completio uczestnicy opracowują bezpieczny sposób pomocy osobie napotkanej w przestrzeni publicznej. Benedictio obejmuje dobrowolne dziękczynienie za otrzymane dobro. Sanctificatio wiąże refleksję z osobistym postanowieniem, bez oceny stanu łaski. Resurrectio pozwala poprawić plan po informacji zwrotnej. Caritas oznacza wykonanie uzgodnionego, bezpiecznego działania, np. przekazanie informacji o dostępnej pomocy. W sytuacji nagłego zagrożenia życia należy wezwać odpowiednie służby, zamiast czekać na zakończenie cyklu formacyjnego.
+
+## 21. Spektrum cnót i wad w świetle nauczania Chrystusa
+
+Księga XCIX rozróżnia dobro, jego granice i wypaczenie. W tej lekcji akcent pada na interpretację perykop, a nie powtarzanie klasyfikacji z lekcji 1.2 i 1.3.
+
+| Dobro | Perykopa do analizy | Pytanie o granicę moralną |
+|---|---|---|
+| Duma rozumiana jako godność | Łk 18,9–14 | Kiedy uznanie własnej wartości przechodzi w pogardę? |
+| Stanowczość | J 18,19–23 | Jak sprzeciwić się krzywdzie bez odwetu? |
+| Odpoczynek | Mk 6,30–32 | Jak pogodzić regenerację z odpowiedzialnością? |
+| Gospodarność | Łk 14,28–30 | Kiedy oszczędność narusza uzasadnione potrzeby innych? |
+| Koneserstwo kulinarne | J 2,1–11 | Jak korzystać z dóbr bez marnotrawstwa? |
+| Troska o ciało i higienę | Mk 7,14–23 | Jak odróżnić higienę od moralnej oceny osoby? |
+| Podziw i współradość | Łk 15,25–32 | Jak przyjąć dobro drugiego bez umniejszania go? |
+
+Perykopy nie stanowią dosłownych definicji wymienionych kategorii. Są materiałem do dyskusji. Przykładowo przypowieść o faryzeuszu i celniku krytykuje samousprawiedliwienie i pogardę, a nie uznanie własnej godności. Oceniając czyn, należy oddzielić jego przedmiot, okoliczności, intencję, odpowiedzialność i potrzebę naprawy. Nie należy diagnozować wady moralnej na podstawie pojedynczej emocji ani utożsamiać objawów choroby z grzechem.
+
+## 22. Warsztat integracyjny trzech dróg
+
+Grupy otrzymują wspólny temat: pojednanie po niesprawiedliwym oskarżeniu. Pierwsza przygotowuje komentarz kontemplacyjny do Łk 23,34, druga projekt procedury naprawczej, trzecia analizę znaczenia przebaczenia i odpowiedzialności. Każda grupa wskazuje ograniczenia swojej metody. Przebaczenie nie oznacza obowiązku natychmiastowego odnowienia zaufania ani rezygnacji z ochrony prawnej.
+
+| Czas | Działanie |
+|---:|---|
+| 15 min | Wspólna analiza tematu i źródeł |
+| 25 min | Praca w trzech grupach |
+| 20 min | Prezentacja i porównanie rezultatów |
+| 15 min | Korekta i synteza |
+
+Pytania kontrolne 19–24: Jak zachować wspólny cel przy różnych metodach? Czym różni się świadectwo od nacisku? Jak ocenić projekt służby? Jak wykorzystać pytania uczestnika? Dlaczego siedem etapów formacyjnych nie jest instrukcją sakramentalną? Jak odróżnić godność od pychy w analizie konkretnego czynu?
+
+Źródła do ponownej konkordancji: Księga IVa kan. 18–29; Księga XII — siedem stopni jednego aktu; Księga XCIX kan. 782–789, 790–839; CT 5–9. W tym przebiegu zastosowano wcześniejsze ustalenia źródłowe; aktualnych wersji ksiąg nie pobierano ponownie.
