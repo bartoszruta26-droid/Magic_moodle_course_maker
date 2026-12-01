@@ -91,6 +91,30 @@ Opis funkcjonalny dotyczy rzeczywistych czynności: chodzenia, ubierania, komuni
 | Cel | Bezpieczne wyjście z domu |
 
 
+## 1.8.14. Wywiad i słuchanie aktywne
+
+Pytania otwarte pozwalają poznać główną potrzebę osoby, a pytania zamknięte doprecyzowują szczegóły. Nie należy sugerować odpowiedzi ani utożsamiać relacji pacjenta z potwierdzonym rozpoznaniem. Warto podsumować usłyszane informacje i poprosić o korektę. Rozmowa wymaga prywatności i odpowiedniej podstawy przetwarzania danych.
+
+## 1.8.15. Dokumentacja SOAP
+
+SOAP rozdziela dane subiektywne, obiektywne, ocenę i plan. W przypadku osoby bez uprawnień diagnostycznych część oceny powinna ograniczać się do kompetentnego opisu potrzeb i ryzyka oraz wskazania konieczności konsultacji. Dokument nie powinien zawierać niepotwierdzonych rozpoznań przedstawionych jako fakty.
+
+## 1.8.16. Komunikacja SBAR
+
+SBAR porządkuje przekazanie sytuacji, tła, oceny i rekomendacji. W przypadku nowej duszności należy przekazać obserwacje, czas wystąpienia i dostępne informacje, nie opóźniając pilnej pomocy w celu wypełnienia formularza.
+
+```mermaid
+flowchart LR
+ S[Sytuacja] --> B[Tło]
+ B --> A[Ocena w granicach kompetencji]
+ A --> R[Rekomendacja dalszego kontaktu]
+```
+
+## 1.8.17. Uczenie się na zdarzeniach niepożądanych
+
+Analiza zdarzenia powinna obejmować warunki pracy, komunikację, instrukcje, sprzęt i dostępność nadzoru. Należy zabezpieczyć osobę, udokumentować fakty i zgłosić zdarzenie zgodnie z właściwą procedurą. Kultura uczenia się nie oznacza rezygnacji z odpowiedzialności za świadome naruszenia bezpieczeństwa.
+
+
 ## Materiały dydaktyczne
 
 - [AHRQ Patient Safety Network](https://psnet.ahrq.gov/) — bezpieczeństwo i analiza zdarzeń.
