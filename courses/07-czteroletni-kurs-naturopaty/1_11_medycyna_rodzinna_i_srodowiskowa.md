@@ -877,6 +877,15 @@ Nie przedstawiaj homeopatii jako zamiennika szczepień.
 
 ## 1.11.25. Zdrowie psychiczne rodziny
 
+### Pogłębienie kliniczne — Stres rodzinny
+
+Przewlekły stres może wpływać na sen, zachowania zdrowotne i regulację autonomiczną. Nie stanowi jednak uniwersalnego wyjaśnienia objawów somatycznych. Ocena powinna uwzględniać funkcjonowanie, zasoby społeczne i współistniejące choroby. Narzędzia przesiewowe nie zastępują diagnozy.
+
+### Warsztat oceniany
+
+Przeanalizuj przypadek osoby z kołataniem serca i konfliktem rodzinnym. Oddziel potrzebę diagnostyki somatycznej od propozycji wsparcia psychologicznego.
+
+
 ### Podstawy
 
 Relacje mogą wspierać odporność psychiczną, lecz także stanowić źródło stresu.
@@ -902,6 +911,15 @@ Kiedy psychoedukacja jest niewystarczająca?
 Bezpośrednie zagrożenie samobójcze wymaga pilnej pomocy.
 
 ## 1.11.26. Przemoc domowa
+
+### Pogłębienie kliniczne — Bezpieczeństwo w przemocy
+
+Kontrola ekonomiczna, izolowanie i monitorowanie kontaktów mogą ograniczać możliwość uzyskania pomocy. Rozmowa powinna odbywać się bez obecności osoby potencjalnie stosującej przemoc. Dokumentacja wymaga ostrożności, gdy dostęp do urządzeń lub dokumentów jest kontrolowany przez sprawcę.
+
+### Warsztat oceniany
+
+Przećwicz ustalenie bezpiecznego kanału kontaktu i skierowanie do specjalistycznego wsparcia. Nie proponuj konfrontacji ani wspólnej mediacji w sytuacji zagrożenia.
+
 
 ### Podstawy
 
@@ -929,6 +947,15 @@ W bezpośrednim zagrożeniu dzwoń pod 112.
 
 ## 1.11.27. Uzależnienia
 
+### Pogłębienie kliniczne — Mechanizmy uzależnienia
+
+Zaburzenia używania substancji obejmują utratę kontroli, kontynuowanie używania mimo szkód oraz zmiany zachowania. Tolerancja i zależność fizyczna nie są same w sobie wystarczające do rozpoznania. Odstawienie alkoholu lub benzodiazepin może prowadzić do groźnych powikłań.
+
+### Warsztat oceniany
+
+Przygotuj rozmowę motywującą z osobą ambiwalentną wobec leczenia. Rozpoznaj sytuację wymagającą pilnej konsultacji i unikaj samodzielnego planowania detoksykacji.
+
+
 ### Podstawy
 
 Zaburzenia używania substancji wymagają podejścia biopsychospołecznego.
@@ -954,6 +981,15 @@ Dlaczego moralizowanie utrudnia współpracę?
 Nie prowadź domowej detoksykacji bez nadzoru medycznego.
 
 ## 1.11.28. Żałoba
+
+### Pogłębienie kliniczne — Zróżnicowanie żałoby
+
+Reakcje na stratę mogą obejmować smutek, złość, tęsknotę i przejściowe zaburzenia snu. Przebieg nie musi odpowiadać liniowym etapom. Utrzymujące się znaczne ograniczenie funkcjonowania wymaga profesjonalnej oceny z uwzględnieniem kontekstu kulturowego.
+
+### Warsztat oceniany
+
+Opracuj odpowiedź na prośbę o wsparcie osoby po stracie. Uwzględnij jej preferencje duchowe, praktyczne potrzeby i możliwość skierowania do specjalisty.
+
 
 ### Podstawy
 
@@ -981,6 +1017,15 @@ Myśli samobójcze wymagają oceny bezpieczeństwa.
 
 ## 1.11.29. Zdrowie reprodukcyjne
 
+### Pogłębienie kliniczne — Ryzyko reprodukcyjne
+
+Wywiad dotyczący zdrowia reprodukcyjnego wymaga prywatności i języka wolnego od założeń dotyczących planów rodzicielskich. Ból brzucha, krwawienie i omdlenie przy możliwej ciąży mogą wskazywać na stan nagły. Suplementy i preparaty roślinne wymagają oceny bezpieczeństwa w ciąży.
+
+### Warsztat oceniany
+
+Przećwicz przekazanie informacji o objawach alarmowych bez stawiania rozpoznania. Przygotuj listę preparatów do omówienia z lekarzem lub położną.
+
+
 ### Podstawy
 
 Edukacja obejmuje świadome decyzje, profilaktykę i dostęp do świadczeń.
@@ -1006,6 +1051,15 @@ Dlaczego wywiad nie zastępuje badania?
 Nie zalecaj ziół w ciąży bez oceny bezpieczeństwa.
 
 ## 1.11.30. Opieka okołoporodowa
+
+### Pogłębienie kliniczne — Okres poporodowy
+
+Po porodzie zmiany fizjologiczne i obciążenie opiekuńcze mogą współwystępować z powikłaniami. Silny ból głowy z zaburzeniami widzenia, duszność, obfite krwawienie lub nagłe zaburzenia psychiczne wymagają pilnej oceny. Wsparcie karmienia powinno respektować decyzje matki i stan dziecka.
+
+### Warsztat oceniany
+
+Zaplanuj pomoc w pierwszych tygodniach po porodzie: posiłki, odpoczynek, transport i kontakt z położną. W symulacji rozpoznaj objawy wymagające natychmiastowej eskalacji.
+
 
 ### Podstawy
 
