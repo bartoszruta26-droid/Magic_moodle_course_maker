@@ -206,4 +206,4 @@
 4. Po dwóch przebiegach zweryfikować kompletność i aktualizować odnośnik w tym spisie. Następny przebieg godzinowy podejmuje kolejny nieopracowany rozdział. Utrzymać schemat nazw `x_y_nazwarozdzialu.md` bez polskich znaków.
 5. W rozdziałach zdrowotnych wyraźnie odróżniać procedury wymagające uprawnień, metodę komplementarną, twierdzenie historyczne i ustalone wskazanie medyczne.
 
-**Stan na 2026-12-01:** 1.1–1.2 zachowane; 1.3 przygotowywany w bieżącym PR.
+**Stan na 2026-12-01:** 1.1–1.2 zachowane; 1.3 opracowano merytorycznie i uzupełniono o źródła w drugim przebiegu. Następny temat: 1.4. Filozofia medycyny komplementarnej.
