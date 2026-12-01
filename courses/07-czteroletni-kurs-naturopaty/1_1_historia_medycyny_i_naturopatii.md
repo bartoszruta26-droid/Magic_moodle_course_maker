@@ -979,3 +979,33 @@ Odnośniki dobrano na podstawie opisów indeksowanych 1 grudnia 2026 r. Wystawy 
 | Prawa wykorzystania | Do indywidualnej oceny przed kopiowaniem lub osadzaniem |
 
 Status kwerendy: metadane nowych zasobów potwierdzone; filmy nieobejrzane w całości. Osobna kwerenda rosyjskojęzyczna i w pozostałych serwisach społecznościowych oraz końcowa kontrola rozdziału pozostają do wykonania.
+
+
+## Kwerenda III — Rosja i Indie, materiały wielojęzyczne
+
+Kwerenda internetowa z 1 grudnia 2026 r. Potwierdzono opisy indeksowanych stron; nie wykonano pełnego oglądu nagrań. Materiały historyczne i instytucjonalne należy analizować krytycznie, również pod względem selekcji faktów i kontekstu społecznego.
+
+| Zasób | Język | Powiązanie z programem i zadanie |
+|---|---|---|
+| [Muzeum historii medycyny Uniwersytetu Sieczenowa](https://welcome.sechenov.ru/about-the-university/museum-of-the-history-of-medicine/) | rosyjski | 1.1.13, 1.1.18, 1.1.36: porównaj historyczne instrumenty Pirogowa i aparaturę fizjologiczną Sieczenowa. |
+| [Historia Uniwersytetu Sieczenowa](https://www.sechenov.ru/univers/istoriya-pmgmu-im-sechenova/) | rosyjski | 1.1.47: przeanalizuj rozwój szkolnictwa medycznego i zbiorów muzealnych. |
+| [Rosyjski Uniwersytet Medyczny — archiwum wykładów](https://www.historymed.ru/media/video/) | rosyjski | 1.1.11, 1.1.43: wykład o historii medycyny jako nauce oraz wykład o medycynie rosyjskiej pierwszej połowy XIX wieku. |
+| [Historia i my — wywiady z historykami medycyny](https://www.historymed.ru/encyclopedia/video_links/) | rosyjski i inne | 1.1.11: porównaj perspektywy badaczy i sposoby interpretacji źródeł. |
+| [Rosyjskie Towarzystwo Historyczne — projekt W imię ludzkości](https://historyrussia.org/sobytiya/zapushchen-videoproekt-vo-imya-chelovechestva-istoriya-rossijskoj-meditsiny.html) | rosyjski | 1.1.45, 1.1.48: oceń sposób dokumentowania osiągnięć medycznych i rolę narracji narodowej. |
+| [NIIMH — SAHI](https://niimh.nic.in/sahi/aboutWork.php) | angielski | 1.1.30: odróżnij źródła archeologiczne, filologiczne i interpretacje współczesne dotyczące ajurwedy. |
+| [National Digital Library of India — film o historii medycyny indyjskiej](https://www.ndl.iitkgp.ac.in/ch_document/ch_assorted_archive/ch_assorted_archive/0f6d17a6339462b2cbfe72a67b52ef97) | hindi | 1.1.30, 1.1.45: zweryfikuj przedstawione twierdzenia o dawnych metodach immunizacji w niezależnej literaturze. |
+
+### RuTube, YouTube, VK i Facebook
+
+- [МЕДФИЛЬМ — История медицины, RuTube](https://rutube.ru/plst/923182/): lista dziewięciu filmów, między innymi o historii pediatrii i chirurgii. Materiał do 1.1.18, 1.1.47 i 1.1.48.
+- [Uniwersytet Sieczenowa — RuTube](https://rutube.ru/u/sechenov/): kanał instytucjonalny, obejmujący materiały jubileuszowe dotyczące epidemiologii, farmacji i terapii szpitalnej. Nie jest pojedynczym wykładem.
+- [Медицина это мы! — Sechenov University, YouTube](https://www.youtube.com/watch?v=8foQNnqzd2o): film instytucjonalny z 2019 r., historia i tradycje uczelni; zadanie do 1.1.47.
+- [A History of Medicine in India — YouTube](https://www.youtube.com/watch?v=cK_YTeD0wgk): film popularnonaukowy z 2021 r. z bibliografią w opisie. Zadanie do 1.1.30: porównaj twierdzenia z wymienionymi publikacjami, nie traktuj filmu jako samodzielnego dowodu.
+- [Muzeum historii medycyny — VK](https://vk.com/musey_istorii_medicini) oraz [Facebook](https://www.facebook.com/SechenovMedicalMuseum/): adresy wskazane przez uczelnię w [komunikacie z 2020 r.](https://www.sechenov.ru/pressroom/news/pamyati-voennykh-vrachey-fotovystavka-i-novaya-ekspozitsiya-v-chest-75-letiya-pobedy-/). Aktualna dostępność profili i poszczególnych postów nie została niezależnie potwierdzona; są to odnośniki warunkowe do dalszej kwerendy.
+
+### Warsztat porównawczy
+
+Wybierz po jednym materiale z polskiego, rosyjskiego i indyjskiego archiwum. Zidentyfikuj autora, instytucję, epokę, rodzaj dowodu i ograniczenia przekazu. Sporządź chronologię trzech przemian medycznych z uwzględnieniem niezależnych odkryć i wymiany między kulturami. Oddziel historię instytucji od oceny skuteczności klinicznej.
+
+Licencje i możliwość osadzania nagrań wymagają osobnego sprawdzenia. Nie dodano niepotwierdzonych adresów Vimeo, Dailymotion, Instagram ani Pinterest.
+
