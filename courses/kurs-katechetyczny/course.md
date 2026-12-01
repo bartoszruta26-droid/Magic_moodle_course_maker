@@ -30,7 +30,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.4. Chrystocentryzm katechezy w świetle Catechesi tradendae Jana Pawła II
 - Plik: `01_04_chrystocentryzm_katechezy_w_swietle_catechesi_tradendae_jana_pawla_ii.md`
-- Status: do opracowania
+- Status: w opracowaniu — pierwszy przebieg merytoryczny
 
 #### 1.5. Cele poznawcze, moralne, duchowe, społeczne i praktyczne katechezy
 - Plik: `01_05_cele_poznawcze_moralne_duchowe_spoleczne_i_praktyczne_katechezy.md`
