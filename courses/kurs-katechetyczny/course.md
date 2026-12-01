@@ -38,7 +38,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.6. Katecheza dzieci, młodzieży, dorosłych, seniorów i rodzin wielopokoleniowych
 - Plik: `01_06_katecheza_dzieci_mlodziezy_doroslych_seniorow_i_rodzin_wielopokoleniowych.md`
-- Status: do opracowania
+- Status: w opracowaniu — pierwszy przebieg merytoryczny
 
 #### 1.7. Katecheza osób wcześniej ochrzczonych, nieochrzczonych, poszukujących i powracających do praktyk religijnych
 - Plik: `01_07_katecheza_osob_wczesniej_ochrzczonych_nieochrzczonych_poszukujacych_i_powracajacych_do_praktyk_religijnych.md`
