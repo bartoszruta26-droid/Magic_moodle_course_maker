@@ -686,3 +686,14 @@ Przykładowy projekt obejmuje 12 tygodni obserwacji, pomiar wyjściowy funkcjono
 | Jednoczesne interwencje | Dokumentacja zakresu i czasu |
 | Brak danych końcowych | Analiza przyczyn rezygnacji |
 | Nierówny dostęp | Ocena barier i dostępności |
+
+
+## Multimedia: zdrowie całej osoby
+
+| Materiał | Zadanie |
+|---|---|
+| [NCCIH — oficjalny kanał YouTube](https://www.youtube.com/@NIH_NCCIH), „Research on Whole Person Health” | Zidentyfikuj cele badań i rozróżnij je od ustalonych wyników klinicznych |
+| [NCCIH — katalog nagrań](https://www.youtube.com/@NIH_NCCIH/videos), „How does St. John's Wort Interact with Drugs?” | Wyjaśnij różnicę między interakcją farmakokinetyczną i farmakodynamiczną |
+| [Cochrane — oficjalny kanał YouTube](https://www.youtube.com/@CochraneCollab), „What are systematic reviews?” | Opisz przydatność syntezy badań w planowaniu opieki |
+
+W publicznych wynikach wyszukiwania potwierdzono kanały i wymienione tytuły. Są to odnośniki do katalogów, nie bezpośrednio do filmów; pełne nagrania, napisy i licencje nie zostały sprawdzone. Uczestnik powinien zapisać dokładny adres wybranego nagrania, datę dostępu, najważniejsze twierdzenie i odpowiadające mu źródło naukowe.
