@@ -94,3 +94,85 @@ W przypadkach bez nagłego zagrożenia dalsza ścieżka zależy od objawów i w�
 5. World Health Organization. [Integrated people-centred care](https://www.who.int/health-topics/integrated-people-centered-care).
 6. NCCIH. [Whole Person Health: What It Is and Why It's Important](https://www.nccih.nih.gov/health/whole-person-health-what-it-is-and-why-its-important).
 7. Ministerstwo Zdrowia i NFZ. [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke).
+
+## 1.10.6. Od długiej listy potrzeb do wykonalnego celu
+
+Przy wielu zgłoszonych potrzebach najpierw ustala się, które wynikają z zagrożenia lub wymagają wyjaśnienia klinicznego. Następnie pacjent wskazuje, który problem w największym stopniu wpływa na codzienność. Można pytać o działanie, które będzie możliwe po poprawie, o obecne obciążenia i o pomoc, którą osoba uważa za akceptowalną. Wystarczająco konkretna propozycja określa działanie, warunki i termin ponownej rozmowy. Planując nie więcej czynności, niż osoba może na danym etapie podjąć, zespół zachowuje możliwość oceny, co zadziałało.
+
+| Poziom | Przykład |
+|---|---|
+| Potrzeba zgłoszona | „Chcę rzadziej polegać na innych przy zakupach” |
+| Przeszkoda | Długi odcinek bez możliwości odpoczynku i godziny niedostosowane do transportu |
+| Cel uzgodniony | „W wybrane dni spróbuję dotrzeć do pobliskiego sklepu z pomocą przewidzianą w planie rehabilitacji” |
+| Miara postępu | Liczba wykonanych wyjść i odnotowanie przyczyny przerw |
+| Odpowiedzialność | Osoba umawia rozmowę organizacyjną, fizjoterapeuta ocenia potrzebę zmiany obciążenia |
+
+Ulga w objawach, lepsze funkcjonowanie i zadowolenie z opieki mogą zmieniać się niezależnie. Podczas kontroli zapytaj, czy plan służy wybranemu celowi i ile wysiłku organizacyjnego wymaga. Sprawdź również, czy w międzyczasie priorytety osoby się zmieniły. Pytanie otwarte może ujawnić, że praktyczna przeszkoda uległa rozwiązaniu, a miejsce wcześniejszego celu zajęło inne ważne działanie.
+
+**Ćwiczenie.** Zamień cel „zwiększyć dobrostan” na dwa cele z różnych obszarów życia. Wybierz z pacjentem jeden na początek, określ, jak zaobserwujesz postęp w ciągu dwóch tygodni, i wskaż, w których warunkach miara stanie się nieporównywalna.
+
+## 1.10.7. Społeczne uwarunkowania zdrowia i ocena barier
+
+Warunki mieszkaniowe, wykształcenie, dostęp do żywności, zatrudnienie i transport wpływają na możliwości wykonywania zaleceń i korzystania z opieki. W praktyce potrzebna jest rozmowa o przeszkodzie lub zasobie związanym z celem osoby. To, że określone zjawisko jest częste w danej grupie, nie rozstrzyga sytuacji jednostki. Warto zapytać o faktyczne wydatki, czas i sposób uzyskania pomocy bez żądania szczegółów niezwiązanych z planem.
+
+Wykrycie bariery ma znaczenie, jeśli prowadzi do dostępnej reakcji. Na przykład zebranie informacji o transporcie pozwala zaplanować godzinę wizyty, ustalić połączenie z innym świadczeniem lub pomóc w sprawdzeniu dostępnych form wsparcia. Kursant sprawdza realność opcji, sposób kontaktu i możliwość przyjęcia przez właściwą usługę. Sama lista instytucji nie dowodzi, że osoba uzyskała pomoc.
+
+| Bariera | Sprawdzalna obserwacja | Zakres reakcji w praktyce edukacyjnej |
+|---|---|---|
+| Transport i czas | Czas dotarcia, dostępne połączenie i godziny pracy | Wspólne planowanie, koordynacja terminu za zgodą |
+| Koszt żywności | Cena i dostępność zaproponowanej opcji | Wybór równoważnej praktycznie opcji z właściwym specjalistą, gdy wymaga tego stan |
+| Warunki mieszkaniowe | Trudność zachowania prywatności lub dostępu do posiłku | Wskazanie dostępnych kanałów i zasobów |
+| Cyfrowa bariera dostępu | Brak urządzenia, internetu lub umiejętności użycia portalu | Przekaz telefoniczny, papierowy lub dostępny dokument zgodnie z możliwościami |
+
+**Studium przypadku.** Osoba opuszcza terminy, ponieważ wydatki na przejazdy wzrosły po zmianie pracy. Uczeń ustala, które ze spotkań można organizacyjnie połączyć, a które wymagają oceny w ustalonym czasie przez prowadzącego. Kryterium powodzenia stanowi dotarcie do potrzebnego świadczenia według uzgodnionej ścieżki, z zachowaniem terminu adekwatnego do pilności.
+
+## 1.10.8. Duchowość, wartości i autonomiczna decyzja
+
+Duchowość może dotyczyć przekonań religijnych, więzi, nadziei, sensu lub potrzeby pojednania. Pytanie o ten obszar ma charakter zaproszenia. Zanim rozpocznie się rozmowę, należy ustalić, czy osoba tego chce, i respektować gotowość do zakończenia tematu. Osoba może prosić o modlitwę, obecność bliskiego, kontakt ze wspólnotą, przestrzeń do ciszy lub nie wyrażać zainteresowania rozmową. Wybór należy zapisać tylko w zakresie potrzebnym do realizacji uzgodnionego działania i zgodnie z zasadami ochrony danych.
+
+W podejściu uwzględniającym duchowość można spytać „Co daje Panu oparcie w tej sytuacji?” oraz „Czy jest coś ważnego, co zespół powinien uwzględnić w planowaniu?”. Rozmówca sam określa, jak szczegółowo odpowie. Gdy oczekuje kontaktu z kapelanem, duchownym lub inną osobą, należy ustalić, kto organizuje kontakt i jakie dane można przekazać. Przy potrzebie pomocy psychologicznej lub klinicznej pozostałe działania ustala się wraz z właściwym zespołem. Posługa i kliniczne leczenie objawów mogą współistnieć w ramach uzgodnionego planu.
+
+**Studium przypadku.** Pacjentka po trudnej informacji prosi o rozmowę z duszpasterzem, a jej bliski mówi, że należy natychmiast odwołać dalsze wizyty. Kursant potwierdza życzenie rozmowy, pyta pacjentkę o jej własne stanowisko i pomaga jej w kontakcie z zespołem prowadzącym. Nie przypisuje przyczyny choroby przekonaniom religijnym ani nie obiecuje efektu zdrowotnego na podstawie praktyki duchowej.
+
+**Pytanie egzaminacyjne.** Jaki zapis jest właściwy po odmowie rozmowy o duchowości? **Klucz:** odnotowanie potrzebne dla realizacji planu, bez przypisywania motywacji albo oceniania wyznania. Ustalenie dalszego postępowania powinno wynikać z priorytetów osoby i sytuacji zdrowotnej.
+
+## 1.10.9. Sen w kontekście pracy, środowiska i zdrowia
+
+Skarga na sen może obejmować trudność zasypiania, trudność utrzymania snu, zmianę jego pory, skrócenie czasu dostępnego na sen lub nadmierną senność w dzień. Te problemy mają odrębne ścieżki oceny. Na początek można zapytać o realistyczną możliwość snu, schemat pracy, zmiany od początku trudności, obciążenie w dzień i stosowane środki. Dziennik snu może pomóc uporządkować godziny i zauważyć zależności, szczególnie gdy grafik znacząco zmienia się między dniami. Zapis z urządzenia noszonego wymaga interpretacji w granicach dokładności.
+
+Przy przewlekłej bezsenności u dorosłych rekomendacje AASM oraz ACP wspierają terapię poznawczo-behawioralną bezsenności. AASM wskazuje ograniczenia samej higieny snu jako pojedynczej terapii przewlekłego zaburzenia. Rozpoznanie rodzaju problemu, wybór interwencji klinicznej i kwalifikacja należą do właściwego specjalisty. W działalności edukacyjnej można pomóc zidentyfikować przeszkody organizacyjne, przygotować opis objawów i omówić, jak samopoczucie wpływa na zadania wymagające czujności. Jeśli osoba zgłasza zasypianie przy prowadzeniu pojazdu, trzeba podjąć niezwłoczną rozmowę o bezpieczeństwie i pilnej ocenie medycznej.
+
+| Obserwacja dydaktyczna | Pytanie uzupełniające |
+|---|---|
+| Nasilenie po zmianie grafiku | „Jak różnią się pory pracy i rzeczywiste możliwości snu?” |
+| Zgłaszane chrapanie i przewlekła senność | „Kto może ocenić potrzebę diagnostyki i jak pilny jest kontakt?” |
+| Utrzymująca się trudność mimo zmian nawyków | „Czy osoba miała możliwość uzyskać ocenę rodzaju problemu?” |
+
+**Ćwiczenie.** Opracuj jednokartkowy dziennik dla fikcyjnej osoby pracującej zmianowo. Zawrzyj pory, rzeczywistą dostępność snu, senność w dzień i zmiany w grafiku. Oznacz, które obserwacje wymagają rozmowy z lekarzem oraz których zależności dziennik sam nie rozstrzyga.
+
+## 1.10.10. Decyzja o metodzie komplementarnej
+
+Ocenę rozpoczyna pytanie o konkretny cel, np. zmniejszenie odczuwanego napięcia w czasie oczekiwania na wizytę, oraz o dokładny opis proponowanej metody. Ta sama nazwa może dotyczyć odmiennych produktów, procedur i dawek. Następnie sprawdza się wyniki badań, kontrolę zdarzeń niepożądanych, przygotowanie wykonawcy i możliwy wpływ na ciągłość leczenia. Decyzja uwzględnia koszty, uciążliwość i preferencje. Naturalne pochodzenie składnika samo nie pozwala ocenić interakcji. Przy produktach doustnych trzeba zebrać skład oraz listę obecnie używanych preparatów i skierować kwestię istotnych interakcji do właściwego specjalisty.
+
+```mermaid
+flowchart TD
+    A["Cel osoby i opis metody"] --> B["Dowody dla wskazania"]
+    B --> C["Ryzyko, koszty i granice kompetencji"]
+    C --> D{"Czy można zachować bezpieczną opiekę?"}
+    D -->|Tak| E["Uzgodnienie zakresu i kontroli"]
+    D -->|Nie| F["Konsultacja lub bezpieczniejsza opcja"]
+```
+
+**Studium przypadku.** Osoba stosująca kilka leków chce rozpocząć używanie kupionej mieszanki roślinnej. Kursant ustala nazwę i skład z opakowania, aktualne leczenie oraz powód użycia. Organizuje konsultację z właściwym lekarzem lub farmaceutą, jeśli skład i potencjalne interakcje wymagają oceny. Nie obiecuje korzyści przed ustaleniem dowodów dla tej interwencji w danej sytuacji.
+
+**Pytanie egzaminacyjne.** Dlaczego publikacja o jednym standaryzowanym ekstrakcie nie przesądza o skuteczności mieszanki o innej zawartości? **Klucz:** różny skład, dawka, preparat, populacja i wyniki, a także możliwość odmiennego profilu bezpieczeństwa.
+
+### Piśmiennictwo do 1.10.6–1.10.10
+
+1. World Health Organization. *World report on social determinants of health equity*. 2025. [Publikacja](https://www.who.int/publications/i/item/9789240107588).
+2. World Health Organization. [Social determinants of health](https://www.who.int/news-room/fact-sheets/detail/social-determinants-of-health).
+3. Puchalski C i wsp. Improving the quality of spiritual care as a dimension of palliative care. *J Palliat Med*. 2009;12:885–904. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19807235/).
+4. Edinger JD i wsp. Behavioral and psychological treatments for chronic insomnia disorder in adults. *J Clin Sleep Med*. 2021;17:255–262. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33164742/).
+5. Qaseem A i wsp. Management of chronic insomnia disorder in adults. *Ann Intern Med*. 2016;165:125–133. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27136449/).
+6. NCCIH. [Herb–Drug Interactions](https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions).
+7. NICE. [Shared decision making](https://www.nice.org.uk/guidance/NG197/chapter/recommendations).
