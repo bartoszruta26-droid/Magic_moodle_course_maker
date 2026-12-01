@@ -188,6 +188,39 @@ Komunikacja z małoletnimi powinna odbywać się za pomocą zatwierdzonych kana�
 
 Liczba skarg nie jest samodzielnym miernikiem bezpieczeństwa. Brak skarg może oznaczać zarówno dobrą praktykę, jak i niedostępność kanału zgłoszeń. Audyt powinien sprawdzać znajomość procedury przez uczestników, czas reakcji, niezależność rozpatrywania oraz realizację działań naprawczych. Raport zbiorczy nie powinien ujawniać danych osób pokrzywdzonych.
 
+### 20. Prawo do odpoczynku i przerwy
+
+Długotrwałe zajęcia mogą prowadzić do zmęczenia i ograniczenia zdolności koncentracji. Plan powinien przewidywać przerwy odpowiednie do wieku, dostęp do wody i możliwość zgłoszenia potrzeby odpoczynku. Nie należy interpretować zmęczenia jako braku pobożności. Wymagania organizacyjne powinny być proporcjonalne do celu dydaktycznego.
+
+### 21. Granice dotyku i gestów
+
+Gest religijny lub wychowawczy nie znosi prawa do integralności cielesnej. W zwykłej pracy dydaktycznej należy wyjaśnić cel ewentualnego kontaktu i uszanować odmowę. W przypadku celebracji sakramentalnych stosuje się właściwe normy liturgiczne i zasady ochrony osób. Nie wolno wykorzystywać autorytetu duchowego do wymuszania kontaktu intymnego.
+
+| Obszar | Znaczenie | Kryterium |
+|---|---|---|
+| Zgłoszenie | Ochrona przed odwetem | Niezależny kontakt |
+| Ocena | Ustalenie faktów | Bezstronność |
+| Naprawa | Zmiana procedur | Kontrola skuteczności |
+
+### 22. Rozpoznanie przemocy duchowej
+
+Nadużycie autorytetu religijnego może obejmować grożenie karą duchową za zgłoszenie krzywdy, izolowanie od bliskich lub wymuszanie ujawniania prywatnych informacji. Ocena dotyczy konkretnych zachowań i ich skutków, nie samego istnienia wymagań moralnych. Osobie zgłaszającej zapewnia się dostęp do niezależnego wsparcia.
+
+### 23. Dostosowanie oceny
+
+Uczeń z dysleksją może znać treść nauczania mimo trudności z pisownią. Jeżeli celem jest rozumienie sakramentu, odpowiedź ustna może być równoważna pisemnej. Kryteria powinny rozdzielać poprawność teologiczną, argumentację i sprawność językową. Dostosowania należy ustalać bez publicznego ujawniania diagnozy.
+
+
+### 24. Ochrona przed odwetem
+
+Po zgłoszeniu nieprawidłowości należy monitorować, czy osoba nie doświadcza pogorszenia traktowania, wykluczenia lub presji na wycofanie skargi. Nie przesądza to o zasadności zarzutu. Chroni możliwość rzetelnego wyjaśnienia sprawy. Organizator rozdziela wsparcie osoby zgłaszającej od bezstronnego ustalania faktów.
+
+### 25. Plan naprawczy po incydencie
+
+Plan obejmuje zabezpieczenie uczestników, ustalenie zakresu odpowiedzialności, korektę procedur i kontrolę skuteczności. Nie ogranicza się do przeprosin ani szkolenia bez oceny rezultatów. Każde działanie ma właściciela, termin i miernik wykonania. Dane w raporcie zbiorczym ogranicza się do niezbędnego zakresu.
+
+
+
 ## 3. Przebieg dydaktyczny
 
 ### Warsztaty i pytania kontrolne
@@ -256,7 +289,7 @@ Liczba skarg nie jest samodzielnym miernikiem bezpieczeństwa. Brak skarg może 
 
 ### Stan jakości
 
-- 19 zagadnień, 12 pytań, 3 diagramy i 5 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
+- 25 zagadnień, 12 pytań, 3 diagramy i 6 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
 - Bibliografia wstępna; adresy i wydania wymagają weryfikacji.
 - Dodano trzy krótkie przypadki i konkretny materiał wideo; pełna recenzja nagrań i test Moodle pozostają otwarte.
 - Nie osiągnięto docelowej objętości 50 000 znaków; materiał pozostaje w opracowaniu.
