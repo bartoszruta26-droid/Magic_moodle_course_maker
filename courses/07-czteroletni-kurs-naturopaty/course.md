@@ -181,7 +181,7 @@
 - **1.2.** Filozofia medycyny naturalnej — [opracowano](1_2_filozofia_medycyny_naturalnej.md)
 - **1.3.** Filozofia medycyny konwencjonalnej — [opracowano](1_3_filozofia_medycyny_konwencjonalnej.md)
 - **1.4.** Filozofia medycyny komplementarnej — [opracowano](1_4_filozofia_medycyny_komplementarnej.md)
-- **1.5.** Filozofia medycyny tradycyjnej — do opracowania
+- **1.5.** Filozofia medycyny tradycyjnej — [opracowano](1_5_filozofia_medycyny_tradycyjnej.md)
 - **1.6.** Filozofia medycyny integracyjnej — do opracowania
 - **1.7.** Medycyna oparta na dowodach naukowych — do opracowania
 - **1.8.** Medycyna oparta na doświadczeniu klinicznym — do opracowania
@@ -203,7 +203,7 @@
 1. Odczytać aktualny spis treści i rzeczywistą listę plików w tym katalogu na `main`; wybrać pierwszy nieopracowany temat w kolejności liczbowej, bez nadpisywania wcześniej przygotowanych rozdziałów.
 2. **Przebieg pierwszy:** sporządzić długi, merytoryczny, zindywidualizowany rozdział, z definicjami, mechanizmami, porównaniami, przykładami, algorytmami, zadaniami, tabelami i w razie potrzeby diagramami Mermaid.
 3. **Przebieg drugi — sekwencyjny:** ponownie odczytać właśnie zapisany plik, wyszukać materiały ilustrujące dokładnie jego sekcje, potwierdzić istnienie linków i dodać sekcję materiałów zewnętrznych. Dopuszczone serwisy: YouTube, Vimeo, Dailymotion, Instagram, Facebook, Pinterest, RuTube, VK i otwarte zasoby uniwersyteckie, publiczne, NGO oraz zagraniczne w różnych językach. Nie tworzyć fikcyjnych linków; materiał można wskazać do ręcznej oceny licencji, ale nie kopiować treści bez uprawnienia.
-4. Po dwóch przebiegach zweryfikować kompletność i aktualizować odnośnik w tym spisie. Następny przebieg godzinowy podejmuje kolejny nieopracowany rozdział. Utrzymać schemat nazw `x_y_nazwarozdzialu.md` bez polskich znaków.
+4. Po dwóch przebiegach zweryfikować kompletność i aktualizować odnośnik w tym spisie. Następny przebieg na polecenie użytkownika podejmuje kolejny nieopracowany rozdział. Utrzymać schemat nazw `x_y_nazwarozdzialu.md` bez polskich znaków.
 5. W rozdziałach zdrowotnych wyraźnie odróżniać procedury wymagające uprawnień, metodę komplementarną, twierdzenie historyczne i ustalone wskazanie medyczne.
 
-**Stan na 2026-12-01:** 1.1–1.2 zachowane; 1.3 opracowano merytorycznie i uzupełniono o źródła w drugim przebiegu. Rozdział 1.4 opracowany w dwóch przebiegach. Następny temat: 1.5. Filozofia medycyny tradycyjnej.
+**Stan na 2026-12-01:** 1.1–1.2 zachowane; 1.3 opracowano merytorycznie i uzupełniono o źródła w drugim przebiegu. Rozdział 1.4 opracowany w dwóch przebiegach. Rozdział 1.5 opracowany w dwóch przebiegach. Następny temat: 1.6. Filozofia medycyny integracyjnej.
