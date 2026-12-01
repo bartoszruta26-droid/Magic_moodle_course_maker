@@ -917,3 +917,43 @@ Uczestnik zapisuje trzy twierdzenia z wybranego nagrania, czas ich wystąpienia,
 ### 49.2. Kryterium publikacji
 
 Potwierdzenie metadanych nie oznacza recenzji pełnej treści. Nagrania pozostają materiałami uzupełniającymi do kontroli przez prowadzącego. Nie pobrano ani nie skopiowano plików wideo. Wymóg liczbowy nagrań nie jest jeszcze spełniony.
+
+### 49.3. Uzupełnienie cyklu archiwalnego
+
+Wyniki wyszukiwania z 1 grudnia 2026 potwierdzają metadane dwóch kolejnych odcinków oficjalnego kanału Vatican News – Polski:
+
+| Nagranie | Data publikacji | Zadanie |
+|---|---|---|
+| [Tajemnica Chrystusa w katechezach Jana Pawła II: wola Boga i człowieka](https://www.youtube.com/watch?v=2im66s__jO8) | 28.07.2023 | Zestaw treść z Łk 22,39–46; odróżnij wolę ludzką Chrystusa od zagadnienia przymusu w relacjach międzyludzkich. |
+| [Tajemnica Chrystusa w katechezach Jana Pawła II: Niezmienne prawdy wiary](https://www.youtube.com/watch?v=xe9YJ3oe0ck) | 29.07.2023 | Porównaj treść z CT 30–31; rozróżnij integralność doktryny i dostosowanie metod nauczania. |
+
+Opis wydawcy wskazuje na archiwalne fragmenty cyklu z lat 1987–1989. Zadania są autorskimi propozycjami powiązania tematyki z tekstami źródłowymi; nie stanowią streszczenia odsłuchanych nagrań. Nie zweryfikowano pełnej treści, napisów ani licencji.
+
+## 50. Synteza chrystocentrycznej formacji katechetycznej
+
+### 50.1. Projekt końcowy: od dokumentu do odpowiedzialnego czynu
+
+Uczestnik opracowuje samodzielny scenariusz, którego oś stanowi wybrana perykopa i konkretny aspekt osoby lub nauczania Syna Bożego. Projekt powinien wykazać spójność między teologiczną treścią, metodą jej przekazania i praktycznym następstwem. Nie jest wystarczające mechaniczne dopisanie cytatu do wcześniej ułożonego programu. Należy uzasadnić, dlaczego właśnie wybrana perykopa pomaga zrozumieć problem.
+
+Przykład: temat sprawiedliwego gospodarowania zasobami można oprzeć na Łk 16,10–13. W projekcie uczestnik rozróżnia wierność w powierzonych zadaniach od technicznych zasad rachunkowości. Opracowuje przejrzysty budżet fikcyjnej inicjatywy pomocowej i przedstawia zasady kontroli wydatków. Nie wyprowadza z perykopy konkretnych stawek podatkowych ani automatycznego uprawnienia do środków publicznych.
+
+### 50.2. Kryteria końcowej oceny projektu
+
+| Kryterium | Punkty maksymalne | Oczekiwany rezultat |
+|---|---:|---|
+| Wierność źródłom | 20 | Poprawny kontekst i identyfikowalne odsyłacze |
+| Chrystocentryzm | 20 | Związek treści, osoby i nauczania |
+| Rozumowanie moralne | 20 | Uzasadnione środki oraz przewidywanie skutków |
+| Metodyka | 15 | Adekwatność zadania do poziomu uczestnika |
+| Dostępność | 10 | Równoważne formy pracy |
+| Odpowiedzialność | 15 | Realistyczne kompetencje, bezpieczeństwo i korekta |
+
+Razem 100 punktów. Jest to proponowana skala edukacyjna, a nie norma kanoniczna ani warunek dopuszczenia do sakramentu. Wynik nie mierzy świętości, wiary ani działania łaski.
+
+### 50.3. Zadanie przekrojowe
+
+Przygotuj scenariusz dla grupy dorosłych oraz jego wariant dla młodzieży. Zachowaj identyczny cel teologiczny, lecz zmień język, sposób pracy z tekstem, długość ćwiczenia i formę sprawdzania wiedzy. Wskaż jawnie dwa elementy, których zmieniać nie wolno bez zniekształcenia treści, i dwa elementy pozostające w gestii prowadzącego. Uzasadnij wybory na podstawie CT 5–6 oraz 30–31. Oddziel bibliografię od własnej interpretacji.
+
+### 50.4. Kryterium zakończenia lekcji
+
+Zakończenie pracy merytorycznej wymaga jeszcze kontroli źródeł, redundancji semantycznej, materiałów audiowizualnych i renderowania grafik. Numer 50 zamyka układ jednostek, ale nie oznacza ukończenia audytu. Dalsze pogłębienia należy włączać do istniejących jednostek zamiast mnożyć nagłówki.
