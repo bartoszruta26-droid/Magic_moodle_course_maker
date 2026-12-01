@@ -12,6 +12,9 @@
 
 ### 1. Formacja a sprawdzian wiedzy
 
+**Pogłębienie analityczne:** Test wiedzy mierzy określony rezultat poznawczy, nie stan łaski ani autentyczność wiary. Wynik należy interpretować w granicach konstrukcji zadania.
+
+
 
 #### Tabela. Kształcenie a formacja
 
@@ -38,6 +41,9 @@ Sprawdzian rozpoznaje zakres opanowania określonych treści w konkretnym dniu, 
 **Kryterium weryfikacji:** prowadzący ocenia poprawność rozpoznania pojęć, uzasadnienie wyboru i jakość pracy ze źródłem. Jeśli temat obejmuje prawo, zdrowie lub ochronę osób, uczestnik musi dodatkowo wskazać granicę odpowiedzialności katechety i właściwy sposób uzyskania specjalistycznej pomocy. W żadnym z tych zadań ocena nie zależy od ujawnienia praktyk religijnych uczestnika.
 
 ### 2. Rozwój stopniowy i powroty do materiału
+
+**Pogłębienie analityczne:** Powtórka rozłożona w czasie powinna wymagać odtworzenia wiedzy bez podpowiedzi i późniejszej korekty. Przykład: powrót do znaków chrztu po tygodniu w nowym przypadku.
+
 
 ![Spirala uczenia się — Powroty do materiału zwiększają głębokość rozumienia zamiast powtarzać identyczny wykład.](assets/01_09_2_schemat.svg)
 
@@ -67,6 +73,9 @@ Pojęcia takie jak łaska, przymierze, sumienie, wspólnota i sakrament wymagaj�
 
 ### 3. Katecheza w całym procesie ewangelizacji
 
+**Pogłębienie analityczne:** Pierwsze głoszenie i systematyczna katecheza mają odmienne funkcje, choć mogą się przenikać. Prowadzący diagnozuje potrzeby bez zakładania jednolitego doświadczenia religijnego.
+
+
 Katecheza jest jednym z powiązanych momentów ewangelizacji. Może następować po pierwszym głoszeniu, współtowarzyszyć modlitwie, przygotowywać do sakramentów i prowadzić do mistagogii. *Catechesi tradendae* rozróżnia etapy wprowadzania i dojrzewania, a dyrektoria katechetyczne omawiają katechezę permanentną. Z tego powodu program nie powinien zamykać się na pojedynczym obrzędzie ani traktować go jako końca wszelkiej edukacji religijnej.
 
 **Zadanie ćwiczeniowe.** W grupie młodzieżowej po zakończeniu przygotowania do bierzmowania zaplanuj opcjonalne spotkania pogłębiające, poświęcone pytaniom i służbie społecznej.
@@ -74,6 +83,9 @@ Katecheza jest jednym z powiązanych momentów ewangelizacji. Może następować
 **Kryterium weryfikacji:** prowadzący ocenia poprawność rozpoznania pojęć, uzasadnienie wyboru i jakość pracy ze źródłem. Jeśli temat obejmuje prawo, zdrowie lub ochronę osób, uczestnik musi dodatkowo wskazać granicę odpowiedzialności katechety i właściwy sposób uzyskania specjalistycznej pomocy. W żadnym z tych zadań ocena nie zależy od ujawnienia praktyk religijnych uczestnika.
 
 ### 4. Droga wtajemniczenia chrześcijańskiego
+
+**Pogłębienie analityczne:** Wtajemniczenie obejmuje życie wspólnoty, liturgię i formację moralną. Harmonogram kursu nie zastępuje norm przygotowania do sakramentów obowiązujących w danej wspólnocie.
+
 
 
 #### Materiał do analizy
@@ -90,6 +102,9 @@ Katechumenat dorosłych pokazuje stopniową formację, która łączy słuchanie
 **Kryterium weryfikacji:** prowadzący ocenia poprawność rozpoznania pojęć, uzasadnienie wyboru i jakość pracy ze źródłem. Jeśli temat obejmuje prawo, zdrowie lub ochronę osób, uczestnik musi dodatkowo wskazać granicę odpowiedzialności katechety i właściwy sposób uzyskania specjalistycznej pomocy. W żadnym z tych zadań ocena nie zależy od ujawnienia praktyk religijnych uczestnika.
 
 ### 5. Katecheza dorosłych i uczenie się przez całe życie
+
+**Pogłębienie analityczne:** Dorosły uczestnik wnosi doświadczenia rodzinne i zawodowe. Zadanie może polegać na analizie konfliktu obowiązków, bez wymogu ujawniania prywatnych spraw.
+
 
 
 #### Przypadek 4. Dorosły powraca po dwudziestu latach
@@ -114,6 +129,9 @@ Katechumenat dorosłych pokazuje stopniową formację, która łączy słuchanie
 **Kryterium weryfikacji:** prowadzący ocenia poprawność rozpoznania pojęć, uzasadnienie wyboru i jakość pracy ze źródłem. Jeśli temat obejmuje prawo, zdrowie lub ochronę osób, uczestnik musi dodatkowo wskazać granicę odpowiedzialności katechety i właściwy sposób uzyskania specjalistycznej pomocy. W żadnym z tych zadań ocena nie zależy od ujawnienia praktyk religijnych uczestnika.
 
 ### 6. Nieciągłość udziału i powroty do formacji
+
+**Pogłębienie analityczne:** Po dłuższej nieobecności warto zaproponować diagnozę wiedzy i indywidualny plan powrotu zamiast automatycznego rozpoczynania całego kursu od początku.
+
 
 
 #### Przypadek 2. Nieobecności spowodowane chorobą
