@@ -345,6 +345,92 @@ Część historycznych praktyk związanych z myciem, odpoczynkiem i organizacją
 W ćwiczeniu dydaktycznym student rekonstruuje historyczny opis kąpieli i wskazuje elementy możliwe do oceny współczesnymi metodami, a także te, które pozostają twierdzeniami symbolicznymi.
 
 
+
+## 1.5.39. Tradycyjne systemy opieki w cyklu życia
+
+W historycznych społecznościach opieka nad dzieckiem, kobietą ciężarną, osobą starszą i umierającą często była organizowana przez rodzinę lub lokalną wspólnotę. Opisy etnograficzne mogą dokumentować podział ról, formy wsparcia i znaczenie ceremonii. Nie oznacza to, że każda dawna procedura położnicza lub pediatryczna była bezpieczna.
+
+### Dzieci i kobiety ciężarne
+
+U dzieci odmienności rozwojowe wpływają na metabolizm i podatność na działania niepożądane. Dawne receptury nie stanowią podstawy do ustalania dawek. W ciąży należy brać pod uwagę zagrożenia dla kobiety i płodu oraz zmiany farmakokinetyki. Nie wolno zastępować opieki położniczej tradycyjnym rozpoznawaniem komplikacji.
+
+### Seniorzy i opieka u kresu życia
+
+Praktyki rodzinnego towarzyszenia mogą mieć istotną wartość społeczną. Sposób realizacji powinien jednak uwzględniać wolę osoby, jej prawa i aktualne potrzeby zdrowotne. Przymus uczestnictwa w rytuałach narusza autonomię. Czynności pielęgnacyjne i leczenie bólu wymagają właściwych kwalifikacji oraz współpracy z zespołem medycznym.
+
+| Etap życia | Aspekt historyczny | Współczesny warunek |
+|---|---|---|
+| Niemowlęctwo | Zwyczaje ochronne i rodzinne | Bezpieczeństwo pediatryczne |
+| Macierzyństwo | Pomoc kobiet i wspólnoty | Ciągłość opieki położniczej |
+| Dorosłość | Praca, pożywienie, odpoczynek | Indywidualizacja i profilaktyka |
+| Starość | Przekaz wiedzy i opieka rodzinna | Ocena kruchości i wielolekowości |
+| Umieranie | Ceremonie i towarzyszenie | Leczenie objawów i dobrowolność |
+
+## 1.5.40. Medycyna tradycyjna a zdrowie publiczne
+
+W zdrowiu publicznym bada się wpływ interwencji na populacje, a nie tylko pojedyncze doświadczenie. Tradycyjne praktyki mogą mieć zasięg społeczny, lecz nie należy z tego wyprowadzać automatycznego wniosku o redukcji zachorowalności. Wymagane są odpowiednie dane, porównanie i ocena szkód. Priorytet zachowują sprawdzone działania zapobiegawcze, takie jak szczepienia, bezpieczna woda i kontrola zakażeń.
+
+### Współpraca z lokalnymi społecznościami
+
+Program może wykorzystywać lokalne kanały komunikacji i znajomość języka, jeśli wzmacnia dostęp do skutecznej opieki. Współpraca nie powinna polegać na uznaniu lokalnego praktyka za substytut ratownictwa, diagnostyki lub leczenia wymagającego kwalifikacji. Plan musi zawierać ścieżkę kierowania do właściwego specjalisty.
+
+### Monitorowanie ryzyka
+
+Należy rozróżniać zdarzenia związane z produktem, wykonaniem procedury i ryzyko pośrednie. W przypadku niepożądanej reakcji po preparacie dokumentuje się nazwę, producenta, skład, czas stosowania, inne leki i przebieg zdarzenia. Samo następstwo czasowe nie przesądza o przyczynowości. Działania formalnego zgłaszania odbywają się zgodnie z właściwymi procedurami.
+
+## 1.5.41. Ochrona wiedzy tradycyjnej i prawa społeczności
+
+Wiedza tradycyjna może być dobrem wspólnotowym przekazywanym według własnych zasad. Udział badacza w jej dokumentowaniu nie tworzy automatycznie prawa do komercyjnego wykorzystania. W zależności od miejsca i przedmiotu badań należy uwzględniać odpowiednie mechanizmy zgody, podziału korzyści i ochrony zasobów.
+
+### Etyka współautorstwa
+
+Uczestnicy badań mogą wnosić wkład w formułowanie pytań, interpretację materiału i wybór informacji przeznaczonych do publikacji. Należy odróżniać zgodę na wywiad od zgody na ujawnienie szczegółów obrzędu lub lokalizacji zasobu. Ochrona prywatności obejmuje również ryzyko identyfikacji małej wspólnoty przez połączenie pozornie anonimowych danych.
+
+### Warsztat badawczy
+
+Student projektuje formularz zgody na dokumentowanie zwyczaju, określając cel, zakres publikacji, możliwość wycofania udziału w granicach prawa oraz sposób konsultacji wyniku. Nie umieszcza w materiałach dydaktycznych poufnych receptur ani informacji uzyskanych bez zgody.
+
+## 1.5.42. Rejestracja i regulacja tradycyjnych produktów roślinnych
+
+W europejskich ramach prawnych istnieją różne ścieżki dopuszczania produktów roślinnych do obrotu. Tradycyjna rejestracja opiera się na odrębnych kryteriach, w tym odpowiednio udokumentowanym okresie stosowania, bezpieczeństwie i wiarygodności tradycyjnego zastosowania. Nie należy utożsamiać jej z dowodem klinicznym o jakości wymaganej dla każdego nowego produktu leczniczego.
+
+### Dokumentacja jakości
+
+Identyfikacja substancji roślinnej, kontrola zanieczyszczeń, stabilność, warunki wytwarzania i oznakowanie pozostają istotne niezależnie od historycznego pochodzenia preparatu. Nazwa „tradycyjny” nie zwalnia z oceny bezpieczeństwa. Produkty żywnościowe, suplementy diety i leki roślinne podlegają różnym ramom prawnym. Ocena konkretnego produktu wymaga sprawdzenia jego aktualnego statusu.
+
+| Pytanie | Dlaczego ma znaczenie? |
+|---|---|
+| Czy produkt jest lekiem czy suplementem? | Różne wymogi i nadzór |
+| Jaki jest gatunek i część rośliny? | Wpływ na skład |
+| Czy preparat jest standaryzowany? | Porównywalność serii |
+| Jak udokumentowano bezpieczeństwo? | Ryzyko toksyczności i interakcji |
+| Jakie są deklarowane wskazania? | Ocena zgodności z dokumentacją |
+
+## 1.5.43. Badania jakościowe i ilościowe praktyk tradycyjnych
+
+Badania jakościowe mogą wyjaśniać, dlaczego dana społeczność korzysta z określonej praktyki, jakie nadaje jej znaczenie i jakie bariery napotyka w opiece. Nie są jednak samodzielnym narzędziem wykazywania skuteczności klinicznej. Badania ilościowe mogą analizować częstość używania, skuteczność, bezpieczeństwo i koszty, jeśli zastosowano adekwatny projekt.
+
+### Triangulacja i ograniczenia
+
+Triangulacja oznacza wykorzystanie różnych źródeł lub metod do lepszego zrozumienia zjawiska. Nie oznacza automatycznie, że zgodne opinie wielu rozmówców dowodzą biologicznego mechanizmu. W badaniach ankietowych należy uwzględniać dobór próby, błędy pamięci i wpływ społecznie pożądanych odpowiedzi.
+
+### Przykład mieszanej metodologii
+
+Badanie programu wspierającego może obejmować wywiady o doświadczeniu uczestników oraz pomiary ustalonego wyniku funkcjonalnego. Oba rodzaje danych odpowiadają na różne pytania. Nie należy usuwać wyników niekorzystnych tylko dlatego, że relacje uczestników są pozytywne.
+
+## 1.5.44. Etyka badań nad praktykami tradycyjnymi
+
+Zasady etyczne obejmują wartość naukową pytania, proporcjonalność ryzyka, świadomą zgodę, sprawiedliwą rekrutację i niezależną ocenę tam, gdzie jest wymagana. Nie można uzasadniać eksperymentowania na ludziach wyłącznie powołaniem się na wielowiekową tradycję. Praktyka uznawana za kulturowo ważną może wymagać modyfikacji lub wykluczenia z badań ze względu na ryzyko.
+
+### Szczególnie wrażliwe sytuacje
+
+Osoby ciężko chore, dzieci, osoby z ograniczoną zdolnością podejmowania decyzji oraz społeczności zależne od organizatora wymagają dodatkowych zabezpieczeń. Brak opłat nie eliminuje ryzyka przymusu. W badaniach należy oddzielić rolę duszpasterza, opiekuna i badacza, ponieważ relacja zaufania może wpływać na decyzję o udziale.
+
+### Ćwiczenie komisji etycznej
+
+Uczestnicy analizują fikcyjny projekt stosowania nieznanego wyciągu roślinnego u osób przyjmujących liczne leki. Ocena obejmuje jakość produktu, dane przedkliniczne, zasadność badań, plan nadzoru i warunki zgody. Jeżeli dane bezpieczeństwa są niewystarczające, należy odmówić zgody na proponowany projekt, zamiast organizować nieformalne próby.
+
+
 ## Materiały zewnętrzne
 
 | Sekcje | Źródło | Cel dydaktyczny |
@@ -361,4 +447,4 @@ Odnośniki oraz opisy zweryfikowano w publicznych wynikach wyszukiwania 01.12.20
 
 **Zadanie multimedialne:** po zapoznaniu się z oboma filmami porównaj deklaracje instytucjonalne z celami strategii WHO. Wskaż, które dotyczą badań, bezpieczeństwa, integracji oraz ochrony wiedzy tradycyjnej. Deklaracja polityki zdrowotnej nie jest dowodem skuteczności konkretnej terapii.
 
-**Status:** rozszerzanie merytoryczne w toku; źródła i multimedia wymagają dalszej kontroli.
+**Status:** 50 podrozdziałów ukończonych; pogłębiona bibliografia, multimedia i recenzja pozostają do wykonania.
