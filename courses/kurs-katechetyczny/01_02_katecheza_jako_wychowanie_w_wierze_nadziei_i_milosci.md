@@ -236,10 +236,113 @@ Opiekun rodzinny potrzebuje przerwy po długotrwałym wysiłku. Bliscy interpret
 14. Jakie cnoty wspierają sprawiedliwą naprawę szkody?
 15. Dlaczego ograniczona wina nie usuwa potrzeby ochrony pokrzywdzonego?
 
-## 31. Uzupełnienie źródeł i stan opracowania
+### Źródła do jednostek 22–30
 
-- [Księga XCIX](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), preambuła, kan. 780–808.
-- KKK 1735, 1750–1756, 1767, 1866.
-- Jan Paweł II, [Laborem exercens](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html), nr 6 i 19.
+- Księga XCIX, kan. 780–808; KKK 1735, 1750–1756, 1767, 1866; Jan Paweł II, Laborem exercens, 6 i 19.
 
-Rozwinięto podstawy rozeznawania moralnego i trzy pierwsze obszary spektrum Księgi XCIX. Pozostałe obszary wymagają szczegółowej lektury odpowiednich kanonów, a materiały multimedialne i pełna kontrola bibliografii pozostają do opracowania.
+## 31. Gospodarność i odpowiedzialność za dobra materialne
+
+Kan. 813–819 Księgi XCIX uznają oszczędność, przedsiębiorczość i zabezpieczenie potrzeb rodziny za dobra, których ocena zależy od sposobu uzyskiwania i używania zasobów. Wychowanie do wiary obejmuje odpowiedzialność za powierzone dobra (por. Mt 25,14–30), lecz przypowieści o talentach nie należy sprowadzać do nakazu maksymalizacji zysku. Nadzieja wspiera długofalowe planowanie, a miłość wyznacza granice instrumentalnego traktowania osób.
+
+W nauczaniu Jana Pawła II, Centesimus annus 30–35, własność i przedsiębiorczość należy rozpatrywać wraz ze społecznym przeznaczeniem dóbr oraz podmiotowością człowieka pracującego. Sam wynik finansowy nie wystarcza do oceny moralnej działalności. Uczciwa zapłata, bezpieczeństwo pracy i realizacja zobowiązań są istotnymi kryteriami sprawiedliwości.
+
+| Obszar | Praktyka cnotliwa | Pytanie kontrolne |
+|---|---|---|
+| Dochód | Uczciwa praca i wynagrodzenie | Czy respektuję prawa współpracowników? |
+| Oszczędności | Rezerwa na potrzeby rodziny | Czy realizuję wymagalne zobowiązania? |
+| Wydatki | Rozważne korzystanie z dóbr | Czy zakup odpowiada potrzebom i możliwościom? |
+| Pomoc | Dobrowolne, trwałe wsparcie | Czy zachowuję godność odbiorcy? |
+| Dziedzictwo | Przejrzyste planowanie sukcesji | Czy uwzględniam prawo i interesy zainteresowanych? |
+
+Warsztat budżetowy powinien korzystać z fikcyjnych danych, aby nie wymuszać ujawniania dochodów uczestników. Grupa rozdziela środki między potrzeby podstawowe, zobowiązania, rezerwę, rozwój i pomoc. Następnie analizuje zmianę sytuacji, np. utratę dochodu. Nie narzuca się jednej proporcji wydatków jako normy religijnej.
+
+## 32. Koneserstwo, kultura stołu i umiarkowanie
+
+Kan. 820–825 Księgi XCIX odróżniają kulturę kulinarną i przyjemność od nieumiarkowania. Posiłek ma wymiar biologiczny, społeczny i kulturowy. W katechezie można odwołać się do gościnności Abrahama (Rdz 18,1–8), wesela w Kanie (J 2,1–11) i dzielenia chleba (Dz 2,42–47). Nie oznacza to utożsamiania każdego wspólnego posiłku z Eucharystią.
+
+Umiarkowanie nie wymaga pogardy dla smaku ani estetyki. Wymaga uwzględnienia potrzeb organizmu, możliwości ekonomicznych, bezpieczeństwa żywności oraz wolności innych. Nie należy wnioskować o moralności na podstawie masy ciała, apetytu lub konieczności stosowania diety leczniczej. Zaburzenia odżywiania wymagają profesjonalnego wsparcia; katecheta nie prowadzi diagnostyki ani terapii bez odpowiednich kwalifikacji.
+
+Ćwiczenie rodzinne: zaplanowanie wspólnego posiłku uwzględniającego alergie, preferencje, budżet, higienę i ograniczenie marnowania żywności. Uczestnicy omawiają wdzięczność za pracę osób przygotowujących jedzenie, sprawiedliwy podział zadań i dobrowolność udziału. Nie stosuje się konkursów na najmniejszą porcję ani oceniania wyglądu.
+
+## 33. Higiena, godność ciała i moralna czystość
+
+Kan. 826–832 rozróżniają higienę fizyczną od moralnej cnoty czystości. Ciało człowieka nie jest samo w sobie źródłem winy. Potrzeby fizjologiczne, miesiączkowanie, choroba i zabiegi medyczne wymagają poszanowania prywatności i odpowiedniej opieki. W katolickim nauczaniu KKK 2337–2345 omawia czystość w kontekście integracji seksualności w osobie; nie jest to definicja higieny.
+
+Pobożność wyraża się przez szacunek dla godności człowieka, skrupulatność przez rzetelne przekazywanie wiedzy, a roztropność przez rozpoznanie sytuacji wymagających pomocy. Wychowanie dzieci powinno obejmować adekwatną do wieku naukę higieny, prywatności i bezpiecznego zgłaszania naruszeń granic. Nie wymaga się ujawniania intymnych doświadczeń na forum grupy.
+
+| Sytuacja | Właściwa reakcja wychowawcza |
+|---|---|
+| Pytanie o fizjologię | Rzeczowa odpowiedź dostosowana do wieku |
+| Potrzeba zabiegu medycznego | Poszanowanie prywatności i zasad zgody |
+| Zawstydzanie z powodu wyglądu | Przerwanie poniżania i ochrona godności |
+| Zgłoszenie naruszenia granic | Bezpieczeństwo i właściwa procedura ochronna |
+
+## 34. Podziw, współradość i sprawiedliwe uznanie zasług
+
+Kan. 833–839 przedstawiają podziw jako możliwe źródło inspiracji i współpracy. Rz 12,15 wskazuje na współuczestnictwo w radości i smutku bliźniego. Współradość nie oznacza obowiązku ukrywania własnych trudności ani akceptowania nierównego traktowania. Uczestnik może doceniać cudzy sukces, a jednocześnie domagać się sprawiedliwej oceny własnej pracy.
+
+Wychowanie do współradości wymaga przejrzystych kryteriów oceny. Jeżeli wychowawca nagradza wyłącznie osoby o największych zasobach lub możliwościach, może wzmacniać rywalizację zamiast współpracy. Należy odróżniać osiągnięty rezultat od postępu, wysiłku i wkładu w dobro grupy. Nadzieja pozwala dostrzec własną drogę rozwoju, a sprawiedliwość chroni przed przywłaszczaniem cudzych zasług.
+
+## 35. Siedem pytań rozeznawania według kan. 850
+
+Poniższy arkusz stanowi dydaktyczną parafrazę kan. 850–853. Uczestnik pracuje na opisie fikcyjnej sytuacji, nie na publicznym osądzaniu sumienia innych osób.
+
+| Pytanie | Cel |
+|---|---|
+| Co rzeczywiście się wydarzyło? | Oddzielenie faktu od etykiety |
+| Jakiego dobra poszukiwano? | Rozpoznanie intencji |
+| Czy środki były uczciwe i proporcjonalne? | Ocena przedmiotu działania |
+| Jaki był zakres wiedzy i dobrowolności? | Ocena odpowiedzialności |
+| Czy naruszono prawa lub godność? | Rozpoznanie szkody |
+| Jakie okoliczności należy uwzględnić? | Unikanie uproszczeń |
+| Co przywraca bezpieczeństwo i sprawiedliwość? | Plan naprawy |
+
+Brak danych oznacza konieczność powstrzymania się od kategorycznego oskarżenia. W przypadku realnego zagrożenia nie należy jednak odkładać działań ochronnych do czasu rozstrzygnięcia całej odpowiedzialności moralnej.
+
+## 36. Warsztat sprawiedliwości naprawczej
+
+Kan. 854–857 wskazują drogę przemiany obejmującą zaprzestanie naruszenia, uznanie szkody, wysłuchanie pokrzywdzonego, przeprosiny, restytucję i zmianę warunków sprzyjających krzywdzie.
+
+```mermaid
+flowchart TD
+ A[Przerwanie naruszenia] --> B[Zabezpieczenie osoby]
+ B --> C[Ustalenie faktów]
+ C --> D[Uznanie odpowiedzialności]
+ D --> E[Plan naprawy]
+ E --> F[Zmiana warunków i kontrola skutków]
+ F --> G[Dobrowolne pojednanie, jeśli bezpieczne]
+```
+
+Przeprosiny nie zastępują naprawienia szkody. Pojednanie nie jest obowiązkowym wynikiem warsztatu. W sytuacji przemocy lub poważnego nadużycia pierwszeństwo mają ochrona, właściwe instytucje i profesjonalna pomoc. Nie organizuje się przymusowej mediacji między pokrzywdzonym a sprawcą.
+
+## 37. Studia przypadków
+
+### A. Oszczędność czy chciwość?
+
+Rodzic odkłada pieniądze na leczenie i odmawia kosztownego zakupu rekreacyjnego. Grupa analizuje zobowiązania, potrzeby i dostępne zasoby. Sama odmowa wydatku nie dowodzi chciwości. Ocena zmienia się, jeżeli osoba świadomie odmawia należnych świadczeń osobom zależnym mimo możliwości ich zapewnienia.
+
+### B. Kultura stołu czy nieumiarkowanie?
+
+Uczestnik przygotowuje świąteczny posiłek i interesuje się regionalnymi recepturami. Prowadzący odróżnia koneserstwo od utraty kontroli, uwzględniając zdrowie i kontekst. Nie ocenia moralności na podstawie pojedynczego posiłku.
+
+### C. Podziw czy zazdrość?
+
+Dwie osoby ubiegają się o to samo stanowisko. Jedna gratuluje zwycięzcy, lecz prosi o wyjaśnienie kryteriów wyboru. Uczestnicy rozróżniają współradość, ambicję i uprawnione dochodzenie sprawiedliwości od sabotowania pracy konkurenta.
+
+## 38. Pytania kontrolne i klucz
+
+16. Czy posiadanie majątku samo w sobie dowodzi chciwości? — Nie; istotne są sposób uzyskania i używania dóbr oraz zobowiązania.
+17. Czym koneserstwo różni się od nieumiarkowania? — Wiedzą i wrażliwością na jakość przy zachowaniu odpowiedzialnej miary.
+18. Czy higiena intymna jest kategorią winy moralnej? — Nie; stanowi troskę o zdrowie i godność.
+19. Czy domaganie się uczciwego wynagrodzenia jest zazdrością? — Nie; może stanowić realizację sprawiedliwości.
+20. Jakie znaczenie ma kan. 851? — Nakazuje powstrzymać się od stanowczego oskarżenia przy braku wiedzy.
+21. Czy przeprosiny zawsze wystarczają do naprawy szkody? — Nie; potrzebne mogą być restytucja i zmiana postępowania.
+22. Czy pojednanie wymaga rezygnacji z ochrony? — Nie; bezpieczeństwo i prawa osoby pozostają istotne.
+
+## 39. Źródła i stan opracowania
+
+- Księga XCIX, kan. 809–857.
+- Jan Paweł II, [Centesimus annus](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html), 30–35.
+- KKK 2337–2345; Rdz 18,1–8; J 2,1–11; Dz 2,42–47; Rz 12,15; Mt 25,14–30.
+
+Opracowano wszystkie siedem obszarów spektrum na podstawie Księgi XCIX. Pozostaje pogłębienie praw osobowych, rodowych i naturalnych, nauki społecznej, egzegezy oraz kontrola źródeł i selekcja multimediów.
