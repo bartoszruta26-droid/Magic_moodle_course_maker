@@ -424,3 +424,121 @@ Uczestnik otrzymuje kartę z trzema typowymi błędami: fragment Pisma bez odnie
 28. Który wskaźnik najlepiej opisuje powodzenie punktu wymiany materiałów?
 29. Co trzeba sprawdzić przed opublikowaniem ilustracji i filmu w kursie?
 30. Jak ocenić poprawność opracowania, które jest estetyczne, ale nie ma identyfikowalnych źródeł?
+
+## 21. Integracja celów i trafność oceniania
+
+Trafność oceniania oznacza, że wnioski wyprowadzone z wykonanej pracy pozostają uzasadnione przez rzeczywiście zebrane dowody. Jest to szczególnie ważne w katechezie, ponieważ zakres formacji religijnej jest znacznie szerszy niż to, co można odczytać z arkusza ocen. Wysoki wynik w teście nie uprawnia prowadzącego do wniosku, że uczestnik zawsze podejmuje właściwe decyzje, podobnie jak niewielka aktywność publiczna nie stanowi dowodu braku zaangażowania duchowego.
+
+### 21.1. Macierz zgodności
+
+Każdy cel należy połączyć z zadaniem i kryterium oceny. Przykład: „uczestnik potrafi rozpoznać manipulację religijną”. Odpowiednim zadaniem jest analiza fikcyjnego komunikatu, który odwołuje się do autorytetu bez wskazania źródła i wymaga natychmiastowego przekazania danych osobowych. Kryterium obejmuje wskazanie sygnałów ostrzegawczych oraz uzasadnienie bezpiecznej odpowiedzi. Samo pytanie „czy manipulacja jest zła?” nie dowodzi osiągnięcia celu.
+
+| Cel | Dowód prawidłowy | Dowód niewystarczający | Ryzyko |
+|---|---|---|---|
+| Odczytywanie źródeł | Cytat z kontekstem i właściwym zakresem | Zapamiętana sygnatura | Pozorna erudycja |
+| Rozeznanie moralne | Uzasadniony wybór i analiza konsekwencji | Powtórzenie hasła | Konformizm |
+| Rozumienie modlitwy | Objaśnienie sensu i struktury | Deklaracja przeżyć | Naruszenie sumienia |
+| Współpraca społeczna | Wykonalne role i ochrona uczestników | Deklaracja solidarności | Pozorowane działanie |
+| Zastosowanie wiedzy | Produkt spełniający kryteria | Sam pomysł | Brak transferu |
+
+### 21.2. Ocena diagnostyczna, kształtująca i podsumowująca
+
+Diagnoza na początku spotkania służy rozpoznaniu potrzeb, a nie kwalifikacji moralnej uczestników. Ocena kształtująca pomaga poprawić konkretne elementy pracy w toku. Ocena podsumowująca dokumentuje osiągnięcie określonych celów edukacyjnych. Rozdzielenie tych funkcji zapobiega traktowaniu każdego pytania lub próbnego zadania jako egzaminu.
+
+Przykład: przed zajęciami o Eucharystii uczestnicy zaznaczają, które pojęcia rozpoznają. W połowie zajęć przygotowują krótkie objaśnienie wybranego fragmentu liturgii, otrzymując korektę. Na zakończenie przedstawiają poprawioną wersję z odsyłaczami. Prowadzący dokumentuje zmianę kompetencji, nie przypisuje im jakości duchowego uczestnictwa we Mszy.
+
+## 22. Rubryki analityczne i informacja zwrotna
+
+Rubryka nie powinna jedynie przyznawać punktów za liczbę stron lub wykorzystanych cytatów. Dla każdej kategorii określa, co oznacza wykonanie poprawne, częściowe i wymagające zmiany. Kryteria udostępnia się przed rozpoczęciem zadania, aby uczestnik wiedział, jak przygotować pracę i jak rozpoznać własny postęp.
+
+| Kryterium | 3 — spełnione | 2 — częściowe | 1 — do poprawy |
+|---|---|---|---|
+| Wierność źródłom | Kontekst i sygnatury sprawdzone | Część odniesień wymaga korekty | Brak identyfikowalnych źródeł |
+| Uzasadnienie moralne | Rozpoznano dobra, prawa i konsekwencje | Pominięto ważną stronę | Zastąpiono analizę sloganem |
+| Użyteczność społeczna | Działanie odpowiada rozpoznanej potrzebie | Potrzeby opisano ogólnie | Brak odbiorcy lub celu |
+| Bezpieczeństwo | Granice kompetencji i ochronę danych określono | Jedna luka organizacyjna | Zadanie naraża uczestników |
+| Dostępność | Przewidziano równoważne sposoby wykonania | Nie wszystkie bariery rozwiązano | Zadanie wyklucza część grupy |
+
+Wynik punktowy służy informacji zwrotnej, a nie automatycznemu porównywaniu godności uczestników. Dla zadań duchowych najlepiej oceniać ich część poznawczą i organizacyjną, a kwestie praktyki religijnej pozostawić we właściwej przestrzeni wolności i rozeznania.
+
+### 22.1. Konstrukcja komentarza zwrotnego
+
+Informacja zwrotna powinna wskazywać, co jest już poprawne, co wymaga zmiany i jaki jest następny możliwy krok. Nie powinna zawierać etykiet typu „jesteś niewierzący”, „jesteś zbyt mało pobożny” lub „jesteś niezdolny do służby”. Przykład: „Rozpoznałeś problem ochrony prywatności; uzupełnij projekt o sposób uzyskania zgody i bezpieczne usunięcie danych po zakończeniu przedsięwzięcia”.
+
+## 23. Efekty krótko- i długoterminowe oraz pułapka pozornego postępu
+
+Uczenie się ma wymiar czasowy. Natychmiastowe odtworzenie wiadomości po wykładzie może oznaczać chwilową dostępność informacji, ale niekoniecznie trwałe rozumienie. Dlatego korzystne bywa powracanie do zagadnienia w odmiennych kontekstach. Powtarzanie powinno służyć pogłębieniu, nie powielaniu tych samych akapitów między plikami kursu.
+
+### 23.1. Powtórzenia z odmienną operacją poznawczą
+
+| Spotkanie | Temat przewodni | Nowa operacja |
+|---|---|---|
+| Pierwsze | Godność człowieka | Zdefiniowanie i wskazanie źródła |
+| Kolejne | Rodzina | Zastosowanie do podziału obowiązków |
+| Następne | Sakrament pokuty | Odróżnienie winy i naprawienia szkody |
+| Późniejsze | Życie społeczne | Analiza regulaminu pomocy |
+| Po kilku tygodniach | Projekt uczestnika | Samodzielne przeniesienie zasady |
+
+Odróżnia się w ten sposób celowe spiralne uczenie od niepotrzebnej redundancji redakcyjnej. W kursie internetowym powtarzane pojęcie można podać w postaci odsyłacza do wcześniejszego wyjaśnienia, po czym skupić się na nowym zastosowaniu.
+
+### 23.2. Sprawdzian po odroczeniu
+
+Po kilkunastu dniach uczestnik otrzymuje nowy przypadek, w którym trzeba rozpoznać to samo dobro, ale sytuacja ma innych uczestników i odmienne szczegóły. Ocena nie wymaga przywołania całego wykładu z pamięci. Sprawdza, czy uczestnik potrafi samodzielnie odnaleźć właściwe źródło, zastosować je i uzasadnić decyzję.
+
+## 24. Uczestnictwo osób ze szczególnymi potrzebami
+
+Dostępność katechezy jest częścią jej odpowiedzialności społecznej i pedagogicznej. Nie wolno utożsamiać ograniczenia słuchu, wzroku, ruchu, sprawności językowej czy zdolności czytania z mniejszą zdolnością do osobowej relacji, rozumowania lub uczestnictwa we wspólnocie. Każdy materiał powinien oferować możliwość korzystania z treści niezależną od jednego kanału percepcji.
+
+| Bariera | Dostosowanie materiału | Weryfikacja rzeczywistej dostępności |
+|---|---|---|
+| Słuchowa | Transkrypcja i napisy do filmu | Uczestnik może wykonać zadanie bez słuchania |
+| Wzrokowa | Tekst alternatywny, opis schematu, logiczne nagłówki | Czytnik ekranu odczytuje sekwencję |
+| Motoryczna | Sterowanie klawiaturą, większe pola aktywne | Zadanie nie wymaga precyzyjnego przeciągania |
+| Poznawcza | Jasny język, krótsze etapy, przykłady | Zrozumienie polecenia sprawdzone w praktyce |
+| Cyfrowa | Wydruk lub praca bez sieci | Brak urządzenia nie blokuje uczestnictwa |
+| Językowa | Słownik pojęć i przekład terminów | Kluczowe pojęcia nie tracą znaczenia |
+
+### 24.1. Dostępność diagramów
+
+Dobrze przygotowany diagram Mermaid powinien mieć tekstowy opis relacji. Grafika SVG wymaga tytułu, opisu i odpowiedniego kontrastu. Kolor nie powinien być jedynym sposobem rozróżnienia kategorii. Jeśli ikonografia odwołuje się do symboli z Księgi IVa, podpis musi jednoznacznie wyjaśniać znaczenie symbolu, a nie pozostawiać uczestnika z samym znakiem.
+
+### 24.2. Studium przypadku: uczestnik niesłyszący w kursie z filmami
+
+Organizator wymaga obejrzenia nagrania, ale materiał nie ma napisów. Sytuację należy poprawić przed oceną pracy uczestnika. Rozwiązaniem może być zweryfikowana transkrypcja, równoważny materiał tekstowy albo inny film z napisami. Nie wystarczy obniżyć ocenę z powodu niezrealizowania zadania, którego technicznie nie udostępniono.
+
+## 25. Cele katechezy w środowisku międzynarodowym i międzykulturowym
+
+Katecheza prowadzona w grupie wielojęzycznej wymaga szczególnej uwagi na znaczenie terminów teologicznych i prawnych. Słowa odpowiadające polskim terminom „powołanie”, „godność”, „sumienie”, „sakrament” czy „urząd” mogą mieć odmienne konotacje. Nie powinno się przenosić automatycznie rozstrzygnięć właściwych jednemu systemowi prawa do innego kraju lub wspólnoty.
+
+### 25.1. Porównanie tłumaczeń bez fałszywej równoważności
+
+Uczestnik wybiera dwa tłumaczenia tej samej perykopy i porównuje słowa kluczowe. Przygotowuje kartę: termin, wariant przekładowy, znaczenie w kontekście i konsekwencja interpretacyjna. Gdy nie zna języka źródłowego, powinien to zaznaczyć i korzystać z uznanych komentarzy. Nie wolno udawać niezależnej analizy języka greckiego lub hebrajskiego na podstawie automatycznego tłumaczenia.
+
+### 25.2. Materiały z wielu krajów
+
+Źródła w językach polskim, angielskim, niemieckim, rosyjskim czy chińskim mogą służyć poznaniu porównawczemu, o ile identyfikuje się autora, datę, rodzaj publikacji oraz kontekst. Film z zagranicy nie staje się automatycznie normą dla katechezy w Polsce. Treść materiału należy oddzielić od prawa właściwego dla miejsca jego powstania. Oceniając jakość źródła, trzeba unikać odrzucania go wyłącznie ze względu na kraj pochodzenia.
+
+## 26. Odpowiedzialność nauczyciela za granice władzy i wolność uczestnika
+
+Autorytet nauczycielski jest odpowiedzialnością za prawdziwe przekazywanie treści, bezpieczeństwo i bezstronną informację zwrotną. Nie jest uprawnieniem do dowolnej kontroli życia osobistego uczestników. W katechezie należy oddzielić warunki organizacyjne uczestnictwa od pytań o sumienie, zdrowie, historię rodziny i dane wrażliwe.
+
+### 26.1. Przykład konfliktu między celem a metodą
+
+Prowadzący chce uczyć prawdomówności i proponuje obowiązek publicznego wymienienia wszystkich własnych kłamstw z ostatniego roku. Taka metoda nie jest niezbędna do osiągnięcia celu dydaktycznego i może naruszać prywatność. Można ją zastąpić fikcyjnym przypadkiem, analizą konsekwencji fałszywej informacji i zaprojektowaniem sposobu sprostowania. Wymaga się uzasadnienia działań w zadaniu, nie wyznania osobistych win.
+
+### 26.2. Mechanizm zgłaszania zastrzeżeń
+
+Każdy program powinien określać możliwość zgłoszenia błędu merytorycznego, niewłaściwego zachowania prowadzącego lub problemu z dostępnością. Kanał skargi musi być dostępny bez konieczności publicznego ujawniania sprawy. Osoba przyjmująca zgłoszenie powinna rozróżnić zwykłą korektę dydaktyczną od sytuacji wymagającej ochrony uczestnika i właściwych procedur.
+
+### Pytania kontrolne 31–40
+
+31. Jak rozróżnić ocenę diagnostyczną, kształtującą i podsumowującą?
+32. Dlaczego ocena na podstawie jednego testu może być nietrafna?
+33. Jak skonstruować informację zwrotną bez oceniania osoby?
+34. Czym różni się uczenie spiralne od mechanicznego powtarzania tekstu?
+35. Co może wykazać zadanie wykonane po kilku tygodniach?
+36. Jak zapewnić równoważny dostęp do filmu osobie niesłyszącej?
+37. Jakie wymagania należy postawić diagramowi używanemu przez osoby niewidome?
+38. Dlaczego przekład terminu teologicznego wymaga ustalenia kontekstu?
+39. Jak odróżnić materiał z innego państwa od normy obowiązującej lokalnie?
+40. Dlaczego publiczne wyznawanie osobistych przewinień nie jest właściwą metodą nauczania prawdomówności?
