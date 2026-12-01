@@ -43,6 +43,11 @@ Konwencja o prawach dziecka, art. 3, 12, 14 i 19, wskazuje na dobro dziecka, jeg
 
 ### 4. Ochrona przed przemocą
 
+#### Materiał do analizy
+
+[My day, my rights: Pedro in Guatemala](https://www.youtube.com/watch?v=TFI5K-Xukl8) — UNICEF, YouTube, język angielski. Na podstawie nagrania oraz art. 12 i 19 Konwencji o prawach dziecka przygotuj trzy rozwiązania umożliwiające dziecku bezpieczne zgłaszanie potrzeb. Tytuł, wydawca i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełna recenzja nagrania oczekuje.
+
+
 **Rozwinięcie źródłowe i praktyczne:** Procedura ochronna powinna być znana przed rozpoczęciem zajęć. W razie ujawnienia krzywdy prowadzący wysłuchuje, nie zadaje sugestywnych pytań i nie konfrontuje samodzielnie osoby zgłaszającej z domniemanym sprawcą. Dokumentuje niezbędne informacje i postępuje zgodnie z obowiązkami prawnymi. W przypadku bezpośredniego zagrożenia w Polsce właściwym numerem alarmowym jest 112.
 
 
@@ -245,6 +250,11 @@ flowchart TD
 ```
 
 ### 18. Granice kontaktu cyfrowego
+
+#### Materiał do analizy
+
+[Who is responsible for protecting children online?](https://www.youtube.com/watch?v=Dbm_SqvCI58) — UNICEF, YouTube, język angielski. Dla dorosłych katechetów: opracuj podział odpowiedzialności między administratorem platformy, prowadzącym i opiekunem. Wskaż niezależny kanał zgłoszenia zagrożenia. Tytuł, wydawca i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełna recenzja nagrania oczekuje.
+
 
 **Rozwinięcie specjalistyczne:** W komunikacji cyfrowej warto ustalić służbowe godziny kontaktu, zasady korzystania z grup oraz sposób zgłaszania treści nieodpowiednich. Konto prowadzącego powinno mieć zabezpieczenie wieloskładnikowe, jeśli system je udostępnia. Zrzuty ekranu zawierające dane uczestników nie powinny być publikowane w otwartych kanałach. W razie naruszenia danych administrator ocenia obowiązki wynikające z art. 33–34 RODO; nie każde zdarzenie wymaga identycznego trybu zawiadomienia.
 
