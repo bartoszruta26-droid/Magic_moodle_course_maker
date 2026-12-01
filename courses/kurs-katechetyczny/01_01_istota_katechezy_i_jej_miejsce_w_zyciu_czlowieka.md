@@ -114,3 +114,10 @@ Kryteria: poprawność pojęć, rzetelność źródłowa, argumentacja, szacunek
 ## Podsumowanie
 
 Katecheza łączy wiedzę, formację sumienia, duchowość i odpowiedzialność społeczną. Jej jakość mierzy się rzetelnością przekazu, dostępnością, bezpieczeństwem oraz zdolnością uczestnika do świadomego zastosowania wiedzy w życiu.
+
+## 14. Materiały internetowe — drugi przebieg
+
+- [Catechesi tradendae — pełny tekst polski](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html) — do sekcji 1, 4 i 9; szczególnie nr 5, 23, 24, 51.
+- [Katechezy audiencji generalnych Leona XIV, 2026](https://www.vatican.va/content/leo-xiv/en/audiences/2026.html) — zbiór wielojęzycznych przykładów katechezy, również dotyczących wiary i życia społecznego; do sekcji 7 i 9.
+
+Nie zweryfikowano jeszcze konkretnych filmów w serwisach społecznościowych; nie zamieszczono niepotwierdzonych adresów. Materiały zewnętrzne pozostają na stronach wydawców.
