@@ -641,3 +641,14 @@ flowchart LR
 ```
 
 Przykład: zapis wskazuje na korzeń rośliny o nazwie regionalnej, która współcześnie oznacza dwa różne gatunki. Wniosek nie może rozstrzygać o składzie wyłącznie na podstawie współczesnego słownika. Student przedstawia alternatywne identyfikacje i określa, jakie dane zielnikowe mogłyby je rozróżnić. Jeżeli danych brakuje, receptura pozostaje materiałem historycznym, nie instrukcją leczenia.
+
+
+## Warsztat: ocena dokumentacji etnograficznej
+
+W badaniach nad przekazem ustnym należy odróżniać częstość występowania zwyczaju od częstości jego rzeczywistego stosowania. Respondent może znać recepturę rodzinną, nigdy jej nie używając. Pytanie sugerujące skuteczność wpływa na odpowiedź. Badacz powinien unikać doboru rozmówców wyłącznie spośród entuzjastów danej praktyki.
+
+Przykładowy kwestionariusz obejmuje miejsce i okres poznania zwyczaju, osobę przekazującą wiedzę, okoliczności stosowania, obserwowane konsekwencje i przyczyny zaniechania. Dane o niepowodzeniach powinny być zbierane równie starannie jak relacje pozytywne. Wypowiedzi uczestników dotyczące chorób należy oznaczać jako relacje, a nie zweryfikowane rozpoznania.
+
+### Materiał multimedialny do seminarium
+
+[Oficjalny kanał NCCIH na YouTube](https://www.youtube.com/@NIH_NCCIH) zawiera nagrania dotyczące tradycji medytacyjnych oraz badań nad praktykami komplementarnymi. W katalogu kanału odszukaj „Meditation: Origins and Traditions” oraz „Meditation: Research Challenges”. Porównaj pytania historyczne z pytaniami eksperymentalnymi. Potwierdzono obecność tytułów w publicznym katalogu kanału; nie sprawdzono pełnego nagrania ani polskich napisów.
