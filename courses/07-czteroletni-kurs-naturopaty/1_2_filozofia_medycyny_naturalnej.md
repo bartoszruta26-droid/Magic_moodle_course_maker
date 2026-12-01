@@ -335,6 +335,184 @@ flowchart TD
 
 **Przypadek:** osoba starsza obawia się upadku i ogranicza wychodzenie z domu. Program powinien uwzględniać ocenę ryzyka, warunki mieszkaniowe, odpowiednie obuwie, wsparcie społeczne i indywidualnie dobrane ćwiczenia. Celem jest zwiększenie bezpiecznej samodzielności, a nie osiągnięcie arbitralnej normy sportowej.
 
+
+## Wielowymiarowa filozofia zdrowia i opieki
+
+### 1.2.21. Naturalne czynniki środowiskowe
+
+Środowisko oddziałuje na człowieka przez ekspozycje fizyczne, chemiczne, biologiczne i społeczne. Kontakt z zielenią może sprzyjać aktywności, odpoczynkowi i relacjom społecznym, jednak efekt zależy od dostępności przestrzeni, bezpieczeństwa i warunków pogodowych. Nie należy utożsamiać przebywania na zewnątrz z brakiem zagrożeń: pył zawieszony, alergeny, promieniowanie UV i ekstremalne temperatury mogą zwiększać ryzyko zdrowotne.
+
+#### Ocena ekspozycji
+
+| Czynnik | Mechanizm | Działanie ochronne |
+|---|---|---|
+| Hałas | Zaburzenie snu, reakcje stresowe, uszkodzenie słuchu | Ograniczenie ekspozycji, ochrona słuchu |
+| Pył zawieszony | Oddziaływanie na układ oddechowy i krążenia | Dostosowanie aktywności do jakości powietrza |
+| Promieniowanie UV | Uszkodzenia DNA, reakcje skórne | Ochrona skóry i oczu |
+| Wilgoć i pleśń | Ekspozycja na alergeny i czynniki drażniące | Usunięcie źródła wilgoci |
+| Upał | Wzrost obciążenia termoregulacji | Chłodzenie, dostęp do płynów zgodnie z potrzebami |
+
+W ocenie środowiska rozróżnia się zagrożenie od ryzyka: obecność czynnika nie określa jeszcze prawdopodobieństwa szkody. Znaczenie mają dawka, czas, droga ekspozycji oraz podatność osoby. U pacjenta z astmą spacer w lesie może być przyjemny, ale podczas wysokiego stężenia pyłków wymaga indywidualnego dostosowania.
+
+**Warsztat:** opracuj kartę oceny mieszkania obejmującą wentylację, temperaturę, wilgoć, hałas, oświetlenie, bezpieczeństwo poruszania się i dostęp do wody. Oddziel obserwację od pomiaru oraz wskaż sytuacje wymagające specjalistycznej ekspertyzy.
+
+### 1.2.22. Filozofia zdrowia fizycznego
+
+Zdrowie fizyczne obejmuje integralność struktur, sprawność procesów fizjologicznych i zdolność wykonywania czynności. Nie sprowadza się do wyglądu, masy ciała ani osiągnięć sportowych. Wspieranie zdrowia wymaga uwzględnienia rezerwy funkcjonalnej, chorób współistniejących i osobistych celów.
+
+#### Rezerwa funkcjonalna
+
+Rezerwa oznacza możliwość zwiększenia wydolności układu ponad zapotrzebowanie spoczynkowe. Zmniejszenie rezerwy może pozostawać niewidoczne podczas odpoczynku, a ujawniać się podczas infekcji, wysiłku lub zabiegu. U osób starszych współwystępowanie osłabienia mięśni, niedożywienia i ograniczonej mobilności może zwiększać podatność na utratę samodzielności.
+
+| Obszar | Przykładowy wynik istotny dla pacjenta |
+|---|---|
+| Krążenie i oddychanie | Możliwość bezpiecznego pokonania schodów |
+| Układ ruchu | Samodzielne wstawanie i ubieranie |
+| Funkcje sensoryczne | Bezpieczna orientacja w otoczeniu |
+| Odżywienie | Utrzymanie odpowiedniej podaży pokarmu |
+| Kontrola objawów | Mniejszy wpływ bólu na codzienne czynności |
+
+Ocena funkcjonalna powinna być powtarzalna, adekwatna do kompetencji wykonawcy i bezpieczna. Nie wykonuje się prób wysiłkowych u osoby z objawami alarmowymi tylko po to, aby uzyskać wynik wyjściowy.
+
+### 1.2.23. Filozofia zdrowia psychicznego
+
+Zdrowie psychiczne obejmuje zdolność przeżywania emocji, uczenia się, budowania relacji i radzenia sobie z wymaganiami życia. Smutek, lęk i gniew mogą być adekwatnymi reakcjami na okoliczności. O potrzebie profesjonalnej oceny decydują między innymi nasilenie, czas trwania, cierpienie, zaburzenie funkcjonowania i bezpieczeństwo.
+
+#### Regulacja emocjonalna
+
+Regulacja nie oznacza tłumienia wszystkich trudnych emocji. Obejmuje rozpoznawanie sygnałów, nazywanie doświadczenia, wybór reakcji oraz korzystanie ze wsparcia. Techniki relaksacyjne mogą zmniejszać napięcie u części osób, ale u innych skupienie na oddechu lub odczuciach ciała może nasilać dyskomfort. Należy zapewnić możliwość przerwania ćwiczenia.
+
+| Forma pomocy | Zakres |
+|---|---|
+| Wsparcie społeczne | Obecność, słuchanie, pomoc praktyczna |
+| Psychoedukacja | Informacje o stresie i sposobach korzystania z pomocy |
+| Psychoterapia | Ustrukturyzowane oddziaływanie prowadzone przez odpowiednio przygotowaną osobę |
+| Leczenie psychiatryczne | Ocena medyczna i leczenie zgodne ze wskazaniami |
+
+**Przypadek:** osoba z narastającą bezsennością, poczuciem beznadziejności i myślami samobójczymi potrzebuje pilnej oceny bezpieczeństwa. Przy bezpośrednim zagrożeniu życia należy wezwać pomoc pod 112 lub 999. Rozmowa wspierająca nie zastępuje interwencji kryzysowej.
+
+### 1.2.24. Filozofia zdrowia społecznego
+
+Zdrowie społeczne dotyczy jakości relacji, uczestnictwa, dostępu do zasobów i możliwości pełnienia wybranych ról. Samotność jest doświadczeniem subiektywnym, izolacja społeczna opisuje ograniczenie kontaktów; pojęcia te mogą, ale nie muszą współwystępować.
+
+#### Sieć wsparcia
+
+Wsparcie emocjonalne, informacyjne, instrumentalne i materialne odpowiada na różne potrzeby. Osoba po operacji może potrzebować transportu i pomocy w zakupach bardziej niż kolejnych porad zdrowotnych. Rodzina nie zawsze dysponuje zasobami pozwalającymi zapewnić opiekę, dlatego należy uwzględniać obciążenie opiekunów i dostępność usług.
+
+```mermaid
+flowchart TD
+ A[Potrzeby osoby] --> B[Zasoby własne]
+ A --> C[Rodzina i bliscy]
+ A --> D[Usługi społeczne]
+ A --> E[Zespół medyczny]
+ B --> F[Uzgodniony plan wsparcia]
+ C --> F
+ D --> F
+ E --> F
+ F --> G[Ocena uczestnictwa i obciążenia]
+```
+
+**Ćwiczenie:** sporządź mapę zasobów dla osoby samotnie mieszkającej po wypisie ze szpitala. Ustal odpowiedzialność, zgodę na przekazywanie informacji i sposób reagowania na brak kontaktu. Nie zakładaj automatycznej dostępności członków rodziny.
+
+### 1.2.25. Filozofia zdrowia duchowego
+
+Duchowość może obejmować sens życia, nadzieję, więź, wartości, transcendencję i praktyki religijne. Religijność jest jednym ze sposobów przeżywania duchowości, lecz nie wyczerpuje tego pojęcia. Potrzeby duchowe mogą występować również u osób niewierzących.
+
+W opiece należy odróżniać wspieranie sensu i nadziei od twierdzeń o biologicznej skuteczności rytuału. Modlitwa, medytacja lub obecność duszpasterza mogą mieć dla osoby znaczenie egzystencjalne. Nie można obiecywać ustąpienia choroby ani uzależniać pomocy od przyjęcia przekonań religijnych.
+
+#### Rozmowa o potrzebach duchowych
+
+Można zapytać, co daje osobie siłę, jakie wartości są ważne w decyzjach zdrowotnych i czy życzy sobie kontaktu z przedstawicielem swojej wspólnoty. Odpowiedź odmowną należy respektować. Informacje o przekonaniach są szczególnie wrażliwe i powinny być gromadzone wyłącznie w uzasadnionym zakresie.
+
+**Przypadek:** pacjent w opiece paliatywnej chce uczestniczyć w modlitwie rodzinnej. Należy uzgodnić czas, prywatność, komfort i zgodę uczestników oraz skoordynować praktykę z niezbędnymi czynnościami pielęgnacyjnymi.
+
+### 1.2.26. Chrześcijańska antropologia zdrowia
+
+Chrześcijańska refleksja nad człowiekiem podkreśla godność osoby, jedność wymiaru cielesnego i duchowego, odpowiedzialność za bliźniego oraz wartość życia niezależnie od sprawności. Przypowieść o miłosiernym Samarytaninie (Łk 10,25–37) stanowi przykład pomocy obejmującej zauważenie cierpienia, praktyczne działanie i zapewnienie dalszej opieki.
+
+Miłosierdzie nie jest przeciwieństwem profesjonalizmu. W praktyce wymaga kompetencji, uczciwości, poszanowania granic i współpracy. Prawda oznacza rzetelne informowanie o możliwościach metody, sprawiedliwość — niedyskryminacyjny dostęp do pomocy, a pokój — komunikację wolną od przymusu.
+
+| Wartość | Konsekwencja dla opieki |
+|---|---|
+| Godność | Ochrona intymności i podmiotowości |
+| Miłość bliźniego | Pomoc odpowiadająca rzeczywistym potrzebom |
+| Prawda | Ujawnianie ograniczeń i niepewności |
+| Sprawiedliwość | Równe traktowanie niezależnie od wyznania |
+| Roztropność | Rozpoznawanie ryzyka i kierowanie do specjalistów |
+
+Nie należy interpretować choroby jako dowodu niedostatecznej wiary. Posługa duchowa i świadczenie zdrowotne mają odrębne cele, zasady odpowiedzialności oraz wymagania kompetencyjne. Mogą współistnieć za zgodą osoby korzystającej z pomocy.
+
+### 1.2.27. Filozofia pielęgnowania człowieka
+
+Pielęgnowanie służy utrzymaniu komfortu, bezpieczeństwa, higieny i możliwie największej samodzielności. Pomoc powinna być proporcjonalna do potrzeb: wyręczanie osoby zdolnej do wykonania czynności może ograniczać jej aktywność, natomiast wymaganie samodzielności ponad możliwości może prowadzić do szkody.
+
+#### Plan opieki
+
+Plan obejmuje ocenę potrzeb, ustalenie priorytetów, wykonanie czynności i ocenę rezultatów. W codziennej opiece istotne są stan skóry, odżywienie, nawodnienie, wydalanie, mobilność, odpoczynek i komunikacja. Czynności medyczne wymagają właściwych kwalifikacji.
+
+| Potrzeba | Przykład wsparcia | Sygnał wymagający oceny |
+|---|---|---|
+| Higiena | Pomoc z zachowaniem intymności | Nowe uszkodzenie skóry |
+| Odżywienie | Dostęp do posiłku i pomoc w jedzeniu | Krztuszenie, utrata masy ciała |
+| Mobilność | Bezpieczna organizacja otoczenia | Nagła utrata sprawności |
+| Odpoczynek | Ograniczenie zbędnych zakłóceń | Nowe splątanie lub nadmierna senność |
+
+Zapobieganie odleżynom wymaga indywidualnej oceny ryzyka, odpowiedniego odciążania, pielęgnacji skóry i oceny odżywienia. Nie należy masować utrzymującego się zaczerwienienia nad wyniosłością kostną. Podejrzenie uszkodzenia ciśnieniowego wymaga właściwej oceny.
+
+### 1.2.28. Filozofia higieny medycznej
+
+Higiena ogranicza ekspozycję na czynniki szkodliwe i wspiera bezpieczne funkcjonowanie. Nie oznacza dążenia do sterylności każdego środowiska. Mycie, dezynfekcja i sterylizacja są różnymi procesami, dobieranymi do rodzaju przedmiotu i ryzyka zakażenia.
+
+#### Łańcuch zakażenia
+
+```mermaid
+flowchart LR
+ A[Czynnik zakaźny] --> B[Rezerwuar]
+ B --> C[Droga wyjścia]
+ C --> D[Droga transmisji]
+ D --> E[Droga wejścia]
+ E --> F[Podatny gospodarz]
+```
+
+Przerwanie transmisji może polegać na higienie rąk, odpowiednim postępowaniu ze sprzętem, wentylacji, środkach ochrony i organizacji pracy. Preparaty dezynfekcyjne stosuje się zgodnie z przeznaczeniem, stężeniem i czasem kontaktu określonym przez producenta. Nie miesza się środków chemicznych w celu uzyskania silniejszego działania.
+
+**Warsztat:** przygotuj procedurę porządkowania stanowiska masażu między klientami, uwzględniając tekstylia, powierzchnie kontaktowe, higienę rąk i postępowanie po kontakcie z materiałem biologicznym. Odróżnij wymagania gabinetu od warunków domowych.
+
+### 1.2.29. Filozofia profilaktyki medycznej
+
+Profilaktyka obejmuje działania ograniczające występowanie chorób, umożliwiające ich odpowiednio wczesne wykrywanie oraz zmniejszające następstwa. Profilaktyka czwartorzędowa zwraca uwagę na szkody nadmiernej medykalizacji i nieuzasadnionych interwencji.
+
+| Poziom | Cel | Przykład |
+|---|---|---|
+| Pierwotna | Ograniczenie ryzyka zachorowania | Szczepienia, ograniczenie palenia |
+| Wtórna | Wczesne wykrywanie | Badania przesiewowe w zalecanych populacjach |
+| Trzeciorzędowa | Ograniczenie następstw choroby | Rehabilitacja i zapobieganie powikłaniom |
+| Czwartorzędowa | Ograniczenie szkód nadmiernych interwencji | Unikanie nieuzasadnionych badań |
+
+Badanie przesiewowe nie jest automatycznie korzystne. Należy uwzględnić wyniki fałszywie dodatnie, nadrozpoznawalność, dostępność dalszej diagnostyki i dowody poprawy wyników zdrowotnych. Program profilaktyczny powinien być zgodny z aktualnymi zaleceniami dla danej populacji.
+
+**Przykład dydaktyczny:** w hipotetycznej populacji 1000 osób choroba występuje u 10 osób. Test o czułości 90% i swoistości 90% wykryje około 9 przypadków, ale da około 99 wyników fałszywie dodatnich. Dodatni wynik wymaga potwierdzenia, a nie automatycznego rozpoznania. Przykład nie dotyczy konkretnego testu klinicznego.
+
+### 1.2.30. Filozofia rehabilitacji i prehabilitacji
+
+Rehabilitacja służy optymalizacji funkcjonowania osoby w interakcji ze środowiskiem. Prehabilitacja przygotowuje do przewidywanego obciążenia, np. operacji, przez odpowiednio dobrane działania ruchowe, żywieniowe i psychologiczne. Nie powinna opóźniać pilnego leczenia.
+
+#### Cele i pomiar
+
+Cel powinien wynikać z potrzeb pacjenta, być możliwy do oceny i uwzględniać bezpieczeństwo. Poprawa zakresu ruchu nie zawsze przekłada się na uczestnictwo społeczne; dlatego warto łączyć pomiary funkcji z oceną codziennych zadań.
+
+| Etap | Przykładowe działanie |
+|---|---|
+| Ocena wyjściowa | Identyfikacja ograniczeń, zasobów i ryzyka |
+| Uzgodnienie celu | Wybór czynności ważnej dla osoby |
+| Interwencja | Działania dobrane przez właściwy zespół |
+| Monitorowanie | Ocena tolerancji, funkcji i zdarzeń niepożądanych |
+| Kontynuacja | Dostosowanie planu i wsparcie samodzielności |
+
+**Studium przypadku:** osoba oczekująca na planową operację ma ograniczoną wydolność i niezamierzoną utratę masy ciała. Zespół ocenia stan odżywienia, ryzyko wysiłku i termin zabiegu. Program przygotowawczy nie powinien polegać na restrykcyjnej diecie ani forsownym treningu. Współpraca z chirurgiem, anestezjologiem, fizjoterapeutą i dietetykiem pozwala ustalić realistyczny plan.
+
+**Zadanie integracyjne:** przygotuj projekt opieki dla osoby starszej z ograniczeniem mobilności, samotnością i potrzebą wsparcia duchowego. Uwzględnij wszystkie cztery wymiary zdrowia, higienę, profilaktykę upadków, granice kompetencji oraz mierniki efektu. Wskaż, które działania wymagają skierowania do specjalisty.
+
 ## Zestawienie krytyczne
 
 | Zagadnienie | Wiedza potwierdzona | Pytania wymagające badań | Standard bezpieczeństwa |
