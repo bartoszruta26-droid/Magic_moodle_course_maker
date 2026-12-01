@@ -1175,3 +1175,52 @@ Poniższe odnośniki prowadzą do rzeczywistych, publicznie dostępnych materia�
 
 ---
 **Stan rozdziału:** dwa kolejne przebiegi ukończone 2026-12-01 — merytoryczny, następnie źródłowy.
+
+
+## Bibliografia rozszerzona — kwerenda I: metodologia i decyzje kliniczne
+
+Data kwerendy: 1 grudnia 2026 r. Poniższe odsyłacze prowadzą do materiałów odnalezionych w publicznych wynikach wyszukiwania. Stanowią źródła do samodzielnej lektury, a nie potwierdzenie wszystkich twierdzeń rozdziału.
+
+| Źródło | Powiązanie z programem | Zadanie |
+|---|---|---|
+| [Cochrane Handbook for Systematic Reviews of Interventions](https://www.cochrane.org/handbook) | 1.3.17–1.3.20 | Rozpoznaj etapy przeglądu systematycznego |
+| [Cochrane Handbook, wersja 6.5](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current) | 1.3.18, 1.3.36 | Odszukaj metody oceny błędu systematycznego |
+| [Cochrane — podstawowe metody przeglądów](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/part-2) | 1.3.12, 1.3.17 | Porównaj miary efektu i sposoby syntezy |
+| [Cochrane — GRADE](https://www.cochrane.org/learn/courses-and-resources/cochrane-methodology/grade/grade-cochrane-handbook) | 1.3.18–1.3.19 | Opracuj kartę oceny pewności dowodów |
+| [Cochrane — katalog podręczników metodologicznych](https://www.cochrane.org/pl/authors/handbooks-and-manuals) | 1.3.11–1.3.12 | Wybierz podręcznik odpowiedni dla pytania diagnostycznego |
+| [NICE NG197 — Shared decision making](https://www.nice.org.uk/guidance/NG197/chapter/recommendations) | 1.3.21, 1.3.24, 1.3.30 | Przećwicz rozmowę o preferencjach, ryzyku i alternatywach |
+
+### Zapis bibliograficzny
+
+1. Higgins JPT, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, Welch VA, editors. Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. Available from: https://www.cochrane.org/handbook
+2. National Institute for Health and Care Excellence. Shared decision making. NICE guideline NG197. London: NICE; 2021. Available from: https://www.nice.org.uk/guidance/NG197/chapter/recommendations
+
+Pozostałe odsyłacze w tabeli są nawigacją do części podręcznika i zasobów metodologicznych, a nie odrębnymi niezależnymi badaniami. Zalecenia NICE powstały w kontekście brytyjskiego systemu opieki i nie stanowią polskiego aktu prawnego.
+
+### Seminarium metodologiczne A — od pytania do syntezy
+
+Uczestnik wybiera pytanie o określoną interwencję wspomagającą. Formułuje kryteria populacji, interwencji, porównania i wyniku, następnie ustala kryteria włączenia badań. Przed zapoznaniem się z wynikami zapisuje plan postępowania z różnicami pomiędzy badaniami. Celem jest odróżnienie przeglądu systematycznego od zbioru przypadkowo wybranych publikacji.
+
+### Seminarium B — krytyczna interpretacja efektu
+
+Dla hipotetycznego badania z częstością zdarzenia 15% w grupie kontrolnej i 12% w grupie interwencji oblicz redukcję względną, bezwzględną i NNT. Wynik: 20%, 3 punkty procentowe i NNT około 34 w przyjętym okresie. Rozważ, jak odmienne ryzyko wyjściowe, działania niepożądane oraz nieprecyzyjność oszacowania zmieniają decyzję. Nie przenoś przykładowych wartości na rzeczywistą terapię.
+
+### Seminarium C — autonomia i komunikacja
+
+Przygotuj rozmowę o dwóch uzasadnionych opcjach postępowania. Ustal, jakie informacje są ważne dla osoby, przedstaw ryzyko w porównywalnych jednostkach, sprawdź zrozumienie i uzgodnij termin ponownej oceny. Osobno zaznacz sytuacje nagłe, w których rutynowe procedury wspólnego podejmowania decyzji wymagają dostosowania do pilności i właściwych regulacji.
+
+### Karta oceny źródła
+
+| Kryterium | Pole do uzupełnienia |
+|---|---|
+| Autor, instytucja, rok | |
+| Pytanie badawcze i populacja | |
+| Projekt i komparator | |
+| Wynik istotny dla pacjenta | |
+| Wielkość efektu i precyzja | |
+| Ryzyko błędu systematycznego | |
+| Finansowanie i konflikty interesów | |
+| Zastosowanie do danej osoby | |
+| Status licencji i data dostępu | |
+
+**Zasady dalszej kwerendy:** rozszerzyć materiał o źródła WHO, polskie instytucje publiczne, publikacje recenzowane oraz instytucje naukowe innych krajów. Nie utożsamiać dostępności publicznej z licencją na reprodukcję. Nie kopiować ilustracji, tabel ani pełnych tekstów bez sprawdzenia warunków wykorzystania.
