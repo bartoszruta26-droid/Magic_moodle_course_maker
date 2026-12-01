@@ -111,17 +111,26 @@ RODO art. 5 wymaga minimalizacji i ograniczenia celu, a art. 9 szczególnie chro
 
 ### 7. Dostępność
 
+**Analiza zastosowania:** Dostosowanie dostępności powinno wynikać z bariery funkcjonalnej, nie z etykiety diagnostycznej. Osoba może potrzebować transkrypcji filmu, materiału o większym kontraście lub możliwości odpowiedzi ustnej. Prowadzący uzgadnia rozwiązanie z uczestnikiem i sprawdza, czy nadal mierzy ono tę samą kompetencję. Nie publikuje informacji o rozpoznaniu medycznym w grupie.
+
+
 Dostępność obejmuje czytelny tekst, napisy, alternatywy dla obrazów, możliwość korzystania z klawiatury oraz elastyczność formy. Dostosowanie nie oznacza obniżenia merytorycznego standardu. Potrzeby należy ustalać bez zbędnego żądania diagnozy.
 
 **Ćwiczenie:** Przygotuj tekstową alternatywę diagramu i sprawdź kolejność nagłówków.
 
 ### 8. Ocena bez upokorzenia
 
+**Analiza zastosowania:** W ocenianiu należy odróżnić informację zwrotną od sankcji dyscyplinarnej. Błąd w odpowiedzi teologicznej wymaga wskazania źródła i możliwości poprawy. Naruszenie zasad zachowania rozpatruje się osobno, według regulaminu. Łączenie obu ocen może prowadzić do nieprzejrzystych decyzji i utrudniać odwołanie.
+
+
 Ocena dotyczy pracy, nie wartości człowieka. Publiczne porównywanie wyników i przypisywanie błędowi poznawczemu winy moralnej może naruszać bezpieczeństwo relacji. Informacja zwrotna powinna wskazywać źródło i możliwość poprawy.
 
 **Ćwiczenie:** Zamień trzy oceny personalne na komentarze do konkretnych zadań.
 
 ### 9. Prawo do skargi
+
+**Analiza zastosowania:** Procedura skargowa powinna zawierać kanał kontaktu, zasady potwierdzenia odbioru i sposób przekazania wyniku. Nie wolno obiecywać konkretnego rozstrzygnięcia przed ustaleniem faktów. W przypadku podejrzenia przestępstwa wewnętrzna procedura nie zastępuje obowiązków wobec właściwych organów.
+
 
 ![Skarga: Skarga wymaga niezależnej oceny.](assets/01_12_9_schemat.svg)
 
@@ -153,17 +162,26 @@ Organizator powinien zapewnić czytelny kanał zgłoszenia nieprawidłowości, t
 
 ### 10. Granice pomocy duchowej
 
+**Analiza zastosowania:** Wsparcie duszpasterskie może towarzyszyć profesjonalnej pomocy psychologicznej i medycznej, ale jej nie zastępuje. Prowadzący powinien znać lokalne ścieżki skierowania i granice swoich kompetencji. W przypadku nagłego zagrożenia życia nie odkłada wezwania pomocy na czas rozmowy duchowej.
+
+
 Rozmowa duszpasterska może wspierać człowieka, ale nie zastępuje leczenia, psychoterapii ani interwencji prawnej. Nie wolno uzależniać pomocy od udziału w praktykach religijnych ani nakłaniać do przerwania terapii. W sytuacji zagrożenia priorytetem jest bezpieczeństwo.
 
 **Ćwiczenie:** Rozpoznaj właściwe skierowanie w trzech fikcyjnych sytuacjach.
 
 ### 11. Dobrowolność świadectwa
 
+**Analiza zastosowania:** Świadectwo osobiste może zawierać dane innych osób, które nie wyraziły zgody na ich ujawnienie. Przed wykorzystaniem go na zajęciach należy usunąć szczegóły pozwalające rozpoznać osoby trzecie. Uczestnik powinien mieć możliwość wyboru fikcyjnego przypadku zamiast relacjonowania własnego doświadczenia.
+
+
 Osobiste świadectwo jest odrębną formą wypowiedzi od zadania edukacyjnego. Uczestnik powinien móc odmówić ujawnienia historii życia. Publikacja nagrania wymaga odrębnej analizy prawnej i zgody tam, gdzie jest ona właściwą podstawą.
 
 **Ćwiczenie:** Przygotuj alternatywne zadanie oparte na tekście źródłowym.
 
 ### 12. Audyt organizacyjny
+
+**Analiza zastosowania:** Audyt ochrony powinien obejmować próbę praktyczną: czy uczestnik potrafi znaleźć kanał skargi, czy konto ucznia widzi wyłącznie własne oceny, czy osoba odpowiedzialna zna procedurę pilnego zgłoszenia. Wynik audytu wymaga dokumentacji usterek, odpowiedzialności i terminu naprawy. Sama obecność regulaminu nie wystarcza.
+
 
 Ochrona godności wymaga nie tylko deklaracji, lecz także procedur, szkoleń i okresowej kontroli. Wskaźniki obejmują dostępność kanałów zgłoszeń, aktualność zasad, reakcję na błędy i bezpieczeństwo danych. Brak zgłoszeń sam w sobie nie dowodzi braku problemów.
 
