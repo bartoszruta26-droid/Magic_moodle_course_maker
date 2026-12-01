@@ -88,14 +88,30 @@ flowchart LR
 
 ## 1.9.15. Materiały źródłowe i multimedialne
 
-- [CPIC — wytyczne farmakogenetyczne](https://cpicpgx.org/guidelines/)
-- [NHGRI — genomika](https://www.genome.gov/)
-- [FDA — biomarkery](https://www.fda.gov/drugs/biomarker-qualification-program)
-- [YouTube — wykłady o farmakogenomice CPIC](https://www.youtube.com/results?search_query=CPIC+pharmacogenomics+lecture)
-- [YouTube — wykłady NHGRI o medycynie precyzyjnej](https://www.youtube.com/results?search_query=NHGRI+precision+medicine+lecture)
-- [Vimeo — medycyna precyzyjna](https://vimeo.com/search?q=precision%20medicine)
+Przed użyciem nagrania sprawdź jego datę, autora, populację i cel. Nagrania służą ilustracji oraz ocenie komunikacji. Do wniosków klinicznych wykorzystuj zweryfikowane badania i wytyczne odpowiadające sytuacji pacjenta.
 
-Odnośniki społecznościowe są wyszukiwaniami tematycznymi. Konkretne nagrania, aktualność i licencje wymagają odrębnej kontroli.
+| Serwis i materiał | Język | Wykorzystanie w zajęciach | Potwierdzenie adresu i ograniczenia |
+|---|---|---|---|
+| YouTube — [Genomics: Towards a Healthier You](https://www.youtube.com/watch?v=Q5ZrowNN7MQ), NHGRI | angielski | 1.9.17: omówienie roli wywiadu i pytań przed testem | Tytuł i autor w indeksie. Starszy materiał służy ćwiczeniu rozmowy |
+| YouTube — [Family History: A Window On Your Health](https://www.youtube.com/watch?v=ARTFoQ4oHfU), NHGRI | angielski | 1.9.17: odróżnienie udokumentowanego rozpoznania od informacji rodzinnej | Tytuł i autor w indeksie. Bezpośrednie pobranie było niedostępne |
+| YouTube — [Biomarker Testing: Your Guide to the Right Treatment](https://www.youtube.com/watch?v=PH5YSxSLyyw), CancerCare | angielski | 1.9.21–1.9.22: wskazanie pytań o próbkę, cel i interpretację | Konkretne nagranie w indeksie. Bezpośrednie pobranie było ograniczone |
+| Vimeo — [The Genomics Team](https://vimeo.com/351394470), Genomics Education Programme | angielski | 1.9.41: przypisanie ról w przekazywaniu informacji | Strona publiczna podaje autora i temat |
+| Vimeo — [Know Your Heart: Genetic Testing for Cardiomyopathy Families](https://vimeo.com/161128077), Children’s Cardiomyopathy Foundation | angielski | 1.9.17 i 1.9.31: przygotowanie pytań o rodzinny charakter ryzyka | Strona nagrania dostępna. Zalecenia kliniczne należy sprawdzać w aktualnych źródłach |
+| Vimeo — [The Right Fit – Pharmacogenomics for People](https://vimeo.com/899884987), OneOme | angielski | 1.9.23 i 1.9.45: ocena analogii i rozpoznawanie materiału produktu | Strona dostępna. Autor oferuje omawiany test, więc materiał nadaje się do analizy przekazu komercyjnego |
+| Dailymotion — [World-leading NHS genomics lab launches to improve care for cancer patients](https://www.dailymotion.com/video/xbplxye) | angielski | 1.9.21 i 1.9.41: droga próbki, wyniku i decyzji | Strona i tytuł publiczne. Materiał informacyjny o uruchomieniu laboratorium |
+| Instagram — [Relacja Olivii Munn o ocenie ryzyka raka piersi u bliskiej osoby](https://www.instagram.com/p/DL5EDmbA4ir/) | angielski | 1.9.20 i 1.9.45: rozróżnienie relacji osobistej, wyniku kalkulatora i rozpoznania | Bezpośredni adres potwierdza [artykuł osadzający post](https://www.foxnews.com/health/actress-reveals-how-cancer-test-saved-her-life-family-discovery). Publicznego odczytu posta nie udało się potwierdzić |
+| Facebook — [Sesja Breast Cancer Now o potrójnie ujemnym raku piersi](https://www.facebook.com/watch/live/?v=600721658094835) | angielski | 1.9.21 i 1.9.34: porównanie języka pytań pacjentów z terminologią biomarkerów | [Ogłoszenie organizatora](https://forum.breastcancernow.org/t/facebook-live-recording-triple-negative-breast-cancer/109586) potwierdza adres. Odtwarzanie może wymagać zalogowania |
+| Pinterest — [Chromosome Structure](https://www.pinterest.com/pin/169096160996152827/) | angielski | 1.9.3 i 1.9.18: porządkowanie pojęć komórka, chromosom, DNA, wariant | Strona przypiętej grafiki dostępna. Grafika pełni funkcję ilustracji |
+| Rutube — [Badania genetyczne przed urodzeniem dziecka](https://rutube.ru/video/2b9b497c1a16fd5a9b7a6a239ea4ddee/), Centrum Genetyki Medycznej im. N.P. Boczkowa | rosyjski | 1.9.31 i 1.9.38: język informacji o badaniach i cel poradnictwa | Publiczna strona z metadanymi. Zasady organizacyjne mogą zależeć od kraju |
+| Rutube — [Przesiew noworodkowy: korzyści i ryzyko](https://rutube.ru/video/4d9ca11d4d8a2455e8f82e02a2e2efe7/), Centrum Genetyki Medycznej im. N.P. Boczkowa | rosyjski | 1.9.16: rozróżnienie celu przesiewu i potwierdzania wyniku | Publiczna strona z tytułem i wydawcą. Wskazania zależą od programu lokalnego |
+| VKontakte — [Forum o badaniach reprodukcyjnych i zastosowaniach klinicznych](https://vkvideo.ru/video-231710137_456239017) | rosyjski | 1.9.31 i 1.9.38: analiza, jak przedstawia się przejście od badań do opieki | [Zapowiedź stowarzyszenia lekarzy](https://www.noav.ru/?p=41639) potwierdza bezpośredni adres transmisji. Aktualnej dostępności odtworzenia nie potwierdzono |
+| Bilibili — [Genomika, kurs Uniwersytetu Chińskiej Akademii Nauk 2024](https://www.bilibili.com/video/BV1KE421g7kT/) | chiński | 1.9.3 i 1.9.8: pojęcia genomu i metody badawcze | Indeks wskazuje konkretny kurs i instytucję. Serwis ograniczył bezpośredni dostęp w przeglądzie |
+
+**Zadanie.** Wybierz nagranie i jedno twierdzenie dotyczące badania lub działania. Zapisz jego sens własnymi słowami, wskaż, do kogo się odnosi, i porównaj je z publikacją naukową lub aktualną wytyczną. Ustal, czy materiał przedstawia mechanizm, wynik próby klinicznej, doświadczenie osoby czy informację organizacyjną. Zasady cytowania, odtwarzania i osadzania zależą od licencji i warunków serwisu.
+
+- [CPIC — katalog wytycznych farmakogenetycznych](https://cpicpgx.org/guidelines/)
+- [NHGRI — materiały edukacyjne z genomiki](https://www.genome.gov/about-genomics/educational-resources)
+- [FDA — Biomarker Qualification Program](https://www.fda.gov/drugs/biomarker-qualification-program)
 
 ## 1.9.16. Od pytania klinicznego do wskazania do testu
 
@@ -217,7 +233,7 @@ flowchart TD
     K --> Z["Interpretacja w zespole prowadzącym"]
 ```
 
-**Studium przypadku.** Osoba leczona przewlekle zgłasza gorszą tolerancję po kilku jednoczesnych zmianach i przynosi raport „prawidłowy metabolizm”. Uczeń ustala kolejność zmian, zapisuje zgłaszane objawy, sprawdza aktualny wykaz stosowanych preparatów i kieruje informację do zespołu prowadzącego zgodnie z pilnością. Wynik genetyczny należy uwzględnić obok pozostałych danych. Przy gwałtownych, ciężkich objawach priorytetem jest natychmiastowa pomoc, bez czekania na interpretację raportu.
+**Studium przypadku.** Osoba leczona przewlekle zgłasza gorszą tolerancję po kilku jednoczesnych zmianach i przynosi raport „prawidłowy metabolizm”. Uczeń ustala kolejność zmian, zapisuje zgłaszane objawy, sprawdza aktualny wykaz stosowanych preparatów i kieruje informację do zespołu prowadzącego zgodnie z pilnością. Wynik genetyczny należy uwzględnić obok pozostałych danych. Przy objawach nagłego zagrożenia priorytetem jest natychmiastowa pomoc, bez czekania na interpretację raportu.
 
 ## 1.9.25. Dopasowanie markerów do badanej populacji
 
