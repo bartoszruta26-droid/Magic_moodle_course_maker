@@ -967,3 +967,12 @@ Dobór obejmuje publicznie dostępne materiały Stolicy Apostolskiej i Vatican N
 **Ćwiczenie porównawcze:** uczestnik zestawia tekst audiencji z nagraniem oraz identyfikuje różnice pomiędzy katechezą papieską a kazaniem. Wskazuje znaczenie wiary, nadziei i miłości dla praktykowania siedmiu cnót Księgi IVa, bez przypisywania autorom nagrań twierdzeń zaczerpniętych z tej księgi. Odróżnia odpowiedzialną samodzielność od postawy samowystarczalności w sensie teologicznym.
 
 **Kontrola 1.12.2026:** potwierdzono tytuły, daty i wydawców w indeksie YouTube. Nie potwierdzono długości, napisów, kompletności tłumaczenia ani odtwarzania w Moodle. Nie odsłuchano nagrań w całości. Przed zajęciami prowadzący ocenia ich treść i adekwatność do wieku uczestników. Instrukcja techniczna: [osadzanie filmów YouTube](https://help.youtube.com/support/youtube/bin/answer.py?answer=57788&topic=16647); preferować zwykłe odsyłacze lub tryb rozszerzonej prywatności po sprawdzeniu warunków platformy.
+
+### 50.4. Audiencja o nadziei — nagranie pełne i wariant językowy
+
+- [Audiencja generalna, 8 maja 2024](https://www.youtube.com/watch?v=e80DdX4F9FY) — Vatican News – English; pełny zapis audiencji, metadane potwierdzone w indeksie 1.12.2026.
+- [Wariant Vatican News](https://www.youtube.com/watch?v=LjySJlCjqzY) — ten sam dzień i wydarzenie, alternatywny odsyłacz. Nie liczyć wariantów językowych ani skrótów tej samej katechezy jako niezależnych tematów.
+
+**Zadanie:** zestawić nagranie z oficjalnym tekstem katechezy o nadziei z 8 maja 2024 (jednostka 50.1). Rozróżnić nadzieję teologalną, oczekiwanie konkretnego rezultatu oraz plan działania. Zaproponować przykład współdziałania Nadziei, Roztropności i Męstwa w macierzy Księgi IVa. Nie przypisywać tej macierzy autorowi audiencji.
+
+**Dostępność:** pełny odsłuch, napisy i język faktycznej ścieżki audio pozostają do sprawdzenia. W Moodle udostępnić również tekst źródłowy. Zgodnie z [instrukcją YouTube](https://help.youtube.com/support/youtube/bin/answer.py?answer=57788&topic=16647) można stosować odtwarzacz w trybie rozszerzonej prywatności; dla treści kierowanych do dzieci należy uwzględnić wymagania platformy. Nie kopiować plików filmowych bez odpowiedniej podstawy.
