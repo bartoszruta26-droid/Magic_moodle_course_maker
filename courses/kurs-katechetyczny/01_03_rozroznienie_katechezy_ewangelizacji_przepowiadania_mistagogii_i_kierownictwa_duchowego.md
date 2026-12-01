@@ -361,3 +361,79 @@ Odczytano aktualne pliki gałęzi main w niniejszym przebiegu:
 - [Księga XIII](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/13_ksiega_XIII_sakramenty.md), kan. 669, 672, 682, 712–715.
 
 Status: pierwszy przebieg merytoryczny trwa. Szczegółowa analiza Ksiąg XII i XCIX oraz pełna kontrola konkordancji z KPK pozostają do wykonania.
+
+## 38. Siedem stopni jednego aktu według Księgi XII
+
+Siedem stopni jednego aktu stanowi model porządkowania działania w jego wymiarze poznawczym, przygotowawczym, wykonawczym, duchowym i społecznym. W katechezie można wykorzystać go do projektowania całego spotkania, a nie tylko jego części modlitewnej. Poniższe zastosowania pedagogiczne są rozwinięciem macierzy źródłowej Księgi XII, nie nowymi kanonami.
+
+| Stopień | Cnoty wskazane w macierzy Księgi XII | Dary | Charyzmaty | Zastosowanie katechetyczne |
+|---|---|---|---|---|
+| Ordo — Porządek | Pobożność, roztropność, skrupulatność | Rozum, Dociekliwość | Rozróżnianie duchów | Ustalenie celu, źródeł, potrzeb i kompetencji |
+| Dispositio — Przygotowanie | Roztropność, umiarkowanie, skrupulatność | Rada, Dociekliwość | Służenie | Przygotowanie materiałów, przestrzeni i czasu |
+| Completio — Dopełnienie | Sprawiedliwość, męstwo, skrupulatność | Rada, Moc | Kreatywna inspiracja, Służenie | Zakończenie zadań i odpowiedź na pytania |
+| Benedictio — Błogosławieństwo | Nadzieja, pobożność, umiarkowanie | Mądrość, Cierpliwość | Proroctwo | Modlitwa i słowo umocnienia bez obietnic bez pokrycia |
+| Sanctificatio — Uświęcenie | Umiarkowanie, sprawiedliwość, pobożność | Dociekliwość, Mądrość | Języki, Kreatywna inspiracja | Powiązanie nauki z pracą, relacjami i troską o stworzenie |
+| Resurrectio — Rezurekcja | Męstwo, sprawiedliwość, nadzieja | Miłosierdzie, Moc | Uzdrawianie, Czyny mocy | Naprawienie błędów i przywracanie możliwości uczestnictwa |
+| Caritas — Miłość | Wszystkie, szczególnie roztropność | Wszystkie w jedności | Służenie i rozeznanie wszystkich charyzmatów | Ocena działania w świetle dobra osoby |
+
+### 38.1. Ordo: diagnoza pedagogiczna, nie osąd duchowy
+
+Przed rozpoczęciem spotkania katecheta określa, czego uczestnicy potrzebują się dowiedzieć i jakie umiejętności mają rozwinąć. Rozpoznanie potrzeb nie oznacza klasyfikowania osób według ich domniemanej świętości. W grupie mogą znajdować się osoby wychowane religijnie, osoby poszukujące, osoby z doświadczeniem krzywdy i osoby o różnych możliwościach komunikacyjnych. Rozpoznanie warunków nauki wymaga pytań o dostępność materiału, nie wymuszania zwierzeń.
+
+### 38.2. Dispositio: przygotowanie integralne
+
+Przygotowanie obejmuje weryfikację źródeł, wybór fragmentów Pisma, ustalenie czasu, zapewnienie dostępności i przygotowanie bezpiecznej przestrzeni. Przy omawianiu sakramentów należy ustalić, czy zajęcia mają charakter edukacyjny, modlitewny czy liturgiczny. Materiał ilustracyjny nie powinien sugerować, że ćwiczenie dydaktyczne jest sprawowaniem sakramentu.
+
+### 38.3. Completio: odpowiedzialne zakończenie
+
+Dopełnienie oznacza sprawdzenie, czy osiągnięto cel spotkania, udzielenie odpowiedzi w granicach wiedzy prowadzącego i zapisanie pytań wymagających konsultacji. Jeżeli katecheta podał błędną informację, powinien ją sprostować w sposób dostępny dla tych samych odbiorców. Zakończenie zajęć nie wymaga wymuszania deklaracji wiary.
+
+### 38.4. Benedictio i Sanctificatio: słowo i praktyka
+
+Błogosławieństwo i uświęcenie w modelu Księgi XII kierują uwagę na dobro osoby oraz odpowiedzialne używanie czasu, pracy i rzeczy. W katechezie przekłada się to na kulturę wypowiedzi, modlitwę odpowiednią do charakteru spotkania oraz zadania praktyczne. Nie należy utożsamiać wszystkich form błogosławieństwa z czynnościami zastrzeżonymi przez normy liturgiczne ani przedstawiać efektów duchowych jako mierzalnych wyników klinicznych.
+
+### 38.5. Resurrectio i Caritas: naprawa i służba
+
+Rezurekcja w tej macierzy obejmuje podnoszenie tego, co zostało zranione, i przywracanie dobra. W zastosowaniu pedagogicznym oznacza usuwanie barier, naprawę krzywd, korektę błędów i wsparcie osoby wykluczonej. Nie zastępuje to teologicznego znaczenia zmartwychwstania Chrystusa ani profesjonalnego leczenia. Caritas przenika wszystkie stopnie: miłość nie usprawiedliwia nierzetelności, naruszania prywatności ani przymusu.
+
+```mermaid
+flowchart TD
+ A["Ordo — rozpoznanie"] --> B["Dispositio — przygotowanie"]
+ B --> C["Completio — dopełnienie"]
+ C --> D["Benedictio — błogosławieństwo"]
+ D --> E["Sanctificatio — uświęcenie"]
+ E --> F["Resurrectio — naprawa i odnowienie"]
+ F --> G["Caritas — miłość"]
+ G -. refleksja nad kolejnym działaniem .-> A
+```
+
+Schemat przedstawia kolejność analityczną; miłość pozostaje zasadą całego procesu, a nie wyłącznie jego ostatnią fazą.
+
+## 39. Warsztat: siedem stopni w pięciu formach posługi
+
+| Forma | Ordo i Dispositio | Completio i Benedictio | Sanctificatio, Resurrectio i Caritas |
+|---|---|---|---|
+| Ewangelizacja | Poznanie rozmówcy i przygotowanie świadectwa | Jasne przedstawienie orędzia i życzliwe zakończenie | Służba, szacunek dla odmowy, naprawa nieporozumień |
+| Katecheza | Cele, źródła, metody | Sprawdzenie zrozumienia, podsumowanie | Praktyka cnót, korekta błędów, dostępność |
+| Przepowiadanie | Egzegeza i ustalenie kompetencji | Spójna wypowiedź i właściwe zakończenie | Odniesienie do życia i dobra wspólnoty |
+| Mistagogia | Poznanie celebracji i znaków | Wyjaśnienie znaczenia w świetle Pisma | Powiązanie misterium z odpowiedzialnością |
+| Kierownictwo duchowe | Dobrowolna zgoda i granice rozmowy | Podsumowanie bez narzucania decyzji | Wsparcie samodzielności i skierowanie do pomocy w razie potrzeby |
+
+### 39.1. Scenariusz 90-minutowy
+
+Dziesięć minut przeznacza się na Ordo, piętnaście na Dispositio, dwadzieścia na wykonanie zadania i Completio, pięć na Benedictio, piętnaście na Sanctificatio, piętnaście na Resurrectio oraz dziesięć na podsumowanie w perspektywie Caritas. Uczestnicy w zespołach projektują spotkanie dla wybranej grupy wiekowej. Każdy zespół określa, jakie elementy są edukacyjne, jakie modlitewne i które wymagają odrębnych kompetencji.
+
+### 39.2. Studium przypadku: naprawa błędu źródłowego
+
+Katecheta przypisał papieskiej encyklice katalog siedmiu cnót Księgi IVa. Uczestnik wskazał rozbieżność. W ramach Ordo prowadzący sprawdza teksty; w Dispositio przygotowuje sprostowanie; w Completio przekazuje je grupie i poprawia materiał; w Benedictio dziękuje za rzetelne pytanie; w Sanctificatio przyjmuje staranność jako zasadę pracy; w Resurrectio usuwa skutki błędnego przypisania; w Caritas zachowuje szacunek dla osoby zgłaszającej uwagę. Przykład nie wymaga wykonywania siedmiu odrębnych obrzędów.
+
+## 40. Pytania kontrolne i źródło
+
+25. Jak odróżnić Ordo od oceny osobistej świętości?
+26. Dlaczego Completio obejmuje sprostowanie błędów?
+27. Jak zastosować Resurrectio do naprawy krzywdy pedagogicznej?
+28. Dlaczego Caritas przenika wszystkie stopnie?
+29. Jak wykorzystać siedem stopni w mistagogii?
+30. Jakie granice należy zachować w kierownictwie duchowym?
+
+Źródło: [Księga XII — Objawienia](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/12_ksiega_XII_objawienia.md), aktualna macierz siedmiu stopni jednego aktu, odczytana z main. Zastosowania dydaktyczne i harmonogram warsztatu stanowią propozycje opracowania. Status: pierwszy przebieg merytoryczny trwa; następnie analiza Księgi XCIX i rozwinięcie społecznej nauki Kościoła.
