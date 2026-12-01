@@ -115,6 +115,31 @@ flowchart LR
 Analiza zdarzenia powinna obejmować warunki pracy, komunikację, instrukcje, sprzęt i dostępność nadzoru. Należy zabezpieczyć osobę, udokumentować fakty i zgłosić zdarzenie zgodnie z właściwą procedurą. Kultura uczenia się nie oznacza rezygnacji z odpowiedzialności za świadome naruszenia bezpieczeństwa.
 
 
+## 1.8.18. Nadzór i mentoring zawodowy
+
+Nadzór kliniczny pozwala skonfrontować indywidualne decyzje z oceną osoby posiadającej odpowiednie kwalifikacje. Mentor powinien określić zadanie, zakres samodzielności i kryteria eskalacji. Uczestnik przedstawia uzasadnienie działania, nie tylko końcowy rezultat. W przypadku błędu należy odróżnić brak wiedzy od trudności wykonawczych oraz ograniczeń organizacyjnych.
+
+## 1.8.19. Refleksja nad praktyką
+
+Refleksja w trakcie działania służy rozpoznaniu potrzeby zmiany postępowania; refleksja po działaniu pozwala przeanalizować przyjęte założenia. Dziennik szkoleniowy powinien zawierać opis sytuacji, cel, decyzję, wynik, alternatywy i plan dalszego uczenia się. Nie należy zamieszczać w nim danych umożliwiających identyfikację pacjenta bez właściwej podstawy.
+
+## 1.8.20. Uczenie się na przypadkach negatywnych
+
+Przypadki niepowodzeń dostarczają informacji o granicach metody. Selektywne zapamiętywanie sukcesów prowadzi do zawyżonej oceny skuteczności. W rejestrze programu należy uwzględnić wszystkich uczestników, rezygnacje i szkody, a także przyczyny braku pomiarów. Taki rejestr wspiera kontrolę jakości, lecz nie zastępuje badania z odpowiednim komparatorem.
+
+## 1.8.21. Opis przypadku klinicznego
+
+Opis przypadku powinien zawierać chronologię, stan wyjściowy, interwencje równoległe, wyniki i ograniczenia interpretacji. Zgoda na publikację i ochrona prywatności są odrębne od zgody na świadczenie. Przypadek może generować hipotezę o rzadkim działaniu niepożądanym, lecz nie pozwala oszacować częstości tego działania w populacji.
+
+| Element | Pytanie kontrolne |
+|---|---|
+| Chronologia | Co nastąpiło przed zmianą? |
+| Ekspozycja | Jakie działania prowadzono równolegle? |
+| Wynik | Czy użyto odpowiedniego miernika? |
+| Alternatywy | Czy możliwa jest samoistna poprawa? |
+| Prywatność | Czy publikacja jest dopuszczalna? |
+
+
 ## Materiały dydaktyczne
 
 - [AHRQ Patient Safety Network](https://psnet.ahrq.gov/) — bezpieczeństwo i analiza zdarzeń.
