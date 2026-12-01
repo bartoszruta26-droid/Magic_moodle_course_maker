@@ -1,6 +1,6 @@
 # 1.2. Katecheza jako wychowanie w wierze, nadziei i miłości
 
-> Status: rozpoczęty przebieg merytoryczny. Materiał do dalszego rozwinięcia.
+> Status: opracowanie merytoryczne rozwinięte; audyt końcowy w toku. Kontrola numeracji i obecności grafik zakończona. Weryfikacja odsyłaczy zewnętrznych i test importu Moodle pozostają otwarte.
 
 ## 1. Cel formacji
 
@@ -1043,3 +1043,7 @@ Kontrola źródeł oficjalnych, 1.12.2026:
 **Reguła interpretacyjna:** zachowujemy kolejność siedmiu cnót Księgi IVa: Pobożność, Umiarkowanie, Męstwo, Sprawiedliwość, Skrupulatność, Roztropność, Nadzieja. Wiara i miłość stanowią temat tej lekcji, a ich funkcja w teologii katolickiej wynika z KKK 1812–1829. Nie tworzymy przez mechaniczne dodawanie pozycji nowego katalogu dziewięciu cnót. Rozróżniamy katalogi, ich funkcje i podstawy źródłowe. Skrupulatność rozumiana jako staranność moralna nie oznacza przymusu powtarzania czynności religijnych. Ocena uczestnika dotyczy efektów uczenia się, nie pomiaru łaski ani świętości.
 
 Sprawdzono teksty wskazanych sześciu stron; nie oznacza to jeszcze pełnej kontroli wszystkich twierdzeń lekcji, źródeł filmowych ani renderowania Moodle.
+
+### 50.11. Kontrola numeracji i podstawowej struktury grafik
+
+Kontrola 1.12.2026: nagłówki główne tworzą ciąg 1–50 bez luk i powtórzeń. Cztery powiązane pliki SVG zawierają element otwierający svg, końcowy znacznik zamykający i atrybut viewBox. Pięć bloków Mermaid ma deklarację flowchart i zamknięte ogrodzenia Markdown. Jest to kontrola tekstowa, nie pełna walidacja XML ani kompilacja Mermaid. Zaktualizowano nieaktualny status na początku lekcji. Przed publikacją należy sprawdzić renderowanie, kontrast, odsyłacze zewnętrzne i import do Moodle.
