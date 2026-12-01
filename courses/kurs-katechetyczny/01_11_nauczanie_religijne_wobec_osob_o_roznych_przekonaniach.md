@@ -329,6 +329,11 @@ W porównaniu tradycji chrześcijańskich należy zacząć od tekstu Mt 28,19 or
 
 ### 27. Spotkanie z przedstawicielem innej wspólnoty
 
+#### Materiał do analizy
+
+[Highlights of Pope Leo XIV's interreligious meeting in Metz](https://www.youtube.com/watch?v=Z3oiFJM0jlM) — Vatican News, 28.09.2026, język angielski. Opis wydawcy wskazuje na dialog i sprzeciw wobec uzasadniania przemocy religią. Zadanie: po obejrzeniu rozróżnij deklaracje dotyczące pokoju, zasady dialogu i twierdzenia doktrynalne; wskaż dwa konkretne zastosowania w pracy katechety. Metadane potwierdzone w wyszukiwarce 1.12.2026; pełna recenzja nagrania oczekuje.
+
+
 **Warsztat specjalistyczny:** Spotkanie z gościem wymaga wcześniejszego ustalenia zakresu wypowiedzi i zasad pytań. Po spotkaniu uczestnicy porównują przedstawione stanowisko z dokumentem źródłowym. Jeżeli wypowiedź odzwierciedla prywatną opinię gościa, należy ją tak oznaczyć, zamiast przypisywać całej wspólnocie.
 
 
