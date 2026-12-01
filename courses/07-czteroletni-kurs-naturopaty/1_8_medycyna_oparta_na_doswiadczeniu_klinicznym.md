@@ -168,6 +168,27 @@ flowchart TD
 ```
 
 
+## 1.8.26. Audyt praktyki zawodowej
+
+Audyt porównuje rzeczywistą praktykę z uprzednio określonym kryterium. Przykładowo można ocenić odsetek kart zawierających aktualną listę preparatów. Jeśli 18 z 30 kart spełnia kryterium, wynik wynosi 60%. Po zmianie formularza należy ponownie zmierzyć wskaźnik, zachowując porównywalną definicję. Poprawa kompletności dokumentacji nie dowodzi sama w sobie poprawy zdrowia.
+
+## 1.8.27. Portfolio kompetencji
+
+Portfolio powinno obejmować zanonimizowane zadania, ocenę mentora, wyniki symulacji i dowody korekty błędów. Sam wykaz godzin nie wystarcza do wykazania kompetencji. Kryteria oceny należy określić przed rozpoczęciem zadania.
+
+## 1.8.28. Seminarium źródłowe i multimedialne
+
+- [AHRQ — TeamSTEPPS](https://www.ahrq.gov/teamstepps-program/index.html) — komunikacja zespołowa i bezpieczeństwo.
+- [CARE Case Report Guidelines](https://www.care-statement.org/) — struktura opisów przypadków.
+- [EQUATOR Network](https://www.equator-network.org/) — standardy raportowania.
+- [YouTube — wyszukiwanie demonstracji SBAR](https://www.youtube.com/results?search_query=AHRQ+TeamSTEPPS+SBAR+communication)
+- [YouTube — wyszukiwanie wykładów o błędach poznawczych w diagnostyce](https://www.youtube.com/results?search_query=clinical+reasoning+cognitive+bias+medical+education)
+- [Vimeo — wyszukiwanie symulacji klinicznych](https://vimeo.com/search?q=clinical%20simulation)
+- [Rutube — wyszukiwanie wykładów o myśleniu klinicznym](https://rutube.ru/search/?query=клиническое%20мышление)
+
+Zadanie: porównać demonstrację komunikacji z dokumentem instytucjonalnym, wskazać elementy zgodne ze standardem i możliwe błędy. Adresy społecznościowe są odnośnikami do wyszukiwania, a nie zweryfikowanymi nagraniami. Źródła instytucjonalne wymagają kontroli aktualności przed formalnym wykorzystaniem.
+
+
 ## Materiały dydaktyczne
 
 - [AHRQ Patient Safety Network](https://psnet.ahrq.gov/) — bezpieczeństwo i analiza zdarzeń.
