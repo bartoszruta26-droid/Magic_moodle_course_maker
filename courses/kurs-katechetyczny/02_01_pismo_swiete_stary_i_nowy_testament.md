@@ -193,6 +193,9 @@ Teksty o chrzcie, Eucharystii, pojednaniu, namaszczeniu, święceniach i małże
 
 ### 13. Historia przekazu tekstu biblijnego
 
+**Rozwinięcie specjalistyczne:** Krytyka tekstu rozróżnia świadectwa bezpośrednie i pośrednie. Rękopis grecki jest świadectwem tekstu Nowego Testamentu, a cytat autora starożytnego może pośrednio dokumentować jego brzmienie. Przy ocenie wariantu uwzględnia się wiek, relacje między świadectwami i prawdopodobieństwo powstania zmiany. Sama liczba rękopisów nie przesądza o pierwotności wariantu. Przykład dydaktyczny: zakończenie Ewangelii Marka 16,9–20 wymaga odróżnienia historii przekazu od jego recepcji kanonicznej.
+
+
 Teksty biblijne były przekazywane w rękopisach przed upowszechnieniem druku. Krytyka tekstu porównuje świadectwa rękopiśmienne, przekłady starożytne i cytaty, aby ustalić możliwie dobrze uzasadnione brzmienie tekstu. Istnienie wariantów nie oznacza automatycznie dowolności interpretacji. Należy odróżnić wariant pisowni, różnicę składniową i wariant wpływający na sens.
 
 | Świadectwo | Znaczenie |
@@ -203,9 +206,15 @@ Teksty biblijne były przekazywane w rękopisach przed upowszechnieniem druku. K
 
 ### 14. Septuaginta i Wulgata
 
+**Rozwinięcie specjalistyczne:** Septuaginta ma szczególne znaczenie dla rozumienia cytatów Starego Testamentu w Nowym. Niektóre różnice między tekstem hebrajskim i greckim wynikają z odmiennej tradycji tekstualnej, inne z decyzji tłumacza. Wulgata odegrała istotną rolę w zachodniej liturgii i teologii. Należy odróżnić historyczną Wulgatę od współczesnej Nova Vulgata. Zadanie: porównaj terminologię jednego wersetu w dwóch przekładach i wskaż, czego nie można ustalić bez znajomości języka źródłowego.
+
+
 Septuaginta jest nazwą starożytnej greckiej tradycji przekładowej ksiąg żydowskich, powstającej stopniowo. Wulgata oznacza łacińską tradycję tekstu związaną przede wszystkim z pracą Hieronima i późniejszym przekazem. Nie należy przedstawiać obu zbiorów jako jednorazowych przekładów identycznego kanonu. W katechezie ich znaczenie obejmuje historię liturgii, terminologii teologicznej i recepcji tekstów.
 
 ### 15. Sens dosłowny i duchowy
+
+**Rozwinięcie specjalistyczne:** Cztery sensy Pisma nie stanowią czterech niezależnych tekstów. W tradycji katolickiej sens duchowy opiera się na dosłownym. Przykładowo opis wyjścia z Egiptu ma własną strukturę narracyjną; jego chrześcijańskie odczytanie chrzcielne znajduje podstawę w 1 Kor 10. Wniosek moralny może dotyczyć wyzwolenia z niewoli grzechu, lecz nie powinien usuwać historycznego i żydowskiego kontekstu opowiadania. Uczestnik oznacza każdy poziom interpretacji osobno.
+
 
 KKK 115–119 rozróżnia sens dosłowny oraz duchowy, w tym alegoryczny, moralny i anagogiczny. Sens dosłowny nie jest tym samym co literalizm: uwzględnia zamierzone znaczenie wypowiedzi i gatunek literacki. Sens duchowy nie powinien być arbitralnym przypisywaniem symboli bez związku z tekstem i całością wiary.
 
@@ -218,11 +227,17 @@ KKK 115–119 rozróżnia sens dosłowny oraz duchowy, w tym alegoryczny, moraln
 
 ### 16. Typologia a dowolna alegoryzacja
 
+**Rozwinięcie specjalistyczne:** Typologia zakłada relację między wydarzeniami, osobami lub instytucjami w historii zbawienia. Nie jest prostym podobieństwem wizualnym. W Rz 5,12–21 Paweł zestawia Adama i Chrystusa w ramach argumentacji o grzechu i łasce. W analizie należy wskazać tekst ustanawiający relację, jej przedmiot i granice. Nie wolno z samego podobieństwa liczby przedmiotów wyprowadzać normy sakramentalnej.
+
+
 Typologia odczytuje związki między wydarzeniami historii zbawienia. Przykładem jest powiązanie przejścia przez morze z chrztem w 1 Kor 10,1–2. Nie oznacza to, że każdy szczegół narracji ma ukryty odpowiednik sakramentalny. Należy wskazać podstawę tekstualną, tradycję interpretacji oraz granice wniosku.
 
 **Przypadek:** Uczestnik przypisuje każdemu przedmiotowi z opowiadania o wyjściu osobny sakrament. Katecheta prosi o wskazanie podstawy biblijnej i odróżnia twórczą analogię od normatywnej interpretacji.
 
 ### 17. Problem synoptyczny
+
+**Rozwinięcie specjalistyczne:** Hipotezy dotyczące relacji synoptycznych próbują wyjaśnić wspólny materiał i różnice między Ewangeliami. Hipoteza dwóch źródeł zakłada wykorzystanie Marka i hipotetycznego źródła Q przez Mateusza i Łukasza. Q nie jest zachowanym rękopisem, lecz konstrukcją badawczą. Istnieją konkurencyjne modele. Uczestnik porównuje Mt 3,13–17, Mk 1,9–11 i Łk 3,21–22, zaznaczając obserwacje tekstualne przed przedstawieniem hipotezy o zależności.
+
 
 Ewangelie Mateusza, Marka i Łukasza zawierają liczne wspólne perykopy i podobieństwa językowe. Badania nad ich relacjami literackimi obejmują różne hipotezy, w tym pierwszeństwo Marka i hipotezę dwóch źródeł. Hipotezy historycznoliterackie nie są dogmatami. Porównanie perykop pozwala dostrzec odmienne akcenty teologiczne bez mechanicznego ujednolicania tekstu.
 
@@ -237,6 +252,9 @@ flowchart TD
 ```
 
 ### 18. Listy apostolskie i sytuacja adresata
+
+**Rozwinięcie specjalistyczne:** List apostolski należy czytać jako argument skierowany do określonej wspólnoty. W 1 Kor 11,17–34 problem celebracji Wieczerzy Pańskiej wiąże się z podziałami społecznymi i sposobem traktowania uczestników. Wykład o Eucharystii powinien uwzględniać zarówno przekaz ustanowienia, jak i krytykę praktyki wspólnoty. Zadanie polega na podziale fragmentu na opis problemu, przywołanie tradycji, uzasadnienie i zalecenie.
+
 
 Listy Nowego Testamentu odpowiadają na konkretne problemy wspólnot. Pierwszy List do Koryntian podejmuje między innymi podziały, praktykę Eucharystii i dary duchowe. W interpretacji należy rozpoznać argumentację autora, sytuację adresatów i związek poszczególnych zaleceń z całością listu. Pojedynczy werset nie powinien być odrywany od problemu, na który odpowiada.
 
