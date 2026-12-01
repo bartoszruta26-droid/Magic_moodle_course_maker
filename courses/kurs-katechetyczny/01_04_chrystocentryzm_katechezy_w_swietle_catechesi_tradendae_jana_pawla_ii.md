@@ -733,3 +733,82 @@ Zamiast komunikatu „Twoja wiara jest niedojrzała” prowadzący wskazuje obse
 6. Hattie, John; Timperley, Helen. The power of feedback. Review of Educational Research. 2007;77:81–112. DOI: 10.3102/003465430298487.
 
 Wykaz wykorzystuje metadane opracowane wcześniej przy lekcji 1.3. W tym przebiegu nie pobierano ponownie artykułów ani nie przeprowadzano niezależnego przeglądu systematycznego. Wyniki badań nad uczeniem się nie stanowią empirycznego potwierdzenia twierdzeń teologicznych. Przed zamknięciem lekcji należy sprawdzić poprawność metadanych i zakres wniosków oraz porównać jednostki 35–37 z lekcją 1.3, pozostawiając tylko zastosowania specyficzne dla chrystocentryzmu.
+
+## 39. Warsztat naukowy chrystologii
+
+### 39.1. Rozróżnienie rodzajów źródeł
+
+Badanie chrystocentryzmu wymaga rozpoznania gatunku i funkcji tekstu. Ewangelia, formuła soborowa, adhortacja apostolska, monografia historyczna i podręcznik pedagogiczny odpowiadają na odmienne pytania. Nie można przypisywać monografii autorytetu definicji dogmatycznej ani oczekiwać od dokumentu dogmatycznego wyników eksperymentu pedagogicznego.
+
+| Rodzaj źródła | Pytanie badawcze | Sposób kontroli |
+|---|---|---|
+| Pismo Święte | Co mówi tekst w swoim kontekście? | Analiza perykopy i przekładów |
+| Definicja soborowa | Jak rozstrzygnięto problem doktrynalny? | Tekst, data, zakres definicji |
+| Dokument papieski | Jak rozwinięto nauczanie i wskazania pastoralne? | Numer jednostki i kontekst |
+| Monografia | Jak autor uzasadnia interpretację? | Argumentacja, bibliografia, recenzje |
+| Badanie pedagogiczne | Jakie efekty uczenia się zmierzono? | Metoda, próba, ograniczenia |
+| Księgi Kościoła Domowego | Jak sformułowano daną zasadę formacyjną? | Aktualna redakcja i numer kanonu |
+
+### 39.2. Bibliografia specjalistyczna do opracowania
+
+Poniższe pozycje są wykazem do dalszej lektury, a nie deklaracją przeczytania wszystkich książek. Nie podaje się niezweryfikowanych numerów stron ani identyfikatorów DOI.
+
+1. Grillmeier, Aloys. Christ in Christian Tradition. Vol. 1: From the Apostolic Age to Chalcedon (451). 2nd revised ed. 1975.
+2. O'Collins, Gerald. Christology: A Biblical, Historical, and Systematic Study of Jesus. 2nd ed. Oxford University Press; 2009.
+3. Dunn, James D. G. Christology in the Making: A New Testament Inquiry into the Origins of the Doctrine of the Incarnation. 2nd ed. 1989.
+4. Hurtado, Larry W. Lord Jesus Christ: Devotion to Jesus in Earliest Christianity. Eerdmans; 2003.
+5. Bauckham, Richard. Jesus and the God of Israel. Eerdmans; 2008.
+6. Brown, Raymond E. An Introduction to New Testament Christology. Paulist Press; 1994.
+7. McGuckin, John Anthony. St. Cyril of Alexandria: The Christological Controversy. 1994.
+8. Kelly, John Norman Davidson. Early Christian Doctrines. 5th ed. 1977.
+9. Ratzinger, Joseph. Introduction to Christianity. Pierwsze wydanie niemieckie: Einführung in das Christentum, 1968.
+10. de Lubac, Henri. Catholicisme: les aspects sociaux du dogme. 1938.
+11. Congar, Yves. Je crois en l'Esprit Saint. 1979–1980.
+12. Jan Paweł II. Przekroczyć próg nadziei. 1994.
+
+Dobór obejmuje różne stanowiska historyczne i teologiczne; obecność publikacji w bibliografii nie oznacza aprobaty wszystkich jej tez. Dane poszczególnych wydań, przekładów i pełne nazwiska autorów wymagają kontroli katalogowej.
+
+## 40. Pracownia porównawcza: formuła chalcedońska
+
+### 40.1. Analiza problemu
+
+Zadaniem uczestnika jest wyjaśnienie, dlaczego jedność osoby Chrystusa nie oznacza zaniku różnicy między naturą Boską i ludzką. Najpierw identyfikuje terminologię definicji z 451 roku, następnie analizuje wybrany komentarz historyczny i przygotowuje własne wyjaśnienie. Wypowiedź nie powinna wykorzystywać analogii sugerujących zmieszanie dwóch substancji albo istnienie dwóch niezależnych osób.
+
+| Poziom | Zadanie |
+|---|---|
+| Źródłowy | Wskazanie tekstu definicji i jej kontekstu |
+| Pojęciowy | Rozróżnienie osoby i natury |
+| Historyczny | Wyjaśnienie problemu, na który odpowiadała formuła |
+| Pedagogiczny | Opracowanie komentarza dla osoby początkującej |
+| Krytyczny | Wskazanie granic zastosowanej analogii |
+
+### 40.2. Przypadek błędnej analogii
+
+Prowadzący porównuje wcielenie do zmieszania dwóch cieczy. Uczestnicy identyfikują konsekwencję tej analogii: powstanie mieszaniny o właściwościach odmiennych od składników. Następnie wyjaśniają, dlaczego nie odpowiada ona formule chalcedońskiej. Zadanie kończy się opracowaniem krótkiego komentarza pojęciowego bez konieczności zastępowania błędnej analogii inną analogią materialną.
+
+## 41. Chrystocentryzm w dialogu ekumenicznym
+
+Wspólne odniesienie do Chrystusa nie usuwa rzeczywistych różnic doktrynalnych. Katecheza porównawcza powinna przedstawiać stanowiska innych wspólnot zgodnie z ich własnymi dokumentami, a nie z polemicznymi streszczeniami. W odniesieniu do starożytnych sporów chrystologicznych należy uwzględniać różnice terminologiczne i historyczne, unikając automatycznego utożsamiania współczesnych Kościołów z dawnymi potępionymi formułami.
+
+Punktem wyjścia do dalszego studium są Unitatis redintegratio oraz Ut unum sint Jana Pawła II. Konkretne deklaracje chrystologiczne dialogów bilateralnych należy wprowadzić dopiero po odczytaniu ich pełnego tekstu i ustaleniu stron oraz daty podpisania.
+
+### 41.1. Warsztat porównawczy
+
+Uczestnik wybiera dwa dokumenty reprezentujące różne tradycje chrześcijańskie. Sporządza tabelę zawierającą dosłowne krótkie sformułowanie źródłowe, kontekst, własną parafrazę i pytanie pozostające otwarte. Wnioski dzieli na zgodności, rzeczywiste różnice i kwestie nierozstrzygnięte. Kryterium zaliczenia jest rzetelność reprezentacji stanowisk, nie deklaracja zmiany przynależności wyznaniowej.
+
+## 42. Karta kontroli twierdzeń katechetycznych
+
+| Pole | Przykład |
+|---|---|
+| Twierdzenie | Chrystocentryzm obejmuje treść i podmiot nauczania |
+| Źródło podstawowe | CT 5–6 |
+| Rodzaj wypowiedzi | Parafraza teologiczna |
+| Zakres pewności | Do potwierdzenia przez lekturę tekstu |
+| Zastosowanie | Analiza scenariusza katechetycznego |
+| Granica wniosku | Nie ustanawia kompetencji urzędowych katechety |
+
+Karta ma być wykorzystywana przy przygotowywaniu kolejnych materiałów. Jeżeli źródło jest niedostępne, należy odnotować brak dostępu zamiast uzupełniać treść domysłem. Jeżeli dwa źródła posługują się odmiennymi kategoriami, należy opisać różnicę zamiast wymuszać pozorną zgodność.
+
+### 42.1. Kryteria bibliograficzne
+
+W końcowej bibliografii należy rozdzielić źródła pierwotne, dokumenty Magisterium, księgi repozytorium Objawienie, literaturę teologiczną oraz badania pedagogiczne. Numeracja cytowań powinna być spójna z przyjętym standardem kursu. W niniejszym przebiegu przygotowano wykaz roboczy dwunastu publikacji specjalistycznych; nie potwierdzono niezależnie ich metadanych katalogowych ani dostępności pełnych tekstów.
