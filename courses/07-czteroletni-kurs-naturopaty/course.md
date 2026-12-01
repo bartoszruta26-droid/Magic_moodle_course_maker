@@ -180,9 +180,9 @@
 - **1.1.** Historia medycyny i naturopatii — [rozbudowano do 50 podrozdziałów; audyt strukturalny wykonany](1_1_historia_medycyny_i_naturopatii.md)
 - **1.2.** Filozofia medycyny naturalnej — [rozbudowano: 50 podrozdziałów; audyt strukturalny](1_2_filozofia_medycyny_naturalnej.md)
 - **1.3.** Filozofia medycyny konwencjonalnej — [rozbudowano: 50 podrozdziałów; audyt strukturalny](1_3_filozofia_medycyny_konwencjonalnej.md)
-- **1.4.** Filozofia medycyny komplementarnej — [opracowano](1_4_filozofia_medycyny_komplementarnej.md)
-- **1.5.** Filozofia medycyny tradycyjnej — [opracowano](1_5_filozofia_medycyny_tradycyjnej.md)
-- **1.6.** Filozofia medycyny integracyjnej — do opracowania
+- **1.4.** Filozofia medycyny komplementarnej — [50 podrozdziałów; bibliografia rozszerzona, audyt końcowy otwarty](1_4_filozofia_medycyny_komplementarnej.md)
+- **1.5.** Filozofia medycyny tradycyjnej — [50 podrozdziałów; bibliografia uzupełniona, audyt końcowy otwarty](1_5_filozofia_medycyny_tradycyjnej.md)
+- **1.6.** Filozofia medycyny integracyjnej — [50 podrozdziałów; bibliografia wstępna, audyt końcowy otwarty](1_6_filozofia_medycyny_integracyjnej.md)
 - **1.7.** Medycyna oparta na dowodach naukowych — do opracowania
 - **1.8.** Medycyna oparta na doświadczeniu klinicznym — do opracowania
 - **1.9.** Medycyna spersonalizowana — do opracowania
@@ -207,3 +207,6 @@
 5. W rozdziałach zdrowotnych wyraźnie odróżniać procedury wymagające uprawnień, metodę komplementarną, twierdzenie historyczne i ustalone wskazanie medyczne.
 
 **Stan na 2026-12-01:** 1.1–1.2 zachowane; 1.3 opracowano merytorycznie i uzupełniono o źródła w drugim przebiegu. Rozdział 1.4 opracowany w dwóch przebiegach. Rozdział 1.5 opracowany w dwóch przebiegach. Rozdział 1.1 rozbudowano do 95 033 znaków i 50 podrozdziałów, z 45 unikatowymi adresami; kontrola strukturalna nie wykazała identycznych akapitów powyżej 250 znaków. Pełna kontrola źródłowa i licencyjna pozostaje otwarta. Rozdział 1.2: 97 105 znaków, 50 podrozdziałów, 47 unikatowych adresów, brak identycznych akapitów powyżej 250 znaków; pełna weryfikacja źródłowa i licencyjna pozostaje otwarta. Rozdział 1.3: po korekcie 122 094 znaki, 50 kolejno numerowanych podrozdziałów, 74 unikatowe adresy, brak identycznych akapitów powyżej 250 znaków. Uporządkowano bibliografię i multimedia; kontrola strukturalna nie jest pełną recenzją kliniczną, weryfikacją adresów, licencji ani testem importu Moodle. Kolejność prac: rozbudowa 1.4 i 1.5, następnie 1.6. Docelowo 80–120 tys. znaków unikatowej treści na rozdział, z odrębną kontrolą źródeł i jakości.
+
+
+**Przyspieszony przebieg redakcyjny, 1 grudnia 2026 r.:** w jednym poleceniu wykonano kolejne sekwencyjne zapisy trzech rozdziałów. Rozdział 1.4: 97 597 znaków, 50 podrozdziałów; rozdział 1.5: 52 950 znaków, 50 podrozdziałów; rozdział 1.6: 47 367 znaków, 50 podrozdziałów. Numery rozdziałów 1.5 i 1.6 są ciągłe, w kontroli identycznych akapitów >250 znaków nie wykryto duplikatów po zasadniczej rozbudowie. Weryfikacja istnienia wybranych źródeł instytucjonalnych nie stanowi weryfikacji pełnej treści wszystkich odnośników. Kwerendy wielojęzyczne, recenzja kliniczna, prawna, licencyjna i test importu Moodle pozostają otwarte. Dalsza kolejność: dokończenie głębokiej rozbudowy 1.5 i 1.6 do zaplanowanej jakości, następnie 1.7; można wykonywać kilka przebiegów bez każdorazowej zgody, z raportem po całej serii.
