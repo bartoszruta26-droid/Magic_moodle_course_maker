@@ -314,28 +314,436 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 ## Moduł 2. Prawo Boże, naturalne, rodowe, rodzinne i osobowe
 
-### 2.6. Pojęcie prawa w teologii i filozofii
+### Rozdział 6. Pojęcie prawa w teologii i filozofii
 - Plik: `02_06_pojecie_prawa_w_teologii_i_filozofii.md`
 
-### 2.7. Prawo naturalne i integralna godność człowieka
+#### 6.1. Prawo wieczne (lex aeterna)
+- Plik: `06_01_prawo_wieczne_lex_aeterna.md`
+- Status: do opracowania
+
+#### 6.2. Prawo Boże objawione (lex divina)
+- Plik: `06_02_prawo_boze_objawione_lex_divina.md`
+- Status: do opracowania
+
+#### 6.3. Prawo naturalne (lex naturalis)
+- Plik: `06_03_prawo_naturalne_lex_naturalis.md`
+- Status: do opracowania
+
+#### 6.4. Prawo moralne i rozum praktyczny
+- Plik: `06_04_prawo_moralne_i_rozum_praktyczny.md`
+- Status: do opracowania
+
+#### 6.5. Prawo pozytywne i jego społeczna funkcja
+- Plik: `06_05_prawo_pozytywne_i_jego_spoleczna_funkcja.md`
+- Status: do opracowania
+
+#### 6.6. Relacja prawa, dobra, wolności i sprawiedliwości
+- Plik: `06_06_relacja_prawa_dobra_wolnosci_i_sprawiedliwosci.md`
+- Status: do opracowania
+
+#### 6.7. Sumienie jako sąd rozumu praktycznego
+- Plik: `06_07_sumienie_jako_sad_rozumu_praktycznego.md`
+- Status: do opracowania
+
+#### 6.8. Godność człowieka jako fundament praw
+- Plik: `06_08_godnosc_czlowieka_jako_fundament_praw.md`
+- Status: do opracowania
+
+#### 6.9. Dobro wspólne i granice kompetencji wspólnot
+- Plik: `06_09_dobro_wspolne_i_granice_kompetencji_wspolnot.md`
+- Status: do opracowania
+
+#### 6.10. Prawa i obowiązki jako elementy wzajemnej odpowiedzialności
+- Plik: `06_10_prawa_i_obowiazki_jako_elementy_wzajemnej_odpowiedzialnosci.md`
+- Status: do opracowania
+
+#### 6.11. Relacja prawa kanonicznego, cywilnego i wewnętrznych norm religijnych
+- Plik: `06_11_relacja_prawa_kanonicznego_cywilnego_i_wewnetrznych_norm_religijnych.md`
+- Status: do opracowania
+
+#### 6.12. Zasady rozwiązywania konfliktów norm
+- Plik: `06_12_zasady_rozwiazywania_konfliktow_norm.md`
+- Status: do opracowania
+
+### Rozdział 7. Prawo naturalne i integralna godność człowieka
 - Plik: `02_07_prawo_naturalne_i_integralna_godnosc_czlowieka.md`
 
-### 2.8. Prawa rodowe i rodzinne
+#### 7.1. Człowiek jako osoba, a nie przedmiot władzy
+- Plik: `07_01_czlowiek_jako_osoba_a_nie_przedmiot_wladzy.md`
+- Status: do opracowania
+
+#### 7.2. Przyrodzona wartość życia ludzkiego
+- Plik: `07_02_przyrodzona_wartosc_zycia_ludzkiego.md`
+- Status: do opracowania
+
+#### 7.3. Prawo do życia i bezpieczeństwa
+- Plik: `07_03_prawo_do_zycia_i_bezpieczenstwa.md`
+- Status: do opracowania
+
+#### 7.4. Prawo do ochrony zdrowia
+- Plik: `07_04_prawo_do_ochrony_zdrowia.md`
+- Status: do opracowania
+
+#### 7.5. Wolność sumienia i religii
+- Plik: `07_05_wolnosc_sumienia_i_religii.md`
+- Status: do opracowania
+
+#### 7.6. Prawo do edukacji i rozwoju
+- Plik: `07_06_prawo_do_edukacji_i_rozwoju.md`
+- Status: do opracowania
+
+#### 7.7. Prawo do założenia rodziny
+- Plik: `07_07_prawo_do_zalozenia_rodziny.md`
+- Status: do opracowania
+
+#### 7.8. Prawo do pracy i godnego wynagrodzenia
+- Plik: `07_08_prawo_do_pracy_i_godnego_wynagrodzenia.md`
+- Status: do opracowania
+
+#### 7.9. Prawo do własności i odpowiedzialnego korzystania z dóbr
+- Plik: `07_09_prawo_do_wlasnosci_i_odpowiedzialnego_korzystania_z_dobr.md`
+- Status: do opracowania
+
+#### 7.10. Prawo do prywatności i ochrony dobrego imienia
+- Plik: `07_10_prawo_do_prywatnosci_i_ochrony_dobrego_imienia.md`
+- Status: do opracowania
+
+#### 7.11. Prawa dzieci, osób starszych i osób z niepełnosprawnościami
+- Plik: `07_11_prawa_dzieci_osob_starszych_i_osob_z_niepelnosprawnosciami.md`
+- Status: do opracowania
+
+#### 7.12. Prawa kobiet i mężczyzn w życiu rodzinnym
+- Plik: `07_12_prawa_kobiet_i_mezczyzn_w_zyciu_rodzinnym.md`
+- Status: do opracowania
+
+#### 7.13. Ochrona osób zależnych od opiekunów i przełożonych
+- Plik: `07_13_ochrona_osob_zaleznych_od_opiekunow_i_przelozonych.md`
+- Status: do opracowania
+
+#### 7.14. Godność ludzi innych narodowości i wyznań
+- Plik: `07_14_godnosc_ludzi_innych_narodowosci_i_wyznan.md`
+- Status: do opracowania
+
+#### 7.15. Prawa człowieka w encyklice Pacem in terris Jana XXIII oraz w nauczaniu Jana Pawła II
+- Plik: `07_15_prawa_czlowieka_w_encyklice_pacem_in_terris_jana_xxiii_oraz_w_nauczaniu_jana_pawla_ii.md`
+- Status: do opracowania
+
+### Rozdział 8. Prawa rodowe i rodzinne
 - Plik: `02_08_prawa_rodowe_i_rodzinne.md`
 
-### 2.9. Prawa osobowe i odpowiedzialność moralna
+#### 8.1. Ród jako pojęcie historyczne, antropologiczne i genealogiczne
+- Plik: `08_01_rod_jako_pojecie_historyczne_antropologiczne_i_genealogiczne.md`
+- Status: do opracowania
+
+#### 8.2. Rodzina jako wspólnota życia i miłości
+- Plik: `08_02_rodzina_jako_wspolnota_zycia_i_milosci.md`
+- Status: do opracowania
+
+#### 8.3. Ojcostwo, macierzyństwo i rodzicielstwo
+- Plik: `08_03_ojcostwo_macierzynstwo_i_rodzicielstwo.md`
+- Status: do opracowania
+
+#### 8.4. Prawa dzieci i obowiązki rodziców
+- Plik: `08_04_prawa_dzieci_i_obowiazki_rodzicow.md`
+- Status: do opracowania
+
+#### 8.5. Rodowód, pokrewieństwo i powinowactwo
+- Plik: `08_05_rodowod_pokrewienstwo_i_powinowactwo.md`
+- Status: do opracowania
+
+#### 8.6. Tożsamość rodzinna i przekaz dziedzictwa
+- Plik: `08_06_tozsamosc_rodzinna_i_przekaz_dziedzictwa.md`
+- Status: do opracowania
+
+#### 8.7. Imię, nazwisko i tradycja rodzinna
+- Plik: `08_07_imie_nazwisko_i_tradycja_rodzinna.md`
+- Status: do opracowania
+
+#### 8.8. Dziedziczenie wartości duchowych i kulturowych
+- Plik: `08_08_dziedziczenie_wartosci_duchowych_i_kulturowych.md`
+- Status: do opracowania
+
+#### 8.9. Dziedziczenie majątku oraz odpowiedzialność za dobra materialne
+- Plik: `08_09_dziedziczenie_majatku_oraz_odpowiedzialnosc_za_dobra_materialne.md`
+- Status: do opracowania
+
+#### 8.10. Rodzina wielopokoleniowa i solidarność międzypokoleniowa
+- Plik: `08_10_rodzina_wielopokoleniowa_i_solidarnosc_miedzypokoleniowa.md`
+- Status: do opracowania
+
+#### 8.11. Ochrona dziecka przed instrumentalnym traktowaniem
+- Plik: `08_11_ochrona_dziecka_przed_instrumentalnym_traktowaniem.md`
+- Status: do opracowania
+
+#### 8.12. Wspólne i indywidualne prawa małżonków
+- Plik: `08_12_wspolne_i_indywidualne_prawa_malzonkow.md`
+- Status: do opracowania
+
+#### 8.13. Granice władzy rodzicielskiej i obowiązek ochrony dobra dziecka
+- Plik: `08_13_granice_wladzy_rodzicielskiej_i_obowiazek_ochrony_dobra_dziecka.md`
+- Status: do opracowania
+
+#### 8.14. Rozwiązywanie konfliktów rodzinnych z zachowaniem bezpieczeństwa
+- Plik: `08_14_rozwiazywanie_konfliktow_rodzinnych_z_zachowaniem_bezpieczenstwa.md`
+- Status: do opracowania
+
+#### 8.15. Triarchia Rodu w Księgach I, II i Va Kodeksu Kościoła Domowego
+- Plik: `08_15_triarchia_rodu_w_ksiegach_i_ii_i_va_kodeksu_kosciola_domowego.md`
+- Status: do opracowania
+
+#### 8.16. Rozróżnienie relacji symbolicznych, duchowych, rodzinnych i prawnych
+- Plik: `08_16_rozroznienie_relacji_symbolicznych_duchowych_rodzinnych_i_prawnych.md`
+- Status: do opracowania
+
+### Rozdział 9. Prawa osobowe i odpowiedzialność moralna
 - Plik: `02_09_prawa_osobowe_i_odpowiedzialnosc_moralna.md`
+
+#### 9.1. Pojęcie osoby w personalizmie chrześcijańskim
+- Plik: `09_01_pojecie_osoby_w_personalizmie_chrzescijanskim.md`
+- Status: do opracowania
+
+#### 9.2. Podmiotowość i zdolność do podejmowania decyzji
+- Plik: `09_02_podmiotowosc_i_zdolnosc_do_podejmowania_decyzji.md`
+- Status: do opracowania
+
+#### 9.3. Wolność i odpowiedzialność
+- Plik: `09_03_wolnosc_i_odpowiedzialnosc.md`
+- Status: do opracowania
+
+#### 9.4. Autonomia osobowa i zobowiązania wspólnotowe
+- Plik: `09_04_autonomia_osobowa_i_zobowiazania_wspolnotowe.md`
+- Status: do opracowania
+
+#### 9.5. Sumienie, zamiar i okoliczności działania
+- Plik: `09_05_sumienie_zamiar_i_okolicznosci_dzialania.md`
+- Status: do opracowania
+
+#### 9.6. Dobrowolność i przymus
+- Plik: `09_06_dobrowolnosc_i_przymus.md`
+- Status: do opracowania
+
+#### 9.7. Wina, szkoda, naprawienie krzywdy i pojednanie
+- Plik: `09_07_wina_szkoda_naprawienie_krzywdy_i_pojednanie.md`
+- Status: do opracowania
+
+#### 9.8. Granice posłuszeństwa wobec rodziców, przełożonych i duchownych
+- Plik: `09_08_granice_posluszenstwa_wobec_rodzicow_przelozonych_i_duchownych.md`
+- Status: do opracowania
+
+#### 9.9. Ochrona przed przemocą fizyczną, psychiczną, ekonomiczną i duchową
+- Plik: `09_09_ochrona_przed_przemoca_fizyczna_psychiczna_ekonomiczna_i_duchowa.md`
+- Status: do opracowania
+
+#### 9.10. Prywatność w formacji religijnej i sakramentalnej
+- Plik: `09_10_prywatnosc_w_formacji_religijnej_i_sakramentalnej.md`
+- Status: do opracowania
+
+#### 9.11. Prawa osób małoletnich i wymagających szczególnego wsparcia
+- Plik: `09_11_prawa_osob_maloletnich_i_wymagajacych_szczegolnego_wsparcia.md`
+- Status: do opracowania
+
+#### 9.12. Miłość bliźniego a obowiązek poszanowania jego granic
+- Plik: `09_12_milosc_blizniego_a_obowiazek_poszanowania_jego_granic.md`
+- Status: do opracowania
+
+#### 9.13. Rozróżnienie sprawiedliwości naprawczej od bezkarności
+- Plik: `09_13_rozroznienie_sprawiedliwosci_naprawczej_od_bezkarnosci.md`
+- Status: do opracowania
+
+#### 9.14. Prawa osobowe w Księgach XII, XIII i XCIX
+- Plik: `09_14_prawa_osobowe_w_ksiegach_xii_xiii_i_xcix.md`
+- Status: do opracowania
 
 ## Moduł 3. Katolicka nauka społeczna
 
-### 3.10. Historia katolickiej nauki społecznej
+### Rozdział 10. Historia katolickiej nauki społecznej
 - Plik: `03_10_historia_katolickiej_nauki_spolecznej.md`
 
-### 3.11. Fundamentalne zasady katolickiej nauki społecznej
+#### 10.1. Społeczny wymiar Starego Testamentu
+- Plik: `10_01_spoleczny_wymiar_starego_testamentu.md`
+- Status: do opracowania
+
+#### 10.2. Nauczanie społeczne Syna Bożego
+- Plik: `10_02_nauczanie_spoleczne_syna_bozego.md`
+- Status: do opracowania
+
+#### 10.3. Wspólnoty pierwszych chrześcijan
+- Plik: `10_03_wspolnoty_pierwszych_chrzescijan.md`
+- Status: do opracowania
+
+#### 10.4. Myśl społeczna Ojców Kościoła
+- Plik: `10_04_mysl_spoleczna_ojcow_kosciola.md`
+- Status: do opracowania
+
+#### 10.5. Święty Tomasz z Akwinu i koncepcja sprawiedliwości
+- Plik: `10_05_swiety_tomasz_z_akwinu_i_koncepcja_sprawiedliwosci.md`
+- Status: do opracowania
+
+#### 10.6. Rerum novarum Leona XIII
+- Plik: `10_06_rerum_novarum_leona_xiii.md`
+- Status: do opracowania
+
+#### 10.7. Quadragesimo anno Piusa XI
+- Plik: `10_07_quadragesimo_anno_piusa_xi.md`
+- Status: do opracowania
+
+#### 10.8. Mater et magistra Jana XXIII
+- Plik: `10_08_mater_et_magistra_jana_xxiii.md`
+- Status: do opracowania
+
+#### 10.9. Pacem in terris Jana XXIII
+- Plik: `10_09_pacem_in_terris_jana_xxiii.md`
+- Status: do opracowania
+
+#### 10.10. Gaudium et spes Soboru Watykańskiego II
+- Plik: `10_10_gaudium_et_spes_soboru_watykanskiego_ii.md`
+- Status: do opracowania
+
+#### 10.11. Populorum progressio Pawła VI
+- Plik: `10_11_populorum_progressio_pawla_vi.md`
+- Status: do opracowania
+
+#### 10.12. Laborem exercens Jana Pawła II
+- Plik: `10_12_laborem_exercens_jana_pawla_ii.md`
+- Status: do opracowania
+
+#### 10.13. Sollicitudo rei socialis Jana Pawła II
+- Plik: `10_13_sollicitudo_rei_socialis_jana_pawla_ii.md`
+- Status: do opracowania
+
+#### 10.14. Centesimus annus Jana Pawła II
+- Plik: `10_14_centesimus_annus_jana_pawla_ii.md`
+- Status: do opracowania
+
+#### 10.15. Kompendium nauki społecznej Kościoła
+- Plik: `10_15_kompendium_nauki_spolecznej_kosciola.md`
+- Status: do opracowania
+
+#### 10.16. Zastosowanie nauczania społecznego w przygotowaniu do sakramentów
+- Plik: `10_16_zastosowanie_nauczania_spolecznego_w_przygotowaniu_do_sakramentow.md`
+- Status: do opracowania
+
+### Rozdział 11. Fundamentalne zasady katolickiej nauki społecznej
 - Plik: `03_11_fundamentalne_zasady_katolickiej_nauki_spolecznej.md`
 
-### 3.12. Rodzina, społeczeństwo i wspólnota polityczna
+#### 11.1. Godność osoby ludzkiej
+- Plik: `11_01_godnosc_osoby_ludzkiej.md`
+- Status: do opracowania
+
+#### 11.2. Dobro wspólne
+- Plik: `11_02_dobro_wspolne.md`
+- Status: do opracowania
+
+#### 11.3. Powszechne przeznaczenie dóbr
+- Plik: `11_03_powszechne_przeznaczenie_dobr.md`
+- Status: do opracowania
+
+#### 11.4. Solidarność
+- Plik: `11_04_solidarnosc.md`
+- Status: do opracowania
+
+#### 11.5. Pomocniczość
+- Plik: `11_05_pomocniczosc.md`
+- Status: do opracowania
+
+#### 11.6. Uczestnictwo społeczne
+- Plik: `11_06_uczestnictwo_spoleczne.md`
+- Status: do opracowania
+
+#### 11.7. Sprawiedliwość społeczna
+- Plik: `11_07_sprawiedliwosc_spoleczna.md`
+- Status: do opracowania
+
+#### 11.8. Pokój jako owoc sprawiedliwości
+- Plik: `11_08_pokoj_jako_owoc_sprawiedliwosci.md`
+- Status: do opracowania
+
+#### 11.9. Współodpowiedzialność za słabszych
+- Plik: `11_09_wspolodpowiedzialnosc_za_slabszych.md`
+- Status: do opracowania
+
+#### 11.10. Ochrona stworzenia
+- Plik: `11_10_ochrona_stworzenia.md`
+- Status: do opracowania
+
+#### 11.11. Pierwszeństwo osoby przed kapitałem
+- Plik: `11_11_pierwszenstwo_osoby_przed_kapitalem.md`
+- Status: do opracowania
+
+#### 11.12. Godność pracy ludzkiej
+- Plik: `11_12_godnosc_pracy_ludzkiej.md`
+- Status: do opracowania
+
+#### 11.13. Odpowiedzialność za pokolenia przyszłe
+- Plik: `11_13_odpowiedzialnosc_za_pokolenia_przyszle.md`
+- Status: do opracowania
+
+#### 11.14. Miłość społeczna i kultura dialogu
+- Plik: `11_14_milosc_spoleczna_i_kultura_dialogu.md`
+- Status: do opracowania
+
+#### 11.15. Zastosowanie zasad społecznych w rodzinie, parafii i wspólnocie domowej
+- Plik: `11_15_zastosowanie_zasad_spolecznych_w_rodzinie_parafii_i_wspolnocie_domowej.md`
+- Status: do opracowania
+
+### Rozdział 12. Rodzina, społeczeństwo i wspólnota polityczna
 - Plik: `03_12_rodzina_spoleczenstwo_i_wspolnota_polityczna.md`
+
+#### 12.1. Rodzina jako podstawowa komórka społeczeństwa
+- Plik: `12_01_rodzina_jako_podstawowa_komorka_spoleczenstwa.md`
+- Status: do opracowania
+
+#### 12.2. Wychowawcza rola rodziców
+- Plik: `12_02_wychowawcza_rola_rodzicow.md`
+- Status: do opracowania
+
+#### 12.3. Dobro dziecka i odpowiedzialność wspólnoty
+- Plik: `12_03_dobro_dziecka_i_odpowiedzialnosc_wspolnoty.md`
+- Status: do opracowania
+
+#### 12.4. Obowiązki rodzin względem osób starszych
+- Plik: `12_04_obowiazki_rodzin_wzgledem_osob_starszych.md`
+- Status: do opracowania
+
+#### 12.5. Państwo a prawa rodziny
+- Plik: `12_05_panstwo_a_prawa_rodziny.md`
+- Status: do opracowania
+
+#### 12.6. Społeczeństwo obywatelskie i organizacje pozarządowe
+- Plik: `12_06_spoleczenstwo_obywatelskie_i_organizacje_pozarzadowe.md`
+- Status: do opracowania
+
+#### 12.7. Dobroczynność i zorganizowana pomoc społeczna
+- Plik: `12_07_dobroczynnosc_i_zorganizowana_pomoc_spoleczna.md`
+- Status: do opracowania
+
+#### 12.8. Wolontariat, filantropia i działalność misyjna
+- Plik: `12_08_wolontariat_filantropia_i_dzialalnosc_misyjna.md`
+- Status: do opracowania
+
+#### 12.9. Sprawiedliwość w gospodarowaniu majątkiem
+- Plik: `12_09_sprawiedliwosc_w_gospodarowaniu_majatkiem.md`
+- Status: do opracowania
+
+#### 12.10. Odpowiedzialność za środowisko naturalne
+- Plik: `12_10_odpowiedzialnosc_za_srodowisko_naturalne.md`
+- Status: do opracowania
+
+#### 12.11. Współpraca narodów
+- Plik: `12_11_wspolpraca_narodow.md`
+- Status: do opracowania
+
+#### 12.12. Rozwiązywanie konfliktów bez przemocy
+- Plik: `12_12_rozwiazywanie_konfliktow_bez_przemocy.md`
+- Status: do opracowania
+
+#### 12.13. Przebaczenie i pojednanie w życiu publicznym
+- Plik: `12_13_przebaczenie_i_pojednanie_w_zyciu_publicznym.md`
+- Status: do opracowania
+
+#### 12.14. Katecheza jako przygotowanie do odpowiedzialności obywatelskiej
+- Plik: `12_14_katecheza_jako_przygotowanie_do_odpowiedzialnosci_obywatelskiej.md`
+- Status: do opracowania
 
 ## Moduł 4. Moralność chrześcijańska
 
