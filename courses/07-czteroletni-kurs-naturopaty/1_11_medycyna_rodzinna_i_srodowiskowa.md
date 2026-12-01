@@ -1825,3 +1825,39 @@ Błąd krytyczny w bezpieczeństwie wymaga ponownego zaliczenia stacji. Punktacj
 - WHO, UNICEF. Operational framework for primary health care. 2020. https://www.who.int/publications/i/item/9789240017832
 - NCCIH. Herbs at a Glance. https://www.nccih.nih.gov/health/herbsataglance
 - AHRQ. TeamSTEPPS. https://www.ahrq.gov/teamstepps/index.html
+
+## Aneks praktyczny — interpretacja danych i priorytety
+
+| Obserwacja | Możliwe wyjaśnienia | Dane uzupełniające | Działanie |
+|---|---|---|---|
+| Nagłe zaburzenia mowy | Udar lub inny stan neurologiczny | Czas ostatniego prawidłowego funkcjonowania | Natychmiast 112 lub 999 |
+| Duszność z bólem klatki | Stan sercowy lub płucny | Początek objawów, stan świadomości | Natychmiastowa pomoc |
+| Niezamierzona utrata masy | Choroba, niedożywienie, trudności społeczne | Trajektoria masy, spożycie, połykanie | Diagnostyka lekarska |
+| Nawracające upadki | Leki, zaburzenia równowagi, omdlenia | Okoliczności i obrażenia | Ocena wieloczynnikowa |
+| Objawy u kilku domowników przy ogrzewaniu | Możliwe zatrucie CO | Rodzaj ogrzewania, czas objawów | Opuszczenie budynku i wezwanie służb |
+| Przewlekłe zmęczenie opiekuna | Niedobór snu, choroba, przeciążenie | Harmonogram opieki, zasoby | Ocena zdrowia i wsparcie zastępcze |
+
+Tabela nie stanowi narzędzia diagnostycznego. Jej celem jest rozpoznawanie potrzeby eskalacji, a nie przypisywanie rozpoznania na podstawie pojedynczego objawu.
+
+| Narzędzie | Przedmiot oceny | Ograniczenie |
+|---|---|---|
+| ICF | Funkcjonowanie i środowisko | Nie rozpoznaje etiologii |
+| WHODAS 2.0 | Trudności w funkcjonowaniu | Wymaga właściwej wersji i sposobu punktowania |
+| MUST | Ryzyko niedożywienia u dorosłych | Nie zastępuje rozpoznania |
+| SCORE2 | Ryzyko sercowo-naczyniowe w określonej populacji | Nie jest uniwersalne dla wszystkich pacjentów |
+| Zarit | Obciążenie opiekuna | Wynik zależy od wersji i kontekstu |
+| FICA | Preferencje i potrzeby duchowe | Nie jest testem diagnostycznym |
+| SBAR | Struktura przekazywania informacji | Nie zastępuje oceny klinicznej |
+
+### Interpretacja zmiany wyniku
+
+Zmiana wyniku skali może odzwierciedlać rzeczywistą zmianę funkcjonowania, błąd pomiaru, odmienną interpretację pytania lub zmianę warunków środowiskowych. Należy zachować porównywalność metody i dokumentować okoliczności pomiaru. Nie wolno utożsamiać istotności statystycznej z klinicznie ważną poprawą. Minimalna istotna zmiana zależy od narzędzia i populacji.
+
+| Wskaźnik | Rodzaj | Przykład interpretacji |
+|---|---|---|
+| Liczba odbytych konsultacji | Proces | Informuje o realizacji planu, nie o poprawie zdrowia |
+| Samodzielne przygotowanie posiłku | Rezultat funkcjonalny | Wymaga ustalenia zakresu pomocy |
+| Koszt transportu | Bariera środowiskowa | Może wyjaśniać niezrealizowane skierowanie |
+| Zgłoszony dyskomfort po interwencji | Bezpieczeństwo | Wymaga oceny i ewentualnego przerwania |
+| Satysfakcja osoby | Doświadczenie opieki | Nie dowodzi skuteczności biologicznej |
+
