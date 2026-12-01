@@ -351,3 +351,18 @@ Proponowane stacje praktyczne obejmują obliczenia ryzyka, ocenę publikacji, wy
 
 
 **Status:** 50 podrozdziałów zasadniczych; rozbudowa i recenzja otwarte.
+
+## Multimedialny warsztat uzupełniający
+
+[Cochrane — What are systematic reviews?](https://www.youtube.com/watch?v=egJlW4vkb1Y) — metadane i zgodność tematyczna sprawdzone 1 grudnia 2026 r.; pełnego odtworzenia nie testowano.
+
+**Zadanie:** Sformułuj pytanie PICO i wyjaśnij różnicę między przeglądem systematycznym a metaanalizą.
+
+```mermaid
+flowchart TD
+ A[Pytanie badawcze] --> B[Protokół i kryteria]
+ B --> C[Wyszukiwanie badań]
+ C --> D[Selekcja i ocena ryzyka błędu]
+ D --> E[Synteza wyników]
+ E --> F[Ocena pewności dowodów]
+```
