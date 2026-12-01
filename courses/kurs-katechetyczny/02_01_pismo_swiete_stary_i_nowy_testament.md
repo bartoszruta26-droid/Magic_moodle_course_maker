@@ -115,3 +115,56 @@ flowchart LR
  C --> D[Informacja zwrotna]
  D --> E[Poprawa]
 ```
+
+## 3. Przebieg dydaktyczny
+
+### Warsztaty i pytania kontrolne
+
+**Warsztat 1: Objawienie i Pismo.** Odróżnij objawienie, tekst natchniony, przekład i komentarz. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 1:** Jak wyjaśnić zagadnienie „Objawienie i Pismo” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 2: Kanon katolicki.** Porównaj spisy treści katolickiego i protestanckiego wydania Biblii. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 2:** Jak wyjaśnić zagadnienie „Kanon katolicki” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 3: Pięcioksiąg.** Porównaj narrację Wj 12 z normami dotyczącymi święta. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 3:** Jak wyjaśnić zagadnienie „Pięcioksiąg” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 4: Księgi historyczne.** Zidentyfikuj narratora, ocenę wydarzenia i przesłanie w wybranym fragmencie. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 4:** Jak wyjaśnić zagadnienie „Księgi historyczne” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 5: Literatura mądrościowa.** Porównaj lament z sentencją mądrościową. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 5:** Jak wyjaśnić zagadnienie „Literatura mądrościowa” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 6: Prorocy.** Odczytaj Iz 1 w kontekście krytyki niesprawiedliwości. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 6:** Jak wyjaśnić zagadnienie „Prorocy” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 7: Ewangelie.** Porównaj dwa opisy tego samego wydarzenia i wskaż ich akcenty. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 7:** Jak wyjaśnić zagadnienie „Ewangelie” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 8: Dzieje Apostolskie.** Zrekonstruuj problem, argumenty i decyzję opisaną w Dz 15. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 8:** Jak wyjaśnić zagadnienie „Dzieje Apostolskie” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 9: Listy apostolskie.** Przeanalizuj strukturę argumentacji w 1 Kor 12. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 9:** Jak wyjaśnić zagadnienie „Listy apostolskie” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 10: Apokalipsa.** Rozpoznaj starotestamentowe aluzje w wybranym obrazie. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 10:** Jak wyjaśnić zagadnienie „Apokalipsa” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 11: Natchnienie i interpretacja.** Porównaj interpretację metafory z dosłownym odczytaniem jej słów. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 11:** Jak wyjaśnić zagadnienie „Natchnienie i interpretacja” i jakie ograniczenia ma jego zastosowanie?
+
+**Warsztat 12: Pismo i sakramenty.** Zbuduj mapę tekstów biblijnych i dokumentów dla siedmiu sakramentów. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
+
+**Pytanie 12:** Jak wyjaśnić zagadnienie „Pismo i sakramenty” i jakie ograniczenia ma jego zastosowanie?
+
