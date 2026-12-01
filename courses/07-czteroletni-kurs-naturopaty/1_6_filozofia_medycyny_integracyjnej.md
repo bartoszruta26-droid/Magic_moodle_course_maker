@@ -627,6 +627,33 @@ Medycyna integracyjna jest odpowiedzialnym sposobem organizowania opieki wokół
 
 
 
+
+## Materiały źródłowe — drugi przebieg
+
+Źródła odszukano publicznie 1 grudnia 2026 r. Odnośniki służą orientacji w ramach instytucjonalnych i bezpieczeństwie; nie przypisuje się im potwierdzenia skuteczności każdej opisywanej interwencji.
+
+| Obszar | Źródło | Zadanie |
+|---|---|---|
+| 1.6.1–5, 28, 41 | [WHO — Global traditional medicine strategy 2025–2034](https://www.who.int/publications/i/item/9789240113176) | Rozróżnij politykę integracji i dowód kliniczny |
+| 1.6.5, 36, 38 | [WHO — Global research priorities and agenda for TCIM](https://www.who.int/publications/i/item/9789240124738) | Opracuj listę priorytetów badawczych |
+| 1.6.8, 24, 37, 41 | [WHO — Global reference list of TCIM indicators](https://www.who.int/publications/i/item/9789240118386) | Wybierz wskaźnik procesu i wyniku |
+| 1.6.12, 14, 17, 25 | [NCCIH — Safe Use of Complementary Health Products and Practices](https://www.nccih.nih.gov/health/safety/) | Rozpoznaj interakcje i ryzyka |
+| 1.6.5, 7, 12, 21 | [NCCIH — Are You Considering a Complementary Health Approach?](https://www.nccih.nih.gov/health/are-you-considering-a-complementary-health-approach?nav=govd) | Przećwicz wspólne podejmowanie decyzji |
+| 1.6.12, 25 | [EMA — Herbal medicinal products](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products) | Odróżnij status regulacyjny i skuteczność |
+
+### Seminarium źródłowe I. Polityka integracji a wynik badania
+
+Student wybiera dwa zdania ze strategii WHO dotyczące celów systemowych i przekształca je w pytania badawcze możliwe do oceny. Następnie wskazuje odpowiedni projekt badania, komparator, wynik i możliwe szkody. Sama deklaracja potrzeby integracji nie rozstrzyga o skuteczności konkretnej metody.
+
+### Seminarium źródłowe II. Wspólna decyzja o preparacie
+
+Na podstawie materiałów EMA i NCCIH uczestnik przygotowuje neutralną rozmowę z osobą przyjmującą kilka leków. Uwzględnia brak pełnych danych, konieczność identyfikacji preparatu, konsultację interakcji i możliwość odmowy. Nie wydaje indywidualnego zalecenia farmakoterapeutycznego.
+
+### Zakres nieukończonych kontroli
+
+Pozostają do wykonania: recenzja kliniczna i prawna całości, przegląd badań pierwotnych, krytyczne porównanie wytycznych, dobór zweryfikowanych nagrań wielojęzycznych, kontrola licencji i test importu do Moodle. Ukończenie 50 podrozdziałów oznacza zamknięcie zasadniczej struktury, nie pełne zatwierdzenie podręcznika.
+
+
 ## Literatura ramowa do dalszego opracowania
 
 - [WHO — Global traditional medicine strategy 2025–2034](https://www.who.int/publications/i/item/9789240113176): ramy jakości, bezpieczeństwa, badań i integracji.
