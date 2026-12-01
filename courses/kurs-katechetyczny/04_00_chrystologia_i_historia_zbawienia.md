@@ -100,7 +100,7 @@ Księga XII kan. 533 § 1 jednoznacznie odróżnia mistyczną rezurekcję od fiz
 
 Dz 1–2 łączy świadectwo o Wniebowstąpieniu z obietnicą i zesłaniem Ducha. Kościół otrzymuje zadanie świadczenia, a nie posiadania monopolu na ludzką godność. Nadzieja na powtórne przyjście Chrystusa, sąd i życie wieczne nie zwalnia z odpowiedzialności za obecny świat (KKK 668–682, 1020–1060). Nie należy wyznaczać dat końca świata na podstawie prywatnych przeżyć.
 
-~~~mermaid
+```mermaid
 flowchart TD
  A[Stworzenie] --> B[Przymierza]
  B --> C[Wcielenie]
@@ -110,7 +110,7 @@ flowchart TD
  F --> G[Wniebowstąpienie i Pięćdziesiątnica]
  G --> H[Misja i życie sakramentalne]
  H --> I[Nadzieja eschatologiczna]
-~~~
+```
 
 ## 12. Księga XII — praktyczna chrystologia
 
