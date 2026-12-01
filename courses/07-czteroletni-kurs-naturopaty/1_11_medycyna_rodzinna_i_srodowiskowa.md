@@ -1913,3 +1913,36 @@ W przypadku nieudanego skierowania należy rozważyć, czy przyczyną był brak 
 | Nadmierna liczba zaleceń | Przeciążenie poznawcze | Priorytety i teach-back |
 | Ujawnienie danych | Nieadekwatny kanał komunikacji | Minimalizacja i kontrola dostępu |
 
+
+## Aneks — stacje egzaminacyjne OSCE
+
+### Stacja A: wywiad środowiskowy
+
+Czas proponowany: 10 minut. Osoba symulowana zgłasza kaszel nasilający się w mieszkaniu. Kursant ustala początek objawów, ekspozycje, objawy alarmowe, stan innych domowników i dotychczasową diagnostykę. Nie przypisuje przyczyny pleśni bez oceny medycznej. Oceniający sprawdza uzyskanie zgody, kompletność wywiadu, rozpoznanie ograniczeń oraz adekwatne skierowanie.
+
+### Stacja B: plan wsparcia opiekuna
+
+Czas proponowany: 12 minut. Opiekun seniora zgłasza brak snu i trudności w organizacji zakupów. Kursant ustala potrzeby obu osób, proponuje rozdział obowiązków i identyfikuje zasoby zastępcze. Ocenie podlega wykonalność planu, respektowanie autonomii i termin kontroli.
+
+### Stacja C: bezpieczeństwo preparatów roślinnych
+
+Czas proponowany: 10 minut. Osoba przyjmuje kilka leków i chce rozpocząć stosowanie ekstraktu roślinnego. Kursant zbiera nazwy substancji, dawki, wskazania i informacje o preparacie, a następnie organizuje ocenę interakcji. Błędem krytycznym jest zalecenie odstawienia leku bez konsultacji.
+
+### Stacja D: interpretacja ryzyka
+
+Czas proponowany: 8 minut. W fikcyjnym badaniu zdarzenie występuje u 20 ze 100 osób w grupie kontrolnej i 10 ze 100 w grupie interwencji. Kursant oblicza redukcję bezwzględną 10 punktów procentowych, względną 50% oraz NNT równe 10 dla badanego okresu. Wyjaśnia, że wyniki nie opisują automatycznie indywidualnego ryzyka.
+
+### Stacja E: komunikacja interdyscyplinarna
+
+Czas proponowany: 10 minut. Kursant przekazuje informacje metodą SBAR o osobie z pogorszeniem funkcjonowania po wypisie. Oceniający sprawdza rozróżnienie obserwacji i hipotez, kompletność danych oraz potwierdzenie dalszego postępowania.
+
+| Kryterium wspólne | Punkty |
+|---|---:|
+| Zgoda i komunikacja | 0–2 |
+| Zebranie istotnych danych | 0–2 |
+| Interpretacja ograniczeń | 0–2 |
+| Bezpieczeństwo i eskalacja | 0–2 |
+| Dokumentacja i dalszy plan | 0–2 |
+
+Proponowany próg dydaktyczny to 8/10 punktów na stację bez błędu krytycznego. Próg wymaga zatwierdzenia przez organizatora kursu i pilotażu. Nie jest normą ustawową ani zwalidowanym progiem egzaminu zawodowego.
+
