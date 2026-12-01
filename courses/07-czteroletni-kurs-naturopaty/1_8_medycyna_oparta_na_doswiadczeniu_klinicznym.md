@@ -67,6 +67,30 @@ flowchart TD
 ```
 
 
+## 1.8.10. Obserwacja fizjologiczna i jej ograniczenia
+
+Tętno, częstość oddechów i temperatura zależą od aktywności, środowiska, leków i stanu zdrowia. Pojedynczy pomiar nie określa przyczyny odchylenia. Dokumentacja powinna zawierać warunki pomiaru, jednostkę, czas i rodzaj urządzenia. Nieprawidłowy wynik wymagający oceny nie powinien być tłumaczony niezweryfikowaną koncepcją energetyczną.
+
+## 1.8.11. Powtarzalność pomiaru
+
+Powtarzalność dotyczy zgodności wyników uzyskanych w podobnych warunkach, natomiast trafność dotyczy zgodności z mierzoną wielkością. Urządzenie może systematycznie zawyżać wynik mimo wysokiej powtarzalności. W ćwiczeniu laboratoryjnym należy porównać serię pomiarów z odpowiednim wzorcem, bez wyciągania wniosków diagnostycznych z niesprawdzonej aparatury.
+
+## 1.8.12. Zmienność biologiczna
+
+Wyniki pomiarów zmieniają się w ciągu dnia oraz między dniami. Zmiana może wynikać z rytmu dobowego, posiłku, wysiłku lub błędu pomiarowego. Interpretacja trendu wymaga porównywalnych warunków i uwzględnienia istotności klinicznej. Nie należy samodzielnie modyfikować leków na podstawie pojedynczego odczytu.
+
+## 1.8.13. Obserwacja funkcjonalna
+
+Opis funkcjonalny dotyczy rzeczywistych czynności: chodzenia, ubierania, komunikacji i uczestnictwa. Należy oddzielić deklarację osoby od obserwacji wykonania. Cel powinien uwzględniać środowisko oraz preferencje. Testy wymagające specjalistycznego przygotowania wykonuje właściwie wykwalifikowany personel.
+
+| Wymiar | Przykład dokumentacji |
+|---|---|
+| Objaw | Zgłaszany ból podczas chodzenia |
+| Funkcja | Trudność w pokonaniu schodów |
+| Środowisko | Brak poręczy |
+| Cel | Bezpieczne wyjście z domu |
+
+
 ## Materiały dydaktyczne
 
 - [AHRQ Patient Safety Network](https://psnet.ahrq.gov/) — bezpieczeństwo i analiza zdarzeń.
