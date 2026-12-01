@@ -390,6 +390,153 @@ Wspieranie nadziei, relacji i poczucia sensu nie wymaga przypisywania chorobie z
 Proponowane kryteria: poprawność mechanizmów, rozróżnienie hipotezy i dowodu, bezpieczeństwo oraz poszanowanie autonomii. Materiał wymaga odrębnej recenzji naukowej i uzupełnienia bibliografii w następnym przebiegu źródłowym.
 
 
+
+## 1.4.33. Neuroplastyczność i uczenie terapeutyczne
+
+Neuroplastyczność obejmuje zmiany organizacji i funkcjonowania układu nerwowego związane z doświadczeniem, rozwojem, uczeniem i uszkodzeniem. Zmiany mogą dotyczyć skuteczności transmisji synaptycznej, organizacji sieci neuronalnych oraz reprezentacji sensorycznych i ruchowych. Plastyczność nie jest wyłącznie procesem korzystnym: utrwalanie nieadaptacyjnych zachowań, przewlekłego unikania aktywności czy niektórych mechanizmów bólowych również może wiązać się z uczeniem.
+
+### Mechanizmy i warunki uczenia
+
+Długotrwałe wzmocnienie i osłabienie synaptyczne stanowią przykłady mechanizmów zmiany transmisji neuronalnej. Nie należy jednak bezpośrednio utożsamiać wyników badań komórkowych z efektem konkretnego programu terapeutycznego. Uczenie złożonej czynności wymaga współdziałania wielu sieci, odpowiedniego stanu zdrowia, uwagi i możliwości wykonania zadania.
+
+| Zasada | Znaczenie dydaktyczne | Ograniczenie |
+|---|---|---|
+| Specyficzność | Ćwiczenie czynności związanej z celem | Transfer do innych zadań nie jest automatyczny |
+| Powtarzalność | Utrwalanie umiejętności | Nadmierne obciążenie może szkodzić |
+| Informacja zwrotna | Rozpoznawanie i korygowanie błędów | Nadmiar podpowiedzi może utrudniać samodzielność |
+| Stopniowanie trudności | Dopasowanie zadania do możliwości | Nie należy wymuszać progresji |
+| Konsolidacja | Rozłożenie praktyki i odpoczynek | Zaburzenia snu wymagają odrębnej oceny |
+
+Nabycie umiejętności podczas sesji należy odróżniać od jej utrzymania po upływie czasu oraz transferu do codziennego środowiska. W rehabilitacji funkcjonalnej chwilowa poprawa wykonania pod nadzorem nie musi oznaczać samodzielnego wykonania zadania w domu.
+
+### Zastosowanie metod komplementarnych
+
+Praktyki ruchowe, muzyczne i psychofizjologiczne mogą stanowić okazję do uczenia koordynacji, koncentracji oraz strategii samoregulacji. Nie można jednak na podstawie samej koncepcji neuroplastyczności deklarować regeneracji uszkodzonego rdzenia kręgowego, odwrócenia otępienia czy wyleczenia udaru. Cele programu ustala się w odniesieniu do rozpoznania, rokowania i aktualnych zaleceń zespołu.
+
+### Warsztat: informacja zwrotna i transfer
+
+W bezpiecznej symulacji dydaktycznej zdrowy uczestnik uczy się prostego układu ruchów dłoni. Porównuje wykonanie z instrukcją słowną i demonstracją, następnie odtwarza układ po przerwie. Obserwator zapisuje liczbę poprawnie wykonanych elementów, liczbę podpowiedzi oraz subiektywną trudność. Ćwiczenie ilustruje różnicę między wykonaniem a utrzymaniem umiejętności, lecz nie stanowi badania skuteczności rehabilitacji neurologicznej.
+
+## 1.4.34. Chronobiologia i rytmy biologiczne
+
+Chronobiologia bada czasową organizację procesów biologicznych. Rytm okołodobowy jest generowany przez mechanizmy endogenne i synchronizowany przez sygnały środowiskowe, szczególnie cykl światła i ciemności. Jądro nadskrzyżowaniowe podwzgórza pełni ważną funkcję koordynującą; zegary obwodowe występują również w wielu tkankach. Rytm okołodobowy należy odróżnić od homeostatycznej presji snu narastającej podczas czuwania.
+
+### Synchronizacja i desynchronizacja
+
+Światło oddziałuje na układ okołodobowy poprzez siatkówkę. Melatonina uczestniczy w przekazywaniu informacji o biologicznej nocy, ale nie jest uniwersalnym środkiem nasennym. Pora ekspozycji na światło ma znaczenie dla kierunku przesunięcia fazy rytmu. Praca zmianowa, nieregularny rozkład aktywności i podróże przez strefy czasowe mogą powodować niedopasowanie rytmów do wymagań środowiska.
+
+| Zjawisko | Przykład obserwacji | Granica kompetencji |
+|---|---|---|
+| Rytm okołodobowy | Regularność godzin snu | Nie rozpoznawać zaburzeń fazy na podstawie pojedynczej nocy |
+| Presja snu | Senność po długim czuwaniu | Nie zalecać deprywacji snu jako samodzielnej terapii |
+| Synchronizacja społeczna | Godziny pracy i posiłków | Uwzględniać realne możliwości rodziny |
+| Ekspozycja na światło | Warunki oświetlenia wieczorem | Intensywna fototerapia wymaga oceny wskazań i ryzyka |
+| Rytmy hormonalne | Dobowa zmienność kortyzolu | Interpretacja badań wymaga kontekstu klinicznego |
+
+### Edukacja dotycząca snu
+
+Wspieranie regularnego rozkładu dnia, komfortowych warunków sypialni i dostosowanej aktywności może uzupełniać opiekę. Higiena snu nie jest równoważna pełnej terapii poznawczo-behawioralnej bezsenności. Należy uwzględnić możliwość bezdechu sennego, zespołu niespokojnych nóg, działań niepożądanych leków i zaburzeń nastroju. W przypadku choroby afektywnej dwubiegunowej intensywna fototerapia i ingerencje w rytm snu wymagają szczególnej ostrożności oraz nadzoru klinicznego.
+
+### Warsztat: dziennik rytmu dnia
+
+Przez siedem dni uczestnik może dobrowolnie odnotowywać przybliżone godziny snu, aktywności, posiłków i subiektywnej senności. Dane służą rozpoznaniu wzorców organizacyjnych, nie rozpoznawaniu chorób. W ćwiczeniu należy odróżnić czas przebywania w łóżku od szacowanego czasu snu i pamiętać, że urządzenia konsumenckie nie zastępują polisomnografii.
+
+## 1.4.35. Medycyna komplementarna w profilaktyce
+
+Profilaktyka pierwotna ogranicza ryzyko wystąpienia choroby, wtórna obejmuje odpowiednio uzasadnione wykrywanie choroby na wczesnym etapie, a trzeciorzędowa ogranicza następstwa już istniejącego schorzenia. Profilaktyka czwartorzędowa zwraca uwagę na ochronę przed zbędnymi interwencjami i nadmierną medykalizacją. Metody komplementarne należy oceniać w odniesieniu do konkretnego poziomu profilaktyki.
+
+### Hierarchia działań
+
+Priorytet stanowią działania o wykazanym bilansie korzyści i szkód, takie jak odpowiednie szczepienia, ograniczanie ekspozycji na dym tytoniowy, dostosowana aktywność fizyczna i uzasadnione badania przesiewowe. Praktyka relaksacyjna może wspierać realizację zdrowych zachowań, lecz nie zastępuje szczepienia ani badania przesiewowego. Niezwalidowane testy energetyczne nie powinny być przedstawiane jako profilaktyczne wykrywanie nowotworów.
+
+| Poziom | Przykładowy cel | Rola wspomagająca |
+|---|---|---|
+| Pierwotny | Zwiększenie regularnej aktywności | Dostępne zajęcia ruchowe |
+| Wtórny | Udział w zalecanych badaniach | Edukacja i pomoc organizacyjna |
+| Trzeciorzędowy | Ograniczenie następstw choroby | Wsparcie realizacji planu rehabilitacji |
+| Czwartorzędowy | Ograniczenie zbędnych procedur | Krytyczna ocena reklam i kosztów |
+
+### Ryzyko bezwzględne
+
+W hipotetycznej populacji ryzyko zdarzenia wynosi 10% w ciągu pięciu lat. Interwencja zmniejszająca je do 8% daje redukcję bezwzględną o 2 punkty procentowe i względną o 20%. NNT wynosi 50 w tym okresie, przy założeniu porównywalnych grup i przyczynowego efektu. Liczby są wyłącznie przykładem dydaktycznym, nie wynikiem badania konkretnej metody.
+
+### Projekt społeczny
+
+Uczestnik opracowuje program dostępnych zajęć ruchowych i edukacji zdrowotnej dla społeczności lokalnej. Określa grupę docelową, bariery uczestnictwa, dostępność architektoniczną, sposób kierowania do specjalisty oraz mierniki realizacji. Frekwencja jest wskaźnikiem procesu, a nie dowodem zmniejszenia zachorowalności. Program powinien szanować prywatność, dobrowolność i różnice światopoglądowe.
+
+## 1.4.36. Medycyna komplementarna w pielęgnacji
+
+Pielęgnacja obejmuje wspieranie higieny, komfortu, bezpieczeństwa, odżywiania, odpoczynku i samodzielności. Działania wspomagające mogą poprawiać doświadczenie opieki, jeżeli są zgodne z potrzebami osoby i planem ustalonym przez właściwy personel. Nie zastępują świadczeń wymagających kwalifikacji pielęgniarskich lub innych uprawnień zawodowych.
+
+### Komfort sensoryczny i godność
+
+Oświetlenie, hałas, temperatura, zapach oraz sposób komunikacji wpływają na warunki odpoczynku. Osoba zależna od pomocy innych zachowuje prawo do prywatności i decydowania o dotyku. Przed każdą czynnością należy wyjaśnić jej cel, uzyskać odpowiednią zgodę i umożliwić zgłoszenie dyskomfortu. Nie wolno uzależniać opieki od uczestnictwa w praktyce religijnej.
+
+| Potrzeba | Działanie wspomagające | Zagrożenie wymagające uwagi |
+|---|---|---|
+| Komfort skóry | Higiena i obserwacja zgodnie z planem opieki | Uszkodzenia skóry, alergie |
+| Odpoczynek | Ograniczenie zbędnego hałasu | Nowe zaburzenia świadomości |
+| Samodzielność | Pomoc adekwatna do możliwości | Upadki i przeciążenie opiekuna |
+| Kontakt społeczny | Dobrowolna rozmowa lub muzyka | Nadmierna stymulacja |
+| Potrzeby duchowe | Kontakt z wybranym duszpasterzem | Przymus lub naruszenie prywatności |
+
+### Ochrona skóry i bezpieczeństwo dotyku
+
+Profilaktyka uszkodzeń związanych z uciskiem wymaga indywidualnej oceny ryzyka, odpowiedniego odciążania, obserwacji skóry i planu pielęgnacji. Nie należy masować zaczerwienionych obszarów zagrożonych odleżyną ani stosować olejków na uszkodzoną skórę bez odpowiedniej oceny. Niepokojące zmiany należy przekazać właściwemu personelowi. Przy ograniczonym czuciu szczególne ryzyko stwarzają zabiegi cieplne.
+
+### Studium przypadku opieki domowej
+
+Osoba o ograniczonej mobilności preferuje spokojną muzykę podczas porannej toalety. Opiekun zauważa nową zmianę skórną w okolicy kości krzyżowej. Zadaniem uczestnika jest rozdzielenie działań komfortowych od problemu wymagającego oceny pielęgniarskiej lub medycznej. Nie wykonuje masażu zmiany, nie stawia rozpoznania i dokumentuje obserwację zgodnie z zasadami opieki.
+
+## 1.4.37. Medycyna komplementarna w rehabilitacji
+
+Rehabilitacja jest ukierunkowana na optymalizację funkcjonowania i ograniczenie niepełnosprawności w interakcji człowieka ze środowiskiem. Metody komplementarne mogą stanowić element wspierający realizację celów rehabilitacyjnych, jeżeli ich zastosowanie jest uzasadnione i skoordynowane. Nie należy utożsamiać biernego zabiegu zapewniającego chwilowy komfort z odzyskaniem samodzielności.
+
+### Cele funkcjonalne według ICF
+
+W modelu ICF analizuje się funkcje i struktury ciała, aktywność, uczestnictwo oraz czynniki kontekstowe. Czynniki osobowe są uwzględniane opisowo, lecz nie posiadają własnego systemu kodów ICF. Cel powinien wynikać z priorytetów osoby, a nie wyłącznie z możliwości dostępnej aparatury.
+
+| Poziom | Przykładowy cel | Ocena |
+|---|---|---|
+| Funkcje ciała | Poprawa tolerancji ruchu | Pomiar dobrany przez specjalistę |
+| Aktywność | Samodzielne przygotowanie posiłku | Zakres wymaganej pomocy |
+| Uczestnictwo | Powrót do spotkań rodzinnych | Realizacja uzgodnionego celu |
+| Środowisko | Usunięcie bariery komunikacyjnej | Dostępność pomieszczeń |
+| Komfort | Zmniejszenie uciążliwości objawów | Relacja osoby i działania niepożądane |
+
+### Integracja metod ruchowych i wspomagających
+
+Dostosowany ruch, relaksacja, muzyka i wybrane techniki manualne mogą wspierać uczestnictwo w programie, zależnie od wskazania. Dobór obciążenia, przeciwwskazania pooperacyjne i dopuszczalny zakres ruchu wymagają uwzględnienia zaleceń klinicznych. Naturopata nie zastępuje fizjoterapeuty w czynnościach zastrzeżonych dla tego zawodu. W przypadku nowych objawów neurologicznych, podejrzenia zakrzepicy lub ostrego urazu konieczna jest odpowiednia ocena medyczna.
+
+```mermaid
+flowchart TD
+ A[Priorytety osoby] --> B[Ocena funkcjonalna przez właściwy zespół]
+ B --> C[Uzgodnienie celu i planu]
+ C --> D[Dobór działań wspomagających]
+ D --> E[Monitorowanie funkcji i szkód]
+ E --> F{Korzyść proporcjonalna do obciążenia?}
+ F -->|Tak| G[Kontynuacja według planu]
+ F -->|Nie| H[Modyfikacja lub zakończenie]
+ H --> B
+```
+
+### Warsztat interdyscyplinarny
+
+Fikcyjna osoba po leczeniu urazu kończyny dolnej chce powrócić do spacerów. Nie znamy dopuszczalnego obciążenia ani aktualnej oceny równowagi. Uczestnik przygotowuje pytania do zespołu prowadzącego, proponuje wsparcie organizacyjne i ustala z osobą mierzalny cel. Nie projektuje samodzielnie obciążenia bez potrzebnych danych. W ocenie programu uwzględnia także zmęczenie, ryzyko upadku i dostępność transportu.
+
+### Walidacja bloku 1.4.33–37
+
+1. Rozróżnij wykonanie, utrzymanie i transfer umiejętności.
+2. Wyjaśnij różnicę między rytmem okołodobowym a presją snu.
+3. Oblicz bezwzględną redukcję ryzyka w podanym przykładzie.
+4. Przyporządkuj działania do czterech poziomów profilaktyki.
+5. Wyjaśnij, dlaczego masaż zaczerwienionej skóry zagrożonej odleżyną jest niewłaściwy.
+6. Sformułuj cel rehabilitacyjny na poziomie uczestnictwa.
+7. Wskaż granice kompetencji i zasady przekazywania informacji zespołowi.
+
+Proponowana rubryka: poprawność merytoryczna 0–4 pkt, zastosowanie do przypadku 0–3 pkt, bezpieczeństwo i autonomia 0–3 pkt. Próg 7/10 z obowiązkowym rozpoznaniem zagrożeń. Rubryka ma charakter dydaktyczny, nie jest narzędziem klinicznym. Bibliografia i multimedia zostaną uzupełnione w odrębnym przebiegu.
+
+
 ## Materiały zewnętrzne — drugi przebieg
 
 | Sekcja | Materiał (EN) | Zastosowanie |
