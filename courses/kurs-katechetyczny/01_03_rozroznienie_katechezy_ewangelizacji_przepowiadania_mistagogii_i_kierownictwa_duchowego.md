@@ -940,3 +940,15 @@ Kontrola 1.12.2026 na podstawie tekstów wydawców i indeksowanych fragmentów:
 | [Roediger i Karpicke, 2006](https://doi.org/10.1111/j.1467-9280.2006.01693.x) | Potwierdzono autorstwo, tytuł, DOI i abstrakt; odtwarzanie wiedzy poprawiało odroczone przypominanie w opisanych eksperymentach. Nie jest to bezpośredni dowód skuteczności konkretnego programu katechezy. |
 
 Pozostałe publikacje wymagają odrębnej kontroli. Nie zalicza się wyników wyszukiwania dotyczących innych artykułów tych samych autorów jako weryfikacji konkretnego przypisu. Pełne teksty badań nie zostały w tym przebiegu zrecenzowane.
+
+### 50.27. Audyt bibliografii pedagogicznej — obciążenie, powtórki i informacja zwrotna
+
+Kontrola 1.12.2026: zweryfikowano dane bibliograficzne oraz dostępne abstrakty trzech publikacji.
+
+| Źródło | Zakres potwierdzenia i granica zastosowania |
+|---|---|
+| [John Sweller (1988)](https://doi.org/10.1207/s15516709cog1202_4) | Cognitive Science 12(2), 257–285. Autor wskazuje koszt poznawczy konwencjonalnego rozwiązywania problemów dla nabywania schematów. Stopniowanie trudności w katechezie jest zastosowaniem dydaktycznym, nie wynikiem bezpośredniego badania katechezy. |
+| [Nicholas J. Cepeda i współautorzy (2006)](https://pubmed.ncbi.nlm.nih.gov/16719566/) | Psychological Bulletin 132(3), 354–380, DOI 10.1037/0033-2909.132.3.354. Metaanaliza 839 ocen w 317 eksperymentach ze 184 artykułów: optymalny odstęp zależy między innymi od czasu do sprawdzianu. Nie wynika z niej jeden uniwersalny harmonogram. |
+| [John Hattie i Helen Timperley (2007)](https://doi.org/10.3102/003465430298487) | Review of Educational Research 77(1), 81–112. Rodzaj i sposób udzielania informacji zwrotnej wpływa na jej skuteczność; jej następstwa mogą być korzystne lub niekorzystne. |
+
+Praktyka powtórek: uczestnik odtwarza pojęcia bez ponownego czytania całego rozdziału, następnie otrzymuje korektę i zadanie transferowe. W materiale źródłowym definicje pozostają w jednym miejscu, a kolejne lekcje korzystają z odsyłaczy i nowych zastosowań. W audycie nie utożsamia się powtórek rozłożonych w czasie z redundancją redakcyjną. Nie przeprowadzono pełnej recenzji metodologicznej wszystkich artykułów. Pozostają do sprawdzenia Mayer, Deci i Ryan, Bruner oraz Biggs.
