@@ -5902,3 +5902,5 @@ Zachowaj dotychczasowe opracowania przekrojowe oraz korektę tomu VII dotycząc�
 - Wykorzystywać cykle, drzewa decyzji, mapy pojęć, osie czasu i infografiki porównawcze; unikać dekoracji bez wartości dydaktycznej.
 - Przy eksporcie do Moodle przenosić zasoby wraz z lekcją, sprawdzać renderowanie i przygotować PNG jako alternatywę, jeśli SVG lub Mermaid nie są obsługiwane.
 - Uzupełniać wcześniej opracowane lekcje podczas kolejnych audytów. Symboliczne poziomy nie są mapą anatomii ani narzędziem diagnostycznym.
+
+- Dopuszcza się wielokrotne wykorzystanie grafik SVG w różnych jednostkach i rozdziałach, jeśli wspierają omawiane zagadnienie. Preferować warianty kolorystyczne, rozmiarowe i kompozycyjne dostosowane do kontekstu, zachowując identyczne znaczenie merytoryczne, czytelność i kontrast. Rozmiar zmieniać przez skalowanie przy zachowaniu proporcji; warianty palety zapisywać jako osobne pliki z czytelnym sufiksem. Zachowywać ustalone kolory symboliczne tam, gdzie kolor niesie znaczenie. Nie liczyć powtórzeń jako nowych unikatowych diagramów w audycie jakości.
