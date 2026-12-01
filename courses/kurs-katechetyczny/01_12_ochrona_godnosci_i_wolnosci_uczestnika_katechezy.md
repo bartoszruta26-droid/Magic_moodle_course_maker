@@ -1,0 +1,80 @@
+# 1.12. Ochrona godności i wolności uczestnika katechezy
+
+> Status: pierwsze opracowanie rozszerzone; wymaga dalszej rozbudowy i recenzji.
+
+## 1. Przebieg merytoryczny
+
+**Cel:** uczestnik objaśnia podstawowe pojęcia, odróżnia źródła normatywne od interpretacji oraz stosuje wiedzę w zadaniach katechetycznych.
+
+### 1. Godność osoby
+
+Gaudium et spes 26–27 oraz Dignitas infinita przedstawiają godność jako podstawę szacunku dla człowieka. Godność nie zależy od oceny, przynależności, zdrowia ani sprawności. W praktyce dydaktycznej oznacza zakaz poniżania i konieczność uwzględniania potrzeb uczestnika.
+
+**Ćwiczenie:** Przeanalizuj regulamin zajęć pod kątem języka stygmatyzującego.
+
+### 2. Wolność sumienia
+
+Dignitatis humanae 2 rozróżnia wolność od przymusu i obowiązek poszukiwania prawdy. Prowadzący nie może zastępować sumienia ucznia własną decyzją. Można nauczać norm moralnych bez wymuszania ujawnienia osobistych win.
+
+**Ćwiczenie:** Zaprojektuj ćwiczenie o sumieniu oparte na fikcyjnym kazusie.
+
+### 3. Prawa dziecka
+
+Konwencja o prawach dziecka, art. 3, 12, 14 i 19, wskazuje na dobro dziecka, jego głos, wolność myśli i ochronę przed przemocą. Władza rodzicielska obejmuje kierowanie dzieckiem z uwzględnieniem rozwoju jego zdolności. Nie jest prawem do krzywdzenia.
+
+**Ćwiczenie:** Przygotuj dostosowaną do wieku informację o prawie zgłoszenia problemu.
+
+### 4. Ochrona przed przemocą
+
+Sygnał krzywdzenia wymaga spokojnego wysłuchania i uruchomienia właściwych procedur. Katecheta nie prowadzi własnego dochodzenia ani nie obiecuje absolutnej tajemnicy. Przy bezpośrednim zagrożeniu w Polsce należy korzystać z numeru 112.
+
+**Ćwiczenie:** Przećwicz neutralny zapis faktów bez sugerowania odpowiedzi dziecku.
+
+### 5. Granice kontaktu
+
+Relacja edukacyjna jest asymetryczna. Prowadzący odpowiada za przejrzystość kontaktów, przestrzeganie zasad organizatora i unikanie wykorzystywania zależności. Prywatne wiadomości i spotkania z małoletnimi wymagają szczególnej ostrożności i zgodności z procedurami ochronnymi.
+
+**Ćwiczenie:** Opracuj zasady komunikacji grupowej i indywidualnej.
+
+### 6. Dane osobowe
+
+RODO art. 5 wymaga minimalizacji i ograniczenia celu, a art. 9 szczególnie chroni dane o przekonaniach religijnych i zdrowiu. Podstawa przetwarzania zależy od sytuacji administratora; sama deklaracja zgody nie rozwiązuje wszystkich problemów. Kurs nie powinien gromadzić intymnych wyznań.
+
+**Ćwiczenie:** Zredukuj formularz rejestracji do danych niezbędnych.
+
+### 7. Dostępność
+
+Dostępność obejmuje czytelny tekst, napisy, alternatywy dla obrazów, możliwość korzystania z klawiatury oraz elastyczność formy. Dostosowanie nie oznacza obniżenia merytorycznego standardu. Potrzeby należy ustalać bez zbędnego żądania diagnozy.
+
+**Ćwiczenie:** Przygotuj tekstową alternatywę diagramu i sprawdź kolejność nagłówków.
+
+### 8. Ocena bez upokorzenia
+
+Ocena dotyczy pracy, nie wartości człowieka. Publiczne porównywanie wyników i przypisywanie błędowi poznawczemu winy moralnej może naruszać bezpieczeństwo relacji. Informacja zwrotna powinna wskazywać źródło i możliwość poprawy.
+
+**Ćwiczenie:** Zamień trzy oceny personalne na komentarze do konkretnych zadań.
+
+### 9. Prawo do skargi
+
+Organizator powinien zapewnić czytelny kanał zgłoszenia nieprawidłowości, także poza bezpośrednią relacją z prowadzącym. Skarga dotycząca przemocy nie może być sprowadzana do zwykłego konfliktu. Zakaz odwetu i ochrona danych są istotne dla skuteczności procedury.
+
+**Ćwiczenie:** Zaprojektuj mapę zgłoszeń z alternatywną drogą kontaktu.
+
+### 10. Granice pomocy duchowej
+
+Rozmowa duszpasterska może wspierać człowieka, ale nie zastępuje leczenia, psychoterapii ani interwencji prawnej. Nie wolno uzależniać pomocy od udziału w praktykach religijnych ani nakłaniać do przerwania terapii. W sytuacji zagrożenia priorytetem jest bezpieczeństwo.
+
+**Ćwiczenie:** Rozpoznaj właściwe skierowanie w trzech fikcyjnych sytuacjach.
+
+### 11. Dobrowolność świadectwa
+
+Osobiste świadectwo jest odrębną formą wypowiedzi od zadania edukacyjnego. Uczestnik powinien móc odmówić ujawnienia historii życia. Publikacja nagrania wymaga odrębnej analizy prawnej i zgody tam, gdzie jest ona właściwą podstawą.
+
+**Ćwiczenie:** Przygotuj alternatywne zadanie oparte na tekście źródłowym.
+
+### 12. Audyt organizacyjny
+
+Ochrona godności wymaga nie tylko deklaracji, lecz także procedur, szkoleń i okresowej kontroli. Wskaźniki obejmują dostępność kanałów zgłoszeń, aktualność zasad, reakcję na błędy i bezpieczeństwo danych. Brak zgłoszeń sam w sobie nie dowodzi braku problemów.
+
+**Ćwiczenie:** Opracuj kwartalną kartę kontroli i przypisz odpowiedzialność za poprawki.
+
