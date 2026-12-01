@@ -651,6 +651,207 @@ Program integracyjny nie powinien być katalogiem maksymalnej liczby zabiegów. 
 
 **Zadanie końcowe etapu:** opracuj porównawczą mapę pięciu tradycji medycznych oraz trzech współczesnych dyscyplin. Dla każdego elementu wskaż pochodzenie, rodzaj źródła, współczesny stan wiedzy, możliwe zastosowanie wspierające i granice kompetencji. Ocenie podlega jakość argumentacji, nie liczba pozytywnych twierdzeń o metodzie.
 
+## Synteza historyczna i walidacja kompetencji — etap IV
+
+### 1.1.43. Kształtowanie się medycyny konwencjonalnej
+
+Termin medycyna konwencjonalna opisuje dominujący w określonym systemie ochrony zdrowia sposób organizacji praktyki klinicznej. Nie oznacza niezmiennej doktryny. W XIX wieku rozwój klinik uniwersyteckich, anatomii patologicznej i laboratoriów umożliwił systematyczne zestawianie objawów z obserwacjami narządowymi. W XX wieku dołączono metody epidemiologiczne, badania kontrolowane, ocenę technologii medycznych i nadzór nad bezpieczeństwem.
+
+#### Przemiany organizacyjne
+
+Szpital przekształcał się z miejsca schronienia i opieki w instytucję diagnostyczną, terapeutyczną i dydaktyczną. Rozwój specjalizacji pozwolił pogłębiać wiedzę o poszczególnych układach organizmu, ale stworzył potrzebę koordynacji. Pacjent z wielochorobowością może otrzymać zalecenia od kilku specjalistów, których łączny efekt wymaga oceny.
+
+Współczesna medycyna kliniczna obejmuje zarówno leczenie farmakologiczne i chirurgiczne, jak i profilaktykę, rehabilitację, edukację oraz opiekę paliatywną. Przeciwstawianie medycyny konwencjonalnej wszystkim metodom niefarmakologicznym jest błędem klasyfikacyjnym.
+
+| Przemiana | Korzyść | Nowe wyzwanie |
+|---|---|---|
+| Specjalizacja | Pogłębienie kompetencji | Fragmentacja opieki |
+| Diagnostyka instrumentalna | Dokładniejsze pomiary | Nadrozpoznawanie |
+| Farmakoterapia | Leczenie określonych mechanizmów | Interakcje i polipragmazja |
+| Standaryzacja procedur | Powtarzalność i bezpieczeństwo | Potrzeba indywidualizacji |
+| Informatyzacja | Dostępność dokumentacji | Prywatność i jakość danych |
+
+#### Studium organizacyjne
+
+Osoba starsza otrzymuje zalecenia dotyczące aktywności, żywienia i leczenia od kilku wykonawców. Zadaniem uczestnika kursu jest przygotowanie listy rozbieżności, zebranie informacji o celach pacjenta oraz wskazanie osoby odpowiedzialnej za koordynację. Nie należy samodzielnie modyfikować zleceń lekarskich. Ocena jakości opieki obejmuje wykonalność planu, a nie tylko poprawność poszczególnych zaleceń.
+
+### 1.1.44. Historia medycyny komplementarnej i alternatywnej
+
+W XIX wieku powstawały ruchy terapeutyczne krytykujące część dominujących praktyk lekarskich. Należały do nich między innymi homeopatia, hydropatia i rozmaite szkoły reformy życia. Ich popularność należy interpretować w kontekście ówczesnej dostępności pomocy, działań niepożądanych stosowanych środków oraz oczekiwań społecznych.
+
+Samuel Hahnemann rozwijał homeopatię opartą na zasadzie podobieństwa i rozcieńczaniu preparatów. Historyczna krytyka agresywnych metod leczenia nie potwierdza jednak skuteczności proponowanego zamiennika. W przypadku bardzo wysokich rozcieńczeń nie ma wiarygodnego mechanizmu zgodnego z ustaloną chemią, który uzasadniałby swoiste działanie postulowane przez homeopatię.
+
+Osteopatia związana z Andrew Taylorem Stillem oraz chiropraktyka związana z Danielem Davidem Palmerem rozwijały się jako odrębne ruchy. Ich późniejszy status zawodowy i zakres praktyki różnią się między krajami. Nie należy przenosić uprawnień amerykańskich lekarzy osteopatycznych na osoby wykonujące techniki manualne w innych jurysdykcjach.
+
+#### Zmiana terminologii
+
+Metoda komplementarna jest stosowana obok właściwego leczenia, alternatywna zamiast niego, natomiast integracja zakłada koordynację i ocenę poszczególnych elementów. Ta sama praktyka może pełnić różną funkcję zależnie od sytuacji. Ćwiczenie relaksacyjne wykonywane podczas leczenia choroby przewlekłej jest innym działaniem niż proponowanie go jako zamiennika koniecznej terapii.
+
+**Warsztat:** oceń trzy hipotetyczne reklamy usług: deklarację poprawy komfortu, obietnicę leczenia wszystkich chorób oraz ofertę współpracy z zespołem medycznym. Wskaż, jakie twierdzenia wymagają dowodów, jakie informacje powinny zostać ujawnione i gdzie występuje ryzyko opóźnienia leczenia.
+
+### 1.1.45. Historia profilaktyki i prehabilitacji
+
+Profilaktyka rozwijała się od praktyk sanitarnych i izolacji zakaźnej do programów populacyjnych opartych na epidemiologii. Szczepienia, poprawa jakości wody, bezpieczeństwo pracy i żywności stanowią przykłady działań, których efekt zależy od organizacji całego systemu.
+
+Edward Jenner w 1796 r. przeprowadził doświadczenie związane z ochroną przed ospą prawdziwą, wykorzystując wcześniejsze obserwacje dotyczące ospy krowiej. Historia szczepień obejmuje również wcześniejszą wariolizację, rozwój immunologii, produkcji i nadzoru. Eradykacja ospy prawdziwej została potwierdzona przez WHO w 1980 r. Była wynikiem skoordynowanych działań, a nie wyłącznie wynalezienia produktu.
+
+W XX wieku badania kohortowe, w tym Framingham Heart Study rozpoczęte w 1948 r., pomogły uporządkować wiedzę o czynnikach ryzyka chorób sercowo-naczyniowych. Czynnik ryzyka nie jest jednak indywidualną prognozą pewnego zachorowania.
+
+#### Poziomy zapobiegania
+
+| Poziom | Cel | Przykład |
+|---|---|---|
+| Pierwotny | Ograniczenie występowania choroby | Szczepienia, ograniczenie ekspozycji na dym |
+| Wtórny | Wczesne wykrywanie w odpowiedniej populacji | Zwalidowany program przesiewowy |
+| Trzeciorzędowy | Ograniczenie następstw choroby | Rehabilitacja i zapobieganie powikłaniom |
+| Czwartorzędowy | Ochrona przed zbędnymi interwencjami | Unikanie nieuzasadnionych badań |
+
+Prehabilitacja rozwija się jako przygotowanie do przewidywanego obciążenia, szczególnie leczenia operacyjnego. Może obejmować odpowiednio dobrany ruch, wsparcie żywieniowe i przygotowanie psychologiczne. Program wymaga dostosowania do czasu dostępnego przed zabiegiem, wydolności i zaleceń zespołu. Nie powinien opóźniać pilnego leczenia.
+
+**Przypadek:** pacjent przed planowaną operacją chce intensywnie trenować i rozpocząć restrykcyjną dietę. Uczestnik kursu identyfikuje ryzyko przeciążenia i niedożywienia, ustala potrzebę konsultacji oraz proponuje cele możliwe do uzgodnienia z zespołem prowadzącym.
+
+### 1.1.46. Historia medycyny charytatywno-opiekuńczej
+
+Pomoc osobom chorym i ubogim była organizowana przez rodziny, wspólnoty religijne, stowarzyszenia, samorządy i instytucje publiczne. W chrześcijańskiej tradycji działalność dobroczynna obejmowała hospicja, przytułki, szpitale i opiekę domową. Średniowieczne instytucje nie były jednak odpowiednikami dzisiejszych podmiotów leczniczych.
+
+W XIX wieku rozwój organizacji humanitarnych przyczynił się do uporządkowania pomocy rannym i poszkodowanym. Powstanie Międzynarodowego Komitetu Czerwonego Krzyża w 1863 r. oraz pierwsza konwencja genewska z 1864 r. stanowiły ważne etapy rozwoju humanitaryzmu. Pomoc powinna uwzględniać potrzeby człowieka, a nie jego przynależność polityczną, etniczną czy religijną.
+
+#### Od dobroczynności do odpowiedzialności organizacyjnej
+
+Współczesna działalność społecznie użyteczna wymaga jasnego określenia zakresu usług, kwalifikacji wykonawców, sposobu finansowania, zasad ochrony danych i reagowania na zdarzenia niepożądane. Nieodpłatność lub działanie po kosztach nie usuwa odpowiedzialności za bezpieczeństwo.
+
+```mermaid
+flowchart TD
+ A[Zgłoszenie potrzeby] --> B[Ocena pilności i zakresu pomocy]
+ B --> C{Czy potrzebna jest pomoc kliniczna?}
+ C -->|Tak| D[Właściwy wykonawca medyczny]
+ C -->|Nie| E[Pomoc opiekuńcza lub społeczna]
+ D --> F[Koordynacja i dokumentacja]
+ E --> F
+ F --> G[Ocena wyniku i ciągłości pomocy]
+```
+
+**Projekt:** przygotuj model domowej pomocy osobie niesamodzielnej. Rozdziel czynności rodziny, wolontariuszy i profesjonalistów. Określ sposób zapewnienia zastępstwa, ochrony intymności i finansowania niezbędnych materiałów. Uwzględnij prawo osoby do odmowy pomocy i zmiany jej zakresu.
+
+### 1.1.47. Historia zawodów medycznych i okołomedycznych
+
+Profesjonalizacja opieki polegała między innymi na wyodrębnieniu zakresów odpowiedzialności, formalizacji nauczania i tworzeniu standardów. Dawny felczer wykonywał czynności w warunkach i ramach prawnych odmiennych od współczesnych. Historyczna nazwa zawodu nie daje podstaw do wykonywania wszystkich czynności przypisywanych mu w różnych epokach.
+
+Technicy masażu, opiekunowie medyczni, terapeuci zajęciowi, diagności laboratoryjni, fizjoterapeuci, farmaceuci i inni wykonawcy rozwijali własne kompetencje oraz sposoby dokumentowania pracy. Współczesna współpraca interdyscyplinarna nie polega na zniesieniu tych różnic, lecz na wykorzystaniu ich dla wspólnego celu.
+
+| Obszar | Historyczny kierunek profesjonalizacji | Współczesna potrzeba |
+|---|---|---|
+| Masaż | Systematyzacja technik manualnych | Kwalifikacja i bezpieczeństwo |
+| Opieka medyczna | Formalizacja czynności pielęgnacyjnych | Zachowanie samodzielności i godności |
+| Terapia zajęciowa | Wykorzystanie celowej aktywności | Uczestnictwo i adaptacja |
+| Diagnostyka | Rozwój pomiarów i laboratoriów | Walidacja i interpretacja wyników |
+| Zielarstwo | Identyfikacja i kontrola surowców | Ocena jakości i interakcji |
+| Naturopatia | Integracja praktyk stylu życia i tradycji | Krytyczna ocena metod i granic kompetencji |
+
+Uczestnik kursu powinien odróżniać efekt uczenia się od uprawnienia zawodowego. Wiedza o procedurze może być potrzebna do współpracy z wykonawcą, lecz nie zawsze upoważnia do jej samodzielnego przeprowadzenia. Aktualne polskie wymagania kwalifikacyjne należy sprawdzać w obowiązujących aktach prawnych i podstawach programowych, nie w historycznych opisach.
+
+### 1.1.48. Chronologia wybranych przełomów medycznych
+
+| Rok lub okres | Wydarzenie | Znaczenie dydaktyczne |
+|---|---|---|
+| Starożytność | Korpus hipokratejski | Obserwacja przebiegu choroby |
+| XVI wiek | Zielniki i rozwój anatomii | Dokumentacja surowców i struktur |
+| 1543 | Dzieło anatomiczne Vesaliusa | Weryfikacja autorytetu przez obserwację |
+| 1628 | Publikacja Harveya o krążeniu | Rozumowanie eksperymentalne |
+| 1747 | Porównanie terapii szkorbutu przez Linda | Znaczenie grup porównawczych |
+| 1796 | Doświadczenie Jennera | Rozwój immunoprofilaktyki |
+| 1816 | Stetoskop Laenneca | Diagnostyka instrumentalna |
+| 1846 | Publiczna demonstracja znieczulenia eterowego | Kontrola bólu operacyjnego |
+| 1847 | Dezynfekcja rąk u Semmelweisa | Bezpieczeństwo procesu opieki |
+| 1854 | Badania cholery przez Snowa | Epidemiologia środowiskowa |
+| 1860 | Szkoła pielęgniarska Nightingale | Profesjonalizacja opieki |
+| 1895 | Odkrycie promieniowania rentgenowskiego | Diagnostyka obrazowa |
+| 1912 | Koncepcja witamin Funka | Nauka o niedoborach |
+| 1921–1922 | Rozwój terapii insuliną | Leczenie zaburzeń metabolicznych |
+| 1928 | Obserwacja Fleminga dotycząca penicyliny | Początek drogi do antybiotykoterapii |
+| 1948 | Badanie streptomycyny MRC | Rozwój prób randomizowanych |
+| 1967 | Otwarcie St Christopher's Hospice | Nowoczesna opieka hospicyjna |
+| 1978 | Deklaracja z Ałma-Aty | Podstawowa opieka zdrowotna |
+| 1980 | Potwierdzenie eradykacji ospy | Skuteczność działań populacyjnych |
+| 1986 | Karta Ottawska | Promocja zdrowia |
+| 2001 | Przyjęcie ICF | Funkcjonowanie i uczestnictwo |
+
+Daty oznaczają wybrane wydarzenia, nie moment powstania całej dyscypliny. Przykładowo obserwacja Fleminga nie była równoznaczna z natychmiastową dostępnością penicyliny jako leku. Dalsze badania, produkcja i ocena kliniczna były konieczne.
+
+### 1.1.49. Zintegrowane studia przypadków historycznoklinicznych
+
+#### A. Tradycyjna receptura i leczenie przewlekłe
+
+Osoba przyjmująca kilka leków przynosi recepturę rodzinną bez dokładnego oznaczenia składników. Należy ustalić pochodzenie surowców, skład i sposób przygotowania oraz przekazać informacje do oceny interakcji przez właściwego profesjonalistę. Nieznany skład uniemożliwia wiarygodną ocenę bezpieczeństwa. Historyczna wartość receptury może być zachowana w dokumentacji etnograficznej niezależnie od decyzji o jej stosowaniu.
+
+#### B. Pomiar i interpretacja
+
+Urządzenie reklamowane jako diagnostyczne przedstawia kolorową mapę narządów, ale producent nie udostępnia danych o czułości, swoistości ani porównaniu z uznanym standardem. Uczestnik powinien rozróżnić atrakcyjność prezentacji od wiarygodności pomiaru. Nie wolno na tej podstawie wykluczać choroby ani zalecać odstawienia leczenia.
+
+#### C. Opieka nad osobą po hospitalizacji
+
+Pacjent po długim pobycie w szpitalu potrzebuje wsparcia w codziennych czynnościach. Rodzina oczekuje natychmiastowego odzyskania sprawności. Plan powinien uwzględniać aktualne zalecenia, tolerancję wysiłku, bezpieczeństwo mieszkania i cele osoby. Historia rehabilitacji pokazuje znaczenie ciągłości, a nie jednorazowego intensywnego zabiegu.
+
+#### D. Praktyka religijna i zgoda
+
+Osoba wierząca prosi o wspólną modlitwę, natomiast drugi podopieczny nie chce uczestniczyć w praktykach religijnych. Obie decyzje należy uszanować. Organizacja pomocy powinna zapewnić równą jakość opieki, a praktyki duchowe nie mogą być warunkiem uzyskania świadczenia.
+
+#### E. Program profilaktyczny w społeczności
+
+Organizator proponuje wszystkim uczestnikom identyczny zestaw badań i suplementów. Należy ustalić grupę docelową, częstość problemu zdrowotnego, dowody skuteczności i możliwe szkody. Alternatywą może być edukacja, poprawa dostępności ruchu oraz kierowanie do uzasadnionych programów przesiewowych. Ocena obejmuje również koszty alternatywne i dostępność dla osób z ograniczeniami.
+
+### 1.1.50. Repetytorium i egzamin rozdziałowy
+
+#### Pytania kontrolne
+
+1. Jakie ograniczenia ma paleopatologia?
+2. Dlaczego korpus hipokratejski nie jest dziełem jednego autora?
+3. Czym różni się teoria humoralna od homeostazy?
+4. Jaką rolę pełniły bimaristany?
+5. Dlaczego datowanie dawnych kompendiów bywa niepewne?
+6. Co zmieniła anatomia Vesaliusa?
+7. Jak Harvey wykorzystywał rozumowanie ilościowe?
+8. Czym różnią się aseptyka i antyseptyka?
+9. Jakie znaczenie miały obserwacje Semmelweisa?
+10. Dlaczego badania Snowa nie ograniczały się do mapy?
+11. Jakie były społeczne uwarunkowania naturopatii?
+12. Czym różni się witalizm od fizjologii regeneracji?
+13. Jakie bariery ograniczały rozwój chirurgii?
+14. Czym różnią się farmakokinetyka i farmakodynamika?
+15. Dlaczego naturalne pochodzenie nie gwarantuje bezpieczeństwa?
+16. Jakie znaczenie ma standaryzacja surowców?
+17. Jak rozwijała się profesjonalizacja pielęgniarstwa?
+18. Co oznacza deficyt samoopieki?
+19. Jakie są podstawowe zasady polskiej szkoły rehabilitacji?
+20. Czym różni się rozpoznanie choroby od opisu funkcjonowania?
+21. Jak badania nad niedoborami zmieniły dietetykę?
+22. Czym różni się wsparcie emocjonalne od psychoterapii?
+23. Jakie ograniczenia ma historyczna klasyfikacja tętna?
+24. Dlaczego tradycji medycznych Afryki nie należy traktować jako jednego systemu?
+25. Jak częstość choroby wpływa na wartość predykcyjną testu?
+26. Czym różni się MRI od tomografii komputerowej?
+27. Dlaczego magnetyzm zwierzęcy nie jest elektromagnetyzmem?
+28. Jakie znaczenie ma kontrola artefaktów w biofeedbacku?
+29. Czym różni się praktyka komplementarna od alternatywnej?
+30. Jakie są poziomy profilaktyki?
+31. Czym jest prehabilitacja?
+32. Dlaczego działalność dobroczynna wymaga procedur bezpieczeństwa?
+33. Jakie znaczenie ma świadoma zgoda?
+34. Czym różni się wiedza o procedurze od uprawnienia do jej wykonania?
+35. Jakie warunki powinien spełniać program integracyjny?
+
+#### Zadania problemowe i kryteria
+
+| Zadanie | Punkty | Kryterium |
+|---|---:|---|
+| Analiza dwóch źródeł historycznych | 20 | Rozpoznanie rodzaju i ograniczeń źródła |
+| Porównanie dwóch modeli choroby | 20 | Rozdzielenie pojęć historycznych i biologicznych |
+| Interpretacja hipotetycznego testu | 20 | Poprawność obliczeń i wniosków |
+| Analiza przypadku opiekuńczego | 20 | Bezpieczeństwo, zgoda, granice kompetencji |
+| Projekt współpracy interdyscyplinarnej | 20 | Wykonalność, cele i dokumentacja |
+
+Proponowany próg zaliczenia wynosi 70 punktów ze 100. Niezależnie od sumy punktów odpowiedzi zawierające zalecenie odstawienia koniecznego leczenia, zignorowania objawów alarmowych lub wykonania niebezpiecznej procedury wymagają korekty i ponownej oceny. Jest to wewnętrzna propozycja dydaktyczna, nie państwowy standard egzaminacyjny.
+
 ## Zestawienie krytyczne
 
 | Zagadnienie | Wiedza potwierdzona | Pytania wymagające badań | Standard bezpieczeństwa |
