@@ -1206,3 +1206,32 @@ Strategia WHO obejmuje rozwój podstaw naukowych, bezpieczeństwo i regulację, 
 
 Katalog WHO wskazuje dla strategii licencję CC BY-NC-SA 3.0 IGO, z warunkami dotyczącymi przypisania autorstwa, adaptacji i wykorzystania komercyjnego. Pozostałe materiały wymagają osobnej oceny praw. W niniejszym rozdziale zamieszczono odnośniki, bez kopiowania grafik i pełnych publikacji.
 
+
+
+## Kwerenda III — Indie, Chiny i Rosja: materiały instytucjonalne i audiowizualne
+
+Adresy odnaleziono 1 grudnia 2026 r. Ocena dotyczy opisów dostępnych na stronach, nie pełnego odsłuchu nagrań.
+
+| Materiał | Język i charakter | Powiązanie |
+|---|---|---|
+| [Ministry of Ayush — IDY Handbook 2026, katalog nagrań CYP](https://yoga.ayush.gov.in/uploads/assets/IDY/IDY-Handbook-English-2026.pdf#page=21) | Angielski; katalog filmów w wielu językach indyjskich, kody QR | 1.2.40 |
+| [Ministry of Ayush — Common Yoga Protocol 2026](https://yoga.ayush.gov.in/uploads/assets/cyp/CYP_Book_English_2026.pdf#page=29) | Angielski; ilustrowany podręcznik | 1.2.20, 1.2.40 |
+| [WHO — konferencja w Pekinie i deklaracja z 2024 r.](https://www.who.int/news/item/23-12-2024-beijing-declaration-calls-for-strengthened-global-collaboration-on-traditional-medicine) | Angielski; współpraca międzynarodowa | 1.2.47 |
+| [WHO — Restoring balance, World Health Summit 2025](https://www.who.int/news/item/30-04-2025-restoring-balance--traditional-medicine-at-the-world-health-summit-regional-meeting-2025) | Angielski; strona z osadzonymi filmami YouTube | 1.2.43, 1.2.47 |
+| [WHO — standardy jakości leków roślinnych, Hongkong 2026](https://www.who.int/mongolia/news/detail-global/19-11-2026-who-advances-work-on-quality-standards-for-herbal-medicines-at-expert-meeting-in-hong-kong--china) | Angielski; informacja o pracach eksperckich | 1.2.31 |
+| [WHO — warsztat TCIM i powszechny dostęp do opieki, 2019](https://www.who.int/news-room/events/detail/2019/05/21/default-calendar/who-workshop-on-traditional-complementary-and-integrative-medicine-contributions-to-uhc) | Angielski; odsyłacze do wideo i audio | 1.2.43, 1.2.47 |
+| [Uniwersytet Sieczenowa — literatura dla studentów rehabilitacji](https://www.sechenov.ru/univers/structure/institute/institut-klinicheskoy-meditsiny/kafedry-klinicheskoy-mediciny-im-Sklificovskoro/lfk/rekomendovannaya-literatura-dlya-studentov/) | Rosyjski; wykaz podręczników | 1.2.30, 1.2.34 |
+| [Uniwersytet Sieczenowa — publikacje katedry](https://www.sechenov.ru/univers/structure/institute/institut-klinicheskoy-meditsiny/kafedry-klinicheskoy-mediciny-im-Sklificovskoro/lfk/nauchnaya-deyatelnost-i-publikatsii-kafedry/) | Rosyjski; bibliografia, w tym fitoterapia geriatryczna | 1.2.31, 1.2.46 |
+| [Uniwersytet Sieczenowa — materiały wideo o opiece paliatywnej](https://palliativemed.sechenov.ru/information/video/) | Rosyjski; katalog nagrań o bólu, żywieniu, wolontariacie i organizacji opieki | 1.2.44, 1.2.45 |
+
+### Zadania porównawcze
+
+1. Porównaj indyjski protokół jogi z zasadami FITT. Rozróżnij program demonstracyjny od indywidualnie kwalifikowanej rehabilitacji. Oceń wymagania równoważne, ruchomość stawów i możliwość adaptacji pozycji.
+2. Przeanalizuj deklarację pekińską i informację o pracach nad standardami jakości surowców roślinnych. Rozdziel cele polityki zdrowotnej, jakość farmaceutyczną i wyniki badań klinicznych. Trwające prace eksperckie nie oznaczają wydania ostatecznej normy.
+3. Z rosyjskiego katalogu paliatywnego wybierz nagranie o wolontariacie oraz nagranie o żywieniu. Sporządź polskojęzyczne streszczenie po samodzielnym obejrzeniu; wskaż, które kwestie organizacyjne lub prawne wymagają dostosowania do Polski.
+4. Porównaj wykaz podręczników rehabilitacyjnych Uniwersytetu Sieczenowa z modelem ICF. Sam wykaz potwierdza dostępność informacji bibliograficznej, nie otwarty dostęp do pełnych książek ani skuteczność opisanych metod.
+
+### Kontrola materiałów audiowizualnych
+
+Przed wykorzystaniem nagrania sprawdź autora, datę, język, napisy, zgodność z celami kursu, bezpieczeństwo demonstracji i warunki licencyjne. Powyżej podano strony instytucjonalne prowadzące do nagrań, a nie zweryfikowane osobno bezpośrednie adresy każdego filmu. Nie zakłada się dostępności napisów polskich. Materiały nie zastępują zajęć praktycznych pod nadzorem.
+
