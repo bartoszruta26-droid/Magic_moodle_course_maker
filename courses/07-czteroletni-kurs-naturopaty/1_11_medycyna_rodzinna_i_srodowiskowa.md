@@ -1087,6 +1087,15 @@ Obfite krwawienie lub duszność wymagają pilnej pomocy.
 
 ## 1.11.31. Profilaktyka sercowo-naczyniowa
 
+### Pogłębienie kliniczne — Ryzyko sercowo-naczyniowe
+
+Ryzyko bezwzględne zdarzenia sercowo-naczyniowego zależy od horyzontu czasowego i populacji. SCORE2 służy określonym grupom osób bez rozpoznanej choroby sercowo-naczyniowej; nie należy stosować go automatycznie u wszystkich pacjentów. Pomiar ciśnienia wymaga odpowiedniego mankietu, odpoczynku i powtarzalności. Wywiad rodzinny uzupełnia, ale nie zastępuje oceny klinicznej.
+
+### Warsztat oceniany
+
+Porównaj dwóch fikcyjnych pacjentów z identycznym cholesterolem, lecz różnym wiekiem i paleniem tytoniu. Wyjaśnij różnicę między czynnikiem ryzyka a przewidywanym ryzykiem całkowitym.
+
+
 ### Podstawy
 
 Ryzyko zależy m.in. od wieku, ciśnienia, lipidów, palenia i cukrzycy.
@@ -1112,6 +1121,15 @@ Dlaczego pojedynczy pomiar nie rozpoznaje nadciśnienia?
 Ból w klatce z dusznością wymaga pilnej pomocy.
 
 ## 1.11.32. Profilaktyka metaboliczna
+
+### Pogłębienie kliniczne — Insulinooporność i profilaktyka
+
+Insulinooporność oznacza zmniejszoną odpowiedź tkanek na insulinę. Początkowa kompensacja wydzielnicza może utrzymywać prawidłową glikemię, dlatego sam brak objawów nie wyklucza zaburzeń metabolicznych. Rozpoznanie cukrzycy opiera się na ustalonych kryteriach laboratoryjnych. Wsparcie zmiany zachowań powinno uwzględniać dostępność żywności, sen i możliwości ruchowe.
+
+### Warsztat oceniany
+
+Zaprojektuj dziennik zachowań zdrowotnych bez samodzielnego interpretowania wyników jako rozpoznania. Określ, kiedy skierować osobę do lekarza.
+
 
 ### Podstawy
 
@@ -1139,6 +1157,15 @@ Nie zastępuj insuliny preparatami roślinnymi.
 
 ## 1.11.33. Profilaktyka onkologiczna
 
+### Pogłębienie kliniczne — Bilans badań przesiewowych
+
+Badanie przesiewowe może zmniejszać ryzyko niekorzystnych następstw choroby, lecz może również prowadzić do wyników fałszywie dodatnich, nadrozpoznawalności i zbędnych procedur. Wartość predykcyjna wyniku zależy od częstości choroby w badanej populacji. Programy przesiewowe należy odróżniać od diagnostyki objawów.
+
+### Warsztat oceniany
+
+W hipotetycznej populacji 1000 osób z częstością choroby 1%, czułością 90% i swoistością 90% oczekuje się 9 wyników prawdziwie dodatnich i 99 fałszywie dodatnich. Oblicz dodatnią wartość predykcyjną: około 8,3%. Omów ograniczenia przykładu.
+
+
 ### Podstawy
 
 Badania przesiewowe dotyczą określonych grup i mają zarówno korzyści, jak i ograniczenia.
@@ -1164,6 +1191,15 @@ Czym jest wynik fałszywie dodatni?
 Nie obiecuj zapobiegania nowotworom przez detoks.
 
 ## 1.11.34. Zdrowie jamy ustnej
+
+### Pogłębienie kliniczne — Biofilm i próchnica
+
+Próchnica jest procesem dynamicznym związanym z biofilmem, dostępnością fermentujących węglowodanów i równowagą demineralizacji oraz remineralizacji. Częstotliwość ekspozycji na cukry ma znaczenie niezależnie od całkowitej ilości. Fluor wspiera remineralizację, lecz dobór preparatu u dzieci wymaga uwzględnienia wieku i zaleceń stomatologicznych.
+
+### Warsztat oceniany
+
+Przeanalizuj dziennik przekąsek i napojów. Zaproponuj zmianę częstotliwości ekspozycji na cukry oraz konsultację stomatologiczną, bez obiecywania wyleczenia ubytku domowymi metodami.
+
 
 ### Podstawy
 
@@ -1191,6 +1227,15 @@ Nie przykładaj drażniących olejków do błon śluzowych.
 
 ## 1.11.35. Zdrowie zawodowe
 
+### Pogłębienie kliniczne — Hierarchia kontroli narażeń
+
+Eliminacja i zastąpienie niebezpiecznego czynnika mają pierwszeństwo przed środkami technicznymi, organizacyjnymi i ochroną indywidualną. Ocena narażenia zawodowego wymaga właściwych pomiarów i znajomości procesu technologicznego. Związek czasowy objawów z pracą stanowi przesłankę do dalszej diagnostyki, nie dowód choroby zawodowej.
+
+### Warsztat oceniany
+
+Dla fikcyjnego warsztatu stolarskiego zaproponuj ograniczenie pyłu u źródła, wentylację miejscową i właściwą ocenę narażenia. Wyjaśnij, dlaczego sama maska nie rozwiązuje wszystkich problemów.
+
+
 ### Podstawy
 
 Narażenia zawodowe obejmują czynniki fizyczne, chemiczne, biologiczne i psychospołeczne.
@@ -1216,6 +1261,15 @@ Czym różni się zagrożenie od ryzyka?
 Nie potwierdzaj choroby zawodowej bez właściwej procedury.
 
 ## 1.11.36. Zdrowie szkoły i społeczności
+
+### Pogłębienie kliniczne — Zdrowie w środowisku szkolnym
+
+Podejście szkoły promującej zdrowie obejmuje organizację środowiska, edukację i współpracę ze społecznością. Skuteczność interwencji zależy od dostępności dla dzieci z niepełnosprawnościami oraz od uczestnictwa uczniów. Dane o zdrowiu powinny być zbierane proporcjonalnie do celu i chronione przed nieuprawnionym ujawnieniem.
+
+### Warsztat oceniany
+
+Zaprojektuj anonimową ocenę dostępności wody, ruchu i wsparcia psychospołecznego. Określ wskaźnik procesu oraz rezultat, unikając publicznego porównywania indywidualnych wyników dzieci.
+
 
 ### Podstawy
 
