@@ -397,3 +397,38 @@ Czynniki środowiskowe obejmują ergonomię, jakość powietrza, schody, ogrzewa
 Przegląd celów należy planować według ryzyka i możliwości pacjenta: częściej po zmianie leczenia lub pogorszeniu stanu, rzadziej przy stabilnym przebiegu. W protokole zapisz dane wejściowe, wynik istotny dla osoby, źródło danych, datę i odpowiedzialność. **Studium:** pacjent prowadzi dziennik aktywności, ale narastają u niego obrzęki; monitoring stylu życia nie może opóźniać oceny nowego objawu.
 
 **Sprawdzenie wiedzy:** Co wyznacza częstość kontroli? Jak postąpić w razie nowego objawu?
+
+
+## 1.10.36. Praca z osobą z niepełnosprawnością
+
+Punktem wyjścia jest pytanie o pożądane uczestnictwo, dostępność komunikacji i usunięcie barier, a nie automatyczne utożsamienie niepełnosprawności z chorobą. **Przykład:** osoba poruszająca się na wózku wybiera konsultację dostępną architektonicznie i materiały w formacie elektronicznym. Nie należy proponować niepotwierdzonych terapii jako obietnicy „wyleczenia niepełnosprawności”.
+
+**Sprawdzenie wiedzy:** Jakie czynniki środowiskowe uwzględnia ICF? Dlaczego cel należy uzgadniać z pacjentem?
+
+
+## 1.10.37. Wspieranie osób w późnej dorosłości
+
+W geriatrii trzeba brać pod uwagę kruchość, ryzyko upadków, funkcje poznawcze, samotność i wielolekowość. Dla każdej propozycji wsparcia oceniaj realistyczny zysk, potencjalną szkodę i obciążenie. **Przypadek:** samotna osoba z zawrotami głowy i świeżym upadkiem wymaga oceny medycznej; program ćwiczeń nie powinien rozpoczynać się od prób równowagi o wysokim ryzyku bez kwalifikacji.
+
+**Sprawdzenie wiedzy:** Jakie objawy zwiększają ryzyko upadku? Jak uzasadnić skierowanie do lekarza?
+
+
+## 1.10.38. Opieka paliatywna i integralność osoby
+
+Holistyczna opieka paliatywna uwzględnia łagodzenie objawów, wsparcie rodziny, relacje i duchowość według życzenia chorego. Wspierający może pomagać organizacyjnie i komunikacyjnie, ale kontrola bólu i innych ciężkich objawów należy do zespołu klinicznego. **Ćwiczenie:** przygotuj rozmowę o ważnych dla chorego kontaktach i warunkach komfortu, bez składania obietnic medycznych.
+
+**Sprawdzenie wiedzy:** Jak uniknąć narzucania przekonań religijnych? Kiedy konieczne jest wezwanie zespołu?
+
+
+## 1.10.39. Kontrola jakości doświadczenia pacjenta
+
+Jakość ocenia się poprzez bezpieczeństwo, możliwość dostępu, ciągłość, rezultat i poszanowanie woli. Ankieta satysfakcji nie dowodzi poprawy klinicznej. **Warsztat:** przygotuj pięć pytań PREM o zrozumiałość informacji i szacunek, a wyniki analizuj odrębnie od PROM dotyczących funkcjonowania.
+
+**Sprawdzenie wiedzy:** Co mierzy PREM? Dlaczego sama satysfakcja nie wystarcza?
+
+
+## 1.10.40. Doskonalenie praktyki za pomocą PDSA
+
+Cykl PDSA obejmuje planowanie zmiany, próbę w ograniczonej skali, analizę i korektę. **Ćwiczenie:** opracuj pilotaż sprawdzania zrozumienia zaleceń przez teach-back u pięciu symulowanych pacjentów. Przed wdrożeniem określ mierniki procesu i bezpieczeństwa, a po teście opisz, czy zmiana zwiększyła zrozumiałość bez wydłużenia kolejki w nieakceptowalnym stopniu.
+
+**Sprawdzenie wiedzy:** Jak odróżnić test procesu od badania skuteczności klinicznej? Dlaczego cykl należy dokumentować?
