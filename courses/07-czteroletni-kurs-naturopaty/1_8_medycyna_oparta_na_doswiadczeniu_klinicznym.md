@@ -306,6 +306,25 @@ flowchart LR
 System informatyczny może wspierać dokumentowanie obserwacji i wyszukiwanie literatury, lecz jego odpowiedzi mogą zawierać błędy. Wygenerowane twierdzenia wymagają sprawdzenia w źródłach. Dane pacjentów nie powinny trafiać do nieautoryzowanych usług. Odpowiedzialność za decyzję pozostaje po stronie właściwie uprawnionego człowieka.
 
 
+## 1.8.45. Etyka doświadczenia zawodowego
+
+Świadectwo osobiste należy odróżniać od dowodu skuteczności. Opowiadanie o sukcesach bez informacji o niepowodzeniach może wprowadzać w błąd. Osoba udzielająca wsparcia powinna ujawniać konflikty interesów, szanować prawo odmowy i unikać uzależniania dostępu do pomocy od zakupu produktów.
+
+## 1.8.46. Interdyscyplinarne seminarium przypadków
+
+| Sytuacja fikcyjna | Zadanie uczestnika | Kryterium bezpieczeństwa |
+|---|---|---|
+| Nasilenie duszności podczas ćwiczeń | Rozpoznać potrzebę przerwania | Nie opóźniać pomocy |
+| Nowy suplement i wysypka | Zebrać chronologię ekspozycji | Nie prowokować ponownej reakcji |
+| Poprawa po masażu | Ocenić alternatywne wyjaśnienia | Nie obiecywać wyleczenia |
+| Osamotnienie seniora | Uzgodnić cel społeczny | Poszanować autonomię |
+| Niejasna informacja od AI | Sprawdzić źródło | Nie traktować odpowiedzi jako diagnozy |
+
+## 1.8.47. Projekt dziennika praktyki
+
+Dziennik obejmuje datę, rodzaj zadania, cel, zakres nadzoru, obserwacje, informację zwrotną i plan poprawy. Wersja dydaktyczna nie powinna zawierać identyfikatorów pacjentów. Mentor ocenia zarówno wykonanie, jak i uzasadnienie decyzji. Uczestnik wskazuje konkretne działanie naprawcze i termin ponownej oceny.
+
+
 ## Materiały dydaktyczne
 
 - [AHRQ Patient Safety Network](https://psnet.ahrq.gov/) — bezpieczeństwo i analiza zdarzeń.
