@@ -176,3 +176,84 @@ flowchart TD
 5. Qaseem A i wsp. Management of chronic insomnia disorder in adults. *Ann Intern Med*. 2016;165:125–133. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27136449/).
 6. NCCIH. [Herb–Drug Interactions](https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions).
 7. NICE. [Shared decision making](https://www.nice.org.uk/guidance/NG197/chapter/recommendations).
+
+## 1.10.11. Ból przewlekły, funkcjonowanie i unikanie stygmatyzacji
+
+Ból jest osobistym doświadczeniem związanym z czynnikami biologicznymi, psychologicznymi i społecznymi. Natężenie opisywane przez pacjenta i ograniczenie wykonywania czynności przekazują odmienne, uzupełniające się informacje. Prawidłowy pojedynczy wynik obrazowania nie unieważnia doświadczenia bólu. Informacja o niepokoju ani o przeciążeniu nie wystarcza do przypisania przyczyny. Przy zmianie obrazu objawów należy sprawdzić, czy potrzebna jest ponowna ocena osób uprawnionych. Współistnienie przewlekłego bólu pierwotnego i wtórnego jest możliwe, a rekomendacje dla bólu pierwotnego stosuje się we właściwym wskazaniu.
+
+| Czego dowiadujemy się od osoby | Jak zapisujemy do celów pracy |
+|---|---|
+| „Ból wzrasta pod koniec zmiany” | Sytuacja, dzień, obciążenie i zmiana względem poprzednich tygodni |
+| „Unikam wyjścia, bo boję się chwili bez pomocy” | Konkretna przeszkoda i poczucie bezpieczeństwa |
+| „Chcę wrócić na próbę chóru” | Cel uczestnictwa, transport i możliwe krótsze formy udziału |
+| „Chcę wiedzieć, kiedy trzeba zgłosić nowy objaw” | Pytanie do zespołu i plan przekazania informacji |
+
+**Studium przypadku.** Osoba ma utrwalony ból i mówi, że przestała korzystać z transportu zbiorowego. Zamiast automatycznie wyjaśniać jej sytuację zmianami lękowymi, kursant pyta o czas, okoliczności i praktyczne ograniczenie. Rozmowa ujawnia za mało miejsc siedzących w godzinach dojazdu. Kursant sprawdza możliwość uzgodnienia innej pory i opisuje potrzebę dalszej oceny bólu. Sukces edukacyjny polega na powiązaniu troski o bezpieczeństwo i dostępu do ważnej dla osoby aktywności.
+
+**Ćwiczenie.** Dla tego przypadku odnotuj osobno zmianę natężenia, ograniczenie uczestnictwa i nowy objaw wymagający oceny. Zaproponuj możliwe kryterium poprawy funkcji oraz pytanie o warunki, które ten pomiar zmieniają.
+
+## 1.10.12. Zespół, koordynacja i udział bliskich
+
+W opiece wielospecjalistycznej trzeba ustalić cel wspólny, zakres poszczególnych ról i zasady wymiany informacji. Co do zasady bliski uczestniczy w rozmowie według decyzji osoby korzystającej z opieki, przy uwzględnieniu zasad właściwych dla konkretnej sytuacji. Pomoc w transporcie, przygotowaniu posiłku lub odtworzeniu zaleceń nie oznacza automatycznie upoważnienia do uzyskania pełnej dokumentacji. Wspólne planowanie wymaga także uwzględnienia zdolności i potrzeb opiekuna oraz tego, jakie wsparcie ten może realnie zapewnić.
+
+| Funkcja | Ustalenie do odnotowania |
+|---|---|
+| Osoba korzystająca z opieki | Cel, preferencje i decyzja o udziale konkretnych bliskich |
+| Zespół kliniczny | Ocena stanu, decyzje w ramach kompetencji i ścieżka zmian |
+| Koordynacja | Nazwany punkt kontaktu oraz sposób potwierdzenia, że przekazanie dotarło |
+| Wsparcie edukacyjne | Omówienie dostępnych opcji, plan organizacyjny i sprawdzenie zrozumienia |
+
+```mermaid
+flowchart TD
+    A["Uzgodniony cel i zgoda osoby"] --> B["Przypisanie czynności członkom zespołu"]
+    B --> C["Przekazanie potrzebnego zakresu informacji"]
+    C --> D["Potwierdzenie odbioru i terminu"]
+    D --> E["Ocena realizacji z pacjentem"]
+```
+
+**Studium przypadku.** Opiekunka informuje, że nie może towarzyszyć pacjentowi w dwóch porannych terminach z rzędu i od kilku tygodni ogranicza własny odpoczynek. Kursant uzgadnia z pacjentem rolę opiekunki, pomaga ustalić dostępny kanał kontaktu i przekazuje trudność organizacyjną koordynatorowi. Zmiana planu klinicznego zależy od oceny zespołu. Pomoc obejmuje zdefiniowanie, kto wyjaśni terminy i do kiedy wróci z odpowiedzią.
+
+## 1.10.13. Zrozumienie informacji i dostępna edukacja
+
+Informacja może wymagać uproszczenia języka, tłumaczenia, zwiększenia kontrastu, dostosowania formatu lub ograniczenia liczby czynności na jednej stronie. Potrzeba wsparcia nie zawsze wynika z umiejętności czytania. Na rozumienie mogą wpływać stres, zmęczenie, bariera językowa lub sposób udostępnienia. Na początku ustal, jak osoba chce otrzymać informację, i przekaż najpierw to, co wpływa na bezpieczeństwo oraz najbliższą decyzję. Instrukcję zawierającą nieznane pojęcie uzupełnij przykładem użycia.
+
+Metoda teach-back pozwala sprawdzić jakość rozmowy. Kursant prosi osobę o własne wyjaśnienie następnego kroku, a jeśli wystąpi luka, próbuje wyjaśnić go innym sposobem. Podczas rozmowy przez tłumacza zachowuje kontakt z osobą, dzieli wyjaśnienie na krótkie części i oddaje pacjentowi czas na pytania. W materiały elektroniczne wpisuje opisowe nazwy odnośników, logiczną strukturę nagłówków i czytelne informacje o ewentualnych warunkach dostępu.
+
+**Ćwiczenie.** Opracuj instrukcję dla fikcyjnego pacjenta po ustaleniu terminu oceny fizjoterapeutycznej. Zamieść trzy informacje: kto, kiedy i gdzie omówi dalszy plan. Wprowadź uzgodniony sposób wcześniejszego kontaktu. Przetestuj kartę z drugą osobą, prosząc ją o wyjaśnienie, co zrobi najpierw i jak rozwiąże trudność w dotarciu.
+
+## 1.10.14. Warsztat i pytania sprawdzające
+
+Para studentów odgrywa pierwsze spotkanie z osobą zgłaszającą przewlekłe ograniczenie aktywności. Jeden student prowadzi wywiad, drugi odgrywa rolę pacjenta. Oceniający ma kartę problemu i odnotowuje, czy padło pytanie o najważniejszy cel, czy działanie mieści się w granicach roli i czy został ustalony tryb kontaktu. Następnie uczestnicy wymieniają się rolami. Każda symulacja obejmuje nową barierę, na przykład ograniczenie transportu, potrzeby komunikacyjne lub przeciążenie opiekuna.
+
+| Pytanie | Elementy poprawnej odpowiedzi |
+|---|---|
+| Co wnosi opis uczestnictwa do rozpoznania choroby? | Pokazuje wpływ na życie oraz wskazuje cel istotny dla osoby |
+| Jakie pytanie pozwala sprawdzić hipotezę o barierze transportowej? | Pytanie o realną trasę, czas i możliwość dotarcia w ustalonym terminie |
+| Co należy zrobić przed rozmową o przekonaniach duchowych? | Uzyskać gotowość osoby do rozmowy i zachować jej wybór co do zakresu |
+| Jak zareagować na ciężką duszność podczas zajęć? | Przerwać zajęcia, wezwać odpowiednią pomoc i wykonać zalecenia dyspozytora |
+| Jak ocenić materiał o metodzie komplementarnej? | Sprawdzić wskazanie, sposób zastosowania, dowody, bezpieczeństwo i autora |
+| Kiedy opiekun otrzymuje informacje od zespołu? | W uzgodnionym i dopuszczalnym zakresie po ustaleniu roli i podstawy przekazania |
+| Jak sprawdzić zrozumienie następnego kroku? | Poprosić o odtworzenie działania własnymi słowami i w razie potrzeby wyjaśnić ponownie |
+
+Po warsztacie kursant poprawia jeden element rozmowy. Ocena kładzie nacisk na przełożenie wypowiedzi pacjenta na wykonalne działanie, zapis pilności oraz poszanowanie autonomii. Dodatkowe techniki oceny wyniku omówiono w [rozdziale o medycynie spersonalizowanej](1_9_medycyna_spersonalizowana.md).
+
+## 1.10.15. Materiały multimedialne i krytyczna obserwacja
+
+| Serwis i materiał | Język | Wykorzystanie w zajęciach | Dostęp i zakres |
+|---|---|---|---|
+| YouTube — [Health equity](https://www.youtube.com/watch?v=AmRXqaG3Igo), WHO | angielski | 1.10.7: rozpoznanie bariery strukturalnej i propozycji zmiany | Indeks wskazuje nagranie WHO. Bezpośrednie pobranie było niedostępne |
+| Vimeo — [On teach back](https://vimeo.com/23045446), Health Literacy Media | angielski | 1.10.13: opracowanie pytania sprawdzającego zrozumienie | Publiczna strona z tytułem i autorem |
+| Vimeo — [Health literacy for patient and clinician communication](https://vimeo.com/1095391012), EFNA | angielski | 1.10.13: dostępność informacji z perspektywy pacjenta | Strona nagrania z metadanymi |
+| Dailymotion — [Buurtzorg: the Dutch proximity health care revolution](https://www.dailymotion.com/video/xaics8y), Euronews | angielski | 1.10.7 i 1.10.12: środowisko, samodzielność i role zespołu | Strona i opis dostępne. Reportaż opisuje model opieki w Niderlandach |
+| Rutube — [Decyzje w opiece paliatywnej](https://rutube.ru/video/35ff1ee8e6adda807a87e87700a5758c/), Про Паллиатив | rosyjski | 1.10.8 i 1.10.12: omówienie roli pacjenta i bliskich | Konkretny webinar w serwisie. Zasady organizacyjne mogą zależeć od kraju |
+| Bilibili — [Serial o decyzjach w opiece: odcinek o ratowaniu życia](https://www.bilibili.com/video/BV1uZM3zQEQa/) | chiński | 1.10.12: analiza udziału pacjenta i rodziny z uwzględnieniem kontekstu kulturowego | Indeks opisuje odcinek. Materiał do dyskusji, z ograniczeniami określonymi przez autora |
+
+**Zadanie do materiałów.** Po obejrzeniu wybierz działanie jednej osoby w zespole i opisz, jaki problem ma rozwiązać. Wyjaśnij, które warunki organizacyjne były potrzebne do wykonania tego działania oraz czy są dostępne w analizowanym przypadku. Gdy nie da się odtworzyć nagrania, wykorzystaj odpowiadający mu opis WHO lub AHRQ. Nie przedstawiaj elementów praktyki z innego kraju jako obowiązujących w Polsce.
+
+### Piśmiennictwo do 1.10.11–1.10.15
+
+1. NICE. [Chronic pain: assessment of all chronic pain and management of chronic primary pain](https://www.nice.org.uk/guidance/ng193/chapter/recommendations).
+2. World Health Organization. *Continuity and coordination of care: a practice brief*. [Publikacja](https://www.who.int/publications/i/item/9789241514033).
+3. Agency for Healthcare Research and Quality. [Health Literacy Universal Precautions Toolkit](https://www.ahrq.gov/health-literacy/improve/precautions/toolkit.html).
+4. Agency for Healthcare Research and Quality. [Use the Teach-Back Method](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html).
+5. Coulter A i wsp. Personalised care planning for adults with chronic or long-term health conditions. *Cochrane Database Syst Rev*. 2015;CD010523. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25733495/).
