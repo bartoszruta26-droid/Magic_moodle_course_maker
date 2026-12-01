@@ -552,6 +552,17 @@ Obie publikacje zawierają według opisu polskie streszczenie papieskie oraz kat
 
 **Zadanie B — język moralny.** Drugi materiał jest rozszerzeniem dla dorosłych uczestników i katechetów. Należy rozpoznać różnicę między pojęciami antropologicznymi, moralnymi i psychologicznymi oraz zestawić ją z kan. 780–789 Księgi XCIX. Praca ma charakter analizy pojęć: uczestnik nie ujawnia prywatnych doświadczeń ani nie dokonuje publicznej oceny sumienia innych osób. Dla małoletnich prowadzący dobiera materiał adekwatny do wieku.
 
+### Katecheza i ewangelizacja — przykłady przekazu medialnego
+
+| Materiał | Wydawca i data | Zastosowanie |
+|---|---|---|
+| [Evangelizing is not an individual task but an ecclesial service](https://www.youtube.com/watch?v=KFIgXUUOeEo) | Rome Reports en Español, 8.03.2023 | Współodpowiedzialność za ewangelizację |
+| [Pope Francis begins new cycle of catechesis on the passion for evangelization](https://www.youtube.com/watch?v=uc585ipRyGo) | Rome Reports in English, 11.01.2023 | Apostolstwo, powołanie Mateusza, relacja katechezy i ewangelizacji |
+
+Metadane i opisy odnaleziono 1.12.2026. Są to materiały agencyjne, nie pełne dokumenty papieskie. Język ścieżki dźwiękowej i napisy wymagają kontroli.
+
+**Zadanie porównawcze:** uczestnik analizuje różnicę między ewangelizacją jako szeroką misją głoszenia Ewangelii a katechezą jako uporządkowaną formacją. Na podstawie KPK 773–774 oraz Księgi Ia, kan. 2a, opracowuje przykład współodpowiedzialności rodziny i wspólnoty. Następnie odróżnia wypowiedź papieską od komentarza agencji prasowej. Zestawienie ma służyć rozwijaniu krytycznej lektury materiałów medialnych.
+
 ## 46. Stan prac
 
-Pogłębiono chrystocentryzm, pedagogikę patrystyczną, epistemologię, warsztaty i organizację Moodle. Osiągnięto minimalną objętość tekstu. Preferowana objętość 80 000 znaków pozostaje celem dalszego pogłębienia. Rozpoczęto przebieg multimedialny: sześć materiałów z rozpoznanymi metadanymi. Pełna weryfikacja nagrań, dalsza selekcja, bibliografia i audyt końcowy pozostają do wykonania.
+Pogłębiono chrystocentryzm, pedagogikę patrystyczną, epistemologię, warsztaty i organizację Moodle. Osiągnięto minimalną objętość tekstu. Preferowana objętość 80 000 znaków pozostaje celem dalszego pogłębienia. Rozpoczęto przebieg multimedialny: osiem materiałów z rozpoznanymi metadanymi. Pełna weryfikacja nagrań, dalsza selekcja, bibliografia i audyt końcowy pozostają do wykonania.
