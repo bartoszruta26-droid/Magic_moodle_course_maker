@@ -513,6 +513,199 @@ Cel powinien wynikać z potrzeb pacjenta, być możliwy do oceny i uwzględniać
 
 **Zadanie integracyjne:** przygotuj projekt opieki dla osoby starszej z ograniczeniem mobilności, samotnością i potrzebą wsparcia duchowego. Uwzględnij wszystkie cztery wymiary zdrowia, higienę, profilaktykę upadków, granice kompetencji oraz mierniki efektu. Wskaż, które działania wymagają skierowania do specjalisty.
 
+
+## Filozofia metod terapeutycznych i wspomagających
+
+### 1.2.31. Filozofia zielarstwa i fitoterapii
+
+Roślina lecznicza jest źródłem wielu związków chemicznych, których zawartość zależy od gatunku, części rośliny, warunków uprawy, zbioru i przetwarzania. Fitoterapia nie jest przeciwieństwem farmakologii: wykorzystuje substancje oddziałujące na procesy biologiczne. Tradycja stosowania stanowi przesłankę do badań, lecz nie rozstrzyga o skuteczności ani bezpieczeństwie.
+
+#### Tożsamość i jakość surowca
+
+Identyfikacja botaniczna powinna obejmować nazwę łacińską, część rośliny oraz pochodzenie. Napar, nalewka, olejek eteryczny i ekstrakt standaryzowany nie są równoważne. Rozpuszczalnik i technologia ekstrakcji wpływają na skład preparatu. Standaryzacja na wybrany marker chemiczny poprawia powtarzalność, ale nie gwarantuje identycznego działania wszystkich produktów.
+
+| Problem | Konsekwencja | Działanie kontrolne |
+|---|---|---|
+| Pomyłka gatunkowa | Toksyczność lub brak oczekiwanego działania | Identyfikacja botaniczna |
+| Zanieczyszczenie | Ekspozycja na pestycydy, metale lub drobnoustroje | Kontrola jakości partii |
+| Zmienność ekstraktu | Nieprzewidywalna ekspozycja | Dokumentacja składu i technologii |
+| Interakcja | Zmiana działania leku | Analiza farmakoterapii |
+| Niewłaściwe przechowywanie | Degradacja składników | Przestrzeganie warunków producenta |
+
+#### Farmakologia roślin
+
+Dziurawiec może indukować enzymy metabolizujące leki i transportery, zmniejszając ekspozycję na niektóre produkty lecznicze. Lukrecja zawierająca glicyryzynę może sprzyjać nadciśnieniu i hipokaliemii. Surowce zawierające kwasy arystolochowe wiążą się z poważnym ryzykiem nefrotoksycznym i rakotwórczym. Przykłady te pokazują, że pochodzenie naturalne nie jest kategorią bezpieczeństwa.
+
+W ocenie preparatu należy rozróżnić produkt leczniczy, suplement diety, żywność i kosmetyk. Ich wymagania prawne, dokumentacja i dozwolone deklaracje różnią się. Szczegółowa klasyfikacja wymaga analizy aktualnych przepisów oraz konkretnego produktu.
+
+**Warsztat:** porównaj dwa preparaty z tej samej rośliny. Zapisz część rośliny, rodzaj ekstraktu, deklarowaną zawartość, wskazania, przeciwwskazania i źródło informacji. Nie przenoś dawkowania między preparatami bez podstaw.
+
+### 1.2.32. Filozofia aromaterapii
+
+Aromaterapia wykorzystuje substancje lotne pochodzenia roślinnego. Oddziaływanie zapachu obejmuje receptory węchowe, przetwarzanie sensoryczne, skojarzenia i reakcje emocjonalne. Niektóre składniki mogą wywoływać także działania farmakologiczne lub drażniące. Przyjemny zapach nie dowodzi leczenia choroby narządowej.
+
+#### Drogi ekspozycji i bezpieczeństwo
+
+| Droga | Charakterystyka | Zagrożenie |
+|---|---|---|
+| Wziewna | Ekspozycja na lotne związki | Podrażnienie, ból głowy, reakcje u osób wrażliwych |
+| Skórna | Kontakt z preparatem | Alergia kontaktowa, podrażnienie, fototoksyczność niektórych olejków |
+| Doustna | Ekspozycja ogólnoustrojowa | Zatrucie i interakcje; nie jest rutynową metodą samodzielnej aromaterapii |
+
+Olejki eteryczne są skoncentrowanymi mieszaninami. Nie należy traktować ich jak naparów. Szczególnej ostrożności wymagają dzieci, osoby z astmą, alergiami oraz zwierzęta domowe. Ekspozycja w przestrzeni wspólnej wymaga uwzględnienia zgody wszystkich obecnych i możliwości przewietrzenia.
+
+**Przypadek:** klient zgłasza migrenę i prosi o intensywną dyfuzję zapachu. Należy ustalić jego wcześniejsze reakcje, umożliwić wybór przestrzeni bez zapachu i nie przypisywać aromaterapii działania zastępującego leczenie migreny. Nagły, wyjątkowo silny ból głowy wymaga pilnej oceny medycznej.
+
+### 1.2.33. Filozofia masażu medycznego
+
+Masaż wykorzystuje kontrolowany kontakt mechaniczny z tkankami. Jego efekty mogą obejmować krótkotrwałą zmianę odczuwania bólu, napięcia, komfortu i zakresu ruchu. Mechanizmy obejmują bodźce czuciowe, odpowiedzi układu nerwowego i lokalne reakcje tkanek. Nie należy automatycznie interpretować każdej poprawy jako usunięcia zrostów, toksyn lub trwałego przemieszczenia struktur anatomicznych.
+
+#### Dawkowanie bodźca
+
+Siła nacisku, powierzchnia kontaktu, tempo, czas, pozycja i reakcja pacjenta tworzą dawkę mechaniczną. Większy nacisk nie oznacza większej skuteczności. Ból podczas zabiegu nie jest koniecznym warunkiem efektu terapeutycznego.
+
+| Cel | Miernik | Granica |
+|---|---|---|
+| Komfort | Ocena samopoczucia | Nie dowodzi wyleczenia choroby |
+| Zmniejszenie bólu | Skala bólu i funkcja | Wymaga oceny przyczyny przy nowych objawach |
+| Ułatwienie ruchu | Wykonanie zadania | Nie zastępuje aktywnej rehabilitacji |
+| Wsparcie relaksacji | Subiektywna tolerancja | Wymaga zgody na dotyk |
+
+Podejrzenie zakrzepicy, ostre zakażenie skóry, świeży uraz i niewyjaśnione objawy mogą wymagać odstąpienia od zabiegu i konsultacji. Szczegółowe przeciwwskazania zależą od techniki i stanu pacjenta. Masaż medyczny powinien być wykonywany w zakresie właściwych kwalifikacji.
+
+**Ćwiczenie:** przygotuj kartę zabiegu zawierającą cel, zgodę, pozycję, obszar pracy, tolerancję, ocenę po zabiegu i warunki przerwania. Ustal sposób komunikowania dyskomfortu bez konieczności uzasadniania odmowy przez pacjenta.
+
+### 1.2.34. Filozofia metod fizykalnych
+
+Fizykoterapia wykorzystuje mierzalne czynniki fizyczne: energię cieplną, mechaniczną, elektryczną, elektromagnetyczną lub akustyczną. Kluczowe jest odróżnienie wielkości fizycznej od biologicznego efektu i klinicznego wyniku. Sama możliwość oddziaływania energii na tkankę nie potwierdza skuteczności konkretnego urządzenia.
+
+| Czynnik | Parametry ekspozycji | Przykładowe ryzyko |
+|---|---|---|
+| Ciepło | Temperatura, czas, powierzchnia | Oparzenie |
+| Prąd | Natężenie, przebieg, elektrody | Podrażnienie, niepożądana stymulacja |
+| Światło | Długość fali, irradiancja, czas | Uszkodzenie oka lub skóry |
+| Ultradźwięki | Częstotliwość, intensywność, tryb | Niepożądane ogrzewanie |
+| Pole magnetyczne | Indukcja, częstotliwość, geometria | Interakcje zależne od urządzenia i implantów |
+
+Właściwości urządzenia, kalibracja, stan techniczny i instrukcja producenta stanowią część oceny bezpieczeństwa. Oznakowanie wyrobu medycznego nie jest dowodem skuteczności we wszystkich reklamowanych wskazaniach. Nie należy stosować domowych konstrukcji elektrycznych na człowieku bez odpowiedniej oceny bezpieczeństwa.
+
+```mermaid
+flowchart TD
+ A[Parametry urządzenia] --> B[Ekspozycja tkanki]
+ B --> C[Odpowiedź biologiczna]
+ C --> D[Wynik kliniczny]
+ A --> E[Kontrola techniczna]
+ B --> F[Ocena ryzyka]
+ D --> G[Ocena korzyści i szkód]
+```
+
+**Warsztat:** porównaj dwa urządzenia opisane jako wykorzystujące tę samą metodę. Sprawdź, czy podano rzeczywiste parametry, przeznaczenie, przeciwwskazania i dane kliniczne dotyczące danego modelu.
+
+### 1.2.35. Filozofia hydroterapii i balneoterapii
+
+Woda oddziałuje poprzez temperaturę, wypór, ciśnienie hydrostatyczne i opór ruchu. Wypór może ułatwiać wykonywanie ruchów przy ograniczonej tolerancji obciążenia, natomiast zanurzenie zmienia rozkład ciśnień i warunki pracy układu krążenia. Balneoterapia dodatkowo wykorzystuje określone właściwości naturalnych surowców leczniczych; ich znaczenie zależy od składu, sposobu zastosowania i wskazania.
+
+#### Bezpieczeństwo środowiska wodnego
+
+Należy uwzględnić ryzyko upadku, utonięcia, zakażenia, przegrzania i wychłodzenia. Zanurzenie nie jest obojętne dla osób z niewyrównanymi chorobami krążenia. Gwałtowna ekspozycja na zimną wodę może wywołać silną reakcję oddechową i sercowo-naczyniową. Nie należy przedstawiać jej jako uniwersalnej metody hartowania.
+
+| Metoda | Cel wspierający | Warunek |
+|---|---|---|
+| Ćwiczenia w wodzie | Ułatwienie aktywności | Bezpieczny dostęp i nadzór |
+| Kąpiel komfortowa | Relaksacja | Tolerancja temperatury |
+| Zabieg balneologiczny | Cel określony wskazaniem | Ocena właściwości surowca i stanu zdrowia |
+
+**Przypadek:** osoba z ograniczoną mobilnością chce rozpocząć ćwiczenia w basenie. Należy ocenić możliwość wejścia i wyjścia, potrzebę pomocy, stan skóry oraz przeciwwskazania. Plan nie powinien opierać się wyłącznie na przekonaniu, że woda odciąża wszystkie układy organizmu.
+
+### 1.2.36. Filozofia światłolecznictwa
+
+Światło jest promieniowaniem elektromagnetycznym. Długość fali wpływa na absorpcję i rozpraszanie w tkankach. Fototerapia dermatologiczna, terapia jasnym światłem i fotobiomodulacja różnią się mechanizmami, urządzeniami oraz wskazaniami.
+
+#### Rozróżnienie metod
+
+Fototerapia UV stosowana w określonych chorobach skóry wymaga kontroli dawki i ryzyka. Jasne światło może oddziaływać na rytmy okołodobowe, a jego zastosowanie zależy od pory ekspozycji i stanu klinicznego. Fotobiomodulacja wykorzystuje określone parametry światła czerwonego lub bliskiej podczerwieni; dowody należy oceniać dla konkretnego wskazania, a nie całej kategorii urządzeń.
+
+Energia promieniowania jest iloczynem mocy i czasu przy stałej mocy. Gęstość energii zależy również od powierzchni ekspozycji. Identyczna deklarowana liczba dżuli nie gwarantuje równoważnego rozkładu dawki w tkance.
+
+| Pojęcie | Jednostka | Znaczenie |
+|---|---|---|
+| Długość fali | nm | Charakterystyka widmowa |
+| Moc promieniowania | W | Energia w jednostce czasu |
+| Irradiancja | W/cm² | Moc przypadająca na powierzchnię |
+| Ekspozycja promienista | J/cm² | Energia przypadająca na powierzchnię |
+
+**Ćwiczenie obliczeniowe:** hipotetyczne źródło o stałej mocy optycznej 0,1 W dostarcza w 60 sekund 6 J energii. Jeżeli równomiernie oświetla 10 cm², ekspozycja wynosi 0,6 J/cm². Jest to przykład fizyczny, nie zalecenie terapeutyczne.
+
+Należy uwzględnić ochronę oczu, leki fotouczulające, stan skóry i instrukcję urządzenia. W przypadku choroby afektywnej dwubiegunowej terapia jasnym światłem wymaga szczególnej ostrożności i konsultacji.
+
+### 1.2.37. Filozofia bioelektryczności organizmu
+
+Potencjały błonowe wynikają z gradientów jonowych, selektywnej przepuszczalności błon i działania transporterów. Potencjał czynnościowy jest dynamiczną zmianą napięcia błonowego. Sygnały elektryczne uczestniczą w pracy układu nerwowego, mięśni i serca.
+
+#### Pomiar a interwencja
+
+EKG rejestruje różnice potencjałów związane z aktywnością elektryczną serca. EEG rejestruje sygnały związane z aktywnością populacji neuronalnych, a EMG aktywność elektryczną mięśni. Interpretacja wymaga uwzględnienia artefaktów, lokalizacji elektrod i właściwych norm. Pomiar nie jest równoznaczny ze stymulacją.
+
+| Metoda | Charakter | Ograniczenie |
+|---|---|---|
+| EKG | Rejestracja sygnału | Nie wyklucza wszystkich chorób serca |
+| EEG | Rejestracja sygnału | Nie odczytuje dowolnych myśli |
+| EMG | Ocena aktywności mięśniowej | Wymaga interpretacji w kontekście klinicznym |
+| TENS | Stymulacja przezskórna | Skuteczność zależy od wskazania |
+| Biofeedback | Informacja zwrotna | Zmiana sygnału nie gwarantuje poprawy zdrowia |
+
+Bioelektryczność nie potwierdza istnienia uniwersalnych częstotliwości leczniczych dla wszystkich chorób. Twierdzenia o diagnostyce narządów na podstawie pojedynczego pomiaru przewodnictwa skóry wymagają niezależnej walidacji.
+
+### 1.2.38. Filozofia bioenergoterapii i krytyczna ocena witalizmu
+
+Pojęcie energii ma w fizyce ścisłe znaczenie i jednostki pomiarowe. W języku potocznym może oznaczać witalność, nastrój lub poczucie siły. W tradycjach religijnych i filozoficznych występują także pojęcia duchowe, których nie należy automatycznie utożsamiać z energią fizyczną.
+
+Witalizm historycznie zakładał istnienie szczególnej zasady życia. Rozwój biochemii i fizjologii umożliwił wyjaśnianie wielu procesów przez mechanizmy materialne. Nie rozstrzyga to pytań metafizycznych, ale wyznacza sposób testowania twierdzeń klinicznych.
+
+| Twierdzenie | Sposób oceny |
+|---|---|
+| Osoba odczuwa spokój podczas sesji | Pomiar doświadczenia i tolerancji |
+| Dotyk zmniejsza napięcie | Badanie porównawcze odpowiedniej techniki |
+| Istnieje mierzalne pole fizyczne | Określenie jednostki, detektora i kontroli artefaktów |
+| Praktyka leczy określoną chorobę | Badania kliniczne dotyczące tej choroby |
+| Modlitwa ma znaczenie duchowe | Rozmowa o przekonaniach i potrzebach osoby |
+
+Nie ma podstaw do przedstawiania niewykazanych pól bioenergetycznych jako ustalonego mechanizmu leczenia. Można natomiast omawiać praktyki relaksacyjne, obecność, dobrowolny dotyk wspierający i modlitwę w odpowiednich ramach. Nie wolno obiecywać uzdrowienia, przypisywać pacjentowi winy za brak efektu ani odradzać skutecznego leczenia.
+
+**Warsztat epistemologiczny:** sformułuj trzy odrębne hipotezy dotyczące sesji relaksacyjnej: subiektywną, fizjologiczną i kliniczną. Dobierz do każdej właściwy wynik oraz warunki porównania. Wyjaśnij, dlaczego potwierdzenie jednej nie dowodzi pozostałych.
+
+### 1.2.39. Filozofia muzykoterapii i terapii dźwiękiem
+
+Muzyka angażuje percepcję słuchową, uwagę, pamięć, emocje i mechanizmy synchronizacji ruchowej. Może służyć ekspresji, komunikacji i wspieraniu określonych celów terapeutycznych. Muzykoterapia prowadzona przez odpowiednio przygotowanego specjalistę różni się od samodzielnego słuchania muzyki dla przyjemności.
+
+#### Dobór interwencji
+
+Metody receptywne wykorzystują słuchanie, natomiast aktywne mogą obejmować śpiew, grę i improwizację. Wybór zależy od celu, preferencji, możliwości sensorycznych i kontekstu. Rytmiczna stymulacja słuchowa może wspierać wybrane zadania ruchowe w rehabilitacji, ale wymaga właściwego doboru.
+
+| Cel | Przykładowy miernik |
+|---|---|
+| Komfort | Ocena samopoczucia |
+| Komunikacja | Udział w uzgodnionej aktywności |
+| Ruch | Parametry zadania funkcjonalnego |
+| Redukcja napięcia | Samoocena i tolerancja sesji |
+
+Głośność i czas ekspozycji wpływają na ryzyko uszkodzenia słuchu. Należy respektować nadwrażliwość sensoryczną, skojarzenia traumatyczne i prawo do ciszy. Twierdzenia o leczeniu narządów przez określoną częstotliwość dźwięku wymagają dowodów klinicznych; nie wynikają z samej fizyki fal.
+
+### 1.2.40. Filozofia medycznych ćwiczeń psychofizycznych
+
+Ćwiczenia psychofizyczne łączą ruch, uwagę, oddech i świadomą organizację aktywności. Pilates, tai chi, qigong i joga obejmują zróżnicowane tradycje oraz współczesne adaptacje. Nie są jednorodnymi interwencjami: różnią się intensywnością, zakresem ruchu, wymaganiami równoważnymi i sposobem nauczania.
+
+| System | Typowe elementy | Dostosowanie |
+|---|---|---|
+| Pilates | Kontrola ruchu, stabilizacja, oddech | Zakres ruchu i obciążenie |
+| Tai chi | Przenoszenie ciężaru, koordynacja | Podparcie i tempo |
+| Qigong | Łagodne sekwencje, uwaga, oddech | Tolerancja pozycji i wysiłku |
+| Joga | Pozycje, oddech, koncentracja | Unikanie nieodpowiednich pozycji i forsowania |
+
+Ćwiczenia oddechowe nie powinny powodować wymuszonej hiperwentylacji ani długiego zatrzymywania oddechu bez uzasadnienia i oceny bezpieczeństwa. Zawroty głowy, ból w klatce piersiowej lub nasilona duszność wymagają przerwania aktywności i odpowiedniej oceny. Osoby z ograniczeniami funkcjonalnymi mogą potrzebować wersji siedzącej lub podparcia.
+
+**Projekt dydaktyczny:** zaplanuj trzy warianty jednej łagodnej sekwencji ruchowej: siedzący, stojący z podparciem i samodzielny. Określ cel, kryteria kwalifikacji, sposób komunikacji, warunki przerwania i miernik tolerancji. Nie przypisuj sekwencji działania na konkretny narząd bez odpowiednich dowodów.
+
 ## Zestawienie krytyczne
 
 | Zagadnienie | Wiedza potwierdzona | Pytania wymagające badań | Standard bezpieczeństwa |
