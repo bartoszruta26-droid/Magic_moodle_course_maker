@@ -236,6 +236,44 @@ Plan obejmuje zabezpieczenie uczestników, ustalenie zakresu odpowiedzialności,
 
 
 
+### 26. Rozdzielenie funkcji ochronnych i dydaktycznych
+
+Osoba oceniająca pracę uczestnika nie powinna samodzielnie rozstrzygać skargi dotyczącej własnego zachowania. Organizator określa niezależną ścieżkę rozpatrywania oraz zastępstwo na wypadek konfliktu interesów. W małej wspólnocie może to wymagać zewnętrznego kontaktu do właściwej instytucji.
+
+| Funkcja | Zadanie | Ograniczenie |
+|---|---|---|
+| Katecheta | Nauczanie i reakcja na sygnał | Nie prowadzi śledztwa |
+| Koordynator ochrony | Uruchomienie procedury | Nie zastępuje organów |
+| Organizator | Naprawa systemowa | Kontrola konfliktu interesów |
+
+### 27. Dokumentowanie zdarzeń
+
+Notatka powinna rozróżniać zaobserwowane fakty, wypowiedzi osoby i działania podjęte przez prowadzącego. Nie należy wpisywać niepotwierdzonych diagnoz ani przypisywać intencji. Dostęp do dokumentacji ogranicza się do osób uprawnionych. Wymogi przechowywania wynikają z właściwych przepisów i procedur.
+
+### 28. Uczestnik w kryzysie psychicznym
+
+Prowadzący może wysłuchać uczestnika i pomóc mu uzyskać profesjonalne wsparcie. Nie zastępuje psychologa, lekarza ani interwencji kryzysowej. Nie interpretuje objawów automatycznie jako skutku winy moralnej lub działania duchowego. W bezpośrednim zagrożeniu życia należy uruchomić pomoc ratunkową.
+
+### 29. Zasady bezpiecznej pracy grupowej
+
+Praca w parach i grupach wymaga jasnych reguł. Uczestnik może odmówić ujawnienia osobistej historii i wybrać analizę fikcyjnego przypadku. Prowadzący unika ćwiczeń polegających na publicznym ujawnianiu doświadczeń przemocy. W razie nieoczekiwanego ujawnienia krzywdy przechodzi od dydaktyki do odpowiedniej procedury ochronnej.
+
+**Przypadek:** Zadanie wymaga opisu rodzinnego konfliktu. Uczestnik odmawia. Katecheta udostępnia fikcyjny scenariusz i stosuje identyczne kryteria oceny.
+
+### 30. Ochrona w środowisku Moodle
+
+| Funkcja | Ryzyko | Zabezpieczenie |
+|---|---|---|
+| Forum | Ujawnienie danych | Moderacja i jasne zasady |
+| Dziennik ocen | Nieuprawniony dostęp | Role i uprawnienia |
+| Zadanie prywatne | Nadmierne gromadzenie danych | Minimalizacja treści |
+
+Konfigurację należy sprawdzić z perspektywy konta uczestnika, prowadzącego i administratora. Sama deklaracja prywatności nie dowodzi poprawności uprawnień.
+
+### 31. Dostępność kanału skarg
+
+Kanał powinien być zrozumiały również dla dziecka i osoby z ograniczeniami komunikacyjnymi. Należy wskazać sposób kontaktu, przewidywane etapy i możliwość uzyskania wsparcia. Nie uzależnia się przyjęcia zgłoszenia od posługiwania się terminologią prawną.
+
 ## 3. Przebieg dydaktyczny
 
 ### Warsztaty i pytania kontrolne
@@ -304,7 +342,7 @@ Plan obejmuje zabezpieczenie uczestników, ustalenie zakresu odpowiedzialności,
 
 ### Stan jakości
 
-- 25 zagadnień, 12 pytań, 3 diagramy i 6 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
+- 31 zagadnień, 12 pytań, 3 diagramy i 8 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
 - Bibliografia wstępna; adresy i wydania wymagają weryfikacji.
 - Dodano trzy krótkie przypadki i konkretny materiał wideo; pełna recenzja nagrań i test Moodle pozostają otwarte.
 - Nie osiągnięto docelowej objętości 50 000 znaków; materiał pozostaje w opracowaniu.
