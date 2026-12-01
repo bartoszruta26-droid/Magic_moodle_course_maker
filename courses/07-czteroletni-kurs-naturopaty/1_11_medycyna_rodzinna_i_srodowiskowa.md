@@ -163,3 +163,159 @@ W Polsce numer alarmowy to 112; postępuj zgodnie z instrukcjami dyspozytora.
 - WHO: [Primary health care](https://www.who.int/health-topics/primary-health-care).
 - WHO: [Social determinants of health](https://www.who.int/health-topics/social-determinants-of-health).
 - WHO: [ICF](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).
+
+## 1.11.7. Zdrowie dziecka
+
+### Podstawy
+
+Ocena potrzeb dziecka uwzględnia rozwój, żywienie, sen, zabawę i bezpieczeństwo. Siatki centylowe interpretuje się w kontekście kolejnych pomiarów.
+
+### Interpretacja
+
+Utrata wcześniej nabytych umiejętności wymaga oceny pediatrycznej.
+
+### Studium przypadku
+
+Rodzic zgłasza trudności karmienia: zbierz informacje o czasie trwania i nawodnieniu, skieruj do pediatry.
+
+### Warsztat
+
+Opracuj dzienniczek snu i posiłków bez oceniania dziecka.
+
+### Pytanie kontrolne
+
+Dlaczego pojedynczy pomiar nie określa trajektorii rozwoju?
+
+### Bezpieczeństwo
+
+Nie zastępuj szczepień ani leczenia preparatami naturalnymi.
+
+## 1.11.8. Zdrowie nastolatka
+
+### Podstawy
+
+Dojrzewanie obejmuje przemiany biologiczne, emocjonalne i społeczne; zapewnij przestrzeń do rozmowy z poszanowaniem zasad zgody.
+
+### Interpretacja
+
+Unikaj stygmatyzacji wyglądu i masy ciała.
+
+### Studium przypadku
+
+Nastolatek ogranicza jedzenie i mdleje: potrzebna jest pilna ocena medyczna.
+
+### Warsztat
+
+Przećwicz neutralne pytania o sen, szkołę i relacje.
+
+### Pytanie kontrolne
+
+Jak odróżnić edukację od diagnozy zaburzeń odżywiania?
+
+### Bezpieczeństwo
+
+Ryzyko samobójcze wymaga pilnej profesjonalnej interwencji.
+
+## 1.11.9. Opieka nad seniorem
+
+### Podstawy
+
+Wielochorobowość, kruchość i ograniczenia sensoryczne mogą zmieniać potrzeby opiekuńcze.
+
+### Interpretacja
+
+Nowe splątanie nie jest zwykłym następstwem wieku.
+
+### Studium przypadku
+
+Senior nagle przestaje orientować się w miejscu: zapewnij bezpieczeństwo i pilną ocenę medyczną.
+
+### Warsztat
+
+Przygotuj wykaz barier domowych i zasobów wsparcia.
+
+### Pytanie kontrolne
+
+Czym różni się kruchość od niepełnosprawności?
+
+### Bezpieczeństwo
+
+Nie odstawiaj samodzielnie leków zwiększających ryzyko upadków.
+
+## 1.11.10. Opiekun nieformalny
+
+### Podstawy
+
+Obciążenie opiekuna obejmuje czas, wysiłek fizyczny, koszty i ograniczenia uczestnictwa społecznego.
+
+### Interpretacja
+
+Ocena potrzeb opiekuna powinna być niezależna od oceny podopiecznego.
+
+### Studium przypadku
+
+Córka opiekująca się ojcem śpi cztery godziny na dobę: omów możliwość zastępstwa i konsultacji.
+
+### Warsztat
+
+Sporządź tygodniową mapę obowiązków i odpoczynku.
+
+### Pytanie kontrolne
+
+Jak mierzyć realną dostępność pomocy?
+
+### Bezpieczeństwo
+
+Nie wymuszaj opieki na członkach rodziny.
+
+## 1.11.11. Żywienie gospodarstwa domowego
+
+### Podstawy
+
+Plan żywienia zależy od zasobów, preferencji, wieku i chorób. Bezpieczeństwo żywności obejmuje temperaturę i higienę.
+
+### Interpretacja
+
+Zalecenia populacyjne nie zastępują dietoterapii indywidualnej.
+
+### Studium przypadku
+
+Rodzina ma ograniczony budżet: porównaj koszt produktów strączkowych i gotowych posiłków.
+
+### Warsztat
+
+Zaplanuj trzy dostępne cenowo posiłki z uwzględnieniem alergii.
+
+### Pytanie kontrolne
+
+Jak rozpoznać barierę ekonomiczną bez zawstydzania?
+
+### Bezpieczeństwo
+
+Nie zalecaj restrykcyjnych diet dzieciom bez oceny specjalisty.
+
+## 1.11.12. Sen i rytm dobowy
+
+### Podstawy
+
+Regularność pór snu, ekspozycja na światło dzienne i warunki sypialni wpływają na rytm dobowy.
+
+### Interpretacja
+
+Bezsenność przewlekła wymaga oceny przyczyn; higiena snu bywa niewystarczająca.
+
+### Studium przypadku
+
+Kierowca zasypia za dnia i głośno chrapie: skieruj do lekarza i omów bezpieczeństwo prowadzenia.
+
+### Warsztat
+
+Prowadź dwutygodniowy dziennik snu.
+
+### Pytanie kontrolne
+
+Jakie dane pomagają odróżnić niedobór snu od zaburzeń snu?
+
+### Bezpieczeństwo
+
+Nie proponuj sedatywnych ziół bez oceny interakcji.
