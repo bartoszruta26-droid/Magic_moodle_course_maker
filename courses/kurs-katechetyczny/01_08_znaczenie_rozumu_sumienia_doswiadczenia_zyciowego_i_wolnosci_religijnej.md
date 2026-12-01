@@ -66,6 +66,11 @@ W katechezie występują różne rodzaje uzasadnień: odwołanie do tekstu bibli
 
 ### 4. Sumienie jako sąd rozumu praktycznego
 
+![Sąd sumienia — Sumienie stosuje normę do konkretnego czynu; emocja może dostarczyć informacji, lecz nie zastępuje osądu.](assets/01_08_4_schemat.svg)
+
+*Interpretacja ilustracji:* Sumienie stosuje normę do konkretnego czynu; emocja może dostarczyć informacji, lecz nie zastępuje osądu.
+
+
 
 #### Tabela. Sąd sumienia
 
@@ -117,6 +122,11 @@ Skrupulatność w sensie rzetelnej troski może pomagać w uczciwej ocenie czyn�
 **Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ### 8. Wolność sumienia a przymus
+
+![Wolność religijna — Wolność od przymusu umożliwia osobisty akt wiary; nie przesądza o prawdziwości przekonań.](assets/01_08_8_schemat.svg)
+
+*Interpretacja ilustracji:* Wolność od przymusu umożliwia osobisty akt wiary; nie przesądza o prawdziwości przekonań.
+
 
 
 #### Tabela. Rozróżnienie wolności
@@ -339,6 +349,11 @@ W sprawach zdrowotnych przekonania duchowe i religijne mogą wpływać na rozumi
 **Wskazówka metodyczna:** celem ćwiczenia jest sprawdzalne rozumowanie oparte na kontekście i odpowiednio dobranych źródłach; ocena nie obejmuje wewnętrznego stanu religijnego uczestnika. W rozmowie należy oddzielić tekst źródłowy, jego interpretację, własne doświadczenie i zakres odpowiedzialności zawodowej prowadzącego.
 
 ### 22. Rozum i sumienie wobec dezinformacji
+
+![Ocena informacji — Ocena wiarygodności wymaga dotarcia do źródła, nie tylko powtórzenia popularnego przekazu.](assets/01_08_22_schemat.svg)
+
+*Interpretacja ilustracji:* Ocena wiarygodności wymaga dotarcia do źródła, nie tylko powtórzenia popularnego przekazu.
+
 
 
 #### Tabela. Weryfikacja dokumentu
