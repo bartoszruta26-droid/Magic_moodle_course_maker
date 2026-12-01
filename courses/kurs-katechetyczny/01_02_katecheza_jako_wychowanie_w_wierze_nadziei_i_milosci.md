@@ -989,3 +989,11 @@ Dobór obejmuje publicznie dostępne materiały Stolicy Apostolskiej i Vatican N
 **Warsztat godności i dumy:** uczestnicy porównują uzasadnioną dumę z osiągnięcia, wdzięczność za otrzymane wsparcie i pychę przejawiającą się poniżaniem innych. Wykorzystują rozróżnienia Księgi XCIX. Przypominają, że szacunek do siebie nie wymaga umniejszania drugiej osoby. Wskazują, gdzie kończy się uzasadniona ocena działania, a zaczyna nieuprawniona ocena człowieka.
 
 **Stan weryfikacji 1.12.2026:** wyszukiwarka potwierdziła dwa konkretne nagrania, daty i oficjalne kanały wydawcy. Nie przeprowadzono odsłuchu; odsyłacze do tekstów audiencji wymagają osobnego sprawdzenia. Napisy i możliwość osadzenia w Moodle pozostają do kontroli. Łącznie dziewięć unikatowych adresów YouTube, w tym warianty tego samego wydarzenia.
+
+### 50.6. Roztropność — materiał porównawczy
+
+[General Audience with Pope Francis from Vatican — 20 marca 2024](https://www.youtube.com/watch?v=tWUc3x08Dts), Shalom World, 20.03.2024. Zapis audiencji z dnia katechezy o roztropności. W dniu 1.12.2026 potwierdzono tytuł, datę, wydawcę i opis w indeksie wyszukiwarki. Nie zweryfikowano pełnej ścieżki audio ani napisów. Wydawca wyraźnie zastrzega prawa do nagrania; stosować odsyłacz do oryginału, bez kopiowania lub ponownego publikowania.
+
+**Zadanie porównawcze:** rozróżnić roztropność jako klasyczną cnotę kardynalną od jej miejsca w macierzy Księgi IVa (Roztropność — Bierzmowanie — Sól — Rozum — Rozróżnianie duchów). Uczestnik analizuje decyzję o podjęciu pomocy osobie potrzebującej: rozpoznaje fakty, sprawdza kompetencje, rozważa konsekwencje i konsultuje wątpliwości. Męstwo wspiera wykonanie uzasadnionej decyzji pomimo trudności. Roztropność nie jest unikaniem wszelkiego ryzyka, a męstwo nie oznacza lekkomyślności.
+
+**Stan biblioteki:** dziesięć unikatowych adresów filmowych, w tym warianty jednego wydarzenia. Nadal potrzebne są niezależne nagrania o męstwie i wychowaniu rodzinnym. Nie oznaczać minimum dziesięciu niezależnych filmów jako spełnionego wyłącznie na podstawie liczby adresów.
