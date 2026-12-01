@@ -847,3 +847,11 @@ W zastosowaniu CT 14–17 organizator rozdziela zadania pomiędzy autora komenta
 ## 45. Kontrola redundancji — przygotowanie audytu
 
 Do końcowego porównania należy wyodrębnić jednostki 12, 21, 28 i 29 oraz porównać je z macierzami lekcji 1.2 i 1.3. Zachować należy perykopy i ćwiczenia charakterystyczne dla chrystocentryzmu. Jeżeli pełna macierz powtarza wcześniejszą lekcję bez istotnego wkładu, zastąpić ją odsyłaczem i tabelą samych nowych zastosowań. Jednostki 35–38 należy analogicznie porównać z opracowaniem pedagogicznym lekcji 1.3. Jest to plan kontroli, nie deklaracja wykonanego audytu.
+
+## 46. Wstępny audyt podobieństwa tekstowego
+
+Porównano aktualną lekcję 1.4 z lekcjami 1.2 i 1.3 w main oraz 1.1 w gałęzi katecheza-01-01. Analiza obejmuje akapity dłuższe niż 180 znaków, z pominięciem bloków rozpoczynających się nagłówkiem, tabelą lub znacznikiem kodu. Znormalizowano wielkość liter i interpunkcję, następnie obliczono podobieństwo Jaccarda zbiorów słów. Próg przesiewowy: 0,55.
+
+Liczba akapitów: 106, 179, 135, 118 (kolejno 1.4, 1.2, 1.3, 1.1). Liczba porównań: 51357. Liczba par przekraczających lub osiągających próg: 1.
+
+Wynik nie zastępuje kontroli semantycznej, tabel, krótkich definicji, cytatów ani ćwiczeń. Nie należy automatycznie usuwać powtórek potrzebnych do samodzielnego korzystania z lekcji. Kontrola oficjalnego tekstu CT 1–23 została w tym przebiegu ponowiona poprzez stronę Stolicy Apostolskiej wskazaną w jednostce 43.
