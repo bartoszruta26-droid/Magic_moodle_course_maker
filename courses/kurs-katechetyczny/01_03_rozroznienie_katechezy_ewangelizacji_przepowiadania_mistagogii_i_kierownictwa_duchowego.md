@@ -199,3 +199,86 @@ Uczestnicy otrzymują pięć sytuacji: pytanie osoby niewierzącej, przygotowani
 - Franciszek, Evangelii gaudium, 135–175.
 
 Status: pierwszy przebieg merytoryczny trwa. Wydania tekstów patrystycznych, odsyłacze i szczegółowe odniesienia wymagają weryfikacji.
+
+## 22. Prawa osoby i odpowiedzialność prowadzącego
+
+Prawo Boże, prawo naturalne, prawa rodzinne i rodowe oraz prawa osobowe rozpatrujemy w ich właściwych zakresach. Z normy moralnej nie wynika automatycznie kompetencja do wydawania decyzji administracyjnych. Godność człowieka nie zależy od stopnia zaawansowania katechetycznego. Uczestnik zachowuje możliwość zadawania pytań i odmowy ujawniania prywatnych doświadczeń. Księga Ia stanowi dodatkowy materiał porównawczy dotyczący Rodu, odpowiedzialności i godności.
+
+## 23. Konkordancja prawa kanonicznego
+
+| Kanon KPK | Przedmiot | Konsekwencja dydaktyczna |
+|---|---|---|
+| 217–220 | Wychowanie chrześcijańskie, wolność badań w granicach właściwych dyscyplinie, wybór stanu życia, prywatność | Chronić pytania, swobodę wyboru i dane osobiste |
+| 225–226 | Apostolstwo świeckich i zadania rodziny | Wspierać rodziców i świadectwo życia |
+| 773–774 | Odpowiedzialność za katechezę | Łączyć przekaz doktryny z praktyką, stosownie do roli prowadzącego |
+| 775–776 | Koordynacja i organizacja | Rozróżniać odpowiedzialność biskupa diecezjalnego, proboszcza i współpracowników |
+| 777–779 | Przygotowanie sakramentalne i dostosowanie metod | Uwzględniać wiek, zdolności i sytuację osoby |
+| 780 | Przygotowanie katechetów | Zapewniać ciągłą formację teologiczną i pedagogiczną |
+
+Kontrola źródłowa: oficjalne teksty KPK, księgi II i III, odczytane 1.12.2026. Przy stosowaniu kan. 775 §2 uwzględnić zmianę z 2022 r. Tabela jest syntezą pedagogiczną, nie przekładem urzędowym.
+
+## 24. Rodzina jako środowisko ewangelizacji
+
+KKK 2221–2230 ujmuje wychowanie religijne w kontekście obowiązków rodzicielskich i stopniowego rozwoju samodzielności dziecka. Świadectwo codziennych relacji może przygotowywać do rozumienia treści religijnych skuteczniej niż samo odpytywanie. Rodzice mają szczególną odpowiedzialność za wychowanie; odpowiedzialność ta nie oznacza własności nad osobą dziecka. W perspektywie Rodu także dziadkowie mogą przekazywać pamięć, tradycję i doświadczenie, respektując decyzje rodziców oraz dobro dziecka. Katecheta wspiera rodzinę, a nie przejmuje jej funkcji.
+
+## 25. Macierz pięciu form posługi wobec siedmiu sakramentów
+
+| Sakrament | Ewangelizacja | Katecheza | Przepowiadanie | Mistagogia | Towarzyszenie duchowe |
+|---|---|---|---|---|---|
+| Chrzest | Orędzie zbawienia | Znaczenie chrztu | Głoszenie o nowym życiu | Woda i życie chrzcielne | Pytania kandydata lub rodziców |
+| Bierzmowanie | Świadectwo wiary | Dary Ducha Świętego | Głoszenie o misji | Znaczenie namaszczenia | Rozeznawanie powołania |
+| Eucharystia | Zaproszenie do wspólnoty | Misterium Eucharystii | Homilia zgodna z normami liturgii | Znaczenie celebracji | Rozwój życia modlitwy |
+| Pokuta | Orędzie miłosierdzia | Sumienie i naprawa krzywd | Wezwanie do pojednania | Refleksja nad otrzymanym przebaczeniem | Dobrowolne wsparcie poza spowiedzią |
+| Namaszczenie chorych | Nadzieja wobec cierpienia | Znaczenie sakramentu | Słowo otuchy | Modlitwa i doświadczenie troski | Wsparcie bez obietnic wyleczenia |
+| Kapłaństwo | Świadectwo służby | Powołanie i odpowiedzialność | Nauczanie o posłudze | Refleksja nad łaską i służbą | Rozeznanie powołania |
+| Małżeństwo | Świadectwo miłości | Zgoda, wierność, odpowiedzialność | Nauczanie o przymierzu | Życie codziennym zobowiązaniem | Dobrowolne wsparcie małżonków |
+
+Macierz określa cele formacyjne, nie uprawnienia do sprawowania sakramentów. W odniesieniu do kapłaństwa należy odróżniać ujęcie Księgi XIII od norm katolickiego prawa kanonicznego.
+
+## 26. Dobór formy posługi: procedura
+
+```mermaid
+flowchart TD
+ A["Rozpoznaj potrzeby osoby"] --> B["Ustal cel i zakres kompetencji"]
+ B --> C{"Jaki jest cel dominujący?"}
+ C -->|Pierwsze głoszenie| D["Ewangelizacja"]
+ C -->|Systematyczna nauka| E["Katecheza"]
+ C -->|Głoszenie słowa| F["Przepowiadanie"]
+ C -->|Rozumienie celebracji| G["Mistagogia"]
+ C -->|Osobiste rozeznanie| H["Dobrowolne towarzyszenie"]
+ D --> I["Ocena adekwatności i ochrona praw"]
+ E --> I
+ F --> I
+ G --> I
+ H --> I
+```
+
+Wybór określa dominujący cel konkretnego spotkania, a nie trwałą klasyfikację człowieka. Jeżeli potrzeba wykracza poza kompetencje prowadzącego, właściwe jest skierowanie do odpowiedniej osoby lub instytucji.
+
+## 27. Dwa przypadki graniczne
+
+**Przypadek A.** Rodzic prosi katechetę o publiczne przedstawienie wątpliwości religijnych nastolatka. Katecheta proponuje rozmowę z zainteresowanym, respektując prywatność. Omawianie problemu w grupie może następować w formie anonimowego przykładu bez cech umożliwiających identyfikację.
+
+**Przypadek B.** Osoba chora interpretuje potrzebę leczenia jako brak wiary. Prowadzący odróżnia wsparcie duchowe od oceny medycznej. Zachęca do konsultacji z profesjonalistą i nie zaleca odstawiania terapii. Nadzieja nie jest gwarancją określonego wyniku klinicznego.
+
+## 28. Warsztat: projekt spotkania rodzinnego
+
+Zaplanuj 60 minut: 10 minut dialogu, 15 minut pracy z tekstem biblijnym, 15 minut ćwiczenia dotyczącego sprawiedliwości i służenia, 10 minut refleksji nad znakiem liturgicznym, 10 minut podsumowania. Indywidualna rozmowa o życiu duchowym jest odrębną, dobrowolną propozycją. Oceń zrozumiałość języka, dostępność materiałów i zgodność zadania z celem. Nie oceniaj deklarowanej intensywności wiary.
+
+## 29. Pytania kontrolne
+
+13. Jak odróżnić normę moralną od kompetencji administracyjnej?
+14. Dlaczego ochrona prywatności ma znaczenie w katechezie?
+15. Jak odpowiedzialność rodziców łączy się z rozwojem wolności dziecka?
+16. Czym różni się mistagogia pokuty od kierownictwa duchowego?
+17. Jak zaplanować pomoc osobie chorej bez przekraczania kompetencji?
+18. Na jakiej podstawie wybieramy dominującą formę posługi?
+
+## 30. Źródła zweryfikowane w tym przebiegu
+
+- [KPK, księga II, kan. 208–329](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html).
+- [KPK, księga III, kan. 756–780](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann756-780_en.html).
+- [KPK, księga III, tekst łaciński](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIII_la.html).
+- [KKK, obowiązki członków rodziny, 2221–2231](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html).
+
+Status: pierwszy przebieg merytoryczny nadal trwa. Macierz sakramentalna i warsztaty stanowią opracowanie dydaktyczne. Weryfikacja szczegółowych norm poszczególnych sakramentów oraz źródeł Księgi Ia i XIII pozostaje do rozwinięcia.
