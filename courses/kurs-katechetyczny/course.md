@@ -22,7 +22,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.2. Katecheza jako wychowanie w wierze, nadziei i miłości
 - Plik: `01_02_katecheza_jako_wychowanie_w_wierze_nadziei_i_milosci.md`
-- Status: w opracowaniu — rozpoczęty przebieg merytoryczny
+- Status: w opracowaniu — audyt końcowy: struktura i obecność SVG sprawdzone, konkordancja KKK częściowo zweryfikowana
 
 #### 1.3. Rozróżnienie katechezy, ewangelizacji, przepowiadania, mistagogii i kierownictwa duchowego
 - Plik: `01_03_rozroznienie_katechezy_ewangelizacji_przepowiadania_mistagogii_i_kierownictwa_duchowego.md`
