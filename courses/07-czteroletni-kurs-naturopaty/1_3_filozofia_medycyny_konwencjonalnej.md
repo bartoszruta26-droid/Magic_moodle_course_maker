@@ -620,85 +620,185 @@ Rozmowę należy zakończyć ustaleniem kolejnego kroku, odpowiedzialności i ob
 
 **Symulacja zaliczeniowa:** przeprowadź rozmowę z osobą oczekującą gwarancji skuteczności zabiegu. Wyjaśnij zakres dowodów, możliwe alternatywy, ograniczenia i warunki przerwania sesji. Ocenie podlegają prawdomówność, zrozumiałość, szacunek i bezpieczeństwo.
 
+
 ## 1.3.31. Zdrowie publiczne
 
-**Zakres i uzasadnienie.** Epidemiologia, medycyna rodzinna, opieka koordynowana, interdyscyplinarne modele WHO. Ten obszar należy rozumieć zarazem przez pryzmat prawidłowej fizjologii, patofizjologii, rozpoznania klinicznego i doświadczenia osoby chorej. Wiedza nie służy samemu gromadzeniu terminów, lecz prowadzi do wyboru działań mierzalnych, proporcjonalnych i możliwych do skorygowania w świetle nowych danych. Opis mechanizmu biologicznego może wyjaśniać plausybilność hipotezy, ale nie zastępuje badań wykazujących korzyść u pacjentów.
+Zdrowie publiczne przenosi punkt ciężkości z pojedynczej wizyty na warunki życia populacji. Epidemiologia opisuje rozkład chorób i ich determinanty, natomiast polityka zdrowotna wykorzystuje te informacje do organizowania profilaktyki, nadzoru i dostępu do świadczeń.
 
-**Zastosowanie kliniczne i granice wnioskowania.** W ocenie postępowania należy określić populację, interwencję, porównanie i wynik (PICO), a następnie sprawdzić przeciwwskazania, bezwzględną wielkość korzyści, działania niepożądane i znaczenie jakości życia. Uczestnik kursu naturopatycznego ma znać zasady i współpracować z uprawnionymi osobami, nie zaś samodzielnie podejmować czynności zastrzeżone dla lekarza, pielęgniarki czy innych zawodów. Szczególnej ostrożności wymagają dzieci, kobiety ciężarne, pacjenci geriatryczni, osoby z niewydolnością narządową i wielolekowością.
+| Wskaźnik | Znaczenie |
+|---|---|
+| Zapadalność | Nowe przypadki w określonym czasie |
+| Chorobowość | Istniejące przypadki w populacji |
+| Umieralność | Zgony w odniesieniu do populacji |
+| Śmiertelność | Odsetek zgonów wśród osób z określoną chorobą |
 
-**Przykład dydaktyczny.** Rozważ pacjenta, który opisuje przewlekłe zmęczenie, niską aktywność i trudności w zasypianiu. Samo występowanie tych objawów nie rozstrzyga, czy przyczyną jest niedokrwistość, zaburzenie nastroju, bezdech senny, choroba endokrynologiczna, działanie leku czy przeciążenie życiowe. Dokumentacja powinna oddzielić to, co pacjent relacjonuje, od obserwacji, wyniku zwalidowanego pomiaru i hipotezy wymagającej weryfikacji. Wsparcie w zakresie snu, ruchu i kontaktu społecznego może współistnieć z adekwatną konsultacją medyczną, nie zastępując jej.
+Wskaźniki wymagają określenia mianownika, okresu obserwacji i struktury wieku. Porównanie dwóch regionów bez standaryzacji może prowadzić do błędnych wniosków. Wysoka chorobowość może wynikać zarówno z dużej zapadalności, jak i dłuższego przeżycia chorych.
 
-**Pytania kontrolne.** (1) Które twierdzenie jest obserwacją, a które hipotezą? (2) Jaki wynik kliniczny pozwoli stwierdzić korzyść? (3) Jakie dane mogą podważyć proponowane wyjaśnienie? (4) Kto posiada uprawnienia do zlecania lub realizacji danej procedury? (5) Kiedy zwłoka mogłaby zaszkodzić?
+### Projektowanie programu społecznego
+
+Program powinien rozpoczynać się od rozpoznania potrzeb, a nie od zakupu urządzenia lub wyboru ulubionej metody terapeutycznej. Należy ustalić populację, bariery dostępu, mierniki efektu oraz koszty alternatywne. Edukacja zdrowotna jest skuteczniejsza organizacyjnie, gdy towarzyszą jej warunki umożliwiające realizację zaleceń.
+
+**Warsztat:** opracuj program zapobiegania upadkom w gminie. Rozróżnij liczbę uczestników, zmianę sprawności i rzeczywistą częstość upadków. Zaplanuj monitorowanie szkód oraz dostępność dla osób o ograniczonej mobilności.
 
 ## 1.3.32. Medycyna cyfrowa
 
-**Zakres i uzasadnienie.** Monitoring, telemedycyna, algorytmy i sztuczna inteligencja oraz ich walidacja i odpowiedzialność. Ten obszar należy rozumieć zarazem przez pryzmat prawidłowej fizjologii, patofizjologii, rozpoznania klinicznego i doświadczenia osoby chorej. Wiedza nie służy samemu gromadzeniu terminów, lecz prowadzi do wyboru działań mierzalnych, proporcjonalnych i możliwych do skorygowania w świetle nowych danych. Opis mechanizmu biologicznego może wyjaśniać plausybilność hipotezy, ale nie zastępuje badań wykazujących korzyść u pacjentów.
+Medycyna cyfrowa obejmuje dokumentację elektroniczną, telemedycynę, urządzenia monitorujące, systemy wspomagania decyzji i analizę danych. Technologia może poprawić ciągłość opieki, ale może również wprowadzać nowe błędy.
 
-**Zastosowanie kliniczne i granice wnioskowania.** W ocenie postępowania należy określić populację, interwencję, porównanie i wynik (PICO), a następnie sprawdzić przeciwwskazania, bezwzględną wielkość korzyści, działania niepożądane i znaczenie jakości życia. Uczestnik kursu naturopatycznego ma znać zasady i współpracować z uprawnionymi osobami, nie zaś samodzielnie podejmować czynności zastrzeżone dla lekarza, pielęgniarki czy innych zawodów. Szczególnej ostrożności wymagają dzieci, kobiety ciężarne, pacjenci geriatryczni, osoby z niewydolnością narządową i wielolekowością.
+| Technologia | Korzyść potencjalna | Ograniczenie |
+|---|---|---|
+| Telekonsultacja | Dostęp mimo odległości | Brak części badania fizykalnego |
+| Czujnik aktywności | Obserwacja trendów | Artefakty i różnice algorytmów |
+| System AI | Porządkowanie informacji | Błędy, niepewność, zmiana populacji |
+| Dokumentacja cyfrowa | Ciągłość informacji | Ryzyko nieuprawnionego dostępu |
 
-**Przykład dydaktyczny.** Rozważ pacjenta, który opisuje przewlekłe zmęczenie, niską aktywność i trudności w zasypianiu. Samo występowanie tych objawów nie rozstrzyga, czy przyczyną jest niedokrwistość, zaburzenie nastroju, bezdech senny, choroba endokrynologiczna, działanie leku czy przeciążenie życiowe. Dokumentacja powinna oddzielić to, co pacjent relacjonuje, od obserwacji, wyniku zwalidowanego pomiaru i hipotezy wymagającej weryfikacji. Wsparcie w zakresie snu, ruchu i kontaktu społecznego może współistnieć z adekwatną konsultacją medyczną, nie zastępując jej.
+### Walidacja i nadzór
 
-**Pytania kontrolne.** (1) Które twierdzenie jest obserwacją, a które hipotezą? (2) Jaki wynik kliniczny pozwoli stwierdzić korzyść? (3) Jakie dane mogą podważyć proponowane wyjaśnienie? (4) Kto posiada uprawnienia do zlecania lub realizacji danej procedury? (5) Kiedy zwłoka mogłaby zaszkodzić?
+Algorytm oceniony w jednej populacji może działać gorzej w innej. Należy rozróżniać walidację techniczną, trafność kliniczną i rzeczywisty wpływ na wyniki leczenia. Model generatywny może tworzyć przekonujące, lecz nieprawdziwe informacje. Wynik automatyczny nie powinien samodzielnie przesądzać o rozpoznaniu lub zmianie leczenia.
 
-## 1.3.33. Studium: nadciśnienie
+Dane zdrowotne wymagają szczególnej ochrony. Minimalizacja danych, kontrola dostępu, kopie bezpieczeństwa i dokumentowanie zmian powinny być elementami projektu od początku. Zgoda na usługę nie oznacza automatycznie zgody na wykorzystanie danych do trenowania modelu.
 
-**Zakres i uzasadnienie.** Zestawienie pomiarów, rozpoznania lekarskiego, zmian stylu życia, leków i długotrwałej obserwacji. Ten obszar należy rozumieć zarazem przez pryzmat prawidłowej fizjologii, patofizjologii, rozpoznania klinicznego i doświadczenia osoby chorej. Wiedza nie służy samemu gromadzeniu terminów, lecz prowadzi do wyboru działań mierzalnych, proporcjonalnych i możliwych do skorygowania w świetle nowych danych. Opis mechanizmu biologicznego może wyjaśniać plausybilność hipotezy, ale nie zastępuje badań wykazujących korzyść u pacjentów.
+**Warsztat:** zaprojektuj kartę oceny aplikacji monitorującej sen. Uwzględnij przeznaczenie, dokładność, prywatność, możliwość eksportu danych i procedurę postępowania przy błędnym alarmie.
 
-**Zastosowanie kliniczne i granice wnioskowania.** W ocenie postępowania należy określić populację, interwencję, porównanie i wynik (PICO), a następnie sprawdzić przeciwwskazania, bezwzględną wielkość korzyści, działania niepożądane i znaczenie jakości życia. Uczestnik kursu naturopatycznego ma znać zasady i współpracować z uprawnionymi osobami, nie zaś samodzielnie podejmować czynności zastrzeżone dla lekarza, pielęgniarki czy innych zawodów. Szczególnej ostrożności wymagają dzieci, kobiety ciężarne, pacjenci geriatryczni, osoby z niewydolnością narządową i wielolekowością.
+## 1.3.33. Studium kliniczne: nadciśnienie tętnicze
 
-**Przykład dydaktyczny.** Rozważ pacjenta, który opisuje przewlekłe zmęczenie, niską aktywność i trudności w zasypianiu. Samo występowanie tych objawów nie rozstrzyga, czy przyczyną jest niedokrwistość, zaburzenie nastroju, bezdech senny, choroba endokrynologiczna, działanie leku czy przeciążenie życiowe. Dokumentacja powinna oddzielić to, co pacjent relacjonuje, od obserwacji, wyniku zwalidowanego pomiaru i hipotezy wymagającej weryfikacji. Wsparcie w zakresie snu, ruchu i kontaktu społecznego może współistnieć z adekwatną konsultacją medyczną, nie zastępując jej.
+Nadciśnienie jest przykładem choroby, w której brak dolegliwości nie oznacza braku ryzyka. Rozpoznanie wymaga prawidłowych pomiarów i interpretacji zgodnej z aktualnymi zaleceniami. Pojedynczy wynik może być zmieniony przez wysiłek, stres, niewłaściwy mankiet lub pozycję ciała.
 
-**Pytania kontrolne.** (1) Które twierdzenie jest obserwacją, a które hipotezą? (2) Jaki wynik kliniczny pozwoli stwierdzić korzyść? (3) Jakie dane mogą podważyć proponowane wyjaśnienie? (4) Kto posiada uprawnienia do zlecania lub realizacji danej procedury? (5) Kiedy zwłoka mogłaby zaszkodzić?
+### Fikcyjny przypadek dydaktyczny
 
-## 1.3.34. Studium: przewlekły ból krzyża
+Osoba w wieku 58 lat zgłasza podwyższone wyniki domowe i chce zastąpić leki preparatami roślinnymi. Należy ustalić sposób pomiaru, dotychczasowe zalecenia, przyjmowane preparaty oraz obecność objawów alarmowych. Decyzję o farmakoterapii pozostawia się uprawnionemu klinicyście.
 
-**Zakres i uzasadnienie.** Czerwone flagi, aktywność, rehabilitacja i edukacja, unikanie niepotrzebnych badań i zabiegów. Ten obszar należy rozumieć zarazem przez pryzmat prawidłowej fizjologii, patofizjologii, rozpoznania klinicznego i doświadczenia osoby chorej. Wiedza nie służy samemu gromadzeniu terminów, lecz prowadzi do wyboru działań mierzalnych, proporcjonalnych i możliwych do skorygowania w świetle nowych danych. Opis mechanizmu biologicznego może wyjaśniać plausybilność hipotezy, ale nie zastępuje badań wykazujących korzyść u pacjentów.
+| Cel | Postępowanie wspierające |
+|---|---|
+| Wiarygodność pomiarów | Edukacja o prawidłowej technice |
+| Ciągłość leczenia | Zachęcenie do konsultacji przed zmianą leków |
+| Styl życia | Omówienie aktywności, żywienia i snu |
+| Bezpieczeństwo | Rozpoznanie potrzeby pilnej pomocy |
 
-**Zastosowanie kliniczne i granice wnioskowania.** W ocenie postępowania należy określić populację, interwencję, porównanie i wynik (PICO), a następnie sprawdzić przeciwwskazania, bezwzględną wielkość korzyści, działania niepożądane i znaczenie jakości życia. Uczestnik kursu naturopatycznego ma znać zasady i współpracować z uprawnionymi osobami, nie zaś samodzielnie podejmować czynności zastrzeżone dla lekarza, pielęgniarki czy innych zawodów. Szczególnej ostrożności wymagają dzieci, kobiety ciężarne, pacjenci geriatryczni, osoby z niewydolnością narządową i wielolekowością.
+Przy nowych objawach sugerujących stan nagły, takich jak silny ból w klatce piersiowej, duszność lub nagłe zaburzenia neurologiczne, konieczna jest pilna pomoc ratunkowa. Nie należy opóźniać jej przez masaż, ćwiczenia oddechowe lub ponawianie pomiarów.
 
-**Przykład dydaktyczny.** Rozważ pacjenta, który opisuje przewlekłe zmęczenie, niską aktywność i trudności w zasypianiu. Samo występowanie tych objawów nie rozstrzyga, czy przyczyną jest niedokrwistość, zaburzenie nastroju, bezdech senny, choroba endokrynologiczna, działanie leku czy przeciążenie życiowe. Dokumentacja powinna oddzielić to, co pacjent relacjonuje, od obserwacji, wyniku zwalidowanego pomiaru i hipotezy wymagającej weryfikacji. Wsparcie w zakresie snu, ruchu i kontaktu społecznego może współistnieć z adekwatną konsultacją medyczną, nie zastępując jej.
+**Zadanie:** przygotuj dzienniczek pomiarów i kartę przekazania informacji lekarzowi. Oddziel cele edukacyjne od decyzji terapeutycznych.
 
-**Pytania kontrolne.** (1) Które twierdzenie jest obserwacją, a które hipotezą? (2) Jaki wynik kliniczny pozwoli stwierdzić korzyść? (3) Jakie dane mogą podważyć proponowane wyjaśnienie? (4) Kto posiada uprawnienia do zlecania lub realizacji danej procedury? (5) Kiedy zwłoka mogłaby zaszkodzić?
+## 1.3.34. Studium kliniczne: przewlekły ból krzyża
 
-## 1.3.35. Studium: bezsenność
+Ból krzyża może mieć różnorodne mechanizmy, a zmiany obrazowe nie zawsze odpowiadają nasileniu dolegliwości. Ocena powinna obejmować przebieg bólu, funkcjonowanie, objawy neurologiczne, wcześniejsze urazy i kontekst psychospołeczny.
 
-**Zakres i uzasadnienie.** Wykluczenie chorób współistniejących; CBT-I, higiena snu, nadzór nad lekami i ocena obciążenia. Ten obszar należy rozumieć zarazem przez pryzmat prawidłowej fizjologii, patofizjologii, rozpoznania klinicznego i doświadczenia osoby chorej. Wiedza nie służy samemu gromadzeniu terminów, lecz prowadzi do wyboru działań mierzalnych, proporcjonalnych i możliwych do skorygowania w świetle nowych danych. Opis mechanizmu biologicznego może wyjaśniać plausybilność hipotezy, ale nie zastępuje badań wykazujących korzyść u pacjentów.
+### Fikcyjny przypadek dydaktyczny
 
-**Zastosowanie kliniczne i granice wnioskowania.** W ocenie postępowania należy określić populację, interwencję, porównanie i wynik (PICO), a następnie sprawdzić przeciwwskazania, bezwzględną wielkość korzyści, działania niepożądane i znaczenie jakości życia. Uczestnik kursu naturopatycznego ma znać zasady i współpracować z uprawnionymi osobami, nie zaś samodzielnie podejmować czynności zastrzeżone dla lekarza, pielęgniarki czy innych zawodów. Szczególnej ostrożności wymagają dzieci, kobiety ciężarne, pacjenci geriatryczni, osoby z niewydolnością narządową i wielolekowością.
+Osoba pracująca przy biurku od kilku miesięcy ogranicza spacery z obawy przed uszkodzeniem kręgosłupa. Po właściwej ocenie medycznej plan może uwzględniać stopniowaną aktywność, edukację i pracę nad celami funkcjonalnymi. Masaż może być elementem wspomagającym, lecz nie należy obiecywać nastawienia kręgów ani trwałego usunięcia przyczyny na podstawie krótkotrwałej poprawy.
 
-**Przykład dydaktyczny.** Rozważ pacjenta, który opisuje przewlekłe zmęczenie, niską aktywność i trudności w zasypianiu. Samo występowanie tych objawów nie rozstrzyga, czy przyczyną jest niedokrwistość, zaburzenie nastroju, bezdech senny, choroba endokrynologiczna, działanie leku czy przeciążenie życiowe. Dokumentacja powinna oddzielić to, co pacjent relacjonuje, od obserwacji, wyniku zwalidowanego pomiaru i hipotezy wymagającej weryfikacji. Wsparcie w zakresie snu, ruchu i kontaktu społecznego może współistnieć z adekwatną konsultacją medyczną, nie zastępując jej.
+| Wynik | Sposób obserwacji |
+|---|---|
+| Ból | Skala samooceny |
+| Aktywność | Tolerancja spaceru |
+| Funkcjonowanie | Wykonanie codziennych zadań |
+| Obawy | Rozmowa o unikaniu ruchu |
 
-**Pytania kontrolne.** (1) Które twierdzenie jest obserwacją, a które hipotezą? (2) Jaki wynik kliniczny pozwoli stwierdzić korzyść? (3) Jakie dane mogą podważyć proponowane wyjaśnienie? (4) Kto posiada uprawnienia do zlecania lub realizacji danej procedury? (5) Kiedy zwłoka mogłaby zaszkodzić?
+Nowe zaburzenia oddawania moczu lub stolca, znieczulenie okolicy krocza i narastający niedowład mogą wskazywać na stan wymagający pilnej oceny. Nie należy wykonywać zabiegów manualnych w celu sprawdzenia, czy objawy ustąpią.
+
+**Warsztat:** opracuj cel funkcjonalny oraz plan monitorowania tolerancji aktywności. Wyjaśnij różnicę między krótkotrwałą ulgą a trwałą poprawą uczestnictwa.
+
+## 1.3.35. Studium kliniczne: bezsenność
+
+Bezsenność obejmuje trudności z inicjowaniem lub utrzymywaniem snu albo zbyt wczesne budzenie się, związane z następstwami w ciągu dnia. Ocena uwzględnia możliwość snu, rytm dobowy, substancje, leki, choroby współistniejące i stan psychiczny.
+
+### Fikcyjny przypadek dydaktyczny
+
+Osoba pracująca zmianowo stosuje kofeinę późnym wieczorem i kilka preparatów uspokajających. Należy odróżnić zaburzenie rytmu okołodobowego od bezsenności oraz rozważyć potrzebę konsultacji w kierunku innych zaburzeń snu. Terapia poznawczo-behawioralna bezsenności jest uznaną metodą leczenia przewlekłej bezsenności; ogólna higiena snu nie jest jej pełnym odpowiednikiem.
+
+| Obszar | Informacje do zebrania |
+|---|---|
+| Rytm | Pory pracy, snu i drzemek |
+| Substancje | Kofeina, alkohol, leki i suplementy |
+| Oddychanie | Chrapanie, obserwowane bezdechy |
+| Funkcjonowanie | Senność, koncentracja, bezpieczeństwo pracy |
+
+Nadmierna senność podczas prowadzenia pojazdu wymaga przerwania niebezpiecznej czynności. Łączenie środków uspokajających bez oceny interakcji może zwiększać ryzyko szkód.
+
+**Zadanie:** przygotuj dzienniczek snu na potrzeby konsultacji. Wskaż, które informacje są obserwacjami, a które hipotezami wymagającymi oceny specjalistycznej.
 
 ## 1.3.36. Krytyka i samokorekta medycyny
 
-**Zakres i uzasadnienie.** Historyczne błędy, nadużywanie badań, medykalizacja, konflikty interesów, znaczenie aktualizacji wytycznych. Ten obszar należy rozumieć zarazem przez pryzmat prawidłowej fizjologii, patofizjologii, rozpoznania klinicznego i doświadczenia osoby chorej. Wiedza nie służy samemu gromadzeniu terminów, lecz prowadzi do wyboru działań mierzalnych, proporcjonalnych i możliwych do skorygowania w świetle nowych danych. Opis mechanizmu biologicznego może wyjaśniać plausybilność hipotezy, ale nie zastępuje badań wykazujących korzyść u pacjentów.
+Wiarygodność nauki wynika nie z nieomylności, lecz z możliwości wykrywania i korygowania błędów. Replikacja, jawność metod, niezależna krytyka i aktualizacja zaleceń ograniczają ryzyko utrwalania nieskutecznych praktyk.
 
-**Zastosowanie kliniczne i granice wnioskowania.** W ocenie postępowania należy określić populację, interwencję, porównanie i wynik (PICO), a następnie sprawdzić przeciwwskazania, bezwzględną wielkość korzyści, działania niepożądane i znaczenie jakości życia. Uczestnik kursu naturopatycznego ma znać zasady i współpracować z uprawnionymi osobami, nie zaś samodzielnie podejmować czynności zastrzeżone dla lekarza, pielęgniarki czy innych zawodów. Szczególnej ostrożności wymagają dzieci, kobiety ciężarne, pacjenci geriatryczni, osoby z niewydolnością narządową i wielolekowością.
+### Mechanizmy zniekształcenia wiedzy
 
-**Przykład dydaktyczny.** Rozważ pacjenta, który opisuje przewlekłe zmęczenie, niską aktywność i trudności w zasypianiu. Samo występowanie tych objawów nie rozstrzyga, czy przyczyną jest niedokrwistość, zaburzenie nastroju, bezdech senny, choroba endokrynologiczna, działanie leku czy przeciążenie życiowe. Dokumentacja powinna oddzielić to, co pacjent relacjonuje, od obserwacji, wyniku zwalidowanego pomiaru i hipotezy wymagającej weryfikacji. Wsparcie w zakresie snu, ruchu i kontaktu społecznego może współistnieć z adekwatną konsultacją medyczną, nie zastępując jej.
+Błąd publikacyjny sprzyja widoczności badań z dodatnimi wynikami. Selektywne raportowanie może ukrywać niekorzystne rezultaty, a konflikt interesów wpływać na projekt lub interpretację. Konflikt interesów nie dowodzi fałszu, ale wymaga ujawnienia i krytycznej oceny.
 
-**Pytania kontrolne.** (1) Które twierdzenie jest obserwacją, a które hipotezą? (2) Jaki wynik kliniczny pozwoli stwierdzić korzyść? (3) Jakie dane mogą podważyć proponowane wyjaśnienie? (4) Kto posiada uprawnienia do zlecania lub realizacji danej procedury? (5) Kiedy zwłoka mogłaby zaszkodzić?
+| Problem | Narzędzie kontroli |
+|---|---|
+| Selektywne raportowanie | Rejestracja protokołu |
+| Niska powtarzalność | Niezależna replikacja |
+| Niepełne dane o szkodach | Nadzór i raportowanie |
+| Przestarzałe zalecenia | Aktualizacja przeglądów |
+| Nadmierne leczenie | Ocena zasadności i deimplementacja |
+
+Krytyka medycyny konwencjonalnej nie stanowi dowodu skuteczności dowolnej metody alternatywnej. Każda interwencja powinna podlegać ocenie według adekwatnych kryteriów.
+
+**Seminarium:** wybierz historyczny przykład zmiany praktyki medycznej. Ustal, jakie dane doprowadziły do korekty i jakie konsekwencje miało wcześniejsze stosowanie metody.
 
 ## 1.3.37. Przyszłość medycyny
 
-**Zakres i uzasadnienie.** Medycyna precyzyjna, genomika, zdrowie populacyjne, rehabilitacja, opieka zintegrowana. Ten obszar należy rozumieć zarazem przez pryzmat prawidłowej fizjologii, patofizjologii, rozpoznania klinicznego i doświadczenia osoby chorej. Wiedza nie służy samemu gromadzeniu terminów, lecz prowadzi do wyboru działań mierzalnych, proporcjonalnych i możliwych do skorygowania w świetle nowych danych. Opis mechanizmu biologicznego może wyjaśniać plausybilność hipotezy, ale nie zastępuje badań wykazujących korzyść u pacjentów.
+Medycyna precyzyjna wykorzystuje zróżnicowanie biologiczne i kliniczne do lepszego dopasowania postępowania. Genomika, biomarkery, technologie cyfrowe i nowe metody obrazowania mogą wspierać stratyfikację ryzyka. Nie każdy dodatkowy pomiar prowadzi jednak do użytecznej decyzji.
 
-**Zastosowanie kliniczne i granice wnioskowania.** W ocenie postępowania należy określić populację, interwencję, porównanie i wynik (PICO), a następnie sprawdzić przeciwwskazania, bezwzględną wielkość korzyści, działania niepożądane i znaczenie jakości życia. Uczestnik kursu naturopatycznego ma znać zasady i współpracować z uprawnionymi osobami, nie zaś samodzielnie podejmować czynności zastrzeżone dla lekarza, pielęgniarki czy innych zawodów. Szczególnej ostrożności wymagają dzieci, kobiety ciężarne, pacjenci geriatryczni, osoby z niewydolnością narządową i wielolekowością.
+### Ocena innowacji
 
-**Przykład dydaktyczny.** Rozważ pacjenta, który opisuje przewlekłe zmęczenie, niską aktywność i trudności w zasypianiu. Samo występowanie tych objawów nie rozstrzyga, czy przyczyną jest niedokrwistość, zaburzenie nastroju, bezdech senny, choroba endokrynologiczna, działanie leku czy przeciążenie życiowe. Dokumentacja powinna oddzielić to, co pacjent relacjonuje, od obserwacji, wyniku zwalidowanego pomiaru i hipotezy wymagającej weryfikacji. Wsparcie w zakresie snu, ruchu i kontaktu społecznego może współistnieć z adekwatną konsultacją medyczną, nie zastępując jej.
+Nowa technologia powinna być porównywana z rzeczywistym standardem opieki, a nie wyłącznie z brakiem interwencji. Należy uwzględniać dostępność, koszty, możliwość utrzymania systemu, skutki błędów i wpływ na nierówności.
 
-**Pytania kontrolne.** (1) Które twierdzenie jest obserwacją, a które hipotezą? (2) Jaki wynik kliniczny pozwoli stwierdzić korzyść? (3) Jakie dane mogą podważyć proponowane wyjaśnienie? (4) Kto posiada uprawnienia do zlecania lub realizacji danej procedury? (5) Kiedy zwłoka mogłaby zaszkodzić?
+| Kierunek | Pytanie krytyczne |
+|---|---|
+| Genomika | Czy wynik zmienia postępowanie? |
+| AI kliniczna | Czy poprawia wyniki poza zbiorem testowym? |
+| Telemonitoring | Czy alarmy prowadzą do użytecznej reakcji? |
+| Medycyna regeneracyjna | Czy korzyść wykazano klinicznie? |
+
+**Warsztat:** opracuj kryteria oceny innowacyjnego urządzenia rehabilitacyjnego. Oddziel parametry techniczne od dowodów klinicznych i kosztów wdrożenia.
 
 ## 1.3.38. Synteza filozoficzna
 
-**Zakres i uzasadnienie.** Prawda jako rzetelność metod, piękno jako godność opieki, sprawiedliwość jako równy dostęp; pokój i miłość jako postawy służby. Ten obszar należy rozumieć zarazem przez pryzmat prawidłowej fizjologii, patofizjologii, rozpoznania klinicznego i doświadczenia osoby chorej. Wiedza nie służy samemu gromadzeniu terminów, lecz prowadzi do wyboru działań mierzalnych, proporcjonalnych i możliwych do skorygowania w świetle nowych danych. Opis mechanizmu biologicznego może wyjaśniać plausybilność hipotezy, ale nie zastępuje badań wykazujących korzyść u pacjentów.
+Medycyna konwencjonalna łączy poznanie empiryczne, praktyczne rozumowanie, odpowiedzialność moralną i organizację społeczną. Prawda wymaga uczciwego przedstawiania dowodów, piękno może wyrażać się w godnym i uporządkowanym środowisku opieki, a sprawiedliwość w dostępie odpowiadającym potrzebom. Pokój i miłość bliźniego mogą motywować cierpliwą służbę, nie zastępując wiedzy klinicznej.
 
-**Zastosowanie kliniczne i granice wnioskowania.** W ocenie postępowania należy określić populację, interwencję, porównanie i wynik (PICO), a następnie sprawdzić przeciwwskazania, bezwzględną wielkość korzyści, działania niepożądane i znaczenie jakości życia. Uczestnik kursu naturopatycznego ma znać zasady i współpracować z uprawnionymi osobami, nie zaś samodzielnie podejmować czynności zastrzeżone dla lekarza, pielęgniarki czy innych zawodów. Szczególnej ostrożności wymagają dzieci, kobiety ciężarne, pacjenci geriatryczni, osoby z niewydolnością narządową i wielolekowością.
+Wiedza o mechanizmie, skuteczności, preferencjach i warunkach wykonania tworzy wspólną podstawę decyzji. Żaden z tych wymiarów nie powinien być pomijany. Współpraca z naturopatią jest uzasadniona wtedy, gdy konkretne działania są bezpieczne, uczciwie opisane i nie wypierają potrzebnego leczenia.
 
-**Przykład dydaktyczny.** Rozważ pacjenta, który opisuje przewlekłe zmęczenie, niską aktywność i trudności w zasypianiu. Samo występowanie tych objawów nie rozstrzyga, czy przyczyną jest niedokrwistość, zaburzenie nastroju, bezdech senny, choroba endokrynologiczna, działanie leku czy przeciążenie życiowe. Dokumentacja powinna oddzielić to, co pacjent relacjonuje, od obserwacji, wyniku zwalidowanego pomiaru i hipotezy wymagającej weryfikacji. Wsparcie w zakresie snu, ruchu i kontaktu społecznego może współistnieć z adekwatną konsultacją medyczną, nie zastępując jej.
+**Zadanie syntetyczne:** przygotuj plan wsparcia osoby z chorobą przewlekłą. Wskaż cele medyczne, funkcjonalne, społeczne i duchowe, odpowiedzialność poszczególnych osób oraz sposób oceny efektów.
 
-**Pytania kontrolne.** (1) Które twierdzenie jest obserwacją, a które hipotezą? (2) Jaki wynik kliniczny pozwoli stwierdzić korzyść? (3) Jakie dane mogą podważyć proponowane wyjaśnienie? (4) Kto posiada uprawnienia do zlecania lub realizacji danej procedury? (5) Kiedy zwłoka mogłaby zaszkodzić?
+## 1.3.39. Medycyna spersonalizowana i stratyfikacja ryzyka
+
+Personalizacja nie oznacza tworzenia dowolnego programu na podstawie intuicji. Obejmuje dostosowanie uzasadnionych interwencji do ryzyka wyjściowego, chorób współistniejących, tolerancji, celów i warunków życia.
+
+Przy tej samej względnej redukcji ryzyka o 20% osoba z ryzykiem wyjściowym 20% uzyskuje hipotetyczną redukcję bezwzględną o 4 punkty procentowe, natomiast osoba z ryzykiem 5% — o 1 punkt. Różnice te wpływają na bilans korzyści i szkód. Przykład nie dotyczy konkretnego leku.
+
+### Wielochorobowość
+
+Zalecenia opracowane dla pojedynczej choroby mogą kolidować ze sobą u osoby z wielochorobowością. Priorytety należy uzgadniać z pacjentem i zespołem, uwzględniając obciążenie leczeniem. Większa liczba interwencji nie musi oznaczać lepszej opieki.
+
+**Ćwiczenie:** porównaj potrzeby dwóch osób z tym samym rozpoznaniem, ale odmienną sprawnością, sytuacją rodzinną i ryzykiem powikłań. Zaproponuj różne cele edukacyjne bez samodzielnej zmiany leczenia.
+
+## 1.3.40. Ciągłość opieki i przejścia między placówkami
+
+Przejścia między szpitalem, podstawową opieką zdrowotną, rehabilitacją i domem są okresami zwiększonego ryzyka utraty informacji. Ciągłość obejmuje dostęp do potrzebnych danych, uzgodniony plan oraz jasną odpowiedzialność za kolejne decyzje.
+
+| Element przekazania | Treść |
+|---|---|
+| Stan aktualny | Istotne rozpoznania i ograniczenia |
+| Leczenie | Aktualna lista leków i zalecenia |
+| Funkcjonowanie | Potrzeby dotyczące mobilności i samoobsługi |
+| Kontynuacja | Terminy konsultacji i osoby odpowiedzialne |
+| Bezpieczeństwo | Objawy wymagające pilnej pomocy |
+
+```mermaid
+flowchart TD
+ A[Wypis lub zakończenie etapu opieki] --> B[Uzgodnienie planu]
+ B --> C[Przekazanie informacji]
+ C --> D[Wsparcie w środowisku domowym]
+ D --> E[Ponowna ocena]
+ E --> F{Zmiana potrzeb?}
+ F -->|Tak| B
+ F -->|Nie| D
+```
+
+Wolontariusze i opiekunowie mogą wspierać codzienne funkcjonowanie, lecz nie zastępują personelu odpowiedzialnego za decyzje kliniczne. Informacje należy udostępniać w zakresie niezbędnym do realizacji zadań i zgodnie z prawem.
+
+**Warsztat:** opracuj kartę przejścia do opieki domowej dla fikcyjnej osoby po hospitalizacji. Uwzględnij potrzeby rodziny, dostępność sprzętu, kontakt z zespołem oraz sprawdzenie zrozumienia zaleceń.
 
 ## Praktyczny algorytm decyzji w pracy naturopaty
 
