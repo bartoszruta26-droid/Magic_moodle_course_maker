@@ -152,6 +152,94 @@ Rodzina dysponuje ograniczonym budżetem i rozważa pomoc sąsiadowi. Uczestnicy
 6. Dlaczego ocena wiedzy nie jest oceną świętości?
 7. Jak dostosować ćwiczenie cnoty do wieku uczestnika?
 
-## 22. Stan opracowania
+## 22. Antropologia moralna i osiem kategorii rozeznawania
 
-Rozwinięto kan. 34–43 Księgi IVa oraz praktyczne relacje wiary, nadziei i miłości z siedmioma cnotami. Pozostaje rozbudowa egzegezy, nauczania społecznego, Księgi XCIX, bibliografii i multimediów.
+Księga XCIX, kan. 780–784, rozdziela ocenę osoby, czynu, odpowiedzialności i skutków. Wychowanie w wierze wymaga prawdziwego opisu rzeczywistości, wychowanie w nadziei — uznania możliwości zmiany, a wychowanie w miłości — ochrony godności również w sytuacji błędu. Nie wolno wyprowadzać oceny całego człowieka z jednego zachowania.
+
+| Kategoria | Znaczenie formacyjne | Przykład |
+|---|---|---|
+| Potrzeba naturalna | Dobro wynikające z kondycji człowieka | Sen po wysiłku |
+| Cnota | Trwała dyspozycja do dobrego działania | Uczciwość w rozliczeniach |
+| Temperament | Względnie stały sposób reagowania | Żywa ekspresja |
+| Emocja | Przeżycie, niekoniecznie wybrane | Złość po niesprawiedliwości |
+| Pragnienie | Dążenie do postrzeganego dobra | Chęć osiągnięcia celu |
+| Wada | Utrwalona nieuporządkowana dyspozycja | Pogarda dla słabszych |
+| Grzech | Moralnie zawiniony czyn lub zaniechanie | Świadome oszustwo |
+| Szkoda | Uszczerbek wymagający rozpoznania | Strata wskutek błędu |
+
+Rozróżnienie to ma konsekwencje wychowawcze. Jeżeli uczeń przypadkowo niszczy przedmiot, można wspólnie ustalić sposób naprawy, nie przypisując mu intencji niszczenia. Jeżeli uczeń świadomie oszukuje, trzeba zbadać zarówno krzywdę, jak i odpowiedzialność, a następnie stworzyć warunki do korekty. Miłosierdzie nie oznacza zaprzeczenia faktom; sprawiedliwość nie oznacza publicznego upokorzenia.
+
+## 23. Spektrum dobra, granicy i wypaczenia
+
+Kan. 785–789 Księgi XCIX przedstawiają metodę rozróżniania rzeczywistego dobra od jego wypaczenia. Spektrum nie znosi norm moralnych, lecz umożliwia precyzyjne zastosowanie ich do okoliczności. Nie wszystkie zachowania są stopniami jednej wady: odpoczynek jest dobrem, a nie łagodną postacią acedii.
+
+| Dobro | Sygnał utraty miary | Wypaczenie | Cnoty wspierające rozeznanie |
+|---|---|---|---|
+| Duma i godność | Odrzucanie informacji zwrotnej | Pycha i pogarda | Skrupulatność, sprawiedliwość |
+| Stanowczość | Nieproporcjonalne środki | Agresja i odwet | Męstwo, roztropność |
+| Odpoczynek i spokój | Trwałe zaniedbywanie możliwych obowiązków | Acedia | Umiarkowanie, nadzieja |
+| Gospodarność | Podporządkowanie relacji zyskowi | Chciwość | Sprawiedliwość, umiarkowanie |
+| Koneserstwo | Utrata kontroli nad miarą | Nieumiarkowanie | Umiarkowanie, roztropność |
+| Higiena i troska o ciało | Naruszanie prywatności lub uprzedmiotowienie | Zachowania naruszające godność seksualną | Pobożność, sprawiedliwość |
+| Podziw i współradość | Porównywanie wartości osób | Zawiść i niszczenie dobra bliźniego | Nadzieja, pobożność |
+
+Powiązania w ostatniej kolumnie są propozycją dydaktyczną, a nie cytatem z Księgi XCIX ani wyłącznym przyporządkowaniem poszczególnych wad do cnót. W konkretnej sytuacji współdziała zwykle kilka cnót.
+
+## 24. Procedura rozeznawania czynu
+
+```mermaid
+flowchart TD
+ A[Opis faktów bez etykiet] --> B[Przedmiot i cel działania]
+ B --> C[Okoliczności i dobrowolność]
+ C --> D[Ocena skutków dla osób]
+ D --> E[Odrębna ocena odpowiedzialności]
+ E --> F[Ochrona i naprawa dobra]
+ F --> G[Refleksja i dalsza formacja]
+```
+
+Procedura nawiązuje do kan. 784 i 787 oraz KKK 1750–1756. Dobry cel nie usprawiedliwia każdego środka. Należy odróżnić zamierzone dobro od rzeczywiście wybranego działania. Na przykład zamiar wychowania dziecka nie uzasadnia przemocy; zamiar ochrony wspólnoty nie uzasadnia oszczerstwa. Rozpoznanie ograniczonej odpowiedzialności nie usuwa potrzeby zabezpieczenia osoby pokrzywdzonej.
+
+## 25. Duma, pokora i prawda o osobie
+
+Kan. 790–797 Księgi XCIX rozróżniają radość z osiągnięcia od wynoszenia siebie ponad godność bliźniego. Wychowanie do pokory powinno opierać się na prawdziwym poznaniu zdolności i ograniczeń, a nie na samoponiżeniu. Dziecko może cieszyć się ukończonym dziełem, dorosły może uczciwie przedstawiać kwalifikacje, a rodzina może pielęgnować pamięć o przodkach bez przypisywania sobie większej wartości od innych rodzin.
+
+Ćwiczenie: uczestnik opisuje osiągnięcie, wskazuje własny wysiłek, pomoc innych i obszar dalszego rozwoju. Skrupulatność chroni przed zawyżaniem zasług, sprawiedliwość pozwala uznać wkład współpracowników, a nadzieja otwiera perspektywę dalszego uczenia się.
+
+## 26. Stanowczość, gniew i pokój
+
+Kan. 798–805 odróżniają emocję złości, obronę granic, urazę, agresję i zemstę. Wychowanie do pokoju nie może polegać na zakazie zgłaszania niesprawiedliwości. Męstwo pozwala podjąć sprzeciw, roztropność pomaga wybrać bezpieczny sposób działania, sprawiedliwość określa należną ochronę, a umiarkowanie ogranicza nieproporcjonalne reakcje.
+
+W ćwiczeniu komunikacyjnym uczestnik opisuje konkretne zachowanie, jego skutek, własną granicę i oczekiwaną zmianę. Jeżeli istnieje zagrożenie, priorytetem jest bezpieczeństwo i pomoc właściwych osób lub instytucji, nie prowadzenie bezpośredniej konfrontacji.
+
+## 27. Odpoczynek, praca i odpowiedzialność społeczna
+
+Kan. 806–808 uznają odpoczynek za dobro. Jan Paweł II w Laborem exercens, nr 6, akcentuje podmiotowy wymiar pracy, a nr 19 odnosi się do praw pracownika. Wychowanie do pracowitości wymaga zatem równoczesnej ochrony zdrowia, czasu rodzinnego i regeneracji. Nie można oceniać człowieka wyłącznie na podstawie wydajności.
+
+Warsztat: uczestnicy analizują tygodniowy rozkład czasu, uwzględniając sen, obowiązki, naukę, modlitwę, relacje i odpoczynek. Nie ustala się jednego wzorca dla wszystkich; osoby chore, opiekunowie i dzieci mają odmienne potrzeby oraz możliwości.
+
+## 28. Studium przypadku: osiągnięcie i pochwała
+
+Uczennica zdobywa nagrodę i z radością opowiada o swojej pracy. Kolega nazywa jej zachowanie pychą. Prowadzący prosi o wskazanie faktów: czy uczennica poniża innych, przypisuje sobie cudze zasługi lub odrzuca prawdę? Jeżeli nie, sama radość nie uzasadnia takiej oceny. Zadaniem grupy jest przygotowanie odpowiedzi łączącej uznanie osiągnięcia z szacunkiem dla pozostałych osób.
+
+## 29. Studium przypadku: odpoczynek osoby opiekującej się chorym
+
+Opiekun rodzinny potrzebuje przerwy po długotrwałym wysiłku. Bliscy interpretują jego potrzebę jako brak miłości. Grupa rozpoznaje potrzebę regeneracji, obowiązek zapewnienia ciągłości opieki i możliwości podziału zadań. Rozwiązanie obejmuje uzgodnione zastępstwo, odpoczynek i ewentualne wsparcie profesjonalne. Miłość do chorego nie wymaga zaniedbywania własnego zdrowia.
+
+## 30. Dodatkowe pytania kontrolne
+
+8. Jakie osiem kategorii rozróżnia kan. 782?
+9. Jakie trzy pytania oddziela kan. 784?
+10. Dlaczego naturalna potrzeba nie jest automatycznie wadą?
+11. Jak rozpoznać różnicę między dumą a pychą?
+12. Jak odróżnić stanowczość od agresji?
+13. Dlaczego odpoczynek jest dobrem?
+14. Jakie cnoty wspierają sprawiedliwą naprawę szkody?
+15. Dlaczego ograniczona wina nie usuwa potrzeby ochrony pokrzywdzonego?
+
+## 31. Uzupełnienie źródeł i stan opracowania
+
+- [Księga XCIX](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), preambuła, kan. 780–808.
+- KKK 1735, 1750–1756, 1767, 1866.
+- Jan Paweł II, [Laborem exercens](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html), nr 6 i 19.
+
+Rozwinięto podstawy rozeznawania moralnego i trzy pierwsze obszary spektrum Księgi XCIX. Pozostałe obszary wymagają szczegółowej lektury odpowiednich kanonów, a materiały multimedialne i pełna kontrola bibliografii pozostają do opracowania.
