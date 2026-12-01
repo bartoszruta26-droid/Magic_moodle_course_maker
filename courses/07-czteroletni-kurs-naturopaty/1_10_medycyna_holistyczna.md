@@ -257,3 +257,38 @@ Po warsztacie kursant poprawia jeden element rozmowy. Ocena kładzie nacisk na p
 3. Agency for Healthcare Research and Quality. [Health Literacy Universal Precautions Toolkit](https://www.ahrq.gov/health-literacy/improve/precautions/toolkit.html).
 4. Agency for Healthcare Research and Quality. [Use the Teach-Back Method](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html).
 5. Coulter A i wsp. Personalised care planning for adults with chronic or long-term health conditions. *Cochrane Database Syst Rev*. 2015;CD010523. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25733495/).
+
+
+## 1.10.16. Ocena wielochorobowości i obciążenia terapią
+
+Wielochorobowość oznacza współwystępowanie co najmniej dwóch przewlekłych problemów zdrowotnych. Nie wolno traktować każdego z nich osobno bez oceny sumy leków, wizyt i wysiłku organizacyjnego. **Przykład:** osoba z cukrzycą, przewlekłą chorobą nerek i bolesnością kolana może potrzebować najpierw ujednolicenia planu wizyt oraz przeglądu wszystkich preparatów przez uprawnionego klinicystę, a nie kolejnego suplementu. Naturopata gromadzi informacje za zgodą pacjenta i przekazuje je zespołowi; nie zmienia samodzielnie leczenia.
+
+**Pytania kontrolne:** Jak odróżnić wielochorobowość od polifarmakoterapii? Co jest obciążeniem terapią dla osoby dojeżdżającej 70 km?
+
+
+## 1.10.17. Mapowanie obciążenia opieką i priorytetów osoby
+
+Zapisz w jednej osi czasu leki, wizyty, pomiary, ćwiczenia, dojazdy i obowiązki opiekunów. Poproś pacjenta o wskazanie dwóch działań, których wykonanie jest najtrudniejsze. **Studium:** chory rezygnuje z zajęć ruchowych, ponieważ zabierają czas na opiekę nad współmałżonkiem; modyfikacja terminu, nie intensyfikacja zaleceń, poprawia wykonalność. Ocena odnosi się do realnych zasobów, bez przypisywania winy.
+
+**Pytania kontrolne:** Jak sprawdzić, czy plan jest wykonalny? Dlaczego liczba zaleceń nie jest miarą jakości opieki?
+
+
+## 1.10.18. Sieć wsparcia: rodzina, sąsiedztwo i instytucje
+
+Mapa relacji obejmuje osoby pomagające w czynnościach dnia codziennego, dostęp do żywności, transportu i pomocy społecznej. Pacjent sam decyduje, które osoby można włączyć do rozmowy. **Studium:** starsza osoba mieszka samotnie, ale sąsiadka dostarcza zakupy; ryzykiem jest brak rezerwowego kontaktu przy nagłym pogorszeniu. Ustal sposób zgłoszenia zagrożenia i preferowany kanał kontaktu. Nie ujawniaj danych osobowych bez podstawy prawnej.
+
+**Pytania kontrolne:** Co wymaga zgody pacjenta w rozmowie z rodziną? Jak zidentyfikować pojedynczy punkt awarii sieci wsparcia?
+
+
+## 1.10.19. Obserwacja funkcjonalna i cele uczestnictwa
+
+W ujęciu ICF należy odróżniać funkcje ciała, aktywności, uczestniczenie oraz czynniki środowiskowe. **Przykład:** pacjent chce wrócić do cotygodniowego spotkania rodzinnego, lecz ma problem z wejściem po schodach. Celem jest uczestnictwo, wskaźnikiem – liczba spotkań zrealizowanych bez nadmiernego nasilenia objawów. Przepisanie ćwiczeń lub ocena medyczna odbywa się w granicach właściwych kwalifikacji.
+
+**Pytania kontrolne:** Czym różni się aktywność od uczestnictwa? Jak ocenić wynik istotny dla pacjenta?
+
+
+## 1.10.20. Dzień wspólnego planowania: konferencja przypadku
+
+Konferencja powinna mieć prowadzącego, osobę zapisującą decyzje, pacjenta lub przedstawiciela na właściwej podstawie i czytelne przypisanie odpowiedzialności. Każde zalecenie musi zawierać cel, wykonawcę, termin i sygnał alarmowy. **Ćwiczenie:** zaplanuj spotkanie dla osoby z przewlekłym bólem i trudnościami finansowymi; rozdziel czynności wsparcia społecznego, rehabilitacji i lekarskiej diagnostyki.
+
+**Pytania kontrolne:** Kto odpowiada za zmianę farmakoterapii? Jak uniknąć sprzecznych zaleceń?
