@@ -14,6 +14,25 @@ Dei Verbum 2 i 9 przedstawia objawienie jako samoudzielenie Boga oraz relację P
 
 ### 2. Kanon katolicki
 
+
+#### Kanon
+
+| Element | Znaczenie | Zastosowanie |
+|---|---|---|
+| Stary Testament katolicki | 46 ksiąg | KKK 120 |
+| Nowy Testament | 27 ksiąg | KKK 120 |
+
+```mermaid
+flowchart TD
+ A[Biblia katolicka] --> B[Stary Testament]
+ A --> C[Nowy Testament]
+ B --> D[46 ksiąg]
+ C --> E[27 ksiąg]
+```
+
+**Studium przypadku:** Dwa wydania mają różne spisy ksiąg. Porównaj kanony zamiast zakładać błąd drukarski.
+
+
 KKK 120 wymienia 46 ksiąg Starego Testamentu i 27 Nowego Testamentu, przy tradycyjnym sposobie liczenia. Inne wspólnoty chrześcijańskie stosują odmienne wykazy, zwłaszcza w odniesieniu do ksiąg deuterokanonicznych. Różnice należy opisywać bez utożsamiania ich z prostym brakiem szacunku dla Biblii.
 
 **Ćwiczenie:** Porównaj spisy treści katolickiego i protestanckiego wydania Biblii.
@@ -44,6 +63,14 @@ Prorocy interpretują życie wspólnoty w świetle przymierza, sprawiedliwości 
 
 ### 7. Ewangelie
 
+
+#### Materiał do analizy
+
+[New Testament Overview](https://bibleproject.com/videos/new-testament-overview/) — BibleProject. 8:18; przedstaw strukturę NT; porównaj z katolickim wykazem KKK 120. Materiał międzywyznaniowy, nie dokument Magisterium.
+
+Status: tytuł, adres i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełnego nagrania nie obejrzano. Materiał obcojęzyczny; dostępność polskich napisów do sprawdzenia.
+
+
 Cztery Ewangelie przedstawiają życie, śmierć i zmartwychwstanie Syna Bożego w odmiennych ujęciach literackich. Synoptycy wykazują liczne podobieństwa, Jan rozwija odrębny układ i język teologiczny. Różnice narracji wymagają analizy, nie mechanicznego ujednolicania.
 
 **Ćwiczenie:** Porównaj dwa opisy tego samego wydarzenia i wskaż ich akcenty.
@@ -68,53 +95,47 @@ Apokalipsa łączy formę listu, proroctwa i literatury apokaliptycznej. Obrazy 
 
 ### 11. Natchnienie i interpretacja
 
+
+#### Gatunki literackie
+
+| Element | Znaczenie | Zastosowanie |
+|---|---|---|
+| Psalm | Poezja | Metafory i paralelizm |
+| List | Argumentacja | Adresat i kontekst |
+| Apokalipsa | Symbolika | Kontekst historyczny |
+
+```mermaid
+flowchart TD
+ A[Tekst] --> B[Gatunek]
+ B --> C[Kontekst]
+ C --> D[Sens]
+ D --> E[Recepcja]
+```
+
+**Studium przypadku:** Czytelnik interpretuje metaforę jako opis fizyczny. Rozpoznaj gatunek i wyjaśnij funkcję obrazu.
+
+
 Dei Verbum 11–12 mówi o natchnieniu oraz potrzebie badania intencji autorów, gatunków i warunków epoki. Katolicka hermeneutyka uwzględnia także jedność całego Pisma, żywą Tradycję i analogię wiary. Nie należy mylić sensu dosłownego z literalizmem.
 
 **Ćwiczenie:** Porównaj interpretację metafory z dosłownym odczytaniem jej słów.
 
 ### 12. Pismo i sakramenty
 
+
+#### Teksty sakramentalne
+
+| Element | Znaczenie | Zastosowanie |
+|---|---|---|
+| Chrzest | Mt 28,19 | Misja i formuła trynitarna |
+| Eucharystia | 1 Kor 11,23–26 | Przekaz ustanowienia |
+| Namaszczenie | Jk 5,14–15 | Modlitwa i namaszczenie |
+
+**Studium przypadku:** Uczestnik próbuje wyprowadzić pełne prawo liturgiczne z jednego wersetu. Uzupełnij analizę o KKK i księgi liturgiczne.
+
+
 Teksty o chrzcie, Eucharystii, pojednaniu, namaszczeniu, święceniach i małżeństwie należy czytać w kontekście całego świadectwa biblijnego oraz rozwoju doktryny. Pojedynczy werset nie wyczerpuje teologii sakramentu. KKK i księgi liturgiczne pomagają odróżnić egzegezę od obowiązującej normy.
 
 **Ćwiczenie:** Zbuduj mapę tekstów biblijnych i dokumentów dla siedmiu sakramentów.
-
-## 2. Przebieg analityczny
-
-| Zagadnienie | Zadanie praktyczne | Kryterium |
-|---|---|---|
-| Objawienie i Pismo | Odróżnij objawienie, tekst natchniony, przekład i komentarz. | Poprawność źródłowa i uzasadnienie |
-| Kanon katolicki | Porównaj spisy treści katolickiego i protestanckiego wydania Biblii. | Poprawność źródłowa i uzasadnienie |
-| Pięcioksiąg | Porównaj narrację Wj 12 z normami dotyczącymi święta. | Poprawność źródłowa i uzasadnienie |
-| Księgi historyczne | Zidentyfikuj narratora, ocenę wydarzenia i przesłanie w wybranym fragmencie. | Poprawność źródłowa i uzasadnienie |
-| Literatura mądrościowa | Porównaj lament z sentencją mądrościową. | Poprawność źródłowa i uzasadnienie |
-| Prorocy | Odczytaj Iz 1 w kontekście krytyki niesprawiedliwości. | Poprawność źródłowa i uzasadnienie |
-| Ewangelie | Porównaj dwa opisy tego samego wydarzenia i wskaż ich akcenty. | Poprawność źródłowa i uzasadnienie |
-| Dzieje Apostolskie | Zrekonstruuj problem, argumenty i decyzję opisaną w Dz 15. | Poprawność źródłowa i uzasadnienie |
-| Listy apostolskie | Przeanalizuj strukturę argumentacji w 1 Kor 12. | Poprawność źródłowa i uzasadnienie |
-| Apokalipsa | Rozpoznaj starotestamentowe aluzje w wybranym obrazie. | Poprawność źródłowa i uzasadnienie |
-| Natchnienie i interpretacja | Porównaj interpretację metafory z dosłownym odczytaniem jej słów. | Poprawność źródłowa i uzasadnienie |
-| Pismo i sakramenty | Zbuduj mapę tekstów biblijnych i dokumentów dla siedmiu sakramentów. | Poprawność źródłowa i uzasadnienie |
-
-### Schemat pracy ze źródłem
-
-```mermaid
-flowchart TD
- A[Pytanie] --> B[Źródło pierwotne]
- B --> C[Kontekst]
- C --> D[Interpretacja]
- D --> E[Zastosowanie]
- E --> F[Kontrola i korekta]
-```
-
-### Schemat planowania lekcji
-
-```mermaid
-flowchart LR
- A[Cel] --> B[Materiał]
- B --> C[Ćwiczenie]
- C --> D[Informacja zwrotna]
- D --> E[Poprawa]
-```
 
 ## 3. Przebieg dydaktyczny
 
@@ -184,9 +205,9 @@ flowchart LR
 
 ### Stan jakości
 
-- 12 zagadnień, 12 ćwiczeń warsztatowych, 12 pytań, 2 diagramy Mermaid i tabela.
+- 12 zagadnień, 12 ćwiczeń, 12 pytań, 2 diagramy i 3 tabele rozmieszczone kontekstowo.
 - Bibliografia wstępna; adresy i wydania wymagają weryfikacji.
-- Brak zweryfikowanych bezpośrednich nagrań, odrębnych studiów przypadków i testu Moodle.
+- Dodano trzy krótkie przypadki i konkretny materiał wideo; pełna recenzja nagrań i test Moodle pozostają otwarte.
 - Nie osiągnięto docelowej objętości 50 000 znaków; materiał pozostaje w opracowaniu.
 
 [Spis treści](course.md)
