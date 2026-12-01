@@ -894,3 +894,20 @@ flowchart TD
 Schemat wspiera tworzenie materiałów dydaktycznych. Nie nadaje uprawnień do głoszenia homilii w liturgii. Skrupulatność odpowiada za dokładność cytowania, Roztropność za dobór formy, Męstwo za gotowość do podejmowania trudnych pytań, a Sprawiedliwość za uczciwe przedstawianie odmiennych stanowisk. Pobożność, Umiarkowanie oraz Nadzieja ukierunkowują wypowiedź na służbę, odpowiednią długość i konstruktywne zakończenie.
 
 Biblioteka obejmuje obecnie osiem odsyłaczy. Konieczne pozostają weryfikacja wcześniejszych adresów, recenzja pełnych nagrań, uzupełnienie różnorodności językowej i test renderowania.
+
+### 50.20. Przepowiadanie i społeczny wymiar ewangelizacji — materiały polskojęzyczne
+
+| Nagranie | Wydawca i data publikacji | Zadanie |
+|---|---|---|
+| [Papież: misją Jezusa jest ewangelizacja ubogich](https://www.youtube.com/watch?v=Gr5oNBFPCKo) | Vatican News – Polski, 28.01.2016 | Ewangelizacja, solidarność i służba |
+| [Papież: uboga ufająca Bogu wdowa to ideał Kościoła](https://www.youtube.com/watch?v=QFkX3LCSNi4) | Vatican News – Polski, 28.01.2016 | Przepowiadanie liturgiczne, nadzieja i roztropność |
+
+Tytuły, adresy, daty publikacji i opisy obu pozycji potwierdzono w wynikach indeksowania YouTube 1.12.2026. Pełnego odsłuchu nie wykonano.
+
+**Karta I — ewangelizacja i służba.** Uczestnik porównuje opis nauczania z Łk 4,16–21. Projektuje działanie wspierające osoby potrzebujące, uwzględniając ich autonomię i rzeczywiste potrzeby. Pomocy materialnej nie uzależnia od deklaracji religijnej. Wskazuje powiązania z Pobożnością, Sprawiedliwością i charyzmatem Służenia.
+
+**Karta J — interpretacja świadectwa wdowy.** Uczestnik czyta Mk 12,38–44, uwzględniając zarówno opis ofiary wdowy, jak i poprzedzającą go krytykę wykorzystywania wdów. Rozróżnia dobrowolną ofiarność od wywierania nacisku ekonomicznego. Omawia relacje Nadziei, Umiarkowania i Roztropności. Przygotowuje pięciominutowy komentarz katechetyczny, nie symulując homilii liturgicznej.
+
+### 50.21. Rejestr kontroli jakości
+
+Osiągnięcie liczby dziesięciu odsyłaczy nie jest równoznaczne z potwierdzeniem dostępności i przydatności wszystkich filmów. Wcześniejsze deklaracje weryfikacji metadanych wymagają ponownego sprawdzenia na stronach publikacji. Kontrola licencji, napisów, osadzania, pełnej treści i zgodności bibliografii pozostaje otwarta. Materiałów rosyjskojęzycznych nie dodano bez potwierdzonych adresów. Przed publikacją należy również wykonać test importu do Moodle i renderowania wszystkich diagramów.
