@@ -8,11 +8,17 @@
 
 ### 1. Objawienie i Pismo
 
+**Rozwinięcie źródłowe i praktyczne:** Dei Verbum 2 przedstawia objawienie jako samoudzielanie się Boga dokonujące się przez czyny i słowa. Pismo jest natchnionym świadectwem objawienia, nie należy jednak redukować całego objawienia do zbioru informacji. W katechezie warto zestawić Hbr 1,1–2 z prologiem Ewangelii Jana i wskazać chrystocentryczny charakter chrześcijańskiego rozumienia objawienia.
+
+
 Dei Verbum 2 i 9 przedstawia objawienie jako samoudzielenie Boga oraz relację Pisma i Tradycji. Pismo nie jest w katolicyzmie odizolowanym zbiorem sentencji. Interpretacja wymaga uwzględnienia jedności tekstu, jego kontekstu i życia wspólnoty.
 
 **Ćwiczenie:** Odróżnij objawienie, tekst natchniony, przekład i komentarz.
 
 ### 2. Kanon katolicki
+
+**Rozwinięcie źródłowe i praktyczne:** Katolicki kanon obejmuje 46 ksiąg Starego i 27 Nowego Testamentu. Różnice liczby ksiąg między tradycjami wynikają zarówno z zakresu kanonu, jak i sposobu grupowania tekstów. Przykładowo księgi Samuela i Królewskie mogą być liczone odmiennie. Należy odróżnić księgi deuterokanoniczne od apokryfów w katolickim znaczeniu tego terminu.
+
 
 ![Kanon katolicki: Dwa Testamenty tworzą zbiór 73 ksiąg według katolickiego sposobu liczenia.](assets/02_01_2_schemat.svg)
 
@@ -44,11 +50,17 @@ KKK 120 wymienia 46 ksiąg Starego Testamentu i 27 Nowego Testamentu, przy trady
 
 ### 3. Pięcioksiąg
 
+**Rozwinięcie źródłowe i praktyczne:** Pięcioksiąg łączy narracje o początkach, patriarchach, wyjściu i przymierzu z tekstami prawnymi. Rdz 1 i Rdz 2 należy analizować jako teksty o odmiennym układzie narracyjnym i akcentach teologicznych. Wj 12 ukazuje znaczenie Paschy, a Kpł 16 obrzędy Dnia Przebłagania. Chrześcijańska interpretacja sakramentalna wymaga wskazania związku z tekstami Nowego Testamentu, a nie dowolnego przypisywania symboli.
+
+
 Księgi Rodzaju, Wyjścia, Kapłańska, Liczb i Powtórzonego Prawa tworzą Torę. Zawierają narracje, genealogie, normy i mowy. Analiza teologiczna przymierza wymaga rozróżnienia gatunków i kontekstu historycznego; nie każda norma starożytnego Izraela jest bezpośrednim przepisem współczesnego prawa.
 
 **Ćwiczenie:** Porównaj narrację Wj 12 z normami dotyczącymi święta.
 
 ### 4. Księgi historyczne
+
+**Rozwinięcie źródłowe i praktyczne:** Księgi historyczne przedstawiają dzieje Izraela w perspektywie teologicznej. W analizie 1 Sm 8 należy odróżnić opis żądania ustanowienia króla od oceny tego żądania w narracji. W 2 Krl 25 kontekst upadku Jerozolimy pomaga zrozumieć doświadczenie wygnania. Historyczna rekonstrukcja wydarzeń korzysta również ze źródeł pozabiblijnych, których świadectwo należy oceniać krytycznie.
+
 
 Księgi historyczne przedstawiają dzieje Izraela w perspektywie teologicznej. Nie są jednolitym nowoczesnym podręcznikiem historiografii. Analiza uwzględnia cel autora, tradycje tekstualne oraz dostępne świadectwa historyczne.
 
@@ -56,11 +68,17 @@ Księgi historyczne przedstawiają dzieje Izraela w perspektywie teologicznej. N
 
 ### 5. Literatura mądrościowa
 
+**Rozwinięcie źródłowe i praktyczne:** Literatura mądrościowa podejmuje pytania o sprawiedliwość, cierpienie, przemijanie i dobre życie. Księga Hioba kwestionuje uproszczone przekonanie, że każde cierpienie jest bezpośrednią karą za osobistą winę. Księga Przysłów zawiera maksymy wymagające rozeznania sytuacji, a Kohelet rozważa granice ludzkiej kontroli. Nie należy traktować pojedynczej maksymy jako bezwyjątkowej obietnicy empirycznej.
+
+
 Psalmy, Przysłów, Hiob i Kohelet posługują się różnymi formami poezji i refleksji. Hiob kwestionuje uproszczone utożsamienie cierpienia z osobistą winą. Psalmy zawierają lament, dziękczynienie i uwielbienie, a ich język bywa metaforyczny.
 
 **Ćwiczenie:** Porównaj lament z sentencją mądrościową.
 
 ### 6. Prorocy
+
+**Rozwinięcie źródłowe i praktyczne:** Prorocy przemawiają w określonych warunkach historycznych, często odnosząc się do niesprawiedliwości społecznej i niewierności przymierzu. Am 5,21–24 łączy krytykę kultu z wymaganiem sprawiedliwości. Iz 40,1–11 wyraża pocieszenie i nadzieję. Chrześcijańskie odczytanie prorockie należy odróżnić od pierwotnego kontekstu wypowiedzi, zachowując oba poziomy analizy.
+
 
 Prorocy interpretują życie wspólnoty w świetle przymierza, sprawiedliwości i nadziei. Teksty prorockie nie są wyłącznie przewidywaniem przyszłości. W chrześcijańskiej recepcji należy rozróżnić pierwotny kontekst i późniejszą interpretację chrystologiczną.
 
