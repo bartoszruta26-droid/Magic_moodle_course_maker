@@ -1297,6 +1297,15 @@ Nie ujawniaj danych zdrowotnych bez podstawy prawnej.
 
 ## 1.11.37. Współpraca z lekarzem POZ
 
+### Pogłębienie kliniczne — Komunikacja SBAR
+
+SBAR porządkuje sytuację, tło, ocenę i rekomendację. W części oceny osoba bez kompetencji diagnostycznych przekazuje obserwacje oraz powód niepokoju, a nie niepotwierdzone rozpoznanie. Zamknięcie pętli komunikacyjnej polega na potwierdzeniu odbioru i ustaleniu dalszego działania.
+
+### Warsztat oceniany
+
+Napisz zgłoszenie dotyczące narastających zawrotów głowy po zmianie leków. Uwzględnij czas wystąpienia, listę preparatów i pytanie do lekarza.
+
+
 ### Podstawy
 
 Przekazanie informacji powinno zawierać cel, obserwacje i pytanie kliniczne.
@@ -1322,6 +1331,15 @@ Co powinno znaleźć się w części rekomendacja?
 Nie wydawaj poleceń zmiany farmakoterapii.
 
 ## 1.11.38. Współpraca z pielęgniarką
+
+### Pogłębienie kliniczne — Koordynacja pielęgnowania
+
+Plan pielęgnowania powinien uwzględniać stan funkcjonalny, potrzeby samoopieki, zasoby i ryzyko powikłań. Współpraca wymaga jasnego rozdziału odpowiedzialności oraz udokumentowania instrukcji. Teach-back pozwala sprawdzić, czy osoba rozumie zalecenia, bez oceniania jej zdolności intelektualnych.
+
+### Warsztat oceniany
+
+Przećwicz przekazanie rodzinie uzgodnionych instrukcji pielęgniarskich i poproś o opisanie ich własnymi słowami. Zidentyfikuj rozbieżności wymagające wyjaśnienia.
+
 
 ### Podstawy
 
@@ -1349,6 +1367,15 @@ Nie wykonuj procedur inwazyjnych bez uprawnień.
 
 ## 1.11.39. Współpraca z fizjoterapeutą
 
+### Pogłębienie kliniczne — Rehabilitacja i uczestnictwo
+
+Cel rehabilitacyjny powinien łączyć funkcję ciała z aktywnością istotną dla osoby. Poprawa siły mięśniowej nie gwarantuje samodzielnego uczestnictwa, gdy istnieją bariery architektoniczne lub lęk przed upadkiem. Dobór ćwiczeń i ocena przeciwwskazań należą do właściwie wykwalifikowanego specjalisty.
+
+### Warsztat oceniany
+
+Przekształć cel zwiększenia siły kończyn w cel uczestnictwa, np. bezpieczne dotarcie do sklepu. Wskaż potrzebne oceny fizjoterapeutyczne i środowiskowe.
+
+
 ### Podstawy
 
 Ocena funkcjonalna i dobór terapii ruchowej wymagają odpowiednich kompetencji.
@@ -1374,6 +1401,15 @@ Dlaczego zakres ruchu nie opisuje całej sprawności?
 Nie podejmuj ryzykownych transferów bez przeszkolenia.
 
 ## 1.11.40. Współpraca z dietetykiem
+
+### Pogłębienie kliniczne — Ocena ryzyka niedożywienia
+
+Niezamierzona utrata masy ciała, ograniczenie spożycia i choroba mogą wskazywać na ryzyko niedożywienia niezależnie od BMI. Narzędzia przesiewowe, takie jak MUST, mają określone zasady stosowania i nie zastępują diagnozy. Przyczyną może być dysfagia, trudność zakupów, depresja lub choroba somatyczna.
+
+### Warsztat oceniany
+
+Przygotuj wywiad dotyczący utraty masy, apetytu, połykania i dostępności posiłków. Wskaż potrzebę diagnostyki przyczyn oraz konsultacji dietetycznej.
+
 
 ### Podstawy
 
@@ -1401,6 +1437,15 @@ Nie zalecaj eliminacji wielu grup żywności bez wskazań.
 
 ## 1.11.41. Współpraca z farmaceutą
 
+### Pogłębienie kliniczne — Interakcje preparatów
+
+Interakcje farmakokinetyczne zmieniają wchłanianie, metabolizm lub eliminację substancji, a farmakodynamiczne dotyczą ich efektów biologicznych. Dziurawiec może indukować enzymy metabolizujące leki i transportery, zmniejszając skuteczność niektórych terapii. Ocena wymaga pełnej listy preparatów i wiarygodnego źródła informacji.
+
+### Warsztat oceniany
+
+Przygotuj zestawienie leków, suplementów i ziół z dawkami oraz czasem stosowania. Skieruj potencjalne interakcje do farmaceuty lub lekarza, nie zmieniając samodzielnie leczenia.
+
+
 ### Podstawy
 
 Przegląd leków obejmuje preparaty na receptę, OTC i suplementy.
@@ -1426,6 +1471,15 @@ Dlaczego nazwa handlowa bywa niewystarczająca?
 Nie odstawiaj leków samodzielnie.
 
 ## 1.11.42. Współpraca z pomocą społeczną
+
+### Pogłębienie kliniczne — Bariery społeczne w opiece
+
+Dostęp do świadczeń zależy nie tylko od ich formalnej dostępności, lecz także od transportu, kosztów pośrednich, kompetencji językowych i możliwości opieki nad osobami zależnymi. Skierowanie bez sprawdzenia wykonalności może nie przynieść efektu. Współpraca z pomocą społeczną wymaga zgody lub innej właściwej podstawy prawnej.
+
+### Warsztat oceniany
+
+Przeanalizuj przypadek osoby opuszczającej wizyty z powodu braku transportu. Ustal rzeczywistą barierę, możliwe wsparcie i sposób potwierdzenia, że skierowanie zostało zrealizowane.
+
 
 ### Podstawy
 
