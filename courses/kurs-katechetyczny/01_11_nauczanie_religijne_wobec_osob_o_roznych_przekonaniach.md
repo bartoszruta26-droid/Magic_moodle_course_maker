@@ -234,6 +234,44 @@ Projekt obejmuje cel poznawczy, dobór reprezentatywnych dokumentów, reguły di
 
 
 
+### 26. Analiza wspólnego wyznania chrzcielnego
+
+W porównaniu tradycji chrześcijańskich należy zacząć od tekstu Mt 28,19 oraz dokumentów konkretnej wspólnoty. Formuła trynitarna jest ważnym elementem rozpoznania chrztu, lecz sama obecność słów w nagraniu nie wystarcza do rozstrzygnięcia ważności konkretnej celebracji. Wątpliwości dotyczące materii, formy i intencji wymagają oceny kompetentnej władzy kościelnej. Katecheza przedstawia zasady, a nie wydaje orzeczeń o indywidualnych przypadkach.
+
+| Przedmiot analizy | Źródło | Granica wniosku |
+|---|---|---|
+| Formuła | Mt 28,19 | Nie zastępuje oceny celebracji |
+| Jedność chrzcielna | Unitatis redintegratio 22 | Nie oznacza pełnej jedności eucharystycznej |
+| Przypadek wątpliwy | KPK 869 | Wymaga ustalenia faktów |
+
+### 27. Spotkanie z przedstawicielem innej wspólnoty
+
+Zaproszony gość powinien otrzymać jasny opis celu spotkania i możliwość przedstawienia własnej tradycji bez konieczności przyjmowania tez organizatora. Pytania uczestników można wcześniej uporządkować według zagadnień: źródła, praktyka, historia i etyka. Prowadzący interweniuje, gdy pytanie zawiera nieuzasadnione oskarżenie zbiorowe. Po spotkaniu rozróżnia wypowiedź gościa od oficjalnego stanowiska instytucji, które wymaga osobnego źródła.
+
+### 28. Rozpoznawanie argumentu z autorytetu
+
+Autorytet może być właściwym źródłem wiedzy o normach własnej instytucji, ale nie rozstrzyga automatycznie każdego zagadnienia empirycznego. Dokument liturgiczny określa normy celebracji; nie jest sam przez się badaniem skuteczności klinicznej. W dyskusji należy wskazać dziedzinę kompetencji autora, rodzaj twierdzenia i właściwą metodę sprawdzenia.
+
+### 29. Uczestnictwo osób o mieszanej tożsamości rodzinnej
+
+Dziecko wychowywane w rodzinie wielowyznaniowej może znać kilka tradycji. Nie należy zmuszać go do reprezentowania całej grupy ani publicznego rozstrzygania sporów dorosłych. W zadaniu porównawczym otrzymuje te same źródła co pozostali uczestnicy. Prowadzący nie wykorzystuje informacji o rodzinie jako materiału bez zgody.
+
+**Przypadek:** Uczestnik jest proszony przez grupę o wyjaśnienie wszystkich zwyczajów religijnych swoich rodziców. Katecheta odciąża go od roli rzecznika i przedstawia źródła dostępne dla całej grupy.
+
+### 30. Ocena materiału polemicznego
+
+| Sygnał | Pytanie kontrolne |
+|---|---|
+| Cytat bez kontekstu | Czy można odnaleźć pełną wypowiedź? |
+| Przypisanie intencji | Czy autor podaje dowód? |
+| Uogólnienie | Czy twierdzenie dotyczy instytucji czy jednostki? |
+
+Materiał polemiczny może służyć analizie argumentacji, ale nie powinien być jedynym źródłem opisu innej religii. Uczestnik porównuje cytat z dokumentem pierwotnym i wskazuje pominięte warunki.
+
+### 31. Ewaluacja spotkania międzyreligijnego
+
+Po spotkaniu uczestnicy anonimowo oceniają zrozumiałość stanowisk, możliwość zadawania pytań i respektowanie granic. Nie zbiera się deklaracji nawrócenia jako wskaźnika skuteczności dydaktycznej. Wyniki służą poprawie kolejnych zajęć, a nie klasyfikowaniu uczestników według światopoglądu.
+
 ## 3. Przebieg dydaktyczny
 
 ### Warsztaty i pytania kontrolne
@@ -302,7 +340,7 @@ Projekt obejmuje cel poznawczy, dobór reprezentatywnych dokumentów, reguły di
 
 ### Stan jakości
 
-- 25 zagadnień, 12 pytań, 3 diagramy i 6 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
+- 31 zagadnień, 12 pytań, 3 diagramy i 8 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
 - Bibliografia wstępna; adresy i wydania wymagają weryfikacji.
 - Dodano trzy krótkie przypadki i konkretny materiał wideo; pełna recenzja nagrań i test Moodle pozostają otwarte.
 - Nie osiągnięto docelowej objętości 50 000 znaków; materiał pozostaje w opracowaniu.
