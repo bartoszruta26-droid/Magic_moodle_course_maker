@@ -301,4 +301,28 @@ Istotny wynik w jednej podgrupie i nieistotny w drugiej nie dowodzi różnicy ef
 Wywiady pogłębione mogą wyjaśnić bariery uczestnictwa, znaczenie objawów i przyczyny rezygnacji z programu. Analiza tematyczna wymaga jawnego opisu kodowania, doboru uczestników i refleksyjności badacza. Cytat ilustruje doświadczenie, ale nie jest miarą częstości ani dowodem przyczynowym. Wyniki jakościowe pomagają projektować interwencje i dobierać istotne klinicznie punkty końcowe.
 
 
+## 1.7.44. Ocena wiarygodności informacji społecznościowych
+
+Popularność filmu nie stanowi dowodu klinicznego. Należy ustalić autora, jego kompetencje, datę, źródło twierdzenia, finansowanie oraz zgodność cytatu z publikacją. Materiał reklamowy może pomijać niepowodzenia, szkody i alternatywy. Weryfikacja obejmuje dotarcie do badania pierwotnego, a nie tylko porównanie kilku filmów powtarzających tę samą informację.
+
+```mermaid
+flowchart TD
+ A[Twierdzenie w nagraniu] --> B[Identyfikacja źródła]
+ B --> C{Dostępna publikacja?}
+ C -->|Tak| D[Ocena projektu i wyników]
+ C -->|Nie| E[Twierdzenie niezweryfikowane]
+ D --> F[Ocena zgodności przekazu z dowodem]
+ F --> G[Wniosek z opisem niepewności]
+ E --> G
+```
+
+## 1.7.45. Etyka i integralność badań
+
+Fabrykowanie danych, fałszowanie wyników i plagiat naruszają integralność naukową. Równie ważne jest ujawnienie odstępstw od protokołu, konfliktów interesów i ograniczeń. Badania z udziałem ludzi wymagają odpowiednich zabezpieczeń, świadomej zgody i oceny etycznej zgodnie z właściwymi przepisami. Nie wolno przedstawiać nieformalnego eksperymentowania na pacjentach jako rutynowej opieki.
+
+## 1.7.46. Aktualizacja wiedzy i żywe przeglądy
+
+Żywy przegląd systematyczny wykorzystuje regularnie aktualizowaną kwerendę i z góry określone zasady włączania nowych wyników. Aktualizacja nie polega na dodawaniu każdej publikacji bez oceny jakości. Zmiana rekomendacji wymaga analizy wpływu nowych danych na bilans korzyści i szkód. Dokumentacja powinna wskazywać datę ostatniej kwerendy i wersję wniosku.
+
+
 **Status:** rozpoczęto opracowanie; materiał wymaga rozbudowy i recenzji.
