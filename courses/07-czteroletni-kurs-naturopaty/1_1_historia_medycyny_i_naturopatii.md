@@ -936,3 +936,46 @@ Poniższe odnośniki prowadzą do rzeczywistych, publicznie dostępnych materia�
 Metadane i opisy powyższych zasobów potwierdzono w kwerendzie internetowej. Nie przeprowadzono pełnego odsłuchu filmów ani oceny licencji każdego obiektu. Materiały archiwalne należy interpretować historycznie. Strategia WHO nie stanowi dowodu skuteczności poszczególnych metod.
 
 **Status:** przebieg źródłowy częściowy. Dalsza literatura recenzowana i materiały przypisane do konkretnych dyscyplin wymagają uzupełnienia.
+
+
+## Międzynarodowa bibliografia specjalistyczna — kwerenda II
+
+Odnośniki dobrano na podstawie opisów indeksowanych 1 grudnia 2026 r. Wystawy i publikacje historyczne nie stanowią dowodu skuteczności klinicznej opisywanych praktyk.
+
+| Podrozdział | Źródło i język | Zadanie |
+|---|---|---|
+| 1.1.25, 1.1.34 | [Muzeum Warszawy: Zielnik Szymona Syreńskiego, 1613](https://kolekcje.muzeumwarszawy.pl/pl/obiekty/194/) — polski | Odczytaj metadane starodruku, odróżnij rok wydania od okresu badań autora. |
+| 1.1.25 | [Zielnik Uniwersytetu Warszawskiego: Historia zielników](https://herbarium.uw.edu.pl/dla-szkol/historia-zielnikow/) — polski | Porównaj herbarze drukowane i kolekcje zasuszonych okazów; omów Falimirza, Spiczyńskiego i Marcina z Urzędowa. |
+| 1.1.29 | [广东中医药博物馆 — 医史文物](https://gdcmm.gzucm.edu.cn/js/ysww.htm) — chiński i angielski | Przeanalizuj periodyzację historii medycyny chińskiej i regionalną tradycję Lingnan. |
+| 1.1.29 | [Shanghai: History of traditional Chinese medicine on display](https://english.shanghai.gov.cn/en-Latest-WhatsNew/20251201/f5b81249fa8d4fba810d34d3576b4d31.html) — angielski | Przeanalizuj opis wystawy z 2025 r. i znaczenie pierwszego wydania Bencao Gangmu. Nie zakładaj, że wystawa nadal trwa. |
+| 1.1.29 | [China Culture: Museum of Medical History](https://en.chinaculture.org/2015-01/01/content_582908.htm) — angielski | Zidentyfikuj rodzaje zabytków farmacji i nauczania medycyny. Dane o zbiorach pochodzą z archiwalnego opisu. |
+| 1.1.29, 1.1.32 | [NLM: Traditional Chinese Medicine](https://www.nlm.nih.gov/exhibition/chinesemedicine/index.html) — angielski | Porównaj teksty klasyczne i późniejsze materiały dotyczące zdrowia publicznego. |
+| 1.1.29–1.1.30 | [Wu L, Chen W, Wang Z. Traditional Indian medicine in China](https://pubmed.ncbi.nlm.nih.gov/34111541/) — angielski | Prześledź wymianę wiedzy między Indiami i Chinami. |
+| 1.1.11, 1.1.29 | [Lo V. But is it [History of] Medicine?](https://pmc.ncbi.nlm.nih.gov/articles/PMC3304084/) — angielski | Porównaj źródła archeologiczne z późniejszą tradycją tekstów kanonicznych. |
+| 1.1.29, 1.1.42 | [Hsu E. The History of Chinese Medicine in the People's Republic of China and Its Globalization](https://doi.org/10.1215/s12280-009-9072-y) — angielski | Omów instytucjonalizację tradycyjnej medycyny chińskiej w XX wieku. |
+| 1.1.31, 1.1.35 | [Zootherapy in Asia through the Lens of Museums of Traditional Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC12466302/) — angielski | Krytycznie porównaj reprezentacje muzealne praktyk wykorzystujących surowce zwierzęce oraz ich kontekst kulturowy i ekologiczny. |
+
+### Publikacje recenzowane — zapis bibliograficzny
+
+1. Wu L, Chen W, Wang Z. Traditional Indian medicine in China: The status quo of recognition, development and research. J Ethnopharmacol. 2021;114317. doi:10.1016/j.jep.2021.114317.
+2. Lo V. But is it [History of] Medicine? Twenty Years in the History of the Healing Arts of China. Soc Hist Med. 2009;22(2):283–303.
+3. Hsu E. The History of Chinese Medicine in the People's Republic of China and Its Globalization. East Asian Sci Technol Soc. 2008;2:465–484. doi:10.1215/s12280-009-9072-y.
+
+### Materiały audiowizualne
+
+- [Wellcome Library / WellcomeFilm — YouTube](https://www.youtube.com/channel/UCaDJONKhVydHbOii9faPNMA). Archiwalny katalog filmów, między innymi Typical gaits and foot exercises (1931), Development of locomotion (1950), The discovery of penicillin (1964), Structure of haemoglobin (1980). Zadanie: porównaj język i metody z aktualnym podręcznikiem. Historycznych filmów zabiegowych nie należy wykorzystywać jako współczesnych instrukcji.
+- [Historias de la Historia — The HISTORY of MEDICINE](https://www.youtube.com/watch?v=Ta4XIP7n5lA), publikacja 14.09.2026. Materiał popularnonaukowy, nie recenzowany podręcznik. Według opisu filmu obejmuje dawne tradycje, anatomię, znieczulenie, epidemiologię i etykę. Przed zajęciami należy sprawdzić język ścieżki audio, napisy oraz zgodność konkretnych wypowiedzi z literaturą.
+
+### Karta krytycznej oceny źródła
+
+| Pole | Informacja do uzupełnienia przez ucznia |
+|---|---|
+| Autor, instytucja, rok | Dane bibliograficzne |
+| Typ materiału | Źródło pierwotne, artykuł, wystawa, film |
+| Teza | Jedno konkretne twierdzenie |
+| Podstawa | Dokument, obserwacja, badanie lub interpretacja |
+| Ograniczenia | Kontekst historyczny, błędy pomiaru, niepewność |
+| Znaczenie współczesne | Wiedza historyczna, hipoteza lub potwierdzony wynik kliniczny |
+| Prawa wykorzystania | Do indywidualnej oceny przed kopiowaniem lub osadzaniem |
+
+Status kwerendy: metadane nowych zasobów potwierdzone; filmy nieobejrzane w całości. Osobna kwerenda rosyjskojęzyczna i w pozostałych serwisach społecznościowych oraz końcowa kontrola rozdziału pozostają do wykonania.
