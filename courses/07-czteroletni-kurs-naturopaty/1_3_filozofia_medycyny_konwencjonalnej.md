@@ -1316,3 +1316,47 @@ Korzystając z NCCIH, opracuj kartę identyfikacji preparatu obejmującą skład
 | NCCIH | 1.3.27–1.3.28 | Informacja instytucjonalna o bezpieczeństwie |
 
 Włączenie publikacji do PubMed nie stanowi gwarancji poprawności jej wniosków. Należy odróżniać artykuł redakcyjny, przegląd, badanie empiryczne i materiał informacyjny. W niniejszej kwerendzie nie kopiowano pełnych tekstów ani ilustracji; status licencji pozostaje do sprawdzenia.
+
+
+## Bibliografia rozszerzona — kwerenda IV: rosyjskie piśmiennictwo i dydaktyka medyczna
+
+Data wyszukiwania: 1 grudnia 2026 r. Odsyłacze odnaleziono w publicznych wynikach wyszukiwania. Materiały służą analizie porównawczej, nie zastępują polskich przepisów ani aktualnych zaleceń właściwych dla konkretnego pacjenta.
+
+| Materiał | Zastosowanie |
+|---|---|
+| Uniwersytet Sieczenowa — [Доказательная медицина: принципы и методология](https://www.sechenov.ru/upload/iblock/187/79ykd1h7kewbqgj6btjnic8t89l5esnb/90.6-EOR-Dokazatelnaya-meditsina-printsipy-i-metodologiya.pdf), program zatwierdzony 12 maja 2025 r. | Porównanie programu metodologii EBM, 1.3.17–20 |
+| Uniwersytet Sieczenowa — [Projekt medycyny opartej na dowodach](https://www.sechenov.ru/univers/structure/institute/fppov/podrazdeleniya-fppov/kafedry-fppov/kafedra-terapii/studentam-proekt-dokazatelnaya-meditsina/) | Krytyczne myślenie i etyka badań |
+| Uniwersytet Sieczenowa — [Kurs analizy danych i zaleceń klinicznych](https://www.sechenov.ru/education/syse-nauka-v-proektakh/kurs-dpo-dokazatelnaya-meditsina-sistematicheskiy-analiz-dannykh-klinicheskie-rekomendatsii-praktika/) | Metaanaliza i decyzje kliniczne; dostęp do wykładów może wymagać rejestracji |
+| Uniwersytet Sieczenowa — [Program dydaktyczny epidemiologii](https://www.sechenov.ru/education/facultie/mpf/kafedry/kafedra-epidemiologii-i-dokazatelnoy-meditsiny-mediko-profilakticheskogo-fakulteta/uchprocess/) | Profilaktyka, epidemiologia i testy przesiewowe, 1.3.12, 14, 31 |
+| Ministerstwo Zdrowia FR — [Przykład dokumentu zaleceń klinicznych 269_2](https://cr.minzdrav.gov.ru/view-cr/269_2) | Analiza klasyfikacji siły zaleceń i aktualizacji dokumentów |
+| Ministerstwo Zdrowia FR — [Dokument 715_2](https://cr.minzdrav.gov.ru/view-cr/715_2/) | Rozróżnienie podstaw prawnych i metodologii klinicznej |
+| CyberLeninka — [Клинический психолог в системе комплексной реабилитации](https://cyberleninka.ru/article/n/klinicheskiy-psiholog-v-sisteme-kompleksnoy-reabilitatsii.pdf) | Rola psychologa klinicznego w rehabilitacji, 1.3.8, 24, 46 |
+| CyberLeninka — [Биопсихосоциальная методика оказания помощи пациентам с нарушениями мозгового кровообращения](https://cyberleninka.ru/article/n/biopsihosotsialnaya-metodika-okazaniya-pomoschi-patsientam-s-narusheniyami-mozgovogo-krovoobrascheniya) | Model biopsychospołeczny w rehabilitacji neurologicznej |
+| CyberLeninka — [Применение категорий Международной классификации функционирования при организации медицинской реабилитации больных, перенесших COVID-19](https://cyberleninka.ru/article/n/primenenie-kategoriy-mezhdunarodnoy-klassifikatsii-funktsionirovaniya-pri-organizatsii-meditsinskoy-reabilitatsii-bolnyh-1) | Przykład stosowania ICF w rehabilitacji, 1.3.9, 15, 45 |
+
+### Seminarium K — porównawcza metodologia zaleceń klinicznych
+
+Porównaj dokument rosyjskiego ministerstwa z podręcznikiem Cochrane oraz materiałami GRADE. Rozdziel ocenę pewności dowodów od siły rekomendacji. Nie utożsamiaj oznaczeń literowych stosowanych w jednym systemie z kategoriami innego systemu bez analizy definicji. Ustal datę aktualizacji, populację docelową, sposób rozpatrywania szkód i konfliktów interesów. Następnie określ, które elementy mają znaczenie naukowe niezależnie od kraju, a które wynikają z miejscowego prawa i organizacji ochrony zdrowia.
+
+### Seminarium L — zastosowanie ICF w rehabilitacji
+
+Na podstawie rosyjskojęzycznych opracowań przygotuj fikcyjny profil osoby z ograniczeniami po hospitalizacji. Oddziel funkcje i struktury ciała od aktywności, uczestnictwa oraz czynników środowiskowych. Zaproponuj mierzalne cele powiązane z codziennym życiem. Samo wykorzystanie ICF do opisu potrzeb nie dowodzi skuteczności wybranej interwencji. Ocena skuteczności wymaga odpowiednich danych porównawczych.
+
+### Seminarium M — terminologia rosyjsko-polska
+
+| Rosyjski | Polski |
+|---|---|
+| Доказательная медицина | Medycyna oparta na dowodach |
+| Клинические рекомендации | Zalecenia kliniczne |
+| Систематический обзор | Przegląd systematyczny |
+| Метаанализ | Metaanaliza |
+| Медицинская реабилитация | Rehabilitacja medyczna |
+| Биопсихосоциальная модель | Model biopsychospołeczny |
+| Международная классификация функционирования | Międzynarodowa Klasyfikacja Funkcjonowania, Niepełnosprawności i Zdrowia |
+| Профилактика | Profilaktyka |
+| Уровень убедительности рекомендаций | Poziom siły zaleceń |
+| Безопасность пациента | Bezpieczeństwo pacjenta |
+
+Zadanie: sporządź polskie streszczenie wybranego materiału, zachowując oryginalny tytuł, wskazując rodzaj dokumentu i oddzielając dane od interpretacji autora. Tłumaczenie automatyczne wymaga kontroli terminologii medycznej. Katalog programu studiów nie potwierdza uzyskania kwalifikacji przez uczestnika niniejszego kursu.
+
+**Ograniczenia kwerendy:** sprawdzono obecność materiałów w wynikach wyszukiwania i ich widoczne opisy; nie ukończono recenzji pełnych tekstów, metadanych wszystkich artykułów ani licencji. Nie kopiowano grafik ani tabel z publikacji. Strony kursów mogą zawierać materiały dostępne jedynie po zalogowaniu.
