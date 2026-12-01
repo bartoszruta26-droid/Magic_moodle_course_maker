@@ -283,7 +283,7 @@ Kan. 833–839 przedstawiają podziw jako możliwe źródło inspiracji i wspó�
 
 Wychowanie do współradości wymaga przejrzystych kryteriów oceny. Jeżeli wychowawca nagradza wyłącznie osoby o największych zasobach lub możliwościach, może wzmacniać rywalizację zamiast współpracy. Należy odróżniać osiągnięty rezultat od postępu, wysiłku i wkładu w dobro grupy. Nadzieja pozwala dostrzec własną drogę rozwoju, a sprawiedliwość chroni przed przywłaszczaniem cudzych zasług.
 
-## 35. Siedem pytań rozeznawania według kan. 850
+## 35. Pytania rozeznawania według kan. 850
 
 Poniższy arkusz stanowi dydaktyczną parafrazę kan. 850–853. Uczestnik pracuje na opisie fikcyjnej sytuacji, nie na publicznym osądzaniu sumienia innych osób.
 
@@ -486,6 +486,74 @@ Kan. 85–86 wskazują orientacyjne etapy i rytm formacji. Wychowawca dostosowuj
 Codzienna praktyka, cotygodniowe studium, comiesięczne skupienie i coroczne podsumowanie tworzą proponowany rytm. Nie stosuje się rankingu świętości ani obowiązku dokumentowania prywatnych modlitw.
 
 
+### 44.11. Trzy obrządki jako komplementarne wymiary wychowania
+
+![Trzy wymiary formacji: kontemplacja, misja i studium](assets/01_02_trzy_obrzadki.svg)
+
+*Rycina 2. Integracja trzech obrządków według Księgi IVa, kan. 18–29.*
+
+Księga IVa przedstawia trzy obrządki domowe, które umożliwiają rozważanie różnych aspektów życia religijnego. Ich komplementarność oznacza, że kontemplacja potrzebuje odpowiedzialnego działania, działanie potrzebuje rozeznania, a studium potrzebuje odniesienia do rzeczywistych potrzeb człowieka. Nie należy przypisywać uczestników na stałe do jednego typu duchowości. Wychowanie ma rozwijać wszystkie trzy wymiary, z uwzględnieniem wieku, zdolności i dobrowolności praktyk.
+
+| Obrządek | Fundament biblijny | Dominujący wymiar | Efekt dydaktyczny |
+|---|---|---|---|
+| Marii Magdaleny | J 20,11–18 | Kontemplacja, miłosierdzie, świadectwo | Uważne słuchanie i troska |
+| Pawłowy | 1 Kor 12–13 | Misja, charyzmaty, służba | Współpraca dla dobra wspólnego |
+| Tomaszowy | J 20,24–29 | Prawda, rozum, studium | Uzasadnianie i sprawdzanie twierdzeń |
+
+### 44.12. Obrządek Marii Magdaleny — wychowanie do obecności
+
+Kan. 18–21 Księgi IVa oraz kan. 119–122 ukazują kontemplacyjny i miłosierny wymiar formacji. W J 20,11–18 Maria Magdalena przechodzi od doświadczenia straty do rozpoznania Zmartwychwstałego i przekazania świadectwa. Katecheta powinien odczytać narrację w jej kontekście paschalnym, a nie traktować jej jako obietnicy natychmiastowego ustąpienia każdego cierpienia. Wychowanie do obecności oznacza zdolność pozostawania przy człowieku potrzebującym wsparcia, również wtedy, gdy rozwiązanie jego problemu nie jest dostępne.
+
+Praktyka kontemplacyjna może obejmować spokojną lekturę fragmentu Ewangelii, chwilę ciszy i dobrowolną rozmowę. Uczestnik odróżnia obserwację tekstu od własnego skojarzenia. Wychowawca nie narzuca interpretacji osobistych emocji jako znaków nadprzyrodzonych. Miłosierdzie realizuje się przez rzeczywistą pomoc, nie przez samą deklarację współczucia. W rodzinie oznacza to dostrzeganie potrzeb osoby chorej, samotnej lub przeciążonej obowiązkami oraz uzgadnianie form wsparcia.
+
+Pobożność i cierpliwość wspierają regularność troski, sprawiedliwość pozwala rozpoznać należne dobro, a nadzieja chroni przed utożsamianiem trudnej sytuacji z ostateczną klęską. W warsztacie uczestnicy przygotowują listę możliwych działań pomocowych i wybierają jedno, które odpowiada rzeczywistej potrzebie odbiorcy. Nie publikują jego wizerunku ani historii bez zgody.
+
+### 44.13. Obrządek Pawłowy — wychowanie do służby i współpracy
+
+Kan. 22–25 oraz 123–126 Księgi IVa wskazują wymiar misyjny i charyzmatyczny. W 1 Kor 12 obraz jednego ciała i wielu członków służy wyjaśnieniu różnorodności darów. Paweł podkreśla współzależność członków wspólnoty, a rozdział 13 ustanawia miłość jako zasadnicze kryterium ich używania. Wychowanie misyjne nie polega na zdobywaniu przewagi nad innymi ludźmi, lecz na odpowiedzialnym świadectwie, szacunku i służbie.
+
+Projekt grupowy powinien rozpoczynać się od rozpoznania potrzeby, a nie od przydzielenia uczestnikom rzekomych charyzmatów. Jedna osoba może przygotować materiały, druga organizować czas, trzecia zadbać o dostępność, czwarta sprawdzić rezultaty. Podział zadań uwzględnia kompetencje, zgodę i bezpieczeństwo. Charyzmatów nie ocenia się za pomocą punktacji ani konkursu. Męstwo wspiera podejmowanie odpowiedzialności, umiarkowanie chroni przed przeciążeniem, skrupulatność zapewnia rzetelność rozliczeń, a roztropność pozwala przewidzieć skutki działania.
+
+Przykładowy projekt: grupa przygotowuje zbiórkę potrzebnych artykułów po uzgodnieniu potrzeb z organizacją pomocową. Ustala zasady przyjmowania rzeczy, odpowiedzialność za przechowywanie, transport i sprawozdanie. Nie wykorzystuje wizerunku osób potrzebujących jako środka wywierania presji. Po zakończeniu ocenia rzeczywiste efekty, a nie liczbę deklaracji religijnych. Takie podejście odpowiada zasadom solidarności i pomocniczości: wspieranie osoby ma wzmacniać jej podmiotowość, nie uzależniać jej od darczyńcy.
+
+### 44.14. Obrządek Tomaszowy — wychowanie do prawdy i rozeznania
+
+Kan. 26–29 Księgi IVa wskazują wymiar intelektualny i prawdomówny. J 20,24–29 przedstawia Tomasza w kontekście świadectwa o Zmartwychwstaniu. Pytanie o podstawy przekonania może być okazją do pogłębienia rozumienia, nie powinno być automatycznie traktowane jako wada moralna. Encyklika Fides et ratio Jana Pawła II rozwija relację wiary i rozumu, wskazując na znaczenie poszukiwania prawdy.
+
+W praktyce katechetycznej uczestnik rozróżnia tekst źródłowy, jego interpretację, twierdzenie empiryczne oraz ocenę moralną. Przy analizie normy ustala jej autora, adresata, zakres i aktualność. Przy analizie świadectwa ustala, co świadek rzeczywiście zaobserwował, a co jest jego wnioskiem. Prawdomówność obejmuje gotowość do sprostowania błędu także przez prowadzącego. Skrupulatność nie oznacza niekończącego się sprawdzania każdej drobnej kwestii: zakres weryfikacji powinien być proporcjonalny do ryzyka pomyłki.
+
+| Rodzaj wypowiedzi | Metoda analizy |
+|---|---|
+| Cytat biblijny | Kontekst literacki i historyczny |
+| Norma kanoniczna | Aktualny tekst, zakres i adresat |
+| Interpretacja teologiczna | Argumentacja i zgodność ze źródłami |
+| Twierdzenie medyczne | Dowody naukowe i kompetencje kliniczne |
+| Świadectwo osobiste | Szacunek dla osoby i rozróżnienie faktu od wniosku |
+
+### 44.15. Zintegrowany warsztat trzech obrządków
+
+Temat: odpowiedzialna pomoc osobie potrzebującej. Czas: 120 minut. Cele: rozpoznanie potrzeb, opracowanie bezpiecznego planu i uzasadnienie jego zgodności z siedmioma cnotami. Materiał: fikcyjny opis sytuacji rodziny, fragmenty J 20 i 1 Kor 12–13, arkusz rozeznania, macierz siedmiu cnót.
+
+| Czas | Działanie | Wymiar |
+|---|---|---|
+| 15 min | Lektura i spokojna refleksja | Marii Magdaleny |
+| 20 min | Rozpoznanie potrzeb i granic pomocy | Marii Magdaleny |
+| 25 min | Projekt działań i podział odpowiedzialności | Pawłowy |
+| 25 min | Weryfikacja faktów, środków i ryzyka | Tomaszowy |
+| 20 min | Korekta projektu według siedmiu cnót | Integracja |
+| 15 min | Prezentacja i informacja zwrotna | Integracja |
+
+Ocena obejmuje adekwatność rozpoznania potrzeb, wykonalność projektu, rzetelność źródeł, ochronę godności oraz zdolność przyjęcia informacji zwrotnej. Nie obejmuje oceny intensywności wiary ani deklarowanego doświadczenia duchowego. W przypadku zajęć z dziećmi projekt pozostaje pod opieką odpowiedzialnego dorosłego. Uczestnicy nie kontaktują się samodzielnie z nieznanymi osobami w celu realizacji zadania.
+
+### 44.16. Rytm formacji i transfer do codzienności
+
+Wychowanie wymaga powtarzalności, ale powtarzalność nie powinna prowadzić do mechanicznego wykonywania gestów bez rozumienia. Codzienna praktyka może obejmować jeden niewielki uczynek, cotygodniowe spotkanie — analizę jego znaczenia, a okresowe podsumowanie — zmianę planu na podstawie doświadczenia. W przypadku choroby, opieki nad bliskim lub przeciążenia obowiązkami rytm należy dostosować do możliwości. Formacja nie jest konkursem wytrzymałości.
+
+Wychowawca stosuje trzy pytania: co uczestnik rozumie, co potrafi wykonać i jakie skutki działania umie rozpoznać. Wartość osoby pozostaje niezależna od wyniku. W ten sposób kontemplacja, służba i studium tworzą powtarzalny cykl rozwoju.
+
+Źródła: Księga IVa, kan. 18–29, 119–126; J 20,11–29; 1 Kor 12–13; Jan Paweł II, [Fides et ratio](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
+
+
 ## 45. Studium przypadku: tradycja a dobro osoby
 
 Rodzina pielęgnuje zwyczaj wspólnej modlitwy i pracy w ogrodzie. Jeden z domowników z powodu choroby potrzebuje zmiany rytmu zajęć. Grupa rozpoznaje wartość tradycji, stan zdrowia, dostępne formy uczestnictwa oraz potrzebę odpoczynku. Pobożność nie wymaga ignorowania ograniczeń zdrowotnych. Roztropność pozwala dostosować praktykę, sprawiedliwość rozdzielić obowiązki, a miłość zachować więź bez przymusu.
@@ -503,4 +571,4 @@ Uczestnik powołuje się na przepis religijny, aby uzasadnić decyzję dotycząc
 - Jan Paweł II, Laborem exercens, 6 i 19.
 - Mt 22,34–40; 1 Kor 12–14.
 
-Rozwinięto relacje prawa, godności, Rodu, pracy, darów i charyzmatów z siedmioma cnotami. Rozwinięto również pełną macierz kan. 82, siedem znaków i metodykę według wieku. Pozostaje pogłębienie trzech obrządków, egzegezy, weryfikacja odsyłaczy oraz multimedia.
+Rozwinięto relacje prawa, godności, Rodu, pracy, darów i charyzmatów z siedmioma cnotami. Rozwinięto również pełną macierz kan. 82, siedem znaków i metodykę według wieku. Rozwinięto trzy obrządki i warsztat integracyjny. Pozostaje pogłębienie egzegezy, weryfikacja odsyłaczy oraz multimedia.
