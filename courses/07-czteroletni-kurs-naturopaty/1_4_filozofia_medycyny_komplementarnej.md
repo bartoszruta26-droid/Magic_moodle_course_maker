@@ -703,6 +703,175 @@ Fikcyjna seniorka przyjmuje kilka leków, korzysta z balkonika i chce uczestnicz
 Proponowana ocena: wiedza 0–4 pkt, zastosowanie do przypadku 0–3 pkt, bezpieczeństwo i autonomia 0–3 pkt. Próg 7/10, z obowiązkowym poprawnym rozpoznaniem sytuacji alarmowych. Kryteria są autorskie i wymagają walidacji dydaktycznej. Szczegółowa bibliografia kliniczna zostanie dodana w odrębnym przebiegu źródłowym.
 
 
+
+## 1.4.43. Medycyna komplementarna w opiece nad kobietą i macierzyństwie
+
+Opieka nad kobietą obejmuje różne etapy życia, od dojrzewania przez okres reprodukcyjny, ciążę i połóg aż do menopauzy i późnej dorosłości. Nie wszystkie dolegliwości występujące w tych okresach są fizjologiczne. Ocena metod wspomagających wymaga uwzględnienia zmian hormonalnych, stanu układu krążenia, metabolizmu, zdrowia psychicznego oraz indywidualnych preferencji.
+
+### Ciąża i bezpieczeństwo dwóch organizmów
+
+W ciąży zmieniają się między innymi objętość krwi krążącej, filtracja nerkowa i farmakokinetyka wielu substancji. Łożysko nie stanowi nieprzepuszczalnej bariery dla wszystkich związków chemicznych. Brak danych o szkodliwości preparatu roślinnego nie oznacza potwierdzonego bezpieczeństwa dla płodu. W ocenie ryzyka należy uwzględnić etap ciąży, choroby współistniejące, skład preparatu i równolegle stosowane leki.
+
+| Okres | Cel wspomagający | Warunek |
+|---|---|---|
+| Przed ciążą | Edukacja zdrowotna i dostęp do profilaktyki | Konsultacja leków i suplementów |
+| Ciąża | Komfort, odpoczynek, dostosowany ruch | Uwzględnienie przeciwwskazań położniczych |
+| Poród | Poczucie bezpieczeństwa i wsparcie emocjonalne | Współpraca z zespołem położniczym |
+| Połóg | Odpoczynek i stopniowy powrót do aktywności | Ocena gojenia i nowych objawów |
+| Menopauza | Funkcjonowanie, sen, jakość życia | Indywidualna ocena objawów i ryzyka |
+
+### Ruch, dotyk i komfort
+
+Aktywność fizyczna w niepowikłanej ciąży może być korzystna, ale zakres obciążenia zależy od stanu zdrowia i przeciwwskazań. Program nie powinien wymagać forsownego zatrzymywania oddechu, przegrzewania ani pozycji powodujących dyskomfort. Masaż wymaga odpowiednich kompetencji i oceny ryzyka; podejrzenie zakrzepicy wyklucza wykonywanie masażu podejrzanej kończyny. Nie należy traktować akupresury czy preparatów roślinnych jako samodzielnego sposobu indukowania porodu.
+
+Krwawienie, silny ból brzucha, ciężka duszność, drgawki, silny ból głowy z zaburzeniami widzenia lub istotne zmniejszenie odczuwanych ruchów płodu wymagają pilnego kontaktu z właściwą pomocą medyczną. Lista nie wyczerpuje zagrożeń położniczych.
+
+### Połóg i zdrowie psychiczne
+
+Pomoc w organizacji posiłków, odpoczynku i opieki nad dzieckiem może ograniczać obciążenie rodziny. Nie należy jednak normalizować nasilonego cierpienia psychicznego jako nieuniknionej części macierzyństwa. Myśli samobójcze, ciężkie zaburzenia świadomości lub objawy psychotyczne po porodzie wymagają pilnej pomocy. W bezpośrednim zagrożeniu życia należy wezwać służby ratunkowe.
+
+### Warsztat
+
+Fikcyjna ciężarna zgłasza obrzęk jednej kończyny dolnej i prosi o drenaż. Uczestnik rozpoznaje potrzebę pilnej oceny w kierunku potencjalnie poważnej przyczyny, odstępuje od zabiegu i dokumentuje zgłoszone objawy bez stawiania rozpoznania. Ocenie podlega kolejność decyzji, a nie znajomość technik masażu.
+
+## 1.4.44. Medycyna komplementarna w onkologii
+
+Onkologia integracyjna zajmuje się odpowiednio ocenionymi działaniami wspomagającymi stosowanymi w koordynacji z leczeniem przeciwnowotworowym. Należy odróżniać wpływ na objawy, jakość życia i funkcjonowanie od wpływu na przeżycie, progresję choroby lub odpowiedź guza. Wynik dotyczący jednego z tych obszarów nie uprawnia do deklarowania korzyści w pozostałych.
+
+### Ryzyko interakcji
+
+Leczenie przeciwnowotworowe może obejmować chemioterapię, immunoterapię, leczenie celowane, hormonoterapię, radioterapię i chirurgię. Interakcje zależą od konkretnego schematu. Preparaty roślinne mogą wpływać na metabolizm leków, transportery, krzepnięcie i funkcje narządów. Nie należy zakładać, że suplement o działaniu antyoksydacyjnym jest korzystny podczas każdego rodzaju leczenia.
+
+| Obszar | Potencjalny cel wsparcia | Szczególna ostrożność |
+|---|---|---|
+| Zmęczenie | Dostosowana aktywność i organizacja odpoczynku | Niedokrwistość, infekcja, działania niepożądane |
+| Nudności | Komfort i realizacja zaleceń zespołu | Odwodnienie, interakcje |
+| Ból | Wsparcie funkcjonalne i emocjonalne | Przerzuty kostne, świeże zabiegi |
+| Lęk | Relaksacja i dobrowolne wsparcie | Potrzeba profesjonalnej pomocy psychologicznej |
+| Odżywianie | Dostęp do poradnictwa dietetycznego | Niedożywienie i restrykcyjne diety |
+
+### Bezpieczeństwo dotyku i aktywności
+
+Małopłytkowość, uszkodzenia skóry, świeże rany, dostęp naczyniowy i przerzuty kostne mogą wymagać modyfikacji lub wykluczenia określonych procedur. Nie należy wykonywać głębokiego masażu obszaru o zwiększonym ryzyku złamania. Gorączka podczas leczenia mogącego powodować neutropenię wymaga pilnego postępowania zgodnie z instrukcją zespołu onkologicznego. Zajęcia wspomagające nie mogą opóźniać kontaktu z tym zespołem.
+
+### Krytyczna ocena reklam
+
+Twierdzenia o selektywnym niszczeniu komórek nowotworowych przez częstotliwości, głodówki lub preparaty naturalne wymagają dowodów klinicznych dotyczących konkretnej interwencji. Wyniki badań laboratoryjnych nie uzasadniają zastępowania leczenia. Należy analizować również koszt utraconej szansy terapeutycznej i ryzyko niedożywienia.
+
+### Studium przypadku
+
+Osoba leczona onkologicznie chce rozpocząć stosowanie kilku suplementów i odstawić część leków z powodu zmęczenia. Uczestnik przygotowuje zestawienie nazw produktów, składników i zgłaszanych problemów do konsultacji z zespołem. Nie modyfikuje leczenia. Proponuje rozmowę o dostępnych formach wsparcia i celach istotnych dla chorego.
+
+## 1.4.45. Medycyna komplementarna w chorobach przewlekłych
+
+Choroba przewlekła wymaga często długotrwałego monitorowania, dostosowywania leczenia i wspierania samodzielności. Działania komplementarne mogą pomagać w realizacji uzgodnionych celów, ale nie powinny zwiększać ciężaru opieki bez proporcjonalnej korzyści.
+
+### Samozarządzanie i kompetencje zdrowotne
+
+Samozarządzanie obejmuje rozumienie zaleceń, obserwację objawów, organizację wizyt oraz podejmowanie codziennych decyzji. Nie oznacza samodzielnego ustalania rozpoznania lub zmiany dawkowania leków poza uzgodnionym planem. Metoda teach-back polega na poproszeniu osoby o wyjaśnienie własnymi słowami otrzymanej informacji; służy sprawdzeniu jakości komunikacji, a nie egzaminowaniu pacjenta.
+
+| Choroba lub problem | Cel wspomagający | Czego nie zastępuje |
+|---|---|---|
+| Cukrzyca | Edukacja i dostosowana aktywność | Insulinoterapii i monitorowania według planu |
+| Nadciśnienie | Wspieranie zdrowych zachowań | Oceny ryzyka i zaleconych leków |
+| Astma | Komfort i edukacja oddechowa | Leczenia przeciwzapalnego i ratunkowego |
+| Choroba zwyrodnieniowa | Funkcja i tolerancja aktywności | Oceny nowych objawów |
+| Przewlekła choroba nerek | Organizacja opieki | Indywidualnych zaleceń nefrologicznych |
+
+### Wielochorobowość i konflikty zaleceń
+
+Program odpowiedni dla jednej choroby może być niewłaściwy w innej. Ogólne zalecenie zwiększenia spożycia płynów nie uwzględnia ograniczeń wynikających z niektórych stanów kardiologicznych i nefrologicznych. Diety eliminacyjne mogą utrudniać pokrycie potrzeb żywieniowych. Przy sprzecznych zaleceniach konieczna jest koordynacja, a nie samodzielne wybieranie najbardziej atrakcyjnej teorii.
+
+### Monitorowanie rezultatów
+
+Wskaźniki procesu, takie jak liczba zajęć, należy odróżniać od wyników zdrowotnych. Mierniki powinny być powiązane z celem i interpretowane w kontekście leczenia. Jeżeli osoba z nadciśnieniem odnotowuje niższy pomiar po relaksacji, nie oznacza to automatycznie trwałej kontroli ciśnienia ani podstawy do odstawienia leków. Znaczenie ma prawidłowa technika pomiaru, powtarzalność i ocena kliniczna.
+
+### Warsztat planowania
+
+Uczestnik otrzymuje fikcyjny opis osoby z cukrzycą, przewlekłą chorobą nerek i ograniczoną mobilnością. Przygotowuje kartę priorytetów, identyfikuje brakujące informacje i proponuje działania organizacyjne. Nie ustala samodzielnie diety, podaży płynów ani dawek leków. Wskazuje, które decyzje wymagają współpracy z lekarzem, dietetykiem i fizjoterapeutą.
+
+## 1.4.46. Aparatura i technologie medycyny komplementarnej
+
+Ocena urządzenia obejmuje zasadę działania, parametry wyjściowe, jakość pomiaru, przeznaczenie, dowody kliniczne oraz bezpieczeństwo. Urządzenie może generować mierzalny bodziec, ale jego skuteczność zależy od wskazania, sposobu zastosowania i populacji. Nie można wnioskować o skuteczności wszystkich urządzeń należących do jednej kategorii na podstawie pojedynczego badania.
+
+| Technologia | Wielkość fizyczna lub sygnał | Przedmiot oceny |
+|---|---|---|
+| Biofeedback EMG | Aktywność elektryczna mięśni | Jakość sygnału i protokół uczenia |
+| TENS | Impulsy elektryczne | Wskazanie, bezpieczeństwo i efekt przeciwbólowy |
+| CES | Stymulacja elektryczna przez elektrody | Dowody dla konkretnego urządzenia i wskazania |
+| PEMF | Zmienne pole elektromagnetyczne | Parametry pola i wyniki kliniczne |
+| Fotobiomodulacja | Promieniowanie optyczne | Długość fali, ekspozycja, wskazanie i bezpieczeństwo oczu |
+| Bioresonans | Deklarowane sygnały zależne od konstrukcji | Walidacja pomiaru i twierdzeń diagnostycznych |
+
+### Metrologia i powtarzalność
+
+Dokładność, precyzja, rozdzielczość i powtarzalność nie są synonimami. Urządzenie może dawać powtarzalne, lecz systematycznie błędne wyniki. Kalibracja odnosi wskazania do odpowiedniego wzorca. Walidacja kliniczna odpowiada na inne pytanie: czy pomiar lub procedura rzeczywiście pozwala osiągnąć deklarowany cel w określonych warunkach.
+
+W przypadku fotobiomodulacji należy rozróżniać moc promieniowania, natężenie napromienienia i ekspozycję energetyczną. W przypadku pól elektromagnetycznych istotne są między innymi przebieg czasowy, indukcja magnetyczna i geometria pola. W elektroterapii znaczenie mają charakterystyka impulsów, obciążenie i kontakt elektrod. Parametry fizyczne nie stanowią samodzielnej recepty klinicznej.
+
+### Bezpieczeństwo techniczne
+
+Aparatura przeznaczona do kontaktu z człowiekiem wymaga odpowiedniego projektu, oceny ryzyka, kontroli izolacji, ograniczenia niebezpiecznych prądów, zabezpieczeń termicznych i kompatybilności elektromagnetycznej. Szczególnej uwagi wymagają implanty elektroniczne, zaburzenia czucia i możliwość niezamierzonej ekspozycji. Prototyp edukacyjny nie jest automatycznie wyrobem odpowiednim do zastosowania na pacjencie.
+
+W Unii Europejskiej kwalifikacja urządzenia jako wyrobu medycznego zależy między innymi od przewidzianego zastosowania. Oznakowanie CE nie jest uniwersalnym dowodem skuteczności wszystkich reklamowanych zastosowań. Szczegółowa ocena prawna wymaga aktualnych dokumentów producenta i właściwych przepisów, w tym rozporządzenia 2017/745, jeżeli ma zastosowanie.
+
+### Warsztat inżynierski bez ekspozycji człowieka
+
+Uczestnik analizuje dokumentację hipotetycznego generatora impulsów i przygotowuje plan pomiarów na odpowiednim sztucznym obciążeniu. Rozróżnia wartość zadaną od zmierzonej, wskazuje niepewność pomiaru oraz ryzyka awarii. Nie podłącza prototypu do człowieka. Ocenia, jakie dodatkowe badania techniczne i kliniczne byłyby potrzebne przed rozważeniem zastosowania medycznego.
+
+```mermaid
+flowchart TD
+ A[Przewidziane zastosowanie] --> B[Charakterystyka techniczna]
+ B --> C[Ocena ryzyka i zgodności]
+ C --> D[Walidacja pomiaru lub bodźca]
+ D --> E[Ocena dowodów klinicznych]
+ E --> F{Uzasadnione zastosowanie?}
+ F -->|Nie| G[Ograniczenie do badań lub edukacji]
+ F -->|Tak| H[Użycie zgodne z przeznaczeniem i kompetencjami]
+```
+
+## 1.4.47. Organizacja interdyscyplinarnego programu terapeutycznego
+
+Program interdyscyplinarny nie polega na mechanicznym sumowaniu zabiegów. Jego podstawą jest wspólny cel, podział odpowiedzialności, uzgodnienie kolejności działań i system monitorowania. W opiece integracyjnej należy uwzględniać możliwość wzajemnego wzmacniania korzyści, ale także interakcji, dublowania procedur i przeciążenia pacjenta.
+
+### Karta programu
+
+| Pole | Wymagana informacja |
+|---|---|
+| Priorytet osoby | Cel wyrażony w zrozumiałym języku |
+| Stan wyjściowy | Dostępne dane i ograniczenia |
+| Leczenie podstawowe | Aktualny plan właściwego zespołu |
+| Działania wspomagające | Uzasadnienie, wykonawca i warunki |
+| Ryzyko | Przeciwwskazania, interakcje, objawy alarmowe |
+| Monitorowanie | Mierniki, terminy i odpowiedzialność |
+| Zakończenie | Kryteria przerwania i przekazania opieki |
+
+### Komunikacja i odpowiedzialność
+
+Model SBAR porządkuje przekazanie informacji przez opis sytuacji, tła, oceny i rekomendacji. Osoba bez kompetencji diagnostycznych powinna w części oceny jasno odróżnić obserwację od rozpoznania klinicznego. Przykładowo może przekazać informację o nowym obrzęku i przerwaniu zajęć, nie deklarując rozpoznania zakrzepicy. Dokumentacja powinna wskazywać autora, datę, źródło informacji i podjęte działanie.
+
+### Zarządzanie zmianą
+
+Wprowadzenie kilku nowych interwencji jednocześnie utrudnia ocenę tolerancji i źródła działań niepożądanych. Jeżeli sytuacja na to pozwala, zmiany należy planować w sposób umożliwiający monitorowanie, bez opóźniania koniecznego leczenia. Zespół ustala również, kto reaguje na zgłoszenia między wizytami. Pacjent powinien otrzymać jasną informację, że program wspomagający nie jest całodobowym systemem ratunkowym.
+
+### Warsztat zespołowy
+
+Grupa przygotowuje plan dla fikcyjnej osoby po zakończeniu intensywnego leczenia, z ograniczoną sprawnością i potrzebą wsparcia duchowego. Role obejmują koordynatora, lekarza, fizjoterapeutę, pielęgniarkę, osobę wspierającą edukację oraz duszpasterza. Każdy uczestnik określa zakres swoich kompetencji. Zespół uzgadnia jeden cel funkcjonalny, jeden cel komfortu i sposób przekazywania informacji. Wsparcie duchowe jest dobrowolne i nie stanowi warunku dostępu do pozostałych świadczeń.
+
+### Walidacja bloku 1.4.43–47
+
+1. Wyjaśnij ograniczenia oceny bezpieczeństwa preparatów w ciąży.
+2. Rozpoznaj sytuację położniczą wymagającą pilnej konsultacji.
+3. Rozróżnij wynik dotyczący jakości życia od wyniku dotyczącego progresji nowotworu.
+4. Wskaż ryzyka suplementacji podczas leczenia przeciwnowotworowego.
+5. Wyjaśnij konflikt zaleceń w wielochorobowości.
+6. Rozróżnij kalibrację techniczną od walidacji klinicznej.
+7. Omów ograniczenia oznakowania CE jako argumentu o skuteczności.
+8. Przygotuj kartę interdyscyplinarnego programu opieki.
+
+Proponowana rubryka: wiedza 0–4 pkt, zastosowanie 0–3 pkt, bezpieczeństwo i autonomia 0–3 pkt. Próg 7/10 nie kompensuje błędu krytycznego zagrażającego bezpieczeństwu. Rubryka jest propozycją dydaktyczną. Materiał wymaga recenzji klinicznej, technicznej i prawnej oraz uzupełnienia źródeł.
+
+
 ## Materiały zewnętrzne — drugi przebieg
 
 | Sekcja | Materiał (EN) | Zastosowanie |
