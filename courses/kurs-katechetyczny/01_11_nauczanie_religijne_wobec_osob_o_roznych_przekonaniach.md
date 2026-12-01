@@ -109,11 +109,17 @@ Nostra aetate 2 odnosi się do hinduizmu i buddyzmu, uznając obecność poszuki
 
 ### 7. Ateizm i agnostycyzm
 
+**Analiza zastosowania:** Ateizm metodologiczny w badaniu naukowym nie jest tożsamy z metafizycznym twierdzeniem o nieistnieniu Boga. Badacz może ograniczyć metodę do obserwowalnych przyczyn, pozostawiając pytania metafizyczne poza zakresem eksperymentu. W dyskusji należy zatem ustalić, czy rozmówca przedstawia zasadę metody, argument ontologiczny, czy własną biografię. Zadanie: sklasyfikuj trzy wypowiedzi i uzasadnij, dlaczego wymagają odmiennych odpowiedzi.
+
+
 Gaudium et spes 19–21 omawia różnorodne postacie ateizmu. Niewiara może mieć podstawy filozoficzne, biograficzne lub wynikać z braku przekonania o istnieniu Boga. Nie należy przypisywać osobom niewierzącym braku moralności. Agnostycyzm dotyczy przede wszystkim możliwości poznania lub zawieszenia sądu.
 
 **Ćwiczenie:** Zaprojektuj dyskusję o źródłach norm moralnych bez wymagania deklaracji światopoglądowej.
 
 ### 8. Hierarchia prawd
+
+**Analiza zastosowania:** Hierarchia prawd pozwala porządkować nauczanie wokół misterium Trójcy i Chrystusa. Nie jest skalą dowolności dogmatów. W praktyce najpierw ustala się znaczenie wspólnego wyznania, następnie bada konsekwencje dla rozumienia sakramentów. Uczestnik powinien umieć wyjaśnić, dlaczego zgodność w jednym twierdzeniu nie przesądza o zgodności całego systemu.
+
 
 Unitatis redintegratio 11 mówi o hierarchii prawd ze względu na ich związek z fundamentem wiary chrześcijańskiej. Nie oznacza to dowolnego odrzucania dogmatów. W praktyce porównawczej pozwala najpierw ustalić wspólny rdzeń, a następnie przejść do kwestii spornych.
 
@@ -121,11 +127,17 @@ Unitatis redintegratio 11 mówi o hierarchii prawd ze względu na ich związek z
 
 ### 9. Język i stereotypy
 
+**Analiza zastosowania:** Stereotyp może mieć postać pozornie pozytywną, np. przypisywanie wszystkim członkom grupy szczególnej duchowości. Takie uogólnienie również ogranicza indywidualność. W analizie wypowiedzi należy rozpoznać zakres kwantyfikatora, źródło danych oraz wyjątki. Poprawiona wypowiedź powinna wskazywać konkretny dokument lub badanie, a nie cechę przypisywaną wszystkim osobom.
+
+
 Sformułowania zbiorowe typu «wszyscy wyznawcy» często pomijają różnorodność praktyk i przekonań. Rozróżnia się stanowisko normatywne instytucji, praktykę grupy oraz przekonania jednostki. W dialogu należy pytać o znaczenie terminu, zanim zacznie się go oceniać.
 
 **Ćwiczenie:** Popraw pięć stereotypowych zdań, zastępując je sprawdzalnymi opisami.
 
 ### 10. Wspólne działanie
+
+**Analiza zastosowania:** W projekcie pomocy społecznej wspólnoty mogą różnić się motywacją, zachowując zgodność co do kryteriów przyznawania pomocy. Organizator ustala sposób kwalifikacji beneficjentów, ochronę danych i rozliczanie środków. Udział w praktykach religijnych nie powinien być warunkiem pomocy. Ewaluacja obejmuje dostępność, liczbę obsłużonych potrzeb i jakość współpracy.
+
 
 Współpraca na rzecz chorych, ubogich i środowiska może odbywać się bez wspólnego wyznania wiary. Pomoc nie powinna być uzależniana od uczestnictwa w obrzędzie. Projekt wymaga jasnego celu, przejrzystych kryteriów i dobrowolności.
 
@@ -133,11 +145,17 @@ Współpraca na rzecz chorych, ubogich i środowiska może odbywać się bez wsp
 
 ### 11. Granice uczestnictwa liturgicznego
 
+**Analiza zastosowania:** W odniesieniu do kan. 844 należy rozróżnić zwykłą zasadę udzielania sakramentów katolikom od wyjątków przewidzianych w kolejnych paragrafach. Warunki wyjątków nie są identyczne dla wszystkich chrześcijan. Katecheta nie podejmuje decyzji za szafarza; w zadaniu uczestnik identyfikuje właściwy paragraf i wskazuje fakty wymagające ustalenia.
+
+
 KPK kan. 844 reguluje określone sytuacje udzielania sakramentów poza zwykłymi granicami wspólnoty katolickiej. Nie wolno z samego uczestnictwa w katechezie wyprowadzać uprawnienia do przyjęcia Eucharystii. Szczegółowe przypadki wymagają kompetentnego rozeznania.
 
 **Ćwiczenie:** Oddziel zaproszenie na spotkanie edukacyjne od informacji o przyjmowaniu sakramentów.
 
 ### 12. Ocena wiedzy
+
+**Analiza zastosowania:** Rubryka oceny może przyznawać punkty za poprawność przytoczenia źródła, rekonstrukcję argumentu, rozpoznanie różnic i uzasadnienie wniosku. Osobista deklaracja wiary nie jest kryterium poprawności odpowiedzi poznawczej. Przed egzaminem należy pokazać przykładową odpowiedź osoby, która trafnie przedstawia doktrynę bez jej osobistego przyjęcia.
+
 
 ![Ocena: Ocena nie dotyczy osobistej wiary.](assets/01_11_12_schemat.svg)
 
