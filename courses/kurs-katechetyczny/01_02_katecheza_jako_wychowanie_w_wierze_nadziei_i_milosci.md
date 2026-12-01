@@ -1026,3 +1026,20 @@ Przed niniejszym uzupełnieniem: 92645 znaków (jednostki UTF-16), 50 numerowany
 - assets/01_02_ciaglosc_formacji.svg: istnieje
 
 Sprawdzono rzeczywistą treść oficjalnych katechez o męstwie i cierpliwości oraz istnienie strony wydarzenia z odtwarzaczem. Nie potwierdzono ponownie metadanych wszystkich wcześniejszych filmów; wcześniejsze deklaracje kontroli wymagają niezależnej weryfikacji. Sama obecność adresu nie dowodzi dostępności filmu. Parzystość ogrodzeń kodu nie zastępuje walidacji składni Mermaid. Nie wykonano testu Moodle ani pełnego audytu bibliografii. Status: w opracowaniu — audyt rozpoczęty.
+
+### 50.10. Audyt konkordancji katechizmowej
+
+Kontrola źródeł oficjalnych, 1.12.2026:
+
+| Zakres | Zweryfikowany tekst | Wniosek dla lekcji |
+|---|---|---|
+| KKK 1804–1811 | [Cnoty ludzkie](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html) | Cztery cnoty kardynalne; rozwój poprzez świadome działania, wychowanie i łaskę. |
+| KKK 1812–1829 | [Cnoty teologalne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.html) | Wiara, nadzieja i miłość; miłość porządkuje praktykę cnót (1827). |
+| KKK 1830–1832 | [Dary i owoce Ducha Świętego](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/iii_the_gifts_and_fruits_of_the_holy_spirit.html) | Tradycyjny katalog darów różni się od katalogu Księgi IVa; nie należy przypisywać tej ostatniej klasyfikacji KKK. |
+| KKK 1783–1785 | [Formacja sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/ii_the_formation_of_conscience.index.html) | Wychowanie sumienia trwa przez całe życie i obejmuje rozum, wolność, modlitwę i praktykę. |
+| Kompendium 377–388 | [Kompendium KKK](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html) | Materiał do powtórki i samodzielnej pracy. |
+| Tekst łaciński | [Virtutes](https://www.vatican.va/archive/catechism_lt/p3s1c1a7_lt.htm) | Kontrola terminologii: fides, spes, caritas; caritas jako forma virtutum. |
+
+**Reguła interpretacyjna:** zachowujemy kolejność siedmiu cnót Księgi IVa: Pobożność, Umiarkowanie, Męstwo, Sprawiedliwość, Skrupulatność, Roztropność, Nadzieja. Wiara i miłość stanowią temat tej lekcji, a ich funkcja w teologii katolickiej wynika z KKK 1812–1829. Nie tworzymy przez mechaniczne dodawanie pozycji nowego katalogu dziewięciu cnót. Rozróżniamy katalogi, ich funkcje i podstawy źródłowe. Skrupulatność rozumiana jako staranność moralna nie oznacza przymusu powtarzania czynności religijnych. Ocena uczestnika dotyczy efektów uczenia się, nie pomiaru łaski ani świętości.
+
+Sprawdzono teksty wskazanych sześciu stron; nie oznacza to jeszcze pełnej kontroli wszystkich twierdzeń lekcji, źródeł filmowych ani renderowania Moodle.
