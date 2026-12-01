@@ -158,6 +158,22 @@ Zadanie: porównaj dwie metody dla tego samego celu zdrowotnego. Nie oceniaj ich
 
 Kryteria zaliczenia: poprawność terminologii, rozpoznanie zagrożeń, adekwatność dowodów, poszanowanie autonomii i granic kompetencji. Pominięcie stanu alarmowego jest błędem krytycznym.
 
-## Materiały zewnętrzne
+## Materiały zewnętrzne — drugi przebieg
 
-Do uzupełnienia w drugim przebiegu.
+| Sekcja | Materiał (EN) | Zastosowanie |
+|---|---|---|
+| 1–6 | [NCCIH — Complementary, Alternative, or Integrative Health](https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name) | Terminologia |
+| 7, 11, 21 | [NCCIH — Chronic Pain](https://www.nccih.nih.gov/health/chronic-pain-and-complementary-health-approaches-usefulness-and-safety) | Dowody i bezpieczeństwo |
+| 8, 21 C | [Riverside University Health System — Tai Chi for Fall Prevention](https://www.youtube.com/watch?v=30oRj7ZimDw) | Demonstracja ćwiczeń |
+| 8 | [Paul Lam — Tai Chi for Arthritis and Fall Prevention](https://www.youtube.com/watch?v=OHFFxinEG4s) | Kontrola postawy |
+| 9, 17 | [NCCIH — Safety](https://www.nccih.nih.gov/health/safety) | Interakcje |
+| 9 | [NCCIH — Dietary supplements](https://www.nccih.nih.gov/health/tips/tips-what-consumers-need-to-know-about-dietary-supplements) | Ocena preparatów |
+| 16–19 | [NCCIH — Be an informed consumer](https://www.nccih.nih.gov/health/be-an-informed-consumer) | Krytyczna ocena informacji |
+| 18–22 | [NCCIH — Considering a complementary approach](https://www.nccih.nih.gov/health/are-you-considering-a-complementary-health-approach) | Wspólne decyzje |
+| 7–13 | [NCCIH — Pain: Considering Complementary Approaches (PDF)](https://files.nccih.nih.gov/pain-ebook-2024-08-508.pdf) | Lektura |
+
+Materiały zidentyfikowano w publicznych wynikach wyszukiwania 1 grudnia 2026 r. Pełnego odtworzenia filmów i audytu licencji nie wykonano. Filmy są demonstracjami, nie samodzielnymi dowodami skuteczności.
+
+**Zadanie:** porównaj nagrania tai chi pod względem podstawy podparcia, przenoszenia ciężaru i adaptacji dla seniora. Oddziel obserwacje od dowodów klinicznych.
+
+**Status:** dwa przebiegi zakończone.
