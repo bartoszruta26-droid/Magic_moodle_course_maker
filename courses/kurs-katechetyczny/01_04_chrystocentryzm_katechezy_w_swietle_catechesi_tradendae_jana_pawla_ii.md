@@ -855,3 +855,21 @@ Porównano aktualną lekcję 1.4 z lekcjami 1.2 i 1.3 w main oraz 1.1 w gałęzi
 Liczba akapitów: 106, 179, 135, 118 (kolejno 1.4, 1.2, 1.3, 1.1). Liczba porównań: 51357. Liczba par przekraczających lub osiągających próg: 1.
 
 Wynik nie zastępuje kontroli semantycznej, tabel, krótkich definicji, cytatów ani ćwiczeń. Nie należy automatycznie usuwać powtórek potrzebnych do samodzielnego korzystania z lekcji. Kontrola oficjalnego tekstu CT 1–23 została w tym przebiegu ponowiona poprzez stronę Stolicy Apostolskiej wskazaną w jednostce 43.
+
+## 47. Materiały multimedialne i lektura kierowana
+
+![Dwa wymiary chrystocentryzmu według CT 5–6](assets/01_04_dwa_wymiary_chrystocentryzmu.svg)
+
+Opis alternatywny: poznanie osoby Chrystusa i wierność Jego nauce prowadzą do integralnej formacji.
+
+| Materiał | Język i forma | Zadanie |
+|---|---|---|
+| [Catechesi tradendae – tekst polski](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html) | Polski, dokument | Porównaj CT 5–6 i 31–32 |
+| [Catechesi tradendae – Catholic Bishops' Conference of England and Wales](https://www.cbcew.org.uk/home/our-work/catechesis/catechesi-tradendae/) | Angielski, cztery moduły i nagrania lektury abp. Johna Wilsona | Wybierz moduł, sporządź notatkę z odniesieniami do dokumentu |
+| [Catechesi tradendae – MemorIAndo StorIAs en 7'](https://www.youtube.com/watch?v=UqjMC5Xysv4) | Film, język nagrania do potwierdzenia, publikacja 17.02.2026 | Porównaj streszczenie z tekstem źródłowym; wskaż uproszczenia |
+
+Kontrola 1.12.2026: wyniki wyszukiwania potwierdzają istnienie powyższych stron, opis czterech modułów i nagrań oraz metadane filmu. Nie odsłuchano nagrań ani nie potwierdzono licencji, napisów i czasu trwania. Materiały są odsyłaczami, nie kopiami. Film pozostaje kandydatem do recenzji.
+
+### 47.1. Uzupełnienie konkordancji
+
+Polska wersja CT 31 potwierdza dopuszczalność dostosowania kolejności, języka i metod przy zachowaniu integralności przekazu. CT 32 wiąże wymiar ekumeniczny z rzetelnym przedstawianiem innych wspólnot i zachowaniem tożsamości doktrynalnej. W warsztacie z jednostki 41 uczestnik powinien zatem sprawdzić zarówno zgodność parafrazy z dokumentem danej wspólnoty, jak i rzeczywiste różnice doktrynalne. Jest to zastosowanie pedagogiczne, a nie dodatkowa norma prawna.
