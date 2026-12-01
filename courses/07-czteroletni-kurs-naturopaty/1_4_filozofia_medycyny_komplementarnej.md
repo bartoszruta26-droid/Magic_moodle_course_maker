@@ -248,6 +248,148 @@ Zasada proporcjonalności nakazuje porównać spodziewaną korzyść z obciąże
 Plan określa termin ponownej oceny, oczekiwany rezultat i przesłanki przerwania. Brak korzyści, wystąpienie szkody, zmiana preferencji lub zwiększenie obciążenia stanowią powody do ponownego rozważenia programu. Rezygnacja z nieskutecznej metody nie jest porażką moralną pacjenta ani terapeuty. Jest elementem odpowiedzialnego gospodarowania zasobami.
 
 
+
+## 1.4.28. Psychoneuroimmunologia
+
+Psychoneuroimmunologia bada dwukierunkowe zależności między procesami psychicznymi, układem nerwowym, hormonalnym i odpornościowym. Nie jest doktryną wyjaśniającą wszystkie choroby przez emocje. Jej przedmiotem są mierzalne procesy biologiczne oraz ich zależności od zachowania i środowiska. Szczególne znaczenie mają czas trwania bodźca, stan wyjściowy organizmu, wiek, choroby współistniejące i przyjmowane leki.
+
+### Oś podwzgórze–przysadka–nadnercza
+
+Podwzgórzowe wydzielanie kortykoliberyny pobudza wydzielanie ACTH przez przysadkę, a następnie syntezę kortyzolu w korze nadnerczy. Kortyzol uczestniczy w regulacji metabolizmu i odpowiedzi immunologicznej oraz w sprzężeniu zwrotnym osi hormonalnej. Jego stężenie zmienia się fizjologicznie w ciągu doby. Pojedynczy wynik bez informacji o godzinie pobrania, lekach i wskazaniu klinicznym nie pozwala rozpoznać przewlekłego stresu ani niewydolności nadnerczy.
+
+Układ współczulny wpływa na dystrybucję i aktywność komórek odpornościowych za pośrednictwem katecholamin. Odpowiedź na krótkotrwałe obciążenie może różnić się od skutków długotrwałego obciążenia. Nie należy sprowadzać tych zależności do hasła, że stres zawsze obniża odporność. Znaczenie ma rodzaj odpowiedzi immunologicznej, jej lokalizacja i moment pomiaru.
+
+### Dwukierunkowość komunikacji
+
+Cytokiny i inne mediatory zapalne mogą wpływać na ośrodkowy układ nerwowy, między innymi na apetyt, sen, motywację i odczuwanie zmęczenia. Zachowania związane z chorobą mogą mieć znaczenie adaptacyjne podczas ostrej infekcji, lecz utrzymujące się dolegliwości wymagają oceny przyczyn. Uznanie biologicznego udziału procesów zapalnych nie oznacza, że każdy przypadek obniżonego nastroju jest chorobą zapalną.
+
+| Obszar | Możliwy mechanizm | Ograniczenie interpretacji |
+|---|---|---|
+| Sen | Regulacja neuroendokrynna i immunologiczna | Zależności populacyjne nie stanowią indywidualnej diagnozy |
+| Aktywność fizyczna | Zmiany metaboliczne i sygnalizacja mięśniowa | Odpowiedź zależy od obciążenia i stanu zdrowia |
+| Relacje społeczne | Wpływ na zachowanie, stres i dostęp do pomocy | Nie każda korelacja jest przyczynowa |
+| Relaksacja | Modulacja pobudzenia i subiektywnego napięcia | Nie dowodzi leczenia zakażenia ani choroby autoimmunologicznej |
+| Żywienie | Dostępność składników odżywczych | Nadmiar suplementów może szkodzić |
+
+### Warsztat: od biomarkera do wyniku klinicznego
+
+Fikcyjne badanie programu relaksacji wykazuje zmianę średniego stężenia jednego mediatora zapalnego po czterech tygodniach, ale nie ocenia częstości zakażeń ani jakości życia. Uczestnik rozróżnia wynik laboratoryjny od korzyści klinicznej, sprawdza grupę porównawczą, wielkość próby i sposób uwzględnienia wielokrotnych porównań. Formułuje ostrożny wniosek bez obietnicy wzmocnienia odporności.
+
+## 1.4.29. Neurofizjologia bólu i mechanizmy jego modulacji
+
+Ból jest doświadczeniem sensorycznym i emocjonalnym. Nocycepcja oznacza neuronalne przetwarzanie bodźców potencjalnie uszkadzających tkanki; nie jest tożsama z doświadczeniem bólu. Intensywność bólu nie zawsze odpowiada rozległości uszkodzenia. Równocześnie brak widocznej zmiany w badaniu obrazowym nie oznacza, że cierpienie jest pozorne.
+
+### Mechanizmy kliniczne
+
+Ból nocyceptywny wiąże się z aktywacją nocyceptorów w związku z rzeczywistym lub potencjalnym uszkodzeniem tkanek innych niż nerwowe. Ból neuropatyczny wynika z choroby lub uszkodzenia somatosensorycznego układu nerwowego. Ból nocyplastyczny wiąże się ze zmienioną nocycepcją, gdy brak jednoznacznych dowodów na mechanizm nocyceptywny lub neuropatyczny wystarczający do wyjaśnienia bólu. Mechanizmy mogą współwystępować; ich rozpoznanie wymaga odpowiedniej oceny klinicznej.
+
+Modulacja sygnałów zachodzi na wielu poziomach, od obwodowych zakończeń nerwowych przez rdzeń kręgowy po sieci mózgowe. Zstępujące układy modulujące mogą hamować lub nasilać transmisję nocyceptywną. Uwaga, oczekiwania, kontekst społeczny i wcześniejsze doświadczenia wpływają na percepcję, ale nie stanowią podstawy do obwiniania pacjenta.
+
+| Metoda wspomagająca | Potencjalny cel | Granica wnioskowania |
+|---|---|---|
+| Dostosowany ruch | Funkcja i tolerancja aktywności | Nie każdy ból pozwala na trening |
+| Masaż | Krótkotrwała ulga i komfort | Ulga nie dowodzi usunięcia przyczyny |
+| Edukacja | Zrozumienie bólu i ograniczenie lęku | Nie zastępuje diagnostyki |
+| Relaksacja | Zmniejszenie napięcia | Nie gwarantuje analgezji |
+| Muzyka | Komfort i ukierunkowanie uwagi | Efekt zależy od osoby i sytuacji |
+
+### Pomiar i cele
+
+Skala numeryczna bólu opisuje subiektywną intensywność, natomiast ocena funkcjonalna dotyczy możliwości wykonywania czynności. Zmiana jednego punktu skali nie ma identycznego znaczenia u wszystkich osób. Warto ustalić indywidualny cel, np. przygotowanie posiłku z akceptowalnym poziomem dolegliwości, oraz odnotować działania niepożądane. Nie należy prowokować silnego bólu w celu wykazania skuteczności zabiegu.
+
+### Studium przypadku
+
+Osoba z przewlekłym bólem krzyża po wcześniejszej ocenie lekarskiej obawia się ruchu. Zadaniem uczestnika jest zaplanowanie rozmowy edukacyjnej i współpracy z fizjoterapeutą, bez deklarowania rozpoznania mechanizmu bólu. Nowe zaburzenia oddawania moczu, znieczulenie okolicy krocza lub narastający niedowład wymagają pilnej oceny medycznej. W takiej sytuacji program komplementarny zostaje wstrzymany.
+
+## 1.4.30. Regulacja autonomicznego układu nerwowego
+
+Autonomiczny układ nerwowy reguluje między innymi czynność serca, naczyń, przewodu pokarmowego i gruczołów. Części współczulna i przywspółczulna nie działają wyłącznie jako przeciwstawne przełączniki. Ich aktywność jest zależna od narządu, sytuacji i mechanizmów odruchowych. Jelita posiadają również własne rozbudowane sieci neuronalne.
+
+### Odruch z baroreceptorów i oddychanie
+
+Baroreceptory uczestniczą w krótkoterminowej regulacji ciśnienia tętniczego. Zmiany rozciągnięcia ścian naczyń wpływają na sygnalizację do ośrodków pnia mózgu i odpowiedź autonomiczną. Oddychanie współkształtuje zmienność odstępów między uderzeniami serca. Nie oznacza to, że każdy wzrost zmienności rytmu serca jest dowodem poprawy zdrowia.
+
+HRV zależy od długości rejestracji, pozycji ciała, oddechu, wieku, leków, rytmu serca i artefaktów. Wskaźnik RMSSD opisuje zmienność kolejnych prawidłowych odstępów między uderzeniami, lecz nie jest samodzielnym testem odporności psychicznej ani diagnostyką choroby. Arytmie i błędy detekcji mogą istotnie zniekształcić wynik. Wskaźnika LF/HF nie należy interpretować jako prostego miernika równowagi współczulno-przywspółczulnej.
+
+| Warunek pomiaru | Znaczenie |
+|---|---|
+| Pozycja i pora dnia | Ułatwienie porównywalności |
+| Spokojny odpoczynek | Ograniczenie wpływu bezpośredniego wysiłku |
+| Rodzaj czujnika | Ocena jakości sygnału |
+| Rytm serca | Rozpoznanie ograniczeń analizy |
+| Dokumentacja oddechu | Interpretacja zmian związanych z oddychaniem |
+
+### Bezpieczna edukacja oddechowa
+
+Celem łagodnej praktyki może być komfort i obserwacja oddechu bez forsowania jego głębokości. Nie należy narzucać długiego zatrzymywania oddechu, hiperwentylacji ani wywoływania zawrotów głowy. Osoba może przerwać ćwiczenie w dowolnym momencie. Nowa ciężka duszność, ból w klatce piersiowej lub omdlenie wymagają właściwej pomocy medycznej, a nie interpretacji jako uwalniania napięcia.
+
+```mermaid
+flowchart TD
+ A[Dobrowolna praktyka] --> B[Ocena komfortu i warunków]
+ B --> C[Łagodna obserwacja oddechu]
+ C --> D{Niepokojące objawy?}
+ D -->|Tak| E[Przerwanie i ocena potrzeby pomocy]
+ D -->|Nie| F[Ocena samopoczucia]
+ F --> G[Dokumentacja bez nadinterpretacji]
+```
+
+## 1.4.31. Interocepcja i świadomość ciała
+
+Interocepcja obejmuje odbieranie i przetwarzanie informacji o wewnętrznym stanie organizmu, między innymi o oddychaniu, sytości, pragnieniu i czynności serca. Należy odróżniać ją od propriocepcji, dotyczącej położenia i ruchu części ciała, oraz od eksterocepcji, dotyczącej bodźców z otoczenia. Procesy te współdziałają podczas regulacji zachowania.
+
+Subiektywne przekonanie o zdolności rozpoznawania sygnałów ciała nie jest równoznaczne z dokładnością ich identyfikowania. Uważność na ciało może wspierać niektóre osoby, lecz u innych zwiększać niepokój, szczególnie gdy zwykłe odczucia interpretowane są katastroficznie. Nie wolno traktować wrażeń cielesnych jako wiarygodnego sposobu rozpoznawania chorób narządów lub stanu innych ludzi.
+
+### Zasady pracy uwzględniającej doświadczenia traumatyczne
+
+Osoba prowadząca proponuje wybór pozycji, możliwość pozostawienia otwartych oczu i prawo do pominięcia dowolnego elementu. Nie wymusza kontaktu fizycznego ani ujawniania osobistych doświadczeń. Jeżeli koncentracja na sygnałach wewnętrznych zwiększa cierpienie, można przerwać praktykę i skierować uwagę na neutralne elementy otoczenia. Utrzymujące się trudności wymagają odpowiedniej konsultacji.
+
+### Warsztat rozróżniania obserwacji i interpretacji
+
+| Wypowiedź | Rodzaj informacji |
+|---|---|
+| Czuję napięcie w barkach | Relacja o doświadczeniu |
+| Czujnik zarejestrował określoną częstość tętna | Pomiar wymagający oceny jakości |
+| Moje napięcie oznacza chorobę wątroby | Niepotwierdzona interpretacja |
+| Chcę przerwać ćwiczenie | Preferencja wymagająca poszanowania |
+
+Uczestnik przygotowuje neutralną odpowiedź na każdą wypowiedź. Ocenie podlega zdolność uznania doświadczenia osoby bez potwierdzania nieuzasadnionych twierdzeń diagnostycznych.
+
+## 1.4.32. Psychosomatyka i somatopsychologia
+
+Perspektywa psychosomatyczna bada związki procesów psychicznych z funkcjonowaniem somatycznym. Perspektywa somatopsychologiczna uwzględnia wpływ choroby, bólu, ograniczeń funkcjonalnych i leczenia na życie psychiczne. Są to kierunki analizy, a nie automatyczne rozpoznania. Objawy mogą mieć wieloczynnikowe podłoże, a czynniki psychologiczne mogą współistnieć z chorobą organiczną.
+
+### Model predysponujący, wyzwalający, podtrzymujący i ochronny
+
+| Grupa czynników | Przykład w fikcyjnym przypadku |
+|---|---|
+| Predysponujące | Wcześniejsze doświadczenia choroby |
+| Wyzwalające | Zmiana sytuacji życiowej |
+| Podtrzymujące | Zaburzony sen i ograniczenie aktywności |
+| Ochronne | Wsparcie bliskich i dostęp do leczenia |
+
+Model służy porządkowaniu hipotez. Nie dowodzi, że wymieniony czynnik spowodował objaw. Uczestnik powinien wskazać również dane przeczące hipotezie i informacje, których brakuje.
+
+### Unikanie przedwczesnego przypisywania objawów psychice
+
+Kołatanie serca może występować w stanach lękowych, ale także w arytmiach, zaburzeniach hormonalnych i w związku z działaniem substancji. Przypisanie nowego objawu wyłącznie stresowi bez odpowiedniej oceny może opóźnić leczenie. Analogicznie wielokrotne wykonywanie badań bez wskazań może zwiększać obciążenie pacjenta. O zakresie diagnostyki decyduje właściwy specjalista.
+
+### Etyka i opieka duchowa
+
+Wspieranie nadziei, relacji i poczucia sensu nie wymaga przypisywania chorobie znaczenia moralnego. Dobrowolna modlitwa może odpowiadać na potrzeby religijne osoby, lecz nie zastępuje leczenia psychiatrycznego ani somatycznego. W duchu miłości bliźniego należy chronić człowieka przed stygmatyzacją, przymusem i obietnicami niepopartymi dowodami.
+
+### Walidacja bloku 1.4.28–32
+
+1. Wyjaśnij różnicę między biomarkerem a wynikiem istotnym klinicznie.
+2. Rozróżnij nocycepcję i ból.
+3. Wskaż cztery ograniczenia interpretacji HRV.
+4. Porównaj interocepcję z propriocepcją.
+5. Przygotuj odpowiedź na niepotwierdzoną interpretację objawu.
+6. Omów dwukierunkowość zależności psychicznych i somatycznych.
+7. Wskaż sytuacje wymagające przerwania praktyki i konsultacji.
+
+Proponowane kryteria: poprawność mechanizmów, rozróżnienie hipotezy i dowodu, bezpieczeństwo oraz poszanowanie autonomii. Materiał wymaga odrębnej recenzji naukowej i uzupełnienia bibliografii w następnym przebiegu źródłowym.
+
+
 ## Materiały zewnętrzne — drugi przebieg
 
 | Sekcja | Materiał (EN) | Zastosowanie |
