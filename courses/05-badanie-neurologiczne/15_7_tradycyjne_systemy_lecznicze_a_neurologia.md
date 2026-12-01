@@ -802,7 +802,7 @@ Należy zapisać fakty, wypowiedzi pacjenta, wyniki badania, poziom niepewności
 
 ### 10.11. Schemat postępowania
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A[Pacjent zgłasza stosowanie tradycyjnej metody] --> B{Czy występują objawy alarmowe?}
     B -->|Tak| C[Pomoc pilna lub ratunkowa]
@@ -817,7 +817,7 @@ flowchart TD
     J --> L[Monitorowanie i dokumentacja]
     K --> L
     C --> L
-\`\`\`
+```
 
 ---
 
