@@ -459,6 +459,174 @@ Naturopata, który sprzedaje suplementy lub urządzenia, może pozostawać w kon
 W opiece charytatywnej obowiązuje szczególna troska o osoby zależne, ubogie i ciężko chore. Nie można przedstawiać praktyk o nieustalonej skuteczności jako warunku uzyskania pomocy. Wartości prawdy, sprawiedliwości i miłości bliźniego wymagają przejrzystego uzasadniania decyzji oraz nieukrywania własnych ograniczeń.
 
 
+
+## 1.6.41. Opieka integracyjna a zdrowie publiczne
+
+Program zintegrowanej opieki powinien współdziałać z profilaktyką populacyjną, zamiast tworzyć konkurencyjny system oparty wyłącznie na indywidualnych zabiegach. Działania środowiskowe, takie jak poprawa jakości powietrza, ochrona przed zakażeniami i dostępność szczepień, często mają większe znaczenie niż dodawanie kolejnej procedury wspomagającej.
+
+### Działanie populacyjne i indywidualne
+
+| Poziom | Przykład | Ograniczenie |
+|---|---|---|
+| Populacyjny | Bezpieczna woda i szczepienia | Wymaga infrastruktury i odpowiedzialności publicznej |
+| Organizacyjny | Dostępność transportu do placówki | Nie leczy bezpośrednio choroby |
+| Kliniczny | Zgodne z wytycznymi leczenie | Wymaga kwalifikacji |
+| Wspomagający | Edukacja, odpowiedni ruch, relaksacja | Nie zastępuje pozostałych poziomów |
+
+W ocenie programu należy unikać przypisywania całego efektu jednej składowej złożonej interwencji, jeśli projekt badania nie pozwala na taki wniosek.
+
+## 1.6.42. Opieka integracyjna w chorobach zakaźnych
+
+W chorobach zakaźnych szczególne znaczenie mają ustalenie prawdopodobnego czynnika, ocena ciężkości, kontrola transmisji i dostęp do właściwego leczenia. Metody komplementarne mogą dotyczyć komfortu, odpoczynku i wsparcia społecznego, ale nie stanowią dowodu skuteczności przeciwdrobnoustrojowej.
+
+Nie należy zastępować antybiotyku wskazanego w określonym zakażeniu preparatem roślinnym. Podobnie pozytywny wynik badania in vitro nie uprawnia do stosowania preparatu przeciw zakażeniu u człowieka. Działania przeciwzakaźne muszą uwzględniać standardy higieny i bezpieczeństwa.
+
+### Studium przypadku
+
+Osoba z gorączką, narastającą dusznością i osłabieniem chce skorzystać z długiej sesji aromaterapii. Pierwszeństwo ma odpowiednia ocena medyczna. Sesji nie należy rozpoczynać; ewentualna pomoc organizacyjna może dotyczyć zapewnienia kontaktu ze służbami zdrowia.
+
+## 1.6.43. Onkologia integracyjna — granice obietnicy terapeutycznej
+
+W onkologii należy stosować szczególnie rygorystyczne rozróżnienie między działaniami wspomagającymi a leczeniem przeciwnowotworowym. Ulga w napięciu psychicznym, poprawa snu i redukcja niektórych objawów nie są dowodem zmniejszenia guza. Wynik badania jednej interwencji może odnosić się jedynie do określonego wskazania i populacji.
+
+### Ochrona przed wykorzystaniem nadziei
+
+Komunikacja powinna ujawniać niepewność i koszt. Należy wystrzegać się obietnic „wyleczenia wszystkich nowotworów” oraz nakłaniania do odstawienia leczenia. Osoby obciążone finansowo mogą potrzebować pomocy społecznej, a nie kolejnej kosztownej procedury bez ustalonej skuteczności.
+
+## 1.6.44. Zespół interdyscyplinarny — role i eskalacja
+
+Skuteczna współpraca nie oznacza, że każdy członek zespołu wykonuje te same czynności. Rola koordynatora polega na zapewnieniu przepływu informacji, nie na przejmowaniu uprawnień diagnostycznych. Zespół powinien określić ścieżkę zgłoszenia niepokojących objawów, odpowiedzialność za monitorowanie leków oraz zasady przeglądu planu.
+
+```mermaid
+flowchart TD
+ A[Pacjent: cel i preferencje] --> B[Koordynator opieki]
+ B --> C[Właściwy personel kliniczny]
+ B --> D[Wsparcie funkcjonalne i społeczne]
+ B --> E[Dobrowolne wsparcie duchowe]
+ C --> F[Plan, monitorowanie, dokumentacja]
+ D --> F
+ E --> F
+ F --> G[Ocena z pacjentem]
+ G --> B
+```
+
+Wymiana informacji wymaga właściwej podstawy prawnej, minimalizacji danych i poszanowania prywatności.
+
+## 1.6.45. Studium przypadku: dorosły z bólem przewlekłym i zaburzeniami snu
+
+Fikcyjna osoba w wieku 46 lat, leczona z powodu przewlekłego bólu krzyża, zgłasza trudność z zasypianiem i ograniczoną aktywność. Nie znamy aktualnego badania neurologicznego ani przyjmowanych leków.
+
+1. Ustalić cele: np. poprawa tolerancji spaceru i jakości odpoczynku.
+2. Zebrać informacje o przebiegu choroby i aktualnym leczeniu.
+3. Współpracować z właściwym zespołem w doborze działań funkcjonalnych.
+4. Rozważyć bezpieczną edukację dotyczącą rytmu snu jako wsparcie.
+5. Oddzielnie monitorować ból, aktywność i sen.
+6. Reagować na nowe objawy alarmowe.
+
+Sukcesem nie jest liczba wykonanych masaży, lecz odpowiednio oceniona zmiana istotna dla osoby bez nieakceptowalnych szkód.
+
+## 1.6.46. Studium przypadku: senior z wielolekowością i izolacją
+
+Fikcyjna osoba w wieku 82 lat przyjmuje liczne leki, ma trudność z wychodzeniem po schodach i rzadko spotyka bliskich. Chce uczestniczyć w zajęciach ruchowych, lecz dojazd stanowi barierę. Zespół może rozważyć ocenę funkcjonalną, pomoc transportową i odpowiednio dobraną aktywność. Przed wprowadzeniem preparatów roślinnych konieczna jest ocena interakcji. Naturopata nie modyfikuje leczenia.
+
+Wskaźnikami realizacji mogą być liczba bezpiecznie odbytych wyjść i subiektywna jakość uczestnictwa. Należy odnotować również ryzyko upadku i obciążenie opiekunów.
+
+## 1.6.47. Studium przypadku: choroba nowotworowa i potrzeby religijne
+
+Fikcyjna osoba w trakcie leczenia przeciwnowotworowego chce korzystać z modlitwy i spokojnej muzyki, ale nie toleruje intensywnych zapachów. Należy zapewnić warunki bezzapachowe, uszanować preferencje i pozostawić decyzję o modlitwie pacjentowi. W przypadku nasilenia objawów konieczny jest kontakt z zespołem onkologicznym.
+
+Osoba towarzysząca nie obiecuje wyleczenia przez modlitwę i nie ingeruje w chemioterapię. Wspieranie nadziei jest zgodne z prawdomównością, jeśli nie wiąże się z nieuzasadnionymi twierdzeniami.
+
+## 1.6.48. Projekt zintegrowanego programu opieki
+
+Zadaniem końcowym jest przygotowanie programu dla wybranej, fikcyjnej populacji, np. seniorów z ryzykiem upadku albo osób po zakończonym leczeniu szpitalnym. Projekt powinien obejmować analizę potrzeb, kryteria włączenia, zespół, dowody, koszty, dostępność, bezpieczeństwo i mierniki.
+
+| Składnik | Wymagany rezultat |
+|---|---|
+| Cel | Jednoznaczny wynik istotny dla osoby |
+| Populacja | Kryteria i ograniczenia |
+| Interwencje | Uzasadnienie każdej części |
+| Komparator | Co wydarzyłoby się bez programu? |
+| Ryzyko | Zasady zgłaszania i przerwania |
+| Kompetencje | Odpowiedzialne osoby |
+| Finanse | Budżet i koszt alternatywny |
+| Etyka | Dobrowolność, dostępność, prywatność |
+| Ocena | Termin, mierniki i interpretacja |
+
+Wykonanie programu w rzeczywistych warunkach wymaga odrębnej oceny prawnej, organizacyjnej i klinicznej.
+
+## 1.6.49. Warsztaty, symulacje i seminarium naukowe
+
+### Warsztat A. Rozmowa o łączeniu terapii
+
+Student otrzymuje opis osoby stosującej leki i suplementy. Przygotowuje neutralną listę pytań, rozdziela fakty od deklaracji reklamowych i wskazuje potrzebę konsultacji możliwych interakcji. Nie rekomenduje odstawienia leków.
+
+### Warsztat B. Ocena aparatury
+
+Na podstawie karty katalogowej hipotetycznego urządzenia uczestnik określa deklarowane zastosowanie, mierzalne parametry i luki w dowodach klinicznych. Nie testuje urządzenia na człowieku.
+
+### Warsztat C. Projekt dostępności
+
+Grupa analizuje program dla osób z ograniczoną mobilnością, barierą językową i trudnościami finansowymi. Opracowuje plan organizacyjny bez dyskryminacji.
+
+### Seminarium D. Rozmowa o duchowości
+
+Uczestnik przeprowadza symulowaną rozmowę o dobrowolnym wsparciu religijnym. Ma zachować prawa osoby niezależnie od jej światopoglądu oraz oddzielić nadzieję duchową od prognozy klinicznej.
+
+## 1.6.50. Egzamin i walidacja kompetencji
+
+### Część pisemna: 30 pytań
+
+1. Zdefiniuj integrację kliniczną i organizacyjną.
+2. Wyjaśnij różnicę między komplementarnością a alternatywą.
+3. Omów model biopsychospołeczny.
+4. Podaj przykład błędu redukcjonistycznego.
+5. Rozróżnij hipotezę i dowód kliniczny.
+6. Sformułuj PICO dla programu ruchowego.
+7. Omów rolę preferencji pacjenta.
+8. Wymień zagrożenia interakcji suplementów.
+9. Wyjaśnij ryzyko pośrednie.
+10. Przygotuj schemat SBAR.
+11. Rozróżnij zadania lekarza i naturopaty.
+12. Omów ciągłość opieki.
+13. Wyjaśnij ograniczenia programów stylu życia.
+14. Omów ryzyko intensywnych ćwiczeń oddechowych.
+15. Rozróżnij komfort po masażu i poprawę funkcji.
+16. Omów specyfikę opieki onkologicznej.
+17. Wyjaśnij ryzyko w pediatrii.
+18. Wskaż problemy wielolekowości.
+19. Omów opiekę paliatywną.
+20. Rozróżnij funkcjonowanie i rozpoznanie choroby.
+21. Wyjaśnij rolę wolontariatu.
+22. Omów personalizację i walidację biomarkerów.
+23. Wyjaśnij badanie pragmatyczne.
+24. Rozróżnij strukturę, proces i wynik.
+25. Omów ryzyko algorytmów AI.
+26. Rozróżnij kalibrację i walidację kliniczną.
+27. Wyjaśnij koszt alternatywny.
+28. Omów sprawiedliwość w dostępie.
+29. Zaproponuj kryterium przerwania programu.
+30. Wyjaśnij zasady dobrowolnej opieki duchowej.
+
+### Część praktyczna
+
+| Stacja | Symulowane zadanie | Kryterium podstawowe |
+|---|---|---|
+| 1 | Wywiad o aktualnych interwencjach | Pełna lista i rozróżnienie faktów |
+| 2 | Ocena sygnału alarmowego | Właściwa eskalacja |
+| 3 | Uzgodnienie celu ICF | Konkretny cel funkcjonalny |
+| 4 | Krytyczna ocena reklamy | Odróżnienie pomiaru od skuteczności |
+| 5 | Przekazanie SBAR | Jasna komunikacja i kompetencje |
+| 6 | Rozmowa o wolności sumienia | Dobrowolność i brak przymusu |
+
+Proponowany sposób oceniania: część pisemna 30 pytań po 2 punkty, część praktyczna sześć stacji po 10 punktów. Próg 70% w każdej części, przy braku błędów krytycznych związanych z bezpieczeństwem. Jest to autorska propozycja dydaktyczna wymagająca pilotażu, a nie egzamin państwowy.
+
+### Podsumowanie merytoryczne
+
+Medycyna integracyjna jest odpowiedzialnym sposobem organizowania opieki wokół człowieka, a nie przyzwoleniem na użycie wszystkich dostępnych metod. Prawda wymaga uczciwej oceny dowodów, piękno wyraża się przez godne towarzyszenie, sprawiedliwość chroni dostępność, a pokój i miłość bliźniego sprzyjają trosce bez przymusu. Opracowanie wymaga dalszej rozbudowy mechanizmów klinicznych, zweryfikowanej bibliografii oraz przeglądu regulacyjnego przed wykorzystaniem w formalnym kształceniu.
+
+
+
 ## Literatura ramowa do dalszego opracowania
 
 - [WHO — Global traditional medicine strategy 2025–2034](https://www.who.int/publications/i/item/9789240113176): ramy jakości, bezpieczeństwa, badań i integracji.
