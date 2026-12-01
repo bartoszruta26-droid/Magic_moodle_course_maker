@@ -12,6 +12,25 @@
 
 ### 1. Formacja a sprawdzian wiedzy
 
+
+#### Tabela. Kształcenie a formacja
+
+| Wymiar | Sprawdzalne w kursie | Poza oceną testową |
+| --- | --- | --- |
+| Wiedza | Definicje, klasyfikacja źródeł | Osobista wiara |
+| Umiejętność | Rozwiązanie kazusu | Łaska sakramentalna |
+| Postawa proceduralna | Bezpieczne prowadzenie rozmowy | Stan sumienia |
+| Udział | Obecność na zajęciach | Wierność religijna |
+
+
+
+#### Przypadek 1. Bardzo wysoki wynik testu, brak rozumienia
+
+**Opis sytuacji:** Uczeń zna modlitwę na pamięć, lecz nie wyjaśnia jej znaczenia. Program uzupełnia się analizą kontekstu i pytaniem otwartym. Sam dobry wynik pamięciowy nie kończy nauki.
+
+**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+
+
 Sprawdzian rozpoznaje zakres opanowania określonych treści w konkretnym dniu, natomiast formacja katechetyczna obejmuje wieloletnie poznawanie, interpretację, praktykę życia chrześcijańskiego i relacje we wspólnocie. Te dwa porządki są komplementarne, ale nie można jednego zastąpić drugim. KKK 5 akcentuje organiczną i systematyczną edukację w wierze, a *Catechesi tradendae* 20 mówi o dojrzewaniu postawy ucznia. Uczestnik może dobrze napisać test, a następnie potrzebować dalszej rozmowy; może też posiadać doświadczenie wspólnotowe i wykazywać braki terminologiczne.
 
 **Zadanie ćwiczeniowe.** Oddziel arkusz sprawdzania pojęć od planu dalszej formacji. W pierwszym odnotuj rezultat poznawczy, w drugim uzgodniony cel i dobrowolny sposób pracy. Nie wnioskuj o świętości z wyniku testu.
@@ -19,6 +38,21 @@ Sprawdzian rozpoznaje zakres opanowania określonych treści w konkretnym dniu, 
 **Kryterium weryfikacji:** prowadzący ocenia poprawność rozpoznania pojęć, uzasadnienie wyboru i jakość pracy ze źródłem. Jeśli temat obejmuje prawo, zdrowie lub ochronę osób, uczestnik musi dodatkowo wskazać granicę odpowiedzialności katechety i właściwy sposób uzyskania specjalistycznej pomocy. W żadnym z tych zadań ocena nie zależy od ujawnienia praktyk religijnych uczestnika.
 
 ### 2. Rozwój stopniowy i powroty do materiału
+
+
+#### Schemat 2. Spirala uczenia się
+
+```mermaid
+flowchart LR
+  A[Wiedza] --> B[Zastosowanie]
+  B --> C[Refleksja]
+  C --> D[Nowe pytania]
+  D --> A
+  E[Doświadczenie wspólnotowe] --> C
+```
+
+Opis tekstowy: węzły określają kolejne decyzje lub działania, a strzałki pokazują, kiedy proces powraca do wcześniejszego zagadnienia. Diagram stanowi uproszczenie dydaktyczne, nie procedurę przyjmowania sakramentów.
+
 
 Pojęcia takie jak łaska, przymierze, sumienie, wspólnota i sakrament wymagają wielokrotnych powrotów w odmiennych kontekstach. Powrót do treści nie jest oznaką niepowodzenia; pozwala rozbudowywać uprzednią wiedzę, korygować fałszywe skojarzenia oraz łączyć tekst z doświadczeniem. W dydaktyce uzasadnione bywa rozłożenie powtórek w czasie i sprawdzanie umiejętności przypomnienia. Jednocześnie ich rozkład powinien odpowiadać poziomowi grupy, a nie sztywnemu modelowi zastosowanemu bez diagnozy potrzeb.
 
@@ -36,6 +70,14 @@ Katecheza jest jednym z powiązanych momentów ewangelizacji. Może następować
 
 ### 4. Droga wtajemniczenia chrześcijańskiego
 
+
+#### Materiał do analizy
+
+[How to create a catechism schedule](https://www.youtube.com/watch?v=GTkmLVuCnX8) — Ana Luísa Meyer. 03:33–17:50: rozpisz etapy inicjacji i mistagogii; porównaj z lokalnymi normami.
+
+Status: tytuł, adres i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełnego nagrania nie obejrzano. Materiał obcojęzyczny; dostępność polskich napisów do sprawdzenia.
+
+
 Katechumenat dorosłych pokazuje stopniową formację, która łączy słuchanie Słowa, wprowadzanie w modlitwę, życie wspólnoty i celebracje zgodne z normami Kościoła. Nie jest zwykłym kursem składającym się z dowolnej liczby quizów. Poszczególne etapy i decyzje obrzędowe podlegają właściwym księgom liturgicznym i osobom kompetentnym. Formacja osoby ochrzczonej ma inny przebieg, więc nie należy mechanicznie przenosić na nią wszystkich elementów katechumenatu.
 
 **Zadanie ćwiczeniowe.** Przygotuj schemat dwóch dróg: osoby nieochrzczonej oraz ochrzczonej wracającej do praktyk. W obu drogach występuje nauka i wspólnota, ale procedury sakramentalne są odmienne.
@@ -44,6 +86,22 @@ Katechumenat dorosłych pokazuje stopniową formację, która łączy słuchanie
 
 ### 5. Katecheza dorosłych i uczenie się przez całe życie
 
+
+#### Przypadek 4. Dorosły powraca po dwudziestu latach
+
+**Opis sytuacji:** Osoba zna podstawowe formuły, ale inaczej rozumie sakramenty. Wykonuje diagnozę kompetencji i wybiera moduły dostosowane do aktualnych pytań.
+
+**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+
+
+
+#### Przypadek 13. Pierwsze spotkanie z katechezą dorosłych
+
+**Opis sytuacji:** Zajęcia rozpoczyna encyklopedyczny wykład bez rozpoznania potrzeb. Prowadzący przeprojektowuje wejście przez pytania uczestników i wspólną analizę dokumentu.
+
+**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+
+
 *Catechesi tradendae* 43 i dokument o katechezie dorosłych z 1990 r. podkreślają wagę formacji dorosłych. Zainteresowania zmieniają się wraz z rodzicielstwem, pracą zawodową, chorobą, migracją i doświadczeniem straty. Program powinien uwzględniać rzeczywiste pytania i doświadczenia dorosłych, bez zakładania, że ukończenie nauki w dzieciństwie wystarcza na całe życie. Zadania problemowe i dyskusja ze źródłami często okazują się adekwatniejsze niż jednostronny wykład.
 
 **Zadanie ćwiczeniowe.** Osoba rozpoczynająca pracę opiekuńczą pyta o godność chorego. Kurs prowadzi ją do źródeł dotyczących namaszczenia, opieki i solidarności, zamiast wymagać powtarzania materiału niepowiązanego z potrzebą.
@@ -51,6 +109,14 @@ Katechumenat dorosłych pokazuje stopniową formację, która łączy słuchanie
 **Kryterium weryfikacji:** prowadzący ocenia poprawność rozpoznania pojęć, uzasadnienie wyboru i jakość pracy ze źródłem. Jeśli temat obejmuje prawo, zdrowie lub ochronę osób, uczestnik musi dodatkowo wskazać granicę odpowiedzialności katechety i właściwy sposób uzyskania specjalistycznej pomocy. W żadnym z tych zadań ocena nie zależy od ujawnienia praktyk religijnych uczestnika.
 
 ### 6. Nieciągłość udziału i powroty do formacji
+
+
+#### Przypadek 2. Nieobecności spowodowane chorobą
+
+**Opis sytuacji:** Osoba opuszcza spotkania z powodu leczenia. Prowadzący udostępnia materiały, proponuje indywidualny powrót i nie domaga się ujawniania diagnozy przed grupą.
+
+**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+
 
 Uczestnik może przerwać zajęcia z przyczyn zdrowotnych, rodzinnych, ekonomicznych, migracyjnych albo z powodu kryzysu wiary. Powrót nie powinien automatycznie wymagać piętnowania lub publicznego tłumaczenia swojej historii. Kompetencje można ocenić w sposób indywidualny i zaproponować uzupełnienie braków. Formacja jest otwarta na zmianę tempa i sposobu uczestnictwa, zachowując jednocześnie uczciwe cele dydaktyczne.
 
@@ -68,6 +134,18 @@ Każdy uczestnik wnosi wcześniej ukształtowane skojarzenia dotyczące modlitwy
 
 ### 8. Pamięć długotrwała i przywoływanie wiedzy
 
+
+#### Tabela. Metody uczenia
+
+| Metoda | Zaleta | Ograniczenie |
+| --- | --- | --- |
+| Powtórki rozłożone w czasie | Przywołanie treści | Wymagają planu |
+| Testowanie próbne | Ujawnienie luki | Nie zastępuje rozumienia |
+| Praca ze źródłem | Precyzja interpretacji | Potrzeba odpowiedniego poziomu tekstu |
+| Studia przypadków | Zastosowanie wiedzy | Ryzyko uproszczenia |
+| Dyskusja grupowa | Perspektywy | Potrzebna ochrona przed presją |
+
+
 Badania dydaktyczne opisują korzyści z aktywnego przypominania treści i odpowiednio rozłożonych ćwiczeń. W katechezie można stosować krótkie pytania otwierające kolejne zajęcia i zadania wymagające wyjaśnienia pojęcia własnymi słowami. Istotna jest jakość odpowiedzi i poprawna korekta błędu, a nie bezrefleksyjne recytowanie. Odtwarzanie modlitw i tekstów ma swoje miejsce, ale powinno łączyć się z rozumieniem kontekstu.
 
 **Zadanie ćwiczeniowe.** Po tygodniu poproś o odtworzenie znaczenia słowa «sakrament», a następnie o zastosowanie definicji do nowej sytuacji. Rozróżnij pamięć formuły od rozumienia.
@@ -75,6 +153,14 @@ Badania dydaktyczne opisują korzyści z aktywnego przypominania treści i odpow
 **Kryterium weryfikacji:** prowadzący ocenia poprawność rozpoznania pojęć, uzasadnienie wyboru i jakość pracy ze źródłem. Jeśli temat obejmuje prawo, zdrowie lub ochronę osób, uczestnik musi dodatkowo wskazać granicę odpowiedzialności katechety i właściwy sposób uzyskania specjalistycznej pomocy. W żadnym z tych zadań ocena nie zależy od ujawnienia praktyk religijnych uczestnika.
 
 ### 9. Motywacja autonomiczna a presja
+
+
+#### Przypadek 10. Nacisk na deklaracje wiary
+
+**Opis sytuacji:** Koordynator chce raportu o liczbie «nawróceń». Zespół wyjaśnia, że uczciwe mierniki dotyczą jakości nauczania, dostępności i bezpieczeństwa, nie wewnętrznych decyzji.
+
+**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+
 
 Udział w kursie może wynikać z zainteresowania, poczucia obowiązku, oczekiwań rodziny albo potrzeby wspólnoty. Uczenie staje się bardziej trwałe, gdy uczestnik rozumie cel i ma możliwość wyboru sposobu pracy. Teoria autodeterminacji podkreśla rolę autonomii, kompetencji i więzi, ale jej wyniki należy stosować jako wskazówki pedagogiczne, a nie dowód mechanizmów łaski. Zawstydzanie i przymus mogą zakłócać proces.
 
@@ -108,6 +194,40 @@ Długotrwały rozwój można dokumentować zestawem wytworów: mapą pojęć, sc
 
 ### 13. Formacja po sakramencie
 
+
+#### Tabela. Przebieg po sakramencie
+
+| Moment | Działanie | Granice |
+| --- | --- | --- |
+| Przed celebracją | Poznanie nauki i norm | Brak automatycznej decyzji |
+| Celebracja | Udział zgodny z tradycją | Nie jest to czynność kursowa |
+| Po celebracji | Mistagogia i rozmowa | Dobrowolne pytania |
+| W dalszym życiu | Formacja permanentna | Otwartość na powrót |
+
+
+
+#### Schemat 5. Mistagogia
+
+```mermaid
+flowchart LR
+ A[Przed sakramentem] --> B[Celebracja]
+ B --> C[Mistagogia]
+ C --> D[Formacja ciągła]
+ D --> E[Nowe potrzeby]
+ E --> C
+```
+
+Opis tekstowy: węzły określają kolejne decyzje lub działania, a strzałki pokazują, kiedy proces powraca do wcześniejszego zagadnienia. Diagram stanowi uproszczenie dydaktyczne, nie procedurę przyjmowania sakramentów.
+
+
+
+#### Przypadek 3. Przygotowanie i koniec uczestnictwa
+
+**Opis sytuacji:** Po bierzmowaniu młodzież nie chce kontynuować cyklu. Zamiast publicznych ocen moralnych organizator zbiera anonimową opinię i proponuje otwarte działania związane z pytaniami uczestników.
+
+**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+
+
 Przygotowanie do przyjęcia sakramentu nie wyczerpuje nauki o jego znaczeniu. Mistagogia pozwala powrócić do doświadczenia celebracji, tekstów biblijnych i odpowiedzialności wspólnotowej. Po chrzcie, bierzmowaniu czy małżeństwie mogą pojawiać się nowe pytania. Nie należy utożsamiać opuszczenia określonej grupy po uroczystości z automatycznym niepowodzeniem osobistym; potrzebne są dostępne formy kontynuacji.
 
 **Zadanie ćwiczeniowe.** Zaplanuj trzy otwarte spotkania po bierzmowaniu, skupione na pytaniach uczestników, liturgii i praktyce wolontariatu, bez obowiązku ujawniania przeżyć.
@@ -116,6 +236,14 @@ Przygotowanie do przyjęcia sakramentu nie wyczerpuje nauki o jego znaczeniu. Mi
 
 ### 14. Wspólnota i relacje wychowawcze
 
+
+#### Przypadek 11. Wspólnota nie akceptuje pytania
+
+**Opis sytuacji:** Uczeń ma wątpliwości co do interpretacji tekstu i słyszy, że pytanie świadczy o słabości moralnej. Prowadzący przywraca zasady merytorycznej rozmowy i wskazuje tekst pierwotny.
+
+**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+
+
 Wiedza może być przekazywana indywidualnie, lecz chrześcijańska formacja obejmuje także doświadczenie życia wspólnotowego. Uczestnik spotyka osoby różnego wieku i przeżyć, uczy się odpowiedzialności i współpracy. Jednocześnie wspólnota może wywierać presję, dlatego ważne są zasady godności, przejrzystości i bezpiecznego reagowania na krzywdę. Poczucie przynależności nie może zależeć od publicznego ujawniania wrażliwych informacji.
 
 **Zadanie ćwiczeniowe.** Grupa realizuje projekt pomocy sąsiedzkiej. Sukces ocenia się według jakości rozpoznania potrzeb i ochrony prywatności, nie liczby deklaracji religijnych.
@@ -123,6 +251,17 @@ Wiedza może być przekazywana indywidualnie, lecz chrześcijańska formacja obe
 **Kryterium weryfikacji:** prowadzący ocenia poprawność rozpoznania pojęć, uzasadnienie wyboru i jakość pracy ze źródłem. Jeśli temat obejmuje prawo, zdrowie lub ochronę osób, uczestnik musi dodatkowo wskazać granicę odpowiedzialności katechety i właściwy sposób uzyskania specjalistycznej pomocy. W żadnym z tych zadań ocena nie zależy od ujawnienia praktyk religijnych uczestnika.
 
 ### 15. Rola rodziny i międzypokoleniowości
+
+
+#### Tabela. Rola rodziny i wspólnoty
+
+| Środowisko | Możliwe wsparcie | Granica |
+| --- | --- | --- |
+| Rodzice | Rozmowa i przykład | Bez przymusu |
+| Seniorzy | Przekaz doświadczeń | Bez uogólniania |
+| Parafia | Wspólnota i mistagogia | Właściwa kompetencja sakramentalna |
+| Ośrodek online | Materiały i kontakt | Ochrona danych |
+
 
 Rodzina może wspierać rozwój wiary przez rozmowę, przykład i wspólne praktyki, lecz jej członkowie pozostają odrębnymi osobami. Program wielopokoleniowy musi respektować tempo rozwoju dzieci, doświadczenia seniorów i indywidualne granice. Rodzina z trudnościami organizacyjnymi nie powinna być z góry uznawana za mniej wartościową. Włączenie rodzin wymaga jasnego celu i alternatyw, gdy udział wspólny nie jest możliwy lub bezpieczny.
 
@@ -148,6 +287,14 @@ Symbol sakramentalny wiąże element materialny, czynność liturgiczną i znacz
 
 ### 18. Katecheza a osobisty kryzys
 
+
+#### Przypadek 12. Powrót po doświadczeniu przemocy
+
+**Opis sytuacji:** Osoba odchodzi z grupy po krzywdzącym doświadczeniu. Organizator nie wymusza powrotu i zapewnia dostęp do właściwej ścieżki zgłoszenia i pomocy.
+
+**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+
+
 Kryzys wiary, utrata bliskiego lub rozczarowanie instytucją może przerwać dotychczasową formację. Prowadzący nie musi natychmiast rozstrzygać wszystkich pytań, ale powinien wysłuchać i wskazać uczciwe źródła. Gdy pojawia się zagrożenie zdrowia, przemoc czy silne cierpienie, potrzebna jest odpowiednia pomoc. Edukacja religijna nie zastępuje psychoterapii, interwencji kryzysowej i leczenia.
 
 **Zadanie ćwiczeniowe.** Osoba po stracie nie chce uczestniczyć w celebracji. Przygotuj zaproszenie do bezpiecznej rozmowy i zaoferuj możliwość odłożenia decyzji o dalszym kontakcie.
@@ -155,6 +302,32 @@ Kryzys wiary, utrata bliskiego lub rozczarowanie instytucją może przerwać dot
 **Kryterium weryfikacji:** prowadzący ocenia poprawność rozpoznania pojęć, uzasadnienie wyboru i jakość pracy ze źródłem. Jeśli temat obejmuje prawo, zdrowie lub ochronę osób, uczestnik musi dodatkowo wskazać granicę odpowiedzialności katechety i właściwy sposób uzyskania specjalistycznej pomocy. W żadnym z tych zadań ocena nie zależy od ujawnienia praktyk religijnych uczestnika.
 
 ### 19. Informacja zwrotna bez upokarzania
+
+
+#### Tabela. Formy informacji zwrotnej
+
+| Forma | Przykład | Błąd |
+| --- | --- | --- |
+| Ustna | Jedna wskazówka po zadaniu | Zawstydzanie |
+| Pisemna | Komentarz do źródła | Ocena osoby |
+| Rówieśnicza | Karta oceny rubryką | Publiczna presja |
+| Automatyczna | Wyjaśnienie po quizie | Tylko komunikat «źle» |
+
+
+
+#### Schemat 4. Informacja zwrotna
+
+```mermaid
+flowchart TD
+ A[Uczeń odpowiada] --> B{Poprawność?}
+ B -->|Wystarczająca| C[Zastosowanie w nowym kontekście]
+ B -->|Wymaga korekty| D[Wyjaśnienie źródła]
+ D --> E[Powtórzenie z innym przykładem]
+ E --> B
+```
+
+Opis tekstowy: węzły określają kolejne decyzje lub działania, a strzałki pokazują, kiedy proces powraca do wcześniejszego zagadnienia. Diagram stanowi uproszczenie dydaktyczne, nie procedurę przyjmowania sakramentów.
+
 
 Komentarz oceniający powinien odnosić się do konkretnego zadania, a nie wartości osoby. Dobra praktyka obejmuje uznanie poprawnej części odpowiedzi, wskazanie błędu, dostarczenie źródła i zadanie pozwalające przećwiczyć korektę. Publiczne porównywanie uczestników lub zawstydzanie utrudnia uczenie. W ocenie edukacyjnej warto stosować język neutralny, rozwojowy i oparty na obserwacji.
 
@@ -188,6 +361,17 @@ Metoda indukcyjna może rozpoczynać się od doświadczenia, pytania i przykład
 
 ### 23. Ewaluacja procesu a sukces instytucji
 
+
+#### Tabela. Zasady pomiaru
+
+| Wskaźnik | Do czego służy | Czego nie dowodzi |
+| --- | --- | --- |
+| Frekwencja | Organizacja zajęć | Poziomu wiary |
+| Quiz | Opanowanie treści | Świętości |
+| Portfolio | Rozwój argumentacji | Ważności sakramentu |
+| Feedback | Jakość dydaktyki | Zbawienia uczestników |
+
+
 Nie należy mierzyć jakości katechezy jedynie liczbą zapisanych osób, obecnością na uroczystościach czy deklaracjami wiary. Sensowne wskaźniki obejmują rzetelność materiałów, dostępność, bezpieczeństwo, możliwość zadawania pytań, jakość informacji zwrotnej i rozwój kompetencji poznawczych. Uczestnicy są podmiotami, nie wskaźnikami konwersji. Dane o frekwencji mogą służyć logistyce, ale nie dowodzą jakości duchowej formacji.
 
 **Zadanie ćwiczeniowe.** Zaprojektuj raport łączący satysfakcję uczestników, wyniki zadań, wnioski audytu bezpieczeństwa i plan korekty materiałów.
@@ -196,6 +380,34 @@ Nie należy mierzyć jakości katechezy jedynie liczbą zapisanych osób, obecno
 
 ### 24. Cykliczny model doskonalenia zajęć
 
+
+#### Tabela. Cykl dydaktyczny
+
+| Etap | Pytanie | Ślad |
+| --- | --- | --- |
+| Diagnoza | Co jest już znane? | Anonimowy quiz |
+| Plan | Jaki cel ma sens? | Scenariusz |
+| Działanie | Co wykonano? | Praca uczestnika |
+| Ocena | Co wymaga poprawy? | Informacja zwrotna |
+| Korekta | Jak zmienić kolejne zajęcia? | Nowa wersja materiału |
+
+
+
+#### Schemat 1. Cykl doskonalenia
+
+```mermaid
+flowchart TD
+  A[Rozpoznanie potrzeb] --> B[Cel i źródło]
+  B --> C[Spotkanie i ćwiczenie]
+  C --> D[Sprawdzenie rozumienia]
+  D --> E[Informacja zwrotna]
+  E --> F[Korekta planu]
+  F --> B
+```
+
+Opis tekstowy: węzły określają kolejne decyzje lub działania, a strzałki pokazują, kiedy proces powraca do wcześniejszego zagadnienia. Diagram stanowi uproszczenie dydaktyczne, nie procedurę przyjmowania sakramentów.
+
+
 Proces formacji może działać jak cykl: rozpoznanie potrzeb, plan, realizacja, sprawdzenie rozumienia, informacja zwrotna, korekta i kolejny etap. Ten porządek jest narzędziem organizacyjnym, nie modelem łaski. Nie każde działanie daje natychmiast mierzalny wynik. Katecheta powinien zostawiać przestrzeń na ciszę, refleksję i osobistą decyzję bez pozornej kontroli.
 
 **Zadanie ćwiczeniowe.** Po trzech zajęciach analiza anonimowych prac wykazuje błąd w definicji sakramentu. Prowadzący poprawia przykład i wraca do tematu na następnym spotkaniu.
@@ -203,6 +415,24 @@ Proces formacji może działać jak cykl: rozpoznanie potrzeb, plan, realizacja,
 **Kryterium weryfikacji:** prowadzący ocenia poprawność rozpoznania pojęć, uzasadnienie wyboru i jakość pracy ze źródłem. Jeśli temat obejmuje prawo, zdrowie lub ochronę osób, uczestnik musi dodatkowo wskazać granicę odpowiedzialności katechety i właściwy sposób uzyskania specjalistycznej pomocy. W żadnym z tych zadań ocena nie zależy od ujawnienia praktyk religijnych uczestnika.
 
 ### 25. Długofalowy projekt na 3, 6 i 12 miesięcy
+
+
+#### Tabela. Kalendarz 3/6/12 miesięcy
+
+| Horyzont | Treść | Zadanie | Weryfikacja |
+| --- | --- | --- | --- |
+| 3 miesiące | Podstawy sakramentów | Mapa definicji | Pytania kontrolne |
+| 6 miesięcy | Doktryna i źródła | Porównanie dokumentów | Ocena argumentacji |
+| 12 miesięcy | Synteza i zastosowanie | Projekt katechetyczny | Portfolio i audyt |
+
+
+
+#### Przypadek 5. Rodzina żąda szybkiego certyfikatu
+
+**Opis sytuacji:** Bliscy wymagają natychmiastowego zaliczenia na podstawie jednego testu. Prowadzący wyjaśnia zakres certyfikatu kursowego i odrębne wymagania właściwej wspólnoty.
+
+**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+
 
 Planowanie na kilku horyzontach ułatwia odróżnienie krótkiego celu poznawczego od rozwoju szerszych kompetencji. Po trzech miesiącach można sprawdzić podstawowe definicje, po sześciu zdolność porównywania dokumentów, po dwunastu planowania własnego uczenia się. Nie należy zakładać, że każdy uczestnik osiągnie tę samą intensywność religijnej praktyki. Cele organizacyjne trzeba uzgadniać z rzeczywistymi możliwościami uczestników.
 
@@ -220,6 +450,50 @@ Rok liturgiczny daje okazję do powracania do podstaw wiary w kolejnych kontekst
 
 ### 27. Ścieżki indywidualne i grupowe
 
+
+#### Tabela. Dostępność kursu
+
+| Sytuacja | Dostosowanie | Cel |
+| --- | --- | --- |
+| Praca zmianowa | Asynchroniczne lekcje | Utrzymanie tempa |
+| Trudności wzrokowe | Czytelne formaty | Równoważny dostęp |
+| Brak stałego internetu | Materiały offline | Ciągłość |
+| Trudny okres rodzinny | Możliwość przerwy | Bezpieczny powrót |
+
+
+
+#### Schemat 3. Możliwe drogi po module
+
+```mermaid
+flowchart TD
+  A[Zakończenie modułu] --> B{Jaka potrzeba?}
+  B -->|Pogłębienie| C[Nowe źródła]
+  B -->|Wątpliwość| D[Dialog i konsultacja]
+  B -->|Przerwa| E[Bezpieczna ścieżka powrotu]
+  C --> F[Udział dobrowolny]
+  D --> F
+  E --> F
+```
+
+Opis tekstowy: węzły określają kolejne decyzje lub działania, a strzałki pokazują, kiedy proces powraca do wcześniejszego zagadnienia. Diagram stanowi uproszczenie dydaktyczne, nie procedurę przyjmowania sakramentów.
+
+
+
+#### Przypadek 6. Migracja i zmiana wspólnoty
+
+**Opis sytuacji:** Uczestnik przeprowadza się za granicę. Program zapewnia opis ukończonych modułów oraz źródeł, bez sugerowania, że dokument stanowi sakramentalne upoważnienie.
+
+**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+
+
+
+#### Przypadek 8. Osoba z niepełnosprawnością wzroku
+
+**Opis sytuacji:** Schemat procesu jest dostępny wyłącznie jako obraz bez opisu. Redaktor przygotowuje alternatywną wersję tekstową i testuje czytelność.
+
+**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+
+
 Jeden plan kursu nie odpowiada wszystkim. Osoby pracujące zmianowo potrzebują elastycznych terminów, osoby z niepełnosprawnościami odpowiednio dostępnych materiałów, a niektórzy uczestnicy wolą rozmowę indywidualną przed udziałem w grupie. Indywidualizacja oznacza zmianę sposobu osiągnięcia celu, nie automatyczne obniżenie jakości nauczania lub niejawne różnicowanie godności. Uzgodnione modyfikacje powinny być odnotowane tylko w niezbędnym zakresie.
 
 **Zadanie ćwiczeniowe.** Zaproponuj trzy ścieżki do tego samego rezultatu: spotkanie na żywo, naukę asynchroniczną z informacją zwrotną i konsultację indywidualną.
@@ -228,6 +502,42 @@ Jeden plan kursu nie odpowiada wszystkim. Osoby pracujące zmianowo potrzebują 
 
 ### 28. Środowisko cyfrowe i Moodle
 
+
+#### Tabela. Moodle i pliki kursu
+
+| Komponent | Cel | Wymóg weryfikacji |
+| --- | --- | --- |
+| Markdown | Tekst lekcji | Spójność nagłówków |
+| Mermaid | Diagram procesu | Renderowanie i opis |
+| Quiz | Test poznawczy | Poprawność odpowiedzi |
+| Forum | Pytania i dialog | Moderacja |
+| Materiały wideo | Wizualizacja | Link i licencja |
+
+
+
+#### Schemat 6. Publikowanie kursu
+
+```mermaid
+flowchart TD
+ A[Źródła i doktryna] --> B[Konspekt]
+ B --> C[Zadanie]
+ C --> D[Audyt bezpieczeństwa]
+ D --> E[Test Moodle]
+ E --> F[Publikacja]
+ F --> G[Ocena i aktualizacja]
+```
+
+Opis tekstowy: węzły określają kolejne decyzje lub działania, a strzałki pokazują, kiedy proces powraca do wcześniejszego zagadnienia. Diagram stanowi uproszczenie dydaktyczne, nie procedurę przyjmowania sakramentów.
+
+
+
+#### Przypadek 9. Sztuczne zaliczanie aktywności w Moodle
+
+**Opis sytuacji:** Uczestnik automatycznie otrzymuje ukończenie przez obejrzenie filmu bez zadania. Projektant oddziela odtworzenie materiału od realnego sprawdzenia rozumienia.
+
+**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+
+
 Platforma Moodle może wspierać ciągłość przez moduły, fora, quizy próbne, zadania oraz śledzenie ukończenia aktywności. Automatyczny status «zaliczone» nie jest dowodem duchowej dojrzałości ani dopuszczenia do sakramentu. Warto skonfigurować możliwość poprawy, jasne warunki dostępu i sensowną retencję danych. Przed publikacją należy przetestować treści, diagramy Mermaid i zasoby dostępności na rzeczywistej wersji platformy.
 
 **Zadanie ćwiczeniowe.** Projekt instrukcji importu zawiera mapowanie nagłówków Markdown na rozdziały, obsługę plików SVG, opisy alternatywne i osobną procedurę weryfikacji linków.
@@ -235,6 +545,14 @@ Platforma Moodle może wspierać ciągłość przez moduły, fora, quizy próbne
 **Kryterium weryfikacji:** prowadzący ocenia poprawność rozpoznania pojęć, uzasadnienie wyboru i jakość pracy ze źródłem. Jeśli temat obejmuje prawo, zdrowie lub ochronę osób, uczestnik musi dodatkowo wskazać granicę odpowiedzialności katechety i właściwy sposób uzyskania specjalistycznej pomocy. W żadnym z tych zadań ocena nie zależy od ujawnienia praktyk religijnych uczestnika.
 
 ### 29. Weryfikacja jakości treści w czasie
+
+
+#### Przypadek 7. Błąd wykryty po publikacji
+
+**Opis sytuacji:** Katecheta odnajduje nieprawidłowy odnośnik do KPK. Koryguje materiał, aktualizuje rejestr i przekazuje wyjaśnienie osobom, których wiedza mogła zostać dotknięta błędem.
+
+**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+
 
 Dokumenty kościelne mogą wymagać odczytania zmian, a przepisy prawa kanonicznego i ustawodawstwa świeckiego kontroli aktualnego stanu. Wieloletni kurs powinien przechowywać daty weryfikacji oraz odróżniać treści stałe od zmiennych. Link zewnętrzny może zniknąć, a tłumaczenie może ulec korekcie. System audytu powinien oznaczać, kiedy i przez kogo sprawdzono przytoczony fragment, oraz jakie działania pozostały otwarte.
 
@@ -276,6 +594,28 @@ W programie można ćwiczyć rozpoznawanie uczciwego zachowania, argumentowanie 
 
 ### 34. Siedem sakramentów jako powracający rdzeń
 
+
+#### Tabela. Siedem sakramentów jako cykl
+
+| Sakrament | Pytanie wstępne | Dalszy temat |
+| --- | --- | --- |
+| Chrzest | Czym jest nowe życie? | Inicjacja i wspólnota |
+| Bierzmowanie | Kim jest Duch Święty? | Świadectwo i odpowiedzialność |
+| Eucharystia | Czym jest dziękczynienie? | Liturgia i komunia |
+| Pokuta | Co znaczy nawrócenie? | Sumienie i naprawa szkody |
+| Namaszczenie | Jak troszczyć się o chorego? | Nadzieja i opieka |
+| Święcenia | Czym jest powołanie? | Teologia i normy kanoniczne |
+| Małżeństwo | Czym jest wolna zgoda? | Wierność i troska |
+
+
+
+#### Przypadek 14. Siedem sakramentów jako odrębne szufladki
+
+**Opis sytuacji:** Program wymaga siedmiu definicji bez połączenia między nimi. Zespół dodaje wspólne pojęcia i mapę relacji, zachowując specyfikę każdego sakramentu.
+
+**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+
+
 Każdy z siedmiu sakramentów może być omawiany etapowo: świadectwa biblijne, historia, znaczenie znaku, doktryna, normy i życie wspólnoty. Związki między nimi pomagają zrozumieć całość, a nie siedem odizolowanych definicji. Uczeń wraca do pojęć łaski, przymierza i wspólnoty w kolejnych rozdziałach. W autorskim modelu symboliki cnót należy jawnie wskazywać odmienny status wobec katolickiego sakramentarium.
 
 **Zadanie ćwiczeniowe.** Przygotuj mapę siedmiu sakramentów z trzema wspólnymi pytaniami i dwoma unikatowymi dla każdego, bez mieszania kompetencji udzielania.
@@ -298,279 +638,7 @@ Katecheza rozumiana jako proces pozostawia miejsce na powrót, korektę, zmianę
 
 **Kryterium weryfikacji:** prowadzący ocenia poprawność rozpoznania pojęć, uzasadnienie wyboru i jakość pracy ze źródłem. Jeśli temat obejmuje prawo, zdrowie lub ochronę osób, uczestnik musi dodatkowo wskazać granicę odpowiedzialności katechety i właściwy sposób uzyskania specjalistycznej pomocy. W żadnym z tych zadań ocena nie zależy od ujawnienia praktyk religijnych uczestnika.
 
-## Przebieg 2. Modele planowania i narzędzia
-
-### Tabela. Kształcenie a formacja
-
-| Wymiar | Sprawdzalne w kursie | Poza oceną testową |
-| --- | --- | --- |
-| Wiedza | Definicje, klasyfikacja źródeł | Osobista wiara |
-| Umiejętność | Rozwiązanie kazusu | Łaska sakramentalna |
-| Postawa proceduralna | Bezpieczne prowadzenie rozmowy | Stan sumienia |
-| Udział | Obecność na zajęciach | Wierność religijna |
-
-### Tabela. Cykl dydaktyczny
-
-| Etap | Pytanie | Ślad |
-| --- | --- | --- |
-| Diagnoza | Co jest już znane? | Anonimowy quiz |
-| Plan | Jaki cel ma sens? | Scenariusz |
-| Działanie | Co wykonano? | Praca uczestnika |
-| Ocena | Co wymaga poprawy? | Informacja zwrotna |
-| Korekta | Jak zmienić kolejne zajęcia? | Nowa wersja materiału |
-
-### Tabela. Metody uczenia
-
-| Metoda | Zaleta | Ograniczenie |
-| --- | --- | --- |
-| Powtórki rozłożone w czasie | Przywołanie treści | Wymagają planu |
-| Testowanie próbne | Ujawnienie luki | Nie zastępuje rozumienia |
-| Praca ze źródłem | Precyzja interpretacji | Potrzeba odpowiedniego poziomu tekstu |
-| Studia przypadków | Zastosowanie wiedzy | Ryzyko uproszczenia |
-| Dyskusja grupowa | Perspektywy | Potrzebna ochrona przed presją |
-
-### Tabela. Kalendarz 3/6/12 miesięcy
-
-| Horyzont | Treść | Zadanie | Weryfikacja |
-| --- | --- | --- | --- |
-| 3 miesiące | Podstawy sakramentów | Mapa definicji | Pytania kontrolne |
-| 6 miesięcy | Doktryna i źródła | Porównanie dokumentów | Ocena argumentacji |
-| 12 miesięcy | Synteza i zastosowanie | Projekt katechetyczny | Portfolio i audyt |
-
-### Tabela. Formy informacji zwrotnej
-
-| Forma | Przykład | Błąd |
-| --- | --- | --- |
-| Ustna | Jedna wskazówka po zadaniu | Zawstydzanie |
-| Pisemna | Komentarz do źródła | Ocena osoby |
-| Rówieśnicza | Karta oceny rubryką | Publiczna presja |
-| Automatyczna | Wyjaśnienie po quizie | Tylko komunikat «źle» |
-
-### Tabela. Przebieg po sakramencie
-
-| Moment | Działanie | Granice |
-| --- | --- | --- |
-| Przed celebracją | Poznanie nauki i norm | Brak automatycznej decyzji |
-| Celebracja | Udział zgodny z tradycją | Nie jest to czynność kursowa |
-| Po celebracji | Mistagogia i rozmowa | Dobrowolne pytania |
-| W dalszym życiu | Formacja permanentna | Otwartość na powrót |
-
-### Tabela. Dostępność kursu
-
-| Sytuacja | Dostosowanie | Cel |
-| --- | --- | --- |
-| Praca zmianowa | Asynchroniczne lekcje | Utrzymanie tempa |
-| Trudności wzrokowe | Czytelne formaty | Równoważny dostęp |
-| Brak stałego internetu | Materiały offline | Ciągłość |
-| Trudny okres rodzinny | Możliwość przerwy | Bezpieczny powrót |
-
-### Tabela. Rola rodziny i wspólnoty
-
-| Środowisko | Możliwe wsparcie | Granica |
-| --- | --- | --- |
-| Rodzice | Rozmowa i przykład | Bez przymusu |
-| Seniorzy | Przekaz doświadczeń | Bez uogólniania |
-| Parafia | Wspólnota i mistagogia | Właściwa kompetencja sakramentalna |
-| Ośrodek online | Materiały i kontakt | Ochrona danych |
-
-### Tabela. Zasady pomiaru
-
-| Wskaźnik | Do czego służy | Czego nie dowodzi |
-| --- | --- | --- |
-| Frekwencja | Organizacja zajęć | Poziomu wiary |
-| Quiz | Opanowanie treści | Świętości |
-| Portfolio | Rozwój argumentacji | Ważności sakramentu |
-| Feedback | Jakość dydaktyki | Zbawienia uczestników |
-
-### Tabela. Moodle i pliki kursu
-
-| Komponent | Cel | Wymóg weryfikacji |
-| --- | --- | --- |
-| Markdown | Tekst lekcji | Spójność nagłówków |
-| Mermaid | Diagram procesu | Renderowanie i opis |
-| Quiz | Test poznawczy | Poprawność odpowiedzi |
-| Forum | Pytania i dialog | Moderacja |
-| Materiały wideo | Wizualizacja | Link i licencja |
-
-### Tabela. Siedem sakramentów jako cykl
-
-| Sakrament | Pytanie wstępne | Dalszy temat |
-| --- | --- | --- |
-| Chrzest | Czym jest nowe życie? | Inicjacja i wspólnota |
-| Bierzmowanie | Kim jest Duch Święty? | Świadectwo i odpowiedzialność |
-| Eucharystia | Czym jest dziękczynienie? | Liturgia i komunia |
-| Pokuta | Co znaczy nawrócenie? | Sumienie i naprawa szkody |
-| Namaszczenie | Jak troszczyć się o chorego? | Nadzieja i opieka |
-| Święcenia | Czym jest powołanie? | Teologia i normy kanoniczne |
-| Małżeństwo | Czym jest wolna zgoda? | Wierność i troska |
-
-### Schemat 1. Cykl doskonalenia
-
-```mermaid
-flowchart TD
-  A[Rozpoznanie potrzeb] --> B[Cel i źródło]
-  B --> C[Spotkanie i ćwiczenie]
-  C --> D[Sprawdzenie rozumienia]
-  D --> E[Informacja zwrotna]
-  E --> F[Korekta planu]
-  F --> B
-```
-
-Opis tekstowy: węzły określają kolejne decyzje lub działania, a strzałki pokazują, kiedy proces powraca do wcześniejszego zagadnienia. Diagram stanowi uproszczenie dydaktyczne, nie procedurę przyjmowania sakramentów.
-
-### Schemat 2. Spirala uczenia się
-
-```mermaid
-flowchart LR
-  A[Wiedza] --> B[Zastosowanie]
-  B --> C[Refleksja]
-  C --> D[Nowe pytania]
-  D --> A
-  E[Doświadczenie wspólnotowe] --> C
-```
-
-Opis tekstowy: węzły określają kolejne decyzje lub działania, a strzałki pokazują, kiedy proces powraca do wcześniejszego zagadnienia. Diagram stanowi uproszczenie dydaktyczne, nie procedurę przyjmowania sakramentów.
-
-### Schemat 3. Możliwe drogi po module
-
-```mermaid
-flowchart TD
-  A[Zakończenie modułu] --> B{Jaka potrzeba?}
-  B -->|Pogłębienie| C[Nowe źródła]
-  B -->|Wątpliwość| D[Dialog i konsultacja]
-  B -->|Przerwa| E[Bezpieczna ścieżka powrotu]
-  C --> F[Udział dobrowolny]
-  D --> F
-  E --> F
-```
-
-Opis tekstowy: węzły określają kolejne decyzje lub działania, a strzałki pokazują, kiedy proces powraca do wcześniejszego zagadnienia. Diagram stanowi uproszczenie dydaktyczne, nie procedurę przyjmowania sakramentów.
-
-### Schemat 4. Informacja zwrotna
-
-```mermaid
-flowchart TD
- A[Uczeń odpowiada] --> B{Poprawność?}
- B -->|Wystarczająca| C[Zastosowanie w nowym kontekście]
- B -->|Wymaga korekty| D[Wyjaśnienie źródła]
- D --> E[Powtórzenie z innym przykładem]
- E --> B
-```
-
-Opis tekstowy: węzły określają kolejne decyzje lub działania, a strzałki pokazują, kiedy proces powraca do wcześniejszego zagadnienia. Diagram stanowi uproszczenie dydaktyczne, nie procedurę przyjmowania sakramentów.
-
-### Schemat 5. Mistagogia
-
-```mermaid
-flowchart LR
- A[Przed sakramentem] --> B[Celebracja]
- B --> C[Mistagogia]
- C --> D[Formacja ciągła]
- D --> E[Nowe potrzeby]
- E --> C
-```
-
-Opis tekstowy: węzły określają kolejne decyzje lub działania, a strzałki pokazują, kiedy proces powraca do wcześniejszego zagadnienia. Diagram stanowi uproszczenie dydaktyczne, nie procedurę przyjmowania sakramentów.
-
-### Schemat 6. Publikowanie kursu
-
-```mermaid
-flowchart TD
- A[Źródła i doktryna] --> B[Konspekt]
- B --> C[Zadanie]
- C --> D[Audyt bezpieczeństwa]
- D --> E[Test Moodle]
- E --> F[Publikacja]
- F --> G[Ocena i aktualizacja]
-```
-
-Opis tekstowy: węzły określają kolejne decyzje lub działania, a strzałki pokazują, kiedy proces powraca do wcześniejszego zagadnienia. Diagram stanowi uproszczenie dydaktyczne, nie procedurę przyjmowania sakramentów.
-
-## Przebieg 3. Analiza przypadków i warsztaty
-
-### Przypadek 1. Bardzo wysoki wynik testu, brak rozumienia
-
-**Opis sytuacji:** Uczeń zna modlitwę na pamięć, lecz nie wyjaśnia jej znaczenia. Program uzupełnia się analizą kontekstu i pytaniem otwartym. Sam dobry wynik pamięciowy nie kończy nauki.
-
-**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
-
-### Przypadek 2. Nieobecności spowodowane chorobą
-
-**Opis sytuacji:** Osoba opuszcza spotkania z powodu leczenia. Prowadzący udostępnia materiały, proponuje indywidualny powrót i nie domaga się ujawniania diagnozy przed grupą.
-
-**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
-
-### Przypadek 3. Przygotowanie i koniec uczestnictwa
-
-**Opis sytuacji:** Po bierzmowaniu młodzież nie chce kontynuować cyklu. Zamiast publicznych ocen moralnych organizator zbiera anonimową opinię i proponuje otwarte działania związane z pytaniami uczestników.
-
-**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
-
-### Przypadek 4. Dorosły powraca po dwudziestu latach
-
-**Opis sytuacji:** Osoba zna podstawowe formuły, ale inaczej rozumie sakramenty. Wykonuje diagnozę kompetencji i wybiera moduły dostosowane do aktualnych pytań.
-
-**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
-
-### Przypadek 5. Rodzina żąda szybkiego certyfikatu
-
-**Opis sytuacji:** Bliscy wymagają natychmiastowego zaliczenia na podstawie jednego testu. Prowadzący wyjaśnia zakres certyfikatu kursowego i odrębne wymagania właściwej wspólnoty.
-
-**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
-
-### Przypadek 6. Migracja i zmiana wspólnoty
-
-**Opis sytuacji:** Uczestnik przeprowadza się za granicę. Program zapewnia opis ukończonych modułów oraz źródeł, bez sugerowania, że dokument stanowi sakramentalne upoważnienie.
-
-**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
-
-### Przypadek 7. Błąd wykryty po publikacji
-
-**Opis sytuacji:** Katecheta odnajduje nieprawidłowy odnośnik do KPK. Koryguje materiał, aktualizuje rejestr i przekazuje wyjaśnienie osobom, których wiedza mogła zostać dotknięta błędem.
-
-**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
-
-### Przypadek 8. Osoba z niepełnosprawnością wzroku
-
-**Opis sytuacji:** Schemat procesu jest dostępny wyłącznie jako obraz bez opisu. Redaktor przygotowuje alternatywną wersję tekstową i testuje czytelność.
-
-**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
-
-### Przypadek 9. Sztuczne zaliczanie aktywności w Moodle
-
-**Opis sytuacji:** Uczestnik automatycznie otrzymuje ukończenie przez obejrzenie filmu bez zadania. Projektant oddziela odtworzenie materiału od realnego sprawdzenia rozumienia.
-
-**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
-
-### Przypadek 10. Nacisk na deklaracje wiary
-
-**Opis sytuacji:** Koordynator chce raportu o liczbie «nawróceń». Zespół wyjaśnia, że uczciwe mierniki dotyczą jakości nauczania, dostępności i bezpieczeństwa, nie wewnętrznych decyzji.
-
-**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
-
-### Przypadek 11. Wspólnota nie akceptuje pytania
-
-**Opis sytuacji:** Uczeń ma wątpliwości co do interpretacji tekstu i słyszy, że pytanie świadczy o słabości moralnej. Prowadzący przywraca zasady merytorycznej rozmowy i wskazuje tekst pierwotny.
-
-**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
-
-### Przypadek 12. Powrót po doświadczeniu przemocy
-
-**Opis sytuacji:** Osoba odchodzi z grupy po krzywdzącym doświadczeniu. Organizator nie wymusza powrotu i zapewnia dostęp do właściwej ścieżki zgłoszenia i pomocy.
-
-**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
-
-### Przypadek 13. Pierwsze spotkanie z katechezą dorosłych
-
-**Opis sytuacji:** Zajęcia rozpoczyna encyklopedyczny wykład bez rozpoznania potrzeb. Prowadzący przeprojektowuje wejście przez pytania uczestników i wspólną analizę dokumentu.
-
-**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
-
-### Przypadek 14. Siedem sakramentów jako odrębne szufladki
-
-**Opis sytuacji:** Program wymaga siedmiu definicji bez połączenia między nimi. Zespół dodaje wspólne pojęcia i mapę relacji, zachowując specyfikę każdego sakramentu.
-
-**Działanie szkoleniowe:** zrekonstruuj potrzeby uczestnika, stan dostępnych informacji, różnicę między obowiązkiem formalnym a dobrowolną kontynuacją, proponowaną formę pracy oraz metodę jej ewaluacji. Dla każdej propozycji wskaż konkretny cel, źródło i znak, że rezultat poznawczy został osiągnięty. **Ważne:** z fikcyjnego kazusu nie należy automatycznie wnioskować o realnym stanie sumienia ani o decyzji sakramentalnej.
+## Warsztaty zbiorcze
 
 ### Zadania do wykonania podczas warsztatów
 
@@ -658,30 +726,9 @@ Opis tekstowy: węzły określają kolejne decyzje lub działania, a strzałki p
 24. Moodle. Dokumentacja platformy — moduły i ocenianie. https://docs.moodle.org/
 25. Autor Kodeksu Kościoła Domowego. Autorski Kodeks Kościoła Domowego i Królestwa Niebieskiego. https://github.com/bartoszruta26-droid/Objawienie/tree/main/codex/md
 
-### Multimedia — zasoby i katalogi
+### Status multimediów
 
-Pierwsze dwa odsyłacze prowadzą do znalezionych nagrań tematycznych; pozostałe wskazują instytucje, kanały lub katalogi. Sama obecność adresu nie oznacza potwierdzenia licencji ani pełnego sprawdzenia zawartości.
-
-1. [Kurs o katechezie — nagranie](https://www.youtube.com/watch?v=bIfPRBgJfY0) — Materiał wideo znaleziony; wymaga audytu treści.
-2. [Catechism of the Catholic Church Course — nagranie](https://www.youtube.com/watch?v=LjeOQ5CzKsY) — Wykład katechizmowy; wymaga audytu treści.
-3. [Vatican News](https://www.youtube.com/@VaticanNews) — Kanał wideo.
-4. [Vatican.va](https://www.vatican.va/) — Dokumenty.
-5. [Vatican News po polsku](https://www.vaticannews.va/pl.html) — Treści i nagrania.
-6. [Watykan — polski indeks papieski](https://www.vatican.va/content/john-paul-ii/pl.html) — Nauczanie Jana Pawła II.
-7. [Konferencja Episkopatu Polski](https://episkopat.pl/) — Informacje instytucjonalne.
-8. [USCCB catechesis](https://www.usccb.org/beliefs-and-teachings/how-we-teach/catechesis) — Materiały dydaktyczne.
-9. [Catholic Bishops' Conference of England and Wales](https://www.cbcew.org.uk/) — Materiały kościelne.
-10. [Vimeo](https://vimeo.com/search) — Katalog wideo.
-11. [Dailymotion](https://www.dailymotion.com/) — Katalog wideo.
-12. [Bilibili](https://www.bilibili.com/) — Katalog wideo.
-13. [Rutube](https://rutube.ru/) — Katalog wideo.
-14. [VKontakte](https://vk.com/) — Serwis społecznościowy.
-15. [Instagram Vatican News](https://www.instagram.com/vaticannews/) — Wpisy.
-16. [Facebook Vatican News](https://www.facebook.com/vaticannews/) — Wpisy.
-17. [Pinterest katecheza](https://www.pinterest.com/search/pins/?q=catechesis) — Inspiracje graficzne.
-18. [Wikimedia Commons](https://commons.wikimedia.org/) — Grafiki z licencją.
-19. [Internet Archive](https://archive.org/) — Materiały historyczne.
-20. [Moodle Docs](https://docs.moodle.org/) — Instrukcje techniczne.
+Usunięto katalogi, strony główne i niepotwierdzone nagrania z zestawu dydaktycznego. Konkretne materiały umieszczono przy zagadnieniach. Kwerenda pozostaje niepełna.
 
 ### Audyt wstępny
 
