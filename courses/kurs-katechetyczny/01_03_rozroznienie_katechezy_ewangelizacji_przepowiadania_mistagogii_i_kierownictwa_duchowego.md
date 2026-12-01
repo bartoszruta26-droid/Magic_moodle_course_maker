@@ -927,3 +927,16 @@ Porównano jednostkę 25 z pełną treścią jednostek 50.2–50.8. Skrócono sz
 ### 50.25. Audyt przypadków, pytań i warsztatów — etap czwarty
 
 Przejrzano dziesięć oznaczonych studiów przypadków, czterdzieści pytań kontrolnych oraz warsztaty z jednostek 19, 28, 34, 39, 42, 47 i 49.7. Rozdzielono cele przypadków 12 i 49.6 (mistagogia po celebracji oraz diagnoza przed pierwszą Komunią), a przypadek 7 odróżniono od problemu prywatności w jednostce 27. Pytania 18 i 30 przekształcono w zadania zastosowania wiedzy. Zachowano pozostałe pytania i warsztaty, których cele są odmienne. Kontrola dotyczy wskazanych jednostek lekcji 1.3, nie wszystkich ćwiczeń w całym kursie.
+
+### 50.26. Audyt bibliograficzny — potwierdzone źródła
+
+Kontrola 1.12.2026 na podstawie tekstów wydawców i indeksowanych fragmentów:
+
+| Źródło | Wynik oraz zastosowanie |
+|---|---|
+| [KKK 1072–1075](https://www.vatican.va/content/catechism/en/part_two.html) | Potwierdzono treść: relacja ewangelizacji, liturgii i katechezy mistagogicznej; jednostki 6, 12 i 50. |
+| [KKK 1117–1121](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_one/article_2/ii_the_sacraments_of_the_church.html) | Potwierdzono rozróżnienie kapłaństwa chrzcielnego i posługi wyświęconych; jednostka 50.7. |
+| [Benedykt XVI, Sacramentum caritatis, 64](https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html) | Potwierdzono aspekt interpretacji znaków i odniesienia celebracji do życia codziennego. |
+| [Roediger i Karpicke, 2006](https://doi.org/10.1111/j.1467-9280.2006.01693.x) | Potwierdzono autorstwo, tytuł, DOI i abstrakt; odtwarzanie wiedzy poprawiało odroczone przypominanie w opisanych eksperymentach. Nie jest to bezpośredni dowód skuteczności konkretnego programu katechezy. |
+
+Pozostałe publikacje wymagają odrębnej kontroli. Nie zalicza się wyników wyszukiwania dotyczących innych artykułów tych samych autorów jako weryfikacji konkretnego przypisu. Pełne teksty badań nie zostały w tym przebiegu zrecenzowane.
