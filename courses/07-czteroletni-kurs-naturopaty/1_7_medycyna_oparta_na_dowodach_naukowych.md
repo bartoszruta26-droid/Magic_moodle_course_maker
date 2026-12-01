@@ -255,4 +255,37 @@ Brak wyniku może zależeć od działań niepożądanych, pogorszenia stanu lub 
 W badaniach klastrowych randomizuje się grupy, np. placówki lub klasy. Wyniki uczestników tego samego klastra mogą być skorelowane. Ignorowanie tej zależności może zaniżać błędy standardowe. Przy równych klastrach przybliżony efekt planu wynosi 1 + (m − 1) × ICC. Dla 20 osób i ICC 0,05 wynosi 1,95. Projekt wymaga odpowiedniego uwzględnienia liczby klastrów i ich zróżnicowania.
 
 
+## 1.7.37. Badania krzyżowe
+
+W badaniu krzyżowym uczestnik otrzymuje interwencje w różnych okresach. Konstrukcja jest użyteczna przy względnie stabilnym stanie i odwracalnym efekcie. Efekt przeniesienia, zmiana stanu w czasie oraz kolejność interwencji mogą zaburzać interpretację. Nie należy projektować okresów odstawienia niezbędnego leczenia bez odpowiedniej oceny klinicznej i etycznej.
+
+## 1.7.38. Metaanaliza sieciowa
+
+Metaanaliza sieciowa łączy porównania bezpośrednie i pośrednie. Jej wiarygodność zależy m.in. od przechodniości: populacje i modyfikatory efektu muszą być dostatecznie porównywalne. Ranking interwencji nie zastępuje oceny pewności dowodów, wielkości efektu i szkód.
+
+```mermaid
+flowchart LR
+ A[Standardowa opieka] --- B[Interwencja ruchowa]
+ A --- C[Interwencja edukacyjna]
+ B -. Porównanie pośrednie .- C
+```
+
+## 1.7.39. Ocena ekonomiczna
+
+Analiza kosztowej efektywności porównuje dodatkowe koszty i dodatkowe wyniki. Hipotetyczny program kosztujący dodatkowo 2000 zł i przynoszący 0,1 QALY daje iloraz 20 000 zł/QALY. Nie przesądza to o finansowaniu: potrzebne są właściwa perspektywa, horyzont czasowy, analiza niepewności i ocena alternatyw.
+
+## 1.7.40. Warsztat krytycznej lektury
+
+Student wybiera badanie dotyczące masażu, ćwiczeń lub fitoterapii. Określa PICO, projekt, ryzyko błędu, wielkość efektu, przedział ufności i możliwość zastosowania wyników. Osobno analizuje szkody oraz konflikty interesów. Wniosek powinien wskazywać zarówno dane wspierające zastosowanie, jak i ograniczenia.
+
+### Materiały do samodzielnej kwerendy
+
+- [Cochrane Training](https://training.cochrane.org/)
+- [YouTube — wykłady o diagramach przyczynowych](https://www.youtube.com/results?search_query=causal+inference+directed+acyclic+graphs+lecture)
+- [YouTube — wykłady o metaanalizie sieciowej](https://www.youtube.com/results?search_query=Cochrane+network+meta+analysis+webinar)
+- [Rutube — wykłady o medycynie opartej na dowodach](https://rutube.ru/search/?query=доказательная%20медицина)
+
+Adresy społecznościowe są propozycjami wyszukiwania, nie zweryfikowanymi nagraniami. Przed wykorzystaniem należy sprawdzić autora, zgodność tematyczną i licencję.
+
+
 **Status:** rozpoczęto opracowanie; materiał wymaga rozbudowy i recenzji.
