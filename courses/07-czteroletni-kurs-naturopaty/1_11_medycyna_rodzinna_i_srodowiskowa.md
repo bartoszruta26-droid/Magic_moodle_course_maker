@@ -1946,3 +1946,53 @@ Czas proponowany: 10 minut. Kursant przekazuje informacje metodą SBAR o osobie 
 
 Proponowany próg dydaktyczny to 8/10 punktów na stację bez błędu krytycznego. Próg wymaga zatwierdzenia przez organizatora kursu i pilotażu. Nie jest normą ustawową ani zwalidowanym progiem egzaminu zawodowego.
 
+
+## Bank pytań egzaminacyjnych z uzasadnieniami
+
+### Pytanie 1. Dlaczego genogram nie jest rozpoznaniem choroby dziedzicznej?
+
+**Odpowiedź wzorcowa:** Przedstawia zgłoszone relacje i historię zdrowia, lecz nie potwierdza wariantu genetycznego ani mechanizmu dziedziczenia. Potrzebna jest ocena kliniczna i ewentualna konsultacja genetyczna.
+
+### Pytanie 2. Jak odróżnić zdolność od wykonania w ICF?
+
+**Odpowiedź wzorcowa:** Zdolność dotyczy wykonania zadania w określonych warunkach oceny, a wykonanie rzeczywistego funkcjonowania w środowisku. Rozbieżność może wskazywać na bariery lub ułatwienia.
+
+### Pytanie 3. Co zrobić przy podejrzeniu zatrucia CO?
+
+**Odpowiedź wzorcowa:** Opuścić zagrożone miejsce, wezwać służby i nie wracać bez potwierdzenia bezpieczeństwa. Nie prowadzić prób ponownej ekspozycji.
+
+### Pytanie 4. Dlaczego dodatni test alergiczny nie wystarcza do rozpoznania alergii?
+
+**Odpowiedź wzorcowa:** Uczulenie immunologiczne nie musi powodować objawów klinicznych. Wynik należy interpretować wraz z wywiadem i oceną specjalisty.
+
+### Pytanie 5. Jak interpretować spadek ryzyka z 12% do 9%?
+
+**Odpowiedź wzorcowa:** Redukcja bezwzględna wynosi 3 punkty procentowe, względna 25%. NNT wynosi około 34 po zaokrągleniu w górę, przy założeniu porównywalnego okresu i punktu końcowego.
+
+### Pytanie 6. Dlaczego gotowanie wody nie rozwiązuje każdego problemu?
+
+**Odpowiedź wzorcowa:** Może ograniczyć zagrożenie mikrobiologiczne, lecz nie usuwa wielu zanieczyszczeń chemicznych. Należy stosować zalecenia właściwych służb.
+
+### Pytanie 7. Jak ocenić rozbieżność list leków?
+
+**Odpowiedź wzorcowa:** Zebrać aktualne opakowania, dawki, wypisy i informacje o faktycznym stosowaniu, a następnie przekazać rozbieżności lekarzowi lub farmaceucie.
+
+### Pytanie 8. Dlaczego tradycyjne stosowanie ziół nie jest równoważne dowodom skuteczności?
+
+**Odpowiedź wzorcowa:** Historia stosowania nie kontroluje efektu placebo, naturalnego przebiegu choroby ani czynników zakłócających. Dowody należy oceniać dla konkretnego preparatu i wskazania.
+
+### Pytanie 9. Jak odróżnić wskaźnik procesu od rezultatu?
+
+**Odpowiedź wzorcowa:** Liczba wizyt opisuje realizację świadczenia, natomiast zmiana samodzielności lub jakości życia opisuje wynik istotny dla osoby.
+
+### Pytanie 10. Kiedy relaksacja wymaga przerwania?
+
+**Odpowiedź wzorcowa:** Na życzenie uczestnika, przy dyskomforcie lub niepokojących objawach. Objawy alarmowe wymagają właściwej pomocy, a nie kontynuowania ćwiczenia.
+
+### Pytanie 11. Dlaczego nie należy proponować mediacji przy aktywnej przemocy?
+
+**Odpowiedź wzorcowa:** Nierównowaga sił i ryzyko odwetu mogą uniemożliwiać bezpieczną, dobrowolną rozmowę. Priorytetem jest bezpieczeństwo i specjalistyczna pomoc.
+
+### Pytanie 12. Jak oceniać kompetencje w OSCE?
+
+**Odpowiedź wzorcowa:** Stosować jednolite instrukcje, obserwowalne kryteria, kalibrację oceniających i wcześniej zdefiniowane błędy krytyczne. Wynik nie zastępuje kwalifikacji ustawowych.
