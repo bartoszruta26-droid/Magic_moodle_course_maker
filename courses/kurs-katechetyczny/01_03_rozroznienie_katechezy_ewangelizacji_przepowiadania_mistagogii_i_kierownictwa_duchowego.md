@@ -972,3 +972,17 @@ Kontrola 1.12.2026. Bruner i Biggs pozostają do sprawdzenia. Rozróżnia się p
 | Rozróżnienie mistagogii i katechezy | Porównanie przypadków 12 i 49.6 | Rozpoznanie odmiennych celów i momentów formacji |
 
 Kontrola 1.12.2026: podstawowy wykaz ośmiu publikacji posiada odnotowane kontrole bibliograficzne. Nie oznacza to pełnej niezależnej recenzji wszystkich tekstów ani dowodu skuteczności całego kursu. Dalszy audyt obejmuje źródła teologiczne, kanoniczne i multimedia.
+
+### 50.30. Konkordancja Catechesi tradendae
+
+Sprawdzono tekst angielski adhortacji Jana Pawła II z 16 października 1979 r. w [archiwum Stolicy Apostolskiej](https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html), 1.12.2026.
+
+| Numery | Zastosowanie w lekcji | Wynik |
+|---|---|---|
+| 5–6 | Chrystocentryzm i odpowiedzialność katechety | Zgodność zakresu; rozwinięcie w lekcji 1.4 |
+| 14–17 | Wolność religijna, odpowiedzialność i metody | Potwierdzono zasadę wolności od przymusu oraz rozróżnienie odpowiedzialności |
+| 18–20 | Jednostki 3–4 i 17 | Potwierdzono odrębność oraz komplementarność katechezy i ewangelizacji |
+| 21–22 | Jednostka 49 | Potwierdzono potrzebę systematycznego nauczania powiązanego z życiem |
+| 23 | Jednostki 25 i 50 | Potwierdzono związek katechezy z liturgią i sakramentami |
+
+Adhortacja nie ustanawia katalogu pięciu form jako zamkniętej klasyfikacji; macierz lekcji jest narzędziem dydaktycznym. Szczegółowa analiza numerów 5–9 należy do lekcji 1.4, bez ponownego rozbudowywania jej w lekcji 1.3. Potwierdzenie powyższych fragmentów nie rozstrzyga statusu innych dokumentów ani wszystkich odsyłaczy lekcji.
