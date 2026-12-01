@@ -83,3 +83,83 @@ Transfer oznacza wykorzystanie poznanej zasady w sytuacji odmiennej od przykład
 - Anderson, Lorin W.; Krathwohl, David R. (red.). A Taxonomy for Learning, Teaching, and Assessing. 2001.
 
 Odsyłacze wymagają końcowej kontroli źródłowej. Kolejne jednostki rozwiną matrycę siedmiu cnót Księgi IVa, prawa Boże, naturalne, rodowe i osobowe, cele dla siedmiu sakramentów, metody oceny oraz warsztaty. Nie oznaczono lekcji jako ukończonej.
+
+## 7. Operacjonalizacja siedmiu cnót według Księgi IVa
+
+W niniejszej lekcji nie powtarzamy wykładu definicyjnego z 1.2. Przedmiotem pracy jest przełożenie katalogu cnót na obserwowalne rezultaty dydaktyczne. Odniesienia sakramentalne, znaki, dary i charyzmaty zachowują kolejność przyjętą w Księdze IVa, kan. 34–52 i 82. Zadania nie stanowią sposobu pomiaru działania Ducha Świętego.
+
+| Cnota | Odniesienie sakramentalne | Znak | Dar | Charyzmat | Rezultat edukacyjny |
+|---|---|---|---|---|---|
+| Pobożność | Małżeństwo | Ziemia | Cierpliwość | Służenie | Uczestnik projektuje podział obowiązków rodzinnych z uwzględnieniem potrzeb każdej osoby |
+| Umiarkowanie | Kapłaństwo | Świeca i ogień | Dociekliwość | Kreatywna inspiracja | Opracowuje plan posługi uwzględniający odpoczynek, kompetencje i ograniczone zasoby |
+| Męstwo | Namaszczenie chorych | Olej | Moc | Czyny mocy | Rozpoznaje sytuację wymagającą wezwania pomocy i potrafi uzasadnić działanie |
+| Sprawiedliwość | Pokuta | Popiół | Miłosierdzie | Uzdrawianie | Proponuje proporcjonalny sposób naprawienia szkody bez wymuszania pojednania |
+| Skrupulatność | Eucharystia | Chleb | Rada | Języki | Weryfikuje źródło informacji i poprawia błędny komunikat |
+| Roztropność | Bierzmowanie | Sól | Rozum | Rozróżnianie duchów | Porównuje możliwe interpretacje i wskazuje dane potrzebne do rozstrzygnięcia |
+| Nadzieja | Chrzest | Woda | Mądrość | Proroctwo | Opracowuje realistyczny plan wsparcia osoby rozpoczynającej nowy etap życia |
+
+### 7.1. Od dyspozycji do zadania
+
+Cnota jest trwałą dyspozycją do dobra, podczas gdy wykonanie ćwiczenia jest pojedynczym zdarzeniem. Nawet poprawne rozwiązanie studium przypadku nie dowodzi trwałości dyspozycji. Prowadzący może oceniać uzasadnienie wyboru, adekwatność środków i gotowość do korekty, ale nie powinien przypisywać uczestnikom stopnia świętości.
+
+Przykład: w ćwiczeniu dotyczącym skrupulatności uczestnik otrzymuje trzy informacje o obrzędzie, z których jedna pochodzi z nieaktualnego dokumentu. Jego zadaniem jest wskazanie daty, zakresu obowiązywania i aktualnego źródła. Nie wymaga się wielokrotnego sprawdzania już rozstrzygniętej kwestii. Kryterium zakończenia stanowi wystarczająca, udokumentowana pewność, a nie subiektywne poczucie całkowitego braku wątpliwości.
+
+## 8. Prawa Boże, naturalne, rodowe i osobowe jako kryteria projektowania celów
+
+W projektowaniu katechezy należy odróżnić źródło normy od jej adresata, zakresu oraz sposobu stosowania. Księga Ia, kan. 1a–11a, stanowi podstawę analizy godności, uczestnictwa, relacji rodzinnych i odpowiedzialności. Odniesienia do Księgi V i Va rozwijają zagadnienie współodpowiedzialności w Rodzie. W zakresie skutków prawnych konieczne jest odrębne ustalenie właściwego porządku prawnego.
+
+| Obszar | Pytanie projektowe | Dowód osiągnięcia celu |
+|---|---|---|
+| Prawo Boże | Jakie dobro wskazuje rozważany tekst? | Interpretacja w kontekście |
+| Prawo naturalne | Jakie dobro osoby wymaga ochrony? | Uzasadnienie oparte na godności i rozumie |
+| Prawo rodowe | Jak rozłożyć odpowiedzialność między pokoleniami? | Plan współpracy uwzględniający możliwości osób |
+| Prawo osobowe | Czy zachowano wolność, prywatność i bezpieczeństwo? | Analiza ryzyka i środków ochronnych |
+| Prawo stanowione | Kto ma kompetencję do określonej czynności? | Wskazanie właściwej normy i jej adresata |
+
+### 8.1. Studium przypadku: plan opieki międzypokoleniowej
+
+Rodzina organizuje pomoc osobie starszej po powrocie ze szpitala. Jeden członek proponuje, aby najmłodszy domownik codziennie rezygnował z zajęć szkolnych na rzecz opieki. Zadanie uczestnika polega na przygotowaniu planu, który uwzględnia głos osoby starszej, prawo dziecka do edukacji i odpoczynku, możliwości dorosłych oraz potrzebę profesjonalnej pomocy medycznej. Nie należy traktować więzi rodowej jako podstawy do zniesienia praw osobowych.
+
+Rezultat: tygodniowy harmonogram z określeniem odpowiedzialności, planem zastępstw i wskazaniem sytuacji wymagających kontaktu z profesjonalistą. Ocena dotyczy wykonalności i sprawiedliwości planu, nie deklaracji o przywiązaniu do rodziny.
+
+## 9. Matryca celów dla siedmiu sakramentów
+
+Matryca służy projektowaniu przygotowania, nie ustalaniu warunków ważności sakramentów. Szczegółowe normy należy omawiać w odpowiednich tomach kursu.
+
+| Sakrament | Poznawczy | Moralny | Duchowy | Społeczny | Praktyczny |
+|---|---|---|---|---|---|
+| Chrzest | Objaśnić Rz 6,3–4 | Rozpoznać godność dziecka | Poznać wyznanie wiary | Określić wsparcie rodziny | Przygotować spotkanie rodziców |
+| Bierzmowanie | Rozróżnić dar i charyzmat | Uzasadnić odpowiedzialną decyzję | Przygotować rozważanie | Zaplanować służbę | Opracować projekt wspólnotowy |
+| Eucharystia | Wyjaśnić strukturę liturgii | Rozpoznać odpowiedzialność za potrzebujących | Poznać modlitwy liturgiczne | Rozważyć jedność wspólnoty | Odczytać tekst liturgiczny |
+| Pokuta | Rozróżnić żal i zadośćuczynienie | Zaproponować naprawę szkody | Poznać rachunek sumienia | Rozróżnić przebaczenie i pojednanie | Rozwiązać fikcyjny przypadek |
+| Namaszczenie chorych | Wyjaśnić cel sakramentu | Chronić godność chorego | Przygotować modlitwę | Zorganizować wsparcie | Rozpoznać potrzebę kontaktu z kapłanem i personelem medycznym |
+| Kapłaństwo | Rozróżnić powołanie, posługę i urząd | Rozpoznać granice kompetencji | Poznać zasady rozeznawania | Zaprojektować służbę | Opracować plan formacji |
+| Małżeństwo | Wyjaśnić znaczenie zgody | Rozpoznać wzajemne prawa | Przygotować dobrowolną modlitwę | Zaplanować współpracę rodzinną | Przećwiczyć negocjowanie obowiązków |
+
+W odniesieniu do kapłaństwa szczegółowe porównanie nauczania Księgi XIII o Bożym nadaniu z katolicką doktryną sakramentu święceń należy do tomu VII. Matryca nie rozstrzyga uznania urzędu ani uprawnień kanonicznych.
+
+## 10. Projektowanie zadań i kryteriów sukcesu
+
+Cel powinien określać czynność uczestnika, warunki jej wykonania oraz kryterium poprawności. Sformułowanie „uczestnik rozumie sprawiedliwość” wymaga doprecyzowania: „na podstawie fikcyjnego przypadku uczestnik identyfikuje szkodę, proponuje dwa środki naprawcze i uzasadnia ich proporcjonalność”.
+
+```mermaid
+flowchart LR
+ A["Cel formacyjny"] --> B["Zadanie"]
+ B --> C["Dowód uczenia się"]
+ C --> D["Informacja zwrotna"]
+ D --> E["Korekta zadania"]
+ E --> B
+```
+
+Warsztat: uczestnicy otrzymują pięć nieprecyzyjnych celów, po jednym dla każdego wymiaru. Przekształcają je w zadania, określają dostępne alternatywy i sprawdzają, czy żaden wskaźnik nie wymaga ujawnienia prywatnych przeżyć. Prowadzący ocenia zgodność zadania z celem, a nie liczbę zastosowanych terminów teologicznych.
+
+### Pytania kontrolne 7–12
+
+7. Dlaczego pojedynczy czyn nie dowodzi trwałej cnoty?
+8. Jak operacjonalizować skrupulatność bez wzmacniania zachowań kompulsyjnych?
+9. Jak rozróżnić źródło normy od jej zakresu obowiązywania?
+10. Jakie prawa osobowe należy uwzględnić w planie opieki rodzinnej?
+11. Dlaczego matryca celów sakramentalnych nie określa ważności sakramentu?
+12. Jakie trzy składniki powinien zawierać mierzalny cel dydaktyczny?
+
+Nota źródłowa: odniesienia do Ksiąg Ia, IVa, V, Va i XIII wykorzystują wcześniej odczytane fragmenty; aktualna redakcja i szczegółowa konkordancja wymagają ponownego sprawdzenia podczas audytu. 
