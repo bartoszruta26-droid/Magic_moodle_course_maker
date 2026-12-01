@@ -888,3 +888,16 @@ Lekcja może zostać przekazana do przeglądu po osiągnięciu merytorycznej kom
 66. Co powinien zrobić nauczyciel, gdy nie zna odpowiedzi na pytanie o normę kanoniczną?
 67. Jak odróżnić kontrolę podobieństwa tekstowego od audytu merytorycznego?
 68. Jakie informacje powinien zawierać raport gotowości rozdziału do przeglądu?
+
+## 45. Materiały audiowizualne do zadań formacyjnych
+
+### 45.1. Dwa nagrania z potwierdzonymi metadanymi
+
+1. **Vatican News – Polski**, [*Jan Paweł II, Teologia ciała: 87. Małżeństwo jako sakrament*](https://www.youtube.com/watch?v=eZSAwF8e4tc), 9 marca 2024. Ćwiczenie do jednostki 39: uczestnik opisuje cel poznawczy przygotowania małżeńskiego, odróżnia wypowiedź źródłową od własnego komentarza i zapisuje znaczniki czasu po samodzielnym odsłuchu.
+2. **Vatican News – Polski**, [*Jan Paweł II, Teologia ciała: 100. Sakramentalność małżeństwa w świetle słów Chrystusa*](https://www.youtube.com/watch?v=jewmy4vPsEw), 4 kwietnia 2024. Ćwiczenie porównawcze: uczestnik zestawia dwie katechezy, wskazuje ciągłość tematyki i formułuje cel z zakresu rozumienia, analizy oraz praktycznego zastosowania.
+
+Metadane pochodzą z wyników wyszukiwania źródłowych stron YouTube. Nie potwierdzono jeszcze pełnego brzmienia nagrań, jakości napisów, możliwości osadzenia w docelowej witrynie ani praw do dalszego wykorzystania. Zadania są autorskimi propozycjami; ich szczegółową zgodność z wypowiedziami Jana Pawła II należy ocenić po odsłuchu. Nie pobiera się i nie kopiuje plików wideo bez odpowiednich uprawnień.
+
+### 45.2. Karta weryfikacji nagrania
+
+Przed zaliczeniem materiału do biblioteki kursu należy zanotować: tytuł, wydawcę, adres, datę publikacji, język, fragment wykorzystany w lekcji, sprawdzenie treści, obecność napisów, możliwość osadzenia i status licencyjny. Jeśli któregokolwiek elementu brakuje, oznaczenie powinno wyraźnie wskazywać niezweryfikowany zakres. Materiały bez transkrypcji wymagają równoważnego zadania tekstowego.
