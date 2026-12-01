@@ -260,11 +260,17 @@ Listy Nowego Testamentu odpowiadają na konkretne problemy wspólnot. Pierwszy L
 
 ### 19. Lekcjonarz a układ Biblii
 
+**Analiza pogłębiona:** Lekcjonarz porządkuje teksty według roku liturgicznego, a nie kolejności ksiąg. W niedziele cyklu A, B i C szczególną rolę odgrywają odpowiednio Mateusz, Marek i Łukasz, natomiast Jan pojawia się w różnych okresach. Uczestnik porównuje czytania konkretnej niedzieli z ich kontekstem w Biblii i wskazuje, jakie znaczenie wynika z liturgicznego zestawienia.
+
+
 Lekcjonarz porządkuje czytania według celebracji i okresów liturgicznych, a nie według kolejności ksiąg. Zestawienie czytań może ukazywać relacje typologiczne i tematyczne. Uczestnik powinien umieć odnaleźć perykopę zarówno w lekcjonarzu, jak i w pełnym wydaniu Biblii oraz przeczytać jej szerszy kontekst.
 
 **Przypadek:** Uczestnik zna jedynie fragment niedzielnego czytania. Odszukuje rozdział, identyfikuje początek i koniec jednostki literackiej oraz wyjaśnia, co wnosi kontekst do interpretacji liturgicznej.
 
 ### 20. Przymierze jako kategoria biblijna
+
+**Analiza pogłębiona:** Przymierze synajskie łączy wyzwolenie z Egiptu z zobowiązaniami wspólnoty. Wj 19–24 przedstawia jego narracyjny i prawny kontekst. Jr 31,31–34 zapowiada nowe przymierze, a Hbr 8 podejmuje ten tekst w argumentacji chrystologicznej. Należy odróżnić pierwotny kontekst prorocki od chrześcijańskiej recepcji, nie negując znaczenia tekstu dla judaizmu.
+
 
 **Materiał multimedialny:** [Covenants](https://bibleproject.com/videos/covenants/) — BibleProject, język angielski. Zestaw Rdz 9, Rdz 17, Wj 34 i 2 Sm 7; wskaż obietnice i zobowiązania. Strona i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełny materiał wymaga recenzji. Źródło pomocnicze, nie Magisterium.
 
@@ -272,6 +278,9 @@ Lekcjonarz porządkuje czytania według celebracji i okresów liturgicznych, a n
 Przymierza z Noem, Abrahamem i Izraelem mają odrębne konteksty narracyjne i teologiczne. W chrześcijańskiej lekturze Nowe Przymierze wiąże się z osobą i dziełem Chrystusa, szczególnie z przekazem ustanowienia Eucharystii w Łk 22,20 i 1 Kor 11,25. Nie należy redukować wszystkich przymierzy do identycznej umowy prawnej.
 
 ### 21. Psalmy w modlitwie Kościoła
+
+**Analiza pogłębiona:** Psalmy lamentacyjne często przechodzą od skargi do prośby i wyznania zaufania, choć nie każdy ma identyczną strukturę. Ps 88 pozostaje szczególnie wyrazistym przykładem modlitwy w cierpieniu. W katechezie nie należy wymagać od uczestnika natychmiastowej zmiany emocji. Analiza literacka rozpoznaje adresata, obrazy, prośby i sposób zakończenia utworu.
+
 
 **Materiał multimedialny:** [Psalms](https://bibleproject.com/videos/psalms/) — BibleProject, język angielski. Opracuj mapę głównych motywów Psałterza. Strona i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełny materiał wymaga recenzji. Źródło pomocnicze, nie Magisterium.
 
@@ -289,14 +298,23 @@ Psałterz obejmuje hymny, lamentacje, dziękczynienia i teksty mądrościowe. La
 
 ### 22. Prorocy i kontekst historyczny
 
+**Analiza pogłębiona:** Amos działał w kontekście nierówności społecznych królestwa północnego. Krytyka kultu w Am 5 nie jest prostym odrzuceniem wszelkiej liturgii, lecz wskazuje na sprzeczność między praktyką religijną a niesprawiedliwością. Uczestnik zestawia ten fragment z Iz 1,10–17 i identyfikuje wspólne motywy, zachowując odrębność kontekstów historycznych.
+
+
 Proroctwo biblijne nie sprowadza się do przewidywania przyszłości. Prorocy interpretują sytuację wspólnoty w świetle przymierza, krytykują niesprawiedliwość i głoszą nadzieję. Przy lekturze Izajasza, Jeremiasza czy Amosa należy uwzględnić kontekst polityczny i społeczny, a następnie odróżnić pierwotne znaczenie od późniejszej recepcji chrześcijańskiej.
 
 ### 23. Przypowieść jako forma nauczania
+
+**Analiza pogłębiona:** Przypowieść o robotnikach w winnicy w Mt 20,1–16 wymaga uwzględnienia jej ram narracyjnych i kontekstu nauczania o królestwie. Nie należy traktować jej jako kompletnego kodeksu prawa pracy. Uczestnik rozpoznaje oczekiwania bohaterów, zaskakujące rozstrzygnięcie i pytanie teologiczne, które opowieść stawia słuchaczowi.
+
 
 Przypowieść wykorzystuje narrację do zakwestionowania utrwalonych założeń słuchacza. Nie każdy element opowieści musi mieć osobny odpowiednik alegoryczny. W Łk 10,25–37 pytanie o bliźniego prowadzi do zmiany perspektywy: istotne jest okazanie miłosierdzia. W ćwiczeniu uczestnik identyfikuje pytanie otwierające, zwrot narracyjny i wezwanie końcowe.
 
 
 ### 24. Apokaliptyka i symbol
+
+**Analiza pogłębiona:** Apokalipsa Jana wykorzystuje obrazy znane z Daniela, Ezechiela i Izajasza. W Ap 13 analiza symbolu bestii powinna uwzględniać kontekst władzy imperialnej i literackie odniesienia do Dn 7. Nie należy identyfikować współczesnych osób z symbolami na podstawie przypadkowych podobieństw. Zadanie obejmuje wskazanie intertekstu, funkcji obrazu i granicy pewności interpretacji.
+
 
 Literatura apokaliptyczna wykorzystuje obrazy, liczby i wizje do przedstawienia konfliktu, sądu i nadziei. Apokalipsę Jana należy czytać z uwzględnieniem sytuacji adresatów i tradycji obrazowania Starego Testamentu. Nie jest uzasadnione automatyczne przypisywanie każdemu symbolowi współczesnej osoby lub daty. Hipotezę interpretacyjną należy odróżnić od treści tekstu.
 
