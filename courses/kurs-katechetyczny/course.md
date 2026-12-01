@@ -46,23 +46,23 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.8. Znaczenie rozumu, sumienia, doświadczenia życiowego i wolności religijnej
 - Plik: `01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md`
-- Status: opracowanie merytoryczne, rozszerzające i redakcyjne (58 753 znaków, 31 zagadnień, 5 diagramów Mermaid, 12 studiów przypadków, 25 źródeł); weryfikacja filmów, części odnośników i importu Moodle pozostają otwarte. [Lekcja 1.8](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md) · [Audyt](audit/01_08_01_10_audyt.md)
+- Status: korekta kontekstowa (57395 znaków); multimedia częściowo dobrane, pełna recenzja i test Moodle otwarte. [Materiał](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md)
 
 #### 1.9. Katecheza jako proces, a nie jednorazowe zaliczenie wiadomości
 - Plik: `01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md`
-- Status: opracowanie merytoryczne, rozszerzające i redakcyjne (65 503 znaków, 36 zagadnień, 6 diagramów Mermaid, 14 studiów przypadków, 25 źródeł); weryfikacja filmów, części odnośników i importu Moodle pozostają otwarte. [Lekcja 1.9](01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md) · [Audyt](audit/01_08_01_10_audyt.md)
+- Status: korekta kontekstowa (64178 znaków); multimedia częściowo dobrane, pełna recenzja i test Moodle otwarte. [Materiał](01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md)
 
 #### 1.10. Kompetencje katechety: wiedza, odpowiedzialność, wiarygodność i świadectwo życia
 - Plik: `01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md`
-- Status: opracowanie merytoryczne, rozszerzające i redakcyjne (62 389 znaków, 35 zagadnień, 6 diagramów Mermaid, 15 studiów przypadków, 25 źródeł); weryfikacja filmów, części odnośników i importu Moodle pozostają otwarte. [Lekcja 1.10](01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md) · [Audyt](audit/01_08_01_10_audyt.md)
+- Status: korekta kontekstowa (61038 znaków); multimedia częściowo dobrane, pełna recenzja i test Moodle otwarte. [Materiał](01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md)
 
 #### 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
 - Plik: `01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md`
-- Status: w opracowaniu (12414 znaków; wymaga rozbudowy, studiów przypadków i weryfikacji multimediów). [Materiał roboczy](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md)
+- Status: korekta kontekstowa (12052 znaków); multimedia częściowo dobrane, pełna recenzja i test Moodle otwarte. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md)
 
 #### 1.12. Ochrona godności i wolności uczestnika katechezy
 - Plik: `01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md`
-- Status: w opracowaniu (11189 znaków; wymaga rozbudowy, studiów przypadków i weryfikacji multimediów). [Materiał roboczy](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
+- Status: korekta kontekstowa (11044 znaków); multimedia częściowo dobrane, pełna recenzja i test Moodle otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
 
 ### Rozdział 2. Źródła wiary i hierarchia autorytetów
 - Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`
@@ -70,7 +70,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.1. Pismo Święte — Stary i Nowy Testament
 - Plik: `02_01_pismo_swiete_stary_i_nowy_testament.md`
-- Status: w opracowaniu (11054 znaków; wymaga rozbudowy, studiów przypadków i weryfikacji multimediów). [Materiał roboczy](02_01_pismo_swiete_stary_i_nowy_testament.md)
+- Status: korekta kontekstowa (10883 znaków); multimedia częściowo dobrane, pełna recenzja i test Moodle otwarte. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
