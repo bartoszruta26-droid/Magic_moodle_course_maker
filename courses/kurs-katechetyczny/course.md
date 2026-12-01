@@ -5904,3 +5904,5 @@ Zachowaj dotychczasowe opracowania przekrojowe oraz korektę tomu VII dotycząc�
 - Uzupełniać wcześniej opracowane lekcje podczas kolejnych audytów. Symboliczne poziomy nie są mapą anatomii ani narzędziem diagnostycznym.
 
 - Dopuszcza się wielokrotne wykorzystanie grafik SVG w różnych jednostkach i rozdziałach, jeśli wspierają omawiane zagadnienie. Preferować warianty kolorystyczne, rozmiarowe i kompozycyjne dostosowane do kontekstu, zachowując identyczne znaczenie merytoryczne, czytelność i kontrast. Rozmiar zmieniać przez skalowanie przy zachowaniu proporcji; warianty palety zapisywać jako osobne pliki z czytelnym sufiksem. Zachowywać ustalone kolory symboliczne tam, gdzie kolor niesie znaczenie. Nie liczyć powtórzeń jako nowych unikatowych diagramów w audycie jakości.
+
+- Każdy merytoryczny diagram przedstawiony na czacie podczas opracowywania kursu należy również zapisać w repozytorium jako plik SVG w `assets/` lub jako diagram Mermaid w pliku Markdown (ewentualnie osobny plik `.mmd`) i osadzić w odpowiedniej jednostce lekcji. Przed zakończeniem przebiegu sprawdzić zapis i odsyłacze; zachować warianty kolorystyczne i rozmiarowe przy ponownym użyciu.
