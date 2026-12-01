@@ -255,3 +255,39 @@ Ocena: poprawność teologiczna 30%, analiza źródeł 30%, zastosowanie praktyc
 12. Sobór Watykański II. Dei Verbum; Lumen gentium; Gaudium et spes.
 
 [Poprzedni rozdział](./01_02_zrodla_wiary_i_hierarchia_autorytetow.md) · [Spis treści](./course.md)
+
+
+---
+
+## 17. Materiały multimedialne i otwarte źródła — przebieg II
+
+Materiały odnalezione w publicznych wynikach wyszukiwania lub wskazane przez instytucje edukacyjne. Filmy są pomocami dydaktycznymi, nie dokumentami normatywnymi. Dostępność odtwarzania i napisów wymaga sprawdzenia przed zajęciami.
+
+| Materiał | Język | Zastosowanie |
+|---|---|---|
+| [Jeden Bóg w trzech Osobach — ZDROWA NAUKKKA #13](https://www.youtube.com/watch?v=kH2YrkKqCXs) | PL | KKK 232–267, części 4–8; analiza współistotności i Filioque |
+| [3MC — Jak możemy zrozumieć Trójcę?](https://www.youtube.com/watch?v=0g3YYr37gg0) | PL | Wprowadzenie i krytyka analogii; link wskazany przez szkołę |
+| [O Trójcy Świętej z dziećmi w kuchni](https://www.youtube.com/watch?v=JcZ8tFY-jDs) | PL | Katecheza rodzinna; link wskazany przez przedszkole i szkołę |
+| [Wierzę w Ducha Świętego — cykl br. Tomasza Mantyka](https://youtu.be/PC6sxtwD6Ig) | PL | Część 7; materiał wskazany przez Stowarzyszenie Pedagogów NATAN |
+| [Wierzę, że pochodzi od Ojca i Syna](https://youtu.be/Plmn5Tw_48Q) | PL | Część 8.1; dialog katolicko-prawosławny |
+| [Uroczystość Trójcy Świętej — pieśni religijne](https://www.youtube.com/watch?v=IhuQMA-Dews) | PL | Analiza tekstów muzycznych jako świadectwa pobożności |
+| [Ilustracja katechetyczna — Pinterest](https://pl.pinterest.com/pin/480266747741170119/) | — | Materiał wskazany w szkolnym konspekcie; przed użyciem sprawdzić dostępność, autora i poprawność symboliki |
+
+### 17.1. Źródła instytucjonalne
+
+- [Watykan — encykliki Jana Pawła II](https://www.vatican.va/content/john-paul-ii/pl/encyclicals.index.html): odszukać Dominum et vivificantem, Dives in misericordia i Fides et ratio.
+- [Audiencja Leona XIV, 20 maja 2026](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260520-udienza-generale.html): liturgia, działanie Ducha i odpowiedzialność moralna.
+- [Konspekt katechezy o Trójcy Świętej — serwis diecezjalny](https://katecheza.diecezja.pl/wp-content/uploads/sites/4/2019/03/Tr%C3%B3jca-%C5%9Awi%C4%99ta-konspekt-P.Piku%C5%82a.pdf): adaptacja metodyki do wieku uczniów.
+- [E-kademia Profesjonalnego Katechety — NATAN](https://natan.pl/e-kademia-profesjonalnego-katechety-2020-gosc-specjalny-br-tomasz-mantyk-ofmcap/): źródło katalogu katechez o Credo.
+- [Przedszkole nr 130 we Wrocławiu — katecheza o Trójcy](https://zsp3wroclaw.szkolnastrona.pl/przedszkole/art%2C595%2C9-czerwca): przykład nauczania dzieci.
+- [Szkoła w Turośli — materiały zdalne](https://spturosl.edupage.org/text/?eqa=dGV4dD10ZWFjaGVycy8tMTYmc3VicGFnZT0y): źródło odnośnika do ilustracji.
+
+### 17.2. Zadania po obejrzeniu
+
+1. Z pierwszego wykładu wybrać trzy tezy i sprawdzić je w KKK 232–267.
+2. Porównać dwa filmy o Trójcy; określić granice użytych metafor.
+3. Zestawić katechezę o Filioque z KKK 246–248, wskazując wspólne wyznanie i różnice terminologiczne.
+4. Porównać analogię rodzinną w Preambule Kodeksu, kan. 1m, z nauką o jednej naturze Bożej.
+5. Przygotować krótką lekcję dla dziecka oraz osobną lekcję dla dorosłego, zachowując poprawność doktrynalną.
+
+Nie kopiowano cudzych nagrań ani grafik. Odnośniki do Pinterest i filmów wskazanych przez szkoły nie zostały niezależnie sprawdzone przez odtworzenie. Licencje pozostają do oceny przed kopiowaniem lub osadzaniem. Nie dodano niepotwierdzonych adresów z Rutube, VK, Facebooka, Instagrama, Vimeo ani Dailymotion.
