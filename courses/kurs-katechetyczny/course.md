@@ -5923,3 +5923,8 @@ W czwartym przebiegu każdej lekcji należy:
 ### Kontrola unikalności plików
 
 Przed utworzeniem lekcji sprawdź numer XX_YY oraz znormalizowany tytuł względem istniejących plików i course.md. XX_00 oznacza opracowanie ogólne, XX_YY (YY > 00) właściwy podrozdział. Nie pozostawiaj kopii pod dawną numeracją. Przed usunięciem duplikatu porównaj pełną treść i popraw odsyłacze.
+
+
+### Równoległe opracowywanie warstwy wizualnej i multimedialnej
+
+W każdym kolejnym przebiegu merytorycznym należy równolegle tworzyć adekwatne diagramy Mermaid i autorskie SVG w assets/, osadzać je w lekcji oraz wyszukiwać materiały audiowizualne. Docelowo na lekcję: 3–10 diagramów Mermaid, 5–15 SVG, 10–30 nagrań, stosownie do potrzeb i bez sztucznego powielania. Dopuszczalne są YouTube, Vimeo, Dailymotion, Facebook, Instagram, Pinterest, VK, Rutube i otwarte źródła instytucjonalne z różnych krajów, także rosyjskie i chińskie. Każdy materiał powinien mieć rzeczywiście sprawdzony adres i metadane, opis celu dydaktycznego oraz jawny zakres weryfikacji treści, napisów, osadzania i licencji. Nie wymyślać odsyłaczy ani deklarować odsłuchania bez sprawdzenia. Zapisywać diagramy z rozmowy jako Mermaid lub SVG; różnicować kolorystykę i rozmiary powtórnie używanych grafik. Kontrolować dostępność, renderowanie i redundancję. Audyt końcowy ma uzupełniać, a nie zastępować równoległą pracę multimedialną.
