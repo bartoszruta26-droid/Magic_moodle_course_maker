@@ -617,3 +617,27 @@ Odnośniki oraz opisy zweryfikowano w publicznych wynikach wyszukiwania 01.12.20
 **Zadanie multimedialne:** po zapoznaniu się z oboma filmami porównaj deklaracje instytucjonalne z celami strategii WHO. Wskaż, które dotyczą badań, bezpieczeństwa, integracji oraz ochrony wiedzy tradycyjnej. Deklaracja polityki zdrowotnej nie jest dowodem skuteczności konkretnej terapii.
 
 **Status:** 50 podrozdziałów ukończonych; pogłębiona bibliografia, multimedia i recenzja pozostają do wykonania.
+
+
+## Warsztat pogłębiony: rekonstrukcja receptury
+
+Analiza historycznej receptury wymaga odtworzenia kontekstu językowego i materialnego. Jednostki objętości i masy zmieniały się regionalnie; przeliczenie ich bez znajomości okresu może dać pozornie dokładny, lecz błędny wynik. Warianty rękopisu mogą różnić się nie tylko liczbą składników, lecz również kolejnością czynności. Dokumentacja powinna przechowywać transkrypcję oryginalną niezależnie od interpretacji.
+
+| Etap | Produkt pracy | Kryterium jakości |
+|---|---|---|
+| Transkrypcja | Tekst z oznaczeniem luk | Jawność ingerencji |
+| Przekład | Wersja z przypisami | Rozróżnienie pewności i hipotez |
+| Identyfikacja | Nazwy taksonomiczne | Źródło identyfikacji |
+| Ocena | Raport toksykologiczny | Brak prób spożycia |
+| Synteza | Komentarz historyczny | Brak anachronizmów |
+
+```mermaid
+flowchart LR
+ A[Rękopis] --> B[Transkrypcja]
+ B --> C[Porównanie wariantów]
+ C --> D[Identyfikacja surowców]
+ D --> E[Ocena niepewności]
+ E --> F[Raport historyczny]
+```
+
+Przykład: zapis wskazuje na korzeń rośliny o nazwie regionalnej, która współcześnie oznacza dwa różne gatunki. Wniosek nie może rozstrzygać o składzie wyłącznie na podstawie współczesnego słownika. Student przedstawia alternatywne identyfikacje i określa, jakie dane zielnikowe mogłyby je rozróżnić. Jeżeli danych brakuje, receptura pozostaje materiałem historycznym, nie instrukcją leczenia.
