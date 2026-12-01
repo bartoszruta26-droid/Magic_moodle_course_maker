@@ -293,6 +293,96 @@ Dorosły członek rodziny nie podziela określonej interpretacji teologicznej. W
 - Papieska Rada ds. Krzewienia Nowej Ewangelizacji, Dyrektorium o katechizacji, 2020.
 - [Księga Ia — podstawy i normy](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/01a_ksiega_Ia_podstawy_i_normy.md), kan. 1a–9a.
 
-## 35. Stan prac
+## 35. Hermeneutyka biblijna i odpowiedzialność za przekaz
 
-Rozszerzenie antropologiczne, rodzinne, społeczne i historyczne zapisane. Bibliografia wymaga sprawdzenia pełnych danych i odnośników. Opracowanie nadal nie osiąga minimalnej objętości. Weryfikacja multimediów i audyt końcowy pozostają do wykonania.
+Katecheza korzysta z Pisma Świętego jako podstawowego świadectwa historii zbawienia. Dei Verbum 12 wskazuje na konieczność uwzględnienia gatunków literackich, okoliczności historycznych i zamysłu autorów oraz jedności całego Pisma. W praktyce oznacza to, że przypowieść, hymn, list apostolski i narracja historyczna wymagają odpowiednich metod interpretacji. Przypowieść o Samarytaninie nie jest instrukcją organizacji transportu medycznego, lecz opowiadaniem ukazującym odpowiedzialność za bliźniego. Zastosowanie jej do współczesnej pomocy wymaga dodatkowego rozpoznania kompetencji, bezpieczeństwa i potrzeb poszkodowanego.
+
+Analiza przebiega od ustalenia tekstu i jego kontekstu, przez rozpoznanie głównego przesłania, do porównania z innymi świadectwami i sformułowania zastosowania. Katecheta powinien wyraźnie wskazywać, kiedy relacjonuje treść źródła, a kiedy proponuje własny przykład dydaktyczny. Nie można z samego podobieństwa słów wyprowadzać identyczności pojęć prawnych lub teologicznych.
+
+| Etap | Pytanie | Rezultat |
+|---|---|---|
+| Tekst | Co rzeczywiście napisano? | Ustalenie brzmienia |
+| Kontekst | Do kogo i w jakiej sytuacji skierowano wypowiedź? | Rozpoznanie adresata |
+| Gatunek | Jakiego rodzaju jest wypowiedź? | Dobór metody |
+| Synteza | Jak fragment wiąże się z całością? | Spójna interpretacja |
+| Zastosowanie | Jakie dobro można realizować dzisiaj? | Odpowiedzialne działanie |
+
+## 36. Sakrament jako dar i przedmiot katechezy
+
+Księga XIII, kan. 640–642, przedstawia sakrament jako skuteczny znak łaski i działanie Boga, a nie osiągnięcie człowieka. Odpowiada temu zasadnicza intuicja KKK 1131 o skutecznych znakach łaski. Katecheza sakramentalna ma wyjaśniać znaczenie znaku, właściwe przygotowanie, owoce i odpowiedzialność uczestnika. Nie jest sama udzieleniem sakramentu. Rozumienie różnicy pomiędzy lekcją, obrzędem przygotowawczym i celebracją sakramentalną chroni uczestników przed błędnym przekonaniem, że ukończenie kursu automatycznie nadaje status sakramentalny lub urząd.
+
+Kan. 646–650 Księgi XIII wskazują na rzetelną informację, wolność, dostosowanie przygotowania i ochronę prywatności. Prowadzący powinien jasno określić, czego dotyczy kurs, kto odpowiada za dalszą formację oraz jakie warunki obowiązują w danej wspólnocie. W katolickim porządku kanonicznym warunki ważności i godziwości wynikają z właściwego prawa; Księga XIII sama rozróżnia te porządki w kan. 645.
+
+## 37. Siedem sakramentów i cele przygotowania
+
+| Sakrament | Główne zagadnienie formacyjne | Przykładowe zadanie |
+|---|---|---|
+| Chrzest | Nowe życie i przynależność do Chrystusa | Wyjaśnienie symboliki wody |
+| Bierzmowanie | Umocnienie i świadectwo | Projekt odpowiedzialnej służby |
+| Eucharystia | Dziękczynienie i komunia | Rozpoznanie znaczenia znaków liturgicznych |
+| Pokuta | Nawrócenie i pojednanie | Analiza naprawy szkody |
+| Namaszczenie chorych | Nadzieja i troska o cierpiących | Plan wsparcia osoby chorej |
+| Kapłaństwo | Powołanie i odpowiedzialność służebna | Analiza granic autorytetu |
+| Małżeństwo | Przymierze i wzajemna zgoda | Studium komunikacji i odpowiedzialności |
+
+Nazewnictwo tabeli odpowiada programowi i Księdze XIII, kan. 643. W odniesieniu do kapłaństwa kurs omawia Boże powołanie i uświęcenie przez Ducha Świętego zgodnie z Księgą XIII, a odrębnie katolicką naukę o sakramencie święceń (KKK 1536–1600). Rozróżnienie jest konieczne dla prawidłowej informacji o tym, jakie skutki uznaje dana wspólnota. Nie należy przedstawiać kursu jako zastępstwa formacji wymaganej do przyjęcia święceń katolickich.
+
+## 38. Katecheza moralna i rozeznawanie spektrum cnót
+
+Księga XCIX, kan. 780–789, rozróżnia potrzebę naturalną, temperament, emocję, pragnienie, cnotę, wadę, czyn i szkodę. To rozróżnienie ma szczególne znaczenie dla definicji katechezy jako wychowania, ponieważ wychowanie nie polega na nadawaniu człowiekowi etykiety moralnej. Prowadzący pomaga rozpoznawać przedmiot czynu, intencję, okoliczności, dobrowolność i skutki. Analogiczne kategorie oceny czynu występują w KKK 1750–1756; KKK 1735 omawia okoliczności ograniczające odpowiedzialność.
+
+W praktyce należy odróżniać trzy pytania wskazane w kan. 784: ocenę czynu, odpowiedzialność osoby i obowiązek naprawienia szkody. Przykładowo przypadkowe uszkodzenie cudzego przedmiotu może wymagać naprawy mimo braku zamiaru wyrządzenia szkody. Z kolei dobra intencja nie wystarcza do uzasadnienia środka, który narusza godność drugiej osoby.
+
+| Dobro | Możliwe wypaczenie | Kryterium dydaktyczne |
+|---|---|---|
+| Duma z osiągnięcia | Pycha | Uznanie prawdy i równej godności |
+| Stanowczość | Agresja i odwet | Ochrona granic bez krzywdzenia |
+| Odpoczynek | Zaniedbanie obowiązków | Regeneracja i odpowiedzialność |
+| Gospodarność | Chciwość | Sprawiedliwe korzystanie z dóbr |
+| Koneserstwo | Nieumiarkowanie | Miara i troska o zdrowie |
+| Podziw | Zawiść | Radość z dobra bliźniego |
+| Higiena i troska o ciało | Uprzedmiotowienie | Godność i poszanowanie granic |
+
+Tabela syntetyzuje zasadę spektrum z preambuły Księgi XCIX. Nie stanowi automatycznego narzędzia orzekania o winie.
+
+## 39. Pokój jako owoc sprawiedliwej formacji
+
+Kan. 804 Księgi XCIX odróżnia rzeczywisty pokój od milczenia wymuszonego na pokrzywdzonym. Kan. 805 rozróżnia przebaczenie, pojednanie i odbudowę zaufania. W katechezie należy więc unikać utożsamiania pokoju z brakiem widocznego konfliktu. Uczestnik może stanowczo sprzeciwiać się krzywdzie, pozostając wierny zasadzie miłości bliźniego. Prowadzący powinien wspierać bezpieczne zgłaszanie problemów, a nie wymagać zachowania pozornej harmonii.
+
+```mermaid
+flowchart TD
+ A[Rozpoznanie konfliktu] --> B[Ochrona osób i zatrzymanie szkody]
+ B --> C[Ustalenie faktów]
+ C --> D[Ocena czynu i odpowiedzialności]
+ D --> E[Naprawa i zmiana zachowania]
+ E --> F[Dobrowolne pojednanie, gdy jest bezpieczne]
+```
+
+## 40. Projektowanie lekcji według efektów uczenia się
+
+Projektowanie rozpoczyna się od określenia tego, co uczestnik potrafi wykonać po zajęciach. Czasownik „rozumie” wymaga operacjonalizacji: uczestnik wyjaśnia, porównuje, uzasadnia lub stosuje pojęcie. Dopiero potem wybiera się materiał źródłowy, metodę i sposób oceny. Taka kolejność ogranicza ryzyko przygotowania atrakcyjnych zajęć bez jasnego celu.
+
+Przykład: efekt „uczestnik rozróżnia katechezę od celebracji sakramentalnej” sprawdza się przez klasyfikację kilku sytuacji i uzasadnienie wyboru. Nie wystarczy pytanie, czy uczestnik rozumie różnicę. Informacja zwrotna wskazuje poprawny element odpowiedzi, konkretny błąd oraz sposób jego naprawy.
+
+## 41. Dostępność i uniwersalne projektowanie nauczania
+
+Materiał powinien być dostępny w więcej niż jednej formie, gdy pozwalają na to warunki organizacyjne: tekst z logicznymi nagłówkami, nagranie z transkrypcją, grafika z opisem alternatywnym oraz zadania niewymagające jednego rodzaju sprawności. W Moodle należy stosować semantyczne nagłówki, czytelne tabele i opisowe odnośniki. Diagram nie może być jedynym nośnikiem kluczowej treści. Dostępność nie oznacza obniżenia wymagań merytorycznych, lecz usunięcie przeszkód niezwiązanych z celem lekcji.
+
+## 42. Dodatkowe przypadki do analizy
+
+**Przypadek I — błędne utożsamienie odpoczynku z acedią.** Uczestnik po pracy potrzebuje snu. Katecheta rozpoznaje potrzebę regeneracji, zamiast przypisywać wadę na podstawie samego braku aktywności. Podstawa: Księga XCIX, kan. 806–807.
+
+**Przypadek J — certyfikat kursu.** Absolwent uważa, że ukończenie kursu daje mu automatycznie uprawnienia do sprawowania wszystkich sakramentów katolickich. Prowadzący wyjaśnia różnicę między osiągnięciem dydaktycznym a uprawnieniem kanonicznym, odwołując się do kan. 645 Księgi XIII i właściwego prawa katolickiego.
+
+**Przypadek K — stanowcza krytyka.** Uczestnik wskazuje błąd w cytowaniu źródła. Katecheta sprawdza tekst i koryguje lekcję. Stanowczość uczestnika nie stanowi sama przez się gniewu ani pychy (Księga XCIX, kan. 797–800).
+
+## 43. Bibliografia uzupełniająca
+
+- [Księga XIII — Sakramenty święte](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/13_ksiega_XIII_sakramenty.md), kan. 640–650.
+- [Księga XCIX — rozeznawanie spektrum cnót i siedmiu namiętności](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), kan. 780–807.
+- Dei Verbum, 12.
+- Katechizm Kościoła Katolickiego, 1131, 1536–1600, 1735, 1750–1756.
+
+## 44. Stan prac
+
+Rozszerzono hermeneutykę, sakramentologię, pedagogikę oraz rozeznawanie moralne. Nadal wymagane jest pogłębienie poszczególnych sekcji, osiągnięcie minimalnej objętości i przeprowadzenie przebiegów multimedialnego oraz kontrolnego.
