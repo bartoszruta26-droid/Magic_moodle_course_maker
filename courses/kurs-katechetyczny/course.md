@@ -46,23 +46,23 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.8. Znaczenie rozumu, sumienia, doświadczenia życiowego i wolności religijnej
 - Plik: `01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md`
-- Status: korekta kontekstowa (57395 znaków); multimedia częściowo dobrane, pełna recenzja i test Moodle otwarte. [Materiał](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md)
+- Status: opracowanie robocze (58210 znaków, 31 zagadnień, 12 tabel, 5 Mermaid, 3 SVG, 2 multimediów); pełna recenzja i test Moodle otwarte. [Materiał](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md)
 
 #### 1.9. Katecheza jako proces, a nie jednorazowe zaliczenie wiadomości
 - Plik: `01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md`
-- Status: korekta kontekstowa (64178 znaków); multimedia częściowo dobrane, pełna recenzja i test Moodle otwarte. [Materiał](01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md)
+- Status: opracowanie robocze (64895 znaków, 36 zagadnień, 13 tabel, 6 Mermaid, 3 SVG, 1 multimediów); pełna recenzja i test Moodle otwarte. [Materiał](01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md)
 
 #### 1.10. Kompetencje katechety: wiedza, odpowiedzialność, wiarygodność i świadectwo życia
 - Plik: `01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md`
-- Status: korekta kontekstowa (61038 znaków); multimedia częściowo dobrane, pełna recenzja i test Moodle otwarte. [Materiał](01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md)
+- Status: opracowanie robocze (61685 znaków, 35 zagadnień, 12 tabel, 6 Mermaid, 3 SVG, 1 multimediów); pełna recenzja i test Moodle otwarte. [Materiał](01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md)
 
 #### 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
 - Plik: `01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md`
-- Status: korekta kontekstowa (12052 znaków); multimedia częściowo dobrane, pełna recenzja i test Moodle otwarte. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md)
+- Status: opracowanie robocze (23550 znaków, 31 zagadnień, 8 tabel, 3 Mermaid, 3 SVG, 1 multimediów); pełna recenzja i test Moodle otwarte. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md)
 
 #### 1.12. Ochrona godności i wolności uczestnika katechezy
 - Plik: `01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md`
-- Status: korekta kontekstowa (11044 znaków); multimedia częściowo dobrane, pełna recenzja i test Moodle otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
+- Status: opracowanie robocze (21031 znaków, 31 zagadnień, 8 tabel, 3 Mermaid, 3 SVG, 1 multimediów); pełna recenzja i test Moodle otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
 
 ### Rozdział 2. Źródła wiary i hierarchia autorytetów
 - Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`
@@ -70,7 +70,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.1. Pismo Święte — Stary i Nowy Testament
 - Plik: `02_01_pismo_swiete_stary_i_nowy_testament.md`
-- Status: korekta kontekstowa (10883 znaków); multimedia częściowo dobrane, pełna recenzja i test Moodle otwarte. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
+- Status: opracowanie robocze (23015 znaków, 31 zagadnień, 8 tabel, 3 Mermaid, 3 SVG, 6 multimediów); pełna recenzja i test Moodle otwarte. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
