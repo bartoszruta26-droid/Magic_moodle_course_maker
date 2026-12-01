@@ -280,6 +280,11 @@ Praktyka kulturowa może zachować formę religijną mimo odmiennego znaczenia d
 
 ### 22. Dialog z osobami niereligijnymi
 
+#### Materiał do analizy
+
+[WOF 138: Why Religious Liberty? (Word on Fire, 2018)](https://www.wordonfire.org/videos/wordonfire-show/episode138/) — język angielski. Od 5:50 przeanalizuj uzasadnienie wolności religijnej również dla ateistów. Metadane i opis odnaleziono 1.12.2026; pełne odsłuchanie i recenzja pozostają do wykonania.
+
+
 **Analiza pogłębiona:** Dialog z osobą niereligijną może obejmować wspólne rozważanie obowiązku pomocy potrzebującym. Etyka obowiązku, konsekwencjalizm i etyka cnót dostarczają odmiennych uzasadnień. Uczestnik porównuje odpowiedzi na konkretny konflikt, np. podział ograniczonych środków, i wskazuje, czy różnica dotyczy celu, metody czy uzasadnienia normy.
 
 
