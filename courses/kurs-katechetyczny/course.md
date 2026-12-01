@@ -46,15 +46,15 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.8. Znaczenie rozumu, sumienia, doświadczenia życiowego i wolności religijnej
 - Plik: `01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md`
-- Status: do opracowania
+- Status: opracowanie merytoryczne, rozszerzające i redakcyjne (58 753 znaków, 31 zagadnień, 5 diagramów Mermaid, 12 studiów przypadków, 25 źródeł); weryfikacja filmów, części odnośników i importu Moodle pozostają otwarte. [Lekcja 1.8](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md) · [Audyt](audit/01_08_01_10_audyt.md)
 
 #### 1.9. Katecheza jako proces, a nie jednorazowe zaliczenie wiadomości
 - Plik: `01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md`
-- Status: do opracowania
+- Status: opracowanie merytoryczne, rozszerzające i redakcyjne (65 503 znaków, 36 zagadnień, 6 diagramów Mermaid, 14 studiów przypadków, 25 źródeł); weryfikacja filmów, części odnośników i importu Moodle pozostają otwarte. [Lekcja 1.9](01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md) · [Audyt](audit/01_08_01_10_audyt.md)
 
 #### 1.10. Kompetencje katechety: wiedza, odpowiedzialność, wiarygodność i świadectwo życia
 - Plik: `01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md`
-- Status: do opracowania
+- Status: opracowanie merytoryczne, rozszerzające i redakcyjne (62 389 znaków, 35 zagadnień, 6 diagramów Mermaid, 15 studiów przypadków, 25 źródeł); weryfikacja filmów, części odnośników i importu Moodle pozostają otwarte. [Lekcja 1.10](01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md) · [Audyt](audit/01_08_01_10_audyt.md)
 
 #### 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
 - Plik: `01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md`
