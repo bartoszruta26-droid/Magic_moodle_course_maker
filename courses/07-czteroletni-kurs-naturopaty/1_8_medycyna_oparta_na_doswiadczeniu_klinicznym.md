@@ -189,6 +189,39 @@ Portfolio powinno obejmować zanonimizowane zadania, ocenę mentora, wyniki symu
 Zadanie: porównać demonstrację komunikacji z dokumentem instytucjonalnym, wskazać elementy zgodne ze standardem i możliwe błędy. Adresy społecznościowe są odnośnikami do wyszukiwania, a nie zweryfikowanymi nagraniami. Źródła instytucjonalne wymagają kontroli aktualności przed formalnym wykorzystaniem.
 
 
+## 1.8.29. Kompetencja proceduralna i krzywa uczenia się
+
+Krzywa uczenia się opisuje zmianę wykonania wraz z doświadczeniem. Nie musi być monotoniczna: po zmianie techniki może nastąpić przejściowe pogorszenie, a osiągnięcie plateau nie oznacza opanowania wszystkich wariantów zadania. Ocena powinna obejmować poprawność, bezpieczeństwo, czas i zdolność adaptacji. W symulacji pielęgnacyjnej nie wolno premiować szybkości kosztem higieny rąk lub ochrony godności osoby.
+
+## 1.8.30. Transfer kompetencji
+
+Umiejętność wykonania zadania na fantomie nie dowodzi gotowości do samodzielnej pracy z człowiekiem. Transfer zależy od podobieństwa warunków, różnorodności ćwiczeń oraz nadzoru. Uczestnik powinien rozpoznawać sytuacje, w których wcześniejsza procedura przestaje być odpowiednia, np. zmianę tolerancji wysiłku lub pojawienie się nowych przeciwwskazań.
+
+## 1.8.31. Ocena kompetencji według piramidy Millera
+
+| Poziom | Przykład oceny |
+|---|---|
+| Wie | Wyjaśnia zasady higieny |
+| Wie jak | Dobiera postępowanie w opisie przypadku |
+| Pokazuje jak | Demonstruje procedurę w symulacji |
+| Wykonuje | Realizuje dozwolone zadanie pod odpowiednim nadzorem |
+
+Każdy poziom wymaga innych dowodów. Test pisemny nie zastępuje obserwacji wykonania. Ocena rzeczywistej praktyki wymaga ochrony prywatności i odpowiedniego zakresu uprawnień.
+
+```mermaid
+flowchart TD
+ A[Wiedza deklaratywna] --> B[Zastosowanie wiedzy w przypadku]
+ B --> C[Demonstracja w symulacji]
+ C --> D[Praktyka w dozwolonym zakresie]
+ D --> E[Informacja zwrotna i ponowna ocena]
+ E --> B
+```
+
+## 1.8.32. Rzetelność oceniania
+
+Zgodność między oceniającymi zależy od jasności kryteriów i szkolenia egzaminatorów. Współczynnik kappa uwzględnia zgodność oczekiwaną przypadkowo, ale zależy również od rozkładu kategorii. Nie należy interpretować go bez informacji o liczebności i rodzaju ocen. W przypadku stacji praktycznych warto stosować ujednolicone scenariusze i niezależną ocenę części prac.
+
+
 ## Materiały dydaktyczne
 
 - [AHRQ Patient Safety Network](https://psnet.ahrq.gov/) — bezpieczeństwo i analiza zdarzeń.
