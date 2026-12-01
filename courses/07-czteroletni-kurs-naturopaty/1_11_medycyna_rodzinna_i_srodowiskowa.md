@@ -667,6 +667,15 @@ Adresy bibliograficzne wymagają kontroli dostępności przed publikacją. Wska�
 
 ## 1.11.19. Ubóstwo energetyczne
 
+### Pogłębienie kliniczne — Ubóstwo energetyczne
+
+Niska temperatura wewnętrzna może nasilać obciążenie układu krążenia, a niedostateczna wentylacja sprzyja wilgoci. Wywiad powinien uwzględniać rzeczywistą możliwość opłacenia ogrzewania, izolację budynku i bezpieczeństwo urządzeń spalających paliwo. Nie należy zalecać zamykania kratek wentylacyjnych w celu oszczędzania energii.
+
+### Warsztat oceniany
+
+Opracuj plan pomocy dla seniora wybierającego między ogrzewaniem a zakupem leków. Rozdziel działania techniczne, socjalne i medyczne; ustal odpowiedzialność i termin sprawdzenia efektów.
+
+
 ### Podstawy
 
 Niedogrzanie mieszkania i koszty ogrzewania wpływają na zdrowie i wybory gospodarstwa.
@@ -692,6 +701,15 @@ Jak odróżnić barierę finansową od braku wiedzy?
 Nie zalecaj ogrzewania urządzeniami nieprzeznaczonymi do tego celu.
 
 ## 1.11.20. Ekspozycja na upał
+
+### Pogłębienie kliniczne — Termoregulacja podczas upału
+
+Oddawanie ciepła przez parowanie potu zależy od wilgotności otoczenia. Wysoka wilgotność ogranicza skuteczność tego mechanizmu. Osoby starsze mogą słabiej odczuwać pragnienie, a choroby serca i nerek ograniczają możliwość stosowania uniwersalnych zaleceń dotyczących płynów. Zaburzenia świadomości podczas upału są sygnałem alarmowym.
+
+### Warsztat oceniany
+
+Przygotuj plan kontaktów z samotnym seniorem podczas fali upałów. Uwzględnij dostęp do chłodnego pomieszczenia, indywidualne zalecenia lekarskie dotyczące płynów i procedurę alarmową.
+
 
 ### Podstawy
 
@@ -719,6 +737,15 @@ Nie podawaj płynów osobie z zaburzeniami świadomości.
 
 ## 1.11.21. Bezpieczeństwo chemiczne
 
+### Pogłębienie kliniczne — Toksykologia domowa
+
+Ryzyko zatrucia zależy od dawki, drogi narażenia, czasu oraz właściwości substancji. Preparaty żrące mogą powodować uszkodzenia miejscowe, a rozpuszczalniki także zaburzenia ogólnoustrojowe. Informacja z etykiety i karty charakterystyki pomaga służbom dobrać postępowanie. Nie należy neutralizować połkniętych substancji domowymi środkami.
+
+### Warsztat oceniany
+
+Przećwicz zgłoszenie zatrucia z podaniem wieku, nazwy preparatu, czasu ekspozycji i obserwowanych objawów. Nie opóźniaj wezwania pomocy w celu ustalenia dokładnej dawki.
+
+
 ### Podstawy
 
 Ekspozycja zależy od substancji, dawki, drogi wnikania i czasu.
@@ -744,6 +771,15 @@ Dlaczego nie wolno przelewać detergentów do butelek po napojach?
 Nie wywołuj wymiotów bez instrukcji specjalisty.
 
 ## 1.11.22. Alergeny domowe
+
+### Pogłębienie kliniczne — Mechanizmy alergii
+
+Reakcje zależne od IgE mogą rozwijać się szybko, natomiast nie wszystkie objawy po kontakcie z substancją mają mechanizm immunologiczny. Dodatni test uczulenia wymaga korelacji z wywiadem. Eliminacja wielu potencjalnych alergenów bez wskazań może powodować niepotrzebne koszty i ograniczenia.
+
+### Warsztat oceniany
+
+Porównaj przypadek sezonowego nieżytu nosa z podrażnieniem po użyciu środka czyszczącego. Wskaż dane potrzebne alergologowi, nie wykonując prób prowokacyjnych w domu.
+
 
 ### Podstawy
 
@@ -771,6 +807,15 @@ Duszność i obrzęk gardła wymagają pomocy alarmowej.
 
 ## 1.11.23. Zakażenia w rodzinie
 
+### Pogłębienie kliniczne — Łańcuch zakażenia
+
+Łańcuch transmisji obejmuje źródło, drogę szerzenia i podatnego gospodarza. Środki ochrony należy dopasować do patogenu i warunków kontaktu. Nadmierna dezynfekcja powierzchni nie zastępuje wentylacji w przypadku zakażeń szerzących się drogą powietrzną. Szczególnej uwagi wymagają osoby z immunosupresją.
+
+### Warsztat oceniany
+
+Zaprojektuj plan ograniczenia transmisji infekcji oddechowej w mieszkaniu wielopokoleniowym, uwzględniając możliwość oddzielnego odpoczynku, wentylację i kontakt z lekarzem.
+
+
 ### Podstawy
 
 Transmisja zależy od patogenu i drogi szerzenia; higiena rąk i wentylacja mają znaczenie.
@@ -796,6 +841,15 @@ Dlaczego antybiotyki nie leczą infekcji wirusowych?
 Nie udostępniaj pozostałych antybiotyków innym osobom.
 
 ## 1.11.24. Szczepienia i komunikacja
+
+### Pogłębienie kliniczne — Interpretacja korzyści szczepień
+
+Skuteczność względna i bezwzględna odpowiadają na odmienne pytania. Jeżeli w hipotetycznym badaniu ryzyko choroby wynosi 10% bez interwencji i 2% po interwencji, redukcja względna wynosi 80%, a bezwzględna 8 punktów procentowych. Wynik zależy od populacji, czasu obserwacji i definicji punktu końcowego; przykład nie opisuje konkretnej szczepionki.
+
+### Warsztat oceniany
+
+Oblicz redukcję ryzyka i wyjaśnij różnicę między zdarzeniem czasowo związanym ze szczepieniem a potwierdzonym działaniem niepożądanym. Wskaż potrzebę aktualnej kwalifikacji medycznej.
+
 
 ### Podstawy
 
