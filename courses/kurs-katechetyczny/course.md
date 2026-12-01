@@ -5918,3 +5918,8 @@ W czwartym przebiegu każdej lekcji należy:
 - pozostawiać celowe powtórzenia dydaktyczne (syntezy, pytania kontrolne, cytaty źródłowe, nauczanie spiralne, niezbędne definicje i macierze) wyłącznie wtedy, gdy mają uzasadnioną funkcję; odróżniać je od sztucznego zwiększania objętości;
 - w razie zbędnej redundancji scalać treść, wskazywać miejsce podstawowego omówienia za pomocą poprawnego odsyłacza i rozwijać nowy kontekst, zamiast usuwać unikalne informacje;
 - raportować zakres porównania, wykryte powtórzenia, decyzje redakcyjne, zachowane powtórzenia celowe oraz ograniczenia audytu. Nie deklarować kontroli całego kursu, jeśli sprawdzono tylko wybrane pliki. Docelowa objętość dotyczy wartościowej treści po redakcji, nie powielonych fragmentów.
+
+
+### Kontrola unikalności plików
+
+Przed utworzeniem lekcji sprawdź numer XX_YY oraz znormalizowany tytuł względem istniejących plików i course.md. XX_00 oznacza opracowanie ogólne, XX_YY (YY > 00) właściwy podrozdział. Nie pozostawiaj kopii pod dawną numeracją. Przed usunięciem duplikatu porównaj pełną treść i popraw odsyłacze.
