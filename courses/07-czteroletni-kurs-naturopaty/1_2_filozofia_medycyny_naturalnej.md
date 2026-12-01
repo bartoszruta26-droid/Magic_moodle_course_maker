@@ -1113,3 +1113,60 @@ Osoba w wieku 58 lat zgłasza osłabienie, zaburzenia snu i zainteresowanie „k
 | *Global traditional medicine strategy 2025–2034* | angielski, WHO | Cele zapewnienia jakości, bezpieczeństwa i dostępu | https://www.who.int/publications/i/item/9789240113176 |
 
 Odnośniki zostały wybrane na podstawie publicznie odnalezionych stron i materiałów; należy ręcznie sprawdzić aktualną dostępność, przydatność dla danego punktu rozdziału i licencję przed kopiowaniem albo osadzaniem. Link do materiału nie jest potwierdzeniem uprawnień do jego powielania.
+
+
+## Bibliografia rozszerzona — kwerenda naukowa I (1 grudnia 2026)
+
+Poniższe adresy odnaleziono w publicznych wynikach wyszukiwania. Ocena opiera się na dostępnych opisach i abstraktach; nie oznacza przeczytania wszystkich pełnych tekstów ani potwierdzenia licencji na reprodukcję.
+
+| Źródło | Charakter | Powiązanie z rozdziałem |
+|---|---|---|
+| [McEwen BS, Karatsoreos IN. Sleep Deprivation and Circadian Disruption Stress, Allostasis, and Allostatic Load](https://pubmed.ncbi.nlm.nih.gov/35659078/) | Przegląd, 2022 | 1.2.12, 1.2.16, 1.2.18 |
+| [The physiological significance of the circadian dynamics of the HPA axis](https://pubmed.ncbi.nlm.nih.gov/30862458/) | Przegląd | 1.2.12, 1.2.16 |
+| [Sleep and allostatic load: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/35704985/) | Przegląd systematyczny i metaanaliza | 1.2.7, 1.2.12 |
+| [Sleep and circadian rhythmicity as entangled processes serving homeostasis](https://pubmed.ncbi.nlm.nih.gov/38040815/) | Przegląd mechanizmów | 1.2.1, 1.2.16 |
+| [Circadian immunoregulation in cutaneous wound healing](https://pubmed.ncbi.nlm.nih.gov/42719642/) | Przegląd mechanistyczny | 1.2.2, 1.2.13, 1.2.15 |
+| [WHO — Rehabilitation](https://www.who.int/news-room/fact-sheets/detail/rehabilitation) | Informacja instytucjonalna | 1.2.20, 1.2.30 |
+| [WHO Europe — Promoting physical activity and healthy diets for healthy ageing](https://www.who.int/europe/publications/i/item/WHO-EURO-2023-8002-47770-70520) | Raport, 2023 | 1.2.19, 1.2.20, 1.2.46 |
+| [WHO — Yoga for healthy ageing: global practice and clinical evidence](https://www.who.int/news-room/commentaries/detail/yoga-for-healthy-ageing-global-practice-and-clinical-evidence) | Komentarz instytucjonalny, 2026 | 1.2.40, 1.2.46 |
+| [NCCIH — Safe Use of Complementary Health Products and Practices](https://www.nccih.nih.gov/health/safety) | Edukacja o bezpieczeństwie | 1.2.9, 1.2.31 |
+| [NCCIH — Chronic Pain and Complementary Health Approaches](https://www.nccih.nih.gov/health/chronic-pain-and-complementary-health-approaches-usefulness-and-safety) | Synteza edukacyjna | 1.2.33, 1.2.39, 1.2.47 |
+| [NCCIH — Low-Back Pain and Complementary Health Approaches](https://www.nccih.nih.gov/health/low-back-pain-and-complementary-health-approaches-what-you-need-to-know) | Synteza dotycząca wskazania | 1.2.33, 1.2.36, 1.2.40 |
+| [NCCIH — Tai Chi](https://www.nccih.nih.gov/health/tai-chi-what-you-need-to-know) | Ocena zastosowań i ryzyka | 1.2.40 |
+| [NCCIH — Traditional Chinese Medicine](https://www.nccih.nih.gov/health/traditional-chinese-medicine-what-you-need-to-know/) | Wprowadzenie i bezpieczeństwo | 1.2.31, 1.2.40, 1.2.47 |
+| [NCCIH — Complementary Health Approaches for Chronic Pain: What the Science Says](https://www.nccih.nih.gov/health/providers/digest/complementary-health-approaches-for-chronic-pain-science) | Materiał dla profesjonalistów | 1.2.7, 1.2.47 |
+| [NCCIH — Pain: Considering Complementary Approaches (PDF)](https://files.nccih.nih.gov/pain-ebook-2024-08-508.pdf#page=6) | Podręcznik edukacyjny | 1.2.9, 1.2.49 |
+
+### Seminarium krytycznej lektury
+
+**Allostaza i sen.** Porównaj przegląd mechanizmów McEwena i Karatsoreosa z metaanalizą PMID 35704985. Ta ostatnia wskazuje niewielkie zależności statystyczne między zaburzeniami snu i obciążeniem allostatycznym oraz heterogeniczność badań. Nie pozwala to wyznaczyć indywidualnego progu rozpoznania ani kierunku przyczynowości. Uczestnik powinien wyjaśnić różnicę między korelacją a efektem interwencji.
+
+**Chronobiologia i gojenie.** Zestaw przegląd PMID 42719642 z opisem faz naprawy tkankowej. Hipoteza dotycząca czasowej organizacji odpowiedzi immunologicznej nie jest gotowym protokołem klinicznym. Wskaż, jakiego badania porównawczego wymagałoby ustalenie, czy określona pora interwencji poprawia gojenie.
+
+**Rehabilitacja i starzenie.** Materiały WHO pozwalają zestawić cele funkcjonalne z organizacją usług. Opracuj przykład programu dla osoby starszej, w którym poprawa zdolności przemieszczania się jest ważniejsza niż osiągnięcie określonej wartości masy ciała. Zdefiniuj wskaźnik uczestnictwa, dostępność, bezpieczeństwo i koszt.
+
+**Metody komplementarne.** Porównaj materiały NCCIH dotyczące bólu przewlekłego i bólu dolnego odcinka kręgosłupa. Ocena jednej metody zależy od populacji, wskazania i porównania. Nie przenoś wyniku dotyczącego przewlekłego bólu na leczenie ostrego urazu. Uwzględnij pewność dowodów, a nie tylko kierunek wyniku.
+
+### Karta ekstrakcji danych do portfolio
+
+| Pole | Treść do uzupełnienia |
+|---|---|
+| Identyfikator | DOI, PMID lub adres instytucjonalny |
+| Rodzaj publikacji | Badanie pierwotne, przegląd, zalecenie, komentarz |
+| Populacja | Kryteria włączenia i wyłączenia |
+| Interwencja | Parametry, czas, wykonawca |
+| Porównanie | Standard opieki, placebo, aktywna kontrola |
+| Wynik | Znaczenie kliniczne i czas obserwacji |
+| Niepewność | Przedziały ufności, ograniczenia i błędy systematyczne |
+| Szkody | Sposób rejestrowania zdarzeń niepożądanych |
+| Zastosowanie | Zgodność z potrzebami osoby i granicami kompetencji |
+| Licencja | Do odrębnej kontroli przed reprodukcją |
+
+### Pełny opis bibliograficzny wybranej publikacji
+
+McEwen BS, Karatsoreos IN. Sleep deprivation and circadian disruption stress, allostasis, and allostatic load. Sleep Med Clin. 2022;17(2):253–262. doi:10.1016/j.jsmc.2022.03.005.
+
+### Kryteria zaliczenia seminarium
+
+Student powinien prawidłowo oddzielić mechanizm biologiczny od efektu klinicznego, wskazać ograniczenia źródła, unikać ekstrapolacji na niebadane populacje oraz zaproponować bezpieczny sposób wykorzystania wiedzy. Nie wystarcza powołanie się na autorytet instytucji bez rozpoznania rodzaju publikacji. Komentarz WHO nie jest automatycznie wytyczną kliniczną, a streszczenie artykułu nie zastępuje krytycznej analizy pełnego tekstu.
+
