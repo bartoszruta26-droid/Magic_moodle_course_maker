@@ -228,6 +228,11 @@ Wiarygodność nauczyciela rośnie, gdy potrafi on powiedzieć, jak ustalił dan
 
 ### 16. Świadectwo życia i granice oceniania osoby
 
+#### Materiał do analizy
+
+[Witnesses to Our Faith: Catechists and the Year of Mission](https://www.youtube.com/watch?v=o0CnZKf0c9A) — USCCB, YouTube, język angielski. Wskaż obowiązki katechety wynikające z misji ewangelizacyjnej; odróżnij świadectwo od oceny sumienia uczestnika. Tytuł, wydawca i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełna recenzja nagrania oczekuje.
+
+
 **Analiza praktyczna:** Świadectwo życia może wzmacniać wiarygodność, ale nie daje podstaw do oceniania całej osoby na podstawie pojedynczego zachowania. W procedurze zawodowej analizuje się konkretne działania i obowiązki. Należy odróżnić odpowiedzialność za naruszenie od spekulacji o wewnętrznym stanie duchowym.
 
 
