@@ -340,6 +340,18 @@ Kanał powinien być zrozumiały również dla dziecka i osoby z ograniczeniami 
 7. [RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 8. [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/)
 
+### Literatura uzupełniająca
+
+9. Konstytucja Rzeczypospolitej Polskiej. 1997, art. 30, 47, 53, 72.
+10. Komitet Praw Dziecka ONZ. General comment No. 12: The right of the child to be heard. 2009.
+11. Komitet Praw Dziecka ONZ. General comment No. 13: The right of the child to freedom from all forms of violence. 2011.
+12. Komitet Praw Dziecka ONZ. General comment No. 14: The right of the child to have his or her best interests taken as a primary consideration. 2013.
+13. WHO i in. INSPIRE: Seven strategies for ending violence against children. Geneva: WHO; 2016.
+14. Franciszek. Vos estis lux mundi. 2023.
+15. Konwencja ONZ o prawach osób niepełnosprawnych. 2006, art. 7, 9, 24.
+
+Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych twierdzeń; nie oznaczają pełnej recenzji naukowej.
+
 ### Stan jakości
 
 - 31 zagadnień, 12 pytań, 3 diagramy i 8 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
