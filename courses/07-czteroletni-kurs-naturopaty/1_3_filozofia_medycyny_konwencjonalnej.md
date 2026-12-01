@@ -1224,3 +1224,49 @@ Przygotuj rozmowę o dwóch uzasadnionych opcjach postępowania. Ustal, jakie in
 | Status licencji i data dostępu | |
 
 **Zasady dalszej kwerendy:** rozszerzyć materiał o źródła WHO, polskie instytucje publiczne, publikacje recenzowane oraz instytucje naukowe innych krajów. Nie utożsamiać dostępności publicznej z licencją na reprodukcję. Nie kopiować ilustracji, tabel ani pełnych tekstów bez sprawdzenia warunków wykorzystania.
+
+
+## Bibliografia rozszerzona — kwerenda II: WHO i polskie instytucje publiczne
+
+Data wyszukiwania: 1 grudnia 2026 r. Poniższe strony odnaleziono w publicznych wynikach wyszukiwania wraz z opisami ich zawartości. Nie oznacza to pełnego audytu wszystkich dokumentów połączonych odsyłaczami.
+
+| Instytucja i materiał | Podrozdziały | Cel dydaktyczny |
+|---|---|---|
+| WHO — [Primary health care](https://www.who.int/news-room/fact-sheets/detail/primary-health-care) (2025) | 1.3.22, 31, 40, 48 | Powiązanie opieki pierwszego kontaktu z profilaktyką i środowiskiem życia |
+| WHO — [Rehabilitation](https://www.who.int/news-room/fact-sheets/detail/rehabilitation) (2024) | 1.3.9, 15, 45 | Cele funkcjonalne i dostępność rehabilitacji |
+| WHO — [Patient safety](https://www.who.int/news-room/fact-sheets/detail/patient-safety) (2023) | 1.3.23, 24, 43 | Systemowe ograniczanie szkód |
+| WHO — [Rehabilitation: questions and answers](https://www.who.int/news-room/questions-and-answers/item/rehabilitation) (2024) | 1.3.15, 44 | Edukacja pacjentów i rodzin |
+| AOTMiT — [Wytyczne oceny technologii medycznych](https://www.aotm.gov.pl/wytyczne-oceny-technologii-medycznych/) | 1.3.18, 20, 37 | Ocena kliniczna, ekonomiczna i systemowa |
+| AOTMiT — [Wytyczne oceny produktów leczniczych](https://www.aotm.gov.pl/wytyczne-oceny-technologii-medycznych/wytyczne-oceny-produktow-leczniczych/) | 1.3.5, 13, 20 | Metody oceny leków |
+| AOTMiT — [Wytyczne oceny wyrobów medycznych](https://www.aotm.gov.pl/wytyczne-oceny-technologii-medycznych/wytyczne-oceny-wyrobow-medycznych/) | 1.3.6, 32, 45 | Ocena technologii nielekowych |
+| AOTMiT — [Rekomendacje dla programów polityki zdrowotnej](https://www.aotm.gov.pl/informacje-dla-jst/rekomendacje/) | 1.3.14, 22, 31 | Projektowanie programów populacyjnych |
+| RPP — [Prawo do wyrażania zgody](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych) | 1.3.21, 26, 42 | Informacja, zgoda, odmowa |
+| RPP — [Seniorze, poznaj prawa pacjenta](https://www.gov.pl/web/rpp/seniorze-poznaj-prawa-pacjenta-prawo-do-wyrazenia-zgody) (2020) | 1.3.21, 44 | Autonomia osoby starszej |
+| RPP — [Czy możemy Ci pomóc?](https://www.gov.pl/web/rpp/czy-mozemy-ci-pomoc) | 1.3.23, 24 | Ochrona praw pacjenta |
+| Dziennik Ustaw — [tekst jednolity ustawy o prawach pacjenta, Dz.U. 2024 poz. 581](https://dziennikustaw.gov.pl/D2024000058101.pdf) | 1.3.21, 26 | Lektura art. 9 i 15–19; sprawdzenie późniejszych zmian przed zastosowaniem |
+
+### Seminarium D — projektowanie opieki środowiskowej
+
+Na podstawie materiałów WHO opracuj model współpracy placówki medycznej, rodziny i organizacji pozarządowej dla osób z ograniczoną samodzielnością. Zidentyfikuj bariery transportowe, ekonomiczne i komunikacyjne. Wyznacz odpowiedzialność za decyzje kliniczne oraz oddziel od nich zadania wolontariatu. Oceniaj wyniki dotyczące uczestnictwa, komfortu i dostępności, nie tylko liczbę świadczeń.
+
+### Seminarium E — ocena technologii medycznej
+
+Wybierz przykładową technologię rehabilitacyjną. Opisz problem decyzyjny, populację, komparator, wyniki kliniczne, koszty, potrzeby szkoleniowe i możliwe szkody. Rozróżnij przyrostowy koszt technologii od całkowitego kosztu jej użytkowania. Jeżeli nie ma wystarczających danych porównawczych, odnotuj niepewność zamiast przypisywać technologii wymyśloną skuteczność.
+
+| Obszar oceny | Dokumentacja wymagana od uczestnika |
+|---|---|
+| Kliniczny | Pytanie badawcze i krytyczna ocena dowodów |
+| Ekonomiczny | Koszty zakupu, utrzymania, pracy i alternatyw |
+| Organizacyjny | Wymagania lokalowe, szkoleniowe i nadzorcze |
+| Etyczny | Dostępność, zgoda, prywatność |
+| Bezpieczeństwo | Rejestr zagrożeń i procedura reagowania |
+
+### Seminarium F — prawa pacjenta i odpowiedzialność
+
+Porównaj opis prawa do zgody na stronie RPP z przepisami ustawy. Ustal, kiedy potrzebna jest szczególna forma zgody, jak rozpatrywać odmowę i jakie dodatkowe przepisy mogą mieć zastosowanie wobec małoletnich lub osób niezdolnych do świadomej decyzji. Nie wyprowadzaj ogólnych uprawnień zawodowych z samej zgody pacjenta. Tekst jednolity z 2024 r. stanowi punkt wyjścia do nauki, nie gwarancję aktualności wszystkich przepisów w dniu udzielania świadczenia.
+
+### Seminarium G — bezpieczeństwo i miłosierdzie w praktyce
+
+Przygotuj wewnętrzny formularz zgłoszenia zdarzenia niedoszłego. Uwzględnij opis faktów, zabezpieczenie pacjenta, odpowiedzialność, analizę przyczyn i sprawdzenie skuteczności działań naprawczych. W pracy charytatywnej stosuj te same zasady ochrony godności i bezpieczeństwa jak w innych formach opieki. Bezpłatność nie stanowi uzasadnienia obniżenia jakości.
+
+Materiały instytucjonalne służą orientacji i nauce metod. Nie są równoważne niezależnym badaniom klinicznym ani kompletnemu komentarzowi prawnemu. Licencje, aktualność aktów prawnych i dostępność pełnych dokumentów wymagają oddzielnej kontroli.
