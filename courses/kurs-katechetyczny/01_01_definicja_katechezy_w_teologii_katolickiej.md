@@ -574,6 +574,20 @@ Metadane i opisy sprawdzono 01.12.2026 w publicznym indeksie YouTube. Drugi mate
 
 **Warsztat:** po zapoznaniu się z pierwszym materiałem uczestnik identyfikuje dwie trudności nauczania szkolnego i proponuje metody ich rozwiązania bez obwiniania dzieci. Na podstawie drugiego przygotowuje adaptację jednej metody dla grupy przedszkolnej, określając efekt poznawczy, zasady bezpieczeństwa, sposób uwzględnienia różnic rozwojowych i alternatywę dla dziecka z ograniczeniem sprawności ruchowej. Wnioski zestawia z KPK 779 oraz kan. 84–85 Księgi IVa. Ocena dotyczy adekwatności metody, nie deklaracji religijnych dziecka.
 
+### Przejście od definicji katechezy do wychowania w cnotach teologalnych
+
+KKK 1697 umieszcza formację w wierze, nadziei i miłości w całości katechezy życia chrześcijańskiego. KKK 1812–1829 wyjaśnia ich odniesienie do Boga oraz znaczenie dla działania moralnego. Z tego wynika ważne rozróżnienie dydaktyczne: katecheta może tworzyć warunki sprzyjające poznaniu, refleksji i praktykowaniu dobra, lecz nie może mierzyć ani przyznawać łaski.
+
+| Cnota | Cel dydaktyczny | Przykład działania |
+|---|---|---|
+| Wiara | Rozumienie treści wyznania wiary | Analiza tekstu biblijnego i uzasadnienie jego interpretacji |
+| Nadzieja | Rozróżnianie ufności religijnej i przewidywania wyniku zdarzeń | Opracowanie realistycznego planu pomocy osobie w trudności |
+| Miłość | Rozpoznawanie dobra bliźniego i odpowiedzialności za nie | Dobrowolne działanie pomocowe z poszanowaniem godności odbiorcy |
+
+Nie należy utożsamiać nadziei teologalnej z gwarancją uzdrowienia, wiary z bezkrytycznym przyjęciem każdego twierdzenia osoby nauczającej, ani miłości z obowiązkiem znoszenia przemocy. Wychowanie religijne pozostaje związane z prawdą, sprawiedliwością i ochroną osoby.
+
+Źródła: [KKK 1812–1829](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.index.html), [KKK 1696–1698](https://www.vatican.va/content/catechism/en/part_three.html), [Kompendium KKK 384–388](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html). Szczegółowe rozwinięcie należy do lekcji 1.2.
+
 ## 46. Audyt redakcyjny i stan prac
 
 Kontrola 1.12.2026: 46 kolejnych nagłówków głównych, 19 tabel, cztery domknięte bloki Mermaid i 10 unikalnych adresów YouTube. Sprawdzono numerację nagłówków oraz zgodność podstawowych tez o katechezie z oficjalnymi tekstami:
