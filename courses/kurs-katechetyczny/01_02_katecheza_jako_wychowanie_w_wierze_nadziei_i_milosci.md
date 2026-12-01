@@ -926,3 +926,20 @@ Przypadek: wspólnota dysponuje ograniczonym budżetem i otrzymuje kilka próśb
 ## 50. Stan redakcyjny
 
 Przekroczono minimalny próg objętości. Dodano formację w cyklu życia, przygotowanie sakramentalne, kartę pracy i kryteria oceny. Rozwinięto egzegezę i nauczanie społeczne; pozostaje dalsze pogłębienie, selekcja multimediów, sprawdzenie bibliografii oraz test eksportu grafik do Moodle.
+
+### 50.1. Biblioteka materiałów źródłowych i multimedialnych — część I
+
+Dobór obejmuje publicznie dostępne materiały Stolicy Apostolskiej i Vatican News. Katalog klasyczny przedstawiany w tych źródłach należy odróżniać od macierzy siedmiu cnót Księgi IVa. Sprawdzono istnienie stron i metadane w wynikach wyszukiwania; nie przeprowadzono pełnego odsłuchu ani kontroli uprawnień do kopiowania nagrań.
+
+| Materiał | Wydawca, data, język | Rodzaj i zastosowanie |
+|---|---|---|
+| [Faith — Wiara](https://www.vatican.va/content/francesco/en/audiences/2024/documents/20240501-udienza-generale.html) | Stolica Apostolska, 1 maja 2024, EN | Tekst audiencji; dobrowolność wiary |
+| [Hope — Nadzieja](https://www.vatican.va/content/francesco/en/audiences/2024/documents/20240508-udienza-generale.html) | Stolica Apostolska, 8 maja 2024, EN | Tekst audiencji; nadzieja i cierpliwość |
+| [Charity — Miłość](https://www.vatican.va/content/francesco/en/audiences/2024/documents/20240515-udienza-generale.pdf) | Stolica Apostolska, 15 maja 2024, EN | Dokument PDF; interpretacja 1 Kor 13 |
+| [Hope: a virtue we often sin against](https://www.youtube.com/watch?v=8v74s4R6FUw) | Vatican News – Español, 8 maja 2024, kanał hiszpańskojęzyczny | Film; refleksja nad nadzieją i zniechęceniem |
+| [Live faith, hope and charity](https://www.vaticannews.va/en/pope/news/2024-04/pope-at-audience-turns-to-theological-virtues.html) | Vatican News, 24 kwietnia 2024, EN | Artykuł; wprowadzenie do cnót teologalnych |
+| [The theological virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.index.html) | Stolica Apostolska, EN | Tekst KKK 1812–1829; źródło porównawcze |
+
+**Zadania:** po lekturze katechezy o wierze uczestnik wyjaśnia różnicę między zaufaniem religijnym a przymusem. Po materiale o nadziei analizuje związek cierpliwości z działaniem w trudnościach. Po katechezie o miłości wskazuje konkretne kryterium ochrony godności bliźniego. Na zakończenie porównuje klasyczną triadę cnót teologalnych z macierzą Księgi IVa, bez utożsamiania odmiennych katalogów.
+
+**Zasady udostępniania:** w Moodle stosować odsyłacze do oryginalnych publikacji; osadzanie, kopiowanie i tłumaczenie nagrań wymaga odrębnej kontroli warunków licencji. Dostępność napisów, długość filmu i faktyczne działanie odtwarzacza pozostają do sprawdzenia. Katalog zawiera jedno konkretne nagranie filmowe i pięć zasobów tekstowych; nie należy zaliczać tekstów do liczby filmów.
