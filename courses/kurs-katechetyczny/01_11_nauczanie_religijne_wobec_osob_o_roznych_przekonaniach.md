@@ -253,13 +253,22 @@ Tekst źródłowy powinien być identyfikowalny według księgi, rozdziału, wyd
 
 ### 19. Ocena argumentacji apologetycznej
 
+**Analiza pogłębiona:** Argument apologetyczny należy oceniać według prawdziwości przesłanek i poprawności wnioskowania. Przykład argumentu z przygodności wymaga odróżnienia zależności ontologicznej od następstwa czasowego. Uczestnik rekonstruuje argument, wskazuje przesłankę sporną i przedstawia możliwy kontrargument bez przypisywania przeciwnikowi złej woli.
+
+
 Argument należy oceniać według przesłanek i wniosku. Popularność przekonania nie dowodzi jego prawdziwości, a niewłaściwe zachowanie pojedynczego wyznawcy nie rozstrzyga o prawdziwości całej doktryny. Katecheta powinien umieć wskazać ograniczenia własnego argumentu oraz rozróżnić dowód dedukcyjny od argumentu probabilistycznego i świadectwa osobistego.
 
 ### 20. Dialog z osobą po zmianie wyznania
 
+**Analiza pogłębiona:** Osoba zmieniająca wyznanie może doświadczać konfliktu lojalności. Rozmowa powinna oddzielać pytania o doktrynę od potrzeb mieszkaniowych, rodzinnych i ekonomicznych. Jeżeli pojawia się groźba utraty bezpieczeństwa, należy zaproponować właściwą pomoc, niezależnie od decyzji religijnej. Katecheta nie obiecuje rozstrzygnięcia statusu kanonicznego bez ustalenia faktów.
+
+
 Zmiana przynależności religijnej może wiązać się z konfliktem rodzinnym, utratą relacji lub nowym poczuciem wspólnoty. Katecheta nie powinien przypisywać motywów bez wysłuchania osoby. W rozmowie rozróżnia jej decyzję, formalne konsekwencje kanoniczne i potrzeby społeczne. Nie przedstawia powrotu do wspólnoty jako warunku otrzymania pomocy. W przypadku pytania o status kanoniczny kieruje do kompetentnego duszpasterza, zamiast rozstrzygać sprawę na podstawie pojedynczej wypowiedzi.
 
 ### 21. Religia i kultura
+
+**Analiza pogłębiona:** W analizie zwyczaju świątecznego warto porównać jego genezę, współczesną praktykę i indywidualne znaczenie. Choinka, posiłek rodzinny czy pielgrzymka mogą pełnić różne funkcje dla poszczególnych osób. Zadanie badawcze obejmuje opis źródła historycznego oraz dwóch odmiennych interpretacji, bez automatycznego przypisywania uczestnikom określonej wiary.
+
 
 Praktyka kulturowa może zachować formę religijną mimo odmiennego znaczenia dla poszczególnych uczestników. Przykładem jest udział w świątecznym posiłku rodzinnym: dla jednej osoby jest on wyrazem wiary, dla drugiej więzi rodzinnej. Analiza wymaga odróżnienia pochodzenia zwyczaju, jego aktualnej funkcji i intencji uczestnika. Nie należy wnioskować o wyznaniu na podstawie ubioru, języka lub nazwiska.
 
@@ -271,14 +280,23 @@ Praktyka kulturowa może zachować formę religijną mimo odmiennego znaczenia d
 
 ### 22. Dialog z osobami niereligijnymi
 
+**Analiza pogłębiona:** Dialog z osobą niereligijną może obejmować wspólne rozważanie obowiązku pomocy potrzebującym. Etyka obowiązku, konsekwencjalizm i etyka cnót dostarczają odmiennych uzasadnień. Uczestnik porównuje odpowiedzi na konkretny konflikt, np. podział ograniczonych środków, i wskazuje, czy różnica dotyczy celu, metody czy uzasadnienia normy.
+
+
 Wspólnym przedmiotem rozmowy może być godność, odpowiedzialność, cierpienie lub sprawiedliwość. Uzasadnienia norm moralnych mogą być odmienne: od prawa naturalnego po etykę konsekwencjalistyczną i teorię obowiązku. Porównanie powinno dotyczyć konkretnych argumentów, a nie przypisywanych grupom cech. Uczestnik rozpoznaje różnicę między zgodą co do działania a zgodą co do jego ostatecznego uzasadnienia.
 
 ### 23. Konflikt terminologiczny
+
+**Analiza pogłębiona:** Termin łaska ma odmienne akcenty w różnych tradycjach teologicznych. Przed porównaniem należy ustalić definicje z dokumentów reprezentatywnych dla danej wspólnoty. Uczestnik tworzy słownik zawierający cytat źródłowy, parafrazę i zakres znaczeniowy. Nie uznaje podobieństwa słów za dowód pełnej zgodności doktrynalnej.
+
 
 Słowo tradycja może oznaczać przekaz apostolski, zwyczaj lokalny albo dziedzictwo kulturowe. W rozmowie międzywyznaniowej należy określić znaczenie przed oceną twierdzenia. Podobnie słowo sakrament nie zawsze ma identyczny zakres w różnych wspólnotach. Metoda polega na przytoczeniu definicji ze źródła, porównaniu jej zakresu i wskazaniu rzeczywistych różnic.
 
 
 ### 24. Moderowanie sporu
+
+**Analiza pogłębiona:** Moderator sporu powinien rozróżnić zarzut merytoryczny, atak osobisty i pytanie o źródło. Gdy uczestnik przerywa rozmówcy, prowadzący przywraca kolejność wypowiedzi. Gdy pojawia się twierdzenie historyczne bez dowodu, zapisuje je do weryfikacji. Ocena końcowa obejmuje jakość argumentacji i poprawność rekonstrukcji stanowiska, nie liczbę osób przekonanych do poglądu.
+
 
 Prowadzący wyznacza czas wypowiedzi, zakazuje ataków osobistych i prosi o uzasadnienie twierdzeń. Nie musi traktować każdej tezy jako równie dobrze uzasadnionej. Gdy pojawia się informacja niezweryfikowana, zapisuje ją jako pytanie do sprawdzenia. Rozstrzygnięcie odkłada do czasu pozyskania źródła, zamiast improwizować odpowiedź.
 
