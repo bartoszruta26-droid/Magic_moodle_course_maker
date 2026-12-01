@@ -249,6 +249,38 @@ flowchart TD
 Rozmowa powinna przedstawiać dostępne opcje, możliwe korzyści i szkody, niepewność oraz możliwość rezygnacji. Metoda teach-back polega na sprawdzeniu, czy informacja została zrozumiale przekazana, a nie na egzaminowaniu pacjenta. Preferencje osoby nie znoszą konieczności przestrzegania przeciwwskazań ani granic kompetencji.
 
 
+## 1.8.37. Doświadczenie w opiece domowej
+
+Środowisko domowe ujawnia bariery niewidoczne w gabinecie: progi, brak oświetlenia, ograniczenia transportowe i przeciążenie opiekunów. Obserwacja wymaga zgody mieszkańców i poszanowania prywatności. Nie należy zakładać, że bliscy mogą przejąć każdą czynność opiekuńczą. Plan powinien określać dostępne zasoby, zakres pomocy i sposób kontaktu z zespołem medycznym.
+
+## 1.8.38. Doświadczenie międzykulturowe
+
+Znajomość tradycji może ułatwiać rozmowę, ale nie uprawnia do przypisywania wszystkim członkom społeczności identycznych przekonań. Należy pytać o indywidualne praktyki, preferencje językowe i stosowane preparaty. Ocena bezpieczeństwa tradycyjnego środka powinna uwzględniać skład, jakość i interakcje, a nie wyłącznie jego pochodzenie.
+
+## 1.8.39. Warsztat porównania obserwacji i dowodu
+
+Fikcyjna grupa 20 uczestników rozpoczyna program relaksacyjny. Po miesiącu 12 osób zgłasza poprawę, 3 brak poprawy, a 5 nie przekazuje wyniku. Odsetek poprawy wśród respondentów wynosi 80%, natomiast w całej grupie potwierdzona poprawa dotyczy 60%. Bez danych o pięciu osobach nie można określić pełnego odsetka poprawy. Brak grupy porównawczej uniemożliwia przypisanie efektu wyłącznie programowi.
+
+| Zadanie | Oczekiwany rezultat |
+|---|---|
+| Obliczenie odsetków | Jawne wskazanie mianownika |
+| Ocena braków | Rozpoznanie ryzyka selekcji |
+| Ocena przyczynowości | Wskazanie potrzeby komparatora |
+| Komunikacja | Unikanie obietnic skuteczności |
+
+## 1.8.40. Seminarium o uczeniu się i bezpieczeństwie
+
+Materiały do samodzielnej kwerendy:
+
+- [YouTube — wykłady o piramidzie Millera](https://www.youtube.com/results?search_query=Miller+pyramid+clinical+competence+medical+education)
+- [YouTube — demonstracje teach-back AHRQ](https://www.youtube.com/results?search_query=AHRQ+teach+back+demonstration)
+- [Vimeo — symulacje wspólnego podejmowania decyzji](https://vimeo.com/search?q=shared%20decision%20making%20clinical%20simulation)
+- [Rutube — wykłady o bezpieczeństwie pacjenta](https://rutube.ru/search/?query=безопасность%20пациентов)
+- [AHRQ — Health Literacy Universal Precautions Toolkit](https://www.ahrq.gov/health-literacy/improve/precautions/index.html)
+
+Zadanie: wybrać nagranie z rozpoznawalnym autorem, porównać jego treść z dokumentem instytucjonalnym, wskazać trzy obserwowalne kompetencje oraz jedno ograniczenie demonstracji. Odnośniki społecznościowe prowadzą do wyszukiwania; nie potwierdzono konkretnych nagrań ani ich licencji.
+
+
 ## Materiały dydaktyczne
 
 - [AHRQ Patient Safety Network](https://psnet.ahrq.gov/) — bezpieczeństwo i analiza zdarzeń.
