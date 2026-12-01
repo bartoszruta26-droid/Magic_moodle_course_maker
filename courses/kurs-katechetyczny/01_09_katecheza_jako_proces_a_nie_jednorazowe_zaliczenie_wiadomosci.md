@@ -166,6 +166,9 @@ Długotrwały rozwój można dokumentować zestawem wytworów: mapą pojęć, sc
 
 ### 13. Formacja po sakramencie
 
+**Analiza praktyczna:** Mistagogia rozwija rozumienie przeżytej celebracji. Po chrzcie lub Eucharystii można wrócić do znaków liturgicznych i zestawić je z tekstami biblijnymi. Nie jest to ponowny egzamin dopuszczający do już przyjętego sakramentu. Prowadzący bada, czy uczestnik potrafi wyjaśnić znaczenie znaku i jego związek z życiem wspólnoty.
+
+
 ![Mistagogia — Formacja po sakramencie łączy doświadczenie liturgiczne z rozumieniem i praktyką.](assets/01_09_13_schemat.svg)
 
 *Interpretacja ilustracji:* Formacja po sakramencie łączy doświadczenie liturgiczne z rozumieniem i praktyką.
@@ -200,6 +203,9 @@ Przygotowanie do przyjęcia sakramentu nie wyczerpuje nauki o jego znaczeniu. Mi
 
 ### 14. Wspólnota i relacje wychowawcze
 
+**Analiza praktyczna:** Wspólnota może wspierać uczenie przez obserwację, rozmowę i wspólne działanie. Jednocześnie silna zależność grupowa może utrudniać zadawanie pytań. Dlatego warto zapewnić anonimowy kanał informacji zwrotnej oraz możliwość rozmowy indywidualnej zgodnej z zasadami ochrony. Nie należy utożsamiać popularności prowadzącego z jakością formacji.
+
+
 #### Przypadek 11. Wspólnota nie akceptuje pytania
 
 **Opis sytuacji:** Uczeń ma wątpliwości co do interpretacji tekstu i słyszy, że pytanie świadczy o słabości moralnej. Prowadzący przywraca zasady merytorycznej rozmowy i wskazuje tekst pierwotny.
@@ -209,6 +215,9 @@ Wiedza może być przekazywana indywidualnie, lecz chrześcijańska formacja obe
 **Zadanie ćwiczeniowe.** Grupa realizuje projekt pomocy sąsiedzkiej. Sukces ocenia się według jakości rozpoznania potrzeb i ochrony prywatności, nie liczby deklaracji religijnych.
 
 ### 15. Rola rodziny i międzypokoleniowości
+
+**Analiza praktyczna:** Rodzina przekazuje praktyki religijne poprzez codzienny rytm, język i świętowanie. Uczestnicy mogą jednak pochodzić z rodzin o różnych przekonaniach. Zadanie domowe nie powinno wymagać od bliskich deklaracji wiary. Alternatywą jest analiza publicznie dostępnego opisu zwyczaju i jego znaczenia.
+
 
 #### Tabela. Rola rodziny i wspólnoty
 
@@ -225,17 +234,26 @@ Rodzina może wspierać rozwój wiary przez rozmowę, przykład i wspólne prakt
 
 ### 16. Etapy życia i zmiana pytań religijnych
 
+**Analiza praktyczna:** Pytania religijne zmieniają się wraz z doświadczeniami pracy, rodzicielstwa, choroby i starzenia. Kurs dla dorosłych powinien umożliwiać powrót do podstaw bez infantylizacji. Przykładowo temat namaszczenia chorych można omawiać przez rozróżnienie opieki medycznej, wsparcia duszpasterskiego i norm sakramentalnych.
+
+
 Dziecko częściej zaczyna od konkretnego obrazu lub pytania «dlaczego», młodzież może kwestionować uzasadnienia norm, a dorosły odnosi naukę do pracy, więzi i kryzysów. Są to tendencje, nie sztywne reguły. Formacja musi pozwalać na inną kolejność pytań i powroty do pozornie prostych tematów. Ten sam fragment biblijny może być odczytywany w coraz bogatszych kontekstach.
 
 **Zadanie ćwiczeniowe.** Perykopę o miłosiernym Samarytaninie opracuj w trzech wersjach: obrazowej, argumentacyjnej i społeczno-etycznej. Wykaż wspólny rdzeń źródłowy.
 
 ### 17. Dojrzewanie rozumienia symboli
 
+**Analiza praktyczna:** Rozumienie symbolu wymaga odróżnienia jego materialnej postaci od znaczenia przypisywanego w danej tradycji. Woda w chrzcie nie jest wyłącznie ilustracją oczyszczenia. Uczestnik zestawia tekst liturgiczny z Rz 6,3–4 i wyjaśnia, dlaczego analogia dydaktyczna nie wyczerpuje teologii sakramentu.
+
+
 Symbol sakramentalny wiąże element materialny, czynność liturgiczną i znaczenie teologiczne. Uczestnik może początkowo rozpoznawać jedynie rzecz fizyczną, później jej odniesienie biblijne, a następnie miejsce w nauce Kościoła. Rozwój rozumienia wymaga nie tylko zapamiętywania pojęć, ale interpretowania znaków w kontekście. Sam symbol autorski nie zmienia warunków ważności katolickiego sakramentu.
 
 **Zadanie ćwiczeniowe.** Dla wody przygotuj zadania: opisz właściwość materialną, podaj motyw biblijny, objaśnij liturgiczne zastosowanie, wskaż dokument katechizmowy.
 
 ### 18. Katecheza a osobisty kryzys
+
+**Analiza praktyczna:** Kryzys osobisty może ograniczyć koncentrację i regularność udziału. Prowadzący może zaproponować przerwę, materiały asynchroniczne i bezpieczny kontakt. Nie powinien uzależniać pomocy od ujawnienia przyczyn kryzysu. W razie zagrożenia zdrowia priorytetem jest właściwa pomoc specjalistyczna.
+
 
 #### Przypadek 12. Powrót po doświadczeniu przemocy
 
