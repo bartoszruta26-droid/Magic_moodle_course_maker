@@ -2836,60 +2836,908 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 ## Moduł 12. Pokuta
 
-### 12.52. Pojednanie w Piśmie Świętym
+### Rozdział 52. Pojednanie w Piśmie Świętym
 - Plik: `12_52_pojednanie_w_pismie_swietym.md`
 
-### 12.53. Teologia grzechu i odpowiedzialności
+#### 52.1. Miłosierdzie Boże w Starym Testamencie
+- Plik: `52_01_milosierdzie_boze_w_starym_testamencie.md`
+- Status: do opracowania
+
+#### 52.2. Prorockie wezwanie do nawrócenia
+- Plik: `52_02_prorockie_wezwanie_do_nawrocenia.md`
+- Status: do opracowania
+
+#### 52.3. Psalm 51 jako modlitwa pokutna
+- Plik: `52_03_psalm_51_jako_modlitwa_pokutna.md`
+- Status: do opracowania
+
+#### 52.4. Syn marnotrawny i miłosierny ojciec
+- Plik: `52_04_syn_marnotrawny_i_milosierny_ojciec.md`
+- Status: do opracowania
+
+#### 52.5. Przypowieść o zagubionej owcy
+- Plik: `52_05_przypowiesc_o_zagubionej_owcy.md`
+- Status: do opracowania
+
+#### 52.6. Spotkanie z Zacheuszem
+- Plik: `52_06_spotkanie_z_zacheuszem.md`
+- Status: do opracowania
+
+#### 52.7. Przebaczenie i przywrócenie wspólnoty
+- Plik: `52_07_przebaczenie_i_przywrocenie_wspolnoty.md`
+- Status: do opracowania
+
+#### 52.8. Ustanowienie posługi pojednania
+- Plik: `52_08_ustanowienie_poslugi_pojednania.md`
+- Status: do opracowania
+
+#### 52.9. Władza odpuszczania grzechów w tradycji apostolskiej
+- Plik: `52_09_wladza_odpuszczania_grzechow_w_tradycji_apostolskiej.md`
+- Status: do opracowania
+
+#### 52.10. Rozwój sakramentu pokuty
+- Plik: `52_10_rozwoj_sakramentu_pokuty.md`
+- Status: do opracowania
+
+### Rozdział 53. Teologia grzechu i odpowiedzialności
 - Plik: `12_53_teologia_grzechu_i_odpowiedzialnosci.md`
 
-### 12.54. Formowanie sumienia
+#### 53.1. Definicja grzechu w Katechizmie
+- Plik: `53_01_definicja_grzechu_w_katechizmie.md`
+- Status: do opracowania
+
+#### 53.2. Grzech osobisty i społeczny
+- Plik: `53_02_grzech_osobisty_i_spoleczny.md`
+- Status: do opracowania
+
+#### 53.3. Grzech śmiertelny i powszedni
+- Plik: `53_03_grzech_smiertelny_i_powszedni.md`
+- Status: do opracowania
+
+#### 53.4. Materia poważna, świadomość i dobrowolność
+- Plik: `53_04_materia_powazna_swiadomosc_i_dobrowolnosc.md`
+- Status: do opracowania
+
+#### 53.5. Pokusa a świadoma decyzja
+- Plik: `53_05_pokusa_a_swiadoma_decyzja.md`
+- Status: do opracowania
+
+#### 53.6. Uczucia a odpowiedzialność moralna
+- Plik: `53_06_uczucia_a_odpowiedzialnosc_moralna.md`
+- Status: do opracowania
+
+#### 53.7. Zależność, przymus i ograniczenie wolności
+- Plik: `53_07_zaleznosc_przymus_i_ograniczenie_wolnosci.md`
+- Status: do opracowania
+
+#### 53.8. Skutki czynu dla osoby i wspólnoty
+- Plik: `53_08_skutki_czynu_dla_osoby_i_wspolnoty.md`
+- Status: do opracowania
+
+#### 53.9. Krzywda, wina i zadośćuczynienie
+- Plik: `53_09_krzywda_wina_i_zadoscuczynienie.md`
+- Status: do opracowania
+
+#### 53.10. Odpowiedzialność za zaniechanie
+- Plik: `53_10_odpowiedzialnosc_za_zaniechanie.md`
+- Status: do opracowania
+
+#### 53.11. Grzech strukturalny i niesprawiedliwość społeczna
+- Plik: `53_11_grzech_strukturalny_i_niesprawiedliwosc_spoleczna.md`
+- Status: do opracowania
+
+#### 53.12. Miłosierdzie i prawda o człowieku
+- Plik: `53_12_milosierdzie_i_prawda_o_czlowieku.md`
+- Status: do opracowania
+
+#### 53.13. Pojęcie zniesienia grzechu w Księdze XII
+- Plik: `53_13_pojecie_zniesienia_grzechu_w_ksiedze_xii.md`
+- Status: do opracowania
+
+#### 53.14. Porównanie autorskiej koncepcji zniesienia grzechu z katolicką nauką o odkupieniu i odpuszczeniu grzechów
+- Plik: `53_14_porownanie_autorskiej_koncepcji_zniesienia_grzechu_z_katolicka_nauka_o_odkupieniu_i_odpuszczeniu_grzechow.md`
+- Status: do opracowania
+
+### Rozdział 54. Formowanie sumienia
 - Plik: `12_54_formowanie_sumienia.md`
 
-### 12.55. Pięć warunków dobrej spowiedzi
+#### 54.1. Czym jest sumienie
+- Plik: `54_01_czym_jest_sumienie.md`
+- Status: do opracowania
+
+#### 54.2. Sumienie a rozum
+- Plik: `54_02_sumienie_a_rozum.md`
+- Status: do opracowania
+
+#### 54.3. Sumienie a emocje
+- Plik: `54_03_sumienie_a_emocje.md`
+- Status: do opracowania
+
+#### 54.4. Sumienie a wolna wola
+- Plik: `54_04_sumienie_a_wolna_wola.md`
+- Status: do opracowania
+
+#### 54.5. Przykazania Boże
+- Plik: `54_05_przykazania_boze.md`
+- Status: do opracowania
+
+#### 54.6. Przykazania kościelne
+- Plik: `54_06_przykazania_koscielne.md`
+- Status: do opracowania
+
+#### 54.7. Błogosławieństwa ewangeliczne
+- Plik: `54_07_blogoslawienstwa_ewangeliczne.md`
+- Status: do opracowania
+
+#### 54.8. Cnoty teologalne i kardynalne
+- Plik: `54_08_cnoty_teologalne_i_kardynalne.md`
+- Status: do opracowania
+
+#### 54.9. Siedem wad głównych
+- Plik: `54_09_siedem_wad_glownych.md`
+- Status: do opracowania
+
+#### 54.10. Siedem dobrych postaw błędnie utożsamianych z wadami
+- Plik: `54_10_siedem_dobrych_postaw_blednie_utozsamianych_z_wadami.md`
+- Status: do opracowania
+
+#### 54.11. Sumienie a prawo naturalne
+- Plik: `54_11_sumienie_a_prawo_naturalne.md`
+- Status: do opracowania
+
+#### 54.12. Sumienie a odpowiedzialność społeczna
+- Plik: `54_12_sumienie_a_odpowiedzialnosc_spoleczna.md`
+- Status: do opracowania
+
+#### 54.13. Sumienie a prawa rodziny
+- Plik: `54_13_sumienie_a_prawa_rodziny.md`
+- Status: do opracowania
+
+#### 54.14. Sumienie a godność osobowa
+- Plik: `54_14_sumienie_a_godnosc_osobowa.md`
+- Status: do opracowania
+
+#### 54.15. Nadmierne poczucie winy i skrupuły religijne
+- Plik: `54_15_nadmierne_poczucie_winy_i_skrupuly_religijne.md`
+- Status: do opracowania
+
+#### 54.16. Formacja sumienia w świetle Veritatis splendor
+- Plik: `54_16_formacja_sumienia_w_swietle_veritatis_splendor.md`
+- Status: do opracowania
+
+### Rozdział 55. Pięć warunków dobrej spowiedzi
 - Plik: `12_55_piec_warunkow_dobrej_spowiedzi.md`
 
-### 12.56. Sprawiedliwość naprawcza w świetle Ewangelii
+#### 55.1. Rachunek sumienia
+- Plik: `55_01_rachunek_sumienia.md`
+- Status: do opracowania
+
+#### 55.2. Żal za grzechy
+- Plik: `55_02_zal_za_grzechy.md`
+- Status: do opracowania
+
+#### 55.3. Mocne postanowienie poprawy
+- Plik: `55_03_mocne_postanowienie_poprawy.md`
+- Status: do opracowania
+
+#### 55.4. Szczera spowiedź
+- Plik: `55_04_szczera_spowiedz.md`
+- Status: do opracowania
+
+#### 55.5. Zadośćuczynienie Bogu i bliźniemu
+- Plik: `55_05_zadoscuczynienie_bogu_i_blizniemu.md`
+- Status: do opracowania
+
+#### 55.6. Żal doskonały i niedoskonały
+- Plik: `55_06_zal_doskonaly_i_niedoskonaly.md`
+- Status: do opracowania
+
+#### 55.7. Znaczenie intencji
+- Plik: `55_07_znaczenie_intencji.md`
+- Status: do opracowania
+
+#### 55.8. Dobrowolność wyznania
+- Plik: `55_08_dobrowolnosc_wyznania.md`
+- Status: do opracowania
+
+#### 55.9. Naprawianie szkód materialnych i niematerialnych
+- Plik: `55_09_naprawianie_szkod_materialnych_i_niematerialnych.md`
+- Status: do opracowania
+
+#### 55.10. Odpowiedzialność za dalsze postępowanie
+- Plik: `55_10_odpowiedzialnosc_za_dalsze_postepowanie.md`
+- Status: do opracowania
+
+#### 55.11. Pokuta sakramentalna a inne formy pokuty
+- Plik: `55_11_pokuta_sakramentalna_a_inne_formy_pokuty.md`
+- Status: do opracowania
+
+#### 55.12. Odróżnienie sakramentalnego rozgrzeszenia od psychologicznego poczucia ulgi
+- Plik: `55_12_odroznienie_sakramentalnego_rozgrzeszenia_od_psychologicznego_poczucia_ulgi.md`
+- Status: do opracowania
+
+### Rozdział 56. Sprawiedliwość naprawcza w świetle Ewangelii
 - Plik: `12_56_sprawiedliwosc_naprawcza_w_swietle_ewangelii.md`
 
-### 12.57. Sakrament pojednania a zdrowie psychiczne
+#### 56.1. Prawda o popełnionym czynie
+- Plik: `56_01_prawda_o_popelnionym_czynie.md`
+- Status: do opracowania
+
+#### 56.2. Uznanie godności osoby pokrzywdzonej
+- Plik: `56_02_uznanie_godnosci_osoby_pokrzywdzonej.md`
+- Status: do opracowania
+
+#### 56.3. Przyjęcie odpowiedzialności przez sprawcę
+- Plik: `56_03_przyjecie_odpowiedzialnosci_przez_sprawce.md`
+- Status: do opracowania
+
+#### 56.4. Zatrzymanie przemocy
+- Plik: `56_04_zatrzymanie_przemocy.md`
+- Status: do opracowania
+
+#### 56.5. Naprawienie szkód
+- Plik: `56_05_naprawienie_szkod.md`
+- Status: do opracowania
+
+#### 56.6. Zadośćuczynienie moralne
+- Plik: `56_06_zadoscuczynienie_moralne.md`
+- Status: do opracowania
+
+#### 56.7. Zadośćuczynienie majątkowe
+- Plik: `56_07_zadoscuczynienie_majatkowe.md`
+- Status: do opracowania
+
+#### 56.8. Przebaczenie a sprawiedliwość
+- Plik: `56_08_przebaczenie_a_sprawiedliwosc.md`
+- Status: do opracowania
+
+#### 56.9. Przebaczenie a pojednanie
+- Plik: `56_09_przebaczenie_a_pojednanie.md`
+- Status: do opracowania
+
+#### 56.10. Pojednanie a odbudowa zaufania
+- Plik: `56_10_pojednanie_a_odbudowa_zaufania.md`
+- Status: do opracowania
+
+#### 56.11. Pojednanie bez wymuszania kontaktu z krzywdzicielem
+- Plik: `56_11_pojednanie_bez_wymuszania_kontaktu_z_krzywdzicielem.md`
+- Status: do opracowania
+
+#### 56.12. Ochrona osób zagrożonych
+- Plik: `56_12_ochrona_osob_zagrozonych.md`
+- Status: do opracowania
+
+#### 56.13. Relacja prawa państwowego i kanonicznego
+- Plik: `56_13_relacja_prawa_panstwowego_i_kanonicznego.md`
+- Status: do opracowania
+
+#### 56.14. Sprawiedliwość naprawcza w Księgach XII i XCVI
+- Plik: `56_14_sprawiedliwosc_naprawcza_w_ksiegach_xii_i_xcvi.md`
+- Status: do opracowania
+
+### Rozdział 57. Sakrament pojednania a zdrowie psychiczne
 - Plik: `12_57_sakrament_pojednania_a_zdrowie_psychiczne.md`
 
-### 12.58. Prawo kanoniczne sakramentu pokuty
+#### 57.1. Poczucie winy i wstydu
+- Plik: `57_01_poczucie_winy_i_wstydu.md`
+- Status: do opracowania
+
+#### 57.2. Moralne poczucie odpowiedzialności
+- Plik: `57_02_moralne_poczucie_odpowiedzialnosci.md`
+- Status: do opracowania
+
+#### 57.3. Zaburzenia lękowe a skrupuły religijne
+- Plik: `57_03_zaburzenia_lekowe_a_skrupuly_religijne.md`
+- Status: do opracowania
+
+#### 57.4. Natrętne myśli a odpowiedzialność moralna
+- Plik: `57_04_natretne_mysli_a_odpowiedzialnosc_moralna.md`
+- Status: do opracowania
+
+#### 57.5. Przebaczenie a proces terapeutyczny
+- Plik: `57_05_przebaczenie_a_proces_terapeutyczny.md`
+- Status: do opracowania
+
+#### 57.6. Urazy psychiczne i pamięć krzywdy
+- Plik: `57_06_urazy_psychiczne_i_pamiec_krzywdy.md`
+- Status: do opracowania
+
+#### 57.7. Przemoc religijna i duchowa
+- Plik: `57_07_przemoc_religijna_i_duchowa.md`
+- Status: do opracowania
+
+#### 57.8. Bezpieczna rozmowa duszpasterska
+- Plik: `57_08_bezpieczna_rozmowa_duszpasterska.md`
+- Status: do opracowania
+
+#### 57.9. Odróżnienie spowiedzi od psychoterapii
+- Plik: `57_09_odroznienie_spowiedzi_od_psychoterapii.md`
+- Status: do opracowania
+
+#### 57.10. Wskazania do profesjonalnej pomocy psychologicznej lub psychiatrycznej
+- Plik: `57_10_wskazania_do_profesjonalnej_pomocy_psychologicznej_lub_psychiatrycznej.md`
+- Status: do opracowania
+
+#### 57.11. Duszpasterstwo osób po doświadczeniu traumy
+- Plik: `57_11_duszpasterstwo_osob_po_doswiadczeniu_traumy.md`
+- Status: do opracowania
+
+#### 57.12. Poszanowanie autonomii osoby w kryzysie
+- Plik: `57_12_poszanowanie_autonomii_osoby_w_kryzysie.md`
+- Status: do opracowania
+
+### Rozdział 58. Prawo kanoniczne sakramentu pokuty
 - Plik: `12_58_prawo_kanoniczne_sakramentu_pokuty.md`
 
-### 12.59. Warsztaty przygotowania do pokuty
+#### 58.1. Szafarz sakramentu
+- Plik: `58_01_szafarz_sakramentu.md`
+- Status: do opracowania
+
+#### 58.2. Wymagane uprawnienie do ważnego rozgrzeszania
+- Plik: `58_02_wymagane_uprawnienie_do_waznego_rozgrzeszania.md`
+- Status: do opracowania
+
+#### 58.3. Miejsce sprawowania spowiedzi
+- Plik: `58_03_miejsce_sprawowania_spowiedzi.md`
+- Status: do opracowania
+
+#### 58.4. Tajemnica sakramentalna
+- Plik: `58_04_tajemnica_sakramentalna.md`
+- Status: do opracowania
+
+#### 58.5. Zakaz wykorzystywania wiedzy ze spowiedzi
+- Plik: `58_05_zakaz_wykorzystywania_wiedzy_ze_spowiedzi.md`
+- Status: do opracowania
+
+#### 58.6. Warunki rozgrzeszenia
+- Plik: `58_06_warunki_rozgrzeszenia.md`
+- Status: do opracowania
+
+#### 58.7. Rozgrzeszenie indywidualne
+- Plik: `58_07_rozgrzeszenie_indywidualne.md`
+- Status: do opracowania
+
+#### 58.8. Rozgrzeszenie ogólne w przypadkach przewidzianych prawem
+- Plik: `58_08_rozgrzeszenie_ogolne_w_przypadkach_przewidzianych_prawem.md`
+- Status: do opracowania
+
+#### 58.9. Kary kanoniczne i ich znaczenie
+- Plik: `58_09_kary_kanoniczne_i_ich_znaczenie.md`
+- Status: do opracowania
+
+#### 58.10. Odpusty
+- Plik: `58_10_odpusty.md`
+- Status: do opracowania
+
+#### 58.11. Granice kompetencji duchownego
+- Plik: `58_11_granice_kompetencji_duchownego.md`
+- Status: do opracowania
+
+#### 58.12. Spowiedź i pojednanie w Księdze XIII Kościoła Domowego
+- Plik: `58_12_spowiedz_i_pojednanie_w_ksiedze_xiii_kosciola_domowego.md`
+- Status: do opracowania
+
+#### 58.13. Porównanie uprawnień wynikających z KPK i wewnętrznego kodeksu
+- Plik: `58_13_porownanie_uprawnien_wynikajacych_z_kpk_i_wewnetrznego_kodeksu.md`
+- Status: do opracowania
+
+### Rozdział 59. Warsztaty przygotowania do pokuty
 - Plik: `12_59_warsztaty_przygotowania_do_pokuty.md`
+
+#### 59.1. Praktyczny rachunek sumienia
+- Plik: `59_01_praktyczny_rachunek_sumienia.md`
+- Status: do opracowania
+
+#### 59.2. Rozpoznawanie dobra i zła w codziennym życiu
+- Plik: `59_02_rozpoznawanie_dobra_i_zla_w_codziennym_zyciu.md`
+- Status: do opracowania
+
+#### 59.3. Analiza konfliktów rodzinnych
+- Plik: `59_03_analiza_konfliktow_rodzinnych.md`
+- Status: do opracowania
+
+#### 59.4. Odróżnianie dumy od pychy
+- Plik: `59_04_odroznianie_dumy_od_pychy.md`
+- Status: do opracowania
+
+#### 59.5. Odróżnianie stanowczości od gniewu wadliwego
+- Plik: `59_05_odroznianie_stanowczosci_od_gniewu_wadliwego.md`
+- Status: do opracowania
+
+#### 59.6. Odróżnianie odpoczynku od zaniedbania
+- Plik: `59_06_odroznianie_odpoczynku_od_zaniedbania.md`
+- Status: do opracowania
+
+#### 59.7. Opracowanie planu naprawy szkód
+- Plik: `59_07_opracowanie_planu_naprawy_szkod.md`
+- Status: do opracowania
+
+#### 59.8. Modlitwa o pojednanie
+- Plik: `59_08_modlitwa_o_pojednanie.md`
+- Status: do opracowania
+
+#### 59.9. Przygotowanie do spowiedzi indywidualnej
+- Plik: `59_09_przygotowanie_do_spowiedzi_indywidualnej.md`
+- Status: do opracowania
+
+#### 59.10. Plan formacji sumienia po sakramencie
+- Plik: `59_10_plan_formacji_sumienia_po_sakramencie.md`
+- Status: do opracowania
 
 ## Tom 6
 
 ## Moduł 13. Namaszczenie chorych
 
-### 13.60. Choroba i cierpienie w Piśmie Świętym
+### Rozdział 60. Choroba i cierpienie w Piśmie Świętym
 - Plik: `13_60_choroba_i_cierpienie_w_pismie_swietym.md`
 
-### 13.61. Teologia namaszczenia chorych
+#### 60.1. Choroba w doświadczeniu biblijnym
+- Plik: `60_01_choroba_w_doswiadczeniu_biblijnym.md`
+- Status: do opracowania
+
+#### 60.2. Księga Hioba i problem cierpienia niewinnych
+- Plik: `60_02_ksiega_hioba_i_problem_cierpienia_niewinnych.md`
+- Status: do opracowania
+
+#### 60.3. Psalmiczna modlitwa człowieka chorego
+- Plik: `60_03_psalmiczna_modlitwa_czlowieka_chorego.md`
+- Status: do opracowania
+
+#### 60.4. Uzdrowienia dokonywane przez Syna Bożego
+- Plik: `60_04_uzdrowienia_dokonywane_przez_syna_bozego.md`
+- Status: do opracowania
+
+#### 60.5. Miłosierny Samarytanin
+- Plik: `60_05_milosierny_samarytanin.md`
+- Status: do opracowania
+
+#### 60.6. Troska Apostołów o chorych
+- Plik: `60_06_troska_apostolow_o_chorych.md`
+- Status: do opracowania
+
+#### 60.7. List świętego Jakuba i modlitwa prezbiterów nad chorym
+- Plik: `60_07_list_swietego_jakuba_i_modlitwa_prezbiterow_nad_chorym.md`
+- Status: do opracowania
+
+#### 60.8. Choroba a doświadczenie wspólnoty
+- Plik: `60_08_choroba_a_doswiadczenie_wspolnoty.md`
+- Status: do opracowania
+
+#### 60.9. Nadzieja chrześcijańska wobec śmierci
+- Plik: `60_09_nadzieja_chrzescijanska_wobec_smierci.md`
+- Status: do opracowania
+
+#### 60.10. Zmartwychwstanie jako fundament eschatologii
+- Plik: `60_10_zmartwychwstanie_jako_fundament_eschatologii.md`
+- Status: do opracowania
+
+### Rozdział 61. Teologia namaszczenia chorych
 - Plik: `13_61_teologia_namaszczenia_chorych.md`
 
-### 13.62. Prawa człowieka chorego
+#### 61.1. Sakrament namaszczenia jako sakrament uzdrowienia
+- Plik: `61_01_sakrament_namaszczenia_jako_sakrament_uzdrowienia.md`
+- Status: do opracowania
+
+#### 61.2. Łaska umocnienia w chorobie
+- Plik: `61_02_laska_umocnienia_w_chorobie.md`
+- Status: do opracowania
+
+#### 61.3. Duchowa pociecha
+- Plik: `61_03_duchowa_pociecha.md`
+- Status: do opracowania
+
+#### 61.4. Zjednoczenie z cierpieniem Chrystusa
+- Plik: `61_04_zjednoczenie_z_cierpieniem_chrystusa.md`
+- Status: do opracowania
+
+#### 61.5. Odpuszczenie grzechów w warunkach właściwych sakramentowi
+- Plik: `61_05_odpuszczenie_grzechow_w_warunkach_wlasciwych_sakramentowi.md`
+- Status: do opracowania
+
+#### 61.6. Przygotowanie do życia wiecznego
+- Plik: `61_06_przygotowanie_do_zycia_wiecznego.md`
+- Status: do opracowania
+
+#### 61.7. Znaczenie oleju chorych
+- Plik: `61_07_znaczenie_oleju_chorych.md`
+- Status: do opracowania
+
+#### 61.8. Modlitwa wiary
+- Plik: `61_08_modlitwa_wiary.md`
+- Status: do opracowania
+
+#### 61.9. Włożenie rąk i namaszczenie
+- Plik: `61_09_wlozenie_rak_i_namaszczenie.md`
+- Status: do opracowania
+
+#### 61.10. Namaszczenie a nadzieja uzdrowienia
+- Plik: `61_10_namaszczenie_a_nadzieja_uzdrowienia.md`
+- Status: do opracowania
+
+#### 61.11. Brak gwarancji fizycznego wyleczenia
+- Plik: `61_11_brak_gwarancji_fizycznego_wyleczenia.md`
+- Status: do opracowania
+
+#### 61.12. Namaszczenie a sakrament pokuty
+- Plik: `61_12_namaszczenie_a_sakrament_pokuty.md`
+- Status: do opracowania
+
+#### 61.13. Namaszczenie a wiatyk
+- Plik: `61_13_namaszczenie_a_wiatyk.md`
+- Status: do opracowania
+
+### Rozdział 62. Prawa człowieka chorego
 - Plik: `13_62_prawa_czlowieka_chorego.md`
 
-### 13.63. Choroba, zdrowie i integralny rozwój człowieka
+#### 62.1. Niezbywalna godność chorego
+- Plik: `62_01_niezbywalna_godnosc_chorego.md`
+- Status: do opracowania
+
+#### 62.2. Prawo do informacji medycznej
+- Plik: `62_02_prawo_do_informacji_medycznej.md`
+- Status: do opracowania
+
+#### 62.3. Prawo do leczenia
+- Plik: `62_03_prawo_do_leczenia.md`
+- Status: do opracowania
+
+#### 62.4. Świadoma zgoda na procedury medyczne
+- Plik: `62_04_swiadoma_zgoda_na_procedury_medyczne.md`
+- Status: do opracowania
+
+#### 62.5. Prawo do odmowy określonych interwencji w granicach właściwego prawa
+- Plik: `62_05_prawo_do_odmowy_okreslonych_interwencji_w_granicach_wlasciwego_prawa.md`
+- Status: do opracowania
+
+#### 62.6. Poszanowanie prywatności
+- Plik: `62_06_poszanowanie_prywatnosci.md`
+- Status: do opracowania
+
+#### 62.7. Prawo do opieki paliatywnej
+- Plik: `62_07_prawo_do_opieki_paliatywnej.md`
+- Status: do opracowania
+
+#### 62.8. Prawo do obecności bliskich zgodnie z potrzebami i możliwościami chorego
+- Plik: `62_08_prawo_do_obecnosci_bliskich_zgodnie_z_potrzebami_i_mozliwosciami_chorego.md`
+- Status: do opracowania
+
+#### 62.9. Opieka duchowa w placówkach medycznych
+- Plik: `62_09_opieka_duchowa_w_placowkach_medycznych.md`
+- Status: do opracowania
+
+#### 62.10. Ochrona przed przymusem religijnym
+- Plik: `62_10_ochrona_przed_przymusem_religijnym.md`
+- Status: do opracowania
+
+#### 62.11. Prawa osób nieprzytomnych i niezdolnych do wyrażenia woli
+- Plik: `62_11_prawa_osob_nieprzytomnych_i_niezdolnych_do_wyrazenia_woli.md`
+- Status: do opracowania
+
+#### 62.12. Szczególna ochrona dzieci i osób zależnych
+- Plik: `62_12_szczegolna_ochrona_dzieci_i_osob_zaleznych.md`
+- Status: do opracowania
+
+#### 62.13. Odpowiedzialność rodziny i wspólnoty
+- Plik: `62_13_odpowiedzialnosc_rodziny_i_wspolnoty.md`
+- Status: do opracowania
+
+#### 62.14. Prawa chorego w świetle katolickiej nauki społecznej
+- Plik: `62_14_prawa_chorego_w_swietle_katolickiej_nauki_spolecznej.md`
+- Status: do opracowania
+
+### Rozdział 63. Choroba, zdrowie i integralny rozwój człowieka
 - Plik: `13_63_choroba_zdrowie_i_integralny_rozwoj_czlowieka.md`
 
-### 13.64. Namaszczenie chorych a bioetyka
+#### 63.1. Zdrowie fizyczne
+- Plik: `63_01_zdrowie_fizyczne.md`
+- Status: do opracowania
+
+#### 63.2. Zdrowie psychiczne
+- Plik: `63_02_zdrowie_psychiczne.md`
+- Status: do opracowania
+
+#### 63.3. Dobrostan emocjonalny
+- Plik: `63_03_dobrostan_emocjonalny.md`
+- Status: do opracowania
+
+#### 63.4. Duchowy wymiar zdrowia
+- Plik: `63_04_duchowy_wymiar_zdrowia.md`
+- Status: do opracowania
+
+#### 63.5. Funkcjonowanie społeczne
+- Plik: `63_05_funkcjonowanie_spoleczne.md`
+- Status: do opracowania
+
+#### 63.6. Funkcjonowanie rodzinne
+- Plik: `63_06_funkcjonowanie_rodzinne.md`
+- Status: do opracowania
+
+#### 63.7. Choroba przewlekła i niepełnosprawność
+- Plik: `63_07_choroba_przewlekla_i_niepelnosprawnosc.md`
+- Status: do opracowania
+
+#### 63.8. Choroby neurologiczne i ograniczenia poznawcze
+- Plik: `63_08_choroby_neurologiczne_i_ograniczenia_poznawcze.md`
+- Status: do opracowania
+
+#### 63.9. Choroby psychiczne i opieka duchowa
+- Plik: `63_09_choroby_psychiczne_i_opieka_duchowa.md`
+- Status: do opracowania
+
+#### 63.10. Choroby terminalne
+- Plik: `63_10_choroby_terminalne.md`
+- Status: do opracowania
+
+#### 63.11. Ból i cierpienie
+- Plik: `63_11_bol_i_cierpienie.md`
+- Status: do opracowania
+
+#### 63.12. Opieka paliatywna
+- Plik: `63_12_opieka_paliatywna.md`
+- Status: do opracowania
+
+#### 63.13. Hospicjum i wsparcie rodziny
+- Plik: `63_13_hospicjum_i_wsparcie_rodziny.md`
+- Status: do opracowania
+
+#### 63.14. Współpraca duchownego z personelem medycznym
+- Plik: `63_14_wspolpraca_duchownego_z_personelem_medycznym.md`
+- Status: do opracowania
+
+#### 63.15. Granice kompetencji duszpasterza
+- Plik: `63_15_granice_kompetencji_duszpasterza.md`
+- Status: do opracowania
+
+#### 63.16. Etyka informowania o rokowaniu
+- Plik: `63_16_etyka_informowania_o_rokowaniu.md`
+- Status: do opracowania
+
+### Rozdział 64. Namaszczenie chorych a bioetyka
 - Plik: `13_64_namaszczenie_chorych_a_bioetyka.md`
 
-### 13.65. Duchowość cierpienia i nadziei
+#### 64.1. Świętość życia ludzkiego
+- Plik: `64_01_swietosc_zycia_ludzkiego.md`
+- Status: do opracowania
+
+#### 64.2. Godność osoby umierającej
+- Plik: `64_02_godnosc_osoby_umierajacej.md`
+- Status: do opracowania
+
+#### 64.3. Terapia proporcjonalna i nieproporcjonalna
+- Plik: `64_03_terapia_proporcjonalna_i_nieproporcjonalna.md`
+- Status: do opracowania
+
+#### 64.4. Daremność terapeutyczna i opieka podstawowa
+- Plik: `64_04_daremnosc_terapeutyczna_i_opieka_podstawowa.md`
+- Status: do opracowania
+
+#### 64.5. Leczenie bólu
+- Plik: `64_05_leczenie_bolu.md`
+- Status: do opracowania
+
+#### 64.6. Sedacja paliatywna i jej uwarunkowania etyczne
+- Plik: `64_06_sedacja_paliatywna_i_jej_uwarunkowania_etyczne.md`
+- Status: do opracowania
+
+#### 64.7. Eutanazja w nauczaniu katolickim
+- Plik: `64_07_eutanazja_w_nauczaniu_katolickim.md`
+- Status: do opracowania
+
+#### 64.8. Wspomagane samobójstwo w nauczaniu katolickim
+- Plik: `64_08_wspomagane_samobojstwo_w_nauczaniu_katolickim.md`
+- Status: do opracowania
+
+#### 64.9. Decyzje dotyczące końca życia
+- Plik: `64_09_decyzje_dotyczace_konca_zycia.md`
+- Status: do opracowania
+
+#### 64.10. Poszanowanie woli i godności pacjenta
+- Plik: `64_10_poszanowanie_woli_i_godnosci_pacjenta.md`
+- Status: do opracowania
+
+#### 64.11. Wsparcie rodziny w podejmowaniu trudnych decyzji
+- Plik: `64_11_wsparcie_rodziny_w_podejmowaniu_trudnych_decyzji.md`
+- Status: do opracowania
+
+#### 64.12. Prawo naturalne i ochrona życia
+- Plik: `64_12_prawo_naturalne_i_ochrona_zycia.md`
+- Status: do opracowania
+
+#### 64.13. Studium Ksiąg XCIV i XCV repozytorium
+- Plik: `64_13_studium_ksiag_xciv_i_xcv_repozytorium.md`
+- Status: do opracowania
+
+#### 64.14. Evangelium vitae a odpowiedzialność za życie
+- Plik: `64_14_evangelium_vitae_a_odpowiedzialnosc_za_zycie.md`
+- Status: do opracowania
+
+### Rozdział 65. Duchowość cierpienia i nadziei
 - Plik: `13_65_duchowosc_cierpienia_i_nadziei.md`
 
-### 13.66. Siedem wymiarów mistycznego odrodzenia w Księdze XII
+#### 65.1. Cierpienie fizyczne i duchowe
+- Plik: `65_01_cierpienie_fizyczne_i_duchowe.md`
+- Status: do opracowania
+
+#### 65.2. Osamotnienie
+- Plik: `65_02_osamotnienie.md`
+- Status: do opracowania
+
+#### 65.3. Lęk przed śmiercią
+- Plik: `65_03_lek_przed_smiercia.md`
+- Status: do opracowania
+
+#### 65.4. Kryzys wiary w chorobie
+- Plik: `65_04_kryzys_wiary_w_chorobie.md`
+- Status: do opracowania
+
+#### 65.5. Modlitwa chorego
+- Plik: `65_05_modlitwa_chorego.md`
+- Status: do opracowania
+
+#### 65.6. Modlitwa rodziny
+- Plik: `65_06_modlitwa_rodziny.md`
+- Status: do opracowania
+
+#### 65.7. Towarzyszenie bez fałszywych obietnic
+- Plik: `65_07_towarzyszenie_bez_falszywych_obietnic.md`
+- Status: do opracowania
+
+#### 65.8. Godność osoby cierpiącej
+- Plik: `65_08_godnosc_osoby_cierpiacej.md`
+- Status: do opracowania
+
+#### 65.9. Pomoc w odnajdywaniu sensu
+- Plik: `65_09_pomoc_w_odnajdywaniu_sensu.md`
+- Status: do opracowania
+
+#### 65.10. Przebaczenie i pojednanie u kresu życia
+- Plik: `65_10_przebaczenie_i_pojednanie_u_kresu_zycia.md`
+- Status: do opracowania
+
+#### 65.11. Nadzieja zmartwychwstania
+- Plik: `65_11_nadzieja_zmartwychwstania.md`
+- Status: do opracowania
+
+#### 65.12. List apostolski Salvifici doloris
+- Plik: `65_12_list_apostolski_salvifici_doloris.md`
+- Status: do opracowania
+
+### Rozdział 66. Siedem wymiarów mistycznego odrodzenia w Księdze XII
 - Plik: `13_66_siedem_wymiarow_mistycznego_odrodzenia_w_ksiedze_xii.md`
 
-### 13.67. Prawo kanoniczne namaszczenia
+#### 66.1. Symboliczne odrodzenie człowieka w doświadczeniu kryzysu
+- Plik: `66_01_symboliczne_odrodzenie_czlowieka_w_doswiadczeniu_kryzysu.md`
+- Status: do opracowania
+
+#### 66.2. Wewnętrzne odzyskiwanie nadziei
+- Plik: `66_02_wewnetrzne_odzyskiwanie_nadziei.md`
+- Status: do opracowania
+
+#### 66.3. Przywracanie więzi z bliskimi
+- Plik: `66_03_przywracanie_wiezi_z_bliskimi.md`
+- Status: do opracowania
+
+#### 66.4. Odbudowa pokoju duchowego
+- Plik: `66_04_odbudowa_pokoju_duchowego.md`
+- Status: do opracowania
+
+#### 66.5. Przemiana sposobu rozumienia cierpienia
+- Plik: `66_05_przemiana_sposobu_rozumienia_cierpienia.md`
+- Status: do opracowania
+
+#### 66.6. Podejmowanie odpowiedzialności mimo ograniczeń
+- Plik: `66_06_podejmowanie_odpowiedzialnosci_mimo_ograniczen.md`
+- Status: do opracowania
+
+#### 66.7. Doświadczenie miłości i solidarności
+- Plik: `66_07_doswiadczenie_milosci_i_solidarnosci.md`
+- Status: do opracowania
+
+#### 66.8. Symbolika rezurekcji w autorskim systemie formacyjnym
+- Plik: `66_08_symbolika_rezurekcji_w_autorskim_systemie_formacyjnym.md`
+- Status: do opracowania
+
+#### 66.9. Różnice między mistycznym odrodzeniem, fizycznym wyzdrowieniem i zmartwychwstaniem
+- Plik: `66_09_roznice_miedzy_mistycznym_odrodzeniem_fizycznym_wyzdrowieniem_i_zmartwychwstaniem.md`
+- Status: do opracowania
+
+#### 66.10. Znaczenie sakramentu i granice autorskich praktyk błogosławienia
+- Plik: `66_10_znaczenie_sakramentu_i_granice_autorskich_praktyk_blogoslawienia.md`
+- Status: do opracowania
+
+### Rozdział 67. Prawo kanoniczne namaszczenia
 - Plik: `13_67_prawo_kanoniczne_namaszczenia.md`
 
-### 13.68. Warsztaty i przygotowanie duszpasterskie
+#### 67.1. Osoby uprawnione do przyjęcia sakramentu
+- Plik: `67_01_osoby_uprawnione_do_przyjecia_sakramentu.md`
+- Status: do opracowania
+
+#### 67.2. Poważna choroba i podeszły wiek
+- Plik: `67_02_powazna_choroba_i_podeszly_wiek.md`
+- Status: do opracowania
+
+#### 67.3. Możliwość ponownego namaszczenia
+- Plik: `67_03_mozliwosc_ponownego_namaszczenia.md`
+- Status: do opracowania
+
+#### 67.4. Szafarz sakramentu
+- Plik: `67_04_szafarz_sakramentu.md`
+- Status: do opracowania
+
+#### 67.5. Materia sakramentu
+- Plik: `67_05_materia_sakramentu.md`
+- Status: do opracowania
+
+#### 67.6. Formuła i obrzędy
+- Plik: `67_06_formula_i_obrzedy.md`
+- Status: do opracowania
+
+#### 67.7. Udzielanie sakramentu w szpitalu
+- Plik: `67_07_udzielanie_sakramentu_w_szpitalu.md`
+- Status: do opracowania
+
+#### 67.8. Udzielanie sakramentu w domu
+- Plik: `67_08_udzielanie_sakramentu_w_domu.md`
+- Status: do opracowania
+
+#### 67.9. Postępowanie w przypadku utraty przytomności
+- Plik: `67_09_postepowanie_w_przypadku_utraty_przytomnosci.md`
+- Status: do opracowania
+
+#### 67.10. Postępowanie w przypadku wątpliwości co do stanu osoby
+- Plik: `67_10_postepowanie_w_przypadku_watpliwosci_co_do_stanu_osoby.md`
+- Status: do opracowania
+
+#### 67.11. Wiatyk i przygotowanie do śmierci
+- Plik: `67_11_wiatyk_i_przygotowanie_do_smierci.md`
+- Status: do opracowania
+
+#### 67.12. Porównanie norm kanonicznych z Księgą XIII
+- Plik: `67_12_porownanie_norm_kanonicznych_z_ksiega_xiii.md`
+- Status: do opracowania
+
+### Rozdział 68. Warsztaty i przygotowanie duszpasterskie
 - Plik: `13_68_warsztaty_i_przygotowanie_duszpasterskie.md`
+
+#### 68.1. Rozmowa z osobą chorą
+- Plik: `68_01_rozmowa_z_osoba_chora.md`
+- Status: do opracowania
+
+#### 68.2. Podstawy komunikacji empatycznej
+- Plik: `68_02_podstawy_komunikacji_empatycznej.md`
+- Status: do opracowania
+
+#### 68.3. Rozpoznawanie potrzeb duchowych
+- Plik: `68_03_rozpoznawanie_potrzeb_duchowych.md`
+- Status: do opracowania
+
+#### 68.4. Przygotowanie miejsca celebracji
+- Plik: `68_04_przygotowanie_miejsca_celebracji.md`
+- Status: do opracowania
+
+#### 68.5. Wsparcie rodziny
+- Plik: `68_05_wsparcie_rodziny.md`
+- Status: do opracowania
+
+#### 68.6. Modlitwa przy łóżku chorego
+- Plik: `68_06_modlitwa_przy_lozku_chorego.md`
+- Status: do opracowania
+
+#### 68.7. Studium przypadków chorób przewlekłych
+- Plik: `68_07_studium_przypadkow_chorob_przewleklych.md`
+- Status: do opracowania
+
+#### 68.8. Sytuacje krytyczne i organizacja pomocy
+- Plik: `68_08_sytuacje_krytyczne_i_organizacja_pomocy.md`
+- Status: do opracowania
+
+#### 68.9. Poszanowanie decyzji chorego
+- Plik: `68_09_poszanowanie_decyzji_chorego.md`
+- Status: do opracowania
+
+#### 68.10. Towarzyszenie rodzinie po śmierci bliskiego
+- Plik: `68_10_towarzyszenie_rodzinie_po_smierci_bliskiego.md`
+- Status: do opracowania
 
 ## Tom 7
 
