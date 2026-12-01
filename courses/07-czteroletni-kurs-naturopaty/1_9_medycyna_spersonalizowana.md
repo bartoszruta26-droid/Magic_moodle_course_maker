@@ -40,4 +40,25 @@ flowchart TD
  E --> G[Decyzja właściwego specjalisty]
 ```
 
+## 1.9.6. Epigenetyka
+
+Mechanizmy epigenetyczne obejmują m.in. metylację DNA i modyfikacje histonów, które mogą wpływać na regulację ekspresji genów. Związek ekspozycji z markerem epigenetycznym nie dowodzi odwrócenia choroby poprzez konkretną dietę lub zabieg. Interpretacja zależy od tkanki, czasu pomiaru i projektu badania.
+
+## 1.9.7. Mikrobiom
+
+Skład mikrobioty zależy od diety, leków, wieku, środowiska i metody analitycznej. Różnice między osobami nie muszą oznaczać patologii. Komercyjny profil mikrobiomu nie jest automatycznie zwalidowanym narzędziem do doboru suplementów. Należy odróżniać wyniki badań eksploracyjnych od wskazań klinicznych.
+
+## 1.9.8. Proteomika i metabolomika
+
+Proteomika bada zestawy białek, a metabolomika małe cząsteczki związane z metabolizmem. Duża liczba analizowanych cech zwiększa ryzyko przypadkowych zależności. Wymagana jest kontrola jakości próbek, wielokrotnych porównań i niezależna walidacja modeli.
+
+## 1.9.9. Ryzyko wielogenowe
+
+Wskaźnik ryzyka wielogenowego agreguje informacje o licznych wariantach. Jego trafność może różnić się między populacjami, zwłaszcza gdy dane treningowe nie odzwierciedlają ich pochodzenia genetycznego. Wynik nie stanowi rozpoznania i powinien być interpretowany w kontekście ryzyka bezwzględnego oraz innych czynników.
+
+## 1.9.10. Personalizacja na podstawie funkcji narządów
+
+Czynność nerek i wątroby może wpływać na ekspozycję na leki i inne substancje. Sam wiek kalendarzowy nie zastępuje oceny klinicznej. Naturopata powinien uwzględniać potrzebę konsultacji przy chorobach narządowych i nie dobierać samodzielnie dawek leków poza posiadanymi uprawnieniami.
+
+
 **Status:** pierwsza wersja w toku.
