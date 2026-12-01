@@ -18,6 +18,26 @@ Komplementarność oznacza uzupełnianie, a nie zastępowanie. Interwencja może
 | Tradycyjna | Praktyka wywodząca się z dziedzictwa kulturowego |
 | Integracyjna | Skoordynowane łączenie odpowiednio ocenionych metod |
 
+
+### Komplementarność jako relacja między interwencjami
+
+Metoda nie jest komplementarna ze swej natury. Jej status zależy od sposobu użycia. Ten sam trening oddechowy może być elementem rehabilitacji prowadzonej przez zespół kliniczny, samodzielną praktyką rekreacyjną albo niebezpiecznym substytutem leczenia ostrego napadu astmy. W pierwszym przypadku ocenia się jego wkład w plan opieki, w drugim bezpieczeństwo aktywności, w trzecim ryzyko zaniechania skutecznego leczenia. Rozróżnienie to zapobiega zarówno bezkrytycznej akceptacji metod naturalnych, jak i odrzucaniu użytecznych działań wyłącznie ze względu na ich pochodzenie.
+
+| Wymiar analizy | Pytanie praktyczne | Przykład |
+|---|---|---|
+| Cel | Co ma się zmienić? | Tolerancja codziennego spaceru |
+| Relacja do leczenia | Czy zachowano właściwe leczenie? | Ruch jako uzupełnienie rehabilitacji |
+| Mechanizm | Czy hipoteza jest sprawdzalna? | Trening kontroli posturalnej |
+| Rezultat | Czy poprawa ma znaczenie dla osoby? | Samodzielne wyjście z domu |
+| Koszt alternatywny | Z czego trzeba zrezygnować? | Czas, środki, odpoczynek |
+| Odpowiedzialność | Kto ocenia bezpieczeństwo? | Właściwy członek zespołu |
+
+Komplementarność wymaga również rozpoznania redundancji. Dwie interwencje mogą oddziaływać na ten sam problem, lecz ich połączenie nie musi zwiększać korzyści. Dodatkowe sesje mogą powodować zmęczenie, utrudniać realizację zaleceń i zwiększać wydatki. Plan powinien zatem zawierać uzasadnienie każdej składowej, a nie tylko listę dostępnych zabiegów.
+
+### Cel bezpośredni i pośredni
+
+Cel bezpośredni dotyczy efektu, na który ukierunkowano interwencję. Cel pośredni może wynikać z poprawy warunków funkcjonowania. Przykładowo łagodna aktywność dostosowana do możliwości osoby może ułatwiać wykonywanie codziennych zadań, co z kolei sprzyja uczestnictwu społecznemu. Nie wynika z tego automatycznie, że zmieniła przyczynę choroby. W dokumentacji należy odnotować te poziomy oddzielnie.
+
 ## 1.4.2. Antropologia i godność człowieka
 
 Osoba nie jest sumą narządów ani zbiorem parametrów. Model biopsychospołeczny pozwala badać współzależności między stanem biologicznym, emocjami, zachowaniem, środowiskiem i relacjami. Wymiar duchowy może mieć znaczenie dla sensu życia, nadziei i przeżywania cierpienia. Nie należy jednak utożsamiać przekonań religijnych z rozpoznaniem klinicznym. W chrześcijańskiej perspektywie miłość bliźniego wyraża się przez obecność, troskę, prawdomówność i ochronę słabszych, także przez zapewnienie dostępu do skutecznej pomocy.
@@ -158,6 +178,76 @@ Zadanie: porównaj dwie metody dla tego samego celu zdrowotnego. Nie oceniaj ich
 
 Kryteria zaliczenia: poprawność terminologii, rozpoznanie zagrożeń, adekwatność dowodów, poszanowanie autonomii i granic kompetencji. Pominięcie stanu alarmowego jest błędem krytycznym.
 
+## 1.4.24. Ontologia zdrowia i rozróżnienie poziomów wyjaśniania
+
+Zdrowie można rozpatrywać jako stan biologiczny, zdolność adaptacji, funkcjonowanie w środowisku oraz subiektywne doświadczenie dobrostanu. Kategorie te są powiązane, ale nie są zamienne. Osoba z przewlekłą chorobą może doświadczać sensu życia i wysokiego poziomu uczestnictwa, mimo utrzymujących się nieprawidłowości biologicznych. Osoba bez rozpoznanej choroby może natomiast odczuwać znaczne cierpienie wymagające uwagi.
+
+### Poziomy opisu
+
+| Poziom | Przedmiot | Metoda poznania |
+|---|---|---|
+| Molekularny | Receptory, metabolity, ekspresja genów | Badania laboratoryjne |
+| Narządowy | Funkcje układów organizmu | Badanie kliniczne i instrumentalne |
+| Funkcjonalny | Wykonywanie czynności | Ocena sprawności |
+| Psychologiczny | Emocje, poznanie, zachowanie | Wywiad i odpowiednie narzędzia |
+| Społeczny | Relacje, warunki życia | Analiza środowiska |
+| Egzystencjalny | Sens, wartości, nadzieja | Dobrowolna rozmowa |
+
+Błąd redukcjonizmu polega na uznaniu jednego poziomu za wyczerpujące wyjaśnienie wszystkich pozostałych. Błąd odwrotny polega na odrzuceniu biologicznych mechanizmów dlatego, że człowiek posiada także życie psychiczne i duchowe. Oba prowadzą do niewłaściwych decyzji. Przykładowo samotność może nasilać odczuwanie cierpienia, ale wsparcie społeczne nie zastępuje antybiotykoterapii w zakażeniu wymagającym takiego leczenia.
+
+### Warsztat pojęciowy
+
+Uczestnik otrzymuje opis osoby z przewlekłym bólem i ograniczoną aktywnością. Rozdziela dane o chorobie, funkcjonowaniu, doświadczeniu bólu i warunkach domowych. Następnie wskazuje, które informacje wymagają oceny specjalisty, które można uzyskać w rozmowie edukacyjnej i które pozostają nieznane. Ocenie podlega poprawność rozróżnień, a nie liczba przypisanych rozpoznań.
+
+## 1.4.25. Mechanizm biologiczny a skuteczność kliniczna
+
+Wiarygodność mechanizmu jest ważna, lecz nie wystarcza do wykazania korzyści klinicznej. Substancja może hamować określony proces w hodowli komórkowej, a mimo to nie osiągać odpowiedniego stężenia w organizmie, ulegać metabolizmowi lub powodować toksyczność. Analogicznie zmiana krótkotrwałego parametru fizjologicznego po zabiegu nie dowodzi trwałej poprawy zdrowia.
+
+```mermaid
+flowchart TD
+ A[Hipoteza mechanizmu] --> B[Badania przedkliniczne]
+ B --> C[Ocena bezpieczeństwa]
+ C --> D[Badania kliniczne]
+ D --> E[Synteza dowodów]
+ E --> F[Ocena zastosowania u konkretnej osoby]
+```
+
+Nie każda metoda przechodzi identyczną ścieżkę badań. Interwencje ruchowe, psychologiczne i organizacyjne wymagają innych projektów niż nowe produkty lecznicze. Wspólnym wymogiem pozostaje jednak kontrola błędów oraz jawne określenie wyniku, populacji i szkód.
+
+### Przykład translacji
+
+Badanie laboratoryjne ekstraktu roślinnego wykazuje aktywność wobec wybranego szlaku zapalnego. Przed wnioskowaniem o przydatności u człowieka należy ustalić skład ekstraktu, biodostępność, bezpieczeństwo, możliwość interakcji oraz wyniki badań klinicznych. Nie wolno utożsamiać stężenia w probówce z dawką doustną. W przypadku braku danych właściwym wnioskiem jest niepewność, a nie zalecenie samodzielnego eksperymentowania.
+
+## 1.4.26. Przyczynowość i ocena obserwacji indywidualnej
+
+Obserwacja poprawy po rozpoczęciu terapii stanowi informację, lecz nie identyfikuje automatycznie jej przyczyny. Szczególnie często pacjent rozpoczyna nowe działanie w okresie nasilenia objawów. Późniejszy powrót do typowego poziomu dolegliwości może zostać przypisany interwencji, choć wystąpiłby również bez niej. Zjawisko to określa się jako regresję do średniej.
+
+| Alternatywne wyjaśnienie | Sposób ograniczenia błędu |
+|---|---|
+| Naturalny przebieg choroby | Obserwacja porównawcza |
+| Równoległe leczenie | Dokumentowanie zmian |
+| Oczekiwania | Odpowiedni komparator i zaślepienie, gdy możliwe |
+| Zmienność pomiaru | Powtarzalny protokół |
+| Selektywne raportowanie | Ustalenie wyników przed badaniem |
+| Utrata uczestników | Analiza brakujących danych |
+
+W praktyce indywidualnej można dokumentować stan wyjściowy i kolejne pomiary, lecz taki monitoring służy przede wszystkim ocenie przebiegu opieki. Nie powinien być przedstawiany jako równoważnik randomizowanego badania. Nie należy odstawiać koniecznego leczenia w celu samodzielnego sprawdzenia hipotezy.
+
+### Ćwiczenie interpretacyjne
+
+Fikcyjna osoba ocenia ból na 8/10 w dniu rozpoczęcia masażu, 5/10 po tygodniu i 6/10 po miesiącu. Jednocześnie zmienia aktywność, otrzymuje leczenie i poprawia warunki snu. Uczestnik opisuje obserwowany przebieg, wymienia czynniki zakłócające i proponuje pomiar funkcjonalny. Nie przypisuje całej zmiany jednej metodzie.
+
+## 1.4.27. Proporcjonalność i obciążenie terapią
+
+Nawet interwencja o niewielkim ryzyku bezpośrednim może być nieodpowiednia, gdy wymaga nadmiernego czasu, wydatków lub wysiłku. Obciążenie terapią obejmuje organizowanie wizyt, dojazdy, wykonywanie zaleceń, monitorowanie parametrów oraz konieczność godzenia opieki z życiem rodzinnym i zawodowym. W wielochorobowości warto oceniać łączny ciężar wszystkich działań, nie tylko każdą procedurę osobno.
+
+Zasada proporcjonalności nakazuje porównać spodziewaną korzyść z obciążeniem oraz dostępnymi alternatywami. Osobie zmęczonej intensywnym leczeniem nie należy narzucać wielogodzinnego programu praktyk wspomagających. Czasem najlepszym wsparciem jest pomoc w organizacji odpoczynku, transportu lub kontaktu z zespołem medycznym.
+
+### Kryteria zakończenia interwencji
+
+Plan określa termin ponownej oceny, oczekiwany rezultat i przesłanki przerwania. Brak korzyści, wystąpienie szkody, zmiana preferencji lub zwiększenie obciążenia stanowią powody do ponownego rozważenia programu. Rezygnacja z nieskutecznej metody nie jest porażką moralną pacjenta ani terapeuty. Jest elementem odpowiedzialnego gospodarowania zasobami.
+
+
 ## Materiały zewnętrzne — drugi przebieg
 
 | Sekcja | Materiał (EN) | Zastosowanie |
@@ -176,4 +266,4 @@ Materiały zidentyfikowano w publicznych wynikach wyszukiwania 1 grudnia 2026 r.
 
 **Zadanie:** porównaj nagrania tai chi pod względem podstawy podparcia, przenoszenia ciężaru i adaptacji dla seniora. Oddziel obserwacje od dowodów klinicznych.
 
-**Status:** dwa przebiegi zakończone.
+**Status:** gruntowna rozbudowa w toku; źródła i multimedia wymagają odrębnej kontroli.
