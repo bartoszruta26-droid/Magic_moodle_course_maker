@@ -183,10 +183,10 @@
 - **1.4.** Filozofia medycyny komplementarnej — [50 podrozdziałów; bibliografia rozszerzona, audyt końcowy otwarty](1_4_filozofia_medycyny_komplementarnej.md)
 - **1.5.** Filozofia medycyny tradycyjnej — [50 podrozdziałów; bibliografia uzupełniona, audyt końcowy otwarty](1_5_filozofia_medycyny_tradycyjnej.md)
 - **1.6.** Filozofia medycyny integracyjnej — [50 podrozdziałów; bibliografia wstępna, audyt końcowy otwarty](1_6_filozofia_medycyny_integracyjnej.md)
-- **1.7.** Medycyna oparta na dowodach naukowych — [w opracowaniu: 12 podrozdziałów](1_7_medycyna_oparta_na_dowodach_naukowych.md)
-- **1.8.** Medycyna oparta na doświadczeniu klinicznym — do opracowania
-- **1.9.** Medycyna spersonalizowana — do opracowania
-- **1.10.** Medycyna holistyczna — do opracowania
+- **1.7.** Medycyna oparta na dowodach naukowych — [50 podrozdziałów, rozbudowa i recenzja otwarte](1_7_medycyna_oparta_na_dowodach_naukowych.md)
+- **1.8.** Medycyna oparta na doświadczeniu klinicznym — [50 podrozdziałów, recenzja otwarta](1_8_medycyna_oparta_na_doswiadczeniu_klinicznym.md)
+- **1.9.** Medycyna spersonalizowana — [50 podrozdziałów, pogłębienie i recenzja otwarte](1_9_medycyna_spersonalizowana.md)
+- **1.10.** Medycyna holistyczna — [50 podrozdziałów, 9. przebieg redakcyjny obejmuje audyt; recenzja kliniczna otwarta](1_10_medycyna_holistyczna.md)
 - **1.11.** Medycyna rodzinna i środowiskowa — do opracowania
 - **1.12.** Medycyna społeczna — do opracowania
 - **1.13.** Medycyna stylu życia — do opracowania
@@ -213,3 +213,6 @@
 
 
 **Kolejna seria:** 1.5 — 55 585 znaków; 1.6 — 49 625 znaków; rozpoczęto 1.7 (12 podrozdziałów). Dodano schematy Mermaid i odnośniki do katalogów NCCIH oraz Cochrane. Rozbudowa i recenzja pozostają otwarte.
+
+
+**Audyt 1 grudnia 2026 r. — bezpośrednio na `main`:** stan zaktualizowano według rzeczywistych plików. Rozdziały 1.7, 1.8, 1.9 i 1.10 mają po 50 kolejno numerowanych podrozdziałów. Rozdział 1.10 rozwinięto z 15 do 50 podrozdziałów w siedmiu sekwencyjnych zapisach treści i uzupełniono o aneks z diagramem Mermaid, tabelą, seminariami, odniesieniami naukowymi i dwoma zidentyfikowanymi nagraniami WHO. Kontrola numeracji 1.10: 50 numerów, bez luk i powtórzeń. To kontrola strukturalna, nie certyfikat jakości klinicznej ani potwierdzenie wszystkich linków, ich licencji lub pełnej zgodności z Moodle. Dalsza kolejność: rozwinięcie 1.11 „Medycyna rodzinna i środowiskowa”, następnie 1.12.
