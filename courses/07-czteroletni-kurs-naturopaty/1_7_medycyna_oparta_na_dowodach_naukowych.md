@@ -325,4 +325,29 @@ Fabrykowanie danych, fałszowanie wyników i plagiat naruszają integralność n
 Żywy przegląd systematyczny wykorzystuje regularnie aktualizowaną kwerendę i z góry określone zasady włączania nowych wyników. Aktualizacja nie polega na dodawaniu każdej publikacji bez oceny jakości. Zmiana rekomendacji wymaga analizy wpływu nowych danych na bilans korzyści i szkód. Dokumentacja powinna wskazywać datę ostatniej kwerendy i wersję wniosku.
 
 
-**Status:** rozpoczęto opracowanie; materiał wymaga rozbudowy i recenzji.
+## 1.7.47. Zintegrowane przypadki dydaktyczne
+
+| Fikcyjna sytuacja | Zadanie | Oczekiwany wniosek |
+|---|---|---|
+| Ból zmniejsza się po jednej sesji | Oceń regresję do średniej | Następstwo czasowe nie wystarcza |
+| Preparat poprawia biomarker | Oceń wynik zastępczy | Potrzebne dane o korzyści klinicznej |
+| Małe badanie nie wykazuje różnicy | Oceń precyzję | Brak istotności nie dowodzi równoważności |
+| Film obiecuje wyleczenie cukrzycy | Sprawdź dowody i ryzyko | Nie zastępować koniecznego leczenia |
+| Program ruchowy ma wysoką rezygnację | Oceń brakujące dane | Analiza samych absolwentów może być obciążona |
+
+## 1.7.48. Warsztat interpretacji ryzyka
+
+W hipotetycznym badaniu ryzyko zdarzenia wynosi 12% w grupie kontrolnej i 9% w grupie interwencji w ciągu roku. Redukcja względna wynosi 25%, bezwzględna 3 punkty procentowe, a NNT po zaokrągleniu w górę 34. Jeśli ryzyko działania niepożądanego wynosi odpowiednio 2% i 4%, bezwzględny wzrost ryzyka wynosi 2 punkty procentowe, NNH 50. Nie należy odejmować NNT od NNH: zdarzenia mogą mieć różną ciężkość i znaczenie dla pacjenta. Bez liczebności grup nie można wyznaczyć precyzji tych oszacowań.
+
+## 1.7.49. Projekt seminarium EBM
+
+Uczestnik formułuje pytanie PICO, dokumentuje strategię wyszukiwania, wybiera badania według uprzednich kryteriów, ocenia ryzyko błędu i przedstawia wyniki bezwzględne. Odrębnie omawia bezpieczeństwo, dostępność oraz preferencje pacjenta. Wniosek zawiera datę kwerendy, poziom niepewności i warunki aktualizacji. Ocena nie zależy od tego, czy wynik potwierdza preferowaną metodę.
+
+## 1.7.50. Walidacja kompetencji
+
+Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
+
+Proponowane stacje praktyczne obejmują obliczenia ryzyka, ocenę publikacji, wyszukiwanie literatury oraz rozmowę o niepotwierdzonej metodzie. Każda stacja: 10 punktów, proponowany próg 28/40, z obowiązkowym zachowaniem bezpieczeństwa. Jest to projekt dydaktyczny, nie egzamin państwowy.
+
+
+**Status:** 50 podrozdziałów zasadniczych; rozbudowa i recenzja otwarte.
