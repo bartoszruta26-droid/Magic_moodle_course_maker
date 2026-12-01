@@ -513,7 +513,7 @@ Kierownik grupy chce mierzyć jakość katechety wyłącznie liczbą zapisów do
 7. Franciszek. *Evangelii gaudium* (2013). https://www.vatican.va/content/francesco/en/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
 8. Franciszek. *Antiquum ministerium* (2021). https://www.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio-20210510_antiquum-ministerium.html
 9. Dykasteria Nauki Wiary. *Dignitas infinita* (2024). https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html
-10. Kościół katolicki. *Kodeks prawa kanonicznego*, kan. 773–780. https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html
+10. Kościół katolicki. *Kodeks prawa kanonicznego*, kan. 773–780. https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann756-780_en.html
 11. Jan Paweł II. *Familiaris consortio* (1981). https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html
 12. Sobór Watykański II. *Sacrosanctum Concilium* (1963). https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html
 13. Sobór Watykański II. *Ad gentes* (1965). https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651207_ad-gentes_en.html
