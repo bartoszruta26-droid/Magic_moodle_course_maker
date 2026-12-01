@@ -1473,3 +1473,55 @@ Oba materiały mają anglojęzyczne opisy. Dostępności polskich napisów nie p
 ### Kolejka dalszej selekcji
 
 Do wyszukania i sprawdzenia pozostają konkretne nagrania o ICF, bezpieczeństwie pacjenta, wspólnym podejmowaniu decyzji, historii medycyny i opiece interdyscyplinarnej, także w serwisach Vimeo, Dailymotion, RuTube i VKontakte. Nie należy oznaczać samych stron wyszukiwania jako zweryfikowanych filmów.
+
+
+## Materiały multimedialne — kwerenda VII.B: ICF i rehabilitacja
+
+Data kwerendy: 1 grudnia 2026 r. Potwierdzono tytuły, wydawców, daty i opisy w publicznych wynikach wyszukiwania; nie przeprowadzono pełnego odsłuchu.
+
+| Film | Wydawca | Powiązanie |
+|---|---|---|
+| [Rehabilitation is about health and functioning in everyday life](https://www.youtube.com/watch?v=uG_VdZe9VNU) | WHO, 05.07.2019 | 1.3.9, 15, 40, 45, 48 |
+| [Disability and Health Functioning (Lesson 01_02_01)](https://www.youtube.com/watch?v=N1Q10X2Rdt8) | Universitat Politècnica de València, Manuel Traver Salcedo, 19.07.2019; część 4/23 kursu Technology and Aging | 1.3.7–9, 15, 22, 45 |
+
+### Karta pracy T — rehabilitacja ukierunkowana na człowieka
+
+Po obejrzeniu filmu WHO zdefiniuj samodzielność, aktywność i uczestnictwo. Wyjaśnij różnicę między odzyskaniem określonej funkcji organizmu a odzyskaniem możliwości pełnienia ważnej roli rodzinnej. Zaproponuj trzy pytania pozwalające poznać priorytety osoby korzystającej z rehabilitacji. Nie narzucaj osobie celu wynikającego wyłącznie z oczekiwań rodziny lub terapeuty.
+
+### Karta pracy U — klasyfikacja ICF
+
+Po obejrzeniu wykładu UPV rozróżnij funkcje i struktury ciała, aktywność, uczestnictwo oraz czynniki kontekstowe. Uwzględnij, że czynniki osobowe są częścią modelu, lecz nie mają własnej klasyfikacji kodowej ICF. Odróżnij zdolność do wykonania zadania w warunkach standardowych od wykonania w rzeczywistym środowisku. Przeanalizuj wpływ pomocy technicznych, dostępności architektonicznej i wsparcia społecznego.
+
+### Warsztat integracyjny — fikcyjny przypadek osoby starszej
+
+Osoba po zakończonej hospitalizacji z powodu złamania kończyny dolnej zgłasza trudność w przemieszczaniu się po mieszkaniu i obawę przed ponownym upadkiem. Chce samodzielnie przygotować śniadanie oraz uczestniczyć w spotkaniach rodzinnych. Nie podano aktualnych ograniczeń obciążania kończyny ani wyników badania funkcjonalnego.
+
+| Obszar | Dane do zebrania | Przykład miernika |
+|---|---|---|
+| Funkcje ciała | Ból, równowaga, zakres ruchu | Ocena dobrana przez uprawnionego specjalistę |
+| Aktywność | Przemieszczanie się, przygotowanie posiłku | Zakres potrzebnej pomocy |
+| Uczestnictwo | Spotkania rodzinne, życie wspólnotowe | Realizacja uzgodnionego celu |
+| Środowisko | Progi, oświetlenie, wsparcie opiekuna | Liczba usuniętych barier |
+| Czynniki osobowe | Preferencje, obawy, motywacja | Samoocena pewności podczas aktywności |
+
+Uczestnik nie ustala samodzielnie dopuszczalnego obciążenia kończyny, lecz pozyskuje odpowiednie zalecenia zespołu prowadzącego. Proponuje cele funkcjonalne i bezpieczne działania organizacyjne w granicach kompetencji. W przypadku nowych objawów wskazujących na powikłania konieczna jest odpowiednia ocena medyczna.
+
+### Schemat autorski — od rozpoznania potrzeb do oceny efektu
+
+```mermaid
+flowchart TD
+ A[Priorytety pacjenta] --> B[Ocena funkcjonowania]
+ B --> C[Identyfikacja barier i zasobów]
+ C --> D[Ustalenie celów z zespołem]
+ D --> E[Postępowanie w granicach kompetencji]
+ E --> F[Ponowna ocena funkcjonowania]
+ F --> G{Czy osiągnięto cel?}
+ G -->|Tak| H[Utrzymanie osiągnięć]
+ G -->|Nie| B
+```
+
+### Kryteria zaliczenia
+
+Ocena dydaktyczna: poprawna klasyfikacja problemów 0–4 pkt, uwzględnienie preferencji 0–2 pkt, mierzalność celów 0–2 pkt, bezpieczeństwo i współpraca 0–2 pkt. Proponowany próg 7/10, przy obowiązkowym zachowaniu zasad bezpieczeństwa. Jest to autorska rubryka kursu, a nie zwalidowany instrument kliniczny.
+
+Dostępności napisów polskich, odtwarzania w Moodle i licencji na reprodukcję nie potwierdzono. Zamieszczono jedynie odsyłacze oraz autorskie ćwiczenia. Materiały służą nauczaniu pojęć i nie zastępują indywidualnej oceny rehabilitacyjnej.
