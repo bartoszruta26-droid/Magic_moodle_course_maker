@@ -77,9 +77,9 @@ Obrządek Marii Magdaleny akcentuje obecność, świadectwo i miłosierdzie; Paw
 
 Osoba dorosła pyta, dlaczego chrześcijanie wierzą w zmartwychwstanie. Prowadzący najpierw ustala, czy rozmówca oczekuje informacji historycznej, wyjaśnienia doktryny czy osobistego świadectwa. Może zaproponować dalszą katechezę, lecz nie powinien wymagać deklaracji wiary. Jeżeli rozmówca opisuje kryzys duchowy, indywidualna rozmowa pozostaje propozycją, a nie obowiązkiem.
 
-## 12. Studium przypadku: przygotowanie do Eucharystii
+## 12. Studium przypadku: mistagogia po Eucharystii
 
-Dziecko zna nazwy części Mszy, lecz nie rozumie znaczenia znaków. Powtarzanie definicji nie wystarczy. Katecheta objaśnia związek słowa, modlitwy, dziękczynienia i wspólnoty, stosując metodę dostosowaną do wieku. Po celebracji proponuje mistagogiczną rozmowę, bez oceniania osobistego przeżycia dziecka.
+Dziecko po celebracji pyta, dlaczego zgromadzenie wstaje podczas Ewangelii i odpowiada na wezwania. Katecheta pomaga powiązać słuchanie słowa, modlitwę, dziękczynienie i wspólnotę, stosując język odpowiedni do wieku. Prosi dziecko o wskazanie jednego gestu, jego znaczenia i możliwego zastosowania w codziennym życiu. Nie ocenia osobistego przeżycia dziecka. Odrębny problem diagnozy rozumienia Eucharystii przed pierwszą Komunią przedstawiono w jednostce 49.6.
 
 ## 13. Źródła do dalszego opracowania
 
@@ -272,7 +272,7 @@ Zaplanuj 60 minut: 10 minut dialogu, 15 minut pracy z tekstem biblijnym, 15 minu
 15. Jak odpowiedzialność rodziców łączy się z rozwojem wolności dziecka?
 16. Czym różni się mistagogia pokuty od kierownictwa duchowego?
 17. Jak zaplanować pomoc osobie chorej bez przekraczania kompetencji?
-18. Na jakiej podstawie wybieramy dominującą formę posługi?
+18. Jak zmienić plan spotkania rodzinnego, gdy potrzeba wyjaśnienia celebracji ustępuje potrzebie rozmowy o bezpieczeństwie dziecka?
 
 ## 30. Źródła zweryfikowane w tym przebiegu
 
@@ -434,7 +434,7 @@ Katecheta przypisał papieskiej encyklice katalog siedmiu cnót Księgi IVa. Ucz
 27. Jak zastosować Resurrectio do naprawy krzywdy pedagogicznej?
 28. Dlaczego Caritas przenika wszystkie stopnie?
 29. Jak wykorzystać siedem stopni w mistagogii?
-30. Jakie granice należy zachować w kierownictwie duchowym?
+30. Jak w etapach Ordo, Dispositio i Caritas postąpić, gdy rozmówca wycofuje zgodę na kierownictwo duchowe?
 
 Źródło: [Księga XII — Objawienia](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/12_ksiega_XII_objawienia.md), aktualna macierz siedmiu stopni jednego aktu, odczytana z main. Zastosowania dydaktyczne i harmonogram warsztatu stanowią propozycje opracowania. Status: pierwszy przebieg merytoryczny trwa; następnie analiza Księgi XCIX i rozwinięcie społecznej nauki Kościoła.
 
@@ -474,7 +474,7 @@ Kan. 806–808 uznają odpoczynek, sen i regenerację za dobra. Harmonogram kate
 
 Uczestnicy analizują sytuację w trzech odrębnych wymiarach zgodnie z kan. 784: przedmiot czynu, osobista odpowiedzialność i skutki wymagające naprawy. Wypełniają kartę: fakty obserwowalne; informacje nieznane; dobro zagrożone; możliwe interpretacje; proporcjonalna odpowiedź; sposób sprawdzenia skutków. Nie przypisują rozmówcy ukrytych motywów bez podstaw.
 
-**Przypadek 7 — stanowczość:** uczestniczka odmawia ujawnienia historii rodzinnej podczas zajęć. Prowadzący respektuje odmowę i oferuje zadanie na fikcyjnym przykładzie. Ocenia wykonanie zadania, a nie gotowość do zwierzeń.
+**Przypadek 7 — stanowczość:** uczestniczka zauważa błędną interpretację jej wypowiedzi w podsumowaniu warsztatu i stanowczo prosi o sprostowanie. Grupa rozróżnia asertywne żądanie korekty od agresji i odwetu. Prowadzący sprawdza zapis, prostuje błąd i uzgadnia sposób dokumentowania kolejnych wypowiedzi. Ochronę prywatności omówiono odrębnie w jednostce 27.
 
 **Przypadek 8 — duma:** młody uczestnik cieszy się z przygotowanej prezentacji. Katecheta uznaje wysiłek, zachęca do podziękowania współpracownikom i przyjęcia informacji zwrotnej. Sama radość z osiągnięcia nie jest podstawą zarzutu pychy.
 
@@ -923,3 +923,7 @@ Zidentyfikowano 155 wierszy tabel z pominięciem separatorów Markdown. Przejrza
 ### 50.24. Audyt rozwinięć sakramentalnych — etap trzeci
 
 Porównano jednostkę 25 z pełną treścią jednostek 50.2–50.8. Skrócono sześć wprowadzeń, zachowując odniesienia biblijne, zastrzeżenia, ćwiczenia i rezultaty dydaktyczne. Jednostkę 50.7 zachowano ze względu na konieczność rozróżnienia ujęć kapłaństwa i urzędu. Nie usunięto żadnego ćwiczenia. Nagłówki z macierzą IVa pozostawiono jako celowe przypomnienia. Kontrola nie obejmuje jeszcze wszystkich studiów przypadków ani porównań z innymi lekcjami.
+
+### 50.25. Audyt przypadków, pytań i warsztatów — etap czwarty
+
+Przejrzano dziesięć oznaczonych studiów przypadków, czterdzieści pytań kontrolnych oraz warsztaty z jednostek 19, 28, 34, 39, 42, 47 i 49.7. Rozdzielono cele przypadków 12 i 49.6 (mistagogia po celebracji oraz diagnoza przed pierwszą Komunią), a przypadek 7 odróżniono od problemu prywatności w jednostce 27. Pytania 18 i 30 przekształcono w zadania zastosowania wiedzy. Zachowano pozostałe pytania i warsztaty, których cele są odmienne. Kontrola dotyczy wskazanych jednostek lekcji 1.3, nie wszystkich ćwiczeń w całym kursie.
