@@ -511,6 +511,21 @@ Definicja katechezy staje się operacyjna, gdy uczestnik potrafi wskazać związ
 
 Uczestnik następnie analizuje konspekt pod kątem prawdy, piękna, sprawiedliwości, pokoju i miłości. Sprawdza, czy odnośniki prowadzą do rzeczywistych źródeł, czy język chroni godność adresata, czy zadanie jest dostępne i czy proponowana praktyka respektuje wolność oraz bezpieczeństwo. Jeżeli wykryje problem, przedstawia poprawioną wersję i wyjaśnia przyczynę zmiany. Tak rozumiana korekta jest ćwiczeniem odpowiedzialności za przekaz, a nie jedynie poprawianiem wyniku sprawdzianu.
 
-## 45. Stan prac
+## 45. Materiały multimedialne — pierwsza selekcja
 
-Pogłębiono chrystocentryzm, pedagogikę patrystyczną, epistemologię, warsztaty i organizację Moodle. Osiągnięto minimalną objętość tekstu. Preferowana objętość 80 000 znaków pozostaje celem dalszego pogłębienia. Weryfikacja bibliografii, multimedia i audyt końcowy pozostają do wykonania.
+Poniższe odnośniki zidentyfikowano 1 grudnia 2026 r. na podstawie publicznie indeksowanych metadanych i opisów. Nie przeprowadzono pełnego odsłuchu ani sprawdzenia napisów. Materiały służą analizie porównawczej i nie zastępują źródeł normatywnych.
+
+| Materiał | Autor, data, język | Powiązanie z lekcją |
+|---|---|---|
+| [Off The Pulpit: Understanding Catechesis in the Catholic Church – Part 1](https://www.youtube.com/watch?v=bIfPRBgJfY0) | Archidiecezja rzymskokatolicka Singapuru, 18.02.2025, angielski | Definicja katechezy, metody, adaptacja przekazu |
+| [Катехизис Католической Церкви. Вступление](https://www.youtube.com/watch?v=wMuqOi-ZoPE) | Andrei Buinich, 12.06.2020, rosyjski | Wprowadzenie do katechizmów i porównanie metodologii |
+
+**Zadanie do materiału singapurskiego:** według opisu nagrania od 02:00 omawiana jest definicja katechezy, od 05:05 różnice względem innych form edukacji, od 32:10 adaptacja metod, a od 35:50 technologie. Uczestnik porównuje przedstawione ujęcie z KKK 4–10 i kan. 84 Księgi IVa.
+
+**Zadanie do materiału rosyjskojęzycznego:** uczestnik wyjaśnia różnicę między katechizmem jako uporządkowanym zbiorem nauczania a katechezą jako procesem formacji. W opisie nagrania wskazano także katechizm „Chrystus — nasza Pascha”; należy uwzględnić odmienną tradycję liturgiczną i nie utożsamiać wszystkich omawianych kompendiów.
+
+W Moodle należy zachować odnośniki do oryginalnych publikacji. Dostępność odtwarzania i napisów wymaga kontroli przed wykorzystaniem podczas zajęć.
+
+## 46. Stan prac
+
+Pogłębiono chrystocentryzm, pedagogikę patrystyczną, epistemologię, warsztaty i organizację Moodle. Osiągnięto minimalną objętość tekstu. Preferowana objętość 80 000 znaków pozostaje celem dalszego pogłębienia. Rozpoczęto przebieg multimedialny: dwa materiały z rozpoznanymi metadanymi. Pełna weryfikacja nagrań, dalsza selekcja, bibliografia i audyt końcowy pozostają do wykonania.
