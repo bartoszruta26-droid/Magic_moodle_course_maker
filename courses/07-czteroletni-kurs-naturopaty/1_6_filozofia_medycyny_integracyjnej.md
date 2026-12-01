@@ -662,3 +662,27 @@ Pozostają do wykonania: recenzja kliniczna i prawna całości, przegląd badań
 - [EMA — Herbal medicinal products](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products): ramy oceny produktów roślinnych.
 
 **Status:** 50 podrozdziałów zasadniczych opracowanych; rozszerzona literatura, multimedia i pełna recenzja naukowa pozostają do wykonania.
+
+
+## Warsztat: projektowanie opieki złożonej
+
+Model logiczny programu odróżnia zasoby, czynności, produkty i wyniki. Zasobem jest czas personelu, czynnością konsultacja, produktem wykonany plan, wynikiem zaś zmiana stanu lub funkcjonowania. W programie wspierającym osoby z przewlekłym bólem należy ustalić, czy spodziewana poprawa wynika z konkretnej interwencji, lepszej dostępności opieki czy obu mechanizmów.
+
+```mermaid
+flowchart LR
+ A[Zasoby] --> B[Działania]
+ B --> C[Produkty programu]
+ C --> D[Wyniki krótkoterminowe]
+ D --> E[Wyniki długoterminowe]
+ F[Czynniki środowiskowe] --> D
+ F --> E
+```
+
+Przykładowy projekt obejmuje 12 tygodni obserwacji, pomiar wyjściowy funkcjonowania, rejestr uczestnictwa, pomiar po zakończeniu i ocenę obciążenia. Nie należy traktować tego czasu jako uniwersalnego standardu klinicznego. Jeżeli uczestnicy rezygnują, trzeba odnotować przyczyny i uwzględnić braki danych w interpretacji. Dla każdej interwencji należy określić odpowiedzialnego wykonawcę i sposób przekazania niepokojących obserwacji.
+
+| Problem projektowy | Rozwiązanie |
+|---|---|
+| Niejednoznaczny wynik | Wstępnie zdefiniowana miara |
+| Jednoczesne interwencje | Dokumentacja zakresu i czasu |
+| Brak danych końcowych | Analiza przyczyn rezygnacji |
+| Nierówny dostęp | Ocena barier i dostępności |
