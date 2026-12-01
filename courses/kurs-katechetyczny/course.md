@@ -9,23 +9,28 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ## Moduł 1. Wprowadzenie i fundamenty
 
 ### 1.1. Istota katechezy i jej miejsce w życiu człowieka
-- Plik: `01_01_istota_katechezy_i_jej_miejsce_w_zyciu_czlowieka.md`
+- Plik: `01_00_istota_katechezy_i_jej_miejsce_w_zyciu_czlowieka.md`
+- Status: opracowanie przekrojowe; podrozdziały wymagają odtworzenia programu i osobnej oceny.
 - Istota, cele i adresaci katechezy
 - Katecheza a ewangelizacja, liturgia i mistagogia
 - Formacja rodzinna, społeczna i osobowa
 - Metody, etyka, warsztaty i ocena efektów
 
 ### 1.2. Źródła wiary i hierarchia autorytetów
-- Plik: `01_02_zrodla_wiary_i_hierarchia_autorytetow.md`
+- Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`
+- Status: opracowanie przekrojowe; podrozdziały wymagają odtworzenia programu i osobnej oceny.
 
 ### 1.3. Nauka o Bogu i Trójcy Świętej
-- Plik: `01_03_nauka_o_bogu_i_trojcy_swietej.md`
+- Plik: `03_00_nauka_o_bogu_i_trojcy_swietej.md`
+- Status: opracowanie przekrojowe; podrozdziały wymagają odtworzenia programu i osobnej oceny.
 
 ### 1.4. Chrystologia i historia zbawienia
-- Plik: `01_04_chrystologia_i_historia_zbawienia.md`
+- Plik: `04_00_chrystologia_i_historia_zbawienia.md`
+- Status: opracowanie przekrojowe; podrozdziały wymagają odtworzenia programu i osobnej oceny.
 
 ### 1.5. Eklezjologia — nauka o Kościele
-- Plik: `01_05_eklezjologia_nauka_o_kosciele.md`
+- Plik: `05_00_eklezjologia_nauka_o_kosciele.md`
+- Status: opracowanie przekrojowe; podrozdziały wymagają odtworzenia programu i osobnej oceny.
 
 ## Moduł 2. Prawo Boże, naturalne, rodowe, rodzinne i osobowe
 
