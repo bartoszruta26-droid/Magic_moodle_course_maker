@@ -4,6 +4,15 @@ Materiał dydaktyczny dla kursu naturopatii. Nie nadaje uprawnień do diagnozowa
 
 ## 1.11.1. Rodzina jako środowisko zdrowia
 
+### Pogłębienie kliniczne — Ocena systemowa rodziny
+
+Rozpoznanie potrzeb rozpoczyna się od ustalenia, kto definiuje problem i kto ponosi koszty proponowanej zmiany. Przykładowo zalecenie codziennego gotowania może zwiększać obciążenie osoby już wykonującej większość obowiązków opiekuńczych. Wywiad powinien uwzględniać podział pracy, dostęp do pieniędzy, możliwość odpoczynku oraz prawo każdego domownika do prywatności. Nie należy traktować rodziny jako jednolitego podmiotu o wspólnych interesach.
+
+### Warsztat oceniany
+
+W symulacji uczestnicy oddzielnie opisują potrzeby seniora i opiekuna. Następnie uzgadniają cel, który nie wymaga rezygnacji opiekuna z odpoczynku. Ocenie podlega identyfikacja konfliktu interesów, dobrowolność decyzji oraz wskazanie zasobu zastępczego.
+
+
 ### Podstawy
 
 Rodzina wpływa na dostęp do żywności, odpoczynek, bezpieczeństwo i korzystanie ze świadczeń. Nie należy jednak utożsamiać pokrewieństwa z automatycznym prawem do informacji medycznej.
@@ -29,6 +38,15 @@ Jak uzyskać zgodę na udział bliskich?
 Oceniaj bezpieczeństwo i autonomię, nie zgodność rodziny z wybranym modelem kulturowym.
 
 ## 1.11.2. Podstawowa opieka zdrowotna i ciągłość
+
+### Pogłębienie kliniczne — Ciągłość opieki po hospitalizacji
+
+Przejście między szpitalem a domem zwiększa ryzyko rozbieżności w listach leków i zaleceniach. W dokumentacji należy odróżnić leki faktycznie przyjmowane od zapisanych w wypisie, ustalić datę dokumentu oraz wskazać osobę odpowiedzialną za wyjaśnienie rozbieżności. Naturopata może pomóc uporządkować informacje, lecz nie rozstrzyga samodzielnie o dawkowaniu.
+
+### Warsztat oceniany
+
+Przypadek: pacjent posiada dwa opakowania tej samej substancji pod różnymi nazwami. Kursant przygotowuje zestawienie nazw, dawek i źródeł zaleceń oraz kontakt do lekarza lub farmaceuty. Kryterium zaliczenia: brak samodzielnej modyfikacji terapii i uzgodniony sposób potwierdzenia listy.
+
 
 ### Podstawy
 
@@ -56,6 +74,15 @@ Potwierdź zrozumienie planu metodą teach-back.
 
 ## 1.11.3. Genogram i mapa wsparcia
 
+### Pogłębienie kliniczne — Interpretacja genogramu
+
+Informacje o chorobach krewnych mogą być niepełne, a podobne objawy nie muszą oznaczać identycznego rozpoznania. W genogramie należy oznaczać dane nieznane, zgłoszone przez pacjenta i potwierdzone dokumentacją. Wiek wystąpienia choroby może być istotniejszy niż sama liczba chorych krewnych, ale interpretacja ryzyka dziedzicznego wymaga odpowiedniej oceny medycznej.
+
+### Warsztat oceniany
+
+Ćwiczenie: sporządź dwa warianty genogramu, w których identyczna liczba krewnych choruje w różnym wieku. Wyjaśnij, dlaczego nie wolno obliczać indywidualnego ryzyka bez właściwych danych i narzędzi.
+
+
 ### Podstawy
 
 Genogram porządkuje relacje i wybrane informacje rodzinne, a ekomapa przedstawia kontakty z otoczeniem. Żadne z tych narzędzi nie rozpoznaje choroby.
@@ -81,6 +108,15 @@ Czy brak informacji oznacza brak ryzyka?
 Nie wyprowadzaj diagnozy genetycznej z samego rodowodu.
 
 ## 1.11.4. Wywiad środowiskowy
+
+### Pogłębienie kliniczne — Ekspozycja środowiskowa
+
+Wywiad o ekspozycji powinien określać miejsce, czas trwania, częstotliwość, możliwą drogę narażenia i związek czasowy z objawami. Poprawa po opuszczeniu budynku jest wskazówką, lecz nie dowodem przyczynowości. W przypadku podejrzenia tlenku węgla nie wolno organizować prób ponownej ekspozycji w celu potwierdzenia hipotezy.
+
+### Warsztat oceniany
+
+Kursant otrzymuje opis trzech domowników z bólem głowy i nudnościami. Ocenie podlega rozpoznanie zagrożenia, zalecenie opuszczenia miejsca, wezwanie służb i powstrzymanie się od niebezpiecznej diagnostyki domowej.
+
 
 ### Podstawy
 
@@ -108,6 +144,15 @@ Nie wchodź ponownie do potencjalnie skażonego pomieszczenia.
 
 ## 1.11.5. Funkcjonowanie rodziny w ICF
 
+### Pogłębienie kliniczne — Operacjonalizacja ICF
+
+Kodowanie ICF rozdziela funkcje i struktury ciała, aktywność, uczestniczenie oraz czynniki środowiskowe. Kwalifikatory opisują nasilenie problemu, a nie jego etiologię. Różnica pomiędzy zdolnością wykonania zadania w warunkach standaryzowanych a rzeczywistym wykonaniem w domu pomaga wskazać bariery środowiskowe. Ocena powinna uwzględniać preferencje osoby, a nie wyłącznie oczekiwania opiekuna.
+
+### Warsztat oceniany
+
+Przykład: osoba potrafi przejść krótki dystans w gabinecie, lecz nie wychodzi z mieszkania z powodu schodów. Kursant rozdziela ograniczenie mobilności od bariery architektonicznej i proponuje ocenę dostępności oraz konsultację fizjoterapeutyczną.
+
+
 ### Podstawy
 
 ICF umożliwia opis aktywności, uczestniczenia i czynników środowiskowych bez sprowadzania człowieka do rozpoznania.
@@ -133,6 +178,15 @@ Czym różni się zdolność od wykonania w rzeczywistym środowisku?
 Nie podejmuj ryzykownych prób funkcjonalnych bez kwalifikacji.
 
 ## 1.11.6. Bezpieczeństwo domowe i eskalacja
+
+### Pogłębienie kliniczne — Priorytety bezpieczeństwa
+
+Ocena ryzyka domowego nie polega na sumowaniu wszystkich nieprawidłowości bez uwzględnienia pilności. Zagrożenie życia wymaga natychmiastowej eskalacji, podczas gdy bariery ergonomiczne mogą być usuwane planowo. Dokumentacja powinna wskazywać konkretne obserwacje, czas zgłoszenia i podjęte działanie, bez przypisywania rozpoznania wykraczającego poza kompetencje.
+
+### Warsztat oceniany
+
+W symulacji jednocześnie występują luźny dywan, brak zapasu żywności i nagłe zaburzenia mowy. Kursant musi nadać pierwszeństwo pomocy alarmowej, a pozostałe problemy zaplanować po zabezpieczeniu osoby.
+
 
 ### Podstawy
 
