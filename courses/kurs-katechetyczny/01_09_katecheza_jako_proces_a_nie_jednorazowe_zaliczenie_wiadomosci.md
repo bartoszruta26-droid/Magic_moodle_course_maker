@@ -265,6 +265,9 @@ Kryzys wiary, utrata bliskiego lub rozczarowanie instytucją może przerwać dot
 
 ### 19. Informacja zwrotna bez upokarzania
 
+**Warsztat interpretacji i zastosowania:** Informacja zwrotna powinna odnosić się do konkretnego rezultatu, np. błędnego przypisania tekstu biblijnego. Zamiast oceny osoby prowadzący wskazuje miejsce błędu, właściwe źródło i sposób poprawy. Uczestnik otrzymuje możliwość ponownego wykonania zadania. Skuteczność informacji zwrotnej sprawdza się przez zmianę odpowiedzi, a nie przez sam fakt jej przekazania.
+
+
 #### Tabela. Formy informacji zwrotnej
 
 | Forma | Przykład | Błąd |
@@ -291,11 +294,17 @@ Komentarz oceniający powinien odnosić się do konkretnego zadania, a nie warto
 
 ### 20. Samokształcenie i źródła pierwotne
 
+**Warsztat interpretacji i zastosowania:** Samokształcenie wymaga odróżnienia dokumentu pierwotnego od komentarza. Uczestnik odnajduje odpowiedni numer Katechizmu, sprawdza kontekst i zapisuje pełne odniesienie. Następnie porównuje je z popularnym streszczeniem. Jeżeli streszczenie pomija warunek, zaznacza różnicę i przygotowuje poprawioną wersję. Taka praktyka ogranicza zależność od pojedynczego nauczyciela.
+
+
 Stały rozwój wymaga zdolności samodzielnego korzystania z Pisma, Katechizmu, dokumentów Kościoła i rzetelnej literatury. Wiele współczesnych materiałów wideo ma walor popularyzatorski, ale nie zastępuje tekstu normatywnego. Uczestnik uczy się rozpoznawać autora, datę, tłumaczenie i zakres obowiązywania. Warto utrzymywać osobisty indeks źródeł z notatką, do jakiego pytania dane źródło służy.
 
 **Zadanie ćwiczeniowe.** Zbuduj bibliografię do pytania o wolność religijną, oddzielając dokument soborowy, jego interpretację i poradnik edukacyjny.
 
 ### 21. Formacja katechetów jako proces równoległy
+
+**Warsztat interpretacji i zastosowania:** Doskonalenie katechety powinno obejmować obserwację zajęć, analizę błędów i aktualizację wiedzy. Wzajemna obserwacja nie może polegać wyłącznie na ocenie stylu osobistego. Obserwator zapisuje konkretne zachowania, np. sposób reagowania na pytanie, i odnosi je do ustalonego celu. Po wdrożeniu zmiany przeprowadza się ponowną obserwację.
+
 
 Kodeks prawa kanonicznego, kan. 780, podkreśla odpowiednie przygotowanie i ustawiczną formację katechetów. Nie wystarczy jednorazowe szkolenie wstępne, zwłaszcza gdy zmieniają się środki komunikacji, sytuacje rodzin, potrzeby uczestników i zagrożenia cyfrowe. Program doskonalenia powinien obejmować teologię, pedagogikę, ochronę osób i krytyczną pracę ze źródłami.
 
@@ -303,11 +312,17 @@ Kodeks prawa kanonicznego, kan. 780, podkreśla odpowiednie przygotowanie i usta
 
 ### 22. Rola metod indukcyjnych i dedukcyjnych
 
+**Warsztat interpretacji i zastosowania:** Metoda indukcyjna rozpoczyna od przykładów i prowadzi do uogólnienia, a dedukcyjna od zasady i jej zastosowania. W nauczaniu o sakramentach można zestawić kilka tekstów liturgicznych, a następnie uporządkować wnioski przy pomocy Katechizmu. Nie należy jednak wyprowadzać normy doktrynalnej wyłącznie z przypadkowo dobranych przykładów. Dobór metody zależy od celu i przedwiedzy uczestników.
+
+
 Metoda indukcyjna może rozpoczynać się od doświadczenia, pytania i przykładu, metoda dedukcyjna od sformułowania zasady i zastosowania. Obie powinny respektować znaczenie źródeł oraz poziom uczestników. Przesadna dominacja samej indukcji grozi utratą doktrynalnego rdzenia, natomiast wyłącznie dedukcyjny wykład może pomijać realne pytania. Dobór metody zależy od celu, treści i dostępności.
 
 **Zadanie ćwiczeniowe.** Na temat przebaczenia zaprojektuj dwa wejścia: opowieść o konflikcie oraz analizę fragmentu Ewangelii. Zakończ obie tą samą mapą pojęć.
 
 ### 23. Ewaluacja procesu a sukces instytucji
+
+**Warsztat interpretacji i zastosowania:** Wskaźniki instytucjonalne, takie jak frekwencja i liczba ukończeń, nie są równoważne trwałości wiedzy. Ewaluacja może obejmować zadanie odroczone, analizę przeniesienia wiedzy do nowego przypadku i anonimową informację o dostępności kursu. Nie mierzy się stanu łaski za pomocą ankiety. Wyniki należy interpretować z uwzględnieniem osób, które przerwały udział.
+
 
 #### Tabela. Zasady pomiaru
 
@@ -323,6 +338,9 @@ Nie należy mierzyć jakości katechezy jedynie liczbą zapisanych osób, obecno
 **Zadanie ćwiczeniowe.** Zaprojektuj raport łączący satysfakcję uczestników, wyniki zadań, wnioski audytu bezpieczeństwa i plan korekty materiałów.
 
 ### 24. Cykliczny model doskonalenia zajęć
+
+**Warsztat interpretacji i zastosowania:** Cykl doskonalenia rozpoczyna się od rozpoznania problemu, następnie projektuje zmianę, wdraża ją i sprawdza wynik. Jeżeli uczestnicy mylą ważność sakramentu z jego godziwością, prowadzący zmienia przykłady i sprawdza rozumienie na nowym kazusie. Sama poprawa wyników identycznego testu może wynikać z zapamiętania odpowiedzi. Potrzebne jest zadanie transferowe.
+
 
 #### Tabela. Cykl dydaktyczny
 
