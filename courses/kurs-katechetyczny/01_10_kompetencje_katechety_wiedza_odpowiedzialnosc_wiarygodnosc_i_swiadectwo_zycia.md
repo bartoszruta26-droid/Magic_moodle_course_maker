@@ -12,6 +12,38 @@ Uczestnik po ukończeniu potrafi rozpoznać pięć obszarów kompetencji, okreś
 
 ### 1. Kompetencja jako połączenie wiedzy i działania
 
+
+#### Tabela. Pięć obszarów kompetencji
+
+| Obszar | Działanie | Dowód kompetencji |
+| --- | --- | --- |
+| Teologiczny | Poprawne objaśnienie dokumentu | Powołanie punktu KKK |
+| Dydaktyczny | Plan zajęć i informacja zwrotna | Konspekt |
+| Etyczny | Zachowanie granic | Rozwiązanie kazusu |
+| Ochronny | Reakcja na zagrożenie | Znajomość procedury |
+| Organizacyjny | Aktualizacja materiałów | Rejestr zmian |
+
+
+
+#### Diagram 1. Kompetencje
+
+```mermaid
+flowchart TD
+  A[Kompetencja katechety] --> B[Wiedza o wierze]
+  A --> C[Pedagogika]
+  A --> D[Wiarygodność i etyka]
+  A --> E[Ochrona uczestników]
+  A --> F[Współpraca i granice ról]
+  B --> G[Rzetelna katecheza]
+  C --> G
+  D --> G
+  E --> G
+  F --> G
+```
+
+Opis alternatywny: diagram przedstawia relacje lub sekwencje działań wymienione w węzłach. Nie nadaje kompetencji kanonicznych ani uprawnień medycznych czy prawnych.
+
+
 Katecheta wykonuje zadania w określonym środowisku wspólnotowym, przekazuje treści wiary, prowadzi dialog i organizuje naukę. Kompetencja obejmuje znajomość źródeł, umiejętność nauczania, rozeznanie granic roli, komunikację, refleksję etyczną i odpowiedzialność za bezpieczeństwo uczestników. Nie jest równoznaczna z samym tytułem, długością stażu ani wynikiem jednego testu. *Antiquum ministerium* podkreśla przygotowanie biblijne, teologiczne, pastoralne i pedagogiczne.
 
 **Praktyczne zadanie katechety.** Sporządź mapę własnych kompetencji, rozdzielając wiedzę, metodę dydaktyczną, komunikację, bezpieczeństwo i zdolność do przyjęcia korekty.
@@ -36,6 +68,26 @@ KPK kan. 780 zobowiązuje ordynariuszy miejsca do troski o właściwe przygotowa
 
 ### 4. Posługa ustanowiona i funkcja wykonywana
 
+
+#### Tabela. Role i uprawnienia
+
+| Rola | Zakres | Uwaga |
+| --- | --- | --- |
+| Osoba prowadząca zajęcia | Nauczanie powierzone przez organizatora | Zależy od zasad wspólnoty |
+| Ustanowiony katechista | Posługa w rozumieniu Antiquum ministerium | Wymaga właściwego aktu |
+| Nauczyciel religii w szkole | Funkcja edukacyjna | Zależna od zasad systemu szkolnego |
+| Duchowny | Funkcje właściwe święceniom | Nie wynika z kursu online |
+| Autor kodeksu | Opracowanie własnej tradycji | Nie jest automatycznie organem kanonicznym |
+
+
+
+#### Studium 2. Ktoś domaga się potwierdzenia urzędu
+
+**Sytuacja.** Absolwent kursu oczekuje poświadczenia kanonicznego statusu katechisty. Prowadzący wyjaśnia rozróżnienie między ukończeniem szkolenia a wymaganym aktem właściwej władzy kościelnej.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
+
 *Antiquum ministerium* z 2021 r. ustanawia stałą posługę katechisty w Kościele łacińskim. List Dykasterii ds. Kultu Bożego z 3 grudnia 2021 r. objaśnia związane z tym rozeznanie, przygotowanie i obrzęd. Nie należy utożsamiać wszystkich osób prowadzących katechezę z ustanowionymi katechistami, nauczycielami religii w szkole ani z duchownymi. Konkretne kryteria dopuszczenia określają uprawnione władze kościelne.
 
 **Praktyczne zadanie katechety.** Przygotuj porównanie czterech ról i wskaż, której nie można uzyskać przez samo ukończenie kursu internetowego.
@@ -51,6 +103,26 @@ Katecheta musi potrafić czytać tekst w kontekście historycznym i literackim, 
 **Kryterium oceny:** poprawne rozpoznanie kompetencji i jej granicy, trafne powołanie źródła, adekwatność działania do sytuacji uczestnika oraz poszanowanie praw i bezpieczeństwa osoby. Równie ważna jest umiejętność wskazania przypadków, w których nauczyciel powinien skonsultować problem z właściwym specjalistą, duszpasterzem lub upoważnioną instytucją.
 
 ### 6. Kompetencje dogmatyczne
+
+
+#### Tabela. Zakres wiedzy doktrynalnej
+
+| Dziedzina | Przykładowy materiał | Sprawdzenie |
+| --- | --- | --- |
+| Biblistyka | Łk 24,13–35 | Interpretacja perykopy |
+| Dogmatyka | KKK i Dei Verbum | Uzasadnienie |
+| Sakramentologia | KKK i księgi obrzędów | Rozróżnienie znaków |
+| Prawo kanoniczne | Kan. 773–780 | Zakres uprawnienia |
+| Historia | Źródła patrystyczne | Kontekst epoki |
+
+
+
+#### Studium 12. Spór o autorski kodeks
+
+**Sytuacja.** Prowadzący stosuje symbolikę własnej wspólnoty, lecz nie oznacza jej statusu. Audyt przywraca jawne wskazanie autora i oddzielenie od Magisterium.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
 
 Znajomość doktryny obejmuje prawdy o Trójcy Świętej, chrystologię, eklezjologię, sakramentologię i eschatologię. Katecheta umie wskazać punkt KKK, dokument soborowy lub uzasadnioną interpretację teologiczną. Brak pewności co do szczegółu wymaga sprawdzenia źródła, a nie wygłaszania arbitralnej odpowiedzi. Przy porównywaniu tradycji trzeba odróżniać normy, stanowiska ekumeniczne, opis historyczny i interpretacje autorskie.
 
@@ -92,6 +164,14 @@ Zrozumiały język wymaga przełożenia terminu teologicznego na poprawne objaś
 
 ### 11. Projektowanie celów i efektów zajęć
 
+
+#### Materiał do analizy
+
+[How to create a catechism schedule](https://www.youtube.com/watch?v=GTkmLVuCnX8) — Ana Luísa Meyer. 17:50–30:41: oceń dobór źródeł i metod pracy; świadectwo praktyka, nie norma Kościoła.
+
+Status: tytuł, adres i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełnego nagrania nie obejrzano. Materiał obcojęzyczny; dostępność polskich napisów do sprawdzenia.
+
+
 Dobry konspekt zaczyna się od obserwowalnego efektu: uczestnik definiuje, analizuje, porównuje lub projektuje. Udział w praktykach religijnych może być omawiany, ale nie należy wymagać od ucznia osobistego wyznania wiary jako zadania egzaminacyjnego. Ocena kształtująca informuje, co poprawić, a sumująca pokazuje opanowanie zakresu materiału. Jasne kryteria pozwalają uniknąć arbitralnego oceniania.
 
 **Praktyczne zadanie katechety.** Przekształć cel «uczeń ma głęboko wierzyć» na sprawdzalny cel «uczeń objaśnia naukę Kościoła o wierze i wskazuje jej źródło».
@@ -99,6 +179,14 @@ Dobry konspekt zaczyna się od obserwowalnego efektu: uczestnik definiuje, anali
 **Kryterium oceny:** poprawne rozpoznanie kompetencji i jej granicy, trafne powołanie źródła, adekwatność działania do sytuacji uczestnika oraz poszanowanie praw i bezpieczeństwa osoby. Równie ważna jest umiejętność wskazania przypadków, w których nauczyciel powinien skonsultować problem z właściwym specjalistą, duszpasterzem lub upoważnioną instytucją.
 
 ### 12. Dydaktyka wielopokoleniowa
+
+
+#### Studium 13. Wykluczenie osoby starszej
+
+**Sytuacja.** Uczestnik potrzebuje większego tekstu i więcej czasu. Katecheta dostosowuje materiały i zachowuje równoważne wymagania merytoryczne.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
 
 Katecheta dostosowuje strukturę i język do sytuacji osób uczących się bez uproszczenia istotnych treści. Dzieci potrzebują krótkich i konkretnych ćwiczeń, młodzież przestrzeni do krytycznego dialogu, dorośli rozwiązywania problemów, seniorzy dostępnych materiałów i odniesienia do doświadczenia. Są to wskazówki, nie stereotypy. Uczestnik sam może poinformować, jaki format sprzyja jego nauce.
 
@@ -108,6 +196,17 @@ Katecheta dostosowuje strukturę i język do sytuacji osób uczących się bez u
 
 ### 13. Słuchanie jako umiejętność profesjonalna
 
+
+#### Tabela. Zasady informacji zwrotnej
+
+| Praktyka | Przykład właściwy | Przykład błędny |
+| --- | --- | --- |
+| Odniesienie do treści | Brakuje numeru źródła | Jesteś niewiarygodny |
+| Wskazanie kierunku | Porównaj KKK 5 z CT 18 | Po prostu uwierz |
+| Poufność | Komentarz indywidualny | Publiczne upokorzenie |
+| Możliwość poprawy | Oddaj skorygowaną wersję | Błąd definitywnie dyskwalifikuje |
+
+
 Uważne słuchanie obejmuje pozostawienie przestrzeni na wypowiedź, podsumowanie jej treści i sprawdzenie, czy dobrze zrozumiano pytanie. Nie oznacza akceptowania każdego twierdzenia jako prawdziwego, lecz pozwala na uczciwy dialog. Katecheta unika przesłuchiwania, pozornej empatii i podsuwania gotowej historii życia. W pracy z osobą w kryzysie powinna być znana możliwość przekazania sprawy odpowiedniemu specjaliście.
 
 **Praktyczne zadanie katechety.** W parach przeprowadź pięciominutową rozmowę, w której prowadzący może jedynie parafrazować, zadawać neutralne pytania i proponować źródło.
@@ -116,6 +215,26 @@ Uważne słuchanie obejmuje pozostawienie przestrzeni na wypowiedź, podsumowani
 
 ### 14. Komunikacja bez manipulacji
 
+
+#### Tabela. Kompetencje komunikacyjne
+
+| Technika | Funkcja | Ryzyko |
+| --- | --- | --- |
+| Pytanie otwarte | Rozpoznanie celu | Nacisk na wyznanie |
+| Parafraza | Sprawdzenie zrozumienia | Narzucanie interpretacji |
+| Kontrprzykład | Rozróżnienie pojęć | Ośmieszenie |
+| Informacja zwrotna | Korekta | Ocena osoby |
+| Milczenie | Czas do namysłu | Lekceważenie pytania |
+
+
+
+#### Studium 7. Publiczna krytyka ucznia
+
+**Sytuacja.** Nauczyciel komentuje moralność ucznia na forum grupy. Analiza dotyczy naprawy szkody, zmiany sposobu oceniania i przywrócenia bezpiecznych zasad.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
+
 Nauczanie religijne jest wyraźnie konfesyjne, ale musi respektować godność i wolność osoby. Nie należy używać zawstydzania, groźby odrzucenia, obietnic uzdrowienia lub presji rodziny jako technik wpływu. Prowadzący może rzeczowo przedstawić mocne stanowisko teologiczne i jednocześnie pozwolić słuchaczowi odmówić osobistej deklaracji. Kryterium poprawnej komunikacji obejmuje precyzję i uczciwość.
 
 **Praktyczne zadanie katechety.** Uczestnik przygotowuje dwa komunikaty: jeden manipulacyjny i drugi zgodny z zasadą dobrowolności; grupa wskazuje elementy presji.
@@ -123,6 +242,22 @@ Nauczanie religijne jest wyraźnie konfesyjne, ale musi respektować godność i
 **Kryterium oceny:** poprawne rozpoznanie kompetencji i jej granicy, trafne powołanie źródła, adekwatność działania do sytuacji uczestnika oraz poszanowanie praw i bezpieczeństwa osoby. Równie ważna jest umiejętność wskazania przypadków, w których nauczyciel powinien skonsultować problem z właściwym specjalistą, duszpasterzem lub upoważnioną instytucją.
 
 ### 15. Uczciwość epistemiczna i umiejętność korekty
+
+
+#### Studium 1. Nauczyciel podaje fałszywy cytat
+
+**Sytuacja.** Uczestnik wskazuje źródło pierwotne, które nie potwierdza cytatu. Właściwe działanie obejmuje weryfikację, publiczną erratę materiału i wyjaśnienie różnicy, bez uciszania pytającego.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
+
+
+#### Studium 5. Katecheta nie zna odpowiedzi
+
+**Sytuacja.** Pytanie dotyczy ważności sakramentu w niestandardowej sytuacji. Prowadzący nie tworzy własnej wykładni, lecz wskazuje właściwego duszpasterza i źródła.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
 
 Wiarygodność nauczyciela rośnie, gdy potrafi on powiedzieć, jak ustalił daną informację, wskazać ograniczenia własnej wiedzy i poprawić błąd. Korekta źle przytoczonego kanonu, fałszywego cytatu czy mylącej grafiki wymaga informacji o zmianie. Nie wolno z samego wieku, funkcji lub autorytetu osobistego wnioskować o nieomylności człowieka. Sprawdzalność buduje zaufanie lepiej niż pozorna pewność.
 
@@ -148,6 +283,29 @@ Prowadzący bywa powiernikiem wrażliwych informacji o rodzinie, zdrowiu i przek
 
 ### 18. Ochrona małoletnich i osób zależnych
 
+
+#### Diagram 5. Ochrona osoby
+
+```mermaid
+flowchart TD
+  A[Kontakt z uczestnikiem] --> B[Granice i zasady]
+  B --> C[Poufność i minimalizacja danych]
+  C --> D{Zagrożenie bezpieczeństwa?}
+  D -->|Tak| E[Właściwe zgłoszenie]
+  D -->|Nie| F[Kontynuacja edukacji]
+```
+
+Opis alternatywny: diagram przedstawia relacje lub sekwencje działań wymienione w węzłach. Nie nadaje kompetencji kanonicznych ani uprawnień medycznych czy prawnych.
+
+
+
+#### Studium 3. Osoba ujawnia przemoc
+
+**Sytuacja.** W czasie zajęć pada informacja o przemocy wobec dziecka. Prowadzący korzysta z procedury ochronnej, nie obiecuje bezwzględnej tajemnicy i nie prowadzi prywatnego dochodzenia.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
+
 Odpowiedzialność katechety obejmuje umiejętność rozpoznawania niepokojących sygnałów i korzystania z zatwierdzonych procedur ochrony. Nie należy prowadzić prywatnych, nierejestrowanych kontaktów wbrew zasadom organizatora, ani obiecywać absolutnej tajemnicy przy zagrożeniu bezpieczeństwa. Katecheta nie prowadzi dochodzenia samodzielnie ani nie zmusza osoby pokrzywdzonej do mediacji z sprawcą. Priorytetem jest bezpieczeństwo i właściwe zgłoszenie.
 
 **Praktyczne zadanie katechety.** Na fikcyjnym przykładzie przemocy przygotuj listę działań: bezpieczeństwo, zapis koniecznych faktów, kontakt z odpowiednimi osobami i instytucjami, ochrona prywatności.
@@ -155,6 +313,50 @@ Odpowiedzialność katechety obejmuje umiejętność rozpoznawania niepokojącyc
 **Kryterium oceny:** poprawne rozpoznanie kompetencji i jej granicy, trafne powołanie źródła, adekwatność działania do sytuacji uczestnika oraz poszanowanie praw i bezpieczeństwa osoby. Równie ważna jest umiejętność wskazania przypadków, w których nauczyciel powinien skonsultować problem z właściwym specjalistą, duszpasterzem lub upoważnioną instytucją.
 
 ### 19. Granice poradnictwa i odpowiedzialność zawodowa
+
+
+#### Tabela. Matryca reakcji
+
+| Zdarzenie | Działanie katechety | Granica |
+| --- | --- | --- |
+| Błąd w lekcji | Sprawdza i koryguje | Nie ukrywa erraty |
+| Pytanie o doktrynę | Objaśnia źródło | Nie zmyśla cytatu |
+| Przemoc | Uruchamia procedurę ochrony | Nie prowadzi prywatnego dochodzenia |
+| Objawy choroby | Wskazuje pomoc medyczną | Nie diagnozuje |
+| Sytuacja prawna | Kieruje do kompetentnego podmiotu | Nie wydaje wiążącej opinii |
+
+
+
+#### Diagram 2. Granice skierowań
+
+```mermaid
+flowchart TD
+  A[Pytanie uczestnika] --> B{Jaka dziedzina?}
+  B -->|Doktryna| C[Pismo i Magisterium]
+  B -->|Prawo| D[Właściwy organ]
+  B -->|Zdrowie| E[Profesjonalna opieka]
+  B -->|Zagrożenie| F[Procedura ochronna]
+  C --> G[Sprawdź właściwe źródło]
+```
+
+Opis alternatywny: diagram przedstawia relacje lub sekwencje działań wymienione w węzłach. Nie nadaje kompetencji kanonicznych ani uprawnień medycznych czy prawnych.
+
+
+
+#### Studium 6. Osoba po doświadczeniu traumy
+
+**Sytuacja.** Uczestnik nie chce opowiadać o rodzinie. Zajęcia oferują fikcyjny przypadek i neutralną analizę, bez wymogu osobistego ujawnienia.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
+
+
+#### Studium 11. Świadectwo o uzdrowieniu
+
+**Sytuacja.** Osoba uznaje poprawę zdrowia za cud i prosi o gwarancję leczenia modlitwą. Katecheta może omówić religijny sens świadectwa, ale nie obiecuje skuteczności klinicznej ani nie odwodzi od opieki medycznej.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
 
 Katecheta może omówić etyczny i duchowy wymiar problemu, lecz nie powinien diagnozować chorób, zalecać rezygnacji z leczenia, zastępować psychoterapii ani udzielać kategorycznej porady prawnej. Nie każda sprawa musi być w ten sposób «rozstrzygana duchowo». Dobra współpraca polega na uznaniu właściwych kompetencji lekarza, psychologa, prawnika i organu odpowiedzialnego za bezpieczeństwo.
 
@@ -180,6 +382,14 @@ Katecheza odbywa się w grupach zróżnicowanych językowo i kulturowo. Uczestni
 
 ### 22. Kompetencje ekumeniczne i dialog religijny
 
+
+#### Studium 10. Rozbieżność między tradycjami
+
+**Sytuacja.** Prowadzący opisuje inną wspólnotę na podstawie stereotypu. Zespół wraca do jej autentycznych źródeł i dokonuje korekty.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
+
 Katolicki katecheta przedstawia doktrynę własnej tradycji zgodnie z jej źródłami, unikając fałszywych opisów innych wspólnot. Dialog zakłada umiejętność odtworzenia stanowiska drugiej strony, również wtedy, gdy pozostaje ono niezgodne z nauką katolicką. Osoba nieochrzczona lub niewierząca może uczestniczyć w pracy poznawczej bez zobowiązania do aktu wiary.
 
 **Praktyczne zadanie katechety.** Przygotuj porównanie nauczania o chrzcie w dwóch tradycjach, korzystając z ich własnych dokumentów; nie używaj anonimowych relacji jako wyłącznej podstawy.
@@ -187,6 +397,22 @@ Katolicki katecheta przedstawia doktrynę własnej tradycji zgodnie z jej źród
 **Kryterium oceny:** poprawne rozpoznanie kompetencji i jej granicy, trafne powołanie źródła, adekwatność działania do sytuacji uczestnika oraz poszanowanie praw i bezpieczeństwa osoby. Równie ważna jest umiejętność wskazania przypadków, w których nauczyciel powinien skonsultować problem z właściwym specjalistą, duszpasterzem lub upoważnioną instytucją.
 
 ### 23. Dostępność cyfrowa i projektowanie multimediów
+
+
+#### Studium 4. Nagranie z niejasną licencją
+
+**Sytuacja.** Zespół chce włączyć film pobrany z platformy społecznościowej do pakietu Moodle. Rozpoznaje prawa i zamiast kopiować nieuprawnienie, stosuje zgodny z warunkami odnośnik lub wybiera legalny zasób.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
+
+
+#### Studium 8. Nieczytelny diagram
+
+**Sytuacja.** W kursie występuje Mermaid bez alternatywnego opisu. Redaktor wprowadza tekstowy odpowiednik, testuje odczyt i poprawia strukturę.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
 
 Zajęcia w Moodle, prezentacje, diagramy Mermaid i filmy powinny być możliwe do odczytania przy różnych ograniczeniach zmysłowych i technicznych. Podpisy, napisy, opis alternatywny, kontrast, dostępna nawigacja i jasny język nie są ozdobnikami, lecz warunkami równego udziału. Nie należy dodawać multimediów wyłącznie dla wrażenia nowoczesności; każdy zasób powinien pełnić konkretną funkcję naukową lub dydaktyczną.
 
@@ -204,6 +430,22 @@ Narzędzia AI mogą ułatwiać organizację materiałów, wstępne porządkowani
 
 ### 25. Zasady naukowej bibliografii
 
+
+#### Diagram 4. Kontrola źródła
+
+```mermaid
+flowchart TD
+  A[Twierdzenie na lekcji] --> B[Ustal autora]
+  B --> C[Sprawdź dokument]
+  C --> D[Odczytaj kontekst]
+  D --> E[Oznacz rangę]
+  E --> F[Podaj odnośnik]
+  F --> G[Wyjaśnij niepewność]
+```
+
+Opis alternatywny: diagram przedstawia relacje lub sekwencje działań wymienione w węzłach. Nie nadaje kompetencji kanonicznych ani uprawnień medycznych czy prawnych.
+
+
 Źródła pierwotne i opracowania powinny być odróżniane, a cytowanie powinno podawać autora, tytuł, datę, konkretny punkt oraz adres do sprawdzenia. Artykuł popularyzatorski może być materiałem dodatkowym, ale nie zastępuje badań ani tekstu normatywnego. Przegląd bibliografii wielojęzycznej wymaga kontroli przekładu i wydania. Nie należy tworzyć pozornych odwołań tylko dla osiągnięcia liczby pozycji.
 
 **Praktyczne zadanie katechety.** Sprawdź pięć wpisów bibliografii i określ, czy dotyczą źródeł pierwotnych, recenzowanych publikacji, podręczników czy materiałów popularyzatorskich.
@@ -211,6 +453,33 @@ Narzędzia AI mogą ułatwiać organizację materiałów, wstępne porządkowani
 **Kryterium oceny:** poprawne rozpoznanie kompetencji i jej granicy, trafne powołanie źródła, adekwatność działania do sytuacji uczestnika oraz poszanowanie praw i bezpieczeństwa osoby. Równie ważna jest umiejętność wskazania przypadków, w których nauczyciel powinien skonsultować problem z właściwym specjalistą, duszpasterzem lub upoważnioną instytucją.
 
 ### 26. Krytyka źródeł społecznościowych
+
+
+#### Tabela. Bezpieczne korzystanie z mediów
+
+| Typ | Korzyść | Kontrola |
+| --- | --- | --- |
+| Film | Wizualizacja obrzędu | Autor, treść, licencja |
+| Grafika | Mapa symboliki | Prawa i opis alternatywny |
+| Podcast | Dostępność dźwiękowa | Transkrypcja |
+| AI | Pomoc redakcyjna | Kontrola faktów i źródeł |
+| Forum | Dialog | Moderacja i prywatność |
+
+
+
+#### Diagram 6. Kontrola multimediów
+
+```mermaid
+flowchart TD
+  A[Materiały AI i media] --> B[Autentyczność źródła]
+  B --> C[Poprawność merytoryczna]
+  C --> D[Licencja i dostępność]
+  D --> E[Weryfikacja redaktora]
+  E --> F[Publikacja i rejestr zmian]
+```
+
+Opis alternatywny: diagram przedstawia relacje lub sekwencje działań wymienione w węzłach. Nie nadaje kompetencji kanonicznych ani uprawnień medycznych czy prawnych.
+
 
 Filmy z YouTube, Vimeo, Dailymotion i serwisów społecznościowych mogą przybliżać temat, lecz ich jakość jest bardzo różna. Przed zamieszczeniem materiału trzeba sprawdzić autora, datę, zgodność tematyczną, ewentualne reklamy i prawo użycia. Link do strony głównej serwisu nie jest bezpośrednim materiałem do lekcji. Zasoby o charakterze agitacyjnym lub wprowadzającym w błąd nie powinny zastępować dokumentów Kościoła.
 
@@ -220,6 +489,25 @@ Filmy z YouTube, Vimeo, Dailymotion i serwisów społecznościowych mogą przybl
 
 ### 27. Profesjonalna superwizja i ocena koleżeńska
 
+
+#### Tabela. Mierniki jakości
+
+| Miernik | Dopuszczalny wniosek | Niedopuszczalny wniosek |
+| --- | --- | --- |
+| Poprawne odwołanie do KKK | Rzetelność informacji | Stopień świętości |
+| Dobre zadania | Kompetencja dydaktyczna | Ważność święceń |
+| Procedura ochronna | Gotowość organizacyjna | Brak wszelkiego ryzyka |
+| Informacja zwrotna | Zdolność korekty | Brak możliwości błędu |
+
+
+
+#### Studium 15. Brak korekty po hospitacji
+
+**Sytuacja.** Informacja zwrotna wskazuje liczne pytania pozorne, ale prowadzący ich nie poprawia. W programie doskonalenia ustala konkretny miernik zmiany na następne zajęcia.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
+
 Katecheta nie powinien pracować w izolacji od informacji zwrotnej. Hospitacja koleżeńska może obejmować obserwację sposobu zadawania pytań, dostępności materiałów, prawidłowości cytowania i reagowania na konflikty. Jej celem jest doskonalenie praktyki, a nie kontrola przekonań uczestników. Kryteria muszą być znane prowadzącemu przed zajęciami; dane uczniów i poufne rozmowy nie powinny być bez potrzeby utrwalane.
 
 **Praktyczne zadanie katechety.** Dwóch katechetów wymienia się konspektami i ocenia je według tej samej rubryki: źródła, aktywność uczestnika, bezpieczeństwo, dostępność i ewaluacja.
@@ -227,6 +515,34 @@ Katecheta nie powinien pracować w izolacji od informacji zwrotnej. Hospitacja k
 **Kryterium oceny:** poprawne rozpoznanie kompetencji i jej granicy, trafne powołanie źródła, adekwatność działania do sytuacji uczestnika oraz poszanowanie praw i bezpieczeństwa osoby. Równie ważna jest umiejętność wskazania przypadków, w których nauczyciel powinien skonsultować problem z właściwym specjalistą, duszpasterzem lub upoważnioną instytucją.
 
 ### 28. Samokształcenie przez całe życie
+
+
+#### Tabela. Cykl rozwoju katechety
+
+| Etap | Przykład | Wynik |
+| --- | --- | --- |
+| Diagnoza | Audyt źródeł | Lista luk |
+| Kształcenie | Studium dokumentów | Nowa wiedza |
+| Ćwiczenie | Symulacja rozmowy | Sprawdzenie umiejętności |
+| Superwizja | Hospitacja koleżeńska | Informacja zwrotna |
+| Korekta | Zmiana scenariusza | Udokumentowana poprawa |
+
+
+
+#### Diagram 3. Rozwój
+
+```mermaid
+flowchart LR
+  A[Audyt] --> B[Studium]
+  B --> C[Praktyka]
+  C --> D[Hospitacja]
+  D --> E[Informacja zwrotna]
+  E --> F[Korekta]
+  F --> A
+```
+
+Opis alternatywny: diagram przedstawia relacje lub sekwencje działań wymienione w węzłach. Nie nadaje kompetencji kanonicznych ani uprawnień medycznych czy prawnych.
+
 
 Wiedza teologiczna i dydaktyczna wymaga stałej aktualizacji, szczególnie w zakresie zmian norm prawnych, dokumentów, technologii oraz standardów ochrony uczestników. Plan rozwoju powinien zawierać cele krótkoterminowe i długoterminowe, konkretne materiały, udział w konsultacjach i przegląd własnych błędów. KPK kan. 780 wskazuje na ustawiczną formację jako element odpowiedzialności kościelnej za katechetów.
 
@@ -236,6 +552,14 @@ Wiedza teologiczna i dydaktyczna wymaga stałej aktualizacji, szczególnie w zak
 
 ### 29. Odpowiedzialność za program i proporcję treści
 
+
+#### Studium 9. Presja na szybkie wyniki
+
+**Sytuacja.** Organizator wymaga wzrostu liczby osób deklarujących wiarę. Katecheta proponuje mierniki oparte na jakości edukacji, ochronie uczestników i rzetelności.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
+
 Program kursu obejmuje wiele tematów i łatwo ulec pokusie rozbudowy przez powtarzanie tych samych akapitów. Dobra redakcja określa zakres każdej lekcji, jej unikalne pytanie, źródła i zadania. Nie powtarza całych rozdziałów o wolności religijnej w każdym kolejnym pliku, tylko tworzy trafne odsyłacze. Kontrola jakości obejmuje spójność numeracji, poprawność bibliografii i jasne rozróżnienie poziomów nauczania.
 
 **Praktyczne zadanie katechety.** Sporządź matrycę tematyczną dla 1.8, 1.9 i 1.10. Wskaż główny przedmiot każdej lekcji i trzy powiązania, które wystarczy podać jako odsyłacz.
@@ -243,6 +567,14 @@ Program kursu obejmuje wiele tematów i łatwo ulec pokusie rozbudowy przez powt
 **Kryterium oceny:** poprawne rozpoznanie kompetencji i jej granicy, trafne powołanie źródła, adekwatność działania do sytuacji uczestnika oraz poszanowanie praw i bezpieczeństwa osoby. Równie ważna jest umiejętność wskazania przypadków, w których nauczyciel powinien skonsultować problem z właściwym specjalistą, duszpasterzem lub upoważnioną instytucją.
 
 ### 30. Nadużycie autorytetu i potrzeba rozliczalności
+
+
+#### Studium 14. Nadużycie władzy organizacyjnej
+
+**Sytuacja.** Katecheta zostaje poproszony o przekazywanie prywatnych wyznań uczestników osobom trzecim. Odmawia zbędnego udostępniania i wskazuje bezpieczną procedurę.
+
+**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+
 
 Władza organizacyjna oraz autorytet duchowy zwiększają odpowiedzialność za godność uczestników. Katecheta nie może żądać bezwarunkowego posłuszeństwa, prywatnych usług ani ujawniania danych pod groźbą religijnych konsekwencji. Organizacja powinna mieć dostępną procedurę skargi, niezależną drogę ochrony oraz sposób dokumentowania podjętych działań. W sprawach przemocy nie zastępuje się ochrony samej deklaracji przebaczenia.
 
@@ -276,6 +608,17 @@ Katecheta oddziałuje nie tylko przez treść wykładu, lecz także przez sposó
 
 ### 34. Warsztat samokontroli kompetencji
 
+
+#### Tabela. Plan kwartalny
+
+| Kwartał | Cel | Wytwór |
+| --- | --- | --- |
+| I | Aktualizacja teologiczna | Zestaw źródeł |
+| II | Metodyka i dostępność | Scenariusz |
+| III | Ochrona uczestników | Audyt procedur |
+| IV | Superwizja i korekta | Portfel rozwoju |
+
+
 Katecheta może prowadzić prosty rejestr działań: jakie źródła sprawdzono, które pytania pozostają otwarte, jakie informacje zwrotne uzyskano i co poprawiono. Dokument ma służyć uczeniu się, nie pozornej administracji duchowością uczestników. Przy określaniu planu doskonalenia warto wybierać niewiele konkretnych zmian o dużym wpływie: lepsze cytowanie, dostępność materiałów i skuteczna ochrona osób.
 
 **Praktyczne zadanie katechety.** Po próbnej lekcji wskaż trzy zauważalne braki, do każdego przypisz jedną poprawę i dowód, że poprawa została zastosowana.
@@ -290,282 +633,7 @@ Kompetencje katechety można uporządkować w pięciu wzajemnie zależnych obsza
 
 **Kryterium oceny:** poprawne rozpoznanie kompetencji i jej granicy, trafne powołanie źródła, adekwatność działania do sytuacji uczestnika oraz poszanowanie praw i bezpieczeństwa osoby. Równie ważna jest umiejętność wskazania przypadków, w których nauczyciel powinien skonsultować problem z właściwym specjalistą, duszpasterzem lub upoważnioną instytucją.
 
-## Przebieg 2. Modele kompetencji, tabele i schematy
-
-### Tabela. Pięć obszarów kompetencji
-
-| Obszar | Działanie | Dowód kompetencji |
-| --- | --- | --- |
-| Teologiczny | Poprawne objaśnienie dokumentu | Powołanie punktu KKK |
-| Dydaktyczny | Plan zajęć i informacja zwrotna | Konspekt |
-| Etyczny | Zachowanie granic | Rozwiązanie kazusu |
-| Ochronny | Reakcja na zagrożenie | Znajomość procedury |
-| Organizacyjny | Aktualizacja materiałów | Rejestr zmian |
-
-### Tabela. Role i uprawnienia
-
-| Rola | Zakres | Uwaga |
-| --- | --- | --- |
-| Osoba prowadząca zajęcia | Nauczanie powierzone przez organizatora | Zależy od zasad wspólnoty |
-| Ustanowiony katechista | Posługa w rozumieniu Antiquum ministerium | Wymaga właściwego aktu |
-| Nauczyciel religii w szkole | Funkcja edukacyjna | Zależna od zasad systemu szkolnego |
-| Duchowny | Funkcje właściwe święceniom | Nie wynika z kursu online |
-| Autor kodeksu | Opracowanie własnej tradycji | Nie jest automatycznie organem kanonicznym |
-
-### Tabela. Matryca reakcji
-
-| Zdarzenie | Działanie katechety | Granica |
-| --- | --- | --- |
-| Błąd w lekcji | Sprawdza i koryguje | Nie ukrywa erraty |
-| Pytanie o doktrynę | Objaśnia źródło | Nie zmyśla cytatu |
-| Przemoc | Uruchamia procedurę ochrony | Nie prowadzi prywatnego dochodzenia |
-| Objawy choroby | Wskazuje pomoc medyczną | Nie diagnozuje |
-| Sytuacja prawna | Kieruje do kompetentnego podmiotu | Nie wydaje wiążącej opinii |
-
-### Tabela. Kompetencje komunikacyjne
-
-| Technika | Funkcja | Ryzyko |
-| --- | --- | --- |
-| Pytanie otwarte | Rozpoznanie celu | Nacisk na wyznanie |
-| Parafraza | Sprawdzenie zrozumienia | Narzucanie interpretacji |
-| Kontrprzykład | Rozróżnienie pojęć | Ośmieszenie |
-| Informacja zwrotna | Korekta | Ocena osoby |
-| Milczenie | Czas do namysłu | Lekceważenie pytania |
-
-### Tabela. Cykl rozwoju katechety
-
-| Etap | Przykład | Wynik |
-| --- | --- | --- |
-| Diagnoza | Audyt źródeł | Lista luk |
-| Kształcenie | Studium dokumentów | Nowa wiedza |
-| Ćwiczenie | Symulacja rozmowy | Sprawdzenie umiejętności |
-| Superwizja | Hospitacja koleżeńska | Informacja zwrotna |
-| Korekta | Zmiana scenariusza | Udokumentowana poprawa |
-
-### Tabela. Zasady informacji zwrotnej
-
-| Praktyka | Przykład właściwy | Przykład błędny |
-| --- | --- | --- |
-| Odniesienie do treści | Brakuje numeru źródła | Jesteś niewiarygodny |
-| Wskazanie kierunku | Porównaj KKK 5 z CT 18 | Po prostu uwierz |
-| Poufność | Komentarz indywidualny | Publiczne upokorzenie |
-| Możliwość poprawy | Oddaj skorygowaną wersję | Błąd definitywnie dyskwalifikuje |
-
-### Tabela. Bezpieczne korzystanie z mediów
-
-| Typ | Korzyść | Kontrola |
-| --- | --- | --- |
-| Film | Wizualizacja obrzędu | Autor, treść, licencja |
-| Grafika | Mapa symboliki | Prawa i opis alternatywny |
-| Podcast | Dostępność dźwiękowa | Transkrypcja |
-| AI | Pomoc redakcyjna | Kontrola faktów i źródeł |
-| Forum | Dialog | Moderacja i prywatność |
-
-### Tabela. Zakres wiedzy doktrynalnej
-
-| Dziedzina | Przykładowy materiał | Sprawdzenie |
-| --- | --- | --- |
-| Biblistyka | Łk 24,13–35 | Interpretacja perykopy |
-| Dogmatyka | KKK i Dei Verbum | Uzasadnienie |
-| Sakramentologia | KKK i księgi obrzędów | Rozróżnienie znaków |
-| Prawo kanoniczne | Kan. 773–780 | Zakres uprawnienia |
-| Historia | Źródła patrystyczne | Kontekst epoki |
-
-### Tabela. Plan kwartalny
-
-| Kwartał | Cel | Wytwór |
-| --- | --- | --- |
-| I | Aktualizacja teologiczna | Zestaw źródeł |
-| II | Metodyka i dostępność | Scenariusz |
-| III | Ochrona uczestników | Audyt procedur |
-| IV | Superwizja i korekta | Portfel rozwoju |
-
-### Tabela. Mierniki jakości
-
-| Miernik | Dopuszczalny wniosek | Niedopuszczalny wniosek |
-| --- | --- | --- |
-| Poprawne odwołanie do KKK | Rzetelność informacji | Stopień świętości |
-| Dobre zadania | Kompetencja dydaktyczna | Ważność święceń |
-| Procedura ochronna | Gotowość organizacyjna | Brak wszelkiego ryzyka |
-| Informacja zwrotna | Zdolność korekty | Brak możliwości błędu |
-
-### Diagram 1. Kompetencje
-
-```mermaid
-flowchart TD
-  A[Kompetencja katechety] --> B[Wiedza o wierze]
-  A --> C[Pedagogika]
-  A --> D[Wiarygodność i etyka]
-  A --> E[Ochrona uczestników]
-  A --> F[Współpraca i granice ról]
-  B --> G[Rzetelna katecheza]
-  C --> G
-  D --> G
-  E --> G
-  F --> G
-```
-
-Opis alternatywny: diagram przedstawia relacje lub sekwencje działań wymienione w węzłach. Nie nadaje kompetencji kanonicznych ani uprawnień medycznych czy prawnych.
-
-### Diagram 2. Granice skierowań
-
-```mermaid
-flowchart TD
-  A[Pytanie uczestnika] --> B{Jaka dziedzina?}
-  B -->|Doktryna| C[Pismo i Magisterium]
-  B -->|Prawo| D[Właściwy organ]
-  B -->|Zdrowie| E[Profesjonalna opieka]
-  B -->|Zagrożenie| F[Procedura ochronna]
-  C --> G[Sprawdź właściwe źródło]
-```
-
-Opis alternatywny: diagram przedstawia relacje lub sekwencje działań wymienione w węzłach. Nie nadaje kompetencji kanonicznych ani uprawnień medycznych czy prawnych.
-
-### Diagram 3. Rozwój
-
-```mermaid
-flowchart LR
-  A[Audyt] --> B[Studium]
-  B --> C[Praktyka]
-  C --> D[Hospitacja]
-  D --> E[Informacja zwrotna]
-  E --> F[Korekta]
-  F --> A
-```
-
-Opis alternatywny: diagram przedstawia relacje lub sekwencje działań wymienione w węzłach. Nie nadaje kompetencji kanonicznych ani uprawnień medycznych czy prawnych.
-
-### Diagram 4. Kontrola źródła
-
-```mermaid
-flowchart TD
-  A[Twierdzenie na lekcji] --> B[Ustal autora]
-  B --> C[Sprawdź dokument]
-  C --> D[Odczytaj kontekst]
-  D --> E[Oznacz rangę]
-  E --> F[Podaj odnośnik]
-  F --> G[Wyjaśnij niepewność]
-```
-
-Opis alternatywny: diagram przedstawia relacje lub sekwencje działań wymienione w węzłach. Nie nadaje kompetencji kanonicznych ani uprawnień medycznych czy prawnych.
-
-### Diagram 5. Ochrona osoby
-
-```mermaid
-flowchart TD
-  A[Kontakt z uczestnikiem] --> B[Granice i zasady]
-  B --> C[Poufność i minimalizacja danych]
-  C --> D{Zagrożenie bezpieczeństwa?}
-  D -->|Tak| E[Właściwe zgłoszenie]
-  D -->|Nie| F[Kontynuacja edukacji]
-```
-
-Opis alternatywny: diagram przedstawia relacje lub sekwencje działań wymienione w węzłach. Nie nadaje kompetencji kanonicznych ani uprawnień medycznych czy prawnych.
-
-### Diagram 6. Kontrola multimediów
-
-```mermaid
-flowchart TD
-  A[Materiały AI i media] --> B[Autentyczność źródła]
-  B --> C[Poprawność merytoryczna]
-  C --> D[Licencja i dostępność]
-  D --> E[Weryfikacja redaktora]
-  E --> F[Publikacja i rejestr zmian]
-```
-
-Opis alternatywny: diagram przedstawia relacje lub sekwencje działań wymienione w węzłach. Nie nadaje kompetencji kanonicznych ani uprawnień medycznych czy prawnych.
-
-## Przebieg 3. Scenariusze sytuacyjne i ćwiczenia
-
-### Studium 1. Nauczyciel podaje fałszywy cytat
-
-**Sytuacja.** Uczestnik wskazuje źródło pierwotne, które nie potwierdza cytatu. Właściwe działanie obejmuje weryfikację, publiczną erratę materiału i wyjaśnienie różnicy, bez uciszania pytającego.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
-
-### Studium 2. Ktoś domaga się potwierdzenia urzędu
-
-**Sytuacja.** Absolwent kursu oczekuje poświadczenia kanonicznego statusu katechisty. Prowadzący wyjaśnia rozróżnienie między ukończeniem szkolenia a wymaganym aktem właściwej władzy kościelnej.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
-
-### Studium 3. Osoba ujawnia przemoc
-
-**Sytuacja.** W czasie zajęć pada informacja o przemocy wobec dziecka. Prowadzący korzysta z procedury ochronnej, nie obiecuje bezwzględnej tajemnicy i nie prowadzi prywatnego dochodzenia.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
-
-### Studium 4. Nagranie z niejasną licencją
-
-**Sytuacja.** Zespół chce włączyć film pobrany z platformy społecznościowej do pakietu Moodle. Rozpoznaje prawa i zamiast kopiować nieuprawnienie, stosuje zgodny z warunkami odnośnik lub wybiera legalny zasób.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
-
-### Studium 5. Katecheta nie zna odpowiedzi
-
-**Sytuacja.** Pytanie dotyczy ważności sakramentu w niestandardowej sytuacji. Prowadzący nie tworzy własnej wykładni, lecz wskazuje właściwego duszpasterza i źródła.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
-
-### Studium 6. Osoba po doświadczeniu traumy
-
-**Sytuacja.** Uczestnik nie chce opowiadać o rodzinie. Zajęcia oferują fikcyjny przypadek i neutralną analizę, bez wymogu osobistego ujawnienia.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
-
-### Studium 7. Publiczna krytyka ucznia
-
-**Sytuacja.** Nauczyciel komentuje moralność ucznia na forum grupy. Analiza dotyczy naprawy szkody, zmiany sposobu oceniania i przywrócenia bezpiecznych zasad.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
-
-### Studium 8. Nieczytelny diagram
-
-**Sytuacja.** W kursie występuje Mermaid bez alternatywnego opisu. Redaktor wprowadza tekstowy odpowiednik, testuje odczyt i poprawia strukturę.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
-
-### Studium 9. Presja na szybkie wyniki
-
-**Sytuacja.** Organizator wymaga wzrostu liczby osób deklarujących wiarę. Katecheta proponuje mierniki oparte na jakości edukacji, ochronie uczestników i rzetelności.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
-
-### Studium 10. Rozbieżność między tradycjami
-
-**Sytuacja.** Prowadzący opisuje inną wspólnotę na podstawie stereotypu. Zespół wraca do jej autentycznych źródeł i dokonuje korekty.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
-
-### Studium 11. Świadectwo o uzdrowieniu
-
-**Sytuacja.** Osoba uznaje poprawę zdrowia za cud i prosi o gwarancję leczenia modlitwą. Katecheta może omówić religijny sens świadectwa, ale nie obiecuje skuteczności klinicznej ani nie odwodzi od opieki medycznej.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
-
-### Studium 12. Spór o autorski kodeks
-
-**Sytuacja.** Prowadzący stosuje symbolikę własnej wspólnoty, lecz nie oznacza jej statusu. Audyt przywraca jawne wskazanie autora i oddzielenie od Magisterium.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
-
-### Studium 13. Wykluczenie osoby starszej
-
-**Sytuacja.** Uczestnik potrzebuje większego tekstu i więcej czasu. Katecheta dostosowuje materiały i zachowuje równoważne wymagania merytoryczne.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
-
-### Studium 14. Nadużycie władzy organizacyjnej
-
-**Sytuacja.** Katecheta zostaje poproszony o przekazywanie prywatnych wyznań uczestników osobom trzecim. Odmawia zbędnego udostępniania i wskazuje bezpieczną procedurę.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
-
-### Studium 15. Brak korekty po hospitacji
-
-**Sytuacja.** Informacja zwrotna wskazuje liczne pytania pozorne, ale prowadzący ich nie poprawia. W programie doskonalenia ustala konkretny miernik zmiany na następne zajęcia.
-
-**Zadanie analityczne:** wyznacz granicę roli nauczyciela, wskaż właściwy typ źródła i opracuj bezpieczną odpowiedź. Uzasadnienie ma obejmować także to, czego nie wolno wnioskować z opisanych faktów. **Pytania kontrolne:** kto może podjąć decyzję, jakie dane są potrzebne, czy osoba może odmówić, co zapisujemy w dokumentacji i jak ocenić rezultat? **Kryteria:** zgodność ze źródłami, jakość komunikacji, ochrona i proporcjonalność.
+## Warsztaty zbiorcze
 
 ### Warsztaty kompetencyjne
 
@@ -654,30 +722,9 @@ Opis alternatywny: diagram przedstawia relacje lub sekwencje działań wymienion
 24. Moodle. Dokumentacja nauczania i oceniania. https://docs.moodle.org/
 25. Autor Kodeksu Kościoła Domowego. Autorski Kodeks Kościoła Domowego i Królestwa Niebieskiego. https://github.com/bartoszruta26-droid/Objawienie/tree/main/codex/md
 
-### Multimedia — źródła i katalogi
+### Status multimediów
 
-Pierwsze dwa odsyłacze wskazują konkretne znalezione nagrania; pozostałe są dokumentami, stronami instytucjonalnymi, kanałami lub katalogami. Ich wymienienie nie oznacza potwierdzenia pełnej treści filmu ani licencji do powielania.
-
-1. [Wykład o katechezie i ewangelizacji](https://www.youtube.com/watch?v=dFjoqCXcjds) — Konkretne nagranie odnalezione; należy je przejrzeć.
-2. [Understanding Catechesis — Part 1](https://www.youtube.com/watch?v=bIfPRBgJfY0) — Konkretne nagranie odnalezione; należy je przejrzeć.
-3. [Vatican News na YouTube](https://www.youtube.com/@VaticanNews) — Kanał, nie osobny film.
-4. [Polski tekst Antiquum ministerium](https://www.vatican.va/content/francesco/pl/motu_proprio/documents/papa-francesco-motu-proprio-20210510_antiquum-ministerium.html) — Dokument.
-5. [Watykan](https://www.vatican.va/) — Dokumenty.
-6. [Vatican News](https://www.vaticannews.va/pl.html) — Wiadomości i nagrania.
-7. [Episkopat Polski](https://episkopat.pl/) — Informacje.
-8. [USCCB catechesis](https://www.usccb.org/beliefs-and-teachings/how-we-teach/catechesis) — Zasoby angielskie.
-9. [CBCEW](https://www.cbcew.org.uk/) — Zasoby angielskie.
-10. [Vimeo](https://vimeo.com/search) — Katalog wideo.
-11. [Dailymotion](https://www.dailymotion.com/) — Katalog wideo.
-12. [Rutube](https://rutube.ru/) — Katalog wideo.
-13. [Bilibili](https://www.bilibili.com/) — Katalog wideo.
-14. [VKontakte](https://vk.com/) — Serwis społecznościowy.
-15. [Instagram Vatican News](https://www.instagram.com/vaticannews/) — Wpisy.
-16. [Facebook Vatican News](https://www.facebook.com/vaticannews/) — Wpisy.
-17. [Pinterest katecheza](https://www.pinterest.com/search/pins/?q=catechesis) — Katalog graficzny.
-18. [Wikimedia Commons](https://commons.wikimedia.org/) — Grafika na licencjach.
-19. [Internet Archive](https://archive.org/) — Digitalizaty.
-20. [Moodle Docs](https://docs.moodle.org/) — Techniczne wsparcie platformy.
+Usunięto katalogi, strony główne i niepotwierdzone nagrania z zestawu dydaktycznego. Konkretne materiały umieszczono przy zagadnieniach. Kwerenda pozostaje niepełna.
 
 ### Audyt wstępny
 
