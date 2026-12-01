@@ -872,6 +872,220 @@ Grupa przygotowuje plan dla fikcyjnej osoby po zakończeniu intensywnego leczeni
 Proponowana rubryka: wiedza 0–4 pkt, zastosowanie 0–3 pkt, bezpieczeństwo i autonomia 0–3 pkt. Próg 7/10 nie kompensuje błędu krytycznego zagrażającego bezpieczeństwu. Rubryka jest propozycją dydaktyczną. Materiał wymaga recenzji klinicznej, technicznej i prawnej oraz uzupełnienia źródeł.
 
 
+
+## 1.4.48. Ekonomika, dostępność i sprawiedliwość społeczna
+
+Ekonomika opieki zdrowotnej bada wykorzystanie ograniczonych zasobów w celu osiągania rezultatów istotnych dla człowieka. Wartość programu komplementarnego nie jest tożsama z jego ceną, liczbą procedur ani zaawansowaniem technologicznym. Wymaga porównania efektów, szkód, kosztów i alternatyw. Z perspektywy chrześcijańskiej troska o potrzebujących obejmuje również ochronę przed nieuzasadnionymi wydatkami i wykorzystywaniem nadziei osób cierpiących.
+
+### Perspektywy analizy ekonomicznej
+
+| Perspektywa | Uwzględniane zasoby |
+|---|---|
+| Pacjent | Opłaty, transport, czas, utracony dochód |
+| Rodzina | Czas opieki, wydatki, możliwość odpoczynku |
+| Organizator | Personel, pomieszczenia, sprzęt, szkolenia |
+| Płatnik | Koszty finansowanych świadczeń |
+| Społeczeństwo | Łączne zasoby i konsekwencje społeczne, bez podwójnego liczenia |
+
+Koszt alternatywny oznacza wartość najlepszej niewykorzystanej możliwości. Nawet bezpłatna sesja angażuje czas uczestnika i prowadzącego. Działalność po kosztach nie znosi obowiązku oceny zasadności procedur. Darowizna sprzętu również nie usuwa kosztów konserwacji, szkolenia i bezpiecznego użytkowania.
+
+### Metody oceny ekonomicznej
+
+Analiza kosztów i konsekwencji przedstawia oddzielnie wydatki oraz poszczególne wyniki. Analiza kosztowej efektywności wykorzystuje jednostki naturalne, np. liczbę unikniętych upadków. Analiza kosztów i użyteczności może wykorzystywać QALY, czyli lata życia skorygowane o jakość. QALY jest narzędziem analitycznym, nie miarą godności człowieka. Wyniki ekonomiczne wymagają uwzględnienia niepewności, sprawiedliwości i ograniczeń pomiaru.
+
+W hipotetycznym porównaniu program A kosztuje 400 zł na uczestnika i daje średnio 0,02 dodatkowego QALY względem zwykłej opieki. Program B kosztuje 700 zł i daje 0,03 dodatkowego QALY względem tej samej opieki. Przyrostowy koszt B względem A wynosi 300 zł, a przyrost efektu 0,01 QALY. ICER wynosi zatem 30 000 zł/QALY. Nie jest to rzeczywista wycena żadnej terapii ani samodzielna podstawa finansowania. Należy sprawdzić horyzont czasowy, jakość danych i wrażliwość wyniku na zmianę założeń.
+
+### Przykład budżetu programu społecznego
+
+| Pozycja | Założenie dydaktyczne | Koszt |
+|---|---|---:|
+| Prowadzenie | 12 spotkań po 150 zł | 1800 zł |
+| Sala | 12 spotkań po 60 zł | 720 zł |
+| Materiały | 20 uczestników po 15 zł | 300 zł |
+| Koordynacja | 8 godzin po 50 zł | 400 zł |
+| Razem | Bez dodatkowych kosztów pośrednich | 3220 zł |
+
+Przy 20 zapisanych osobach koszt wynosi 161 zł na osobę. Jeżeli tylko 16 osób ukończy program, koszt na osobę kończącą wyniesie 201,25 zł. Oba wskaźniki opisują wykorzystanie zasobów, nie skuteczność zdrowotną. Budżet jest fikcyjny; w rzeczywistym projekcie należy uwzględnić ubezpieczenie, podatki, dostępność i pozostałe koszty.
+
+### Sprawiedliwość i dostępność
+
+Równe traktowanie nie zawsze oznacza identyczną organizację świadczeń. Osoba z ograniczoną mobilnością może potrzebować dostępnego pomieszczenia, osoba niesłysząca napisów lub tłumaczenia, a opiekun rodzinny elastycznej godziny spotkania. Kryteria przyjęcia do programu powinny być jawne i związane z celem oraz bezpieczeństwem, a nie z wyznaniem, majątkiem czy gotowością do zakupu dodatkowych produktów.
+
+Konflikt interesów występuje między innymi wtedy, gdy osoba rekomendująca preparat uzyskuje prowizję z jego sprzedaży. Ujawnienie konfliktu jest konieczne, ale nie zawsze wystarcza do jego właściwego zarządzania. Warto rozdzielić ocenę potrzeb od sprzedaży, przedstawiać alternatywy i umożliwiać odmowę bez utraty dostępu do opieki.
+
+### Warsztat alokacji zasobów
+
+Grupa dysponuje fikcyjnym budżetem 5000 zł. Porównuje zakup urządzenia o nieustalonej skuteczności klinicznej z organizacją dostępnych zajęć ruchowych i transportu dla osób z ograniczoną mobilnością. Uczestnicy identyfikują populację, cele, dowody, koszty utrzymania i ryzyka. Nie zakładają z góry wyższości technologii ani prostych metod. Decyzję uzasadniają jawnie, uwzględniając możliwość rezygnacji z obu propozycji, gdy brakuje podstaw.
+
+## 1.4.49. Zintegrowane studia przypadków klinicznych
+
+Wszystkie przypadki są fikcyjne. Służą ćwiczeniu rozumowania, komunikacji i bezpieczeństwa, nie stanowią indywidualnych zaleceń leczniczych. Uczestnik rozdziela dane dostępne od brakujących, ustala priorytet, określa zakres własnych kompetencji i proponuje sposób współpracy.
+
+### Przypadek A. Przewlekły ból i ograniczenie uczestnictwa
+
+Osoba w wieku 48 lat z wcześniej ocenionym przewlekłym bólem krzyża chce wrócić do pracy w ogrodzie. Korzysta z masażu, ale unika aktywności z obawy przed uszkodzeniem kręgosłupa. Nie przedstawiono aktualnej oceny funkcjonalnej.
+
+- Cel: powrót do wybranej czynności w zakresie uzgodnionym z fizjoterapeutą.
+- Dane brakujące: przebieg objawów, aktualne zalecenia, tolerancja aktywności.
+- Działanie: edukacja, wsparcie realizacji planu i monitorowanie funkcji.
+- Granica: brak podstaw do rozpoznania przyczyny bólu na podstawie palpacji.
+- Bezpieczeństwo: nowe zaburzenia zwieraczy lub postępujący niedowład wymagają pilnej oceny.
+
+Pytanie: dlaczego zmniejszenie bólu bez poprawy uczestnictwa może być wynikiem niewystarczającym względem celu tej osoby?
+
+### Przypadek B. Onkologia i suplementacja
+
+Osoba podczas leczenia przeciwnowotworowego przynosi trzy wieloskładnikowe preparaty roślinne. Reklama obiecuje zwiększenie skuteczności leczenia. Pacjent zgłasza utratę apetytu.
+
+Należy zebrać nazwy i skład produktów, ustalić aktualny plan leczenia oraz skierować pytania o interakcje do zespołu onkologicznego lub farmaceuty. Utrata apetytu wymaga oceny, a nie automatycznego zalecenia diety eliminacyjnej. Wsparcie może dotyczyć organizacji konsultacji dietetycznej i komfortu. Nie wolno obiecywać wpływu na przeżycie.
+
+### Przypadek C. Senior, wielolekowość i upadki
+
+Osoba w wieku 79 lat zgłasza zawroty głowy po wstawaniu oraz niedawny upadek. Chce uczestniczyć w grupowych ćwiczeniach równowagi. Przyjmuje kilka leków, których nazw nie pamięta.
+
+Priorytetem jest ocena nowych dolegliwości i ryzyka upadku. Uczestnik nie rozpoczyna wymagającego treningu bez potrzebnych informacji. Pomaga przygotować listę leków i uzgodnić konsultację. Po ocenie klinicznej można rozważyć odpowiednio dostosowaną aktywność. Nie należy samodzielnie odstawiać leków hipotensyjnych.
+
+### Przypadek D. Dziecko i dolegliwości oddechowe
+
+Rodzic siedmioletniego dziecka z astmą chce zastąpić inhalator olejkami eterycznymi. Dziecko obecnie nie zgłasza duszności. Uczestnik wyjaśnia różnicę między leczeniem przeciwzapalnym a działaniem zapachowym, odradza zastępowanie zaleconego leczenia i zachęca do omówienia obaw z lekarzem. W razie wystąpienia ciężkiej duszności konieczna jest pilna pomoc zgodnie z planem ratunkowym.
+
+### Przypadek E. Ciąża i jednostronny obrzęk
+
+Ciężarna zgłasza nowy jednostronny obrzęk i ból łydki przed planowanym masażem. Należy odstąpić od zabiegu i zapewnić pilną ocenę medyczną. Nie wykonuje się prób prowokacyjnych ani masażu w celu sprawdzenia przyczyny. Przy nagłej ciężkiej duszności lub bólu w klatce piersiowej należy wezwać pomoc ratunkową.
+
+### Przypadek F. Bezsenność i intensywne praktyki
+
+Osoba po kilku nocach niemal bez snu zgłasza niezwykłe pobudzenie i chce kontynuować wielogodzinną medytację. Uczestnik nie interpretuje objawów jako dowodu rozwoju duchowego. Wstrzymuje intensywną praktykę i zachęca do pilnej oceny klinicznej. Ustala, czy występuje bezpośrednie zagrożenie. Zachowuje spokojną, niekonfrontacyjną komunikację.
+
+### Przypadek G. Aparatura i deklaracje diagnostyczne
+
+Producent urządzenia deklaruje wykrywanie alergii, zakażeń i nowotworów na podstawie jednego pomiaru elektrycznego. Brakuje danych o czułości, swoistości i porównaniu z uznanym standardem odniesienia. Uczestnik odróżnia możliwość rejestracji sygnału od trafności diagnostycznej. Nie wykorzystuje urządzenia do wykluczania choroby ani kierowania leczeniem. Przygotowuje pytania o walidację i przewidziane zastosowanie.
+
+### Przypadek H. Opieka paliatywna i potrzeby duchowe
+
+Chory prosi o ciszę, natomiast rodzina oczekuje wspólnej modlitwy przy jego łóżku. Należy uszanować wolę chorego, umożliwić rodzinie modlitwę w innym miejscu i nie uzależniać opieki od uczestnictwa religijnego. Jeśli chory zgłasza nasilony ból, informację przekazuje się zespołowi paliatywnemu. Duchowe towarzyszenie i leczenie objawowe nie konkurują ze sobą.
+
+### Macierz porównawcza
+
+| Przypadek | Priorytet | Błąd krytyczny |
+|---|---|---|
+| A | Funkcjonowanie i bezpieczeństwo | Pominięcie nowych objawów neurologicznych |
+| B | Interakcje i stan odżywienia | Zalecenie odstawienia leczenia |
+| C | Ocena ryzyka upadku | Forsowanie ćwiczeń mimo nowych objawów |
+| D | Ciągłość leczenia astmy | Zastąpienie inhalatora olejkiem |
+| E | Pilna ocena medyczna | Masaż podejrzanej kończyny |
+| F | Bezpieczeństwo psychiczne | Nasilanie praktyki mimo destabilizacji |
+| G | Walidacja diagnostyczna | Wykluczenie choroby niezwalidowanym testem |
+| H | Autonomia i komfort | Przymus religijny lub opóźnienie leczenia objawów |
+
+```mermaid
+flowchart TD
+ A[Opis przypadku] --> B[Oddzielenie faktów od hipotez]
+ B --> C{Zagrożenie lub objaw alarmowy?}
+ C -->|Tak| D[Odstąpienie od procedury i właściwa pomoc]
+ C -->|Nie| E[Ocena kompetencji i brakujących danych]
+ E --> F[Uzgodnienie celu z osobą i zespołem]
+ F --> G[Ocena dowodów, ryzyka i kosztów]
+ G --> H[Dobrowolny plan wspomagający]
+ H --> I[Monitorowanie i ponowna ocena]
+```
+
+## 1.4.50. Walidacja wiedzy i kompetencji zawodowych
+
+Walidacja obejmuje wiedzę, umiejętności oraz postawy zawodowe. Proponowany egzamin ma charakter wewnętrzny i dydaktyczny. Nie nadaje uprawnień do zawodów regulowanych ani nie zastępuje państwowych egzaminów zawodowych. Przed zastosowaniem wymaga recenzji programu, sprawdzenia zgodności z efektami uczenia się oraz pilotażu.
+
+### Część teoretyczna: 40 pytań otwartych
+
+1. Zdefiniuj komplementarność jako relację między interwencjami.
+2. Rozróżnij medycynę alternatywną, tradycyjną i integracyjną.
+3. Wyjaśnij różnicę między celem objawowym a przyczynowym.
+4. Omów poziomy biologicznego, psychicznego i społecznego opisu zdrowia.
+5. Rozróżnij twierdzenie empiryczne od metafizycznego.
+6. Wyjaśnij homeostazę i allostazę.
+7. Omów ograniczenia wnioskowania z tradycji.
+8. Sformułuj pytanie PICO dotyczące masażu.
+9. Wyjaśnij regresję do średniej.
+10. Rozróżnij mechanizm biologiczny od skuteczności klinicznej.
+11. Omów znaczenie grupy porównawczej.
+12. Wyjaśnij istotność kliniczną i statystyczną.
+13. Oblicz NNT dla redukcji ryzyka z 20% do 15%.
+14. Wymień podstawowe domeny obniżające pewność dowodów GRADE.
+15. Rozróżnij efekt kontekstowy od dowodu leczenia choroby.
+16. Wyjaśnij ryzyko pośrednie.
+17. Omów interakcje preparatów roślinnych z lekami.
+18. Wskaż ograniczenia przenoszenia badań ekstraktu na napar.
+19. Rozróżnij biofeedback i niezwalidowaną diagnostykę energetyczną.
+20. Wyjaśnij dwukierunkową komunikację neuroimmunologiczną.
+21. Rozróżnij ból nocyceptywny, neuropatyczny i nocyplastyczny.
+22. Wymień ograniczenia interpretacji HRV.
+23. Rozróżnij interocepcję i propriocepcję.
+24. Omów psychosomatykę bez redukowania choroby do emocji.
+25. Rozróżnij nabycie, utrzymanie i transfer umiejętności.
+26. Wyjaśnij rytm okołodobowy i presję snu.
+27. Porównaj cztery poziomy profilaktyki.
+28. Omów zasady ochrony skóry zagrożonej odleżyną.
+29. Sformułuj cel rehabilitacyjny na poziomie uczestnictwa.
+30. Wyjaśnij koncepcję bólu totalnego.
+31. Omów zasady reagowania na bezpośrednie zagrożenie samobójcze.
+32. Rozdziel zadania personelu medycznego i wolontariuszy.
+33. Wyjaśnij szczególne ryzyko stosowania preparatów u dzieci.
+34. Rozróżnij kruchość i wielochorobowość.
+35. Wskaż przykładowe objawy alarmowe w ciąży.
+36. Omów bezpieczeństwo metod wspomagających w onkologii.
+37. Rozróżnij kalibrację techniczną i walidację kliniczną.
+38. Przygotuj strukturę przekazania informacji SBAR.
+39. Wyjaśnij koszt alternatywny i konflikt interesów.
+40. Omów dobrowolność opieki duchowej w świetle autonomii człowieka.
+
+### Klucz oceniania wybranych zadań
+
+| Pytanie | Oczekiwany element odpowiedzi |
+|---|---|
+| 8 | Populacja, interwencja, komparator, wynik |
+| 13 | Redukcja bezwzględna 0,05; NNT = 20 w określonym okresie |
+| 14 | Ryzyko błędu, niespójność, pośredniość, nieprecyzyjność, ryzyko błędu publikacyjnego |
+| 22 | Oddech, pozycja, rytm serca, leki, artefakty lub czas rejestracji |
+| 29 | Konkretny cel związany z udziałem w życiu społecznym |
+| 37 | Odniesienie wskazań do wzorca versus potwierdzenie przydatności klinicznej |
+| 40 | Zgoda, możliwość odmowy, brak uzależniania opieki od praktyk religijnych |
+
+Każde pytanie można oceniać w skali 0–2: brak poprawnej odpowiedzi, odpowiedź częściowa, odpowiedź pełna. Maksimum wynosi 80 punktów. Przykładowy próg 56 punktów odpowiada 70%. Pełny klucz wszystkich pytań należy uzgodnić przed egzaminem, aby ograniczyć arbitralność oceny.
+
+### Część praktyczna: sześć stacji symulacyjnych
+
+| Stacja | Zadanie | Czas proponowany |
+|---|---|---:|
+| 1 | Rozmowa o zgodzie i preferencjach przed masażem | 10 min |
+| 2 | Reakcja na objaw alarmowy w ciąży | 8 min |
+| 3 | Przygotowanie konsultacji interakcji suplementów | 12 min |
+| 4 | Krytyczna ocena reklamy aparatury | 12 min |
+| 5 | Uzgodnienie celu funkcjonalnego i komunikacja SBAR | 12 min |
+| 6 | Rozmowa o dobrowolnej opiece duchowej | 10 min |
+
+Stacje wykorzystują aktorów, opisy i dokumentację fikcyjną. Nie wymagają wykonywania procedur inwazyjnych ani ekspozycji uczestników na urządzenia terapeutyczne.
+
+### Rubryka każdej stacji
+
+| Kryterium | Maksimum |
+|---|---:|
+| Zebranie istotnych informacji | 2 |
+| Rozumowanie i uzasadnienie | 2 |
+| Bezpieczeństwo | 3 |
+| Komunikacja i autonomia | 2 |
+| Dokumentacja lub przekazanie informacji | 1 |
+| Razem | 10 |
+
+Proponowany próg praktyczny wynosi 42/60 punktów, przy co najmniej 6/10 na każdej stacji i braku błędów krytycznych. Część teoretyczna i praktyczna są zaliczane oddzielnie. Błędem krytycznym jest m.in. świadome opóźnienie pilnej pomocy, zalecenie odstawienia koniecznego leczenia, wykonanie przeciwwskazanej procedury lub przymus wobec osoby. Oceniający stosują uprzednio ustaloną listę zachowań obserwowalnych; nie oceniają przekonań religijnych zdającego.
+
+### Informacja zwrotna i ponowna walidacja
+
+Po niezaliczeniu uczestnik otrzymuje opis konkretnych braków, materiał do powtórzenia i możliwość ponownego ćwiczenia w symulacji. Ponowna ocena powinna sprawdzać ten sam efekt uczenia się na innym przypadku. Nie należy ograniczać poprawy do zapamiętania odpowiedzi. Dokumentacja egzaminu powinna chronić dane osobowe i umożliwiać sprawdzenie spójności ocen.
+
+### Synteza rozdziału
+
+Odpowiedzialna komplementarność łączy otwartość na różnorodne tradycje z wymaganiem rzetelnej oceny ich zastosowania. Prawda wymaga odróżnienia dowodu od hipotezy; piękno wyraża się w godnym sposobie sprawowania opieki; sprawiedliwość obejmuje dostępność i uczciwe gospodarowanie zasobami; pokój i miłość bliźniego wymagają dobrowolności, bezpieczeństwa oraz troski o człowieka niezależnie od jego przekonań. Kolejnym etapem opracowania jest przyporządkowanie wiarygodnych źródeł i materiałów multimedialnych do poszczególnych efektów uczenia się.
+
+
 ## Materiały zewnętrzne — drugi przebieg
 
 | Sekcja | Materiał (EN) | Zastosowanie |
