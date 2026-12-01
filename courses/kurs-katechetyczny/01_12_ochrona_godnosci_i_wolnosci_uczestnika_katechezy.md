@@ -34,6 +34,11 @@ Konwencja o prawach dziecka, art. 3, 12, 14 i 19, wskazuje na dobro dziecka, jeg
 
 ### 4. Ochrona przed przemocą
 
+![Ochrona: Pierwszeństwo ma bezpieczeństwo osoby.](assets/01_12_4_schemat.svg)
+
+*Interpretacja:* Pierwszeństwo ma bezpieczeństwo osoby.
+
+
 
 #### Reakcja na zgłoszenie
 
@@ -66,6 +71,11 @@ Relacja edukacyjna jest asymetryczna. Prowadzący odpowiada za przejrzystość k
 
 ### 6. Dane osobowe
 
+![Dane: Dane zbiera się w niezbędnym zakresie.](assets/01_12_6_schemat.svg)
+
+*Interpretacja:* Dane zbiera się w niezbędnym zakresie.
+
+
 
 #### Minimalizacja danych
 
@@ -94,6 +104,11 @@ Ocena dotyczy pracy, nie wartości człowieka. Publiczne porównywanie wyników 
 **Ćwiczenie:** Zamień trzy oceny personalne na komentarze do konkretnych zadań.
 
 ### 9. Prawo do skargi
+
+![Skarga: Skarga wymaga niezależnej oceny.](assets/01_12_9_schemat.svg)
+
+*Interpretacja:* Skarga wymaga niezależnej oceny.
+
 
 
 #### Droga zgłoszenia
