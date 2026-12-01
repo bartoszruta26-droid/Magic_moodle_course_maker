@@ -658,3 +658,159 @@ Jak komunikować ryzyko bezwzględne?
 ### Bezpieczeństwo
 
 Nie przedstawiaj homeopatii jako zamiennika szczepień.
+
+## 1.11.25. Zdrowie psychiczne rodziny
+
+### Podstawy
+
+Relacje mogą wspierać odporność psychiczną, lecz także stanowić źródło stresu.
+
+### Interpretacja
+
+Objawy ocenia się przez czas trwania, nasilenie i wpływ na funkcjonowanie.
+
+### Studium przypadku
+
+Osoba przestaje wykonywać codzienne obowiązki; zaproponuj profesjonalną ocenę.
+
+### Warsztat
+
+Opracuj mapę dostępnych form wsparcia.
+
+### Pytanie kontrolne
+
+Kiedy psychoedukacja jest niewystarczająca?
+
+### Bezpieczeństwo
+
+Bezpośrednie zagrożenie samobójcze wymaga pilnej pomocy.
+
+## 1.11.26. Przemoc domowa
+
+### Podstawy
+
+Przemoc może mieć charakter fizyczny, psychiczny, seksualny lub ekonomiczny.
+
+### Interpretacja
+
+Rozmowa o bezpieczeństwie wymaga prywatności i unikania konfrontacji ze sprawcą.
+
+### Studium przypadku
+
+Osoba obawia się powrotu do domu; ustal bezpieczny sposób kontaktu i skierowanie do pomocy.
+
+### Warsztat
+
+Przećwicz rozmowę uwzględniającą autonomię.
+
+### Pytanie kontrolne
+
+Dlaczego wspólna mediacja może być niebezpieczna?
+
+### Bezpieczeństwo
+
+W bezpośrednim zagrożeniu dzwoń pod 112.
+
+## 1.11.27. Uzależnienia
+
+### Podstawy
+
+Zaburzenia używania substancji wymagają podejścia biopsychospołecznego.
+
+### Interpretacja
+
+Rozróżniaj redukcję szkód, leczenie i wsparcie bliskich.
+
+### Studium przypadku
+
+Osoba zależna od alkoholu planuje nagłe odstawienie; skieruj do lekarza ze względu na ryzyko abstynencyjne.
+
+### Warsztat
+
+Zidentyfikuj bariery dostępu do leczenia.
+
+### Pytanie kontrolne
+
+Dlaczego moralizowanie utrudnia współpracę?
+
+### Bezpieczeństwo
+
+Nie prowadź domowej detoksykacji bez nadzoru medycznego.
+
+## 1.11.28. Żałoba
+
+### Podstawy
+
+Żałoba ma zróżnicowany przebieg i nie wymaga automatycznie rozpoznania choroby.
+
+### Interpretacja
+
+Uwzględnij kulturę, przekonania i funkcjonowanie.
+
+### Studium przypadku
+
+Osoba po stracie prosi o rozmowę; zapewnij wsparcie bez narzucania interpretacji.
+
+### Warsztat
+
+Przećwicz aktywne słuchanie.
+
+### Pytanie kontrolne
+
+Jak odróżnić wsparcie od psychoterapii?
+
+### Bezpieczeństwo
+
+Myśli samobójcze wymagają oceny bezpieczeństwa.
+
+## 1.11.29. Zdrowie reprodukcyjne
+
+### Podstawy
+
+Edukacja obejmuje świadome decyzje, profilaktykę i dostęp do świadczeń.
+
+### Interpretacja
+
+Zgoda i poufność są podstawą rozmowy.
+
+### Studium przypadku
+
+Osoba zgłasza silny ból brzucha i możliwość ciąży; potrzebna jest pilna ocena.
+
+### Warsztat
+
+Przygotuj listę pytań do konsultacji.
+
+### Pytanie kontrolne
+
+Dlaczego wywiad nie zastępuje badania?
+
+### Bezpieczeństwo
+
+Nie zalecaj ziół w ciąży bez oceny bezpieczeństwa.
+
+## 1.11.30. Opieka okołoporodowa
+
+### Podstawy
+
+Potrzeby obejmują zdrowie matki, noworodka, karmienie i wsparcie społeczne.
+
+### Interpretacja
+
+Nasilone objawy psychiczne po porodzie wymagają oceny specjalistycznej.
+
+### Studium przypadku
+
+Położnica zgłasza silny ból głowy i zaburzenia widzenia; skieruj pilnie do pomocy.
+
+### Warsztat
+
+Zaplanuj wsparcie domowe po porodzie.
+
+### Pytanie kontrolne
+
+Jakie bariery utrudniają dostęp do położnej?
+
+### Bezpieczeństwo
+
+Obfite krwawienie lub duszność wymagają pilnej pomocy.
