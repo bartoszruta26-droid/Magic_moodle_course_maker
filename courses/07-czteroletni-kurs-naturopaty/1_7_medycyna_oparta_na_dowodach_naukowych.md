@@ -231,4 +231,28 @@ Osoby często zgłaszają się po pomoc w okresie największego nasilenia objaw�
 Samoistna poprawa, nawroty i sezonowość mogą wpływać na wynik obserwacji. W samoograniczających się infekcjach poprawa po zastosowaniu preparatu nie jest wystarczającym dowodem jego działania. Należy odróżniać czas do ustąpienia objawów od ryzyka powikłań oraz rejestrować leczenie równoległe.
 
 
+## 1.7.33. Minimalna istotna różnica kliniczna
+
+Minimalna istotna różnica zależy od narzędzia, populacji i kontekstu. Średnia różnica między grupami nie jest tym samym co odsetek osób osiągających istotną poprawę. W hipotetycznym badaniu różnica 1 punktu na skali 0–100 może być statystycznie istotna, lecz mieć niewielkie znaczenie praktyczne. Interpretacja powinna obejmować przedział ufności oraz szkody.
+
+## 1.7.34. Miary czasu do zdarzenia
+
+Krzywe Kaplana–Meiera szacują prawdopodobieństwo pozostawania bez zdarzenia przy uwzględnieniu obserwacji cenzorowanych. Iloraz hazardów nie jest bezpośrednio ilorazem ryzyka w określonym terminie. Interpretacja modelu proporcjonalnych hazardów wymaga oceny jego założeń. W komunikacji z pacjentem warto podawać również ryzyko bezwzględne w określonym czasie.
+
+## 1.7.35. Brakujące dane
+
+Brak wyniku może zależeć od działań niepożądanych, pogorszenia stanu lub barier organizacyjnych. Analiza wyłącznie kompletnych przypadków może prowadzić do błędu. Wielokrotna imputacja wymaga odpowiednich założeń; nie odtwarza z pewnością rzeczywistych wartości. Analizy wrażliwości pozwalają ocenić wpływ alternatywnych założeń.
+
+| Problem | Pytanie kontrolne |
+|---|---|
+| Rezygnacja | Czy przyczyny różnią się między grupami? |
+| Brak pomiaru | Czy brak zależy od stanu zdrowia? |
+| Imputacja | Jakie założenia przyjęto? |
+| Wrażliwość | Czy wniosek zmienia się przy innych założeniach? |
+
+## 1.7.36. Badania klastrowe
+
+W badaniach klastrowych randomizuje się grupy, np. placówki lub klasy. Wyniki uczestników tego samego klastra mogą być skorelowane. Ignorowanie tej zależności może zaniżać błędy standardowe. Przy równych klastrach przybliżony efekt planu wynosi 1 + (m − 1) × ICC. Dla 20 osób i ICC 0,05 wynosi 1,95. Projekt wymaga odpowiedniego uwzględnienia liczby klastrów i ich zróżnicowania.
+
+
 **Status:** rozpoczęto opracowanie; materiał wymaga rozbudowy i recenzji.
