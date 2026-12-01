@@ -304,11 +304,17 @@ Po zgłoszeniu nieprawidłowości należy monitorować, czy osoba nie doświadcz
 
 ### 25. Plan naprawczy po incydencie
 
+**Warsztat specjalistyczny:** Plan naprawczy po incydencie powinien rozdzielać natychmiastowe zabezpieczenie, ustalenie faktów i zmianę organizacyjną. Każde działanie otrzymuje odpowiedzialnego i termin kontroli. Nie uzależnia się ochrony od zakończenia całego postępowania wyjaśniającego.
+
+
 Plan obejmuje zabezpieczenie uczestników, ustalenie zakresu odpowiedzialności, korektę procedur i kontrolę skuteczności. Nie ogranicza się do przeprosin ani szkolenia bez oceny rezultatów. Każde działanie ma właściciela, termin i miernik wykonania. Dane w raporcie zbiorczym ogranicza się do niezbędnego zakresu.
 
 
 
 ### 26. Rozdzielenie funkcji ochronnych i dydaktycznych
+
+**Warsztat specjalistyczny:** Rozdzielenie funkcji ogranicza konflikt interesów. Osoba przyjmująca zgłoszenie powinna znać drogę przekazania sprawy niezależnemu podmiotowi. W małej organizacji może być potrzebny kontakt zewnętrzny. Procedura wewnętrzna nie zastępuje obowiązków ustawowych.
+
 
 Osoba oceniająca pracę uczestnika nie powinna samodzielnie rozstrzygać skargi dotyczącej własnego zachowania. Organizator określa niezależną ścieżkę rozpatrywania oraz zastępstwo na wypadek konfliktu interesów. W małej wspólnocie może to wymagać zewnętrznego kontaktu do właściwej instytucji.
 
@@ -320,19 +326,31 @@ Osoba oceniająca pracę uczestnika nie powinna samodzielnie rozstrzygać skargi
 
 ### 27. Dokumentowanie zdarzeń
 
+**Warsztat specjalistyczny:** Notatka ze zdarzenia powinna zawierać datę, obserwowane fakty, istotne wypowiedzi i podjęte działania. Hipotezy należy oznaczać jako hipotezy. Dostęp do dokumentacji ogranicza się zgodnie z uprawnieniami, a kopie robocze nie powinny pozostawać na prywatnych urządzeniach bez zabezpieczeń.
+
+
 Notatka powinna rozróżniać zaobserwowane fakty, wypowiedzi osoby i działania podjęte przez prowadzącego. Nie należy wpisywać niepotwierdzonych diagnoz ani przypisywać intencji. Dostęp do dokumentacji ogranicza się do osób uprawnionych. Wymogi przechowywania wynikają z właściwych przepisów i procedur.
 
 ### 28. Uczestnik w kryzysie psychicznym
 
+**Warsztat specjalistyczny:** W kryzysie psychicznym katecheta zapewnia spokojny kontakt i pomaga uzyskać profesjonalne wsparcie. Nie przypisuje objawom automatycznie przyczyn duchowych. Przy bezpośrednim zagrożeniu życia należy wezwać pomoc ratunkową. Dalsza formacja może być dostosowana do potrzeb osoby bez wymuszania ujawnienia diagnozy.
+
+
 Prowadzący może wysłuchać uczestnika i pomóc mu uzyskać profesjonalne wsparcie. Nie zastępuje psychologa, lekarza ani interwencji kryzysowej. Nie interpretuje objawów automatycznie jako skutku winy moralnej lub działania duchowego. W bezpośrednim zagrożeniu życia należy uruchomić pomoc ratunkową.
 
 ### 29. Zasady bezpiecznej pracy grupowej
+
+**Warsztat specjalistyczny:** Praca grupowa wymaga możliwości odmowy ujawniania osobistych doświadczeń. Fikcyjny przypadek pozwala osiągnąć ten sam cel analityczny. Moderator zatrzymuje wyśmiewanie i nie wykorzystuje publicznego zawstydzania jako narzędzia dyscypliny.
+
 
 Praca w parach i grupach wymaga jasnych reguł. Uczestnik może odmówić ujawnienia osobistej historii i wybrać analizę fikcyjnego przypadku. Prowadzący unika ćwiczeń polegających na publicznym ujawnianiu doświadczeń przemocy. W razie nieoczekiwanego ujawnienia krzywdy przechodzi od dydaktyki do odpowiedniej procedury ochronnej.
 
 **Przypadek:** Zadanie wymaga opisu rodzinnego konfliktu. Uczestnik odmawia. Katecheta udostępnia fikcyjny scenariusz i stosuje identyczne kryteria oceny.
 
 ### 30. Ochrona w środowisku Moodle
+
+**Warsztat specjalistyczny:** Test Moodle powinien obejmować osobne konta uczestnika i prowadzącego, widoczność ocen, uprawnienia forum i dostęp do plików. Należy używać danych fikcyjnych. Wynik dokumentuje się wraz z wersją systemu i konfiguracją; sam przegląd kodu Markdown nie potwierdza poprawności wdrożenia.
+
 
 | Funkcja | Ryzyko | Zabezpieczenie |
 |---|---|---|
