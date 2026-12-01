@@ -192,6 +192,39 @@ Lekcjonarz porządkuje czytania według celebracji i okresów liturgicznych, a n
 
 **Przypadek:** Uczestnik zna jedynie fragment niedzielnego czytania. Odszukuje rozdział, identyfikuje początek i koniec jednostki literackiej oraz wyjaśnia, co wnosi kontekst do interpretacji liturgicznej.
 
+### 20. Przymierze jako kategoria biblijna
+
+Przymierza z Noem, Abrahamem i Izraelem mają odrębne konteksty narracyjne i teologiczne. W chrześcijańskiej lekturze Nowe Przymierze wiąże się z osobą i dziełem Chrystusa, szczególnie z przekazem ustanowienia Eucharystii w Łk 22,20 i 1 Kor 11,25. Nie należy redukować wszystkich przymierzy do identycznej umowy prawnej.
+
+### 21. Psalmy w modlitwie Kościoła
+
+Psałterz obejmuje hymny, lamentacje, dziękczynienia i teksty mądrościowe. Lament pozwala wyrazić cierpienie bez założenia, że wiara wymaga stałego pozytywnego nastroju. W Liturgii godzin psalmy odczytuje się w kontekście modlitwy Kościoła. Analiza powinna uwzględniać poetykę hebrajską, zwłaszcza paralelizm.
+
+| Obszar | Znaczenie | Kryterium |
+|---|---|---|
+| Egzegeza | Sens tekstu | Kontekst i gatunek |
+| Recepcja | Odczytanie w tradycji | Dokumentacja źródeł |
+| Medytacja | Osobista refleksja | Dobrowolność |
+
+### 22. Prorocy i kontekst historyczny
+
+Proroctwo biblijne nie sprowadza się do przewidywania przyszłości. Prorocy interpretują sytuację wspólnoty w świetle przymierza, krytykują niesprawiedliwość i głoszą nadzieję. Przy lekturze Izajasza, Jeremiasza czy Amosa należy uwzględnić kontekst polityczny i społeczny, a następnie odróżnić pierwotne znaczenie od późniejszej recepcji chrześcijańskiej.
+
+### 23. Przypowieść jako forma nauczania
+
+Przypowieść wykorzystuje narrację do zakwestionowania utrwalonych założeń słuchacza. Nie każdy element opowieści musi mieć osobny odpowiednik alegoryczny. W Łk 10,25–37 pytanie o bliźniego prowadzi do zmiany perspektywy: istotne jest okazanie miłosierdzia. W ćwiczeniu uczestnik identyfikuje pytanie otwierające, zwrot narracyjny i wezwanie końcowe.
+
+
+### 24. Apokaliptyka i symbol
+
+Literatura apokaliptyczna wykorzystuje obrazy, liczby i wizje do przedstawienia konfliktu, sądu i nadziei. Apokalipsę Jana należy czytać z uwzględnieniem sytuacji adresatów i tradycji obrazowania Starego Testamentu. Nie jest uzasadnione automatyczne przypisywanie każdemu symbolowi współczesnej osoby lub daty. Hipotezę interpretacyjną należy odróżnić od treści tekstu.
+
+### 25. Praktyka lectio divina
+
+Tradycyjny model lectio divina obejmuje czytanie, medytację, modlitwę i kontemplację. W zajęciach poznawczych można najpierw ustalić sens tekstu i jego kontekst, a następnie zaproponować dobrowolną refleksję duchową. Osobiste skojarzenie uczestnika nie zastępuje egzegezy. Prowadzący nie wymaga ujawnienia prywatnej treści modlitwy.
+
+
+
 ## 3. Przebieg dydaktyczny
 
 ### Warsztaty i pytania kontrolne
@@ -260,7 +293,7 @@ Lekcjonarz porządkuje czytania według celebracji i okresów liturgicznych, a n
 
 ### Stan jakości
 
-- 19 zagadnień, 12 pytań, 3 diagramy i 5 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
+- 25 zagadnień, 12 pytań, 3 diagramy i 6 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
 - Bibliografia wstępna; adresy i wydania wymagają weryfikacji.
 - Dodano trzy krótkie przypadki i konkretny materiał wideo; pełna recenzja nagrań i test Moodle pozostają otwarte.
 - Nie osiągnięto docelowej objętości 50 000 znaków; materiał pozostaje w opracowaniu.
