@@ -800,6 +800,306 @@ Wolontariusze i opiekunowie mogą wspierać codzienne funkcjonowanie, lecz nie z
 
 **Warsztat:** opracuj kartę przejścia do opieki domowej dla fikcyjnej osoby po hospitalizacji. Uwzględnij potrzeby rodziny, dostępność sprzętu, kontakt z zespołem oraz sprawdzenie zrozumienia zaleceń.
 
+
+## 1.3.41. Filozofia medycyny zachowawczej
+
+Medycyna zachowawcza obejmuje postępowanie niewymagające operacyjnego usunięcia lub rekonstrukcji struktur. Jej zasadniczym celem jest kontrolowanie mechanizmów choroby, zachowanie funkcji narządów, ograniczenie powikłań oraz poprawa jakości życia. Nie jest synonimem biernego oczekiwania ani medycyny naturalnej: może obejmować intensywne leczenie farmakologiczne, monitorowanie i specjalistyczne procedury.
+
+### Proporcjonalność i czas
+
+Wybór strategii zależy od naturalnego przebiegu choroby, odwracalności zaburzeń oraz ryzyka opóźnienia interwencji. Obserwacja jest uzasadniona jedynie wtedy, gdy istnieje plan kontroli i kryteria zmiany postępowania. Przykładowo stabilna choroba przewlekła może wymagać regularnej oceny funkcjonowania i parametrów laboratoryjnych, natomiast gwałtowne pogorszenie wymaga ponownej kwalifikacji.
+
+| Strategia | Cel | Warunek |
+|---|---|---|
+| Obserwacja aktywna | Unikanie zbędnej interwencji | Określony termin kontroli |
+| Farmakoterapia | Modyfikacja procesu chorobowego | Właściwe wskazanie i nadzór |
+| Leczenie żywieniowe | Zaspokojenie potrzeb metabolicznych | Ocena stanu odżywienia |
+| Rehabilitacja | Utrzymanie lub odzyskanie funkcji | Indywidualna kwalifikacja |
+| Eskalacja leczenia | Ograniczenie postępu choroby | Ponowna ocena kliniczna |
+
+### Monitorowanie efektu
+
+Należy rozróżniać wynik pośredni, taki jak zmiana biomarkera, od wyniku istotnego dla pacjenta, np. zmniejszenia liczby hospitalizacji. Zmiana laboratoryjna może być ważna, ale nie każda jest wiarygodnym zastępczym punktem końcowym. W chorobie przewlekłej ważne jest również obciążenie związane z realizacją zaleceń.
+
+**Warsztat:** przygotuj plan wsparcia osoby ze stabilną chorobą przewlekłą. Określ trzy cele funkcjonalne, sposób dokumentowania tolerancji działań i kryteria przekazania informacji lekarzowi. Nie modyfikuj farmakoterapii w ramach zadania.
+
+## 1.3.42. Filozofia medycyny zabiegowej i chirurgii
+
+Chirurgia wykorzystuje bezpośrednią ingerencję w struktury organizmu w celu leczenia, diagnostyki lub odtworzenia funkcji. Jej filozofia wymaga zestawienia spodziewanej korzyści z urazem operacyjnym, ryzykiem znieczulenia i konsekwencjami rekonwalescencji. Techniczna możliwość wykonania operacji nie jest jeszcze wskazaniem do jej przeprowadzenia.
+
+### Okres okołooperacyjny
+
+| Etap | Główne zadanie |
+|---|---|
+| Kwalifikacja | Ocena wskazań, ryzyka i alternatyw |
+| Prehabilitacja | Przygotowanie funkcjonalne i żywieniowe według zaleceń |
+| Operacja | Bezpieczne wykonanie procedury |
+| Wczesna opieka | Monitorowanie powikłań i kontrola objawów |
+| Rekonwalescencja | Stopniowy powrót do funkcjonowania |
+
+Prehabilitacja nie powinna opóźniać pilnej operacji. Jej zakres ustala się z zespołem, uwzględniając stan chorego i czas dostępny przed zabiegiem. Po operacji rodzaj obciążenia, możliwość masażu oraz stosowanie metod fizykalnych zależą od procedury, gojenia i zaleceń klinicznych.
+
+### Bezpieczeństwo i zgoda
+
+Zgoda na zabieg wymaga informacji o jego celu, alternatywach i istotnym ryzyku. Lista kontrolna bezpieczeństwa chirurgicznego wspiera komunikację zespołu, identyfikację pacjenta i zgodność planowanej procedury. Nie zastępuje indywidualnej oceny.
+
+**Przypadek:** osoba po operacji zgłasza narastający jednostronny obrzęk kończyny i nową duszność. Należy przerwać planowany masaż i uruchomić pilną pomoc medyczną. Nie wolno próbować usuwać obrzęku manualnie przed oceną jego przyczyny.
+
+## 1.3.43. Filozofia medycyny ratunkowej
+
+Medycyna ratunkowa opiera się na priorytecie zagrożeń życia i funkcji narządów. W warunkach ograniczonego czasu decyzje podejmuje się przy niepełnych danych. Celem pierwszych działań jest rozpoznanie zagrożenia, wezwanie pomocy i ograniczenie szkody, a nie ustalenie kompletnego rozpoznania etiologicznego.
+
+### Priorytety postępowania
+
+Ocena ABCDE porządkuje działania profesjonalnego zespołu według drożności dróg oddechowych, oddychania, krążenia, stanu neurologicznego i ekspozycji. Uczestnik kursu powinien rozumieć tę logikę, ale wykonywać czynności wyłącznie w zakresie swojego przygotowania. W przypadku osoby nieprzytomnej, która nie oddycha prawidłowo, należy wezwać pomoc i rozpocząć resuscytację zgodnie z aktualnym szkoleniem pierwszej pomocy oraz wskazówkami dyspozytora, wykorzystując AED, jeśli jest dostępny.
+
+| Sytuacja | Priorytet |
+|---|---|
+| Nagłe zaburzenia świadomości | Ocena bezpieczeństwa i wezwanie pomocy |
+| Objawy udaru | Natychmiastowa pomoc ratunkowa |
+| Silna duszność | Pilna ocena i pomoc ratunkowa |
+| Ciężka reakcja alergiczna | Natychmiastowe uruchomienie pomocy |
+| Masywne krwawienie | Pierwsza pomoc zgodna z przeszkoleniem |
+
+W Polsce numery alarmowe 112 i 999 umożliwiają wezwanie pomocy. Należy przekazać lokalizację, charakter zdarzenia, liczbę poszkodowanych i wykonywane czynności.
+
+```mermaid
+flowchart TD
+ A[Nagłe pogorszenie] --> B[Przerwij zabieg i oceń bezpieczeństwo]
+ B --> C[Wezwij odpowiednią pomoc]
+ C --> D[Pierwsza pomoc w granicach przeszkolenia]
+ D --> E[Przekazanie informacji zespołowi]
+ E --> F[Dokumentacja i analiza zdarzenia]
+```
+
+**Symulacja:** przećwicz wezwanie pomocy w gabinecie. Ocenie podlegają szybkość rozpoznania zagrożenia, poprawność informacji i unikanie działań opóźniających ratunek.
+
+## 1.3.44. Filozofia pielęgniarstwa i opieki medycznej
+
+Pielęgniarstwo łączy wiedzę kliniczną z systematyczną oceną potrzeb człowieka, planowaniem opieki i wspieraniem samodzielności. Opieka medyczna nie ogranicza się do wykonywania poleceń: wymaga obserwacji, komunikacji i odpowiedzialności właściwej dla danego zawodu.
+
+### Proces opieki
+
+| Etap | Przykład |
+|---|---|
+| Ocena potrzeb | Mobilność, odżywienie, higiena, sen |
+| Ustalenie celów | Bezpieczny transfer i komfort |
+| Planowanie | Dobór pomocy oraz harmonogramu |
+| Realizacja | Czynności zgodne z kwalifikacjami |
+| Ewaluacja | Ocena skuteczności i nowych potrzeb |
+
+Opieka nad osobą zależną powinna chronić prywatność, wspierać zachowane możliwości i przeciwdziałać zbędnemu wyręczaniu. Ryzyko uszkodzenia skóry zależy między innymi od ucisku, sił ścinających, wilgotności, perfuzji i stanu odżywienia. Profilaktyka wymaga indywidualnego planu, a nie jednej sztywnej częstotliwości zmiany pozycji dla wszystkich pacjentów.
+
+### Opiekun i rodzina
+
+Rodzina może stanowić ważne źródło wsparcia, lecz jej możliwości nie są nieograniczone. Należy ocenić obciążenie opiekuna, dostęp do sprzętu, potrzebę edukacji i opieki wytchnieniowej. Pomoc powinna wzmacniać autonomię obu stron.
+
+**Warsztat:** przygotuj kartę obserwacji potrzeb osoby o ograniczonej mobilności. Uwzględnij higienę, komfort, stan skóry, komunikację i bezpieczeństwo transferu. Wskaż sytuacje wymagające konsultacji pielęgniarskiej lub lekarskiej.
+
+## 1.3.45. Filozofia fizjoterapii i medycyny fizykalnej
+
+Fizjoterapia wykorzystuje ocenę funkcjonalną oraz odpowiednio dobrane interwencje ruchowe, manualne i fizykalne. Jej celem jest poprawa lub utrzymanie funkcjonowania, ograniczenie dolegliwości i wspieranie uczestnictwa. Wybór metody powinien wynikać z potrzeb osoby i dowodów dotyczących konkretnego wskazania.
+
+### Dawkowanie bodźca
+
+| Parametr | Znaczenie |
+|---|---|
+| Intensywność | Wielkość obciążenia lub bodźca |
+| Czas | Długość pojedynczej ekspozycji |
+| Częstotliwość | Liczba sesji w określonym okresie |
+| Objętość | Łączna wielkość pracy |
+| Regeneracja | Możliwość adaptacji i odpoczynku |
+
+W ćwiczeniach ruchowych odpowiedź organizmu zależy od stanu wyjściowego, tolerancji i progresji obciążenia. W metodach fizykalnych parametry nie są wymienne między urządzeniami: częstotliwość, natężenie, geometria aplikacji i charakter energii wpływają na ekspozycję. Wskazania oraz przeciwwskazania należy oceniać dla konkretnej technologii.
+
+### Aktywność i metody bierne
+
+Metody bierne mogą wspierać komfort i ułatwiać udział w aktywności, ale ich zastosowanie nie powinno automatycznie zastępować treningu funkcjonalnego. Należy rozróżniać krótkotrwałą zmianę bólu od poprawy sprawności w dłuższym okresie.
+
+**Przypadek:** osoba z ograniczeniem ruchomości barku chce korzystać wyłącznie z zabiegów biernych. Po odpowiedniej kwalifikacji zespół ustala cele funkcjonalne i wyjaśnia rolę aktywnego udziału. Uczestnik kursu opracowuje kartę obserwacji, nie zastępując badania fizjoterapeutycznego.
+
+## 1.3.46. Filozofia psychiatrii i psychoterapii
+
+Psychiatria zajmuje się rozpoznawaniem i leczeniem zaburzeń psychicznych, a psychoterapia wykorzystuje ustrukturyzowane oddziaływania psychologiczne. Zdrowie psychiczne zależy od współdziałania procesów biologicznych, doświadczeń, relacji i warunków społecznych. Nie należy redukować wszystkich zaburzeń do jednej przyczyny biochemicznej, duchowej lub rodzinnej.
+
+### Rozróżnienie form pomocy
+
+| Forma | Charakter |
+|---|---|
+| Psychoedukacja | Przekazywanie wiedzy i wspieranie orientacji |
+| Wsparcie emocjonalne | Życzliwa obecność i wysłuchanie |
+| Psychoterapia | Metodyczna praca prowadzona przez odpowiednio przygotowaną osobę |
+| Leczenie psychiatryczne | Specjalistyczna ocena i postępowanie medyczne |
+| Opieka duchowa | Dobrowolne wsparcie egzystencjalne i religijne |
+
+Relacja terapeutyczna wymaga jasnych granic, poufności i unikania zależności wykorzystywanej na niekorzyść pacjenta. Techniki relaksacyjne mogą być pomocne w określonych sytuacjach, ale nie zastępują leczenia ciężkich zaburzeń. U niektórych osób ćwiczenia skupiające uwagę na ciele mogą nasilać dyskomfort; należy respektować możliwość przerwania.
+
+### Kryzys psychiczny
+
+Bezpośrednie zagrożenie samobójcze, ciężkie zaburzenia świadomości lub zachowanie stwarzające bezpośrednie zagrożenie wymagają pilnej profesjonalnej pomocy. W sytuacji bezpośredniego niebezpieczeństwa należy wezwać służby ratunkowe. Nie należy interpretować objawów wyłącznie w kategoriach moralnych ani religijnych.
+
+**Seminarium:** porównaj wsparcie osoby przeżywającej żałobę z postępowaniem w sytuacji ciężkiego kryzysu psychicznego. Wskaż granice rozmowy wspierającej oraz potrzebę skierowania.
+
+## 1.3.47. Filozofia dietetyki i leczenia żywieniowego
+
+Żywienie dostarcza energii, składników budulcowych i substancji uczestniczących w regulacji procesów biologicznych. Dietetyka kliniczna uwzględnia stan odżywienia, choroby, zdolność przyjmowania pokarmu i potrzeby metaboliczne. Nie istnieje jeden model żywienia właściwy dla wszystkich osób i stanów klinicznych.
+
+### Ocena potrzeb
+
+| Obszar | Znaczenie |
+|---|---|
+| Wywiad żywieniowy | Zwyczaje, dostępność, tolerancja |
+| Zmiana masy ciała | Możliwe ryzyko niedożywienia |
+| Funkcjonowanie | Zdolność przygotowania i spożycia posiłku |
+| Choroby i leki | Potrzeba dostosowania zaleceń |
+| Preferencje | Akceptowalność i trwałość planu |
+
+Niedożywienie może występować również u osoby z nadmierną masą ciała. Niezamierzona utrata masy, zaburzenia połykania i długotrwałe ograniczenie przyjmowania pokarmu wymagają oceny specjalistycznej. Żywienie dojelitowe i pozajelitowe należą do specjalistycznego postępowania klinicznego.
+
+### Krytyka uproszczeń
+
+Określenia „detoks”, „oczyszczanie” i „naturalny suplement” nie stanowią rozpoznania ani dowodu skuteczności. Długotrwałe restrykcje mogą prowadzić do niedoborów, a preparaty roślinne mogą wchodzić w interakcje z lekami. Edukacja powinna wspierać realne, bezpieczne zmiany, bez stygmatyzacji.
+
+**Warsztat:** przygotuj wywiad żywieniowy dla osoby starszej mieszkającej samotnie. Uwzględnij trudności zakupowe, stan uzębienia, apetyt, koszty i potrzebę konsultacji dietetycznej.
+
+## 1.3.48. Filozofia medycyny rodzinnej i środowiskowej
+
+Medycyna rodzinna integruje pierwszy kontakt, ciągłość opieki, profilaktykę i koordynację. Perspektywa środowiskowa uwzględnia mieszkanie, pracę, relacje, dostępność transportu i lokalnych usług. Rodzina jest ważnym kontekstem opieki, lecz pacjent zachowuje własne prawa i prywatność.
+
+### Opieka w miejscu życia
+
+Wizyta domowa może ujawnić bariery niewidoczne w gabinecie: niedostępne schody, niewłaściwe oświetlenie, trudności z przygotowaniem posiłku lub brak osoby wspierającej. Ocena środowiska powinna odbywać się za zgodą mieszkańców i bez zbędnego gromadzenia danych.
+
+| Potrzeba | Możliwe wsparcie |
+|---|---|
+| Mobilność | Ocena dostępności i konsultacja rehabilitacyjna |
+| Samoobsługa | Pomoce techniczne i edukacja |
+| Izolacja | Dobrowolny kontakt społeczny |
+| Obciążenie rodziny | Koordynacja pomocy i odpoczynek opiekuna |
+| Ciągłość leczenia | Ułatwienie kontaktu z właściwym zespołem |
+
+### Sieć pomocy
+
+Podmiot leczniczy, organizacja społeczna, wolontariat i wspólnota religijna mogą pełnić różne, uzupełniające funkcje. Konieczne jest rozdzielenie odpowiedzialności klinicznej od pomocy bytowej i duchowej. Pomoc charytatywna powinna być dostępna bez wymuszania uczestnictwa religijnego.
+
+**Projekt:** opracuj mapę potrzeb fikcyjnej rodziny opiekującej się osobą przewlekle chorą. Wskaż zasoby, luki, osoby odpowiedzialne oraz sposób monitorowania obciążenia opiekunów.
+
+## 1.3.49. Zintegrowane przypadki kliniczne
+
+Poniższe przypadki są fikcyjnymi scenariuszami edukacyjnymi. Ich celem jest ćwiczenie współpracy i bezpieczeństwa, a nie samodzielne rozpoznawanie lub leczenie chorób przez osoby bez odpowiednich uprawnień.
+
+### Przypadek A — wielochorobowość i upadki
+
+Osoba starsza przyjmuje kilka leków, zgłasza zawroty głowy i ogranicza wychodzenie z domu po upadku. Priorytetem jest ocena nowych objawów przez właściwy personel, przegląd farmakoterapii oraz ocena funkcjonalna. Pomoc środowiskowa może obejmować poprawę oświetlenia i usunięcie przeszkód.
+
+**Zadania:** wskaż dane potrzebne do konsultacji, cele dotyczące mobilności i sposób dokumentowania kolejnych upadków. Nie zalecaj odstawienia leków.
+
+### Przypadek B — przewlekła choroba i niedożywienie
+
+Osoba po hospitalizacji zgłasza brak apetytu, osłabienie i niezamierzoną utratę masy ciała. Potrzebuje oceny medycznej i żywieniowej. Rodzina może wspierać przygotowywanie posiłków zgodnie z zaleceniami oraz obserwować tolerancję.
+
+**Zadania:** opracuj kartę obserwacji przyjmowania pokarmu, zgłaszanych trudności i potrzeb opiekuna. Wskaż, dlaczego restrykcyjna dieta oczyszczająca byłaby nieodpowiednim domyślnym rozwiązaniem.
+
+### Przypadek C — ból, lęk i izolacja
+
+Osoba z przewlekłym bólem ogranicza kontakty społeczne i obawia się aktywności. Po odpowiedniej ocenie klinicznej można koordynować edukację, rehabilitację, wsparcie psychologiczne i dobrowolne działania społeczne.
+
+**Zadania:** rozdziel cele dotyczące bólu, aktywności, uczestnictwa i dobrostanu. Zaproponuj mierniki, które nie wymagają całkowitego ustąpienia bólu.
+
+### Przypadek D — potrzeby paliatywne i duchowe
+
+Osoba z zaawansowaną chorobą pragnie spędzać czas z rodziną i korzystać z modlitwy. Zespół paliatywny odpowiada za ocenę objawów i postępowanie kliniczne, a wsparcie duchowe jest organizowane zgodnie z życzeniem chorego.
+
+**Zadania:** opracuj plan komunikacji i ochrony prywatności. Uwzględnij prawo do odmowy dodatkowych zabiegów oraz potrzebę odpoczynku opiekunów.
+
+### Przypadek E — nagłe pogorszenie w gabinecie
+
+Podczas zajęć osoba doświadcza nagłego osłabienia jednej strony ciała i zaburzeń mowy. Należy przerwać zajęcia i niezwłocznie wezwać pomoc ratunkową. Dalsze czynności wykonuje się zgodnie z przeszkoleniem i wskazówkami dyspozytora.
+
+**Zadania:** przećwicz przekazanie lokalizacji, czasu zauważenia objawów i aktualnego stanu. Wyjaśnij, dlaczego oczekiwanie na efekt masażu lub relaksacji jest niewłaściwe.
+
+| Przypadek | Główna kompetencja oceniana |
+|---|---|
+| A | Koordynacja i zapobieganie upadkom |
+| B | Rozpoznanie potrzeby oceny żywieniowej |
+| C | Wielowymiarowe cele funkcjonalne |
+| D | Autonomia i opieka duchowa |
+| E | Rozpoznanie stanu nagłego |
+
+## 1.3.50. Walidacja wiedzy i kompetencji zawodowych
+
+Walidacja powinna sprawdzać wiedzę, rozumowanie, komunikację i bezpieczeństwo. Sam test pamięciowy nie potwierdza umiejętności działania w sytuacji klinicznej. Proponowany model ma charakter wewnętrznego zaliczenia kursu, a nie państwowego egzaminu zawodowego.
+
+### Macierz efektów uczenia się
+
+| Efekt | Metoda oceny |
+|---|---|
+| Rozróżnia modele medycyny | Odpowiedź opisowa |
+| Interpretuje podstawowe miary badań | Zadanie obliczeniowe |
+| Rozpoznaje potrzebę pilnej pomocy | Symulacja |
+| Komunikuje ryzyko i niepewność | Rozmowa z pacjentem standaryzowanym |
+| Respektuje granice kompetencji | Analiza przypadku |
+| Planuje współpracę | Projekt interdyscyplinarny |
+
+### Bank pytań kontrolnych
+
+1. Czym różni się konwencjonalność praktyki od jej skuteczności?
+2. Jakie są ograniczenia wyjaśnienia mechanistycznego?
+3. Co odróżnia kolonizację od zakażenia?
+4. Jakie znaczenie ma klirens leku?
+5. Czym różni się trafność pomiaru od powtarzalności?
+6. Jakie są mocne strony modelu biomedycznego?
+7. Jak model biopsychospołeczny uzupełnia ocenę kliniczną?
+8. Jakie elementy obejmuje ICF?
+9. Na czym polega błąd zakotwiczenia?
+10. Jak ustala się priorytety diagnostyki różnicowej?
+11. Jak oblicza się czułość i swoistość?
+12. Dlaczego wartość predykcyjna zależy od częstości choroby?
+13. Czym różni się leczenie przyczynowe od objawowego?
+14. Jakie są poziomy profilaktyki?
+15. Czym jest nadrozpoznawalność?
+16. Jak odróżnić restytucję od kompensacji?
+17. Co oznacza ból totalny?
+18. Jakie pytania rozstrzyga badanie randomizowane?
+19. Czym różni się zaślepienie od ukrycia przydziału?
+20. Jak oblicza się bezwzględną redukcję ryzyka?
+21. Jakie elementy integruje EBM?
+22. Jak formułuje się pytanie PICO?
+23. Czym różni się zalecenie od decyzji refundacyjnej?
+24. Jakie są podstawowe zasady bioetyki?
+25. Jak ograniczać nierówności w dostępie do opieki?
+26. Czym jest zdarzenie niedoszłe?
+27. Jak działa komunikacja SBAR?
+28. Czym różni się kwalifikacja od uprawnienia?
+29. Jak oceniać metodę komplementarną?
+30. Jakie są rodzaje interakcji terapeutycznych?
+31. Jak respektować dobrowolność opieki duchowej?
+32. Jak stosować teach-back?
+33. Czym różni się zapadalność od chorobowości?
+34. Jak oceniać aplikację medyczną?
+35. Dlaczego ciągłość opieki jest ważna?
+36. Jakie są cele prehabilitacji?
+37. Jak rozpoznać potrzebę pilnej pomocy?
+38. Jak oceniać potrzeby opiekuna rodzinnego?
+39. Dlaczego niedożywienie nie zależy wyłącznie od BMI?
+40. Jak zaplanować współpracę interdyscyplinarną?
+
+### Proponowane stacje praktyczne
+
+| Stacja | Zadanie | Punkty |
+|---|---|---:|
+| 1 | Ocena informacji o teście diagnostycznym | 20 |
+| 2 | Komunikacja o korzyściach i ryzyku | 20 |
+| 3 | Rozpoznanie zagrożenia i wezwanie pomocy | 20 |
+| 4 | Plan wsparcia funkcjonalnego | 20 |
+| 5 | Przekazanie informacji zespołowi | 20 |
+
+Proponowany próg zaliczenia wynosi 70/100 punktów oraz zaliczenie wszystkich krytycznych kryteriów bezpieczeństwa. Próg wymaga zatwierdzenia przez organizatora kursu. Niebezpieczne opóźnienie wezwania pomocy, naruszenie zgody lub świadome przekroczenie kompetencji powinno skutkować niezaliczeniem odpowiedniej stacji niezależnie od sumy punktów.
+
+### Informacja zwrotna i poprawa
+
+Po ocenie uczestnik otrzymuje opis mocnych stron, błędów i zadań naprawczych. Ponowna walidacja powinna sprawdzać rzeczywistą poprawę w zmienionym scenariuszu, a nie zapamiętanie odpowiedzi. Dokumentacja zaliczenia nie powinna sugerować uzyskania uprawnień zawodowych, których kurs nie nadaje.
+
 ## Praktyczny algorytm decyzji w pracy naturopaty
 
 ```mermaid
