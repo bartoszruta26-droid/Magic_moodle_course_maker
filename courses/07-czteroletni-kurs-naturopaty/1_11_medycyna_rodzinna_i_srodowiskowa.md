@@ -1996,3 +1996,9 @@ Proponowany próg dydaktyczny to 8/10 punktów na stację bez błędu krytyczneg
 ### Pytanie 12. Jak oceniać kompetencje w OSCE?
 
 **Odpowiedź wzorcowa:** Stosować jednolite instrukcje, obserwowalne kryteria, kalibrację oceniających i wcześniej zdefiniowane błędy krytyczne. Wynik nie zastępuje kwalifikacji ustawowych.
+
+## Grafika edukacyjna
+
+![Model źródła, drogi ekspozycji i osoby narażonej](media/1_11_model_ekspozycji.svg)
+
+Grafika przedstawia trzy miejsca interwencji. Pierwszeństwo ma usunięcie zagrożenia u źródła, gdy jest to wykonalne i bezpieczne. Ochrona indywidualna nie zastępuje kontroli środowiska.
