@@ -78,3 +78,40 @@ Teksty o chrzcie, Eucharystii, pojednaniu, namaszczeniu, święceniach i małże
 
 **Ćwiczenie:** Zbuduj mapę tekstów biblijnych i dokumentów dla siedmiu sakramentów.
 
+## 2. Przebieg analityczny
+
+| Zagadnienie | Zadanie praktyczne | Kryterium |
+|---|---|---|
+| Objawienie i Pismo | Odróżnij objawienie, tekst natchniony, przekład i komentarz. | Poprawność źródłowa i uzasadnienie |
+| Kanon katolicki | Porównaj spisy treści katolickiego i protestanckiego wydania Biblii. | Poprawność źródłowa i uzasadnienie |
+| Pięcioksiąg | Porównaj narrację Wj 12 z normami dotyczącymi święta. | Poprawność źródłowa i uzasadnienie |
+| Księgi historyczne | Zidentyfikuj narratora, ocenę wydarzenia i przesłanie w wybranym fragmencie. | Poprawność źródłowa i uzasadnienie |
+| Literatura mądrościowa | Porównaj lament z sentencją mądrościową. | Poprawność źródłowa i uzasadnienie |
+| Prorocy | Odczytaj Iz 1 w kontekście krytyki niesprawiedliwości. | Poprawność źródłowa i uzasadnienie |
+| Ewangelie | Porównaj dwa opisy tego samego wydarzenia i wskaż ich akcenty. | Poprawność źródłowa i uzasadnienie |
+| Dzieje Apostolskie | Zrekonstruuj problem, argumenty i decyzję opisaną w Dz 15. | Poprawność źródłowa i uzasadnienie |
+| Listy apostolskie | Przeanalizuj strukturę argumentacji w 1 Kor 12. | Poprawność źródłowa i uzasadnienie |
+| Apokalipsa | Rozpoznaj starotestamentowe aluzje w wybranym obrazie. | Poprawność źródłowa i uzasadnienie |
+| Natchnienie i interpretacja | Porównaj interpretację metafory z dosłownym odczytaniem jej słów. | Poprawność źródłowa i uzasadnienie |
+| Pismo i sakramenty | Zbuduj mapę tekstów biblijnych i dokumentów dla siedmiu sakramentów. | Poprawność źródłowa i uzasadnienie |
+
+### Schemat pracy ze źródłem
+
+```mermaid
+flowchart TD
+ A[Pytanie] --> B[Źródło pierwotne]
+ B --> C[Kontekst]
+ C --> D[Interpretacja]
+ D --> E[Zastosowanie]
+ E --> F[Kontrola i korekta]
+```
+
+### Schemat planowania lekcji
+
+```mermaid
+flowchart LR
+ A[Cel] --> B[Materiał]
+ B --> C[Ćwiczenie]
+ C --> D[Informacja zwrotna]
+ D --> E[Poprawa]
+```
