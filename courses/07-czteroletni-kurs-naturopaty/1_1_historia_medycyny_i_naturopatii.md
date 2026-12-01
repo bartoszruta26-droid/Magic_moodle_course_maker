@@ -913,3 +913,26 @@ Poniższe odnośniki prowadzą do rzeczywistych, publicznie dostępnych materia�
 | *WHO Global research priorities and agenda for TCIM 2025–2034* | angielski, WHO | Aktualne priorytety badań metod komplementarnych, tradycyjnych i integracyjnych | https://www.who.int/publications/i/item/9789240124738 |
 
 **Informacja prawno-redakcyjna:** linkowanie nie jest równoznaczne z prawem do kopiowania, adaptacji, osadzania lub ponownego rozpowszechniania materiałów. Licencje i warunki wykorzystania należy zweryfikować indywidualnie przed publikacją kursu. Brak przypisania materiału do konkretnego serwisu oznacza, że w tym przebiegu nie udało się potwierdzić jego właściwego adresu — nie podajemy fikcyjnych odnośników.
+
+
+## Bibliografia rozszerzona — kwerenda 1 grudnia 2026
+
+| Zakres dydaktyczny | Źródło | Sposób wykorzystania |
+|---|---|---|
+| 1.1.1–1.1.17 | [NLM Digital Projects](https://www.nlm.nih.gov/digitalprojects.html) | Analiza rękopisów, druków i dokumentów epidemii cholery |
+| 1.1.18–1.1.24 | [NLM Films & Videos](https://www.nlm.nih.gov/hmd/collections/films/index.html) | Analiza historycznych filmów szkoleniowych; nie instrukcje współczesnych zabiegów |
+| 1.1.39 | [NLM Featured Collections](https://www.nlm.nih.gov/hmd/collections/digital/index.html) | Historia filmów medycznych i komunikacji zdrowotnej |
+| 1.1.29–1.1.35, 1.1.42 | [WHO Global Traditional Medicine Centre](https://www.who.int/teams/who-global-traditional-medicine-centre/traditional-medicine-strategy-2025-2034) | Analiza celów integracji, bezpieczeństwa i badań |
+| 1.1.42–1.1.44 | [WHO: Annual Report 2025, wyd. 2026](https://www.who.int/publications/i/item/9789240123656) | Porównanie strategii z działaniami instytucjonalnymi |
+| 1.1.7, 1.1.42 | [WHO: Global research priorities, 16.09.2026](https://www.who.int/publications/i/item/9789240124738?trk=article-ssr-frontend-pulse_little-text-block) | Formułowanie pytań badawczych dotyczących skuteczności i bezpieczeństwa |
+| 1.1.42 | [WHO: wezwanie do dalszych badań, 17.09.2026](https://www.who.int/news/item/17-09-2026-who-calls-for-more-research-into-traditional-medicine-to-meet-growing-health-needs) | Dyskusja o lukach dowodowych |
+| 1.1.42 | [WHO: wydania wielojęzyczne strategii](https://www.who.int/publications/b/80384) | Porównanie terminologii, również w wydaniu rosyjskim |
+
+### Materiały społecznościowe
+
+- [250 Years of American Medicine — NLM, YouTube](https://www.youtube.com/watch?v=wLNTwnfXEio), 14.09.2026, angielski: wprowadzenie do chronologii i zbiorów historycznych (1.1.48).
+- [Oficjalny kanał NLM](https://www.youtube.com/channel/UC0l4yG9XqYtrR4E9lpzk7Ow): katalog wykładów i filmów historycznych, nie pojedynczy film. Uczestnik wybiera materiał i uzasadnia jego przydatność.
+
+Metadane i opisy powyższych zasobów potwierdzono w kwerendzie internetowej. Nie przeprowadzono pełnego odsłuchu filmów ani oceny licencji każdego obiektu. Materiały archiwalne należy interpretować historycznie. Strategia WHO nie stanowi dowodu skuteczności poszczególnych metod.
+
+**Status:** przebieg źródłowy częściowy. Dalsza literatura recenzowana i materiały przypisane do konkretnych dyscyplin wymagają uzupełnienia.
