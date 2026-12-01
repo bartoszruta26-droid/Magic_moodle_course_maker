@@ -157,3 +157,84 @@ flowchart LR
 - Dokumenty soborów Nicejskiego I, Efeskiego, Chalcedońskiego i Konstantynopolitańskiego III.
 
 W tym przebiegu nie przeprowadzono bezpośredniej kontroli wydań krytycznych tekstów patrystycznych. Odniesienia pozostają do weryfikacji przed zamknięciem lekcji.
+
+## 11. Chrystocentryzm życia sakramentalnego
+
+### 11.1. Od wydarzenia zbawczego do życia wspólnoty
+
+W CT 23 Jan Paweł II wiąże katechezę z liturgią i sakramentami. W teologii katolickiej sakramenty są skutecznymi znakami łaski ustanowionymi przez Chrystusa i powierzonymi Kościołowi (KKK 1131). Nie są jedynie ilustracjami dydaktycznymi. Katecheza przygotowuje do świadomego uczestnictwa, ale sama wiedza o obrzędzie nie zastępuje jego sprawowania. Rozróżnienie to ma znaczenie zarówno dla nauczyciela, jak i dla uczestnika, który może znać treść nauki, a pozostawać na innym etapie decyzji religijnej.
+
+### 11.2. Siedem perspektyw chrystologicznych
+
+| Sakrament | Perspektywa chrystologiczna | Tekst do analizy | Zadanie formacyjne |
+|---|---|---|---|
+| Chrzest | Udział w śmierci i zmartwychwstaniu | Rz 6,3–11 | Wyjaśnij różnicę między nowym życiem a samą zmianą deklaracji |
+| Bierzmowanie | Posłanie i dar Ducha Świętego | Dz 8,14–17 | Zaprojektuj odpowiedzialne świadectwo |
+| Eucharystia | Dar z siebie i komunia | 1 Kor 11,23–29 | Rozważ odpowiedzialność za jedność wspólnoty |
+| Pokuta | Pojednanie i odnowienie | J 20,19–23 | Rozróżnij przebaczenie, naprawę i odbudowę zaufania |
+| Namaszczenie chorych | Bliskość wobec cierpiących | Mk 6,13; Jk 5,14–16 | Przygotuj plan duchowego towarzyszenia bez zastępowania leczenia |
+| Kapłaństwo | Uczestnictwo w służbie Chrystusa | Hbr 4,14–16; Mk 10,42–45 | Oceń służebny charakter powołania i granice kompetencji |
+| Małżeństwo | Wierność i wzajemny dar | Ef 5,21–33 | Wskaż praktyczne przejawy wzajemnego szacunku |
+
+Tabela nie stanowi instrukcji sprawowania sakramentów. Szczegółowe normy dotyczące szafarzy i ważności obrzędów należą do odpowiednich tomów kursu.
+
+### 11.3. Kryterium paschalne
+
+Każdy temat sakramentalny należy rozpatrywać w związku z tajemnicą paschalną, unikając redukcji do przedmiotu symbolicznego, uroczystości rodzinnej lub formalnego zaświadczenia. Symbol może pomóc zrozumieć treść, lecz nie należy mu przypisywać samoczynnego działania ani utożsamiać go z sakramentem.
+
+## 12. Siedem cnót jako praktyczna odpowiedź na nauczanie Chrystusa
+
+Poniższa macierz wykorzystuje katalog Księgi IVa, kan. 82, w redakcji sprawdzonej podczas audytu lekcji 1.3. Jej celem jest interpretacja ewangeliczna, a nie ponowne przedstawienie całej klasyfikacji symbolicznej. Katalog ten należy odróżniać od klasycznego katolickiego katalogu cnót teologalnych i kardynalnych (KKK 1805–1829).
+
+| Cnota | Odniesienie sakramentalne | Dar | Charyzmat | Perykopa do rozważenia | Praktyka |
+|---|---|---|---|---|---|
+| Pobożność | Małżeństwo | Cierpliwość | Służenie | J 13,1–17 | Wykonanie uzgodnionego uczynku troski |
+| Umiarkowanie | Kapłaństwo | Dociekliwość | Kreatywna inspiracja | Łk 4,1–13 | Rozpoznanie granic potrzeb i ambicji |
+| Męstwo | Namaszczenie chorych | Moc | Czyny mocy | Mk 14,32–42 | Szukanie pomocy w sytuacji zagrożenia |
+| Sprawiedliwość | Pokuta | Miłosierdzie | Uzdrawianie | Łk 19,1–10 | Zaplanowanie naprawy szkody |
+| Skrupulatność | Eucharystia | Rada | Języki | Mt 5,23–24 | Rzetelne przygotowanie bez przymusu powtarzania |
+| Roztropność | Bierzmowanie | Rozum | Rozróżnianie duchów | Mt 7,24–27 | Sprawdzenie przesłanek decyzji |
+| Nadzieja | Chrzest | Mądrość | Proroctwo | J 11,25–26 | Sformułowanie realistycznego celu i planu wsparcia |
+
+Charyzmat uzdrawiania nie stanowi gwarancji wyleczenia, a proroctwo nie zwalnia z oceny wiarygodności twierdzeń. Skrupulatność oznacza tutaj staranność moralną, nie zaburzenie obsesyjno-kompulsyjne. W praktyce pedagogicznej ocenia się wykonanie zadania, nie stopień świętości osoby.
+
+## 13. Kapłaństwo i służebny autorytet
+
+### 13.1. Chrystus jako arcykapłan
+
+List do Hebrajczyków przedstawia Chrystusa jako arcykapłana i pośrednika. Jego kapłaństwo nie jest sprowadzalne do funkcji zarządczej. Mk 10,42–45 wskazuje natomiast, że autorytet ucznia powinien wyrażać się w służbie, a nie w dominacji.
+
+### 13.2. Konkordancja porządków teologicznych
+
+Księga XIII, kan. 712–715, ujmuje sakrament kapłaństwa jako Boże nadanie przez natchnienie Duchem Świętym i odróżnia go od obrzędów święceń oraz ustanowienia urzędowego. Oficjalna doktryna katolicka określa sakrament święceń jako sakramentalne uczestnictwo w posłudze Chrystusa, udzielane przez nałożenie rąk i modlitwę konsekracyjną (KKK 1536, 1573; KPK 1008–1009). Rozróżnia także konsekrację biskupią od powierzenia urzędu i jurysdykcji. Tych odmiennych ujęć nie należy przedstawiać jako identycznych ani wywodzić z osobistego przekonania potwierdzenia urzędu przez Stolicę Apostolską.
+
+### 13.3. Rozeznanie powołania
+
+Kryterium formacyjne stanowią owoce służby, prawdomówność, odpowiedzialność, zdolność przyjęcia korekty i poszanowanie wolności innych osób. Natchnienie nie uchyla potrzeby weryfikacji faktów (Księga XIII, kan. 672).
+
+```mermaid
+flowchart TD
+ A["Rozpoznanie powołania"] --> B["Modlitwa i refleksja"]
+ B --> C["Ocena owoców i kompetencji"]
+ C --> D["Konsultacja i sprawdzenie źródeł"]
+ D --> E{"Czy zakres posługi jest ustalony?"}
+ E -->|Tak| F["Odpowiedzialna służba"]
+ E -->|Nie| G["Dalsza formacja i wyjaśnienie"]
+ G --> C
+ F --> H["Ocena skutków i korekta"]
+```
+
+## 14. Warsztat: od perykopy do czynu
+
+Uczestnicy wybierają jedną cnotę z jednostki 12 i przygotowują dwudziestominutową katechezę. Wskazują sens perykopy, formułują cel poznawczy, proponują dobrowolne ćwiczenie praktyczne i ustalają kryterium jego wykonania. Prowadzący sprawdza, czy powiązanie symboliczne nie zostało błędnie przedstawione jako dosłowne twierdzenie tekstu biblijnego.
+
+| Kryterium | 0 pkt | 1 pkt | 2 pkt |
+|---|---|---|---|
+| Wierność źródłu | Brak odniesienia | Odniesienie ogólne | Uzasadnienie w kontekście |
+| Związek z Chrystusem | Brak | Deklaratywny | Wyjaśniony |
+| Praktyka | Nieokreślona | Ogólna | Konkretna i dobrowolna |
+| Ochrona godności | Naruszenie | Brak analizy | Jawne zabezpieczenie |
+
+Pytania kontrolne 7–12: Jak CT 23 wiąże katechezę z sakramentami? Dlaczego symbol nie zastępuje sakramentu? Jak odróżnić dwa katalogi cnót? Jak rozumieć dociekliwość bez naruszania prywatności? Jak rozróżnić powołanie od jurysdykcji? Jak ocenić ćwiczenie bez oceniania świętości uczestnika?
+
+Źródła do kontroli końcowej: CT 23; KKK 1131, 1536, 1573, 1805–1829; KPK 1008–1009; Księga IVa kan. 82; Księga XIII kan. 672, 712–715. Wykorzystano wcześniejszą konkordancję lekcji 1.3, bez deklarowania nowej pełnej kontroli źródeł w tym przebiegu.
