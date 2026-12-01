@@ -14,6 +14,11 @@ Katecheza katolicka przedstawia własne wyznanie jako określoną tradycję wiar
 
 ### 2. Wolność aktu wiary
 
+![Dobrowolność: Akt wiary wymaga wolności.](assets/01_11_2_schemat.svg)
+
+*Interpretacja:* Akt wiary wymaga wolności.
+
+
 
 #### Przekonanie i przymus
 
@@ -37,6 +42,11 @@ Dignitatis humanae 2 i 10 oraz KPK kan. 748 §2 wykluczają przymuszanie do przy
 **Ćwiczenie:** Opracuj odpowiedź na odmowę wypowiedzenia wyznania wiary podczas zadania poznawczego.
 
 ### 3. Dialog ekumeniczny
+
+![Dialog: Dialog nie znosi różnic doktrynalnych.](assets/01_11_3_schemat.svg)
+
+*Interpretacja:* Dialog nie znosi różnic doktrynalnych.
+
 
 
 #### Materiał do analizy
@@ -110,6 +120,11 @@ KPK kan. 844 reguluje określone sytuacje udzielania sakramentów poza zwykłymi
 **Ćwiczenie:** Oddziel zaproszenie na spotkanie edukacyjne od informacji o przyjmowaniu sakramentów.
 
 ### 12. Ocena wiedzy
+
+![Ocena: Ocena nie dotyczy osobistej wiary.](assets/01_11_12_schemat.svg)
+
+*Interpretacja:* Ocena nie dotyczy osobistej wiary.
+
 
 
 #### Ocena
