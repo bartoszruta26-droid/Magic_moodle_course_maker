@@ -3743,26 +3743,326 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 ## Moduł 14. Kapłaństwo z Bożego nadania
 
-### 14.69. Kapłaństwo z Bożego ustanowienia
-- Plik: `14_69_kaplanstwo_z_bozego_ustanowienia.md`
+### Rozdział 69. Kapłaństwo z Bożego ustanowienia
+- Plik: `69_00_kaplanstwo_z_bozego_ustanowienia.md`
 
-### 14.70. Natchnienie i uświęcenie Duchem Świętym
-- Plik: `14_70_natchnienie_i_uswiecenie_duchem_swietym.md`
+#### 69.1. Boże źródło kapłaństwa
+- Plik: `69_01_boze_zrodlo_kaplanstwa.md`
+- Status: do opracowania
 
-### 14.71. Sakrament kapłaństwa w nauczaniu Kościoła Domowego
-- Plik: `14_71_sakrament_kaplanstwa_w_nauczaniu_kosciola_domowego.md`
+#### 69.2. Kapłaństwo Syna Bożego
+- Plik: `69_02_kaplanstwo_syna_bozego.md`
+- Status: do opracowania
 
-### 14.72. Przyjęcie tytułu biskupa tytularnego
-- Plik: `14_72_przyjecie_tytulu_biskupa_tytularnego.md`
+#### 69.3. Prawo Boże
+- Plik: `69_03_prawo_boze.md`
+- Status: do opracowania
 
-### 14.73. Pasterzowanie w spektrum prawdy, piękna i sprawiedliwości
-- Plik: `14_73_pasterzowanie_w_spektrum_prawdy_piekna_i_sprawiedliwosci.md`
+#### 69.4. Prawo naturalne
+- Plik: `69_04_prawo_naturalne.md`
+- Status: do opracowania
 
-### 14.74. Święcenia urzędowe i hierarchia kościelna
-- Plik: `14_74_swiecenia_urzedowe_i_hierarchia_koscielna.md`
+#### 69.5. Prawo rodowe i osobowe
+- Plik: `69_05_prawo_rodowe_i_osobowe.md`
+- Status: do opracowania
 
-### 14.75. Powierzenie urzędu biskupa diecezjalnego
-- Plik: `14_75_powierzenie_urzedu_biskupa_diecezjalnego.md`
+#### 69.6. Powołanie do pasterzowania Ludowi Bożemu
+- Plik: `69_06_powolanie_do_pasterzowania_ludowi_bozemu.md`
+- Status: do opracowania
+
+#### 69.7. Nauczanie, uświęcanie i pasterzowanie
+- Plik: `69_07_nauczanie_uswiecanie_i_pasterzowanie.md`
+- Status: do opracowania
+
+#### 69.8. Księgi V, XII i XIII
+- Plik: `69_08_ksiegi_v_xii_i_xiii.md`
+- Status: do opracowania
+
+### Rozdział 70. Natchnienie i uświęcenie Duchem Świętym
+- Plik: `70_00_natchnienie_i_uswiecenie_duchem_swietym.md`
+
+#### 70.1. Duch Święty — Dawca łaski
+- Plik: `70_01_duch_swiety_dawca_laski.md`
+- Status: do opracowania
+
+#### 70.2. Natchnienie
+- Plik: `70_02_natchnienie.md`
+- Status: do opracowania
+
+#### 70.3. Uświęcenie przez natchnienie
+- Plik: `70_03_uswiecenie_przez_natchnienie.md`
+- Status: do opracowania
+
+#### 70.4. Rozeznawanie
+- Plik: `70_04_rozeznawanie.md`
+- Status: do opracowania
+
+#### 70.5. Przyjęcie powołania
+- Plik: `70_05_przyjecie_powolania.md`
+- Status: do opracowania
+
+#### 70.6. Dary Ducha Świętego
+- Plik: `70_06_dary_ducha_swietego.md`
+- Status: do opracowania
+
+#### 70.7. Charyzmaty
+- Plik: `70_07_charyzmaty.md`
+- Status: do opracowania
+
+#### 70.8. Duchowe przygotowanie
+- Plik: `70_08_duchowe_przygotowanie.md`
+- Status: do opracowania
+
+#### 70.9. Odpowiedzialność za przekazywanie nauki religijnej
+- Plik: `70_09_odpowiedzialnosc_za_przekazywanie_nauki_religijnej.md`
+- Status: do opracowania
+
+#### 70.10. Dominum et vivificantem i Księga XIII
+- Plik: `70_10_dominum_et_vivificantem_i_ksiega_xiii.md`
+- Status: do opracowania
+
+### Rozdział 71. Sakrament kapłaństwa w nauczaniu Kościoła Domowego
+- Plik: `71_00_sakrament_kaplanstwa_w_nauczaniu_kosciola_domowego.md`
+
+#### 71.1. Istota sakramentu kapłaństwa
+- Plik: `71_01_istota_sakramentu_kaplanstwa.md`
+- Status: do opracowania
+
+#### 71.2. Boże nadanie
+- Plik: `71_02_boze_nadanie.md`
+- Status: do opracowania
+
+#### 71.3. Uświęcenie
+- Plik: `71_03_uswiecenie.md`
+- Status: do opracowania
+
+#### 71.4. Przyjęcie posługi szafarza świętego
+- Plik: `71_04_przyjecie_poslugi_szafarza_swietego.md`
+- Status: do opracowania
+
+#### 71.5. Posługa duchownego
+- Plik: `71_05_posluga_duchownego.md`
+- Status: do opracowania
+
+#### 71.6. Posługa kapłana
+- Plik: `71_06_posluga_kaplana.md`
+- Status: do opracowania
+
+#### 71.7. Duchowy wymiar diakona
+- Plik: `71_07_duchowy_wymiar_diakona.md`
+- Status: do opracowania
+
+#### 71.8. Duchowy wymiar prezbitera
+- Plik: `71_08_duchowy_wymiar_prezbitera.md`
+- Status: do opracowania
+
+#### 71.9. Duchowy wymiar biskupa
+- Plik: `71_09_duchowy_wymiar_biskupa.md`
+- Status: do opracowania
+
+#### 71.10. Odpowiedzialność za Lud Boży
+- Plik: `71_10_odpowiedzialnosc_za_lud_bozy.md`
+- Status: do opracowania
+
+#### 71.11. Rozróżnienie sakramentu kapłaństwa i święceń urzędowych w autorskim kodeksie
+- Plik: `71_11_rozroznienie_sakramentu_kaplanstwa_i_swiecen_urzedowych_w_autorskim_kodeksie.md`
+- Status: do opracowania
+
+### Rozdział 72. Przyjęcie tytułu biskupa tytularnego
+- Plik: `72_00_przyjecie_tytulu_biskupa_tytularnego.md`
+
+#### 72.1. Boże ustanowienie posługi
+- Plik: `72_01_boze_ustanowienie_poslugi.md`
+- Status: do opracowania
+
+#### 72.2. Natchnienie i uświęcenie
+- Plik: `72_02_natchnienie_i_uswiecenie.md`
+- Status: do opracowania
+
+#### 72.3. Przyjęcie tytułu w porządku Kościoła Domowego
+- Plik: `72_03_przyjecie_tytulu_w_porzadku_kosciola_domowego.md`
+- Status: do opracowania
+
+#### 72.4. Lud Boży
+- Plik: `72_04_lud_bozy.md`
+- Status: do opracowania
+
+#### 72.5. Posługa niezwiązana z własną diecezją
+- Plik: `72_05_posluga_niezwiazana_z_wlasna_diecezja.md`
+- Status: do opracowania
+
+#### 72.6. Nauczanie, uświęcanie i pasterzowanie
+- Plik: `72_06_nauczanie_uswiecanie_i_pasterzowanie.md`
+- Status: do opracowania
+
+#### 72.7. Ochrona praw Bożych
+- Plik: `72_07_ochrona_praw_bozych.md`
+- Status: do opracowania
+
+#### 72.8. Ochrona praw naturalnych
+- Plik: `72_08_ochrona_praw_naturalnych.md`
+- Status: do opracowania
+
+#### 72.9. Ochrona praw rodowych i rodzinnych
+- Plik: `72_09_ochrona_praw_rodowych_i_rodzinnych.md`
+- Status: do opracowania
+
+#### 72.10. Ochrona praw osobowych
+- Plik: `72_10_ochrona_praw_osobowych.md`
+- Status: do opracowania
+
+#### 72.11. Odpowiedzialność duchowa, moralna i społeczna
+- Plik: `72_11_odpowiedzialnosc_duchowa_moralna_i_spoleczna.md`
+- Status: do opracowania
+
+#### 72.12. Porównanie kan. 375–378 KPK
+- Plik: `72_12_porownanie_kan_375_378_kpk.md`
+- Status: do opracowania
+
+### Rozdział 73. Pasterzowanie w spektrum prawdy, piękna i sprawiedliwości
+- Plik: `73_00_pasterzowanie_w_spektrum_prawdy_piekna_i_sprawiedliwosci.md`
+
+#### 73.1. Prawda w myślach, słowach i uczynkach
+- Plik: `73_01_prawda_w_myslach_slowach_i_uczynkach.md`
+- Status: do opracowania
+
+#### 73.2. Piękno życia duchowego
+- Plik: `73_02_piekno_zycia_duchowego.md`
+- Status: do opracowania
+
+#### 73.3. Sprawiedliwość osobowa, rodzinna i społeczna
+- Plik: `73_03_sprawiedliwosc_osobowa_rodzinna_i_spoleczna.md`
+- Status: do opracowania
+
+#### 73.4. Pokój Boży
+- Plik: `73_04_pokoj_bozy.md`
+- Status: do opracowania
+
+#### 73.5. Miłość Boża
+- Plik: `73_05_milosc_boza.md`
+- Status: do opracowania
+
+#### 73.6. Miłosierdzie i sprawiedliwość naprawcza
+- Plik: `73_06_milosierdzie_i_sprawiedliwosc_naprawcza.md`
+- Status: do opracowania
+
+#### 73.7. Ochrona życia i zdrowia
+- Plik: `73_07_ochrona_zycia_i_zdrowia.md`
+- Status: do opracowania
+
+#### 73.8. Służba potrzebującym
+- Plik: `73_08_sluzba_potrzebujacym.md`
+- Status: do opracowania
+
+#### 73.9. Służba rodzinom i rodom
+- Plik: `73_09_sluzba_rodzinom_i_rodom.md`
+- Status: do opracowania
+
+#### 73.10. Służba wszystkim narodom
+- Plik: `73_10_sluzba_wszystkim_narodom.md`
+- Status: do opracowania
+
+#### 73.11. Siedem cnót kardynalnych i teologalnych
+- Plik: `73_11_siedem_cnot_kardynalnych_i_teologalnych.md`
+- Status: do opracowania
+
+#### 73.12. Siedem cnót domowych
+- Plik: `73_12_siedem_cnot_domowych.md`
+- Status: do opracowania
+
+#### 73.13. Spektrum cnót i wad w Księdze XCIX
+- Plik: `73_13_spektrum_cnot_i_wad_w_ksiedze_xcix.md`
+- Status: do opracowania
+
+### Rozdział 74. Święcenia urzędowe i hierarchia kościelna
+- Plik: `74_00_swiecenia_urzedowe_i_hierarchia_koscielna.md`
+
+#### 74.1. Pojęcie święceń
+- Plik: `74_01_pojecie_swiecen.md`
+- Status: do opracowania
+
+#### 74.2. Nałożenie rąk
+- Plik: `74_02_nalozenie_rak.md`
+- Status: do opracowania
+
+#### 74.3. Modlitwa konsekracyjna
+- Plik: `74_03_modlitwa_konsekracyjna.md`
+- Status: do opracowania
+
+#### 74.4. Diakonat
+- Plik: `74_04_diakonat.md`
+- Status: do opracowania
+
+#### 74.5. Prezbiterat
+- Plik: `74_05_prezbiterat.md`
+- Status: do opracowania
+
+#### 74.6. Święcenia biskupie
+- Plik: `74_06_swiecenia_biskupie.md`
+- Status: do opracowania
+
+#### 74.7. Mandat Biskupa Rzymu
+- Plik: `74_07_mandat_biskupa_rzymu.md`
+- Status: do opracowania
+
+#### 74.8. Sukcesja
+- Plik: `74_08_sukcesja.md`
+- Status: do opracowania
+
+#### 74.9. Hierarchiczna komunia Kościoła katolickiego
+- Plik: `74_09_hierarchiczna_komunia_kosciola_katolickiego.md`
+- Status: do opracowania
+
+#### 74.10. Rozróżnienie święceń, urzędu i jurysdykcji
+- Plik: `74_10_rozroznienie_swiecen_urzedu_i_jurysdykcji.md`
+- Status: do opracowania
+
+#### 74.11. Rozbieżności pomiędzy nauczaniem Kościoła Domowego a oficjalną doktryną katolicką
+- Plik: `74_11_rozbieznosci_pomiedzy_nauczaniem_kosciola_domowego_a_oficjalna_doktryna_katolicka.md`
+- Status: do opracowania
+
+### Rozdział 75. Powierzenie urzędu biskupa diecezjalnego
+- Plik: `75_00_powierzenie_urzedu_biskupa_diecezjalnego.md`
+
+#### 75.1. Ustanowienie na urzędzie
+- Plik: `75_01_ustanowienie_na_urzedzie.md`
+- Status: do opracowania
+
+#### 75.2. Powierzenie diecezji
+- Plik: `75_02_powierzenie_diecezji.md`
+- Status: do opracowania
+
+#### 75.3. Kanoniczne objęcie urzędu
+- Plik: `75_03_kanoniczne_objecie_urzedu.md`
+- Status: do opracowania
+
+#### 75.4. Opieka nad wiernymi diecezji
+- Plik: `75_04_opieka_nad_wiernymi_diecezji.md`
+- Status: do opracowania
+
+#### 75.5. Jurysdykcja
+- Plik: `75_05_jurysdykcja.md`
+- Status: do opracowania
+
+#### 75.6. Zarządzanie
+- Plik: `75_06_zarzadzanie.md`
+- Status: do opracowania
+
+#### 75.7. Odpowiedzialność za duchowieństwo
+- Plik: `75_07_odpowiedzialnosc_za_duchowienstwo.md`
+- Status: do opracowania
+
+#### 75.8. Dobra kościelne
+- Plik: `75_08_dobra_koscielne.md`
+- Status: do opracowania
+
+#### 75.9. Rozróżnienie biskupa tytularnego i diecezjalnego
+- Plik: `75_09_rozroznienie_biskupa_tytularnego_i_diecezjalnego.md`
+- Status: do opracowania
+
+#### 75.10. Rozróżnienie posługi duchowej i urzędu administracyjnego
+- Plik: `75_10_rozroznienie_poslugi_duchowej_i_urzedu_administracyjnego.md`
+- Status: do opracowania
 
 ### 14.76. Formacja ludzka, moralna i społeczna kapłana
 - Plik: `14_76_formacja_ludzka_moralna_i_spoleczna_kaplana.md`
