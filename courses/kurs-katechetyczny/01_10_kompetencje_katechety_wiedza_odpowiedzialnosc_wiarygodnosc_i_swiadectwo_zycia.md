@@ -274,6 +274,9 @@ Odpowiedzialność katechety obejmuje umiejętność rozpoznawania niepokojącyc
 
 ### 19. Granice poradnictwa i odpowiedzialność zawodowa
 
+**Warsztat interpretacji i zastosowania:** Poradnictwo katechetyczne dotyczy przede wszystkim rozumienia wiary i praktyki religijnej. Gdy uczestnik pyta o leczenie, rozwód, świadczenia lub przemoc, prowadzący powinien rozpoznać granicę własnej kompetencji. Może pomóc uporządkować pytania i wskazać właściwy rodzaj specjalisty, ale nie powinien przedstawiać opinii duszpasterskiej jako diagnozy medycznej lub porady prawnej. W warsztacie uczestnik analizuje przypadek osoby z przewlekłym bólem, która pyta o rezygnację z leków. Bezpieczna odpowiedź obejmuje uznanie jej potrzeb duchowych, zachęcenie do konsultacji z lekarzem i unikanie obietnic uzdrowienia. Ocena dotyczy prawidłowego rozdzielenia ról oraz adekwatności skierowania.
+
+
 #### Tabela. Matryca reakcji
 
 | Zdarzenie | Działanie katechety | Granica |
@@ -310,17 +313,26 @@ Katecheta może omówić etyczny i duchowy wymiar problemu, lecz nie powinien di
 
 ### 20. Zarządzanie konfliktem we wspólnocie
 
+**Warsztat interpretacji i zastosowania:** Konflikt we wspólnocie może dotyczyć zasobów, interpretacji norm lub relacji osobistych. Przed wyborem mediacji należy sprawdzić, czy strony mają możliwość swobodnego udziału i czy nie występuje przemoc. Mediacja nie jest właściwą odpowiedzią na każde naruszenie bezpieczeństwa. W zwykłym sporze organizacyjnym prowadzący ustala przedmiot konfliktu, oddziela stanowiska od potrzeb i zapisuje możliwe rozwiązania. W przypadku podejrzenia krzywdzenia uruchamia właściwe procedury. W ćwiczeniu uczestnik porównuje dwa scenariusze i uzasadnia, dlaczego jeden nadaje się do mediacji, a drugi wymaga niezależnego postępowania ochronnego.
+
+
 Konflikt może dotyczyć interpretacji źródeł, organizacji grupy lub realnej krzywdy. Nie należy traktować wszystkich sporów jako identycznych: zwykła różnica zdań może wymagać moderacji, a przemoc i nadużycie wymagają procedury ochronnej. Katecheta identyfikuje role stron, zachowuje neutralny język w opisie faktów, respektuje prawo do skargi i unika odwetu za zgłaszanie nieprawidłowości.
 
 **Praktyczne zadanie katechety.** Przeanalizuj spór o materiał katechetyczny oraz osobny przypadek nadużycia władzy. Dobierz różne procedury i wskaż, dlaczego samo pojednanie jest niewystarczające.
 
 ### 21. Kompetencje międzykulturowe
 
+**Warsztat interpretacji i zastosowania:** Kompetencja międzykulturowa obejmuje rozpoznawanie własnych założeń oraz umiejętność zadawania pytań bez stereotypizacji. Przykładowo milczenie uczestnika może wynikać z norm komunikacyjnych, niepewności językowej lub indywidualnej preferencji. Nie należy przypisywać mu określonej intencji bez sprawdzenia. W kursie warto udostępnić słownik terminów i umożliwić odpowiedź pisemną. Przy tłumaczeniu pojęć teologicznych trzeba uwzględniać różnice zakresu znaczeniowego. Prowadzący sprawdza rozumienie przez prośbę o parafrazę, nie przez pytanie wymagające jedynie potwierdzenia.
+
+
 Katecheza odbywa się w grupach zróżnicowanych językowo i kulturowo. Uczestnicy mogą korzystać z innych przekładów Pisma, znać odmienne obrzędy lub mieć inną historię rodzinną. Prowadzący nie powinien utożsamiać lokalnego zwyczaju z powszechnym dogmatem. Warto stosować weryfikowane tłumaczenia, neutralne przykłady i przestrzeń do zadawania pytań o różnice.
 
 **Praktyczne zadanie katechety.** Zespół porównuje sposób przeżywania jednej uroczystości w dwóch krajach i oddziela treść doktrynalną od zwyczaju.
 
 ### 22. Kompetencje ekumeniczne i dialog religijny
+
+**Warsztat interpretacji i zastosowania:** Kompetencja ekumeniczna wymaga znajomości własnej tradycji i umiejętności rzetelnego przedstawienia innych. Dokumenty dialogu mogą wskazywać zbliżenie stanowisk, lecz ich status należy odróżniać od norm obowiązujących w konkretnej wspólnocie. Przy omawianiu Eucharystii prowadzący powinien wskazać, czy porównuje nauczanie o obecności Chrystusa, ofierze, urzędzie czy uczestnictwie. Nie wolno przenosić zasad dotyczących jednej wspólnoty na wszystkie pozostałe. Zadanie polega na przygotowaniu krótkiej karty porównawczej z odniesieniami do dokumentów pierwotnych i zaznaczeniem kwestii nierozstrzygniętych.
+
 
 #### Studium 10. Rozbieżność między tradycjami
 
@@ -331,6 +343,9 @@ Katolicki katecheta przedstawia doktrynę własnej tradycji zgodnie z jej źród
 **Praktyczne zadanie katechety.** Przygotuj porównanie nauczania o chrzcie w dwóch tradycjach, korzystając z ich własnych dokumentów; nie używaj anonimowych relacji jako wyłącznej podstawy.
 
 ### 23. Dostępność cyfrowa i projektowanie multimediów
+
+**Warsztat interpretacji i zastosowania:** Projektowanie multimediów wymaga uwzględnienia celu poznawczego, dostępności i praw autorskich. Film powinien mieć określony fragment do analizy oraz pytanie sprawdzające. Grafika musi posiadać opis alternatywny odpowiadający jej funkcji, a tabela logiczne nagłówki. W przypadku materiału zewnętrznego należy sprawdzić autora, bezpośredni adres i dostępność bez logowania, jeśli kurs tego wymaga. Nie należy kopiować całych nagrań bez odpowiedniej podstawy. Test techniczny obejmuje urządzenie mobilne, nawigację klawiaturą i działanie odnośników w rzeczywistym środowisku Moodle.
+
 
 #### Studium 4. Nagranie z niejasną licencją
 
@@ -345,6 +360,9 @@ Zajęcia w Moodle, prezentacje, diagramy Mermaid i filmy powinny być możliwe d
 **Praktyczne zadanie katechety.** Dla jednego diagramu napisz opis alternatywny, a dla filmu zaproponuj streszczenie i pytanie sprawdzające rozumienie.
 
 ### 24. Sztuczna inteligencja i odpowiedzialność autora
+
+**Warsztat interpretacji i zastosowania:** Sztuczna inteligencja może wspierać przygotowanie konspektu, ale nie jest autorytetem doktrynalnym ani źródłem prawa. Autor odpowiada za weryfikację cytatów, numerów kanonów i bibliografii. Nie wolno wprowadzać do narzędzia danych uczestników bez właściwej podstawy i zabezpieczeń. W procesie redakcyjnym warto rozdzielić generowanie propozycji, sprawdzanie źródeł i zatwierdzenie publikacji. Przykład: model podaje nieistniejący numer dokumentu. Katecheta odnajduje oficjalne wydanie, usuwa błędne odniesienie i zapisuje korektę. Uczestnik powinien wiedzieć, które materiały mają status autorskiego opracowania, a które są cytatami.
+
 
 Narzędzia AI mogą ułatwiać organizację materiałów, wstępne porządkowanie notatek i przygotowanie propozycji ćwiczeń, ale mogą także generować nieistniejące cytaty lub fałszywe przypisania. Każde twierdzenie o doktrynie i prawie należy zweryfikować w źródle pierwotnym. Osoba publikująca kurs ponosi odpowiedzialność za korektę, ochronę danych i przestrzeganie praw do treści. Nie wolno przedstawiać automatycznie wygenerowanego świadectwa jako rzeczywistego.
 
