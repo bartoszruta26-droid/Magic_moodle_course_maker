@@ -319,3 +319,159 @@ Jakie dane pomagają odróżnić niedobór snu od zaburzeń snu?
 ### Bezpieczeństwo
 
 Nie proponuj sedatywnych ziół bez oceny interakcji.
+
+## 1.11.13. Aktywność fizyczna rodziny
+
+### Podstawy
+
+Aktywność można włączać do transportu, zabawy i obowiązków; jej dobór zależy od sprawności i chorób.
+
+### Interpretacja
+
+Stopniowanie obciążenia ogranicza ryzyko przeciążenia.
+
+### Studium przypadku
+
+Osoba po długiej bezczynności chce intensywnie trenować: zaplanuj stopniowy powrót i konsultację w razie objawów.
+
+### Warsztat
+
+Ustal cel minut aktywności dostosowany do możliwości.
+
+### Pytanie kontrolne
+
+Jak odróżnić cel funkcjonalny od celu wydolnościowego?
+
+### Bezpieczeństwo
+
+Ból w klatce piersiowej podczas wysiłku wymaga przerwania aktywności i pilnej oceny.
+
+## 1.11.14. Profilaktyka upadków
+
+### Podstawy
+
+Upadki mają przyczyny wieloczynnikowe: wzrok, równowaga, leki, obuwie i otoczenie.
+
+### Interpretacja
+
+Usunięcie dywanika nie zastępuje oceny klinicznej nawracających upadków.
+
+### Studium przypadku
+
+Senior upada po wstaniu z łóżka: zgłoś potrzebę oceny ciśnienia i leków lekarzowi.
+
+### Warsztat
+
+Przygotuj listę kontroli oświetlenia i przejść.
+
+### Pytanie kontrolne
+
+Dlaczego wywiad o okolicznościach upadku jest istotny?
+
+### Bezpieczeństwo
+
+Uraz głowy u osoby przyjmującej antykoagulanty wymaga pilnej oceny.
+
+## 1.11.15. Jakość powietrza
+
+### Podstawy
+
+Pyły zawieszone, dym tytoniowy i produkty spalania wpływają na zdrowie układu oddechowego i krążenia.
+
+### Interpretacja
+
+Czujnik CO nie mierzy wszystkich zanieczyszczeń; oczyszczacz nie zastępuje wentylacji.
+
+### Studium przypadku
+
+Dziecko kaszle w sezonie grzewczym: omów ekspozycję i konsultację pediatryczną.
+
+### Warsztat
+
+Porównaj działania ograniczające źródło emisji z filtracją.
+
+### Pytanie kontrolne
+
+Jak odróżnić stężenie zewnętrzne od ekspozycji osobistej?
+
+### Bezpieczeństwo
+
+Nie stosuj ozonowania w obecności ludzi.
+
+## 1.11.16. Wilgoć i pleśń
+
+### Podstawy
+
+Trwała wilgoć sprzyja rozwojowi pleśni i wiąże się z objawami oddechowymi.
+
+### Interpretacja
+
+Najważniejsze jest usunięcie przyczyny zawilgocenia, nie maskowanie zapachu.
+
+### Studium przypadku
+
+Lokator zgłasza przeciek i świszczący oddech: potrzebuje naprawy budynku i oceny medycznej.
+
+### Warsztat
+
+Zaplanuj dokumentację zawilgocenia i kontakt z zarządcą.
+
+### Pytanie kontrolne
+
+Dlaczego samo malowanie ściany nie rozwiązuje problemu?
+
+### Bezpieczeństwo
+
+Nie mieszaj środków czyszczących zawierających chlor z kwasami.
+
+## 1.11.17. Woda i higiena
+
+### Podstawy
+
+Bezpieczna woda i sanitacja ograniczają transmisję zakażeń. Jakość wody z własnej studni wymaga odpowiednich badań.
+
+### Interpretacja
+
+Gotowanie nie usuwa wszystkich zanieczyszczeń chemicznych.
+
+### Studium przypadku
+
+Po zalaniu studni rodzina pyta o picie wody: korzystaj z bezpiecznego źródła i zaleceń sanitarnych.
+
+### Warsztat
+
+Opracuj plan zaopatrzenia w wodę podczas awarii.
+
+### Pytanie kontrolne
+
+Czym różni się zagrożenie mikrobiologiczne od chemicznego?
+
+### Bezpieczeństwo
+
+Nie deklaruj zdatności wody na podstawie smaku lub zapachu.
+
+## 1.11.18. Hałas i środowisko akustyczne
+
+### Podstawy
+
+Hałas może zakłócać sen, komunikację i koncentrację; długotrwała ekspozycja zwiększa ryzyko uszkodzenia słuchu.
+
+### Interpretacja
+
+Decybele mają skalę logarytmiczną, a czas ekspozycji jest istotny.
+
+### Studium przypadku
+
+Pracownik zgłasza szumy uszne po pracy: skieruj na ocenę słuchu.
+
+### Warsztat
+
+Zidentyfikuj źródła hałasu i możliwości ograniczenia u źródła.
+
+### Pytanie kontrolne
+
+Dlaczego aplikacja telefonu nie zastępuje kalibrowanego pomiaru?
+
+### Bezpieczeństwo
+
+Nagła utrata słuchu wymaga pilnej konsultacji.
