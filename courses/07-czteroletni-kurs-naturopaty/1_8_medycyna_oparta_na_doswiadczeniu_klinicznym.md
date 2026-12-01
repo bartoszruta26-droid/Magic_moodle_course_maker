@@ -140,6 +140,34 @@ Opis przypadku powinien zawierać chronologię, stan wyjściowy, interwencje ró
 | Prywatność | Czy publikacja jest dopuszczalna? |
 
 
+## 1.8.22. Warsztat oceny bólu
+
+Fikcyjna osoba zgłasza zmniejszenie bólu z 8 do 5 punktów po sesji wspomagającej. Student analizuje warunki pomiaru, równoległe stosowanie leków, zmienność objawów i zmianę funkcjonowania. Nie przypisuje automatycznie całej poprawy sesji. Ustala z właściwym zespołem sposób monitorowania oraz kryteria przerwania wsparcia.
+
+## 1.8.23. Warsztat bezpieczeństwa preparatów
+
+Osoba przynosi opakowanie wieloskładnikowego suplementu i zgłasza zawroty głowy. Uczestnik dokumentuje skład deklarowany, czas stosowania, aktualne leki i okoliczności wystąpienia objawów. Nie wykonuje ponownej ekspozycji w celu potwierdzenia związku. W zależności od ciężkości objawów zapewnia właściwą konsultację lub pilną pomoc.
+
+## 1.8.24. Warsztat opieki nad seniorem
+
+Senior po zmianie leczenia zgłasza osłabienie i trudności w poruszaniu się. Należy uwzględnić ryzyko upadku, dostępność pomocy i potrzebę oceny medycznej. Nie rozpoczyna się intensywnego treningu przed wyjaśnieniem nowych objawów. Cel funkcjonalny uzgadnia się z osobą po odpowiedniej ocenie.
+
+## 1.8.25. Warsztat rozmowy o duchowości
+
+Osoba chora wyraża potrzebę modlitwy, lecz nie chce omawiać szczegółów wyznania. Uczestnik respektuje zakres zgody, nie wymusza ujawniania informacji i nie obiecuje efektu klinicznego. Współpraca z duszpasterzem pozostaje dobrowolna, a dostęp do opieki medycznej niezależny od uczestnictwa religijnego.
+
+```mermaid
+flowchart TD
+ A[Potrzeba zgłoszona przez osobę] --> B[Ustalenie celu i zgody]
+ B --> C[Ocena bezpieczeństwa]
+ C --> D{Potrzeba konsultacji?}
+ D -->|Tak| E[Właściwy specjalista]
+ D -->|Nie| F[Wsparcie w granicach kompetencji]
+ F --> G[Ocena wyniku i preferencji]
+ E --> G
+```
+
+
 ## Materiały dydaktyczne
 
 - [AHRQ Patient Safety Network](https://psnet.ahrq.gov/) — bezpieczeństwo i analiza zdarzeń.
