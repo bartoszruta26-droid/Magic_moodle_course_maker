@@ -1573,3 +1573,35 @@ flowchart TD
 Kompletność informacji 0–3 pkt, identyfikacja zagrożeń 0–3 pkt, komunikacja i autonomia 0–2 pkt, dokumentacja 0–2 pkt. Proponowany próg 7/10, z obowiązkowym poprawnym rozpoznaniem sytuacji nagłej i granic kompetencji. Kryteria są autorskie, niezwalidowane klinicznie.
 
 Nie potwierdzono dostępności polskich napisów, osadzania nagrań w Moodle ani licencji na reprodukcję. Nie znaleziono w tej kwerendzie odpowiednio potwierdzonego odrębnego filmu o świadomej zgodzie; dlatego wykorzystano wcześniej zgromadzone źródła tekstowe. Zamieszczono odsyłacze, nie kopie filmów.
+
+
+## Materiały multimedialne — kwerenda VII.D: źródła wielojęzyczne
+
+Kwerenda: 1 grudnia 2026 r. Potwierdzono opisy publicznych stron w wynikach wyszukiwania. Rozróżniono konkretne nagrania, katalogi wykładów i kanały instytucjonalne.
+
+| Materiał | Język / rodzaj | Zastosowanie |
+|---|---|---|
+| [Uniwersytet Fudan — wykłady EBM](https://ebm.fudan.edu.cn/jxzy/jxsp.htm) | chiński; katalog 25 pozycji | Diagnostyka, działania niepożądane, metaanaliza |
+| [Uniwersytet Nantong — 循证医学](https://www.icourse163.org/course/NTU-1207007806/) | chiński; kurs MOOC | 1.3.17–20, krytyczna ocena dowodów |
+| [Uniwersytet Wuhan — centrum medycyny opartej na dowodach](https://cebtm.znhospital.com/list/63) | chiński; katalog kursów | Decyzje kliniczne i metody statystyczne |
+| [Uniwersytet Lanzhou — 循证医学](https://www.chinaooc.com.cn/course/67ae7d29225d72705e1c6a55) | chiński; kurs akademicki | Integracja doświadczenia i preferencji pacjenta |
+| [AIIMS–NAMS: Evidence Based Medicine](https://nams-india.in/media.php?n=navigatevideoA4) | strona wykładu prof. Meenu Singh, 01.12.2023 | Metodologia EBM |
+| [AIIMS–NAMS: Evidence based traditional Medicine in Health](https://www.nams-india.in/media.php?n=navigatevideoA12) | strona wykładu Bhushana Patwardhana, 04.10.2024 | Ocena medycyny tradycyjnej |
+| [NBEMS: AI for Smarter Journal Reading, Evidence Synthesis & Clinical Learning](https://www.youtube.com/watch?v=HiwsOYISUsg) | konkretne nagranie, 27.05.2026 | 1.3.20, 32, 37; ograniczenia narzędzi AI |
+| [Uniwersytet Sieczenowa — RuTube](https://rutube.ru/u/sechenov/videos/) | rosyjski; katalog kanału, nie pojedynczy film | Orientacja w dydaktyce akademickiej i historii instytucji |
+
+### Karta pracy X — porównanie metodologii w różnych językach
+
+Wybierz wykład o testach diagnostycznych z katalogu Fudan i zestaw jego terminologię z podręcznikiem Cochrane. Wyjaśnij różnicę między czułością, swoistością i prawdopodobieństwem choroby po uzyskaniu wyniku. Nie przepisuj wskaźników z badań bez populacji i definicji punktu odniesienia. Tłumaczenie terminologii sprawdź w źródle akademickim.
+
+### Karta pracy Y — sztuczna inteligencja i odpowiedzialność
+
+Po zapoznaniu się z materiałem NBEMS przygotuj odpowiedź na przykładowe pytanie kliniczne. Zweryfikuj każdą cytowaną publikację w bazie bibliograficznej, sprawdź zgodność wyniku z tekstem źródłowym i odnotuj rozbieżności. Nie przekazuj danych identyfikujących pacjenta do niezatwierdzonych usług. Wygenerowane streszczenie nie zastępuje krytycznej lektury ani decyzji uprawnionego specjalisty.
+
+### Karta pracy Z — sprawiedliwy dostęp do wiedzy
+
+Porównaj dostępność materiałów w językach polskim, rosyjskim, chińskim i angielskim. Oceń bariery rejestracji, napisów, kosztów i dostępności dla osób z niepełnosprawnościami. Przygotuj autorskie polskie streszczenie po sprawdzeniu treści nagrania. Oddziel wartość edukacyjną od jakości dowodów klinicznych.
+
+### Kontrola dostępu
+
+Nie potwierdzono odtwarzania poszczególnych filmów, polskich napisów ani warunków osadzania w Moodle. Kursy mogą wymagać rejestracji i mieć ograniczone terminy dostępu. Nie włączono nieautoryzowanych kopii wykładów z Bilibili; preferowano strony uczelni. W tej kwerendzie nie uzyskano konkretnych potwierdzonych nagrań z VKontakte, Vimeo ani Dailymotion. Katalog RuTube oznaczono jako katalog, a nie zweryfikowany wykład. Nie kopiowano nagrań.
