@@ -360,3 +360,49 @@ Ocenie podlega wiedza i umiejętność argumentacji, nie przymusowe składanie d
 ### 17.3. Reguła redakcyjna dotycząca odnośników
 
 Link do cudzej publikacji służy wskazaniu źródła. Nie jest zgodą na kopiowanie, przerabianie ani rozpowszechnianie całego utworu. Wykorzystanie w kursie powinno respektować rzeczywiste warunki udostępniania, obowiązujące wyjątki i prawo cytatu. W drugim przebiegu należy uzupełnić rozdział o materiały do obejrzenia i analizy krytycznej, w tym polskojęzyczne oraz obcojęzyczne.
+
+
+---
+
+## 18. Materiały multimedialne i otwarte źródła — przebieg drugi
+
+**Zasada doboru:** poniższe odnośniki prowadzą do rzeczywiście odnalezionych publicznych stron lub materiałów wideo. Celem jest porównanie stanowisk, analiza źródłowa i poszerzenie kontekstu. Obecność materiału w kursie nie oznacza, że wszystkie tezy jego autora przyjmuje Kościół Domowy albo Kościół katolicki. Zestawienie obejmuje materiał polski, źródła światowe i rosyjskojęzyczny punkt widzenia prawosławny.
+
+### 18.1. Nagrania z serwisów społecznościowych i wideo
+
+| Materiał | Język i środowisko | Związek z rozdziałem | Zastosowanie dydaktyczne |
+|---|---|---|---|
+| [Komu ufać? Jak nie zgubić się w chaosie interpretacji i jak naprawdę żyć wiarą? — ZDROWA NAUKKKA #6](https://www.youtube.com/watch?v=tUpJ2QvtPm8) | polski; popularny wykład katechetyczny | KKK 74–100, Pismo, Tradycja i Magisterium | Do części 2, 4 i 12; uczestnik sporządza streszczenie i sprawdza jego zgodność z KKK |
+| [NAUKA KOŚCIOŁA czy PISMO ŚWIĘTE? — Katolicy vs Magisterium vs Biblia](https://www.youtube.com/watch?v=4y5m2GDSvS8) | polski; komentarz z perspektywy tradycjonalistycznej | Relacja Pisma, Tradycji i Magisterium | Do części 4 oraz studium A; odróżnić opinię twórcy od tekstu soborowego |
+| [Священное Писание и Предание Церкви — Алексей Шириков](https://www.youtube.com/watch?v=m6NUGDoGlVk) | rosyjski; wykład z perspektywy prawosławnej | Rozumienie Pisma i Tradycji w innej tradycji chrześcijańskiej | Do części 2 i 6; porównać terminologię z *Dei Verbum* |
+| [Предание и Писание. Православный взгляд — А. Л. Дворкин](https://www.youtube.com/watch?v=3rm0vE4hSPk) | rosyjski; wykład prawosławny | Autorytet Tradycji, interpretacja religijna, polemika wyznaniowa | Do części 11–12; analiza rozróżnienia faktu i oceny autora |
+
+**Uwaga językowa:** nagrania rosyjskojęzyczne mogą wymagać napisów lub własnej karty słownictwa; dostępność i jakość napisów nie zostały potwierdzone. Nie przypisuje się twórcom polskiego tłumaczenia bez odpowiedniego źródła.
+
+### 18.2. Dokumenty kościelne i katechezy do samodzielnej pracy
+
+1. [*Dei Verbum* — konstytucja o Objawieniu Bożym (Watykan, język angielski)](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) — do części 3–4. Zadanie: ustalić wzajemną relację Pisma, Tradycji i Magisterium w punktach 7–12.
+2. [Katechizm Kościoła Katolickiego — przekazywanie Objawienia (Watykan, język angielski)](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/artcile_2.html) — do części 2, 4 i 15; szczególnie nr 74–100.
+3. [*Fides et ratio* — Jan Paweł II, tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) — do części 4.3 i 12; dialog rozumu z wiarą.
+4. [*Catechesi tradendae* — Jan Paweł II, tekst polski](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html) — do części 1 i 4; szczególnie nr 27.
+5. [Audiencja generalna Leona XIV z 28 stycznia 2026 r. — jeden depozyt, Pismo i Tradycja](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260128-udienza-generale.html) — współczesna katecheza do części 4.1.
+6. [Pismo Święte czy Tradycja? — Opoka](https://opoka.org.pl/biblioteka/T/TD/zkatechizmu_07) — popularny materiał pomocniczy do rozróżnienia Tradycji i zwyczajów.
+7. [Źródła i przedmiot nauczania katechetycznego w ujęciu prawa kanonicznego — artykuł naukowy](https://pressto.amu.edu.pl/index.php/pst/article/view/13864) — uzupełnienie do części 5–7 i warsztatu o źródłach norm.
+
+### 18.3. Rosyjskojęzyczne źródło porównawcze
+
+- [О Священном Писании и Священном Предании — Православие.Ru](https://pravoslavie.ru/30169.html) — do zadania o prawosławnym rozumieniu Tradycji i roli nauczania Ojców Kościoła. Jest to **źródło prezentujące określoną tradycję prawosławną**, nie oficjalne stanowisko Watykanu ani Kodeksu Kościoła Domowego.
+
+### 18.4. Warsztat z materiałem internetowym
+
+**Zadanie 1:** wybrać film z części 18.1; zapisać trzy wypowiedzi prowadzącego, odnaleźć ich źródła pierwotne i oznaczyć: zgodność, nieścisłość, opinia lub kwestia wymagająca dalszego sprawdzenia.
+
+**Zadanie 2:** porównać fragment *Dei Verbum* 10, Księgi III kan. 62 i Księgi Ia kan. 3a. Zaznaczyć, gdzie chodzi o depozyt wiary, gdzie o metodę wykładni własnej ustawy, a gdzie o ograniczenie skutków zewnętrznych.
+
+**Zadanie 3:** na podstawie Księgi XIII kan. 712–714 oraz KKK 1536–1600 przygotować dwukolumnowe zestawienie różnic terminologicznych. Nie mieszać opisu wewnętrznego sakramentu kapłaństwa z opisem katolickiej doktryny sakramentu święceń.
+
+### 18.5. Ewidencja linków, pochodzenia i praw
+
+Wszystkie odnośniki są **hiperłączami do materiałów na stronach ich wydawców**. Nie pobrano i nie dołączono cudzych plików audiowizualnych. Podczas dalszej adaptacji należy oddzielnie sprawdzić licencje, prawa do osadzania, prawa cytatu, możliwość wykorzystania podczas zajęć oraz zasadność tłumaczeń. Należy odnotować datę dostępu i okresowo sprawdzać, czy adresy pozostają aktualne.
+
+Materiały z Facebooka, Instagrama, Dailymotion, Vimeo, Rutube i VK nie zostały dopisane bez potwierdzenia ich bezpośrednich adresów oraz zgodności tematycznej. Rozszerzenie bibliografii o kolejne serwisy jest możliwe po weryfikacji konkretnych publikacji.
