@@ -706,6 +706,259 @@ Głośność i czas ekspozycji wpływają na ryzyko uszkodzenia słuchu. Należy
 
 **Projekt dydaktyczny:** zaplanuj trzy warianty jednej łagodnej sekwencji ruchowej: siedzący, stojący z podparciem i samodzielny. Określ cel, kryteria kwalifikacji, sposób komunikacji, warunki przerwania i miernik tolerancji. Nie przypisuj sekwencji działania na konkretny narząd bez odpowiednich dowodów.
 
+
+## Integracja opieki i odpowiedzialność zawodowa
+
+### 1.2.41. Filozofia medycyny personalizowanej
+
+Personalizacja oznacza dostosowanie decyzji do cech biologicznych, funkcjonalnych, środowiskowych i preferencji konkretnej osoby. Nie jest dowolnym doborem terapii według intuicji. Medycyna precyzyjna wykorzystuje między innymi biomarkery i dane molekularne, podczas gdy opieka skoncentrowana na osobie uwzględnia również jej cele, zasoby i wartości.
+
+| Wymiar | Informacja | Zastosowanie |
+|---|---|---|
+| Biologiczny | Choroby, leki, alergie | Ocena bezpieczeństwa |
+| Funkcjonalny | Mobilność, tolerancja wysiłku | Dobór aktywności |
+| Psychiczny | Preferencje, obciążenie emocjonalne | Dostosowanie komunikacji |
+| Społeczny | Dostępność pomocy i środków | Wykonalność planu |
+| Duchowy | Dobrowolnie ujawnione wartości | Poszanowanie decyzji |
+
+#### Zmienność odpowiedzi
+
+Średni efekt badania nie gwarantuje identycznego efektu u każdego uczestnika. Różnice mogą wynikać z chorób współistniejących, ekspozycji, przestrzegania zaleceń i błędu pomiarowego. Nie każda obserwowana różnica stanowi jednak dowód istnienia odrębnego typu metabolicznego. Testy komercyjne wymagają oceny trafności analitycznej, trafności klinicznej i użyteczności.
+
+**Warsztat:** dwie osoby z podobnym ograniczeniem ruchowym mają odmienne warunki mieszkaniowe i cele. Przygotuj dwa plany wsparcia, zachowując te same kryteria bezpieczeństwa. Wyjaśnij, które różnice są uzasadnione, a które byłyby arbitralne.
+
+### 1.2.42. Filozofia medycyny rodzinnej i domowej
+
+Dom jest miejscem życia, nie tylko potencjalnym miejscem świadczeń. Opieka domowa może ograniczać bariery transportowe i sprzyjać ciągłości pomocy, ale wymaga oceny warunków sanitarnych, bezpieczeństwa, prywatności i dostępności profesjonalnego wsparcia.
+
+Rodzina może uczestniczyć w opiece za zgodą pacjenta. Pokrewieństwo nie daje automatycznego prawa do informacji zdrowotnych ani podejmowania decyzji za dorosłą osobę zdolną do wyrażenia zgody.
+
+#### Plan ciągłości opieki
+
+| Element | Pytanie organizacyjne |
+|---|---|
+| Odpowiedzialność | Kto wykonuje poszczególne czynności? |
+| Kompetencje | Które zadania wymagają kwalifikacji medycznych? |
+| Dokumentacja | Jak przekazywane są uzgodnione informacje? |
+| Bezpieczeństwo | Jak rozpoznawane jest pogorszenie? |
+| Zastępstwo | Kto pomaga podczas nieobecności opiekuna? |
+
+```mermaid
+flowchart TD
+ A[Potrzeby osoby] --> B[Ocena warunków domowych]
+ B --> C[Uzgodnienie zakresu pomocy]
+ C --> D[Podział odpowiedzialności]
+ D --> E[Realizacja i obserwacja]
+ E --> F{Zmiana stanu?}
+ F -->|Tak| G[Kontakt z właściwym specjalistą]
+ F -->|Nie| E
+```
+
+**Przypadek:** po wypisie ze szpitala pacjent wymaga pomocy w codziennych czynnościach. Rodzina chce samodzielnie modyfikować farmakoterapię. Należy rozdzielić wsparcie organizacyjne od decyzji medycznych i zapewnić kontakt z osobą uprawnioną do oceny leczenia.
+
+### 1.2.43. Filozofia medycyny środowiskowej i społecznej
+
+Zdrowie populacji zależy od warunków życia oraz rozkładu zasobów. Interwencja skierowana wyłącznie do jednostki może mieć ograniczony efekt, jeżeli utrzymuje się przyczyna środowiskowa. Przykładowo edukacja o aktywności nie usuwa braku bezpiecznych chodników, a porada żywieniowa nie rozwiązuje problemu niedostępności żywności.
+
+#### Projektowanie programu społecznego
+
+Należy określić populację, problem, mechanizm interwencji, zasoby, wskaźniki procesu i wyniku. Liczba uczestników nie jest sama w sobie dowodem poprawy zdrowia. Wskaźniki powinny uwzględniać również dostępność dla osób z niepełnosprawnościami i osób zagrożonych wykluczeniem.
+
+| Wskaźnik | Przykład |
+|---|---|
+| Zasięg | Odsetek grupy docelowej objętej programem |
+| Proces | Odsetek zrealizowanych zajęć |
+| Wynik | Zmiana uzgodnionego miernika funkcji |
+| Równość | Dostępność dla grup o różnych potrzebach |
+| Bezpieczeństwo | Zdarzenia niepożądane i reakcja na nie |
+
+**Zadanie:** zaprojektuj lokalny program zapobiegania upadkom. Uwzględnij edukację, dostępność transportu, ocenę zagrożeń mieszkaniowych i współpracę z profesjonalistami. Nie obiecuj zmniejszenia liczby upadków bez późniejszej ewaluacji.
+
+### 1.2.44. Filozofia medycyny charytatywno-opiekuńczej
+
+Pomoc charytatywna powinna odpowiadać na rzeczywistą potrzebę, zachowywać godność osoby i nie uzależniać dostępu od wdzięczności, przekonań religijnych ani publicznego ujawnienia sytuacji życiowej. Nieodpłatność nie zwalnia z odpowiedzialności za bezpieczeństwo.
+
+#### Organizacja pomocy
+
+Rozdzielenie darowizn, kosztów programu i indywidualnych decyzji o przyznaniu wsparcia ogranicza konflikty interesów. Kryteria dostępu powinny być przejrzyste, a dane beneficjentów chronione. Wolontariusz powinien znać granice swoich zadań, zasady zgłaszania incydentów i osobę odpowiedzialną za nadzór.
+
+| Ryzyko | Zabezpieczenie |
+|---|---|
+| Uzależnienie pomocy od wyznania | Równe kryteria dostępu |
+| Przekroczenie kompetencji | Szkolenie i nadzór |
+| Naruszenie prywatności | Minimalizacja danych |
+| Wypalenie opiekunów | Zastępstwa i odpoczynek |
+| Nieprzejrzyste wydatki | Dokumentacja i kontrola |
+
+Chrześcijańskie miłosierdzie może stanowić motywację służby, ale nie zastępuje wymogów prawnych dotyczących działalności leczniczej, ochrony danych czy kwalifikacji zawodowych. Działania organizacji należy oceniać według ich rzeczywistego charakteru, a nie wyłącznie deklarowanej nazwy.
+
+### 1.2.45. Filozofia medycyny paliatywnej
+
+Opieka paliatywna koncentruje się na jakości życia osób z ciężką chorobą i ich bliskich. Może współistnieć z leczeniem ukierunkowanym na chorobę. Koncepcja bólu totalnego obejmuje cierpienie fizyczne, psychiczne, społeczne i duchowe.
+
+#### Komfort i proporcjonalność
+
+Priorytety mogą się zmieniać wraz z przebiegiem choroby. Działanie wymagające znacznego wysiłku może być nieproporcjonalne, nawet jeżeli wcześniej służyło rehabilitacji. Ocena komfortu wymaga uwzględnienia zdolności komunikowania potrzeb, a przy zaburzeniach świadomości również obserwacji przez odpowiednio przygotowany personel.
+
+| Potrzeba | Wsparcie |
+|---|---|
+| Ból i duszność | Kontakt z zespołem medycznym, realizacja uzgodnionej opieki |
+| Lęk | Spokojna obecność, profesjonalna pomoc |
+| Intymność | Poszanowanie granic i prywatności |
+| Duchowość | Dobrowolny kontakt z duszpasterzem |
+| Obciążenie rodziny | Informacja, odpoczynek i pomoc praktyczna |
+
+**Przypadek:** pacjent odmawia kolejnej sesji masażu, ponieważ jest zmęczony. Należy respektować odmowę i zapytać o preferowaną formę wsparcia. Nie należy traktować rezygnacji z zabiegu jako braku woli życia.
+
+### 1.2.46. Filozofia długowieczności i zdrowego starzenia
+
+Długowieczność oznacza długość życia, natomiast zdrowe starzenie koncentruje się na utrzymaniu zdolności funkcjonalnych i dobrostanu. Wydłużenie życia nie jest równoważne wydłużeniu okresu samodzielności.
+
+#### Biologia starzenia
+
+Zmiany związane ze starzeniem obejmują między innymi zaburzenia proteostazy, dysfunkcję mitochondriów, starzenie komórkowe i zmiany komunikacji międzykomórkowej. Są to obszary badań, a nie lista mechanizmów, które można niezależnie odwrócić za pomocą suplementów. Wyniki badań na zwierzętach nie przesądzają o wydłużeniu życia ludzi.
+
+| Obszar | Cel praktyczny |
+|---|---|
+| Siła mięśniowa | Utrzymanie samodzielności |
+| Równowaga | Ograniczanie ryzyka upadków |
+| Odżywienie | Zapobieganie niedożywieniu |
+| Funkcje poznawcze | Uczestnictwo i odpowiednia diagnostyka zmian |
+| Relacje | Ograniczenie izolacji |
+| Farmakoterapia | Przegląd leków przez uprawnionego specjalistę |
+
+Biologiczny wiek szacowany na podstawie markerów nie jest tożsamy z rokowaniem konkretnej osoby. Należy unikać reklam obiecujących odmłodzenie narządów lub gwarantowane wydłużenie życia.
+
+### 1.2.47. Integracja medycyny naturalnej, tradycyjnej i konwencjonalnej
+
+Integracja jest procesem koordynowania metod na podstawie celów pacjenta, dowodów, bezpieczeństwa i kompetencji. Nie oznacza równoważności wszystkich teorii ani zastępowania leczenia o potwierdzonej skuteczności metodą o nieznanym działaniu.
+
+#### Macierz decyzji
+
+| Dowody korzyści | Ryzyko | Decyzja dydaktyczna |
+|---|---|---|
+| Wiarygodne dla wskazania | Akceptowalne | Rozważyć w odpowiednim zakresie kompetencji |
+| Niepewne | Niewielkie | Omówić niepewność i monitorować, jeżeli zasadne |
+| Niepewne | Znaczne | Nie wdrażać bez odpowiedniego uzasadnienia |
+| Dowody braku korzyści | Dowolne | Nie przedstawiać jako skutecznego leczenia |
+
+```mermaid
+flowchart TD
+ A[Cel pacjenta] --> B[Ocena stanu i dotychczasowej opieki]
+ B --> C[Ocena dowodów dla metody]
+ C --> D[Interakcje i przeciwwskazania]
+ D --> E{Korzyść uzasadniona?}
+ E -->|Nie| F[Alternatywa lub odstąpienie]
+ E -->|Tak| G[Uzgodnienie z pacjentem i zespołem]
+ G --> H[Monitorowanie wyników]
+ H --> C
+```
+
+Plan integracyjny powinien określać, kto odpowiada za diagnostykę, farmakoterapię, rehabilitację, pielęgnację i wsparcie duchowe. Wspólny cel nie znosi odrębności kwalifikacji.
+
+### 1.2.48. Etyka i odpowiedzialność zawodowa naturopaty
+
+Odpowiedzialność obejmuje jakość informacji, granice kompetencji, bezpieczeństwo, poufność i sposób reagowania na błędy. Uczciwa reklama nie może wykorzystywać lęku ani przedstawiać niepewnych efektów jako gwarantowanych.
+
+#### Konflikt interesów
+
+Sprzedaż preparatu rekomendowanego podczas konsultacji może tworzyć konflikt interesów. Należy ujawnić powiązanie finansowe, przedstawić alternatywy i unikać uzależniania pomocy od zakupu. Dokumentacja powinna odróżniać obserwacje, wypowiedzi pacjenta, hipotezy i decyzje specjalistów.
+
+| Zasada | Zachowanie |
+|---|---|
+| Kompetencja | Odmowa czynności wykraczającej poza kwalifikacje |
+| Rzetelność | Informacja o ograniczeniach dowodów |
+| Poufność | Ochrona danych i intymności |
+| Odpowiedzialność | Reakcja na incydent i dokumentacja |
+| Autonomia | Poszanowanie odmowy i wyboru |
+
+**Ćwiczenie:** przeanalizuj reklamę obiecującą wyleczenie wielu chorób jednym urządzeniem. Wskaż twierdzenia wymagające dowodów, ryzyko opóźnienia leczenia i sposób poprawienia komunikatu. Szczegółowe obowiązki prawne wymagają odrębnej aktualnej analizy.
+
+### 1.2.49. Zintegrowane studia przypadków
+
+Poniższe przypadki są fikcyjnymi zadaniami dydaktycznymi, nie indywidualnymi zaleceniami leczniczymi.
+
+#### A. Przewlekły ból i ograniczenie aktywności
+
+Osoba ogranicza spacery z powodu bólu i obawia się ruchu. Zadanie polega na ustaleniu potrzeby oceny medycznej, identyfikacji celu funkcjonalnego oraz zaproponowaniu współpracy z fizjoterapeutą. Nie należy przypisywać bólu wyłącznie emocjom ani automatycznie proponować intensywnego masażu.
+
+#### B. Wielolekowość i fitoterapia
+
+Osoba przyjmuje kilka leków i chce rozpocząć stosowanie ekstraktu roślinnego. Uczestnik sporządza listę produktów, identyfikuje potrzebę konsultacji farmaceutycznej i wyjaśnia, dlaczego nie wolno samodzielnie odstawiać zaleconych leków.
+
+#### C. Opieka domowa i ryzyko niedożywienia
+
+Osoba starsza traci masę ciała i ma trudności z przygotowaniem posiłków. Należy uwzględnić ocenę medyczną, dostępność żywności, możliwość zaburzeń połykania oraz wsparcie rodziny. Restrykcyjna dieta oczyszczająca jest nieodpowiednim rozwiązaniem.
+
+#### D. Potrzeby duchowe w chorobie
+
+Pacjent prosi o modlitwę przed zabiegiem. Uczestnik uzgadnia dobrowolny charakter praktyki, prywatność i współpracę z personelem. Nie obiecuje efektu klinicznego i nie opóźnia niezbędnych czynności.
+
+#### E. Nagłe pogorszenie podczas ćwiczeń
+
+Osoba zgłasza nagły ból w klatce piersiowej i ciężką duszność. Należy przerwać aktywność, wezwać pomoc ratunkową i postępować zgodnie z zasadami pierwszej pomocy oraz instrukcjami dyspozytora. Nie podejmuje się prób leczenia objawów olejkami, masażem ani stymulacją elektryczną.
+
+#### Karta analizy
+
+Dla każdego przypadku określ: potrzeby, ryzyko, granice kompetencji, wymagane konsultacje, zgodę, miernik wyniku i kryteria zakończenia wsparcia.
+
+### 1.2.50. Repetytorium i walidacja kompetencji
+
+#### Pytania kontrolne
+
+1. Czym różni się naturalność od bezpieczeństwa?
+2. Jak działa ujemne sprzężenie zwrotne?
+3. Czym różni się allostaza od homeostazy?
+4. Dlaczego regeneracja nie zawsze odtwarza pierwotną strukturę?
+5. Jakie są ograniczenia interpretacji neuroplastyczności?
+6. Dlaczego odporność wymaga regulacji, a nie wyłącznie pobudzania?
+7. Jak światło synchronizuje rytmy biologiczne?
+8. Czym jest hormeza i jakie są jej ograniczenia?
+9. Jak odróżnić odpoczynek od bezczynności?
+10. Jakie czynniki wpływają na bezpieczeństwo żywienia?
+11. Co oznacza model FITT?
+12. Czym różni się zagrożenie od ryzyka?
+13. Jak oceniać rezerwę funkcjonalną?
+14. Kiedy wsparcie psychiczne wymaga interwencji specjalisty?
+15. Czym różni się samotność od izolacji?
+16. Jak rozpoznawać potrzeby duchowe bez narzucania przekonań?
+17. Jak godność osoby wpływa na organizację opieki?
+18. Jak zapobiegać nadmiernemu wyręczaniu pacjenta?
+19. Czym różnią się mycie, dezynfekcja i sterylizacja?
+20. Jakie szkody mogą wynikać z badań przesiewowych?
+21. Czym różni się rehabilitacja od prehabilitacji?
+22. Dlaczego ekstrakty z tej samej rośliny nie są równoważne?
+23. Jakie ryzyka wiążą się z olejkami eterycznymi?
+24. Jakie parametry tworzą dawkę mechaniczną masażu?
+25. Dlaczego parametry fizyczne nie dowodzą skuteczności klinicznej?
+26. Jak zanurzenie wpływa na organizm?
+27. Czym różni się irradiancja od ekspozycji promienistej?
+28. Czym różni się rejestracja sygnału elektrycznego od stymulacji?
+29. Jak rozdzielić pojęcia energii fizycznej i duchowości?
+30. Jak oceniać wyniki muzykoterapii?
+31. Jak dostosować ćwiczenia psychofizyczne?
+32. Co uzasadnia personalizację opieki?
+33. Jak organizować ciągłość pomocy domowej?
+34. Jak oceniać skuteczność programu społecznego?
+35. Jak chronić godność beneficjenta pomocy charytatywnej?
+36. Co oznacza ból totalny?
+37. Czym różni się długowieczność od zdrowego starzenia?
+38. Jak oceniać integrację metod?
+39. Jak rozpoznawać konflikt interesów?
+40. Jak postępować przy objawach alarmowych?
+
+#### Proponowana walidacja
+
+| Zadanie | Punkty |
+|---|---:|
+| Test wiedzy biologicznej i filozoficznej | 20 |
+| Krytyczna analiza twierdzenia zdrowotnego | 20 |
+| Symulacja rozmowy i świadomej zgody | 20 |
+| Projekt bezpiecznego planu wsparcia | 20 |
+| Rozpoznanie ryzyka i właściwa reakcja | 20 |
+
+Proponowany próg zaliczenia wynosi 70 punktów ze 100. Błąd krytyczny dotyczący bezpieczeństwa wymaga korekty i ponownej walidacji odpowiedniej umiejętności niezależnie od wyniku sumarycznego. Jest to wewnętrzna propozycja dydaktyczna, nie państwowy egzamin zawodowy.
+
 ## Zestawienie krytyczne
 
 | Zagadnienie | Wiedza potwierdzona | Pytania wymagające badań | Standard bezpieczeństwa |
