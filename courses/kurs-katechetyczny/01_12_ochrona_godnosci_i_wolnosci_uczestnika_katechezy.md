@@ -78,3 +78,40 @@ Ochrona godności wymaga nie tylko deklaracji, lecz także procedur, szkoleń i 
 
 **Ćwiczenie:** Opracuj kwartalną kartę kontroli i przypisz odpowiedzialność za poprawki.
 
+## 2. Przebieg analityczny
+
+| Zagadnienie | Zadanie praktyczne | Kryterium |
+|---|---|---|
+| Godność osoby | Przeanalizuj regulamin zajęć pod kątem języka stygmatyzującego. | Poprawność źródłowa i uzasadnienie |
+| Wolność sumienia | Zaprojektuj ćwiczenie o sumieniu oparte na fikcyjnym kazusie. | Poprawność źródłowa i uzasadnienie |
+| Prawa dziecka | Przygotuj dostosowaną do wieku informację o prawie zgłoszenia problemu. | Poprawność źródłowa i uzasadnienie |
+| Ochrona przed przemocą | Przećwicz neutralny zapis faktów bez sugerowania odpowiedzi dziecku. | Poprawność źródłowa i uzasadnienie |
+| Granice kontaktu | Opracuj zasady komunikacji grupowej i indywidualnej. | Poprawność źródłowa i uzasadnienie |
+| Dane osobowe | Zredukuj formularz rejestracji do danych niezbędnych. | Poprawność źródłowa i uzasadnienie |
+| Dostępność | Przygotuj tekstową alternatywę diagramu i sprawdź kolejność nagłówków. | Poprawność źródłowa i uzasadnienie |
+| Ocena bez upokorzenia | Zamień trzy oceny personalne na komentarze do konkretnych zadań. | Poprawność źródłowa i uzasadnienie |
+| Prawo do skargi | Zaprojektuj mapę zgłoszeń z alternatywną drogą kontaktu. | Poprawność źródłowa i uzasadnienie |
+| Granice pomocy duchowej | Rozpoznaj właściwe skierowanie w trzech fikcyjnych sytuacjach. | Poprawność źródłowa i uzasadnienie |
+| Dobrowolność świadectwa | Przygotuj alternatywne zadanie oparte na tekście źródłowym. | Poprawność źródłowa i uzasadnienie |
+| Audyt organizacyjny | Opracuj kwartalną kartę kontroli i przypisz odpowiedzialność za poprawki. | Poprawność źródłowa i uzasadnienie |
+
+### Schemat pracy ze źródłem
+
+```mermaid
+flowchart TD
+ A[Pytanie] --> B[Źródło pierwotne]
+ B --> C[Kontekst]
+ C --> D[Interpretacja]
+ D --> E[Zastosowanie]
+ E --> F[Kontrola i korekta]
+```
+
+### Schemat planowania lekcji
+
+```mermaid
+flowchart LR
+ A[Cel] --> B[Materiał]
+ B --> C[Ćwiczenie]
+ C --> D[Informacja zwrotna]
+ D --> E[Poprawa]
+```
