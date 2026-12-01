@@ -255,6 +255,44 @@ Tradycyjny model lectio divina obejmuje czytanie, medytację, modlitwę i kontem
 
 
 
+### 26. Geografia i historia narracji biblijnej
+
+Nazwy miejsc w Biblii mają znaczenie historyczne i literackie. Wędrówki patriarchów, wyjście z Egiptu, wygnanie babilońskie i działalność apostolska należą do odmiennych kontekstów. Mapa dydaktyczna powinna rozróżniać lokalizacje dobrze poświadczone od identyfikacji dyskusyjnych. Nie należy przedstawiać rekonstrukcji trasy jako pewnego wyniku badań, gdy źródła pozostają niejednoznaczne.
+
+| Kontekst | Tekst | Zadanie |
+|---|---|---|
+| Wygnanie | 2 Krl 25 | Rozpoznaj zmianę polityczną |
+| Powrót | Ezd 1 | Porównaj sytuację wspólnoty |
+| Misja apostolska | Dz 16 | Odczytaj kolejność miejsc |
+
+### 27. Chronologia a kolejność kanoniczna
+
+Kolejność ksiąg nie jest prostym kalendarzem ich powstawania. Listy Pawłowe umieszczono po Dziejach Apostolskich, choć część z nich powstała wcześniej niż ostateczna redakcja Ewangelii. Należy odróżniać czas opisywanego wydarzenia, powstawania tradycji i redakcji tekstu. Datowania historycznoliterackie często mają charakter przybliżony.
+
+### 28. Cytaty Starego Testamentu w Nowym
+
+Autorzy Nowego Testamentu wykorzystują teksty wcześniejsze w argumentacji i interpretacji wydarzeń. Cytat może odpowiadać greckiej tradycji Septuaginty, a nie dosłownie współczesnemu przekładowi hebrajskiego tekstu. Porównanie Hbr 10,5–7 z Ps 40 pomaga dostrzec znaczenie tradycji tekstualnej. Wniosek teologiczny wymaga uwzględnienia sposobu użycia cytatu przez autora.
+
+### 29. Rozróżnienie przekładu i parafrazy
+
+Przekład dąży do oddania znaczenia tekstu w innym języku; parafraza może świadomie upraszczać lub rozwijać wypowiedź. W katechezie dla dzieci parafraza bywa pomocna, lecz powinna być oznaczona. Przy analizie dogmatycznej należy wrócić do uznanego wydania i sprawdzić kontekst.
+
+**Przypadek:** Uczestnik cytuje popularną grafikę jako werset biblijny. Prowadzący prosi o siglum i porównanie z wydaniem Biblii. Jeżeli grafika zawiera parafrazę, oznacza ją jako taką.
+
+### 30. Pismo Święte i Tradycja apostolska
+
+| Pojęcie | Odniesienie |
+|---|---|
+| Pismo | Natchnione księgi |
+| Tradycja | Przekaz apostolski |
+| Magisterium | Autentyczna interpretacja depozytu wiary |
+
+Dei Verbum 9–10 przedstawia wzajemną relację Pisma, Tradycji i Urzędu Nauczycielskiego. Magisterium służy słowu Bożemu, nie stoi ponad nim. Nie należy utożsamiać każdej praktyki lokalnej z Tradycją apostolską.
+
+### 31. Warsztat egzegezy tekstu sakramentalnego
+
+Uczestnik wybiera Jk 5,14–15, identyfikuje adresatów, czasowniki i podmioty czynności, następnie porównuje tekst z KKK 1510–1513. Wynik rozdziela obserwację tekstualną, interpretację teologiczną i normę liturgiczną. Nie wyprowadza z pojedynczego wersetu szczegółowej procedury medycznej ani obietnicy określonego wyniku klinicznego.
+
 ## 3. Przebieg dydaktyczny
 
 ### Warsztaty i pytania kontrolne
@@ -323,7 +361,7 @@ Tradycyjny model lectio divina obejmuje czytanie, medytację, modlitwę i kontem
 
 ### Stan jakości
 
-- 25 zagadnień, 12 pytań, 3 diagramy i 6 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
+- 31 zagadnień, 12 pytań, 3 diagramy i 8 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
 - Bibliografia wstępna; adresy i wydania wymagają weryfikacji.
 - Dodano trzy krótkie przypadki i konkretny materiał wideo; pełna recenzja nagrań i test Moodle pozostają otwarte.
 - Nie osiągnięto docelowej objętości 50 000 znaków; materiał pozostaje w opracowaniu.
