@@ -362,3 +362,38 @@ Należy pytać o zwyczaje, język i preferencje bez zakładania, że każda osob
 W ustalonym momencie pacjent i zespół porównują mierzalne wyniki z pierwotnym celem. Rozdziela się zmianę objawów, naturalną zmienność, jednoczesne interwencje i potencjalną szkodę. **Studium:** po czterech tygodniach poprawił się sen, lecz pojawiły się zawroty głowy; potrzebna jest ocena objawu i możliwych działań niepożądanych, a nie bezwarunkowa kontynuacja planu.
 
 **Pytania kontrolne:** Jak odnotować zdarzenie niepożądane? Kiedy przerwać interwencję?
+
+
+## 1.10.31. Plan opieki w schorzeniach przewlekłych
+
+Plan powinien uwzględniać diagnozy potwierdzone przez uprawniony personel, potrzeby pacjenta i ryzyko wynikające z leczenia. Dane o objawach, lekach i dostępności świadczeń trzeba uzgodnić z osobą korzystającą z opieki. **Przypadek:** pacjent ma nadciśnienie i ograniczoną mobilność; ustalano dotąd cele wyłącznie dotyczące ciśnienia. Do planu dołącza się jego cel: samodzielny dojazd do biblioteki. Nie wolno z tego wyprowadzać uprawnienia do zmiany farmakoterapii.
+
+**Sprawdzenie wiedzy:** Jak sprawdzić, czy cel pacjenta jest reprezentowany? Jak rozdzielić wsparcie od diagnozowania?
+
+
+## 1.10.32. Planowanie przejść między miejscami opieki
+
+Wypis ze szpitala, powrót do domu i wizyta kontrolna to punkty zwiększonego ryzyka utraty informacji. Należy odnotować listę leków według dokumentacji, kontakt do podmiotu prowadzącego, datę kontroli oraz sygnały pogorszenia wymagające pomocy. **Ćwiczenie:** porównaj listę preparatów przed hospitalizacją i po wypisie oraz oznacz rozbieżności do rozstrzygnięcia przez lekarza lub farmaceutę.
+
+**Sprawdzenie wiedzy:** Kto wyjaśnia sprzeczne listy leków? Jak potwierdzić zrozumienie planu wypisu?
+
+
+## 1.10.33. Współpraca z opiekunem nieformalnym
+
+Opiekun może pomagać w codziennym funkcjonowaniu, ale ma własne potrzeby zdrowotne i granice dyspozycyjności. Zgoda osoby chorej jest warunkiem przekazywania jej informacji w zwykłych sytuacjach. **Przypadek:** córka pomaga w zakupach i przypominaniu wizyt, ale nie może codziennie wykonywać czynności opiekuńczych. Plan obejmuje kontakt z właściwymi usługami wsparcia zamiast milczącego przerzucenia obowiązków na rodzinę.
+
+**Sprawdzenie wiedzy:** Jak rozpoznać przeciążenie opiekuna? Jak szanować autonomię pacjenta?
+
+
+## 1.10.34. Uwzględnianie pracy i warunków mieszkaniowych
+
+Czynniki środowiskowe obejmują ergonomię, jakość powietrza, schody, ogrzewanie oraz harmonogram pracy. Należy rozdzielać obserwacje pacjenta od specjalistycznej oceny zagrożeń zawodowych i środowiskowych. **Ćwiczenie:** zbuduj mapę barier funkcjonowania pracownika zmianowego, po czym wybierz jedną możliwą modyfikację organizacyjną i wskaż, kiedy potrzebna jest konsultacja medycyny pracy.
+
+**Sprawdzenie wiedzy:** Jak udokumentować barierę bez stygmatyzacji? Kiedy konieczna jest ocena specjalistyczna?
+
+
+## 1.10.35. Model długofalowego monitorowania potrzeb
+
+Przegląd celów należy planować według ryzyka i możliwości pacjenta: częściej po zmianie leczenia lub pogorszeniu stanu, rzadziej przy stabilnym przebiegu. W protokole zapisz dane wejściowe, wynik istotny dla osoby, źródło danych, datę i odpowiedzialność. **Studium:** pacjent prowadzi dziennik aktywności, ale narastają u niego obrzęki; monitoring stylu życia nie może opóźniać oceny nowego objawu.
+
+**Sprawdzenie wiedzy:** Co wyznacza częstość kontroli? Jak postąpić w razie nowego objawu?
