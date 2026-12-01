@@ -1,6 +1,6 @@
 # 1.1. Definicja katechezy w teologii katolickiej
 
-> Status: wersja robocza — przebieg merytoryczny rozpoczęty. Wymaga rozszerzenia, weryfikacji źródeł i multimediów oraz audytu przed publikacją.
+> Status: po kontroli strukturalnej i częściowej kontroli źródłowej; pełny odsłuch multimediów i weryfikacja pozostałych odwołań oczekują.
 
 ## 1. Przedmiot i cel lekcji
 
@@ -574,6 +574,11 @@ Metadane i opisy sprawdzono 01.12.2026 w publicznym indeksie YouTube. Drugi mate
 
 **Warsztat:** po zapoznaniu się z pierwszym materiałem uczestnik identyfikuje dwie trudności nauczania szkolnego i proponuje metody ich rozwiązania bez obwiniania dzieci. Na podstawie drugiego przygotowuje adaptację jednej metody dla grupy przedszkolnej, określając efekt poznawczy, zasady bezpieczeństwa, sposób uwzględnienia różnic rozwojowych i alternatywę dla dziecka z ograniczeniem sprawności ruchowej. Wnioski zestawia z KPK 779 oraz kan. 84–85 Księgi IVa. Ocena dotyczy adekwatności metody, nie deklaracji religijnych dziecka.
 
-## 46. Stan prac
+## 46. Audyt redakcyjny i stan prac
 
-Pogłębiono chrystocentryzm, pedagogikę patrystyczną, epistemologię, warsztaty i organizację Moodle. Osiągnięto minimalną objętość tekstu. Preferowana objętość 80 000 znaków pozostaje celem dalszego pogłębienia. Rozpoczęto przebieg multimedialny: dziesięć materiałów z rozpoznanymi metadanymi. Pełna weryfikacja nagrań, dalsza selekcja, bibliografia i audyt końcowy pozostają do wykonania.
+Kontrola 1.12.2026: 46 kolejnych nagłówków głównych, 19 tabel, cztery domknięte bloki Mermaid i 10 unikalnych adresów YouTube. Sprawdzono numerację nagłówków oraz zgodność podstawowych tez o katechezie z oficjalnymi tekstami:
+
+- [Jan Paweł II, Catechesi tradendae, 18–22, 27, 30](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html): systematyczność, dojrzewanie wiary, integralność przekazu i powiązanie życia z nauką.
+- [Kodeks prawa kanonicznego, kan. 773–780, tekst łaciński](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIII_la.html) oraz [tekst angielski ze wskazaniem nowelizacji](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann756-780_en.html): odpowiedzialność pasterzy, rodziców i przygotowanie katechetów. Przy omawianiu kan. 775 §2 należy uwzględnić zmianę z 2022 r.
+
+Kontrola strukturalna nie jest dowodem poprawnego renderowania w Moodle ani potwierdzeniem dostępności filmów. Pozostaje sprawdzenie wszystkich odwołań do ksiąg, kompletności bibliografii oraz treści i napisów nagrań. Nie stwierdzono na podstawie tych źródeł formalnego uznania repozytorium Objawienie przez Stolicę Apostolską. Materiał nie jest jeszcze oznaczony jako ukończony.
