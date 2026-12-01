@@ -262,17 +262,26 @@ Przy porównywaniu tradycji chrześcijańskich należy przytoczyć ich autentycz
 
 ### 19. Prawo naturalne, godność i wolność wyboru
 
+**Warsztat interpretacji i zastosowania:** Prawo naturalne w ujęciu KKK 1954–1960 odnosi się do uczestnictwa rozumu człowieka w porządku moralnym. Nie jest prostym opisem zachowań występujących w przyrodzie. Z faktu, że określone zachowanie jest powszechne, nie wynika jeszcze jego moralna słuszność. W warsztacie uczestnik rozpatruje argument dotyczący opieki nad osobą zależną: rozpoznaje dobro osoby, obowiązek opiekuna i możliwe ograniczenia jego zasobów. Następnie odróżnia normę moralną od konkretnego obowiązku prawnego. Ocena argumentu wymaga wskazania przesłanki normatywnej, a nie tylko przytoczenia obserwacji. W przypadku sporu o zastosowanie normy należy rozważyć, czy różnica dotyczy samego dobra, faktów czy proporcjonalności działania.
+
+
 W tradycji prawa naturalnego człowiek jest istotą rozumną i moralnie odpowiedzialną. Normy etyczne podejmują problem dobra osoby oraz wspólnoty, a konkretna ocena musi respektować fakty i granice praw. Nie należy utożsamiać autorskiej hierarchii symbolicznej ze skutkiem prawnym w porządku państwowym lub kanonicznym bez odpowiedniej podstawy prawnej.
 
 **Praktyczne zastosowanie:** Przedstawiony model rodowy porównaj z prawami indywidualnymi i obowiązkiem ochrony słabszych. Rozpoznaj część symboliczną, etyczną i prawną.
 
 ### 20. Spór sumienia i zasada szacunku dla osoby
 
+**Warsztat interpretacji i zastosowania:** Spór sumienia może dotyczyć zarówno oceny czynu, jak i obowiązku udziału w działaniu innej osoby. Nie należy utożsamiać odmowy współudziału z prawem do narzucania własnej decyzji wszystkim zainteresowanym. W przykładzie pracownik odmawia wykonania zadania, które uważa za moralnie niedopuszczalne. Analiza obejmuje charakter zadania, zakres obowiązków, możliwość zastępstwa, konsekwencje dla innych oraz właściwe przepisy. Wniosek teologiczny nie zastępuje rozstrzygnięcia prawnego. Katecheta pomaga nazwać konflikt, ale nie obiecuje zwolnienia z obowiązku na podstawie samego powołania się na sumienie.
+
+
 W sporze moralnym prowadzący może wyjaśnić normatywne stanowisko Kościoła, przedstawić jego uzasadnienie i odpowiedzieć na pytania. Nie ma jednak podstaw do upokarzania rozmówcy, ujawniania prywatnych informacji lub wymuszania deklaracji. Rozmowa nad trudnym przypadkiem może zakończyć się uczciwym wskazaniem nierozstrzygniętej kwestii, bez udawanej jednomyślności.
 
 **Praktyczne zastosowanie:** Dwie osoby inaczej oceniają moralny dylemat. Każda ma wskazać przesłanki i możliwe szkody. Prowadzący ocenia argumentację, nie etykietuje uczestników.
 
 ### 21. Sumienie a decyzje kliniczne
+
+**Warsztat interpretacji i zastosowania:** W decyzji klinicznej należy odróżnić wartości pacjenta od oceny wskazań medycznych. Pacjent może potrzebować rozmowy o konsekwencjach leczenia, a personel powinien przekazać zrozumiałe informacje o ryzyku, korzyściach i alternatywach zgodnie z właściwym prawem. Wsparcie duszpasterskie może pomóc w refleksji nad wartościami, lecz nie zastępuje świadomej zgody ani konsultacji medycznej. Przykład: osoba obawia się zabiegu ze względów religijnych. Prowadzący nie nakazuje przerwania leczenia, lecz proponuje rozmowę z zespołem medycznym i kompetentnym duszpasterzem. W nagłym zagrożeniu zdrowia pierwszeństwo ma właściwa pomoc ratunkowa.
+
 
 #### Tabela. Nauczanie a opieka specjalistyczna
 
@@ -293,6 +302,9 @@ W sprawach zdrowotnych przekonania duchowe i religijne mogą wpływać na rozumi
 **Praktyczne zastosowanie:** Osoba pyta, czy zamiast leczenia wystarczy modlitwa. Prowadzący uznaje znaczenie praktyki religijnej i wyraźnie wskazuje, że potrzebna jest odpowiednia konsultacja medyczna.
 
 ### 22. Rozum i sumienie wobec dezinformacji
+
+**Warsztat interpretacji i zastosowania:** Dezinformacja religijna często wykorzystuje autentyczny cytat pozbawiony kontekstu, fałszywe przypisanie autorstwa lub montaż nagrania. Procedura sprawdzenia zaczyna się od ustalenia pierwotnego dokumentu, daty i autora. Następnie porównuje się pełny fragment z rozpowszechnianą wersją. W przypadku twierdzenia o rzekomym cudownym działaniu leczniczym potrzebne są inne źródła niż przy ustalaniu normy liturgicznej. Uczestnik przygotowuje notatkę zawierającą twierdzenie, dowody, stopień pewności i informację o tym, czego nie udało się potwierdzić. Nie rozpowszechnia materiału jako prawdziwego tylko dlatego, że jest zgodny z jego oczekiwaniami.
+
 
 ![Ocena informacji — Ocena wiarygodności wymaga dotarcia do źródła, nie tylko powtórzenia popularnego przekazu.](assets/01_08_22_schemat.svg)
 
@@ -318,6 +330,9 @@ W środowisku cyfrowym przekaz religijny może być zniekształcany przez wyrwan
 
 ### 23. Wolność religijna osób zależnych i zagrożonych przemocą
 
+**Warsztat interpretacji i zastosowania:** Osoba zależna może formalnie wyrażać zgodę, a jednocześnie obawiać się utraty mieszkania, opieki lub relacji rodzinnych. Rozpoznanie przymusu wymaga uwzględnienia rzeczywistych możliwości odmowy. W zajęciach nie należy publicznie pytać o doświadczenia przemocy. Fikcyjny przypadek pozwala ocenić, czy organizator zapewnił alternatywną ścieżkę uczestnictwa, niezależny kontakt i ochronę przed odwetem. W razie ujawnienia zagrożenia prowadzący postępuje zgodnie z procedurami ochronnymi i obowiązkami prawnymi, zamiast organizować mediację z osobą podejrzewaną o przemoc.
+
+
 #### Studium 10. Ujawnienie przemocy
 
 **Stan faktyczny.** Uczestnik mówi o zagrożeniu w domu. Katecheta respektuje granice kompetencji i uruchamia procedury ochrony; nie rozwiązuje sprawy poprzez nakaz przebaczenia i pojednania.
@@ -327,6 +342,9 @@ Osoba zależna od rodziny, opiekuna, instytucji lub pracodawcy może mieć ogran
 **Praktyczne zastosowanie:** Symulacja: uczestnik przyznaje, że grozi mu kara za odmowę udziału. Prowadzący ustala bezpieczeństwo, informuje o właściwych procedurach, nie podejmuje mediacji z osobą krzywdzącą bez oceny ryzyka.
 
 ### 24. Wątpliwość, pytanie i odpowiedzialny dialog
+
+**Warsztat interpretacji i zastosowania:** Wątpliwość może dotyczyć znaczenia pojęcia, wiarygodności źródła, zgodności argumentu lub osobistego doświadczenia. Każdy rodzaj pytania wymaga innej odpowiedzi. Przykładowo pytanie o historyczność wydarzenia nie powinno być rozstrzygane wyłącznie przez ocenę pobożności pytającego. Prowadzący może wskazać różne poziomy pewności, przedstawić dokument i zaproponować dalszą lekturę. Jeżeli nie zna odpowiedzi, zapisuje pytanie i termin powrotu do niego. Takie postępowanie buduje zaufanie przez sprawdzalność, a nie przez deklarację nieomylności.
+
 
 #### Studium 1. Uczeń kwestionuje interpretację Pisma
 
