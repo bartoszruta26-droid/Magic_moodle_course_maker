@@ -558,3 +558,82 @@ Temat: sprawiedliwość i miłosierdzie. Grupa pierwsza przygotowuje medytację 
 40. Jak połączyć kontemplację, służbę i analizę w jednym spotkaniu?
 
 Źródło: Księga IVa, kan. 18–29; scenariusze są propozycjami dydaktycznymi. Szczegółowe odniesienia należy ponownie sprawdzić w audycie źródłowym.
+
+## 49. Pogłębienie metodyczne: projektowanie procesu formacji
+
+### 49.1. Diagnoza potrzeb i dobór formy posługi
+
+Punktem wyjścia jest pytanie o rzeczywisty cel spotkania. Osoba, która po raz pierwszy styka się z chrześcijaństwem, potrzebuje przede wszystkim zrozumiałego przedstawienia orędzia i możliwości zadawania pytań. Osoba przygotowująca się do sakramentu potrzebuje uporządkowanej katechezy, natomiast uczestnik celebracji może potrzebować mistagogicznego wyjaśnienia jej znaczenia. Kierownictwo duchowe wymaga osobistej, dobrowolnej decyzji i nie stanowi obowiązkowego następstwa każdego spotkania.
+
+| Obserwowalna potrzeba | Dominująca forma | Metoda | Weryfikacja |
+|---|---|---|---|
+| Pierwszy kontakt z orędziem | Ewangelizacja | Dialog i świadectwo | Uczestnik potrafi własnymi słowami opisać treść |
+| Brak uporządkowanej wiedzy | Katecheza | Nauczanie spiralne | Rozróżnia pojęcia i stosuje je w przykładach |
+| Potrzeba objaśnienia tekstu biblijnego | Przepowiadanie lub katecheza | Egzegeza i komentarz | Odróżnia tekst od interpretacji |
+| Pytania o znaczenie celebracji | Mistagogia | Analiza znaków i modlitw | Wyjaśnia związek znaku z misterium |
+| Dobrowolna prośba o rozeznanie | Kierownictwo duchowe | Rozmowa indywidualna | Rozpoznaje możliwości i samodzielnie podejmuje decyzję |
+
+Nie jest to klasyfikacja ludzi według wartości duchowej. Jedna osoba może potrzebować kilku form jednocześnie. Prowadzący uzgadnia cel, nie wyprowadza go automatycznie z wieku, pochodzenia ani deklarowanej przynależności religijnej.
+
+### 49.2. Mechanizm uczenia się: od rozpoznania do transferu
+
+Wiedza deklaratywna odpowiada na pytanie, czym jest dane pojęcie. Wiedza proceduralna dotyczy sposobu wykonania zadania. Wiedza warunkowa pozwala rozpoznać, kiedy zastosowanie danej metody jest właściwe. Katecheza przygotowująca do sakramentów wymaga wszystkich trzech rodzajów wiedzy. Zapamiętanie definicji nie dowodzi jeszcze umiejętności odróżniania katechezy od kierownictwa duchowego w rzeczywistej sytuacji.
+
+Przykład: uczestnik zna definicję mistagogii, lecz podczas rozmowy z osobą po chrzcie ogranicza się do sprawdzania wiadomości. Ćwiczenie polega na przekształceniu pytań testowych w pytania o znaczenie znaków, treść modlitw i praktyczne następstwa życia chrzcielnego. Prowadzący przedstawia model odpowiedzi, następnie uczestnik samodzielnie rozwiązuje analogiczny przypadek dotyczący bierzmowania.
+
+```mermaid
+flowchart LR
+ A["Rozpoznanie pojęcia"] --> B["Przykład i kontrprzykład"]
+ B --> C["Ćwiczenie z pomocą"]
+ C --> D["Samodzielne zastosowanie"]
+ D --> E["Informacja zwrotna"]
+ E --> F["Transfer do nowej sytuacji"]
+ F -. powtórzenie .-> B
+```
+
+Schemat dotyczy procesu uczenia się, nie pomiaru łaski ani autentyczności wiary.
+
+### 49.3. Nauczanie spiralne i stopniowanie trudności
+
+Do tego samego zagadnienia powraca się na kolejnych poziomach z rosnącą złożonością. Dziecko rozpoznaje wodę jako znak chrztu; starszy uczestnik poznaje opowiadania biblijne związane z wodą; dorosły analizuje teologię chrztu, jego skutki i normy kanoniczne. Powtórzenie nie powinno oznaczać mechanicznego odczytywania identycznego tekstu. Każdy powrót rozszerza zakres pojęcia lub zastosowanie.
+
+| Poziom | Zadanie | Oczekiwany rezultat |
+|---|---|---|
+| Rozpoznanie | Wskazanie przykładu katechezy | Poprawna identyfikacja |
+| Wyjaśnienie | Porównanie katechezy i ewangelizacji | Rozumienie różnicy celu |
+| Zastosowanie | Dobór metody do przypadku | Uzasadniona decyzja |
+| Analiza | Rozpoznanie błędów w scenariuszu | Odróżnienie kompetencji i źródeł |
+| Projektowanie | Przygotowanie spotkania | Spójny i bezpieczny plan |
+| Ewaluacja | Ocena skutków i korekta | Uzasadnione ulepszenie |
+
+### 49.4. Siedem cnót jako kryteria jakości dydaktycznej
+
+Katalog Księgi IVa można zastosować do oceny warsztatu katechety. Pobożność kieruje uwagę na służbę i szacunek dla osoby. Umiarkowanie pozwala dostosować ilość treści do możliwości uczestnika. Męstwo wspiera podejmowanie trudnych pytań bez agresji. Sprawiedliwość wymaga równych zasad i naprawiania błędów. Skrupulatność oznacza rzetelność źródłową, a nie przymusowe kontrolowanie każdej myśli. Roztropność pozwala ocenić adekwatność metody i własne kompetencje. Nadzieja podtrzymuje motywację bez składania obietnic, których prowadzący nie może spełnić.
+
+| Cnota | Wskaźnik pracy katechety | Praktyka naprawcza |
+|---|---|---|
+| Pobożność | Szacunek dla uczestników i tradycji | Wysłuchanie osoby pominiętej |
+| Umiarkowanie | Realistyczne obciążenie | Skrócenie nadmiernie długiego wykładu |
+| Męstwo | Gotowość do trudnej rozmowy | Uczciwe przyznanie niewiedzy |
+| Sprawiedliwość | Przejrzyste kryteria | Sprostowanie niesprawiedliwej oceny |
+| Skrupulatność | Sprawdzalne źródła | Poprawienie błędnego przypisu |
+| Roztropność | Adekwatny dobór metody | Konsultacja z kompetentną osobą |
+| Nadzieja | Realistyczne wspieranie rozwoju | Zaproponowanie osiągalnego następnego kroku |
+
+Wskaźniki odnoszą się do zachowań zawodowych i dydaktycznych, nie do wartości osoby ani stopnia jej uświęcenia.
+
+### 49.5. Informacja zwrotna i ochrona sumienia
+
+Informacja zwrotna powinna wskazywać konkretne zachowanie, jego konsekwencję i możliwość poprawy. Zamiast określenia uczestnika jako leniwego należy wskazać niewykonane zadanie i zapytać o przeszkody. Zamiast przypisywać pychę osobie kwestionującej interpretację, należy sprawdzić argument i źródło. Taka praktyka odpowiada zasadzie rozróżniania osoby, czynu i szkody z Księgi XCIX.
+
+W kursie internetowym nie należy wymagać publicznego opisywania grzechów, doświadczeń przemocy ani informacji o zdrowiu. Zadania można wykonywać na przypadkach fikcyjnych. Rozmowa indywidualna nie powinna być warunkiem uzyskania oceny, jeżeli jej przedmiot wykracza poza cele edukacyjne. Poufność ma granice wynikające z ochrony bezpieczeństwa i właściwego prawa; tajemnicy sakramentalnej nie wolno utożsamiać ze zwykłą poufnością rozmowy.
+
+### 49.6. Studium przypadku 10 — przygotowanie do pierwszej Komunii
+
+Rodzina zgłasza, że dziecko potrafi powtórzyć definicje, ale nie rozumie różnicy między domowym posiłkiem a Eucharystią. Katecheta nie zwiększa automatycznie liczby pytań pamięciowych. Najpierw ustala, jakie znaczenia dziecko przypisuje obu wydarzeniom. Następnie przedstawia opowiadanie o Ostatniej Wieczerzy, omawia podstawowe znaki celebracji i prosi o wyjaśnienie różnicy własnymi słowami. Rodzice otrzymują propozycję rozmowy przy wspólnym posiłku, bez inscenizowania konsekracji. Po celebracji mistagogia pomaga dziecku nazwać poznane znaczenia. Ocena dotyczy rozumienia odpowiedniego do wieku; decyzje o dopuszczeniu do sakramentu należą do właściwych osób według stosowanego prawa kościelnego.
+
+### 49.7. Projekt warsztatowy: audyt spotkania katechetycznego
+
+Zespół otrzymuje przykładowy scenariusz, w którym wykład, świadectwo, modlitwa i indywidualna rozmowa nie zostały rozróżnione. Zadaniem jest wskazanie celu każdego elementu, usunięcie niepotrzebnego przymusu, sprawdzenie źródeł i przygotowanie dostępnej alternatywy. Następnie zespół ocenia projekt według siedmiu cnót oraz siedmiu stopni jednego aktu. Wynik przedstawia w postaci krótkiego uzasadnienia zmian, nie oceny duchowości autora scenariusza.
+
+Podstawy dalszego audytu: Księga IVa, Księga XII, Księga XCIX; Catechesi tradendae 18–20; KKK 4–10 i 1075. Model wiedzy deklaratywnej, proceduralnej i warunkowej oraz nauczanie spiralne wymagają uzupełnienia bibliografii pedagogicznej. Przedstawione scenariusze są propozycjami dydaktycznymi.
