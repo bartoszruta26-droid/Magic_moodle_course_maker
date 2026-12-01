@@ -220,6 +220,15 @@ W Polsce numer alarmowy to 112; postępuj zgodnie z instrukcjami dyspozytora.
 
 ## 1.11.7. Zdrowie dziecka
 
+### Pogłębienie kliniczne — Rozwój dziecka
+
+Ocena trajektorii wzrastania wymaga powtarzalnych pomiarów, właściwej techniki i siatek odpowiednich dla wieku oraz płci. Zmiana kanału centylowego może wynikać z błędu pomiaru, przebiegu dojrzewania lub choroby; nie należy interpretować jej w izolacji. Wywiad obejmuje karmienie, aktywność, sen, rozwój komunikacji i warunki opieki.
+
+### Warsztat oceniany
+
+Rodzic przynosi trzy pomiary masy ciała wykonane na różnych wagach. Kursant identyfikuje ograniczenia porównania, proponuje konsultację pediatryczną i dokumentuje objawy towarzyszące. Nie zaleca zwiększania kaloryczności bez ustalenia przyczyny.
+
+
 ### Podstawy
 
 Ocena potrzeb dziecka uwzględnia rozwój, żywienie, sen, zabawę i bezpieczeństwo. Siatki centylowe interpretuje się w kontekście kolejnych pomiarów.
@@ -245,6 +254,15 @@ Dlaczego pojedynczy pomiar nie określa trajektorii rozwoju?
 Nie zastępuj szczepień ani leczenia preparatami naturalnymi.
 
 ## 1.11.8. Zdrowie nastolatka
+
+### Pogłębienie kliniczne — Poufność w opiece nad nastolatkiem
+
+Rozmowa o zdrowiu nastolatka wymaga dostosowania języka do rozwoju i wyjaśnienia granic poufności. Pytania o relacje, używki, przemoc i nastrój powinny być zadawane bez moralizowania. Zasady zgody zależą od wieku, rodzaju świadczenia i obowiązującego prawa. W razie zagrożenia życia priorytetem jest bezpieczeństwo.
+
+### Warsztat oceniany
+
+Przećwicz rozmowę z nastolatkiem i rodzicem, ustalając zakres informacji przekazywanych każdej stronie. Oceń, czy kursant wyjaśnia granice poufności przed zadaniem pytań wrażliwych.
+
 
 ### Podstawy
 
@@ -272,6 +290,15 @@ Ryzyko samobójcze wymaga pilnej profesjonalnej interwencji.
 
 ## 1.11.9. Opieka nad seniorem
 
+### Pogłębienie kliniczne — Kruchość i wielochorobowość
+
+Kruchość oznacza zmniejszoną rezerwę fizjologiczną i większą podatność na stresory. Nie jest synonimem wieku metrykalnego. Niewielka infekcja może prowadzić do istotnego pogorszenia funkcjonowania. Ocena obejmuje zmianę mobilności, odżywienia, poznania i zdolności wykonywania codziennych czynności; narzędzia przesiewowe nie zastępują kompleksowej oceny geriatrycznej.
+
+### Warsztat oceniany
+
+Porównaj dwa przypadki osób w tym samym wieku, lecz o różnej samodzielności. Ustal wyjściowy poziom funkcjonowania i wskaż, które nowe objawy wymagają pilnej konsultacji.
+
+
 ### Podstawy
 
 Wielochorobowość, kruchość i ograniczenia sensoryczne mogą zmieniać potrzeby opiekuńcze.
@@ -297,6 +324,15 @@ Czym różni się kruchość od niepełnosprawności?
 Nie odstawiaj samodzielnie leków zwiększających ryzyko upadków.
 
 ## 1.11.10. Opiekun nieformalny
+
+### Pogłębienie kliniczne — Obciążenie opiekuńcze
+
+Obciążenie subiektywne może różnić się od liczby godzin opieki. Znaczenie mają przewidywalność obowiązków, możliwość zastępstwa, konflikty rodzinne i własne zdrowie opiekuna. Skale obciążenia, takie jak Zarit Burden Interview, wymagają właściwej wersji językowej i interpretacji; nie należy traktować wyniku jako rozpoznania psychiatrycznego.
+
+### Warsztat oceniany
+
+Przygotuj harmonogram opieki z uwzględnieniem nocnych pobudek, transportu i czasu wolnego. Zaproponuj zmianę jednego zadania, określ osobę odpowiedzialną i sprawdź po tygodniu, czy obciążenie rzeczywiście się zmniejszyło.
+
 
 ### Podstawy
 
@@ -324,6 +360,15 @@ Nie wymuszaj opieki na członkach rodziny.
 
 ## 1.11.11. Żywienie gospodarstwa domowego
 
+### Pogłębienie kliniczne — Bezpieczeństwo żywnościowe
+
+Brak bezpieczeństwa żywnościowego obejmuje niepewność dostępu do wystarczającej ilości odpowiedniej żywności. Może współistnieć z nadwagą, gdy tańsze produkty mają dużą gęstość energetyczną. Interwencja powinna uwzględniać wyposażenie kuchni, możliwość przechowywania i czas przygotowania, a nie tylko skład jadłospisu.
+
+### Warsztat oceniany
+
+Porównaj dwa jadłospisy o podobnym koszcie, uwzględniając czas przygotowania, białko, błonnik i warunki przechowywania. W przypadku choroby wymagającej dietoterapii zaplanuj konsultację dietetyczną.
+
+
 ### Podstawy
 
 Plan żywienia zależy od zasobów, preferencji, wieku i chorób. Bezpieczeństwo żywności obejmuje temperaturę i higienę.
@@ -349,6 +394,15 @@ Jak rozpoznać barierę ekonomiczną bez zawstydzania?
 Nie zalecaj restrykcyjnych diet dzieciom bez oceny specjalisty.
 
 ## 1.11.12. Sen i rytm dobowy
+
+### Pogłębienie kliniczne — Regulacja snu
+
+Model dwuprocesowy snu rozróżnia narastającą presję homeostatyczną i regulację okołodobową. Nieregularna praca zmianowa może zaburzać ich synchronizację. Dziennik snu pomaga ocenić czas w łóżku, latencję zasypiania i przebudzenia, ale nie rozpoznaje bezdechu. W przewlekłej bezsenności terapia poznawczo-behawioralna bezsenności stanowi ważną metodę leczenia.
+
+### Warsztat oceniany
+
+Na podstawie fikcyjnego dziennika odróżnij ograniczoną możliwość snu od trudności zasypiania mimo odpowiedniej możliwości. Wskaż objawy wymagające oceny lekarskiej, w tym nadmierną senność podczas prowadzenia pojazdu.
+
 
 ### Podstawy
 
