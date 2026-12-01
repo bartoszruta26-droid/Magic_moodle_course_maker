@@ -1360,3 +1360,53 @@ Na podstawie rosyjskojęzycznych opracowań przygotuj fikcyjny profil osoby z og
 Zadanie: sporządź polskie streszczenie wybranego materiału, zachowując oryginalny tytuł, wskazując rodzaj dokumentu i oddzielając dane od interpretacji autora. Tłumaczenie automatyczne wymaga kontroli terminologii medycznej. Katalog programu studiów nie potwierdza uzyskania kwalifikacji przez uczestnika niniejszego kursu.
 
 **Ograniczenia kwerendy:** sprawdzono obecność materiałów w wynikach wyszukiwania i ich widoczne opisy; nie ukończono recenzji pełnych tekstów, metadanych wszystkich artykułów ani licencji. Nie kopiowano grafik ani tabel z publikacji. Strony kursów mogą zawierać materiały dostępne jedynie po zalogowaniu.
+
+
+## Bibliografia rozszerzona — kwerenda V: Chiny i porównania azjatyckie
+
+Data kwerendy: 1 grudnia 2026 r. Metadane i opisy źródeł sprawdzono w wynikach wyszukiwania. Materiały historyczne nie opisują automatycznie obecnego stanu systemów ochrony zdrowia.
+
+| Materiał | Zastosowanie dydaktyczne |
+|---|---|
+| [Cochrane China Center](https://china.cochrane.org/cochrane-china-center) | Organizacja syntezy dowodów i współpraca akademicka |
+| [Cochrane China Network](https://china.cochrane.org/network-china) | Współpraca ośrodków regionalnych, pielęgniarstwo i zdrowie publiczne |
+| Wang JY. Evidence-based medicine in China. 2019. [DOI](https://doi.org/10.1016/j.cdtm.2019.02.001) | Historyczny rozwój EBM i bariery wdrożeniowe |
+| Li Y, Sun X, Wang L. Evidence-Based Medicine in China. 2008. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7128515/) | Historia instytucjonalizacji EBM |
+| Chen Y, Wang C, Shang H, Yang K, Norris SL. Clinical practice guidelines in China. BMJ. 2018;360:j5158. [DOI](https://doi.org/10.1136/bmj.j5158) | Krytyczna ocena metodologii zaleceń |
+| Wang J, Sun R, Yang F, et al. Technical specification for developing a clinical practice guideline for the integration of traditional Chinese medicine and Western medicine. J Evid Based Med. 2024;17(4):865–873. [DOI](https://doi.org/10.1111/jebm.12654) | Metodologia integracji, przygotowanie do rozdziału 1.6 |
+| [Is traditional Chinese medicine recommended in Western medicine clinical practice guidelines in China? A systematic analysis](https://pubmed.ncbi.nlm.nih.gov/26041487/) | Historyczna analiza rekomendacji i stopniowania dowodów |
+| Koreański NI-KOM — [materiał porównawczy dotyczący zaleceń medycyny tradycyjnej w Korei, Chinach i Japonii](https://nikom.or.kr/nckm/module/practiceGuide/download.do?file_type=pdf&guide_idx=668#page=29) | Porównanie systemów oceny dowodów; analiza tabeli 3-5 |
+
+### Seminarium N — rozwój instytucjonalny medycyny opartej na dowodach
+
+Porównaj publikacje z 2008 i 2019 r. ze współczesnym opisem chińskiej sieci Cochrane. Zbuduj oś czasu instytucji i problemów metodologicznych, osobno oznaczając daty wydarzeń oraz daty publikacji. Oceń znaczenie dostępności materiałów w językach narodowych dla sprawiedliwego dostępu do wiedzy. Nie traktuj liczebności sieci badawczej ani liczby wydanych dokumentów jako bezpośredniej miary skuteczności opieki.
+
+### Seminarium O — integracja tradycji z medycyną konwencjonalną
+
+Na podstawie specyfikacji Wang i współautorów z 2024 r. oraz analizy zaleceń opublikowanej w BMJ w 2018 r. opracuj procedurę oceny interwencji komplementarnej. Rozróżnij pytanie o skuteczność od pytania o organizację współpracy. Przygotuj kryteria uwzględniające jakość badań, bezpieczeństwo, interakcje, preferencje pacjenta i dostępność alternatyw. Publikacja opisująca metodologię tworzenia zaleceń nie dowodzi skuteczności wszystkich interwencji danej tradycji.
+
+### Seminarium P — porównanie systemów rekomendacji
+
+| Obszar | Pytanie do analizy |
+|---|---|
+| Populacja | Czy kryteria włączenia pacjentów są porównywalne? |
+| Dowody | Czy dokonano systematycznego przeglądu badań? |
+| Rekomendacja | Jak uzasadniono jej siłę? |
+| Bezpieczeństwo | Czy oceniono szkody i interakcje? |
+| Wdrożenie | Czy uwzględniono miejscowe zasoby i kwalifikacje? |
+| Aktualizacja | Kiedy i w jaki sposób aktualizowano dokument? |
+
+Porównaj dokumenty z Chin, Korei i Japonii wskazane w materiale NI-KOM. Zapisz definicje stosowanych kategorii w języku źródłowym i po polsku. Nie przeliczaj automatycznie kategorii A–D na stopnie GRADE. Na zakończenie przedstaw hipotezę dotyczącą przenoszalności jednego zalecenia do polskich warunków oraz dane, których brakuje do jej oceny.
+
+### Słownik chińsko-polski
+
+| Chiński | Polski |
+|---|---|
+| 循证医学 | Medycyna oparta na dowodach |
+| 临床实践指南 | Zalecenia praktyki klinicznej |
+| 系统评价 | Przegląd systematyczny |
+| 中西医结合 | Integracja medycyny chińskiej i zachodniej |
+| 患者安全 | Bezpieczeństwo pacjenta |
+| 康复医学 | Medycyna rehabilitacyjna |
+
+Zakres tej kwerendy obejmuje Chiny i porównania wschodnioazjatyckie. Źródła indyjskie wymagają osobnej kwerendy. Nie ukończono pełnego audytu licencyjnego ani recenzji wszystkich tekstów. Nie reprodukowano tabel i ilustracji źródłowych.
