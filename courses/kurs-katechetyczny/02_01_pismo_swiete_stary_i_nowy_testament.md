@@ -137,6 +137,61 @@ Teksty o chrzcie, Eucharystii, pojednaniu, namaszczeniu, święceniach i małże
 
 **Ćwiczenie:** Zbuduj mapę tekstów biblijnych i dokumentów dla siedmiu sakramentów.
 
+### 13. Historia przekazu tekstu biblijnego
+
+Teksty biblijne były przekazywane w rękopisach przed upowszechnieniem druku. Krytyka tekstu porównuje świadectwa rękopiśmienne, przekłady starożytne i cytaty, aby ustalić możliwie dobrze uzasadnione brzmienie tekstu. Istnienie wariantów nie oznacza automatycznie dowolności interpretacji. Należy odróżnić wariant pisowni, różnicę składniową i wariant wpływający na sens.
+
+| Świadectwo | Znaczenie |
+|---|---|
+| Rękopis hebrajski | Tradycja tekstu Starego Testamentu |
+| Septuaginta | Starożytny przekład grecki i tradycja tekstualna |
+| Rękopis grecki NT | Świadectwo przekazu Nowego Testamentu |
+
+### 14. Septuaginta i Wulgata
+
+Septuaginta jest nazwą starożytnej greckiej tradycji przekładowej ksiąg żydowskich, powstającej stopniowo. Wulgata oznacza łacińską tradycję tekstu związaną przede wszystkim z pracą Hieronima i późniejszym przekazem. Nie należy przedstawiać obu zbiorów jako jednorazowych przekładów identycznego kanonu. W katechezie ich znaczenie obejmuje historię liturgii, terminologii teologicznej i recepcji tekstów.
+
+### 15. Sens dosłowny i duchowy
+
+KKK 115–119 rozróżnia sens dosłowny oraz duchowy, w tym alegoryczny, moralny i anagogiczny. Sens dosłowny nie jest tym samym co literalizm: uwzględnia zamierzone znaczenie wypowiedzi i gatunek literacki. Sens duchowy nie powinien być arbitralnym przypisywaniem symboli bez związku z tekstem i całością wiary.
+
+| Sens | Pytanie |
+|---|---|
+| Dosłowny | Co tekst komunikuje w swoim kontekście? |
+| Alegoryczny | Jak wydarzenie odczytuje się w odniesieniu do Chrystusa? |
+| Moralny | Jak tekst ukierunkowuje postępowanie? |
+| Anagogiczny | Jak odnosi się do ostatecznego celu człowieka? |
+
+### 16. Typologia a dowolna alegoryzacja
+
+Typologia odczytuje związki między wydarzeniami historii zbawienia. Przykładem jest powiązanie przejścia przez morze z chrztem w 1 Kor 10,1–2. Nie oznacza to, że każdy szczegół narracji ma ukryty odpowiednik sakramentalny. Należy wskazać podstawę tekstualną, tradycję interpretacji oraz granice wniosku.
+
+**Przypadek:** Uczestnik przypisuje każdemu przedmiotowi z opowiadania o wyjściu osobny sakrament. Katecheta prosi o wskazanie podstawy biblijnej i odróżnia twórczą analogię od normatywnej interpretacji.
+
+### 17. Problem synoptyczny
+
+Ewangelie Mateusza, Marka i Łukasza zawierają liczne wspólne perykopy i podobieństwa językowe. Badania nad ich relacjami literackimi obejmują różne hipotezy, w tym pierwszeństwo Marka i hipotezę dwóch źródeł. Hipotezy historycznoliterackie nie są dogmatami. Porównanie perykop pozwala dostrzec odmienne akcenty teologiczne bez mechanicznego ujednolicania tekstu.
+
+```mermaid
+flowchart TD
+ A[Perykopa] --> B[Mateusz]
+ A --> C[Marek]
+ A --> D[Łukasz]
+ B --> E[Porównanie słownictwa i kontekstu]
+ C --> E
+ D --> E
+```
+
+### 18. Listy apostolskie i sytuacja adresata
+
+Listy Nowego Testamentu odpowiadają na konkretne problemy wspólnot. Pierwszy List do Koryntian podejmuje między innymi podziały, praktykę Eucharystii i dary duchowe. W interpretacji należy rozpoznać argumentację autora, sytuację adresatów i związek poszczególnych zaleceń z całością listu. Pojedynczy werset nie powinien być odrywany od problemu, na który odpowiada.
+
+### 19. Lekcjonarz a układ Biblii
+
+Lekcjonarz porządkuje czytania według celebracji i okresów liturgicznych, a nie według kolejności ksiąg. Zestawienie czytań może ukazywać relacje typologiczne i tematyczne. Uczestnik powinien umieć odnaleźć perykopę zarówno w lekcjonarzu, jak i w pełnym wydaniu Biblii oraz przeczytać jej szerszy kontekst.
+
+**Przypadek:** Uczestnik zna jedynie fragment niedzielnego czytania. Odszukuje rozdział, identyfikuje początek i koniec jednostki literackiej oraz wyjaśnia, co wnosi kontekst do interpretacji liturgicznej.
+
 ## 3. Przebieg dydaktyczny
 
 ### Warsztaty i pytania kontrolne
@@ -205,7 +260,7 @@ Teksty o chrzcie, Eucharystii, pojednaniu, namaszczeniu, święceniach i małże
 
 ### Stan jakości
 
-- 12 zagadnień, 12 ćwiczeń, 12 pytań, 2 diagramy i 3 tabele rozmieszczone kontekstowo.
+- 19 zagadnień, 12 pytań, 3 diagramy i 5 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
 - Bibliografia wstępna; adresy i wydania wymagają weryfikacji.
 - Dodano trzy krótkie przypadki i konkretny materiał wideo; pełna recenzja nagrań i test Moodle pozostają otwarte.
 - Nie osiągnięto docelowej objętości 50 000 znaków; materiał pozostaje w opracowaniu.
