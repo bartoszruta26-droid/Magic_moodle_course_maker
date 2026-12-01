@@ -292,3 +292,38 @@ W ujęciu ICF należy odróżniać funkcje ciała, aktywności, uczestniczenie o
 Konferencja powinna mieć prowadzącego, osobę zapisującą decyzje, pacjenta lub przedstawiciela na właściwej podstawie i czytelne przypisanie odpowiedzialności. Każde zalecenie musi zawierać cel, wykonawcę, termin i sygnał alarmowy. **Ćwiczenie:** zaplanuj spotkanie dla osoby z przewlekłym bólem i trudnościami finansowymi; rozdziel czynności wsparcia społecznego, rehabilitacji i lekarskiej diagnostyki.
 
 **Pytania kontrolne:** Kto odpowiada za zmianę farmakoterapii? Jak uniknąć sprzecznych zaleceń?
+
+
+## 1.10.21. Ograniczenia modelu holistycznego i ryzyko pseudowyjaśnień
+
+Holizm nie uprawnia do przypisywania objawom pojedynczej przyczyny psychicznej ani do zastępowania diagnostyki chorób rozpoznaniem „zaburzeń energii”. Twierdzenia o mechanizmach należy oznaczać jako potwierdzone, hipotezy lub element tradycji. **Studium:** duszność u osoby zestresowanej wymaga oceny medycznej, zanim zostanie powiązana z lękiem. Ból w klatce piersiowej, nasilona duszność, nowe objawy neurologiczne albo zaburzenia świadomości wymagają pilnego wezwania pomocy.
+
+**Pytania kontrolne:** Dlaczego związek czasowy nie dowodzi przyczynowości? Jak komunikować brak pewności?
+
+
+## 1.10.22. Korzystanie z pomocy w kryzysie i zasada eskalacji
+
+Najpierw oceniaj, czy stan może być nagły. W przypadku utraty przytomności, udaru, ciężkiej duszności lub bólu w klatce piersiowej uruchamia się odpowiednie procedury alarmowe (w Polsce 112). Objawy niealarmowe, ale nowe i narastające, wymagają terminowej konsultacji medycznej. **Ćwiczenie symulacyjne:** odróżnij pilne przekazanie do lekarza od spokojnej rozmowy o śnie. Nie próbuj kompensować braku dostępu do diagnostyki metodami komplementarnymi.
+
+**Pytania kontrolne:** Jaki objaw wymaga pilnego działania? Jak przekazać informacje w SBAR?
+
+
+## 1.10.23. Wyznaczanie celów SMART przy niepewności klinicznej
+
+Cel musi być ważny dla pacjenta, mierzalny i możliwy do zrealizowania bez szkody. Gdy stan jest nieustalony, celem krótkoterminowym może być konsultacja i monitorowanie, nie poprawa wyniku biologicznego za wszelką cenę. **Przykład:** „przez dwa tygodnie zapiszę trzy epizody problemów ze snem i okoliczności ich wystąpienia” daje informację lepszą niż obietnica wyeliminowania bezsenności.
+
+**Pytania kontrolne:** Który element SMART określa termin? Jak zmienić cel, jeśli pojawi się pogorszenie?
+
+
+## 1.10.24. Pomiar wyników: PROM, PREM i ICF
+
+PROM opisuje wynik raportowany przez pacjenta, np. funkcję lub nasilenie dolegliwości; PREM – doświadczenie organizacji opieki, np. zrozumiałość informacji. Wskaźnik nie zastępuje indywidualnej rozmowy ani obiektywnego badania. Porównując dwa pomiary, uwzględnij zmianę stanu, błąd pomiaru, minimalną zmianę istotną klinicznie i brak odpowiedzi. **Ćwiczenie:** wybierz jeden PROM i jeden PREM do studium osoby po hospitalizacji, zapisując ograniczenia interpretacji.
+
+**Pytania kontrolne:** Czy zadowolenie z wizyty dowodzi skuteczności terapii? Jak odróżnić PROM od PREM?
+
+
+## 1.10.25. Edukacja terapeutyczna i metoda teach-back
+
+Po przekazaniu ważnej informacji poproś o opisanie własnymi słowami, co pacjent zrobi w domu i kiedy skontaktuje się z pomocą. Ocena dotyczy jakości wyjaśnienia, nie inteligencji pacjenta. **Praktyka:** uczestnik objaśnia prosty plan monitorowania, a partner odtwarza kolejność działań. Jeżeli nie rozumie, instrukcję trzeba poprawić i ponownie zweryfikować.
+
+**Pytania kontrolne:** Jak uniknąć zawstydzania pacjenta? Co jest sygnałem do ponownego objaśnienia?
