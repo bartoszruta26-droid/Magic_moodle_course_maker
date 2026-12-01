@@ -179,4 +179,32 @@ flowchart TD
 ```
 
 
+## 1.7.25. Krytyczna ocena wytycznych
+
+Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
+
+## 1.7.26. Dowody w badaniach metod komplementarnych
+
+Zaślepienie uczestnika bywa trudne w badaniach ruchu, masażu i psychoterapii. Możliwe jest jednak zaślepienie oceniającego, standaryzacja procedury i wybór adekwatnego komparatora. Kontrola uwagi i kontaktu pomaga oddzielić efekt swoisty od kontekstu. Pozorowany zabieg może sam mieć działanie fizjologiczne, dlatego interpretacja wymaga ostrożności.
+
+## 1.7.27. Badania pojedynczego pacjenta
+
+Badanie N-of-1 może wykorzystywać powtarzane okresy interwencji i porównania, gdy stan jest dostatecznie stabilny, efekt odwracalny, a okresy można bezpiecznie zaplanować. Nie nadaje się do samodzielnego odstawiania koniecznych leków ani do sytuacji nagłych. Wynik może pomóc w indywidualnej decyzji, lecz nie daje automatycznej podstawy do rekomendacji populacyjnej.
+
+## 1.7.28. Wyszukiwanie i dokumentowanie literatury
+
+Pytanie PICO należy przełożyć na synonimy, terminy indeksowane i operatory logiczne. Przykładowa kwerenda szkoleniowa: (chronic low back pain OR lumbar pain) AND (exercise OR yoga) AND (randomized OR systematic review). Należy zapisać bazę, datę, filtry i kryteria selekcji. Wyszukiwanie jedynie pozytywnych wyników narusza zasadę bezstronności.
+
+### Zasoby dydaktyczne
+
+- [Cochrane Handbook](https://training.cochrane.org/handbook) — metody przeglądów systematycznych.
+- [PubMed](https://pubmed.ncbi.nlm.nih.gov/) — wyszukiwanie piśmiennictwa biomedycznego.
+- [EQUATOR Network](https://www.equator-network.org/) — standardy raportowania badań.
+- [YouTube: wyszukiwanie wykładów Cochrane o ryzyku błędu](https://www.youtube.com/results?search_query=Cochrane+risk+of+bias+randomized+trials).
+- [Vimeo: wyszukiwanie wykładów o medycynie opartej na dowodach](https://vimeo.com/search?q=evidence%20based%20medicine).
+- [YouTube: wyszukiwanie wykładów o trafności diagnostycznej](https://www.youtube.com/results?search_query=diagnostic+test+accuracy+sensitivity+specificity+lecture).
+
+Odnośniki społecznościowe są adresami wyszukiwania, a nie zweryfikowanymi pojedynczymi nagraniami. Przed wykorzystaniem należy sprawdzić autora, treść, datę, napisy i licencję.
+
+
 **Status:** rozpoczęto opracowanie; materiał wymaga rozbudowy i recenzji.
