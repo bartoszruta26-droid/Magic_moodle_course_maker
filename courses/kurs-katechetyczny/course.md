@@ -18,7 +18,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.1. Definicja katechezy w teologii katolickiej
 - Plik: `01_01_definicja_katechezy_w_teologii_katolickiej.md`
-- Status: do opracowania
+- Status: opracowanie merytoryczne, rozszerzające i redakcyjne (51 256 znaków); 39 sekcji tematycznych, 12 tabel, 4 schematy Mermaid, 10 studiów przypadków, 20 pytań, 25 pozycji źródłowych i 20 zasobów multimedialnych/katalogowych. Weryfikacja szczegółowych adresów oraz importu Moodle pozostają otwarte. [Lekcja 1.1](01_01_definicja_katechezy_w_teologii_katolickiej.md) · [Audyt](audit/01_01_audyt.md)
 
 #### 1.2. Katecheza jako wychowanie w wierze, nadziei i miłości
 - Plik: `01_02_katecheza_jako_wychowanie_w_wierze_nadziei_i_milosci.md`
