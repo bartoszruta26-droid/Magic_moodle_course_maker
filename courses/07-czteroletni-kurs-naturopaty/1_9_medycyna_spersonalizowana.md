@@ -423,3 +423,73 @@ Opieka paliatywna obejmuje potrzeby fizyczne, psychiczne, społeczne i duchowe o
 4. NICE. [Multimorbidity: clinical assessment and management](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations).
 5. World Health Organization. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).
 6. World Health Organization. [Palliative care](https://www.who.int/news-room/fact-sheets/detail/palliative-care).
+
+## 1.9.41. Przekazywanie planu i potwierdzanie odpowiedzialności
+
+Opieka rozproszona wymaga zapisania, kto wykona następny krok i jak zostanie potwierdzone jego wykonanie. Raport odebrany przez pacjenta i raport omówiony z zespołem to dwa różne etapy. W przypadku kwalifikacji do konsultacji znaczenie ma przekazanie celu, pilności i minimalnego zestawu danych. Jeżeli sprawa została przekazana, trzeba ustalić, czy wiadomość dotarła i kto odpowiada za kontakt zwrotny.
+
+| Element przekazania | Przykład zapisu szkoleniowego |
+|---|---|
+| Sytuacja i pilność | „Pacjent przed planowaną wizytą kontrolną uzyskał nową informację rodzinną; prosi o ocenę kwalifikacji” |
+| Istotne tło | „Raport dotyczy ograniczonej listy wariantów. Informacja o rozpoznaniu u krewnej wymaga potwierdzenia” |
+| Prośba skierowana do odbiorcy | „Proszę wskazać właściwą ścieżkę i zakres wymaganych dokumentów” |
+| Potwierdzenie | „Odbiorca potwierdził przyjęcie. Ustalono, kto kontaktuje się z pacjentem i do kiedy” |
+
+Przekazywanie wymaga ustalenia zgodności działań z zakresem uprawnień, dostępności uprawnionego odbiorcy i odpowiedniego kanału. W konsultacji edukacyjnej kontakt zwykle organizuje sam pacjent lub uprawniona struktura opieki. W symulacji można użyć wiadomości na jednej stronie albo ustrukturyzowanej rozmowy z odczytem ustaleń.
+
+**Ćwiczenie.** Przygotuj krótką informację dla lekarza w przypadku niejednoznacznego raportu genetycznego. Kolega odgrywający odbiorcę powinien rozumieć, o co prosisz i jaki termin ustalono. Jeżeli nie da się tego powtórzyć bez dodatkowych pytań, popraw zapis i ponów przekazanie.
+
+## 1.9.42. Wybór miary wyniku i plan kontroli
+
+Wynik powinien odpowiadać na pytanie istotne dla osoby i być możliwy do powtórzenia. Czas wykonania czynności lub możliwość uczestnictwa może przybliżać cel pacjenta lepiej niż odczyt techniczny. Wskaźnik biologiczny może być właściwy, jeśli jest zwalidowany dla konkretnej decyzji. Rozdziel miarę procesu, taką jak odbyte wizyty, miarę wyniku, na przykład dzień uczestnictwa w zajęciach, oraz miarę obciążenia, na przykład czas dojazdów. Jakość planu ocenia się także po tym, czy obciążenie pozwala go utrzymać.
+
+Zapisz stan wyjściowy, sposób zbierania danych, okres, z góry uzgodnioną różnicę wartą uwagi oraz moment rozmowy o ewentualnej zmianie. Istotna różnica dla osoby może nie odpowiadać statystycznej zmianie grupowej. Samo porównanie wyniku przed interwencją i po niej nie rozstrzyga przyczynowości. Interpretację należy oprzeć również na zmianach leczenia, zdarzeniach życiowych, wahaniach i przerwach pomiaru.
+
+**Ćwiczenie.** Pacjent chce regularnie odwiedzać bliskiego, ale nie jest w stanie samodzielnie pokonać części trasy. Zapisz wynik z perspektywy osoby, miarę obciążenia transportem i sposób odnotowania dni bez obserwacji. Oceń, czy licznik kroków może pomóc zinterpretować postęp w osiągnięciu tego celu.
+
+## 1.9.43. Szkody, kryteria przerwania i zgłaszanie zdarzeń
+
+Po zgłoszeniu nowych objawów najpierw ocenia się potrzebę właściwej pomocy. W sytuacji nagłego zagrożenia w Polsce kontakt z ratownictwem odbywa się pod numerem 112 lub 999. Ocena związku czasowego z preparatem nie może przedłużać dotarcia do pomocy. Przy możliwym działaniu niepożądanym produktu leczniczego należy zachować dostępne informacje, takie jak nazwa preparatu, czas i opis zdarzenia, jednocześnie korzystając z odpowiedniej pomocy klinicznej. Pacjent może zgłosić podejrzenie działania niepożądanego leku do URPL. Zgłoszenie jest informacją o podejrzeniu, a szukanie pomocy i analiza przyczyn mają własne zadania.
+
+```mermaid
+flowchart TD
+    A["Nowe objawy lub podejrzenie szkody"] --> B{"Nagłe zagrożenie zdrowia lub życia?"}
+    B -->|Tak| C["Wezwanie pomocy pod numerem 112 lub 999"]
+    B -->|Nie| D["Kontakt medyczny zgodnie z pilnością"]
+    C --> E["Dokumentacja i dalsza ocena po zapewnieniu pomocy"]
+    D --> E
+    E --> F["Właściwa ścieżka zgłoszenia i uczenia się"]
+```
+
+**Studium przypadku.** Osoba podczas zajęć ruchowych zgłasza nagły silny ból w klatce piersiowej. Instruktor przerywa aktywność, wzywa pomoc i postępuje zgodnie z dyspozycją służb. Późniejsze omówienie obejmuje czas wystąpienia objawów i sposób udzielenia pomocy. Odczyt urządzenia noszonego nie zmienia potrzeby pilnej reakcji.
+
+## 1.9.44. Audyt bezpieczeństwa i równego dostępu do planu
+
+Audyt bada jakość procesu, a po stwierdzeniu rozbieżności stanowi podstawę do wypróbowania usprawnienia. Dla każdej miary warto zapisać źródło dokumentacji, okres, ustaloną definicję oraz reguły dotyczące brakujących danych. Ocenę prowadzi się bez obwiniania pacjenta lub wykonawcy. Jeśli uczestnik nie mógł wykonać zalecenia z powodu kosztu, trzeba przeanalizować moment, w którym plan nie uwzględnił bariery. Swoją strategię warto najpierw sprawdzić w małej skali i mierzyć jej skutki uboczne.
+
+| Miara | Przykładowy licznik | Mianownik |
+|---|---|---|
+| Terminowy kontakt zwrotny | Omówienia wykonane w terminie | Sprawy, dla których termin upłynął |
+| Ustalenie odpowiedzialności | Plany ze wskazaną osobą i datą | Wszystkie oceniane plany |
+| Dostęp do potrzebnego dostosowania | Osoby, które otrzymały wykonalny wariant | Osoby ze zgłoszoną barierą, której dostosowanie dotyczy |
+| Zdarzenia; kontekst opisowy | Zdarzenia z odpowiednim przekazaniem informacji | Zdarzenia odnotowane w przyjętym okresie |
+
+Spadek liczby zgłoszeń może oznaczać mniej zdarzeń lub większą trudność zgłaszania. Z tego powodu liczby uzupełnia się analizą zdarzeń, dostępności ścieżki i obserwacją zmian organizacyjnych.
+
+**Zadanie egzaminacyjne.** Po uruchomieniu formularza online liczba ukończonych ankiet rośnie. Wskaźnik wypada gorzej u osób bez dostępu do internetu. Zaproponuj dodatkową ścieżkę, następnie zapisz, jak sprawdzisz wpływ na obie grupy oraz na czas pracy zespołu.
+
+## 1.9.45. Od reklamy personalizacji do sprawdzalnej obietnicy
+
+W reklamie trzeba wydzielić twierdzenie o pomiarze i twierdzenie o efekcie zdrowotnym. „Odczytujemy sto markerów” opisuje zakres techniczny, a „ta dieta zapobiega chorobie” wymaga danych o skuteczności klinicznej. Materiał marketingowy może dobierać przykłady, pomijać niepowodzenia i eksponować liczby bez mianownika. Ocena powinna uwzględniać porównanie, straty z obserwacji i źródło finansowania. Związek autora z producentem nie przesądza o wyniku, ale uzasadnia dokładne sprawdzenie sposobu doboru wyniku, danych i interpretacji.
+
+**Warsztat.** Podziel fikcyjną deklarację „test wskaże brakujące składniki, a nasz preparat przywróci energię w siedem dni” na dwa pytania badawcze. W pierwszym określ cechę referencyjną i metodę porównawczą. W drugim zaproponuj grupę porównawczą, miarę wyniku z perspektywy osoby, czas obserwacji i ocenę działań niepożądanych. Wskaż, czy projekt sprawdzi efekty dla osób z utrzymującym się zmęczeniem i dotychczasową standardową opieką.
+
+**Kryterium oceny.** Odpowiedź zalicza student, który wykryje zmianę znaczenia między pomiarem a obietnicą i zaproponuje badanie wartości dodanej. Dodatkowy punkt przysługuje za ocenę ryzyka opóźnienia rozpoznania przyczyn utrzymujących się objawów.
+
+### Piśmiennictwo do 1.9.41–1.9.45
+
+1. World Health Organization. *Continuity and coordination of care: a practice brief*. [Publikacja](https://www.who.int/publications/i/item/9789241514033).
+2. World Health Organization. *Patient safety incident reporting and learning systems: technical report and guidance*. [Publikacja](https://www.who.int/publications/i/item/9789240010338).
+3. Ministerstwo Zdrowia i NFZ. [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke).
+4. Urząd Rejestracji Produktów Leczniczych. [Jak zgłosić działanie niepożądane](https://www.gov.pl/web/urpl/jak-zglosic-dzialanie-niepozadane2).
+5. Junqueira DR i wsp. CONSORT Harms 2022 statement, explanation, and elaboration. *BMJ*. 2023;381:e073725. [Artykuł](https://www.bmj.com/content/381/bmj-2022-073725).
