@@ -78,3 +78,40 @@ Uczestnik może poprawnie przedstawić naukę, której osobiście nie podziela. 
 
 **Ćwiczenie:** Przygotuj rubrykę oceny porównania dwóch stanowisk bez oceniania przekonań.
 
+## 2. Przebieg analityczny
+
+| Zagadnienie | Zadanie praktyczne | Kryterium |
+|---|---|---|
+| Tożsamość konfesyjna | Porównaj wyznanie wiary z opisem jego historii; wskaż różnicę celu i kryterium poprawności. | Poprawność źródłowa i uzasadnienie |
+| Wolność aktu wiary | Opracuj odpowiedź na odmowę wypowiedzenia wyznania wiary podczas zadania poznawczego. | Poprawność źródłowa i uzasadnienie |
+| Dialog ekumeniczny | Porównaj katolickie i luterańskie źródło o chrzcie, osobno zapisując zgodności i rozbieżności. | Poprawność źródłowa i uzasadnienie |
+| Judaizm | Przygotuj lekcję o Paschach, rozróżniając żydowski Pesach i chrześcijańską Wielkanoc. | Poprawność źródłowa i uzasadnienie |
+| Islam | Porównaj sposób przedstawiania Syna Bożego w chrześcijaństwie i islamie bez zacierania różnic. | Poprawność źródłowa i uzasadnienie |
+| Religie azjatyckie | Zbuduj słownik trzech terminów z podaniem tradycji i granic analogii. | Poprawność źródłowa i uzasadnienie |
+| Ateizm i agnostycyzm | Zaprojektuj dyskusję o źródłach norm moralnych bez wymagania deklaracji światopoglądowej. | Poprawność źródłowa i uzasadnienie |
+| Hierarchia prawd | Ułóż mapę zależności między nauką o Trójcy, wcieleniu i sakramentach. | Poprawność źródłowa i uzasadnienie |
+| Język i stereotypy | Popraw pięć stereotypowych zdań, zastępując je sprawdzalnymi opisami. | Poprawność źródłowa i uzasadnienie |
+| Wspólne działanie | Zaprojektuj międzyreligijną akcję pomocy sąsiedzkiej z równym dostępem. | Poprawność źródłowa i uzasadnienie |
+| Granice uczestnictwa liturgicznego | Oddziel zaproszenie na spotkanie edukacyjne od informacji o przyjmowaniu sakramentów. | Poprawność źródłowa i uzasadnienie |
+| Ocena wiedzy | Przygotuj rubrykę oceny porównania dwóch stanowisk bez oceniania przekonań. | Poprawność źródłowa i uzasadnienie |
+
+### Schemat pracy ze źródłem
+
+```mermaid
+flowchart TD
+ A[Pytanie] --> B[Źródło pierwotne]
+ B --> C[Kontekst]
+ C --> D[Interpretacja]
+ D --> E[Zastosowanie]
+ E --> F[Kontrola i korekta]
+```
+
+### Schemat planowania lekcji
+
+```mermaid
+flowchart LR
+ A[Cel] --> B[Materiał]
+ B --> C[Ćwiczenie]
+ C --> D[Informacja zwrotna]
+ D --> E[Poprawa]
+```
