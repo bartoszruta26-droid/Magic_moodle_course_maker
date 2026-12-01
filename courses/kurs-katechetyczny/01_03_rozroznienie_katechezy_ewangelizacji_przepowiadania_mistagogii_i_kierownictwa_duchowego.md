@@ -724,3 +724,68 @@ Macierz stanowi syntezę dydaktyczną, a nie samodzielny katalog uprawnień cywi
 - [KKK 1117–1121 — sakramenty Kościoła](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_one/article_2/ii_the_sacraments_of_the_church.html).
 
 Powyższe trzy odniesienia sprawdzono w oficjalnym serwisie watykańskim. Macierz cnót, znaków, darów i charyzmatów pochodzi z Księgi IVa; szczegółowe projekty ćwiczeń są opracowaniem dydaktycznym. Pozostałe odwołania biblijne i kanoniczne podlegają końcowemu audytowi.
+
+### 50.11. Podstawy naukowe projektowania katechezy
+
+Pedagogika religijna korzysta z wyników badań nad uczeniem się, lecz nie redukuje wiary do wyniku testu. Należy odróżniać skuteczność przekazywania wiadomości, rozwój umiejętności interpretacyjnych, motywację uczestnika i jego osobistą decyzję religijną. Badania edukacyjne mogą uzasadniać dobór ćwiczeń, ale nie rozstrzygają o działaniu łaski.
+
+**Obciążenie poznawcze.** Wprowadzenie wielu nowych pojęć jednocześnie utrudnia ich uporządkowanie. Przy omawianiu pięciu form posługi warto rozpocząć od dwóch kontrastowych przykładów, następnie stopniowo wprowadzać pozostałe. Teoria obciążenia poznawczego Johna Swellera wskazuje znaczenie konstrukcji zadania i wcześniejszej wiedzy ucznia. Osoba początkująca potrzebuje modelowego przykładu; osoba zaawansowana może samodzielnie analizować teksty źródłowe. Nadmiar dekoracji graficznych nie powinien utrudniać odczytania istotnych relacji.
+
+**Przywoływanie wiedzy.** Samodzielne odtworzenie treści po pewnym czasie może wspierać trwałość uczenia się. Po spotkaniu uczestnik odpowiada na pytanie o różnicę między mistagogią a katechezą bez zaglądania do notatek, a następnie porównuje odpowiedź z materiałem. Nie jest to egzamin z wiary. Pytania powinny być niskiego ryzyka, a błędy traktowane jako informacja o potrzebie dalszego nauczania.
+
+**Rozłożenie powtórek w czasie.** W cyklu wielotygodniowym warto wracać do podstawowych rozróżnień w nowych kontekstach. Przykładowo pierwsze spotkanie dotyczy chrztu, drugie Eucharystii, a trzecie porównania obu celebracji. Odstępy między powtórkami dobiera się do czasu kursu i poziomu uczestników; nie istnieje jeden optymalny harmonogram dla wszystkich.
+
+**Uczenie multimedialne.** Zgodnie z podejściem Richarda E. Mayera należy łączyć tekst i grafikę w sposób wspierający rozumienie. Diagram pięciu form posługi powinien zawierać krótkie etykiety, a pełne wyjaśnienia umieszcza się obok. Film uzupełnia lekturę, lecz jej automatycznie nie zastępuje. Napisy i transkrypcja zwiększają dostępność. Przy nagraniach obcojęzycznych należy sprawdzić jakość tłumaczenia terminów teologicznych.
+
+**Motywacja i autonomia.** Teoria autodeterminacji Edwarda L. Deciego i Richarda M. Ryana pozwala analizować znaczenie autonomii, kompetencji i więzi społecznych. W katechezie autonomia nie oznacza dowolności interpretacji źródeł, lecz możliwość świadomego uczestnictwa, zadawania pytań i podejmowania decyzji bez manipulacji. Kompetencję rozwija się przez osiągalne zadania, a więź przez życzliwą współpracę.
+
+| Mechanizm | Zastosowanie | Czego unikać |
+|---|---|---|
+| Obciążenie poznawcze | Stopniowe wprowadzanie terminów | Jednoczesnego omawiania wszystkich sporów teologicznych |
+| Przywoływanie wiedzy | Krótkie pytania bez oceniania wiary | Publicznego zawstydzania |
+| Powtórki rozłożone | Powrót do pojęć przy kolejnych sakramentach | Mechanicznego kopiowania całej lekcji |
+| Multimedia | Diagram z tekstowym odpowiednikiem | Dekoracji zasłaniających znaczenie |
+| Autonomia | Wybór przykładu i sposobu odpowiedzi | Wymuszania osobistych deklaracji |
+
+### 50.12. Scenariusz zajęć hybrydowych
+
+Przed spotkaniem uczestnik czyta definicje pięciu form posługi i ogląda diagram. Materiał wstępny powinien być dostępny również jako tekst, aby ograniczenia sprzętowe nie wykluczały udziału. Podczas spotkania prowadzący przedstawia dwa przypadki, a zespoły wybierają odpowiednią formę posługi i uzasadniają wybór. Po spotkaniu uczestnik wykonuje analogiczne zadanie dotyczące innego sakramentu.
+
+| Faza | Czas orientacyjny | Działanie | Dowód uczenia się |
+|---|---:|---|---|
+| Przygotowanie samodzielne | 20 min | Lektura i diagram | Krótka odpowiedź |
+| Wprowadzenie | 10 min | Uzgodnienie celu | Rozpoznanie pojęć |
+| Analiza przypadków | 25 min | Praca zespołowa | Uzasadnienie wyboru |
+| Porównanie | 20 min | Dyskusja źródłowa | Korekta błędów |
+| Podsumowanie | 10 min | Przywołanie wiedzy | Samodzielna odpowiedź |
+| Transfer po spotkaniu | 15 min | Nowy przypadek | Zastosowanie metody |
+
+Wariant asynchroniczny zastępuje dyskusję zespołową komentarzem do fikcyjnego przypadku. Nie wymaga publikowania informacji o własnej spowiedzi, zdrowiu ani relacjach rodzinnych. Wariant stacjonarny umożliwia pracę z wydrukowanymi kartami. Harmonogram jest propozycją organizacyjną, nie normą kanoniczną.
+
+### 50.13. Ocena kompetencji katechetycznych
+
+Ocena powinna obejmować poprawność pojęciową, umiejętność doboru metody, rzetelność źródłową i ochronę praw uczestnika. Czterostopniowa rubryka może służyć samoocenie oraz informacji zwrotnej.
+
+| Kryterium | 0 — brak | 1 — początek | 2 — poprawnie | 3 — samodzielnie |
+|---|---|---|---|---|
+| Rozróżnienie form | Myli cele | Rozpoznaje część | Rozróżnia pięć | Uzasadnia przypadki graniczne |
+| Źródła | Brak podstawy | Ogólne odwołanie | Właściwe źródło | Weryfikuje zakres i kontekst |
+| Metoda | Nieadekwatna | Częściowo adekwatna | Odpowiada celowi | Dostosowuje do potrzeb |
+| Ochrona osoby | Pomija granice | Dostrzega część | Respektuje zgodę | Przewiduje i usuwa bariery |
+
+Wynik 0–12 opisuje wykonanie zadania, nie wartość moralną człowieka. Nie stanowi potwierdzenia powołania, otrzymania sakramentu ani nabycia urzędu. Naruszenia bezpieczeństwa wymagają korekty niezależnie od sumy punktów.
+
+### 50.14. Bibliografia pedagogiczna do dalszej weryfikacji
+
+Poniższe publikacje stanowią bibliografię uzupełniającą. Nie są dokumentami doktrynalnymi; ich zastosowanie do katechezy jest interpretacją dydaktyczną. Dane bibliograficzne i dostępność pełnych tekstów wymagają kontroli przed oznaczeniem lekcji jako ukończonej.
+
+1. Sweller, John. Cognitive load during problem solving: Effects on learning. Cognitive Science. 1988;12(2):257–285. DOI: 10.1207/s15516709cog1202_4.
+2. Roediger, Henry L. III; Karpicke, Jeffrey D. Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science. 2006;17(3):249–255. DOI: 10.1111/j.1467-9280.2006.01693.x.
+3. Cepeda, Nicholas J.; Pashler, Harold; Vul, Edward; Wixted, John T.; Rohrer, Doug. Distributed practice in verbal recall tasks: A review and quantitative synthesis. Psychological Bulletin. 2006;132(3):354–380. DOI: 10.1037/0033-2909.132.3.354.
+4. Mayer, Richard E. Multimedia Learning. 3rd ed. Cambridge University Press; 2021.
+5. Deci, Edward L.; Ryan, Richard M. The “what” and “why” of goal pursuits: Human needs and the self-determination of behavior. Psychological Inquiry. 2000;11(4):227–268. DOI: 10.1207/S15327965PLI1104_01.
+6. Hattie, John; Timperley, Helen. The power of feedback. Review of Educational Research. 2007;77(1):81–112. DOI: 10.3102/003465430298487.
+7. Bruner, Jerome S. The Process of Education. Harvard University Press; 1960.
+8. Biggs, John. Enhancing teaching through constructive alignment. Higher Education. 1996;32:347–364. DOI: 10.1007/BF00138871.
+
+Status: drugi przebieg merytoryczny trwa. Bibliografia pedagogiczna dodana jako lista do audytu, bez deklarowania sprawdzenia dostępności publikacji.
