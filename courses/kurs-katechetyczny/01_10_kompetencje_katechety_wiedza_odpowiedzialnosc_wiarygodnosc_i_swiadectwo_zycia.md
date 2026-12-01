@@ -12,6 +12,11 @@ Uczestnik po ukończeniu potrafi rozpoznać pięć obszarów kompetencji, okreś
 
 ### 1. Kompetencja jako połączenie wiedzy i działania
 
+![Kompetencje katechety — Kompetencja wymaga połączenia wiedzy, działania i etycznych granic.](assets/01_10_1_schemat.svg)
+
+*Interpretacja ilustracji:* Kompetencja wymaga połączenia wiedzy, działania i etycznych granic.
+
+
 
 #### Tabela. Pięć obszarów kompetencji
 
@@ -283,6 +288,11 @@ Prowadzący bywa powiernikiem wrażliwych informacji o rodzinie, zdrowiu i przek
 
 ### 18. Ochrona małoletnich i osób zależnych
 
+![Ochrona uczestnika — Katecheta reaguje na zagrożenie i nie zastępuje właściwych organów.](assets/01_10_18_schemat.svg)
+
+*Interpretacja ilustracji:* Katecheta reaguje na zagrożenie i nie zastępuje właściwych organów.
+
+
 
 #### Diagram 5. Ochrona osoby
 
@@ -453,6 +463,11 @@ Opis alternatywny: diagram przedstawia relacje lub sekwencje działań wymienion
 **Kryterium oceny:** poprawne rozpoznanie kompetencji i jej granicy, trafne powołanie źródła, adekwatność działania do sytuacji uczestnika oraz poszanowanie praw i bezpieczeństwa osoby. Równie ważna jest umiejętność wskazania przypadków, w których nauczyciel powinien skonsultować problem z właściwym specjalistą, duszpasterzem lub upoważnioną instytucją.
 
 ### 26. Krytyka źródeł społecznościowych
+
+![Krytyka multimediów — Popularność filmu nie zastępuje sprawdzenia jego twierdzeń.](assets/01_10_26_schemat.svg)
+
+*Interpretacja ilustracji:* Popularność filmu nie zastępuje sprawdzenia jego twierdzeń.
+
 
 
 #### Tabela. Bezpieczne korzystanie z mediów
