@@ -241,6 +241,91 @@ flowchart TD
 ```
 
 
+
+## 1.6.21. Efekty kontekstowe i komunikacja bez oszustwa
+
+Relacja terapeutyczna, oczekiwania, sposób przekazywania informacji i warunki otoczenia mogą wpływać na niektóre subiektywne wyniki. Nie są jednak dowodem, że interwencja działa na etiologię choroby. Wykorzystanie efektów kontekstowych nie usprawiedliwia podawania fałszywych informacji.
+
+Komunikat „nie możemy zagwarantować poprawy, ale możemy sprawdzić, czy ta forma wsparcia pomaga w codziennym funkcjonowaniu” różni się od obietnicy wyleczenia. Osoba powinna wiedzieć, które efekty są potwierdzone, a które pozostają niepewne. Ocenę uzupełniają pomiar funkcji i rejestrowanie działań niepożądanych.
+
+## 1.6.22. Integracja z psychiatrią i pomocą psychologiczną
+
+Działania psychofizyczne mogą być elementem dobrostanu, lecz nie zastępują diagnostyki i leczenia zaburzeń psychicznych. Osoba z nasilonymi objawami powinna mieć dostęp do właściwego specjalisty. Forsowna hiperwentylacja, długotrwała deprywacja snu i intensywne praktyki medytacyjne mogą być nieodpowiednie dla części uczestników.
+
+### Rozpoznawanie kryzysu
+
+Wypowiedzi o bezpośrednim zamiarze samobójczym, skrajne pobudzenie, ciężkie zaburzenia świadomości lub zachowania stwarzające zagrożenie wymagają interwencji. W sytuacji bezpośredniego zagrożenia życia należy wezwać pomoc pod numerem 112. Osoba prowadząca nie powinna interpretować objawów wymagających pilnej oceny jako oznaki postępu duchowego.
+
+## 1.6.23. Integracja opieki duchowej i medycznej
+
+Opieka duchowa może obejmować rozmowę o sensie, nadziei, wartościach i śmierci. W tradycji chrześcijańskiej może także obejmować modlitwę, sakramenty i uczynki miłosierdzia w odpowiednim porządku wspólnotowym. Opieka ta wymaga dobrowolności i poszanowania prywatności.
+
+Nie należy traktować osoby odmawiającej praktyk religijnych jako gorzej współpracującej. Dostęp do świadczeń zdrowotnych nie może zależeć od wyznania. Osoba duchowna nie uzyskuje automatycznie kompetencji diagnostycznych ani farmakoterapeutycznych przez pełnioną funkcję religijną.
+
+### Dylemat etyczny
+
+Rodzina prosi o długotrwały obrzęd przy łóżku pacjenta, który chce odpocząć. Priorytetem jest aktualna wola pacjenta. Można umożliwić rodzinie modlitwę w odrębnym miejscu. Zespół powinien zapewnić leczenie bólu i innych objawów niezależnie od decyzji światopoglądowej.
+
+## 1.6.24. Technologia cyfrowa i sztuczna inteligencja
+
+Systemy cyfrowe mogą wspierać planowanie terminów, przypominanie o zaleceniach, rejestrowanie zgłoszeń i analizę danych. Nie powinny samodzielnie tworzyć rozpoznań lub modyfikować leczenia bez odpowiedniej walidacji i nadzoru. Model językowy może generować przekonującą, lecz błędną odpowiedź; należy weryfikować informacje dotyczące bezpieczeństwa.
+
+### Cykl kontroli
+
+| Etap | Główne ryzyko |
+|---|---|
+| Zbieranie danych | Naruszenie prywatności |
+| Analiza | Stronniczość i błędne wnioski |
+| Rekomendacja | Nieadekwatność do osoby |
+| Przekazanie | Niezrozumiały komunikat |
+| Nadzór | Brak odpowiedzialnego człowieka |
+
+W dokumentacji należy oznaczać, które fragmenty wygenerował system, a które zostały zweryfikowane przez uprawnioną osobę. Wykorzystanie AI nie rozszerza kompetencji naturopaty.
+
+## 1.6.25. Aparatura i walidacja technologiczna
+
+Elektrostymulacja, pola elektromagnetyczne, fotobiomodulacja i biofeedback wymagają oddzielnej oceny technicznej, klinicznej i prawnej. Urządzenie emitujące mierzalny bodziec nie musi powodować deklarowanej korzyści zdrowotnej. Trzeba określić przewidziane zastosowanie, parametry, ograniczenia i dane kliniczne.
+
+### Trzy poziomy walidacji
+
+1. **Metrologiczny:** czy urządzenie mierzy lub generuje deklarowaną wielkość fizyczną?
+2. **Kliniczny:** czy określone użycie prowadzi do wykazanej korzyści i akceptowalnego ryzyka?
+3. **Organizacyjno-prawny:** czy urządzenie jest odpowiednie do deklarowanego zastosowania i używane przez właściwie przygotowaną osobę?
+
+Ćwiczenie inżynierskie powinno opierać się na dokumentacji i odpowiednim sztucznym obciążeniu, bez eksperymentowania na pacjentach. Ochrona użytkownika obejmuje ryzyko elektryczne, cieplne, optyczne i związane z kompatybilnością elektromagnetyczną.
+
+## 1.6.26. Zarządzanie jakością i zgłaszanie zdarzeń niepożądanych
+
+System jakości wymaga definicji procedury, odpowiedzialności, szkoleń, dokumentacji i mechanizmów reagowania na nieprawidłowości. Działania niepożądane należy zgłaszać właściwym osobom i instytucjom zgodnie z obowiązującymi procedurami. Cel analizy zdarzeń powinien obejmować poprawę bezpieczeństwa, a nie automatyczne przypisywanie winy najbliższemu uczestnikowi.
+
+### Analiza przyczyn systemowych
+
+Przy błędzie stosowania preparatu należy zbadać nazewnictwo, sposób przechowywania, instrukcje, proces przekazywania informacji i możliwości kontroli. Pojedynczy czynnik ludzki rzadko wyczerpuje wyjaśnienie. Zmiana systemowa może obejmować ujednolicenie formularza, kontrolę interakcji i przypisanie osoby odpowiedzialnej.
+
+## 1.6.27. Ekonomika integracyjnego programu opieki
+
+Integracja może ograniczać zbędne powtórzenia świadczeń, ale sama w sobie nie gwarantuje oszczędności. Dodatkowe spotkania, sprzęt, dojazdy i szkolenia generują koszty. Ocena ekonomiczna wymaga porównania z odpowiednią alternatywą oraz uwzględnienia szkód i korzyści istotnych dla pacjenta.
+
+| Kategoria | Przykład |
+|---|---|
+| Koszt bezpośredni | Personel i sprzęt |
+| Koszt pacjenta | Transport i opłaty |
+| Koszt opiekuna | Czas i nieobecność w pracy |
+| Wynik kliniczny | Zmiana funkcjonowania |
+| Wynik organizacyjny | Ciągłość opieki |
+| Wynik niekorzystny | Zdarzenia niepożądane |
+
+Program finansowany charytatywnie także powinien wykazywać odpowiedzialne wykorzystanie środków. Uczciwa analiza może prowadzić do rezygnacji z niepotrzebnej usługi.
+
+## 1.6.28. Sprawiedliwość, dostępność i prawa człowieka
+
+Dostęp do opieki zależy m.in. od geografii, transportu, języka, niepełnosprawności i możliwości finansowych. Program integracyjny powinien identyfikować bariery oraz sposób ich ograniczania. Równa godność człowieka nie oznacza identycznych potrzeb organizacyjnych.
+
+### Praktyka projektowania dostępności
+
+Uczestnik przygotowuje plan zajęć dla grupy obejmującej osobę z ograniczoną mobilnością, osobę niesłyszącą i opiekuna samotnie wychowującego dziecko. Określa dostępność sali, sposób przekazywania informacji, godziny i możliwość odmowy udziału. Nie uzależnia pomocy od nabycia dodatkowych produktów ani od uczestnictwa religijnego.
+
+
 ## Literatura ramowa do dalszego opracowania
 
 - [WHO — Global traditional medicine strategy 2025–2034](https://www.who.int/publications/i/item/9789240113176): ramy jakości, bezpieczeństwa, badań i integracji.
