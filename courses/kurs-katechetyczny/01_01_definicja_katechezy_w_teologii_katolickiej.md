@@ -200,6 +200,99 @@ Czas: 90 minut. Pierwsze 15 minut przeznacza się na analizę KKK 4–10, kolejn
 19. Czemu służy dokumentacja? — Ciągłości i rozwojowi formacji.
 20. Jak reagować na błąd źródłowy? — Sprawdzić dokument i dokonać jawnej korekty.
 
-## 24. Stan prac
+## 24. Antropologia chrześcijańska jako fundament katechezy
 
-Rozwinięto materiał merytoryczny i elementy dydaktyczne. Nadal wymaga pogłębienia do 50 000 znaków, uzupełnienia bibliografii i zweryfikowanych multimediów oraz audytu końcowego.
+Punktem wyjścia antropologii biblijnej jest stworzenie człowieka na obraz Boga (Rdz 1,26–27). Godność jest zatem uprzednia wobec funkcji społecznej, wiedzy, sprawności i osiągnięć. KKK 1700–1706 wiąże godność z obrazem Boga, rozumem, wolnością i powołaniem do szczęścia. Gaudium et spes 22 odnosi rozumienie człowieka do misterium Chrystusa. Katecheza powinna zatem odpowiadać na pytanie o sens życia, nie ograniczając człowieka do jego użyteczności dla wspólnoty.
+
+Rozum umożliwia poznanie i krytyczną ocenę argumentu; wola umożliwia świadomy wybór; uczucia informują o przeżyciach i potrzebach, lecz nie są samodzielnym kryterium prawdziwości twierdzenia. Żaden z tych wymiarów nie powinien być pomijany. Prowadzący, który wymaga wyłącznie powtarzania formuł, może uzyskać pamięciowe opanowanie materiału bez jego zrozumienia. Prowadzący, który odwołuje się wyłącznie do emocji, może wywołać silne przeżycie bez trwałej wiedzy. Integralna katecheza łączy rozumienie, refleksję, wolność i działanie.
+
+## 25. Godność osobowa w Księdze Ia
+
+Kan. 1a §4 uznaje godność każdej osoby niezależnie od wiary, niewiary, wieku, zdrowia i zakresu uczestnictwa. W nauczaniu oznacza to równy szacunek dla uczestników, przy zachowaniu możliwości przedstawiania i uzasadniania określonej doktryny. Szacunek dla człowieka nie oznacza obowiązku uznania każdego jego twierdzenia za prawdziwe. Krytyka argumentu nie jest krytyką wartości osoby.
+
+Kan. 2a §3 interpretuje pierwszeństwo jako służbę i odpowiedzialność. Katecheta posiada kompetencje organizacyjne i dydaktyczne, ale nie otrzymuje przez to nieograniczonej władzy nad uczestnikiem. Jego autorytet jest tym bardziej wiarygodny, im staranniej rozpoznaje granice własnej wiedzy i przyjmuje uzasadnione korekty.
+
+| Zasada | Konsekwencja dla prowadzącego | Przykład naruszenia |
+|---|---|---|
+| Równa godność | Równy szacunek przy różnicy poglądów | Publiczne poniżanie osoby niewierzącej |
+| Wolność sumienia | Możliwość zadawania pytań | Wymuszanie deklaracji wiary |
+| Służebność autorytetu | Odpowiedzialność za jakość nauczania | Utożsamianie krytyki nauczyciela z obrazą Boga |
+| Ochrona słabszych | Dostosowanie formy i zapewnienie bezpieczeństwa | Wykluczenie z powodu niepełnosprawności |
+
+## 26. Ród i Triarchia Domowa w przekazywaniu wiary
+
+Kan. 5a Księgi Ia ujmuje Ród jako wspólnotę więzi, pamięci i odpowiedzialności międzypokoleniowej. Kan. 8a opisuje role Ojca, Matki i Potomstwa. Kan. 9a określa odpowiedzialność służebną Głowy Rodu, równą godność Małżonki i prawo Potomstwa do rozwoju. Katecheza rodzinna jest zatem procesem współodpowiedzialności, a nie jednostronnym przekazem nakazów.
+
+Familiaris consortio 36–40 przedstawia wychowanie jako zasadnicze zadanie rodziców, a 51–54 rozwija ewangelizacyjną misję rodziny. Współpraca rodziny i wspólnoty kościelnej powinna wzmacniać kompetencje wychowawcze, zamiast przenosić całą odpowiedzialność na nauczyciela religii.
+
+Przykład: rodzice wspólnie ustalają temat tygodnia, dziecko wybiera pytanie dotyczące czytanego tekstu, a wszyscy podejmują zadanie praktyczne. W kolejnym spotkaniu omawiają skutki działania. Dziecko uczy się w ten sposób, że prawda i sprawiedliwość obowiązują również dorosłych.
+
+```mermaid
+flowchart TD
+ O[Ojciec: odpowiedzialność i świadectwo] --> W[Wspólna formacja]
+ M[Matka: współodpowiedzialność i świadectwo] --> W
+ P[Potomstwo: pytania i rozwój samodzielności] --> W
+ W --> D[Dialog i praktyka dobra]
+ D --> R[Wspólna refleksja]
+ R --> W
+```
+
+## 27. Dom jako środowisko dydaktyczne
+
+Kan. 4a wymienia dom, przestrzeń pracy, ogród i przestrzeń wirtualną jako miejsca życia wspólnoty. Każde z nich stwarza odmienną możliwość uczenia się. W ogrodzie można omawiać odpowiedzialność za stworzenie, w kuchni wdzięczność za pokarm i sprawiedliwy podział obowiązków, w warsztacie godność pracy, a w przestrzeni cyfrowej odpowiedzialność za słowo i rzetelność źródeł.
+
+Domowa katecheza nie wymaga przekształcenia każdej czynności w obowiązkowe zajęcia. Czas odpoczynku i prywatność są dobrami chronionymi. Wykorzystanie sytuacji codziennej jako okazji do rozmowy różni się od nieustannego oceniania zachowania domowników.
+
+## 28. Świętość pracy i katolicka nauka społeczna
+
+Kan. 6a Księgi Ia łączy trud i pracę z godnością, służbą i odpowiedzialnością. Laborem exercens 6 podkreśla podmiotowy wymiar pracy: jej wartość wynika przede wszystkim z tego, że wykonuje ją człowiek. W katechezie społecznej nie wystarczy pochwała pracowitości; konieczne jest rozważenie sprawiedliwego wynagrodzenia, bezpieczeństwa, odpoczynku i ochrony przed wyzyskiem.
+
+Zasady dobra wspólnego, solidarności i pomocniczości można przekładać na sytuacje dostępne uczestnikom. Pomocniczość oznacza wspieranie samodzielności osoby lub mniejszej wspólnoty, gdy potrzebuje pomocy, zamiast bezpodstawnego przejmowania jej zadań. Solidarność wymaga uwzględnienia potrzeb innych, również tych, którzy nie należą do własnej rodziny.
+
+| Zasada społeczna | Zadanie katechetyczne | Kryterium oceny |
+|---|---|---|
+| Godność pracy | Analiza podziału obowiązków | Poszanowanie odpoczynku i możliwości |
+| Dobro wspólne | Projekt poprawy wspólnej przestrzeni | Korzyść dla różnych użytkowników |
+| Solidarność | Organizacja pomocy | Odpowiedź na rzeczywistą potrzebę |
+| Pomocniczość | Wsparcie samodzielnego zadania | Zachowanie sprawczości adresata |
+| Sprawiedliwość | Analiza wynagrodzenia i odpowiedzialności | Uwzględnienie praw zainteresowanych |
+
+## 29. Wolność religijna i rozumne przyjęcie wiary
+
+Dignitatis humanae 2–3 ujmuje wolność religijną jako ochronę przed przymusem w sprawach religijnych. Księga Ia, kan. 7a §3, chroni odrębność osoby, wolność sumienia i możliwość opuszczenia wspólnoty. Z perspektywy katechetycznej wynika z tego konieczność rozróżnienia przekonywania od przymuszania. Przekonywanie przedstawia argumenty i pozwala je ocenić; przymuszanie wykorzystuje zależność, groźbę lub pozbawienie należnych dóbr.
+
+Wychowanie dzieci wymaga uwzględnienia odpowiedzialności rodziców oraz rosnącej zdolności dziecka do samodzielnego rozumowania. Można organizować rodzinne zajęcia i proponować praktyki religijne, respektując bezpieczeństwo, dojrzałość i możliwość wyrażania pytań.
+
+## 30. Wiara i rozum w teologii fundamentalnej
+
+Fides et ratio Jana Pawła II rozwija relację poznania rozumowego i wiary. W katechezie oznacza to potrzebę odróżniania argumentu filozoficznego, świadectwa historycznego, twierdzenia dogmatycznego i wniosku empirycznego. Metody tych dyscyplin są odmienne. Badanie historyczne może analizować świadectwa o wydarzeniu; nie rozstrzyga automatycznie jego nadprzyrodzonego znaczenia. Teologia interpretuje wydarzenie w świetle wiary; nie zastępuje badań przyrodniczych.
+
+W praktyce katecheta przedstawia przesłanki i wnioski, identyfikuje zakres pewności oraz unika pozornych konfliktów między dyscyplinami. Jeżeli pytanie dotyczy zdrowia, prawa państwowego lub historii, odpowiedź powinna uwzględniać właściwe kompetencje i aktualne źródła.
+
+## 31. Rozwój historyczny katechezy
+
+W pierwszych wiekach katechumenat łączył nauczanie, modlitwę, przemianę życia i przygotowanie do inicjacji. W późniejszych epokach wzrastała rola uporządkowanych kompendiów doktrynalnych. Katechizm Rzymski z 1566 r. służył formacji duszpasterzy po Soborze Trydenckim. W XX wieku rozwój ruchu biblijnego i liturgicznego oraz Sobór Watykański II przyczyniły się do ponownego podkreślenia związku katechezy z historią zbawienia, wspólnotą i życiem liturgicznym. Catechesi tradendae (1979), Katechizm Kościoła Katolickiego (1992) i Dyrektorium o katechizacji (2020) stanowią ważne współczesne punkty odniesienia.
+
+Nie należy przedstawiać tej historii jako prostego przejścia od błędnych do poprawnych metod. Każda epoka odpowiadała na odmienne potrzeby i warunki komunikacji. Współczesny katecheta może korzystać zarówno z uporządkowanej syntezy doktryny, jak i dialogu, narracji, mistagogii oraz pracy projektowej.
+
+## 32. Studium przypadku: konflikt obowiązków rodzinnych
+
+Rodzic planuje codzienną godzinną katechezę, lecz dziecko ma trudności ze snem i obowiązkami szkolnymi. Rozwiązanie wymaga rozpoznania przyczyny zmęczenia, skrócenia zajęć i uzgodnienia realistycznego rytmu. Kan. 2 Księgi IVa chroni odpoczynek, a kan. 8a–9a Księgi Ia nakazują uwzględnić dobro i głos dziecka. Efektem powinien być plan, który zachowuje ciągłość formacji bez naruszania zdrowia.
+
+## 33. Studium przypadku: różnica poglądów w rodzinie
+
+Dorosły członek rodziny nie podziela określonej interpretacji teologicznej. Wspólnota może przedstawić swoje stanowisko i zaprosić do rozmowy, ale nie powinna uzależniać dostępu do należnej pomocy od przyjęcia tej interpretacji. Kan. 1a §4 i 7a §3 Księgi Ia wskazują odpowiednio na niezależność godności od przekonań oraz zachowanie wolności sumienia.
+
+## 34. Uzupełnienie bibliografii roboczej
+
+- Sobór Watykański II, Gaudium et spes, 22.
+- Sobór Watykański II, Dignitatis humanae, 2–3.
+- Jan Paweł II, Familiaris consortio, 36–40, 51–54.
+- Jan Paweł II, Laborem exercens, 6.
+- Jan Paweł II, Fides et ratio.
+- Papieska Rada ds. Krzewienia Nowej Ewangelizacji, Dyrektorium o katechizacji, 2020.
+- [Księga Ia — podstawy i normy](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/01a_ksiega_Ia_podstawy_i_normy.md), kan. 1a–9a.
+
+## 35. Stan prac
+
+Rozszerzenie antropologiczne, rodzinne, społeczne i historyczne zapisane. Bibliografia wymaga sprawdzenia pełnych danych i odnośników. Opracowanie nadal nie osiąga minimalnej objętości. Weryfikacja multimediów i audyt końcowy pozostają do wykonania.
