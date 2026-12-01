@@ -163,3 +163,20 @@ Osoba w wieku 58 lat zgłasza osłabienie, zaburzenia snu i zainteresowanie „k
 - WHO, *Traditional medicine – Questions and Answers*: https://www.who.int/news-room/questions-and-answers/item/traditional-medicine
 - WHO, *Global traditional medicine strategy 2025–2034*: https://www.who.int/publications/i/item/9789240113176
 - WHO, *Traditional, Complementary and Integrative Medicine*: https://www.who.int/Health-Topics/Traditional-Complementary-and-Integrative-Medicine
+
+
+## Materiały multimedialne i otwarte źródła dydaktyczne (przebieg II)
+
+Poniższe odnośniki prowadzą do rzeczywistych, publicznie dostępnych materiałów. Każdy materiał należy obejrzeć przed użyciem dydaktycznym; dostępność i warunki licencji mogą się zmieniać.
+
+| Materiał | Język i instytucja | Treść i zastosowanie | Adres |
+|---|---|---|---|
+| *Introduction to Anatomy & Physiology*, Crash Course #1 | angielski, Crash Course / YouTube | Historia i terminologia anatomii oraz fizjologii; punkt wyjścia do przełomu biomedycznego | https://www.youtube.com/watch?v=uBGl2BujkPQ |
+| *Anatomy & Physiology – Office Hours* | angielski, Crash Course / YouTube | Uzupełniająca sesja edukacyjna o anatomii i fizjologii | https://www.youtube.com/watch?v=-eIuQAMTI4I |
+| *Anatomy and Physiology 2e* | angielski, OpenStax / Rice University | Otwarty podręcznik: anatomia, fizjologia, homeostaza i początki nauki | https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction |
+| *Health Videos: Anatomy* | angielski, MedlinePlus / NIH | Animacje anatomii i funkcji układów narządowych | https://medlineplus.gov/anatomyvideos.html |
+| *Traditional medicine – Questions and Answers* | angielski, WHO | Historyczne i współczesne pojęcia oraz odpowiedzialna ocena praktyk tradycyjnych | https://www.who.int/news-room/questions-and-answers/item/traditional-medicine |
+| *Global traditional medicine strategy 2025–2034* | angielski, WHO | Kierunki badań, integracji, bezpieczeństwa i regulacji medycyny tradycyjnej | https://www.who.int/publications/i/item/9789240113176 |
+| *WHO Global research priorities and agenda for TCIM 2025–2034* | angielski, WHO | Aktualne priorytety badań metod komplementarnych, tradycyjnych i integracyjnych | https://www.who.int/publications/i/item/9789240124738 |
+
+**Informacja prawno-redakcyjna:** linkowanie nie jest równoznaczne z prawem do kopiowania, adaptacji, osadzania lub ponownego rozpowszechniania materiałów. Licencje i warunki wykorzystania należy zweryfikować indywidualnie przed publikacją kursu. Brak przypisania materiału do konkretnego serwisu oznacza, że w tym przebiegu nie udało się potwierdzić jego właściwego adresu — nie podajemy fikcyjnych odnośników.
