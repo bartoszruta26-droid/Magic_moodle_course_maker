@@ -222,6 +222,33 @@ flowchart TD
 Zgodność między oceniającymi zależy od jasności kryteriów i szkolenia egzaminatorów. Współczynnik kappa uwzględnia zgodność oczekiwaną przypadkowo, ale zależy również od rozkładu kategorii. Nie należy interpretować go bez informacji o liczebności i rodzaju ocen. W przypadku stacji praktycznych warto stosować ujednolicone scenariusze i niezależną ocenę części prac.
 
 
+## 1.8.33. Podejmowanie decyzji w warunkach niepewności
+
+Niepewność może dotyczyć rozpoznania, rokowania, efektu interwencji lub preferencji osoby. Odpowiedzialne postępowanie wymaga rozróżnienia informacji brakujących od informacji niemożliwych obecnie do uzyskania. Gdy potencjalna szkoda jest poważna, próg eskalacji powinien uwzględniać konsekwencje przeoczenia zagrożenia. Nie oznacza to wykonywania wszystkich dostępnych testów.
+
+## 1.8.34. Monitorowanie indywidualnych wyników
+
+Przed rozpoczęciem bezpiecznego programu wspomagającego należy określić miernik, stan wyjściowy i termin przeglądu. Przykładowo celem może być poprawa tolerancji spaceru, a nie ogólne „wzmocnienie organizmu”. Wzrost czasu spaceru z 10 do 15 minut jest zmianą obserwowaną, której przyczyna wymaga ostrożnej interpretacji. Należy odnotować również zmiany leczenia i warunków środowiskowych.
+
+## 1.8.35. Obserwacja szkód i kryteria przerwania
+
+Kryteria przerwania ustala się przed działaniem. Nowy ból w klatce piersiowej, ciężka duszność, utrata świadomości lub nagłe objawy neurologiczne wymagają pilnej pomocy, w razie bezpośredniego zagrożenia pod numerem 112. Nie należy kontynuować sesji dla uzyskania kompletnego pomiaru. W przypadku mniej pilnych problemów trzeba udokumentować zdarzenie i uzgodnić dalsze postępowanie z właściwym specjalistą.
+
+```mermaid
+flowchart TD
+ A[Nowy objaw podczas sesji] --> B[Przerwanie działania i ocena bezpieczeństwa]
+ B --> C{Bezpośrednie zagrożenie?}
+ C -->|Tak| D[Wezwanie pomocy 112]
+ C -->|Nie| E[Ocena potrzeby konsultacji]
+ D --> F[Dokumentacja po zabezpieczeniu osoby]
+ E --> F
+```
+
+## 1.8.36. Wspólne podejmowanie decyzji
+
+Rozmowa powinna przedstawiać dostępne opcje, możliwe korzyści i szkody, niepewność oraz możliwość rezygnacji. Metoda teach-back polega na sprawdzeniu, czy informacja została zrozumiale przekazana, a nie na egzaminowaniu pacjenta. Preferencje osoby nie znoszą konieczności przestrzegania przeciwwskazań ani granic kompetencji.
+
+
 ## Materiały dydaktyczne
 
 - [AHRQ Patient Safety Network](https://psnet.ahrq.gov/) — bezpieczeństwo i analiza zdarzeń.
