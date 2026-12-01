@@ -505,3 +505,56 @@ Laborem exercens 6 podkreśla podmiotowy wymiar pracy. W organizacji katechezy o
 Źródła: [Księga XCIX](https://github.com/bartoszruta26-droid/Objawienie/blob/main/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), preambuła i kan. 780–808, odczytane w niniejszym przebiegu; KKK 1735, 1750–1756; Kompendium nauki społecznej Kościoła 160–196; Jan Paweł II, Laborem exercens 6, Sollicitudo rei socialis 38. Odniesienia do dokumentów katolickich wymagają ponownej kontroli w audycie bibliograficznym.
 
 Status: pierwszy przebieg merytoryczny trwa. Następny etap: rozwinięcie metod trzech obrządków i scenariuszy pięciu form posługi.
+
+## 45. Trzy obrządki i pięć form posługi
+
+Księga IVa przedstawia tradycję Marii Magdaleny, Pawłową i Tomaszową. W niniejszym opracowaniu przyjmujemy ich odpowiednie akcenty kontemplacyjno-miłosierny, misyjno-charyzmatyczny i intelektualno-rozeznający jako inspirację metodyczną. Nie oznacza to ustanawiania nowych katolickich rytów liturgicznych ani przypisywania uczestnikom trwałych typów osobowości. Każdy może korzystać z wszystkich trzech metod.
+
+| Forma posługi | Marii Magdaleny | Pawłowa | Tomaszowa |
+|---|---|---|---|
+| Ewangelizacja | Świadectwo nadziei i miłosierdzia | Dialog misyjny i służba | Rozmowa o racjonalnych podstawach wiary |
+| Katecheza | Lektura medytacyjna i refleksja | Projekt wspólnotowy | Analiza tekstów i argumentów |
+| Przepowiadanie | Słowo otuchy | Wezwanie do odpowiedzialnego działania | Wyjaśnienie sensu tekstu |
+| Mistagogia | Refleksja nad przeżyciem celebracji | Owoce celebracji w służbie | Analiza znaków i ich znaczenia |
+| Kierownictwo duchowe | Wysłuchanie i modlitwa | Rozeznanie służby | Rozróżnienie przesłanek i wniosków |
+
+### 45.1. Piętnaście scenariuszy dydaktycznych
+
+1. **Marii Magdaleny — ewangelizacja:** lektura J 20,11–18, rozmowa o nadziei i świadectwie; uczestnik może pozostać obserwatorem.
+2. **Marii Magdaleny — katecheza:** analiza przypowieści o miłosiernym Samarytaninie, wskazanie potrzeb i sposobów pomocy.
+3. **Marii Magdaleny — przepowiadanie:** przygotowanie krótkiego rozważania o godności osoby cierpiącej, z odróżnieniem rozważania od homilii liturgicznej.
+4. **Marii Magdaleny — mistagogia:** omówienie znaczenia wody po celebracji chrztu; powiązanie symbolu z życiem chrzcielnym bez odtwarzania sakramentu.
+5. **Marii Magdaleny — towarzyszenie:** dobrowolna rozmowa o trudnościach modlitwy, z możliwością zakończenia rozmowy.
+6. **Pawłowy — ewangelizacja:** analiza Dz 17,16–34, ćwiczenie dialogu z osobą o innych przekonaniach.
+7. **Pawłowy — katecheza:** projekt pomocy sąsiedzkiej, ustalenie potrzeb adresatów i podział odpowiedzialności.
+8. **Pawłowy — przepowiadanie:** rozważanie 1 Kor 12 o różnorodności darów; zakaz utożsamiania charyzmatu z automatyczną kompetencją zawodową.
+9. **Pawłowy — mistagogia:** omówienie związku Eucharystii z troską o potrzebujących na podstawie 1 Kor 11,17–34.
+10. **Pawłowy — towarzyszenie:** rozeznawanie możliwości wolontariatu z uwzględnieniem zdrowia, czasu i obowiązków rodzinnych.
+11. **Tomaszowy — ewangelizacja:** analiza pytania o relację wiary i rozumu, przedstawienie argumentu oraz jego ograniczeń.
+12. **Tomaszowy — katecheza:** porównanie fragmentów KKK i Księgi IVa, rozpoznanie zakresu i autorstwa obu źródeł.
+13. **Tomaszowy — przepowiadanie:** opracowanie komentarza do J 20,24–29, rozróżnienie tekstu, interpretacji i zastosowania.
+14. **Tomaszowy — mistagogia:** analiza symboliki chleba w Piśmie i liturgii, odróżnienie symboliki domowej od sakramentalnej celebracji.
+15. **Tomaszowy — towarzyszenie:** uporządkowanie przesłanek decyzji życiowej bez podejmowania decyzji za rozmówcę.
+
+### 45.2. Kryteria oceny scenariuszy
+
+Każdy scenariusz powinien określać adresata, cel, źródło, metodę, czas, materiały, zakres kompetencji oraz sposób oceny. Ocena dotyczy rozumienia treści i umiejętności zastosowania, nie deklarowanego stopnia świętości. W zajęciach z dziećmi stosujemy przykłady fikcyjne zamiast żądania ujawnienia spraw rodzinnych. W zajęciach dla dorosłych respektujemy odmowę udziału w ćwiczeniu osobistym.
+
+## 46. Materiał graficzny wielokrotnego zastosowania
+
+![Siedem dóbr i ich możliwe wypaczenia według Księgi XCIX](assets/01_03_spektrum_dobr_i_wad.svg)
+
+Rycina przedstawia jakościowe rozróżnienie siedmiu dóbr i ich możliwych wypaczeń. Nie sugeruje, że odpoczynek, higiena czy duma są pierwszym stopniem grzechu. Ocenie podlega konkretny czyn i jego kontekst. Tekstowy odpowiednik znajduje się w jednostce 41. Grafikę można wykorzystywać w kolejnych lekcjach, zachowując znaczenie i czytelność; dopuszczalne są warianty palety i wymiarów.
+
+## 47. Warsztat porównawczy: jedna treść, trzy metody
+
+Temat: sprawiedliwość i miłosierdzie. Grupa pierwsza przygotowuje medytację nad Łk 10,25–37; grupa druga projektuje działanie pomocowe; grupa trzecia analizuje pojęcia sprawiedliwości, miłosierdzia i odpowiedzialności. Po prezentacji każda grupa wskazuje ograniczenia własnej metody. Medytacja nie zastępuje realnej pomocy, działanie wymaga refleksji i zgody adresata, a analiza pojęć nie zastępuje praktyki. Wspólny rezultat to scenariusz integrujący wszystkie trzy podejścia.
+
+## 48. Pytania kontrolne
+
+37. Jakie akcenty metodyczne wyróżniają trzy obrządki?
+38. Jak odróżnić rozważanie domowe od homilii liturgicznej?
+39. Dlaczego metoda intelektualna wymaga rozróżniania autorytetu źródeł?
+40. Jak połączyć kontemplację, służbę i analizę w jednym spotkaniu?
+
+Źródło: Księga IVa, kan. 18–29; scenariusze są propozycjami dydaktycznymi. Szczegółowe odniesienia należy ponownie sprawdzić w audycie źródłowym.
