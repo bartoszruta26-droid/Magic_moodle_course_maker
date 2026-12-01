@@ -651,6 +651,75 @@ Uczestnik przygotowuje projekt pomocy rodzinie lub wspólnocie na podstawie fikc
 
 Źródła do dalszej kontroli: [Fides et ratio](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), [Familiaris consortio](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_22111981_familiaris-consortio.html), [Sollicitudo rei socialis](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_30121987_sollicitudo-rei-socialis.html), [Dives in misericordia](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html). Odsyłacze wymagają sprawdzenia dostępności przed publikacją końcową.
 
+### 49.6. Formacja w cyklu życia człowieka
+
+Wychowanie katechetyczne wymaga rozróżnienia dojrzałości biologicznej, poznawczej, emocjonalnej, społecznej i religijnej. Rozwój tych wymiarów nie przebiega równomiernie. Osoba dorosła może potrzebować podstawowego wyjaśnienia pojęć religijnych, a dziecko może wykazywać dużą wrażliwość na sprawiedliwość. Wiek nie jest miarą godności ani intensywności wiary.
+
+| Okres życia | Priorytet wychowawczy | Praktyka | Kryterium dydaktyczne |
+|---|---|---|---|
+| Wczesne dzieciństwo | Bezpieczeństwo i zaufanie | Opowieść, wspólna troska o roślinę | Rozpoznanie prostego dobra |
+| Wiek szkolny | Rozumienie reguł i współpraca | Zadanie zespołowe, historia biblijna | Wyjaśnienie sensu reguły |
+| Dorastanie | Tożsamość i samodzielne rozeznanie | Dyskusja, analiza źródeł | Uzasadnienie wyboru |
+| Wczesna dorosłość | Powołanie i odpowiedzialność | Projekt zawodowy lub rodzinny | Plan działania i ocena ryzyka |
+| Dojrzała dorosłość | Integracja obowiązków | Bilans pracy, opieki i odpoczynku | Realistyczny podział zasobów |
+| Późna dorosłość | Więź, pamięć i przekazywanie doświadczenia | Rozmowa międzypokoleniowa | Dobrowolne przekazanie wiedzy |
+
+W każdym okresie życia należy zapewnić możliwość zadawania pytań oraz dostosowanie formy zajęć do niepełnosprawności, stanu zdrowia i kompetencji językowych. Osoba korzystająca z komunikacji wspomagającej może realizować te same cele poznawcze inną metodą. Nie należy utożsamiać trudności w wypowiadaniu się z brakiem rozumienia.
+
+### 49.7. Siedem cnót w przygotowaniu sakramentalnym
+
+Macierz Księgi IVa, kan. 34–52 i 82, stanowi podstawę poniższych propozycji dydaktycznych. Ćwiczenia nie są warunkami ważności sakramentów ani zastępstwem właściwego przygotowania liturgicznego i kanonicznego.
+
+| Sakrament | Cnota | Cel formacyjny | Zadanie |
+|---|---|---|---|
+| Chrzest | Nadzieja | Rozumienie nowego życia i odpowiedzialności wspólnoty | Opracowanie planu wsparcia rodziny |
+| Bierzmowanie | Roztropność | Rozpoznawanie konsekwencji świadectwa | Analiza decyzji w grupie rówieśniczej |
+| Eucharystia | Skrupulatność | Wdzięczność i rzetelność | Rozważanie znaczenia chleba i dzielenia |
+| Pokuta | Sprawiedliwość | Uznanie odpowiedzialności i naprawa | Fikcyjny plan restytucji |
+| Namaszczenie chorych | Męstwo | Troska i wytrwałość | Plan bezpiecznej pomocy choremu |
+| Kapłaństwo | Umiarkowanie | Służba, powołanie i odpowiedzialne korzystanie z zasobów | Analiza granic kompetencji pasterskich |
+| Małżeństwo | Pobożność | Wierność, cierpliwość i wzajemna troska | Uzgodnienie obowiązków i potrzeb |
+
+W przygotowaniu do kapłaństwa należy zachować rozróżnienie między ujęciem Bożego nadania i uświęcenia przez Ducha Świętego w Księdze XIII a katolicką nauką o sakramencie święceń oraz odrębnym powierzeniu urzędu. Szczegółowa analiza należy do tomu VII. Samo ćwiczenie katechetyczne nie nadaje urzędu ani uprawnień.
+
+### 49.8. Karta pracy: od cnoty do uczynku
+
+Uczestnik wybiera jedną cnotę i opisuje sytuację, w której może ją praktykować. Następnie wskazuje dobro chronione przez działanie, osoby zainteresowane, dostępne środki, możliwe skutki i sposób sprawdzenia rezultatu. Zadanie można wykonać na przykładzie fikcyjnym.
+
+| Pole | Treść do uzupełnienia |
+|---|---|
+| Wybrana cnota | Nazwa i znaczenie |
+| Sytuacja | Fakty, bez oceniania osób |
+| Dobro | Potrzeba lub prawo wymagające ochrony |
+| Działanie | Konkretny, wykonalny krok |
+| Granice | Zgoda, bezpieczeństwo, kompetencje |
+| Refleksja | Co warto zachować lub poprawić? |
+
+Przykład: osoba chce pomóc starszemu sąsiadowi w zakupach. Pobożność i służenie wyrażają się przez zapytanie o potrzebę, roztropność przez ustalenie możliwości, skrupulatność przez rozliczenie pieniędzy, a sprawiedliwość przez poszanowanie decyzji odbiorcy. Pomoc nie daje prawa do przejęcia kontroli nad jego finansami.
+
+### 49.9. Ocena formacyjna i informacja zwrotna
+
+Ocena powinna odnosić się do obserwowalnych efektów dydaktycznych. Proponuje się cztery poziomy: rozpoznanie pojęcia, wyjaśnienie znaczenia, zastosowanie w sytuacji oraz samodzielne uzasadnienie i korekta. Nie są to poziomy świętości.
+
+| Kryterium | Początkowe | Rozwijające się | Samodzielne |
+|---|---|---|---|
+| Znajomość źródeł | Rozpoznaje nazwę | Przytacza właściwy fragment | Wyjaśnia kontekst |
+| Rozeznanie | Dostrzega problem | Porównuje rozwiązania | Uzasadnia wybór i granice |
+| Plan działania | Wskazuje zamiar | Określa kroki | Uwzględnia zasoby i ryzyko |
+| Refleksja | Opisuje rezultat | Rozpoznaje trudności | Proponuje korektę |
+
+Informacja zwrotna powinna wskazywać konkretny element pracy, jego znaczenie i następny krok. Zamiast przypisywać uczniowi brak wiary, prowadzący może wskazać, że argument wymaga dodatkowego źródła albo że plan pomocy nie uwzględnia zgody odbiorcy. Uczestnik ma możliwość poprawienia zadania.
+
+### 49.10. Dodatkowe pytania kontrolne
+
+23. Dlaczego wiek nie stanowi miary dojrzałości duchowej? — Rozwój poszczególnych zdolności jest zróżnicowany, a godność osoby nie zależy od wyników.
+24. Czy macierz cnót określa warunki ważności sakramentów? — Nie, służy formacji i interpretacji symbolicznej.
+25. Jak odróżnić ocenę dydaktyczną od oceny sumienia? — Pierwsza dotyczy wiedzy, argumentacji i wykonania zadania, druga nie jest przedmiotem punktacji kursowej.
+26. Co oznacza dostępność katechezy? — Dostosowanie sposobu uczestnictwa przy zachowaniu godności i celów nauczania.
+27. Jakie znaczenie ma korekta działania? — Pozwala uwzględnić nowe fakty i poprawić skutki postępowania.
+28. Czy pomoc uzasadnia przejęcie decyzji odbiorcy? — Nie, należy respektować jego podmiotowość i właściwe granice prawne.
+
+
 ## 50. Stan redakcyjny
 
-Przekroczono minimalny próg objętości. Rozwinięto egzegezę i nauczanie społeczne; pozostaje dalsze pogłębienie, selekcja multimediów, sprawdzenie bibliografii oraz test eksportu grafik do Moodle.
+Przekroczono minimalny próg objętości. Dodano formację w cyklu życia, przygotowanie sakramentalne, kartę pracy i kryteria oceny. Rozwinięto egzegezę i nauczanie społeczne; pozostaje dalsze pogłębienie, selekcja multimediów, sprawdzenie bibliografii oraz test eksportu grafik do Moodle.
