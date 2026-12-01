@@ -929,6 +929,12 @@ Wyniki wyszukiwania z 1 grudnia 2026 potwierdzają metadane dwóch kolejnych odc
 
 Opis wydawcy wskazuje na archiwalne fragmenty cyklu z lat 1987–1989. Zadania są autorskimi propozycjami powiązania tematyki z tekstami źródłowymi; nie stanowią streszczenia odsłuchanych nagrań. Nie zweryfikowano pełnej treści, napisów ani licencji.
 
+### 49.4. Odkupienie przez krzyż — praca z nagraniem archiwalnym
+
+[Vatican News – Polski: Tajemnica Chrystusa w katechezach Jana Pawła II: Odkupienie przez krzyż](https://www.youtube.com/watch?v=va2PHsxc5nM), publikacja 13.08.2023. Wynik wyszukiwania z 1.12.2026 potwierdza tytuł, kanał i datę; pełnej treści nie odsłuchano. Zadanie: zestawić nagranie z Rz 5,6–11, Flp 2,6–11 oraz KKK 599–618. Rozróżnić zbawcze znaczenie ofiary Chrystusa od obowiązku ochrony człowieka przed krzywdą. Nie traktować cierpienia jako celu wychowania ani uzasadnienia przemocy.
+
+Praca w trzech etapach: najpierw lektura perykop i identyfikacja kontekstu, następnie odsłuch z zapisaniem dwóch twierdzeń i znaczników czasu, na koniec samodzielna interpretacja porównawcza. Ocena obejmuje poprawność odwołań, rozróżnienie opisu i interpretacji oraz odpowiedzialne zastosowanie. W razie braku dostępu do filmu uczestnik korzysta z równoważnego zadania tekstowego.
+
 ## 50. Synteza chrystocentrycznej formacji katechetycznej
 
 ### 50.1. Projekt końcowy: od dokumentu do odpowiedzialnego czynu
@@ -957,3 +963,16 @@ Przygotuj scenariusz dla grupy dorosłych oraz jego wariant dla młodzieży. Zac
 ### 50.4. Kryterium zakończenia lekcji
 
 Zakończenie pracy merytorycznej wymaga jeszcze kontroli źródeł, redundancji semantycznej, materiałów audiowizualnych i renderowania grafik. Numer 50 zamyka układ jednostek, ale nie oznacza ukończenia audytu. Dalsze pogłębienia należy włączać do istniejących jednostek zamiast mnożyć nagłówki.
+
+### 50.5. Rozszerzenie projektu: katecheza o krzyżu i odpowiedzialności za bliźniego
+
+Projekt wymaga rozróżnienia trzech płaszczyzn: chrystologicznej, soteriologicznej i moralnej. Pierwsza dotyczy tożsamości Syna Bożego; druga znaczenia Jego śmierci i zmartwychwstania; trzecia sposobu odpowiedzi człowieka na poznane nauczanie. Nie należy przenosić bezpośrednio kategorii soteriologicznych na ocenę obowiązków osoby doświadczającej przemocy. Dobrowolny dar z siebie ma inny przedmiot i warunki niż przymusowe znoszenie krzywdy.
+
+| Płaszczyzna | Pytanie do projektu | Weryfikowalny rezultat |
+|---|---|---|
+| Chrystologia | Kim jest podmiot działania zbawczego? | Rozróżnienie osoby i natur |
+| Soteriologia | Jak rozumieć odkupienie w świetle Paschy? | Komentarz do Rz 5,6–11 |
+| Moralność | Jak odpowiadać na cierpienie bliźniego? | Plan ochrony i pomocy |
+| Pedagogika | Jak uniknąć gloryfikowania krzywdy? | Korekta niebezpiecznych uogólnień |
+
+Studium przypadku: uczestnik słyszy, że chrześcijańskie przebaczenie wymaga natychmiastowego odzyskania zaufania do osoby, która wyrządziła szkodę. Zadanie polega na rozróżnieniu przebaczenia, naprawy szkody, pojednania i odbudowy zaufania. Prowadzący nie wymaga ujawnienia osobistych doświadczeń. Wnioski porównuje się z zasadami ochrony godności i sprawiedliwości naprawczej omówionymi w Księdze XCIX. Przypadek jest zastosowaniem dydaktycznym; szczegółową konkordancję kanonów i KKK należy jeszcze sprawdzić.
