@@ -986,3 +986,17 @@ Sprawdzono tekst angielski adhortacji Jana Pawła II z 16 października 1979 r. 
 | 23 | Jednostki 25 i 50 | Potwierdzono związek katechezy z liturgią i sakramentami |
 
 Adhortacja nie ustanawia katalogu pięciu form jako zamkniętej klasyfikacji; macierz lekcji jest narzędziem dydaktycznym. Szczegółowa analiza numerów 5–9 należy do lekcji 1.4, bez ponownego rozbudowywania jej w lekcji 1.3. Potwierdzenie powyższych fragmentów nie rozstrzyga statusu innych dokumentów ani wszystkich odsyłaczy lekcji.
+
+### 50.31. Konkordancja aktualnych redakcji ksiąg IVa i XIII
+
+Kontrola 1.12.2026, repozytorium Objawienie, main: IVa blob 686780948ac933d34cc648f2fb052da93d7cf92c; XIII blob f5020814484a8dc5d78e9bdbd3f122a9e8533bcc.
+
+| Odniesienie | Wynik kontroli |
+|---|---|
+| IVa, kan. 82 i aktualna nota uzgodnieniowa | Dociekliwość (Investigatio) odpowiada Umiarkowaniu; Scientia jest wcześniejszym wariantem, nie ósmym darem. Pobożność jest cnotą, Cierpliwość darem. |
+| XIII, kan. 672 | Rozeznawanie przez owoce, pokorę, mądrość, służbę i miłość oraz sprawdzanie prawdy. |
+| XIII, kan. 712–713 | Boże nadanie i natchnienie Duchem Świętym; odrębność obrzędów przygotowawczych oraz potwierdzenia powołania w ujęciu Księgi XIII. |
+| XIII, kan. 714–715 | Konsekracja przez Ducha Świętego i zakres posługi biskupa tytularnego w porządku opisanym przez księgę; odesłanie do XI, kan. 496–502. |
+| [KPK 1008–1009, 1012–1013](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html) | Oficjalny tekst katolicki określa święcenia jako sakrament, wskazuje nałożenie rąk i modlitwę konsekracyjną oraz mandat papieski dla konsekracji biskupiej. Rozbieżność zachowano jawnie. |
+
+Sprawdzenie tekstów nie jest dowodem zatwierdzenia ksiąg przez Stolicę Apostolską. Pozostałe księgi i szczegółowe odsyłacze wymagają aktualnej kontroli. Nie powiela się pełnej macierzy z jednostki 9.
