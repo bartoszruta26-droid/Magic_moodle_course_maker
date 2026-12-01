@@ -30,3 +30,7 @@
 5. Zatwierdzenie redakcyjne przez użytkownika po zakończeniu audytu.
 
 **Status:** zasadniczy przebieg merytoryczny opracowany; audyt końcowy w toku. Nie oznaczać jako ukończone.
+
+## Ponowna kontrola wewnętrzna
+
+Blob 0bb967c7e27578418ed07d3dcac3bdaa10d4f310: 148 bloków prozy, 10878 par, próg Jaccarda 0,58, trafienia: 0. Kontrola leksykalna, nie pełna semantyczna.
