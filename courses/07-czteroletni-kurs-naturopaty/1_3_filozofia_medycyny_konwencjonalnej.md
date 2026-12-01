@@ -1525,3 +1525,51 @@ flowchart TD
 Ocena dydaktyczna: poprawna klasyfikacja problemów 0–4 pkt, uwzględnienie preferencji 0–2 pkt, mierzalność celów 0–2 pkt, bezpieczeństwo i współpraca 0–2 pkt. Proponowany próg 7/10, przy obowiązkowym zachowaniu zasad bezpieczeństwa. Jest to autorska rubryka kursu, a nie zwalidowany instrument kliniczny.
 
 Dostępności napisów polskich, odtwarzania w Moodle i licencji na reprodukcję nie potwierdzono. Zamieszczono jedynie odsyłacze oraz autorskie ćwiczenia. Materiały służą nauczaniu pojęć i nie zastępują indywidualnej oceny rehabilitacyjnej.
+
+
+## Materiały multimedialne — kwerenda VII.C: bezpieczeństwo pacjenta i etyka
+
+Data selekcji: 1 grudnia 2026 r. Metadane filmów WHO potwierdzono w wynikach wyszukiwania. Nie wykonano pełnego odsłuchu.
+
+| Film | Wydawca | Zastosowanie |
+|---|---|---|
+| [Medication Without Harm (with voice over)](https://www.youtube.com/watch?v=DkwKdl7cC68) | WHO, 19.09.2022 | 1.3.5, 23, 28 — bezpieczeństwo farmakoterapii |
+| [WHO: Medication Without Harm](https://www.youtube.com/watch?v=MWUM7LIXDeA) | WHO, 06.10.2017 | Alternatywna wersja kampanii, nie niezależny dowód naukowy |
+
+### Karta pracy V — zapobieganie szkodom związanym z lekami
+
+Przygotuj wraz z fikcyjnym pacjentem listę leków, suplementów i preparatów roślinnych, uwzględniając dawki deklarowane, częstotliwość, wskazania oraz źródło zaleceń. Rozpoznaj rozbieżności pomiędzy dokumentacją a relacją pacjenta. Nie zmieniaj samodzielnie zaleconej farmakoterapii. Przekaż wątpliwości lekarzowi lub farmaceucie. Odnotuj sposób rozwiązania rozbieżności.
+
+### Karta pracy W — autonomia i świadoma zgoda
+
+Materiał tekstowy uzupełniający: NICE NG197 oraz omówienie prawa do zgody przez Rzecznika Praw Pacjenta, wskazane w bibliografii rozdziału. To materiały tekstowe, nie filmy. Przeprowadź symulację rozmowy o dobrowolnej interwencji wspomagającej. Przedstaw cel, ograniczenia dowodów, możliwe szkody, alternatywy i możliwość odmowy. Sprawdź zrozumienie, prosząc rozmówcę o wyjaśnienie decyzji własnymi słowami. Zgoda nie zastępuje wymaganych kwalifikacji zawodowych.
+
+### Warsztat — bezpieczeństwo podczas zmiany miejsca opieki
+
+Fikcyjna osoba po wypisie ze szpitala posiada dwie listy leków o niezgodnym składzie. Przyjmuje również preparaty kupowane bez recepty. Uczestnik identyfikuje rozbieżności, dokumentuje je i ustala właściwego adresata konsultacji. Nie rozstrzyga samodzielnie, która lista jest prawidłowa.
+
+| Ryzyko | Działanie organizacyjne |
+|---|---|
+| Powielenie substancji czynnej | Przekazanie listy do weryfikacji farmaceutycznej |
+| Niejasne dawkowanie | Wyjaśnienie z osobą prowadzącą leczenie |
+| Możliwa interakcja | Konsultacja kliniczna przed rozpoczęciem nowego preparatu |
+| Trudności komunikacyjne | Dostępna forma informacji i sprawdzenie zrozumienia |
+| Podejrzenie ciężkiego działania niepożądanego | Pilna ocena medyczna, a przy zagrożeniu życia wezwanie pomocy |
+
+### Schemat autorski
+
+```mermaid
+flowchart TD
+ A[Zebranie informacji] --> B[Identyfikacja rozbieżności]
+ B --> C{Czy występuje zagrożenie życia?}
+ C -->|Tak| D[Wezwanie pomocy]
+ C -->|Nie| E[Konsultacja z właściwym specjalistą]
+ E --> F[Uzgodnienie i udokumentowanie postępowania]
+ F --> G[Sprawdzenie zrozumienia przez pacjenta]
+```
+
+### Kryteria oceny
+
+Kompletność informacji 0–3 pkt, identyfikacja zagrożeń 0–3 pkt, komunikacja i autonomia 0–2 pkt, dokumentacja 0–2 pkt. Proponowany próg 7/10, z obowiązkowym poprawnym rozpoznaniem sytuacji nagłej i granic kompetencji. Kryteria są autorskie, niezwalidowane klinicznie.
+
+Nie potwierdzono dostępności polskich napisów, osadzania nagrań w Moodle ani licencji na reprodukcję. Nie znaleziono w tej kwerendzie odpowiednio potwierdzonego odrębnego filmu o świadomej zgodzie; dlatego wykorzystano wcześniej zgromadzone źródła tekstowe. Zamieszczono odsyłacze, nie kopie filmów.
