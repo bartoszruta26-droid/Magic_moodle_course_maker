@@ -163,3 +163,18 @@ Osoba w wieku 58 lat zgłasza osłabienie, zaburzenia snu i zainteresowanie „k
 - WHO, *Traditional medicine – Questions and Answers*: https://www.who.int/news-room/questions-and-answers/item/traditional-medicine
 - WHO, *Global traditional medicine strategy 2025–2034*: https://www.who.int/publications/i/item/9789240113176
 - WHO, *Traditional, Complementary and Integrative Medicine*: https://www.who.int/Health-Topics/Traditional-Complementary-and-Integrative-Medicine
+
+
+## Materiały multimedialne i otwarte źródła dydaktyczne (przebieg II)
+
+| Materiał | Język i źródło | Wartość dydaktyczna | Adres |
+|---|---|---|---|
+| *Introduction to Anatomy & Physiology*, Crash Course #1 | angielski, Crash Course / YouTube | Rozróżnienie struktury, funkcji i terminologii naukowej | https://www.youtube.com/watch?v=uBGl2BujkPQ |
+| *Anatomy and Physiology 2e* | angielski, OpenStax | Podstawy fizjologii, adaptacji i homeostazy | https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction |
+| *Homeostasis* | angielski, OpenStax | Weryfikowalny biologiczny odpowiednik pojęcia samoregulacji | https://openstax.org/books/anatomy-and-physiology/pages/1-5-homeostasis |
+| *Anatomy* | angielski, NIH MedlinePlus | Wiarygodne źródła edukacyjne o budowie człowieka | https://medlineplus.gov/anatomy.html |
+| *Traditional medicine – Questions and Answers* | angielski, WHO | Rozróżnienie tradycji, badań i bezpiecznej opieki | https://www.who.int/news-room/questions-and-answers/item/traditional-medicine |
+| *Traditional, Complementary and Integrative Medicine* | angielski, WHO | Definicje i zasady integracyjnego podejścia opartego na dowodach | https://www.who.int/Health-Topics/Traditional-Complementary-and-Integrative-Medicine |
+| *Global traditional medicine strategy 2025–2034* | angielski, WHO | Cele zapewnienia jakości, bezpieczeństwa i dostępu | https://www.who.int/publications/i/item/9789240113176 |
+
+Odnośniki zostały wybrane na podstawie publicznie odnalezionych stron i materiałów; należy ręcznie sprawdzić aktualną dostępność, przydatność dla danego punktu rozdziału i licencję przed kopiowaniem albo osadzaniem. Link do materiału nie jest potwierdzeniem uprawnień do jego powielania.
