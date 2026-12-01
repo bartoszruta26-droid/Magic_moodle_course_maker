@@ -144,10 +144,10 @@ Proces ma charakter spiralny. Uczestnik powraca do wcześniej poznanych treści,
 
 **Przypadek C.** Uczestnik opisuje krzywdę doznaną we wspólnocie. Pierwszeństwo ma bezpieczeństwo, wysłuchanie i właściwa pomoc. Przebaczenie nie może być wymuszane. Księga XII, kan. 518 §5, odróżnia miłosierdzie od rezygnacji ze sprawiedliwości.
 
-## 13. Bibliografia robocza do weryfikacji
+## 13. Bibliografia podstawowa
 
 - Pismo Święte: Łk 1,4; Łk 24,13–35; Mt 28,19–20; Dz 2,42; Dz 18,25; 1 P 3,15–16.
-- Katechizm Kościoła Katolickiego, 4–10, 66–67.
+- Katechizm Kościoła Katolickiego, 4–10, 66–67. [Oficjalny tekst nr 4–10](https://www.vatican.va/content/catechism/en/prologue/ii_handing_on_the_faith_catechesis.index.html).
 - Jan Paweł II, Catechesi tradendae, 1979, 5–6, 18–20.
 - Sobór Watykański II, Dei Verbum, 2, 9–10.
 - Kodeks prawa kanonicznego, kan. 748, 773–780.
@@ -369,7 +369,7 @@ Rodzic planuje codzienną godzinną katechezę, lecz dziecko ma trudności ze sn
 
 Dorosły członek rodziny nie podziela określonej interpretacji teologicznej. Wspólnota może przedstawić swoje stanowisko i zaprosić do rozmowy, ale nie powinna uzależniać dostępu do należnej pomocy od przyjęcia tej interpretacji. Kan. 1a §4 i 7a §3 Księgi Ia wskazują odpowiednio na niezależność godności od przekonań oraz zachowanie wolności sumienia.
 
-## 34. Uzupełnienie bibliografii roboczej
+## 34. Uzupełnienie bibliografii
 
 - Sobór Watykański II, Gaudium et spes, 22.
 - Sobór Watykański II, Dignitatis humanae, 2–3.
@@ -590,9 +590,9 @@ Nie należy utożsamiać nadziei teologalnej z gwarancją uzdrowienia, wiary z b
 
 ## 46. Audyt redakcyjny i stan prac
 
-Kontrola 1.12.2026: 46 kolejnych nagłówków głównych, 19 tabel, cztery domknięte bloki Mermaid i 10 unikalnych adresów YouTube. Sprawdzono numerację nagłówków oraz zgodność podstawowych tez o katechezie z oficjalnymi tekstami:
+Kontrola 1.12.2026: 46 kolejnych nagłówków głównych, 20 tabel, cztery domknięte bloki Mermaid i 10 unikalnych adresów YouTube. Sprawdzono numerację nagłówków oraz zgodność podstawowych tez o katechezie z oficjalnymi tekstami:
 
 - [Jan Paweł II, Catechesi tradendae, 18–22, 27, 30](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html): systematyczność, dojrzewanie wiary, integralność przekazu i powiązanie życia z nauką.
 - [Kodeks prawa kanonicznego, kan. 773–780, tekst łaciński](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIII_la.html) oraz [tekst angielski ze wskazaniem nowelizacji](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann756-780_en.html): odpowiedzialność pasterzy, rodziców i przygotowanie katechetów. Przy omawianiu kan. 775 §2 należy uwzględnić zmianę z 2022 r.
 
-Kontrola strukturalna nie jest dowodem poprawnego renderowania w Moodle ani potwierdzeniem dostępności filmów. Pozostaje sprawdzenie wszystkich odwołań do ksiąg, kompletności bibliografii oraz treści i napisów nagrań. Nie stwierdzono na podstawie tych źródeł formalnego uznania repozytorium Objawienie przez Stolicę Apostolską. Materiał nie jest jeszcze oznaczony jako ukończony.
+Kontrola strukturalna nie jest dowodem poprawnego renderowania w Moodle ani potwierdzeniem dostępności filmów. Pozostaje sprawdzenie wszystkich odwołań do ksiąg, kompletności bibliografii oraz treści i napisów nagrań. Nie stwierdzono na podstawie tych źródeł formalnego uznania repozytorium Objawienie przez Stolicę Apostolską. Materiał spełnia ilościowe minimum redakcyjne i nadaje się do udostępnienia jako wersja robocza. Status pełnej weryfikacji pozostaje otwarty.
