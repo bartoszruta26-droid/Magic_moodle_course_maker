@@ -184,11 +184,17 @@ Wspomnienia ulegają rekonstrukcji; późniejsze interpretacje i sugestie mogą 
 
 ### 13. Dojrzałość moralna a etap rozwoju człowieka
 
+**Analiza praktyczna:** Rozwój moralny nie przebiega według identycznego kalendarza u wszystkich osób. Dziecko może rozumieć regułę, lecz mieć trudność z przewidywaniem odległych skutków. Zadanie o odpowiedzialności powinno zatem zawierać konkretny konflikt dóbr, np. ochronę kolegi i obowiązek powiedzenia prawdy. Prowadzący ocenia uzasadnienie, nie przypisuje uczniowi trwałego poziomu dojrzałości na podstawie jednej odpowiedzi.
+
+
 Rozwój poznawczy i społeczny wpływa na język, którym opisuje się normy moralne. Dziecko może myśleć bardziej konkretnie, a dorosły częściej używa doświadczenia i wyjątków kontekstowych, jednak takie uogólnienie nie wyznacza sztywnych granic dla jednostki. Wiedza rozwojowa jest pomocą w doborze formy, nie pretekstem do odebrania uczestnikowi prawa do pytania lub sprzeciwu.
 
 **Praktyczne zastosowanie:** Dla młodszych dzieci wybierz zadanie rozpoznania sprawiedliwego podziału, a dla dorosłych analizę konfliktu dóbr. W obu przypadkach zachowaj tę samą zasadę godności każdej osoby.
 
 ### 14. Emocje i ich rola w rozeznawaniu
+
+**Analiza praktyczna:** Emocja sygnalizuje znaczenie sytuacji, ale nie przesądza o jej moralnej ocenie. Lęk przed odmową może wynikać z realnego zagrożenia albo wcześniejszego doświadczenia. W analizie należy oddzielić odczucie, interpretację i dostępne fakty. W przypadku utrzymującego się cierpienia katecheta proponuje profesjonalną pomoc zamiast diagnozy duchowej.
+
 
 #### Studium 6. Osoba w żałobie
 
@@ -199,6 +205,9 @@ Emocje sygnalizują znaczenie wydarzenia i mogą pomagać w rozpoznawaniu potrze
 **Praktyczne zastosowanie:** Uczestnik opisuje decyzję podjętą pod wpływem gniewu. Grupa nie ocenia go jako osoby, lecz wskazuje, co można było sprawdzić, zanim podjęto działanie.
 
 ### 15. Osobista narracja wiary i jej granice
+
+**Analiza praktyczna:** Narracja autobiograficzna jest selektywna i zależy od kontekstu opowiadania. W katechezie świadectwo może ilustrować sposób rozumienia doświadczenia, ale nie zastępuje źródła doktrynalnego. Uczestnik powinien móc analizować fikcyjną historię bez ujawniania własnej. Prowadzący nie interpretuje odmowy jako braku zaufania lub wiary.
+
 
 #### Diagram 4. Analiza świadectwa
 
@@ -218,6 +227,9 @@ flowchart TD
 
 ### 16. Prawa rodziców i rozwijająca się autonomia dziecka
 
+**Analiza praktyczna:** Artykuł 14 Konwencji o prawach dziecka uwzględnia wolność myśli, sumienia i religii oraz rolę rodziców zgodną z rozwijającymi się zdolnościami dziecka. W przypadku konfliktu należy rozpoznać wiek, przedmiot decyzji, obowiązujące przepisy i bezpieczeństwo. Nie jest właściwe wyprowadzanie uniwersalnej granicy wieku z samej zasady autonomii.
+
+
 #### Studium 3. Rodzina żąda tajnej kontroli dziecka
 
 **Stan faktyczny.** Rodzic prosi o raportowanie prywatnych deklaracji religijnych dziecka. Katecheta wyjaśnia zakres komunikacji i ogranicza raport do dozwolonych informacji o nauce, respektując ochronę dziecka.
@@ -228,6 +240,9 @@ Rodzice ponoszą odpowiedzialność wychowawczą, a dziecko rozwija zdolność d
 
 ### 17. Wolność w przestrzeni szkolnej i pozaszkolnej
 
+**Analiza praktyczna:** Szkolne nauczanie religii i dobrowolna formacja parafialna mają odmienne ramy organizacyjne. Prowadzący powinien znać podstawę uczestnictwa, zasady oceniania i właściwy tryb rezygnacji. Nie przenosi automatycznie wymagań przygotowania sakramentalnego na ocenę szkolną. W przypadku wątpliwości prawnych należy sprawdzić aktualne przepisy.
+
+
 #### Studium 7. Nacisk instytucjonalny na deklaracje
 
 **Stan faktyczny.** Koordynator domaga się listy «nawróconych». Zespół wybiera wskaźniki procesu edukacyjnego i wyjaśnia, dlaczego nie wolno zamieniać wewnętrznego wyboru człowieka w rezultat sprawozdawczy.
@@ -237,6 +252,9 @@ Edukacja wyznaniowa i zajęcia o religii w środowisku pluralistycznym mogą ró
 **Praktyczne zastosowanie:** Projekt obejmuje rubrykę oceny: znajomość treści, interpretacja źródła, zdolność argumentacji i szacunek w dyskusji. Nie zawiera oceny praktyk prywatnych.
 
 ### 18. Ekumenizm i granice uczciwego porównania
+
+**Analiza praktyczna:** Porównanie stanowisk ekumenicznych wymaga ustalenia, czy dokument wyraża oficjalne nauczanie, rezultat dialogu czy prywatną opinię. Wspólne uznanie chrztu nie oznacza identycznej eklezjologii. Zadanie polega na wskazaniu jednej rzeczywistej zgodności i jednej nierozstrzygniętej różnicy, bez przypisywania rozmówcy poglądu, którego nie wyraził.
+
 
 Przy porównywaniu tradycji chrześcijańskich należy przytoczyć ich autentyczne stanowiska i rozróżnić naukę, praktykę i zwyczaj lokalny. Jedność języka pojęć nie oznacza identycznego znaczenia teologicznego. Krytyka poglądu może być merytoryczna bez deprecjonowania osoby, która go wyznaje. Katecheza konfesyjna może przedstawiać własne stanowisko stanowczo i zarazem szanować wolność słuchacza.
 
