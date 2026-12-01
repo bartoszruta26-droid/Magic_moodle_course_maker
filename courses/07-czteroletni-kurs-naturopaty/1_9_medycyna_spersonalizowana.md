@@ -305,3 +305,63 @@ W planie osobistym elementem stałym może być obowiązek kwalifikacji, informa
 3. World Health Organization. *WHO guidelines on physical activity and sedentary behaviour*. 2020. [Publikacja](https://www.who.int/publications-detail-redirect/9789240015128).
 4. Vohra S i wsp. CONSORT extension for reporting N-of-1 trials (CENT) 2015 Statement. *BMJ*. 2015;350:h1738. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25976398/).
 5. NICE. [Shared decision making: recommendations](https://www.nice.org.uk/guidance/NG197/chapter/recommendations).
+
+## 1.9.31. Świadoma decyzja i zakres informacji przed badaniem
+
+Rozmowa przed testem obejmuje cel badania, możliwe kategorie wyników, granice metody, dostępne opcje dalszego działania i potencjalne następstwa dla bliskich. Osoba może obawiać się zarówno niewiedzy, jak i uzyskania informacji, z którą nie da się obecnie postąpić w sposób zapobiegawczy. Warto ustalić, czy dany program dopuszcza wybór w zakresie wyników wtórnych i jak organizuje ponowny kontakt. Opcje powinny odpowiadać rzeczywistym zasadom wykonania badania. Listy raportowanych znalezisk, takie jak lista ACMG SF v3.3, stanowią punkt odniesienia dla konkretnych zastosowań klinicznego sekwencjonowania. Podlegają aktualizacji, a zasady programu mogą zależeć od kraju i ośrodka.
+
+| Obszar rozmowy | Pytanie otwarte |
+|---|---|
+| Oczekiwanie | „Jaką decyzję chciałby Pan móc podjąć po wyniku?” |
+| Niepewność | „Jakiej pomocy oczekuje Pani, jeśli wynik pozostanie niejednoznaczny?” |
+| Następstwa rodzinne | „Czy chciałby Pan przed badaniem omówić, jak wynik mógłby dotyczyć bliskich?” |
+| Ciągłość opieki | „Z kim skontaktuje się Pani, żeby omówić wynik?” |
+
+**Ćwiczenie.** Osoba decyduje się odroczyć rozmowę o badaniu po zapoznaniu się z możliwymi wynikami. Zapisz jej motywację bez osądu, omów, czy odroczenie wymaga oceny przez prowadzącego, i ustal możliwość powrotu do tematu. W symulacji uwzględnij rozmowę o czasie dostępnym na decyzję przy wskazaniu pilnym oraz przy ocenie niepilnej.
+
+## 1.9.32. Dane genetyczne i zdrowotne w dokumentacji
+
+W rozporządzeniu UE 2016/679 dane genetyczne zdefiniowano w art. 4 pkt 13 i objęto szczególną ochroną w art. 9. Dane dotyczące zdrowia również należą do szczególnych kategorii. W dydaktyce stosuje się od początku fikcyjne historie i zapisy, przy których nie powstaje potrzeba pozyskiwania raportu pacjenta. Ochrony danych wymagają też informacje pośrednie. Rzadka kombinacja rozpoznania, miejscowości i wieku może umożliwić identyfikację mimo usunięcia nazwiska. Zastąpienie nazwiska kodem stanowi co do zasady pseudonimizację, gdy istnieje sposób odtworzenia powiązania. Pseudonimizowane dane osobowe pozostają objęte ochroną.
+
+W rzeczywistej opiece należy ustalić cel i zakres niezbędnych informacji, podstawę przetwarzania, odbiorcę, dopuszczony kanał oraz retencję zgodnie z zasadami administratora i wymogami dotyczącymi danej działalności. Zgoda na wykonanie świadczenia i podstawa prawna przetwarzania danych odpowiadają na różne pytania. Zdjęcie raportu z telefonu nie powinno trafiać do otwartego czatu, publicznego folderu lub niezatwierdzonego narzędzia AI. W razie przekazania fragmentu dokumentu trzeba nadal ocenić możliwość identyfikacji i zakres uprawnienia odbiorcy.
+
+**Ćwiczenie.** Z fikcyjnej historii usuń elementy, których nie potrzeba do omówienia decyzji klinicznej. Wskaż informacje, które byłyby konieczne dopiero przy przekazaniu sprawy do genetyka, i podaj cel każdego z nich. Omów, czy w symulacji zamiast prawdziwego raportu wystarcza opracowana karta ćwiczenia.
+
+## 1.9.33. Dostępność, sprawiedliwość i koszt decyzji diagnostycznej
+
+Użyteczność programu zależy od tego, czy po uzyskaniu wyniku dostępne są dalsza interpretacja i potrzebne świadczenia. Jeżeli test prowadzi do kolejnych wydatków, dojazdów lub konieczności wykorzystania urlopu, jego realne obciążenie przewyższa cenę próbki. Wymaganie korzystania z telefonu, odczytania raportu wyłącznie w języku obcym albo samodzielnego umówienia wizyty może wykluczyć część osób, mimo formalnie równych zasad kwalifikacji.
+
+Przy ocenie programu należy sprawdzić, kto został zakwalifikowany, kto uzyskał wiarygodny wynik i kto miał dostęp do dalszej opieki. Warto podawać mianownik na każdym etapie. Wskaźnik „95% badań zakończonych wynikiem” ma inną interpretację, jeżeli dotyczy tylko próbek przyjętych przez laboratorium i pomija osoby odrzucone przed pobraniem. Wyniki porównuje się w uzasadnionych grupach, z poszanowaniem prywatności i z opisem małych liczebności.
+
+**Studium przypadku.** W poradni 80 ze 100 osób zgłoszonych do programu dociera do punktu pobrań, 72 otrzymują wynik i 50 uczestniczy w omówieniu. Uczeń wylicza kompletność całej ścieżki (50%) oraz udział omówień wśród osób z wynikiem (50/72, około 69%). Formułuje hipotezy o barierach na każdym etapie i określa, jak zweryfikować je w rozmowach z pacjentami.
+
+## 1.9.34. Decyzja wspólna i metoda teach-back
+
+Rozmowa wspólna obejmuje ustalenie, że istnieje decyzja, przedstawienie wykonalnych opcji oraz sprawdzenie, która z nich odpowiada priorytetom osoby. W porównaniu korzyści i szkód utrzymuje się wspólny mianownik oraz okres. O ile dane pozwalają, ryzyko można przedstawić obok prawdopodobieństwa braku zdarzenia. Użyteczna karta decyzji wyjaśnia, które dane są pewne, co pozostaje niepewne, jakie działania są niezbędne od razu i kto odpowie na pytania po spotkaniu. Przegląd Cochrane wskazuje, że pomoce decyzyjne poprawiają wiedzę oraz trafność rozumienia ryzyka. Są składnikiem rozmowy obejmującej indywidualną sytuację.
+
+W metodzie teach-back osoba prowadząca prosi rozmówcę o wyjaśnienie najważniejszego działania własnymi słowami. Jest to sprawdzenie jakości wyjaśnienia. Przykład: „Chcę sprawdzić, czy jasno wyjaśniłam dalszy plan. Co zrobi Pan po otrzymaniu raportu, jeżeli jego pierwsza strona będzie zawierała niejednoznaczne znalezisko?”. W razie trudności powtórz krótsze wyjaśnienie, skorzystaj z innego formatu lub odpowiedniego wsparcia komunikacyjnego. Następnie poproś o odtworzenie działania po raz kolejny. Przy pomocy tłumacza wciąż zwracaj się bezpośrednio do pacjenta.
+
+**Zadanie egzaminacyjne.** Przeformułuj pytanie „Czy wszystko jest jasne?” dla osoby, która uzyskała niejednoznaczny wynik testu. **Klucz:** poproś o wyjaśnienie dalszego działania własnymi słowami, uzgodnij sposób kontaktu z zespołem i sprawdź, czy pacjent rozumie, że leczenia nie należy zmieniać na podstawie samego raportu.
+
+## 1.9.35. Modele cyfrowe i nadzór człowieka
+
+System przewidujący ryzyko wymaga opisu zamierzonego zastosowania, danych wejściowych, populacji oceny, miar lokalnej jakości i sytuacji, w których powinien zwrócić brak wyniku. Algorytm wytrenowany na danych z poradni specjalistycznej może słabiej działać w populacji o innym ryzyku i innej kompletności pomiarów. Nawet przy dostatecznej jakości technicznej wdrożenie może powodować nadmiar alertów, kierować uwagę na źle mierzone czynniki lub wzmacniać nierówności dostępu. Przy ocenie alertów liczą się konsekwencje niewykrycia problemu i koszt fałszywego alarmu.
+
+```mermaid
+flowchart TD
+    A["Wynik systemu"] --> B["Sprawdzenie źródeł i zgodności z przypadkiem"]
+    B --> C{"Czy dane i zakres są wystarczające?"}
+    C -->|Nie| D["Ocena właściwą ścieżką kliniczną"]
+    C -->|Tak| E["Decyzja osoby uprawnionej"]
+    E --> F["Zapis uzasadnienia i monitorowanie"]
+```
+
+**Przypadek dydaktyczny.** Generator opisuje pacjentowi „wysokie ryzyko genetyczne”, chociaż wpisano jedynie niespecyficzne objawy. Kursant sprawdza, czy stwierdzenie ma podstawę w dokumentacji. Odróżnia możliwy błąd danych wejściowych od treści wygenerowanej bez dowodu, nie przekazuje kategorii ryzyka jako rozpoznania i zapisuje właściwą ścieżkę konsultacji. W ćwiczeniu nie wykorzystuje się danych umożliwiających identyfikację osoby.
+
+### Piśmiennictwo do 1.9.31–1.9.35
+
+1. ACMG. ACMG SF v3.3 list for reporting of secondary findings in clinical exome and genome sequencing. *Genet Med*. 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/40568962/).
+2. Parlament Europejski i Rada UE. Rozporządzenie (UE) 2016/679, w szczególności art. 4, 5, 6 i 9. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL).
+3. Stacey D i wsp. Decision aids for people facing health treatment or screening decisions. *Cochrane Database Syst Rev*. 2024;1:CD001431. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38284415/).
+4. Agency for Healthcare Research and Quality. [Use the Teach-Back Method](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html).
+5. World Health Organization. *Ethics and governance of artificial intelligence for health*. 2021. [Publikacja](https://www.who.int/publications/i/item/9789240029200).
