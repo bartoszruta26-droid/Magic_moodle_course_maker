@@ -73,6 +73,11 @@ Księgi historyczne przedstawiają dzieje Izraela w perspektywie teologicznej. N
 
 ### 5. Literatura mądrościowa
 
+#### Literatura mądrościowa
+
+Księga Przysłów przedstawia obserwacje dotyczące życia, lecz nie wszystkie mają charakter bezwarunkowej obietnicy. Hiob podważa mechaniczne utożsamianie cierpienia z osobistą winą, Kohelet bada ograniczenia ludzkiej kontroli. Warsztat: zestaw Prz 3,1–12, Hi 1–2 i Koh 9,11. Określ gatunek, funkcję i granice zastosowania wypowiedzi. Odróżnij słowa bohaterów Hioba od oceny narratora. W przygotowaniu do namaszczenia chorych nie wolno wykorzystywać tych tekstów do obwiniania chorego ani obiecywania wyniku leczenia. Opracuj odpowiedź na pytanie o cierpienie, oddzielając argument biblijny, wniosek teologiczny i kompetencje kliniczne.
+
+
 **Rozwinięcie źródłowe i praktyczne:** Literatura mądrościowa podejmuje pytania o sprawiedliwość, cierpienie, przemijanie i dobre życie. Księga Hioba kwestionuje uproszczone przekonanie, że każde cierpienie jest bezpośrednią karą za osobistą winę. Księga Przysłów zawiera maksymy wymagające rozeznania sytuacji, a Kohelet rozważa granice ludzkiej kontroli. Nie należy traktować pojedynczej maksymy jako bezwyjątkowej obietnicy empirycznej.
 
 
