@@ -87,6 +87,17 @@ Psalmy, Przysłów, Hiob i Kohelet posługują się różnymi formami poezji i r
 
 ### 6. Prorocy
 
+#### Proroctwo jako wypowiedź historyczna i teologiczna
+
+Prorocy biblijni nie są wyłącznie autorami przepowiedni. Ich wypowiedzi dotyczą przymierza, sprawiedliwości społecznej, kultu i odpowiedzialności wspólnoty. Am 5,21–24 krytykuje kult oderwany od sprawiedliwości, a Iz 1,10–17 łączy wezwanie do przemiany z troską o pokrzywdzonych. Analiza powinna uwzględniać historyczne okoliczności wypowiedzi i jej strukturę retoryczną.
+
+**Warsztat:** zestaw Am 5,21–24 z Mi 6,6–8. Wskaż adresata, przedmiot krytyki i pozytywny postulat. Następnie porównaj wnioski z Jk 2,14–26. Nie wyprowadzaj z krytyki nadużyć kultowych twierdzenia, że każdy obrzęd religijny jest zbędny.
+
+**Zastosowanie:** podczas katechezy o Eucharystii uczestnik opracowuje przykład działania wspólnotowego, które odpowiada na potrzebę społeczną bez instrumentalizowania osób potrzebujących. Wyjaśnia związek między celebracją a odpowiedzialnością moralną, odróżniając własny projekt od bezpośredniego nakazu zawartego w tekście prorockim.
+
+**Kontrola źródłowa:** przy cytowaniu proroctwa podaj pełną jednostkę literacką, nie tylko zdanie wybrane na potrzeby argumentu. Wskaż, czy proponowana interpretacja ma charakter historyczny, kanoniczny czy duszpasterski.
+
+
 **Rozwinięcie źródłowe i praktyczne:** Prorocy przemawiają w określonych warunkach historycznych, często odnosząc się do niesprawiedliwości społecznej i niewierności przymierzu. Am 5,21–24 łączy krytykę kultu z wymaganiem sprawiedliwości. Iz 40,1–11 wyraża pocieszenie i nadzieję. Chrześcijańskie odczytanie prorockie należy odróżnić od pierwotnego kontekstu wypowiedzi, zachowując oba poziomy analizy.
 
 
