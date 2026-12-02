@@ -89,6 +89,11 @@ Katechumenat dorosłych pokazuje stopniową formację, która łączy słuchanie
 
 ### 5. Katecheza dorosłych i uczenie się przez całe życie
 
+#### Materiał do analizy
+
+[Directory for Catechesis Series: From Programs to People: Reimagining Adult Faith Formation](https://www.youtube.com/watch?v=RoHe0zsBeqQ) — Catholic Apostolate Center, Nicole Perone, 31.03.2021, angielski. Zakres: formacja dorosłych w różnych etapach życia, rozdział VIII, sekcja 4 Dyrektorium. Zadanie: zaprojektuj trzy ścieżki formacji odpowiadające różnym sytuacjom życiowym dorosłych; oceń dostępność i dobrowolność udziału. Metadane i opis sprawdzono 2.12.2026; pełny odsłuch oczekuje.
+
+
 **Pogłębienie analityczne:** Dorosły uczestnik wnosi doświadczenia rodzinne i zawodowe. Zadanie może polegać na analizie konfliktu obowiązków, bez wymogu ujawniania prywatnych spraw.
 
 #### Przypadek 4. Dorosły powraca po dwudziestu latach
