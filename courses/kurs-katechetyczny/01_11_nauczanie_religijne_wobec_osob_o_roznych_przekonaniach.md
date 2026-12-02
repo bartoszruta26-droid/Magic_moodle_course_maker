@@ -316,6 +316,17 @@ Projekt obejmuje cel poznawczy, dobór reprezentatywnych dokumentów, reguły di
 
 ### 26. Analiza wspólnego wyznania chrzcielnego
 
+#### Studium porównawcze: chrzest w dialogu ekumenicznym
+
+Dokument *Unitatis redintegratio*, nr 22, wskazuje na więź sakramentalną ustanowioną przez chrzest, jednocześnie odróżniając ją od pełnej komunii kościelnej. W pracy dydaktycznej należy rozdzielić trzy pytania: czy wspólnoty wyznają wiarę trynitarną, jak celebrują chrzest oraz jakie konsekwencje eklezjologiczne przypisują temu sakramentowi. Zbieżność odpowiedzi na pierwsze pytanie nie rozstrzyga automatycznie pozostałych.
+
+**Przypadek:** dorosły uczestnik przedstawia świadectwo chrztu z innej wspólnoty chrześcijańskiej. Katecheta nie rozstrzyga samodzielnie ważności sakramentu, lecz pomaga ustalić właściwą drogę konsultacji. Kodeks prawa kanonicznego, kan. 845 i 869, rozróżnia zakaz powtarzania ważnie udzielonego chrztu od postępowania w przypadku uzasadnionej wątpliwości. Wątpliwość wymaga zbadania, a nie założenia nieważności na podstawie samej nazwy wspólnoty.
+
+**Ćwiczenie:** przygotuj notatkę konsultacyjną zawierającą wyłącznie informacje konieczne do oceny sprawy. Oddziel informacje potwierdzone dokumentem od relacji uczestnika i kwestii wymagających wyjaśnienia. Nie publikuj danych osobowych w grupie kursowej.
+
+**Kryterium oceny:** poprawne rozróżnienie więzi chrzcielnej, pełnej komunii i indywidualnego postępowania kanonicznego. Nie ocenia się przynależności wyznaniowej uczestnika.
+
+
 **Warsztat specjalistyczny:** Wspólne wyznanie trynitarne nie przesądza o wszystkich warunkach uznania konkretnego chrztu. Należy odróżnić analizę dokumentu od oceny indywidualnej celebracji. Wątpliwości dotyczące materii, formy i intencji wymagają właściwego postępowania kanonicznego. Uczestnik wskazuje informacje niezbędne do konsultacji, nie wydaje orzeczenia.
 
 
