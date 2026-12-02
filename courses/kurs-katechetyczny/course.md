@@ -58,11 +58,11 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
 - Plik: `01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md`
-- Status: opracowanie robocze (28944 znaków, 31 zagadnień, 8 tabel, 3 Mermaid, 3 SVG, 1 multimediów); pełna recenzja i test Moodle otwarte. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md)
+- Status: w opracowaniu; 43 787 znaków, 31 zagadnień, 10 tabel, 3 Mermaid, 3 SVG, co najmniej 6 przypadków opisanych wprost i 3 bloków „Materiał do analizy”; recenzja źródeł i test Moodle nieukończone.
 
 #### 1.12. Ochrona godności i wolności uczestnika katechezy
 - Plik: `01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md`
-- Status: opracowanie robocze (25641 znaków, 31 zagadnień, 8 tabel, 3 Mermaid, 3 SVG, 1 multimediów); pełna recenzja i test Moodle otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
+- Status: w opracowaniu; 40 882 znaków, 31 zagadnień, 10 tabel, 3 Mermaid, 3 SVG, co najmniej 6 przypadków opisanych wprost i 3 bloków „Materiał do analizy”; recenzja źródeł i test Moodle nieukończone.
 
 ### Rozdział 2. Źródła wiary i hierarchia autorytetów
 - Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`
