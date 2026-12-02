@@ -2376,6 +2376,37 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `43_10_program_aktywnosci_apostolskiej_po_bierzmowaniu.md`
 - Status: do opracowania
 
+#### 43.11. Tożsamość ministranta księgi i akolity – rozróżnienie funkcji liturgicznych
+- Plik: `43_11_tozsamosc_ministranta_ksiegi_i_akolity_rozroznienie_funkcji_liturgicznych.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+- Ramy doktrynalne i kanoniczne: KPK kan. 230, 910; OWMR 98, 187–193; Spiritus Domini. Ministrant księgi i ustanowiony akolita nie są tożsamymi funkcjami; bierzmowanie samo nie ustanawia akolity.
+
+
+#### 43.12. Powołanie, formacja duchowa i kryteria dopuszczenia do posługi akolity
+- Plik: `43_12_powolanie_formacja_duchowa_i_kryteria_dopuszczenia_do_poslugi_akolity.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+
+
+#### 43.13. Mszał, lekcjonarz i księgi liturgiczne – przygotowanie i obsługa
+- Plik: `43_13_mszal_lekcjonarz_i_ksiegi_liturgiczne_przygotowanie_i_obsluga.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+
+
+#### 43.14. Służba przy ołtarzu, przygotowanie darów i naczyń liturgicznych
+- Plik: `43_14_sluzba_przy_oltarzu_przygotowanie_darow_i_naczyn_liturgicznych.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+
+
+#### 43.15. Posługa eucharystyczna ustanowionego akolity i granice kompetencji
+- Plik: `43_15_posluga_eucharystyczna_ustanowionego_akolity_i_granice_kompetencji.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+
+
+#### 43.16. Warsztaty liturgiczne, praktyka nadzorowana i ocena gotowości akolity
+- Plik: `43_16_warsztaty_liturgiczne_praktyka_nadzorowana_i_ocena_gotowosci_akolity.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+
+
 ## Tom 4
 
 ## Moduł 11. Eucharystia
@@ -5864,7 +5895,7 @@ Obowiązuje procedura czterech przebiegów opisana poniżej.
 
 ## Standard jakości i cztery przebiegi sekwencyjne
 
-Standard docelowy dla samodzielnego opracowania dydaktycznego (lekcji NN_PP); jednostki wewnętrzne nie zmieniają numeracji 116 rozdziałów i 1359 pozycji programu. Interpretacja zakresu do potwierdzenia przez autora programu.
+Standard docelowy dla samodzielnego opracowania dydaktycznego (lekcji NN_PP); jednostki wewnętrzne nie zmieniają numeracji 116 rozdziałów i 1365 pozycji programu. Interpretacja zakresu do potwierdzenia przez autora programu.
 
 | Parametr | Standard |
 |---|---|
