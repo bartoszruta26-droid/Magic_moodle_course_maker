@@ -240,6 +240,11 @@ Rodzice ponoszą odpowiedzialność wychowawczą, a dziecko rozwija zdolność d
 
 ### 17. Wolność w przestrzeni szkolnej i pozaszkolnej
 
+#### Materiał do analizy
+
+[Bishop Robert Barron — The Crossroads of Religion & Politics — Part I](https://www.youtube.com/watch?v=Y72fivor0dQ) (8.07.2024, angielski). Zakres: demokratyczne instytucje i ich ograniczenia; zadanie: zestaw argumenty dotyczące demokracji z zasadą wolności religijnej w Dignitatis humanae 2. Metadane i opis sprawdzone 2.12.2026; pełny odsłuch pozostaje do wykonania. Materiał przedstawia perspektywę autora, nie dokument Magisterium.
+
+
 **Analiza praktyczna:** Szkolne nauczanie religii i dobrowolna formacja parafialna mają odmienne ramy organizacyjne. Prowadzący powinien znać podstawę uczestnictwa, zasady oceniania i właściwy tryb rezygnacji. Nie przenosi automatycznie wymagań przygotowania sakramentalnego na ocenę szkolną. W przypadku wątpliwości prawnych należy sprawdzić aktualne przepisy.
 
 
