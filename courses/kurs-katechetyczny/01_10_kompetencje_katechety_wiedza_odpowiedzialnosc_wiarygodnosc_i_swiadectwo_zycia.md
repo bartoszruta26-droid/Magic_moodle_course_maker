@@ -452,6 +452,11 @@ Katecheta nie powinien pracować w izolacji od informacji zwrotnej. Hospitacja k
 
 ### 28. Samokształcenie przez całe życie
 
+#### Zasób dydaktyczny — USCCB – The Importance of the Initial and Ongoing Formation of Catechists, bp Michael J. Sis
+
+[USCCB – The Importance of the Initial and Ongoing Formation of Catechists, bp Michael J. Sis](https://www.usccb.org/committees/evangelization-catechesis/video-series-new-directory). Wybierz wskazane nagranie; opracuj plan doskonalenia zawodowego. Język angielski. Stronę i opis sprawdzono 2.12.2026. W przypadku nagrania: odnośnik prowadzi do strony wydawcy z osadzonym materiałem, nie do samodzielnego pliku wideo; pełny odsłuch nieukończony.
+
+
 #### Materiał do analizy
 
 [Directory for Catechesis Webinar Series: Formation of Catechists and Catechetical Leaders](https://www.youtube.com/watch?v=IPbDJ8pt8Yo) — Catholic Apostolate Center, 26.04.2021, język angielski. Katie Diltz przedstawia propozycję programu formacji katechetów. Zadanie: opracuj roczny plan formacji obejmujący kompetencje osobowe, merytoryczne i praktyczne, z mierzalnymi efektami i terminami superwizji. Porównaj propozycję z Dyrektorium o katechizacji, nr 130. Metadane i opis sprawdzone 2.12.2026; pełna recenzja nagrania oczekuje.
