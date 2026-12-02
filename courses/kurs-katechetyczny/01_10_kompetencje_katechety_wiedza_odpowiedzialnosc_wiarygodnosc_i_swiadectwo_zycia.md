@@ -653,6 +653,16 @@ Kompetencje katechety można uporządkować w pięciu wzajemnie zależnych obsza
 
 Usunięto katalogi, strony główne i niepotwierdzone nagrania z zestawu dydaktycznego. Konkretne materiały umieszczono przy zagadnieniach. Kwerenda pozostaje niepełna.
 
+#### Rejestr odsyłaczy odziedziczonych z main — do weryfikacji
+
+Porównanie wersji z 2.12.2026: wszystkie akapity merytoryczne wersji main zachowano w wersji roboczej po normalizacji białych znaków. Różnice dotyczą przeniesionych nagłówków tabel, diagramów i studiów przypadków, katalogu zasobów oraz tabeli audytu. Dwa wcześniejsze adresy filmów pozostają w rejestrze, nie w zestawie zatwierdzonych materiałów:
+
+- `https://www.youtube.com/watch?v=dFjoqCXcjds` — opis historyczny: wykład o katechezie i ewangelizacji.
+- `https://www.youtube.com/watch?v=bIfPRBgJfY0` — opis historyczny: Understanding Catechesis — Part 1.
+
+Wyszukiwanie identyfikatorów nie zwróciło wyników. Nie potwierdzono wydawcy, języka ani dostępności; nie wliczać do minimum multimediów. Katalogi i strony główne pozostają dostępne w historycznej wersji main (blob 2cd031e4a5bec4972f9f44aa615d318cd55c9be6); nie stanowią pojedynczych nagrań.
+
+
 ### Audyt wstępny
 
 | Kryterium | Status | Otwarte działanie |
