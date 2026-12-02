@@ -594,3 +594,29 @@ Przy bezpośrednim zagrożeniu samobójczym zapewnij pilną pomoc; nie zastępuj
 | Uniwersalna | Wszyscy | Poprawa warunków pracy |
 | Selektywna | Grupy ryzyka | Wsparcie opiekunów |
 | Wskazująca | Wczesne objawy | Skierowanie do oceny specjalistycznej |
+
+## 1.12.20. Uzależnienia
+
+### Podstawy
+
+Zaburzenia związane z używaniem substancji mają uwarunkowania biologiczne, psychologiczne i społeczne. Profilaktyka obejmuje ograniczanie ekspozycji, wczesne rozpoznawanie ryzyka oraz dostęp do leczenia i redukcji szkód.
+
+### Interpretacja
+
+Stygmatyzujący język utrudnia zgłaszanie problemów. Rozmowa motywująca respektuje autonomię i pozwala rozpoznać gotowość do zmiany.
+
+### Studium przypadku
+
+Osoba zgłasza regularne picie alkoholu i drżenie po zaprzestaniu. Objawy odstawienne mogą wymagać pilnej oceny lekarskiej, a nie samodzielnego detoksu.
+
+### Warsztat
+
+Przećwicz neutralne pytania o używanie substancji i przygotuj informację o dostępnych formach profesjonalnej pomocy.
+
+### Pytanie kontrolne
+
+Czy nawrót oznacza brak możliwości dalszego leczenia? Nie, może wskazywać na potrzebę modyfikacji planu terapeutycznego.
+
+### Bezpieczeństwo
+
+Nie prowadź domowej detoksykacji alkoholowej ani odstawiania leków uspokajających bez nadzoru medycznego.
