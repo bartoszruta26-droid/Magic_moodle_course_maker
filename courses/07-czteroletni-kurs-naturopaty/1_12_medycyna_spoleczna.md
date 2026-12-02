@@ -149,3 +149,89 @@ flowchart TD
 
 - [WHO – Social determinants of health](https://www.who.int/news-room/fact-sheets/detail/social-determinants-of-health)
 - [WHO – Primary health care](https://www.who.int/news-room/fact-sheets/detail/primary-health-care)
+
+## 1.12.4. Epidemiologia społeczna
+
+### Podstawy
+
+Analizuje rozkład zdrowia i chorób według pozycji społecznej oraz mechanizmy powstawania tych różnic. Badania przekrojowe opisują współwystępowanie, kohortowe pozwalają oceniać następstwo czasowe, a eksperymenty naturalne mogą wspierać ocenę skutków polityk.
+
+### Interpretacja
+
+W analizie związku dochodu ze zdrowiem wiek może być czynnikiem zakłócającym, a warunki mieszkaniowe mediatorem. Automatyczna korekta o wszystkie zmienne może usunąć część badanego efektu.
+
+### Studium przypadku
+
+W dwóch grupach zawodowych odnotowano różną częstość bólu kręgosłupa. Uwzględnij obciążenie fizyczne, wiek, selekcję pracowników i dostęp do diagnostyki.
+
+### Warsztat
+
+Narysuj graf przyczynowy, zdefiniuj ekspozycję i wynik oraz uzasadnij dobór zmiennych kontrolnych.
+
+### Pytanie kontrolne
+
+Czy korelacja dowodzi przyczynowości? Nie; wymaga oceny alternatywnych wyjaśnień, następstwa czasowego i jakości danych.
+
+### Bezpieczeństwo
+
+Nie wyprowadzaj indywidualnych rozpoznań z zależności populacyjnych.
+
+## 1.12.5. Pomiar zdrowia populacji
+
+### Podstawy
+
+Zapadalność skumulowana to odsetek nowych przypadków w populacji początkowo zagrożonej w określonym czasie. Gęstość zapadalności wykorzystuje osoboczas. Chorobowość opisuje istniejące przypadki w punkcie lub okresie.
+
+### Interpretacja
+
+Wysoka chorobowość może wynikać z wysokiej zapadalności albo długiego czasu trwania choroby. Wydłużenie przeżycia może zwiększyć chorobowość mimo poprawy opieki.
+
+### Studium przypadku
+
+W kohorcie 1000 osób bez choroby rozpoznano 20 nowych przypadków w roku, przy pełnej obserwacji. Zapadalność skumulowana wynosi 2%.
+
+### Warsztat
+
+Oblicz chorobowość dla 80 istniejących przypadków w populacji 2000 osób: 4%. Zapisz mianownik i datę pomiaru.
+
+### Pytanie kontrolne
+
+Czy 20 przypadków na 1000 osobolat jest tym samym co ryzyko 2%? Nie, pierwszy wskaźnik jest natężeniem zdarzeń.
+
+### Bezpieczeństwo
+
+Nie porównuj wskaźników o różnych definicjach przypadku i okresach obserwacji.
+
+## 1.12.6. Standaryzacja współczynników
+
+### Podstawy
+
+Standaryzacja bezpośrednia polega na ważeniu współczynników swoistych dla warstw według jednej populacji standardowej. Umożliwia porównanie populacji o odmiennej strukturze wieku.
+
+### Interpretacja
+
+W populacji standardowej młodsi stanowią 80%, starsi 20%. Współczynniki umieralności wynoszą 2 i 20 na 1000. Wynik standaryzowany to 0,8 × 2 + 0,2 × 20 = 5,6 na 1000.
+
+### Studium przypadku
+
+Gmina o starszej populacji może mieć wyższą umieralność surową pomimo niższych współczynników w każdej grupie wieku.
+
+### Warsztat
+
+Oblicz współczynnik dla drugiej gminy: 3 i 15 na 1000, przy tych samych wagach. Wynik: 5,4 na 1000.
+
+### Pytanie kontrolne
+
+Dlaczego należy stosować wspólną populację standardową? Aby różnice wag nie zniekształcały porównania.
+
+### Bezpieczeństwo
+
+Przy małej liczbie zdarzeń przedstaw niepewność oszacowania; nie twórz rankingu na podstawie niestabilnych wyników.
+
+```mermaid
+flowchart TD
+ A[Pozycja społeczna] --> B[Warunki pracy]
+ B --> C[Wynik zdrowotny]
+ D[Wiek] --> A
+ D --> C
+```
