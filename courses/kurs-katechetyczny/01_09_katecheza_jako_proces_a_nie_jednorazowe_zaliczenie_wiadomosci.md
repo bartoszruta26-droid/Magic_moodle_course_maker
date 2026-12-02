@@ -62,6 +62,11 @@ Pojęcia takie jak łaska, przymierze, sumienie, wspólnota i sakrament wymagaj�
 
 ### 3. Katecheza w całym procesie ewangelizacji
 
+#### Zasób dydaktyczny — CCCB – Session 2: Catechesis in the Church’s Mission of Evangelization
+
+[CCCB – Session 2: Catechesis in the Church’s Mission of Evangelization](https://www.cccb.ca/evangelization-catechesis-catholic-education/video-resources/directory-for-catechesis-recorded-webinar-series-resource-kit/). Otwórz nagranie sesji 2; rozróżnij ewangelizację i katechezę. Język angielski. Stronę i opis sprawdzono 2.12.2026. W przypadku nagrania: odnośnik prowadzi do strony wydawcy z osadzonym materiałem, nie do samodzielnego pliku wideo; pełny odsłuch nieukończony.
+
+
 **Pogłębienie analityczne:** Pierwsze głoszenie i systematyczna katecheza mają odmienne funkcje, choć mogą się przenikać. Prowadzący diagnozuje potrzeby bez zakładania jednolitego doświadczenia religijnego.
 
 Katecheza jest jednym z powiązanych momentów ewangelizacji. Może następować po pierwszym głoszeniu, współtowarzyszyć modlitwie, przygotowywać do sakramentów i prowadzić do mistagogii. *Catechesi tradendae* rozróżnia etapy wprowadzania i dojrzewania, a dyrektoria katechetyczne omawiają katechezę permanentną. Z tego powodu program nie powinien zamykać się na pojedynczym obrzędzie ani traktować go jako końca wszelkiej edukacji religijnej.
@@ -343,6 +348,11 @@ Nie należy mierzyć jakości katechezy jedynie liczbą zapisanych osób, obecno
 **Zadanie ćwiczeniowe.** Zaprojektuj raport łączący satysfakcję uczestników, wyniki zadań, wnioski audytu bezpieczeństwa i plan korekty materiałów.
 
 ### 24. Cykliczny model doskonalenia zajęć
+
+#### Zasób dydaktyczny — CCCB – Session 3: The Process of Catechesis
+
+[CCCB – Session 3: The Process of Catechesis](https://www.cccb.ca/evangelization-catechesis-catholic-education/video-resources/directory-for-catechesis-recorded-webinar-series-resource-kit/). Otwórz nagranie sesji 3; zaprojektuj cykl formacyjny. Język angielski. Stronę i opis sprawdzono 2.12.2026. W przypadku nagrania: odnośnik prowadzi do strony wydawcy z osadzonym materiałem, nie do samodzielnego pliku wideo; pełny odsłuch nieukończony.
+
 
 **Warsztat interpretacji i zastosowania:** Cykl doskonalenia rozpoczyna się od rozpoznania problemu, następnie projektuje zmianę, wdraża ją i sprawdza wynik. Jeżeli uczestnicy mylą ważność sakramentu z jego godziwością, prowadzący zmienia przykłady i sprawdza rozumienie na nowym kazusie. Sama poprawa wyników identycznego testu może wynikać z zapamiętania odpowiedzi. Potrzebne jest zadanie transferowe.
 
