@@ -377,6 +377,17 @@ Kolejność ksiąg nie jest prostym kalendarzem ich powstawania. Listy Pawłowe 
 
 ### 28. Cytaty Starego Testamentu w Nowym
 
+#### Warsztat intertekstualny: proroctwo, typologia i kontekst
+
+Analiza cytatów starotestamentowych w Nowym Testamencie wymaga rozpoznania zarówno pierwotnego kontekstu literackiego, jak i funkcji cytatu w nowej narracji. W Oz 11,1 wspomnienie wyprowadzenia syna z Egiptu odnosi się do historii Izraela. Mt 2,15 przywołuje ten tekst w opowiadaniu o powrocie Jezusa z Egiptu. Interpretacja typologiczna nie wymaga zaprzeczenia pierwotnemu znaczeniu tekstu prorockiego; ukazuje relację między historią Izraela a chrystologicznym odczytaniem wydarzeń.
+
+Drugi przykład stanowi Ps 22,2 i Mk 15,34. W analizie należy uwzględnić zarówno doświadczenie opuszczenia wyrażone w początkowych słowach psalmu, jak i dalszy przebieg modlitwy. Nie można jednak automatycznie zakładać, że przywołanie pierwszego wersetu rozstrzyga każdą kwestię interpretacyjną dotyczącą całej sceny męki.
+
+**Ćwiczenie:** przeczytaj Oz 11,1–11, Mt 2,13–23, Ps 22 i Mk 15,33–39. Dla każdej pary wskaż mówiącego, adresata, gatunek, pierwotną sytuację narracyjną oraz funkcję przywołania w Ewangelii. Zapisz osobno obserwacje tekstowe i wnioski teologiczne.
+
+**Kryterium oceny:** poprawne zachowanie obu kontekstów i unikanie traktowania Starego Testamentu wyłącznie jako zbioru oderwanych zapowiedzi. Punktem odniesienia do dalszej lektury jest dokument Papieskiej Komisji Biblijnej *Interpretacja Biblii w Kościele* (1993), zwłaszcza omówienie podejść kanonicznych i sensów Pisma.
+
+
 **Warsztat specjalistyczny:** Cytat starotestamentowy może pełnić funkcję argumentu, aluzji lub interpretacji wydarzenia. W Mt 2,15 przywołanie Oz 11,1 wymaga uwzględnienia pierwotnego odniesienia do Izraela i późniejszego zastosowania chrystologicznego. Oba konteksty należy zachować.
 
 
