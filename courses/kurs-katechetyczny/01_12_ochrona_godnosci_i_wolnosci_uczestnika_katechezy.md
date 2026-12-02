@@ -148,6 +148,21 @@ Dostępność obejmuje czytelny tekst, napisy, alternatywy dla obrazów, możliw
 
 ### 8. Ocena bez upokorzenia
 
+#### Ocena kryterialna i informacja zwrotna
+
+Ocena kompetencji powinna odnosić się do obserwowalnych efektów kształcenia. W katechezie można sprawdzić znajomość tekstów, umiejętność interpretacji i argumentacji, lecz wynik testu nie jest pomiarem łaski, świętości ani stanu sumienia. Informacja zwrotna powinna wskazywać konkretny błąd i sposób jego poprawienia.
+
+**Przypadek:** uczestnik prawidłowo opisuje katolicką naukę o Eucharystii, ale deklaruje osobiste wątpliwości. Obniżenie oceny wyłącznie za tę deklarację miesza ocenę wiedzy z oceną przekonań. Prowadzący może zaproponować dobrowolną rozmowę, oddzielając ją od punktacji zadania.
+
+| Kryterium | Dowód osiągnięcia | Nieuprawniony wskaźnik |
+|---|---|---|
+| Znajomość nauczania | Poprawny opis dokumentu | Deklarowana pobożność |
+| Argumentacja | Uzasadniony wniosek | Zgoda z osobą prowadzącą |
+| Interpretacja | Uwzględnienie kontekstu | Ujawnienie prywatnej modlitwy |
+
+**Ćwiczenie:** opracuj rubrykę oceny na czterech poziomach, umożliwiając poprawę pracy po informacji zwrotnej. Sprawdź, czy dwa identyczne merytorycznie rozwiązania otrzymają tę samą ocenę niezależnie od osobistych przekonań autorów.
+
+
 **Analiza zastosowania:** W ocenianiu należy odróżnić informację zwrotną od sankcji dyscyplinarnej. Błąd w odpowiedzi teologicznej wymaga wskazania źródła i możliwości poprawy. Naruszenie zasad zachowania rozpatruje się osobno, według regulaminu. Łączenie obu ocen może prowadzić do nieprzejrzystych decyzji i utrudniać odwołanie.
 
 
