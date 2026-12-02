@@ -546,6 +546,13 @@ W programie można ćwiczyć rozpoznawanie uczciwego zachowania, argumentowanie 
 
 ### 34. Siedem sakramentów jako powracający rdzeń
 
+#### Materiał do analizy — Interleaving: A Video for Students
+
+[Interleaving: A Video for Students](https://www.youtube.com/watch?v=fIv_5-ODuow) — The Learning Scientists, dr Megan Sumeracki, YouTube, 24.12.2021. Metadane publikacji sprawdzone 03.12.2026; opis anglojęzyczny, język nagrania, napisy, licencja i odtwarzanie niepotwierdzone. Materiał specjalistyczny z psychologii uczenia się, nie źródło doktryny.
+
+**Ćwiczenie:** przygotuj sześć krótkich sytuacji dotyczących chrztu, bierzmowania i Eucharystii, przeplatając je zamiast grupować według sakramentu. Uczestnik uzasadnia rozpoznanie znaku i znaczenia każdego sakramentu; prowadzący omawia pomyłki, a po tygodniu sprawdza przeniesienie wiedzy na nowe przykłady. Nie oceniaj osobistej wiary na podstawie wyniku. Przed zajęciami prowadzący sprawdza pełną treść filmu; odsyłacz nie oznacza zgody na kopiowanie.
+
+
 #### Tabela. Siedem sakramentów jako cykl
 
 | Sakrament | Pytanie wstępne | Dalszy temat |
