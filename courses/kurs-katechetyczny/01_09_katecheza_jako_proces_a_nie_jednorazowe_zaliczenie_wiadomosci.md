@@ -37,6 +37,11 @@ Sprawdzian rozpoznaje zakres opanowania określonych treści w konkretnym dniu, 
 
 ### 2. Rozwój stopniowy i powroty do materiału
 
+#### Materiał audiowizualny — Elaboration Strategy for studying
+
+[Elaboration Strategy for studying](https://www.youtube.com/watch?v=IX0rxQ_1K0w) — Dusty Columbia, YouTube. Zadanie dydaktyczne: Wyjaśnij własnymi słowami, dlaczego znak sakramentalny nie jest jedynie ilustracją; powiąż odpowiedź z wcześniej poznanym pojęciem i sprawdź ją w KKK. Status 03.12.2026: adres, tytuł i wydawca potwierdzone w indeksie publikacji; metadane angielskie, język audio, napisy, odtwarzanie i licencja niepotwierdzone. Materiał pomocniczy, nie źródło Magisterium; prowadzący sprawdza nagranie przed zajęciami. Wyłącznie odsyłacz.
+
+
 #### Materiał do analizy — Study Strategies: Spaced Practice
 
 [Study Strategies: Spaced Practice](https://www.youtube.com/watch?v=3WJYp98eys8) — The Learning Scientists (atrybucja według szkolnego przewodnika). Rozłożenie powtórek w czasie. Zadanie: Zaplanuj trzy krótkie powroty do pojęcia znaku sakramentalnego po 1, 7 i 21 dniach; stosuj pytania wymagające samodzielnego przypomnienia, a nie ocenianie deklarowanej wiary. Status: Adres i wydawcę potwierdza https://parrenthorn.co.uk/Revision-Guidance/ (odczyt 02.12.2026); strona filmu niedostępna dla narzędzia, audio, napisy i odtwarzanie niepotwierdzone. Licencja niepotwierdzona; wyłącznie odsyłacz, nie kopia nagrania. Prowadzący sprawdza pełną treść i dostępność przed wykorzystaniem. Materiał pomocniczy, nie dokument Magisterium.
