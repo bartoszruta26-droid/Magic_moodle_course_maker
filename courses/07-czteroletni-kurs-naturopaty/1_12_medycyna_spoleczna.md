@@ -510,3 +510,29 @@ Czym różnią się czynniki ryzyka od czynników ochronnych? Pierwsze zwiększa
 ### Bezpieczeństwo
 
 Nie zastępuj pediatrycznej diagnostyki terapią naturalną. W przypadku duszności, sinicy lub zaburzeń świadomości potrzebna jest pilna pomoc.
+
+## 1.12.17. Zdrowie młodzieży
+
+### Podstawy
+
+Okres dojrzewania obejmuje zmiany biologiczne, rozwój autonomii i relacji rówieśniczych. Zdrowie zależy także od warunków szkolnych, snu, możliwości aktywności i poczucia bezpieczeństwa.
+
+### Interpretacja
+
+Należy rozróżniać normatywną zmienność rozwoju od objawów utrwalonych, powodujących cierpienie lub ograniczenie funkcjonowania. Badanie przesiewowe nie jest rozpoznaniem.
+
+### Studium przypadku
+
+Uczeń z przewlekłym zmęczeniem i absencją zgłasza konflikty w szkole. Rozważ sen, sytuację społeczną oraz potrzebę oceny medycznej i psychologicznej.
+
+### Warsztat
+
+Przygotuj program edukacyjny z udziałem młodzieży, uwzględniający anonimową ocenę potrzeb oraz jasną ścieżkę pomocy.
+
+### Pytanie kontrolne
+
+Dlaczego sama liczba godzin przed ekranem nie wyjaśnia stanu zdrowia? Znaczenie mają treść, kontekst, pora i czynności zastępowane przez korzystanie z urządzeń.
+
+### Bezpieczeństwo
+
+Szanuj prywatność młodej osoby w granicach prawa; zagrożenie życia lub podejrzenie krzywdzenia wymaga odpowiedniej eskalacji.
