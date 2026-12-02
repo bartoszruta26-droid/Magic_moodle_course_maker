@@ -320,6 +320,11 @@ Argument należy oceniać według przesłanek i wniosku. Popularność przekonan
 
 ### 20. Dialog z osobą po zmianie wyznania
 
+#### Zasób dydaktyczny — A Journey of Hope – nota trzech dykasterii, 16.09.2026
+
+[A Journey of Hope – nota trzech dykasterii, 16.09.2026](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260916_nota-cammino-speranza_en.html). Porównaj pkt 2 i 46 z zasadami wolności religijnej. Jest to tekst źródłowy, nie film. Język angielski. Stronę i opis sprawdzono 2.12.2026. W przypadku nagrania: odnośnik prowadzi do strony wydawcy z osadzonym materiałem, nie do samodzielnego pliku wideo; pełny odsłuch nieukończony.
+
+
 **Analiza pogłębiona:** Osoba zmieniająca wyznanie może doświadczać konfliktu lojalności. Rozmowa powinna oddzielać pytania o doktrynę od potrzeb mieszkaniowych, rodzinnych i ekonomicznych. Jeżeli pojawia się groźba utraty bezpieczeństwa, należy zaproponować właściwą pomoc, niezależnie od decyzji religijnej. Katecheta nie obiecuje rozstrzygnięcia statusu kanonicznego bez ustalenia faktów.
 
 
