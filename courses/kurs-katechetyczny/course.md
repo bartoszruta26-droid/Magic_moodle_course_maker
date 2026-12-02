@@ -46,11 +46,11 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.8. Znaczenie rozumu, sumienia, doświadczenia życiowego i wolności religijnej
 - Plik: `01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md`
-- Status: wersja robocza po rozszerzeniu multimediów; 51368 znaków, 5 bloków Materiał do analizy; pełna recenzja i Moodle otwarte. [Materiał](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md)
+- Status: wersja robocza, 52280 znaków, 6 bezpośrednich adresów multimediów; pełna recenzja i Moodle otwarte. [Materiał](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md)
 
 #### 1.9. Katecheza jako proces, a nie jednorazowe zaliczenie wiadomości
 - Plik: `01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md`
-- Status: wersja robocza, 53431 znaków, 36 zagadnień, 5 unikatowych bezpośrednich adresów YouTube; pełna recenzja i Moodle otwarte. [Materiał](01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md)
+- Status: wersja robocza, 55617 znaków, 8 bezpośrednich adresów multimediów; pełna recenzja i Moodle otwarte. [Materiał](01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md)
 
 #### 1.10. Kompetencje katechety: wiedza, odpowiedzialność, wiarygodność i świadectwo życia
 - Plik: `01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md`
