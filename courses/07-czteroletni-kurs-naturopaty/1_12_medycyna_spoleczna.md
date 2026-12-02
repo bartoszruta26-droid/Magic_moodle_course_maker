@@ -372,3 +372,29 @@ Czy nadwaga wyklucza brak bezpieczeństwa żywnościowego? Nie.
 ### Bezpieczeństwo
 
 Nie zalecaj restrykcyjnych diet osobom zagrożonym niedożywieniem bez odpowiedniej oceny.
+
+## 1.12.12. Kapitał społeczny
+
+### Podstawy
+
+Kapitał społeczny obejmuje zasoby dostępne dzięki relacjom, zaufaniu i normom współpracy. Więzi wewnątrz grupy i między grupami mogą pełnić różne funkcje.
+
+### Interpretacja
+
+Silna sieć wsparcia może ułatwiać dostęp do informacji i pomocy, ale może również utrwalać wykluczenie osób spoza grupy.
+
+### Studium przypadku
+
+Osoba po wypisie potrzebuje pomocy w zakupach. Za jej zgodą ustal, jakie wsparcie oferują bliscy i lokalne organizacje.
+
+### Warsztat
+
+Narysuj mapę zasobów formalnych i nieformalnych; wskaż brakujące połączenia.
+
+### Pytanie kontrolne
+
+Czy liczba znajomych mierzy jakość wsparcia? Nie, istotna jest dostępność i adekwatność pomocy.
+
+### Bezpieczeństwo
+
+Nie udostępniaj danych zdrowotnych sieci wsparcia bez odpowiedniej podstawy.
