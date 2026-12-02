@@ -483,6 +483,27 @@ Przekład dąży do oddania znaczenia tekstu w innym języku; parafraza może ś
 
 ### 30. Pismo Święte i Tradycja apostolska
 
+#### Pismo i Tradycja: analiza sposobów przekazywania wiary
+
+Dei Verbum 7–10 przedstawia Pismo Święte i Tradycję w związku z przekazywaniem objawienia. Tradycji apostolskiej nie należy utożsamiać z każdą historyczną praktyką kościelną. Rozróżnienie ma konsekwencje dla katechezy: nie każda zmiana dyscypliny oznacza zmianę dogmatu, a nie każda dawna praktyka jest obowiązująca we wszystkich wspólnotach i epokach. Urząd Nauczycielski Kościoła w ujęciu DV 10 służy słowu Bożemu, nie stoi ponad nim.
+
+Przykład przekazywania tradycji znajduje się w 1 Kor 15,3–5, gdzie Paweł odwołuje się do tego, co sam otrzymał i przekazał. W 1 Kor 11,23–26 podobna struktura dotyczy Wieczerzy Pańskiej. Analiza tych tekstów pozwala odróżnić wydarzenie, świadectwo, formułę przekazu oraz późniejsze zastosowanie liturgiczne. Nie oznacza to, że każdy późniejszy zwyczaj można bez dodatkowych dowodów przypisać apostołom.
+
+**Warsztat historyczny:** porównaj opis chrztu w Dz 8,26–40 z rozdziałem 7 Didache. Wskaż elementy wspólne i różnice w rodzaju dokumentu. Dzieje Apostolskie są narracją teologiczną, natomiast Didache zawiera wskazania dotyczące praktyki wspólnotowej. Przybliżone datowanie i kontekst Didache są przedmiotem badań, dlatego należy odróżnić wnioski pewne od hipotez. Nie wolno traktować obu tekstów jako identycznych instrukcji administracyjnych.
+
+| Poziom | Przykład | Pytanie kontrolne |
+|---|---|---|
+| Świadectwo biblijne | Dz 8 | Co opisuje narracja? |
+| Wczesna praktyka | Didache 7 | Jakie wskazania przekazuje dokument? |
+| Nauczanie doktrynalne | KKK 1213–1284 | Jak Kościół wyjaśnia chrzest? |
+| Dyscyplina | KPK 849–878 | Jakie normy dotyczą celebracji? |
+| Projekt dydaktyczny | Scenariusz zajęć | Co jest propozycją autora? |
+
+**Studium przypadku:** autor kursu twierdzi, że określony przedmiot symboliczny używany w jego wspólnocie jest koniecznym elementem sakramentu, ponieważ pojawia się w autorskim kodeksie religijnym. Katecheta powinien oddzielić znaczenie symbolu w tej wspólnocie od wymagań dotyczących sakramentu w Kościele katolickim. Wniosek o konieczności elementu sakramentalnego wymaga oparcia na właściwych źródłach doktrynalnych i liturgicznych, a nie wyłącznie na prywatnej analogii.
+
+**Zadanie:** przygotuj mapę źródeł dla jednego sakramentu, wskazując tekst biblijny, świadectwo historyczne, dokument Magisterium, normę liturgiczną i autorską propozycję katechetyczną. Każdy element opatrz odrębnym opisem jego autorytetu. Ocenie podlega poprawność rozróżnienia źródeł oraz umiejętność wyjaśnienia, dlaczego nie wszystkie mają identyczną funkcję normatywną.
+
+
 **Warsztat specjalistyczny:** Dei Verbum 9–10 ujmuje Pismo i Tradycję w relacji do jednego depozytu wiary. Urząd Nauczycielski służy słowu Bożemu. W analizie należy odróżnić Tradycję apostolską od zmiennych zwyczajów lokalnych oraz od prywatnych interpretacji autora kursu.
 
 
