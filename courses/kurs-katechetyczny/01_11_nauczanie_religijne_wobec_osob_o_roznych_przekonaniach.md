@@ -132,6 +132,26 @@ Nostra aetate 2 odnosi się do hinduizmu i buddyzmu, uznając obecność poszuki
 
 ### 7. Ateizm i agnostycyzm
 
+#### Seminarium o niewierze i granicach argumentacji
+
+W rozmowie z osobą niewierzącą należy odróżnić ateizm jako stanowisko dotyczące istnienia Boga od agnostycyzmu jako stanowiska dotyczącego możliwości poznania lub uzasadnienia takiego twierdzenia. Nie są to jednolite systemy etyczne. Osoba niewierząca może uzasadniać normy moralne za pomocą teorii obowiązku, konsekwencji, cnót lub praw człowieka. Katecheta nie powinien przypisywać jej nihilizmu bez zbadania jej rzeczywistego stanowiska. Gaudium et spes 19–21 omawia różnorodne postacie ateizmu oraz odpowiedzialność wierzących za sposób przedstawiania wiary.
+
+W dyskusji o istnieniu Boga argument kosmologiczny, argument moralny i argument z doświadczenia religijnego mają odmienne przesłanki. Argument kosmologiczny dotyczy zależności istnienia rzeczywistości, a nie prostego wskazania pierwszego zdarzenia w chronologii kosmosu. Argument moralny wymaga rozważenia podstaw normatywności, nie tylko obserwacji, że ludzie mają przekonania moralne. Argument z doświadczenia religijnego wymaga rozróżnienia świadectwa osobistego od dowodu dostępnego wszystkim uczestnikom dyskusji. Żaden z tych argumentów nie powinien być prezentowany jako zastępstwo badań przyrodniczych.
+
+**Studium przypadku:** uczestnik mówi, że nie wierzy w Boga z powodu cierpienia niewinnych. Prowadzący nie powinien natychmiast przypisywać mu błędu logicznego ani sugerować, że cierpienie jest koniecznie karą. Najpierw należy ustalić, czy rozmówca przedstawia problem logicznej zgodności istnienia zła z przymiotami Boga, problem prawdopodobieństwa, czy osobiste doświadczenie wymagające wysłuchania. Każdy z tych problemów wymaga innego rodzaju odpowiedzi. W przypadku świeżej żałoby debata filozoficzna może być nieadekwatna do potrzeb rozmówcy.
+
+| Rodzaj pytania | Właściwa metoda | Granica metody |
+|---|---|---|
+| Czy twierdzenia są logicznie zgodne? | Analiza przesłanek | Nie rozstrzyga osobistego doświadczenia |
+| Jak wyjaśnić zjawisko przyrodnicze? | Badanie empiryczne | Nie zastępuje argumentacji metafizycznej |
+| Jak przeżyć stratę? | Wysłuchanie i odpowiednie wsparcie | Nie wymusza przyjęcia doktryny |
+| Co głosi Kościół? | Analiza dokumentów i ich kontekstu | Nie mierzy przekonań rozmówcy |
+
+**Ćwiczenie:** uczestnik przygotowuje trzy odpowiedzi na pytanie o zło: filozoficzną, teologiczną i pastoralną. W każdej wskazuje założenia, zakres i ograniczenia. Następnie partner odgrywa rolę rozmówcy, który może nie zgodzić się z odpowiedzią. Zadaniem katechety jest poprawne zrekonstruowanie zastrzeżenia, a nie wymuszenie końcowej zgody.
+
+**Ocena:** odpowiedź powinna rozróżniać twierdzenie o świecie od normy moralnej, unikać argumentu personalnego i zachowywać dobrowolność rozmowy. Jeżeli rozmówca nie chce kontynuować, należy to uszanować. W dalszej lekturze warto zestawić dokument soborowy z reprezentatywnymi tekstami filozoficznymi autorów wierzących i niewierzących, dobierając konkretne wydania przed publikacją kursu.
+
+
 **Analiza zastosowania:** Ateizm metodologiczny w badaniu naukowym nie jest tożsamy z metafizycznym twierdzeniem o nieistnieniu Boga. Badacz może ograniczyć metodę do obserwowalnych przyczyn, pozostawiając pytania metafizyczne poza zakresem eksperymentu. W dyskusji należy zatem ustalić, czy rozmówca przedstawia zasadę metody, argument ontologiczny, czy własną biografię. Zadanie: sklasyfikuj trzy wypowiedzi i uzasadnij, dlaczego wymagają odmiennych odpowiedzi.
 
 
