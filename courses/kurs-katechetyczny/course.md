@@ -70,7 +70,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.1. Pismo Święte — Stary i Nowy Testament
 - Plik: `02_01_pismo_swiete_stary_i_nowy_testament.md`
-- Status: opracowanie robocze (27478 znaków, 31 zagadnień, 8 tabel, 3 Mermaid, 3 SVG, 6 multimediów); pełna recenzja i test Moodle otwarte. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
+- Status: w opracowaniu; 43 060 znaków, 31 zagadnień, 10 tabel, 3 Mermaid, 3 SVG, 6 bloków „Materiał do analizy” oraz inne zasoby multimedialne; recenzja źródeł i test Moodle nieukończone. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
