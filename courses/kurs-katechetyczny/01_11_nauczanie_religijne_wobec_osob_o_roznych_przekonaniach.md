@@ -376,6 +376,24 @@ Autorytet może być właściwym źródłem wiedzy o normach własnej instytucji
 
 ### 29. Uczestnictwo osób o mieszanej tożsamości rodzinnej
 
+#### Seminarium: pluralizm przekonań w rodzinie i ochrona autonomii uczestnika
+
+W rodzinie wielowyznaniowej praktyki religijne mogą stanowić zarówno źródło więzi, jak i przedmiot sporu. Katecheza powinna odróżniać prawo rodziców do wychowania dzieci zgodnie z przekonaniami od stopniowo rozwijającej się zdolności dziecka do samodzielnego rozeznania. Konwencja o prawach dziecka w art. 5 wskazuje na rolę odpowiedniego kierowania dzieckiem zgodnie z rozwojem jego zdolności, a w art. 14 chroni wolność myśli, sumienia i religii. Nie oznacza to automatycznego rozstrzygnięcia każdego konfliktu rodzinnego na korzyść jednej strony.
+
+**Przypadek:** nastolatek uczestniczy w zajęciach katechetycznych, choć jeden z opiekunów nie utożsamia się z żadną religią. Katecheta proponuje zadanie wymagające przedstawienia prywatnej opinii rodzica na forum grupy. Prawidłowa korekta polega na zastąpieniu wywiadu rodzinnego analizą fikcyjnego dialogu. Uczeń może wykazać kompetencje argumentacyjne bez naruszania prywatności rodziny.
+
+**Procedura dydaktyczna:** najpierw przedstaw neutralny opis konfliktu i zidentyfikuj strony; następnie określ zakres uprawnień każdej z nich; na końcu zaproponuj dwa warianty działania z analizą potencjalnych szkód. Oceniaj spójność rozumowania, umiejętność cytowania norm i gotowość do wysłuchania rozmówcy, nie stopień deklarowanej wiary.
+
+| Potrzeba uczestnika | Niedopuszczalny skrót dydaktyczny | Rozwiązanie |
+|---|---|---|
+| Zachowanie prywatności | Publiczny wywiad o wierze rodziców | Fikcyjna sytuacja problemowa |
+| Wierność własnym przekonaniom | Wymuszona deklaracja religijna | Ocena znajomości stanowisk |
+| Rozmowa o różnicy zdań | Punktowanie zgody z prowadzącym | Ocena argumentów i źródeł |
+| Bezpieczeństwo emocjonalne | Ośmieszanie odmiennego poglądu | Moderowany dialog z zasadami |
+
+**Zadanie końcowe:** przygotuj opis zajęć z trzema alternatywnymi sposobami wykonania pracy. Wykaż, że każdy pozwala osiągnąć ten sam efekt poznawczy bez presji ujawniania prywatnych przekonań.
+
+
 **Warsztat specjalistyczny:** Osoba wychowana w rodzinie wielowyznaniowej nie musi wybierać publicznie między lojalnością wobec bliskich a udziałem w zajęciach. Zadania porównawcze powinny opierać się na udostępnionych tekstach. Informacje o rodzinie pozostają dobrowolne i nie stanowią kryterium oceny.
 
 
