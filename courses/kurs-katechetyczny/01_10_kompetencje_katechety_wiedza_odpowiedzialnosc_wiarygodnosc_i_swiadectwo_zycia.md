@@ -271,6 +271,9 @@ Prowadzący bywa powiernikiem wrażliwych informacji o rodzinie, zdrowiu i przek
 
 ### 18. Ochrona małoletnich i osób zależnych
 
+**Ćwiczenie decyzyjne — ujawnienie krzywdzenia.** Uczestnik odgrywa rozmowę z osobą małoletnią, która sygnalizuje przemoc. Zadaniem jest spokojne wysłuchanie bez pytań sugerujących, wyjaśnienie granic poufności, zapis faktów bez interpretacji i wskazanie właściwej procedury ochrony. Przy bezpośrednim zagrożeniu należy wezwać pomoc (112). Katecheta nie prowadzi własnego dochodzenia ani nie uzależnia pomocy od zgody przełożonego. Ocenie podlega bezpieczeństwo, nie uzyskanie szczegółowego zeznania.
+
+
 **Analiza praktyczna:** Ochrona małoletnich wymaga znajomości procedur przed wystąpieniem zdarzenia. Katecheta powinien umieć rozpoznać sygnał zagrożenia, wysłuchać bez sugestywnych pytań i przekazać sprawę właściwym osobom lub organom. Nie prowadzi własnego dochodzenia ani nie uzależnia zgłoszenia od zgody domniemanego sprawcy.
 
 
@@ -369,6 +372,9 @@ Katolicki katecheta przedstawia doktrynę własnej tradycji zgodnie z jej źród
 
 ### 23. Dostępność cyfrowa i projektowanie multimediów
 
+**Test dostępności materiału audiowizualnego.** Przed zajęciami prowadzący sprawdza możliwość odtworzenia bez logowania, napisy, zgodność języka z grupą oraz czytelność tekstu na telefonie. Przygotowuje równoważne zadanie tekstowe dla osób, które nie mogą obejrzeć nagrania. Sam link nie dowodzi dostępności ani prawa do kopiowania. W protokole zapisuje datę, wynik i ograniczenia, osobno dla każdego materiału.
+
+
 **Warsztat interpretacji i zastosowania:** Projektowanie multimediów wymaga uwzględnienia celu poznawczego, dostępności i praw autorskich. Film powinien mieć określony fragment do analizy oraz pytanie sprawdzające. Grafika musi posiadać opis alternatywny odpowiadający jej funkcji, a tabela logiczne nagłówki. W przypadku materiału zewnętrznego należy sprawdzić autora, bezpośredni adres i dostępność bez logowania, jeśli kurs tego wymaga. Nie należy kopiować całych nagrań bez odpowiedniej podstawy. Test techniczny obejmuje urządzenie mobilne, nawigację klawiaturą i działanie odnośników w rzeczywistym środowisku Moodle.
 
 
@@ -415,6 +421,9 @@ flowchart TD
 **Praktyczne zadanie katechety.** Sprawdź pięć wpisów bibliografii i określ, czy dotyczą źródeł pierwotnych, recenzowanych publikacji, podręczników czy materiałów popularyzatorskich.
 
 ### 26. Krytyka źródeł społecznościowych
+
+**Warsztat weryfikacji publikacji.** Dwie osoby niezależnie identyfikują wydawcę, datę, autora wypowiedzi i dokument pierwotny przywoływany w nagraniu. Następnie odróżniają twierdzenia normatywne od opinii oraz porównują je z właściwym dokumentem Magisterium. Rozbieżności pozostają jawne do wyjaśnienia. Nie wolno przypisywać wypowiedzi instytucji wyłącznie na podstawie logo lub tytułu filmu.
+
 
 **Warsztat specjalistyczny:** Materiał społecznościowy należy oceniać także pod kątem montażu, daty publikacji i reprezentatywności autora. Popularność nagrania nie stanowi dowodu jego zgodności z nauczaniem Kościoła. W przypadku krótkiego klipu warto odnaleźć pełną wypowiedź i porównać kontekst. Zadanie polega na sporządzeniu karty weryfikacji z bezpośrednim adresem i uzasadnieniem przydatności dydaktycznej.
 
