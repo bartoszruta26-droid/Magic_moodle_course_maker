@@ -43,6 +43,11 @@ Konwencja o prawach dziecka, art. 3, 12, 14 i 19, wskazuje na dobro dziecka, jeg
 
 ### 4. Ochrona przed przemocą
 
+#### Materiał do analizy — Together against school bullying (long version)
+
+[Together against school bullying (long version)](https://www.youtube.com/watch?v=rgMwh5Fnp3I) — UNESCO; YouTube; 2020-11-05. Sprawdzenie indeksu publicznego: 02.12.2026. Metadane anglojęzyczne; język audio, napisy, licencja i możliwość osadzenia niepotwierdzone. Przemoc rówieśnicza i jej konsekwencje. Zadanie: Rozpisz reakcję świadka, prowadzącego i koordynatora; zaproponuj bezpieczne zgłoszenie bez publicznego wskazywania dziecka. Materiał pomocniczy organizacji zajmujących się edukacją lub ochroną dzieci, nie dokument Magisterium ani wykładnia prawa polskiego; prowadzący przed zajęciami sprawdza pełne nagranie i zgodność z lokalnymi procedurami.
+
+
 #### Materiał do analizy
 
 [My day, my rights: Pedro in Guatemala](https://www.youtube.com/watch?v=TFI5K-Xukl8) — UNICEF, YouTube, język angielski. Na podstawie nagrania oraz art. 12 i 19 Konwencji o prawach dziecka przygotuj trzy rozwiązania umożliwiające dziecku bezpieczne zgłaszanie potrzeb. Tytuł, wydawca i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełna recenzja nagrania oczekuje.
@@ -81,6 +86,11 @@ Sygnał krzywdzenia wymaga spokojnego wysłuchania i uruchomienia właściwych p
 **Ćwiczenie:** Przećwicz neutralny zapis faktów bez sugerowania odpowiedzi dziecku.
 
 ### 5. Granice kontaktu
+
+#### Materiał do analizy — Child Safeguarding
+
+[Child Safeguarding](https://vimeo.com/441116740) — Save the Children Microlearning; Vimeo; data publikacji niepotwierdzona. Sprawdzenie indeksu publicznego: 02.12.2026. Metadane anglojęzyczne; język audio, napisy, licencja i możliwość osadzenia niepotwierdzone. Wprowadzenie do ochrony małoletnich według tytułu. Zadanie: Po recenzji nagrania przez prowadzącego opracuj zasady bezpiecznego kontaktu indywidualnego i sposób reagowania na przekroczenie granic. Materiał pomocniczy organizacji zajmujących się edukacją lub ochroną dzieci, nie dokument Magisterium ani wykładnia prawa polskiego; prowadzący przed zajęciami sprawdza pełne nagranie i zgodność z lokalnymi procedurami.
+
 
 #### Granice relacji pomocowej
 
@@ -244,6 +254,11 @@ Osobiste świadectwo jest odrębną formą wypowiedzi od zadania edukacyjnego. U
 
 ### 12. Audyt organizacyjny
 
+#### Materiał do analizy — Why, when, what and how to do risk assessments
+
+[Why, when, what and how to do risk assessments](https://vimeo.com/637201702) — Keeping Children Safe; Vijay Baskar; Vimeo; 2021 (rok według indeksu). Sprawdzenie indeksu publicznego: 02.12.2026. Metadane anglojęzyczne; język audio, napisy, licencja i możliwość osadzenia niepotwierdzone. Ocena ryzyka w organizacjach, także religijnych. Zadanie: Przygotuj rejestr trzech zagrożeń na zajęciach: prawdopodobieństwo, skutki, zabezpieczenie, odpowiedzialny i termin kontroli. Materiał pomocniczy organizacji zajmujących się edukacją lub ochroną dzieci, nie dokument Magisterium ani wykładnia prawa polskiego; prowadzący przed zajęciami sprawdza pełne nagranie i zgodność z lokalnymi procedurami.
+
+
 **Analiza zastosowania:** Audyt ochrony powinien obejmować próbę praktyczną: czy uczestnik potrafi znaleźć kanał skargi, czy konto ucznia widzi wyłącznie własne oceny, czy osoba odpowiedzialna zna procedurę pilnego zgłoszenia. Wynik audytu wymaga dokumentacji usterek, odpowiedzialności i terminu naprawy. Sama obecność regulaminu nie wystarcza.
 
 
@@ -252,6 +267,11 @@ Ochrona godności wymaga nie tylko deklaracji, lecz także procedur, szkoleń i 
 **Ćwiczenie:** Opracuj kwartalną kartę kontroli i przypisz odpowiedzialność za poprawki.
 
 ### 13. Ochrona godności jako kryterium organizacyjne
+
+#### Materiał do analizy — How to build a safeguarding culture using a systems-based approach
+
+[How to build a safeguarding culture using a systems-based approach](https://vimeo.com/643914495) — Keeping Children Safe; Andrew Azzopardi; Vimeo; 2021 (rok według indeksu). Sprawdzenie indeksu publicznego: 02.12.2026. Metadane anglojęzyczne; język audio, napisy, licencja i możliwość osadzenia niepotwierdzone. Organizacyjna kultura ochrony. Zadanie: Porównaj pojedyncze szkolenie z systemem nadzoru, zgłoszeń i niezależnej kontroli. Materiał pomocniczy organizacji zajmujących się edukacją lub ochroną dzieci, nie dokument Magisterium ani wykładnia prawa polskiego; prowadzący przed zajęciami sprawdza pełne nagranie i zgodność z lokalnymi procedurami.
+
 
 **Rozwinięcie specjalistyczne:** Ochronę godności należy przełożyć na konkretne wymagania organizacyjne. Formularz zapisu nie powinien zbierać informacji niezwiązanych z celem kursu. Regulamin powinien opisywać sposób oceniania i skarg, a materiały powinny być dostępne w formach odpowiadających potrzebom uczestników. Przed rozpoczęciem zajęć organizator wykonuje próbę ścieżki uczestnika: zapis, dostęp do lekcji, oddanie zadania, uzyskanie oceny i zgłoszenie problemu. Każda bariera wymaga wskazania osoby odpowiedzialnej za jej usunięcie.
 
@@ -323,6 +343,11 @@ Komunikacja z małoletnimi powinna odbywać się za pomocą zatwierdzonych kana�
 **Przypadek:** Prowadzący otrzymuje nocną wiadomość o zagrożeniu zdrowia. Nie prowadzi długiej prywatnej rozmowy terapeutycznej; ocenia pilność, kieruje do odpowiedniej pomocy i uruchamia procedurę ochronną.
 
 ### 19. Audyt skuteczności ochrony
+
+#### Materiał do analizy — Monitoring and evaluation of safeguarding programmes involving children
+
+[Monitoring and evaluation of safeguarding programmes involving children](https://vimeo.com/738929008) — Keeping Children Safe; Stefan Yordanov; Vimeo; 2022 (rok według indeksu). Sprawdzenie indeksu publicznego: 02.12.2026. Metadane anglojęzyczne; język audio, napisy, licencja i możliwość osadzenia niepotwierdzone. Monitorowanie programu ochrony. Zadanie: Zaproponuj wskaźnik procesu, wskaźnik rezultatu i sposób anonimowego pozyskania opinii uczestników. Materiał pomocniczy organizacji zajmujących się edukacją lub ochroną dzieci, nie dokument Magisterium ani wykładnia prawa polskiego; prowadzący przed zajęciami sprawdza pełne nagranie i zgodność z lokalnymi procedurami.
+
 
 **Analiza pogłębiona:** Audyt skuteczności wymaga dowodów wykonania procedur. Można przeprowadzić symulację zgłoszenia, sprawdzić dostępność formularza i zweryfikować uprawnienia kont testowych. Nie należy wykorzystywać rzeczywistych danych osób pokrzywdzonych do demonstracji szkoleniowej. Wyniki powinny zawierać opis usterki, jej znaczenie, odpowiedzialnego i termin ponownego testu.
 
@@ -512,6 +537,11 @@ Wdrożenie kursu do Moodle tworzy odrębne ryzyka względem pracy w sali. Rejest
 Konfigurację należy sprawdzić z perspektywy konta uczestnika, prowadzącego i administratora. Sama deklaracja prywatności nie dowodzi poprawności uprawnień.
 
 ### 31. Dostępność kanału skarg
+
+#### Materiał do analizy — The International Child Safeguarding Standards: a child friendly version to empower children and communities
+
+[The International Child Safeguarding Standards: a child friendly version to empower children and communities](https://vimeo.com/811698885) — Keeping Children Safe; Sarah Blakemore; Vimeo; 2023 (rok według indeksu). Sprawdzenie indeksu publicznego: 02.12.2026. Metadane anglojęzyczne; język audio, napisy, licencja i możliwość osadzenia niepotwierdzone. Przystępne standardy ochrony dzieci. Zadanie: Zaprojektuj kartę zgłoszenia z trzema prostymi komunikatami, alternatywą ustną i niezależnym kontaktem. Materiał pomocniczy organizacji zajmujących się edukacją lub ochroną dzieci, nie dokument Magisterium ani wykładnia prawa polskiego; prowadzący przed zajęciami sprawdza pełne nagranie i zgodność z lokalnymi procedurami.
+
 
 Kanał powinien być zrozumiały również dla dziecka i osoby z ograniczeniami komunikacyjnymi. Należy wskazać sposób kontaktu, przewidywane etapy i możliwość uzyskania wsparcia. Nie uzależnia się przyjęcia zgłoszenia od posługiwania się terminologią prawną.
 
