@@ -46,7 +46,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.8. Znaczenie rozumu, sumienia, doświadczenia życiowego i wolności religijnej
 - Plik: `01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md`
-- Status: opracowanie robocze (43926 znaków, 31 zagadnień, 12 tabel, 5 Mermaid, 3 SVG, 2 multimediów); pełna recenzja i test Moodle otwarte. [Materiał](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md)
+- Status: wersja robocza po rozszerzeniu multimediów; 51368 znaków, 5 bloków Materiał do analizy; pełna recenzja i Moodle otwarte. [Materiał](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md)
 
 #### 1.9. Katecheza jako proces, a nie jednorazowe zaliczenie wiadomości
 - Plik: `01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md`
@@ -62,7 +62,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.12. Ochrona godności i wolności uczestnika katechezy
 - Plik: `01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md`
-- Status: **minimum objętości pliku osiągnięte**; 50760 znaków, 31 zagadnień, 14 tabel, 3 Mermaid, 3 SVG; multimedia, źródła i Moodle wymagają walidacji. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
+- Status: wersja robocza po rozszerzeniu multimediów; 51349 znaków, 4 bloków Materiał do analizy; pełna recenzja i Moodle otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
 
 ### Rozdział 2. Źródła wiary i hierarchia autorytetów
 - Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`
