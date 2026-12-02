@@ -450,3 +450,37 @@ Dlaczego dziecko nie powinno być domyślnym tłumaczem rozmowy klinicznej? Ryzy
 ### Bezpieczeństwo
 
 Nie uzależniaj rozpoznania pilnego zagrożenia zdrowia od kompletności dokumentów.
+
+## 1.12.15. Niepełnosprawność i uczestnictwo
+
+### Podstawy
+
+Model ICF ujmuje funkcjonowanie jako interakcję stanu zdrowia, aktywności, uczestnictwa i czynników kontekstowych. Bariery środowiskowe mogą ograniczać uczestnictwo niezależnie od stopnia uszkodzenia funkcji.
+
+### Interpretacja
+
+Ocena dostępności powinna obejmować architekturę, komunikację, transport i dostępność cyfrową. Rozwiązania konsultuje się z osobą zainteresowaną.
+
+### Studium przypadku
+
+Osoba poruszająca się na wózku nie może wejść do punktu profilaktycznego. Zmiana organizacji wizyty może usunąć barierę.
+
+### Warsztat
+
+Przeprowadź audyt ścieżki od zapisania wizyty do otrzymania informacji po wizycie.
+
+### Pytanie kontrolne
+
+Czym różni się aktywność od uczestnictwa? Wykonaniem zadania i zaangażowaniem w sytuację życiową.
+
+### Bezpieczeństwo
+
+Nie utożsamiaj niepełnosprawności z brakiem zdolności do podejmowania decyzji.
+
+```mermaid
+flowchart LR
+ A[Cel uczestnictwa] --> B[Ocena barier]
+ B --> C[Uzgodnione dostosowanie]
+ C --> D[Ocena rezultatu]
+ D --> B
+```
