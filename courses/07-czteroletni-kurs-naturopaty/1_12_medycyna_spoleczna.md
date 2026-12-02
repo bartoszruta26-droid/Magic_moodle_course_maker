@@ -320,3 +320,29 @@ flowchart TD
  B --> C[Wsparcie materialne lub organizacyjne]
  C --> D[Ocena dostępności]
 ```
+
+## 1.12.10. Warunki mieszkaniowe
+
+### Podstawy
+
+Zdrowie zależy od temperatury, wilgotności, zagęszczenia, dostępności sanitarnej i bezpieczeństwa konstrukcji. Narażenie na zimno i wilgoć może współwystępować z ubóstwem energetycznym.
+
+### Interpretacja
+
+Rozróżnij przyczynę techniczną od objawów zdrowotnych; obserwacja pleśni nie pozwala rozpoznać choroby.
+
+### Studium przypadku
+
+Rodzina z dzieckiem zgłasza wilgoć i kaszel. Potrzebna jest konsultacja pediatryczna oraz ustalenie źródła wilgoci przez zarządcę.
+
+### Warsztat
+
+Opracuj listę kontrolną mieszkania: wentylacja, ogrzewanie, woda, ryzyko upadku, możliwość ewakuacji.
+
+### Pytanie kontrolne
+
+Dlaczego samo malowanie ścian nie rozwiązuje problemu wilgoci? Nie usuwa źródła zawilgocenia.
+
+### Bezpieczeństwo
+
+Przy podejrzeniu zatrucia CO opuść miejsce i wezwij pomoc; nie wracaj bez zgody służb.
