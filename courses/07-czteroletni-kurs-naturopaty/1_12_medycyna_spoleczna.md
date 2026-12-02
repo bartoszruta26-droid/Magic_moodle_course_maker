@@ -826,3 +826,29 @@ flowchart TD
  C -->|Ujemny| E[Informacja o dalszej profilaktyce]
  D --> F[Postępowanie według rozpoznania]
 ```
+
+## 1.12.28. Szczepienia populacyjne
+
+### Podstawy
+
+Szczepienia zmniejszają ryzyko określonych zakażeń lub ich ciężkich następstw. Skuteczność populacyjna zależy od rodzaju szczepionki, patogenu, pokrycia i czasu od uodpornienia. Ochrona pośrednia wynika z ograniczenia transmisji, gdy dane szczepienie rzeczywiście ją ogranicza.
+
+### Interpretacja
+
+Pokrycie szczepieniami to odsetek populacji docelowej, który otrzymał określoną dawkę lub ukończył schemat. Nie jest ono tożsame ze skutecznością kliniczną. W uproszczonym modelu jednorodnej populacji próg odporności zbiorowiskowej wynosi 1 − 1/R₀, ale model zakłada trwałą ochronę przed zakażeniem i nie uwzględnia zróżnicowanej sieci kontaktów.
+
+### Studium przypadku
+
+W dwóch rejonach pokrycie szczepieniami wynosi 90% i 65%. Przed interwencją sprawdź kompletność rejestru, dostępność terminów oraz przyczyny niewykonania szczepień.
+
+### Warsztat
+
+Zaprojektuj edukację respektującą świadomą zgodę, połączoną z ułatwieniem dostępu do kwalifikacji i szczepienia. Porównaj liczbę osób, do których dotarto, i liczbę zrealizowanych świadczeń.
+
+### Pytanie kontrolne
+
+Czy wystąpienie zakażenia u osoby zaszczepionej dowodzi nieskuteczności szczepionki? Nie; ocena wymaga porównania ryzyka w odpowiednich grupach.
+
+### Bezpieczeństwo
+
+Kwalifikacja i przeciwwskazania wymagają oceny przez uprawniony personel. Nie przedstawiaj preparatów naturalnych jako zamiennika szczepień.
