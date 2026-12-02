@@ -706,3 +706,29 @@ Czy profilaktyka pierwotna oznacza wyłącznie edukację? Nie, obejmuje równie�
 ### Bezpieczeństwo
 
 Nie przedstawiaj suplementów jako zamiennika sprawdzonych metod profilaktycznych.
+
+## 1.12.24. Profilaktyka wtórna
+
+### Podstawy
+
+Profilaktyka wtórna służy wykrywaniu choroby na wcześniejszym etapie, gdy odpowiednie postępowanie może poprawić rokowanie. Badanie przesiewowe dotyczy osób bez objawów należących do określonej populacji.
+
+### Interpretacja
+
+Ocena programu wymaga uwzględnienia nadrozpoznawalności, błędu czasu wyprzedzenia i błędu długości trwania. Wzrost przeżycia od chwili rozpoznania nie musi oznaczać zmniejszenia umieralności.
+
+### Studium przypadku
+
+Nowy program wykrywa więcej zmian, lecz nie wykazano spadku umieralności. Rozważ korzyści, szkody i czas obserwacji.
+
+### Warsztat
+
+Porównaj liczbę wykrytych przypadków z klinicznie istotnymi wynikami i odsetkiem wykonanej diagnostyki potwierdzającej.
+
+### Pytanie kontrolne
+
+Czy dodatni wynik przesiewu jest rozpoznaniem? Nie, zwykle wymaga dalszej diagnostyki.
+
+### Bezpieczeństwo
+
+Osób z objawami alarmowymi nie kieruj wyłącznie do rutynowego przesiewu; potrzebują oceny diagnostycznej.
