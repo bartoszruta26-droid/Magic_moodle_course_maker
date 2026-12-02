@@ -114,6 +114,15 @@ Nostra aetate 3 wskazuje na szacunek wobec muzułmanów, nie znosząc różnic c
 
 ### 6. Religie azjatyckie
 
+#### Porównanie praktyk kontemplacyjnych
+
+Porównanie medytacji chrześcijańskiej z praktykami buddyjskimi i hinduistycznymi wymaga określenia konkretnej szkoły, celu praktyki oraz jej antropologicznych założeń. Nie każda technika skupienia uwagi jest tożsama z aktem kultowym, ale podobieństwo postawy ciała lub oddechu nie dowodzi tożsamości teologicznej. List Kongregacji Nauki Wiary Orationis formas (1989) stanowi katolicki punkt odniesienia do oceny niektórych aspektów medytacji chrześcijańskiej.
+
+**Przypadek:** organizator proponuje wspólne ćwiczenie oddechowe połączone z recytacją formuły religijnej, której znaczenia uczestnicy nie znają. Przed zajęciami należy wyjaśnić znaczenie formuły, zapewnić możliwość odmowy i oddzielić neutralne ćwiczenie uwagi od deklaracji religijnej. Nie należy przypisywać praktyce potwierdzonych efektów terapeutycznych bez odpowiednich dowodów.
+
+**Zadanie:** opracuj porównanie dwóch konkretnych praktyk na podstawie źródeł reprezentujących ich tradycje. Uwzględnij przedmiot skupienia, cel, rolę wspólnoty i interpretację doświadczenia. Wnioski ogranicz do analizowanych praktyk, nie rozciągając ich na całe religie.
+
+
 **Rozwinięcie źródłowe i praktyczne:** Buddyjskie koncepcje cierpienia i wyzwolenia oraz hinduistyczne koncepcje dharmy i mokszy wymagają wskazania konkretnej szkoły. Użycie jednego terminu jako wspólnego mianownika może zacierać różnice dotyczące osoby, świata i celu życia. W ćwiczeniu uczestnik tworzy dwie kolumny: znaczenie w źródle danej tradycji oraz granice chrześcijańskiej analogii. Autorskie systemy symboliczne należy wyraźnie oznaczać jako interpretacje, a nie naukę wszystkich religii.
 
 
