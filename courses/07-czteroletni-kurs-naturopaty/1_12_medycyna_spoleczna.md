@@ -536,3 +536,29 @@ Dlaczego sama liczba godzin przed ekranem nie wyjaśnia stanu zdrowia? Znaczenie
 ### Bezpieczeństwo
 
 Szanuj prywatność młodej osoby w granicach prawa; zagrożenie życia lub podejrzenie krzywdzenia wymaga odpowiedniej eskalacji.
+
+## 1.12.18. Zdrowie seniorów
+
+### Podstawy
+
+Zdrowe starzenie się obejmuje utrzymanie zdolności funkcjonalnych, uczestnictwa i autonomii. Wiek chronologiczny nie określa samodzielnie zapotrzebowania na pomoc.
+
+### Interpretacja
+
+Ocena obejmuje mobilność, funkcje poznawcze, odżywienie, relacje, dostępność transportu i wielolekowość. Zależności między tymi obszarami wymagają indywidualizacji wsparcia.
+
+### Studium przypadku
+
+Senior przestaje chodzić na spotkania po upadku. Rozważ lęk przed kolejnym upadkiem, potrzebę rehabilitacji i dostępność bezpiecznej drogi.
+
+### Warsztat
+
+Ustal z osobą starszą cel funkcjonalny i sposób pomiaru, np. ponowne uczestnictwo w wybranych zajęciach.
+
+### Pytanie kontrolne
+
+Czy wszystkie osoby starsze potrzebują takiego samego programu? Nie, decydują potrzeby, preferencje i stan funkcjonalny.
+
+### Bezpieczeństwo
+
+Nagłe splątanie lub nowa utrata samodzielności wymagają oceny medycznej; nie przypisuj ich automatycznie starzeniu.
