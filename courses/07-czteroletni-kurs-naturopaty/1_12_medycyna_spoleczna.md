@@ -758,3 +758,36 @@ Czym różni się profilaktyka trzeciorzędowa od pierwotnej? Dotyczy ograniczan
 ### Bezpieczeństwo
 
 Program wspomagający nie zastępuje indywidualnie dobranej rehabilitacji ani leczenia przyczynowego.
+
+## 1.12.26. Profilaktyka czwartorzędowa
+
+### Podstawy
+
+Profilaktyka czwartorzędowa ogranicza szkody wynikające z nadmiernej medykalizacji, nieuzasadnionych badań i interwencji o niekorzystnym bilansie korzyści i ryzyka.
+
+### Interpretacja
+
+Decyzja o niewykonaniu badania wymaga uzasadnienia klinicznego i uwzględnienia preferencji pacjenta. Nie oznacza automatycznego ograniczania dostępu do potrzebnej diagnostyki.
+
+### Studium przypadku
+
+Bezobjawowa osoba otrzymuje propozycję rozległego panelu komercyjnych badań bez określonego wskazania. Rozważ ryzyko przypadkowych odchyleń i kaskady dalszych procedur.
+
+### Warsztat
+
+Przygotuj pytania o wskazanie, wiarygodność testu, konsekwencje wyniku i możliwe szkody.
+
+### Pytanie kontrolne
+
+Dlaczego większa liczba badań nie zawsze oznacza większe bezpieczeństwo? Każde badanie może inicjować niepotrzebne dalsze działania.
+
+### Bezpieczeństwo
+
+Nie odradzaj badań zaleconych przez specjalistę bez wyjaśnienia wskazania i konsultacji.
+
+| Poziom | Cel | Przykład |
+|---|---|---|
+| Pierwotna | Zapobieganie zachorowaniu | Ograniczanie dymu tytoniowego |
+| Wtórna | Wczesne wykrywanie | Uzasadniony przesiew |
+| Trzeciorzędowa | Ograniczenie następstw | Rehabilitacja |
+| Czwartorzędowa | Ograniczenie szkód medykalizacji | Ocena zasadności testów |
