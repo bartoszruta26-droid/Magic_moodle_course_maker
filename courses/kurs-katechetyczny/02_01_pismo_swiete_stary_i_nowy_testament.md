@@ -370,6 +370,17 @@ Nazwy miejsc w Biblii mają znaczenie historyczne i literackie. Wędrówki patri
 
 ### 27. Chronologia a kolejność kanoniczna
 
+#### Chronologia tekstu i historia jego recepcji
+
+Datowanie tekstów biblijnych wymaga odróżnienia czasu opisywanych wydarzeń, czasu przekazywania tradycji, redakcji dzieła oraz zachowanych świadectw rękopiśmiennych. Najstarszy zachowany rękopis nie jest automatycznie datą powstania utworu. Podobnie tradycyjna atrybucja autorstwa i współczesna hipoteza historyczno-krytyczna stanowią różne rodzaje twierdzeń, których uzasadnienie należy przedstawiać oddzielnie.
+
+Przykładem są listy Pawłowe i Ewangelie. Pierwszy List do Tesaloniczan jest zwykle datowany około 50–51 r., natomiast redakcję Ewangelii Marka wielu badaczy umieszcza około 70 r. Są to przybliżone ustalenia historyczne, nie daty dogmatycznie zdefiniowane. W kanonie Ewangelie poprzedzają listy, ponieważ porządek kanoniczny nie jest prostym uporządkowaniem według daty powstania.
+
+W badaniu relacji między tekstami nie należy utożsamiać pierwszeństwa chronologicznego z wyższą rangą teologiczną. Dokument *Dei Verbum*, nr 11–12, łączy uznanie natchnienia Pisma z potrzebą badania intencji autorów, gatunków literackich i warunków historycznych. Analiza historyczna nie wyczerpuje interpretacji teologicznej, lecz pomaga ograniczać anachronizmy.
+
+**Ćwiczenie:** przygotuj dwie osie czasu dla 1 Tes, Mk, Mt, Łk i Dz. Pierwsza przedstawia orientacyjne datowanie redakcji, druga kolejność wydarzeń opisywanych w tekstach. Przy każdej dacie podaj zakres niepewności i źródło bibliograficzne. Następnie wyjaśnij, dlaczego kolejność ksiąg w kanonie różni się od obu osi. Do dalszej pracy wykorzystaj R. E. Browna, *An Introduction to the New Testament* (1997), oraz aktualne opracowania historyczno-krytyczne.
+
+
 **Warsztat specjalistyczny:** Chronologia wymaga osobnego oznaczenia czasu wydarzenia, powstania tradycji i redakcji tekstu. Przykładowo listy Pawłowe mogą poprzedzać ostateczną redakcję Ewangelii mimo późniejszego miejsca w kanonie. Daty sporne należy przedstawiać jako zakresy lub hipotezy.
 
 
