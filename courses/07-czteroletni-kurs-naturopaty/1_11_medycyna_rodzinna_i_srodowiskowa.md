@@ -529,6 +529,21 @@ Uraz głowy u osoby przyjmującej antykoagulanty wymaga pilnej oceny.
 
 ## 1.11.15. Jakość powietrza
 
+### Warsztat środowiskowy z filmem
+
+[WHO: Breathe Life - How air pollution impacts your body](https://www.youtube.com/watch?v=GVBeY1jSG9Y) — metadane i opis sprawdzone 2.12.2026; pełne odtwarzanie nieprzetestowane.
+
+Pył drobny PM2,5 może docierać do obszaru pęcherzykowego płuc. Ekspozycja sprzyja stresowi oksydacyjnemu, reakcji zapalnej i zaburzeniom funkcji śródbłonka. Ryzyko zależy od stężenia, czasu ekspozycji i podatności osoby. Pomiar chwilowy nie zastępuje oceny ekspozycji przewlekłej. Czujniki optyczne mogą reagować na wilgotność i skład aerozolu. W zadaniu porównaj pomiary domowe z danymi stacji referencyjnej, uwzględniając odległość i okres uśredniania. Nie przypisuj konkretnej choroby pojedynczemu odczytowi.
+
+```mermaid
+flowchart TD
+ A[Emisja pyłu] --> B[Ekspozycja inhalacyjna]
+ B --> C[Reakcja zapalna i stres oksydacyjny]
+ C --> D[Skutki oddechowe i sercowo-naczyniowe]
+ E[Kontrola emisji] --> F[Zmniejszenie ekspozycji]
+```
+
+
 ### Pogłębienie kliniczne — Ekspozycja na pyły
 
 PM2,5 i PM10 określają frakcje cząstek według średnicy aerodynamicznej. Drobne cząstki mogą docierać do głębokich części układu oddechowego, a ekspozycja wiąże się także z ryzykiem sercowo-naczyniowym. Pomiary stacji zewnętrznej nie odzwierciedlają dokładnie ekspozycji osobistej. Ograniczanie emisji u źródła ma pierwszeństwo przed poleganiem wyłącznie na filtracji.
