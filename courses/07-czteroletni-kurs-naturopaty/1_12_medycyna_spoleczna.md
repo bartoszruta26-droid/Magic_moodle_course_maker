@@ -484,3 +484,29 @@ flowchart LR
  C --> D[Ocena rezultatu]
  D --> B
 ```
+
+## 1.12.16. Zdrowie dzieci
+
+### Podstawy
+
+Zdrowie dziecka zależy od warunków rozwoju prenatalnego, żywienia, bezpieczeństwa, relacji z opiekunami i dostępności świadczeń profilaktycznych. Perspektywa przebiegu życia uwzględnia kumulację ekspozycji i okresy zwiększonej podatności.
+
+### Interpretacja
+
+Dane o hospitalizacjach dzieci należy interpretować z uwzględnieniem wieku, warunków mieszkaniowych i dostępności opieki ambulatoryjnej. Brak rozpoznania nie wyklucza niezaspokojonej potrzeby zdrowotnej.
+
+### Studium przypadku
+
+Rodzina nie zgłasza się na wizyty profilaktyczne z powodu trudności transportowych. Ustal sposób dotarcia do świadczeń zamiast przypisywać rodzinie zaniedbanie bez dowodów.
+
+### Warsztat
+
+Opracuj mapę współpracy rodziców, POZ, szkoły i instytucji wspierających rodzinę.
+
+### Pytanie kontrolne
+
+Czym różnią się czynniki ryzyka od czynników ochronnych? Pierwsze zwiększają prawdopodobieństwo niekorzystnego wyniku, drugie mogą je zmniejszać.
+
+### Bezpieczeństwo
+
+Nie zastępuj pediatrycznej diagnostyki terapią naturalną. W przypadku duszności, sinicy lub zaburzeń świadomości potrzebna jest pilna pomoc.
