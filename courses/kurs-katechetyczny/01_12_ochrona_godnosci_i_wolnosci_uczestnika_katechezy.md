@@ -336,6 +336,17 @@ Osoba oceniająca pracę uczestnika nie powinna samodzielnie rozstrzygać skargi
 
 ### 27. Dokumentowanie zdarzeń
 
+#### Warsztat dokumentowania i minimalizacji danych
+
+Dokumentacja zdarzenia ochronnego pełni funkcję dowodową i organizacyjną, ale sama może stanowić źródło dodatkowego naruszenia prywatności. Zasada minimalizacji danych z art. 5 ust. 1 lit. c RODO wymaga ograniczenia zakresu informacji do celu przetwarzania. Dane dotyczące zdrowia i przekonań religijnych należą do szczególnych kategorii danych w rozumieniu art. 9 RODO. Administrator musi ustalić właściwą podstawę prawną, zasady dostępu oraz okres przechowywania; zgoda nie jest automatycznie jedyną ani właściwą podstawą.
+
+**Przypadek:** uczestnik zgłasza niepożądane zachowanie prowadzącego podczas zajęć. Pracownik sporządza notatkę, w której miesza dosłowne wypowiedzi, własne przypuszczenia i ocenę charakteru osoby zgłaszającej. Dokument trafia do wspólnego folderu dostępnego dla wszystkich prowadzących. Należy ograniczyć dostęp, zabezpieczyć pierwotny zapis, sporządzić uporządkowaną notatkę uzupełniającą i ocenić, czy doszło do naruszenia ochrony danych. Nie wolno usuwać materiału dowodowego wyłącznie w celu ukrycia błędu.
+
+**Ćwiczenie:** na fikcyjnych danych przygotuj formularz z polami: czas, miejsce, źródło informacji, obserwowane fakty, podjęte działania, osoba odpowiedzialna za dalsze postępowanie. W osobnej części oznacz kwestie niewyjaśnione. Ustal, kto ma dostęp do dokumentu i dlaczego.
+
+**Kryterium oceny:** uczestnik odróżnia fakt od hipotezy, rozpoznaje konflikt interesów i potrafi wskazać potrzebę niezależnej konsultacji prawnej lub ochronnej.
+
+
 **Warsztat specjalistyczny:** Notatka ze zdarzenia powinna zawierać datę, obserwowane fakty, istotne wypowiedzi i podjęte działania. Hipotezy należy oznaczać jako hipotezy. Dostęp do dokumentacji ogranicza się zgodnie z uprawnieniami, a kopie robocze nie powinny pozostawać na prywatnych urządzeniach bez zabezpieczeń.
 
 
