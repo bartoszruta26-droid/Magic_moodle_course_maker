@@ -368,6 +368,17 @@ Dziecko wychowywane w rodzinie wielowyznaniowej może znać kilka tradycji. Nie 
 
 ### 30. Ocena materiału polemicznego
 
+#### Laboratorium krytyki argumentacji religijnej
+
+Analiza polemiki wymaga rozróżnienia prawdziwości przesłanek, poprawności wnioskowania oraz adekwatności opisu stanowiska drugiej strony. Argument może być formalnie poprawny, lecz oparty na błędnej przesłance. Może również zawierać prawdziwe informacje, które nie uzasadniają proponowanego wniosku. W dialogu religijnym szczególnie istotny jest błąd ekwiwokacji: ten sam termin, np. tradycja, objawienie lub zbawienie, może mieć odmienne znaczenie w różnych systemach teologicznych.
+
+**Przypadek:** autor filmu twierdzi, że wszystkie wspólnoty chrześcijańskie identycznie rozumieją Eucharystię, ponieważ posługują się słowami ustanowienia. Uczestnik powinien zbadać zarówno podobieństwo języka liturgicznego, jak i różnice w rozumieniu obecności Chrystusa, posługi święceń oraz ofiarniczego charakteru celebracji. Nie należy wyprowadzać tożsamości doktrynalnej wyłącznie z podobieństwa formuły.
+
+Weryfikacja obejmuje zestawienie twierdzenia z Katechizmem Kościoła Katolickiego, nr 1362–1377, oraz z oficjalnym dokumentem konkretnej wspólnoty, której dotyczy porównanie. Dokument ekumeniczny *Baptism, Eucharist and Ministry* (1982) może służyć jako świadectwo dialogu, ale nie zastępuje dokumentów normatywnych poszczególnych Kościołów.
+
+**Ćwiczenie:** sporządź dwa akapity: pierwszy rekonstruuje argument autora w jego najsilniejszej uzasadnionej postaci, drugi przedstawia zastrzeżenia. Każde zastrzeżenie musi wskazywać konkretną przesłankę lub przejście logiczne. Ocenie podlega precyzja argumentacji, nie przynależność wyznaniowa.
+
+
 **Warsztat specjalistyczny:** Materiał polemiczny można wykorzystać do nauki rozpoznawania błędów argumentacyjnych. Uczestnik identyfikuje tezę, przesłanki i sposób przedstawienia przeciwnika, następnie porównuje cytaty z pełnym dokumentem. Ocena obejmuje również gotowość do skorygowania własnej interpretacji.
 
 
