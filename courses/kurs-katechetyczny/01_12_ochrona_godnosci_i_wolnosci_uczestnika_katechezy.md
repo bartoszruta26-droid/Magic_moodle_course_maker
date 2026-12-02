@@ -419,6 +419,28 @@ Notatka powinna rozróżniać zaobserwowane fakty, wypowiedzi osoby i działania
 
 ### 28. Uczestnik w kryzysie psychicznym
 
+#### Postępowanie wobec uczestnika w kryzysie psychicznym
+
+Katecheta nie zastępuje lekarza, psychologa ani psychoterapeuty. Może natomiast rozpoznać potrzebę pilnej pomocy, zapewnić spokojne warunki rozmowy i ułatwić kontakt ze specjalistą. Rozróżnienie kompetencji jest szczególnie istotne w przypadku objawów depresji, dezorganizacji zachowania, doświadczeń przemocy i wypowiedzi o samobójstwie. Nie należy interpretować tych objawów automatycznie jako skutku braku wiary, grzechu lub działania duchowego. Ocena kliniczna wymaga odpowiednich kwalifikacji.
+
+W pierwszej rozmowie należy ograniczyć bodźce, mówić jasno, nie oceniać i zapytać o aktualne bezpieczeństwo. Wypowiedzi wskazujące na bezpośrednie zagrożenie życia wymagają pilnego działania, w Polsce wezwania pomocy pod numerem 112 lub 999. Nie wolno uzależniać pomocy od udziału w modlitwie ani od zgody przełożonego. Osobie zagrożonej należy zapewnić obecność odpowiedzialnej osoby, o ile jest to bezpieczne, do czasu przejęcia opieki przez służby. W przypadku małoletniego stosuje się procedury ochronne, uwzględniając możliwość zagrożenia ze strony opiekuna.
+
+**Przypadek:** podczas zajęć uczestnik ujawnia, że od kilku tygodni nie śpi prawidłowo, ma poczucie beznadziejności i myśli o odebraniu sobie życia. Prowadzący przerywa zadanie, organizuje bezpieczną rozmowę i ustala, czy zagrożenie jest aktualne. Nie obiecuje tajemnicy uniemożliwiającej ratowanie życia. Nie przeprowadza publicznej modlitwy nad uczestnikiem bez jego zgody. Jeżeli sytuacja jest pilna, kontaktuje się ze służbami. Jeżeli nie ma bezpośredniego zagrożenia, pomaga uzyskać profesjonalną konsultację i ustala sposób dalszego kontaktu zgodny z kompetencjami organizacji.
+
+| Obserwacja | Działanie katechety | Czego unikać |
+|---|---|---|
+| Silne napięcie i płacz | Spokojne wysłuchanie, możliwość przerwy | Publicznego wypytywania |
+| Wypowiedź o samobójstwie | Ocena pilności i organizacja pomocy | Bagatelizowania lub moralizowania |
+| Bezpośrednie zagrożenie | Wezwanie służb ratunkowych | Oczekiwania na zgodę kierownika |
+| Powrót po kryzysie | Uzgodnienie dostosowań i granic wsparcia | Żądania ujawnienia diagnozy |
+
+**Warsztat organizacyjny:** przygotuj scenariusz postępowania dla zajęć stacjonarnych i zdalnych. W wariancie zdalnym uwzględnij potrzebę ustalenia miejsca przebywania uczestnika, gdy jest to konieczne do wezwania pomocy, oraz ograniczenia wynikające z braku fizycznej obecności. Ustal odpowiedzialność za kontakt ze służbami i zabezpieczenie pozostałej grupy. Nie zbieraj rutynowo nadmiarowych danych zdrowotnych.
+
+Po zdarzeniu organizacja powinna przeanalizować własne działania bez rozpowszechniania szczegółów kryzysu. Należy sprawdzić, czy uczestnik otrzymał informację o dostępnych formach pomocy, czy dokumentacja zawiera tylko potrzebne fakty oraz czy pracownicy znają granice swoich kompetencji. Wsparcie duchowe może być oferowane dobrowolnie, równolegle do leczenia, a nie zamiast niego.
+
+**Kryterium zaliczenia:** uczestnik prawidłowo rozpoznaje konieczność eskalacji, nie podejmuje samodzielnej diagnozy i potrafi wskazać działania chroniące prywatność. Do przygotowania ostatecznej procedury należy wykorzystać aktualne zalecenia WHO dotyczące pierwszej pomocy psychologicznej i zapobiegania samobójstwom oraz lokalne procedury ratunkowe.
+
+
 **Warsztat specjalistyczny:** W kryzysie psychicznym katecheta zapewnia spokojny kontakt i pomaga uzyskać profesjonalne wsparcie. Nie przypisuje objawom automatycznie przyczyn duchowych. Przy bezpośrednim zagrożeniu życia należy wezwać pomoc ratunkową. Dalsza formacja może być dostosowana do potrzeb osoby bez wymuszania ujawnienia diagnozy.
 
 
