@@ -973,3 +973,35 @@ Czy decyzja oparta na dowodach jest identyczna z decyzją opartą wyłącznie na
 ### Bezpieczeństwo
 
 Nie przypisuj programowi kompetencji ani uprawnień wynikających wyłącznie z deklaracji jego organizatora; właściwość instytucji weryfikuj według aktualnego prawa.
+
+## 1.12.33. Finansowanie ochrony zdrowia
+
+### Podstawy
+
+System finansowania zdrowia obejmuje pozyskiwanie środków, ich grupowanie i nabywanie świadczeń. Grupowanie ryzyka pozwala rozłożyć ciężar kosztów leczenia między większą liczbę osób. Mechanizmy finansowania kształtują zachęty dla świadczeniodawców.
+
+### Interpretacja
+
+Płatność za świadczenie może sprzyjać zwiększaniu liczby usług, kapitacja zachęca do gospodarowania zasobami, a budżet globalny ogranicza całkowite wydatki. Każdy mechanizm wymaga zabezpieczeń jakości, dostępności i monitorowania zachowań niepożądanych.
+
+### Studium przypadku
+
+Program profilaktyczny ma budżet 100 000 zł i obejmuje 500 uczestników. Średni koszt uczestnika wynosi 200 zł, ale nie jest to koszt uzyskania poprawy zdrowia. Do oceny efektywności potrzebne są wyniki i właściwy komparator.
+
+### Warsztat
+
+Przygotuj budżet uwzględniający personel, infrastrukturę, materiały, dostępność, ewaluację i koszty pośrednie. Wykonaj analizę wrażliwości na liczbę uczestników.
+
+### Pytanie kontrolne
+
+Czy najtańsza interwencja zawsze jest najbardziej efektywna kosztowo? Nie, zależy od relacji kosztów do istotnych wyników zdrowotnych.
+
+### Bezpieczeństwo
+
+Nie obiecuj refundacji ani prawa do świadczenia bez sprawdzenia aktualnych warunków właściwego płatnika.
+
+| Mechanizm płatności | Potencjalna zachęta | Ryzyko do monitorowania |
+|---|---|---|
+| Za świadczenie | Dostępność procedur | Nadmierne wykonywanie procedur |
+| Kapitacja | Koordynacja i kontrola kosztów | Niedostateczna dostępność |
+| Budżet globalny | Przewidywalność wydatków | Kolejki i ograniczenie podaży |
