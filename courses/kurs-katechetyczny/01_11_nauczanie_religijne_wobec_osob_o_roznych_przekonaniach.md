@@ -279,6 +279,11 @@ Dialog nie polega na ustalaniu prawdziwości dogmatu przez głosowanie. W tradyc
 
 ### 14. Metoda interpretacji wypowiedzi rozmówcy
 
+![Interpretacja wypowiedzi rozmówcy: Wysłuchaj wypowiedzi; Sformułuj parafrazę; Zapytaj o jej trafność; Dopiero wtedy porównaj.](assets/01_11_14_warsztat.svg)
+
+**Interpretacja schematu:** Nie przypisuj rozmówcy poglądów na podstawie etykiety wyznaniowej. Kolejność czynności stanowi pomoc do ćwiczenia, nie samodzielną normę prawną ani doktrynalną.
+
+
 **Rozwinięcie specjalistyczne:** Metoda życzliwej rekonstrukcji wymaga przedstawienia argumentu w postaci, którą jego autor może zaakceptować. Nie oznacza dopisywania mu przesłanek. Jeżeli rozmówca mówi, że doświadczenie cierpienia osłabia jego zaufanie do Boga, należy odróżnić problem egzystencjalny od formalnego argumentu przeciw teizmowi. Zadanie warsztatowe: zapisz parafrazę, pytanie sprawdzające i odpowiedź adekwatną do każdego z tych dwóch kontekstów.
 
 
@@ -389,6 +394,11 @@ Słowo tradycja może oznaczać przekaz apostolski, zwyczaj lokalny albo dziedzi
 
 
 ### 24. Moderowanie sporu
+
+![Moderowanie sporu: Ustal zasady rozmowy; Oddziel osobę od tezy; Sprawdź źródło twierdzenia; Podsumuj zgodę i różnice.](assets/01_11_24_warsztat.svg)
+
+**Interpretacja schematu:** Jeśli pojawia się przemoc słowna, przerwij ją przed dalszą dyskusją. Kolejność czynności stanowi pomoc do ćwiczenia, nie samodzielną normę prawną ani doktrynalną.
+
 
 **Analiza pogłębiona:** Moderator sporu powinien rozróżnić zarzut merytoryczny, atak osobisty i pytanie o źródło. Gdy uczestnik przerywa rozmówcy, prowadzący przywraca kolejność wypowiedzi. Gdy pojawia się twierdzenie historyczne bez dowodu, zapisuje je do weryfikacji. Ocena końcowa obejmuje jakość argumentacji i poprawność rekonstrukcji stanowiska, nie liczbę osób przekonanych do poglądu.
 
@@ -597,7 +607,7 @@ Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych 
 
 ### Stan jakości — audyt 2026-12-02
 
-- **Stan pliku:** aktualne liczniki znajdują się w spisie treści kursu; 31 numerowanych zagadnień, co najmniej 10 tabel, 3 schematy Mermaid i 3 grafiki SVG.
+- **Stan pliku:** aktualne liczniki znajdują się w spisie treści kursu; 31 numerowanych zagadnień, co najmniej 10 tabel, 3 schematy Mermaid i 5 grafik SVG.
 - **Materiały:** 10 unikatowych bezpośrednich adresów YouTube/Vimeo w pliku; 6 nowych publikacji Vimeo z zadaniami. Pełna recenzja i język audio pozostają otwarte.
 - **Objętość:** próg 50 000 znaków całego pliku osiągnięty; nie oznacza to niezależnej recenzji ani pomiaru wyłącznie tekstu merytorycznego.
 - **Źródła i multimedia:** metadane, dostępność, dokładne odniesienia do tez i prawa autorskie wymagają kontroli; nie oznaczono pełnej recenzji jako ukończonej.
