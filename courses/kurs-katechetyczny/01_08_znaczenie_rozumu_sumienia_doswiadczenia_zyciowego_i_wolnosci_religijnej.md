@@ -100,6 +100,11 @@ KKK 1786–1794 omawia rozeznanie wątpliwe oraz sąd błędny. Człowiek może 
 
 ### 6. Formowanie sumienia przez słowo, dialog i praktykę
 
+#### Materiał do analizy
+
+[Day 239: The Formation of Conscience — The Catechism in a Year](https://www.youtube.com/watch?v=NZ1mkbVSgDE) — Mike Schmitz, Ascension, 26.08.2023, angielski. Zakres: KKK 1783–1789. Zadanie: rozróżnij formowanie sumienia od samego posłuszeństwa autorytetowi i uzasadnij odpowiedź na podstawie KKK. Metadane i opis potwierdzone w wynikach wyszukiwania 2.12.2026; pełny odsłuch oczekuje.
+
+
 **Pogłębienie analityczne:** Formacja sumienia wymaga praktyki rozważania decyzji, a nie tylko zapamiętywania zakazów. Uczestnik porównuje dwie możliwe decyzje i wskazuje dobro chronione przez każdą z nich.
 
 KKK 1783–1785 łączy wychowanie sumienia z nauką, modlitwą, radą innych osób i wytrwałą korektą. Należy jednak odróżnić pomoc w ocenie od odbierania sprawczości. Dobry mentor przedstawia racje, pyta o rozumienie i wspiera samodzielny wybór, bez wykorzystywania zależności emocjonalnej lub religijnej. Uczenie się odpowiedzialności dokonuje się również przez praktyczne działanie i analizę jego skutków.
