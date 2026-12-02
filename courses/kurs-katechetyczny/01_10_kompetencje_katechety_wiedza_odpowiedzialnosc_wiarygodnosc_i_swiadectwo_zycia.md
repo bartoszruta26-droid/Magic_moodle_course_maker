@@ -62,6 +62,11 @@ Nowy Testament opisuje nauczanie jako element życia wczesnych wspólnot, ale ni
 
 ### 3. Kanoniczny obowiązek przygotowania
 
+#### Materiał do analizy
+
+[The Ministry of Catechist](https://www.youtube.com/watch?v=kAvSBQqRROA) — Konferencja Episkopatu Brazylii (CNBB), s. Maria Aparecida Barbosa, 27.06.2022. Temat: ścieżka formacyjna do ustanowionej posługi katechety. Język prawdopodobnie portugalski, niepotwierdzony odsłuchem. Zadanie: porównaj opis programu z kan. 780 KPK i Antiquum ministerium; oddziel wymagania lokalne od powszechnych. Metadane i opis potwierdzone w indeksie 2.12.2026; odtwarzanie, napisy i licencja niezweryfikowane.
+
+
 **Pogłębienie analityczne:** KPK 780 odnosi się do odpowiedniego przygotowania katechetów. W praktyce plan doskonalenia powinien obejmować aktualizację wiedzy i ocenę sposobu nauczania.
 
 KPK kan. 780 zobowiązuje ordynariuszy miejsca do troski o właściwe przygotowanie katechetów i ich ustawiczną formację, uwzględniając doktrynę oraz metody nauczania. Kanony 773–779 opisują odpowiedzialność za katechezę w strukturze kościelnej. W kursie należy odróżnić ogólną informację o normie od indywidualnego rozstrzygnięcia prawnego. Kompetencje konkretnej osoby i prawo do pełnienia określonej funkcji zależą od właściwego porządku kościelnego.
@@ -220,6 +225,11 @@ Nauczanie religijne jest wyraźnie konfesyjne, ale musi respektować godność i
 **Praktyczne zadanie katechety.** Uczestnik przygotowuje dwa komunikaty: jeden manipulacyjny i drugi zgodny z zasadą dobrowolności; grupa wskazuje elementy presji.
 
 ### 15. Uczciwość epistemiczna i umiejętność korekty
+
+![Korekta błędu: odpowiedzialność za przekaz](assets/01_10_15_schemat.svg)
+
+Rozpoznaj błąd → Sprawdź źródło → Sprostuj publicznie → Oceń skutki.
+
 
 **Analiza praktyczna:** Korekta błędu powinna wskazywać pierwotne twierdzenie, poprawioną informację i źródło. W kursie elektronicznym warto prowadzić historię zmian, aby uczestnik wiedział, które materiały zaktualizowano. Przy błędzie dotyczącym bezpieczeństwa należy również ustalić, czy wcześniejsza informacja spowodowała ryzyko wymagające reakcji.
 
@@ -439,6 +449,11 @@ Filmy z YouTube, Vimeo, Dailymotion i serwisów społecznościowych mogą przybl
 **Praktyczne zadanie katechety.** W grupie porównaj dwa nagrania na temat posługi katechisty; zidentyfikuj rzeczywiste dokumenty, na które powołuje się autor.
 
 ### 27. Profesjonalna superwizja i ocena koleżeńska
+
+![Superwizja: cykl doskonalenia kompetencji](assets/01_10_27_schemat.svg)
+
+Obserwacja zajęć → Informacja zwrotna → Plan poprawy → Ponowna obserwacja.
+
 
 **Warsztat specjalistyczny:** Superwizja powinna rozdzielać obserwację zachowania od interpretacji motywów. Obserwator zapisuje konkretne wypowiedzi prowadzącego, ich kontekst oraz reakcję grupy. Następnie uzgadnia jedno działanie naprawcze i termin ponownej obserwacji. Dane uczestników należy ograniczyć do niezbędnego zakresu.
 
