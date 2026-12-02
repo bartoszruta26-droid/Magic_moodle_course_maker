@@ -121,6 +121,11 @@ RODO art. 5 wymaga minimalizacji i ograniczenia celu, a art. 9 szczególnie chro
 
 ### 7. Dostępność
 
+#### Materiał do analizy
+
+[Disability and Child Protection](https://www.youtube.com/watch?v=3SzazN2OrsQ) — UNICEF, 29.11.2012, angielski. Zakres: bariery uczestnictwa i ochrona dzieci z niepełnosprawnościami. Zadanie: wskaż trzy bariery w środowisku katechetycznym oraz mierzalne sposoby ich usunięcia. Metadane i opis potwierdzone w wynikach wyszukiwania 2.12.2026; pełny odsłuch oczekuje.
+
+
 #### Audyt dostępności zajęć i materiałów cyfrowych
 
 Dostępność katechezy jest obowiązkiem organizacyjnym i dydaktycznym, a nie uprzejmością zależną od dobrej woli prowadzącego. Uczestnik może potrzebować transkrypcji filmu, materiałów w formacie czytanym przez czytnik ekranu, odpowiedniej przerwy, alternatywy dla wystąpienia publicznego albo jasnej instrukcji krok po kroku. Wprowadzenie usprawnień nie powinno prowadzić do ujawnienia diagnozy całej grupie.
