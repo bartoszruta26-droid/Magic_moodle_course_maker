@@ -50,6 +50,11 @@ KKK 120 wymienia 46 ksiąg Starego Testamentu i 27 Nowego Testamentu, przy trady
 
 ### 3. Pięcioksiąg
 
+#### Materiał do analizy — Genesis 1
+
+[Genesis 1](https://bibleproject.com/videos/genesis-1/) — BibleProject, indywidualna strona filmu; anglojęzyczne metadane, język audio niezweryfikowany. Sprawdzenie adresu i opisu w publicznym indeksie: 02.12.2026. Pełnego nagrania nie odsłuchano; napisy i warunki ponownego użycia niepotwierdzone. Materiał niezależnej organizacji edukacji biblijnej, nie akt Magisterium; interpretacje należy porównać z tekstem Pisma, Dei Verbum 12 i KKK 109–119, nie utożsamiając ich z autorskim kodeksem. Zadanie: Odczytaj Rdz 1,1–2,3; odróżnij strukturę literacką, twierdzenie teologiczne i pytanie przyrodnicze.
+
+
 #### Materiał do analizy
 
 [The Law (BibleProject, YouVersion)](https://www.bible.com/videos/47606-the-law?video=47606) — język angielski. Rozróżnij rodzaje przepisów Pięcioksięgu i ich kontekst narracyjny. Metadane i opis odnaleziono 1.12.2026; pełne odsłuchanie i recenzja pozostają do wykonania.
@@ -64,6 +69,11 @@ Księgi Rodzaju, Wyjścia, Kapłańska, Liczb i Powtórzonego Prawa tworzą Tor�
 
 ### 4. Księgi historyczne
 
+#### Materiał do analizy — Plot in Biblical Narrative
+
+[Plot in Biblical Narrative](https://bibleproject.com/videos/plot-biblical-narrative/) — BibleProject, indywidualna strona filmu; anglojęzyczne metadane, język audio niezweryfikowany. Sprawdzenie adresu i opisu w publicznym indeksie: 02.12.2026. Pełnego nagrania nie odsłuchano; napisy i warunki ponownego użycia niepotwierdzone. Materiał niezależnej organizacji edukacji biblijnej, nie akt Magisterium; interpretacje należy porównać z tekstem Pisma, Dei Verbum 12 i KKK 109–119, nie utożsamiając ich z autorskim kodeksem. Zadanie: Opracuj strukturę Sdz 6–8: konflikt, rozwój, rozwiązanie i skutki; nie izoluj pojedynczego wersetu.
+
+
 **Rozwinięcie źródłowe i praktyczne:** Księgi historyczne przedstawiają dzieje Izraela w perspektywie teologicznej. W analizie 1 Sm 8 należy odróżnić opis żądania ustanowienia króla od oceny tego żądania w narracji. W 2 Krl 25 kontekst upadku Jerozolimy pomaga zrozumieć doświadczenie wygnania. Historyczna rekonstrukcja wydarzeń korzysta również ze źródeł pozabiblijnych, których świadectwo należy oceniać krytycznie.
 
 
@@ -72,6 +82,11 @@ Księgi historyczne przedstawiają dzieje Izraela w perspektywie teologicznej. N
 **Ćwiczenie:** Zidentyfikuj narratora, ocenę wydarzenia i przesłanie w wybranym fragmencie.
 
 ### 5. Literatura mądrościowa
+
+#### Materiał do analizy — The Wisdom of Proverbs
+
+[The Wisdom of Proverbs](https://bibleproject.com/videos/wisdom-proverbs/) — BibleProject, indywidualna strona filmu; anglojęzyczne metadane, język audio niezweryfikowany. Sprawdzenie adresu i opisu w publicznym indeksie: 02.12.2026. Pełnego nagrania nie odsłuchano; napisy i warunki ponownego użycia niepotwierdzone. Materiał niezależnej organizacji edukacji biblijnej, nie akt Magisterium; interpretacje należy porównać z tekstem Pisma, Dei Verbum 12 i KKK 109–119, nie utożsamiając ich z autorskim kodeksem. Zadanie: Porównaj Prz 10,4 z Hi 1–2; wyjaśnij dlaczego przysłowie nie jest gwarancją wyniku.
+
 
 #### Literatura mądrościowa
 
@@ -106,6 +121,11 @@ Prorocy interpretują życie wspólnoty w świetle przymierza, sprawiedliwości 
 **Ćwiczenie:** Odczytaj Iz 1 w kontekście krytyki niesprawiedliwości.
 
 ### 7. Ewangelie
+
+#### Materiał do analizy — The Birth of Jesus, Luke 1–2
+
+[The Birth of Jesus, Luke 1–2](https://bibleproject.com/videos/gospel-luke-1/) — BibleProject, indywidualna strona filmu; anglojęzyczne metadane, język audio niezweryfikowany. Sprawdzenie adresu i opisu w publicznym indeksie: 02.12.2026. Pełnego nagrania nie odsłuchano; napisy i warunki ponownego użycia niepotwierdzone. Materiał niezależnej organizacji edukacji biblijnej, nie akt Magisterium; interpretacje należy porównać z tekstem Pisma, Dei Verbum 12 i KKK 109–119, nie utożsamiając ich z autorskim kodeksem. Zadanie: Porównaj Łk 1–2 z Mt 1–2; wskaż motywy wspólne i różnice narracyjne.
+
 
 #### Porównanie narracji ewangelicznych
 
@@ -150,6 +170,11 @@ Cztery Ewangelie przedstawiają życie, śmierć i zmartwychwstanie Syna Bożego
 
 ### 8. Dzieje Apostolskie
 
+#### Materiał do analizy — Omówienie: Dzieje Apostolskie, część 1 (rozdziały 1–12)
+
+[Omówienie: Dzieje Apostolskie, część 1 (rozdziały 1–12)](https://www.youtube.com/watch?v=c-K9P187tgs) — BibleProject – Polski, YouTube, 11.12.2018; polska wersja językowa potwierdzona opisem wydawcy (Studio DR, Wisła). Sprawdzenie adresu i opisu w publicznym indeksie: 02.12.2026. Pełnego nagrania nie odsłuchano; napisy i warunki ponownego użycia niepotwierdzone. Materiał niezależnej organizacji edukacji biblijnej, nie akt Magisterium; interpretacje należy porównać z tekstem Pisma, Dei Verbum 12 i KKK 109–119, nie utożsamiając ich z autorskim kodeksem. Zadanie: Zbuduj mapę Dz 1–12: Jerozolima, Samaria, przyjęcie pogan; uzasadnij punkty tekstem.
+
+
 #### Materiał do analizy
 
 [Spirit of God](https://bibleproject.com/videos/holy-spirit/) — BibleProject, język angielski. Porównaj Rdz 1,2 i Dz 2; odróżnij motyw biblijny od późniejszej definicji dogmatycznej. Strona i opis potwierdzone 1.12.2026; pełna recenzja nagrania oczekuje. Materiał pomocniczy, nie dokument Magisterium.
@@ -174,6 +199,11 @@ Dzieje ukazują rozwój wczesnych wspólnot, misję i spory o włączanie pogan.
 
 ### 9. Listy apostolskie
 
+#### Materiał do analizy — New Testament Letters: Historical Context
+
+[New Testament Letters: Historical Context](https://bibleproject.com/videos/new-testament-letters-epistles-historical-context/) — BibleProject, indywidualna strona filmu; anglojęzyczne metadane, język audio niezweryfikowany. Sprawdzenie adresu i opisu w publicznym indeksie: 02.12.2026. Pełnego nagrania nie odsłuchano; napisy i warunki ponownego użycia niepotwierdzone. Materiał niezależnej organizacji edukacji biblijnej, nie akt Magisterium; interpretacje należy porównać z tekstem Pisma, Dei Verbum 12 i KKK 109–119, nie utożsamiając ich z autorskim kodeksem. Zadanie: Na przykładzie 1 Kor 11,17–34 oddziel sytuację adresatów od wniosku dla współczesnej wspólnoty.
+
+
 **Analiza zastosowania:** Listy apostolskie różnią się adresatami, stylem i problematyką. W Rz 6,3–4 obraz chrztu wiąże się ze śmiercią i nowym życiem w Chrystusie. W 1 Kor 12,13 pojawia się perspektywa jedności ciała. Zestawienie tych tekstów pozwala rozpoznać komplementarne akcenty bez redukcji chrztu do jednego obrazu.
 
 
@@ -183,6 +213,11 @@ Listy odpowiadają na konkretne problemy wspólnot, posługując się argumentac
 
 ### 10. Apokalipsa
 
+#### Materiał do analizy — Apocalyptic Literature
+
+[Apocalyptic Literature](https://bibleproject.com/videos/apocalyptic-literature/) — BibleProject, indywidualna strona filmu; anglojęzyczne metadane, język audio niezweryfikowany. Sprawdzenie adresu i opisu w publicznym indeksie: 02.12.2026. Pełnego nagrania nie odsłuchano; napisy i warunki ponownego użycia niepotwierdzone. Materiał niezależnej organizacji edukacji biblijnej, nie akt Magisterium; interpretacje należy porównać z tekstem Pisma, Dei Verbum 12 i KKK 109–119, nie utożsamiając ich z autorskim kodeksem. Zadanie: Odczytaj Ap 1,9–20; oddziel symbol, kontekst pierwszych adresatów i interpretację eschatologiczną bez wyznaczania dat.
+
+
 **Analiza zastosowania:** Apokalipsa zawiera listy do wspólnot, wizje i obrazy liturgiczne. W Ap 21,1–4 nadzieja nowego stworzenia wiąże się z ustaniem cierpienia. Tekst nie stanowi kalendarza współczesnych wydarzeń. W ćwiczeniu należy wskazać powiązania z Iz 65,17–19 i odróżnić obserwację literacką od spekulacji.
 
 
@@ -191,6 +226,11 @@ Apokalipsa łączy formę listu, proroctwa i literatury apokaliptycznej. Obrazy 
 **Ćwiczenie:** Rozpoznaj starotestamentowe aluzje w wybranym obrazie.
 
 ### 11. Natchnienie i interpretacja
+
+#### Materiał do analizy — The Art of Biblical Poetry
+
+[The Art of Biblical Poetry](https://bibleproject.com/videos/art-biblical-poetry/) — BibleProject, indywidualna strona filmu; anglojęzyczne metadane, język audio niezweryfikowany. Sprawdzenie adresu i opisu w publicznym indeksie: 02.12.2026. Pełnego nagrania nie odsłuchano; napisy i warunki ponownego użycia niepotwierdzone. Materiał niezależnej organizacji edukacji biblijnej, nie akt Magisterium; interpretacje należy porównać z tekstem Pisma, Dei Verbum 12 i KKK 109–119, nie utożsamiając ich z autorskim kodeksem. Zadanie: W Ps 114 wskaż personifikację i paralelizm; wyjaśnij ich funkcję bez literalizowania obrazów.
+
 
 **Analiza zastosowania:** Natchnienie nie oznacza, że każdy fragment należy czytać jako wypowiedź z zakresu współczesnych nauk przyrodniczych. Dei Verbum 11–12 łączy prawdę Pisma z celem zbawczym oraz koniecznością uwzględniania gatunków. Analiza powinna rozpoznać intencję autora i funkcję tekstu, zanim sformułuje się wniosek teologiczny.
 
@@ -406,6 +446,11 @@ Tradycyjny model lectio divina obejmuje czytanie, medytację, modlitwę i kontem
 
 
 ### 26. Geografia i historia narracji biblijnej
+
+#### Materiał do analizy — Setting in Biblical Narrative
+
+[Setting in Biblical Narrative](https://bibleproject.com/videos/setting-biblical-narrative/) — BibleProject, indywidualna strona filmu; anglojęzyczne metadane, język audio niezweryfikowany. Sprawdzenie adresu i opisu w publicznym indeksie: 02.12.2026. Pełnego nagrania nie odsłuchano; napisy i warunki ponownego użycia niepotwierdzone. Materiał niezależnej organizacji edukacji biblijnej, nie akt Magisterium; interpretacje należy porównać z tekstem Pisma, Dei Verbum 12 i KKK 109–119, nie utożsamiając ich z autorskim kodeksem. Zadanie: Porównaj znaczenie pustyni w Wj 16 i Mt 4; odróżnij geografię od funkcji narracyjnej.
+
 
 **Warsztat specjalistyczny:** Mapa biblijna powinna oznaczać różnicę między lokalizacją poświadczoną a hipotetyczną rekonstrukcją. W analizie podróży Pawła uczestnik porównuje kolejność miejsc w Dziejach Apostolskich z geografią świata śródziemnomorskiego. Nie utożsamia współczesnych granic państw z granicami starożytnych prowincji.
 
