@@ -328,6 +328,11 @@ Septuaginta jest nazwą starożytnej greckiej tradycji przekładowej ksiąg żyd
 
 ### 15. Sens dosłowny i duchowy
 
+![Sens dosłowny i duchowy: Ustal gatunek i kontekst; Rozpoznaj sens dosłowny; Odczytaj w jedności Pisma; Rozważ zastosowanie duchowe.](assets/02_01_15_warsztat.svg)
+
+**Interpretacja schematu:** Porównaj z KKK 115–119; sens duchowy nie unieważnia sensu dosłownego. Kolejność czynności stanowi pomoc do ćwiczenia, nie samodzielną normę prawną ani doktrynalną.
+
+
 **Rozwinięcie specjalistyczne:** Cztery sensy Pisma nie stanowią czterech niezależnych tekstów. W tradycji katolickiej sens duchowy opiera się na dosłownym. Przykładowo opis wyjścia z Egiptu ma własną strukturę narracyjną; jego chrześcijańskie odczytanie chrzcielne znajduje podstawę w 1 Kor 10. Wniosek moralny może dotyczyć wyzwolenia z niewoli grzechu, lecz nie powinien usuwać historycznego i żydowskiego kontekstu opowiadania. Uczestnik oznacza każdy poziom interpretacji osobno.
 
 
@@ -501,6 +506,11 @@ Autorzy Nowego Testamentu wykorzystują teksty wcześniejsze w argumentacji i in
 
 ### 29. Rozróżnienie przekładu i parafrazy
 
+![Przekład a parafraza: Wskaż tekst i wydanie; Porównaj dwa przekłady; Oznacz własne uproszczenia; Sprawdź zachowanie znaczenia.](assets/02_01_29_warsztat.svg)
+
+**Interpretacja schematu:** Parafrazy nie przedstawiaj jako dosłownego cytatu z Biblii. Kolejność czynności stanowi pomoc do ćwiczenia, nie samodzielną normę prawną ani doktrynalną.
+
+
 #### Przekład biblijny a parafraza katechetyczna
 
 Tłumaczenie biblijne jest świadectwem pracy nad tekstem źródłowym, natomiast parafraza jest przekształceniem jego sensu dla określonej grupy odbiorców. Parafraza może ułatwiać dydaktykę, ale nie wolno jej oznaczać cudzysłowem i przypisem jako dosłownego brzmienia wersetu. Dla podstawowych słów teologicznych, takich jak *pistis*, *charis*, *metanoia* czy *diathēkē*, zakres znaczeniowy wyznacza konkretny kontekst zdania, nie pojedyncza popularna definicja słownikowa.
@@ -651,7 +661,7 @@ Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych 
 
 ### Stan jakości — audyt 2026-12-02
 
-- **Stan pliku:** aktualne liczniki znajdują się w spisie treści kursu; 31 numerowanych zagadnień, co najmniej 10 tabel, 3 schematy Mermaid i 3 grafiki SVG.
+- **Stan pliku:** aktualne liczniki znajdują się w spisie treści kursu; 31 numerowanych zagadnień, co najmniej 10 tabel, 3 schematy Mermaid i 5 grafik SVG.
 - **Materiały:** 18 unikatowych bezpośrednich adresów publikacji (YouTube: 1, Vimeo: 0, indywidualne strony filmów BibleProject: 17). Licznik adresów nie jest dowodem pełnej recenzji ani odrębności treści nagrań. Nowe metadane sprawdzono 02.12.2026 w publicznym indeksie; pełny odsłuch, napisy i licencje pozostają otwarte. Osiągnięto ilościowy próg adresów, nie zatwierdzono publikacji.
 - **Objętość:** próg 50 000 znaków całego pliku osiągnięty; nie oznacza to niezależnej recenzji ani pomiaru wyłącznie tekstu merytorycznego.
 - **Źródła i multimedia:** metadane, dostępność, dokładne odniesienia do tez i prawa autorskie wymagają kontroli; nie oznaczono pełnej recenzji jako ukończonej.
