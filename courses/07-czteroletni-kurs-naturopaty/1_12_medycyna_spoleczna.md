@@ -235,3 +235,88 @@ flowchart TD
  D[Wiek] --> A
  D --> C
 ```
+
+## 1.12.7. Ubóstwo i zdrowie
+
+### Podstawy
+
+Ubóstwo ogranicza zasoby materialne potrzebne do utrzymania zdrowia, w tym ogrzewanie, żywność, transport i dostęp do opieki. Ubóstwo względne i deprywacja materialna mierzą różne aspekty sytuacji.
+
+### Interpretacja
+
+Choroba może obniżać zdolność do pracy, a niedostatek zwiększać ekspozycje i utrudniać leczenie. Mechanizm ma charakter sprzężenia zwrotnego.
+
+### Studium przypadku
+
+Pacjent nie wykupuje leku z powodu kosztów. Należy ustalić barierę bez osądzania i skierować do lekarza lub farmaceuty w celu oceny dostępnych rozwiązań.
+
+### Warsztat
+
+Zaprojektuj ścieżkę wsparcia obejmującą zgodę pacjenta, pomoc społeczną i kontakt z POZ.
+
+### Pytanie kontrolne
+
+Czy edukacja wystarczy do usunięcia bariery finansowej? Nie, potrzebne mogą być działania materialne i organizacyjne.
+
+### Bezpieczeństwo
+
+Nie zalecaj samodzielnego zmniejszania dawek ani zastępowania leków suplementami.
+
+## 1.12.8. Wykształcenie i kompetencje zdrowotne
+
+### Podstawy
+
+Kompetencje zdrowotne obejmują zdolność uzyskiwania, rozumienia, oceniania i stosowania informacji zdrowotnych. Zależą również od czytelności systemu opieki.
+
+### Interpretacja
+
+Poziom wykształcenia nie jest równoważny kompetencjom zdrowotnym. Stres, język i złożoność instrukcji mogą utrudniać zrozumienie każdej osobie.
+
+### Studium przypadku
+
+Pacjent myli dawkowanie dwóch preparatów. Zastosuj prosty język i metodę teach-back, a rozbieżności przekaż uprawnionemu specjaliście.
+
+### Warsztat
+
+Przepisz instrukcję profilaktyczną na prosty język, zachowując znaczenie i ostrzeżenia.
+
+### Pytanie kontrolne
+
+Na czym polega teach-back? Pacjent własnymi słowami przedstawia ustalenia, a edukator sprawdza skuteczność komunikacji.
+
+### Bezpieczeństwo
+
+Nie traktuj trudności w rozumieniu jako braku inteligencji lub zgody na leczenie.
+
+## 1.12.9. Zatrudnienie i zdrowie
+
+### Podstawy
+
+Warunki zatrudnienia wpływają na zdrowie poprzez ekspozycje fizyczne, chemiczne, psychospołeczne, dochody i organizację czasu pracy.
+
+### Interpretacja
+
+Efekt zdrowego pracownika może zaniżać obserwowane ryzyko zawodowe, ponieważ osoby chore częściej opuszczają zatrudnienie.
+
+### Studium przypadku
+
+Pracownicy zmianowi zgłaszają senność i trudności w regeneracji. Ocena obejmuje harmonogram, bezpieczeństwo pracy i potrzebę konsultacji medycznej.
+
+### Warsztat
+
+Przygotuj mapę zagrożeń i zastosuj hierarchię kontroli: eliminacja, substytucja, środki techniczne, organizacyjne i ochrony indywidualnej.
+
+### Pytanie kontrolne
+
+Dlaczego środki ochrony indywidualnej są ostatnim poziomem hierarchii? Zależą od prawidłowego stosowania i nie eliminują źródła zagrożenia.
+
+### Bezpieczeństwo
+
+Nie wydawaj orzeczeń o zdolności do pracy poza posiadanymi uprawnieniami.
+
+```mermaid
+flowchart TD
+ A[Bariera dostępu] --> B[Identyfikacja przyczyny]
+ B --> C[Wsparcie materialne lub organizacyjne]
+ C --> D[Ocena dostępności]
+```
