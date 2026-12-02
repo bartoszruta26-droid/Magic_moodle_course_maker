@@ -2863,6 +2863,37 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `51_10_mistagogia_po_pierwszej_komunii.md`
 - Status: do opracowania
 
+#### 51.11. Tożsamość ministranta słowa i ustanowionego lektora
+- Plik: `51_11_tozsamosc_ministranta_slowa_i_ustanowionego_lektora.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+- Ramy doktrynalne i kanoniczne: KPK kan. 230; OWMR 99, 194–198; Spiritus Domini. Pierwsza Komunia nie ustanawia lektora; odróżnić czasowe powierzenie czytania od ustanowienia do posługi.
+
+
+#### 51.12. Formacja biblijna, duchowa i liturgiczna lektora
+- Plik: `51_12_formacja_biblijna_duchowa_i_liturgiczna_lektora.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+
+
+#### 51.13. Lekcjonarz, rok liturgiczny i przygotowanie czytań
+- Plik: `51_13_lekcjonarz_rok_liturgiczny_i_przygotowanie_czytan.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+
+
+#### 51.14. Dykcja, oddech, akcent, interpretacja i proklamacja słowa Bożego
+- Plik: `51_14_dykcja_oddech_akcent_interpretacja_i_proklamacja_slowa_bozego.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+
+
+#### 51.15. Posługa lektora podczas liturgii i poza nią – granice kompetencji
+- Plik: `51_15_posluga_lektora_podczas_liturgii_i_poza_nia_granice_kompetencji.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+
+
+#### 51.16. Warsztaty proklamacji, praktyka nadzorowana i ocena gotowości lektora
+- Plik: `51_16_warsztaty_proklamacji_praktyka_nadzorowana_i_ocena_gotowosci_lektora.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+
+
 ## Tom 5
 
 ## Moduł 12. Pokuta
@@ -5895,7 +5926,7 @@ Obowiązuje procedura czterech przebiegów opisana poniżej.
 
 ## Standard jakości i cztery przebiegi sekwencyjne
 
-Standard docelowy dla samodzielnego opracowania dydaktycznego (lekcji NN_PP); jednostki wewnętrzne nie zmieniają numeracji 116 rozdziałów i 1365 pozycji programu. Interpretacja zakresu do potwierdzenia przez autora programu.
+Standard docelowy dla samodzielnego opracowania dydaktycznego (lekcji NN_PP); jednostki wewnętrzne nie zmieniają numeracji 116 rozdziałów i 1371 pozycji programu. Interpretacja zakresu do potwierdzenia przez autora programu.
 
 | Parametr | Standard |
 |---|---|
