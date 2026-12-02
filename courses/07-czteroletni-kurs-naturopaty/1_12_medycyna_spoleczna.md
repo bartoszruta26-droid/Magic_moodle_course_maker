@@ -562,3 +562,35 @@ Czy wszystkie osoby starsze potrzebują takiego samego programu? Nie, decydują 
 ### Bezpieczeństwo
 
 Nagłe splątanie lub nowa utrata samodzielności wymagają oceny medycznej; nie przypisuj ich automatycznie starzeniu.
+
+## 1.12.19. Zdrowie psychiczne populacji
+
+### Podstawy
+
+Zdrowie psychiczne jest związane z indywidualnymi i społecznymi czynnikami ochronnymi oraz zagrożeniami. Profilaktyka uniwersalna kierowana jest do całej populacji, selektywna do grup podwyższonego ryzyka, a wskazująca do osób z wczesnymi objawami.
+
+### Interpretacja
+
+Wyniki ankiet objawowych zależą od narzędzia, progu i sposobu doboru próby. Nie należy utożsamiać dodatniego przesiewu z rozpoznaniem klinicznym.
+
+### Studium przypadku
+
+W zakładzie pracy wzrasta absencja z powodu problemów psychicznych. Oceń organizację pracy, poufność danych i możliwości profesjonalnego wsparcia.
+
+### Warsztat
+
+Zaproponuj interwencję ograniczającą zagrożenia organizacyjne oraz miernik dostępności pomocy.
+
+### Pytanie kontrolne
+
+Dlaczego wyłącznie trening odporności psychicznej może być niewystarczający? Nie usuwa źródeł przewlekłego stresu organizacyjnego.
+
+### Bezpieczeństwo
+
+Przy bezpośrednim zagrożeniu samobójczym zapewnij pilną pomoc; nie zastępuj leczenia psychiatrycznego technikami relaksacji.
+
+| Poziom profilaktyki | Populacja | Przykład |
+|---|---|---|
+| Uniwersalna | Wszyscy | Poprawa warunków pracy |
+| Selektywna | Grupy ryzyka | Wsparcie opiekunów |
+| Wskazująca | Wczesne objawy | Skierowanie do oceny specjalistycznej |
