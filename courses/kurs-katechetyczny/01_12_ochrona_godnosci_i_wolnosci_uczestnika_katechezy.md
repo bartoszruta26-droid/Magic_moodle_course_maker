@@ -323,6 +323,17 @@ Plan obejmuje zabezpieczenie uczestników, ustalenie zakresu odpowiedzialności,
 
 ### 26. Rozdzielenie funkcji ochronnych i dydaktycznych
 
+#### Procedura zarządzania konfliktem interesów
+
+Rozdzielenie funkcji dydaktycznej i ochronnej jest szczególnie ważne, gdy osoba prowadząca zajęcia jednocześnie ocenia uczestnika, organizuje jego dopuszczenie do kolejnych etapów formacji i przyjmuje skargi. Taka kumulacja kompetencji może zniechęcać do zgłaszania nieprawidłowości nawet wtedy, gdy nie stwierdzono faktycznego odwetu. Organizacja powinna zapewnić alternatywny kanał kontaktu, znany uczestnikom przed rozpoczęciem zajęć.
+
+W polskim porządku prawnym należy sprawdzić zakres obowiązków wynikających z art. 22b–22c ustawy z 13 maja 2016 r. o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich. Standardy ochrony małoletnich nie są wyłącznie deklaracją etyczną: obejmują między innymi zasady bezpiecznych relacji, procedury interwencji i udostępnianie standardów. Aktualne brzmienie przepisów oraz ich zastosowanie do konkretnej organizacji wymagają odrębnej weryfikacji prawnej.
+
+**Przypadek:** rodzic zgłasza, że prowadzący grozi dziecku wykluczeniem z zajęć za zgłoszenie niewłaściwego zachowania. Osoba przyjmująca zgłoszenie powinna zabezpieczyć możliwość dalszego bezpiecznego uczestnictwa, przekazać sprawę zgodnie z procedurą i nie wymagać konfrontacji dziecka z osobą wskazaną w zgłoszeniu. Należy odróżnić środki tymczasowe od końcowego ustalenia odpowiedzialności.
+
+**Ćwiczenie:** opracuj mapę odpowiedzialności dla organizacji zatrudniającej dwóch katechetów. Uwzględnij zastępstwo, zewnętrzny kanał zgłoszeń, zasady ograniczonego dostępu do dokumentacji i sposób poinformowania rodziców. Oceń, czy procedura działa również wtedy, gdy zgłoszenie dotyczy osoby kierującej organizacją.
+
+
 **Warsztat specjalistyczny:** Rozdzielenie funkcji ogranicza konflikt interesów. Osoba przyjmująca zgłoszenie powinna znać drogę przekazania sprawy niezależnemu podmiotowi. W małej organizacji może być potrzebny kontakt zewnętrzny. Procedura wewnętrzna nie zastępuje obowiązków ustawowych.
 
 
