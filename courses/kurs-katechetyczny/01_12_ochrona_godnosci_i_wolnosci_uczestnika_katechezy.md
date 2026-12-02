@@ -626,7 +626,7 @@ Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych 
 ### Stan jakości — audyt 2026-12-02
 
 - **Stan pliku:** aktualne liczniki znajdują się w spisie treści kursu; 31 numerowanych zagadnień, co najmniej 10 tabel, 3 schematy Mermaid i 3 grafiki SVG.
-- **Materiały:** 3 bloków „Materiał do analizy” — licznik nie jest równoważny liczbie unikatowych, zweryfikowanych filmów ani minimum dziesięciu zasobów.
+- **Materiały:** 10 unikatowych bezpośrednich adresów publikacji (YouTube: 5, Vimeo: 5, indywidualne strony filmów BibleProject: 0). Licznik adresów nie jest dowodem pełnej recenzji ani odrębności treści nagrań. Nowe metadane sprawdzono 02.12.2026 w publicznym indeksie; pełny odsłuch, napisy i licencje pozostają otwarte. Osiągnięto ilościowy próg adresów, nie zatwierdzono publikacji.
 - **Objętość:** próg 50 000 znaków całego pliku osiągnięty; nie oznacza to niezależnej recenzji ani pomiaru wyłącznie tekstu merytorycznego.
 - **Źródła i multimedia:** metadane, dostępność, dokładne odniesienia do tez i prawa autorskie wymagają kontroli; nie oznaczono pełnej recenzji jako ukończonej.
 - **Walidacja techniczna:** nie uruchomiono importu Moodle, kontroli SVG w przeglądarce ani renderingu wszystkich diagramów Mermaid.
