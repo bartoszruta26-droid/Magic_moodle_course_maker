@@ -70,6 +70,11 @@ KPK kan. 780 zobowiązuje ordynariuszy miejsca do troski o właściwe przygotowa
 
 ### 4. Posługa ustanowiona i funkcja wykonywana
 
+#### Materiał do analizy — formacja katechetów
+
+[Training Workshop: Catechist and their formation. Chapters III and IV Directory for Catechesis](https://www.youtube.com/watch?v=lvD7_gebf58) — Comisión Arquidiocesana Catequesis, 14.01.2021. Warsztat dotyczący tożsamości i formacji katechetów według rozdziałów III i IV Dyrektorium. Język nagrania niepotwierdzony (tytuł i opis w indeksie angielskie). Metadane sprawdzono 2.12.2026; odsłuch, napisy, licencja i możliwość osadzenia pozostają do sprawdzenia. Zadanie: na podstawie Dyrektorium sporządź macierz trzech wymiarów formacji (być, wiedzieć, umieć działać), przypisz każdemu obserwowalny efekt i metodę oceny. Oddziel kompetencje od formalnego powierzenia posługi; po odsłuchaniu wskaż fragmenty nagrania wspierające wnioski.
+
+
 **Pogłębienie analityczne:** Posługa ustanowiona katechety i wykonywanie zadań katechetycznych nie są pojęciami tożsamymi. Należy sprawdzić właściwe normy i dokumenty powierzenia funkcji.
 
 #### Tabela. Role i uprawnienia
@@ -656,7 +661,7 @@ Usunięto katalogi, strony główne i niepotwierdzone nagrania z zestawu dydakty
 | Mermaid | 6 diagramów | Test renderowania |
 | Studia przypadków | 15 fikcyjnych kazusów | Recenzja procedur ochrony |
 | Bibliografia | 25 źródeł i opracowań | Sprawdzenie wydań i linków |
-| Multimedia | 20 zasobów; większość portale | Weryfikacja pojedynczych filmów |
+| Multimedia | 4 unikatowe bezpośrednie adresy YouTube | Pełna recenzja i uzupełnienie do minimum 10 |
 | Moodle | Bez testu importu | Test środowiska docelowego |
 | Doktryna a kodeks autorski | Jawne rozróżnienie | Sprawdzić odesłania |
 | Numeracja | 1.10 spójna z course.md | Wstawić odnośnik w spisie |
