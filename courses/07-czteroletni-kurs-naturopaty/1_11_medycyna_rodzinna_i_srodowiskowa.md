@@ -39,6 +39,20 @@ Oceniaj bezpieczeństwo i autonomię, nie zgodność rodziny z wybranym modelem 
 
 ## 1.11.2. Podstawowa opieka zdrowotna i ciągłość
 
+### Warsztat multimedialny WHO
+
+[What is primary health care?](https://www.youtube.com/watch?v=_EXy9DTDJu8) — oficjalny kanał WHO, metadane sprawdzone 2.12.2026, odtwarzania nie testowano.
+
+Porównaj szeroką koncepcję PHC z organizacją POZ w Polsce.
+
+```mermaid
+flowchart TD
+ A[Podstawowa opieka zdrowotna] --> B[Świadczenia zintegrowane]
+ A --> C[Działania międzysektorowe]
+ A --> D[Udział społeczności]
+```
+
+
 ### Pogłębienie kliniczne — Ciągłość opieki po hospitalizacji
 
 Przejście między szpitalem a domem zwiększa ryzyko rozbieżności w listach leków i zaleceniach. W dokumentacji należy odróżnić leki faktycznie przyjmowane od zapisanych w wypisie, ustalić datę dokumentu oraz wskazać osobę odpowiedzialną za wyjaśnienie rozbieżności. Naturopata może pomóc uporządkować informacje, lecz nie rozstrzyga samodzielnie o dawkowaniu.
