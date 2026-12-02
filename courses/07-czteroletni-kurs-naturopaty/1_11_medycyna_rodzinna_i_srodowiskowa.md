@@ -1303,6 +1303,20 @@ Nie potwierdzaj choroby zawodowej bez właściwej procedury.
 
 ## 1.11.36. Zdrowie szkoły i społeczności
 
+### Warsztat multimedialny WHO
+
+[Primary health care: Bringing health services closer to communities](https://www.youtube.com/watch?v=_htX-EdAyuc) — oficjalny kanał WHO, metadane sprawdzone 2.12.2026, odtwarzania nie testowano.
+
+Zidentyfikuj bariery transportowe, ekonomiczne i komunikacyjne. Zaproponuj mierniki dostępności.
+
+```mermaid
+flowchart LR
+ A[Potrzeby społeczności] --> B[Mapa barier dostępu]
+ B --> C[Plan lokalnego wsparcia]
+ C --> D[Ocena dostępności]
+```
+
+
 ### Pogłębienie kliniczne — Zdrowie w środowisku szkolnym
 
 Podejście szkoły promującej zdrowie obejmuje organizację środowiska, edukację i współpracę ze społecznością. Skuteczność interwencji zależy od dostępności dla dzieci z niepełnosprawnościami oraz od uczestnictwa uczniów. Dane o zdrowiu powinny być zbierane proporcjonalnie do celu i chronione przed nieuprawnionym ujawnieniem.
