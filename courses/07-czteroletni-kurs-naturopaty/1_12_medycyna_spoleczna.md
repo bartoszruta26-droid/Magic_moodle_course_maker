@@ -852,3 +852,39 @@ Czy wystąpienie zakażenia u osoby zaszczepionej dowodzi nieskuteczności szcze
 ### Bezpieczeństwo
 
 Kwalifikacja i przeciwwskazania wymagają oceny przez uprawniony personel. Nie przedstawiaj preparatów naturalnych jako zamiennika szczepień.
+
+## 1.12.29. Promocja zdrowia
+
+### Podstawy
+
+Promocja zdrowia zwiększa możliwości ludzi i społeczności w zakresie kontroli nad determinantami zdrowia. Karta Ottawska wyróżnia budowanie polityki prozdrowotnej, tworzenie środowisk wspierających, wzmacnianie działań społeczności, rozwijanie umiejętności osobistych i reorientację usług zdrowotnych.
+
+### Interpretacja
+
+Edukacja jest jednym z narzędzi promocji zdrowia. Skuteczność działań zależy również od zasobów, dostępności infrastruktury i możliwości realnego wyboru. Kampania informacyjna bez zmiany barier może zwiększyć nierówności.
+
+### Studium przypadku
+
+Gmina zachęca mieszkańców do ruchu, lecz osiedle nie ma bezpiecznych chodników. Projekt powinien uwzględnić warunki przestrzenne, potrzeby osób o ograniczonej mobilności i opinię mieszkańców.
+
+### Warsztat
+
+Opracuj miniaturowy model logiczny interwencji: zasoby, działania, produkty, rezultaty krótkoterminowe i długoterminowe. Dobierz miernik uczestnictwa oraz dostępności.
+
+### Pytanie kontrolne
+
+Dlaczego liczba rozdanych ulotek nie jest miarą poprawy zdrowia? Jest produktem działania, nie jego wynikiem zdrowotnym.
+
+### Bezpieczeństwo
+
+Unikaj obietnic całkowitego zapobiegania chorobom i przekazów obwiniających osoby chore.
+
+```mermaid
+flowchart LR
+ A[Zasoby] --> B[Działania]
+ B --> C[Produkty]
+ C --> D[Rezultaty krótkoterminowe]
+ D --> E[Wyniki zdrowotne]
+ F[Warunki społeczne] --> D
+ F --> E
+```
