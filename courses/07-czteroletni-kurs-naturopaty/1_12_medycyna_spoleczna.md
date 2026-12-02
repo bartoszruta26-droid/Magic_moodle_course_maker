@@ -654,3 +654,29 @@ flowchart TD
  B -->|Nie| D[Uzgodnienie bezpiecznej ścieżki wsparcia]
  D --> E[Kontakt ze specjalistyczną instytucją]
 ```
+
+## 1.12.22. Zdrowie reprodukcyjne
+
+### Podstawy
+
+Zdrowie reprodukcyjne obejmuje dobrostan fizyczny, psychiczny i społeczny związany z rozrodem. Dostęp do rzetelnej edukacji, opieki przedkoncepcyjnej i świadczeń medycznych wpływa na wyniki zdrowotne.
+
+### Interpretacja
+
+Wskaźniki populacyjne należy analizować według wieku, dostępności usług i uwarunkowań ekonomicznych. Decyzje osobiste wymagają poszanowania autonomii oraz świadomej zgody.
+
+### Studium przypadku
+
+Osoba planująca ciążę przyjmuje kilka suplementów i leków. Zalecana jest konsultacja przedkoncepcyjna w celu oceny bezpieczeństwa preparatów.
+
+### Warsztat
+
+Przygotuj neutralną informację o ścieżkach opieki przedkoncepcyjnej, prenatalnej i poporodowej.
+
+### Pytanie kontrolne
+
+Czy wskaźnik dzietności jest miernikiem indywidualnego zdrowia reprodukcyjnego? Nie, zależy także od warunków społecznych i decyzji życiowych.
+
+### Bezpieczeństwo
+
+Nie zalecaj odstawiania farmakoterapii w związku z planowaną ciążą bez konsultacji lekarskiej.
