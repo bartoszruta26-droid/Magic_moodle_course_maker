@@ -246,6 +246,11 @@ Uczestnik może poprawnie przedstawić naukę, której osobiście nie podziela. 
 
 ### 13. Rozróżnienie dialogu religijnego i negocjacji doktrynalnej
 
+#### Materiał do analizy
+
+[Steps in Interreligious Dialogue, Part I](https://www.youtube.com/watch?v=B6rKqsYPM1k) — USCCB, 27.08.2015, angielski. Anthony Cirelli omawia działalność Pawła VI po Nostra aetate. Zadanie: zestaw opis historyczny z Nostra aetate 2 i wskaż różnicę między dialogiem a uzgodnieniem doktrynalnym. Kryterium oceny: dwa poprawnie przypisane twierdzenia i jedna granica wnioskowania. Tytuł, wydawca, data i opis potwierdzone w indeksie wyszukiwarki 2.12.2026; pełny odsłuch i dostępność odtwarzania niepotwierdzone.
+
+
 **Rozwinięcie specjalistyczne:** Dialog można zaplanować w trzech fazach: rekonstrukcji stanowiska, identyfikacji różnicy i ustaleniu dalszych pytań. Przykładowo rozmowa o Eucharystii rozpoczyna się od definicji używanych przez konkretne wspólnoty. Następnie uczestnicy wskazują, czy spór dotyczy obecności Chrystusa, ofiary, urzędu czy warunków uczestnictwa. Dopiero wtedy można ocenić argumenty. Wspólne sformułowanie pytania jest wartościowym rezultatem nawet wtedy, gdy nie uzyskano zgodności doktrynalnej.
 
 
@@ -404,6 +409,11 @@ W porównaniu tradycji chrześcijańskich należy zacząć od tekstu Mt 28,19 or
 | Przypadek wątpliwy | KPK 869 | Wymaga ustalenia faktów |
 
 ### 27. Spotkanie z przedstawicielem innej wspólnoty
+
+#### Materiał do analizy
+
+[Pope's Catechesis 2025-10-29 on the 60th anniversary of NOSTRA AETATE](https://www.youtube.com/watch?v=mWDwDxGqIxg) — En ti confío, 29.10.2025, retransmisja dzięki Vatican News; język nagrania wymaga potwierdzenia odsłuchem. Zadanie: porównaj wypowiedź z tekstem deklaracji soborowej i oddziel treść nauczania od komentarza wydawcy. Nie traktuj retransmisji jako samodzielnego dokumentu Magisterium. Tytuł, wydawca, data i opis potwierdzone w indeksie wyszukiwarki 2.12.2026; pełny odsłuch i dostępność odtwarzania niepotwierdzone.
+
 
 #### Materiał do analizy
 
