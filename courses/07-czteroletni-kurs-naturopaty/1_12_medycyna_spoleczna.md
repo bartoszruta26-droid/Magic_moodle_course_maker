@@ -732,3 +732,29 @@ Czy dodatni wynik przesiewu jest rozpoznaniem? Nie, zwykle wymaga dalszej diagno
 ### Bezpieczeństwo
 
 Osób z objawami alarmowymi nie kieruj wyłącznie do rutynowego przesiewu; potrzebują oceny diagnostycznej.
+
+## 1.12.25. Profilaktyka trzeciorzędowa
+
+### Podstawy
+
+Profilaktyka trzeciorzędowa ogranicza skutki rozpoznanej choroby, powikłania i utratę funkcjonowania. Obejmuje rehabilitację, edukację i wspieranie realizacji uzgodnionego planu leczenia.
+
+### Interpretacja
+
+Miarą efektu może być uczestnictwo, sprawność lub częstość powikłań, zależnie od celu. Poprawa parametru laboratoryjnego nie zawsze przekłada się na poprawę jakości życia.
+
+### Studium przypadku
+
+Osoba po udarze chce odzyskać zdolność samodzielnych zakupów. Zespół ustala cele funkcjonalne i ocenia bariery transportowe oraz ruchowe.
+
+### Warsztat
+
+Sformułuj cel SMART dotyczący uczestnictwa i uzgodnij sposób pomiaru z pacjentem.
+
+### Pytanie kontrolne
+
+Czym różni się profilaktyka trzeciorzędowa od pierwotnej? Dotyczy ograniczania następstw istniejącej choroby.
+
+### Bezpieczeństwo
+
+Program wspomagający nie zastępuje indywidualnie dobranej rehabilitacji ani leczenia przyczynowego.
