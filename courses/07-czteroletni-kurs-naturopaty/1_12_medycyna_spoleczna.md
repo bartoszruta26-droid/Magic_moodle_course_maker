@@ -346,3 +346,29 @@ Dlaczego samo malowanie ścian nie rozwiązuje problemu wilgoci? Nie usuwa źró
 ### Bezpieczeństwo
 
 Przy podejrzeniu zatrucia CO opuść miejsce i wezwij pomoc; nie wracaj bez zgody służb.
+
+## 1.12.11. Bezpieczeństwo żywnościowe
+
+### Podstawy
+
+Bezpieczeństwo żywnościowe oznacza stabilny dostęp fizyczny i ekonomiczny do odpowiedniej, bezpiecznej żywności. Nie jest tożsamy z bezpieczeństwem sanitarnym produktu.
+
+### Interpretacja
+
+Ograniczony budżet może wymuszać pomijanie posiłków, ograniczenie różnorodności i wybór produktów o dłuższej trwałości. Sam BMI nie wykrywa niedoboru zasobów.
+
+### Studium przypadku
+
+Senior rezygnuje z zakupów z powodu trudności w poruszaniu się. Rozważ transport, dostawy, pomoc żywnościową i ocenę stanu odżywienia przez specjalistę.
+
+### Warsztat
+
+Zaplanuj trzy wykonalne działania zwiększające dostęp do żywności bez narzucania kosztownych suplementów.
+
+### Pytanie kontrolne
+
+Czy nadwaga wyklucza brak bezpieczeństwa żywnościowego? Nie.
+
+### Bezpieczeństwo
+
+Nie zalecaj restrykcyjnych diet osobom zagrożonym niedożywieniem bez odpowiedniej oceny.
