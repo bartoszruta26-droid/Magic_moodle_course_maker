@@ -791,3 +791,38 @@ Nie odradzaj badań zaleconych przez specjalistę bez wyjaśnienia wskazania i k
 | Wtórna | Wczesne wykrywanie | Uzasadniony przesiew |
 | Trzeciorzędowa | Ograniczenie następstw | Rehabilitacja |
 | Czwartorzędowa | Ograniczenie szkód medykalizacji | Ocena zasadności testów |
+
+## 1.12.27. Programy przesiewowe
+
+### Podstawy
+
+Program przesiewowy powinien mieć określoną populację, wiarygodne narzędzie, dostępną diagnostykę potwierdzającą oraz ścieżkę leczenia. Ocenia się zarówno korzyści, jak i szkody całego programu.
+
+### Interpretacja
+
+Przy częstości choroby 1%, czułości 90% i swoistości 95% wśród 10 000 osób wystąpi 90 wyników prawdziwie dodatnich oraz 495 fałszywie dodatnich. Dodatnia wartość predykcyjna wynosi około 15,4%.
+
+### Studium przypadku
+
+Uczestnik uzyskuje dodatni wynik przesiewu i odczuwa lęk. Wyjaśnij różnicę między wynikiem przesiewowym a rozpoznaniem i wskaż ścieżkę potwierdzenia.
+
+### Warsztat
+
+Sporządź tabelę 2 × 2 dla przykładu i oblicz ujemną wartość predykcyjną: 9405/(9405+10), około 99,89%.
+
+### Pytanie kontrolne
+
+Dlaczego wartość predykcyjna zależy od częstości choroby? Przy rzadkiej chorobie fałszywie dodatnie wyniki mogą przeważać nad prawdziwie dodatnimi.
+
+### Bezpieczeństwo
+
+Nie stosuj przesiewu poza zwalidowanymi wskazaniami ani nie obiecuj całkowitego wykluczenia choroby po wyniku ujemnym.
+
+```mermaid
+flowchart TD
+ A[Populacja kwalifikowana] --> B[Świadoma decyzja]
+ B --> C[Badanie przesiewowe]
+ C -->|Dodatni| D[Diagnostyka potwierdzająca]
+ C -->|Ujemny| E[Informacja o dalszej profilaktyce]
+ D --> F[Postępowanie według rozpoznania]
+```
