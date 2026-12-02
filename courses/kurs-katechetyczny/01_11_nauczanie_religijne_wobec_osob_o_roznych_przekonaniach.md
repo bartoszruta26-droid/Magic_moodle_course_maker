@@ -49,6 +49,11 @@ Dignitatis humanae 2 i 10 oraz KPK kan. 748 §2 wykluczają przymuszanie do przy
 
 ### 3. Dialog ekumeniczny
 
+#### Materiał do analizy — Vimeo
+
+[Nostra aetate: The Leaven of Good – Part 2](https://vimeo.com/232948009) — Dicastery InterreligiousDialogue. Zakres według opisu wydawcy: Rozwój dialogu od 1965 r.. Język metadanych: angielski; język audio i napisy niepotwierdzone. Zadanie po obejrzeniu: Sporządź oś trzech zmian historycznych; odróżnij dialog międzyreligijny od ekumenizmu i wskaż podstawę w Nostra aetate 2 oraz Unitatis redintegratio 4. Metadane publikacji sprawdzone w indeksie 2.12.2026; odtwarzanie, pełna recenzja i licencja niezweryfikowane. Materiał pomocniczy, nie samodzielna norma doktrynalna.
+
+
 **Rozwinięcie źródłowe i praktyczne:** W dialogu ekumenicznym należy rozróżnić jedność już istniejącą, cel pełnej jedności i konkretne działania możliwe obecnie. Dokument Baptism, Eucharist and Ministry z 1982 r. stanowi ważny tekst konwergencji, ale nie jest automatycznie wiążącym wyznaniem wszystkich Kościołów. Uczestnik porównuje fragment dokumentu z Unitatis redintegratio 22 i zaznacza różnicę między wspólnym językiem a pełną zgodnością norm sakramentalnych.
 
 
@@ -170,6 +175,11 @@ Unitatis redintegratio 11 mówi o hierarchii prawd ze względu na ich związek z
 
 ### 9. Język i stereotypy
 
+#### Materiał do analizy — Vimeo
+
+[Documentary Film as Interreligious Dialogue by Jenn Lindsay and Becca Proietti (Video Abstract)](https://vimeo.com/1195378988) — So Fare Films. Zakres według opisu wydawcy: Film dokumentalny a stereotypy religijne. Język metadanych: angielski; język audio i napisy niepotwierdzone. Zadanie po obejrzeniu: Porównaj opis badania z artykułem DOI 10.3390/rel14030293; wskaż ograniczenia wnioskowania o zmianie postaw. Metadane publikacji sprawdzone w indeksie 2.12.2026; odtwarzanie, pełna recenzja i licencja niezweryfikowane. Materiał pomocniczy, nie samodzielna norma doktrynalna.
+
+
 **Analiza zastosowania:** Stereotyp może mieć postać pozornie pozytywną, np. przypisywanie wszystkim członkom grupy szczególnej duchowości. Takie uogólnienie również ogranicza indywidualność. W analizie wypowiedzi należy rozpoznać zakres kwantyfikatora, źródło danych oraz wyjątki. Poprawiona wypowiedź powinna wskazywać konkretny dokument lub badanie, a nie cechę przypisywaną wszystkim osobom.
 
 
@@ -178,6 +188,11 @@ Sformułowania zbiorowe typu «wszyscy wyznawcy» często pomijają różnorodno
 **Ćwiczenie:** Popraw pięć stereotypowych zdań, zastępując je sprawdzalnymi opisami.
 
 ### 10. Wspólne działanie
+
+#### Materiał do analizy — Vimeo
+
+[Nostra Aetate: The Leaven of Good – Part III](https://vimeo.com/145252146) — Dicastery InterreligiousDialogue. Zakres według opisu wydawcy: Współczesne wyzwania dialogu. Język metadanych: angielski; język audio i napisy niepotwierdzone. Zadanie po obejrzeniu: Zaprojektuj wspólne działanie na rzecz pokoju, określając cel, dobrowolność uczestnictwa i granice wspólnej modlitwy. Metadane publikacji sprawdzone w indeksie 2.12.2026; odtwarzanie, pełna recenzja i licencja niezweryfikowane. Materiał pomocniczy, nie samodzielna norma doktrynalna.
+
 
 **Analiza zastosowania:** W projekcie pomocy społecznej wspólnoty mogą różnić się motywacją, zachowując zgodność co do kryteriów przyznawania pomocy. Organizator ustala sposób kwalifikacji beneficjentów, ochronę danych i rozliczanie środków. Udział w praktykach religijnych nie powinien być warunkiem pomocy. Ewaluacja obejmuje dostępność, liczbę obsłużonych potrzeb i jakość współpracy.
 
@@ -311,6 +326,11 @@ Zaproszenie do obserwowania liturgii należy odróżnić od zaproszenia do przyj
 
 ### 18. Kryteria doboru tekstów innych religii
 
+#### Materiał do analizy — Vimeo
+
+[One Book for Peace](https://vimeo.com/327743829) — Ryan Atkinson. Zakres według opisu wydawcy: Porównawcze zestawienie Biblii i Koranu. Język metadanych: angielski; język audio i napisy niepotwierdzone. Zadanie po obejrzeniu: Wybierz po jednym fragmencie z obu ksiąg, ustal kontekst i wyjaśnij, dlaczego podobieństwo etyczne nie oznacza identyczności doktryn. Metadane publikacji sprawdzone w indeksie 2.12.2026; odtwarzanie, pełna recenzja i licencja niezweryfikowane. Materiał pomocniczy, nie samodzielna norma doktrynalna.
+
+
 **Rozwinięcie specjalistyczne:** Przy wyborze źródła należy rozróżnić tekst normatywny, komentarz uczonego, wypowiedź duchownego i relację uczestnika. Każde źródło odpowiada na inne pytanie. Dokument instytucji może określać jej nauczanie, lecz nie dowodzi, że wszyscy członkowie stosują je w praktyce. Badanie społeczne może opisywać praktyki, ale nie rozstrzyga samo o treści dogmatu. W karcie źródła należy zapisać autora, wydanie, kontekst i ograniczenie wnioskowania.
 
 
@@ -377,6 +397,11 @@ Prowadzący wyznacza czas wypowiedzi, zakazuje ataków osobistych i prosi o uzas
 
 ### 25. Projekt zajęć międzywyznaniowych
 
+#### Materiał do analizy — Vimeo
+
+[Promoting Interreligious Dialogue and Ecumenism](https://vimeo.com/527142025) — IAFOR. Zakres według opisu wydawcy: Edukacja pokojowa i dialog. Język metadanych: angielski; język audio i napisy niepotwierdzone. Zadanie po obejrzeniu: Opracuj konspekt zajęć z dwoma mierzalnymi celami i odrębnymi definicjami ekumenizmu oraz dialogu międzyreligijnego. Metadane publikacji sprawdzone w indeksie 2.12.2026; odtwarzanie, pełna recenzja i licencja niezweryfikowane. Materiał pomocniczy, nie samodzielna norma doktrynalna.
+
+
 **Warsztat specjalistyczny:** Projekt międzywyznaniowy powinien zawierać wspólnie uzgodniony cel, źródła reprezentujące uczestniczące tradycje i kryteria oceny. Przykładowy warsztat o chrzcie obejmuje analizę Mt 28,19, porównanie dokumentów i przygotowanie słownika. Uczestnicy mogą wskazać różnice bez obowiązku uzgadniania wspólnej deklaracji doktrynalnej.
 
 
@@ -409,6 +434,11 @@ W porównaniu tradycji chrześcijańskich należy zacząć od tekstu Mt 28,19 or
 | Przypadek wątpliwy | KPK 869 | Wymaga ustalenia faktów |
 
 ### 27. Spotkanie z przedstawicielem innej wspólnoty
+
+#### Materiał do analizy — Vimeo
+
+[Cardinal Dolan Marks 60th Anniversary of Nostra Aetate with Interfaith Dialogue at the Sheen Center](https://vimeo.com/1134371030) — The Good Newsroom. Zakres według opisu wydawcy: Spotkanie katolików, żydów i muzułmanów. Język metadanych: angielski; język audio i napisy niepotwierdzone. Zadanie po obejrzeniu: Przygotuj trzy neutralne pytania do rozmówców; oddziel wypowiedzi uczestników od norm Magisterium. Metadane publikacji sprawdzone w indeksie 2.12.2026; odtwarzanie, pełna recenzja i licencja niezweryfikowane. Materiał pomocniczy, nie samodzielna norma doktrynalna.
+
 
 #### Materiał do analizy
 
@@ -568,7 +598,7 @@ Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych 
 ### Stan jakości — audyt 2026-12-02
 
 - **Stan pliku:** aktualne liczniki znajdują się w spisie treści kursu; 31 numerowanych zagadnień, co najmniej 10 tabel, 3 schematy Mermaid i 3 grafiki SVG.
-- **Materiały:** 3 bloków „Materiał do analizy” — licznik nie jest równoważny liczbie unikatowych, zweryfikowanych filmów ani minimum dziesięciu zasobów.
+- **Materiały:** 10 unikatowych bezpośrednich adresów YouTube/Vimeo w pliku; 6 nowych publikacji Vimeo z zadaniami. Pełna recenzja i język audio pozostają otwarte.
 - **Objętość:** próg 50 000 znaków całego pliku osiągnięty; nie oznacza to niezależnej recenzji ani pomiaru wyłącznie tekstu merytorycznego.
 - **Źródła i multimedia:** metadane, dostępność, dokładne odniesienia do tez i prawa autorskie wymagają kontroli; nie oznaczono pełnej recenzji jako ukończonej.
 - **Walidacja techniczna:** nie uruchomiono importu Moodle, kontroli SVG w przeglądarce ani renderingu wszystkich diagramów Mermaid.
