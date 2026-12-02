@@ -620,3 +620,37 @@ Czy nawrót oznacza brak możliwości dalszego leczenia? Nie, może wskazywać n
 ### Bezpieczeństwo
 
 Nie prowadź domowej detoksykacji alkoholowej ani odstawiania leków uspokajających bez nadzoru medycznego.
+
+## 1.12.21. Przemoc i wykluczenie
+
+### Podstawy
+
+Przemoc może mieć charakter fizyczny, psychiczny, seksualny lub ekonomiczny. Wykluczenie ogranicza dostęp do zasobów, praw i uczestnictwa społecznego; oba zjawiska mogą współwystępować.
+
+### Interpretacja
+
+W rozmowie ważne są prywatność, bezpieczeństwo i unikanie obwiniania. Nie należy wymuszać konfrontacji osoby doświadczającej przemocy ze sprawcą.
+
+### Studium przypadku
+
+Osoba zgłasza kontrolowanie pieniędzy i kontaktów przez partnera. Ustal bezpieczny sposób rozmowy i skontaktowania się ze specjalistyczną pomocą.
+
+### Warsztat
+
+Opracuj mapę lokalnych zasobów interwencji kryzysowej i zasady postępowania przy bezpośrednim zagrożeniu.
+
+### Pytanie kontrolne
+
+Dlaczego wspólna rozmowa ze sprawcą może być niebezpieczna? Może zwiększać ryzyko odwetu i ograniczać swobodę ujawniania informacji.
+
+### Bezpieczeństwo
+
+W bezpośrednim zagrożeniu życia lub zdrowia dzwoń pod 112. Obowiązki zgłoszeniowe weryfikuj według aktualnego prawa i swojej roli zawodowej.
+
+```mermaid
+flowchart TD
+ A[Bezpieczna rozmowa] --> B{Bezpośrednie zagrożenie?}
+ B -->|Tak| C[Pomoc ratunkowa]
+ B -->|Nie| D[Uzgodnienie bezpiecznej ścieżki wsparcia]
+ D --> E[Kontakt ze specjalistyczną instytucją]
+```
