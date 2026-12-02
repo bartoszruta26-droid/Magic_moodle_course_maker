@@ -70,6 +70,11 @@ KPK kan. 780 zobowiązuje ordynariuszy miejsca do troski o właściwe przygotowa
 
 ### 4. Posługa ustanowiona i funkcja wykonywana
 
+#### Materiał do analizy
+
+[LIVE - Catechetical Formation – The Ministry of Catechist](https://www.youtube.com/watch?v=0hWge6_-cB4) — Paulus Editora, 25.08.2021, ks. Jânison de Sá, Antiquum ministerium w kontekście brazylijskim. Zadanie: porównaj ustanowioną posługę z czasowo powierzoną funkcją; wskaż wymagania zależne od norm lokalnych. Metadane i opis sprawdzono 2.12.2026 w indeksie wyszukiwarki; język prawdopodobnie portugalski, pełny odsłuch, napisy i licencja niezweryfikowane.
+
+
 #### Materiał do analizy — formacja katechetów
 
 [Training Workshop: Catechist and their formation. Chapters III and IV Directory for Catechesis](https://www.youtube.com/watch?v=lvD7_gebf58) — Comisión Arquidiocesana Catequesis, 14.01.2021. Warsztat dotyczący tożsamości i formacji katechetów według rozdziałów III i IV Dyrektorium. Język nagrania niepotwierdzony (tytuł i opis w indeksie angielskie). Metadane sprawdzono 2.12.2026; odsłuch, napisy, licencja i możliwość osadzenia pozostają do sprawdzenia. Zadanie: na podstawie Dyrektorium sporządź macierz trzech wymiarów formacji (być, wiedzieć, umieć działać), przypisz każdemu obserwowalny efekt i metodę oceny. Oddziel kompetencje od formalnego powierzenia posługi; po odsłuchaniu wskaż fragmenty nagrania wspierające wnioski.
@@ -456,6 +461,11 @@ Katecheta nie powinien pracować w izolacji od informacji zwrotnej. Hospitacja k
 **Praktyczne zadanie katechety.** Dwóch katechetów wymienia się konspektami i ocenia je według tej samej rubryki: źródła, aktywność uczestnika, bezpieczeństwo, dostępność i ewaluacja.
 
 ### 28. Samokształcenie przez całe życie
+
+#### Materiał do analizy
+
+[The formation of the catechist as a missionary disciple](https://www.youtube.com/watch?v=2277EobulDI) — Catequese Fora da Caixinha, 31.03.2021, studium Dyrektorium o katechizacji. Zadanie: zaprojektuj kwartalny plan formacji obejmujący wiedzę, praktykę i refleksję; odróżnij komentarz autora od dokumentu źródłowego. Metadane i opis sprawdzono 2.12.2026 w indeksie wyszukiwarki; język prawdopodobnie portugalski, pełny odsłuch, napisy i licencja niezweryfikowane.
+
 
 #### Zasób dydaktyczny — USCCB – The Importance of the Initial and Ongoing Formation of Catechists, bp Michael J. Sis
 
