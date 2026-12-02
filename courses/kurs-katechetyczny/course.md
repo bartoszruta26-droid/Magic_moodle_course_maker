@@ -62,7 +62,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.12. Ochrona godności i wolności uczestnika katechezy
 - Plik: `01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md`
-- Status: wersja robocza po rozszerzeniu multimediów; 51349 znaków, 4 bloków Materiał do analizy; pełna recenzja i Moodle otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
+- Status: wersja robocza, 56212 znaków, 31 zagadnień, 3 Mermaid, 3 odsyłacze SVG, 10 unikatowych bezpośrednich adresów (5 YouTube, 5 Vimeo); próg ilościowy adresów osiągnięty, recenzja treści, język audio, licencje i Moodle otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
 
 ### Rozdział 2. Źródła wiary i hierarchia autorytetów
 - Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`
@@ -70,7 +70,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.1. Pismo Święte — Stary i Nowy Testament
 - Plik: `02_01_pismo_swiete_stary_i_nowy_testament.md`
-- Status: **minimum objętości pliku osiągnięte**; 50234 znaków, 31 zagadnień, 12 tabel, 3 Mermaid, 3 SVG; multimedia, źródła i Moodle wymagają walidacji. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
+- Status: wersja robocza, 56649 znaków, 31 zagadnień, 3 Mermaid, 3 odsyłacze SVG, 18 unikatowych bezpośrednich adresów (1 YouTube, 17 indywidualnych stron filmów BibleProject); próg ilościowy adresów osiągnięty, recenzja treści, język audio, licencje i Moodle otwarte. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
