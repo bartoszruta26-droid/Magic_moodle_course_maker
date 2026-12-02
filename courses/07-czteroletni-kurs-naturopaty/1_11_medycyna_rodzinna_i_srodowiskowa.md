@@ -717,6 +717,20 @@ Adresy bibliograficzne wymagają kontroli dostępności przed publikacją. Wska�
 
 ## 1.11.19. Ubóstwo energetyczne
 
+### Warsztat środowiskowy z filmem
+
+[Module 2 Ask the expert: How do you quantify the health impact of air pollution](https://www.youtube.com/watch?v=PqCZke2JnsQ) — metadane i opis sprawdzone 2.12.2026; pełne odtwarzanie nieprzetestowane.
+
+Ubóstwo energetyczne może wymuszać ograniczanie ogrzewania lub wybór paliw zwiększających narażenie na zanieczyszczenia. Ocena powinna obejmować dostępność bezpiecznego ogrzewania, koszty, izolację i wentylację. Nie należy zalecać uszczelniania kratek wentylacyjnych ani stosowania urządzeń spalających paliwo niezgodnie z przeznaczeniem. W studium przypadku rodzina ogranicza ogrzewanie zimą z powodów finansowych. Kursant rozpoznaje bariery, kieruje do właściwych instytucji wsparcia i określa zasady bezpiecznego użytkowania urządzeń. Ocenia wykonalność proponowanych działań, zamiast przenosić odpowiedzialność za warunki mieszkaniowe wyłącznie na rodzinę.
+
+```mermaid
+flowchart LR
+ A[Wysokie koszty energii] --> B[Ograniczone możliwości ogrzewania]
+ B --> C[Ryzyko zimna lub zanieczyszczeń]
+ D[Wsparcie socjalne i techniczne] --> E[Bezpieczniejsze warunki mieszkaniowe]
+```
+
+
 ### Pogłębienie kliniczne — Ubóstwo energetyczne
 
 Niska temperatura wewnętrzna może nasilać obciążenie układu krążenia, a niedostateczna wentylacja sprzyja wilgoci. Wywiad powinien uwzględniać rzeczywistą możliwość opłacenia ogrzewania, izolację budynku i bezpieczeństwo urządzeń spalających paliwo. Nie należy zalecać zamykania kratek wentylacyjnych w celu oszczędzania energii.
