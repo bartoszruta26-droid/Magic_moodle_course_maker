@@ -4963,6 +4963,42 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `93_10_podsumowanie_gotowosci_do_zawarcia_malzenstwa.md`
 - Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
+#### 93.11. Powołanie katechety i misja wychowawcza małżonków w Kościele domowym
+- Plik: `93_11_powolanie_katechety_i_misja_wychowawcza_malzonkow_w_kosciele_domowym.md`
+- Status: do opracowania — ścieżka formacyjna: katechety.
+- Ramy doktrynalne i kanoniczne: KPK kan. 226, 774, 776, 780, 804–805; Antiquum ministerium. Małżeństwo nie nadaje automatycznie ustanowionej posługi ani kwalifikacji zawodowych.
+
+
+#### 93.12. Formacja biblijna, teologiczna, moralna i duchowa katechety
+- Plik: `93_12_formacja_biblijna_teologiczna_moralna_i_duchowa_katechety.md`
+- Status: do opracowania — ścieżka formacyjna: katechety.
+
+
+#### 93.13. Pedagogika rodzinna i katecheza międzypokoleniowa
+- Plik: `93_13_pedagogika_rodzinna_i_katecheza_miedzypokoleniowa.md`
+- Status: do opracowania — ścieżka formacyjna: katechety.
+
+
+#### 93.14. Metodyka katechezy sakramentalnej i opracowywanie konspektów
+- Plik: `93_14_metodyka_katechezy_sakramentalnej_i_opracowywanie_konspektow.md`
+- Status: do opracowania — ścieżka formacyjna: katechety.
+
+
+#### 93.15. Ochrona małoletnich, etyka, granice kompetencji i współpraca duszpasterska
+- Plik: `93_15_ochrona_maloletnich_etyka_granice_kompetencji_i_wspolpraca_duszpasterska.md`
+- Status: do opracowania — ścieżka formacyjna: katechety.
+
+
+#### 93.16. Posługa ustanowionego katechety, misja kanoniczna i kwalifikacje nauczyciela religii
+- Plik: `93_16_posluga_ustanowionego_katechety_misja_kanoniczna_i_kwalifikacje_nauczyciela_religii.md`
+- Status: do opracowania — ścieżka formacyjna: katechety.
+
+
+#### 93.17. Praktyka katechetyczna, hospitacja, portfolio i egzamin kompetencyjny
+- Plik: `93_17_praktyka_katechetyczna_hospitacja_portfolio_i_egzamin_kompetencyjny.md`
+- Status: do opracowania — ścieżka formacyjna: katechety.
+
+
 ## Tom 9
 
 ## Moduł 16. Mistagogia
@@ -5957,7 +5993,7 @@ Obowiązuje procedura czterech przebiegów opisana poniżej.
 
 ## Standard jakości i cztery przebiegi sekwencyjne
 
-Standard docelowy dla samodzielnego opracowania dydaktycznego (lekcji NN_PP); jednostki wewnętrzne nie zmieniają numeracji 116 rozdziałów i 1377 pozycji programu. Interpretacja zakresu do potwierdzenia przez autora programu.
+Standard docelowy dla samodzielnego opracowania dydaktycznego (lekcji NN_PP); jednostki wewnętrzne nie zmieniają numeracji 116 rozdziałów i 1384 pozycji programu. Interpretacja zakresu do potwierdzenia przez autora programu.
 
 | Parametr | Standard |
 |---|---|
