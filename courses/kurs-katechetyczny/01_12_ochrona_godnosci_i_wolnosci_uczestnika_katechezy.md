@@ -368,6 +368,26 @@ Po zgłoszeniu nieprawidłowości należy monitorować, czy osoba nie doświadcz
 
 ### 25. Plan naprawczy po incydencie
 
+#### Ocena skuteczności działań naprawczych
+
+Zakończenie postępowania wyjaśniającego nie jest równoznaczne z usunięciem przyczyny naruszenia. Organizacja powinna rozróżnić działania natychmiastowe, korektę konkretnego błędu i zmianę systemową zapobiegającą ponownemu wystąpieniu podobnej sytuacji. Przykładowo usunięcie publicznego komentarza zawierającego dane uczestnika ogranicza dalsze rozpowszechnianie informacji, lecz nie naprawia niewłaściwej konfiguracji uprawnień ani braku szkolenia pracowników. Analiza przyczyn powinna obejmować decyzje organizacyjne, a nie wyłącznie zachowanie pojedynczej osoby.
+
+**Studium przypadku:** w grupie katechetycznej prowadzący regularnie komentuje błędy uczestników w sposób ośmieszający. Po zgłoszeniu kierownik przeprowadza rozmowę z pracownikiem, ale nie ustala kryteriów poprawy ani nie zapewnia uczestnikom alternatywnego kanału skarg. Po miesiącu podobne zdarzenie występuje ponownie. W tym przypadku należy zbadać zarówno sposób prowadzenia zajęć, jak i nieskuteczność nadzoru. Nie należy wymagać od pokrzywdzonego udziału w mediacji ani publicznego pojednania jako warunku dalszej nauki.
+
+Plan naprawczy powinien wskazywać osobę odpowiedzialną, termin, oczekiwany rezultat i metodę niezależnej kontroli. Jeżeli środek polega na szkoleniu, dowodem jego skuteczności nie jest jedynie lista obecności. Potrzebna jest obserwacja zastosowania nowych zasad, analiza przykładowych informacji zwrotnych i sprawdzenie, czy uczestnicy potrafią skorzystać z procedury zgłoszeń. Nie należy traktować spadku liczby skarg jako samodzielnego dowodu poprawy: może on również wynikać z obawy przed odwetem.
+
+| Działanie | Wskaźnik wykonania | Wskaźnik skuteczności |
+|---|---|---|
+| Zmiana uprawnień | Zapis konfiguracji | Próba dostępu z konta bez uprawnień zakończona odmową |
+| Szkolenie prowadzących | Udział i zadanie praktyczne | Poprawna reakcja w symulacji |
+| Zmiana kanału zgłoszeń | Opublikowana instrukcja | Niezależny odbiorca przyjmuje zgłoszenie testowe |
+| Korekta sposobu oceniania | Nowa rubryka | Porównywalna ocena równoważnych prac |
+
+**Ćwiczenie:** opracuj plan działań naprawczych dla fikcyjnej organizacji, w której stwierdzono naruszenie prywatności i niewłaściwą reakcję na skargę. Wyznacz kontrolę po 30 i 90 dniach, określ dowody wykonania oraz sposób zgłoszenia ponownego naruszenia. Terminy te są propozycją organizacyjną, nie ustawowym terminem postępowania. Wskaż, które działania wymagają konsultacji prawnej lub specjalistycznej. Ocenie podlega możliwość rzeczywistego sprawdzenia skuteczności, a nie deklaracja dobrej woli.
+
+Wnioski z audytu należy przekazywać w postaci ograniczającej możliwość identyfikacji uczestników. W małej grupie nawet usunięcie nazwiska może nie wystarczyć do anonimizacji, jeśli opis zawiera wyjątkowe okoliczności. Dlatego raport szkoleniowy powinien wykorzystywać przypadki fikcyjne albo odpowiednio uogólnione.
+
+
 **Warsztat specjalistyczny:** Plan naprawczy po incydencie powinien rozdzielać natychmiastowe zabezpieczenie, ustalenie faktów i zmianę organizacyjną. Każde działanie otrzymuje odpowiedzialnego i termin kontroli. Nie uzależnia się ochrony od zakończenia całego postępowania wyjaśniającego.
 
 
