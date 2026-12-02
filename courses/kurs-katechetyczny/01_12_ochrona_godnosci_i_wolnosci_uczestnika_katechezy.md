@@ -546,11 +546,13 @@ Kanał powinien być zrozumiały również dla dziecka i osoby z ograniczeniami 
 
 Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych twierdzeń; nie oznaczają pełnej recenzji naukowej.
 
-### Stan jakości
+### Stan jakości — audyt 2026-12-02
 
-- 31 zagadnień, 12 pytań, 3 diagramy i 8 tabel rozmieszczonych kontekstowo; dalsza rozbudowa konieczna.
-- Bibliografia wstępna; adresy i wydania wymagają weryfikacji.
-- Dodano trzy krótkie przypadki i konkretny materiał wideo; pełna recenzja nagrań i test Moodle pozostają otwarte.
-- Nie osiągnięto docelowej objętości 50 000 znaków; materiał pozostaje w opracowaniu.
+- **Stan pliku:** 44 054 znaków, 31 numerowanych zagadnień, 12 tabel, 3 schematy Mermaid i 3 grafiki SVG.
+- **Materiały:** 3 bloków „Materiał do analizy” — licznik nie jest równoważny liczbie unikatowych, zweryfikowanych filmów ani minimum dziesięciu zasobów.
+- **Objętość:** brakuje co najmniej 5946 znaków do minimum 50 000; wymagana jest nadal kontrola rzetelności i adekwatności, a nie mechaniczne dopisywanie.
+- **Źródła i multimedia:** metadane, dostępność, dokładne odniesienia do tez i prawa autorskie wymagają kontroli; nie oznaczono pełnej recenzji jako ukończonej.
+- **Walidacja techniczna:** nie uruchomiono importu Moodle, kontroli SVG w przeglądarce ani renderingu wszystkich diagramów Mermaid.
+- **Decyzja:** wersja robocza, nie zatwierdzono publikacji ani scalenia do main.
 
 [Spis treści](course.md)
