@@ -107,6 +107,22 @@ Prorocy interpretują życie wspólnoty w świetle przymierza, sprawiedliwości 
 
 ### 7. Ewangelie
 
+#### Porównanie narracji ewangelicznych
+
+Ewangelie przedstawiają życie i nauczanie Jezusa z odmiennymi akcentami kompozycyjnymi. Porównanie synoptyczne nie polega na mechanicznym łączeniu wszystkich szczegółów w jedną narrację. Najpierw należy zbadać funkcję perykopy w każdej Ewangelii, następnie podobieństwa i różnice, a dopiero później proponować interpretację teologiczną.
+
+**Warsztat:** zestaw Mk 2,1–12, Mt 9,1–8 i Łk 5,17–26. Zwróć uwagę na opis przyniesienia chorego, reakcję świadków oraz relację między odpuszczeniem grzechów i uzdrowieniem. Nie wyprowadzaj z narracji ogólnego twierdzenia, że każda choroba wynika z osobistej winy. J 9,1–3 stanowi ważny tekst do kontroli takiego uproszczenia.
+
+| Obszar porównania | Pytanie badawcze |
+|---|---|
+| Kompozycja | Co poprzedza i co następuje po perykopie? |
+| Postacie | Kto wypowiada kluczowe zdania? |
+| Teologia | Jak tekst przedstawia władzę Jezusa? |
+| Recepcja | Jak uniknąć stygmatyzacji chorego w katechezie? |
+
+**Zadanie:** sporządź komentarz do jednej wersji perykopy, a następnie uzupełnij go o wyniki porównania. Oznacz hipotezy dotyczące zależności literackiej jako hipotezy. Wniosek sakramentalny uzasadnij odrębnie, odwołując się do nauczania Kościoła o pokucie i namaszczeniu chorych.
+
+
 #### Materiał do analizy
 
 [The Resurrection of Jesus: Luke 24](https://bibleproject.com/videos/gospel-luke-5/) — BibleProject, język angielski. Porównaj Łk 24 z Dz 1,1–11; wskaż ciągłość narracji. Strona i opis potwierdzone 1.12.2026; pełna recenzja nagrania oczekuje. Materiał pomocniczy, nie dokument Magisterium.
