@@ -116,6 +116,24 @@ RODO art. 5 wymaga minimalizacji i ograniczenia celu, a art. 9 szczególnie chro
 
 ### 7. Dostępność
 
+#### Audyt dostępności zajęć i materiałów cyfrowych
+
+Dostępność katechezy jest obowiązkiem organizacyjnym i dydaktycznym, a nie uprzejmością zależną od dobrej woli prowadzącego. Uczestnik może potrzebować transkrypcji filmu, materiałów w formacie czytanym przez czytnik ekranu, odpowiedniej przerwy, alternatywy dla wystąpienia publicznego albo jasnej instrukcji krok po kroku. Wprowadzenie usprawnień nie powinno prowadzić do ujawnienia diagnozy całej grupie.
+
+**Scenariusz:** film użyty do przygotowania sakramentalnego zawiera wyłącznie automatyczne napisy w języku obcym, planszę z drobnym tekstem oraz krótkie sekwencje migających elementów. Jedna osoba zgłasza trudność z odbiorem, ale nie podaje jej przyczyny. Prowadzący powinien ocenić materiał bez żądania informacji o stanie zdrowia. Może zapewnić poprawioną transkrypcję, opis grafik, wersję tekstową i odpowiednie tempo pracy.
+
+| Bariera | Rozwiązanie | Sprawdzenie |
+|---|---|---|
+| Brak wiarygodnych napisów | Korekta podpisów i transkrypcja | Porównanie z nagraniem |
+| Diagram bez opisu | Tekst alternatywny i opis zależności | Odczyt czytnikiem ekranu |
+| Ocena wyłącznie ustna | Równoważna praca pisemna lub rozmowa indywidualna | Te same efekty kształcenia |
+| Zadanie na czas bez uzasadnienia | Elastyczny termin i przerwy | Brak obniżenia merytorycznego standardu |
+
+**Wdrożenie:** przed publikacją każdy zasób powinien przejść kontrolę podstawowych zasad WCAG 2.2, w tym dostępności klawiaturowej, kontrastu, tekstów alternatywnych i sposobu prezentowania informacji. WCAG jest standardem technicznym, a konkretne obowiązki prawne organizacji wynikają z właściwych przepisów i wymagają osobnego sprawdzenia.
+
+**Zadanie:** wykonaj audyt jednej lekcji w Moodle na dwóch kontach testowych, z uruchomionym czytnikiem ekranu i bez użycia myszy. Zapisz błędy reprodukowalne oraz poprawki, które je usuwają. Nie twierdź, że przeprowadzono test, jeżeli istnieje tylko lista kontrolna.
+
+
 **Analiza zastosowania:** Dostosowanie dostępności powinno wynikać z bariery funkcjonalnej, nie z etykiety diagnostycznej. Osoba może potrzebować transkrypcji filmu, materiału o większym kontraście lub możliwości odpowiedzi ustnej. Prowadzący uzgadnia rozwiązanie z uczestnikiem i sprawdza, czy nadal mierzy ono tę samą kompetencję. Nie publikuje informacji o rozpoznaniu medycznym w grupie.
 
 
