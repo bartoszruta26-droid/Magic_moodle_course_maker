@@ -3758,6 +3758,37 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `67_12_porownanie_norm_kanonicznych_z_ksiega_xiii.md`
 - Status: do opracowania
 
+#### 67.13. Szafarz sakramentu namaszczenia a nadzwyczajny szafarz Komunii Świętej
+- Plik: `67_13_szafarz_sakramentu_namaszczenia_a_nadzwyczajny_szafarz_komunii_swietej.md`
+- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+- Ramy doktrynalne i kanoniczne: KPK kan. 230 §3, 910, 911, 921–922, 1003 §1. Nie istnieje świecki nadzwyczajny szafarz namaszczenia chorych w prawie katolickim; autorskie ujęcie omawiać odrębnie.
+
+
+#### 67.14. Formacja duchowa i kanoniczne warunki powierzenia posługi eucharystycznej
+- Plik: `67_14_formacja_duchowa_i_kanoniczne_warunki_powierzenia_poslugi_eucharystycznej.md`
+- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+
+
+#### 67.15. Zanoszenie Komunii Świętej chorym w domu i placówce medycznej
+- Plik: `67_15_zanoszenie_komunii_swietej_chorym_w_domu_i_placowce_medycznej.md`
+- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+
+
+#### 67.16. Wiatyk, wezwanie kapłana i współpraca z duszpasterstwem chorych
+- Plik: `67_16_wiatyk_wezwanie_kaplana_i_wspolpraca_z_duszpasterstwem_chorych.md`
+- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+
+
+#### 67.17. Godność, zgoda, poufność, higiena i bezpieczeństwo odwiedzin
+- Plik: `67_17_godnosc_zgoda_poufnosc_higiena_i_bezpieczenstwo_odwiedzin.md`
+- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+
+
+#### 67.18. Warsztaty posługi chorym, praktyka nadzorowana i ocena kompetencji
+- Plik: `67_18_warsztaty_poslugi_chorym_praktyka_nadzorowana_i_ocena_kompetencji.md`
+- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+
+
 ### Rozdział 68. Warsztaty i przygotowanie duszpasterskie
 - Plik: `68_00_warsztaty_i_przygotowanie_duszpasterskie.md`
 
@@ -5926,7 +5957,7 @@ Obowiązuje procedura czterech przebiegów opisana poniżej.
 
 ## Standard jakości i cztery przebiegi sekwencyjne
 
-Standard docelowy dla samodzielnego opracowania dydaktycznego (lekcji NN_PP); jednostki wewnętrzne nie zmieniają numeracji 116 rozdziałów i 1371 pozycji programu. Interpretacja zakresu do potwierdzenia przez autora programu.
+Standard docelowy dla samodzielnego opracowania dydaktycznego (lekcji NN_PP); jednostki wewnętrzne nie zmieniają numeracji 116 rozdziałów i 1377 pozycji programu. Interpretacja zakresu do potwierdzenia przez autora programu.
 
 | Parametr | Standard |
 |---|---|
