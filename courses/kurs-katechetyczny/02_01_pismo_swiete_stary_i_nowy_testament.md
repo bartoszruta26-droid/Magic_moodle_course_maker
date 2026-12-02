@@ -197,6 +197,24 @@ Dei Verbum 11–12 mówi o natchnieniu oraz potrzebie badania intencji autorów,
 
 ### 12. Pismo i sakramenty
 
+#### Warsztat egzegetyczny: tekst, tradycja i nauczanie Kościoła
+
+Wprowadzenie do sakramentów wymaga rozróżnienia trzech poziomów argumentacji: dosłownego brzmienia fragmentu biblijnego, jego interpretacji w tradycji kościelnej oraz współczesnego zastosowania duszpasterskiego. Przykładowo J 3,5 mówi o narodzeniu z wody i Ducha, a Mt 28,19 o udzielaniu chrztu w imię Ojca, Syna i Ducha Świętego. Samo zestawienie słów nie zastępuje badań nad kontekstem Ewangelii ani katechetycznego wyjaśnienia sakramentu.
+
+**Porównanie:** w J 6 motywy chleba życia i spożywania ciała Syna Człowieczego interpretowane są w katolickiej tradycji eucharystycznie, ale analiza egzegetyczna powinna uwzględniać kompozycję mowy, tło manny oraz relację słuchaczy do Jezusa. W 1 Kor 11,23–29 Paweł przekazuje tradycję dotyczącą Wieczerzy Pańskiej i krytykuje nadużycia wspólnotowe. Fragmenty te nie są zamienne: odpowiadają na różne pytania literackie i historyczne.
+
+**Przykład trudności:** uczestnik cytuje Mk 16,16 jako jedyne uzasadnienie tezy o powszechnym potępieniu wszystkich osób nieochrzczonych. Prowadzący powinien wyjaśnić kwestię dłuższego zakończenia Marka w historii tekstu, odróżnić twierdzenie o konieczności chrztu od oceny indywidualnej odpowiedzialności osoby oraz odwołać się do pełniejszego nauczania Kościoła, np. KKK 1257–1261. Sama obecność wersetu w przyjętym tekście liturgicznym nie usuwa problemów krytyki tekstu.
+
+| Fragment | Pierwsze pytanie egzegetyczne | Zastosowanie katechetyczne |
+|---|---|---|
+| J 3,1–8 | Relacja rozmowy z Nikodemem do symboliki wody i Ducha | Znaczenie nowego narodzenia |
+| Mt 28,16–20 | Kontekst nakazu misyjnego | Chrystologiczne i trynitarne odniesienie chrztu |
+| 1 Kor 11,17–34 | Konflikt we wspólnocie w Koryncie | Eucharystia a odpowiedzialność społeczna |
+| Mk 16,9–20 | Status tekstualny dłuższego zakończenia | Odpowiedzialne korzystanie z przekładów |
+
+**Ćwiczenie:** wybierz jeden fragment i w czterech akapitach opisz gatunek, kontekst historyczny, podstawowe trudności interpretacyjne i zastosowanie w katechezie. Cytat z dokumentu Kościoła opatrz numerem punktu. Nie przedstawiaj autorskiej analogii jako bezpośredniej wypowiedzi autora biblijnego.
+
+
 **Analiza zastosowania:** Teksty sakramentalne należy zestawiać z całością nauczania Kościoła. J 3,5, Rz 6,3–4 i Mt 28,19 ukazują różne aspekty chrztu. Żaden pojedynczy obraz nie zastępuje pełnego wykładu doktryny. Uczestnik tworzy mapę powiązań między tekstem biblijnym, katechizmem i normą liturgiczną.
 
 
