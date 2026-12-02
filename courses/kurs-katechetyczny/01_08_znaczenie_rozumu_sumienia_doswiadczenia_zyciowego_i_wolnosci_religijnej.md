@@ -119,6 +119,11 @@ Skrupulatność w sensie rzetelnej troski może pomagać w uczciwej ocenie czyn�
 
 ### 8. Wolność sumienia a przymus
 
+#### Materiał audiowizualny — Documents of Vatican II: Dignitatis Humanae
+
+[Documents of Vatican II: Dignitatis Humanae](https://www.youtube.com/watch?v=ruQHGPz_Zd0) — The Roman Catholic Diocese of Phoenix, YouTube. Zadanie dydaktyczne: Porównaj przedstawienie wolności religijnej z punktami 2 i 3 deklaracji Dignitatis humanae. Wyjaśnij różnicę między brakiem przymusu a oceną prawdziwości przekonań. Status 03.12.2026: adres, tytuł i wydawca potwierdzone w indeksie publikacji; metadane angielskie, język audio, napisy, odtwarzanie i licencja niepotwierdzone. Materiał pomocniczy, nie źródło Magisterium; prowadzący sprawdza nagranie przed zajęciami. Wyłącznie odsyłacz.
+
+
 ![Wolność religijna — Wolność od przymusu umożliwia osobisty akt wiary; nie przesądza o prawdziwości przekonań.](assets/01_08_8_schemat.svg)
 
 *Interpretacja ilustracji:* Wolność od przymusu umożliwia osobisty akt wiary; nie przesądza o prawdziwości przekonań.
