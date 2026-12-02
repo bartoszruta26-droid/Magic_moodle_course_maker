@@ -307,7 +307,7 @@ flowchart TD
 
 #### Materiał do analizy
 
-[Who is responsible for protecting children online?](https://www.youtube.com/watch?v=Dbm_SqvCI58) — UNICEF, YouTube, język angielski. Dla dorosłych katechetów: opracuj podział odpowiedzialności między administratorem platformy, prowadzącym i opiekunem. Wskaż niezależny kanał zgłoszenia zagrożenia. Tytuł, wydawca i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełna recenzja nagrania oczekuje.
+[Who is responsible for protecting children online?](https://www.youtube.com/watch?v=Dbm_SqvCI58) — UNICEF, YouTube, język angielski. Dla dorosłych katechetów: opracuj podział odpowiedzialności między administratorem platformy, prowadzącym i opiekunem. Wskaż niezależny kanał zgłoszenia zagrożenia. Tytuł, wydawca i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełna recenzja nagrania oczekuje. Ponowna kontrola metadanych 2.12.2026: oficjalny kanał UNICEF, publikacja 3.09.2026. Opis dotyczy odpowiedzialności platform i dorosłych za bezpieczeństwo dzieci. Pełnego nagrania nie odsłuchano.
 
 
 **Rozwinięcie specjalistyczne:** W komunikacji cyfrowej warto ustalić służbowe godziny kontaktu, zasady korzystania z grup oraz sposób zgłaszania treści nieodpowiednich. Konto prowadzącego powinno mieć zabezpieczenie wieloskładnikowe, jeśli system je udostępnia. Zrzuty ekranu zawierające dane uczestników nie powinny być publikowane w otwartych kanałach. W razie naruszenia danych administrator ocenia obowiązki wynikające z art. 33–34 RODO; nie każde zdarzenie wymaga identycznego trybu zawiadomienia.
