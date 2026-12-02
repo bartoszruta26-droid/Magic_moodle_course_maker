@@ -921,3 +921,29 @@ Nie używaj alarmistycznego języka ani nie ukrywaj ryzyka w celu zwiększenia a
 | Interwencja | 10 | 990 |
 
 Przykład hipotetyczny: 10 mniej zdarzeń na 1000 osób w tym samym czasie obserwacji. Nie przedstawia skuteczności żadnego konkretnego preparatu.
+
+## 1.12.31. Dezinformacja zdrowotna
+
+### Podstawy
+
+Dezinformacja i informacje błędne mogą wpływać na decyzje zdrowotne niezależnie od intencji osoby je przekazującej. Ocena twierdzenia obejmuje źródło, metodę badawczą, zgodność wniosków z danymi i możliwy konflikt interesów.
+
+### Interpretacja
+
+Opis przypadku może generować hipotezę, ale nie dowodzi skuteczności terapii. Następstwo czasowe poprawy po zastosowaniu preparatu nie wyklucza naturalnego przebiegu choroby, regresji do średniej ani innych interwencji.
+
+### Studium przypadku
+
+Materiał społecznościowy przypisuje suplementowi wyleczenie wielu odmiennych chorób bez wskazania badań porównawczych. Ustal dokładne twierdzenie i poszukaj niezależnych źródeł.
+
+### Warsztat
+
+Zastosuj kartę weryfikacji: autor, data, pytanie PICO, typ badania, wielkość efektu, szkody, zgodność z przeglądami systematycznymi. Oznacz brakujące dane zamiast je domniemywać.
+
+### Pytanie kontrolne
+
+Czy popularność filmu lub liczba pozytywnych komentarzy dowodzi skuteczności klinicznej? Nie.
+
+### Bezpieczeństwo
+
+Nie wzmacniaj niebezpiecznych twierdzeń przez ich bezkrytyczne powtarzanie. W sprawach indywidualnego leczenia kieruj do odpowiedniego specjalisty.
