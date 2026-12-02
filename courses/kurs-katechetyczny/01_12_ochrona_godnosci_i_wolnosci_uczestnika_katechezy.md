@@ -399,6 +399,24 @@ Praca w parach i grupach wymaga jasnych reguł. Uczestnik może odmówić ujawni
 
 ### 30. Ochrona w środowisku Moodle
 
+#### Kontrola ochrony danych na platformie edukacyjnej
+
+Wdrożenie kursu do Moodle tworzy odrębne ryzyka względem pracy w sali. Rejestry logowania, oceny, wiadomości i przesłane pliki mogą ujawniać aktywność uczestnika, a niekiedy pośrednio jego przekonania religijne lub trudności zdrowotne. Należy ustalić administratora danych, odbiorców, cel i okres przechowywania, a także zweryfikować konfigurację uprawnień. Sam fakt posiadania konta użytkownika nie daje podstaw do udostępniania wszystkich informacji każdemu katechecie.
+
+**Przypadek:** nauczyciel zamieszcza w ogólnodostępnym forum zestawienie ocen wraz z nazwiskami i komentarzem o wątpliwościach religijnych poszczególnych uczestników. Sytuacja wymaga niezwłocznego ograniczenia dostępu, zachowania odpowiedniej dokumentacji zdarzenia, powiadomienia właściwej osoby odpowiedzialnej za ochronę danych i oceny obowiązków wynikających z art. 33–34 RODO. Nie należy automatycznie ogłaszać, że każdy przypadek wymaga zgłoszenia organowi nadzorczemu; zależy to od oceny ryzyka i podstaw prawnych.
+
+**Lista kontrolna:** konto ucznia widzi wyłącznie własne oceny; konto katechety otrzymuje dostęp tylko do grup, które prowadzi; kopie zapasowe mają ograniczone uprawnienia; formularze nie zbierają zbędnych informacji o zdrowiu i rodzinie; materiały źródłowe nie zawierają rzeczywistych danych osobowych użytych podczas ćwiczeń; eksport danych i usuwanie kont podlegają ustalonej procedurze.
+
+| Obszar | Test na koncie próbnym | Oczekiwany wynik |
+|---|---|---|
+| Dziennik ocen | Logowanie jako inny uczestnik | Brak dostępu do ocen innych |
+| Pliki | Otwarcie niepublicznego załącznika | Odmowa bez uprawnienia |
+| Forum | Próba wejścia do innej grupy | Ograniczony dostęp |
+| Profil | Przegląd widocznych pól | Brak zbędnych danych wrażliwych |
+
+**Ćwiczenie:** przygotuj protokół testów z kolumnami: rola, czynność, oczekiwany wynik, wynik rzeczywisty i zgłoszenie poprawki. Materiał kursu może opisywać procedurę, lecz dopóki testy nie zostaną wykonane, nie należy oznaczać ich jako zaliczone.
+
+
 **Warsztat specjalistyczny:** Test Moodle powinien obejmować osobne konta uczestnika i prowadzącego, widoczność ocen, uprawnienia forum i dostęp do plików. Należy używać danych fikcyjnych. Wynik dokumentuje się wraz z wersją systemu i konfiguracją; sam przegląd kodu Markdown nie potwierdza poprawności wdrożenia.
 
 
