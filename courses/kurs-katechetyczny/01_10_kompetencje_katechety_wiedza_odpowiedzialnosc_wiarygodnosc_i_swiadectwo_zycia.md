@@ -175,6 +175,11 @@ Dobry konspekt zaczyna się od obserwowalnego efektu: uczestnik definiuje, anali
 
 ### 12. Dydaktyka wielopokoleniowa
 
+#### Materiał do analizy — Vimeo
+
+**[Catechesis of the Good Shepherd](https://vimeo.com/911301150)** — Bishop O'Gorman Catholic Schools. Język opisu: angielski; język ścieżki audio niepotwierdzony. Opis programu katolickiego dla dzieci w wieku 3–12 lat. Zadanie: zaprojektuj dziesięciominutową aktywność z materiałem dotykowym, dostosowaną do dwóch grup wiekowych; określ cel, sposób obserwacji i zasady bezpieczeństwa. Status (2.12.2026): potwierdzono adres, tytuł, wydawcę i opis w indeksie publicznym; odtwarzanie, napisy i pełna recenzja pozostają otwarte. Zadanie autorskie kursu.
+
+
 #### Studium 13. Wykluczenie osoby starszej
 
 **Sytuacja.** Uczestnik potrzebuje większego tekstu i więcej czasu. Katecheta dostosowuje materiały i zachowuje równoważne wymagania merytoryczne.
@@ -247,6 +252,11 @@ Wiarygodność nauczyciela rośnie, gdy potrafi on powiedzieć, jak ustalił dan
 **Praktyczne zadanie katechety.** Po wykryciu błędu w prezentacji przygotuj krótką erratę: poprzednie brzmienie, poprawny tekst, źródło, powód korekty i grupa odbiorców.
 
 ### 16. Świadectwo życia i granice oceniania osoby
+
+#### Materiał do analizy — Vimeo
+
+**[Jubilee Spotlight: Joyce Corbin](https://vimeo.com/182469657)** — Diocese of Burlington. Język opisu: angielski; język ścieżki audio niepotwierdzony. Świadectwo doświadczeń katechetki i przekazu wiary w rodzinie. Zadanie: rozróżnij osobiste świadectwo, normę doktrynalną i praktykę lokalną; przygotuj trzy pytania do rozmowy z doświadczonym katechetą. Status (2.12.2026): potwierdzono adres, tytuł, wydawcę i opis w indeksie publicznym; odtwarzanie, napisy i pełna recenzja pozostają otwarte. Zadanie autorskie kursu.
+
 
 #### Materiał do analizy
 
@@ -371,6 +381,11 @@ Katolicki katecheta przedstawia doktrynę własnej tradycji zgodnie z jej źród
 **Praktyczne zadanie katechety.** Przygotuj porównanie nauczania o chrzcie w dwóch tradycjach, korzystając z ich własnych dokumentów; nie używaj anonimowych relacji jako wyłącznej podstawy.
 
 ### 23. Dostępność cyfrowa i projektowanie multimediów
+
+#### Materiał do analizy — Vimeo
+
+**[Finding God Integrated Multimedia](https://vimeo.com/361129421)** — Loyola Press. Język opisu: angielski; język ścieżki audio niepotwierdzony. Prezentacja wydawnicza narzędzi multimedialnych katechezy. Zadanie: oceń proponowane rozwiązania według kryteriów dostępności, celu dydaktycznego i ochrony danych; wskaż alternatywę bez urządzenia cyfrowego. Materiał promocyjny, nie niezależny dowód skuteczności. Status (2.12.2026): potwierdzono adres, tytuł, wydawcę i opis w indeksie publicznym; odtwarzanie, napisy i pełna recenzja pozostają otwarte. Zadanie autorskie kursu.
+
 
 **Test dostępności materiału audiowizualnego.** Przed zajęciami prowadzący sprawdza możliwość odtworzenia bez logowania, napisy, zgodność języka z grupą oraz czytelność tekstu na telefonie. Przygotowuje równoważne zadanie tekstowe dla osób, które nie mogą obejrzeć nagrania. Sam link nie dowodzi dostępności ani prawa do kopiowania. W protokole zapisuje datę, wynik i ograniczenia, osobno dla każdego materiału.
 
@@ -705,7 +720,7 @@ Wyszukiwanie identyfikatorów nie zwróciło wyników. Nie potwierdzono wydawcy,
 | Mermaid | 6 diagramów | Test renderowania |
 | Studia przypadków | 15 fikcyjnych kazusów | Recenzja procedur ochrony |
 | Bibliografia | 25 źródeł i opracowań | Sprawdzenie wydań i linków |
-| Multimedia | 4 unikatowe bezpośrednie adresy YouTube | Pełna recenzja i uzupełnienie do minimum 10 |
+| Multimedia | 7 adresów YouTube i 3 adresy Vimeo w zestawie dydaktycznym (bez dwóch adresów w rejestrze) | Pełna recenzja, język audio i dostępność; minimum ilościowe osiągnięte warunkowo |
 | Moodle | Bez testu importu | Test środowiska docelowego |
 | Doktryna a kodeks autorski | Jawne rozróżnienie | Sprawdzić odesłania |
 | Numeracja | 1.10 spójna z course.md | Wstawić odnośnik w spisie |
