@@ -82,6 +82,11 @@ Sygnał krzywdzenia wymaga spokojnego wysłuchania i uruchomienia właściwych p
 
 ### 5. Granice kontaktu
 
+#### Granice relacji pomocowej
+
+Zaufanie nie może prowadzić do zależności pozbawiającej uczestnika możliwości odmowy lub zmiany prowadzącego. Przykład: katecheta proponuje małoletniemu regularne rozmowy przez prywatny komunikator późnym wieczorem, prosząc o zachowanie ich w tajemnicy. Organizacja powinna zastosować procedurę ochronną, zapewnić przejrzysty kanał komunikacji i nie prowadzić samodzielnego przesłuchania dziecka. Zadanie: opracuj zasady kontaktu indywidualnego, określ godziny, kanały, dokumentowanie wyjątków i drogę zgłoszeń. Uwzględnij sytuację, gdy opiekun może być źródłem zagrożenia; automatyczne przekazanie mu informacji może zwiększyć ryzyko.
+
+
 **Rozwinięcie źródłowe i praktyczne:** Granice kontaktu obejmują przestrzeń fizyczną, komunikację elektroniczną i relacje zależności. Spotkanie indywidualne powinno odbywać się zgodnie z procedurami organizatora, z zachowaniem prywatności i bezpieczeństwa. Prowadzący nie wykorzystuje zależności uczestnika do uzyskiwania korzyści osobistych. Wątpliwości dotyczące granic należy zgłaszać przed eskalacją problemu.
 
 
