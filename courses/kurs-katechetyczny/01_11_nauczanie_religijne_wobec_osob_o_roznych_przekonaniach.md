@@ -96,6 +96,15 @@ Nostra aetate 4 przypomina o duchowej więzi chrześcijaństwa z narodem żydows
 
 ### 5. Islam
 
+#### Warsztat porównania chrystologii
+
+Porównanie chrześcijaństwa i islamu wymaga uwzględnienia różnic w rozumieniu objawienia, osoby Jezusa i jedności Boga. Nostra aetate 3 wskazuje na szacunek wobec muzułmanów, nie znosząc różnic doktrynalnych. Uczestnik zestawia J 1,1–18 z surą 4,171 w dwóch uznanych przekładach, zaznaczając, które twierdzenia pochodzą z tekstu, a które z tradycji interpretacyjnej. Nie należy traktować pojedynczego wersetu jako kompletnego wykładu islamu.
+
+**Ćwiczenie:** przygotuj wypowiedź dla grupy mieszanej, w której wyjaśniasz katolicką naukę o wcieleniu bez przypisywania rozmówcy poglądów, których nie wyraził. Następnie zaproponuj pytanie otwarte dotyczące znaczenia Jezusa w jego tradycji. Ocenie podlega precyzja własnego stanowiska oraz rzetelność przedstawienia stanowiska drugiej strony.
+
+**Analiza błędu:** stwierdzenie, że szacunek dla rozmówcy oznacza uznanie wszystkich twierdzeń religijnych za równoważne, myli normę postępowania z oceną prawdziwości twierdzeń. Można zachować godność osoby, jednocześnie wskazując rzeczywiste różnice teologiczne.
+
+
 **Rozwinięcie źródłowe i praktyczne:** W porównaniu chrystologii chrześcijańskiej i islamu można zestawić J 1,1–14 z surą 4,171. Teksty należy czytać w ich własnym kontekście, z uwzględnieniem różnic przekładu. Chrześcijańskie wyznanie wcielenia nie jest równoważne muzułmańskiemu uznaniu Jezusa za proroka. Wspólny szacunek dla postaci nie oznacza wspólnej doktryny o jej naturze. Nie należy jednak przenosić różnicy teologicznej na ocenę godności rozmówcy.
 
 
