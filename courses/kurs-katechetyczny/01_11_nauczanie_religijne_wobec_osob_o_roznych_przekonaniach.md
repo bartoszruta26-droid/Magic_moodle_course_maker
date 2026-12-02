@@ -145,6 +145,23 @@ Współpraca na rzecz chorych, ubogich i środowiska może odbywać się bez wsp
 
 ### 11. Granice uczestnictwa liturgicznego
 
+#### Studium przypadku: granice współdziałania międzyreligijnego
+
+**Sytuacja:** w gminie trzy wspólnoty organizują zbiórkę żywności. Jedna z nich proponuje wspólny obrzęd o nieokreślonej tożsamości religijnej jako warunek uczestnictwa wolontariuszy. Prowadzący katechezę ma wyjaśnić różnicę między współpracą w dziele miłosierdzia a uczestnictwem w czynności kultowej. Samo działanie charytatywne nie wymaga zacierania różnic doktrynalnych ani przymuszania uczestników do symbolicznych gestów, których znaczenia nie akceptują.
+
+**Analiza:** zasada wolności religijnej z *Dignitatis humanae* nr 2 obejmuje ochronę przed przymusem w sprawach religijnych. *Nostra aetate* nr 2 zachęca do dialogu i współpracy z wyznawcami innych religii, przy zachowaniu chrześcijańskiego świadectwa. Z obu dokumentów nie wynika obowiązek wspólnego obrzędu. Organizator może zaproponować neutralne rozpoczęcie wydarzenia, odrębne dobrowolne modlitwy albo samo działanie bez części religijnej.
+
+**Procedura:** (1) ustalić cel projektu, (2) poprosić każdą wspólnotę o opis znaczenia proponowanego obrzędu, (3) zapewnić możliwość odmowy bez utraty dostępu do pomocy lub wolontariatu, (4) podać uczestnikom zasady przed wydarzeniem, (5) zarejestrować ewentualne zastrzeżenia i ich rozstrzygnięcie.
+
+| Pytanie kontrolne | Wskaźnik poprawnego rozumowania |
+|---|---|
+| Czy wolontariat jest uzależniony od udziału w obrzędzie? | Brak przymusu bezpośredniego i pośredniego |
+| Czy wspólne działanie oznacza jedność doktrynalną? | Wyraźne oddzielenie współpracy od zgody dogmatycznej |
+| Czy uczestnik może odmówić gestu? | Bezpieczna, realna alternatywa |
+
+**Wynik dydaktyczny:** uczestnik potrafi sporządzić regulamin wydarzenia, w którym wskazuje dobrowolność praktyk religijnych i wspólne zasady pomocy osobom potrzebującym. Nie ocenia się osobistych przekonań uczestników, lecz jakość proponowanych zabezpieczeń.
+
+
 **Analiza zastosowania:** W odniesieniu do kan. 844 należy rozróżnić zwykłą zasadę udzielania sakramentów katolikom od wyjątków przewidzianych w kolejnych paragrafach. Warunki wyjątków nie są identyczne dla wszystkich chrześcijan. Katecheta nie podejmuje decyzji za szafarza; w zadaniu uczestnik identyfikuje właściwy paragraf i wskazuje fakty wymagające ustalenia.
 
 
