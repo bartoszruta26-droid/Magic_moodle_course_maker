@@ -172,6 +172,22 @@ Ocena dotyczy pracy, nie wartości człowieka. Publiczne porównywanie wyników 
 
 ### 9. Prawo do skargi
 
+#### Obsługa skargi i ochrona przed odwetem
+
+Skuteczny mechanizm skarg musi być dostępny również dla osoby, która nie zna struktury organizacji, ma trudności komunikacyjne albo obawia się utraty miejsca w grupie. Sam adres poczty elektronicznej nie wystarcza, jeżeli wiadomości odbiera wyłącznie osoba, której może dotyczyć zgłoszenie.
+
+**Przypadek:** uczestnik zgłasza publiczne upokorzenie, po czym zostaje pominięty przy przydzielaniu zadań. Należy odnotować oba zdarzenia oddzielnie i zbadać, czy późniejsza decyzja miała niezależne uzasadnienie. Środki ochronne nie przesądzają o winie osoby wskazanej w zgłoszeniu.
+
+| Etap | Działanie | Dowód wykonania |
+|---|---|---|
+| Przyjęcie | Potwierdzenie odbioru i ocena pilności | Zapis daty i osoby odpowiedzialnej |
+| Ochrona | Ograniczenie ryzyka odwetu | Uzasadniony plan zabezpieczenia |
+| Wyjaśnienie | Bezstronna analiza informacji | Dokumentacja faktów i niepewności |
+| Zamknięcie | Informacja o wyniku w dopuszczalnym zakresie | Zapis decyzji i drogi odwołania |
+
+**Ćwiczenie:** przeprowadź symulację zgłoszenia dotyczącego kierownika kursu. Sprawdź, czy procedura zapewnia niezależnego odbiorcę, ochronę danych i możliwość uzyskania pomocy poza organizacją. W przypadku bezpośredniego zagrożenia nie wolno uzależniać wezwania pomocy od ukończenia procedury wewnętrznej.
+
+
 **Analiza zastosowania:** Procedura skargowa powinna zawierać kanał kontaktu, zasady potwierdzenia odbioru i sposób przekazania wyniku. Nie wolno obiecywać konkretnego rozstrzygnięcia przed ustaleniem faktów. W przypadku podejrzenia przestępstwa wewnętrzna procedura nie zastępuje obowiązków wobec właściwych organów.
 
 
