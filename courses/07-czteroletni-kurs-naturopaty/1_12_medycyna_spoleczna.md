@@ -424,3 +424,29 @@ Czy mieszkanie samotnie zawsze oznacza samotność? Nie.
 ### Bezpieczeństwo
 
 Przy sygnałach bezpośredniego zagrożenia samobójczego konieczna jest pilna pomoc.
+
+## 1.12.14. Migracja i dostęp do opieki
+
+### Podstawy
+
+Migracja może wpływać na ciągłość leczenia, język komunikacji, dokumentację i znajomość systemu. Potrzeby są zróżnicowane i nie wynikają automatycznie z narodowości.
+
+### Interpretacja
+
+Bariery mogą obejmować brak tłumacza, transportu lub informacji o uprawnieniach. Uprawnienia należy weryfikować indywidualnie według aktualnych przepisów.
+
+### Studium przypadku
+
+Pacjent nie rozumie instrukcji wypisowej. Zorganizuj profesjonalne tłumaczenie i potwierdź zrozumienie z personelem.
+
+### Warsztat
+
+Przygotuj schemat skierowania do odpowiedniego punktu informacyjnego i opieki.
+
+### Pytanie kontrolne
+
+Dlaczego dziecko nie powinno być domyślnym tłumaczem rozmowy klinicznej? Ryzyko błędów i naruszenia prywatności.
+
+### Bezpieczeństwo
+
+Nie uzależniaj rozpoznania pilnego zagrożenia zdrowia od kompletności dokumentów.
