@@ -680,3 +680,29 @@ Czy wskaźnik dzietności jest miernikiem indywidualnego zdrowia reprodukcyjnego
 ### Bezpieczeństwo
 
 Nie zalecaj odstawiania farmakoterapii w związku z planowaną ciążą bez konsultacji lekarskiej.
+
+## 1.12.23. Profilaktyka pierwotna
+
+### Podstawy
+
+Profilaktyka pierwotna ogranicza prawdopodobieństwo wystąpienia choroby poprzez zmniejszanie ekspozycji lub wzmacnianie ochrony. Obejmuje działania indywidualne i populacyjne, np. szczepienia oraz ograniczanie narażenia na dym tytoniowy.
+
+### Interpretacja
+
+Strategia populacyjna może przynieść znaczną łączną korzyść mimo małego efektu jednostkowego. Strategia wysokiego ryzyka koncentruje zasoby na osobach szczególnie zagrożonych.
+
+### Studium przypadku
+
+Samorząd planuje poprawę bezpieczeństwa ruchu pieszego. Interwencja może ułatwiać aktywność fizyczną i zmniejszać ryzyko urazów.
+
+### Warsztat
+
+Rozróżnij edukację, zmianę środowiska oraz regulację organizacyjną. Zdefiniuj dla każdej miernik wdrożenia.
+
+### Pytanie kontrolne
+
+Czy profilaktyka pierwotna oznacza wyłącznie edukację? Nie, obejmuje również modyfikację środowiska i ochronę biologiczną.
+
+### Bezpieczeństwo
+
+Nie przedstawiaj suplementów jako zamiennika sprawdzonych metod profilaktycznych.
