@@ -398,3 +398,29 @@ Czy liczba znajomych mierzy jakość wsparcia? Nie, istotna jest dostępność i
 ### Bezpieczeństwo
 
 Nie udostępniaj danych zdrowotnych sieci wsparcia bez odpowiedniej podstawy.
+
+## 1.12.13. Samotność i izolacja
+
+### Podstawy
+
+Samotność jest subiektywnym doświadczeniem niedostatecznej jakości relacji; izolacja społeczna oznacza obiektywnie ograniczone kontakty. Mogą występować niezależnie.
+
+### Interpretacja
+
+Ocena obejmuje preferencje, bariery mobilności, utratę bliskich i warunki życia. Zależności z depresją mogą być dwukierunkowe.
+
+### Studium przypadku
+
+Osoba mieszkająca samotnie deklaruje zadowolenie z relacji. Nie narzucaj jej uczestnictwa w grupie wyłącznie na podstawie adresu.
+
+### Warsztat
+
+Zaproponuj dobrowolne formy wsparcia i miernik subiektywnej satysfakcji.
+
+### Pytanie kontrolne
+
+Czy mieszkanie samotnie zawsze oznacza samotność? Nie.
+
+### Bezpieczeństwo
+
+Przy sygnałach bezpośredniego zagrożenia samobójczego konieczna jest pilna pomoc.
