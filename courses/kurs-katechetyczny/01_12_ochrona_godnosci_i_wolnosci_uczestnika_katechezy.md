@@ -391,6 +391,11 @@ Uczeń z dysleksją może znać treść nauczania mimo trudności z pisownią. J
 
 ### 24. Ochrona przed odwetem
 
+![Ochrona przed odwetem: Przyjmij zgłoszenie; Oceń ryzyko odwetu; Ustal niezależny kontakt; Sprawdź bezpieczeństwo.](assets/01_12_24_warsztat.svg)
+
+**Interpretacja schematu:** Nie uzależniaj ochrony od wyniku postępowania wyjaśniającego. Kolejność czynności stanowi pomoc do ćwiczenia, nie samodzielną normę prawną ani doktrynalną.
+
+
 **Analiza pogłębiona:** Ochrona przed odwetem obejmuje monitorowanie zmian w ocenach, dostępie do zajęć i traktowaniu społecznym po zgłoszeniu. Nie oznacza automatycznego uznania zarzutu za udowodniony. Organizator rozdziela działania zabezpieczające od ustalania odpowiedzialności. W dokumentacji należy odnotować podstawę decyzji i możliwość jej niezależnego przeglądu.
 
 
@@ -538,6 +543,11 @@ Konfigurację należy sprawdzić z perspektywy konta uczestnika, prowadzącego i
 
 ### 31. Dostępność kanału skarg
 
+![Dostępny kanał skarg: Udostępnij kilka form kontaktu; Wyjaśnij granice poufności; Potwierdź przyjęcie zgłoszenia; Przekaż informację o dalszych krokach.](assets/01_12_31_warsztat.svg)
+
+**Interpretacja schematu:** Zapewnij alternatywę ustną i kontakt niezależny od osoby, której dotyczy skarga. Kolejność czynności stanowi pomoc do ćwiczenia, nie samodzielną normę prawną ani doktrynalną.
+
+
 #### Materiał do analizy — The International Child Safeguarding Standards: a child friendly version to empower children and communities
 
 [The International Child Safeguarding Standards: a child friendly version to empower children and communities](https://vimeo.com/811698885) — Keeping Children Safe; Sarah Blakemore; Vimeo; 2023 (rok według indeksu). Sprawdzenie indeksu publicznego: 02.12.2026. Metadane anglojęzyczne; język audio, napisy, licencja i możliwość osadzenia niepotwierdzone. Przystępne standardy ochrony dzieci. Zadanie: Zaprojektuj kartę zgłoszenia z trzema prostymi komunikatami, alternatywą ustną i niezależnym kontaktem. Materiał pomocniczy organizacji zajmujących się edukacją lub ochroną dzieci, nie dokument Magisterium ani wykładnia prawa polskiego; prowadzący przed zajęciami sprawdza pełne nagranie i zgodność z lokalnymi procedurami.
@@ -625,7 +635,7 @@ Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych 
 
 ### Stan jakości — audyt 2026-12-02
 
-- **Stan pliku:** aktualne liczniki znajdują się w spisie treści kursu; 31 numerowanych zagadnień, co najmniej 10 tabel, 3 schematy Mermaid i 3 grafiki SVG.
+- **Stan pliku:** aktualne liczniki znajdują się w spisie treści kursu; 31 numerowanych zagadnień, co najmniej 10 tabel, 3 schematy Mermaid i 5 grafik SVG.
 - **Materiały:** 10 unikatowych bezpośrednich adresów publikacji (YouTube: 5, Vimeo: 5, indywidualne strony filmów BibleProject: 0). Licznik adresów nie jest dowodem pełnej recenzji ani odrębności treści nagrań. Nowe metadane sprawdzono 02.12.2026 w publicznym indeksie; pełny odsłuch, napisy i licencje pozostają otwarte. Osiągnięto ilościowy próg adresów, nie zatwierdzono publikacji.
 - **Objętość:** próg 50 000 znaków całego pliku osiągnięty; nie oznacza to niezależnej recenzji ani pomiaru wyłącznie tekstu merytorycznego.
 - **Źródła i multimedia:** metadane, dostępność, dokładne odniesienia do tez i prawa autorskie wymagają kontroli; nie oznaczono pełnej recenzji jako ukończonej.
