@@ -517,6 +517,13 @@ Dei Verbum 9–10 przedstawia wzajemną relację Pisma, Tradycji i Urzędu Naucz
 
 ### 31. Warsztat egzegezy tekstu sakramentalnego
 
+#### Kryteria końcowej analizy egzegetycznej
+
+Uczestnik przygotowuje komentarz do Łk 24,13–35, rozdzielając obserwację tekstu, interpretację literacką, kontekst historyczny i recepcję liturgiczną. Motyw rozpoznania Jezusa przy łamaniu chleba należy analizować w kontekście całej narracji, uwzględniając wcześniejsze objaśnianie Pism. Wniosek eucharystyczny wymaga odróżnienia tego, co tekst mówi wprost, od interpretacji rozwijanej w tradycji Kościoła. Nie należy utożsamiać każdej wzmianki o posiłku z opisem celebracji sakramentalnej.
+
+Praca powinna zawierać sigla, wskazanie użytego przekładu i przynajmniej dwa odniesienia do literatury. W ocenie uwzględnia się poprawność cytowania, spójność argumentacji oraz jawne oznaczenie niepewności. Uczestnik poprawia komentarz po informacji zwrotnej, wskazując, które wnioski zmienił i dlaczego. Taka procedura sprawdza kompetencję interpretacyjną, a nie jedynie zapamiętanie gotowej odpowiedzi.
+
+
 Uczestnik wybiera Jk 5,14–15, identyfikuje adresatów, czasowniki i podmioty czynności, następnie porównuje tekst z KKK 1510–1513. Wynik rozdziela obserwację tekstualną, interpretację teologiczną i normę liturgiczną. Nie wyprowadza z pojedynczego wersetu szczegółowej procedury medycznej ani obietnicy określonego wyniku klinicznego.
 
 ## 3. Przebieg dydaktyczny
