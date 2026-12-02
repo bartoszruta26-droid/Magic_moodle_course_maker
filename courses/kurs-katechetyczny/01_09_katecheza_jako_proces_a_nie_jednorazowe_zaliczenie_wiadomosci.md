@@ -128,6 +128,11 @@ Każdy uczestnik wnosi wcześniej ukształtowane skojarzenia dotyczące modlitwy
 
 ### 8. Pamięć długotrwała i przywoływanie wiedzy
 
+#### Materiał do analizy
+
+[Retrieval Practice: A video for Students](https://www.youtube.com/watch?v=jfREWvtd_DM) — The Learning Scientists, Megan Sumeracki, 24.12.2021; angielski. Materiał pedagogiczny, nie źródło doktryny. Zadanie: po lekturze fragmentu KKK zamknij tekst i odtwórz trzy pojęcia własnymi słowami; następnie porównaj odpowiedzi ze źródłem i powtórz ćwiczenie po tygodniu. Oceniaj poprawność rozumienia, nie deklarowaną wiarę. Tytuł, wydawca, data i opis potwierdzone w indeksie wyszukiwarki 2.12.2026; odtwarzania i pełnej recenzji nie przeprowadzono.
+
+
 #### Tabela. Metody uczenia
 
 | Metoda | Zaleta | Ograniczenie |
@@ -274,6 +279,11 @@ Kryzys wiary, utrata bliskiego lub rozczarowanie instytucją może przerwać dot
 **Zadanie ćwiczeniowe.** Osoba po stracie nie chce uczestniczyć w celebracji. Przygotuj zaproszenie do bezpiecznej rozmowy i zaoferuj możliwość odłożenia decyzji o dalszym kontakcie.
 
 ### 19. Informacja zwrotna bez upokarzania
+
+#### Materiał do analizy
+
+[Dylan Wiliam: Feedback on learning](https://www.youtube.com/watch?v=n7Ox5aoZ4ww) — Education Scotland, 15.07.2016; angielski. Materiał pedagogiczny dotyczący oceniania kształtującego. Zadanie: przekształć komentarz «Nie rozumiesz sakramentu» w informację wskazującą konkretny błąd pojęciowy, źródło do ponownej lektury i następny krok. Nie oceniaj godności ani stanu duchowego uczestnika. Tytuł, wydawca, data i opis potwierdzone w indeksie wyszukiwarki 2.12.2026; odtwarzania i pełnej recenzji nie przeprowadzono.
+
 
 **Warsztat interpretacji i zastosowania:** Informacja zwrotna powinna odnosić się do konkretnego rezultatu, np. błędnego przypisania tekstu biblijnego. Zamiast oceny osoby prowadzący wskazuje miejsce błędu, właściwe źródło i sposób poprawy. Uczestnik otrzymuje możliwość ponownego wykonania zadania. Skuteczność informacji zwrotnej sprawdza się przez zmianę odpowiedzi, a nie przez sam fakt jej przekazania.
 
