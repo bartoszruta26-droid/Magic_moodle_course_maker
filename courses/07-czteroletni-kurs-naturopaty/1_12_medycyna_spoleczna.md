@@ -888,3 +888,36 @@ flowchart LR
  F[Warunki społeczne] --> D
  F --> E
 ```
+
+## 1.12.30. Komunikacja ryzyka
+
+### Podstawy
+
+Komunikacja ryzyka polega na przekazywaniu informacji o prawdopodobieństwie zdarzeń, ich konsekwencjach i niepewności w sposób umożliwiający świadomą decyzję. Stosuje się wspólny mianownik, porównywalny horyzont czasowy i przejrzyste określenie populacji.
+
+### Interpretacja
+
+Spadek ryzyka z 2% do 1% oznacza względną redukcję ryzyka o 50% i bezwzględną redukcję o 1 punkt procentowy. W tym przykładzie liczba osób wymagających interwencji dla uniknięcia jednego zdarzenia wynosi 100 przy założeniu tego samego okresu obserwacji i porównywalnych warunków.
+
+### Studium przypadku
+
+Pacjent słyszy, że preparat zmniejsza ryzyko o połowę, lecz nie zna ryzyka wyjściowego ani danych o szkodach. Uzupełnij informację o ryzyko bezwzględne oraz ograniczenia dowodów.
+
+### Warsztat
+
+Przełóż wyniki badania na częstości naturalne na 1000 osób. Przedstaw równolegle korzyści i szkody, a następnie zastosuj metodę teach-back.
+
+### Pytanie kontrolne
+
+Czy redukcja względna o 50% zawsze oznacza dużą korzyść kliniczną? Nie, zależy od ryzyka wyjściowego i znaczenia wyniku.
+
+### Bezpieczeństwo
+
+Nie używaj alarmistycznego języka ani nie ukrywaj ryzyka w celu zwiększenia akceptacji interwencji.
+
+| Grupa | Zdarzenia na 1000 osób | Brak zdarzenia |
+|---|---:|---:|
+| Porównawcza | 20 | 980 |
+| Interwencja | 10 | 990 |
+
+Przykład hipotetyczny: 10 mniej zdarzeń na 1000 osób w tym samym czasie obserwacji. Nie przedstawia skuteczności żadnego konkretnego preparatu.
