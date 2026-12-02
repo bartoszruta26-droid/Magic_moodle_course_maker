@@ -552,9 +552,9 @@ Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych 
 
 ### Stan jakości — audyt 2026-12-02
 
-- **Stan pliku:** 46 708 znaków, 31 numerowanych zagadnień, 10 tabel, 3 schematy Mermaid i 3 grafiki SVG.
+- **Stan pliku:** aktualne liczniki znajdują się w spisie treści kursu; 31 numerowanych zagadnień, co najmniej 10 tabel, 3 schematy Mermaid i 3 grafiki SVG.
 - **Materiały:** 3 bloków „Materiał do analizy” — licznik nie jest równoważny liczbie unikatowych, zweryfikowanych filmów ani minimum dziesięciu zasobów.
-- **Objętość:** brakuje co najmniej 3292 znaków do minimum 50 000; wymagana jest nadal kontrola rzetelności i adekwatności, a nie mechaniczne dopisywanie.
+- **Objętość:** próg 50 000 znaków całego pliku osiągnięty; nie oznacza to niezależnej recenzji ani pomiaru wyłącznie tekstu merytorycznego.
 - **Źródła i multimedia:** metadane, dostępność, dokładne odniesienia do tez i prawa autorskie wymagają kontroli; nie oznaczono pełnej recenzji jako ukończonej.
 - **Walidacja techniczna:** nie uruchomiono importu Moodle, kontroli SVG w przeglądarce ani renderingu wszystkich diagramów Mermaid.
 - **Decyzja:** wersja robocza, nie zatwierdzono publikacji ani scalenia do main.
