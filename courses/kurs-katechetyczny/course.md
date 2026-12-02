@@ -54,7 +54,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.10. Kompetencje katechety: wiedza, odpowiedzialność, wiarygodność i świadectwo życia
 - Plik: `01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md`
-- Status: wersja robocza, 56329 znaków, 35 zagadnień, 6 adresów YouTube w zestawie dydaktycznym (2 nowe z metadanymi potwierdzonymi w indeksie); porównanie akapitów z main wykonane, 2 dodatkowe adresy niepotwierdzone w rejestrze; recenzja i Moodle otwarte. [Materiał](01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md)
+- Status: wersja robocza, 57147 znaków, 35 zagadnień, 5 odsyłaczy SVG, 7 adresów YouTube w zestawie dydaktycznym; nowe SVG odczytane z repozytorium, metadane nowego filmu potwierdzone w indeksie; pełna recenzja i Moodle otwarte. [Materiał](01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md)
 
 #### 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
 - Plik: `01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md`
