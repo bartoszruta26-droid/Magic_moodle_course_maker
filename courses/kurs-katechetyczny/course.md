@@ -58,7 +58,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
 - Plik: `01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md`
-- Status: **minimum objętości pliku osiągnięte**; 50165 znaków, 31 zagadnień, 11 tabel, 3 Mermaid, 3 SVG; multimedia, źródła i Moodle wymagają walidacji. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md)
+- Status: wersja robocza, 51806 znaków, 31 zagadnień, 4 unikatowe bezpośrednie adresy YouTube; pełna recenzja i Moodle otwarte. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md)
 
 #### 1.12. Ochrona godności i wolności uczestnika katechezy
 - Plik: `01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md`
