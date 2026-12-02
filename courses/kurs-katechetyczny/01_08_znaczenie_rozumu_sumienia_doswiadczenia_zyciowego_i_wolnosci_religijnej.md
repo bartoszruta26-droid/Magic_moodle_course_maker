@@ -245,6 +245,11 @@ Rodzice ponoszą odpowiedzialność wychowawczą, a dziecko rozwija zdolność d
 
 ### 17. Wolność w przestrzeni szkolnej i pozaszkolnej
 
+#### Materiał do analizy — Religious Freedom Week: Faith in the Public Square
+
+[Religious Freedom Week: Faith in the Public Square](https://vimeo.com/1096264592) — The Good Newsroom; rozmowa z Markiem Rienzim, Becket Fund for Religious Liberty. Publiczna manifestacja przekonań religijnych w kontekście amerykańskim. Zadanie: Porównaj stanowisko rozmówcy z Dignitatis humanae 2 oraz art. 53 Konstytucji RP; rozróżnij wolność od przymusu, wolność manifestowania przekonań i dopuszczalne ograniczenia. Nie przenoś automatycznie orzecznictwa USA do Polski. Status: Strona publikacji, wydawca i opis odczytane 02.12.2026; metadane angielskie, audio i napisy niepotwierdzone. Materiał publicystyczny, nie źródło prawa ani Magisterium. Licencja niepotwierdzona; wyłącznie odsyłacz, nie kopia nagrania. Prowadzący sprawdza pełną treść i dostępność przed wykorzystaniem. Materiał pomocniczy, nie dokument Magisterium.
+
+
 #### Materiał do analizy
 
 [Bishop Robert Barron — The Crossroads of Religion & Politics — Part I](https://www.youtube.com/watch?v=Y72fivor0dQ) (8.07.2024, angielski). Zakres: demokratyczne instytucje i ich ograniczenia; zadanie: zestaw argumenty dotyczące demokracji z zasadą wolności religijnej w Dignitatis humanae 2. Metadane i opis sprawdzone 2.12.2026; pełny odsłuch pozostaje do wykonania. Materiał przedstawia perspektywę autora, nie dokument Magisterium.
