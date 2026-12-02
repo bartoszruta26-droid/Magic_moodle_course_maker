@@ -947,3 +947,29 @@ Czy popularność filmu lub liczba pozytywnych komentarzy dowodzi skuteczności 
 ### Bezpieczeństwo
 
 Nie wzmacniaj niebezpiecznych twierdzeń przez ich bezkrytyczne powtarzanie. W sprawach indywidualnego leczenia kieruj do odpowiedniego specjalisty.
+
+## 1.12.32. Polityka zdrowotna
+
+### Podstawy
+
+Polityka zdrowotna obejmuje decyzje dotyczące priorytetów, finansowania, organizacji i regulacji działań wpływających na zdrowie. Uwzględnia cele zdrowotne, równość dostępu, wykonalność i odpowiedzialność instytucjonalną.
+
+### Interpretacja
+
+Proces decyzyjny obejmuje identyfikację problemu, wybór opcji, wdrożenie i ewaluację. Dowody naukowe informują decyzję, lecz wybór priorytetów obejmuje również wartości społeczne, koszty alternatywne i ograniczenia organizacyjne.
+
+### Studium przypadku
+
+Samorząd rozważa finansowanie programu aktywności fizycznej lub zwiększenie dostępności transportu do świadczeń. Obie opcje wymagają oszacowania potrzeb, kosztów i przewidywanych skutków dla grup zagrożonych wykluczeniem.
+
+### Warsztat
+
+Przygotuj macierz porównawczą opcji według efektu, bezpieczeństwa, kosztu, wykonalności i wpływu na nierówności. Zapisz założenia i niepewność.
+
+### Pytanie kontrolne
+
+Czy decyzja oparta na dowodach jest identyczna z decyzją opartą wyłącznie na kosztach? Nie; konieczne jest wielokryterialne uzasadnienie.
+
+### Bezpieczeństwo
+
+Nie przypisuj programowi kompetencji ani uprawnień wynikających wyłącznie z deklaracji jego organizatora; właściwość instytucji weryfikuj według aktualnego prawa.
