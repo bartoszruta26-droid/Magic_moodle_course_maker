@@ -37,6 +37,11 @@ Sprawdzian rozpoznaje zakres opanowania określonych treści w konkretnym dniu, 
 
 ### 2. Rozwój stopniowy i powroty do materiału
 
+#### Materiał do analizy — Study Strategies: Spaced Practice
+
+[Study Strategies: Spaced Practice](https://www.youtube.com/watch?v=3WJYp98eys8) — The Learning Scientists (atrybucja według szkolnego przewodnika). Rozłożenie powtórek w czasie. Zadanie: Zaplanuj trzy krótkie powroty do pojęcia znaku sakramentalnego po 1, 7 i 21 dniach; stosuj pytania wymagające samodzielnego przypomnienia, a nie ocenianie deklarowanej wiary. Status: Adres i wydawcę potwierdza https://parrenthorn.co.uk/Revision-Guidance/ (odczyt 02.12.2026); strona filmu niedostępna dla narzędzia, audio, napisy i odtwarzanie niepotwierdzone. Licencja niepotwierdzona; wyłącznie odsyłacz, nie kopia nagrania. Prowadzący sprawdza pełną treść i dostępność przed wykorzystaniem. Materiał pomocniczy, nie dokument Magisterium.
+
+
 **Pogłębienie analityczne:** Powtórka rozłożona w czasie powinna wymagać odtworzenia wiedzy bez podpowiedzi i późniejszej korekty. Przykład: powrót do znaków chrztu po tygodniu w nowym przypadku.
 
 ![Spirala uczenia się — Powroty do materiału zwiększają głębokość rozumienia zamiast powtarzać identyczny wykład.](assets/01_09_2_schemat.svg)
@@ -127,6 +132,11 @@ Każdy uczestnik wnosi wcześniej ukształtowane skojarzenia dotyczące modlitwy
 **Zadanie ćwiczeniowe.** Rozpocznij lekcję o sakramencie od zapisania trzech pytań anonimowych. Następnie ustal wspólne definicje i dopiero później rozwijaj argumentację.
 
 ### 8. Pamięć długotrwała i przywoływanie wiedzy
+
+#### Materiał do analizy — Retrieval Practice
+
+[Retrieval Practice](https://www.youtube.com/watch?v=Pjrqc6UMDKM) — The Learning Scientists (atrybucja według szkolnego przewodnika). Aktywne przypominanie wiedzy. Zadanie: Po tygodniu poproś o odtworzenie różnicy między znakiem a skutkiem sakramentu bez notatek; następnie podaj informację zwrotną. Nie wykorzystuj wyniku jako miary stanu duchowego. Status: Adres wskazany w https://parrenthorn.co.uk/Revision-Guidance/ (odczyt 02.12.2026); film, język audio i napisy niepotwierdzone. Licencja niepotwierdzona; wyłącznie odsyłacz, nie kopia nagrania. Prowadzący sprawdza pełną treść i dostępność przed wykorzystaniem. Materiał pomocniczy, nie dokument Magisterium.
+
 
 #### Materiał do analizy
 
@@ -513,6 +523,11 @@ Formacja respektująca godność dopuszcza zawieszenie, zmianę formy i zakończ
 **Zadanie ćwiczeniowe.** Stwórz procedurę rezygnacji ze szkolenia, usunięcia niekoniecznych danych i uzyskania neutralnego potwierdzenia ukończonych modułów.
 
 ### 32. Metoda case-based learning w formacji
+
+#### Materiał do analizy — Concrete Examples
+
+[Concrete Examples](https://www.youtube.com/watch?v=7wF0lCBMh9Y) — The Learning Scientists (atrybucja według szkolnego przewodnika). Przykłady konkretne wspierające uczenie się. Zadanie: Porównaj dwa przypadki przygotowania do sakramentu; wskaż cechę wspólną, różnice sytuacyjne oraz granicę przenoszenia wniosków. Status: Adres wskazany w https://parrenthorn.co.uk/Revision-Guidance/ (odczyt 02.12.2026); film, język audio i napisy niepotwierdzone. Licencja niepotwierdzona; wyłącznie odsyłacz, nie kopia nagrania. Prowadzący sprawdza pełną treść i dostępność przed wykorzystaniem. Materiał pomocniczy, nie dokument Magisterium.
+
 
 Studia przypadków pozwalają przenosić pojęcia na sytuacje, które nie mają jednej łatwej odpowiedzi. Trzeba jednak dokładnie odróżnić fikcyjne kazusy od rzeczywistych historii i nie wykorzystywać wrażliwych danych bez podstawy. Dobra analiza przypadku zawiera fakty, problem teologiczny, normy, warianty działania i konsekwencje. Rozwiązanie złożonego kazusu może wskazywać potrzebę dodatkowej konsultacji zamiast pozornej pewności.
 
