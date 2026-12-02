@@ -71,6 +71,11 @@ Unitatis redintegratio 3–4 wskazuje na istniejące więzi między chrześcijan
 
 ### 4. Judaizm
 
+#### Judaizm i kontekst historyczny
+
+Nostra aetate 4 odrzuca zbiorowe przypisywanie Żydom odpowiedzialności za śmierć Jezusa. Współczesnego judaizmu nie należy przedstawiać wyłącznie jako tła chrześcijaństwa. Warsztat obejmuje zestawienie Rz 9–11 z dokumentem soborowym, rozpoznanie historycznego kontekstu argumentacji Pawła i przygotowanie pytań do przedstawiciela konkretnej wspólnoty. Przykład: współczesny seder nie stanowi automatycznie wiernej rekonstrukcji ostatniej wieczerzy; trzeba rozróżnić świadectwa okresu Drugiej Świątyni i późniejsze tradycje rabiniczne. Zadanie: popraw podpis pod ilustracją, wskazując okres historyczny i granice rekonstrukcji.
+
+
 **Rozwinięcie źródłowe i praktyczne:** W nauczaniu o judaizmie ważne jest rozróżnienie Biblii hebrajskiej, tradycji rabinicznej i współczesnych nurtów religijnych. Miszna i Talmud nie są księgami chrześcijańskiego Starego Testamentu. Opis szabatu powinien uwzględniać jego znaczenie w tradycji żydowskiej, zamiast sprowadzać go do analogii niedzieli. W analizie tekstów pasyjnych katecheta uwzględnia KKK 597 i odrzuca przypisywanie zbiorowej winy Żydom.
 
 
