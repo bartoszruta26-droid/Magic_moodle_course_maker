@@ -58,11 +58,11 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
 - Plik: `01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md`
-- Status: **wersja robocza po audycie 2026-12-02**; 47 149 znaków, 31 zagadnień, 10 tabel, 3 Mermaid, 3 SVG, 3 bloków medialnych; źródła, filmy i import Moodle wymagają walidacji. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md)
+- Status: **minimum objętości pliku osiągnięte**; 50165 znaków, 31 zagadnień, 11 tabel, 3 Mermaid, 3 SVG; multimedia, źródła i Moodle wymagają walidacji. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md)
 
 #### 1.12. Ochrona godności i wolności uczestnika katechezy
 - Plik: `01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md`
-- Status: **wersja robocza po audycie 2026-12-02**; 44 495 znaków, 31 zagadnień, 12 tabel, 3 Mermaid, 3 SVG, 3 bloków medialnych; źródła, filmy i import Moodle wymagają walidacji. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
+- Status: **minimum objętości pliku osiągnięte**; 50760 znaków, 31 zagadnień, 14 tabel, 3 Mermaid, 3 SVG; multimedia, źródła i Moodle wymagają walidacji. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
 
 ### Rozdział 2. Źródła wiary i hierarchia autorytetów
 - Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`
@@ -70,7 +70,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.1. Pismo Święte — Stary i Nowy Testament
 - Plik: `02_01_pismo_swiete_stary_i_nowy_testament.md`
-- Status: **wersja robocza po audycie 2026-12-02**; 46 659 znaków, 31 zagadnień, 11 tabel, 3 Mermaid, 3 SVG, 6 bloków medialnych; źródła, filmy i import Moodle wymagają walidacji. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
+- Status: **minimum objętości pliku osiągnięte**; 50234 znaków, 31 zagadnień, 12 tabel, 3 Mermaid, 3 SVG; multimedia, źródła i Moodle wymagają walidacji. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
