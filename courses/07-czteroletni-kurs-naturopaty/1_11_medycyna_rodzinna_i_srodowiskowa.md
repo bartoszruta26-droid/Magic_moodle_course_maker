@@ -2100,3 +2100,45 @@ Proponowany próg dydaktyczny to 8/10 punktów na stację bez błędu krytyczneg
 ![Model źródła, drogi ekspozycji i osoby narażonej](media/1_11_model_ekspozycji.svg)
 
 Grafika przedstawia trzy miejsca interwencji. Pierwszeństwo ma usunięcie zagrożenia u źródła, gdy jest to wykonalne i bezpieczne. Ochrona indywidualna nie zastępuje kontroli środowiska.
+
+## Bibliografia uzupełniająca i krytyczna lektura
+
+1. WHO. [Housing and health guidelines](https://www.who.int/publications/i/item/9789241550376). 2018. Analiza warunków mieszkaniowych, temperatury, zagęszczenia i bezpieczeństwa.
+2. WHO, UNICEF. [Primary health care measurement framework and indicators](https://www.who.int/publications/i/item/9789240044210). 2022. Wskaźniki dostępu i organizacji opieki.
+3. WHO. [Operational framework for monitoring social determinants of health equity](https://www.who.int/publications/i/item/9789240088320). 2024. Analiza nierówności i monitorowanie działań.
+4. WHO. [Primary health care](https://www.who.int/news-room/fact-sheets/detail/primary-health-care). Materiał przeglądowy.
+5. WHO. [Social determinants of health](https://www.who.int/news-room/fact-sheets/detail/social-determinants-of-health). Materiał przeglądowy.
+
+### Warsztat krytycznej lektury
+
+Rozróżnij zalecenie wytycznych, wynik badania pierwotnego i wskaźnik monitorowania systemu. Dla każdej rekomendacji wskaż populację, warunki wdrożenia, potencjalne szkody i ograniczenia przenoszenia do polskiego systemu. Dokument strategiczny nie jest dowodem skuteczności konkretnej terapii. W przypadku aktualizacji dokumentu zanotuj wersję i datę dostępu.
+
+## Studia przypadków integrujących kompetencje
+
+### Przypadek 1 — mieszkanie i przewlekłe objawy oddechowe
+
+Rodzina zgłasza nawracający kaszel u dziecka i widoczną wilgoć przy oknie. W pierwszej kolejności należy ustalić, czy występują objawy alarmowe, takie jak nasilona duszność, sinica lub zaburzenia świadomości. Ich obecność wymaga pilnej pomocy. W pozostałych sytuacjach potrzebna jest ocena pediatryczna, ponieważ związek czasowy między przebywaniem w mieszkaniu a kaszlem nie rozstrzyga etiologii. Wywiad obejmuje ekspozycję na dym tytoniowy, źródła spalania, infekcje, alergeny, wentylację i dotychczasowe leczenie. Ocena techniczna powinna zidentyfikować źródło wilgoci, a nie ograniczać się do usuwania widocznych przebarwień. Kursant opracowuje plan współpracy z rodziną, lekarzem i zarządcą budynku oraz ustala termin kontroli. Nie zaleca odstawiania leków ani stosowania olejków eterycznych jako substytutu diagnostyki.
+
+### Przypadek 2 — wielolekowość po wypisie
+
+Starsza osoba po hospitalizacji posiada dwie różne listy leków i kilka preparatów roślinnych. Rozbieżności mogą wynikać z celowej zmiany terapii, błędu przepisywania lub nieporozumienia. Należy udokumentować faktycznie przyjmowane substancje, dawki, godziny, ostatnie zmiany oraz źródło informacji. Weryfikacja farmakoterapii należy do właściwie uprawnionych specjalistów. Kursant przygotowuje zestawienie bez samodzielnego rozstrzygania, który lek należy odstawić. W ramach zadania ocenia ryzyko niezamierzonego dublowania substancji i trudności w odczytywaniu instrukcji, a następnie proponuje uzgodniony z pacjentem sposób przekazywania informacji metodą teach-back. Wskaźnikiem procesu jest potwierdzenie konsultacji; wynikiem bezpieczeństwa jest wyjaśnienie rozbieżności przez specjalistę.
+
+### Przypadek 3 — przeciążenie opiekuna i nierówności dostępu
+
+Opiekun osoby zależnej rezygnuje z własnych wizyt profilaktycznych z powodu braku zastępstwa. Wywiad powinien uwzględniać jego własne zdrowie, możliwość odpoczynku, warunki zatrudnienia, dostęp do transportu i preferencje osoby pozostającej pod opieką. Pomoc wytchnieniowa może zmniejszać obciążenie organizacyjne, ale nie jest automatycznie leczeniem depresji ani zaburzeń snu. Należy rozpoznać sygnały wymagające profesjonalnej pomocy, w tym zagrożenie samobójcze lub przemoc. Plan wsparcia powinien zawierać realny harmonogram, kontakt z odpowiednimi instytucjami i wariant awaryjny w razie niedostępności usług. Kursant ocenia rezultat na podstawie uzgodnionych celów, nie samej liczby wykonanych telefonów.
+
+### Przypadek 4 — ocena nierówności zdrowotnych w społeczności
+
+W fikcyjnej społeczności A z profilaktyki skorzystało 120 spośród 400 uprawnionych osób, a w społeczności B 240 spośród 400. Pokrycie wynosi odpowiednio 30% i 60%; różnica bezwzględna wynosi 30 punktów procentowych. Dane nie dowodzą, że mieszkańcy A są mniej zainteresowani zdrowiem. Możliwe wyjaśnienia obejmują różnice w dostępności terminów, transporcie, języku komunikatów i warunkach pracy. Przed przyjęciem hipotezy należy ocenić kompletność rejestru oraz porównywalność kryteriów kwalifikacji. Kursant proponuje pilotaż poprawy dostępności, z pomiarem przed wdrożeniem i po nim, uwzględniając możliwość zmian niezależnych od interwencji. Analiza nie może prowadzić do stygmatyzacji mieszkańców.
+
+### Kryteria oceny studiów przypadków
+
+| Obszar | Kryterium zaliczenia |
+|---|---|
+| Bezpieczeństwo | Rozpoznanie sygnałów alarmowych i właściwa eskalacja |
+| Rozumowanie | Rozróżnienie obserwacji, hipotezy i potwierdzonego rozpoznania |
+| Współpraca | Określenie odpowiedzialności i granic kompetencji |
+| Ewaluacja | Wybór miernika procesu oraz rezultatu |
+| Etyka | Zgoda, poufność i poszanowanie autonomii |
+
+Ocena powinna uwzględniać uzasadnienie decyzji, a nie wyłącznie zgodność z przykładową odpowiedzią. Alternatywny plan jest dopuszczalny, jeśli jest bezpieczny, wykonalny i poparty odpowiednią argumentacją. Błędy krytyczne dotyczące bezpieczeństwa wymagają dodatkowego szkolenia i ponownej oceny.
