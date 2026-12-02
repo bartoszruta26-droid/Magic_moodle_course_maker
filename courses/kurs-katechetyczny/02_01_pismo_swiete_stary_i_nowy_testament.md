@@ -424,6 +424,24 @@ Autorzy Nowego Testamentu wykorzystują teksty wcześniejsze w argumentacji i in
 
 ### 29. Rozróżnienie przekładu i parafrazy
 
+#### Przekład biblijny a parafraza katechetyczna
+
+Tłumaczenie biblijne jest świadectwem pracy nad tekstem źródłowym, natomiast parafraza jest przekształceniem jego sensu dla określonej grupy odbiorców. Parafraza może ułatwiać dydaktykę, ale nie wolno jej oznaczać cudzysłowem i przypisem jako dosłownego brzmienia wersetu. Dla podstawowych słów teologicznych, takich jak *pistis*, *charis*, *metanoia* czy *diathēkē*, zakres znaczeniowy wyznacza konkretny kontekst zdania, nie pojedyncza popularna definicja słownikowa.
+
+**Przypadek:** autor materiału zamienia wezwanie do nawrócenia na sformułowanie „zawsze myśl pozytywnie” i podpisuje je „Mk 1,15”. Takie zdanie może stanowić komentarz lub inspirację, ale zaciera wymiar nawrócenia i wiary w Ewangelię. Korekta polega na przytoczeniu rzeczywistego przekładu z podaniem wydania, a następnie oddzielnym zapisaniu interpretacji autora.
+
+**Porównanie źródeł:** w Mk 1,15 uczestnicy zestawiają dwa uznane polskie przekłady, identyfikują wspólne elementy semantyczne i wyjaśniają różnice stylistyczne. Następnie tworzą krótkie streszczenie dla dziecka, oznaczając je wprost jako parafrazę dydaktyczną. Na końcu badają, które elementy tekstu zostały zachowane, a które uproszczone.
+
+| Rodzaj wypowiedzi | Funkcja | Wymagane oznaczenie |
+|---|---|---|
+| Cytat z przekładu | Dokumentacja brzmienia | Tłumacz, wydanie, siglum |
+| Parafraza | Ułatwienie zrozumienia | „Parafraza autora” |
+| Komentarz egzegetyczny | Wyjaśnienie kontekstu | Źródła i uzasadnienie |
+| Zastosowanie duszpasterskie | Przełożenie na praktykę | Odrębne wskazanie wniosku |
+
+**Zadanie:** przedstaw jeden fragment w trzech formach: cytat, parafraza, komentarz. W komentarzu wyjaśnij ograniczenia parafrazy. Ocenie podlega wierność tekstowi oraz transparentność odróżniania tekstu biblijnego od własnej interpretacji.
+
+
 **Warsztat specjalistyczny:** Parafraza może ułatwiać rozumienie, lecz nie powinna być oznaczana jako dosłowny cytat. W ćwiczeniu uczestnik porównuje dwa przekłady i własne streszczenie, wskazując miejsca, w których interpretacja wykracza poza brzmienie tekstu.
 
 
