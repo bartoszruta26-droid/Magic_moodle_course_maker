@@ -219,3 +219,8 @@
 
 
 **Audyt rozdziału 1.11:** [Medycyna rodzinna i środowiskowa](1_11_medycyna_rodzinna_i_srodowiskowa.md) — 50 kolejno numerowanych lekcji, 31072 znaków, trzy diagramy Mermaid. Struktura ukończona; pogłębienie do 80–120 tys. znaków, recenzja kliniczna, weryfikacja multimediów i import Moodle pozostają otwarte. Następny etap: rozbudowa 1.11.
+
+
+### Aktualizacja audytu 1.11 — 2026-12-02
+
+Rozdział [Medycyna rodzinna i środowiskowa](1_11_medycyna_rodzinna_i_srodowiskowa.md): 80793 znaków, 50 lekcji, 12 diagramów Mermaid, 6 unikalnych linków do filmów YouTube. Norma objętości osiągnięta; recenzja kliniczna, test renderowania Moodle i multimedia z innych platform pozostają otwarte.
