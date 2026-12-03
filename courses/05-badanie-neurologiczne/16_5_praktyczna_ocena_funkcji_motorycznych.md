@@ -207,6 +207,41 @@ Nie żądaj ustalenia źródła każdego objawu przed wezwaniem pomocy. W sytuac
 5. **Powtarzalność:** które dwa szczegóły pomogą w powtórzeniu obserwacji za tydzień? **Klucz:** np. strona i dokładna pozycja, zakres i miejsce kontaktu lub ten sam rodzaj oporu. Zmiany warunków odnotuj.
 6. **Przeniesienie do życia:** czy z dobrego wyniku pojedynczego ruchu potwierdzisz samodzielne jedzenie? **Klucz:** nie. Oddziel próbę funkcji pojedynczego mięśnia od obserwacji złożonej czynności oraz danych o zwykłym środowisku [8].
 
+## 16.5.14. Laboratorium pozycji: ta sama intencja, inne wymagania
+
+W ćwiczeniu nie chodzi o zapamiętanie, że zawsze „tak się ustawia rękę” lub „tak podpiera nogę”. Wybór pozycji zależy od badanego ruchu, dostępnego zakresu, możliwości bezpiecznego podparcia i celu. Przenieś ciężar pracy z oporu na obserwację: czy segment rzeczywiście porusza się w żądanym kierunku, czy zmienił się tułów, czy aktywny jest inny staw? Program techniki dla konkretnych grup mięśni wymaga demonstracji prowadzącego; poniższe kontrprzykłady pomagają rozpoznać, kiedy warunki próby nie są równoważne [2,3].
+
+| Badany ruch | Co może sprawiać pozór wykonania | Jak opisać lub ograniczyć błąd w ćwiczeniu |
+|---|---|---|
+| Zginanie łokcia | Przesunięcie całego ramienia do przodu, zmiana pozycji barku i pochylenie tułowia | Ustal punkt wyjścia; poproś o ruch tylko przedramienia w tolerowanym zakresie; nie licz ruchu barku jako zgięcia łokcia |
+| Wyprost nadgarstka | Prostowanie palców z jednoczesnym pozornym ruchem całej dłoni | Zapisz osobno ustawienie dłoni i palców; nie oceniaj mięśni prostowników nadgarstka na podstawie samego ustawienia palców |
+| Unoszenie ramienia | Podciąganie barku lub przechylenie tułowia, czasem związane z ograniczeniem ruchomości barku | Opisz, ile ruchu jest osiągane bez kompensacji i czy pojawia się ból; nie blokuj na siłę fizjologicznego ruchu łopatki |
+| Wyprost kolana | Zmiana ułożenia miednicy lub przesunięcie uda po siedzisku | Zapisz kąt początkowy i to, czy ruch dotyczył rzeczywiście kolana; dostosuj podparcie bez nacisku na bolesne miejsce |
+| Zginanie grzbietowe stopy | Unoszenie palców bez wystarczającego ruchu w stawie skokowym albo cofanie całej nogi | Obserwuj staw skokowy, palce i ułożenie kolana osobno; zaznacz, jeśli ograniczenie zakresu zmienia interpretację |
+| Ściskanie przedmiotu | Większy nacisk jednej dłoni przy innym uchwycie, położeniu łokcia lub rozmiarze przedmiotu | Nie porównuj różnych uchwytów jako tego samego pomiaru; w badaniu przyrządowym stosuj własny protokół [9] |
+
+### Porównanie dwóch nagrań opisowych bez potrzeby udostępniania danych
+
+Do ćwiczenia używa się opisu lub własnej demonstracji na osobie symulowanej, bez zapisu danych pacjenta. Pierwszy zapis: „łokieć czynnie zgina się o dostrzegalny zakres, ale tułów zaczyna pochylać się jeszcze przed ruchem przedramienia”. Drugi: „linia tułowia jest stabilna, przedramię porusza się samodzielnie po podpórce; przy unoszeniu segmentu pojawia się ból”. Obserwator oddziela od początku trzy zmienne: zakres ruchu, kompensację i tolerancję bólu. To, że pierwszy ruch jest większy, nie dowodzi automatycznie lepszej siły, skoro zmieniono sposób wykonania.
+
+**Powtórzenie kalibracyjne.** Jedna osoba opisuje ruch bez liczbowej oceny. Druga na podstawie samego opisu odtwarza pozycję i wskazuje, czy obserwacja rzeczywiście spełnia warunki próby w odciążeniu. Prowadzący zmienia wyłącznie pozycję podpory; pozostali zapisują, dlaczego taka zmiana może wpłynąć na porównanie. Jeżeli ruchu nadal nie da się wykonać bez pomocy, nie przypisuj pewnego stopnia na podstawie proponowanego ustawienia, tylko udokumentuj zaobserwowane działanie.
+
+**Szczególny wariant: test po zmianie osoby badającej.** Jeżeli wcześniejszy opis mówi „ruch 4/5”, ale nie podaje, w jakim zakresie i pozycji zastosowano opór, nie nazywaj następnego wyniku zmianą kliniczną bez zastrzeżenia. Można zachować wcześniejszą liczbę jako dane z dokumentacji i odnotować, że brak podstaw do pełnego porównania. W nowej próbie zapisz warunki jawnie; w kolejnej można je odtworzyć. To praktyczna forma kontroli błędu między badającymi, nie test statystyczny zgodności.
+
+## 16.5.15. Ocenialna dostępność polecenia
+
+Krótki komunikat powinien mówić, jaka część ciała ma się poruszyć, w jakim kierunku i kiedy się zatrzymać. Złożone polecenia mogą zakładać rozumienie języka, pamięć sekwencji, słyszenie polecenia, zdolność imitacji i kontrolę bólu jednocześnie. Przy powtarzaniu doprecyzuj **jedną rzecz**, a nie dokładaj kilku poleceń naraz. Zachowuj możliwość odpowiedzi bez mówienia (np. uzgodniony sygnał przerwania), o ile jest odpowiednia do funkcji i zgody.
+
+| Pytanie różnicujące | Przykład prostej adaptacji | Czego nie wnioskować |
+|---|---|---|
+| Czy osoba usłyszała? | Ustal dogodną pozycję i sposób słyszenia lub pokaż zadanie | Że brak ruchu oznacza brak siły |
+| Czy osoba rozumie kierunek ruchu? | Rozbij polecenie i po demonstracji sprawdź jeden ruch | Że pierwsza zła odpowiedź oznacza objaw piramidowy |
+| Czy osoba wykonuje czynność bezpiecznie? | Uznaj wybór lżejszego zadania, zmień podparcie, zapewnij asekurację | Że próba po modyfikacji jest automatycznie równoważna wersji pierwotnej |
+| Czy pacjent kończy ze względu na ból lub wysiłek? | Przerwij, zapytaj co było ograniczeniem, odnotuj rozbieżność obserwacji i relacji | Że brak kontynuacji potwierdza słabą motywację |
+| Czy wynik da się odtworzyć? | Zapisz wersję polecenia, wskazówki i dopuszczalne wykonanie | Że dodatkowa pomoc jest neutralna w każdej skali |
+
+**Przypadek 7: cisza po poleceniu.** Osoba symulowana odpowiada ruchem na pokaz, ale nie na długie zdanie i nie prosi sama o powtórzenie. Klucz: zweryfikuj dostępność instrukcji, nazwij różnicę między warunkami i oceń działanie po skutecznym przekazaniu polecenia. Nie przypisuj z góry deficytu siły. Jeżeli zachowanie jest świeżą zmianą, towarzyszą mu objawy ogniskowe lub pogorszenie kontaktu, przerwij planowe próby i uruchom właściwą ścieżkę [1].
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i metadanych wydawców: 3 grudnia 2026 r. Nagrania linkowane, niekopiowane. Odtwarzanie i napisy nie zostały potwierdzone. Ćwiczenia w rozdziale można wykonać niezależnie od filmu.
@@ -227,4 +262,4 @@ Sprawdzenie adresów i metadanych wydawców: 3 grudnia 2026 r. Nagrania linkowan
 6. University of Utah. Motor > Anatomy. NeuroLogic Examination for Adults [Internet]. [cyt. 2026 gru 3]. Dostęp: https://neurologicexam.med.utah.edu/adult/html/motor_anatomy.html.
 7. Bhatia KP, Bain P, Bajaj N, Elble RJ, Hallett M, Louis ED, i wsp. Consensus Statement on the classification of tremors, from the task force on tremor of the International Parkinson and Movement Disorder Society. Mov Disord. 2018;33(1):75–87. doi:10.1002/mds.27121.
 8. World Health Organization. International Classification of Functioning, Disability and Health: ICF [Internet]. Genewa: WHO; 2001 [cyt. 2026 gru 3]. Dostęp: https://iris.who.int/handle/10665/42407.
-9. Clinimetric evaluation of five clinically feasible measures of the leg extensor muscle strength in neurological rehabilitation settings [Internet]. PubMed; [cyt. 2026 gru 3]. Dostęp: https://pubmed.ncbi.nlm.nih.gov/37431751/.
+9. Sutherland EJ, Kahn MB, Williams GP. Clinimetric evaluation of five clinically feasible measures of the leg extensor muscle strength in neurological rehabilitation settings. Int J Rehabil Res. 2023;46(4):344–9. doi:10.1097/MRR.0000000000000594.
