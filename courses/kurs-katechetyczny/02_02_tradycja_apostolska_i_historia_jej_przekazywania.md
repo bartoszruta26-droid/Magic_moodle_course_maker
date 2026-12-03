@@ -86,7 +86,7 @@ Sobór Nicejski z 325 r. jest przydatnym przykładem, ponieważ potrzebę wyraż
 
 ## Materiał audiowizualny do § 1
 
-[Dei Verbum: The Word of God](https://www.youtube.com/watch?v=IRpy199nJWo), United States Conference of Catholic Bishops, YouTube. Odnośnik, tytuł, wydawca i opis sprawdzone 3 grudnia 2026 r. Metadane anglojęzyczne; języka audio, odtwarzania, napisów i licencji nie zweryfikowano. W kontekście amerykańskim nagranie wprowadza do tematu Niedzieli Słowa Bożego i służy jako pomoc edukacyjna, nie jako źródło rozstrzygnięć o randze dokumentów.¹¹
+[Dei Verbum: The Word of God](https://www.youtube.com/watch?v=IRpy199nJWo), United States Conference of Catholic Bishops, YouTube. Odnośnik, tytuł, wydawca i opis sprawdzone 3 grudnia 2026 r. Metadane anglojęzyczne, ponownie sprawdzone w YouTube 04.12.2026 (HTTP 200); języka audio, odtwarzania, napisów i licencji nie zweryfikowano. W kontekście amerykańskim nagranie wprowadza do tematu Niedzieli Słowa Bożego i służy jako pomoc edukacyjna, nie jako źródło rozstrzygnięć o randze dokumentów.¹¹
 
 **Zadanie i wariant tekstowy:** porównaj temat anonsu nagrania z *Dei Verbum* 7–10. Zapisz jedną różnicę między zachętą duszpasterską a wypowiedzią soboru o przekazywaniu Objawienia. Jeśli film jest niedostępny, to samo zadanie wykonaj między opisem tej strony a tekstem soboru. Nie zaliczaj wersji tekstowej jako obejrzenia filmu.
 
@@ -232,7 +232,7 @@ flowchart TD
 
 ### 12.3. Materiał do zajęć: modlitwa w İzniku w 2025 r.
 
-[Iznik, Türkiye, Ecumenical Prayer Meeting, November 28, 2025, Pope Leo XIV](https://www.youtube.com/watch?v=Q7LcAnLnQbE), Vatican News, YouTube, 28.11.2025.²³ Potwierdzono publikację, opis i związek z wydarzeniem 03.12.2026; metadane anglojęzyczne. Nie zweryfikowano odtwarzania, języków ścieżek, napisów ani licencji ponownego użycia nagrania. Link prowadzi do konkretnej publikacji; nie kopiujemy transmisji. To świadectwo wydarzenia duszpasterskiego, nie zapis obrad w 325 r. i nie dokument stanowiący prawo.
+[Iznik, Türkiye, Ecumenical Prayer Meeting, November 28, 2025, Pope Leo XIV](https://www.youtube.com/watch?v=Q7LcAnLnQbE), Vatican News, YouTube, 28.11.2025.²³ Potwierdzono publikację, opis i związek z wydarzeniem 03.12.2026; metadane anglojęzyczne. Ponownie potwierdzono tytuł i kanał w usłudze metadanych YouTube 04.12.2026 (HTTP 200). Nie zweryfikowano odtwarzania, języków ścieżek, napisów ani licencji ponownego użycia nagrania. Link prowadzi do konkretnej publikacji; nie kopiujemy transmisji. To świadectwo wydarzenia duszpasterskiego, nie zapis obrad w 325 r. i nie dokument stanowiący prawo.
 
 **Równoważny wariant bez nagrania:** przeczytaj [polski tekst przemówienia Leona XIV w İzniku](https://www.vatican.va/content/leo-xiv/pl/speeches/2025/november/documents/20251128-turchia-incontro-ecumenico.html).²⁴ To opublikowana wypowiedź papieska, nie transkrypcja całego spotkania ani wszystkich przemówień. Wykonaj to samo ćwiczenie tekstowe: wskaż, w jaki sposób tekst rozróżnia pragnienie pełnej komunii i powszechną odpowiedzialność za braterstwo. Wypisz po jednej obserwacji o treści mowy i o celu spotkania; jeśli piszesz o konkretnym geście z nagrania, osobno opisz jego potwierdzenie. Nie odejmuj punktów za brak dostępu do odtwarzacza, jeżeli zadanie sprawdza poprawne rozróżnienie treści i rangi dokumentów.
 
@@ -322,6 +322,12 @@ Otwórz [polski komunikat Międzynarodowej Komisji Teologicznej z 3.04.2025](htt
 
 **Co sprawdzono 4 grudnia 2026 r. czasu polskiego:** odczytano angielską audiencję, polskie pozdrowienie w wydaniu włoskim i polski komunikat wydawcy. Są to materiały tekstowe: nie liczą się jako trzy nagrania i nie poświadczają napisów, odtwarzania ani prawa do ponownej publikacji. Pytanie różnicujące do pracy w parach: „Którą z dwóch tez da się sprawdzić wprost tutaj, a do której potrzebujesz jeszcze innego źródła?”
 
+### 14.3. Materiał audiowizualny: współczesna relacja a dokument
+
+[Papież Leon XIV jedzie po jedność Kościoła – z Nicei ks. Przemysław Szewczyk i M. Wolińska-Riedi](https://www.youtube.com/watch?v=lKUCtHMXx4Y), EWTN Polska, YouTube, 28.11.2025 według indeksu wydawcy.³⁰ Polski tytuł i nazwa kanału potwierdzone 4 grudnia 2026 r. w usłudze metadanych YouTube (odpowiedź HTTP 200). Nie sprawdzono odtwarzania, języka ścieżki, napisów, osadzania na platformie ani licencji. Materiał ma charakter wywiadu lub komentarza dziennikarskiego do wydarzenia w 2025 r. Nie jest dokumentem soborowym, tekstem wszystkich wypowiedzi spotkania ani rozstrzygnięciem o pełnej komunii Kościołów.
+
+**Zadanie:** Najpierw nazwij różnicę między celem takiego komentarza a funkcją podpisanej [wspólnej deklaracji z 29 listopada](https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html).¹⁷ Jeśli masz dostęp do nagrania, zanotuj mówcę i położenie omawianego fragmentu przed przypisaniem mu tezy. **Wariant bez filmu:** zamiast opierać pracę na niedostępnym nagraniu, porównaj [polski list apostolski *In unitate fidei*](https://www.vatican.va/content/leo-xiv/pl/apost_letters/documents/20251123-in-unitate-fidei.html)²² z polskim komunikatem Komisji²⁹ i nazwij różnicę między wypowiedzią doktrynalno-duszpasterską a komunikatem zapowiadającym publikację. Nie nazywaj tych tekstów transkrypcją wywiadu.
+
 ## Sprawdzenie wiedzy
 
 [20 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
@@ -357,3 +363,4 @@ Otwórz [polski komunikat Międzynarodowej Komisji Teologicznej z 3.04.2025](htt
 27. Sobór Watykański II. Unitatis redintegratio: dekret o ekumenizmie, nr 11 [Internet]. Watykan; 1964 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html.
 28. Benedykt XVI. General Audience: Saint Irenaeus of Lyons [Internet]. Watykan; 2007 mar 28 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070328.html. Wersja włoska tej samej audiencji z polskim pozdrowieniem: https://www.vatican.va/content/benedict-xvi/it/audiences/2007/documents/hf_ben-xvi_aud_20070328.html.
 29. Międzynarodowa Komisja Teologiczna. Komunikat o publikacji dokumentu na 1700. rocznicę Soboru Powszechnego w Nicei [Internet]. Watykan; 2025 kwi 3 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_pl.html.
+30. EWTN Polska. Papież Leon XIV jedzie po jedność Kościoła – z Nicei ks. Przemysław Szewczyk i M. Wolińska-Riedi [wideo w Internecie]. YouTube; 2025 lis 28 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=lKUCtHMXx4Y.
