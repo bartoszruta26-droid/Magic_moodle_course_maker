@@ -609,6 +609,8 @@ W [wyjaśnieniach Ministerstwa Sprawiedliwości do ustawy o ochronie dzieci](htt
 
 ### Warsztaty i pytania kontrolne
 
+Wariant Moodle: [12 pytań GIFT](question-bank/01_12.gift). Pytania otwarte i klucze poniżej nadal służą osobnej ocenie uzasadnienia; wybór z listy jej nie zastępuje.
+
 **Warsztat 1: Godność osoby.** Przeanalizuj regulamin zajęć pod kątem języka stygmatyzującego. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
 **Pytanie 1:** Regulamin określa osoby z trudnościami jako «problemowych uczniów». Jak ująć kwestię bez oceniania osoby?

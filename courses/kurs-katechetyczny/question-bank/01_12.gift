@@ -1,0 +1,74 @@
+// Kurs katechetyczny; wariant Moodle dla lekcji 01_12.
+// UTF-8. 12 pytań jednokrotnego wyboru. Klucz to informacja zwrotna wyłącznie po ocenie.
+
+::KAT_01_12_01 Język regulaminu::Regulamin określa osoby z trudnościami jako «problemowych uczniów». Jak ująć kwestię bez oceniania osoby? {
+=Opisuje konkretną barierę i możliwe dostosowanie.#Nazwij konkretną barierę lub zachowanie i potrzebne działanie, np. «uczestnik może potrzebować wydłużenia czasu albo spokojnego miejsca». Nie przypisuj cech człowiekowi na podstawie trudności organizacyjnej.
+~Zastępuje jedną etykietę osoby inną etykietą.
+~Stwierdza, że trudności nigdy nie wolno opisywać.
+}
+
+::KAT_01_12_02 Wolność sumienia::Jak sprawdzić, czy uczeń rozumie wolność sumienia, nie wymagając od niego opowieści o prywatnych przekonaniach? {
+~Prosi o publiczne ujawnienie prywatnej odmowy z przeszłości.
+~Przyznaje dodatkowe punkty za osobiste wyznanie wiary.
+=Stosuje fikcyjny przypadek i ocenia uzasadnienie odpowiedzi.#Daj fikcyjny przypadek dotyczący odmowy udziału w praktyce. Oceniaj wskazanie zasady i uzasadnienie, nie deklarację ucznia.
+}
+
+::KAT_01_12_03 Zgłoszenie dotyczące prowadzącego::Dziecko zna jedno nazwisko dorosłego z kursu, a sprawa dotyczy właśnie tej osoby. Jaką zmianę trzeba wprowadzić? {
+~Uzależnia możliwość rozmowy od samodzielnego zdobycia dokumentów przez dziecko.
+=Daje jasną, niezależną drogę kontaktu, możliwą bez logowania.#Dodać zrozumiały, działający kontakt do niezależnego odbiorcy i alternatywę bez logowania. Art. 12 i 19 Konwencji uzasadniają wysłuchanie i ochronę, a nie obowiązek samodzielnego szukania pomocy przez dziecko.
+~Przekazuje zgłoszenie wyłącznie do osoby, której ono dotyczy.
+}
+
+::KAT_01_12_04 Przyjęcie zgłoszenia::Czym różni się neutralny zapis zgłoszenia od rozpoczynania prywatnego dochodzenia? {
+=Rozdziela relację, własne obserwacje i uruchomione kroki bez domysłów.#Zapis oddziela własne obserwacje, relację i dalsze kroki. Nie wypełnia luk domysłami, nie nakłania do powtarzania szczegółów i kieruje sprawę do właściwego trybu według pilności.
+~Zanim przekaże sprawę, prosi dziecko o kilkukrotne odtworzenie wszystkich szczegółów.
+~Wypełnia braki własną interpretacją.
+}
+
+::KAT_01_12_05 Prywatny profil::Prowadzący proponuje dalszą rozmowę z dzieckiem przez prywatny profil w mediach społecznościowych. Co porównać? {
+~Wymaga prywatnego konta, by uzyskać dalszą pomoc.
+~Uważa, że nazwa platformy zastępuje reguły organizatora.
+=Sprawdza dostępny, oficjalny i chroniony kanał oraz zasady organizatora.#Porównaj z zasadami komunikacji organizatora, przejrzystością kanału i uzgodnioną dostępnością. Nie wymagaj prywatnego kontaktu, jeżeli istnieje oficjalna, odpowiednio chroniona droga.
+}
+
+::KAT_01_12_06 Minimalizacja danych::Które pole usuniesz najpierw\: «imię do listy obecności» czy «opisz szczegóły swojego życia duchowego»? {
+~Uznaje prywatną relację za zwykłą listę obecności.
+=Najpierw kwestionuje intymne pole i ustala, czy jest niezbędne do określonego celu.#Zakwestionuj pole wymagające intymnych informacji, jeśli organizator nie wykazał celu i niezbędności. Art. 5 i 9 RODO pomagają ocenić potrzebę ograniczenia zakresu i szczególnej ochrony, ale nie rozstrzygają podstawy prawnej bez faktów.
+~Pozostawia intymne pole obowiązkowe na wypadek przyszłej potrzeby.
+}
+
+::KAT_01_12_07 Tekstowa droga zgłoszenia::Diagram w PDF jest jedynym miejscem z informacją, gdzie zgłosić problem. Jak przetestujesz rozwiązanie? {
+=Udostępnia równoważny tekst, a potem sprawdza odnalezienie dwóch kontaktów bez obrazu.#Podaj tę samą instrukcję jako czytelny tekst. Osoba testowa bez obrazu ma wskazać pierwszy i drugi kontakt; na stronie sprawdź także kolejność nawigacji klawiaturą i etykiety.
+~Powiększa PDF i uznaje to za równoważną instrukcję tekstową.
+~Dodaje grafikę bez treści tekstowej.
+}
+
+::KAT_01_12_08 Konkretna informacja zwrotna::Jak zamienić komentarz «nie jesteś wystarczająco zaangażowany» w użyteczną ocenę? {
+~Domyśla się, że brak źródła wynika z braku wiary.
+~Zastępuje ocenę zadania oceną charakteru.
+=Wskazuje brak drugiego źródła i sposób uzupełnienia.#Wskaż obserwowalny element pracy, np. «w porównaniu zabrakło drugiego źródła», i następny krok. Nie oceniaj intencji, pobożności ani wartości człowieka.
+}
+
+::KAT_01_12_09 Niezależna ścieżka skargi::Jak sprawdzić, czy ścieżka skargi na kierownika jest rzeczywiście niezależna? {
+~Wysyła próbę z rzeczywistymi danymi dziecka.
+=Symuluje obieg fikcyjnego zgłoszenia i sprawdza dostęp do treści oraz odpowiedź.#Wykonaj symulację bez danych prawdziwych. Zweryfikuj, kto otrzymał zgłoszenie, kto może je zobaczyć i czy osoba zainteresowana nie zarządza obiegiem. Ustal bezpieczny sposób odpowiedzi.
+~Poprzestaje na odnotowaniu, że link otwiera formularz.
+}
+
+::KAT_01_12_10 Bezpośrednie zagrożenie::Dlaczego rozmowa duszpasterska nie wystarcza jako jedyna odpowiedź na bezpośrednie zagrożenie? {
+=Uruchamia właściwą ścieżkę ochronną; wsparcie duszpasterskie może jej towarzyszyć.#To inny cel i zakres kompetencji. Najpierw uruchom właściwą ścieżkę pomocy; ewentualne wsparcie duszpasterskie nie zastępuje działań ochronnych.
+~Czeka na następną rozmowę duszpasterską, zanim zgłosi zagrożenie.
+~Zastępuje ścieżkę ochronną prośbą o samodzielne rozwiązanie problemu.
+}
+
+::KAT_01_12_11 Świadectwo i alternatywa::Jaką równoważną formę pracy zaproponujesz osobie, która nie chce składać świadectwa osobistego? {
+~Z góry obniża ocenę za brak osobistej opowieści.
+~Żąda zastępczego świadectwa innej osoby z grupy.
+=Pozwala analizować publiczne źródło z tymi samymi kryteriami merytorycznymi.#Analizę publicznego źródła lub fikcyjnego przypadku ocenianą według tych samych kryteriów merytorycznych. Wybór formy nie może automatycznie obniżać oceny.
+}
+
+::KAT_01_12_12 Audyt działania::Jak odróżnisz audyt skuteczności ochrony od odhaczenia, że procedura istnieje? {
+~Uznaje procedurę za skuteczną, jeśli była kiedyś podpisana.
+=Sprawdza rzeczywiste funkcjonowanie kanałów, zapisuje wynik i odpowiedzialność za poprawkę.#Przypisz osoby odpowiedzialne i dowody z prób działania\: np. dostępność drugiego kanału, bezpieczną odpowiedź i potwierdzoną naprawę. Wynik wpisz wraz z datą i zakresem próby.
+~Liczy dokumenty bez sprawdzania ich działania.
+}
