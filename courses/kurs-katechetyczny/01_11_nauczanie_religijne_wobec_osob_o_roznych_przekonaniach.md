@@ -74,6 +74,12 @@ Unitatis redintegratio 3–4 wskazuje na istniejące więzi między chrześcijan
 
 **Ćwiczenie:** Porównaj katolickie i luterańskie źródło o chrzcie, osobno zapisując zgodności i rozbieżności.
 
+#### Aktualizacja źródłowa: katecheza o ekumenizmie z 2 grudnia 2026 r.
+
+Leon XIV, [Audiencja generalna — dekret Unitatis redintegratio](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261202-udienza-generale.html), 2.12.2026 (polska wersja tekstu, sprawdzona 3.12.2026), omawia chrzest jako podstawę więzi chrześcijan i dążenie do pełnej komunii. Jest to oficjalne źródło papieskiego nauczania, nie nowelizacja przepisów o udzielaniu sakramentów. Porównaj je z UR 3, 7, 11, 15 i 22.
+
+**Karta analizy źródła:** Uczestnik zapisuje trzy odrębne odpowiedzi: (a) jakie więzi istnieją między ochrzczonymi; (b) które różnice wymagają dalszego dialogu; (c) jaką formę wspólnego działania można zaproponować bez zakładania pełnej komunii sakramentalnej. Ocenie podlega poprawność odniesienia do źródła, nie osobiste wyznanie uczestnika. W konkretnej sprawie dopuszczenia do sakramentów należy osobno sprawdzić właściwe normy KPK, zwłaszcza kan. 844, i kompetencje szafarza.
+
 ### 4. Judaizm
 
 #### Judaizm i kontekst historyczny
@@ -188,6 +194,11 @@ Sformułowania zbiorowe typu «wszyscy wyznawcy» często pomijają różnorodno
 **Ćwiczenie:** Popraw pięć stereotypowych zdań, zastępując je sprawdzalnymi opisami.
 
 ### 10. Wspólne działanie
+
+#### Materiał do analizy — historia dialogu międzyreligijnego
+
+[Nostra aetate: a milestone. 28 October 1965 – 28 October 2025](https://www.youtube.com/watch?v=aeLaZRJrrW8) — Vatican News, YouTube, 28.10.2025. Według opisu wydawcy materiał ukazuje historię recepcji deklaracji, w tym spotkania papieży z przedstawicielami innych religii. Metadane angielskie, język audio i napisy niepotwierdzone. Tytuł, wydawca, data, adres i opis sprawdzone w indeksie 3.12.2026; odtwarzanie i licencja niezweryfikowane. Oficjalny kanał informacyjny Stolicy Apostolskiej; montaż historyczny nie zastępuje tekstu deklaracji. Zadanie: wyodrębnij dwa przykłady spotkań opisanych w materiale i przyporządkuj je do zasad Nostra aetate 2–4. Odróżnij gest dialogu od orzeczenia doktrynalnego.
+
 
 #### Materiał do analizy — Vimeo
 
@@ -605,10 +616,14 @@ Po spotkaniu uczestnicy anonimowo oceniają zrozumiałość stanowisk, możliwo�
 
 Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych twierdzeń; nie oznaczają pełnej recenzji naukowej.
 
+### Materiały audiowizualne i źródła internetowe
+
+Materiały z zadaniami znajdują się w odpowiednich zagadnieniach lekcji. Kontrola 3.12.2026: dodano film historyczny Vatican News w zagadnieniu 10 oraz oficjalny tekst katechezy Leona XIV w zagadnieniu 3. Tekst papieski nie jest liczony jako film. Statusy kontroli podano przy materiałach; pełna recenzja nagrań pozostaje otwarta.
+
 ### Stan jakości — audyt 2026-12-02
 
 - **Stan pliku:** aktualne liczniki znajdują się w spisie treści kursu; 31 numerowanych zagadnień, co najmniej 10 tabel, 3 schematy Mermaid i 5 grafik SVG.
-- **Materiały:** 10 unikatowych bezpośrednich adresów YouTube/Vimeo w pliku; 6 nowych publikacji Vimeo z zadaniami. Pełna recenzja i język audio pozostają otwarte.
+- **Materiały:** 11 unikatowych bezpośrednich adresów YouTube/Vimeo w pliku (po aktualizacji 3.12.2026); 6 nowych publikacji Vimeo z zadaniami. Pełna recenzja i język audio pozostają otwarte.
 - **Objętość:** próg 50 000 znaków całego pliku osiągnięty; nie oznacza to niezależnej recenzji ani pomiaru wyłącznie tekstu merytorycznego.
 - **Źródła i multimedia:** metadane, dostępność, dokładne odniesienia do tez i prawa autorskie wymagają kontroli; nie oznaczono pełnej recenzji jako ukończonej.
 - **Walidacja techniczna:** nie uruchomiono importu Moodle, kontroli SVG w przeglądarce ani renderingu wszystkich diagramów Mermaid.
