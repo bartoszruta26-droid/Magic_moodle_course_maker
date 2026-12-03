@@ -73,7 +73,42 @@ Braku możliwości oceny (NT, *not testable*) nie zastępuj wynikiem 1. Gdy skł
 
 **Klucz obserwatora:** uczestnik uznaje brak składowej za informację o ograniczeniu, a nie punkt; oddziela to, co opisano w GCS, od obserwacji ogniskowych; wie, że postępowanie wobec pogorszenia nie polega na zebraniu kompletu punktów przed zgłoszeniem. Po omówieniu napisz jedno zdanie, które będzie czytelne dla osoby przejmującej opiekę bez znajomości kart.
 
-## 4. Materiały audiowizualne i źródła internetowe
+## 4. Dobór krótkiej oceny poznawczej
+
+Zanim otworzysz formularz, rozstrzygnij, na jakie pytanie próbujesz odpowiedzieć: **co się zmieniło dziś**, **czy są przesłanki do poszerzenia planowej oceny**, czy **jak pacjent wykonuje konkretną czynność w życiu codziennym**. Jedna liczba nie odpowiada na wszystkie trzy pytania. GCS, przesiew w kierunku majaczenia i przesiew poznawczy służą odmiennym celom. Ich wyników nie przelicza się między sobą.
+
+| Pytanie | Co sprawdzić jako pierwsze | Właściwa granica wniosku |
+| --- | --- | --- |
+| „Czy to nowe pogorszenie?” | Czas zauważenia, początek lub wahania, zwykłe funkcjonowanie, źródło informacji, bezpieczeństwo. | Nie planuj rutynowego badania kosztem pilnej oceny nagłej zmiany. |
+| „Czy obecny obraz może odpowiadać majaczeniu?” | Nagłość lub zmienność stanu, bieżącą uwagę i kontakt, warunki badania i informacje od osób znających pacjenta. | Wynik narzędzia przesiewowego nie jest rozpoznaniem ani wskazaniem przyczyny. |
+| „Czy przewlekła trudność wymaga dalszej oceny?” | Relację pacjenta, konkretne przykłady z życia, przebieg zmian, wpływ na znane czynności i udogodnienia potrzebne do udziału. | Prawidłowy przesiew nie unieważnia wiarygodnych informacji o zmianie funkcjonowania. |
+| „Co potrafi w danym otoczeniu?” | Faktyczne warunki, pomoce, poziom samodzielności oraz różnicę między relacją i obserwacją. | Nie wyciągaj wniosku o pełnej samodzielności na podstawie krótkiego badania. |
+
+### 4.1. Ostra zmiana: 4AT i ograniczenia kontekstu
+
+Brytyjskie wytyczne NICE CG103 zalecają w objętym nimi kontekście szpitalnym i długoterminowym użycie 4AT przez kompetentnego pracownika przy wskaźnikach sugerujących majaczenie; w opiece intensywnej i sali pooperacyjnej wskazują CAM-ICU lub ICDSC zamiast 4AT.⁴ To przykład doboru metody do miejsca i pytania, a nie nakaz automatycznego wdrożenia w Polsce. Korzystaj z miejscowego protokołu, wersji narzędzia i instrukcji autora. 4AT obejmuje czujność, krótką ocenę orientacji, uwagę oraz ostrą zmianę lub zmienność.⁵ Nie zastępuje postępowania w stanie nagłym.
+
+Rozróżnij **część obserwowaną własnoręcznie** od **historii uzyskanej od osoby znającej pacjenta**. „Rano opiekun widział ją wykonującą zwykłe czynności, wieczorem zauważył naprzemienną senność i trudności w rozmowie” jest relacją opiekuna. „O 18:20 wymagała powtórzenia polecenia po każdej przerwie” jest obserwacją badającej. Obie mogą być przydatne, ale nie są tym samym. Jeśli brakuje informacji o stanie wcześniejszym, zaznacz brak i stosuj wyłącznie przewidziane reguły danego narzędzia. Nie przenoś znaczenia skrótu NT ani zasad sumowania GCS na 4AT.⁵
+
+### 4.2. Ocena planowa: warunki i ograniczenia
+
+Przesiew wykonuj zgodnie ze standaryzowaną instrukcją, na właściwej wersji językowej i w granicach kompetencji. W zaleceniach NICE NG97 krótki walidowany test jest częścią oceny, a nie samodzielnym rozstrzygnięciem o otępieniu.⁶ Mini-Cog jest przykładem narzędzia, którego autorzy udostępniają formularz i wyraźnie odróżniają przesiew od rozpoznania.⁷ W tym warsztacie nie drukujemy ani nie odtwarzamy z pamięci list słów i zasad skali: do formalnego zadania prowadzący udostępnia właściwy formularz z instrukcją.
+
+1. Zapisz, po co test jest wykonywany, oraz czy pacjent może rozumieć instrukcję i udzielić przewidzianej odpowiedzi.
+2. Przygotuj okulary, aparat słuchowy lub inne uzgodnione wsparcie przed próbą. Sprawdź, czy metoda dopuszcza proponowaną modyfikację. Nie zamieniaj własnej przeróbki w wynik standaryzowany.
+3. Jeżeli narzędzie wymaga rysowania, a znane ograniczenie ruchu lub wzroku uniemożliwia zadanie, nie utożsamiaj trudności wykonania z potwierdzonym zaburzeniem poznawczym. Zanotuj ograniczenie i uzgodnij odpowiednią metodę.
+4. Odnotuj nazwę, wersję, warunki, przewidziane składowe i nieocenione elementy. W rozmowie zwrot „ten wynik wymaga wyjaśnienia” jest uczciwszy niż „test wykazał otępienie”.
+5. Połącz wynik z wywiadem i funkcjonowaniem. Podaj konkretne przykłady, np. „córka zgłasza trzy pominięte wizyty mimo powiadomień w ostatnim tygodniu”, bez dopisywania przyczyny ani rozpoznania.
+
+### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
+
+**Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.
+
+**Karta 2.** Osoba według bliskich rozmawiała zwykle przed południem, a po południu wyraźnie zmienia się czujność i zdolność utrzymania wątku. **Klucz:** pytanie dotyczy nowej zmiany i bezpieczeństwa, nie rutynowego przesiewu otępienia. Zapisz dwa źródła informacji osobno, zgłoś stan właściwą ścieżką i stosuj narzędzie przeznaczone do danego kontekstu, jeżeli ocena nie opóźnia niezbędnej pomocy.
+
+**Karta 3.** Podczas planowego przesiewu badany nie może wykonać części graficznej z powodu funkcjonalnego ograniczenia ręki; odpowiedzi ustne są dostępne. **Klucz:** zapisz, które informacje pochodzą z dostępnej części oceny, wskaż przeszkodę i nie podawaj nieuprawnionej sumy. Wybierz adekwatną metodę albo skieruj do osoby mogącej dobrać ją zgodnie z potrzebami.
+
+## 5. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |
 | --- | --- | --- |
@@ -85,4 +120,9 @@ Braku możliwości oceny (NT, *not testable*) nie zastępuj wynikiem 1. Gdy skł
 2. Glasgow Structured Approach. [GCS Aid](https://www.glasgowcomascale.org/gcs-aid/). Materiał autorów usystematyzowanego podejścia do oceny i dokumentowania. Dostęp: 3 grudnia 2026.
 3. Glasgow Structured Approach. [Frequently Asked Questions](https://www.glasgowcomascale.org/faq/). Czynniki zakłócające, składowe nieocenialne i zasady zapisu. Dostęp: 3 grudnia 2026.
 
-**Do rozbudowy 16.3:** dobór krótkiego narzędzia poznawczego i odróżnienie ostrej zmiany od przewlekłych trudności, komunikacja przy zaburzeniach mowy, stacja łączona i pełna dokumentacja. Recenzja kliniczna oraz render/import Moodle do wykonania przed uznaniem lekcji za ukończoną.
+4. National Institute for Health and Care Excellence. [Delirium: prevention, diagnosis and management in hospital and long-term care. Recommendations, CG103](https://www.nice.org.uk/guidance/cg103/chapter/Recommendations). Wytyczne brytyjskie, w tym zalecenia dotyczące doboru narzędzia z aktualizacji 2023 r. Dostęp: 3 grudnia 2026.
+5. The 4AT. [4AT user guide](https://www.the4at.com/userguide). Szkolenie i omówienie zasad przez autorów narzędzia; w praktyce stosować właściwą wersję i miejscowe procedury. Dostęp: 3 grudnia 2026.
+6. National Institute for Health and Care Excellence. [Dementia: assessment, management and support. Recommendations, NG97](https://www.nice.org.uk/guidance/ng97/chapter/Recommendations). Wytyczne brytyjskie; przesiew jako element oceny, a nie samodzielne rozpoznanie. Dostęp: 3 grudnia 2026.
+7. Mini-Cog. [Frequently Asked Questions](https://mini-cog.com/faqs/) i [standaryzowany formularz](https://mini-cog.com/download-the-mini-cog-instrument/). Materiały twórców narzędzia; instrukcja i ograniczenia zastosowania. Dostęp: 3 grudnia 2026.
+
+**Do rozbudowy 16.3:** komunikacja przy zaburzeniach mowy, stacja łączona i pełna dokumentacja. Recenzja kliniczna oraz render/import Moodle do wykonania przed uznaniem lekcji za ukończoną.
