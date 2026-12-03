@@ -58,11 +58,11 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
 - Plik: `01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md`
-- Status: wersja robocza, 64073 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 5 YouTube, 6 Vimeo. 03.12.2026 rozróżniono cztery rodzaje dialogu i dodano studium przypadku z kluczem oraz polską ścieżkę porównania tekstów o dobrowolności dialogu. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md)
+- Status: wersja robocza, 64505 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 5 YouTube, 6 Vimeo. 03.12.2026 rozróżniono cztery rodzaje dialogu i dodano studium przypadku z kluczem oraz polską ścieżkę porównania tekstów o dobrowolności dialogu. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md)
 
 #### 1.12. Ochrona godności i wolności uczestnika katechezy
 - Plik: `01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md`
-- Status: wersja robocza, 68488 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 7 YouTube, 5 Vimeo. 03.12.2026 dodano kartę zgłoszeń, cztery próby dostępności i obiegu oraz polski materiał o dostępie do wsparcia z wariantem tekstowym. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
+- Status: wersja robocza, 68655 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 7 YouTube, 5 Vimeo. 03.12.2026 dodano kartę zgłoszeń, cztery próby dostępności i obiegu oraz polski materiał o dostępie do wsparcia z wariantem tekstowym. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
 
 ### Rozdział 2. Źródła wiary i hierarchia autorytetów
 - Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`

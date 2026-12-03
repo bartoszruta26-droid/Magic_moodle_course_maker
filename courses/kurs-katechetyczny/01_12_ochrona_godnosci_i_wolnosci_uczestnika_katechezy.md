@@ -21,7 +21,7 @@ Gaudium et spes 26–27 oraz Dignitas infinita przedstawiają godność jako pod
 
 
 
-#### Materiał do analizy
+#### Materiał do analizy: Wolność religijna bez narzucania przekonań
 
 [How to Defend Religious Freedom](https://www.youtube.com/watch?v=yR6mxnlKm30) — Bishop Robert Barron. 16:33–20:24: przeanalizuj granice wolności i różnicę między propozycją a narzucaniem.
 
@@ -48,7 +48,7 @@ Konwencja o prawach dziecka, art. 3, 12, 14 i 19, wskazuje na dobro dziecka, jeg
 [Together against school bullying (long version)](https://www.youtube.com/watch?v=rgMwh5Fnp3I) — UNESCO; YouTube; 2020-11-05. Sprawdzenie indeksu publicznego: 02.12.2026. Metadane anglojęzyczne; język audio, napisy, licencja i możliwość osadzenia niepotwierdzone. Przemoc rówieśnicza i jej konsekwencje. Zadanie: Rozpisz reakcję świadka, prowadzącego i koordynatora; zaproponuj bezpieczne zgłoszenie bez publicznego wskazywania dziecka. Materiał pomocniczy organizacji zajmujących się edukacją lub ochroną dzieci, nie dokument Magisterium ani wykładnia prawa polskiego; prowadzący przed zajęciami sprawdza pełne nagranie i zgodność z lokalnymi procedurami.
 
 
-#### Materiał do analizy
+#### Materiał do analizy: Prawo dziecka do wysłuchania
 
 [My day, my rights: Pedro in Guatemala](https://www.youtube.com/watch?v=TFI5K-Xukl8) — UNICEF, YouTube, język angielski. Na podstawie nagrania oraz art. 12 i 19 Konwencji o prawach dziecka przygotuj trzy rozwiązania umożliwiające dziecku bezpieczne zgłaszanie potrzeb. Tytuł, wydawca i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełna recenzja nagrania oczekuje.
 
@@ -131,7 +131,7 @@ RODO art. 5 wymaga minimalizacji i ograniczenia celu, a art. 9 szczególnie chro
 
 ### 7. Dostępność
 
-#### Materiał do analizy
+#### Materiał do analizy: Niepełnosprawność a dostęp do ochrony
 
 [Disability and Child Protection](https://www.youtube.com/watch?v=3SzazN2OrsQ) — UNICEF, 29.11.2012, angielski. Zakres: bariery uczestnictwa i ochrona dzieci z niepełnosprawnościami. Zadanie: wskaż trzy bariery w środowisku katechetycznym oraz mierzalne sposoby ich usunięcia. Metadane i opis potwierdzone w wynikach wyszukiwania 2.12.2026; pełny odsłuch oczekuje.
 
@@ -347,7 +347,7 @@ flowchart TD
 
 ### 18. Granice kontaktu cyfrowego
 
-#### Materiał do analizy
+#### Materiał do analizy: Odpowiedzialność dorosłych za bezpieczeństwo w sieci
 
 [Who is responsible for protecting children online?](https://www.youtube.com/watch?v=Dbm_SqvCI58) — UNICEF, YouTube, język angielski. Dla dorosłych katechetów: opracuj podział odpowiedzialności między administratorem platformy, prowadzącym i opiekunem. Wskaż niezależny kanał zgłoszenia zagrożenia. Tytuł, wydawca i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełna recenzja nagrania oczekuje. Ponowna kontrola metadanych 2.12.2026: oficjalny kanał UNICEF, publikacja 3.09.2026. Opis dotyczy odpowiedzialności platform i dorosłych za bezpieczeństwo dzieci. Pełnego nagrania nie odsłuchano.
 

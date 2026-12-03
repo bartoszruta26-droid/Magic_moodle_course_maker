@@ -49,7 +49,7 @@ Dignitatis humanae 2 i 10 oraz KPK kan. 748 §2 wykluczają przymuszanie do przy
 
 ### 3. Dialog ekumeniczny
 
-#### Materiał do analizy — Vimeo
+#### Materiał do analizy: Recepcja Nostra aetate, część druga
 
 [Nostra aetate: The Leaven of Good – Part 2](https://vimeo.com/232948009) — Dicastery InterreligiousDialogue. Zakres według opisu wydawcy: Rozwój dialogu od 1965 r.. Język metadanych: angielski; język audio i napisy niepotwierdzone. Zadanie po obejrzeniu: Sporządź oś trzech zmian historycznych; odróżnij dialog międzyreligijny od ekumenizmu i wskaż podstawę w Nostra aetate 2 oraz Unitatis redintegratio 4. Metadane publikacji sprawdzone w indeksie 2.12.2026; odtwarzanie, pełna recenzja i licencja niezweryfikowane. Materiał pomocniczy, nie samodzielna norma doktrynalna.
 
@@ -63,7 +63,7 @@ Dignitatis humanae 2 i 10 oraz KPK kan. 748 §2 wykluczają przymuszanie do przy
 
 
 
-#### Materiał do analizy
+#### Materiał do analizy: Poszukiwanie prawdy a dialog między religiami
 
 [Pope: Christians’ restless search for Truth leads us to interreligious dialogue](https://www.youtube.com/watch?v=rb8PjPmUinc) — Vatican News – English. Wskaż związek poszukiwania prawdy z dialogiem i porównaj z Nostra aetate 2.
 
@@ -181,7 +181,7 @@ Unitatis redintegratio 11 mówi o hierarchii prawd ze względu na ich związek z
 
 ### 9. Język i stereotypy
 
-#### Materiał do analizy — Vimeo
+#### Materiał do analizy: Film dokumentalny jako ćwiczenie dialogu
 
 [Documentary Film as Interreligious Dialogue by Jenn Lindsay and Becca Proietti (Video Abstract)](https://vimeo.com/1195378988) — So Fare Films. Zakres według opisu wydawcy: Film dokumentalny a stereotypy religijne. Język metadanych: angielski; język audio i napisy niepotwierdzone. Zadanie po obejrzeniu: Porównaj opis badania z artykułem DOI 10.3390/rel14030293; wskaż ograniczenia wnioskowania o zmianie postaw. Metadane publikacji sprawdzone w indeksie 2.12.2026; odtwarzanie, pełna recenzja i licencja niezweryfikowane. Materiał pomocniczy, nie samodzielna norma doktrynalna.
 
@@ -200,7 +200,7 @@ Sformułowania zbiorowe typu «wszyscy wyznawcy» często pomijają różnorodno
 [Nostra aetate: a milestone. 28 October 1965 – 28 October 2025](https://www.youtube.com/watch?v=aeLaZRJrrW8) — Vatican News, YouTube, 28.10.2025. Według opisu wydawcy materiał ukazuje historię recepcji deklaracji, w tym spotkania papieży z przedstawicielami innych religii. Metadane angielskie, język audio i napisy niepotwierdzone. Tytuł, wydawca, data, adres i opis sprawdzone w indeksie 3.12.2026; odtwarzanie i licencja niezweryfikowane. Oficjalny kanał informacyjny Stolicy Apostolskiej; montaż historyczny nie zastępuje tekstu deklaracji. Zadanie: wyodrębnij dwa przykłady spotkań opisanych w materiale i przyporządkuj je do zasad Nostra aetate 2–4. Odróżnij gest dialogu od orzeczenia doktrynalnego.
 
 
-#### Materiał do analizy — Vimeo
+#### Materiał do analizy: Współczesne wyzwania dialogu, część trzecia
 
 [Nostra Aetate: The Leaven of Good – Part III](https://vimeo.com/145252146) — Dicastery InterreligiousDialogue. Zakres według opisu wydawcy: Współczesne wyzwania dialogu. Język metadanych: angielski; język audio i napisy niepotwierdzone. Zadanie po obejrzeniu: Zaprojektuj wspólne działanie na rzecz pokoju, określając cel, dobrowolność uczestnictwa i granice wspólnej modlitwy. Metadane publikacji sprawdzone w indeksie 2.12.2026; odtwarzanie, pełna recenzja i licencja niezweryfikowane. Materiał pomocniczy, nie samodzielna norma doktrynalna.
 
@@ -272,7 +272,7 @@ Uczestnik może poprawnie przedstawić naukę, której osobiście nie podziela. 
 
 ### 13. Rozróżnienie dialogu religijnego i negocjacji doktrynalnej
 
-#### Materiał do analizy
+#### Materiał do analizy: Paweł VI i początki instytucjonalnego dialogu
 
 [Steps in Interreligious Dialogue, Part I](https://www.youtube.com/watch?v=B6rKqsYPM1k) — USCCB, 27.08.2015, angielski. Anthony Cirelli omawia działalność Pawła VI po Nostra aetate. Zadanie: zestaw opis historyczny z Nostra aetate 2 i wskaż różnicę między dialogiem a uzgodnieniem doktrynalnym. Kryterium oceny: dwa poprawnie przypisane twierdzenia i jedna granica wnioskowania. Tytuł, wydawca, data i opis potwierdzone w indeksie wyszukiwarki 2.12.2026; pełny odsłuch i dostępność odtwarzania niepotwierdzone.
 
@@ -350,7 +350,7 @@ Zaproszenie do obserwowania liturgii należy odróżnić od zaproszenia do przyj
 
 ### 18. Kryteria doboru tekstów innych religii
 
-#### Materiał do analizy — Vimeo
+#### Materiał do analizy: Granice porównania Biblii i Koranu
 
 [One Book for Peace](https://vimeo.com/327743829) — Ryan Atkinson. Zakres według opisu wydawcy: Porównawcze zestawienie Biblii i Koranu. Język metadanych: angielski; język audio i napisy niepotwierdzone. Zadanie po obejrzeniu: Wybierz po jednym fragmencie z obu ksiąg, ustal kontekst i wyjaśnij, dlaczego podobieństwo etyczne nie oznacza identyczności doktryn. Metadane publikacji sprawdzone w indeksie 2.12.2026; odtwarzanie, pełna recenzja i licencja niezweryfikowane. Materiał pomocniczy, nie samodzielna norma doktrynalna.
 
@@ -396,7 +396,7 @@ Praktyka kulturowa może zachować formę religijną mimo odmiennego znaczenia d
 
 ### 22. Dialog z osobami niereligijnymi
 
-#### Materiał do analizy
+#### Materiał do analizy: Argumenty na rzecz wolności religijnej
 
 [WOF 138: Why Religious Liberty? (Word on Fire, 2018)](https://www.wordonfire.org/videos/wordonfire-show/episode138/) — język angielski. Od 5:50 przeanalizuj uzasadnienie wolności religijnej również dla ateistów. Metadane i opis odnaleziono 1.12.2026; pełne odsłuchanie i recenzja pozostają do wykonania.
 
@@ -428,7 +428,7 @@ Prowadzący wyznacza czas wypowiedzi, zakazuje ataków osobistych i prosi o uzas
 
 ### 25. Projekt zajęć międzywyznaniowych
 
-#### Materiał do analizy — Vimeo
+#### Materiał do analizy: Edukacja pokojowa i różnica między formami dialogu
 
 [Promoting Interreligious Dialogue and Ecumenism](https://vimeo.com/527142025) — IAFOR. Zakres według opisu wydawcy: Edukacja pokojowa i dialog. Język metadanych: angielski; język audio i napisy niepotwierdzone. Zadanie po obejrzeniu: Opracuj konspekt zajęć z dwoma mierzalnymi celami i odrębnymi definicjami ekumenizmu oraz dialogu międzyreligijnego. Metadane publikacji sprawdzone w indeksie 2.12.2026; odtwarzanie, pełna recenzja i licencja niezweryfikowane. Materiał pomocniczy, nie samodzielna norma doktrynalna.
 
@@ -466,17 +466,17 @@ W porównaniu tradycji chrześcijańskich należy zacząć od tekstu Mt 28,19 or
 
 ### 27. Spotkanie z przedstawicielem innej wspólnoty
 
-#### Materiał do analizy — Vimeo
+#### Materiał do analizy: Dialog w rocznicę Nostra aetate: spotkanie w Nowym Jorku
 
 [Cardinal Dolan Marks 60th Anniversary of Nostra Aetate with Interfaith Dialogue at the Sheen Center](https://vimeo.com/1134371030) — The Good Newsroom. Zakres według opisu wydawcy: Spotkanie katolików, żydów i muzułmanów. Język metadanych: angielski; język audio i napisy niepotwierdzone. Zadanie po obejrzeniu: Przygotuj trzy neutralne pytania do rozmówców; oddziel wypowiedzi uczestników od norm Magisterium. Metadane publikacji sprawdzone w indeksie 2.12.2026; odtwarzanie, pełna recenzja i licencja niezweryfikowane. Materiał pomocniczy, nie samodzielna norma doktrynalna.
 
 
-#### Materiał do analizy
+#### Materiał do analizy: Katecheza rocznicowa Leona XIV: nagranie
 
 [Pope's Catechesis 2025-10-29 on the 60th anniversary of NOSTRA AETATE](https://www.youtube.com/watch?v=mWDwDxGqIxg) — En ti confío, 29.10.2025, retransmisja dzięki Vatican News; język nagrania wymaga potwierdzenia odsłuchem. Zadanie: porównaj wypowiedź z tekstem deklaracji soborowej i oddziel treść nauczania od komentarza wydawcy. Nie traktuj retransmisji jako samodzielnego dokumentu Magisterium. Tytuł, wydawca, data i opis potwierdzone w indeksie wyszukiwarki 2.12.2026; pełny odsłuch i dostępność odtwarzania niepotwierdzone.
 
 
-#### Materiał do analizy
+#### Materiał do analizy: Międzyreligijne spotkanie w Metz
 
 [Highlights of Pope Leo XIV's interreligious meeting in Metz](https://www.youtube.com/watch?v=Z3oiFJM0jlM) — Vatican News, 28.09.2026, język angielski. Opis wydawcy wskazuje na dialog i sprzeciw wobec uzasadniania przemocy religią. Zadanie: po obejrzeniu rozróżnij deklaracje dotyczące pokoju, zasady dialogu i twierdzenia doktrynalne; wskaż dwa konkretne zastosowania w pracy katechety. Metadane potwierdzone w wyszukiwarce 1.12.2026; pełna recenzja nagrania oczekuje.
 
