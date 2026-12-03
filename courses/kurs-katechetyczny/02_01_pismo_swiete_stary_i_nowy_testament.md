@@ -318,16 +318,27 @@ Teksty o chrzcie, Eucharystii, pojednaniu, namaszczeniu, święceniach i małże
 
 ### 13. Historia przekazu tekstu biblijnego
 
-**Rozwinięcie specjalistyczne:** Krytyka tekstu rozróżnia świadectwa bezpośrednie i pośrednie. Rękopis grecki jest świadectwem tekstu Nowego Testamentu, a cytat autora starożytnego może pośrednio dokumentować jego brzmienie. Przy ocenie wariantu uwzględnia się wiek, relacje między świadectwami i prawdopodobieństwo powstania zmiany. Sama liczba rękopisów nie przesądza o pierwotności wariantu. Przykład dydaktyczny: zakończenie Ewangelii Marka 16,9–20 wymaga odróżnienia historii przekazu od jego recepcji kanonicznej.
+Wydrukowana Biblia, starożytny rękopis i przypis wydawcy odpowiadają na różne pytania. Krytyka tekstu porównuje dostępne świadectwa i bada, jakie brzmienie można na ich podstawie najlepiej uzasadnić. Liczba kopii o danym brzmieniu nie daje sama w sobie odpowiedzi: kopie mogą mieć wspólne źródło, a pojedyncze starsze świadectwo także wymaga porównania z innymi. Pierwsze zadanie ucznia nie polega na rozstrzygnięciu sporu o autorstwo, lecz na nazwaniu tego, co oglądane świadectwo rzeczywiście pokazuje.
 
+| Materiał | Co można z niego ustalić? | Granica wnioskowania |
+|---|---|---|
+| Faksymile rękopisu | Co zachowało się w określonym egzemplarzu, na danej karcie | Jeden egzemplarz nie oddaje całej historii przekazu |
+| Transkrypcja w projekcie cyfrowym | Jak redaktorzy odczytali zapis i gdzie umieścili go w strukturze tekstu | Wariant nie staje się własnoręcznym zapisem autora dzięki przypisaniu numeru wersetu |
+| Przekład z przypisem | Co wydawca umieścił w tekście głównym oraz jakie świadectwa albo hipotezy objaśnia | Komentarz wydania nie jest ani tekstem Pisma, ani jego rękopisem |
+| Wypowiedź o kanonie | Jak dana tradycja przyjmuje tekst do zbioru ksiąg biblijnych | Stwierdzenie recepcji kanonicznej nie datuje zachowanej kopii ani nie wskazuje automatycznie autora każdego fragmentu |
 
-Teksty biblijne były przekazywane w rękopisach przed upowszechnieniem druku. Krytyka tekstu porównuje świadectwa rękopiśmienne, przekłady starożytne i cytaty, aby ustalić możliwie dobrze uzasadnione brzmienie tekstu. Istnienie wariantów nie oznacza automatycznie dowolności interpretacji. Należy odróżnić wariant pisowni, różnicę składniową i wariant wpływający na sens.
+#### Warsztat źródłowy: dwa świadectwa i jedno pytanie za dużo
 
-| Świadectwo | Znaczenie |
-|---|---|
-| Rękopis hebrajski | Tradycja tekstu Starego Testamentu |
-| Septuaginta | Starożytny przekład grecki i tradycja tekstualna |
-| Rękopis grecki NT | Świadectwo przekazu Nowego Testamentu |
+**Materiały:**
+
+- [*Codex Sinaiticus*, karta 228 recto](https://codexsinaiticus.org/en/manuscript.aspx?book=34&chapter=16&lid=en&side=r&verse=8&zoomslider=0): karta opisana przez projekt cyfrowy jako Mk 16,1–8 / Łk 1,1–18. Grecki rękopis i transkrypcja; oznaczenie zakresu jest współczesną informacją edytorską. W tej lekcji korzystamy z odczytu strony projektu; nie trzeba odczytywać greckich liter samodzielnie.
+- [*Mark*, rozdział 16, USCCB](https://bible.usccb.org/bible/mark/16): anglojęzyczne wydanie, które wyróżnia dłuższe zakończenie Mk 16,9–20, podaje także krótsze zakończenie i osobno objaśnia historię przekazu oraz katolicką recepcję dłuższego fragmentu. To źródło redakcyjne przekładu, nie faksymile ani nowa definicja doktrynalna. Obie strony odczytano 3.12.2026.
+
+**Instrukcja dla pary.** Najpierw przepisz podany na stronie rękopisu zakres ksiąg; nie cytuj przypadkowych słów z sąsiedniej kolumny. Następnie przeczytaj Mk 16,6–8 i zaznacz, gdzie w wydaniu USCCB zaczyna się wyróżniona końcówka. Na karcie odpowiedzi rozdziel: (1) obserwację tego, co jest na karcie rękopisu, (2) dwie informacje z przypisu wydawcy, (3) pytanie o pierwotne zakończenie, którego samo ćwiczenie nie rozstrzyga. Na końcu popraw zdanie: „Skoro w tym rękopisie nie ma dalszych wersetów, katecheta wprowadził je do Biblii”.
+
+**Klucz odpowiedzi.** W prezentowanym świadectwie po końcu Mk 16,8 następuje Łukasz, podczas gdy współczesne wydanie katolickie publikuje Mk 16,9–20 i opisuje różnice między zakończeniami. Według przypisu wydawcy dłuższa forma należy do tradycyjnie przyjętego tekstu kanonicznego, choć kwestia pochodzenia ustępu jest odrębnym problemem historycznoliterackim. Uczestnik powinien zachować tę odrębność, zamiast uznawać samą obecność lub nieobecność tekstu w jednym rękopisie za dowód nowoczesnej ingerencji. Sam Mk 16,6 należy do fragmentu czytanego w obu zestawionych świadectwach; brak Mk 16,9–20 w tym egzemplarzu nie oznacza braku narracji o pustym grobie i orędziu o zmartwychwstaniu.
+
+**Zadanie dostępne bez obrazu rękopisu:** prowadzący udostępnia opis zakresu karty i odczytuje parafrazę przypisu w języku polskim, zaznaczając, gdzie mówi wydawca, a gdzie omawiany przekład. Ocena dotyczy rozróżnienia świadectwa, komentarza i recepcji, nie znajomości greki ani angielskiego; pełna rekonstrukcja historii tekstu pozostaje poza zakresem warsztatu.
 
 ### 14. Septuaginta i Wulgata
 
