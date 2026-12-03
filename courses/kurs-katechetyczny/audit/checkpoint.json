@@ -4,7 +4,7 @@
   "lastUpdatedUtc": "2026-12-03",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "6fbac8ace8d2434c155c860ce902846741e0c612",
+  "verifiedContentHead": "c79f697cdd0088271eed46d6d07f61c224dba633",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.39.5-2",
@@ -15,7 +15,7 @@
   "next": [
     {
       "id": "KAT-02-02-HIST",
-      "work": "Uzupełnić 2.2: przekaz w liturgii, teksty Ojców poza Ireneuszem, więcej przypadków i zweryfikowanych mediów.",
+      "work": "Rozwinąć 2.2: przekaz w dalszych świadectwach wschodnich i zachodnich, recepcja Nicei, więcej przypadków i zweryfikowanych polskich mediów.",
       "state": "READY"
     },
     {
@@ -37,7 +37,9 @@
     "27381bc092d6c743403d860f845d4a704da688ca",
     "e2607f5428d74efb6efbec15bc4ddb0dbfa24a0d",
     "f4e8304f098f94f530f49008fec581d5733da1bd",
-    "6fbac8ace8d2434c155c860ce902846741e0c612"
+    "6fbac8ace8d2434c155c860ce902846741e0c612",
+    "26a62a704b094c591d7207e363b8206f8ecc6306",
+    "c79f697cdd0088271eed46d6d07f61c224dba633"
   ],
   "references": [
     "course.md",

@@ -76,7 +76,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
-- Status: szkic 16445 znaków. Pismo, Tradycja i Magisterium; trzy teksty biblijne, Ireneusz i Nicea, 4 warsztaty, 3 przypadki, 3 tabele, Mermaid i autorskie SVG, 11 pozycji bibliografii. [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md) · [10 pytań GIFT](question-bank/02_02.gift). Próg 50 000 znaków, recenzja, odtwarzanie i import Moodle pozostają otwarte.
+- Status: szkic 21643 znaków. Pismo, Tradycja i Magisterium; trzy teksty biblijne, Ireneusz, Nicea, Justyn i liturgia, porównanie ekumeniczne; 6 warsztatów, 4 przypadki, 4 tabele, Mermaid i autorskie SVG, 14 pozycji bibliografii. [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md) · [10 pytań GIFT](question-bank/02_02.gift). Próg 50 000 znaków, recenzja, odtwarzanie i import Moodle pozostają otwarte.
 
 #### 2.3. Magisterium Kościoła katolickiego
 - Plik: `02_03_magisterium_kosciola_katolickiego.md`
