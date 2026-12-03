@@ -118,6 +118,37 @@ Taka opisowa próba nie jest wykonaniem MDS-UPDRS. Oficjalne opracowanie tej ska
 
 **Ćwiczenie w parach.** Obserwator dostaje dwa zapisy: „ruchy lewe spowolnione” i „po lewej na początku zakres podobny jak z prawej, potem maleje i pojawiają się przerwy; początkowo zrozumiano polecenie”. Ma ustalić, który zapis da się użyć do ponownej obserwacji i czego nadal nie wiadomo (pozycja, tolerancja bólu, czas, historia). W ocenie liczy się możliwość powtórzenia tej samej próby, nie dopasowanie etykiety do opisu.
 
+## 16.5.8. Rozpoznawanie niedowładu i wzorców: najpierw mapa
+
+Mapa ma określić, **które jakości ruchu i gdzie** odbiegają od stanu wyjściowego. Rozdziel stronę ciała, odcinek bliższy i dalszy, ruch bardziej i mniej osłabiony, czucie, wyniki odruchów, trofikę oraz czas wystąpienia. Wnioski oznacz jako hipotezę. Na przykład „zginanie grzbietowe stopy słabsze po prawej” jest danymi z badania. „Podejrzewam zajęcie układu obwodowego” jest wnioskiem wymagającym danych o innych ruchach, czuciu i odruchach. W razie alarmowej dynamiki natychmiastowość pomocy jest ważniejsza niż dokładna lokalizacja [1,6].
+
+| Rozkład obserwacji | Co kieruje dalszym badaniem | Czego nie rozstrzyga |
+|---|---|---|
+| Świeży jednostronny niedowład z objawami twarzy lub mowy | Lokalna ścieżka nagła i dokumentacja czasu | Nie czekaj na wzmożone odruchy lub pełen zestaw cech ośrodkowych |
+| Osłabienie po jednej stronie z wyraźnie zwiększonymi odruchami, zaobserwowanym objawem piramidowym lub wzorcem napięcia | Możliwy udział dróg ośrodkowych; porównaj rozkład twarz–ręka–noga i inne domeny | Żadne pojedyncze odchylenie nie wskazuje pewnej etiologii; obraz we wczesnym okresie bywa niepełny |
+| Osłabienie w rozkładzie wybranych ruchów wraz z odpowiednią zmianą czucia lub odruchu | Rozważ obwodową lokalizację; zbadaj, czy rozkład pasuje do nerwu, korzenia lub splotu | Zgodność z pojedynczym nerwem nie wyklucza innego poziomu; ból może zmieniać mapę |
+| Osłabienie bliższe obustronne, trudność rozpoczęcia wstawania bez użycia rąk | Rozdziel siłę, ból, zakres i technikę; zestaw z innymi zadaniami i wywiadem | Nie rozpoznawaj miopatii na podstawie samego wstawania z krzesła |
+| Siła pojedynczego ruchu dobra, ale przerwy lub wyczerpanie przy pracy | Rozdziel męczliwość, wytrzymałość, tempo, ból i uwagę; zanotuj zmienność | Nie przypisuj niezgodności słabej motywacji ani jednej chorobie |
+| Niejednoznaczne różnice po stronie z urażonym stawem | Wróć do pozycji, zakresu i stanu wyjściowego; możliwa nowa próba tylko jeśli bezpieczna | Brak miarodajnej próby to nie brak ubytku |
+
+Wzorzec ośrodkowy nie wymaga, aby wszystkie jego cechy były obecne równocześnie. Pogłębiona ocena odruchów należy do [16.7 (temat w spisie kursu)](course.md#167-praktyczna-ocena-odruchów) i [podstaw neurofizjologicznych](8_1_podstawy_neurofizjologii_odruchow.md). Zanik mięśni, fascykulacje, odruchy i rozkład czucia są rozpatrywane łącznie, a nie jako zestaw automatycznych reguł. Różnica pomiędzy słabszą kontrolą ruchu a osłabieniem mięśnia bywa widoczna dopiero po ustabilizowaniu pozycji i zmianie sposobu odpowiedzi. Szerszą interpretację funkcjonalną rozwija [9.6. Ocena ciężkości i funkcjonowania](9_6_ocena_ciezkosci_i_funkcjonowania.md).
+
+**Przypadek 5: trudność z obuwiem.** W fikcyjnej karcie zapisano, że pacjent od pewnego czasu zahacza przodem obuwia o próg. Nie rozpoczynaj od próby chodu bez asekuracji. Porównaj stan wyjściowy, ból, zakres ruchu, zginanie grzbietowe stopy, inne ruchy w tej samej kończynie i zgłaszane czucie. Klucz: oddziel skargę funkcjonalną od mapy odchyleń; „podejrzenie osłabienia unoszenia przodostopia” nie jest rozpoznaniem uszkodzenia konkretnego nerwu. Jeżeli problem jest nowy lub narastający, informacje o czasie i dynamice trzeba przekazać zgodnie z pilnością w realnej opiece.
+
+## 16.5.9. Ruchy mimowolne: opis bez nadinterpretacji
+
+Zacznij od obserwacji kończyny w wygodnym podparciu, potem jeśli jest to bezpieczne zmień pojedynczy warunek: utrzymanie pozycji lub prosta celowa czynność. Notuj, czy zjawisko jest rytmiczne, jakiej części ciała dotyczy, w jakiej sytuacji pojawia się lub zanika oraz czy nasila się w toku zadania. Konsensus International Parkinson and Movement Disorder Society odróżnia kliniczny opis drżenia od określenia jego przyczyny [7]. Używając terminu „drżenie”, sprawdź rytmiczność i oscylację; nagły pojedynczy ruch czy utrwalona nienaturalna pozycja to inne opisy wyjściowe. Nie wymuszaj stresu, silnego wysiłku ani długiego utrzymania kończyny tylko po to, aby ujawnić ruch.
+
+| Sytuacja w stacji | Przykład zapisu | Odpowiedzialne ograniczenie |
+|---|---|---|
+| Ręka podparta, osoba swobodnie siedzi | „Widoczne drobne oscylacje prawej ręki w podparciu, zmniejszyły się przy ruchu do celu” | Zapis warunku nie rozpoznaje choroby Parkinsona |
+| Pozycja utrzymywana przeciw grawitacji | „Drgania obustronne pojawiają się przy utrzymaniu dłoni, lewa strona wyraźniej” | Nie wnioskuj o typie drżenia bez dopytania o przebieg i inne warunki |
+| Ruch powtarzalny, pojawiają się pojedyncze szarpnięcia | „Krótkie, nieregularne szarpnięcia w trakcie czynności” | Nie etykietuj jako drżenia wymagającego rytmiczności |
+| Czynność zmienia ułożenie palców | „Podczas chwytu układ palców staje się nietypowy; w spoczynku tego nie widziano” | Nie rozpoznawaj dystonii po jednej obserwacji, zwłaszcza przy bólu |
+| Brak objawu w sali | „Objaw zgłaszany w domu, nie zaobserwowano podczas krótkiej stacji” | Nie zastępuj niezaobserwowania stwierdzeniem, że objaw nie istnieje |
+
+**Przypadek 6: ruch widoczny przy sięganiu po kubek.** Nagranie dydaktyczne (lub opis aktora, jeśli brak odtwarzacza) pokazuje, że ruch dłoni jest wyraźniejszy w trakcie zadania niż w podparciu. Klucz: podaj warunek, stronę i charakter ruchu; oddziel widoczny ruch od jego przyczyny. Jeśli pojawia się zbliżając do celu, opisz dynamikę, ale nie rozpoznawaj etiologii jedynie na tej podstawie [7]. Dobierz bezpieczny, lekki przedmiot i nie badaj osoby z nowymi alarmowymi objawami „dla potwierdzenia filmem”. Nagrania z prawdziwymi danymi pacjentów nie są dopuszczalne w repozytorium kursu.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i metadanych wydawców: 3 grudnia 2026 r. Nagrania linkowane, niekopiowane. Odtwarzanie i napisy nie zostały potwierdzone. Ćwiczenia w rozdziale można wykonać niezależnie od filmu.
@@ -133,5 +164,7 @@ Sprawdzenie adresów i metadanych wydawców: 3 grudnia 2026 r. Nagrania linkowan
 1. Centrum e-Zdrowia. Udar? Reaguj szybko [Internet]. pacjent.gov.pl; [cyt. 2026 gru 3]. Dostęp: https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko.
 2. Medical Research Council. Aids to the examination of the peripheral nervous system. Memorandum no. 45 [Internet]. 1976 [cyt. 2026 gru 3]. Dostęp: https://www.ukri.org/publications/aids-to-the-examination-of-the-peripheral-nervous-system/.
 3. University of Utah. Motor > Normal. NeuroLogic Examination for Adults [Internet]. [cyt. 2026 gru 3]. Dostęp: https://neurologicexam.med.utah.edu/adult/html/motor_normal.html.
-4. Pandyan AD, Price CIM, Rodgers H, Barnes MP, Johnson GR. The relationship between clinical and laboratory measures of spasticity. Clin Rehabil. 2001;15(2):158–68. Dostęp: https://pubmed.ncbi.nlm.nih.gov/11676758/.
+4. Vattanasilp W, Ada L. The relationship between clinical and laboratory measures of spasticity. Aust J Physiother. 1999;45(2):135–9. doi:10.1016/S0004-9514(14)60345-7. Dostęp: https://pubmed.ncbi.nlm.nih.gov/11676758/.
 5. Goetz CG, Tilley BC, Shaftman SR, Stebbins GT, Fahn S, Martinez-Martin P, i wsp. Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale (MDS-UPDRS): scale presentation and clinimetric testing results. Mov Disord. 2008;23(15):2129–70. doi:10.1002/mds.22340.
+6. University of Utah. Motor > Anatomy. NeuroLogic Examination for Adults [Internet]. [cyt. 2026 gru 3]. Dostęp: https://neurologicexam.med.utah.edu/adult/html/motor_anatomy.html.
+7. Bhatia KP, Bain P, Bajaj N, Elble RJ, Hallett M, Louis ED, i wsp. Consensus Statement on the classification of tremors, from the task force on tremor of the International Parkinson and Movement Disorder Society. Mov Disord. 2018;33(1):75–87. doi:10.1002/mds.27121.
