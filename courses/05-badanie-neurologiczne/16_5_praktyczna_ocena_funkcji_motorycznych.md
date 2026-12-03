@@ -195,6 +195,18 @@ Punktuj 0–2 za zgodę i gotowość przerwania, dobór jednej bezpiecznej prób
 
 Nie żądaj ustalenia źródła każdego objawu przed wezwaniem pomocy. W sytuacji stabilnej te same cztery kategorie przydają się przy przekazaniu różnicy między wynikiem z wizyty a realną czynnością dnia codziennego.
 
+
+## 16.5.13. Sprawdzenie wiedzy i samodzielne uzasadnienie
+
+[12 pytań do importu w formacie GIFT](question-bank/16_05.gift) stanowi etap sprawdzenia rozumienia. Odpowiedź wyboru nie zastępuje wykonania próby w stacji. Prowadzący może poprosić po zakończeniu o wyjaśnienie jednej decyzji: co musiałoby się zmienić w warunkach badania, aby nowa obserwacja była porównywalna?
+
+1. **Odciążenie:** dlaczego podparcie kończyny nie może aktywnie zastępować skurczu pacjenta? **Klucz:** podparcie zmienia warunek działania ciężaru, ale ruch ma pozostać własny; pomoc w jego kierunku podważa rozróżnienie 2 i 3.
+2. **Warunki przerwania:** co notujesz, jeśli osoba najpierw wykonała ruch, lecz przy próbie oporowej prosi o zatrzymanie z powodu bólu? **Klucz:** opisz udokumentowany ruch i przyczynę odstąpienia; nie zgaduj stopnia oporowego.
+3. **Zjawisko bierne:** czym różni się opór w ruchu biernym od siły zgięcia? **Klucz:** inny charakter zadania i udział różnych mechanizmów; sam opór nie określa zdolności do dowolnego ruchu.
+4. **Dane od świadków:** dlaczego w nagłym przypadku podajesz osobno czas pierwszego zauważenia i ostatni normalny stan? **Klucz:** świadek mógł zobaczyć objaw po jego początku; oba czasy wraz ze źródłem są przydatne, ale ich ustalanie nie opóźnia pomocy.
+5. **Powtarzalność:** które dwa szczegóły pomogą w powtórzeniu obserwacji za tydzień? **Klucz:** np. strona i dokładna pozycja, zakres i miejsce kontaktu lub ten sam rodzaj oporu. Zmiany warunków odnotuj.
+6. **Przeniesienie do życia:** czy z dobrego wyniku pojedynczego ruchu potwierdzisz samodzielne jedzenie? **Klucz:** nie. Oddziel próbę funkcji pojedynczego mięśnia od obserwacji złożonej czynności oraz danych o zwykłym środowisku [8].
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i metadanych wydawców: 3 grudnia 2026 r. Nagrania linkowane, niekopiowane. Odtwarzanie i napisy nie zostały potwierdzone. Ćwiczenia w rozdziale można wykonać niezależnie od filmu.
