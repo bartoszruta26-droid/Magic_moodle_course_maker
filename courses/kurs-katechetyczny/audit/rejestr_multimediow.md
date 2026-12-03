@@ -20,3 +20,14 @@ Dla 2.2 nie zaewidencjonowano w tym przebiegu nadających się dodatkowych publi
 | KAT-01-11-T01 | [Sakrament Chrztu znakiem jedności](https://ekumenia.pl/materialy/czytelnia/dokumenty-ekumeniczne/sakrament-chrztu-znakiem-jednosci/) · Polska Rada Ekumeniczna | Tekst PL, potwierdzono datę i zakres sygnatariuszy. Materiał do porównania z katechezą, nie film i nie przepis o wszystkich sakramentach. |
 
 Pozostałe nagrania nie zostały ponownie odtworzone w tym przebiegu. Punktacja dostępności ćwiczenia nie jest audytem zgodności całego kursu z WCAG.
+
+### Kontrola cyklu 00:30, 4 grudnia 2026 r.
+
+| ID | Materiał i wydawca | Dowód i ograniczenie |
+|---|---|---|
+| KAT-02-02-M01 / M02 | [USCCB: Dei Verbum](https://www.youtube.com/watch?v=IRpy199nJWo) i [Vatican News: İznik](https://www.youtube.com/watch?v=Q7LcAnLnQbE) | Metadane YouTube oEmbed HTTP 200: potwierdzono nazwy i kanały, nie odtwarzanie. Bez podwójnego liczenia wcześniejszych nagrań. |
+| KAT-02-02-M03 | [Relacja o jedności Kościoła w Nicei](https://www.youtube.com/watch?v=lKUCtHMXx4Y) · EWTN Polska | HTTP 200 oEmbed; potwierdzono polski tytuł oraz kanał. Ścieżka audio, napisy, odtwarzanie i licencja niezweryfikowane. Wariant tekstowy oparty na oficjalnych dokumentach w § 14.3. |
+| KAT-02-02-T02/T03 | [Ireneusz: audiencja Benedykta XVI](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070328.html) i [komunikat Komisji o jubileuszu Nicei](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_pl.html) | Odczyt angielskiej audiencji i polskiego pozdrowienia we włoskim wydaniu tej samej audiencji; to nie dwa niezależne świadectwa. Odczyt polskiego komunikatu. Nie liczyć jako nagrania. |
+| KAT-01-09-M01/T01 | [Webinar CCCB, sesja 3](https://www.youtube.com/watch?v=c9B1ZCY3vu0) i [PDF organizatora](https://www.cccb.ca/wp-content/uploads/2020/12/Session-3-Handout.pdf#page=1) | Film przypisano z witryny wydawcy i potwierdzono w usłudze metadanych YouTube HTTP 200. Kartę EN odczytano osobno; nie jest transkrypcją. Polski wariant w lekcji oparto na adhortacji. Bez sprawdzenia odtwarzania i napisów. |
+
+Dwa nowo dodane bezpośrednie filmy; dwa wcześniejsze ponownie potwierdzone metadanymi. Nie odtwarzano materiałów ani nie zmieniano licencji lub widoczności. Zestaw 2.2 nadal nie osiąga dolnej granicy 10 konkretnych materiałów audiowizualnych.

@@ -48,15 +48,15 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.8. Znaczenie rozumu, sumienia, doświadczenia życiowego i wolności religijnej
 - Plik: `01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md`
-- Status: wersja robocza, 55989 znaków, 10 bezpośrednich adresów multimediów; próg ilościowy adresów osiągnięty; pełna recenzja, język audio, napisy, licencje i Moodle otwarte. Aktualizacja: równoważne formaty i kryteria czterech warsztatów. [Materiał](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md)
+- Status: wersja robocza, 58 109 znaków, 10 adresów bezpośrednich (7 YouTube, 3 Vimeo), 3 SVG. Dodano kryterium odpowiedzi bez przymusu na podstawie deklaracji soborowej i noty doktrynalnej PL. Starsze nagrania, recenzja i Moodle otwarte. [Materiał](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md)
 
 #### 1.9. Katecheza jako proces, a nie jednorazowe zaliczenie wiadomości
 - Plik: `01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md`
-- Status: wersja robocza, 58181 znaków, 10 bezpośrednich adresów multimediów; próg ilościowy adresów osiągnięty; pełna recenzja, język audio, napisy, licencje i Moodle otwarte. Aktualizacja: trzy etapy formacji, kryteria transferu i korekty. [Materiał](01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md)
+- Status: wersja robocza, 60 824 znaki, 11 bezpośrednich adresów YouTube, 3 SVG. Dodano bezpośredni webinar CCCB z potwierdzonymi metadanymi, odczytanym PDF wydawcy oraz polskim równoważnym zadaniem. Odtwarzanie, napisy, recenzja i Moodle otwarte. [Materiał](01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md)
 
 #### 1.10. Kompetencje katechety: wiedza, odpowiedzialność, wiarygodność i świadectwo życia
 - Plik: `01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md`
-- Status: wersja robocza, 61700 znaków, 35 zagadnień, 5 odsyłaczy SVG, 10 bezpośrednich adresów multimediów (7 YouTube, 3 Vimeo); minimum ilościowe warunkowo osiągnięte, metadane nowych materiałów potwierdzone w indeksie, pełna recenzja, język audio i Moodle otwarte. Aktualizacja: ocenialna analiza KPK i posługi katechisty. [Materiał](01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md)
+- Status: wersja robocza, 63 854 znaki, 10 adresów bezpośrednich (7 YouTube, 3 Vimeo), 5 SVG. Dodano ćwiczenie rozdzielające formację, wykonywaną funkcję i posługę ustanowioną; odczytano kan. 780 i Antiquum ministerium. Starsze nagrania, recenzja i Moodle otwarte. [Materiał](01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md)
 
 #### 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
 - Plik: `01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md`
@@ -76,7 +76,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
-- Status: wersja robocza, 50601 znaków. Bazyli, Kościoły wschodnie, recepcja Nicei, objawienia prywatne i porównanie z Konfesją augsburską. 10 tabel, 3 Mermaid, 2 SVG, 27 źródeł i 16 pytań GIFT. [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md) · [GIFT](question-bank/02_02.gift). Próg 50 tys. znaków osiągnięty; pełna recenzja, skala zasobów multimedialnych i próbny import pozostają otwarte.
+- Status: wersja robocza, 58 000 znaków, 11 tabel, 3 Mermaid, 3 SVG, 30 źródeł i 20 pytań GIFT. Dodano warsztat Ireneusz–Nicea, schemat trzech dat i komentarz EWTN Polska z wariantem tekstowym. Są 3 bezpośrednie nagrania YouTube z potwierdzonym tytułem i wydawcą; to mniej niż cel 10. Pełna recenzja, odtwarzanie, napisy i Moodle otwarte. [GIFT](question-bank/02_02.gift). [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md)
 
 #### 2.3. Magisterium Kościoła katolickiego
 - Plik: `02_03_magisterium_kosciola_katolickiego.md`
