@@ -81,6 +81,14 @@ Otwórz dwa rzeczywiste wykazy: [Tanakh w bibliotece Sefaria](https://www.sefari
 
 [Omówienie: Genesis (Księga Rodzaju), część 1 (rozdziały 1–11)](https://www.youtube.com/watch?v=J7yKN-mN5B4) — BibleProject, YouTube. Tytuł i polska wersja materiału według wykazu wydawcy; tytuł strony filmu zwrócony 3.12.2026. Pełnego nagrania nie odtworzono, nie potwierdzono języka ścieżki audio, napisów ani licencji. Materiał omawia szerszy blok rozdziałów niż wskazany wcześniej film *Genesis 1*; nie jest wykładnią Magisterium. **Zadanie:** rozmieść Rdz 1, Rdz 6–9 i Rdz 11 na mapie narracji oraz wskaż, w którym miejscu nie można utożsamić streszczenia filmu ze słowami tekstu biblijnego. Wariant bez filmu: pracuj z trzema wskazanymi fragmentami i zaznacz zmianę sceny oraz postaci.
 
+#### Alternatywa tekstowa: Rdz 1–11 i granica rozdziałów
+
+Wydawca udostępnia [angielską transkrypcję Genesis 1–11 (PDF)](https://d1bsmz3sdihplr.cloudfront.net/media/Transcripts/02%20Torah%20Transcript.pdf). Potwierdzono tytuł, zawartość i powiązanie z pozycją w [wykazie wydawcy](https://bibleproject.com/downloads/) 3.12.2026. Nie jest to sprawdzona transkrypcja polskiej ścieżki; nie zakładaj zgodności słowo w słowo ani obecności polskich napisów. To komentarz edukacyjny, nie tekst biblijny ani źródło urzędowe Kościoła.
+
+**Zadanie dla pary pracującej bez odtwarzacza.** Zestaw opis granicy narracji z Rdz 11,27–12,9. Podaj werset, od którego w twoim wydaniu zaczyna się opowieść o powołaniu Abrama. Wskaż element łączący obie części księgi i zaznacz, że rodzinę Teracha wprowadzono jeszcze przed zmianą numeru rozdziału. Następnie osobno nazwij tezę interpretacyjną autora transkrypcji (przejście od świata i ludzkości do historii jednej rodziny) oraz to, co stwierdzasz bezpośrednio na podstawie tekstu biblijnego. Jeśli nie czytasz po angielsku, wykonaj porównanie na podstawie wskazanych wersetów i porównaj odpowiedź z kluczem.
+
+**Klucz:** Rdz 11,27 wprowadza dzieje rodziny Teracha, a Rdz 12,1 zawiera polecenie skierowane do Abrama. Przejście nie oznacza, że w Rdz 11 nie ma już elementów przygotowujących ciąg dalszy. Oceniane są wskazanie wersetów i odróżnienie opisu tekstu od modelu wyjaśniającego jego kompozycję, a nie odtworzenie słów nagrania.
+
 **Rozwinięcie źródłowe i praktyczne:** Pięcioksiąg łączy narracje o początkach, patriarchach, wyjściu i przymierzu z tekstami prawnymi. Rdz 1 i Rdz 2 należy analizować jako teksty o odmiennym układzie narracyjnym i akcentach teologicznych. Wj 12 ukazuje znaczenie Paschy, a Kpł 16 obrzędy Dnia Przebłagania. Chrześcijańska interpretacja sakramentalna wymaga wskazania związku z tekstami Nowego Testamentu, a nie dowolnego przypisywania symboli.
 
 
