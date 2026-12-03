@@ -552,51 +552,75 @@ Po spotkaniu uczestnicy anonimowo oceniają zrozumiałość stanowisk, możliwo�
 
 **Warsztat 1: Tożsamość konfesyjna.** Porównaj wyznanie wiary z opisem jego historii; wskaż różnicę celu i kryterium poprawności. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 1:** Jak wyjaśnić zagadnienie „Tożsamość konfesyjna” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 1:** Grupa ma przedstawić treść Credo. Jak rozpoznasz różnicę między zadaniem poznawczym a żądaniem osobistej deklaracji?
+
+**Klucz:** W pierwszym zadaniu liczy się wierny opis źródła i można mówić w trzeciej osobie. W drugim uczestnik miałby potwierdzić własne przekonanie; nie może to być warunek zaliczenia ćwiczenia poznawczego.
 
 **Warsztat 2: Wolność aktu wiary.** Opracuj odpowiedź na odmowę wypowiedzenia wyznania wiary podczas zadania poznawczego. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 2:** Jak wyjaśnić zagadnienie „Wolność aktu wiary” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 2:** Uczestnik odmawia wypowiedzenia modlitwy, lecz chce wykonać analizę jej tekstu. Jak odpowiesz?
+
+**Klucz:** Zaproponuj analizę bez wypowiadania modlitwy jako własnej. Uzasadnij rozdział wiedzy i aktu wiary, odwołując się do *Dignitatis humanae* 2 i 10.
 
 **Warsztat 3: Dialog ekumeniczny.** Porównaj katolickie i luterańskie źródło o chrzcie, osobno zapisując zgodności i rozbieżności. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 3:** Jak wyjaśnić zagadnienie „Dialog ekumeniczny” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 3:** Dlaczego rozmowa katolicko-luterańska o chrzcie jest ekumeniczna, a rozmowa katolicko-muzułmańska o poście ma inny charakter?
+
+**Klucz:** Pierwsza dotyczy relacji między wspólnotami chrześcijańskimi; druga dialogu międzyreligijnego. Wspólny temat nie znosi odrębności tradycji. Porównaj *Unitatis redintegratio* 1–3 oraz *Nostra aetate* 2–3.
 
 **Warsztat 4: Judaizm.** Przygotuj lekcję o Paschach, rozróżniając żydowski Pesach i chrześcijańską Wielkanoc. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 4:** Jak wyjaśnić zagadnienie „Judaizm” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 4:** Co należy zachować, kiedy zestawia się żydowski Pesach i katolicką Wielkanoc?
+
+**Klucz:** Każde święto opisz z własnego źródła i w jego tradycji. Chrześcijańska interpretacja nie może być przypisywana judaizmowi jako jego własne wyznanie; zob. *Nostra aetate* 4.
 
 **Warsztat 5: Islam.** Porównaj sposób przedstawiania Syna Bożego w chrześcijaństwie i islamie bez zacierania różnic. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 5:** Jak wyjaśnić zagadnienie „Islam” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 5:** Dlaczego wspólny szacunek dla Jezusa nie dowodzi zgodności chrystologicznej katolików i muzułmanów?
+
+**Klucz:** Porównaj sens twierdzeń w dwóch tradycjach, a nie tylko obecność tego samego imienia; *Nostra aetate* 3 dostarcza katolickiego opisu punktów stycznych i różnicy.
 
 **Warsztat 6: Religie azjatyckie.** Zbuduj słownik trzech terminów z podaniem tradycji i granic analogii. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 6:** Jak wyjaśnić zagadnienie „Religie azjatyckie” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 6:** Dwa źródła opisują milczenie w różnych praktykach religijnych. Jak sprawdzisz, czy analogia jest użyteczna?
+
+**Klucz:** Wskaż tradycję, cel i rolę praktyki na podstawie źródła każdej strony. Podobieństwo zachowania nie dowodzi tożsamości przekonań.
 
 **Warsztat 7: Ateizm i agnostycyzm.** Zaprojektuj dyskusję o źródłach norm moralnych bez wymagania deklaracji światopoglądowej. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 7:** Jak wyjaśnić zagadnienie „Ateizm i agnostycyzm” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 7:** Jak ocenisz argument uczestnika, nie pytając, czy jest wierzący?
+
+**Klucz:** Stosuj rubrykę oceniającą jakość przesłanek, wniosku i wykorzystania źródeł. Nie wnioskuj o motywacji ani przekonaniach z wyniku ćwiczenia.
 
 **Warsztat 8: Hierarchia prawd.** Ułóż mapę zależności między nauką o Trójcy, wcieleniu i sakramentach. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 8:** Jak wyjaśnić zagadnienie „Hierarchia prawd” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 8:** Jakie błędne zastosowanie «hierarchii prawd» należy skorygować?
+
+**Klucz:** Hierarchia dotyczy relacji prawd do podstaw wiary, nie podziału na prawdy obowiązkowe i nieobowiązkowe. Sprawdź *Unitatis redintegratio* 11.
 
 **Warsztat 9: Język i stereotypy.** Popraw pięć stereotypowych zdań, zastępując je sprawdzalnymi opisami. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 9:** Jak wyjaśnić zagadnienie „Język i stereotypy” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 9:** Jak poprawić zdanie «wszyscy członkowie tej religii odrzucają dyskusję»?
+
+**Klucz:** Zastąp uogólnienie konkretną wypowiedzią, datą i zakresem reprezentacji. Jeśli nie ma źródła, nazwij brak danych zamiast przypisywać pogląd grupie.
 
 **Warsztat 10: Wspólne działanie.** Zaprojektuj międzyreligijną akcję pomocy sąsiedzkiej z równym dostępem. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 10:** Jak wyjaśnić zagadnienie „Wspólne działanie” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 10:** Jak ocenisz akcję pomocy, w której partnerzy uzgodnili zasady dostępności, lecz nie złożyli wspólnej deklaracji wiary?
+
+**Klucz:** Sukces działania to wykonanie zadania według jasnych i równych kryteriów; nie ma wymogu wspólnego wyznania. Odróżnij dialog działania od wymiany teologicznej (*Dialog i głoszenie* 42).
 
 **Warsztat 11: Granice uczestnictwa liturgicznego.** Oddziel zaproszenie na spotkanie edukacyjne od informacji o przyjmowaniu sakramentów. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 11:** Jak wyjaśnić zagadnienie „Granice uczestnictwa liturgicznego” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 11:** Dlaczego zaproszenie do obserwacji obrzędu nie rozstrzyga o przyjmowaniu sakramentów?
+
+**Klucz:** Obserwacja i czynne uczestnictwo podlegają różnym pytaniom. Zaproszenie nie zastępuje odpowiednich norm ani ustalenia z właściwą osobą; nie obiecuj uprawnień w imieniu gospodarza.
 
 **Warsztat 12: Ocena wiedzy.** Przygotuj rubrykę oceny porównania dwóch stanowisk bez oceniania przekonań. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 12:** Jak wyjaśnić zagadnienie „Ocena wiedzy” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 12:** Co ma mierzyć rubryka porównania dwóch stanowisk: zgodę z prowadzącym czy rzetelność?
+
+**Klucz:** Rzetelną rekonstrukcję obu stanowisk, przypisanie źródeł i rozróżnienie zgodności od rozbieżności. Osobista aprobata nie jest kryterium.
 
 
 ## 4. Przebieg źródłowy i kontrolny
