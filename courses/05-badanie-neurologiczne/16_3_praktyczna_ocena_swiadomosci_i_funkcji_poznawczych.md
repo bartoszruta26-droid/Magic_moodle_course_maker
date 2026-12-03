@@ -216,7 +216,33 @@ Odpowiedz bez zaglądania do klucza. Oceniane są decyzja, bezpieczna kolejnoś�
 
 **Zadanie końcowe:** wybierz odpowiedź 3, 5 lub 7. Napisz wpis dla dokumentacji i krótszą wersję do przekazania ustnego. W krótkiej wersji pozostaw informację, która zmienia następną decyzję: np. „składowa V nieocenialna” zamiast „uzyskano niepełne dane”. W parach sprawdźcie, czy wersje różnią się długością, ale nie wnioskiem. Ocena pozytywna wymaga odpowiedzi adekwatnej do sytuacji pilnej niezależnie od liczby poprawnych odpowiedzi.
 
-## 8. Materiały audiowizualne i źródła internetowe
+## 8. Od neuroanatomii do ostrożnej interpretacji
+
+### 8.1. Dwie osie, których nie warto mylić
+
+**Poziom czuwania** oznacza, czy i pod jakimi warunkami osoba jest zdolna do wejścia w kontakt i utrzymania stanu pobudzenia. **Treść kontaktu** odnosi się do tego, co można stwierdzić o odbiorze i przetwarzaniu informacji, gdy istnieje dość stabilna możliwość odpowiedzi. Samo otwarcie oczu nie dowodzi rozumienia; poprawna odpowiedź w jednej chwili nie dowodzi nieprzerwanej uwagi. Terminologia w dokumentacji może się różnić, dlatego pierwszeństwo ma dokładny opis obserwacji i sposobu jej uzyskania.
+
+Obrazowe uproszczenie do warsztatu: układy pobudzenia pomagają stworzyć warunki do działania sieci półkul, a sieci półkul uczestniczą m.in. w utrzymywaniu uwagi, rozumieniu wypowiedzi i wyborze odpowiedzi. Badania neuroanatomiczne opisują połączenia wstępujące między pniem mózgu a wzgórzem, podwzgórzem i przodomózgowiem podstawnym.⁹ To sieci, a nie pojedynczy wyłącznik. Cytowana praca pokazuje prawdopodobne połączenia strukturalne w małej próbie; nie rozpoznaje przyczyny zaburzenia u osoby na podstawie zachowania na stacji.
+
+Przy stabilnym czuwaniu wykonanie polecenia nadal zależy od kilku ogniw: dostępności bodźca, uwagi, rozumienia, utrzymania treści i inicjowania odpowiedzi, a także zdolności wykonania ruchu. Powtarzanie tego samego polecenia głośniej nie rozstrzyga wszystkich tych możliwości. Zmieniaj warunek tylko wtedy, gdy pomaga odpowiedzieć na pytanie. Każdą istotną zmianę kanału opisuj oddzielnie. Nie prezentuj reakcji po pokazie jako dowodu, że identyczna odpowiedź występuje po samym poleceniu ustnym.
+
+| Wzorzec obserwacji | Możliwe ograniczenia do uwzględnienia | Bezpieczny wniosek na stacji |
+| --- | --- | --- |
+| Osoba podejmuje kontakt na krótko, ale trzeba ponawiać zwrócenie się do niej. | Chwiejność poziomu czuwania, zmęczenie, brak warunków do odbioru sygnału; ważna jest zmiana względem poprzedniego stanu. | Opisz czas utrzymywania kontaktu i momenty przerw. Nową lub wyraźnie nasiloną zmianę zgłoś zgodnie z pilnością; nie zaczynaj rutynowej skali poznawczej, by ją wyjaśnić. |
+| Osoba jest przytomna i adekwatnie wskazuje odpowiedź, ale trudno zrozumieć jej mowę. | Sposób wykonania ruchów mowy, dostępność odpowiedzi głosowej i inne bariery; nie muszą odpowiadać poziomowi rozumienia. | Opisz reakcję głosową oraz wskazanie osobno. Nie zamieniaj jednego kanału w drugi na potrzeby skali. |
+| Odpowiedź pojawia się po demonstracji, lecz nie po poleceniu ustnym. | Słuch, rozumienie języka, uwaga i możliwości ruchowe mogły wpływać na pierwszą próbę; demonstracja zmienia warunek. | Podaj, co udostępniono w drugiej próbie. Zapisz, czy przed demonstracją sprawdzono słyszalność. |
+| Osoba w spokojnym otoczeniu odpowiada, ale po przerwaniu rozmowy gubi wątek. | Różnica obciążenia uwagi i pamięci roboczej; nie jest to wystarczające do rozpoznania przyczyny klinicznej. | Zapisz warunki i konkretną reakcję po przerwie. Nie oceniaj dezorientacji, której nie zmierzono. |
+| Zadanie jest wykonane jedną kończyną, lecz nie drugą. | Ścieżka rozumienia może być dostępna przy innej odpowiedzi; nowa asymetria pozostaje potencjalnie istotna. | Zapisz obie strony i przejdź do właściwej ścieżki, jeśli asymetria jest nowa. Nie ukrywaj jej w jednym najlepszym wyniku. |
+
+### 8.2. Wzorzec rozumowania: fakt, hipoteza, następna bezpieczna czynność
+
+**Fakt** jest odtwarzalny z zapisu. „Pacjent w trzech kolejnych odpowiedziach po przerwie pytał o treść zadania” jest lepsze niż „pacjent był nieuważny”. **Hipoteza** nazywa, co może wymagać sprawdzenia, ale nie rozstrzyga przyczyny. **Następna czynność** ma być wykonalna dla osoby w swojej roli. Może nią być krótka weryfikacja słyszalności, odtworzenie warunków porównania albo natychmiastowe przekazanie nowej obserwacji, a nie automatycznie kolejne testowanie.
+
+**Przypadek szkoleniowy.** Pacjent A, według prowadzącego, przed chwilą prowadził rozmowę bez trudności. Teraz nie nazywa przedmiotu i zaczyna wyraźnie inaczej wypowiadać słowa; raz wybiera właściwą pozycję z obrazków. Pacjent B ma podobny bieżący wynik nazywania, jednak w dokumentacji istnieje taki sam opis z wcześniejszych wizyt, znane są warunki komunikacji, a podczas zajęć nie stwierdzono nowej zmiany. W obu przypadkach pojedynczy wynik nazywania nie przesądza o przyczynie. W A informacja o nagłej zmianie wyznacza priorytet: przerwij planowe zadanie i uruchom ścieżkę pomocy. W B można zaplanować komunikację dostosowaną i osobno zweryfikować cel dalszej oceny. Nie odgaduj typu afazji w żadnym z tych przypadków.
+
+**Ćwiczenie z kluczem.** W zapisie „Nie rozumie, bo nie wykonał ruchu prawą ręką, ale po pokazie wskazał lewą” rozdziel dane od hipotez. Poprawiona notatka: „Nie wykonał polecenia ruchu prawą ręką. Po demonstracji wskazał cel lewą ręką. Zmieniono instrukcję i stronę odpowiedzi; samodzielnego rozumienia polecenia ustnego nie potwierdzono”. Dopytaj o pilność, wcześniejszą sprawność i nowe objawy. Nie stosuj nowego badania jako warunku zgłoszenia świeżej asymetrii.
+
+## 9. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |
 | --- | --- | --- |
@@ -236,4 +262,6 @@ Odpowiedz bez zaglądania do klucza. Oceniane są decyzja, bezpieczna kolejnoś�
 
 8. American Speech-Language-Hearing Association. [Aphasia. Practice Portal](https://www.asha.org/practice-portal/clinical-topics/aphasia/). Zakres specjalistycznej oceny języka i czynniki wpływające na komunikację; materiał amerykański. Dostęp: 3 grudnia 2026.
 
-**Do rozbudowy 16.3:** pogłębienie interpretacji i rozszerzenie polskojęzycznych materiałów oraz recenzja kliniczna i test Moodle przed uznaniem lekcji za ukończoną.
+9. Edlow BL, Takahashi E, Wu O, et al. [Neuroanatomic connectivity of the human ascending arousal system critical to consciousness and its disorders](https://pmc.ncbi.nlm.nih.gov/articles/PMC3387430/). J Neuropathol Exp Neurol. 2012;71(6):531–546. Badanie pierwotne połączeń strukturalnych; nie procedura kliniczna. Dostęp: 3 grudnia 2026.
+
+**Do rozbudowy 16.3:** pogłębienie opisu funkcjonowania i rozszerzenie polskojęzycznych materiałów oraz recenzja kliniczna i test Moodle przed uznaniem lekcji za ukończoną.
