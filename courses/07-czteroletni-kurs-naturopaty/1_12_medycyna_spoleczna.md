@@ -1118,3 +1118,29 @@ flowchart TD
  D --> E[Kontrola wyników]
  E --> B
 ```
+
+## 1.12.38. Organizacje pozarządowe
+
+### Podstawy
+
+Organizacje pozarządowe mogą uzupełniać działania publiczne przez edukację, wsparcie opiekunów, rzecznictwo i usługi realizowane w granicach kompetencji. Forma organizacyjna nie zastępuje wymogów jakości i uprawnień zawodowych.
+
+### Interpretacja
+
+Ocena projektu obejmuje zgodność celu z potrzebami, kwalifikacje personelu, przejrzystość finansowania, dostępność oraz mechanizm zgłaszania nieprawidłowości. Konflikt interesów wymaga ujawnienia i zarządzania.
+
+### Studium przypadku
+
+Fundacja planuje zajęcia dla opiekunów osób zależnych. Należy odróżnić edukację i wsparcie od świadczeń wymagających kwalifikacji medycznych.
+
+### Warsztat
+
+Zaprojektuj kartę projektu zawierającą grupę docelową, kryteria udziału, koszty, procedurę bezpieczeństwa i mierniki rezultatu.
+
+### Pytanie kontrolne
+
+Czy bezpłatność programu gwarantuje jego jakość? Nie; nadal potrzebne są dowody, kompetencje i ewaluacja.
+
+### Bezpieczeństwo
+
+Nie wykorzystuj uczestników jako odbiorców nieuzasadnionej sprzedaży preparatów. Chroń dane i zapewnij dobrowolność udziału.
