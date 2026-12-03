@@ -58,11 +58,11 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
 - Plik: `01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md`
-- Status: wersja robocza, 60768 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 5 YouTube, 6 Vimeo. 03.12.2026 rozróżniono cztery rodzaje dialogu i dodano studium przypadku z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md)
+- Status: wersja robocza, 62916 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 5 YouTube, 6 Vimeo. 03.12.2026 rozróżniono cztery rodzaje dialogu i dodano studium przypadku z kluczem. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md)
 
 #### 1.12. Ochrona godności i wolności uczestnika katechezy
 - Plik: `01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md`
-- Status: wersja robocza, 63076 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 6 YouTube, 5 Vimeo. 03.12.2026 dodano prostą kartę zgłoszeń i cztery próby dostępności oraz obiegu. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
+- Status: wersja robocza, 66730 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 6 YouTube, 5 Vimeo. 03.12.2026 dodano prostą kartę zgłoszeń i cztery próby dostępności oraz obiegu. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
 
 ### Rozdział 2. Źródła wiary i hierarchia autorytetów
 - Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`
@@ -70,7 +70,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.1. Pismo Święte — Stary i Nowy Testament
 - Plik: `02_01_pismo_swiete_stary_i_nowy_testament.md`
-- Status: wersja robocza, 65101 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 3 YouTube, 17 indywidualnych stron filmów BibleProject. 03.12.2026 dodano warsztat o przekazie Mk 16 i dwa polskie wpisy multimedialne według wykazu wydawcy. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
+- Status: wersja robocza, 69031 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 3 YouTube, 17 indywidualnych stron filmów BibleProject. 03.12.2026 dodano warsztat o przekazie Mk 16 i dwa polskie wpisy multimedialne według wykazu wydawcy. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
