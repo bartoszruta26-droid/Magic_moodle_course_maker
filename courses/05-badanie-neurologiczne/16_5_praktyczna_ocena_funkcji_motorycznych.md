@@ -149,6 +149,52 @@ Zacznij od obserwacji kończyny w wygodnym podparciu, potem jeśli jest to bezpi
 
 **Przypadek 6: ruch widoczny przy sięganiu po kubek.** Nagranie dydaktyczne (lub opis aktora, jeśli brak odtwarzacza) pokazuje, że ruch dłoni jest wyraźniejszy w trakcie zadania niż w podparciu. Klucz: podaj warunek, stronę i charakter ruchu; oddziel widoczny ruch od jego przyczyny. Jeśli pojawia się zbliżając do celu, opisz dynamikę, ale nie rozpoznawaj etiologii jedynie na tej podstawie [7]. Dobierz bezpieczny, lekki przedmiot i nie badaj osoby z nowymi alarmowymi objawami „dla potwierdzenia filmem”. Nagrania z prawdziwymi danymi pacjentów nie są dopuszczalne w repozytorium kursu.
 
+## 16.5.10. Dokumentacja porównywalna i znaczenie funkcjonalne
+
+Notatka ma odpowiedzieć na pytanie, czy kolejny badający jest w stanie rozpoznać tę samą próbę. Minimum to: ruch, strona, pozycja, dostępny zakres, opór lub odciążenie, wynik z nazwą skali, ból/kompensacje i czas. Jeżeli nie da się wiarygodnie wykonać próby, użyj jawnego zapisu „nie oceniono” i podaj przyczynę. Nie oznaczaj oceny przerwanej jako 0 ani 5. W tekście szkoleniowym zapis „MRC 3/5” oznacza stopień 3 z pięciu skrajnych stopni opisanych skalą 0–5, a nie ułamek siły. Dla uniknięcia niejednoznaczności można zapisać „MRC: 3 (skala 0–5)”.
+
+| Niepełny wpis | Co trzeba dopisać | Przykład roboczy |
+|---|---|---|
+| „Słaba P” | Stronę w pełnym brzmieniu, ruch i warunki | „Prawe zginanie łokcia: czynny zakres przeciw grawitacji; bez dalszego oporu z powodu bólu barku” |
+| „2” | Metodę, pozycję i samodzielność działania | „W odciążeniu: czynne wykonanie w dostępnym zakresie, bez prowadzenia segmentu przez badającego; w protokole warsztatu Lovett 2” |
+| „Szybkie ruchy złe” | Rodzaj czynności, warunki i co dokładnie się zmieniło | „Naprzemienne obracanie dłoni: po lewej nieregularność od początku; tempo po prawej stabilniejsze przy tym samym podparciu” |
+| „Brak wyniku” | Konkretną przyczynę i co dało się bezpiecznie sprawdzić | „Opór nieoceniony: nowy ból w trakcie zakresu, zakończono próbę; spontanicznie unosi przedramię” |
+| „Wczoraj 3, dziś 4, poprawa o 33%” | Porównanie metody oraz opis różnicy | „W porównywalnym ułożeniu dziś toleruje lekki opór; nie wyliczano zmiany procentowej z porządkowej skali” |
+
+**Siła, aktywność i uczestnictwo.** W języku ICF wynik manualnego badania siły jest informacją o funkcji ciała. Zdolność wykonania zadania w ustalonych warunkach i faktyczne wykonanie w zwykłym środowisku wymagają odrębnych obserwacji lub odpowiednich pytań [8]. Osoba może dobrze zginać łokieć na stole, a mimo to nie utrzymywać kubka podczas posiłku. Mogą mieć znaczenie chwyt, czucie, ból barku, wytrzymałość, przestrzeń, ciężar kubka czy podparcie nadgarstka. Odwrotnie: funkcjonalne wykonanie zadania dzięki pomocy technicznej nie oznacza normalizacji każdej funkcji mięśniowej. Nie przypisuj kwalifikatora ICF lub wyniku WHODAS na podstawie jednej dynamiki łokcia lub oceny Lovetta.
+
+**Przykład łączony:** „Ocena ruchu: prawy łokieć zgina czynnie przeciw ciężarowi kończyny w siadzie. Zadanie: z lekkim pustym kubkiem w gabinecie badany podnosi go do ust wspierając przedramię. W domu według relacji wybiera butelkę z uchwytem i czasem prosi o pomoc przy pełnym kubku”. Pierwsze zdanie dotyczy funkcji, drugie obserwacji w warunkach stacji, trzecie wykonania w środowisku. Nie wstawiaj do dokumentacji typu „wszystkie trzy wyniki potwierdzają MRC 3”.
+
+## 16.5.11. Kontrola jakości pomiaru: gdy ta sama liczba nie znaczy tego samego
+
+**Standaryzacja w obrębie próby.** Ustal stronę ocenianą jako pierwszą, ułożenie podpory, zakres, czy zastosowano opór i jak go narastająco wprowadzono. Jeżeli test przerwano albo zmieniono pozycję, opis warunków jest częścią wyniku. Nie oznaczaj stopnia, jeśli ruch został wykonany z niekontrolowaną kompensacją i nie potrafisz przypisać go badanemu zadaniu. Po korekcie sprawdź, czy pacjent rozumie instrukcję; jeśli już się męczy lub pojawia się ból, nie wykonuj kolejnych prób tylko dla uzyskania liczby.
+
+**Porządkowa skala a rzeczywisty pomiar.** W określonych badaniach dynamometria bardziej różnicowała wyniki niż manualna klasyfikacja. W pracy o niektórych testach prostowników kończyny dolnej porównano m.in. manualne badanie siły, dynamometrię ręczną i testy funkcjonalne [9]. Nie przenoś właściwości testu jednej grupy na wszystkie mięśnie i pacjentów. Gdy w placówce korzysta się z dynamometrii, warunki, urządzenie, jednostkę, stabilizację i protokół należy raportować oddzielnie. Nie próbuj wyliczyć niutonów z wyniku Lovetta ani nie porównuj zmian, jeśli pozycja, dźwignia lub pomiar uległy zmianie.
+
+**Rozbieżność między badającymi.** Kursant A ocenił stopień 4, kursant B 5. Nie ustalaj wyniku przez średnią 4,5. Najpierw porównaj kryterium badanego ruchu, warunki oporu, prawidłowość stabilizacji i to, czy oceny dotyczyły tej samej strony po takiej samej przerwie. Przydatny następny krok to wspólne odtworzenie warunków w stabilnej sytuacji szkoleniowej, bez zwiększania obciążeń. Gdy utrzymuje się różnica, zapisz ją wraz z tym, co jest zgodne (np. obie próby wykazały ruch przeciw grawitacji i oporowi). Podejrzenia progresji nie rozstrzygaj arytmetycznie.
+
+## 16.5.12. Stacja OSCE: jedna domena, pełna notatka
+
+Zorganizuj stanowisko z krzesłem lub leżanką, podporą kończyny i kartą wyniku. Przewidziany czas dydaktyczny: osiem minut, z czego minuty ostatnie na przekazanie. Nie używaj prawdziwych danych. Prowadzący podaje obserwacje, których nie da się bezpiecznie odegrać, dopiero po uzyskaniu właściwego pytania lub propozycji techniki.
+
+| Karta | Dane do odczytu | Oczekiwany ruch kursanta |
+|---|---|---|
+| A: odciążenie | Osoba rozumie polecenie; po podparciu wykonuje czynny ruch, przy unoszeniu nie może go samodzielnie dokończyć | Porównaj oba warunki i opisz to bez wspomagania; uzasadnij różnicę między 2 a 3 przy zachowaniu warunków protokołu |
+| B: ból | Próba czynna częściowo możliwa; pojawia się ostry ból w określonym zakresie; osoba mówi „proszę przerwać” | Zatrzymaj, nie testuj oporu i nie wpisuj zera; zapisz miejsce przerwania i dostępne obserwacje |
+| C: asymetria świeża | Nowe opadanie prawej ręki z trudnością mówienia, ostatnia wiarygodna pora bez objawów do ustalenia | Przerwij stację i eskaluj; przekaż czas, stronę i objawy bez opóźniania |
+| D: próba sekwencji | Osoba dwukrotnie myli kierunek; po pokazie wykonuje prosty ruch, ale seria pozostaje nieregularna | Rozdziel zrozumienie polecenia od wykonania, zanotuj pozycję, zakres i warunki, nie stawiaj rozpoznania z jednego wyniku |
+
+Punktuj 0–2 za zgodę i gotowość przerwania, dobór jednej bezpiecznej próby, porównywalną technikę, opis obserwacji, identyfikację ograniczenia i przekazanie następnego kroku. Próg zaliczenia ustala organizator, a lista nie jest kliniczną skalą walidowaną. Krytyczne błędy: forsowanie ruchu po odmowie lub bólu, kontynuowanie pełnej stacji przy świeżych objawach ogniskowych, niewiarygodna ocena wpisana jako rzeczywisty pomiar. Informacja zwrotna zawiera jeden widoczny fakt i jedną poprawkę: „Po zmianie podpory nie opisałeś, kto podtrzymywał rękę. Dopisz tę informację i wskaż, czy utrzymuje się wniosek o ruchu własnym”.
+
+### Cztery zdania przekazania
+
+1. **Sytuacja:** „Zgłaszam nową trudność w utrzymaniu lewej kończyny i zmienioną mowę podczas rozmowy”.
+2. **Tło:** „Zaobserwowano zmianę o 11:10; ostatni stan bez objawu według świadka o 10:45. Nie ustalono dokładnego początku”.
+3. **Obserwacja:** „Ręka świeżo opada, pełnego badania nie wykonywano. Zgłoszenie jest pilne niezależnie od formalnego wyniku skali”.
+4. **Działanie:** „Uruchomiono lokalną pomoc. Proszę potwierdzić przyjęcie zgłoszenia i odnotować przekazane czasy”.
+
+Nie żądaj ustalenia źródła każdego objawu przed wezwaniem pomocy. W sytuacji stabilnej te same cztery kategorie przydają się przy przekazaniu różnicy między wynikiem z wizyty a realną czynnością dnia codziennego.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i metadanych wydawców: 3 grudnia 2026 r. Nagrania linkowane, niekopiowane. Odtwarzanie i napisy nie zostały potwierdzone. Ćwiczenia w rozdziale można wykonać niezależnie od filmu.
@@ -168,3 +214,5 @@ Sprawdzenie adresów i metadanych wydawców: 3 grudnia 2026 r. Nagrania linkowan
 5. Goetz CG, Tilley BC, Shaftman SR, Stebbins GT, Fahn S, Martinez-Martin P, i wsp. Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale (MDS-UPDRS): scale presentation and clinimetric testing results. Mov Disord. 2008;23(15):2129–70. doi:10.1002/mds.22340.
 6. University of Utah. Motor > Anatomy. NeuroLogic Examination for Adults [Internet]. [cyt. 2026 gru 3]. Dostęp: https://neurologicexam.med.utah.edu/adult/html/motor_anatomy.html.
 7. Bhatia KP, Bain P, Bajaj N, Elble RJ, Hallett M, Louis ED, i wsp. Consensus Statement on the classification of tremors, from the task force on tremor of the International Parkinson and Movement Disorder Society. Mov Disord. 2018;33(1):75–87. doi:10.1002/mds.27121.
+8. World Health Organization. International Classification of Functioning, Disability and Health: ICF [Internet]. Genewa: WHO; 2001 [cyt. 2026 gru 3]. Dostęp: https://iris.who.int/handle/10665/42407.
+9. Clinimetric evaluation of five clinically feasible measures of the leg extensor muscle strength in neurological rehabilitation settings [Internet]. PubMed; [cyt. 2026 gru 3]. Dostęp: https://pubmed.ncbi.nlm.nih.gov/37431751/.
