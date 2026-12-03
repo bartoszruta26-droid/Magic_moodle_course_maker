@@ -244,6 +244,14 @@ Wiedza może być przekazywana indywidualnie, lecz chrześcijańska formacja obe
 
 **Zadanie ćwiczeniowe.** Grupa realizuje projekt pomocy sąsiedzkiej. Sukces ocenia się według jakości rozpoznania potrzeb i ochrony prywatności, nie liczby deklaracji religijnych.
 
+#### Materiał bez filmu: karta kanadyjskiego wydawcy i polski dokument źródłowy
+
+[Webinar Session 3: Handout](https://www.cccb.ca/wp-content/uploads/2020/12/Session-3-Handout.pdf#page=1), Canadian Conference of Catholic Bishops, angielskojęzyczny PDF dla osobistej lub zespołowej refleksji (odczyt strony 1, 4 grudnia 2026 r.). Karta wskazuje obok siebie związek treści z metodą, pracę z pamięcią i językami przekazu oraz doświadczenie wspólnoty. To pomoc formacyjna przygotowana na kanadyjski webinar, nie transkrypcja nagrania, nie tekst polskiej procedury i nie dokument równoważny *Dyrektorium o katechizacji*. Nie potwierdzono odtwarzania i napisów nagrania ani zakresu praw do reprodukcji PDF; udostępniono wyłącznie link.
+
+**Zadanie w języku polskim:** przeczytaj [*Catechesi tradendae*, nr 22–24](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html). Na krótkim przykładzie wyjaśnij, jak połączyć nauczanie z konkretną możliwością przeżycia przekazu we wspólnocie. Następnie zaprojektuj dwa punkty powrotu do zagadnienia: pierwszy po tygodniu, z prostym zadaniem przypominającym, a drugi po miesiącu, z zastosowaniem w innym kontekście. Zaproponuj równoważny udział dla osoby, która nie może przyjść na drugie spotkanie. Nie sprawdzaj deklaracji wiary ani prywatnych powodów nieobecności. Prowadzący ocenia, czy metoda naprawdę służy wybranemu celowi i czy powrót pozwala pogłębić zrozumienie, a nie tylko zaliczyć jeszcze raz tę samą kartę.
+
+**Klucz:** poprawna odpowiedź podaje nakierowany przedmiot powrotu (np. relacja znaku sakramentalnego i wspólnoty), formę uczestnictwa oraz sprawdzalny ślad uczenia się (np. dwa porównane przykłady). „Obecność na liście” nie zastępuje efektu dydaktycznego. Gdy ktoś korzysta wyłącznie z polskiego dokumentu i tego opisu, nie wymaga się od niego cytatu z filmu.
+
 ### 15. Rola rodziny i międzypokoleniowości
 
 **Analiza praktyczna:** Rodzina przekazuje praktyki religijne poprzez codzienny rytm, język i świętowanie. Uczestnicy mogą jednak pochodzić z rodzin o różnych przekonaniach. Zadanie domowe nie powinno wymagać od bliskich deklaracji wiary. Alternatywą jest analiza publicznie dostępnego opisu zwyczaju i jego znaczenia.
@@ -672,6 +680,8 @@ Katecheza rozumiana jako proces pozostawia miejsce na powrót, korektę, zmianę
 23. W3C WAI. Web Content Accessibility Guidelines. https://www.w3.org/WAI/standards-guidelines/wcag/
 24. Moodle. Dokumentacja platformy — moduły i ocenianie. https://docs.moodle.org/
 25. Autor Kodeksu Kościoła Domowego. Autorski Kodeks Kościoła Domowego i Królestwa Niebieskiego. https://github.com/bartoszruta26-droid/Objawienie/tree/main/codex/md
+
+26. Canadian Conference of Catholic Bishops. *Webinar Session 3: Handout, The Process of Catechesis* [PDF, wersja EN; cyt. 2026 gru 4]. https://www.cccb.ca/wp-content/uploads/2020/12/Session-3-Handout.pdf
 
 ### Status multimediów
 
