@@ -258,6 +258,39 @@ Zgodność kolejnych wyników może zależeć od warunków, sposobu użycia narz
 2. **„Porównanie ograniczone”.** Nazwij różnicę, np. „Dziś obserwację uzyskano po dodatkowych poleceniach; poprzednio bez dodatkowych poleceń. Nie rozstrzyga to o zmianie samodzielności w identycznych warunkach”.
 3. **„Nie oceniono ponownie”.** Podaj powód i to, co zrobiono zamiast. Jeżeli odstąpiono ze względu na nowy problem, odnotuj fakty, reakcję i osobę, której przekazano informację; nie wpisuj zera ani „bez zmian”.
 
+### 6.4. Pracownia dokumentacji: porównaj dwa wpisy
+
+**Format:** dwuosobowe zespoły, 12–15 min. Jedna osoba czyta zapisy jako osoba przejmująca opiekę, druga prowadzi notatkę. Po dwóch kartach zamieńcie się rolami. Wszystkie dane są fikcyjne. Nie wykonuje się rzeczywistych prób ani nie symuluje utraty równowagi.
+
+Dla każdej karty odpowiedzcie na trzy pytania:
+
+1. **Co wiadomo?** Wskaż stronę, polecenie, warunki i obserwację. Jeżeli informację zgłosił pacjent albo przekazał członek zespołu, przypisz ją do tego źródła.
+2. **Czego wpisy nie rozstrzygają?** Nazwij brakującą informację lub różnicę między warunkami. Jeśli można porównać część obserwacji, wskaż tę część zamiast odrzucać wszystkie dane.
+3. **Jaki jest następny krok?** Napisz jedno zdanie, które będzie czytelne dla następnej osoby. Przy decyzji pilnej opisz działanie przed dalszym porównywaniem. Przy decyzji planowej wskaż najważniejszy warunek do odtworzenia lub uzgodnienia.
+
+| Karta | Pierwszy zapis | Drugi zapis |
+| --- | --- | --- |
+| A. Ten sam wynik końcowy, inna pomoc | „9:05. W siadzie, przedramię oparte. Na jedno polecenie ustne pacjent lewą ręką dotknął wskazanego celu, bez pomocy”. | „12:10. Ta sama strona, pozycja i cel. Pacjent dotknął celu po demonstracji i powtórzeniu polecenia. Nie prowadzono ręki”. |
+| B. Węższa obserwacja w warunkach porównywalnych | „Wt. 10:00. W siadzie z podparciem pleców, przy poleceniu ustnym, prawa ręka podnosi i odkłada lekki przedmiot na oznaczone pole, bez pomocy”. | „Czw. 10:00. Ta sama ręka, pozycja, przedmiot, pole i instrukcja, bez pomocy. Pacjent podnosi przedmiot, ale nie odkłada go na pole. Pacjent zaprzecza bólowi podczas tej czynności”. |
+| C. Puste pole | „8:30. Chód obserwowany przy użyciu chodzika; asekuracja przez dwie osoby”. | „11:00. Pole »chód« puste. W innym miejscu zapisano jedynie: »podczas zmiany pozycji zgłosił zawroty głowy«”. |
+| D. Nowa obserwacja podczas oceny | „10:00. Badająca rozumiała mowę pacjenta na początku zajęć”. | „10:14. Ta sama badająca zauważa nagłą zmianę mowy i nową trudność w poruszaniu prawą ręką. Opiekun podaje, że widział pacjenta około 9:40 bez tych objawów”. |
+
+#### Klucz dla prowadzącego
+
+**A. Nie myl efektu czynności z samodzielnością wykonania po tym samym sygnale.** Osiągnięcie celu i brak fizycznego prowadzenia są wspólne. Demonstracja i powtórzenie są zmianą warunków, a nie dowodem, że pacjent nie potrafiłby wykonać czynności po samym poleceniu. Przykład wpisu: „Lewą ręką uzyskał ten sam efekt zadania, po dodatkowej demonstracji i powtórzeniu instrukcji. Samodzielność po pojedynczym poleceniu dziś niepotwierdzona”. Jeśli celem jest porównanie właśnie tej samodzielności i można ją bezpiecznie ocenić, zaplanuj próbę zgodną z uzgodnioną metodą; nie cofaj potrzebnych udogodnień tylko po to, aby uzyskać wynik.
+
+**B. Opisz różnicę na poziomie czynności, nie rozpoznania.** Wynik podniesienia jest wspólny, natomiast odłożenie przedmiotu na wskazane pole opisano inaczej. Warunki są porównywalne w opisanym zakresie. Nie ma podstaw ani do nazwania objawu „niedowładem”, ani do przypisania różnicy motywacji; brak zgłoszonego bólu nie rozstrzyga o przyczynie. Przykład wpisu: „W porównywalnej próbie prawa ręka unosi przedmiot, ale dziś nie odkłada go na oznaczone pole. Podczas czynności pacjent nie zgłaszał bólu. Przekazano zmianę zespołowi do oceny stosownie do obrazu klinicznego i miejscowych zasad”. Jeśli nowa obserwacja budzi pilne podejrzenie, priorytetem jest ścieżka pomocy, nie kolejny pomiar.
+
+**C. Pustego pola nie wolno zamienić w wynik.** Nie ustalono, czy chód oceniono, nie wiadomo też, czy zawroty były powodem ewentualnego odstąpienia. Wpis: „W dokumentacji o 11:00 brak wyniku oceny chodu. Zapisano zgłoszone zawroty przy zmianie pozycji; nie udokumentowano, czy dotyczyły próby chodu. Ustalić z osobą prowadzącą, czy próbę podjęto”. Jeśli ta osoba potwierdzi odstąpienie z powodu objawów, dopiero wtedy odnotuj je wraz ze źródłem i czasem; nie próbuj odtwarzać próby, której bezpieczeństwa nie ustalono.
+
+**D. Zgłoszenie ma pierwszeństwo.** Należy przerwać badanie planowe i uruchomić lokalną ścieżkę pilnej pomocy. Godzina zauważenia to 10:14. Własny stan odniesienia dotyczący mowy jest udokumentowany na 10:00; relacja opiekuna o czasie około 9:40 jest innym źródłem i odnosi się do wcześniej widzianych objawów. Samo odnotowanie mowy o 10:00 nie potwierdza stanu prawej ręki w tym czasie. W zgłoszeniu podaj obserwowane zmiany i znane czasy osobno; nie uzupełniaj braków na podstawie domysłu i nie czekaj na potwierdzenie wszystkich godzin.
+
+#### Korekta wpisu i informacja zwrotna
+
+Wybierz kartę A albo C. Napisz zwięzłe uzupełnienie do ćwiczeniowej dokumentacji, nie zastępując i nie usuwając wpisu źródłowego. Wskaż, kto dodał informację, kiedy, z jakiego źródła i co nadal pozostaje nieznane. Rzeczywiste korekty wprowadza się w systemie placówki zgodnie z jej zasadami. Na zajęciach sprawdź, czy kolejny czytelnik jest w stanie rozpoznać, które elementy były bezpośrednio obserwowane, które odtworzono z relacji, a które pozostają niepotwierdzone.
+
+Prowadzący przyznaje po jednym punkcie za opis faktów i ich źródła, ograniczenie porównania, brak nieuprawnionego wniosku i wykonalny następny krok. Nie jest to skala kliniczna. Wadliwy priorytet w karcie D wymaga powtórzenia tej karty po omówieniu, niezależnie od sumy punktów. Po ćwiczeniu poproś każdą parę o przeczytanie jednego poprawionego zdania; druga para ma wskazać, jakiego działania ono wymaga i czy można je podjąć w jej roli.
+
 ## 7. Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie odnośników: 3 grudnia 2026 r. Linki służą do oglądania materiałów u wydawców; nie skopiowano ich do kursu. Nie potwierdzono licencji do ponownego użycia nagrań ani dostępności napisów.
@@ -283,4 +316,4 @@ Sprawdzenie odnośników: 3 grudnia 2026 r. Linki służą do oglądania materia
 11. Mokkink LB, Terwee CB, Patrick DL, Alonso J, Stratford PW, Knol DL, et al. [The COSMIN checklist for assessing the methodological quality of studies on measurement properties of health status measurement instruments: an international Delphi study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2852520/). Qual Life Res. 2010;19(4):539–549. Metodyka badania właściwości pomiarowych i błędu, nie standard wykonania badania neurologicznego. Dostęp: 3 grudnia 2026.
 12. Mokkink LB, Prinsen CAC, Patrick DL, Alonso J, Bouter LM, de Vet HCW, et al. [COSMIN Study Design checklist for Patient-reported outcome measurement instruments](https://cosmin.nl/wp-content/uploads/COSMIN-study-designing-checklist_final.pdf). Amsterdam: COSMIN; 2019. Ramy porównywalności warunków i interpretacji błędu w badaniach kwestionariuszy samoopisowych; nie dostarcza progów dla prób przyłóżkowych. Dostęp: 3 grudnia 2026.
 
-**Do dalszej rozbudowy 16.2:** ćwiczenia z porównywania wpisów, przegląd bibliografii, recenzja kliniczna i test renderowania w Moodle. Nie oznaczać jako ukończone przed recenzją i uzupełnieniem.
+**Przed ukończeniem 16.2:** przegląd bibliografii i materiałów, recenzja kliniczna oraz test renderowania w Moodle. Materiał pozostaje roboczy.
