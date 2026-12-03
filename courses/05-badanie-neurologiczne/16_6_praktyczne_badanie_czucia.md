@@ -63,8 +63,85 @@ Nie używaj improwizowanych ostrych przedmiotów, igieł ani skrajnych temperatu
 
 **Przykład zapisu:** „Paluch P/L: czynności instruktażowe zrozumiane. Kierunek małego ruchu rozpoznany prawidłowo 4/5 P i 2/5 L w zadanej serii; po innym chwycie utrzymana asymetria w powtórce. Wynik opisowy, bez wartości granicznej; lewy paluch ograniczony bólem zgięcia, więc warunki nie są w pełni porównywalne”. Liczba prób informuje o wykonaniu, ale nie ustanawia skali klinicznej.
 
+## 16.6.6. Czucie korowe: warunki interpretacji
+
+Czucie elementarne jest warunkiem interpretacji większości prób integracji czuciowej. Jeśli dana osoba nie wykrywa pojedynczego bodźca w badanym miejscu, jego nieuwzględnienie przy podwójnej stymulacji nie jest wykazanym wygaszaniem. Jeśli nie czuje przedmiotu albo nie może poruszać palcami w sposób wystarczający do poznania jego kształtu, niepowodzenie w stereognozji nie potwierdza deficytu korowego. Najpierw odnotuj to, co rzeczywiście można sprawdzić.³
+
+| Próba | Warunek wyjściowy | Co obserwować | Wpływ czynników niezwiązanych z deficytem integracji |
+|---|---|---|---|
+| Stereognozja | Badana dłoń wykrywa kontakt, ma wystarczające czucie elementarne i może bezpiecznie manipulować znanym przedmiotem | Rozpoznanie znajomego przedmiotu bez wskazówek wzrokowych lub dźwiękowych | Sztywność, niedowład, ból, nieznajomość przedmiotu, trudność nazwania |
+| Grafestezja | Osoba wyczuwa kontakt i rozumie zestaw łatwych znaków | Rozpoznanie prostego znaku w przewidywalnym położeniu, przy podobnym nacisku i tempie | Niewyraźny ślad, odwrócona perspektywa, trudności językowe lub brak wcześniejszej znajomości znaku |
+| Podwójna jednoczesna stymulacja | Powtarzalne wykrywanie pojedynczych bodźców po obu stronach | Pomijanie jednej strony tylko w próbach obustronnych, gdy bodźce są naprawdę jednoczesne | Nierówny nacisk i czas, trudność ze zrozumieniem „obie”, wahania uwagi |
+| Rozróżnienie dwóch punktów | Zrozumienie, że mogą wystąpić jeden albo dwa punkty, powtarzalny bodziec i określona okolica skóry | Odróżnianie konfiguracji jednego i dwóch kontaktów w opisanym ustawieniu | Inny punkt anatomiczny, grubość skóry, różny nacisk i orientacja, nieporównywalny sprzęt |
+
+**Stereognozja z odpowiedzią bez słów.** Po sprawdzeniu elementarnego czucia i ruchu podaj jeden gładki, znajomy przedmiot bez dźwięku sugerującego odpowiedź. W razie zaburzeń nazywania można po kontakcie poprosić o wybór odpowiadającego przedmiotu lub obrazka spośród znanych opcji. Zapisz sposób odpowiedzi. Wynik zmodyfikowanej próby nie jest bezpośrednio porównywalny z innym protokołem.
+
+**Grafestezja bez odgadywania perspektywy.** Przed próbą ustal, jak rozumiany jest „górny brzeg” dłoni; dobierz kilka prostych, wcześniej znanych znaków. Nie powtarzaj identycznej sekwencji po drugiej stronie. Jeśli wynik się zmienił po poprawie instrukcji albo po wyjaśnieniu perspektywy, zapisz, które porównanie było interpretowalne. To stacja jakości badania, nie egzamin z alfabetu.
+
+**Wygaszanie jako obserwacja zależna od warunku.** Wstaw próby jednostronne po obu stronach do tej samej serii co próby obustronne, unikając sekwencji, którą można przewidzieć. Po każdej próbie uzyskaj odpowiedź „lewa”, „prawa”, „obie” lub „żadna” w formie zrozumiałej dla badanej osoby. Wniosek opieraj na powtarzalnym wzorcu w porównywalnych warunkach; nie ucz przypisywania jednego wyniku jednemu ognisku. Zestaw wynik ze stanem uwagi i pozostałym badaniem.³
+
+## 16.6.7. Mapa zaburzeń czucia
+
+Oddziel **mapę dolegliwości** wskazaną przez osobę od **mapy danych z badania**. Pierwszą najlepiej zanotować przed sugerowaniem granic; druga powstaje po porównaniu opisanych miejsc. Dla każdej modalności zakładaj odrębną warstwę lub znak legendy. Zaznacz korespondencję „P/L” od strony badanej osoby, pozycję ciała, datę, moment i warunki. Granica jest obszarem, w którym zmieniają się wyniki, a nie linią o dokładności wyższej od rozmieszczenia punktów. Zacznij od punktów pewnych i zaznacz, gdzie obserwacja była niejednoznaczna. Nie koloruj jako „prawidłowego” pola, którego nie zbadano.³
+
+![Przykładowa mapa zapisu: osobne kolumny prawej i lewej strony, różne symbole wyniku, brak oceny opisany słowami](grafiki/16-6-mapa-czucia.svg)
+
+**Wersja tekstowa mapy:** schemat używa prawej i lewej strony badanej osoby, a nie obserwatora. W każdym wierszu jest jeden punkt porównania i jedna modalność; koło oznacza wynik porównywalny z odniesieniem, kwadrat powtarzalną różnicę, a kreska brak oceny. To ilustracja zapisu, nie atlas dermatomów i nie obraz konkretnego pacjenta.
+
+| Pole | Co umieścić | Czego unikać |
+|---|---|---|
+| Położenie | Strona, segment ciała, okolica i punkt odniesienia; np. grzbiet palucha lewego | „Dystalnie” bez nazwania kończyny i punktu |
+| Modalność i narzędzie | Np. dotyk lekki, jakość ostra/tępa albo drganie 128 Hz | Jednego koloru oznaczającego wszystkie modalności |
+| Przebieg | Próba poglądowa, kwestia podpowiedzi, punkt kontrolny i powtórzenie przy istotnej różnicy | Innego nasilenia bodźca po każdej stronie |
+| Wynik | Surowa odpowiedź, kierunek różnicy, powtarzalność i ograniczenie | Zmiany „nieocenione” na „0” w dokumentacji |
+| Interpretacja | Wzorzec, jedna przesłanka za, jedna przeciw, następny krok | Jednoznacznego rozpoznania z jednego punktu |
+| Ponowna ocena | Odtwarzalne punkty, to samo narzędzie i porównywalne warunki | Porównania różnych protokołów jako „poprawy” lub „pogorszenia” |
+
+**Mapa na potrzeby przekazania.** Jeśli wyniku nie da się zważyć liczbowo, wystarczy precyzyjny opis. Na przykład: „Prawidłowe rozpoznanie lekkiego dotyku na czterech zaznaczonych punktach obu kończyn dolnych. Drgania kamertonu odczuwane obustronnie przy kostce przyśrodkowej, na paluchach nieodczuwane mimo powtórzonej instrukcji. Odcinek pod opatrunkiem nieweryfikowalny. Interpretacja ograniczona do opisanych punktów; powiązać z resztą badania”. W realnej dokumentacji przestrzegaj zasad prywatności; w repozytorium pozostają tylko przykłady fikcyjne.
+
+```mermaid
+flowchart LR
+    A["Wskazanie dolegliwości przez osobę"] --> B["Osobna mapa wywiadu"]
+    C["Próba: modalność, punkt i strona"] --> D["Zapis odpowiedzi i warunków"]
+    D --> E{"Różnica potwierdzona w powtórzeniu?"}
+    E -->|Tak| F["Zaznacz powtarzalny obszar różnicy"]
+    E -->|Nie| G["Zapisz niepewność lub brak oceny"]
+    B --> H["Porównaj wywiad i dane obiektywizowane w badaniu"]
+    F --> H
+    G --> H
+    H --> I["Hipoteza, ograniczenia i następny krok"]
+```
+
+**Opis schematu:** dolegliwość i wynik badań zachowują własne miejsce w dokumentacji. Dopiero po opisaniu warunków i potwierdzeniu różnicy rozważa się lokalizację. Rozbieżność jest informacją do weryfikacji, nie dowodem, że dolegliwość jest niewiarygodna.
+
+## 16.6.8. Od rozmieszczenia do hipotezy, nie do etykiety
+
+| Wzorzec | Co go wzmacnia | Co hamuje zbyt szybki wniosek |
+|---|---|---|
+| Obszar zbliżony do jednego nerwu obwodowego | Powtarzalna różnica w zgodnych punktach i zespół innych cech w jego zakresie | Nakładające się pola, warianty anatomiczne i odmienny obszar w wywiadzie |
+| Rozkład przybliżony do korzenia | Zgodna historia, łączne informacje o ruchu, czuciu i odruchach | Pojedynczy dermatom nie ma ostrej granicy. Sam promieniujący ból nie wyznacza korzenia. |
+| Dystalny, względnie symetryczny | Dystalne zaburzenie kilku modalności z odniesieniem proksymalnym, zgodna dynamika i reszta badania | Nie oznacza automatycznie przyczyny cukrzycowej; szybkie narastanie lub inne czerwone flagi zmieniają pilność |
+| Poziom czuciowy na tułowiu | Zmiana wykrywana w kolejnych punktach, rozkład poniżej poziomu i inne dane neurologiczne | Wysokość granicy na skórze nie jest dokładnym poziomem uszkodzenia. Przy nowej zmianie nie opóźniaj oceny. |
+| Połowiczy lub asymetryczny o nagłym początku | Jednostronne objawy z zajęciem twarzy i kończyny lub innymi objawami alarmowymi | To sygnał pilności przede wszystkim, nie potrzeba doprecyzowania topografii przed wezwaniem pomocy |
+| Niezgodny pomiędzy próbami | Zmienia się po jasnej instrukcji, zmianie narzędzia lub odpoczynku | Zmienności nie wolno utożsamiać z celowym zachowaniem ani samodzielnym rozpoznaniem zaburzenia czynnościowego |
+
+**Czucie powierzchowne i głębokie nie są dwoma przełącznikami.** Droga sznurów tylnych–wstęgi przyśrodkowej ma istotne znaczenie dla wibracji i czucia położenia. Układ przednio-boczny odgrywa ważną rolę w przewodzeniu bólu i temperatury. Lekki dotyk nie jest swoisty dla jednej drogi.³ Opisz np. „ostre/tępe rozróżnia, ale nie odczuwa drgania w dwóch dystalnych punktach” zamiast „jedna droga jest uszkodzona” bez dodatkowych przesłanek. Brak podwójnej stymulacji lub prawidłowy pojedynczy bodziec nie zamykają badania, jeśli wywiad jest niepokojący.
+
+**Sytuacja cukrzycowa.** Monofilament 10 g służy m.in. ocenie czucia ochronnego stopy; nie jest substytutem całego badania neurologicznego ani narzędziem do stawiania rozpoznania przyczyny na podstawie pojedynczej odpowiedzi. Zalecenia ADA 2026 rozdzielają ocenę w kierunku dystalnej polineuropatii (m.in. ocena temperatury lub jakości bodźca ostrego i czucia drgania kamertonu 128 Hz) od oceny ryzyka stopy, w której próbę czucia ochronnego łączy się z inną oceną neurologiczną oraz częścią skórną i naczyniową.⁴ To przykład z wytycznych amerykańskich; nie zastępuje indywidualnie właściwej procedury i uprawnień w Polsce.
+
+**Sytuacja urazu rdzenia.** Robocza mapa z tej lekcji nie jest formularzem klasyfikacji ISNCSCI i nie wolno na jej podstawie nadawać AIS. Oficjalne materiały ASIA wskazują obecne wydanie z 2026 r.; w zadaniach specjalistycznych trzeba użyć odpowiedniej wersji i warunków klasyfikacji oraz udokumentować elementy niewykonalne lub obciążone współistniejącym problemem.⁵ Kurs odsyła do materiału wydawcy; nie adaptuje ani nie kopiuje jego formularza. W warunkach stacji nie wykonuje się badania intymnego; oznaczenie hipotetycznej lokalizacji nie jest klasyfikacją urazu.
+
+## 16.6.9. Upośledzenie funkcji a działanie w codziennym życiu
+
+W ICF **b260** opisuje funkcję proprioceptywną, **b265** dotyk, a **b270** funkcje związane z temperaturą i innymi bodźcami, w tym wibracją; nie utożsamiaj b270 z bólem b280.⁶ Klasyfikacja pomaga uporządkować opis, lecz liczba punktów dobrze wykrytych w nieformalnej stacji nie określa automatycznie kwalifikatora ICF. Osobno opisz aktywność zgłaszaną przez osobę, np. trudność z bezpiecznym zakładaniem obuwia w sztucznym słabym świetle, oraz warunek, który ją zmienia. Zapis „trudność zgłoszona przez osobę” należy odróżnić od tego, co zaobserwowano w kontrolowanych warunkach.
+
+**Winieta funkcjonalna:** osoba zgłasza, że w rękawiczkach i bez patrzenia gubi drobne elementy z dłoni. W gabinecie porównano tylko lekki dotyk, uzyskując symetryczne odpowiedzi w trzech punktach. Taki wynik nie unieważnia wywiadu i nie uprawnia do przypisania odpowiedniego stopnia niepełnosprawności. Doprecyzuj zadanie i warunki (przedmiot, wzrok, rozmiar, tempo, ból, używana pomoc); osobno zaplanuj próbę adekwatnej modalności i funkcji ręki. Standardowy pomiar ograniczeń aktywności, jeśli go wybrano, należy przeprowadzić odrębną metodą, a nie wyliczać ze stacji czucia.
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia, Narodowy Fundusz Zdrowia. Niespodziewany udar [Internet]. [Pacjent.gov.pl](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar).
 2. National Institute for Health and Care Excellence. Suspected neurological conditions: recognition and referral. NG127, zalecenia dla osób powyżej 16 lat, sekcje 1.7 i 1.10 [Internet]. [NICE](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16). Wytyczna brytyjska służy objaśnieniu pilności; ścieżka organizacyjna w Polsce jest lokalna.
 3. Walker HK. Sensation. W: Walker HK, Hall WD, Hurst JW, red. Clinical Methods: The History, Physical, and Laboratory Examinations. 3 wyd. Boston: Butterworths; 1990. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK390/). Podręcznik techniki, nie aktualna wytyczna postępowania w stanach nagłych.
+4. American Diabetes Association Professional Practice Committee. 12. Retinopathy, neuropathy, and foot care: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1). [doi:10.2337/dc26-S012](https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S012).
+5. American Spinal Injury Association. ISNCSCI Resources: wydanie 9, 2026 [Internet]. [Zasoby ASIA](https://asia-spinalinjury.org/isncsci-resources/) oraz [informacja o prawach do formularza](https://asia-spinalinjury.org/international-standards-neurological-classification-sci-isncsci-worksheet/).
+6. World Health Organization. Międzynarodowa Klasyfikacja Funkcjonowania, Niepełnosprawności i Zdrowia (ICF). Wersja polska, kategorie b260, b265, b270 i b280 [Internet]. [WHO IRIS](https://iris.who.int/bitstream/handle/10665/42407/9241545429_pol.pdf).

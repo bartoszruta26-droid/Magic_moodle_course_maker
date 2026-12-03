@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="544" viewBox="0 0 1000 544" role="img" aria-labelledby="t d">
+<title id="t">Przykładowa mapa zapisu badania czucia</title>
+<desc id="d">Dwie kolumny oznaczają prawą i lewą stronę badanej osoby. Koło oznacza wynik porównywalny, kwadrat powtarzalną różnicę, kreska brak oceny. To ilustracja zapisu, nie atlas dermatomów.</desc>
+<rect width="1000" height="544" rx="24" fill="#f3f5f7"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17283c">
+<text x="44" y="58" font-size="32" font-weight="700">Mapa czucia: co i gdzie sprawdzono</text>
+<text x="44" y="96" font-size="19">Fikcyjny przykład. Strony odczytuj z perspektywy badanej osoby.</text>
+<rect x="44" y="133" width="912" height="260" rx="13" fill="#ffffff" stroke="#71839a" stroke-width="2"/>
+<path d="M44 195H956 M44 259H956 M44 324H956 M534 134V393 M745 134V393" fill="none" stroke="#9caabd" stroke-width="2"/>
+<text x="65" y="171" font-size="22" font-weight="700">Punkt odniesienia i rodzaj próby</text>
+<text x="560" y="171" font-size="22" font-weight="700">Prawa strona</text>
+<text x="775" y="171" font-size="22" font-weight="700">Lewa strona</text>
+<text x="65" y="233" font-size="21">Grzbiet dłoni · lekki dotyk</text>
+<text x="65" y="298" font-size="21">Paluch · drganie 128 Hz</text>
+<text x="65" y="364" font-size="21">Kostka przyśrodkowa · drganie 128 Hz</text>
+<text x="66" y="431" font-size="19">○ Wynik porównywalny w badanej próbie.</text>
+<text x="66" y="464" font-size="19">□ Powtarzalna różnica: dopisz kierunek, np. „odczuwane słabiej”.</text>
+<text x="66" y="497" font-size="19">— Brak oceny: dopisz przyczynę, np. „opatrunek”.</text>
+</g>
+<g fill="none" stroke="#185878" stroke-width="4">
+<circle cx="640" cy="225" r="13"/><circle cx="849" cy="225" r="13"/><circle cx="640" cy="289" r="13"/>
+<circle cx="640" cy="354" r="13"/>
+</g>
+<rect x="836" y="276" width="26" height="26" fill="#fff4e0" stroke="#925019" stroke-width="4" rx="2"/>
+<path d="M833 354H865" stroke="#36475a" stroke-width="4" stroke-linecap="round"/>
+</svg>
