@@ -1434,3 +1434,29 @@ flowchart TD
  D -->|Tak| E[Uzgodnienie bezpiecznego wsparcia]
  D -->|Nie| F[Skierowanie do właściwego specjalisty]
 ```
+
+## 1.12.49. Warsztat integracyjny
+
+### Podstawy
+
+Warsztat łączy epidemiologię, diagnozę potrzeb, projektowanie programu, komunikację i ewaluację. Zadaniem kursanta jest przygotowanie wykonalnej propozycji interwencji dla fikcyjnej społeczności liczącej 5000 mieszkańców. Problemem jest ograniczone uczestnictwo osób starszych w świadczeniach profilaktycznych.
+
+### Interpretacja
+
+Dane wejściowe: 800 osób kwalifikowanych, 240 korzystających, 120 zgłaszających trudności transportowe w niereprezentatywnej ankiecie. Pokrycie wynosi 30%. Odsetka 120 zgłoszeń nie wolno interpretować jako rozpowszechnienia bariery w całej populacji bez znajomości próby.
+
+### Studium przypadku
+
+Zespół porównuje transport na wizyty, zmianę godzin przyjęć i mobilny punkt. Każdy wariant ma inne wymagania kadrowe i koszty. Przed wyborem potrzebna jest konsultacja mieszkańców oraz sprawdzenie uprawnień wykonawców.
+
+### Warsztat
+
+Przygotuj model logiczny, budżet, mierniki procesu i wyniku, procedurę bezpieczeństwa oraz plan pilotażu. Przyjmij cel 40% pokrycia w określonym okresie jako hipotezę projektową, nie obietnicę efektu.
+
+### Pytanie kontrolne
+
+Ile dodatkowych osób musi skorzystać ze świadczeń, aby zwiększyć pokrycie z 30% do 40% przy niezmienionym mianowniku? 80 osób.
+
+### Bezpieczeństwo
+
+Przewiduj dostępność dla osób z ograniczeniami funkcjonalnymi. Nie uzależniaj uczestnictwa od zakupu suplementów ani nie wykorzystuj rzeczywistych danych pacjentów w ćwiczeniu.
