@@ -223,6 +223,41 @@ Na stacji można przećwiczyć strukturę SBAR: sytuacja, tło, ocena i prośba 
 
 W ćwiczeniu niepilnym zamiast komunikatu alarmowego przekaż jedno zdanie o tym, czego nie oceniono i co trzeba uzgodnić przed następną próbą. Polecenie dla obserwatora: wskaż, czy prośba zawierała konkretną czynność i czy osoba odbierająca zgłoszenie mogła zrozumieć ograniczenie obserwacji.
 
+### 6.3. Powtórzenie próby: co właściwie porównujemy?
+
+Przed oceną kontrolną nazwij jej cel. Możesz chcieć sprawdzić, czy **ta sama obserwacja daje podobny wynik w zbliżonych warunkach**, albo ustalić, **jak zmiana warunków wpływa na wykonanie czynności**. Pierwsze pytanie prowadzi do ujednolicenia metody; drugie wymaga opisania obu warunków, nie usunięcia różnicy z zapisu. Przykład: powtórzenie czynności z tą samą pomocą dostarcza informacji do porównania w czasie, a wykonanie jej z inną pomocą odpowiada na pytanie o funkcjonowanie w odmiennym otoczeniu. Obie informacje są przydatne, ale nie są wymienne.
+
+Nie musisz odtwarzać warunków szkodliwych, niewykonalnych ani niedostępnych dla pacjenta. Jeżeli wczoraj nie używał okularów, a dziś ich potrzebuje, nie zdejmuj ich tylko po to, by ujednolicić badanie. Ustal bezpieczne warunki i zaznacz zmianę. Jeżeli metoda ma dokumentację i kryteria punktacji, stosuj je; jeśli konieczna modyfikacja nie jest przewidziana, nie zgłaszaj liczby jako miarodajnego wyniku tej metody. Opisz wykonaną czynność oddzielnie. Przy nowym niepokojącym objawie najpierw postępuj zgodnie z ustaloną ścieżką pomocy, nie czekaj na drugą obserwację.
+
+#### Paszport próby: sześć pól przed ponowną oceną
+
+| Pole | Co odtworzyć lub zapisać | Przykład błędu, któremu to zapobiega |
+| --- | --- | --- |
+| Cel, strona, czynność | Cel obserwacji, strona ciała, pozycja początkowa i kryterium zakończenia | Raz oceniono rozpoczęcie ruchu, drugi raz uznano za sukces dopiero jego ukończenie. |
+| Instrukcja i sygnały | Czy polecenie było ustne, pisemne lub demonstrowane; odnotuj istotne przypomnienia w trakcie | Zdolność do wykonania po pokazie omyłkowo uznano za zdolność do wykonania bez pomocy. |
+| Sprzęt i otoczenie | Użyte wyposażenie, ustawienie, punkt startu i istotne rozproszenia | Próby porównano mimo zmiany dystansu albo przesunięcia celu poza wcześniejszy obszar. |
+| Pozycja, podparcie i pomoc | Rodzaj podparcia, pomoce pacjenta oraz co rzeczywiście zrobił badający lub asekurujący | Przeoczenie, że osoba oceniająca w drugiej próbie stabilizowała pacjenta lub prowadziła ruch. |
+| Czas i istotne okoliczności | Godzina, kolejność i przerwy, dolegliwości lub zmęczenie; źródło informacji, jeśli nie jest własną obserwacją | Zbieżność zmęczenia z gorszym wynikiem wpisano jako udowodnioną przyczynę zmiany. |
+| Metoda zapisu i osoba badająca | Nazwa i wersja narzędzia, jednostka, wynik i ograniczenie; zmiana osoby, gdy może mieć wpływ na odczyt | Dwie osoby użyły różnych reguł oceny, a różnicę przypisano stanowi pacjenta. |
+
+Przy obserwacji prostej wystarczy odtworzyć warunki istotne dla danej czynności; nie trzeba wypełniać rozbudowanego protokołu, jeśli zasady placówki go nie wymagają. Zapis „tak samo jak poprzednio” jest użyteczny tylko wtedy, gdy poprzedni wpis pozwala sprawdzić, co znaczy „tak samo”. W dokumentacji dydaktycznej można przećwiczyć format: „Ręka lewa; w siadzie, przedramię podparte; po poleceniu ustnym; bez dodatkowej demonstracji; pacjent sam dotknął celu. Poprzedni wpis nie podaje, czy użyto demonstracji: ograniczona porównywalność”. To przykład zapisu obserwacji, nie nazwa ani wynik formalnego testu.
+
+#### Powtarzalność, błąd pomiaru i sens zmiany
+
+Zgodność kolejnych wyników może zależeć od warunków, sposobu użycia narzędzia i osoby oceniającej. W badaniach nad narzędziami odróżnia się pomiar powtórzony na innej sesji od zgodności między oceniającymi; to dwa różne pytania. Gdy stan osób w badaniu pomiarowym ma być stabilny, znacząco różne warunki utrudniają przypisanie rozbieżności samemu narzędziu.¹¹˒¹² W warsztacie stosujemy z tych źródeł zasadę jawnego opisu warunków, a nie progi punktowe innych metod czy populacji.
+
+- **Różnica w obserwacji to nie zawsze różnica stanu.** Porównywalna pozycja i instrukcja ograniczają część możliwych wyjaśnień, ale nie wykluczają naturalnych wahań ani wpływu osoby oceniającej. Wskaż, co się różniło, i oddziel to od wniosku.
+- **Różnica statystycznie lub pomiarowo uchwytna nie jest automatycznie różnicą ważną dla pacjenta.** Próg najmniejszej wykrywalnej zmiany służy do odniesienia wyniku do błędu pomiaru. Istotność dla pacjenta to odrębne pytanie o znaczenie zmiany. Nie przenoś wartości z innej wersji skali, innego zadania lub populacji; nie wyznaczaj progu dla danej osoby z dwóch przypadkowych odczytów.¹¹˒¹²
+- **Brak porównania nie oznacza braku zmiany.** Jeżeli dawny wpis nie podaje istotnych warunków, napisz, co udało się potwierdzić i czego nie wiesz. Nie uzupełniaj starego wpisu z pamięci innej osoby bez wskazania tego źródła.
+- **Jeżeli ćwiczysz ze skalą porządkową**, nie interpretuj kolejnych kategorii jako równych odcinków. Gdy kategoria się zmienia, podaj, które kryterium wykonania było inne oraz w jakich warunkach. Nie dopisuj wniosków o procentowym wzroście sprawności z samych kategorii.
+- **Nie zastępuj przebiegu najlepszym rezultatem.** W próbie formalnej do wyniku użyj sposobu agregacji przewidzianego w jej instrukcji. W obserwacji opisowej odnotuj istotną rozbieżność, rzeczywiste przerwy i moment przerwania zamiast wybierać tylko wygodny pomiar.
+
+#### Trzy możliwe wnioski do krótkiego wpisu
+
+1. **„Porównywalne w opisanym zakresie”.** Podaj, co odtworzono, oraz konkretny wynik. Sformułowanie dotyczy tej czynności i tych warunków, nie całego obrazu neurologicznego.
+2. **„Porównanie ograniczone”.** Nazwij różnicę, np. „Dziś obserwację uzyskano po dodatkowych poleceniach; poprzednio bez dodatkowych poleceń. Nie rozstrzyga to o zmianie samodzielności w identycznych warunkach”.
+3. **„Nie oceniono ponownie”.** Podaj powód i to, co zrobiono zamiast. Jeżeli odstąpiono ze względu na nowy problem, odnotuj fakty, reakcję i osobę, której przekazano informację; nie wpisuj zera ani „bez zmian”.
+
 ## 7. Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie odnośników: 3 grudnia 2026 r. Linki służą do oglądania materiałów u wydawców; nie skopiowano ich do kursu. Nie potwierdzono licencji do ponownego użycia nagrań ani dostępności napisów.
@@ -245,4 +280,7 @@ Sprawdzenie odnośników: 3 grudnia 2026 r. Linki służą do oglądania materia
 9. Centers for Disease Control and Prevention. [Environmental Cleaning Procedures](https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html). Rozdział dotyczący współdzielonego sprzętu; kontekst organizacyjny, nie instrukcja dezynfekcji danego wyrobu. Dostęp: 3 grudnia 2026.
 10. Occupational Safety and Health Administration. [Healthcare: Safe Patient Handling](https://www.osha.gov/healthcare/safe-patient-handling). Amerykańskie materiały dla personelu o ocenie zagrożeń i doborze sprzętu. Dostęp: 3 grudnia 2026.
 
-**Do dalszej rozbudowy 16.2:** pogłębienie ograniczeń powtarzalności, ćwiczenia z porównywania wpisów, przegląd bibliografii, recenzja kliniczna i test renderowania w Moodle. Nie oznaczać jako ukończone przed recenzją i uzupełnieniem.
+11. Mokkink LB, Terwee CB, Patrick DL, Alonso J, Stratford PW, Knol DL, et al. [The COSMIN checklist for assessing the methodological quality of studies on measurement properties of health status measurement instruments: an international Delphi study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2852520/). Qual Life Res. 2010;19(4):539–549. Metodyka badania właściwości pomiarowych i błędu, nie standard wykonania badania neurologicznego. Dostęp: 3 grudnia 2026.
+12. Mokkink LB, Prinsen CAC, Patrick DL, Alonso J, Bouter LM, de Vet HCW, et al. [COSMIN Study Design checklist for Patient-reported outcome measurement instruments](https://cosmin.nl/wp-content/uploads/COSMIN-study-designing-checklist_final.pdf). Amsterdam: COSMIN; 2019. Ramy porównywalności warunków i interpretacji błędu w badaniach kwestionariuszy samoopisowych; nie dostarcza progów dla prób przyłóżkowych. Dostęp: 3 grudnia 2026.
+
+**Do dalszej rozbudowy 16.2:** ćwiczenia z porównywania wpisów, przegląd bibliografii, recenzja kliniczna i test renderowania w Moodle. Nie oznaczać jako ukończone przed recenzją i uzupełnieniem.
