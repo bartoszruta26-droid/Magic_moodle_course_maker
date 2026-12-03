@@ -80,6 +80,19 @@ Leon XIV, [Audiencja generalna — dekret Unitatis redintegratio](https://www.va
 
 **Karta analizy źródła:** Uczestnik zapisuje trzy odrębne odpowiedzi: (a) jakie więzi istnieją między ochrzczonymi; (b) które różnice wymagają dalszego dialogu; (c) jaką formę wspólnego działania można zaproponować bez zakładania pełnej komunii sakramentalnej. Ocenie podlega poprawność odniesienia do źródła, nie osobiste wyznanie uczestnika. W konkretnej sprawie dopuszczenia do sakramentów należy osobno sprawdzić właściwe normy KPK, zwłaszcza kan. 844, i kompetencje szafarza.
 
+
+#### Dwa dokumenty o chrzcie: o czym naprawdę uzgodniono?
+
+[„Sakrament Chrztu znakiem jedności”](https://ekumenia.pl/materialy/czytelnia/dokumenty-ekumeniczne/sakrament-chrztu-znakiem-jednosci/), deklaracja podpisana w Warszawie 23.01.2000 r., tekst opublikowany przez Polską Radę Ekumeniczną, PL, odczyt 03.12.2026. Punkty 1–3 przedstawiają wspólną treść i wezwanie do jedności, a końcowa formuła i lista określają zakres oświadczenia podpisujących Kościołów. To wspólny dokument w określonym kontekście polskim. Nie opisuje automatycznie stanowiska każdej wspólnoty chrześcijańskiej. To nie jest także przepis dopuszczający wszystkich do każdego sakramentu.
+
+| Pytanie do źródła | Deklaracja z 2000 r. | Katecheza papieska i UR 22 |
+|---|---|---|
+| Kto się wypowiada? | Kościoły wymienione przy dokumencie, wspólnym głosem w opisanej sprawie | Papież wyjaśniający katolicką naukę soborową; sam dekret ma inny gatunek |
+| Co można odpowiedzialnie powiedzieć? | Dokument dotyczy uznania ważności chrztu w opisanym zakresie i wezwania do jedności | Ważnie udzielony chrzest jest podstawą realnej więzi, nie końcem drogi do pełnej komunii |
+| Gdzie kończy się zadanie tekstowe? | Kiedy pytanie dotyczy rozstrzygnięcia co do konkretnej osoby, innego Kościoła lub innego sakramentu | Wtedy sprawdź stosowne normy i kompetencje; nie wyprowadzaj decyzji z jednego skrótu katechetycznego |
+
+**Zadanie bez filmu:** przygotuj trzy odrębne noty: „wspólne uzgodnienie”, „katolickie objaśnienie” i „pytanie pozostające otwarte”. W każdej wskaż fragment, z którego korzystasz. Jeżeli zespół proponuje na zajęcia wspólne działanie, opisz je jako dobrowolne i nie myl go z deklaracją pełnej jedności. Prawidłowość odpowiedzi sprawdzamy na podstawie odczytu dokumentów, bez pytania uczestnika, jaki chrzest przyjął lub czy został ochrzczony. Alternatywa tekstowa jest zadaniem równoważnym poznawczo, nie transkrypcją nagrania z audiencji.
+
 ### 4. Judaizm
 
 #### Judaizm i kontekst historyczny
