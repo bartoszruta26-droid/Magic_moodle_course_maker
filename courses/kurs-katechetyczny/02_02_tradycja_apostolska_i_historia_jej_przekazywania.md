@@ -209,6 +209,44 @@ Tekst autorskiego katechetycznego komentarza nadaje okolicznościowemu symbolowi
 
 **Warsztat 9: zakres komunikatu.** Na podstawie dwóch rzeczywistych dokumentów (KKK i norm Dykasterii) przygotuj trzy zdania przeznaczone do wspólnego biuletynu katechetów: zdanie o tym, czego można nauczać jako ujęcia katolickiego, zdanie o użyczonej pomocy duszpasterskiej i zdanie o obowiązującym ograniczeniu. Skreśl górnolotne określenia, jeżeli przesłaniają rozróżnienie źródła. Pary oceniają wyłącznie czytelność, prawidłowe przypisanie rangi i to, czy komunikat nie wywiera presji na uczestnika.
 
+## 12. Recepcja Nicei: jak oceniać ciągłość, nie myląc zdarzeń
+
+### 12.1. Proponowane kryterium w autorze starożytnym
+
+Wincenty z Lerynu w rozdz. 23 *Commonitorium* rozróżnia rozwój poznania od przekształcenia treści w coś innego. Posługuje się obrazem wzrostu: późniejsza postać może być dojrzalsza, nie przestając być tym samym w zasadniczym porządku.²¹ Porównanie jest obrazem argumentu, nie biologiczną teorią Kościoła, regułą rozstrzygającą każdy spór ani pozwoleniem na nazwanie dowolnej zmiany rozwinięciem. Jeśli autor przywołuje analogię, trzeba umieć podać także granicę jej przydatności: żywy organizm i rozwój rozumienia wiary są różnymi dziedzinami. Ćwiczenie ma pomóc oddzielić w historycznych tekstach ciągłość treści, przyrost precyzji i zmianę zastosowania.
+
+### 12.2. Tekst soborowy, jego recepcja i jubileusz
+
+[Polski tekst listu apostolskiego *In unitate fidei*](https://www.vatican.va/content/leo-xiv/pl/apost_letters/documents/20251123-in-unitate-fidei.html) pozwala odróżnić wydarzenie Nicei, użycie wcześniejszego języka wyznaniowego i współczesną refleksję o jedności.²² Nie opisuj wszystkich odmian dzisiejszego Credo jako mechaniczną, niezmienną kopię brzmienia z 325 r. Nie opisuj też sięgnięcia po precyzyjniejszy termin jako dowodu, że wcześniej Kościół nie wyznawał niczego o Chrystusie. Czytając uzasadnienie, przyporządkuj każdemu twierdzeniu źródło: co Kościół wyznawał, jakie pytanie wyjaśniano i kto w 2025 r. przywołał ten proces wobec współczesnej wspólnoty.
+
+~~~mermaid
+flowchart TD
+    A["Wcześniejsze wyznanie i modlitwa"] --> B["Pytanie postawione w sporze"]
+    B --> C["Doprecyzowanie formuły"]
+    C --> D["Recepcja i użycie w nauczaniu"]
+    E["Świadectwo jubileuszowe"] --> D
+    E --> F["Nie zastępuje źródła z epoki"]
+~~~
+
+**Interpretacja schematu:** ukazuje różne pytania badawcze, a nie automatyczną kolejność każdego rozwoju. Jubileusz pomaga zobaczyć aktualne odczytanie; sam nie poświadcza, że każdy uczestnik IV-wiecznych debat mówił dokładnie tak samo. Przejście od C do D wymaga świadectw recepcji, nie tylko publikacji formuły.
+
+### 12.3. Materiał do zajęć: modlitwa w İzniku w 2025 r.
+
+[Iznik, Türkiye, Ecumenical Prayer Meeting, November 28, 2025, Pope Leo XIV](https://www.youtube.com/watch?v=Q7LcAnLnQbE), Vatican News, YouTube, 28.11.2025.²³ Potwierdzono publikację, opis i związek z wydarzeniem 03.12.2026; metadane anglojęzyczne. Nie zweryfikowano odtwarzania, języków ścieżek, napisów ani licencji ponownego użycia nagrania. Link prowadzi do konkretnej publikacji; nie kopiujemy transmisji. To świadectwo wydarzenia duszpasterskiego, nie zapis obrad w 325 r. i nie dokument stanowiący prawo.
+
+**Równoważny wariant bez nagrania:** przeczytaj [polski tekst przemówienia Leona XIV w İzniku](https://www.vatican.va/content/leo-xiv/pl/speeches/2025/november/documents/20251128-turchia-incontro-ecumenico.html).²⁴ To opublikowana wypowiedź papieska, nie transkrypcja całego spotkania ani wszystkich przemówień. Wykonaj to samo ćwiczenie tekstowe: wskaż, w jaki sposób tekst rozróżnia pragnienie pełnej komunii i powszechną odpowiedzialność za braterstwo. Wypisz po jednej obserwacji o treści mowy i o celu spotkania; jeśli piszesz o konkretnym geście z nagrania, osobno opisz jego potwierdzenie. Nie odejmuj punktów za brak dostępu do odtwarzacza, jeżeli zadanie sprawdza poprawne rozróżnienie treści i rangi dokumentów.
+
+| Materiał | Co wyjaśnia | Czego nie przypisywać |
+|---|---|---|
+| 325 r. jako wydarzenie historyczne | W jakim czasie i kontekście formułowano rozstrzygnięcie | Każdego zdania współczesnej katechezy uczestnikom Soboru Nicejskiego |
+| Komisja Teologiczna i list apostolski | Jak współcześnie wyjaśnia się znaczenie tej recepcji | Różnym dokumentom identycznego gatunku i autorytetu |
+| Przemówienie w İzniku | Co papież powiedział w konkretnym kontekście upamiętnienia | Tekstu całej modlitwy albo wszystkich wypowiedzi innych wspólnot |
+| Film Vatican News | Jakie wydarzenie dokumentuje według publicznej metryki | Sprawdzonych napisów, odtworzenia czy prawa do kopiowania bez kontroli |
+
+### 12.4. Przypadek 10: dwa zdania o „powtórzeniu Nicei”
+
+Kursant mówi: „W 2025 r. powtórzono sobór, więc wszystkie dawne spory i dzisiejsze podziały zostały zakończone”. Przygotuj dwie poprawki: „Upamiętnienie jest odrębnym wydarzeniem i świadectwem aktualnej recepcji” oraz „Cel dialogu nie jest jeszcze poświadczeniem zakończenia wszystkich podziałów”. Przy każdej wskaż dokument innego typu. W pracy ustnej prowadzący może dopytać, czy uczestnik zauważył różnicę między upamiętnieniem wspólnego dziedzictwa a ustanowieniem nowego przepisu. Nie żąda się od uczestnika wykonania gestu liturgicznego jako dowodu zrozumienia.
+
 ## Sprawdzenie wiedzy
 
 [10 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
@@ -235,3 +273,7 @@ Tekst autorskiego katechetycznego komentarza nadaje okolicznościowemu symbolowi
 18. Darmoros K. 1700 lat od Soboru Nicejskiego. Aktualne przesłanie jedności i troski o wiarę [Internet]. Vatican News; 2025 maj 21 [cyt. 2026 gru 3]. Dostęp: https://www.vaticannews.va/pl/kosciol/news/2025-05/1700-lat-od-soboru-nicejskiego-aktualne-przeslanie-jednosci-i-t.html.
 19. Kościół katolicki. Katechizm Kościoła Katolickiego: Christ Jesus, Mediator and Fullness of All Revelation, nr 66–67 [Internet]. Watykan [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_1/iii_christ_jesus_mediator_and_fullness_of_all_revelation.index.html.
 20. Dykasteria Nauki Wiary. Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena, I, nr 10–12, 17 [Internet]. Watykan; 2024 maj 17 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_en.html.
+21. Wincenty z Lerynu. The Commonitory, ch. 23 [Internet]. New Advent [cyt. 2026 gru 3]. Dostęp: https://www.newadvent.org/fathers/3506.htm.
+22. Leon XIV. In unitate fidei: list apostolski z okazji 1700. rocznicy Soboru Nicejskiego [Internet]. Watykan; 2025 lis 23 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/apost_letters/documents/20251123-in-unitate-fidei.html.
+23. Vatican News. Iznik, Türkiye, Ecumenical Prayer Meeting, November 28, 2025, Pope Leo XIV [wideo w Internecie]. YouTube; 2025 lis 28 [cyt. 2026 gru 3]. Dostęp: https://www.youtube.com/watch?v=Q7LcAnLnQbE.
+24. Leon XIV. Przemówienie na ekumenicznym spotkaniu modlitewnym w İzniku [Internet]. Watykan; 2025 lis 28 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/speeches/2025/november/documents/20251128-turchia-incontro-ecumenico.html.
