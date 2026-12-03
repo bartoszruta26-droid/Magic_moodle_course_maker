@@ -134,6 +134,33 @@ Oddziel trzy stwierdzenia: **co wykonano**, **co zaobserwowano**, **czego nie mo
 | „Chód zaburzony” | „Chodu nie oceniono: przed próbą pacjent zgłosił zawroty przy zmianie pozycji.” |
 | „Mowa zła, chyba udar” | „O godz. 10:12 zauważono nową niewyraźną mowę w porównaniu z początkiem badania. Przerwano próbę i zgłoszono zespołowi o 10:13.” |
 
+### 6.1. Dwie wersje stanowiska: oddział i poradnia
+
+Nie trzeba powtarzać tych samych czynności w każdej sytuacji. Wspólne są ustalenie celu i pilności, zgoda, bezpieczeństwo oraz jawny zapis warunków. Różnią się źródła informacji, dostępne wsparcie i sposób przekazania wyniku. Punkt odniesienia to **stan pacjenta i warunki jego wcześniejszej oceny**, nie jedynie liczba punktów. Przed badaniem kontrolnym sprawdź, czy wcześniejsza obserwacja dotyczyła tej samej czynności, tej samej strony ciała i porównywalnego poziomu pomocy.
+
+| Element | Oddział: ocena przyłóżkowa | Poradnia: ocena planowa |
+| --- | --- | --- |
+| Cel | Ustal z zespołem, czy chodzi o ocenę stanu wyjściowego, zmianę od poprzedniego badania czy pojedynczą funkcję | Ustal główne pytanie wizyty i czynności, w których pacjent zauważa trudność |
+| Punkt odniesienia | Sprawdź najnowszy opis oraz uzgodnione ograniczenia mobilizacji; rozróżnij sprawność sprzed przyjęcia i stan podczas pobytu | Ustal typowe funkcjonowanie w domu i używane zwykle pomoce; nie zastępuj wywiadu automatycznym kopiowaniem poprzedniego rozpoznania |
+| Stanowisko | Zorganizuj bezpieczną przestrzeń przy łóżku; nie przemieszczaj elementów opieki, których nie wolno samodzielnie odłączać | Przygotuj stabilne siedzisko i odpowiednią przestrzeń; wyjaśnij różnicę między warunkami poradni i codziennym otoczeniem |
+| Warunki zmienne | Odnotuj istotne w kontekście badania różnice pory, pozycji, dolegliwości i potrzebnej pomocy | Jeśli możliwe, uzgodnij porównywalne warunki między wizytami; zachowaj opis faktycznych różnic zamiast korygować wynik na oko |
+| Przekazanie | Podaj, co się zmieniło, czego nie oceniono i kto ma otrzymać informację według lokalnej procedury | Podsumuj obserwacje dla pacjenta z podaniem ograniczeń i ustal zgodny z kompetencjami dalszy krok |
+
+**Scenariusz oddziałowy: wynik, którego nie można bezpośrednio porównać.** Wczoraj pacjent wykonywał czynność w siadzie z podparciem i pomocą zespołu. Dziś inna osoba proponuje jej wykonanie przy krawędzi łóżka bez podparcia. Sam gorszy wynik nie jest dowodem nowego deficytu. Najpierw ustal, czy warunki można bezpiecznie ujednolicić, oraz czy nie ma nowej obserwacji alarmowej. W dokumentacji wskaż, w których warunkach wykonano próby i dlaczego porównanie może być ograniczone. Zachowaj odrębne zapisy zamiast zastępować jeden drugim. Gdy stan się nagle pogarsza, nie odkładaj procedury pomocy po to, aby przygotować warunki porównania.
+
+**Scenariusz ambulatoryjny: ocena z pomocą używaną na co dzień.** Pacjent zgłasza trudność poruszania się w zatłoczonym miejscu, ale spokojnie wykonuje czynność podczas wizyty. Zapytaj, jakie warunki w życiu codziennym różnią się od tych w gabinecie. Zapisz obserwację z poradni i relację pacjenta jako dwa różne źródła. Nie rozszerzaj wniosku na sytuacje, których nie oceniano. Na kolejnej wizycie powtórz adekwatną, bezpieczną próbę przy możliwie porównywalnych warunkach i odnotuj istotne różnice.
+
+### 6.2. Krótki komunikat do zespołu
+
+Na stacji można przećwiczyć strukturę SBAR: sytuacja, tło, ocena i prośba o dalsze działanie.⁷ To porządek rozmowy, nie zastępstwo lokalnej drogi alarmowej. W sytuacji nagłej uruchom ją natychmiast. Rozróżnij własną obserwację od relacji pacjenta lub osoby towarzyszącej. Nie formułuj rozpoznania poza kompetencjami.
+
+- **Sytuacja:** „Przerywam ocenę planową, ponieważ zauważyłam nową zmianę mowy”.
+- **Tło:** „Na początku spotkania mowa była według mojej obserwacji zrozumiała. Czas zauważenia zmiany: 10:12. Wcześniejszy stan poza spotkaniem nieznany”.
+- **Ocena w zakresie roli:** „Zmiana jest nowa względem początku spotkania; nie oceniano przyczyny. Nie kontynuuję prób ruchowych”.
+- **Prośba:** „Proszę o pilne przejęcie oceny zgodnie z procedurą oddziału”. Ustal, czy zgłoszenie dotarło; gdy nie ma odpowiedzi, postępuj według lokalnej ścieżki eskalacji.
+
+W ćwiczeniu niepilnym zamiast komunikatu alarmowego przekaż jedno zdanie o tym, czego nie oceniono i co trzeba uzgodnić przed następną próbą. Polecenie dla obserwatora: wskaż, czy prośba zawierała konkretną czynność i czy osoba odbierająca zgłoszenie mogła zrozumieć ograniczenie obserwacji.
+
 ## 7. Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie odnośników: 3 grudnia 2026 r. Linki służą do oglądania materiałów u wydawców; nie skopiowano ich do kursu. Nie potwierdzono licencji do ponownego użycia nagrań ani dostępności napisów.
@@ -151,5 +178,6 @@ Sprawdzenie odnośników: 3 grudnia 2026 r. Linki służą do oglądania materia
 4. National Institute for Health and Care Excellence. [Patient experience in adult NHS services: recommendations, CG138](https://www.nice.org.uk/guidance/cg138/chapter/Recommendations). Dostępność i udział pacjenta w komunikacji; dokument brytyjskiego NHS. Dostęp: 3 grudnia 2026.
 5. Agency for Healthcare Research and Quality. [Use the Teach-Back Method: Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html). Narzędzie komunikacji opracowane w USA, nie narzędzie diagnostyczne. Dostęp: 3 grudnia 2026.
 6. World Health Organization. [International Classification of Functioning, Disability and Health (ICF)](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health). Ramy opisu funkcjonowania i czynników środowiskowych. Dostęp: 3 grudnia 2026.
+7. Agency for Healthcare Research and Quality. [TeamSTEPPS: Tool: SBAR](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html). Struktura przekazywania informacji z programu amerykańskiego, a nie lokalna procedura alarmowa. Dostęp: 3 grudnia 2026.
 
-**Do dalszej rozbudowy 16.2:** wariant oddziałowy i ambulatoryjny, dodatkowe ćwiczenia, recenzja kliniczna oraz test renderowania w Moodle. Nie oznaczać jako ukończone przed recenzją i uzupełnieniem.
+**Do dalszej rozbudowy 16.2:** dodatkowe ćwiczenia z przygotowania wyposażenia i asekuracji, recenzja kliniczna oraz test renderowania w Moodle. Nie oznaczać jako ukończone przed recenzją i uzupełnieniem.
