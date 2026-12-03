@@ -58,6 +58,39 @@ Przed pierwszą próbą zlokalizuj elementy potrzebne do bezpiecznego zatrzymani
 
 WHO opisuje higienę rąk w odniesieniu do kontaktu z pacjentem, jego otoczeniem i rodzaju wykonywanej czynności³. Uczestnik powinien umieć wskazać moment higieny przed kontaktem i po kontakcie, a także sytuacje, w których dochodzą inne wskazania zgodnie z procedurą. W stacji warsztatowej oceniaj nie tylko fakt użycia preparatu, lecz także właściwy moment oraz rozdzielenie czystego zestawu od sprzętu używanego. Doboru środków ochrony i sposobu dekontaminacji nie ustala się na podstawie samego typu badania neurologicznego.
 
+### 3.1. Kontrola zestawu przed podejściem do pacjenta
+
+Zestaw dobiera się do celu oceny, a nie do listy wyposażenia z poprzedniego stanowiska. Rozłóż tylko przedmioty potrzebne do wybranych prób. Dla każdej rzeczy odpowiedz na trzy pytania: **czy nadaje się do przewidzianego użycia, czy działa i czy jest gotowa do użycia po poprzednim pacjencie?** W symulacji instruktor może wprowadzić wadę wyposażenia, ale nie powinien tworzyć realnego zagrożenia dla uczestnika ani pacjenta symulowanego.
+
+| Przedmiot lub warunek | Co można sprawdzić przed badaniem | Co zrobić, gdy warunek nie jest spełniony |
+| --- | --- | --- |
+| Młotek neurologiczny przewidziany na stanowisku | Elementy są stabilne, powierzchnia jest nienaruszona, sprzęt przygotowano według procedury | Nie używaj uszkodzonego narzędzia. Poproś o wymianę lub zaznacz, że elementu nie oceniono |
+| Latarka do obserwacji | Światło jest stabilne, urządzenie jest kompletne, a otoczenie pozwala zobaczyć badaną okolicę | Zmień oświetlenie lub sprzęt. Jeśli warunki zmieniły obserwację, opisz to; brak warunków nie jest wynikiem próby |
+| Materiał przewidziany do badania czucia | Ustal, czy materiał jest jednorazowy czy wielorazowy i czy pasuje do ustalonej metody | Nie zastępuj go przypadkowym ostrym lub drażniącym przedmiotem. Oznacz nieprzeprowadzoną próbę |
+| Karta, miara albo materiał drukowany | Czytelne oznaczenia, właściwa wersja narzędzia, możliwość odtworzenia instrukcji | W razie braku właściwej wersji nie podawaj formalnej punktacji. Zapisz zakres możliwej obserwacji |
+| Wózek, siedzisko i zwykle używana pomoc do chodzenia | Zgodność z planem opieki, stabilność, sprawność oraz dostępność osoby przeszkolonej, jeśli jest wymagana | Wstrzymaj zmianę pozycji lub próbę chodu. Nie zastępuj sprzętu improwizowanym podparciem |
+| Miejsce odkładania sprzętu użytego | Odrębne, oznaczone miejsce i jasne ustalenie, kto przywraca sprzęt do użycia | Nie odkładaj użytego przedmiotu do czystego zestawu. Uzgodnij dalsze postępowanie z zespołem |
+
+Na stanowisku warsztatowym adekwatne są trzy statusy sprzętu: **gotowy**, **użyty — niegotowy** oraz **wycofany — do sprawdzenia lub wymiany**. Brak etykiety, czy sprzęt przygotowano po poprzednim użyciu, oznacza, że stanu nie potwierdzono. Nie zakładaj gotowości na podstawie wyglądu. Nie używaj tego samego środka do wszystkich urządzeń: sposób przygotowania zależy od zastosowania wyrobu, instrukcji producenta, zgodności materiałowej i lokalnej procedury. WHO opisuje dekontaminację jako uporządkowany ciąg czynności, od odbioru i przetworzenia do przechowywania; CDC podkreśla potrzebę przypisania odpowiedzialności przy sprzęcie współdzielonym.⁸ ⁹ To nie instrukcja doboru preparatu, stężenia ani czasu kontaktu dla konkretnego wyrobu.
+
+**Ćwiczenie: stanowisko po poprzedniej osobie.** Instruktor pozostawia młotek przy czystym zestawie, bez informacji o jego statusie. Drugie narzędzie ma uszkodzoną powierzchnię, a trzecie jest sprawne i przygotowane. Uczestnik ma uzasadnić każdą decyzję: czego użyje, co odłoży zgodnie z procedurą i co wycofa. Obserwator zapisuje kolejność czynności. Prawidłowa odpowiedź nie polega na szybkim przywróceniu wszystkich urządzeń do użycia: celem jest oddzielenie niepotwierdzonego statusu higienicznego od uszkodzenia wykluczającego użycie.
+
+### 3.2. Asekuracja: kiedy nie zaczynać próby
+
+Przed próbą w pozycji stojącej lub podczas chodzenia potwierdź dopuszczalny zakres aktywności, sposób komunikacji z pacjentem i dostępność potrzebnej pomocy. Ustal, co zrobicie, gdy pacjent powie „stop”, oraz kto przejmie wsparcie. Nie rozpoczynaj próby, jeżeli ocena sytuacji wskazuje na potrzebę dodatkowej osoby, urządzenia lub sprzętu, którego nie ma. Brak właściwych warunków nie uprawnia do zmiany zadań na trudniejsze ani do improwizowanego przenoszenia. Instruktor pokazuje organizację próby; ten rozdział nie uczy techniki transferu czy podnoszenia pacjenta.
+
+| Pytanie przed rozpoczęciem | Jeżeli odpowiedź jest nieznana lub niekorzystna |
+| --- | --- |
+| Czy pacjent może bezpiecznie przyjąć tę pozycję zgodnie z aktualnym planem opieki? | Ustal warunki z właściwą osobą z zespołu. Nie próbuj sprawdzać tego przez samodzielną pionizację |
+| Czy wymagane wsparcie i przygotowana pomoc są dostępne teraz? | Odrocz tę próbę i wybierz odrębny element badania, który nie wymaga zmiany pozycji |
+| Czy droga jest wolna i istnieje bezpieczne miejsce odpoczynku? | Zmień stanowisko albo odrocz próbę. Nie uznawaj zatłoczonego korytarza za test funkcjonowania |
+| Czy pacjent i osoba asekurująca znają sposób przerwania próby? | Wyjaśnij przebieg i sprawdź zrozumienie, zanim rozpocznie się ruch |
+| Czy pojawił się nowy niepokojący objaw? | Przerwij przygotowanie do próby i uruchom właściwą reakcję zależną od sytuacji i lokalnej procedury |
+
+Amerykańska OSHA opisuje przygotowanie personelu do bezpiecznego przemieszczania pacjentów jako połączenie oceny zagrożeń, właściwego sprzętu, przeszkolenia oraz wyjaśnienia planowanej czynności pacjentowi.¹⁰ To materiał dotyczący organizacji pracy i ergonomii, nie polska norma prawna ani instrukcja dopuszczająca technikę podejmowaną bez nadzoru. W realnej placówce korzystaj z jej procedur i poleceń uprawnionego zespołu. Nie wybieraj stopnia pomocy wyłącznie na podstawie wyniku dowolnej skali albo informacji, że pacjent „zwykle chodzi”.
+
+**Scenariusz: gotowy tor, brak wymaganego wsparcia.** W zapisie opieki wskazano, że próbę w pozycji stojącej należy przeprowadzić z udziałem przeszkolonej osoby. W chwili badania ta osoba jest niedostępna. Uczestnik ma wybrać między odroczeniem, wykonaniem próby z osobą nieprzeszkoloną oraz zamianą zadania na bezpieczną obserwację w siadzie. Odpowiedź: odroczyć próbę stojącą; wybrać obserwację w siadzie tylko wtedy, gdy jest bezpieczna i faktycznie wnosi coś do celu badania. Zapisać oba działania oddzielnie. Nie opisywać obserwacji w siadzie jako oceny równowagi w staniu.
+
 ## 4. Przygotowanie pacjenta i sprawdzenie komunikacji
 
 1. **Przedstaw się i potwierdź tożsamość** zgodnie z zasadami placówki. Powiedz, kto bierze udział i w jakiej roli. W warsztacie wyraźnie odróżnij pacjenta symulowanego od rzeczywistego.
@@ -179,5 +212,8 @@ Sprawdzenie odnośników: 3 grudnia 2026 r. Linki służą do oglądania materia
 5. Agency for Healthcare Research and Quality. [Use the Teach-Back Method: Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html). Narzędzie komunikacji opracowane w USA, nie narzędzie diagnostyczne. Dostęp: 3 grudnia 2026.
 6. World Health Organization. [International Classification of Functioning, Disability and Health (ICF)](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health). Ramy opisu funkcjonowania i czynników środowiskowych. Dostęp: 3 grudnia 2026.
 7. Agency for Healthcare Research and Quality. [TeamSTEPPS: Tool: SBAR](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html). Struktura przekazywania informacji z programu amerykańskiego, a nie lokalna procedura alarmowa. Dostęp: 3 grudnia 2026.
+8. World Health Organization. [Decontamination and reprocessing of medical devices for health care facilities: aide-memoire](https://www.who.int/publications/i/item/WHO-UHL-IHS-IPC-2022.4). Międzynarodowe zasady organizacji dekontaminacji. Dostęp: 3 grudnia 2026.
+9. Centers for Disease Control and Prevention. [Environmental Cleaning Procedures](https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html). Rozdział dotyczący współdzielonego sprzętu; kontekst organizacyjny, nie instrukcja dezynfekcji danego wyrobu. Dostęp: 3 grudnia 2026.
+10. Occupational Safety and Health Administration. [Healthcare: Safe Patient Handling](https://www.osha.gov/healthcare/safe-patient-handling). Amerykańskie materiały dla personelu o ocenie zagrożeń i doborze sprzętu. Dostęp: 3 grudnia 2026.
 
-**Do dalszej rozbudowy 16.2:** dodatkowe ćwiczenia z przygotowania wyposażenia i asekuracji, recenzja kliniczna oraz test renderowania w Moodle. Nie oznaczać jako ukończone przed recenzją i uzupełnieniem.
+**Do dalszej rozbudowy 16.2:** kompletna stacja egzaminacyjna z kartą oceny, ćwiczenia z powtarzalności warunków badania, recenzja kliniczna oraz test renderowania w Moodle. Nie oznaczać jako ukończone przed recenzją i uzupełnieniem.
