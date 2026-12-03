@@ -256,6 +256,35 @@ Na warsztacie prowadzący udostępnia **fikcyjny** przebieg i źródło informac
 
 **Klucz porównania narzędzi.** W ćwiczeniu oznaczenie nieocenialności GCS służy wyjaśnieniu, dlaczego nie wylicza się sumy. W 4AT niektóre sytuacje braku wykonania mają przewidziany sposób punktacji: sprawdź regułę właściwego elementu, nie stosuj skrótu z GCS. Punktacja 4AT jest przesiewem; ani wynik dodatni sam nie ustanawia rozpoznania, ani wynik niski nie unieważnia niepokojącej historii.⁵˒¹⁰ Zgłoszenie nowego objawu nie wymaga wcześniejszego ukończenia formularza.
 
+### 8.4. Od wyniku badania do opisu funkcjonowania (perspektywa ICF)
+
+Krótki wynik przyłóżkowy nie jest opisem życia codziennego. W podejściu ICF WHO odróżnia funkcje i struktury ciała, aktywność oraz uczestnictwo, a także uwzględnia środowisko.¹¹ Na tym warsztacie nie wyznaczamy kwalifikatorów ani nie obliczamy wyniku WHODAS z opisu jednego zdarzenia. Wykorzystujemy ramy ICF do uporządkowania faktów i wskazania, jakiej informacji nadal brakuje.
+
+| Poziom opisu | Pytanie do ćwiczenia | Przykład poprawnego, ograniczonego wniosku |
+| --- | --- | --- |
+| Funkcja | Co wykazała obserwacja w kontakcie lub zadaniu? | „Po przerwie potrzebowała ponownego przedstawienia instrukcji; bez przerwy odpowiedziała na dwa krótkie pytania”. |
+| Aktywność | Jaką konkretną czynność wykonała, z jakim wsparciem? | „Na stanowisku odnalazła z pomocą pisemnej listy jeden z dwóch wymaganych dokumentów”. |
+| Uczestnictwo | Jaka jest rola tej czynności dla pacjenta i czy mamy o niej wiarygodne informacje? | „Według pacjentki przestała samodzielnie organizować wizyty; nie obserwowano organizowania wizyty poza gabinetem”. |
+| Środowisko | Co w otoczeniu ułatwiło lub utrudniło wykonanie? | „W ciszy, z wydrukiem o większej czcionce, zadanie było wykonalne. W pokoju z nakładającymi się rozmowami pacjentka prosiła o powtórzenie”. |
+
+Nie utożsamiaj obserwacji w warunkach ułatwionych z wykonaniem w każdym otoczeniu. Nie usuwaj potrzebnego wsparcia tylko po to, aby porównać wynik bez pomocy. Jeżeli pytanie dotyczy porównania, opisuj osobno ten sam rodzaj czynności, warunek oraz sposób pomocy. Przykład wypowiedzi do zespołu: „W gabinecie poradził sobie z wyborem właściwej odpowiedzi z dwóch. Nie sprawdzono samodzielnego sformułowania odpowiedzi ani umawiania wizyt; relacja pacjenta mówi o trudnościach w tych czynnościach”. To opis zdolności zaobserwowanej i źródła informacji, a nie orzeczenie o niezależności.
+
+#### Przypadek: ten sam zarys wyniku, inne zadanie dla zespołu
+
+**Materiał:** osoba w spokojnym pokoju dobrze wykonuje prostą czynność po pojedynczej instrukcji. Później w miejscu o dużym natężeniu rozmów potrzebuje częstych przypomnień i rezygnuje z zadania. Dodaje, że w swoim zwykłym otoczeniu telefoniczne ustalanie terminów jest męczące. Prowadzący nie podał, czy trudność jest nowa ani czy przy obu zadaniach instrukcje były takie same.
+
+**Polecenie:** wypisz cztery zdania: co zaobserwowano, co pochodzi z relacji, co wiadomo o środowisku i czego nie można rozstrzygnąć. Zaplanuj dalszy krok zależnie od odpowiedzi na pytanie o nową zmianę. Przy nowej niepokojącej zmianie priorytetem jest pilne zgłoszenie; bez takiej zmiany można uzgodnić równie dostępny kanał komunikacji i porównywalną metodę obserwacji.
+
+**Przykładowy klucz:** „W spokojnym pokoju wykonała prostą instrukcję jednokrotnie, w drugim pokoju wymagała przypomnień i przerwała zadanie. Pacjentka zgłasza trudność w rozmowach telefonicznych. Drugie otoczenie zawierało konkurencyjne rozmowy; nie udokumentowano równoważności instrukcji. Nie potwierdzono zmiany względem typowego stanu. Ustalić punkt odniesienia i udokumentować zakres potrzebnego wsparcia”. Nie przypisuj hałasowi całego wyniku ani nie przenoś obserwacji do kategorii rozpoznania.
+
+### 8.5. Czy zmianę rzeczywiście można porównać?
+
+Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.
+
+**Ćwiczenie odprawy.** W zapisie A widnieje: „09:10: odpowiedzi ustne, po jednym poleceniu, kontakt utrzymany”. W zapisie B: „12:05: zadanie wykonane po pokazie i ponowieniu instrukcji, osoba badana odpowiada gestem; punktacja zapisana ogólnikowo”. Jeden uczestnik mówi „sprawność się nie zmieniła”, drugi „stan na pewno się pogorszył”. Oba wnioski przekraczają dane. Zespół ma nazwać wspólną część obserwacji, zmienione warunki i ograniczenie wniosku. Przy braku informacji o nowym objawie nie sugeruj konkretnego rozpoznania; przy nowym objawie nie zasłaniaj się „brakiem porównywalności”, by odłożyć zgłoszenie.
+
+**Klucz:** dostępna jest obserwacja skutecznego wykonania zadania w obu zapisach, ale B dotyczy dodatkowej demonstracji i innego kanału odpowiedzi. Nie wiadomo, czy osoba wykonałaby je nadal po jednym poleceniu ustnym. Ustal, czy doszło do rzeczywistej zmiany stanu, i porównaj te same warunki, gdy jest to bezpieczne. W aktywności warsztatowej obserwator przyznaje punkt za pozostawienie w notatce także informacji o potrzebnej demonstracji. Sama etykieta „kontakt zachowany” tego warunku nie spełnia.
+
 ## 9. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |
@@ -282,4 +311,6 @@ Na warsztacie prowadzący udostępnia **fikcyjny** przebieg i źródło informac
 
 10. The 4AT. [4AT Polski](https://www.the4at.com/4at-polskie), [polska karta PDF, wersja 1.0](https://www.the4at.com/wp-content/uploads/2026/07/4AT_Polish_10_PDF.pdf). Materiał źródłowy tłumaczenia i punktacji; zakres użycia określa miejscowa procedura. Dostęp: 3 grudnia 2026.
 
-**Do rozbudowy 16.3:** pogłębienie opisu funkcjonowania oraz dalsza kontrola polskojęzycznych materiałów, recenzja kliniczna i test Moodle przed uznaniem lekcji za ukończoną.
+11. World Health Organization. [International Classification of Functioning, Disability and Health (ICF)](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health). Ramy opisu funkcjonowania i środowiska; w warsztacie nie określa się kwalifikatorów na podstawie pojedynczej obserwacji. Dostęp: 3 grudnia 2026.
+
+**Do rozbudowy 16.3:** przegląd merytoryczny, dalsza kontrola nagrań oraz test Moodle przed uznaniem lekcji za ukończoną.
