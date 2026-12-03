@@ -589,6 +589,12 @@ Pod tekstem organizator wpisuje **dwa działające kontakty**, sposób rozmowy b
 
 **Ocena warsztatu:** prowadzący używa wyłącznie danych fikcyjnych. Odgrywający uczestnika ma wskazać właściwe miejsce i sposób zgłoszenia bez podpowiedzi. Odgrywający odbiorcę pokazuje niezależny obieg, zrozumiałe granice poufności i bezpieczną drogę odpowiedzi. Niespełnienie kryterium ochronnego oznacza korektę i ponowną próbę, a nie dodanie instrukcji dla dziecka, by „lepiej poszukało”. Ocena mechanizmu nie świadczy o jego wdrożeniu w rzeczywistej organizacji.
 
+#### Sprawdzenie wersji dla dzieci przed rozesłaniem
+
+W [wyjaśnieniach Ministerstwa Sprawiedliwości do ustawy o ochronie dzieci](https://www.gov.pl/web/sprawiedliwosc/pytania-do-ustawy-o-ochronie-dzieci2) pytanie o skróconą wersję dla dzieci w przedszkolu odróżnia ich potrzeby od potrzeb czytających odbiorców: odpowiedź wskazuje na formę graficzną. Jest to informacja administracyjna, nie akt prawny ani instrukcja dla każdej parafii. Odczytano polską stronę instytucji 3.12.2026. Przy ustalaniu obowiązków konkretnego organizatora należy sprawdzić aktualne przepisy i jego własne standardy.
+
+**Dwa prototypy tej samej informacji.** Dla grupy, która nie czyta płynnie, przygotuj trzy obrazkowe kroki: „mogę powiedzieć”, „wybieram dorosłego”, „dorosły pomoże zrobić następny krok”. Każdy obrazek wyjaśnij ustnie, a osobie, która nie korzysta z ilustracji, przedstaw tekstową lub ustną ścieżkę o równoważnej treści. Dla starszych uczestników dodaj widoczne odróżnienie kontaktu podstawowego i alternatywnego oraz informację, kto widzi wiadomość. Nie sprawdzaj prototypu, prosząc dziecko o opis rzeczywistej krzywdy. Dorosła osoba odgrywa fikcyjną sytuację i zaznacza miejsce, w którym instrukcja nie prowadzi do dalszego działania.
+
 **Przypis techniczny:** W3C WAI, [*Understanding SC 3.3.2: Labels or Instructions*](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions), wyjaśnia sens zrozumiałych etykiet i instrukcji przed wprowadzeniem danych. Sprawdzenie tego kryterium nie zastępuje pełnego audytu dostępności ani testu obiegu zgłoszeń. Obie strony źródłowe odczytano 3.12.2026 (angielskie wersje wydawców).
 
 ## 3. Przebieg dydaktyczny
@@ -677,7 +683,7 @@ Pod tekstem organizator wpisuje **dwa działające kontakty**, sposób rozmowy b
 3. [Sobór Watykański II, Nostra aetate](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html)
 4. [Sobór Watykański II, Unitatis redintegratio](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html)
 5. [Katechizm Kościoła Katolickiego](https://www.vatican.va/archive/ENG0015/_INDEX.HTM)
-6. [Konwencja o prawach dziecka](https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child)
+6. [Konwencja o prawach dziecka — tekst udostępniony przez UNICEF](https://www.unicef.org/child-rights-convention/convention-text), art. 3, 12, 14 i 19
 7. [RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 8. [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/)
 
