@@ -1347,3 +1347,29 @@ Czym różni się analiza wpływu na budżet od oceny efektywności kosztowej? P
 ### Bezpieczeństwo
 
 Nie uzależniaj wartości człowieka od wyniku ekonomicznego. Uwzględnij sprawiedliwość dostępu i niepewność oszacowań.
+
+## 1.12.46. Etyka zdrowia publicznego
+
+### Podstawy
+
+Etyka zdrowia publicznego bada uzasadnienie działań podejmowanych wobec populacji. Uwzględnia autonomię, dobroczynność, nieszkodzenie, sprawiedliwość, solidarność i odpowiedzialność instytucjonalną. Interwencja powinna mieć określony cel, dowody adekwatności, proporcjonalność i mechanizm kontroli. Korzyść zbiorowa nie uzasadnia automatycznie każdego ograniczenia jednostki.
+
+### Interpretacja
+
+Należy rozważyć najmniej restrykcyjny skuteczny wariant. Ocena proporcjonalności obejmuje ciężar ograniczenia, prawdopodobieństwo korzyści, czas obowiązywania i dostępność alternatyw. Obowiązki prawne wymagają odrębnej aktualnej weryfikacji.
+
+### Studium przypadku
+
+Organizator programu chce uzależnić dostęp do bezpłatnych zajęć od ujawnienia pełnej historii leczenia. Cel można osiągnąć poprzez minimalny zestaw informacji dotyczących kwalifikacji i bezpieczeństwa. Osobom niekwalifikującym się należy przekazać uzasadnienie i możliwe alternatywy.
+
+### Warsztat
+
+Porównaj trzy warianty interwencji według skuteczności, autonomii, równości dostępu i ryzyka. Wskaż kryteria przeglądu decyzji.
+
+### Pytanie kontrolne
+
+Czy dobro populacji zawsze przeważa nad autonomią? Nie; wymaga uzasadnienia, proporcjonalności i odpowiednich gwarancji.
+
+### Bezpieczeństwo
+
+Nie wymuszaj świadczeń ani udziału w badaniu. Nie utożsamiaj własnych przekonań moralnych z powszechnie obowiązującymi normami prawnymi.
