@@ -86,13 +86,36 @@ Sobór Nicejski z 325 r. jest przydatnym przykładem, ponieważ potrzebę wyraż
 
 ## Materiał audiowizualny do § 1
 
-[Dei Verbum: The Word of God](https://www.youtube.com/watch?v=IRpy199nJWo), United States Conference of Catholic Bishops, YouTube. Odnośnik, tytuł, wydawca i opis sprawdzone 3 grudnia 2026 r. Materiał anglojęzyczny według opisu wydawcy; odtwarzanie, napisy i licencja niezweryfikowane. W kontekście amerykańskim nagranie wprowadza do tematu Niedzieli Słowa Bożego i służy jako pomoc edukacyjna, nie jako źródło rozstrzygnięć o randze dokumentów.¹¹
+[Dei Verbum: The Word of God](https://www.youtube.com/watch?v=IRpy199nJWo), United States Conference of Catholic Bishops, YouTube. Odnośnik, tytuł, wydawca i opis sprawdzone 3 grudnia 2026 r. Metadane anglojęzyczne; języka audio, odtwarzania, napisów i licencji nie zweryfikowano. W kontekście amerykańskim nagranie wprowadza do tematu Niedzieli Słowa Bożego i służy jako pomoc edukacyjna, nie jako źródło rozstrzygnięć o randze dokumentów.¹¹
 
 **Zadanie i wariant tekstowy:** porównaj temat anonsu nagrania z *Dei Verbum* 7–10. Zapisz jedną różnicę między zachętą duszpasterską a wypowiedzią soboru o przekazywaniu Objawienia. Jeśli film jest niedostępny, to samo zadanie wykonaj między opisem tej strony a tekstem soboru. Nie zaliczaj wersji tekstowej jako obejrzenia filmu.
 
+## 7. Jak liturgia przekazuje wiarę: Justyn i tekst soborowy
+
+W *Pierwszej Apologii* 65–67 Justyn opisuje wybrane działania wspólnoty chrześcijańskiej w apologii skierowanej do odbiorcy spoza niej. W rozdziale 67 przedstawia niedzielne zgromadzenie obejmujące czytania, zachętę po lekturze, modlitwę, czynności eucharystyczne i troskę o potrzebujących.¹² Wykorzystaj ten fragment jako świadectwo połączenia głoszonego słowa, modlitwy i życia wspólnoty, a nie odtworzenie liturgii wszystkich Kościołów II wieku. Zwróć uwagę, w jakim celu autor opisuje obrzęd; został on ujęty selektywnie i językiem zrozumiałym dla odbiorcy apologii.
+
+W konstytucji *Sacrosanctum Concilium* 21–24 Sobór Watykański II rozróżnia niezmienne elementy ustanowione przez Boga od elementów, które mogą się zmieniać. O przywracaniu lub zmianie praktyk nie rozstrzyga osobiste upodobanie; Sobór wskazuje kompetentną władzę i potrzebę studium teologicznego, historycznego oraz duszpasterskiego. Konstytucja osobno pokazuje wieloraką rolę Pisma w liturgii, także poza momentem lektury.¹³ Te wskazania służą pytaniu, jak Kościół ujmuje ciągłość i rozwój liturgii. Nie zastępują odpowiedzi, ile szczegółów konkretnej celebracji uda się odtworzyć u Justyna.
+
+| Obserwacja w dwóch źródłach | Poprawny wniosek dydaktyczny | Wniosek, na który źródła nie wystarczą |
+|---|---|---|
+| Justyn opisuje zgromadzenie z lekturą i zachętą; Sobór omawia znaczenie Pisma w liturgii | Można porównać, jak w obu tekstach widać rolę słowa w modlitwie wspólnoty | Historia i forma czytań były wszędzie identyczne przez wszystkie stulecia |
+| Opis starożytny nie wylicza modlitw w słowach znanych dzisiejszemu kursantowi | Brak dosłownej zgodności nie rozstrzyga samodzielnie o braku ciągłości | Każdy współczesny tekst można przypisać Justynowi |
+| Sobór odróżnia elementy niezmienne i podlegające zmianie | Żeby ocenić konkretny przypadek, trzeba ustalić rodzaj elementu i kompetentną władzę | Kursant może samodzielnie zmienić celebrację lub przesądzić ważność obrzędu |
+| Justyn wspomina o zbiórce i pomocy | W przedstawionym świadectwie zgromadzenie obejmuje wymiar wspólnotowej troski | Wszystkie regionalne zwyczaje pomocy miały tę samą organizację |
+
+**Warsztat 5: Czytanie z dwóch perspektyw.** Najpierw sporządź dwa krótkie opisy. Po lewej zanotuj, co Justyn opisuje w rozdz. 67 jako kolejność działań. Po prawej wskaż, co konstytucja w nr 24 objaśnia o roli Pisma. Następnie zapisz zdanie o podobieństwie z jednym zastrzeżeniem metodologicznym. Kieszonkowy klucz: „Oba teksty pozwalają dostrzec znaczenie czytania słowa w życiu liturgicznym, ale uzasadniają to w różnych gatunkach i nie opisują identycznego porządku ceremonii”. Oceniaj metodę i zgodność ze źródłem, nie estetyczną preferencję dla którejś formy celebracji.
+
+**Przypadek 4: Zmiana organizacyjna czy zmiana doktryny?** W parafii zmienia się przyjęta pora spotkania, a część uczestników przedstawia to jako zmianę wiary. Poproś o precyzyjne oznaczenie tego, co się zmieniło. Czy chodzi o godzinę, język, sposób przypomnienia, czy o faktyczną zmianę treści nauczania? Dopiero potem wybierz rodzaj źródła do oceny. Analogicznie, jeżeli rozmowa dotyczy konkretnego obrzędu, reguła ustalania kompetencji nie zależy od tego, który wariant osobiście odpowiada prowadzącemu.¹³
+
+## 8. Pytanie ekumeniczne bez przypisywania cudzych poglądów
+
+Wspólna modlitwa w katedrze w Lund w 2016 r. obejmowała katolików i luteranów; homilia Franciszka jest jednym z oficjalnie opublikowanych świadectw tego wydarzenia.¹⁴ W nauce o Tradycji użyj jej jako przykładu języka wspólnego namysłu nad historią i odpowiedzialnością za pamięć, a nie jako tekstu przesądzającego, że obie strony mają identyczne rozumienie wszystkich norm interpretacji, sukcesji lub zakresu autorytetu kościelnego. Dlatego nie wolno budować odpowiedzi o stanowisku luteranizmu z samej homilii katolickiego rozmówcy. Jeżeli zadanie ma stać się porównaniem obydwu stanowisk, dodaj ustaloną wypowiedź strony luterańskiej, nazwij jej instytucję i zakres reprezentacji oraz zaznacz różnicę między modlitwą i oficjalnym wspólnym dokumentem.
+
+**Warsztat 6:** napisz zdanie, które uczciwie oddaje wspólne wydarzenie, i osobne, które wskazuje brakujące źródło do porównania doktryny. Wersja przydatna: „W Lund wspólna modlitwa była faktem; do ustalenia, jak określona wspólnota luterańska rozumie normatywność przekazu, potrzebuję wypowiedzi tej wspólnoty”. Wersja do odrzucenia: „Skoro organizatorzy modlili się wspólnie, wyjaśnili już wszystkie różnice konfesyjne”.
+
 ## Sprawdzenie wiedzy
 
-[10 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w czterech warsztatach.
+[10 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
 
 ## Bibliografia
 
@@ -107,3 +130,6 @@ Sobór Nicejski z 325 r. jest przydatnym przykładem, ponieważ potrzebę wyraż
 9. Ireneusz z Lyonu. Against Heresies, Book III, ch. 3, 1–4 [Internet]. Roberts A, Rambaut WH, tłum. New Advent; [cyt. 2026 gru 3]. Dostęp: https://www.newadvent.org/fathers/0103303.htm.
 10. Międzynarodowa Komisja Teologiczna. Jesus Christ, Son of God, Saviour: 1700th Anniversary of the Ecumenical Council of Nicaea (325–2025) [Internet]. Watykan; 2025 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_1700-nicea_en.html.
 11. United States Conference of Catholic Bishops. Dei Verbum: The Word of God [wideo w Internecie]. YouTube [cyt. 2026 gru 3]. Dostęp: https://www.youtube.com/watch?v=IRpy199nJWo.
+12. Justyn Męczennik. The First Apology, ch. 65–67 [Internet]. New Advent; [cyt. 2026 gru 3]. Dostęp: https://www.newadvent.org/fathers/0126.htm.
+13. Sobór Watykański II. Sacrosanctum Concilium: konstytucja o liturgii świętej, nr 21–24 [Internet]. Watykan; 1963 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html.
+14. Franciszek. Common Ecumenical Prayer at the Lutheran Cathedral of Lund: homily [Internet]. Watykan; 2016 paź 31 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20161031_omelia-svezia-lund.html.
