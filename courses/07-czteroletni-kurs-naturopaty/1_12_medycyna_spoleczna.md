@@ -1460,3 +1460,35 @@ Ile dodatkowych osób musi skorzystać ze świadczeń, aby zwiększyć pokrycie 
 ### Bezpieczeństwo
 
 Przewiduj dostępność dla osób z ograniczeniami funkcjonalnymi. Nie uzależniaj uczestnictwa od zakupu suplementów ani nie wykorzystuj rzeczywistych danych pacjentów w ćwiczeniu.
+
+## 1.12.50. Egzamin końcowy
+
+### Podstawy
+
+Egzamin sprawdza kompetencje analityczne, projektowe i komunikacyjne. Ocenie podlegają obliczenia wskaźników, rozpoznawanie błędów interpretacji, uzasadnianie interwencji i postępowanie w granicach kompetencji. Wiedza deklaratywna nie zastępuje oceny praktycznej.
+
+### Interpretacja
+
+Proponowany model: 40% test wiedzy, 40% projekt interwencji i 20% stacja praktyczna. Próg zaliczenia 70% stanowi propozycję dydaktyczną; błąd krytyczny dotyczący bezpieczeństwa wymaga ponownego sprawdzenia kompetencji niezależnie od punktacji.
+
+### Studium przypadku
+
+Kursant otrzymuje dane o dwóch populacjach, opis barier i budżet programu. Ma uzasadnić priorytet, obliczyć wskaźnik pokrycia i wyjaśnić ograniczenia wnioskowania.
+
+### Warsztat
+
+W stacji praktycznej przeprowadź rozmowę o barierach dostępu, zastosuj teach-back, zaproponuj właściwe skierowanie i odnotuj uzgodniony cel. Egzaminator ocenia zachowanie, nie deklarowaną intencję.
+
+### Pytanie kontrolne
+
+Dlaczego poprawny wynik liczbowy nie wystarcza do zaliczenia zadania? Konieczna jest poprawna interpretacja mianownika, okresu i ograniczeń danych.
+
+### Bezpieczeństwo
+
+Niezaliczenie kryterium bezpieczeństwa wymaga informacji zwrotnej, szkolenia uzupełniającego i ponownej oceny. Egzamin kursowy nie zastępuje państwowych uprawnień zawodowych.
+
+| Obszar | Maksimum punktów | Kryterium |
+|---|---:|---|
+| Wiedza | 40 | Poprawność pojęć i obliczeń |
+| Projekt | 40 | Mechanizm, wykonalność, ewaluacja |
+| Stacja praktyczna | 20 | Komunikacja i bezpieczeństwo |
