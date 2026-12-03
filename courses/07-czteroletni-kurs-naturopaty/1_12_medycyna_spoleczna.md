@@ -1286,3 +1286,38 @@ Dlaczego wysoka wierność protokołowi nie dowodzi skuteczności? Potwierdza re
 ### Bezpieczeństwo
 
 Zbieraj jedynie dane potrzebne do oceny. Nie wykluczaj osób o większych potrzebach w celu sztucznego poprawienia wskaźników.
+
+## 1.12.44. Ewaluacja wyników
+
+### Podstawy
+
+Ewaluacja wyników ocenia zmiany w zdrowiu, funkcjonowaniu, jakości życia lub dostępności opieki. Projekt badania powinien odpowiadać na pytanie o efekt, a pomiary być wiarygodne i istotne dla uczestników.
+
+### Interpretacja
+
+Porównanie przed i po interwencji jest podatne na trend czasowy, regresję do średniej, selekcję i równoległe działania. Grupa porównawcza może zwiększyć wiarygodność, ale wymaga oceny porównywalności. W metodzie różnicy różnic kluczowe jest założenie równoległych trendów bez interwencji.
+
+### Studium przypadku
+
+W grupie objętej programem odsetek regularnych wizyt wzrósł z 40% do 65%, a w grupie porównawczej z 45% do 55%. Różnica zmian wynosi 25 minus 10, czyli 15 punktów procentowych. Interpretacja przyczynowa wymaga dodatkowych założeń.
+
+### Warsztat
+
+Wybierz jeden wynik główny i dwa dodatkowe, ustal momenty pomiarów, sposób postępowania z brakami i zasady analizy przed rozpoczęciem zbierania danych.
+
+### Pytanie kontrolne
+
+Czy istotność statystyczna oznacza istotność kliniczną? Nie; znaczenie ma wielkość efektu, przedział ufności i ważność wyniku dla osoby.
+
+### Bezpieczeństwo
+
+Nie przedstawiaj niekontrolowanego pomiaru jako dowodu wyleczenia ani nie pomijaj szkód i rezygnacji z programu.
+
+```mermaid
+flowchart TD
+ A[Pytanie ewaluacyjne] --> B[Wynik główny i komparator]
+ B --> C[Pomiar wyjściowy]
+ C --> D[Wdrożenie i obserwacja]
+ D --> E[Analiza efektów i szkód]
+ E --> F[Interpretacja niepewności]
+```
