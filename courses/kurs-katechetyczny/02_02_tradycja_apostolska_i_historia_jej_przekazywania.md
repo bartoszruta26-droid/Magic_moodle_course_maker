@@ -27,6 +27,8 @@ flowchart TD
 
 ![Pismo Święte i Tradycja apostolska przekazują jeden depozyt wiary. Magisterium służy słowu Bożemu i nie jest trzecim, niezależnym źródłem objawienia.](assets/02_02_depozyt_wiary.svg)
 
+[Materiał wprowadzający i zadanie bez odtwarzacza](#materiał-audiowizualny-do--1) można włączyć tu, przed pracą z tekstami biblijnymi.
+
 **Jak czytać obie ilustracje:** strzałki wyrażają relację przekazu i posługi interpretacyjnej, nie porządek chronologiczny powstawania wszystkich ksiąg. Schemat nie traktuje Magisterium jako producenta Objawienia. Dar wiary, życie Kościoła i praca historyka nie są też kolejnymi polami tej samej administracyjnej procedury.
 
 ## 2. Od otrzymania do przekazania: trzy świadectwa Nowego Testamentu
@@ -87,6 +89,10 @@ Sobór Nicejski z 325 r. jest przydatnym przykładem, ponieważ potrzebę wyraż
 [Dei Verbum: The Word of God](https://www.youtube.com/watch?v=IRpy199nJWo), United States Conference of Catholic Bishops, YouTube. Odnośnik, tytuł, wydawca i opis sprawdzone 3 grudnia 2026 r. Materiał anglojęzyczny według opisu wydawcy; odtwarzanie, napisy i licencja niezweryfikowane. W kontekście amerykańskim nagranie wprowadza do tematu Niedzieli Słowa Bożego i służy jako pomoc edukacyjna, nie jako źródło rozstrzygnięć o randze dokumentów.¹¹
 
 **Zadanie i wariant tekstowy:** porównaj temat anonsu nagrania z *Dei Verbum* 7–10. Zapisz jedną różnicę między zachętą duszpasterską a wypowiedzią soboru o przekazywaniu Objawienia. Jeśli film jest niedostępny, to samo zadanie wykonaj między opisem tej strony a tekstem soboru. Nie zaliczaj wersji tekstowej jako obejrzenia filmu.
+
+## Sprawdzenie wiedzy
+
+[10 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w czterech warsztatach.
 
 ## Bibliografia
 
