@@ -1260,3 +1260,29 @@ Nie obiecuj poprawy stanu zdrowia tylko dlatego, że zrealizowano plan działań
 |---|---|---|---|
 | Personel i budżet | Usługi wytchnieniowe | Godziny wsparcia | Możliwość odpoczynku opiekuna |
 | Transport i lokal | Dostępne spotkania | Ukończone spotkania | Mniejsze bariery uczestnictwa |
+
+## 1.12.43. Ewaluacja procesu
+
+### Podstawy
+
+Ewaluacja procesu bada, czy interwencja została wdrożona zgodnie z założeniami, do kogo dotarła, jaka była intensywność i jakie adaptacje wprowadzono. Pozwala rozróżnić nieskuteczną teorię programu od niedostatecznego wdrożenia.
+
+### Interpretacja
+
+Zasięg wymaga właściwego mianownika: 80 uczestników spośród 400 osób uprawnionych oznacza 20% pokrycia. Ukończenie programu przez 60 osób to 75% rozpoczynających, ale 15% całej populacji docelowej. Oba wskaźniki odpowiadają na inne pytania.
+
+### Studium przypadku
+
+Program realizuje wszystkie zaplanowane spotkania, lecz większość uczestników pochodzi z jednej części gminy. Analiza powinna obejmować bariery transportowe oraz różnice rekrutacji, nie tylko frekwencję.
+
+### Warsztat
+
+Opracuj miesięczny panel mierników: zasięg, ukończenie, odchylenia od protokołu, dostępność, przyczyny rezygnacji i zdarzenia niepożądane. Oddziel brak danych od wartości zerowej.
+
+### Pytanie kontrolne
+
+Dlaczego wysoka wierność protokołowi nie dowodzi skuteczności? Potwierdza realizację planu, nie efekt przyczynowy.
+
+### Bezpieczeństwo
+
+Zbieraj jedynie dane potrzebne do oceny. Nie wykluczaj osób o większych potrzebach w celu sztucznego poprawienia wskaźników.
