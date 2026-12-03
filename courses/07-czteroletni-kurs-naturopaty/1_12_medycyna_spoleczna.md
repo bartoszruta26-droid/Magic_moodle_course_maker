@@ -1031,3 +1031,29 @@ Dlaczego niska liczba wizyt może oznaczać niezaspokojone potrzeby? Bariery mog
 ### Bezpieczeństwo
 
 Pilnych objawów nie kieruj do zwykłej kolejki. Nie obiecuj terminów ani uprawnień bez potwierdzenia.
+
+## 1.12.35. Zabezpieczenie społeczne
+
+### Podstawy
+
+Zabezpieczenie społeczne ogranicza skutki utraty dochodu, choroby, niepełnosprawności, bezrobocia i innych ryzyk życiowych. Obejmuje różne mechanizmy ubezpieczeniowe i zaopatrzeniowe oraz pomoc społeczną, zależnie od systemu prawnego.
+
+### Interpretacja
+
+Ocena sytuacji wymaga rozróżnienia potrzeby zdrowotnej, przesłanek przyznania świadczenia oraz właściwości instytucji. Samo rozpoznanie choroby nie przesądza o spełnieniu kryteriów danego świadczenia.
+
+### Studium przypadku
+
+Osoba po długotrwałej chorobie nie może wrócić do pracy. Pomóż uporządkować dokumentację funkcjonalną i wskazać właściwe źródła informacji o świadczeniach, nie zastępując orzecznika.
+
+### Warsztat
+
+Przygotuj schemat skierowania do instytucji właściwych dla ubezpieczenia, wsparcia społecznego i aktywizacji zawodowej. Aktualne kryteria sprawdź w źródłach urzędowych.
+
+### Pytanie kontrolne
+
+Czym różni się ocena funkcjonalna od decyzji administracyjnej? Pierwsza opisuje funkcjonowanie, druga rozstrzyga o określonym uprawnieniu.
+
+### Bezpieczeństwo
+
+Nie wystawiaj orzeczeń poza zakresem uprawnień i nie gwarantuj pozytywnego rozstrzygnięcia.
