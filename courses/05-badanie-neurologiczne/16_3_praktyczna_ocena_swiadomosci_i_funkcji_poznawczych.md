@@ -178,7 +178,45 @@ Każdy z dwóch obserwatorów ocenia niezależnie sześć elementów jako „wyk
 
 Karta porządkuje minimalny zapis z ćwiczenia. Treść karty jest także dostępna w formacie tekstowym w podrozdziale 6.3.
 
-## 7. Materiały audiowizualne i źródła internetowe
+## 7. Sprawdzenie umiejętności: pytania i klucz
+
+Odpowiedz bez zaglądania do klucza. Oceniane są decyzja, bezpieczna kolejność działania i jednozdaniowy zapis. Jeżeli odpowiedź ma zależeć od warunków, nazwij dokładnie tę informację, której brakuje.
+
+### Pytania kontrolne
+
+1. Co możesz stwierdzić, jeżeli pacjent otwiera oczy spontanicznie i spogląda na badającego, ale nie przeprowadzono rozmowy?
+2. Jak zapiszesz różnicę między „nie odpowiedział na pytanie o miejsce” a „podał inne miejsce”?
+3. Po pierwszym poleceniu brak odpowiedzi, ale po pokazie pacjent wykonuje ruch. Co możesz odnotować bez przypisywania przyczyny?
+4. Dlaczego nie ocenisz przebiegu wyłącznie na podstawie dwóch identycznych sum GCS?
+5. Pacjent z intubacją ma ocenialne E i M. Jak unikniesz błędu w zapisie V?
+6. Co ma pierwszeństwo, jeżeli podczas rozmowy pojawia się nowa niewyraźna mowa i asymetria twarzy?
+7. Jak rozdzielisz godzinę zauważenia objawu od godziny ostatniego zaobserwowanego stanu typowego?
+8. Dlaczego krótkiego przesiewu funkcji poznawczych nie należy przedstawiać jako rozpoznania przyczyny trudności?
+9. Jak zmienia się zapis, jeżeli pacjent widzi tekst słabo i nie mógł wykonać części graficznej narzędzia?
+10. Jakie dwa źródła mogą pomóc ocenić, czy trudności narastały od pewnego czasu?
+11. Jak rozróżnisz w dokumentacji zrozumiałość wypowiedzi od trafności odpowiedzi?
+12. Co zrobisz, jeśli dwie osoby zaklasyfikowały inaczej tę samą odgrywaną odpowiedź?
+
+### Klucz i częste błędy
+
+| Pytanie | Odpowiedź wystarczająca | Błąd do skorygowania |
+| --- | --- | --- |
+| 1 | Opiszę otwieranie oczu i skierowanie wzroku; orientacja i rozumienie nie były sprawdzone. | „Kontakt logiczny, funkcje poznawcze prawidłowe”. |
+| 2 | Pierwsze zdanie opisuje brak odpowiedzi, drugie treść odmiennej odpowiedzi. W obu przypadkach opiszę warunki. | Nadanie obu sytuacjom tej samej przyczyny lub etykiety. |
+| 3 | Oddzielę próbę z poleceniem ustnym od próby po pokazie. | „Wykonał bez pomocy” po zmianie warunków. |
+| 4 | Porównam składowe, czas i warunki oceny; identyczna suma może maskować zmianę składowej. | Wniosek „bez zmian” tylko na podstawie sumy. |
+| 5 | Odnotuję V jako nieocenialną zgodnie z konwencją i podam powód; nie podam wyliczonej sumy. | V1 podstawione za brak możliwości badania. |
+| 6 | Przerwę ocenę planową, uruchomię lokalną ścieżkę pilną, podam nową obserwację i czas. | Dokończenie testu przed zgłoszeniem. |
+| 7 | Podam obie godziny z osobnymi źródłami; jeśli którejś nie znam, zaznaczę niepewność. | Traktowanie późniejszego czasu zgłoszenia jak czasu początku objawu. |
+| 8 | Przesiew sygnalizuje potrzebę dalszej oceny. Opis wyniku i przeszkód jest ważniejszy niż etykieta. | Rozpoznanie otępienia albo wykluczenie trudności na podstawie pojedynczej liczby. |
+| 9 | Odnotuję przeszkodę, wskażę wykonane elementy i sprawdzę instrukcję przed interpretacją lub doborem innej metody. | Własna modyfikacja oceniona jak narzędzie standaryzowane. |
+| 10 | Przykłady z relacji pacjenta i od osoby, która go zna, albo wcześniejsza wiarygodna dokumentacja. Uwzględnię punkt odniesienia i czas. | Wnioskowanie o zmianie wyłącznie z ogólnego wrażenia z bieżącej wizyty. |
+| 11 | Podam osobno, czy wypowiedź dała się zrozumieć, i czy jej treść odpowiadała na pytanie, z przykładem. | Utożsamianie niewyraźnej artykulacji z brakiem rozumienia. |
+| 12 | Poproszę o dokładny opis obserwacji, porównam ją z kryteriami i ustalę, co było niejednoznaczne. | Uśrednianie kategorii albo zmiana zapisu bez zachowania źródła. |
+
+**Zadanie końcowe:** wybierz odpowiedź 3, 5 lub 7. Napisz wpis dla dokumentacji i krótszą wersję do przekazania ustnego. W krótkiej wersji pozostaw informację, która zmienia następną decyzję: np. „składowa V nieocenialna” zamiast „uzyskano niepełne dane”. W parach sprawdźcie, czy wersje różnią się długością, ale nie wnioskiem. Ocena pozytywna wymaga odpowiedzi adekwatnej do sytuacji pilnej niezależnie od liczby poprawnych odpowiedzi.
+
+## 8. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |
 | --- | --- | --- |
@@ -198,4 +236,4 @@ Karta porządkuje minimalny zapis z ćwiczenia. Treść karty jest także dostę
 
 8. American Speech-Language-Hearing Association. [Aphasia. Practice Portal](https://www.asha.org/practice-portal/clinical-topics/aphasia/). Zakres specjalistycznej oceny języka i czynniki wpływające na komunikację; materiał amerykański. Dostęp: 3 grudnia 2026.
 
-**Do rozbudowy 16.3:** pogłębienie interpretacji i ćwiczeń, sprawdzenie polskojęzycznych materiałów oraz recenzja kliniczna i test Moodle przed uznaniem lekcji za ukończoną.
+**Do rozbudowy 16.3:** pogłębienie interpretacji i rozszerzenie polskojęzycznych materiałów oraz recenzja kliniczna i test Moodle przed uznaniem lekcji za ukończoną.
