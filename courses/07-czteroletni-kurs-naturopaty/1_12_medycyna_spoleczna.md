@@ -1144,3 +1144,36 @@ Czy bezpłatność programu gwarantuje jego jakość? Nie; nadal potrzebne są d
 ### Bezpieczeństwo
 
 Nie wykorzystuj uczestników jako odbiorców nieuzasadnionej sprzedaży preparatów. Chroń dane i zapewnij dobrowolność udziału.
+
+## 1.12.39. Partycypacja społeczna
+
+### Podstawy
+
+Partycypacja oznacza udział zainteresowanych osób w rozpoznawaniu potrzeb, projektowaniu, realizacji i ocenie działań. Może przyjmować formę konsultacji, współprojektowania lub współdecydowania w granicach kompetencji instytucji.
+
+### Interpretacja
+
+Reprezentatywność nie wynika z samej liczby uczestników spotkania. Należy uwzględnić osoby nieobecne z powodu opieki nad bliskimi, pracy zmianowej, barier językowych lub niepełnosprawności.
+
+### Studium przypadku
+
+Na konsultacje programu zdrowotnego przychodzą głównie osoby już aktywne. Zorganizuj dodatkowe dostępne kanały zbierania opinii, bez obiecywania przyjęcia wszystkich postulatów.
+
+### Warsztat
+
+Przygotuj plan konsultacji z informacją zwrotną: jakie propozycje przyjęto, jakie odrzucono i dlaczego.
+
+### Pytanie kontrolne
+
+Czym różni się konsultacja od współdecydowania? Konsultacja zbiera opinie, współdecydowanie przyznaje określony udział w rozstrzygnięciu.
+
+### Bezpieczeństwo
+
+Nie pozoruj wpływu uczestników na decyzje już podjęte i nie publikuj identyfikowalnych wypowiedzi bez odpowiedniej podstawy.
+
+| Forma udziału | Rola mieszkańców |
+|---|---|
+| Informowanie | Odbiór jasnej informacji |
+| Konsultowanie | Zgłaszanie potrzeb i opinii |
+| Współprojektowanie | Tworzenie wariantów działań |
+| Współdecydowanie | Udział w uzgodnionych rozstrzygnięciach |
