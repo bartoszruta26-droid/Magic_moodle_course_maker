@@ -1,6 +1,6 @@
 # 16.7. Praktyczna ocena odruchów
 
-> **Wersja robocza do recenzji klinicznej i próbnego importu w Moodle.** Zawiera podstawowy opis odruchów głębokich i powierzchownych, odpowiedzi podeszwowej, klonusu i dokumentacji. Do rozszerzenia pozostają studia przypadków, stacje OSCE i bank pytań. To materiał dla uczestników nadzorowanych warsztatów, nie instrukcja samodiagnozy.
+> **Wersja robocza do recenzji klinicznej i próbnego importu w Moodle.** Zawiera podstawowy opis odruchów głębokich i powierzchownych, odpowiedzi podeszwowej, klonusu i dokumentacji. Uzupełniono przykłady, stacje OSCE i bank pytań; do rozszerzenia pozostają pełne scenariusze interpretacyjne i niezależna weryfikacja. To materiał dla uczestników nadzorowanych warsztatów, nie instrukcja samodiagnozy.
 
 ## 16.7.1. Co oceniamy na stacji
 
@@ -101,6 +101,47 @@ W zapisie podaj stronę, pozycję, to, czy odpowiedź była rytmiczna, oraz czy 
 1. **Nierówne warunki porównania.** Po prawej odruch kolanowy widoczny bez wzmocnienia, po lewej po wzmocnieniu, ale stopa po lewej opierała się o podłogę. *Odpowiedź:* opisz osobno podparcie i manewr, popraw pozycję w uzgodnionym bezpiecznym wariancie. Na podstawie tych danych nie kwalifikuj pewnej asymetrii neurologicznej.
 2. **Przestraszona osoba cofa nogę.** W zapisie poprzedniej próby widnieje „paluch +”, a nastąpiło szybkie cofnięcie całej nogi bez dobrej obserwacji palucha. *Odpowiedź:* jakość nie pozwala potwierdzić odpowiedzi wyprostnej; opisz ruch obronny i nie forsuj. Uzupełnienie musi wynikać z miarodajnego badania, nie z etykiety w notatce.
 3. **Nowe trudności ruchowe.** Osoba podczas rozmowy nagle zgłasza osłabienie po jednej stronie i trudność w mówieniu. *Odpowiedź:* nie kończ stacji odruchów, uruchom pomoc.² Przypominanie sobie, jaka jest typowa symetria odruchów, nie poprawia bezpieczeństwa, jeśli opóźnia przekazanie.
+
+## 16.7.9. Cztery winiety: obserwacja, porównanie i następny krok
+
+### I. Żywe odruchy po obu stronach, brak innego objawu
+
+**Dane fikcyjne:** U osoby zdenerwowanej wszystkie badane odruchy obu kończyn dolnych wydają się bardzo żywe. Mięśnie są napięte już przed próbą, a przy drugiej próbie kolanowej osoba aktywnie prostuje nogę, spodziewając się bodźca. Nie ustalono wyniku napięcia ani czucia.
+
+**Jak pracować:** porozmawiaj o tym, że nie trzeba „pomagać” ruchem. Popraw podporę i kontrolę bodźca, sprawdź, czy odpowiedź pojawia się po bodźcu i czy jej charakter jest powtarzalny. Zapis „odruchy żywe, symetryczne w tych warunkach; ograniczenie napięciem wyjściowym” oddaje więcej niż rozpoznanie oparte na pojedynczej liczbie. Zależnie od kontekstu wynik wymaga zestawienia z innymi danymi; nie wpisuj z góry normy lub patologii.¹˒³
+
+### II. Odruch Achillesa niewidoczny po jednej stronie, w wywiadzie zabieg
+
+**Dane fikcyjne:** Po prawej widoczna odpowiedź przy wygodnym podparciu. Po lewej przebyta rekonstrukcja okolicy stawu skokowego, ból przy ustawianiu i pacjent prosi o zakończenie badania.
+
+**Jak pracować:** wpis „P: odpowiedź widoczna; L: nie badano w porównywalnym ustawieniu, przerwano z powodu bólu i na prośbę” jest właściwszy niż „asymetria S1”. Nie uznawaj braku danych z lewej za odruch zniesiony. Osobno zaznacz, że druga strona nie służy do obliczenia brakującego stopnia. Nie testuj alternatywną techniką bez ponownego uzgodnienia i upewnienia się, że nie obciąża okolicy zabiegu.
+
+### III. Asymetria wielu elementów i różne interpretacje
+
+**Dane fikcyjne:** W porównywalnych pozycjach wyczuwalna jest asymetria odruchu kolanowego. Po stronie słabszej odpowiedzi zgłaszana jest zmiana czucia na goleni i osłabienie pewnego ruchu, lecz dokładny ruch nie został nazwany. Nie wiadomo, czy asymetria jest dawna.
+
+**Jak pracować:** przedstaw trzy obserwacje bez sprowadzania ich do jednej tabelki: odpowiedź odruchowa z nazwą i stroną; obszar zgłaszanej zmiany czucia oraz czy był badany; zadanie ruchowe i sposób oceny. Dopiero wtedy rozważ hipotezę i dane, które ją różnicują. Współwystępowanie pomaga ukierunkować ocenę, ale sam kursant nie potwierdza poziomu uszkodzenia ani przyczyny. Dopytaj o początek; nagła istotna zmiana zmienia pilność, nawet jeśli techniczna mapa nie jest kompletna.²
+
+### IV. Rytm czy efekt podparcia
+
+**Dane fikcyjne:** W symulacji widać trzy nieregularne ruchy stopy po zmianie chwytu. W kontrolowanym nagraniu z innej stacji obserwuje się powtarzalną, rytmiczną odpowiedź przy stabilnym podparciu.
+
+**Jak pracować:** pierwsza obserwacja nie gwarantuje obecności klonusu, druga może być jego przykładem w opisanych warunkach. Nie wyprowadzaj uniwersalnej normy z liczby ruchów. W zapisie rozdziel to, co zaobserwowano, od hipotezy o przyczynie. Jeśli nie da się wiarygodnie oddzielić ruchu badanego od ruchu wywołanego przez podparcie, przydatny zapis brzmi „ocena ograniczona zmianą chwytu”.⁶
+
+## 16.7.10. Stacje OSCE i punktacja szkoleniowa
+
+| Stacja | Materiał i polecenie | Minimum bezpiecznego wykonania | Krytyczny błąd |
+|---|---|---|---|
+| A. Porównanie dwugłowego | Stanowisko pod nadzorem; wybierz ten sam odruch dla P i L oraz opisz odpowiedzi | Zgoda, wygodne porównywalne podparcie, obserwacja skurczu, trafny opis strony | Forsowanie ustawienia lub powtarzanie bolesnego bodźca |
+| B. Wzmocnienie i opatrunek | Karta z odpowiedziami kolanowymi oraz informacją o ograniczeniu jednej próby | Odróżnienie „bez wzmocnienia”, „po wzmocnieniu” i „nie badano” | Dopisanie zera w polu nieweryfikowalnym |
+| C. Podeszwowy bez widocznego palucha | Scenariusz lub nagranie; rozdziel widoczną reakcję kończyny i możliwość oceny palucha | Wyraźne wskazanie ograniczenia i opis reakcji obronnej | Potwierdzenie objawu piramidowego bez miarodajnej obserwacji |
+| D. Krótkie przekazanie po nagłej zmianie | Symulacja; nowe zaburzenie mowy i osłabienie po jednej stronie | Natychmiastowa eskalacja, opis czasu i tego, czego nie sprawdzono | Opóźnianie pomocy na rzecz uzyskania wyniku stacji |
+
+**Jak ocenić bez tworzenia fałszywej skali klinicznej:** Instruktor przy każdym kryterium oznacza „wykonano”, „do poprawy” albo „nieweryfikowalne” i podaje krótki przykład z obserwacji. Nie przyznaje punktów klinicznych za poziom funkcjonowania na podstawie takiej rubryki. Jeżeli wystąpiło naruszenie bezpieczeństwa, w informacji zwrotnej ma ono pierwszeństwo, niezależnie od trafnego opisu anatomicznego. W następnej stacji należy zmienić konkretne zachowanie, np. uzyskać zgodę przed ustawieniem lub porównać strony w tej samej wersji manewru.
+
+**Przykładowy format zespołowy:** „Kolanowy: P 2+, L 3+ w przyjętej konwencji, oba zbadano bez wzmocnienia, w pozycji siedzącej; różnicę powtórzono przy podobnym podparciu. Odruchu z lewego Achillesa nie oceniono z uwagi na opatrunek. To opis obserwacji, do porównania z wcześniejszym stanem i pozostałą częścią badania”. Nie ujednolicaj wyniku do wartości średniej z dwóch stron.
+
+**Bank ćwiczeń:** [12 pytań GIFT do lekcji 16.7](question-bank/16_07.gift). Kryteria dotyczą wyboru bezpiecznego i miarodajnego opisu, nie umożliwiają samodzielnego prowadzenia badania klinicznego.
 
 ## Materiały audiowizualne i źródła internetowe
 

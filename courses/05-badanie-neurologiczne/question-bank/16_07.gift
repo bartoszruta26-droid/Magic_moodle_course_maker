@@ -1,0 +1,73 @@
+// Lekcja 16.7. Jednokrotny wybór z informacją zwrotną. Kodowanie UTF-8.
+
+::NEURO_16_07_01 Podparcie::Przy porównaniu odruchu kolanowego jedna noga jest aktywnie utrzymywana, a druga swobodnie podparta. Co zrobić przed interpretacją? {
+=Ujednolicić bezpieczne warunki i odnotować różnicę w pierwszej próbie.#Zmienna aktywacja mięśni ogranicza porównywalność.
+~Podwyższyć obie oceny odruchu o jeden stopień.
+~Odruch aktywnie utrzymywanej nogi uznać za zniesiony.
+}
+
+::NEURO_16_07_02 Ograniczenie::Próby po lewej nie wykonano z powodu opatrunku i bólu. Jak to zapisać? {
+~Zawsze wpisać 0.
+~Powtórzyć wynik strony prawej.
+=Nie badano po lewej z powodu opatrunku i bólu.#Nieobecność testu nie jest nieobecnością odruchu.
+}
+
+::NEURO_16_07_03 Słaba odpowiedź::Jaka jest właściwa reakcja na trudno zauważalną odpowiedź w odruchu głębokim? {
+~Najpierw wielokrotnie zwiększyć siłę bodźców.
+=Sprawdzić podparcie, punkt i rozluźnienie, a potem rozważyć jawne wzmocnienie.#Najpierw trzeba ocenić jakość oraz bezpieczeństwo próby.
+~Od razu przypisać wynik do choroby ośrodkowej.
+}
+
+::NEURO_16_07_04 Manewr wzmocnienia::Po prawej odpowiedź uzyskano bez wzmocnienia, po lewej tylko po wzmocnieniu. Co jest najtrafniejszym opisem? {
+=Udokumentować oba wyniki i różne warunki bez utożsamiania ich nasilenia.#Bez wzmocnienia i po wzmocnieniu to różne warunki porównania.
+~Zaznaczyć identyczne nasilenie bez dodatkowych uwag.
+~Uznać odpowiedź po manewrze za sztuczną i usunąć wynik.
+}
+
+::NEURO_16_07_05 Dokumentacja skali::Który zapis pozwala innemu członkowi zespołu odtworzyć porównanie? {
+~Odruchy łącznie umiarkowane.
+~Lepiej niż ostatnio, bez wskazania strony.
+=Kolanowy P i L z oznaczeniem skali, pozycji, wzmocnienia i powtarzalności.#Stopień nie zastępuje nazwy odruchu ani warunków.
+}
+
+::NEURO_16_07_06 Cofnięcie kończyny::Podczas próby podeszwowej osoba cofa nogę, a palucha nie można obserwować. Co zapisać? {
+~Dodatni objaw Babińskiego.
+=Ruch obronny, odpowiedź palucha niewiarygodna w tej próbie.#Cofnięcie całej kończyny nie mówi samo, jaki był ruch palucha.
+~Prawidłowa odpowiedź zgięciowa palucha.
+}
+
+::NEURO_16_07_07 Odpowiedź obojętna::W bezpiecznej próbie z dobrą obserwacją nie zauważono ruchu palucha. Co jest poprawne? {
+=Opisać brak widocznego ruchu w tej próbie wraz z warunkami.#Brak widocznej odpowiedzi nie jest odpowiedzią zgięciową.
+~Wpisać odpowiedź zgięciową jako synonim braku ruchu.
+~Uznać, że cała droga ruchowa jest prawidłowa.
+}
+
+::NEURO_16_07_08 Klonus::Który element odróżnia przykład klonusu od niepewnego pojedynczego ruchu? {
+~Jedyny gwałtowny ruch po zmianie chwytu.
+~Dowolny ruch po dotknięciu skóry.
+=Rytmiczna, mimowolna seria w określonym warunku badania.#Opis rytmu i warunków jest cenniejszy niż etykieta po jednym ruchu.
+}
+
+::NEURO_16_07_09 Droga odruchu::Co można wywnioskować tylko na podstawie oznaczenia C5–C6 przy odruchu? {
+~Podaje dokładne miejsce uszkodzenia nawet bez badania.
+=Podaje orientacyjne segmenty, które trzeba zestawić z danymi z reszty badania.#Segmenty są modelem orientacyjnym, nie samodzielnym rozpoznaniem.
+~Wyklucza udział nerwów obwodowych.
+}
+
+::NEURO_16_07_10 Pilność::Podczas stacji pojawia się nagłe jednostronne osłabienie i trudność w mówieniu. Jaki jest priorytet? {
+=Przerwać planowe badanie i rozpocząć pilną procedurę pomocy.#Nie opóźniaj pomocy dla kompletności zapisu.
+~Najpierw sprawdzić klonus w obu stawach skokowych.
+~Ukończyć porównanie kończyn, by potwierdzić lokalizację.
+}
+
+::NEURO_16_07_11 Skale::Dwie osoby stosują różne konwencje skali odruchów. Co pomaga przekazać wynik? {
+~Automatycznie przeliczyć każdy zapis na procent.
+~Uznać, że znak plus zawsze oznacza identyczną obserwację.
+=Podać konwencję i krótko opisać faktycznie widoczną odpowiedź.#Oznaczenia liczbowe bez legendy i opisu mogą być nieporównywalne.
+}
+
+::NEURO_16_07_12 Bezpieczeństwo::Osoba prosi o przerwanie próby skokowej z powodu bólu. Co zrobić? {
+~Skończyć serię, dopóki wynik nie jest kompletny.
+=Zatrzymać próbę, odnotować powód i nie przypisywać brakującej odpowiedzi.#Zgoda i bezpieczna możliwość badania mają pierwszeństwo.
+~Powtórzyć u innego badającego bez ponownego uzgodnienia.
+}
