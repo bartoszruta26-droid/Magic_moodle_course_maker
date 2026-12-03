@@ -1005,3 +1005,29 @@ Nie obiecuj refundacji ani prawa do świadczenia bez sprawdzenia aktualnych waru
 | Za świadczenie | Dostępność procedur | Nadmierne wykonywanie procedur |
 | Kapitacja | Koordynacja i kontrola kosztów | Niedostateczna dostępność |
 | Budżet globalny | Przewidywalność wydatków | Kolejki i ograniczenie podaży |
+
+## 1.12.34. Dostępność świadczeń
+
+### Podstawy
+
+Dostępność ma wymiar geograficzny, finansowy, organizacyjny, komunikacyjny i kulturowy. Samo istnienie placówki nie oznacza możliwości uzyskania świadczenia. Potrzeba zdrowotna, popyt i faktyczne wykorzystanie opieki są odrębnymi kategoriami.
+
+### Interpretacja
+
+Porównanie czasu oczekiwania wymaga uwzględnienia pilności, rodzaju świadczenia i momentu rozpoczęcia pomiaru. Średnia może maskować osoby oczekujące szczególnie długo; warto analizować medianę i percentyle.
+
+### Studium przypadku
+
+Pacjent z ograniczoną mobilnością otrzymuje termin w placówce oddalonej o 40 km. Ustal dostępność transportu i możliwość zmiany organizacji wizyty, bez przesądzania o prawie do finansowania przejazdu.
+
+### Warsztat
+
+Zbuduj mapę drogi pacjenta od rozpoznania potrzeby do zakończenia świadczenia. Wskaż miejsca rezygnacji i mierniki poprawy, np. odsetek zrealizowanych wizyt.
+
+### Pytanie kontrolne
+
+Dlaczego niska liczba wizyt może oznaczać niezaspokojone potrzeby? Bariery mogą uniemożliwiać zgłoszenie się mimo istnienia wskazań.
+
+### Bezpieczeństwo
+
+Pilnych objawów nie kieruj do zwykłej kolejki. Nie obiecuj terminów ani uprawnień bez potwierdzenia.
