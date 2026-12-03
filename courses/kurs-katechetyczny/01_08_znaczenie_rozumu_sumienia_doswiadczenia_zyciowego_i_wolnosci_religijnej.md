@@ -22,6 +22,11 @@ Rozum w antropologii filozoficznej pozwala człowiekowi rozpoznawać związki, f
 
 ### 2. Rozum, wiara i zakres metod badawczych
 
+#### Materiał do analizy — From Galileo to Laudato Si’: Why Science Needs Faith
+
+[From Galileo to Laudato Si’: Why Science Needs Faith](https://vimeo.com/212648237). Linda Hall Library we współpracy z Rockhurst University; wykład br. Guy Consolmagno SJ z 29.03.2017. Perspektywa autora na relacje nauki i wiary. Zadanie: oddziel twierdzenia empiryczne od filozoficznych założeń i porównaj z KKK 159; nie traktuj poglądu wykładowcy jako rozstrzygnięcia naukowego. Status 03.12.2026: metadane publikacji odczytane w indeksie internetowym; opis angielski, język audio i napisy niepotwierdzone. Licencja i odtwarzanie niepotwierdzone; wyłącznie odsyłacz. Przed zajęciami prowadzący sprawdza pełną treść.
+
+
 **Pogłębienie analityczne:** Metoda eksperymentalna bada obserwowalne zależności, natomiast argument metafizyczny dotyczy innych pytań. Rozróżnienie nie zwalnia twierdzeń empirycznych formułowanych w kontekście religijnym z obowiązku sprawdzania.
 
 Encyklika *Fides et ratio* wskazuje na dialog wiary i rozumu. Metoda filozoficzna pyta o podstawy rozumowania, teologia interpretuje Objawienie w ramach tradycji, a nauki empiryczne badają obserwowalne zjawiska. Narzędzia tych dyscyplin współpracują, ale nie są wymienne. Nie można z przeżycia duchowego wyprowadzać medycznej skuteczności terapii, podobnie jak z wyniku pomiaru fizjologicznego bezpośrednio wnioskować o ważności sakramentu.
@@ -63,6 +68,11 @@ W katechezie występują różne rodzaje uzasadnień: odwołanie do tekstu bibli
 **Praktyczne zastosowanie:** Każda grupa otrzymuje pięć twierdzeń i wskazuje dla każdego odpowiedni sposób weryfikacji. Nie można powoływać się na fotografię jako rozstrzygnięcie o łasce ani traktować przekonania jednostki jako normy prawa kanonicznego.
 
 ### 4. Sumienie jako sąd rozumu praktycznego
+
+#### Materiał do analizy — Bishop Barron on Conscience and Morality
+
+[Bishop Barron on Conscience and Morality](https://www.youtube.com/watch?v=HYvbgOTGm7g). Kanał Bishop Robert Barron, 15.08.2011. Komentarz katolickiego biskupa, nie akt Magisterium. Zadanie: na podstawie KKK 1778 i 1783–1785 odróżnij sąd sumienia od preferencji i wskaż dwa sposoby jego formowania. Status 03.12.2026: metadane publikacji odczytane w indeksie internetowym; opis angielski, język audio i napisy niepotwierdzone. Licencja i odtwarzanie niepotwierdzone; wyłącznie odsyłacz. Przed zajęciami prowadzący sprawdza pełną treść.
+
 
 **Pogłębienie analityczne:** Sąd sumienia dotyczy konkretnego działania. KKK 1778 pozwala odróżnić go od ogólnego poczucia winy; w analizie przypadku należy ustalić przedmiot czynu i okoliczności.
 
@@ -304,6 +314,11 @@ W sporze moralnym prowadzący może wyjaśnić normatywne stanowisko Kościoła,
 **Praktyczne zastosowanie:** Dwie osoby inaczej oceniają moralny dylemat. Każda ma wskazać przesłanki i możliwe szkody. Prowadzący ocenia argumentację, nie etykietuje uczestników.
 
 ### 21. Sumienie a decyzje kliniczne
+
+#### Materiał do analizy — John Garvey - Why Religious Freedom Matters to Business People
+
+[John Garvey - Why Religious Freedom Matters to Business People](https://vimeo.com/408585390). Religious Freedom & Business Foundation; wystąpienie z 14.02.2020. Kontekst amerykański i zawodowy. Zadanie: porównaj wolność sumienia pracownika z obowiązkami zawodowymi i prawami odbiorcy usług; nie wyprowadzaj z wykładu norm polskiego prawa. Status 03.12.2026: metadane publikacji odczytane w indeksie internetowym; opis angielski, język audio i napisy niepotwierdzone. Licencja i odtwarzanie niepotwierdzone; wyłącznie odsyłacz. Przed zajęciami prowadzący sprawdza pełną treść.
+
 
 **Warsztat interpretacji i zastosowania:** W decyzji klinicznej należy odróżnić wartości pacjenta od oceny wskazań medycznych. Pacjent może potrzebować rozmowy o konsekwencjach leczenia, a personel powinien przekazać zrozumiałe informacje o ryzyku, korzyściach i alternatywach zgodnie z właściwym prawem. Wsparcie duszpasterskie może pomóc w refleksji nad wartościami, lecz nie zastępuje świadomej zgody ani konsultacji medycznej. Przykład: osoba obawia się zabiegu ze względów religijnych. Prowadzący nie nakazuje przerwania leczenia, lecz proponuje rozmowę z zespołem medycznym i kompetentnym duszpasterzem. W nagłym zagrożeniu zdrowia pierwszeństwo ma właściwa pomoc ratunkowa.
 
