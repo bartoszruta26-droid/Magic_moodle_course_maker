@@ -108,7 +108,36 @@ Przesiew wykonuj zgodnie ze standaryzowaną instrukcją, na właściwej wersji j
 
 **Karta 3.** Podczas planowego przesiewu badany nie może wykonać części graficznej z powodu funkcjonalnego ograniczenia ręki; odpowiedzi ustne są dostępne. **Klucz:** zapisz, które informacje pochodzą z dostępnej części oceny, wskaż przeszkodę i nie podawaj nieuprawnionej sumy. Wybierz adekwatną metodę albo skieruj do osoby mogącej dobrać ją zgodnie z potrzebami.
 
-## 5. Materiały audiowizualne i źródła internetowe
+## 5. Mowa, język i rozumienie: przyłóżkowy opis różnic
+
+Na stacji zajmujemy się pytaniem: **co osoba mogła odebrać, co chciała przekazać i jaką odpowiedź udało się zaobserwować**. Produkcja dźwięku mowy, dobór słów, rozumienie wypowiedzi i utrzymanie uwagi mogą wpływać na kontakt w różny sposób. Nie ustalaj typu zaburzenia na podstawie jednego zadania. Zapis „nie odpowiada na pytania” wymaga przykładu: czy wypowiedź była niewyraźna, niemiarodajna z powodu przeszkody słuchowej, nieadekwatna do treści pytania, czy odpowiedź pojawiła się innym kanałem?
+
+W zakresie roli obserwuj spontaniczną wypowiedź, zrozumiałość, adekwatność odpowiedzi i zachowanie w prostym zadaniu. Wyjaśnij różnicę między odnotowaniem potrzeby pełniejszej oceny a stawianiem rozpoznania logopedycznego. Materiały ASHA pokazują, że ocena języka uwzględnia m.in. języki używane przez pacjenta i współwystępujące problemy z realizacją mowy.⁸ To poradnik amerykańskiego towarzystwa specjalistycznego; nie określa zakresu uprawnień w Polsce.
+
+### 5.1. Co zanotować w krótkiej rozmowie
+
+| Zjawisko | Przykład tego, co zapisujemy | Ostrożna interpretacja |
+| --- | --- | --- |
+| Zrozumiałość mowy | „Rozmówca zrozumiał wypowiedź po jednokrotnym powtórzeniu; pacjent wybrał wskazanie odpowiedzi przy kolejnym pytaniu”. | Nie myl niewyraźnej realizacji dźwięków z brakiem rozumienia rozmowy. |
+| Dobór słów | „W dwóch próbach nazwał łyżkę widelcem; po prośbie wskazał właściwy przedmiot”. | Opisz wybór przedmiotu i słowo oddzielnie. Pojedynczy przykład nie wystarcza do rozpoznania. |
+| Rozumienie polecenia | „Nie zareagowała na prośbę wypowiedzianą z końca pokoju; po ograniczeniu hałasu i podaniu tej samej instrukcji z bliska wykonała ruch”. | Nie przypisuj braku odpowiedzi wyłącznie określonej przyczynie. Warunki pierwszego i drugiego podejścia nie były identyczne. |
+| Kanał zastępczy | „Odpowiedź przekazał, wskazując właściwą pozycję na kartce, bez wypowiedzi głosowej”. | To obserwacja komunikacji, nie ekwiwalent wyniku badania wymagającego odpowiedzi ustnej. |
+| Niejednoznaczność | „Nie wykonała podanego polecenia; w karcie brak wiadomości, czy aparat słuchowy działał i czy instrukcja była słyszalna”. | Zapisz brak dowodu, nie uznawaj automatycznie odpowiedzi za nieprawidłową. |
+
+### 5.2. Ćwiczenie partnerskie: poprawić komunikację bez poprawiania wyniku
+
+Prowadzący przygotowuje trzy karty, na których trudność jest **odgrywana**: niesłyszalne polecenie, wyraźnie ograniczona możliwość odpowiedzi głosowej oraz trudność w wybraniu słowa przy prawidłowym wskazaniu przedmiotu. Osoba ćwicząca ma w dwie minuty:
+
+1. Ustalić dostępny kanał, uzgodnić formę odpowiedzi i zadać jedno pytanie bez podawania odpowiedzi.
+2. Odróżnić informację, którą otrzymała dzięki dostosowaniu, od wyniku, którego po zmianie warunków nie wolno interpretować według standardowego kryterium.
+3. Zredagować jeden wpis: „Instrukcja i kanał → obserwowana odpowiedź → ograniczenie wniosku”.
+4. Ustalić, kiedy przekazać problem zespołowi lub zaproponować dalszą ocenę, bez rozpoznawania przyczyny w ramach scenariusza.
+
+**Przykład odpowiedzi:** „Preferowała wskazywanie. Po ustnym pytaniu wskazała zapisane miejsce spośród dwóch odpowiedzi; nie oceniano samodzielnego nazwania miejsca. Dalsza ocena wymaga uzgodnionego sposobu komunikowania i informacji o wcześniejszym funkcjonowaniu”. Obserwator podkreśla, że zadanie rozpoznania poprawnej opcji i zadanie samodzielnego wydobycia nazwy nie są równoważne.
+
+**Wariant alarmowy do omówienia, bez odgrywania objawów:** jeśli dotąd osoba komunikowała się swobodnie, a niezrozumiała mowa lub trudność rozumienia pojawia się nagle, nie przedłużaj ćwiczenia, aby określić typ zaburzenia. Przekaż zaobserwowaną nową zmianę oraz czas właściwą ścieżką.¹
+
+## 6. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |
 | --- | --- | --- |
@@ -125,4 +154,6 @@ Przesiew wykonuj zgodnie ze standaryzowaną instrukcją, na właściwej wersji j
 6. National Institute for Health and Care Excellence. [Dementia: assessment, management and support. Recommendations, NG97](https://www.nice.org.uk/guidance/ng97/chapter/Recommendations). Wytyczne brytyjskie; przesiew jako element oceny, a nie samodzielne rozpoznanie. Dostęp: 3 grudnia 2026.
 7. Mini-Cog. [Frequently Asked Questions](https://mini-cog.com/faqs/) i [standaryzowany formularz](https://mini-cog.com/download-the-mini-cog-instrument/). Materiały twórców narzędzia; instrukcja i ograniczenia zastosowania. Dostęp: 3 grudnia 2026.
 
-**Do rozbudowy 16.3:** komunikacja przy zaburzeniach mowy, stacja łączona i pełna dokumentacja. Recenzja kliniczna oraz render/import Moodle do wykonania przed uznaniem lekcji za ukończoną.
+8. American Speech-Language-Hearing Association. [Aphasia. Practice Portal](https://www.asha.org/practice-portal/clinical-topics/aphasia/). Zakres specjalistycznej oceny języka i czynniki wpływające na komunikację; materiał amerykański. Dostęp: 3 grudnia 2026.
+
+**Do rozbudowy 16.3:** stacja łączona i pełna dokumentacja. Recenzja kliniczna oraz render/import Moodle do wykonania przed uznaniem lekcji za ukończoną.
