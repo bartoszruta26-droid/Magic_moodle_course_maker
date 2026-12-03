@@ -324,7 +324,7 @@ Otwórz [polski komunikat Międzynarodowej Komisji Teologicznej z 3.04.2025](htt
 
 ## Sprawdzenie wiedzy
 
-[16 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
+[20 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
 
 ## Bibliografia
 
