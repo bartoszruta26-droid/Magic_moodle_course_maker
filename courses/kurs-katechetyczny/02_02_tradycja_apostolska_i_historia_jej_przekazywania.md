@@ -180,6 +180,35 @@ Prowadzący otrzymuje tekst wspólnej deklaracji katolicko-prawosławnej i proś
 
 [„1700 lat od Soboru Nicejskiego. Aktualne przesłanie jedności i troski o wiarę”](https://www.vaticannews.va/pl/kosciol/news/2025-05/1700-lat-od-soboru-nicejskiego-aktualne-przeslanie-jednosci-i-t.html), Karol Darmoros dla Vatican News, rozmówca ks. prof. Marcin Wysocki; 21.05.2025, PL, odczyt 03.12.2026. Potwierdzono publikację tekstową i wypowiedzi rozmówcy, nie dostępność odtwarzacza, audio ani licencję ponownego użycia. Materiał jest wywiadem i interpretacją historyczną. Nie przypisuj jego uwag o motywach zwołania soboru samej Nicei ani statusu Magisterium redakcji serwisu.¹⁸ **Zadanie:** zapisz jedno sprawdzalne twierdzenie o wydarzeniu, jeden pogląd rozmówcy i dokument, wobec którego można ten pogląd porównać. Praca jest wykonalna z samego tekstu.
 
+## 11. Objawienie publiczne, Tradycja apostolska i objawienia prywatne
+
+### 11.1. Rozróżnienie treści, przekazu i późniejszego świadectwa
+
+KKK 66–67 odróżnia pełnię publicznego Objawienia w Chrystusie od dojrzewania jego rozumienia w historii. W katolickim ujęciu objawienia nazywane prywatnymi nie są częścią depozytu wiary, również wtedy, gdy jakieś doświadczenie zostało rozeznane pozytywnie w określonym zakresie.¹⁹ Późniejsze świadectwo może pomagać określonym ludziom żyć wiarą, lecz nie otrzymuje przez to funkcji uzupełniania Chrystusa ani poprawiania treści, którą przekazuje Kościół.
+
+Poprawna kolejność lektury: najpierw nazwij, czy znasz treść **źródła**, czy tylko relację o nim. Potem ustal jego rodzaj: dokument normatywny, dawne świadectwo historyczne, aktualne świadectwo prywatne, dzieło pobożnościowe albo komentarz katechety. W końcu zapytaj, za jaką odpowiedź to źródło może odpowiadać. Przy przywołaniu współczesnego, autorskiego kodeksu zaznacz autora oraz zakres, w którym używa się go jako propozycji duchowej i dydaktycznej. Nie oznaczaj takiego tekstu jako aktu Magisterium ani prawa kościelnego bez stosownego, zweryfikowanego aktu.
+
+### 11.2. Co oznacza wynik rozeznania i czego nie oznacza
+
+Normy Dykasterii Nauki Wiary z 17 maja 2024 r. przedstawiają sposób postępowania wobec domniemanych zjawisk nadprzyrodzonych. W punktach 10–12 i 17 odróżniają m.in. ewentualne uznanie wartości duszpasterskiej od stwierdzenia nadprzyrodzonego pochodzenia. *Nihil obstat* w rozumieniu tych norm nie czyni zjawiska przedmiotem obowiązkowego aktu wiary, a co do zasady procedura nie prowadzi przez sam ten wynik do pozytywnej deklaracji nadprzyrodzoności.²⁰ Dla wskazanego dokumentu wymagaj pełnej treści, daty, autora, obszaru i ewentualnych warunków. Nie zastępuj ich nagłówkiem w mediach społecznościowych i nie rozpoczynaj podobnego postępowania w roli prowadzącego zajęcia.
+
+| Zdanie w kartach pracy | Co sprawdzić | Jak sformułować bez nadmiernej tezy |
+|---|---|---|
+| „Świadectwo bardzo mi pomogło” | Czy uczestnik opisuje własny odbiór i nie przypisuje kompetencji całej wspólnocie? | „To osobista relacja o doświadczeniu, nie obowiązek dla wszystkich” |
+| „W tekście jest nihil obstat” | Z jakiego dokumentu pochodzi słowo, w jakiej procedurze, o czym i do kogo? | „Sprawdzam właściwy akt i jego zakres; nie wyprowadzam z samej formuły dowodu nadprzyrodzonego pochodzenia” |
+| „Brak przyjęcia tego przekazu to brak wiary” | Czy mylnie przypisano świadectwu status depozytu? | „Rozróżniamy treść depozytu od oceny konkretnej propozycji duchowej” |
+| „Z tego wynika nowy przepis dla wszystkich” | Czy istnieje właściwy dokument stanowiony przez uprawniony organ i czy rzeczywiście obejmuje to zagadnienie? | „Zacytuję zakres aktu albo odnotuję, że decyzja nie ma takiej podstawy” |
+
+### 11.3. Przypadek 8: materiał staje się obowiązkowy
+
+W fikcyjnej grupie przygotowania do sakramentu ktoś proponuje jako warunek zaliczenia zaakceptowanie relacji o niezwykłym zdarzeniu. Podaje opis wideo i osobistą rekomendację, lecz nie wskazuje żadnego dokumentu pozwalającego ocenić zakres osądu kościelnego. Zadaniem kursanta jest odróżnić analizę historycznej relacji od narzucania przekonania. Bezpieczna odpowiedź dydaktyczna: nie żądać wiary w doświadczenie i nie oceniać postawy duchowej uczestnika; zaproponować odejście od osobistej deklaracji na rzecz porównania KKK 66–67 i zidentyfikowanego źródła. Jeżeli sytuacja dotyczy realnej osoby lub ryzyka przymusu albo szkody, nie publikować opisu, nie diagnozować jej na podstawie relacji i sięgnąć do właściwych procedur organizatora.
+
+### 11.4. Przypadek 9: symbol odczytany jako nakaz
+
+Tekst autorskiego katechetycznego komentarza nadaje okolicznościowemu symbolowi sens duchowy. Jeden z uczestników twierdzi, że od tego momentu symbol jest wymogiem uznania sakramentu. Rozdziel: (a) treść przywołanego źródła oficjalnego, (b) zastosowanie symbolu jako interpretację oraz (c) osobny wniosek o obowiązywaniu. Brak dokumentu w trzecim polu znaczy, że wniosek nie został wykazany. Nie trzeba deprecjonować wartości literackiej lub pobożnościowej, aby powstrzymać nieuzasadnione twierdzenie o randze. Gdy kurs zawiera materiały autorskie, stała etykieta „interpretacja autorska” pomaga czytelnikowi, ale nie zastępuje źródłowej pracy w konkretnym akapicie.
+
+**Warsztat 9: zakres komunikatu.** Na podstawie dwóch rzeczywistych dokumentów (KKK i norm Dykasterii) przygotuj trzy zdania przeznaczone do wspólnego biuletynu katechetów: zdanie o tym, czego można nauczać jako ujęcia katolickiego, zdanie o użyczonej pomocy duszpasterskiej i zdanie o obowiązującym ograniczeniu. Skreśl górnolotne określenia, jeżeli przesłaniają rozróżnienie źródła. Pary oceniają wyłącznie czytelność, prawidłowe przypisanie rangi i to, czy komunikat nie wywiera presji na uczestnika.
+
 ## Sprawdzenie wiedzy
 
 [10 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
@@ -204,3 +233,5 @@ Prowadzący otrzymuje tekst wspólnej deklaracji katolicko-prawosławnej i proś
 16. Sobór Watykański II. Orientalium Ecclesiarum: dekret o katolickich Kościołach wschodnich, nr 5–6 [Internet]. Watykan; 1964 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html.
 17. Leon XIV, Bartłomiej I. Joint Declaration [Internet]. Stambuł; 2025 lis 29 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html.
 18. Darmoros K. 1700 lat od Soboru Nicejskiego. Aktualne przesłanie jedności i troski o wiarę [Internet]. Vatican News; 2025 maj 21 [cyt. 2026 gru 3]. Dostęp: https://www.vaticannews.va/pl/kosciol/news/2025-05/1700-lat-od-soboru-nicejskiego-aktualne-przeslanie-jednosci-i-t.html.
+19. Kościół katolicki. Katechizm Kościoła Katolickiego: Christ Jesus, Mediator and Fullness of All Revelation, nr 66–67 [Internet]. Watykan [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_1/iii_christ_jesus_mediator_and_fullness_of_all_revelation.index.html.
+20. Dykasteria Nauki Wiary. Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena, I, nr 10–12, 17 [Internet]. Watykan; 2024 maj 17 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_en.html.
