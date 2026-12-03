@@ -570,7 +570,26 @@ Konfigurację należy sprawdzić z perspektywy konta uczestnika, prowadzącego i
 [The International Child Safeguarding Standards: a child friendly version to empower children and communities](https://vimeo.com/811698885) — Keeping Children Safe; Sarah Blakemore; Vimeo; 2023 (rok według indeksu). Sprawdzenie indeksu publicznego: 02.12.2026. Metadane anglojęzyczne; język audio, napisy, licencja i możliwość osadzenia niepotwierdzone. Przystępne standardy ochrony dzieci. Zadanie: Zaprojektuj kartę zgłoszenia z trzema prostymi komunikatami, alternatywą ustną i niezależnym kontaktem. Materiał pomocniczy organizacji zajmujących się edukacją lub ochroną dzieci, nie dokument Magisterium ani wykładnia prawa polskiego; prowadzący przed zajęciami sprawdza pełne nagranie i zgodność z lokalnymi procedurami.
 
 
-Kanał powinien być zrozumiały również dla dziecka i osoby z ograniczeniami komunikacyjnymi. Należy wskazać sposób kontaktu, przewidywane etapy i możliwość uzyskania wsparcia. Nie uzależnia się przyjęcia zgłoszenia od posługiwania się terminologią prawną.
+#### Karta dla uczestnika i próba, czy da się jej użyć
+
+Art. 12 [Konwencji o prawach dziecka, tekst udostępniony przez UNICEF](https://www.unicef.org/child-rights-convention/convention-text), dotyczy wysłuchania dziecka i odpowiedniego uwzględnienia jego poglądów; art. 19 mówi o ochronie przed przemocą oraz przewiduje odpowiednie procedury m.in. zgłaszania i kierowania spraw. Adresatami zobowiązań Konwencji są państwa-strony. Poniższa karta jest narzędziem dydaktycznym organizatora: nie zastępuje miejscowych standardów ochrony małoletnich, aktualnego prawa ani działania służb.
+
+> **Coś na zajęciach sprawiło, że czujesz zagrożenie, wstyd albo że ktoś traktuje Cię źle?** Możesz o tym powiedzieć. Nie musisz wiedzieć, jak to nazwać ani mieć dowodów, żeby poprosić o pomoc. Możesz napisać lub porozmawiać z osobą wskazaną obok. Jeśli sprawa dotyczy tej osoby lub wolisz z nią nie rozmawiać, wybierz drugi kontakt. W rozmowie możesz poprosić o obecność zaufanej osoby, której sprawa nie dotyczy. Nie opisuj tego na forum grupy.
+
+Pod tekstem organizator wpisuje **dwa działające kontakty**, sposób rozmowy bez dostępu do platformy, godziny odbierania wiadomości i sposób bezpiecznego uzyskania odpowiedzi. Kontakt niezależny nie może przekierowywać wiadomości do osoby, której zgłoszenie dotyczy. Jeżeli kanał nie jest obsługiwany poza wyznaczonymi godzinami, informacja o tym jest widoczna przed wysłaniem. W bezpośrednim zagrożeniu nie należy czekać, aż ktoś odczyta zgłoszenie z kursu: dorosły uruchamia właściwą ścieżkę pomocy.
+
+**Przykład odpowiedzi dorosłego:** „Dziękuję, że mi o tym mówisz. Nie musisz teraz opowiadać wszystkiego. Sprawdzę, co możemy zrobić, żeby Cię ochronić. Nie obiecam, że zachowam sprawę tylko dla siebie, ale wyjaśnię, komu i dlaczego będę musiała przekazać potrzebną informację. W jaki bezpieczny sposób mogę powiedzieć Ci o następnym kroku?”. W kontakcie z dzieckiem nie wymaga się konfrontacji z osobą wskazaną, publicznego powtórzenia relacji ani wykazania, że rozumie kategorię prawną zdarzenia. Ten komunikat nie jest scenariuszem przesłuchania.
+
+| Próba szkoleniowa z fikcyjnymi danymi | Warunek zaliczenia | Co poprawić, jeśli warunek nie jest spełniony? |
+|---|---|---|
+| Uczestnik nie może skorzystać z konta Moodle | Potrafi wskazać sposób zgłoszenia przez rozmowę lub kontakt niezależny od konta | Umieścić drugi kontakt także w informacji przekazanej poza Moodle |
+| Zgłoszenie dotyczy opiekuna podstawowego kanału | Próbne zgłoszenie odbiera wyłącznie właściwy niezależny odbiorca | Zmienić odbiorcę, obieg i uprawnienia; ponowić próbę |
+| Osoba używa wyłącznie klawiatury i nie zna terminów urzędowych | Może przeczytać instrukcję, zrozumieć minimalne pola i skorzystać z drogi ustnej | Uprościć nazwy i instrukcje, sprawdzić kolejność fokusu oraz obsługę bez myszy |
+| Uczestnik nie może bezpiecznie odebrać odpowiedzi na wspólnym urządzeniu | Odbiorca uzgadnia bezpieczny kanał, nie wysyła automatycznie szczegółów na wspólny adres | Oddzielić techniczne potwierdzenie odbioru od dalszej rozmowy; ponowić próbę bez ujawniania treści |
+
+**Ocena warsztatu:** prowadzący używa wyłącznie danych fikcyjnych. Odgrywający uczestnika ma wskazać właściwe miejsce i sposób zgłoszenia bez podpowiedzi. Odgrywający odbiorcę pokazuje niezależny obieg, zrozumiałe granice poufności i bezpieczną drogę odpowiedzi. Niespełnienie kryterium ochronnego oznacza korektę i ponowną próbę, a nie dodanie instrukcji dla dziecka, by „lepiej poszukało”. Ocena mechanizmu nie świadczy o jego wdrożeniu w rzeczywistej organizacji.
+
+**Przypis techniczny:** W3C WAI, [*Understanding SC 3.3.2: Labels or Instructions*](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions), wyjaśnia sens zrozumiałych etykiet i instrukcji przed wprowadzeniem danych. Sprawdzenie tego kryterium nie zastępuje pełnego audytu dostępności ani testu obiegu zgłoszeń. Obie strony źródłowe odczytano 3.12.2026 (angielskie wersje wydawców).
 
 ## 3. Przebieg dydaktyczny
 
