@@ -163,6 +163,14 @@ Deklaracja soborowa *Dignitatis humanae* 2 określa wolność religijną jako wo
 
 **Praktyczne zastosowanie:** Zadanie: porównaj tekst soborowy z opracowaniem Międzynarodowej Komisji Teologicznej. Wskaż przedmiot każdej wypowiedzi, czas jej powstania i zmianę kontekstu społecznego.
 
+#### Rozmowa o wolności bez wymuszania deklaracji
+
+Zestaw [*Dignitatis humanae*, nr 2–3](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html) z [notą doktrynalną o pewnych aspektach ewangelizacji, nr 4–5](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20071203_nota-evangelizzazione_pl.html). Pierwszy tekst rozróżnia odpowiedzialne poszukiwanie prawdy od przymusu ze strony ludzi i instytucji w sprawach religijnych. Drugi wyjaśnia, dlaczego proponowanie wiary nie sprowadza się do powstrzymania się od mówienia o przekonaniach i dlaczego przyjęcie wiary nie może być zastąpione naciskiem. Tekst deklaracji podano w wersji angielskiej; nota jest dostępna po polsku jako odrębne źródło, nie jako tłumaczenie deklaracji. To katolickie wypowiedzi o własnej misji i wolności, nie gotowy przepis rozstrzygający każdą sytuację administracyjną w szkole.
+
+**Scena i kryterium odpowiedzi:** Uczestnika poproszono o przedstawienie katolickiego uzasadnienia wolności religijnej. Nauczyciel potem wymaga, aby uczestnik publicznie potwierdził przyjęcie tego nauczania za własne. Odpowiedź modelowa oddziela znajomość treści od deklaracji osobistej: uczestnik może wiernie opisać treść i podać argument bez ujawniania przekonań. Zmodyfikuj kartę oceny: jeden punkt za poprawne wskazanie pojęcia przymusu i drugi za trafne odróżnienie opisu nauki od aktu wiary, zero punktów za samą deklarację. To kryterium **edukacyjne**, nie żądanie ujawniania sumienia. W razie dyskusji zawodowej poproś o analizę fikcyjnego przypadku, nie o relację osobistą.
+
+**Stan źródła i wariant dostępny:** polska nota pozwala wykonać zadanie bez filmu i bez konta; sprawdzono wskazane ustępy 4 grudnia 2026 r. Nie oznacza to automatycznej weryfikacji starszych nagrań wymienionych dalej w lekcji.
+
 ### 10. Autonomia uczestnika i warunki dobrowolności
 
 #### Diagram 3. Dobrowolna katecheza
@@ -606,6 +614,8 @@ Cztery wymiary wspólnie tworzą ramę odpowiedzialnej katechezy. Rozum bada zna
 23. United Nations. Convention on the Rights of the Child (1989), art. 12–14. https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child
 24. UNESCO. Education and inclusion, materiały metodologiczne. https://www.unesco.org/en/education/inclusion
 25. Autor Kodeksu Kościoła Domowego. *Kodeks Kościoła Domowego i Królestwa Niebieskiego*, źródło autorskie. https://github.com/bartoszruta26-droid/Objawienie/tree/main/codex/md
+
+26. Kongregacja Nauki Wiary. *Nota doktrynalna na temat pewnych aspektów ewangelizacji*, nr 4–5; 2007 gru 3 [cyt. 2026 gru 4]. https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20071203_nota-evangelizzazione_pl.html
 
 ### Status multimediów
 
