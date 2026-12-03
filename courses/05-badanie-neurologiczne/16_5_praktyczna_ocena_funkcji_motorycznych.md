@@ -218,7 +218,7 @@ W ćwiczeniu nie chodzi o zapamiętanie, że zawsze „tak się ustawia rękę�
 | Unoszenie ramienia | Podciąganie barku lub przechylenie tułowia, czasem związane z ograniczeniem ruchomości barku | Opisz, ile ruchu jest osiągane bez kompensacji i czy pojawia się ból; nie blokuj na siłę fizjologicznego ruchu łopatki |
 | Wyprost kolana | Zmiana ułożenia miednicy lub przesunięcie uda po siedzisku | Zapisz kąt początkowy i to, czy ruch dotyczył rzeczywiście kolana; dostosuj podparcie bez nacisku na bolesne miejsce |
 | Zginanie grzbietowe stopy | Unoszenie palców bez wystarczającego ruchu w stawie skokowym albo cofanie całej nogi | Obserwuj staw skokowy, palce i ułożenie kolana osobno; zaznacz, jeśli ograniczenie zakresu zmienia interpretację |
-| Ściskanie przedmiotu | Większy nacisk jednej dłoni przy innym uchwycie, położeniu łokcia lub rozmiarze przedmiotu | Nie porównuj różnych uchwytów jako tego samego pomiaru; w badaniu przyrządowym stosuj własny protokół [9] |
+| Ściskanie przedmiotu | Większy nacisk jednej dłoni przy innym uchwycie, położeniu łokcia lub rozmiarze przedmiotu | Nie porównuj różnych uchwytów jako tego samego pomiaru; w badaniu przyrządowym stosuj porównywalny protokół dla tego konkretnego pomiaru |
 
 ### Porównanie dwóch nagrań opisowych bez potrzeby udostępniania danych
 
@@ -241,6 +241,44 @@ Krótki komunikat powinien mówić, jaka część ciała ma się poruszyć, w ja
 | Czy wynik da się odtworzyć? | Zapisz wersję polecenia, wskazówki i dopuszczalne wykonanie | Że dodatkowa pomoc jest neutralna w każdej skali |
 
 **Przypadek 7: cisza po poleceniu.** Osoba symulowana odpowiada ruchem na pokaz, ale nie na długie zdanie i nie prosi sama o powtórzenie. Klucz: zweryfikuj dostępność instrukcji, nazwij różnicę między warunkami i oceń działanie po skutecznym przekazaniu polecenia. Nie przypisuj z góry deficytu siły. Jeżeli zachowanie jest świeżą zmianą, towarzyszą mu objawy ogniskowe lub pogorszenie kontaktu, przerwij planowe próby i uruchom właściwą ścieżkę [1].
+
+## 16.5.16. Powtórzenie przy łóżku: od wyniku do sensownego pytania
+
+Poniższe kontrpróby są fikcyjnymi opisami przygotowanymi do pracy z notatką, nie procedurą wykonywania ćwiczeń na osobie po urazie czy udarze. W każdym przypadku oceń, czy zapis zawiera wynik wystarczający do następnej decyzji. Następna decyzja nie musi być rozpoznaniem: może oznaczać poprawę warunków, uzupełnienie podstawowych danych, bezpieczne przerwanie lub przekazanie do właściwej oceny.
+
+```mermaid
+flowchart TD
+    A["Wynik manualny lub obserwacja funkcjonalna"] --> B{"Czy wiemy, jaki ruch lub zadanie oceniano?"}
+    B -->|Nie| C["Uściślij czynność i zakres obserwacji"]
+    B -->|Tak| D{"Ból, wsparcie lub kompensacja zmieniły próbę?"}
+    D -->|Tak| E["Zapisz ograniczenie; nie przypisuj pewnego stopnia"]
+    D -->|Nie| F["Porównaj z próbą w tych samych warunkach"]
+    C --> G["Nazwij własny wniosek i to, czego nie wiesz"]
+    E --> G
+    F --> G
+```
+
+| Karta porównawcza | Dane w opisie | Jaki wniosek można przekazać | Odpowiedź, której nie należy zaliczyć |
+|---|---|---|---|
+| 1: stabilizacja | W warunku A bark podparty, wyprost łokcia płynny. W warunku B bark niepodparty, obraz mniej płynny | Drugi wynik zmienia warunek stabilizacji; najpierw sprawdzić, czy porównanie wymaga dopasowania pozycji | „Udowodniono postęp niedowładu pomiędzy kolejnymi próbami” |
+| 2: ból w trakcie | Ruch czynny wobec grawitacji początkowo możliwy; pojawia się ból, oporu nie sprawdzono | Opisać, co zaobserwowano i dlaczego skala oporowa pozostaje niepełna | „Skoro każdy opór był niemożliwy do testowania, na pewno jest stopień 3” |
+| 3: podpora | Obserwator potwierdza własny ruch po podparciu. Jedna osoba opisuje niewielki zakres, druga pełny, bez odtworzenia pozycji | Warunek odciążenia potwierdzony; dokładny zakres wymaga porównywalnego pomiaru lub jawnego zapisu rozbieżności | „Średnia opisów dowodzi ruchu w połowie stawu” |
+| 4: skala i zadanie | Wsparta lewa dłoń bez bólu dobrze wykonuje pojedynczy ruch; podczas jedzenia w domu trudność narasta pod koniec posiłku | Opisać osobno test i relację z funkcjonowania; ustalić czynniki zadania [8] | „Prawidłowa próba ręki wyklucza trudność podczas jedzenia” |
+| 5: wzorzec nowy | Nagle pojawia się trudność utrzymania kończyny i nowa zmiana mowy | Potwierdzić właściwą ścieżkę nagłą; czas i objawy przekazać bez rutynowych powtórek [1] | „Trzeba poczekać na próby oporowe i pełne badanie wszystkich odruchów” |
+
+Podczas omówienia przećwicz stwierdzenie „tego nie oceniono” w dwóch różnych sytuacjach. Pierwsza: badany nie wyraził zgody na dotyk w tej okolicy. Druga: badanie przerwano z powodu nagłego objawu wymagającego pomocy. Obie dokumentuje się bez oceniania pacjenta; różnią się przyczyną i następnym krokiem. W drugiej sytuacji najważniejszy jest czas przekazania, nie kompletność formularza.
+
+### Dziennik wnioskowania: zapis faktu, ograniczenia i następnego kroku
+
+Wypełnij cztery pola po każdej symulacji: **1. Zaobserwowano**, **2. Nie sprawdzono i dlaczego**, **3. Hipoteza i granica**, **4. Następny krok lub czas przekazania**. Na przykład: „Chód niebadany: brak bezpiecznej asekuracji. Samodzielnie unosi stopę w odciążeniu, ale nie oceniano próby przeciw grawitacji. Opis nie lokalizuje uszkodzenia. Przy kolejnej odpowiedniej okazji porównać zakres w bezpiecznym ustawieniu i przekazać zgłaszane zahaczanie o próg”. Jeśli osoba otrzymała pomoc, dodaj, komu i kiedy przekazano wynik; nie zostawiaj neutralnego „do konsultacji” bez sprecyzowania pilności w nadzorowanych ćwiczeniach.
+
+## 16.5.17. Ocena przygotowania prowadzącego i źródeł
+
+Przed dopuszczeniem uczestników do stanowiska przygotuj kartę słownego odtworzenia przypadku, alternatywną wersję bez odtwarzacza, ręcznie sprawdzane ustawienie stanowiska i ustalony sygnał przerwania. Każda demonstracja powinna mieć określoną granicę: czym jest bezpieczna obserwacja w stacji, a czym procedura kliniczna wymagająca dodatkowego przeszkolenia. W niektórych przypadkach jedyną poprawną decyzją jest niewykonanie próby. Przypomnij, że prywatność nie zaczyna się przy zapisie pliku: zakaz filmowania osób bez zgody dotyczy także krótkich „notatek wideo”. Przykładowe dane odgrywanych przypadków muszą pozostać fikcyjne.
+
+Rozkład źródeł jest celowy. MRC daje wzorzec skali, ale nie ustala polskich procedur pomocy [2]. Uczelniane materiały przedstawiają obserwacje i specjalistyczną metodykę na przykładach, ale nie są podstawą do kopiowania każdego elementu w grupie warsztatowej [3,6]. Badanie oporu i badanie testów siły opisują własne populacje i zależności między testami, nie zamieniają wyniku manualnego na pomiar uniwersalny [4,9]. Konsensus o drżeniu porządkuje opis fenotypu, ale nie pozwala określić etiologii z krótkiego nagrania [7]. Polska informacja publiczna rozstrzyga dla świadka ścieżkę alarmową, lecz nie stanowi kompletnej instrukcji badania medycznego [1]. ICF pozostaje ramą dokumentowania różnych domen [8].
+
+Przed recenzją odpowiedz: czy każde odwołanie wyjaśnia twierdzenie w najbliższym akapicie? Czy polecenie pracy z filmem ma odpowiednik tekstowy? Czy etykiety SVG są zrozumiałe bez koloru? Czy opis „przerwij” pojawia się tam, gdzie naprawdę zmienia decyzję? Czy GIFT sprawdza wybór działania, a zadania otwarte pozostają do oceny uzasadnienia? Sam render i poprawny plik nie wystarczają do uznania materiału za gotowy do użytku klinicznego lub importu do konkretnej instancji Moodle.
 
 ## Materiały audiowizualne i źródła internetowe
 
