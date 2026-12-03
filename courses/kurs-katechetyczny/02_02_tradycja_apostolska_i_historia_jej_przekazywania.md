@@ -294,6 +294,28 @@ W zajęciach uczestniczą osoby, które nie chcą odpowiadać na pytanie o przyn
 
 Oceniaj osobno: poprawność doboru tekstu, wierność parafrazy, rozpoznanie autorstwa, wyjaśnienie tego, co nadaje się do porównania, i nazwanie granic. W każdym elemencie wynik jest pełny, częściowy albo niewykazany. Przykład pełnego wyniku: „Zidentyfikowałam katolicki Katechizm i luterańskie wyznanie; rozumiem powód zbieżności w jednym pytaniu o obrzędy, ale nie użyłam jej jako dowodu pełnej zgody o naturze Kościoła”. Przykład częściowy: „Teksty nazwane, bez odróżnienia, który fragment autor przypisał której tradycji”. W drugim podejściu poprawić wnioski wolno bez ponownego pisania całego rozdziału; taka poprawa sprawdza realne zrozumienie, a nie pamięć ogólnych haseł.
 
+## 14. Warsztat źródłowy bez odtwarzacza: od świadectwa do współczesnego odczytania
+
+### 14.1. Dwie wersje tej samej audiencji nie są dwoma niezależnymi świadkami
+
+W [angielskim tekście audiencji Benedykta XVI o Ireneuszu z Lyonu](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070328.html) odszukaj trzy cechy Tradycji opisane przez papieża: publiczny przekaz, jedność treści wiary w wielości języków i ożywianie przez Ducha Świętego. W [wersji włoskiej tej samej audiencji](https://www.vatican.va/content/benedict-xvi/it/audiences/2007/documents/hf_ben-xvi_aud_20070328.html) odszukaj na końcu krótkie pozdrowienie do polskich pielgrzymów w języku polskim.²⁸ Pozdrowienie nie jest pełnym polskim przekładem audiencji; jest odrębnym fragmentem tej samej okazji. Polski fragment oraz poniższy polski opis pozwalają wykonać podstawowe zadanie bez znajomości angielskiego i bez odtwarzania czegokolwiek.
+
+**Polska alternatywa dydaktyczna, nie tłumaczenie:** W audiencji papież odczytuje argument Ireneusza w trzech krokach. Wierni mogą rozpoznawać przekazywaną wiarę w publicznym życiu Kościoła, a nie tylko przez powołanie się na rzekomo sekretne informacje dostępne dla wybranych. Rozproszone wspólnoty nie muszą posługiwać się tym samym językiem ani mieć identycznych zwyczajów, by przekazywać tę samą wiarę. Przekaz nie redukuje się do techniki pamięci ani do listy następców; w teologii katolickiej jego żywotność wiąże się z działaniem Ducha Świętego. Aby ocenić, co dokładnie argumentował autor starożytny, wróć do *Adversus haereses* III,3,1–4, nie do samego omówienia współczesnego.⁹˒²⁸
+
+| Gdy chcesz sprawdzić | Najlepszy punkt wyjścia | Co pozostaje nieustalone |
+|---|---|---|
+| Co argumentuje Ireneusz | Opracowany w § 5 fragment *Adversus haereses* III,3,1–4 | Okoliczności historyczne poza fragmentem i recepcja w kolejnych stuleciach |
+| Jak Benedykt XVI przybliża Ireneusza | Tekst audiencji z 28.03.2007, naprowadzenie przez trzy cechy | Tekst nie jest niezależnym starożytnym świadectwem |
+| Czy da się wykonać zadanie bez nagrania i po polsku | Polski fragment końcowy u wydawcy oraz autorskie streszczenie powyżej | Nie wynika z nich, że istnieją polskie napisy lub pełne nagranie audiencji |
+
+### 14.2. Jak czytać polski komunikat o jubileuszu Nicei
+
+Otwórz [polski komunikat Międzynarodowej Komisji Teologicznej z 3.04.2025](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_pl.html).²⁹ Rozróżnij trzy poziomy: wydarzenie z 325 r., dopełnienie wyznania w późniejszym kontekście i cel współczesnej publikacji. Pierwsze zdanie notatki po polsku może wskazywać dwa osobne datowania 325 i 381; drugie powinno powiedzieć, dlaczego wydawca wskazuje na znaczenie Credo dla współczesnego świadectwa wiary. **Forma zadania:** dwa zdania i przypis do komunikatu; jeśli przywołujesz to, co mówi sama Komisja w pełnym dokumencie, weryfikujesz to oddzielnie w źródle z § 6.¹⁰
+
+**Model popełnionego błędu i jego naprawa:** „Komisja przyjęła nowe Credo 3 kwietnia 2025 r.” myli dany dzień z wydarzeniem, które komunikat komentuje. Poprawiona notatka brzmi: „Komunikat z 2025 r. zapowiada publikację o dziedzictwie Nicei i przywołuje rozwój formuły wyznaniowej. Nie relacjonuje ustanowienia nowego Credo przez Komisję”. Jeśli z kolei oglądasz przekaz z ekumenicznej modlitwy w İzniku, nie przypisuj wypowiedzi jednego uczestnika wszystkim osobom obecnym ani nie przypisuj nagraniu statusu aktu Kościoła powszechnego.²²˒²⁴˒²⁹
+
+**Co sprawdzono 4 grudnia 2026 r. czasu polskiego:** odczytano angielską audiencję, polskie pozdrowienie w wydaniu włoskim i polski komunikat wydawcy. Są to materiały tekstowe: nie liczą się jako trzy nagrania i nie poświadczają napisów, odtwarzania ani prawa do ponownej publikacji. Pytanie różnicujące do pracy w parach: „Którą z dwóch tez da się sprawdzić wprost tutaj, a do której potrzebujesz jeszcze innego źródła?”
+
 ## Sprawdzenie wiedzy
 
 [16 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
@@ -327,3 +349,5 @@ Oceniaj osobno: poprawność doboru tekstu, wierność parafrazy, rozpoznanie au
 25. Confessio Augustana. Article VII: The Church [Internet]. Concordia Publishing House [cyt. 2026 gru 3]. Dostęp: https://bookofconcord.cph.org/en/augsburg-confession/chief_articles/article_vii/.
 26. Confessio Augustana. Article XV: Church Ceremonies [Internet]. Concordia Publishing House [cyt. 2026 gru 3]. Dostęp: https://bookofconcord.cph.org/en/augsburg-confession/chief_articles/article_xv/.
 27. Sobór Watykański II. Unitatis redintegratio: dekret o ekumenizmie, nr 11 [Internet]. Watykan; 1964 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html.
+28. Benedykt XVI. General Audience: Saint Irenaeus of Lyons [Internet]. Watykan; 2007 mar 28 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070328.html. Wersja włoska tej samej audiencji z polskim pozdrowieniem: https://www.vatican.va/content/benedict-xvi/it/audiences/2007/documents/hf_ben-xvi_aud_20070328.html.
+29. Międzynarodowa Komisja Teologiczna. Komunikat o publikacji dokumentu na 1700. rocznicę Soboru Powszechnego w Nicei [Internet]. Watykan; 2025 kwi 3 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_pl.html.
