@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="354" viewBox="0 0 1056 354" role="img" aria-labelledby="n d">
+<title id="n">Trzy daty, trzy różne funkcje źródła</title>
+<desc id="d">Schemat rozróżnia Niceę w 325 r., Konstantynopol w 381 r. i współczesny komentarz jubileuszowy z 2025 r. Oś służy analizie gatunków i nie reprodukuje formuł wyznania.</desc>
+<rect width="1056" height="354" rx="20" fill="#f3f5f8"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#152b3e">
+<text x="30" y="52" font-size="29" font-weight="700">Trzy daty, trzy różne funkcje źródła</text>
+<text x="30" y="83" font-size="18">Wydarzenie, doprecyzowanie i późniejsza recepcja nie są tym samym.</text>
+<rect x="29" y="119" width="317" height="153" rx="14" fill="#e6f0f8" stroke="#24577a" stroke-width="2"/>
+<text x="46" y="158" font-size="29" fill="#24577a" font-weight="700">325</text>
+<text x="46" y="191" font-size="23" font-weight="700">Nicea</text>
+<text x="46" y="223" font-size="18">Wydarzenie soborowe</text>
+<text x="46" y="249" font-size="18">i wyznanie wiary.</text>
+<rect x="369" y="119" width="317" height="153" rx="14" fill="#edf4ee" stroke="#38614c" stroke-width="2"/>
+<text x="386" y="158" font-size="29" fill="#38614c" font-weight="700">381</text>
+<text x="386" y="191" font-size="23" font-weight="700">Konstantynopol</text>
+<text x="386" y="223" font-size="18">Późniejsze dopełnienie</text>
+<text x="386" y="249" font-size="18">języka wyznaniowego.</text>
+<rect x="709" y="119" width="317" height="153" rx="14" fill="#fff1d8" stroke="#855822" stroke-width="2"/>
+<text x="726" y="158" font-size="29" fill="#855822" font-weight="700">2025</text>
+<text x="726" y="191" font-size="23" font-weight="700">Recepcja i jubileusz</text>
+<text x="726" y="223" font-size="18">Współczesny komentarz,</text>
+<text x="726" y="249" font-size="18">nie nowy sobór nicejski.</text>
+<text x="30" y="318" font-size="18">Zanim zacytujesz treść, nazwij czas, autora i rodzaj dokumentu.</text>
+</g>
+</svg>

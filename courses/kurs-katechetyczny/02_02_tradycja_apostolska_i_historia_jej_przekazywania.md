@@ -314,6 +314,12 @@ Otwórz [polski komunikat Międzynarodowej Komisji Teologicznej z 3.04.2025](htt
 
 **Model popełnionego błędu i jego naprawa:** „Komisja przyjęła nowe Credo 3 kwietnia 2025 r.” myli dany dzień z wydarzeniem, które komunikat komentuje. Poprawiona notatka brzmi: „Komunikat z 2025 r. zapowiada publikację o dziedzictwie Nicei i przywołuje rozwój formuły wyznaniowej. Nie relacjonuje ustanowienia nowego Credo przez Komisję”. Jeśli z kolei oglądasz przekaz z ekumenicznej modlitwy w İzniku, nie przypisuj wypowiedzi jednego uczestnika wszystkim osobom obecnym ani nie przypisuj nagraniu statusu aktu Kościoła powszechnego.²²˒²⁴˒²⁹
 
+![Trzy daty: Nicea 325, Konstantynopol 381 i jubileusz 2025. Oddziel czynność i rodzaj źródła.](assets/02_02_trzy_daty_nicei.svg)
+
+**Wersja tekstowa schematu:** Nicea 325 jest wydarzeniem soborowym, Konstantynopol 381 to późniejsze dopełnienie wyznania, a rok 2025 wyznacza recepcję i współczesny kontekst upamiętnienia. Ilustracja nie przytacza formuł wyznaniowych ani nie jest źródłem historycznym. Opiera się na odróżnieniu wskazanym w opublikowanym komunikacie.²⁹
+
+**Dodatkowe zadanie dla dwóch głosów:** Osoba A dostaje wyłącznie notatkę jubileuszową; osoba B opublikowany materiał o znaczeniu wyznania z § 6. Każda najpierw podaje autora, datę i rodzaj tekstu. Następnie wymieniają się opracowanymi tezami i oznaczają te, których drugi materiał nie potwierdza wprost. Celem nie jest wymuszenie identycznej wypowiedzi, lecz ustalenie, czy źródło pasuje do tezy. Dla prowadzącego dobrym wynikiem jest także rzetelne „w tym materiale tego nie rozstrzygnięto”.
+
 **Co sprawdzono 4 grudnia 2026 r. czasu polskiego:** odczytano angielską audiencję, polskie pozdrowienie w wydaniu włoskim i polski komunikat wydawcy. Są to materiały tekstowe: nie liczą się jako trzy nagrania i nie poświadczają napisów, odtwarzania ani prawa do ponownej publikacji. Pytanie różnicujące do pracy w parach: „Którą z dwóch tez da się sprawdzić wprost tutaj, a do której potrzebujesz jeszcze innego źródła?”
 
 ## Sprawdzenie wiedzy
