@@ -1,0 +1,74 @@
+// Kurs katechetyczny; wariant Moodle dla lekcji 01_11.
+// UTF-8. 12 pytań jednokrotnego wyboru. Klucz to informacja zwrotna wyłącznie po ocenie.
+
+::KAT_01_11_01 Ocena Credo::Grupa ma przedstawić treść Credo. Jak rozpoznasz różnicę między zadaniem poznawczym a żądaniem osobistej deklaracji? {
+=Wiernie opisuje treść źródła, również w trzeciej osobie.#W pierwszym zadaniu liczy się wierny opis źródła i można mówić w trzeciej osobie. W drugim uczestnik miałby potwierdzić własne przekonanie; nie może to być warunek zaliczenia ćwiczenia poznawczego.
+~Zalicza zadanie tylko po osobistym wyznaniu wiary.
+~Ocenia zgodność przekonań ucznia z poglądami grupy.
+}
+
+::KAT_01_11_02 Odmowa modlitwy::Uczestnik odmawia wypowiedzenia modlitwy, lecz chce wykonać analizę jej tekstu. Jak odpowiesz? {
+~Wymaga wypowiedzenia modlitwy, lecz pomija ocenę tekstu.
+~Rezygnuje z każdego zadania o treści religijnej.
+=Proponuje analizę tekstu bez wypowiadania go jako osobistej modlitwy.#Zaproponuj analizę bez wypowiadania modlitwy jako własnej. Uzasadnij rozdział wiedzy i aktu wiary, odwołując się do Dignitatis humanae 2 i 10.
+}
+
+::KAT_01_11_03 Rodzaje dialogu::Dlaczego rozmowa katolicko-luterańska o chrzcie jest ekumeniczna, a rozmowa katolicko-muzułmańska o poście ma inny charakter? {
+~Rodzaj dialogu wynika z liczby uczestników.
+=Rozmowa chrześcijan o chrzcie to dialog ekumeniczny, a rozmowa chrześcijan i muzułmanów o poście to dialog międzyreligijny.#Pierwsza dotyczy relacji między wspólnotami chrześcijańskimi; druga dialogu międzyreligijnego. Wspólny temat nie znosi odrębności tradycji. Porównaj Unitatis redintegratio 1–3 oraz Nostra aetate 2–3.
+~Obie rozmowy są dialogiem ekumenicznym, bo dotyczą praktyk religijnych.
+}
+
+::KAT_01_11_04 Pesach i Wielkanoc::Co należy zachować, kiedy zestawia się żydowski Pesach i katolicką Wielkanoc? {
+=Opisuje każde święto zgodnie z jego tradycją i oznacza chrześcijańską interpretację jako chrześcijańską.#Każde święto opisz z własnego źródła i w jego tradycji. Chrześcijańska interpretacja nie może być przypisywana judaizmowi jako jego własne wyznanie; zob. Nostra aetate 4.
+~Przypisuje obu tradycjom jednakową interpretację zbawienia.
+~Używa jednego opisu i pomija relację do źródeł.
+}
+
+::KAT_01_11_05 Ocena twierdzeń o Jezusie::Dlaczego wspólny szacunek dla Jezusa nie dowodzi zgodności chrystologicznej katolików i muzułmanów? {
+~Z samej obecności tego samego imienia wyprowadza tożsamość twierdzeń.
+~Nie bierze pod uwagę treści źródeł wspólnot.
+=Porównuje, co każda tradycja twierdzi o Jezusie, choć obie odnoszą się do niego z szacunkiem.#Porównaj sens twierdzeń w dwóch tradycjach, a nie tylko obecność tego samego imienia; Nostra aetate 3 dostarcza katolickiego opisu punktów stycznych i różnicy.
+}
+
+::KAT_01_11_06 Analogia praktyk::Dwa źródła opisują milczenie w różnych praktykach religijnych. Jak sprawdzisz, czy analogia jest użyteczna? {
+~Zakłada tożsame przekonania z powodu podobnych zachowań.
+=W obu tradycjach ustala cel i znaczenie praktyki, a potem nazywa granice analogii.#Wskaż tradycję, cel i rolę praktyki na podstawie źródła każdej strony. Podobieństwo zachowania nie dowodzi tożsamości przekonań.
+~Porównuje wyłącznie czas trwania praktyki.
+}
+
+::KAT_01_11_07 Ocena argumentu::Jak ocenisz argument uczestnika, nie pytając, czy jest wierzący? {
+=Sprawdza przesłanki, wniosek i pracę ze źródłami bez pytania o wyznanie.#Stosuj rubrykę oceniającą jakość przesłanek, wniosku i wykorzystania źródeł. Nie wnioskuj o motywacji ani przekonaniach z wyniku ćwiczenia.
+~Podwyższa ocenę po ujawnieniu wyznania.
+~Ocenia domniemaną motywację zamiast argumentu.
+}
+
+::KAT_01_11_08 Hierarchia prawd::Jakie błędne zastosowanie «hierarchii prawd» należy skorygować? {
+~Dzieli twierdzenia na prawdy obowiązkowe i dowolne.
+~Szereguje twierdzenia według zainteresowania grupy.
+=Wskazuje relację danej prawdy do podstaw wiary, bez ustanawiania listy prawd dowolnych.#Hierarchia dotyczy relacji prawd do podstaw wiary, nie podziału na prawdy obowiązkowe i nieobowiązkowe. Sprawdź Unitatis redintegratio 11.
+}
+
+::KAT_01_11_09 Korekta uogólnienia::Jak poprawić zdanie «wszyscy członkowie tej religii odrzucają dyskusję»? {
+~Uznaje pojedynczą wypowiedź za wiążące stanowisko całej grupy.
+=Ustala autora, datę, podstawę i zakres wypowiedzi albo jawnie wskazuje brak danych.#Zastąp uogólnienie konkretną wypowiedzią, datą i zakresem reprezentacji. Jeśli nie ma źródła, nazwij brak danych zamiast przypisywać pogląd grupie.
+~Zamienia słowo «wszyscy» na «większość» bez sprawdzania.
+}
+
+::KAT_01_11_10 Wspólna pomoc::Jak ocenisz akcję pomocy, w której partnerzy uzgodnili zasady dostępności, lecz nie złożyli wspólnej deklaracji wiary? {
+=Ocenia realizację i równość dostępu niezależnie od braku wspólnego wyznania wiary.#Sukces działania to wykonanie zadania według jasnych i równych kryteriów; nie ma wymogu wspólnego wyznania. Odróżnij dialog działania od wymiany teologicznej (Dialog i głoszenie 42).
+~Uzależnia ocenę od wspólnej deklaracji religijnej.
+~Uznaje zgodność praktyczną za dowód pełnej jedności doktrynalnej.
+}
+
+::KAT_01_11_11 Obecność na obrzędzie::Dlaczego zaproszenie do obserwacji obrzędu nie rozstrzyga o przyjmowaniu sakramentów? {
+~Traktuje zaproszenie jako przyznanie wszystkich uprawnień.
+~Sam obiecuje przyjęcie do sakramentu w imieniu gospodarza.
+=Oddziela możliwość obserwacji od warunków przyjęcia sakramentu.#Obserwacja i czynne uczestnictwo podlegają różnym pytaniom. Zaproszenie nie zastępuje odpowiednich norm ani ustalenia z właściwą osobą; nie obiecuj uprawnień w imieniu gospodarza.
+}
+
+::KAT_01_11_12 Rubryka porównania::Co ma mierzyć rubryka porównania dwóch stanowisk\: zgodę z prowadzącym czy rzetelność? {
+~Ocenia intensywność religijnych deklaracji.
+=Ocenia rzetelność obu rekonstrukcji i oznaczenie źródeł.#Rzetelną rekonstrukcję obu stanowisk, przypisanie źródeł i rozróżnienie zgodności od rozbieżności. Osobista aprobata nie jest kryterium.
+~Punktuje przede wszystkim zgodę z prowadzącym.
+}

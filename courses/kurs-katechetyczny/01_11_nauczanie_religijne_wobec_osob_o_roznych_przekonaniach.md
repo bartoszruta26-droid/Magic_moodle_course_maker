@@ -552,6 +552,8 @@ Po spotkaniu uczestnicy anonimowo oceniają zrozumiałość stanowisk, możliwo�
 
 ### Warsztaty i pytania kontrolne
 
+Wariant Moodle: [12 pytań GIFT](question-bank/01_11.gift). Pytania otwarte i klucze poniżej nadal służą osobnej ocenie uzasadnienia; wybór z listy jej nie zastępuje.
+
 **Warsztat 1: Tożsamość konfesyjna.** Porównaj wyznanie wiary z opisem jego historii; wskaż różnicę celu i kryterium poprawności. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
 **Pytanie 1:** Grupa ma przedstawić treść Credo. Jak rozpoznasz różnicę między zadaniem poznawczym a żądaniem osobistej deklaracji?
