@@ -9,3 +9,14 @@ Rejestr poświadcza tylko wskazany rodzaj sprawdzenia. Rejestry tematyczne w sam
 | KAT-01-11-M i KAT-01-12-M | Rejestry kontekstowe: [1.11](../01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md) · [1.12](../01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md) | W tym przebiegu nie prowadzono ponownej kontroli tych nagrań. | Sprawdzić po kolei odtwarzanie, język, napisy i dostępne odpowiedniki tekstowe; nie oznaczać całej grupy jako sprawdzonej. |
 
 Dla 2.2 nie zaewidencjonowano w tym przebiegu nadających się dodatkowych publikacji z Vimeo, Dailymotion, Instagram, Facebook, Pinterest, Rutube, VK czy Bilibili. Brak wpisów nie oznacza, że na tych platformach nie ma materiałów. Kolejna kwerenda powinna celować w polskie publikacje o recepcji Nicei i porównaniu źródeł u Ireneusza, a nie mechanicznie pokrywać platformy.
+
+### Kontrola cyklu 23:30, 3 grudnia 2026 r.
+
+| ID i lekcja | Materiał i wydawca | Dowód i ograniczenie |
+|---|---|---|
+| KAT-02-01-M-PENTECOST | [Pentecost: Acts 1–7](https://bibleproject.com/videos/gospel-acts-1/) · BibleProject · [skrypt z odsyłaczami](https://d1bsmz3sdihplr.cloudfront.net/media/Script%20References/Pentecost_Acts_1-7_Script-References.pdf) | Potwierdzono publikację i odczyt dwóch fragmentów angielskiego PDF. Skrypt nie jest odrębnym filmem. Metryka strony wydawcy 5:52, bez potwierdzenia czasu odtwarzania, napisów ani ścieżki. |
+| KAT-02-02-M02 | [Iznik, Türkiye, Ecumenical Prayer Meeting](https://www.youtube.com/watch?v=Q7LcAnLnQbE) · Vatican News · YouTube, 28.11.2025 | Metadane EN; język ścieżek, napisy, licencja i odtwarzanie niesprawdzone. [Polski tekst przemówienia](https://www.vatican.va/content/leo-xiv/pl/speeches/2025/november/documents/20251128-turchia-incontro-ecumenico.html) zweryfikowano jako równoważne źródło do zadania o wypowiedzi papieskiej, nie transkrypcję całego spotkania. |
+| KAT-02-02-T01 | [Wywiad o Nicei](https://www.vaticannews.va/pl/kosciol/news/2025-05/1700-lat-od-soboru-nicejskiego-aktualne-przeslanie-jednosci-i-t.html) · Vatican News, Karol Darmoros, 21.05.2025 | Odczytano konkretne wypowiedzi rozmówcy. Kategoria tekst PL, nie nagranie. Porównanie gatunków i źródeł w § 10. |
+| KAT-01-11-T01 | [Sakrament Chrztu znakiem jedności](https://ekumenia.pl/materialy/czytelnia/dokumenty-ekumeniczne/sakrament-chrztu-znakiem-jednosci/) · Polska Rada Ekumeniczna | Tekst PL, potwierdzono datę i zakres sygnatariuszy. Materiał do porównania z katechezą, nie film i nie przepis o wszystkich sakramentach. |
+
+Pozostałe nagrania nie zostały ponownie odtworzone w tym przebiegu. Punktacja dostępności ćwiczenia nie jest audytem zgodności całego kursu z WCAG.

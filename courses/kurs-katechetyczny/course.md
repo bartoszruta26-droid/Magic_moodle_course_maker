@@ -60,11 +60,11 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
 - Plik: `01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md`
-- Status: wersja robocza, 64672 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 5 YouTube, 6 Vimeo. 03.12.2026 rozróżniono cztery rodzaje dialogu i dodano studium przypadku z kluczem oraz polską ścieżkę porównania tekstów o dobrowolności dialogu. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md) [12 pytań GIFT](question-bank/01_11.gift).
+- Status: wersja robocza, 66597 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 5 YouTube, 6 Vimeo. 03.12.2026 rozróżniono cztery rodzaje dialogu i dodano studium przypadku z kluczem oraz polską ścieżkę porównania tekstów o dobrowolności dialogu. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md) [12 pytań GIFT](question-bank/01_11.gift). Dodano tekst polskiej deklaracji chrzcielnej i porównanie zakresów.
 
 #### 1.12. Ochrona godności i wolności uczestnika katechezy
 - Plik: `01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md`
-- Status: wersja robocza, 68822 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 7 YouTube, 5 Vimeo. 03.12.2026 dodano kartę zgłoszeń, cztery próby dostępności i obiegu oraz polski materiał o dostępie do wsparcia z wariantem tekstowym. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md) [12 pytań GIFT](question-bank/01_12.gift).
+- Status: wersja robocza, 71179 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 7 YouTube, 5 Vimeo. 03.12.2026 dodano kartę zgłoszeń, cztery próby dostępności i obiegu oraz polski materiał o dostępie do wsparcia z wariantem tekstowym. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md) [12 pytań GIFT](question-bank/01_12.gift). Dodano kartę dostępności filmu i zadania bez odtwarzacza.
 
 ### Rozdział 2. Źródła wiary i hierarchia autorytetów
 - Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`
@@ -72,11 +72,11 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.1. Pismo Święte — Stary i Nowy Testament
 - Plik: `02_01_pismo_swiete_stary_i_nowy_testament.md`
-- Status: wersja robocza, 72885 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 3 YouTube, 17 indywidualnych stron filmów BibleProject. 03.12.2026 dodano warsztat o przekazie Mk 16, dwa polskie wpisy multimedialne według wykazu wydawcy oraz porównanie wykazu Tanachu w Sefarii z KKK 120. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. Aktualizacja: alternatywa tekstowa Genesis 1–11 zweryfikowana u wydawcy. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md) [12 pytań GIFT](question-bank/02_01.gift).
+- Status: wersja robocza, 73940 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 3 YouTube, 17 indywidualnych stron filmów BibleProject. 03.12.2026 dodano warsztat o przekazie Mk 16, dwa polskie wpisy multimedialne według wykazu wydawcy oraz porównanie wykazu Tanachu w Sefarii z KKK 120. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. Aktualizacja: alternatywa tekstowa Genesis 1–11 zweryfikowana u wydawcy. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md) [12 pytań GIFT](question-bank/02_01.gift). Zweryfikowano skrypt Pięćdziesiątnicy i poprawiono metrykę odcinka.
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
-- Status: szkic 21643 znaków. Pismo, Tradycja i Magisterium; trzy teksty biblijne, Ireneusz, Nicea, Justyn i liturgia, porównanie ekumeniczne; 6 warsztatów, 4 przypadki, 4 tabele, Mermaid i autorskie SVG, 14 pozycji bibliografii. [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md) · [10 pytań GIFT](question-bank/02_02.gift). Próg 50 000 znaków, recenzja, odtwarzanie i import Moodle pozostają otwarte.
+- Status: wersja robocza, 50601 znaków. Bazyli, Kościoły wschodnie, recepcja Nicei, objawienia prywatne i porównanie z Konfesją augsburską. 10 tabel, 3 Mermaid, 2 SVG, 27 źródeł i 16 pytań GIFT. [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md) · [GIFT](question-bank/02_02.gift). Próg 50 tys. znaków osiągnięty; pełna recenzja, skala zasobów multimedialnych i próbny import pozostają otwarte.
 
 #### 2.3. Magisterium Kościoła katolickiego
 - Plik: `02_03_magisterium_kosciola_katolickiego.md`
