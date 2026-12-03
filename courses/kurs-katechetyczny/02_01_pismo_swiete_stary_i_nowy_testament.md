@@ -691,19 +691,19 @@ Uczestnik wybiera Jk 5,14–15, identyfikuje adresatów, czasowniki i podmioty c
 
 ### Dokumenty do dalszej kwerendy
 
-1. [Sobór Watykański II, Dei Verbum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html)
-2. [Sobór Watykański II, Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html)
-3. [Sobór Watykański II, Nostra aetate](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html)
-4. [Sobór Watykański II, Unitatis redintegratio](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html)
-5. [Katechizm Kościoła Katolickiego](https://www.vatican.va/archive/ENG0015/_INDEX.HTM)
-6. [Konwencja o prawach dziecka](https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child)
-7. [RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
-8. [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/)
+1. Sobór Watykański II, [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html), nr 9–12 i 14–16. Nauczanie soborowe: normatywny punkt odniesienia dla relacji Pisma i Tradycji, sposobu interpretacji oraz trwałej wartości Starego Testamentu. W § 11 lekcji zastosuj nr 12 do przykładu literackiego, a nr 15–16 do ćwiczenia o jedności obu Testamentów.
+2. [Katechizm Kościoła Katolickiego, *The Canon of Scripture*](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.html), nr 120–130. W § 2 porównaj wykaz z faktycznym spisem treści wybranego wydania; w § 28 sprawdź, dlaczego typologia nie wymaga odrzucenia własnej wartości Starego Testamentu.
+3. [*Codex Sinaiticus*, karta 228 recto](https://codexsinaiticus.org/en/manuscript.aspx?book=34&chapter=16&lid=en&side=r&verse=8&zoomslider=0). Świadectwo rękopiśmienne z opisem i transkrypcją projektu; zastosowanie w § 13.
+4. USCCB, [*Mark*, rozdział 16](https://bible.usccb.org/bible/mark/16), tekst wydania i przypisy do 16,1–8 oraz 16,9–20. Oddziel wypowiedź tekstu od komentarza redakcyjnego; zastosowanie w § 13.
+5. [Katechizm Kościoła Katolickiego, pełny spis treści](https://www.vatican.va/archive/ENG0015/_INDEX.HTM). Nawigacja do nr 109–119 o interpretacji. Indeks nie jest odrębnym materiałem multimedialnym.
+6. Benedykt XVI, [*Verbum Domini*](https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html), nr 39–41. Adhortacja o jedności Pisma, więzi Starego i Nowego Testamentu oraz o trudnych kartach Biblii. Zastosuj nr 40 w § 28: wskaż, w jaki sposób odczytanie chrystologiczne i własne znaczenie tekstu Starego Testamentu wzajemnie się nie wykluczają.
+7. Papieska Komisja Biblijna, [wykaz dokumentów Komisji](https://www.vatican.va/roman_curia/congregations/cfaith/pcb_doc_index.htm). Potwierdza dane bibliograficzne dokumentów z 1993, 2001 i 2014 r.; nie zastępuje odczytania wybranego dokumentu. Do § 28 przyporządkuj dokument o Piśmie narodu żydowskiego w Biblii chrześcijańskiej z 2001 r., jeśli korzystasz z jego treści i cytujesz konkretny fragment.
+8. BibleProject, [*Pentecost: Acts 1–7*](https://bibleproject.com/videos/gospel-acts-1/), tekst towarzyszący materiałowi w § 8. Źródło pomocnicze organizacji edukacyjnej; nie rozstrzyga zakresu kanonu ani nie zastępuje Dz 2. Dane o dostępności audio i napisów pozostają odrębnym sprawdzeniem.
 
 ### Literatura uzupełniająca
 
 9. Papieska Komisja Biblijna. Interpretacja Biblii w Kościele. 1993.
-10. Benedykt XVI. Verbum Domini. 2010.
+10. Papieska Komisja Biblijna. *Naród żydowski i jego Święte Pisma w Biblii chrześcijańskiej*. 2001. Zob. wykaz wydawcy (poz. 7); przypisuj konkretne fragmenty przed wykorzystaniem w argumentacji.
 11. Papieska Komisja Biblijna. Natchnienie i prawda Pisma Świętego. 2014.
 12. Raymond Edward Brown. An Introduction to the New Testament. New York: Doubleday; 1997.
 13. John Joseph Collins. Introduction to the Hebrew Bible. 3rd ed. Fortress Press; 2018.
