@@ -48,6 +48,10 @@ KKK 120 wymienia 46 ksiąg Starego Testamentu i 27 Nowego Testamentu, przy trady
 
 **Ćwiczenie:** Porównaj spisy treści katolickiego i protestanckiego wydania Biblii.
 
+#### Materiał do analizy — Wprowadzenie: Tanach / Stary Testament
+
+[Wprowadzenie: Tanach / Stary Testament](https://www.youtube.com/watch?v=LbWOLq_5s1c) — BibleProject, polska wersja wykazu wydawcy, YouTube. 3.12.2026 potwierdzono przypisanie bezpośredniego adresu do tytułu na polskiej stronie projektu. Odczyt odtwarzacza nie powiódł się w tym sprawdzeniu; audio, napisy i licencja niepotwierdzone. Materiał edukacji biblijnej, nie źródło rozstrzygające katolicki kanon. **Zadanie:** zapisz przedstawione grupy ksiąg, po czym porównaj je z wykazem KKK 120. Wskaż jedną różnicę w układzie lub sposobie liczenia; same różnice nazw nie są dowodem, że brakuje tekstu. Jeśli film niedostępny, prowadzący podaje dwa opatrzone wydaniem spisy ksiąg do porównania.
+
 ### 3. Pięcioksiąg
 
 #### Materiał do analizy — Genesis 1
@@ -59,6 +63,10 @@ KKK 120 wymienia 46 ksiąg Starego Testamentu i 27 Nowego Testamentu, przy trady
 
 [The Law (BibleProject, YouVersion)](https://www.bible.com/videos/47606-the-law?video=47606) — język angielski. Rozróżnij rodzaje przepisów Pięcioksięgu i ich kontekst narracyjny. Metadane i opis odnaleziono 1.12.2026; próba ponownego odczytu strony 03.12.2026 nie zwróciła dostępnej treści. Nie rozstrzyga to o dostępności dla uczestnika. Pełne odsłuchanie i recenzja pozostają do wykonania. Nie zwiększaj licznika potwierdzonych nagrań na podstawie samego adresu.
 
+
+#### Materiał do analizy — Omówienie: Genesis (Księga Rodzaju), część 1 (rozdziały 1–11)
+
+[Omówienie: Genesis (Księga Rodzaju), część 1 (rozdziały 1–11)](https://www.youtube.com/watch?v=J7yKN-mN5B4) — BibleProject, YouTube. Tytuł i polska wersja materiału według wykazu wydawcy; tytuł strony filmu zwrócony 3.12.2026. Pełnego nagrania nie odtworzono, nie potwierdzono języka ścieżki audio, napisów ani licencji. Materiał omawia szerszy blok rozdziałów niż wskazany wcześniej film *Genesis 1*; nie jest wykładnią Magisterium. **Zadanie:** rozmieść Rdz 1, Rdz 6–9 i Rdz 11 na mapie narracji oraz wskaż, w którym miejscu nie można utożsamić streszczenia filmu ze słowami tekstu biblijnego. Wariant bez filmu: pracuj z trzema wskazanymi fragmentami i zaznacz zmianę sceny oraz postaci.
 
 **Rozwinięcie źródłowe i praktyczne:** Pięcioksiąg łączy narracje o początkach, patriarchach, wyjściu i przymierzu z tekstami prawnymi. Rdz 1 i Rdz 2 należy analizować jako teksty o odmiennym układzie narracyjnym i akcentach teologicznych. Wj 12 ukazuje znaczenie Paschy, a Kpł 16 obrzędy Dnia Przebłagania. Chrześcijańska interpretacja sakramentalna wymaga wskazania związku z tekstami Nowego Testamentu, a nie dowolnego przypisywania symboli.
 
@@ -680,10 +688,16 @@ Uczestnik wybiera Jk 5,14–15, identyfikuje adresatów, czasowniki i podmioty c
 
 Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych twierdzeń; nie oznaczają pełnej recenzji naukowej.
 
+### Materiały audiowizualne i źródła internetowe
+
+Odnośniki umieszczono przy zadaniach: kanon (§ 2), Pięcioksiąg (§ 3), Dzieje Apostolskie (§ 8) i gatunki biblijne (§ 11). Do zajęć wybierz publikację dopiero po odczytaniu jej opisu i osobnym sprawdzeniu, czy da się ją uruchomić na sprzęcie uczestników. Adres obecny w rejestrze nie oznacza potwierdzonych napisów, prawa do osadzenia ani recenzji treści. Jeżeli potrzebna jest dostępna alternatywa, wybierz materiał tekstowy z tego samego zagadnienia zamiast liczyć dwa adresy do tej samej wersji jako dwa filmy.
+
+Przykład odróżnienia typów zasobów: w § 13 cyfrowy rękopis jest źródłem do obserwacji przekazu, a strona USCCB wydaniem z komentarzem redakcyjnym. Oba adresy są przydatne, ale nie są nagraniami. Odcinki pomocnicze z wydawnictw niezależnych omawia się w odniesieniu do tekstu biblijnego i rzeczywiście przywołanych źródeł kościelnych.
+
 ### Stan jakości — audyt 2026-12-02, uzupełnienie 2026-12-03
 
 - **Stan pliku:** aktualne liczniki znajdują się w spisie treści kursu; 31 numerowanych zagadnień, co najmniej 10 tabel, 3 schematy Mermaid i 5 grafik SVG.
-- **Materiały:** 18 unikatowych bezpośrednich adresów publikacji (YouTube: 1, Vimeo: 0, indywidualne strony filmów BibleProject: 17). Licznik adresów nie jest dowodem pełnej recenzji ani odrębności treści nagrań. Nowe metadane sprawdzono 02.12.2026 w publicznym indeksie; pełny odsłuch, napisy i licencje pozostają otwarte. Osiągnięto ilościowy próg adresów, nie zatwierdzono publikacji.
+- **Materiały:** 18 unikatowych bezpośrednich adresów publikacji (YouTube: 1, Vimeo: 0, indywidualne strony filmów BibleProject: 17). To historyczny rejestr z 2.12.2026. Dodatkowo 3.12.2026 dopisano w § 2 i § 3 dwa polskojęzyczne wpisy z wykazu wydawcy; przy żadnym nie potwierdzono odtwarzania. Licznik adresów nie jest dowodem pełnej recenzji ani odrębności treści nagrań. Nowe metadane sprawdzono 02.12.2026 w publicznym indeksie; pełny odsłuch, napisy i licencje pozostają otwarte. Osiągnięto ilościowy próg adresów, nie zatwierdzono publikacji.
 - **Uzupełnienie 03.12.2026:** kontrola pięciu adresów: metadane odcinka *Pentecost* potwierdzone na stronie wydawcy, metadane odcinka *The Apostle Paul* potwierdzone w wykazie serii, dwa pozostałe bezpośrednie adresy i jeden adres kursu bez czytelnej treści. Dodano kontekstową kartę analizy Dz 2 i Wj 19. Nie zweryfikowano odsłuchu ani licencji; nie zwiększono liczby nagrań.
 - **Objętość:** próg 50 000 znaków całego pliku osiągnięty; nie oznacza to niezależnej recenzji ani pomiaru wyłącznie tekstu merytorycznego.
 - **Źródła i multimedia:** metadane, dostępność, dokładne odniesienia do tez i prawa autorskie wymagają kontroli; nie oznaczono pełnej recenzji jako ukończonej.
