@@ -59,9 +59,32 @@ Benedykt XVI w audiencji z 28 marca 2007 r. omawia Ireneusza z Lyonu, jego zwią
 
 **Warsztat 2: Karta świadectwa.** Na podstawie audiencji wypełnij cztery rubryki: autor analizowanego tekstu, data jego wypowiedzi, przywołany autor starożytny, pytanie do tekstu źródłowego. Punkty przyznaj za odróżnienie źródła bezpośredniego od pośredniego i za pytanie możliwe do sprawdzenia. Przykład pytania: „Którą praktykę argumentacji Ireneusza Benedykt interpretuje jako wskazanie publicznego przekazu?” Nie przyznawaj punktu za samą deklarację, że uczestnik zgadza się z dokumentem.
 
+## 5. Od świadectwa do argumentu: Ireneusz czytany we własnym kontekście
+
+W *Adversus haereses* III,3,1–4 Ireneusz odwołuje się do przekazu rozpoznawalnego w Kościołach i do następstwa ich pasterzy, przedstawiając wybrane przykłady w sporze o wiarygodność nauczania.⁹ W czytaniu tego źródła należy oddzielić **rodzaj argumentu** (publicznie sprawdzalna ciągłość nauczania i wspólnoty) od **szczegółowych twierdzeń historycznych**, które mogą wymagać osobnej oceny świadectw. Sens tekstu nie wyczerpuje się w samym sporządzeniu listy osób: w centrum sporu jest treść wiary przekazywana publicznie, a nie uprzywilejowany dostęp do poufnego nauczania. Kiedy autor przeciwstawia swoim rozmówcom konkretną linię przekazu, nie odpowiada wprost na wszystkie późniejsze pytania ustrojowe i ekumeniczne.
+
+**Dwa teksty i dwie różne daty.** Czytając Ireneusza, pracujesz z dziełem starożytnym w udostępnionym angielskim przekładzie, nie z pierwotnym zapisem wszystkich wymienionych zdarzeń. Czytając audiencję Benedykta, pracujesz z interpretacją kościelną opublikowaną w 2007 r. Oba teksty są przydatne, ale na inne pytania: pierwsze ukazuje sposób argumentacji starożytnego autora, drugie sposób, w jaki współczesna katecheza kościelna go objaśnia.⁸ ⁹
+
+| Warstwa dowodu | Przykład w ćwiczeniu | Co wolno z niej wnioskować | Co wymaga odrębnych danych |
+|---|---|---|---|
+| Tekst starożytny w przekładzie | Ireneusz, III,3,1–4 | Autor odwołuje się do ciągłości nauczania i wskazuje przykłady | Z którego rękopisu pochodzi dane zdanie albo jak brzmiał utracony fragment |
+| Interpretacja późniejsza | Audiencja o Ireneuszu, Benedykt XVI, 2007 | Jak współczesna katecheza porządkuje argument | Czy trzy określenia użyte w audiencji występują w identycznej formie w grece |
+| Wniosek uczestnika | Połączenie motywu ciągłości z odpowiedzialnością katechety | Jak dana osoba zastosowała źródło do formacji | Zgodności każdego szczegółowego wniosku z nauczaniem Kościoła |
+| Hipoteza historyczna | Zasięg znajomości określonej praktyki | Można sformułować pytanie i wskazać następne archiwum lub edycję | Nie wyznacza jej sama data jednego znanego świadectwa |
+
+**Warsztat 3: jawne i domniemane.** W parach osoba A wskazuje jeden element widoczny w znanej części tekstu Ireneusza. Osoba B wskazuje, co trzeba dopiero udowodnić. Przykład: „Tekst wymienia konkretnych następców jako część argumentu” nie jest równoznaczne z „mamy niezależne potwierdzenie wszystkich szczegółów z tej listy”. Na końcu zamieńcie role i zapiszcie jedno zdanie, które nie wykracza poza to, co oba źródła mogą potwierdzić.
+
+## 6. Nicea: zmiana języka i ciągłość pytania o wiarę
+
+Sobór Nicejski z 325 r. jest przydatnym przykładem, ponieważ potrzebę wyrażenia wiary w Syna rozpatrywano w kontekście sporu, w którym same znane już słowa potrafiły współistnieć z istotnie odmiennymi znaczeniami. Dokument Międzynarodowej Komisji Teologicznej z roku jubileuszowego 2025 opisuje zarówno rolę Nicei, jak i stosunek wyznania do wcześniejszego przekazu.¹⁰ Jest to opracowanie Komisji, a nie oryginalny protokół posiedzenia soboru ani nowe orzeczenie o randze samego soboru. W ćwiczeniu rozróżnij datę wydarzenia, treść wyznania przywoływaną w opracowaniu i współczesną interpretację historyczno-teologiczną.
+
+**Przypadek 3: Skrót w podręczniku.** W notatce „sobór stworzył wiarę w bóstwo Syna” nie wiadomo, czy autor mówi o pierwszym pojawieniu się określonej formuły, doprecyzowaniu sporu, czy o powstaniu samego wyznania. Rozpisz zdanie na trzy pytania i znajdź osobną podstawę dla każdego. Jeżeli w materiale masz tekst jubileuszowy, zaznacz, że przedstawia interpretację, i wskaż fragment, który rzeczywiście przywołuje starsze wyznanie. Nie opisuj dzisiejszego tekstu liturgicznego jako dosłownego zapisu przebiegu obrad soboru w 325 r.¹⁰
+
+**Warsztat 4: kartoteka czterech autorytetów.** Przy każdym źródle wpisz autora lub instytucję, czas i rodzaj wypowiedzi: (a) list Nowego Testamentu, (b) dzieło Ireneusza, (c) konstytucja Soboru Watykańskiego II, (d) dokument Międzynarodowej Komisji Teologicznej. Wskaż, które źródło wykorzystasz dla pytania „jak świadectwo argumentuje w swoim czasie”, a które dla „jak oficjalnie katolicka nauka porządkuje relację Pisma, Tradycji i Magisterium”. Prowadzący nie punktuje samej hierarchizacji nazwisk. Liczy się trafność wyboru wobec konkretnego pytania.
+
 ## Materiał audiowizualny do § 1
 
-[Dei Verbum: The Word of God](https://www.youtube.com/watch?v=IRpy199nJWo), United States Conference of Catholic Bishops, YouTube. Odnośnik, tytuł, wydawca i opis sprawdzone 3 grudnia 2026 r. Materiał anglojęzyczny według opisu wydawcy; odtwarzanie, napisy i licencja niezweryfikowane. W kontekście amerykańskim nagranie wprowadza do tematu Niedzieli Słowa Bożego i służy jako pomoc edukacyjna, nie jako źródło rozstrzygnięć o randze dokumentów.⁹
+[Dei Verbum: The Word of God](https://www.youtube.com/watch?v=IRpy199nJWo), United States Conference of Catholic Bishops, YouTube. Odnośnik, tytuł, wydawca i opis sprawdzone 3 grudnia 2026 r. Materiał anglojęzyczny według opisu wydawcy; odtwarzanie, napisy i licencja niezweryfikowane. W kontekście amerykańskim nagranie wprowadza do tematu Niedzieli Słowa Bożego i służy jako pomoc edukacyjna, nie jako źródło rozstrzygnięć o randze dokumentów.¹¹
 
 **Zadanie i wariant tekstowy:** porównaj temat anonsu nagrania z *Dei Verbum* 7–10. Zapisz jedną różnicę między zachętą duszpasterską a wypowiedzią soboru o przekazywaniu Objawienia. Jeśli film jest niedostępny, to samo zadanie wykonaj między opisem tej strony a tekstem soboru. Nie zaliczaj wersji tekstowej jako obejrzenia filmu.
 
@@ -75,4 +98,6 @@ Benedykt XVI w audiencji z 28 marca 2007 r. omawia Ireneusza z Lyonu, jego zwią
 6. United States Conference of Catholic Bishops. 2 Timothy 2. New American Bible, Revised Edition [Internet]. Waszyngton [cyt. 2026 gru 3]. Dostęp: https://bible.usccb.org/bible/2timothy/2.
 7. Kościół katolicki. Katechizm Kościoła Katolickiego: The Interpretation of the Heritage of Faith, nr 84–87 i 94 [Internet]. Watykan [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/artcile_2/iii_the_interpretation_of_the_heritage_of_faith.index.html.
 8. Benedykt XVI. General Audience: Saint Irenaeus of Lyons [Internet]. Watykan; 2007 mar 28 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070328.html.
-9. United States Conference of Catholic Bishops. Dei Verbum: The Word of God [wideo w Internecie]. YouTube [cyt. 2026 gru 3]. Dostęp: https://www.youtube.com/watch?v=IRpy199nJWo.
+9. Ireneusz z Lyonu. Against Heresies, Book III, ch. 3, 1–4 [Internet]. Roberts A, Rambaut WH, tłum. New Advent; [cyt. 2026 gru 3]. Dostęp: https://www.newadvent.org/fathers/0103303.htm.
+10. Międzynarodowa Komisja Teologiczna. Jesus Christ, Son of God, Saviour: 1700th Anniversary of the Ecumenical Council of Nicaea (325–2025) [Internet]. Watykan; 2025 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_1700-nicea_en.html.
+11. United States Conference of Catholic Bishops. Dei Verbum: The Word of God [wideo w Internecie]. YouTube [cyt. 2026 gru 3]. Dostęp: https://www.youtube.com/watch?v=IRpy199nJWo.
