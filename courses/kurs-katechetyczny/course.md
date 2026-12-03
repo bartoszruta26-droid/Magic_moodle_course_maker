@@ -46,15 +46,15 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.8. Znaczenie rozumu, sumienia, doświadczenia życiowego i wolności religijnej
 - Plik: `01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md`
-- Status: wersja robocza, 54934 znaków, 10 bezpośrednich adresów multimediów; próg ilościowy adresów osiągnięty; pełna recenzja, język audio, napisy, licencje i Moodle otwarte. [Materiał](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md)
+- Status: wersja robocza, 55989 znaków, 10 bezpośrednich adresów multimediów; próg ilościowy adresów osiągnięty; pełna recenzja, język audio, napisy, licencje i Moodle otwarte. Aktualizacja: równoważne formaty i kryteria czterech warsztatów. [Materiał](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md)
 
 #### 1.9. Katecheza jako proces, a nie jednorazowe zaliczenie wiadomości
 - Plik: `01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md`
-- Status: wersja robocza, 57106 znaków, 10 bezpośrednich adresów multimediów; próg ilościowy adresów osiągnięty; pełna recenzja, język audio, napisy, licencje i Moodle otwarte. [Materiał](01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md)
+- Status: wersja robocza, 58181 znaków, 10 bezpośrednich adresów multimediów; próg ilościowy adresów osiągnięty; pełna recenzja, język audio, napisy, licencje i Moodle otwarte. Aktualizacja: trzy etapy formacji, kryteria transferu i korekty. [Materiał](01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md)
 
 #### 1.10. Kompetencje katechety: wiedza, odpowiedzialność, wiarygodność i świadectwo życia
 - Plik: `01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md`
-- Status: wersja robocza, 60306 znaków, 35 zagadnień, 5 odsyłaczy SVG, 10 bezpośrednich adresów multimediów (7 YouTube, 3 Vimeo); minimum ilościowe warunkowo osiągnięte, metadane nowych materiałów potwierdzone w indeksie, pełna recenzja, język audio i Moodle otwarte. [Materiał](01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md)
+- Status: wersja robocza, 61700 znaków, 35 zagadnień, 5 odsyłaczy SVG, 10 bezpośrednich adresów multimediów (7 YouTube, 3 Vimeo); minimum ilościowe warunkowo osiągnięte, metadane nowych materiałów potwierdzone w indeksie, pełna recenzja, język audio i Moodle otwarte. Aktualizacja: ocenialna analiza KPK i posługi katechisty. [Materiał](01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md)
 
 #### 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
 - Plik: `01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md`
@@ -70,7 +70,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.1. Pismo Święte — Stary i Nowy Testament
 - Plik: `02_01_pismo_swiete_stary_i_nowy_testament.md`
-- Status: wersja robocza, 71254 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 3 YouTube, 17 indywidualnych stron filmów BibleProject. 03.12.2026 dodano warsztat o przekazie Mk 16, dwa polskie wpisy multimedialne według wykazu wydawcy oraz porównanie wykazu Tanachu w Sefarii z KKK 120. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
+- Status: wersja robocza, 72718 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 3 YouTube, 17 indywidualnych stron filmów BibleProject. 03.12.2026 dodano warsztat o przekazie Mk 16, dwa polskie wpisy multimedialne według wykazu wydawcy oraz porównanie wykazu Tanachu w Sefarii z KKK 120. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. Aktualizacja: alternatywa tekstowa Genesis 1–11 zweryfikowana u wydawcy. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
