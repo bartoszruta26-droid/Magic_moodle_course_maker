@@ -597,6 +597,20 @@ W [wyjaśnieniach Ministerstwa Sprawiedliwości do ustawy o ochronie dzieci](htt
 
 **Przypis techniczny:** W3C WAI, [*Understanding SC 3.3.2: Labels or Instructions*](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions), wyjaśnia sens zrozumiałych etykiet i instrukcji przed wprowadzeniem danych. Sprawdzenie tego kryterium nie zastępuje pełnego audytu dostępności ani testu obiegu zgłoszeń. Obie strony źródłowe odczytano 3.12.2026: stronę Ministerstwa po polsku, objaśnienie W3C WAI po angielsku.
 
+
+#### Akceptacja filmu, instrukcji i zadania bez odtwarzacza
+
+Ocena dydaktyczna i sprawdzenie WCAG to dwa odrębne wyniki. Zamiast wpisu „materiał dostępny” prowadzący zapisuje, **co** rzeczywiście udało się wykonać, **w jakich warunkach** i **czego nie sprawdzono**. [WCAG 2.2, kryteria 1.2.2, 1.2.3 i 1.2.5](https://www.w3.org/TR/WCAG22/#time-based-media) rozróżnia napisy do zsynchronizowanej treści, alternatywę lub audiodeskrypcję na poziomie A w odpowiednim przypadku oraz audiodeskrypcję na poziomie AA. [Objaśnienie 1.2.2 W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html) pomaga zauważyć istotne informacje poza wypowiedziami, np. rozpoznanie mówiącego lub dźwięk zmieniający sens. Ćwiczenie stosuje ten podział do jakości lekcji; nie przypisuje automatycznie wymogu prawnego do każdej organizacji i nie poświadcza pełnej zgodności strony.
+
+| Próba fikcyjna | Co sprawdza | Co zachować jako dowód |
+|---|---|---|
+| Dźwięk wyłączony, obraz dostępny | Czy napisy przekazują sens wypowiedzi i istotną informację pozawerbalną w odpowiednim momencie | Fragment i uzgodniony status „zgodne”, „do poprawy” albo „nie sprawdzono”; same metadane napisów nie wystarczają |
+| Obraz zasłonięty | Czy widać różnicę między zwykłym tekstem wypowiedzi a opisem ważnego elementu obrazu | Przykład pominiętego komunikatu z planszy lub działania, jeśli ma znaczenie dla zadania |
+| Brak programu do odtwarzania lub konta w zewnętrznym serwisie | Czy równoważne zadanie jest możliwe na podstawie tekstu, w tym bez ujawniania prywatnych danych | Jedno poprawne wykonanie testowe na fikcyjnych danych, bez potwierdzania zgodności samego wideo |
+| Awaria kontaktu podstawowego w fikcyjnym formularzu | Czy tekst wskazuje drugi niezależny kontakt i co stanie się ze zgłoszeniem | Wynik przejścia ścieżki bez wysyłania prawdziwych danych i wskazanie miejsca możliwej poprawy |
+
+**Kryterium odbioru zadania:** osoba korzystająca z samego tekstu ma wskazać pierwszy i drugi kontakt, rozróżnić informację, która musi dotrzeć do uprawnionego odbiorcy, od danych zbędnych oraz poprawnie opisać następny krok. Nie otrzymuje niższej oceny za brak dostępu do filmu. Brak jednej litery w podpisie ma inną wagę niż brak informacji o osobie, która przyjmuje zgłoszenie. Pilność problemu zapisuje się według skutku dla uczestnika, nie według rodzaju pliku.
+
 #### Materiał do analizy: polski komunikat o dostępie do wsparcia
 
 [Jest ktoś taki jak 116 111: spokojny, wysłucha, zrozumie](https://www.youtube.com/watch?v=HPVpXuwxY-4) — Ministerstwo Cyfryzacji we współpracy z Fundacją Dajemy Dzieciom Siłę, YouTube, 3.07.2026, polski. Tytuł, wydawcę, adres i opis sprawdzono w publicznym indeksie 3.12.2026; [strona organizatorów kampanii](https://www.gov.pl/web/cyfryzacja/jest-ktos-taki-jak-116-111-rusza-kampania-spoleczna-ministerstwa-cyfryzacji-zachecajaca-mlodych-do-korzystania-ze-wsparcia-specjalistycznego) potwierdza kontekst oraz opis spotu. Wydawca deklaruje wersje z polskim językiem migowym i audiodeskrypcją; nie sprawdzono ich odtworzenia, kompletności ani napisów. Licencji na kopiowanie nie ustalono.
