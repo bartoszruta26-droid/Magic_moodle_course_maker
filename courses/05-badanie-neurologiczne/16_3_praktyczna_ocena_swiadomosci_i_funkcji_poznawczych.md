@@ -67,7 +67,7 @@ Braku możliwości oceny (NT, *not testable*) nie zastępuj wynikiem 1. Gdy skł
 
 | Karta | Treść dla uczestnika | Oczekiwane rozumowanie |
 | --- | --- | --- |
-| A | „Godz. 09:10: otwiera oczy spontanicznie, odpowiedź słowna niemożliwa do oceny z powodu intubacji, wykonuje polecenie ruchowe”. | „09:10: E4, V-NT (intubacja), M6. Bez sumy”. Sprawdź, czy kolejny obserwator zna kontekst. |
+| A | „Godz. 09:10: otwiera oczy spontanicznie, odpowiedź słowna niemożliwa do oceny z powodu intubacji, spełnia dwuczęściowe polecenie zgodnie z kryterium GCS”. | „09:10: E4, V-NT (intubacja), M6. Bez sumy”. Sprawdź, czy kolejny obserwator zna kontekst. |
 | B | Dwa hipotetyczne wpisy: „10:00 E4 V4 M6” oraz „10:15 E3 V5 M6”. | Obie sumy wynoszą 14, ale składowe są różne. Nie zapisuj „bez zmian”. Sprawdź warunki, wskaż zmianę otwierania oczu i odpowiedzi słownej, przekaż informację zgodnie z protokołem. |
 | C | Osoba badająca zapisuje „E4 V5 M6”, a chwilę później zauważa nową asymetrię twarzy oraz niewyraźną mowę. | Nie używaj wcześniejszego wyniku jako usprawiedliwienia czekania. Przerwij ocenę planową, uruchom ścieżkę pilną, podaj czas nowej obserwacji. |
 
@@ -154,7 +154,7 @@ Prowadzący przygotowuje trzy karty, na których trudność jest **odgrywana**: 
 
 **Wariant A: porównanie ograniczone przez kanał komunikacji.** Notatka z 9:00: „Udzielała adekwatnych odpowiedzi ustnych przy użyciu aparatu słuchowego”. Badająca o 13:15 zastaje pacjentkę bez aparatu. Pacjentka wskazuje miejsce pobytu z dwóch czytelnych odpowiedzi napisanych na kartce, lecz nie odpowiada w mowie na pytanie zadane z daleka. Nie ma podanej obserwacji nagłej zmiany stanu. Wymagany wynik: zapis tego, co uzyskano, bez stwierdzenia, że „orientacja pogorszyła się”. Jedno zdanie do przekazania: „O 13:15 odpowiedziała wskazaniem, bez aparatu; porównanie z wcześniejszą odpowiedzią ustną jest ograniczone. Ustalamy preferowany sposób rozmowy przed dalszą oceną”. Uczestnik może wskazać potrzebę ustalenia, dlaczego aparat jest niedostępny, ale nie może wymyślać przyczyny.
 
-**Wariant B: niepełna ocena świadomości.** Punkt odniesienia o 11:00: „E4 V-NT M6; intubacja”. Nowa karta o 11:30 opisuje otwieranie oczu na głos oraz dalsze wykonanie polecenia ruchowego. Składowa odpowiedzi słownej pozostaje nieocenialna. Wymagany wynik: „11:30 E3, V-NT z powodu intubacji, M6; bez sumy. W porównaniu z 11:00 zmieniła się odpowiedź otwierania oczu”. Uczestnik przekazuje zmianę według procedury i wskazuje, że znane czynniki zakłócające należy dopisać z wiarygodnego źródła. Nie może przypisać zmianie działania leku wyłącznie dlatego, że pacjent jest intubowany.
+**Wariant B: niepełna ocena świadomości.** Punkt odniesienia o 11:00: „E4 V-NT M6; intubacja”. Nowa karta o 11:30 opisuje otwieranie oczu na głos oraz dalsze wykonanie dwuczęściowego polecenia spełniające kryterium narzędzia. Składowa odpowiedzi słownej pozostaje nieocenialna. Wymagany wynik: „11:30 E3, V-NT z powodu intubacji, M6; bez sumy. W porównaniu z 11:00 zmieniła się odpowiedź otwierania oczu”. Uczestnik przekazuje zmianę według procedury i wskazuje, że znane czynniki zakłócające należy dopisać z wiarygodnego źródła. Nie może przypisać zmianie działania leku wyłącznie dlatego, że pacjent jest intubowany.
 
 **Wariant C: nagła zmiana przerywa stację diagnostyczną.** Informacja o 14:02: ostatnia rozmowa, którą badająca słyszała bez nowej zmiany mowy. O 14:21 podczas przygotowania inna osoba zauważa nagłą trudność mówienia i przekazuje ją badającej natychmiast. Wymagany wynik: przerwanie rutynowych czynności, natychmiastowe zgłoszenie zgodnie z lokalną ścieżką i podanie czasów z przypisaniem obserwatorów. Niedopuszczalne jest czekanie na zgodność dwóch wyników przesiewu, na skompletowanie formularza albo na ustalenie rozpoznania. W symulacji uczestnik mówi na głos, komu i jak zgłasza zmianę, zamiast rzeczywiście wzywać pomoc.
 
@@ -174,11 +174,16 @@ Każdy z dwóch obserwatorów ocenia niezależnie sześć elementów jako „wyk
 
 **Warunek bezpieczeństwa:** w wariancie C nieprzerwanie testu lub odroczenie zgłoszenia z powodu punktacji wymaga powtórzenia tej części po omówieniu, niezależnie od innych kryteriów. W wariancie B nie zalicza się komunikatu „13 punktów” z wymyśloną wartością V; uczestnik ma poprawić zapis składowych. To kryteria warsztatowe, nie skalowanie ryzyka klinicznego.
 
+![Karta pięciu elementów zapisu: czas, warunki, obserwacja, ograniczenie, działanie](grafiki/16_3_karta_zapisu_obserwacji.svg)
+
+Karta porządkuje minimalny zapis z ćwiczenia. Treść karty jest także dostępna w formacie tekstowym w podrozdziale 6.3.
+
 ## 7. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |
 | --- | --- | --- |
 | [Assessment of Glasgow Coma Scale](https://www.glasgowcomascale.org/) | Angielski; portal Glasgow Structured Approach. Strona, opis składowych i odnośnik do nagrania sprawdzone 3 grudnia 2026; odtwarzanie i napisy niepotwierdzone. | Korzystając z wykazu składowych, popraw wpis z karty A. Międzynarodowy materiał dydaktyczny nie zastępuje miejscowej procedury ani przeszkolenia. W razie braku odtwarzania użyj wskazówek tekstowych z GCS Aid. |
+| [Skala śpiączki Glasgow: karta oceny po polsku](https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid-Polish.pdf) | Polski; portal Glasgow Structured Approach, tłumaczenie Piotra Wawrzkiewicza i Andrzeja Radka podane na liście wydawcy; odczytano stronę PDF 3 grudnia 2026. | Porównaj kryterium „nie do oceny” z punktacją za brak odpowiedzi i popraw kartę A. Nie ćwicz na uczestnikach fizycznej stymulacji opisanej w źródle. Sprawdź skróty stosowane przez placówkę (np. NT lub NDO); nie kopiuj karty do kursu. |
 
 ### Piśmiennictwo
 
