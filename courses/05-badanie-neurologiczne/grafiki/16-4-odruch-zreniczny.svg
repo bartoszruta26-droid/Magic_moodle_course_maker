@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="320" viewBox="0 0 820 320" role="img" aria-labelledby="t d">
+<title id="t">Obustronny odruch źrenic na światło</title>
+<desc id="d">Sygnał z siatkówki oświetlanego oka dociera nerwem drugim do śródmózgowia. Obustronna odpowiedź biegnie z nerwami trzecimi do obu źrenic.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L8 4L0 8Z" fill="#243d57"/></marker></defs>
+<rect width="820" height="320" fill="#fff"/>
+<g fill="#eaf3fa" stroke="#243d57" stroke-width="2">
+<rect x="260" y="12" width="300" height="57" rx="8"/>
+<rect x="260" y="112" width="300" height="62" rx="8"/>
+<rect x="35" y="245" width="335" height="59" rx="8"/>
+<rect x="450" y="245" width="335" height="59" rx="8"/>
+</g>
+<g fill="none" stroke="#243d57" stroke-width="2.5" marker-end="url(#arrow)">
+<path d="M410 69V109"/><path d="M375 174L202 242"/><path d="M445 174L618 242"/>
+</g>
+<g fill="#10243a" text-anchor="middle" font-family="sans-serif" font-size="18">
+<text x="410" y="36">Światło pada na siatkówkę</text><text x="410" y="58">jednego oka</text>
+<text x="468" y="95">nerw II</text>
+<text x="410" y="139">Śródmózgowie</text><text x="410" y="161">połączenia po obu stronach</text>
+<text x="259" y="202">nerw III</text><text x="561" y="202">nerw III</text>
+<text x="202" y="270">Oko oświetlane</text><text x="202" y="292">reakcja bezpośrednia</text>
+<text x="618" y="270">Drugie oko</text><text x="618" y="292">reakcja konsensualna</text>
+</g></svg>
