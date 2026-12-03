@@ -1203,3 +1203,29 @@ Dlaczego liczba zgłoszeń nie jest równoznaczna z potrzebą zdrowotną? Zależ
 ### Bezpieczeństwo
 
 Nie publikuj danych umożliwiających identyfikację mieszkańców małych grup. Diagnoza społeczna nie zastępuje indywidualnej oceny klinicznej.
+
+## 1.12.41. Projektowanie interwencji społeczno-zdrowotnych
+
+### Podstawy
+
+Projektowanie rozpoczyna się od zdefiniowania problemu, populacji, mechanizmu oddziaływania i pożądanego wyniku. Interwencja powinna odpowiadać na przyczynę możliwą do modyfikacji, a nie wyłącznie na widoczny objaw. Należy porównać warianty, w tym brak nowego działania.
+
+### Interpretacja
+
+Teoria zmiany opisuje, dlaczego określone działanie ma doprowadzić do wyniku. Trzeba określić warunki konieczne, możliwe skutki uboczne i bariery wdrożenia. Dowody skuteczności w innym środowisku wymagają oceny przenoszalności.
+
+### Studium przypadku
+
+Program profilaktyczny ma zwiększyć uczestnictwo osób o ograniczonej mobilności. Zamiast dodatkowych plakatów rozważ dostępny transport, mobilny punkt świadczeń lub zmianę godzin. Każdy wariant ma inne koszty, wymagania kadrowe i ryzyka.
+
+### Warsztat
+
+Przygotuj jednostronicowy protokół pilotażu z kryteriami kwalifikacji, celem SMART, harmonogramem, odpowiedzialnością, budżetem i kryteriami przerwania.
+
+### Pytanie kontrolne
+
+Czym różni się mechanizm interwencji od jej formy? Mechanizm wyjaśnia oczekiwany związek przyczynowy, forma określa sposób realizacji.
+
+### Bezpieczeństwo
+
+Nie wdrażaj niesprawdzonych procedur medycznych jako rzekomo skutecznych interwencji. Ustal sposób zgłaszania szkód i właściwą ścieżkę pomocy.
