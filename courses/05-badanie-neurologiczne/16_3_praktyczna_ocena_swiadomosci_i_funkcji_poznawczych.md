@@ -242,12 +242,28 @@ Przy stabilnym czuwaniu wykonanie polecenia nadal zależy od kilku ogniw: dostę
 
 **Ćwiczenie z kluczem.** W zapisie „Nie rozumie, bo nie wykonał ruchu prawą ręką, ale po pokazie wskazał lewą” rozdziel dane od hipotez. Poprawiona notatka: „Nie wykonał polecenia ruchu prawą ręką. Po demonstracji wskazał cel lewą ręką. Zmieniono instrukcję i stronę odpowiedzi; samodzielnego rozumienia polecenia ustnego nie potwierdzono”. Dopytaj o pilność, wcześniejszą sprawność i nowe objawy. Nie stosuj nowego badania jako warunku zgłoszenia świeżej asymetrii.
 
+### 8.3. Polskojęzyczne ćwiczenie z 4AT: oddziel punktację od działania
+
+Użyj [polskiej karty 4AT, wersja 1.0](https://www.the4at.com/wp-content/uploads/2026/07/4AT_Polish_10_PDF.pdf) udostępnionej przez twórców narzędzia.¹⁰ Zacznij od odczytania karty; nie oceniaj z pamięci ani z przekładu przygotowanego na zajęciach. Karta i przewodnik angielski służą do wyjaśniania reguł, a organizacja rzeczywistej oceny zależy od protokołu miejsca i kompetencji. Udostępnienie polskiego tłumaczenia nie jest samo w sobie dowodem walidacji we wszystkich polskich populacjach; kurs nie podaje takich danych bez odrębnego źródła.
+
+Na warsztacie prowadzący udostępnia **fikcyjny** przebieg i źródło informacji, a nie prawdziwy PESEL lub kartę pacjenta. Na kopii szkoleniowej pola danych osobowych zostaw puste. Partner wskazuje, które elementy oceniają aktualną reakcję, a który element zależy także od historii. Dla każdej karty zespół wypowiada dwie osobne odpowiedzi: „co można odnotować według instrukcji” oraz „co zrobić dalej przy takiej pilności”. Różnią się, gdy problem nie daje się rozstrzygnąć samym wynikiem przesiewu.
+
+| Fikcyjna karta | Ujawniane informacje | Wniosek do omówienia |
+| --- | --- | --- |
+| P1. Rozmowa przez chwilę wróciła do normy | Według osoby znającej pacjenta wcześniej tego samego dnia zauważono nową, zmienną trudność w utrzymaniu kontaktu; na stacji osoba odpowiada na część pytań adekwatnie. | Obserwacja z jednej chwili nie unieważnia wywiadu o wcześniejszej zmianie. Zapisz źródła i czasy osobno. Jeśli jest to nowa potencjalnie pilna zmiana, postępuj według lokalnej ścieżki, nie według samej liczby. |
+| P2. Próba bez dostępu językowego | Podano instrukcję w języku słabo znanym pacjentowi, a wykonanie zadania słownego nie powiodło się. Nie ma jeszcze osoby mogącej wiarygodnie podać stan wyjściowy. | Zapisz barierę i brak historii. Odróżnij formalne reguły dotyczące elementu niemożliwego do wykonania od klinicznej interpretacji wyniku pod wpływem bariery językowej. Nie zamieniaj braku rozumienia instrukcji na dowód nowego zaburzenia poznawczego. |
+| P3. Duża zmiana podczas próby | Nowa wyraźna zmiana kontaktu, senność lub nagła niesprawność uniemożliwia dalsze bezpieczne badanie; dostępne są wcześniejsze godziny i punkt odniesienia. | Przerwij rutynową procedurę i uruchom pomoc. Oceniający ma podać obserwację oraz jej czas, nie wymyślać brakujących składowych. Formularz można domknąć zgodnie z zasadami dopiero, gdy nie opóźnia działania. |
+
+**Klucz porównania narzędzi.** W ćwiczeniu oznaczenie nieocenialności GCS służy wyjaśnieniu, dlaczego nie wylicza się sumy. W 4AT niektóre sytuacje braku wykonania mają przewidziany sposób punktacji: sprawdź regułę właściwego elementu, nie stosuj skrótu z GCS. Punktacja 4AT jest przesiewem; ani wynik dodatni sam nie ustanawia rozpoznania, ani wynik niski nie unieważnia niepokojącej historii.⁵˒¹⁰ Zgłoszenie nowego objawu nie wymaga wcześniejszego ukończenia formularza.
+
 ## 9. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |
 | --- | --- | --- |
 | [Assessment of Glasgow Coma Scale](https://www.glasgowcomascale.org/) | Angielski; portal Glasgow Structured Approach. Strona, opis składowych i odnośnik do nagrania sprawdzone 3 grudnia 2026; odtwarzanie i napisy niepotwierdzone. | Korzystając z wykazu składowych, popraw wpis z karty A. Międzynarodowy materiał dydaktyczny nie zastępuje miejscowej procedury ani przeszkolenia. W razie braku odtwarzania użyj wskazówek tekstowych z GCS Aid. |
 | [Skala śpiączki Glasgow: karta oceny po polsku](https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid-Polish.pdf) | Polski; portal Glasgow Structured Approach, tłumaczenie Piotra Wawrzkiewicza i Andrzeja Radka podane na liście wydawcy; odczytano stronę PDF 3 grudnia 2026. | Porównaj kryterium „nie do oceny” z punktacją za brak odpowiedzi i popraw kartę A. Nie ćwicz na uczestnikach fizycznej stymulacji opisanej w źródle. Sprawdź skróty stosowane przez placówkę (np. NT lub NDO); nie kopiuj karty do kursu. |
+| [4AT: polska karta przesiewowa, wersja 1.0](https://www.the4at.com/wp-content/uploads/2026/07/4AT_Polish_10_PDF.pdf) | Polski PDF; portal The 4AT. Sprawdzono stronę pliku oraz oznaczenie wersji 3 grudnia 2026. | Użyj w kartach P1–P3 do odróżnienia obserwacji od historii. Nie wpisuj prawdziwych danych do materiału szkoleniowego. Polskie tłumaczenie nie zastępuje instrukcji, oceny klinicznej ani procedur miejsca. |
+| [Afazja – społeczność Fundacji „Między Słowami”](https://www.youtube.com/watch?v=QBGX7YBPPSc) | Polski materiał opisany w metadanych; kanał Fundacja Między Słowami, YouTube, 3 kwietnia 2014. Metadane i autorstwo według opisu wydawcy sprawdzone 3 grudnia 2026; odtwarzanie, napisy i licencja niepotwierdzone. | Perspektywa społeczności, nie film instruktażowy. Wypisz dwie bariery, które można zmienić w otoczeniu rozmowy; nie diagnozuj uczestników nagrania. Jeśli materiał jest niedostępny, użyj kart zachowań z podrozdziału 5.2. |
 
 ### Piśmiennictwo
 
@@ -264,4 +280,6 @@ Przy stabilnym czuwaniu wykonanie polecenia nadal zależy od kilku ogniw: dostę
 
 9. Edlow BL, Takahashi E, Wu O, et al. [Neuroanatomic connectivity of the human ascending arousal system critical to consciousness and its disorders](https://pmc.ncbi.nlm.nih.gov/articles/PMC3387430/). J Neuropathol Exp Neurol. 2012;71(6):531–546. Badanie pierwotne połączeń strukturalnych; nie procedura kliniczna. Dostęp: 3 grudnia 2026.
 
-**Do rozbudowy 16.3:** pogłębienie opisu funkcjonowania i rozszerzenie polskojęzycznych materiałów oraz recenzja kliniczna i test Moodle przed uznaniem lekcji za ukończoną.
+10. The 4AT. [4AT Polski](https://www.the4at.com/4at-polskie), [polska karta PDF, wersja 1.0](https://www.the4at.com/wp-content/uploads/2026/07/4AT_Polish_10_PDF.pdf). Materiał źródłowy tłumaczenia i punktacji; zakres użycia określa miejscowa procedura. Dostęp: 3 grudnia 2026.
+
+**Do rozbudowy 16.3:** pogłębienie opisu funkcjonowania oraz dalsza kontrola polskojęzycznych materiałów, recenzja kliniczna i test Moodle przed uznaniem lekcji za ukończoną.
