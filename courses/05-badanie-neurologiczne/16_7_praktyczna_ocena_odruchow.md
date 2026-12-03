@@ -1,6 +1,6 @@
 # 16.7. Praktyczna ocena odruchów
 
-> **Pierwsza część robocza do recenzji klinicznej i próbnego importu w Moodle.** Zakres obecnej wersji: stanowisko, bezpieczne porównanie odruchów głębokich, warunki ponownej próby, skala i zapis. Odruchy powierzchowne, objawy piramidowe i klonus wymagają odrębnego uzupełnienia. To materiał dla uczestników nadzorowanych warsztatów, nie instrukcja samodiagnozy.
+> **Wersja robocza do recenzji klinicznej i próbnego importu w Moodle.** Zawiera podstawowy opis odruchów głębokich i powierzchownych, odpowiedzi podeszwowej, klonusu i dokumentacji. Do rozszerzenia pozostają studia przypadków, stacje OSCE i bank pytań. To materiał dla uczestników nadzorowanych warsztatów, nie instrukcja samodiagnozy.
 
 ## 16.7.1. Co oceniamy na stacji
 
@@ -68,6 +68,40 @@ Użyj konwencji określonej w danym protokole i podaj jej nazwę lub legendę. P
 
 **Ćwiczenie:** prowadzący podaje dwa zapisy „kolanowy P 2+, L 0” i „L nie oceniono z powodu obrony bólowej”. Nie są to dwa sposoby powiedzenia tego samego. W pierwszym brak odpowiedzi zgłoszono jako wynik miarodajnej próby zaliczonej według lokalnej konwencji; w drugim tej pewności nie ma. Popraw dokumentację, jeśli nie wiadomo, w jakich warunkach uzyskano zapis „0”. Nie wpisuj dodatkowych stopni dla odruchów, których nie oceniano.
 
+## 16.7.6. Odruch powierzchowny to nie odruch ścięgnisty
+
+Odruch ścięgnisty wiąże się z krótkim rozciągnięciem mięśnia, natomiast próba powierzchowna używa bodźca skórnego i obserwuje inną odpowiedź. Nie stosuj młotka uderzeniowo do stymulacji powierzchownej ani oznaczeń 0–4+ z odruchów głębokich do interpretacji odpowiedzi podeszwowej. [8.4. Odruchy powierzchowne i skórne](8_4_odruchy_powierzchowne_i_skorne.md) i [8.5. Objawy piramidowe](8_5_objawy_piramidowe_i_patologiczne.md) dostarczają podstaw, tutaj ważne jest nazwanie faktycznie widocznego wyniku.
+
+**Brzuszny:** na stacji porównuj dane ze scenariusza lub modelu. Jeśli próba stanowi element uprawnionego badania, warunki obejmują zgodę, prywatność, bezpieczną pozycję i możliwość porównania obszarów. Obserwacja dotyczy odpowiedzi mięśni brzucha na delikatny bodziec skórny; wcześniejszy zabieg, blizna, bolesność lub trudność rozluźnienia mogą ograniczyć ocenę. Brak ruchu w warunkach nieporównywalnych nie jest samodzielnym dowodem ośrodkowego uszkodzenia. Ocenę odruchów intymnych pominięto w stacji kursu.
+
+**Podeszwowy u dorosłych:** obserwuj pozycję palucha oraz reakcję całej kończyny w związku z bodźcem. Szkolona technika korzysta z kontrolowanego bodźca zgodnego z lokalną procedurą, na skórze bez przeciwwskazań do próby. Nie stosuj ostrych przyborów, nie drażnij skóry w celu wymuszenia odpowiedzi i nie powtarzaj po prośbie o przerwę. Starszy podręcznik opisuje szereg technik stymulacji; przywołujemy go po to, by odróżnić typy odpowiedzi i reakcję obronną, nie by przejmować niedostosowane metody.⁴
+
+| Co obserwowano w warunkach stacji | Przykład bezpiecznego zapisu | Ograniczenie interpretacji |
+|---|---|---|
+| Wiarygodna odpowiedź zgięciowa palucha | „Podeszwowy P: odpowiedź zgięciowa w opisanych warunkach” | Nie wyklucza zmian w innych częściach badania |
+| Wyraźny, powtarzalny wyprost palucha w odpowiedzi na oceniany bodziec | „L: obserwowano odpowiedź wyprostną palucha, do zestawienia z innymi objawami” | Wiek i kontekst są istotne; chodzi o dorosłych |
+| Szybkie cofnięcie całej kończyny bez miarodajnej obserwacji palucha | „Podczas bodźca cofnięcie; odpowiedzi palucha nie można ocenić” | Nie nakładaj etykiety dodatni czy ujemny |
+| Brak ruchu palucha pomimo możliwej do oceny próby | „Odpowiedź obojętna w tej próbie”; podaj warunki i ograniczenia | Brak odpowiedzi nie jest tym samym co prawidłowe zgięcie |
+| Brak możliwości bezpiecznej próby | „Nie badano: opatrunek/pauza na prośbę”; podaj stronę | Nie dowodzi zniesienia odpowiedzi |
+
+**Podstawowa pułapka:** Odruchem Babińskiego nie jest każdy ruch palucha do góry, zwłaszcza jeśli nie można odróżnić go od cofnięcia kończyny po bardzo nieprzyjemnym bodźcu. Jednocześnie niewystąpienie wyraźnej odpowiedzi wyprostnej nie wyklucza nieprawidłowości w drogach zstępujących. Ocenę opieraj na zespole danych: ruchu, napięciu, symetrii odruchów, innych oznakach i dynamice objawów. W badaniu Araújo i wsp. zgodność obserwatorów dla prób podeszwowych była ograniczona; nie przenoś podanych tam parametrów na całą populację ani nie wykorzystuj ich jako jedynego progu skierowania.⁵
+
+![Schemat zapisu odpowiedzi podeszwowej: odpowiedź widoczna, ruch obronny z wynikiem niepewnym albo odroczenie próby](grafiki/16-7-odpowiedz-podeszwowa.svg)
+
+**Wersja tekstowa:** Odpowiedź możliwą do oceny opisz słowami (zgięciowa, wyprostna lub brak widocznego ruchu w określonych warunkach). Przy ruchu obronnym zaznacz, że odpowiedź palucha jest niewiarygodna. Przy opatrunku, przerwaniu lub przeciwwskazaniu wpisz „nie badano” z powodem.
+
+## 16.7.7. Klonus: zapis serii, nie nazwiska objawu
+
+Klonus to rytmiczna, mimowolna seria odpowiedzi po rozciągnięciu, częściej oceniana w obrębie stawu skokowego.⁶ Nie należy mylić go z jednym ruchem po bodźcu, nieregularnym cofaniem stopy, drżeniem towarzyszącym wysiłkowi czy niestabilną podporą powodującą mechaniczne kołysanie. Bezpieczna demonstracja na modelu lub obserwacja na nagraniu jest odpowiednia do nauki identyfikowania tych różnic. W rzeczywistym badaniu wymagane są przeszkolenie, ocena przeciwwskazań i miejscowy protokół; w stacji nie wykonuj forsownego ruchu ani powtarzanego prowokowania objawu.
+
+W zapisie podaj stronę, pozycję, to, czy odpowiedź była rytmiczna, oraz czy zakończyła się po kilku ruchach, czy była utrzymywana w obserwowanym warunku. Jeśli można wiarygodnie podać liczbę ruchów, zapisz, na czym oparto liczenie. Nie wprowadzaj uniwersalnej granicy liczby uderzeń dla wszystkich protokołów; interpretacja dotyczy całego badania. Nie wpisuj „brak klonusu”, jeśli na przykład nie wykonano próby z powodu ostrego bólu stawu.⁶
+
+## 16.7.8. Trzy zadania z odpowiedziami
+
+1. **Nierówne warunki porównania.** Po prawej odruch kolanowy widoczny bez wzmocnienia, po lewej po wzmocnieniu, ale stopa po lewej opierała się o podłogę. *Odpowiedź:* opisz osobno podparcie i manewr, popraw pozycję w uzgodnionym bezpiecznym wariancie. Na podstawie tych danych nie kwalifikuj pewnej asymetrii neurologicznej.
+2. **Przestraszona osoba cofa nogę.** W zapisie poprzedniej próby widnieje „paluch +”, a nastąpiło szybkie cofnięcie całej nogi bez dobrej obserwacji palucha. *Odpowiedź:* jakość nie pozwala potwierdzić odpowiedzi wyprostnej; opisz ruch obronny i nie forsuj. Uzupełnienie musi wynikać z miarodajnego badania, nie z etykiety w notatce.
+3. **Nowe trudności ruchowe.** Osoba podczas rozmowy nagle zgłasza osłabienie po jednej stronie i trudność w mówieniu. *Odpowiedź:* nie kończ stacji odruchów, uruchom pomoc.² Przypominanie sobie, jaka jest typowa symetria odruchów, nie poprawia bezpieczeństwa, jeśli opóźnia przekazanie.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Odruchy głębokie kończyny górnej, wersja demonstracyjna](https://neurologicexam.med.utah.edu/adult/html/motor_normal.html#04). University of Utah, NeuroLogic Examination. Wydawca opisuje wybrane odruchy i podaje własną legendę skali. Na stacji porównaj przede wszystkim sposób podparcia, obserwacji i identyczność warunków, nie przepisuj legendy do innego protokołu.
@@ -80,3 +114,6 @@ Oba adresy i tytuły sprawdzono 4 grudnia 2026 r. czasu polskiego. Angielski opi
 1. Walker HK. Deep tendon reflexes. W: Walker HK, Hall WD, Hurst JW, red. Clinical Methods: The History, Physical, and Laboratory Examinations. 3 wyd. Boston: Butterworths; 1990. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK396/). Podręcznik techniki.
 2. Ministerstwo Zdrowia, Narodowy Fundusz Zdrowia. Niespodziewany udar [Internet]. [Pacjent.gov.pl](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar).
 3. Manschot S, van Passel L, Buskens E, Algra A, van Gijn J. Mayo and NINDS scales for assessment of tendon reflexes: between observer agreement and implications for communication. J Neurol Neurosurg Psychiatry. 1998;64(2):253–255. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC2169960/). Badanie zgodności, nie współczesna instrukcja kliniczna.
+4. Walker HK. The plantar reflex. W: Walker HK, Hall WD, Hurst JW, red. Clinical Methods: The History, Physical, and Laboratory Examinations. 3 wyd. Boston: Butterworths; 1990. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK397/). Opis typu odpowiedzi i ruchu obronnego; techniki historyczne nie stanowią instrukcji stanowiska.
+5. Araújo R, Firmino-Machado J, Correia P, Leitão-Marques M, Carvalho J, Silva M, et al. The plantar reflex: a study of observer agreement, sensitivity, and observer bias. Neurol Clin Pract. 2015;5(4):309–316. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29443235/).
+6. Zimmerman B, Hubbard JB. Clonus. StatPearls [Internet]. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30521283/). Źródło opisu zjawiska, nie instrukcja postępowania dla pacjenta.
