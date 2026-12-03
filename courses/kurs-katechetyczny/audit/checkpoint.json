@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "course": "kurs-katechetyczny",
+  "lastUpdatedUtc": "2026-12-03",
+  "branch": "katecheza-0111-0201-20261201",
+  "pr": 122,
+  "verifiedContentHead": "6fbac8ace8d2434c155c860ce902846741e0c612",
+  "run": {
+    "mode": "NATIVE",
+    "autopilotVersion": "0.39.5-2",
+    "budgetMinutes": 30,
+    "maxTasks": 30,
+    "giftValidated": 46
+  },
+  "next": [
+    {
+      "id": "KAT-02-02-HIST",
+      "work": "Uzupełnić 2.2: przekaz w liturgii, teksty Ojców poza Ireneuszem, więcej przypadków i zweryfikowanych mediów.",
+      "state": "READY"
+    },
+    {
+      "id": "KAT-122-MOODLE",
+      "work": "Sprawdzić import czterech GIFT oraz render lekcji, gdy dostępna będzie autoryzowana instancja próbna.",
+      "state": "WAITING_FOR_TEST_INSTANCE"
+    },
+    {
+      "id": "KAT-122-MEDIA",
+      "work": "Sprawdzić odtwarzanie, napisy i licencje pozycji 1.11, 1.12, 2.1 i 2.2.",
+      "state": "READY"
+    }
+  ],
+  "commits": [
+    "48821b8354eae285981ca7aad4eac84eb95b0962",
+    "c2fb104795a8ab6d9d629dac3de4fa8802b4837e",
+    "a9cb2cfd9d88f76ea6a199cbbdaf38b4c5156148",
+    "73fafb44293c5e6a67284c0f36928cf619f2c2b4",
+    "27381bc092d6c743403d860f845d4a704da688ca",
+    "e2607f5428d74efb6efbec15bc4ddb0dbfa24a0d",
+    "f4e8304f098f94f530f49008fec581d5733da1bd",
+    "6fbac8ace8d2434c155c860ce902846741e0c612"
+  ],
+  "references": [
+    "course.md",
+    "audit/rejestr_multimediow.md",
+    "audit/2026-12-03-v6.md"
+  ]
+}
