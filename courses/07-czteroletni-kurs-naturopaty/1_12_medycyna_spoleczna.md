@@ -1083,3 +1083,38 @@ Czy skierowanie do pomocy społecznej kończy odpowiedzialność za uzgodniony p
 ### Bezpieczeństwo
 
 Nie uzależniaj pomocy od przyjęcia niepotrzebnych preparatów ani od ujawnienia danych niezwiązanych z celem.
+
+## 1.12.37. Opieka środowiskowa
+
+### Podstawy
+
+Opieka środowiskowa organizuje wsparcie w miejscu życia osoby i w jej społeczności. Obejmuje działania medyczne, rehabilitacyjne i społeczne realizowane przez właściwe podmioty. Jej celem jest ciągłość i możliwie największa samodzielność.
+
+### Interpretacja
+
+Ryzyko fragmentacji rośnie, gdy wielu wykonawców działa bez wspólnego planu. Koordynacja wymaga ustalenia odpowiedzialności, sposobu wymiany informacji i kryteriów eskalacji.
+
+### Studium przypadku
+
+Osoba po wypisie ze szpitala otrzymuje sprzeczne instrukcje. Ustal źródło dokumentów, przekaż rozbieżności odpowiedzialnemu zespołowi i potwierdź uzgodniony plan.
+
+### Warsztat
+
+Stwórz kartę koordynacji wizyt z celami funkcjonalnymi, kontaktami i terminem ponownej oceny.
+
+### Pytanie kontrolne
+
+Dlaczego liczba wizyt domowych nie wystarcza do oceny efektu? Nie mówi, czy poprawiło się funkcjonowanie lub bezpieczeństwo.
+
+### Bezpieczeństwo
+
+Nie zmieniaj zaleceń lekarskich samodzielnie. Wizyta domowa wymaga zgody, poszanowania prywatności i zasad bezpieczeństwa.
+
+```mermaid
+flowchart TD
+ A[Potrzeba osoby] --> B[Ocena funkcjonalna i społeczna]
+ B --> C[Uzgodniony plan]
+ C --> D[Właściwi wykonawcy]
+ D --> E[Kontrola wyników]
+ E --> B
+```
