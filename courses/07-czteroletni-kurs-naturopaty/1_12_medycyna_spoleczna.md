@@ -1321,3 +1321,29 @@ flowchart TD
  D --> E[Analiza efektów i szkód]
  E --> F[Interpretacja niepewności]
 ```
+
+## 1.12.45. Ocena ekonomiczna
+
+### Podstawy
+
+Ocena ekonomiczna porównuje koszty i konsekwencje alternatywnych działań. Analiza kosztów i efektów stosuje naturalną jednostkę wyniku, analiza kosztów i użyteczności może wykorzystywać QALY, a analiza kosztów i korzyści wyraża konsekwencje w wartościach pieniężnych. Perspektywa określa, które koszty uwzględniamy.
+
+### Interpretacja
+
+Przyrostowy współczynnik kosztów i efektów ICER oblicza się jako różnicę kosztów podzieloną przez różnicę efektów. Jeżeli program A kosztuje 120 000 zł i daje 60 dodatkowych ukończonych cykli profilaktyki, a B kosztuje 90 000 zł i daje 40 takich cykli, koszt przyrostowy wynosi 1500 zł za dodatkowy ukończony cykl. To wynik procesowy, nie automatycznie korzyść kliniczna.
+
+### Studium przypadku
+
+Organizator wybiera między stacjonarnym a mobilnym punktem edukacji. Mobilność zwiększa koszty transportu, ale może ograniczyć koszty ponoszone przez uczestników. Wynik zależy od perspektywy i zasięgu.
+
+### Warsztat
+
+Przygotuj analizę wrażliwości dla zmiany kosztów personelu i liczby uczestników o 20%. Oddziel koszty stałe od zmiennych i uzasadnij horyzont czasowy.
+
+### Pytanie kontrolne
+
+Czym różni się analiza wpływu na budżet od oceny efektywności kosztowej? Pierwsza bada wykonalność finansową, druga relację dodatkowych kosztów do efektów.
+
+### Bezpieczeństwo
+
+Nie uzależniaj wartości człowieka od wyniku ekonomicznego. Uwzględnij sprawiedliwość dostępu i niepewność oszacowań.
