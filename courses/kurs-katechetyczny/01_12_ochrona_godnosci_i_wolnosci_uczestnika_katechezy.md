@@ -313,6 +313,23 @@ Uczestnictwo w kursie nie jest automatycznie zgodą na publikację fotografii w 
 
 Dostępność nie ogranicza się do podjazdu lub napisów. Uczestnik może potrzebować krótszych poleceń, dodatkowego czasu, przewidywalnego planu zajęć albo alternatywnej formy odpowiedzi. Dostosowanie sposobu wykonania zadania nie musi oznaczać obniżenia wymagań merytorycznych. Wymaganie powinno dotyczyć kompetencji będącej celem lekcji, a nie przypadkowej sprawności technicznej.
 
+#### Warsztat: dostępny materiał cyfrowy bez obniżenia wymagań
+
+[Accessible digital textbooks to achieve the dream of quality inclusive education](https://www.youtube.com/watch?v=_4JN7s0dz9s) — UNICEF Paraguay, YouTube, 24.01.2025. Według opisu wydawcy film przedstawia pilotaż dostępnych podręczników w szkole Medalla Milagrosa w Paragwaju. Metadane angielskie; język audio, napisy i licencja niepotwierdzone. Tytuł, wydawca, data, adres oraz opis sprawdzone w indeksie 3.12.2026; odtwarzanie i pełna recenzja niezweryfikowane. Materiał instytucjonalny z kontekstu zagranicznego, nie stanowi dowodu skuteczności konkretnej metody katechetycznej ani wykładni polskiego prawa.
+
+Źródło do porównania: UNICEF, [Universal Design for Learning and Accessible Digital Textbooks](https://www.unicef.org/lac/en/universal-design-learning-and-accessible-digital-textbooks), wersja angielska, sprawdzono stronę 3.12.2026. Podejście edukacyjne polega na planowaniu różnych sposobów dostępu do tego samego materiału. W katechezie nie należy mylić dostosowania formy z ograniczeniem treści ani oceniać niepełnosprawności jako braku wiary.
+
+**Zadanie:** Przygotuj jedną kartę pracy o chrzcie w trzech równoważnych formach: tekst z logicznymi nagłówkami, tekst do odczytu głosowego z opisem ilustracji oraz zestaw prostych poleceń. Każda wersja ma sprawdzać to samo: rozróżnienie znaku sakramentalnego i jego znaczenia. Nie wymagaj ujawniania diagnozy w grupie. Zaproponuj alternatywę odpowiedzi ustnej, pisemnej lub wspomaganej komunikacją.
+
+| Kryterium odbioru | Sposób sprawdzenia przez katechetę |
+|---|---|
+| Równoważność celów | Porównanie trzech wersji z tym samym kluczem merytorycznym |
+| Dostęp do informacji wizualnej | Kontrola opisu tekstowego bez odwoływania się wyłącznie do koloru |
+| Samodzielna nawigacja | Próba przejścia po nagłówkach i elementach interaktywnych bez myszy |
+| Dobrowolność dostosowania | Uczestnik może wybrać formę bez publicznego uzasadnienia medycznego |
+
+Wynik warsztatu stanowi propozycję metodyczną, a nie formalny certyfikat zgodności WCAG; rzeczywisty materiał w Moodle wymaga odrębnego sprawdzenia z użytkownikami i technologiami wspomagającymi.
+
 ### 17. Reakcja na upokorzenie w grupie
 
 **Rozwinięcie specjalistyczne:** Reakcja na upokorzenie powinna zatrzymać zachowanie bez odtwarzania przemocy w formie publicznego zawstydzenia sprawcy. Prowadzący nazywa naruszoną zasadę, zapewnia osobie pokrzywdzonej możliwość bezpiecznego wycofania się i ustala dalszy tryb. Nie wymaga natychmiastowego przebaczenia jako warunku zakończenia sprawy. Działania wychowawcze wobec sprawcy nie zastępują ochrony osoby pokrzywdzonej ani obowiązków zgłoszeniowych.
@@ -633,10 +650,14 @@ Kanał powinien być zrozumiały również dla dziecka i osoby z ograniczeniami 
 
 Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych twierdzeń; nie oznaczają pełnej recenzji naukowej.
 
+### Materiały audiowizualne i źródła internetowe
+
+Kontrola 3.12.2026: w zagadnieniu 16 dodano film UNICEF Paraguay i źródło opisujące projektowanie uniwersalne w edukacji. Materiały wraz z zadaniami są umieszczone przy zagadnieniach. Pełny odsłuch pozostaje otwarty.
+
 ### Stan jakości — audyt 2026-12-02
 
 - **Stan pliku:** aktualne liczniki znajdują się w spisie treści kursu; 31 numerowanych zagadnień, co najmniej 10 tabel, 3 schematy Mermaid i 5 grafik SVG.
-- **Materiały:** 10 unikatowych bezpośrednich adresów publikacji (YouTube: 5, Vimeo: 5, indywidualne strony filmów BibleProject: 0). Licznik adresów nie jest dowodem pełnej recenzji ani odrębności treści nagrań. Nowe metadane sprawdzono 02.12.2026 w publicznym indeksie; pełny odsłuch, napisy i licencje pozostają otwarte. Osiągnięto ilościowy próg adresów, nie zatwierdzono publikacji.
+- **Materiały:** 11 unikatowych bezpośrednich adresów publikacji (YouTube: 6, Vimeo: 5, indywidualne strony filmów BibleProject: 0). Licznik adresów nie jest dowodem pełnej recenzji ani odrębności treści nagrań. Nowe metadane sprawdzono 02.12.2026 w publicznym indeksie; pełny odsłuch, napisy i licencje pozostają otwarte. Osiągnięto ilościowy próg adresów, nie zatwierdzono publikacji.
 - **Objętość:** próg 50 000 znaków całego pliku osiągnięty; nie oznacza to niezależnej recenzji ani pomiaru wyłącznie tekstu merytorycznego.
 - **Źródła i multimedia:** metadane, dostępność, dokładne odniesienia do tez i prawa autorskie wymagają kontroli; nie oznaczono pełnej recenzji jako ukończonej.
 - **Walidacja techniczna:** nie uruchomiono importu Moodle, kontroli SVG w przeglądarce ani renderingu wszystkich diagramów Mermaid.
