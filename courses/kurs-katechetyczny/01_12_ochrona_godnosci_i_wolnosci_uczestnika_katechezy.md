@@ -597,51 +597,75 @@ Pod tekstem organizator wpisuje **dwa działające kontakty**, sposób rozmowy b
 
 **Warsztat 1: Godność osoby.** Przeanalizuj regulamin zajęć pod kątem języka stygmatyzującego. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 1:** Jak wyjaśnić zagadnienie „Godność osoby” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 1:** Regulamin określa osoby z trudnościami jako «problemowych uczniów». Jak ująć kwestię bez oceniania osoby?
+
+**Klucz:** Nazwij konkretną barierę lub zachowanie i potrzebne działanie, np. «uczestnik może potrzebować wydłużenia czasu albo spokojnego miejsca». Nie przypisuj cech człowiekowi na podstawie trudności organizacyjnej.
 
 **Warsztat 2: Wolność sumienia.** Zaprojektuj ćwiczenie o sumieniu oparte na fikcyjnym kazusie. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 2:** Jak wyjaśnić zagadnienie „Wolność sumienia” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 2:** Jak sprawdzić, czy uczeń rozumie wolność sumienia, nie wymagając od niego opowieści o prywatnych przekonaniach?
+
+**Klucz:** Daj fikcyjny przypadek dotyczący odmowy udziału w praktyce. Oceniaj wskazanie zasady i uzasadnienie, nie deklarację ucznia.
 
 **Warsztat 3: Prawa dziecka.** Przygotuj dostosowaną do wieku informację o prawie zgłoszenia problemu. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 3:** Jak wyjaśnić zagadnienie „Prawa dziecka” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 3:** Dziecko zna jedno nazwisko dorosłego z kursu, a sprawa dotyczy właśnie tej osoby. Jaką zmianę trzeba wprowadzić?
+
+**Klucz:** Dodać zrozumiały, działający kontakt do niezależnego odbiorcy i alternatywę bez logowania. Art. 12 i 19 Konwencji uzasadniają wysłuchanie i ochronę, a nie obowiązek samodzielnego szukania pomocy przez dziecko.
 
 **Warsztat 4: Ochrona przed przemocą.** Przećwicz neutralny zapis faktów bez sugerowania odpowiedzi dziecku. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 4:** Jak wyjaśnić zagadnienie „Ochrona przed przemocą” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 4:** Czym różni się neutralny zapis zgłoszenia od rozpoczynania prywatnego dochodzenia?
+
+**Klucz:** Zapis oddziela własne obserwacje, relację i dalsze kroki. Nie wypełnia luk domysłami, nie nakłania do powtarzania szczegółów i kieruje sprawę do właściwego trybu według pilności.
 
 **Warsztat 5: Granice kontaktu.** Opracuj zasady komunikacji grupowej i indywidualnej. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 5:** Jak wyjaśnić zagadnienie „Granice kontaktu” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 5:** Prowadzący proponuje dalszą rozmowę z dzieckiem przez prywatny profil w mediach społecznościowych. Co porównać?
+
+**Klucz:** Porównaj z zasadami komunikacji organizatora, przejrzystością kanału i uzgodnioną dostępnością. Nie wymagaj prywatnego kontaktu, jeżeli istnieje oficjalna, odpowiednio chroniona droga.
 
 **Warsztat 6: Dane osobowe.** Zredukuj formularz rejestracji do danych niezbędnych. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 6:** Jak wyjaśnić zagadnienie „Dane osobowe” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 6:** Które pole usuniesz najpierw: «imię do listy obecności» czy «opisz szczegóły swojego życia duchowego»?
+
+**Klucz:** Zakwestionuj pole wymagające intymnych informacji, jeśli organizator nie wykazał celu i niezbędności. Art. 5 i 9 RODO pomagają ocenić potrzebę ograniczenia zakresu i szczególnej ochrony, ale nie rozstrzygają podstawy prawnej bez faktów.
 
 **Warsztat 7: Dostępność.** Przygotuj tekstową alternatywę diagramu i sprawdź kolejność nagłówków. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 7:** Jak wyjaśnić zagadnienie „Dostępność” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 7:** Diagram w PDF jest jedynym miejscem z informacją, gdzie zgłosić problem. Jak przetestujesz rozwiązanie?
+
+**Klucz:** Podaj tę samą instrukcję jako czytelny tekst. Osoba testowa bez obrazu ma wskazać pierwszy i drugi kontakt; na stronie sprawdź także kolejność nawigacji klawiaturą i etykiety.
 
 **Warsztat 8: Ocena bez upokorzenia.** Zamień trzy oceny personalne na komentarze do konkretnych zadań. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 8:** Jak wyjaśnić zagadnienie „Ocena bez upokorzenia” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 8:** Jak zamienić komentarz «nie jesteś wystarczająco zaangażowany» w użyteczną ocenę?
+
+**Klucz:** Wskaż obserwowalny element pracy, np. «w porównaniu zabrakło drugiego źródła», i następny krok. Nie oceniaj intencji, pobożności ani wartości człowieka.
 
 **Warsztat 9: Prawo do skargi.** Zaprojektuj mapę zgłoszeń z alternatywną drogą kontaktu. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 9:** Jak wyjaśnić zagadnienie „Prawo do skargi” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 9:** Jak sprawdzić, czy ścieżka skargi na kierownika jest rzeczywiście niezależna?
+
+**Klucz:** Wykonaj symulację bez danych prawdziwych. Zweryfikuj, kto otrzymał zgłoszenie, kto może je zobaczyć i czy osoba zainteresowana nie zarządza obiegiem. Ustal bezpieczny sposób odpowiedzi.
 
 **Warsztat 10: Granice pomocy duchowej.** Rozpoznaj właściwe skierowanie w trzech fikcyjnych sytuacjach. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 10:** Jak wyjaśnić zagadnienie „Granice pomocy duchowej” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 10:** Dlaczego rozmowa duszpasterska nie wystarcza jako jedyna odpowiedź na bezpośrednie zagrożenie?
+
+**Klucz:** To inny cel i zakres kompetencji. Najpierw uruchom właściwą ścieżkę pomocy; ewentualne wsparcie duszpasterskie nie zastępuje działań ochronnych.
 
 **Warsztat 11: Dobrowolność świadectwa.** Przygotuj alternatywne zadanie oparte na tekście źródłowym. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 11:** Jak wyjaśnić zagadnienie „Dobrowolność świadectwa” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 11:** Jaką równoważną formę pracy zaproponujesz osobie, która nie chce składać świadectwa osobistego?
+
+**Klucz:** Analizę publicznego źródła lub fikcyjnego przypadku ocenianą według tych samych kryteriów merytorycznych. Wybór formy nie może automatycznie obniżać oceny.
 
 **Warsztat 12: Audyt organizacyjny.** Opracuj kwartalną kartę kontroli i przypisz odpowiedzialność za poprawki. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 12:** Jak wyjaśnić zagadnienie „Audyt organizacyjny” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 12:** Jak odróżnisz audyt skuteczności ochrony od odhaczenia, że procedura istnieje?
+
+**Klucz:** Przypisz osoby odpowiedzialne i dowody z prób działania: np. dostępność drugiego kanału, bezpieczną odpowiedź i potwierdzoną naprawę. Wynik wpisz wraz z datą i zakresem próby.
 
 
 ## 4. Przebieg źródłowy i kontrolny
