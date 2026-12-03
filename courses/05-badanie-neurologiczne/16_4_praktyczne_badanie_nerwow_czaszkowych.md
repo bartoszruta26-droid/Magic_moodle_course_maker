@@ -92,6 +92,44 @@ Zapytaj, kiedy zaczęło się dwojenie, czy zmienia się z kierunkiem patrzenia 
 2. **Nagły „ciemny obraz” jednym okiem.** W trakcie oczekiwania na ćwiczenie osoba wcześniej widząca zgłasza nową bezbolesną utratę widzenia w jednym oku. Czy najpierw ukończyć stację? **Klucz:** nie. Przerwij, eskaluj zgodnie z procedurą, wskaż stronę, dynamikę i czas; nie próbuj potwierdzać konkretnej przyczyny ćwiczeniem [3,5].
 3. **Zapis niepełny.** Kolega wpisuje „źrenice prawidłowe, III bez odchyleń”, ale zbadał światłem tylko stronę prawą. Jak poprawić wpis? **Klucz:** zanotuj warunki, stronę bodźca i obserwowaną źrenicę; rozróżnij reakcję zaobserwowaną od niezbadanej, a zakres ruchu oczu od odruchu na światło. Nie uzupełniaj po fakcie danych, których nie widziałeś.
 
+## 16.4.8. Nerw V: czucie twarzy i ruch żuchwy
+
+Porównaj czucie lekkiego dotyku w okolicach czoła (V1), policzka (V2) i bródki (V3). Kąt żuchwy nie jest dobrym izolowanym punktem dla V3, bo czucie skóry w tej okolicy może pochodzić z nerwów szyjnych. Uczelniane demonstracje rozdzielają składowe czuciową i ruchową [1,2]. Pokaż, jakiego dotyku się spodziewać. Następnie przy zamkniętych oczach osoby porównaj łagodne bodźce w symetrycznych punktach, zmieniając kolejność stron i unikając sugerowania odpowiedzi. Najpierw zapytaj, czy dotyk był wyczuwalny, potem, czy był podobny. Przy bólu nie dociskaj i nie powtarzaj bolesnego bodźca. Zapis „lekki dotyk na policzku po lewej słabszy w trzech porównaniach, czoło i bródka bez zgłaszanej różnicy” mówi więcej niż „V2 dodatni”.
+
+Część ruchową rozpocznij od obserwacji otwierania ust w dogodnym zakresie. Przy zgodzie i braku bólu można porównać napięcie żwaczy podczas łagodnego zaciśnięcia zębów. Ból stawu skroniowo-żuchwowego, ograniczenie po zabiegu, problemy stomatologiczne i brak zrozumienia polecenia podważają porównanie. Nierówny tor żuchwy odnotuj jako obserwację, nie rozpoznanie.
+
+**Odruch rogówkowy: tylko rozumienie łuku.** W uproszczeniu V1 stanowi ramię doprowadzające, a VII odpowiada za reakcję mrugania [1,2]. Ocenę kontaktową pozostaw osobom z odpowiednimi kwalifikacjami i wskazaniem. Kursant analizuje opis lub demonstrację, nie dotyka rogówki, nie dmucha w oko kolegi i nie wyciąga wniosków z przypadkowego mrugnięcia po zbliżeniu ręki.
+
+## 16.4.9. Nerw VII: mimika w spoczynku i podczas ruchu
+
+Obserwuj twarz przed wydaniem polecenia: ustawienie powiek, fałdy nosowo-wargowe, kąciki ust oraz symetrię spontanicznej mimiki. Potem poproś o uniesienie brwi, zamknięcie oczu, pokazanie zębów lub uśmiech oraz nadęcie policzków, jeżeli jest to dobrze tolerowane. Nie odciągaj na siłę zamkniętej powieki. Wcześniejszy zabieg, ból, wcześniejsze porażenie lub asymetria wyjściowa potrafią zmienić obraz bez nowego ubytku.
+
+| Obserwacja w stacji | Jak ją rozwinąć | Czego unikać |
+|---|---|---|
+| Uśmiech niesymetryczny, obie brwi unoszą się podobnie | Porównaj stan wyjściowy, spontaniczną mimikę i nowe objawy mowy lub kończyn | Wnioskowania o przyczynie wyłącznie na podstawie czoła |
+| Niedomykanie powieki i słabszy ruch kącika po tej samej stronie | Zapisz konkretne ruchy, stronę i dynamikę, przekaż informację o niedomykaniu | Uznania obrazu za pewne porażenie Bella bez dalszej oceny |
+| Osoba wykonuje ruch inaczej po pokazaniu polecenia | Porównaj warunki i ustal, czy instrukcja była zrozumiana | Wpisania pierwszej odpowiedzi jako deficytu bez adnotacji |
+| Mięśnie twarzy działają asymetrycznie tylko przy bólu | Opisz ból i okoliczności, nie zwiększaj oporu | Różnicowania bólu, osłabienia i wysiłku na podstawie jednej próby |
+
+Klasyczny wzorzec z przewagą zjawisk w dolnej połowie twarzy może nasunąć hipotezę o zajęciu dróg ośrodkowych. Osłabienie mięśni górnej i dolnej części po jednej stronie wskazuje na inny wzorzec, ale zależność ma wyjątki: zmiana w pniu może przypominać obraz obwodowy [2]. Nie opóźniaj postępowania nagłego z powodu poprawnego marszczenia czoła albo braku pełnej asymetrii [3]. Ocena smaku nie jest rutynowym elementem tej stacji; omawia się ją na podstawie wywiadu i demonstracji, bez przygotowywania prób z nieznanymi substancjami.
+
+## 16.4.10. Nerw VIII: słuch i objawy przedsionkowe to różne domeny
+
+Przy podejrzeniu ubytku słuchu najpierw ustal stronę i czas początku, zapytaj o aparat słuchowy, szum, ból, wyciek i wcześniejszy wynik audiometrii, jeżeli jest dostępny. W czasie wywiadu ogranicz hałas i zapewnij widoczność twarzy; podczas samej próby słuchowej odnotuj, czy odczytywanie z ust mogło pomagać w odpowiedzi. Dokumentuj, czy próbę wykonano w typowej dla osoby konfiguracji aparatu czy bez niego.
+
+**Próby stroikowe na stanowisku nadzorowanym.** Weber dotyczy lateralizacji dźwięku; Rinne porównuje przewodnictwo powietrzne z kostnym po tej samej stronie. Przy demonstracji korzysta się z kamertonu przeznaczonego do prób słuchowych, a nie z przypadkowego przedmiotu. W notatce zapisz dosłownie: „Weber w lewo; po lewej BC > AC; po prawej AC > BC”, zamiast „dodatni na obie strony”. AC oznacza przewodnictwo powietrzne, BC kostne. Wyniki obu prób interpretuje się wspólnie i z wywiadem [1,2].
+
+| Wzorzec orientacyjny | Co można rozważyć | Pułapka |
+|---|---|---|
+| Weber bez lateralizacji; AC > BC po obu stronach | Brak wykazanej asymetrii w tych próbach | Nie wyklucza symetrycznego ubytku słuchu |
+| Weber ku uchu gorzej słyszącemu; po tej stronie BC > AC | Możliwa składowa przewodzeniowa | Sam kamerton nie identyfikuje jej przyczyny ani wielkości ubytku |
+| Weber ku uchu lepiej słyszącemu; AC > BC po obu stronach | Możliwy asymetryczny ubytek odbiorczy | Taki Rinne nie odróżnia słuchu prawidłowego od niedosłuchu odbiorczego |
+| Wyniki nie układają się w spójny obraz | Rozważ trudność techniczną, ciężki lub mieszany ubytek; potrzebna ocena specjalistyczna | Dźwięk przewodzony przez kość może docierać do drugiego ucha i mylić interpretację |
+
+Nagłego niedosłuchu nie odsyłaj do odległej, rutynowej kontroli tylko dlatego, że wynik kamertonu jest niejasny. NICE zaleca natychmiastowe skierowanie dorosłych z niedawną nagłą utratą słuchu niewyjaśnioną przyczyną zewnętrzną lub ucha środkowego; podane tam progi i miejsca przyjęcia dotyczą systemu brytyjskiego [7]. W polskiej placówce korzystaj z dostępnej pilnej ścieżki, a przy podejrzeniu udaru z lokalnego trybu alarmowego [3]. Nie wykonuj w warunkach warsztatu otoskopii bez zapewnionych kompetencji, sprzętu, higieny i zgody.
+
+**Część przedsionkowa.** Zapytaj o dynamikę: stałe objawy czy odrębne napady, początek, zależność od zmiany pozycji, możliwość siedzenia i chodzenia, towarzyszące dwojenie lub zaburzenia mowy. Słowo „zawroty” nie zastępuje opisu czasu i wyzwalaczy. Przy wyraźnej niestabilności nie każ osobie samodzielnie wstawać. Samo rozpoznanie oczopląsu w filmie nie daje uprawnienia do interpretacji HINTS. Amerykańskie wytyczne GRACE-3 odnoszą HINTS do właściwie dobranej grupy pacjentów z ostrym zespołem przedsionkowym i oczopląsem oraz do klinicystów odpowiednio przeszkolonych [8]. Nie jest to sposób domowego wykluczania udaru.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i opisów wydawcy: 3 grudnia 2026 r. Materiały używane przez odnośnik, nie kopiowane. Odtwarzanie i napisy dla poszczególnych nagrań nie zostały potwierdzone. Uczestnik może wykonać zadanie bez filmu, korzystając z tabel i ćwiczeń w rozdziale.
@@ -110,3 +148,5 @@ Sprawdzenie adresów i opisów wydawcy: 3 grudnia 2026 r. Materiały używane pr
 4. Johnson LN, Baloh FG. The accuracy of confrontation visual field test in comparison with automated perimetry. J Natl Med Assoc. 1991;83(10):895–8. Dostęp: https://pubmed.ncbi.nlm.nih.gov/1800764/.
 5. Mac Grory B, Schrag M, Biousse V, Furie KL, Gerhard-Herman M, Lavin PJ, i wsp. Management of Central Retinal Artery Occlusion: A Scientific Statement From the American Heart Association. Stroke. 2021;52(6):e282–94. doi:10.1161/STR.0000000000000366.
 6. Patel RD, Burdon MA. Isolated third cranial nerve palsies-modern management principles. Eye (Lond). 2022;36:460–1. doi:10.1038/s41433-020-01349-1.
+7. National Institute for Health and Care Excellence. Hearing loss in adults: assessment and management. NG98. Recommendations [Internet]. [cyt. 2026 gru 3]. Dostęp: https://www.nice.org.uk/guidance/ng98/chapter/recommendations.
+8. Edlow JA, Carpenter C, Akhter M, Khoujah D, Marcolini E, Meurer WJ, i wsp. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department. Acad Emerg Med. 2023;30(5):442–86. doi:10.1111/acem.14728.
