@@ -25,7 +25,7 @@
 ~Odrzuca zapis tekstowy, gdy nie rozstrzyga całej historii.
 }
 
-::KAT_02_01_05 Lament i sentencja::Czy skarga w psalmie i sentencja w Księdze Przysłów spełniają tę samą funkcję? {
+::KAT_02_01_05 Lament i sentencja::Jak porównać funkcję skargi w psalmie z funkcją sentencji w Księdze Przysłów? {
 ~Uznaje wszystkie gatunki za tę samą formę prawnego nakazu.
 ~O różnicy wnioskuje wyłącznie z długości ustępu.
 =Rozpoznaje adresata, sytuację i funkcję każdego gatunku, wykazując je w tekście.#Nie. Wskaż adresata i sytuację modlącego się w psalmie, a w sentencji cel pouczenia. Funkcję uzasadnij słowami wybranego ustępu zamiast samą etykietą gatunku.
@@ -49,7 +49,7 @@
 =Oddziela przedstawienie sporu, naradę i treść wysłanego listu.#Zestaw początek rozdziału, wypowiedzi w toku narady i treść listu. Podaj przykłady z poszczególnych części, nie traktując każdego głosu jako ostatecznego rozstrzygnięcia.
 }
 
-::KAT_02_01_09 Dary i wspólnota::Czy wymienienie wielu darów w 1 Kor 12 musi oznaczać podział wspólnoty na lepszych i gorszych? {
+::KAT_02_01_09 Dary i wspólnota::Która interpretacja najlepiej wyjaśnia związek między wielością darów a jednością wspólnoty w 1 Kor 12? {
 ~Przyjmuje, że jedność wyklucza różne funkcje.
 =Czyta różnorodność darów w świetle zależności członków jednego ciała.#Porównaj opis różnych darów z obrazem jednego ciała. Zwróć uwagę, jak zależność między członkami odpowiada na postawiony problem, a nie tylko ilustruje różnorodność.
 ~Wyprowadza ranking wartości ludzi z samego wykazu darów.
@@ -61,13 +61,13 @@
 ~Poprzestaje na podobnym brzmieniu tytułów ksiąg.
 }
 
-::KAT_02_01_11 Sens dosłowny::Dlaczego «sens dosłowny» nie oznacza fizycznego potraktowania metafory? {
+::KAT_02_01_11 Sens dosłowny::Jak zbadać sens dosłowny metafory w tekście biblijnym? {
 ~Każdą metaforę odczytuje jako techniczny opis zdarzenia.
 ~Usuwa warstwę literacką, by odzyskać sens dosłowny.
 =Bada znaczenie zamierzone w określonym języku, gatunku i kontekście.#Zależy od znaczenia wyrażonego przez tekst w jego gatunku. Uwzględnij intencję autora, formę językową i kontekst (Dei Verbum 12).
 }
 
-::KAT_02_01_12 Woda i chrzest::Czy znalezienie jednego wersetu z wodą wystarczy, by opisać chrześcijański chrzest? {
+::KAT_02_01_12 Woda i chrzest::Która metoda najrzetelniej wykorzystuje werset z obrazem wody do omawiania chrztu? {
 ~Wyprowadza interpretację bez odsyłania do wspólnoty i dokumentów.
 =Zestawia kontekst wersetu z wyraźnymi tekstami o chrzcie i źródłem interpretacji kościelnej.#Nie. Usuń automatyczne utożsamienie obrazów. Zestaw kontekst tekstu z fragmentami o chrzcie i wskaż źródło przyjętej interpretacji kościelnej; osobno nazwij wniosek dydaktyczny.
 ~Każde wystąpienie wody traktuje samo w sobie jako pełną naukę o chrzcie.
