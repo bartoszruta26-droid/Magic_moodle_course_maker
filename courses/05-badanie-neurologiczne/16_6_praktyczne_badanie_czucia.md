@@ -133,9 +133,171 @@ flowchart LR
 
 ## 16.6.9. Upośledzenie funkcji a działanie w codziennym życiu
 
-W ICF **b260** opisuje funkcję proprioceptywną, **b265** dotyk, a **b270** funkcje związane z temperaturą i innymi bodźcami, w tym wibracją; nie utożsamiaj b270 z bólem b280.⁶ Klasyfikacja pomaga uporządkować opis, lecz liczba punktów dobrze wykrytych w nieformalnej stacji nie określa automatycznie kwalifikatora ICF. Osobno opisz aktywność zgłaszaną przez osobę, np. trudność z bezpiecznym zakładaniem obuwia w sztucznym słabym świetle, oraz warunek, który ją zmienia. Zapis „trudność zgłoszona przez osobę” należy odróżnić od tego, co zaobserwowano w kontrolowanych warunkach.
+W ICF **b260** opisuje funkcję proprioceptywną, **b265** dotyk, a **b270** funkcje związane z temperaturą i innymi bodźcami, w tym wibracją; nie utożsamiaj b270 z bólem b280.⁶ Klasyfikacja pomaga uporządkować opis, lecz liczba punktów dobrze wykrytych w nieformalnej stacji nie określa automatycznie kwalifikatora ICF. Osobno opisz aktywność zgłaszaną przez osobę, np. trudność z bezpiecznym zakładaniem obuwia przy słabym oświetleniu, oraz warunek, który ją zmienia. Zapis „trudność zgłoszona przez osobę” należy odróżnić od tego, co zaobserwowano w kontrolowanych warunkach.
 
 **Winieta funkcjonalna:** osoba zgłasza, że w rękawiczkach i bez patrzenia gubi drobne elementy z dłoni. W gabinecie porównano tylko lekki dotyk, uzyskując symetryczne odpowiedzi w trzech punktach. Taki wynik nie unieważnia wywiadu i nie uprawnia do przypisania odpowiedniego stopnia niepełnosprawności. Doprecyzuj zadanie i warunki (przedmiot, wzrok, rozmiar, tempo, ból, używana pomoc); osobno zaplanuj próbę adekwatnej modalności i funkcji ręki. Standardowy pomiar ograniczeń aktywności, jeśli go wybrano, należy przeprowadzić odrębną metodą, a nie wyliczać ze stacji czucia.
+
+## 16.6.10. Kontrola jakości: co zrobić po niespójnej odpowiedzi
+
+| Co się stało | Jedna kontrola, którą warto wykonać | Co zostaje w zapisie |
+|---|---|---|
+| Odpowiedź przed przyłożeniem bodźca | Zmień przewidywalny rytm i upewnij się, że nie ma podpowiedzi głosem lub ruchem | „Pierwsza seria z podpowiedzią rytmiczną; powtórzono w zmiennych odstępach” |
+| Instrukcja po jednej stronie była inna | Zademonstruj jedną wersję lub uzgodnij odpowiedź niewerbalną i powtórz kontrolę obustronnie | Rozróżnienie wyniku z niejednolitych warunków od wyniku powtórki |
+| Strony badano różnymi częściami narzędzia | Przywróć porównywalną powierzchnię kontaktu i sprawdź stan końcówek | „Porównanie po wyrównaniu metody…”, bez interpretowania wyniku z wadliwej serii |
+| Istotny punkt leży pod opatrunkiem | Nie modyfikuj opatrunku na potrzeby stacji; zaznacz brak oceny i, jeśli sensowne, porównaj inny punkt | Dokładne pole „nie badano” oraz sposób wyboru dostępnego miejsca |
+| Osoba obserwuje ruch palca | Zasłoń podpowiedź w uzgodniony sposób, zapewnij bezpieczne podparcie i ponów tylko potrzebną próbę | Warunki obydwu prób, bez łączenia ich w jeden wynik |
+| Badana osoba czuje dotknięcie kamertonem, ale nie opisuje drgania | Powtórz demonstrację różnicy na obszarze odniesienia; sprawdź wibrację w tym samym punkcie po drugiej stronie | Opis dotyku i drgania osobno; zaznaczenie wyniku nieocenionego przy braku zrozumienia |
+| Pogorszenie samopoczucia albo nowy objaw alarmowy | Przerwij stację i zastosuj odpowiednią procedurę; dalsza weryfikacja jakości nie jest pierwszym zadaniem | Co się zmieniło, kiedy i jak przekazano informację; nie wpisuj brakujących wyników |
+
+**Ile powtórzeń?** W rutynowej próbie dydaktycznej nie maksymalizuj liczby bodźców. Zrób tyle, ile potrzebujesz do oceny, czy wynik obserwowano powtarzalnie i w jakich warunkach; liczba ma być częścią zapisu, a nie ukrytą granicą normy. Przy zmęczeniu ogranicz zakres lub odrocz badanie. W specjalistycznym protokole liczba prób lub reguły punktacji mogą być określone inaczej; pracuj właściwym protokołem, nie adaptacją z kursu.
+
+**Dwa powody rozbieżności, które wyglądają podobnie.** Osoba A sygnalizuje „prawa” mimo bodźca po lewej, lecz poprawnie wskazuje dotknięte miejsce własną ręką: sprawdź, czy problemem jest nazwanie strony. Osoba B poprawnie podaje nazwę strony przy pojedynczej stymulacji, ale systematycznie pomija jedną stronę tylko przy bodźcach obustronnych: sprawdź rzeczywistą jednoczesność i powtarzalność. Rozbieżności między zadaniem wskazywania i nazywania nie wolno po prostu przeliczyć na odsetek „czucia”.
+
+**Punkt odniesienia też może być zaburzony.** Nie zakładaj, że strona przeciwna jest normalna, jeśli wywiad dotyczy obu kończyn. Symetria może oznaczać dwa podobne wyniki, a nie dwa prawidłowe wyniki. Zadowalający punkt proksymalny może pomóc nauczyć odpowiedzi, ale jego porównanie z paluchem nie tworzy uniwersalnej normy. Dokumentuj go jako punkt odniesienia, nie jako dowód, że dystalny ubytek jest konkretnego pochodzenia.
+
+## 16.6.11. Przypadki treningowe z omówieniem
+
+### Przypadek A. Nagłe drętwienie, prawie prawidłowy lekki dotyk
+
+**Scena:** W połowie rozmowy osoba dorosła informuje, że od kilkunastu minut jej lewy policzek i lewa dłoń są nagle zdrętwiałe. W prostym porównaniu przed ujawnieniem czasu wystąpienia zareagowała na lekki dotyk po obu stronach.
+
+**Pytanie:** Czy ukończyć sprawdzanie dotyku, temperatury oraz wibracji, by potwierdzić różnicę?
+
+**Omówienie:** Nie. Możliwość wykrycia jednostronnego drętwienia zależy od tego, o co pytasz i jak badany opisuje zmianę; lekki dotyk nie unieważnia wywiadu. Nowe jednostronne drętwienie o nagłym początku wymaga pilnej oceny. Przerwij badanie, uruchom właściwą ścieżkę pomocy, a jeśli da się to zrobić bez zwłoki, ustal czas wystąpienia lub ostatni wiarygodny czas bez objawu.¹˒² W informacji przekazywanej dalej użyj słów osoby i zaznacz, że pełnej mapy nie wykonano.
+
+### Przypadek B. Wzorzec dystalny i kuszący skrót myślowy
+
+**Scena:** W fikcyjnym stabilnym przypadku starsza osoba z cukrzycą zgłasza obustronne, wielomiesięczne drętwienie przodostopia. Badanie drgań wykazało różnicę między paluchami a kostkami. Jest też ból pleców i wcześniej przebyta operacja jednej stopy.
+
+**Pytanie:** Jak opisać wynik i czego nie wnioskować?
+
+**Omówienie:** Opisz modalność, symetrię, dystalno-proksymalny rozkład i ograniczenia po operacji. Dane wspierają rozważenie dystalnego wzorca, ale nie dowodzą jego konkretnej przyczyny. Rozróżnij badanie modalności od odrębnej ustrukturyzowanej oceny ryzyka stopy, która obejmuje czucie ochronne, stan skóry i część naczyniową.⁴ Nie przepisuj do dokumentacji „czucie ochronne zniesione”, jeśli nie przeprowadzono odpowiedniej próby.
+
+### Przypadek C. Kontrola dotyku przy niepowodzeniu grafestezji
+
+**Scena:** W lewej dłoni osoba wykrywa lekki dotyk, ale nie rozpoznaje kilku cyfr. Nie rozumie, czy ma podać nazwę cyfry, czy opisać ruch badającego. Po ponownej instrukcji wynik się poprawia.
+
+**Pytanie:** Co jest miarodajne?
+
+**Omówienie:** Pierwsza próba dokumentuje niespójne warunki, nie samodzielny deficyt korowy. W powtórce użyj porównywalnych znaków i warunków po obu stronach; odnotuj, czym różniła się instrukcja. Prawidłowe wykrywanie dotyku jest koniecznym punktem odniesienia, ale nie usuwa wpływu języka, uwagi i techniki rysowania. Zapis „po wyjaśnieniu zadania asymetrii nie powtórzono” jest bardziej użyteczny niż „na początku agrafestezja”.
+
+### Przypadek D. „Nieodczuwane” czy „nieocenione”
+
+**Scena:** Chcesz porównać jakość ostrą i tępą na grzbietach obu dłoni. Jedna dłoń w zaplanowanym miejscu jest pod opatrunkiem; osoba prosi, by jej nie dotykać.
+
+**Pytanie:** Jak zapisać ten punkt?
+
+**Omówienie:** Nie badano z uwagi na opatrunek i zgodę. To nie zerowa odpowiedź. Użyj innego obustronnego miejsca tylko wtedy, gdy jest bezpieczne i nadal odpowiada celowi; nie przypisuj wyniku z nowego punktu staremu punktowi. Jeśli instruktor chce ocenić opis granicy, wykorzystaj przygotowaną kartę fikcyjną, nie odsłaniaj skóry.
+
+### Przypadek E. Słaby wynik przy ruchu palca
+
+**Scena:** W pierwszej serii badający stabilizuje paluch od góry i od dołu; badana osoba rozpoznaje wszystkie kierunki. Po chwycie z boków rozpoznaje mniej kierunków, a kilka prób przerywa z powodu bólu.
+
+**Pytanie:** Czy udokumentować dwie wartości jako pogorszenie w trakcie sesji?
+
+**Omówienie:** Nie, bo zmieniła się technika i obecne jest ograniczenie bólowe. Pierwszą serię opisz jako obciążoną możliwą podpowiedzią naciskiem. Drugą jako uzyskany wynik w danych warunkach z przerwaniem części prób. Nie wydawaj werdyktu o mechanizmie; przy odpowiednim uprawnieniu rozważ bezbolesny punkt i powtórzenie.
+
+### Przypadek F. Podwójny bodziec i asymetria pojedynczych
+
+**Scena:** Osoba poprawnie zgłasza pojedyncze bodźce po prawej. Po lewej pomija połowę pojedynczych bodźców. Przy obustronnych zwykle zgłasza tylko prawą stronę.
+
+**Pytanie:** Czy jest to potwierdzone wygaszanie?
+
+**Omówienie:** Nie. Brakuje wiarygodnej detekcji pojedynczej po lewej w porównywalnych warunkach. Najpierw opisz detekcję i sprawdź technikę oraz komunikację. Odnotuj, że podwójna stymulacja nie pozwoliła tu ocenić wygaszania.³
+
+### Przypadek G. Dane z próby a codzienne uczestnictwo
+
+**Scena:** W badaniu odnotowano gorsze rozpoznawanie kierunku ustawienia lewego palucha. Osoba prowadzi aktywne życie, lecz wycofuje się z grupowych wyjść wieczorem, kiedy trudniej jej widzieć nierówności.
+
+**Pytanie:** Jak połączyć dwa rodzaje danych bez przypisywania przyczynowości?
+
+**Omówienie:** W osobnych polach zapisz obserwację z badania funkcji czuciowej, zgłaszaną trudność w przemieszczaniu się w określonym środowisku i zmianę uczestnictwa. Zapytaj o role oświetlenia, obuwia, zmęczenia i wsparcia; nie przypisuj całej trudności wynikowi palucha. ICF pomaga rozdzielić składniki opisu.⁶ Jeśli rzeczywiście przeprowadza się WHODAS 2.0, jego wynik pochodzi z odpowiedniego narzędzia, a nie z liczby prawidłowych odpowiedzi czuciowych.⁷
+
+### Przypadek H. Szybka zmiana w obustronnych objawach
+
+**Scena:** Osoba informuje, że od wczoraj szybko pogłębia się symetryczne drętwienie stóp i dłoni, od rana trudniej jej pewnie chodzić i wstawać. Kursant ma przygotowany zestaw do długiego mapowania.
+
+**Pytanie:** Co jest celem działania?
+
+**Omówienie:** Natychmiastowa ocena neurologiczna, nie doprecyzowanie dystalnych granic.² Przerwij planową stację i przekazuj obserwacje bez testów rodzących ryzyko upadku i bez zwłoki. W komunikacie oddziel relację osoby, własne obserwacje i to, czego nie sprawdzono. Taki przebieg nie jest dydaktycznym odpowiednikiem wolno narastającego wzorca z przypadku B.
+
+## 16.6.12. Stacje OSCE i odpowiedzi
+
+Stacje są dydaktyczne. Oceny są kryteriami kursu, a nie kliniczną skalą funkcjonowania. Stacja „alarm” odbywa się na podstawie krótkiej karty lub z osobą odgrywającą scenkę, bez wykonywania badania u kogoś z rzeczywistym nowym objawem. Kontroler z wyprzedzeniem oznacza, które czynności można wykonać na stanowisku i które jedynie wyjaśnić.
+
+| Stacja | Materiały i polecenie | Oczekiwany element rozumowania | Błąd krytyczny |
+|---|---|---|---|
+| OSCE-1. Przesiew dotyku | Osoba odgrywająca rolę, narzędzie do lekkiego dotyku, dwa porównywalne punkty po obu stronach; przeprowadź i opisz próbę | Pokaż próbę, rozdziel wykrywanie vs intensywność, zapisz punkty, zapewnij zgodę | Ignorowanie prośby o przerwę lub przypisanie zniesienia czucia bez sprawdzalnej odpowiedzi |
+| OSCE-2. Wibracja i kierunek | Kamerton neurologiczny 128 Hz i model lub osoba pod nadzorem; opisz obie metody dla jednego palucha | Oddziel drganie od kontaktu, położenie od siły; wykaż kontrolę podpowiedzi bez forsowania ruchu | Wymuszanie zakresu lub kontynuowanie po zgłoszeniu bólu w sposób sprzeczny z ustalonymi warunkami |
+| OSCE-3. Czucie korowe | Karta z odpowiedziami pojedynczymi i podwójnymi; określ, czy oceniono wygaszanie | Najpierw oceń detekcję pojedynczą po obu stronach; dopiero potem interpretuj porównywalne próby | Stwierdzenie rozpoznania z perspektywy samej stacji mimo braku przesłanek |
+| OSCE-4. Mapa przy przekazaniu | Fikcyjna mapa i krótki wywiad; przekaż informację w dwóch zdaniach | Odróżnij miejsce nieweryfikowalne, wynik modalności i hipotezę; odnotuj właściwą pilność | Opóźnianie eskalacji w wariancie z nowym objawem alarmowym |
+
+**Przykładowe odpowiedzi stacyjne.** OSCE‑1: „Porównałam grzbiet dłoni i przedramię po obu stronach, przy tej samej instrukcji. Wykrywa wszystkie kontakty w badanych punktach; po lewej opisuje delikatniejszy bodziec na grzbiecie dłoni, co potwierdziło się w powtórce”. OSCE‑2: „Czuje kontakt kamertonu z kostką i rozróżnia drganie. Przy próbie ruchu w paluchu po zademonstrowaniu kierunków badanie ułatwiłam stabilizacją z boków, lecz lewą stronę zakończyłam na prośbę z powodu bólu”. OSCE‑3: „Uznaję warunek pojedynczych bodźców za niespełniony. Na podstawie tych danych nie stwierdzam ani prawidłowego wyniku wygaszania, ani jego obecności”. OSCE‑4: „Szybko narastające obustronne drętwienie i utrudniony chód od rana według osoby; planowego mapowania nie wykonywałam. Wymaga natychmiastowej oceny i przekazania zgodnie z procedurą”.
+
+**Rubryka informacji zwrotnej.** Instruktor osobno zaznacza: bezpieczne rozpoczęcie, kontrolę instrukcji, porównywalność bodźców, rozdzielenie wyników od hipotezy, opis ograniczenia i następnego kroku. Po błędzie krytycznym najpierw omów bezpieczny sposób działania, następnie zaplanuj powtórną stację; duża liczba poprawnie nazwanych modalności nie wyrównuje naruszenia bezpieczeństwa.
+
+### Zadania do krótkiej powtórki
+
+1. **Zapis:** Przepisz zdanie „brak czucia kończyny” na jedno zdanie, które powtórzy inna osoba. *Odpowiedź modelowa:* „Lewa goleń, środkowy odcinek przyśrodkowy: nie wykrywa dwóch lekkich kontaktów w opisanej próbie; po prawej wykrywa oba. Innych modalności nie badano”.
+2. **Priorytet:** Podaj dane, które przekazałbyś po przerwaniu stacji przy świeżym objawie. *Odpowiedź:* kiedy i jak pojawiła się zmiana, ostatni wiarygodny czas bez objawu jeśli znany, czego dotyczy, jakie inne objawy są znane, co już zrobiono; nie czekasz na komplet w celu wezwania pomocy.
+3. **Projekt porównania:** Jak najprościej zmniejszyć podpowiedź w próbie propriocepcji? *Odpowiedź:* demonstracja z otwartymi oczami, stabilny chwyt z boków, brak podpowiedzi wzrokowej, zróżnicowana kolejność, zrozumiała forma odpowiedzi.
+4. **Przesiew i ograniczenia:** Dlaczego symetryczny lekki dotyk nie wyklucza zaburzenia wibracji? *Odpowiedź:* zadania sprawdzają różne modalności i pokazują wynik tylko w badanych warunkach. Brak różnicy stron nie oznacza, że obie strony mają prawidłowy wynik.
+5. **Opis ICF:** Co wpiszesz zamiast „WHODAS 30% z testu palucha”? *Odpowiedź:* osobny opis stanu czucia i zgłoszonej funkcji; przy potrzebie WHODAS 2.0 zastosowanie odpowiedniego narzędzia i odrębny zapis metody.⁶˒⁷
+
+## 16.6.13. Trzy różne pytania kliniczne i pułapka „tej samej skali”
+
+**Pytanie 1: czy osoba wykryła bodziec i czy strony reagują podobnie?** To zadanie przesiewowe. Można je przeprowadzić w kilku uzasadnionych punktach porównawczych, przy jasno określonej modalności. Wynik typu „wykryła wszystkie bodźce w dwóch punktach po każdej stronie” jest użyteczny, ale nie opisuje obszarów, których nie oceniono, nie wyklucza uszkodzenia innej modalności i nie jest klasyfikacją kliniczną. Gdy wywiad sugeruje nagłe zagrożenie, prawidłowy wynik przesiewu nie obniża samodzielnie pilności.¹˒²
+
+**Pytanie 2: czy rozkład zaburzeń wspiera konkretną hipotezę topograficzną?** To zadanie ukierunkowanego badania. Potrzebuje dodatkowych punktów, zestawienia modalności i innych danych neurologicznych. Kolejny punkt wybiera się po to, żeby rozstrzygnąć różnicę między hipotezami, nie po to, aby narysować bardziej kolorową mapę. Przy dolegliwościach obejmujących rękę pytanie „czy ten wzorzec obejmuje również przedramię?” jest użyteczniejsze niż testowanie po raz piąty tego samego punktu. Obszary unerwienia i dermatomy mogą z siebie nie wynikać, a dokładność rozkładu w jednej sesji jest ograniczona.³
+
+**Pytanie 3: czy pacjent spełnia warunki określonej klasyfikacji lub oceny ryzyka?** W cukrzycowej ocenie stopy i w klasyfikacji urazu rdzenia ten sam ogólny termin „badanie czucia” oznacza inny cel, wybór punktów i zasady zapisu.⁴˒⁵ Kurs nie podaje wymiennych kryteriów; nie ma wspólnej skali, która przelicza czucie wibracji, czucie ochronne stopy, wyniki ISNCSCI i WHODAS. Jeżeli zespół realizuje specjalistyczny protokół, zapisz jego nazwę, wersję, warunki badania, dane brakujące i to, kto może interpretować wynik. Nie można odzyskać pominiętych pozycji, przypisując wartość z sąsiedniego wiersza lub z innej modalności.
+
+### Czym mierzymy zgodność, a czego nie mierzymy
+
+W prospektywnym badaniu psychometrycznym Heutehaus i wsp. zależność wyników rozróżniania ostrego i tępego od miejsca względem poziomu czucia oraz przyjętych warunków pomiaru analizowano w kontekście badania osób z uszkodzeniem rdzenia o różnych przyczynach i uczestników bez takiego uszkodzenia.⁸ W grupie z uszkodzeniem rdzenia zgodność pomiędzy oceniającymi była niższa dla punktów poniżej poziomu czucia niż w próbie łącznie. To wskazówka do bliższego opisu warunków i ostrożności przy interpretacji trudniejszych punktów; nie jest to dowód, że tę samą zgodność uzyskamy w każdej stacji, z każdym przyrządem i w każdym schorzeniu. Wynik κ dotyczy zgodności badania w określonym projekcie. Nie jest czułością diagnostyczną i nie mówi, jaki odsetek osób ma konkretne rozpoznanie.
+
+Armstrong i wsp. porównali ręcznie opracowane formularze z algorytmem w danych wieloośrodkowych prób klinicznych wykorzystujących wcześniejsze reguły ISNCSCI.⁹ Odnotowali rozbieżności m.in. w ustaleniu poziomów i klasyfikacji; ważna jest różnica między zebraniem odpowiedzi, wpisaniem wyniku i wyliczeniem klasyfikacji. Nie można przenieść częstości rozbieżności z tych danych na aktualne wydanie z 2026 r., na praktykę wszystkich placówek ani na nieformalną stację kursu. Dydaktycznie przydatna jest reguła: druga osoba powinna móc odtworzyć, co wpisano bezpośrednio, a co wynika z reguł i dopiero podlega sprawdzeniu.
+
+| Ocena materiału | Jakiej odpowiedzi udziela | Czego nie rozstrzyga |
+|---|---|---|
+| Powtarzalność tej samej próby | Czy podobny wynik uzyskano przy powtórzeniu w porównywalnych warunkach | Czy przyczynę zidentyfikowano trafnie |
+| Zgodność oceniających | Czy dwie osoby otrzymują podobną ocenę według wybranej metody | Czy każdy obserwator działa bez błędów i czy pomiar ma wysoką trafność |
+| Jakość przekazania | Czy inny członek zespołu może wrócić do tych samych punktów i ograniczeń | Czy samodzielnie potwierdzono rozpoznanie |
+| Zmiana w czasie | Czy porównywalne wyniki różnią się przy kolejnej sesji i przy jakich warunkach | Czy różnica na pewno jest zmianą choroby, jeśli zmieniły się ból, narzędzie lub instrukcja |
+
+### Dwa krótkie zapisy dotyczące tej samej osoby
+
+**Zapis problematyczny:** „Czucie 50%, polineuropatia, pacjent nie współpracuje”. Nie zawiera modalności, punktów, warunków, podstawy wartości liczbowej ani wyjaśnienia, co stało na przeszkodzie ocenie. Oceniający nie może zrekonstruować próby. To rozpoznanie formułowane bez uzasadnienia i neutralnego języka.
+
+**Zapis odtwarzalny:** „Osoba opisuje mrowienie obu stóp od kilku miesięcy, bez zgłaszanej nagłej zmiany. W badanych punktach po demonstracji wykrywa lekki dotyk na grzbietach stóp. Drgania 128 Hz w punktach dystalnych odczuwa krócej niż w odpowiadających badanych punktach proksymalnych; przy lewej kostce kontakt ograniczony bólem. Temperatury i czucia ochronnego nie badano. Rozkład dystalny do zestawienia z innymi danymi; nie określa przyczyny”. Jeśli badający nie mierzył czasu na jednolitym stanowisku, zamiast „krócej” może zacytować „mniej wyraźnie” w relacji osoby, nie przedstawiając jej jako pomiaru.
+
+**Dodatkowe ćwiczenie:** W dwuosobowym zespole jedna osoba dostaje pełne dane o próbie, druga wyłącznie powyższy opis. Druga podkreśla wszystkie elementy konieczne do weryfikacji, których jeszcze brakuje, np. dokładnych punktów dystalnych i powodu niewykorzystania lewej kostki jako porównania. Po dopisaniu jednego zdania treść musi pozostać możliwa do szybkiego przekazania, bez wpisywania zbędnych danych identyfikacyjnych.
+
+## 16.6.14. Materiały audiowizualne i źródła internetowe
+
+Weryfikacja adresów i opisów wydawców: 4 grudnia 2026 r. czasu polskiego. Otworzono strony źródłowe i sprawdzono zakotwiczone sekcje uczelni; **nie odtworzono nagrań ani nie potwierdzono dostępności napisów lub ścieżek audio poza metadanymi podanymi przez wydawcę**. Na stacji wystarczy polski opis ćwiczenia i własna symulacja, jeśli materiał nie otwiera się w danym środowisku lub nie jest dostępny dla odbiorcy.
+
+| Materiał, wydawca i platforma | Język i dostępność | Zastosowanie i ograniczenie |
+|---|---|---|
+| [Sensory > Normal: Vibratory](https://neurologicexam.med.utah.edu/adult/html/sensory_normal.html#05), University of Utah, NeuroLogic Examination | Angielski opis strony; napisy i odtwarzanie niepotwierdzone | Zwróć uwagę na punkt kostny i porównywalność stron. To demonstracja akademicka, nie współczesna norma czasu ani wytyczna polska. Polską alternatywą jest opis 16.6.5. |
+| [Sensory > Normal: Position Sense](https://neurologicexam.med.utah.edu/adult/html/sensory_normal.html#06), University of Utah, NeuroLogic Examination | Angielski opis strony; napisy i odtwarzanie niepotwierdzone | Zaobserwuj w opisie demonstrację przed próbą oraz chwyt z boków. Nie stosuj podanych na stronie kątów jako normy bez właściwego protokołu. Polska alternatywa: 16.6.5 i przypadek E. |
+| [Sensory > Abnormal: Double Simultaneous Stimulation](https://neurologicexam.med.utah.edu/adult/html/sensory_abnormal.html#11), University of Utah, NeuroLogic Examination; wydawca przypisuje nagranie Alejandro Stern / Stern Foundation | Opis angielski; wydawca oznacza nagranie jako pozbawione dźwięku. Odtwarzania i napisów nie sprawdzano. | Porównaj detekcję przy jednym i przy dwóch bodźcach. Akademicki przykład ilustruje mechanizm; nie przesądza lokalizacji u innej osoby. Polska alternatywa: 16.6.6 i przypadek F. |
+| [Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar), Pacjent.gov.pl, materiał publicznego portalu | Tekst po polsku, nie film | Przypomnienie objawów i właściwych numerów alarmowych. Nie przedstawia pełnej oceny TIA ani nie zastępuje procedury klinicznej. |
+| [Wydanie zaleceń klinicznych dotyczących cukrzycy 2026](https://ptdiab.pl/zalecenia-ptd/zalecenia-kliniczne-dotyczace-postepowania-u-osob-z-cukrzyca-2026), Polskie Towarzystwo Diabetologiczne | Portal i wydanie po polsku; nie film | Odsyłacz do stanowiska krajowego w celu porównania kontekstu z ADA. Sam odnośnik nie zastępuje sprawdzenia właściwego rozdziału przy wyborze procedury. |
+
+W repozytorium pozostają tylko odnośniki. Nie kopiowano filmów, klatek, logo ani formularzy. Materiał demonstracyjny odczytuj krytycznie: w nagraniach starszego typu może pojawiać się przyrząd inny niż dopuszczony we własnej placówce; podane techniki nie uchylają wymogu bezpieczeństwa ani miejscowych zasad.
+
+## 16.6.15. Sprawdzenie przed zakończeniem stacji
+
+- Czy okoliczności i czas objawu pozwalały w ogóle prowadzić planową stację?
+- Czy opis zawiera punkt, stronę i jedną nazwaną metodę, a nie zbiorczy procent?
+- Czy wynik jest powtarzalny i co rzeczywiście potwierdziła powtórka?
+- Czy pole opisane jako „nie badano” pozostało oddzielone od braku detekcji?
+- Czy niedokładność granicy i różnic pomiędzy modalnościami została wyraźnie zaznaczona?
+- Czy wniosek jest hipotezą z ograniczeniami i zawiera kolejny bezpieczny krok?
+- Czy wyniki badania funkcji i dane o aktywności lub uczestnictwie pozostają odrębne?
+
+**Jeśli wynik nadal jest niemożliwy do oceny:** Zapisz, czy przeszkodą było bezpieczeństwo, dostęp do miejsca, komunikacja, zmęczenie czy technika. Oddziel ustalenie „co można sprawdzić później” od decyzji „co wymaga reakcji już teraz”; kiedy pilność wzrasta, poprawa jakości mapy nie może opóźniać pomocy.
 
 ## Bibliografia
 
@@ -145,3 +307,6 @@ W ICF **b260** opisuje funkcję proprioceptywną, **b265** dotyk, a **b270** fun
 4. American Diabetes Association Professional Practice Committee. 12. Retinopathy, neuropathy, and foot care: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1). [doi:10.2337/dc26-S012](https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S012).
 5. American Spinal Injury Association. ISNCSCI Resources: wydanie 9, 2026 [Internet]. [Zasoby ASIA](https://asia-spinalinjury.org/isncsci-resources/) oraz [informacja o prawach do formularza](https://asia-spinalinjury.org/international-standards-neurological-classification-sci-isncsci-worksheet/).
 6. World Health Organization. Międzynarodowa Klasyfikacja Funkcjonowania, Niepełnosprawności i Zdrowia (ICF). Wersja polska, kategorie b260, b265, b270 i b280 [Internet]. [WHO IRIS](https://iris.who.int/bitstream/handle/10665/42407/9241545429_pol.pdf).
+7. World Health Organization. WHO Disability Assessment Schedule 2.0 (WHODAS 2.0) [Internet]. [WHO](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule).
+8. Heutehaus L, Schuld C, Solinas D, Hensel C, Kämmerer T, Weidner N, et al. Revisiting the examination of sharp/dull discrimination as clinical measure of spinothalamic tract integrity. Front Neurol. 2021;12:677888. [doi:10.3389/fneur.2021.677888](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.677888/full).
+9. Armstrong AJ, Clark JM, Ho DT, Payne CJ, Nolan S, Goodes LM, et al. Achieving assessor accuracy on the International Standards for Neurological Classification of Spinal Cord Injury. Spinal Cord. 2017;55:994–1001. [doi:10.1038/sc.2017.67](https://www.nature.com/articles/sc201767).
