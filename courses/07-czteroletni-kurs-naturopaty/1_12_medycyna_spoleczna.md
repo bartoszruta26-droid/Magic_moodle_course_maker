@@ -1177,3 +1177,29 @@ Nie pozoruj wpływu uczestników na decyzje już podjęte i nie publikuj identyf
 | Konsultowanie | Zgłaszanie potrzeb i opinii |
 | Współprojektowanie | Tworzenie wariantów działań |
 | Współdecydowanie | Udział w uzgodnionych rozstrzygnięciach |
+
+## 1.12.40. Diagnoza potrzeb lokalnych
+
+### Podstawy
+
+Diagnoza społeczno-zdrowotna łączy dane ilościowe, doświadczenia mieszkańców i inwentaryzację zasobów. Potrzeba normatywna wynika z kryteriów eksperckich, odczuwana z doświadczenia osoby, wyrażona z poszukiwania pomocy, a porównawcza z różnic między podobnymi populacjami. Kategorie te nie są zamienne.
+
+### Interpretacja
+
+Triangulacja danych pozwala sprawdzić, czy obserwowane zjawisko występuje w niezależnych źródłach. Rejestry świadczeń nie obejmują osób, które nie dotarły do systemu. Ankieta internetowa może pomijać osoby bez dostępu cyfrowego. Należy udokumentować definicję populacji, okres, brakujące dane i ograniczenia próby.
+
+### Studium przypadku
+
+Gmina odnotowuje niewielką liczbę konsultacji rehabilitacyjnych, ale opiekunowie zgłaszają trudności w uzyskaniu pomocy. Hipotezą jest niezaspokojona potrzeba, a nie niski poziom zachorowań. Zbierz dane o czasie oczekiwania, funkcjonowaniu, transporcie i istniejących usługach.
+
+### Warsztat
+
+Opracuj macierz priorytetów według skali problemu, ciężkości następstw, możliwości zapobiegania, wpływu na nierówności i wykonalności. Uzasadnij wagi kryteriów przed obliczeniem wyników.
+
+### Pytanie kontrolne
+
+Dlaczego liczba zgłoszeń nie jest równoznaczna z potrzebą zdrowotną? Zależy także od dostępności usług i wiedzy o możliwości uzyskania pomocy.
+
+### Bezpieczeństwo
+
+Nie publikuj danych umożliwiających identyfikację mieszkańców małych grup. Diagnoza społeczna nie zastępuje indywidualnej oceny klinicznej.
