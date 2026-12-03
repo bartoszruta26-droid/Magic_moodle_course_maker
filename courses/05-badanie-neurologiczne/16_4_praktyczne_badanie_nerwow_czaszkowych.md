@@ -208,6 +208,47 @@ Prowadzący ocenia sześć zachowań po 0–2 punkty: przygotowanie i zgoda; roz
 
 Porównaj zapis „P/L bez odchyleń” z zapisem: „Przy skardze na widzenie z bliska sprawdzono każde oko oddzielnie tablicą producenta w zapisanej odległości, w korekcji do bliży; pola nie oceniono, bo osoba nie utrzymała fiksacji mimo zmiany instrukcji”. Drugi nie pozwala przeczytać wyniku jako pełnego badania nerwu II i ułatwia powtórzenie przy kolejnym spotkaniu. Przy opisie ograniczeń funkcjonalnych używaj konkretnych czynności (czytanie numerów przy szafce z lekami, orientacja w przestrzeni, rozmowa w hałasie, trudność z kontrolą wydzieliny). Nie przypisuj na podstawie jednej próby stopnia niepełnosprawności ani implikacji dla samodzielności. Jeżeli problem wykracza poza Twój zakres, ustal realny następny punkt kontaktu, a nie ogólne „do konsultacji”.
 
+## 16.4.16. Dostępność i błędy pomiaru: kiedy „nie oceniono” jest dobrym wynikiem
+
+W tej lekcji utrzymuj dwie odrębne informacje: **czy pacjent wykonał zadanie** oraz **czy zadanie w zastosowanej postaci pozwala ocenić wskazaną funkcję**. Przykład: osoba z afazją może poprawnie wskazywać widziane symbole, lecz nie nazywać liter. Z kolei chory z ciężką dyzartrią może dobrze słyszeć, ale odpowiadać niezrozumiale. Przy zmianie sposobu odpowiedzi nadal opisuj, co było przedmiotem obserwacji. Nie zamieniaj nieformalnej adaptacji w zwalidowany pomiar.
+
+| Przeszkoda | Dopuszczalna modyfikacja obserwacji | Jak opisać porównywalność |
+|---|---|---|
+| Trudność w nazywaniu | Odpowiedź przez wskazanie lub dopasowanie, jeśli osoba widzi oba cele i rozumie procedurę | „Rozpoznaje przez dopasowanie, nie badano czytania”; nie zamieniaj na wynik z innej tablicy |
+| Brak okularów do bliży | Ustal typ korekcji i termin jej dostępności; w stabilnym stanie rozważ ponowne badanie w prawidłowych warunkach | „Bez korekcji do bliży”, z opisem jakości; nagłego objawu nie odkładaj z tego powodu |
+| Niepewne rozumienie polecenia w języku badania | Krótkie polecenie, pokaz bez zdradzania odpowiedzi, kwalifikowany tłumacz jeśli dostępny | „Próba po pokazie”; zapisz, które porównania były możliwe |
+| Obustronny niedosłuch lub hałas | Zmniejsz hałas i uzgodnij sposób poleceń; nie myl lepszego kontaktu ze standaryzowaną próbą słuchu | Zapisać konfigurację aparatu i sposób podawania informacji |
+| Opadanie powieki lub ograniczone otwarcie oka | Zapisz możliwość oceny powieki i pola; nie wymuszaj dotyku ani poprawy bez zgody | „Pole ograniczone w warunkach próby”, nie „ubytek neurologiczny górny” |
+| Ból i przeciwwskazania do ruchu szyją | Obserwacja swobodna bez prowokacji i bez oporu | Wynik dotyczy tylko tej próby; nie pozwala stopniować siły XI |
+
+### Trzy sposoby ograniczania błędu bez mnożenia prób
+
+**Zmiana jednego warunku.** Jeśli fiksacja ucieka już przy pierwszej próbie, popraw instrukcję przed zmianą odległości i jasności. Po zmianie kilku czynników jednocześnie trudno rozstrzygnąć, co poprawiło odpowiedź. W badaniu porównawczym najlepiej opisać pierwszy i drugi warunek w dwóch zdaniach, nie scalać ich w jeden wynik. U osoby z nagłymi objawami alarmowymi pierwszeństwo ma przekazanie pod opiekę, a nie wykazanie powtarzalności [3].
+
+**Rejestr odpowiedzi neutralnej.** Uczestnik w parze wypowiada „w tym momencie umiem potwierdzić X, ale nie rozstrzygnąć Y”. Obserwator sprawdza poprawność wskazania konkretnej obserwacji i konkretnego ograniczenia. Na przykład „zachowana bezpośrednia reakcja po oświetleniu prawego oka, brak pełnego porównania obu oczu” jest sprawdzalne. Stwierdzenie „prawidłowy nerw II” wymagałoby oceny domen niewchodzących w zakres tej jednej obserwacji.
+
+**Próba powtarzalności między badającymi.** Dwaj kursanci, oglądając to samo, niezależnie notują stronę, ruch, warunki i ograniczenie. Porównują wpisy według czterech rubryk. Jeśli różnią się tylko etykietą diagnostyczną, szukają wspólnego obserwowalnego języka. Jeśli różnią się stroną, sprawdzają ustawienie i perspektywę, zanim przekażą wniosek. Ćwiczenie nie jest pomiarem zgodności klinicznej w populacji i nie służy wyliczaniu czułości.
+
+## 16.4.17. Przekazanie wyniku w czterech krótkich zdaniach
+
+1. **Sytuacja:** „Zgłaszam nową zmianę widzenia i trudność w mówieniu. Przerwałam próbę po uzyskaniu tych informacji”.
+2. **Tło:** „Objawy zauważono o 10:20, ostatni wiarygodny stan bez objawów o 09:50 według osoby towarzyszącej. Nie mam pewnej godziny początku”.
+3. **Obserwacja:** „Osoba zgłasza dwojenie przy patrzeniu w prawo. Nie dokończyłam badania ruchów oczu ani pola; objaw mowy jest zgłoszony i obecny w rozmowie”.
+4. **Działanie:** „Uruchomiłam obowiązującą procedurę. Proszę potwierdzić przejęcie informacji i wskazać następny krok”.
+
+Rozróżnienie czasu zauważenia i ostatniej pory bez nowych objawów jest szczególnie ważne, gdy pacjent budzi się z dolegliwościami. Nie wpisuj godziny obudzenia jako pewnego początku. Jeśli informacje od pacjenta i od świadka są niezgodne, przekaż oba czasy wraz ze źródłami bez zgadywania. W placówce korzystaj ze swojego standardu komunikacji i zespołu. Poza placówką przy podejrzeniu udaru numer alarmowy w Polsce to 112 lub 999 [3].
+
+### Osobna bramka bezpieczeństwa po udarze
+
+Wytyczne europejskie ESO i ESSD rozdzielają przesiew w kierunku dysfagii od pełnej oceny przy podejrzeniu trudności; u osób z ostrym udarem przewidują niewprowadzanie podaży doustnej, w tym leków doustnych, zanim odpowiedni przesiew nie potwierdzi bezpieczeństwa połykania [10]. To rekomendacja dla ostrego udaru, a nie instrukcja samodzielnego przeprowadzania testu. W stacji kursant ma umieć rozpoznać, że próba wody jest niedopuszczalnym skrótem, i zgłosić problem osoby odpowiedzialnej. Przy innym kontekście klinicznym postępuje się zgodnie z właściwą procedurą danej placówki i wskazaniami zespołu. Przy przekazaniu sprawdź, czy kolejna osoba rozumie, że obserwacja głosu lub próba języka **nie oznacza dopuszczenia podaży doustnej**.
+
+### Kalibracja notatek: co potwierdza każde źródło
+
+- **[1,2]:** uczelniane demonstracje i opisy objaśniają technikę oraz anatomię. Nie dowodzą czułości danej próby ani skuteczności decyzji pohospitalizacyjnej.
+- **[3]:** polski materiał edukacyjny uzasadnia przerwanie rutynowej obserwacji w razie objawów udaru i wezwanie pomocy. Nie zastępuje postępowania szpitalnego.
+- **[4,6]:** badania kliniczne opisują ograniczenia konfrontacji i pewnych heurystyk źrenicznych. Nie zamieniają wyniku szkoleniowego w diagnozę.
+- **[5,7–10]:** stanowisko, wytyczne i portal zawodowy mają różne populacje i funkcje (utrata widzenia, nagły ubytek słuchu, ostry zespół przedsionkowy, ryzyko aspiracji, ostry udar). Przed wykorzystaniem rozróżnij, czy odnosisz się do zasad ogólnych, czy do konkretnej organizacji opieki i kompetencji w danym kraju.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i opisów wydawcy: 3 grudnia 2026 r. Materiały używane przez odnośnik, nie kopiowane. Odtwarzanie i napisy dla poszczególnych nagrań nie zostały potwierdzone. Uczestnik może wykonać zadanie bez filmu, korzystając z tabel i ćwiczeń w rozdziale.
@@ -230,3 +271,4 @@ Sprawdzenie adresów i opisów wydawcy: 3 grudnia 2026 r. Materiały używane pr
 7. National Institute for Health and Care Excellence. Hearing loss in adults: assessment and management. NG98. Recommendations [Internet]. [cyt. 2026 gru 3]. Dostęp: https://www.nice.org.uk/guidance/ng98/chapter/recommendations.
 8. Edlow JA, Carpenter C, Akhter M, Khoujah D, Marcolini E, Meurer WJ, i wsp. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department. Acad Emerg Med. 2023;30(5):442–86. doi:10.1111/acem.14728.
 9. American Speech-Language-Hearing Association. Swallowing Screening [Internet]. ASHA Practice Portal; [cyt. 2026 gru 3]. Dostęp: https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/swallowing-screening.
+10. Dziewas R, Michou E, Trapl-Grundschober M, Lal A, Arsava EM, Bath PM, i wsp. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. Eur Stroke J. 2021;6(3):LXXXIX–CXV. doi:10.1177/23969873211039721.
