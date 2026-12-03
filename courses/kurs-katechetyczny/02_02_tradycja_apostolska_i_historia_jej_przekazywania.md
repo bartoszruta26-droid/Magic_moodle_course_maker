@@ -113,6 +113,42 @@ Wspólna modlitwa w katedrze w Lund w 2016 r. obejmowała katolików i luteranó
 
 **Warsztat 6:** napisz zdanie, które uczciwie oddaje wspólne wydarzenie, i osobne, które wskazuje brakujące źródło do porównania doktryny. Wersja przydatna: „W Lund wspólna modlitwa była faktem; do ustalenia, jak określona wspólnota luterańska rozumie normatywność przekazu, potrzebuję wypowiedzi tej wspólnoty”. Wersja do odrzucenia: „Skoro organizatorzy modlili się wspólnie, wyjaśnili już wszystkie różnice konfesyjne”.
 
+## 9. Bazyli z Cezarei: praktyka liturgiczna jako świadectwo przekazu
+
+### 9.1. Z jakim pytaniem sięgnąć do tekstu
+
+Rozdział 27 traktatu Bazylego *O Duchu Świętym* wyrasta ze sporu o sposób wyrażania czci i o rolę Ducha Świętego.¹⁵ Nie jest podręcznikiem katalogującym wszystkie postacie późniejszej Tradycji. Najpierw postaw pytanie, jaki zarzut autor odpiera. Następnie odróżnij jego przykład od tezy, dla której go przywołuje. Gdy Bazyli wymienia znak krzyża, orientację modlitwy czy elementy obrzędów, nie chodzi wyłącznie o listę starych zwyczajów. Praktyki pomagają pokazać, że życie Kościoła może poświadczać otrzymaną wiarę także nie przez oddzielny przepis zapisany z góry dla każdej czynności.
+
+**Kontekst przekładu.** Angielska strona New Advent udostępnia przekład dzieła, nie jego autograf i nie aparat krytyczny. Kursant wskazuje rozdział i konkretny fragment oraz odróżnia własną parafrazę po polsku od przekładu wydawcy. Jeśli do zadania historycznego potrzebne jest rozstrzygnięcie o greckim terminie, należy sięgnąć do wskazanego wydania krytycznego i nie zgadywać na podstawie współczesnego znaczenia jednego słowa. W tym ćwiczeniu nie trzeba cytować więcej niż krótkie określenia; ważniejsza jest poprawna rekonstrukcja argumentu.
+
+### 9.2. Praktyka poświadcza, ale nie zawsze rozstrzyga
+
+| Etap lektury | Pytanie do kursanta | Test nadinterpretacji |
+|---|---|---|
+| Zlokalizowanie tezy | Co autor stara się uzasadnić wobec rozmówcy? | Zbyt wąskie jest zdanie „opisuje dawne zwyczaje”; co opis ma wykazać? |
+| Przykład w obrębie wywodu | Jak przykład znaku lub formuły wspiera tezę? | Jeden przykład użyty retorycznie nie dowodzi identycznej praktyki na całym obszarze Kościoła |
+| Rozdzielenie poziomów | Co jest świadectwem autora, a co wnioskiem katechety o depozycie wiary? | Nie przypisuj autorowi języka KKK 83 słowo w słowo |
+| Kontrola aktualności | Czy pytanie dotyczy starożytnej argumentacji, czy obecnie dopuszczalnej formy celebracji? | Świadectwo patrystyczne nie daje samodzielnej zgody na zmianę celebracji |
+
+**Własne zdanie robocze:** „Bazyli przywołuje formy modlitwy i praktyki, aby uzasadnić, że wiary nie przekazuje wyłącznie zapis poszczególnych czynności. To świadectwo IV-wiecznego argumentu, którego zakres nie obejmuje oceny każdego współczesnego detalu liturgicznego”. Prowadzący sprawdza pierwszą część zdania na podstawie rozdz. 27 i drugą w świetle różnicy między źródłem historycznym a normą wykonywania. Zestawienie z KKK 80–83 jest późniejszym punktem odniesienia, nie próbą wmówienia uczestnikowi, że Bazyli i współcześni redaktorzy używali identycznej terminologii.²
+
+### 9.3. Porównanie Bazylego, Justyna i Ireneusza
+
+Wszyscy trzej autorzy są użyteczni do nauki rozpoznawania zakresu źródła, ale pracują w różnych gatunkach i dla różnych celów. Justyn przedstawia wybrane elementy zgromadzenia w apologii. Ireneusz argumentuje o publicznej, sprawdzalnej ciągłości nauczania wobec przeciwników. Bazyli odwołuje się do praktyk i języka uwielbienia w sporze o słowo i sens czci oddawanej Duchowi.⁹ ¹² ¹⁵ Nie połącz tych tekstów w jedną relację zbiorową o identycznym czasie i miejscu. W porównaniu napisz, co każdy z nich rzeczywiście pokazuje, a kiedy potrzebne są inne źródła.
+
+| Tekst | Mechanizm widoczny w lekturze | Następne pytanie historyczne |
+|---|---|---|
+| Justyn, *Pierwsza Apologia* 67 | Czytanie, objaśnianie, modlitwa i troska we wspólnocie | Które szczegóły potwierdzają inne, niezależne świadectwa zgromadzeń? |
+| Ireneusz, *Adversus haereses* III,3 | Uzasadnienie, że wiara jest przekazywana publicznie i wspólnotowo | Jak autor konstruuje wykaz następstwa i w jakim celu go przywołuje? |
+| Bazyli, *O Duchu Świętym* 27 | Znaczenie przywoływania tradycji praktyki i słów liturgicznych | Jak tekst sporu i zestaw przykładów wpływają na sposób interpretacji? |
+| KKK 80–83 | Współczesny, uporządkowany wykład relacji Pisma i Tradycji | W czym jest ciągłość problemu, a w czym inny gatunek wypowiedzi? |
+
+**Warsztat 7: jeden wniosek na trzy karty.** Uczestnik otrzymuje opisy trzech autorów i zdanie „wszyscy trzej ustanawiają jednakowe reguły celebracji”. Ma przeformułować zdanie dla każdego źródła, tak aby było sprawdzalne. Kryterium: użycie odrębnych czasowników („opisuje”, „argumentuje”, „przywołuje”) i podanie granicy czasowej lub przedmiotowej. Dodatkowy punkt można przyznać za pytanie, do którego żaden z trzech tekstów samodzielnie nie wystarcza. Nie ocenia się przynależności wyznaniowej uczestnika.
+
+### 9.4. Przypadek 5: „Po co czytać stary tekst, jeśli jest nowszy?”
+
+Uczestnik twierdzi, że wystarczy powtórzyć współczesne streszczenie, bo obszerny tekst patrystyczny „mówi w zasadzie to samo”. Wybierz jeden motyw wspólny, np. świadectwo modlitwy i życia wspólnoty, i jedną różnicę funkcji: autor dawnego tekstu odpowiada na określony spór, Katechizm syntetyzuje nauczanie dla innego odbiorcy. Zadanie nie polega na sprawdzaniu, który tekst „wygrywa”. Prawidłowo dobiera się źródło do pytania: historię argumentu bada się w tekście autora, współczesne rozróżnienia katolickie w odpowiednim dokumencie Kościoła. Jeśli kursant nie potrafi wskazać akapitu u Bazylego, nie przypisuje mu sformułowania tylko na podstawie własnej pamięci.
+
 ## Sprawdzenie wiedzy
 
 [10 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
@@ -133,3 +169,4 @@ Wspólna modlitwa w katedrze w Lund w 2016 r. obejmowała katolików i luteranó
 12. Justyn Męczennik. The First Apology, ch. 65–67 [Internet]. New Advent; [cyt. 2026 gru 3]. Dostęp: https://www.newadvent.org/fathers/0126.htm.
 13. Sobór Watykański II. Sacrosanctum Concilium: konstytucja o liturgii świętej, nr 21–24 [Internet]. Watykan; 1963 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html.
 14. Franciszek. Common Ecumenical Prayer at the Lutheran Cathedral of Lund: homily [Internet]. Watykan; 2016 paź 31 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20161031_omelia-svezia-lund.html.
+15. Bazyli z Cezarei. On the Holy Spirit, ch. 27 [Internet]. Jackson B, tłum. New Advent [cyt. 2026 gru 3]. Dostęp: https://www.newadvent.org/fathers/3203.htm.
