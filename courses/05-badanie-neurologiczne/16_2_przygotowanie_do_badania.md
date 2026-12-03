@@ -42,6 +42,10 @@ Schemat dotyczy organizacji ćwiczenia, nie rozpoznawania przyczyny objawu. Ujem
 
 ## 3. Przygotowanie stanowiska i wyposażenia
 
+![Karta przygotowania do badania: cel i pilność, sprzęt, komunikacja oraz bezpieczeństwo i zapis](grafiki/16_2_karta_stanowiskowa.svg)
+
+Wydrukuj kartę na stanowisko. Po ćwiczeniu wybierz jedno pytanie z ilustracji, na które nie dało się odpowiedzieć, i zapisz, jaką informację trzeba uzupełnić.
+
 Przed pierwszą próbą zlokalizuj elementy potrzebne do bezpiecznego zatrzymania ćwiczenia: dostęp do pomocy, przycisk przywołania, stabilne miejsce siedzące. Usuń przeszkody z planowanego toru ruchu. Ustaw sprzęt tak, żeby można było po niego sięgnąć bez pozostawiania pacjenta bez potrzebnego wsparcia. Na stanowisku z łóżkiem lub wózkiem sprawdź stabilność i hamulce, zanim pacjent oprze o nie ciężar ciała. Zadbaj o prywatność oraz o światło umożliwiające obserwację twarzy i kończyn. Jeśli przypadek wymaga sprzętu, którego nie ma, zapisz ten brak zamiast zastępować narzędzie nieporównywalnym przedmiotem.
 
 | Element | Kontrola przed badaniem | Co zrobić przy braku |

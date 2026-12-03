@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="title desc">
+  <title id="title">Karta stanowiskowa przed badaniem neurologicznym</title>
+  <desc id="desc">Cztery pola kontroli: cel i pilność, otoczenie i sprzęt, komunikacja oraz bezpieczeństwo i dokumentacja. Nowy objaw alarmowy oznacza przerwanie rutynowej próby i uruchomienie lokalnej ścieżki pomocy.</desc>
+  <rect width="1000" height="760" fill="#ffffff"/>
+  <rect x="30" y="30" width="940" height="110" rx="14" fill="#14304B"/>
+  <g font-family="sans-serif">
+    <text x="58" y="79" fill="#ffffff" font-size="33" font-weight="700">Przed badaniem neurologicznym</text>
+    <text x="58" y="113" fill="#ffffff" font-size="21">Karta do ćwiczeń pod nadzorem · rozdział 16.2</text>
+    <g fill="#edf5fb" stroke="#1b4563" stroke-width="2">
+      <rect x="30" y="165" width="454" height="188" rx="12"/><rect x="516" y="165" width="454" height="188" rx="12"/>
+      <rect x="30" y="377" width="454" height="188" rx="12"/><rect x="516" y="377" width="454" height="188" rx="12"/>
+    </g>
+    <g fill="#14304B" font-size="25" font-weight="700">
+      <text x="54" y="208">1. Cel i pilność</text><text x="540" y="208">2. Otoczenie i sprzęt</text>
+      <text x="54" y="420">3. Porozumienie z pacjentem</text><text x="540" y="420">4. Bezpieczeństwo i zapis</text>
+    </g>
+    <g fill="#182633" font-size="20">
+      <text x="54" y="253">Po co badam i dlaczego teraz?</text>
+      <text x="54" y="287">Co jest nowe względem stanu zwykłego?</text>
+      <text x="540" y="253">Czy miejsce i siedzisko są stabilne?</text>
+      <text x="540" y="287">Czy sprzęt jest dostępny i przygotowany?</text>
+      <text x="54" y="464">Czy pacjent może zobaczyć i usłyszeć?</text>
+      <text x="54" y="498">Czy rozumie próbę i może ją przerwać?</text>
+      <text x="540" y="464">Czy potrzebuję pomocy lub asekuracji?</text>
+      <text x="540" y="498">Co pominę i jak opiszę ograniczenie?</text>
+    </g>
+    <rect x="30" y="590" width="940" height="138" rx="14" fill="#fff1ec" stroke="#8c241b" stroke-width="2"/>
+    <text x="54" y="637" fill="#7b251d" font-size="26" font-weight="700">Nowy objaw alarmowy?</text>
+    <text x="54" y="678" fill="#301b1a" font-size="22">Przerwij rutynową próbę i uruchom lokalną ścieżkę pomocy.</text>
+    <text x="54" y="707" fill="#301b1a" font-size="17">Karta nie zastępuje procedury placówki ani oceny klinicznej.</text>
+  </g>
+</svg>
