@@ -1229,3 +1229,34 @@ Czym różni się mechanizm interwencji od jej formy? Mechanizm wyjaśnia oczeki
 ### Bezpieczeństwo
 
 Nie wdrażaj niesprawdzonych procedur medycznych jako rzekomo skutecznych interwencji. Ustal sposób zgłaszania szkód i właściwą ścieżkę pomocy.
+
+## 1.12.42. Model logiczny programu
+
+### Podstawy
+
+Model logiczny przedstawia ciąg od zasobów przez działania i produkty do rezultatów oraz wpływu długoterminowego. Założenia i czynniki zewnętrzne powinny być jawne. Produkt jest bezpośrednim wytworem działania, rezultat opisuje zmianę, którą program ma wywołać.
+
+### Interpretacja
+
+Liczba konsultacji jest wskaźnikiem produktu; zwiększenie dostępności lub zmniejszenie bariery funkcjonalnej może być rezultatem. Zmiana umieralności wymaga zwykle dłuższej obserwacji i ostrożnej oceny przyczynowej.
+
+### Studium przypadku
+
+Projekt obejmuje 200 godzin wsparcia opiekunów. Samo wykorzystanie godzin nie dowodzi poprawy dobrostanu. Ustal wyjściowy poziom obciążenia, preferowane cele i ponowną ocenę po zakończeniu wsparcia.
+
+### Warsztat
+
+Rozpisz model logiczny dla programu opieki wytchnieniowej. Do każdego elementu przypisz źródło danych, termin i osobę odpowiedzialną. Uwzględnij ryzyko nieplanowanej rezygnacji.
+
+### Pytanie kontrolne
+
+Czy osiągnięcie wszystkich produktów oznacza osiągnięcie rezultatów? Nie, zakładany mechanizm może nie zadziałać.
+
+### Bezpieczeństwo
+
+Nie obiecuj poprawy stanu zdrowia tylko dlatego, że zrealizowano plan działań.
+
+| Zasoby | Działania | Produkty | Rezultaty |
+|---|---|---|---|
+| Personel i budżet | Usługi wytchnieniowe | Godziny wsparcia | Możliwość odpoczynku opiekuna |
+| Transport i lokal | Dostępne spotkania | Ukończone spotkania | Mniejsze bariery uczestnictwa |
