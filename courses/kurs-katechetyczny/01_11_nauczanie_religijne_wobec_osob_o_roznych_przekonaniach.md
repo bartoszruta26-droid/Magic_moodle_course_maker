@@ -277,16 +277,24 @@ Uczestnik może poprawnie przedstawić naukę, której osobiście nie podziela. 
 [Steps in Interreligious Dialogue, Part I](https://www.youtube.com/watch?v=B6rKqsYPM1k) — USCCB, 27.08.2015, angielski. Anthony Cirelli omawia działalność Pawła VI po Nostra aetate. Zadanie: zestaw opis historyczny z Nostra aetate 2 i wskaż różnicę między dialogiem a uzgodnieniem doktrynalnym. Kryterium oceny: dwa poprawnie przypisane twierdzenia i jedna granica wnioskowania. Tytuł, wydawca, data i opis potwierdzone w indeksie wyszukiwarki 2.12.2026; pełny odsłuch i dostępność odtwarzania niepotwierdzone.
 
 
-**Rozwinięcie specjalistyczne:** Dialog można zaplanować w trzech fazach: rekonstrukcji stanowiska, identyfikacji różnicy i ustaleniu dalszych pytań. Przykładowo rozmowa o Eucharystii rozpoczyna się od definicji używanych przez konkretne wspólnoty. Następnie uczestnicy wskazują, czy spór dotyczy obecności Chrystusa, ofiary, urzędu czy warunków uczestnictwa. Dopiero wtedy można ocenić argumenty. Wspólne sformułowanie pytania jest wartościowym rezultatem nawet wtedy, gdy nie uzyskano zgodności doktrynalnej.
+#### Cztery formy dialogu a dobór zadania
 
+Wspólny projekt pomocy, rozmowa o wierze i spotkanie wokół praktyki religijnej nie są wymienne. Dokument dwóch dykasterii *Dialog i głoszenie* opisuje cztery formy dialogu międzyreligijnego, nie ustawiając ich w hierarchii (§ 42). W § 77 rozróżnia dialog i głoszenie, widząc dla obu miejsce w misji Kościoła. W tym kursie rozróżnienie służy do projektowania zajęć, nie ustanawia przepisów liturgicznych ani nie daje prowadzącemu mandatu do składania deklaracji za inne wspólnoty.
 
-Dialog nie polega na ustalaniu prawdziwości dogmatu przez głosowanie. W tradycji katolickiej przedmiotem dialogu jest wzajemne poznanie, współpraca oraz poszukiwanie prawdy z poszanowaniem sumienia. W rozmowie z osobą wyznającą inną religię należy ustalić, czy rozmówcy opisują przekonania, badają argumenty, czy planują wspólne działanie. Każdy z tych celów wymaga innych kryteriów powodzenia. Wspólne przygotowanie posiłku dla potrzebujących może być sukcesem mimo nierozstrzygniętego sporu metafizycznego.
+| Forma według § 42 | Przykład sytuacji | Co sprawdza prowadzący? | Czego nie należy wnioskować? |
+|---|---|---|---|
+| Dialog życia | Sąsiedzi opowiadają o tym, jak miejscowa wspólnota wspiera chore rodziny | Czy każdy może wybrać, co chce powiedzieć, i czy grupa nie czyni z jednej osoby rzecznika całej religii? | Że używają tych samych pojęć teologicznych albo zobowiązują się ujawnić swoje przekonania |
+| Dialog działania | Wspólnoty planują dyżury w punkcie pomocy bez względu na deklarowaną religię odbiorców | Czy kryteria pomocy i odpowiedzialność są jawne, a udział w praktykach religijnych nie jest warunkiem pomocy? | Że partnerzy przyjęli jednolite wyznanie wiary |
+| Dialog wymiany teologicznej | Zaproszeni specjaliści wyjaśniają, jak ich tradycje rozumieją pojęcie objawienia | Czy źródła są przypisane właściwym wspólnotom, a nierozstrzygnięte różnice nazwano wprost? | Że prywatna wypowiedź gościa jest oficjalnym stanowiskiem jego wspólnoty |
+| Dialog doświadczenia religijnego | Dorośli rozmówcy przedstawiają znaczenie postu w swoich tradycjach, bez zobowiązania innych do praktykowania go | Czy przejście od opisu do praktyki grupowej nie jest domyślne i czy uczestnik może pozostać obserwatorem? | Że opowieść o praktyce oznacza zaproszenie do wspólnego obrzędu albo jego zatwierdzenie |
 
-| Rodzaj spotkania | Oczekiwany rezultat | Kryterium |
-|---|---|---|
-| Dialog poznawczy | Rzetelny opis stanowisk | Rozmówca rozpoznaje własne stanowisko |
-| Dyskusja filozoficzna | Ocena argumentów | Spójność i uzasadnienie |
-| Współpraca społeczna | Wykonanie zadania | Równy dostęp do pomocy |
+To typy pomocnicze. Spotkanie może zacząć się od rozmowy sąsiadów i przejść do planowania wspólnej pomocy. Wtedy prowadzący jawnie zmienia zadanie: „Usłyszeliśmy różne racje; teraz ustalmy zasady dyżuru dostępnego dla wszystkich”. W sporze o Eucharystię wśród chrześcijan przydatne bywa podobne odróżnienie rozmowy teologicznej od działania praktycznego, ale w odniesieniu do chrześcijańskich wspólnot będzie to kontekst **ekumeniczny**. Nie przedstawiaj klasyfikacji dokumentu o dialogu międzyreligijnym jako instrukcji regulującej ekumeniczną dyscyplinę sakramentów.
+
+**Studium przypadku: jedno zaproszenie, trzy różne aktywności.** Zaproszenie na wieczór w parafii mówi tylko „wspólny dialog”. Program przewiduje rozmowę o poszczeniu, nabór ochotników do pomocy żywnościowej i modlitwę katolicką na zakończenie. Para uczestników ma napisać trzy odrębne punkty programu. Przy każdym podaje cel, rolę gości i jasną informację, czy można nie uczestniczyć. Projekt jest niezaliczony, jeśli od udziału w modlitwie zależy możliwość wolontariatu lub otrzymania pomocy.
+
+**Klucz do omówienia.** Rozmowa o znaczeniu postu może być wymianą doświadczeń; nie zamienia się w ćwiczenie obrzędowe przez sam fakt spotkania. Uzgadnianie zasad dyżuru jest dialogiem działania. Modlitwę należy nazwać katolicką, a przy przedstawianiu jej w programie nie sugerować, że wszyscy goście ją współprowadzą albo potwierdzają jej treść. Kryterium poprawnego zaproszenia: osoba z zewnątrz potrafi rozpoznać, kiedy ma zabrać głos, jakie są warunki udziału i czy może opuścić daną część bez konsekwencji dla pozostałych.
+
+**Źródło kościelne:** Papieska Rada ds. Dialogu Międzyreligijnego i Kongregacja Ewangelizacji Narodów, [*Dialogue and Proclamation*](https://www.vatican.va/roman_curia/pontifical_councils/interelg/documents/rc_pc_interelg_doc_19051991_dialogue-and-proclamatio_en.html), 1991, § 42 i § 77 (angielska wersja wydawcy; odczyt 3.12.2026). Tabela, przypadek i klucz są opracowaniem dydaktycznym kursu, a nie cytatem ani dokumentem Magisterium.
 
 ### 14. Metoda interpretacji wypowiedzi rozmówcy
 
