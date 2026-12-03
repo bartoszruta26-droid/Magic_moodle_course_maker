@@ -22,7 +22,7 @@ Po tych zajęciach uczestnik powinien umieć:
 
 Zanim podejdziesz do zestawu prób, ustal, dlaczego pacjent jest oceniany właśnie teraz. W scenariuszu warsztatowym instruktor może podać zlecenie, np. ocenę chodu przed ćwiczeniami lub ocenę zmian od poprzedniego badania. W praktyce sprawdź zlecenie i informacje od zespołu. Rozróżnij stan typowy dla pacjenta od nowego objawu, ale nie wymagaj potwierdzenia rutynowym testem, gdy zachodzi podejrzenie nagłego zagrożenia.
 
-Nagłe zaburzenie mowy, opadanie jednej strony twarzy lub nowe jednostronne osłabienie kończyny wymagają szybkiej reakcji zgodnie z lokalną ścieżką. W placówce zaalarmuj właściwy zespół; poza placówką przy podejrzeniu udaru należy niezwłocznie wezwać pomoc pod 112 lub 999 [1]. Nie czekaj na samoistne ustąpienie ani nie odkładaj wezwania pomocy na czas dokończenia warsztatu. Jeśli można ustalić bez opóźniania pomocy, zanotuj godzinę zauważenia objawów i godzinę, kiedy pacjent był ostatnio w swoim zwykłym stanie. To nie zawsze są te same godziny. NICE zaleca natychmiastową ocenę w lokalnej ścieżce udarowej przy nagłym zaburzeniu mowy lub języka u dorosłego [2]. Zalecenie dotyczy systemu brytyjskiego; sposób uruchomienia zespołu zależy od miejsca i lokalnej procedury.
+Nagłe zaburzenie mowy, opadanie jednej strony twarzy lub nowe jednostronne osłabienie kończyny wymagają szybkiej reakcji zgodnie z lokalną ścieżką. W placówce zaalarmuj właściwy zespół; poza placówką przy podejrzeniu udaru należy niezwłocznie wezwać pomoc pod 112 lub 999¹. Nie czekaj na samoistne ustąpienie ani nie odkładaj wezwania pomocy na czas dokończenia warsztatu. Jeśli można ustalić bez opóźniania pomocy, zanotuj godzinę zauważenia objawów i godzinę, kiedy pacjent był ostatnio w swoim zwykłym stanie. To nie zawsze są te same godziny. NICE zaleca natychmiastową ocenę w lokalnej ścieżce udarowej przy nagłym zaburzeniu mowy lub języka u dorosłego². Zalecenie dotyczy systemu brytyjskiego; sposób uruchomienia zespołu zależy od miejsca i lokalnej procedury.
 
 Nie wykonuj próby chodu, żeby „sprawdzić”, czy stan pacjenta pozwala bezpiecznie chodzić, jeśli już z wywiadu, obserwacji lub zaleceń wynika brak bezpiecznej asekuracji. Odroczenie pojedynczej próby nie oznacza przerwania całej planowej oceny: można zapisać powód odroczenia i wykonać te części, które są potrzebne i bezpieczne. Jeżeli jednak wystąpi nowy alarmujący objaw, pierwszeństwo ma reakcja zgodna z procedurą, a nie kompletność dokumentacji warsztatowej.
 
@@ -56,7 +56,7 @@ Przed pierwszą próbą zlokalizuj elementy potrzebne do bezpiecznego zatrzymani
 | Higiena | Wykonaj higienę rąk we właściwych momentach; ustal sposób czyszczenia sprzętu wielorazowego oraz utylizacji jednorazowego | Pobierz przygotowany sprzęt lub zmień zakres; nie używaj ponownie wyrobu jednorazowego |
 | Bezpieczeństwo mobilności | Ustal dopuszczalne obciążenie, potrzebę pomocy i dostępność osoby asekurującej, jeśli jest wymagana | Bez warunków do bezpiecznego przeprowadzenia próby odrocz ją i opisz powód |
 
-WHO opisuje higienę rąk w odniesieniu do kontaktu z pacjentem, jego otoczeniem i rodzaju wykonywanej czynności [3]. Uczestnik powinien umieć wskazać moment higieny przed kontaktem i po kontakcie, a także sytuacje, w których dochodzą inne wskazania zgodnie z procedurą. W stacji warsztatowej oceniaj nie tylko fakt użycia preparatu, lecz także właściwy moment oraz rozdzielenie czystego zestawu od sprzętu używanego. Doboru środków ochrony i sposobu dekontaminacji nie ustala się na podstawie samego typu badania neurologicznego.
+WHO opisuje higienę rąk w odniesieniu do kontaktu z pacjentem, jego otoczeniem i rodzaju wykonywanej czynności³. Uczestnik powinien umieć wskazać moment higieny przed kontaktem i po kontakcie, a także sytuacje, w których dochodzą inne wskazania zgodnie z procedurą. W stacji warsztatowej oceniaj nie tylko fakt użycia preparatu, lecz także właściwy moment oraz rozdzielenie czystego zestawu od sprzętu używanego. Doboru środków ochrony i sposobu dekontaminacji nie ustala się na podstawie samego typu badania neurologicznego.
 
 ## 4. Przygotowanie pacjenta i sprawdzenie komunikacji
 
@@ -67,6 +67,26 @@ WHO opisuje higienę rąk w odniesieniu do kontaktu z pacjentem, jego otoczeniem
 5. **Uzgodnij pozycję i możliwość przerwania.** Zapytaj o dotychczasowe pomoce, ograniczenia i objawy nasilane zmianą pozycji. Ułóż pacjenta tak, by pozycja była bezpieczna i możliwa do utrzymania. Odsłaniaj wyłącznie badany obszar. W trakcie okresowo pytaj, czy można kontynuować.
 
 **Przykładowe sformułowanie przed badaniem:** „Chcę sprawdzić, jak wykonuje Pan tę czynność w bezpiecznych warunkach. Najpierw ją pokażę. Jeśli pojawi się ból, zawroty głowy albo będzie Pan chciał przerwy, proszę od razu powiedzieć.” Dopasuj sposób zwracania się do osoby badanej. Nie obiecuj, że próba jest bez ryzyka.
+
+### 4.1. Dostępność a porównywalność wyniku
+
+Dostosuj sposób komunikacji do pacjenta, ale nie opisuj zmienionej próby tak, jakby przebiegła w identycznych warunkach. Najpierw ustal, czy chodzi o usunięcie bariery, czy o ocenę umiejętności, która jest przedmiotem zadania. Na przykład w badaniu siły dobra widoczność polecenia pomaga odróżnić problem z rozumieniem instrukcji od wykonania ruchu. Przy badaniu rozumienia mowy wskazanie odpowiedzi ruchem ręki może natomiast zmienić samą próbę. Jeżeli używasz narzędzia standaryzowanego, sprawdź jego instrukcję i odnotuj odstępstwa. Nie przeliczaj wyniku ze zmienionej próby na wynik formalny, jeżeli podręcznik narzędzia nie dopuszcza takiego postępowania.
+
+Brytyjskie zalecenia NICE dla dorosłych użytkowników NHS wskazują, żeby ograniczać bariery wzroku, słuchu, czytania, mowy i języka oraz dobierać pomoce do potrzeb pacjenta.⁴ To wskazówki organizacji opieki, nie polska podstawa prawna ani instrukcja wykonywania testów neurologicznych. Zasady zgody, dostępu do tłumacza i odnotowania wsparcia sprawdź zgodnie z polityką placówki i zakresem swojej roli. Pytaj pacjenta, a nie osobę towarzyszącą, jaki sposób komunikacji ułatwi udział. Jeżeli korzystasz z tłumacza, kieruj wypowiedź do pacjenta i odnotuj użycie tłumaczenia; osoba towarzysząca nie zastępuje odpowiedniej pomocy językowej w ocenie mającej konsekwencje kliniczne. Jeśli nie można uzyskać wiarygodnego tłumaczenia, rozważ odroczenie zależnej części badania planowego. Nie stosuj tego jako powodu odkładania pomocy w nagłym stanie.
+
+| Sytuacja przed próbą | Dostosowanie organizacyjne | Co trzeba zapisać osobno |
+| --- | --- | --- |
+| Niedosłuch lub otoczenie pełne hałasu | Zapytaj o preferowany sposób rozmowy. Ogranicz hałas, zbliż się z przodu, ustaw źródło światła tak, by twarz była widoczna | Czy polecenie zmieniono na zapis lub pokaz; pierwsza i druga obserwacja nie są automatycznie porównywalne |
+| Słaby wzrok | Sprawdź dostępność zwykle używanych okularów i dostosuj kontrast materiału, o ile nie jest to standaryzowana część próby | Rodzaj pomocy, format materiału i elementy pominięte; trudności z odczytem nie rozstrzygają o rozumieniu języka |
+| Trudność w wypowiadaniu słów przy zachowanej możliwości wskazywania | Daj czas, ustal z pacjentem możliwą odpowiedź gestem lub tablicą; oddziel komunikację potrzebną do organizacji od właściwej próby językowej | Sposób odpowiedzi oraz to, czy oceniano rozumienie, ekspresję czy wyłącznie udział w ćwiczeniu |
+| Bariera językowa | Korzystaj z ustalonej ścieżki uzyskania właściwego tłumaczenia, jeśli jest dostępne i niezbędne | Język instrukcji i rola tłumacza; jeśli narzędzie nie ma właściwej wersji lub procedury, nie przypisuj formalnej punktacji |
+| Ból lub nietolerancja pozycji | Zmień ustawienie, zrób przerwę albo pomiń element wymagający pozycji nie do przyjęcia | Pozycję, przyczynę przerwy i wpływ na porównanie stron lub kolejnych wizyt |
+
+W rozmowie przed badaniem można zastosować metodę sprawdzenia zrozumienia (teach-back). AHRQ proponuje poprosić pacjenta o powtórzenie informacji własnymi słowami albo pokazanie, co ma zrobić, aby ocenić jasność wyjaśnienia.⁵ Nie oceniaj pacjenta za błędne powtórzenie: najpierw przeformułuj własne polecenie. Przykład na stacji: „Chcę sprawdzić, czy dobrze wyjaśniłam. Proszę powiedzieć lub pokazać, od czego zaczniemy.” To sposób prowadzenia rozmowy, a nie test afazji, świadomości ani pamięci. Przy próbie formalnej obowiązuje instrukcja narzędzia, a nie dowolne wielokrotne podpowiadanie.
+
+### 4.2. Warunki środowiskowe w opisie funkcjonowania
+
+ICF rozróżnia m.in. funkcjonowanie w danym kontekście i czynniki środowiskowe.⁶ W tym warsztacie wykorzystaj tę perspektywę do opisania warunków, nie do nadawania kodów na podstawie pojedynczej próby. Przykład: „Pacjent wykonał przejście przy użyciu znanej sobie podpory i w spokojnym korytarzu; próby bez podpory nie przeprowadzono ze względów bezpieczeństwa.” Użyta pomoc i otoczenie są częścią opisu. Z tego zapisu nie wynika, że pacjent wykona tyle samo w zatłoczonym korytarzu lub bez podpory. Na odwrót, gorsze wykonanie w nieprzygotowanym miejscu nie dowodzi pogorszenia funkcji układu nerwowego. Wyniki kliniczne trzeba interpretować z całością badania. Nie wyprowadzaj punktacji WHODAS z obserwacji jednej czynności.
 
 ## 5. Warsztat: przypadki i informacja zwrotna
 
@@ -94,6 +114,16 @@ Instruktor ocenia w skali **wykonano / częściowo / nie wykonano**: (1) ustalen
 4. Dlaczego same przeszkody w komunikacji nie uzasadniają wniosku o zaburzeniu funkcji poznawczych?
 5. Co powinno wydarzyć się wcześniej podczas nowego objawu alarmowego: zakończenie listy prób czy uruchomienie lokalnej ścieżki pomocy?
 
+### Odpowiedzi i kryteria omówienia
+
+1. **„Nie oceniono” oznacza brak podstaw do stwierdzenia wyniku.** Przykład: odstąpiono od próby chodu, bo nie było warunków do bezpiecznej asekuracji. Nie wpisać „chód prawidłowy”, „próba ujemna” ani „chód zaburzony”. 
+2. **Odnotuj oba czasy wraz ze źródłem.** Przykład: „O 10:12 zauważyłam niewyraźną mowę; o 10:00, według prowadzącej, mowa była jak zwykle”. Gdy czasu nie ustalono, podaj „nieznany”, zamiast go zgadywać. Nie opóźniaj reakcji, aby go ustalić.
+3. **Zapisz zmianę, jeżeli wpływa na bezpieczeństwo, dostępność lub interpretację.** Pozycja z podparciem i bez podparcia to różne warunki. Podobnie wykonanie po demonstracji nie jest automatycznie równoważne wykonaniu po samym poleceniu ustnym.
+4. **Brak reakcji nie mówi, która część komunikacji zawiodła.** Najpierw sprawdź m.in. słyszalność, widoczność, język i zrozumiałość instrukcji. Potem opisz, co pacjent wykonał i przy jakiej pomocy; pojedyncza obserwacja nie rozstrzyga o przyczynie.
+5. **Pierwszeństwo ma reakcja zgodna z lokalną ścieżką.** Ostatnie rutynowe pozycje z listy zostają niewykonane. Uczestnik powinien umieć krótko przekazać, co się zmieniło, kiedy i względem jakiej obserwacji.
+
+**Próba porównawcza na stacji:** jedna osoba odgrywa pacjenta, druga badającego, trzecia notuje. W scenariuszu A prowadzący podaje polecenie z drugiego końca pomieszczenia. W scenariuszu B polecenie podaje z bliska w spokojnym otoczeniu. Nie zmieniaj jednocześnie polecenia i otoczenia, jeśli chcesz omówić wpływ jednego czynnika. Po obu wariantach obserwator przedstawia osobno warunki, zachowanie i ograniczenie wnioskowania. Nie symuluj choroby przez wydawanie pacjentowi poleceń, których nie dało się usłyszeć, a następnie klasyfikowanie odpowiedzi jako zaburzenia poznawczego.
+
 ## 6. Zapis warunków i przekazanie informacji
 
 Oddziel trzy stwierdzenia: **co wykonano**, **co zaobserwowano**, **czego nie można z tego wywnioskować**. Odnotuj pozycję, użyte pomoce, stopień samodzielności lub asysty, istotne objawy i powód pominięcia próby. Opis powinien pozwolić kolejnemu badającemu odtworzyć sposób wykonania. Jeśli lokalna dokumentacja przewiduje dodatkowe pola, stosuj je. Do publicznych plików szkoleniowych nie wpisuj rzeczywistych danych pacjenta.
@@ -118,5 +148,8 @@ Sprawdzenie odnośników: 3 grudnia 2026 r. Linki służą do oglądania materia
 1. Pacjent.gov.pl. [Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar). Informacja dla pacjentów w Polsce: objawy i wezwanie pomocy. Dostęp: 3 grudnia 2026.
 2. National Institute for Health and Care Excellence. [Suspected neurological conditions: recognition and referral. Recommendations for adults aged over 16, NG127](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16). Zalecenia brytyjskie dotyczące rozpoznania i kierowania, a nie polskich zasad organizacyjnych. Dostęp: 3 grudnia 2026.
 3. World Health Organization. [Hand Hygiene: Why, How & When?](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/infection-prevention-and-control/hand-hygiene-when-and-how-leaflet.pdf). Materiał dotyczący higieny rąk w opiece zdrowotnej. Dostęp: 3 grudnia 2026.
+4. National Institute for Health and Care Excellence. [Patient experience in adult NHS services: recommendations, CG138](https://www.nice.org.uk/guidance/cg138/chapter/Recommendations). Dostępność i udział pacjenta w komunikacji; dokument brytyjskiego NHS. Dostęp: 3 grudnia 2026.
+5. Agency for Healthcare Research and Quality. [Use the Teach-Back Method: Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html). Narzędzie komunikacji opracowane w USA, nie narzędzie diagnostyczne. Dostęp: 3 grudnia 2026.
+6. World Health Organization. [International Classification of Functioning, Disability and Health (ICF)](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health). Ramy opisu funkcjonowania i czynników środowiskowych. Dostęp: 3 grudnia 2026.
 
-**Do dalszej rozbudowy 16.2:** dodatkowe scenariusze dostępności, wariant oddziałowy i ambulatoryjny, recenzja kliniczna, autorska karta stanowiskowa SVG oraz test renderowania w Moodle. Nie oznaczać jako ukończone przed recenzją i uzupełnieniem.
+**Do dalszej rozbudowy 16.2:** wariant oddziałowy i ambulatoryjny, dodatkowe ćwiczenia, recenzja kliniczna oraz test renderowania w Moodle. Nie oznaczać jako ukończone przed recenzją i uzupełnieniem.
