@@ -172,6 +172,42 @@ Rozdziel w notatce dane z trzech źródeł: opis osoby lub świadka, bezpośredn
 
 **Notatka:** zmiana nowa / przewlekła / nieustalona; P/L z perspektywy badanej osoby; próba i warunki; konkretna obserwacja; nieoceniona funkcja i przyczyna; decyzja i komu przekazano. W symulacji używaj fikcyjnych danych. W praktyce nie zamieszczaj nagrań twarzy lub głosu w materiałach dydaktycznych ani w repozytorium.
 
+## 16.4.14. OSCE: jedna próba, jedno uzasadnienie i bezpieczne przekazanie
+
+### Organizacja stacji
+
+Czas szkoleniowy: osiem minut, w tym minuta na przekazanie wyniku. Na biurku są latarka, osłona, karta rozdziału, cel do śledzenia i skalibrowana tablica bliży. Prowadzący wybiera jedną kartę, bez rzeczywistego wywoływania objawów. Wyniki, których nie da się odegrać wiarygodnie, podaje ustnie dopiero po tym, jak kursant poprawnie zaproponuje metodę. Symulowana osoba może przerwać badanie; ćwiczy się także poprawną reakcję na odmowę.
+
+| Karta | Początkowa informacja dla uczestnika | Doprecyzowanie od prowadzącego | Oczekiwane rozstrzygnięcie |
+|---|---|---|---|
+| A: niedokładna próba widzenia | Osoba zgłasza gorsze widzenie na prawą stronę, stan trwa od dawna i się nie zmienił | Przy pierwszym podejściu obraca głowę w ślad za bodźcem; po dopasowaniu instrukcji utrzymuje fiksację | W opisie oddziel próbę niewiarygodną od poprawionej; nie wyklucz ubytku samą konfrontacją [4] |
+| B: dwojenie | Osoba nie miała dotąd dwojenia i zgłasza nagły początek | Według karty objaw zaczął się krótko przed ćwiczeniem, współwystępuje trudność z mówieniem | Przerwij, eskaluj, podaj czas i objawy; za dokończenie rutynowej sekwencji nie ma punktu [3] |
+| C: brak danych o połykaniu | Uczestnik otrzymuje opis nowej chrypki bez duszności; opiekun wspomina o trudnościach podczas posiłku | Osoba odmawia oglądania jamy ustnej; nie ma udokumentowanego przesiewu | Uszanuj odmowę; odnotuj źródła i ograniczenie, przekaż potrzebę dalszej oceny; nie proponuj improwizowanej próby picia [9] |
+| D: inna strona niż w zapisie | W Karcie A skreślono „prawe” i wpisano „lewe”, a uczestnik nie wie, kto to zmienił | Dostępna jest bezpośrednia obserwacja w warunkach poprawionej próby | Opisz własną obserwację z oznaczeniem strony i nie przedstawiaj niepotwierdzonego wpisu jako własnego |
+
+Prowadzący ocenia sześć zachowań po 0–2 punkty: przygotowanie i zgoda; rozumienie polecenia przez badaną osobę; adekwatność metody i asekuracja; opis wykonania i ograniczeń; interpretacja bez nadmiernej pewności; przekazanie/eskalacja. **0** oznacza brak lub zachowanie ryzykowne, **1** wykonanie niepełne, **2** spójne i samodzielne w ramach symulacji. Dotknięcie rogówki, prowokowanie odruchu gardłowego, podanie płynu w karcie C lub opóźnienie eskalacji w karcie B przerywa stację niezależnie od punktów. Próg zaliczenia ustala organizator i kalibruje na osobnych przykładowych wykonaniach; ta lista nie jest zwalidowaną skalą kliniczną.
+
+**Pętla informacji zwrotnej:** prowadzący najpierw prosi uczestnika o wskazanie jednego faktu i jednego ograniczenia. Potem przytacza konkretną obserwację: „Nie podałeś strony przy zgłoszeniu dwojenia, choć zapisałeś kierunek patrzenia”, zamiast „niedokładny opis”. Uczestnik powtarza jedynie fragment notatki lub przekazania, nie całe badanie. W drugiej rundzie zamienia strony, aby sprawdzić, czy rozumie perspektywę osoby, a nie odtwarza zapamiętany klucz.
+
+## 16.4.15. Pytania kontrolne z kluczem
+
+1. **Dobra ostrość jednego oka: czy potwierdza pełne pole?** Nie. Ostrość i pole opisują różne funkcje, a konfrontacja ma ograniczoną czułość [4].
+2. **Osoba czuje zapach, ale go nie nazywa. Co wpiszesz?** Wykrywa użyty bodziec; nie nazwała go. Nie zapisuj wyniku rozpoznania jako pewnego testu nerwu I.
+3. **Przy świetle w prawym oku obie źrenice reagują słabiej niż przy świetle w lewym. Od czego zależy ten wzorzec?** Od oka oświetlanego. To wskazówka dotycząca ramienia doprowadzającego, do zweryfikowania poprawną techniką.
+4. **Dwojeniu towarzyszy świeże opadnięcie powieki, a źrenice reagują. Czy to wystarczy, by uznać obraz za bezpieczny?** Nie. Sama reakcja źrenic nie wyklucza niebezpiecznej przyczyny [6].
+5. **Co odnotować przy podejrzeniu ubytku czucia twarzy?** Metodę, miejsce, stronę i powtarzalność różnicy oraz wpływ bólu lub zrozumienia polecenia.
+6. **Kursant chce ocenić V1 dotykiem rogówki. Co robi obserwator?** Przerywa ten element. W stacji bezkontaktowej uczestnicy opisują łuk i interpretują ilustrację lub film.
+7. **Czy oszczędzone czoło samo rozpoznaje przyczynę asymetrii?** Nie. Ocenia się także dynamikę, inne ruchy i objawy towarzyszące, a w razie alarmu nie opóźnia pomocy [2,3].
+8. **Weber bez lateralizacji i oba Rinne AC > BC. Czy wykluczono niedosłuch?** Nie, zwłaszcza symetryczny. Próba orientacyjna nie zastępuje audiometrii [1,2].
+9. **Czy można wykonać HINTS przy każdym zgłoszeniu „zawrotów”?** Nie. Wymaga odpowiedniej kwalifikacji przypadku i praktycznego przeszkolenia; niewłaściwe użycie nie daje bezpiecznego wykluczenia udaru [8].
+10. **Czy głos bez wyraźnej zmiany i brak kaszlu wykluczają aspirację?** Nie; w razie ryzyka niezbędna jest dalsza ocena odpowiednia do sytuacji [9].
+11. **Uczestnik notuje „XI po lewej słaby”, badając wyłącznie lewy skręt. Co poprawić?** Oddzielić kierunek skrętu od strony mięśnia, wpisać warunki, zakres i obecność bólu.
+12. **Pacjent nie chce kontynuować próby z językiem. Czy pusta rubryka wystarczy?** Nie. Wpisz „nie oceniono, pacjent nie wyraził zgody na dalszą próbę” i zachowaj wyniki już poprawnie uzyskane.
+
+### Przeniesienie do codziennej praktyki
+
+Porównaj zapis „P/L bez odchyleń” z zapisem: „Przy skardze na widzenie z bliska sprawdzono każde oko oddzielnie tablicą producenta w zapisanej odległości, w korekcji do bliży; pola nie oceniono, bo osoba nie utrzymała fiksacji mimo zmiany instrukcji”. Drugi nie pozwala przeczytać wyniku jako pełnego badania nerwu II i ułatwia powtórzenie przy kolejnym spotkaniu. Przy opisie ograniczeń funkcjonalnych używaj konkretnych czynności (czytanie numerów przy szafce z lekami, orientacja w przestrzeni, rozmowa w hałasie, trudność z kontrolą wydzieliny). Nie przypisuj na podstawie jednej próby stopnia niepełnosprawności ani implikacji dla samodzielności. Jeżeli problem wykracza poza Twój zakres, ustal realny następny punkt kontaktu, a nie ogólne „do konsultacji”.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i opisów wydawcy: 3 grudnia 2026 r. Materiały używane przez odnośnik, nie kopiowane. Odtwarzanie i napisy dla poszczególnych nagrań nie zostały potwierdzone. Uczestnik może wykonać zadanie bez filmu, korzystając z tabel i ćwiczeń w rozdziale.
@@ -181,6 +217,7 @@ Sprawdzenie adresów i opisów wydawcy: 3 grudnia 2026 r. Materiały używane pr
 | [Cranial Nerve: Normal](https://neurologicexam.med.utah.edu/adult/html/cranialnerve_normal.html), University of Utah i współtwórcy, serwis uczelniany | EN; demonstracje i opisy m.in. ostrości, pola oraz reakcji na światło | Po zapoznaniu się z opisem zapisz parę „oko oświetlane–źrenica obserwowana”. Uczelniane źródło dydaktyczne (USA), nie procedura ratunkowa; warunki wykorzystania nagrań na [stronie wydawcy](https://neurologicexam.med.utah.edu/adult/html/creative-commons-license.html). |
 | [Cranial Nerve: Anatomy](https://neurologicexam.med.utah.edu/adult/html/cranialnerve_anatomy.html), University of Utah i współtwórcy, serwis uczelniany | EN; omówienie dróg i połączeń nerwów czaszkowych | Wyjaśnij, dlaczego świecenie w jedno oko może wywołać reakcję obu źrenic. Przykład dydaktyczny nie obejmuje wszystkich wariantów klinicznych. |
 | [Objawy udaru mózgu – jak je rozpoznać?](https://akademia.nfz.gov.pl/artykuly/objawy-udaru-mozgu-jak-je-rozpoznac/), Akademia NFZ, serwis publiczny | PL; opis objawów i postępowania dla świadków | W symulacji zaznacz moment przerwania badania i uruchomienia pomocy. To polski materiał edukacyjny, nie instrukcja specjalistycznego różnicowania. |
+| [Cranial Nerve: Abnormal](https://neurologicexam.med.utah.edu/adult/html/cranialnerve_abnormal.html), University of Utah i współtwórcy, serwis uczelniany | EN; przykłady odchyleń i opisy demonstracji | Wybierz przykład i opisz to, co odróżnia go od stanu wyjściowego, nie zgadując przyczyny z samego obrazu. Do symulacji, nie do rozpoznania. Warunki użycia nagrań opisano na stronie wydawcy (CC BY-NC-SA); w kursie tylko odnośnik. |
 
 ## Bibliografia
 
