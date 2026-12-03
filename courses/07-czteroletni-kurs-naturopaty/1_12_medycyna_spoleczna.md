@@ -1057,3 +1057,29 @@ Czym różni się ocena funkcjonalna od decyzji administracyjnej? Pierwsza opisu
 ### Bezpieczeństwo
 
 Nie wystawiaj orzeczeń poza zakresem uprawnień i nie gwarantuj pozytywnego rozstrzygnięcia.
+
+## 1.12.36. Pomoc społeczna
+
+### Podstawy
+
+Pomoc społeczna wspiera osoby i rodziny doświadczające trudności, których nie mogą przezwyciężyć przy wykorzystaniu dostępnych zasobów. Praca socjalna, świadczenia pieniężne i usługi mają odmienne cele i warunki dostępności.
+
+### Interpretacja
+
+Plan pomocy powinien wynikać z potrzeb i preferencji zainteresowanej osoby. Ocena zasobów obejmuje sieć wsparcia, sytuację mieszkaniową, dochody i ograniczenia funkcjonalne, z zachowaniem proporcjonalności zbieranych danych.
+
+### Studium przypadku
+
+Samotny senior ma trudności z przygotowaniem posiłków. Za jego zgodą ustal możliwości wsparcia sąsiedzkiego, usług opiekuńczych i konsultacji zdrowotnej.
+
+### Warsztat
+
+Opracuj plan koordynacji z wyznaczeniem odpowiedzialności, terminu kontaktu i miernika skuteczności, np. regularnego dostępu do posiłków.
+
+### Pytanie kontrolne
+
+Czy skierowanie do pomocy społecznej kończy odpowiedzialność za uzgodniony plan? Nie; istotne jest potwierdzenie, czy osoba uzyskała pomoc.
+
+### Bezpieczeństwo
+
+Nie uzależniaj pomocy od przyjęcia niepotrzebnych preparatów ani od ujawnienia danych niezwiązanych z celem.
