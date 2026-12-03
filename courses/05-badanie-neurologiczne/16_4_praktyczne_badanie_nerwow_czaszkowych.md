@@ -130,6 +130,48 @@ Nagłego niedosłuchu nie odsyłaj do odległej, rutynowej kontroli tylko dlateg
 
 **Część przedsionkowa.** Zapytaj o dynamikę: stałe objawy czy odrębne napady, początek, zależność od zmiany pozycji, możliwość siedzenia i chodzenia, towarzyszące dwojenie lub zaburzenia mowy. Słowo „zawroty” nie zastępuje opisu czasu i wyzwalaczy. Przy wyraźnej niestabilności nie każ osobie samodzielnie wstawać. Samo rozpoznanie oczopląsu w filmie nie daje uprawnienia do interpretacji HINTS. Amerykańskie wytyczne GRACE-3 odnoszą HINTS do właściwie dobranej grupy pacjentów z ostrym zespołem przedsionkowym i oczopląsem oraz do klinicystów odpowiednio przeszkolonych [8]. Nie jest to sposób domowego wykluczania udaru.
 
+## 16.4.11. Nerwy IX i X: głos, podniebienie i ryzyko dysfagii
+
+Oddziel trzy pytania kliniczne: czy zmienił się głos, czy zmienił się ruch obserwowany podczas fonacji i czy pojawiły się trudności podczas jedzenia lub w kontrolowaniu śliny. Wygodnie siedzącą osobę można poprosić o krótkie wypowiedzenie samogłoski, jeśli zgadza się i może zrobić to bez wysiłku. Zapisz, czy głos jest zachrypnięty, osłabiony lub zmieniony względem zwykłego, i czy udało się zobaczyć ruch podniebienia. Jeśli język lub pozycja zasłania obraz, nie zastępuj braku danych wnioskiem o asymetrii. Nie forsuj obserwacji za pomocą narzędzi.
+
+W uproszczonym opisie IX przewodzi część informacji czuciowej z gardła, a X ma istotny udział w ruchach podniebienia i gardła oraz w funkcji krtani [1,2]. Próba fonacji nie izoluje nerwu IX i nie rozpoznaje przyczyny chrypki. Kierunek przemieszczenia języczka jest co najwyżej częścią większego obrazu; w razie wątpliwości zapisz ruch obu stron zamiast ustalać lokalizację na podstawie jednego punktu.
+
+**Odruch gardłowy nie jest testem bezpieczeństwa połykania.** Ani wywoływanie odruchu, ani próba picia nie są elementem tego stanowiska. Ryzyko aspiracji, także niemej, wymaga oceny zgodnej z lokalną procedurą i zakresem kompetencji. ASHA odróżnia przesiew ryzyka dysfagii od potwierdzenia obecności lub braku aspiracji; obserwacja przyłóżkowa nie zastępuje w tym celu właściwej oceny, prowadzonej w razie wskazań z użyciem badań instrumentalnych [9]. Nie utożsamiaj amerykańskich nazw zawodów ani organizacji świadczeń z polskimi uprawnieniami.
+
+| Co pada w wywiadzie lub jest widoczne | Co wpisać i przekazać | Czego nie robić w warsztacie |
+|---|---|---|
+| Świeża zmiana głosu bez innych znanych danych | Początek, dynamika, zabieg lub infekcja w wywiadzie, duszność jeśli występuje | Nie przypisywać IX/X ani nie wywoływać odruchu dla potwierdzenia |
+| Krztuszenie zgłaszane przez opiekuna, ale w sali bez kaszlu | Źródło informacji, kiedy i przy czym to obserwowano, aktualny stan | Nie podawać wody dla „wykluczenia” aspiracji |
+| Nagłe trudności z połykaniem i nowa dyzartria lub dwojenie | Czas pierwszych objawów, ostatni stan wyjściowy, lokalna eskalacja | Nie opóźniać pomocy dla pełnego badania nerwów |
+| Osoba zgłasza bolesne połykanie, bez danych o mechanice | Oddziel ból od problemów z przemieszczeniem pokarmu i kontrolą wydzieliny | Nie traktować wszystkich skarg jako wskazujących na porażenie nerwu |
+
+## 16.4.12. Nerwy XI i XII: porównaj ruchy, uwzględnij ograniczenia
+
+**XI.** Oceń ustawienie barków oraz możliwość wzruszenia barkami i obrotu głowy. W praktyce porównuje się głównie czynność mięśni czworobocznych oraz mostkowo-obojczykowo-sutkowych [1,2]. Jeśli nie ma przeciwwskazań i badanie jest nadzorowane, opór musi być lekki i porównywalny po obu stronach. Ból szyi lub barku, uraz, świeży zabieg i ograniczenia ruchowe uzasadniają odstąpienie od próby oporowej. Przy typowym obrocie twarzy w lewo prawy mięsień mostkowo-obojczykowo-sutkowy przyczynia się do ruchu; w notatce oddziel kierunek ruchu od nazwy badanego mięśnia. „Osłabienie lewego skrętu głowy” bez określenia bólu i warunków nie jest równoznaczne z „uszkodzeniem lewego XI”.
+
+**XII.** Za zgodą obejrzyj język w spoczynku, potem przy dobrowolnym wysunięciu i przemieszczeniu na boki w dogodnym zakresie. Zanotuj względną symetrię, zakres, tempo i ewentualny zanik; nie utożsamiaj pojedynczych nieswoistych ruchów języka z fascykulacjami. Zmiany po zabiegu, obrzęk, ból, zrozumienie polecenia i zmęczenie mogą pogarszać wykonanie. Odchylenie w izolacji nie rozstrzyga, czy zmiana dotyczy jądra, nerwu czy dróg nadrzędnych. Bezpieczna edukacja łączy obserwację z oceną mowy z lekcji 16.3, lecz nie zakłada na tej podstawie bezpiecznego połykania [9].
+
+**Próba partnerska:** jeden uczestnik nadaje polecenie i obserwuje, drugi wypełnia kartę, trzeci odgrywa osobę symulowaną. W kolejnym powtórzeniu aktor zgłasza przewlekły ból barku i prosi, by nie przykładać oporu. Wynik poprawny obejmuje uszanowanie odmowy i wpisanie „czynny zakres ograniczony bólem; oporu nie badano”, a nie próbę zmiany decyzji pacjenta.
+
+## 16.4.13. Interpretacja całości: wzorzec, dynamika, jakość pomiaru
+
+Rozdziel w notatce dane z trzech źródeł: opis osoby lub świadka, bezpośrednią obserwację i swoją hipotezę. Gdy obserwujesz kilka odchyleń, najpierw sprawdź, czy da się je wyjaśnić wspólną przeszkodą badania (ból, zrozumienie, przesunięcie głowy, brak korekcji), a dopiero później wspólną lokalizacją. Takie sprawdzenie hipotezy jest przydatne w stabilnej sytuacji; nie powinno opóźniać ścieżki alarmowej.
+
+| Zestaw sygnałów | Uzasadniona myśl robocza | Jakie dane mogą zmienić ocenę |
+|---|---|---|
+| Ograniczony ruch oka, zmiana czucia na twarzy po tej samej stronie | Więcej niż jedna funkcja; nie redukuj do izolowanego porażenia | Początek, uraz, ból głowy, wynik widzenia i pozostałe ruchy oczu |
+| Objaw nerwu czaszkowego i nowa niesprawność kończyn po przeciwnej stronie | Możliwy wzorzec pniowy obejmujący drogi długie [2] | Dokładna strona, rodzaj utraty funkcji, czas, pełniejsze badanie przez właściwy zespół |
+| Osłabienie mimiki narastające w czasie wraz z męczliwością, bez jednoznacznego ubytku czucia | Nie ograniczaj myślenia do jednego nerwu lub do jednej próby | Zmiana w trakcie dnia, odpoczynek, wpływ na oddychanie i połykanie |
+| Chrypka bez danych sprzed zabiegu | Wynik opisuje głos; jednostronność zaburzenia nie wynika z jego brzmienia | Wcześniejszy stan, charakter badania, ocena laryngologiczna jeśli wskazana |
+
+### Krótka stacja interpretacyjna
+
+- **Scenariusz A: różne strony.** Aktywność prawej połowy twarzy wygląda inaczej niż wyjściowo, a pacjent od kilku minut zgłasza słabość lewej ręki. Oczekiwany ruch kursanta: nazwać nagłą zmianę i jej strony, przerwać badanie, uruchomić procedurę, przekazać czas. Nie wymaga się wskazania konkretnego jądra.
+- **Scenariusz B: nagła zmiana słuchu.** Aktor nie słyszy jak zwykle jednym uchem od rana. Weber i Rinne są niespójne. Oczekiwane: nie wykluczać ubytku; przekazać dynamikę i skierować do pilnej oceny zgodnie z lokalną procedurą. Jeśli współwystępują świeże objawy ogniskowe, nie traktować ich jako osobnego, planowego problemu [3,7].
+- **Scenariusz C: niepewny wynik gardłowy.** Osoba mówi krótko i spokojnie, ale opiekun zgłasza problem podczas posiłku. Oczekiwane: wpisać obie informacje osobno; brak kaszlu w sali nie wyklucza aspiracji. Nie przeprowadzać próby płynem, wybrać właściwą ścieżkę oceny [9].
+
+**Notatka:** zmiana nowa / przewlekła / nieustalona; P/L z perspektywy badanej osoby; próba i warunki; konkretna obserwacja; nieoceniona funkcja i przyczyna; decyzja i komu przekazano. W symulacji używaj fikcyjnych danych. W praktyce nie zamieszczaj nagrań twarzy lub głosu w materiałach dydaktycznych ani w repozytorium.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i opisów wydawcy: 3 grudnia 2026 r. Materiały używane przez odnośnik, nie kopiowane. Odtwarzanie i napisy dla poszczególnych nagrań nie zostały potwierdzone. Uczestnik może wykonać zadanie bez filmu, korzystając z tabel i ćwiczeń w rozdziale.
@@ -150,3 +192,4 @@ Sprawdzenie adresów i opisów wydawcy: 3 grudnia 2026 r. Materiały używane pr
 6. Patel RD, Burdon MA. Isolated third cranial nerve palsies-modern management principles. Eye (Lond). 2022;36:460–1. doi:10.1038/s41433-020-01349-1.
 7. National Institute for Health and Care Excellence. Hearing loss in adults: assessment and management. NG98. Recommendations [Internet]. [cyt. 2026 gru 3]. Dostęp: https://www.nice.org.uk/guidance/ng98/chapter/recommendations.
 8. Edlow JA, Carpenter C, Akhter M, Khoujah D, Marcolini E, Meurer WJ, i wsp. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department. Acad Emerg Med. 2023;30(5):442–86. doi:10.1111/acem.14728.
+9. American Speech-Language-Hearing Association. Swallowing Screening [Internet]. ASHA Practice Portal; [cyt. 2026 gru 3]. Dostęp: https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/swallowing-screening.
