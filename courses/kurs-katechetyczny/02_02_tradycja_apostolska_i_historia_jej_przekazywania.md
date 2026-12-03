@@ -247,6 +247,53 @@ flowchart TD
 
 Kursant mówi: „W 2025 r. powtórzono sobór, więc wszystkie dawne spory i dzisiejsze podziały zostały zakończone”. Przygotuj dwie poprawki: „Upamiętnienie jest odrębnym wydarzeniem i świadectwem aktualnej recepcji” oraz „Cel dialogu nie jest jeszcze poświadczeniem zakończenia wszystkich podziałów”. Przy każdej wskaż dokument innego typu. W pracy ustnej prowadzący może dopytać, czy uczestnik zauważył różnicę między upamiętnieniem wspólnego dziedzictwa a ustanowieniem nowego przepisu. Nie żąda się od uczestnika wykonania gestu liturgicznego jako dowodu zrozumienia.
 
+## 13. Porównanie katolicko-luterańskie bez pozornej zgody
+
+### 13.1. Najpierw porównuj odpowiedzi na to samo pytanie
+
+W *Konfesji augsburskiej* art. VII opis jedności Kościoła wiąże ją z Ewangelią i sprawowaniem sakramentów, rozróżniając to od konieczności identycznych obrzędów ustanowionych przez ludzi.²⁵ W art. XV tekst omawia praktyki służące dobremu porządkowi i zarazem zastrzega, by nie traktować zachowania takich praktyk jako warunku zbawienia.²⁶ To określone stanowisko źródła konfesyjnego. Korzystamy z angielskiej edycji Concordia Publishing House jako z wydania tekstu do analizy, nie zamiennika odpowiedzi każdej wspólnoty luterańskiej w określonym kraju. Przy parafrazie polskiej podpisz ją jako parafrazę, nie cytat z wydania polskiego.
+
+Katolicki KKK 83 odróżnia Tradycję apostolską od rozmaitych tradycji lokalnych.² Zbieżność praktycznego stwierdzenia, że nie każda forma obrzędowa należy do tego samego porządku, nie wystarcza do ogłoszenia pełnej zgodności definicji Kościoła, autorytetu lub roli Tradycji. Najpierw ustal, czy oba teksty używają słowa „tradycja” w tym samym znaczeniu i czy odpowiadają na to samo pytanie. Jeśli nie, zapisz różnicę jawnie, zamiast umieszczać obie wypowiedzi w jednej kolumnie „zgoda”.
+
+### 13.2. Granice języka porównawczego
+
+Dekret *Unitatis redintegratio* 11 daje katolicką wskazówkę dla dialogu: przedstawiać własne nauczanie jasno, bez zacierania sensu, i przy porównaniu zwracać uwagę na powiązanie poszczególnych prawd z podstawą wiary.²⁷ „Hierarchia prawd” w tym ujęciu opisuje relacje i centralność, nie wykaz prawd opcjonalnych. W kursie ma to konkretną konsekwencję: nagromadzenie przypadkowych odmienności przesłania przedmiot rozmowy, a przypisanie pozornej zgody usuwa rzeczywistą różnicę. Potrzeba zarazem precyzyjnego wskazania wspólnego tematu i uczciwego odnotowania miejsca, którego się nie rozstrzygnęło.
+
+| Pytanie do pary tekstów | Co jest porównywalne? | Co wymaga następnego źródła? |
+|---|---|---|
+| Czy wszystkie praktyki kościelne mają tę samą rangę? | Rozróżnienie treści wiary i określonych form lub zwyczajów w każdym z tekstów | Dokładne znaczenie Tradycji apostolskiej w danej tradycji i odrębne przepisy praktyczne |
+| Czy te same słowa oznaczają te same twierdzenia? | Można porównać, czy termin występuje i jaki wniosek autor z niego wyciąga | Pełna zgodność w rozumieniu Kościoła, sakramentów i autorytetu |
+| Czy wspólna deklaracja ws. chrztu rozstrzyga wszystkie pytania? | Można wskazać sygnatariuszy i twierdzenie o wyraźnie opisanym zakresie | Pojedynczy przypadek innego sakramentu, stanowisko innych wspólnot i normy praktyczne |
+| Czy można odmówić osobistej deklaracji na zajęciach? | Wiedzę można sprawdzać przez rzetelne odtworzenie stanowisk | Nie wnioskuj o motywacji ani przekonaniach z wyboru zadania tekstowego |
+
+~~~mermaid
+flowchart TD
+    A["Wybierz wspólne pytanie"] --> B["Przypisz dwa źródła ich tradycjom"]
+    B --> C["Wyjaśnij różne znaczenia słów"]
+    C --> D["Nazwij zgodność w ograniczonym zakresie"]
+    C --> E["Nazwij rozbieżność lub brak danych"]
+    D --> F["Nie obiecuj praktycznych skutków bez osobnej podstawy"]
+    E --> F
+~~~
+
+Ten schemat służy analizie porównawczej, nie zastępuje źródłowej teologii ani kompetencji ekumenicznych. Jeżeli przy odczycie kursant nie potrafi znaleźć tekstu którejś strony, wraca do pytania o źródło zamiast wypełniać wykres domysłem.
+
+### 13.3. Laboratorium z kompletem dowodów
+
+**Karta 1: opis jednostronny.** Autor notatki powołuje się wyłącznie na katolicką katechezę, a następnie przypisuje całemu luteranizmowi twierdzenie o tym samym znaczeniu „tradycji”. Ocena poprawna: notatka może opisać treść katolickiej wypowiedzi, ale nie może dowodzić poglądu innej tradycji bez jej odrębnego źródła. Dodaj wskazanie art. VII lub XV i spróbuj odtworzyć przedmiot wypowiedzi bez utożsamiania go z KKK 83.
+
+**Karta 2: dwa dokumenty, dwa typy twierdzeń.** W zestawie jest tekst konfesyjny, późniejszy dokument dialogu i krótki wstęp redakcyjny. Pierwszemu przypisz rodzaj stanowiska, drugiemu zakres wspólnego uzgodnienia, trzeciemu odpowiedzialność redaktora. Wykaż, że każde odsyła do innego pytania. Nie przyznawaj punktu za samą obecność trzech nazw: trzeba podać zdanie ze źródła i znak, że kursant odróżnia typ wypowiedzi.
+
+**Karta 3: korekta publicznej prezentacji.** Slajd mówi „te wspólnoty rozumieją tradycję tak samo”. Uczestnik proponuje następny slajd: „W przytoczonych tekstach obie wypowiedzi umieją rozróżnić wiarę od wybranych form obrzędowych. Nie rozstrzygnęliśmy, czy jednakowo rozumieją zakres Tradycji apostolskiej”. Wymóg zaliczenia: wskazać wprost dwa teksty i opisać brakujące źródło do mocniejszego wniosku. Przy pracy na zamkniętym spotkaniu także nie przypisuj wypowiedzi osobie, która nie udzieliła zgody na cytowanie jej jako stanowiska grupy.
+
+### 13.4. Przypadek 11: prowadzący jest gospodarzem rozmowy, nie egzaminatorem przekonań
+
+W zajęciach uczestniczą osoby, które nie chcą odpowiadać na pytanie o przynależność konfesyjną. Zamiast prosić o głos „w imieniu” tradycji, przygotuj dwa teksty z podanym wydawcą i zdefiniuj to samo zadanie dla wszystkich: wskaż twierdzenie, zakres, różnicę i konsekwencję dydaktyczną. Poproś o odrębne zaznaczenie przykładu własnej refleksji zamiast przypisywania go dokumentowi. W razie pomyłki popraw odnośnik, nie oceniaj motywacji lub wiary. Uczestnik, który chce przedstawić własne doświadczenie, może to zrobić dobrowolnie; nie jest to dowód poglądów wszystkich wyznawców.
+
+### 13.5. Rubryka sprawdzająca
+
+Oceniaj osobno: poprawność doboru tekstu, wierność parafrazy, rozpoznanie autorstwa, wyjaśnienie tego, co nadaje się do porównania, i nazwanie granic. W każdym elemencie wynik jest pełny, częściowy albo niewykazany. Przykład pełnego wyniku: „Zidentyfikowałam katolicki Katechizm i luterańskie wyznanie; rozumiem powód zbieżności w jednym pytaniu o obrzędy, ale nie użyłam jej jako dowodu pełnej zgody o naturze Kościoła”. Przykład częściowy: „Teksty nazwane, bez odróżnienia, który fragment autor przypisał której tradycji”. W drugim podejściu poprawić wnioski wolno bez ponownego pisania całego rozdziału; taka poprawa sprawdza realne zrozumienie, a nie pamięć ogólnych haseł.
+
 ## Sprawdzenie wiedzy
 
 [10 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
@@ -277,3 +324,6 @@ Kursant mówi: „W 2025 r. powtórzono sobór, więc wszystkie dawne spory i dz
 22. Leon XIV. In unitate fidei: list apostolski z okazji 1700. rocznicy Soboru Nicejskiego [Internet]. Watykan; 2025 lis 23 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/apost_letters/documents/20251123-in-unitate-fidei.html.
 23. Vatican News. Iznik, Türkiye, Ecumenical Prayer Meeting, November 28, 2025, Pope Leo XIV [wideo w Internecie]. YouTube; 2025 lis 28 [cyt. 2026 gru 3]. Dostęp: https://www.youtube.com/watch?v=Q7LcAnLnQbE.
 24. Leon XIV. Przemówienie na ekumenicznym spotkaniu modlitewnym w İzniku [Internet]. Watykan; 2025 lis 28 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/speeches/2025/november/documents/20251128-turchia-incontro-ecumenico.html.
+25. Confessio Augustana. Article VII: The Church [Internet]. Concordia Publishing House [cyt. 2026 gru 3]. Dostęp: https://bookofconcord.cph.org/en/augsburg-confession/chief_articles/article_vii/.
+26. Confessio Augustana. Article XV: Church Ceremonies [Internet]. Concordia Publishing House [cyt. 2026 gru 3]. Dostęp: https://bookofconcord.cph.org/en/augsburg-confession/chief_articles/article_xv/.
+27. Sobór Watykański II. Unitatis redintegratio: dekret o ekumenizmie, nr 11 [Internet]. Watykan; 1964 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html.
