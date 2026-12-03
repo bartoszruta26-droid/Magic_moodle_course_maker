@@ -296,7 +296,7 @@ Oceniaj osobno: poprawność doboru tekstu, wierność parafrazy, rozpoznanie au
 
 ## Sprawdzenie wiedzy
 
-[10 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
+[16 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
 
 ## Bibliografia
 
