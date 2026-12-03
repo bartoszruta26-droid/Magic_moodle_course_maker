@@ -57,7 +57,7 @@ KKK 120 wymienia 46 ksiąg Starego Testamentu i 27 Nowego Testamentu, przy trady
 
 #### Materiał do analizy
 
-[The Law (BibleProject, YouVersion)](https://www.bible.com/videos/47606-the-law?video=47606) — język angielski. Rozróżnij rodzaje przepisów Pięcioksięgu i ich kontekst narracyjny. Metadane i opis odnaleziono 1.12.2026; pełne odsłuchanie i recenzja pozostają do wykonania.
+[The Law (BibleProject, YouVersion)](https://www.bible.com/videos/47606-the-law?video=47606) — język angielski. Rozróżnij rodzaje przepisów Pięcioksięgu i ich kontekst narracyjny. Metadane i opis odnaleziono 1.12.2026; próba ponownego odczytu strony 03.12.2026 nie zwróciła dostępnej treści. Nie rozstrzyga to o dostępności dla uczestnika. Pełne odsłuchanie i recenzja pozostają do wykonania. Nie zwiększaj licznika potwierdzonych nagrań na podstawie samego adresu.
 
 
 **Rozwinięcie źródłowe i praktyczne:** Pięcioksiąg łączy narracje o początkach, patriarchach, wyjściu i przymierzu z tekstami prawnymi. Rdz 1 i Rdz 2 należy analizować jako teksty o odmiennym układzie narracyjnym i akcentach teologicznych. Wj 12 ukazuje znaczenie Paschy, a Kpł 16 obrzędy Dnia Przebłagania. Chrześcijańska interpretacja sakramentalna wymaga wskazania związku z tekstami Nowego Testamentu, a nie dowolnego przypisywania symboli.
@@ -177,18 +177,28 @@ Cztery Ewangelie przedstawiają życie, śmierć i zmartwychwstanie Syna Bożego
 
 #### Materiał do analizy
 
-[Spirit of God](https://bibleproject.com/videos/holy-spirit/) — BibleProject, język angielski. Porównaj Rdz 1,2 i Dz 2; odróżnij motyw biblijny od późniejszej definicji dogmatycznej. Strona i opis potwierdzone 1.12.2026; pełna recenzja nagrania oczekuje. Materiał pomocniczy, nie dokument Magisterium.
+[Spirit of God](https://bibleproject.com/videos/holy-spirit/) — BibleProject, anglojęzyczny tytuł; audio niezweryfikowane. Ponowny odczyt 03.12.2026 nie zwrócił czytelnej treści. Porównaj Rdz 1,2 i Dz 2; odróżnij motyw biblijny od późniejszej definicji dogmatycznej. Strona i opis potwierdzone 1.12.2026; pełna recenzja nagrania oczekuje. Materiał pomocniczy, nie dokument Magisterium.
 
 
 #### Materiał do analizy
 
-[The Apostle Paul: Acts 8–12](https://bibleproject.com/videos/gospel-acts-2/) — BibleProject, język angielski. Porównaj Dz 9 i 10 pod kątem rozszerzenia misji Kościoła. Strona i opis potwierdzone 1.12.2026; pełna recenzja nagrania oczekuje. Materiał pomocniczy, nie dokument Magisterium.
+[The Apostle Paul: Acts 8–12](https://bibleproject.com/videos/gospel-acts-2/) — BibleProject, anglojęzyczny tytuł. Wykaz serii na stronie odcinka *Pentecost: Acts 1–7* potwierdza tytuł i czas 6:00 (03.12.2026); bezpośredni ponowny odczyt strony nie zwrócił czytelnej treści. Audio niezweryfikowane. Porównaj Dz 9 i 10 pod kątem rozszerzenia misji Kościoła. Strona i opis potwierdzone 1.12.2026; pełna recenzja nagrania oczekuje. Materiał pomocniczy, nie dokument Magisterium.
 
 
 #### Materiał do analizy
 
-[Pentecost: Acts 1–7](https://bibleproject.com/videos/gospel-acts-1/) — BibleProject, język angielski. Zestaw Dz 2 z Wj 19; oddziel obserwację tekstu od interpretacji typologicznej. Strona i opis potwierdzone 1.12.2026; pełna recenzja nagrania oczekuje. Materiał pomocniczy, nie dokument Magisterium.
+[Pentecost: Acts 1–7](https://bibleproject.com/videos/gospel-acts-1/) — BibleProject, język angielski. Zestaw Dz 2 z Wj 19; oddziel obserwację tekstu od interpretacji typologicznej. Metadane wydawcy ponownie sprawdzone 03.12.2026: *Pentecost: Acts 1–7*, odcinek 6 serii Luke–Acts, 6:22. Na stronie znajduje się także odsyłacz do transkrypcji; jej treści nie sprawdzono. Pełnego nagrania nie odsłuchano; język ścieżki audio, napisy i licencja niepotwierdzone. Materiał pomocniczy, nie dokument Magisterium.
 
+**Karta analizy materiału (praca z Dz 2 i Wj 19):** uczestnik wypełnia poniższą macierz przed obejrzeniem filmu, a po seansie dopisuje czas wystąpienia omawianej tezy i sprawdza ją w tekście biblijnym. W razie niedostępności filmu realizuje zadanie wyłącznie na podstawie Pisma; nie traci punktów za brak dostępu do platformy.
+
+| Tekst | Obserwacja tekstualna | Pytanie interpretacyjne |
+|---|---|---|
+| Dz 2,1–4 | Opis wydarzenia Pięćdziesiątnicy i znaków towarzyszących | Co mówi narracja o działaniu Ducha, a co dopowiada interpretator? |
+| Dz 2,5–13 | Reakcje słuchaczy pochodzących z różnych krajów | Jak odróżnić świadectwo powszechności przesłania od twierdzenia o jednolitości kultur? |
+| Wj 19,16–20 | Teofania na Synaju, motyw ognia i głosu | Jakie podobieństwa i różnice uzasadniają porównanie obu perykop? |
+| Dz 2,37–42 | Odpowiedź słuchaczy i życie wspólnoty | Jak narracja wiąże głoszenie z odpowiedzią wiary i praktyką wspólnotową? |
+
+**Kryterium oceny:** po jednym punkcie za wskazanie dwóch właściwych miejsc biblijnych, rozróżnienie opisu od interpretacji typologicznej, uzasadnienie różnicy między perykopami i prawidłowe oznaczenie filmu jako pomocniczego komentarza. Nie oceniaj osobistego doświadczenia religijnego. Film stanowi punkt wyjścia do analizy, a nie samodzielny dowód doktryny.
 
 **Analiza zastosowania:** Dzieje Apostolskie przedstawiają rozwój wspólnoty od Jerozolimy ku szerszemu światu śródziemnomorskiemu. Dz 15 pokazuje proces rozpoznawania sporu o przyjmowanie pogan. Należy odróżnić opis wydarzenia od późniejszego zastosowania zasad synodalności. Uczestnik identyfikuje uczestników dyskusji, argumenty i treść decyzji.
 
@@ -443,7 +453,7 @@ Literatura apokaliptyczna wykorzystuje obrazy, liczby i wizje do przedstawienia 
 **Warsztat specjalistyczny:** Lectio divina obejmuje tradycyjnie lekturę, medytację, modlitwę i kontemplację. W dydaktyce należy rozróżnić analizę tekstu od osobistej praktyki modlitewnej. Uczestnik może wykazać znajomość etapów bez ujawniania treści swojej modlitwy.
 
 
-**Materiał multimedialny:** [Reading the Bible as Meditation Literature](https://bibleproject.com/classroom/meditation-literature/) — BibleProject, język angielski. Wybierz sesję o Ps 1,1–3 i rozpoznaj paralelizm; odróżnij analizę literacką od modlitwy. Strona i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełny materiał wymaga recenzji. Źródło pomocnicze, nie Magisterium.
+**Materiał multimedialny:** [Reading the Bible as Meditation Literature](https://bibleproject.com/classroom/meditation-literature/) — BibleProject, materiał kursowy, nie pojedyncze potwierdzone nagranie. Ponowny odczyt strony 03.12.2026 nie powiódł się; audio i dostępność pozostają niepotwierdzone. Wybierz sesję o Ps 1,1–3 i rozpoznaj paralelizm; odróżnij analizę literacką od modlitwy. Strona i opis potwierdzone w wynikach wyszukiwania 1.12.2026; pełny materiał wymaga recenzji. Źródło pomocnicze, nie Magisterium.
 
 
 Tradycyjny model lectio divina obejmuje czytanie, medytację, modlitwę i kontemplację. W zajęciach poznawczych można najpierw ustalić sens tekstu i jego kontekst, a następnie zaproponować dobrowolną refleksję duchową. Osobiste skojarzenie uczestnika nie zastępuje egzegezy. Prowadzący nie wymaga ujawnienia prywatnej treści modlitwy.
@@ -659,10 +669,11 @@ Uczestnik wybiera Jk 5,14–15, identyfikuje adresatów, czasowniki i podmioty c
 
 Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych twierdzeń; nie oznaczają pełnej recenzji naukowej.
 
-### Stan jakości — audyt 2026-12-02
+### Stan jakości — audyt 2026-12-02, uzupełnienie 2026-12-03
 
 - **Stan pliku:** aktualne liczniki znajdują się w spisie treści kursu; 31 numerowanych zagadnień, co najmniej 10 tabel, 3 schematy Mermaid i 5 grafik SVG.
 - **Materiały:** 18 unikatowych bezpośrednich adresów publikacji (YouTube: 1, Vimeo: 0, indywidualne strony filmów BibleProject: 17). Licznik adresów nie jest dowodem pełnej recenzji ani odrębności treści nagrań. Nowe metadane sprawdzono 02.12.2026 w publicznym indeksie; pełny odsłuch, napisy i licencje pozostają otwarte. Osiągnięto ilościowy próg adresów, nie zatwierdzono publikacji.
+- **Uzupełnienie 03.12.2026:** kontrola pięciu adresów: metadane odcinka *Pentecost* potwierdzone na stronie wydawcy, metadane odcinka *The Apostle Paul* potwierdzone w wykazie serii, dwa pozostałe bezpośrednie adresy i jeden adres kursu bez czytelnej treści. Dodano kontekstową kartę analizy Dz 2 i Wj 19. Nie zweryfikowano odsłuchu ani licencji; nie zwiększono liczby nagrań.
 - **Objętość:** próg 50 000 znaków całego pliku osiągnięty; nie oznacza to niezależnej recenzji ani pomiaru wyłącznie tekstu merytorycznego.
 - **Źródła i multimedia:** metadane, dostępność, dokładne odniesienia do tez i prawa autorskie wymagają kontroli; nie oznaczono pełnej recenzji jako ukończonej.
 - **Walidacja techniczna:** nie uruchomiono importu Moodle, kontroli SVG w przeglądarce ani renderingu wszystkich diagramów Mermaid.

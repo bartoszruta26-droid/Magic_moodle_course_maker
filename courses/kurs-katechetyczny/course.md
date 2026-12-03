@@ -70,7 +70,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.1. Pismo Święte — Stary i Nowy Testament
 - Plik: `02_01_pismo_swiete_stary_i_nowy_testament.md`
-- Status: wersja robocza, 57353 znaków, 31 zagadnień, 3 Mermaid, 5 odsyłaczy SVG, 18 unikatowych bezpośrednich adresów (1 YouTube, 17 indywidualnych stron filmów BibleProject); próg ilościowy adresów osiągnięty, recenzja treści, język audio, licencje i Moodle otwarte. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
+- Status: wersja robocza, 59874 znaków, 31 zagadnień, 3 Mermaid, 5 odsyłaczy SVG; dotychczasowy rejestr: 18 unikatowych adresów (1 YouTube, 17 stron filmów BibleProject); 03.12.2026 dodano kartę analizy Dz 2 i Wj 19 oraz częściowo ponowiono kontrolę metadanych. Pełna recenzja, rzeczywista dostępność mediów, język audio, licencje i Moodle otwarte. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md)
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
