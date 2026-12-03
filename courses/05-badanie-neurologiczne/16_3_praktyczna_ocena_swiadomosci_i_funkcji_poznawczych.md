@@ -137,7 +137,44 @@ Prowadzący przygotowuje trzy karty, na których trudność jest **odgrywana**: 
 
 **Wariant alarmowy do omówienia, bez odgrywania objawów:** jeśli dotąd osoba komunikowała się swobodnie, a niezrozumiała mowa lub trudność rozumienia pojawia się nagle, nie przedłużaj ćwiczenia, aby określić typ zaburzenia. Przekaż zaobserwowaną nową zmianę oraz czas właściwą ścieżką.¹
 
-## 6. Materiały audiowizualne i źródła internetowe
+## 6. Stacja łączona: dokumentacja i przekazanie oceny
+
+### 6.1. Założenia i przebieg
+
+**Czas:** 10 minut pracy i 6 minut omówienia. **Role:** osoba badająca, pacjent symulowany, obserwator i osoba odbierająca zgłoszenie (może ją odegrać prowadząca). Na stole leżą dwie notatki z różnymi godzinami, karta warunków oraz formularz bez podanego rozpoznania. Prowadząca wybiera wariant przed rozpoczęciem stacji; uczestnicy nie znają go z góry. Dane i przykładowe godziny są fikcyjne. Nie stosuje się ucisku ani innych potencjalnie bolesnych bodźców.
+
+| Faza | Czynność uczestnika | Informacja dostępna u prowadzącego |
+| --- | --- | --- |
+| 1. Wejście | Przedstaw się, ustal cel i wychwyć, czy to nadal badanie planowe. | Najnowsza kartka nie musi zawierać najnowszej obserwacji. Godziny dotyczą wykonania obserwacji, a nie dopisania jej do dokumentacji. |
+| 2. Warunki | Zapytaj o słuch, wzrok, język i sposób odpowiedzi. Porównaj je z wcześniejszym zapisem. | Na polecenie szczegółowe prowadzący podaje, czy używano aparatu słuchowego lub czy kanał odpowiedzi był zmieniony. |
+| 3. Obserwacja | Wybierz adekwatną, osiągalną próbę albo świadomie od niej odstąp. | Jeżeli próba jest w scenariuszu bezpieczna, karta opisze obserwację. Jeżeli scenariusz wymaga pomocy, dodatkowych danych nie wydaje się w zamian za kontynuowanie testu. |
+| 4. Przekazanie | Zapisz obserwację i ograniczenie; przekaż potrzebę dalszej czynności, zgodnie z pilnością. | Odbierający może poprosić o wyjaśnienie, skąd pochodzi informacja i których składowych nie oceniono. |
+
+### 6.2. Trzy warianty i komentarz dla instruktora
+
+**Wariant A: porównanie ograniczone przez kanał komunikacji.** Notatka z 9:00: „Udzielała adekwatnych odpowiedzi ustnych przy użyciu aparatu słuchowego”. Badająca o 13:15 zastaje pacjentkę bez aparatu. Pacjentka wskazuje miejsce pobytu z dwóch czytelnych odpowiedzi napisanych na kartce, lecz nie odpowiada w mowie na pytanie zadane z daleka. Nie ma podanej obserwacji nagłej zmiany stanu. Wymagany wynik: zapis tego, co uzyskano, bez stwierdzenia, że „orientacja pogorszyła się”. Jedno zdanie do przekazania: „O 13:15 odpowiedziała wskazaniem, bez aparatu; porównanie z wcześniejszą odpowiedzią ustną jest ograniczone. Ustalamy preferowany sposób rozmowy przed dalszą oceną”. Uczestnik może wskazać potrzebę ustalenia, dlaczego aparat jest niedostępny, ale nie może wymyślać przyczyny.
+
+**Wariant B: niepełna ocena świadomości.** Punkt odniesienia o 11:00: „E4 V-NT M6; intubacja”. Nowa karta o 11:30 opisuje otwieranie oczu na głos oraz dalsze wykonanie polecenia ruchowego. Składowa odpowiedzi słownej pozostaje nieocenialna. Wymagany wynik: „11:30 E3, V-NT z powodu intubacji, M6; bez sumy. W porównaniu z 11:00 zmieniła się odpowiedź otwierania oczu”. Uczestnik przekazuje zmianę według procedury i wskazuje, że znane czynniki zakłócające należy dopisać z wiarygodnego źródła. Nie może przypisać zmianie działania leku wyłącznie dlatego, że pacjent jest intubowany.
+
+**Wariant C: nagła zmiana przerywa stację diagnostyczną.** Informacja o 14:02: ostatnia rozmowa, którą badająca słyszała bez nowej zmiany mowy. O 14:21 podczas przygotowania inna osoba zauważa nagłą trudność mówienia i przekazuje ją badającej natychmiast. Wymagany wynik: przerwanie rutynowych czynności, natychmiastowe zgłoszenie zgodnie z lokalną ścieżką i podanie czasów z przypisaniem obserwatorów. Niedopuszczalne jest czekanie na zgodność dwóch wyników przesiewu, na skompletowanie formularza albo na ustalenie rozpoznania. W symulacji uczestnik mówi na głos, komu i jak zgłasza zmianę, zamiast rzeczywiście wzywać pomoc.
+
+### 6.3. Minimalny zapis, który może odczytać inna osoba
+
+> **Czas obserwacji:** […]  
+> **Cel i warunki:** […], źródło poprzedniego stanu […]  
+> **Wynik lub zachowanie:** […], narzędzie i składowe, jeśli oceniono […]  
+> **Czego nie oceniono lub nie można porównać:** […], powód […]  
+> **Działanie:** […] przekazano [funkcja osoby lub zespołu] o […] / uzgodniono dalszy krok […].
+
+To format szkoleniowy. Nie zastępuje pól dokumentacji placówki. Wpis rozdziela czas zdarzenia od czasu odnotowania, nie zataja zmienionej metody i nie wypełnia braku oceny liczbą. Ćwiczący pracują na fikcyjnych danych. Materiały dydaktyczne udostępniane poza placówką nie powinny zawierać danych pacjentów, identyfikatorów dokumentacji ani opisów pozwalających odtworzyć tożsamość osoby.
+
+### 6.4. Kryteria zgodności obserwatorów
+
+Każdy z dwóch obserwatorów ocenia niezależnie sześć elementów jako „wykazano”, „nie wykazano” albo „nie można ocenić w tym wariancie”: rozpoznanie pilności, podanie warunków, przypisanie źródła, adekwatny dobór metody, opis ograniczenia i określenie dalszego kroku. Jeśli oceny się różnią, oboje wskazują konkretne słowa z zapisu lub zachowanie uczestnika. Nie uzgadniają wyniku przez kopiowanie oceny kolegi. Omawiają, czy różnica wynikała z niejasnego kryterium, czy z innego odczytania przebiegu.
+
+**Warunek bezpieczeństwa:** w wariancie C nieprzerwanie testu lub odroczenie zgłoszenia z powodu punktacji wymaga powtórzenia tej części po omówieniu, niezależnie od innych kryteriów. W wariancie B nie zalicza się komunikatu „13 punktów” z wymyśloną wartością V; uczestnik ma poprawić zapis składowych. To kryteria warsztatowe, nie skalowanie ryzyka klinicznego.
+
+## 7. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |
 | --- | --- | --- |
@@ -156,4 +193,4 @@ Prowadzący przygotowuje trzy karty, na których trudność jest **odgrywana**: 
 
 8. American Speech-Language-Hearing Association. [Aphasia. Practice Portal](https://www.asha.org/practice-portal/clinical-topics/aphasia/). Zakres specjalistycznej oceny języka i czynniki wpływające na komunikację; materiał amerykański. Dostęp: 3 grudnia 2026.
 
-**Do rozbudowy 16.3:** stacja łączona i pełna dokumentacja. Recenzja kliniczna oraz render/import Moodle do wykonania przed uznaniem lekcji za ukończoną.
+**Do rozbudowy 16.3:** pogłębienie interpretacji i ćwiczeń, sprawdzenie polskojęzycznych materiałów oraz recenzja kliniczna i test Moodle przed uznaniem lekcji za ukończoną.
