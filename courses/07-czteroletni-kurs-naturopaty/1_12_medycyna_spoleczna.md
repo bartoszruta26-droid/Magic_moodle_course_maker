@@ -1373,3 +1373,29 @@ Czy dobro populacji zawsze przeważa nad autonomią? Nie; wymaga uzasadnienia, p
 ### Bezpieczeństwo
 
 Nie wymuszaj świadczeń ani udziału w badaniu. Nie utożsamiaj własnych przekonań moralnych z powszechnie obowiązującymi normami prawnymi.
+
+## 1.12.47. Ochrona danych
+
+### Podstawy
+
+Dane zdrowotne wymagają szczególnej ochrony. Organizacja procesu powinna ograniczać zbieranie danych do określonego celu, zapewniać adekwatną podstawę przetwarzania, kontrolę dostępu, bezpieczne przechowywanie i usuwanie zgodnie z przyjętymi zasadami retencji. Pseudonimizacja nie oznacza automatycznie anonimowości.
+
+### Interpretacja
+
+Ryzyko ponownej identyfikacji wzrasta przy łączeniu wielu cech, szczególnie w małych społecznościach. Zgoda na udział w zajęciach i podstawa prawna przetwarzania danych nie są tym samym. Wymogi należy zweryfikować w odniesieniu do konkretnej organizacji i obowiązującego prawa.
+
+### Studium przypadku
+
+Raport dla darczyńcy zawiera wiek, miejscowość, rzadkie rozpoznanie i opis sytuacji rodzinnej. Nawet bez nazwiska zestaw może umożliwiać identyfikację. Zastąp go odpowiednio zagregowanymi wskaźnikami.
+
+### Warsztat
+
+Zaprojektuj minimalny formularz rekrutacyjny i macierz dostępu do danych. Ustal sposób zgłoszenia incydentu oraz zakres danych przekazywanych partnerom.
+
+### Pytanie kontrolne
+
+Czy usunięcie nazwiska zawsze anonimizuje dokument? Nie, pozostałe cechy mogą identyfikować osobę.
+
+### Bezpieczeństwo
+
+Nie publikuj dokumentacji zdrowotnej w publicznym repozytorium. Przykłady dydaktyczne powinny być fikcyjne lub skutecznie zanonimizowane.
