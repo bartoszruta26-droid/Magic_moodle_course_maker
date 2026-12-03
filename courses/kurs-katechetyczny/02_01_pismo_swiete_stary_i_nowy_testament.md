@@ -616,51 +616,75 @@ Uczestnik wybiera Jk 5,14–15, identyfikuje adresatów, czasowniki i podmioty c
 
 **Warsztat 1: Objawienie i Pismo.** Odróżnij objawienie, tekst natchniony, przekład i komentarz. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 1:** Jak wyjaśnić zagadnienie „Objawienie i Pismo” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 1:** Na slajdzie obok tekstu biblijnego widnieje swobodna parafraza. Jak oznaczysz oba elementy?
+
+**Klucz:** Podaj siglum i wydanie przy cytacie, a przy własnym objaśnieniu zaznacz «parafraza autora». Odróżnij źródło natchnione od decyzji tłumacza, redaktora i katechety.
 
 **Warsztat 2: Kanon katolicki.** Porównaj spisy treści katolickiego i protestanckiego wydania Biblii. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 2:** Jak wyjaśnić zagadnienie „Kanon katolicki” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 2:** Dwa spisy ksiąg mają różną długość. Jak odróżnisz różnicę w liczeniu od różnicy zakresu kanonu?
+
+**Klucz:** Sprawdź, czy tytuły obejmują ten sam tekst, np. księgę dzieloną na części, i czy w drugim wykazie rzeczywiście brak całego tekstu. Jako katolicki punkt odniesienia posłuży KKK 120.
 
 **Warsztat 3: Pięcioksiąg.** Porównaj narrację Wj 12 z normami dotyczącymi święta. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 3:** Jak wyjaśnić zagadnienie „Pięcioksiąg” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 3:** W jaki sposób w Wj 12 rozdzielisz opowiadanie i normę dotyczącą święta?
+
+**Klucz:** Zaznacz, gdzie tekst opowiada o zdarzeniach, a gdzie ustanawia lub wyjaśnia praktykę. Nie przenoś norm bezpośrednio na współczesny obrzęd bez podania kontekstu i odrębnego źródła.
 
 **Warsztat 4: Księgi historyczne.** Zidentyfikuj narratora, ocenę wydarzenia i przesłanie w wybranym fragmencie. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 4:** Jak wyjaśnić zagadnienie „Księgi historyczne” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 4:** Gdy fragment Księgi Królewskiej ocenia postępowanie władcy, co jest obserwacją tekstową, a co hipotezą historyczną?
+
+**Klucz:** Obserwacją jest to, kto wypowiada ocenę i jak jest uzasadniona w narracji. Rekonstrukcja wydarzeń wymaga dodatkowego porównania źródeł; tekstowa ocena nie rozstrzyga wszystkich faktów.
 
 **Warsztat 5: Literatura mądrościowa.** Porównaj lament z sentencją mądrościową. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 5:** Jak wyjaśnić zagadnienie „Literatura mądrościowa” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 5:** Czy skarga w psalmie i sentencja w Księdze Przysłów spełniają tę samą funkcję?
+
+**Klucz:** Nie. Wskaż adresata i sytuację modlącego się w psalmie, a w sentencji cel pouczenia. Funkcję uzasadnij słowami wybranego ustępu zamiast samą etykietą gatunku.
 
 **Warsztat 6: Prorocy.** Odczytaj Iz 1 w kontekście krytyki niesprawiedliwości. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 6:** Jak wyjaśnić zagadnienie „Prorocy” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 6:** Jak połączyć krytykę praktyk kultowych w Iz 1 z krytyką niesprawiedliwości bez uproszczenia?
+
+**Klucz:** Przeczytaj Iz 1,10–20 jako całość i wskaż, w których wersetach wezwanie do działania etycznego dopełnia polemikę z praktyką odłączoną od postępowania. Nie sprowadzaj tekstu do zakazu każdej modlitwy.
 
 **Warsztat 7: Ewangelie.** Porównaj dwa opisy tego samego wydarzenia i wskaż ich akcenty. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 7:** Jak wyjaśnić zagadnienie „Ewangelie” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 7:** Co zrobisz, gdy dwie Ewangelie inaczej rozkładają akcenty w relacjach o jednym wydarzeniu?
+
+**Klucz:** Porównaj kolejność epizodów, perspektywę i temat każdego źródła. Nie twórz jednego zharmonizowanego tekstu przed opisaniem różnic i nie przypisuj obu autorom identycznego celu.
 
 **Warsztat 8: Dzieje Apostolskie.** Zrekonstruuj problem, argumenty i decyzję opisaną w Dz 15. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 8:** Jak wyjaśnić zagadnienie „Dzieje Apostolskie” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 8:** W Dz 15 gdzie szukać rozróżnienia między sporem, jego rozpatrzeniem i ogłoszeniem decyzji?
+
+**Klucz:** Zestaw początek rozdziału, wypowiedzi w toku narady i treść listu. Podaj przykłady z poszczególnych części, nie traktując każdego głosu jako ostatecznego rozstrzygnięcia.
 
 **Warsztat 9: Listy apostolskie.** Przeanalizuj strukturę argumentacji w 1 Kor 12. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 9:** Jak wyjaśnić zagadnienie „Listy apostolskie” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 9:** Czy wymienienie wielu darów w 1 Kor 12 musi oznaczać podział wspólnoty na lepszych i gorszych?
+
+**Klucz:** Porównaj opis różnych darów z obrazem jednego ciała. Zwróć uwagę, jak zależność między członkami odpowiada na postawiony problem, a nie tylko ilustruje różnorodność.
 
 **Warsztat 10: Apokalipsa.** Rozpoznaj starotestamentowe aluzje w wybranym obrazie. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 10:** Jak wyjaśnić zagadnienie „Apokalipsa” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 10:** Jak dowieść, że symbol w Apokalipsie przypomina wcześniejszy obraz biblijny?
+
+**Klucz:** Pokaż cechy wspólne w dwóch zidentyfikowanych miejscach i różnicę funkcji w nowych okolicznościach. Zbieżność motywu nie wystarcza do wyznaczania dat lub jednoznacznego przypisania każdej postaci.
 
 **Warsztat 11: Natchnienie i interpretacja.** Porównaj interpretację metafory z dosłownym odczytaniem jej słów. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 11:** Jak wyjaśnić zagadnienie „Natchnienie i interpretacja” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 11:** Dlaczego «sens dosłowny» nie oznacza fizycznego potraktowania metafory?
+
+**Klucz:** Zależy od znaczenia wyrażonego przez tekst w jego gatunku. Uwzględnij intencję autora, formę językową i kontekst (*Dei Verbum* 12).
 
 **Warsztat 12: Pismo i sakramenty.** Zbuduj mapę tekstów biblijnych i dokumentów dla siedmiu sakramentów. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
-**Pytanie 12:** Jak wyjaśnić zagadnienie „Pismo i sakramenty” i jakie ograniczenia ma jego zastosowanie?
+**Pytanie 12:** Czy znalezienie jednego wersetu z wodą wystarczy, by opisać chrześcijański chrzest?
+
+**Klucz:** Nie. Usuń automatyczne utożsamienie obrazów. Zestaw kontekst tekstu z fragmentami o chrzcie i wskaż źródło przyjętej interpretacji kościelnej; osobno nazwij wniosek dydaktyczny.
 
 
 ## 4. Przebieg źródłowy i kontrolny
