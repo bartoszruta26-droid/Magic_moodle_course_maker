@@ -62,7 +62,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.12. Ochrona godności i wolności uczestnika katechezy
 - Plik: `01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md`
-- Status: wersja robocza, 56937 znaków, 31 zagadnień, 3 Mermaid, 5 odsyłaczy SVG, 10 unikatowych bezpośrednich adresów (5 YouTube, 5 Vimeo); próg ilościowy adresów osiągnięty, recenzja treści, język audio, licencje i Moodle otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
+- Status: wersja robocza, 59381 znaków, 31 zagadnień, 3 Mermaid, 5 odsyłaczy SVG, 11 unikatowych bezpośrednich adresów (6 YouTube, 5 Vimeo); 03.12.2026 dodano warsztat dostępności cyfrowej, tabelę kryteriów i materiał UNICEF Paraguay; zapis zweryfikowany; recenzja treści, język audio, licencje i Moodle otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md)
 
 ### Rozdział 2. Źródła wiary i hierarchia autorytetów
 - Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`
