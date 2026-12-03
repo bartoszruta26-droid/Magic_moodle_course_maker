@@ -595,7 +595,15 @@ W [wyjaśnieniach Ministerstwa Sprawiedliwości do ustawy o ochronie dzieci](htt
 
 **Dwa prototypy tej samej informacji.** Dla grupy, która nie czyta płynnie, przygotuj trzy obrazkowe kroki: „mogę powiedzieć”, „wybieram dorosłego”, „dorosły pomoże zrobić następny krok”. Każdy obrazek wyjaśnij ustnie, a osobie, która nie korzysta z ilustracji, przedstaw tekstową lub ustną ścieżkę o równoważnej treści. Dla starszych uczestników dodaj widoczne odróżnienie kontaktu podstawowego i alternatywnego oraz informację, kto widzi wiadomość. Nie sprawdzaj prototypu, prosząc dziecko o opis rzeczywistej krzywdy. Dorosła osoba odgrywa fikcyjną sytuację i zaznacza miejsce, w którym instrukcja nie prowadzi do dalszego działania.
 
-**Przypis techniczny:** W3C WAI, [*Understanding SC 3.3.2: Labels or Instructions*](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions), wyjaśnia sens zrozumiałych etykiet i instrukcji przed wprowadzeniem danych. Sprawdzenie tego kryterium nie zastępuje pełnego audytu dostępności ani testu obiegu zgłoszeń. Obie strony źródłowe odczytano 3.12.2026 (angielskie wersje wydawców).
+**Przypis techniczny:** W3C WAI, [*Understanding SC 3.3.2: Labels or Instructions*](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions), wyjaśnia sens zrozumiałych etykiet i instrukcji przed wprowadzeniem danych. Sprawdzenie tego kryterium nie zastępuje pełnego audytu dostępności ani testu obiegu zgłoszeń. Obie strony źródłowe odczytano 3.12.2026: stronę Ministerstwa po polsku, objaśnienie W3C WAI po angielsku.
+
+#### Materiał do analizy: polski komunikat o dostępie do wsparcia
+
+[Jest ktoś taki jak 116 111: spokojny, wysłucha, zrozumie](https://www.youtube.com/watch?v=HPVpXuwxY-4) — Ministerstwo Cyfryzacji we współpracy z Fundacją Dajemy Dzieciom Siłę, YouTube, 3.07.2026, polski. Tytuł, wydawcę, adres i opis sprawdzono w publicznym indeksie 3.12.2026; [strona organizatorów kampanii](https://www.gov.pl/web/cyfryzacja/jest-ktos-taki-jak-116-111-rusza-kampania-spoleczna-ministerstwa-cyfryzacji-zachecajaca-mlodych-do-korzystania-ze-wsparcia-specjalistycznego) potwierdza kontekst oraz opis spotu. Wydawca deklaruje wersje z polskim językiem migowym i audiodeskrypcją; nie sprawdzono ich odtworzenia, kompletności ani napisów. Licencji na kopiowanie nie ustalono.
+
+**Zadanie dla przyszłego prowadzącego:** po lekturze opisu lub obejrzeniu spotu zaproponuj dwa zdania do karty kontaktowej dla nastolatka. Pierwsze ma wskazywać, że może zwrócić się o zewnętrzne wsparcie; drugie wyjaśnia, kto jest miejscowym, działającym kontaktem w sprawie bezpieczeństwa na zajęciach i jak go ominąć, jeśli zgłoszenie dotyczy tej osoby. Nie wstawiaj do karty nazwisk użytych tylko w fikcyjnych scenkach. W wersji bez filmu oceniaj zrozumiałość informacji i rozróżnienie funkcji kanałów, nie znajomość treści nagrania.
+
+**Ograniczenie:** materiał ministerialny jest wiarygodnym źródłem informacji o tej kampanii, a nie normą dotyczącą procedury parafii. Wsparcie zewnętrzne nie zastępuje odpowiedzialności organizatora za przyjęcie zgłoszenia i reakcję według pilności. Nie proś uczestników o ujawnienie, czy sami już korzystali z pomocy.
 
 ## 3. Przebieg dydaktyczny
 
@@ -701,12 +709,12 @@ Pozycje bibliograficzne wymagają kontroli wydania i przypisania do konkretnych 
 
 ### Materiały audiowizualne i źródła internetowe
 
-Kontrola 3.12.2026: w zagadnieniu 16 dodano film UNICEF Paraguay i źródło opisujące projektowanie uniwersalne w edukacji. Materiały wraz z zadaniami są umieszczone przy zagadnieniach. Pełny odsłuch pozostaje otwarty.
+Kontrola 3.12.2026: dodano film UNICEF Paraguay o projektowaniu uniwersalnym oraz polski materiał Ministerstwa Cyfryzacji o dostępie do pomocy. Oba mają zadania przy omawianych zagadnieniach i wariant tekstowy lub opis źródłowy. Materiały wraz z zadaniami są umieszczone przy zagadnieniach. Pełny odsłuch pozostaje otwarty.
 
 ### Stan jakości — audyt 2026-12-02
 
 - **Stan pliku:** aktualne liczniki znajdują się w spisie treści kursu; 31 numerowanych zagadnień, co najmniej 10 tabel, 3 schematy Mermaid i 5 grafik SVG.
-- **Materiały:** 11 unikatowych bezpośrednich adresów publikacji (YouTube: 6, Vimeo: 5, indywidualne strony filmów BibleProject: 0). Licznik adresów nie jest dowodem pełnej recenzji ani odrębności treści nagrań. Nowe metadane sprawdzono 02.12.2026 w publicznym indeksie; pełny odsłuch, napisy i licencje pozostają otwarte. Osiągnięto ilościowy próg adresów, nie zatwierdzono publikacji.
+- **Materiały:** 12 unikatowych bezpośrednich adresów publikacji (YouTube: 7, Vimeo: 5, indywidualne strony filmów BibleProject: 0). Licznik adresów nie jest dowodem pełnej recenzji ani odrębności treści nagrań. Nowe metadane sprawdzono 02.12.2026 w publicznym indeksie; pełny odsłuch, napisy i licencje pozostają otwarte. Osiągnięto ilościowy próg adresów, nie zatwierdzono publikacji.
 - **Objętość:** próg 50 000 znaków całego pliku osiągnięty; nie oznacza to niezależnej recenzji ani pomiaru wyłącznie tekstu merytorycznego.
 - **Źródła i multimedia:** metadane, dostępność, dokładne odniesienia do tez i prawa autorskie wymagają kontroli; nie oznaczono pełnej recenzji jako ukończonej.
 - **Walidacja techniczna:** nie uruchomiono importu Moodle, kontroli SVG w przeglądarce ani renderingu wszystkich diagramów Mermaid.
