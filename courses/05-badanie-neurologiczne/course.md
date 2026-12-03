@@ -1249,6 +1249,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Sporządzanie mapy zaburzeń czucia
 
 ### 16.7. Praktyczna ocena odruchów
+
+- [Lekcja 16.7: początek wersji roboczej](16_7_praktyczna_ocena_odruchow.md)
 - Dobór młotka neurologicznego
 - Badanie odruchów kończyn górnych
 - Badanie odruchów kończyn dolnych
