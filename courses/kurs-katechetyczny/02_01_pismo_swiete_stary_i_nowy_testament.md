@@ -635,6 +635,8 @@ Uczestnik wybiera Jk 5,14–15, identyfikuje adresatów, czasowniki i podmioty c
 
 ### Warsztaty i pytania kontrolne
 
+Wariant Moodle: [12 pytań GIFT](question-bank/02_01.gift). Pytania otwarte i klucze poniżej nadal służą osobnej ocenie uzasadnienia; wybór z listy jej nie zastępuje.
+
 **Warsztat 1: Objawienie i Pismo.** Odróżnij objawienie, tekst natchniony, przekład i komentarz. Przedstaw wynik wraz z uzasadnieniem i wskazaniem źródła.
 
 **Pytanie 1:** Na slajdzie obok tekstu biblijnego widnieje swobodna parafraza. Jak oznaczysz oba elementy?
