@@ -107,6 +107,20 @@ KPK kan. 780 zobowiązuje ordynariuszy miejsca do troski o właściwe przygotowa
 
 **Praktyczne zadanie katechety.** Przygotuj porównanie czterech ról i wskaż, której nie można uzyskać przez samo ukończenie kursu internetowego.
 
+#### Kiedy formacja jest udokumentowana, a kiedy dopiero opisano funkcję
+
+Czytaj łącznie [*Antiquum ministerium*, nr 8–9](https://www.vatican.va/content/francesco/pl/motu_proprio/documents/papa-francesco-motu-proprio-20210510_antiquum-ministerium.html) i [KPK, kan. 780](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann756-780_en.html). W pierwszym materiale odróżnij ustanowioną stabilną posługę katechisty oraz rozeznanie i formację przewidziane do jej powierzenia; drugi wskazuje, że miejscowi ordynariusze powinni zatroszczyć się o odpowiednie przygotowanie katechetów i dalszą naukę. Słowo „katecheta” użyte dla opisu pracy formacyjnej nie dowodzi samo przez się ustanowienia do posługi, a zaliczenie tego kursu nie zastępuje decyzji właściwej władzy. Nie przenoś zasad dotyczących tej posługi na regulamin konkretnej szkoły lub decyzję kadrową bez odrębnego sprawdzenia.
+
+| Dane z fikcyjnego przypadku | Co można potwierdzić | Czego z tych danych nie wolno wnioskować |
+|---|---|---|
+| Plan zajęć i opinia po obserwacji | Zakres i sposób wykonania konkretnego działania | Że obserwowana osoba jest ustanowiona do posługi |
+| Zaświadczenie o ukończonej formacji | Wymieniony program i zakomunikowany rezultat szkolenia | Że zakończyło się rozeznanie właściwej wspólnoty i władzy |
+| Notatka o korekcie niewłaściwego źródła | Konkretna praktyka zawodowa: poprawka, odpowiedzialność i ponowna kontrola | Ocena sumienia, intencji lub świętości osoby |
+
+**Zadanie:** Przeredaguj zdanie „uczestnik zdał test, zatem otrzymał posługę” na trzy odrębne zapisy: co zaobserwowano w pracy, co wynika z dokumentów formacji i którego rozstrzygnięcia jeszcze nie ma. Wykonaj zadanie wyłącznie z fikcyjną kartą. Przy ocenie świadectwa życia rozróżniaj to, co da się uczciwie opisać (np. poprawił mylne przypisanie źródła), od opinii o życiu wewnętrznym, której komisja nie ustala na takiej podstawie.
+
+**Metryka:** sprawdzono polską publikację watykańską i angielski opublikowany tekst Kodeksu 4 grudnia 2026 r.; wariant dydaktyczny nie wymaga filmu. Natywnego odtwarzania i napisów starszych materiałów lekcji nadal nie potwierdzono.
+
 ### 5. Znajomość Pisma Świętego
 
 **Pogłębienie analityczne:** Przygotowanie biblijne obejmuje rozpoznanie gatunku, kontekstu i sposobu cytowania. Katecheta nie przedstawia własnej parafrazy jako dosłownego tekstu natchnionego.
