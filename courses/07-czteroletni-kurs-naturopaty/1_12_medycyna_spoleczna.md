@@ -1399,3 +1399,38 @@ Czy usunięcie nazwiska zawsze anonimizuje dokument? Nie, pozostałe cechy mogą
 ### Bezpieczeństwo
 
 Nie publikuj dokumentacji zdrowotnej w publicznym repozytorium. Przykłady dydaktyczne powinny być fikcyjne lub skutecznie zanonimizowane.
+
+## 1.12.48. Granice kompetencji naturopaty
+
+### Podstawy
+
+Kompetencje wynikają z rzeczywistych kwalifikacji, uprawnień, zakresu wykonywanych czynności i aktualnych przepisów. Ukończenie kursu samo w sobie nie nadaje prawa wykonywania regulowanego zawodu medycznego. Edukacja zdrowotna i wsparcie dobrostanu muszą być odróżniane od diagnostyki, leczenia i orzekania.
+
+### Interpretacja
+
+Bezpieczeństwo obejmuje rozpoznawanie granic własnej wiedzy, ocenę przeciwwskazań do wykonywanych czynności oraz kierowanie do właściwego specjalisty. Współpraca nie oznacza przejęcia kompetencji innych zawodów. Należy komunikować zakres usług bez sugerowania nieposiadanych uprawnień.
+
+### Studium przypadku
+
+Osoba zgłasza utrzymujące się pragnienie, częste oddawanie moczu i niezamierzoną utratę masy ciała. Zamiast przypisywać objawy niedoborowi energii lub proponować kurację oczyszczającą, należy skierować ją do pilnej oceny medycznej.
+
+### Warsztat
+
+Przygotuj kartę zakresu usług: czynności wykonywane, wymagające konsultacji i niewykonywane. Wskaż dokumentację skierowania i sposób potwierdzenia dalszego kontaktu.
+
+### Pytanie kontrolne
+
+Czy naturalne pochodzenie preparatu gwarantuje bezpieczeństwo? Nie; znaczenie mają dawka, skład, interakcje i stan zdrowia.
+
+### Bezpieczeństwo
+
+Nie odstawiaj zaleconych leków, nie obiecuj wyleczenia, nie opóźniaj diagnostyki ani nie wydawaj orzeczeń bez uprawnień.
+
+```mermaid
+flowchart TD
+ A[Zgłoszenie potrzeby] --> B{Objawy alarmowe?}
+ B -->|Tak| C[Odpowiednia pilna pomoc]
+ B -->|Nie| D{Czynność w zakresie kompetencji?}
+ D -->|Tak| E[Uzgodnienie bezpiecznego wsparcia]
+ D -->|Nie| F[Skierowanie do właściwego specjalisty]
+```
