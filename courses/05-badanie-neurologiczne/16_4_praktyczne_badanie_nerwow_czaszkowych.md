@@ -249,6 +249,21 @@ Wytyczne europejskie ESO i ESSD rozdzielają przesiew w kierunku dysfagii od pe�
 - **[4,6]:** badania kliniczne opisują ograniczenia konfrontacji i pewnych heurystyk źrenicznych. Nie zamieniają wyniku szkoleniowego w diagnozę.
 - **[5,7–10]:** stanowisko, wytyczne i portal zawodowy mają różne populacje i funkcje (utrata widzenia, nagły ubytek słuchu, ostry zespół przedsionkowy, ryzyko aspiracji, ostry udar). Przed wykorzystaniem rozróżnij, czy odnosisz się do zasad ogólnych, czy do konkretnej organizacji opieki i kompetencji w danym kraju.
 
+## 16.4.18. Zadanie porównawcze: ruch wspólny, ruch pojedynczego oka i względny deficyt
+
+W demonstracji ruchów rozróżnij **wersje**, czyli obserwację obu oczu śledzących ten sam cel, od **dukcji**, czyli obserwacji ruchu pojedynczego oka. Obie próby opisz osobno [1,2]. Przy odczycie wskazówek z ilustracji używaj terminów „przywiedzenie” i „odwiedzenie” dla konkretnego oka, a „spojrzenie w lewo/prawo” dla całego zadania. To, że jedno oko wykonuje ruch słabiej, nie oznacza jeszcze, że problem ogranicza się do jego mięśnia albo nerwu. Kończąc próbę, rozdziel także dwojenie **zgłaszane przez badanego** od niezgodnego ustawienia **widocznego obserwatorowi**. Jedno nie jest tożsame z drugim.
+
+| Krok edukacyjny | Przykładowy opis | Pytanie do samokontroli |
+|---|---|---|
+| Pozycja wyjściowa, przed śledzeniem | „Patrzenie na cel na wprost, obie powieki widoczne” | Czy widać oba oczy i czy pacjent rozumie kierunek patrzenia? |
+| Próba obojgiem oczu | „Przy spojrzeniu w lewo prawe oko przywodzi się w mniejszym zakresie; pacjent zgłasza dwojenie” | Czy prawidłowo rozróżniłem prawe oko i kierunek w lewo? |
+| Dobrowolna próba pojedynczego oka, jeśli bezpieczna | „Przy zasłoniętym lewym oku próba prawego oka ograniczona przez nieutrzymanie fiksacji” | Czy obserwacja rzeczywiście pozwala porównać zakresy? |
+| Wniosek | „Nieprawidłowość widoczna w ruchu wspólnym; izolacja ruchu jednego oka niepewna” | Czy nie przypisałem winy jednemu mięśniowi bez wystarczających danych? |
+
+Rozpatrz teraz kartę źreniczną: „Po oświetleniu oka prawego obie źrenice zwężają się. Po przeniesieniu światła na oko lewe obie względnie się rozszerzają”. Obserwacja **obu** źrenic zmienia się zależnie od strony bodźca. W kontrolowanej próbie taki układ może odpowiadać względnemu deficytowi aferentnemu po lewej [1]. Aby uznać wynik za miarodajny, trzeba wykluczyć istotną różnicę w oświetleniu, odległości latarki, geometrii wiązki i fiksacji. Opis ćwiczenia nie rozstrzyga przyczyny ani nie zastępuje konsultacji okulistycznej lub neurologicznej. W układzie przeciwnym interpretacyjnie, kiedy ta sama źrenica zwęża się słabiej niezależnie od oświetlanej strony, powróć do tabeli z 16.4.5: porównaj odpowiedź wyjściową, wpływ leku lub zabiegu i powód, dla którego faza obserwacji była ograniczona.
+
+**Zadanie bez filmu:** rozrysuj prosty schemat z dwiema kolumnami „bodziec po prawej” i „bodziec po lewej”; w każdej wpisz oddzielnie odpowiedź prawej i lewej źrenicy. Następnie zapisz, czy efekt „podąża za okiem oświetlanym” czy „pozostaje po stronie obserwowanej źrenicy”. Oznacz niepewny element znakiem zapytania. Nie uzupełniaj pustej rubryki wynikiem z drugiej kolumny. W parach druga osoba wprowadza jeden czynnik zakłócający (np. nierówne oświetlenie), a pierwsza wskazuje, co może nadal potwierdzić i czego nie wolno wnioskować.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i opisów wydawcy: 3 grudnia 2026 r. Materiały używane przez odnośnik, nie kopiowane. Odtwarzanie i napisy dla poszczególnych nagrań nie zostały potwierdzone. Uczestnik może wykonać zadanie bez filmu, korzystając z tabel i ćwiczeń w rozdziale.
