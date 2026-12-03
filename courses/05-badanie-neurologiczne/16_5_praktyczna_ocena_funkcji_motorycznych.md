@@ -75,6 +75,49 @@ Badanie manualne ujednolica konkretne zadanie zamiast oceniać „silną lub sł
 
 **Przypadek 2:** aktor w symulacji przesuwa samodzielnie przedramię po podparciu, ale przy próbie unoszenia nie utrzymuje ruchu przeciw grawitacji. Klucz: wzorzec odpowiada rozróżnieniu stopnia 2 przy poprawnym odciążeniu; doprecyzuj zakres i wyklucz pomoc badającego lub kompensację tułowiem [2]. Nie wnioskuj z tego o przyczynie, nie dokładaj oporu i nie zaliczaj próby, jeśli warunki obu ustawień nie były miarodajne.
 
+## 16.5.5. Napięcie: opór bierny nie jest siłą dowolną
+
+Zacznij od wygodnego podparcia i poinformuj, że w tym fragmencie to badający porusza segmentem, a pacjent ma nie pomagać i nie przeciwstawiać się świadomie. Przed ruchem ustal ból, ograniczenia i możliwe przeciwwskazania; nie wymuszaj zakresu i nie rozpoczynaj od szybkiego ruchu. Opisz, w jakim zakresie i przy jakim tempie wyczułeś opór. Nie przypisuj oporu do układu nerwowego bez uwzględnienia sztywności mechanicznej, obawy, obrony bólowej i zdolności rozluźnienia. Uniwersyteckie przykłady pokazują różnicę między demonstracjami prawidłowej i zmienionej reakcji [3].
+
+Spastyczność opisuje składową zwiększonej reakcji na rozciąganie zależną od prędkości. W praktycznym porównaniu opór może wynikać z różnych mechanizmów jednocześnie. W badaniach porównujących pomiar kliniczny i laboratoryjny sam wskaźnik oporu biernego nie pozwalał traktować go jako swoistej miary wszystkich neurologicznych składowych spastyczności [4]. W tej stacji dokumentuje się obserwację, nie improwizuje punktacji Ashwortha i nie etykietuje stawu jako „spastycznego” tylko dlatego, że zatrzymał się w ruchu. Protokoły specjalistyczne mogą wymagać porównania prędkości, ale nie są wskazaniem do wykonywania gwałtownych ruchów na bolesnym, niestabilnym lub pourazowym segmencie.
+
+| Sygnał w nadzorowanej próbie | Obserwacja użyteczna w dokumentacji | Co pozostaje nierozstrzygnięte |
+|---|---|---|
+| Wyczuwalny opór niemal przy każdym ruchu w bolesnym stawie | Lokalizacja bólu, zakres tolerowany, przewidywalność reakcji | Czy udział ma ograniczenie mechaniczne, ból, wzmożone napięcie lub ich współistnienie |
+| Wyraźny opór pojawia się przy innej prędkości, przy podobnej pozycji | Kierunek, porównanie tempa i miejsce w zakresie | Czy obserwowany wzorzec wystarcza do rozpoznania przyczyny |
+| Opór zmienia się po lepszym podparciu i instrukcji | Warunki przed korektą i po niej, udział aktywnego napinania | Czy w innych ustawieniach występuje trwałe odchylenie neurologiczne |
+| Brak wyraźnego oporu przy ruchu biernym | Stan podparcia, obserwowany zakres, porównanie ze stroną przeciwną | Czy pacjent ma pełną siłę i prawidłowy odruch: to odrębne pomiary |
+
+**Przypadek 3: ograniczony nadgarstek po unieruchomieniu.** Pacjent symulowany zgłasza ból na końcu ruchu, a badający czuje opór w podobnym miejscu podczas bardzo łagodnej próby. Klucz: wpisz zakres, ból i powód odstąpienia od dalszego porównania. Nie rozpoznawaj spastyczności na podstawie jednego bolesnego oporu. W realnej placówce korzystaj ze ścieżki oceny przewidzianej po urazie; w symulacji użyj opisu, nie testuj objawu na osobie z rzeczywistym urazem.
+
+## 16.5.6. Utrzymanie kończyn: zanotuj ruch, zanim nazwiesz wzorzec
+
+Próba utrzymania kończyny jest obserwacją określonej pozycji w czasie. Przed oceną ręki upewnij się, że obie strony można bezpiecznie ustawić; opisz pozycję tułowia, podparcie, ustawienie dłoni, warunki wzrokowe i sposób asekuracji. Jeśli stosujesz próbę z zamknięciem oczu, najpierw ustal stabilność pozycji i zrozumienie polecenia. Uczestnik nie stoi podczas próby, jeśli jego równowaga jest niepewna. Wskaż stronę, czas pojawienia się odchylenia, czy zaczęło się skręcaniem przedramienia, opadaniem, unoszeniem czy ruchem tułowia oraz co stało się po zakończeniu polecenia [3].
+
+- **Opadanie z pronacją:** odnotuj je osobno. Taki obraz może wskazywać subtelne osłabienie ośrodkowe, ale nie rozpoznaje sam w sobie przyczyny.
+- **Opadanie bez jednoznacznego skrętu:** opisz przebieg, nie rób z wyniku „prawidłowego” tylko dlatego, że brak oczekiwanej składowej.
+- **Zależność od widzenia lub ułożenia:** zachowaj warunki i uwzględnij czucie głębokie oraz zdolność utrzymania pozycji; nie rozpoznawaj izolowanego niedowładu z pojedynczej próby.
+- **Ból barku lub opatrunek:** nie forsuj pozycji wyjściowej. Wpisz „klasycznej próby utrzymania nie oceniono; ograniczenie barku” i opisz to, co dało się zobaczyć.
+
+**Kończyna dolna.** W ocenie nadzorowanej pozycję wybiera się według celu i lokalnego protokołu, z możliwością natychmiastowego podparcia. Nie przenoś samoczynnie czasu ani kąta z jednej nazwanej skali do innej. Opis różnicy przy utrzymaniu kończyny nie jest równoznaczny z formalną oceną NIHSS czy z pełnym badaniem siły biodra i kolana. Jeżeli występuje świeże jednostronne opadanie z innymi objawami alarmowymi, nie powtarzaj próby tylko po to, aby dokładniej zmierzyć czas [1].
+
+**Przypadek 4: kontrola po dwóch minutach.** Dorosła osoba przed wizytą miała zwykłą sprawność obu rąk; w poczekalni świeżo zauważa opadanie jednej ręki i trudność w mówieniu. Klucz: uruchom pomoc zamiast kontynuować stację; zawrzyj stronę, czas i obserwację mowy, odróżniając czas zauważenia od ostatniego stanu wyjściowego. Jeżeli objawy ustąpiły przed końcem rozmowy, nadal przekaż ich przebieg, nie wpisuj „bez odchyleń” jako wyjaśnienia zdarzenia [1].
+
+## 16.5.7. Ruchy naprzemienne: szybkość, zakres i regularność
+
+Przy bezpiecznym podparciu wybierz prostą, możliwą do naśladowania czynność, na przykład obracanie dłoni na przemian wnętrzem do góry i do dołu. Najpierw potwierdź wolne, pojedyncze wykonanie. Następnie poproś o krótką serię na każdą stronę, dzieląc obserwację na rytm, zakres, płynność przejść, zwalnianie i przerwy. Obie strony porównaj w tych samych warunkach, jeżeli jest to możliwe; nie interpretuj szybszego wykonania po stronie dominującej bez odniesienia do normy wyjściowej i stanu kończyn.
+
+| Zjawisko | Przykład języka opisowego | Co jeszcze trzeba wyjaśnić |
+|---|---|---|
+| Nieregularność | „Po lewej nierówne odstępy i trudność w szybkim odwracaniu ruchu” | Ból, osłabienie, czucie, instrukcja, inne próby koordynacji |
+| Zmniejszanie zakresu w trakcie | „Czynność zaczyna się pełnym ruchem, kolejne ruchy wykonuje wyraźnie płycej” | Czy wyjaśnia to ból, zmęczenie lub inny wzorzec; nie rozpoznawaj choroby po jednej próbie |
+| Zatrzymanie lub długie przerwy | „Dwie przerwy w serii po pokazaniu i powtórzeniu polecenia” | Czy osoba pamięta sekwencję i ma wymagany zakres |
+| Ruch barku lub tułowia zamiast przedramienia | „Ruch z kompensacją barkiem; nie uzyskano porównywalnej rotacji przedramienia” | Czy ustabilizowanie stanowiska zmienia wynik bez prowokacji bólu |
+
+Taka opisowa próba nie jest wykonaniem MDS-UPDRS. Oficjalne opracowanie tej skali rozdziela w części ruchowej m.in. składowe związane z bradykinezją, drżeniem i sztywnością [5]. Nie przepisuj progów punktowych i nie nazywaj obserwacji wynikiem z tej skali bez zastosowania jej zatwierdzonego protokołu. Sama wolniejsza sekwencja nie rozstrzyga przyczyny; istotny jest m.in. sposób powstawania zwolnienia, amplituda, asymetria i powtarzalność.
+
+**Ćwiczenie w parach.** Obserwator dostaje dwa zapisy: „ruchy lewe spowolnione” i „po lewej na początku zakres podobny jak z prawej, potem maleje i pojawiają się przerwy; początkowo zrozumiano polecenie”. Ma ustalić, który zapis da się użyć do ponownej obserwacji i czego nadal nie wiadomo (pozycja, tolerancja bólu, czas, historia). W ocenie liczy się możliwość powtórzenia tej samej próby, nie dopasowanie etykiety do opisu.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i metadanych wydawców: 3 grudnia 2026 r. Nagrania linkowane, niekopiowane. Odtwarzanie i napisy nie zostały potwierdzone. Ćwiczenia w rozdziale można wykonać niezależnie od filmu.
@@ -90,3 +133,5 @@ Sprawdzenie adresów i metadanych wydawców: 3 grudnia 2026 r. Nagrania linkowan
 1. Centrum e-Zdrowia. Udar? Reaguj szybko [Internet]. pacjent.gov.pl; [cyt. 2026 gru 3]. Dostęp: https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko.
 2. Medical Research Council. Aids to the examination of the peripheral nervous system. Memorandum no. 45 [Internet]. 1976 [cyt. 2026 gru 3]. Dostęp: https://www.ukri.org/publications/aids-to-the-examination-of-the-peripheral-nervous-system/.
 3. University of Utah. Motor > Normal. NeuroLogic Examination for Adults [Internet]. [cyt. 2026 gru 3]. Dostęp: https://neurologicexam.med.utah.edu/adult/html/motor_normal.html.
+4. Pandyan AD, Price CIM, Rodgers H, Barnes MP, Johnson GR. The relationship between clinical and laboratory measures of spasticity. Clin Rehabil. 2001;15(2):158–68. Dostęp: https://pubmed.ncbi.nlm.nih.gov/11676758/.
+5. Goetz CG, Tilley BC, Shaftman SR, Stebbins GT, Fahn S, Martinez-Martin P, i wsp. Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale (MDS-UPDRS): scale presentation and clinimetric testing results. Mov Disord. 2008;23(15):2129–70. doi:10.1002/mds.22340.
