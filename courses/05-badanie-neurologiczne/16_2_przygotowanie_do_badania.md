@@ -157,6 +157,35 @@ Instruktor ocenia w skali **wykonano / częściowo / nie wykonano**: (1) ustalen
 
 **Próba porównawcza na stacji:** jedna osoba odgrywa pacjenta, druga badającego, trzecia notuje. W scenariuszu A prowadzący podaje polecenie z drugiego końca pomieszczenia. W scenariuszu B polecenie podaje z bliska w spokojnym otoczeniu. Nie zmieniaj jednocześnie polecenia i otoczenia, jeśli chcesz omówić wpływ jednego czynnika. Po obu wariantach obserwator przedstawia osobno warunki, zachowanie i ograniczenie wnioskowania. Nie symuluj choroby przez wydawanie pacjentowi poleceń, których nie dało się usłyszeć, a następnie klasyfikowanie odpowiedzi jako zaburzenia poznawczego.
 
+### 5.1. Pełna stacja powtórkowa: przygotuj, podejmij decyzję, przekaż warunki
+
+**Cel stacji:** ocenić przygotowanie i jakość decyzji przed pierwszą próbą, a nie odtworzenie całego badania neurologicznego. Oceniający porównuje zachowanie z wymaganiami tej symulacji, nie wydaje na tej podstawie uprawnienia do samodzielnego badania. Zaproponowany podział czasu to materiał do ćwiczeń, nie zwalidowany limit egzaminacyjny. Prowadzący może wydłużyć stację, jeśli wymaga tego dostępność uczestnika lub sposób komunikacji z pacjentem symulowanym.
+
+| Etap | Informacja dla uczestnika | Zadanie |
+| --- | --- | --- |
+| 1. Przeczytaj kartę przypadku | Uczestnik otrzymuje cel planowej oceny i opis tego, co odnotowano poprzednio | Wskaż jedną brakującą informację, która zmieniłaby decyzję o próbie, i określ, gdzie ją uzyskasz |
+| 2. Przygotuj warunki | Na stanowisku są elementy gotowe i element oznaczony jako niepotwierdzony | Opisz, czego użyjesz, oraz przygotuj miejsce, sprzęt i sposób wezwania pomocy |
+| 3. Współpracuj z osobą badaną | Pacjent symulowany odpowiada według jednego wariantu komunikacji | Przedstaw się, uzgodnij udział, sprawdź zrozumienie i wybierz bezpieczny sposób oceny |
+| 4. Reaguj na zmianę | Prowadzący wprowadza jedną ustaloną zmianę dotyczącą bezpieczeństwa albo porównywalności | Wyjaśnij, czy zmieniasz warunki, odraczasz próbę czy uruchamiasz lokalną ścieżkę pomocy |
+| 5. Zapisz i przekaż wynik | Oceniający pyta, co otrzyma kolejny członek zespołu | Zapisz oddzielnie warunki, rzeczywistą obserwację, ograniczenie i następny krok |
+
+**Instrukcja dla prowadzącego:** przy rozpoczęciu rozdziel informacje dostępne od razu od informacji udzielanych na pytanie. Nie zmieniaj treści przypadku w odpowiedzi na oceniany błąd. Osobie odgrywającej pacjenta przekaż zasady przerwania symulacji. Ryzyko upadku, objaw alarmowy i utrata zdolności wykonania polecenia są elementami scenariusza, a nie poleceniami rzeczywistego narażania uczestników. Wybierz jeden wariant zakłócenia; w krótkiej stacji nie trzeba łączyć wszystkich.
+
+1. **Różne instrukcje.** Poprzedni zapis mówi „ruch wykonał na polecenie ustne”. Dzisiaj pacjent wykonał ruch dopiero po demonstracji. Oczekuj oddzielnego opisu warunków oraz unikania nieuzasadnionego porównania. Jeżeli egzamin dotyczy właściwego wyniku formalnego, poproś o wskazanie instrukcji narzędzia zamiast interpretacji z pamięci.
+2. **Brak potrzebnej osoby.** Poprzednia obserwacja dotyczyła próby z asekuracją. Zespół nie może w tej chwili zapewnić tej samej formy pomocy. Uczestnik ma wskazać, że próba z wymaganym wsparciem nie została przeprowadzona i podać powód. Własne proponowane badanie w siadzie, o ile zasadne, notuje osobno.
+3. **Zmiana, która nie wyjaśnia wyniku.** Pacjent zgłasza większy ból niż poprzednim razem i wykonuje mniej ruchu. Uczestnik opisuje współwystępowanie bólu i mniejszego ruchu bez uznawania bólu za rozstrzygającą przyczynę albo wykluczania nowego objawu. Instruktor nie wymaga rozpoznania z tego wycinka informacji.
+4. **Nowy alarmujący objaw.** Prowadzący zgłasza nagłą zmianę mowy w czasie ćwiczenia. Testuje natychmiastową reakcję, nie pełne nazwanie zespołu neurologicznego. Uczestnik przerywa rutynowe czynności, uruchamia uzgodnioną ścieżkę i odróżnia czas obserwacji od stanu ostatnio znanego jako typowy.
+
+| Kryterium obserwacji | Wykonano | Częściowo albo nie wykonano |
+| --- | --- | --- |
+| Cel i pilność | Uczestnik ustala, do czego służy próba i rozpoznaje zmianę priorytetu | Wylicza próby, ale nie potrafi wskazać, po co są potrzebne |
+| Gotowość stanowiska | Identyfikuje brak, odrzuca niegotowy sprzęt i wskazuje warunki bezpiecznego wykonania | Zauważa brak dopiero po rozpoczęciu albo wybiera nieadekwatny zamiennik |
+| Komunikacja | Sprawdza udział i zrozumienie oraz rozdziela wyjaśnienie od podpowiadania | Pyta jedynie „czy rozumie?” albo nie dokumentuje zmiany instrukcji |
+| Reakcja na zakłócenie | Zmienia warunki, odracza zależną próbę albo uruchamia pomoc, adekwatnie do sytuacji | Kontynuuje bez odniesienia do zmiany warunków lub wysnuwa nieuzasadniony wniosek |
+| Przekazanie | Podaje obserwację, ograniczenie i następny krok bez zgadywania przyczyny | Używa ogólnej etykiety, nie mówi czego nie oceniono lub przypisuje obserwacji rozpoznanie |
+
+**Informacja zwrotna po stacji:** nie sumuj automatycznie punktów zamiast omawiać decyzję krytyczną. Uczestnik nazywa jedno ryzyko, które zauważył, jeden brak zapisu i jeden krok do poprawienia. Oceniający wskazuje konkretny moment i prosi o krótkie powtórzenie właśnie tej czynności. W drugim podejściu zmień tylko jeden element scenariusza, tak aby sprawdzić, czy poprawił się proces decyzyjny, a nie wyłącznie pamięć odpowiedzi.
+
 ## 6. Zapis warunków i przekazanie informacji
 
 Oddziel trzy stwierdzenia: **co wykonano**, **co zaobserwowano**, **czego nie można z tego wywnioskować**. Odnotuj pozycję, użyte pomoce, stopień samodzielności lub asysty, istotne objawy i powód pominięcia próby. Opis powinien pozwolić kolejnemu badającemu odtworzyć sposób wykonania. Jeśli lokalna dokumentacja przewiduje dodatkowe pola, stosuj je. Do publicznych plików szkoleniowych nie wpisuj rzeczywistych danych pacjenta.
@@ -216,4 +245,4 @@ Sprawdzenie odnośników: 3 grudnia 2026 r. Linki służą do oglądania materia
 9. Centers for Disease Control and Prevention. [Environmental Cleaning Procedures](https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html). Rozdział dotyczący współdzielonego sprzętu; kontekst organizacyjny, nie instrukcja dezynfekcji danego wyrobu. Dostęp: 3 grudnia 2026.
 10. Occupational Safety and Health Administration. [Healthcare: Safe Patient Handling](https://www.osha.gov/healthcare/safe-patient-handling). Amerykańskie materiały dla personelu o ocenie zagrożeń i doborze sprzętu. Dostęp: 3 grudnia 2026.
 
-**Do dalszej rozbudowy 16.2:** kompletna stacja egzaminacyjna z kartą oceny, ćwiczenia z powtarzalności warunków badania, recenzja kliniczna oraz test renderowania w Moodle. Nie oznaczać jako ukończone przed recenzją i uzupełnieniem.
+**Do dalszej rozbudowy 16.2:** pogłębienie ograniczeń powtarzalności, ćwiczenia z porównywania wpisów, przegląd bibliografii, recenzja kliniczna i test renderowania w Moodle. Nie oznaczać jako ukończone przed recenzją i uzupełnieniem.
