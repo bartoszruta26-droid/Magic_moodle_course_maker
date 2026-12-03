@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="305" viewBox="0 0 780 305" role="img" aria-labelledby="tit des">
+<title id="tit">Karta porównania tradycji: cztery pytania</title>
+<desc id="des">Porównując tradycje kościelne, sprawdź treść wiary, formę jej przekazu, autora i rodzaj źródła oraz zakres decyzji albo kompetencji.</desc>
+<rect width="780" height="305" fill="#fffdf8"/>
+<g fill="#eaf3fa" stroke="#1b4c6c" stroke-width="2">
+<rect x="22" y="52" width="354" height="83" rx="8"/><rect x="404" y="52" width="354" height="83" rx="8"/>
+<rect x="22" y="153" width="354" height="83" rx="8"/><rect x="404" y="153" width="354" height="83" rx="8"/>
+</g>
+<g fill="#102c3e" text-anchor="middle" font-family="sans-serif" font-size="16">
+<text x="390" y="28" font-size="20">Porównanie nie oznacza utożsamienia</text>
+<text x="200" y="82" font-weight="bold">1. Treść wiary</text><text x="200" y="110">Jakie twierdzenie porównuję?</text>
+<text x="580" y="82" font-weight="bold">2. Forma przekazu</text><text x="580" y="110">Jak wyraża ją dana wspólnota?</text>
+<text x="200" y="183" font-weight="bold">3. Źródło</text><text x="200" y="212">Kto mówi i w jakim dokumencie?</text>
+<text x="580" y="183" font-weight="bold">4. Zakres decyzji</text><text x="580" y="212">Czego ten tekst nie rozstrzyga?</text>
+<text x="390" y="275">Przy każdym polu podaj źródło albo nazwij brak danych.</text>
+</g></svg>

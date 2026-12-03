@@ -149,6 +149,37 @@ Wszyscy trzej autorzy są użyteczni do nauki rozpoznawania zakresu źródła, a
 
 Uczestnik twierdzi, że wystarczy powtórzyć współczesne streszczenie, bo obszerny tekst patrystyczny „mówi w zasadzie to samo”. Wybierz jeden motyw wspólny, np. świadectwo modlitwy i życia wspólnoty, i jedną różnicę funkcji: autor dawnego tekstu odpowiada na określony spór, Katechizm syntetyzuje nauczanie dla innego odbiorcy. Zadanie nie polega na sprawdzaniu, który tekst „wygrywa”. Prawidłowo dobiera się źródło do pytania: historię argumentu bada się w tekście autora, współczesne rozróżnienia katolickie w odpowiednim dokumencie Kościoła. Jeśli kursant nie potrafi wskazać akapitu u Bazylego, nie przypisuje mu sformułowania tylko na podstawie własnej pamięci.
 
+## 10. Żywa Tradycja i różnorodność obrządków
+
+### 10.1. Zgoda w wierze nie oznacza uniformizacji
+
+*Orientalium Ecclesiarum* zwraca uwagę na wartość instytucji, obrządków, tradycji kościelnych i form życia chrześcijańskiego Kościołów wschodnich. Sobór poleca zachowanie prawowitych tradycji i docenienie ich własnego dziedzictwa, nie zastąpienie go automatycznie zwyczajami łacińskimi.¹⁶ W tym kontekście istnieją dwa odrębne zadania: pokazać jedność depozytu wiary oraz nazwać, jak specyficzny Kościół przekazuje ją we własnym obrządku. Drugie zadanie wymaga rzeczywistej znajomości danych źródeł, nie domyślnych analogii do własnej praktyki.
+
+Nie używaj określenia „wschodni” jako jednego statusu kościelnego. Opis Kościołów wschodnich katolickich w dekrecie nie jest równoznaczny z opisem ustroju każdego Kościoła prawosławnego. Patrystyczny tekst Bazylego nie stanowi dowodu, że któraś współczesna wspólnota jako jedyna wyczerpuje jego dziedzictwo. Osobno odczytuj historyczny kontekst autora, osobno współczesną tożsamość tradycji i osobno właściwe kościelne przepisy, gdy pytanie dotyczy praktycznego postępowania. Ten rozdział nie rozstrzyga kwestii uprawnień, ważności konkretnej celebracji ani dopuszczenia do sakramentów.
+
+| Warstwa karty | Pytanie | Przykład poprawnego zakresu |
+|---|---|---|
+| Treść wyznawana | Jakie twierdzenie o wierze rzeczywiście analizuję? | Opis roli chrztu przypisany konkretnemu źródłu, nie uogólnienie na wszystkie wspólnoty |
+| Forma przekazu | Jak dany obrządek ukazuje ten temat w modlitwie lub formacji? | Wskazanie źródła danej tradycji i jego pochodzenia zamiast dopisania analogii łacińskiej |
+| Status dokumentu | Kto wypowiedział się w tej sprawie? | Dekret Soboru, prawnie uznane wydanie ksiąg, świadectwo historyczne lub dydaktyczna adaptacja |
+| Decyzja | Czy uczestnik opisuje zjawisko, czy próbuje podjąć decyzję w konkretnej sprawie? | Jeśli to drugie, sprawdza aktualny zakres norm i odsyła do właściwej osoby zamiast obiecywać skutek |
+
+![Cztery odrębne pola porównywania tradycji: treść wiary, sposób jej przekazu, autor źródła oraz zakres praktycznej decyzji.](assets/02_02_karta_porownania_tradycji.svg)
+
+### 10.2. Przypadek 6: „Inna forma, więc inna wiara?”
+
+Na warsztatach uczestnik ogląda wizualizację obrzędu wschodniego i zakłada, że odmienny gest oznacza inną treść wiary. Poproś o wskazanie gestu bez oceny i opis tego, co znaczy według źródła danej wspólnoty. Następnie ustal, z jakim twierdzeniem w ogóle jest porównywany. Można zadać pytanie, czy badany element wyraża tę samą naukę poprzez inną formę, czy rzeczywiście różni się treść, lecz samego filmu nie można przyjąć za pełny wykład. Prawidłowa odpowiedź może brzmieć „nie mam materiału, który wyjaśnia znaczenie gestu w tej tradycji”.
+
+### 10.3. Przypadek 7: jeden dokument, dwa pytania
+
+Prowadzący otrzymuje tekst wspólnej deklaracji katolicko-prawosławnej i prośbę o wydanie decyzji w sprawie indywidualnej. Wspólny dokument jest ważnym świadectwem wspólnego celu i tego, co strony zdecydowały się wyrazić razem, lecz nie wolno przenosić jego formuł na inne przedmioty automatycznie. W [deklaracji Leona XIV i Bartłomieja z 29 listopada 2025 r.](https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html) strony potwierdzają kontynuację dialogu w kierunku pełnej komunii.¹⁷ Samo wyrażenie celu odróżnia go od stwierdzenia, że pełną komunię już przywrócono. Dopisz, jakie źródło lub czyja kompetencja byłaby potrzebna, gdyby pytanie dotyczyło sytuacji jednostkowej.
+
+**Warsztat 8: opis, porównanie, granica.** Uczestnik wypełnia krótką kartę z trzema zdaniami. Pierwsze opisuje tekst dekretu o dziedzictwie Kościołów wschodnich w katolickim ujęciu. Drugie przypisuje wspólny cel obu autorom deklaracji z 2025 r. Trzecie rozróżnia te pytania od interpretacji nagrania z obrzędu i decyzji kanonicznej. Ocenia się precyzję źródła oraz umiejętność powiedzenia „tego dokument nie rozstrzyga”. Zamiana nazwy wspólnoty, gdy nie jest ona autorem lub sygnatariuszem dokumentu, jest błędem źródłowym niezależnie od poprawności innych zdań.
+
+### 10.4. Materiał do zajęć: wywiad w języku polskim
+
+[„1700 lat od Soboru Nicejskiego. Aktualne przesłanie jedności i troski o wiarę”](https://www.vaticannews.va/pl/kosciol/news/2025-05/1700-lat-od-soboru-nicejskiego-aktualne-przeslanie-jednosci-i-t.html), Karol Darmoros dla Vatican News, rozmówca ks. prof. Marcin Wysocki; 21.05.2025, PL, odczyt 03.12.2026. Potwierdzono publikację tekstową i wypowiedzi rozmówcy, nie dostępność odtwarzacza, audio ani licencję ponownego użycia. Materiał jest wywiadem i interpretacją historyczną. Nie przypisuj jego uwag o motywach zwołania soboru samej Nicei ani statusu Magisterium redakcji serwisu.¹⁸ **Zadanie:** zapisz jedno sprawdzalne twierdzenie o wydarzeniu, jeden pogląd rozmówcy i dokument, wobec którego można ten pogląd porównać. Praca jest wykonalna z samego tekstu.
+
 ## Sprawdzenie wiedzy
 
 [10 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
@@ -170,3 +201,6 @@ Uczestnik twierdzi, że wystarczy powtórzyć współczesne streszczenie, bo obs
 13. Sobór Watykański II. Sacrosanctum Concilium: konstytucja o liturgii świętej, nr 21–24 [Internet]. Watykan; 1963 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html.
 14. Franciszek. Common Ecumenical Prayer at the Lutheran Cathedral of Lund: homily [Internet]. Watykan; 2016 paź 31 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20161031_omelia-svezia-lund.html.
 15. Bazyli z Cezarei. On the Holy Spirit, ch. 27 [Internet]. Jackson B, tłum. New Advent [cyt. 2026 gru 3]. Dostęp: https://www.newadvent.org/fathers/3203.htm.
+16. Sobór Watykański II. Orientalium Ecclesiarum: dekret o katolickich Kościołach wschodnich, nr 5–6 [Internet]. Watykan; 1964 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html.
+17. Leon XIV, Bartłomiej I. Joint Declaration [Internet]. Stambuł; 2025 lis 29 [cyt. 2026 gru 3]. Dostęp: https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html.
+18. Darmoros K. 1700 lat od Soboru Nicejskiego. Aktualne przesłanie jedności i troski o wiarę [Internet]. Vatican News; 2025 maj 21 [cyt. 2026 gru 3]. Dostęp: https://www.vaticannews.va/pl/kosciol/news/2025-05/1700-lat-od-soboru-nicejskiego-aktualne-przeslanie-jednosci-i-t.html.
