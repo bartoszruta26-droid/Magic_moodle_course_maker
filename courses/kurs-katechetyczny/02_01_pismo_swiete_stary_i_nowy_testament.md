@@ -52,6 +52,19 @@ KKK 120 wymienia 46 ksiąg Starego Testamentu i 27 Nowego Testamentu, przy trady
 
 [Wprowadzenie: Tanach / Stary Testament](https://www.youtube.com/watch?v=LbWOLq_5s1c) — BibleProject, polska wersja wykazu wydawcy, YouTube. 3.12.2026 potwierdzono przypisanie bezpośredniego adresu do tytułu na polskiej stronie projektu. Odczyt odtwarzacza nie powiódł się w tym sprawdzeniu; audio, napisy i licencja niepotwierdzone. Materiał edukacji biblijnej, nie źródło rozstrzygające katolicki kanon. **Zadanie:** zapisz przedstawione grupy ksiąg, po czym porównaj je z wykazem KKK 120. Wskaż jedną różnicę w układzie lub sposobie liczenia; same różnice nazw nie są dowodem, że brakuje tekstu. Jeśli film niedostępny, prowadzący podaje dwa opatrzone wydaniem spisy ksiąg do porównania.
 
+#### Wariant bez odtwarzacza: przetestuj dwie mapy ksiąg
+
+Otwórz dwa rzeczywiste wykazy: [Tanakh w bibliotece Sefaria](https://www.sefaria.org/texts/Tanakh), która prezentuje teksty żydowskie w układzie Tory, Proroków i Pism, oraz [KKK 120–123 na stronie Stolicy Apostolskiej](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.html), który podaje wykaz katolicki i wyjaśnia znaczenie Starego Testamentu. Sprawdzono oba źródła 3.12.2026. Sefaria dokumentuje sposób organizacji swojej biblioteki i udostępnia teksty; nie stanowi orzeczenia o katolickim kanonie. KKK jest źródłem katolickiego nauczania, nie opisem recepcji ksiąg w każdej wspólnocie żydowskiej. Polecenie i klucz są po polsku; wykazy źródłowe są dostępne po angielsku, a pierwszy również po hebrajsku.
+
+| Co sprawdzić w wykazach | Klucz do porównania |
+| --- | --- |
+| Znajdź Księgę Rodzaju. | Jest w Torze w Sefarii i na początku wykazu Starego Testamentu w KKK. Wskazanie wspólnej księgi nie oznacza identyczności obydwu wykazów. |
+| Znajdź Daniela. Który wykaz mówi wprost, jaką część Tanachu obejmuje wpis? | Sefaria umieszcza Daniela w Pismach. KKK wymienia Daniela wśród ksiąg Starego Testamentu; sam fakt sąsiedztwa innych ksiąg w dokumencie nie daje podstaw do przejęcia podziału żydowskiego do wydania katolickiego. |
+| Znajdź Tobiasza. | Występuje w wykazie katolickim, nie ma go w spisie Tanachu w Sefarii. Jest to informacja o wykazach, a nie twierdzenie o tym, czego żydowscy czytelnicy sobie nie czytają lub nie mogą czytać. |
+| Czy inny układ dowodzi, że dany tekst oglądaliśmy w całości? | Nie. Wniosek pochodzi z porównania wykazów. Film analizuje się oddzielnie i nie przypisuje mu wypowiedzi, której nie odsłuchano lub nie znaleziono w transkrypcji. |
+
+**Praca w parach:** utwórzcie dwa krótkie podpisy pod diagramem. Pierwszy ma nazywać to, co jest wspólne (wybrany tekst), drugi to, co się różni (przynależność do grupy, kolejność albo obecność w spisie). Nie używajcie wspólnej liczby ksiąg jako skrótu porównania: poszczególne tradycje mogą grupować i nazywać księgi inaczej. Jeśli jedno źródło przestanie się otwierać, odnotuj brak zamiast opisywać jego układ z pamięci.
+
 ### 3. Pięcioksiąg
 
 #### Materiał do analizy — Genesis 1
