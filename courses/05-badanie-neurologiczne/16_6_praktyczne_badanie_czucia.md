@@ -299,6 +299,8 @@ W repozytorium pozostają tylko odnośniki. Nie kopiowano filmów, klatek, logo 
 
 **Jeśli wynik nadal jest niemożliwy do oceny:** Zapisz, czy przeszkodą było bezpieczeństwo, dostęp do miejsca, komunikacja, zmęczenie czy technika. Oddziel ustalenie „co można sprawdzić później” od decyzji „co wymaga reakcji już teraz”; kiedy pilność wzrasta, poprawa jakości mapy nie może opóźniać pomocy.
 
+Bank powtórkowy: [12 pytań GIFT do lekcji 16.6](question-bank/16_06.gift). Pytania pomagają ćwiczyć opis decyzji, a nie samodzielne wykonywanie procedur.
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia, Narodowy Fundusz Zdrowia. Niespodziewany udar [Internet]. [Pacjent.gov.pl](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar).

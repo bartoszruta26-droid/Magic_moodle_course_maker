@@ -1237,6 +1237,9 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Ocena ruchów mimowolnych
 
 ### 16.6. Praktyczne badanie czucia
+
+- [Lekcja 16.6: wersja robocza do recenzji](16_6_praktyczne_badanie_czucia.md)
+- [Bank pytań GIFT 16.6](question-bank/16_06.gift)
 - Przygotowanie bodźców czuciowych
 - Badanie dotyku i bólu
 - Badanie temperatury
