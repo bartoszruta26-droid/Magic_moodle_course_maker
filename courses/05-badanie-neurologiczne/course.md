@@ -1273,6 +1273,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Interpretacja ataksji
 
 ### 16.9. Badanie chodu i postawy
+
+- [Lekcja 16.9: początek wersji roboczej](16_9_badanie_chodu_i_postawy.md)
 - Obserwacja wstawania i siadania
 - Ocena inicjacji chodu
 - Długość i szerokość kroku
