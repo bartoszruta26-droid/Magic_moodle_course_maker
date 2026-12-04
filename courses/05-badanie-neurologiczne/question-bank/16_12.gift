@@ -144,3 +144,24 @@
 ~Tylko wrażenie po badaniu dotyku#Pomija istotną różnicę między kartami.
 ~Wniosek że drugi wynik unieważnia wywiad#Wynik nie unieważnia relacji osoby.
 }
+
+::NEURO_16_12_chod_nagly::Na fikcyjnej karcie zapisano nagłą niestabilność i nowe podwójne widzenie. Co ma pierwszeństwo? {
+=Uruchomienie właściwej ścieżki nagłej bez próby chodu#Próba może narazić na upadek i opóźnić przekazanie.
+~Zmierzenie czasu przejścia korytarza#W scenariuszu nie rozpoczyna się prób chodu.
+~Ocena chodu bez używanego na co dzień podparcia#Odebranie podparcia zwiększa ryzyko.
+~Odroczenie decyzji do uzyskania punktacji#Punktacja nie jest warunkiem przekazania.
+}
+
+::NEURO_16_12_chod_odmowa::Osoba nie chce wstać po wcześniejszym upadku. Co wpisujesz do dokumentacji ćwiczenia? {
+=Wstawania i chodu nie oceniano ze względu na odmowę#Brak badania nie jest wynikiem pomiaru.
+~Chód niemożliwy#Nie obserwowano próby chodu.
+~Chód prawidłowy na podstawie ruchu ręki w siadzie#To odrębne zadanie.
+~Zerowy wynik niezależnie od użytej skali#Nie można punktować niewykonanej próby.
+}
+
+::NEURO_16_12_chod_kontekst::Osoba zgłasza trudność przy małym oświetleniu. Czucia ułożenia nie oceniano. Co jest uzasadnione? {
+=Zapis warunków z wywiadu i informacji że czucia ułożenia nie oceniano#Opis środowiska nie pozwala samodzielnie ustalić mechanizmu.
+~Rozpoznanie określonej ataksji na podstawie oświetlenia#Jedna cecha z relacji nie rozstrzyga przyczyny.
+~Odtworzenie ciemności w staniu na potrzeby symulacji#Karta tekstowa zastępuje niebezpieczną próbę.
+~Wpisanie że czucie ułożenia było prawidłowe#Brak pomiaru nie potwierdza prawidłowości.
+}
