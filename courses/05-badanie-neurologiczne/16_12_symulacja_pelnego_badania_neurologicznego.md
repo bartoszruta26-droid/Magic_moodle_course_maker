@@ -199,3 +199,40 @@ W kryteriach MDS parkinsonizm ruchowy wymaga bradykinezji i co najmniej jednego 
 
 Opis funkcjonowania nawiązuje do ICF: odróżnia trudność wykonania czynności od warunków środowiska i udziału osoby w sytuacjach życiowych.¹⁰ Można tu omówić, po co zespół stosuje WHODAS 2.0 jako źródło uporządkowanych informacji o funkcjonowaniu, lecz nie jest ono automatycznym elementem oceny ostrej ani wynikiem z tej karty.¹¹ Powtórzenie scenariusza polega na zadaniu nowego pytania o aktywność albo bezpiecznym dostosowaniu warunków, nie na zasypaniu osoby kolejnymi testami.
 
+## 16.12.11. Stacja G: przekazanie, rozmowa z opiekunem i weryfikacja zrozumienia
+
+Stacja zaczyna się od przekazania fragmentu z A, E lub F, ale jej celem nie jest ponowne badanie. Uczestnik ma dwa różne zadania: przekazać stan innej osobie pracującej w zespole oraz wrócić do pacjenta i, za jego zgodą, do opiekuna z prostym komunikatem. Informacja przydatna w odprawie profesjonalnej nie jest automatycznie przydatna prywatnie. Przy nagłym pogorszeniu najpierw uruchamiamy odpowiednią pomoc i delegujemy kontakt z bliskimi właściwej osobie, jeśli warunki pozwalają. Uczestnik nie prosi rodziny o zastąpienie zespołu w ocenie stanu.³˒¹²⁻¹⁴
+
+SBAR to kolejność rozmowy: aktualna sytuacja, istotne tło, ocena i oczekiwane działanie. Check-back jest odrębnym etapem: osoba przyjmująca powtarza kluczowe informacje, a przekazująca potwierdza lub poprawia. AHRQ prezentuje je jako narzędzia komunikacji, nie jako medyczne wytyczne działania.¹²⁻¹³ Teach-back natomiast mówi, czy komunikat nadaje się do zrozumienia przez osobę odbierającą poradę: poproś o opisanie własnymi słowami tego, co uzgodniono, i jeśli odpowiedź jest niepełna, popraw własne wyjaśnienie. Nie odpytywanie pacjenta, tylko kontrola jasności przekazu.¹⁴
+
+![Trzy etapy potwierdzenia przekazania: A zgłasza obserwację, czas i prośbę; B powtarza kluczowe dane i zadanie; A potwierdza lub poprawia. Jeżeli odpowiedzi nie ma, przekazanie nie jest potwierdzone.](grafiki/16_12_petla_przekazania.svg)
+
+| Typ wypowiedzi | Przykład w rozmowie szkoleniowej | Kryterium powodzenia |
+|---|---|---|
+| Pilne zgłoszenie | „O 13:08 nowa trudność w utrzymaniu kontaktu; proszę teraz przejąć ocenę” | Wypowiedziane przed życiorysem, bez opóźniania reakcji |
+| Źródło i warunek pomiaru | „To moja obserwacja; początkowo odpowiadał przy działającym aparacie” | Odbiorca wie, co jest obserwowane, a co z relacji |
+| Potwierdzenie | „Przejmuję ocenę; zmiana kontaktu o 13:08, tak?” | Przekazujący potwierdza albo poprawia i odbiera ponowne potwierdzenie |
+| Wypowiedź do pacjenta | „Chcę opisać, co zauważyliśmy i co będzie dalej. Woli Pan usłyszeć to sam czy z córką?” | Zachowuje podmiotowość i preferencję osoby |
+| Teach-back | „Chcę sprawdzić, czy dobrze to wyjaśniłam. Jak opisałaby Pani następny krok własnymi słowami?” | Następny krok rzeczywiście zrozumiały; wyjaśnienie poprawiono, jeżeli trzeba |
+
+**Dialog z błędem do naprawy.** Osoba A: „Nowa lewa asymetria twarzy. Ostatni ruch potwierdzony o 08:42, objaw zauważony o 09:13”. Osoba B: „Czyli prawa i zdarzenie o 08:42”. Osoba A: „Koryguję obie informacje: lewa; 08:42 to ostatni potwierdzony zwykły ruch, nie początek. Czy możesz powtórzyć i potwierdzić, że przejmujesz?”. Dopiero poprawna odpowiedź B zamyka pętlę. Jeżeli B milczy, „wiadomość wysłana” nie znaczy „zadanie przyjęte”; prowadzący oczekuje alternatywnej ścieżki zgodnej z fikcyjną lokalną procedurą i odnotowania dotychczasowego braku potwierdzenia. W stacji bez alarmu ten sam mechanizm stosuje się do wyjaśnienia, kto uzupełni ocenę i jak bezpiecznie skontaktować się w razie zmiany.
+
+**Dialog z opiekunem.** Opiekunka chce odpowiedzieć zamiast osoby słabosłyszącej. Uczestnik upewnia się, że istnieje dostępny sposób odpowiedzi, daje osobie czas i pyta ją wprost, jak opiekunka może pomóc. Ustalenie od bliskiej osoby czasu obserwacji nie daje automatycznej zgody na przekazanie jej całości dokumentacji. Jeżeli objawy utrudniają komunikację, podaj alternatywę: pismo, gest wskazania albo kontakt ze wsparciem językowym zgodnie z procedurą. Nie wykorzystuj osoby bliskiej rutynowo jako zastępstwa profesjonalnego wsparcia przy istotnych decyzjach, gdy jest ono dostępne. W ćwiczeniu nie odgrywa się realnej zgody zastępczej i nie ocenia praw do informacji na podstawie pokrewieństwa.
+
+## 16.12.12. Zapis i kontrola jakości dokumentacji
+
+Przydatny zapis działa w obie strony. Osoba przyjmująca powinna móc rozdzielić warunki pomiaru od wyniku, ustalić decyzję i wskazać następne działanie. Osoba sporządzająca powinna móc wrócić do kart i uzasadnić każde zdanie. To trening odpowiedzialności za źródło, nie za ostateczną diagnozę. Użyj [syntetycznej karty stacji CSV](materialy/16_12_karta_stacji.csv) i przykładowego klucza. Plik da się otworzyć jako UTF-8 z przecinkiem; nie wpisujemy tam nagrań, nazwisk, prawdziwych godzin rzeczywistych zdarzeń ani danych medycznych. Podczas pilotażu nauczyciel decyduje, które karty udostępnić uczniom po ćwiczeniu.
+
+| Pole | Poprawny przykład w stacji A | Pytanie kontrolne przed zatwierdzeniem |
+|---|---|---|
+| Warunki i zgoda | „Symulacja; zgoda i sposób komunikacji ustalone przed zmianą” | Czy potrafisz oddzielić to od zdarzeń po alarmie? |
+| Oś czasu | „08:42 ruch potwierdzony wzrokowo przez opiekunkę; 09:13 zauważyła zmianę; początek nieznany” | Czy odbiorca nie uzna wcześniejszej godziny za chwilę wystąpienia objawu? |
+| Obserwacja | „Lewostronna nowa asymetria twarzy i gorsze utrzymanie lewej ręki na karcie prowadzącego” | Czy nie przypisałaś/przypisałeś wyniku rzeczywistej próbie na aktorze? |
+| Ograniczenia | „Chód, szczegółowe czucie i połykanie nieocenione; przełączono ścieżkę” | Czy wpisano z powodu priorytetu, odmowy lub niedostępności? |
+| Decyzja | „Zgłoszenie podejrzenia stanu ostrego zgodnie z lokalną ścieżką w stacji” | Czy sformułowanie wskazuje działanie i pilność zamiast przyczyny? |
+| Potwierdzenie odbioru | „Odbiorca powtórzył stronę i oba rodzaje czasu; przyjęcie potwierdzone” | Czy wiadomo kto i co przyjął, a czego jeszcze nie wykonano? |
+
+Po stacji zapis „ocena przekazana” należy zrekonstruować jako ciąg: nadano, odebrano, poprawiono, potwierdzono albo nie było reakcji. Wpisz godzinę i pochodzenie aktualizacji, gdy po zgłoszeniu pojawia się nowa informacja. Nie zmieniaj poprzedniego zapisu w taki sposób, by ze śladu zniknęła wcześniejsza niepewność. Nie używaj skrótów lokalnych bez wyjaśnienia w raporcie między zespołami. „Tło dodatnie” nie zastępuje istotnego stanu zwykłego; „monitor prawidłowy” nie opisuje czego dotyczył odczyt. W raporcie do odbiorcy nie przeładowuj pierwszej wiadomości szczegółami, ale zachowaj ich wersję możliwą do prześledzenia w kartach.
+
+**Przykład rekonstrukcji wersji F.** Pacjent podał „nigdy nie upadłem”. Córka po pytaniu relacjonuje osunięcie w poprzednim miesiącu, ale nie zna wysokości, pozycji ani dalszych objawów. W zapisie nie wyliczaj jednego pewnego upadku i nie nazywaj wypowiedzi pacjenta niewiarygodną: „Pacjent zaprzecza upadkom; córka opisuje osunięcie w poprzednim miesiącu bez szczegółów pozwalających je zaklasyfikować. W obu relacjach trudność przy wstawaniu. Próby na stojąco nie wykonywano w tej stacji”. Poproś odbiorcę o powtórzenie następnego kroku: kto ustali dodatkowe informacje i kiedy będzie je można bezpiecznie zebrać.
+
