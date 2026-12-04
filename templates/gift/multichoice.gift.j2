@@ -1,0 +1,3 @@
+::{{ name | gift_escape }}:: {{ text | gift_escape }} {
+{% for answer in answers %}~%{{ answer.fraction }}%{{ answer.text | gift_escape }}{% if answer.feedback %}#{{ answer.feedback | gift_escape }}{% endif %}
+{% endfor %}}
