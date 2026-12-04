@@ -28,7 +28,7 @@ Manifest **nie zapisuje tokenu Moodle, hasła, treści pytań ani treści aktywn
 ## Zasady bezpieczeństwa
 
 - Nie używaj tego samego pliku stanu dla różnych kursów, planów ani serwerów Moodle.
-- Jeśli plan lub serwer się zmieni, publikacja zostanie zatrzymana przed zapisem.
+- Manifest v1 wymaga identycznego skrótu planu. Manifest v2 dopuszcza zmianę treści przy zachowaniu tożsamości kursu, sekcji i aktywności oraz witryny. Zmiana kolejności całego planu może wymagać uzgodnienia tożsamości przed zapisem.
 - Jeśli zapisany kurs zniknie lub jego identyfikator przestanie pasować do nazwy skróconej, narzędzie nie utworzy automatycznie nowego kursu.
 - Manifest jest zapisywany atomowo. Pliki będące dowiązaniami symbolicznymi są odrzucane.
 - Zapisany postęp jest informacyjny. Przy wznowieniu operacje są ponownie weryfikowane w Moodle, a nie pomijane wyłącznie na podstawie lokalnego pliku.
@@ -39,3 +39,5 @@ Manifest ułatwia wznowienie i audyt postępu, ale nie zapewnia atomowości cał
 ## Stabilna tożsamość i zmiana kolejności
 
 Identyfikator aktywności zachowuje dotychczasowy algorytm SHA-256 z nazwy skróconej kursu, ID sekcji, typu i ref. Zmiana nazwy wyświetlanej lub kolejności aktywności nie zmienia tego identyfikatora. Powtórzone ID sekcji albo aktywności zatrzymują preflight. Zmiana ref/ID sekcji lub kolejności całego planu może nadal wymagać kontrolowanego uzgodnienia manifestu; nie należy usuwać go w celu obejścia bramki. Rozdziały książki z jawnym source_id zachowują mapowanie chapter ID po zmianie nazwy i kolejności. Automatyczna migracja dawnych rozdziałów identyfikowanych tytułem nie jest wykonywana.
+
+Migracja v1 do v2 przy identycznym planie zachowuje idnumber aktywności i zapisane chapterids. Test symulowanego klienta sprawdza odtworzenie tego mapowania bez ponownego tworzenia kursu; nie zastępuje testu migracji rzeczywistej instancji Moodle. Poprawkę odzyskano z PR #123, bez dublowania kontroli powtórzonych ID ani cofania późniejszego kodu.
