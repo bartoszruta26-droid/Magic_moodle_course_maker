@@ -514,6 +514,9 @@ final class local_magicmoodle_sync_external_test extends advanced_testcase {
             [[1 => 'Wrong', 2 => 'Gamma', 3 => '21'], [0.0, 0.0, 0.0]],
             [[1 => 'Correct', 2 => 'Alpha', 3 => '12'], [1.0, 0.5, 1.0]],
             [[1 => 'Correct', 2 => 'Alpha; Beta', 3 => '20'], [1.0, 1.0, 1.0]],
+            [[1 => 'Wrong', 2 => 'Beta', 3 => '11'], [0.0, 0.5, 0.0]],
+            [[1 => 'Correct', 2 => 'Alpha; Gamma', 3 => '16'], [1.0, 0.0, 1.0]],
+            [[1 => 'Correct', 2 => 'Alpha; Beta; Gamma', 3 => '15'], [1.0, 0.5, 1.0]],
         ];
         foreach ($cases as [$responses, $expected]) {
             $this->setAdminUser();
