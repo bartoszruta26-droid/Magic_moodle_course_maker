@@ -27,12 +27,30 @@ def check_accessibility(root: Path) -> list[dict]:
                     issues.append({"file": str(source.relative_to(root)), "line": (token.map or [0])[0]+1, "code": "empty-image-alt"})
     return issues
 
+MEDIA_SUFFIXES = {".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".mp3", ".wav", ".ogg", ".mp4", ".webm", ".mov", ".pdf"}
+
+def check_media(root: Path) -> list[dict]:
+    # Missing local links are checked separately; this inspects actual stored assets.
+    if not root.is_dir() or root.is_symlink():
+        raise ValueError("Expected course directory.")
+    issues = []
+    for path in sorted(root.rglob("*")):
+        if path.suffix.lower() not in MEDIA_SUFFIXES:
+            continue
+        if path.is_symlink():
+            issues.append({"file": str(path.relative_to(root)), "code": "media-symlink"})
+        elif not path.is_file() or path.stat().st_size == 0:
+            issues.append({"file": str(path.relative_to(root)), "code": "empty-or-invalid-media"})
+        elif path.stat().st_size > 50 * 1024 * 1024:
+            issues.append({"file": str(path.relative_to(root)), "code": "large-media-review"})
+    return issues
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("check", choices=["accessibility"])
+    parser.add_argument("check", choices=["accessibility", "media"])
     parser.add_argument("root", type=Path)
     args = parser.parse_args()
-    issues = check_accessibility(args.root)
+    issues = check_accessibility(args.root) if args.check == "accessibility" else check_media(args.root)
     print(json.dumps({"check": args.check, "issues": issues, "manual_review_required": True}, ensure_ascii=False, indent=2))
     return int(bool(issues))
 
