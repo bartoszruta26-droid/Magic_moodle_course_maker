@@ -992,6 +992,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 ## Moduł 8. Zintegrowane podejście do leczenia endokrynologicznego
 
 ### 8.1. Wprowadzenie do zintegrowanego leczenia
+
+- [Rozdział roboczy: cele, obciążenie i koordynacja opieki](8_1_wprowadzenie_do_zintegrowanego_leczenia.md)
 - Definicja zintegrowanego podejścia w endokrynologii
 - Rola zespołu interdyscyplinarnego
 - Indywidualizacja terapii
