@@ -95,3 +95,21 @@
 =Zachować wersje i przyczynę zmiany, ocenić równoważność przed połączeniem wyników#Różnica w treści może zmienić trudność i źródło rozbieżności.
 ~Wyciszyć spór, kasując obie wersje po pilotażu
 }
+
+::NEURO_16_13_agreement_denom::W próbce ośmiu zachowań dwie pary są nieobserwowalne co najmniej u jednego oceniającego. Cztery z pozostałych par są zgodne. Jaki opis jest poprawny? {
+=Zgodność surowa wynosi 4 z 6 par ocenialnych; dwie pary warto zapisać osobno#Mianownik odpowiada parom z dwiema obserwacjami, a wyłączenia pozostają jawne.
+~Zgodność wynosi 4 z 8, bo brak okazji jest błędem uczestnika#Brak okazji nie jest kategorią wykonania.
+~Osiem par potwierdza kompetencje ośmiu osób#Jednostką jest zachowanie w stacji, nie osoba.
+}
+
+::NEURO_16_13_agreement_removed::Po usunięciu jednej rozbieżnej pary bezpieczeństwa zgodność surowa rośnie z 4 na 6 do 4 na 5. Co się faktycznie zmieniło? {
+=Zmienił się mianownik i zniknęła ważna rozbieżność, nie wykazano poprawy#Najpierw należy przejrzeć ślad krytyczny, a nie czyścić wyniku przez jego usunięcie.
+~Potwierdzono poprawę kompetencji wszystkich ocenianych#Nie wykonano kolejnej niezależnej próby.
+~Nie ma potrzeby wyjaśniania, skoro łatwiej osiągnąć próg#Ćwiczenie nie ustala progu, a bezpieczeństwo pozostaje istotne.
+}
+
+::NEURO_16_13_agreement_undefined::Co zrobić z kappa, gdy zgodność oczekiwana wynosi 1? {
+=Nie podawać kappa, bo mianownik wynosi zero#Surową zgodność i rozkład nadal można jawnie opisać.
+~Podać automatycznie kappa równą 1#Brak zdefiniowanego wyniku to nie doskonały wynik.
+~Podać automatycznie kappa równą 0#Nie istnieje tu wyliczona wartość zero.
+}
