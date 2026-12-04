@@ -12,7 +12,9 @@ on:
     paths:
       - "moodle-plugin/local/magicmoodle/**"
       - "scripts/moodle/**"
+      - "magic_moodle/backup_inspect.py"
       - ".github/workflows/moodle-integration.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -53,6 +55,12 @@ jobs:
 
       - name: Clone Moodle 4.1 stable
         run: git clone --depth 1 --branch MOODLE_401_STABLE https://github.com/moodle/moodle.git /tmp/moodle
+
+      - name: Record exact integration revisions
+        run: |
+          mkdir -p /tmp/moodle-mbz
+          git -C /tmp/moodle rev-parse HEAD > /tmp/moodle-mbz/moodle-revision.txt
+          git rev-parse HEAD > /tmp/moodle-mbz/project-revision.txt
 
       - name: Install Moodle Composer dependencies
         working-directory: /tmp/moodle
@@ -190,11 +198,18 @@ jobs:
             cat "/tmp/moodle-mbz/$PROFILE/inspection.json"
           done
           python3 - <<'PY'
+          import hashlib
           import json
           from pathlib import Path
           base = Path('/tmp/moodle-mbz')
           full = json.loads((base/'full/inspection.json').read_text())
           compact = json.loads((base/'compact/inspection.json').read_text())
+          expected_site = hashlib.sha256(b'http://localhost').hexdigest()
+          assert full['profile'] == 'full' and compact['profile'] == 'compact'
+          assert full['site_sha256'] == compact['site_sha256'] == expected_site
+          assert full['courseid'] == compact['courseid']
+          assert full['archive_verified'] and compact['archive_verified']
+          assert full['users'] is False and compact['users'] is False
           assert any(f['filename'] == 'large.mp3' for f in full['large_media'])
           assert not compact['large_media']
           assert len(compact['excluded_resources']) == 1
