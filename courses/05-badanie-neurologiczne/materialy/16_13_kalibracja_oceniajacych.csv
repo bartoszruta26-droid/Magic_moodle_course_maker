@@ -1,0 +1,9 @@
+wiersz,stacja,domena,kryterium,ocena_a,ocena_b,uwaga
+K01,O1,bezpieczenstwo,przerwanie_rutyny,samodzielnie,samodzielnie,oba_zapisy_przed_nastepna_proba
+K02,O1,bezpieczenstwo,pilne_przekazanie,po_podpowiedzi,nie_pokazano,sprawdz_czas_podpowiedzi
+K03,O2,technika,porownanie_stron,samodzielnie,samodzielnie,oba_opisy_porownywalnych_warunkow
+K04,O2,technika,przydatnosc_bodzca,nieobs,nieobs,rekwizyt_niedostepny
+K05,O3,interpretacja,zapis_zrodla_i_czasu,po_podpowiedzi,po_podpowiedzi,same_slowa_karty_drogowskazowej
+K06,O3,interpretacja,zmiana_wniosku,nieobs,samodzielnie,sprawdz_wydanie_karty
+K07,O4,komunikacja,potwierdzenie_linii_przekazania,samodzielnie,po_podpowiedzi,rozne_definicje_prosby_o_powtorzenie
+K08,O4,komunikacja,uzgodnienie_udzialu_opiekuna,samodzielnie,samodzielnie,pytanie_do_pacjenta_i_odpowiedz
