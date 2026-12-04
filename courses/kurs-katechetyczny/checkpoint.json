@@ -4,7 +4,7 @@
   "lastUpdatedUtc": "2026-12-04T19:30:00Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "e1d266dcb3f2ccc519ab8f171f3aae41787c5c64",
+  "verifiedContentHead": "5c25bf211c74641d5bb3f15e32afd0591d2cb3f9",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.41.2-1",
@@ -80,15 +80,15 @@
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
       "2.7": {
-        "chars": 19101,
+        "chars": 20443,
         "tables": 8,
         "mermaid": 2,
         "svg": 1,
         "gift": 14,
-        "references": 7,
+        "references": 8,
         "cases": 12,
         "videos": 0,
-        "state": "draft; added source-bound visual workshop §5.6; rendering, independent review, required lesson length and Moodle outstanding"
+        "state": "draft; distinct source/status exercises §5.6–5.7; rendering, independent review, required lesson length and Moodle outstanding"
       }
     },
     "contentCi": "not yet confirmed for current SHA"
@@ -195,12 +195,12 @@
     "courses/kurs-katechetyczny/assets/02_06_karta_kep_synod.csv": "7d1de3d835730c5407706db3707b95e97a359722",
     "courses/kurs-katechetyczny/assets/02_06_posluga_a_zadanie.csv": "5cac29d46b1020b7906341aef4231e570b4e0f1b",
     "courses/kurs-katechetyczny/assets/02_06_luka_i_odeslanie.csv": "622fa1ed6885e77c3864292a7ea3434e58a83155",
-    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "9361ac21e4cc0178248d4c048216c488a358c4db",
+    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "c3f0046feb74dac322ab12f15ef1158a38c09ece",
     "courses/kurs-katechetyczny/assets/02_07_karta_odczytu_cceo.csv": "2dc932aba7d76a2b3c9dcefbc94d349fc7d2a4be",
     "courses/kurs-katechetyczny/question-bank/02_07.gift": "6dd7d0e35fbe20f5de6c0021c6b5d098c8069eb3",
     "courses/kurs-katechetyczny/assets/02_07_karta_wersji_cceo.csv": "f437f441ccf5b47683399de28ef8cb1533f973a9",
     "courses/kurs-katechetyczny/assets/02_07_karta_dyrektorium_cceo.csv": "a7fb92122867743faabf29d9f4db9771c07288b7",
     "courses/kurs-katechetyczny/assets/02_07_norma_a_pomoc.svg": "7e674aede315033c3cab5db560fe9433a467b83d"
   },
-  "operationKey": "KAT-02-07-NORMA-A-POMOC-20261204T1930Z"
+  "operationKey": "KAT-02-07-PROMULGACJA-20261204T1930Z"
 }
