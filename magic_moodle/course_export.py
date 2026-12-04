@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import json
 import math
+import stat
 from datetime import date, datetime
 from pathlib import Path
 from typing import Any
@@ -94,7 +95,31 @@ def to_course_json(course: Course) -> str:
     ) + "\n"
 
 
+def _matches_existing_export(path: Path, expected: bytes) -> bool:
+    """Compare only an ordinary file and only up to the expected byte length."""
+    try:
+        initial = path.lstat()
+        if not stat.S_ISREG(initial.st_mode) or initial.st_size != len(expected):
+            return False
+        with path.open("rb") as stream:
+            actual = stream.read(len(expected) + 1)
+        # A read may update atime; use identity, metadata affecting bytes and ctime.
+        current = path.lstat()
+        return actual == expected and (
+            current.st_dev, current.st_ino, current.st_mode, current.st_size,
+            current.st_mtime_ns, current.st_ctime_ns,
+        ) == (
+            initial.st_dev, initial.st_ino, initial.st_mode, initial.st_size,
+            initial.st_mtime_ns, initial.st_ctime_ns,
+        )
+    except OSError:
+        return False
+
+
 def export_course_json(course: Course, destination: str | Path) -> Path:
-    """Write a course manifest, creating the destination directory if needed."""
+    """Write or replace a manifest; leave a byte-identical ordinary file alone."""
     path = Path(destination)
-    return atomic_write_text(path, to_course_json(course))
+    content = to_course_json(course)
+    if _matches_existing_export(path, content.encode("utf-8")):
+        return path
+    return atomic_write_text(path, content)

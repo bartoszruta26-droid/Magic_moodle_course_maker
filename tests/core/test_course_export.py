@@ -109,3 +109,42 @@ def test_manifest_refuses_colliding_json_keys_without_changing_destination(tmp_p
         export_course_json(invalid, destination)
     assert destination.read_text(encoding="utf-8") == old
     assert list(tmp_path.glob(".manifest.json.*.tmp")) == []
+
+def test_identical_reexport_preserves_file_identity_and_timestamp(tmp_path):
+    import os
+
+    course = _course(tmp_path)
+    destination = tmp_path / "manifest.json"
+    assert export_course_json(course, destination) == destination
+    os.utime(destination, ns=(1_000_000_000, 1_000_000_000))
+    before = destination.stat()
+    assert export_course_json(course, destination) == destination
+    after = destination.stat()
+    assert after.st_ino == before.st_ino
+    assert after.st_mtime_ns == before.st_mtime_ns
+    assert destination.read_text(encoding="utf-8") == to_course_json(course)
+
+
+def test_same_size_but_changed_manifest_is_replaced(tmp_path):
+    course = _course(tmp_path)
+    destination = tmp_path / "manifest.json"
+    current = to_course_json(course).encode("utf-8")
+    initial = current.replace(b"TEST", b"FAKE")
+    assert len(current) == len(initial) and current != initial
+    destination.write_bytes(initial)
+    assert export_course_json(course, destination) == destination
+    assert destination.read_bytes() == current
+
+
+def test_identical_symlink_target_does_not_count_as_export(tmp_path):
+    course = _course(tmp_path)
+    target = tmp_path / "untouched.json"
+    destination = tmp_path / "manifest.json"
+    current = to_course_json(course).encode("utf-8")
+    target.write_bytes(current)
+    before = target.stat()
+    destination.symlink_to(target)
+    assert export_course_json(course, destination) == destination
+    assert not destination.is_symlink()
+    assert destination.read_bytes() == target.read_bytes() == current
+    assert target.stat().st_ino == before.st_ino
