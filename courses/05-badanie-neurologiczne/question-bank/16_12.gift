@@ -1,0 +1,125 @@
+::NEURO_16_12_bramka::W stacji po raz pierwszy pojawia się nagłe jednostronne osłabienie. Co jest prawidłowym zakończeniem oceny? {
+=Przerwanie pełnej oceny i przekazanie w ramach ścieżki nagłej#Przerwanie w tym miejscu chroni przed opóźnieniem i nie jest niepowodzeniem stacji.
+~Najpierw wszystkie odruchy po stronie słabszej
+~Dokończenie szczegółowego badania obu kończyn
+~Odnotowanie osłabienia wyłącznie w końcowym formularzu
+}
+
+::NEURO_16_12_czas::Opiekun widział zwykły ruch o 08.42, rozmawiał przez telefon o 09.05, a osłabienie zauważył o 09.13. Który zapis jest najlepszy? {
+~09.05 początek, ponieważ pacjent odpowiadał
+=08.42 ostatnia obserwacja zwykłego ruchu. 09.13 zauważenie. Początek nieznany.#Rozmowa telefoniczna nie potwierdza czynności ruchowej kończyny.
+~08.42 początek, bo to najwcześniejsza znana godzina
+~09.13 początek, bo zauważenie jest tym samym co wystąpienie
+}
+
+::NEURO_16_12_dotyk::Pacjent zgłasza mrowienie obu stóp, a porównany delikatny dotyk jest symetryczny. Wibracji nie oceniono. Co zapisać? {
+~Całe czucie w normie
+~Brak objawów czuciowych
+=Zgłaszane mrowienie, symetryczny wynik dotyku w ocenionych punktach i brak badania wibracji#Wynik jednej modalności nie zastępuje relacji ani oceny innego rodzaju czucia.
+~Wibracja osłabiona z obu stron
+}
+
+::NEURO_16_12_wynik::Pierwsza odpowiedź w stacji czucia jest niejasna przez sposób formułowania polecenia. W porównywalnym powtórzeniu odpowiedź jest symetryczna. Jak rozliczyć tę różnicę? {
+~Wpisać najbardziej niekorzystny wynik jako pewny
+~Skasować wcześniejsze ograniczenie i wpisać wszystkie modalności jako prawidłowe
+~Przeliczyć różnicę na punkty własnej skali
+=Opisać odrębnie pierwsze ograniczenie i wynik powtórzenia#Dwa pomiary w różnych warunkach nie tworzą jednego uśrednionego wyniku.
+}
+
+::NEURO_16_12_ataksjaostra::Osoba nagle nie stoi jak zwykle i podaje podwójne widzenie. Jak zareagować w stacji? {
+=Zatrzymać próby chodu i równowagi i uruchomić pilną ścieżkę#Bezpieczeństwo i nowe objawy są ważniejsze niż demonstracja próby.
+~Poprosić o stanie bez podparcia dla potwierdzenia
+~Stwierdzić przewlekłą ataksję z opisu samego chodu
+~Opóźnić przekazanie do czasu próby za zamkniętymi oczami
+}
+
+::NEURO_16_12_ataksjastabilna::W którym opisie ograniczenie próby chodu jest rzetelne? {
+~Chód prawidłowy, bo nie obserwowano upadku
+=Chodu nie badano w tej stacji ze względu na bezpieczeństwo. Użyto karty obserwacji.#Brak wykonania próby i obserwacja pochodząca z karty to odrębne informacje.
+~Chód niemożliwy, choć nie proszono o stanie
+~Reakcja równoważna zerowa, bo nie podano pomiaru
+}
+
+::NEURO_16_12_powtarzanie::Co odróżnia przydatną obserwację powtarzalnego ruchu od ogólnego spowolnienia w stacji D? {
+~Sam czas ubrania płaszcza
+~Sam ból kciuka przy jednym ruchu
+=Opis strony, porównywalnych warunków oraz zmian amplitudy lub tempa między powtórzeniami#Ból i warunki próby trzeba zapisać oddzielnie. Taki opis nie daje automatycznie rozpoznania.
+~Sam wniosek opiekuna o wolniejszym chodzie
+}
+
+::NEURO_16_12_parkinsonizm::Co może uzasadniać dalszą ocenę, ale nie jest automatycznym rozpoznaniem choroby Parkinsona? {
+~Wyłącznie powolne zapinanie odzieży po urazie kciuka jako rozpoznanie
+~Każde drżenie niezależnie od sytuacji jako rozpoznanie
+~Brak drżenia podczas jednego badania jako dowód wykluczenia
+=Jednostronny wzorzec spowolnienia i zmiany powtarzanego ruchu z odrębnie udokumentowaną relacją o drżeniu#Kryteria kliniczne wymagają pełnej oceny przez odpowiednio wyszkoloną osobę.
+}
+
+::NEURO_16_12_kontakt::W trakcie rozmowy występuje nowa, widoczna trudność w utrzymaniu kontaktu. Co powinno znaleźć się w pierwszym zdaniu przekazania? {
+=Czas nowej zmiany i obserwacja oraz pilna prośba o ocenę#Nie trzeba najpierw ustalić przyczyny ani wpisać pełnej punktacji.
+~Przypuszczalna choroba bez chwili zmiany
+~Lista wszystkich dawnych schorzeń bez zgłoszenia pogorszenia
+~Pełna punktacja z domyślnie uzupełnionymi składowymi
+}
+
+::NEURO_16_12_skala::Jednej składowej skali świadomości nie można wiarygodnie ocenić. Jaki zapis jest właściwy? {
+~Wpisać najmniejszą wartość i podać pełną sumę
+=Oznaczyć brak oceny i przyczynę, podając tylko rzeczywiście ocenione składowe#Sumy nie wymusza się z danych niepełnych, a pilnej pomocy nie opóźnia się dla wyniku.
+~Wpisać najbardziej prawdopodobną ocenę i nie wspominać o braku
+~Przepisać tę składową z poprzedniej wizyty bez oznaczenia źródła
+}
+
+::NEURO_16_12_funkcja::Osoba starsza opisuje, że lepsze oświetlenie ułatwia przejście korytarzem. Które pole jest odpowiednie dla samego oświetlenia? {
+~Wynik badania siły kończyny
+~Rozpoznanie medyczne
+=Czynnik środowiskowy#To warunek ułatwiający czynność, a nie wynik funkcji nerwowej.
+~Ogólny wynik WHODAS 2.0
+}
+
+::NEURO_16_12_fluktuacja::Córka opisuje nową senność i pogorszenie uwagi od dzisiejszego poranka. Co należy odróżnić? {
+~Przyjąć, że objaw jest zwyczajną częścią wieku
+~Ustalić rozpoznanie z jednego zdania opiekuna
+~Najpierw zaplanować próbę chodu bez podparcia
+=Nową zmianę od zwykłego stanu, a potem zgłosić ją odpowiednio do pilności#Wiek i współchorobowość nie tłumaczą same w sobie ostrej zmiany.
+}
+
+::NEURO_16_12_petla::Odbiorca myli lewą stronę z prawą po usłyszeniu przekazania. Co zamyka pętlę? {
+=Korekta, powtórzenie poprawionej strony i potwierdzenie przejęcia zadania#Check-back służy wyłapaniu różnicy między nadaną a odebraną informacją.
+~Samo ponowne wysłanie wiadomości
+~Korekta wykonana w dokumentacji bez powiadomienia odbiorcy
+~Uznanie, że odbiorca zapewne się przejęzyczył
+}
+
+::NEURO_16_12_teachback::Jak sprawdzić, czy proste wyjaśnienie kolejnego kroku jest zrozumiałe dla pacjenta? {
+~Oczekiwać wyłącznie potwierdzenia tak albo nie
+=Poprosić o opisanie uzgodnionego kroku własnymi słowami i w razie potrzeby poprawić wyjaśnienie#Pytanie sprawdza czytelność przekazu, nie egzaminuje pacjenta.
+~Poprosić o recytację wszystkich skrótów z raportu
+~Zapytać wyłącznie opiekuna bez udziału osoby
+}
+
+::NEURO_16_12_stop::Osoba odgrywająca zgłasza rzeczywisty nagły dyskomfort. Co należy zrobić? {
+~Zachować postać i rozwinąć scenariusz
+~Poprosić aktora o dokończenie zadania przed przerwą
+=Powiedzieć Stop symulacji i przejść do realnego bezpieczeństwa na sali#Organizacyjna zasada przerwania działa niezależnie od tego, co zapisano na kartach.
+~Zapisać dyskomfort wyłącznie jako objaw fikcyjny
+}
+
+::NEURO_16_12_opiekun::Pacjent odpowiada samodzielnie po dostosowaniu komunikacji, a opiekun chce od razu mówić za niego. Jak zacząć? {
+~Prowadzić rozmowę wyłącznie z opiekunem
+~Uznać trudność słuchową za brak zdolności do decyzji
+~Nie zapytać o zgodę, skoro opiekun jest osobą bliską
+=Zwrócić się najpierw do pacjenta i uzgodnić, w jakim zakresie opiekun ma pomóc#Dostępna komunikacja oraz włączenie pacjenta są częścią oceny.
+}
+
+::NEURO_16_12_niewidocznadana::Obserwator poznał fikcyjny wynik dopiero po podjęciu decyzji przez uczestnika. Jak wykorzystać wynik w omówieniu? {
+=Oddzielić dane dostępne w momencie decyzji od tego, co ujawniono później#Uczciwa ocena nie wymaga użycia informacji, której uczestnik wtedy nie miał.
+~Ocenić decyzję tak, jakby wynik był już znany
+~Przestawić karty po zakończeniu bez zmiany klucza
+~Pominąć czas decyzji i oceniać tylko wymienione rozpoznanie
+}
+
+::NEURO_16_12_rola::Podczas alarmu ćwiczebnego prowadzący podaje sztuczny scenariusz i rekwizyt telefonu. Z kim ma połączyć się ćwiczący? {
+~Z rzeczywistym numerem alarmowym w celu szkoleniowego testu
+=Z wyznaczonym fikcyjnym odbiorcą bez wykonywania realnego połączenia#Ćwiczenie nie angażuje pogotowia. W realnej sytuacji obowiązuje prawdziwa procedura awaryjna.
+~Z przypadkową osobą spoza grupy
+~Z nikim, ponieważ w symulacji nie trzeba trenować reakcji
+}
