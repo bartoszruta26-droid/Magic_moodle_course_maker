@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-labelledby="title description">
+<title id="title">Od obserwacji do powtórzenia</title>
+<desc id="description">Najpierw zapisz obserwowalne zachowanie i warunki, potem zdefiniuj pojedynczą korektę, przeprowadź równoważną powtórkę i zanotuj nowy dowód. Usterkę stacji rozpatruj osobno od braku umiejętności.</desc>
+<rect x="1" y="1" width="998" height="468" rx="18" fill="#ffffff" stroke="#1b364c" stroke-width="2"/>
+<g font-family="sans-serif" fill="#15283a">
+<text x="34" y="51" font-size="32" font-weight="bold">Informacja zwrotna prowadzi do nowej obserwacji</text>
+<g fill="#eaf3fa" stroke="#315675" stroke-width="2">
+<rect x="36" y="91" width="444" height="112" rx="12"/><rect x="523" y="91" width="441" height="112" rx="12"/>
+<rect x="36" y="239" width="444" height="112" rx="12"/><rect x="523" y="239" width="441" height="112" rx="12"/>
+</g>
+<g font-size="24" font-weight="bold"><text x="54" y="130">1. Zapisz obserwację</text><text x="541" y="130">2. Uzgodnij jedną korektę</text><text x="541" y="278">3. Powtórz na nowej karcie</text><text x="54" y="278">4. Sprawdź dowód</text></g>
+<g font-size="19"><text x="54" y="172">Zachowanie, czas, warunki stacji.</text><text x="541" y="172">Powiedz, co i w którym momencie zmienić.</text><text x="541" y="320">Nowe dane, ale równoważne zadanie.</text><text x="54" y="320">Zachowaj oddzielnie wyniki obu prób.</text></g>
+<path d="M484 147h33m-11-8 11 8-11 8M742 208v23m-8-10 8 10 8-10M518 294h-31m10-8-10 8 10 8" fill="none" stroke="#315675" stroke-width="3"/>
+<rect x="36" y="380" width="928" height="62" rx="12" fill="#fff5df" stroke="#65511d" stroke-width="2"/>
+<text x="54" y="419" font-size="21" font-weight="bold">Nie utożsamiaj błędu stacji z brakiem umiejętności.</text>
+</g></svg>
