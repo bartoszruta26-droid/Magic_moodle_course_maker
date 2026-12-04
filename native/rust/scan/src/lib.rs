@@ -8,6 +8,7 @@ pub const MAX_BYTES: usize = 16 * 1024 * 1024;
 pub enum ScanError {
     TooLarge,
     InvalidUtf8,
+    UnclosedBlock,
 }
 
 #[derive(Debug, PartialEq, Eq)]
@@ -62,5 +63,56 @@ mod tests {
                 Err(_) => assert_eq!(scan(&input), Err(ScanError::InvalidUtf8)),
             }
         }
+    }
+}
+
+/** Locate the first balanced, unescaped answer block in a GIFT fragment.
+ * Offsets are UTF-8 byte offsets, not Python code-point offsets.
+ * Header detection and question interpretation remain the caller's job.
+ */
+pub fn gift_block(data: &[u8]) -> Result<(usize, usize), ScanError> {
+    if data.len() > MAX_BYTES {
+        return Err(ScanError::TooLarge);
+    }
+    let text = std::str::from_utf8(data).map_err(|_| ScanError::InvalidUtf8)?;
+    let mut opening = 0;
+    let mut depth = 0usize;
+    let mut escaped = false;
+    for (offset, ch) in text.char_indices() {
+        if escaped {
+            escaped = false;
+            continue;
+        }
+        match ch {
+            '\\' => escaped = true,
+            '{' => {
+                if depth == 0 { opening = offset; }
+                depth += 1;
+            }
+            '}' if depth > 0 => {
+                depth -= 1;
+                if depth == 0 { return Ok((opening, offset)); }
+            }
+            _ => {}
+        }
+    }
+    Err(ScanError::UnclosedBlock)
+}
+
+#[cfg(test)]
+mod gift_block_tests {
+    use super::*;
+    #[test]
+    fn escaped_and_nested_braces_with_unicode() {
+        let input = "Żółć \\{ tekst {=A {😀} ~B} suffix";
+        let (start, end) = gift_block(input.as_bytes()).unwrap();
+        assert_eq!(&input[start..=end], "{=A {😀} ~B}");
+    }
+    #[test]
+    fn malformed() {
+        for input in ["", "abc", "{abc", "{abc\\}", "\\{abc}"] {
+            assert_eq!(gift_block(input.as_bytes()), Err(ScanError::UnclosedBlock));
+        }
+        assert_eq!(gift_block(&[0xff]), Err(ScanError::InvalidUtf8));
     }
 }
