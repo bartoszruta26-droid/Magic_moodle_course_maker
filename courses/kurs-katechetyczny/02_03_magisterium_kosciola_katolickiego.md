@@ -167,6 +167,66 @@ Prezentacja *Dyrektorium o katechizacji* przez Biuro Prasowe Stolicy Apostolskie
 | Katecheta zestawiający źródła | „Źródło mówi X; przykład Y jest propozycją objaśnienia” | Nie przedstawiaj własnego przykładu jako dosłownego cytatu |
 | Uczestnik proponujący praktykę | „To propozycja do omówienia” | Nie wiąż udziału w kursie z podpisywaniem deklaracji wiary lub publicznym wyznaniem trudności |
 
+## 11. Trzy warstwy w jednym materiale: treść, kościelna norma, objaśnienie
+
+### 11.1. Studium źródeł: przygotowanie do bierzmowania
+
+Polskie *Wskazania Konferencji Episkopatu Polski dotyczące przygotowania do przyjęcia sakramentu bierzmowania* są dobrym materiałem do oznaczania warstw.¹⁷ W nr 2 tekst wiąże przygotowanie z jednością chrztu, bierzmowania i Eucharystii i przywołuje wcześniejsze źródła. Gdy kursant ma wykazać podstawę tego twierdzenia, nie kończy pracy na polskiej karcie: przechodzi do rzeczywiście wskazanego punktu Katechizmu lub soboru i porównuje zakres zdań. Wskazania mają określony kontekst duszpasterski. Samo ich istnienie nie dowodzi, że każda forma zapisów, scenariusz spotkania lub lokalny kalendarz w nich inspirowany jest prawdą wiary.
+
+**Polecenie:** wypisz (A) jedno zdanie o sakramencie i jego wcześniejsze źródło, (B) jeden element organizacji przygotowania w danym kontekście i (C) jedną własną propozycję metody. Oznacz, które twierdzenie pochodzi od autorów Wskazań, które przywołuje wcześniejszy dokument i czego dotyczy propozycja własna. Nie przywołuj numeru kanonu tylko dlatego, że brzmi wiarygodnie. Jeśli nie zweryfikowałeś podstawy dla obowiązku na danym terytorium, ogranicz twierdzenie do tego, co odczytałeś, albo skieruj je do ustalenia w diecezji.
+
+**Przykładowe rozwiązanie:** „Dokument KEP przywołuje jedność sakramentów wtajemniczenia. Sprawdzam osobno KKK 1285 jako treść doktrynalną i zasady przygotowania wydane dla właściwego kontekstu. Moje ćwiczenie polega na połączeniu cytatów z kartą źródeł; KEP nie ustanawia tym tekstem obowiązku stosowania mojej karty”. Nie oceniaj ważności sakramentu lub uprawnień konkretnej osoby na podstawie takiego ćwiczenia. Ten kurs nie rozstrzyga osobistych przypadków.
+
+### 11.2. Dyscyplina może obowiązywać, choć nie jest dogmatem
+
+Pouczający jest przykład praktyk pokutnych. KPK 1251 określa regułę wstrzemięźliwości i postu w prawie Kościoła łacińskiego, a 1253 przewiduje rolę konferencji w doprecyzowaniu praktyk lub wprowadzaniu określonych form zastępczych.¹⁸ Nie przepisujemy tych kanonów jako kalendarza dla dowolnej wspólnoty ani nie rozstrzygamy aktualnego przypadku zwolnienia czy decyzji sumienia. Wykorzystujemy strukturę aktu: istnieje norma, przewidziano zakres kompetencji do jej konkretyzacji, a ważność danej odpowiedzi praktycznej zależy od zastosowania właściwych źródeł. Zmiana przewidziana w prawie nie oznacza sama przez się zmiany doktryny o miejscu pokuty w życiu chrześcijańskim.
+
+| Warstwa pytania | Co można zbadać na tych tekstach | Jakiej odpowiedzi nie produkuje sam warsztat |
+|---|---|---|
+| Jaki jest cel praktyki? | Dokument może łączyć ogólne uzasadnienie i szczegółowy sposób wykonania | Nie wolno uznać konkretnego menu za definicję wiary |
+| Kto doprecyzowuje praktykę? | Kanon odsyła do właściwego organu w określonym zakresie | Nie oznacza to upoważnienia dowolnej strony parafialnej do stanowienia prawa |
+| Czy norma dotyczy tej osoby i tego dnia? | Potrzebne są właściwe prawo, kontekst, kalendarz i dane, których nie zakładamy | Kurs nie udziela dyspensy i nie ocenia cudzej winy |
+| Czy podobna praktyka gdzie indziej jest sprzeczna? | Porównuje się właściwe normy i adresatów | Różnica praktyki nie dowodzi sprzeczności treści wiary |
+
+### 11.3. Rozmowa z uczestnikiem bez diagnozowania jego wiary
+
+**Przypadek I.** Słuchacz mówi: „Jeżeli nasza parafia ma inny termin spotkania, to chyba inaczej rozumie bierzmowanie”. Prowadzący odpowiada: „Termin informuje o organizacji. Jeśli chcesz ustalić, czego dokument uczy o sakramencie, odszukajmy właściwy fragment i jego źródło”. W poleceniu końcowym prosi uczestnika o wskazanie jednego twierdzenia źródłowego i jednej praktycznej reguły. Nie wymaga opowiadania o życiu religijnym ani zgody na własny scenariusz.
+
+**Przypadek J.** Ktoś przynosi skrócony, przetłumaczony przez trzecią osobę cytat z papieskiego wystąpienia. W podpisie znalazła się dopisana przez portal kwalifikacja „obowiązuje wszystkich”. Prowadzący pokazuje, jak odróżnić tytuł publikacji, przekład, autorski podpis i oryginalny tok wypowiedzi. Wyraźnie wskazuje, że nie wiemy, czy zmieniono sens, dopóki nie odnajdziemy źródła. Rozwiązanie nie polega na automatycznym zanegowaniu cytatu ani na jego powieleniu. Jest nim zachowanie osobnego pochodzenia każdego elementu i wstrzymanie nadmiarowej atrybucji.
+
+## 12. Warsztat: przeczytaj dokument i przygotuj bezpieczną notę
+
+### 12.1. Karta czterech rubryk
+
+Każdy zespół dostaje jawne albo fikcyjne materiały, nie prywatne wiadomości uczestników. Wypełnia cztery pola: (1) identyfikacja aktu lub wypowiedzi, (2) treść i zamierzony odbiorca, (3) źródło potwierdzające zakres, (4) granica dalszych wniosków. Gdy pole jest niepełne, wpisuje konkretnie np. „brak oryginału; jest tylko relacja”, „brak danych o zatwierdzeniu” albo „nie ustaliliśmy właściwej normy lokalnej”. Nie wpisuje „nie dotyczy”, jeżeli problem istnieje, lecz źródło jeszcze nie jest dostępne.
+
+| Rubryka | Minimalny zapis | Wskazówka do weryfikacji |
+|---|---|---|
+| Identyfikacja | Autor lub organ, tytuł, data lub pewna wersja, numer punktu | Jeżeli tekst powołuje się na drugi dokument, nazwij oba |
+| Teza lub działanie | Jedno zdanie bez wzmacniania jego rangi w parafrazie | Czy źródło rzeczywiście stwierdza „wymaga”, czy „zachęca”? |
+| Adresat i kontekst | Z języka samego dokumentu, a nie z liczby jego czytelników | Sprawdź Kościół, miejsce i rolę; zasięg posta nie przesądza adresata |
+| Nieustalone | Jedna konkretna luka, zmiana wersji lub brak podstawy kwalifikacji | Zapisz następny odczyt, nie wymyślaj wyniku ani intencji autora |
+
+### 12.2. Odnotowanie korekty zamiast zakrycia niepewności
+
+Jeżeli w starszej notatce do zajęć znalazło się zdanie „konferencja ogłosiła dogmat”, a później ustalono, że źródłem był komentarz prasowy z komisji, popraw obie rzeczy: opis tego, co znaleziono, i rzekomą rangę. Korekta nie może tylko wymienić odnośnika bez poprawienia podpisu, bo błąd dotyczy treści, nie samego adresu. W karcie aktualizacji zapisz, które zdanie zmieniono i na jakiej podstawie. Uczestnikom udostępnij poprawną wersję, nie zrzut cudzej korespondencji.
+
+~~~mermaid
+flowchart TD
+    A["Oddziel twierdzenie, normę i autorski przykład"] --> B["Sprawdź źródło i właściwy zakres"]
+    B --> C{"Czy wykazano związek tezy z aktem?"}
+    C -->|Tak| D["Cytuj tytuł, punkt i rodzaj aktu"]
+    C -->|Nie| E["Nazwij pochodzenie i pozostaw lukę"]
+    D --> F["Przypisz metodę jej rzeczywistemu autorowi"]
+    E --> F
+~~~
+
+**Opis schematu:** niepewny status źródła nie przerywa całej nauki. Można prowadzić porównanie i rzetelnie określić granicę wniosku. Z kolei zweryfikowane źródło nie nadaje rangi autorskiemu ćwiczeniu. Obie drogi kończą się uczciwym podpisaniem materiału.
+
+### 12.3. Kryteria sprawdzenia zadania
+
+Za dobrze wykonaną pracę uznaj opis, który nie miesza daty wydarzenia z datą publikacji, zawiera właściwe rozróżnienie między tezą a normą i jasno pokazuje, jak źródło zostało sprawdzone. Pomyłka w przypisaniu jednej klasy nie powinna stać się oceną całego zaangażowania uczestnika. Pozwól poprawić kwalifikację po wskazaniu właściwego akapitu. Wariant tekstowy powinien umożliwiać dokładnie to samo ćwiczenie bez konieczności logowania do odtwarzacza, wyrażania zgody na śledzenie albo ujawniania prywatnych odpowiedzi.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) z [KPK, kan. 747–755](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html). Wybierz kanon określający kryterium albo granicę nadawania rangi i zacytuj jego numer, nie wymyślając fragmentu. Wstępny warsztat nie wymaga filmu; osobne źródła audiowizualne będą dodawane po sprawdzeniu konkretnej treści i wykorzystania.
@@ -193,3 +253,6 @@ Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican
 14. Kościół katolicki. Kodeks prawa kanonicznego, księga III, kan. 756–780, w tym 775 i 780, z oznaczeniem zmiany § 2 [Internet]. Watykan [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann756-780_en.html.
 15. Franciszek. Antiquum ministerium: list apostolski motu proprio ustanawiający posługę katechety, nr 6–9 [Internet]. Watykan; 2021 maj 10 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/francesco/pl/motu_proprio/documents/papa-francesco-motu-proprio-20210510_antiquum-ministerium.html.
 16. Biuro Prasowe Stolicy Apostolskiej. Prezentacja Dyrektorium o katechizacji: materiały konferencji prasowej [Internet]. Watykan; 2020 cze 25 [cyt. 2026 gru 4]. Dostęp: https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2020/06/25/200625c.html.
+
+17. Konferencja Episkopatu Polski. Wskazania dotyczące przygotowania do przyjęcia sakramentu bierzmowania, nr 2 i kontekst dokumentu [Internet]. Warszawa: KEP; 2017 [cyt. 2026 gru 4]. Dostęp: https://episkopat.pl/doc_pr/178016.wskazania-konferencji-episkopatu-polski-dotyczace-przygotowania-do-przyjecia-sakramentu-bierzmowania.
+18. Kościół katolicki. Kodeks prawa kanonicznego, księga IV, kan. 1244–1253, zwłaszcza 1251 i 1253 [Internet]. Watykan [cyt. 2026 gru 4]. Dostęp: https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann1244-1253_en.html.
