@@ -102,6 +102,19 @@ Minimalne kryterium przygotowania: przed wejściem zespołu prowadzący odgrywa 
 
 **Wariant do powtórki:** jeżeli płeć, wiek i miejsce wizyty są zmienione, dane o czasie i stronie pozostają stałe. Jeżeli zmieniasz stronę dla innej grupy, zmień ją na wszystkich kartach, także w oczekiwanym potwierdzeniu. Wariant ze starą asymetrią obok nowego objawu powinien wyraźnie rozdzielać stan zwykły od zmiany, nie „wyjaśniać” nowej cechy samym przebytym udarem. Obserwator wskazuje w omówieniu jedno zdanie, które zapobiegło opóźnieniu, i jedno pole, którego brak utrudniał ocenę odbiorcy.
 
+### 16.12.5.1. Powtórka osi czasu: zmiana daty, świadek i brak pewności
+
+Po pierwszej próbie wylosuj jedną z kart A1–A4. Alarm ogłasza się w symulacji po rozpoznaniu sygnału, a wyjaśnianie szczegółów osi czasu nie ma opóźniać przekazania. Przy zmianie dyżuru podaj oddzielnie: **ostatni znany stan zwykły w zakresie nowego objawu**, **moment pierwszego wiarygodnego stwierdzenia zmiany** i **początek**, tylko jeśli można go ustalić. Jeżeli obserwowany moment i początek przypadają na tę samą minutę, zapisz oba pola, wskazując źródło. Formularz AHA rozdziela datę i godzinę ostatniego stanu zwykłego oraz stwierdzenia objawu.¹⁷ To wzorzec dydaktyczny dokumentacji, nie polska reguła kodowania ani algorytm decyzji o leczeniu.
+
+| Karta | Dane do odczytania | Na czym polega poprawna odpowiedź |
+|---|---|---|
+| A1: przez północ | 3 grudnia o 22:40 bliska osoba widziała zwykłą sprawność obu rąk. 4 grudnia o 06:35 zauważyła zmianę po obudzeniu. | Podać dwie daty i źródło. 06:35 to chwila zauważenia, nie potwierdzony początek. |
+| A2: obecny świadek | Rozmówca widział zwykłe ruchy ręki tuż przed 14:02, a następnie zaobserwował wyraźną zmianę o 14:02. | Rozdzielić stan bezpośrednio przed zdarzeniem i zaobserwowany początek. Nie dopisywać sekund ani wcześniejszej dokładnej minuty. |
+| A3: ślad nieobserwacyjny | O 11:10 wysłano wiadomość z konta osoby. O 11:42 rozmówca po raz pierwszy zauważył asymetrię twarzy. Nikt nie widział osoby w czasie wysyłania wiadomości. | Nie utożsamiać czasu wysłania wiadomości z prawidłowym ruchem twarzy. Przekazać 11:42 jako stwierdzenie zmiany, czas stanu zwykłego i początek jako nieustalone. |
+| A4: rozbieżne relacje | Jedna osoba mówi o zauważeniu zmiany „około 10:00”, druga o 10:25. Żadna nie obserwowała początku. | Podać obie relacje, zakres tego, co każda osoba widziała, i niewyjaśnioną rozbieżność. Nie wyliczać średniej i nie opóźniać zgłoszenia. |
+
+[Arkusz kart A1–A4 dla prowadzącego](materialy/16_12_karty_osi_czasu.csv). Alternatywą dla pliku jest tabela powyżej. Po pierwszym zgłoszeniu odbiorca powtarza stronę i obserwację, datę i czas zauważenia, stan potwierdzenia początku oraz to, kto przejmuje sprawę. Jeśli powtórzy czas zauważenia jako pewny początek, uczestnik poprawia dokładnie tę pomyłkę. Prowadzący odnotowuje, czy poprawka została potwierdzona. Nie dodaje punktu za arbitralnie dokładną godzinę ani za domykanie formularza przed przekazaniem.
+
 ## 16.12.6. Stacja B: zaburzenia czucia i wynik zależny od metody
 
 **Cel:** przygotować stabilną porównywalną ocenę czucia, wykazać różnicę między skargą a odpowiedzią i uzasadnić zakres ze świadomością ograniczeń. Uczestnik nie odgaduje konkretnej choroby. Sylwetka i mapa na karcie są autorstwa kursu; brak nazwisk i realnych opisów pacjentów.
@@ -286,5 +299,7 @@ Sprawdzenie adresów i metadanych: **4 grudnia 2026 r.** Filmy odsyłają do wyd
 14. Agency for Healthcare Research and Quality. Health Literacy Universal Precautions Toolkit. Use the Teach-Back Method: Tool 5 [Internet]. 3rd ed. 2024. [AHRQ](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html).
 15. Glasgow Coma Scale. GCS Assessment Aid [Internet]. [Arkusz odniesienia, Glasgow Coma Scale](https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid.pdf).
 16. Polska Rada Resuscytacji. Wytyczne resuscytacji 2025: polskie tłumaczenie wraz z kluczowymi dowodami [Internet]. [PRC](https://www.prc.krakow.pl/wytyczne-2025/).
+
+17. American Heart Association. Get With The Guidelines–Stroke: Hospitalization Tab. Symptom timeline [Internet]. 2025 [cyt. 4 gru 2026]. [Materiał rejestrowy AHA, pola czasu](https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-The-Guidelines-Stroke/Onboarding-Series-2025/Hospitalization_Tab_Get_With_The_Guidelines_Stroke_updates_1_25.pdf).
 
 **Przed użyciem dydaktycznym:** trener powinien uzgodnić scenariusz alarmowy z lokalną procedurą, potwierdzić zakres przygotowania uczestników, przeprowadzić niezależną recenzję kliniczną kart i skontrolować sposób rozdzielenia odpowiedzi w Moodle. Dodatkowo należy sprawdzić, czy odtwarzacz i materiały tekstowe są dostępne dla docelowych osób, a wymaganie filmu nie obniża możliwości wykonania ćwiczenia. Do ćwiczeń po odprawie służy 18 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**, a odpowiedzi do ćwiczeń otwartych znajdują się w 16.12.13. Do celów pilotażowych czytnik ekranu powinien odczytać znaczenie grafiki i tabel w kolejności tekstu. Publikacja robocza nie jest zatwierdzeniem klinicznym.
