@@ -31,6 +31,7 @@ jobs:
           ctest --test-dir build/native-cpp --output-on-failure
       - run: python -m pip install -e .
       - run: python -m magic_moodle.native_gift_ffi_benchmark --rust native/rust/target/release/libmm_gift_scan_ffi.so --cpp build/native-cpp/libmm-gift-scan-cpp-ffi.so --sse2 build/native-cpp/libmm-gift-scan-sse2-ffi.so --asm build/native-cpp/libmm-gift-scan-asm-ffi.so --output build/performance/native-gift-ffi.json
+      - run: python -m magic_moodle.native_gift_memory --rust native/rust/target/release/libmm_gift_scan_ffi.so --cpp build/native-cpp/libmm-gift-scan-cpp-ffi.so --sse2 build/native-cpp/libmm-gift-scan-sse2-ffi.so --asm build/native-cpp/libmm-gift-scan-asm-ffi.so --output build/performance/native-gift-memory.json
       - uses: actions/upload-artifact@v4
         with:
           name: native-gift-ffi-${{ github.sha }}
