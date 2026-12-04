@@ -76,11 +76,11 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
-- Status: wersja robocza, 72 708 znaków, 14 tabel, 3 Mermaid, 5 SVG, 40 źródeł i 20 pytań GIFT. Dodano porównanie trzech audiencji z wariantami po polsku i warsztat kanonu Atanazy–KKK z kartą CSV. Sześć konkretnych filmów YouTube z potwierdzonymi metadanymi, poniżej celu 10. Pełna recenzja, odtwarzanie, napisy i Moodle otwarte. [GIFT](question-bank/02_02.gift) · [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md) · [Karta ćwiczeń CSV](assets/02_02_karta_porownania_kanonu.csv).
+- Status: wersja robocza, 78 612 znaków, 15 tabel, 10 odrębnych filmów z potwierdzonymi metadanymi. Zadania z Angelicum, WCC i wykładu o Ireneuszu. Jedna próba odtwarzania pozostała na 0:00; zadania mają odpowiedniki tekstowe. 40 źródeł i 20 GIFT. Pełna recenzja i Moodle otwarte. [GIFT](question-bank/02_02.gift) · [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md) · [Karta ćwiczeń CSV](assets/02_02_karta_porownania_kanonu.csv).
 
 #### 2.3. Magisterium Kościoła katolickiego
 - Plik: `02_03_magisterium_kosciola_katolickiego.md`
-- Status: wersja robocza po rozbudowie, 51 622 znaki, 3 Mermaid (struktura), 2 SVG łącznie, 12 nazwanych przypadków, 16 pytań GIFT, 24 pozycje bibliograficzne. Trzy filmy z potwierdzonymi metadanymi, bez sprawdzenia odtwarzania i napisów. Dalsze multimedia, niezależna recenzja i Moodle otwarte. [Materiał](02_03_magisterium_kosciola_katolickiego.md) · [GIFT](question-bank/02_03.gift) · [Karta ćwiczeń](assets/02_03_karta_atrybucji.csv).
+- Status: wersja robocza, 57 376 znaków, 10 tabel, 3 Mermaid (struktura), 2 SVG łącznie, 13 nazwanych przypadków, 18 pytań GIFT, 28 pozycji bibliograficznych. Sześć filmów z potwierdzonymi metadanymi, bez sprawdzenia odtwarzania i napisów. Dalsze multimedia, niezależna recenzja i Moodle otwarte. [Materiał](02_03_magisterium_kosciola_katolickiego.md) · [GIFT](question-bank/02_03.gift) · [Karta ćwiczeń](assets/02_03_karta_atrybucji.csv).
 
 #### 2.4. Sobory powszechne oraz dokumenty synodalne
 - Plik: `02_04_sobory_powszechne_oraz_dokumenty_synodalne.md`

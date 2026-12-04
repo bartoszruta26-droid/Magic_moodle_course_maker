@@ -68,3 +68,17 @@ Nie potwierdzono licencji na ponowne użycie nagrań. Niczego nie kopiowano ani 
 | KAT-02-03-A02 / CSV01 | [Trzy warstwy](../assets/02_03_trzy_warstwy_notatki.svg) i [karta atrybucji](../assets/02_03_karta_atrybucji.csv) | Autorski SVG z równoważnym tekstem, render w Inkscape. Sześć fikcyjnych rekordów CSV, bez danych osobowych. Nie liczyć jako filmów. |
 
 Lekcja 2.3 ma trzy filmy ze sprawdzonymi metadanymi; poniżej dolnego celu 10. Ustalenia dla 2.2 i 1.12 bez zmian.
+
+### Kontrola cyklu 05:30 czasu polskiego, 4 grudnia 2026 r.
+
+| ID i lekcja | Materiał | Zweryfikowany zakres |
+|---|---|---|
+| KAT-02-02-M07 | [Angelicum, The Nicene Faith](https://www.youtube.com/watch?v=ivOwlM9S7eg) | Odczyt tytułu i kanału oEmbed; [program Angelicum i IOTA](https://angelicum.it/wp-content/uploads/2025/05/Nicaea-2025-Conference-Program-FINAL-with-Papal-Audience.pdf) jako samodzielna podstawa zadania. Bez odtwarzania i napisów. |
+| KAT-02-02-M08 | [WCC, Peace Witness](https://www.youtube.com/watch?v=t27ljo3H3Zs) | Odczyt metadanych i [tekst współorganizatora](https://www.oikoumene.org/news/webinar-explores-nicaea-and-the-peace-witness-of-the-church); perspektywa mennonicka/anabaptystyczna. Bez odtwarzania i napisów. |
+| KAT-02-02-M09 | [WCC, Ecumenical Perspectives](https://www.youtube.com/watch?v=jjhwocevqZk) | Odczyt metadanych i [odrębna relacja o publikacjach](https://www.oikoumene.org/news/webinar-presents-key-publications-on-nicaea-and-its-legacy); wydarzenie 25 IX, publikacja nagrania 26 IX. Bez odtwarzania i napisów. |
+| KAT-02-02-M10 | [Wykład D’Ambrosia o Ireneuszu i Orygenesie](https://www.youtube.com/watch?v=Mx7ctFxU1n8) | Adres osadzony na [stronie wykładowcy](https://www.crossroadsinitiative.com/media/videos/authority-in-the-early-church-irenaeus-to-origen/); kanał Peter Brown, długość 32:51. Po próbie startu 0:00 i niedostępne napisy w tej sesji. Tekst wystarcza do zadania. |
+| KAT-02-03-M04 | [Prezentacja Antiquum ministerium](https://www.youtube.com/watch?v=xIV64KHQpuo) | Metadane Vatican News i [tekst konferencji](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/05/11/210511b.html) obok właściwego aktu. Bez odtwarzania i napisów. |
+| KAT-02-03-M05 | [Audiencja 18 marca 2026](https://www.youtube.com/watch?v=ygNyAUlEFSo) | Metadane Vatican News; [polski tekst audiencji](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260318-udienza-generale.html) i ćwiczenie o sensus fidei. Bez odtwarzania i napisów. |
+| KAT-02-03-M06 | [Prezentacja norm o rozeznawaniu](https://www.youtube.com/watch?v=kRZoDCLLj1A) | Metadane Vatican News; [polski tekst norm](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_pl.html) i ćwiczenie o zakresie decyzji. Bez odtwarzania i napisów. |
+
+Żadnej licencji na ponowne użycie nie potwierdzono; nagrań nie kopiowano. 2.2 ma 10 odrębnych nagrań według metadanych, 2.3 ma 6. Weryfikacja odtwarzania i napisów oraz gotowość do publikacji pozostają odrębnymi etapami.
