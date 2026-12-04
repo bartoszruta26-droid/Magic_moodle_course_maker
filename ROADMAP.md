@@ -92,7 +92,7 @@ Bazowy CI: 293 testy Python na 798137d, natywny Moodle 11 testów/82 asercje na 
 |---|---|---|---|
 | MM-0.3.0-3.1 | Markdown i semantyczny HTML | Testy tabel, matematyki, przypisów, kotwic, Mermaid i sanitacji; bez cichej utraty treści. | MM-0.3.0-2.3 |
 | MM-0.3.0-3.2 | Powiązanie quizów per temat | Mapowanie stabilnych ID, wykrycie osieroconych lub podwójnych banków i zachowanie punktacji. | MM-0.3.0-3.1 |
-| MM-0.3.0-3.3 | Eksport modułowy z manifestem | Przygotować odrębne katalogi, raport braków i source SHA, hidden=0 widoczności (visible=0); import pełnego zakresu tylko po walidacji. | MM-0.3.0-3.2 |
+| MM-0.3.0-3.3 | Eksport modułowy z manifestem | Przygotować odrębne katalogi, raport braków i source SHA, kurs ukryty (visible=0); import pełnego zakresu tylko po walidacji. | MM-0.3.0-3.2 |
 
 ### 0.4.0 — H5P: odbiór, walidacja i adapter Interactify
 
