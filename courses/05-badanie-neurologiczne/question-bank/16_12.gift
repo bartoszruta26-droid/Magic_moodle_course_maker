@@ -123,3 +123,24 @@
 ~Z przypadkową osobą spoza grupy
 ~Z nikim, ponieważ w symulacji nie trzeba trenować reakcji
 }
+
+::NEURO_16_12_modalnosc::Porównano łagodny dotyk w obu stopach. Wibracji nie badano. Co jest poprawnym zapisem? {
+=Dotyk porównywalny w badanych miejscach; wibracji nie badano#Wniosek ograniczono do wykonanej próby.
+~Wszystkie modalności zachowane#Nie wykonano wszystkich prób.
+~Brak czucia wibracji#Brak badania nie jest wynikiem ujemnym.
+~Nie występuje żaden objaw czuciowy#Nie wyklucza to skargi z wywiadu.
+}
+
+::NEURO_16_12_niejednoznacznosc::Co zapisać gdy wynik zmienił się po wyjaśnieniu instrukcji? {
+=Warunki obu prób i odrębne wyniki#Pozwala ustalić co było porównywalne.
+~Jedynie pierwszy wynik jako rozpoznanie#Pierwszy odczyt nie jest rozpoznaniem.
+~Jedynie drugi wynik bez warunków#Traci się informację o przyczynie różnicy.
+~Średnią dowolnie wybraną między odpowiedziami#Nie są to wartości do uśrednienia.
+}
+
+::NEURO_16_12_odruchy::W dwóch fikcyjnych scenariuszach taki sam opis czucia współwystępuje z różnymi odruchami. Co przekazać? {
+=Rozkład zaburzeń czucia oraz udokumentowany opis odruchów#Obie informacje są istotne dla dalszej oceny.
+~Tylko etykietę rozpoznania z pierwszej karty#Karta nie uprawnia do rozpoznania.
+~Tylko wrażenie po badaniu dotyku#Pomija istotną różnicę między kartami.
+~Wniosek że drugi wynik unieważnia wywiad#Wynik nie unieważnia relacji osoby.
+}

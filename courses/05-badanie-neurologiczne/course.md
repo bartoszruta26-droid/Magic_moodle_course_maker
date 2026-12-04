@@ -1326,7 +1326,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.12. Symulacja pełnego badania neurologicznego
 
-- [Lekcja 16.12: wersja robocza do recenzji klinicznej](16_12_symulacja_pelnego_badania_neurologicznego.md) · 18 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta stacji CSV](materialy/16_12_karta_stacji.csv)
+- [Lekcja 16.12: wersja robocza do recenzji klinicznej](16_12_symulacja_pelnego_badania_neurologicznego.md) · 21 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta stacji CSV](materialy/16_12_karta_stacji.csv)
 - Badanie pacjenta z niedowładem połowiczym
 - Badanie pacjenta z zaburzeniami czucia
 - Badanie pacjenta z ataksją

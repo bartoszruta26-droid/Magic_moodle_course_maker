@@ -134,6 +134,21 @@ Po pierwszej próbie wylosuj jedną z kart A1–A4. Alarm ogłasza się w symula
 
 **Karta zmiany do ponownego odegrania, nie do podstawowego klucza.** Jeżeli prowadzący odrębnie wprowadza nagłe jednostronne drętwienie twarzy i ręki wraz z zaburzeniem mowy, początkowa hipoteza obwodowa nie może zatrzymać pilnej reakcji. Jeżeli wprowadza nowe dolegliwości z bólem kręgosłupa i zmianą czucia okolicy krocza lub zaburzeniem czynności pęcherza, nie wolno zamykać sprawy pomiarem podeszwy ani odraczać oceny na podstawie symetrycznej próby dotyku; właściwa pilna ścieżka pozostaje decyzją zespołu w swoim zakresie.⁵ Podstawowa i zmodyfikowana karta to dwa rozłączne przebiegi. Odpowiedź bez alarmu może być poprawna tylko w podstawowej wersji.
 
+### 16.12.6.1. Karty porównawcze: co można zapisać z tej próby?
+
+To cztery osobne, fikcyjne wersje stacji. Uczestnik otrzymuje wynik na karcie, nie odtwarza go na osobie bez uprawnienia ani nie szuka rozpoznania. W każdym zapisie oddziel: **co osoba zgłasza**, **co porównano**, **czego nie badano lub czego nie udało się potwierdzić**. W zapisie nie zastępuj niebadanej modalności słowem „prawidłowa”.
+
+| Karta | Dane w scenariuszu | Oczekiwany zapis | Granica wniosku |
+| --- | --- | --- | --- |
+| B1 | Dotyk porównywalny po demonstracji; wibracja niebadana | Dotyk w sprawdzonych miejscach porównywalny | Nie opisano czucia w innych modalnościach |
+| B2 | Odpowiedź niejednoznaczna przed upewnieniem się co do instrukcji | Wynik pierwszej próby niejednoznaczny; oddziel zapis powtórzenia | Pierwszego wyniku nie traktujemy jako potwierdzonego ubytku |
+| B3 | Prowadzący podał dystalną zmianę czucia i osłabione odruchy | Przekaż oba wyniki i źródło oceny zespołowi | Wzorzec nie ustala przyczyny ani rozpoznania |
+| B4 | Prowadzący podał dystalną zmianę czucia i żywe odruchy | Przekaż rozkład czucia i odruchy bez etykiety neuropatii | Rozbieżność zmienia pytanie do zespołu; nie zamyka oceny |
+
+**Omówienie pary B3 i B4.** W [NICE NG127, pkt 1.10.4 i 1.10.6](https://www.nice.org.uk/guidance/ng127/resources/suspected-neurological-conditions-recognition-and-referral-pdf-66141663923653#page=28)⁵ utrzymujące się objawy dystalne przy żywych odruchach kierują uwagę na potrzebę oceny ośrodkowej; przy osłabionych odruchach dokument wskazuje możliwość problemu obwodowego. To wskazówki do dalszej oceny w brytyjskim systemie, nie rozpoznania i nie polska ścieżka organizacyjna. Uczestnik wskazuje, jaką informację przekazuje właściwemu zespołowi i czego nadal nie wie. W razie scenariusza ostrego lub szybko narastających objawów przechodzi się do bramki bezpieczeństwa, nie kończy tabeli kosztem reakcji.
+
+[Karty B1–B4 (CSV)](materialy/16_12_karta_modalnosci.csv) można odczytać również z powyższej tabeli. Do omówienia wystarczą dwa zdania: „Sprawdzono …; ustalono …” i „Nie badano / nie ustalono …; informację przekazano …”. Wprowadź dalszą obserwację dopiero po odczytaniu pierwszego zapisu, aby sprawdzić, czy uczestnik zachowuje kolejność dowodów.
+
 ## 16.12.7. Stacja C: ataksja bez prób, które narażają na upadek
 
 **Cel:** odróżnić słowo „zawroty” od opisu toru i tempa zmiany. Porównać w karcie możliwą współobecność trudności koordynacyjnej, czuciowej, przedsionkowej lub motorycznej, nie rozstrzygając ich z jednej próby. Nikt nie odgrywa niestabilności przez puszczanie podparcia. Zarówno w wersji stabilnej, jak i zmodyfikowanej obserwację chodu może w całości zastąpić bezpieczna karta.
@@ -302,4 +317,4 @@ Sprawdzenie adresów i metadanych: **4 grudnia 2026 r.** Filmy odsyłają do wyd
 
 17. American Heart Association. Get With The Guidelines–Stroke: Hospitalization Tab. Symptom timeline [Internet]. 2025 [cyt. 4 gru 2026]. [Materiał rejestrowy AHA, pola czasu](https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-The-Guidelines-Stroke/Onboarding-Series-2025/Hospitalization_Tab_Get_With_The_Guidelines_Stroke_updates_1_25.pdf).
 
-**Przed użyciem dydaktycznym:** trener powinien uzgodnić scenariusz alarmowy z lokalną procedurą, potwierdzić zakres przygotowania uczestników, przeprowadzić niezależną recenzję kliniczną kart i skontrolować sposób rozdzielenia odpowiedzi w Moodle. Dodatkowo należy sprawdzić, czy odtwarzacz i materiały tekstowe są dostępne dla docelowych osób, a wymaganie filmu nie obniża możliwości wykonania ćwiczenia. Do ćwiczeń po odprawie służy 18 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**, a odpowiedzi do ćwiczeń otwartych znajdują się w 16.12.13. Do celów pilotażowych czytnik ekranu powinien odczytać znaczenie grafiki i tabel w kolejności tekstu. Publikacja robocza nie jest zatwierdzeniem klinicznym.
+**Przed użyciem dydaktycznym:** trener powinien uzgodnić scenariusz alarmowy z lokalną procedurą, potwierdzić zakres przygotowania uczestników, przeprowadzić niezależną recenzję kliniczną kart i skontrolować sposób rozdzielenia odpowiedzi w Moodle. Dodatkowo należy sprawdzić, czy odtwarzacz i materiały tekstowe są dostępne dla docelowych osób, a wymaganie filmu nie obniża możliwości wykonania ćwiczenia. Do ćwiczeń po odprawie służy 21 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**, a odpowiedzi do ćwiczeń otwartych znajdują się w 16.12.13. Do celów pilotażowych czytnik ekranu powinien odczytać znaczenie grafiki i tabel w kolejności tekstu. Publikacja robocza nie jest zatwierdzeniem klinicznym.
