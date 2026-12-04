@@ -1,0 +1,36 @@
+name: Synthetic Python baseline
+on:
+  push:
+    branches: [main, "feature/**"]
+    paths:
+      - "magic_moodle/performance_baseline.py"
+      - "tests/core/test_performance_baseline.py"
+      - ".github/workflows/performance-baseline.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e .
+      - name: Record synthetic reference
+        run: |
+          set -euo pipefail
+          mkdir -p build/performance
+          for workload in gift markdown yaml archive manifest; do
+            for size in 100 1000 10000; do
+              python -m magic_moodle.performance_baseline --workload "$workload" --size "$size" --source-sha "$GITHUB_SHA" --profile > "build/performance/$workload-$size.json"
+            done
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: python-baseline-${{ github.sha }}
+          path: build/performance/
+          if-no-files-found: error
+          retention-days: 30
