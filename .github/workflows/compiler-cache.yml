@@ -1,0 +1,29 @@
+name: Compiler object cache experiment
+on:
+  push:
+    branches: [main, "feature/**"]
+    paths:
+      - "magic_moodle/compiler_cache.py"
+      - "tests/core/test_compiler_cache.py"
+      - ".github/workflows/compiler-cache.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ccache
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m pytest -q tests/core/test_compiler_cache.py
+      - run: python -m magic_moodle.compiler_cache --output build/performance/compiler-cache.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compiler-cache-${{ github.sha }}
+          path: build/performance/compiler-cache.json
+          if-no-files-found: error
