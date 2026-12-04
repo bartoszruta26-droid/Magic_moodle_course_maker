@@ -83,6 +83,7 @@
 - Krwioplucie: początek, częstość i szacunkowa ilość
 - Różnicowanie krwioplucia z krwawieniem z górnych dróg oddechowych i przewodu pokarmowego
 ### 2.6. Objawy ogólne i pozapłucne
+- [Rozdział roboczy: dwie osie objawów, sprawność i priorytet przekazu](2_6_objawy_ogolne_i_pozaplucne.md)
 - Gorączka, dreszcze, poty nocne i osłabienie
 - Utrata masy ciała, apetytu i wyniszczenie
 - Sinica, obrzęki i ograniczenie tolerancji wysiłku

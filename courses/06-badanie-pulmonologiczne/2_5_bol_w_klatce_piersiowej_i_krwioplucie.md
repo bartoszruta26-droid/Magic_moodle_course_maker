@@ -83,3 +83,5 @@ Polskie źródło urzędowe [1] jest tekstowym materiałem do ćwiczenia przekaz
 2. National Health Service. Coughing up blood [Internet]. [cyt. 4 gru 2026]. [Informacja dla pacjentów](https://www.nhs.uk/symptoms/coughing-up-blood/).
 3. National Institute for Health and Care Excellence. Recent-onset chest pain of suspected cardiac origin: assessment and diagnosis. Clinical guideline CG95. 2010, z aktualizacjami [cyt. 4 gru 2026]. [Wytyczne, część 1.2](https://www.nice.org.uk/guidance/cg95/resources/recentonset-chest-pain-of-suspected-cardiac-origin-assessment-and-diagnosis-pdf-975751034821#page=8).
 4. Singhal M, et al. Society of Chest Imaging and Interventions Consensus Guidelines for the Interventional Radiology Management of Hemoptysis. Indian J Radiol Imaging. 2023;33(3):361–372. doi:10.1055/s-0043-1762552. [Tekst źródłowy, §1C](https://www.thieme-connect.com/products/ejournals/pdf/10.1055/s-0043-1762552.pdf#page=2).
+
+Następna lekcja: [2.6. Objawy ogólne i pozapłucne](2_6_objawy_ogolne_i_pozaplucne.md).
