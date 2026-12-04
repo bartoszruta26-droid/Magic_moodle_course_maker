@@ -1285,6 +1285,9 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Próby funkcjonalne i ocena ryzyka upadku
 
 ### 16.10. Praktyczna ocena funkcji psychicznych i autonomicznych
+
+- [Lekcja 16.10: wersja robocza do recenzji klinicznej](16_10_praktyczna_ocena_funkcji_psychicznych_i_autonomicznych.md) · [14 pytań GIFT](question-bank/16_10.gift) · [Karta ćwiczeń CSV](materialy/16_10_ortostaza_przypadki.csv)
+- Zakres roboczy: 46 313 znaków, 13 numerowanych sekcji, 6 fikcyjnych przypadków, 1 Mermaid, 1 SVG i 5 materiałów od sprawdzonych wydawców. Dwa nagrania: potwierdzone metadane, bez odtwarzania i napisów. Moodle oraz niezależna recenzja kliniczna otwarte.
 - Ocena nastroju i zachowania
 - Rozpoznawanie objawów majaczenia
 - Pomiar ciśnienia w pozycji leżącej i stojącej
