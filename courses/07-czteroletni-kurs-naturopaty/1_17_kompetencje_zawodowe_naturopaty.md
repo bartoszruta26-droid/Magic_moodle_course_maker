@@ -17,6 +17,10 @@ Po lekcji uczestnik odróżnia kod zawodu, kod działalności, zaświadczenie o 
 
 Kod zawodu odpowiada na pytanie „jak nazwano pozycję w klasyfikacji?”, nie „kto i na jakiej podstawie może wykonać tę czynność?”. Kod działalności i dyplom kursu nie wypełniają tej luki. Osoba z odrębnymi kwalifikacjami medycznymi nie uzyskuje ich z naturopatii: jasno określa, w której roli działa i czego dotyczy rzeczywiste uprawnienie. Komunikat MZ z 2025 r. dotyczy PKD, nie jest aktem regulującym zawód naturopaty.²
 
+![KZiS i PKD klasyfikują, dokument kursu określa, co ukończono, a konkretne uprawnienie wymaga odrębnej podstawy.](media/1_17-cztery-rodzaje-dokumentow.svg)
+
+**Zadanie z grafiką:** dopasuj każdą kartę do pytania: „Jak nazwano zawód?”, „Jaki rodzaj działalności sklasyfikowano?”, „Co dokument mówi o szkoleniu?”, „Jaka jest podstawa konkretnego działania?”. Podanie kodu w odpowiedzi na ostatnie pytanie oznacza, że nadal nie masz informacji o uprawnieniu.
+
 ## 3. Rozmowa: od prośby do bezpiecznego następnego kroku
 
 1. **Ustal, o co prosi osoba.** „Czy szuka Pan ogólnego wyjaśnienia, czy chce Pan podjąć decyzję w sprawie wyników lub leczenia?” Opisz prośbę dosłownie, nie zapisuj własnej hipotezy jako rozpoznania.
