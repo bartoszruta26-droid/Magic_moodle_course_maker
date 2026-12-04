@@ -1386,6 +1386,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Nagłe zaburzenia widzenia lub równowagi
 
 ### Załącznik D. Diagnostyka różnicowa wybranych zespołów
+
+- [Załącznik D: porównanie wzorców i granice wnioskowania](zalacznik_d_diagnostyka_roznicowa.md) · [8 par CSV](materialy/zalacznik_d_pary_kontrastowe.csv) · [12 pytań GIFT](question-bank/zalacznik_d.gift)
 - Niedowład ośrodkowy i obwodowy
 - Ataksja móżdżkowa, czuciowa i przedsionkowa
 - Drżenie i parkinsonizm
