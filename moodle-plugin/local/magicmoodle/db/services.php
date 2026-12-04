@@ -2,6 +2,16 @@
 defined('MOODLE_INTERNAL') || die();
 
 $functions = [
+    'local_magicmoodle_course_snapshot' => [
+        'classname' => '\local_magicmoodle\external\course_snapshot',
+        'description' => 'Read course learning content, stable IDs and revisions without participant data.',
+        'type' => 'read', 'ajax' => false, 'capabilities' => 'moodle/course:manageactivities',
+    ],
+    'local_magicmoodle_edit_course_content' => [
+        'classname' => '\local_magicmoodle\external\edit_course_content',
+        'description' => 'Apply one explicit revision-bound course content operation.',
+        'type' => 'write', 'ajax' => false, 'capabilities' => 'moodle/course:manageactivities',
+    ],
     'local_magicmoodle_update_section' => [
         'classname' => '\\local_magicmoodle\\external\\update_section',
         'description' => 'Update a course section name.',

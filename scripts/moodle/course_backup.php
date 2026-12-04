@@ -99,6 +99,7 @@ try {
     $manifest = [
         'format' => 'magic-moodle-native-backup-v1', 'courseid' => (int)$course->id,
         'profile' => $profile, 'users' => false, 'threshold_bytes' => $threshold,
+        'site_sha256' => hash('sha256', rtrim($CFG->wwwroot, '/')),
         'archive' => $filename, 'sha256' => hash_file('sha256', $temporary),
         'bytes' => filesize($temporary), 'excluded_resources' => array_values($excluded),
         'status' => 'native_created', 'restore_verified' => false,

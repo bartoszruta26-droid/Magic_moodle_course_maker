@@ -24,6 +24,11 @@ class create_activity extends \external_api {
     }
 
     public static function execute($courseid, $sectionnum, $modname, $name, $content = '', $externalurl = '', $idnumber = '') {
+        return self::execute_guarded($courseid, $sectionnum, $modname, $name, $content, $externalurl, $idnumber, null);
+    }
+
+    /** Explicit revision-bound operations use the existing activity lock. */
+    public static function execute_guarded($courseid, $sectionnum, $modname, $name, $content, $externalurl, $idnumber, $guard) {
         global $DB;
 
         $params = self::validate_parameters(self::execute_parameters(), [
@@ -74,6 +79,33 @@ class create_activity extends \external_api {
         }
         try {
             $modinfo = get_fast_modinfo($course);
+            if ($guard !== null) {
+                if ($guard['cmid'] === 0) {
+                    require_capability('mod/' . $params['modname'] . ':addinstance', $context);
+                    if ($params['idnumber'] === '') {
+                        throw new invalid_parameter_exception('New material requires an explicit stable idnumber.');
+                    }
+                    foreach ($modinfo->get_cms() as $candidate) {
+                        if (empty($candidate->deletioninprogress) &&
+                                ($candidate->idnumber === $params['idnumber']
+                                || ($candidate->modname === $params['modname']
+                                    && (int)$candidate->sectionnum === (int)$params['sectionnum']
+                                    && $candidate->name === $params['name']))) {
+                            throw new invalid_parameter_exception('New material conflicts with an existing activity; read again.');
+                        }
+                    }
+                } else {
+                    $target = $modinfo->get_cm($guard['cmid']);
+                    $actual = course_snapshot::activity($target);
+                    if (!$actual['editable'] || $actual['revision'] !== $guard['revision']
+                            || $target->modname !== $params['modname']
+                            || (int)$target->sectionnum !== (int)$params['sectionnum']
+                            || (string)$target->idnumber !== $params['idnumber']
+                            || $target->name !== $params['name']) {
+                        throw new invalid_parameter_exception('Activity revision or identity changed; read again.');
+                    }
+                }
+            }
             if ($params['idnumber'] !== '') {
                 foreach ($modinfo->get_cms() as $candidate) {
                     if (empty($candidate->deletioninprogress)
@@ -85,7 +117,8 @@ class create_activity extends \external_api {
                 }
             }
             foreach ($modinfo->get_cms() as $existing) {
-                if (empty($existing->deletioninprogress)
+                if (($guard === null || (int)$existing->id === $guard['cmid'])
+                        && empty($existing->deletioninprogress)
                         && $existing->modname === $params['modname']
                         && (int)$existing->sectionnum === (int)$params['sectionnum']
                         && ($existing->name === $params['name'] || ($params['idnumber'] !== '' && $existing->idnumber === $params['idnumber']))) {
@@ -145,6 +178,9 @@ class create_activity extends \external_api {
                 }
             }
     
+            if ($guard !== null && $guard['cmid'] !== 0) {
+                throw new invalid_parameter_exception('Existing activity not found; refusing to create a replacement.');
+            }
             $moduleid = $DB->get_field('modules', 'id', ['name' => $params['modname']], MUST_EXIST);
             $safecontent = clean_text($params['content'], FORMAT_HTML);
     

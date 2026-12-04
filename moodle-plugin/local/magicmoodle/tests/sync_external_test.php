@@ -347,4 +347,49 @@ final class local_magicmoodle_sync_external_test extends advanced_testcase {
     }
 
 
+    public function test_snapshot_and_revision_bound_book_update_append(): void {
+        $course = $this->create_sync_course();
+        $book = create_book::execute($course->id, 1, 'Book', [
+            ['sourceid' => 'old', 'title' => 'Old', 'content' => '<p>Original</p>', 'subchapter' => false],
+        ], [], 1, 'test-book');
+        $read = function() use ($course) {
+            $snapshot = \local_magicmoodle\external\course_snapshot::execute($course->id);
+            return json_decode($snapshot['snapshot'], true)['activities'][0];
+        };
+        $before = $read();
+        $operation = ['action' => 'edit-chapter', 'cmid' => $book['cmid'], 'revision' => $before['revision'],
+            'chapterid' => $book['chapterids'][0]['chapterid'], 'title' => 'Updated', 'html' => '<p>New</p>'];
+        $updated = \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode($operation));
+        $this->assertSame($operation['chapterid'], $updated['chapterid']);
+        $after = $read();
+        $this->assertSame('Updated', $after['chapters'][0]['title']);
+        $this->assertNotSame($before['revision'], $after['revision']);
+        try {
+            \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode($operation));
+            $this->fail('Stale revision must fail.');
+        } catch (\invalid_parameter_exception $e) {
+            $this->assertStringContainsString('revision', $e->getMessage());
+        }
+        $append = ['action' => 'append-chapter', 'cmid' => $book['cmid'], 'revision' => $after['revision'],
+            'title' => 'Additional', 'html' => '<p>More</p>'];
+        $result = \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode($append));
+        $this->assertCount(2, $read()['chapters']);
+        $this->assertNotSame($updated['chapterid'], $result['chapterid']);
+    }
+
+    public function test_guarded_add_and_edit_page_never_adopts_duplicate(): void {
+        $course = $this->create_sync_course();
+        $add = ['action' => 'add-basic', 'cmid' => 0, 'section' => 1, 'type' => 'page',
+            'name' => 'New material', 'idnumber' => 'mm-test-page', 'html' => '<p>First</p>'];
+        $created = \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode($add));
+        $snap = json_decode(\local_magicmoodle\external\course_snapshot::execute($course->id)['snapshot'], true);
+        $before = $snap['activities'][0];
+        $this->assertSame($created['cmid'], $before['cmid']);
+        $updated = \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode([
+            'action' => 'edit-basic', 'cmid' => $created['cmid'], 'revision' => $before['revision'], 'html' => '<p>Second</p>',
+        ]));
+        $this->assertSame($created['cmid'], $updated['cmid']);
+        $this->expectException(\invalid_parameter_exception::class);
+        \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode($add));
+    }
 }

@@ -1,0 +1,115 @@
+"""Read existing course content and apply one approved revision-bound edit."""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+from .backup_inspect import inspect_backup
+from .io_utils import atomic_write_text
+from .moodle_api import MoodleAPIError, MoodleClient, MoodleConfig
+from .markdown import render_markdown
+
+READ = "local_magicmoodle_course_snapshot"
+EDIT = "local_magicmoodle_edit_course_content"
+
+
+def read_snapshot(client: MoodleClient, courseid: int) -> dict:
+    if type(courseid) is not int or courseid <= 1:
+        raise MoodleAPIError("Explicit non-site course ID required.")
+    site = client.site_info()
+    url = site.get("siteurl") or site.get("wwwroot")
+    if not isinstance(url, str) or not url:
+        raise MoodleAPIError("Missing server identity.")
+    functions = {item.get("name") for item in site.get("functions", []) if isinstance(item, dict)}
+    expected_site = hashlib.sha256(url.rstrip("/").encode()).hexdigest()
+    if READ not in functions:
+        if "core_course_get_contents" not in functions:
+            raise MoodleAPIError("No authorized course read function.")
+        sections = client.call("core_course_get_contents", {"courseid": courseid})
+        if not isinstance(sections, list):
+            raise MoodleAPIError("Unexpected standard course inventory.")
+        return {"courseid": courseid, "site_sha256": expected_site, "inventory_only": True,
+                "sections": [{"section": sec.get("section"), "name": sec.get("name"),
+                              "modules": [{"cmid": mod.get("id"), "name": mod.get("name"), "type": mod.get("modname")}
+                                          for mod in sec.get("modules", [])]} for sec in sections]}
+    result = client.call(READ, {"courseid": courseid})
+    try:
+        snapshot = json.loads(result["snapshot"])
+    except (KeyError, TypeError, ValueError) as exc:
+        raise MoodleAPIError("Invalid snapshot response.") from exc
+    if (not isinstance(snapshot, dict) or snapshot.get("courseid") != courseid
+            or snapshot.get("site_sha256") != expected_site
+            or not isinstance(snapshot.get("activities"), list)):
+        raise MoodleAPIError("Course snapshot identity mismatch.")
+    snapshot["inventory_only"] = False
+    return snapshot
+
+
+def apply_edit(client: MoodleClient, snapshot: dict, operation: dict, backup: Path, *, apply: bool = False) -> dict:
+    courseid = snapshot.get("courseid")
+    if snapshot.get("inventory_only") is not False:
+        raise MoodleAPIError("Inventory is not an editable snapshot.")
+    live = read_snapshot(client, courseid)
+    if live.get("inventory_only") or live["site_sha256"] != snapshot.get("site_sha256"):
+        raise MoodleAPIError("Snapshot belongs to another site or editable read is unavailable.")
+    action = operation.get("action")
+    if action not in {"edit-basic", "add-basic", "edit-chapter", "append-chapter"}:
+        raise MoodleAPIError("Unsupported operation.")
+    if action != "add-basic":
+        cmid = operation.get("cmid")
+        prior = [a for a in snapshot["activities"] if a.get("cmid") == cmid]
+        now = [a for a in live["activities"] if a.get("cmid") == cmid]
+        if (len(prior) != 1 or len(now) != 1 or not prior[0].get("editable")
+                or not prior[0].get("revision") or prior[0]["revision"] != now[0].get("revision")
+                or operation.get("revision") != prior[0]["revision"]):
+            raise MoodleAPIError("Remote content or identity changed; read and review again.")
+    if not apply:
+        return {"status": "dry-run", "courseid": courseid, "action": action, "writes": 0}
+    checked = inspect_backup(backup)
+    if (checked["profile"] != "full" or checked.get("courseid") != courseid
+            or checked.get("site_sha256") != live["site_sha256"]):
+        raise MoodleAPIError("A verified full archive for this course and site is required.")
+    functions = {item.get("name") for item in client.site_info().get("functions", []) if isinstance(item, dict)}
+    if EDIT not in functions:
+        raise MoodleAPIError("Authorized edit function is unavailable.")
+    result = client.call(EDIT, {"courseid": courseid, "operation": json.dumps(operation, ensure_ascii=False)})
+    fresh = read_snapshot(client, courseid)
+    if not isinstance(result, dict) or not any(a.get("cmid") == result.get("cmid") for a in fresh.get("activities", [])):
+        raise MoodleAPIError("Write outcome cannot be reconciled; do not retry automatically.")
+    return {"status": "applied-readback", "result": result, "snapshot": fresh}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest="command", required=True)
+    read = sub.add_parser("read")
+    read.add_argument("courseid", type=int)
+    read.add_argument("destination", type=Path)
+    edit = sub.add_parser("edit")
+    edit.add_argument("snapshot", type=Path)
+    edit.add_argument("operation", type=Path)
+    edit.add_argument("--markdown", type=Path)
+    edit.add_argument("--backup", required=True, type=Path)
+    edit.add_argument("--apply", action="store_true")
+    edit.add_argument("--result", required=True, type=Path)
+    args = parser.parse_args()
+    client = MoodleClient(MoodleConfig.from_env())
+    target = args.destination if args.command == "read" else args.result
+    if target.exists() or target.is_symlink():
+        parser.error("Choose a new private result path.")
+    if args.command == "read":
+        result = read_snapshot(client, args.courseid)
+    else:
+        snapshot = json.loads(args.snapshot.read_text(encoding="utf-8"))
+        operation = json.loads(args.operation.read_text(encoding="utf-8"))
+        if args.markdown:
+            operation["html"] = render_markdown(args.markdown.read_text(encoding="utf-8"))
+        result = apply_edit(client, snapshot, operation, args.backup, apply=args.apply)
+    atomic_write_text(target, json.dumps(result, ensure_ascii=False, indent=2))
+    print("Saved private result:", target)
+    return 0
+
+if __name__ == "__main__":
+    raise SystemExit(main())

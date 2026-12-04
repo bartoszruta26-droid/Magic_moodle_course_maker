@@ -1,0 +1,11 @@
+# Read and update existing Moodle courses
+
+Read with standard core_course_get_contents if available (inventory only), or with new companion service local_magicmoodle_course_snapshot (raw HTML, section and activity IDs, Book chapters, attachment metadata, quiz slot count; no participant data, not a full download). Server version 0.1.17 is required for new functions; install/authorize only with separate administrator approval. No server deployment by this repository change.
+
+```bash
+python -m magic_moodle.remote_courses read 123 /private/new/snapshot.json
+python -m magic_moodle.remote_courses edit /private/new/snapshot.json /private/operation.json --markdown /private/edited.md --backup /private/full --result /private/new/plan.json
+# After human review and full backup, repeat with --apply and a new result path.
+```
+
+Examples: edit-chapter with cmid, revision from snapshot, chapterid, title, html; append-chapter with cmid, revision, title, html; edit-basic with cmid, revision and html (or externalurl for URL); add-basic with section, type page/label/url, name, unique mm- idnumber, html or externalurl. One explicit operation at a time. Existing chapter IDs and embedded files are preserved; append is guarded by Book revision. Page/Label with attached files are not editable by this endpoint. Quiz question/attempt history, Resource bytes, activity moves/deletions and full file downloads are out of scope. New files can be uploaded by existing Resource adapter only under its separate manifest and authorization workflow. Native Moodle editor concurrency is not covered by the plugin lock; use a maintenance window, read again, and do not retry after an unknown write outcome. Full backup must be for the same site/course, without users. No automatic apply or production writes in CI.

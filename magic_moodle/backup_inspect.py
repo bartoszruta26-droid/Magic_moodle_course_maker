@@ -73,6 +73,7 @@ def inspect_backup(directory: Path) -> dict:
             if any(name.startswith(prefix) for name in names):
                 raise ValueError("Excluded Resource is present in backup.")
     return {"profile": manifest["profile"], "sha256": manifest["sha256"], "large_media": large,
+            "courseid": manifest.get("courseid"), "site_sha256": manifest.get("site_sha256"),
             "excluded_resources": manifest.get("excluded_resources", []), "archive_verified": True,
             "restore_verified": False, "users": False}
 
