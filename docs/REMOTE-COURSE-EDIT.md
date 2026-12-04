@@ -13,3 +13,11 @@ Examples: edit-chapter with cmid, revision from snapshot, chapterid, title, html
 The CLI reserves a private `.pending` journal before a write, and removes it only after saving the verified readback result. If it remains, reconcile the original operation with the server manually; do not bypass by changing the result path. The client now checks exact returned HTML or URL for supported edits, in addition to the revision. Moodle sanitization may change the HTML; a mismatch requires manual reconciliation, not automatic retry.
 
 Snapshots use bounded cursor pages; one activity exceeding the page byte limit still requires a separate export. Pages do not constitute a transaction; use a maintenance window. Compare two snapshots offline with `python -m magic_moodle.snapshot_diff old.json new.json diff.json`. `media_inventory` lists attachment metadata and verifies explicitly selected local files; it does not download or upload them.
+
+## Download an explicitly selected attachment (companion 0.1.19)
+
+```bash
+python -m magic_moodle.media_transfer /private/snapshot.json /private/file.bin --cmid 42 --filename file.bin
+# If interrupted, repeat the same command with --resume.
+```
+For a Book use `--chapterid` and `--filepath` from the snapshot. Only Page, Label, Book and Resource learning attachments are exposed. A verified full SHA-1 and local SHA-256 are reported; partial transfers stay private. No upload or server write occurs. Stale lock or digest mismatch requires manual review; do not delete the journal blindly. Remote/external repository files are not supported.

@@ -1,13 +1,14 @@
 """Read authorized Moodle attachments in bounded chunks; never mutate the server."""
 from __future__ import annotations
 
+import argparse
 import base64
 import hashlib
 import re
 import os
 import json
 from pathlib import Path
-from .moodle_api import MoodleAPIError
+from .moodle_api import MoodleAPIError, MoodleClient, MoodleConfig
 from .media_inventory import inventory, verify_local_file
 
 READ = "local_magicmoodle_read_media_chunk"
@@ -93,3 +94,24 @@ def download_attachment(client, expected: dict, destination: Path, *, resume: bo
         return {**receipt, "status": "verified", "remote_writes": 0}
     finally:
         lock.unlink()
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("snapshot", type=Path)
+    parser.add_argument("destination", type=Path)
+    parser.add_argument("--cmid", required=True, type=int)
+    parser.add_argument("--chapterid", type=int, default=0)
+    parser.add_argument("--filepath", default="/")
+    parser.add_argument("--filename", required=True)
+    parser.add_argument("--resume", action="store_true")
+    args = parser.parse_args()
+    client = MoodleClient(MoodleConfig.from_env())
+    snapshot = json.loads(args.snapshot.read_text(encoding="utf-8"))
+    expected = select_attachment(client, snapshot, cmid=args.cmid, chapterid=args.chapterid,
+                                 filepath=args.filepath, filename=args.filename)
+    result = download_attachment(client, expected, args.destination, resume=args.resume)
+    print(json.dumps(result, ensure_ascii=False))
+    return 0
+
+if __name__ == "__main__":
+    raise SystemExit(main())
