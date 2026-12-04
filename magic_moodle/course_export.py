@@ -24,7 +24,13 @@ def _json_value(value: Any) -> Any:
     if isinstance(value, Path):
         return value.as_posix()
     if isinstance(value, dict):
-        return {str(key): _json_value(item) for key, item in value.items()}
+        result: dict[str, Any] = {}
+        for key, item in value.items():
+            json_key = str(key)
+            if json_key in result:
+                raise ValueError("Powtórzony klucz po konwersji do JSON.")
+            result[json_key] = _json_value(item)
+        return dict(sorted(result.items()))
     if isinstance(value, (list, tuple)):
         return [_json_value(item) for item in value]
     if isinstance(value, float) and not math.isfinite(value):
@@ -78,7 +84,7 @@ def course_manifest(course: Course) -> dict[str, Any]:
 
 
 def to_course_json(course: Course) -> str:
-    """Serialize a course manifest as stable UTF-8 JSON."""
+    """Serialize stable UTF-8 JSON: sort mapping keys, never reorder lists."""
     return json.dumps(
         course_manifest(course),
         ensure_ascii=False,

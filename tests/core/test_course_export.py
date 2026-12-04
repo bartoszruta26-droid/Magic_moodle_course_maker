@@ -73,3 +73,39 @@ def test_export_replaces_destination_without_leaving_temporary_files(tmp_path):
     export_course_json(_course(tmp_path), destination)
     assert json.loads(destination.read_text(encoding="utf-8"))["course"]["short_name"] == "TEST"
     assert list(destination.parent.glob(".manifest.json.*.tmp")) == []
+
+def test_equivalent_course_mappings_export_identical_bytes(tmp_path):
+    from dataclasses import replace
+
+    course = _course(tmp_path)
+    section = course.sections[0]
+    activity = section.activities[0]
+    first = replace(activity, config={"z": {"beta": 2, "alpha": 1}, "a": True})
+    second = replace(activity, config={"a": True, "z": {"alpha": 1, "beta": 2}})
+    left = replace(
+        course,
+        metadata={"z": ["second", "first"], "a": 0},
+        sections=(replace(section, activities=(first,)),),
+    )
+    right = replace(
+        course,
+        metadata={"a": 0, "z": ["second", "first"]},
+        sections=(replace(section, activities=(second,)),),
+    )
+    assert to_course_json(left) == to_course_json(right)
+    assert course_manifest(left)["course"]["metadata"]["z"] == ["second", "first"]
+
+
+def test_manifest_refuses_colliding_json_keys_without_changing_destination(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    course = _course(tmp_path)
+    invalid = replace(course, metadata={"nested": {1: "liczba", "1": "tekst"}})
+    destination = tmp_path / "manifest.json"
+    old = to_course_json(course)
+    destination.write_text(old, encoding="utf-8")
+    with pytest.raises(ValueError, match="Powtórzony klucz"):
+        export_course_json(invalid, destination)
+    assert destination.read_text(encoding="utf-8") == old
+    assert list(tmp_path.glob(".manifest.json.*.tmp")) == []
