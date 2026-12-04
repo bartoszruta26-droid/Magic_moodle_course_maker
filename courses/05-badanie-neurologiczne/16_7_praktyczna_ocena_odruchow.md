@@ -1,6 +1,6 @@
 # 16.7. Praktyczna ocena odruchów
 
-> **Wersja robocza do recenzji klinicznej i próbnego importu w Moodle.** Zawiera podstawowy opis odruchów głębokich i powierzchownych, odpowiedzi podeszwowej, klonusu i dokumentacji. Uzupełniono przykłady, stacje OSCE i bank pytań; do rozszerzenia pozostają pełne scenariusze interpretacyjne i niezależna weryfikacja. To materiał dla uczestników nadzorowanych warsztatów, nie instrukcja samodiagnozy.
+> **Wersja robocza do recenzji klinicznej i próbnego importu w Moodle.** Zawiera podstawowy opis odruchów głębokich i powierzchownych, odpowiedzi podeszwowej, klonusu i dokumentacji. Zawiera scenariusze interpretacyjne, karty ćwiczeń, stacje OSCE i bank pytań. Nadal wymaga niezależnej recenzji klinicznej oraz próbnego importu. To materiał dla uczestników nadzorowanych warsztatów, nie instrukcja samodiagnozy.
 
 ## 16.7.1. Co oceniamy na stacji
 
@@ -225,12 +225,66 @@ W ICF kategorię **b750** stosuje się do funkcji odruchów ruchowych, w tym odr
 
 **Pytanie kontrolne „Co by się zmieniło?”** Jeżeli po zmianie siedziska ta sama osoba potrafi lepiej ustabilizować stopę podczas ubierania, zmieniła się obserwowana aktywność w nowych warunkach. Nie wynika z tego samo przez się, że odpowiedź odruchowa się zmniejszyła. Gdy dwie osoby widzą ten sam objaw, ale różnią się codziennymi trudnościami, dokumentacja powinna zachować obie perspektywy. Zacznij od potrzeb i bezpieczeństwa, nie od wymuszania korelacji między kartami.
 
+## 16.7.14. Wiarygodność pomiaru: kontrola błędu przed interpretacją
+
+Zgodność między badającymi mówi, czy uzyskują podobny opis w wybranych warunkach; **nie** mówi, że nawet zgodny opis poprawnie wyznacza przyczynę. Trafność odnosi daną próbę do określonego punktu odniesienia i określonej populacji. W różnych badaniach ten punkt odniesienia bywa odmienny. W analizie skal Mayo i NINDS oceniano zgodność obserwatorów, natomiast w badaniu Rhee i wsp. odniesiono zestaw objawów do wybranych grup klinicznych.³˒⁸ Nie wolno odejmować „błędów obserwatora” od prawdopodobieństwa rozpoznania ani wyznaczać z tych dwóch wyników wspólnej skali.
+
+| Problem | Krótkie sprawdzenie na stacji | Jak zapisać rezultat |
+|---|---|---|
+| Oczekiwanie jasnego wyniku po stronie z wywiadu | Opisz najpierw widoczną odpowiedź, dopiero potem zestaw ją z wcześniejszą kartą; nie ukrywaj danych niezbędnych dla bezpieczeństwa | „Widoczne… / wnioskowanie po odniesieniu do wywiadu…” |
+| Różny czas wyhamowania podparcia | Na modelu obejrzyj próbę z bodźcem i próbę bez niego; ruch po zmianie chwytu nie musi być odpowiedzią | „Ruch wystąpił także przy zmianie podparcia, zatem porównanie jest ograniczone” |
+| Technika inna po każdej stronie | Po zgodzie popraw podparcie bez zmiany rodzaju bodźca, sprawdź analogiczne warunki | Oddziel pierwszą próbę od powtórki; zachowaj powód zmiany |
+| Wynik skali różni się między dwoma obserwatorami | Poproś o opis skurczu, zakresu i warunków bez liczb; dopiero potem porównaj konwencję skali | Zachowaj oba opisy, jeżeli ocena nadal się różni |
+| Obserwacja podeszwowa obciążona ruchem obronnym | Nie zwiększaj drażnienia; zapisz, gdzie był brak wiarygodnego wglądu | „Reakcja cofnięcia; brak miarodajnej oceny palucha”, nie „objaw dodatni/ujemny” |
+| Materiał szkoleniowy ma inną legendę | Porównaj znaczenie stopni i okoliczności opisu, nie sam znak plus | „Wzorzec opisano słownie; oznaczenie ze starego źródła nie zostało przeliczone” |
+
+**Pierwsze przejście:** uczestnik czyta fikcyjną obserwację bez etykiety, zapisuje surową odpowiedź i warunki. **Drugie przejście:** do tej samej karty dodaje informację o objawach z wywiadu. Sprawdza, czy nowy kontekst rzeczywiście zmienia interpretację, czy jedynie zwiększył pewność bez nowego pomiaru. Nie jest to zaślepienie realnego badania; podczas pracy klinicznej nie ukrywaj informacji koniecznych dla zgody i bezpieczeństwa. Ćwiczenie pokazuje, że powtarzalność niskiej jakości bodźca nie naprawia pomiaru. Przypomnij rozdział [9.5. Rozumowanie kliniczne](9_5_rozumowanie_kliniczne.md).
+
+W badaniu Araújo i wsp. porównano obserwacje odpowiedzi podeszwowych i innych używanych w tej dziedzinie prób.⁵ Nie zawsze uzyskano dobrą zgodność obserwatorów. Wnioskiem szkoleniowym nie jest rezygnacja z badania, tylko konieczność podania, co dało się zobaczyć, czy reakcja była powtarzalna i jak odróżniono ją od ruchu obronnego. Wyniku publikacji nie przenoś na jedno ćwiczenie i nie używaj go jako wartości odcinającej konieczność skierowania.
+
+## 16.7.15. Karta sześciu obserwacji: punkt, czas i porównanie
+
+W [autorskiej karcie CSV](materialy/16_07_karta_porownania_odruchow.csv) zawarto sześć fikcyjnych rekordów, bez danych osobowych. Plik służy ćwiczeniu opisu, nie zapisywaniu danych pacjenta ani ustalaniu norm klinicznych. Układ ma średnik jako separator pól. Odłóż w karcie hipotezę o mechanizmie do ostatniej kolumny własnej notatki; w pierwszej części muszą pozostać obserwacja, warunki i ograniczenia.
+
+| Karta | Oczekiwany błąd do wychwycenia | Poprawiona decyzja szkoleniowa |
+|---|---|---|
+| R1 | Dwa podobne wyniki zapisano bez ustalenia, czy dotyczyły tej samej próby | Jeśli pozycje i warunki są porównywalne, zapisz symetrię tej pary, nie wszystkich odruchów |
+| R2 | Odpowiedź lewej strony po wzmocnieniu porównano bez zastrzeżeń z odpowiedzią prawej bez wzmocnienia | Zapisz oba warunki; ocenę symetrii metodycznej odłóż do próby w tym samym wariancie, jeśli bezpieczna |
+| R3 | Z ruchu obronnego wyprowadzono pewny wynik odpowiedzi palucha | Zapisz ruch obronny i niepewność; nie wymuszaj kolejnej próby |
+| R4 | Wynik skokowego u starszej osoby wzięto za jednoznaczne rozpoznanie | Dodaj dane o dynamice, czuciu i sprawności; nie zastępuj dalszej oceny etykietą wieku |
+| R5 | Zmianę codziennej aktywności przypisano klonusowi bez porównywalnego badania | Zapisz aktywność zgłaszaną i odrębny wynik badania; nie przeliczaj ich na siebie |
+| R6 | Planowano ukończyć odruchy po zgłoszeniu nagłej jednostronnej zmiany | Przerwij stację i zastosuj właściwą ścieżkę pomocy; zapisz czas tylko jeśli nie opóźnia działania |
+
+**Klucz do arkusza:** „porównywalne” jest odpowiedzią o warunkach, nie o stanie zdrowia. „Ograniczone” może dotyczyć drugiej strony, zmiany metody albo nieobserwowanego palucha. „Przerwij” jest decyzją dotyczącą bezpieczeństwa, nie stopniem odruchu. Jeśli uczestnik sprawnie przyporządkuje kategorię, poproś o jedno zdanie, które klinicznie nie przecenia danych i jest możliwe do wykorzystania przez kolejną osobę z zespołu.
+
+## 16.7.16. Powtórzenie praktyczne i przekazanie
+
+### Rotacja ról na trzech stanowiskach
+
+1. **Obserwator przygotowania.** Sprawdza wygodę, sposób komunikacji, uzgodniony sygnał przerwania i dostępność punktu. Nie zgaduje, co uczestnik „chciał zrobić”, lecz zapisuje konkretne zachowanie lub brak obserwacji.
+2. **Obserwator odpowiedzi.** Zauważa, czy widać skurcz, ruch stawu, podczas próby podeszwowej pozycję palucha, lub przy rytmicznej serii warunek podparcia. Kontroluje nazwanie strony. Nie przypisuje jednej przyczyny na podstawie filmu.
+3. **Osoba przekazująca wynik.** Przekazuje obserwacje w dwóch zdaniach, informuje o dynamice objawu i ograniczeniach, zaleca ocenę we właściwym trybie organizacyjnym. Nie udaje, że zna wynik niewykonanego badania.
+
+Każde stanowisko trwa tylko tyle, ile trzeba do pokazania bezpiecznych warunków. W przypadku dyskomfortu uczestnik może obserwować lub korzystać z karty. Zastąpienie roli po stronie badanego wersją tekstową nie powinno skutkować gorszą oceną kompetencji zapisu. Kryterium wprowadzenia do ćwiczenia to znajomość celu i, w pracy z drugą osobą, jej zgoda, nie gotowość do znoszenia bólu.
+
+![Trzy pola notatki o odruchu: obserwacja, porównywalność i następny krok](grafiki/16-7-trzy-pola-notatki.svg)
+
+**Wersja tekstowa:** zapisz, co i po której stronie obserwowano, następnie podaj porównywalność metody i ograniczenia, a na końcu dalszy bezpieczny krok. Kolejność zapisu nie zastępuje kolejności działań w stanie nagłym.
+
+### Trzy zdania na zakończenie
+
+„**Widziałam/em** [odruch, strona, rodzaj odpowiedzi] w warunkach [pozycja, wariant, wzmocnienie]. **Nie mogłam/em rozstrzygnąć** [konkretna część próby] z powodu [ograniczenie]. **Najważniejszy następny krok** to [bezpieczne badanie w aktualnych granicach, przekazanie lub pilna eskalacja zgodnie z kontekstem].” W rzeczywistej ocenie nagłego objawu zaczyna się od wezwania pomocy, nie od formułowania tych zdań.²
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Odruchy głębokie kończyny górnej, wersja demonstracyjna](https://neurologicexam.med.utah.edu/adult/html/motor_normal.html#04). University of Utah, NeuroLogic Examination. Wydawca opisuje wybrane odruchy i podaje własną legendę skali. Na stacji porównaj przede wszystkim sposób podparcia, obserwacji i identyczność warunków, nie przepisuj legendy do innego protokołu.
 - [Odruchy głębokie kończyny dolnej, wersja demonstracyjna](https://neurologicexam.med.utah.edu/adult/html/motor_normal.html#09). University of Utah, NeuroLogic Examination. Akademickie zestawienie odruchu kolanowego i skokowego. Polską alternatywą są tabele w 16.7.3 i 16.7.4.
 
-Oba adresy i tytuły sprawdzono 4 grudnia 2026 r. czasu polskiego. Angielski opis strony; bez potwierdzenia napisów i bez odsłuchu ani odtworzenia. Materiał zagraniczny uzupełnia, ale nie zastępuje miejscowej procedury ani recenzji klinicznej. W kursie zamieszczono linki, nie kopie wideo.
+- [Plantar Reflex – Lower extremity (próba prawidłowa)](https://neurologicexam.med.utah.edu/adult/html/motor_normal.html#10). University of Utah, NeuroLogic Examination. Strona i tytuł publikacji sprawdzone u wydawcy; w opisie wyróżnij kierunek ruchu palucha i zestaw go z następnym przykładem. Dostępność: zadanie można wykonać z tabelą 16.7.6 i polskim opisem grafiki bez oglądania. Nie przyjmować automatycznie każdego ruchu palucha jako swoistej odpowiedzi.
+- [Plantar Reflex – Lower extremity (odpowiedź nieprawidłowa)](https://neurologicexam.med.utah.edu/adult/html/motor_abnormal.html#10). University of Utah, NeuroLogic Examination. Opis wydawcy wskazuje odpowiedź wyprostną palucha po stronie prawej. Porównaj to z reakcją obronną z sytuacji ćwiczeniowej, ale nie stawiaj rozpoznania danego pacjenta na podstawie klipu. Wariant tekstowy to 16.7.6 i karta R3.
+- [Stretch or Deep Tendon Reflexes – Lower extremity (przykład nieprawidłowy)](https://neurologicexam.med.utah.edu/adult/html/motor_abnormal.html#09). University of Utah, NeuroLogic Examination. Opis wydawcy obejmuje żywy odruch kolanowy oraz klonus w przykładzie; sprawdź, czy umiesz opisać typ obserwacji i stronę bez przyjmowania skali zastosowanej w zagranicznej demonstracji. Polski wariant to 16.7.7 i karta R5.
+
+W pięciu powyższych pozycjach sprawdzono tytuły i bezpośrednie sekcje na stronie uczelni 4 grudnia 2026 r. czasu polskiego. Metadane wydawcy podają dla trzech nowych przykładów odpowiednio 31, 19 i 37 sekund; nie potwierdzono czasu odtwarzania. Pakiety do pobrania wymagają hasła od wydawcy, dlatego ich nie odtwarzano ani nie kopiowano do kursu. Wszystkie trzy zadania mają polski odpowiednik tekstowy. Angielski opis strony; bez potwierdzenia napisów i bez odsłuchu ani odtworzenia. Materiał zagraniczny uzupełnia, ale nie zastępuje miejscowej procedury ani recenzji klinicznej. W kursie zamieszczono linki, nie kopie wideo.
 
 ## Bibliografia
 

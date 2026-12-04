@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="358" viewBox="0 0 1060 358" role="img" aria-labelledby="n d">
+<title id="n">Odruch: od obserwacji do przekazania</title>
+<desc id="d">Trzy pola notatki: widoczna odpowiedź, porównywalność metody i dalszy krok. Wynik przyłóżkowy nie jest rozpoznaniem, a pilność ustala się przed zakończeniem stacji.</desc>
+<rect width="1060" height="358" rx="18" fill="#f3f5f8"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17283c">
+<text x="37" y="52" font-size="29" font-weight="700">Odruch: trzy pola użytecznej notatki</text>
+<text x="38" y="86" font-size="18">Nie zastępuj obserwacji wynikiem z innej metody ani domyślną oceną.</text>
+<rect x="34" y="112" width="312" height="135" rx="14" fill="#dfedf4" stroke="#28617e"/>
+<rect x="374" y="112" width="312" height="135" rx="14" fill="#eaf4ea" stroke="#34664c"/>
+<rect x="714" y="112" width="312" height="135" rx="14" fill="#fff1d8" stroke="#946020"/>
+<text x="53" y="155" font-size="20" font-weight="700">1. Obserwacja</text>
+<text x="53" y="191" font-size="18">Jaki odruch i która strona?</text>
+<text x="53" y="217" font-size="17">Co widać, czego nie oceniono?</text>
+<text x="393" y="155" font-size="20" font-weight="700">2. Porównywalność</text>
+<text x="393" y="191" font-size="18">Pozycja, podparcie, bodziec.</text>
+<text x="393" y="217" font-size="17">Czy użyto wzmocnienia?</text>
+<text x="732" y="155" font-size="20" font-weight="700">3. Następny krok</text>
+<text x="732" y="191" font-size="18">Uwzględnij czas i ograniczenia.</text>
+<text x="732" y="217" font-size="17">Nie wpisuj pewnej diagnozy.</text>
+<text x="37" y="311" font-size="20" font-weight="700">Gdy objaw jest alarmowy, przerwij stację i zastosuj właściwą ścieżkę pomocy.</text>
+</g>
+</svg>
