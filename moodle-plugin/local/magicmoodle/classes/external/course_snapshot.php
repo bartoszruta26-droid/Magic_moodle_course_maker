@@ -5,7 +5,11 @@ require_once($CFG->libdir . '/externallib.php');
 
 class course_snapshot extends \external_api {
     public static function execute_parameters() {
-        return new \external_function_parameters(['courseid' => new \external_value(PARAM_INT, 'Course ID')]);
+        return new \external_function_parameters([
+            'courseid' => new \external_value(PARAM_INT, 'Course ID'),
+            'aftercmid' => new \external_value(PARAM_INT, 'Cursor', VALUE_DEFAULT, 0),
+            'limit' => new \external_value(PARAM_INT, 'Maximum activities; zero uses legacy full snapshot', VALUE_DEFAULT, 0),
+        ]);
     }
 
     private static function files($contextid, $component, $area, $itemid) {
@@ -60,9 +64,14 @@ class course_snapshot extends \external_api {
         return $result;
     }
 
-    public static function execute($courseid) {
+    public static function execute($courseid, $aftercmid = 0, $limit = 0) {
         global $DB, $CFG;
-        $params = self::validate_parameters(self::execute_parameters(), ['courseid' => $courseid]);
+        $params = self::validate_parameters(self::execute_parameters(), ['courseid' => $courseid, 'aftercmid' => $aftercmid, 'limit' => $limit]);
+        $aftercmid = $params['aftercmid'];
+        $limit = $params['limit'];
+        if ($aftercmid < 0 || $limit < 0 || $limit > 100 || (!$limit && $aftercmid)) {
+            throw new \invalid_parameter_exception('Invalid snapshot page.');
+        }
         $course = get_course($params['courseid']);
         $context = \context_course::instance($course->id);
         self::validate_context($context);
@@ -73,8 +82,27 @@ class course_snapshot extends \external_api {
         foreach ($DB->get_records('course_sections', ['course' => $course->id], 'section ASC') as $section) {
             $result['sections'][] = ['id' => (int)$section->id, 'section' => (int)$section->section, 'name' => $section->name ?? ''];
         }
-        foreach (get_fast_modinfo($course)->get_cms() as $cm) {
-            if (empty($cm->deletioninprogress)) { $result['activities'][] = self::activity($cm); }
+        $cms = get_fast_modinfo($course)->get_cms();
+        ksort($cms, SORT_NUMERIC);
+        $next = null;
+        foreach ($cms as $cm) {
+            if (!empty($cm->deletioninprogress) || $cm->id <= $aftercmid) { continue; }
+            if ($limit && count($result['activities']) >= $limit) {
+                $next = $result['activities'][count($result['activities']) - 1]['cmid'];
+                break;
+            }
+            $result['activities'][] = self::activity($cm);
+            if ($limit && strlen(json_encode($result, JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR)) > 4 * 1024 * 1024) {
+                array_pop($result['activities']);
+                if (!$result['activities']) {
+                    throw new \invalid_parameter_exception('A single activity exceeds snapshot page capacity.');
+                }
+                $next = $result['activities'][count($result['activities']) - 1]['cmid'];
+                break;
+            }
+        }
+        if ($limit) {
+            $result['next_aftercmid'] = $next;
         }
         $json = json_encode($result, JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR);
         if (strlen($json) > 5 * 1024 * 1024) {
