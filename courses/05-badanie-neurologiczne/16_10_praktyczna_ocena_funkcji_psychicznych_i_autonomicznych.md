@@ -112,6 +112,12 @@ Na kursie korzystaj z przygotowanych liczb. W praktyce klinicznej uprawniony bad
 | C: pozornie prawidłowe liczby | 127/75, tętno 73 | 123/74, tętno 79 | 125/76, tętno 78 | dostępne odczyty nie wykazały progowego spadku; objaw w pierwszych sekundach nie został uchwycony |
 | D: inna pozycja wyjściowa | 136/83 siedząc | 115/74, tętno 78 | nie wykonano | odnotować różnicę w tej próbie, bez udawania standardowego porównania leżenie–stanie |
 
+![Trzy punkty czasowe w próbie ortostatycznej oraz ścieżka przerwania i zapisu brakującego odczytu.](assets/16_10_ortostaza_os_czasu.svg)
+
+**Opis grafiki.** W pomiarze planowym punktem porównania jest leżenie po okresie odpoczynku. Odczyty stojąc mają osobne czasy i warunki. Kiedy próba staje się niebezpieczna lub źle tolerowana, właściwy wynik dydaktyczny to jawnie udokumentowane przerwanie, a nie oszacowane ciśnienie.
+
+**Praca z tabelą:** pobierz [fikcyjne dane CSV](materialy/16_10_ortostaza_przypadki.csv). Czas w wierszach leżenia i siedzenia oznacza okres od przyjęcia tej pozycji; czas stania liczony jest od uzyskania pionu. Wiersze „planowany” nie opisują czasu wystąpienia objawu i nie zawierają wyniku. Nie przeliczaj pustych pól na zera. Sprawdź najpierw przypadek A: w trzeciej minucie zmiana wynosi −22/−7 mm Hg wobec leżenia, a nie +2/−1 wobec pierwszej minuty. Potem uzasadnij, dlaczego w C poprawne rachunki nie odpowiadają jeszcze na pytanie o pierwsze sekundy. W D da się policzyć różnicę w odczytach, ale na tej podstawie nie wolno przepisać wniosku z A.
+
 Stanowisko AHA przedstawia klasyczną definicję utrzymanego spadku skurczowego o co najmniej 20 mm Hg lub rozkurczowego o co najmniej 10 mm Hg w ciągu trzech minut od wstania.⁶ STEADI używa ponadto dolegliwości ortostatycznych jako sygnału nieprawidłowości w przesiewie ryzyka upadku.⁸ Dodatni sygnał w przesiewie i rozpoznanie kliniczne nie są zamienne. Wzrost tętna jest obserwacją; nie rozpoznawaj po prostej regule z kursu neurogenności, szczególnie wobec arytmii, stymulacji serca lub leków wpływających na rytm.⁶ ⁷
 
 ## 16.10.7. Mikcja i defekacja: najpierw oś czasu i wpływ na funkcję
