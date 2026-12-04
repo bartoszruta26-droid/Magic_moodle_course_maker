@@ -34,3 +34,11 @@ Category 2 is an example, not a verified target. Source SHA is an explicit prove
 ## Known open work
 
 Parser adapters for naturopathy and catechesis; authoritative stable source IDs; safe media rendering and link resolution; native MBZ builder; browser state machine; secure REST connection; server-side reconciliation after lost response; complete pilot on matching Moodle version. The current pipeline prepares only and requires a separate authorized deployment. 
+
+## Scoped course preparation
+
+The importer now recognizes medical headings, catechesis chapter/subchapter headings, and the naturopathy module catalogue with detailed topic lists. Undeveloped naturopathy modules are reported as missing outlines, not completed content. Use repeated `--module N` to select a distinct part, with a unique shortname; the report records selected and omitted modules. The complete outline remains in `course.md`, separately from the compact Moodle description. The REST planner supports at most 52 teaching modules per draft. A partial scope is not a full-course release.
+
+## Isolated full MBZ integration gate
+
+The feature branch runs a Moodle 4.1 native backup/restore test for a hidden synthetic course using the existing companion adapters **only inside disposable CI**. The fixture checks two Book chapters, embedded file bytes, a separate Resource, two Quiz slots and grade metadata; it repeats creation with returned mappings before backup to test identity preservation. It does not test a browser session, a student attempt, or any production Moodle. Treat the gate as unverified until a successful CI log on the exact commit records `MBZ_ROUNDTRIP_VERIFIED`.

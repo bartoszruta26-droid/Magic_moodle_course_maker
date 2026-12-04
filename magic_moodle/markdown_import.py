@@ -112,7 +112,7 @@ def _parse_naturopathy(outline: str) -> list[dict]:
         if match and detail is not None:
             if int(match[1]) != detail or int(match[2]) == 0:
                 raise MarkdownImportError(f"Nieprawidłowa hierarchia naturopatii: {line}")
-            title = re.sub(r"\\[([^\\]]+)\\]\\([^)]*\\)", r"\\1", match[3]).split(" — ", 1)[0].strip()
+            title = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", match[3]).split(" — ", 1)[0].strip()
             modules[detail]["topics"].append({"number": f"{detail}.{int(match[2])}", "title": title})
     for module in modules.values():
         if not module["topics"]:
