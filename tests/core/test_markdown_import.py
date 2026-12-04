@@ -233,3 +233,26 @@ def test_import_setext_chapters_survive_load_and_local_json_manifest(tmp_path):
     book = course_manifest(loaded)["sections"][0]["activities"][0]
     assert [x["title"] for x in book["resource"]["chapters"]] == ["1.1. Anatomia", "Podstawy", "Powtórzenie"]
     assert report["missing_topics"][0]["topic"] == "1.2"
+
+
+def test_outline_uses_setext_modules_and_normalizes_atx_closers(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "# Test\n\n"
+        "## Moduł 1. Pierwszy ##\n\n### 1.1. Anatomia ###\n\n"
+        "> Moduł 8. Przykład\n> -----------------\n\n"
+        "```md\nModuł 9. Przykład\n-----------------\n```\n\n"
+        "Moduł 2. Drugi\n--------------\n\n### 2.1. Powtórzenie ####\n",
+        encoding="utf-8",
+    )
+    (source.parent / "2_1_powtorzenie.md").write_text("Powtórka.\n", encoding="utf-8")
+    modules = parse_outline(source)
+    assert [(m.number, m.title) for m in modules] == [(1, "Pierwszy"), (2, "Drugi")]
+    assert [(t.number, t.title) for m in modules for t in m.topics] == [
+        ("1.1", "Anatomia"), ("2.1", "Powtórzenie")
+    ]
+    destination = tmp_path / "setext-modules"
+    result = import_markdown_course(source, destination)
+    assert result["activities_created"] == 2
+    assert result["missing_topics"] == []
+    assert load_course(destination).section_count == 2

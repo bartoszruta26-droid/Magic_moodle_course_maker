@@ -14,8 +14,8 @@ import yaml
 from markdown_it import MarkdownIt
 
 
-MODULE_RE = re.compile(r"^##\s+Moduł\s+(\d+)\.\s*(.+?)\s*$", re.IGNORECASE)
-TOPIC_RE = re.compile(r"^###\s+(\d+)\.(\d+)\.\s*(.+?)\s*$")
+MODULE_RE = re.compile(r"^Moduł\s+(\d+)\.\s*(.+?)\s*$", re.IGNORECASE)
+TOPIC_RE = re.compile(r"^(\d+)\.(\d+)\.\s*(.+?)\s*$")
 SOURCE_RE = re.compile(r"^(\d+)_(\d+)_.*\.md$", re.IGNORECASE)
 MAX_SOURCE_BYTES = 10 * 1024 * 1024
 
@@ -59,8 +59,8 @@ def _source_lines(text: str) -> list[str]:
     return re.split(r"(?<=\n)|(?<=\r)(?!\n)", text)
 
 
-def _top_level_headings(markdown_text: str) -> Iterator[tuple[int, str, str, str]]:
-    """Yield source line, semantic tag, markup and title for top-level headings."""
+def _top_level_headings(markdown_text: str) -> Iterator[tuple[int, str, str]]:
+    """Yield source line, semantic tag and title for top-level headings."""
     tokens = MarkdownIt("commonmark").parse(markdown_text)
     for index, token in enumerate(tokens):
         if (
@@ -69,7 +69,7 @@ def _top_level_headings(markdown_text: str) -> Iterator[tuple[int, str, str, str
             and token.map is not None
         ):
             title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", tokens[index + 1].content)
-            yield token.map[0], token.tag, token.markup, title
+            yield token.map[0], token.tag, title
 
 
 def parse_outline(source: Path) -> tuple[Module, ...]:
@@ -78,12 +78,8 @@ def parse_outline(source: Path) -> tuple[Module, ...]:
     modules: list[dict] = []
     current_module: dict | None = None
 
-    outline_lines = _source_lines(outline)
-    for index, _, marker, _ in _top_level_headings(outline):
-        if not marker.startswith("#"):
-            continue
-        line = outline_lines[index].strip()
-        module_match = MODULE_RE.match(line) if marker == "##" else None
+    for _, tag, title in _top_level_headings(outline):
+        module_match = MODULE_RE.match(title) if tag == "h2" else None
         if module_match:
             current_module = {
                 "number": int(module_match.group(1)),
@@ -93,7 +89,7 @@ def parse_outline(source: Path) -> tuple[Module, ...]:
             modules.append(current_module)
             continue
 
-        topic_match = TOPIC_RE.match(line) if marker == "###" else None
+        topic_match = TOPIC_RE.match(title) if tag == "h3" else None
         if topic_match and current_module is not None:
             module_number = int(topic_match.group(1))
             if module_number != current_module["number"]:
@@ -107,7 +103,7 @@ def parse_outline(source: Path) -> tuple[Module, ...]:
             })
 
     if not modules:
-        raise MarkdownImportError("Nie znaleziono nagłówków '## Moduł N.' w konspekcie.")
+        raise MarkdownImportError("Nie znaleziono nagłówków H2 „Moduł N.” w konspekcie (ATX lub Setext).")
     if not any(module["topics"] for module in modules):
         raise MarkdownImportError("Konspekt nie zawiera tematów w formacie '### N.N. Tytuł'.")
 
@@ -151,7 +147,7 @@ def split_markdown_chapters(markdown_text: str, root_title: str) -> list[tuple[s
     lines = _source_lines(markdown_text)
     boundaries = [
         (index, title)
-        for index, tag, _, title in _top_level_headings(markdown_text)
+        for index, tag, title in _top_level_headings(markdown_text)
         if tag == "h2" and title
     ]
     if not boundaries:
