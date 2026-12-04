@@ -358,6 +358,34 @@ KKK 1345 przywołuje *Pierwszą Apologię* Justyna jako wczesne świadectwo; poc
 
 Leon XIV w audiencji z 28 stycznia 2026 r. objaśnia jedność depozytu i związek Pisma z Tradycją, odsyłając do *Dei Verbum* nr 8–10.³³ Wybierz [nagranie pełnej audiencji Vatican News](https://www.youtube.com/watch?v=EV9bhDZLA7E) albo [polski tekst audiencji Stolicy Apostolskiej](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260128-udienza-generale.html).³³ ³⁴ W obu wariantach odpowiedz: jaką różnicę w sposobie przekazu omawia audiencja i dlaczego służba wyjaśniania nie czyni z Magisterium dodatkowego źródła? Polski tekst stanowi równoważny materiał do zadania o wypowiedzi, nie transkrypcję wszystkich części nagrania. Dla filmu 4 grudnia 2026 r. odczytano tytuł i kanał z metadanych YouTube; odtwarzanie, napisy i język całej ścieżki pozostają niepotwierdzone. Nie przypisujemy nagraniu niezweryfikowanego czasu fragmentu.
 
+## 16. Od Objawienia do lektury: trzy pytania, trzy punkty odniesienia
+
+### 16.1. Nie każdej odpowiedzi szuka się w tym samym fragmencie
+
+W *Dei Verbum* nr 2 pytanie brzmi, kto się objawia i jaki ma to cel. Sobór łączy czyny i słowa w historii zbawienia i wskazuje Chrystusa jako Pośrednika i pełnię Objawienia. Nr 7–10 odpowiadają na inne pytanie: jak to, co przekazano, dociera w Kościele do kolejnych pokoleń. Nr 11–13 pozwalają przejść do natchnienia i do odpowiedzialnej lektury ludzkich słów tekstu.¹ Konstrukcja katechezy może korzystać ze wszystkich trzech zagadnień, ale nie wystarczy przypisać jednego ogólnego hasła do każdego z nich.
+
+Leon XIV omawia te różne akcenty w kolejnych audiencjach: 21 stycznia (Chrystus objawia Ojca), 28 stycznia (Pismo i Tradycja w jednym depozycie) i 4 lutego 2026 r. (słowo wyrażone w ludzkim języku).³³ ³⁵ ³⁷ Nie są to trzy niezależne świadectwa historyczne o pierwszych wiekach. Są to trzy współczesne wypowiedzi jednego autora, w tym samym cyklu, do trzech problemów. Najpierw wskaż punkt dokumentu soborowego, potem odróżnij jego objaśnienie w audiencji od własnego przykładu lub skrótu.
+
+| Pytanie kursanta | Punkt, od którego zacząć | Przykład pomylenia pytań |
+|---|---|---|
+| „Dlaczego mówimy o Chrystusie jako pełni Objawienia, a nie tylko jako posłańcu?” | *Dei Verbum* 2 i polski tekst audiencji z 21 stycznia | Wywiedzenie odpowiedzi wyłącznie z opisu, kto przechowuje i wyjaśnia depozyt |
+| „Czym różni się przekaz Tradycji od spisania słowa i czemu nie ma dwóch sprzecznych depozytów?” | *Dei Verbum* 7–10 i polski tekst audiencji z 28 stycznia | Traktowanie rozwoju rozumienia jako dodawania nowego Objawienia |
+| „Czemu trzeba badać kontekst i sposób wypowiadania się autora natchnionego?” | *Dei Verbum* 11–13, zwłaszcza 12, i polski tekst audiencji z 4 lutego | Uzależnienie natchnienia od tego, czy tekst ma cechy współczesnego raportu |
+
+### 16.2. Dwie nowe ścieżki pracy i alternatywy tekstowe
+
+**Spotkanie A: Jezus Chrystus Objawicielem Ojca.** [Audiencja 21 stycznia 2026 r., nagranie Vatican News](https://www.youtube.com/watch?v=p2eg8Z9-v2k) albo [polski tekst Stolicy Apostolskiej](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260121-udienza-generale.html).³⁵ ³⁶ Porównaj odwołanie do J 14,6–9 z *Dei Verbum* 2. W jednym zdaniu wyjaśnij różnicę między przekazaniem informacji o osobie a objawieniem siebie w relacji, której dotyczy tekst. W drugim zdaniu wskaż, w którym miejscu rozpoczyna się Twój przykład dydaktyczny. Klucz: punkt soborowy łączy samoudzielenie Boga, Chrystusa i zaproszenie do wspólnoty; analogia codzienna nie jest dowodem historycznym ani definicją dokumentu.
+
+**Spotkanie B: słowo Boże w ludzkich słowach.** [Audiencja 4 lutego 2026 r., nagranie Vatican News](https://www.youtube.com/watch?v=sVh_k4D4ECU) albo [polski tekst Stolicy Apostolskiej](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260204-udienza-generale.html).³⁷ ³⁸ Zestaw, co audiencja mówi o ludzkim autorstwie, z pytaniem *Dei Verbum* 12 o zamysł autora i sposób wyrażenia treści. Nie przeciwstawiaj działania Boga i rzeczywistej pracy autora jak dwóch konkurencyjnych przyczyn.³⁷ Bez filmu wykonaj identyczne zadanie z polską publikacją i ustępem soborowym. Osobę korzystającą z tekstu oceniaj według tych samych kryteriów; nie wymagaj od niej wpisania znacznika czasu nagrania.
+
+Oba adresy wideo odsyłają do odrębnych audiencji. Dla każdej 4.12.2026 r. oEmbed zwrócił tytuł i kanał Vatican News. Angielskie określenie wydarzenia w tytule nie poświadcza języka ścieżki. Nie potwierdzono odtwarzania, napisów ani licencji na ponowne użycie. Polskie publikacje odpowiadają zadaniom o wypowiedziach, ale nie są transkrypcjami wszystkich części audiencji i nie są dodatkowymi filmami.
+
+### 16.3. Przypadek: jedno hasło użyte do trzech twierdzeń
+
+W przygotowanej zapowiedzi spotkania autor podpisał trzy slajdy jednym hasłem „o Piśmie i Tradycji”, a nie wskazał numerów dokumentów. W pierwszym slajdzie objaśnia objawienie Ojca w Chrystusie, w drugim relację Pisma i Tradycji, w trzecim traktuje biblijną formę literacką, jakby była przeszkodą dla natchnienia. Uczestnik kursu nie musi redagować całej prezentacji. Wystarczy rozdzielić trzy tezy, przypisać właściwe punkty *Dei Verbum*, a ostatnią poprawić w świetle nr 11–13. Wskaż granicę: wykładnia tekstu wymaga uwzględnienia gatunku i kontekstu, ale sam wybór gatunku nie rozstrzyga wszystkich sporów o sens danego fragmentu.
+
+**Rubryka (0–4):** punkt za poprawne rozróżnienie trzech problemów, punkt za dopasowanie źródeł, punkt za zachowanie różnicy między dokumentem i jego objaśnieniem, punkt za równoważność zadania bez odtwarzacza. Nie przyznawaj punktu za samą liczbę odsyłaczy ani za dwa warianty językowe jednego filmu. Nie oceniaj osobistej deklaracji wiary uczestnika.
+
 ## Sprawdzenie wiedzy
 
 [20 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
@@ -398,3 +426,7 @@ Leon XIV w audiencji z 28 stycznia 2026 r. objaśnia jedność depozytu i związ
 32. Kościół katolicki. Katechizm Kościoła Katolickiego: The Liturgical Celebration of the Eucharist, nr 1345–1347 [Internet]. Watykan [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/iv_the_liturgical_celebration_of_the_eucharist.index.html.
 33. Leon XIV. Jeden święty depozyt. Związek między Pismem Świętym a Tradycją: audiencja generalna [Internet]. Watykan; 2026 sty 28 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260128-udienza-generale.html.
 34. Vatican News. January 28, 2026 General Audience- Pope Leo XIV [wideo w Internecie]. YouTube; 2026 sty 28 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=EV9bhDZLA7E.
+35. Leon XIV. Jezus Chrystus Objawicielem Ojca: audiencja generalna [Internet]. Watykan; 2026 sty 21 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260121-udienza-generale.html.
+36. Vatican News. January 21, 2026 General Audience- Pope Leo XIV [wideo w Internecie]. YouTube; 2026 sty 21 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=p2eg8Z9-v2k.
+37. Leon XIV. Pismo Święte: Słowo Boże wyrażone ludzkimi słowami: audiencja generalna [Internet]. Watykan; 2026 lut 4 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260204-udienza-generale.html.
+38. Vatican News. February 04, 2026 General Audience - Pope Leo XIV [wideo w Internecie]. YouTube; 2026 lut 4 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=sVh_k4D4ECU.
