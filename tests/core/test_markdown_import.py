@@ -256,3 +256,51 @@ def test_outline_uses_setext_modules_and_normalizes_atx_closers(tmp_path):
     assert result["activities_created"] == 2
     assert result["missing_topics"] == []
     assert load_course(destination).section_count == 2
+
+
+@pytest.mark.parametrize(
+    ("heading", "expected"),
+    [
+        ("### 1.1. Lekcja bez rodzica", r"Wiersz 3: temat 1\.1.*nie ma nadrzędnego modułu"),
+        ("## 1.1. Temat poziomu drugiego", r"Wiersz 3: temat 1\.1.*H3"),
+        ("1.1. Temat podkreślony\n----------------------", r"Wiersz 3: temat 1\.1.*H3"),
+    ],
+)
+def test_outline_rejects_lost_numbered_topics_before_writing(tmp_path, heading, expected):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "# Kurs testowy\n\n"
+        + heading + "\n\n## Moduł 1. Wstęp\n\n### 1.2. Poprawny temat\n",
+        encoding="utf-8",
+    )
+    target = tmp_path / "incomplete-import"
+    with pytest.raises(MarkdownImportError, match=expected):
+        import_markdown_course(source, target)
+    assert not target.exists()
+
+
+def test_outline_refuses_duplicate_module_ids_before_writing(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "# Kurs testowy\n\n## Moduł 1. Pierwszy\n\n### 1.1. Anatomia\n\n"
+        "Moduł 01. Drugi\n----------------\n\n### 1.2. Fizjologia\n",
+        encoding="utf-8",
+    )
+    target = tmp_path / "ambiguous-module-id"
+    with pytest.raises(MarkdownImportError, match=r"Wiersz 7: powtórzony numer modułu 1"):
+        import_markdown_course(source, target)
+    assert not target.exists()
+
+
+def test_outline_preserves_lower_headings_and_literal_examples(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "# Kurs testowy\n\n> ### 1.9. Przykład\n\n"
+        "## Moduł 1. Pierwszy\n\n### 1.1. Anatomia\n\n"
+        "#### 1.9. Sekcja wewnętrzna\n",
+        encoding="utf-8",
+    )
+    target = tmp_path / "valid-outline"
+    report = import_markdown_course(source, target)
+    assert report["activities_created"] == 1
+    assert report["missing_topics"] == []

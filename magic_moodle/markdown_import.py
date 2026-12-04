@@ -77,20 +77,30 @@ def parse_outline(source: Path) -> tuple[Module, ...]:
     outline = _read_source(source)
     modules: list[dict] = []
     current_module: dict | None = None
+    seen_module_numbers: set[int] = set()
 
-    for _, tag, title in _top_level_headings(outline):
+    for index, tag, title in _top_level_headings(outline):
         module_match = MODULE_RE.match(title) if tag == "h2" else None
         if module_match:
+            number = int(module_match.group(1))
+            if number in seen_module_numbers:
+                raise MarkdownImportError(f"Wiersz {index + 1}: powtórzony numer modułu {number}.")
+            seen_module_numbers.add(number)
             current_module = {
-                "number": int(module_match.group(1)),
+                "number": number,
                 "title": module_match.group(2).strip(),
                 "topics": [],
             }
             modules.append(current_module)
             continue
 
-        topic_match = TOPIC_RE.match(title) if tag == "h3" else None
-        if topic_match and current_module is not None:
+        topic_match = TOPIC_RE.match(title) if tag in {"h2", "h3"} else None
+        if topic_match:
+            topic_number = f"{topic_match.group(1)}.{topic_match.group(2)}"
+            if tag != "h3":
+                raise MarkdownImportError(f"Wiersz {index + 1}: temat {topic_number} wymaga nagłówka H3.")
+            if current_module is None:
+                raise MarkdownImportError(f"Wiersz {index + 1}: temat {topic_number} nie ma nadrzędnego modułu.")
             module_number = int(topic_match.group(1))
             if module_number != current_module["number"]:
                 raise MarkdownImportError(
