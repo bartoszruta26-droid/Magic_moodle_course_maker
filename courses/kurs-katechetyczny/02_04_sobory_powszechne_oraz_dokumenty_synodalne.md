@@ -229,3 +229,66 @@ Katolickie Kościoły wschodnie nie są opisywane przez zastąpienie słowa „d
 
 Prowadzący przedstawia plik zatytułowany „Statut synodalny” i proponuje zmienić zasady każdej parafii. W pierwszej wersji plik jest relacją z prac komisji, w drugiej aktem promulgowanym w określonej diecezji. Klucz: w pierwszej wersji należy zatrzymać wniosek i odszukać dokument; w drugiej ustalić adresata, właściwość, ograniczenia i czas; nie wystarcza udostępnienie pliku w innej jednostce. Jeżeli chcemy wykorzystać rozwiązanie jako inspirację, podpisujemy „przykład z określonej diecezji” i nie stosujemy wobec nikogo wymagań lub sankcji bez właściwej podstawy. Dodaj do karty osobne pola „może zainspirować” oraz „ustanawia obowiązek tutaj”, żeby uczestnik nie mylił dwóch poprawnych, ale różnych wniosków.
 
+## 10. Od wskazania do zastosowania w parafii
+
+### 10.1. Studium wdrożeniowe: konsultacja o dostępności spotkań
+
+Fikcyjna parafia odnotowuje, że dotychczasowe godziny spotkań wykluczają część osób pracujących na zmiany, a publikowane materiały nie są dostępne dla części osób używających czytnika ekranu. Zespół katechetów zaprasza do dobrowolnego zebrania propozycji dotyczących godzin i form materiałów. Uczestnik może udzielić odpowiedzi pisemnej, ustnej, anonimowej tam, gdzie jest to możliwe, albo nie udzielać odpowiedzi. Dokumentujemy ustalone potrzeby i możliwe rozwiązania, nie przekonania religijne konkretnych osób. Propozycja dodatkowego terminu nie zmienia doktryny, normy przyjęcia sakramentu ani struktury miejscowej władzy. To, że uzasadnienie nawiązuje do wskazań dokumentu synodalnego, nie nadaje harmonogramowi zajęć rangi sankcji.
+
+Wstępny raport ma trzy zdania. „Zaobserwowano niedostępność jednego czasu i jednego formatu; dane są częściowe, bo nie wszyscy byli obecni. Proponujemy drugi termin i czytelny tekst. Do uzgodnienia z osobą kompetentną przed wprowadzeniem”. Osoba właściwa decyduje według reguł miejscowych, a zespół niewydający aktów przedstawia warunki działania i test po wdrożeniu. Jeżeli w sprawie prawo wymaga opinii albo zgody, nie zastępujemy jej ankietą. Jeżeli nie jest to akt prawny, nadal zachowujemy datę przyjęcia propozycji, jednostkę odpowiedzialną i sposób oceny po okresie próbnym. Nr 90–92 dokumentu synodalnego pomaga rozróżnić dochodzenie do decyzji i jej podjęcie, zaś nota papieska opisuje recepcję wskazań z zachowaniem mediacji prawa i miejscowego rozeznawania.¹⁷⁻¹⁸
+
+| Głos w konsultacji | Zapis do noty | Dlaczego tak, a nie inaczej |
+|---|---|---|
+| „Nie mogę uczestniczyć wieczorem” | Bariery czasu dotyczą części zgłaszających; potrzebny alternatywny termin | Nie dowodzi to poparcia dla jednej godziny we wszystkich wspólnotach |
+| „Treść PDF nie działa z moim czytnikiem” | Zgłoszenie dostępności, osobny test tekstu, właściciel poprawki | Nie wymaga podawania rozpoznania ani danych medycznych |
+| „Nie wszyscy chcą innej nazwy zajęć” | Istnieją różne opinie; pytanie, jaki cel spełnia nazwa | Nie zamieniaj różnicy w oskarżenie o brak wiary |
+| „Synod rozstrzygnął to za nas” | Źródło i numer; osobno lokalny organ i warunek zastosowania | Brak wskazania nie jest dowodem powszechnego albo miejscowego obowiązku |
+| „Ma to być wprowadzone jutro dla wszystkich” | Data ustalenia, podmiot, forma i odbiorcy po sprawdzeniu warunków | Nie mieszaj planowanego terminu z przyjętym aktem |
+
+### 10.2. Schemat: decyzja organizacyjna, odpowiedzialność i ponowna ocena
+
+```mermaid
+flowchart TD
+    A["Ustal pytanie i właściwą wspólnotę"] --> B["Zbierz dobrowolne wypowiedzi i zachowaj ich ograniczenia"]
+    B --> C["Sprawdź źródło, normę i kompetencję"]
+    C --> D{"Czy istnieje odrębny wymagany akt lub zgoda?"}
+    D -->|Tak albo brak pewności| E["Ustal właściwy tryb, nie oznaczaj projektu jako obowiązującego"]
+    D -->|Nie| F["Przekaż propozycję odpowiedzialnemu za organizację"]
+    E --> G["Zapisz datę, podstawę i zakres po potwierdzeniu decyzji"]
+    F --> G
+    G --> H["Ogłoś tylko uzgodnioną zmianę oraz sposób sprawdzenia"]
+    H --> I["Przegląd skutków i ewentualna korekta"]
+```
+
+Wariant dla osoby korzystającej wyłącznie z tekstu: przed wdrażaniem trzeba ustalić właściwą wspólnotę i zakres, zebrać dobrowolne informacje i ustalić, czy wymagane są dalsze akty. Dopiero po potwierdzeniu decyzji opisuje się jej datę, podstawę, zakres, kanał komunikacji i ponowną ocenę skutków. Jeżeli okoliczność się zmienia, nie nadpisuj pierwotnego protokołu tak, by nie dało się ustalić, jakie opinie i ograniczenia były znane. W samym schemacie słowo „ogłoś” oznacza poinformowanie o uzgodnionym rozwiązaniu organizacyjnym, nie techniczny akt promulgacji prawa.
+
+### 10.3. Wzór krótkiej noty bez fikcyjnego prawa
+
+> **Sprawa:** dostępna forma materiałów na zajęciach parafialnych (przykład). **Co mówi źródło:** dokument synodalny opisuje powiązanie konsultacji z decyzją i dalszym wdrożeniem (nr 90–92), a nie ustanawia treści naszej lokalnej instrukcji technicznej. **Co zrobiono:** wstępnie zebrano propozycje, bez żądania ujawniania prywatnych danych lub poglądów; przedłożono wariant tekstowy i dwie pory spotkań. **Kto podejmuje decyzję:** osoba właściwa do organizacji według miejscowych zasad; jeśli potrzebny jest odrębny akt, trzeba go uzyskać. **Granica:** informacja o konsultacji nie jest informacją o wyniku ani regulaminem.
+
+Przy ocenie noty spytaj, czy czytelnik jest w stanie rozpoznać, które zdanie jest opisem nauczania lub wskazania, które opisuje działanie parafii, a które mówi o warunku. Na drugim spotkaniu można porównać, czy odsetek odpowiedzi był podobny w dwóch formach komunikacji, ale nie wystawiać oceny wierze poszczególnych osób. Ustal bezpieczny sposób zgłoszenia błędu źródła i przygotuj tekst możliwy do wykorzystania bez konta w zewnętrznym serwisie. Zajęcia mają ułatwiać przygotowanie i zaufanie, nie monitorować przekonań.
+
+## 11. Pracownia porównawcza: metryki, wersje, cytaty i korekty
+
+### 11.1. Identyfikator dokumentu przed cytatem
+
+Metryka źródła składa się z sześciu pól: tytuł, wystawca lub zgromadzenie, rodzaj i etap, data dokumentu osobno od daty strony, identyfikator fragmentu i zakres dalszego wykorzystania. Jeżeli posługujesz się przekładem, dodaj język i informację o wydaniu, które czytasz. Jeżeli relacja ma zasięg ogólny, nie przypisuj jej zakresu prawnego; materiał pomocniczy może udostępnić tekst, ale nie czyni z siebie jego źródła. Gdy w źródłach urzędowych widzisz tytuł w innym języku, zachowaj oryginalną nazwę i dodaj jasne tłumaczenie. Nie dopisuj cyfr przy paragrafie, jeżeli tekst ich nie ma. Cytat z przemówienia papieskiego, który opisuje przeżycie, może ilustrować sposób, w jaki mówca rozumie decyzję, ale nie zastąpi zatwierdzonego dokumentu końcowego, a relacja prasowa nie zastąpi przemówienia.
+
+| Kolumna w karcie | Wypełnienie przykładowe | Kontrola niezależna |
+|---|---|---|
+| Akt i numer | *Episcopalis communio*, art. 18 § 1 | Osoba czytająca znajduje właściwy przepis a nie tak samo numerowany paragraf w innym dokumencie |
+| Etap i odpowiedzialność | Przedstawienie po aprobacie członków; odrębna decyzja papieża | Czy zapis rozróżnia członków, Biskupa Rzymskiego i wydawcę relacji? |
+| Wersja i język | Oficjalny tekst polski; odczytano art. 18 wraz z kontekstem | Jeżeli wątpliwość dotyczy przekładu, porównać ze źródłem urzędowym w innym języku |
+| Ocena zdania | „Zgromadzenie głosowało” to informacja o etapie, nie poświadczenie aktu wykonawczego | Odszukać osobne źródło dla skutku prawnego lub magisterialnego |
+| Zakres użycia w zajęciach | Przykład odróżnienia etapów, nie instrukcja stosowania indywidualnych przepisów | Czy nie obiecano uczestnikom np. nowej praktyki wynikającej tylko z ćwiczenia? |
+
+Do ćwiczeń służy [karta pochodzenia aktu (CSV)](assets/02_04_karta_pochodzenia_aktu.csv). Osiem przykładowych wierszy to tekst zarządczy do oceny źródła, nie rejestr prawdziwych decyzji. Otwórz jako UTF-8 z przecinkiem.
+
+### 11.2. Przypadek ósmy: dwie wersje cytatu, żadnego wspólnego numeru
+
+W edytowanej lekcji są dwie wersje notatki. Jedna oddaje szybki przekład relacji „każdy ma prawo głosować”, a druga cytuje fragment prawa z różnych zasad odnoszących się do biskupów i osób zaproszonych. Uczestnik ma usunąć domysł o wspólnej kompetencji, podać dwa źródła i zachować ich zakres. W przypadku wątpliwego przekładu oznacz „parafraza robocza”, nie przedstawiaj go w cudzysłowie jako zatwierdzonego brzmienia. Poprawiona nota podaje użyty tekst i etap, a potem oddzielnie znaczenie dla ucznia. Nie trzeba publikować pliku tego samego dnia, jeżeli wciąż to nie jest potwierdzone.
+
+### 11.3. Test korekty po publikacji
+
+Ćwiczebna grupa zauważa, że w PDF wczoraj udostępniono zły rok dokumentu i pomylono autora tekstu. Poprawka powinna być możliwa do skontrolowania bez odnajdywania prywatnego wątku: zapisz datę korekty, które pola się zmieniły, dowód zmiany i co odbiorca powinien dziś wykorzystać. Nie zmieniaj daty samego dokumentu na dzień edycji zajęć. Jeśli błąd polegał na ogłoszeniu nieistniejącego obowiązku, samo poprawienie przecinka nie wystarczy: nazwij pomyłkę i zmień działanie wobec uczestnika, który zgodnie z błędną instrukcją miałby coś zrobić lub czegoś zaniechać. Nie publikuj prywatnej wypowiedzi osoby, która zgłosiła błąd, bez właściwej podstawy i zgody.
+

@@ -1,0 +1,9 @@
+id,zgromadzenie,lub_zrodlo,gatunek,co_potwierdzic,granica
+C01,Sobór powszechny,KPK kan. 341 § 1,dekret,zatwierdzenie i promulgacja,odczytac adresata i tresc
+C02,Synod Biskupów,Episcopalis communio art. 18 § 1,dokument końcowy,wyrazne zatwierdzenie wedlug zrodla,nie mylic z sama publikacja
+C03,Synod Biskupów,Episcopalis communio art. 18 § 2,dokument po przyznaniu wladzy rozstrzygania,potwierdzenie i promulgacja,sprawdzic uprzedni mandat
+C04,Synod diecezjalny,KPK kan. 466,dekret biskupa diecezjalnego,podpis i ogloszenie przez biskupa,ustalic terytorium i wersje
+C05,Sobór partykularny,KPK kan. 445–446,dekret partykularny,zbadanie przed promulgacja,ustalic termin i terytorium
+C06,Archiwum synodalne,Instrumentum laboris 2024,tekst roboczy,nie jest samodzielna zmiana prawa,sprawdzic oddzielnie akt koncowy
+C07,Swiadectwo wideo,material zmienny wg rozdzialu,wywiad lub relacja,tytul wydawca i stan weryfikacji,nie przypisywac rangi dekretu
+C08,Inna tradycja,deklaracja 1973,dialog i wspolne wyznanie,ustalic strony i temat,nie utozsamiac z pelna komunia
