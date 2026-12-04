@@ -1,30 +1,34 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-04T02:30Z",
+  "lastUpdatedUtc": "2026-12-04T03:30Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "303c175ae1dea45b1155fe6bfe04bad3ef62175e",
+  "verifiedContentHead": "3fb4de4ddb13019a2d51234b38c7d9a0c98b0e49",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.39.5-7",
     "budgetMinutes": 30,
+    "target": 12,
+    "nextTarget": 12,
+    "baseline": "3bbbbe5c07162e1b732be6933cc94e9ab23ea915",
+    "baselineCi": "5/5 success",
+    "mediaMetadataVerified": 3,
+    "mediaNewFromMetadata": 2,
     "giftValidatedNew": 8,
-    "giftUnchangedBaseline": 56,
-    "mediaMetadataVerified": 1,
-    "mediaNewFromMetadata": 1,
+    "giftValidatedBankTotal": 72,
     "htmlValidatedLessons": [
       "2.3"
     ],
     "svgRendered": 1,
-    "moodleImport": "not run",
-    "baseline": "6b1f4addf5dede0de718c898f2854799c7f6b90a"
+    "mermaid": "3 structure only",
+    "moodleImport": "not run"
   },
   "next": [
     {
-      "id": "KAT-02-03-DRAFT",
+      "id": "KAT-02-03-MEDIA-REVIEW",
       "state": "READY",
-      "work": "Rozszerzyć materiał o Magisterium: porównanie dyscypliny i doktryny, dokumenty lokalne i powszechne, więcej źródeł i ćwiczeń. Wstęp nie osiąga progu 50 tys. znaków."
+      "work": "2.3 osiąga 51 622 znaki, 9 tabel, 12 przypadków, 3 Mermaid (struktura), 2 SVG i 16 GIFT; przydatne dalsze media (aktualnie trzy), kontrola odtworzenia/napisów, recenzja treści, i rejestr. Nie oznaczać gotowości do publikacji."
     },
     {
       "id": "KAT-02-02-MEDIA",
@@ -34,7 +38,7 @@
     {
       "id": "KAT-122-MOODLE",
       "state": "WAITING_FOR_TEST_INSTANCE",
-      "work": "Bank 56 pytań niezmieniony. Autoryzowany test importu, renderowanie Mermaid i niezależna recenzja pozostają otwarte."
+      "work": "Lokalny parser sprawdził cały bank 72 pytań. Autoryzowany test importu, renderowanie Mermaid i niezależna recenzja nadal otwarte."
     },
     {
       "id": "KAT-01-12-MEDIA",
@@ -48,11 +52,14 @@
     }
   ],
   "commits": [
-    "7d837d960148a50f107babdb86149bfe30e23ccc",
-    "dc816e3cc9c1535232214a55f3b3c5126c5fe514",
-    "36d88d86b73071bbd77b2c0ad63d93a379761fea",
-    "65bd90445e55622d450e06130d11346e489bfffc",
-    "303c175ae1dea45b1155fe6bfe04bad3ef62175e"
+    "d0b932b46d69d44d3f204e74b7e6916b4382efc9",
+    "9b7d2ec1e33484c2b4d779968672b7d5228965f9",
+    "e2c696ef8a8605c2d028f9969337ae43fd0c32fc",
+    "0f9ba973c447edece18716372eb365585e7c8ff8",
+    "ce031bac4db01ede465744759858c57682f6b4d8",
+    "d9e9707856ea689a972e361e640295b47159d366",
+    "7fc169245db7da6d0437b2ae1f6088489ef2e7a5",
+    "3fb4de4ddb13019a2d51234b38c7d9a0c98b0e49"
   ],
   "references": [
     "course.md",
@@ -69,14 +76,16 @@
     "courses/kurs-katechetyczny/assets/02_02_justyn_katechizm_emaus.svg": "6f464cb96b73804d72b188ec8215a9fd0d51245c",
     "courses/kurs-katechetyczny/assets/02_02_trzy_kroki_scenariusza.svg": "b93639d426cd3444f58f416481b033c6f3f7d5d3",
     "courses/kurs-katechetyczny/audit/01_08_01_10_audyt.md": "734c0975f1957988781d3c0cb48f5b82d67c1b89",
-    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "911b0efb6c6a88be73f04510ae2a8811b417ae51",
-    "courses/kurs-katechetyczny/course.md": "fd9c012e07fcccfb72b3d4f13b756af09fc18834",
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "c92b48ec400a899f4acf52ebe3534f52c4cac248",
+    "courses/kurs-katechetyczny/course.md": "dfbb56d7fb19a2de42070775f79274b646553ef3",
     "courses/kurs-katechetyczny/01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md": "8a9be13611ba38940d234ad65d782bb5e776f833",
     "courses/kurs-katechetyczny/assets/01_12_test_zmiany_kontaktu.svg": "2e597998969792af5e62a003134b24995f440c74",
     "courses/kurs-katechetyczny/assets/02_02_karta_porownania_kanonu.csv": "f1b1f9e0ddb28f8f61fc26334be610016f0e13f0",
-    "courses/kurs-katechetyczny/02_03_magisterium_kosciola_katolickiego.md": "6da0659fd03fc37c298ce97d8fd4b27ceb6fc169",
+    "courses/kurs-katechetyczny/02_03_magisterium_kosciola_katolickiego.md": "527c6f98e64de2fcd814d786024c8ddf9c15c349",
     "courses/kurs-katechetyczny/assets/02_03_trzy_pytania_o_zrodlo.svg": "614c89b166aa41f1c1f5864342486542f2a8f48f",
-    "courses/kurs-katechetyczny/question-bank/02_03.gift": "d9d9af19ba62b9c61d35acf8b98be6f1b3e0920d"
+    "courses/kurs-katechetyczny/question-bank/02_03.gift": "67157858014e61880a3e675633766220f1642ab4",
+    "courses/kurs-katechetyczny/assets/02_03_trzy_warstwy_notatki.svg": "60d61577a5b82d7ffb077023fca07ce9217afcca",
+    "courses/kurs-katechetyczny/assets/02_03_karta_atrybucji.csv": "139c5c170f925a030522337c539d6c3d90540b26"
   },
-  "operationKey": "KAT-20261204-0230"
+  "operationKey": "KAT-20261204-0330"
 }
