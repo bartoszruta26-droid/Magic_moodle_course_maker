@@ -319,6 +319,32 @@ Dla osób wspierających przygotowanie do inicjacji chrześcijańskiej w pkt 9 l
 W [karcie P1–P4 (CSV)](assets/02_06_posluga_a_zadanie.csv) rozpoznaj, z jakim śladem masz do czynienia. Wybierz jeden scenariusz i napisz zdanie, które nadawałoby się do ogłoszenia dla uczestników, oraz zdanie przeznaczone tylko do wewnętrznego ustalenia odpowiedzialności. W drugim zapisz, o jaki dokument lub decyzję trzeba zapytać i co zmieniłoby odpowiedź. Nie gromadź danych rzeczywistych kandydatów. Prowadzący uznaje odpowiedź, jeśli uczestnik poprawnie oddzieli współpracę od aktu ustanowienia i określi granicę wniosku, a swoim ogłoszeniem nie obieca posługi ani kompetencji niepotwierdzonych w źródłach.
 
 
+### 4.10. Warsztat: brak przepisu a odesłanie do innego prawa
+
+Warsztat rozpoczyna się od pytania, czy brakuje normy, czy brakuje nam tekstu. To dwa różne problemy. Członek zespołu może nie mieć aktualnego statutu, dekretu lub późniejszej zmiany; nie znaczy to, że nie istnieje norma. Podobnie słowo „stosujemy zasady państwowe” może być zwykłą wskazówką organizatora, a nie odesłaniem dokonanym przez prawo kościelne. Nie obiecuj wyniku, dopóki nie ustalisz rodzaju rozstrzyganej sprawy, podmiotu i jurysdykcji.
+
+#### 4.10.1. Kiedy można mówić o luce
+
+Kan. 19 opisuje postępowanie, gdy brakuje wyraźnego przepisu prawa powszechnego lub partykularnego albo zwyczaju, a sprawa nie jest karna [29]. Wymienia ustawodawstwo dotyczące spraw podobnych, ogólne zasady prawa z zachowaniem słuszności kanonicznej, orzecznictwo i praktykę Kurii Rzymskiej oraz powszechną i stałą opinię uczonych. To nie jest lista, z której wybiera się dogodny cytat, ani przepis dający prowadzącemu zajęcia władzę rozstrzygnięcia. Analogia nie służy do dopisania odpowiedzialności karnej. Szczególnej ostrożności wymaga też rozciąganie wyjątku poza przypadek opisany w tekście (kan. 18 [29]).
+
+W edukacji zacznij od udokumentowania wyszukiwania: jak nazywa się zbiór, gdzie go ogłoszono, co ustalono o nowszych zmianach i jakiej sprawy dotyczy. Jeżeli sprawdzono tylko jedno wydanie albo nie uzyskano źródła diecezjalnego, wniosek brzmi „nie znaleziono w sprawdzonych aktach”, a nie „w prawie nie ma przepisu”. Ten zapis pozwala kolejnemu czytającemu dokończyć pracę bez powtarzania pierwszego kroku.
+
+#### 4.10.2. Odesłanie i dwie różne drogi obowiązywania
+
+Kan. 22 mówi o ustawach cywilnych, **do których odsyła prawo Kościoła**. W zakresie tego odesłania zachowuje się je w prawie kanonicznym z odpowiednimi skutkami, o ile nie są sprzeczne z prawem Bożym i o ile prawo kanoniczne nie postanawia inaczej [29]. W notatce nazwij najpierw normę odsyłającą i granice odesłania, a dopiero później odpowiedni przepis państwowy oraz jego aktualną wersję. Nie wyprowadzaj z kan. 22 reguły, która automatycznie włącza do KPK każdą ustawę.
+
+Osobną sprawą jest to, że prawo państwowe może obowiązywać organizatora bez żadnego odesłania kanonicznego. Niestwierdzenie odesłania nie oznacza zatem, że organizator nie ma obowiązków państwowych. W przypadku zajęć z udziałem małoletnich prowadzący zapisuje, kto weryfikuje ogólne zasady organizacji, aktualne prawo i procedury ochrony; nie rozstrzyga ich na podstawie żartobliwego przykładu z kursu.
+
+| Scena fikcyjna | Wniosek, który można zapisać | Dalszy krok |
+|---|---|---|
+| L1. W starym egzemplarzu statutów nie ma reguły dla danego spotkania. | Brak w konkretnym egzemplarzu, nie dowód luki. | Sprawdź najnowszy akt diecezjalny i zakres sprawy. |
+| L2. Zespół chce za pomocą analogii dopisać karę za podobne zachowanie. | Kan. 19 nie służy do takiego wypełnienia luki. | Nie przedstawiaj domysłu jako obowiązującej sankcji; przekaż pytanie właściwej osobie. |
+| L3. Norma kościelna w ćwiczeniu odsyła do konkretnej ustawy państwowej. | Trzeba ustalić brzmienie i zakres odesłania oraz wersję aktu państwowego. | Sprawdź obydwa teksty i ograniczenia, nie rozciągaj odesłania na wszystkie przepisy danego kraju. |
+| L4. Nie znaleziono odesłania, lecz organizator prowadzi wydarzenie objęte prawem państwowym. | Nie przesądza to o braku odrębnych obowiązków w porządku państwowym. | Rozdziel ocenę kanoniczną i państwową; wskaż odpowiedzialnych za sprawdzenie obu. |
+
+**Ćwiczenie.** W [karcie L1–L4 (CSV)](assets/02_06_luka_i_odeslanie.csv) wybierz scenę i zapisz po jednym zdaniu: co zweryfikowano, czego nie ustalono i kto ma rozstrzygnąć dalsze pytanie. Zaliczony przykład wskazuje brak konkretnego dowodu zamiast ogłaszać brak prawa lub powoływać się na tekst bez ustalenia jego zakresu.
+
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 [Vatican News, „Lettera Apostolica Antiquum ministerium – Papa Francesco istituisce il ministero di catechista”](https://www.youtube.com/watch?v=xIV64KHQpuo), YouTube, 11.05.2021, metadane oficjalnego kanału rozpoznane 4.12.2026. Tytuł i opis określają prezentację z Biura Prasowego; IT według strony i charakteru prezentacji. Nie poświadczono odtworzenia, kompletnej ścieżki, napisów ani prawa do dalszego użycia. **Zadanie:** wykonaj ćwiczenie E, używając [zapisu wystąpień Biura Prasowego](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/05/11/210511b.html) jako alternatywy z polskim poleceniem i [polskiego tekstu aktu](https://www.vatican.va/content/francesco/pl/motu_proprio/documents/papa-francesco-motu-proprio-20210510_antiquum-ministerium.html) jako podstawy. Nawet przy dostępie do filmu odpowiedź o normie musi wskazywać akt, nie wyłącznie omawiającą go wypowiedź.
@@ -363,5 +389,6 @@ W [karcie P1–P4 (CSV)](assets/02_06_posluga_a_zadanie.csv) rozpoznaj, z jakim 
 26. Kongregacja ds. Biskupów, Kongregacja ds. Ewangelizacji Narodów. Instruction on Diocesan Synods. 19 mar 1997 [Internet; cyt. 4 gru 2026]. [Instrukcja, III–IV](https://www.vatican.va/roman_curia/congregations/cbishops/documents/rc_con_cbishops_doc_20041118_diocesan-synods-1997_en.html).
 27. Diecezja Sandomierska. Aby nieść światło Ewangelii: Dokumenty i Statuty Trzeciego Synodu Diecezji Sandomierskiej (2017–2022). Sandomierz; 2022 [Internet; cyt. 4 gru 2026]. [Zbiór, dekret nr 352/22 i rozdz. 3.4.1](https://diecezjasandomierska.pl/wp-content/uploads/2022/08/Trzeci-synod-diecezji-sandomierskiej.pdf#page=8).
 28. Kongregacja ds. Kultu Bożego i Dyscypliny Sakramentów. List do przewodniczących konferencji biskupów dotyczący obrzędu ustanowienia katechistów. 3 grudnia 2021 [Internet; cyt. 4 gru 2026]. [Pkt 3 oraz 7–9, tekst urzędowy w j. angielskim](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20211203_lettera-rito-istituzione-catechisti_en.html).
+29. Stolica Apostolska. *Codex Iuris Canonici*, księga I, kan. 18–22. Acta Apostolicae Sedis. 1983;75, pars II [Internet; cyt. 4 gru 2026]. [Tekst łaciński, str. 34 PDF](https://www.vatican.va/archive/aas/documents/AAS-75-1983-II-ocr.pdf#page=34); [wersja angielska](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html).
 
 **Stan lekcji:** szkic warsztatu z chronologii, interpretacji i rozpoznawania źródeł liturgicznych. Dodano warsztat norm partykularnych i cztery przypadki L–O. Dodano warsztat adresata, terytorium i zmiany prawa oraz trzy rekordy R1–R3. Dodano aktualny przykład krajowy KEP z 2026 r. oraz edycję aktów III Synodu Diecezji Sandomierskiej z 2022 r. Dalsza praca: niezależna weryfikacja interpretacji, dostępne materiały kierunkowe i kontrola Moodle. Przed zamknięciem: niezależna redakcja merytoryczna oraz kontrola Moodle.

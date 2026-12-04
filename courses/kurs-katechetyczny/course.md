@@ -92,7 +92,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.6. Kodeks prawa kanonicznego Kościoła łacińskiego
 - Plik: `02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md`
-- Status: szkic roboczy. KPK, kan. 775 i posługi, promulgacja, prawo partykularne, zakres norm i ich zmiany, dekret KEP o katechiście z 2026 r., przykład synodu diecezjalnego oraz warsztat odróżniania zadań parafialnych od ustanowienia. Sprawdzono składnię 20 pytań GIFT; przed ukończeniem potrzebne dalsza redakcja, niezależna recenzja i sprawdzenie w Moodle. [Materiał](02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md). [GIFT](question-bank/02_06.gift).
+- Status: szkic roboczy. KPK, kan. 775 i posługi, promulgacja, prawo partykularne, zakres norm i ich zmiany, dekret KEP o katechiście z 2026 r., przykład synodu diecezjalnego oraz warsztaty odróżniania zadań parafialnych od ustanowienia oraz luk od odesłań do prawa państwowego. Sprawdzono składnię 20 pytań GIFT; przed ukończeniem potrzebne dalsza redakcja, niezależna recenzja i sprawdzenie w Moodle. [Materiał](02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md). [GIFT](question-bank/02_06.gift).
 
 #### 2.7. Kodeks kanonów Kościołów wschodnich
 - Plik: `02_07_kodeks_kanonow_kosciolow_wschodnich.md`

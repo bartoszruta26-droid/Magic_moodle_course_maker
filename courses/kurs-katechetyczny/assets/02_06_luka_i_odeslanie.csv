@@ -1,0 +1,5 @@
+id,rodzaj_dowodu,co_wiadomo,czego_brak,dalszy_krok
+L1,Stary egzemplarz,Brak konkretnego przepisu w tym wydaniu,Nowsze akty i ich zakres,Sprawdź oficjalnie ogłoszone źródło
+L2,Propozycja analogii,Propozycja wskazuje podobieństwo,Podstawa do przypisania kary,Nie formułuj sankcji z analogii
+L3,Norma odsyłająca,Odesłanie do konkretnego aktu,Kompletna wersja i granice odesłania,Porównaj oba aktualne teksty
+L4,Brak zidentyfikowanego odesłania,Nie znaleziono związku w sprawdzonym tekście,Obowiązki w prawie państwowym,Sprawdź odrębnie kompetencję i podstawę
