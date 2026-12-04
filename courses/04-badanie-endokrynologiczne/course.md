@@ -1003,7 +1003,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Ciągłość opieki i koordynacja leczenia
 
 ### 8.2. Farmakoterapia w endokrynologii
-- [Rozdział roboczy: ChPL, monitorowanie i opis podejrzenia działania niepożądanego](8_2_farmakoterapia_w_endokrynologii.md)
+- [Rozdział roboczy: ChPL, monitorowanie, bezpieczeństwo i przykład leków tarczycowych](8_2_farmakoterapia_w_endokrynologii.md)
 - Hormony zastępcze: wskazania i monitorowanie
 - Lewotyroksyna i leczenie niedoczynności tarczycy
 - Leki przeciwtarczycowe

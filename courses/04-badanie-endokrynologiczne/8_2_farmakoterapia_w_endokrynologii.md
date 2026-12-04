@@ -93,6 +93,27 @@ W tym ćwiczeniu nie ustalamy badań, terminów ani progów klinicznych. Spisuje
 
 [Karta ćwiczeń z podejrzeniem działania niepożądanego (CSV)](materialy/8_2_karta_podejrzenia.csv) jest kopią dydaktyczną tabeli, a nie formularzem URPL ani rejestrem pacjentów.
 
+## 7. Przykład dwóch grup: uzupełnianie hormonu a hamowanie jego syntezy
+
+Nazwa potoczna „lek na tarczycę” nie wystarcza do rozpoznania grupy. W ćwiczeniu najpierw sprawdź nazwę substancji i właściwą charakterystykę produktu, potem ustal, czy pytanie dotyczy **działania leku** (sekcja 5.1 ChPL), **dopuszczonych wskazań konkretnego produktu** (sekcja 4.1), czy **indywidualnego planu**. Te informacje nie są zamienne.
+
+| Pytanie do źródła | Lewotyroksyna – przykład hormonu tarczycy [6] | Tiamazol – przykład leku przeciwtarczycowego [7] |
+| --- | --- | --- |
+| Co pokazuje sekcja 5.1? | Syntetyczny odpowiednik T4; w tkankach obwodowych może być przekształcany do T3. | Hamuje syntezę nowych hormonów tarczycy. Odczyt nie oznacza zablokowania uwalniania hormonów wytworzonych wcześniej. |
+| Jaki jest cel porównania? | Rozpoznać ideę uzupełniania niedoboru w opisie tego zastosowania. | Rozpoznać ograniczanie wytwarzania, a nie dostarczanie hormonu. |
+| Czego nie rozstrzyga? | Czy dany produkt, jego moc lub plan monitorowania odpowiada konkretnej sytuacji. | Czy w konkretnym przypadku przyczyną jest zwiększona synteza, ani jak powinien postąpić zespół. |
+
+Polskie ChPL [6,7] służą tu wyłącznie do odczytu mechanizmu i identyfikacji przykładu. Brytyjskie wytyczne NICE NG145 omawiają leczenie pierwotnej niedoczynności w innej sekcji niż postępowanie w nadczynności [8]. Taki podział pomaga dobrać pytanie do źródła, ale nie jest polską procedurą ani instrukcją wyboru produktu. Nie ustalaj typu choroby na podstawie samej nazwy leku, jednego wyniku ani listy leków bez kontekstu.
+
+| Kod | Fikcyjna sytuacja | Co można stwierdzić | Następny krok w ćwiczeniu |
+| --- | --- | --- | --- |
+| M | Opis mówi tylko lek na tarczycę | Nie ustalono grupy produktu | Poproś o nazwę i postać przed wyborem ChPL |
+| N | W opisie lewotyroksynę nazwano inhibitorem syntezy w tarczycy | Mylnie przypisano inny mechanizm | Odczytaj 5.1 przy potwierdzonym produkcie i skoryguj opis |
+| O | Opis tiamazolu utożsamia zahamowanie syntezy z natychmiastowym usunięciem wcześniej wytworzonego hormonu | Pomylenie wytwarzania i uwalniania | Nazwij obie czynności oddzielnie; nie przewiduj przebiegu u osoby |
+| P | Przy wspólnym rozdziale NICE ktoś dopisał polski obowiązkowy schemat | Pomylenie źródła i jurysdykcji | Zapisz zakres wytycznej i właściwy plan zespołu jako osobne źródła |
+
+[Karta porównawcza (CSV)](materialy/8_2_karta_lekow_tarczycowych.csv) służy powtórzeniu trzech pól: **źródło i sekcja**, **co mówi tekst**, **czego ten tekst nie ustala**. Uczestnik nie dobiera, nie przelicza i nie zmienia terapii. Do sprawdzenia nieznanego zapisu wróć do §5, czyli do uzgodnionego sposobu przekazania pytania zespołowi.
+
 ## Piśmiennictwo (Vancouver)
 
 1. Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych. Rejestr produktów leczniczych [Internet; cyt. 4 gru 2026]. [Informacja URPL i dostęp do rejestru](https://www.gov.pl/web/urpl/rejestr-produktow-leczniczych3).
@@ -100,3 +121,6 @@ W tym ćwiczeniu nie ustalamy badań, terminów ani progów klinicznych. Spisuje
 3. National Institute for Health and Care Excellence. Medicines optimisation. NG5. Zalecenie 1.4.3 [Internet; cyt. 4 gru 2026]. [Tekst wytycznych](https://www.nice.org.uk/guidance/ng5/resources/medicines-optimisation-the-safe-and-effective-use-of-medicines-to-enable-the-best-possible-outcomes-51041805253). Źródło brytyjskie; zakres przeglądu lekowego, bez przenoszenia procedur organizacyjnych.
 4. Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych. [Jak zgłosić działanie niepożądane](https://www.gov.pl/web/urpl/jak-zglosic-dzialanie-niepozadane2) [Internet; cyt. 4 gru 2026]. Polska instrukcja zgłaszania; materiał nie jest poradą kliniczną.
 5. Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych. [Minimum informacji](https://www.gov.pl/web/urpl/minimum-informacji3) [Internet; cyt. 4 gru 2026]. Rozróżnienie danych minimalnych i dodatkowych oraz roli zgłaszającego.
+6. Podmiot odpowiedzialny produktu Euthyrox N. [Charakterystyka produktu leczniczego: sekcja 5.1](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12233/characteristic#page=8). Rejestr Produktów Leczniczych w Polsce [Internet; cyt. 4 gru 2026].
+7. Podmiot odpowiedzialny produktu Thyrozol. [Charakterystyka produktu leczniczego: sekcja 5.1](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21423/characteristic#page=9). Rejestr Produktów Leczniczych w Polsce [Internet; cyt. 4 gru 2026].
+8. National Institute for Health and Care Excellence. [Thyroid disease: assessment and management. NG145, zalecenia 1.3 i 1.6](https://www.nice.org.uk/guidance/ng145/chapter/Recommendations) [Internet; cyt. 4 gru 2026]. Wielka Brytania; źródło układu porównania, nie polskiego postępowania.

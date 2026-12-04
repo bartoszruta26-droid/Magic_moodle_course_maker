@@ -63,3 +63,21 @@
 ~Zgłoszenie jest równoznaczne z decyzją o leczeniu#Samo zgłoszenie nie jest poradą medyczną.
 ~Odczyt ChPL zamyka oba tory#Odczyt dokumentu nie kończy oceny przypadku.
 }
+
+::ENDO_08_02_12 Mechanizm::Które stwierdzenie rozróżnia omawiane grupy? {
+=Tiamazol hamuje syntezę nowych hormonów a lewotyroksyna jest syntetycznym T4#To rozróżnienie mechanizmu nie stanowi doboru terapii.
+~Oba leki hamują syntezę tak samo#Lewotyroksyna jest hormonem a nie lekiem hamującym syntezę.
+~Oba leki są tą samą substancją#Dwa właściwe dokumenty rozróżniają substancje.
+}
+
+::ENDO_08_02_13 Źródło mechanizmu::Który punkt ChPL porównano w ćwiczeniu dla mechanizmu działania? {
+=Punkt 5.1#To sekcja właściwości farmakodynamicznych.
+~Sam tytuł publikacji#Tytuł nie pokazuje mechanizmu.
+~Wyłącznie punkt wskazań klinicznych#Wskazania nie zastępują opisu mechanizmu.
+}
+
+::ENDO_08_02_14 Zakres źródła::Czy brytyjski podział wytycznej rozstrzyga polski plan leczenia? {
+=Nie. To odrębne źródło do porównania a plan ustala właściwy zespół#Należy rozdzielić kontekst wytycznej i decyzję dla osoby.
+~Tak. Każda wytyczna jest bezpośrednio obowiązująca#Zasięg źródła nie rozciąga się automatycznie.
+~Tak. Pod warunkiem że podano nazwę leku#Nazwa nie wystarcza do przejęcia schematu.
+}
