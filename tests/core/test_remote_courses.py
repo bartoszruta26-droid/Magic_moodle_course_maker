@@ -87,3 +87,81 @@ def test_wrong_html_readback_fails(tmp_path):
         with pytest.raises(MoodleAPIError, match="cannot be reconciled"):
             apply_edit(fake, snap, {"action":"edit-basic", "cmid":8, "revision":"a"*64, "html":"unexpected"}, tmp_path, apply=True)
     assert fake.calls.count(EDIT) == 1
+
+
+@pytest.fixture
+def edit_cli(tmp_path, monkeypatch):
+    import json
+    from magic_moodle import remote_courses
+
+    fake = Fake()
+    snapshot = tmp_path / "snapshot.json"
+    operation = tmp_path / "operation.json"
+    result = tmp_path / "result.json"
+    snapshot.write_text(json.dumps({**SNAP, "inventory_only": False}), encoding="utf-8")
+    operation.write_text(json.dumps({"action": "edit-basic", "cmid": 8, "revision": "a"*64}), encoding="utf-8")
+    monkeypatch.setattr(remote_courses.MoodleConfig, "from_env", lambda: None)
+    monkeypatch.setattr(remote_courses, "MoodleClient", lambda config: fake)
+    monkeypatch.setattr(remote_courses, "inspect_backup",
+                        lambda backup: {"profile": "full", "courseid": 3, "site_sha256": SITE})
+    monkeypatch.setattr("sys.argv", ["remote_courses", "edit", str(snapshot), str(operation),
+                                   "--backup", str(tmp_path), "--apply", "--result", str(result)])
+    return remote_courses, fake, result, result.with_name(result.name + ".pending")
+
+
+def test_cli_pending_blocks_replay_before_remote_write(edit_cli):
+    remote, fake, result, journal = edit_cli
+    journal.write_text("unresolved", encoding="utf-8")
+    with pytest.raises(MoodleAPIError, match="manual reconciliation"):
+        remote.main()
+    assert fake.calls == []
+    assert journal.read_text(encoding="utf-8") == "unresolved"
+    assert not result.exists()
+
+
+def test_cli_lost_response_retains_pending_and_prevents_replay(edit_cli):
+    import json
+    remote, fake, result, journal = edit_cli
+    original = fake.call
+
+    def lost_response(name, params):
+        if name == EDIT:
+            assert journal.is_file()
+            original(name, params)
+            raise MoodleAPIError("connection lost after write")
+        return original(name, params)
+
+    fake.call = lost_response
+    with pytest.raises(MoodleAPIError, match="connection lost"):
+        remote.main()
+    assert fake.changed
+    assert not result.exists()
+    assert json.loads(journal.read_text(encoding="utf-8"))["status"] == "outcome_unknown_until_readback"
+    with pytest.raises(MoodleAPIError, match="manual reconciliation"):
+        remote.main()
+    assert fake.calls.count(EDIT) == 1
+
+
+def test_cli_report_failure_preserves_pending(edit_cli, monkeypatch):
+    remote, fake, result, journal = edit_cli
+
+    def fail_report(path, content):
+        raise OSError("report write failed")
+
+    monkeypatch.setattr(remote, "atomic_write_text", fail_report)
+    with pytest.raises(OSError, match="report write failed"):
+        remote.main()
+    assert journal.is_file()
+    assert not result.exists()
+    with pytest.raises(MoodleAPIError, match="manual reconciliation"):
+        remote.main()
+    assert fake.calls.count(EDIT) == 1
+
+
+def test_cli_success_writes_report_then_removes_pending(edit_cli):
+    import json
+    remote, fake, result, journal = edit_cli
+    assert remote.main() == 0
+    assert json.loads(result.read_text(encoding="utf-8"))["status"] == "applied-readback"
+    assert not journal.exists()
+    assert fake.calls.count(EDIT) == 1

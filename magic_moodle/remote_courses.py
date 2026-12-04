@@ -144,6 +144,10 @@ def main():
     target = args.destination if args.command == "read" else args.result
     if target.exists() or target.is_symlink():
         parser.error("Choose a new private result path.")
+    if args.command == "edit":
+        journal = target.with_name(target.name + ".pending")
+        if journal.exists() or journal.is_symlink():
+            raise MoodleAPIError("Pending edit requires manual reconciliation; do not retry automatically.")
     if args.command == "read":
         result = read_snapshot(client, args.courseid)
     else:
@@ -153,8 +157,11 @@ def main():
             operation["html"] = render_markdown(args.markdown.read_text(encoding="utf-8"))
         if args.apply:
             # Persist the intent before a remote write. Never silently retry a lost response.
-            journal = target.with_name(target.name + ".pending")
-            with os.fdopen(os.open(journal, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600), "w", encoding="utf-8") as stream:
+            try:
+                fd = os.open(journal, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600)
+            except FileExistsError as exc:
+                raise MoodleAPIError("Pending edit requires manual reconciliation; do not retry automatically.") from exc
+            with os.fdopen(fd, "w", encoding="utf-8") as stream:
                 json.dump({"courseid": snapshot.get("courseid"), "site_sha256": snapshot.get("site_sha256"),
                            "operation_sha256": hashlib.sha256(json.dumps(operation, sort_keys=True).encode()).hexdigest(),
                            "status": "outcome_unknown_until_readback"}, stream)
