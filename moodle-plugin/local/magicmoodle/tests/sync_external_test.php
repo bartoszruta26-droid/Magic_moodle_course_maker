@@ -584,4 +584,58 @@ final class local_magicmoodle_sync_external_test extends advanced_testcase {
         $this->assertSame('<p>Renamed</p>', $DB->get_field('page', 'content', ['id' => $first['instanceid']]));
         $this->assertSame(2, $DB->count_records('page', ['course' => $course->id]));
     }
+
+    public function test_restricted_teacher_cannot_edit_protected_page(): void {
+        global $DB;
+        $course = $this->create_sync_course();
+        $teacher = $this->getDataGenerator()->create_and_enrol($course, 'editingteacher');
+        $api = \local_magicmoodle\external\edit_course_content::class;
+        $created = $api::execute($course->id, json_encode([
+            'action' => 'add-basic', 'section' => 1, 'type' => 'page',
+            'name' => 'Protected', 'idnumber' => 'mm-protected-edit', 'html' => '<p>Original</p>',
+        ]));
+        $snapshot = json_decode(\local_magicmoodle\external\course_snapshot::execute($course->id)['snapshot'], true);
+        $before = $snapshot['activities'][0];
+        $roleid = $DB->get_field('role', 'id', ['shortname' => 'editingteacher'], MUST_EXIST);
+        $modulecontext = context_module::instance($created['cmid']);
+        assign_capability('moodle/course:manageactivities', CAP_PROHIBIT, $roleid, $modulecontext->id, true);
+        $this->setUser($teacher);
+        $this->assertTrue(has_capability('moodle/course:manageactivities', context_course::instance($course->id)));
+        $this->assertFalse(has_capability('moodle/course:manageactivities', $modulecontext));
+        try {
+            $api::execute($course->id, json_encode([
+                'action' => 'edit-basic', 'cmid' => $created['cmid'],
+                'revision' => $before['revision'], 'html' => '<p>Forbidden</p>',
+            ]));
+            $this->fail('Module-level prohibition must block writes.');
+        } catch (required_capability_exception $e) {
+            $this->assertInstanceOf(required_capability_exception::class, $e);
+        }
+        $this->setAdminUser();
+        $after = json_decode(\local_magicmoodle\external\course_snapshot::execute($course->id)['snapshot'], true);
+        $this->assertSame($before, $after['activities'][0]);
+    }
+
+    public function test_teacher_cannot_add_page_without_addinstance_capability(): void {
+        global $DB;
+        $course = $this->create_sync_course();
+        $teacher = $this->getDataGenerator()->create_and_enrol($course, 'editingteacher');
+        $context = context_course::instance($course->id);
+        $roleid = $DB->get_field('role', 'id', ['shortname' => 'editingteacher'], MUST_EXIST);
+        assign_capability('mod/page:addinstance', CAP_PROHIBIT, $roleid, $context->id, true);
+        $this->setUser($teacher);
+        $this->assertTrue(has_capability('moodle/course:manageactivities', $context));
+        $this->assertFalse(has_capability('mod/page:addinstance', $context));
+        try {
+            \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode([
+                'action' => 'add-basic', 'section' => 1, 'type' => 'page',
+                'name' => 'Forbidden', 'idnumber' => 'mm-prohibited-add', 'html' => '<p>Forbidden</p>',
+            ]));
+            $this->fail('Missing addinstance capability must block creation.');
+        } catch (required_capability_exception $e) {
+            $this->assertInstanceOf(required_capability_exception::class, $e);
+        }
+        $this->setAdminUser();
+        $this->assertSame(0, $DB->count_records('page', ['course' => $course->id]));
+    }
 }
