@@ -4,8 +4,11 @@ from __future__ import annotations
 import base64
 import hashlib
 import re
+import os
+import json
+from pathlib import Path
 from .moodle_api import MoodleAPIError
-from .media_inventory import inventory
+from .media_inventory import inventory, verify_local_file
 
 READ = "local_magicmoodle_read_media_chunk"
 MAX_CHUNK = 512 * 1024
@@ -43,3 +46,50 @@ def read_chunk(client, expected: dict, offset: int, chunk_size: int = MAX_CHUNK)
     if len(data) != min(chunk_size, expected["bytes"] - offset) or result.get("eof") not in (True, False, 0, 1) or bool(result["eof"]) != (offset + len(data) == expected["bytes"]):
         raise MoodleAPIError("Incomplete or inconsistent attachment chunk.")
     return data
+
+def download_attachment(client, expected: dict, destination: Path, *, resume: bool = False, chunk_size: int = MAX_CHUNK) -> dict:
+    """Keep partial bytes private and publish only after whole-file hash validation."""
+    if not destination.parent.is_dir() or destination.exists() or destination.is_symlink():
+        raise ValueError("Choose a new file in an existing private directory.")
+    part = destination.with_name(destination.name + ".part")
+    journal = destination.with_name(destination.name + ".part.json")
+    lock = destination.with_name(destination.name + ".lock")
+    flags = os.O_WRONLY | os.O_CREAT | os.O_EXCL
+    fd = os.open(lock, flags, 0o600)
+    os.close(fd)
+    try:
+        if resume:
+            if journal.is_symlink() or part.is_symlink() or not part.is_file() or not journal.is_file():
+                raise ValueError("No matching private partial transfer.")
+            if journal.stat().st_size > 16384 or json.loads(journal.read_text(encoding="utf-8")) != expected:
+                raise ValueError("Partial transfer identity mismatch.")
+        else:
+            if part.exists() or part.is_symlink() or journal.exists() or journal.is_symlink():
+                raise ValueError("Partial transfer already exists; explicitly resume.")
+            with os.fdopen(os.open(journal, flags, 0o600), "w", encoding="utf-8") as stream:
+                json.dump(expected, stream)
+                stream.flush()
+                os.fsync(stream.fileno())
+            os.close(os.open(part, flags, 0o600))
+        offset = part.stat().st_size
+        if offset > expected["bytes"]:
+            raise ValueError("Partial transfer larger than expected file.")
+        with part.open("ab") as stream:
+            # Empty files still require an authorized server response.
+            if expected["bytes"] == 0:
+                read_chunk(client, expected, 0, chunk_size)
+            while offset < expected["bytes"]:
+                data = read_chunk(client, expected, offset, chunk_size)
+                stream.write(data)
+                stream.flush()
+                os.fsync(stream.fileno())
+                offset += len(data)
+        receipt = verify_local_file(part, expected)
+        if not receipt["matches"]:
+            raise MoodleAPIError("Complete attachment hash mismatch; partial file retained for review.")
+        os.link(part, destination)  # Atomic no-overwrite publication on the same filesystem.
+        part.unlink()
+        journal.unlink()
+        return {**receipt, "status": "verified", "remote_writes": 0}
+    finally:
+        lock.unlink()

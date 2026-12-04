@@ -35,3 +35,23 @@ def test_inconsistent_chunk_rejected():
     client.call = lambda *a: {"sha1": "bad"}
     with pytest.raises(MoodleAPIError, match="identity"):
         read_chunk(client, expected, 0)
+
+def test_interrupted_transfer_resumes(tmp_path):
+    from magic_moodle.media_transfer import download_attachment
+    client = Fake()
+    expected = selection(client)
+    original = client.call
+    def interrupted(name, params):
+        if params["offset"] > 0:
+            raise MoodleAPIError("Interrupted")
+        return original(name, params)
+    client.call = interrupted
+    destination = tmp_path / "asset.bin"
+    with pytest.raises(MoodleAPIError, match="Interrupted"):
+        download_attachment(client, expected, destination, chunk_size=4)
+    assert not destination.exists()
+    assert (tmp_path / "asset.bin.part").read_bytes() == DATA[:4]
+    client.call = original
+    result = download_attachment(client, expected, destination, resume=True, chunk_size=4)
+    assert result["matches"] and destination.read_bytes() == DATA
+    assert not (tmp_path / "asset.bin.part.json").exists()
