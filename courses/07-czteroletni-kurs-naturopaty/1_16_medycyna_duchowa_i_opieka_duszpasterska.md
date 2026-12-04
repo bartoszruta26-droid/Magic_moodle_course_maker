@@ -57,6 +57,8 @@ W odsłuchu rozmowy liczy się pełne zrozumienie osoby. W przekazaniu sprawy ce
 | Przekazanie | Cel prośby, rola właściwego odbiorcy i status przekazania. | Czy odbiorca i droga przekazania są potwierdzone? Czy każde dodatkowe pole jest potrzebne? |
 | Odbiór | „Przekazano, odbiór niepotwierdzony” albo aktualna informacja zwrotna. | Czy potwierdzenie dotyczy odebrania prośby, czy zaplanowania wizyty? To dwa różne fakty. |
 
+![Trzy odrębne stany: uzgodniono prośbę, przekazano ją, potwierdzono odbiór. Odbiór nie oznacza ustalenia terminu.](media/1_16_trzy_stany_prosby.svg)
+
 **Próba rozmowy:** odczytaj głośno notatkę, która mówi jedynie „Prośba o kontakt przekazana koordynatorowi; nie potwierdzono terminu”. Sprawdź, czy kolejna osoba rozumie, czego nie wolno obiecywać. Zmień ją, jeśli odbiorca nie jest ustalony, prośba nie została wysłana lub osoba nie chce kontynuować. Żadna z tych wersji nie służy do dokumentowania stanu zdrowia.
 
 | Kod | Fikcyjna sytuacja | Czynność lub zapis | Czego unikać |
