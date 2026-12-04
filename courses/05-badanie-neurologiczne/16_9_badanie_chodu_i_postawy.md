@@ -150,6 +150,47 @@ W prospektywnym badaniu Hausdorff i współpracowników zmienność czasu cyklu 
 
 **Przypadek H: podobny czas, odmienny schemat.** Dwie fikcyjne próby objęły ten sam odcinek i uzyskały ten sam czas. Jedna była płynna, w drugiej po dwóch krótkich krokach nastąpił dłuższy krok. Jednocześnie nie zaobserwowano, czy wpływała na to różnica instrukcji. **Klucz:** taka sama średnia nie unieważnia zaobserwowanej zmiany organizacji ruchu. Bez standardowego pomiaru momentów i bez kontroli instrukcji nie wpisuj miary zmienności, przyczyny ani progu ryzyka.
 
+## 16.9.11. Chodzenie w środowisku: język ICF i granice porównania
+
+Obserwacja regularności lub asymetrii kroku i relacja o dojściu do pracy nie są wymienne. WHO w ICF oddziela funkcje organizmu od aktywności, uczestniczenia i kontekstu środowiskowego. W komponencie Aktywności i Uczestniczenie rozróżnia wykonanie w rzeczywistym środowisku i zdolność do wykonania w określonym ujednoliconym środowisku.¹¹ Przydatna notatka w tej stacji nie musi przypisać poziomu trudności liczbowym kwalifikatorem. Powinna ujawnić, co było obserwacją, relacją, warunkiem pomiaru lub niewiadomą.
+
+W materiale mapującym lokalne badanie do ICF osobno zapisuje się cel uczestnika, np. „samodzielnie dojść z mieszkania do miejsca odbioru pojazdu”, oraz opis warunków, np. „z balkonikiem, próg i brak oparcia po zakręcie”. Pomoce do poruszania się należą do obszaru produktów i technologii środowiskowych; oświetlenie lub projekt budynku też mogą zmieniać działanie osoby.¹² To, czy dany czynnik sprzyja lub przeszkadza, zależy od sytuacji, nie od samego posiadania sprzętu. Nie kwalifikuj automatycznie stopnia ograniczenia na podstawie krótkiego przejścia w sali ani nie odbieraj pomocy, by sprawdzić, jak byłoby bez niej.
+
+| Perspektywa | Przykład zapisu | Odpowiedzialne ograniczenie |
+|---|---|---|
+| Obserwacja w podanym ustawieniu | „Na równej, dobrze oświetlonej drodze w ośrodku używała chodzika; ostatni odcinek przeszła pod nadzorem”. | Nie standardyzujemy innego miejsca ani nie zakładamy wykonania bez pomocy. |
+| Wykonanie zgłoszone z życia codziennego | „Osoba opisuje dwie przerwy przy przejściu od drzwi do windy”. | Nie zamieniaj relacji na pomiar, którego nie wykonano. |
+| Czynnik środowiskowy | „Przy drzwiach jest ciasno; osoba używa podpory i potrzebuje czasu na otwarcie drzwi”. | Nie podawaj samodzielnie kwalifikatora lub progu ryzyka; ustal potrzebę właściwej oceny. |
+| Uczestniczenie | „Osoba rzadziej przychodzi na zajęcia, ponieważ obawia się odcinka od przystanku”. | Ustal cel tej osoby, nie wyciągaj wniosków o motywacji ani nie oceniaj duchowo postawy. |
+
+**Przypadek I: prędkość w sali nie odpowiada wprost na cel.** Osoba ma powtarzalne wyniki z tym samym balkonikiem w sali, ale prosi o pomoc w bezpiecznym wyjściu do sklepu. W wywiadzie wskazuje pochyły fragment chodnika i ciężkie drzwi. **Klucz:** ustal różnicę między warunkami badania i wykonania zgłoszonego, zapisz, które informacje pochodzą z relacji, nie obiecuj zmiany sprzętu czy postępowania bez odpowiedniej kwalifikacji. Cele uczestniczenia można uzgodnić niezależnie od tego, czy w tej stacji uzupełnimy formalny kwalifikator.
+
+**Porządek między lekcjami:** w [16.8](16_8_praktyczna_ocena_koordynacji_i_rownowagi.md) opisano SARA, ICF oraz WHODAS 2.0 jako różne narzędzia i perspektywy. Tutaj celem jest zapis odnoszący się bezpośrednio do konkretnej fazy chodu i rzeczywistego otoczenia. Nie szukaj przelicznika między prędkością a wynikiem WHODAS ani między czasem TUG a kodem ICF.
+
+## 16.9.12. Stacja szkoleniowa bez ryzykownego przejścia
+
+Prowadzący wybiera fikcyjny scenariusz, a uczestnicy pełnią role osoby zgłaszającej, obserwatora i członka zespołu przyjmującego przekaz. Każda runda korzysta z papierowego opisu, nie prosi nikogo o powtórzenie niepewnego chodu. Ustalenie warunków i pilności ma pierwszeństwo przed oceną wykonania. Na koniec oceniana jest przydatność przekazu, nie sztuczna liczba wykonanych prób.
+
+- **Runda 1: obserwacja zwykłego przejścia.** Wypisz wyłącznie etapy widoczne w opisie. Zapisz rodzaj pomocy i skonstruuj na tej podstawie dwa zdania o tym, czego nie oceniono. Jeżeli nie ma informacji o zwrocie, nie uzupełniaj jej standardowym „bez odchyleń”.
+- **Runda 2: warunki nieporównywalne.** Porównaj sytuację A1/A2 z B1/B2 w karcie. Rozdziel działania możliwe (sprawdzenie jednostki lub wywiadu o pomocy) od nieuprawnionego wniosku (ostateczna zmiana kliniczna z niespójnego pomiaru).
+- **Runda 3: nagły objaw.** Prowadzący dodaje krótką informację o nowej zmianie. Studenci mówią, co przerywają i komu przekazują najważniejszą informację według lokalnej procedury. Nie wybierają prowokacji, aby upewnić się co do wniosku. Zapis o właściwej pomocy jest ważniejszy niż uzupełnienie faz.
+- **Runda 4: cel osoby.** Opisz jedno możliwe pytanie o warunki domowe i jedno bezpieczne pytanie o preferowany sposób przekazania wyniku. Nie zbieraj w artefaktach kursowych informacji identyfikujących. Praca na relacji nie dowodzi, że środowisko obejrzano.
+
+~~~mermaid
+flowchart TD
+    O["Zadanie i faza rzeczywiście obserwowane"] --> W["Opisz pomoc, warunki i ograniczenia"]
+    R["Relacja o codziennym poruszaniu"] --> Z["Oznacz, kto i czego dotyczy opis"]
+    W --> P{"Czy warunki i zakres rzeczywiście się zgadzają?"}
+    Z --> P
+    P -->|Tak| C["Porównaj wyłącznie opisany wynik"]
+    P -->|Nie| N["Zachowaj dwa opisy i wskaż brakujące dane"]
+    A["Nowe objawy alarmowe"] --> S["Priorytet: właściwa pilna pomoc"]
+~~~
+
+**Wersja tekstowa schematu:** zapis badania i wywiad opisują różne źródła wiedzy. Dopiero sprawdzenie zgodności warunków pozwala zawęzić porównanie do konkretnego wyniku. Brak zgodności nie uzasadnia wymuszania próby. Nowy objaw alarmowy prowadzi do właściwej pilnej pomocy, nie do gałęzi odroczonego pomiaru.
+
+**Ocena (rubryka dydaktyczna 0–4):** obserwacja nazwana bez rozpoznania (1), podana faza i pomoc (1), realne ograniczenie (1), odpowiedni dalszy krok (1). Nawet dobry wynik językowy nie zalicza ćwiczenia, jeżeli propozycja opóźnia pomoc albo naraża osobę poprzez odebranie potrzebnej podpory.
+
 Bank roboczy: [12 pytań GIFT z informacją zwrotną](question-bank/16_09.gift). Pytania dotyczą interpretacji obserwacji, jednostek i decyzji o bezpieczeństwie; nie zastępują kompetencji klinicznych.
 
 ## Materiały audiowizualne i źródła internetowe
@@ -174,3 +215,5 @@ Bank roboczy: [12 pytań GIFT z informacją zwrotną](question-bank/16_09.gift).
 8. University of Utah i współtwórcy. Adult NeuroLogic Exam: Gait, Abnormal [Internet; cyt. 2026 gru 4]. [Demonstracje i opisy wydawcy](https://neurologicexam.med.utah.edu/adult/html/gait_abnormal.html), [warunki ponownego użycia](https://neurologicexam.med.utah.edu/adult/html/creative-commons-license.html). Materiał akademicki USA.
 9. University of Utah i współtwórcy. Adult NeuroLogic Exam: Gait, Anatomy [Internet; cyt. 2026 gru 4]. [Opracowanie dydaktyczne](https://neurologicexam.med.utah.edu/adult/html/gait_anatomy.html).
 10. Hausdorff JM, Rios DA, Edelberg HK. Gait variability and fall risk in community-living older adults: a 1-year prospective study. Arch Phys Med Rehabil. 2001;82(8):1050–1056. [PubMed](https://pubmed.ncbi.nlm.nih.gov/11494184/). Badanie ilościowe grupy, nie algorytm indywidualnej prognozy.
+11. World Health Organization. International Classification of Functioning, Disability and Health: ICF. Geneva: WHO; 2001 [cyt. 2026 gru 4]. [WHO, komponent aktywności i uczestniczenia](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=131).
+12. World Health Organization. ICF Checklist. Rev. September 2003 [Internet; cyt. 2026 gru 4]. [WHO, czynniki środowiskowe, s. 7](https://www.who.int/docs/default-source/classification/icf/icfchecklist.pdf#page=7).
