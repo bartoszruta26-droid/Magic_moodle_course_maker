@@ -1,0 +1,40 @@
+name: Cross-language scan comparison
+on:
+  push:
+    branches: [main, "feature/**"]
+    paths:
+      - "native/**"
+      - "magic_moodle/native_scan_experiment.py"
+      - ".github/workflows/native-cross-language.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]"
+      - run: rustup toolchain install 1.85.1 --profile minimal
+      - name: Build Rust release
+        working-directory: native/rust
+        run: |
+          cargo test --locked
+          time cargo build --locked --release
+      - name: Build C++ and ASM release
+        run: |
+          cmake -S native/cpp -B build/native-cpp -DMM_ENABLE_ASM=ON -DCMAKE_BUILD_TYPE=Release
+          time cmake --build build/native-cpp --parallel 2
+          ctest --test-dir build/native-cpp --output-on-failure
+      - run: python -m pytest -q tests/core/test_native_scan_experiment.py
+      - run: python -m magic_moodle.native_scan_experiment --rust native/rust/target/release/mm-scan --cpp build/native-cpp/mm-scan-cpp --output build/performance/native-scan.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-scan-${{ github.sha }}
+          path: build/performance/native-scan.json
+          if-no-files-found: error
+          retention-days: 30
