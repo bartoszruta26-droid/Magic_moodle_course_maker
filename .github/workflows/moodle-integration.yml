@@ -6,13 +6,19 @@ on:
       - "moodle-plugin/local/magicmoodle/**"
       - "scripts/moodle/**"
       - "magic_moodle/backup_inspect.py"
+      - "magic_moodle/companion_packages.py"
+      - "scripts/validators/verify_python_package.py"
+      - "pyproject.toml"
       - ".github/workflows/moodle-integration.yml"
   push:
-    branches: [main, "feature/magic-moodle-course-maker-plugin-20261204"]
+    branches: [main, "feature/magic-moodle-course-maker-plugin-20261204", "feature/mm-021-native-revalidation-20261204", "feature/mm-022-recovery-20261204"]
     paths:
       - "moodle-plugin/local/magicmoodle/**"
       - "scripts/moodle/**"
       - "magic_moodle/backup_inspect.py"
+      - "magic_moodle/companion_packages.py"
+      - "scripts/validators/verify_python_package.py"
+      - "pyproject.toml"
       - ".github/workflows/moodle-integration.yml"
   workflow_dispatch:
 
@@ -61,6 +67,9 @@ jobs:
           mkdir -p /tmp/moodle-mbz
           git -C /tmp/moodle rev-parse HEAD > /tmp/moodle-mbz/moodle-revision.txt
           git rev-parse HEAD > /tmp/moodle-mbz/project-revision.txt
+          php --version > /tmp/moodle-mbz/php-version.txt
+          python3 --version > /tmp/moodle-mbz/python-version.txt
+          test "$(cat /tmp/moodle-mbz/project-revision.txt)" = "$(git rev-parse HEAD)"
 
       - name: Install Moodle Composer dependencies
         working-directory: /tmp/moodle
