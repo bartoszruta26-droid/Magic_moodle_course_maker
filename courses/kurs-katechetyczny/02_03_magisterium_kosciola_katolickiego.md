@@ -274,11 +274,32 @@ Każdy zespół czyta jedno zdanie z cudzej karty i próbuje odnaleźć je w pod
 
 **Przykładowy klucz:** dla przypadku o konferencji właściwe jest odnotowanie „warunki tej deklaracji opisuje *Apostolos suos*, art. 1, bez dowodu ich spełnienia w danym przykładzie”. Dla materiału formacyjnego właściwe jest „tekst przykładu jest mój; fragment Katechizmu wskazuję osobno”. Dla domniemanych zjawisk właściwe jest „dokument wskazuje zakres rozeznania, nie nakazuje uznania relacji aktem wiary”. Trzy podobnie brzmiące słowa, „zatwierdzono”, „przywołano” i „wyjaśniono”, nie są synonimami.
 
+## 15. Dwa nowe źródła cyfrowe: od pytania do poprawnego podpisu
+
+### 15.1. Audiencja o hierarchicznym wymiarze Kościoła
+
+W oficjalnym polskim tekście audiencji z 25 marca 2026 r. Leon XIV komentuje rozdział III *Lumen gentium* w ramach cyklu o dokumentach soborowych.²² Chrześcijańskie uzasadnienie struktury Kościoła i opis jej służebnego celu nie są tu instrukcją, jak rozstrzygać każde pytanie o właściwość biskupa lub konferencji. Jedną tezę o służbie jedności skieruj do współczytania z soborowym tekstem. Osobno zaznacz, że późniejsza katecheza objaśnia temat w kontekście tego cyklu, nie cytuje z automatu każdego paragrafu i nie jest kodeksem prawa.
+
+**Zadanie porównawcze:** odszukaj w polskim tekście pierwsze miejsce, w którym audiencja wyjaśnia związek hierarchii ze wspólnotą. W tekście soborowym osobno odszukaj numer 25, używany wcześniej w tej lekcji do omawiania urzędu nauczania. W notatce zapisz „Sobór o obowiązku nauczania biskupów: LG 25” i „Leon XIV o hierarchicznym wymiarze Kościoła w audiencji: 25.03.2026” jako dwie jednostki. Własny przykład parafialny umieść odrębnie, tak aby czytelnik nie zgadywał, czy został wygłoszony w Watykanie. Jeśli korzystasz wyłącznie z opisu filmu, nie twierdź, że cytujesz jego ścieżkę audio.
+
+### 15.2. Konferencja prasowa o Dyrektorium jako inny typ źródła
+
+Biuro Prasowe Stolicy Apostolskiej podaje wystąpienia z konferencji prasowej prezentującej *Dyrektorium o katechizacji*.¹⁶ Jej nagranie i tekst pomagają ustalić datę, role mówiących i kontekst wybranej wypowiedzi. Nie są zamienne z całym Dyrektorium. Konferencja może zawierać streszczenie, akcent osobisty prelegenta lub odpowiedź na konkretne pytanie. Jeśli autor fiszki podaje numer rozdziału, powinien wykazać go w samym Dyrektorium. Jeśli nie ma do niego dostępu, przypisuje tezę do konkretnej wypowiedzi na konferencji i określa ograniczenie.
+
+**Zadanie porównawcze:** zapisz w dwóch zdaniach, (1) co wolno wyczytać o wydarzeniu z urzędowego programu i (2) do jakiego wniosku program jeszcze nie wystarcza. Przykład klucza: „Źródło potwierdza konferencję określonej daty i jej temat; nie ustaliłem z tego, czy dowolny cytat z relacji został przyjęty do treści Dyrektorium”. Następnie zaproponuj podpis: „Autor wystąpienia, prezentacja Dyrektorium, 25.06.2020; komentarz do udokumentowanego kontekstu”. Wersja pisemna tego zadania jest równoważna wersji z filmem.
+
+### 15.3. Zachowaj ślad wykonania, nie dane osobiste ucznia
+
+W karcie wpisz typ wykorzystanego materiału, adres, datę kontroli i jedną granicę znaczenia. Uczestnik otrzymuje informację zwrotną w rodzaju „użyłaś prawidłowego tytułu, ale etykieta rangi nie wynika z tekstu”, a nie ocenę jego wiary, życia rodzinnego lub historii religijnej. W pracy na źródłach weryfikacja dwóch tytułów nie oznacza, że obejrzano oba filmy. Uczymy się sprawdzać zarówno zawartość, jak i uczciwość deklaracji o wykonaniu zadania.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) z [KPK, kan. 747–755](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html). Wybierz kanon określający kryterium albo granicę nadawania rangi i zacytuj jego numer, nie wymyślając fragmentu. Wstępny warsztat nie wymaga filmu; osobne źródła audiowizualne będą dodawane po sprawdzeniu konkretnej treści i wykorzystania.
 
 - [February 11, 2026 General Audience - Pope Leo XIV](https://www.youtube.com/watch?v=UUk_6q7DgzY), Vatican News, YouTube, 11.02.2026. Potwierdzono tytuł i kanał z oEmbed 4.12.2026. Język całej ścieżki, odtwarzanie, napisy i licencja niepotwierdzone. [Polski wariant tekstowy Stolicy Apostolskiej](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260211-udienza-generale.html) umożliwia to samo zadanie w § 6, lecz nie jest transkrypcją wszystkich części spotkania. Materiał katolicki, objaśniający; nie jest to nowe orzeczenie o randze każdego cytowanego zdania.⁹ ¹⁰
+
+- [March 25 2026, General Audience - Pope Leo XIV](https://www.youtube.com/watch?v=JUabAWNWirk), Vatican News, YouTube, 25.03.2026. Tytuł i kanał potwierdzono w oEmbed 4.12.2026. Odtwarzanie, napisy, język całego nagrania i licencja niepotwierdzone. [Oficjalny polski tekst audiencji](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260325-udienza-generale.html) i *Lumen gentium* 25 pozwalają wykonać zadanie z § 15.1 bez odtwarzacza. Publikacja kościelna; nie jest nowym kodeksem prawa.²² ²³
+- [Conferenza Stampa di presentazione del Direttorio per la Catechesi](https://www.youtube.com/watch?v=R6N27C1bBZs), Vatican News, YouTube, 25.06.2020. Metadane tytułu i kanału potwierdzono 4.12.2026. Tytuł i opis włoskie; nie sprawdzono języka całej ścieżki, odtwarzania, napisów ani licencji. [Tekst konferencji u wydawcy](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2020/06/25/200625c.html) stanowi niezależną alternatywę i pozwala wykonać zadanie z § 15.2. Publikacja katolicka; prezentacja dokumentu, nie cały dokument.¹⁶ ²⁴
 
 ## Bibliografia
 
@@ -307,3 +328,7 @@ Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican
 19. Kościół katolicki. Katechizm Kościoła Katolickiego, nr 66–67: Chrystus, Pośrednik i Pełnia całego Objawienia [Internet]. Watykan [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_1/iii_christ_jesus_mediator_and_fullness_of_all_revelation.index.html.
 20. Dykasteria Nauki Wiary. Normy postępowania w rozeznawaniu domniemanych zjawisk nadprzyrodzonych, nr 11–15 i art. 18 [Internet]. Watykan; 2024 maj 17 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_pl.html.
 21. Jan Paweł II. Catechesi tradendae: adhortacja apostolska o katechizacji, nr 30–31 [Internet]. Watykan; 1979 paź 16 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html.
+
+22. Leon XIV. Na fundamencie Apostołów. Kościół w swoim wymiarze hierarchicznym: audiencja generalna [Internet]. Watykan; 2026 mar 25 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260325-udienza-generale.html.
+23. Vatican News. March 25 2026, General Audience - Pope Leo XIV [wideo w Internecie]. YouTube; 2026 mar 25 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=JUabAWNWirk.
+24. Vatican News. Conferenza Stampa di presentazione del Direttorio per la Catechesi [wideo w Internecie]. YouTube; 2020 cze 25 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=R6N27C1bBZs.
