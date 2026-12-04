@@ -125,6 +125,48 @@ flowchart TD
 
 **Przypadek F.** Z komunikatu komisji w mediach społecznościowych wynika, że odbyło się spotkanie robocze o dydaktyce. Zrzut ekranu jest prawdziwy, ale nie ma tekstu deklaracji, informacji o głosowaniu ani *recognitio*. W takim stanie nie pisz „biskupi ustanowili nową doktrynę” ani „konferencja niczego nie może nauczać”. Prawidłowa odpowiedź brzmi: „To komunikat o pracach komisji; nie ustaliliśmy podstaw do zakwalifikowania go jako deklaracji z *Apostolos suos*, art. 1”. Na zajęciach oceń precyzję atrybucji, a nie przekonania ucznia.
 
+## 9. Jurysdykcja: ustal Kościół, adresata i właściwy dokument
+
+### 9.1. Łaciński kodeks i katolickie Kościoły wschodnie
+
+Kanon 1 Kodeksu prawa kanonicznego z 1983 r. wskazuje, że jego kanony dotyczą Kościoła łacińskiego.¹² Nie używaj tego do zanegowania wspólnoty wiary katolickiej ani nie zakładaj odwrotnie, że dla każdej wspólnoty katolickiej normą pierwszego odczytu jest KPK. Wschodnie Kościoły katolickie mają właściwy kodeks CCEO i, zależnie od sprawy, przepisy własne. O tym, jaka konkretna norma wiąże opisywaną osobę lub sytuację, nie rozstrzyga język liturgii, nazwa miasta ani język internetowego ogłoszenia. Na potrzeby kursu nie identyfikujemy przynależności konkretnej osoby ani nie wydajemy decyzji kanonicznych. Pokazujemy, gdzie przypisać pytanie źródłowe.
+
+Porównanie przykładów jest użyteczne: KPK 753 wymienia biskupów samodzielnie lub zgromadzonych w konferencjach biskupów i soborach partykularnych.⁴ CCEO 600 mówi o biskupach w komunii z kolegium i wymienia obok pojedynczych biskupów synody oraz sobory partykularne.¹³ Wspólne jest rozróżnienie między rolą autentycznego nauczyciela powierzonych wiernych a nieomylnością w tym wykonywaniu urzędu. Różnice organizacyjne są realne. Nie przepisuj do synodu patriarchalnego schematu głosowania z *Apostolos suos* i nie utożsamiaj wszystkich zgromadzeń na podstawie słowa „biskupi”. Jan Paweł II w przypisie 1 wyraźnie odróżnia synody określonych Kościołów wschodnich od konferencji; osobno zaznacza określony zakres odniesienia do zgromadzeń z CCEO 322.¹¹ Nie jest to podstawa do zastosowania jednego schematu do każdej eparchii albo grupy.
+
+| Pytanie źródłowe | Dokument do pierwszego porównania | Najczęstsze nadużycie |
+|---|---|---|
+| „Czy cytowany kanon należy do prawa Kościoła łacińskiego?” | KPK 1 i wskazany kanon | Przywołanie łacińskiego KPK jako jedynego kodeksu wszystkich katolików |
+| „Jak drugi kodeks opisuje autentycznych nauczycieli wiary?” | CCEO 599–600; porównawczo KPK 752–753 | Uznanie podobnej treści doktrynalnej za tożsamość każdego organu i trybu |
+| „Czy wschodnie zgromadzenie jest tym samym co konferencja łacińska?” | Przypis 1 w *Apostolos suos*, następnie rzeczywista podstawa danego organu | Zastosowanie warunków z art. 1 przed ustaleniem, o jakiej instytucji mowa |
+| „Czy o formacji w tej eparchii można wnioskować z rozkładu zajęć pobliskiej parafii?” | Właściwe przepisy i decyzja właściwego duszpasterstwa, jeśli są podane | Utożsamianie wspólnego terytorium z tożsamością właściwej władzy kościelnej |
+
+### 9.2. Dwie teczki, nie dwa wyznania
+
+**Przypadek G.** Fikcyjna organizacja znajduje regulamin spotkań wydany dla łacińskiej parafii i opis spotkania katechetycznego w parafii katolickiego Kościoła wschodniego. Dokumenty powstały w tym samym mieście. Ktoś chce wykorzystać pierwszy jako podstawę decyzji o wszystkim, co dzieje się w drugim. **Rozwiązanie:** oddziel źródła liturgiczne i organizacyjne od wspólnej wiary oraz zweryfikuj właściwy dokument i jego adresatów. Nie nazywaj drugiej tradycji z tego powodu „niekatolicką”, ale też nie zastępuj jej prawa łacińskim regulaminem.
+
+**Przypadek H.** Kursant przytacza wypowiedź duchownego z lokalnego filmu, podpisanego „katolickie spojrzenie na…”, ale nie wie, w jakim charakterze zabiera on głos. Źródło można oznaczyć jako konkretną wypowiedź i wskazać, czego nie ustalono. Jeżeli cytat ma dowodzić szerszego twierdzenia, należy wykazać związek z oficjalnym źródłem. Dwie teczki ludzkich interpretacji nie tworzą nowego obowiązku; dwa dokumenty o różnych adresatach mogą być właściwe w różnych zastosowaniach bez tworzenia sprzeczności doktrynalnej.
+
+## 10. Nauczanie i przygotowanie katechetów w praktyce
+
+### 10.1. Co ustala biskup, a co przygotowuje katecheta
+
+KPK 775 § 1 opisuje zadanie biskupa diecezjalnego w sprawach norm i pomocy katechetycznych, przy zachowaniu przepisów Stolicy Apostolskiej.¹⁴ Aktualna publikacja Stolicy Apostolskiej przy § 2 odnotowuje jego zmianę: w odniesieniu do wydawania katechizmów dla terytorium konferencji wskazuje wcześniejsze potwierdzenie Stolicy Apostolskiej (*previous confirmation* w oficjalnej publikacji angielskiej). Nie przepisuj starszej wersji bez sprawdzenia ani nie traktuj terminologii tego paragrafu jako skrótu dla warunków *Apostolos suos* omówionych w § 8. Kanon 780 wskazuje przygotowanie katechetów i formację potrzebną do właściwego pełnienia funkcji.¹⁴ To odrębne zadanie od rozstrzygania rangi każdego zdania w podręczniku.
+
+Na stacji edukacyjnej oddziel trzy poziomy. **Źródło treści:** punkt Katechizmu, dokument soborowy, papieski albo inny autoryzowany tekst stosowny do pytania. **Norma dla prowadzącego:** właściwa instrukcja, granice zadania i ustalone formy odpowiedzialności. **Decyzja dydaktyczna:** długość ćwiczenia, przykład, sposób pracy na źródłach, wariant tekstowy lub obraz. Ostatni poziom katecheta z reguły dobiera w granicach roli. Podpis „autorski scenariusz” pozwala rozpoznać, kiedy mówisz jako autor, a kiedy odtwarzasz nauczanie Kościoła.
+
+### 10.2. Posługa katechisty a funkcja prowadzącego w kursie
+
+Franciszek w *Antiquum ministerium* ustanowił świecką posługę katechisty i opisał jej charakter służebny, rozeznanie oraz potrzebę formacji (§§ 6–9).¹⁵ Nie używaj terminu „posługa ustanowiona” jako nazwy zaświadczenia ukończenia kursu, uprawnienia do orzekania o wierze lub automatycznie każdego zadania katechety. Rozróżnij ćwiczenie ról, rzeczywiste powierzenie zadań w danej wspólnocie i ustanowienie do posługi we właściwym trybie. Na zajęciach osoba, która pomaga grupie odszukać dokument, nie podejmuje przez to decyzji należącej do biskupa, nie rozpoznaje niczyjego stanu duchowego i nie wydaje zaświadczenia o osobistej wierze.
+
+Prezentacja *Dyrektorium o katechizacji* przez Biuro Prasowe Stolicy Apostolskiej w czerwcu 2020 r. jest przydatna do zrozumienia celu dokumentu i kontekstu jego wydania.¹⁶ Jest komunikatem z wystąpieniami osób przedstawiających dokument, nie jego pełnym tekstem. Jeżeli powołujesz się na sam tekst Dyrektorium, konieczny jest jego konkretny numer i odczyt. Nie przywołuj materiału prasowego jako gotowego dowodu, że pełny dokument zawiera identyczne zdanie. Nie myl też prezentacji z polską instrukcją wdrożeniową.
+
+| Kto lub co przemawia | Bezpieczny sposób atrybucji | Granica w warsztacie |
+|---|---|---|
+| Biskup określający ramy formacji | „W obrębie właściwej diecezji i roli prowadzącego stosujemy…” z oznaczeniem dokumentu | Nie twórz sam obowiązku powszechnego |
+| Koordynator formacji porządkujący pracę grupy | „To instrukcja organizacyjna dla tej grupy i daty…” | Nie przedstawiaj harmonogramu jako rozstrzygnięcia doktrynalnego |
+| Katecheta zestawiający źródła | „Źródło mówi X; przykład Y jest propozycją objaśnienia” | Nie przedstawiaj własnego przykładu jako dosłownego cytatu |
+| Uczestnik proponujący praktykę | „To propozycja do omówienia” | Nie wiąż udziału w kursie z podpisywaniem deklaracji wiary lub publicznym wyznaniem trudności |
+
 ## Materiały audiowizualne i źródła internetowe
 
 Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) z [KPK, kan. 747–755](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html). Wybierz kanon określający kryterium albo granicę nadawania rangi i zacytuj jego numer, nie wymyślając fragmentu. Wstępny warsztat nie wymaga filmu; osobne źródła audiowizualne będą dodawane po sprawdzeniu konkretnej treści i wykorzystania.
@@ -145,3 +187,9 @@ Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican
 10. Vatican News. February 11, 2026 General Audience - Pope Leo XIV [wideo w Internecie]. YouTube; 2026 lut 11 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=UUk_6q7DgzY.
 
 11. Jan Paweł II. Apostolos suos: list apostolski motu proprio o naturze teologicznej i prawnej konferencji biskupów, nr 21–24, normy uzupełniające art. 1–3 i przypis 1 [Internet]. Watykan; 1998 maj 21 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_22071998_apostolos-suos.html.
+
+12. Kościół katolicki. Kodeks prawa kanonicznego, księga I, kan. 1–6 [Internet]. Watykan [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann1-6_en.html.
+13. Jan Paweł II. Codex Canonum Ecclesiarum Orientalium, kan. 599–600, tekst łaciński [Internet]. Watykan; 1990 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html.
+14. Kościół katolicki. Kodeks prawa kanonicznego, księga III, kan. 756–780, w tym 775 i 780, z oznaczeniem zmiany § 2 [Internet]. Watykan [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann756-780_en.html.
+15. Franciszek. Antiquum ministerium: list apostolski motu proprio ustanawiający posługę katechety, nr 6–9 [Internet]. Watykan; 2021 maj 10 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/francesco/pl/motu_proprio/documents/papa-francesco-motu-proprio-20210510_antiquum-ministerium.html.
+16. Biuro Prasowe Stolicy Apostolskiej. Prezentacja Dyrektorium o katechizacji: materiały konferencji prasowej [Internet]. Watykan; 2020 cze 25 [cyt. 2026 gru 4]. Dostęp: https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2020/06/25/200625c.html.
