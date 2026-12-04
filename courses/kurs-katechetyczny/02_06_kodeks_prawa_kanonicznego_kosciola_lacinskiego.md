@@ -148,6 +148,41 @@ Zgodnie z `Sacrosanctum Concilium` nr 22, regulacja liturgii należy do władzy 
 
 **Przypadek K: notatka w sieci a przepis.** W folderze „liturgia” znajdują się: ustawa, zatwierdzony tekst księgi i niepodpisana lista komunikacyjna. Na liście organizacyjnej wpisano inną instrukcję niż w źródle wyższym. Zadaniem kursanta nie jest osąd duszpasterza ani publikacja zarzutu. Ma ustalić daty, wydanie, terytorium i rodzaj dokumentu, po czym zaznaczyć rozbieżność i poprosić o wyjaśnienie przed modyfikacją praktyki [16]. W [karcie klasyfikacji źródeł CSV](assets/02_06_karta_sprawdzania_zrodel.csv) wpisz osobno te informacje i pytania wymagające dalszego sprawdzenia.
 
+### 4.4. Prawo partykularne: nie tylko nazwa dokumentu
+
+Kiedy ktoś przynosi plik „zasady parafialne”, warto zacząć od pytania, czy w ogóle jest to prawo partykularne, a nie od oceny, czy polecenie brzmi rozsądnie. Kan. 381 §1 opisuje zwyczajną, własną i bezpośrednią władzę biskupa diecezjalnego w powierzonej mu diecezji w granicach prawa; część zagadnień może być zastrzeżona innej władzy. Kan. 391 odróżnia władzę ustawodawczą wykonywaną przez samego biskupa od wykonawczej i sądowniczej wykonywanych według prawa w różnych trybach [17]. Nie zamieniaj pracy biura diecezjalnego w dowód, że to biuro samo jest prawodawcą.
+
+Na poziomie konferencji episkopatu trzeba sprawdzić, czy chodzi o dekret ogólny w znaczeniu kan. 455. Konferencja wydaje takie dekrety w sprawach przewidzianych przez prawo powszechne albo na podstawie szczególnego mandatu Stolicy Apostolskiej. Do ważnego podjęcia dekretu wymagana jest w zgromadzeniu plenarnym większość co najmniej dwóch trzecich głosów członków z głosem stanowiącym. Dekret nie nabiera mocy wiążącej bez wymaganej kontroli Stolicy Apostolskiej i prawidłowej promulgacji; sposób promulgacji i dzień obowiązywania określa konferencja stosownie do kan. 455 §3 [18]. To minimum rozpoznawcze typu aktu, nie instrukcja rozstrzygania ważności konkretnej decyzji. Gdy nie udzielono konferencji kompetencji ustawodawczej w danym zagadnieniu, kan. 455 §4 zachowuje kompetencję właściwych biskupów i odrębnie opisuje warunek działania w imieniu wszystkich. Nie uznawaj dwóch trzecich głosów za podstawę działania w dowolnym obszarze.
+
+| Co leży na stole? | Jaki jest test rozpoznania | Jaki błąd wychwycić |
+|---|---|---|
+| Dokument podpisany przez biskupa diecezjalnego | Ustal funkcję, w jakiej działał, adresata, zakres terytorialny, formę i ogłoszenie. | Uznanie każdego listu, instrukcji lub wypowiedzi za nową ustawę diecezjalną. |
+| Dekret ogólny konferencji | Sprawdź podstawę kompetencji, podjęcie, dokument kontroli Stolicy Apostolskiej, promulgację i datę obowiązywania. | Mylenie daty zebrania z dniem, od którego wiąże tekst. |
+| Instrukcja wykonawcza | Ustal, jaki przepis wyjaśnia i dla kogo przewidziano wykonanie według kan. 34 [16]. | Przypisanie jej mocy uchylenia ustawy albo nadania nowych uprawnień samą zmianą nazwy. |
+| Deklaracja doktrynalna konferencji | Ustal, czy chodzi o przypadek określony w `Apostolos suos` i jego normach uzupełniających [19]. | Przeniesienie trybu dekretu ogólnego jeden do jednego na deklarację nauczania. |
+| Komunikat organizacyjny | Ustal usługę, działanie i odbiorcę; dopiero potem sprawdź, czy podano źródło normy. | Traktowanie ogłoszenia terminu spotkania jako ustawy dla wszystkich diecezji. |
+
+**Dwie kategorie, dwa pytania prawne.** W normach uzupełniających `Apostolos suos` droga publikacji deklaracji doktrynalnej w imieniu konferencji jako autentycznego nauczania obejmuje aprobatę jednomyślną biskupów członków albo, przy wymaganej większości na zgromadzeniu plenarnym, `recognitio` Stolicy Apostolskiej [19]. Nie utożsamiaj tej drogi z kan. 455 ani z rozróżnieniem `recognitio` i `confirmatio` przekładu z kan. 838. Podobieństwo słownictwa nie dowodzi identyczności skutków. Kursant sprawdza **rodzaj aktu przed zastosowaniem reguły**, nie wyciąga wniosku z samego odsetka lub nazwy czynności.
+
+### 4.5. Warsztat: cztery daty jednego polskiego aktu
+
+W urzędowych [Aktach Konferencji Episkopatu Polski, nr 31/2019](https://episkopat.pl/files/24.bkt/04/04/242459_KgjK_31_KEP__Akta_2019.pdf#page=27) zapisano historię promulgacji dekretu o rozmowach kanoniczno-duszpasterskich z narzeczonymi. Archiwalna publikacja służy ćwiczeniu chronologii, nie samodzielnemu ustalaniu wymagań dla konkretnej pary. Daty niżej opierają się na dokumencie przewodniczącego i sekretarza generalnego [20].
+
+| Zdarzenie | Data | Co należy wpisać w metryce |
+|---|---|---|
+| Data dekretu ogólnego | 8.10.2019 | Oznaczenie dokumentu i data aktu. |
+| `Recognitio` Kongregacji ds. Biskupów | 04.11.2019 | Odrębny krok opisany w ogłoszeniu promulgacyjnym. Nie jest datą obowiązywania. |
+| Promulgacja w zakładce Akta KEP | 26.11.2019 | Wskazany sposób publicznego ogłoszenia aktu. |
+| Początek obowiązywania | 01.06.2020 | Odrębny termin podany w ogłoszeniu na mocy uchwały KEP z 18.11.2019. |
+
+**Przypadek L: kategoria zamiast skrótu.** Ktoś zestawia narodowy dekret o przygotowaniu do małżeństwa i komunikat przypominający o godzinach kancelarii, bo oba mają logo tej samej instytucji. Wymień dwa pola, które różnicują dokumenty: podstawa i tryb wydania oraz zakres prawny. Logo nie dowodzi, kto stanowił normę, a ogłoszenie organizacyjne nie przechodzi automatycznie w akt powszechny.
+
+**Przypadek M: daty pochodzą z jednego pliku.** Uczestnik podaje 26 listopada jako początek obowiązywania. Wskazuj błąd przez nazwę zdarzenia, nie przez zapamiętany odstęp miesięcy. Odpowiedź: 26.11.2019 to wskazany moment promulgacji, 1.06.2020 to wskazane wejście w życie. Numer zeszytu jest dowodem źródłowym, nie przepisem, żeby od każdej publikacji odliczać ten sam odstęp.
+
+**Przypadek N: stosowanie poza terytorium.** W polskojęzycznej grupie za granicą ktoś chce bez sprawdzenia zastosować polski akt tylko dlatego, że kurs i formularz są w tym samym języku. Właściwa notatka brzmi: „Najpierw ustal właściwą jurysdykcję, podmiot i aktualne źródło; sam język nie określa mocy prawnej”. Nie wydawaj decyzji dotyczącej tej grupy na podstawie dydaktycznego przykładu.
+
+**Przypadek O: nazwa dokumentu a rodzaj czynności.** W skróconej notatce „uznano na zgromadzeniu” nie wiadomo, czy chodzi o głosowanie dekretu, wypowiedź doktrynalną, czy roboczą aprobatę planu. Zanim analizujesz liczbę głosów, wpisz „rodzaj aktu nieustalony”, poproś o dokument źródłowy i wskaż, dlaczego samo wspólne słowo nie pozwala dobrać normy.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 [Vatican News, „Lettera Apostolica Antiquum ministerium – Papa Francesco istituisce il ministero di catechista”](https://www.youtube.com/watch?v=xIV64KHQpuo), YouTube, 11.05.2021, metadane oficjalnego kanału rozpoznane 4.12.2026. Tytuł i opis określają prezentację z Biura Prasowego; IT według strony i charakteru prezentacji. Nie poświadczono odtworzenia, kompletnej ścieżki, napisów ani prawa do dalszego użycia. **Zadanie:** wykonaj ćwiczenie E, używając [zapisu wystąpień Biura Prasowego](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/05/11/210511b.html) jako alternatywy z polskim poleceniem i [polskiego tekstu aktu](https://www.vatican.va/content/francesco/pl/motu_proprio/documents/papa-francesco-motu-proprio-20210510_antiquum-ministerium.html) jako podstawy. Nawet przy dostępie do filmu odpowiedź o normie musi wskazywać akt, nie wyłącznie omawiającą go wypowiedź.
@@ -177,4 +212,9 @@ Zgodnie z `Sacrosanctum Concilium` nr 22, regulacja liturgii należy do władzy 
 15. Franciszek. *Magnum principium*, zmienione brzmienie kan. 838. 3 wrz 2017 [Internet; cyt. 4 gru 2026]. [Tekst i data obowiązywania](https://www.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio_20170903_magnum-principium.html).
 16. Stolica Apostolska. Kodeks prawa kanonicznego, kan. 29–34 [Internet; cyt. 4 gru 2026]. [Dekrety ogólne i instrukcje](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann29-34_en.html).
 
-**Stan lekcji:** szkic warsztatu z chronologii, interpretacji i rozpoznawania źródeł liturgicznych. Kolejno do opracowania: głębszy warsztat norm partykularnych i ocena kolejnych przykładów. Przed zamknięciem: niezależna redakcja merytoryczna oraz kontrola Moodle.
+17. Stolica Apostolska. Kodeks prawa kanonicznego, księga II, kan. 381 i 391 [Internet; cyt. 4 gru 2026]. [Biskupi diecezjalni](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann381-402_en.html).
+18. Stolica Apostolska. Kodeks prawa kanonicznego, księga II, kan. 447–459, w tym 455 [Internet; cyt. 4 gru 2026]. [Konferencje biskupów](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann431-459_en.html).
+19. Jan Paweł II. *Apostolos suos*, 21 maja 1998, normy uzupełniające, art. 1 [Internet; cyt. 4 gru 2026]. [Tekst](https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_22071998_apostolos-suos.html).
+20. Konferencja Episkopatu Polski. Akta KEP nr 31/2019, s. 26–28, `recognitio`, obwieszczenie promulgacji i początek dekretu [Internet; cyt. 4 gru 2026]. [Akta KEP](https://episkopat.pl/files/24.bkt/04/04/242459_KgjK_31_KEP__Akta_2019.pdf#page=27).
+
+**Stan lekcji:** szkic warsztatu z chronologii, interpretacji i rozpoznawania źródeł liturgicznych. Dodano warsztat norm partykularnych i cztery przypadki L–O. Kolejno do opracowania: praktyka odczytywania zasięgu norm w konkretnym kontekście kościelnym i dalsze materiały dostępnościowe. Przed zamknięciem: niezależna redakcja merytoryczna oraz kontrola Moodle.
