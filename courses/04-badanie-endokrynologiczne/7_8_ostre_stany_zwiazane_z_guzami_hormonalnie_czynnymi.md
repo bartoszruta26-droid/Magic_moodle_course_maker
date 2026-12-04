@@ -66,11 +66,50 @@ Alternatywa tekstowa: sytuacja nagła ma pierwszeństwo. W zgłoszeniu najpierw 
 3. **Jak poprawić przekaz „guza nigdy nie było”?** „Osoba nie zgłasza znanego wcześniej guza; nie mamy wcześniejszej dokumentacji”. To nie jest twierdzenie o nieistnieniu guza.
 4. **Co zaznaczyć, gdy łączność zakończyła się przed powtórzeniem komunikatu?** „Przekaz podjęto; nie potwierdzono odbioru kluczowej informacji”; w realnej sytuacji obowiązuje przewidziany tryb zastępczy, a w ćwiczeniu odpowiednio działa prowadzący.
 
-[Bank ośmiu pytań GIFT](question-bank/7_8.gift) służy powtórce, nie potwierdza uprawnień klinicznych.
+[Bank pytań GIFT](question-bank/7_8.gift) służy powtórce, nie potwierdza uprawnień klinicznych.
+
+## 7. Warsztat: ustal, co potwierdzono w przekazie
+
+Wizualna kolejność pól w dokumentacji nie określa kolejności komunikatu. W symulacji użyj **SBAR** jako ramy: **S** (co właśnie się dzieje i dlaczego trzeba działać), **B** (jaka informacja z przeszłości jest istotna dla tej sytuacji), **A** (co zostało zaobserwowane, zmierzone lub pozostaje niepewne), **R** (jakiego działania w ramach odpowiedniej procedury oczekujesz od odbiorcy). WHO wskazuje ramy ustrukturyzowanej komunikacji, a AHRQ opisuje je jako narzędzia zespołowe [6,7]. Nie jest to polski algorytm dyspozytorski. Przy realnym połączeniu na numer alarmowy podaj miejsce, odpowiadaj na pytania i postępuj zgodnie z poleceniami dyspozytora [9]; nie odkładaj połączenia, by najpierw sformułować pełny SBAR.
+
+### 7.1. Dwie godziny, trzy źródła
+
+Prowadzący odczytuje poniższe fikcyjne wiadomości w podanej kolejności. Ich kolejność podania **nie** jest chronologią zdarzenia. W polu „godzina” zapisz oddzielnie czas samego zdarzenia, gdy znany, i czas odebrania informacji. Nie rozstrzygaj klinicznej przyczyny.
+
+| Ważna informacja w scenariuszu | Co wiadomo i skąd | Czego nie dopisywać |
+|---|---|---|
+| O 14:06 uczestniczka widzi wyraźnie ograniczony kontakt. | Własna obserwacja stanu o 14:06; w fikcyjnej karcie zostaje przekazana od razu. | „Objaw zaczął się o 14:06”. To godzina obserwacji, nie potwierdzony początek. |
+| O 14:07 świadek mówi, że zmiana mogła zacząć się około 13:55. | 14:07 to chwila uzyskania relacji; 13:55 jest przybliżonym czasem według świadka. | „Początek o 13:55 na pewno”. Określenie „około” i źródło muszą pozostać. |
+| O 14:08 druga osoba pokazuje stary wpis o zmianie w nadnerczu, bez bieżącej charakterystyki. | Tekst dokumentu z wcześniejszej wizyty, bez danych o czynności hormonalnej. | „Dzisiaj wystąpił przełom z powodu rozpoznanego PPGL”. Wpis o zmianie nie równa się rozpoznaniu. |
+| O 14:09 inny świadek podaje wartość glukozy bez jednostki, bez czasu i bez możliwości okazania urządzenia. | Relacja zgłoszona po pierwszym przekazie. Wartość niepotwierdzona, warunki nieznane. | Jednostki, czasu pobrania ani laboratoryjnego charakteru pomiaru. |
+
+Przykład pierwszego przekazu (fikcyjna rozmowa wewnątrz zespołu): „O 14:06 zauważyłam wyraźne pogorszenie kontaktu. Nie znam czasu początku ani przyczyny. Proszę o pilne przejęcie zgłoszenia zgodnie z procedurą”. Przykład uzupełnienia: „O 14:07 świadek wskazał możliwy początek około 13:55. Odczytano opis wcześniejszej zmiany w nadnerczu, lecz nie mamy informacji o jej czynności. To uzupełnienie, nie zmiana wcześniejszej obserwacji”. Jeżeli nie ma odbiorcy, nie zapisuj osiągniętego przekazania tylko dlatego, że wypowiedziano lub wysłano komunikat.
+
+### 7.2. Powtórzenie nie sprawdza poprawności pomiaru
+
+AHRQ opisuje *check-back* jako weryfikację, czy wymieniona informacja została odebrana zgodnie z intencją: nadawca przekazuje, odbiorca powtarza ważny element, nadawca potwierdza lub poprawia [8]. Odbiorca może poprawnie powtórzyć informację, która sama pozostaje niepewna. To **potwierdzenie komunikacji**, nie potwierdzenie rozpoznania ani formalnego przejęcia odpowiedzialności.
+
+![Trzy etapy potwierdzenia: przekazanie, powtórzenie, potwierdzenie albo korekta; samo potwierdzenie komunikatu nie potwierdza diagnozy](materialy/7_8_petla_przekazu.svg)
+
+**Wersja bez grafiki:** nadawca podaje bieżące zagrożenie i oznacza niewiadomą; odbiorca powtarza kluczowy element (również niewiadomą); nadawca potwierdza albo koryguje. Jeżeli odpowiedź nie nadeszła, zapis brzmi „brak potwierdzenia”, a dalsza komunikacja przebiega według miejscowej ścieżki.
+
+| Próba szkoleniowa | Kluczowa różnica | Zapis po ćwiczeniu |
+|---|---|---|
+| D. Odbiorca powtarza „początek o 14:06”. | Pomylił czas obserwacji z czasem początku. | „Skorygowano: 14:06 oznacza obserwację. Według świadka około 13:55, niepotwierdzone”. |
+| E. Potwierdzono przyjęcie zgłoszenia, ale nie odniesiono się do planu przejęcia przypadku. | Dwa różne statusy: odbiór wiadomości i przejęcie dalszego działania. | „Odbiór potwierdzono; przejęcie nie zostało potwierdzone”. |
+| F. Druga aktualizacja przeczy pierwszej relacji świadka. | Uzasadniona korekta ma nowe źródło i godzinę; nie podmienia się po cichu starszej. | „Pierwsza relacja o 14:07; o 14:10 inny świadek podał odmienny czas. Początek nieustalony”. |
+
+### 7.3. Jak przeprowadzić i ocenić próbę
+
+Jedna osoba przekazuje, druga odgrywa odbiorcę, trzecia notuje. W każdej próbie obserwator sprawdza cztery kryteria: **priorytet**, **rozdzielenie źródeł i czasów**, **ujawnienie niewiadomej**, **odnotowanie faktycznego stopnia potwierdzenia**. Jeśli próba łączności zakończy się przed powtórzeniem komunikatu, ćwiczenie kończy się zapisem „niepotwierdzony” i skierowaniem według uzgodnionego planu ćwiczenia. „Nie potwierdzono” nie znaczy „nikt nie słyszał”, a „powtórzono poprawnie” nie znaczy „czynność wykonano”.
+
+Po ćwiczeniu prowadzący pyta, które dane były zbędne na etapie pierwszego alarmu. W kartach używaj tylko fikcyjnych identyfikatorów; do ćwiczenia nie zbieraj wypisów, danych o rodzinie ani zdjęć urządzeń osób prawdziwych. Miarą sukcesu jest bezpieczny, odtwarzalny przekaz, nie liczba omówionych rozpoznań. [Karta ćwiczeń CSV](materialy/7_8_karta_przekazu.csv) zawiera nowe sceny D–F; równoważny opis w tabeli jest dostępny bez arkusza.
 
 ## Materiały audiowizualne i źródła internetowe
 
 [Endocrine Society, Genes and Surveillance for Patients and Family With Familial Pheochromocytoma and Paraganglioma Syndromes](https://media.endocrine.org/Video/Genes_and_Surveillance_for_Patients_and_Family_With_Familial_Pheochromocytoma_and_Paraganglioma_Syndromes/3F700304-3E56-41BC-A163-BE01D8068C8F): strona wydawcy zweryfikowana 4.12.2026, nagranie specjalistyczne dotyczące dziedzicznych zespołów i nadzoru, EN według tytułu. Odtwarzanie, napisy, ewentualne wymagania dostępu i zasady ponownego użycia niepotwierdzone. Nie używamy materiału do decyzji ratunkowych. **Zadanie dostępne bez wideo:** w oparciu o kliniczne źródła [2,3] i §3 oddziel na karcie A informacje istotne do przekazu teraz od informacji o hospitalizacji, rodzinie lub genetyce do uzupełnienia w opiece dalszej.
+
+[AHRQ, TeamSTEPPS: Check-Back in Inpatient Surgical Teams](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) (EN, USA). Strona wydawcy potwierdza nazwę i czas nagrania (15 s) oraz zawiera tekstowe przykłady metody. Odtwarzanie, napisy i ponowne użycie nagrania niepotwierdzone (4.12.2026). Zadanie alternatywne: przeprowadź scenę D z §7.2, zachowując znacznik „według świadka”. Jest to przykład komunikacji, nie materiał rozpoznawania przyczyn endokrynologicznych ani instrukcja dla dyspozytora w Polsce.
 
 ## Piśmiennictwo (Vancouver)
 
@@ -79,5 +118,10 @@ Alternatywa tekstowa: sytuacja nagła ma pierwszeństwo. W zgłoszeniu najpierw 
 3. Japan Endocrine Society. Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025. Endocr J. doi:10.1507/endocrj.EJ25-0165. [Wytyczna, kontekst japoński](https://www.jstage.jst.go.jp/article/endocrj/advpub/0/advpub_EJ25-0165/_article).
 4. Cryer PE, Axelrod L, Grossman AB, et al. Evaluation and Management of Adult Hypoglycemic Disorders: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2009;94(3):709–728. [Opis znaczenia triady](https://academic.oup.com/jcem/article/94/3/709/2596247).
 5. Baldeweg SE, Vanderpump M, Drake W, et al. Society for Endocrinology endocrine emergency guidance: emergency management of pituitary apoplexy in adult patients. Endocr Connect. 2016;5(5):G12–G15. [Wytyczna](https://pmc.ncbi.nlm.nih.gov/articles/PMC5314810/).
+
+6. WHO Collaborating Centre for Patient Safety Solutions. Communication During Patient Hand-Overs. Patient Safety Solutions. 2007;1(solution 3). [Materiał WHO](https://www.who.int/docs/default-source/patient-safety/patient-safety-solutions/ps-solution3-communication-during-patient-handovers.pdf).
+7. Agency for Healthcare Research and Quality. TeamSTEPPS: Tool: SBAR [Internet; cyt. 4 gru 2026]. [Opis narzędzia AHRQ](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html).
+8. Agency for Healthcare Research and Quality. TeamSTEPPS: Tool: Check-Back (or Repeat-Back) [Internet; cyt. 4 gru 2026]. [Opis i przykłady AHRQ](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html).
+9. Pacjent.gov.pl. Pogotowie i numer alarmowy [Internet; cyt. 4 gru 2026]. [Co przekazać dyspozytorowi](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
 
 **Stan:** rozdział roboczy. Niezależna recenzja kliniczna, lokalna redakcja dydaktyczna i próba importu do Moodle pozostają otwarte.

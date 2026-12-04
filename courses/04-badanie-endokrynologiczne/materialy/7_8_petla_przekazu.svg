@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="t d">
+<title id="t">Potwierdzenie komunikatu w trzech krokach</title>
+<desc id="d">Nadawca przekazuje istotny fakt i niewiadomą. Odbiorca powtarza je. Nadawca potwierdza lub koryguje. Wymiana nie potwierdza diagnozy ani przejęcia opieki.</desc>
+<rect width="1000" height="270" fill="#ffffff"/>
+<g fill="#eaf3f9" stroke="#1b526f" stroke-width="2">
+<rect x="26" y="71" width="283" height="107" rx="13"/><rect x="358" y="71" width="283" height="107" rx="13"/><rect x="690" y="71" width="284" height="107" rx="13"/>
+</g>
+<g fill="#12364a" font-family="DejaVu Sans, sans-serif" text-anchor="middle">
+<text x="500" y="43" font-size="27" font-weight="700">Weryfikacja przekazu, nie diagnozy</text>
+<text x="167" y="110" font-size="22" font-weight="700">1. Przekaż</text><text x="167" y="146" font-size="18">Fakt i niewiadomą</text>
+<text x="499" y="110" font-size="22" font-weight="700">2. Powtórz</text><text x="499" y="146" font-size="18">Klucz i granicę pewności</text>
+<text x="832" y="110" font-size="22" font-weight="700">3. Zamknij pętlę</text><text x="832" y="146" font-size="18">Potwierdź lub skoryguj</text>
+<text x="500" y="228" font-size="21">Odbiór komunikatu nie jest potwierdzeniem przejęcia opieki.</text>
+</g>
+<path d="M317 123 H345 M337 115 L345 123 L337 131 M649 123 H677 M669 115 L677 123 L669 131" fill="none" stroke="#1b526f" stroke-width="4" stroke-linecap="round"/>
+</svg>
