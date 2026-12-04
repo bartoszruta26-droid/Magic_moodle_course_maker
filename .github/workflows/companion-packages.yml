@@ -1,0 +1,36 @@
+name: Build and verify companion packages
+on:
+  push:
+    branches: [main, "feature/**"]
+    paths:
+      - "moodle-plugin/local/magicmoodle/**"
+      - "plugins/magic-moodle-course-maker-plugin/**"
+      - "magic_moodle/companion_packages.py"
+      - "tests/core/test_companion_packages.py"
+      - ".github/workflows/companion-packages.yml"
+  pull_request:
+    paths:
+      - "moodle-plugin/local/magicmoodle/**"
+      - "plugins/magic-moodle-course-maker-plugin/**"
+      - "magic_moodle/companion_packages.py"
+      - ".github/workflows/companion-packages.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m pytest -q tests/core/test_companion_packages.py
+      - run: python -m magic_moodle.companion_packages --output build/companions
+      - uses: actions/upload-artifact@v4
+        with:
+          name: companion-packages-${{ github.sha }}
+          path: build/companions/
+          if-no-files-found: error
+          retention-days: 30
