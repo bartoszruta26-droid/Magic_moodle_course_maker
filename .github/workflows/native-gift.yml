@@ -1,0 +1,29 @@
+name: Experimental native GIFT scanner
+on:
+  push:
+    branches: [main, "feature/**"]
+    paths:
+      - "native/**"
+      - ".github/workflows/native-gift.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rust:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: native/rust
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install 1.85.1 --profile minimal
+      - run: rustc --version && cargo --version
+      - run: cargo test --locked
+      - run: cargo build --locked --release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: experimental-rust-gift-${{ github.sha }}
+          path: native/rust/target/release/mm-gift-scan
+          if-no-files-found: error
+          retention-days: 7

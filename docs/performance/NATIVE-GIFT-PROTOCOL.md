@@ -1,0 +1,5 @@
+# Native GIFT scanner experiment (MM-0.2.3-1.1 candidate)
+
+The production GIFT parser and CLI remain Python. Rust 1.85.1, dependency-free workspace, no unsafe. This prototype scans already-separated fragments for the first balanced unescaped brace block; headers, scoring, feedback, source lines and full validation remain Python. It does not replace Moodle grading.
+
+Protocol v1: stdin single binary frame MMG1, little-endian u32 count, then count repetitions of u32 length and exact UTF-8 bytes. Total input <=8 MiB, count <=100,000. Output MMR1, count, then two u32 byte offsets per fragment (opening and closing brace inclusive); both 0xffffffff indicate missing block. Invalid UTF-8, truncation, surplus bytes, wrong magic and over-limit frames fail before any result is emitted (exit 2). Ownership stays with each process; no shared pointer ABI. A caller must validate response shape and offsets, convert byte offsets correctly, and retain Python fallback. Compilation is not a performance result. The general native GO/NO-GO and paired full parser, memory, process overhead, portability tests remain open. No automatic backend activation.
