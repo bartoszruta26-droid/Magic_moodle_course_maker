@@ -35,6 +35,43 @@ W warsztacie kursant nazywa różnicę między zgłaszanym objawem, pomiarem, od
 
 Wytyczne Society for Endocrinology wskazują, że w dorosłej populacji apopleksja przysadki jest rzadka i wymaga pilnego postępowania; nagły silny ból głowy z zaburzeniami widzenia lub stanu świadomości nie może być lekceważony, także bez znanego wcześniej guza przysadki [5]. Są to dane do pilnego różnicowania, nie test rozpoznający. W przekazie odnotuj początek bólu, nową zmianę widzenia, kontakt i źródło wiedzy o wcześniejszym guzie, jeśli w ogóle jest znany. Nie opisuj tego jako „potwierdzonego przełomu z nadmiaru hormonów”. Za rozpoznanie i leczenie odpowiada uprawniony zespół. Brytyjska wytyczna służy wyjaśnieniu problemu, nie zastępuje polskiej organizacji pomocy.
 
+## 6. Warsztat: zagrożenie, obserwacja i hipoteza
+
+```mermaid
+flowchart TD
+    A["Ustal bieżący stan i co wiadomo na pewno"] --> B{"Rozpoznano zagrożenie?"}
+    B -->|Tak| C["Zatrzymaj planową rozmowę i uruchom miejscową pomoc"]
+    B -->|Nie ustalono| D["Sprawdź dane istotne dla bezpieczeństwa"]
+    D --> B
+    B -->|Brak alarmu w otrzymanych danych| E["Zapisz oś czasu, źródła i ograniczenia"]
+    C --> F["Przekaż bieżące zagrożenie i wcześniejszą dokumentację oddzielnie"]
+    E --> F
+    F --> G["Zapisz przejęcie i rzeczywisty wynik przekazu"]
+```
+
+Alternatywa tekstowa: sytuacja nagła ma pierwszeństwo. W zgłoszeniu najpierw podaj to, co dzieje się teraz; dopiero potem wcześniejszą dokumentację guza lub hipotezę. Gdy stan nie jest jasny, ustal informacje niezbędne dla bezpieczeństwa bez zbędnych pomiarów. Przy rozpoznanym alarmie nie wracaj na ścieżkę zbierania pełnej dokumentacji. Adresatowi pozwól powtórzyć kluczowy element przekazu; potwierdź lub skoryguj.
+
+| Fikcyjna karta | Najpilniejszy element przekazu | Czego nie rozstrzyga kursant |
+|---|---|---|
+| A. W karcie wypisu widnieje wcześniejszy PPGL. Dziś pojawia się nowy utrzymujący ostry ból w klatce i duszność, odrębne od krótkich dawnych napadów kołatania. | „Nowy ostry ból i duszność, od [czas zgłoszony]; wcześniej PPGL według wypisu”. Uruchom symulowaną ścieżkę pilną. | Czy obecny ból wynika z wydzielania katecholamin, choroby serca czy innej przyczyny. Nie czeka na komplet dokumentów. |
+| B. W życiu codziennym powtarzały się epizody z drżeniem; teraz osoba ma nową zmianę kontaktu. Świadek widział wartość na urządzeniu, nie zna metody ani jednostki. | Zmiana kontaktu, godzina i bezpiecznie dostępne fakty. Wartość od świadka nie jest zweryfikowanym pomiarem laboratoryjnym. Nie odraczaj wezwania w oczekiwaniu na triadę. | Typ hipoglikemii, rozpoznanie insulinoma oraz inne przyczyny zmiany stanu. |
+| C. Osoba bez rozpoznanego guza opisuje nagły silny ból głowy i nową trudność w widzeniu. W materiale nie ma wyniku badania obrazowego. | Nagły początek, nowa trudność widzenia, obecny stan kontaktu i brak danych obrazowych. Pilne przekazanie zgodnie z miejscowymi zasadami. | Ani apopleksji przysadki, ani innej przyczyny bólu nie potwierdza sam wywiad. Brak wcześniejszego rozpoznania nie wyklucza stanu nagłego. |
+
+[Karta obserwacji w CSV](materialy/7_8_karta_przekazu.csv) zawiera fikcyjne warianty, bez danych pacjentów. Osoba prowadząca zapisuje moment rozpoznania pilności, stwierdzenie uczestnika o źródle informacji oraz to, czy odbiorca właściwie powtórzył alarm. Nie wpisuj „pominięto” w sytuacji, w której prowadzący nie odczytał właściwej karty. Nie przyznawaj zaliczenia na podstawie sumy punktów, gdy uczestnik rozpoznaje alarm, lecz nie uruchamia uzgodnionego sposobu pilnego przekazania.
+
+### Pytania do omówienia po ćwiczeniu
+
+1. **Czy historia stwierdzonego PPGL tłumaczy dzisiejszy ostry ból?** Zapis historyczny jest istotną informacją dla zespołu, nie dowodem etiologii nowego bólu.
+2. **Czy ustąpienie objawów po korekcie glikemii wystarcza do rozpoznania insulinoma?** Nie. W specjalistycznej ocenie jest to jeden z elementów oceny hipoglikemii. Rozpoznanie przyczyny wymaga innych danych.
+3. **Jak poprawić przekaz „guza nigdy nie było”?** „Osoba nie zgłasza znanego wcześniej guza; nie mamy wcześniejszej dokumentacji”. To nie jest twierdzenie o nieistnieniu guza.
+4. **Co zaznaczyć, gdy łączność zakończyła się przed powtórzeniem komunikatu?** „Przekaz podjęto; nie potwierdzono odbioru kluczowej informacji”; w realnej sytuacji obowiązuje przewidziany tryb zastępczy, a w ćwiczeniu odpowiednio działa prowadzący.
+
+[Bank ośmiu pytań GIFT](question-bank/7_8.gift) służy powtórce, nie potwierdza uprawnień klinicznych.
+
+## Materiały audiowizualne i źródła internetowe
+
+[Endocrine Society, Genes and Surveillance for Patients and Family With Familial Pheochromocytoma and Paraganglioma Syndromes](https://media.endocrine.org/Video/Genes_and_Surveillance_for_Patients_and_Family_With_Familial_Pheochromocytoma_and_Paraganglioma_Syndromes/3F700304-3E56-41BC-A163-BE01D8068C8F): strona wydawcy zweryfikowana 4.12.2026, nagranie specjalistyczne dotyczące dziedzicznych zespołów i nadzoru, EN według tytułu. Odtwarzanie, napisy, ewentualne wymagania dostępu i zasady ponownego użycia niepotwierdzone. Nie używamy materiału do decyzji ratunkowych. **Zadanie dostępne bez wideo:** w oparciu o kliniczne źródła [2,3] i §3 oddziel na karcie A informacje istotne do przekazu teraz od informacji o hospitalizacji, rodzinie lub genetyce do uzupełnienia w opiece dalszej.
+
 ## Piśmiennictwo (Vancouver)
 
 1. Pacjent.gov.pl. Na ratunek [Internet; cyt. 4 gru 2026]. [Organizacja pomocy w Polsce](https://pacjent.gov.pl/na-ratunek).
