@@ -21,3 +21,15 @@
 ~Oceniono tę samą bliznę dzisiaj#Tego miejsca nie widziano.
 ~Dopisano rodzaj i datę dawnego zabiegu#Bez źródła nie można tego ustalić.
 }
+
+::PUL_03_03_05::Dwa fikcyjne zdjęcia wykonano przy różnym oświetleniu. Na drugim okolica ust wygląda inaczej. Jaki wpis jest uzasadniony? {
+=Warunki porównania barwy różniły się, zmiany nie można na tej podstawie potwierdzić#Oświetlenie ogranicza porównanie obrazów.
+~Potwierdzono poprawę utlenowania na drugim zdjęciu#Barwa zdjęcia nie jest pomiarem utlenowania.
+~Na pierwszym zdjęciu na pewno wystąpiła sinica#Różnica w wyglądzie materiału nie jest jej potwierdzeniem.
+}
+
+::PUL_03_03_06::Widać podłużną linię na prawym boku. Nie znamy jej pochodzenia. Jak sporządzić zapis? {
+=Określić lokalizację i wygląd, zaznaczyć że przyczyny nie ustalono#Rozdziela to obserwację od wywiadu i wniosku.
+~Nadać nazwę operacji na podstawie strony klatki#Z samej lokalizacji nie wynika rodzaj zabiegu.
+~Przypisać zmianie zaburzenie czynności płuc#Opis skóry nie przesądza o wyniku badania czynnościowego.
+}
