@@ -10,12 +10,17 @@ SNAP = {"courseid": 3, "site_sha256": SITE, "activities": [{"cmid": 8, "editable
 class Fake:
     def __init__(self):
         self.calls = []
+        self.changed = False
     def site_info(self):
         return {"siteurl": "https://example.invalid", "functions": [{"name": READ}, {"name": EDIT}]}
     def call(self, name, params):
         import json
         self.calls.append(name)
-        return {"snapshot": json.dumps(SNAP)} if name == READ else {"cmid": 8, "chapterid": 9}
+        if name == READ:
+            snapshot = {**SNAP, "activities": [{**SNAP["activities"][0], "revision": "b"*64 if self.changed else "a"*64}]}
+            return {"snapshot": json.dumps(snapshot)}
+        self.changed = True
+        return {"cmid": 8, "chapterid": 9}
 
 def test_read_and_dry_run_never_write(tmp_path):
     fake = Fake()
@@ -41,4 +46,18 @@ def test_full_backup_required_for_write(tmp_path):
     assert EDIT not in fake.calls
     with patch("magic_moodle.remote_courses.inspect_backup", return_value={"profile":"full", "courseid":3, "site_sha256":SITE}):
         assert apply_edit(fake, snap, op, tmp_path, apply=True)["status"] == "applied-readback"
+    assert fake.calls.count(EDIT) == 1
+
+def test_unchanged_readback_is_not_success(tmp_path):
+    fake = Fake()
+    snap = read_snapshot(fake, 3)
+    original = fake.call
+    def unchanged(name, params):
+        result = original(name, params)
+        fake.changed = False
+        return result
+    fake.call = unchanged
+    with patch("magic_moodle.remote_courses.inspect_backup", return_value={"profile":"full", "courseid":3, "site_sha256":SITE}):
+        with pytest.raises(MoodleAPIError, match="cannot be reconciled"):
+            apply_edit(fake, snap, {"action":"edit-basic", "cmid":8, "revision":"a"*64}, tmp_path, apply=True)
     assert fake.calls.count(EDIT) == 1

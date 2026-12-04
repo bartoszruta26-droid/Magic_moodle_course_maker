@@ -76,7 +76,18 @@ def apply_edit(client: MoodleClient, snapshot: dict, operation: dict, backup: Pa
         raise MoodleAPIError("Authorized edit function is unavailable.")
     result = client.call(EDIT, {"courseid": courseid, "operation": json.dumps(operation, ensure_ascii=False)})
     fresh = read_snapshot(client, courseid)
-    if not isinstance(result, dict) or not any(a.get("cmid") == result.get("cmid") for a in fresh.get("activities", [])):
+    matches = [a for a in fresh.get("activities", []) if isinstance(result, dict) and a.get("cmid") == result.get("cmid")]
+    verified = len(matches) == 1
+    if verified:
+        target = matches[0]
+        if action == "add-basic":
+            verified = target.get("idnumber") == operation.get("idnumber")
+        else:
+            verified = result.get("cmid") == operation.get("cmid") and target.get("revision") != operation.get("revision")
+        if action in {"edit-chapter", "append-chapter"}:
+            verified = verified and any(c.get("chapterid") == result.get("chapterid") and c.get("title") == operation.get("title")
+                                        for c in target.get("chapters", []))
+    if not verified:
         raise MoodleAPIError("Write outcome cannot be reconciled; do not retry automatically.")
     return {"status": "applied-readback", "result": result, "snapshot": fresh}
 
