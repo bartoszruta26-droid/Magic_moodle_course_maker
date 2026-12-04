@@ -4,15 +4,15 @@
       "Interactive"
     ],
     "category": "Education & Research",
-    "defaultPrompt": "Przygotuj ukryty kurs Moodle z zatwierdzonych materia\u0142\u00f3w GitHub, sprawd\u017a wyniki i przedstaw plan wdro\u017cenia bez zmian na serwerze.",
+    "defaultPrompt": "Przygotuj ukryty kurs Moodle z zatwierdzonych materiałów GitHub, sprawdź wyniki i przedstaw plan wdrożenia bez zmian na serwerze.",
     "developerName": "Bartosz Ruta",
     "displayName": "Magic Moodle Course Maker Plugin",
-    "longDescription": "Koordynuje prac\u0119 nad tekstem, przygotowanie modelu kursu, plik\u00f3w, quiz\u00f3w i planu wdro\u017cenia przez silnik repozytorium. Wymaga rzeczywistego wykonawcy i osobnego zatwierdzenia zapisu w Moodle. Nie zawiera w\u0142asnego serwera MCP ani magazynu sekret\u00f3w.",
+    "longDescription": "Koordynuje pracę nad tekstem, przygotowanie modelu kursu, plików, quizów i planu wdrożenia przez silnik repozytorium. Wymaga rzeczywistego wykonawcy i osobnego zatwierdzenia zapisu w Moodle. Nie zawiera własnego serwera MCP ani magazynu sekretów.",
     "shortDescription": "Markdown do Moodle"
   },
   "name": "magic-moodle-course-maker-plugin",
-  "version": "0.1.0",
-  "description": "Orkiestracja przygotowania, walidacji i kontrolowanego wdro\u017cenia kurs\u00f3w Moodle z repozytorium Markdown.",
+  "version": "0.2.0",
+  "description": "Orkiestracja przygotowania, walidacji i kontrolowanego wdrożenia kursów Moodle z repozytorium Markdown.",
   "author": {
     "name": "Bartosz Ruta",
     "email": "bartosz.ruta26@gmail.com"

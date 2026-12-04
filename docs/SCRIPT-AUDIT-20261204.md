@@ -12,3 +12,6 @@ Scope: existing feature branch, offline Python/Bash/PHP tools; no production Moo
 
 ## Follow-up
 `source scripts/config.sh` sets local paths and nonsecret defaults. `php scripts/importers/import_course.php SOURCE DESTINATION` delegates to offline `import-md-course`; it does not publish. `php scripts/importers/moodle_api_client.php` is a read-only capability probe using private environment credentials. Accessibility and media checks are heuristics, ethics returns a manual-review checklist, not a pass. YAML conversions accept explicitly supported question types; direct XML handles text outside the conservative GIFT subset. No production service was contacted.
+
+## Build and compatibility tools
+All previously empty files under scripts now have implementations or explicit scoped entry points. `make builders` builds three POSIX launchers: course draft, quiz XML, and authorized native Moodle backup. The launchers delegate to the canonical engine and do not implement another archive format. Verify CI, especially the native backup round-trip, before release. Repository plugin package 0.2.0 is a release candidate; updating the hosted plugin is a separate step.
