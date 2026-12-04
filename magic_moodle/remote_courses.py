@@ -90,6 +90,11 @@ def apply_edit(client: MoodleClient, snapshot: dict, operation: dict, backup: Pa
                 or not prior[0].get("revision") or prior[0]["revision"] != now[0].get("revision")
                 or operation.get("revision") != prior[0]["revision"]):
             raise MoodleAPIError("Remote content or identity changed; read and review again.")
+    # Require explicit content, including an explicit empty string for clearing.
+    kind = operation.get("type") if action == "add-basic" else prior[0].get("type")
+    field = "externalurl" if kind == "url" and action in {"add-basic", "edit-basic"} else "html"
+    if not isinstance(operation.get(field), str):
+        raise MoodleAPIError(f"Explicit {field} string is required; omitted content cannot clear an activity.")
     if not apply:
         return {"status": "dry-run", "courseid": courseid, "action": action, "writes": 0}
     checked = inspect_backup(backup)

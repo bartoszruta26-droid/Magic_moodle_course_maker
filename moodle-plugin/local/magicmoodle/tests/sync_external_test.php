@@ -385,6 +385,17 @@ final class local_magicmoodle_sync_external_test extends advanced_testcase {
         $snap = json_decode(\local_magicmoodle\external\course_snapshot::execute($course->id)['snapshot'], true);
         $before = $snap['activities'][0];
         $this->assertSame($created['cmid'], $before['cmid']);
+        try {
+            \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode([
+                'action' => 'edit-basic', 'cmid' => $created['cmid'], 'revision' => $before['revision'],
+            ]));
+            $this->fail('Missing HTML must not clear existing content.');
+        } catch (\invalid_parameter_exception $e) {
+            $this->assertStringContainsString('Explicit html', $e->getMessage());
+        }
+        $unchanged = json_decode(\local_magicmoodle\external\course_snapshot::execute($course->id)['snapshot'], true);
+        $this->assertSame('<p>First</p>', $unchanged['activities'][0]['html']);
+        $this->assertSame($before['revision'], $unchanged['activities'][0]['revision']);
         $updated = \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode([
             'action' => 'edit-basic', 'cmid' => $created['cmid'], 'revision' => $before['revision'], 'html' => '<p>Second</p>',
         ]));

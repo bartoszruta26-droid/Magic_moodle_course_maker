@@ -52,9 +52,16 @@ class edit_course_content extends \external_api {
                     throw new \invalid_parameter_exception('This activity is not a supported editable basic material.');
                 }
             }
+            $field = $target['type'] === 'url' ? 'externalurl' : 'html';
+            if (!array_key_exists($field, $op) || !is_string($op[$field])) {
+                throw new \invalid_parameter_exception('Explicit ' . $field . ' string required; omitted content cannot clear an activity.');
+            }
             $result = create_activity::execute_guarded($course->id, $target['section'], $target['type'],
                 $target['name'], $html, $op['externalurl'] ?? '', $target['idnumber'], ['cmid' => $cmid, 'revision' => $revision]);
             return ['cmid' => $result['cmid'], 'chapterid' => 0, 'action' => $action];
+        }
+        if (!array_key_exists('html', $op) || !is_string($op['html'])) {
+            throw new \invalid_parameter_exception('Explicit html string required; omitted content cannot clear a chapter.');
         }
         $lockkey = 'activity_' . hash('sha256', $course->id . '|book');
         $lock = \core\lock\lock_config::get_lock_factory('local_magicmoodle')->get_lock($lockkey, 30);

@@ -25,7 +25,7 @@ class Fake:
 def test_read_and_dry_run_never_write(tmp_path):
     fake = Fake()
     snap = read_snapshot(fake, 3)
-    result = apply_edit(fake, snap, {"action":"edit-basic", "cmid":8, "revision":"a"*64}, tmp_path)
+    result = apply_edit(fake, snap, {"action":"edit-basic", "cmid":8, "revision":"a"*64, "html":""}, tmp_path)
     assert result["writes"] == 0
     assert EDIT not in fake.calls
 
@@ -39,7 +39,7 @@ def test_conflicting_revision_blocks_write(tmp_path):
 def test_full_backup_required_for_write(tmp_path):
     fake = Fake()
     snap = read_snapshot(fake, 3)
-    op = {"action":"edit-basic", "cmid":8, "revision":"a"*64}
+    op = {"action":"edit-basic", "cmid":8, "revision":"a"*64, "html":""}
     with patch("magic_moodle.remote_courses.inspect_backup", return_value={"profile":"compact"}):
         with pytest.raises(MoodleAPIError, match="full archive"):
             apply_edit(fake, snap, op, tmp_path, apply=True)
@@ -59,7 +59,7 @@ def test_unchanged_readback_is_not_success(tmp_path):
     fake.call = unchanged
     with patch("magic_moodle.remote_courses.inspect_backup", return_value={"profile":"full", "courseid":3, "site_sha256":SITE}):
         with pytest.raises(MoodleAPIError, match="cannot be reconciled"):
-            apply_edit(fake, snap, {"action":"edit-basic", "cmid":8, "revision":"a"*64}, tmp_path, apply=True)
+            apply_edit(fake, snap, {"action":"edit-basic", "cmid":8, "revision":"a"*64, "html":""}, tmp_path, apply=True)
     assert fake.calls.count(EDIT) == 1
 
 def test_snapshot_cursor_pages():
@@ -99,7 +99,7 @@ def edit_cli(tmp_path, monkeypatch):
     operation = tmp_path / "operation.json"
     result = tmp_path / "result.json"
     snapshot.write_text(json.dumps({**SNAP, "inventory_only": False}), encoding="utf-8")
-    operation.write_text(json.dumps({"action": "edit-basic", "cmid": 8, "revision": "a"*64}), encoding="utf-8")
+    operation.write_text(json.dumps({"action": "edit-basic", "cmid": 8, "revision": "a"*64, "html": ""}), encoding="utf-8")
     monkeypatch.setattr(remote_courses.MoodleConfig, "from_env", lambda: None)
     monkeypatch.setattr(remote_courses, "MoodleClient", lambda config: fake)
     monkeypatch.setattr(remote_courses, "inspect_backup",
@@ -165,3 +165,14 @@ def test_cli_success_writes_report_then_removes_pending(edit_cli):
     assert json.loads(result.read_text(encoding="utf-8"))["status"] == "applied-readback"
     assert not journal.exists()
     assert fake.calls.count(EDIT) == 1
+
+
+@pytest.mark.parametrize("apply", [False, True])
+def test_missing_html_never_writes_or_prepares(tmp_path, apply):
+    fake = Fake()
+    snap = read_snapshot(fake, 3)
+    with pytest.raises(MoodleAPIError, match="Explicit html"):
+        apply_edit(fake, snap, {"action": "edit-basic", "cmid": 8, "revision": "a"*64},
+                   tmp_path, apply=apply)
+    assert EDIT not in fake.calls
+
