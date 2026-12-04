@@ -1,0 +1,35 @@
+::PUL_02_07_01::Który zapis najlepiej zachowuje rozbieżność o typie wsparcia oddychania? {
+=Osoba mówi o respiratorze, wypis nazywa tlenoterapię#Oba źródła są opisane osobno.
+~Wentylacja jest potwierdzona#Nie wynika to z wypisu.
+~Brak leczenia oddechowego#Wypis wskazuje tlenoterapię.
+}
+
+::PUL_02_07_02::Co wynika z braku wpisu o szczepieniu w IKP? {
+=Nie potwierdzono szczepienia w tym źródle#Niewpisane szczepienie może się nie wyświetlić.
+~Szczepienia na pewno nie wykonano#Brak wpisu nie dowodzi niewykonania.
+~Wykonano je na pewno#Do tego potrzebny jest odrębny dowód.
+}
+
+::PUL_02_07_03::Co zrobić w razie nagłego pogorszenia podczas wywiadu? {
+=Uruchomić pilną pomoc zgodnie z miejscem#Nie potrzeba pełnej historii, by zgłosić stan nagły.
+~Dokończyć wywiad rodzinny#To może opóźniać pomoc.
+~Zaczekać na potwierdzenie rozpoznania#Pilność ocenia się przed pełną diagnozą.
+}
+
+::PUL_02_07_04::Jak oddać wypis z wpisem podejrzenie astmy? {
+=Podejrzenie astmy według wypisu z datą#Zapis nie zmienia poziomu pewności.
+~Astma potwierdzona#Wypis tego nie rozstrzyga.
+~Astma wykluczona#Podejrzenie nie jest wykluczeniem.
+}
+
+::PUL_02_07_05::Co wnosi relacja o astmie u krewnego? {
+=Pomaga ukierunkować wywiad#Jest jednym z elementów, nie diagnozą.
+~Potwierdza astmę u badanego#Potrzebna jest odrębna ocena.
+~Wyklucza inne przyczyny#Wywiad rodzinny nie wyklucza innych przyczyn.
+}
+
+::PUL_02_07_06::Po co zapisać okresy bez dolegliwości? {
+=Pomagają odtworzyć przebieg i powrót sprawności#Uzupełniają opis samych epizodów.
+~Rozstrzygają mechanizm choroby#Przebieg nie potwierdza samodzielnie przyczyny.
+~Zastępują potrzebę oznaczenia źródła#Nadal trzeba zapisać, skąd pochodzi informacja.
+}

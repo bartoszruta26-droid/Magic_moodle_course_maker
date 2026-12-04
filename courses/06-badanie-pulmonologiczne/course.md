@@ -89,6 +89,8 @@
 - Sinica, obrzęki i ograniczenie tolerancji wysiłku
 - Objawy alergiczne, skórne, mięśniowo-stawowe i naczyniowe
 ### 2.7. Wywiad chorobowy i rodzinny
+
+- [Rozdział roboczy: oś czasu, źródła i granice wywiadu](2_7_wywiad_chorobowy_i_rodzinny.md)
 - Przebyte choroby układu oddechowego
 - Hospitalizacje, intubacje i wentylacja mechaniczna
 - Alergie, atopie i choroby autoimmunologiczne

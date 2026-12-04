@@ -1,0 +1,5 @@
+id,obserwacja_lub_relacja,zrodlo,granica_wniosku,nastepny_krok
+A,Osoba mówi o respiratorze a wypis wskazuje tlenoterapię,Relacja i wypis,Niepotwierdzona wentylacja,Zapisz oba źródła i zweryfikuj dokument
+B,Choroba alergiczna w rodzinie i podejrzenie astmy,Relacja i dokument,Brak potwierdzenia astmy,Ustal pokrewieństwo i kto podał rozpoznanie
+C,Deklaracja szczepienia bez zapisu w IKP,Relacja i brak wpisu,Brak dowodu na niewykonanie szczepienia,Oznacz niewiadomą i wskaż weryfikację dokumentacji
+D,Nagłe pogorszenie oddychania w czasie rozmowy,Własna obserwacja,Mechanizm niepotwierdzony,Uruchom potrzebną pomoc bez zwłoki

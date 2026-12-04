@@ -63,6 +63,8 @@ Jeżeli osoba zgłasza związek z ekspozycją, odnotuj rodzaj ekspozycji opisany
 
 W parach wykonaj przekaz ograniczony do: **zmiana obecna, czas, wcześniejsza sprawność, źródło danych oraz najważniejszy brak**. Przy scenie C nie czekaj na zapis kompletu pól. [Karta ćwiczeń (CSV)](materialy/2_6_karta_objawow_ogolnych.csv) i [pytania kontrolne (GIFT)](question-bank/2_6.gift).
 
+Dalsza lektura: [2.7. Wywiad chorobowy i rodzinny](2_7_wywiad_chorobowy_i_rodzinny.md).
+
 ## 2.6.7. Materiały i źródła
 
 Tekst GIS [2] i karta WHO [1] dają dwie wersje materiału do tego samego ćwiczenia: wybierz opis możliwego objawu i zapisz, dlaczego jego obecność nie ustala przyczyny. Polskie źródło [6] służy ćwiczeniu krótkiego zgłoszenia. Nie zamieszczono niesprawdzonego nagrania.
