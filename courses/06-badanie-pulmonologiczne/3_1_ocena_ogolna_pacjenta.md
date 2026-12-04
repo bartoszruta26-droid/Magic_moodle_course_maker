@@ -43,6 +43,28 @@ Alternatywa tekstowa: najpierw ustal warunki i zauważ cechy zagrożenia. Gdy po
 
 [Karta przypadków CSV](materialy/3_1_karta_obserwacji.csv). W ocenie odpowiedzi sprawdź, czy podano warunek obserwacji i ograniczenie wniosku. Przy scenie pilnej pierwszeństwo ma przekaz, a nie liczba wypełnionych pozycji.
 
+## 3.1.5. Czy dwa zapisy można porównać?
+
+Pytanie o **zmianę w czasie** różni się od pytania, czy wskaźnik jest prawidłowy. RCUK zaleca ponowną ocenę i opis oddychania w kontekście całego obrazu [1]. W tym warsztacie porównujemy wyłącznie notatki. Nie wywołujemy wysiłku, nie zmieniamy pozycji ani wsparcia po to, aby uzyskać „porównywalny” pomiar. Gdy stan się pogarsza, przekazanie nie czeka na ponowną obserwację [3].
+
+| Sprawdź w zapisie | Jak to odnotować | Czego unikać |
+| --- | --- | --- |
+| Czas i okoliczności | Zapisz czas obserwacji, pozycję, to czy osoba mówiła lub wcześniej się poruszała, oraz źródło informacji. | Nie zastępuj nieznanego czasu pomiaru godziną wpisu. |
+| Co rzeczywiście obserwowano | Oddziel obserwowaną częstość, rytm i wysiłek od relacji albo odczytu urządzenia. | Nie wypełniaj pola liczbowego, jeśli zliczania nie wykonano. |
+| Czy warunki są znane i podobne | Opisz różnice, w tym odnotowane wsparcie. Jeśli nie wiadomo, zaznacz brak danych. | Nie wyliczaj średniej ani nie interpretuj różnicy jako poprawy lub pogorszenia bez uzasadnienia. |
+| Jak pewny był odczyt | Zapisz wątpliwość, jeżeli sygnał był niestabilny lub okoliczności ograniczały wiarygodność [2]. | Nie usuwaj rozbieżności przez zaokrąglanie ani dobieranie wygodniejszego wyniku. |
+
+**Przykład przekazu:** „Pierwsza notatka była po dojściu do gabinetu, druga podczas spokojnego siedzenia. Nie traktuję różnicy jako porównywalnego trendu w spoczynku. Oto oba czasy i warunki.” Dodanie kontekstu nie może usuwać informacji o tym, że osoba obecnie wygląda gorzej albo gorzej odpowiada.
+
+| Fikcyjna kartka | Oczekiwana odpowiedź uczestnika |
+| --- | --- |
+| E. Wydruk opatrzono godziną wydrukowania, bez godziny odczytu. | Zapisz czas pomiaru jako nieznany. Nie ustawiaj zdarzeń według wydruku. |
+| F. Pierwszą obserwację zrobiono podczas rozmowy, drugą po odpoczynku. | Zachowaj oba warunki. Nie traktuj różnicy jako pomiaru zmiany w stałych warunkach. |
+| G. Dwie wartości zapisano bez informacji, czy wsparcie i pozycja były te same. | Zaznacz brak porównywalności i podaj, czego brakuje, bez proponowania zmian leczenia. |
+| H. Nowszy odczyt wygląda podobnie, ale kontakt wyraźnie się pogorszył. | Przekaż rzeczywistą zmianę bez zwłoki zgodnie z procedurą. Nie czekaj na inną wartość urządzenia. |
+
+[Karta porównania zapisów (CSV)](materialy/3_1_karta_porownania_obserwacji.csv). Sprawdź, czy w odpowiedzi podano stan bieżący, pewność obserwacji i ograniczenie porównania. Szczegóły metody pomiaru pozostają w lekcji 3.2.
+
 ## Piśmiennictwo (Vancouver)
 
 1. Resuscitation Council UK. The ABCDE approach. Breathing [Internet; cyt. 4 gru 2026]. [Źródło RCUK](https://www.resus.org.uk/library/abcde-approach).

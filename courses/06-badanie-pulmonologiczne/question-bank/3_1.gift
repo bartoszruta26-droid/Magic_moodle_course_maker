@@ -27,3 +27,15 @@
 ~Pozwala samodzielnie ustalić korektę wartości#Nie podano indywidualnej korekty.
 ~Zastępuje lokalną procedurę#Dokument pochodzi z innej jurysdykcji.
 }
+
+::PUL_03_01_06 Czas odczytu::Na wydruku podano godzinę drukowania, bez godziny obserwacji. Co zapisać? {
+=Czas obserwacji nieustalony#Wydruk mógł powstać później.
+~Ustalić kolejność pomiarów według czasu wydruków#Nie są to czasy obserwacji.
+~Wpisać godzinę wydruku jako godzinę pomiaru#Nie wiemy kiedy wykonano pomiar.
+}
+
+::PUL_03_01_07 Porównywalność::W pierwszej notatce osoba mówiła, a w drugiej odpoczywała. Co zrobić z różnicą? {
+=Zapisać oba warunki i ograniczyć wniosek o trendzie#Warunki są inne, więc różnica nie opisuje tego samego pomiaru.
+~Obliczyć średnią jako wynik spoczynkowy#Średnia nie usuwa różnicy warunków.
+~Uznać drugą obserwację za korektę pierwszej i ją usunąć#Obie obserwacje zachowują swój kontekst.
+}
