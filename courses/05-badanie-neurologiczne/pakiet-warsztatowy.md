@@ -26,7 +26,25 @@ Ta strona pomaga wybrać pliki do pracy z modułem 16. Nie jest listą czynnośc
 | Zaplanuj niezależną recenzję kliniczną | [Karta i siedem kontroli](materialy/16_karta_recenzji_klinicznej.md) | Czy uwagi są powiązane z konkretnym wydaniem, źródłem i warunkiem powtórki. Sama karta nie jest akceptacją. |
 | Sprawdź eksport i sposób udostępniania | [Protokół próbnego importu E i F](materialy/zalacznik-e-f-proba-moodle.md) | Czy wynik lokalnego przetwarzania odpowiada temu, co widzi użytkownik próbnej instancji Moodle. Lokalny test nie potwierdza uprawnień użytkownika ani układu strony w Moodle. |
 
-Pliki GIFT rozdziałów [16.12](question-bank/16_12.gift) i [16.13](question-bank/16_13.gift) zawierają odpowiedzi oraz informacje zwrotne. Są źródłami redakcyjnymi, nie plikami do wysłania przed ocenianą próbą. Przy zadaniu samokontroli zasady ujawnienia odpowiedzi określa plan zajęć.
+### Pliki GIFT: osobna ścieżka dla prowadzącego
+
+Repozytorium i pliki źródłowe nie kontrolują dostępu; banki nie nadają się jako poufny zestaw egzaminacyjny. W lokalnym teście konwerter kopiował bezpośrednio podlinkowane GIFT z treści lekcji jako zwykłe pliki, nie jako pytania lub quizy. Plik GIFT zawiera klucz odpowiedzi. Dlatego linków do GIFT nie umieszczamy w treści lekcji ani w spisie, z którego powstaje opis kursu. Są tutaj do pracy redakcyjnej:
+
+- [Zestaw 16.05](question-bank/16_05.gift)
+- [Zestaw 16.06](question-bank/16_06.gift)
+- [Zestaw 16.07](question-bank/16_07.gift)
+- [Zestaw 16.08](question-bank/16_08.gift)
+- [Zestaw 16.09](question-bank/16_09.gift)
+- [Zestaw 16.10](question-bank/16_10.gift)
+- [Zestaw 16.11](question-bank/16_11.gift)
+- [Zestaw 16.12](question-bank/16_12.gift)
+- [Zestaw 16.13](question-bank/16_13.gift)
+- [Zestaw zalacznik.a](question-bank/zalacznik_a.gift)
+- [Zestaw zalacznik.b](question-bank/zalacznik_b.gift)
+- [Zestaw zalacznik.c](question-bank/zalacznik_c.gift)
+- [Zestaw zalacznik.d](question-bank/zalacznik_d.gift)
+
+**Przed udostępnieniem w Moodle:** pracuj na autoryzowanym, ukrytym kursie próbnym; sprawdź oddzielnie import banku w roli prowadzącego i widok uczestnika. Uczestnik nie powinien móc pobrać źródłowego GIFT z treści lekcji ani z zasobów. Sprawdź również klucze i omówienia wpisane wprost w Markdown lub dokument HTML. Usunięcie linków do pliku nie usuwa odpowiedzi z treści. Środowiska testowego, uprawnień ról i realnego importu nie weryfikowano.
 
 ## 3. Gdy nie da się otworzyć pliku
 

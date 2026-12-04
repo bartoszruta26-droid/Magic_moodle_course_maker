@@ -241,7 +241,7 @@ Pytanie o znaczenie zmiany dla osoby jest inne niż pytanie, czy mała różnica
 
 **Warunek zaliczenia:** uczestnik potrafi w jednym akapicie wskazać metodę, porównywalność, niepewność i związek z celem osoby. Nie podaje progu klinicznego bez podstawy. Prowadzący uznaje poprawny zapis „nie wiemy, czy nastąpiła zmiana mierzona tą metodą”, gdy rzeczywiście brakuje danych. Jeśli pytanie dotyczy przejścia w niestabilnych warunkach, decyzji nie podejmuje się wyłącznie na podstawie cyfry ani ćwiczenia na kartce.
 
-Bank roboczy: [12 pytań GIFT z informacją zwrotną](question-bank/16_09.gift). Pytania dotyczą interpretacji obserwacji, jednostek i decyzji o bezpieczeństwie; nie zastępują kompetencji klinicznych.
+Bank roboczy: 12 pytań GIFT z informacją zwrotną **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**. Pytania dotyczą interpretacji obserwacji, jednostek i decyzji o bezpieczeństwie; nie zastępują kompetencji klinicznych.
 
 ## Materiały audiowizualne i źródła internetowe
 

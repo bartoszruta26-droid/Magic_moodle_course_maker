@@ -1256,7 +1256,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 ### 16.6. Praktyczne badanie czucia
 
 - [Lekcja 16.6: wersja robocza do recenzji](16_6_praktyczne_badanie_czucia.md)
-- [Bank pytań GIFT 16.6](question-bank/16_06.gift)
+- Bank pytań GIFT 16.6 **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**
 - Przygotowanie bodźców czuciowych
 - Badanie dotyku i bólu
 - Badanie temperatury
@@ -1268,7 +1268,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 ### 16.7. Praktyczna ocena odruchów
 
 - [Lekcja 16.7: wersja robocza do recenzji klinicznej](16_7_praktyczna_ocena_odruchow.md)
-- [Bank 16 pytań GIFT](question-bank/16_07.gift) · [Karta ćwiczeń CSV](materialy/16_07_karta_porownania_odruchow.csv)
+- Bank 16 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta ćwiczeń CSV](materialy/16_07_karta_porownania_odruchow.csv)
 - Dobór młotka neurologicznego
 - Badanie odruchów kończyn górnych
 - Badanie odruchów kończyn dolnych
@@ -1279,7 +1279,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.8. Praktyczna ocena koordynacji i równowagi
 
-- [Lekcja 16.8: wersja robocza do recenzji klinicznej](16_8_praktyczna_ocena_koordynacji_i_rownowagi.md) · [16 pytań GIFT](question-bank/16_08.gift) · [Karta ćwiczeń CSV](materialy/16_08_porownywalnosc_obserwacji.csv)
+- [Lekcja 16.8: wersja robocza do recenzji klinicznej](16_8_praktyczna_ocena_koordynacji_i_rownowagi.md) · 16 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta ćwiczeń CSV](materialy/16_08_porownywalnosc_obserwacji.csv)
 - Zakres roboczy: 45 247 znaków, 9 tabel, 12 fikcyjnych przypadków, 2 schematy Mermaid i 2 autorskie SVG. Sześć materiałów Utah z potwierdzonymi sekcjami i opisami; odtwarzanie, recenzja kliniczna i import Moodle otwarte.
 - Próba palec–nos
 - Próba pięta–kolano
@@ -1291,7 +1291,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.9. Badanie chodu i postawy
 
-- [Lekcja 16.9: wersja robocza do recenzji klinicznej](16_9_badanie_chodu_i_postawy.md) · [12 pytań GIFT](question-bank/16_09.gift) · [Karta ćwiczeń CSV](materialy/16_09_odcinek_czas_porownanie.csv)
+- [Lekcja 16.9: wersja robocza do recenzji klinicznej](16_9_badanie_chodu_i_postawy.md) · 12 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta ćwiczeń CSV](materialy/16_09_odcinek_czas_porownanie.csv)
 - Zakres roboczy: 45 295 znaków, 15 numerowanych sekcji, 2 schematy Mermaid, plansza SVG i 7 materiałów od zweryfikowanych wydawców. Dla filmów potwierdzono publikację lub opisy, nie odtwarzanie ani napisy. Moodle i niezależna recenzja kliniczna otwarte.
 - Obserwacja wstawania i siadania
 - Ocena inicjacji chodu
@@ -1303,7 +1303,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.10. Praktyczna ocena funkcji psychicznych i autonomicznych
 
-- [Lekcja 16.10: wersja robocza do recenzji klinicznej](16_10_praktyczna_ocena_funkcji_psychicznych_i_autonomicznych.md) · [14 pytań GIFT](question-bank/16_10.gift) · [Karta ćwiczeń CSV](materialy/16_10_ortostaza_przypadki.csv)
+- [Lekcja 16.10: wersja robocza do recenzji klinicznej](16_10_praktyczna_ocena_funkcji_psychicznych_i_autonomicznych.md) · 14 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta ćwiczeń CSV](materialy/16_10_ortostaza_przypadki.csv)
 - Zakres roboczy: 46 313 znaków, 13 numerowanych sekcji, 6 fikcyjnych przypadków, 1 Mermaid, 1 SVG i 5 materiałów od sprawdzonych wydawców. Dwa nagrania: potwierdzone metadane, bez odtwarzania i napisów. Moodle oraz niezależna recenzja kliniczna otwarte.
 - Ocena nastroju i zachowania
 - Rozpoznawanie objawów majaczenia
@@ -1314,7 +1314,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.11. Interpretacja wyników i przypadki kliniczne
 
-- [Lekcja 16.11: wersja robocza do recenzji klinicznej](16_11_interpretacja_wynikow_i_przypadki_kliniczne.md) · [16 pytań GIFT](question-bank/16_11.gift) · [Karta ćwiczeń CSV](materialy/16_11_dane_i_wnioski.csv)
+- [Lekcja 16.11: wersja robocza do recenzji klinicznej](16_11_interpretacja_wynikow_i_przypadki_kliniczne.md) · 16 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta ćwiczeń CSV](materialy/16_11_dane_i_wnioski.csv)
 - Zakres roboczy: 45 448 znaków, 14 numerowanych sekcji, 7 przypadków, 1 Mermaid, 1 SVG i 5 materiałów od sprawdzonych wydawców. Dwa nagrania: potwierdzone metadane bez odtwarzania i napisów. Moodle i niezależna recenzja kliniczna otwarte.
 - Łączenie danych z wywiadu i badania
 - Lokalizacja uszkodzenia
@@ -1326,7 +1326,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.12. Symulacja pełnego badania neurologicznego
 
-- [Lekcja 16.12: wersja robocza do recenzji klinicznej](16_12_symulacja_pelnego_badania_neurologicznego.md) · [18 pytań GIFT](question-bank/16_12.gift) · [Karta stacji CSV](materialy/16_12_karta_stacji.csv)
+- [Lekcja 16.12: wersja robocza do recenzji klinicznej](16_12_symulacja_pelnego_badania_neurologicznego.md) · 18 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta stacji CSV](materialy/16_12_karta_stacji.csv)
 - Badanie pacjenta z niedowładem połowiczym
 - Badanie pacjenta z zaburzeniami czucia
 - Badanie pacjenta z ataksją
@@ -1338,7 +1338,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.13. Ocena kompetencji i podsumowanie warsztatów
 
-- [Lekcja 16.13: wersja robocza do niezależnego przeglądu](16_13_ocena_kompetencji_i_podsumowanie_warsztatow.md) · [14 pytań GIFT](question-bank/16_13.gift) · [Dane do kalibracji CSV](materialy/16_13_kalibracja_oceniajacych.csv)
+- [Lekcja 16.13: wersja robocza do niezależnego przeglądu](16_13_ocena_kompetencji_i_podsumowanie_warsztatow.md) · 17 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Dane do kalibracji CSV](materialy/16_13_kalibracja_oceniajacych.csv)
 - Obiektywna strukturyzowana ocena kliniczna (OSCE)
 - Lista kontrolna prawidłowej techniki badania
 - Ocena bezpieczeństwa i komunikacji
@@ -1354,7 +1354,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### Załącznik A. Karta badania neurologicznego
 
-- [Załącznik A: karta symulacji i klucz](zalacznik_a_karta_badania_neurologicznego.md) · [Karta do druku](materialy/zalacznik_a_karta_do_druku.html) · [8 pytań GIFT](question-bank/zalacznik_a.gift)
+- [Załącznik A: karta symulacji i klucz](zalacznik_a_karta_badania_neurologicznego.md) · [Karta do druku](materialy/zalacznik_a_karta_do_druku.html) · 8 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**
 - Dane pacjenta i powód badania
 - Wywiad i objawy alarmowe
 - Świadomość i funkcje poznawcze
@@ -1366,7 +1366,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### Załącznik B. Skale i narzędzia kliniczne
 
-- [Załącznik B: dobór skali i porównywalność wyniku](zalacznik_b_skale_i_narzedzia_kliniczne.md) · [Dane ćwiczeniowe CSV](materialy/zalacznik_b_porownywalnosc_skal.csv) · [10 pytań GIFT](question-bank/zalacznik_b.gift)
+- [Załącznik B: dobór skali i porównywalność wyniku](zalacznik_b_skale_i_narzedzia_kliniczne.md) · [Dane ćwiczeniowe CSV](materialy/zalacznik_b_porownywalnosc_skal.csv) · 10 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**
 - Glasgow Coma Scale
 - NIH Stroke Scale
 - Skala Lovetta i MRC
@@ -1377,7 +1377,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### Załącznik C. Objawy alarmowe w neurologii
 
-- [Załącznik C: alarm i bezpieczne przekazanie](zalacznik_c_objawy_alarmowe_w_neurologii.md) · [8 scenek CSV](materialy/zalacznik_c_scenki_alarmowe.csv) · [12 pytań GIFT](question-bank/zalacznik_c.gift)
+- [Załącznik C: alarm i bezpieczne przekazanie](zalacznik_c_objawy_alarmowe_w_neurologii.md) · [8 scenek CSV](materialy/zalacznik_c_scenki_alarmowe.csv) · 12 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**
 - Nagły niedowład lub zaburzenie mowy
 - Nagły, bardzo silny ból głowy
 - Nowy napad padaczkowy lub stan padaczkowy
@@ -1389,7 +1389,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### Załącznik D. Diagnostyka różnicowa wybranych zespołów
 
-- [Załącznik D: porównanie wzorców i granice wnioskowania](zalacznik_d_diagnostyka_roznicowa.md) · [8 par CSV](materialy/zalacznik_d_pary_kontrastowe.csv) · [12 pytań GIFT](question-bank/zalacznik_d.gift)
+- [Załącznik D: porównanie wzorców i granice wnioskowania](zalacznik_d_diagnostyka_roznicowa.md) · [8 par CSV](materialy/zalacznik_d_pary_kontrastowe.csv) · 12 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**
 - Niedowład ośrodkowy i obwodowy
 - Ataksja móżdżkowa, czuciowa i przedsionkowa
 - Drżenie i parkinsonizm

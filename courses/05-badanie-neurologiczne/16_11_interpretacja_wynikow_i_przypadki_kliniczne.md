@@ -265,7 +265,7 @@ Przydatny krótki zapis planowy łączy cel pacjenta i ograniczenie badania, zam
 
 W [spisie modułu](course.md) odszukaj ćwiczenia pełnego badania z numerem 16.12. Z tej lekcji zabierz trzy decyzje: czy ze względu na stan trzeba przerwać lub zaniechać zadań, jakie dane rzeczywiście zmieniają interpretację oraz co odbiorca ma zrobić po otrzymaniu przekazu. Dobry przebieg symulacji nie musi oznaczać, że wypełniono wszystkie pola lub że każdą próbę warto było wykonać. Zakończenie z bezpiecznym przekazaniem po rozpoznaniu alarmu jest poprawnym wynikiem scenariusza.
 
-**Do samosprawdzenia:** [16 pytań GIFT z informacją zwrotną](question-bank/16_11.gift). Po każdym niepewnym pytaniu wskaż, czy brakowało czasu, jakości próby, dowodu anatomicznego czy informacji o zakresie roli. Nie zaliczaj odpowiedzi „sprawdzę wszystko od początku”, jeżeli da się wskazać konkretną czynność lub bezpiecznie odstąpić. W wersji papierowej udziel odpowiedzi słowami zamiast odtwarzać znak punktujący z banku.
+**Do samosprawdzenia:** 16 pytań GIFT z informacją zwrotną **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**. Po każdym niepewnym pytaniu wskaż, czy brakowało czasu, jakości próby, dowodu anatomicznego czy informacji o zakresie roli. Nie zaliczaj odpowiedzi „sprawdzę wszystko od początku”, jeżeli da się wskazać konkretną czynność lub bezpiecznie odstąpić. W wersji papierowej udziel odpowiedzi słowami zamiast odtwarzać znak punktujący z banku.
 
 W zakończeniu opisz dwa krótkie komunikaty. Pierwszy, dla uczestnika, zawiera informację zwrotną o sposobie rozumowania. Drugi, dla odbiorcy opieki, zawiera tylko dane potrzebne do przejęcia zadania. Nie mieszaj tych ról i nie udostępniaj rzeczywistych danych osobowych do arkusza kursu.
 

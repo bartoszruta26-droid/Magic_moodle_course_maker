@@ -252,7 +252,7 @@ Dwie osoby zgłaszają wyciekanie moczu. Pierwsza ma trudność z dotarciem do �
 | Ocena funkcjonalna | Opisuje potrzebę i barierę osobno od podejrzenia klinicznego | Automatycznie utożsamia ograniczenie z chorobą neurologiczną |
 | Przekazanie | Odbiorca może odtworzyć czas, powód i oczekiwany następny krok | Narracja spójna językowo, ale nie zawiera najważniejszej zmiany |
 
-**Pytania kontrolne:** [14 pytań GIFT z informacją zwrotną](question-bank/16_10.gift). Pytania dotyczą wyłącznie powyższych scenariuszy dydaktycznych i interpretacji zapisanych danych; nie stanowią testu samodzielnych uprawnień klinicznych.
+**Pytania kontrolne:** 14 pytań GIFT z informacją zwrotną **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**. Pytania dotyczą wyłącznie powyższych scenariuszy dydaktycznych i interpretacji zapisanych danych; nie stanowią testu samodzielnych uprawnień klinicznych.
 
 ## 16.10.13. Czytaj dowody na poziomie pytania, na które odpowiadają
 

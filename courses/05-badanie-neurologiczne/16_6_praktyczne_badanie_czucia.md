@@ -299,7 +299,7 @@ W repozytorium pozostają tylko odnośniki. Nie kopiowano filmów, klatek, logo 
 
 **Jeśli wynik nadal jest niemożliwy do oceny:** Zapisz, czy przeszkodą było bezpieczeństwo, dostęp do miejsca, komunikacja, zmęczenie czy technika. Oddziel ustalenie „co można sprawdzić później” od decyzji „co wymaga reakcji już teraz”; kiedy pilność wzrasta, poprawa jakości mapy nie może opóźniać pomocy.
 
-Bank powtórkowy: [12 pytań GIFT do lekcji 16.6](question-bank/16_06.gift). Pytania pomagają ćwiczyć opis decyzji, a nie samodzielne wykonywanie procedur.
+Bank powtórkowy: 12 pytań GIFT do lekcji 16.6 **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**. Pytania pomagają ćwiczyć opis decyzji, a nie samodzielne wykonywanie procedur.
 
 ## Bibliografia
 

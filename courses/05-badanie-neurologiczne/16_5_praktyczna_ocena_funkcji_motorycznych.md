@@ -198,7 +198,7 @@ Nie żądaj ustalenia źródła każdego objawu przed wezwaniem pomocy. W sytuac
 
 ## 16.5.13. Sprawdzenie wiedzy i samodzielne uzasadnienie
 
-[12 pytań do importu w formacie GIFT](question-bank/16_05.gift) stanowi etap sprawdzenia rozumienia. Odpowiedź wyboru nie zastępuje wykonania próby w stacji. Prowadzący może poprosić po zakończeniu o wyjaśnienie jednej decyzji: co musiałoby się zmienić w warunkach badania, aby nowa obserwacja była porównywalna?
+12 pytań do importu w formacie GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** stanowi etap sprawdzenia rozumienia. Odpowiedź wyboru nie zastępuje wykonania próby w stacji. Prowadzący może poprosić po zakończeniu o wyjaśnienie jednej decyzji: co musiałoby się zmienić w warunkach badania, aby nowa obserwacja była porównywalna?
 
 1. **Odciążenie:** dlaczego podparcie kończyny nie może aktywnie zastępować skurczu pacjenta? **Klucz:** podparcie zmienia warunek działania ciężaru, ale ruch ma pozostać własny; pomoc w jego kierunku podważa rozróżnienie 2 i 3.
 2. **Warunki przerwania:** co notujesz, jeśli osoba najpierw wykonała ruch, lecz przy próbie oporowej prosi o zatrzymanie z powodu bólu? **Klucz:** opisz udokumentowany ruch i przyczynę odstąpienia; nie zgaduj stopnia oporowego.

@@ -217,7 +217,7 @@ Poniższe mikrostacje nie zmieniają rubryki z wcześniejszych sekcji. Każda za
 
 ## 16.13.10. Ćwiczenia w analizie jakości i rozwiązania
 
-Po ćwiczeniach otwartych użyj [17 pytań kontrolnych GIFT](question-bank/16_13.gift). Bank sprawdza interpretację kryteriów i sposób organizacji pilotażu; nie ocenia techniki badania ani uprawnień.
+Po ćwiczeniach otwartych użyj 17 pytań kontrolnych GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**. Bank sprawdza interpretację kryteriów i sposób organizacji pilotażu; nie ocenia techniki badania ani uprawnień.
 
 1. **Rozróżnij trzy rodzaje luki.** W arkuszu jest puste pole w O2 z powodu niewydania karty, puste pole w O1 po uzasadnionym wstrzymaniu badania i puste pole w O4, mimo że uczestnik miał możliwość potwierdzenia. Jak je opisać? **Rozwiązanie:** błąd dostępności warunku stacji, czynność poza bezpiecznym zakresem w danym momencie i brak wykonania mimo możliwości. W każdym jest inny dalszy krok, a żadne nie znaczy automatycznie „w normie”.
 2. **Porównaj oceny na tych samych warunkach.** Osoba A widziała wskazówkę tekstową, B słyszała uzasadnienie dodatkowo przez mikrofon. Obie „samodzielnie” zgłosiły pilność. Czy są porównywalne? **Rozwiązanie:** przed porównaniem sprawdź, czy treść i moment wskazówki były równoważne. Uzasadnienie podane tylko w drugim wariancie może być podpowiedzią w konstrukcie. Samo zróżnicowanie formy komunikacji nie jest automatycznie wadą.
