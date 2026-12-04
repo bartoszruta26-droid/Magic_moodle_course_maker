@@ -81,6 +81,57 @@ Przykład fikcyjny: o 09:00 osoba odpowiadała płynnie na pytania, o 11:15 jej 
 
 **Odpowiedź wzorcowa:** przekazać obie obserwacje, ich godziny i relację osoby bliskiej; nie uznać powrotu jednej funkcji za koniec problemu ani za dowód etiologii. Ustalić właściwą ścieżkę ostrej oceny i poinformować, których prób nie wykonano. Jeżeli sytuacja jest nagła lub pogarsza się, pomoc ma pierwszeństwo przed kompletowaniem skali.
 
+## 16.10.5. Autonomiczna odpowiedź na zmianę pozycji
+
+W pionie grawitacja przesuwa część krwi do naczyń poniżej serca. W sprawnym układzie zmiana rozciągnięcia ścian zatoki szyjnej i łuku aorty jest sygnalizowana do pnia mózgu; odpowiedź odruchowa podtrzymuje perfuzję przez zmianę napięcia naczyń i pracy serca. Drogi czuciowe biegną m.in. z nerwami IX i X, a odpowiedź współczulna i zmiana wpływu nerwu błędnego wspierają stabilizację. Ważne są też objętość krwi krążącej, serce, naczynia i wspomaganie powrotu żylnego przez mięśnie. Dlatego nie wolno utożsamiać stwierdzonego spadku ciśnienia z uszkodzeniem jednej drogi lub określoną chorobą neurodegeneracyjną.⁶ ⁷
+
+Przed interpretacją ustal, co pacjent nazywa zawrotami. „Przez kilka sekund robi mi się ciemno przed oczami po wstaniu” opisuje inny przebieg niż wrażenie wirowania zależne od konkretnego ruchu głowy, ale samo rozróżnienie nie stawia rozpoznania. Pytaj o moment, typ dolegliwości, stan po powrocie do bezpiecznej pozycji, ewentualną utratę przytomności i odtworzenie warunków. Nie proszę o ponowne wstanie tylko po to, aby pacjent odczuł ten sam objaw.
+
+| Pytanie | Dlaczego ma znaczenie | Co nie wynika z odpowiedzi |
+|---|---|---|
+| „Czy problem zaczyna się przed ruchem, w chwili wstawania czy po chwili stania?” | Oddziela wyzwalacz od opóźnienia i pokazuje, jak łatwo przegapić krótkie zjawisko | Że odtworzono mechanizm w pomiarze mankietowym |
+| „Co się dzieje, gdy usiądzie pan lub się położy?” | Pozwala odtworzyć przebieg i odróżnić ulgę od pełnego powrotu do stanu wyjściowego | Że pogorszenie w pionie zawsze jest prostą hipotonią |
+| „Czy w czasie objawu był pan w stanie opisać, co się dzieje?” | Pomaga rozróżnić relację podczas objawu od relacji świadka po incydencie | Że wykluczono utratę świadomości |
+| „Czy sposób pomiaru lub łatwość stania różniły się od poprzedniego badania?” | Ujawnia niewspółmierną pozycję, asystę i przerwę między odczytami | Że porównanie liczb może zastąpić opis warunków |
+
+Jeżeli oprócz pogorszenia po wstaniu pojawiają się nowe objawy ogniskowe, znaczne zaburzenie świadomości, ból w klatce piersiowej lub ciężka duszność, stacja planowa przestaje mieć pierwszeństwo. Wdraża się właściwą ścieżkę pomocy w miejscu zdarzenia.² Nie ucz pacjenta na tej podstawie samodzielnych zmian dawek leków, podaży soli czy płynów. Takie decyzje zależą od oceny przyczyny, chorób współistniejących i uprawnionego zespołu.
+
+## 16.10.6. Stanowisko pomiarowe: leżenie i pionizacja
+
+Na kursie korzystaj z przygotowanych liczb. W praktyce klinicznej uprawniony badający najpierw ustala, czy dana osoba w ogóle może bezpiecznie stanąć i wymaga asekuracji. Stanowisko planowe ma odpowiedni mankiet, stabilne miejsce do powrotu do pozycji bezpiecznej i możliwość przerwania. Przebieg kliniczny zależy od lokalnej procedury. Przykład dydaktyczny CDC STEADI wykorzystuje wartość wyjściową po pięciu minutach leżenia, a następnie ciśnienie i tętno po jednej i po trzech minutach stania.⁸ Ustal moment uzyskania pozycji stojącej i zapisz rzeczywisty czas odczytu. Nie dopisuj idealnej minuty z procedury, gdy aparat zakończył cykl znacznie później.
+
+- **Warunki:** rzeczywista pozycja wyjściowa i czas odpoczynku, strona i sposób podparcia ramienia, źródło zegara, sposób asekuracji, wystąpienie objawu i ewentualna przerwa. Gdy zaczęto z siedzenia, nie oznaczaj danych jako „leżąc–stojąc”; inny bodziec i inny próg mogą zmieniać interpretację.⁶ ⁷
+- **Wynik:** dla każdego wiersza osobno zapisz ciśnienie skurczowe i rozkurczowe, tętno, czas i objaw. Różnicę licz względem wartości leżącej, nie między pierwszą i trzecią minutą. W tej lekcji znak ujemny oznacza spadek: wartość stojąc minus wartość leżąc. Można wybrać konwencję odwrotną, ale tylko z wyraźnym opisem znaku.
+- **Przerwanie:** nie utrzymuj pozycji do trzeciej minuty dla uzyskania kompletu. Przy pojawieniu się zagrożenia lub nietolerancji przerwij próbę, zabezpiecz osobę zgodnie z procedurą i odnotuj aktualny stan, decyzję oraz punkt, którego nie zbadano. „Nie wykonano z powodu objawów” nie jest ani zerem, ani wynikiem ujemnym.
+- **Nietypowe czasy:** zwykły mankiet i odczyty po jednej i trzech minutach nie rejestrują wiarygodnie każdej kilkusekundowej zmiany tuż po wstaniu i nie rozstrzygają każdej postaci opóźnionej po trzech minutach. Nie wydłużaj stania ani nie powtarzaj prowokacji dla samego materiału kursowego.⁷
+
+| Dane fikcyjne | Wartość wyjściowa | Stanie po 1 minucie | Stanie po 3 minutach | Wniosek tylko z tych danych |
+|---|---|---|---|---|
+| A: porównywalny zapis | 132/78, tętno 70 | 108/72, tętno 82 | 110/71, tętno 82 | spadek skurczowy odpowiednio 24 i 22 mm Hg; wynik wymaga oceny w kontekście |
+| B: objaw i przerwanie | 124/76, tętno 66 | przerwano przed zakończeniem odczytu | nie wykonano | nie wolno wypełnić liczb ani uznać testu za ujemny; konieczny opis objawu i decyzji |
+| C: pozornie prawidłowe liczby | 127/75, tętno 73 | 123/74, tętno 79 | 125/76, tętno 78 | dostępne odczyty nie wykazały progowego spadku; objaw w pierwszych sekundach nie został uchwycony |
+| D: inna pozycja wyjściowa | 136/83 siedząc | 115/74, tętno 78 | nie wykonano | odnotować różnicę w tej próbie, bez udawania standardowego porównania leżenie–stanie |
+
+Stanowisko AHA przedstawia klasyczną definicję utrzymanego spadku skurczowego o co najmniej 20 mm Hg lub rozkurczowego o co najmniej 10 mm Hg w ciągu trzech minut od wstania.⁶ STEADI używa ponadto dolegliwości ortostatycznych jako sygnału nieprawidłowości w przesiewie ryzyka upadku.⁸ Dodatni sygnał w przesiewie i rozpoznanie kliniczne nie są zamienne. Wzrost tętna jest obserwacją; nie rozpoznawaj po prostej regule z kursu neurogenności, szczególnie wobec arytmii, stymulacji serca lub leków wpływających na rytm.⁶ ⁷
+
+## 16.10.7. Mikcja i defekacja: najpierw oś czasu i wpływ na funkcję
+
+Rozmowę prowadź w miejscu zapewniającym prywatność. Zapowiedz, że pytania dotyczą działania pęcherza i jelit, wyjaśnij po co je zadajesz, oraz zapytaj, czy pacjent chce odpowiedzieć samodzielnie, w obecności uzgodnionej osoby albo wrócić do tematu później. Nazwij źródło informacji, szczególnie gdy zgłoszenie pochodzi od opiekuna, i nie wymuszaj świadka rozmowy. Tego, czego nie ustalono, nie wpisuj jako ujemnego. Nie należy przechowywać rzeczywistych przypadków z danymi osobowymi w materiałach walidacyjnych kursu.⁹
+
+Opróżnienie pęcherza wymaga skoordynowanej zmiany działania wypieracza i ujścia; w fazie gromadzenia znaczenie ma utrzymanie zamknięcia, w fazie mikcji kontrolowane otwarcie ujścia i skurcz wypieracza. Uczestniczą w tym zwoje i nerwy obwodowe, ośrodki rdzeniowe, most i nadrzędna kontrola zachowania. Nerw sromowy uczestniczy w kontroli zwieracza zewnętrznego, więc nie każdy objaw układu moczowego jest czysto autonomiczny.¹⁰ W defekacji współdziałają motoryka i czucie trzewne, mięśnie dna miednicy oraz komponent świadomej decyzji i dostęp do toalety. Sam objaw nie lokalizuje uszkodzenia.
+
+| Obszar wywiadu | Neutralne sformułowanie | Nie utożsamiaj z |
+|---|---|---|
+| Magazynowanie moczu | „Czy pojawiła się trudna do odroczenia potrzeba? Od kiedy, jak często?” | Zatrzymaniem moczu bez dalszych danych |
+| Opróżnianie | „Czy trudniej rozpocząć mikcję albo ma pan wrażenie, że nie zakończyła się całkowicie?” | Obiektywnym pomiarem objętości zalegania |
+| Nowa zmiana czucia | „Czy zmieniło się czucie w okolicy krocza lub sposób, w jaki rozpoznaje pan potrzebę oddania moczu?” | Wnioskiem, że czucie prawidłowe, kiedy pytanie pozostało bez odpowiedzi |
+| Defekacja | „Co zmieniło się względem zwykłej częstości i konsystencji, kontroli stolca lub odczucia parcia?” | Rozpoznaniem przyczyny na podstawie samego słowa „zaparcie” |
+| Toaleta i pomoc | „Czy trudność dotyczy sygnału z ciała, dojścia do toalety, przesiadania czy czasu na rozebranie?” | Stwierdzeniem zaburzenia zwieraczy przy braku dostępnego wsparcia |
+
+Jeżeli ciężki ból lędźwiowy promieniuje do nogi i pojawia się nowe zaburzenie mikcji, defekacji lub funkcji seksualnej albo nowe drętwienie krocza, NICE NG127 wskazuje natychmiastową ocenę w kierunku zespołu ogona końskiego zgodnie z miejscową ścieżką.¹¹ Nie próbuj potwierdzać go przez dodatkowe czynności niedostępne w Twojej roli. Nie zalecaj czekania na pogłębienie się objawów albo na wystąpienie całkowitego nietrzymania. Podaj objawy dosłownie, oddziel je od rozpoznania i zgłoś czas narastania.
+
+Gdy dominują dolegliwości przewlekłe bez ostrej zmiany, przydatne są opis wpływu na sen i udział w zajęciach oraz zajęcie się barierami dostępu, przy równoczesnej ocenie klinicznej według lokalnej ścieżki. Produkty chłonne, wcześniejszy sposób oddawania moczu, dostęp do pomocy i inne choroby należą do kontekstu, ale nie są substytutem rozpoznania. Nie wdrażaj samodzielnie cewnikowania, zmian płynów, ćwiczeń zwieraczy ani zleceń lekowych na podstawie tej lekcji.⁹
+
 ## Materiały audiowizualne i źródła internetowe
 
 Zwolnij tempo spotkania na podstawie potrzeb pacjenta, nie na podstawie liczby ekranów kursu. Na początek wykorzystaj oficjalną instrukcję 4AT i treść zaleceń NICE 1.6 jako równoważne dla stacji zadanie czytelnicze: wskaż różnicę między identyfikacją wskaźników, oceną narzędziową i rozpoznaniem. Nie kopiuj formularza i nie używaj zmodyfikowanej punktacji. Lista zweryfikowanych multimediów jest rozwijana osobno w tym rozdziale.
@@ -92,3 +143,10 @@ Zwolnij tempo spotkania na podstawie potrzeb pacjenta, nie na podstawie liczby e
 3. Pacjent.gov.pl. Niespodziewany udar [Internet]. [dostęp 4 grudnia 2026]. [Polski materiał edukacyjny](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar).
 4. The 4AT. 4AT Polski (Polish) i Clinical User Guide [Internet]. [dostęp 4 grudnia 2026]. [Polska wersja](https://www.the4at.com/4at-polskie); [instrukcja autorów](https://www.the4at.com/userguide).
 5. Tieges Z, MacLullich AMJ, Anand A, Brookes C, Cassarino M, O'Connor M, et al. Diagnostic accuracy of the 4AT for delirium detection in older adults: systematic review and meta-analysis. Age Ageing. 2021;50(3):733–743. doi:10.1093/ageing/afaa224. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33951145/).
+
+6. Juraschek SP, Biaggioni I, et al. Orthostatic Hypotension in Adults With Hypertension: A Scientific Statement From the American Heart Association. Hypertension. 2024;81(3). doi:10.1161/HYP.0000000000000236. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38205630/); [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/).
+7. Wieling W, Kaufmann H, Claydon VE, et al. Diagnosis and treatment of orthostatic hypotension. Lancet Neurol. 2022;21(8):735–746. doi:10.1016/S1474-4422(22)00169-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35841911/).
+8. Centers for Disease Control and Prevention. STEADI: Measuring Orthostatic Blood Pressure [Internet]. 2017 [dostęp 4 grudnia 2026]. [Karta pomiaru w PDF](https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-MeasuringBP-508.pdf).
+9. National Institute for Health and Care Excellence. Urinary incontinence in neurological disease: assessment and management. CG148 [Internet]. [dostęp 4 grudnia 2026]. [Zalecenia](https://www.nice.org.uk/guidance/cg148/chapter/Recommendations).
+10. Fowler CJ, Griffiths D, de Groat WC. The neural control of micturition. Nat Rev Neurosci. 2008;9(6):453–466. doi:10.1038/nrn2401. [Publikacja](https://doi.org/10.1038/nrn2401).
+11. National Institute for Health and Care Excellence. Suspected neurological conditions: recognition and referral. NG127, 1.7.3 [Internet]. [dostęp 4 grudnia 2026]. [Zalecenia dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16).
