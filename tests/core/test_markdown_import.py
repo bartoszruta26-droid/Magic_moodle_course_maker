@@ -143,3 +143,23 @@ def test_repeated_module_numbers_fail_before_writing(tmp_path):
     source.write_text("## Moduł 1. A\n### 1.1. A\n## Moduł 1. B\n### 1.2. B\n", encoding="utf-8")
     with pytest.raises(MarkdownImportError, match="Powtórzony numer modułu"):
         parse_outline(source)
+
+
+def test_module_selection_requires_distinct_explicit_shortname(tmp_path):
+    source = _source_tree(tmp_path)
+    dest = tmp_path / "generated"
+    with pytest.raises(MarkdownImportError, match="nazwy skróconej"):
+        import_markdown_course(source, dest, module_numbers=(1,))
+    with pytest.raises(MarkdownImportError, match="nieznany"):
+        import_markdown_course(source, dest, short_name="TEST-M2", module_numbers=(2,))
+    assert not dest.exists()
+
+
+def test_large_outline_preserved_without_oversized_description(tmp_path):
+    source = _source_tree(tmp_path)
+    original = source.read_text() + "\n" + ("opis " * 22000)
+    source.write_text(original, encoding="utf-8")
+    dest = tmp_path / "generated"
+    import_markdown_course(source, dest)
+    assert (dest / "course.md").read_text() == original
+    assert len(load_course(dest).description) < 100000

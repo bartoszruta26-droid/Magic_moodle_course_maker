@@ -40,6 +40,7 @@ def _parser() -> argparse.ArgumentParser:
     markdown_import.add_argument("destination", type=Path, help="Nowy katalog kursu wynikowego")
     markdown_import.add_argument("--title", default=None, help="Pełna nazwa kursu")
     markdown_import.add_argument("--short-name", default=None, help="Nazwa skrócona kursu")
+    markdown_import.add_argument("--module", type=int, action="append", help="Wybierz moduł; opcja powtarzalna")
     markdown_import.add_argument("--json", action="store_true", help="Raport JSON")
 
     moodle_publish = commands.add_parser(
@@ -84,7 +85,8 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "import-md-course":
         try:
             result = import_markdown_course(
-                args.source, args.destination, title=args.title, short_name=args.short_name
+                args.source, args.destination, title=args.title, short_name=args.short_name,
+                module_numbers=tuple(args.module) if args.module else None
             )
         except (MarkdownImportError, OSError, ValueError) as exc:
             print(f"BŁĄD importu Markdown: {exc}", file=sys.stderr)

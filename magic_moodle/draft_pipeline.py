@@ -25,7 +25,8 @@ from .validation import validate_course
 
 def prepare_draft(source: Path, destination: Path, *, short_name: str,
                   category_id: int, source_sha: str, gift: Path | None = None,
-                  resource: Path | None = None) -> dict:
+                  resource: Path | None = None,
+                  module_numbers: tuple[int, ...] | None = None) -> dict:
     """Stage outputs together; failed preparation never publishes a partial directory."""
     if not re.fullmatch(r"[a-f0-9]{40}", source_sha):
         raise ValueError("A full lowercase source commit SHA is required.")
@@ -39,10 +40,13 @@ def prepare_draft(source: Path, destination: Path, *, short_name: str,
     stage = Path(tempfile.mkdtemp(prefix=".mm-draft-", dir=destination.parent))
     try:
         root = stage / "course"
-        imported = import_markdown_course(source, root, short_name=short_name)
+        imported = import_markdown_course(source, root, short_name=short_name,
+                                          module_numbers=module_numbers)
         sections = sorted((root / "sections").iterdir())
         if not sections:
             raise ValueError("No sections available.")
+        if len(sections) > 52:
+            raise ValueError("Choose at most 52 modules using repeated --module options.")
         # Keep Moodle's general section distinct from teaching modules.
         general = root / "sections" / "00-general"
         general.mkdir()
@@ -99,6 +103,8 @@ def prepare_draft(source: Path, destination: Path, *, short_name: str,
         errors = [item.message for item in validation.errors] + list(plan.warnings)
         report = {"source_sha": source_sha, "status": "blocked" if errors else "prepared",
                   "visible": 0, "activity_types": course.activity_types,
+                  "scope": imported["scope"], "selected_modules": imported["selected_modules"],
+                  "omitted_modules": imported["omitted_modules"],
                   "errors": errors, "mbz_status": "not_generated", "remote_writes": 0,
                   "artifacts": {p.name: hashlib.sha256(p.read_bytes()).hexdigest()
                                 for p in stage.iterdir() if p.is_file()}}
@@ -121,10 +127,12 @@ def main() -> int:
     parser.add_argument("--source-sha", required=True)
     parser.add_argument("--gift", type=Path)
     parser.add_argument("--resource", type=Path)
+    parser.add_argument("--module", type=int, action="append", help="Repeat to select explicit modules.")
     args = parser.parse_args()
     report = prepare_draft(args.source, args.destination, short_name=args.short_name,
                            category_id=args.category_id, source_sha=args.source_sha,
-                           gift=args.gift, resource=args.resource)
+                           gift=args.gift, resource=args.resource,
+                           module_numbers=tuple(args.module) if args.module else None)
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return 2 if report["status"] == "blocked" else 0
 

@@ -461,6 +461,7 @@ def import_markdown_course(
     *,
     title: str | None = None,
     short_name: str | None = None,
+    module_numbers: tuple[int, ...] | None = None,
 ) -> dict:
     """Tworzy kurs w formacie loadera; nie nadpisuje istniejących danych."""
     source_path = Path(source).resolve()
@@ -474,7 +475,19 @@ def import_markdown_course(
             f"Katalog docelowy {destination_path} nie jest pusty; import przerwany bez nadpisywania."
         )
 
-    modules = parse_outline(source_path)
+    all_modules = parse_outline(source_path)
+    available = {module.number for module in all_modules}
+    if module_numbers is not None:
+        requested = set(module_numbers)
+        if not requested or requested - available or len(requested) != len(module_numbers):
+            raise MarkdownImportError("Wybór modułów jest pusty, powtórzony lub nieznany.")
+        if not short_name:
+            raise MarkdownImportError("Wybór modułów wymaga jawnej, odrębnej nazwy skróconej kursu.")
+        modules = tuple(module for module in all_modules if module.number in requested)
+    else:
+        modules = all_modules
+    omitted = sorted(available - {module.number for module in modules})
+    width = max(2, len(str(max(available))))
     course_title = (title or " ".join(source_path.parent.name.split("-"))).strip()
     course_short = (short_name or _slug(source_path.parent.name)[:40]).strip()
     if not course_title or not course_short:
@@ -482,6 +495,10 @@ def import_markdown_course(
 
     destination_path.mkdir(parents=True, exist_ok=True)
     shutil.copy2(source_path, destination_path / "course.md")
+    summary = "# " + course_title + "\n\nZakres importu: moduły " + ", ".join(str(m.number) for m in modules) + ".\n"
+    if omitted:
+        summary += "\nWybrana część programu, nie pełny kurs.\n"
+    (destination_path / "description.md").write_text(summary, encoding="utf-8")
 
     course_config = {
         "format_version": "1.0",
@@ -492,7 +509,7 @@ def import_markdown_course(
             "format": "topics",
             "lang": "pl",
         },
-        "description": {"format": "markdown", "markdown_file": "course.md"},
+        "description": {"format": "markdown", "markdown_file": "description.md"},
         "metadata": {
             "source_format": "markdown-outline",
             "source_file": source_path.name,
@@ -511,7 +528,7 @@ def import_markdown_course(
     sections_root.mkdir()
 
     for module in modules:
-        section_name = f"{module.number:02d}-modul-{_slug(module.title)[:48]}"
+        section_name = f"{module.number:0{width}d}-modul-{_slug(module.title)[:48]}"
         section_path = sections_root / section_name
         section_path.mkdir()
         activities: list[dict] = []
@@ -600,6 +617,9 @@ def import_markdown_course(
         "source": str(source_path),
         "destination": str(destination_path),
         "modules": len(modules),
+        "selected_modules": [module.number for module in modules],
+        "omitted_modules": omitted,
+        "scope": "partial" if omitted else "full",
         "topics_in_outline": sum(len(module.topics) for module in modules),
         "activities_created": len(imported),
         "missing_topics": missing,

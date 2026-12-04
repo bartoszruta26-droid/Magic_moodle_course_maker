@@ -61,3 +61,17 @@ def test_pilot_rejects_invalid_additive_weights(tmp_path, weights):
         prepare_draft(source, dest, short_name="MM-PILOT-001", category_id=2,
                       source_sha="a" * 40, gift=gift)
     assert not dest.exists()
+
+
+def test_prepare_selected_module_records_scope(tmp_path):
+    source, gift, resource = fixture(tmp_path)
+    source.write_text("## Moduł 1. Pilot\n### 1.1. Test\n## Moduł 2. Inny\n### 2.1. Brak\n", encoding="utf-8")
+    dest = tmp_path / "selected"
+    result = prepare_draft(source, dest, short_name="MM-PILOT-M1", category_id=2,
+                           source_sha="a" * 40, module_numbers=(1,))
+    assert result["status"] == "prepared"
+    assert result["scope"] == "partial"
+    assert result["selected_modules"] == [1]
+    assert result["omitted_modules"] == [2]
+    assert (dest / "course" / "course.md").read_text() == source.read_text()
+    assert "nie pełny kurs" in (dest / "course" / "description.md").read_text()
