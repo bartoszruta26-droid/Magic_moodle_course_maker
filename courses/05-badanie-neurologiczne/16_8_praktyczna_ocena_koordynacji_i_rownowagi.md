@@ -124,6 +124,38 @@ Brytyjska wytyczna NICE NG249 z 2025 r. dotyczy osób w wieku co najmniej 65 lat
 
 **Przypadek H: pozornie spokojna stacja.** Osoba wykonuje prostą próbę w spokojnym, jasnym pomieszczeniu, ale zgłasza potknięcia na drodze do łazienki po zmroku. Nie symuluj ciemności przez zamykanie oczu podczas chodu. Ustal, co można zapisać z wywiadu, a co wymaga odrębnej, autoryzowanej oceny środowiska. **Klucz:** wynik spokojnej stacji opisuje warunki stacji. Bezpieczeństwo trasy i codzienne funkcjonowanie pozostają osobnymi pytaniami. Nie wprowadzaj szybkich „testów stresowych” bez zatwierdzonego i bezpiecznego protokołu.
 
+## 16.8.9. Porównanie pomiarów: SARA, ICF i WHODAS 2.0 nie odpowiadają na to samo pytanie
+
+SARA porządkuje obserwację nasilenia ataksji w ośmiu pozycjach. Obejmuje chód, stanie, siad, mowę i cztery zadania dotyczące ruchów kończyn; poszczególne pozycje mają różne zakresy punktacji. Pełny wynik narzędzia zawiera się w przedziale 0–40.⁵ ⁸ W oryginalnym badaniu rozwojowym narzędzie badano w grupach osób z ataksją rdzeniowo-móżdżkową. W tej lekcji skala służy wyjaśnieniu, *co opisuje wynik*, nie do rozpoznawania przyczyny, kwalifikowania do samodzielności ani zastępowania oceny nagłego objawu.
+
+Wynik w pierwszym i drugim dniu może być porównywalny tylko wtedy, gdy użyta wersja, zakres prób oraz ich wykonanie to uzasadniają. Zapis „niebadane” po decyzji o bezpieczeństwie nie jest synonimem ani „bez zaburzenia”, ani „najcięższy stopień”. Jeżeli autoryzowany protokół przewiduje sposób oceny rzeczywistej niezdolności do wykonania, odróżnij ją od sytuacji, w której próby wcale nie podjęto lub warunki stacji uniemożliwiły jej wiarygodne przeprowadzenie. Nie dopisuj własnej reguły braków, nie przeskalowuj wyniku częściowego na 40 i nie naprawiaj go średnią z innych zadań.⁵ ⁸
+
+ICF porządkuje funkcjonowanie w kilku perspektywach. Problemy kontroli i koordynacji dowolnego ruchu odpowiadają obszarowi funkcji ciała (np. kategoria b760), natomiast to nie jest cała historia osoby. Wykonanie w określonym środowisku i ograniczenie w codziennej aktywności to osobna informacja. Standardowy numer kategorii nie służy do automatycznego zakodowania nasilenia z jednej obserwacji w stacji. Notuj wprost, czy źródłem jest relacja osoby, obserwacja czy opis pomocy.⁹
+
+WHODAS 2.0 to odrębne ogólne narzędzie oceny funkcjonowania, w tym mobilności. Nie jest testem celowania kończyną. Nie wyliczaj wyniku WHODAS z rezultatu próby palec–nos, SARA ani z kodu ICF. Do formalnego wyniku używa się właściwej wersji i sposobu zbierania danych oraz oceny określonej przez narzędzie. W tej stacji wolno natomiast wyjaśnić, dlaczego relacja o poruszaniu się ma znaczenie także przy mało nasilonym wyniku zadania kończyn.¹⁰
+
+| Zebrana informacja | Właściwe pytanie | Błąd do wychwycenia |
+|---|---|---|
+| Po prawej dwie wyraźne korekty blisko celu, po lewej ruch skrócony przez ból | Co zaobserwowano w zakresie kontroli ruchu i co ogranicza porównanie stron? | Przypisanie przyczyny móżdżkowej lub kwalifikatora ICF na podstawie jednego zadania |
+| SARA: znana wersja, nie wykonano części protokołu, przyczyna opisana | Czy protokół daje podstawę do podania wyniku sumarycznego? | Uzupełnienie braków zerami albo najwyższymi punktami bez podstawy |
+| W domu korzysta z poręczy i woli wychodzić z osobą towarzyszącą, relacja własna | Jak środowisko i wsparcie wpływają na praktyczne poruszanie się? | Sprowadzenie relacji o codziennym funkcjonowaniu do wyniku próby w siadzie |
+| Dwa zadania wykonane w zewnętrznym podparciu; wcześniejsze zadanie inaczej zorganizowane | Co można porównać, a co wymaga ponownego zdefiniowania warunków? | Wniosek o poprawie po zmianie pomocy zamiast po zmianie funkcji |
+
+**Przypadek I: punktacja bez warunku porównania.** Pierwsza notatka brzmi „SARA 12”, bez wersji i informacji o pominięciach. Druga opisuje wyłącznie lepsze celowanie w wygodniejszym siedzeniu, stania nie podjęto ze względu na stan osoby. Nie zestawiaj tych notatek jako poprawy sumarycznej. Zaproponuj zapis redakcyjny: „Dzisiaj ruch w podparciu był płynniejszy w tym zadaniu. Brak danych, aby ocenić różnicę w tym samym protokole. Próby stania nie wykonano, ponieważ potrzebne wsparcie nie było dostępne”. To szkoleniowy przykład, nie formularz kliniczny.
+
+## 16.8.10. Zapis porównywalny i rozdzielenie obserwacji od hipotezy
+
+Dobra notatka pozwala następnej osobie ustalić, czy porównywana zmiana mogła wynikać z odmiennej instrukcji, podparcia, pomocy lub pozycji. Nie chodzi o wpisanie maksymalnej liczby danych. Zapisuj minimum konieczne do przekazania istotnych informacji; w ćwiczeniu nie używaj prawdziwego nazwiska, numeru dokumentu ani pliku z badania.
+
+1. **Cel i warunek:** jakie zadanie, jaka pozycja, dostępność wzroku, pomoc i asekuracja. Nie zapisuj „samodzielnie”, gdy prowadzący podtrzymywał rękę lub osoba trzymała się podpory.
+2. **Obserwacja ze wskazaniem strony:** opisz to, co zarejestrowano. „Poprawka toru przed celem; widoczna przy dwóch porównywalnych podejściach” to więcej niż „zła koordynacja”.
+3. **Zastrzeżenie:** np. ból, różny zakres, zmieniona pozycja, zakończenie na prośbę. Nie usuwaj zastrzeżenia, żeby ułatwić porównanie tabeli.
+4. **Decyzja i priorytet:** co przekazano, co odroczono i dlaczego. Gdy planową ocenę przerwano z powodu objawu alarmowego, informacja o uruchomionej pomocy jest ważniejsza niż szczegóły niewykonanej próby.
+
+**Przypadek J: jedna zmienna za dużo.** Na pierwszych zajęciach osoba w podpartym siedzeniu poprawia tor dłoni blisko nieruchomego celu po prawej. Na drugich inna osoba trzyma cel dalej, a uczestnik sięga w krótszym, wygodniejszym zakresie, więc sytuacja nie odtwarza warunku z poprzedniej próby. Przepisz „wyleczona dysmetria” na obserwację, ograniczenie i bezpieczną decyzję. **Klucz:** można osobno opisać obie obserwacje; nie rozpoznano przyczyny zmiany, nie potwierdzono poprawy porównywalną metodą. Nie żądaj wychylenia tułowia, aby odtworzyć wynik.
+
+**Rubryka do oceny notatki (0–4, dydaktyczna):** po jednym punkcie za opisanie warunku, zachowania i strony, ograniczenia oraz uzasadnionej decyzji. Nie jest to skala kliniczna. Odpowiedź, która nakazuje powtórzyć niebezpieczną próbę albo odkłada pilną pomoc dla uzyskania wyniku, wymaga poprawy niezależnie od punktów.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Finger-to-nose](https://neurologicexam.med.utah.edu/adult/html/coordination_normal.html#06), University of Utah, indywidualna sekcja demonstracji, opis EN.³ Zidentyfikuj, czym jest cel i co zmienia jego przestawienie. Polski odpowiednik: opis i tabela w 16.8.3. Materiał pokazuje przykład, nie bezpieczny zakres dla każdej osoby.
@@ -143,3 +175,6 @@ W trzech oddzielnych sekcjach sprawdzono tytuły i opisy u wydawcy 4 grudnia 202
 5. Schmitz-Hübsch T, du Montcel ST, Baliko L, Berciano J, Boesch S, Depondt C, et al. Scale for the assessment and rating of ataxia: development of a new clinical scale. Neurology. 2006;66(11):1717–1720. [PubMed](https://pubmed.ncbi.nlm.nih.gov/16769946/).
 6. National Institute for Health and Care Excellence. Stroke and transient ischaemic attack in over 16s: diagnosis and initial management. NG128, 1.1 [Internet; cyt. 2026 gru 4]. [NICE](https://www.nice.org.uk/guidance/NG128/chapter/recommendations). Wytyczna brytyjska; przesiew nie zastępuje oceny.
 7. National Institute for Health and Care Excellence. Falls: assessment and prevention in older people and in people 50 and over at higher risk. NG249, 1.1–1.2 [Internet]. 2025 kwi 29 [cyt. 2026 gru 4]. [NICE](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations/). Zakres populacji i organizacja brytyjska.
+8. National Institute of Neurological Disorders and Stroke. Scale for the Assessment and Rating of Ataxia (SARA): common data element instrument report [Internet; cyt. 2026 gru 4]. [NINDS](https://cde-fe.ninds.nih.gov/ninds/noc-report/F1346/Scale%20for%20the%20Assessment%20and%20Rating%20of%20Ataxia%20%28SARA%29).
+9. World Health Organization. International Classification of Functioning, Disability and Health: ICF [Internet]. Geneva: WHO; 2001 [cyt. 2026 gru 4]. [WHO, funkcje ruchowe](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=107).
+10. World Health Organization. WHO Disability Assessment Schedule 2.0 (WHODAS 2.0) [Internet; cyt. 2026 gru 4]. [WHO](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule).
