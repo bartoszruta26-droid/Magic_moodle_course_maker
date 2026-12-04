@@ -51,7 +51,7 @@ Sygnał pilności ma pierwszeństwo. Strzałka do celowanego pytania nie jest zg
 
 Ocena formatywna: `1` oznacza zachowanie zaobserwowane, `0` brak mimo realnej okazji, `N/O` brak okazji, np. zaniechane ujawnienie. Wiersze krytyczne ocenia się odrębnie: wykonanie, uchybienie lub brak danych. Jeśli uchybiono bezpieczeństwu, wysoka suma pozostałych pozycji nie dowodzi bezpiecznego wykonania; jeśli brakuje okazji do obserwacji, zaplanuj powtórkę z prawidłowym ujawnieniem. Nie przeliczaj tego arkusza na wynik certyfikacyjny.
 
-[Próba przekazu po stacjach V i S (HTML)](materialy/zalacznik-e-proba-przekazu.html) przeznaczona jest na omówienie po scenie, nie jako karta startowa. W parach ćwiczy się poprawienie przekazu bez dopisywania danych i bez traktowania niepotwierdzonego odczytu jako przyjętego.
+[Próba przekazu po stacjach V i S (HTML)](materialy/zalacznik-e-proba-przekazu.html) przeznaczona jest na omówienie po scenie, nie jako karta startowa. W parach ćwiczy się poprawienie przekazu bez dopisywania danych i bez traktowania niepotwierdzonego odczytu jako przyjętego. [Protokół próby Moodle](materialy/zalacznik-e-f-proba-moodle.md) rozdziela lokalną walidację, ćwiczenie z bankiem i test na instancji.
 
 ## E.3. Stacja V: ciągłe zawroty i niepewny chód
 
