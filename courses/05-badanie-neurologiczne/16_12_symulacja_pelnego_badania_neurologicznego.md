@@ -202,6 +202,22 @@ W kryteriach MDS parkinsonizm ruchowy wymaga bradykinezji i co najmniej jednego 
 
 **Decyzja do wypowiedzenia.** „Na karcie widzę jednostronną zmianę kolejnych ruchów w porównywalnych warunkach. Odróżniam ją od zahamowania przez ból kciuka. Drżenie spoczynkowe jest w relacji, nie w moim badaniu. Uzasadniona jest ocena osoby kompetentnej w różnicowaniu; nie zapisuję rozpoznania”. W powtórce, gdy wpis „nie było drżenia” dotyczy tylko tej wizyty, nie usuwa się wiarygodnej relacji o okresowości. Dopytaj, czy badany chce dodatkowego czasu i innej demonstracji. Informację o funkcji przekaż i z kimś uzgodnij, nie wymyślaj statusu samodzielności ani standardu prowadzenia pojazdów.
 
+
+### 16.12.8.1. Karty D1–D4: zmiana w serii a warunki próby
+
+Porównaj opis pierwszej, środkowej i końcowej części fikcyjnej serii. To porządek obserwacji, nie przelicznik punktów. Przed porównaniem stron zapisz, czy zadanie i jego demonstracja były takie same, czy wysiłek był możliwy bez bólu i czy oglądano całą serię. Nie dołączaj brakujących obserwacji na podstawie podobieństwa do materiału wideo albo odpowiedzi z poprzedniej stacji.
+
+| Karta | Co opisuje materiał stacji | Zapis, który da się obronić | Czego materiał nie rozstrzyga |
+| --- | --- | --- | --- |
+| D1 | Ruch jest wolny od pierwszego do ostatniego powtórzenia. Amplituda pozostaje podobna, a instrukcja została zrozumiana. | W tej serii obserwowano stałe spowolnienie bez wyraźnej zmiany amplitudy. | Nie można z samego tempa opisać narastającego zmniejszenia ruchu ani sklasyfikować przyczyny. |
+| D2 | W porównywalnym zadaniu bez bólu ruch po prawej zmniejsza się w serii i pojawiają się przerwy; po lewej zapis nie pokazuje tego wzorca. | Opisz stronę, przebieg zmiany i warunki. Relację o trudnościach domowych zapisz oddzielnie. | To nie jest rozpoznanie choroby Parkinsona i nie zastępuje niezależnej oceny. |
+| D3 | Przy innym zadaniu ból kciuka występuje od początku. Badana osoba prosi o zakończenie, zanim powstaną porównywalne powtórzenia. | Próba zakończona z powodu bólu; dla zadania nie ma miarodajnej całej serii. | Brak serii nie potwierdza ani nie wyklucza wzorca z D2. Nie nadaj wyniku liczbowego. |
+| D4 | Instrukcję dla jednej strony podano po demonstracji, dla drugiej jedynie ustnie; nagranie rozpoczyna się w połowie drugiej serii. | Różnica warunków i brak fragmentu pierwszych powtórzeń ograniczają porównanie. | Nie wolno przypisać różnicy samemu badanemu; nie dopisuj przebiegu brakującej części. |
+
+**Próba zwrotna:** rozdaj [karty opisu spowolnienia D1–D4 (CSV)](materialy/16_12_karty_spowolnienie.csv). Kursant wpisuje jedną obserwację, jedno ograniczenie i jedno pytanie do dalszego wyjaśnienia. Drugi kursant odczytuje wyniki bez widzenia tytułu karty: ma osobno wskazać „obserwacja w tej próbie”, „relacja uczestnika” oraz „niewykonane lub nieporównywalne”. Zapis „nie zaobserwowano w tej próbie” nie znaczy „objaw nigdy nie występuje”; „nie wykonano” nie znaczy „obserwacja prawidłowa”.
+
+Źródło kliniczne do zestawienia: definicja ruchowego parkinsonizmu w kryteriach MDS [7] i zakres szybkiego skierowania w [NICE NG71, §1.2](https://www.nice.org.uk/guidance/ng71/chapter/Recommendations#diagnosing-parkinsons-disease) [6]. Kryteria dotyczą oceny klinicznej; karta ćwiczy jakość opisu, nie zastosowanie całego zestawu u pacjenta. NICE dotyczy opieki w Anglii. W szkoleniu nie odtwarza się żadnej punktowanej skali i nie dostosowuje leczenia ani go nie odstawia.
+
 ## 16.12.9. Stacja E: pogorszenie kontaktu w trakcie badania
 
 **Cel:** zauważyć pogorszenie podczas rozmowy, uruchomić właściwy obieg pomocy, oddzielić stan świadomości od samej mowy i udokumentować tylko ocenione domeny. Na karcie nikt nie jest poddawany bodźcom uciskowym ani czynnościom ratunkowym na aktorze. Po zmianie objawów aktora zastępuje tekstowy komunikat albo manekin w uzgodnionym scenariuszu. Działania wobec manekina ogranicza szkolenie i uprawnienia; tu oceniana jest decyzja i przekazanie, nie wykonanie zaawansowanej procedury.
