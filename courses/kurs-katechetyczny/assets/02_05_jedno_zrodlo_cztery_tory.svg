@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="320" viewBox="0 0 700 320" xml:lang="pl" role="img" aria-labelledby="tit des">
+<title id="tit">Jedno źródło, cztery tory</title><desc id="des">Rozpoznaj tekst źródłowy, przypisz cztery aspekty i oddziel własny przykład od nauczania.</desc>
+<rect width="700" height="320" fill="#ffffff"/>
+<text x="24" y="34" fill="#17283c" font-family="sans-serif" font-size="24" font-weight="700">Jedno źródło, cztery tory</text>
+<g transform="translate(24 54)"><rect width="652" height="72" rx="8" fill="#eef5fb" stroke="#41607b"/><text x="16" y="28" fill="#17283c" font-family="sans-serif" font-size="19" font-weight="700">1. Tekst źródłowy</text><text x="16" y="55" fill="#17283c" font-family="sans-serif" font-size="16">Odszukaj fragment i przeczytaj jego kontekst.</text></g>
+<g transform="translate(24 138)"><rect width="652" height="72" rx="8" fill="#eef5fb" stroke="#41607b"/><text x="16" y="28" fill="#17283c" font-family="sans-serif" font-size="19" font-weight="700">2. Cztery aspekty</text><text x="16" y="55" fill="#17283c" font-family="sans-serif" font-size="16">Wyznanie, celebracja, życie i modlitwa odpowiadają na różne pytania.</text></g>
+<g transform="translate(24 222)"><rect width="652" height="72" rx="8" fill="#eef5fb" stroke="#41607b"/><text x="16" y="28" fill="#17283c" font-family="sans-serif" font-size="19" font-weight="700">3. Własna synteza</text><text x="16" y="55" fill="#17283c" font-family="sans-serif" font-size="16">Nie przypisuj przykładu dydaktycznego dokumentowi źródłowemu.</text></g>
+</svg>

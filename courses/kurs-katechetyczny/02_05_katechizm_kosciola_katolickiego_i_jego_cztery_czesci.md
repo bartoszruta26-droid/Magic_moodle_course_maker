@@ -269,6 +269,77 @@ Podczas spotkania prowadząca prosi o krótkie wstawiennictwo zapisane na kartce
 W zadaniu fikcyjna postać mówi, że przy modlitwie nie czuje spokoju. Wpisz dwie odpowiedzi do notatki: jedną, która narzuca interpretację („to na pewno brak wiary”), oraz jedną, która uznaje granicę materiału („KKK 2731 opisuje pewną trudność; z jednego zdania nie możemy orzec, co dzieje się z tą osobą”). Zestaw §4.8.3 z językiem KKK 160 zastosowanym w pracowni I. W rozmowie można zaproponować dobrowolny kontakt z zaufaną osobą, nie konstruować diagnozy. Gdy człowiek opisuje cierpienie, odpowiedź pastoralna nie zastępuje odpowiedniego wsparcia. W lekcji nie próbujemy rozstrzygać, czy potrzebuje konkretnego rodzaju pomocy.¹⁴ ²⁵ ²⁶
 
 
+### 4.9. Pracownia syntezy: cztery pytania do jednego wydarzenia
+
+#### 4.9.1. Dane wspólne i kolejność lektury
+
+W fikcyjnej parafii zespół przygotowuje spotkanie dla grupy mieszanej wiekowo. Spotkanie ma objaśniać, dlaczego List do Koryntian mówi o Wieczerzy Pańskiej właśnie w miejscu, w którym krytykuje postępowanie wspólnoty. Zespół nie celebruje sakramentu w czasie tego zadania. Nie przydziela nikomu ról liturgicznych ani nie rozstrzyga osobistych warunków uczestnictwa. Wykorzystuje cztery punkty wejścia, aby zaplanować spójną lekcję.
+
+Pracę rozpocznij od przeczytania **1 Kor 11,17–34 w całości**. Zaznacz różnicę między krytyką podziałów i sytuacji podczas zgromadzenia (ww. 17–22), przywołaniem przekazu o Wieczerzy Pańskiej (ww. 23–26) a dalszym wezwaniem dotyczącym sposobu uczestniczenia (ww. 27–34). Nie zamień całej perykopy w jedno zdanie o dobrym zachowaniu: ton i treść zmieniają się w kolejnych częściach. Jeżeli w grupie są różne tłumaczenia Biblii, odnotuj je przed porównaniem słów. To nie jest pełna egzegeza Pawłowej wspólnoty ani ocena uczestnictwa w obecnej celebracji.²⁷
+
+Następnie otwórz *Ecclesia de Eucharistia* nr 20 i KKK 1324 oraz 1397. Encyklika wskazuje związek między celebracją a przemianą życia, przywołując m.in. odpowiednie fragmenty 1 Kor 11. Katechizm syntetyzuje pojęcia: punkt 1324 określa miejsce Eucharystii w życiu chrześcijańskim, punkt 1397 konkretyzuje jej związek z ubogimi. Przygotuj trzy typy notatek: „Paweł mówi w liście”, „Kościół naucza w KKK” i „autor naszej lekcji proponuje”. Każdy typ wniosku powinien pozostać możliwy do rozpoznania, nawet jeżeli czytelnik widzi tylko wyrwaną z notatek kartę, a nie wykład.¹⁷ ¹⁸ ¹⁹
+
+#### 4.9.2. Cztery tory i różne produkty
+
+| Część | Pytanie do tego samego wydarzenia | Produkt ucznia – jedno wymaganie | Granica wniosku |
+|---|---|---|---|
+| I – Wyznanie | Dlaczego pamięć o Panu ma znaczenie dla tego, co Kościół wyznaje? | Odszukaj w 1 Kor 11,23–26 wskazanie do czego odnosi się przekaz; powiąż język wyznania z Chrystusem | Nie redukuj wiary do pamięciowego powtórzenia wersetu |
+| II – Celebracja | Dlaczego rozmowa o wspólnocie nie wyczerpuje znaczenia Eucharystii? | Wykaż z KKK 1324–1327, że mowa także o darze Boga i komunii życia Bożego | Nie rozstrzygaj warunków konkretnej celebracji na podstawie lekcji |
+| III – Życie | Jaka relacja między podziałem zgromadzenia a troską o bliźniego wynika z lektury? | Wybierz bezpieczny sposób działania i oddziel zamiar od środka | Nie wymuszaj ujawnienia sytuacji osób ani dobroczynności |
+| IV – Modlitwa | Jak zareagować w modlitwie, nie opisując wrażliwych szczegółów? | Wskaż jedną możliwą formę: dziękczynienie lub wstawiennictwo, z podstawą w KKK | Nie każ publicznie przedstawiać intencji ani nie traktuj formy jako metody wywołania skutku |
+
+Na etapie syntezy dwie osoby zamieniają się kartami i czytają je tak, jakby nie były na lekcji. Osoba kontrolująca ma podkreślić jedno połączenie wyjaśniające **dlaczego** twierdzenia należą do jednego tematu, nie tylko powtórzyć ich układ. Na przykład: „Skoro w centrum jest dar Chrystusa, celebracja nie daje się sprowadzić do okazji towarzyskiej; troska o pomijanych jest odpowiedzią na dar, a nie równoległym konkursem”. Dokończ, określając, która część to parafraza jednego z podanych źródeł, a która jest wyrażoną własnymi słowami syntezą. Nie wpisuj punktu KKK przy zdaniu pedagogicznym tylko po to, by brzmiało poważniej.
+
+![Od Listu do Koryntian do czterech odpowiedzi: przeczytaj źródło, przypisz sens, zaplanuj wniosek](assets/02_05_jedno_zrodlo_cztery_tory.svg)
+
+**Wariant tekstowy grafiki:** najpierw sprawdź źródło i kontekst, następnie przypisz twierdzenia do wyznania, celebracji, życia i modlitwy, na końcu opisz odrębnie własny wniosek wychowawczy. Można to zrobić na kartce, bez programu i bez nagrania.
+
+#### 4.9.3. Przypadek C9: właściwy cytat, błędna reguła
+
+W projekcie konspektu zespół podaje odsyłacz do 1 Kor 11,23–26. Następne zdanie ogłasza, że w nagrodę za dodatkową pracę w parafii uczeń może dokonać czynności zarezerwowanej do celebracji. Sam adres biblijny nie uzasadnia takiego prawa. Poproś o napisanie dwóch wersji korekty. W krótkiej wersji usuń nieuprawniony wniosek i pozostaw parafrazę fragmentu. W wersji dla prowadzącego zanotuj pytanie o odpowiedni dokument i kompetentną osobę, ale go nie rozstrzygaj bez tych materiałów. Wynik ćwiczenia to poprawiona wypowiedź, nie sprawdzenie uprawnień człowieka.
+
+Wariantu nie rozwiązujemy zdaniem „nigdy niczego nie wolno”. Przy poprawie wskaż, że niektóre czynności dydaktyczne, np. zredagowanie notatki dla grupy, nie mają charakteru liturgicznego. Ich można uczyć w ramach ćwiczenia. Niedopuszczalne jest natomiast użycie cytatu o Wieczerzy jako samodzielnej podstawy rozstrzygania o posłudze i wynagrodzeniu. Ustal język otwarty na rzeczywiste pytania: „Przygotowanie tej roli nie jest przedmiotem zadania. Powinniśmy najpierw ustalić, o którą czynność i o jakie przepisy chodzi”.
+
+#### 4.9.4. Przypadek C10: czy tekst wyjaśnia tę sytuację?
+
+W drugim zespole ktoś proponuje, by po świętowaniu udostępnić zdjęcie osoby przyjmującej pomoc. Argumentuje, że pokazanie rozpoznawalnej osoby „najlepiej dowiedzie, że wyciągnięto wnioski z KKK 1397”. Zaproponuj różne sprawdzalne rezultaty: uczestnik trafnie objaśnia, dlaczego Eucharystia wiąże z ubogimi, potrafi wskazać formę pomocy bez publikowania czyjegoś wizerunku i przedstawia zadanie do omówienia w swojej grupie. Żaden nie wymaga użycia życia innego człowieka jako dowodu własnej poprawności. Porównaj to z C5, gdzie głównym narzędziem była analiza celu i działania; tutaj dowód ma potwierdzać **rozumienie relacji między częściami**, a nie tylko poprawnie nazwaną normę.¹⁸ ²⁰
+
+#### 4.9.5. Ocena struktury odpowiedzi
+
+| Wymiar | 0 – brak dowodu w pracy | 1 – częściowo | 2 – wykazane |
+|---|---|---|---|
+| Źródło i metryka | Nie wiadomo, który tekst przywołano | Podano dokument bez wskazania miejsca | Podano miejsce i wyjaśniono, czego dotyczy |
+| Związek części | Cztery tytuły bez relacji | Powiązano dwie części, bez uzasadnienia | Wyjaśniono co najmniej dwa związki bez zamiany jednej części w drugą |
+| Granica przypisania | Własną regułę przypisano KKK | Wniosek opatrzono przypisem, ale nie rozdzielono gatunków | Wyraźnie odróżniono tezę źródła, syntezę i własną propozycję |
+| Dostępność odpowiedzi | Wymaga ujawnienia czegoś osobistego lub konkretnego medium | Ma alternatywę, ale ocenia inną umiejętność | Alternatywa zachowuje to samo zadanie poznawcze |
+
+Ta robocza karta wspiera informację zwrotną w obrębie 2.5. Nie jest egzaminem kompetencji kościelnych ani oceną pobożności. Jeśli uczeń otrzyma zero za metrykę dlatego, że prowadzący udostępnił jedynie film niedziałający w klasie, problem trzeba usunąć po stronie organizacji; dopiero potem ocenić rozumienie na identycznym kryterium.
+
+### 4.10. Pracownia redakcyjna: źródło, synteza, adaptacja
+
+#### 4.10.1. Dwie wersje, ta sama treść
+
+Przygotuj trzy zdania o dobru i działaniu dla młodszej grupy. Pierwsze odnosi się do nauki, że życie chrześcijańskie jest odpowiedzią na dar; drugie pyta, jaki wybór pomoże bliźniemu; trzecie daje możliwy przykład, którego uczestnik może nie przyjąć. Następnie napisz wersję dla starszej grupy. Zachowaj dokładnie ten sam sens, ale dodaj pytanie, czy wybrany środek odpowiada deklarowanemu celowi i na jakiej podstawie to rozstrzygasz. Nie dopisuj do żadnej wersji automatycznego podziału ludzi na grupy według posługi lub etapu sakramentalnego: to nowe twierdzenie, a nie adaptacja języka. KKK 23–25 przypomina o dostosowaniach, nie upoważnia do zmieniania istoty przekazu.¹ ⁶ ²⁰
+
+| Na czym polega zmiana? | Przykład bez zmiany nauki | Co trzeba sprawdzić odrębnie? |
+|---|---|---|
+| Język | „Wybrany środek” objaśniony jako „co naprawdę zrobiono” | Czy uproszczenie nie miesza środka z intencją? |
+| Sposób pracy | Pisemna analiza zamiast odpowiedzi ustnej | Czy oba sposoby pokazują rozumienie dokładnie tego samego punktu? |
+| Przykład | Pomoc opisana przez fikcyjną sytuację zamiast przez cudze świadectwo | Czy z przykładu nie uczyniono nakazu? |
+| Program | Pytanie o zastosowanie KKK w lokalnym kursie | Jaka jest właściwa instytucja, zatwierdzone materiały i zakres jej decyzji? |
+
+#### 4.10.2. Cztery pytania recenzenta przed zapisaniem notatki
+
+1. **Czy zdanie należy do właściwego źródła?** KKK, dokument papieski i relacja medialna mogą omawiać to samo, ale mają różne funkcje. Zapisz rodzaj, autora i miejsce.
+2. **Czy źródło naprawdę pozwala na tę konkluzję?** Przeczytaj punkty sąsiednie, zwłaszcza gdy zdanie używa „zawsze”, „nigdy” lub „każdy”. Granica obowiązywania może wynikać z kontekstu, którego streszczenie nie podaje.
+3. **Czy uczeń może wykonać zadanie bez ujawniania prywatnej historii?** Jeżeli nie, przekształć notatkę w pracę na fikcyjnym przykładzie z równoważnym pytaniem.
+4. **Czy pomyłkę da się poprawić bez utraty sensu?** Opisz, którą część zmieniasz. Zostaw inne prawidłowe elementy, zamiast budować całą odpowiedź od nowa i zgubić sprawdzony numer.
+
+#### 4.10.3. Zadanie końcowe: miniaturowa edycja tego samego tekstu
+
+W parach otrzymujecie dwie ośmiozdaniowe odpowiedzi o fikcyjnym projekcie pomocy. W obu trzeba poprawić błędny przypis, zastąpić wymuszenie dobrowolnym zadaniem i dopisać związek z drugą częścią Katechizmu. W odpowiedzi A naprawcie w pierwszej kolejności gatunek cytatu, w odpowiedzi B zakres twierdzenia. Po zmianie przekażcie sobie tylko trzy elementy: nową wersję zdania, nieusuwaną podstawę źródłową i informację, czego źródło nie rozstrzyga. Odpowiedź jest pełna, jeśli nowy autor może wykorzystać ją bez powtórzenia błędu, a nie wtedy, gdy zgadnie, którą osobę lub grupę prowadzący wspiera.
+
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciola_katolickiego.md) zawiera już materiał Vatican News o rocznicy Katechizmu; w 2.5 użyj go pomocniczo do rozpoznania gatunku, **nie licz jako nowego filmu**. Metadane wydawcy potwierdzono w poprzednim przebiegu, nie potwierdzono odtwarzania i napisów. Alternatywa: `Fidei depositum` nr 3 oraz KKK 13–17. Uczestnik odpowiada na pytanie o cztery powiązane części na podstawie tych tekstów, nie na podstawie opisu filmu ani daty obchodów. Rozdział wymaga uzupełnienia własnej warstwy multimedialnej.
@@ -303,5 +374,7 @@ Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciol
 24. Kościół katolicki. Katechizm: formy modlitwy, nr 2626–2649 [Internet]. Watykan [cyt. 2026 gru 4]. [Błogosławieństwo i adoracja](https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_one/article_3/i_blessing_and_adoration.html); [prośba](https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_one/article_3/ii_prayer_of_petition.html); [cały rozdział w archiwum](https://www.vatican.va/archive/catechism_sp/p4s1c1a3_sp.html).
 25. Kościół katolicki. Katechizm: czujność serca i trudności w modlitwie, nr 2729–2731 [Internet]. Watykan [cyt. 2026 gru 4]. [Tekst angielski](https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_three/article_2/ii_humble_vigilance_of_heart.html); [wydanie typiczne](https://www.vatican.va/archive/catechism_lt/p4s1c3a2_lt.htm).
 26. Franciszek. Katecheza o rozproszeniu, oschłości i znużeniu w modlitwie [Internet]. Watykan; 2021 maj 19 [cyt. 2026 gru 4]. [Tekst polski](https://www.vatican.va/content/francesco/pl/audiences/2021/documents/papa-francesco_20210519_udienza-generale.html).
+
+27. United States Conference of Catholic Bishops. First Letter to the Corinthians 11:17–34, tekst biblijny i odrębne noty redakcyjne [Internet]. Waszyngton [cyt. 2026 gru 4]. [Tekst](https://bible.usccb.org/bible/1corinthians/11).
 
 *Status: prace redakcyjne trwają. Nie zweryfikowano importu Moodle, renderowania Mermaid ani niezależnej recenzji.*
