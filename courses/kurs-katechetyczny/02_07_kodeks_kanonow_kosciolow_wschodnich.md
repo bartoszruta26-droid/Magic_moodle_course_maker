@@ -185,9 +185,40 @@ flowchart TD
 
 **Materiały źródłowe do pracy:** łaciński i włoski tekst tego samego listu (Stolica Apostolska, [9–10]) zestawiaj w osobnych kolumnach. Wersje językowe nie są dwiema ustawami. Biuletyn Biura Prasowego z 29 sierpnia [11] potwierdza ogłoszenie informacji o akcie w tym kanale, nie zastępuje postanowienia o promulgacji w innym medium. Zadanie nie wymaga filmu; opis tekstowy i oba teksty wystarczają do porównania.
 
+
+### 5.10. Przynależność, ryt i opieka po przeprowadzce: trzy osobne pytania
+
+Słowa „należę”, „uczestniczę” i „jestem pod opieką” opisują różne fakty. W zespole katechetycznym trzeba usłyszeć wszystkie trzy, zanim przetłumaczy się wypowiedź rodziny na język dokumentów. Rodzic może mówić „teraz chodzimy do tej parafii” i mieć na myśli najbliższą wspólnotę, w której dziecko uczestniczy w katechezie. Samo zdanie nie ustala Kościoła sui iuris, do którego ktoś jest przypisany. Odwrotnie: zapis o przynależności nie mówi, gdzie rodzina faktycznie korzysta z pomocy albo w jakim języku chce ją otrzymać.
+
+#### 5.10.1. Dwie operacje i jedna wyraźna zasada w kanonach 36–38
+
+W [łacińskim tekście kodeksu CCEO](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html) odczytaj kolejno kan. 36, 37 i 38 (źródło 1). W pierwszym zaznacz, od kiedy przejście nabiera skutku według opisanego trybu i jaki wyjątek może wynikać z reskryptu Stolicy Apostolskiej. W drugim podkreśl, gdzie odnotowuje się przypisanie lub przejście; zwróć uwagę na alternatywę dokumentacyjną, gdy wpis w księdze chrztów nie jest możliwy. W trzecim zaznacz, co pozostaje bez zmiany mimo powierzenia opieki hierarsze albo proboszczowi innego Kościoła sui iuris.
+
+| Warstwa pytania | Co wynika z czytanego tekstu | Czego z tego nie wyprowadzamy |
+|---|---|---|
+| Kan. 36: moment skuteczności przejścia | W opisanym trybie kanon wskazuje deklarację wobec określonej osoby i dwóch świadków, z wyjątkiem tego, co odmiennie określa reskrypt Stolicy Apostolskiej. | Sama rozmowa duszpasterska, deklaracja na formularzu kursu i dowolny podpis nie są zamiennikami tej czynności. To także nie jest pełna wykładnia przesłanek przejścia. |
+| Kan. 37: odnotowanie | Co do zasady sięga się do księgi chrztów parafii, w której dokonano chrztu, także łacińskiej, jeśli tak było. Gdy wpis nie jest możliwy, kanon wskazuje odrębny dokument w określonym archiwum parafialnym. | Brak kopii w teczce katechety nie wykazuje braku przypisania. Sam wpis na listę grupy ani nowy adres nie rozstrzyga stanu kanonicznego. |
+| Kan. 38: powierzenie opieki | Wierni katolickich Kościołów wschodnich pozostają przypisani do własnego Kościoła sui iuris także, gdy zostają powierzeni opiece hierarchów lub proboszczów innego Kościoła sui iuris. | Zmiana miejsca katechezy, opieki albo uczestnictwo w liturgii nie jest z tego powodu przejściem. Nie wynika z tego również, że miejscowa opieka jest zbędna. |
+
+#### 5.10.2. Jak czytać instrukcję duszpasterską obok kodeksu
+
+Instrukcja *Erga migrantes caritas Christi* (2004), nr 52–55 [12], stosuje te rozróżnienia do katolików wschodnich w sytuacji migracji. Punkt 52 łączy zachowanie dziedzictwa własnego Kościoła z możliwością udziału w celebracji innego Kościoła zgodnie z jej przepisami liturgicznymi. Nie jest to ta sama kwestia, co rozstrzygnięcie o dopuszczeniu do każdego sakramentu w dowolnych okolicznościach. Punkty 53–55 opisują zadania właściwych władz i możliwość odpowiednich form opieki. W nr 55 należy oddzielić normę przywołaną z CCEO od zalecenia zastosowania przez analogię wobec biskupa diecezjalnego Kościoła łacińskiego. Historyczna nazwa dykasterii w tekście z 2004 r. nie stanowi instrukcji, dokąd dziś wysłać indywidualne dokumenty.
+
+| Materiał | Pytanie do porównania | Wystarczający zapis w ćwiczeniu |
+|---|---|---|
+| CCEO, kan. 38 | Co pozostaje niezmienne mimo innej opieki? | „Powierzenie opieki nie zmienia samo przez się przypisania” z oznaczeniem zakresu kanonu. |
+| Instrukcja, nr 52 | Jak obok siebie występuje zachowanie własnego dziedzictwa i udział w celebracjach innego Kościoła? | Dwa osobne zdania z zastrzeżeniem, że tekst odsyła do przepisów liturgicznych. |
+| Instrukcja, nr 53–55 | Kto organizuje opiekę i gdzie instrukcja mówi o analogii? | Wskazanie adresata, tekstu źródłowego i rodzaju wskazówki. Bez tworzenia nowej reguły dla katechisty. |
+
+#### 5.10.3. Mikroćwiczenie: opis, którego nie trzeba potem odkręcać
+
+Przeczytaj stwierdzenie „rodzina po przeprowadzce zgłosiła się do grupy, więc zmieniła Kościół”. Zredaguj odpowiedź w trzech wierszach: **fakt zgłoszony**, **wniosek niedopuszczalny z tego faktu**, **pytanie pozostające do właściwej weryfikacji**. Nie wymyślaj nazwy konkretnego Kościoła, chrztu, reskryptu, intencji przejścia ani świadków. W rozmowie można pytać o potrzeby przyjęcia rodziny, język i organizację katechezy bez przesądzania statusu. Jeśli chodzi o rzeczywisty chrzest, dalsze sakramenty albo zmianę przynależności, katechista przekazuje pytanie osobie właściwej duszpastersko; zespół nie zbiera w ramach ćwiczenia dokumentów uczestników.
+
+**Sprawdzenie rozumienia:** odpowiedź jest poprawna, jeśli odrębnie opisuje obserwowany udział, opiekę oraz przynależność; odróżnia moment czynności od śladu w dokumentacji; nazywa, czego nie wiadomo, i odsyła do właściwego źródła. Nie dodajemy punktów za domysł, nawet gdy brzmi prawdopodobnie. Ćwiczenie można wykonać z dwoma tekstami źródłowymi i bez nagrania.
+
 ## 6. Źródła i dalsza praca
 
-1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 39, 41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
+1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–39, 41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
 2. Sobór Watykański II. [Orientalium Ecclesiarum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). 21 XI 1964, nr 2–3 i 6. Dekret soborowy; wersja angielska serwisu Stolicy Apostolskiej, odczyt 4 XII 2026.
 3. Jan Paweł II. [Przemówienie do uczestników sympozjum „Ius Ecclesiarum – vehiculum caritatis”](https://www.vatican.va/content/john-paul-ii/en/speeches/2001/november/documents/hf_jp-ii_spe_20011123_simposio-corient.html). 23 XI 2001, pkt 1 i 3. Przemówienie o recepcji kodeksu i dialogu ekumenicznym, nie nowe rozporządzenie. Wersja angielska, odczyt 4 XII 2026.
 
@@ -201,5 +232,7 @@ flowchart TD
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
 10. Leone XIV. [Mutua Concordia, wydanie włoskie](https://www.vatican.va/content/leo-xiv/it/apost_letters/documents/20260829-mutua-concordia.html). Ten sam akt, druga wersja językowa; odczyt 4 XII 2026.
 11. Sala Stampa della Santa Sede. [Biuletyn z 29 VIII 2026, B0678](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2026/08/29.html). Kontrola publikacji informacji prasowej, włoski, odczyt 4 XII 2026.
+
+12. Papieska Rada ds. Duszpasterstwa Migrantów i Podróżujących. [Erga migrantes caritas Christi](https://www.vatican.va/roman_curia/pontifical_councils/migrants/documents/rc_pc_migrants_doc_20040514_erga-migrantes-caritas-christi_en.html). Instrukcja, 3 V 2004, nr 52–55. Wersja angielska; odczyt 4 XII 2026. Wskazania duszpasterskie zestawiono z treścią CCEO; nie są przekładem kodeksu.
 
 Do dalszej redakcji: dalsze przykłady zmian CCEO oraz rozróżnienia prawa wspólnego i partykularnego, rozwinięcie scen duszpasterskich, recenzja banku pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.
