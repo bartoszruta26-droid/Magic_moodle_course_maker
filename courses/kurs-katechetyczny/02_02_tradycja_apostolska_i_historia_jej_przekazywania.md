@@ -386,6 +386,26 @@ W przygotowanej zapowiedzi spotkania autor podpisał trzy slajdy jednym hasłem 
 
 **Rubryka (0–4):** punkt za poprawne rozróżnienie trzech problemów, punkt za dopasowanie źródeł, punkt za zachowanie różnicy między dokumentem i jego objaśnieniem, punkt za równoważność zadania bez odtwarzacza. Nie przyznawaj punktu za samą liczbę odsyłaczy ani za dwa warianty językowe jednego filmu. Nie oceniaj osobistej deklaracji wiary uczestnika.
 
+## 17. Pracownia kanonu: Atanazy i późniejsza wykładnia katolicka
+
+### 17.1. Co widać w jednym historycznym wykazie
+
+W zachowanym, udostępnionym w przekładzie angielskim fragmencie *39. Listu świątecznego* (367 r.) Atanazy, biskup Aleksandrii, przedstawia księgi przyjmowane jako kanoniczne i odróżnia od nich pewne pisma przeznaczone do lektury formacyjnej.³⁹ W § 4 przyjmuje określony sposób uporządkowania ksiąg Starego Testamentu, a w § 7 wymienia między innymi Księgę Mądrości i Księgę Tobiasza wśród pism czytanych dla pouczenia, poza wcześniej opisaną listą. To ważne świadectwo historyczne kierowane do własnego środowiska; jego samodzielna lektura nie dowodzi identycznej praktyki we wszystkich lokalnych Kościołach ani nie ustanawia współczesnego wykazu ksiąg dla uczestnika kursu.
+
+KKK 120 przedstawia katolicki kanon i wiąże jego rozeznanie z Tradycją apostolską.⁴⁰ W wykazie Starego Testamentu wymienia m.in. Księgę Mądrości i Księgę Tobiasza. W zestawieniu Atanazy i KKK odpowiadają na pytania o różnym zakresie: pierwszy jest źródłem do historii rozróżnienia ksiąg, drugi dokumentem wykładającym współczesne katolickie nauczanie. Nie niweluj różnicy konkretnego przypadku przez stwierdzenie „to ten sam wykaz”. Nie wyjaśniaj też całej historii kanonu przez proste porównanie liczb. KKK 120 sam pokazuje, że sposób liczenia może zależeć od traktowania Jeremiasza i Lamentacji łącznie lub oddzielnie.⁴⁰
+
+### 17.2. Karta porównawcza: ustęp, zakres i granica wniosku
+
+Otwórz [autorską kartę CSV](assets/02_02_karta_porownania_kanonu.csv) lub skorzystaj z poniższego tekstu. W karcie nie ma cytatów z wydania ani pełnych wykazów ksiąg. Zakryj kolumnę z granicą wniosku i uzupełnij ją na podstawie dwóch podlinkowanych źródeł. Nie potrzebujesz konta, filmu ani arkusza kalkulacyjnego: wystarczy skopiować sześć wierszy jako krótkie notatki.
+
+| Wybór źródła | Pytanie do porównania | Minimalny klucz |
+|---|---|---|
+| Atanazy, §§ 4 i 7 | Czy numer księgi na liście i zalecenie do lektury formacyjnej są tą samą kategorią? | Nie. § 7 ma osobną funkcję i powinien być nazwany w notatce. |
+| KKK 120 | Czy wspomniane księgi znajdują się w podanym katolickim wykazie? | Tak, ale odpowiedź dotyczy KKK, nie wszystkich tradycji chrześcijańskich. |
+| Oba teksty | Czy rozbieżność pozwala odtworzyć wszystkie etapy dojścia od Atanazego do współczesnego wykazu? | Nie. Pokazuje dwa udokumentowane punkty, nie wypełnia historii między nimi. |
+
+**Przypadek:** slajd katechety podaje „Atanazy nie wspomina o Tobiaszu, więc z pewnością był powszechnie nieznany”. Popraw go w dwóch krokach. Najpierw znajdź § 7 i wycofaj fałszywe twierdzenie o niewspominaniu. Potem usuń wniosek o powszechnej recepcji, którego ten list nie uzasadnia. Zaproponuj prostą podpisaną formułę: „W tym liście Tobiasz jest wzmiankowany w grupie lektur formacyjnych; w KKK 120 występuje w wykazie ksiąg Starego Testamentu”. W razie dyskusji międzywyznaniowej nie przypisuj wszystkim rozmówcom tej samej historii recepcji lub listy. Zaznacz, że ćwiczenie porównuje konkretny list i katolicki Katechizm, nie rozstrzyga o normach innych wspólnot.
+
 ## Sprawdzenie wiedzy
 
 [20 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
@@ -430,3 +450,5 @@ W przygotowanej zapowiedzi spotkania autor podpisał trzy slajdy jednym hasłem 
 36. Vatican News. January 21, 2026 General Audience- Pope Leo XIV [wideo w Internecie]. YouTube; 2026 sty 21 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=p2eg8Z9-v2k.
 37. Leon XIV. Pismo Święte: Słowo Boże wyrażone ludzkimi słowami: audiencja generalna [Internet]. Watykan; 2026 lut 4 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260204-udienza-generale.html.
 38. Vatican News. February 04, 2026 General Audience - Pope Leo XIV [wideo w Internecie]. YouTube; 2026 lut 4 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=sVh_k4D4ECU.
+39. Atanazy z Aleksandrii. Festal Letter 39, §§ 4–7, fragment [Internet]. 367. Przekład angielski opublikowany w New Advent [cyt. 2026 gru 4]. Dostęp: https://www.newadvent.org/fathers/2806039.htm.
+40. Kościół katolicki. Katechizm Kościoła Katolickiego: The Canon of Scripture, nr 120 [Internet]. Watykan [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.html.
