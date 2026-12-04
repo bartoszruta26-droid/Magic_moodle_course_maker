@@ -47,3 +47,51 @@
 =Przerwać, zapewnić bezpieczną pozycję i zapisać przyczynę.#Utrata stabilności i prośba o przerwę są warunkiem zakończenia próby.
 ~Pominąć zdarzenie, jeśli nie doszło do upadku.
 }
+
+::NEURO_16_08_09 Ostatni wiarygodny czas::O 09.50 widziano osobę w siadzie. O 10.15 po raz pierwszy zauważono nagłą niestabilność stania. Jaki zapis jest właściwy? {
+=Zapisać osobno to, co obserwowano o 09.50, i nową zmianę zauważoną o 10.15.#Wcześniejszy siad nie potwierdza normalnego chodu. Nie należy zwlekać z pomocą, by odtwarzać objaw.
+~Wpisać 09.50 jako pewny czas prawidłowego chodu.
+~Zaczekać na kolejny epizod, by lepiej ustalić godzinę.
+}
+
+::NEURO_16_08_10 Ograniczenia FAST::Nagła silna niestabilność, bez nieprawidłowości w przesiewie twarzy, rąk i mowy. Co ma pierwszeństwo? {
+~Rutynowe próby równowagi do uzyskania nieprawidłowego wyniku.
+=Pilna ocena właściwą ścieżką. Prawidłowy przesiew nie wyklucza udaru.#FAST to narzędzie przesiewowe, nie reguła wykluczająca wszystkie postacie udaru.
+~Odroczenie decyzji do pojawienia się niedowładu twarzy.
+}
+
+::NEURO_16_08_11 Historia upadków::Starsza osoba zgłasza dwa upadki i trudność w samodzielnym wstaniu. Udaje się prosta próba kończyny w siadzie. Jak rozumieć te dane? {
+~Wynik w siadzie zamyka ocenę ryzyka.
+~Częstość upadków wynika wyłącznie z koordynacji kończyn.
+=Wywiad uzasadnia osobną ocenę potrzeb i czynników ryzyka w odpowiedniej ścieżce.#Prosta próba kończyn nie zastępuje historii upadków i oceny mobilności.
+}
+
+::NEURO_16_08_12 Brak pomiaru to nie zera::Przerwano próbę przed zmianą warunku wzroku ze względu na niestabilność. Który zapis jest właściwy? {
+=Zapisano pierwszy warunek i konkretny powód niewykonania drugiego.#Nie ma obserwacji pozwalającej porównać obie fazy.
+~W obu warunkach przyznano zero błędów.
+~Potwierdzono poprawę po wyłączeniu wzroku.
+}
+
+::NEURO_16_08_13 Stanowisko i dom::W stacji badany sięga do celu poprawnie, ale relacjonuje potknięcia w ciemnym korytarzu. Co wynika z porównania? {
+~Prawidłowa próba kończyny wyklucza problem zgłaszany w domu.
+=Warunki domowe i codzienna aktywność wymagają osobnego opisu.#Badanie w siadzie nie odpowiada pytaniu o mobilność w innym środowisku.
+~Należy zgasić światło w stacji i poprosić o szybkie przejście.
+}
+
+::NEURO_16_08_14 Oddzielne narzędzia::Czy wynik SARA pozwala automatycznie podać wynik WHODAS 2.0? {
+~Tak, przez zamianę punktów na procent.
+~Tak, wystarczy dołączyć kod ICF b760.
+=Nie. To odrębne narzędzia o innych celach i metodykach.#SARA mierzy wybrane objawy, a WHODAS porządkuje funkcjonowanie w kilku domenach.
+}
+
+::NEURO_16_08_15 Kontrola pomocy::W drugim pomiarze zastosowano balkonik, wcześniej stabilną podporę. Zmieniło się zachowanie przy wychyleniu. Jaki wniosek jest obroniony? {
+=Opisać wyniki obu ustawień oraz zmianę rodzaju pomocy.#Różnica w obserwacji nie daje podstaw do przypisania efektu wyłącznie zdolności osoby.
+~Uznać zmianę za pewną poprawę neurologiczną.
+~Usunąć z dokumentacji informacje o pomocy.
+}
+
+::NEURO_16_08_16 Relacja a obserwacja::Badana osoba opisuje potrzebę poręczy na schodach, ale schodów nie oceniano. Co zapisać? {
+~„Zaobserwowano zależność od poręczy na schodach”.
+=„Osoba zgłasza korzystanie z poręczy; schodów nie oceniano”.#Zapis zachowuje źródło informacji i zakres faktycznej obserwacji.
+~„Wynik badania schodów prawidłowy, bo nie odnotowano błędu”.
+}

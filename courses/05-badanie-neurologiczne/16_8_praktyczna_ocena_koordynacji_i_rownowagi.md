@@ -1,6 +1,6 @@
 # 16.8. Praktyczna ocena koordynacji i równowagi
 
-> **Początek wersji roboczej do recenzji klinicznej i próbnego importu w Moodle.** Zakres: priorytet bezpieczeństwa i asekuracja, zadania w podparciu, warunki interpretacji prób stania, pierwsze porównanie ataksji. Zawiera pierwsze sześć przypadków i osiem pytań; pełna rozbudowa, niezależna recenzja i Moodle pozostają otwarte. Materiał do zajęć z odpowiednim nadzorem, nie do samodzielnych prób po upadku, z objawami alarmowymi lub diagnozowania w domu.
+> **Wersja robocza do recenzji klinicznej i próbnego importu w Moodle.** Zakres: priorytet bezpieczeństwa i asekuracja, zadania w podparciu, warunki interpretacji prób stania, pierwsze porównanie ataksji. Zawiera 10 przypadków A–J, 16 pytań i kartę porównywalności; pełna rozbudowa, niezależna recenzja i Moodle pozostają otwarte. Materiał do zajęć z odpowiednim nadzorem, nie do samodzielnych prób po upadku, z objawami alarmowymi lub diagnozowania w domu.
 
 ## 16.8.1. Cele stacji i przygotowanie
 
@@ -88,7 +88,7 @@ W badaniu rozwojowym skali SARA oceniano osoby ze spinocerebelarną ataksją; sk
 
 **Karta dwóch różnych celów:** A. „Opisać płynność i korekty w zadaniu kończyny w siadzie”. B. „Ocenić wybrane reakcje na zmianę pozycji w bezpiecznym, ustandaryzowanym protokole”. Zrealizowanie celu A nie pozwala oznaczyć B jako wykonanego. Nie trzeba jednak uzupełniać celu B na siłę, gdy stan osoby i warunki nie pozwalają. Konkretny powód odroczenia jest pełnowartościową informacją zespołową.
 
-Bank wstępny: [osiem pytań GIFT z informacją zwrotną](question-bank/16_08.gift). Sprawdza dobór obserwacji i decyzji, nie zdolność do samodzielnego prowadzenia neurologicznego badania w nagłym stanie.
+Bank roboczy: [16 pytań GIFT z informacją zwrotną](question-bank/16_08.gift). Sprawdza dobór obserwacji i decyzji, nie zdolność do samodzielnego prowadzenia neurologicznego badania w nagłym stanie.
 
 ## 16.8.7. Najpierw dynamika objawów: pilna ścieżka czy stacja planowa
 
