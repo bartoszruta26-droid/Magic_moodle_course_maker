@@ -16,6 +16,11 @@ MODULE_RE = re.compile(r"^##\s+Moduł\s+(\d+)\.\s*(.+?)\s*$", re.IGNORECASE)
 TOPIC_RE = re.compile(r"^###\s+(\d+)\.(\d+)\.\s*(.+?)\s*$")
 SOURCE_RE = re.compile(r"^(\d+)_(\d+)_.*\.md$", re.IGNORECASE)
 MAX_SOURCE_BYTES = 10 * 1024 * 1024
+CATECHESIS_CHAPTER_RE = re.compile(r"^###\s+Rozdział\s+(\d+)\.\s*(.+?)\s*$", re.I)
+CATECHESIS_TOPIC_RE = re.compile(r"^####\s+(\d+)\.(\d+)\.\s*(.+?)\s*$")
+NAT_MODULE_RE = re.compile(r"^[-*]\s+\*\*Moduł\s+(\d+):\*\*\s*(.+?)\s*$", re.I)
+NAT_DETAIL_RE = re.compile(r"^##\s+Moduł\s+(\d+)\s+[—–-]\s+szczegółowy spis treści", re.I)
+NAT_TOPIC_RE = re.compile(r"^[-*]\s+\*\*(\d+)\.(\d+)\.\*\*\s*(.+?)\s*$")
 
 
 class MarkdownImportError(ValueError):
@@ -52,13 +57,82 @@ def _read_source(path: Path) -> str:
         raise MarkdownImportError(f"Nie można odczytać {path}: {exc}") from exc
 
 
+def _parse_catechesis(outline: str) -> list[dict]:
+    """Map chapter numbering independently of teaching module numbering."""
+    modules: list[dict] = []
+    current = None
+    chapter = None
+    for line in outline.splitlines():
+        line = line.strip()
+        module = MODULE_RE.match(line)
+        if module:
+            current = {"number": int(module[1]), "title": module[2], "topics": []}
+            modules.append(current)
+            chapter = None
+            continue
+        if line.startswith("## "):
+            current = None
+            chapter = None
+            continue
+        match = CATECHESIS_CHAPTER_RE.match(line)
+        if match and current is not None:
+            chapter = int(match[1])
+            current["topics"].append({"number": f"{chapter}.0", "title": match[2]})
+            continue
+        topic = CATECHESIS_TOPIC_RE.match(line)
+        if topic:
+            if current is None or chapter != int(topic[1]) or int(topic[2]) == 0:
+                raise MarkdownImportError(f"Nieprawidłowa hierarchia katechezy: {line}")
+            current["topics"].append({"number": f"{chapter}.{int(topic[2])}", "title": topic[3]})
+    return modules
+
+
+def _parse_naturopathy(outline: str) -> list[dict]:
+    """Represent every declared module; undeveloped outlines remain explicit gaps."""
+    modules: dict[int, dict] = {}
+    detail = None
+    for line in outline.splitlines():
+        line = line.strip()
+        match = NAT_MODULE_RE.match(line)
+        if match:
+            number = int(match[1])
+            if number in modules:
+                raise MarkdownImportError(f"Powtórzony moduł naturopatii: {number}")
+            modules[number] = {"number": number, "title": match[2], "topics": []}
+            continue
+        match = NAT_DETAIL_RE.match(line)
+        if match:
+            detail = int(match[1])
+            if detail not in modules:
+                raise MarkdownImportError(f"Nieznany moduł szczegółowy: {detail}")
+            continue
+        if line.startswith("## "):
+            detail = None
+        match = NAT_TOPIC_RE.match(line)
+        if match and detail is not None:
+            if int(match[1]) != detail or int(match[2]) == 0:
+                raise MarkdownImportError(f"Nieprawidłowa hierarchia naturopatii: {line}")
+            title = re.sub(r"\\[([^\\]]+)\\]\\([^)]*\\)", r"\\1", match[3]).split(" — ", 1)[0].strip()
+            modules[detail]["topics"].append({"number": f"{detail}.{int(match[2])}", "title": title})
+    for module in modules.values():
+        if not module["topics"]:
+            module["topics"].append({"number": f"{module['number']}.0",
+                                     "title": "Brak szczegółowego konspektu: " + module["title"],
+                                     "unplanned": True})
+    return list(modules.values())
+
+
 def parse_outline(source: Path) -> tuple[Module, ...]:
     """Odczytuje wyłącznie jawne nagłówki modułów i tematów z course.md."""
     outline = _read_source(source)
     modules: list[dict] = []
     current_module: dict | None = None
+    if any(CATECHESIS_CHAPTER_RE.match(line.strip()) for line in outline.splitlines()):
+        modules = _parse_catechesis(outline)
+    elif any(NAT_MODULE_RE.match(line.strip()) for line in outline.splitlines()):
+        modules = _parse_naturopathy(outline)
 
-    for line in outline.splitlines():
+    for line in (() if modules else outline.splitlines()):
         module_match = MODULE_RE.match(line.strip())
         if module_match:
             current_module = {
@@ -91,6 +165,8 @@ def parse_outline(source: Path) -> tuple[Module, ...]:
     for path in source.parent.glob("*.md"):
         match = SOURCE_RE.match(path.name)
         if match:
+            if path.is_symlink():
+                raise MarkdownImportError(f"Plik źródłowy jest dowiązaniem: {path.name}.")
             key = f"{int(match.group(1))}.{int(match.group(2))}"
             if key in source_by_topic:
                 raise MarkdownImportError(f"Więcej niż jeden plik źródłowy dla tematu {key}.")
@@ -98,6 +174,9 @@ def parse_outline(source: Path) -> tuple[Module, ...]:
 
     result: list[Module] = []
     seen: set[str] = set()
+    module_numbers = [module["number"] for module in modules]
+    if len(module_numbers) != len(set(module_numbers)):
+        raise MarkdownImportError("Powtórzony numer modułu w konspekcie.")
     for module in modules:
         topics: list[Topic] = []
         for item in module["topics"]:
@@ -108,7 +187,7 @@ def parse_outline(source: Path) -> tuple[Module, ...]:
                 module_number=module["number"],
                 number=item["number"],
                 title=item["title"],
-                source=source_by_topic.get(item["number"]),
+                source=None if item.get("unplanned") else source_by_topic.get(item["number"]),
             ))
         result.append(Module(module["number"], module["title"], tuple(topics)))
     return tuple(result)

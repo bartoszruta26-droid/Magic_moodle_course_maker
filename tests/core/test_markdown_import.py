@@ -112,3 +112,34 @@ def test_imported_course_is_hidden_and_missing_topics_block_publish(tmp_path):
     assert any("brak 1 tematów" in warning for warning in plan.warnings)
     with pytest.raises(MoodleAPIError, match="Publikacja zatrzymana"):
         publish_course(None, course, 2, dry_run=True)
+
+
+def test_catechesis_chapter_number_independent_of_module(tmp_path):
+    source = tmp_path / "course.md"
+    source.write_text("## Tom 1\n## Moduł 2. Wiara\n### Rozdział 6. Prawo\n#### 6.1. Definicje\n#### 6.2. Praktyka\n", encoding="utf-8")
+    (tmp_path / "06_00_prawo.md").write_text("Overview", encoding="utf-8")
+    (tmp_path / "06_01_definicje.md").write_text("Lesson", encoding="utf-8")
+    module = parse_outline(source)[0]
+    assert module.number == 2
+    assert [topic.number for topic in module.topics] == ["6.0", "6.1", "6.2"]
+    assert [topic.source is not None for topic in module.topics] == [True, True, False]
+
+
+def test_naturopathy_reports_modules_without_detailed_outlines(tmp_path):
+    source = tmp_path / "course.md"
+    source.write_text("### Rok I · Semestr I\n- **Moduł 1:** Podstawy\n- **Moduł 2:** Biologia\n## Moduł 1 — szczegółowy spis treści i postęp\n- **1.1.** [Historia](1_1_historia.md) — status\n- **1.2.** Filozofia — do opracowania\n", encoding="utf-8")
+    (tmp_path / "1_1_historia.md").write_text("Lesson", encoding="utf-8")
+    (tmp_path / "2_0_placeholder.md").write_text("Not a plan", encoding="utf-8")
+    a, b = parse_outline(source)
+    assert a.topics[0].title == "Historia"
+    assert a.topics[0].source.name == "1_1_historia.md"
+    assert a.topics[1].source is None
+    assert b.topics[0].source is None
+    assert b.topics[0].number == "2.0"
+
+
+def test_repeated_module_numbers_fail_before_writing(tmp_path):
+    source = tmp_path / "course.md"
+    source.write_text("## Moduł 1. A\n### 1.1. A\n## Moduł 1. B\n### 1.2. B\n", encoding="utf-8")
+    with pytest.raises(MarkdownImportError, match="Powtórzony numer modułu"):
+        parse_outline(source)
