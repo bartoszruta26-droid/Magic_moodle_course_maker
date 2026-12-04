@@ -106,6 +106,50 @@ Najpierw ustal, czy w ogóle była okazja do wykonania zadania. Gdy sprzęt lub 
 
 **Próba porównawcza:** w fikcyjnej grupie 20 osób uzyskało dostęp do materiału, 12 odpowiedziało na ankietę, 8 z nich zgłosiło próbę wykorzystania karty. Uczestnik ma podać **8/12** dla odpowiadających i **8/20** jako minimum potwierdzonych zgłoszeń w grupie z dostępem. Nie koduj automatycznie pozostałych 8 bez odpowiedzi jako niewykonujących. Nie dodawaj wskaźnika poprawy zdrowia, skoro go nie mierzono.
 
+## 1.13.6. Od talerza edukacyjnego do pytania o warunki
+
+### Podstawy
+
+Polski [Talerz Zdrowego Żywienia NCEŻ](https://ncez.pzh.gov.pl/abc-zywienia-/zasady-zdrowego-zywienia/talerz-zdrowego-zywienia/) jest pomocą do rozmowy o zróżnicowaniu posiłków i codziennych wyborach [6]. Nie jest porcjownikiem, protokołem diety leczniczej ani testem, czy dana osoba je „dobrze”. Jeżeli uczestnik pyta o potwierdzoną alergię, leczenie wpływające na sposób jedzenia, chorobę lub trudności z połykaniem, nie modyfikuj na tej podstawie samodzielnie zaleceń i nie sugeruj odstawienia leków. Oddziel ogólny przykład posiłku od decyzji wymagającej właściwej konsultacji. Nie narzucaj dziennika kalorii, fotografowania jedzenia ani ujawniania wagi jako warunku uczestnictwa.
+
+| Obserwacja dydaktyczna | Pytanie, które nie zakłada błędu uczestnika | Dopuszczalny rezultat ćwiczenia |
+|---|---|---|
+| Elementy na grafice są dla osoby zbyt drogie w lokalnym sklepie. | „Które propozycje byłyby dostępne w Twoim sklepie lub kuchni?” | Wariant o podobnej funkcji w szkoleniowym opisie; bez wyceny całej diety lub twierdzenia o identyczności składników. |
+| Uczestnika interesuje, czy można pogodzić przykład z kuchnią domową. | „Jak byś opowiedział o tej samej idei, używając nazw potraw, które już znasz?” | Własny, zrozumiały opis różnorodności bez wartościowania kuchni rodziny. |
+| Osoba podaje, że otrzymała indywidualne zalecenie od zespołu opieki. | „Czy chodzi o zrozumienie materiału edukacyjnego, czy o zmianę tamtego planu?” | Zanotowanie pytania do zespołu. Nie ustalamy sprzecznych zaleceń na podstawie plakatu. |
+
+**Przypadek D: jedno zdanie, które nie sprzedaje diety.** W fikcyjnej ulotce widnieje „Talerz działa tylko z naszym produktem”. Zmień nagłówek tak, aby pozostawić edukacyjne przeznaczenie grafiki i dopuścić różne dostępne produkty. Klucz: „Użyj obrazu, by porozmawiać o różnorodności posiłku i wybrać przykład, który da się włączyć w warunki uczestnika”. Ocena odpowiedzi dotyczy usunięcia twierdzenia o konieczności zakupu i obietnicy efektu, a nie doboru jadłospisu.
+
+## 1.13.7. Aktywność: najpierw dostępność, nie licznik
+
+### Podstawy
+
+WHO opisuje aktywność jako szerszą kategorię niż trening: obejmuje także ruch związany z przemieszczaniem się, pracą i codziennymi czynnościami [7]. To pomocne przy projektowaniu edukacji w grupie o różnych możliwościach. Z drugiej strony program populacyjny nie jest indywidualną kwalifikacją do wysiłku. Zanim ustalisz zadanie w ćwiczeniu, rozróżnij edukację ogólną, dostosowanie organizacyjne i zalecenie dotyczące określonej osoby. Jeśli problem dotyczy nowych objawów, ograniczeń po chorobie albo bezpieczeństwa konkretnego wysiłku, nie interpretuj wskaźnika z zegarka i nie zastępuj oceny klinicznej.
+
+W planowaniu rozróżnij trzy cele: **możliwość udziału** (np. dostępny format i warunki), **wykonanie działania** w uzgodnionym czasie oraz **wynik zdrowotny**, który wymaga innego pomiaru. Krokomierz nie ocenia wszystkich rodzajów ruchu, nie zna automatycznie kosztu funkcjonalnego wysiłku i może nie uwzględniać poruszania się na wózku. Dane z różnych metod nie są wymienne. Bez uzgodnienia nie przesyłaj wyników do platformy, nie przypisuj gorszej oceny za brak zegarka i nie porównuj kursantów na podstawie miejsca w rankingu.
+
+| Porównywane zapisy fikcyjne | Wspólny mianownik, jeśli istnieje | Biologiczny lub organizacyjny wniosek, którego nie wyciągamy |
+|---|---|---|
+| Osoba A prowadzi dziennik sytuacji ruchu, osoba B ma wyłącznie krokomierz. | Można zapytać obie, czy udokumentowały okazję do realizacji własnego celu. | Nie można ustalić na tej podstawie, kto miał większy wydatek energetyczny lub odniósł większą korzyść. |
+| Organizator zapewnił warunek dostępności w jednym tygodniu, a w drugim go odwołał. | Porównuj oddzielnie udostępnienie warunku i faktyczne wykonanie. | Nie przypisuj braku udziału wyłącznie motywacji. |
+| Osoba wykonała testową czynność w domu, ale zgłasza nowe niepokojące objawy. | Odnotuj zakres relacji i porzuć cel treningowy do właściwej oceny. | Nie zwiększaj intensywności tylko dlatego, że wynik licznika wydaje się niski. |
+
+**Przypadek E: ruch w dostępnej przestrzeni.** Fikcyjna grupa ma do dyspozycji materiał tekstowy i film, ale budynek ma zamknięty podjazd, a formularz wymaga liczby kroków. Wskaż dwie bariery stworzone przez organizatora i zaproponuj alternatywy równoważne edukacyjnie. Klucz: zapewnij rzeczywisty sposób dostępu oraz pytanie o czynność albo własny wykonalny krok zamiast o kroki. Ocena dotyczy wyboru narzędzia i uczciwego porównania, nie nakładania jednakowego zadania fizycznego.
+
+## 1.13.8. Sen: opis tygodnia, a nie rozpoznanie z aplikacji
+
+### Podstawy
+
+CDC rozróżnia czas snu od jego jakości i przedstawia dziennik jako pomoc w uporządkowaniu informacji dla opieki [8]. W rozmowie dydaktycznej odnotuj porę lub przedział, częstotliwość wybudzeń, subiektywną regenerację i warunki (np. zmiany w grafiku). Nie myl czasu w łóżku z czasem rzeczywistego snu. Kategoria urządzenia konsumenckiego ani określenie „słabo spałem” nie rozpoznają bezsenności, bezdechu ani faz snu. Utrzymujące się trudności lub niepokojące objawy wymagają oceny przez odpowiedni zespół, nie tylko powtórzenia ogólnej ulotki.
+
+### Trzy oddzielne zapisy
+
+1. **Dane od osoby:** „Trzy razy pamięta wybudzenie, nie wie, ile trwało”. Nie przepisuj wartości jako pomiaru.
+2. **Dane techniczne:** „Aplikacja wyliczyła wskaźnik; algorytmu i dokładności w tym przypadku nie oceniano”. Nie zamieniaj go w wynik badania snu.
+3. **Działanie w ramach edukacji:** „Przygotowuje jedno pytanie do konsultacji; w dzienniku zaznacza tylko niezbędny kontekst i brakujące dane”. Nie proponuj sedacji, suplementu ani interpretacji domowego testu.
+
+**Przypadek F: przesunięcie grafiku.** Osoba z pracą zmianową notuje krótsze przedziały odpoczynku po późnych dyżurach i wynik urządzenia oznaczony czerwonym kolorem. Prowadzący prosi o oddzielenie tego, co wiemy z relacji o grafiku, od algorytmicznego wyniku. Nie wypowiada się o przyczynie zmęczenia i nie diagnozuje zaburzenia. **Ocena:** uczestnik przedstawił co najmniej jedną obserwację, jej źródło, czego nie wie oraz pytanie do właściwej konsultacji.
+
 ## Materiały audiowizualne i źródła internetowe
 
 [AHRQ, Teach-Back Strategy: Video](https://www.ahrq.gov/patient-safety/reports/engage/interventions/teachback-video.html), prezentacja Kelly Smith dla amerykańskiej opieki podstawowej. Strona wydawcy zweryfikowana 4.12.2026; materiał w języku angielskim według prezentacji, [wersja YouTube osadzona przez AHRQ](https://www.youtube-nocookie.com/embed/n1TeXdMl3_I?rel=0&showinfo=0). Odtwarzanie, napisy i licencja niepotwierdzone. Alternatywa PL: odegraj przypadek C z §1.13.4, wykorzystując [opis metody AHRQ](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) jako źródło sprawdzenia i polską instrukcję jako treść ćwiczenia. Materiał nie określa polskich uprawnień klinicznych.
@@ -119,3 +163,8 @@ Najpierw ustal, czy w ogóle była okazja do wykonania zadania. Gdy sprzęt lub 
 3. US Preventive Services Task Force. *Healthy Diet and Physical Activity for Cardiovascular Disease Prevention in Adults Without Cardiovascular Disease Risk Factors: Behavioral Counseling Interventions*. 2022 [Internet; cyt. 4 gru 2026]. [Rekomendacja](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/healthy-lifestyle-and-physical-activity-for-cvd-prevention-adults-without-known-risk-factors-behavioral-counseling).
 4. National Institute for Health and Care Excellence. *Behaviour change: individual approaches*. PH49 [Internet; cyt. 4 gru 2026]. [Zalecenia](https://www.nice.org.uk/guidance/ph49/chapter/recommendations).
 5. Agency for Healthcare Research and Quality. *Use the Teach-Back Method: Tool 5*, Health Literacy Universal Precautions Toolkit [Internet; cyt. 4 gru 2026]. [Opis narzędzia](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html).
+6. Narodowe Centrum Edukacji Żywieniowej. Talerz zdrowego żywienia [Internet; cyt. 4 gru 2026]. [Polski materiał edukacyjny](https://ncez.pzh.gov.pl/abc-zywienia-/zasady-zdrowego-zywienia/talerz-zdrowego-zywienia/).
+7. World Health Organization. Physical activity [Internet; cyt. 4 gru 2026]. [Informacje populacyjne WHO](https://www.who.int/news-room/fact-sheets/detail/physical-activity).
+8. Centers for Disease Control and Prevention. About Sleep [Internet; cyt. 4 gru 2026]. [Czas snu, jakość i rozmowa z zespołem opieki](https://www.cdc.gov/sleep/about/index.html).
+
+**Stan:** rozdział roboczy. Do rozbudowy: ocena jakości innych źródeł i interwencji, różne sytuacje uczestników, recenzja merytoryczna i test w Moodle.
