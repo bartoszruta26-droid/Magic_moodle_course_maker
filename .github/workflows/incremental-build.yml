@@ -1,0 +1,31 @@
+name: Incremental builder measurement
+on:
+  push:
+    branches: [main, "feature/**"]
+    paths:
+      - "Makefile"
+      - "scripts/builders/**"
+      - "magic_moodle/build_comparison.py"
+      - "tests/core/test_build_comparison.py"
+      - ".github/workflows/incremental-build.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m pytest -q tests/core/test_build_comparison.py
+      - run: python -m magic_moodle.build_comparison --output build/performance/incremental-build.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: incremental-build-${{ github.sha }}
+          path: build/performance/incremental-build.json
+          if-no-files-found: error
+          retention-days: 30
