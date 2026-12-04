@@ -1,0 +1,3 @@
+# Isolated SSE2/ASM kernel benchmark
+
+The scanner now has a standalone synthetic microbenchmark: scalar, intrinsics and inline assembly scan exactly the same bytes with identical starting offsets. Four lengths (32, 256, 4096, 65536), two distributions (nearby vs late marker), 64 deterministic inputs per workload; 3 warmups and 30 interleaved repetitions, raw samples, p50, p95. Run both -O2 and -O3 on x86-64. The volatile checksum prevents dead-code elimination; indirect calls and loop overhead remain in all variants. This does not measure GIFT parsing, UTF-8 validation, allocation or FFI. ASM requires >=1.15x against the best non-ASM kernel plus >=5% reduction in representative end-to-end time, so an isolated win cannot authorize deployment.

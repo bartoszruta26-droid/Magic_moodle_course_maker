@@ -46,3 +46,10 @@ if(CMAKE_SYSTEM_PROCESSOR MATCHES "^(x86_64|AMD64|amd64)$" AND CMAKE_CXX_COMPILE
   mm_library(mm-gift-scan-asm-ffi)
   target_compile_definitions(mm-gift-scan-asm-ffi PRIVATE MM_SCAN_ASM=1)
 endif()
+
+if(CMAKE_SYSTEM_PROCESSOR MATCHES "^(x86_64|AMD64|amd64)$" AND CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
+  add_executable(mm-special-kernel-benchmark special_kernel_benchmark.cpp)
+  target_compile_features(mm-special-kernel-benchmark PRIVATE cxx_std_17)
+  set_target_properties(mm-special-kernel-benchmark PROPERTIES CXX_EXTENSIONS OFF)
+  target_compile_options(mm-special-kernel-benchmark PRIVATE -Wall -Wextra -Wpedantic)
+endif()
