@@ -185,6 +185,74 @@ Korzystaj z [zasad dokumentacji z lekcji 9.1](9_1_standard_dokumentacji_neurolog
 
 Perspektywa ICF rozdziela funkcje i struktury ciała, aktywności, uczestniczenie i czynniki środowiskowe.¹⁵ Nie używaj klasyfikacji do odroczenia alarmu. W stabilnym obrazie zapisz obserwację osobno od ograniczenia w życiu: „zawroty przy przejściu leżenie–stanie” to nie to samo co „od tygodnia nie wstaje samodzielnie do toalety”. Miejsca podparcia, wysokość łóżka, dostęp do pomocy lub sygnału dźwiękowego to warunki środowiska; ich znaczenie nie rozstrzyga przyczyny klinicznej. W tym ćwiczeniu nie wystawia się punktacji WHODAS i nie wnioskuje się o stopniu niepełnosprawności na podstawie jednego zachowania.
 
+## 16.10.11. Studium przypadków: porównaj momenty, nie szukaj jednej etykiety
+
+Poniższe opisy są fikcyjne. W każdej stacji uczestnik powinien podać, jaki fakt zmienia dalsze działanie, skąd wiadomo, że jest to zmiana, czego nie należy teraz robić i co trzeba przekazać. Partner może wcielić się w odbiorcę, a nie w osobę tracącą przytomność lub narażoną na aspirację.
+
+### A. Rozmowa rano, wycofanie w południe, poprawa po południu
+
+Pacjent pozostaje na oddziale. Wczoraj odpowiadał swobodnie; dziś około 12:00 przerywa wypowiedź, z opóźnieniem zwraca się ku rozmówcy i nie wraca do pytania bez przypomnienia. O 13:15 odpowiada lepiej, gdy ucichł korytarz i założył używany zwykle aparat. Członek rodziny mówi, że spowolnienie zaczęło się dziś, ale nie jest pewien godziny. Zespół nie widział go między 10:30 i 12:00.
+
+**Pytania:** (1) Które obserwacje odnoszą się do stanu pacjenta, a które do warunków? (2) Jak zapisać czas bez wybierania jednej zmyślonej godziny? (3) Czy późniejsza poprawa oznacza, że nie ma podstaw do oceny? (4) Jaki byłby właściwy następny krok w tym miejscu?
+
+**Odpowiedź:** zespół widział zmianę najpóźniej o 12:00, ale nie ustalił jej początku. Zapis o 13:15 wymienia jednocześnie poprawę odpowiedzi i poprawę warunków słyszenia, bez przypisywania jednego do drugiego. Prześledzić działanie lokalnej ścieżki oceny ostrej zmiany; jeżeli są wskazania i osoba kompetentna, ocena przy właściwym narzędziu nie zastępuje rozpoznania.¹ ⁴ Żaden z opisów nie daje podstawy do stwierdzenia, że pacjent „celowo” nie odpowiadał.
+
+### B. Ciche wycofanie podczas opieki długoterminowej
+
+Osoba z udokumentowaną demencją od tygodni wymaga wskazania miejsca posiłku, lecz zwykle rozpoznaje opiekuna i samodzielnie rozpoczyna rozmowę. Dziś nie patrzy w stronę rozmówcy, nie inicjuje ruchu do znanego celu i czasami zasypia w porze, w której wcześniej była aktywna. Inny pracownik mówi: „To przecież otępienie, ma to od dawna”. Prowadzący symulację może dorzucić szczegół, że tego dnia nikt nie zna ostatniej dawki leku uspokajającego; to luka, nie rozpoznanie.
+
+**Odpowiedź:** stan przewlekły to tło, nie wyjaśnienie nowej aktywności i czuwania. Wpis rozbija „gorszy kontakt” na konkretne cechy i przypisuje obserwacje odpowiednim osobom. Jeżeli zmiana jest nagła lub znacząca, najpierw uruchom właściwą ocenę. W kontekście z CG103 nie traktuj wcześniejszej demencji jako przeciwwskazania do rozważenia majaczenia ani niskiego wyniku jako jedynego rozstrzygnięcia.¹ Zachowaj możliwość różnych przyczyn i nie podawaj niepotwierdzonej zmiany leków jako faktu.
+
+### C. Zasłabnięcie przed upływem pierwszej minuty
+
+Na arkuszu wpisano prawidłowy odczyt leżąc. Osoba po wstaniu sygnalizuje szybkie ciemnienie przed oczami i potrzebę powrotu do pozycji bezpiecznej. Próba kończy się przed uzyskaniem liczby z mankietu. Kilkadziesiąt sekund później umie opisać zdarzenie. Brak danych, czy miała podobny incydent poprzedniego dnia.
+
+**Odpowiedź:** opis objawu i przerwania ma większe znaczenie niż brak wyniku ciśnienia. Nie jest to wiarygodna obserwacja prawidłowej tolerancji, ale także nie potwierdza konkretnej wartości spadku. Uzupełnienie danych o podobne wcześniejsze zdarzenia i ich cechy należy do oceny, nie do symulowanego powtórzenia tej próby. Przekaz powinien rozróżnić czas objawu, rzeczywistą pozycję i fakt, że odczytu stojąc nie uzyskano. Jeśli są sygnały alarmowe lub stan nie wraca do wyjściowego, dalsza reakcja ma pierwszeństwo przed kwestionariuszem.² ⁶ ⁷
+
+### D. Pilność nie wynika z liczby skarg
+
+Osoba mówi o silnym bólu krzyża od rana i bólu promieniującym w dół nogi. Dopiero przy neutralnym pytaniu opisuje, że od tego samego dnia nie odczuwa potrzeby oddania moczu tak jak zwykle, a okolica krocza czuje „jakby przez materiał”. W arkuszu nie ma danych z badania inwazyjnego ani wartości zalegania, bo ich nie wykonywano.
+
+**Odpowiedź:** nowość i zestawienie objawów są ważniejsze niż brak gotowego rozpoznania oraz brak pomiaru zalegania. Przekaż sformułowania pacjenta i czas zmiany zgodnie z pilną ścieżką. Nie czekaj na nietrzymanie moczu, kolejny dzień ani na komplet wyników. Nie opisuj własnej oceny jako potwierdzenia zespołu ogona końskiego.¹¹ Osobno zaznacz, że pacjent zgłasza zmianę czucia, a nie że w badaniu wykazano konkretny deficyt.
+
+### E. Prośba o wodę na oddziale po świeżym podejrzeniu udaru
+
+W fikcyjnej karcie ustawiono brak jednoznacznego wpisu o przesiewie połykania. Pacjent przytomny, rozmawia i prosi o wodę. Osoba towarzysząca przekonuje, że wcześniej nie widziała kaszlu. Uczestnik nie jest uprawniony do wykonania zatwierdzonego przesiewu i nie zna decyzji zespołu.
+
+**Odpowiedź:** nie wykonywać próby z płynem, nie przypisywać utrwalonej decyzji z nieczytelnej rubryki. Ustalić z uprawnionym zespołem aktualną informację i przekazać brak potwierdzenia. Rozumieć, że rozmowa i brak kaszlu nie dowodzą bezpieczeństwa połykania; przy ostrym udarze przyjęcie doustne zależy od oceny zgodnie z procedurą.¹²–¹⁴ W rozmowie powiedzieć, dlaczego prośba nie może zostać zrealizowana od razu i kto ustali dalsze postępowanie, bez sugerowania trwałego zakazu.
+
+### F. Ten sam objaw, różne ograniczenia funkcjonalne
+
+Dwie osoby zgłaszają wyciekanie moczu. Pierwsza ma trudność z dotarciem do łazienki z powodu schodka w progu i braku zwykle dostępnej pomocy. Druga opisuje zmianę potrzeby oddawania moczu, trudne rozpoczęcie i utrzymujący się dyskomfort mimo łatwo dostępnej toalety. Obie chcą poprawić samodzielność, ale nie przedstawiają tej samej historii pęcherza.
+
+**Odpowiedź:** w A opisz utrudniony dostęp i czynności, które sprawiają trudność; w B opisz nowe objawy związane z mikcją i zgłoś do oceny odpowiednio do dynamiki i obecności sygnałów alarmowych. Żaden przypadek nie upoważnia do stwierdzenia przyczyny wyłącznie na podstawie wycieku.⁹ Rozróżnij, czy pacjent sam definiuje cel jako krótszą drogę do toalety, lepszą kontrolę objawów czy mniejszą potrzebę pomocy. ICF pomaga zapisać różne warstwy, nie etykietuje mechanizmu.¹⁵
+
+## 16.10.12. Ocena uczestnika i ćwiczenia z przekazania
+
+**Ćwiczenie 1: od wyników do jednego zdania.** Masz fikcyjny zapis: po 5 min leżenia 142/82, po 1 min stania 126/71, po 3 min stania 131/71 mm Hg; warunki były porównywalne, a osoba zgłaszała lekkie oszołomienie przy pierwszym odczycie. Oblicz zmiany i napisz zdanie, które nie nadaje etiologii.
+
+**Rozwiązanie:** zmiana po 1 minucie wynosi −16/−11, po 3 minutach −11/−11 mm Hg. W obu dostępnych punktach odnotowano spadek rozkurczowy co najmniej o 10 mm Hg; podaj również objaw i zakres pomiaru, a interpretację pozostaw właściwej ocenie. Nie zapisuj „próba prawidłowa, gdyż skurczowe spadło o mniej niż 20”.⁶ W innym protokole i innej pozycji wyjściowej nie stosuj automatycznie tych samych wniosków.
+
+**Ćwiczenie 2: odróżnij sygnał od diagnozy.** „Pacjent z demencją jest cichy, czy nadal mamy mówić o możliwym majaczeniu?”. Zapisz dwie odpowiedzi: dla cechy stabilnej od miesięcy i dla świeżej zmiany potwierdzonej dziś przez personel. 
+
+**Rozwiązanie:** sam utrwalony sposób zachowania nie dowodzi ostrej zmiany; opisz wyjściowy stan i nie obliczaj wyniku bez wskazania i warunków. Świeże pogorszenie w krótkim czasie zmienia pilność i potrzebę oceny; ewentualne narzędzie ma pomóc w jej uporządkowaniu, nie stawia samodzielnie diagnozy.¹ Nie mierz czuwania tylko przez to, ile słów osoba wypowiada, jeśli ma stwierdzoną barierę mowy.
+
+**Ćwiczenie 3: pokaż, czego nie zrobiłeś.** Zmień zdanie „Ocena połykania prawidłowa” w prawdziwy opis dla sytuacji, w której jedynie przeprowadzono rozmowę, a wynik procedury klinicznej nie był dostępny.
+
+**Rozwiązanie:** „Nie przeprowadzano przesiewu; dostępna dokumentacja nie zawierała potwierdzonego wyniku. Pacjent odpowiadał w rozmowie; ta obserwacja nie ocenia bezpieczeństwa połykania. Poinformowano [konkretną rolę]; ustalono [rzeczywistą decyzję]”. Jeśli w rzeczywistości nie poinformowano nikogo, zapis powinien wskazać to uczciwie i realizować dalszą procedurę, a nie uzupełnić nawias fikcją.
+
+**Ćwiczenie 4: poznaj ograniczenia źródła.** Ze strony CDC odczytaj porządek czasu i wartości; z AHA odczytaj definicję klasyczną. Wyjaśnij różnicę między zakresem jednego przesiewu ryzyka upadku a pojęciem klinicznym i opisz, dlaczego objawu tuż po wstaniu można nie zarejestrować.
+
+**Rozwiązanie:** CDC podaje konkretne czasy odczytów i traktuje objawy jako dodatkowy element sygnałowy; AHA w tym źródle definiuje klasyczny utrzymany spadek ciśnienia.⁶ ⁸ Wartość zmierzona później nie mówi, jaka była chwilowa wartość przed końcem pierwszego cyklu odczytu. Nie rozszerzaj próby bez odrębnej kwalifikacji.⁷
+
+| Kryterium w stacji | Wystarczający dowód | Znaczący błąd do powtórnego omówienia |
+|---|---|---|
+| Chronologia | Odnotowuje dwa rzeczywiste czasy albo mówi, że czasu nie ustalono | Zastępuje czas zauważenia pewnym początkiem |
+| Bezpieczeństwo | Wskazuje moment odstąpienia i pierwszego zgłoszenia | Próbuje dokończyć skalę lub pionizację mimo alarmu |
+| Granice pomiaru | Umie obliczyć różnicę lub uznać, że brak podstaw do obliczenia | Wpisuje zero za przerwaną próbę, utożsamia siedzenie z leżeniem |
+| Ocena funkcjonalna | Opisuje potrzebę i barierę osobno od podejrzenia klinicznego | Automatycznie utożsamia ograniczenie z chorobą neurologiczną |
+| Przekazanie | Odbiorca może odtworzyć czas, powód i oczekiwany następny krok | Narracja spójna językowo, ale nie zawiera najważniejszej zmiany |
+
 ## Materiały audiowizualne i źródła internetowe
 
 Zwolnij tempo spotkania na podstawie potrzeb pacjenta, nie na podstawie liczby ekranów kursu. Na początek wykorzystaj oficjalną instrukcję 4AT i treść zaleceń NICE 1.6 jako równoważne dla stacji zadanie czytelnicze: wskaż różnicę między identyfikacją wskaźników, oceną narzędziową i rozpoznaniem. Nie kopiuj formularza i nie używaj zmodyfikowanej punktacji. Lista zweryfikowanych multimediów jest rozwijana osobno w tym rozdziale.
