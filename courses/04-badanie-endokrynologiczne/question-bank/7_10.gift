@@ -1,0 +1,47 @@
+::END_07_10_01::Podczas wywiadu dziecko przestaje odpowiadać. Co ma pierwszeństwo? {
+=Uruchomienie pilnej pomocy#Opis zmiany jest ważniejszy niż uzupełnianie wywiadu.
+~Potwierdzenie przyczyny hormonalnej#Wyjaśnienie przyczyny nie może opóźniać pomocy.
+~Uzupełnienie historii rodzinnej#Historia rodzinna może poczekać.
+}
+
+::END_07_10_02::Co rozstrzyga pojedynczy wynik glukozy o różnicy między DKA a HHS? {
+=Nie wystarcza do rozróżnienia#Ocena uwzględnia m.in. ketozę i inne parametry.
+~Potwierdza DKA w każdym przypadku#Wynik nie potwierdza samodzielnie DKA.
+~Wyklucza współwystępowanie cech obu stanów#Cechy mogą się nakładać.
+}
+
+::END_07_10_03::Jak przekazać nową senność dziecka podczas obserwacji DKA? {
+=Niezwłocznie zgłosić zmianę i godzinę zespołowi#Nowa zmiana kontaktu jest istotna dla pilnej oceny.
+~Poczekać na kolejny planowy wywiad#Nie należy opóźniać zgłoszenia.
+~Uznać za normalny skutek zmęczenia#Opis nie potwierdza tej przyczyny.
+}
+
+::END_07_10_04::Co powiedzieć, gdy nie wiadomo, czy podano lek wymieniony w planie awaryjnym? {
+=Nie udało się potwierdzić podania#Takie sformułowanie zachowuje niewiadomą.
+~Leku na pewno nie podano#Brak potwierdzenia nie dowodzi pominięcia.
+~Plan dowodzi, że podano lek#Plan nie jest zapisem rzeczywistego podania.
+}
+
+::END_07_10_05::Jak przekazać dwa rozbieżne odczyty glukozy? {
+=Podać oba z metodami, godzinami i objawami#Różne odczyty wymagają kontekstu.
+~Podać tylko wyższy odczyt#Wybranie wyższej liczby ukrywa rozbieżność.
+~Zastąpić liczby średnią z obu urządzeń#Średnia zaciera informację o metodach.
+}
+
+::END_07_10_06::Które zdanie rozróżnia źródło informacji od obserwacji? {
+=Opiekun podaje wzrost pragnienia od wczoraj#Sformułowanie wskazuje, od kogo pochodzi informacja.
+~Zmierzono duże pragnienie#W opisie nie wykonano takiego pomiaru.
+~Na pewno wystąpiła kwasica#Relacja nie potwierdza rozpoznania.
+}
+
+::END_07_10_07::Jak stosować konsensus BSPED w kursie polskim? {
+=Jako zagraniczne źródło rozpoznawania problemu z zaznaczeniem lokalnych zasad#Dokument nie zastępuje polskiej organizacji ratownictwa.
+~Zastąpić nim polską ścieżkę pomocy#Brytyjskie zalecenia nie ustanawiają tej ścieżki.
+~Użyć go do potwierdzenia rozpoznania z jednego objawu#Objaw sam nie potwierdza przyczyny.
+}
+
+::END_07_10_08::Co powinien powtórzyć odbiorca w ćwiczeniu przekazu? {
+=Sygnał pilności i ważną niewiadomą#To pozwala wykryć przekształcenie hipotezy w fakt.
+~Wyłącznie nazwę rozpoznania#Rozpoznanie może być nieustalone.
+~Listę wszystkich szczegółów bez priorytetu#Utrudnia to wychwycenie informacji najpilniejszej.
+}
