@@ -150,6 +150,8 @@ W prospektywnym badaniu Hausdorff i współpracowników zmienność czasu cyklu 
 
 **Przypadek H: podobny czas, odmienny schemat.** Dwie fikcyjne próby objęły ten sam odcinek i uzyskały ten sam czas. Jedna była płynna, w drugiej po dwóch krótkich krokach nastąpił dłuższy krok. Jednocześnie nie zaobserwowano, czy wpływała na to różnica instrukcji. **Klucz:** taka sama średnia nie unieważnia zaobserwowanej zmiany organizacji ruchu. Bez standardowego pomiaru momentów i bez kontroli instrukcji nie wpisuj miary zmienności, przyczyny ani progu ryzyka.
 
+Bank roboczy: [12 pytań GIFT z informacją zwrotną](question-bank/16_09.gift). Pytania dotyczą interpretacji obserwacji, jednostek i decyzji o bezpieczeństwie; nie zastępują kompetencji klinicznych.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Natural Gait](https://neurologicexam.med.utah.edu/adult/html/gait_normal.html#02), University of Utah i współtwórcy, *Adult NeuroLogic Exam*. Sprawdzono indywidualną sekcję i angielski opis 4 grudnia 2026 r. W opisie odróżnij krok zwykły od warunków porównywania. Wariant tekstowy: przykład A–B i tabela w 16.9.3. Nie jest to polska norma tempa, wskazanie do próby ani próg samodzielności. Odtwarzanie, napisy i język ścieżki niesprawdzone; materiał podlinkowano bez kopiowania.⁴

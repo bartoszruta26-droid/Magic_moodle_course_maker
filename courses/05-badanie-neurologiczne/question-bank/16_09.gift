@@ -1,0 +1,73 @@
+// Lekcja 16.9. Jednokrotny wybór z informacją zwrotną. Kodowanie UTF-8.
+
+::NEURO_16_09_01 Nasila się nagle::Nowa nagła niestabilność i zaburzenie mowy. Co ma pierwszeństwo? {
+=Pilna pomoc właściwą ścieżką, bez wykonywania prób chodu.#Pilna pomoc nie czeka na wynik testu.
+~Przejście po linii w celu potwierdzenia nieprawidłowości.
+~Ukończenie pomiaru czasu i dopiero podjęcie decyzji.
+}
+
+::NEURO_16_09_02 Wysokość siedziska::Przy drugim wstawaniu zmieniono siedzisko i podparcie. Co zapiszesz? {
+~Wynik świadczy o izolowanym osłabieniu mięśnia.
+=Opis obu ustawień bez wniosku o zmianie mierzonej w tych samych warunkach.#Warunki wykonania są częścią obserwacji.
+~Wyniki są bezpośrednio porównywalne, jeżeli oba wstawania ukończono.
+}
+
+::NEURO_16_09_03 Niewykonany zwrot::Obserwowano przejście po prostej, zwrotu nie wykonywano. Co wynika z notatki? {
+~Zwrot jest zachowany.
+~Zwrot jest zaburzony.
+=Nie oceniono zwrotu.#Brak próby nie oznacza wyniku prawidłowego ani nieprawidłowego.
+}
+
+::NEURO_16_09_04 Instrukcja nie dotarła::Osoba zatrzymuje się przed pierwszym krokiem. Zgłasza, że nie dosłyszała polecenia. Jaki zapis jest właściwy? {
+=Odnotować opóźnienie i ograniczenie komunikacyjne, bez przypisywania przyczyny neurologicznej.#Zrozumienie polecenia warunkuje interpretację.
+~Rozpoznać zamrożenie chodu.
+~Polecić trudniejszą próbę, aby uwidocznić objaw.
+}
+
+::NEURO_16_09_05 Czas ogólny::Co samo podanie czasu ukończonego TUG mówi o zwrocie? {
+~Zawsze lokalizuje, która faza była najwolniejsza.
+=Nie pozwala oddzielić wkładu zwrotu od pozostałych faz.#Łączny czas wymaga opisu tego, co odnotowano w każdej fazie.
+~Wyklucza trudność zwrotu, jeśli czas jest krótki.
+}
+
+::NEURO_16_09_06 Rzeczywisty odcinek::Na trasie 10 m mierzono 6 m, a czas wyniósł 8 s. Jaka jest opisowa prędkość fikcyjnej próby na mierzonym odcinku? {
+~1,25 m/s.
+~8 m/s.
+=0,75 m/s.#Dzielimy dystans, na którym mierzono czas, przez czas. To nie próg kliniczny.
+}
+
+::NEURO_16_09_07 Przerwanie próby::W drugim pomiarze nie ukończono przejścia. Co wpiszesz? {
+=Etap i powód przerwania oraz brak porównywalnego pomiaru.#Nie imputujemy wyniku niewykonanego lub przerwanego zadania.
+~Zero sekund jako wynik próby.
+~Prędkość obliczoną z pierwszego pomiaru.
+}
+
+::NEURO_16_09_08 Rola pomocy::Osoba potrzebuje chodzika, a wcześniejszy pomiar wykonano przy innej pomocy. Jak postąpić? {
+~Odebrać chodzik do porównania.
+=Zastosować bezpieczną pomoc i udokumentować różnicę warunków.#Bezpieczeństwo ma pierwszeństwo przed porównywalnością.
+~Nie zapisywać rodzaju pomocy, jeśli czas jest znany.
+}
+
+::NEURO_16_09_09 Ryzyko upadku::Czy pomiar prędkości chodu sam przewiduje indywidualny upadek? {
+~Tak, niezależnie od historii upadków i otoczenia.
+~Tak, jeżeli wykonano tylko jedną z metod.
+=Nie, wynik opisuje konkretną próbę, a ryzyko wymaga szerszych danych.#Znaczenie mają między innymi wywiad i kontekst środowiskowy.
+}
+
+::NEURO_16_09_10 Wzorzec demonstracyjny::Po obejrzeniu filmu student widzi u innej osoby trochę krótszy krok po prawej. Jak go zanotować? {
+=Opisać stronę, fazę, pomoc i ograniczenia bez diagnozy z podobieństwa.#Demonstracja uczy słownika obserwacyjnego, nie zastępuje odpowiedniego badania.
+~Nadać tej osobie rozpoznanie z tytułu filmu.
+~Uznać każdy krok po prawej za nieprawidłowy we wszystkich warunkach.
+}
+
+::NEURO_16_09_11 Zmienność a strony::Dwa opisy mają tę samą średnią prędkość, lecz jeden zawiera odmienny rytm kolejnych kroków. Co to oznacza? {
+~Dane muszą być błędne, bo średnia była taka sama.
+=Średnia nie zastępuje opisu rytmu ani nie pozwala obliczyć zmienności bez dodatkowych pomiarów.#Średnia, rytm i różnica stron to odrębne cechy.
+~W obu porównaniach dowiedziono identycznej koordynacji.
+}
+
+::NEURO_16_09_12 Relacja o środowisku::Osoba zgłasza trudność na własnych schodach, których nie obserwowano. Jaki zapis jest prawidłowy? {
+~Schody oceniono jako prawidłowe.
+~Bezpieczny chód w sali wyklucza trudność na schodach.
+=Osoba zgłasza trudność na schodach; schodów nie oceniano.#Zapis oddziela wywiad od obserwacji w stacji.
+}
