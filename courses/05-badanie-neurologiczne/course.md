@@ -1396,6 +1396,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Omdlenie i napad padaczkowy
 
 ### Załącznik E. Przypadki kliniczne i scenariusze OSCE
+- [Mapa ośmiu tematów i dwie nowe stacje z kartami ujawniania danych](zalacznik_e_przypadki_kliniczne_i_scenariusze_osce.md)
 - Udar mózgu
 - Zespół parkinsonowski
 - Polineuropatia

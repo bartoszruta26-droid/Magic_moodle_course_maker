@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="625" viewBox="0 0 950 625" role="img" aria-labelledby="title description">
+<title id="title">Bramka pilności na dwóch stacjach OSCE</title>
+<desc id="description">Po karcie startowej ujawnij dane. Przy sygnale pilności przerwij planowe próby, uruchom pomoc, przekaż fakty i potwierdź przejęcie. Jeżeli sygnału nie ustalono, zadaj celowane pytanie bez narażania osoby i wróć do danych. Nie odkładaj wezwania po rozpoznaniu alarmu.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#26465c"/></marker></defs>
+<rect width="950" height="625" fill="#f3f8fa"/>
+<text x="40" y="46" font-family="sans-serif" font-size="29" font-weight="700" fill="#082c40">Bramka pilności w symulacji OSCE</text>
+<g stroke="#26465c" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+<path d="M280 144 V169"/><path d="M280 222 V247"/><path d="M280 300 V325"/><path d="M280 378 V403"/><path d="M280 456 V481"/>
+<path d="M495 274 H600"/><path d="M900 274 H920 V194 H495"/>
+</g>
+<g fill="#184557"><rect x="65" y="93" width="430" height="51" rx="8" fill="#184557"/><text x="280" y="125" text-anchor="middle" fill="#fff" font-size="19" font-family="sans-serif">Rozdaj kartę startową</text>
+<rect x="65" y="171" width="430" height="51" rx="8" fill="#184557"/><text x="280" y="203" text-anchor="middle" fill="#fff" font-size="19" font-family="sans-serif">Ujawnij dane według warunku</text>
+<rect x="65" y="249" width="430" height="51" rx="8" fill="#65310c"/><text x="280" y="281" text-anchor="middle" fill="#fff" font-size="19" font-family="sans-serif">Sygnał pilności?</text>
+<rect x="65" y="327" width="430" height="51" rx="8" fill="#184557"/><text x="280" y="359" text-anchor="middle" fill="#fff" font-size="19" font-family="sans-serif">Przerwij planowe próby. Uruchom pomoc.</text>
+<rect x="65" y="405" width="430" height="51" rx="8" fill="#184557"/><text x="280" y="437" text-anchor="middle" fill="#fff" font-size="19" font-family="sans-serif">Przekaż obserwację, czas i niepewność.</text>
+<rect x="65" y="483" width="430" height="51" rx="8" fill="#184557"/><text x="280" y="515" text-anchor="middle" fill="#fff" font-size="19" font-family="sans-serif">Potwierdź przejęcie i zapisz ślad.</text></g>
+<rect x="600" y="244" width="300" height="60" rx="8" fill="#dbeaf2" stroke="#26465c"/>
+<text x="750" y="269" text-anchor="middle" fill="#082c40" font-family="sans-serif" font-size="18">Zadaj celowane pytanie</text>
+<text x="750" y="291" text-anchor="middle" fill="#082c40" font-family="sans-serif" font-size="17">bez narażania osoby.</text>
+<text x="307" y="320" fill="#082c40" font-family="sans-serif" font-size="15">TAK</text>
+<text x="541" y="250" text-anchor="middle" fill="#082c40" font-family="sans-serif" font-size="14">NIEUSTALONY</text>
+<text x="65" y="581" font-family="sans-serif" font-size="17" fill="#082c40">Pytanie nie opóźnia wezwania po rozpoznaniu sygnału alarmowego.</text>
+</svg>
