@@ -1250,8 +1250,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.7. Praktyczna ocena odruchów
 
-- [Lekcja 16.7: wersja robocza do rozszerzenia i recenzji](16_7_praktyczna_ocena_odruchow.md)
-- [Bank pytań GIFT 16.7](question-bank/16_07.gift)
+- [Lekcja 16.7: wersja robocza do recenzji klinicznej](16_7_praktyczna_ocena_odruchow.md)
+- [Bank 16 pytań GIFT](question-bank/16_07.gift) · [Karta ćwiczeń CSV](materialy/16_07_karta_porownania_odruchow.csv)
 - Dobór młotka neurologicznego
 - Badanie odruchów kończyn górnych
 - Badanie odruchów kończyn dolnych

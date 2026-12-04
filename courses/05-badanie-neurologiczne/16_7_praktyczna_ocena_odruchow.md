@@ -141,7 +141,7 @@ W zapisie podaj stronę, pozycję, to, czy odpowiedź była rytmiczna, oraz czy 
 
 **Przykładowy format zespołowy:** „Kolanowy: P 2+, L 3+ w przyjętej konwencji, oba zbadano bez wzmocnienia, w pozycji siedzącej; różnicę powtórzono przy podobnym podparciu. Odruchu z lewego Achillesa nie oceniono z uwagi na opatrunek. To opis obserwacji, do porównania z wcześniejszym stanem i pozostałą częścią badania”. Nie ujednolicaj wyniku do wartości średniej z dwóch stron.
 
-**Bank ćwiczeń:** [12 pytań GIFT do lekcji 16.7](question-bank/16_07.gift). Kryteria dotyczą wyboru bezpiecznego i miarodajnego opisu, nie umożliwiają samodzielnego prowadzenia badania klinicznego.
+**Bank ćwiczeń:** [16 pytań GIFT do lekcji 16.7](question-bank/16_07.gift). Kryteria dotyczą wyboru bezpiecznego i miarodajnego opisu, nie umożliwiają samodzielnego prowadzenia badania klinicznego.
 
 ## 16.7.11. Od odpowiedzi przyłóżkowej do hipotezy o lokalizacji
 

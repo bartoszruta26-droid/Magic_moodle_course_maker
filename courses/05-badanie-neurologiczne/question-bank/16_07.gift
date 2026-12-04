@@ -71,3 +71,27 @@
 =Zatrzymać próbę, odnotować powód i nie przypisywać brakującej odpowiedzi.#Zgoda i bezpieczna możliwość badania mają pierwszeństwo.
 ~Powtórzyć u innego badającego bez ponownego uzgodnienia.
 }
+
+::NEURO_16_07_13 Dwie próby i okolica stopy::Które stwierdzenie rozróżnia wariant oceny odruchu skokowego z bodźcem podeszwowym od oceny odpowiedzi podeszwowej palucha? {
+=Oceniają inne odpowiedzi; wspólna okolica bodźca nie sprawia, że wyniki są wymienne.#Zapisuj nazwę próby i obserwowany ruch.
+~Każdy bodziec na podeszwie musi być próbą palucha.
+~Wnioski z obu prób można połączyć w średni stopień odruchu.
+}
+
+::NEURO_16_07_14 Wiek i wynik::Osoba starsza zgłasza nowe trudności chodu, a odruchy skokowe w porównywalnych warunkach są niewidoczne po obu stronach. Który wniosek jest uzasadniony? {
+~Wiek wyjaśnia objawy i kończy ocenę.
+=Trzeba przedstawić warunki, dynamikę i resztę badania; sam wiek i dwie odpowiedzi nie rozpoznają przyczyny.#Wynik populacyjny nie jest rozpoznaniem pojedynczej osoby.
+~Brak obu odpowiedzi automatycznie rozpoznaje polineuropatię.
+}
+
+::NEURO_16_07_15 Porównywalność w czasie::Pierwszej próby po lewej nie wykonano z powodu bólu, a tydzień później uzyskano odpowiedź. Który zapis jest właściwy? {
+~Odruch wrócił z zera do normy.
+~Pierwszą próbę należy uzupełnić wynikiem z drugiej wizyty.
+=Pierwszej próby nie wykonano, a na drugiej odnotowano odpowiedź przy określonych warunkach.#Nie można wykazać poprawy odruchu wobec braku pomiaru.
+}
+
+::NEURO_16_07_16 Funkcje i aktywności::Jak ująć zgłaszaną trudność w ubieraniu i obserwowaną rytmiczną odpowiedź stopy? {
+=Zapisać zgłaszaną aktywność i oddzielny wynik kliniczny, bez automatycznego przeliczenia na WHODAS.#Wynik WHODAS wymaga osobnego zastosowania narzędzia.
+~Przyznać ten sam poziom kwalifikatora z liczby ruchów w serii.
+~Zastąpić wywiad stopniem z odruchu skokowego.
+}
