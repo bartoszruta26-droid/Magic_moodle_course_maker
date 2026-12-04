@@ -25,3 +25,16 @@ For a Book use `--chapterid` and `--filepath` from the snapshot. Only Page, Labe
 Offline deduplicated cache plan: `python -m magic_moodle.media_plan snapshot.json /private/cache /private/plan.json`. Each unique content hash is verified locally or marked missing/conflicting, with all source references. It does not automatically download or delete files.
 
 Edits require an explicit `html` string (or `externalurl` for URL activities). Missing content is rejected before the write; intentionally empty HTML must be supplied as an empty string.
+
+
+Client recovery hardening (0.2.1 candidate): snapshot pages must contain
+strictly increasing integer activity IDs and fit the requested page size.
+Dry-run checks explicit new activity identities, conflicting IDs and Book
+chapter actions against the snapshot; Moodle still enforces the final
+authorization and transactional checks. A successful edit requires the
+same server identity before and after the write, the expected activity
+type and a valid readback revision for existing activities. Result files
+are published exclusively: if another process creates the destination,
+the existing file is preserved and an applied edit retains its pending
+journal for manual reconciliation. These checks do not replace a real
+Moodle integration test or authorize production writes.

@@ -47,16 +47,20 @@ def read_snapshot(client: MoodleClient, courseid: int, *, page_size: int = 20) -
             page = json.loads(result["snapshot"])
         except (KeyError, TypeError, ValueError) as exc:
             raise MoodleAPIError("Invalid snapshot response.") from exc
-        if (not isinstance(page, dict) or page.get("courseid") != courseid
-                or page.get("site_sha256") != expected_site
+        if (not isinstance(page, dict) or type(page.get("courseid")) is not int
+                or page["courseid"] != courseid or page.get("site_sha256") != expected_site
                 or not isinstance(page.get("activities"), list)):
             raise MoodleAPIError("Course snapshot identity mismatch.")
         activities = page["activities"]
+        if len(activities) > page_size:
+            raise MoodleAPIError("Snapshot page exceeds requested activity limit.")
+        last_id = cursor
         for activity in activities:
             cmid = activity.get("cmid") if isinstance(activity, dict) else None
-            if type(cmid) is not int or cmid <= cursor or cmid in ids:
-                raise MoodleAPIError("Invalid or repeated snapshot activity ID.")
+            if type(cmid) is not int or cmid <= last_id or cmid in ids:
+                raise MoodleAPIError("Invalid, unordered or repeated snapshot activity ID.")
             ids.add(cmid)
+            last_id = cmid
         if snapshot is None:
             snapshot = {**page, "activities": []}
         elif any(page.get(k) != snapshot.get(k) for k in ("shortname", "fullname", "visible", "sections")):

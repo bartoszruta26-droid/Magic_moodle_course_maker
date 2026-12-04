@@ -327,3 +327,22 @@ def test_exclusive_atomic_write_preserves_symlink_and_target(tmp_path):
     assert alias.is_symlink()
     assert original.read_text(encoding="utf-8") == "unchanged"
     assert not list(tmp_path.glob(".alias.*.tmp"))
+
+
+@pytest.mark.parametrize("case", ["unordered", "oversized", "wrong-course-type"])
+def test_snapshot_rejects_malformed_page(case):
+    import json
+
+    class Malformed(Fake):
+        def call(self, name, params):
+            page = {**SNAP}
+            if case == "unordered":
+                page["activities"] = [{"cmid": 9}, {"cmid": 8}]
+            elif case == "oversized":
+                page["activities"] = [{"cmid": i} for i in range(1, 4)]
+            else:
+                page["courseid"] = 3.0
+            return {"snapshot": json.dumps(page)}
+
+    with pytest.raises(MoodleAPIError, match="snapshot|Snapshot"):
+        read_snapshot(Malformed(), 3, page_size=2)
