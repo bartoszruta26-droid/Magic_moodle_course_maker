@@ -42,6 +42,8 @@ flowchart TD
 | C. Dwie różne daty | Poprzedni raport opisuje bliznę. W obecnej próbie jest zakryta; osoba dopowiada jedynie, że pamięta dawny opatrunek. | Osobno zaznacz wcześniejszy raport, obecną niepełną obserwację i relację osoby. Nie dopisuj nazwy zabiegu. |
 | D. Zmiana priorytetu | W scenariuszu gwałtownie nasila się duszność. Prowadzący odczytuje opis zwiększonego wysiłku i pogorszenia kontaktu. | Przekaż zmianę z czasem zauważenia i przerwij dalsze oglądanie. Nie czekaj na przypisanie nazwy objawu ani kolejny odczyt. |
 
+[Karty A–D (CSV)](materialy/3_3_karty_ogladania_klatki.csv) pozwalają losować sceny bez oglądania tabeli. Do samodzielnego odczytu użyj wzoru „pozycja i zakres widoczności → opis zaobserwowanego ruchu → ograniczenie albo powód przerwania”. Przy porównywaniu ze starszym raportem podawaj osobno datę i źródło poprzedniego zapisu. Nie umieszczaj rzeczywistych zdjęć ani danych uczestników w karcie.
+
 **Próba zwrotna:** osoba odbierająca meldunek podaje, co faktycznie widziano, czego nie oceniono i dlaczego dalszy tok zmienił się w karcie D. Jeżeli powtórzyła prawdopodobną przyczynę jako fakt lub uznała nieocenioną stronę za prawidłową, doprecyzuj meldunek i odczytaj go ponownie. Nie wykonuj rzeczywistych prób oddechowych na potrzeby tej sceny.
 
 ## 4. Materiały internetowe i piśmiennictwo Vancouver
