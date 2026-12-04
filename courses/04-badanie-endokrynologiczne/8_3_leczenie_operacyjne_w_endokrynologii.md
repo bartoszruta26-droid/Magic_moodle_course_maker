@@ -43,6 +43,8 @@ flowchart TD
 | C. Gotowość | Uczestnik otrzymuje tekst „materiały odebrano”, a w innym polu zapis „ocena anestezjologiczna oczekuje”. | Odbiór pakietu nie jest decyzją. Zachować oba odrębne statusy. |
 | D. Przekazanie opieki | Plan kontroli ma podpis i datę, ale nie ustalono, kto przejmuje dalszą opiekę. | Przekazać istniejący plan z jego źródłem i zaznaczyć brak potwierdzonego odbiorcy. Nie wymyślać nazwiska ani nowego planu. |
 
+[Karty A–D do przeprowadzenia próby (CSV)](materialy/8_3_karty_przekazania.csv) powtarzają cztery scenariusze do podania pojedynczo. Wzór krótkiego meldunku: „Źródło i data: … . Potwierdzone: … . Nie ustalono: … . Przekazano do: … . Odbiór lub ustalenie: …”. Pola wypełnij tylko fikcyjnymi danymi z karty. Jeśli odbiorca dopiero weźmie sprawę do oceny, zapis „rozstrzygnięto” jest nieprawidłowy.
+
 **Próba zwrotna:** odbiorca powtarza, z jakiego źródła pochodzi najważniejsza dana, czego jeszcze nie ustalono i kto ma zweryfikować brak. Ćwiczący poprawia zapis, jeżeli odbiorca pomylił rozważanie operacji z jej wyznaczeniem.
 
 ## 5. Materiały internetowe i piśmiennictwo Vancouver
