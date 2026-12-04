@@ -389,6 +389,9 @@ final class local_magicmoodle_sync_external_test extends advanced_testcase {
             'action' => 'edit-basic', 'cmid' => $created['cmid'], 'revision' => $before['revision'], 'html' => '<p>Second</p>',
         ]));
         $this->assertSame($created['cmid'], $updated['cmid']);
+        $after = json_decode(\local_magicmoodle\external\course_snapshot::execute($course->id)['snapshot'], true);
+        $this->assertSame('<p>Second</p>', $after['activities'][0]['html']);
+        $this->assertNotSame($before['revision'], $after['activities'][0]['revision']);
         $this->expectException(\invalid_parameter_exception::class);
         \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode($add));
     }
