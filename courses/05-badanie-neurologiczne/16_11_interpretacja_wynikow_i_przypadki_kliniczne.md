@@ -4,7 +4,7 @@
 
 ## 16.11.1. Cele i sposób pracy
 
-Celem ostatniej stacji przed [pełną symulacją modułu](course.md) nie jest odgadnięcie rozpoznania z jednego znaku. Chodzi o zbudowanie z niepełnych danych kolejności działań, którą druga osoba będzie mogła odtworzyć. Uczestnik odróżnia wypowiedź pacjenta od własnej obserwacji, porządkuje oś czasu, opisuje częstość i rozkład objawów, wskazuje poziom anatomiczny jako hipotezę i uzasadnia, co należy sprawdzić w pierwszej kolejności. Oceniamy zdolność do korekty wniosku, a nie to, kto użył najbardziej szczegółowej nazwy choroby.
+Celem ostatniej stacji przed [pełną symulacją modułu](16_12_symulacja_pelnego_badania_neurologicznego.md) nie jest odgadnięcie rozpoznania z jednego znaku. Chodzi o zbudowanie z niepełnych danych kolejności działań, którą druga osoba będzie mogła odtworzyć. Uczestnik odróżnia wypowiedź pacjenta od własnej obserwacji, porządkuje oś czasu, opisuje częstość i rozkład objawów, wskazuje poziom anatomiczny jako hipotezę i uzasadnia, co należy sprawdzić w pierwszej kolejności. Oceniamy zdolność do korekty wniosku, a nie to, kto użył najbardziej szczegółowej nazwy choroby.
 
 Po ćwiczeniu uczestnik powinien potrafić:
 
