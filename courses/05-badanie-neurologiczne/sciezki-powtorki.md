@@ -1,6 +1,6 @@
 # Trzy ścieżki powtórki przed warsztatem neurologicznym
 
-[Wróć do pełnej nawigacji](nawigacja.md).
+[Wróć do pełnej nawigacji](nawigacja.md) · [Otwórz pakiet warsztatowy](pakiet-warsztatowy.md).
 
 To plan powtórki, nie skrócony protokół badania. Wszystkie zapisy na zajęciach są fikcyjne. Nie stosuj zadań do rozstrzygania realnych spraw ani nie wykonuj ryzykownych manewrów bez uprawnień i nadzoru. Prowadzący dobiera formę ćwiczenia i sprawdza jego bezpieczeństwo.
 

@@ -4,7 +4,7 @@
 
 Indeks prowadzi do plików lekcji w tym samym repozytorium. Obecność pliku nie oznacza zakończenia recenzji klinicznej ani testu Moodle. W ćwiczeniach stosuj przypadki fikcyjne i przestrzegaj granic własnych uprawnień.
 
-[Trzy ścieżki powtórki przed warsztatem](sciezki-powtorki.md).
+[Trzy ścieżki powtórki przed warsztatem](sciezki-powtorki.md) · [Pakiet warsztatowy według roli](pakiet-warsztatowy.md).
 
 ## Wybierz moduł
 
