@@ -231,7 +231,13 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
                 warnings.append("Import Markdown: nierozwiązane zasoby lokalne; sprawdź import-report.json.")
         except (OSError, ValueError, TypeError, AttributeError):
             warnings.append("Import Markdown: brak poprawnego import-report.json; nie można potwierdzić kompletności.")
+    seen_idnumbers: set[str] = set()
+    seen_sections: set[str] = set()
     for section_index, section in enumerate(course.sections):
+        if section.id in seen_sections:
+            warnings.append(f"Powtórzony identyfikator sekcji '{section.id}'.")
+            continue
+        seen_sections.add(section.id)
         for activity in section.activities:
             if activity.kind not in {"page", "label", "url", "book", "quiz", "assignment", "file", "glossary"}:
                 warnings.append(
@@ -241,6 +247,10 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
                 continue
             source_identity = f"{course.short_name}|{section.id}|{activity.kind}|{activity.ref}"
             source_idnumber = "mm-" + hashlib.sha256(source_identity.encode("utf-8")).hexdigest()[:32]
+            if source_idnumber in seen_idnumbers:
+                warnings.append(f"Powtórzony identyfikator aktywności '{source_idnumber}'.")
+                continue
+            seen_idnumbers.add(source_idnumber)
             item = {
                 "sectionnum": section_index,
                 "type": activity.kind,

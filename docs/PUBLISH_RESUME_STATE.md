@@ -36,3 +36,6 @@ Manifest **nie zapisuje tokenu Moodle, hasła, treści pytań ani treści aktywn
 ## Ograniczenia
 
 Manifest ułatwia wznowienie i audyt postępu, ale nie zapewnia atomowości całej publikacji kursu. Awaria może pozostawić częściowo opublikowany kurs. Wznowienie jest bezpieczne tylko w zakresie idempotencji endpointów. Aktualizacja istniejącej treści aktywności i trwała synchronizacja wersji źródłowej wymagają osobnych endpointów aktualizacji.
+## Stabilna tożsamość i zmiana kolejności
+
+Identyfikator aktywności zachowuje dotychczasowy algorytm SHA-256 z nazwy skróconej kursu, ID sekcji, typu i ref. Zmiana nazwy wyświetlanej lub kolejności aktywności nie zmienia tego identyfikatora. Powtórzone ID sekcji albo aktywności zatrzymują preflight. Zmiana ref/ID sekcji lub kolejności całego planu może nadal wymagać kontrolowanego uzgodnienia manifestu; nie należy usuwać go w celu obejścia bramki. Rozdziały książki z jawnym source_id zachowują mapowanie chapter ID po zmianie nazwy i kolejności. Automatyczna migracja dawnych rozdziałów identyfikowanych tytułem nie jest wykonywana.

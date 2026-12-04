@@ -1583,3 +1583,32 @@ def test_create_course_rejects_invalid_id(response):
     with patch.object(client, "call", return_value=response):
         with pytest.raises(MoodleAPIError, match="identyfikatora"):
             client.create_course({"shortname": "TEST"})
+
+
+def test_source_ids_stable_under_activity_reorder_and_legacy_hash(tmp_path):
+    import hashlib
+    from dataclasses import replace
+    course = _sample_course(tmp_path)
+    section = course.sections[0]
+    first = section.activities[0]
+    second = replace(first, ref="second.md", name="Druga")
+    original = replace(course, sections=(replace(section, activities=(first, second)),))
+    reordered = replace(course, sections=(replace(section, activities=(second, first)),))
+    one = build_publish_plan(original, 2)
+    two = build_publish_plan(reordered, 2)
+    assert not one.warnings and not two.warnings
+    ids = {x["name"]: x["idnumber"] for x in one.activities}
+    assert ids == {x["name"]: x["idnumber"] for x in two.activities}
+    old_hash = hashlib.sha256(f"{course.short_name}|{section.id}|{first.kind}|{first.ref}".encode()).hexdigest()[:32]
+    assert ids[first.name] == "mm-" + old_hash
+
+
+@pytest.mark.parametrize("duplicate_section", [True, False])
+def test_duplicate_source_ids_block_before_network(tmp_path, duplicate_section):
+    from dataclasses import replace
+    course = _sample_course(tmp_path)
+    section = course.sections[0]
+    duplicate = replace(section, activities=section.activities * 2)
+    changed = replace(course, sections=(section, section) if duplicate_section else (duplicate,))
+    with pytest.raises(MoodleAPIError, match="Powtórzony identyfikator"):
+        publish_course(object(), changed, 2)

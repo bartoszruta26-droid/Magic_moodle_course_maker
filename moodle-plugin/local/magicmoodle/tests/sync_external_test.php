@@ -523,4 +523,27 @@ final class local_magicmoodle_sync_external_test extends advanced_testcase {
             $this->assertEqualsWithDelta(100 * array_sum($expected) / 3, (float)$grade, 0.0001);
         }
     }
+
+    public function test_book_reordering_preserves_mapped_chapter_ids(): void {
+        global $DB;
+        $course = $this->create_sync_course();
+        $chapters = [
+            ['sourceid' => 'stable-a', 'title' => 'A', 'content' => '<p>A</p>', 'subchapter' => false],
+            ['sourceid' => 'stable-b', 'title' => 'B', 'content' => '<p>B</p>', 'subchapter' => false],
+        ];
+        $first = create_book::execute($course->id, 1, 'Book', $chapters, [], 1, 'it-reorder-book');
+        $chapters[0]['title'] = 'Renamed A';
+        $second = create_book::execute($course->id, 1, 'Renamed book', array_reverse($chapters),
+            $first['chapterids'], 1, 'it-reorder-book');
+        $this->assertSame($first['cmid'], $second['cmid']);
+        $this->assertSame($first['instanceid'], $second['instanceid']);
+        $old = array_column($first['chapterids'], 'chapterid', 'sourceid');
+        $new = array_column($second['chapterids'], 'chapterid', 'sourceid');
+        ksort($old);
+        ksort($new);
+        $this->assertSame($old, $new);
+        $this->assertSame(2, $DB->count_records('book_chapters', ['bookid' => $first['instanceid']]));
+        $this->assertEquals(1, $DB->get_field('book_chapters', 'pagenum', ['id' => $old['stable-b']]));
+        $this->assertEquals(2, $DB->get_field('book_chapters', 'pagenum', ['id' => $old['stable-a']]));
+    }
 }
