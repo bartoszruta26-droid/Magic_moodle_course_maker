@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-04T14:30:00Z",
+  "lastUpdatedUtc": "2026-12-04T15:30:00Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "968331913e2a11565492caba51aef22dc600bf8f",
+  "verifiedContentHead": "ae37b9e46313ecae00928ceeb24b01c36be9b5ba",
   "run": {
     "mode": "NATIVE",
-    "autopilotVersion": "0.39.9-8",
+    "autopilotVersion": "0.39.9-9",
     "budgetMinutes": 30,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "559854b4ac0632ed09c8a84dca36bf2e9edbe3a8",
-    "baselineCi": "5/5 success on exact 559854b",
+    "baseline": "7b1aaa8cd22c8511487acae9a5c912f8eb02839d",
+    "baselineCi": "5/5 success on exact 7b1aaa8",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
       "2.2": 10,
@@ -67,17 +67,17 @@
         "state": "draft; media metadata target reached, playback and independent review and Moodle outstanding"
       },
       "2.6": {
-        "chars": 56279,
-        "beforeBibliography": 48077,
-        "tables": 14,
+        "chars": 60448,
+        "beforeBibliography": 51887,
+        "tables": 15,
         "mermaid": 3,
         "svg": 2,
         "gift": 20,
-        "references": 28,
-        "cases": 19,
+        "references": 29,
+        "cases": 23,
         "comparisonRecords": 3,
         "videos": 2,
-        "state": "draft; workshop distinguishes the form of commission, institution and exercise; locally checked CSV and 8 relative links; Moodle and independent review pending"
+        "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       }
     },
     "contentCi": "not yet confirmed for current SHA"
@@ -86,7 +86,7 @@
     {
       "id": "KAT-02-06-NEXT",
       "state": "READY",
-      "work": "Warsztat P1–P4 dodany. Następne: dodatkowe materiały z odczytem i alternatywą, niezależna recenzja oraz autoryzowany Moodle. Zachowaj 20 pytań; nie rozstrzygaj rozbieżności metryki KEP bez dowodu."
+      "work": "Warsztat P1–P4 i L1–L4 dodany. Następne: materiały z odczytem i alternatywą, niezależna recenzja oraz autoryzowany Moodle. Zachowaj 20 pytań; nie rozstrzygaj rozbieżności metryki KEP bez dowodu."
     },
     {
       "id": "KAT-02-05-MEDIA-PLAYBACK",
@@ -130,7 +130,8 @@
     "4be9761dfb741a6581d43579bbf1cb553c7ea31b",
     "0053f33b881db21107f07f2c7eb84bf8accd2436",
     "dec2d9d5a5e07ee7af6f0cfb79e50e89a93a29b4",
-    "968331913e2a11565492caba51aef22dc600bf8f"
+    "968331913e2a11565492caba51aef22dc600bf8f",
+    "ae37b9e46313ecae00928ceeb24b01c36be9b5ba"
   ],
   "references": [
     "course.md",
@@ -149,7 +150,7 @@
     "courses/kurs-katechetyczny/assets/02_02_trzy_kroki_scenariusza.svg": "b93639d426cd3444f58f416481b033c6f3f7d5d3",
     "courses/kurs-katechetyczny/audit/01_08_01_10_audyt.md": "734c0975f1957988781d3c0cb48f5b82d67c1b89",
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "c119bf8c2aed2be81458adf1311576ac0b2bd8e1",
-    "courses/kurs-katechetyczny/course.md": "4479eee03c1eea3957878632eb5fa437cc636d67",
+    "courses/kurs-katechetyczny/course.md": "3458e052a6fd3bd319f570f40a82661ad1a7bdc0",
     "courses/kurs-katechetyczny/01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md": "8a9be13611ba38940d234ad65d782bb5e776f833",
     "courses/kurs-katechetyczny/assets/01_12_test_zmiany_kontaktu.svg": "2e597998969792af5e62a003134b24995f440c74",
     "courses/kurs-katechetyczny/assets/02_02_karta_porownania_kanonu.csv": "f1b1f9e0ddb28f8f61fc26334be610016f0e13f0",
@@ -175,14 +176,15 @@
     "courses/kurs-katechetyczny/question-bank/02_05.gift": "c5d181a664d82550b17b6188b21b3a3e53da3d2e",
     "courses/kurs-katechetyczny/assets/02_05_fragment_do_moodle.html": "f041b4f7ff6c3b479d86a6790a4e56628beaeff0",
     "courses/kurs-katechetyczny/audit/02_05_proba_moodle.md": "f7dd2cdcf55353a16e75a8e9aa3c9f0831d28339",
-    "courses/kurs-katechetyczny/02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md": "5b308c2f98f64739b5ad2cf136bc32573f00e6c0",
+    "courses/kurs-katechetyczny/02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md": "b131f36c0a861b5120a2066cb8382bd2ce250fe2",
     "courses/kurs-katechetyczny/question-bank/02_06.gift": "62843b210d59fef555ababaa9cf21b1e6eafa825",
     "courses/kurs-katechetyczny/assets/02_06_karta_odczytu_normy.svg": "e1cd080ec380f35c612ced47b81b2b8e0c79f7f9",
     "courses/kurs-katechetyczny/assets/02_06_karta_sprawdzania_zrodel.csv": "25d54d63d42fc9cd02dc023183be896e18c96b94",
     "courses/kurs-katechetyczny/assets/02_06_cztery_daty_dekretu_kep.svg": "80d516086251e4e4271f2d0eccf0692f83e9f004",
     "courses/kurs-katechetyczny/assets/02_06_karta_zakresu_normy.csv": "b7a4c8383d5f791af96d4a8bd3d2176f03bc7656",
     "courses/kurs-katechetyczny/assets/02_06_karta_kep_synod.csv": "7d1de3d835730c5407706db3707b95e97a359722",
-    "courses/kurs-katechetyczny/assets/02_06_posluga_a_zadanie.csv": "5cac29d46b1020b7906341aef4231e570b4e0f1b"
+    "courses/kurs-katechetyczny/assets/02_06_posluga_a_zadanie.csv": "5cac29d46b1020b7906341aef4231e570b4e0f1b",
+    "courses/kurs-katechetyczny/assets/02_06_luka_i_odeslanie.csv": "622fa1ed6885e77c3864292a7ea3434e58a83155"
   },
-  "operationKey": "KAT-02-06-POWIERZENIE-20261204T1430Z"
+  "operationKey": "KAT-02-06-LUKA-20261204T1530Z"
 }
