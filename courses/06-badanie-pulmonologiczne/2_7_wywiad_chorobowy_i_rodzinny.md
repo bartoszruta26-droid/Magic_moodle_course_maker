@@ -55,6 +55,8 @@ Alternatywa tekstowa: najpierw oceń pilność. Jeśli potrzebna jest natychmias
 
 [Karta ćwiczeń CSV](materialy/2_7_karta_wywiadu.csv) · [Pytania GIFT](question-bank/2_7.gift).
 
+Dalsza lektura: [2.8. Leki, używki i ekspozycje](2_8_leki_uzywki_i_ekspozycje.md).
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia. System Państwowe Ratownictwo Medyczne [Internet; cyt. 4 gru 2026]. [Zasady wezwania pomocy](https://www.gov.pl/web/zdrowie/system-panstwowe-ratownictwo-medyczne).

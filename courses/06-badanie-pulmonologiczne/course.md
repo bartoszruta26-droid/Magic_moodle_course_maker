@@ -97,6 +97,8 @@
 - Choroby płuc i nowotwory w rodzinie
 - Szczepienia i przebyte zakażenia
 ### 2.8. Leki, używki i ekspozycje
+
+- [Rozdział roboczy: leki, warunki narażenia i chronologia](2_8_leki_uzywki_i_ekspozycje.md)
 - Leki wziewne, ogólnoustrojowe i działania niepożądane
 - Palenie tytoniu i obliczanie paczkolat
 - E-papierosy, podgrzewacze tytoniu i inne inhalowane substancje
