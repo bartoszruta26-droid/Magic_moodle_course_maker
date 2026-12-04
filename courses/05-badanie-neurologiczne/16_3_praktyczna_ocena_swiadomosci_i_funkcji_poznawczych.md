@@ -256,6 +256,20 @@ Na warsztacie prowadzący udostępnia **fikcyjny** przebieg i źródło informac
 
 **Klucz porównania narzędzi.** W ćwiczeniu oznaczenie nieocenialności GCS służy wyjaśnieniu, dlaczego nie wylicza się sumy. W 4AT niektóre sytuacje braku wykonania mają przewidziany sposób punktacji: sprawdź regułę właściwego elementu, nie stosuj skrótu z GCS. Punktacja 4AT jest przesiewem; ani wynik dodatni sam nie ustanawia rozpoznania, ani wynik niski nie unieważnia niepokojącej historii.⁵˒¹⁰ Zgłoszenie nowego objawu nie wymaga wcześniejszego ukończenia formularza.
 
+#### 8.3.1. Trzy różne powody, dla których nie ma wykonanej próby uwagi
+
+W 4AT element 3 (uwaga) odróżnia odmowę od niemożności rozpoczęcia próby. Przewodnik autorów podaje **1 punkt**, gdy osoba słownie odmawia rozpoczęcia, i **2 punkty**, gdy nie może zacząć z powodu stanu, na przykład senności lub niewystarczającej uwagi. Dwa punkty są także przewidziane dla nieocenialności elementu 2, ale to odrębne zadanie; nie przypisuj mu punktów na podstawie zachowania w elemencie 3.⁵˒¹⁰ Poniższe wartości dotyczą **jednego elementu**, nie sumy, rozpoznania ani samodzielnej dyspozycji klinicznej.
+
+| Scena fikcyjna | Co wiadomo w ćwiczeniu | Co odnotować i czego nie wnioskować |
+| --- | --- | --- |
+| U1. Osoba przytomna i rozumiejąca instrukcję mówi wprost, że nie chce jej wykonać. | Wystąpiła słowna odmowa rozpoczęcia, nie potwierdzono niezdolności do rozpoczęcia. | W ćwiczeniu: element 3 ma 1 punkt według instrukcji. O przyczynie odmowy i historii stanu trzeba zapytać osobno. |
+| U2. Osoba ma nową wyraźną senność; nie jest w stanie rozpocząć próby mimo dostępnego przekazu. | Nie można rozpocząć ze względu na stan osoby. | W tej fikcyjnej karcie kategoria nieocenialności elementu 3 ma 2 punkty. Jeśli zmiana stanu jest alarmowa, zgłoś ją w trybie właściwym dla miejsca; obliczenie nie może opóźniać pomocy. |
+| U3. Instrukcję podano w języku słabo znanym osobie; nie ustalono, czy instrukcję zrozumiała. | Znamy barierę wykonania, nie znamy wyniku prawidłowo przeprowadzonej próby. | Zapisz barierę; nie uznawaj jej automatycznie za odmowę ani za dowód nowego zaburzenia. Uzgodnij sposób komunikacji i interpretację według lokalnej procedury. |
+
+W tym ćwiczeniu **nie stosujemy jednej reguły braku danych do dwóch narzędzi**. W GCS nieocenialny składnik opisuje się z przyczyną i bez sumowania. W 4AT odczytuje się regułę konkretnego elementu. Zapis „nie zbadano” nie pozwala retrospektywnie ustalić punktów, jeśli nie wiadomo, dlaczego próba się nie odbyła.¹⁰ Zalecenie NICE CG103 dla brytyjskiego kontekstu opieki rozróżnia 4AT oraz ocenę na intensywnej terapii i w sali wybudzeń, gdzie wskazuje alternatywne narzędzia.⁴ Nie należy przenosić tej wytycznej mechanicznie do polskiej placówki.
+
+[Karta porównania trzech fikcyjnych sytuacji (CSV)](materialy/16_3_4at_przyczyny_braku_proby.csv). Zapisz własnymi słowami obserwację, jej ograniczenie i następny krok. Nie kopiuj danych pacjenta do arkusza szkoleniowego.
+
 ### 8.4. Od wyniku badania do opisu funkcjonowania (perspektywa ICF)
 
 Krótki wynik przyłóżkowy nie jest opisem życia codziennego. W podejściu ICF WHO odróżnia funkcje i struktury ciała, aktywność oraz uczestnictwo, a także uwzględnia środowisko.¹¹ Na tym warsztacie nie wyznaczamy kwalifikatorów ani nie obliczamy wyniku WHODAS z opisu jednego zdarzenia. Wykorzystujemy ramy ICF do uporządkowania faktów i wskazania, jakiej informacji nadal brakuje.
