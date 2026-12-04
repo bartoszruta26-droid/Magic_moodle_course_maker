@@ -71,6 +71,7 @@
 - Pora występowania i czynniki prowokujące
 - Kaszel związany z lekami, refluksem i ekspozycjami środowiskowymi
 ### 2.4. Odkrztuszanie i plwocina
+- [Rozdział roboczy: opis plwociny, zmiana i jakość informacji](2_4_odkrztuszanie_i_plwocina.md)
 - Ilość, barwa, konsystencja i zapach plwociny
 - Zmiany charakteru wydzieliny w przebiegu choroby
 - Ropna, śluzowa i podbarwiona krwią plwocina

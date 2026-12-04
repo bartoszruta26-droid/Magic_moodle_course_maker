@@ -4,7 +4,7 @@
 
 ## 1. Cele i połączenie z poprzednią lekcją
 
-Po tej części uczestnik odróżnia czas obserwacji od czasu początku, kaszel od odchrząkiwania, deklarację „suchy” od ustrukturyzowanej obserwacji oraz sygnał pilności od diagnozy. Potrafi zebrać dane o początku, dynamice, czynnikach towarzyszących, ekspozycjach i wpływie na funkcjonowanie. Wywiad stosuje za [2.1 – zasadami rozmowy](2_1_zasady_prowadzenia_wywiadu.md) i w razie duszności wraca do zasad bezpieczeństwa [2.2](2_2_dusznosc.md). Opis wydzieliny jest tu częścią niezbędną do scharakteryzowania kaszlu; rozszerzone omówienie będzie w 2.4.
+Po tej części uczestnik odróżnia czas obserwacji od czasu początku, kaszel od odchrząkiwania, deklarację „suchy” od ustrukturyzowanej obserwacji oraz sygnał pilności od diagnozy. Potrafi zebrać dane o początku, dynamice, czynnikach towarzyszących, ekspozycjach i wpływie na funkcjonowanie. Wywiad stosuje za [2.1 – zasadami rozmowy](2_1_zasady_prowadzenia_wywiadu.md) i w razie duszności wraca do zasad bezpieczeństwa [2.2](2_2_dusznosc.md). Opis wydzieliny jest tu częścią niezbędną do scharakteryzowania kaszlu; rozszerzone omówienie jest w [2.4 – Odkrztuszanie i plwocina](2_4_odkrztuszanie_i_plwocina.md).
 
 ## 2. Pierwsze pytanie: czy można kontynuować rozmowę?
 
