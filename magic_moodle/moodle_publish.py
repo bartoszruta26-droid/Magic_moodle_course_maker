@@ -92,7 +92,7 @@ def _rewrite_book_asset_urls(html: str, files: list[dict[str, str]]) -> str:
     known = set()
     for item in files:
         folder = item["filepath"].strip("/")
-        known.add(item["filename"] if folder == "assets" else folder + "/" + item["filename"])
+        known.add(folder + "/" + item["filename"])
 
     def rewrite(raw: str) -> str:
         if raw.startswith(("http://", "https://", "//", "data:", "#", "mailto:", "tel:")):

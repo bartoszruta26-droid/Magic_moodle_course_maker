@@ -1538,3 +1538,16 @@ def test_book_assets_reject_symlinks(tmp_path):
         pytest.skip("Symlinks are unavailable on this platform.")
     with pytest.raises(MoodleAPIError, match="dowiązań symbolicznych"):
         _book_assets_payload(activity, '<img src="assets/link.bin">')
+
+
+def test_book_assets_at_root_are_rewritten(tmp_path):
+    from magic_moodle.moodle_publish import _book_assets_payload, _rewrite_book_asset_urls
+
+    activity = tmp_path / "book"
+    assets = activity / "chapters" / "assets"
+    assets.mkdir(parents=True)
+    (assets / "image.svg").write_bytes(b"<svg/>")
+    html = '<img src="assets/image.svg">'
+    files = _book_assets_payload(activity, html)
+    assert files[0]["filepath"] == "/assets/"
+    assert _rewrite_book_asset_urls(html, files) == '<img src="@@PLUGINFILE@@/assets/image.svg">'

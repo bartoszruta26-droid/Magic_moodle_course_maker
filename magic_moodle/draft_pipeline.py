@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 import os
 import re
 import shutil
@@ -55,7 +56,8 @@ def prepare_draft(source: Path, destination: Path, *, short_name: str,
             resource = resource.resolve(strict=True)
             if not resource.is_file() or not 1 <= resource.stat().st_size <= 5 * 1024 * 1024:
                 raise ValueError("Resource must be a regular file of 1 B–5 MiB.")
-            ref = "file-pilot" + resource.suffix.lower()
+            ref = "pilot-files/" + resource.name
+            (section / "pilot-files").mkdir()
             shutil.copyfile(resource, section / ref)
             config["modules"].append({"type": "file", "ref": ref, "name": "Materiał kontrolny"})
         if gift is not None:
@@ -65,6 +67,12 @@ def prepare_draft(source: Path, destination: Path, *, short_name: str,
             text = gift.read_text(encoding="utf-8")
             bank = parse_gift(text)
             errors = validate_question_bank(bank)
+            # The pilot uses additive multi-choice grading, not alternative partially correct single answers.
+            for question in bank.questions:
+                if question.qtype == "multichoice":
+                    positive = sum(answer.fraction for answer in question.answers if answer.fraction > 0)
+                    if not math.isclose(positive, 100.0, abs_tol=0.01):
+                        errors.append(f"{question.name}: positive answer fractions must sum to 100 for the pilot.")
             if errors or not 1 <= len(bank.questions) <= 250:
                 raise ValueError("GIFT validation failed: " + "; ".join(errors))
             quiz = section / "quiz-pilot"

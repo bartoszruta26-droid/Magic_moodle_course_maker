@@ -12,7 +12,7 @@ def fixture(tmp_path):
     (source / "course.md").write_text("## Moduł 1. Pilot\n### 1.1. Test\n", encoding="utf-8")
     (source / "1_1_test.md").write_text("# Test\n\nTreść **kontrolna**.\n", encoding="utf-8")
     gift = source / "questions.gift"
-    gift.write_text("::p1::Dwa plus dwa? {=4 ~5}\n", encoding="utf-8")
+    gift.write_text("::p1::Dwa plus dwa? {=4 ~5}\n::p2::Wybierz A i B {~%50%A ~%50%B ~%0%C}\n", encoding="utf-8")
     resource = source / "fixture.txt"
     resource.write_bytes(b"fixture")
     return source / "course.md", gift, resource
@@ -32,7 +32,11 @@ def test_prepare_hidden_course_book_file_quiz(tmp_path):
     assert plan["course"]["visible"] == 0
     assert all(item["sectionnum"] == 1 for item in plan["activities"])
     assert "kontrolna" in str(plan["activities"])
-    assert (dest / "questions.xml").is_file()
+    from xml.etree import ElementTree as ET
+    questions = ET.parse(dest / "questions.xml").getroot().findall("question[@type='multichoice']")
+    assert len(questions) == 2
+    assert [a.get("fraction") for a in questions[1].findall("answer")] == ["50", "50", "0"]
+    assert next(item for item in plan["activities"] if item["type"] == "file")["filename"] == "fixture.txt"
     with pytest.raises(ValueError, match="Destination"):
         prepare_draft(source, dest, short_name="MM-PILOT-001", category_id=2, source_sha="a" * 40)
 
@@ -46,3 +50,14 @@ def test_failed_preparation_leaves_no_partial_destination(tmp_path):
                       source_sha="a" * 40, gift=gift)
     assert not dest.exists()
     assert not list(tmp_path.glob(".mm-draft-*"))
+
+
+@pytest.mark.parametrize("weights", ["~%50%A ~%0%B", "~%100%A ~%50%B ~%0%C"])
+def test_pilot_rejects_invalid_additive_weights(tmp_path, weights):
+    source, gift, _ = fixture(tmp_path)
+    gift.write_text("::p::Choose {" + weights + "}", encoding="utf-8")
+    dest = tmp_path / "out"
+    with pytest.raises(ValueError, match="fractions must sum to 100"):
+        prepare_draft(source, dest, short_name="MM-PILOT-001", category_id=2,
+                      source_sha="a" * 40, gift=gift)
+    assert not dest.exists()
