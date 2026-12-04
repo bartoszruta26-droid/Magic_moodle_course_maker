@@ -27,3 +27,21 @@
 ~Wyłącznie w punkcie 4.1 tej ChPL#Punkt 4.1 opisuje wskazania, nie zastępuje sekcji interakcji.
 ~W spisie dat indywidualnych wizyt#Daty wizyt nie są źródłem informacji o interakcjach.
 }
+
+::ENDO_08_02_06 Wynik::Czy widoczny wynik dowodzi że został odebrany? {
+=Nie. Dostępność i odbiór to odrębne stany#Notatka ma rozróżniać oba etapy.
+~Tak. Każdy odczyt systemu potwierdza odbiór#Widoczność nie dokumentuje działania osoby.
+~Tak. Brak uwagi oznacza wynik prawidłowy#Nie wyciągamy wniosku klinicznego z braku uwagi.
+}
+
+::ENDO_08_02_07 Odpowiedzialność::Co zapisać jeśli w planie brak odbiorcy wyniku? {
+=Brak potwierdzenia i pytanie do właściwego zespołu#To wskazuje lukę bez domysłu.
+~Nazwisko osoby z ostatniej notatki#To nie dowodzi aktualnego przydziału.
+~Że nie ma potrzeby przekazania wyniku#Nie należy mylić braku informacji z brakiem zadania.
+}
+
+::ENDO_08_02_08 Rozbieżność::Dwie datowane notatki wskazują różne osoby. Jaki jest właściwy krok w ćwiczeniu? {
+=Przekazać oba źródła i poprosić o ustalenie aktualnego przydziału#Zespół może rozstrzygnąć niejasność.
+~Usunąć starszą notatkę#Nie usuwamy śladu rozbieżności.
+~Wybrać osobę o najkrótszym nazwisku#To kryterium nie ma związku z odpowiedzialnością.
+}

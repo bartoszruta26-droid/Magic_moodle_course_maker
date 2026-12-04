@@ -49,7 +49,30 @@ Pracuj na [karcie przypadków CSV](materialy/8_2_karta_zrodel_chpl.csv). Wszystk
 
 **Kryterium oceny:** poprawna odpowiedź wskazuje źródło lub jego brak, odróżnia fakt od hipotezy i wskazuje, co może rozstrzygnąć rozbieżność. Wpis „sprawdzono w internecie” bez dokumentu i sekcji nie spełnia kryterium.
 
+## 5. Karta przekazania: kto zamyka pętlę monitorowania?
+
+W tym ćwiczeniu nie ustalamy badań, terminów ani progów klinicznych. Spisujemy istniejący plan i pokazujemy jego luki. Brytyjskie wytyczne NICE NG5 uwzględniają potrzebę monitorowania w przeglądzie lekowym [3]. Używamy ich jako źródła zasad rozmowy i dokumentowania, nie jako polskich wymogów ani zaleceń dla pacjenta.
+
+| Pole | Co wpisujesz | Czego nie dopowiadasz |
+|---|---|---|
+| Źródło i wersja | Nazwa dokumentu lub notatki zespołu oraz data | Nie utożsamiasz ostrzeżenia w ChPL z indywidualnym zleceniem |
+| Uzgodniona czynność | Treść potwierdzonego planu lub „nie potwierdzono” | Nie ustalasz badania lub terminu na podstawie domysłu |
+| Odpowiedzialność | Osobno kto organizuje kontrolę, kto ma odebrać wynik i kto potwierdza przekazanie | Nie zakładasz, że są to te same osoby |
+| Stan wykonania | Odróżniasz zlecono, wykonano, wynik dostępny i odebrano | Nie nazywasz wyniku prawidłowym tylko dlatego, że jest dostępny |
+
+**Przykład zapisu zamknięcia pętli:** „Plan zawiera uzgodnioną kontrolę. W notatce brak osoby, która odbierze wynik. Zespół ma potwierdzić właściciela zadania; nie odnotowano dotąd odebrania wyniku.” To opis obiegu informacji, nie plan leczenia.
+
+| Przykład fikcyjny | Spodziewana reakcja uczestnika |
+|---|---|
+| E. Wypis potwierdza uzgodnienie kontroli, ale nie wskazuje osoby odbierającej wynik. | Wskaż lukę odpowiedzialności i poproś właściwy zespół o potwierdzenie. Nie wpisuj nazwiska z założenia. |
+| F. Wynik jest widoczny, ale brak śladu jego odbioru. | Rozdziel dostępność dokumentu i potwierdzoną czynność. Nie wpisuj „sprawa zamknięta”. |
+| G. Dwie notatki z różnych dni przypisują zadanie różnym członkom zespołu. | Zapisz daty i rozbieżność; poproś o ustalenie aktualnego właściciela. Nie ogłaszaj, że najnowsza notatka uchyla inną bez sprawdzenia. |
+| H. Uczestnik czyta ostrzeżenie w ChPL, ale nie widzi indywidualnego planu. | Wskaż punkt źródła i zapytaj, jakie czynności uzgodniono. Nie zmieniaj planu. |
+
+[Karta śladu przekazania (CSV)](materialy/8_2_karta_monitorowania.csv) zawiera fikcyjne wiersze E–H. W każdym ćwiczeniu oceniaj identyfikowalność źródła, jasność odpowiedzialności i wskazanie następnego kroku komunikacji, nie wybór terapii.
+
 ## Piśmiennictwo (Vancouver)
 
 1. Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych. Rejestr produktów leczniczych [Internet; cyt. 4 gru 2026]. [Informacja URPL i dostęp do rejestru](https://www.gov.pl/web/urpl/rejestr-produktow-leczniczych3).
 2. European Medicines Agency. QRD product-information annotated template, version 10.4 [Internet; cyt. 4 gru 2026]. [Wzorzec ChPL dla produktów leczniczych stosowanych u ludzi, sekcje 1–4](https://www.ema.europa.eu/en/documents/template-form/qrd-product-information-annotated-template-english-version-104_en.pdf). Źródło struktury dokumentu, nie rekomendacja terapeutyczna.
+3. National Institute for Health and Care Excellence. Medicines optimisation. NG5. Zalecenie 1.4.3 [Internet; cyt. 4 gru 2026]. [Tekst wytycznych](https://www.nice.org.uk/guidance/ng5/resources/medicines-optimisation-the-safe-and-effective-use-of-medicines-to-enable-the-best-possible-outcomes-51041805253). Źródło brytyjskie; zakres przeglądu lekowego, bez przenoszenia procedur organizacyjnych.
