@@ -47,6 +47,33 @@ flowchart TD
 
 **Próba zwrotna:** odbiorca powtarza, z jakiego źródła pochodzi najważniejsza dana, czego jeszcze nie ustalono i kto ma zweryfikować brak. Ćwiczący poprawia zapis, jeżeli odbiorca pomylił rozważanie operacji z jej wyznaczeniem.
 
+
+### 4.1. Przysadka: obraz, ocena hormonalna, widzenie i decyzja
+
+Znalezisko w okolicy siodła wykryte w badaniu nieukierunkowanym na przysadkę to punkt wyjścia, nie wynik rozpoznania ani kwalifikacji do leczenia. Międzynarodowy konsensus Pituitary Society z 2025 r. [5] rozróżnia potrzebę dokładniejszej oceny obrazowej, hormonalnej, wzrokowej i konsultacji. Zalecenia dotyczące tych ścieżek zależą od rodzaju zmiany, objawów i relacji do struktur sąsiednich. Gdy stan się zmienia, a charakter zmiany lub dalsze postępowanie budzi wątpliwości, źródło opisuje rolę wielodyscyplinarnego ośrodka. Poniższe zadanie dotyczy informacji potrzebnych do rozmowy ze specjalistami, nie indywidualnych wskazań, wyboru zabiegu ani schematu badań.
+
+| Obszar | Co zachować w notatce edukacyjnej | Jakiego skrótu myślowego unikać |
+| --- | --- | --- |
+| Obrazowanie | Czy odczytano raport, jak opisano lokalizację i relację do skrzyżowania wzrokowego; czy podano porównanie i do jakiego badania. | „Sąsiaduje”, „styka się” i „uciska” nie są zamienne. Nie rozszerzać opisu bez źródła. |
+| Czynność hormonalna | Które wyniki rzeczywiście są dostępne, czego lekarz nie ocenił i na czym oparto wniosek. | „Nie ma wyniku” nie oznacza „wynik prawidłowy”. Obraz nie rozstrzyga czynności hormonalnej. |
+| Ocena wzrokowa | Oddziel zgłoszenie pacjenta od formalnej oceny, np. wyniku badania pola widzenia, oraz od zapisu radiologa. | Brak zgłaszanych skarg nie jest formalnym badaniem pola widzenia. |
+| Decyzja | Wpisz, kto potwierdził przyjęcie do oceny, czy etap to konsultacja, czy istnieje udokumentowane ustalenie. | „Do omówienia” nie oznacza „kwalifikacja zakończona”. Nie przewiduj decyzji za zespół. |
+
+**Ćwiczenie na danych fikcyjnych:** rozdaj cztery [karty przysadkowe P1–P4](materialy/8_3_przysadka_karty_oceny.csv). W każdym wierszu kursant wybiera jedną obserwację, nazywa jedno ograniczenie i formułuje jedno pytanie do właściwej osoby. Nie uzupełnia brakujących wyników.
+
+| Karta | Materiał do oceny | Oczekiwane rozróżnienie |
+| --- | --- | --- |
+| P1 | Badanie obrazowe wykonano z innego powodu; w raporcie okolicę siodła opisano tylko skrótowo. | Znalezisko i ograniczenie opisu nie przesądzają charakteru zmiany ani jej relacji do skrzyżowania. |
+| P2 | Raport opisuje sąsiedztwo skrzyżowania. Kartę zatytułowano „bez skarg”; brak formalnego wyniku oceny wzrokowej. | Nie zastępować badania pola widzenia deklaracją, że osoba nie zgłasza skarg. |
+| P3 | W materiale kursowym zapisano „ocena hormonalna nie jest dostępna”. Obraz określa zmianę jako stabilną względem poprzedniego badania. | Stabilny opis obrazu nie jest oceną czynności przysadki. |
+| P4 | Zespół potwierdził otrzymanie skierowania. Na liście zadań widnieje „omówić po uzupełnieniu informacji”. | Oddzielić odbiór od decyzji i wskazać kolejny status dokumentacyjny, nie wymyślać wskazania do zabiegu. |
+
+### 4.2. Jak przekazać brak, nie tworząc fałszywej pewności
+
+W próbie zwrotnej odbiorca ma powtórzyć **co wiadomo**, **na czym to oparto** i **czego jeszcze nie rozstrzygnięto**. Jeśli zamiast „nie otrzymałam oceny wzrokowej” powtarza „ocena wzroku prawidłowa”, prośba o uzupełnienie została źle przekazana. Jeśli zamiast „raport opisuje sąsiedztwo” przekazuje „potwierdzono ucisk”, wróć do brzmienia raportu. Przy każdym nieustalonym wniosku zapisz, czy właściwy odbiorca potwierdził dalszą ocenę. Omawiaj wyłącznie powstały zapis i nie prowadź na jego podstawie rzeczywistej kwalifikacji.
+
+Ważne ograniczenie edukacyjne: w ćwiczeniu nie odtwarza się pełnej oceny klinicznej ani nie ustala terminów lub progów operacji. W rzeczywistej opiece nowy lub pogarszający się problem, w tym dotyczący widzenia, zgłasza się właściwemu personelowi według lokalnej ścieżki; nie czeka się na dokończenie arkusza szkoleniowego.
+
 ## 5. Materiały internetowe i piśmiennictwo Vancouver
 
 1. Fassnacht M, Tsagarakis S, Terzolo M, Tabarin A, Sahdev A, Newell-Price J, et al. European Society of Endocrinology clinical practice guidelines on the management of adrenal incidentalomas, in collaboration with the European Network for the Study of Adrenal Tumors. Eur J Endocrinol. 2023;189(1):G1–G42. [doi:10.1093/ejendo/lvad066](https://academic.oup.com/ejendo/article/189/1/G1/7198474). Wytyczne europejskie, EN, odczyt 4 gru 2026. Zadanie: wskaż, które pytanie w karcie A pozostaje bez odpowiedzi po odczycie samego obrazu.
@@ -54,4 +81,6 @@ flowchart TD
 3. World Health Organization. [High 5s Project: correct site surgery fact sheet](https://www.who.int/docs/default-source/patient-safety/high5s/css-fact-sheet.pdf#page=1) [Internet; cyt. 4 gru 2026]. Międzynarodowy materiał o jakości i bezpieczeństwie, EN. Przykład odróżnienia tożsamości, procedury i miejsca; nie zastępuje miejscowej listy kontrolnej.
 4. World Health Organization. [Safe Surgery: tools and resources](https://www.who.int/teams/integrated-health-services/quality-of-care-and-patient-safety/patient-safety-guidance-and-tools/safe-surgery/tool-and-resources) [Internet; cyt. 4 gru 2026]. Oficjalny materiał wdrożeniowy WHO, EN. Zadanie: wyjaśnij, dlaczego sama obecność listy nie zastępuje udokumentowanego uzgodnienia zespołu.
 
-Materiały źródłowe mają alternatywę w postaci polskich kart i opisu diagramu. Nie kopiowano grafik i nie dodano filmu. W dalszej pracy potrzebne są odrębne, źródłowe części dotyczące przysadki, przytarczyc i innych wskazań oraz niezależna recenzja kliniczna i próba importu Moodle.
+5. Fleseriu M, Gurnell M, McCormack A, Fukuoka H, Glezer A, Langlois F, et al. Pituitary incidentaloma: a Pituitary Society international consensus guideline statement. Nat Rev Endocrinol. 2025;21(10):638–655. [doi:10.1038/s41574-025-01134-8](https://doi.org/10.1038/s41574-025-01134-8). Międzynarodowy konsensus, EN; odczyt 4 gru 2026. Zadanie: rozdziel, która część źródła omawia obrazowanie, hormony i ocenę wzrokową, a która dotyczy dalszej decyzji zespołu.
+
+Materiały źródłowe mają alternatywę w postaci polskich kart i opisu diagramu. Nie kopiowano grafik i nie dodano filmu. W dalszej pracy potrzebne są niezależna ocena ćwiczenia dotyczącego przysadki oraz odrębne części o przytarczycach i innych wskazaniach oraz niezależna recenzja kliniczna i próba importu Moodle.
