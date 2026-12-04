@@ -1,6 +1,6 @@
 # 16.9. Badanie chodu i postawy
 
-> **Wersja robocza do rozbudowy i recenzji klinicznej.** Materiał edukacyjny do nadzorowanej stacji lub pracy na opisie. Obejmuje fazy przejścia, warunki prób funkcjonalnych, opis wybranych wzorców i granice trudniejszych prób. Nie jest instrukcją samodzielnych prób po upadku ani kwalifikacją do chodzenia bez pomocy. Kliniczna recenzja, próba w Moodle i rozszerzenie rozdziału pozostają otwarte.
+> **Wersja robocza do niezależnej recenzji klinicznej.** Materiał edukacyjny do nadzorowanej stacji lub pracy na opisie. Obejmuje fazy przejścia, warunki prób funkcjonalnych, opis wybranych wzorców i granice trudniejszych prób. Nie jest instrukcją samodzielnych prób po upadku ani kwalifikacją do chodzenia bez pomocy. Niezależna recenzja, próba w Moodle i szersza kontrola nagrań pozostają otwarte.
 
 ## 16.9.1. Po co dzielić zwykłe przejście na fazy
 
@@ -214,6 +214,33 @@ Gdy obserwujesz większe unoszenie kończyny albo nietypowe ustawienie stopy w f
 
 **Czytanie krytyczne demonstracji Stanford:** zwróć uwagę, czy prowadzący pokazuje cechę ruchu, używa skrótu opisującego zespół czy proponuje interpretację przyczyny. Własny zapis kursanta ma rozróżniać krótkie kroki od narastania częstotliwości kroków i sam wygląd od rozpoznania. Nie powtarzaj wszystkich potocznych analogii z demonstracji. Bez odtwarzacza porównaj terminologię z opisem na stronie wydawcy i tabelą w § 16.9.9.¹⁴
 
+## 16.9.15. Czy różnica należy do osoby, czy do metody pomiaru?
+
+W badaniu wyniku w dwóch terminach trzeba rozdzielić trzy pytania. Po pierwsze, czy pomiary dotyczą **tego samego zadania**, populacji i warunków? Po drugie, czy różnica może wynikać z błędu pomiaru daną metodą? Po trzecie, czy zmiana ma znaczenie dla celu osoby? Dwa wyniki w m/s nie stają się porównywalne przez zapisanie ich w tych samych jednostkach. Zmiana odcinka, polecenia tempa lub momentu startu może dać inną liczbę bez zmiany funkcjonowania. Z kolei brak liczby dla nienadającej się do bezpiecznego przeprowadzenia próby nie oznacza, że nie zmieniło się nic ważnego dla osoby.
+
+Cheng i współpracownicy przeanalizowali badania prób chodu na ograniczonym dystansie po udarze. W przeglądzie odnotowali zróżnicowanie sposobu przeprowadzania pomiaru i oceniali m.in. rzetelność, błąd pomiaru i wrażliwość na zmianę.¹⁵ To źródło do interpretacji badań, nie aktualna polska wytyczna ani uniwersalny próg poprawy dla wszystkich przyczyn zaburzeń chodu. Ustalenie wiarygodnej metody wymaga czegoś więcej niż identycznego nagłówka na formularzu.
+
+### Rzetelność grupy, błąd indywidualny i cel osoby
+
+Rzetelność badana w konkretnej grupie odpowiada na pytanie o powtarzalność pomiaru przy założeniu stabilnych warunków. Wysoka rzetelność opublikowana dla jednej grupy nie potwierdza automatycznie, że dowolna mała różnica u jednej osoby odzwierciedla zmianę. Błąd pomiaru zależy od zastosowanego narzędzia i warunków; nie kopiuj wartości minimalnej wykrywalnej zmiany z badania innej populacji, innego protokołu, innego tempa lub innej organizacji próby. Nie ma powodu wpisywać do stacji jednego uniwersalnego progu.¹⁵
+
+Pytanie o znaczenie zmiany dla osoby jest inne niż pytanie, czy mała różnica przekracza błąd. W ćwiczeniu jedna osoba może zgłosić nową możliwość dojścia do windy z używaną pomocą, choć w porównywalnej stacji mierzonej prędkość zmieniła się nieznacznie. Można to zapisać jako odrębny cel i relację, bez przeczenia wynikom obu źródeł. Przed wnioskiem o skuteczności konkretnej terapii potrzeba danych i odpowiedniego projektu oceny, a nie samych dwóch notatek. Nie obiecuj wyniku, którego protokół nie mierzył.
+
+| Typ problemu | Próba analizy danych | Poprawny komunikat do zespołu |
+|---|---|---|
+| Inny odcinek lub inny punkt włączenia stopera | Zidentyfikuj, jaki ruch faktycznie zmierzono i czym różniła się instrukcja | „Pomiary nie są bezpośrednio porównywalne; każdy opisano z własną metodą”. |
+| Ten sam protokół, brak wiarygodnych danych o błędzie | Zachowaj różnicę surową i wskaż brak właściwej informacji o niepewności | „Widzimy różnicę opisową; jej interpretacja wymaga danych dla tej metody i populacji”. |
+| Poprawa celu codziennego bez porównywalnego pomiaru | Zapisz relację osoby, pomoc i sytuację, której dotyczy | „Osoba zgłasza krótszą drogę bez zatrzymania w domu; nie jest to obserwacja z próby ani jej przelicznik”. |
+| Potrzebna inna pomoc dla bezpieczeństwa | Nie wracaj na siłę do niebezpiecznego wariantu; oddziel warunki | „Nowe wsparcie potrzebne; nie kwalifikuję różnicy jako zmiany przy stałych warunkach”. |
+
+### Próba dokumentacyjna: odtwórz metodykę na papierze
+
+**Przypadek L.** Dwoje obserwatorów opisuje ten sam fikcyjny plik wyników. Oboje wpisują „8 s”, ale pierwszy rozpoczął pomiar na polecenie przed ruszeniem, a drugi po przekroczeniu linii wejścia do części pomiarowej. Rozstrzygnij, co oznacza czas, zanim go przeliczysz. **Klucz:** ustal początek, koniec i dystans, na którym licznik rzeczywiście działał. Gdy nie da się ich sprawdzić, nie wyliczaj wiarygodnej prędkości i nie projektuj powtórki w trudniejszych warunkach.
+
+**Wariant bez stopera:** drugi opis zawiera wyłącznie notatkę o stabilnym przejściu po prostym i zatrzymaniu przy otwieraniu drzwi. Zapis jakościowy jest w tym ćwiczeniu pełnowartościowym wynikiem dla tych dwóch obserwacji. Nie zamieniaj go na liczbę z przypuszczenia. Wywiad o celu osoby i warunkach życia można przy tym zachować, nawet jeśli pomiar jest niepełny.
+
+**Warunek zaliczenia:** uczestnik potrafi w jednym akapicie wskazać metodę, porównywalność, niepewność i związek z celem osoby. Nie podaje progu klinicznego bez podstawy. Prowadzący uznaje poprawny zapis „nie wiemy, czy nastąpiła zmiana mierzona tą metodą”, gdy rzeczywiście brakuje danych. Jeśli pytanie dotyczy przejścia w niestabilnych warunkach, decyzji nie podejmuje się wyłącznie na podstawie cyfry ani ćwiczenia na kartce.
+
 Bank roboczy: [12 pytań GIFT z informacją zwrotną](question-bank/16_09.gift). Pytania dotyczą interpretacji obserwacji, jednostek i decyzji o bezpieczeństwie; nie zastępują kompetencji klinicznych.
 
 ## Materiały audiowizualne i źródła internetowe
@@ -226,7 +253,7 @@ Bank roboczy: [12 pytań GIFT z informacją zwrotną](question-bank/16_09.gift).
 - [Parkinsonian Gait Demonstration](https://neurologicexam.med.utah.edu/adult/html/gait_abnormal.html#05). Rozdziel opis początku, zwykłych kroków i manewru. Wariant tekstowy: drugi wiersz tabeli § 16.9.9, bez odtwarzania manewru.
 - [Ataxic Gait Demonstration](https://neurologicexam.med.utah.edu/adult/html/gait_abnormal.html#07). Szerokość podstawy, tor i rytm opisz jako trzy cechy. Wariant tekstowy: ostatni wiersz tabeli i § 16.9.10.
 
-- [Gaits Examination](https://www.youtube.com/watch?v=FFki8FtaByw), Stanford Medicine 25, YouTube. Zweryfikowano tytuł i kanał w oEmbed oraz zgodność adresu z [publikacją Stanford z tekstem wypowiedzi](https://stanfordmedicine25.stanford.edu/the25/gait.html), 4.12.2026. Didaktyczny materiał USA; angielski tekst wydawcy, niezweryfikowana cała ścieżka audio, odtwarzanie i napisy w odtwarzaczu. Zadanie i polski odpowiednik: § 16.9.14. Nie zalicza się automatycznie do recenzji klinicznej ani nie jest normą bezpieczeństwa; nie kopiowano filmu.¹⁴
+- [Gaits Examination](https://www.youtube.com/watch?v=FFki8FtaByw), Stanford Medicine 25, YouTube. Zweryfikowano tytuł i kanał w oEmbed oraz zgodność adresu z [publikacją Stanford z tekstem wypowiedzi](https://stanfordmedicine25.stanford.edu/the25/gait.html), 4.12.2026. Materiał dydaktyczny USA; angielski tekst wydawcy, niezweryfikowana cała ścieżka audio, odtwarzanie i napisy w odtwarzaczu. Zadanie i polski odpowiednik: § 16.9.14. Nie zalicza się automatycznie do recenzji klinicznej ani nie jest normą bezpieczeństwa; nie kopiowano filmu.¹⁴
 - [Heel and Toe Walking](https://neurologicexam.med.utah.edu/adult/html/gait_normal.html#03) i [Tandem Gait](https://neurologicexam.med.utah.edu/adult/html/gait_normal.html#04), University of Utah, dwie odrębne sekcje z opisem EN.⁴ Zadanie: wskaż różnicę między celem prób na piętach lub palcach a celami próby tandemowej. Zamiast wykonywania prób użyj polskiej tabeli w § 16.9.13. Nie potwierdzono odtwarzania i napisów; linki do wydawcy, bez kopiowania.
 
 ## Bibliografia
@@ -245,3 +272,4 @@ Bank roboczy: [12 pytań GIFT z informacją zwrotną](question-bank/16_09.gift).
 12. World Health Organization. ICF Checklist. Rev. September 2003 [Internet; cyt. 2026 gru 4]. [WHO, czynniki środowiskowe, s. 7](https://www.who.int/docs/default-source/classification/icf/icfchecklist.pdf#page=7).
 13. Bendszus M, Wessig C, Reiners K, Bartsch AJ, Solymosi L, Koltzenburg M. MR imaging in the differential diagnosis of neurogenic foot drop. AJNR Am J Neuroradiol. 2003;24(7):1283–1289. [PubMed](https://pubmed.ncbi.nlm.nih.gov/12917113/). Badanie specjalistycznej grupy, bez ekstrapolacji do przesiewu.
 14. Stanford Medicine 25. Gait Abnormalities; Gaits Examination [Internet; cyt. 2026 gru 4]. [Publikacja i tekst wystąpienia](https://stanfordmedicine25.stanford.edu/the25/gait.html), [YouTube](https://www.youtube.com/watch?v=FFki8FtaByw). Przykłady dydaktyczne, bez traktowania ich jako samodzielnych kryteriów diagnostycznych.
+15. Cheng DKY, Dagenais M, Alsbury-Nealy K, Legasto JM, Scodras S, Aravind G, et al. Distance-limited walk tests post-stroke: a systematic review of measurement properties. NeuroRehabilitation. 2021;48(4):413–439. doi:10.3233/NRE-210026. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33967070/), [errata](https://pubmed.ncbi.nlm.nih.gov/36120794/).

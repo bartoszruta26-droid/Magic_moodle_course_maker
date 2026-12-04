@@ -1274,7 +1274,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.9. Badanie chodu i postawy
 
-- [Lekcja 16.9: początek wersji roboczej](16_9_badanie_chodu_i_postawy.md)
+- [Lekcja 16.9: wersja robocza do recenzji klinicznej](16_9_badanie_chodu_i_postawy.md) · [12 pytań GIFT](question-bank/16_09.gift) · [Karta ćwiczeń CSV](materialy/16_09_odcinek_czas_porownanie.csv)
+- Zakres roboczy: 45 295 znaków, 15 numerowanych sekcji, 2 schematy Mermaid, plansza SVG i 7 materiałów od zweryfikowanych wydawców. Dla filmów potwierdzono publikację lub opisy, nie odtwarzanie ani napisy. Moodle i niezależna recenzja kliniczna otwarte.
 - Obserwacja wstawania i siadania
 - Ocena inicjacji chodu
 - Długość i szerokość kroku
