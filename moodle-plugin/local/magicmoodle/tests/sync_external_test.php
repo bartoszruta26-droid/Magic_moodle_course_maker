@@ -433,4 +433,56 @@ final class local_magicmoodle_sync_external_test extends advanced_testcase {
         $this->assertNull($page2['next_aftercmid']);
         $this->assertSame($page1['site_sha256'], $page2['site_sha256']);
     }
+
+    public function test_snapshot_and_edits_require_course_manageactivities(): void {
+        $course = $this->create_sync_course();
+        $student = $this->getDataGenerator()->create_and_enrol($course, 'student');
+        $this->setUser($student);
+        $context = context_course::instance($course->id);
+        $this->assertFalse(has_capability('moodle/course:manageactivities', $context));
+        $operation = ['action' => 'add-basic', 'section' => 1, 'type' => 'page',
+            'name' => 'Forbidden', 'idnumber' => 'mm-forbidden', 'html' => '<p>Forbidden</p>'];
+        foreach ([
+            function() use ($course) {
+                \local_magicmoodle\external\course_snapshot::execute($course->id);
+            },
+            function() use ($course, $operation) {
+                \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode($operation));
+            },
+        ] as $call) {
+            try {
+                $call();
+                $this->fail('Student must not access the authoring endpoint.');
+            } catch (required_capability_exception $e) {
+                $this->assertInstanceOf(required_capability_exception::class, $e);
+            }
+        }
+        $this->setAdminUser();
+        $snapshot = json_decode(\local_magicmoodle\external\course_snapshot::execute($course->id)['snapshot'], true);
+        $this->assertEmpty($snapshot['activities']);
+    }
+
+    public function test_editingteacher_snapshot_respects_module_capability(): void {
+        global $DB;
+        $course = $this->create_sync_course();
+        $teacher = $this->getDataGenerator()->create_and_enrol($course, 'editingteacher');
+        $created = \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode([
+            'action' => 'add-basic', 'section' => 1, 'type' => 'page',
+            'name' => 'Protected page', 'idnumber' => 'mm-role-test', 'html' => '<p>Protected</p>',
+        ]));
+        $this->setUser($teacher);
+        $context = context_course::instance($course->id);
+        $modulecontext = context_module::instance($created['cmid']);
+        $this->assertTrue(has_capability('moodle/course:manageactivities', $context));
+        $snapshot = json_decode(\local_magicmoodle\external\course_snapshot::execute($course->id)['snapshot'], true);
+        $this->assertSame($created['cmid'], $snapshot['activities'][0]['cmid']);
+        $this->setAdminUser();
+        $roleid = $DB->get_field('role', 'id', ['shortname' => 'editingteacher'], MUST_EXIST);
+        assign_capability('moodle/course:manageactivities', CAP_PROHIBIT, $roleid, $modulecontext->id, true);
+        $this->setUser($teacher);
+        $this->assertTrue(has_capability('moodle/course:manageactivities', $context));
+        $this->assertFalse(has_capability('moodle/course:manageactivities', $modulecontext));
+        $this->expectException(required_capability_exception::class);
+        \local_magicmoodle\external\course_snapshot::execute($course->id);
+    }
 }
