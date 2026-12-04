@@ -149,11 +149,12 @@ class create_activity extends \external_api {
                         if ($params['modname'] === 'page') {
                             $editoroptions = page_get_editor_options($modulecontext);
                             $moduleinfo = file_prepare_standard_editor(
-                                $moduleinfo, 'content', $editoroptions, $modulecontext, 'mod_page', 'content', $moduleinfo->id
+                                $moduleinfo, 'content', $editoroptions, $modulecontext, 'mod_page', 'content', 0
                             );
-                            $moduleinfo->content = $moduleinfo->content_editor;
-                            $moduleinfo->content['text'] = $safecontent;
-                            $moduleinfo->content['format'] = FORMAT_HTML;
+                            $moduleinfo->page = $moduleinfo->content_editor;
+                            $moduleinfo->page['text'] = $safecontent;
+                            $moduleinfo->page['format'] = FORMAT_HTML;
+                            $moduleinfo->content = $safecontent;
                             $moduleinfo->contentformat = FORMAT_HTML;
                         } else if ($params['modname'] === 'label') {
                             $moduleinfo->intro = $safecontent;
@@ -204,11 +205,7 @@ class create_activity extends \external_api {
             $moduleinfo->cmidnumber = $params['idnumber'];
     
             if ($params['modname'] === 'page') {
-                $moduleinfo->content = [
-                    'text' => $safecontent,
-                    'format' => FORMAT_HTML,
-                    'itemid' => file_get_unused_draft_itemid(),
-                ];
+                $moduleinfo->content = $safecontent;
                 $moduleinfo->contentformat = FORMAT_HTML;
                 $moduleinfo->display = RESOURCELIB_DISPLAY_AUTO;
                 $moduleinfo->displayoptions = serialize(['printheading' => 1, 'printintro' => 0]);
