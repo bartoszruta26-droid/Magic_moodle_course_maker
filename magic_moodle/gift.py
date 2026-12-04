@@ -49,6 +49,8 @@ class QuestionBank:
 
 
 _HEADER = re.compile(r"(?m)^\s*::([^\n]*?)::")
+LEGACY_MED10_COURSE = "03-kurs-masazysta-med10"
+_LEGACY_MED10_WEIGHT = re.compile(r"^(0\.5|-0\.25)#[ \t]+(.+)$", re.S)
 _WEIGHT = re.compile(r"^%([+-]?(?:\d+(?:\.\d*)?|\.\d+))%(.*)$", re.S)
 
 
@@ -111,7 +113,7 @@ def _split_feedback(value: str) -> tuple[str, str]:
     return text.strip(), feedback.strip()
 
 
-def _parse_answers(body: str) -> tuple[Answer, ...]:
+def _parse_answers(body: str, *, legacy_med10: bool = False) -> tuple[Answer, ...]:
     markers = list(re.finditer(r"(?<!\\)([=~])", body))
     answers: list[Answer] = []
     for index, marker in enumerate(markers):
@@ -122,16 +124,12 @@ def _parse_answers(body: str) -> tuple[Answer, ...]:
         if weighted:
             fraction = float(weighted.group(1))
             raw = weighted.group(2).strip()
-        else:
-            # Zgodność z historycznymi plikami MED.10: ~0.5#treść oznacza
-            # odpowiedź z wagą 0.5 (czyli 50%) i treścią po znaku #.
-            legacy_weight = re.match(
-                r"^([+-]?(?:\d+(?:\.\d*)?|\.\d+))#\s*(.+)$", raw, re.S
-            )
-            if marker.group(1) == "~" and legacy_weight:
-                fraction = float(legacy_weight.group(1))
-                if -1.0 <= fraction <= 1.0:
-                    fraction *= 100.0
+        elif legacy_med10 and marker.group(1) == "~":
+            # Wygenerowane historyczne pliki MED.10 mają dokładnie te dwie wagi
+            # i odstęp po #. Poza nimi # wprowadza zwykłą informację zwrotną.
+            legacy_weight = _LEGACY_MED10_WEIGHT.match(raw)
+            if legacy_weight:
+                fraction = float(legacy_weight.group(1)) * 100.0
                 raw = legacy_weight.group(2).strip()
         text, feedback = _split_feedback(raw)
         if text:
@@ -139,7 +137,7 @@ def _parse_answers(body: str) -> tuple[Answer, ...]:
     return tuple(answers)
 
 
-def _parse_one(name: str, text: str, body: str, line: int) -> Question:
+def _parse_one(name: str, text: str, body: str, line: int, *, legacy_med10: bool) -> Question:
     if body.strip() == "__CLOZE__":
         return Question(name, "multianswer", text, source_line=line)
     if re.search(r"\{[a-zA-Z][a-zA-Z0-9_]*\}", body) and body.strip().startswith("="):
@@ -204,7 +202,7 @@ def _parse_one(name: str, text: str, body: str, line: int) -> Question:
             values = [part.strip().lstrip("~=# ").strip() for part in raw_answers.split("|")]
             answers = tuple(Answer(value, 100.0) for value in values if value)
         else:
-            answers = _parse_answers(raw_answers)
+            answers = _parse_answers(raw_answers, legacy_med10=legacy_med10)
             if not answers and raw_answers.startswith("#"):
                 value = raw_answers[1:].strip()
                 answers = (Answer(value, 100.0),) if value else ()
@@ -213,7 +211,7 @@ def _parse_one(name: str, text: str, body: str, line: int) -> Question:
     if normalized in {"", "}"}:
         return Question(name, "description", text, source_line=line)
 
-    answers = _parse_answers(normalized)
+    answers = _parse_answers(normalized, legacy_med10=legacy_med10)
     if not answers:
         raise GiftParseError(f"Linia {line}: nie rozpoznano typu pytania ani odpowiedzi.")
     if any("->" in answer.text for answer in answers):
@@ -231,11 +229,18 @@ def _parse_one(name: str, text: str, body: str, line: int) -> Question:
     return Question(name, "multichoice", text, answers, source_line=line)
 
 
-def parse_gift(source: str, *, source_name: str = "<memory>") -> QuestionBank:
+def parse_gift(
+    source: str, *, source_name: str = "<memory>", legacy_med10: bool | None = None,
+) -> QuestionBank:
     """Parsuje GIFT: multichoice, true/false, shortanswer, numerical, matching, essay, description."""
+    if legacy_med10 is None:
+        legacy_med10 = LEGACY_MED10_COURSE in source_name.replace("\\", "/").split("/")
     questions = []
     for name, text, line, body in _extract_questions(_strip_comments(source)):
-        questions.append(_parse_one(name or f"question-{len(questions) + 1}", text, body, line))
+        questions.append(_parse_one(
+            name or f"question-{len(questions) + 1}", text, body, line,
+            legacy_med10=legacy_med10,
+        ))
     return QuestionBank(tuple(questions), source_name)
 
 

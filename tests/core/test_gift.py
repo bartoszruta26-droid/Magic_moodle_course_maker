@@ -194,7 +194,8 @@ def test_parses_legacy_med10_weighted_distractor() -> None:
 =Poprawna
 ~0.5# Częściowo punktowana odpowiedź
 ~ Zwykły dystraktor
-}"""
+}""",
+        source_name="courses/03-kurs-masazysta-med10/sections/01/questions.gift",
     ).questions[0]
     assert question.qtype == "multichoice"
     assert question.answers[1].text == "Częściowo punktowana odpowiedź"
@@ -237,3 +238,44 @@ def test_moodle_xml_rejects_invalid_category():
     bank = parse_gift("::q:: Question? {=Yes ~No}")
     with pytest.raises(ValueError, match="Kategoria Moodle XML"):
         to_moodle_xml(bank, category="")
+
+
+def test_preserves_numeric_distractors_and_feedback_in_single_choice_xml() -> None:
+    bank = parse_gift("""::count:: Ile znaczników zapisano? {
+=9#Zliczono dziewięć.
+~8#To nie jest suma.
+~10#To o jeden za dużo.
+~0.5# Połowa to nie liczba znaczników.
+}""")
+    assert validate_question_bank(bank) == []
+    question = bank.questions[0]
+    assert [(a.text, a.fraction, a.feedback) for a in question.answers] == [
+        ("9", 100, "Zliczono dziewięć."),
+        ("8", 0, "To nie jest suma."),
+        ("10", 0, "To o jeden za dużo."),
+        ("0.5", 0, "Połowa to nie liczba znaczników."),
+    ]
+    root = ET.fromstring(to_moodle_xml(bank))
+    xml_question = root.find("./question[@type='multichoice']")
+    assert xml_question is not None
+    assert xml_question.findtext("single") == "true"
+    assert [(a.findtext("text"), a.attrib["fraction"], a.findtext("feedback/text"))
+            for a in xml_question.findall("answer")] == [
+        (answer.text, str(int(answer.fraction)), answer.feedback)
+        for answer in question.answers
+    ]
+
+
+def test_preserves_explicit_weights_and_legacy_med10_with_space() -> None:
+    question = parse_gift("""::weighted-synthetic:: Wybierz odpowiedzi. {
+~%50%Opcja A#Pierwsza część.
+~%50%Opcja B#Druga część.
+~%-25%Opcja C#Ta nie pasuje.
+~-0.25# Dawny zapis punktacji
+}""", legacy_med10=True).questions[0]
+    assert [(a.text, a.fraction, a.feedback) for a in question.answers] == [
+        ("Opcja A", 50, "Pierwsza część."),
+        ("Opcja B", 50, "Druga część."),
+        ("Opcja C", -25, "Ta nie pasuje."),
+        ("Dawny zapis punktacji", -25, ""),
+    ]

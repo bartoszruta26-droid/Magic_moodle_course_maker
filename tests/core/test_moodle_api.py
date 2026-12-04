@@ -1538,3 +1538,14 @@ def test_book_assets_reject_symlinks(tmp_path):
         pytest.skip("Symlinks are unavailable on this platform.")
     with pytest.raises(MoodleAPIError, match="dowiązań symbolicznych"):
         _book_assets_payload(activity, '<img src="assets/link.bin">')
+
+
+def test_quiz_preflight_preserves_numeric_distractors_in_standard_gift(tmp_path):
+    _sample_quiz_course(tmp_path)
+    gift = "::count:: Ile znaczników? {=121#Tak. ~120#Brakuje jednego.}\n"
+    path = tmp_path / "sections" / "01" / "quiz-01" / "questions.gift"
+    path.write_text(gift, encoding="utf-8")
+    plan = build_publish_plan(load_course(tmp_path), 2)
+    assert not plan.warnings
+    assert plan.activities[0]["questioncount"] == 1
+    assert plan.activities[0]["gift"] == gift

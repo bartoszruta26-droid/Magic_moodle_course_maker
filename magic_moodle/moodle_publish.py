@@ -10,7 +10,7 @@ from dataclasses import dataclass
 from typing import Any
 from urllib.parse import unquote, urlsplit
 
-from .gift import GiftParseError, parse_gift, validate_question_bank
+from .gift import LEGACY_MED10_COURSE, GiftParseError, parse_gift, validate_question_bank
 from .io_utils import atomic_write_text
 from .models import Course
 from .moodle_api import MoodleAPIError, MoodleClient
@@ -243,7 +243,10 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
                     warnings.append(f"Quiz '{activity.name}': plik GIFT przekracza limit 2 MiB.")
                     continue
                 try:
-                    bank = parse_gift(gift_source, source_name=questions_file)
+                    bank = parse_gift(
+                        gift_source, source_name=questions_file,
+                        legacy_med10=course.root.name == LEGACY_MED10_COURSE,
+                    )
                     bank_errors = validate_question_bank(bank)
                 except GiftParseError as exc:
                     warnings.append(f"Quiz '{activity.name}': błąd GIFT: {exc}")
