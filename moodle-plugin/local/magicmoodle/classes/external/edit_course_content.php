@@ -80,7 +80,7 @@ class edit_course_content extends \external_api {
                         throw new \invalid_parameter_exception('Existing chapter ID required.');
                     }
                     $chapter = $DB->get_record('book_chapters', ['id' => $op['chapterid'], 'bookid' => $book->id], '*', MUST_EXIST);
-                    if ((int)$chapter->contentformat !== FORMAT_HTML) {
+                    if ((int)$chapter->contentformat !== (int)FORMAT_HTML) {
                         throw new \invalid_parameter_exception('Non-HTML chapter requires manual conversion.');
                     }
                     $chapter->title = trim($title);

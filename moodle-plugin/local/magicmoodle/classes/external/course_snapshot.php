@@ -20,6 +20,7 @@ class course_snapshot extends \external_api {
     public static function activity($cm) {
         global $DB;
         $modulecontext = \context_module::instance($cm->id);
+        self::validate_context($modulecontext);
         require_capability('moodle/course:manageactivities', $modulecontext);
         $result = ['cmid' => (int)$cm->id, 'instance' => (int)$cm->instance, 'section' => (int)$cm->sectionnum,
             'type' => $cm->modname, 'name' => $cm->name, 'idnumber' => (string)$cm->idnumber,
@@ -32,7 +33,7 @@ class course_snapshot extends \external_api {
                 $result['contentformat'] = (int)($page ? $record->contentformat : $record->introformat);
                 $result['files'] = self::files($modulecontext->id, $page ? 'mod_page' : 'mod_label',
                     $page ? 'content' : 'intro', 0);
-                $result['editable'] = !$result['files'] && $result['contentformat'] === FORMAT_HTML;
+                $result['editable'] = !$result['files'] && $result['contentformat'] === (int)FORMAT_HTML;
             } else if ($cm->modname === 'url') {
                 $result['externalurl'] = $record->externalurl;
                 $result['editable'] = true;
