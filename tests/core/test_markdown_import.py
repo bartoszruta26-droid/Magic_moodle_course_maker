@@ -187,3 +187,49 @@ def test_book_does_not_package_linked_question_banks(tmp_path):
     content = "\n".join(activity.content.values())
     assert "[klucz](#)" in content and "[bank](#)" in content
     assert "(assets/worksheet.csv)" in content
+
+
+def test_setext_h2_and_atx_h2_share_book_boundaries_without_rewriting():
+    source = (
+        "# Wstęp\r\n\r\n"
+        "Pierwsza linia\r\ndruga linia\r\n----------\r\nTreść\r\n\r\n"
+        "### Szczegół\r\nOpis.\r\n\r\n"
+        "## Następny etap ##\r\nPodsumowanie.\r\n"
+    )
+    chapters = split_markdown_chapters(source, "Temat")
+    assert [row[0] for row in chapters] == ["Temat", "Pierwsza linia druga linia", "Następny etap"]
+    assert [row[2] for row in chapters] == [False, True, True]
+    assert "".join(row[1] for row in chapters) == source
+
+
+def test_setext_headings_inside_examples_are_not_book_boundaries():
+    source = (
+        "Tytuł najwyższego poziomu\n=======================\n\n"
+        "```md\nPrzykład w kodzie\n----------------\n```\n\n"
+        "> Przykład w cytacie\n> -------------------\n\n"
+        "Samodzielna reguła:\n\n---\n\n"
+        "Rzeczywista sekcja\n-------------------\nTreść.\n"
+    )
+    chapters = split_markdown_chapters(source, "Temat")
+    assert [row[0] for row in chapters] == ["Temat", "Rzeczywista sekcja"]
+    assert "Przykład w kodzie" in chapters[0][1]
+    assert "Przykład w cytacie" in chapters[0][1]
+    assert "\n\n---\n\n" in chapters[0][1]
+    assert "".join(row[1] for row in chapters) == source
+
+
+def test_import_setext_chapters_survive_load_and_local_json_manifest(tmp_path):
+    from magic_moodle.course_export import course_manifest
+
+    source = _source_tree(tmp_path)
+    lesson = "Wprowadzenie.\n\nPodstawy\n--------\nTreść.\n\n## Powtórzenie\nRaz jeszcze.\n"
+    (source.parent / "1_1_anatomia.md").write_text(lesson, encoding="utf-8")
+    target = tmp_path / "setext-book"
+    report = import_markdown_course(source, target)
+    loaded = load_course(target)
+    activity = loaded.sections[0].activities[0]
+    assert [x["title"] for x in activity.resource["chapters"]] == ["1.1. Anatomia", "Podstawy", "Powtórzenie"]
+    assert "".join(activity.content[x["content_file"]] for x in activity.resource["chapters"]) == lesson
+    book = course_manifest(loaded)["sections"][0]["activities"][0]
+    assert [x["title"] for x in book["resource"]["chapters"]] == ["1.1. Anatomia", "Podstawy", "Powtórzenie"]
+    assert report["missing_topics"][0]["topic"] == "1.2"

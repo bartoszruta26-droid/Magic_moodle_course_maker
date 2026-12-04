@@ -59,17 +59,17 @@ def _source_lines(text: str) -> list[str]:
     return re.split(r"(?<=\n)|(?<=\r)(?!\n)", text)
 
 
-def _top_level_atx_headings(markdown_text: str) -> Iterator[tuple[int, str, str]]:
-    """Yield (source line, marker, title) for real top-level ATX headings."""
+def _top_level_headings(markdown_text: str) -> Iterator[tuple[int, str, str, str]]:
+    """Yield source line, semantic tag, markup and title for top-level headings."""
     tokens = MarkdownIt("commonmark").parse(markdown_text)
     for index, token in enumerate(tokens):
         if (
             token.type == "heading_open"
             and token.level == 0
-            and token.markup.startswith("#")
             and token.map is not None
         ):
-            yield token.map[0], token.markup, tokens[index + 1].content
+            title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", tokens[index + 1].content)
+            yield token.map[0], token.tag, token.markup, title
 
 
 def parse_outline(source: Path) -> tuple[Module, ...]:
@@ -79,7 +79,9 @@ def parse_outline(source: Path) -> tuple[Module, ...]:
     current_module: dict | None = None
 
     outline_lines = _source_lines(outline)
-    for index, marker, _ in _top_level_atx_headings(outline):
+    for index, _, marker, _ in _top_level_headings(outline):
+        if not marker.startswith("#"):
+            continue
         line = outline_lines[index].strip()
         module_match = MODULE_RE.match(line) if marker == "##" else None
         if module_match:
@@ -140,7 +142,8 @@ def parse_outline(source: Path) -> tuple[Module, ...]:
 def split_markdown_chapters(markdown_text: str, root_title: str) -> list[tuple[str, str, bool]]:
     """Dzieli treść na rozdział główny i podrozdziały wyznaczone nagłówkami H2.
 
-    Nagłówki H2 wewnątrz ogrodzonych bloków kodu pozostają zwykłą treścią.
+    Obsługiwane są nagłówki H2 zapisane jako ATX (##) i Setext (podkreślenie).
+    Nagłówki wewnątrz ogrodzonych bloków kodu pozostają zwykłą treścią.
     H3 i niższe poziomy nie dzielą książki, dzięki czemu zachowują hierarchię
     semantyczną wewnątrz podrozdziału. Fragmenty są zapisywane bez przepisywania
     treści; ich konkatenacja jest identyczna z wejściem.
@@ -148,8 +151,8 @@ def split_markdown_chapters(markdown_text: str, root_title: str) -> list[tuple[s
     lines = _source_lines(markdown_text)
     boundaries = [
         (index, title)
-        for index, marker, title in _top_level_atx_headings(markdown_text)
-        if marker == "##" and title
+        for index, tag, _, title in _top_level_headings(markdown_text)
+        if tag == "h2" and title
     ]
     if not boundaries:
         return [(root_title, markdown_text, False)]
