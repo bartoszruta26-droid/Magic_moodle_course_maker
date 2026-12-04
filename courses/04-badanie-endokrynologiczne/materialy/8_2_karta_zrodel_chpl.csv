@@ -1,0 +1,5 @@
+id,scenariusz,brak_do_sprawdzenia,zrodlo,oczekiwana_czynnosc
+A,Dwie postacie o podobnej nazwie,Postać konkretnego produktu,Potwierdzony dokument produktu,Zapisz brak i poproś o potwierdzenie
+B,Ostrzeżenie zapisano jako przeciwwskazanie,Kategoria informacji,ChPL sekcje 4.3 i 4.4,Sprawdź osobne sekcje i popraw opis źródła
+C,Ogólna rekomendacja odnosi się do innej populacji,Populacja i plan,Wytyczne i faktycznie uzgodniony plan,Opisz zakres bez zmiany planu
+D,Wydruk bez oznaczenia wersji,Aktualność dokumentu,Rejestr Produktów Leczniczych,Zapisz źródło i datę sprawdzenia

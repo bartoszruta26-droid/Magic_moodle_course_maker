@@ -943,6 +943,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Pilne postępowanie i monitorowanie
 
 ### 7.8. Ostre stany związane z guzami hormonalnie czynnymi
+- [Rozdział roboczy: rozpoznanie pilności, przekaz i warsztat chronologii](7_8_ostre_stany_zwiazane_z_guzami_hormonalnie_czynnymi.md)
 - Przełom katecholaminowy w guzie chromochłonnym
 - Kryzys nadciśnieniowy o podłożu endokrynnym
 - Ostry zespół rakowiaka
@@ -953,6 +954,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Zasady stabilizacji i pilnego skierowania do ośrodka specjalistycznego
 
 ### 7.9. Ostre powikłania endokrynologiczne w ciąży i połogu
+- [Rozdział roboczy: pilność, granice pojedynczego wyniku i przekaz](7_9_ostre_powiklania_endokrynologiczne_w_ciazy_i_pologu.md)
 - Ciężkie zaburzenia glikemii w ciąży
 - Cukrzycowa kwasica ketonowa w ciąży
 - Przełom tarczycowy w ciąży
@@ -962,6 +964,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Zasady współpracy zespołu położniczego i endokrynologicznego
 
 ### 7.10. Ostre zaburzenia hormonalne u dzieci
+
+- [Rozdział roboczy: pilność i przekaz u dziecka](7_10_ostre_zaburzenia_hormonalne_u_dzieci.md)
 - Hipoglikemia noworodkowa i dziecięca
 - Ostra niewydolność nadnerczy u dziecka
 - Przełom tarczycowy u dziecka
@@ -972,6 +976,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Zasady pilnej konsultacji pediatrycznej i endokrynologicznej
 
 ### 7.11. Bezpieczeństwo, dokumentacja i przekazanie pacjenta
+
+- [Rozdział roboczy: oczekujące wyniki i potwierdzanie przekazu](7_11_bezpieczenstwo_dokumentacja_i_przekazanie_pacjenta.md)
 - Kryteria pilnego wezwania zespołu ratownictwa medycznego
 - Kryteria hospitalizacji i monitorowania
 - Dokumentacja czasu początku objawów i interwencji
@@ -986,6 +992,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 ## Moduł 8. Zintegrowane podejście do leczenia endokrynologicznego
 
 ### 8.1. Wprowadzenie do zintegrowanego leczenia
+
+- [Rozdział roboczy: cele, obciążenie i koordynacja opieki](8_1_wprowadzenie_do_zintegrowanego_leczenia.md)
 - Definicja zintegrowanego podejścia w endokrynologii
 - Rola zespołu interdyscyplinarnego
 - Indywidualizacja terapii
@@ -995,6 +1003,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Ciągłość opieki i koordynacja leczenia
 
 ### 8.2. Farmakoterapia w endokrynologii
+- [Rozdział roboczy: ChPL, monitorowanie, bezpieczeństwo i przykład leków tarczycowych](8_2_farmakoterapia_w_endokrynologii.md)
 - Hormony zastępcze: wskazania i monitorowanie
 - Lewotyroksyna i leczenie niedoczynności tarczycy
 - Leki przeciwtarczycowe

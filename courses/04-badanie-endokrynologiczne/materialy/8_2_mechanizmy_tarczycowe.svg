@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" lang="pl" role="img" aria-labelledby="titre descr">
+<title id="titre">Lewotyroksyna i tiamazol: porównanie mechanizmów</title>
+<desc id="descr">Lewotyroksyna jest syntetycznym T4. Tiamazol ogranicza syntezę nowych hormonów tarczycy. Schemat nie mówi, który lek stosować ani jak go stosować.</desc>
+<rect width="760" height="340" rx="20" fill="#eff4fa"/>
+<text x="30" y="46" font-family="sans-serif" font-size="29" font-weight="700" fill="#142d4a">Ten sam narząd, dwa różne mechanizmy</text>
+<g font-family="sans-serif" fill="#142d4a">
+<rect x="30" y="76" width="337" height="182" rx="12" fill="white" stroke="#396183" stroke-width="2"/>
+<text x="50" y="114" font-size="23" font-weight="700">Lewotyroksyna</text>
+<text x="50" y="156" font-size="20">Syntetyczny T4</text>
+<text x="50" y="189" font-size="18">Może ulegać konwersji do T3</text>
+<text x="50" y="224" font-size="17">Źródło: ChPL 5.1 [6]</text>
+<rect x="393" y="76" width="337" height="182" rx="12" fill="white" stroke="#396183" stroke-width="2"/>
+<text x="413" y="114" font-size="23" font-weight="700">Tiamazol</text>
+<text x="413" y="156" font-size="20">Hamuje syntezę</text>
+<text x="413" y="189" font-size="18">nowych hormonów tarczycy</text>
+<text x="413" y="224" font-size="17">Źródło: ChPL 5.1 [7]</text>
+<text x="30" y="301" font-size="18" font-weight="700">Mechanizm nie rozstrzyga, który lek jest właściwy dla osoby.</text>
+</g>
+</svg>

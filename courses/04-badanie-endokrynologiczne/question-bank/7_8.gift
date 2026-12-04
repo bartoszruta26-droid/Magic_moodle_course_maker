@@ -1,0 +1,71 @@
+::ENDO_07_08_01 Pierwszeństwo::Co jest pierwszą informacją w przekazie karty A? {
+=Nowy ostry ból w klatce i duszność wraz z dostępnym czasem#Pilność wyznacza stan, nie dawna etykieta.
+~Nazwa poradni, gdzie rozpoznano guz#To informacja uzupełniająca.
+~Pełna historia rodzinna#Nie czekaj na nią przy zagrożeniu.
+}
+
+::ENDO_07_08_02 Wcześniejszy guz::Co wnosi karta wypisu z rozpoznaniem PPGL? {
+=Potwierdza odnotowane wcześniejsze rozpoznanie, nie przyczynę dzisiejszego stanu#W przekazie należy oznaczyć źródło i czas.
+~Automatycznie dowodzi przyczyny obecnego bólu#Nowy objaw wymaga różnicowania.
+~Uzasadnia odłożenie oceny do wizyty planowej#Pilność zależy od bieżącego obrazu.
+}
+
+::ENDO_07_08_03 Triada::Co sprawdza triada Whipple’a w diagnostyce dorosłych? {
+=Zgodność epizodu z hipoglikemią, nie jej etiologię#Rozpoznanie insulinoma wymaga odrębnej diagnostyki.
+~Rozpoznaje insulinoma niezależnie od innych danych#Triada nie wskazuje takiej przyczyny.
+~Wyklucza nagłe zagrożenie do czasu zebrania wszystkich elementów#Brak kompletu nie blokuje wezwania pomocy.
+}
+
+::ENDO_07_08_04 Wynik świadka::Jak zapisać glukozę odczytaną przez świadka bez znanej metody i jednostki? {
+=Odnotować relację i brakujące dane#Zapis nie zastępuje potwierdzonego wyniku osocza.
+~Wpisać laboratoryjny wynik z osocza#Tego nie ustalono.
+~Pominąć nową zmianę kontaktu#To bieżący sygnał wymagający przekazu.
+}
+
+::ENDO_07_08_05 Zespół przysadkowy::Co oznacza brak znanego guza przy nagłym bólu głowy i nowym zaburzeniu widzenia? {
+=Nie wyklucza pilnego problemu; przyczynę należy różnicować#Znana historia guza nie jest warunkiem zmiany priorytetu.
+~Wyklucza możliwość stanu nagłego#Bieżące objawy nadal są istotne.
+~Potwierdza przełom z nadmiaru hormonów#Opis nie potwierdza mechanizmu ani etiologii.
+}
+
+::ENDO_07_08_06 Nieustalone źródło::Jak odróżnić brak dokumentacji od zaprzeczenia? {
+=Zapisać, czego nie wiadomo, i oznaczyć źródło tego, co wiadomo#Niewiedzy nie zamienia się w stwierdzenie o braku guza.
+~Wpisać brak guza jako fakt#Brak źródła nie jest wynikiem obrazowania.
+~Wymienić przypuszczenie jako rozpoznanie#W ten sposób ginie poziom pewności.
+}
+
+::ENDO_07_08_07 Pilność a pomiar::Czy przy rozpoznanym zagrożeniu należy czekać na test hormonalny przed przekazem? {
+=Nie, uruchom miejscową procedurę i przekaż dostępne dane#Potwierdzenie etiologii nie poprzedza wezwania pomocy.
+~Tak, do końca wszystkich pomiarów#Mogłoby to opóźnić pomoc.
+~Tak, aż udokumentuje się wywiad rodzinny#Wywiad rodzinny można uzupełnić później.
+}
+
+::ENDO_07_08_08 Zamknięcie pętli::Co wpisać, jeśli łączność zakończyła się przed potwierdzeniem odbioru? {
+=Informację o podjętym przekazie bez potwierdzenia odbioru#Nie utożsamia się próby z przyjęciem kluczowej informacji.
+~Potwierdzony odbiór całego zgłoszenia#Brak dowodu odbioru.
+~Stwierdzenie, że objaw ustąpił#Przerwa łączności nie określa stanu osoby.
+}
+
+::ENDO_07_08_09 Chronologia::Widzisz pogorszenie kontaktu o 14:06. O 14:07 świadek podaje możliwy początek około 13:55. Który zapis jest wierny danym? {
+~Pewny początek o 14:06#To chwila obserwacji, a nie ustalony początek.
+=Obserwacja o 14:06; według relacji uzyskanej o 14:07 początek mógł być około 13:55#Rozdzielono czas zdarzenia, obserwacji i otrzymania relacji.
+~Początek o 13:55 bez zaznaczenia źródła#Relacja zawierała niepewność, której nie wolno usunąć.
+}
+
+::ENDO_07_08_10 Hipoteza::Stary opis wzmiankuje zmianę w nadnerczu, a w fikcyjnej karcie świadek podaje niepotwierdzoną glukozę. Jak uzupełnić przekaz? {
+~Obie informacje dokumentują przełom z PPGL#Sam opis nie potwierdza czynności zmiany ani mechanizmu.
+~Należy wstrzymać zgłoszenie aż do ustalenia przyczyny#Przy rozpoznanym alarmie nie opóźnia się pomocy.
+=Oznaczyć źródła i ograniczenia, bez przypisania etiologii#Dane pomocnicze nie zmieniają obserwowanego stanu w diagnozę.
+}
+
+::ENDO_07_08_11 Odbiór::Odbiorca poprawnie powtórzył alarm i jego niepewne elementy, ale nie potwierdził przejęcia. Co wolno zapisać? {
+=Potwierdzono poprawny odbiór przekazu; brak potwierdzenia przejęcia#Odbiór i odpowiedzialność to różne stany.
+~Przejęcie i wykonanie działań potwierdzone#Na podstawie powtórzenia nie da się ustalić wykonania.
+~Diagnoza potwierdzona przez odbiorcę#Powtórzenie nie sprawdza rozpoznania.
+}
+
+::ENDO_07_08_12 Rozbieżność::Drugi świadek podaje inny czas początku niż pierwszy. Jaki zapis jest właściwy zanim wyjaśni się rozbieżność? {
+~Pierwszą relację usuwa się z dokumentacji ćwiczenia#Usunięcie zaciera ślad i utrudnia interpretację.
+~Początek równa się średniej z dwóch relacji#Średnia nie jest nową obserwacją kliniczną.
+=Zapisuje się oba źródła, moment uzyskania i nieustalony początek#Chronologia i poziom pewności zostają zachowane.
+}
