@@ -192,6 +192,29 @@ Gdy trudności utrzymują się lub wyraźnie ograniczają funkcjonowanie, rozmow
 
 **Sprawdzenie zrozumienia:** „Jak wyjaśni Pan lub Pani, po czym poznać, że rozmowa edukacyjna tu nie wystarcza? Jakie dane można bezpiecznie pominąć?” Zachęć do odpowiedzi własnymi słowami. Na zajęciach użyj [karty fikcyjnych przypadków G–I (CSV)](media/1_13_karta_wsparcia.csv); nie wypełniaj jej danymi użytkowników kursu.
 
+## 1.13.12. Tytoń: rozmowa o dostępie do wsparcia
+
+Nie zakładaj, że osoba musi najpierw osiągnąć określony poziom motywacji, żeby poznać dostępne sposoby pomocy. W fikcyjnej rozmowie poproś o zgodę na temat, zapytaj, czego osoba już próbowała i jakie warunki utrudniały skorzystanie ze wsparcia. Nie interpretuj powrotu do palenia jako cechy charakteru. Zamiast „dlaczego się nie udało?”, zapytaj: „Co wtedy pomagało, a co ograniczało dostęp do pomocy?”.
+
+Wytyczne WHO dotyczące dorosłych opisują wsparcie behawioralne i leczenie farmakologiczne oparte na dowodach [15]. Istnienie tych metod nie daje edukatorowi uprawnień do doboru leków, zmiany terapii ani stosowania zaleceń dla dorosłych u młodzieży. W Polsce źródłem informacji o realnej ścieżce pomocy jest [Poradnia Pomocy Palącym NIO](https://nio.gov.pl/poradnia-pomocy-palacym-38) [16]. W pracy z fikcyjnym przypadkiem uzgodnij sposób kontaktu pasujący do potrzeb osoby i sprawdź, czy umie go odtworzyć własnymi słowami. Nie obiecuj samodzielnego „odtruwania” ani efektu po jednym spotkaniu.
+
+## 1.13.13. Alkohol: komunikat o ryzyku nie jest planem odstawienia
+
+WHO podaje, że nie ma postaci spożycia alkoholu bez ryzyka; poziom ryzyka zależy m.in. od ilości, częstości i kontekstu [17]. Zdanie to nie oznacza, że ryzyko jest identyczne przy każdym spożyciu, ani że da się z niego wyliczyć indywidualne rokowanie. W edukacji odróżniaj komunikat o ryzyku populacyjnym od decyzji konkretnej osoby wymagającej właściwej oceny. Nie przedstawiaj picia alkoholu jako profilaktyki zdrowotnej.
+
+Przy podejrzeniu uzależnienia, wcześniejszych drgawkach po zmianie spożycia albo objawach po ograniczeniu edukator nie układa samodzielnego odstawiania. Nagła zmiana może w tej grupie prowadzić do ciężkiego zespołu odstawiennego [18]. Pierwszym praktycznym krokiem jest skierowanie do oceny medycznej; w bezpośrednim zagrożeniu zdrowia lub życia w Polsce dzwoni się pod 999 lub 112 [14]. Źródło brytyjskie pomaga zrozumieć ryzyko, natomiast aktualną polską ścieżkę kontaktu z poradnią można znaleźć na [mapie KCPU](https://kcpu.gov.pl/mapa/) [19]. Karta nie zaleca kontynuowania picia ani samodzielnego dobierania tempa zmiany.
+
+## 1.13.14. Warsztat: informacja, granica roli i jeden krok
+
+| Fikcyjna sytuacja | Dopuszczalny wniosek | Odpowiedź edukatora i granica |
+|---|---|---|
+| J. Osoba paląca chce rozmawiać, ale po poprzednim nieudanym kontakcie nie chce planować daty. | Mamy zgodę na rozmowę; nie wiemy, czy zdecyduje się na formalne wsparcie. | Pokaż dostępne opcje, np. telefoniczną poradnię. Nie wymagaj deklaracji przed udostępnieniem informacji. |
+| K. Uczestnik interpretuje „brak poziomu bez ryzyka” jako identyczną szkodę w każdej sytuacji. | Pomylił opis obecności ryzyka z jego wielkością. | Wyjaśnij różnicę w dwóch prostych zdaniach i poproś, by ją odtworzył bez obliczania osobistego ryzyka. |
+| L. Osoba mówi o drgawkach przy wcześniejszej próbie samodzielnego odstawienia i chce powtórzyć ją w domu. | Relacja jest ważna dla bezpieczeństwa, ale nie stawia rozpoznania. | Skieruj do oceny medycznej zamiast układać odstawianie. Nie zastępuj leczenia preparatem, treningiem oddechowym ani arkuszem. |
+
+**Ćwiczenie w parach.** Jedna osoba odgrywa przypadek, druga wskazuje odrębnie: co rzeczywiście wie, czego nie może stwierdzić i jaki krok mieści się w jej roli. Prowadzący zalicza ćwiczenie, jeśli uczestnik nie myli braku deklaracji z brakiem gotowości do pomocy, nie zamienia ryzyka populacyjnego w prognozę i nie proponuje planu odstawiania w przypadku L. [Karta ćwiczeń CSV](media/1_13_karta_wsparcia.csv) zawiera trzy wiersze odpowiadające tym scenom.
+
+
 ## Materiały audiowizualne i źródła internetowe
 
 [NCEŻ, Talerz zdrowego żywienia – prosty sposób na to, jak odżywiać się zdrowo każdego dnia](https://www.youtube.com/watch?v=OFDPuf5n6Zw), polski kanał NCEŻ na YouTube, czas 1:34 według karty kanału, metadane sprawdzone 4.12.2026. Odtwarzanie, napisy i licencja niepotwierdzone. Materiał ogólny, nie program żywienia dla osoby z chorobą. **Zadanie:** wskaż jedno zdanie, które zapobiega potraktowaniu grafiki jako diety leczniczej, a potem odegraj przypadek D. Równoważna wersja bez odtwarzacza: [poradnik tekstowy NCEŻ](https://ncez.pzh.gov.pl/abc-zywienia-/zasady-zdrowego-zywienia/talerz-zdrowego-zywienia/) i polska instrukcja z §1.13.6.
@@ -219,3 +242,9 @@ Gdy trudności utrzymują się lub wyraźnie ograniczają funkcjonowanie, rozmow
 14. Pacjent.gov.pl. Pomoc psychiatryczna i leczenie uzależnień [Internet; cyt. 4 gru 2026]. [Polska informacja publiczna](https://pacjent.gov.pl/pomoc-psychiatryczna-i-leczenie-uzaleznien) i [polskie numery w nagłym zagrożeniu](https://pacjent.gov.pl/kiedy-wezwac-karetke).
 
 **Stan:** rozdział roboczy. Do rozbudowy: ocena jakości innych źródeł i interwencji, różne sytuacje uczestników, recenzja merytoryczna i test w Moodle.
+
+15. World Health Organization. WHO clinical treatment guideline for tobacco cessation in adults. Geneva: WHO; 2024 [Internet; cyt. 4 gru 2026]. [Wytyczne dla dorosłych](https://www.who.int/publications/i/item/9789240096431).
+16. Narodowy Instytut Onkologii. Poradnia Pomocy Palącym [Internet; cyt. 4 gru 2026]. [Polska ścieżka dostępu](https://nio.gov.pl/poradnia-pomocy-palacym-38).
+17. World Health Organization. Alcohol: fact sheet [Internet; cyt. 4 gru 2026]. [Informacje o ryzyku populacyjnym](https://www.who.int/news-room/fact-sheets/detail/alcohol/).
+18. National Institute for Health and Care Excellence. Alcohol-use disorders: diagnosis and management of physical complications. CG100 [Internet; cyt. 4 gru 2026]. [Zalecenia dotyczące ryzyka odstawienia](https://www.nice.org.uk/guidance/cg100/chapter/1-Recommendations).
+19. Krajowe Centrum Przeciwdziałania Uzależnieniom. Mapa placówek [Internet; cyt. 4 gru 2026]. [Polska wyszukiwarka pomocy](https://kcpu.gov.pl/mapa/).

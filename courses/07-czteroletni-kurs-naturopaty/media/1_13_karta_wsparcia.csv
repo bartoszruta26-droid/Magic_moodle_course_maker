@@ -2,3 +2,6 @@ id,obserwacja_fikcyjna,zrodlo,granica_wniosku,nastepny_krok
 G,Brak przewidywalnej przerwy podczas dyżuru,Relacja osoby,Brak danych o kondycji psychicznej,Uzgodnij zakres rozmowy i sprawdź opcję organizacyjną
 H,Organizator udostępnia sam poradnik,Deklaracja organizatora,Poradnik nie odpowiada pełnemu badanemu programowi,Sprawdź populację metodę i wynik badania
 I,Coraz częstsza rezygnacja ze zwykłych czynności,Relacja osoby,Brak informacji o przyczynie,Pomóż ułożyć pytanie do konsultacji bez obietnicy efektu
+J,Osoba nie chce ustalać daty rzucenia palenia,Relacja osoby,Brak daty nie przekreśla rozmowy,Pokaż opcje wsparcia bez wymuszania deklaracji
+K,Uczestnik przypisuje identyczne ryzyko każdemu spożyciu,Wniosek uczestnika,Brak poziomu wolnego od ryzyka nie oznacza takiego samego ryzyka,Poproś o wyjaśnienie różnicy własnymi słowami
+L,Wcześniejsze drgawki po próbie odstawienia,Relacja osoby,Wysoka waga dla bezpieczeństwa bez rozpoznania,Skieruj do oceny medycznej bez układania samodzielnego odstawiania
