@@ -101,6 +101,19 @@ Odpowiedź w obu wierszach: pierwszy zapis. W pierwszej parze czas obserwacji ni
 3. **Dla prowadzącego omówienie:** najpierw ustal, w którym momencie uczestnik zmienił cel działania. Potem poproś o jedno zdanie, które powtórzy adresat, i zaproponuj krótką próbę korekcyjną. Oceniając próbę korekcyjną, zapisuj ją osobno, nie kasuj wyniku pierwszej.
 4. **Dla zespołu projektującego:** wypróbuj E.3 i E.4 z dwiema osobami oceniającymi i odnotuj rozbieżności krytyczne przed użyciem w ocenie wysokiej stawki. Proponowane tu reguły nie mają jeszcze walidacji pomiarowej, klinicznej ani potwierdzonego importu do Moodle.
 
+
+### E.5.1. Krótka kalibracja dwóch oceniających
+
+[Dziewięć fikcyjnych śladów kalibracyjnych (CSV)](materialy/zalacznik-e-kalibracja-obserwatorow.csv) służy wyłącznie prowadzącym. Przed pilotażem skopiuj kolumny `id`, `stacja`, `oceniane_pole`, `podano_dane` i `slad_fikcyjny` do osobnej karty bez kolumn z odpowiedziami. Każdy obserwator niezależnie przypisuje kod jednemu, wskazanemu polu. W śladzie V05 nie ocenia się tu wezwania, tylko granicę próby chodu. Nie zapisuj danych osób w pliku wzorcowym.
+
+| Co porównać po pierwszym odczycie | Co zrobić przy rozbieżności |
+|---|---|
+| Czy informacja nie została przekazana, czy została przekazana, lecz uczestnik jej nie uwzględnił? | Zestaw V02 z V03, a następnie S02 z S01. Pierwsze z par sprawdzają brak okazji, drugie reakcję po ujawnieniu. |
+| Czy oba pola krytyczne zostały rozpatrzone oddzielnie? | Porównaj V04 i V05: pilna ścieżka nie zeruje odrębnego ryzyka związanego z próbą chodu. |
+| Czy obserwator ocenia to, co było słyszalne, a nie dopowiada statusu? | Porównaj poprawny zapis nieustalonych danych w S03 z nieuprawnioną pewnością w S04. |
+
+Zapisz osobno decyzje obserwatorów przed wspólną rozmową, ich uzgodnienie i potrzebną zmianę instrukcji. Gdy obserwatorzy nie zgadzają się w polu krytycznym, omów ślad i powtórz próbę na nowym śladzie; nie uśredniaj wyników. Zgodność na dziewięciu fikcyjnych śladach to kontrola instrukcji, nie walidacja skali ani podstawa certyfikacji.
+
 Pytania do samodzielnego przygotowania są w [pliku GIFT](question-bank/zalacznik_e.gift). Nie zastępują obserwacji zachowania na stacji. Uzupełnienia: [karta A](zalacznik_a_karta_badania_neurologicznego.md), [skale B](zalacznik_b_skale_i_narzedzia_kliniczne.md), [alarmy C](zalacznik_c_objawy_alarmowe_w_neurologii.md), [diagnostyka różnicowa D](zalacznik_d_diagnostyka_roznicowa.md).
 
 ## Materiały audiowizualne i źródła internetowe

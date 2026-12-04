@@ -1397,6 +1397,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### Załącznik E. Przypadki kliniczne i scenariusze OSCE
 - [Mapa ośmiu tematów i dwie nowe stacje z kartami ujawniania danych](zalacznik_e_przypadki_kliniczne_i_scenariusze_osce.md)
+- [Próba przekazu do omówienia po stacji (HTML)](materialy/zalacznik-e-proba-przekazu.html)
 - Udar mózgu
 - Zespół parkinsonowski
 - Polineuropatia
