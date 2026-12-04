@@ -1,48 +1,57 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-04T00:30Z",
+  "lastUpdatedUtc": "2026-12-04T01:30Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "96c97894e84348da3ad8d296ad52a6162da3297e",
+  "verifiedContentHead": "b7f30727146a89e54552b982322b9c08133d3d1c",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.39.5-7",
     "budgetMinutes": 30,
-    "giftValidated": 56,
-    "mediaMetadataVerified": 5,
+    "giftUnchangedBaseline": 56,
+    "playbackPartialVerified": [
+      "Vimeo/811698885"
+    ],
+    "mediaMetadataVerified": 3,
     "mediaNewFromMetadata": 2,
-    "mediaPlayback": "not checked",
     "htmlValidatedLessons": [
-      "1.8",
-      "1.9",
-      "1.10",
+      "1.12",
       "2.2"
     ],
-    "svgRendered": 2,
-    "moodleImport": "not run"
+    "svgRendered": 1,
+    "csvValidatedRows": 6,
+    "moodleImport": "not run",
+    "baseline": "f6eff434d114594b4123a12b60b11e68089eb257"
   },
   "next": [
     {
       "id": "KAT-02-02-MEDIA",
       "state": "READY",
-      "work": "2.2 ma cztery bezpośrednie nagrania z potwierdzonymi metadanymi. Gdy możliwe sprawdzić odtwarzanie i napisy, szukać dalszych konkretnych źródeł; dodatki SVG 5/5, nie dublować."
+      "work": "2.2 ma sześć bezpośrednich nagrań z metadanymi. Gdy możliwe sprawdzić rzeczywiste odtwarzanie i napisy; dobrać cztery przydatne tytuły do minimum, bez dublowania wydarzeń i bez rozbudowy samej bibliografii ponad 40."
     },
     {
       "id": "KAT-122-MOODLE",
       "state": "WAITING_FOR_TEST_INSTANCE",
-      "work": "Sprawdzono cztery banki z 56 pytaniami GIFT parserem lokalnym. Potrzebny autoryzowany test importu, renderowanie Mermaid i pełna niezależna recenzja."
+      "work": "Bank 56 pytań niezmieniony. Autoryzowany test importu, renderowanie Mermaid i niezależna recenzja pozostają otwarte."
+    },
+    {
+      "id": "KAT-01-12-MEDIA",
+      "state": "READY",
+      "work": "Vimeo KCS 811698885: początek odtwarza się, tekst angielski dostępny; nie ponawiać samego testu startu. Oceń zgodność napisów według możliwości albo wybierz inne nieweryfikowane nagranie."
     },
     {
       "id": "KAT-01-08-10-MEDIA",
       "state": "READY",
-      "work": "Cztery historyczne identyfikatory sprawdzono, przywrócono tylko materiał UPJPII jako opcję obok tekstu. Zweryfikować odtwarzanie aktualnego zestawu; katalogów, zduplikowanych nagrań i tekstów nie liczyć jako filmów."
+      "work": "Skontroluj istniejące nagrania pod kątem odtwarzania i napisów, bez liczenia katalogów i duplikatów."
     }
   ],
   "commits": [
-    "fe23459f5ab655cdbd44fb51959ca866e0c6185e",
-    "d859f0809e38e3e9e806b380a50af0f0fdfcda1e",
-    "96c97894e84348da3ad8d296ad52a6162da3297e"
+    "d27aa2be77b2e6eb16dcd9b26c19c60519a847dd",
+    "6615addd611dd759b293d8bf69533de714c449dd",
+    "1c565c388f6304360283ee6efd8525718f7d2e53",
+    "44752c6aa6f360698c1d47e37d6f934d675803b5",
+    "b7f30727146a89e54552b982322b9c08133d3d1c"
   ],
   "references": [
     "course.md",
@@ -50,7 +59,7 @@
     "audit/01_08_01_10_audyt.md"
   ],
   "blobs": {
-    "courses/kurs-katechetyczny/02_02_tradycja_apostolska_i_historia_jej_przekazywania.md": "06273052311c37b4b68e66565ed09a4ff92072fa",
+    "courses/kurs-katechetyczny/02_02_tradycja_apostolska_i_historia_jej_przekazywania.md": "015e1891e1eb0f31b6b624024805179b4c9a830b",
     "courses/kurs-katechetyczny/01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md": "535a4ea8b867c003b7f5d72b7543217bb99701df",
     "courses/kurs-katechetyczny/01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md": "0c5ee66a3ae7fee530dc63cb3351dd7a3adde82e",
     "courses/kurs-katechetyczny/01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md": "843140a053f0b6c0889b1f0c684c8ef0987c5404",
@@ -59,7 +68,11 @@
     "courses/kurs-katechetyczny/assets/02_02_justyn_katechizm_emaus.svg": "6f464cb96b73804d72b188ec8215a9fd0d51245c",
     "courses/kurs-katechetyczny/assets/02_02_trzy_kroki_scenariusza.svg": "b93639d426cd3444f58f416481b033c6f3f7d5d3",
     "courses/kurs-katechetyczny/audit/01_08_01_10_audyt.md": "734c0975f1957988781d3c0cb48f5b82d67c1b89",
-    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "8f70bfbaa32686bd977a07d1812a11788e0d8773",
-    "courses/kurs-katechetyczny/course.md": "477a11c0987456dd33847a82fa0de8e0e6db6650"
-  }
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "644fe3f232d7b51e852e637b79335031bca1e7a5",
+    "courses/kurs-katechetyczny/course.md": "341b9e981dc44dd212199ba002e849ba873ccfeb",
+    "courses/kurs-katechetyczny/01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md": "8a9be13611ba38940d234ad65d782bb5e776f833",
+    "courses/kurs-katechetyczny/assets/01_12_test_zmiany_kontaktu.svg": "2e597998969792af5e62a003134b24995f440c74",
+    "courses/kurs-katechetyczny/assets/02_02_karta_porownania_kanonu.csv": "f1b1f9e0ddb28f8f61fc26334be610016f0e13f0"
+  },
+  "operationKey": "KAT-20261204-0130"
 }
