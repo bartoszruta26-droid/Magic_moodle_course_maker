@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-04T20:30:00Z",
+  "lastUpdatedUtc": "2026-12-04T21:30:00Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "61091feea3cdaba0cbbe8d17f5f3f727be9ccb51",
+  "verifiedContentHead": "809e9b27b71de27f4a2d59fb0c938aa0bdbcc91f",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.41.2-1",
     "budgetMinutes": 30,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "019ec852a3d45cbc268b603a85f23455cae3ca48",
-    "baselineCi": "5/5 success on exact 019ec85, previously verified by hourly monitor",
+    "baseline": "11085c560a9797d1e98444412973ef4975bbaa5e",
+    "baselineCi": "5/5 success on exact 11085c560a9797d1e98444412973ef4975bbaa5e; PR #122 merged as baseline only",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
       "2.2": 10,
@@ -29,8 +29,10 @@
       "2.6": "Vatican News xIV64KHQpuo and 3hNjfpskjOs: official metadata and parallel Press Office transcript, no playback, CC or reuse."
     },
     "giftValidatedNew": 3,
-    "giftValidatedBankTotal": 145,
-    "htmlValidatedLessons": [],
+    "giftValidatedBankTotal": 148,
+    "htmlValidatedLessons": [
+      "2.7"
+    ],
     "moodleImport": "not run",
     "quality": {
       "2.3": {
@@ -80,24 +82,30 @@
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
       "2.7": {
-        "chars": 22620,
-        "tables": 9,
-        "mermaid": 2,
-        "svg": 1,
-        "gift": 17,
-        "references": 8,
+        "chars": 27564,
+        "tables": 10,
+        "mermaid": 3,
+        "svg": 2,
+        "gift": 20,
+        "references": 11,
+        "distinctSources": 9,
         "cases": 15,
         "videos": 0,
-        "state": "draft; primary source and case comparisons §5.8; HTML, SVG rendered visually, 17 GIFT→XML; remaining length, media, independent review and Moodle outstanding"
+        "state": "draft; §5.9 source comparison, rendered SVG, 20 GIFT for lesson and 148 entire bank XML validated; new Mermaid statically checked; no Moodle or external review"
       }
     },
-    "contentCi": "not yet confirmed for current SHA"
+    "contentCi": {
+      "sha": "809e9b27b71de27f4a2d59fb0c938aa0bdbcc91f",
+      "total": 0,
+      "success": 0,
+      "state": "no checks reported at checkpoint"
+    }
   },
   "next": [
     {
       "id": "KAT-02-07-DRAFT",
       "state": "READY",
-      "work": "Dodano CCEO 617–626, cztery scenariusze i kartę. Następne: autorskie SVG, zweryfikowane multimedia, niezależna recenzja i Moodle; nie dubluj scenariuszy W9–W12."
+      "work": "§5.9 Mutua Concordia: odróżniono dodanie §3 w kan. 106 i nadanie brzmienia kan. 126. Następne: rozbudowa bez powtórzeń (np. oddzielić przynależność i opiekę z kan. 36–38), integracja dostępnych nagrań, recenzja i Moodle; nie dodawać GIFT tylko dla licznika."
     },
     {
       "id": "KAT-02-06-NEXT",
@@ -112,7 +120,7 @@
     {
       "id": "KAT-122-MOODLE",
       "state": "WAITING_FOR_TEST_INSTANCE",
-      "work": "142 pytania w projekcie banku po dodaniu czterech do 2.7; autoryzowany test Moodle nadal otwarty."
+      "work": "PR #122 scalony; 148 odrębnych pytań na aktualnej gałęzi po scaleniu potwierdzono konwersją XML. Autoryzowany test Moodle i recenzja nadal otwarte."
     },
     {
       "id": "KAT-02-04-MEDIA-REVIEW",
@@ -141,7 +149,9 @@
     }
   ],
   "commits": [
-    "e897d3b1a108799a1ae4ffa56b1eade67e24a0c2"
+    "e897d3b1a108799a1ae4ffa56b1eade67e24a0c2",
+    "f943036040035804925d16ae390e7d6ac63cb4e3",
+    "809e9b27b71de27f4a2d59fb0c938aa0bdbcc91f"
   ],
   "references": [
     "course.md",
@@ -160,7 +170,7 @@
     "courses/kurs-katechetyczny/assets/02_02_trzy_kroki_scenariusza.svg": "b93639d426cd3444f58f416481b033c6f3f7d5d3",
     "courses/kurs-katechetyczny/audit/01_08_01_10_audyt.md": "734c0975f1957988781d3c0cb48f5b82d67c1b89",
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "c119bf8c2aed2be81458adf1311576ac0b2bd8e1",
-    "courses/kurs-katechetyczny/course.md": "8572613b1eed2203a9a183dd54cc790561603935",
+    "courses/kurs-katechetyczny/course.md": "02c9423af21ef0f1153a268c24de02be5a94ea53",
     "courses/kurs-katechetyczny/01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md": "8a9be13611ba38940d234ad65d782bb5e776f833",
     "courses/kurs-katechetyczny/assets/01_12_test_zmiany_kontaktu.svg": "2e597998969792af5e62a003134b24995f440c74",
     "courses/kurs-katechetyczny/assets/02_02_karta_porownania_kanonu.csv": "f1b1f9e0ddb28f8f61fc26334be610016f0e13f0",
@@ -195,13 +205,15 @@
     "courses/kurs-katechetyczny/assets/02_06_karta_kep_synod.csv": "7d1de3d835730c5407706db3707b95e97a359722",
     "courses/kurs-katechetyczny/assets/02_06_posluga_a_zadanie.csv": "5cac29d46b1020b7906341aef4231e570b4e0f1b",
     "courses/kurs-katechetyczny/assets/02_06_luka_i_odeslanie.csv": "622fa1ed6885e77c3864292a7ea3434e58a83155",
-    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "31c0c9575777f5d2dcb7be8729fd25e5005848fe",
+    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "99072fadd5317c81c82b2c62e2d9238dfda4abd8",
     "courses/kurs-katechetyczny/assets/02_07_karta_odczytu_cceo.csv": "2dc932aba7d76a2b3c9dcefbc94d349fc7d2a4be",
-    "courses/kurs-katechetyczny/question-bank/02_07.gift": "0355b8ee09788a411bfc5a98b409359949edaede",
+    "courses/kurs-katechetyczny/question-bank/02_07.gift": "f2e1f35377a31c1914b208e7ec1f918e6cafe8aa",
     "courses/kurs-katechetyczny/assets/02_07_karta_wersji_cceo.csv": "f437f441ccf5b47683399de28ef8cb1533f973a9",
     "courses/kurs-katechetyczny/assets/02_07_karta_dyrektorium_cceo.csv": "a7fb92122867743faabf29d9f4db9771c07288b7",
     "courses/kurs-katechetyczny/assets/02_07_norma_a_pomoc.svg": "7e674aede315033c3cab5db560fe9433a467b83d",
-    "courses/kurs-katechetyczny/assets/02_07_karta_interpretacji.csv": "351d03895c60d8a9f991f288de9d8a5bdedba9ce"
+    "courses/kurs-katechetyczny/assets/02_07_karta_interpretacji.csv": "351d03895c60d8a9f991f288de9d8a5bdedba9ce",
+    "courses/kurs-katechetyczny/assets/02_07_dodanie_a_nowe_brzmienie.svg": "5d1162ae7789327f9d250cde8da767e23f5e3486"
   },
-  "operationKey": "KAT-02-07-WYKLADNIA-20261204T2030Z"
+  "operationKey": "KAT-02-07-MUTUA-CONCORDIA-20261204T2130Z",
+  "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
