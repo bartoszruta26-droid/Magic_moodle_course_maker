@@ -1,6 +1,6 @@
 # 16.8. Praktyczna ocena koordynacji i równowagi
 
-> **Wersja robocza do recenzji klinicznej i próbnego importu w Moodle.** Zakres: priorytet bezpieczeństwa i asekuracja, zadania w podparciu, warunki interpretacji prób stania, pierwsze porównanie ataksji. Zawiera 10 przypadków A–J, 16 pytań i kartę porównywalności; pełna rozbudowa, niezależna recenzja i Moodle pozostają otwarte. Materiał do zajęć z odpowiednim nadzorem, nie do samodzielnych prób po upadku, z objawami alarmowymi lub diagnozowania w domu.
+> **Wersja robocza do recenzji klinicznej i próbnego importu w Moodle.** Zakres: priorytet bezpieczeństwa i asekuracja, zadania w podparciu, warunki interpretacji prób stania, pierwsze porównanie ataksji. Zawiera 12 przypadków A–L, 16 pytań i kartę porównywalności; pełna rozbudowa, niezależna recenzja i Moodle pozostają otwarte. Materiał do zajęć z odpowiednim nadzorem, nie do samodzielnych prób po upadku, z objawami alarmowymi lub diagnozowania w domu.
 
 ## 16.8.1. Cele stacji i przygotowanie
 
@@ -167,6 +167,46 @@ Dobra notatka pozwala następnej osobie ustalić, czy porównywana zmiana mogła
 
 **Klucz:** A daje opis różnicy w tym samym zadaniu fikcyjnym. B opisuje dwa ustawienia różniące się pomocą, nie efekt bez pomocy. C obejmuje jedną obserwację i jedno przerwanie; nie ma podstawy do porównania faz wzrokowych. Nie wprowadzaj brakującego wyniku ani zgadywanego rozpoznania. Dalsza decyzja w rzeczywistej sprawie wymaga odpowiedniego nadzoru i właściwego protokołu.
 
+## 16.8.12. Mechanizm nie jest rozpoznaniem: ruch wielostawowy, czucie i podparcie
+
+Droga palca do celu nie powstaje przez niezależne działanie izolowanego stawu. Zmiana ruchu w barku zmienia obciążenia i warunki ruchu w łokciu, a przewidywanie oraz korekcja tych zależności pomagają utrzymać płynność. Badanie Bastian i współpracowników porównało niewielkie grupy osób z uszkodzeniami móżdżku i osób kontrolnych podczas laboratoryjnych prób sięgania w różnych warunkach tempa. Zaobserwowano m.in. odmienne wielostawowe dostosowanie i różne błędy zasięgu zależnie od zadania.¹² To wynik eksperymentu, nie próg rozpoznania ani rekomendacja do przyspieszania ruchu. Przy bólu, osłabieniu lub braku stabilności dodatkowy wymóg szybkości utrudni porównanie i może być niebezpieczny.
+
+Nieprawidłowości w próbie opisz w takiej kolejności, w jakiej można je zaobserwować. Zacznij od utrzymania pozycji wyjściowej i zrozumienia celu. Dalej rozróżnij początek ruchu, drogę kończyny, relację do celu oraz poprawkę na końcu. Jeżeli widzisz jedynie poprawkę po pierwszym kontakcie lub cel przestawiono, nie wiesz, czy pierwotna trajektoria odpowiadałaby tej samej odległości. Nie nazywaj każdej poprawki „drżeniem”, ani ruchu każdorazowo rozłożonego na etapy „dekompozycją móżdżkową”. W konsensusie dotyczącym zespołu móżdżkowego dysmetria, trudność szybkiego naprzemiennego ruchu i zmiany związane z postawą opisano jako współwystępujące w różnych konfiguracjach, a nie wymagany komplet objawów.¹³
+
+| Faza zadania | Pytanie do notatki | Przykład pomyłki interpretacyjnej |
+|---|---|---|
+| Pozycja, cel i dostępność polecenia | Czy tułów był podparty, czy cel i polecenie zmieniały się między stronami? | „Wszystko identyczne”, chociaż jedna osoba wspierała tułów i prowadziła przedramię |
+| Początek | Czy ruch rozpoczął się z opisanej pozycji i bez dodatkowego podtrzymania? | Przypisanie późnego wykonania uszkodzeniu bez sprawdzenia, czy polecenie usłyszano |
+| Tor | Jak zmieniały się płynność, kierunek, zakres i ewentualne zatrzymania w ruchu? | Opis wyłącznie czasu próby, mimo odmiennego ruchu po stronach |
+| Cel | Czy najbardziej widoczne było niedosięgnięcie, przekroczenie celu czy poprawka po minięciu? | Uznanie sięgnięcia do skróconego dystansu za dowód pełnej koordynacji |
+| Zakończenie | Co zmieniło się po zatrzymaniu i czy powtórzenie zachowało te same warunki? | Łączenie kilku różnie wykonanych powtórzeń w pozornie jednolity wynik |
+
+**Przypadek K: ta sama osoba, inna mechanika.** W pierwszym ustawieniu odległy cel wymagał uniesienia ramienia i zmiany kąta w łokciu, a w drugim cel przesunięto bliżej przy oparciu przedramienia. W drugim ruch jest płynniejszy. Podaj dwie możliwe przyczyny obserwacji, których zapis nie odróżnia. **Klucz:** zmieniły się zarówno geometria zadania, jak i podparcie, możliwy jest też zmieniony wpływ bólu lub zmęczenia. Zapis o lepszej płynności w krótszym, podpartym ruchu jest uzasadniony; wniosek o poprawie móżdżku nie.
+
+### Kiedy porównanie wzroku ma wartość i jakie są jego granice
+
+Postawa nie jest izolowaną funkcją wzroku ani móżdżku. Informacja wzrokowa, przedsionkowa i czuciowa uczestniczą w orientacji, a sprawność ruchowa, ból, środowisko i dostępna podpora wpływają na wykonanie. Dydaktyczny podział móżdżku na funkcjonalne obszary pomaga wyjaśnić, dlaczego występują różne proporcje zaburzeń postawy, ruchu kończyn i innych objawów. Nie uprawnia do przypisania jednostkowego przypadku do jednego obszaru na podstawie pojedynczej próby. Przykład „stanie niestabilne już przy otwartych oczach” jest informacją o wykonaniu w tym warunku; nie jest wskazaniem do zamknięcia oczu ani samodzielnym dowodem na określony zespół.¹³ ¹⁴
+
+~~~mermaid
+flowchart TD
+    O["Obserwacja konkretnego zadania"] --> C["Warunki: pozycja, cel, podparcie, instrukcja"]
+    O --> Z["Zjawisko: faza, strona, powtarzalność"]
+    O --> K["Ograniczenia: ból, czucie, widzenie, zmęczenie"]
+    C --> P{"Czy warunki i zakres można porównać?"}
+    Z --> P
+    K --> P
+    P -->|Tak| W["Opisz różnicę w tym zadaniu; nie rozpoznawaj przyczyny"]
+    P -->|Nie| N["Opisz osobno obserwacje i odroczenia"]
+~~~
+
+**Jak czytać schemat:** gałąź „tak” kończy się opisem wyniku zadania, nie rozpoznaniem. Gałąź „nie” daje pełnowartościową notatkę, nie nakaz wykonywania brakującej próby. Podparcie, komunikację i ryzyko ustala się przed zadaniem.
+
+**Przypadek L: lepsze wykonanie po demonstracji.** Przy pierwszym poleceniu osoba robi długi ruch jednostronny zamiast naprzemiennego. Przy kolejnym prowadzący pokazuje dwa spokojne ruchy, po czym osoba zmienia kierunki płynniej. Zapisz, jaka była zmiana instrukcji. **Klucz:** poprawa po demonstracji zwiększa pewność, że polecenie zostało zrozumiane, ale wynik nie jest porównaniem identycznych prób i nie przesądza o przyczynie pierwszej obserwacji.
+
+### Porównanie przypadków bez przekształcania ćwiczenia w test ryzyka
+
+Prowadzący omawia K i L na opisach, a nie przez nakazywanie szybkich ruchów, trudnej pozycji lub wydłużania dźwigni. Zapisz jedną różnicę między sesjami, jedną możliwą zmienną zakłócającą i jedno bezpieczne pytanie do osoby badanej. Późniejsze badanie chodu i postawy ma własną procedurę: notatka z badania koordynacji wskazuje używaną zwykle pomoc, tolerowaną pozycję i ograniczenia, ale nie może oznaczyć chodu jako zbadanego, jeżeli go nie obserwowano.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Finger-to-nose](https://neurologicexam.med.utah.edu/adult/html/coordination_normal.html#06), University of Utah, indywidualna sekcja demonstracji, opis EN.³ Zidentyfikuj, czym jest cel i co zmienia jego przestawienie. Polski odpowiednik: opis i tabela w 16.8.3. Materiał pokazuje przykład, nie bezpieczny zakres dla każdej osoby.
@@ -198,3 +238,6 @@ W trzech oddzielnych sekcjach sprawdzono tytuły i opisy u wydawcy 4 grudnia 202
 9. World Health Organization. International Classification of Functioning, Disability and Health: ICF [Internet]. Geneva: WHO; 2001 [cyt. 2026 gru 4]. [WHO, funkcje ruchowe](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=107).
 10. World Health Organization. WHO Disability Assessment Schedule 2.0 (WHODAS 2.0) [Internet; cyt. 2026 gru 4]. [WHO](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule).
 11. Larsen PD, Stensaas SS, i współopracownicy. Adult NeuroLogic Exam: Coordination, Abnormal [Internet]. University of Utah i współtwórcy [cyt. 2026 gru 4]. [Demonstracje i opisy wydawcy](https://neurologicexam.med.utah.edu/adult/html/coordination_abnormal.html). [Zasady ponownego użycia](https://neurologicexam.med.utah.edu/adult/html/creative-commons-license.html).
+12. Bastian AJ, Martin TA, Keating JG, Thach WT. Cerebellar ataxia: abnormal control of interaction torques across multiple joints. J Neurophysiol. 1996;76(1):492–509. doi:10.1152/jn.1996.76.1.492. [PubMed](https://pubmed.ncbi.nlm.nih.gov/8836239/). Małe badanie mechanizmu ruchu, nie zalecenie do stacji.
+13. Bodranghien F, Bastian A, Casali C, Hallett M, Louis ED, Manto M, et al. Consensus paper: revisiting the symptoms and signs of cerebellar syndrome. Cerebellum. 2016;15(3):369–391. [PubMed](https://pubmed.ncbi.nlm.nih.gov/26105056/). Konsensus opisujący zespół, nie wytyczna polskiego postępowania.
+14. University of Utah. Adult NeuroLogic Exam: Coordination, Anatomy [Internet; cyt. 2026 gru 4]. [Opracowanie dydaktyczne wydawcy](https://neurologicexam.med.utah.edu/adult/html/coordination_anatomy.html).
