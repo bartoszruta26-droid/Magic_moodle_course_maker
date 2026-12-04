@@ -1,0 +1,29 @@
+::ENDO_08_02_01 Tożsamość produktu::Jak zapisać informację, gdy nazwa jest znana z relacji, ale nie potwierdzono postaci? {
+=Wpisać relację i oznaczyć postać jako niepotwierdzoną#Niepewność dotyczy konkretnego pola i można ustalić jej źródło.
+~Wybrać pierwszą charakterystykę o podobnej nazwie#Podobna nazwa nie rozstrzyga tożsamości produktu.
+~Założyć zgodność postaci, jeśli dokument ma niedawną datę#Aktualność dokumentu i tożsamość produktu to odrębne kwestie.
+}
+
+::ENDO_08_02_02 Ostrzeżenie::W którym punkcie wzorca EMA szuka się specjalnych ostrzeżeń i środków ostrożności? {
+=W punkcie 4.4#Punkt 4.4 dotyczy ostrzeżeń i środków ostrożności.
+~W punkcie 4.3#Punkt 4.3 dotyczy przeciwwskazań.
+~W punkcie 4.8#Punkt 4.8 dotyczy działań niepożądanych.
+}
+
+::ENDO_08_02_03 Dokument i plan::Co potwierdza odnalezienie wskazania w sprawdzonej ChPL? {
+=Status zapisu dla tego produktu w tym dokumencie#To nie rozstrzyga kwalifikacji ani indywidualnego planu.
+~Decyzję o zastosowaniu w indywidualnym przypadku#Odnalezienie zapisu nie zastępuje decyzji uprawnionego zespołu.
+~Fakt, że plan już uzgodniono z pacjentem#Uzgodnienie wymaga własnego udokumentowania.
+}
+
+::ENDO_08_02_04 Aktualność::Co zapisać przy wydruku bez oznaczenia wersji? {
+=Oddzielnie datę sprawdzenia i brak potwierdzenia wersji#Nie wolno utożsamiać daty sprawdzenia z datą rewizji.
+~Datę dzisiejszą jako datę zmiany dokumentu#Data odczytu nie jest datą aktualizacji.
+~Wersję najnowszego dokumentu o podobnej nazwie#Najpierw potwierdza się, którego produktu dotyczy wydruk.
+}
+
+::ENDO_08_02_05 Interakcje::Gdzie sprawdzić, czy dokument omawia interakcję z innym produktem? {
+=W punkcie 4.5 odpowiedniej ChPL#To sekcja interakcji. Sam odczyt nie jest oceną danego przypadku.
+~Wyłącznie w punkcie 4.1 tej ChPL#Punkt 4.1 opisuje wskazania, nie zastępuje sekcji interakcji.
+~W spisie dat indywidualnych wizyt#Daty wizyt nie są źródłem informacji o interakcjach.
+}
