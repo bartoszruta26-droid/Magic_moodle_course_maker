@@ -154,9 +154,38 @@ Kan. 1499 daje regułę czytania prawa: najpierw znaczenie słów w tekście i k
 
 **Próba redakcyjna:** zastąp zdanie „Kościół zmienił przepis, bo nowy komentarz inaczej czyta jego treść” dwiema wersjami. W pierwszej przyznaj, że znasz tylko komentarz autora. W drugiej masz dokument właściwego organu, ale nie potwierdzono formy i zakresu; wypisz, czego brakuje. W obu wersjach pozostaw pytanie o ewentualne skutki prawne otwarte, dopóki nie zweryfikujesz właściwego aktu. [Karta W13–W15 (CSV)](assets/02_07_karta_interpretacji.csv) powtarza trzy kategorie.
 
+### 5.9. Mutua Concordia: kiedy stary tekst kodeksu nie daje pełnej odpowiedzi
+
+W ćwiczeniu z §5.7 rozdzieliliśmy daty dotyczące kodeksu jako całości. Tu sprawdzamy **zmianę dwóch konkretnych kanonów**. Tekst promulgacyjny CCEO zachowuje wartość historyczną. Jeśli pytanie brzmi „co wynika z kan. 106 i 126 po zmianie?”, sam wydruk tego tekstu z 1990 r. nie wystarcza. List apostolski Leona XIV *Mutua Concordia* z 29 sierpnia 2026 r. dodaje §3 do kan. 106 i zmienia kan. 126 [9–10]. Porównujemy akt nowelizujący z pierwotnym kodeksem, a nie z relacją o nim.
+
+| Co sprawdzasz | Co wnosi akt nowelizujący | Czego z tego nie wyprowadzać |
+| --- | --- | --- |
+| Zwołanie synodu, gdy nie dopełniono określonych obowiązków | Art. 1 dodaje kan. 106 §3. Wskazuje biskupa najstarszego święceniami biskupimi spośród mających głos decydujący, a w określonym przypadku kolejnych według starszeństwa. | Nie oznacza starszeństwa wiekiem, dowolnego zastępstwa ani samodzielnego rozstrzygnięcia przez zwołującego. |
+| Rezygnacja i wniosek do patriarchy | Zmieniony kan. 126 §§2–3 odróżnia przyjęcie rezygnacji (z regułą konsultacji i wyjątkiem) od zwrócenia się o rezygnację z przyczyny uznanej przez synod za poważną. | Prośba skierowana do patriarchy nie stwierdza jeszcze opróżnienia stolicy. |
+| Rozpatrzenie usunięcia, gdy nie złożono rezygnacji po prośbie | Kan. 126 §4 przewiduje głosowanie tajne, co najmniej dwie trzecie członków mających głos decydujący, oraz prawo patriarchy do obrony. Przewodniczący informuje papieża; do papieża należy wyrażenie zgody na usunięcie, które powoduje wakat. | Nie myl wyniku głosowania z papieską zgodą ani nie przenoś procedury do innego kodeksu. |
+| Początek obowiązywania zmiany | Akt poleca promulgację w *L’Osservatore Romano* z natychmiastowym wejściem w życie i późniejszą publikację w *Acta Apostolicae Sedis*. | Data aktu i data publikacji w biuletynie prasowym nie zastępują dowodu daty wskazanej promulgacji. |
+
+Pierwsze dwa paragrafy kan. 106 pozostają kontekstem nowego §3; **dodanie** nie jest tym samym, co zastąpienie całego kanonu. Odwrotnie, w odniesieniu do kan. 126 czytamy wszystkie pięć paragrafów w brzmieniu podanym w art. 2, bez dopisywania starej końcówki z tekstu promulgacyjnego. Preambuła wyjaśnia cel i wskazuje analogię do Kościołów arcybiskupich większych, przywołując kan. 152. To nie jest twierdzenie o dyscyplinie wszystkich Kościołów wschodnich ani o prawie Kościołów prawosławnych. W lekcji nie stosujemy aktu do konkretnej osoby lub wspólnoty.
+
+```mermaid
+flowchart TD
+    A["Ustal numer kanonu i pytanie"] --> B["Porównaj tekst promulgacyjny i akt z 2026 r."]
+    B --> C{"Który kanon sprawdzasz?"}
+    C -->|"106"| D["Dodano §3: sprawdź warunki zwołania"]
+    C -->|"126"| E["Nowe §§1–5: odróżnij rezygnację, rozstrzygnięcie i zgodę"]
+    D --> F["Wskaż zakres i źródło zmiany"]
+    E --> F
+```
+
+**Odpowiednik tekstowy.** Po odnalezieniu kanonu w pierwotnym kodeksie sięgnij do aktu z 2026 r. Dla kan. 106 odnajdź dodany §3; dla kan. 126 użyj kompletnego brzmienia z art. 2. W obu przypadkach nazwij właściwy organ i granice zmiany. Przy pytaniu o czas obowiązywania odczytaj postanowienie o promulgacji odrębnie.
+
+**Próba porównawcza dla uczestnika:** w dwóch zdaniach skoryguj opis „w 2026 r. najstarszy wiekiem biskup otrzymał prawo samodzielnego usunięcia patriarchy”. Pierwsze zdanie odnosi się do zwołania i kryterium starszeństwa w kan. 106 §3. Drugie nazywa odrębność głosowania, prawa do obrony i zgody papieskiej w kan. 126 §4. Podaj miejsca w źródle. Nie ustalaj winy, nie przypisuj wakatu sprawie z rzeczywistego życia i nie przytaczaj tej parafrazy jako autentycznej wykładni.
+
+**Materiały źródłowe do pracy:** łaciński i włoski tekst tego samego listu (Stolica Apostolska, [9–10]) zestawiaj w osobnych kolumnach. Wersje językowe nie są dwiema ustawami. Biuletyn Biura Prasowego z 29 sierpnia [11] potwierdza ogłoszenie informacji o akcie w tym kanale, nie zastępuje postanowienia o promulgacji w innym medium. Zadanie nie wymaga filmu; opis tekstowy i oba teksty wystarczają do porównania.
+
 ## 6. Źródła i dalsza praca
 
-1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 39, 41. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
+1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 39, 41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
 2. Sobór Watykański II. [Orientalium Ecclesiarum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). 21 XI 1964, nr 2–3 i 6. Dekret soborowy; wersja angielska serwisu Stolicy Apostolskiej, odczyt 4 XII 2026.
 3. Jan Paweł II. [Przemówienie do uczestników sympozjum „Ius Ecclesiarum – vehiculum caritatis”](https://www.vatican.va/content/john-paul-ii/en/speeches/2001/november/documents/hf_jp-ii_spe_20011123_simposio-corient.html). 23 XI 2001, pkt 1 i 3. Przemówienie o recepcji kodeksu i dialogu ekumenicznym, nie nowe rozporządzenie. Wersja angielska, odczyt 4 XII 2026.
 
@@ -167,4 +196,8 @@ Kan. 1499 daje regułę czytania prawa: najpierw znaczenie słów w tekście i k
 7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuł XV](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–626, tekst łaciński promulgacyjny; odczyt 4 XII 2026. Parafrazy własne.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
-Do dalszej redakcji: dalsze przykłady zmian CCEO oraz rozróżnienia prawa wspólnego i partykularnego, rozwinięcie scen duszpasterskich, recenzja czternastu pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.
+9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
+10. Leone XIV. [Mutua Concordia, wydanie włoskie](https://www.vatican.va/content/leo-xiv/it/apost_letters/documents/20260829-mutua-concordia.html). Ten sam akt, druga wersja językowa; odczyt 4 XII 2026.
+11. Sala Stampa della Santa Sede. [Biuletyn z 29 VIII 2026, B0678](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2026/08/29.html). Kontrola publikacji informacji prasowej, włoski, odczyt 4 XII 2026.
+
+Do dalszej redakcji: dalsze przykłady zmian CCEO oraz rozróżnienia prawa wspólnego i partykularnego, rozwinięcie scen duszpasterskich, recenzja banku pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.
