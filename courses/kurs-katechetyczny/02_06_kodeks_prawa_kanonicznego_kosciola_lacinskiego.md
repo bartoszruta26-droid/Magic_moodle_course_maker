@@ -116,7 +116,7 @@ W kan. 773–780 zadanie troski o katechezę i jej przygotowanie jest rozdzielon
 
 | Sytuacja w fikcyjnym konspekcie | Sprawdź | Zdanie, którego unikaj |
 |---|---|---|
-| Osoba prowadzi spotkanie formacyjne dla grupy. | Jaki ma zakres zadań, w jakim trybie i według jakich zasad? Jeżeli chodzi o ustanowioną posługę katechety, sprawdź odrębnie *Antiquum ministerium* i właściwe normy.⁷ ⁸ | „Każda osoba prowadząca rozmowę automatycznie jest ustanowionym katechetą”. |
+| Osoba prowadzi spotkanie formacyjne dla grupy. | Jaki ma zakres zadań, w jakim trybie i według jakich zasad? Jeżeli chodzi o ustanowioną posługę katechisty, sprawdź odrębnie *Antiquum ministerium* i właściwe normy, w Polsce także dekret KEP opisany niżej.⁷ ⁸ | „Każda osoba prowadząca rozmowę automatycznie jest ustanowionym katechetą”. |
 | Osoba czyta w danej celebracji. | Rozróżnij czasowo wykonywaną funkcję i stałą posługę, por. kan. 230 §2 i §1; ustal warunki w miejscu, w którym odbywa się celebracja.⁶ | „Przeczytanie tekstu w jednym dniu jest dokumentem ustanowienia”. |
 | Osoba chce sprawdzić warunki ustanowienia stałego lektora lub akolity. | Kan. 230 §1 w wersji po *Spiritus Domini*, przepisany obrzęd oraz dekret konferencji o wieku i przymiotach. Przykładowe źródło terytorialne: [KEP, promulgacja i wejście w życie](https://episkopat.pl/doc/217546.Wchodzi-w-zycie-dekret-ogolny-Konferencji-Episkopatu-Polski) i tekst dekretu w *Aktach KEP*.⁶ ⁹ | „Próg z jednej konferencji obowiązuje we wszystkich krajach albo stanowi zasadę dopuszczenia do każdego czytania”. |
 | Autor powołuje się na obrzęd ustanowienia, aby określać go jako święcenia. | Źródłowo rozróżnij ustanowione posługi świeckich i posługę wynikającą z sakramentu święceń. Tekst *Spiritus Domini* przedstawia to rozróżnienie.⁶ | „Podobny ceremoniał dowodzi tożsamości skutku”. |
@@ -129,7 +129,25 @@ W kan. 773–780 zadanie troski o katechezę i jej przygotowanie jest rozdzielon
 
 **Ćwiczenie E – źródło a relacja.** Weź dokument z 10 maja 2021 r. i komunikat o przedstawieniu go 11 maja 2021 r. W kolumnie „stanowi” wskaż, gdzie papież ustanawia posługę katechety. W kolumnie „objaśnia” odnotuj, która wypowiedź na konferencji ma charakter prezentacji. Dat obu wydarzeń nie podawaj zamiennie.⁷ ¹¹
 
-[GIFT do pierwszej części lekcji](question-bank/02_06.gift) obejmuje sześć pytań dla tego warsztatu. Bank nie zastępuje napisania karty cytatu i nie jest pełnym egzaminem dla całej lekcji.
+[GIFT](question-bank/02_06.gift) zawiera 20 pytań dla całej lekcji; pierwszych sześć można wykorzystać w warsztacie wprowadzającym. Bank nie zastępuje napisania karty cytatu i nie jest pełnym egzaminem dla całej lekcji.
+
+#### 4.2.1. Polska: stała posługa katechisty po dekrecie KEP z 2026 r.
+
+W odniesieniu do ustanowionej posługi używamy nazwy **katechista**, zgodnie z tytułem dekretu ogólnego KEP. Nie oznacza to, że każdy katecheta, nauczyciel religii, wychowawca grupy lub wolontariusz jest ustanowionym katechistą. *Antiquum ministerium* pozostaje źródłem ustanowienia posługi w Kościele; polski dekret dotyczy wymagań dla kandydatów do jej stałej formy w Polsce [7,23–24]. Inne państwo lub inny kontekst kościelny to osobne pytanie.
+
+| Co odczytujemy w polskim akcie | Jak tego użyć na zajęciach | Czego z tego nie wyprowadzać |
+|---|---|---|
+| Ukończone 25 lat, przyjęte bierzmowanie oraz dobra opinia duszpasterzy i świeckich | Zidentyfikuj warunki zapisane w tekście, odrębnie od opisu czyjejś aktywności. | Spełnienie pojedynczego warunku daje prawo do ustanowienia. |
+| Formacja ludzka, intelektualna, duchowa i praktyczna; ciągłość po ustanowieniu | Przypisz przykładowy efekt uczenia się do właściwego wymiaru, bez fikcyjnego dokumentowania formacji. | Kwestionariusz, sprawdzian lub dowolny kurs online zastępują formację. |
+| Modele przygotowania mogą się łączyć: akademicki, diecezjalny i parafialny | Oddziel model organizacyjny od modułów biblijno-teologicznego, specjalistycznego i praktycznego. | Każdy kandydat musi kończyć trzy odrębne szkoły albo każdy sam wybiera zakres uprawnień. |
+| Praktyka pod opieką i uwzględnienie ochrony małoletnich | W konspekcie symulacji wskaż opiekuna i właściwą procedurę organizatora. | Ten rozdział zastępuje obowiązujące przepisy państwowe i procedury kościelne. |
+| Zakres po ustanowieniu obejmuje m.in. świadectwo, mistagogię i towarzyszenie | Przy ćwiczeniu formacyjnym nazwij, kto zleca zadanie i komu służy zajęcie. | Pomoc w przygotowaniu sakramentalnym jest udzielaniem sakramentu lub zastępuje inne kompetencje. |
+
+**Przykład dydaktyczny: przygotowanie do małżeństwa.** W konspekcie spotkania rozdziel prowadzenie uzgodnionego zadania katechetycznego, odpowiedzialność za całą ścieżkę przygotowania, rozmowę kanoniczno-duszpasterską i właściwe czynności związane z celebracją. Polski akt wymienia katechezę przedmałżeńską wśród działań katechistów [24, str. 3 PDF]. Nie wynika z tego samodzielna kompetencja do weryfikacji zdolności do zawarcia małżeństwa lub przyjęcia zgody małżeńskiej. Zob. osobne źródło sprawy narzeczonych w §4.5.
+
+**Metryka aktu i precyzja dowodu.** Dekret promulgacji ogłoszono 26 sierpnia 2026 r. Wskazuje on pismo Dykasterii ds. Biskupów z 30 lipca 2026 r. udzielające *recognitio* i wyznacza wejście w życie na **18 września 2026 r.** Posłuż się stroną KEP, aby potwierdzić metrykę, oraz właściwym tekstem w *Aktach KEP nr 38/2026*, aby odczytać wymagania [23–24]. Nie rozstrzygaj w tym ćwiczeniu rozbieżności: uzasadnienie dekretu promulgacyjnego wymienia 12 marca, a wstęp tekstu dekretu ogólnego w udostępnionym PDF podaje 10 marca 2026 r., w ramach tego samego 404. Zebrania Plenarnego. Zapisz oba wskazania z nazwą dokumentu; niewyjaśniona różnica nie upoważnia do przesuwania potwierdzonej daty wejścia w życie ani do oceniania ważności aktu.
+
+**Ćwiczenie ze źródłem, bez danych kandydatów:** przygotuj reklamę przykładowego kursu tak, żeby nie obiecywała ustanowienia po zaliczeniu. Podaj, czego uczy program, czego nie zatwierdza i gdzie osoba może ustalić właściwą ścieżkę formacji. Następnie odszukaj w PDF część o formacji stałej i wytłumacz własnymi słowami, dlaczego samo zaświadczenie z kursu nie przesądza o ustanowieniu.
 
 ### 4.3. Kiedy nie wystarcza sam KPK: prawo dotyczące liturgii
 
@@ -280,5 +298,8 @@ Poniższe rekordy są krótkimi zadaniami na zastosowanie kryteriów, nie rzeczy
 
 21. Stolica Apostolska. Kodeks prawa kanonicznego, księga I, kan. 11–13, 20–21 [Internet; cyt. 4 gru 2026]. [Tekst łaciński](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberI_la.html); [wersja francuska do porównania §12.3](https://www.vatican.va/archive/cod-iuris-canonici/fra/documents/cic_libro1_cann7-22_fr.html).
 22. Stolica Apostolska. Kodeks prawa kanonicznego, księga I, kan. 100 i 102 [Internet; cyt. 4 gru 2026]. [Status osoby i zamieszkanie kanoniczne](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann96-123_en.html).
+
+23. Konferencja Episkopatu Polski. Dekret promulgacji Dekretu ogólnego w sprawie wymagań stawianych kandydującym do stałej posługi katechisty. SEP D/2.7.6-28, 26 sie 2026 [Internet; cyt. 4 gru 2026]. [Urzędowa publikacja KEP](https://episkopat.pl/doc_pr/251525.Dekret-Ogolny-Konferencji-Episkopatu-Polski-w-sprawie-wymagan).
+24. Konferencja Episkopatu Polski. Dekret ogólny w sprawie wymagań stawianych kandydującym do stałej posługi katechisty. Akta KEP nr 38/2026 [Internet; cyt. 4 gru 2026]. [Tekst aktu w PDF podlinkowanym przez KEP](https://opoka.org.pl/files/26.bkt/08/25/13/657938_kIb8_ga_Katechisty_AktaKEP38_2026.pdf#page=2).
 
 **Stan lekcji:** szkic warsztatu z chronologii, interpretacji i rozpoznawania źródeł liturgicznych. Dodano warsztat norm partykularnych i cztery przypadki L–O. Dodano warsztat adresata, terytorium i zmiany prawa oraz trzy rekordy R1–R3. Kolejno do opracowania: przykłady z jednolitego repozytorium aktów diecezjalnych i dalsze materiały dostępnościowe. Przed zamknięciem: niezależna redakcja merytoryczna oraz kontrola Moodle.
