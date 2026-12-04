@@ -1,0 +1,23 @@
+::PUL_03_03_01::U dorosłej osoby widzisz jedynie prawą stronę klatki. Co można zapisać? {
+=Nie oceniono lewej strony i nie można porównać ruchu#Brak widoku nie jest wynikiem pomiaru.
+~Ruch obu stron jest symetryczny#Nie porównano obu stron.
+~Lewa strona się nie porusza#Nie zaobserwowano jej w ogóle.
+}
+
+::PUL_03_03_02::W fikcyjnej karcie zarys jest nierówny ale podczas oddechu obie strony poruszają się podobnie. Jaki opis jest uzasadniony? {
+=Oddzielny zapis zarysu i ruchu w warunkach obserwacji#To różne cechy i nie zastępują się nawzajem.
+~Stwierdzenie rozpoznania na podstawie zarysu#Jedna cecha oglądania nie rozstrzyga przyczyny.
+~Usunięcie obserwacji ruchu bo zarys jest nierówny#Dane nie przeczą sobie automatycznie.
+}
+
+::PUL_03_03_03::W trakcie fikcyjnej próby nagle nasila się duszność i pogarsza kontakt. Co ma pierwszeństwo? {
+=Przerwanie obserwacji i uruchomienie właściwej pomocy zgodnie z rolą#Nie czekamy na uzupełnienie tabeli.
+~Odgadnięcie przyczyny z widocznego ruchu#Nie jest to warunek przekazania.
+~Odsłonięcie całej klatki dla kompletnego zapisu#Nie powinno opóźniać pomocy.
+}
+
+::PUL_03_03_04::Bliznę opisano w poprzednim raporcie ale w obecnej próbie obszar jest zakryty. Co uczciwie zapiszesz? {
+=Opis z poprzedniego raportu i brak dzisiejszej obserwacji tego miejsca#Czas i źródło opisują co rzeczywiście wiadomo.
+~Oceniono tę samą bliznę dzisiaj#Tego miejsca nie widziano.
+~Dopisano rodzaj i datę dawnego zabiegu#Bez źródła nie można tego ustalić.
+}

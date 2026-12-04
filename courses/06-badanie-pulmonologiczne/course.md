@@ -133,6 +133,7 @@
 - Pulsoksymetria i interpretacja SpO2
 - Ograniczenia pulsoksymetrii i czynniki zakłócające pomiar
 ### 3.3. Oglądanie klatki piersiowej
+- [Rozdział roboczy: zarys, ruch i warunki obserwacji](3_3_ogladanie_klatki_piersiowej.md)
 - Kształt, symetria i deformacje klatki piersiowej
 - Tor oddychania i ruchomość obu połówek klatki
 - Ruch paradoksalny i zaciąganie przestrzeni międzyżebrowych
