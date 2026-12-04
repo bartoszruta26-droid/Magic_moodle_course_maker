@@ -80,3 +80,69 @@ Schemat jest narzędziem czytania, nie sposobem samodzielnego stanowienia prawa.
 
 Gazetka parafialna pisze „biskupi na soborze przyjęli dokument; od jutra wszędzie obowiązuje przedstawione w nim rozwiązanie”. Uczestnik znajduje w relacji datę głosowania i numer fragmentu, ale brak wydania źródłowego oraz miejsca promulgacji. Właściwa reakcja to wstrzymać zdanie o obowiązku, rozdzielić chronologię i poprosić o dokument wydany przez uprawnionego wydawcę. Kiedy akt zostanie odnaleziony, nie przeskakujemy od akceptacji tekstu do przypisania natychmiastowej reguły wszystkim Kościołom i miejscom. Poprawiona nota ćwiczebna: „Uczestnicy zaakceptowali projekt w podanej relacji. Obowiązywanie i adresaci mają zostać sprawdzeni w promulgowanym tekście; na razie nie publikujemy tego jako normy”. Nie wolno dopisać zmyślonego dnia promulgacji, aby zachować termin gazetki.
 
+## 4. Jak czytać gatunek i numer fragmentu
+
+### 4.1. Konstytucja, dekret, deklaracja i dokument to nie cztery poziomy mechanicznej skali
+
+Archiwum Stolicy Apostolskiej grupuje dokumenty Soboru Watykańskiego II według gatunku.⁴ Konstytucja rozwija obszerną naukę lub podstawowe zasady w danym obszarze; dekret określa naukę i kierunki działania w konkretniejszym zakresie; deklaracja zajmuje stanowisko w sprawie określonej kwestii. Tych opisów nie używamy jako algorytmu, który bez lektury wyprowadza wiążącą rangę każdego zdania. W dokumencie istotne mogą być zarazem zdania o wierze, wypowiedzi o porządku, obserwacje o świecie, zachęta duszpasterska i rozwiązania pozostawione właściwemu wykonawcy. Twierdzenie „ponieważ tekst nazwano deklaracją, nic w nim nie wiąże” jest równie nierzetelne jak „ponieważ tekst nosi nazwę konstytucji, każdy opis historyczny jest dogmatem”.²⁻⁴
+
+### 4.2. Cztery konstytucje Soboru Watykańskiego II jako mapa pytań
+
+| Dokument | Przykładowy numer i pytanie dydaktyczne | Czego fragment nie ustala sam przez się |
+|---|---|---|
+| *Sacrosanctum Concilium*, konstytucja o liturgii | 14: czym jest formacja do pełnego, świadomego i czynnego udziału; 22: kto odpowiada za regulację liturgii | Prawo prowadzącego do zmiany obrzędu według uznania |
+| *Lumen gentium*, konstytucja dogmatyczna o Kościele | 22 i 25: jaki związek kolegium i jego głowy, kogo dotyczy nauczanie i jakie warunki są istotne | Że wszystkie wypowiedzi każdego biskupa są nieomylne |
+| *Dei Verbum*, konstytucja dogmatyczna o Objawieniu Bożym | 8 i 10: zależność między Tradycją, Pismem i służebną funkcją urzędu nauczycielskiego | Że dany dokument tworzy nowy depozyt wiary obok Pisma i Tradycji |
+| *Gaudium et spes*, konstytucja duszpasterska o Kościele w świecie współczesnym | 1 i 43: odpowiedzialność chrześcijan w świecie, różne rozwiązania konkretnej sprawy | Że rada konkretnej osoby lub jedno rozwiązanie organizacyjne stało się jedyną dopuszczalną decyzją |
+
+Użyj tych czterech tytułów jako punktów na mapie, nie jako materiału do mechanicznego przepytywania z kolejności. Gdy ktoś przedstawia formatowanie materiału liturgicznego jako konieczność soborową, poproś o odczyt konkretnego numeru. Gdy rozmawiamy o doświadczeniu społecznym, wskaż, w którym miejscu dokument odnosi się do zasad, a gdzie potrzeba wiedzy o lokalnym stanie faktycznym. Liturgiczny przykład z § 4.4 pokazuje, że udział uczestnika nie jest tym samym co uprawnienie do zmiany formy celebracji.⁴⁻⁷
+
+### 4.3. Dekret o biskupach i deklaracja o wolności religijnej
+
+W *Christus Dominus* 11–14 Sobór opisuje zadanie biskupa wobec Kościoła partykularnego, głoszenie i troskę o formację katechetów.⁸ Uczestnik ma znaleźć podmiot i cel; nie przypisuje ustalenia metody dowolnej osobie odpowiedzialnej za szkolenie. W *Dignitatis humanae* 1–2 chodzi o wolność od przymusu w sprawach religijnych w życiu społecznym, opartą na godności osoby i wykonywaną w należnych granicach. Deklaracja nie usuwa obowiązku poszukiwania prawdy ani nie daje prowadzącym prawa wydobywania wyznań z uczestników kursu. Nr 10 wiąże przyjęcie wiary z wolnością odpowiedzi.⁹ Na zajęciach podaj przykład rzetelnej propozycji: „Możesz porównać teksty i powiedzieć, dlaczego cytat został użyty w taki sposób; nie potrzebujemy Twojego prywatnego wyznania, żeby ocenić umiejętność czytania źródła”.
+
+### 4.4. Przypadek drugi: czynny udział nie jest mandatem do zmiany obrzędu
+
+Katecheta widzi w *Sacrosanctum Concilium* 14 troskę o uczestnictwo i w dobrej wierze uznaje, że może samodzielnie zmienić tekst obrzędu, żeby grupa „bardziej uczestniczyła”. Wpierw odczytaj nr 14 i 22, następnie zapisz oddzielnie: cel formacyjny, kompetencję do regulowania liturgii i dopuszczalne przygotowanie katechetyczne. Art. 22 wskazuje właściwą władzę i wyklucza samowolne dodawanie, ujmowanie oraz zmienianie liturgii.⁵ Nie oceniamy na tej podstawie konkretnych ksiąg, formacji w innym rycie ani realnej władzy osoby z parafii. W fikcyjnym rozwiązaniu grupa przygotowuje objaśnienia czytań i dobrowolne ćwiczenie rozumienia, a ewentualne pytanie o praktykę liturgiczną kieruje do właściwych osób z podaniem normy i dokumentu. Jeśli uczestnik nie chce opisywać osobistej praktyki, wciąż może wykonać zadanie na tekście.
+
+## 5. Nicea: wydarzenie, wyznanie i późniejsze odczytanie
+
+### 5.1. Sobór i wyznanie z 325 r.
+
+W Nicei w 325 r. Kościół podjął pytanie o prawdziwe Bóstwo Syna i wyraził je przez sformułowanie o współistotności z Ojcem. W odczytaniu katolickim nie chodzi o ustanowienie nowego Boga lub niezależnego Objawienia, lecz o wierne wyrażenie treści wiary w języku odpowiadającym sporowi. Współczesny list apostolski Leona XIV *In unitate fidei* i dokument Międzynarodowej Komisji Teologicznej z roku jubileuszowego pokazują aktualną recepcję, ale nie są tą samą rzeczą co grecki tekst soborowy z IV w.¹⁰⁻¹¹ W przypadku nauki o Trójcy nie używaj analogii, która przypadkowo wprowadza podział Boga na części albo przedstawia Ojca i Syna jako jedną osobę pod dwiema nazwami tylko po to, aby łatwo zapamiętać termin.
+
+Symbolu nicejskiego z 325 r. nie należy bez sprawdzenia utożsamiać słowo w słowo z liturgicznym tekstem nicejsko-konstantynopolitańskim. Katechizm, nr 195, wiąże ten drugi z pierwszymi dwoma soborami powszechnymi (325 i 381) i wskazuje jego znaczenie dla wspólnego dziedzictwa Wschodu i Zachodu; to nie twierdzenie o identyczności wszystkich przekładów i zachodnich dopowiedzeń liturgicznych.¹² Zachowujemy różnicę między nakreśleniem historii, objaśnieniem słów wiary i odczytaniem właściwej wersji liturgicznej. W kursie nie zmieniamy tekstów liturgicznych.
+
+### 5.2. Czytanie warstwowe: 325, późniejszy tekst i XXI wiek
+
+| Warstwa | Co odnotować | Czego nie przypisywać tej warstwie |
+|---|---|---|
+| Sobór nicejski z 325 r. | Nazwa, miejsce, data i fragment wyznania przywoływany w źródłach | Całej późniejszej liturgicznej księgi ani komentarza z 2025 r. |
+| Recepcja po 381 r. | Powiązanie późniejszej postaci wyznania z pierwszymi dwoma soborami w KKK 195 | Twierdzenia, że obie formy są identycznym stenogramem tej samej sesji |
+| Tekst komisji teologicznej w 2025 r. | Autor zespołowy, temat jubileuszu, wskazane fragmenty, status opracowania | Wydania krytycznego wszystkich akt albo nowego soboru |
+| List apostolski z 2025 r. | Biskup Rzymski, data, przedmiot przypomnienia oraz wskazany dokument komisji | Wstecznego przenoszenia współczesnych kategorii prawnych na wydarzenie starożytne |
+| Wspólna modlitwa w Izniku w 2025 r. | Miejsce i współczesny ekumeniczny charakter wydarzenia, przy oddzieleniu wyznaniowych kontekstów | Odbycia soboru w 2025 r. albo ustanowienia nowych powszechnych kanonów |
+
+**Przypadek trzeci.** Plansza szkolna ma podpis „Nagranie z przyjęcia Credo przez sobór w Nicei”, a realny link prowadzi do współczesnej modlitwy jubileuszowej w Izniku. Uczestnik rozdziela wydarzenie 325, wspólne dziedzictwo wyznania wiary oraz współczesną modlitwę. Poprawiona nota: „Nagranie współczesnej modlitwy ekumenicznej; okazją jest pamięć o Nicei. Historyczne twierdzenie o współistotności sprawdzamy w odrębnych źródłach”. Nie nazywamy grupy modlącej się „głosującym soborem”. Dodatkowe pytanie: czy można uczciwie wykorzystać współczesne nagranie jako ilustrację recepcji po poprawieniu podpisu? Tak, pod warunkiem sprawdzenia, co rzeczywiście pokazuje, i z równoważnym tekstem, jeśli filmu nie da się odtworzyć.
+
+## 6. Efez, Chalcedon i współczesne spotkanie tradycji
+
+### 6.1. Jeden podmiot, prawdziwe człowieczeństwo i prawdziwe Bóstwo
+
+KKK 464–469 przypomina, że wcielenie nie oznacza mieszaniny tego, co Boskie i ludzkie. Nr 466 odwołuje się do Efezu (431), rozróżniając kwestię podmiotu Jezusa Chrystusa i sens pojęcia *Theotokos* w chrystologii. Nr 467 wskazuje Chalcedon (451): synostwo, tożsamość osoby i wyznanie prawdziwego Bóstwa oraz człowieczeństwa nie oznaczają zamiany natur ani dwu osób.¹³ Katecheza powinna zapisać osobno negacje, których nie można pominąć w parafrazie. Jedna osoba Syna nie znosi prawdziwości obu natur. To, że w tekście pojawiają się starożytne pojęcia greckie i łacińskie, nie daje podstaw do bezkrytycznego tłumaczenia ich tym samym potocznym słowem. Gdy przeszkodą jest termin, skorzystaj z odpowiednio oznaczonego wydania i zamiast nowej analogii wskaż pozytywny sens oraz granice parafrazy.
+
+### 6.2. Deklaracja Pawła VI i Szenudy III jako świadectwo dialogu
+
+Wspólna deklaracja z 10 maja 1973 r. została podpisana przez Pawła VI i Szenudę III. Odwołuje się do wspólnego dziedzictwa pierwszych trzech soborów oraz wyznaje prawdziwe Bóstwo i człowieczeństwo Chrystusa.¹⁴ Wspólne wyznanie jest istotnym świadectwem, ale dokument jednocześnie opisuje pracę nad różnicami i tworzenie komisji, a nie orzeka, że doszło w 1973 r. do pełnej komunii albo że wszystkie Kościoły przyjęły identyczny katalog późniejszych soborów. Późniejszy tekst Franciszka i Tawadrosa II z 2017 r. przypomina o tym kroku i formułuje dalsze kierunki dialogu.¹⁵ Z tego przykładu nie wyciągamy szczegółowych wniosków o ważności sakramentów ani możliwości ich sprawowania wobec wszystkich chrześcijan: te zagadnienia wymagają określonego prawa i kompetentnej oceny sytuacji. Wspólnot nie opisujemy etykietą oskarżającą na podstawie jednego sporu z przeszłości.
+
+### 6.3. Przypadek czwarty: jedna konkluzja, dwa różne horyzonty
+
+Uczeń zestawia zdanie Chalcedonu z umieszczonym obok zdaniem z deklaracji 1973 r. i pyta, czy podpis „wszyscy otrzymali odtąd tę samą jurysdykcję” jest koniecznym wnioskiem. Zadanie: podaj, czego dotyczy wspólnie formułowana chrystologia, jaki charakter ma deklaracja dwóch zwierzchników i gdzie w tekście widać ślad dalszej pracy. Prawidłowa odpowiedź zaczerpnie z jednego źródła potwierdzenie prawdziwego Bóstwa i człowieczeństwa oraz z drugiego sposób opisania aktu soborowego, ale nie zamieni ich w przepis zastępujący odrębne prawo. W komentarzu zachowaj uczestnictwo z równym szacunkiem dla osób, także jeśli ktoś należy do opisywanej wspólnoty i nie chce mówić o sobie w klasie.
+
+| Zdanie w pracy uczestnika | Korekta robocza | Dowód wymagany przy podaniu tego jako normy |
+|---|---|---|
+| „Definicja Chalcedonu to uchwała o każdej różnicy między wspólnotami” | Ograniczyć opis do zakresu chrystologicznego fragmentu i źródła | Konkretny akt rozstrzygający osobno właściwą sprawę |
+| „W 1973 r. uzgodniono tę samą tożsamość Chrystusa w Bóstwie i człowieczeństwie” | Podać strony, datę i ograniczenie do tego wspólnego wyznania | Tekst deklaracji, a nie lakoniczna relacja bez stron |
+| „Wspólna wypowiedź przywróciła wtedy pełną komunię” | Nie wnioskować tego z samej podpisanej deklaracji | Odrębny akt, którego ten dokument nie zastępuje |
+| „Badacz przedstawia hipotezę o historycznym słownictwie” | Oznaczyć badacza i hipotezę, przytoczyć analizowaną edycję | Nie wystarcza do przypisania hipotezie autorytetu soborowego |
+
