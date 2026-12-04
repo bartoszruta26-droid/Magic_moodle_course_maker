@@ -1,0 +1,47 @@
+::PUL_02_04_01 Źródło::Pacjent używa słowa «flegma» i mówi, że wypluwa ją po odchrząknięciu. Co należy zapisać? {
+~Potwierdzone pochodzenie oskrzelowe#Sama okoliczność nie potwierdza źródła.
+=Wydzielinę według pacjenta, okoliczność i nieustalone pochodzenie#Zapis oddziela relację od wniosku.
+~Wyłącznie ślinę bez przeprowadzenia wywiadu#Brak podstaw, by przypisać konkretne pochodzenie.
+}
+
+::PUL_02_04_02 Objętość::W podobnym porannym okresie pacjent podaje pięć epizodów odkrztuszania zamiast dwóch. Co da się porównać? {
+=Częstość epizodów w tym samym oknie#Objętość pozostaje niezmierzona.
+~Objętość wyrażoną w mililitrach#Liczba epizodów nie stanowi pomiaru objętości.
+~Wyłącznie całodobową produkcję wydzieliny#Podany przedział dotyczy poranka.
+}
+
+::PUL_02_04_03 Barwa::U dorosłego bez przewlekłej choroby płuc żółta plwocina towarzyszy ostremu kaszlowi. Jaki wniosek jest uzasadniony na podstawie samej barwy? {
+~Dowodzi zakażenia bakteryjnego#Barwa ma słabą wartość rozstrzygającą.
+~Wyklucza zakażenie wirusowe#Barwa nie wyklucza przyczyn wirusowych.
+=Opisuje wygląd, ale nie rozstrzyga przyczyny#Do oceny potrzebny jest całokształt obrazu.
+}
+
+::PUL_02_04_04 Stan typowy::Dlaczego w przypadku rozpoznanych rozstrzeni oskrzeli należy ustalić typowy stan pacjenta? {
+~Żeby zmienić samą relację w diagnozę#Wzorzec objawów nie rozstrzyga etiologii.
+=Żeby odróżnić nową zmianę objawów od codziennych dolegliwości#Znaczenie ma zmiana oraz jej kontekst.
+~Żeby pominąć zmianę tolerancji wysiłku#Objawy towarzyszące są częścią porównania.
+}
+
+::PUL_02_04_05 Jakość próbki::Pracownia nie przyjęła próbki z uwagi na jej jakość. Jak zapisać wynik? {
+=Nieprzyjęta według pracowni, wynik nieustalony#Nieprzyjęcie nie pozwala stwierdzić wyniku ujemnego.
+~Ujemny posiew#Nie ma podstaw do dopisania rezultatu.
+~Zakażenie wykluczone#Brak wyniku nie wyklucza choroby.
+}
+
+::PUL_02_04_06 Pilność::Zgłoszonej krwi po kaszlu towarzyszy nagła nasilona duszność. Co jest najważniejsze? {
+~Zmierzenie ilości wydzieliny#Pomiar nie powinien opóźniać pomocy.
+~Przypisanie źródła krwi na podstawie barwy#Pochodzenia nie da się ustalić tym sposobem.
+=Natychmiastowe uruchomienie pomocy w trybie właściwym dla miejsca#Pełny wywiad i ocena próbki nie mają pierwszeństwa.
+}
+
+::PUL_02_04_07 Brak danych::Pacjent mówi, że kaszel jest mokry, ale nigdy nie widział wydzieliny. Jak udokumentować barwę? {
+~Zielona, jeśli kaszel brzmi mokro#Dźwięk kaszlu nie jest obserwacją koloru.
+=Nieustalona, ponieważ pacjent nie widział wydzieliny#To brak obserwacji, a nie potwierdzenie konkretnej barwy.
+~Bezbarwna, ponieważ pole jest puste#Brak informacji nie oznacza bezbarwności.
+}
+
+::PUL_02_04_08 Przenoszalność::Czego nie można przenieść z wytycznych ERS dla rozstrzeni oskrzeli u dorosłych? {
+=Całej ścieżki chorobowej na każdą osobę z produktywnym kaszlem#Wytyczne odnoszą się do określonej populacji klinicznej.
+~Zasady oddzielenia opisu od wnioskowania#Granice interpretacji są ważne też w innych wywiadach.
+~Zasady odnotowania zmiany względem typowego stanu#To ogólna technika opisu, nie diagnoza choroby.
+}
