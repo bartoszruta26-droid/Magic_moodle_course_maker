@@ -232,6 +232,8 @@ Prowadzący daje wszystkim tę samą, fikcyjną scenę: „W podpartym siedzeniu
 
 **Model krótkiego przekazu:** „W podpartym siedzeniu i przy tym samym celu prawa dłoń zmieniła tor pod koniec ruchu w dwóch z trzech symulowanych prób. Lewą podtrzymywano po zgłoszeniu bólu, dlatego nie porównuję stron. Próby stania nie wykonano. Opis dotyczy tej stacji, nie rozpoznania przyczyny”. Dłuższy zapis może uściślać ustawienie i które informacje pochodziły z relacji, ale nie powinien odwracać sensu krótkiego przekazu.
 
+**Kontrola przed ponownym pomiarem.** Jeżeli w kolejnej sesji stan pozwala na planową obserwację, przed porównaniem odczytaj zapis poprzedniego ustawienia, uzgodnij instrukcję i odnotuj obecne pomoce. Nie odbieraj pomocy, która stała się potrzebna, tylko po to, aby wrócić do wcześniejszego protokołu. Gdy bezpieczeństwo wymaga zmiany, zachowaj oba opisy, użyj sformułowania „inne warunki” i zrezygnuj z liczbowego wniosku o zmianie. Jeżeli nie ma pewności, czy wcześniejsza asysta podpierała ruch, pozostaw „nie wiadomo” zamiast nadpisywać dawną notatkę. Przy nowym alarmie plan powtórki ustępuje pilnej ocenie.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Finger-to-nose](https://neurologicexam.med.utah.edu/adult/html/coordination_normal.html#06), University of Utah, indywidualna sekcja demonstracji, opis EN.³ Zidentyfikuj, czym jest cel i co zmienia jego przestawienie. Polski odpowiednik: opis i tabela w 16.8.3. Materiał pokazuje przykład, nie bezpieczny zakres dla każdej osoby.

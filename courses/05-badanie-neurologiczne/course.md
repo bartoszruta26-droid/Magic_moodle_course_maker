@@ -1262,7 +1262,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.8. Praktyczna ocena koordynacji i równowagi
 
-- [Lekcja 16.8: początek wersji roboczej](16_8_praktyczna_ocena_koordynacji_i_rownowagi.md) · [Wstępny bank 8 pytań GIFT](question-bank/16_08.gift)
+- [Lekcja 16.8: wersja robocza do recenzji klinicznej](16_8_praktyczna_ocena_koordynacji_i_rownowagi.md) · [16 pytań GIFT](question-bank/16_08.gift) · [Karta ćwiczeń CSV](materialy/16_08_porownywalnosc_obserwacji.csv)
+- Zakres roboczy: 45 247 znaków, 9 tabel, 12 fikcyjnych przypadków, 2 schematy Mermaid i 2 autorskie SVG. Sześć materiałów Utah z potwierdzonymi sekcjami i opisami; odtwarzanie, recenzja kliniczna i import Moodle otwarte.
 - Próba palec–nos
 - Próba pięta–kolano
 - Próby ruchów naprzemiennych
