@@ -22,3 +22,32 @@ def test_rejects_archive_with_extra_members(tmp_path):
         out.writestr("../escape", "bad")
     with pytest.raises(ValueError):
         verify_zip(archive, {"safe": b"good"})
+
+
+@pytest.mark.parametrize("name", ["../escape", "/absolute", "a//b", "a/./b", "C:/file", "a\\b"])
+def test_rejects_noncanonical_archive_member_even_when_expected(tmp_path, name):
+    import stat
+    archive = tmp_path / "unsafe.zip"
+    with zipfile.ZipFile(archive, "w") as out:
+        info = zipfile.ZipInfo(name)
+        info.create_system = 3
+        info.external_attr = (stat.S_IFREG | 0o644) << 16
+        out.writestr(info, b"content")
+    with pytest.raises(ValueError, match="Unsafe archive member"):
+        verify_zip(archive, {name: b"content"})
+
+
+@pytest.mark.parametrize("symlink", [False, True])
+def test_existing_manifest_blocks_package_build(tmp_path, symlink):
+    manifest = tmp_path / "companion-manifest.json"
+    original = tmp_path / "original"
+    original.write_text("preserve")
+    if symlink:
+        manifest.symlink_to(original)
+    else:
+        manifest.write_text("preserve")
+    with pytest.raises(FileExistsError):
+        build(ROOT, tmp_path)
+    assert manifest.read_text() == "preserve"
+    assert original.read_text() == "preserve"
+    assert not list(tmp_path.glob("*.zip"))

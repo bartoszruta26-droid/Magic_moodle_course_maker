@@ -57,7 +57,8 @@ def verify_zip(path, expected):
             raise ValueError("Unexpected or duplicate archive members.")
         for info in infos:
             member = PurePosixPath(info.filename)
-            if member.is_absolute() or ".." in member.parts or "\\" in info.filename or info.is_dir():
+            if (member.is_absolute() or any(part in {"", ".", ".."} for part in info.filename.split("/"))
+                    or "\\" in info.filename or ":" in info.filename or info.is_dir()):
                 raise ValueError("Unsafe archive member.")
             if stat.S_IFMT(info.external_attr >> 16) != stat.S_IFREG:
                 raise ValueError("Nonregular archive member.")
@@ -90,12 +91,18 @@ def build(root, output):
         raise ValueError("Unexpected ChatGPT package metadata.")
     if codex.get("skills") != "./skills" or "skills/moodle-course-pipeline/SKILL.md" not in chatgpt:
         raise ValueError("Missing companion skill.")
+    destinations = [output / ("local_magicmoodle-" + fields["release"] + ".zip"),
+                    output / ("magic-moodle-course-maker-plugin-" + public["version"] + ".zip"),
+                    output / "companion-manifest.json"]
+    if any(p.exists() or p.is_symlink() for p in destinations):
+        raise FileExistsError("Choose a fresh companion package destination.")
     result = {
         "moodle": {**fields, **zip_package(output / ("local_magicmoodle-" + fields["release"] + ".zip"), moodle)},
         "chatgpt": {"version": public["version"], **zip_package(output / ("magic-moodle-course-maker-plugin-" + public["version"] + ".zip"), chatgpt)},
         "publication": False,
     }
-    (output / "companion-manifest.json").write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    with (output / "companion-manifest.json").open("x", encoding="utf-8") as stream:
+        stream.write(json.dumps(result, indent=2, sort_keys=True) + "\n")
     return result
 
 
