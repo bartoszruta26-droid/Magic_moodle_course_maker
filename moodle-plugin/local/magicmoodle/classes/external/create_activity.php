@@ -146,6 +146,28 @@ class create_activity extends \external_api {
                             $moduleinfo->cmidnumber = $params['idnumber'];
                         }
 
+                        // Moodle's mod_form normally expands serialized settings before update.
+                        // API calls have no mod_form, so preserve existing display and URL parameters here.
+                        if (in_array($params['modname'], ['page', 'url'], true)) {
+                            $displayoptions = empty($moduleinfo->displayoptions) ? [] :
+                                (array) unserialize_array($moduleinfo->displayoptions);
+                            $moduleinfo->printintro = (int)($displayoptions['printintro'] ?? 0);
+                            $moduleinfo->printlastmodified = (int)($displayoptions['printlastmodified'] ?? 0);
+                            $moduleinfo->popupwidth = (int)($displayoptions['popupwidth'] ?? 620);
+                            $moduleinfo->popupheight = (int)($displayoptions['popupheight'] ?? 450);
+                        }
+                        if ($params['modname'] === 'url' && !empty($moduleinfo->parameters)) {
+                            $parameters = (array) unserialize_array($moduleinfo->parameters);
+                            $i = 0;
+                            foreach ($parameters as $parameter => $variable) {
+                                if ($i >= 100) {
+                                    throw new invalid_parameter_exception('Too many existing URL parameters.');
+                                }
+                                $moduleinfo->{'parameter_' . $i} = $parameter;
+                                $moduleinfo->{'variable_' . $i} = $variable;
+                                $i++;
+                            }
+                        }
                         if ($params['modname'] === 'page') {
                             $editoroptions = page_get_editor_options($modulecontext);
                             $moduleinfo = file_prepare_standard_editor(
