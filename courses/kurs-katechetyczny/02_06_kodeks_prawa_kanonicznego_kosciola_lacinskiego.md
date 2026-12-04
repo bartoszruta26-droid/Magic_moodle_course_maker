@@ -187,6 +187,63 @@ Tabela nad grafiką zawiera te same dane wraz z opisem czynności. Odstępy na o
 
 **Przypadek O: nazwa dokumentu a rodzaj czynności.** W skróconej notatce „uznano na zgromadzeniu” nie wiadomo, czy chodzi o głosowanie dekretu, wypowiedź doktrynalną, czy roboczą aprobatę planu. Zanim analizujesz liczbę głosów, wpisz „rodzaj aktu nieustalony”, poproś o dokument źródłowy i wskaż, dlaczego samo wspólne słowo nie pozwala dobrać normy.
 
+### 4.6. Adresat i miejsce: norma nie wiąże tylko dlatego, że ktoś ją znalazł
+
+Po ustaleniu dat z §4.5 pozostaje drugie pytanie: **kogo wiąże norma w tym miejscu i w tym czasie?** Przeczytaj kan. 11–13 najpierw w kontekście księgi I [5], a po wątpliwości porównaj tekst łaciński i wersję francuską [21]. Rozdziel trzy ustalenia: rodzaj prawa, właściwego adresata i fakty istotne dla zastosowania. Karta ćwiczeń nie zastępuje rozpoznania właściwości ani decyzji organu w rzeczywistej sprawie.
+
+#### Zakres osobowy nie wynika z miejsca spotkania
+
+Kan. 11 dotyczy ustaw **czysto kościelnych**. Wskazuje na osoby ochrzczone w Kościele katolickim lub do niego przyjęte, posiadające używanie rozumu oraz, o ile prawo wyraźnie nie stanowi inaczej, mające ukończone siedem lat. Nie odwracaj tej reguły w twierdzenie, że osoba niespełniająca przesłanki jest zwolniona z wszelkich obowiązków albo że osiągnięcie tego wieku samo uprawnia do sakramentu lub posługi. Próg w kan. 11, szczególne wymagania danej czynności oraz obowiązki organizatora spotkania to trzy osobne kwestie. Nie zbieraj w ćwiczeniu faktycznych danych dzieci ani informacji o ich praktykach religijnych.
+
+#### Terytorium nie oznacza wyłącznie miejsca zameldowania
+
+Kan. 12 §1 określa zakres ustaw powszechnych względem ich adresatów. §2 przewiduje wyjątek dla osób faktycznie przebywających na terytorium, na którym dana ustawa powszechna nie obowiązuje. Nie wynika z tego, że podróż sama w sobie uchyla obowiązek. W kan. 12 §3 norma ustanowiona dla określonego terytorium wiąże jej adresatów, którzy mają tam stałe lub tymczasowe zamieszkanie kanoniczne i **zarazem** tam faktycznie przebywają, z zachowaniem kan. 13. Łacińskie „et simul” i francuskie „et, en même temps” pomagają odczytać łączność przesłanek [21]. W ćwiczeniu nie utożsamiamy zamieszkania kanonicznego z cywilnym adresem do korespondencji; kan. 100 i 102 osobno definiują pojęcia i ich przesłanki [22].
+
+| Pojęcie | Pytanie do źródła | Najczęstsze pominięcie |
+|---|---|---|
+| Ustawa powszechna | Do kogo ją skierowano i czy obowiązuje tam, gdzie osoba przebywa? | „Powszechna” nie znaczy „adresowana do każdego bez wyjątku”. |
+| Ustawa partykularna terytorialna | Czy osoba należy do adresatów, ma tam zamieszkanie kanoniczne i tam przebywa? | Nie wystarczy język, odwiedziny ani cywilny adres. |
+| Ustawa partykularna osobowa | Co w tekście pozwala ustalić osobowy zakres? | Kan. 13 §1 domniemywa charakter terytorialny, nie osobowy. |
+| Podróżny | Czy zachowuje zamieszkanie kanoniczne, ale przebywa poza nim? | Dla norm obydwu miejsc trzeba sprawdzić różne wyjątki. |
+| Tułacz w znaczeniu technicznym | Czy nie ma stałego ani tymczasowego zamieszkania kanonicznego nigdzie? | Nie rozpoznawaj tej kategorii na podstawie wyglądu lub niestabilnej sytuacji społecznej. |
+
+#### Podróżny: oddziel prawo miejsca własnego od prawa miejsca pobytu
+
+Własne normy partykularne poza własnym terytorium co do zasady nie wiążą podróżnego, ale kan. 13 §2 nr 1 zachowuje przypadki prawa osobowego oraz naruszenia wyrządzającego szkodę na własnym terytorium. Normy partykularne miejsca pobytu co do zasady także go nie wiążą, z wyjątkiem dotyczących porządku publicznego, formalności aktów albo nieruchomości położonych na danym terytorium (kan. 13 §2 nr 2). Nie wolno samodzielnie wkładać dowolnego przepisu do jednego z tych wyjątków na podstawie nagłówka. Odmiennie, kan. 13 §3 wiąże osobę niemającą zamieszkania kanonicznego ustawami powszechnymi i partykularnymi obowiązującymi w miejscu jej pobytu [5,22].
+
+```mermaid
+flowchart TD
+    A["Co dokładnie stanowi oficjalny tekst?"] --> B["Adresat i rodzaj normy"]
+    B --> C["Terytorium i fakty w dniu zdarzenia"]
+    C --> D["Przesłanki i wyjątki z kan. 11–13"]
+    D --> E{"Czy źródło i fakty pozwalają na wniosek?"}
+    E -->|Tak, w ćwiczeniu| F["Wniosek z przepisem i zakresem"]
+    E -->|Nie| G["Zapisz konkretny brak, nie rozstrzygaj"]
+```
+
+Alternatywa tekstowa: odczytaj treść i ustal właściwą normę; opisz adresata i fakty istotne terytorialnie; sprawdź regułę oraz wyjątki. Zapisz wniosek ograniczony do podanych faktów albo brak, który uniemożliwia klasyfikację.
+
+### 4.7. Dwie kolejne normy: pierwszeństwa nie ustala sam rok
+
+W kan. 20 abrogacja oznacza zniesienie wcześniejszej ustawy, a derogacja ograniczenie jej obowiązywania. Nowsza ustawa może usunąć albo zmienić normę wcześniejszą, jeżeli wyraźnie to stanowi, jest z nią wprost sprzeczna albo od nowa i w całości porządkuje jej materię. Osobno sprawdź zdanie końcowe: prawo powszechne nie narusza prawa partykularnego lub specjalnego bez wyraźnej podstawy w prawie. Kan. 21 nie pozwala domniemywać uchylenia w przypadku wątpliwości; w miarę możliwości normy należy uzgodnić [5,21]. Odnosi się to do rozumowania prawnego, nie do automatycznego pierwszeństwa numeru w wykazie.
+
+| Dane z porównania | Co można zrobić | Czego nie należy zapisywać |
+|---|---|---|
+| Nowsza broszura cytuje starsze obwieszczenie | Odszukać źródło dla każdej reguły, ustalić rodzaj publikacji. | „Broszura uchyliła obwieszczenie”. |
+| Nowsza ustawa wyraźnie wskazuje jeden uchylany przepis | Sprawdzić datę i zakres klauzuli. | „Uchylono cały wcześniejszy akt”. |
+| Dwie ustawy regulują podobny, lecz nieidentyczny temat | Oddzielić adresatów, zakres i ewentualny wspólny obszar. | „Podobny temat wystarcza do uznania kolizji”. |
+| Nowszy akt powszechny bez wyraźnego przepisu wobec prawa partykularnego | Sprawdzić końcówkę kan. 20 i możliwość zgodnej wykładni z kan. 21. | „Rok publikacji automatycznie unieważnił normę lokalną”. |
+
+#### Ćwiczenie porównawcze: trzy fikcyjne rekordy
+
+Poniższe rekordy są krótkimi zadaniami na zastosowanie kryteriów, nie rzeczywistymi normami żadnej diecezji. [Karta zakresu i zmiany normy (CSV)](assets/02_06_karta_zakresu_normy.csv) pozwala odtworzyć kolejność rozumowania bez używania danych osobowych.
+
+- **R1. Podróżny na spotkaniu.** Osoba zachowuje zamieszkanie kanoniczne w A i jest na krótkim wyjeździe w B. Organizator w B wskazuje na miejscową normę, ale nie pokazuje jej tekstu. **Wniosek:** nie zakładaj związania wszystkimi normami B ani zwolnienia z nich. Poproś o tekst i sprawdź wyjątki z kan. 13 §2 nr 2; jeśli pojawi się pytanie o normy A, to osobno §2 nr 1.
+- **R2. Dwie daty, dwa zakresy.** Akt powszechny nowszy od aktu A opisuje podobną materię, lecz nie zawiera wskazanej klauzuli derogującej. Kolega uznaje, że norma lokalna na pewno zniknęła. **Wniosek:** nie przesądzaj tego z samej chronologii. Rozpoznaj rodzaj i zakres obydwu ustaw i odróżnij wyraźną podstawę od domniemania uchylenia.
+- **R3. Skrót dokumentu.** Grupa ma fragment późniejszego aktu, w którym mowa o uchyleniu jednego punktu, ale nie ma tekstu promulgowanego i zna tylko rok. **Wniosek:** odszukaj pełny tekst, zakres klauzuli i datę wejścia w życie; nie wnioskuj o całej regulacji ani o wcześniejszej sprawie bez koniecznych danych.
+
+**Sprawdzenie rozumowania:** uczestnik oddaje cztery zdania: jakie jest źródło, jaki adresat lub zakres, jaki fakt zmienia ocenę, czego nie udało się potwierdzić. Prowadzący ocenia wniosek oraz granice wniosku osobno. Samo podanie numeru kanonu nie zastępuje powiązania go z konkretnym faktem.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 [Vatican News, „Lettera Apostolica Antiquum ministerium – Papa Francesco istituisce il ministero di catechista”](https://www.youtube.com/watch?v=xIV64KHQpuo), YouTube, 11.05.2021, metadane oficjalnego kanału rozpoznane 4.12.2026. Tytuł i opis określają prezentację z Biura Prasowego; IT według strony i charakteru prezentacji. Nie poświadczono odtworzenia, kompletnej ścieżki, napisów ani prawa do dalszego użycia. **Zadanie:** wykonaj ćwiczenie E, używając [zapisu wystąpień Biura Prasowego](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/05/11/210511b.html) jako alternatywy z polskim poleceniem i [polskiego tekstu aktu](https://www.vatican.va/content/francesco/pl/motu_proprio/documents/papa-francesco-motu-proprio-20210510_antiquum-ministerium.html) jako podstawy. Nawet przy dostępie do filmu odpowiedź o normie musi wskazywać akt, nie wyłącznie omawiającą go wypowiedź.
@@ -221,4 +278,7 @@ Tabela nad grafiką zawiera te same dane wraz z opisem czynności. Odstępy na o
 19. Jan Paweł II. *Apostolos suos*, 21 maja 1998, normy uzupełniające, art. 1 [Internet; cyt. 4 gru 2026]. [Tekst](https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_22071998_apostolos-suos.html).
 20. Konferencja Episkopatu Polski. Akta KEP nr 31/2019, s. 26–28, `recognitio`, obwieszczenie promulgacji i początek dekretu [Internet; cyt. 4 gru 2026]. [Akta KEP](https://episkopat.pl/files/24.bkt/04/04/242459_KgjK_31_KEP__Akta_2019.pdf#page=27).
 
-**Stan lekcji:** szkic warsztatu z chronologii, interpretacji i rozpoznawania źródeł liturgicznych. Dodano warsztat norm partykularnych i cztery przypadki L–O. Kolejno do opracowania: praktyka odczytywania zasięgu norm w konkretnym kontekście kościelnym i dalsze materiały dostępnościowe. Przed zamknięciem: niezależna redakcja merytoryczna oraz kontrola Moodle.
+21. Stolica Apostolska. Kodeks prawa kanonicznego, księga I, kan. 11–13, 20–21 [Internet; cyt. 4 gru 2026]. [Tekst łaciński](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberI_la.html); [wersja francuska do porównania §12.3](https://www.vatican.va/archive/cod-iuris-canonici/fra/documents/cic_libro1_cann7-22_fr.html).
+22. Stolica Apostolska. Kodeks prawa kanonicznego, księga I, kan. 100 i 102 [Internet; cyt. 4 gru 2026]. [Status osoby i zamieszkanie kanoniczne](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann96-123_en.html).
+
+**Stan lekcji:** szkic warsztatu z chronologii, interpretacji i rozpoznawania źródeł liturgicznych. Dodano warsztat norm partykularnych i cztery przypadki L–O. Dodano warsztat adresata, terytorium i zmiany prawa oraz trzy rekordy R1–R3. Kolejno do opracowania: przykłady z jednolitego repozytorium aktów diecezjalnych i dalsze materiały dostępnościowe. Przed zamknięciem: niezależna redakcja merytoryczna oraz kontrola Moodle.
