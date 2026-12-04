@@ -21,7 +21,7 @@ Dla 2.2 nie zaewidencjonowano w tym przebiegu nadających się dodatkowych publi
 
 Pozostałe nagrania nie zostały ponownie odtworzone w tym przebiegu. Punktacja dostępności ćwiczenia nie jest audytem zgodności całego kursu z WCAG.
 
-### Kontrola cyklu 00:30, 4 grudnia 2026 r.
+### Kontrola cyklu 00:30 czasu polskiego, 4 grudnia 2026 r.
 
 | ID | Materiał i wydawca | Dowód i ograniczenie |
 |---|---|---|
@@ -31,3 +31,14 @@ Pozostałe nagrania nie zostały ponownie odtworzone w tym przebiegu. Punktacja 
 | KAT-01-09-M01/T01 | [Webinar CCCB, sesja 3](https://www.youtube.com/watch?v=c9B1ZCY3vu0) i [PDF organizatora](https://www.cccb.ca/wp-content/uploads/2020/12/Session-3-Handout.pdf#page=1) | Film przypisano z witryny wydawcy i potwierdzono w usłudze metadanych YouTube HTTP 200. Kartę EN odczytano osobno; nie jest transkrypcją. Polski wariant w lekcji oparto na adhortacji. Bez sprawdzenia odtwarzania i napisów. |
 
 Dwa nowo dodane bezpośrednie filmy; dwa wcześniejsze ponownie potwierdzone metadanymi. Nie odtwarzano materiałów ani nie zmieniano licencji lub widoczności. Zestaw 2.2 nadal nie osiąga dolnej granicy 10 konkretnych materiałów audiowizualnych.
+
+### Kontrola cyklu 01:30 czasu polskiego, 4 grudnia 2026 r.
+
+| ID i lekcja | Materiał | Zweryfikowany zakres |
+|---|---|---|
+| KAT-02-02-M04 / T04 | [Audiencja 28.01.2026, nagranie Vatican News](https://www.youtube.com/watch?v=EV9bhDZLA7E) i [polski tekst Stolicy Apostolskiej](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260128-udienza-generale.html) | Tytuł i kanał potwierdzone w oEmbed, odczytano tekst źródłowy PL. Jeden film; publikacja tekstowa nie jest transkrypcją całej audiencji. W § 15.3 oba warianty prowadzą do tego samego pytania. Brak potwierdzenia odtwarzania i napisów. |
+| KAT-02-02-A04/A05 | [Karta scenariusza](../assets/02_02_trzy_kroki_scenariusza.svg) i [Justyn, Katechizm i Emaus](../assets/02_02_justyn_katechizm_emaus.svg) | Dwa nowe autorskie SVG z opisem alternatywnym i równoważnym tekstem w § 15. Kontrola XML oraz renderowanie w Inkscape. Nie wliczać jako filmów. |
+| KAT-01-08-M-UPJP2 | [Wolność to prawo a nie przywilej](https://www.youtube.com/watch?v=uQFNJ04jZhc) · Uniwersytet Papieski Jana Pawła II w Krakowie | Potwierdzono tytuł PL i kanał. Jeden opcjonalny komentarz akademicki przy zadaniu opartym na deklaracji soborowej i polskim dokumencie tekstowym. Nie zweryfikowano odtwarzania ani napisów. |
+| KAT-01-08-10-HIST | [Kontrola odziedziczonych linków](01_08_01_10_audyt.md#kontrola-wybranych-odziedziczonych-adresów-4-grudnia-2026-r) | Łącznie cztery unikatowe adresy sprawdzone przez oEmbed, w tym UPJPII. Trzech pozostałych nie przywrócono do zestawu dydaktycznego. Nie dublować singapurskiego nagrania z trzech wcześniejszych list. |
+
+Nie potwierdzono licencji na ponowne użycie nagrań. Niczego nie kopiowano ani nie wgrywano z tych filmów.

@@ -76,7 +76,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
-- Status: wersja robocza, 58 000 znaków, 11 tabel, 3 Mermaid, 3 SVG, 30 źródeł i 20 pytań GIFT. Dodano warsztat Ireneusz–Nicea, schemat trzech dat i komentarz EWTN Polska z wariantem tekstowym. Są 3 bezpośrednie nagrania YouTube z potwierdzonym tytułem i wydawcą; to mniej niż cel 10. Pełna recenzja, odtwarzanie, napisy i Moodle otwarte. [GIFT](question-bank/02_02.gift). [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md)
+- Status: wersja robocza, 63 472 znaki, 12 tabel, 3 Mermaid, 5 SVG, 34 źródła i 20 pytań GIFT. Warsztaty Ireneusz–Nicea oraz Justyn–Katechizm; autorska karta przygotowania scenariusza; audiencja Leona XIV z równoważnym zadaniem po polsku. Cztery bezpośrednie nagrania z potwierdzonymi tytułami i kanałami, poniżej celu 10. Pełna recenzja, odtwarzanie, napisy i Moodle otwarte. [GIFT](question-bank/02_02.gift). [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md)
 
 #### 2.3. Magisterium Kościoła katolickiego
 - Plik: `02_03_magisterium_kosciola_katolickiego.md`
