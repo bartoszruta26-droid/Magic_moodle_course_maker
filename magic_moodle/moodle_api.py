@@ -101,7 +101,10 @@ class MoodleClient:
             "moodlewsrestformat": "json",
         }
         if params:
-            payload.update(dict(_flatten(params)))
+            flattened = dict(_flatten(params))
+            if any(key.split("[", 1)[0] in payload for key in flattened):
+                raise MoodleAPIError("Parametry nie mogą nadpisywać danych uwierzytelnienia ani funkcji REST.")
+            payload.update(flattened)
         body = urllib.parse.urlencode(payload).encode("utf-8")
         request = urllib.request.Request(
             self.endpoint,
@@ -131,7 +134,8 @@ class MoodleClient:
                 f"Moodle zwrócił HTTP {exc.code}; odpowiedź: {detail[:1000]}"
             ) from None
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
-            raise MoodleAPIError(f"Nie udało się połączyć z Moodle: {exc}") from None
+            detail = str(exc).replace(self.config.token, "[REDACTED]")
+            raise MoodleAPIError(f"Nie udało się połączyć z Moodle: {detail}") from None
         if len(raw) > 8 * 1024 * 1024:
             raise MoodleAPIError("Odpowiedź Moodle przekracza limit 8 MiB.")
         try:
@@ -146,7 +150,7 @@ class MoodleClient:
         if isinstance(result, dict) and (
             result.get("exception") or result.get("errorcode")
         ):
-            code = result.get("errorcode", "MOODLE_ERROR")
+            code = str(result.get("errorcode", "MOODLE_ERROR")).replace(self.config.token, "[REDACTED]")
             message = str(result.get("message", "Nieznany błąd Moodle."))
             if self.config.token:
                 message = message.replace(self.config.token, "[REDACTED]")
@@ -164,14 +168,21 @@ class MoodleClient:
             "core_course_get_courses_by_field",
             {"field": "shortname", "value": shortname},
         )
-        courses = result.get("courses", []) if isinstance(result, dict) else result
-        if not isinstance(courses, list):
-            raise MoodleAPIError("Nieoczekiwany wynik wyszukiwania kursu.")
-        return courses[0] if courses else None
+        courses = result.get("courses") if isinstance(result, dict) else result
+        if not isinstance(courses, list) or len(courses) > 1:
+            raise MoodleAPIError("Nieoczekiwany lub niejednoznaczny wynik wyszukiwania kursu.")
+        if not courses:
+            return None
+        course = courses[0]
+        if (not isinstance(course, dict) or course.get("shortname") != shortname
+                or type(course.get("id")) is not int or course["id"] <= 0):
+            raise MoodleAPIError("Moodle zwrócił niezgodną tożsamość kursu.")
+        return course
 
     def create_course(self, course: Mapping[str, Any]) -> dict[str, Any]:
         result = self.call("core_course_create_courses", {"courses": [dict(course)]})
-        if not isinstance(result, list) or not result or not isinstance(result[0], dict):
+        if (not isinstance(result, list) or len(result) != 1 or not isinstance(result[0], dict)
+                or type(result[0].get("id")) is not int or result[0]["id"] <= 0):
             raise MoodleAPIError("Moodle nie zwrócił identyfikatora utworzonego kursu.")
         return result[0]
 

@@ -17,3 +17,16 @@ def test_capability_probe_is_read_only_and_distinguishes_companion():
     assert "local_magicmoodle_create_quiz" in result["pilot_missing"]
     assert "private" not in result
     assert result["remote_writes"] == 0
+
+
+import pytest
+from magic_moodle.moodle_api import MoodleAPIError
+
+
+@pytest.mark.parametrize("functions", [None, {}, [None], [{"name": 123}]])
+def test_probe_rejects_malformed_inventory(functions):
+    class Fake:
+        def site_info(self):
+            return {"functions": functions}
+    with pytest.raises(MoodleAPIError, match="inventory"):
+        inspect_capabilities(Fake())

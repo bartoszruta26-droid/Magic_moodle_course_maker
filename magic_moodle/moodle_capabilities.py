@@ -17,8 +17,10 @@ COMPANION = {
 
 def inspect_capabilities(client: MoodleClient) -> dict:
     site = client.site_info()
-    functions = {item["name"] for item in site.get("functions", [])
-                 if isinstance(item, dict) and isinstance(item.get("name"), str)}
+    exposed = site.get("functions")
+    if not isinstance(exposed, list) or any(not isinstance(item, dict) or not isinstance(item.get("name"), str) for item in exposed):
+        raise MoodleAPIError("Moodle did not return a valid function inventory.")
+    functions = {item["name"] for item in exposed}
     return {"release": site.get("release"), "version": site.get("version"),
             "standard_available": sorted(STANDARD & functions),
             "companion_available": sorted(COMPANION & functions),

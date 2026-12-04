@@ -1551,3 +1551,30 @@ def test_book_assets_at_root_are_rewritten(tmp_path):
     files = _book_assets_payload(activity, html)
     assert files[0]["filepath"] == "/assets/"
     assert _rewrite_book_asset_urls(html, files) == '<img src="@@PLUGINFILE@@/assets/image.svg">'
+
+
+@pytest.mark.parametrize("params", [{"wstoken": "other"}, {"wsfunction": "other"}, {"moodlewsrestformat": "xml"}, {"wstoken": ["other"]}])
+def test_rest_envelope_cannot_be_overridden(params):
+    client = MoodleClient(MoodleConfig("https://moodle.example", "secret"))
+    with patch("urllib.request.build_opener") as opener:
+        with pytest.raises(MoodleAPIError, match="nadpisywać"):
+            client.call("core_webservice_get_site_info", params)
+        opener.assert_not_called()
+
+
+@pytest.mark.parametrize("response", [{}, {"courses": [None]}, {"courses": [{"id": 3, "shortname": "OTHER"}]},
+                                      {"courses": [{"id": 0, "shortname": "TEST"}]},
+                                      {"courses": [{"id": 2, "shortname": "TEST"}, {"id": 3, "shortname": "TEST"}]}])
+def test_course_lookup_fails_closed_on_ambiguous_response(response):
+    client = MoodleClient(MoodleConfig("https://moodle.example", "secret"))
+    with patch.object(client, "call", return_value=response):
+        with pytest.raises(MoodleAPIError):
+            client.get_course_by_shortname("TEST")
+
+
+@pytest.mark.parametrize("response", [[{"id": 0}], [{"id": True}], [{"id": 2}, {"id": 3}], [{}]])
+def test_create_course_rejects_invalid_id(response):
+    client = MoodleClient(MoodleConfig("https://moodle.example", "secret"))
+    with patch.object(client, "call", return_value=response):
+        with pytest.raises(MoodleAPIError, match="identyfikatora"):
+            client.create_course({"shortname": "TEST"})
