@@ -185,6 +185,46 @@ flowchart TD
 2. **Narastające trudności chodu i niezgrabność dłoni zgłaszane w nieostrej sytuacji:** nie sprowadzaj problemu do jednego złego wyniku ani do typowego bólu szyi tylko z przyzwyczajenia. Przekaż dane o postępie, funkcjach, niepełnych elementach próby i potrzebie odpowiedniej oceny, zgodnie z lokalną procedurą. Nie ryzykuj próby chodu, jeżeli na stacji nie można zapewnić bezpieczeństwa.⁷˒⁸
 3. **Przewlekły miejscowy problem z podparciem i brak porównywalnej próby odruchu:** nie wpisuj zera ani nie wnioskuj o całym łuku. Wskaż, czy można odroczyć czynność, użyć bezpiecznego wariantu w zakresie uprawnień lub przekazać potrzebę ponownej oceny. Nie odwołuj jakiegokolwiek dalszego rozpoznania z powodu niewykonania stacji.
 
+## 16.7.12. To samo miejsce nie oznacza tej samej próby
+
+W porównaniu odruchu skokowego spotyka się warianty różniące się pozycją i punktem przyłożenia bodźca. Badanie Schwartz i wsp. porównywało dwie metody wywołania odpowiedzi skokowej u pacjentów oddziału medycznego.⁹ Publikacja pokazuje, że sposób wykonania jest oddzielną zmienną, którą należy ujawnić w zapisie. Nie służy do dopuszczania improwizowanych wariantów ani do dowodzenia, że dowolne metody i ustawienia są wymienne u każdej osoby. Dydaktycznie rozróżnij dwie sprawy: alternatywną technikę **oceny odpowiedzi skokowej** opisaną w tej pracy i **ocenę odpowiedzi podeszwowej palucha** omówioną w sekcji 16.7.6. Słowo „podeszwa” w opisie techniki nie czyni z jednej próby drugiej.
+
+**Zadanie A, interpretacja zapisu:** Dostałeś dwa kartoniki. Na pierwszym widnieje „P: ruch w stawie skokowym w ocenie odruchu skokowego wariantem lokalnego protokołu”. Na drugim: „P: odpowiedź zgięciowa palucha w próbie podeszwowej”. Czy wyniki się dublują? Nie. Oceniają inny efekt, w innych warunkach i nie powinny dzielić wartości w tej samej rubryce. Jeżeli zespół używa skrótu „P”, jasno zaznacz, że oznacza prawą stronę, a nie metodę.
+
+**Zadanie B, zła porównywalność:** Jedną stronę zbadano przy wygodnym podparciu, drugą w pozycji trudniejszej do rozluźnienia. Zmiana oceny po ujednoliceniu warunków nie jest „nagłym wyleczeniem”. Pierwsze porównanie było metodologicznie słabsze. Zapisz: co zmieniono, co uzyskano po zmianie i jakie obszary pozostają nieporównywalne. Jeżeli zmiana wynikała z przeciwwskazania, nie dąż do idealnej symetrii za cenę bezpieczeństwa.
+
+### Szablon porównania kolejnych wizyt
+
+| Element | Ocena początkowa (fikcja) | Ocena późniejsza (fikcja) | Czy wolno zestawić wyniki bez dodatkowego komentarza? |
+|---|---|---|---|
+| Odruch kolanowy P/L | Siedząca pozycja, porównywalne podparcie, bez wzmocnienia | Zbliżona pozycja, podobny kontakt, bez wzmocnienia | Tak dla tej obserwacji, z zastrzeżeniem, że metodyka i ocena należą do tego protokołu |
+| Odruch skokowy P/L | Bez możliwości bezpiecznego podparcia lewej stopy | Obie stopy podparte, odpowiedź porównano | Nie jako „poprawa lewej”; pierwszej odpowiedzi nie oceniono |
+| Odpowiedź podeszwowa | Po lewej szybkie cofnięcie, palucha nie dało się zobaczyć | Po lewej widoczna odpowiedź zgięciowa | Nie jako „ustąpił objaw Babińskiego”; pierwszy wynik był niemiarodajny |
+| Krótka seria ruchów po bodźcu | Oceniono po powrocie do stabilnej pozycji, jedna strona | Obserwacja przy innym ułożeniu po obu stronach | Opisz pozycję i rytm; nie zestawiaj samej liczby ruchów bez warunków |
+| Zgłaszana trudność w działaniu | Częste potykanie w domu | Lepiej przy oświetleniu i zmianie obuwia | Można opisać zmianę funkcji, ale nie dowodzi ona zmiany odruchu |
+
+Nie wymagaj identycznego ułożenia, gdy jest ono dla osoby niebezpieczne. Nie zapisuj „wynik nieporównywalny” jako domyślnego opisu wszystkiego; wskaż, w których elementach porównanie jest wiarygodne i dlaczego. Jeżeli oceniano inny aspekt lub wykorzystano inną metodę, zachowaj obydwa zapisy z ich metryką. A jeśli oceniasz sprawność rąk lub chodu, nie traktuj ich jak dodatkowego pomiaru odpowiedzi mechanicznej na bodziec.
+
+### Odpowiedź u osoby starszej
+
+W badaniu populacyjnym Taams i wsp. wyniki badania obwodowego układu nerwowego, w tym odpowiedź odruchu skokowego, różniły się między grupami wieku.¹⁰ Badanie przekrojowe pokazuje rozkład cech w badanej populacji, nie ustala przyczyny pojedynczego wyniku ani przyszłego przebiegu danej osoby. Wiek należy ująć w kontekście, a nie użyć jako zastępstwa wywiadu i badania. Nie stawiaj rozpoznania polineuropatii wyłącznie dlatego, że odruch skokowy jest obustronnie niewidoczny; nie odrzucaj też nowych zaburzeń czucia, osłabienia czy upadków z uzasadnieniem „to normalne w tym wieku”.
+
+**Sytuacja treningowa:** na pierwszej wizycie osoba starsza nie pamięta, jakie dawniej miała odruchy. Zgłasza wielomiesięczne parestezje, a w dokładniejszej rozmowie także niedawne pogorszenie wchodzenia na schody. Przy porównywalnym podparciu odruchów skokowych nie zauważono; odruchy kolanowe obecne. Określ, co jest stanem dzisiejszym, co historią bez obiektywnego potwierdzenia, a co wymaga dalszej oceny. Nie używaj „norma dla wieku” jako samodzielnego zakończenia. Rozpatrz czas, czucie, ruch i czynniki ograniczające próbę; w przypadku nowej szybkiej zmiany zastosuj właściwy tryb, a nie ćwiczenie z tabeli.
+
+### Jedna informacja, dwie formy przekazania
+
+**Dla osoby badanej:** „Dziś porównano odpowiedź w obu nogach przy określonym ułożeniu. Części badania po lewej nie dało się zrobić bez bólu, dlatego nie wpisuję, że odruchu nie ma. Przekażemy również informację o nowej trudności, którą Pan/Pani zgłasza”. Wskazuj zaobserwowane ograniczenie prostymi słowami. Nie obiecuj, że brak odpowiedzi jest nieważny, i nie nazywaj prawdopodobnego mechanizmu rozpoznaniem, jeżeli nadal trwa ocena.
+
+**Dla zespołu:** „Skokowy: P obecna odpowiedź bez wzmocnienia; L nie badano w analogicznym ustawieniu z powodu bólu, prośba o przerwę. Zgłasza nową trudność w chodzeniu po schodach od [czas podany przez osobę], badania chodu nie przeprowadzono. Proszę uwzględnić dynamikę i ograniczenie przy dalszej ocenie”. W stacji fikcyjnej nie dopisuj nazwy placówki, numeru dokumentacji ani innych danych umożliwiających przypisanie opisu do realnej osoby.
+
+## 16.7.13. Wskaźnik kliniczny a funkcjonowanie: ICF i WHODAS
+
+W ICF kategorię **b750** stosuje się do funkcji odruchów ruchowych, w tym odruchu rozciągowego. Nie jest to ta sama kategoria, co **b730** dla siły mięśniowej ani **b760** dla kontroli ruchu dowolnego.¹¹ Dane o chodzeniu lub samodzielnym przenoszeniu rzeczy opisują osobne aspekty funkcjonowania. Nie przypisuj stopnia kwalifikatora ICF na podstawie samego „3+”, a zmiennej warunków pomiaru nie przedstawiaj jako osobnego rozpoznania.
+
+**Ćwiczenie z dopasowaniem:** Osoba zgłasza trudność z utrzymaniem stabilnego oparcia stopy przy ubieraniu się. W badaniu klinicznym zaobserwowano powtarzalną rytmiczną odpowiedź, ale nie obserwowano ubierania. Wpisz dwie informacje, nie jedną: sposób i wynik obserwacji z badania oraz zgłoszoną trudność w opisanych warunkach. Nie wnioskuj, że cała trudność przy ubieraniu wynika z zaobserwowanej odpowiedzi. Jeśli zespół wybrał formalny pomiar funkcjonowania, **WHODAS 2.0** wymaga przeprowadzenia właściwej wersji i osobnego zapisu; nie ma przeliczenia stopni odruchów na jego punktację.¹²
+
+**Pytanie kontrolne „Co by się zmieniło?”** Jeżeli po zmianie siedziska ta sama osoba potrafi lepiej ustabilizować stopę podczas ubierania, zmieniła się obserwowana aktywność w nowych warunkach. Nie wynika z tego samo przez się, że odpowiedź odruchowa się zmniejszyła. Gdy dwie osoby widzą ten sam objaw, ale różnią się codziennymi trudnościami, dokumentacja powinna zachować obie perspektywy. Zacznij od potrzeb i bezpieczeństwa, nie od wymuszania korelacji między kartami.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Odruchy głębokie kończyny górnej, wersja demonstracyjna](https://neurologicexam.med.utah.edu/adult/html/motor_normal.html#04). University of Utah, NeuroLogic Examination. Wydawca opisuje wybrane odruchy i podaje własną legendę skali. Na stacji porównaj przede wszystkim sposób podparcia, obserwacji i identyczność warunków, nie przepisuj legendy do innego protokołu.
@@ -202,3 +242,7 @@ Oba adresy i tytuły sprawdzono 4 grudnia 2026 r. czasu polskiego. Angielski opi
 6. Zimmerman B, Hubbard JB. Clonus. StatPearls [Internet]. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30521283/). Źródło opisu zjawiska, nie instrukcja postępowania dla pacjenta.
 7. National Institute for Health and Care Excellence. Suspected neurological conditions: recognition and referral. NG127, zalecenia dla osób >16 lat, zwłaszcza 1.10.4 i 1.10.11 [Internet]. [NICE](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16). Organizacja opieki w Wielkiej Brytanii; nie zastępuje polskiej ścieżki.
 8. Rhee JM, Heflin JA, Hamasaki T, Freedman B. Prevalence of physical signs in cervical myelopathy: a prospective, controlled study. Spine (Phila Pa 1976). 2009;34(9):890–895. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19352222/).
+9. Schwartz RS, Morris JG, Crimmins D, Wilson A, Fahey P, Reid S, et al. A comparison of two methods of eliciting the ankle jerk. Aust N Z J Med. 1990;20(2):116–119. [PubMed](https://pubmed.ncbi.nlm.nih.gov/2344316/).
+10. Taams NE, Drenthen J, Hanewinckel R, Ikram MA, van Doorn PA. Age-related changes in neurologic examination and sensory nerve amplitude in the general population: aging of the peripheral nervous system. Neurology. 2023;101(13). [DOI:10.1212/WNL.0000000000207665](https://www.neurology.org/doi/10.1212/WNL.0000000000207665).
+11. World Health Organization. International Classification of Functioning, Disability and Health: body functions b730, b750 i b760 [Internet]. [WHO IRIS](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=107).
+12. World Health Organization. WHO Disability Assessment Schedule 2.0 [Internet]. [WHO](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule).
