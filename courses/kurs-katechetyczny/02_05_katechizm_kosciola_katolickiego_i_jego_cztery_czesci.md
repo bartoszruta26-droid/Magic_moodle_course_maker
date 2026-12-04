@@ -184,6 +184,91 @@ Grupa proponuje, aby przed lekcją każdy podał, komu i jak pomógł. W przygot
 Organizator proponuje wspólny warsztat o Ewangelii i Eucharystii dla uczniów dwóch tradycji. Grupy mogą wspólnie odczytać tekst biblijny i porównać, jak rozumieją czynność dziękczynienia. W części poświęconej nauczaniu wskaż wyraźnie, gdzie mówisz na podstawie katolickiego Katechizmu, a nie za rozmówców. Omawianie nie rozstrzyga wspólnego przystąpienia do celebracji, formy celebracji ani uznania służb kościelnych. Wątpliwości trzeba skierować do kompetentnych osób we właściwych wspólnotach. Jeszcze przed spotkaniem przygotuj zdanie o zakresie: „Porównujemy język świadectw i uczymy się poprawnie przypisywać twierdzenia, nie sprawdzamy praktyk rodzin”. To jest zasada wychowawcza tego ćwiczenia, nie dodatkowy przepis liturgiczny.
 
 
+### 4.7. Pracownia III: sumienie, okoliczności i wybór środków
+
+#### 4.7.1. Co dokładnie oceniamy?
+
+KKK 1750–1756 poleca odróżniać przedmiot wybranego czynu, zamiar i okoliczności. Nie zaczynaj od oceny osoby, nawet gdy zewnętrzna czynność budzi zdziwienie. Zapytaj, jakie działanie ktoś wybrał i na czym ono polegało, jaki wskazano cel oraz w jakiej sytuacji dokonano wyboru. Celem ćwiczenia nie jest przypisywanie fikcyjnym bohaterom pełnej odpowiedzialności na podstawie krótkiego opisu. Jest nim nauczenie uważnego nazywania sytuacji. Gdy nie znamy zamiaru, zaznaczamy, że to hipoteza, a nie że brzmi nieprzekonująco.²⁰
+
+Na tablicy oddziel „zamierzony dobry wynik” od „wybranego środka”. Ktoś może chcieć uzyskać pomoc dla rodziny i przy tym świadomie opublikować nieprawdziwą wiadomość o innej osobie. Dobry cel nie usprawiedliwia wybranego środka. Gdy natomiast ktoś rozpowszechnił nieprawdę, powtarzając ją z uzasadnionym w danych warunkach przekonaniem o prawdziwości, nie wolno dopisać świadomego zamiaru. Nadal można powstrzymać rozpowszechnianie i sprostować wiadomość. Zewnętrzna potrzeba naprawy i osobista odpowiedzialność nie są tym samym pytaniem. KKK 1735 wyraźnie wskazuje okoliczności mogące zmniejszyć przypisywalność czynu.²⁰ ²¹
+
+| Rozróżnienie | Pytanie dla uczestnika | Błąd, którego unikamy |
+|---|---|---|
+| Przedmiot czynu | Co rzeczywiście wybrano jako sposób działania? | Uznawanie wyłącznie deklarowanego celu za opis całego czynu |
+| Intencja | Jaki cel jest podany, a jaki tylko przypuszczamy? | Dopowiadanie motywów bez dowodu |
+| Okoliczności | Co wiadomo o warunkach, skutkach i nacisku? | Zrównanie presji grupy z obiektywnym uzasadnieniem każdego środka |
+| Odpowiedzialność | Czego nie wiemy o wiedzy i dobrowolności osoby? | Wydawanie pewnej oceny wewnętrznej winy |
+| Naprawa | Co można poprawić teraz, niezależnie od brakujących danych? | Zwlekanie z zaprzestaniem szkodliwego zachowania do końca sporu o motywy |
+
+#### 4.7.2. Sumienie jako sąd, nie sondaż nastroju
+
+KKK 1776–1782 wiąże godność sumienia z rozpoznawaniem dobra i z działaniem. Nie utożsamia sądu sumienia ani z tym, że człowiek po prostu „dobrze się czuje”, ani z bezmyślnym powtarzaniem głosu prowadzącego. Przy KKK 1783–1785 pokaż kształtowanie sumienia jako pracę wymagającą oświecenia sądu i wysiłku. Lektura słowa Bożego, modlitwa oraz przyjmowanie pomocy w rozeznaniu prowadzą do odpowiedzialności, a nie zastępują jej decyzją grupy. Dla prowadzącego wynika stąd praktyczna granica: pytać o argument w fikcyjnym przypadku, nie prosić o wyznanie win uczestnika.²²
+
+W zestawieniu z KKK 1806 roztropność nie jest sprytnym unikaniem kłopotu. Rozpoznaje dobro w danych okolicznościach i dobiera środek do niego prowadzący. Porównaj dwie odpowiedzi: „Ukryję pomyłkę, żeby grupa nie straciła twarzy” i „Wyjaśnię zespołowi błąd bez publikowania zbędnych danych, a osobie poszkodowanej zaproponuję naprawę”. W drugiej są rozpoznawalne i dobro, i dobór środków; nie trzeba dopisywać żadnego zapewnienia, że osoba otrzyma natychmiastową zgodę wszystkich. KKK 1822 pozwala ująć miłość Boga i bliźniego z zachowaniem realnych relacji, nie jako dodatkowy punkt w szkolnym formularzu.²³
+
+![Mapa pracowni III: wybór, intencja i okoliczności oceniane oddzielnie](assets/02_05_sumienie_i_wybor.svg)
+
+**Wariant tekstowy grafiki:** opisujemy przedmiot, rozpoznajemy zamierzony cel i sprawdzamy okoliczności. Osobno zaznaczamy granicę wniosku o odpowiedzialności. Kolor nie zawiera dodatkowej informacji.
+
+#### 4.7.3. Przypadek C5: zgoda na udostępnienie
+
+Uczniowie zaplanowali pomoc innym uczniom, a jeden z nich w dobrej wierze chce dodać do publicznego wpisu cudzą historię, aby zainteresować więcej osób. Rozpatrz dwie wersje. W pierwszej opis jest wymyślony i tak opisany, bez identyfikowania człowieka. W drugiej dotyczy rozpoznawalnej osoby, która nie uczestniczyła w decyzji. Obie mają podobnie brzmiący cel, ale są różnymi działaniami. Nie zakładaj, że każdy, kto udostępnił wpis, wiedział, jak został przygotowany. Zaproponuj wstrzymanie udostępniania, poprawienie sposobu sformułowania prośby i rozwiązanie niewymagające żadnych szczegółów o osobie. Uczniowie tłumaczą, która zmiana dotyczy czynu, a która samych okoliczności.²⁰ ²¹
+
+#### 4.7.4. Przypadek C6: błąd, presja i naprawa
+
+W fikcyjnym kole charytatywnym nowa osoba mechanicznie przepisała nieprawidłową liczbę do arkusza. Drugi wolontariusz odkrył błąd i chce go świadomie ukryć, ponieważ obawia się reakcji zespołu. Zespół ma oddzielić oba działania. Pierwsze wymaga korekty informacji; do oceny drugiego potrzebny jest opis wyboru, zamiaru i presji. Strach nie czyni zatajenia środkiem służącym prawdzie, ale trzeba uwzględnić, że może wpływać na odpowiedzialność osoby. Zanim zacznie się dyskusja, prowadzący wskazuje, że nie jest to scenariusz prawnej odpowiedzialności rozliczeniowej. Wystarczy zaprojektować poprawkę i przekazać ją uprawnionemu opiekunowi bez ukrywania wersji pierwotnej.²⁰ ²¹
+
+#### 4.7.5. Kryterium w dialogu
+
+Daj sześć minut na notatkę. Jeden uczestnik czyta jedynie obserwacje, drugi wypisuje pytania o intencję, trzeci proponuje działanie naprawcze. Zmieniaj role, aby wynik nie zależał od odwagi publicznego mówienia. W informacji zwrotnej wystarczą trzy zdania: „Co zostało trafnie rozdzielone?”, „W którym miejscu uznano przypuszczenie za fakt?” oraz „Który punkt KKK pozwala to poprawić?”. Nagradzana jest dokładność czytania, nie ostrość sformułowań. Do poprawy zamiast wpisu „brak wartości” zapisz „potrzebne rozdzielenie celu i wybranego środka w odpowiedzi 2”.
+
+### 4.8. Pracownia IV: modlitwa, rozproszenie i wytrwałość
+
+#### 4.8.1. Modlitwa i uczucia nie są tym samym zjawiskiem
+
+KKK 2558 umieszcza modlitwę wewnątrz tego samego życia, które opisują wyznanie, celebracja i życie chrześcijańskie. Nie zaczyna od techniki dla osiągnięcia stanu emocjonalnego. W ramach kursu doskonalimy rozumienie języka: odróżniamy dialog i zwracanie się do Boga od prób automatycznego wywołania doświadczenia. Prośba pozostaje prośbą także wówczas, gdy osoba nie doświadcza pożądanej odpowiedzi w danym momencie. Prowadzący nie obiecuje, że dane sformułowanie albo liczba powtórzeń przyniosą określony skutek. Nie chodzi też o nakaz opowiadania grupie o swoich przeżyciach.⁵
+
+#### 4.8.2. Różne cele wypowiedzi modlitewnej
+
+W KKK 2626–2649 przeglądamy formy modlitwy: błogosławieństwo i adorację, prośbę, wstawiennictwo, dziękczynienie i uwielbienie. Te nazwy umożliwiają rozmowę o strukturze, ale nie wymagają zapisania każdej wypowiedzi do dokładnie jednej szuflady. Jedna modlitwa może zawierać więcej niż jeden z tych elementów. Dla ćwiczenia poproś o rozpoznanie czynności językowej w dwóch zdaniach, np. dziękowania i proszenia w intencji innej osoby. Zgoda na pracę z tekstem nie jest wymaganiem jego wypowiedzenia jako własnej modlitwy.²⁴
+
+| Forma | Na czym skupia się przykładowa wypowiedź? | Pytanie do tekstu |
+|---|---|---|
+| Błogosławieństwo i adoracja | Uznaje dar i odnosi się do Boga jako Boga | Czy uwaga jest skierowana na Dawcę, czy tylko na korzyść? |
+| Prośba | Wyraża potrzebę w odniesieniu do Boga | Czy oczekiwanie odpowiedzi zostało pomylone z żądaniem wyniku? |
+| Wstawiennictwo | Przedstawia potrzeby innej osoby lub wspólnoty | Czy do rozpoznania sensu konieczne są prywatne szczegóły? |
+| Dziękczynienie | Odpowiada za otrzymane dobro | W którym miejscu autor nazywa dar, a w którym wyraża wdzięczność? |
+| Uwielbienie | Zwraca się do Boga ze względu na Niego, nie tylko na korzyści | Czy wypowiedź zawiera uwielbienie mimo braku natychmiastowego rozwiązania? |
+
+#### 4.8.3. Rozproszenie: jak czytać dwa akapity
+
+KKK 2729 zauważa rozproszenie w modlitwie. Rada nie sprowadza się do śledzenia i karania każdej pojawiającej się myśli: tekst wskazuje na powrót serca i rozpoznawanie, do czego jest przywiązane. KKK 2731 omawia oschłość i rozróżnia sytuacje, które nie dają się sprowadzić do mechanicznego przepisu. Katecheza Franciszka z 19 maja 2021 r. wykorzystuje te punkty w słowie pastoralnym o częstych trudnościach. Zestawienie ma charakter dydaktyczny: nie sprawdzamy, czy uczestnik jest „w oschłości”, nie stawiamy rozpoznań psychologicznych i nie zachęcamy do rezygnacji z odpowiedniego wsparcia.²⁵ ²⁶
+
+Zaproponuj dziecku ćwiczenie bez treści osobistych: „W tekście wyobrażony bohater czyta krótką modlitwę i zauważa, że przeniósł uwagę na inny temat. Wskaż jedną możliwą odpowiedź, która nie robi z tego powodu kary”. W grupie dorosłych można przeciwstawić zapis „każde rozproszenie świadczy o obojętności” sformułowaniu „rozproszenie jest znaną trudnością, na którą tekst odpowiada wskazaniem powrotu do modlitwy”. Sprawdź, czy oba zespoły potrafią wskazać tę samą podstawę zamiast mierzyć szczerość własnego doświadczenia.
+
+![Mapa pracowni IV: rozproszenie, nazwanie zjawiska i powrót bez oceniania osoby](assets/02_05_modlitwa_i_uwaga.svg)
+
+**Wariant tekstowy grafiki:** odróżnij treść modlitwy od odczucia. Rozproszenie nazwij i zaproponuj spokojny powrót. Gdy pojawia się trudność, nie wyciągaj z niej samodzielnych wniosków o wierze lub zdrowiu rozmówcy.
+
+~~~mermaid
+flowchart TD
+    A["KKK 2558: modlitwa w życiu wiary"] --> B["KKK 2626–2649: język form modlitwy"]
+    A --> C["KKK 2729–2731: trudność nie jest testem wiary"]
+    B --> D["Dobierz zadanie z tekstem, nie wymuszaj wyznania"]
+    C --> D
+~~~
+
+Interpretacja: dwa punkty wejścia, struktura wypowiedzi i doświadczenie trudności, prowadzą do tego samego standardu dydaktycznego. Diagram nie przedstawia terapii ani uniwersalnej instrukcji duszpasterskiej.
+
+#### 4.8.4. Przypadek C7: uczestnik wybiera inną formę udziału
+
+Podczas spotkania prowadząca prosi o krótkie wstawiennictwo zapisane na kartce, bez zbierania kartek. Uczeń woli na neutralnym przykładzie wskazać, czym wstawiennictwo różni się od dziękczynienia. W ocenie rozumienia obie formy mogą być użyteczne, jeśli ujawniają ten sam cel kształcenia. Nie przypisujemy uczniowi braku zaangażowania na podstawie decyzji o nieujawnieniu modlitwy. Nie ustalamy także, że zawsze wszystkie formy oceny są wymienne; jeśli oceniamy wykładnię tekstu, sprawdzamy wskazanie funkcji konkretnego zdania, nie publiczny występ.²⁴
+
+#### 4.8.5. Przypadek C8: „nie czuję niczego”
+
+W zadaniu fikcyjna postać mówi, że przy modlitwie nie czuje spokoju. Wpisz dwie odpowiedzi do notatki: jedną, która narzuca interpretację („to na pewno brak wiary”), oraz jedną, która uznaje granicę materiału („KKK 2731 opisuje pewną trudność; z jednego zdania nie możemy orzec, co dzieje się z tą osobą”). Zestaw §4.8.3 z językiem KKK 160 zastosowanym w pracowni I. W rozmowie można zaproponować dobrowolny kontakt z zaufaną osobą, nie konstruować diagnozy. Gdy człowiek opisuje cierpienie, odpowiedź pastoralna nie zastępuje odpowiedniego wsparcia. W lekcji nie próbujemy rozstrzygać, czy potrzebuje konkretnego rodzaju pomocy.¹⁴ ²⁵ ²⁶
+
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciola_katolickiego.md) zawiera już materiał Vatican News o rocznicy Katechizmu; w 2.5 użyj go pomocniczo do rozpoznania gatunku, **nie licz jako nowego filmu**. Metadane wydawcy potwierdzono w poprzednim przebiegu, nie potwierdzono odtwarzania i napisów. Alternatywa: `Fidei depositum` nr 3 oraz KKK 13–17. Uczestnik odpowiada na pytanie o cztery powiązane części na podstawie tych tekstów, nie na podstawie opisu filmu ani daty obchodów. Rozdział wymaga uzupełnienia własnej warstwy multimedialnej.
@@ -210,5 +295,13 @@ Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciol
 17. Kościół katolicki. Katechizm: Eucharystia, nr 1324–1327 [Internet]. Watykan [cyt. 2026 gru 4]. [Tekst](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/i_the_eucharist_source_and_summit_of_ecclesial_life.index.html).
 18. Kościół katolicki. Katechizm: uczta paschalna, nr 1397 [Internet]. Watykan [cyt. 2026 gru 4]. [Tekst](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/vi_the_paschal_banquet.html).
 19. Jan Paweł II. Ecclesia de Eucharistia, nr 20 [Internet]. Watykan; 2003 kwi 17 [cyt. 2026 gru 4]. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html).
+
+20. Kościół katolicki. Katechizm: źródła moralności i ocena czynów, nr 1750–1756 [Internet]. Watykan [cyt. 2026 gru 4]. [Źródła](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html); [ocena czynów](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.html).
+21. Kościół katolicki. Katechizm: wolność i odpowiedzialność, nr 1732–1737 [Internet]. Watykan [cyt. 2026 gru 4]. [Tekst](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html).
+22. Kościół katolicki. Katechizm: sąd i formacja sumienia, nr 1776–1785 [Internet]. Watykan [cyt. 2026 gru 4]. [Sąd](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html); [formacja](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/ii_the_formation_of_conscience.index.html).
+23. Kościół katolicki. Katechizm: cnoty ludzkie i teologalne, nr 1806 i 1822 [Internet]. Watykan [cyt. 2026 gru 4]. [Roztropność](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html); [miłość](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.html).
+24. Kościół katolicki. Katechizm: formy modlitwy, nr 2626–2649 [Internet]. Watykan [cyt. 2026 gru 4]. [Błogosławieństwo i adoracja](https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_one/article_3/i_blessing_and_adoration.html); [prośba](https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_one/article_3/ii_prayer_of_petition.html); [cały rozdział w archiwum](https://www.vatican.va/archive/catechism_sp/p4s1c1a3_sp.html).
+25. Kościół katolicki. Katechizm: czujność serca i trudności w modlitwie, nr 2729–2731 [Internet]. Watykan [cyt. 2026 gru 4]. [Tekst angielski](https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_three/article_2/ii_humble_vigilance_of_heart.html); [wydanie typiczne](https://www.vatican.va/archive/catechism_lt/p4s1c3a2_lt.htm).
+26. Franciszek. Katecheza o rozproszeniu, oschłości i znużeniu w modlitwie [Internet]. Watykan; 2021 maj 19 [cyt. 2026 gru 4]. [Tekst polski](https://www.vatican.va/content/francesco/pl/audiences/2021/documents/papa-francesco_20210519_udienza-generale.html).
 
 *Status: prace redakcyjne trwają. Nie zweryfikowano importu Moodle, renderowania Mermaid ani niezależnej recenzji.*
