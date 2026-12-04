@@ -156,6 +156,17 @@ Dobra notatka pozwala następnej osobie ustalić, czy porównywana zmiana mogła
 
 **Rubryka do oceny notatki (0–4, dydaktyczna):** po jednym punkcie za opisanie warunku, zachowania i strony, ograniczenia oraz uzasadnionej decyzji. Nie jest to skala kliniczna. Odpowiedź, która nakazuje powtórzyć niebezpieczną próbę albo odkłada pilną pomoc dla uzyskania wyniku, wymaga poprawy niezależnie od punktów.
 
+## 16.8.11. Ocena porównywalności: praca z fikcyjną kartą CSV
+
+[Karta szkoleniowa CSV](materialy/16_08_porownywalnosc_obserwacji.csv) ma sześć fikcyjnych wierszy. Nie jest dokumentacją pacjenta i nie służy punktacji klinicznej. Pracuj wyłącznie na danych z wierszy, bez odtwarzania trudnych prób. Oznaczenie „porównywalne” dotyczy tylko podanego pola obserwacji i nie poświadcza poprawy zdrowia ani rzetelności całego badania.
+
+1. Porównaj A1 i A2. W obu odbyło się to samo zadanie w warunkach opisanych jako stałe. Porównaj liczbę korekt w symulacji jako obserwację, nie miarę nasilenia ataksji.
+2. Porównaj B1 i B2. Zanotuj, co zmieniło się oprócz obserwowanego zachowania. Nie przypisuj efektu wyłącznie zdolności osoby.
+3. Porównaj C1 i C2. Nie interpretuj wiersza „przerwano” jako zera korekt albo wyniku Romberga; zapisz, dlaczego nie ma drugiego porównywalnego pomiaru.
+4. Dla każdej pary wypisz, kto potrzebuje tej informacji i jakie dane muszą zostać przeniesione wraz z wnioskiem. Odnotowanie powodu odroczenia jest cenniejsze niż wypełnienie pustego pola.
+
+**Klucz:** A daje opis różnicy w tym samym zadaniu fikcyjnym. B opisuje dwa ustawienia różniące się pomocą, nie efekt bez pomocy. C obejmuje jedną obserwację i jedno przerwanie; nie ma podstawy do porównania faz wzrokowych. Nie wprowadzaj brakującego wyniku ani zgadywanego rozpoznania. Dalsza decyzja w rzeczywistej sprawie wymaga odpowiedniego nadzoru i właściwego protokołu.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Finger-to-nose](https://neurologicexam.med.utah.edu/adult/html/coordination_normal.html#06), University of Utah, indywidualna sekcja demonstracji, opis EN.³ Zidentyfikuj, czym jest cel i co zmienia jego przestawienie. Polski odpowiednik: opis i tabela w 16.8.3. Materiał pokazuje przykład, nie bezpieczny zakres dla każdej osoby.
@@ -165,6 +176,14 @@ Dobra notatka pozwala następnej osobie ustalić, czy porównywana zmiana mogła
 W trzech oddzielnych sekcjach sprawdzono tytuły i opisy u wydawcy 4 grudnia 2026 r. czasu polskiego. Odtwarzanie, język ścieżki, napisy i prawa do osadzania niepotwierdzone. To zagraniczne materiały dydaktyczne, a nie polskie standardy kwalifikowania do prób. Nie pobierano tych nagrań do repozytorium.
 
 - [STEADI — 4-Stage Balance Test](https://cdc.gov/steadi/media/pdfs/STEADI-Assessment-4Stage-508.pdf#page=1), CDC, anglojęzyczny PDF.⁴ Odczytano metodykę na stronie 1; materiał porównawczy z USA, a nie fragment instrukcji Romberga lub zgoda na samodzielne ustawienie osoby zagrożonej upadkiem. Nie jest nagraniem. Nie kopiowano materiałów wydawców.
+
+**Porównania z materiałami demonstracyjnymi 4 grudnia 2026 r.** Sprawdzono indywidualne sekcje i angielskie opisy na stronie wydawcy; odtwarzania, ścieżek i napisów nie potwierdzono. To akademickie przykłady z USA, a nie zalecenia do wykonywania prób. Materiały podlinkowano bez kopiowania. Wydawca opisuje warunki ponownego użycia nagrań w [polityce Creative Commons BY-NC-SA](https://neurologicexam.med.utah.edu/adult/html/creative-commons-license.html), m.in. niekomercyjny cel edukacyjny i atrybucję; nie zakładaj, że każda forma osadzenia lub publikacji jest dopuszczona.¹¹
+
+| Konkretna demonstracja, University of Utah, wydawca serii *Adult NeuroLogic Exam* | Jak użyć i z czego skorzystać bez filmu |
+|---|---|
+| [Finger-to-nose, przykład nieprawidłowy](https://neurologicexam.med.utah.edu/adult/html/coordination_abnormal.html#06) | Zestaw opis zwykłej próby z przykładem zmiennego trafiania do celu. Wariant tekstowy: zapisz różnicę między odchyleniem od celu a jego późniejszą korektą na podstawie § 16.8.3 i pary A w CSV. |
+| [Hand Rapid Alternating Movements, przykład nieprawidłowy](https://neurologicexam.med.utah.edu/adult/html/coordination_abnormal.html#05) | Oddziel rytm i płynność od samego tempa. Wariant tekstowy: na podstawie przypadku E wybierz te same dwa parametry po obu stronach, pozostawiając różne tempo jako osobny zapis. |
+| [Station, przykład nieprawidłowy](https://neurologicexam.med.utah.edu/adult/html/coordination_abnormal.html#10) | Opisz prezentowaną podstawę i warunki stania. Nie odtwarzaj próby. Wariant tekstowy: opisz, dlaczego w przypadku D nie można wyciągnąć wniosku z zamknięcia oczu. |
 
 ## Bibliografia
 
@@ -178,3 +197,4 @@ W trzech oddzielnych sekcjach sprawdzono tytuły i opisy u wydawcy 4 grudnia 202
 8. National Institute of Neurological Disorders and Stroke. Scale for the Assessment and Rating of Ataxia (SARA): common data element instrument report [Internet; cyt. 2026 gru 4]. [NINDS](https://cde-fe.ninds.nih.gov/ninds/noc-report/F1346/Scale%20for%20the%20Assessment%20and%20Rating%20of%20Ataxia%20%28SARA%29).
 9. World Health Organization. International Classification of Functioning, Disability and Health: ICF [Internet]. Geneva: WHO; 2001 [cyt. 2026 gru 4]. [WHO, funkcje ruchowe](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=107).
 10. World Health Organization. WHO Disability Assessment Schedule 2.0 (WHODAS 2.0) [Internet; cyt. 2026 gru 4]. [WHO](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule).
+11. Larsen PD, Stensaas SS, i współopracownicy. Adult NeuroLogic Exam: Coordination, Abnormal [Internet]. University of Utah i współtwórcy [cyt. 2026 gru 4]. [Demonstracje i opisy wydawcy](https://neurologicexam.med.utah.edu/adult/html/coordination_abnormal.html). [Zasady ponownego użycia](https://neurologicexam.med.utah.edu/adult/html/creative-commons-license.html).
