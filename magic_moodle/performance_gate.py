@@ -4,7 +4,6 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
-import math
 from pathlib import Path
 import re
 
@@ -17,7 +16,10 @@ def policy_digest(policy):
 
 
 def positive(value):
-    return type(value) in (int, float) and math.isfinite(value) and value > 0
+    # Restrict observations to a finite, representable range so ratios
+    # cannot overflow or underflow to invalid JSON numbers.
+    return type(value) in (int, float) and 1e-100 <= value <= 1e100
+
 
 
 def evaluate(policy, report):
@@ -34,9 +36,9 @@ def evaluate(policy, report):
         raise ValueError("Invalid memory regression budget.")
     mode = policy.get("mode")
     workloads = policy.get("workloads")
-    if mode not in {"native", "asm"} or not isinstance(workloads, dict) or not workloads:
+    if not isinstance(mode, str) or mode not in {"native", "asm"} or not isinstance(workloads, dict) or not workloads:
         raise ValueError("Explicit mode and workload policy required.")
-    if any(not isinstance(key, str) or not key or kind not in {"pipeline", "kernel", "small"}
+    if any(not isinstance(key, str) or not key or not isinstance(kind, str) or kind not in {"pipeline", "kernel", "small"}
            for key, kind in workloads.items()):
         raise ValueError("Invalid workload policy.")
     if list(workloads.values()).count("pipeline") != 1:

@@ -89,3 +89,25 @@ def test_rejects_malformed_schema_and_checks():
     report["schema_version"] = True
     with pytest.raises(ValueError, match="report"):
         evaluate(policy, report)
+
+
+@pytest.mark.parametrize("value", [10 ** 400, float("inf"), float("nan"), 1e-200, True, 0])
+def test_invalid_measurement_magnitude_cannot_pass(value):
+    policy, report = fixture()
+    report["results"]["course"]["candidate"]["median_ns"] = value
+    assert evaluate(policy, report)["decision"] == "BLOCKED"
+
+
+@pytest.mark.parametrize("mode", [[], {}, None])
+def test_invalid_mode_type(mode):
+    policy, report = fixture()
+    policy["mode"] = mode
+    with pytest.raises(ValueError, match="Explicit mode"):
+        evaluate(policy, report)
+
+
+def test_invalid_workload_kind_type():
+    policy, report = fixture()
+    policy["workloads"]["course"] = []
+    with pytest.raises(ValueError, match="Invalid workload"):
+        evaluate(policy, report)
