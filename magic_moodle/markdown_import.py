@@ -226,6 +226,13 @@ def _rewrite_local_asset_url(
     if relative.is_absolute() or relative.parts[0] == "..":
         report["rejected"].append({"url": raw_url, "reason": "path_traversal"})
         return raw_url
+    # Book assets are learner-facing; known quiz sources belong to a separate flow.
+    if relative.suffix.casefold() == ".gift" or any(
+        part.casefold() == "question-bank" for part in relative.parts[:-1]
+    ):
+        report["rejected"].append({"url": raw_url, "reason": "assessment_source"})
+        return "#"
+
     candidate = source_root / relative
     lexical_relative = relative
 

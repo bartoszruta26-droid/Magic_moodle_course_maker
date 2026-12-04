@@ -159,3 +159,31 @@ def test_chapter_offsets_preserve_crlf_and_unicode_separators():
         ("Temat", "# Wstęp\r\nA\u2028B\r\n\r\n", False),
         ("Dalszy temat", "## Dalszy temat\r\nTreść\r\n", True),
     ]
+
+
+def test_book_does_not_package_linked_question_banks(tmp_path):
+    source = _source_tree(tmp_path)
+    bank = source.parent / "question-bank"
+    bank.mkdir()
+    (bank / "answer-key.csv").write_text("practice-only-token\n", encoding="utf-8")
+    (source.parent / "quick.GIFT").write_text("practice-gift-token\n", encoding="utf-8")
+    (source.parent / "worksheet.csv").write_text("public-exercise\n", encoding="utf-8")
+    (source.parent / "1_1_anatomia.md").write_text(
+        "[klucz](question%2Dbank/answer-key.csv#q1)\n"
+        "[bank](quick.GIFT?check=1)\n"
+        "[ćwiczenie](worksheet.csv)\n",
+        encoding="utf-8",
+    )
+    destination = tmp_path / "converted"
+    report = import_markdown_course(source, destination)
+    assert [a["source"] for a in report["activities"][0]["assets"]["copied"]] == [
+        "worksheet.csv"
+    ]
+    assert len(report["assets"]["rejected"]) == 2
+    assert {a["reason"] for a in report["assets"]["rejected"]} == {"assessment_source"}
+    assert not list(destination.rglob("answer-key.csv"))
+    assert not list(destination.rglob("quick.GIFT"))
+    activity = load_course(destination).sections[0].activities[0]
+    content = "\n".join(activity.content.values())
+    assert "[klucz](#)" in content and "[bank](#)" in content
+    assert "(assets/worksheet.csv)" in content
