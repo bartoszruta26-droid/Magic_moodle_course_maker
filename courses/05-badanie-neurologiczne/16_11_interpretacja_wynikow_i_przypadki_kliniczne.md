@@ -107,6 +107,44 @@ Na stacji „zespół piramidowy”, „obwodowy wzorzec niedowładu”, „zesp
 
 W [lekcji o funkcjach psychicznych i autonomicznych](16_10_praktyczna_ocena_funkcji_psychicznych_i_autonomicznych.md) czuwanie i uwaga wcześniej stanowiły osobne domeny. Tutaj pytamy, czy ich zmiana wpływa na wiarygodność zadań ruchowych. Nowe obniżenie czuwania i izolowana nieporadność dłoni wymagają osobnego opisu. Ustalenie, czy jest to jedna ostra przyczyna, więcej procesów lub współdziałanie warunków oceny, należy do właściwego zespołu. Nie podawaj lekcji jako podstawy do rozpoznania choroby u uczestnika albo do zarzucenia mu braku współpracy.
 
+## 16.11.8. Badanie dodatkowe ma odpowiedzieć na pytanie
+
+Zacznij od zdania: „Czy to badanie ma wskazać budowę, funkcję, przemijającą aktywność albo cechę ogólnoustrojową, i dlaczego wynik byłby użyteczny teraz?”. W opisie przypadku cel ustala właściwy klinicysta. Uczestnik potrafi wskazać możliwe zastosowanie źródła i ograniczenie, ale nie dobiera samodzielnie protokołu, kontrastu, badań inwazyjnych ani leczenia. W szczególności nie obiecuje badania niedostępnego w placówce i nie odkłada pilnej pomocy dla odczytu już posiadanej kopii wyniku.
+
+| Pytanie do właściwego zespołu | Co może pomóc odróżnić | Czego sam wynik nie gwarantuje |
+|---|---|---|
+| „Czy obraz kliniczny wymaga pilnego obrazowania mózgu i naczyń?” | Wybrane przyczyny strukturalne lub naczyniowe i podstawę dalszej diagnostyki w uprawnionej ścieżce | Pojedyncze prawidłowe badanie nie wyjaśnia automatycznie nowego objawu; znaczenie wyniku zależy od metody, czasu i wskazania |
+| „Czy badanie ma ocenić podejrzany odcinek rdzenia i struktury wokół niego?” | Ustalenie niektórych przyczyn ucisku lub zmian w obrębie rdzenia | Zmiana przypadkowa w innym odcinku nie tłumaczy automatycznie aktualnej dysfunkcji |
+| „Czy poza wywiadem i badaniem klinicznym potrzeba oceny czynności nerwu lub mięśnia?” | Właściwie dobrane badanie przewodnictwa nerwowego i elektromiografia mogą pomóc ocenić lokalizację i typ zaburzenia | Nie wykluczają każdej patologii przy niewłaściwym zakresie lub czasie; nie zastępują pilnej ścieżki ośrodkowej |
+| „Czy potrzebna jest ocena możliwej przyczyny ogólnoustrojowej lub współistniejącej?” | Zespół może uwzględnić rozpoznawanie naśladujących obraz zaburzeń i problemów towarzyszących | Nie należy samodzielnie tworzyć listy szerokich badań bez kontekstu lub przesuwać przez to alarmu |
+| „Czy porównujemy funkcję w kolejnych kontaktach?” | Spójny pomiar funkcjonalny pomaga oceniać ograniczenie i zmianę | Nie dowodzi etiologii; różne ustawienia i pomoc zmieniają porównanie |
+
+**Zastosowanie źródeł:** w NICE NG128 i Canadian Stroke Best Practices miejsce obrazowania zależy od podejrzenia klinicznego i organizacji ostrej diagnostyki.⁶ ⁷ Nie są instrukcjami wykonywania obrazowania w domowych warunkach ani podstawą do stosowania jednego badania w każdym przemijającym objawie. ACR wskazuje MRI właściwego regionu jako jedną z właściwych opcji w scenariuszu ostrej mielopatii, ale scenariusz dobiera wyspecjalizowany zespół po ustaleniu pytania i dopuszczalności metody.⁸ Nie przenoś kategorii ACR na samodzielną decyzję o kontraście, przekazaniu czy odstąpieniu od pomocy.
+
+**Przykład logiczny:** w opisie występuje ból od wielu miesięcy, a nagły niedowład jest nowy. Istnieje stary raport z opisem zmian zwyrodnieniowych. Przydatne pytanie brzmi „czy od czasu tego raportu pojawił się inny problem wymagający pilnej oceny?”, a nie „czy stary opis potwierdza każdą przyszłą trudność?”. W ćwiczeniu nie uczymy odczytu obrazów radiologicznych jako zamiennika konsultacji. Wynik może być prawdziwy i jednocześnie nie tłumaczyć danego objawu.
+
+**Elektrodiagnostyka:** materiał AANEM i broszura NINDS pomagają odróżnić badania przewodnictwa nerwowego (NCS) od elektromiografii, w tym igłowej EMG.⁹ ¹⁰ W opisach klinicznych pełne badanie może łączyć metody; odpowiedź zależy od warunków, czasu i zakresu celowo wybranego przez specjalistę. Uczestnik potrafi sformułować pytanie „nerw strzałkowy wspólny czy obraz wykraczający poza ten nerw?”, nie określa miejsc wkłucia, ustawień ani samodzielnego przygotowania. Jeżeli źródło opisuje typowe doświadczenie z USA, informacje o przygotowaniu i wykonaniu u danego pacjenta pochodzą od jego pracowni.
+
+## 16.11.9. Alarmy: dlaczego tych przypadków się nie „dokańcza”
+
+Rozpoznawanie sygnału alarmowego nie jest stawianiem rozpoznania. Nie trzeba dowieść, że osłabienie jest udarem, że jest to zespół ogona końskiego albo że szybko postępujący niedowład ma konkretną przyczynę, aby uruchomić odpowiednią pilną ocenę. Polski portal Pacjent.gov.pl opisuje przykłady nagłego zagrożenia i właściwe numery alarmowe.¹ ¹¹ Ustal w pierwszej kolejności, gdzie jesteś i kto odpowiada za uruchomienie pomocy. W placówce działaj według ścieżki miejscowej, a dokumentowanie nie powinno opóźniać pomocy.
+
+| Sygnał w fikcyjnym opisie | Co ma pierwszeństwo | Błąd w prowadzeniu warsztatu |
+|---|---|---|
+| Nagle nowe zaburzenie mowy, asymetria twarzy lub świeży niedowład nawet ograniczony | Ścieżka podejrzenia udaru, z podaniem czasu i ostatniego znanego stanu, jeśli ustalone.¹ ² | Test chodu lub oczekiwanie na stałe utrzymywanie objawu |
+| Nowa nagła niestabilność z innymi objawami neurologicznymi | Pilna ocena według kontekstu, bez prowokowania przejścia i utraty równowagi.² | Powtarzanie chodzenia z zamkniętymi oczami, aby ustalić „który układ” |
+| Szybko narastające obustronne osłabienie, zwłaszcza gdy dochodzi problem połykania lub oddychania | Natychmiastowa ocena neurologiczna, w tym uwzględnienie zagrożenia opuszkowego i oddechowego.² ¹² | Uzależnienie decyzji od pełnego liczenia odruchów lub jednej próby |
+| Silny ból lędźwiowy promieniujący do nogi i nowa zmiana czucia krocza lub działania pęcherza i jelit | Natychmiastowa ocena według lokalnej ścieżki podejrzenia zespołu ogona końskiego.² | Odkładanie przekazania do momentu całkowitego nietrzymania lub wykonania nieuprawnionego testu |
+| Nowe istotne zaburzenie świadomości lub silny nagły ból głowy z objawami neurologicznymi | Uruchomienie pomocy zgodnie z kontekstem, nie interpretacja na podstawie pojedynczej skali.¹ ¹¹ | Udawanie, że jeden odczyt z testu poznawczego obniża pilność |
+
+Źródło EAN/PNS na przykładzie zespołu Guillaina–Barrégo pokazuje, że badania wspierające rozpoznanie są dobierane według pytania, a niektóre wyniki we wczesnym okresie mogą być jeszcze niecharakterystyczne.¹² To nie wskazanie do samodzielnego oceniania wykluczenia tej choroby lub do czekania na kontrolne badanie w obrazie alarmowym. Opisz różnicę między pilnością wynikającą z szybko postępującej słabości i zagrożenia funkcji życiowych a szczegółową oceną mechanizmu przez uprawniony zespół.
+
+### Ćwiczenie: oddziel alarm od przyczyny i planu
+
+Karta A opisuje narastanie obustronnego osłabienia przez kilka dni i zgłaszane dzisiaj trudności z połykaniem. Karta B opisuje ograniczenie pojedynczego ruchu od dawna, bez uchwytnego nagłego pogorszenia, przy zachowanej zwykłej samodzielności według aktualnej relacji. Obie karty nie zawierają wyniku EMG. Ustal, czy brak takiego wyniku zmienia pierwsze działanie.
+
+**Odpowiedź:** A wymaga natychmiastowej odpowiedniej oceny, niezależnej od dostępności EMG. Nie wykonuj próby z płynem dla potwierdzenia. W B nadal nie rozpoznajesz przyczyny; przy braku alarmu można planowo doprecyzować lokalizację i znaczenie funkcjonalne oraz ustalić konsultację na podstawie przebiegu, nie samodzielnie zlecać badanie według tabeli. Do żadnej karty nie dopisuj nieoznajmionych wyników lub negowanych objawów.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Wariant czytelniczy do przypadku otwierającego: przeczytaj [Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar) i [NICE NG127, w szczególności 1.7.1](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16). Sformułuj jeden wniosek o pilności i jeden o tym, czego nie da się rozpoznać samym badaniem szkoleniowym. Polski poradnik służy orientacji w nagłym wezwaniu pomocy; NICE to źródło brytyjskie o zakresie klinicznym i odrębnej organizacji usług. Nie zamieniaj zagranicznej ścieżki skierowania na polskie wymaganie prawne. Konkretne filmy są dodawane po sprawdzeniu publikacji i przygotowaniu odpowiednika tekstowego.
@@ -119,3 +157,11 @@ Wariant czytelniczy do przypadku otwierającego: przeczytaj [Niespodziewany udar
 3. Systematic Localisation Based on History and Clinical Examination. Malays J Med Sci. 2024;31(6). doi:10.21315/mjms2024.31.6.17. [Publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC11740810/).
 4. Robblee J, Katzberg H. Distinguishing Radiculopathies from Mononeuropathies. Front Neurol. 2016;7:111. doi:10.3389/fneur.2016.00111. [Publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC4942461/).
 5. Carolus AE, Becker M, Cuny J, Smektala R, Schmieder K, Brenke C. The Interdisciplinary Management of Foot Drop. Dtsch Arztebl Int. 2019;116(20):347–354. [Publikacja](https://pubmed.ncbi.nlm.nih.gov/31288916/).
+
+6. National Institute for Health and Care Excellence. Stroke and transient ischaemic attack in over 16s: diagnosis and initial management. NG128, 1.2–1.3 [Internet]. London: NICE [dostęp 4 grudnia 2026]. [Zalecenia](https://www.nice.org.uk/guidance/NG128/chapter/recommendations).
+7. Heart and Stroke Foundation of Canada. Canadian Stroke Best Practices: Emergency Department Evaluation and Management of Patients with Transient Ischemic Attack and Acute Stroke [Internet]. [dostęp 4 grudnia 2026]. [Zalecenia](https://www.strokebestpractices.ca/recommendations/acute-stroke-management/emergency-department-evaluation-and-management).
+8. American College of Radiology. ACR Appropriateness Criteria: Myelopathy [Internet]. [dostęp 4 grudnia 2026]. [Scenariusz ostrej mielopatii](https://acsearch.acr.org/docs/69484/Narrative/).
+9. American Association of Neuromuscular & Electrodiagnostic Medicine. Types of Tests: Needle EMG and Nerve Conduction Studies [Internet]. [dostęp 4 grudnia 2026]. [Opis dla pacjentów](https://www.aanem.org/clinical-practice-resources/patient-information/types-of-tests).
+10. National Institute of Neurological Disorders and Stroke. Neurological Diagnostic Tests and Procedures [Internet]. Bethesda: NINDS [dostęp 4 grudnia 2026]. [Broszura PDF](https://www.ninds.nih.gov/sites/default/files/2025-05/NINDS_Neurological-Diagnostic-Tests-Procedures.pdf).
+11. Pacjent.gov.pl. Kiedy wezwać karetkę [Internet]. [dostęp 4 grudnia 2026]. [Polskie numery i wskazania alarmowe](https://pacjent.gov.pl/kiedy-wezwac-karetke).
+12. van Doorn PA, Van den Bergh PYK, Hadden RDM, et al. European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of Guillain–Barré syndrome. Eur J Neurol. 2023;30(12):3646–3674. doi:10.1111/ene.16073. [Publikacja](https://onlinelibrary.wiley.com/doi/full/10.1111/ene.16073).
