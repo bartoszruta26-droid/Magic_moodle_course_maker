@@ -1,0 +1,28 @@
+name: Isolated YAML memory comparison
+on:
+  push:
+    branches: [main, "feature/**"]
+    paths:
+      - "magic_moodle/yaml_memory.py"
+      - "tests/core/test_yaml_memory.py"
+      - ".github/workflows/yaml-memory.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e .
+      - run: python -m magic_moodle.yaml_memory --output build/performance/yaml-memory.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yaml-memory-${{ github.sha }}
+          path: build/performance/yaml-memory.json
+          if-no-files-found: error
+          retention-days: 30
