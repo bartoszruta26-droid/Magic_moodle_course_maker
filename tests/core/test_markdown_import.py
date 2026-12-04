@@ -98,3 +98,14 @@ def test_import_copies_local_assets_and_rewrites_references(tmp_path):
     )
     assert asset.read_bytes() == b"PNGDATA"
     assert report["assets"]["copied"] == 1
+
+
+@pytest.mark.parametrize("nested", [False, True])
+def test_import_explains_file_blocking_destination_without_clobbering(tmp_path, nested):
+    source = _source_tree(tmp_path)
+    occupied = tmp_path / "existing-file"
+    occupied.write_bytes(b"keep this existing object\n")
+    destination = occupied / "generated" if nested else occupied
+    with pytest.raises(MarkdownImportError, match="nie jest katalogiem"):
+        import_markdown_course(source, destination)
+    assert occupied.read_bytes() == b"keep this existing object\n"

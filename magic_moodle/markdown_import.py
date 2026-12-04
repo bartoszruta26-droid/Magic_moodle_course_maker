@@ -390,6 +390,16 @@ def import_markdown_course(
         raise MarkdownImportError("Źródłem musi być istniejący plik course.md.")
     if destination_path == source_path.parent or source_path.parent in destination_path.parents:
         raise MarkdownImportError("Katalog docelowy nie może znajdować się wewnątrz źródeł.")
+    # Report the first existing component that blocks the destination before
+    # parsing or creating any output files. Path.exists() alone does not
+    # distinguish a file on the path from an absent destination directory.
+    for component in (destination_path, *destination_path.parents):
+        if component.exists():
+            if not component.is_dir():
+                raise MarkdownImportError(
+                    f"Ścieżka {component} nie jest katalogiem; import przerwany bez nadpisywania."
+                )
+            break
     if destination_path.exists() and any(destination_path.iterdir()):
         raise MarkdownImportError(
             f"Katalog docelowy {destination_path} nie jest pusty; import przerwany bez nadpisywania."
