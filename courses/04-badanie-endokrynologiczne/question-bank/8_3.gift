@@ -21,3 +21,21 @@
 ~Wymyślony termin kontroli bez sprawdzenia#Termin ustala właściwy zespół.
 ~Samo zdanie że przekazanie zamknięto#Nie potwierdzono osoby przejmującej.
 }
+
+::ENDO_08_03_05::W raporcie obrazowym jest mowa o sąsiedztwie skrzyżowania wzrokowego. Nie ma formalnej oceny wzrokowej. Jaki wpis jest wierny dokumentacji? {
+=Podać opis sąsiedztwa i zaznaczyć brak formalnego wyniku#Raport obrazowy i badanie pola widzenia odpowiadają na różne pytania.
+~Zapisać że pole widzenia jest prawidłowe#W materiale nie ma takiego wyniku.
+~Zmienić słowo sąsiedztwo na ucisk#Ocena radiologa nie została w ten sposób przedstawiona.
+}
+
+::ENDO_08_03_06::W obrazie zmiana przysadki jest stabilna. W pakiecie nie ma oceny hormonalnej. Jaki wniosek jest uzasadniony? {
+=Zapisać stabilność w obrazie i brak oceny czynności w pakiecie#Są to dwa oddzielne obszary dokumentacji.
+~Potwierdzić że czynność przysadki jest prawidłowa#Nie wynika to z porównania obrazów.
+~Potwierdzić decyzję o zabiegu#Opis radiologiczny nie jest decyzją zespołu.
+}
+
+::ENDO_08_03_07::Odbiorca dostał skierowanie i odnotował oczekiwanie na uzupełnienie danych. Co wpisać w meldunku? {
+=Skierowanie odebrano a ocena pozostaje otwarta#Odbiór i rozstrzygnięcie to różne etapy.
+~Zapis zamknięto jako gotowość do zabiegu#Odbiorca nie potwierdził rozstrzygnięcia.
+~Przepisać jedynie że nic nie przekazano#Istnieje odnotowany odbiór skierowania.
+}
