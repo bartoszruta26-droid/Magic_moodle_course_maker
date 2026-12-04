@@ -1,0 +1,1494 @@
+{
+  "schema_version": 1,
+  "generated_from": "ROADMAP.md",
+  "baseline_sha": "798137d08f1420d127063cd3fd5e3af01cca59ab",
+  "audit_commit": "705c8f89d896284a69fc3a90dd1e79f7af462cbd",
+  "scope": "Magic Moodle Course Maker",
+  "status": "planning-only; not a runtime checkpoint or authorization to deploy",
+  "version_policy": "Roadmap versions are planned core milestones, not actual released versions; Moodle companion and ChatGPT package have separate version tracks.",
+  "execution_profile": {
+    "versions_per_default_run": 3,
+    "works_per_version": 3,
+    "tasks_per_work": 3,
+    "max_meaningful_commits_per_task": 3,
+    "max_seconds_per_commit": 180,
+    "verbose": 4,
+    "debug": 4
+  },
+  "state_policy": "Initial BLOCKED means predecessor has not been verified. Reconcile current HEAD and previous evidence before promoting READY; preserve existing checkpoint and do not invent DONE. The ordered dependency chain is a conservative default; independent work may be reordered only after review, without skipping release gates.",
+  "versions": [
+    {
+      "version": "0.2.1",
+      "title": "Stabilizacja i odbiór istniejącego rdzenia",
+      "works": [
+        {
+          "id": "MM-0.2.1-1",
+          "title": "Bramki CI i kompatybilność",
+          "tasks": [
+            {
+              "id": "MM-0.2.1-1.1",
+              "title": "Powtórzyć natywny backup po zmianie inspektora",
+              "acceptance": "Uruchomić Moodle 4.1 na aktualnym SHA, potwierdzić full/compact, site SHA i round-trip; przypisać run ID.",
+              "depends_on": [],
+              "initial_state": "READY",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.2.1-1.2",
+              "title": "Macierz Python/PHP/Moodle",
+              "acceptance": "Testy Python 3.10 i 3.12 oraz udokumentowane zgodne PHP/Moodle; docelowa wersja produkcji tylko po odczycie.",
+              "depends_on": [
+                "MM-0.2.1-1.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.2.1-1.3",
+              "title": "Uzgodnić wersje i instrukcje",
+              "acceptance": "Oddzielne wersje rdzenia, dodatku Moodle i wtyczki ChatGPT; poprawić sprzeczne instrukcje i deklaracje funkcji.",
+              "depends_on": [
+                "MM-0.2.1-1.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.2.1-2",
+          "title": "Odporność zapisów",
+          "tasks": [
+            {
+              "id": "MM-0.2.1-2.1",
+              "title": "Zweryfikować dziennik .pending i wznowienie",
+              "acceptance": "Test awarii przed i po zapisie, atomowy raport i kontrolowane sprzątanie; brak ponownego zdalnego zapisu.",
+              "depends_on": [
+                "MM-0.2.1-1.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.2.1-2.2",
+              "title": "Stabilne identyfikatory źródłowe",
+              "acceptance": "Zmiana nazwy lub kolejności tematu nie tworzy duplikatu; test migracji istniejących idnumber i chapter ID.",
+              "depends_on": [
+                "MM-0.2.1-2.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.2.1-2.3",
+              "title": "Spójność blokad i operacji edycji",
+              "acceptance": "Test wyścigu, brakujące html nie zeruje treści, niejednoznaczny wynik wstrzymuje operację.",
+              "depends_on": [
+                "MM-0.2.1-2.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.2.1-3",
+          "title": "Bezpieczeństwo i regresje",
+          "tasks": [
+            {
+              "id": "MM-0.2.1-3.1",
+              "title": "Minimalne uprawnienia REST",
+              "acceptance": "Test kont bez prawa do kursu/aktywności i konta ograniczonego, nie tylko administratora.",
+              "depends_on": [
+                "MM-0.2.1-2.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.2.1-3.2",
+              "title": "Test rzeczywistych ocen GIFT",
+              "acceptance": "Natywne próby quizu 0/50/100, wielokrotny wybór, odpowiedzi częściowe i przedział liczbowy; nie zmieniać semantyki.",
+              "depends_on": [
+                "MM-0.2.1-3.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.2.1-3.3",
+              "title": "Weryfikacja dokumentacji i stanu wydania 0.2.0",
+              "acceptance": "Odczyt stanu pakietu i zgodność plików; publikacja tylko po osobnej zgodzie.",
+              "depends_on": [
+                "MM-0.2.1-3.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "title": "Silnik redakcyjny i kompletność kursów",
+      "works": [
+        {
+          "id": "MM-0.3.0-1",
+          "title": "Źródła i konspekty",
+          "tasks": [
+            {
+              "id": "MM-0.3.0-1.1",
+              "title": "Inwentaryzacja aktywnych gałęzi kursowych",
+              "acceptance": "Odczyt pełnego SHA i course.md każdego kursu; brakujące tematy i numeracja bez zgadywania.",
+              "depends_on": [
+                "MM-0.2.1-3.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.3.0-1.2",
+              "title": "Standardy redakcyjne per kurs",
+              "acceptance": "Wczytanie rzeczywistych wymagań, długości, tabel, diagramów, źródeł i pytań; brak uniwersalnego nadpisania.",
+              "depends_on": [
+                "MM-0.3.0-1.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.3.0-1.3",
+              "title": "Szablony i uzupełnianie szkiców",
+              "acceptance": "Audyt dziewięciu kursów, bezpieczne uzupełnianie wyłącznie zatwierdzonych braków; szablony niepublikowalne.",
+              "depends_on": [
+                "MM-0.3.0-1.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.3.0-2",
+          "title": "Autorstwo i recenzja",
+          "tasks": [
+            {
+              "id": "MM-0.3.0-2.1",
+              "title": "Integracja Book Parser X",
+              "acceptance": "Weryfikowalny podział, recenzja fragmentów i scalenie z hashami; bez utraty tabel i źródeł.",
+              "depends_on": [
+                "MM-0.3.0-1.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.3.0-2.2",
+              "title": "Badania i bibliografia",
+              "acceptance": "Zweryfikowane odnośniki/DOI, rozróżnienie dowodów od interpretacji, Vancouver gdy wymagany; raport luk.",
+              "depends_on": [
+                "MM-0.3.0-2.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.3.0-2.3",
+              "title": "Redakcja, dostępność i case studies",
+              "acceptance": "Kontrola merytoryczna, językowa, dydaktyczna i odpowiedni recenzent; rzeczywiste studia przypadków i pytania.",
+              "depends_on": [
+                "MM-0.3.0-2.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.3.0-3",
+          "title": "Przygotowanie treści",
+          "tasks": [
+            {
+              "id": "MM-0.3.0-3.1",
+              "title": "Markdown i semantyczny HTML",
+              "acceptance": "Testy tabel, matematyki, przypisów, kotwic, Mermaid i sanitacji; bez cichej utraty treści.",
+              "depends_on": [
+                "MM-0.3.0-2.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.3.0-3.2",
+              "title": "Powiązanie quizów per temat",
+              "acceptance": "Mapowanie stabilnych ID, wykrycie osieroconych lub podwójnych banków i zachowanie punktacji.",
+              "depends_on": [
+                "MM-0.3.0-3.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.3.0-3.3",
+              "title": "Eksport modułowy z manifestem",
+              "acceptance": "Przygotować odrębne katalogi, raport braków i source SHA, hidden=0 widoczności (visible=0); import pełnego zakresu tylko po walidacji.",
+              "depends_on": [
+                "MM-0.3.0-3.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.4.0",
+      "title": "H5P: odbiór, walidacja i adapter Interactify",
+      "works": [
+        {
+          "id": "MM-0.4.0-1",
+          "title": "Model i bezpieczeństwo",
+          "tasks": [
+            {
+              "id": "MM-0.4.0-1.1",
+              "title": "Model aktywności H5P",
+              "acceptance": "Loader, schema h5p.yaml, Course IR i jawne reguły publikacji; pusty pakiet blokuje.",
+              "depends_on": [
+                "MM-0.3.0-3.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.4.0-1.2",
+              "title": "Walidator archiwum H5P",
+              "acceptance": "Testy zip-slip, duplikatów, symlinków, limitów rozpakowania, h5p.json/content.json i zależności.",
+              "depends_on": [
+                "MM-0.4.0-1.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.4.0-1.3",
+              "title": "Rejestr typów i bibliotek",
+              "acceptance": "Sprawdzać mainLibrary, semantykę i wersje zależności, licencje oraz zgodność z Moodle.",
+              "depends_on": [
+                "MM-0.4.0-1.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.4.0-2",
+          "title": "Integracja Interactify",
+          "tasks": [
+            {
+              "id": "MM-0.4.0-2.1",
+              "title": "Adapter dziewięciu typów H5P",
+              "acceptance": "Mapować wejście/wyjście i limity; Quiz, Book, Video, Accordion, Cards, Blanks, DragText, Single Choice, Crossword.",
+              "depends_on": [
+                "MM-0.4.0-1.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.4.0-2.2",
+              "title": "Próbny odbiór rzeczywistego pakietu",
+              "acceptance": "Autoryzowany test .h5p, pełne bajty i hash, nie URL; przy braku transferu HANDOFF_READY.",
+              "depends_on": [
+                "MM-0.4.0-2.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.4.0-2.3",
+              "title": "Kontrola dydaktyczna H5P",
+              "acceptance": "Feedback, dostępność, odpowiedzi i timestampy z rzeczywistego filmu; bool nie zastępuje wag GIFT.",
+              "depends_on": [
+                "MM-0.4.0-2.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.4.0-3",
+          "title": "Import lokalny",
+          "tasks": [
+            {
+              "id": "MM-0.4.0-3.1",
+              "title": "H5P w planie i raportach",
+              "acceptance": "Sprawdzony plik i manifest, capability check, jawny stan niewspierany bez adaptera.",
+              "depends_on": [
+                "MM-0.4.0-2.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.4.0-3.2",
+              "title": "Eksport SCORM i granice",
+              "acceptance": "Zweryfikować realny pakiet SCORM tylko jeśli dostępny; nie deklarować eksportu symulacji ról.",
+              "depends_on": [
+                "MM-0.4.0-3.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.4.0-3.3",
+              "title": "Testy rzeczywistego odtwarzacza",
+              "acceptance": "Odtworzyć syntetyczny pakiet w zgodnym testowym runtime, sprawdzić klawiaturę i wyniki; bez produkcji.",
+              "depends_on": [
+                "MM-0.4.0-3.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "title": "Natywna produkcja H5P i import Moodle",
+      "works": [
+        {
+          "id": "MM-0.5.0-1",
+          "title": "Generowanie offline",
+          "tasks": [
+            {
+              "id": "MM-0.5.0-1.1",
+              "title": "Generator bazowego H5P",
+              "acceptance": "Użyć rzeczywistych zgodnych bibliotek, h5p.json/content.json i licencji; odtwarzalny pakiet.",
+              "depends_on": [
+                "MM-0.4.0-3.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.5.0-1.2",
+              "title": "Fiszki, quizy i książki",
+              "acceptance": "Sprawdzić trzy reprezentatywne biblioteki i odczyt wyników, zachować klucze odpowiedzi.",
+              "depends_on": [
+                "MM-0.5.0-1.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.5.0-1.3",
+              "title": "Bank typów zaawansowanych",
+              "acceptance": "Sprawdzić biblioteki Drag and Drop, Image Hotspots, Branching Scenario, Virtual Tour 360; implementować wyłącznie potwierdzone.",
+              "depends_on": [
+                "MM-0.5.0-1.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.5.0-2",
+          "title": "Integracja Moodle",
+          "tasks": [
+            {
+              "id": "MM-0.5.0-2.1",
+              "title": "Adapter natywnego importu H5P",
+              "acceptance": "Potwierdzić publiczne/uprawnione API, Content bank i mod_h5pactivity w Moodle 4.1; brak dostępności blokuje tylko wdrożenie.",
+              "depends_on": [
+                "MM-0.5.0-1.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.5.0-2.2",
+              "title": "Idempotencja H5P i wersjonowanie",
+              "acceptance": "Stałe ID, hash pakietu, konflikt rewizji, brak nadpisania historii ocen.",
+              "depends_on": [
+                "MM-0.5.0-2.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.5.0-2.3",
+              "title": "Oceny i ukończenie aktywności",
+              "acceptance": "Test natywny prób, ocen, completion oraz zachowania wcześniejszych prób przy aktualizacji.",
+              "depends_on": [
+                "MM-0.5.0-2.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.5.0-3",
+          "title": "Walidacja i odzyskiwanie",
+          "tasks": [
+            {
+              "id": "MM-0.5.0-3.1",
+              "title": "Backup/restore H5P",
+              "acceptance": "Odtworzyć kurs z H5P, bibliotekami i mediami na izolowanej instancji, sprawdzić odtwarzanie.",
+              "depends_on": [
+                "MM-0.5.0-2.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.5.0-3.2",
+              "title": "Zabezpieczenia H5P i CSP",
+              "acceptance": "Ograniczenia zaufanych bibliotek, importu, nieautoryzowanych skryptów i połączeń; test negatywny.",
+              "depends_on": [
+                "MM-0.5.0-3.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.5.0-3.3",
+              "title": "Raport zgodności i test pilota",
+              "acceptance": "Jeden reprezentatywny pakiet medyczny i katechetyczny po recenzji, wynik wersji Moodle i runtime.",
+              "depends_on": [
+                "MM-0.5.0-3.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.6.0",
+      "title": "Manifest i niezawodny obieg multimediów",
+      "works": [
+        {
+          "id": "MM-0.6.0-1",
+          "title": "Rejestr materiałów",
+          "tasks": [
+            {
+              "id": "MM-0.6.0-1.1",
+              "title": "Schemat media-manifest",
+              "acceptance": "Stabilny ID, topic, source SHA, dostawca, MIME, rozmiar, licencja, SHA-256, recenzja, alt/transkrypt.",
+              "depends_on": [
+                "MM-0.5.0-3.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.6.0-1.2",
+              "title": "Magazyn adresowany treścią",
+              "acceptance": "Plan i deduplikacja, autoryzowane trwałe referencje; brak dużych binariów i sekretów w Git.",
+              "depends_on": [
+                "MM-0.6.0-1.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.6.0-1.3",
+              "title": "Odbiór plików od dostawców",
+              "acceptance": "Rzeczywiste bytes i MIME, hash, TTL linków, quarantine; brak publicznego udostępniania bez zgody.",
+              "depends_on": [
+                "MM-0.6.0-1.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            }
+          ]
+        },
+        {
+          "id": "MM-0.6.0-2",
+          "title": "Transfery",
+          "tasks": [
+            {
+              "id": "MM-0.6.0-2.1",
+              "title": "Pobieranie wznawialne i blokady",
+              "acceptance": "Weryfikacja zerowych plików, awarii, symlinków, dzienników i hash końcowy; brak duplikatów.",
+              "depends_on": [
+                "MM-0.6.0-1.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.6.0-2.2",
+              "title": "Duże uploady do Moodle",
+              "acceptance": "Uprawnione staging/draft i File API, limity serwera, test fragmentów i odczyt końcowy; nie zakładać REST.",
+              "depends_on": [
+                "MM-0.6.0-2.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.6.0-2.3",
+              "title": "Synchronizacja cache i repozytorium",
+              "acceptance": "Raport missing/verified/conflict, wznowienie i kontrola praw; bez automatycznego kasowania.",
+              "depends_on": [
+                "MM-0.6.0-2.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.6.0-3",
+          "title": "Kontrole wspólne",
+          "tasks": [
+            {
+              "id": "MM-0.6.0-3.1",
+              "title": "Kontrola MIME, formatów i archiwów",
+              "acceptance": "Dekodowanie, ograniczenia rozmiaru, pliki uszkodzone i niezgodne; raport bezpieczny.",
+              "depends_on": [
+                "MM-0.6.0-2.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.6.0-3.2",
+              "title": "Kontrola kosztu i autoryzacji",
+              "acceptance": "Przed płatną generacją model, limit budżetu, cena i zgoda; identyfikator zlecenia do pojedynczego rozliczenia.",
+              "depends_on": [
+                "MM-0.6.0-3.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.6.0-3.3",
+              "title": "Licencje, RODO i dostępność",
+              "acceptance": "Pochodzenie, prawo do użycia, zgoda na głos/wizerunek, napisy, alt; blokada niejasnych praw.",
+              "depends_on": [
+                "MM-0.6.0-3.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.7.0",
+      "title": "Diagramy, atlasy i ilustracje",
+      "works": [
+        {
+          "id": "MM-0.7.0-1",
+          "title": "Diagramy strukturalne",
+          "tasks": [
+            {
+              "id": "MM-0.7.0-1.1",
+              "title": "Adapter Mermaid",
+              "acceptance": "Render z .mmd, walidacja składni i eksport; zachować źródło oraz hash.",
+              "depends_on": [
+                "MM-0.6.0-3.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.7.0-1.2",
+              "title": "Adapter SVG Diagram i Lucid",
+              "acceptance": "Przetestować przekazanie danych strukturalnych i odbiór SVG/PNG; wygasające URL nie są plikiem.",
+              "depends_on": [
+                "MM-0.7.0-1.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.7.0-1.3",
+              "title": "Biblioteka diagramów kursowych",
+              "acceptance": "Algorytmy medyczne, mapy pojęć, schematy sakramentalne z potwierdzonymi źródłami.",
+              "depends_on": [
+                "MM-0.7.0-1.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.7.0-2",
+          "title": "Ilustracje",
+          "tasks": [
+            {
+              "id": "MM-0.7.0-2.1",
+              "title": "Adapter SVG.new",
+              "acceptance": "Wektoryzacja autoryzowanego obrazu, kontrola ścieżek, kolorów i utraty detali.",
+              "depends_on": [
+                "MM-0.7.0-1.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.7.0-2.2",
+              "title": "Canva i grafiki generatywne",
+              "acceptance": "Szablony plansz, infografik i okładek; kontrola praw, kosztów i prawidłowości treści.",
+              "depends_on": [
+                "MM-0.7.0-2.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.7.0-2.3",
+              "title": "Atlas anatomii i znakowanie",
+              "acceptance": "Zweryfikowane struktury i podpisy, referencje do źródeł, alternatywy tekstowe.",
+              "depends_on": [
+                "MM-0.7.0-2.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.7.0-3",
+          "title": "Publikowalne zasoby",
+          "tasks": [
+            {
+              "id": "MM-0.7.0-3.1",
+              "title": "Sanitacja SVG i eksport PNG",
+              "acceptance": "Odrzucić skrypty i niebezpieczne referencje; test wyświetlania na Moodle.",
+              "depends_on": [
+                "MM-0.7.0-2.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.7.0-3.2",
+              "title": "Spójność stylistyczna kursów",
+              "acceptance": "Palety, typografia, kontrast, szablony; test w trybach jasnym i ciemnym.",
+              "depends_on": [
+                "MM-0.7.0-3.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.7.0-3.3",
+              "title": "Pilotaż pakietu ilustracji",
+              "acceptance": "Zatwierdzony zestaw grafik i diagramów z rejestrem, test poprawnego osadzenia w Book.",
+              "depends_on": [
+                "MM-0.7.0-3.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.8.0",
+      "title": "Animacje 2D/3D i symulatory",
+      "works": [
+        {
+          "id": "MM-0.8.0-1",
+          "title": "Deterministyczne animacje",
+          "tasks": [
+            {
+              "id": "MM-0.8.0-1.1",
+              "title": "Generator SVG/CSS",
+              "acceptance": "Sterowalne animacje, pauza, prefers-reduced-motion i alternatywa statyczna.",
+              "depends_on": [
+                "MM-0.7.0-3.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.8.0-1.2",
+              "title": "Canvas i wykresy interaktywne",
+              "acceptance": "Test jednostek, osi, wartości i zakresów, responsywność i klawiatura.",
+              "depends_on": [
+                "MM-0.8.0-1.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.8.0-1.3",
+              "title": "WebGL/Three.js i modele 3D",
+              "acceptance": "Zweryfikowany glTF/GLB, kontrola geometrii, ograniczenia sprzętu i fallback.",
+              "depends_on": [
+                "MM-0.8.0-1.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.8.0-2",
+          "title": "Symulatory dydaktyczne",
+          "tasks": [
+            {
+              "id": "MM-0.8.0-2.1",
+              "title": "Symulator neurologiczny",
+              "acceptance": "Przypadki syntetyczne, odruchy i decyzje z recenzją kliniczną, nie narzędzie diagnostyczne.",
+              "depends_on": [
+                "MM-0.8.0-1.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.8.0-2.2",
+              "title": "Symulator pulmonologiczny",
+              "acceptance": "Krzywe przepływ–objętość i parametry syntetyczne, test matematyczny oraz recenzja.",
+              "depends_on": [
+                "MM-0.8.0-2.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.8.0-2.3",
+              "title": "Symulator endokrynologiczny i biomechaniczny",
+              "acceptance": "Modele sprzężeń i ruchu z jawnymi uproszczeniami i sprawdzonymi zakresami.",
+              "depends_on": [
+                "MM-0.8.0-2.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.8.0-3",
+          "title": "Integracja i QA",
+          "tasks": [
+            {
+              "id": "MM-0.8.0-3.1",
+              "title": "Bezpieczny hosting symulacji",
+              "acceptance": "Izolowany sandbox, CSP, offline lub uprawniony hosting; nie wstrzykiwać JS do Moodle.",
+              "depends_on": [
+                "MM-0.8.0-2.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.8.0-3.2",
+              "title": "Testy UX i dostępności",
+              "acceptance": "Replit/UX Pilot lub dostępny wykonawca; sprawdzenie mobile, klawiatury, animacji i wydajności.",
+              "depends_on": [
+                "MM-0.8.0-3.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.8.0-3.3",
+              "title": "Animacje katechetyczne",
+              "acceptance": "Witraże, światło, symbolika i chronologia, recenzja i wersja bez ruchu.",
+              "depends_on": [
+                "MM-0.8.0-3.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.9.0",
+      "title": "Audio, filmy i modele generatywne",
+      "works": [
+        {
+          "id": "MM-0.9.0-1",
+          "title": "Audio",
+          "tasks": [
+            {
+              "id": "MM-0.9.0-1.1",
+              "title": "Adapter Piper/ONNX",
+              "acceptance": "Sprawdzić rzeczywiste modele PL, execution providers i licencję; pomiar czasu i jakości.",
+              "depends_on": [
+                "MM-0.8.0-3.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.9.0-1.2",
+              "title": "Adapter ElevenLabs",
+              "acceptance": "Scenariusz, wybór aktualnego głosu, estymacja kosztu i zatwierdzenie; jedno zlecenie i odbiór.",
+              "depends_on": [
+                "MM-0.9.0-1.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.9.0-1.3",
+              "title": "Audiobook i napisy",
+              "acceptance": "Segmenty z kontrolą ciągłości, oryginalny sample rate/bit depth, transkrypt i VTT/SRT; brak fikcyjnego Hi-Res.",
+              "depends_on": [
+                "MM-0.9.0-1.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.9.0-2",
+          "title": "Filmy",
+          "tasks": [
+            {
+              "id": "MM-0.9.0-2.1",
+              "title": "Adapter RunComfy",
+              "acceptance": "Wybrać model i cenę, zgoda, jednorazowe zlecenie, zweryfikować odbiór filmu.",
+              "depends_on": [
+                "MM-0.9.0-1.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.9.0-2.2",
+              "title": "Adapter Morphix i Creative Studio",
+              "acceptance": "Warianty modelu i eksport, kontrola kosztów, rzeczywiste metadane; bez duplikatów.",
+              "depends_on": [
+                "MM-0.9.0-2.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.9.0-2.3",
+              "title": "Film instruktażowy",
+              "acceptance": "Storyboard, narracja, napisy i recenzja anatomii/techniki, bez fałszywych demonstracji klinicznych.",
+              "depends_on": [
+                "MM-0.9.0-2.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            }
+          ]
+        },
+        {
+          "id": "MM-0.9.0-3",
+          "title": "Multimedia złożone",
+          "tasks": [
+            {
+              "id": "MM-0.9.0-3.1",
+              "title": "Modele 3D z generatorów",
+              "acceptance": "Weryfikacja geometrii, wymiarów i licencji; generatywne modele nie zastępują atlasu.",
+              "depends_on": [
+                "MM-0.9.0-2.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.9.0-3.2",
+              "title": "Montaż i transkodowanie",
+              "acceptance": "Zweryfikowane pliki MP4/WebM/WAV/FLAC, wersja lekka i napisy; porównanie jakości.",
+              "depends_on": [
+                "MM-0.9.0-3.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.9.0-3.3",
+              "title": "Wideo interaktywne",
+              "acceptance": "Rzeczywiste timestampy i dostępność napisów, H5P w zgodnym runtime, tylko autoryzowany materiał.",
+              "depends_on": [
+                "MM-0.9.0-3.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.10.0",
+      "title": "Dokumenty, prezentacje i materiały pomocnicze",
+      "works": [
+        {
+          "id": "MM-0.10.0-1",
+          "title": "Dokumenty",
+          "tasks": [
+            {
+              "id": "MM-0.10.0-1.1",
+              "title": "Eksport DOCX",
+              "acceptance": "Źródło kanoniczne, style, przypisy, tabele, ilustracje i test otwarcia.",
+              "depends_on": [
+                "MM-0.9.0-3.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.10.0-1.2",
+              "title": "Eksport PDF",
+              "acceptance": "Weryfikacja układu, czcionek, polskich znaków, linków i dostępności w możliwym zakresie.",
+              "depends_on": [
+                "MM-0.10.0-1.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.10.0-1.3",
+              "title": "Eksport arkuszy i kart oceny",
+              "acceptance": "Wzory, walidacja jednostek i obliczeń, dane syntetyczne; brak danych pacjentów.",
+              "depends_on": [
+                "MM-0.10.0-1.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.10.0-2",
+          "title": "Prezentacje",
+          "tasks": [
+            {
+              "id": "MM-0.10.0-2.1",
+              "title": "Adapter SlideForge",
+              "acceptance": "Preflight przed kosztem, edytowalny PPTX, weryfikacja slajdów i hash.",
+              "depends_on": [
+                "MM-0.10.0-1.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.10.0-2.2",
+              "title": "Adapter Canva",
+              "acceptance": "Szablony dydaktyczne, prawa, rzeczywisty eksport i kontrola zgodności ze źródłem.",
+              "depends_on": [
+                "MM-0.10.0-2.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.10.0-2.3",
+              "title": "Scenariusze wykładowe",
+              "acceptance": "Powiązanie slajdów z celami i źródłami, wersje dla wykładowcy i słuchacza.",
+              "depends_on": [
+                "MM-0.10.0-2.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.10.0-3",
+          "title": "Materiały pomocnicze",
+          "tasks": [
+            {
+              "id": "MM-0.10.0-3.1",
+              "title": "Fiszki, formularze i zadania",
+              "acceptance": "Interactify/Jotform tylko odpowiedni typ i zakres; Moodle jako źródło ocen.",
+              "depends_on": [
+                "MM-0.10.0-2.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.10.0-3.2",
+              "title": "Pakiet dla nauczyciela",
+              "acceptance": "Klucze odpowiedzi, wskazówki i kryteria oceny z odrębnymi uprawnieniami.",
+              "depends_on": [
+                "MM-0.10.0-3.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.10.0-3.3",
+              "title": "Eksport wieloformatowy",
+              "acceptance": "Jedno źródło, manifest pochodnych i test zgodności treści; wersje językowe po recenzji.",
+              "depends_on": [
+                "MM-0.10.0-3.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.11.0",
+      "title": "Pełniejsza synchronizacja i odzyskiwanie Moodle",
+      "works": [
+        {
+          "id": "MM-0.11.0-1",
+          "title": "Odczyt i konflikty",
+          "tasks": [
+            {
+              "id": "MM-0.11.0-1.1",
+              "title": "Stronicowanie rozdziałów dużej Book",
+              "acceptance": "Dzielić pojedynczą aktywność przekraczającą limit; test kompletności i stabilności kursu.",
+              "depends_on": [
+                "MM-0.10.0-3.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.11.0-1.2",
+              "title": "Porównanie trójstronne local/base/remote",
+              "acceptance": "Wykryć ręczne zmiany, identyfikatory, revision i no-op; bez automatycznego nadpisania.",
+              "depends_on": [
+                "MM-0.11.0-1.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.11.0-1.3",
+              "title": "Zgodność rewizji i dzienników",
+              "acceptance": "Test edycji i przerwanych operacji z zachowaniem CMID/instance ID oraz odczytem HTML.",
+              "depends_on": [
+                "MM-0.11.0-1.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.11.0-2",
+          "title": "Rozszerzenie adapterów",
+          "tasks": [
+            {
+              "id": "MM-0.11.0-2.1",
+              "title": "Book/Glossary/Assignment",
+              "acceptance": "Jawne dozwolone pola, zachowanie ręcznych treści, prac i ocen; testy natywne.",
+              "depends_on": [
+                "MM-0.11.0-1.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.11.0-2.2",
+              "title": "Quiz/Resource/H5P",
+              "acceptance": "Zachowanie prób i plików, wersjonowanie pytań; test braku duplikacji.",
+              "depends_on": [
+                "MM-0.11.0-2.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.11.0-2.3",
+              "title": "Folder/Forum/pozostałe aktywności",
+              "acceptance": "Sprawdzić dostępne API i dodać tylko zweryfikowane typy; brak wsparcia jawnie raportować.",
+              "depends_on": [
+                "MM-0.11.0-2.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.11.0-3",
+          "title": "Kopie i przywracanie",
+          "tasks": [
+            {
+              "id": "MM-0.11.0-3.1",
+              "title": "Odtworzenie full i compact oddzielnie",
+              "acceptance": "Dwa natywne restore na izolowanej instancji, zachowanie struktury, brak danych uczestników.",
+              "depends_on": [
+                "MM-0.11.0-2.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.11.0-3.2",
+              "title": "Odtworzenie pominiętych Resource",
+              "acceptance": "Manifest wszystkich plików, sekcji, ustawień i hash; brak automatycznego nadpisania.",
+              "depends_on": [
+                "MM-0.11.0-3.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.11.0-3.3",
+              "title": "Plan awaryjny i test przerwania",
+              "acceptance": "Kontrola świeżości backupu, wersji witryny, rollback i rejestr awarii.",
+              "depends_on": [
+                "MM-0.11.0-3.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.12.0",
+      "title": "Wspólny interfejs API, WebUI, TUI, DesktopGUI i Android",
+      "works": [
+        {
+          "id": "MM-0.12.0-1",
+          "title": "API i kolejka",
+          "tasks": [
+            {
+              "id": "MM-0.12.0-1.1",
+              "title": "Historia wersji roboczych",
+              "acceptance": "API z rewizją, konflikt 409, bezpieczny rollback i testy kontraktowe.",
+              "depends_on": [
+                "MM-0.11.0-3.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.12.0-1.2",
+              "title": "Status zadań i artefaktów",
+              "acceptance": "Wspólny model kolejki, bez deklaracji autonomicznego hosta, śledzenie dowodów i kosztu.",
+              "depends_on": [
+                "MM-0.12.0-1.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.12.0-1.3",
+              "title": "Role, uwierzytelnienie i prywatność",
+              "acceptance": "Least privilege, lokalny bind domyślnie, kontrola sesji, brak sekretów w logach.",
+              "depends_on": [
+                "MM-0.12.0-1.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.12.0-2",
+          "title": "Interfejsy",
+          "tasks": [
+            {
+              "id": "MM-0.12.0-2.1",
+              "title": "WebUI edytor i podgląd",
+              "acceptance": "Podgląd Markdown, H5P, diagramów i animacji, izolacja aktywnej treści.",
+              "depends_on": [
+                "MM-0.12.0-1.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.12.0-2.2",
+              "title": "TUI i DesktopGUI",
+              "acceptance": "Wspólne usługi, testy wersji roboczych, raportów i konfliktów.",
+              "depends_on": [
+                "MM-0.12.0-2.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.12.0-2.3",
+              "title": "AndroidGUI offline",
+              "acceptance": "Ustalić platformy, minimalną wersję Android, Room i synchronizację konfliktów; nie zakładać gotowej aplikacji.",
+              "depends_on": [
+                "MM-0.12.0-2.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-0.12.0-3",
+          "title": "QA i publikacja",
+          "tasks": [
+            {
+              "id": "MM-0.12.0-3.1",
+              "title": "Testy przeglądarkowe i mobilne",
+              "acceptance": "Weryfikacja autoryzowanego środowiska, klawiatury i responsywności.",
+              "depends_on": [
+                "MM-0.12.0-2.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-0.12.0-3.2",
+              "title": "Przepływ publikacji zatwierdzanej",
+              "acceptance": "Plan, backup, jawna zgoda, odczyt kontrolny; brak produkcyjnego zapisu w testach.",
+              "depends_on": [
+                "MM-0.12.0-3.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-0.12.0-3.3",
+              "title": "Instrukcje operacyjne i migracja",
+              "acceptance": "Spójna dokumentacja, backup ustawień, macierz wersji i rollback.",
+              "depends_on": [
+                "MM-0.12.0-3.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "title": "Odbiór całości i wydanie stabilne",
+      "works": [
+        {
+          "id": "MM-1.0.0-1",
+          "title": "Pilotaże",
+          "tasks": [
+            {
+              "id": "MM-1.0.0-1.1",
+              "title": "Pilotaż kursu medycznego",
+              "acceptance": "Rzeczywisty wybrany moduł, Book, quiz, H5P, grafiki, audio i symulator, recenzja kliniczna.",
+              "depends_on": [
+                "MM-0.12.0-3.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-1.0.0-1.2",
+              "title": "Pilotaż katechetyczny",
+              "acceptance": "Zgodność z zatwierdzonym konspektem i recenzją, książka, H5P i narracja.",
+              "depends_on": [
+                "MM-1.0.0-1.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-1.0.0-1.3",
+              "title": "Pilotaż dużego kursu",
+              "acceptance": "Kontrola wszystkich modułów, rozmiarów, kompletności, migracji i stabilnych identyfikatorów.",
+              "depends_on": [
+                "MM-1.0.0-1.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        },
+        {
+          "id": "MM-1.0.0-2",
+          "title": "Kryteria końcowe",
+          "tasks": [
+            {
+              "id": "MM-1.0.0-2.1",
+              "title": "Natywne testy importu i restore",
+              "acceptance": "Test aktualnego SHA, jawne wersje Moodle i PHP, powtórzenie importu bez duplikacji.",
+              "depends_on": [
+                "MM-1.0.0-1.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-1.0.0-2.2",
+              "title": "Bezpieczeństwo, dostępność i recenzje",
+              "acceptance": "Przegląd uprawnień, licencji, testy technologii asystujących; nierozwiązane krytyczne braki blokują.",
+              "depends_on": [
+                "MM-1.0.0-2.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-1.0.0-2.3",
+              "title": "Wydajność i koszt",
+              "acceptance": "Zmierzony baseline, porównanie czasu i kosztów, limity oraz ponowienia; bez obietnic procentów.",
+              "depends_on": [
+                "MM-1.0.0-2.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            }
+          ]
+        },
+        {
+          "id": "MM-1.0.0-3",
+          "title": "Wydanie",
+          "tasks": [
+            {
+              "id": "MM-1.0.0-3.1",
+              "title": "Przygotować spójne pakiety",
+              "acceptance": "Reproducible build, sumy SHA-256, changelog i macierz kompatybilności trzech komponentów.",
+              "depends_on": [
+                "MM-1.0.0-2.3"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            },
+            {
+              "id": "MM-1.0.0-3.2",
+              "title": "Przegląd i autoryzacja scalenia",
+              "acceptance": "Wymagane CI, aktualna baza i HEAD, zgoda; nie obchodzić ochrony gałęzi.",
+              "depends_on": [
+                "MM-1.0.0-3.1"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": "Verify applicable consent, access, cost and/or human review before dependent action"
+            },
+            {
+              "id": "MM-1.0.0-3.3",
+              "title": "Wydanie i odbiór hosta",
+              "acceptance": "Odrębnie autoryzowane publikacje GitHub/ChatGPT i wdrożenie Moodle, odczyt wersji i pakietu.",
+              "depends_on": [
+                "MM-1.0.0-3.2"
+              ],
+              "initial_state": "BLOCKED",
+              "blocked_reason": "Prerequisite not yet verified",
+              "external_gate": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

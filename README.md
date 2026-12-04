@@ -560,3 +560,9 @@ python -m magic_moodle moodle-publish courses/03-kurs-masazysta-med10 --dry-run
 ```
 
 Dane dostępowe przechowuj w zmiennych środowiskowych `MOODLE_URL`, `MOODLE_TOKEN` i `MOODLE_CATEGORY_ID`; tokenu nie zapisuj w repozytorium.
+
+## Aktualna roadmapa rozwoju
+
+- [Roadmapa wersji i zadań](ROADMAP.md) — wspólny plan dawnych i nowych wymagań, 12 planowanych wersji / 108 zadań.
+- [Audyt integracji i multimediów](docs/PLUGIN-AND-MULTIMEDIA-AUDIT-20261204.md) — możliwości, ograniczenia i dowody.
+- [Kolejka strukturalna AutoPilot](docs/development-backlog.json) — plan z ID, zależnościami i kryteriami odbioru; nie jest stanem wykonania.
