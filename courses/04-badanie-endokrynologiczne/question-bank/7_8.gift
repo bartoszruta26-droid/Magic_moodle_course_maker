@@ -45,3 +45,27 @@
 ~Potwierdzony odbiór całego zgłoszenia#Brak dowodu odbioru.
 ~Stwierdzenie, że objaw ustąpił#Przerwa łączności nie określa stanu osoby.
 }
+
+::ENDO_07_08_09 Chronologia::Widzisz pogorszenie kontaktu o 14:06. O 14:07 świadek podaje możliwy początek około 13:55. Który zapis jest wierny danym? {
+~Pewny początek o 14:06#To chwila obserwacji, a nie ustalony początek.
+=Obserwacja o 14:06; według relacji uzyskanej o 14:07 początek mógł być około 13:55#Rozdzielono czas zdarzenia, obserwacji i otrzymania relacji.
+~Początek o 13:55 bez zaznaczenia źródła#Relacja zawierała niepewność, której nie wolno usunąć.
+}
+
+::ENDO_07_08_10 Hipoteza::Stary opis wzmiankuje zmianę w nadnerczu, a w fikcyjnej karcie świadek podaje niepotwierdzoną glukozę. Jak uzupełnić przekaz? {
+~Obie informacje dokumentują przełom z PPGL#Sam opis nie potwierdza czynności zmiany ani mechanizmu.
+~Należy wstrzymać zgłoszenie aż do ustalenia przyczyny#Przy rozpoznanym alarmie nie opóźnia się pomocy.
+=Oznaczyć źródła i ograniczenia, bez przypisania etiologii#Dane pomocnicze nie zmieniają obserwowanego stanu w diagnozę.
+}
+
+::ENDO_07_08_11 Odbiór::Odbiorca poprawnie powtórzył alarm i jego niepewne elementy, ale nie potwierdził przejęcia. Co wolno zapisać? {
+=Potwierdzono poprawny odbiór przekazu; brak potwierdzenia przejęcia#Odbiór i odpowiedzialność to różne stany.
+~Przejęcie i wykonanie działań potwierdzone#Na podstawie powtórzenia nie da się ustalić wykonania.
+~Diagnoza potwierdzona przez odbiorcę#Powtórzenie nie sprawdza rozpoznania.
+}
+
+::ENDO_07_08_12 Rozbieżność::Drugi świadek podaje inny czas początku niż pierwszy. Jaki zapis jest właściwy zanim wyjaśni się rozbieżność? {
+~Pierwszą relację usuwa się z dokumentacji ćwiczenia#Usunięcie zaciera ślad i utrudnia interpretację.
+~Początek równa się średniej z dwóch relacji#Średnia nie jest nową obserwacją kliniczną.
+=Zapisuje się oba źródła, moment uzyskania i nieustalony początek#Chronologia i poziom pewności zostają zachowane.
+}
