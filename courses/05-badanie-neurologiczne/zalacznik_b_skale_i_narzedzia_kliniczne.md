@@ -2,6 +2,8 @@
 
 > **Przewodnik warsztatowy, nie zbiór formularzy.** Zestawienie pomaga ustalić, co opisuje dany wynik, kiedy dwa wpisy wolno zestawić i gdzie sprawdzić oficjalną instrukcję. Nie zawiera pełnych narzędzi, tabel punktowych, progów rozpoznania ani materiału wymagającego licencji. Nie nadaje uprawnień, certyfikatu ani dostępu do wydawców. Scenki są fikcyjne. W rzeczywistej sytuacji wybór narzędzia, wykonanie, interpretacja i pilność wynikają z kwalifikacji oraz procedury danej placówki; podczas alarmu nie opóźniaj działania dla wyniku skali.
 
+**Najpierw bezpieczeństwo:** [załącznik C](zalacznik_c_objawy_alarmowe_w_neurologii.md) ma osobne ćwiczenie o pilności, której nie wylicza się z jednej skali. [Załącznik D](zalacznik_d_diagnostyka_roznicowa.md) oddziela opis wzorca od hipotezy o przyczynie.
+
 **Do pracy:** [karta badania](zalacznik_a_karta_badania_neurologicznego.md) · [tabela przypadków CSV](materialy/zalacznik_b_porownywalnosc_skal.csv) · [pytania GIFT](question-bank/zalacznik_b.gift). Zobacz także [kontakt i świadomość](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md), [ocenę ruchu](16_5_praktyczna_ocena_funkcji_motorycznych.md), [koordynację i równowagę](16_8_praktyczna_ocena_koordynacji_i_rownowagi.md) oraz [chód](16_9_badanie_chodu_i_postawy.md).
 
 ## B.1. Pięć pytań przed interpretacją

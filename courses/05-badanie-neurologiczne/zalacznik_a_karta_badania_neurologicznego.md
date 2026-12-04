@@ -2,6 +2,8 @@
 
 > **Wyłącznie do symulacji.** To robocza pomoc dydaktyczna, nie formularz dokumentacji medycznej, lista obowiązkowych prób ani narzędzie diagnostyczne. Wypełniaj danymi fikcyjnymi, bez nazwisk, numerów identyfikacyjnych, danych kontaktowych, zdjęć ani kopii rzeczywistych wpisów. W praktyce obowiązują dokumentacja danej placówki, uprawnienia zawodowe i lokalne procedury; w sytuacji alarmowej dokumentowanie nie opóźnia działania.
 
+**Najpierw bezpieczeństwo:** przy nowej zmianie alarmowej [załącznik C](zalacznik_c_objawy_alarmowe_w_neurologii.md) pokazuje, jakie informacje przekazać bez czekania na całą kartę. Jeśli sytuacja na to pozwala, [załącznik D](zalacznik_d_diagnostyka_roznicowa.md) pomaga zapisać hipotezę i jej ograniczenia.
+
 **Pakiet:** [karta do druku](materialy/zalacznik_a_karta_do_druku.html) · [wiersze treningowe CSV](materialy/zalacznik_a_dane_treningowe.csv) · [bank GIFT](question-bank/zalacznik_a.gift) · [symulacja 16.12](16_12_symulacja_pelnego_badania_neurologicznego.md) · [ocena 16.13](16_13_ocena_kompetencji_i_podsumowanie_warsztatow.md).
 
 ## Cel i sposób użycia
