@@ -64,3 +64,24 @@ def test_invalid_observations_rejected(change):
         data["cost"] = 1
     with pytest.raises(ValueError):
         summarize_window(data)
+
+
+@pytest.mark.parametrize("bad_status", [[], {}, None, True])
+def test_invalid_state_type_is_rejected(bad_status):
+    data = window()
+    data["events"][0]["status"] = bad_status
+    with pytest.raises(ValueError, match="Unknown task state"):
+        summarize_window(data)
+
+
+def test_duplicate_baseline_is_rejected():
+    data = window()
+    data["baseline_done"].append("old")
+    with pytest.raises(ValueError, match="Duplicate baseline"):
+        summarize_window(data)
+
+
+def test_large_integer_tool_count_does_not_overflow_float_conversion():
+    data = window()
+    data["tool_calls"] = 10 ** 400
+    assert summarize_window(data)["tool_calls"] == 10 ** 400

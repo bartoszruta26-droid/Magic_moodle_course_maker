@@ -26,7 +26,7 @@ def _nonnegative(value, *, integer=False):
         return None
     if type(value) not in (int, float) or (integer and type(value) is not int):
         raise ValueError("Expected a nonnegative observed number or null.")
-    if value < 0 or not math.isfinite(value):
+    if value < 0 or (type(value) is float and not math.isfinite(value)):
         raise ValueError("Expected a nonnegative finite observed number.")
     return value
 
@@ -54,6 +54,8 @@ def summarize_window(window: dict) -> dict:
     if not isinstance(baseline, list) or not isinstance(events, list):
         raise ValueError("Expected baseline and event arrays.")
     already_done = {_task_id(value) for value in baseline}
+    if len(already_done) != len(baseline):
+        raise ValueError("Duplicate baseline task identity.")
     final = {}
     previous_time = start
     for event in events:
@@ -65,7 +67,7 @@ def summarize_window(window: dict) -> dict:
         previous_time = when
         task = _task_id(event["task_id"])
         status = event["status"]
-        if status not in STATES:
+        if not isinstance(status, str) or status not in STATES:
             raise ValueError("Unknown task state.")
         if status == "DONE":
             commit = event.get("commit_sha")
