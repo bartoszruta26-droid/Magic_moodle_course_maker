@@ -1,6 +1,6 @@
 # 2.5. Katechizm Kościoła Katolickiego i jego cztery części
 
-> **Pierwsza robocza jednostka lekcji.** Zawiera mapę czterech części, ćwiczenie bibliograficzne i warsztat o chrzcie. Nie jest pełną lekcją ani zastępstwem dla tekstu Katechizmu, zatwierdzonego programu lokalnego lub kompetentnej decyzji kanonicznej. Następny etap: rozbudowanie czterech odrębnych pracowni, dołożenie własnych grafik, źródeł i materiałów oraz niezależna recenzja. Nie przenosimy do oficjalnej nauki autorskich propozycji dotyczących wieku, uprawnień czy kolejności celebracji.
+> **Lekcja robocza.** Mapa czterech części, warsztat o chrzcie, osobne pracownie wiary, liturgii, moralności i modlitwy oraz synteza oparta na 1 Kor 11. Przykłady nie zastępują tekstu Katechizmu, zatwierdzonego programu lokalnego ani kompetentnej decyzji kanonicznej. Propozycje o wieku, uprawnieniach i kolejności celebracji wymagają odrębnej podstawy. Do uzupełnienia: kolejne zweryfikowane materiały, recenzja i Moodle.
 
 ## 1. Skąd wiadomo, jak czytać całość?
 
@@ -340,9 +340,55 @@ Przygotuj trzy zdania o dobru i działaniu dla młodszej grupy. Pierwsze odnosi 
 W parach otrzymujecie dwie ośmiozdaniowe odpowiedzi o fikcyjnym projekcie pomocy. W obu trzeba poprawić błędny przypis, zastąpić wymuszenie dobrowolnym zadaniem i dopisać związek z drugą częścią Katechizmu. W odpowiedzi A naprawcie w pierwszej kolejności gatunek cytatu, w odpowiedzi B zakres twierdzenia. Po zmianie przekażcie sobie tylko trzy elementy: nową wersję zdania, nieusuwaną podstawę źródłową i informację, czego źródło nie rozstrzyga. Odpowiedź jest pełna, jeśli nowy autor może wykorzystać ją bez powtórzenia błędu, a nie wtedy, gdy zgadnie, którą osobę lub grupę prowadzący wspiera.
 
 
+### 4.11. Kontrola metryki: fragment w obiegu szkolnym i internetowym
+
+#### 4.11.1. Różne daty nie zawsze oznaczają sprzeczność
+
+Rozpatrz trzy fiszki redakcyjne. Na pierwszej zapisano „Katechizm – ogłoszony w 1992”, na drugiej „wersja łacińska – 1997”, na trzeciej „dialog pytań i odpowiedzi – 2005”. To są informacje o różnych zdarzeniach. W odpowiedzi uczestnika najmniej użyteczne byłoby wybranie najnowszej daty i skreślenie pozostałych. Poproś o przypisanie do każdej fiszki typu dzieła i dokumentu. Dopiero wtedy zadaj pytanie, czy konkretne zdanie polskiego opracowania naprawdę jest przekładem tego samego fragmentu. Wkład tłumacza, redaktora i autora noty trzeba oznaczyć, jeśli ma znaczenie dla dalszego czytania.⁶ ⁷ ⁸
+
+Przykładowa metryka szkolna: „KKK 160, parafraza własna na podstawie oficjalnego tekstu angielskiego; wersja polska nie jest tu cytowana”. Odsyła do punktu, nie przypisuje własnych słów tłumaczowi i daje następnej osobie wystarczające informacje, aby sprawdziła rozumienie bez poszukiwania dokładnej frazy w dowolnej wersji. Druga metryka: „Kompendium, pytanie odnalezione przy artykule o wierze; odsyłacz do KKK 153–165”; przed ostatecznym zapisem należy przepisać dokładny numer pytania, a nie zgadywać z sąsiedztwa. Obie notatki są użyteczne, ale służą innemu etapowi: pierwsza potwierdza konkretne przypisanie, druga wyznacza dalszy sprawdzalny krok.¹⁴
+
+#### 4.11.2. Jak sprawdzać dwa przekazy bez arbitralnej hierarchii języków
+
+Jeśli dwa opracowania podają inne słowo w tłumaczeniu jednego terminu, zaznacz pełne miejsce różnicy. Przejdź do akapitu poprzedniego i następnego, by sprawdzić, czy przekład dotyczy tej samej wypowiedzi i zachowuje zakres negacji. Potem wyszukaj wspólne odsyłacze albo termin wydania typicznego. W raporcie odpowiedz na dwa niezależne pytania: „Który tekst mam przed sobą?” oraz „Czy różnica naprawdę zmienia sens twierdzenia?”. Informacja o języku jest potrzebna do sprawdzenia cytatu; sama nie czyni wersji autora wiarygodniejszą. Gdy nie potrafisz rozstrzygnąć różnicy językowej, nie poprawiaj źródła na wyczucie. Napisz, co porównano i gdzie należy szukać dalszego wyjaśnienia.⁷
+
+Przykład do samodzielnej pracy: porównaj w §§4.5–4.8 dwa wystąpienia słowa „wiara”, jedno w opisie odpowiedzi człowieka, drugie przy wytrwałości w modlitwie. Nie rysuj znaku równości między funkcjami źródłowymi tylko dlatego, że można je nazwać jednym polskim słowem. Pierwsze miejsce należy czytać w toku opisu łaski i wolności, drugie w toku omówienia realnych trudności modlitwy. Podaj, co łączy oba miejsca, oraz zdanie, które zapobiega zbyt szerokiemu wnioskowi: np. „Trudność doświadczenia modlitwy nie pozwala ustalić braku wiary”.¹⁴ ²⁵
+
+#### 4.11.3. Przypadek C11: skrót z podpisem „cytat”
+
+Uczestnik otrzymuje planszę z twierdzeniem: „Nie ma powodu pytać o sens modlitwy, jeśli wystarczają informacje z pierwszej części – KKK 2558”. Wydawca planszy nie podaje, w jakim języku znalazł sformułowanie. Praca ma trzy kroki. Najpierw porównaj zdanie z KKK 2558, gdzie część IV zostaje powiązana z całym misterium i pozostałymi częściami. Następnie zapisz alternatywną, sprawdzalną parafrazę, która zachowuje związek bez zastępowania jednego działu innym. Na koniec w karcie poprawek podaj, czego należałoby jeszcze dopisać, gdyby ktoś chciał użyć cytatu dosłownego. W odpowiedzi rozróżnij błąd merytoryczny planszy od braku danych bibliograficznych: obecność pełnej metryki nie poprawiłaby pierwotnego sensu.⁵
+
+Wersja sprawdzająca pracę samodzielną: poproś o poprawę innego zdania z identycznym błędem przypisania, np. „Część III znosi potrzebę czytania o sakramentach”. Nie uznawaj sprawności powtórzenia tej samej odpowiedzi za dowód rozumienia. Uczestnik powinien pokazać w nowym przykładzie, na czym polega odrębne zadanie danej części oraz dlaczego porządek wykładu nie oznacza, że można odrzucić inne punkty wyjścia. Krótka odpowiedź bez metafor jest wystarczająca, jeśli obejmuje oba elementy.¹ ⁴
+
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
-Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciola_katolickiego.md) zawiera już materiał Vatican News o rocznicy Katechizmu; w 2.5 użyj go pomocniczo do rozpoznania gatunku, **nie licz jako nowego filmu**. Metadane wydawcy potwierdzono w poprzednim przebiegu, nie potwierdzono odtwarzania i napisów. Alternatywa: `Fidei depositum` nr 3 oraz KKK 13–17. Uczestnik odpowiada na pytanie o cztery powiązane części na podstawie tych tekstów, nie na podstawie opisu filmu ani daty obchodów. Rozdział wymaga uzupełnienia własnej warstwy multimedialnej.
+Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciola_katolickiego.md) zawiera już materiał Vatican News o rocznicy Katechizmu; w 2.5 użyj go pomocniczo do rozpoznania gatunku, **nie licz jako nowego filmu**. Metadane wydawcy potwierdzono w poprzednim przebiegu, nie potwierdzono odtwarzania i napisów. Alternatywa: `Fidei depositum` nr 3 oraz KKK 13–17. Uczestnik odpowiada na pytanie o cztery powiązane części na podstawie tych tekstów, nie na podstawie opisu filmu ani daty obchodów. Poniżej podano odrębne pomoce dla poszczególnych pracowni.
+
+### 5.1. Audiencja o Komunii, 21 marca 2018 r.
+
+[Vatican News – Italiano, „Udienza Generale 21 Marzo 2018 Papa Francesco”](https://www.youtube.com/watch?v=BqeWHabYWcA), YouTube, audiencja katolicka. W metadanych 4.12.2026 potwierdzono tytuł, datę wydarzenia i oficjalny włoski kanał. Nie potwierdzono odtwarzania, języka całej ścieżki, napisów ani ich synchronizacji. Nagranie nie jest samodzielnym źródłem warunków przyjęcia Komunii. Nie kopiowano filmu; prawa ponownego użycia nieustalone.
+
+**Zadanie do §4.6:** porównaj wyrażenie o uczcie eucharystycznej przytoczone w [oficjalnym tekście audiencji](https://www.vatican.va/content/francesco/en/audiences/2018/documents/papa-francesco_20180321_udienza-generale.html) z KKK 1324–1327. **Alternatywa tekstowa po polsku:** papież objaśnia język zaproszenia na ucztę jako wyraz zjednoczenia z Chrystusem; KKK wyjaśnia równocześnie miejsce Eucharystii w całym życiu Kościoła. Wskaż, na jakie osobne pytania odpowiadają obydwa teksty. Nie trzeba oglądać celebracji, aby znaleźć źródło argumentu.²⁸
+
+### 5.2. Audiencja o modlitwie, 19 maja 2021 r.
+
+[Radio Watykańskie / Vatican News, „Udienza generale 19 maggio 2021”](https://www.vaticannews.va/it/podcast/udienza-generale-di-papa-francesco/2021/05/udienza-generale-19-maggio-2021.html), odcinek włoskiego podcastu. Strona wydawcy potwierdza tytuł, datę, nazwisko autorki relacji Debory Donnini i obecność elementu audio. Nie potwierdzono działania odtwarzacza, pełnej ścieżki i ewentualnej transkrypcji samego odcinka; nie jest to zapis całej audiencji odnaleziony w niezależnej kontroli. Praw ponownego użycia nie potwierdzono; podano tylko odsyłacz.
+
+**Zadanie do §4.8:** przy użyciu [opublikowanego polskiego tekstu audiencji](https://www.vatican.va/content/francesco/pl/audiences/2021/documents/papa-francesco_20210519_udienza-generale.html) wskaż, w których zdaniach Franciszek przywołuje KKK 2729 i 2731, a które są jego zastosowaniem pastoralnym. **Alternatywa tekstowa po polsku:** KKK rozróżnia rozproszenie od oschłości; katecheza pokazuje, jak można o tych trudnościach rozmawiać bez utożsamiania odczucia z automatycznym osądem wiary. Nie przyjmuj, że każdy fragment polskiej publikacji został odczytany w odcinku.²⁵ ²⁶
+
+### 5.3. Audiencja o działaniu cnotliwym, 13 marca 2024 r.
+
+[Vatican News – Italiano, „Udienza Generale 13 marzo 2024 Papa Francesco”](https://www.youtube.com/watch?v=ge0JhEczRS0), YouTube. Zweryfikowano datę i tytuł na kanale. Podstawę merytoryczną potwierdza [polski tekst audiencji](https://www.vatican.va/content/francesco/pl/audiences/2024/documents/20240313-udienza-generale.html), który przywołuje KKK 1803. [Wersja opisana jako LIS](https://www.youtube.com/watch?v=nPGwEZ7fnaQ) jest wariantem tego samego wydarzenia, nie drugim materiałem; LIS oznacza włoski język migowy, nie PJM. Odtwarzania, rzeczywistej obecności tłumacza w całym nagraniu i napisów nie sprawdzano; nie potwierdzono praw ponownego użycia pliku.
+
+**Zadanie do §4.7:** zestaw jednorazową poprawną decyzję w C6 z przykładem utrwalonej dyspozycji do dobrego działania. **Alternatywa tekstowa po polsku:** w KKK 1803 cnota oznacza dyspozycję trwałą; KKK 1806 pomaga ocenić środek prowadzący do dobra. Ułóż dwa zdania oddzielające pojedynczą decyzję od wyrobionej praktyki, bez wydawania sądu o całym człowieku.²³ ²⁹
+
+### 5.4. Tekst do porównania z przewodnikiem lokalnym
+
+[Katechizm według bł. Edmunda Bojanowskiego](https://www.vaticannews.va/pl/kosciol/news/2023-04/katechizm-wedlug-bl-edmunda-bojanowskiego.html), materiał informacyjny polskiej redakcji Vatican News, 12.04.2023. Na stronie potwierdzono tytuł, autora relacji i opis wykorzystania układu czterech części w materiale skierowanym głównie do rodziców. Wersję podano jako **źródło tekstowe**, nie licząc jej jako nagrania. Porównaj metodę dialogową opisaną w relacji z podziałem KKK 13–17 oraz zasadą adaptacji w KKK 23–25. Pytanie: które zdanie opisuje metodę przekazu, a które odsyła do nauki Kościoła? Wspólny układ nie czyni z pomocy autorskiej drugiego tekstu typicznego.¹ ³⁰
+
+[Bank GIFT do samokontroli lekcji 2.5](question-bank/02_05.gift). Pytania pomagają sprawdzić pojęcia i rozróżnienia, lecz nie zastępują wykonania analizy źródła w §4.9 ani nie oceniają osobistej wiary.
+
 
 ## 6. Bibliografia robocza (Vancouver)
 
@@ -377,4 +423,8 @@ Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciol
 
 27. United States Conference of Catholic Bishops. First Letter to the Corinthians 11:17–34, tekst biblijny i odrębne noty redakcyjne [Internet]. Waszyngton [cyt. 2026 gru 4]. [Tekst](https://bible.usccb.org/bible/1corinthians/11).
 
-*Status: prace redakcyjne trwają. Nie zweryfikowano importu Moodle, renderowania Mermaid ani niezależnej recenzji.*
+28. Franciszek. Audiencja ogólna o Komunii [Internet]. Watykan; 2018 mar 21 [cyt. 2026 gru 4]. [Tekst angielski](https://www.vatican.va/content/francesco/en/audiences/2018/documents/papa-francesco_20180321_udienza-generale.html).
+29. Franciszek. Audiencja o działaniu cnotliwym [Internet]. Watykan; 2024 mar 13 [cyt. 2026 gru 4]. [Tekst polski](https://www.vatican.va/content/francesco/pl/audiences/2024/documents/20240313-udienza-generale.html).
+30. Ołdakowski K. Katechizm według bł. Edmunda Bojanowskiego [Internet]. Vatican News – Polski; 2023 kwi 12 [cyt. 2026 gru 4]. [Relacja wydawcy](https://www.vaticannews.va/pl/kosciol/news/2023-04/katechizm-wedlug-bl-edmunda-bojanowskiego.html).
+
+*Status: robocze opracowanie. Warstwa nagrań wymaga rozbudowania; nie zweryfikowano importu Moodle, renderowania Mermaid ani niezależnej recenzji.*
