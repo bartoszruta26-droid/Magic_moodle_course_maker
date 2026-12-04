@@ -16,7 +16,7 @@ READ = "local_magicmoodle_course_snapshot"
 EDIT = "local_magicmoodle_edit_course_content"
 
 
-def read_snapshot(client: MoodleClient, courseid: int) -> dict:
+def read_snapshot(client: MoodleClient, courseid: int, *, page_size: int = 20) -> dict:
     if type(courseid) is not int or courseid <= 1:
         raise MoodleAPIError("Explicit non-site course ID required.")
     site = client.site_info()
@@ -35,17 +35,41 @@ def read_snapshot(client: MoodleClient, courseid: int) -> dict:
                 "sections": [{"section": sec.get("section"), "name": sec.get("name"),
                               "modules": [{"cmid": mod.get("id"), "name": mod.get("name"), "type": mod.get("modname")}
                                           for mod in sec.get("modules", [])]} for sec in sections]}
-    result = client.call(READ, {"courseid": courseid})
-    try:
-        snapshot = json.loads(result["snapshot"])
-    except (KeyError, TypeError, ValueError) as exc:
-        raise MoodleAPIError("Invalid snapshot response.") from exc
-    if (not isinstance(snapshot, dict) or snapshot.get("courseid") != courseid
-            or snapshot.get("site_sha256") != expected_site
-            or not isinstance(snapshot.get("activities"), list)):
-        raise MoodleAPIError("Course snapshot identity mismatch.")
-    snapshot["inventory_only"] = False
-    return snapshot
+    if type(page_size) is not int or not 1 <= page_size <= 100:
+        raise MoodleAPIError("Invalid snapshot page size.")
+    cursor = 0
+    snapshot = None
+    ids = set()
+    for _ in range(1000):
+        result = client.call(READ, {"courseid": courseid, "aftercmid": cursor, "limit": page_size})
+        try:
+            page = json.loads(result["snapshot"])
+        except (KeyError, TypeError, ValueError) as exc:
+            raise MoodleAPIError("Invalid snapshot response.") from exc
+        if (not isinstance(page, dict) or page.get("courseid") != courseid
+                or page.get("site_sha256") != expected_site
+                or not isinstance(page.get("activities"), list)):
+            raise MoodleAPIError("Course snapshot identity mismatch.")
+        activities = page["activities"]
+        for activity in activities:
+            cmid = activity.get("cmid") if isinstance(activity, dict) else None
+            if type(cmid) is not int or cmid <= cursor or cmid in ids:
+                raise MoodleAPIError("Invalid or repeated snapshot activity ID.")
+            ids.add(cmid)
+        if snapshot is None:
+            snapshot = {**page, "activities": []}
+        elif any(page.get(k) != snapshot.get(k) for k in ("shortname", "fullname", "visible", "sections")):
+            raise MoodleAPIError("Course structure changed during snapshot read.")
+        snapshot["activities"].extend(activities)
+        next_cursor = page.get("next_aftercmid")
+        if next_cursor is None:
+            snapshot.pop("next_aftercmid", None)
+            snapshot["inventory_only"] = False
+            return snapshot
+        if type(next_cursor) is not int or next_cursor <= cursor or not activities or next_cursor != max(a["cmid"] for a in activities):
+            raise MoodleAPIError("Invalid snapshot cursor.")
+        cursor = next_cursor
+    raise MoodleAPIError("Snapshot page limit exceeded.")
 
 
 def apply_edit(client: MoodleClient, snapshot: dict, operation: dict, backup: Path, *, apply: bool = False) -> dict:

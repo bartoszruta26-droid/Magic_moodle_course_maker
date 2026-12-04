@@ -61,3 +61,21 @@ def test_unchanged_readback_is_not_success(tmp_path):
         with pytest.raises(MoodleAPIError, match="cannot be reconciled"):
             apply_edit(fake, snap, {"action":"edit-basic", "cmid":8, "revision":"a"*64}, tmp_path, apply=True)
     assert fake.calls.count(EDIT) == 1
+
+def test_snapshot_cursor_pages():
+    import json
+    class Paged(Fake):
+        def call(self, name, params):
+            cursor = params["aftercmid"]
+            page = {**SNAP, "activities": [{"cmid": 8 if cursor == 0 else 10}],
+                    "next_aftercmid": 8 if cursor == 0 else None}
+            return {"snapshot": json.dumps(page)}
+    assert [a["cmid"] for a in read_snapshot(Paged(), 3)["activities"]] == [8, 10]
+
+def test_snapshot_repeated_cursor_rejected():
+    import json
+    class Repeated(Fake):
+        def call(self, name, params):
+            return {"snapshot": json.dumps({**SNAP, "next_aftercmid": 8})}
+    with pytest.raises(MoodleAPIError, match="repeated"):
+        read_snapshot(Repeated(), 3)
