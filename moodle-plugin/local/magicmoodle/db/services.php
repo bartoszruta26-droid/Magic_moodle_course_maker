@@ -2,6 +2,11 @@
 defined('MOODLE_INTERNAL') || die();
 
 $functions = [
+    'local_magicmoodle_read_media_chunk' => [
+        'classname' => '\local_magicmoodle\external\read_media_chunk',
+        'description' => 'Read a bounded chunk of a course learning attachment.',
+        'type' => 'read', 'ajax' => false, 'capabilities' => 'moodle/course:manageactivities',
+    ],
     'local_magicmoodle_course_snapshot' => [
         'classname' => '\local_magicmoodle\external\course_snapshot',
         'description' => 'Read course learning content, stable IDs and revisions without participant data.',
