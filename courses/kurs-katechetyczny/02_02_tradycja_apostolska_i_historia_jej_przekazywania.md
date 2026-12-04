@@ -406,6 +406,28 @@ Otwórz [autorską kartę CSV](assets/02_02_karta_porownania_kanonu.csv) lub sko
 
 **Przypadek:** slajd katechety podaje „Atanazy nie wspomina o Tobiaszu, więc z pewnością był powszechnie nieznany”. Popraw go w dwóch krokach. Najpierw znajdź § 7 i wycofaj fałszywe twierdzenie o niewspominaniu. Potem usuń wniosek o powszechnej recepcji, którego ten list nie uzasadnia. Zaproponuj prostą podpisaną formułę: „W tym liście Tobiasz jest wzmiankowany w grupie lektur formacyjnych; w KKK 120 występuje w wykazie ksiąg Starego Testamentu”. W razie dyskusji międzywyznaniowej nie przypisuj wszystkim rozmówcom tej samej historii recepcji lub listy. Zaznacz, że ćwiczenie porównuje konkretny list i katolicki Katechizm, nie rozstrzyga o normach innych wspólnot.
 
+## 18. Nicea: rozpoznaj źródło przed przypisaniem wypowiedzi
+
+### 18.1. Konferencja Angelicum: temat wystąpienia nie jest tekstem Soboru
+
+[NICAEA and the Church of the Third Millennium – Thursday, June 5: The Nicene Faith](https://www.youtube.com/watch?v=ivOwlM9S7eg), Angelicum, YouTube. Nagranie wskazuje sesję z 5 czerwca 2025 r. i odrębne wystąpienia w ramach konferencji z 4–7 czerwca. Angielski tytuł i kanał potwierdzono w oEmbed 4 grudnia 2026 r.; języków całej ścieżki, odtwarzania, napisów i licencji nie potwierdzono. Jest to materiał akademicki z udziałem różnych tradycji chrześcijańskich, a nie akt Soboru ani jednolite nauczanie wszystkich prelegentów. Nie liczymy wystąpień z jednego odnośnika jako oddzielnie zweryfikowanych nagrań.
+
+**Zadanie bez odtwarzacza:** z [programu Angelicum i IOTA](https://angelicum.it/wp-content/uploads/2025/05/Nicaea-2025-Conference-Program-FINAL-with-Papal-Audience.pdf) odszukaj sesję z 5 czerwca i osobno przypisz nazwisko, tytuł organizatora i afiliację prelegenta. Z tytułów wybierz jedno pytanie o recepcję wyrażenia lub tekstu wyznania. Użyj [informacji uczelni o konferencji](https://angelicum.it/news/following-the-conference-nicaea-the-church-of-the-third-millennium/) do wyjaśnienia, kto zorganizował spotkanie. Program nie jest streszczeniem tego, co mówca rzeczywiście powiedział. Jeżeli piszesz: „w wystąpieniu zinterpretowano termin…”, podaj treść lub wiarygodny zapis wystąpienia. W przeciwnym razie zachowaj uczciwą formę: „program zapowiada takie pytanie”.
+
+### 18.2. Dwa wydarzenia WCC: perspektywa rozpoznawalna, nie uogólniona
+
+[WCC Faith and Order webinar: Nicaea and the Peace Witness of the Church](https://www.youtube.com/watch?v=t27ljo3H3Zs), World Council of Churches, YouTube, 15 lipca 2025 r.; współorganizator Mennonite World Conference. Odczytano angielskie metadane tytułu i kanału 4 grudnia 2026 r. Odtwarzanie, napisy, język całego nagrania i licencja niepotwierdzone. [Relacja organizatora](https://www.oikoumene.org/news/webinar-explores-nicaea-and-the-peace-witness-of-the-church) pozwala odczytać pytanie o chrześcijańskie świadectwo pokoju z przedstawionej perspektywy mennonickiej i anabaptystycznej. To nie protokół z 325 r. ani źródło powszechnego nauczania katolickiego. **Zadanie:** wskazać autora jednej opisanej wypowiedzi i odróżnić jej pytanie o praktykę współczesną od pytania o dawną redakcję symbolu.
+
+[WCC Faith and Order webinar: Ecumenical Perspectives on Nicaea and its Legacy](https://www.youtube.com/watch?v=jjhwocevqZk), World Council of Churches, YouTube; wydarzenie 25 września 2025 r. według WCC, publikacja w YouTube 26 września. Tytuł i kanał potwierdzono 4 grudnia 2026 r. Odtwarzanie, napisy, język całej ścieżki i licencja niepotwierdzone. [Relacja organizatora](https://www.oikoumene.org/news/webinar-presents-key-publications-on-nicaea-and-its-legacy) wyjaśnia kontekst prezentacji różnych publikacji z okazji jubileuszu. Jest to inne wydarzenie niż panel lipcowy i inne zadanie: **wybierz opis jednej publikacji i zapisz, kto ją przedstawia oraz czy tekst opisuje jej temat, czy przytacza jej wniosek**. Nie przypisuj wszystkim Kościołom tezy wyczytanej w jednym streszczeniu.
+
+| Pytanie do materiału | Sesja uczelniana | Panel WCC o pokoju | WCC o publikacjach |
+|---|---|---|---|
+| Co może być pierwszym wynikiem? | Powiązanie zapowiedzianego tematu z autorem i kontekstem | Rozpoznanie perspektywy wyznaniowej i pytania współczesnego | Ustalenie, czy mowa o książce, artykule, czy interpretacji prelegenta |
+| Czego program lub streszczenie nie dowodzi? | Że odczytano konkretną tezę dosłownie w nagraniu | Że stanowisko jednego panelu wyraża Magisterium katolickie | Że poznano pełne wyniki publikacji lub zgodne zdanie wszystkich autorów |
+| Jak zachować porównywalność? | Posługuj się konkretną nazwą sesji | Nie zamieniaj daty wydarzenia na rok obrad historycznych | Nie zamieniaj daty publikacji nagrania na datę wydarzenia |
+
+**Klucz wspólny:** wskaż, kto twierdzi, o jakiej epoce i w jakim dokumencie mówi. Jest dopuszczalne, że dwa współczesne źródła używają słowa „nicejski” dla podobnej tradycji, ale odpowiadają na różne pytania. Nie traktuj porównania jako głosowania nad treścią wiary. Nie wymagaj deklaracji konfesyjnej uczestnika, sprawdź tylko dokładność przypisania.
+
 ## Sprawdzenie wiedzy
 
 [20 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
