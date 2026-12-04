@@ -74,6 +74,28 @@ W próbie zwrotnej odbiorca ma powtórzyć **co wiadomo**, **na czym to oparto**
 
 Ważne ograniczenie edukacyjne: w ćwiczeniu nie odtwarza się pełnej oceny klinicznej ani nie ustala terminów lub progów operacji. W rzeczywistej opiece nowy lub pogarszający się problem, w tym dotyczący widzenia, zgłasza się właściwemu personelowi według lokalnej ścieżki; nie czeka się na dokończenie arkusza szkoleniowego.
 
+
+### 4.3. Przytarczyce: potwierdzenie rozpoznania nie jest lokalizacją zmiany
+
+Przy podejrzeniu pierwotnej nadczynności przytarczyc rozdziel pytanie o podstawę rozpoznania od pytania o plan zabiegu. Międzynarodowy Fifth International Workshop [6] odróżnia interpretację kliniczną i biochemiczną od obrazowania przedoperacyjnego, którego nie zaleca jako narzędzia do stawiania rozpoznania. NICE NG132 [7] omawia rozpoznawanie, skierowanie i obrazowanie przedoperacyjne w odrębnych częściach. W części 1.4 obrazowanie dotyczy osób, u których planuje się operację, i ma znaczenie wtedy, gdy pomaga wybrać podejście chirurgiczne. To wskazanie dotyczące organizacji opieki w Anglii, a nie gotowa procedura zlecania badań dla uczestników tego kursu.
+
+| Pytanie w dokumentacji | Jakie informacje można wpisać | Jak nie nadinterpretować |
+| --- | --- | --- |
+| Na czym oparto ocenę biochemiczną? | Oznaczenia z datą, jednostką i zakresem laboratorium; jeśli dostępne, interpretacja zespołu. | Nie wyprowadzać indywidualnego rozpoznania z jednego wyniku ani z listy wyników bez oceny. |
+| Czy raport obrazowy wskazuje lokalizację? | Zacytować sens opisu, z uwzględnieniem niepewności autora i rodzaju badania. | Nie zamieniać „podejrzenie” na „potwierdzono”. Brak wskazanej lokalizacji nie jest wynikiem oznaczenia hormonalnego. |
+| Czy jest decyzja i kto ją potwierdził? | Zaznaczyć, czy jest prośba o konsultację, przyjęcie skierowania, czy decyzja podpisana przez zespół. | Ani wynik obrazu, ani potwierdzenie przyjęcia dokumentów nie zastępują decyzji o leczeniu. |
+
+**Próba warsztatowa.** Losuj [cztery karty Q1–Q4 (CSV)](materialy/8_3_przytarczyce_karty_oceny.csv). Wypełnij tylko obserwację, ograniczenie i jedno pytanie do dalszego wyjaśnienia. Przed przekazaniem zapisu drugi uczestnik wskazuje, która warstwa wymaga jeszcze dowodu. Nie umieszczaj rzeczywistych danych osobowych ani indywidualnych wyników na kartach.
+
+| Karta | Materiał fikcyjny | Odpowiedź dydaktyczna |
+| --- | --- | --- |
+| Q1 | W opisie USG jest podejrzenie zmiany. Pakiet nie zawiera oceny biochemicznej. | To raport lokalizacyjny, a nie potwierdzenie pierwotnej nadczynności. Wskaż, której warstwy nie ma. |
+| Q2 | W karcie z konsultacji jest potwierdzone rozpoznanie; dwa raporty różnią się co do lokalizacji. | Oddziel rozpoznanie udokumentowane przez zespół od sprzeczności lokalizacyjnej. Zapisz oba źródła, nie wybieraj ich za zespół. |
+| Q3 | Dołączono wynik z laboratorium bez jednostki i zakresu; drugi raport zawiera oba pola. | Brakująca informacja ogranicza porównanie. Nie dopisuj jednostki z drugiego raportu. |
+| Q4 | Skierowanie odebrano, a pole „decyzja po konsultacji” jest puste. | Odbiór jest potwierdzony, decyzja nie. Nie dopisuj terminu albo wskazania do zabiegu. |
+
+Przy omawianiu nie stosuje się progów operacji, nie wybiera metody leczenia i nie odtwarza całej ścieżki diagnostycznej. Kiedy w rzeczywistej sprawie pojawia się sprzeczność, ocenę i dalszy tok ustala właściwy zespół zgodnie z lokalną procedurą.
+
 ## 5. Materiały internetowe i piśmiennictwo Vancouver
 
 1. Fassnacht M, Tsagarakis S, Terzolo M, Tabarin A, Sahdev A, Newell-Price J, et al. European Society of Endocrinology clinical practice guidelines on the management of adrenal incidentalomas, in collaboration with the European Network for the Study of Adrenal Tumors. Eur J Endocrinol. 2023;189(1):G1–G42. [doi:10.1093/ejendo/lvad066](https://academic.oup.com/ejendo/article/189/1/G1/7198474). Wytyczne europejskie, EN, odczyt 4 gru 2026. Zadanie: wskaż, które pytanie w karcie A pozostaje bez odpowiedzi po odczycie samego obrazu.
@@ -83,4 +105,7 @@ Ważne ograniczenie edukacyjne: w ćwiczeniu nie odtwarza się pełnej oceny kli
 
 5. Fleseriu M, Gurnell M, McCormack A, Fukuoka H, Glezer A, Langlois F, et al. Pituitary incidentaloma: a Pituitary Society international consensus guideline statement. Nat Rev Endocrinol. 2025;21(10):638–655. [doi:10.1038/s41574-025-01134-8](https://doi.org/10.1038/s41574-025-01134-8). Międzynarodowy konsensus, EN; odczyt 4 gru 2026. Zadanie: rozdziel, która część źródła omawia obrazowanie, hormony i ocenę wzrokową, a która dotyczy dalszej decyzji zespołu.
 
-Materiały źródłowe mają alternatywę w postaci polskich kart i opisu diagramu. Nie kopiowano grafik i nie dodano filmu. W dalszej pracy potrzebne są niezależna ocena ćwiczenia dotyczącego przysadki oraz odrębne części o przytarczycach i innych wskazaniach oraz niezależna recenzja kliniczna i próba importu Moodle.
+6. Bilezikian JP, Khan AA, Silverberg SJ, El-Hajj Fuleihan G, Marcocci C, Minisola S, et al. Evaluation and management of primary hyperparathyroidism: summary statement and guidelines from the Fifth International Workshop. J Bone Miner Res. 2022;37(11):2293–2314. [doi:10.1002/jbmr.4677](https://doi.org/10.1002/jbmr.4677). Międzynarodowe wytyczne, EN; odczyt 4 gru 2026. Zadanie: znajdź rozróżnienie między rozpoznawaniem a celem przedoperacyjnego obrazowania.
+7. National Institute for Health and Care Excellence. [Hyperparathyroidism (primary): diagnosis, assessment and initial management. NG132](https://www.nice.org.uk/guidance/ng132/chapter/recommendations) [Internet; cyt. 4 gru 2026]. Zalecenia dla Anglii, EN; rozdziały 1.1, 1.3 i 1.4. Zadanie: wskaż, w której części wytycznych jest mowa o planowaniu podejścia chirurgicznego, bez przypisywania wskazań fikcyjnej osobie.
+
+Materiały źródłowe mają alternatywę w postaci polskich kart i opisu diagramu. Nie kopiowano grafik i nie dodano filmu. W dalszej pracy potrzebne są niezależna ocena ćwiczenia dotyczącego przysadki oraz recenzja części o przytarczycach oraz odrębne części o innych wskazaniach oraz niezależna recenzja kliniczna i próba importu Moodle.
