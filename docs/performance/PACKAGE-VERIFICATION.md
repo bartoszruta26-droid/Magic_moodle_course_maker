@@ -1,0 +1,3 @@
+# Package verification
+
+The build workflow now runs on feature branches as well as main, tags and pull requests. It builds wheel and sdist, checks their metadata using twine, installs the wheel into an isolated virtual environment outside the checkout, checks installed version and a GIFT parse without native binaries, runs the installed CLI, and records distribution SHA-256. No publication or installation in a real Moodle site. Native executables and experimental shared libraries remain separate test artifacts; the default Python parser has no native binary requirement. Successful build does not alone imply a release.
