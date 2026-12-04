@@ -61,12 +61,19 @@ def fixture(kind: str, size: int, root: Path):
     if kind == "archive":
         archive = root / "synthetic.mbz"
         with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED) as z:
-            z.writestr("moodle_backup.xml", "<moodle_backup><original_course_id>3</original_course_id>"
-                       "<setting><name>users</name><value>0</value></setting></moodle_backup>")
-            z.writestr("course/course.xml", '<course id="3"/>')
+            def write_member(name, content):
+                # Stable archive bytes across processes and wall-clock boundaries.
+                info = zipfile.ZipInfo(name, date_time=(2000, 1, 1, 0, 0, 0))
+                info.compress_type = zipfile.ZIP_DEFLATED
+                info.create_system = 3
+                info.external_attr = 0o100644 << 16
+                z.writestr(info, content)
+            write_member("moodle_backup.xml", "<moodle_backup><original_course_id>3</original_course_id>"
+                         "<setting><name>users</name><value>0</value></setting></moodle_backup>")
+            write_member("course/course.xml", '<course id="3"/>')
             entries = "".join(f"<file><filename>file-{i}.txt</filename><filesize>0</filesize></file>"
                               for i in range(size))
-            z.writestr("files.xml", "<files>" + entries + "</files>")
+            write_member("files.xml", "<files>" + entries + "</files>")
         length = archive.stat().st_size
         with archive.open("rb") as stream:
             digest = hashlib.sha256(stream.read()).hexdigest()

@@ -23,3 +23,13 @@ def test_reject_invalid_measurement():
         measure("gift", 1, "short")
     with pytest.raises(ValueError):
         measure("gift", 1, SHA, repetitions=0)
+
+
+def test_archive_fixture_uses_fixed_metadata(tmp_path):
+    import zipfile
+    from magic_moodle.performance_baseline import fixture
+
+    operation, _ = fixture("archive", 2, tmp_path)
+    assert operation()["archive_verified"]
+    with zipfile.ZipFile(tmp_path / "synthetic.mbz") as archive:
+        assert all(member.date_time == (2000, 1, 1, 0, 0, 0) for member in archive.infolist())
