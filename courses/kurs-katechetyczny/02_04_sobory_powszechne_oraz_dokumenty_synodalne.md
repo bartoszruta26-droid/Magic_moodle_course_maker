@@ -146,3 +146,86 @@ Uczeń zestawia zdanie Chalcedonu z umieszczonym obok zdaniem z deklaracji 1973 
 | „Wspólna wypowiedź przywróciła wtedy pełną komunię” | Nie wnioskować tego z samej podpisanej deklaracji | Odrębny akt, którego ten dokument nie zastępuje |
 | „Badacz przedstawia hipotezę o historycznym słownictwie” | Oznaczyć badacza i hipotezę, przytoczyć analizowaną edycję | Nie wystarcza do przypisania hipotezie autorytetu soborowego |
 
+## 7. Synod Biskupów: słuchanie, dokument końcowy, akt Biskupa Rzymskiego
+
+### 7.1. Kan. 342–344 i zwyczajny tryb doradczy
+
+Synod Biskupów w katolickim ujęciu prawa jest zgromadzeniem pomagającym Biskupowi Rzymskiemu radą w określonych kwestiach; nie jest drugim soborem powszechnym.¹ Kan. 343 rozróżnia omawianie spraw i przedstawianie wniosków oraz sytuację, w której papież udzielił zgromadzeniu określonej władzy rozstrzygania; wtedy decyzje wymagają ratyfikacji papieskiej. Kanał słuchania, uczestnictwo innych osób przewidziane w danym trybie, wkład zespołów eksperckich i głosowanie członków należy opisywać osobno. Z tego, że w zgromadzeniu są uczestnicy z różnych powołań, nie wynika, że każda forma uczestnictwa ma te same kompetencje. Z kolei określenie „doradczy” nie znaczy „wyniki słuchania można arbitralnie wyrzucić”.
+
+*Episcopalis communio* opisuje fazy przygotowania, celebracji i wykonania.¹⁶ W fazie przygotowawczej można zbierać doświadczenia i opisy sytuacji; w toku prac powstają materiały o różnej randze; we wdrażaniu rozważa się to, co przedstawiono i przyjęto w odpowiednich zakresach. Na warsztacie umieść trzy różne karty: kwestionariusz, robocze podsumowanie i dokument końcowy. To nie trzy kolejne „wersje prawa”, lecz trzy ślady różnych etapów. Wspólnota może skorzystać z pytań roboczych bez ogłaszania ich postulatów jako nauczania przyjętego przez Kościół.
+
+### 7.2. Art. 18 § 1 i § 2: nie wystarcza sam link do PDF
+
+Art. 17 § 3 dotyczy aprobaty członków dokumentu końcowego zgodnie z prawem specjalnym. Następnie art. 18 § 1 przewiduje przedstawienie dokumentu Biskupowi Rzymskiemu, który decyduje o publikacji; **w przypadku wyraźnego zatwierdzenia** przez niego dokument uczestniczy w zwyczajnym nauczaniu Następcy Piotra. Art. 18 § 2 opisuje inny przypadek: jeżeli Synod uprzednio otrzymał głos rozstrzygający zgodnie z kan. 343, udział w zwyczajnym nauczaniu wiąże się z papieskim potwierdzeniem i promulgacją; dokument publikuje się wtedy z podpisem Biskupa Rzymskiego i podpisami członków.¹˒¹⁶ Słowa „aprobata” i „zatwierdzenie” w tłumaczeniach mogą być użyte niejednolicie. Zawsze sprawdź **kto, co, w którym paragrafie, po jakim wcześniejszym akcie**. Nie rozstrzygaj trybu po samym ogólnym komunikacie prasowym.
+
+```mermaid
+flowchart TD
+    A["Dokument końcowy i aprobata członków"] --> B["Przedstawienie Biskupowi Rzymskiemu"]
+    B --> C{"Czy uprzednio udzielono władzy rozstrzygania?"}
+    C -->|Nie| D["Sprawdź odrębnie decyzję o publikacji"]
+    D --> E{"Jest wyraźne zatwierdzenie według art. 18 par. 1?"}
+    E -->|Nie| F["Nie przypisuj udziału wyłącznie na podstawie publikacji"]
+    E -->|Tak| G["Udział w zwyczajnym nauczaniu Następcy Piotra"]
+    C -->|Tak| H["Sprawdź ratyfikację i promulgację według art. 18 par. 2"]
+    H --> I{"Oba akty są poświadczone?"}
+    I -->|Tak| G
+    I -->|Nie| F
+    G --> J["Odczytaj zakres i warunki miejscowego wykonania"]
+```
+
+Ten schemat przedstawia dwa tryby z art. 18, nie katalog sposobów wykonywania Magisterium w całym Kościele. Kiedy nie ma dowodu, że zgromadzeniu przyznano władzę rozstrzygania, nie przypisuj mu ani tej władzy, ani faktycznego zastosowania § 2. Odróżnij przypadek, w którym wiemy, że nie przyznano, od przypadku, w którym nie sprawdziliśmy. W tym drugim wpisz „do ustalenia” i przejdź do właściwego źródła, zanim oznaczysz ścieżkę. Pomocniczy opis diagramu nie zastępuje tekstu ustawy kościelnej.
+
+### 7.3. Rozpoznawanie roboczego i końcowego tekstu
+
+| Materiał | Co zwykle wnosi do lektury | Pytanie przed nadaniem rangi |
+|---|---|---|
+| Dokument przygotowawczy | Określa pytania, sposób konsultacji i kontekst | Czy propozycja jest jedynie tematem do rozważenia? |
+| *Instrumentum laboris* | Służy pracy i porządkuje pytania oraz wyniki dotychczasowego słuchania | Czy wniosek dotarł do dokumentu końcowego, a jeżeli nie, czy wolno go wydać jako propozycję? |
+| Aprobata członków | Pokazuje przyjęcie przez zgromadzenie w jego ramach | Kto podejmuje akt odrębny według art. 18? |
+| Papieska decyzja o publikacji | Ujawnia dokument, może być elementem dalszej drogi | Czy źródło rozróżnia samą publiczną dostępność od wyraźnego zatwierdzenia? |
+| Papieskie wyraźne zatwierdzenie albo potwierdzenie i promulgacja | Po sprawdzeniu właściwego trybu objaśnia udział w zwyczajnym nauczaniu | W jakim zakresie tekst ma być przyjęty i jak wdraża się go lokalnie? |
+
+### 7.4. Przypadek piąty: punkt projektu opublikowany jak obowiązujący kanon
+
+Redaktor widzi w *Instrumentum laboris* z lipca 2024 r. zdanie postulujące zmianę sposobu opisywania konsultacji w prawie.¹⁹ Odczytuje to jako „kanon został uchylony”. Poproś o trzy rozłączne oznaczenia: propozycja dokumentu roboczego, późniejszy fragment dokumentu końcowego i aktualny akt prawny odnoszący się do sytuacji. Jeżeli nie ma podstawy do podania nowego brzmienia kanonu, zapisz, że postulowano wariant, a nie że ogłoszono zmianę prawa. Próba znalezienia na siłę jednostki redakcyjnej o tej samej numeracji może prowadzić do fałszywego cytatu; numery kolejnych wersji nie muszą odpowiadać sobie nawzajem.
+
+## 8. Dokument końcowy o synodalności z 2024 r.: recepcja a automatyczny nakaz
+
+### 8.1. Co Franciszek powiedział o randze
+
+Dokument końcowy XVI Zwyczajnego Zgromadzenia Ogólnego nosi datę 26 października 2024 r.¹⁸ Franciszek w nocie opatrzonej datą 24 listopada, opublikowanej 25 listopada, wskazał jego udział w zwyczajnym Magisterium Następcy Piotra, odsyłając do art. 18 § 1 *Episcopalis communio* i KKK 892.¹⁶⁻¹⁸ Zarazem przypomniał, że przy zatwierdzeniu określił go jako niebędący w ścisłym sensie normatywnym i że zastosowanie wymaga różnych form pośrednictwa. Nie zwalnia to Kościołów z podejmowania decyzji zgodnych z autorytatywnymi wskazaniami według właściwych procedur. Połączenie obu zdań jest istotą ćwiczenia: **nie jest to tekst bez znaczenia ani automatyczny zbiór nowych norm lokalnych**. Udział w zwyczajnym Magisterium nie jest sam przez się orzeczeniem nieomylnym każdego punktu. Nie przedstawiaj wniosku grupy roboczej, trwającej dyskusji ani materiału wdrożeniowego jako rozstrzygniętego prawa, jeśli akt tego nie ustanawia.
+
+### 8.2. Który numer odpowiada temu, co rzeczywiście chcesz powiedzieć
+
+Nr 9 dokumentu końcowego odróżnia koniec zgromadzenia od dalszej fazy wdrażania. W nr 90–92 omówiono relację podejmowania decyzji i konsultacji, z uwzględnieniem przypadków, w których istniejące prawo przewiduje konsultację.¹⁸ Nie przyjmuj, że każdy komentarz na spotkaniu zyskuje automatyczne pierwszeństwo przed decyzją osoby kompetentnej. Nie stwierdzaj także, że opinia przewidziana prawem nigdy nie wywiera skutku. KPK kan. 127 rozróżnia zgodę i radę oraz okoliczność, czy wymagają jej przepisy wobec kolegium lub określonych osób.²⁰ W § 2 pkt 2, gdy prawo wymaga zasięgnięcia rady określonych osób, brak wysłuchania jest istotny prawnie; przełożony nie jest związany ich opinią nawet jednomyślną, ale bez przeważającej racji nie powinien od niej odstępować, zwłaszcza gdy jest zgodna. Nie przenoś tej normy przez analogię na każdą spotkaną ankietę ani na dowolną strukturę obcego Kościoła.
+
+### 8.3. Przypadek szósty: dwa równoczesne błędy redakcyjne
+
+Jedna osoba mówi: „Dokument jest nienormatywny, więc można go pominąć”; druga: „Skoro jest zwyczajnym Magisterium, każde zalecenie od jutra jest prawem naszej diecezji”. Ćwiczenie polega na wskazaniu dokładnie dwóch źródeł i dopisaniu trzech zdań: „Nota papieska opisuje udział w zwyczajnym nauczaniu i prosi o przyjęcie dokumentu. Nie przesądza, że każdy punkt jest normą o automatycznym miejscowym skutku. Stosowanie wymaga odczytania wskazania oraz właściwej procedury i osoby odpowiedzialnej”. Nie trzeba wybierać pomiędzy słuchaniem a odpowiedzialnością; trzeba pokazać, gdzie każde z nich działa w konkretnej sytuacji. Gdy uczestnik nie potrafi znaleźć normy dla własnego przykładu, lub przykład dotyczy czyjejś indywidualnej sprawy, pole „obowiązuje tu” pozostaje nieuzupełnione.
+
+## 9. Synod diecezjalny, sobór partykularny i odrębność Wschodu katolickiego
+
+### 9.1. Synod diecezjalny: głos doradczy i ustawodawca
+
+KPK kan. 460 opisuje zgromadzenie służące pomocą biskupowi dla dobra wspólnoty diecezjalnej; kan. 465 przewiduje wolną dyskusję nad przedłożonymi kwestiami. Według kan. 466 jedynym ustawodawcą takiego synodu pozostaje biskup diecezjalny, z głosem doradczym innych uczestników; tylko on podpisuje deklaracje i dekrety, publikowane jego władzą. Kan. 467 dotyczy przekazania tekstów metropolicie i konferencji biskupów.²¹ Odczytaj terminy razem: posiedzenie i relacja nie stają się same w sobie zbiorem norm, a znaczenie przyjętego aktu sprawdza się u właściwego biskupa w konkretnej diecezji. Instrukcja Stolicy Apostolskiej z 1997 r. omawia m.in. odpowiedzialność biskupa za obrady, deklaracje i dekrety.²² Nie stosujemy tekstu archiwalnego automatycznie, jeśli właściwy aktualny przepis wymaga odmiennej czynności; w zadaniu służy wyjaśnieniu kategorii.
+
+### 9.2. Sobór partykularny: inny organ, terytorium i badanie dekretów
+
+Kan. 439 i następne regulują sobór plenarny lub prowincjalny, nie zwykłe posiedzenie konferencji. Kan. 445 przypisuje soborowi partykularnemu władzę rządzenia, szczególnie ustawodawczą, dla jego terytorium, z zachowaniem prawa powszechnego; kan. 446 przewiduje przesłanie akt do Stolicy Apostolskiej, zbadanie dekretów przed promulgacją oraz określenie sposobu ich ogłoszenia i początku obowiązywania przez sobór.²³ Nie wystarczy wysoka frekwencja ani tytuł „uchwała”. Tam, gdzie tekst jest prawem partykularnym, sprawdź sposób i moment promulgacji oraz ewentualny własny termin stosowania, nie zakładaj obowiązywania od chwili wpisu blogowego.²⁴ Żaden z tych przepisów nie pozwala prowadzącemu ćwiczenia samodzielnie przesądzać sprawy indywidualnej osoby.
+
+### 9.3. Kościoły wschodnie katolickie: nie wszędzie obowiązuje ta sama mapa
+
+Katolickie Kościoły wschodnie nie są opisywane przez zastąpienie słowa „diecezja” słowem „eparchia” i użycie artykułów dotyczących synodu diecezjalnego Kościoła łacińskiego. Na przykład kan. 110 Kodeksu kanonów Kościołów wschodnich wymienia kompetencję Synodu Biskupów Kościoła patriarchalnego, w tym stanowienie ustaw dla własnego Kościoła oraz określenie sposobu i czasu promulgacji ustaw i publikacji decyzji.²⁵ Nie daje to podstaw do zastosowania w całym świecie dowolnej decyzji bez ustalenia rodzaju aktu i właściwego terytorium, o którym mowa w dalszych przepisach. Rozdziel też katolickie Kościoły wschodnie od prawosławnych i orientalnych Kościołów prawosławnych: wspólne słowo „synod” nie przesądza o kodzie norm ani o wzajemnej jurysdykcji.
+
+| Sytuacja w warsztacie | Czytanie właściwe | Główna pułapka |
+|---|---|---|
+| Publikacja końcowa przez biskupa na terenie jego diecezji | Podmiot, rodzaj aktu, obszar i zastosowanie według KPK | Nadanie jej mocy dla wszystkich diecezji |
+| Uzgodnienia na soborze partykularnym po badaniu dekretów | Konkretne terytorium, promulgacja i termin; kan. 445–446 | Pomylenie z komunikatem zwykłej konferencji |
+| Ustawa Synodu Kościoła patriarchalnego | Właściwy Kościół *sui iuris*, CCEO, rodzaj aktu i zakres | Zastosowanie kan. 466 KPK na podstawie wspólnego tytułu „synod” |
+| Dyskusja zgromadzenia ogólnokościelnego na temat formacji | Zapisz rodzaj zgromadzenia, rolę głosowania i ewentualny akt końcowy | Automatyczne przejęcie praktyk na osobisty kurs |
+| Inspiracja z innego Kościoła chrześcijańskiego | Wskazać tradycję i to, czego uczymy się przez porównanie | Twierdzenie, że norma ta obowiązuje katolików tylko przez fakt cytowania |
+
+### 9.4. Przypadek siódmy: przepis z jednej diecezji użyty w innej
+
+Prowadzący przedstawia plik zatytułowany „Statut synodalny” i proponuje zmienić zasady każdej parafii. W pierwszej wersji plik jest relacją z prac komisji, w drugiej aktem promulgowanym w określonej diecezji. Klucz: w pierwszej wersji należy zatrzymać wniosek i odszukać dokument; w drugiej ustalić adresata, właściwość, ograniczenia i czas; nie wystarcza udostępnienie pliku w innej jednostce. Jeżeli chcemy wykorzystać rozwiązanie jako inspirację, podpisujemy „przykład z określonej diecezji” i nie stosujemy wobec nikogo wymagań lub sankcji bez właściwej podstawy. Dodaj do karty osobne pola „może zainspirować” oraz „ustanawia obowiązek tutaj”, żeby uczestnik nie mylił dwóch poprawnych, ale różnych wniosków.
+
