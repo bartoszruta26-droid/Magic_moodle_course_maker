@@ -175,6 +175,10 @@ W urzędowych [Aktach Konferencji Episkopatu Polski, nr 31/2019](https://episkop
 | Promulgacja w zakładce Akta KEP | 26.11.2019 | Wskazany sposób publicznego ogłoszenia aktu. |
 | Początek obowiązywania | 01.06.2020 | Odrębny termin podany w ogłoszeniu na mocy uchwały KEP z 18.11.2019. |
 
+![Cztery daty dekretu: 08.10.2019 akt, 04.11.2019 recognitio, 26.11.2019 promulgacja, 01.06.2020 początek obowiązywania](assets/02_06_cztery_daty_dekretu_kep.svg)
+
+Tabela nad grafiką zawiera te same dane wraz z opisem czynności. Odstępy na osi są schematyczne i nie przedstawiają liczby dni. Zapis chronologii nie rozstrzyga o zastosowaniu dekretu w konkretnej sprawie.
+
 **Przypadek L: kategoria zamiast skrótu.** Ktoś zestawia narodowy dekret o przygotowaniu do małżeństwa i komunikat przypominający o godzinach kancelarii, bo oba mają logo tej samej instytucji. Wymień dwa pola, które różnicują dokumenty: podstawa i tryb wydania oraz zakres prawny. Logo nie dowodzi, kto stanowił normę, a ogłoszenie organizacyjne nie przechodzi automatycznie w akt powszechny.
 
 **Przypadek M: daty pochodzą z jednego pliku.** Uczestnik podaje 26 listopada jako początek obowiązywania. Wskazuj błąd przez nazwę zdarzenia, nie przez zapamiętany odstęp miesięcy. Odpowiedź: 26.11.2019 to wskazany moment promulgacji, 1.06.2020 to wskazane wejście w życie. Numer zeszytu jest dowodem źródłowym, nie przepisem, żeby od każdej publikacji odliczać ten sam odstęp.

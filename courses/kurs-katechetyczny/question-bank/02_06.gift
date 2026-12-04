@@ -69,3 +69,33 @@
 ~Przekład i adaptacja zawsze są jednym działaniem parafii#Decyzje te nie należą po prostu do parafii.
 ~Przekład staje się obowiązujący już po utworzeniu w prywatnym pliku#Własny tekst nie zastępuje wymaganego trybu.
 }
+
+::KAT_02_06_13 Kompetencja dekretowa::Czy sama aprobata co najmniej dwóch trzecich uprawnia konferencję do wydania dekretu w dowolnej sprawie? {
+=Nie, trzeba też ustalić właściwą podstawę kompetencji z prawa powszechnego albo szczególnego mandatu#Tryb głosowania nie tworzy kompetencji w każdej materii.
+~Tak, każda taka uchwała wiąże po zagłosowaniu#Brak podstawy prawnej i dalszych wymogów nie znika po głosowaniu.
+~Tak, jeżeli decyzję zamieszczono w serwisie parafialnym#Publikacja w innym miejscu sama nie daje kompetencji.
+}
+
+::KAT_02_06_14 Promulgacja KEP::Co oznacza 26 listopada 2019 r. w dokumencie o rozmowach z narzeczonymi? {
+=Promulgację dekretu według urzędowego ogłoszenia#Termin obowiązywania został określony odrębnie jako 1 czerwca 2020 r.
+~Datę udzielenia recognitio#Ogłoszenie podaje 4 listopada 2019 r. jako datę recognitio.
+~Początek obowiązywania tego dekretu#Promulgacja i dzień obowiązywania są tu różnymi zdarzeniami.
+}
+
+::KAT_02_06_15 Rodzaje czynności::Czy normy o autentycznym nauczaniu konferencji stosuje się bez różnicy do każdego dekretu ogólnego? {
+=Nie, należy odróżnić przypadek Apostolos suos od procedury kan. 455#Najpierw rozpoznaj, czy dokument jest deklaracją doktrynalną czy dekretem.
+~Tak, identyczne słownictwo dowodzi identycznej procedury#Znaczenie zależy od podstawy i rodzaju aktu.
+~Tak, jeśli dokument opublikował ten sam rzecznik#Osoba publikująca komunikat nie ustala rodzaju dokumentu.
+}
+
+::KAT_02_06_16 Jurysdykcja::Grupa jest polskojęzyczna, ale działa poza Polską. Czy sam język przesądza, że stosuje dekret tej konferencji? {
+=Nie, trzeba zweryfikować właściwą jurysdykcję, podmiot i zakres normy#Język materiału nie jest kryterium mocy prawnej.
+~Tak, zawsze dla osób polskojęzycznych#To nie wynika z analizowanego aktu.
+~Tak, jeżeli formularz znaleziono w polskim pliku#Pochodzenie pliku nie ustala właściwej normy.
+}
+
+::KAT_02_06_17 Rodzaj aktu::Jak potraktować parafialny komunikat o godzinie kancelarii, gdy brak wskazanej podstawy ustawodawczej? {
+=Jako informację organizacyjną, dopóki nie ustalono innego rodzaju dokumentu#Nie nadaj mu statusu ustawy na podstawie samego tematu.
+~Jako nową ustawę dotyczącą każdej diecezji#Brak takiego zakresu i podstawy.
+~Jako rozstrzygnięcie autentycznie zmieniające KPK#Komunikat nie dowodzi kompetencji interpretacyjnej.
+}
