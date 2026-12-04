@@ -90,6 +90,40 @@ W badaniu rozwojowym skali SARA oceniano osoby ze spinocerebelarną ataksją; sk
 
 Bank wstępny: [osiem pytań GIFT z informacją zwrotną](question-bank/16_08.gift). Sprawdza dobór obserwacji i decyzji, nie zdolność do samodzielnego prowadzenia neurologicznego badania w nagłym stanie.
 
+## 16.8.7. Najpierw dynamika objawów: pilna ścieżka czy stacja planowa
+
+Pytanie „od kiedy?” nie oznacza wyłącznie pory, w której ktoś po raz pierwszy zauważył objaw. Ustal, czy zmiana pojawiła się nagle, narastała w krótkim czasie, czy stanowi znany punkt wyjścia. Jeżeli objaw zauważono po przebudzeniu, zapisz osobno czas zauważenia i ostatni wiarygodny czas stanu bez nowej zmiany, o ile informacja jest dostępna bez opóźniania pomocy. Jeżeli źródła się różnią, zapisuj ich relacje osobno. Nie zamieniaj „około godzinę temu” albo „nie wiadomo” na wymyśloną godzinę.¹ ² ⁶
+
+**Nie uzależniaj pilnej pomocy od dodatniego FAST.** FAST jest narzędziem przesiewowym stosowanym poza szpitalem, nie narzędziem wykluczającym udar. NICE NG127 odsyła przy nagłym nowym niepewnym chodzie do ścieżki udaru, a polski portal pacjent.gov.pl wskazuje m.in. zaburzenie równowagi i koordynacji wśród objawów ostrzegawczych.¹ ² ⁶ Jeżeli osoba nagle nie może bezpiecznie ustać albo chodzić, nie wywołuj powtórki objawu dla pokazania go innemu członkowi zespołu. Nie oczekuj pojawienia się niedowładu twarzy lub zaburzenia mowy. Uruchom odpowiednią pomoc zgodnie z miejscem, rolą i lokalną procedurą. W Polsce poza placówką przy podejrzeniu udaru dzwoń na 112 lub 999; w trakcie ćwiczenia uczestnik mówi, że by to zrobił, nie wykonuje fikcyjnego połączenia.¹
+
+| Komunikat z wywiadu | Czego ustalić nie narażając osoby | Czego nie rozstrzyga stacja |
+|---|---|---|
+| „Dziś nagle utraciłam stabilność, zwykle tak nie mam” | W miarę możliwości ustalić czas i stan wyjściowy bez opóźniania pomocy; poinformować, że zmiana jest nowa | Nie potwierdza ani nie wyklucza udaru; ujemny przesiew twarzy, rąk i mowy tego nie zmienia |
+| „Wczoraj było wyraźnie gorzej, objaw na chwilę zniknął” | Przekazać, że objaw był przejściowy lub zmienny i kiedy wystąpił; nie zamieniać poprawy w uspokojenie | Nie orzeka o przyczynie i nie zastępuje oceny odpowiedniej pilności przez właściwy zespół |
+| „Od kilku dni chodzę coraz szerzej i potrzebuję podpory, dziś już bez pomocy nie wstanę” | Odnotować dynamikę i nową utratę funkcji; uzyskać ocenę kliniczną stosownie do objawów, nie testować samodzielności | Przebieg dni–tygodni to nie to samo co nagły początek; brytyjskiej ścieżki skierowania nie przenosi się wprost do Polski |
+| „Od dużego upadku boję się zwrotów, tak jest od miesięcy” | Zapytać, czy dziś nie ma nowej zmiany; uwzględnić upadki, urazy, pomoc i cele osoby w planowej ocenie | Brak nagłej zmiany nie oznacza niskiego ryzyka upadku i nie uzasadnia odbierania podpory |
+
+**Ćwiczenie w przekazaniu sprawy, bez odtwarzania objawu.** Uczestnik A ma wyłącznie kartę z trzema faktami: „Zwykle chodzi bez pomocy”; „O 10:15 bliska osoba zobaczyła, że nagle nie może pewnie ustać”; „O 09:50 podczas rozmowy siedziała, chodu wtedy nie obserwowano”. Uczestnik B wybiera z przekazu, które fakty są bezpośrednio zaobserwowane i czy 09:50 jest wiarygodnym czasem chodu bez objawów. **Klucz:** nie, w tej historii 09:50 opisuje wyłącznie obserwację w siadzie. Zapisz 10:15 jako czas zauważenia opisanej zmiany; ostatni pewny czas prawidłowego chodu nie jest ustalony. Nie oczekuj kolejnej obserwacji chodu, żeby przekazać sprawę.
+
+**Kontrola błędu źródła:** nie każdy niepewny chód oznacza ostry zespół przedsionkowy. Połączenie informacji o nowej zmianie, jej dynamice i objawach towarzyszących służy wybraniu właściwej pomocy. HINTS nie jest zadaniem w tym kursie, nie zwalnia z lokalnej ścieżki i nie powinno być odtwarzane z filmu przez osoby bez odpowiedniego przeszkolenia.²
+
+## 16.8.8. Co wnosi ocena ryzyka upadku ponad badanie neurologiczne
+
+W przewlekłej lub planowej sytuacji rozdziel dwa wyniki. Pierwszy to wykonanie danego zadania w opisanych warunkach: np. „samodzielnie przesunęła dłoń do celu w podpartym siedzeniu”. Drugi to ocena ryzyka i potrzeb w konkretnej codziennej sytuacji: np. „zgłasza ponowne potknięcia w korytarzu po zmroku; przyczyny i wyposażenia domu jeszcze nie oceniono”. Poprawny wynik zadania kończyn albo stania nie zastępuje zebrania historii. Analogicznie trudny wynik zadania może zależeć od warunków, których w domu nie ma.⁷
+
+Brytyjska wytyczna NICE NG249 z 2025 r. dotyczy osób w wieku co najmniej 65 lat oraz osób w wieku 50–64 lat o podwyższonym ryzyku. W wywiadzie zwraca uwagę między innymi na powtarzające się upadki i trudność w samodzielnym wstaniu po upadku. W odpowiednich sytuacjach wymienia szerszą ocenę, obejmującą m.in. chód, ruchomość, równowagę i siłę oraz inne indywidualnie ważne obszary. Nie zaleca używania narzędzia prognostycznego jako samodzielnego przewidywania, czy dana osoba upadnie.⁷ To nie polska reguła kierowania ani uniwersalny algorytm dla wieku dziecięcego, ostrego urazu czy nowego nagłego objawu neurologicznego.
+
+| Co opisuje badanie | Co sprawdzić w przydatnym wywiadzie | Przykład bezpiecznego sformułowania |
+|---|---|---|
+| Sięganie po stabilny cel w siadzie | Jak osoba radzi sobie przy sięganiu w swoim środowisku; czy pozycja i wysokość na co dzień są podobne | „W siadzie z podparciem osiągnęła cel; nie oceniono sięgania w staniu”. |
+| Utrzymanie pozycji przy zwykle używanej pomocy | Typ pomocy, czy jej używa w domu i poza domem, czy wstawanie z podłogi jest możliwe | „Stała przy swoim balkoniku z asekuracją; nie badano stania bez sprzętu”. |
+| Przerwanie stacji przed próbą wymagającą zwrotu | Czy upadki zdarzają się podczas obrotu, w określonym oświetleniu lub obuwiu; czy opis pochodzi od osoby czy świadka | „Nie wykonano skrętu w stacji. Osoba opisuje dwa upadki podczas zwrotów; bez bezpośredniej obserwacji”. |
+| Różnica pomiędzy sesjami z dnia na dzień | Czy zmieniła się pomoc, pora, zmęczenie, nawierzchnia, osoba asekurująca lub instrukcja | „Mniej kroków ratunkowych w drugim ustawieniu; nie porównano równoważnych warunków”. |
+
+**Przypadek G: bezpieczne odroczenie bez „zera”.** Osoba ma 72 lata, w ciągu roku dwa upadki i z jednego nie zdołała wstać samodzielnie. Podczas planowej stacji po kilku minutach siedzenia zgłasza narastający znany ból kolana, prosi o zakończenie, nie opisuje nowej nagłej zmiany neurologicznej. Nie próbuj domknąć protokołu kosztem prośby o przerwanie. Zabezpiecz sytuację, zapisz odroczenie i przekaż wywiad zespołowi, który dobierze dalszą ocenę. **Klucz:** ważne są dane o upadkach i potrzebie pomocy; brak punktacji chwili nie oznacza zerowego ryzyka. Przy nowej nagłej zmianie zastosowanie miałaby wcześniejsza ścieżka bezpieczeństwa, nie ten wariant planowy.⁷
+
+**Przypadek H: pozornie spokojna stacja.** Osoba wykonuje prostą próbę w spokojnym, jasnym pomieszczeniu, ale zgłasza potknięcia na drodze do łazienki po zmroku. Nie symuluj ciemności przez zamykanie oczu podczas chodu. Ustal, co można zapisać z wywiadu, a co wymaga odrębnej, autoryzowanej oceny środowiska. **Klucz:** wynik spokojnej stacji opisuje warunki stacji. Bezpieczeństwo trasy i codzienne funkcjonowanie pozostają osobnymi pytaniami. Nie wprowadzaj szybkich „testów stresowych” bez zatwierdzonego i bezpiecznego protokołu.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Finger-to-nose](https://neurologicexam.med.utah.edu/adult/html/coordination_normal.html#06), University of Utah, indywidualna sekcja demonstracji, opis EN.³ Zidentyfikuj, czym jest cel i co zmienia jego przestawienie. Polski odpowiednik: opis i tabela w 16.8.3. Materiał pokazuje przykład, nie bezpieczny zakres dla każdej osoby.
@@ -107,3 +141,5 @@ W trzech oddzielnych sekcjach sprawdzono tytuły i opisy u wydawcy 4 grudnia 202
 3. University of Utah. NeuroLogic Examination: Coordination, Normal [Internet]. [Witryna wydawcy](https://neurologicexam.med.utah.edu/adult/html/coordination_normal.html).
 4. Centers for Disease Control and Prevention. STEADI: The 4-Stage Balance Test [Internet]. [CDC](https://cdc.gov/steadi/media/pdfs/STEADI-Assessment-4Stage-508.pdf#page=1).
 5. Schmitz-Hübsch T, du Montcel ST, Baliko L, Berciano J, Boesch S, Depondt C, et al. Scale for the assessment and rating of ataxia: development of a new clinical scale. Neurology. 2006;66(11):1717–1720. [PubMed](https://pubmed.ncbi.nlm.nih.gov/16769946/).
+6. National Institute for Health and Care Excellence. Stroke and transient ischaemic attack in over 16s: diagnosis and initial management. NG128, 1.1 [Internet; cyt. 2026 gru 4]. [NICE](https://www.nice.org.uk/guidance/NG128/chapter/recommendations). Wytyczna brytyjska; przesiew nie zastępuje oceny.
+7. National Institute for Health and Care Excellence. Falls: assessment and prevention in older people and in people 50 and over at higher risk. NG249, 1.1–1.2 [Internet]. 2025 kwi 29 [cyt. 2026 gru 4]. [NICE](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations/). Zakres populacji i organizacja brytyjska.
