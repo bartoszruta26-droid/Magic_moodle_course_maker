@@ -75,6 +75,10 @@ W [audiencji Leona XIV z 11 lutego 2026 r. w polskiej publikacji Stolicy Apostol
 
 **Praca krok po kroku:** (1) wskaż fragment *Dei Verbum* 21 o Piśmie i Tradycji; (2) sprawdź, który element audiencja przywołuje, a co dopowiada w jej kontekście; (3) dopisz przykład zastosowania w pracy ze słuchaczem, oznaczając, że to propozycja autora kursu. Jeśli w swoim materiale przypisujesz rangę doktrynalną zdaniu, podaj podstawę. Jeśli podstawy nie stwierdzono, pozostaw atrybucję bez samodzielnej kwalifikacji.
 
+## 7. Sprawdzenie wiedzy
+
+[Osiem pytań GIFT z informacją zwrotną](question-bank/02_03.gift). Pytania dotyczą przyporządkowania źródła i rozumienia kategorii. Nie jest to egzamin z osobistej deklaracji wiary. Po pytaniu, na które nie można odpowiedzieć na podstawie danego ustępu, kursant powinien wskazać uczciwą granicę znajomości materiału, nie zgadywać o randze.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) z [KPK, kan. 747–755](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html). Wybierz kanon określający kryterium albo granicę nadawania rangi i zacytuj jego numer, nie wymyślając fragmentu. Wstępny warsztat nie wymaga filmu; osobne źródła audiowizualne będą dodawane po sprawdzeniu konkretnej treści i wykorzystania.
