@@ -43,4 +43,24 @@ mod tests {
         }
         assert_eq!(scan(&vec![0; MAX_BYTES + 1]), Err(ScanError::TooLarge));
     }
+    #[test]
+    fn exact_limit_and_deterministic_byte_fuzz() {
+        let data = vec![b'\n'; MAX_BYTES];
+        assert_eq!(scan(&data), Ok(Scan { bytes: MAX_BYTES, newlines: MAX_BYTES }));
+        let mut state = 0x1234_5678u32;
+        for len in 0..512 {
+            let input: Vec<u8> = (0..len).map(|_| {
+                state ^= state << 13;
+                state ^= state >> 17;
+                state ^= state << 5;
+                state as u8
+            }).collect();
+            match std::str::from_utf8(&input) {
+                Ok(s) => assert_eq!(scan(&input), Ok(Scan {
+                    bytes: input.len(), newlines: s.chars().filter(|&c| c == '\n').count()
+                })),
+                Err(_) => assert_eq!(scan(&input), Err(ScanError::InvalidUtf8)),
+            }
+        }
+    }
 }

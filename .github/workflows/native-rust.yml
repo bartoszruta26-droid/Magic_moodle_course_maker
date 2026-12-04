@@ -4,10 +4,14 @@ on:
     branches: [main, "feature/**"]
     paths:
       - "native/rust/**"
+      - "magic_moodle/native_scan.py"
+      - "tests/core/test_native_scan_real.py"
       - ".github/workflows/native-rust.yml"
   pull_request:
     paths:
       - "native/rust/**"
+      - "magic_moodle/native_scan.py"
+      - "tests/core/test_native_scan_real.py"
       - ".github/workflows/native-rust.yml"
   workflow_dispatch:
 permissions:
@@ -28,3 +32,15 @@ jobs:
           printf 'ABC\nDEF\n' | target/release/mm-scan --scan-v1
           test "$(printf 'ABC\nDEF\n' | target/release/mm-scan --scan-v1)" = '{"abi":1,"bytes":8,"newlines":2}'
           if printf '\377' | target/release/mm-scan --scan-v1; then exit 1; else test "$?" -eq 5; fi
+          if target/release/mm-scan </dev/null; then exit 1; else test "$?" -eq 2; fi
+          if target/release/mm-scan --scan-v1 --scan-v1 </dev/null; then exit 1; else test "$?" -eq 2; fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Real Python–Rust differential test
+        working-directory: .
+        env:
+          MM_RUST_SCAN: native/rust/target/release/mm-scan
+        run: |
+          python -m pip install -e ".[dev]"
+          python -m pytest -q tests/core/test_native_scan_real.py

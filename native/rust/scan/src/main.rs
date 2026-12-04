@@ -2,7 +2,7 @@ use mm_scan::{scan, ScanError, ABI_VERSION, MAX_BYTES};
 use std::io::{self, Read};
 
 fn main() -> std::process::ExitCode {
-    if std::env::args().skip(1).any(|arg| arg != "--scan-v1") {
+    if std::env::args_os().skip(1).collect::<Vec<_>>() != [std::ffi::OsString::from("--scan-v1")] {
         eprintln!("invalid_argument");
         return 2.into();
     }
