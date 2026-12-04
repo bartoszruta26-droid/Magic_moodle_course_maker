@@ -81,3 +81,39 @@
 ~Obniżyć ocenę za brak odtworzenia#Format nie jest mierzoną kompetencją.
 ~Wymagać logowania i nie dawać alternatywy#Nie rozwiązuje to bariery dostępu.
 }
+
+::NAT_01_13_15 Zgoda::Co zrobić, jeśli osoba zgadza się mówić o grafiku, ale nie o rodzinie? {
+=Uszanować wskazaną granicę i zostać przy uzgodnionym temacie#Edukacja nie wymaga prywatnej opowieści.
+~Uzależnić udział od pełnego wywiadu#To niepotrzebny nacisk.
+~Założyć brak motywacji#Nie wynika on z odmowy.
+}
+
+::NAT_01_13_16 Bariery::Jak opisać niemożność przerwy w pracy w godzinach zajęć? {
+=Jako barierę organizacyjną do uzgodnienia#Warunki dostępu nie są cechą charakteru.
+~Jako pewny brak samodyscypliny#Nie ma podstaw do takiego wniosku.
+~Jako rozpoznanie zaburzenia#Informacja o grafiku nie rozpoznaje choroby.
+}
+
+::NAT_01_13_17 Materiał i program::Czy udostępnienie poradnika oznacza przeprowadzenie Self-Help Plus? {
+=Nie, badany program obejmował także zorganizowane wsparcie#Materiał to składnik, nie cała interwencja.
+~Tak, ponieważ tytuł występuje w materiałach programu#Wspólny tytuł nie czyni działań równoważnymi.
+~Tak, jeśli plik ma ten sam format#Format nie opisuje realizacji programu.
+}
+
+::NAT_01_13_18 Populacja::Co można rzetelnie powiedzieć na podstawie badania Tol i wsp.? {
+=W badanej populacji porównano program z określoną opieką i oceniono dystres po trzech miesiącach#To ograniczony, opisany zakres dowodu.
+~Udowodniono wyleczenie stresu u każdego#Wynik badania nie daje takiej gwarancji.
+~Porównano program z każdym rodzajem pomocy#Badanie miało konkretny warunek porównawczy.
+}
+
+::NAT_01_13_19 Granica edukacji::Co zrobić w ćwiczeniu, gdy trudność utrzymuje się i coraz bardziej ogranicza codzienne czynności? {
+=Wesprzeć kontakt z właściwą opieką bez diagnozowania#Nasilenie i funkcjonowanie są ważne dla wyboru następnego kroku.
+~Obiecać efekt po samym przeczytaniu poradnika#Materiał ogólny nie zastępuje konsultacji.
+~Czekać na komplet wpisów w karcie#Brak wpisów nie powinien blokować dostępu do wsparcia.
+}
+
+::NAT_01_13_20 Brak danych::Jak potraktować pusty wpis po dobrowolnej próbie samoobserwacji? {
+=Jako brak informacji, nie negatywny wynik#Brak danych nie jest dowodem braku zmiany.
+~Jako porażkę uczestnika#Nie wiadomo, czemu wpisu nie ma.
+~Jako potwierdzenie poprawy#Nie zmierzono efektu.
+}
