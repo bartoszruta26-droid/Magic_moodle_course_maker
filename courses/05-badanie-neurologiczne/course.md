@@ -1336,6 +1336,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 ## Załączniki i materiały uzupełniające
 
 ### Załącznik A. Karta badania neurologicznego
+
+- [Załącznik A: karta symulacji i klucz](zalacznik_a_karta_badania_neurologicznego.md) · [Karta do druku](materialy/zalacznik_a_karta_do_druku.html) · [8 pytań GIFT](question-bank/zalacznik_a.gift)
 - Dane pacjenta i powód badania
 - Wywiad i objawy alarmowe
 - Świadomość i funkcje poznawcze
