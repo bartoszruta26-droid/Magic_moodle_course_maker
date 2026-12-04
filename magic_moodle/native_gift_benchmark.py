@@ -32,10 +32,15 @@ def stats(samples):
             "samples_ns": samples}
 
 
-def run(rust, cpp, root):
-    variants = {"python": gift.parse_gift,
-                "rust": lambda s: parse_experimental(s, rust),
-                "cpp": lambda s: parse_experimental(s, cpp)}
+def run(rust, cpp, root, sse2=None, asm=None):
+    binaries = {"rust": rust, "cpp": cpp}
+    if sse2 is not None:
+        binaries["sse2"] = sse2
+    if asm is not None:
+        binaries["asm"] = asm
+    variants = {"python": gift.parse_gift}
+    variants.update({key: (lambda s, binary=binary: parse_experimental(s, binary))
+                     for key, binary in binaries.items()})
     cases = fixtures()
     paths = sorted((root / "courses/03-kurs-masazysta-med10").glob("sections/**/questions.gift"))
     cases.extend(p.read_text(encoding="utf-8") for p in paths)
@@ -61,7 +66,7 @@ def run(rust, cpp, root):
                     return opening, pos
         return None
     expected_offsets = list(map(reference, fragments))
-    for binary in (rust, cpp):
+    for binary in binaries.values():
         if scan_native(binary, fragments) != expected_offsets:
             raise ValueError("Native fragment mismatch.")
         # Malformed frames must fail atomically with no stdout.
@@ -72,7 +77,7 @@ def run(rust, cpp, root):
                 raise ValueError("Native scanner accepted an invalid frame.")
     for i, source in enumerate(cases):
         expected = outcome(variants["python"], source)
-        for key in ("rust", "cpp"):
+        for key in binaries:
             if outcome(variants[key], source) != expected:
                 raise ValueError(f"{key} full parser mismatch in case {i}")
     reports = []
@@ -84,7 +89,7 @@ def run(rust, cpp, root):
         samples = {key: [] for key in variants}
         for i in range(33):
             keys = list(variants)
-            keys = keys[i % 3:] + keys[:i % 3]
+            keys = keys[i % len(keys):] + keys[:i % len(keys)]
             for key in keys:
                 start = time.perf_counter_ns()
                 bank = variants[key](source)
@@ -95,7 +100,7 @@ def run(rust, cpp, root):
                 if i >= 3:
                     samples[key].append(elapsed)
         summary = {k: stats(v) for k, v in samples.items()}
-        for key in ("rust", "cpp"):
+        for key in binaries:
             s = summary[key]
             s["speedup"] = summary["python"]["median_ns"] / s["median_ns"]
             s["p95_ratio"] = s["p95_ns"] / summary["python"]["p95_ns"]
@@ -106,7 +111,7 @@ def run(rust, cpp, root):
             "semantic_cases_passed_per_native": len(cases), "fragment_cases_passed_per_native": len(fragments),
             "repository_gift_files": len(paths), "warmups": 3, "repetitions": 30,
             "binaries": {k: {"bytes": b.stat().st_size, "sha256": hashlib.sha256(b.read_bytes()).hexdigest()}
-                         for k, b in (("rust", rust), ("cpp", cpp))},
+                         for k, b in binaries.items()},
             "reports": reports, "rss_comparison": None,
             "decision": "measurement_only_no_production_backend_activation"}
 
@@ -115,9 +120,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--rust", type=Path, required=True)
     parser.add_argument("--cpp", type=Path, required=True)
+    parser.add_argument("--sse2", type=Path)
+    parser.add_argument("--asm", type=Path)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    result = run(args.rust, args.cpp, Path.cwd())
+    result = run(args.rust, args.cpp, Path.cwd(), args.sse2, args.asm)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     print(json.dumps({"semantic_cases_passed_per_native": result["semantic_cases_passed_per_native"],

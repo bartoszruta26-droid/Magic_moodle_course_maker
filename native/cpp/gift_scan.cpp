@@ -1,5 +1,7 @@
 // Experimental GIFT fragment scanner. Protocol MMG1/MMR1, no production dispatch.
+#include "special_scan.hpp"
 #include <array>
+#include <string>
 #include <cstdint>
 #include <iostream>
 #include <limits>
@@ -39,8 +41,10 @@ static std::pair<std::uint32_t,std::uint32_t> scan(std::string_view text) {
     std::size_t opening=0, depth=0;
     bool escaped=false;
     for (std::size_t i=0;i<text.size();++i) {
-        char ch=text[i];
         if (escaped) { escaped=false; continue; }
+        i=mm::first_special(text,i);
+        if (i==text.size()) break;
+        char ch=text[i];
         if (ch=='\\') escaped=true;
         else if (ch=='{') { if (depth==0) opening=i; ++depth; }
         else if (ch=='}' && depth && --depth==0) {
@@ -81,6 +85,24 @@ static Bytes batch(const Bytes& data) {
     return out;
 }
 static bool self_test() {
+    // All lengths, alignments, start offsets, and special-byte positions around SIMD tails.
+    for (std::size_t length=0; length<=65; ++length) {
+        for (std::size_t pad=0; pad<16; ++pad) {
+            for (std::size_t pos=0; pos<=length; ++pos) {
+                std::string storage(pad+length,'a');
+                if(pos<length) storage[pad+pos]='{';
+                std::string_view input(storage.data()+pad,length);
+                for(std::size_t start=0;start<=length;++start) {
+                    auto expected=mm::first_special_scalar(input,start);
+                    if(mm::first_special(input,start)!=expected) return false;
+#ifdef MM_HAS_SSE2
+                    if(mm::first_special_intrinsics(input,start)!=expected ||
+                       mm::first_special_asm(input,start)!=expected) return false;
+#endif
+                }
+            }
+        }
+    }
     if (!valid_utf8("Żółć") || valid_utf8("\xc0\x80") || valid_utf8("\xed\xa0\x80") ||
         valid_utf8("\xf4\x90\x80\x80") || valid_utf8("\xf0\x9f")) return false;
     if (scan("x \\{ {a{b}\\}c}") != std::make_pair(std::uint32_t{5},std::uint32_t{13})) return false;

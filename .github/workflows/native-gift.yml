@@ -46,7 +46,10 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: experimental-cpp-gift-${{ github.sha }}
-          path: build/native-cpp/mm-gift-scan-cpp
+          path: |
+            build/native-cpp/mm-gift-scan-cpp
+            build/native-cpp/mm-gift-scan-sse2
+            build/native-cpp/mm-gift-scan-asm
           if-no-files-found: error
           retention-days: 7
 
@@ -67,9 +70,9 @@ jobs:
         with:
           name: experimental-cpp-gift-${{ github.sha }}
           path: build/native-cpp
-      - run: chmod +x build/native-rust/mm-gift-scan build/native-cpp/mm-gift-scan-cpp
+      - run: chmod +x build/native-rust/mm-gift-scan build/native-cpp/mm-gift-scan-*
       - run: python -m pip install -e .
-      - run: python -m magic_moodle.native_gift_benchmark --rust build/native-rust/mm-gift-scan --cpp build/native-cpp/mm-gift-scan-cpp --output build/performance/native-gift.json
+      - run: python -m magic_moodle.native_gift_benchmark --rust build/native-rust/mm-gift-scan --cpp build/native-cpp/mm-gift-scan-cpp --sse2 build/native-cpp/mm-gift-scan-sse2 --asm build/native-cpp/mm-gift-scan-asm --output build/performance/native-gift.json
       - uses: actions/upload-artifact@v4
         with:
           name: native-gift-comparison-${{ github.sha }}
