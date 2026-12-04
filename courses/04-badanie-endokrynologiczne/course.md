@@ -943,6 +943,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Pilne postępowanie i monitorowanie
 
 ### 7.8. Ostre stany związane z guzami hormonalnie czynnymi
+- [Rozdział roboczy: rozpoznanie pilności i przekaz](7_8_ostre_stany_zwiazane_z_guzami_hormonalnie_czynnymi.md)
 - Przełom katecholaminowy w guzie chromochłonnym
 - Kryzys nadciśnieniowy o podłożu endokrynnym
 - Ostry zespół rakowiaka
