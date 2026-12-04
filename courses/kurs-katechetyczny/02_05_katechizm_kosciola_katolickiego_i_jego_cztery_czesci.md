@@ -433,7 +433,7 @@ Weryfikacja 4.12.2026: potwierdzono publikacje i zakres opisany poniżej. Nie po
 
 **Zadanie i alternatywa tekstowa PL.** Do §4.8: [oficjalny tekst polski audiencji](https://www.vatican.va/content/francesco/pl/audiences/2021/documents/papa-francesco_20210505_udienza-generale.html) stawia pytanie o więź kontemplacji i miłości czynnej. Po zrozumieniu tekstu zestaw jego sens z KKK 2715 oraz z przypadkiem rozproszenia z lekcji. Kontemplacja nie jest oceną wytrzymałości na brak skupienia.
 
-[Bank GIFT do samokontroli lekcji 2.5](question-bank/02_05.gift). Pytania pomagają sprawdzić pojęcia i rozróżnienia, lecz nie zastępują wykonania analizy źródła w §4.9 ani nie oceniają osobistej wiary.
+[Bank GIFT do samokontroli lekcji 2.5](question-bank/02_05.gift). Pytania pomagają sprawdzić pojęcia i rozróżnienia, lecz nie zastępują wykonania analizy źródła w §4.9 ani nie oceniają osobistej wiary. [Fragment do próby w edytorze Moodle](assets/02_05_fragment_do_moodle.html) i [protokół testu](audit/02_05_proba_moodle.md) służą do kontroli, nie są dowodem importu.
 
 
 ## 6. Bibliografia robocza (Vancouver)
