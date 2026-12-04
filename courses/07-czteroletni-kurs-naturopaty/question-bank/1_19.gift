@@ -1,0 +1,17 @@
+::NAT_01_19_01::Rejestracja potwierdziła wpływ zgłoszenia ale nie podała terminu. Jaki wpis jest poprawny? {
+=Odbiór potwierdzony, termin nieustalony#Dwa pola powinny pozostać odrębne.
+~Konsultacja zakończona#Nie ma potwierdzenia konsultacji.
+~Osoba nie skontaktowała się z placówką#Przeczy temu potwierdzenie odbioru.
+}
+
+::NAT_01_19_02::Uczestnik pyta o połączenie preparatu z lekiem. Co bezpiecznie przygotować na zajęciach? {
+=Pytanie do farmaceuty albo osoby prowadzącej leczenie#Pytanie nie zastępuje konsultacji podjętej przez właściwego profesjonalistę.
+~Zapewnienie że preparaty nie wchodzą w interakcje#Nie ma podstaw do takiego rozstrzygnięcia.
+~Zalecenie odstawienia leku do czasu rozmowy#Edukator nie zmienia decyzji klinicznych.
+}
+
+::NAT_01_19_03::W ćwiczeniu nie ma potwierdzonego upoważnienia i ktoś z rodziny chce kopię notatki. Co zrobić z prośbą? {
+=Odnotować brak potwierdzenia i skierować sprawę do właściwej procedury#Nie zakłada się prawa dostępu na podstawie samej prośby.
+~Udostępnić notatkę na podstawie wspólnego nazwiska#Samo nazwisko nie dowodzi uprawnienia.
+~Przepisać realne dane do karty ćwiczeniowej#Ćwiczenie korzysta wyłącznie z fikcyjnych danych.
+}
