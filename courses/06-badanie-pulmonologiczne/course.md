@@ -105,6 +105,8 @@
 - Ekspozycja zawodowa, środowiskowa i domowa
 - Alergeny, pyły, gazy, dymy i zanieczyszczenia powietrza
 ### 2.9. Wywiad epidemiologiczny i podróżny
+
+- [Rozdział roboczy: oś podróży i objawów, kontakt oraz cztery sceny](2_9_wywiad_epidemiologiczny_i_podrozny.md)
 - Kontakt z osobami zakaźnymi
 - Narażenie na gruźlicę i zakażenia oportunistyczne
 - Podróże, pobyt w skupiskach ludzi i ekspozycje geograficzne

@@ -52,6 +52,8 @@ Alternatywa tekstowa: wobec stabilnej sytuacji zbierz osobno dane o lekach, uży
 
 [Karta ćwiczeń CSV](materialy/2_8_karta_osi_czasu.csv). Zaliczenie: prawidłowo zachowano dwa niezależne źródła, kolejność i granicę wniosku. Materiał ćwiczeniowy nie wymaga prywatnych danych osoby, pracodawcy ani nazw zakładu.
 
+**Dalej:** [2.9. Wywiad epidemiologiczny i podróżny](2_9_wywiad_epidemiologiczny_i_podrozny.md).
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia. System Państwowe Ratownictwo Medyczne [Internet; cyt. 4 gru 2026]. [Zasady wezwania pomocy](https://www.gov.pl/web/zdrowie/system-panstwowe-ratownictwo-medyczne).
