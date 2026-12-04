@@ -118,9 +118,47 @@ Wytyczna NICE NG249 dla starszych osób i osób od 50. roku życia o wyższym ry
 
 **Przykład krótkiego przekazu.** „Zwykłe tempo na mierzonej części trasy, z chodzikiem i nadzorem. W jednej sesji pomiar ukończono; w kolejnej przerwano w tej fazie, a osoba usiadła przy pomocy. Nie porównuję czasów. Zapis dotyczy obserwacji w tych warunkach”. Oddziel przeliczenie jednostki od decyzji medycznej. Jeżeli w nowej sesji wystąpił nagły, nietypowy objaw, przyczyna przerwania i właściwa pomoc mają pierwszeństwo, zanim w ogóle zastanowimy się nad porównaniem.
 
+## 16.9.9. Trzy wzorce demonstracyjne: opis przed hipotezą
+
+Chód jest czynnością całego układu ruchu. Informacje z narządu wzroku, z czucia położenia i układu przedsionkowego, stabilizacja tułowia, ruch obu kończyn oraz polecenie składają się na warunki wykonania. Nie jest możliwe rozpoznanie przyczyny na podstawie samego kształtu kroku. Przegląd Pirker i Katzenschlager oraz opracowanie dydaktyczne University of Utah pokazują, jak obraz ruchu może prowadzić do dalszych pytań, ale nie są podstawą nadawania rozpoznania z jednego filmu.¹ ⁸ ⁹
+
+W przykładowym obrazie z przewagą różnicy jednostronnej zauważ, czy zmiana przypada na podparcie, przenoszenie kończyny, schowanie jej pod tułów, czy ruch ręki. Różny zakres prowadzenia kończyny może mieć kilka przyczyn, w tym ból, sztywność, osłabienie, działanie ortezy albo przyjęty sposób zachowania równowagi. Sama asymetria nie przesądza o uszkodzeniu ośrodkowym. Jeżeli jest nowa i nagła, znaczenie ma właściwa pilność, a nie próba dopasowania nazwy z katalogu.² ³
+
+W obrazie krótkiego kroku ważne są warunki rozpoczęcia oraz zmiana między prostym przejściem, zwrotem i zatrzymaniem. Nie rozpoznawaj zamrożenia na podstawie każdej przerwy. Weryfikuj, czy instrukcja została zrozumiana, czy przerwa wypadła przy ustawieniu pomocy lub czy osoba zatrzymała się celowo. Dobór wskazówek ruchowych należy do odpowiednio kwalifikowanej rehabilitacji, a nie do ćwiczenia rozpoznawania przyczyny na podstawie odgadywania demonstrowanego obrazu.
+
+W demonstracji szerszej podstawy i zmiennego toru oddziel geometrię kroków od różnic rytmu. Jedna osoba może poszerzać podporę, aby zwiększyć subiektywne poczucie stabilności, a inna wykonuje nieregularne kroki w konkretnym zadaniu. Przykład dydaktyczny nie poświadcza, że wystąpią wszystkie cechy równocześnie, ani że inna przyczyna została wykluczona. Bezpiecznym zadaniem jest porównanie precyzji opisu, nie odtwarzanie demonstracji.
+
+| Obraz wskazany w prezentacji dydaktycznej | Co notować przed nazwaniem wzorca | Dodatkowe pytanie do wywiadu lub badania |
+|---|---|---|
+| Obraz jednostronnej różnicy ruchu | Strona, faza kroku, rodzaj pomocy i to, czy ruch ręki był możliwy | Czy obraz jest nowy, czy występuje zwykle i czy wiąże się z bólem lub używaną ortezą? |
+| Krótsze powtarzane kroki i trudność w określonym manewrze | Regularność i miejsce przerwy, stan zrozumienia polecenia, szerokość przestrzeni | W jakich codziennych warunkach osoba zauważa zmianę, a gdzie jej nie zgłasza? |
+| Zmienna szerokość albo odchylenia toru | Czy obserwacja jest obustronna, powtarzalna, zależna od podłoża, prędkości i używanej pomocy? | Czy odnotowano dane o czuciu położenia i warunkach widzenia? Nie symuluj braku wzroku podczas chodzenia. |
+
+**Przypadek G: nazwa filmu to nie dowód w nowej sytuacji.** Po oglądaniu demonstracji student nazywa chód osoby z jednostronnym bólem „hemiplegicznym”, chociaż widział tylko kilka kroków z pomocą. **Klucz:** zachowaj opis strony i różnicy, zapisz ból oraz pomoc, zgłoś potrzebę uzupełnienia danych stosownie do procedury. Nie deklaruj rozpoznania, któremu nie odpowiada zakres obserwacji.
+
+## 16.9.10. Zmienność, asymetria i średnia: rozdzielenie trzech pojęć
+
+Asymetria porównuje strony według tego samego parametru. Zmienność porównuje kolejne kroki albo kolejne cykle według opisanej jednostki: można mieć podobne średnie prawej i lewej strony, lecz nieregularny rytm kolejnych kroków. Średnia prędkość zależy od tego, co mierzono, i może pozostawać podobna mimo zmiany rozkładu czasu w obrębie odcinka. Nie opisuj asymetrii terminem „duża zmienność”, jeśli w rzeczywistości mierzono tylko różnicę między stronami. Nie wyliczaj klinicznej zmienności z dwóch ręcznie zmierzonych kroków bez właściwej metody.
+
+W prospektywnym badaniu Hausdorff i współpracowników zmienność czasu cyklu u wybranych starszych osób badano ilościowo i zestawiano z obserwacją upadków.¹⁰ Wynik tego typu badania pomaga formułować pytania o zależności w danej populacji. Nie usprawiedliwia przewidywania indywidualnego upadku z krótkiej obserwacji dokonanej w tym kursie, co jest spójne z rozróżnieniem w NG249.⁷ Jeżeli uczestnik nie wie, czy obserwował odstępy czasu, długości czy szerokości, powinien tak napisać i nie zastępować precyzyjnego opisu jedną etykietą.
+
+| Pytanie od zespołu | Co można przekazać | Ograniczenie |
+|---|---|---|
+| „Czy lewy i prawy krok wyglądały tak samo?” | W opisanym fragmencie krok po prawej był krótszy; wsparcie i instrukcja podane | Bez pomiaru nie ustalono wielkości różnicy; to obserwacja, a nie wskaźnik procentowy |
+| „Czy rytm był regularny przez cały odcinek?” | Widoczna powtarzalna przerwa tylko po zatrzymaniu na polecenie; inne etapy opisane osobno | Zwykła reakcja na polecenie nie jest automatycznie nieprawidłowością rytmu |
+| „Ta sama wartość w m/s, czyli bez trudności?” | Średni wynik opisuje konkretny odcinek; poza odcinkiem odnotowano trudność ze zwrotem | Wartość średnia nie obejmuje niewykonanych albo niewłączonych faz |
+
+**Przypadek H: podobny czas, odmienny schemat.** Dwie fikcyjne próby objęły ten sam odcinek i uzyskały ten sam czas. Jedna była płynna, w drugiej po dwóch krótkich krokach nastąpił dłuższy krok. Jednocześnie nie zaobserwowano, czy wpływała na to różnica instrukcji. **Klucz:** taka sama średnia nie unieważnia zaobserwowanej zmiany organizacji ruchu. Bez standardowego pomiaru momentów i bez kontroli instrukcji nie wpisuj miary zmienności, przyczyny ani progu ryzyka.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Natural Gait](https://neurologicexam.med.utah.edu/adult/html/gait_normal.html#02), University of Utah i współtwórcy, *Adult NeuroLogic Exam*. Sprawdzono indywidualną sekcję i angielski opis 4 grudnia 2026 r. W opisie odróżnij krok zwykły od warunków porównywania. Wariant tekstowy: przykład A–B i tabela w 16.9.3. Nie jest to polska norma tempa, wskazanie do próby ani próg samodzielności. Odtwarzanie, napisy i język ścieżki niesprawdzone; materiał podlinkowano bez kopiowania.⁴
+
+**Dodatkowe demonstracje University of Utah, opis i tytuł EN, kontrola 4.12.2026:** potwierdzono indywidualne sekcje i opis wydawcy, nie odtwarzanie, napisy ani język dźwięku. Służą porównaniu słownika obserwacyjnego, nie są zaleceniami klinicznymi. Zasady ponownego użycia podaje wydawca; kurs nie kopiuje ani nie osadza nagrań.⁸
+
+- [Hemiplegic Gait Demonstration](https://neurologicexam.med.utah.edu/adult/html/gait_abnormal.html#01). Nazwij stronę i etap zadania, nie przenoś nazwy filmu na nową osobę. Wariant tekstowy: pierwszy wiersz tabeli § 16.9.9 i przypadek G.
+- [Parkinsonian Gait Demonstration](https://neurologicexam.med.utah.edu/adult/html/gait_abnormal.html#05). Rozdziel opis początku, zwykłych kroków i manewru. Wariant tekstowy: drugi wiersz tabeli § 16.9.9, bez odtwarzania manewru.
+- [Ataxic Gait Demonstration](https://neurologicexam.med.utah.edu/adult/html/gait_abnormal.html#07). Szerokość podstawy, tor i rytm opisz jako trzy cechy. Wariant tekstowy: ostatni wiersz tabeli i § 16.9.10.
 
 ## Bibliografia
 
@@ -131,3 +169,6 @@ Wytyczna NICE NG249 dla starszych osób i osób od 50. roku życia o wyższym ry
 5. Centers for Disease Control and Prevention. STEADI: Assessment, Timed Up & Go (TUG) [Internet; cyt. 2026 gru 4]. [Formularz CDC, s. 1](https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-TUG-508.pdf#page=1). USA, materiał do porównania celów, nie polski próg decyzyjny.
 6. Moore JL, Potter K, Blankshain K, Kaplan SL, O'Dwyer LC, Sullivan JE. A core set of outcome measures for adults with neurologic conditions undergoing rehabilitation: a clinical practice guideline. J Neurol Phys Ther. 2018;42(3):174–220. doi:10.1097/NPT.0000000000000229. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29901487/). Wytyczna zawodowa USA dla rehabilitacji dorosłych z problemami neurologicznymi.
 7. National Institute for Health and Care Excellence. Falls: assessment and prevention in older people and in people 50 and over at higher risk. NG249 [Internet]. 2025 kwi 29 [cyt. 2026 gru 4]. [Zalecenia](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations/), [uzasadnienie](https://www.nice.org.uk/guidance/ng249/chapter/Rationale-and-impact). Wielka Brytania, z określoną populacją docelową.
+8. University of Utah i współtwórcy. Adult NeuroLogic Exam: Gait, Abnormal [Internet; cyt. 2026 gru 4]. [Demonstracje i opisy wydawcy](https://neurologicexam.med.utah.edu/adult/html/gait_abnormal.html), [warunki ponownego użycia](https://neurologicexam.med.utah.edu/adult/html/creative-commons-license.html). Materiał akademicki USA.
+9. University of Utah i współtwórcy. Adult NeuroLogic Exam: Gait, Anatomy [Internet; cyt. 2026 gru 4]. [Opracowanie dydaktyczne](https://neurologicexam.med.utah.edu/adult/html/gait_anatomy.html).
+10. Hausdorff JM, Rios DA, Edelberg HK. Gait variability and fall risk in community-living older adults: a 1-year prospective study. Arch Phys Med Rehabil. 2001;82(8):1050–1056. [PubMed](https://pubmed.ncbi.nlm.nih.gov/11494184/). Badanie ilościowe grupy, nie algorytm indywidualnej prognozy.
