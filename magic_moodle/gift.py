@@ -66,7 +66,13 @@ def _extract_questions(source: str) -> list[tuple[str, str, int, str]]:
             return []
         raise GiftParseError("Brak nagłówków pytań ::nazwa::; parser wymaga nazwanych pytań.")
     result: list[tuple[str, str, int, str]] = []
+    line = 1
+    line_cursor = 0
     for index, match in enumerate(matches):
+        # Match offsets are increasing. Count each prefix segment only once
+        # while preserving the original match.start() line semantics.
+        line += source.count("\n", line_cursor, match.start())
+        line_cursor = match.start()
         start = match.end()
         end_limit = matches[index + 1].start() if index + 1 < len(matches) else len(source)
         fragment = source[start:end_limit]
@@ -91,7 +97,6 @@ def _extract_questions(source: str) -> list[tuple[str, str, int, str]]:
                     closing = pos
                     break
         if opening is None or closing is None:
-            line = source.count("\n", 0, match.start()) + 1
             raise GiftParseError(f"Linia {line}: pytanie '{match.group(1)}' nie ma zamkniętego bloku odpowiedzi.")
         prefix = fragment[:opening].strip()
         body = fragment[opening + 1:closing].strip()
@@ -100,7 +105,6 @@ def _extract_questions(source: str) -> list[tuple[str, str, int, str]]:
             # GIFT missingword/cloze: odpowiedzi są osadzone w treści pytania.
             prefix = fragment.strip()
             body = "__CLOZE__"
-        line = source.count("\n", 0, match.start()) + 1
         result.append((match.group(1).strip(), prefix, line, body))
     return result
 

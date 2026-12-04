@@ -258,3 +258,25 @@ def test_legacy_numerical_interval_preserves_bounds():
 def test_reversed_legacy_numerical_interval_rejected():
     with pytest.raises(GiftParseError):
         parse_gift("::range:: Ile? {=20..12}")
+
+
+@pytest.mark.parametrize("separator", ["\n", "\n\n", "\r\n", "\n \t\n"])
+def test_incremental_source_line_matches_original_prefix_count(separator):
+    import re
+    source = separator + separator.join(
+        f"::q{i}:: Żółć {i} {{=Tak ~Nie}}" for i in range(80)
+    )
+    starts = [match.start() for match in re.finditer(r"(?m)^\s*::([^\n]*?)::", source)]
+    assert [q.source_line for q in parse_gift(source).questions] == [
+        source.count("\n", 0, start) + 1 for start in starts
+    ]
+
+
+def test_incremental_source_line_preserves_late_parse_error():
+    import re
+    source = "\n\n".join(f"::q{i}:: Pytanie {{=Tak ~Nie}}" for i in range(80))
+    source += "\n\n::broken:: Pytanie {=Tak"
+    start = list(re.finditer(r"(?m)^\s*::([^\n]*?)::", source))[-1].start()
+    expected = source.count("\n", 0, start) + 1
+    with pytest.raises(GiftParseError, match=rf"Linia {expected}: pytanie 'broken'"):
+        parse_gift(source)
