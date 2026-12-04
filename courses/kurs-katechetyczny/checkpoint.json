@@ -1,30 +1,31 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-04T01:30Z",
+  "lastUpdatedUtc": "2026-12-04T02:30Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "b7f30727146a89e54552b982322b9c08133d3d1c",
+  "verifiedContentHead": "303c175ae1dea45b1155fe6bfe04bad3ef62175e",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.39.5-7",
     "budgetMinutes": 30,
+    "giftValidatedNew": 8,
     "giftUnchangedBaseline": 56,
-    "playbackPartialVerified": [
-      "Vimeo/811698885"
-    ],
-    "mediaMetadataVerified": 3,
-    "mediaNewFromMetadata": 2,
+    "mediaMetadataVerified": 1,
+    "mediaNewFromMetadata": 1,
     "htmlValidatedLessons": [
-      "1.12",
-      "2.2"
+      "2.3"
     ],
     "svgRendered": 1,
-    "csvValidatedRows": 6,
     "moodleImport": "not run",
-    "baseline": "f6eff434d114594b4123a12b60b11e68089eb257"
+    "baseline": "6b1f4addf5dede0de718c898f2854799c7f6b90a"
   },
   "next": [
+    {
+      "id": "KAT-02-03-DRAFT",
+      "state": "READY",
+      "work": "Rozszerzyć materiał o Magisterium: porównanie dyscypliny i doktryny, dokumenty lokalne i powszechne, więcej źródeł i ćwiczeń. Wstęp nie osiąga progu 50 tys. znaków."
+    },
     {
       "id": "KAT-02-02-MEDIA",
       "state": "READY",
@@ -47,11 +48,11 @@
     }
   ],
   "commits": [
-    "d27aa2be77b2e6eb16dcd9b26c19c60519a847dd",
-    "6615addd611dd759b293d8bf69533de714c449dd",
-    "1c565c388f6304360283ee6efd8525718f7d2e53",
-    "44752c6aa6f360698c1d47e37d6f934d675803b5",
-    "b7f30727146a89e54552b982322b9c08133d3d1c"
+    "7d837d960148a50f107babdb86149bfe30e23ccc",
+    "dc816e3cc9c1535232214a55f3b3c5126c5fe514",
+    "36d88d86b73071bbd77b2c0ad63d93a379761fea",
+    "65bd90445e55622d450e06130d11346e489bfffc",
+    "303c175ae1dea45b1155fe6bfe04bad3ef62175e"
   ],
   "references": [
     "course.md",
@@ -68,11 +69,14 @@
     "courses/kurs-katechetyczny/assets/02_02_justyn_katechizm_emaus.svg": "6f464cb96b73804d72b188ec8215a9fd0d51245c",
     "courses/kurs-katechetyczny/assets/02_02_trzy_kroki_scenariusza.svg": "b93639d426cd3444f58f416481b033c6f3f7d5d3",
     "courses/kurs-katechetyczny/audit/01_08_01_10_audyt.md": "734c0975f1957988781d3c0cb48f5b82d67c1b89",
-    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "644fe3f232d7b51e852e637b79335031bca1e7a5",
-    "courses/kurs-katechetyczny/course.md": "341b9e981dc44dd212199ba002e849ba873ccfeb",
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "911b0efb6c6a88be73f04510ae2a8811b417ae51",
+    "courses/kurs-katechetyczny/course.md": "fd9c012e07fcccfb72b3d4f13b756af09fc18834",
     "courses/kurs-katechetyczny/01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md": "8a9be13611ba38940d234ad65d782bb5e776f833",
     "courses/kurs-katechetyczny/assets/01_12_test_zmiany_kontaktu.svg": "2e597998969792af5e62a003134b24995f440c74",
-    "courses/kurs-katechetyczny/assets/02_02_karta_porownania_kanonu.csv": "f1b1f9e0ddb28f8f61fc26334be610016f0e13f0"
+    "courses/kurs-katechetyczny/assets/02_02_karta_porownania_kanonu.csv": "f1b1f9e0ddb28f8f61fc26334be610016f0e13f0",
+    "courses/kurs-katechetyczny/02_03_magisterium_kosciola_katolickiego.md": "6da0659fd03fc37c298ce97d8fd4b27ceb6fc169",
+    "courses/kurs-katechetyczny/assets/02_03_trzy_pytania_o_zrodlo.svg": "614c89b166aa41f1c1f5864342486542f2a8f48f",
+    "courses/kurs-katechetyczny/question-bank/02_03.gift": "d9d9af19ba62b9c61d35acf8b98be6f1b3e0920d"
   },
-  "operationKey": "KAT-20261204-0130"
+  "operationKey": "KAT-20261204-0230"
 }
