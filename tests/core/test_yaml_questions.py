@@ -1,0 +1,27 @@
+import pytest
+from magic_moodle.yaml_questions import load_yaml_bank
+
+def test_yaml_bank_types_and_points(tmp_path):
+    p = tmp_path / "questions.yaml"
+    p.write_text("""questions:
+- type: truefalse
+  name: q1
+  text: True statement
+  answer: true
+- type: multichoice
+  name: q2
+  text: Choose two
+  answers:
+  - {text: A, fraction: 50}
+  - {text: B, fraction: 50}
+  - {text: C, fraction: 0}
+""")
+    bank = load_yaml_bank(p)
+    assert bank.by_type() == {"multichoice": 1, "truefalse": 1}
+    assert [a.fraction for a in bank.questions[1].answers] == [50, 50, 0]
+
+def test_yaml_unsupported_type_is_not_silently_discarded(tmp_path):
+    p = tmp_path / "q.yaml"
+    p.write_text("questions: [{type: matching, name: q, text: Match}]")
+    with pytest.raises(ValueError, match="unsupported"):
+        load_yaml_bank(p)
