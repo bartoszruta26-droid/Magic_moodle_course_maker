@@ -1,0 +1,5 @@
+id,zrodlo,warunki_lub_wersja,czego_nie_wnioskowac
+F1,obserwacja i relacja,gabinet z poręczą versus dom,brak obserwacji domowej
+F2,dwie oddzielne relacje,różne okresy i brak narzędzia,nie wyliczaj wyniku
+F3,potwierdzony raport,wersja dwunastopozycyjna,nie wyliczaj domen
+F4,relacja osoby,zgłoszony cel i schody,nie orzekaj z tego opisu

@@ -261,6 +261,19 @@ Przydatny krótki zapis planowy łączy cel pacjenta i ograniczenie badania, zam
 
 **Stopniowanie wniosków:** pokaż, które zdanie możesz powiedzieć z pewnością na podstawie karty („po raz drugi nie udało się podać wiarygodnego wyniku”), które jest roboczą hipotezą („wzorzec warto zbadać także poza jednym nerwem”), a które przekracza uprawnione dane („pacjent na pewno symuluje” lub „ustalono jedyną przyczynę”). Uczestnik ma znaleźć precyzyjniejszy odpowiednik zakończenia. Rozdziel jakość badania od cech osoby; prawo do przerwania nie jest dowodem etiologii.
 
+### 16.11.13.1. Opis funkcjonowania nie jest wynikiem WHODAS
+
+W ćwiczeniu prowadzimy dwa oddzielne zapisy. **Opis inspirowany ICF** odpowiada na pytanie, jak osoba działa w określonym środowisku: z jakim wsparciem, z jakim celem i jak zmienia się trudność. **WHODAS 2.0** jest odrębnym narzędziem pomiarowym. Według materiałów WHO wersja 12-pozycyjna pozwala uzyskać wynik ogólny, natomiast wersja 36-pozycyjna również wyniki domenowe.¹⁶ Nie odtwarzamy brakujących odpowiedzi z obserwacji, a w ćwiczeniu nie kopiujemy formularza ani nie obliczamy punktacji.
+
+| Dane z fikcyjnego przypadku | Jak rzetelnie zapisać | Czego nadal nie wiadomo |
+| --- | --- | --- |
+| F1. W gabinecie osoba przeszła przy poręczy; w domu według relacji nie wychodzi po schodach. | Dwie sytuacje i dwa źródła: obserwacja przy wsparciu oraz relacja o domu. Poręcz to element otoczenia. | Czy wynik w gabinecie odpowiada sytuacji domowej. Nie przypisujemy punktacji. |
+| F2. Wizyta trwała kilkanaście minut. Bliski wspomina o trudnościach w każdym tygodniu, osoba opisuje je inaczej. | Zapisz oddzielnie perspektywy i okresy. Rozmowa nie jest standaryzowanym pomiarem. | Jak wyglądałby zapis w danej wersji narzędzia i czy prawidłowo zastosowano jej tryb. |
+| F3. Do prowadzącego dotarł jedynie wynik ogólny wersji 12-pozycyjnej. | Oznacz wersję i zachowaj wyłącznie poświadczony wynik ogólny. | Brak podstaw do przedstawiania sześciu wyników domenowych. |
+| F4. Osoba chce znów robić zakupy, ale przy wejściu do sklepu są schody. | Zapisz zgłoszony cel uczestniczenia, konkretną barierę i brak obserwacji tego miejsca. | Nie orzekamy o niepełnosprawności ani o przyczynie klinicznej na podstawie tej wypowiedzi. |
+
+**Ćwiczenie:** uzupełnij [kartę rozdzielania opisu i pomiaru (CSV)](materialy/16_11_icf_whodas_karta.csv). Prowadzący uznaje odpowiedź, jeśli uczestnik odróżnia obserwację od relacji, zachowuje opis pomocy i otoczenia oraz jawnie wskazuje, kiedy nie ma pomiaru. Nie ćwiczymy przechodzenia po schodach ani dokonywania oceny klinicznej; pracujemy na opisach. W razie alarmu pierwszeństwo ma odpowiednia ścieżka opieki, a nie uzupełnianie karty funkcjonowania.
+
 ## 16.11.14. Zamknij warsztat i przygotuj się do pełnej symulacji
 
 W [spisie modułu](course.md) odszukaj ćwiczenia pełnego badania z numerem 16.12. Z tej lekcji zabierz trzy decyzje: czy ze względu na stan trzeba przerwać lub zaniechać zadań, jakie dane rzeczywiście zmieniają interpretację oraz co odbiorca ma zrobić po otrzymaniu przekazu. Dobry przebieg symulacji nie musi oznaczać, że wypełniono wszystkie pola lub że każdą próbę warto było wykonać. Zakończenie z bezpiecznym przekazaniem po rozpoznaniu alarmu jest poprawnym wynikiem scenariusza.
@@ -301,3 +314,4 @@ Sprawdzenie odnośników i metadanych: **4 grudnia 2026 r.** Filmy wybrano ze wz
 13. World Health Organization. International Classification of Functioning, Disability and Health (ICF) [Internet]. Geneva: WHO [dostęp 4 grudnia 2026]. [Opis klasyfikacji](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).
 14. TheAANEM. What to Expect During Nerve Conduction Study and EMG Test [wideo w Internecie]. YouTube; 2013 wrz 17 [dostęp 4 grudnia 2026]. [Nagranie](https://www.youtube.com/watch?v=GalU9SWiYic).
 15. Canadian Red Cross / Croix-Rouge canadienne. How to Recognize and Respond to a Stroke: First Aid Tips [wideo w Internecie]. YouTube; 2025 paź 15 [dostęp 4 grudnia 2026]. [Nagranie](https://www.youtube.com/watch?v=WKGs9qbVugk).
+16. World Health Organization. WHO Disability Assessment Schedule 2.0 [Internet]. Geneva: WHO [dostęp 4 grudnia 2026]. [Opis wersji i sposobów punktowania](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule). Bez reprodukcji formularzy.
