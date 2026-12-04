@@ -1261,6 +1261,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Dokumentowanie symetrii i nasilenia
 
 ### 16.8. Praktyczna ocena koordynacji i równowagi
+
+- [Lekcja 16.8: początek wersji roboczej](16_8_praktyczna_ocena_koordynacji_i_rownowagi.md)
 - Próba palec–nos
 - Próba pięta–kolano
 - Próby ruchów naprzemiennych
