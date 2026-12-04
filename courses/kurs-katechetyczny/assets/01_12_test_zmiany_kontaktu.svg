@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="510" viewBox="0 0 920 510" role="img" aria-labelledby="t d">
+<title id="t">Po zmianie kontaktu sprawdź trzy kanały</title><desc id="d">Porównanie pełnego standardu, publicznego skrótu i materiałów z zajęć. Sprawdza się zgodność, możliwość użycia i działanie kontaktu alternatywnego.</desc>
+<rect width="920" height="510" fill="#ffffff"/>
+<g fill="#13243a" font-family="sans-serif"><text x="34" y="52" font-size="31" font-weight="700">Po zmianie kontaktu: trzy kanały</text>
+<rect x="34" y="89" width="852" height="98" rx="13" fill="#edf2fb" stroke="#71819c"/><text x="56" y="127" font-size="24" font-weight="700">1. PEŁNY STANDARD</text><text x="56" y="159" font-size="20">Aktualna rola, zastępstwo i sposób przyjęcia zgłoszenia.</text>
+<rect x="34" y="203" width="852" height="98" rx="13" fill="#ecf6f7" stroke="#71819c"/><text x="56" y="241" font-size="24" font-weight="700">2. SKRÓT DLA UCZESTNIKA</text><text x="56" y="273" font-size="20">Sprawdź wersję na stronie i w lokalu, także bez kodu QR.</text>
+<rect x="34" y="317" width="852" height="98" rx="13" fill="#edf2fb" stroke="#71819c"/><text x="56" y="355" font-size="24" font-weight="700">3. MATERIAŁY ZAJĘĆ</text><text x="56" y="387" font-size="20">Sprawdź Moodle i wydruki. Popraw rozbieżność i ponów próbę.</text>
+<text x="34" y="474" font-size="19">W teście używaj tylko danych fikcyjnych. Pomoc nie czeka na audyt.</text>
+</g></svg>
