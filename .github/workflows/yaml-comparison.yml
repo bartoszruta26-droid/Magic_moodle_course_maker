@@ -1,0 +1,28 @@
+name: Paired YAML safe loader comparison
+on:
+  push:
+    branches: [main, "feature/**"]
+    paths:
+      - "magic_moodle/yaml_comparison.py"
+      - "tests/core/test_yaml_comparison.py"
+      - ".github/workflows/yaml-comparison.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e .
+      - run: python -m magic_moodle.yaml_comparison --output build/performance/yaml-paired.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yaml-paired-${{ github.sha }}
+          path: build/performance/yaml-paired.json
+          if-no-files-found: error
+          retention-days: 30

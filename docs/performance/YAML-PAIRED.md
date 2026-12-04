@@ -1,0 +1,3 @@
+# YAML — eksperyment porównawczy
+
+MM-0.2.2-1.2/1.3: porównujemy SafeLoader z CSafeLoader, nie z niebezpiecznym Loader/CLoader. Żaden produkcyjny loader nie jest zmieniany. Benchmark obejmuje 100, 1000 i 10000 elementów, 3 rozgrzewki, 30 par pomiarów, naprzemienną kolejność, identyczne dane i kontrolę wyniku. Testy obejmują rzeczywiste pliki YAML MED.10 i syntetyczne dane, w tym niedozwolone znaczniki Python. Zgodność kategorii błędu nie oznacza identycznych komunikatów i pozycji błędów; przed zmianą produkcyjną należy porównać limity, przypadki negatywne, RSS, semantykę typów oraz zachowanie całego loadera. Brak CSafeLoader oznacza brak pomiaru, nie sukces. Próg czasu: >=1.20x mediana i p95 <=1.05. Wyniki dotyczą wyłącznie eksperymentu, nie całego procesu AI.
