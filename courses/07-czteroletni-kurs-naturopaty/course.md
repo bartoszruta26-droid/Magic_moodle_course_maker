@@ -192,7 +192,7 @@
 - **1.13.** [Medycyna stylu życia](1_13_medycyna_stylu_zycia.md) — w opracowaniu: żywienie, ruch, sen, stres, profilaktyka związana z tytoniem i alkoholem oraz ocena dowodów
 - **1.14.** [Medycyna humanitarna](1_14_medycyna_humanitarna.md) — szkic: zasady humanitarne, granice ról, dostępna komunikacja i quiz GIFT
 - **1.15.** [Medycyna charytatywno-opiekuńcza](1_15_medycyna_charytatywno_opiekuncza.md) — szkic: role, zakres pomocy, przekazanie opieki i cztery przypadki
-- **1.16.** Medycyna duchowa i opieka duszpasterska — do opracowania
+- **1.16.** [Medycyna duchowa i opieka duszpasterska](1_16_medycyna_duchowa_i_opieka_duszpasterska.md) — szkic: dobrowolność, granice ról, cztery scenariusze i quiz GIFT
 - **1.17.** Kompetencje zawodowe naturopaty — do opracowania
 - **1.18.** Granice kompetencji zawodowych — do opracowania
 - **1.19.** Współpraca interdyscyplinarna — do opracowania
