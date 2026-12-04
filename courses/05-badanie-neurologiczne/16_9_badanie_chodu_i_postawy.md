@@ -45,6 +45,36 @@ flowchart TD
 
 **Drugi przykład:** w bezpiecznej obserwacji widać krótszy krok po jednej stronie, ale nie wiadomo, jak długo utrzymuje się różnica ani czy osoba ma świeży ból. Zapis „krótszy krok po prawej w tej obserwacji, przy użyciu chodzika; przyczyna niewyjaśniona” zachowuje informację praktyczną. Uzupełnienie wywiadu, gdy jest bezpieczne, może wyjaśnić zakres możliwej interpretacji, a nie służyć dopasowaniu rozpoznania z uprzednio wybranej listy.
 
+## 16.9.4. Postawa przed i po przejściu: warunek zadania, nie etykieta
+
+W typowym planowym zadaniu ustawienie ciała pomaga ustalić, jaki ruch rzeczywiście obserwujesz. Odróżnij statyczny opis pozycji od tego, co zmienia się przy podjęciu ruchu: rozkład podparcia, gotowość do sięgnięcia po pomoc i wymagania związane z osiągnięciem pierwszego kroku. Przed wstawaniem wypukłość poduszki, wysokość siedziska i użycie podłokietników mogą zmieniać warunki. Po zatrzymaniu osoba może wymagać wsparcia do siadania, mimo że zwykłe kroki po prostym odcinku były regularne. Nie przypisuj wszystkim fazom wyniku najbardziej udanej części.¹
+
+**Zapisuj przekład do życia codziennego jako osobne pytanie.** Stabilny siad w dostosowanym pomieszczeniu nie jest oceną siadania w autobusie, a próba na suchej posadzce z jasnym oznaczeniem celu nie opisuje przejścia przez furtkę wieczorem. Zapis „w obserwacji” i „według relacji osoby” pozwala oddzielić oba źródła wiedzy. Nie próbuj odtwarzać niebezpiecznego podłoża, hałasu albo dezorientacji dla potwierdzenia relacji. W ćwiczeniu analizuj opis, nie symuluj upadku.
+
+| Moment | Przydatna obserwacja | Rzecz, której nie rozstrzyga |
+|---|---|---|
+| Pozycja wyjściowa przy siedzisku | Stopy znajdują się w różnych odległościach, ręce przygotowane przy podłokietnikach; opisz, czy dana konfiguracja była zwykła dla osoby | Przyczyna asymetrii bez kontekstu bólu, zakresu i zmiany w czasie |
+| Chwila przejścia do stania | Czy potrzebne są podpory, dodatkowy czas lub zatrzymanie; nie zmieniaj pomocy między stronami dla porównania | Uprawnienie do samodzielnego przejścia w innych warunkach |
+| Stabilizacja po zwykłym zatrzymaniu | Ostatnie kroki, utrzymanie pomocy i gotowość do siadania; opisz, czy przejście było zakończone przed obserwacją siadania | Wynik zwrotu lub tolerancja dłuższego wysiłku, jeśli tego nie oceniono |
+| Siadanie | Zwykła pomoc, kontakt z oparciem lub podłokietnikiem, ewentualna przerwa, czy uczestnik decydował o tempie | Wniosek o izolowanym osłabieniu mięśnia, jeśli nie ma takiego badania |
+
+**Przypadek C: odmienny start z dwóch krzeseł.** W pierwszym zapisie osoba wstała bez użycia rąk z wysokiego siedziska. W drugim, z niższego fotela, użyła obu podłokietników. Dwa opisy nie stanowią dowodu pogorszenia funkcji. **Klucz:** zanotuj, że zmieniły się zarówno wysokość, jak i dostępna podpora, i oddziel wykonanie w każdej konfiguracji. Nie usuwaj podpory tylko po to, aby ujednolicić zadanie. Jeśli istotna dla celów osoby jest właśnie niska wysokość, uzgodnij dalszą ocenę z właściwym zespołem, nie zmieniając zakresu samodzielnie.
+
+## 16.9.5. Zatrzymanie i zwrot: czego dowodzi tylko obserwacja konkretnej fazy
+
+Chód po prostym, rozpoczęcie zwrotu i ponowne ruszenie to różne obserwacje. Przy zwykłym, bezpiecznym zwrocie w ramach dopuszczonego zadania opisz kierunek, użycie pomocy i czy trzeba było zatrzymać się przed kolejnym krokiem. Nie oceniaj zwrotu wykonywanego kosztem asekuracji i nie zwiększaj prędkości tylko po to, aby uwidocznić zjawisko. Własne tempo i przestrzeń manewru są częścią warunków. Jeżeli w planowej sesji zauważysz potrzebę przełożenia pomocy i zatrzymania, zapisz kolejność; nie redukuj całego opisu do liczby kroków.¹
+
+**Czy zatrzymanie to zjawisko, na które pozwala dokumentacja?** „Stanęła po słownej prośbie” nie jest tym samym co „zatrzymała się przed zauważalną przeszkodą” lub „zatrzymała się podczas zmiany kierunku bez nowej instrukcji”. Jeżeli obserwator nie wie, czy instrukcja dotarła, zapisuje ten brak. Wymaga to mniej słów niż kategoryczne określenie typu chodu i pozostawia następnej osobie możliwość sprawdzenia hipotezy.
+
+| Opis zgłoszony | Rozważane pytanie | Co przekazać bez diagnozowania |
+|---|---|---|
+| W planowej sesji przerwa tuż przed zwykłym, bezpiecznym zwrotem | Czy była to samodzielna adaptacja do ustawienia pomocy, reakcja na polecenie, czy niespodziewana zmiana? | Kolejność czynności, kierunek, pomoc i zgłoszone odczucie; bez etykiety, jeśli źródła nie rozstrzygają |
+| Przejście po prostej bez przerwy; próby zwrotu nie wykonywano | Czy w ogóle obserwowano zmianę kierunku? | Nie badano zwrotu; nie nazywaj go „zachowanym” |
+| Nagła niestabilność inna od znanej, z nową trudnością wyraźnego mówienia | Czy potrzebna jest pilna pomoc zamiast planowego badania? | Przerwano, uruchomiono właściwą ścieżkę i odnotowano czas w dostępnym zakresie.² ³ |
+| Zwiększenie liczby kroków przy ciasnym miejscu z dużą pomocą | Czy porównanie dotyczy takich samych warunków? | W tym środowisku więcej krótkich kroków; nie wiadomo, jak byłoby na innej trasie |
+
+**Przypadek D: dwie notatki o „tym samym” zwrocie.** Jedna osoba zapisała „płynny”, druga „z zatrzymaniem”. Po odtworzeniu fikcyjnej historii ustalono, że pierwsza widziała kierunek w szerszej przestrzeni, druga obserwowała dopiero manewr przed krzesłem. **Klucz:** opisy dotyczą dwóch faz i nie zaprzeczają sobie automatycznie. Każdy zachowuje własną pozycję obserwatora i moment. W razie braku porównywalnego warunku nie rozstrzygaj sporu trzecim, bardziej wymagającym manewrem.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Natural Gait](https://neurologicexam.med.utah.edu/adult/html/gait_normal.html#02), University of Utah i współtwórcy, *Adult NeuroLogic Exam*. Sprawdzono indywidualną sekcję i angielski opis 4 grudnia 2026 r. W opisie odróżnij krok zwykły od warunków porównywania. Wariant tekstowy: przykład A–B i tabela w 16.9.3. Nie jest to polska norma tempa, wskazanie do próby ani próg samodzielności. Odtwarzanie, napisy i język ścieżki niesprawdzone; materiał podlinkowano bez kopiowania.⁴
