@@ -116,3 +116,5 @@ mod gift_block_tests {
         assert_eq!(gift_block(&[0xff]), Err(ScanError::InvalidUtf8));
     }
 }
+
+pub mod manifest;
