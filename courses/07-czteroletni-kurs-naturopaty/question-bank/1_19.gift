@@ -15,3 +15,15 @@
 ~Udostępnić notatkę na podstawie wspólnego nazwiska#Samo nazwisko nie dowodzi uprawnienia.
 ~Przepisać realne dane do karty ćwiczeniowej#Ćwiczenie korzysta wyłącznie z fikcyjnych danych.
 }
+
+::NAT_01_19_04::Co kończy sprawdzenie treści przekazanego meldunku w ćwiczeniu check-back? {
+=Nadawca potwierdza powtórzoną treść lub koryguje różnicę#Samo potwierdzenie odbioru nie porównuje treści.
+~Odbiorca odpowiada tylko odebrano#To potwierdza wpływ wiadomości, nie jej właściwy odczyt.
+~Nadawca zmienia plan bez poinformowania odbiorcy#Taka zmiana nie weryfikuje zrozumienia.
+}
+
+::NAT_01_19_05::Co zrobić gdy w ćwiczeniu teach-back osoba opisuje inny następny krok niż zamierzony? {
+=Wyjaśnić krok prościej i poprosić o ponowne opisanie własnymi słowami#Metoda kontroluje jasność objaśnienia, nie ocenia osoby.
+~Uznać że osoba odmawia współpracy#Niezrozumienie polecenia nie świadczy o odmowie.
+~Uznać sprawę za rozstrzygniętą bez korekty#Pozostawia niespójną informację.
+}
