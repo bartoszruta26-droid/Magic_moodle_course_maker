@@ -22,7 +22,9 @@ def test_actual_roadmap_and_scope():
     tasks, versions = load_graph(data)
     assert len(tasks) == 135 and len(versions) == 15
     result = select_ready(data, {}, versions=V)
-    assert A in result["ready"]
+    assert A not in result["ready"]
+    assert "external_gate_not_cleared" in result["blocked"][A]
+    assert A in select_ready(data, {}, versions=V, cleared_external_gates=[A])["ready"]
     assert G not in result["ready"]
     assert B in result["blocked"]
     assert result["authorization"] == "not_granted_by_this_report"
