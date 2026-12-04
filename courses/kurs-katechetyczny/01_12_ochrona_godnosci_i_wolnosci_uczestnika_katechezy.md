@@ -598,6 +598,21 @@ W [wyjaśnieniach Ministerstwa Sprawiedliwości do ustawy o ochronie dzieci](htt
 **Przypis techniczny:** W3C WAI, [*Understanding SC 3.3.2: Labels or Instructions*](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions), wyjaśnia sens zrozumiałych etykiet i instrukcji przed wprowadzeniem danych. Sprawdzenie tego kryterium nie zastępuje pełnego audytu dostępności ani testu obiegu zgłoszeń. Obie strony źródłowe odczytano 3.12.2026: stronę Ministerstwa po polsku, objaśnienie W3C WAI po angielsku.
 
 
+#### Przegląd standardu a test po zmianie osoby kontaktowej
+
+W Polsce [ustawa o ochronie małoletnich, art. 22b–22c, aktualny tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2026/110/text/U/D20260110Lj.pdf#page=18) wyznacza zakres podmiotowy i elementy standardów. Art. 22c ust. 6 przewiduje dla podmiotów objętych tym przepisem ocenę standardów przynajmniej raz na dwa lata i pisemne dokumentowanie wniosków. Ust. 7 dotyczy udostępnienia wersji zupełnej oraz skróconej dla małoletnich na stronie internetowej i w widocznym miejscu w lokalu. Przygotowanie dokumentu, jego udostępnienie i ocena działania to odrębne zadania. Nie rozciągaj tego przepisu automatycznie na każdą nieformalną rozmowę ani nie zastępuj rzeczywistej oceny instrukcją ze szkolenia. Stan źródła sprawdzono 4.12.2026.
+
+**Ćwiczenie: różnica między przeglądem a naprawą.** Zakończył się pisemny przegląd instytucjonalnego standardu. Tydzień później zmienia się pracownica odpowiedzialna za drugi kanał. W długim PDF numer aktualizuje jedna osoba, w skrócie na korytarzu inna, a w Moodle zostaje stary adres. To sygnał do natychmiastowej organizacyjnej kontroli rozbieżności, nie powód do czekania na kolejny przegląd okresowy. W zadaniu nie kontaktuj się z rzeczywistymi odbiorcami. Użyj demonstracyjnych identyfikatorów kontaktu i ustal, w ilu miejscach fikcyjna instrukcja prowadzi do właściwej osoby.
+
+| Miejsce i wersja | Co sprawdza dorosły na danych testowych | Jak zapisać rezultat |
+|---|---|---|
+| Pełny standard, oznaczenie wersji i data | Która rola jest odpowiedzialna za pierwszy i drugi kontakt, jaki jest tryb zastępstwa, gdzie opisano uprawnienia | Adres dokumentu, numer wersji oraz „zgodne”, „rozbieżność” albo „niezweryfikowane”, bez szczegółów zgłoszeń |
+| Skrót na stronie i w lokalu | Czy oba skróty prowadzą do tego samego aktualnego kontaktu, także bez kodu QR i bez konta | Zaznacz każdy kanał osobno; znak dostępności nie dowodzi, że podany adres działa |
+| Moodle albo materiały wydrukowane na zajęcia | Czy odsyłają do aktualnej informacji i nie pokazują poprzedniego odbiorcy | Zapisz miejsce oraz termin i osobę odpowiedzialną za korektę; po zmianie wykonaj powtórną próbę |
+| Wariant konfliktu interesów | Czy opis pozwala wybrać kontakt, który nie przekazuje wiadomości automatycznie osobie wskazanej w fikcyjnym zgłoszeniu | Zapisz tylko wynik próbnego obiegu; nie wpisuj danych dziecka ani prawdziwej historii krzywdy |
+
+**Dwie karty, nie jedna.** Protokołowi oceny okresowej przypisz datę, wersje źródeł i wnioski. Karcie pilnej naprawy przypisz wykrytą rozbieżność, czas zabezpieczenia kanału i wynik powtórnej próby. Druga karta nie poświadcza wykonania pełnej oceny standardów. Jeżeli w rzeczywistej sytuacji uczestnik jest zagrożony, pomoc i właściwe zawiadomienia nie czekają na zamknięcie którejkolwiek karty ani na dogranie materiału wideo.
+
 #### Akceptacja filmu, instrukcji i zadania bez odtwarzacza
 
 Ocena dydaktyczna i sprawdzenie WCAG to dwa odrębne wyniki. Zamiast wpisu „materiał dostępny” prowadzący zapisuje, **co** rzeczywiście udało się wykonać, **w jakich warunkach** i **czego nie sprawdzono**. [WCAG 2.2, kryteria 1.2.2, 1.2.3 i 1.2.5](https://www.w3.org/TR/WCAG22/#time-based-media) rozróżnia napisy do zsynchronizowanej treści, alternatywę lub audiodeskrypcję na poziomie A w odpowiednim przypadku oraz audiodeskrypcję na poziomie AA. [Objaśnienie 1.2.2 W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html) pomaga zauważyć istotne informacje poza wypowiedziami, np. rozpoznanie mówiącego lub dźwięk zmieniający sens. Ćwiczenie stosuje ten podział do jakości lekcji; nie przypisuje automatycznie wymogu prawnego do każdej organizacji i nie poświadcza pełnej zgodności strony.
