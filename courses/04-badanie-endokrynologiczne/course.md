@@ -976,6 +976,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Zasady pilnej konsultacji pediatrycznej i endokrynologicznej
 
 ### 7.11. Bezpieczeństwo, dokumentacja i przekazanie pacjenta
+
+- [Rozdział roboczy: oczekujące wyniki i potwierdzanie przekazu](7_11_bezpieczenstwo_dokumentacja_i_przekazanie_pacjenta.md)
 - Kryteria pilnego wezwania zespołu ratownictwa medycznego
 - Kryteria hospitalizacji i monitorowania
 - Dokumentacja czasu początku objawów i interwencji

@@ -56,6 +56,8 @@ Alternatywa tekstowa: najpierw ustal pilność. Jeśli występuje stan nagły, w
 
 [Karta ćwiczeń CSV](materialy/7_10_karta_przekazu_dziecko.csv) · [Pytania GIFT](question-bank/7_10.gift). W parach jedna osoba przedstawia przypadek w dwóch zdaniach, druga powtarza sygnał pilności i jedną niewiadomą. Zaliczenie wymaga wskazania konkretnej obserwacji i nieprzekręcenia źródła danych.
 
+Dalsza lektura: [7.11. Bezpieczeństwo, dokumentacja i przekazanie pacjenta](7_11_bezpieczenstwo_dokumentacja_i_przekazanie_pacjenta.md).
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia. System Państwowe Ratownictwo Medyczne [Internet; cyt. 4 gru 2026]. [Informacje dotyczące Polski](https://www.gov.pl/web/zdrowie/system-panstwowe-ratownictwo-medyczne).

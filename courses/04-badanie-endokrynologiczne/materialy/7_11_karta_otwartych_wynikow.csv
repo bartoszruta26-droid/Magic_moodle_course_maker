@@ -1,0 +1,5 @@
+id,slad,status,czego_brak,dalszy_krok
+A,Prośba wysłana,Oczekuje na potwierdzenie,Przejęcie przez odbiorcę,Eskalacja według procedury
+B,Jednostka skorygowana,Druga wersja raportu,Informacja u właściwego odbiorcy,Ponowny przekaz i potwierdzenie
+C,Dwie liczby z różnych chwil,Dwa odrębne pomiary,Porównywalność metody i kontekstu,Odtworzenie źródeł
+D,Treść powtórzona prawidłowo,Potwierdzono zrozumienie,Potwierdzenie odpowiedzialności za działanie,Uzgodnienie odbiorcy i następnego kroku
