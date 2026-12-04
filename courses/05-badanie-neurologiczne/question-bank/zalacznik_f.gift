@@ -1,0 +1,47 @@
+::NEURO_ZALF_01:: Pacjent zgłasza mrowienie, a czucia nie badano. Jaki zapis jest właściwy? {
+=Relacjonuje mrowienie; czucia określoną metodą nie oceniono.#To oddziela relację od obserwacji.
+~Niedoczulica potwierdzona w badaniu.#Badania nie było.
+~Wykluczono zaburzenie czucia.#Brak badania nie jest wynikiem ujemnym.
+}
+
+::NEURO_ZALF_02:: Które zdanie właściwie łączy parkinsonizm i chorobę Parkinsona? {
+=Parkinsonizm to zespół ruchowy, a jego przyczyna wymaga dalszej oceny.#Zespół nie jest etykietą etiologiczną.
+~To zamienne nazwy tego samego kryterium klinicznego.#Nie każde wystąpienie zespołu oznacza tę chorobę.
+~Każdy ruch wolniejszy po bólu wystarcza do rozpoznania.#Potrzeba więcej niż nieswoistego spowolnienia.
+}
+
+::NEURO_ZALF_03:: Jak zapisać GCS, gdy składowa słowna jest niemożliwa do oceny? {
+=Podać zaobserwowane składowe, a odpowiedź słowną jako NT z powodem, bez sumy.#Składowa niebadalna nie jest wartością punktową.
+~Wstawić 1 i obliczyć sumę.#Niemożność badania nie oznacza najniższej odpowiedzi.
+~Usunąć także informacje o badalnych składowych.#Obserwowane składowe nadal są użyteczne.
+}
+
+::NEURO_ZALF_04:: Co wynika z prawidłowego EEG u osoby ocenianej w kierunku padaczki? {
+=Sam wynik prawidłowy nie wyklucza padaczki.#Badanie jest tylko częścią diagnostyki.
+~Padaczka jest wykluczona.#To przekracza zakres wniosku z badania.
+~Padaczka jest potwierdzona.#Wynik prawidłowy nie potwierdza rozpoznania.
+}
+
+::NEURO_ZALF_05:: Co rozróżnia NCS od EMG igłowego? {
+=Pierwsze opisuje przewodzenie w badanych nerwach, drugie aktywność w badanych mięśniach.#Mogą być częściami jednej oceny elektrodiagnostycznej.
+~NCS mierzy odpowiedź słowną, a EMG funkcje poznawcze.#To inne dziedziny pomiaru.
+~NCS i EMG zawsze znaczą tę samą odbytą procedurę.#Warto wskazać wykonaną metodę.
+}
+
+::NEURO_ZALF_06:: Dlaczego nie zamienia się automatycznie wyniku WHODAS 2.0 na kod i kwalifikator ICF? {
+=WHODAS 2.0 to narzędzie oceny funkcjonowania, a ICF jest systemem klasyfikacji.#Pokrewne pojęcia nie oznaczają zamiennych wyników.
+~ICF jest testem siły dokładnie odwzorowującym WHODAS 2.0.#Klasyfikacja ma inne przeznaczenie.
+~WHODAS 2.0 służy wyłącznie do odczytu etiologii.#Dotyczy funkcjonowania, nie przyczyny.
+}
+
+::NEURO_ZALF_07:: Co oznacza Lovett 2 w konwencji kursu? {
+=Ruch w odciążeniu.#Trzeba jeszcze opisać warunki i ograniczenia próby.
+~Ruch przeciw znacznemu oporowi.#To nie jest opis stopnia 2.
+~Wynik prawidłowy w próbie, której nie wykonano.#Nie można tak zastąpić badania.
+}
+
+::NEURO_ZALF_08:: Czym różni się dermatom od miotomu? {
+=Dermatom dotyczy obszaru skóry, a miotom wzorca unerwienia mięśniowego związanego z poziomem.#Granice kliniczne nie są ostre.
+~Dermatom jest poziomem ruchu, a miotom kolorem skóry.#To myli dwie kategorie.
+~Oba oznaczają obszar dokładnie jednego obwodowego nerwu.#Nie są mapami jednego nerwu obwodowego.
+}

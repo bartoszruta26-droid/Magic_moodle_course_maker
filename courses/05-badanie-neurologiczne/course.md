@@ -1407,6 +1407,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Stan padaczkowy
 
 ### Załącznik F. Słownik terminologii neurologicznej
+- [Słownik z przykładami zapisu, słownik CSV i autotest](zalacznik_f_slownik_terminologii_neurologicznej.md)
 - Objawy i zespoły neurologiczne
 - Terminy neuroanatomiczne
 - Terminy neurofizjologiczne
