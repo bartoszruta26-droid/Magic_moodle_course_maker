@@ -240,6 +240,8 @@ Podczas spotkania 14 maja 2025 r. Leon XIV zwrócił się do uczestników Jubile
 
 W polskim przemówieniu wyszukaj odwołanie do *Orientale lumen*, nr 5. Porównaj charakter tego odwołania z formułą źródłową przy kan. 41: podpisz jedno jako uzasadnienie i kontekst duszpasterski, a drugie jako tekst normatywny. Zapisz dwa zdania do planu katechezy. Pierwsze wyjaśnia, dlaczego tradycji Wschodu nie sprowadza się do różnic dekoracji albo języka. Drugie wskazuje, w jakim dokumencie trzeba sprawdzić właściwą normę, zamiast przypisywać samemu wydarzeniu moc prawodawczą.
 
+Zapisz wnioski w [karcie klasyfikacji źródeł T1–T4](assets/02_07_karta_zrodla_jubileusz.csv) lub w czterech wierszach zwykłego tekstu: materiał, rodzaj źródła, sprawdzalne twierdzenie i granica wniosku.
+
 **Wariant bez odtwarzacza:** wystarczy oficjalny polski tekst wraz z odsyłaczem do nr 5 listu. Oficjalna karta wydarzenia jest opcjonalnym materiałem kontekstowym. Nie kopiowano fotografii, nie wymagamy otwierania filmu ani nie zakładamy dostępności napisów lub zgody na osadzanie.
 
 ## 6. Źródła i dalsza praca
