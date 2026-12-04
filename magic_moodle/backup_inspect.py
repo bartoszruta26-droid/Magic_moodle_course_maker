@@ -17,9 +17,11 @@ MEDIA_RE = re.compile(r"\.(mp4|m4v|mov|webm|mkv|avi|mp3|wav|flac|ogg|m4a|jpg|jpe
 def inspect_backup(directory: Path) -> dict:
     directory = directory.resolve(strict=True)
     manifest_path = directory / "manifest.json"
-    if manifest_path.stat().st_size > 2 * 1024 * 1024:
+    if manifest_path.is_symlink() or manifest_path.stat().st_size > 2 * 1024 * 1024:
         raise ValueError("Manifest too large.")
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    if not isinstance(manifest, dict):
+        raise ValueError("Invalid native backup manifest.")
     filename = manifest.get("archive")
     if (manifest.get("format") != "magic-moodle-native-backup-v1" or manifest.get("users") is not False
             or manifest.get("status") != "native_created" or manifest.get("profile") not in {"full", "compact"}
@@ -47,6 +49,8 @@ def inspect_backup(directory: Path) -> dict:
                     raise ValueError("Invalid XML member.")
                 with archive.extractfile(member) as stream:
                     return stream.read(MAX_XML + 1)
+        if any(name.startswith("/") or "\\" in name or ".." in name.split("/") for name in names):
+            raise ValueError("Unsafe archive member path.")
         if len(names) != len(set(names)):
             raise ValueError("Duplicate archive members.")
         if not {"moodle_backup.xml", "course/course.xml", "files.xml"}.issubset(names):
@@ -55,6 +59,12 @@ def inspect_backup(directory: Path) -> dict:
         settings = {s.findtext("name"): s.findtext("value") for s in root.findall(".//setting")}
         if settings.get("users") != "0":
             raise ValueError("User data exclusion not confirmed in native metadata.")
+        course = ET.fromstring(read("course/course.xml"))
+        native_id = root.findtext(".//original_course_id") or course.get("id")
+        if native_id is None or int(native_id) != manifest.get("courseid"):
+            raise ValueError("Native course identity does not match manifest.")
+        if manifest["profile"] == "full" and manifest.get("excluded_resources"):
+            raise ValueError("Full profile cannot declare excluded resources.")
         files = ET.fromstring(read("files.xml"))
         threshold = manifest.get("threshold_bytes")
         if type(threshold) is not int or threshold < 1:
