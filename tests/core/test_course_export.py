@@ -148,3 +148,56 @@ def test_identical_symlink_target_does_not_count_as_export(tmp_path):
     assert not destination.is_symlink()
     assert destination.read_bytes() == target.read_bytes() == current
     assert target.stat().st_ino == before.st_ino
+
+
+def test_mixed_book_quiz_and_file_export_preserves_order_and_bytes(tmp_path):
+    import base64
+
+    root = tmp_path / "source"
+    section = root / "sections" / "01"
+    book = section / "book"
+    quiz = section / "quiz"
+    book.mkdir(parents=True)
+    quiz.mkdir()
+    (root / "course.yaml").write_text(
+        "course:\n  full_name: Przykładowy kurs\n  short_name: MIXED\n",
+        encoding="utf-8",
+    )
+    (section / "section.yaml").write_text(
+        "id: s1\nname: Kurs mieszany\nmodules:\n"
+        "  - type: book\n    ref: book\n    name: Książka\n"
+        "  - type: quiz\n    ref: quiz\n    name: Próba\n"
+        "  - type: file\n    ref: karta.bin\n    name: Załącznik\n",
+        encoding="utf-8",
+    )
+    (book / "book.yaml").write_text(
+        "book:\n  chapters:\n"
+        "    - title: Najpierw\n      content_file: z.md\n"
+        "    - title: Następnie\n      content_file: a.md\n      subchapter: true\n",
+        encoding="utf-8",
+    )
+    (book / "z.md").write_text("Pierwsza treść\n", encoding="utf-8")
+    (book / "a.md").write_text("Treść dodatkowa\n", encoding="utf-8")
+    (quiz / "quiz.yaml").write_text("questions_file: synth.gift\n", encoding="utf-8")
+    fictional_questions = "::seed::Czy to fikcja? {=Tak ~Nie}\n"
+    (quiz / "synth.gift").write_text(fictional_questions, encoding="utf-8")
+    binary = bytes([0, 10, 255, 88])
+    (section / "karta.bin").write_bytes(binary)
+
+    course = load_course(root)
+    destination = tmp_path / "exports" / "manifest.json"
+    export_course_json(course, destination)
+    manifest = json.loads(destination.read_text(encoding="utf-8"))
+    chapter_book, question_quiz, binary_resource = manifest["sections"][0]["activities"]
+    assert [(a["type"], a["ref"]) for a in (chapter_book, question_quiz, binary_resource)] == [
+        ("book", "book"), ("quiz", "quiz"), ("file", "karta.bin"),
+    ]
+    assert [c["content_file"] for c in chapter_book["resource"]["chapters"]] == ["z.md", "a.md"]
+    assert [c.get("subchapter", False) for c in chapter_book["resource"]["chapters"]] == [False, True]
+    assert chapter_book["content"] == {"z.md": "Pierwsza treść\n", "a.md": "Treść dodatkowa\n"}
+    assert question_quiz["resource"]["questions_file"] == "synth.gift"
+    assert question_quiz["content"]["synth.gift"] == fictional_questions
+    assert "synth.gift" not in chapter_book["content"]
+    assert base64.b64decode(binary_resource["content"]["karta.bin"], validate=True) == binary
+    assert manifest["compatibility"]["moodle_importable"] is False
+    assert str(root) not in destination.read_text(encoding="utf-8")
