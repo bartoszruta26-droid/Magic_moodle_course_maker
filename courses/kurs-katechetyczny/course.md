@@ -84,7 +84,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.4. Sobory powszechne oraz dokumenty synodalne
 - Plik: `02_04_sobory_powszechne_oraz_dokumenty_synodalne.md`
-- Status: wersja robocza, 64 554 znaków, 11 tabel, 3 Mermaid (struktura), 1 SVG i 1 karta CSV, 10 przypadków, 16 pytań GIFT, 40 źródeł. 4 odrębne nagrania z metadanymi; jedno z kontrolą startu i transkrypcji. Dalsza kwerenda, niezależna recenzja i Moodle otwarte. [Materiał](02_04_sobory_powszechne_oraz_dokumenty_synodalne.md) · [GIFT](question-bank/02_04.gift) · [Karta ćwiczeń](assets/02_04_karta_pochodzenia_aktu.csv).
+- Status: wersja robocza, 75 565 znaków (65 019 przed bibliografią), 11 tabel, 3 Mermaid (struktura), 5 SVG, 1 karta CSV, 10 przypadków, 20 pytań GIFT, 40 pozycji bibliograficznych. 10 odrębnych nagrań z metadanymi (9 YouTube, 1 Vimeo); jeden materiał Vimeo z kontrolą startu i transkrypcji. Próba startu filmu Vatican News zatrzymała się na 0:00, napisy niedostępne w teście. Niezależna recenzja i Moodle otwarte. [Materiał](02_04_sobory_powszechne_oraz_dokumenty_synodalne.md) · [GIFT](question-bank/02_04.gift) · [Karta ćwiczeń](assets/02_04_karta_pochodzenia_aktu.csv).
 
 #### 2.5. Katechizm Kościoła Katolickiego i jego cztery części
 - Plik: `02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md`
