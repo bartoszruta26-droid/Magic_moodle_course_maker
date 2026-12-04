@@ -193,3 +193,60 @@ def test_result_created_during_journal_acquisition_blocks_replay(edit_cli, monke
     assert fake.calls == []
     assert result.read_text(encoding="utf-8") == "completed by another worker"
     assert not journal.exists()
+
+
+def test_site_change_before_write_is_blocked(tmp_path):
+    fake = Fake()
+    snap = read_snapshot(fake, 3)
+    original = fake.site_info
+    calls = 0
+
+    def switched():
+        nonlocal calls
+        calls += 1
+        site = original()
+        if calls == 2:
+            site["siteurl"] = "https://other.invalid"
+        return site
+
+    fake.site_info = switched
+    op = {"action": "edit-basic", "cmid": 8, "revision": "a"*64, "html": ""}
+    with patch("magic_moodle.remote_courses.inspect_backup", return_value={"profile": "full", "courseid": 3, "site_sha256": SITE}):
+        with pytest.raises(MoodleAPIError, match="identity changed before edit"):
+            apply_edit(fake, snap, op, tmp_path, apply=True)
+    assert EDIT not in fake.calls
+
+
+@pytest.mark.parametrize("change", ["site", "type", "revision"])
+def test_mismatched_readback_never_confirms_write(tmp_path, change):
+    import json
+    fake = Fake()
+    snap = read_snapshot(fake, 3)
+    original_call, original_site = fake.call, fake.site_info
+    other = "https://other.invalid"
+
+    def site():
+        value = original_site()
+        if fake.changed and change == "site":
+            value["siteurl"] = other
+        return value
+
+    def call(name, params):
+        result = original_call(name, params)
+        if name == READ and fake.changed:
+            value = json.loads(result["snapshot"])
+            if change == "site":
+                value["site_sha256"] = hashlib.sha256(other.encode()).hexdigest()
+            elif change == "type":
+                value["activities"][0]["type"] = "label"
+            else:
+                value["activities"][0]["revision"] = None
+            result["snapshot"] = json.dumps(value)
+        return result
+
+    fake.site_info, fake.call = site, call
+    op = {"action": "edit-basic", "cmid": 8, "revision": "a"*64, "html": ""}
+    with patch("magic_moodle.remote_courses.inspect_backup", return_value={"profile": "full", "courseid": 3, "site_sha256": SITE}):
+        with pytest.raises(MoodleAPIError, match="cannot be reconciled"):
+            apply_edit(fake, snap, op, tmp_path, apply=True)
+    assert fake.calls.count(EDIT) == 1

@@ -101,19 +101,30 @@ def apply_edit(client: MoodleClient, snapshot: dict, operation: dict, backup: Pa
     if (checked["profile"] != "full" or checked.get("courseid") != courseid
             or checked.get("site_sha256") != live["site_sha256"]):
         raise MoodleAPIError("A verified full archive for this course and site is required.")
-    functions = {item.get("name") for item in client.site_info().get("functions", []) if isinstance(item, dict)}
+    site = client.site_info()
+    url = site.get("siteurl") or site.get("wwwroot")
+    if (not isinstance(url, str) or not url or
+            hashlib.sha256(url.rstrip("/").encode()).hexdigest() != live["site_sha256"]):
+        raise MoodleAPIError("Server identity changed before edit; do not write.")
+    functions = {item.get("name") for item in site.get("functions", []) if isinstance(item, dict)}
     if EDIT not in functions:
         raise MoodleAPIError("Authorized edit function is unavailable.")
     result = client.call(EDIT, {"courseid": courseid, "operation": json.dumps(operation, ensure_ascii=False)})
     fresh = read_snapshot(client, courseid)
+    if fresh.get("inventory_only") is not False or fresh.get("site_sha256") != live["site_sha256"]:
+        raise MoodleAPIError("Write outcome cannot be reconciled; server identity changed; do not retry automatically.")
     matches = [a for a in fresh.get("activities", []) if isinstance(result, dict) and a.get("cmid") == result.get("cmid")]
     verified = len(matches) == 1
     if verified:
         target = matches[0]
         if action == "add-basic":
-            verified = target.get("idnumber") == operation.get("idnumber")
+            verified = (target.get("type") == kind and
+                        isinstance(operation.get("idnumber"), str) and bool(operation["idnumber"].strip()) and
+                        target.get("idnumber") == operation["idnumber"])
         else:
-            verified = result.get("cmid") == operation.get("cmid") and target.get("revision") != operation.get("revision")
+            verified = (target.get("type") == kind and result.get("cmid") == operation.get("cmid") and
+                        isinstance(target.get("revision"), str) and bool(target["revision"]) and
+                        target["revision"] != operation.get("revision"))
         if action in {"edit-chapter", "append-chapter"}:
             verified = verified and any(c.get("chapterid") == result.get("chapterid") and c.get("title") == operation.get("title")
                                         and c.get("html") == operation.get("html", "")
