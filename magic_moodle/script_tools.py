@@ -5,6 +5,8 @@ import re
 import unicodedata
 from pathlib import Path
 import yaml
+from urllib.parse import urlsplit, unquote
+from markdown_it import MarkdownIt
 from .markdown import render_markdown
 from .io_utils import atomic_write_text
 
@@ -40,6 +42,32 @@ def validate_yaml(path: Path) -> int:
             raise ValueError(f"Empty YAML: {item}")
     return len(files)
 
+def check_links(root: Path) -> list[str]:
+    """Check local Markdown links and images only; never contact remote hosts."""
+    root = root.resolve(strict=True)
+    if not root.is_dir():
+        raise ValueError("Expected a course directory.")
+    problems = []
+    parser = MarkdownIt("default", {"html": False})
+    for source in sorted(root.rglob("*.md")):
+        if source.is_symlink():
+            problems.append(f"{source.relative_to(root)}: symlink source")
+            continue
+        for token in parser.parse(read_text(source)):
+            for child in token.children or []:
+                if child.type not in {"link_open", "image"}:
+                    continue
+                href = child.attrGet("href" if child.type == "link_open" else "src")
+                if not href:
+                    continue
+                url = urlsplit(href)
+                if url.scheme or url.netloc or not url.path:
+                    continue
+                path = (source.parent / unquote(url.path)).resolve()
+                if not path.is_relative_to(root) or not path.exists():
+                    problems.append(f"{source.relative_to(root)}: unresolved local link {href}")
+    return problems
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -51,6 +79,8 @@ def main():
     slug.add_argument("text")
     yml = sub.add_parser("yaml")
     yml.add_argument("path", type=Path)
+    links = sub.add_parser("links")
+    links.add_argument("root", type=Path)
     args = parser.parse_args()
     try:
         if args.command == "md-html":
@@ -59,6 +89,12 @@ def main():
             print(slugify(args.text))
         elif args.command == "yaml":
             print(f"YAML syntax checked: {validate_yaml(args.path)} file(s)")
+        elif args.command == "links":
+            problems = check_links(args.root)
+            for problem in problems:
+                print(problem)
+            print(f"Local link issues: {len(problems)}; external URLs not checked.")
+            return int(bool(problems))
     except (OSError, ValueError, yaml.YAMLError) as exc:
         parser.exit(2, f"{exc}\n")
     return 0
