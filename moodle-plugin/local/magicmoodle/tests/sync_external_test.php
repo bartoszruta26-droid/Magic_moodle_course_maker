@@ -485,4 +485,42 @@ final class local_magicmoodle_sync_external_test extends advanced_testcase {
         $this->expectException(required_capability_exception::class);
         \local_magicmoodle\external\course_snapshot::execute($course->id);
     }
+
+    public function test_native_gift_attempts_grade_zero_half_full_and_numeric_range(): void {
+        global $DB;
+        $course = $this->create_sync_course();
+        $gift = "::single:: Choose one. {=Correct ~Wrong}\n\n"
+            . "::multi:: Choose two. {~%50%Alpha ~%50%Beta ~%-50%Gamma}\n\n"
+            . "::range:: Choose a number. {#12..20}";
+        $created = create_quiz::execute(
+            $course->id, 1, 'Native GIFT scoring', '<p>Scoring fixture</p>', $gift, 0, 3, 100, 0,
+            false, 1, false, 'grade', 3, '', ['name'], 'it-native-gift-scoring'
+        );
+        $this->assertSame(3, $created['questioncount']);
+        $quizgenerator = $this->getDataGenerator()->get_plugin_generator('mod_quiz');
+        $cases = [
+            [[1 => 'Wrong', 2 => 'Gamma', 3 => '21'], [0.0, 0.0, 0.0]],
+            [[1 => 'Correct', 2 => 'Alpha', 3 => '12'], [1.0, 0.5, 1.0]],
+            [[1 => 'Correct', 2 => 'Alpha; Beta', 3 => '20'], [1.0, 1.0, 1.0]],
+        ];
+        foreach ($cases as [$responses, $expected]) {
+            $this->setAdminUser();
+            $student = $this->getDataGenerator()->create_and_enrol($course, 'student');
+            $this->setUser($student);
+            $attempt = $quizgenerator->create_attempt($created['instanceid'], $student->id);
+            $quizgenerator->submit_responses($attempt->id, $responses, false, true);
+            $finished = $DB->get_record('quiz_attempts', ['id' => $attempt->id], '*', MUST_EXIST);
+            $this->assertSame(quiz_attempt::FINISHED, $finished->state);
+            $this->assertSame(0, (int)$finished->preview);
+            $attemptobj = quiz_attempt::create($attempt->id);
+            foreach ($expected as $i => $fraction) {
+                $this->assertEqualsWithDelta($fraction,
+                    (float)$attemptobj->get_question_attempt($i + 1)->get_fraction(), 0.00001);
+            }
+            $this->assertEqualsWithDelta(array_sum($expected), (float)$finished->sumgrades, 0.00001);
+            $grade = $DB->get_field('quiz_grades', 'grade',
+                ['quiz' => $created['instanceid'], 'userid' => $student->id], MUST_EXIST);
+            $this->assertEqualsWithDelta(100 * array_sum($expected) / 3, (float)$grade, 0.0001);
+        }
+    }
 }
