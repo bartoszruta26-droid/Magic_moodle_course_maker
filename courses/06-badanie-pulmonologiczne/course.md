@@ -77,6 +77,7 @@
 - Ropna, śluzowa i podbarwiona krwią plwocina
 - Trudności w odkrztuszaniu i zaleganie wydzieliny
 ### 2.5. Ból w klatce piersiowej i krwioplucie w wywiadzie
+- [Rozdział roboczy: chronologia bólu, źródło krwi i pilny przekaz](2_5_bol_w_klatce_piersiowej_i_krwioplucie.md)
 - Ból opłucnowy i ból związany z oddychaniem
 - Lokalizacja, promieniowanie i charakter bólu
 - Krwioplucie: początek, częstość i szacunkowa ilość

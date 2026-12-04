@@ -82,3 +82,5 @@ Najpierw ustal **typowy stan**, potem **kiedy i co się zmieniło**. Dwa wywiady
 5. Chalmers JD, Haworth CS, Flume P, et al. European Respiratory Society clinical practice guideline for the management of adult bronchiectasis. Eur Respir J. 2025;66(6):2501126. [doi:10.1183/13993003.01126-2025](https://doi.org/10.1183/13993003.01126-2025).
 6. PIM MSWiA, Centralne Laboratorium Diagnostyczne. Badanie mikrobiologiczne plwociny. Załącznik nr 2 do PBiW_06 [Internet]. [cyt. 4 gru 2026]. [Dokument pracowni](https://www.gov.pl/attachment/76610e72-ba76-489e-b970-29ed0b7c9d1c).
 7. National Health Service. Coughing up blood [Internet]. [cyt. 4 gru 2026]. [NHS](https://www.nhs.uk/symptoms/coughing-up-blood/). Materiał brytyjski wspiera rozróżnienie pilności; polskie numery w źródle [1].
+
+Następna lekcja: [2.5. Ból w klatce piersiowej i krwioplucie w wywiadzie](2_5_bol_w_klatce_piersiowej_i_krwioplucie.md).
