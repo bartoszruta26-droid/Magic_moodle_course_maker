@@ -1,0 +1,8 @@
+id,kontrola,sha,miejsce,zrodlo_i_wersja,obserwacja,decyzja,poprawka,sha_powtorki
+R01,GCS: składowa nieocenialna,,,,,niezweryfikowane,,
+R02,4AT: kontekst i brak wykonania,,,,,niezweryfikowane,,
+R03,Lovett: odciążenie bez pomocy,,,,,niezweryfikowane,,
+R04,ICF i WHODAS: zakres wniosku,,,,,niezweryfikowane,,
+R05,Przerwanie po zmianie alarmowej,,,,,niezweryfikowane,,
+R06,Zgodność i nieocenialne pary,,,,,niezweryfikowane,,
+R07,Dokumentacja rozbieżnych relacji,,,,,niezweryfikowane,,
