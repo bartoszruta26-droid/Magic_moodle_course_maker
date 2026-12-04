@@ -157,6 +157,12 @@ Każdy z poniższych przypadków jest fikcyjny. Prowadzący czyta najpierw kart�
 
 **Wniosek modelowy:** piąta informacja nie zmienia chwili ostatniej wiarygodnej obserwacji mowy i ruchu. Po wykryciu podejrzenia udaru uruchamia się właściwą ścieżkę pomocy, nie czeka z telefonem na szacowanie początku między 21:15 a 07:10.¹ ² Wiadomość może poświadczyć, że użyto telefonu, ale nie rozstrzyga tych funkcji. Dalsza poprawa nie jest równoznaczna z brakiem zagrożenia. Podaj oba poranne czasy z źródłami, a nie uśrednioną porę początku.
 
+![Fikcyjna oś z potwierdzonym stanem zwykłym, wiadomością bez informacji o funkcji oraz dwoma czasami zauważenia zmiany.](assets/16_11_trzy_czasy.svg)
+
+**Opis planszy:** o 21:15 potwierdzono stan zwykły w zakresie mowy i obserwowanych ruchów. Godzina 23:30 dokumentuje wysłanie wiadomości, ale nie opisuje tych funkcji. O 07:10 objaw zauważył pacjent, a o 07:20 osobno opisał go bliski. Żadna z tych informacji nie jest pewną porą początku. Płaska oś ułatwia porównanie kolejności, a jej odległości celowo nie oznaczają liczby minut.
+
+**Karta ćwiczeń:** [sześć fikcyjnych rekordów CSV](materialy/16_11_dane_i_wnioski.csv). Każdy wiersz ma źródło, typ danych i pytanie pomocnicze. Rozdziel godziny według dnia: wieczorna karta o 21:15 jest wcześniejsza od porannej 07:10 mimo większej godziny w zapisie dobowym. Puste pole czasu jest niewypełnione, nie oznacza północy. W C opis dotyczy jakości wykonania, a nie prawidłowej funkcji. W D brak wyniku badania nie jest powodem do wstrzymania interwencji. Nie wpisuj nazwisk ani pełnych dokumentów do własnej kopii ćwiczenia.
+
 ### B. Stary raport a nowa strona objawów
 
 **Karta pierwsza:** pacjent ma wyniki obrazowania kręgosłupa opisujące przewlekłe zmiany oraz kilkuletni ból dolnego odcinka. Dziś pojawiła się inna trudność: nagłe osłabienie po jednej stronie, w tym ręki, której dotąd nie dotyczyły podobne dolegliwości.

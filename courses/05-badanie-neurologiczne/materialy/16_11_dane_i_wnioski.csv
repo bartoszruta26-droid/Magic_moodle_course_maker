@@ -1,0 +1,7 @@
+karta,dzien,czas,zrodlo,obserwacja,status,pytanie
+A,poprzedni,21:15,sasiad,zwykla mowa i ruch w rozmowie,stan_wyjsciowy,czy widzial te funkcje
+A,poprzedni,23:30,wiadomosc,znacznik wyslania bez oceny funkcji,nie_wyklucza_zmiany,czy wiadomosc zawiera dane o funkcji
+A,biezacy,07:10,pacjent,zauwazona nowa trudnosc,zauwazenie,czy to pierwszy znany objaw
+A,biezacy,07:20,bliski,trudnosc mowienia,potwierdzenie_innego_swiadka,czy poczatek jest znany
+C,biezacy,,opis_badajacego,rozne instrukcje odwracania stopy,brak_wiarygodnej_oceny,czy wolno uznac ruch za ujemny
+D,biezacy,,relacja_pacjenta,progresja i nowy problem polykania,pilne_przekazanie,czy potrzebny jest odczyt EMG przed pomoca
