@@ -127,4 +127,11 @@ Lekcja 2.3 ma trzy filmy ze sprawdzonymi metadanymi; poniżej dolnego celu 10. U
 | KAT-02-05-M09 | [LIVE dal Vaticano – Udienza Generale di Papa Francesco – 5 ottobre 2022](https://www.youtube.com/watch?v=fBB0IpEBcmA), EWTN Italia, YouTube; wskazany kredyt Vatican Media | Metadane potwierdzają tytuł i kanał (oEmbed 200); na karcie YouTube widnieje publikacja 4.10.2022, a [oficjalny zapis audiencji](https://www.vatican.va/content/francesco/pl/audiences/2022/documents/20221005-udienza-generale.html) datuje wydarzenie na 5.10.2022. Nie przypisuj nagrania do oficjalnego kanału Vatican News i nie utożsamiaj relacji EWTN z dokumentem normatywnym. Alternatywa tekstowa PL w lekcji. |
 | KAT-02-05-M10 | [Udienza generale del 5 maggio 2021](https://www.vaticannews.va/it/podcast/udienza-generale-di-papa-francesco/2021/05/papa-francesco-udienza-generale-catechesi-contemplazione.html), Radio Watykańskie / Vatican News, odcinek włoskiego podcastu; relacja Adriany Masotti | Strona wydawcy potwierdza odcinek, datę, nazwisko autorki i element audio. To inne wydarzenie niż M02, które dotyczyło 19.05.2021. Nie poświadczono, że odcinek jest pełnym nagraniem audiencji. Alternatywa tekstowa PL w lekcji. |
 
-2.5: 10 odrębnych nagrań, w tym 6 YouTube, 2 odcinki Ascension i 2 odcinki Radia Watykańskiego. Nie liczono katalogów, wariantu LIS, powtórki z 2.3 ani tekstu o Bojanowskim. Kontrola odtwarzania, napisów i licencji pozostaje otwarta. 
+2.5: 10 odrębnych nagrań, w tym 6 YouTube, 2 odcinki Ascension i 2 odcinki Radia Watykańskiego. Nie liczono katalogów, wariantu LIS, powtórki z 2.3 ani tekstu o Bojanowskim. Kontrola odtwarzania, napisów i licencji pozostaje otwarta.
+
+## Lekcja 2.6 — pierwsza redakcja cyklu 08:30 UTC, 4 grudnia 2026 r.
+
+| ID | Materiał i wydawca | Dowód i ograniczenie |
+|---|---|---|
+| KAT-02-06-M01 | [Prezentacja Antiquum ministerium, 11.05.2021](https://www.youtube.com/watch?v=xIV64KHQpuo), Vatican News, YouTube | Tytuł, kanał i data publikacji sprawdzone. Tekst Biura Prasowego i polski akt tworzą ścieżkę bez odtwarzacza. Publikacja konferencji nie jest aktem z 10.05.2021. Odtwarzanie, napisy i ponowne użycie niezweryfikowane. |
+| KAT-02-06-A01 | [Karta odczytu normy](../assets/02_06_karta_odczytu_normy.svg), autorska ilustracja | Zawiera opis i ma równoważny tok tekstowy w lekcji; nie jest nagraniem. |

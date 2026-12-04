@@ -88,11 +88,11 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.5. Katechizm Kościoła Katolickiego i jego cztery części
 - Plik: `02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md`
-- Status: rozbudowany materiał roboczy. Cztery pracownie i synteza 1 Kor 11, 56 850 znaków przed bibliografią, 11 przypadków, 5 SVG, 14 pytań i 10 odrębnych nagrań z metadanymi i wariantami tekstowymi PL. Do uzupełnienia: odtwarzanie i napisy, niezależna recenzja i Moodle. [Bank GIFT](question-bank/02_05.gift). [Materiał](02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md).
+- Status: rozbudowany materiał roboczy. Cztery pracownie i synteza 1 Kor 11, 57 017 znaków przed bibliografią, 11 przypadków, 5 SVG, 14 pytań i 10 odrębnych nagrań z metadanymi i wariantami tekstowymi PL. Do uzupełnienia: odtwarzanie i napisy, niezależna recenzja i Moodle. [Bank GIFT](question-bank/02_05.gift). [Materiał](02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md).
 
 #### 2.6. Kodeks prawa kanonicznego Kościoła łacińskiego
 - Plik: `02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md`
-- Status: do opracowania
+- Status: szkic roboczy. Zakres KPK, siedem ksiąg, kan. 775 i posługi, pięć przypadków, sześć pytań, 1 Mermaid, 1 SVG i 1 nagranie; wymagane rozwinięcie, recenzja i Moodle. [Materiał](02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md). [GIFT](question-bank/02_06.gift).
 
 #### 2.7. Kodeks kanonów Kościołów wschodnich
 - Plik: `02_07_kodeks_kanonow_kosciolow_wschodnich.md`

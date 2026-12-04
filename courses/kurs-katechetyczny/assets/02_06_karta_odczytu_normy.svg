@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="490" viewBox="0 0 912 490" role="img" aria-labelledby="tit desc">
+<title id="tit">Karta odczytu normy kanonicznej</title>
+<desc id="desc">Wskaż wydawcę i rodzaj dokumentu, jego zakres, numer kanonu i wersję, organ właściwy w konkretnym przypadku, a następnie zapisz wniosek lub brak danych. Nie przypisuj prawa na podstawie samego przykładu z kursu.</desc>
+<rect width="912" height="490" fill="#f3f5ef"/>
+<text x="36" y="52" font-family="sans-serif" font-size="29" font-weight="700" fill="#1e362f">Karta odczytu normy kanonicznej</text>
+<g fill="#e1eadc" stroke="#315447" stroke-width="1.5">
+<rect x="36" y="83" width="403" height="99" rx="8"/><rect x="473" y="83" width="403" height="99" rx="8"/>
+<rect x="36" y="206" width="403" height="99" rx="8"/><rect x="473" y="206" width="403" height="99" rx="8"/>
+</g>
+<g fill="#1e362f" font-family="sans-serif" font-size="20">
+<text x="58" y="123" font-weight="700">1. Źródło i wydawca</text><text x="58" y="151">Norma, nauczanie czy komentarz?</text>
+<text x="495" y="123" font-weight="700">2. Zakres i adresat</text><text x="495" y="151">Kogo i jakiej sprawy dotyczy?</text>
+<text x="58" y="246" font-weight="700">3. Numer i stan wersji</text><text x="58" y="274">Czy kanon lub paragraf zmieniono?</text>
+<text x="495" y="246" font-weight="700">4. Organ i warunki</text><text x="495" y="274">Do kogo należy decyzja?</text>
+</g>
+<rect x="36" y="335" width="840" height="108" rx="8" fill="#294a41"/>
+<g fill="#fff" font-family="sans-serif" font-size="21">
+<text x="58" y="377" font-weight="700">5. Wniosek oparty na źródle albo jawnie zapisany brak</text>
+<text x="58" y="411">Zachowaj metrykę. Kurs nie ustanawia nikogo w posłudze.</text>
+</g>
+</svg>
