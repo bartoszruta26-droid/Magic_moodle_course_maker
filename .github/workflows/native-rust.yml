@@ -1,0 +1,30 @@
+name: Experimental Rust scan kernel
+on:
+  push:
+    branches: [main, "feature/**"]
+    paths:
+      - "native/rust/**"
+      - ".github/workflows/native-rust.yml"
+  pull_request:
+    paths:
+      - "native/rust/**"
+      - ".github/workflows/native-rust.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: native/rust
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install 1.85.1 --profile minimal
+      - run: cargo test --locked
+      - run: cargo build --locked --release
+      - name: Check CLI contract
+        run: |
+          printf 'ABC\nDEF\n' | target/release/mm-scan --scan-v1
+          test "$(printf 'ABC\nDEF\n' | target/release/mm-scan --scan-v1)" = '{"abi":1,"bytes":8,"newlines":2}'
+          if printf '\377' | target/release/mm-scan --scan-v1; then exit 1; else test "$?" -eq 5; fi
