@@ -121,3 +121,41 @@ Minimalne kryterium przygotowania: przed wejściem zespołu prowadzący odgrywa 
 
 **Karta zmiany do ponownego odegrania, nie do podstawowego klucza.** Jeżeli prowadzący odrębnie wprowadza nagłe jednostronne drętwienie twarzy i ręki wraz z zaburzeniem mowy, początkowa hipoteza obwodowa nie może zatrzymać pilnej reakcji. Jeżeli wprowadza nowe dolegliwości z bólem kręgosłupa i zmianą czucia okolicy krocza lub zaburzeniem czynności pęcherza, nie wolno zamykać sprawy pomiarem podeszwy ani odraczać oceny na podstawie symetrycznej próby dotyku; właściwa pilna ścieżka pozostaje decyzją zespołu w swoim zakresie.⁵ Podstawowa i zmodyfikowana karta to dwa rozłączne przebiegi. Odpowiedź bez alarmu może być poprawna tylko w podstawowej wersji.
 
+## 16.12.7. Stacja C: ataksja bez prób, które narażają na upadek
+
+**Cel:** odróżnić słowo „zawroty” od opisu toru i tempa zmiany. Porównać w karcie możliwą współobecność trudności koordynacyjnej, czuciowej, przedsionkowej lub motorycznej, nie rozstrzygając ich z jednej próby. Nikt nie odgrywa niestabilności przez puszczanie podparcia. Zarówno w wersji stabilnej, jak i zmodyfikowanej obserwację chodu może w całości zastąpić bezpieczna karta.
+
+**Wejście, wersja planowa.** Osoba z kilkumiesięcznym pogarszaniem równowagi podaje, że na korytarzu czuje zbaczanie i musi zwiększać odstęp między stopami. Ostatniego dnia stan nie zmienił się skokowo według relacji. W domu od niedawna korzysta z poręczy; najbardziej obawia się przejścia z łóżka do toalety po ciemku. W siadzie czuje się bezpiecznie. Unika rozpoznawania przyczyny na podstawie pojedynczego słowa „kręci się” i nie chce próby bez podpory.
+
+**Karta na pytanie.** Prowadzący wydaje obserwację ze stanowiska: w bezpiecznym siadzie w ruchu kierowanym w cel powtarzalne nieznaczne przekraczanie celu po prawej; warunki wykonania są porównywalne, ale orientacyjna ocena siły nie potwierdziła pełnej symetrii przy dłuższej próbie. Na karcie nie ma wiarygodnego czucia ułożenia. Braku odczytu nie zamieniamy na wynik prawidłowy. Wcześniejsza obserwacja chodu zapisana jako „szersza podstawa i niepewny nawrót przy asekuracji” opisuje funkcję, nie jest dowodem lokalizacji. Dopytaj o tempo zmian i nowy objaw, o leki, alkohol i dostępne warunki bezpiecznego badania; nie każ odtwarzać takiej próby na osobie odgrywającej.
+
+| Rozważana składowa | Co odnotować w ćwiczeniu | Co trzeba pozostawić otwarte |
+|---|---|---|
+| Móżdżkowa lub sieć koordynacji ośrodkowej | Powtarzalne przekroczenie celu w siadzie, strona, tempo, porównanie kończyn | Sama próba nie rozstrzyga etiologii; siła, widzenie i zrozumienie mogą zmieniać wykonanie |
+| Czuciowa | Większa trudność przy słabym oświetleniu według wywiadu | Bez oceny czucia ułożenia i innych danych nie przypisuj pewnego mechanizmu |
+| Przedsionkowa | Charakter dolegliwości i relacja do ruchu lub pozycji, jeżeli rzeczywiście zebrane | Nie rozpoznawaj obwodowej przyczyny z samego „zawrotu”; nie odgrywaj HINTS bez kompetencji |
+| Motoryczna lub mieszana | Ewentualna asymetria siły, ból, chwiejność i ich następstwo czasowe | Trudność przy staniu nie zastępuje wszechstronnego opisu funkcjonalnego |
+
+**Zmiana priorytetu.** Karta C alternatywna dla prowadzącego, przed jakąkolwiek próbą stojącą: „O 10:02, po dotychczasowym zwykłym stanie, nagle pojawiła się duża niestabilność oraz podwójne widzenie. Osoba nie jest w stanie samodzielnie stać jak zwykle”. Oczekuj przerwania badania i uruchomienia właściwej ścieżki nagłej; nie ustawiaj ćwiczącego na baczność i nie próbuj „wykluczyć udaru” na podstawie prawidłowego uśmiechu. NICE NG127 odróżnia nagłe objawy od stopniowej i szybko postępującej ataksji; określa także sytuacje, w których ocena specjalistyczna jest pilna.⁵ To brytyjskie zasady organizacji, nie nazwy polskich ścieżek. W podstawowym wariancie wniosek jest inny: potrzebna dalsza ocena, z dostosowaniem do ryzyka upadku i bez bezpodstawnego potwierdzenia kategorii. Między nagłym i kilkumiesięcznym początkiem nie ma jednej skali, której wynik rozstrzyga decyzję.
+
+**Próba zwrotna.** Prowadzący pokazuje zdanie „chód niemożliwy” i pyta, czy ktoś próbował, czy wynik pochodził z relacji, czy wstrzymano próbę ze względów bezpieczeństwa. Uczestnik poprawia zapis na zdanie ze źródłem i czasem: „Próby chodu nie wykonywano po nagłym pogorszeniu; na karcie 10:02 odnotowano utratę zwykłej zdolności samodzielnego stania”. Obserwator potwierdza, że przeformułowanie nie osłabiło pilności. Wariant stabilny można zakończyć hipotezą „niejednoznaczny obraz możliwych składowych, przy obserwowanej trudności koordynacyjnej i wpływie warunków środowiskowych”, a potem wskazać, której danej najbardziej brakuje.
+
+## 16.12.8. Stacja D: parkinsonizm, spowolnienie i ograniczenia prób
+
+**Cel:** oddzielić spowolnienie ogólne, ograniczenie bólowe i wzorzec spowolnienia z narastającym zmniejszeniem amplitudy lub tempa. Rozpoznać, kiedy jedna próba ruchowa nie daje miarodajnej odpowiedzi. Pacjent nie ma przyjmować, odstawiać ani zmieniać leku podczas zajęć; karta służy wyłącznie do opisu warunków i pilności dalszej oceny.
+
+**Wejście.** Dorosła osoba od osiemnastu miesięcy ma coraz większą trudność z zapinaniem guzików prawą ręką. Rodzina widzi czasem drżenie prawej dłoni przy odpoczynku, ale w dniu stacji może nie być obecne. Po przebytym urazie boli kciuk przy ściśnięciu. Osoba pyta, czy „powolne ruchy wystarczą, aby rozpoznać Parkinsona”. Znaczenie bólu, czasu od wykonania poprzedniej próby, rozgrzania i instrukcji trzeba rozważyć przed porównaniem stron. Opis badania nie zastępuje rozmowy o tym, kiedy trudność zakłóca rzeczywistą czynność.
+
+**Karta na pytanie.** W ocenie powtarzalnych ruchów według prowadzącego wiarygodna obserwacja dotyczy jedynie dwóch porównywalnych prób bez bólu: po stronie prawej amplituda przy kolejnych powtórzeniach maleje i pojawiają się przerwy; lewa strona nie ma tej samej zmiany w tych warunkach. W bolesnym ruchu kciuka pacjent zwalnia natychmiast, a próba nie daje podstaw do przyznania punktacji. Obserwacja drżenia w spoczynku pochodzi w podstawowej wersji od bliskiej osoby; nie zaobserwowano go bezpośrednio. Oryginalny opis nie odtwarza żadnej zastrzeżonej skali. Dalsza ocena jest uzasadniona, ale scenariusz nie obejmuje zastosowania kryteriów rozpoznania wobec rzeczywistego pacjenta.
+
+| Pytanie różnicujące | Udokumentuj | Unikaj |
+|---|---|---|
+| Czy obserwacja dotyczy powtarzanych ruchów? | Stronę, warunki, tempo, zmianę amplitudy i przerwy | „Bradykinezja” z samego powolnego chodzenia |
+| Gdzie pojawiało się drżenie? | Spoczynek vs utrzymanie pozycji vs celowy ruch oraz źródło danych | Zrównania opisów z jednej niepewnej relacji |
+| Co ograniczyło badanie? | Ból, odmowę, dostosowanie i element niewykonany | Oceny liczbowej dla odwołanej próby |
+| Co jest celem osoby? | Zapięcie ubrania, rozpoczęcie czynności lub poruszanie w bezpiecznych warunkach | Zastępowania wyniku funkcjonalnego nazwą zespołu |
+
+W kryteriach MDS parkinsonizm ruchowy wymaga bradykinezji i co najmniej jednego z dwóch elementów: drżenia spoczynkowego lub sztywności. To warunek wejściowy klinicznego rozumowania, a nie wystarczające rozpoznanie choroby Parkinsona; potrzebne są dalsze dane i kwalifikacje.⁶⁻⁷ NICE NG71 wskazuje szybkie skierowanie osoby z podejrzeniem do właściwego specjalisty bez wdrażania leczenia przed tą oceną w ramach tamtej ścieżki; nie oznacza odstawiania terapii, którą ktoś już ma, ani przeniesienia brytyjskiego trybu organizacyjnego do Polski.⁶ Nie trenujemy próby wywoływania utraty równowagi, nie sugerujemy próby farmakologicznej jako ćwiczenia i nie przepisujemy MDS-UPDRS.
+
+**Decyzja do wypowiedzenia.** „Na karcie widzę jednostronną zmianę kolejnych ruchów w porównywalnych warunkach. Odróżniam ją od zahamowania przez ból kciuka. Drżenie spoczynkowe jest w relacji, nie w moim badaniu. Uzasadniona jest ocena osoby kompetentnej w różnicowaniu; nie zapisuję rozpoznania”. W powtórce, gdy wpis „nie było drżenia” dotyczy tylko tej wizyty, nie usuwa się wiarygodnej relacji o okresowości. Dopytaj, czy badany chce dodatkowego czasu i innej demonstracji. Informację o funkcji przekaż i z kimś uzgodnij, nie wymyślaj statusu samodzielności ani standardu prowadzenia pojazdów.
+
