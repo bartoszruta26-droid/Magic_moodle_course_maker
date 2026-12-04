@@ -31,7 +31,10 @@ def inspect_backup(directory: Path) -> dict:
     if archive_path.is_symlink() or archive_path.stat().st_size != manifest.get("bytes"):
         raise ValueError("Unexpected archive file or size.")
     with archive_path.open("rb") as stream:
-        if hashlib.file_digest(stream, "sha256").hexdigest() != manifest.get("sha256"):
+        digest = hashlib.sha256()
+        while chunk := stream.read(1024 * 1024):
+            digest.update(chunk)
+        if digest.hexdigest() != manifest.get("sha256"):
             raise ValueError("Backup digest mismatch.")
     iszip = zipfile.is_zipfile(archive_path)
     with (zipfile.ZipFile(archive_path) if iszip else tarfile.open(archive_path, "r:gz")) as archive:
@@ -57,12 +60,16 @@ def inspect_backup(directory: Path) -> dict:
             raise ValueError("Required native Moodle metadata missing.")
         root = ET.fromstring(read("moodle_backup.xml"))
         settings = {s.findtext("name"): s.findtext("value") for s in root.findall(".//setting")}
-        if settings.get("users") != "0":
+        if [s.findtext("value") for s in root.findall(".//setting") if s.findtext("name") == "users"] != ["0"]:
             raise ValueError("User data exclusion not confirmed in native metadata.")
         course = ET.fromstring(read("course/course.xml"))
         native_id = root.findtext(".//original_course_id") or course.get("id")
         if native_id is None or int(native_id) != manifest.get("courseid"):
             raise ValueError("Native course identity does not match manifest.")
+        if manifest.get("site_sha256") is not None:
+            native_url = root.findtext(".//original_wwwroot")
+            if not native_url or hashlib.sha256(native_url.rstrip("/").encode()).hexdigest() != manifest["site_sha256"]:
+                raise ValueError("Native Moodle site identity does not match manifest.")
         if manifest["profile"] == "full" and manifest.get("excluded_resources"):
             raise ValueError("Full profile cannot declare excluded resources.")
         files = ET.fromstring(read("files.xml"))

@@ -36,3 +36,12 @@ def test_native_course_identity_mismatch(tmp_path):
 def test_unsafe_archive_path(tmp_path):
     with pytest.raises(ValueError, match="Unsafe"):
         inspect_backup(fixture(tmp_path, extra="../outside"))
+
+def test_native_site_identity_mismatch(tmp_path):
+    fixture(tmp_path)
+    manifest_path = tmp_path / "manifest.json"
+    manifest = json.loads(manifest_path.read_text())
+    manifest["site_sha256"] = hashlib.sha256(b"https://example.invalid").hexdigest()
+    manifest_path.write_text(json.dumps(manifest))
+    with pytest.raises(ValueError, match="site identity"):
+        inspect_backup(tmp_path)
