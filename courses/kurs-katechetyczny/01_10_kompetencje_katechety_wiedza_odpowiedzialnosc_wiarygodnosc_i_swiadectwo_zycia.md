@@ -723,7 +723,7 @@ Porównanie wersji z 2.12.2026: wszystkie akapity merytoryczne wersji main zacho
 - `https://www.youtube.com/watch?v=dFjoqCXcjds` — opis historyczny: wykład o katechezie i ewangelizacji.
 - `https://www.youtube.com/watch?v=bIfPRBgJfY0` — opis historyczny: Understanding Catechesis — Part 1.
 
-Wyszukiwanie identyfikatorów nie zwróciło wyników. Nie potwierdzono wydawcy, języka ani dostępności; nie wliczać do minimum multimediów. Katalogi i strony główne pozostają dostępne w historycznej wersji main (blob 2cd031e4a5bec4972f9f44aa615d318cd55c9be6); nie stanowią pojedynczych nagrań.
+Kontrola metadanych 4 grudnia 2026 r. zwróciła HTTP 200 dla obu identyfikatorów. `dFjoqCXcjds`: *Catequese e Evangelização: Como Cada Uma Contribui para a Formação Cristã*, kanał Catequizando Católicos, tytuł portugalski. `bIfPRBgJfY0`: *Off The Pulpit: Understanding Catechesis in the Catholic Church - Part 1*, kanał Roman Catholic Archdiocese of Singapore, tytuł angielski. Nie znamy jakości, dostępności odtwarzania, języka ścieżek, napisów ani zgodności zakresu z tym ćwiczeniem. Żadnego z dwóch filmów nie awansowano do zestawu dydaktycznego. Wariant tekstowy do warsztatu o posłudze katechisty pozostaje oparty na *Antiquum ministerium* nr 8–9 i kan. 780. Katalogi i strony główne pozostają dostępne w historycznej wersji main (blob 2cd031e4a5bec4972f9f44aa615d318cd55c9be6); nie stanowią pojedynczych nagrań.
 
 
 ### Audyt wstępny

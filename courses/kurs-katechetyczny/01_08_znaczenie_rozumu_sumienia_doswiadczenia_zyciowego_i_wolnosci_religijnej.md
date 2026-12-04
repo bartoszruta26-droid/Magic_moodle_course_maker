@@ -171,6 +171,8 @@ Zestaw [*Dignitatis humanae*, nr 2–3](https://www.vatican.va/archive/hist_coun
 
 **Stan źródła i wariant dostępny:** polska nota pozwala wykonać zadanie bez filmu i bez konta; sprawdzono wskazane ustępy 4 grudnia 2026 r. Nie oznacza to automatycznej weryfikacji starszych nagrań wymienionych dalej w lekcji.
 
+**Opcjonalny materiał do porównania:** [Wolność to prawo a nie przywilej. Jak Sobór Watykański II walczył o wolność sumienia](https://www.youtube.com/watch?v=uQFNJ04jZhc), Uniwersytet Papieski Jana Pawła II w Krakowie, YouTube. Polski tytuł i kanał potwierdzono 4 grudnia 2026 r.; nie potwierdzono odtwarzania, języka ścieżki, napisów ani licencji. Tytuł zapowiada opracowanie akademickie, nie tekst soborowy. Jeżeli możesz obejrzeć nagranie, wybierz jeden pogląd wyrażony przez prowadzącego i sprawdź, czy jest streszczeniem *Dignitatis humanae* nr 2–3, czy jego interpretacją. Bez filmu wykonaj dotychczasowe zadanie ze źródłami tekstowymi. Nie oceniaj osobistych poglądów uczestnika.
+
 ### 10. Autonomia uczestnika i warunki dobrowolności
 
 #### Diagram 3. Dobrowolna katecheza

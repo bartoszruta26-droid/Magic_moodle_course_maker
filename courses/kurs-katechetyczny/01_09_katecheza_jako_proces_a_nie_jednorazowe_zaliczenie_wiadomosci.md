@@ -697,7 +697,7 @@ Usunięto katalogi, strony główne i niepotwierdzone nagrania z zestawu dydakty
 | Schematy | 6 diagramów Mermaid | Test renderowania |
 | Przypadki | 14 fikcyjnych kazusów | Sprawdzenie adekwatności |
 | Literatura | 25 pozycji | Kontrola adresów i wydań |
-| Multimedia | 20 odnośników, w większości katalogi | Weryfikacja filmów |
+| Multimedia | Zob. konkretne publikacje w treści; dla sesji 3 potwierdzono metadane i tekst wydawcy | Nie liczyć katalogów ani materiałów historycznych jako zweryfikowanych filmów; sprawdzić odtwarzanie i napisy |
 | Moodle | Brak testu importu | Test w środowisku docelowym |
 | Autorski kodeks | Jawne rozróżnienie statusu | Weryfikacja dokładnych odsyłaczy |
 
