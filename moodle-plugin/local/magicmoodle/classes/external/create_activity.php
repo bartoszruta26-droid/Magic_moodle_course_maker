@@ -181,10 +181,15 @@ class create_activity extends \external_api {
                         } else if ($params['modname'] === 'label') {
                             $moduleinfo->intro = $safecontent;
                             $moduleinfo->introformat = FORMAT_HTML;
+                            if (isset($moduleinfo->introeditor)) {
+                                $moduleinfo->introeditor['text'] = $safecontent;
+                                $moduleinfo->introeditor['format'] = FORMAT_HTML;
+                            }
                         } else {
                             $moduleinfo->externalurl = $params['externalurl'];
                         }
 
+                        $coursemodule->modname = $params['modname'];
                         update_moduleinfo($coursemodule, $moduleinfo, $course);
                         $transaction->allow_commit();
                     } catch (\Throwable $exception) {
