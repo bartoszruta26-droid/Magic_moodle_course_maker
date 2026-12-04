@@ -58,3 +58,13 @@ Nie potwierdzono licencji na ponowne użycie nagrań. Niczego nie kopiowano ani 
 |---|---|---|
 | KAT-02-03-M01 | [Audiencja 11 lutego](https://www.youtube.com/watch?v=UUk_6q7DgzY) · Vatican News, YouTube oraz [polska publikacja](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260211-udienza-generale.html) | Odczyt tytułu i kanału w oEmbed, odczyt polskiego tekstu. To inna audiencja niż dotychczasowe trzy w 2.2. Brak potwierdzenia odtwarzania, napisów, ścieżki i licencji; zadanie wykonalne na tekście. |
 | KAT-02-03-A01 | [Trzy pytania o źródło](../assets/02_03_trzy_pytania_o_zrodlo.svg) | Autorski SVG z opisem alternatywnym i równoważnym tekstem, render w Inkscape. Nie liczyć jako film. |
+
+### Kontrola cyklu 04:30 czasu polskiego, 4 grudnia 2026 r.
+
+| ID i lekcja | Materiał | Zweryfikowany zakres |
+|---|---|---|
+| KAT-02-03-M02 | [Audiencja 25 marca 2026](https://www.youtube.com/watch?v=JUabAWNWirk), Vatican News, YouTube | Tytuł i kanał z oEmbed; [tekst polski](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260325-udienza-generale.html) równoważny dla zadania § 15.1. Bez kontroli odtwarzania, ścieżki, napisów i licencji; odnośnik, nie kopia. |
+| KAT-02-03-M03 | [Prezentacja Dyrektorium, 25 czerwca 2020](https://www.youtube.com/watch?v=R6N27C1bBZs), Vatican News, YouTube | Tytuł i kanał z oEmbed; [tekst Biura Prasowego](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2020/06/25/200625c.html) równoważny dla zadania § 15.2; nie jest pełnym Dyrektorium. Bez kontroli ścieżki, odtwarzania, napisów i licencji. |
+| KAT-02-03-A02 / CSV01 | [Trzy warstwy](../assets/02_03_trzy_warstwy_notatki.svg) i [karta atrybucji](../assets/02_03_karta_atrybucji.csv) | Autorski SVG z równoważnym tekstem, render w Inkscape. Sześć fikcyjnych rekordów CSV, bez danych osobowych. Nie liczyć jako filmów. |
+
+Lekcja 2.3 ma trzy filmy ze sprawdzonymi metadanymi; poniżej dolnego celu 10. Ustalenia dla 2.2 i 1.12 bez zmian.

@@ -80,7 +80,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.3. Magisterium Kościoła katolickiego
 - Plik: `02_03_magisterium_kosciola_katolickiego.md`
-- Status: początek wersji roboczej, 14 867 znaków, 1 Mermaid, 1 SVG i 8 pytań GIFT. Służba słowu Bożemu, trzy typy twierdzeń w świetle wyznania wiary, granice posługiwania się sondażem i wariant polskojęzyczny do nagrania. Poza zakresem są pełna recenzja, dalsze multimedia i import Moodle. [Materiał](02_03_magisterium_kosciola_katolickiego.md) · [GIFT](question-bank/02_03.gift).
+- Status: wersja robocza po rozbudowie, 51 622 znaki, 3 Mermaid (struktura), 2 SVG łącznie, 12 nazwanych przypadków, 16 pytań GIFT, 24 pozycje bibliograficzne. Trzy filmy z potwierdzonymi metadanymi, bez sprawdzenia odtwarzania i napisów. Dalsze multimedia, niezależna recenzja i Moodle otwarte. [Materiał](02_03_magisterium_kosciola_katolickiego.md) · [GIFT](question-bank/02_03.gift) · [Karta ćwiczeń](assets/02_03_karta_atrybucji.csv).
 
 #### 2.4. Sobory powszechne oraz dokumenty synodalne
 - Plik: `02_04_sobory_powszechne_oraz_dokumenty_synodalne.md`
