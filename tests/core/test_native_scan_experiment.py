@@ -20,3 +20,19 @@ def test_paired_measurement_has_same_result():
     assert row["input_bytes"] == 1024
     assert row["paired_repetitions"] == 30
     assert set(row["timings"]) == {"python", "reference"}
+
+
+def test_native_success_receipt_rejects_duplicate_keys_and_stderr(tmp_path, monkeypatch):
+    import subprocess
+    import pytest
+    from magic_moodle.native_scan_experiment import native_scan
+    binary = tmp_path / "scan"
+    binary.touch()
+    for output, stderr in [
+        (b'{"abi":1,"abi":1,"bytes":1,"newlines":0}', b""),
+        (b'{"abi":1,"bytes":1,"newlines":0}', b"unexpected"),
+        (b" " * 1025, b""),
+    ]:
+        monkeypatch.setattr(subprocess, "run", lambda *a, **k: subprocess.CompletedProcess(a, 0, output, stderr))
+        with pytest.raises(ValueError):
+            native_scan(binary, b"x")

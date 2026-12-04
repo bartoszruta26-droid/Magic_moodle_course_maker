@@ -38,7 +38,16 @@ def native_scan(executable, data, *, asm=False):
         return (expected.decode(), None)
     if run.returncode != 0:
         raise RuntimeError("Native scan failed with status " + str(run.returncode))
-    result = json.loads(run.stdout)
+    if len(run.stdout) > 1024 or run.stderr.strip():
+        raise ValueError("Malformed native success receipt.")
+    def unique_object(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError("Duplicate native response key.")
+            result[key] = value
+        return result
+    result = json.loads(run.stdout, object_pairs_hook=unique_object)
     if not isinstance(result, dict) or set(result) != {"abi", "bytes", "newlines"} or any(
         type(result[k]) is not int for k in result
     ) or result["abi"] != 1 or result["bytes"] != len(data) or not 0 <= result["newlines"] <= len(data):
