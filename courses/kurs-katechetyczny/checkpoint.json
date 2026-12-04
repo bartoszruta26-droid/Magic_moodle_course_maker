@@ -1,44 +1,49 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-04T03:30Z",
+  "lastUpdatedUtc": "2026-12-04T04:30Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "3fb4de4ddb13019a2d51234b38c7d9a0c98b0e49",
+  "verifiedContentHead": "39e69411b1164abf341fd1c406d6e8d958e812ac",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.39.5-7",
     "budgetMinutes": 30,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "3bbbbe5c07162e1b732be6933cc94e9ab23ea915",
+    "baseline": "0a52d348953c7e96c080c41bf5beb0155daea839",
     "baselineCi": "5/5 success",
-    "mediaMetadataVerified": 3,
-    "mediaNewFromMetadata": 2,
-    "giftValidatedNew": 8,
-    "giftValidatedBankTotal": 72,
+    "mediaMetadataVerifiedNew": 7,
+    "lessonMedia": {
+      "2.2": 10,
+      "2.3": 6
+    },
+    "mediaPlayback": {
+      "Mx7ctFxU1n8": "0:00 after play, CC unavailable in tested environment; use text, do not repeat under identical conditions"
+    },
+    "giftValidatedNew": 2,
+    "giftValidatedBankTotal": 74,
     "htmlValidatedLessons": [
+      "2.2",
       "2.3"
     ],
-    "svgRendered": 1,
-    "mermaid": "3 structure only",
     "moodleImport": "not run"
   },
   "next": [
     {
       "id": "KAT-02-03-MEDIA-REVIEW",
       "state": "READY",
-      "work": "2.3 osiąga 51 622 znaki, 9 tabel, 12 przypadków, 3 Mermaid (struktura), 2 SVG i 16 GIFT; przydatne dalsze media (aktualnie trzy), kontrola odtworzenia/napisów, recenzja treści, i rejestr. Nie oznaczać gotowości do publikacji."
+      "work": "2.3 ma sześć materiałów z metadanymi. Poszukać czterech niepowtarzających się materiałów, w miarę możliwości różni wydawcy; zachować recenzję, dostępność, odpowiedniki tekstowe i bramkę Moodle."
     },
     {
       "id": "KAT-02-02-MEDIA",
       "state": "READY",
-      "work": "2.2 ma sześć bezpośrednich nagrań z metadanymi. Gdy możliwe sprawdzić rzeczywiste odtwarzanie i napisy; dobrać cztery przydatne tytuły do minimum, bez dublowania wydarzeń i bez rozbudowy samej bibliografii ponad 40."
+      "work": "2.2 ma 10 odrębnych nagrań z metadanymi, nie liczyć ponownie. Wykład D’Ambrosia pozostawał 0:00, CC niedostępne w teście. Jeśli zmienią się warunki, wtedy odtwarzanie/napisy; alternatywy tekstowe działają."
     },
     {
       "id": "KAT-122-MOODLE",
       "state": "WAITING_FOR_TEST_INSTANCE",
-      "work": "Lokalny parser sprawdził cały bank 72 pytań. Autoryzowany test importu, renderowanie Mermaid i niezależna recenzja nadal otwarte."
+      "work": "Lokalny parser sprawdził cały bank 74 pytań. Autoryzowany test importu, renderowanie Mermaid i niezależna recenzja nadal otwarte."
     },
     {
       "id": "KAT-01-12-MEDIA",
@@ -52,14 +57,12 @@
     }
   ],
   "commits": [
-    "d0b932b46d69d44d3f204e74b7e6916b4382efc9",
-    "9b7d2ec1e33484c2b4d779968672b7d5228965f9",
-    "e2c696ef8a8605c2d028f9969337ae43fd0c32fc",
-    "0f9ba973c447edece18716372eb365585e7c8ff8",
-    "ce031bac4db01ede465744759858c57682f6b4d8",
-    "d9e9707856ea689a972e361e640295b47159d366",
-    "7fc169245db7da6d0437b2ae1f6088489ef2e7a5",
-    "3fb4de4ddb13019a2d51234b38c7d9a0c98b0e49"
+    "9cc7802d9660ea5ac5fff01d008695e9255a0b50",
+    "159f043e8a2f48636921ad1bcef1b7d0280f45a3",
+    "36e46aac62b56e0fe07f796087b8e4130e8cf8bf",
+    "8191062ac1dc0e676b9db4f93ae8d01635edb983",
+    "bdce357f7463d7a19316ac411ab8f1a9a51ef161",
+    "39e69411b1164abf341fd1c406d6e8d958e812ac"
   ],
   "references": [
     "course.md",
@@ -67,7 +70,7 @@
     "audit/01_08_01_10_audyt.md"
   ],
   "blobs": {
-    "courses/kurs-katechetyczny/02_02_tradycja_apostolska_i_historia_jej_przekazywania.md": "015e1891e1eb0f31b6b624024805179b4c9a830b",
+    "courses/kurs-katechetyczny/02_02_tradycja_apostolska_i_historia_jej_przekazywania.md": "4dac76d406fab29fc5dfba09c1e4118dfa775b72",
     "courses/kurs-katechetyczny/01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md": "535a4ea8b867c003b7f5d72b7543217bb99701df",
     "courses/kurs-katechetyczny/01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md": "0c5ee66a3ae7fee530dc63cb3351dd7a3adde82e",
     "courses/kurs-katechetyczny/01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md": "843140a053f0b6c0889b1f0c684c8ef0987c5404",
@@ -76,16 +79,16 @@
     "courses/kurs-katechetyczny/assets/02_02_justyn_katechizm_emaus.svg": "6f464cb96b73804d72b188ec8215a9fd0d51245c",
     "courses/kurs-katechetyczny/assets/02_02_trzy_kroki_scenariusza.svg": "b93639d426cd3444f58f416481b033c6f3f7d5d3",
     "courses/kurs-katechetyczny/audit/01_08_01_10_audyt.md": "734c0975f1957988781d3c0cb48f5b82d67c1b89",
-    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "c92b48ec400a899f4acf52ebe3534f52c4cac248",
-    "courses/kurs-katechetyczny/course.md": "dfbb56d7fb19a2de42070775f79274b646553ef3",
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "3075700737fc74d209151d7062ea4ef4b811dd64",
+    "courses/kurs-katechetyczny/course.md": "f8b02898962e2dc41faf65fe68c554cbae2aa395",
     "courses/kurs-katechetyczny/01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md": "8a9be13611ba38940d234ad65d782bb5e776f833",
     "courses/kurs-katechetyczny/assets/01_12_test_zmiany_kontaktu.svg": "2e597998969792af5e62a003134b24995f440c74",
     "courses/kurs-katechetyczny/assets/02_02_karta_porownania_kanonu.csv": "f1b1f9e0ddb28f8f61fc26334be610016f0e13f0",
-    "courses/kurs-katechetyczny/02_03_magisterium_kosciola_katolickiego.md": "527c6f98e64de2fcd814d786024c8ddf9c15c349",
+    "courses/kurs-katechetyczny/02_03_magisterium_kosciola_katolickiego.md": "ec5a2cd025c13c985a80513a4a01a2703773b210",
     "courses/kurs-katechetyczny/assets/02_03_trzy_pytania_o_zrodlo.svg": "614c89b166aa41f1c1f5864342486542f2a8f48f",
-    "courses/kurs-katechetyczny/question-bank/02_03.gift": "67157858014e61880a3e675633766220f1642ab4",
+    "courses/kurs-katechetyczny/question-bank/02_03.gift": "42375be3f602f669f7a24a93b50b3cf2cc0804c8",
     "courses/kurs-katechetyczny/assets/02_03_trzy_warstwy_notatki.svg": "60d61577a5b82d7ffb077023fca07ce9217afcca",
     "courses/kurs-katechetyczny/assets/02_03_karta_atrybucji.csv": "139c5c170f925a030522337c539d6c3d90540b26"
   },
-  "operationKey": "KAT-20261204-0330"
+  "operationKey": "KAT-20261204-0430"
 }
