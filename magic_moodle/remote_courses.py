@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 
 from .backup_inspect import inspect_backup
@@ -117,8 +118,19 @@ def main():
         operation = json.loads(args.operation.read_text(encoding="utf-8"))
         if args.markdown:
             operation["html"] = render_markdown(args.markdown.read_text(encoding="utf-8"))
+        if args.apply:
+            # Persist the intent before a remote write. Never silently retry a lost response.
+            journal = target.with_name(target.name + ".pending")
+            with os.fdopen(os.open(journal, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600), "w", encoding="utf-8") as stream:
+                json.dump({"courseid": snapshot.get("courseid"), "site_sha256": snapshot.get("site_sha256"),
+                           "operation_sha256": hashlib.sha256(json.dumps(operation, sort_keys=True).encode()).hexdigest(),
+                           "status": "outcome_unknown_until_readback"}, stream)
+                stream.flush()
+                os.fsync(stream.fileno())
         result = apply_edit(client, snapshot, operation, args.backup, apply=args.apply)
     atomic_write_text(target, json.dumps(result, ensure_ascii=False, indent=2))
+    if args.command == "edit" and args.apply:
+        journal.unlink()
     print("Saved private result:", target)
     return 0
 
