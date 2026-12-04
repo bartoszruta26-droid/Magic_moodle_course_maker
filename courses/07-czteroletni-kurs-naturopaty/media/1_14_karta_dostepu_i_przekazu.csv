@@ -1,0 +1,5 @@
+id,bariera,stan_potwierdzony,brakujacy_dowod,nastepny_krok
+A,Brak dostępu do telefonu,Numer podany,Kontakt nie został uzyskany,Uzgodnij dostępny sposób kontaktu
+B,Nacisk na zmianę kolejki,Zgłoszono propozycję,Brak podstawy do zmiany kolejności,Zastosuj właściwe kryteria
+C,Obawa przed zgłoszeniem,Zgłoszono potrzebę rozmowy,Bezpieczny odbiorca niepotwierdzony,Wskaż niezależny kanał
+D,Nieodebrana konsultacja,Kontakt został zapowiedziany,Brak potwierdzenia przejęcia,Ustal dalszy kanał
