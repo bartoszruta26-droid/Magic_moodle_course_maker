@@ -119,6 +119,21 @@ Miejsce mają zarówno Biblia i liturgia, jak i właściwe tradycje patrystyczne
 
 [Karta rozróżniania zakresu (CSV)](assets/02_07_karta_dyrektorium_cceo.csv) pomaga zanotować dokument, właściwy organ i brakujący dowód. Jeśli znasz jedynie przepis CCEO, w polu wyniku wpisz „ustalono punkt wyjścia; nie ustalono normy miejscowej”. Przykłady nie rozstrzygają rzeczywistych spraw o kompetencję.
 
+### 5.6. Karta odczytu: norma, materiał pomocniczy czy zadanie?
+
+Ten sam podręcznik może zawierać odsyłacz do normy, komentarz i scenariusz do wykorzystania na spotkaniu. Nie oceniaj całego pliku jedną etykietą: sprawdź **konkretny zapis**, który ma uzasadnić działanie. Poniższe pytania są opracowaniem dydaktycznym na podstawie CCEO, kan. 621–624 [7]. Nie przedstawiają hierarchii urzędów ani nie wyliczają uprawnień każdej struktury kościelnej.
+
+![Cztery pytania do dokumentu: kto działa, w jakiej roli, gdzie i dla kogo, oraz jak zastosować zapis.](assets/02_07_norma_a_pomoc.svg)
+
+| Pytanie z grafiki | Punkt odniesienia | Co zapisać przed użyciem |
+| --- | --- | --- |
+| Kto działa? | Kan. 621 §1 | Nazwa podmiotu i terytorium wskazane w tekście. Jeśli opracowanie nie pokazuje, kto przyjął konkretną normę, wpisz „nie ustalono”. |
+| W jakiej roli? | Kan. 622 §§1–2 | Rozróżnij rolę komisji od pomocy, którą zapewnia jej centrum. Wspólny wydawca materiału nie jest sam w sobie dowodem przyjęcia normy. |
+| Gdzie i dla kogo? | Kan. 623 §1 | Zanotuj wskazaną eparchię i zakres dokumentu. Nie przenoś zalecenia do innej eparchii tylko dlatego, że temat jest ten sam. |
+| Jak zastosować? | Kan. 624 §§1–3 | Oddziel istniejące zadanie parafii od konkretnej czynności danej osoby. Sam schemat nie może jej powierzyć zadania. |
+
+**Ćwiczenie na tekście:** wróć do W10 i przygotuj dwie wersje krótkiej notatki. W pierwszej odsyłasz czytelnika do podręcznika jako pomocy. W drugiej chcesz zalecić działanie na podstawie normy. Podkreśl, czego brakuje do uzasadnienia drugiej wersji. Jeśli nie odnajdujesz właściwego aktu i jego zakresu, zakończ: „Zidentyfikowano pomoc dydaktyczną; nie potwierdzono podstawy do zalecenia działania”.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 39, 41. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
