@@ -46,7 +46,20 @@ Repozytorium i pliki źródłowe nie kontrolują dostępu; banki nie nadają si�
 
 **Przed udostępnieniem w Moodle:** pracuj na autoryzowanym, ukrytym kursie próbnym; sprawdź oddzielnie import banku w roli prowadzącego i widok uczestnika. Uczestnik nie powinien móc pobrać źródłowego GIFT z treści lekcji ani z zasobów. Sprawdź również klucze i omówienia wpisane wprost w Markdown lub dokument HTML. Usunięcie linków do pliku nie usuwa odpowiedzi z treści. Środowiska testowego, uprawnień ról i realnego importu nie weryfikowano.
 
-## 3. Gdy nie da się otworzyć pliku
+## 3. Próba odbioru 16.13: treść, bank i widok uczestnika
+
+Zapisz pełny SHA materiału, wersję Moodle, wariant eksportu, datę, role obu kont i wynik każdego niżej wymienionego sprawdzenia. Użyj wyłącznie odrębnego, autoryzowanego kursu próbnego i fikcyjnego konta uczestnika; nie publikuj ani nie zmieniaj kursu produkcyjnego. Konto uczestnika nie może równocześnie mieć praw redakcyjnych, także dziedziczonych z kategorii. Jeśli gospodarz nie może udostępnić odrębnego kursu ani kont testowych, oznacz odpowiednie kontrole jako **niewykonane**. Lokalny test pakietu nie zastępuje testu kont.
+
+| ID | Próba | Oczekiwany wynik | Dowód |
+| --- | --- | --- | --- |
+| NEU-16.13-A | Odtwórz widok lekcji z konta uczestnika po imporcie w kursie próbnym. Sprawdź spis lekcji i zasoby pod 16.13. | Widać ćwiczenia jawne i link do publicznego ćwiczebnego CSV. Brak pliku źródłowego GIFT i karty HTML przeznaczonej dla prowadzącego. | Lista zasobów i nazwy plików widocznych w roli uczestnika, bez zrzutów danych konta. |
+| NEU-16.13-B | W roli prowadzącego zaimportuj źródłowy GIFT do pustej kategorii testowej zgodnie z dokumentacją. | Jest 17 pytań. Porównaj liczbę odpowiedzi, naliczenie punktów i informację zwrotną w co najmniej dwóch różnych pytaniach; nie oceniaj po samym komunikacie importu. | Liczba pozycji, dwa wyniki porównania, lista ostrzeżeń. |
+| NEU-16.13-C | Jako uczestnik otwórz testowy Quiz utworzony z banku i rozpocznij fikcyjną próbę. | Źródłowy GIFT nie jest zwykłym plikiem do pobrania. Jeśli testujemy wariant punktowany, przed oddaniem próby nie widać prawidłowych odpowiedzi. Po oddaniu widoczność informacji zwrotnej zgadza się z ustawieniami przeglądu i przeznaczeniem testu. | Oddzielne wyniki dla widoku przed próbą, w trakcie, po oddaniu i po zamknięciu quizu, jeśli dotyczy. |
+| NEU-16.13-D | Odczytaj sekcje 16.13.9–10 w roli uczestnika. | Omówienia pozostają jawne w wersji do nauki. Nie przedstawiaj tych samych scen ani rozwiązań jako tajnych zadań egzaminacyjnych. Formalna ocena wymaga odrębnego, niepublicznego materiału zatwierdzonego przez organizatora. | Jawne oznaczenie celu dydaktycznego i wynik kontroli, że wariant punktowany nie powtarza publicznego klucza. |
+
+Nie zamykaj nieudanego kroku na podstawie innego wyniku: brak pliku GIFT w eksporcie nie dowodzi poprawnego naliczania punktów, a udany import nie dowodzi właściwego widoku odpowiedzi. W razie pomyłki zanotuj wersję i rolę oraz powtórz tylko wadliwą próbę po korekcie. [Import pytań w MoodleDocs](https://docs.moodle.org/405/en/Import_questions) jest punktem odniesienia; menu może się różnić w używanej wersji.
+
+## 4. Gdy nie da się otworzyć pliku
 
 Bez arkusza lub grafiki nadal można przeprowadzić ćwiczenie. Skopiuj treść tabeli z odpowiadającego rozdziału lub załącznika. W [karcie dwóch prób](materialy/16_13_karta_dwoch_prob.md) wystarczą: kod sceny, informacja o tym, kiedy podano wskazówkę, jeden obserwowalny szczegół, jego źródło i plan następnej próby. Nie otwieraj testowego pliku zawierającego realne dane pacjenta i nie przenoś do kursu dokumentów klinicznych.
 

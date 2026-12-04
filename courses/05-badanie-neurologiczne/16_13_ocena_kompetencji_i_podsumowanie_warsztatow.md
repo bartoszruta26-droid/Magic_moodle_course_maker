@@ -125,7 +125,7 @@ Zgodność obserwowana to liczba przypadków na przekątnej podzielona przez lic
 | Po usunięciu K02 w tabeli wychodzi 4 z 5, czyli 80% zgodności surowej | Liczba zmieniła się przez wyłączenie jednej obserwacji, nie przez poprawę zachowania lub oceny. | Przywrócić oryginalną parę. Jeśli audyt faktycznie wykaże wadę stacji, zachować oba ślady i opisać podstawę wyłączenia. |
 | W O4 obie osoby używały różnych znaczeń „zamknięcia pętli” | Prawdopodobna rozbieżność definicji, nie dowód niskiej kompetencji. | Ustalić obserwowalny moment potwierdzenia, zapisać jedną instrukcję i przeprowadzić nową próbę. |
 
-[Karta ćwiczenia dla prowadzącego](materialy/16_13_macierz_zgodnosci.html) wykorzystuje tę samą macierz. Nie jest kartą uczestnika ocenianej stacji i nie zawiera danych żadnej rzeczywistej osoby. W ćwiczeniu sprawdza się, czy oboje oceniający potrafią odtworzyć mianownik i nazwać rozbieżność krytyczną. Uzgodnione po rozmowie kody prowadź osobno: nie nadpisuj nimi niezależnych ocen wejściowych i nie licz ich jako dowodu większej zgodności początkowej.
+Oddzielna karta dla prowadzącego, wymieniona w pakiecie warsztatowym, wykorzystuje tę samą macierz. Tu pozostaje publiczny przykład obliczeń do nauki, nie materiał do oceny punktowanej. Karty prowadzącego nie dołączamy do lekcji uczestnika. W ćwiczeniu sprawdza się, czy oboje oceniający potrafią odtworzyć mianownik i nazwać rozbieżność krytyczną. Uzgodnione po rozmowie kody prowadź osobno: nie nadpisuj nimi niezależnych ocen wejściowych i nie licz ich jako dowodu większej zgodności początkowej.
 
 ## 16.13.6. Informacja zwrotna oparta na śladzie i próba korekcyjna
 
