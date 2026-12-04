@@ -33,3 +33,27 @@
 ~Czy numery wyglądają podobnie w wydruku#Wygląd nie określa treści przepisu.
 ~Czy da się zastąpić tytuły obu kodeksów jednym skrótem#Taki skrót ukrywa różnicę źródeł.
 }
+
+::KAT_02_07_07 Dwie redakcje::W tekście z 1990 roku i w art. 10 aktu z 2022 roku odczytano różne brzmienie CCEO 1054 paragrafu 1. Co należy zrobić? {
+=Oznaczyć wersje i porównać je osobno#To zachowuje datę i źródło każdego tekstu.
+~Połączyć obie redakcje w jeden cytat#Taki cytat nie występuje w żadnym źródle.
+~Pominąć akt późniejszy, bo oba teksty są w tej samej witrynie#Witryna nie usuwa różnicy między dokumentami.
+}
+
+::KAT_02_07_08 Data::List datowano 11 lutego 2022, a zakończenie wskazuje wejście w życie 15 lutego. Jak zapisać tę relację? {
+=Oddzielnie zapisać datę listu i wskazany dzień wejścia w życie#Obie informacje są w akcie, lecz odpowiadają na inne pytania.
+~Wpisać 11 lutego jako datę wejścia w życie#Sama data listu nie ustala początku obowiązywania.
+~Uznać 15 lutego za datę sporządzenia listu#Dokument ma odrębną datę.
+}
+
+::KAT_02_07_09 Odpowiedni kodeks::W jednym artykule zestawiono fragment łaciński i wschodni. Co zrobić przed przeniesieniem zastrzeżenia? {
+=Sprawdzić zakres i dokładne brzmienie właściwej części kodeksu#Sąsiedztwo w akcie nie czyni zastrzeżenia wspólnym.
+~Zakładać, że sąsiednie fragmenty mają identyczne warunki#Zestawienie nie usuwa różnic między kodeksami.
+~Pominąć paragraf i zachować tylko numer artykułu#Traci się wtedy związek z właściwą normą.
+}
+
+::KAT_02_07_10 Dalsza weryfikacja::Odnaleziono jeden akt zmieniający, a sprawa jest późniejsza. Jaki wniosek jest uzasadniony? {
+=Rozpoznano jedną zmianę; pełny stan nadal wymaga weryfikacji#To ograniczony i sprawdzalny wniosek.
+~Historia zmian jest kompletna#Odnalezienie jednego aktu nie jest dowodem kompletności.
+~Pierwotny tekst nie ma wartości nawet w badaniu historycznym#Każda redakcja jest źródłem do właściwego pytania i czasu.
+}

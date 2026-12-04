@@ -56,10 +56,53 @@ Alternatywa tekstowa: najpierw zapisz fakty, potem nazwij właściwy kodeks i sp
 
 [Pobierz kartę odczytu źródła (CSV)](assets/02_07_karta_odczytu_cceo.csv). Odpowiedź jest kompletna, kiedy podaje konkretny kanon oraz przekazuje jedno stwierdzenie, którego źródło nie rozstrzyga. Nie wpisuj nazwisk ani metryk rzeczywistych osób.
 
+### 5.1. Dwie wersje tego samego kanonu: jak nie ustalić normy według pierwszego wyniku
+
+Na stronie Stolicy Apostolskiej można znaleźć tekst CCEO promulgowany w 1990 r. i odrębne akty późniejsze. To, że oba widnieją w oficjalnym serwisie, nie czyni ich identycznymi co do daty i zakresu. Przy pytaniu o aktualny przepis sporządź dwa zapisy: **co mówi odczytywana redakcja** oraz **czy ustalono cały stan normy właściwy dla badanej sprawy**. Na tym etapie opanowujemy pierwszy krok i rozpoznawanie otwartych pytań, nie przesądzamy kompletnej aktualizacji kodeksu.
+
+**Próba źródłowa.** W tekście promulgacyjnym kan. 1054 §1 zawiera warunek wyraźnego udzielenia kompetencji hierarsze przez fundatora [4]. W art. 10 listu apostolskiego *Competentias quasdam decernere* odczytujemy inną redakcję tego samego paragrafu: wskazano sprawiedliwą i konieczną przyczynę, uprzednie wysłuchanie zainteresowanych i zasięgnięcie stanowiska właściwej rady i możliwie wierne zachowanie woli fundatora [5–6]. Nie łącz fragmentów obu wersji w jeden cytat. Wskazanie różnicy między nimi nie stanowi rozstrzygnięcia co do konkretnej dyspozycji majątkowej, związku z prawem państwowym ani właściwego organu w rzeczywistym sporze.
+
+| Wiersz kontroli | Co zostało ustalone | Czego nadal nie wiadomo z samego porównania |
+| --- | --- | --- |
+| CCEO, kan. 1054 §1, tekst łaciński promulgowany w 1990 r. | Zawiera warunek wyraźnego udzielenia kompetencji przez fundatora. | Czy nieznany stan faktyczny z innej daty powinien być oceniany według tej wersji. |
+| *Competentias quasdam decernere*, art. 10, tekst włoski i wersja angielska serwisu Stolicy Apostolskiej | Obie publikacje pozwalają odnaleźć tę samą zmianę dotyczącą CCEO 1054 §1. | Czy inne akty, zakres właściwości albo dokument fundatora mają znaczenie dla konkretnej sytuacji. |
+| Daty odczytane w zakończeniu listu | List datowano **11 lutego 2022 r.**, a jako dzień wejścia w życie wskazano **15 lutego 2022 r.** | Dnia publikacji konkretnego numeru dziennika nie ustalamy z samej daty sporządzenia; w razie potrzeby trzeba odczytać świadectwo publikacji. |
+| Art. 10 ma dwa wyraźnie oznaczone fragmenty | Cytat odnoszący się do CIC 1310 i cytat odnoszący się do CCEO 1054 nie są zamienne. | Nie można przenieść pojęcia lub kompetencji z pierwszego akapitu do drugiego tylko dlatego, że oba występują w jednym dokumencie. |
+
+### 5.2. Dwa podobne zezwolenia nie tworzą jednej reguły
+
+Art. 6 tego samego dokumentu zestawia kan. 688 §2 CIC z kan. 496 i 546 §2 CCEO [5–6]. W ćwiczeniu nie odpowiadamy na pytanie o wystąpienie konkretnej osoby z instytutu. Sprawdzamy sposób czytania: w części łacińskiej przy tekście kan. 688 §2 jest wyraźne zastrzeżenie dotyczące autonomicznego klasztoru, do którego odsyła kan. 615 CIC. Nie wolno kopiować tego zastrzeżenia do części wschodniej bez sprawdzenia jej osobnego tekstu. Zweryfikuj właściwy paragraf, typ instytutu i to, czy sprawa jest opisana jako prośba osoby, działanie przełożonego czy inna procedura. Wątek wydalenia, poruszony odrębnie w art. 7, nie jest zamiennikiem procedury z art. 6.
+
+```mermaid
+flowchart TD
+    A["Zapisz kodeks, kanon i paragraf"] --> B["Otwórz tekst pierwotny i osobno akt zmieniający"]
+    B --> C["Rozdziel wersję językową i datę wejścia w życie"]
+    C --> D{"Czy porównujesz ten sam zakres normy?"}
+    D -->|Tak| E["Nazwij różnicę między dwiema redakcjami"]
+    D -->|Nie| F["Wskaż, jakiego źródła lub faktu nadal brakuje"]
+```
+
+Alternatywa tekstowa: numer kanonu identyfikuje miejsce w określonym kodeksie. Odczytaj osobno tekst pierwotny i zmianę, sprawdź wersje oraz daty, a potem porównaj te same jednostki. Jeśli nie ustalono zakresu albo obowiązywania, nazwij tę lukę wprost.
+
+### 5.3. Warsztat: zachowaj ślad, nie dopowiadaj rozstrzygnięcia
+
+| Fikcyjna sytuacja | Czynność uczestnika | Warunek zaliczenia |
+| --- | --- | --- |
+| W5. Ulotka powołuje się wyłącznie na tekst łaciński CCEO z 1990 r. | Dodaj osobny odsyłacz do art. 10 aktu z 2022 r. | Opisz różnicę redakcji kan. 1054 §1 bez tworzenia połączonego cytatu. |
+| W6. Notatka podaje, że norma obowiązuje w nowej wersji od 11 lutego. | Odszukaj zakończenie listu. | Rozdziel datę dokumentu od wskazanego dnia wejścia w życie. |
+| W7. Materiał przepisuje warunek kan. 688 §2 CIC do tabeli CCEO. | Oznacz dwa różne bloki w art. 6. | Nie przypisujesz jednemu kodeksowi zastrzeżenia wyłącznie dlatego, że stoi obok. |
+| W8. Osoba przedstawia nowy dokument o innej dacie, ale bez pełnej treści. | Zapisz datę, nazwę i czego nie ustalono. | Nie twierdzisz, że znalezienie jednego aktu wyczerpuje historię zmian. |
+
+[Karta wersji i dat CCEO (CSV)](assets/02_07_karta_wersji_cceo.csv) zawiera układ pomocniczy. Odpowiedź na warsztacie ma trzy zdania: którą wersję odczytano, co różni się w akcie późniejszym i jakiego dowodu potrzeba przed udzieleniem rzeczywistej odpowiedzi. Nie zapisuj danych stron ani dokumentów osób prywatnych.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 39, 41. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
 2. Sobór Watykański II. [Orientalium Ecclesiarum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). 21 XI 1964, nr 2–3 i 6. Dekret soborowy; wersja angielska serwisu Stolicy Apostolskiej, odczyt 4 XII 2026.
 3. Jan Paweł II. [Przemówienie do uczestników sympozjum „Ius Ecclesiarum – vehiculum caritatis”](https://www.vatican.va/content/john-paul-ii/en/speeches/2001/november/documents/hf_jp-ii_spe_20011123_simposio-corient.html). 23 XI 2001, pkt 1 i 3. Przemówienie o recepcji kodeksu i dialogu ekumenicznym, nie nowe rozporządzenie. Wersja angielska, odczyt 4 XII 2026.
 
-Do dalszej redakcji: odrębna praca o normach w późniejszych dokumentach, rozwinięcie scen duszpasterskich, rozbudowa sześciu pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.
+4. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, część III](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-3.html). 18 X 1990. Kan. 1054 §1, warstwa promulgacyjna. Tekst łaciński; odczyt 4 XII 2026.
+5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
+6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
+
+Do dalszej redakcji: dalsze przykłady zmian CCEO oraz rozróżnienia prawa wspólnego i partykularnego, rozwinięcie scen duszpasterskich, rozbudowa sześciu pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.
