@@ -125,3 +125,5 @@ Po ćwiczeniu prowadzący pyta, które dane były zbędne na etapie pierwszego a
 9. Pacjent.gov.pl. Pogotowie i numer alarmowy [Internet; cyt. 4 gru 2026]. [Co przekazać dyspozytorowi](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
 
 **Stan:** rozdział roboczy. Niezależna recenzja kliniczna, lokalna redakcja dydaktyczna i próba importu do Moodle pozostają otwarte.
+
+Następna lekcja: [7.9. Ostre powikłania endokrynologiczne w ciąży i połogu](7_9_ostre_powiklania_endokrynologiczne_w_ciazy_i_pologu.md).

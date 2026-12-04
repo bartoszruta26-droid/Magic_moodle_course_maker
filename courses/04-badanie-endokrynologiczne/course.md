@@ -954,6 +954,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Zasady stabilizacji i pilnego skierowania do ośrodka specjalistycznego
 
 ### 7.9. Ostre powikłania endokrynologiczne w ciąży i połogu
+- [Rozdział roboczy: pilność, granice pojedynczego wyniku i przekaz](7_9_ostre_powiklania_endokrynologiczne_w_ciazy_i_pologu.md)
 - Ciężkie zaburzenia glikemii w ciąży
 - Cukrzycowa kwasica ketonowa w ciąży
 - Przełom tarczycowy w ciąży
