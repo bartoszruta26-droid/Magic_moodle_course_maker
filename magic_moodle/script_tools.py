@@ -22,6 +22,24 @@ def convert_markdown(source: Path, output: Path, *, heading_offset: int = 0):
         raise ValueError("Output must be a new file, distinct from input.")
     return atomic_write_text(output, render_markdown(read_text(source), heading_offset=heading_offset))
 
+def slugify(value: str) -> str:
+    value = value.replace("ł", "l").replace("Ł", "L")
+    normalized = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode()
+    slug = re.sub(r"[^a-z0-9]+", "-", normalized.lower()).strip("-")[:55].rstrip("-")
+    if not slug:
+        raise ValueError("No ASCII slug can be generated.")
+    return slug
+
+def validate_yaml(path: Path) -> int:
+    files = [path] if path.is_file() else sorted(p for p in path.rglob("*") if p.suffix.lower() in {".yaml", ".yml"})
+    if not files:
+        raise ValueError("No YAML files found.")
+    for item in files:
+        value = yaml.safe_load(read_text(item, 2 * 1024 * 1024))
+        if value is None:
+            raise ValueError(f"Empty YAML: {item}")
+    return len(files)
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -29,11 +47,19 @@ def main():
     md.add_argument("source", type=Path)
     md.add_argument("output", type=Path)
     md.add_argument("--heading-offset", type=int, default=0)
+    slug = sub.add_parser("slugify")
+    slug.add_argument("text")
+    yml = sub.add_parser("yaml")
+    yml.add_argument("path", type=Path)
     args = parser.parse_args()
     try:
         if args.command == "md-html":
             convert_markdown(args.source, args.output, heading_offset=args.heading_offset)
-    except (OSError, ValueError) as exc:
+        elif args.command == "slugify":
+            print(slugify(args.text))
+        elif args.command == "yaml":
+            print(f"YAML syntax checked: {validate_yaml(args.path)} file(s)")
+    except (OSError, ValueError, yaml.YAMLError) as exc:
         parser.exit(2, f"{exc}\n")
     return 0
 
