@@ -195,7 +195,7 @@
 - **1.16.** [Medycyna duchowa i opieka duszpasterska](1_16_medycyna_duchowa_i_opieka_duszpasterska.md) — szkic: dobrowolność, granice ról, osiem scenariuszy, przekazywanie próśb i quiz GIFT
 - **1.17.** [Kompetencje zawodowe naturopaty](1_17_kompetencje_zawodowe_naturopaty.md) — szkic: KZiS, PKD, dokument ukończenia, uprawnienie i cztery karty ćwiczeniowe
 - **1.18.** [Granice kompetencji zawodowych](1_18_granice_kompetencji_zawodowych.md) — szkic: informacja, decyzja kliniczna, właściwa ścieżka pomocy i cztery sceny
-- **1.19.** [Współpraca interdyscyplinarna](1_19_wspolpraca_interdyscyplinarna.md) — szkic: przekazanie pytania, potwierdzenie odbioru i cztery sceny
+- **1.19.** [Współpraca interdyscyplinarna](1_19_wspolpraca_interdyscyplinarna.md) — szkic: przekazanie pytania, potwierdzenie odbioru i sprawdzenie zrozumienia
 - **1.20.** System kwalifikacji zawodowych w ochronie zdrowia — do opracowania
 
 ## Protokół opracowania rozdziałów

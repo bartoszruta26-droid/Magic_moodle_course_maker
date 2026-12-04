@@ -44,9 +44,29 @@ flowchart TD
 
 Uzupełnij [pustą kartę przekazania W1–W4](media/1_19_meldunek_przekazania.csv) danymi z wymyślonej rozmowy. Druga osoba powtarza jedno pytanie, jedną niewiadomą i status. Jeżeli nie da się odróżnić „odebrano” od „rozstrzygnięto”, popraw meldunek. Odbiorca ćwiczenia może przeprowadzić je w zwykłym tekście: „karta / fakt zgłoszony / źródło / pytanie i rola / status”. Nie wpisuj nazwisk, numerów ani wyników realnych osób. W prawdziwej placówce zasady dostępu i obiegu informacji ustala się w obowiązującej procedurze, a źródło [2] nie nadaje uczestnikowi uprawnień.
 
+
+### 3.1. Powtórzenie meldunku a sprawdzenie zrozumienia
+
+W scenach W1–W4 osoba odbierająca powtarza ustalenia. W tej części rozróżnij dwie techniki dydaktyczne. W **check-back** odbiorca powtarza najważniejszą informację, a nadawca potwierdza ją albo koryguje. W **teach-back** prowadzący prosi drugą osobę, żeby wyjaśniła własnymi słowami, co zrozumiała. To sprawdzian jasności wyjaśnienia, nie test osoby. Poniższe odróżnienie jest punktem pracy w szkoleniu, nie zakazem stosowania check-back w rozmowie z pacjentem ani zaleceniem przenoszenia procedur AHRQ do polskiej placówki [3–4].
+
+![Dwie techniki: odbiorca powtarza meldunek i nadawca potwierdza go lub koryguje; w sprawdzeniu zrozumienia osoba własnymi słowami opisuje następny krok.](media/1_19_sprawdzenie_rozumienia.svg)
+
+| Sytuacja ćwiczeniowa | Pytanie lub zwrot | Jak odczytać odpowiedź |
+| --- | --- | --- |
+| Przekazanie do innej roli | „Proszę powtórzyć, co już potwierdzono, czego nie ustalono i kto ma podjąć kolejny krok”. | Nadawca potwierdza albo poprawia każde pomylone pole. Samo „odebrałam wiadomość” nie wystarcza do potwierdzenia treści. |
+| Wyjaśnienie osobie, która chce zadać pytanie właściwemu specjaliście | „Chcę sprawdzić, czy jasno to wyjaśniłam. Jak opisałaby Pani kolejny krok własnymi słowami?” | Jeśli odpowiedź wskazuje inny krok niż zamierzony, prowadzący upraszcza wyjaśnienie i pyta ponownie. Nie obwinia uczestnika. |
+| Po korekcie nadal nie ma pewności | „Na razie ustaliliśmy jedynie, że pytanie wymaga konsultacji; nie uzgodniono decyzji ani terminu”. | Zapisz, czego nie potwierdzono. Nie zastępuj nieznanej decyzji własną poradą ani deklaracją ustalonego terminu. |
+
+**Próba w trzech rolach:** osoba A nadaje fikcyjny meldunek, osoba B powtarza go z jedną kontrolowaną różnicą, osoba C zaznacza, czy różnicę sprostowano. Następnie B wyjaśnia własnymi słowami, jaki jest jej następny krok. Nie używaj testowego przykładu jako instrukcji zmiany leków. Jeżeli barierą jest język, ćwiczenie ma uwidocznić problem, a nie zastąpić procedury korzystania z profesjonalnego tłumaczenia.
+
+**Opcjonalny materiał do porównania:** [TeamSTEPPS: Limited English Proficiency Safety: Checkback](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), AHRQ, USA. Wydawca wskazuje demonstrację YouTube o długości 57 s (dostęp do opisu 4 grudnia 2026 r., EN); odtwarzanie, napisy i ponowne użycie niepotwierdzone. Nie przypisujemy nagraniu treści poza opisem wydawcy. Alternatywa: powyższa tabela i polska instrukcja trzyosobowej sceny.
+
 ## 4. Materiały źródłowe i dalsza praca
 
 1. World Health Organization. [Continuity and coordination of care: a practice brief to support implementation of the WHO Framework on integrated people-centred health services](https://www.who.int/publications/i/item/9789241514033). Geneva: WHO; 2018 [cyt. 4 gru 2026]. Materiał organizacyjny WHO, EN; służy wyjaśnieniu różnicy między ciągłością a koordynacją opieki, nie poszerza uprawnień w Polsce.
 2. Rzecznik Praw Pacjenta. [Prawo do informacji](https://www.gov.pl/web/rpp/prawo-do-informacji) [Internet; cyt. 4 gru 2026]. Oficjalna informacja, PL. Porównaj informację przeznaczoną dla pacjenta i pojęcie osoby upoważnionej; nie wyprowadzaj z tego uprawnienia edukatora do obiegu dokumentacji.
 
-Sprawdzenie merytoryczne, dostępność w środowisku docelowym i próbny import Moodle pozostają otwarte. Nie ma materiału filmowego; zadanie jest dostępne w całości w języku polskim na tej stronie.
+3. Agency for Healthcare Research and Quality. [Use the Teach-Back Method: Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html). Health Literacy Universal Precautions Toolkit. 3rd ed. [Internet; cyt. 4 gru 2026]. Materiał dydaktyczny z USA, EN.
+4. Agency for Healthcare Research and Quality. [Tool: Check-Back (or Repeat-Back)](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html). TeamSTEPPS 3.0 [Internet; cyt. 4 gru 2026]. Opis metody potwierdzania treści komunikatu, USA, EN.
+
+Sprawdzenie merytoryczne, dostępność w środowisku docelowym i próbny import Moodle pozostają otwarte. Materiał filmowy jest opcjonalny; zadanie jest dostępne w całości w języku polskim na tej stronie.

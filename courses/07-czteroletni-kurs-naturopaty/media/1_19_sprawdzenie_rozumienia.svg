@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="heading description" xml:lang="pl">
+<title id="heading">Dwa sposoby sprawdzenia komunikatu</title><desc id="description">Check-back: odbiorca powtarza treść, nadawca potwierdza lub poprawia. Teach-back: osoba opisuje własnymi słowami kolejny krok, prowadzący poprawia swoje wyjaśnienie, jeśli to potrzebne.</desc>
+<rect width="900" height="300" fill="#F4F7FA"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17283D">
+<text x="34" y="52" font-size="29" font-weight="bold">Dwa sposoby sprawdzenia komunikatu</text>
+<rect x="34" y="82" width="398" height="183" rx="14" fill="#FFFFFF" stroke="#1D4C97" stroke-width="2"/>
+<rect x="468" y="82" width="398" height="183" rx="14" fill="#FFFFFF" stroke="#286653" stroke-width="2"/>
+<text x="55" y="120" font-size="20" font-weight="bold" fill="#1D4C97">Check-back: zgodność treści</text>
+<text x="55" y="162" font-size="17">1. Odbiorca powtarza meldunek.</text>
+<text x="55" y="199" font-size="17">2. Nadawca potwierdza lub koryguje.</text>
+<text x="489" y="120" font-size="20" font-weight="bold" fill="#286653">Teach-back: rozumienie</text>
+<text x="489" y="162" font-size="17">1. Osoba opisuje następny krok.</text>
+<text x="489" y="199" font-size="17">2. Prowadzący doprecyzowuje,</text>
+<text x="512" y="227" font-size="17">jeżeli trzeba.</text>
+</g></svg>
