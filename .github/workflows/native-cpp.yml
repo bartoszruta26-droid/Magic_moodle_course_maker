@@ -1,0 +1,32 @@
+name: Experimental C++ and ASM scan kernel
+on:
+  push:
+    branches: [main, "feature/**"]
+    paths:
+      - "native/cpp/**"
+      - ".github/workflows/native-cpp.yml"
+  pull_request:
+    paths:
+      - "native/cpp/**"
+      - ".github/workflows/native-cpp.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        asm: ["OFF", "ON"]
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S native/cpp -B build/native-cpp -DMM_ENABLE_ASM=${{ matrix.asm }} -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build build/native-cpp --parallel 2
+      - run: ctest --test-dir build/native-cpp --output-on-failure
+      - run: test "$(printf 'ABC\nDEF\n' | build/native-cpp/mm-scan-cpp --scan-v1)" = '{"abi":1,"bytes":8,"newlines":2}'
+      - name: Sanitized scalar build
+        if: matrix.asm == 'OFF'
+        run: |
+          cmake -S native/cpp -B build/native-san -DMM_ENABLE_ASM=OFF -DCMAKE_CXX_FLAGS="-fsanitize=address,undefined -fno-omit-frame-pointer"
+          cmake --build build/native-san --parallel 2
+          ctest --test-dir build/native-san --output-on-failure
