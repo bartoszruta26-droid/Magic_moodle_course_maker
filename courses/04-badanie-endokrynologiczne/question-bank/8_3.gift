@@ -1,0 +1,23 @@
+::ENDO_08_03_01::Opis obrazu nadnercza jest dostępny, a w przekazanym pakiecie nie ma oceny hormonalnej. Co można zapisać? {
+=Zapisano obraz i brak wyniku hormonalnego w pakiecie#To dwie różne informacje.
+~Zmiana na pewno nie jest czynna hormonalnie#Brak wyniku w pakiecie nie rozstrzyga czynności.
+~Operacja została zatwierdzona#Raport nie jest decyzją zespołu.
+}
+
+::ENDO_08_03_02::Co zrobić w ćwiczeniu gdy dokumenty podają sprzeczny zakres rozważanego zabiegu? {
+=Zapisać sprzeczne źródła i przekazać do wyjaśnienia#Nie przypisujemy prawdziwości przez wybór nowszego pliku.
+~Przyjąć zakres z pliku którego nazwa jest najkrótsza#Nazwa pliku niczego nie rozstrzyga.
+~Zaznaczyć że dokumenty są zgodne#W ten sposób znika istotna informacja o rozbieżności.
+}
+
+::ENDO_08_03_03::Notatka zawiera status odebrano pakiet, a ocena anestezjologiczna nadal ma status oczekuje. Jaki wpis zachowuje sens? {
+=Zachować oddzielnie odbiór pakietu i stan oceny#Odbiór dokumentów nie potwierdza gotowości.
+~Wpisać że ocena zakończyła się pozytywnie#Nie ma takiego potwierdzenia.
+~Usunąć oba statusy i wpisać teraz gotowy#To miesza etapy i dopisuje decyzję.
+}
+
+::ENDO_08_03_04::Po zabiegu jest podpisany plan, ale nie potwierdzono kto przejmuje dalszą opiekę. Co przekazać? {
+=Istniejący plan ze źródłem i brak potwierdzonego odbiorcy#Przekazanie nie wymaga wymyślania odpowiedzialnego.
+~Wymyślony termin kontroli bez sprawdzenia#Termin ustala właściwy zespół.
+~Samo zdanie że przekazanie zamknięto#Nie potwierdzono osoby przejmującej.
+}
