@@ -3,6 +3,7 @@
 #include <array>
 #include <string>
 #include <cstdint>
+#include <cstring>
 #include <iostream>
 #include <limits>
 #include <stdexcept>
@@ -114,6 +115,19 @@ static bool self_test() {
     try { (void)batch(data); return false; } catch (const std::runtime_error&) {}
     return true;
 }
+#ifdef MM_LIBRARY
+extern "C" std::int64_t mm_gift_scan_v1(const std::uint8_t* input, std::size_t input_len,
+                                      std::uint8_t* output, std::size_t output_capacity) noexcept {
+    if (!input || !output || input_len<8 || input_len>max_frame) return -1;
+    try {
+        auto result=batch(Bytes(input,input+input_len));
+        if (result.size()>output_capacity) return -3;
+        std::memcpy(output,result.data(),result.size());
+        return static_cast<std::int64_t>(result.size());
+    } catch (const std::runtime_error&) { return -2; }
+      catch (...) { return -4; }
+}
+#else
 int main(int argc,char** argv) {
     if (argc==2 && std::string_view(argv[1])=="--self-test") return self_test()?0:1;
     if (argc!=1) return 2;
@@ -132,3 +146,5 @@ int main(int argc,char** argv) {
         return std::cout?0:2;
     } catch (const std::exception& e) { std::cerr<<"mm-gift-scan-cpp: "<<e.what()<<'\n'; return 2; }
 }
+
+#endif

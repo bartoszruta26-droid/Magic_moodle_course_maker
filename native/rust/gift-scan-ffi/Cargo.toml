@@ -1,0 +1,11 @@
+[package]
+name = "mm-gift-scan-ffi"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+publish = false
+[lib]
+crate-type = ["cdylib"]
+[dependencies]
+mm-gift-scan = { path = "../gift-scan" }

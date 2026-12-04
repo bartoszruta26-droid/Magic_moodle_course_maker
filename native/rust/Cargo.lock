@@ -5,3 +5,10 @@ version = 4
 [[package]]
 name = "mm-gift-scan"
 version = "0.1.0"
+
+[[package]]
+name = "mm-gift-scan-ffi"
+version = "0.1.0"
+dependencies = [
+ "mm-gift-scan",
+]
