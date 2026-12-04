@@ -28,3 +28,20 @@ Measured ASM / SSE2 speedup for the isolated first-special-byte kernel, at ident
 ## Next decision
 
 Keep optimized Python as default GIFT parser. Retain the native implementations as experimental, with a preference to evaluate Rust/C++ for a larger cohesive stage rather than offloading one short scan. Reprofile actual complete pipeline and compare RSS. For a different native workload, define equal semantics, input limits and a measured hotspot before choosing Rust/C++/SIMD/ASM. No AArch64/NEON runtime evidence, no production Moodle deployment, no change to release numbers or existing schedules.
+
+
+## Follow-up isolated RSS and optimized profile
+
+[Run 47414671034](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/actions/runs/47414671034), SHA 141eef12f1e29b328f7c3507c214c50faebc02ec, completed successfully, as did six other triggered workflows. Repeated time comparison still fails the time gate (largest speedup 1.05320, no 1.20x). Five fresh processes per variant/size; peak RSS includes interpreter, libraries and input read, and is sampled after parse + validation before digest serialization. Identical semantic hashes.
+
+| Items | Python bytes | Rust bytes | C++ bytes | SSE2 bytes | ASM bytes |
+|---:|---:|---:|---:|---:|---:|
+| 100 | 24453120 | 24809472 | 26095616 | 26083328 | 26046464 |
+| 1000 | 24965120 | 26177536 | 27496448 | 27529216 | 27508736 |
+| 10000 | 35102720 | 40329216 | 41979904 | 41967616 | 41992192 |
+
+All native variants increase peak RSS; at 10000 items increases are Rust 14.89%, C++ 19.59%, SSE2 19.56%, ASM 19.63%. The alternative 25% RSS reduction gate also fails. NO-GO for activating the tested fragment scanner in production, by both time and memory gates.
+
+Profile of optimized Python on 10000 items: 1,244,210 function calls in 0.670 s (profiled, not directly comparable to unprofiled wall times). _parse_one cumulative 0.562 s, _parse_answers cumulative 0.295 s, _extract_questions cumulative 0.087 s. These values overlap by call nesting; do not sum them. The next candidate is the larger answer-parsing stage, with exact GIFT scoring and error compatibility, rather than further optimizing brace scanning alone. No native production activation, no new version release. AArch64 runtime and wider manifest/archive/native experiments remain unverified.
+
+[Package build 47414357320](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/actions/runs/47414357320) completed successfully, including isolated Python wheel installation and CLI without native binaries. [Targeted CI 47415063341](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/actions/runs/47415063341) passed; early test selection does not replace full CI.
