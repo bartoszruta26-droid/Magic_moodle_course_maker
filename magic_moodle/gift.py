@@ -179,9 +179,19 @@ def _parse_one(name: str, text: str, body: str, line: int) -> Question:
     )
     if numeric:
         value = float(numeric.group(1))
-        tolerance = float(numeric.group(2)) if numeric.group(2) else (
-            abs(float(numeric.group(3)) - value) if numeric.group(3) else 0.0
-        )
+        try:
+            tolerance = float(numeric.group(2)) if numeric.group(2) else 0.0
+            if numeric.group(3):
+                upper_bound = float(numeric.group(3))
+                if not math.isfinite(upper_bound) or upper_bound < value:
+                    raise GiftParseError(f"Linia {line}: niepoprawny przedział numeryczny.")
+                # Moodle stores an interval as its midpoint and half-width.
+                tolerance = upper_bound / 2 - value / 2
+                value = value / 2 + upper_bound / 2
+        except ValueError as exc:
+            raise GiftParseError(f"Linia {line}: niepoprawna wartość numeryczna.") from exc
+        if not math.isfinite(value) or not math.isfinite(tolerance):
+            raise GiftParseError(f"Linia {line}: wartość numeryczna musi być skończona.")
         return Question(name, "numerical", text, (
             Answer(str(value), 100.0),
         ), tolerance=tolerance, source_line=line)

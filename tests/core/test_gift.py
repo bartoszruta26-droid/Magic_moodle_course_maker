@@ -249,3 +249,12 @@ def test_numeric_answer_retains_feedback():
     question = parse_gift("::num:: Test? {#12.5:0.25#Good}").questions[0]
     assert question.answers[0].feedback == "Good"
     assert question.tolerance == 0.25
+
+def test_legacy_numerical_interval_preserves_bounds():
+    question = parse_gift("::range:: Ile? {=12..20}").questions[0]
+    assert float(question.answers[0].text) == 16
+    assert question.tolerance == 4
+
+def test_reversed_legacy_numerical_interval_rejected():
+    with pytest.raises(GiftParseError):
+        parse_gift("::range:: Ile? {=20..12}")
