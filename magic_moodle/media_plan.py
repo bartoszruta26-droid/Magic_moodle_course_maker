@@ -2,6 +2,9 @@
 from __future__ import annotations
 from pathlib import Path
 import re
+import argparse
+import json
+from .io_utils import atomic_write_text
 from .media_inventory import inventory, verify_local_file
 
 def plan_media(snapshot: dict, cache: Path) -> dict:
@@ -41,3 +44,18 @@ def plan_media(snapshot: dict, cache: Path) -> dict:
     return {"courseid": snapshot["courseid"], "site_sha256": snapshot["site_sha256"],
             "files": result, "missing_bytes": sum(f["bytes"] for f in result if f["status"] == "missing"),
             "remote_writes": 0}
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("snapshot", type=Path)
+    parser.add_argument("cache", type=Path)
+    parser.add_argument("report", type=Path)
+    args = parser.parse_args()
+    if args.report.exists() or args.report.is_symlink():
+        parser.error("Choose a new report path.")
+    report = plan_media(json.loads(args.snapshot.read_text(encoding="utf-8")), args.cache)
+    atomic_write_text(args.report, json.dumps(report, ensure_ascii=False, indent=2))
+    return 0 if all(f["status"] != "conflict" for f in report["files"]) else 1
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -21,3 +21,5 @@ python -m magic_moodle.media_transfer /private/snapshot.json /private/file.bin -
 # If interrupted, repeat the same command with --resume.
 ```
 For a Book use `--chapterid` and `--filepath` from the snapshot. Only Page, Label, Book and Resource learning attachments are exposed. A verified full SHA-1 and local SHA-256 are reported; partial transfers stay private. No upload or server write occurs. Stale lock or digest mismatch requires manual review; do not delete the journal blindly. Remote/external repository files are not supported.
+
+Offline deduplicated cache plan: `python -m magic_moodle.media_plan snapshot.json /private/cache /private/plan.json`. Each unique content hash is verified locally or marked missing/conflicting, with all source references. It does not automatically download or delete files.
