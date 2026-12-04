@@ -88,7 +88,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.5. Katechizm Kościoła Katolickiego i jego cztery części
 - Plik: `02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md`
-- Status: do opracowania
+- Status: pierwsza jednostka robocza, 15 319 znaków, mapa i warsztat czytania, bez oznaczenia ukończenia. [Materiał](02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md).
 
 #### 2.6. Kodeks prawa kanonicznego Kościoła łacińskiego
 - Plik: `02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md`
