@@ -33,3 +33,39 @@
 ~Stwierdzić, że została ustanowiona w posłudze stałej#Brak dokumentu w tym zestawie nie pozwala potwierdzić ustanowienia.
 ~Stwierdzić, że na pewno nigdy nie została ustanowiona#Brak informacji na plakacie nie wyklucza istnienia odrębnego aktu.
 }
+
+::KAT_02_06_07 Trzy daty::Która data wyznacza początek obowiązywania rewizji księgi VI według ostatniego postanowienia Pascite gregem Dei? {
+=8 grudnia 2021 r.#Końcowa klauzula konstytucji oddziela początek obowiązywania od innych dat.
+~23 maja 2021 r.#To data konstytucji, nie początek obowiązywania rewizji.
+~1 czerwca 2021 r.#To data prezentacji prasowej, a nie data wskazana w konstytucji jako początek obowiązywania.
+}
+
+::KAT_02_06_08 Ustawa partykularna::Jaki jest pierwszy krok, gdy niepodpisany skan na stronie parafii ma wyznaczać datę wejścia w życie miejscowej normy? {
+=Ustalić akt i prawodawcę, właściwą promulgację i przepis o terminie#Bez tych elementów nie można zastosować ogólnej reguły z kan. 8.
+~Liczyć miesiąc od daty pobrania pliku#Pobranie kopii nie wyznacza terminu ustawowego.
+~Przyjąć datę z plakatu jako datę promulgacji#Plakat nie dowodzi sposobu ogłoszenia.
+}
+
+::KAT_02_06_09 Wykładnia autentyczna::Kto może autentycznie zinterpretować ustawę w znaczeniu kan. 16? {
+=Prawodawca lub podmiot, któremu powierzył taką kompetencję#Ważne są podmiot i podstawa upoważnienia, a także forma interpretacji.
+~Każdy autor podręcznika używanego na kursie#Użycie dydaktyczne nie stanowi upoważnienia.
+~Każdy, kto znajdzie dwa podobne przepisy#Porównanie pomaga czytać prawo, ale nie daje kompetencji prawodawczej.
+}
+
+::KAT_02_06_10 Wąski wyjątek::Jak postąpić z wyjątkiem od ustawy, by uniknąć nieuzasadnionego rozszerzenia? {
+=Ustalić jego ścisły zakres w tekście i kontekście zamiast przenosić go przez podobieństwo#Kan. 18 wymienia wyjątki wśród norm interpretowanych ściśle.
+~Zastosować wyjątek wszędzie, gdzie nazwy działań wydają się podobne#Podobieństwo nie tworzy podstawy do rozszerzenia wyjątku.
+~Zastąpić treść wyjątku intencją przygotowania dostępnej katechezy#Dostępność katechezy nie zmienia sama z siebie zakresu wyjątku.
+}
+
+::KAT_02_06_11 Tekst liturgiczny::Czego należy szukać, gdy pytanie dotyczy dozwolonego wariantu w konkretnej celebracji? {
+=Właściwej zatwierdzonej księgi i norm dotyczących tej czynności#Kodeks nie ustala na ogół wszystkich szczegółów obrzędu.
+~Najpopularniejszej ulotki dotyczącej danego sakramentu#Popularność nie poświadcza tekstu ani zakresu uprawnienia.
+~Wyłącznie ogólnego spisu ksiąg KPK#Spis ksiąg nie wskazuje wariantów formularza w tej celebracji.
+}
+
+::KAT_02_06_12 Przekład a adaptacja::Co w zmienionym kan. 838 odróżnia zatwierdzony przekład księgi od adaptacji? {
+=Właściwe przepisy odróżniają potwierdzenie przekładu przez Stolicę Apostolską od recognitio adaptacji#Kan. 838 rozdziela czynności w zależności od tego, czy chodzi o przekład, czy o adaptację.
+~Przekład i adaptacja zawsze są jednym działaniem parafii#Decyzje te nie należą po prostu do parafii.
+~Przekład staje się obowiązujący już po utworzeniu w prywatnym pliku#Własny tekst nie zastępuje wymaganego trybu.
+}
