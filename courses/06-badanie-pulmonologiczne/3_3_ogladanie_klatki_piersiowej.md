@@ -46,10 +46,29 @@ flowchart TD
 
 **Próba zwrotna:** osoba odbierająca meldunek podaje, co faktycznie widziano, czego nie oceniono i dlaczego dalszy tok zmienił się w karcie D. Jeżeli powtórzyła prawdopodobną przyczynę jako fakt lub uznała nieocenioną stronę za prawidłową, doprecyzuj meldunek i odczytaj go ponownie. Nie wykonuj rzeczywistych prób oddechowych na potrzeby tej sceny.
 
+
+### 3.1. Skóra i blizny: opisuj cechę, miejsce i warunki
+
+W opisie oglądania oddziel to, co widoczne na powierzchni klatki piersiowej, od danych, które osoba podaje w wywiadzie. Widoczna linia przypominająca bliznę uzasadnia opis lokalizacji i pytanie o wcześniejsze zdarzenie. Nie daje podstaw do odtworzenia nazwy zabiegu, rozpoznania ani wyniku badania wnętrza klatki. Podręcznik *Clinical Methods* [4] jest źródłem do nauki takiego łączenia obserwacji z wywiadem; nie jest współczesną wytyczną postępowania.
+
+Na odbiór barwy wpływają oświetlenie, zabarwienie skóry i to, czy oceniamy na żywo, czy z materiału graficznego. Dydaktycznie korzystamy z [publicznego opisu NHS](https://www.nhs.uk/symptoms/blue-skin-or-lips-cyanosis/) [5], który wskazuje, że zmiana może być łatwiejsza do zauważenia na niektórych obszarach, zwłaszcza gdy na skórze jest słabo widoczna. Kolor na zdjęciu nie stanowi pomiaru utlenowania. Brak widocznego przebarwienia w ograniczonych warunkach nie jest dowodem, że nie ma zaburzenia oddechowego. Przy pogorszeniu stanu działaj zgodnie z pilnością i lokalną procedurą; nie wstrzymuj przekazania dla dodatkowego zdjęcia lub oznaczenia barwy. Odsłaniaj tylko to, co jest konieczne i dopuszczalne, z poszanowaniem komfortu osoby [1].
+
+| Karta | Materiał opisowy | Co zapisać | Czego nie rozstrzygać |
+| --- | --- | --- | --- |
+| S1 | Widoczna podłużna linia po prawej stronie bocznej. Brak danych, co ją spowodowało. | Zapisz stronę, okolicę oraz cechę widoczną w chwili obserwacji. O przyczynę można zapytać osobno. | Sama lokalizacja nie uprawnia do nazwania zabiegu. |
+| S2 | Osoba wyjaśnia, że w danym miejscu jest opatrunek; badanie dla celów ćwiczenia go nie odsłania. | „Skóry pod opatrunkiem nie oceniono”; relację osoby wpisz oddzielnie. | Nie opisuj skóry pod opatrunkiem jako bez zmian. |
+| S3 | Ten sam obraz ćwiczeniowy w neutralnym i barwnym świetle sprawia inne wrażenie kolorystyczne. | „Barwa z materiału graficznego nieporównywalna; różne światło”. | Nie wnioskuj o pojawieniu się lub ustąpieniu sinicy między ujęciami. |
+| S4 | W opisie symulacji narasta duszność i pojawia się nowa szarawa barwa wokół ust. | Przekaż zaobserwowaną zmianę oraz czas zauważenia; dalszy opis szczegółów nie ma pierwszeństwa. | Nie ustalaj przyczyny na podstawie barwy ani nie czekaj na jej utrwalenie. |
+
+**Próba zwrotna:** użyj [kart S1–S4 (CSV)](materialy/3_3_karty_skora_i_widocznosc.csv) lub odczytaj je z tabeli. Dla każdej zapisz w jednym zdaniu: „obszar i źródło obserwacji; widoczna cecha; warunki lub ograniczenie; co dalej”. Odbiorca wskazuje, w którym miejscu osoba opisująca użyła „nie oceniono”, a w którym „oceniono bez widocznej zmiany”. W karcie S4 mówi, dlaczego samo porównywanie barwy miałoby niewłaściwy priorytet. Nie fotografuj uczestników w ramach ćwiczenia.
+
 ## 4. Materiały internetowe i piśmiennictwo Vancouver
 
 1. Resuscitation Council UK. [The ABCDE Approach: Breathing (B) and Exposure (E)](https://www.resus.org.uk/library/abcde-approach) [Internet; cyt. 4 gru 2026]. Oficjalna dokumentacja z Wielkiej Brytanii, EN. Wskaż informacje o symetrii, wysiłku oddechowym i godności osoby. Nie przenoś z niej leczenia ani ścieżki organizacyjnej do ćwiczenia.
 2. National Institute for Health and Care Excellence. [Pneumonia: diagnosis and management. NG250](https://www.nice.org.uk/guidance/ng250/chapter/Recommendations) [Internet; cyt. 4 gru 2026]. Zasady dla Anglii, EN. Rozpoznaj, gdzie opis dotyczy dzieci, i nazwij, dlaczego nie wolno przenosić tej pediatrycznej listy na wszystkich dorosłych.
 3. Centrum e-Zdrowia. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy) [Internet; cyt. 4 gru 2026]. Oficjalna informacja publiczna, Polska, PL. Porównaj sytuację nagłą z planową obserwacją; nie angażuj służb w próbę szkoleniową.
+
+4. Tuteur PG. [Chest examination](https://www.ncbi.nlm.nih.gov/books/NBK368/). In: Walker HK, Hall WD, Hurst JW, editors. Clinical Methods: The History, Physical, and Laboratory Examinations. 3rd ed. Boston: Butterworths; 1990. Chapter 46, Inspection. EN; odczyt 4 gru 2026. Klasyczne źródło metodyki opisu, nie aktualne zalecenie dotyczące leczenia lub pilności.
+5. National Health Service. [Blue or grey skin or lips (cyanosis)](https://www.nhs.uk/symptoms/blue-skin-or-lips-cyanosis/) [Internet; cyt. 4 gru 2026]. Oficjalna informacja publiczna z Wielkiej Brytanii, EN. Do omówienia widoczności barwy przy różnych odcieniach skóry; nie przenosimy numerów ani organizacji ścieżki NHS do Polski.
 
 Materiały są tekstowe; nie kopiowano grafik ani nagrań. Niezależna recenzja kliniczna i sprawdzenie lekcji w Moodle pozostają otwarte.
