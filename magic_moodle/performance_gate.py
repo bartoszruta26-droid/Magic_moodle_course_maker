@@ -27,7 +27,7 @@ def evaluate(policy, report):
     verify that the policy digest, benchmark data and CI references are real.
     Missing observations cannot pass the gate.
     """
-    if not isinstance(policy, dict) or policy.get("schema_version") != 1:
+    if not isinstance(policy, dict) or type(policy.get("schema_version")) is not int or policy["schema_version"] != 1:
         raise ValueError("Unsupported policy.")
     mode = policy.get("mode")
     workloads = policy.get("workloads")
@@ -40,7 +40,7 @@ def evaluate(policy, report):
         raise ValueError("Exactly one full pipeline is required.")
     if mode == "asm" and "kernel" not in workloads.values():
         raise ValueError("ASM needs a measured kernel.")
-    if not isinstance(report, dict) or report.get("schema_version") != 1:
+    if not isinstance(report, dict) or type(report.get("schema_version")) is not int or report["schema_version"] != 1:
         raise ValueError("Unsupported benchmark report.")
     if report.get("policy_sha256") != policy_digest(policy):
         raise ValueError("Benchmark policy differs from the predeclared policy.")
@@ -52,8 +52,13 @@ def evaluate(policy, report):
             missing.append(key)
     if not isinstance(report.get("ci_ref"), str) or not report["ci_ref"].strip():
         missing.append("ci_ref")
+    checks = report.get("checks", {})
+    if not isinstance(checks, dict):
+        raise ValueError("Invalid benchmark checks.")
+    if report.get("reference_sha") == report.get("candidate_sha") and "reference_sha" not in missing:
+        missing.append("distinct_candidate_revision")
     for key in ("differential", "negative", "regression", "portability"):
-        result = report.get("checks", {}).get(key)
+        result = checks.get(key)
         if result is False:
             failures.append("check_failed:" + key)
         elif result is not True:
@@ -91,6 +96,9 @@ def evaluate(policy, report):
         metrics[key] = {"median_speedup": speedup, "p95_ratio": tail, "rss_ratio": rss}
         if tail > 1.05 or speedup < 1 / 1.05:
             failures.append(key + ":time_regression")
+        # A speed gain must not hide a materially higher memory footprint.
+        if rss > 1.05:
+            failures.append(key + ":memory_regression")
         if kind == "pipeline":
             if mode == "asm":
                 if new["median_ns"] / old["median_ns"] > .95:

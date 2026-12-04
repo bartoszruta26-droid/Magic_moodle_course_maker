@@ -18,3 +18,9 @@ authorization and requires independent verification of CI and report bytes.
 
 Existing isolated GIFT/YAML experiments do not constitute a complete
 native/full-pipeline report. No native implementation is accepted here.
+
+Conservative follow-up policy: reject peak RSS growth above 5% on any
+declared workload even if median latency improves. A native migration
+requires distinct reference and candidate revision IDs; a same-revision
+repeatability experiment cannot qualify. These additional restrictions
+apply to the gate implementation, not retroactively to prior experiments.
