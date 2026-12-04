@@ -28,6 +28,7 @@ def inspect_capabilities(client: MoodleClient) -> dict:
                                                  "core_course_create_courses"}) - functions),
             "course_read_available": "local_magicmoodle_course_snapshot" in functions,
             "course_edit_available": "local_magicmoodle_edit_course_content" in functions,
+            "media_read_available": "local_magicmoodle_read_media_chunk" in functions,
             "upload_enabled": site.get("uploadfiles"),
             "remote_writes": 0,
             "note": "Function exposure does not prove per-course capability or restore support."}
