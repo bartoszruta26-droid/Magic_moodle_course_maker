@@ -101,4 +101,16 @@ Lekcja 2.3 ma trzy filmy ze sprawdzonymi metadanymi; poniżej dolnego celu 10. U
 | KAT-02-04-A01 / CSV01 | [Dwa tory odczytu](../assets/02_04_dwie_sciezki_odczytu.svg) i [karta pochodzenia aktu](../assets/02_04_karta_pochodzenia_aktu.csv) | Autorskie pomoce z alternatywą tekstową, nie są nagraniami. Nie liczono powtórnie filmu z İzniku z 2.2. |
 | KAT-02-04-A02–A05 | [Cztery daty Soboru](../assets/02_04_cztery_daty_soboru.svg), [akt i recepcja](../assets/02_04_akt_i_recepcja.svg), [Wrocław: wydania](../assets/02_04_wroclaw_etapy_dokumentu.svg), [metryka dekretu UKGK](../assets/02_04_ukgk_slady_dekretu.svg) | Cztery autorskie SVG z opisem alternatywnym. Nie liczą się jako nagrania i nie wymagają kopiowania cudzej grafiki. |
 
-2.3: 10 odrębnych filmów z metadanymi. 2.4: 4 odrębne nagrania (3 YouTube, 1 Vimeo), poniżej celu 10. Żadnej kopii ani licencji ponownego użycia nie deklarowano. Odczyt transkrypcji nie był pełnym odsłuchem.
+2.3: 10 odrębnych filmów z metadanymi. 2.4: 10 odrębnych nagrań (9 YouTube, 1 Vimeo) z metadanymi; kontrola odtwarzania i napisów pozostaje częściowa. Żadnej kopii ani licencji ponownego użycia nie deklarowano. Odczyt transkrypcji nie był pełnym odsłuchem.
+
+## Lekcja 2.5 — kontrola 07:30 UTC, 4 grudnia 2026 r.
+
+| ID | Materiał i wydawca | Dowód i ograniczenie |
+|---|---|---|
+| KAT-02-05-M01 | [Audiencja o Komunii z 21.03.2018](https://www.youtube.com/watch?v=BqeWHabYWcA), Vatican News – Italiano, YouTube | Potwierdzono publikację i opis wydarzenia. Nie testowano odtwarzacza, pełnej ścieżki ani napisów. Zadanie i polski wariant odsyłają do oficjalnego zapisu audiencji. |
+| KAT-02-05-M02 | [Audiencja o modlitwie z 19.05.2021](https://www.vaticannews.va/it/podcast/udienza-generale-di-papa-francesco/2021/05/udienza-generale-19-maggio-2021.html), Radio Watykańskie, IT | Potwierdzono metadane odcinka i element audio. Brak odsłuchu; żądanie strony w kliencie bez przeglądarki zwróciło 403, bez wniosku o niedostępności dla czytelnika. Polski tekst Stolicy Apostolskiej dotyczy audiencji, nie automatycznie całego odcinka. |
+| KAT-02-05-M03 | [Audiencja o cnotliwym działaniu z 13.03.2024](https://www.youtube.com/watch?v=ge0JhEczRS0), Vatican News – Italiano, YouTube | Tytuł i data dostępne. Wariant LIS (nie PJM) nie jest drugim nagraniem. Nie potwierdzono odtwarzania i napisów. Zadanie ma równoważną wersję tekstową. |
+| KAT-02-05-T01 | [Katechizm według bł. Edmunda Bojanowskiego](https://www.vaticannews.va/pl/kosciol/news/2023-04/katechizm-wedlug-bl-edmunda-bojanowskiego.html), Vatican News – Polski | Źródło tekstowe o strukturze i języku dialogu, nie liczone jako nagranie ani jako tekst typiczny. |
+| KAT-02-05-A01–A05 | [Wiara](../assets/02_05_wiara_odpowiedz.svg), [Eucharystia](../assets/02_05_eucharystia_i_sluzba.svg), [sumienie](../assets/02_05_sumienie_i_wybor.svg), [modlitwa](../assets/02_05_modlitwa_i_uwaga.svg) i [cztery tory odczytu](../assets/02_05_jedno_zrodlo_cztery_tory.svg) | Autorskie grafiki z opisem i odpowiednikiem tekstowym; sprawdzono XML, render i czytelność. |
+
+2.5 ma trzy odrębne materiały wideo/audio (dwa YouTube, jeden odcinek Radio Watykańskie). Bez liczenia wariantu LIS, filmu o rocznicy z lekcji 2.3 ani tekstu polskiej redakcji. Nie kopiowano cudzych nagrań, nie deklarowano licencji i nie zakończono kontroli importu Moodle.
