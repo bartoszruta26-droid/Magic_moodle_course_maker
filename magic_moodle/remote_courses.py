@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 
 from .backup_inspect import inspect_backup
 from .io_utils import atomic_write_text
@@ -82,8 +83,23 @@ def apply_edit(client: MoodleClient, snapshot: dict, operation: dict, backup: Pa
     action = operation.get("action")
     if action not in {"edit-basic", "add-basic", "edit-chapter", "append-chapter"}:
         raise MoodleAPIError("Unsupported operation.")
+    if action == "add-basic":
+        if (type(operation.get("cmid", 0)) is not int or operation.get("cmid", 0) != 0
+                or type(operation.get("section")) is not int or operation["section"] < 0
+                or not isinstance(operation.get("name"), str) or not operation["name"].strip()
+                or not isinstance(operation.get("idnumber"), str)
+                or re.fullmatch(r"mm-[a-zA-Z0-9_-]{1,90}", operation["idnumber"]) is None
+                or operation.get("type") not in {"page", "label", "url"}):
+            raise MoodleAPIError("New material requires section, type, name and unique mm- idnumber.")
+        if any(a.get("idnumber") == operation["idnumber"] or
+               (a.get("type") == operation["type"] and a.get("section") == operation["section"]
+                and a.get("name") == operation["name"]) for a in live["activities"]):
+            raise MoodleAPIError("New material conflicts with an existing activity; read again.")
     if action != "add-basic":
         cmid = operation.get("cmid")
+        if (type(cmid) is not int or cmid < 1 or not isinstance(operation.get("revision"), str)
+                or re.fullmatch(r"[a-f0-9]{64}", operation["revision"]) is None):
+            raise MoodleAPIError("Explicit activity and expected revision are required.")
         prior = [a for a in snapshot["activities"] if a.get("cmid") == cmid]
         now = [a for a in live["activities"] if a.get("cmid") == cmid]
         if (len(prior) != 1 or len(now) != 1 or not prior[0].get("editable")
@@ -92,6 +108,14 @@ def apply_edit(client: MoodleClient, snapshot: dict, operation: dict, backup: Pa
             raise MoodleAPIError("Remote content or identity changed; read and review again.")
     # Require explicit content, including an explicit empty string for clearing.
     kind = operation.get("type") if action == "add-basic" else prior[0].get("type")
+    if action == "edit-basic" and kind not in {"page", "label", "url"}:
+        raise MoodleAPIError("Unsupported editable basic material.")
+    if action in {"edit-chapter", "append-chapter"}:
+        if kind != "book" or not isinstance(operation.get("title"), str) or not operation["title"].strip() or len(operation["title"].strip()) > 255:
+            raise MoodleAPIError("Book and valid chapter title required.")
+        if action == "edit-chapter" and (type(operation.get("chapterid")) is not int or operation["chapterid"] < 1
+                or not any(c.get("chapterid") == operation["chapterid"] for c in prior[0].get("chapters", []))):
+            raise MoodleAPIError("Existing chapter ID required.")
     field = "externalurl" if kind == "url" and action in {"add-basic", "edit-basic"} else "html"
     if not isinstance(operation.get(field), str):
         raise MoodleAPIError(f"Explicit {field} string is required; omitted content cannot clear an activity.")

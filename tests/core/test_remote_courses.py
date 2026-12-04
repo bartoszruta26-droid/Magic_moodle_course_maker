@@ -250,3 +250,49 @@ def test_mismatched_readback_never_confirms_write(tmp_path, change):
         with pytest.raises(MoodleAPIError, match="cannot be reconciled"):
             apply_edit(fake, snap, op, tmp_path, apply=True)
     assert fake.calls.count(EDIT) == 1
+
+
+@pytest.mark.parametrize("override", [
+    {"section": True}, {"section": -1}, {"name": ""}, {"idnumber": "bad"},
+    {"type": "quiz"}, {"cmid": 8},
+])
+def test_invalid_add_basic_rejected_even_in_dry_run(tmp_path, override):
+    fake = Fake()
+    snap = read_snapshot(fake, 3)
+    op = {"action": "add-basic", "section": 1, "type": "page",
+          "name": "Nowa strona", "idnumber": "mm-new", "html": "", **override}
+    with pytest.raises(MoodleAPIError, match="New material requires"):
+        apply_edit(fake, snap, op, tmp_path)
+    assert EDIT not in fake.calls
+
+
+def test_add_basic_conflicting_id_rejected(tmp_path):
+    import json
+    fake = Fake()
+    original = fake.call
+
+    def call(name, params):
+        result = original(name, params)
+        if name == READ:
+            value = json.loads(result["snapshot"])
+            value["activities"][0]["idnumber"] = "mm-existing"
+            result["snapshot"] = json.dumps(value)
+        return result
+
+    fake.call = call
+    snap = read_snapshot(fake, 3)
+    op = {"action": "add-basic", "section": 1, "type": "page",
+          "name": "Nowa strona", "idnumber": "mm-existing", "html": ""}
+    with pytest.raises(MoodleAPIError, match="conflicts"):
+        apply_edit(fake, snap, op, tmp_path)
+    assert EDIT not in fake.calls
+
+
+def test_chapter_action_on_page_rejected(tmp_path):
+    fake = Fake()
+    snap = read_snapshot(fake, 3)
+    op = {"action": "append-chapter", "cmid": 8, "revision": "a"*64,
+          "title": "Rozdział", "html": ""}
+    with pytest.raises(MoodleAPIError, match="Book and valid"):
+        apply_edit(fake, snap, op, tmp_path)
+    assert EDIT not in fake.calls
