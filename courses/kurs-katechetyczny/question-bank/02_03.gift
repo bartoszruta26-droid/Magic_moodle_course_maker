@@ -47,3 +47,51 @@
 =Oficjalnego polskiego tekstu wypowiedzi i punktu dokumentu soborowego do porównania.#Porównanie twierdzeń jest możliwe bez filmu; tekst nie zastępuje transkrypcji całości.
 ~Nie powinna wykonywać zadania w żadnej formie.
 }
+
+::KAT_02_03_09 Kanon 753::Co zachowuje jednocześnie kanon 753? {
+~Nieomylność każdej osobistej wypowiedzi biskupa.
+=Autentyczne nauczanie biskupów względem powierzonych wiernych oraz brak nieomylności w tym wykonywaniu urzędu.#Obie cechy trzeba odczytywać razem.
+~Brak autorytetu nauczania biskupa w jego Kościele.
+}
+
+::KAT_02_03_10 Kanon 754::Czy stwierdzenie, że tekst opublikowało biuro prasowe, wystarczy do zastosowania kanonu 754? {
+~Tak, data i instytucjonalny adres wystarczą.
+~Tak, każdy tekst strony urzędowej stanowi konstytucję.
+=Nie. Ustala się rodzaj aktu, właściwą władzę i przedmiot, a nie sam fakt publikacji.#Kanon dotyczy określonych aktów i celów.
+}
+
+::KAT_02_03_11 Deklaracja konferencji::W wariancie bez jednomyślności jakie elementy przewiduje Apostolos suos dla wskazanej deklaracji? {
+=Co najmniej dwie trzecie biskupów z głosem decydującym na plenum i recognitio Stolicy Apostolskiej.#Nie zastępuj głosowania plenarnego i recognitio obiegiem prasowym.
+~Dwie trzecie obecnych w zespole redakcyjnym bez dalszej kontroli.
+~Sam komunikat komisji z datą publikacji.
+}
+
+::KAT_02_03_12 Zasięg kodeksu::Do którego Kościoła odnosi się kanon 1 łacińskiego KPK? {
+~Automatycznie do każdej tradycji katolickiej w tym samym kraju.
+=Do Kościoła łacińskiego.#Wobec wspólnot wschodnich użyj właściwego prawa i ustal zakres.
+~Do każdej organizacji deklarującej działalność chrześcijańską.
+}
+
+::KAT_02_03_13 Prawo a nauka::W dokumencie formacyjnym po uzasadnieniu sakramentalnym podano termin spotkania. Jak opisać te warstwy? {
+~Każda podana data jest twierdzeniem definitywnie przyjmowanym.
+~Jeżeli termin jest lokalny, nie może stanowić obowiązującej regulacji.
+=Podaj osobno źródło twierdzenia o sakramencie i właściwy zakres reguły organizacyjnej.#Norma może obowiązywać adresatów bez bycia dogmatem.
+}
+
+::KAT_02_03_14 Znaczenie Nihil obstat::Czy decyzja Nihil obstat w normach Dykasterii z 2024 r. nakazuje przyjęcie relacji zjawiska aktem wiary? {
+=Nie. Normy wprost odróżniają ten sposób rozeznania od obowiązku przyjęcia aktem wiary.#Zakres pojęcia sprawdza się w konkretnym dokumencie i procedurze.
+~Tak, włącza relację automatycznie do depozytu wiary.
+~Tak, jeżeli inicjatywa ma lokalną stronę internetową.
+}
+
+::KAT_02_03_15 Tekst prezentacji::Które zdanie rzetelnie opisuje relację konferencji prasowej i Dyrektorium? {
+~Konferencja powtarza cały dokument i jest jego tekstem prawnym.
+=Prezentacja pomaga zrozumieć kontekst, ale numer z Dyrektorium trzeba udokumentować jego tekstem.#Dokument i relacja z jego przedstawienia są różnymi materiałami.
+~Brak filmu dowodzi, że nie istnieje tekst wydawcy.
+}
+
+::KAT_02_03_16 Własna pomoc::Czy autorski diagram oznacza się jako urzędowy, gdy opiera się na oficjalnym źródle? {
+~Tak, chyba że jest w innym języku.
+~Tak, pod warunkiem opublikowania na GitHubie.
+=Nie. Podaj konkretną podstawę i oznacz diagram jako własną pomoc dydaktyczną.#Atrybucja pozwala odróżnić źródło treści od metody.
+}
