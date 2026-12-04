@@ -118,3 +118,4 @@ mod gift_block_tests {
 }
 
 pub mod manifest;
+pub mod archive_names;
