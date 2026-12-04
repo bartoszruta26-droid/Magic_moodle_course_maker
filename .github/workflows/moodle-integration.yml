@@ -216,6 +216,20 @@ jobs:
           print('NATIVE_BACKUP_PROFILES_VERIFIED')
           PY
 
+      - name: Restore and verify both native profiles
+        working-directory: /tmp/moodle
+        run: |
+          set -o pipefail
+          for PROFILE in full compact; do
+            BACKUP_FILE="$(find "/tmp/moodle-mbz/$PROFILE" -maxdepth 1 -type f -name '*.mbz' -print -quit)"
+            test -n "$BACKUP_FILE"
+            BEFORE_ID="$(php -r 'define("CLI_SCRIPT", true); require "config.php"; global $DB; echo (int)$DB->get_field_sql("SELECT MAX(id) FROM {course}");')"
+            php admin/cli/restore_backup.php --file="$BACKUP_FILE" --categoryid=1
+            AFTER_ID="$(php -r 'define("CLI_SCRIPT", true); require "config.php"; global $DB; echo (int)$DB->get_field_sql("SELECT MAX(id) FROM {course}");')"
+            test "$AFTER_ID" -gt "$BEFORE_ID"
+            MOODLE_ROOT=/tmp/moodle MBZ_COURSE_ID="$AFTER_ID" php "$GITHUB_WORKSPACE/scripts/moodle/mbz_roundtrip.php" verify "$PROFILE" | tee "/tmp/moodle-mbz/$PROFILE/restore-verification.txt"
+          done
+
       - name: Upload Moodle MBZ round-trip evidence
         if: always()
         uses: actions/upload-artifact@v4

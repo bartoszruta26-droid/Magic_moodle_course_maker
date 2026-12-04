@@ -33,7 +33,7 @@ function get_fixture_module($courseid, $type) {
     expect_fixture(count($rows) === 1, 'Expected exactly one ' . $type . ' module.');
     return reset($rows);
 }
-function verify_fixture($courseid, $sentinel, $bytes) {
+function verify_fixture($courseid, $sentinel, $bytes, $profile = 'original') {
     global $DB;
     $course = $DB->get_record('course', ['id' => $courseid], '*', MUST_EXIST);
     expect_fixture((int)$course->visible === 0, 'Fixture course must remain hidden.');
@@ -46,9 +46,29 @@ function verify_fixture($courseid, $sentinel, $bytes) {
     $embedded = $fs->get_file(context_module::instance($bookcm->id)->id,
         'mod_book', 'chapter', $chapters[0]->id, '/assets/', 'embedded.txt');
     expect_fixture($embedded && $embedded->get_content() === $bytes, 'Embedded file lost or changed.');
-    $resource = get_fixture_module($courseid, 'resource');
-    $file = $fs->get_file(context_module::instance($resource->id)->id, 'mod_resource', 'content', 0, '/', 'fixture.txt');
-    expect_fixture($file && hash('sha256', $file->get_content()) === hash('sha256', $bytes), 'Resource bytes changed.');
+    $resources = $DB->get_records_sql(
+        "SELECT cm.* FROM {course_modules} cm JOIN {modules} m ON m.id = cm.module
+         WHERE cm.course = :course AND m.name = :type AND cm.deletioninprogress = 0",
+        ['course' => $courseid, 'type' => 'resource']
+    );
+    expect_fixture(count($resources) === ($profile === 'full' ? 2 : 1), 'Unexpected Resource count.');
+    $small = 0;
+    $large = 0;
+    foreach ($resources as $resource) {
+        $contextid = context_module::instance($resource->id)->id;
+        $file = $fs->get_file($contextid, 'mod_resource', 'content', 0, '/', 'fixture.txt');
+        $media = $fs->get_file($contextid, 'mod_resource', 'content', 0, '/', 'large.mp3');
+        expect_fixture((bool)$file !== (bool)$media, 'Unexpected Resource content.');
+        if ($file) {
+            expect_fixture($file->get_content() === $bytes, 'Resource bytes changed.');
+            $small++;
+        }
+        if ($media) {
+            expect_fixture($media->get_content() === str_repeat('A', 2048), 'Large media bytes changed.');
+            $large++;
+        }
+    }
+    expect_fixture($small === 1 && $large === ($profile === 'full' ? 1 : 0), 'Resource profile mismatch.');
     $quizcm = get_fixture_module($courseid, 'quiz');
     $quiz = $DB->get_record('quiz', ['id' => $quizcm->instance], '*', MUST_EXIST);
     expect_fixture($DB->count_records('quiz_slots', ['quizid' => $quiz->id]) === 2, 'Quiz slots lost or duplicated.');
@@ -106,8 +126,11 @@ if ($mode === 'add-media') {
 if ($mode === 'verify') {
     $courseid = (int)getenv('MBZ_COURSE_ID');
     expect_fixture($courseid > SITEID, 'Restored course ID missing.');
-    verify_fixture($courseid, $sentinel, $bytes);
+    $profile = $argv[2] ?? 'original';
+    expect_fixture(in_array($profile, ['original', 'full', 'compact'], true), 'Invalid fixture profile.');
+    verify_fixture($courseid, $sentinel, $bytes, $profile);
+    echo "MBZ_PROFILE_RESTORE_VERIFIED profile={$profile}\n";
     exit(0);
 }
-fwrite(STDERR, "Usage: php mbz_roundtrip.php create|verify\n");
+fwrite(STDERR, "Usage: php mbz_roundtrip.php create|add-media|verify [original|full|compact]\n");
 exit(2);
