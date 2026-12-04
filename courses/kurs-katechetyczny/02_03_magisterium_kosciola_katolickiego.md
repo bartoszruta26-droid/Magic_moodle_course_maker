@@ -79,6 +79,52 @@ W [audiencji Leona XIV z 11 lutego 2026 r. w polskiej publikacji Stolicy Apostol
 
 [Osiem pytań GIFT z informacją zwrotną](question-bank/02_03.gift). Pytania dotyczą przyporządkowania źródła i rozumienia kategorii. Nie jest to egzamin z osobistej deklaracji wiary. Po pytaniu, na które nie można odpowiedzieć na podstawie danego ustępu, kursant powinien wskazać uczciwą granicę znajomości materiału, nie zgadywać o randze.
 
+## 8. Biskup miejsca: autentyczne nauczanie nie jest tym samym co nieomylne definiowanie
+
+### 8.1. Dwie tezy kanonu 753 trzeba czytać razem
+
+Kanon 753 zachowuje jednocześnie prawdziwość dwóch zdań: biskupi pozostający w komunii z głową i członkami kolegium są autentycznymi nauczycielami wiary wobec powierzonych im wiernych, a przy tym w tym wykonywaniu urzędu nie mają nieomylności nauczania.⁴ W ćwiczeniu nie wolno zamienić drugiej tezy w „nie mają żadnego autorytetu”, ani pierwszej w „każde zdanie wypowiedziane przez biskupa było definicją dla świata”. Biskup może przy jednej okazji objaśniać tekst doktrynalny, opowiadać o własnym doświadczeniu i wskazywać miejscową praktykę. Tożsamość mówiącego jest istotna, lecz nie klasyfikuje z góry trzech różnych fragmentów.
+
+Kanon odnosi się do wiernych powierzonych pieczy biskupów i wskazuje przyjęcie ich autentycznego nauczania z religijną uległością ducha.⁴ Nie jest to opis opinii prywatnej, ale nie jest też nową kategorią nieomylności oderwaną od pozostałych kryteriów. W nauczaniu katechety podaj, czy przedstawiasz treść już nauczaną gdzie indziej, czy omawiasz wypowiedź biskupa w wykonywaniu jego własnego urzędu. Przy publikacji cytatu unikaj skrótu „Kościół ogłosił dziś, że…”, jeśli właściwa atrybucja brzmi „biskup diecezjalny objaśnia treść X w kontekście Y”. Biskup miejsca może w swoim nauczaniu przekazać prawdę o szerszym zasięgu; wówczas zakres prawdy wykazujesz na podstawie jej źródła powszechnego, a nie liczby udostępnień lokalnego listu.
+
+### 8.2. Kanon 754: czego dotyczy obowiązek przestrzegania
+
+Kanon 754 dotyczy konstytucji i dekretów prawowitej władzy kościelnej wydawanych w celu przedstawienia nauki i odrzucenia poglądów błędnych, szczególnie wydawanych przez papieża lub kolegium biskupów.⁴ Punktem wyjścia jest stwierdzenie, **czym jest akt i w jakim celu go wydano**. Sam podpis urzędu, strona internetowa lub słowo „komunikat” nie tworzą automatycznie aktu mieszczącego się w tym kanonie. I odwrotnie: fakt, że prawowity akt ma konkretnych adresatów lub zawiera warunki, nie czyni go nieobowiązującym. Nie należy rozciągać kanonu na każdą instrukcję organizacyjną, harmonogram katechezy lub artykuł umieszczony w oficjalnym serwisie.
+
+Na potrzeby kursu rozdziel dwie analizy: **„Co jest tutaj nauczane?”** i **„Co właściwa norma wymaga od tych adresatów?”**. Pierwsze pytanie prowadzi do ustalenia tezy, źródła i rodzaju nauczania. Drugie prowadzi do ustalenia organu, podstawy prawnej, formy aktu, zakresu i czasu. Nie pomijaj żadnego: tekst może zawierać zarówno objaśnienie doktrynalne, jak i obowiązującą regułę, ale obowiązywanie reguły nie nadaje każdej towarzyszącej racji natury dogmatu.
+
+| To, co mamy przed sobą | Co wolno stwierdzić na podstawie materiału | Co trzeba sprawdzić przed dalej idącym wnioskiem |
+|---|---|---|
+| Autentyczne nauczanie biskupa skierowane do powierzonych mu wiernych | Może być nauczaniem wymagającym przyjęcia w zakresie kan. 753 | Czy chodzi o akt nauczania, do kogo i do czego się odnosi; nie zakładać nieomylności |
+| Konstytucja lub dekret prawowitej władzy związany z przedstawieniem doktryny | Na tej podstawie bada się obowiązek z kan. 754 | Czy wykazano kompetencję, cel, promulgację oraz treść aktu, a nie sam jego tytuł |
+| Zarządzenie o godzinie i sposobie zgłoszeń do przygotowania | Może porządkować realne postępowanie adresatów w danym miejscu lub okresie | Czy to obowiązujący dokument, kto go wydał i od kiedy; nie tworzy definicji wiary |
+| Materiał formacyjny parafii | Może przekazywać lub praktycznie objaśniać nauczanie | Na jakich źródłach się opiera i gdzie kończy się głos autora |
+
+### 8.3. Konferencja biskupów: nazwa na nagłówku nie wystarczy
+
+W *Apostolos suos*, nr 22–23 i normach uzupełniających art. 1–3, Jan Paweł II określa warunki, w których deklaracja doktrynalna opisana w tym dokumencie może stanowić autentyczne nauczanie publikowane w imieniu konferencji.¹¹ W uproszczonym ćwiczeniu sprawdzasz jeden z dwóch torów: jednomyślne zatwierdzenie przez biskupów będących członkami konferencji albo zatwierdzenie na zgromadzeniu plenarnym przez co najmniej dwie trzecie biskupów należących do konferencji z głosem decydującym oraz uzyskanie *recognitio* Stolicy Apostolskiej. Drugi tor wymaga obu elementów. Nie zastępuje ich jednomyślność członków samej komisji, liczba przychylnych medialnych relacji ani internetowa publikacja.
+
+Zastrzeżenie dotyczy tych deklaracji doktrynalnych, a nie każdej decyzji konferencji, jej statutu, komunikatu duszpasterskiego czy materiału edukacyjnego. Art. 2 odróżnia zgromadzenie plenarne od mniejszych organów: komisja ani rada nie otrzymują w tym trybie władzy dokonywania aktów autentycznego Magisterium, także w imieniu konferencji. Art. 3 mówi odrębnie o wyraźnym upoważnieniu do innych wypowiedzi właściwej komisji doktrynalnej; takie upoważnienie nie jest tym samym co nadanie kompetencji Magisterium. Wyjaśniając normę, wskaż, jaki rodzaj aktu odnalazłeś, a czego nie odnalazłeś. Nie musisz rozstrzygać historycznego głosowania bez dowodu.
+
+~~~mermaid
+flowchart TD
+    A["Deklaracja doktrynalna, o której mówi Apostolos suos 22?"] --> B{"Znany tekst i dowód sposobu zatwierdzenia?"}
+    B -->|Nie| C["Zachowaj atrybucję; nie przypisuj dodatkowej rangi"]
+    B -->|Tak| D{"Jednomyślność biskupów członków?"}
+    D -->|Tak| E["Warunek z art. 1 w tej drodze"]
+    D -->|Nie| F{"Plenum: co najmniej 2/3 uprawnionych i recognitio?"}
+    F -->|Tak| E
+    F -->|Nie lub brak danych| C
+~~~
+
+**Opis schematu:** schemat jest sprawdzianem warunków art. 1 dla określonej deklaracji, a nie ogólną mapą podejmowania wszystkich decyzji konferencji. Ani obecność logo, ani odnalezienie wersji roboczej nie zastępują danych potrzebnych do pierwszego pytania.
+
+### 8.4. Przykład roboczy: lokalna norma, nie lokalna wersja dogmatu
+
+**Przypadek E.** Fikcyjna diecezja porządkuje sposób zapisów na formację dla dorosłych. W preambule przypomina zdanie o roli sakramentów, a po nim podaje datę i sposób dostarczania formularzy. Prowadzący kurs ma nazwać obie warstwy. Wskazuje, że data jest regułą organizacyjną dla adresatów dokumentu, a nie istotą doktryny, i że formacji nie należy rozumieć jako samych zapisów. Jeśli potrzebuje cytatu z Magisterium, szuka źródła tezy w preambule; jeśli potrzebuje wyjaśnić uczestnikom procedurę, podaje organ, miejsce, termin i ewentualną wersję dokumentu. **Wniosek:** można mówić o obowiązku stosowania właściwej normy nie określając jej jako prawdy definitywnie przyjmowanej.
+
+**Przypadek F.** Z komunikatu komisji w mediach społecznościowych wynika, że odbyło się spotkanie robocze o dydaktyce. Zrzut ekranu jest prawdziwy, ale nie ma tekstu deklaracji, informacji o głosowaniu ani *recognitio*. W takim stanie nie pisz „biskupi ustanowili nową doktrynę” ani „konferencja niczego nie może nauczać”. Prawidłowa odpowiedź brzmi: „To komunikat o pracach komisji; nie ustaliliśmy podstaw do zakwalifikowania go jako deklaracji z *Apostolos suos*, art. 1”. Na zajęciach oceń precyzję atrybucji, a nie przekonania ucznia.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) z [KPK, kan. 747–755](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html). Wybierz kanon określający kryterium albo granicę nadawania rangi i zacytuj jego numer, nie wymyślając fragmentu. Wstępny warsztat nie wymaga filmu; osobne źródła audiowizualne będą dodawane po sprawdzeniu konkretnej treści i wykorzystania.
@@ -97,3 +143,5 @@ Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican
 8. Międzynarodowa Komisja Teologiczna. Sensus fidei in the life of the Church, nr 113–119 [Internet]. Watykan; 2014 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_20140610_sensus-fidei_en.html.
 9. Leon XIV. Słowo Boże w życiu Kościoła: audiencja generalna [Internet]. Watykan; 2026 lut 11 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260211-udienza-generale.html.
 10. Vatican News. February 11, 2026 General Audience - Pope Leo XIV [wideo w Internecie]. YouTube; 2026 lut 11 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=UUk_6q7DgzY.
+
+11. Jan Paweł II. Apostolos suos: list apostolski motu proprio o naturze teologicznej i prawnej konferencji biskupów, nr 21–24, normy uzupełniające art. 1–3 i przypis 1 [Internet]. Watykan; 1998 maj 21 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_22071998_apostolos-suos.html.
