@@ -1,0 +1,74 @@
+// Kurs katechetyczny; wariant Moodle dla lekcji 02_01.
+// UTF-8. 12 pytań jednokrotnego wyboru. Klucz to informacja zwrotna wyłącznie po ocenie.
+
+::KAT_02_01_01 Cytat i parafraza::Na slajdzie obok tekstu biblijnego widnieje swobodna parafraza. Jak oznaczysz oba elementy? {
+=Podaje wydanie i siglum przy cytacie, a własny tekst oznacza jako parafrazę.#Podaj siglum i wydanie przy cytacie, a przy własnym objaśnieniu zaznacz «parafraza autora». Odróżnij źródło natchnione od decyzji tłumacza, redaktora i katechety.
+~Nadaje własnemu objaśnieniu te same oznaczenia co cytatowi.
+~Nie rozróżnia wypowiedzi źródła i redaktora.
+}
+
+::KAT_02_01_02 Zakres kanonu::Dwa spisy ksiąg mają różną długość. Jak odróżnisz różnicę w liczeniu od różnicy zakresu kanonu? {
+~Uznaje każdą różnicę liczbową za brak całej księgi.
+~Porównuje liczbę stron jako jedyne kryterium.
+=Porównuje zawartość ksiąg, sposób ich dzielenia oraz rzeczywiste różnice zakresu.#Sprawdź, czy tytuły obejmują ten sam tekst, np. księgę dzieloną na części, i czy w drugim wykazie rzeczywiście brak całego tekstu. Jako katolicki punkt odniesienia posłuży KKK 120.
+}
+
+::KAT_02_01_03 Opowiadanie i norma::W jaki sposób w Wj 12 rozdzielisz opowiadanie i normę dotyczącą święta? {
+~Odczytuje ustawowy nakaz w każdym zdaniu narratora.
+=Zaznacza, gdzie tekst opowiada wydarzenie, a gdzie ustanawia lub wyjaśnia praktykę.#Zaznacz, gdzie tekst opowiada o zdarzeniach, a gdzie ustanawia lub wyjaśnia praktykę. Nie przenoś norm bezpośrednio na współczesny obrzęd bez podania kontekstu i odrębnego źródła.
+~Każdą opisaną czynność uznaje za normę dla wszystkich współczesnych obrzędów.
+}
+
+::KAT_02_01_04 Narracja i historia::Gdy fragment Księgi Królewskiej ocenia postępowanie władcy, co jest obserwacją tekstową, a co hipotezą historyczną? {
+=Ustala tekstowe źródło oceny władcy, a rekonstrukcję zdarzeń traktuje jako pytanie wymagające innych świadectw.#Obserwacją jest to, kto wypowiada ocenę i jak jest uzasadniona w narracji. Rekonstrukcja wydarzeń wymaga dodatkowego porównania źródeł; tekstowa ocena nie rozstrzyga wszystkich faktów.
+~Każdą ocenę narratora traktuje jako samodzielny dowód wszystkich faktów.
+~Odrzuca zapis tekstowy, gdy nie rozstrzyga całej historii.
+}
+
+::KAT_02_01_05 Lament i sentencja::Jak porównać funkcję skargi w psalmie z funkcją sentencji w Księdze Przysłów? {
+~Uznaje wszystkie gatunki za tę samą formę prawnego nakazu.
+~O różnicy wnioskuje wyłącznie z długości ustępu.
+=Rozpoznaje adresata, sytuację i funkcję każdego gatunku, wykazując je w tekście.#Nie. Wskaż adresata i sytuację modlącego się w psalmie, a w sentencji cel pouczenia. Funkcję uzasadnij słowami wybranego ustępu zamiast samą etykietą gatunku.
+}
+
+::KAT_02_01_06 Kontekst Iz 1::Jak połączyć krytykę praktyk kultowych w Iz 1 z krytyką niesprawiedliwości bez uproszczenia? {
+~Wyklucza temat postępowania z analizy prorockiego tekstu.
+=Czyta polemikę z kultem odłączonym od sprawiedliwości w kontekście całego fragmentu.#Przeczytaj Iz 1,10–20 jako całość i wskaż, w których wersetach wezwanie do działania etycznego dopełnia polemikę z praktyką odłączoną od postępowania. Nie sprowadzaj tekstu do zakazu każdej modlitwy.
+~Uznaje tekst za zakaz wszelkiej modlitwy.
+}
+
+::KAT_02_01_07 Dwa opisy ewangeliczne::Co zrobisz, gdy dwie Ewangelie inaczej rozkładają akcenty w relacjach o jednym wydarzeniu? {
+=Opisuje akcenty i kolejność u każdego autora przed ewentualnym zestawieniem.#Porównaj kolejność epizodów, perspektywę i temat każdego źródła. Nie twórz jednego zharmonizowanego tekstu przed opisaniem różnic i nie przypisuj obu autorom identycznego celu.
+~Najpierw łączy opisy w jeden tekst, tracąc różnice.
+~Przypisuje wszystkim ewangelistom identyczną strukturę narracji.
+}
+
+::KAT_02_01_08 Struktura Dz 15::W Dz 15 gdzie szukać rozróżnienia między sporem, jego rozpatrzeniem i ogłoszeniem decyzji? {
+~Każdą wypowiedź z narady traktuje jako decyzję.
+~Późniejszy list uznaje jedynie za pierwsze zgłoszenie sporu.
+=Oddziela przedstawienie sporu, naradę i treść wysłanego listu.#Zestaw początek rozdziału, wypowiedzi w toku narady i treść listu. Podaj przykłady z poszczególnych części, nie traktując każdego głosu jako ostatecznego rozstrzygnięcia.
+}
+
+::KAT_02_01_09 Dary i wspólnota::Która interpretacja najlepiej wyjaśnia związek między wielością darów a jednością wspólnoty w 1 Kor 12? {
+~Przyjmuje, że jedność wyklucza różne funkcje.
+=Czyta różnorodność darów w świetle zależności członków jednego ciała.#Porównaj opis różnych darów z obrazem jednego ciała. Zwróć uwagę, jak zależność między członkami odpowiada na postawiony problem, a nie tylko ilustruje różnorodność.
+~Wyprowadza ranking wartości ludzi z samego wykazu darów.
+}
+
+::KAT_02_01_10 Aluzja biblijna::Jak uzasadnić proponowaną aluzję do wcześniejszego obrazu biblijnego w Apokalipsie? {
+=Podaje oba miejsca, cechy wspólne i różnicę funkcji obrazu.#Pokaż cechy wspólne w dwóch zidentyfikowanych miejscach i różnicę funkcji w nowych okolicznościach. Zbieżność motywu nie wystarcza do wyznaczania dat lub jednoznacznego przypisania każdej postaci.
+~Uznaje pojedyncze podobieństwo za dowód daty i tożsamości postaci.
+~Poprzestaje na podobnym brzmieniu tytułów ksiąg.
+}
+
+::KAT_02_01_11 Sens dosłowny::Jak zbadać sens dosłowny metafory w tekście biblijnym? {
+~Każdą metaforę odczytuje jako techniczny opis zdarzenia.
+~Usuwa warstwę literacką, by odzyskać sens dosłowny.
+=Bada znaczenie zamierzone w określonym języku, gatunku i kontekście.#Zależy od znaczenia wyrażonego przez tekst w jego gatunku. Uwzględnij intencję autora, formę językową i kontekst (Dei Verbum 12).
+}
+
+::KAT_02_01_12 Woda i chrzest::Która metoda najrzetelniej wykorzystuje werset z obrazem wody do omawiania chrztu? {
+~Wyprowadza interpretację bez odsyłania do wspólnoty i dokumentów.
+=Zestawia kontekst wersetu z wyraźnymi tekstami o chrzcie i źródłem interpretacji kościelnej.#Nie. Usuń automatyczne utożsamienie obrazów. Zestaw kontekst tekstu z fragmentami o chrzcie i wskaż źródło przyjętej interpretacji kościelnej; osobno nazwij wniosek dydaktyczny.
+~Każde wystąpienie wody traktuje samo w sobie jako pełną naukę o chrzcie.
+}

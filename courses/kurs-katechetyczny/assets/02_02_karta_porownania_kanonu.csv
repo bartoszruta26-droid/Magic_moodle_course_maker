@@ -1,0 +1,7 @@
+id,zagadnienie,zrodlo,zakres,granica_wniosku
+A1,lista Starego Testamentu,Atanazy 39,paragraf 4,świadectwo konkretnego autora
+A2,lektury formacyjne,Atanazy 39,paragraf 7,lektura zalecona nie jest tu tożsama z wykazem kanonicznym
+A3,Tobiasz,Atanazy 39,paragraf 7,księga wzmiankowana poza wcześniejszą listą
+K1,Tobiasz,KKK,numer 120,księga znajduje się w wykazie katolickim
+K2,sposób liczenia,KKK,numer 120,grupowanie Jeremiasza i Lamentacji zmienia liczbę bez zmiany listy
+P1,porównanie historyczne,Atanazy i KKK,paragrafy 4 i 7 oraz numer 120,dwa punkty odniesienia nie rekonstruują całej historii

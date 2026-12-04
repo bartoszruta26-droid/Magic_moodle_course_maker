@@ -2,6 +2,8 @@
 
 Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: Pismo Święte, KKK, KPK, nauczanie Jana Pawła II, katolicka nauka społeczna oraz [Kodeks Kościoła Domowego i Królestwa Niebieskiego](https://github.com/bartoszruta26-droid/Objawienie/tree/main/codex/md). W porządku autorskim sakramentem jest kapłaństwo z Bożego nadania, przez natchnienie i uświęcenie Duchem Świętym; święcenia urzędowe omawiane są odrębnie. Oficjalną doktrynę katolicką przytacza się zgodnie z jej treścią, bez utożsamiania obu porządków. Kurs nie zastępuje formacji wymaganej przez właściwe władze kościelne.
 
+[Rejestr multimediów: sprawdzone wpisy i ograniczenia](audit/rejestr_multimediow.md)
+
 ## Spis treści
 
 ## Tom 1
@@ -46,23 +48,23 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.8. Znaczenie rozumu, sumienia, doświadczenia życiowego i wolności religijnej
 - Plik: `01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md`
-- Status: opracowanie merytoryczne, rozszerzające i redakcyjne (58 753 znaków, 31 zagadnień, 5 diagramów Mermaid, 12 studiów przypadków, 25 źródeł); weryfikacja filmów, części odnośników i importu Moodle pozostają otwarte. [Lekcja 1.8](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md) · [Audyt](audit/01_08_01_10_audyt.md)
+- Status: wersja robocza, 58 109 znaków, 10 adresów bezpośrednich (7 YouTube, 3 Vimeo), 3 SVG. Dodano kryterium odpowiedzi bez przymusu na podstawie deklaracji soborowej i noty doktrynalnej PL. Starsze nagrania, recenzja i Moodle otwarte. [Materiał](01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md)
 
 #### 1.9. Katecheza jako proces, a nie jednorazowe zaliczenie wiadomości
 - Plik: `01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md`
-- Status: opracowanie merytoryczne, rozszerzające i redakcyjne (65 503 znaków, 36 zagadnień, 6 diagramów Mermaid, 14 studiów przypadków, 25 źródeł); weryfikacja filmów, części odnośników i importu Moodle pozostają otwarte. [Lekcja 1.9](01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md) · [Audyt](audit/01_08_01_10_audyt.md)
+- Status: wersja robocza, 60 824 znaki, 11 bezpośrednich adresów YouTube, 3 SVG. Dodano bezpośredni webinar CCCB z potwierdzonymi metadanymi, odczytanym PDF wydawcy oraz polskim równoważnym zadaniem. Odtwarzanie, napisy, recenzja i Moodle otwarte. [Materiał](01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md)
 
 #### 1.10. Kompetencje katechety: wiedza, odpowiedzialność, wiarygodność i świadectwo życia
 - Plik: `01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md`
-- Status: opracowanie merytoryczne, rozszerzające i redakcyjne (62 389 znaków, 35 zagadnień, 6 diagramów Mermaid, 15 studiów przypadków, 25 źródeł); weryfikacja filmów, części odnośników i importu Moodle pozostają otwarte. [Lekcja 1.10](01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md) · [Audyt](audit/01_08_01_10_audyt.md)
+- Status: wersja robocza, 63 854 znaki, 10 adresów bezpośrednich (7 YouTube, 3 Vimeo), 5 SVG. Dodano ćwiczenie rozdzielające formację, wykonywaną funkcję i posługę ustanowioną; odczytano kan. 780 i Antiquum ministerium. Starsze nagrania, recenzja i Moodle otwarte. [Materiał](01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md)
 
 #### 1.11. Nauczanie religijne wobec osób o różnych przekonaniach
 - Plik: `01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md`
-- Status: do opracowania
+- Status: wersja robocza, 66597 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 5 YouTube, 6 Vimeo. 03.12.2026 rozróżniono cztery rodzaje dialogu i dodano studium przypadku z kluczem oraz polską ścieżkę porównania tekstów o dobrowolności dialogu. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](01_11_nauczanie_religijne_wobec_osob_o_roznych_przekonaniach.md) [12 pytań GIFT](question-bank/01_11.gift). Dodano tekst polskiej deklaracji chrzcielnej i porównanie zakresów.
 
 #### 1.12. Ochrona godności i wolności uczestnika katechezy
 - Plik: `01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md`
-- Status: do opracowania
+- Status: wersja robocza, 75 144 znaki, 31 zagadnień, 3 bloki Mermaid i 6 odsyłaczy SVG; 7 adresów YouTube i 5 Vimeo. Dodano sprawdzenie pełnej wersji, skrótu i materiałów po zmianie kontaktu zgodnie z kontekstem art. 22b–22c, nową planszę i potwierdzono start oraz angielską transkrypcję jednego materiału Vimeo. Reszta odtwarzania i pełny audyt niepotwierdzone. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md) [12 pytań GIFT](question-bank/01_12.gift). Moodle otwarte.
 
 ### Rozdział 2. Źródła wiary i hierarchia autorytetów
 - Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`
@@ -70,31 +72,31 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.1. Pismo Święte — Stary i Nowy Testament
 - Plik: `02_01_pismo_swiete_stary_i_nowy_testament.md`
-- Status: do opracowania
+- Status: wersja robocza, 73940 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 3 YouTube, 17 indywidualnych stron filmów BibleProject. 03.12.2026 dodano warsztat o przekazie Mk 16, dwa polskie wpisy multimedialne według wykazu wydawcy oraz porównanie wykazu Tanachu w Sefarii z KKK 120. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. Aktualizacja: alternatywa tekstowa Genesis 1–11 zweryfikowana u wydawcy. [Materiał](02_01_pismo_swiete_stary_i_nowy_testament.md) [12 pytań GIFT](question-bank/02_01.gift). Zweryfikowano skrypt Pięćdziesiątnicy i poprawiono metrykę odcinka.
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
-- Status: do opracowania
+- Status: wersja robocza, 78 612 znaków, 15 tabel, 10 odrębnych filmów z potwierdzonymi metadanymi. Zadania z Angelicum, WCC i wykładu o Ireneuszu. Jedna próba odtwarzania pozostała na 0:00; zadania mają odpowiedniki tekstowe. 40 źródeł i 20 GIFT. Pełna recenzja i Moodle otwarte. [GIFT](question-bank/02_02.gift) · [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md) · [Karta ćwiczeń CSV](assets/02_02_karta_porownania_kanonu.csv).
 
 #### 2.3. Magisterium Kościoła katolickiego
 - Plik: `02_03_magisterium_kosciola_katolickiego.md`
-- Status: do opracowania
+- Status: wersja robocza, 65 785 znaków, 12 tabel, 3 Mermaid (struktura), 2 SVG łącznie, 18 pytań GIFT i 35 pozycji bibliograficznych. 10 filmów z potwierdzonymi metadanymi; odtwarzanie, napisy, niezależna recenzja i Moodle otwarte. [Materiał](02_03_magisterium_kosciola_katolickiego.md) · [GIFT](question-bank/02_03.gift) · [Karta ćwiczeń](assets/02_03_karta_atrybucji.csv).
 
 #### 2.4. Sobory powszechne oraz dokumenty synodalne
 - Plik: `02_04_sobory_powszechne_oraz_dokumenty_synodalne.md`
-- Status: do opracowania
+- Status: wersja robocza, 75 565 znaków (65 019 przed bibliografią), 11 tabel, 3 Mermaid (struktura), 5 SVG, 1 karta CSV, 10 przypadków, 20 pytań GIFT, 40 pozycji bibliograficznych. 10 odrębnych nagrań z metadanymi (9 YouTube, 1 Vimeo); jeden materiał Vimeo z kontrolą startu i transkrypcji. Próba startu filmu Vatican News zatrzymała się na 0:00, napisy niedostępne w teście. Niezależna recenzja i Moodle otwarte. [Materiał](02_04_sobory_powszechne_oraz_dokumenty_synodalne.md) · [GIFT](question-bank/02_04.gift) · [Karta ćwiczeń](assets/02_04_karta_pochodzenia_aktu.csv).
 
 #### 2.5. Katechizm Kościoła Katolickiego i jego cztery części
 - Plik: `02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md`
-- Status: do opracowania
+- Status: rozbudowany materiał roboczy. Cztery pracownie i synteza 1 Kor 11, 57 017 znaków przed bibliografią, 11 przypadków, 5 SVG, 14 pytań i 10 odrębnych nagrań z metadanymi i wariantami tekstowymi PL. Do uzupełnienia: odtwarzanie i napisy, niezależna recenzja i Moodle. [Bank GIFT](question-bank/02_05.gift). [Materiał](02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md).
 
 #### 2.6. Kodeks prawa kanonicznego Kościoła łacińskiego
 - Plik: `02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md`
-- Status: do opracowania
+- Status: szkic roboczy. KPK, kan. 775 i posługi, promulgacja, prawo partykularne, zakres norm i ich zmiany, dekret KEP o katechiście z 2026 r., przykład synodu diecezjalnego oraz warsztaty odróżniania zadań parafialnych od ustanowienia oraz luk od odesłań do prawa państwowego. Sprawdzono składnię 20 pytań GIFT; przed ukończeniem potrzebne dalsza redakcja, niezależna recenzja i sprawdzenie w Moodle. [Materiał](02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md). [GIFT](question-bank/02_06.gift).
 
 #### 2.7. Kodeks kanonów Kościołów wschodnich
 - Plik: `02_07_kodeks_kanonow_kosciolow_wschodnich.md`
-- Status: do opracowania
+- Status: pierwsza część robocza: zakres CCEO, Kościół sui iuris, ryt i warsztat porównywania tekstu z nowelizacją z 2022 r.. Dalsza redakcja, recenzja i Moodle otwarte. [Materiał](02_07_kodeks_kanonow_kosciolow_wschodnich.md).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
 - Plik: `02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md`
@@ -2376,6 +2378,37 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `43_10_program_aktywnosci_apostolskiej_po_bierzmowaniu.md`
 - Status: do opracowania
 
+#### 43.11. Tożsamość ministranta księgi i akolity – rozróżnienie funkcji liturgicznych
+- Plik: `43_11_tozsamosc_ministranta_ksiegi_i_akolity_rozroznienie_funkcji_liturgicznych.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+- Ramy doktrynalne i kanoniczne: KPK kan. 230, 910; OWMR 98, 187–193; Spiritus Domini. Ministrant księgi i ustanowiony akolita nie są tożsamymi funkcjami; bierzmowanie samo nie ustanawia akolity.
+
+
+#### 43.12. Powołanie, formacja duchowa i kryteria dopuszczenia do posługi akolity
+- Plik: `43_12_powolanie_formacja_duchowa_i_kryteria_dopuszczenia_do_poslugi_akolity.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+
+
+#### 43.13. Mszał, lekcjonarz i księgi liturgiczne – przygotowanie i obsługa
+- Plik: `43_13_mszal_lekcjonarz_i_ksiegi_liturgiczne_przygotowanie_i_obsluga.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+
+
+#### 43.14. Służba przy ołtarzu, przygotowanie darów i naczyń liturgicznych
+- Plik: `43_14_sluzba_przy_oltarzu_przygotowanie_darow_i_naczyn_liturgicznych.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+
+
+#### 43.15. Posługa eucharystyczna ustanowionego akolity i granice kompetencji
+- Plik: `43_15_posluga_eucharystyczna_ustanowionego_akolity_i_granice_kompetencji.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+
+
+#### 43.16. Warsztaty liturgiczne, praktyka nadzorowana i ocena gotowości akolity
+- Plik: `43_16_warsztaty_liturgiczne_praktyka_nadzorowana_i_ocena_gotowosci_akolity.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+
+
 ## Tom 4
 
 ## Moduł 11. Eucharystia
@@ -2831,6 +2864,37 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 #### 51.10. Mistagogia po pierwszej Komunii
 - Plik: `51_10_mistagogia_po_pierwszej_komunii.md`
 - Status: do opracowania
+
+#### 51.11. Tożsamość ministranta słowa i ustanowionego lektora
+- Plik: `51_11_tozsamosc_ministranta_slowa_i_ustanowionego_lektora.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+- Ramy doktrynalne i kanoniczne: KPK kan. 230; OWMR 99, 194–198; Spiritus Domini. Pierwsza Komunia nie ustanawia lektora; odróżnić czasowe powierzenie czytania od ustanowienia do posługi.
+
+
+#### 51.12. Formacja biblijna, duchowa i liturgiczna lektora
+- Plik: `51_12_formacja_biblijna_duchowa_i_liturgiczna_lektora.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+
+
+#### 51.13. Lekcjonarz, rok liturgiczny i przygotowanie czytań
+- Plik: `51_13_lekcjonarz_rok_liturgiczny_i_przygotowanie_czytan.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+
+
+#### 51.14. Dykcja, oddech, akcent, interpretacja i proklamacja słowa Bożego
+- Plik: `51_14_dykcja_oddech_akcent_interpretacja_i_proklamacja_slowa_bozego.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+
+
+#### 51.15. Posługa lektora podczas liturgii i poza nią – granice kompetencji
+- Plik: `51_15_posluga_lektora_podczas_liturgii_i_poza_nia_granice_kompetencji.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+
+
+#### 51.16. Warsztaty proklamacji, praktyka nadzorowana i ocena gotowości lektora
+- Plik: `51_16_warsztaty_proklamacji_praktyka_nadzorowana_i_ocena_gotowosci_lektora.md`
+- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+
 
 ## Tom 5
 
@@ -3695,6 +3759,37 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 #### 67.12. Porównanie norm kanonicznych z Księgą XIII
 - Plik: `67_12_porownanie_norm_kanonicznych_z_ksiega_xiii.md`
 - Status: do opracowania
+
+#### 67.13. Szafarz sakramentu namaszczenia a nadzwyczajny szafarz Komunii Świętej
+- Plik: `67_13_szafarz_sakramentu_namaszczenia_a_nadzwyczajny_szafarz_komunii_swietej.md`
+- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+- Ramy doktrynalne i kanoniczne: KPK kan. 230 §3, 910, 911, 921–922, 1003 §1. Nie istnieje świecki nadzwyczajny szafarz namaszczenia chorych w prawie katolickim; autorskie ujęcie omawiać odrębnie.
+
+
+#### 67.14. Formacja duchowa i kanoniczne warunki powierzenia posługi eucharystycznej
+- Plik: `67_14_formacja_duchowa_i_kanoniczne_warunki_powierzenia_poslugi_eucharystycznej.md`
+- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+
+
+#### 67.15. Zanoszenie Komunii Świętej chorym w domu i placówce medycznej
+- Plik: `67_15_zanoszenie_komunii_swietej_chorym_w_domu_i_placowce_medycznej.md`
+- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+
+
+#### 67.16. Wiatyk, wezwanie kapłana i współpraca z duszpasterstwem chorych
+- Plik: `67_16_wiatyk_wezwanie_kaplana_i_wspolpraca_z_duszpasterstwem_chorych.md`
+- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+
+
+#### 67.17. Godność, zgoda, poufność, higiena i bezpieczeństwo odwiedzin
+- Plik: `67_17_godnosc_zgoda_poufnosc_higiena_i_bezpieczenstwo_odwiedzin.md`
+- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+
+
+#### 67.18. Warsztaty posługi chorym, praktyka nadzorowana i ocena kompetencji
+- Plik: `67_18_warsztaty_poslugi_chorym_praktyka_nadzorowana_i_ocena_kompetencji.md`
+- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+
 
 ### Rozdział 68. Warsztaty i przygotowanie duszpasterskie
 - Plik: `68_00_warsztaty_i_przygotowanie_duszpasterskie.md`
@@ -4870,6 +4965,42 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `93_10_podsumowanie_gotowosci_do_zawarcia_malzenstwa.md`
 - Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
+#### 93.11. Powołanie katechety i misja wychowawcza małżonków w Kościele domowym
+- Plik: `93_11_powolanie_katechety_i_misja_wychowawcza_malzonkow_w_kosciele_domowym.md`
+- Status: do opracowania — ścieżka formacyjna: katechety.
+- Ramy doktrynalne i kanoniczne: KPK kan. 226, 774, 776, 780, 804–805; Antiquum ministerium. Małżeństwo nie nadaje automatycznie ustanowionej posługi ani kwalifikacji zawodowych.
+
+
+#### 93.12. Formacja biblijna, teologiczna, moralna i duchowa katechety
+- Plik: `93_12_formacja_biblijna_teologiczna_moralna_i_duchowa_katechety.md`
+- Status: do opracowania — ścieżka formacyjna: katechety.
+
+
+#### 93.13. Pedagogika rodzinna i katecheza międzypokoleniowa
+- Plik: `93_13_pedagogika_rodzinna_i_katecheza_miedzypokoleniowa.md`
+- Status: do opracowania — ścieżka formacyjna: katechety.
+
+
+#### 93.14. Metodyka katechezy sakramentalnej i opracowywanie konspektów
+- Plik: `93_14_metodyka_katechezy_sakramentalnej_i_opracowywanie_konspektow.md`
+- Status: do opracowania — ścieżka formacyjna: katechety.
+
+
+#### 93.15. Ochrona małoletnich, etyka, granice kompetencji i współpraca duszpasterska
+- Plik: `93_15_ochrona_maloletnich_etyka_granice_kompetencji_i_wspolpraca_duszpasterska.md`
+- Status: do opracowania — ścieżka formacyjna: katechety.
+
+
+#### 93.16. Posługa ustanowionego katechety, misja kanoniczna i kwalifikacje nauczyciela religii
+- Plik: `93_16_posluga_ustanowionego_katechety_misja_kanoniczna_i_kwalifikacje_nauczyciela_religii.md`
+- Status: do opracowania — ścieżka formacyjna: katechety.
+
+
+#### 93.17. Praktyka katechetyczna, hospitacja, portfolio i egzamin kompetencyjny
+- Plik: `93_17_praktyka_katechetyczna_hospitacja_portfolio_i_egzamin_kompetencyjny.md`
+- Status: do opracowania — ścieżka formacyjna: katechety.
+
+
 ## Tom 9
 
 ## Moduł 16. Mistagogia
@@ -5864,7 +5995,7 @@ Obowiązuje procedura czterech przebiegów opisana poniżej.
 
 ## Standard jakości i cztery przebiegi sekwencyjne
 
-Standard docelowy dla samodzielnego opracowania dydaktycznego (lekcji NN_PP); jednostki wewnętrzne nie zmieniają numeracji 116 rozdziałów i 1359 pozycji programu. Interpretacja zakresu do potwierdzenia przez autora programu.
+Standard docelowy dla samodzielnego opracowania dydaktycznego (lekcji NN_PP); jednostki wewnętrzne nie zmieniają numeracji 116 rozdziałów i 1384 pozycji programu. Interpretacja zakresu do potwierdzenia przez autora programu.
 
 | Parametr | Standard |
 |---|---|

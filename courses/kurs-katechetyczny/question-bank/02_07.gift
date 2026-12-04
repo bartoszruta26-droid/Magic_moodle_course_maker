@@ -1,0 +1,101 @@
+::KAT_02_07_01 Zakres kodeksu::Jak czytać zakres kan. 1 CCEO? {
+=Dotyczy wschodnich Kościołów katolickich z wyraźnie wskazaną możliwością odmiennego uregulowania relacji z Kościołem łacińskim#Zastrzeżenie stanowi część kanonu, a nie odrębną hipotezę.
+~Dotyczy każdego Kościoła wschodniego bez względu na komunię#Opis geograficzny nie określa zakresu CCEO.
+~Nie dotyczy w żadnym miejscu relacji z Kościołem łacińskim#Takie odczytanie pomija końcówkę kanonu.
+}
+
+::KAT_02_07_02 Kościół sui iuris::Co wyróżnia pojęcie Kościół sui iuris w kan. 27 CCEO? {
+=Wspólnota wiernych złączona hierarchią zgodnie z prawem i uznana za taką przez najwyższą władzę Kościoła#Nie wystarczy wspólna nazwa ani sam opis formy liturgii.
+~Każda grupa wiernych należących do jednej parafii#Jedna parafia sama nie jest wystarczającym kryterium.
+~Każda osoba uczestnicząca w liturgii wschodniej#Uczestnictwo nie rozstrzyga statusu jednostki ani wspólnoty.
+}
+
+::KAT_02_07_03 Ryt::Który opis najlepiej oddaje ryt w kan. 28 paragrafie 1? {
+=Dziedzictwo liturgiczne, teologiczne, duchowe i dyscyplinarne zakorzenione w historii i kulturze#Zakres pojęcia jest szerszy niż układ pojedynczej celebracji.
+~Jedynie język użyty podczas modlitwy#Język jest tylko możliwym elementem opisu.
+~Jedynie jednolity porządek ceremonii#Tak wąskie ujęcie pomija inne składniki dziedzictwa.
+}
+
+::KAT_02_07_04 Częsty kontakt::Czego dotyczy kan. 41 CCEO u osoby mającej częsty kontakt z inną wspólnotą z racji zadania? {
+=Przygotowania do znajomości i poszanowania rytu odpowiednio do pełnionej funkcji#To norma o przygotowaniu, nie potwierdzenie nowych uprawnień.
+~Automatycznej zmiany przynależności#Kanon nie ustanawia takiego skutku.
+~Zezwolenia na wszystkie czynności liturgiczne#Taki skutek nie wynika z normy o przygotowaniu.
+}
+
+::KAT_02_07_05 Równa godność::Co wynika z uznania równej godności Kościołów w dekrecie Orientalium Ecclesiarum? {
+=Równa godność pozostaje zgodna z różnorodnością dziedzictwa i dyscypliny#Nie chodzi o stopniowanie godności z powodu różnic rytu.
+~Wszystkie Kościoły są zobowiązane do przyjęcia tej samej dyscypliny#Dekret nie utożsamia równej godności z identycznym prawem.
+~Równa godność jest nagrodą za przejęcie praktyk łacińskich#Takie kryterium nie wynika z dekretu.
+}
+
+::KAT_02_07_06 Jednakowy numer::W dwóch kodeksach odnalazłeś ten sam numer kanonu. Co ustalasz przed porównaniem treści? {
+=Nazwę kodeksu, zakres normy, właściwy paragraf i kontekst#Numery mają znaczenie wewnątrz danego kodeksu.
+~Czy numery wyglądają podobnie w wydruku#Wygląd nie określa treści przepisu.
+~Czy da się zastąpić tytuły obu kodeksów jednym skrótem#Taki skrót ukrywa różnicę źródeł.
+}
+
+::KAT_02_07_07 Dwie redakcje::W tekście z 1990 roku i w art. 10 aktu z 2022 roku odczytano różne brzmienie CCEO 1054 paragrafu 1. Co należy zrobić? {
+=Oznaczyć wersje i porównać je osobno#To zachowuje datę i źródło każdego tekstu.
+~Połączyć obie redakcje w jeden cytat#Taki cytat nie występuje w żadnym źródle.
+~Pominąć akt późniejszy, bo oba teksty są w tej samej witrynie#Witryna nie usuwa różnicy między dokumentami.
+}
+
+::KAT_02_07_08 Data::List datowano 11 lutego 2022, a zakończenie wskazuje wejście w życie 15 lutego. Jak zapisać tę relację? {
+=Oddzielnie zapisać datę listu i wskazany dzień wejścia w życie#Obie informacje są w akcie, lecz odpowiadają na inne pytania.
+~Wpisać 11 lutego jako datę wejścia w życie#Sama data listu nie ustala początku obowiązywania.
+~Uznać 15 lutego za datę sporządzenia listu#Dokument ma odrębną datę.
+}
+
+::KAT_02_07_09 Odpowiedni kodeks::W jednym artykule zestawiono fragment łaciński i wschodni. Co zrobić przed przeniesieniem zastrzeżenia? {
+=Sprawdzić zakres i dokładne brzmienie właściwej części kodeksu#Sąsiedztwo w akcie nie czyni zastrzeżenia wspólnym.
+~Zakładać, że sąsiednie fragmenty mają identyczne warunki#Zestawienie nie usuwa różnic między kodeksami.
+~Pominąć paragraf i zachować tylko numer artykułu#Traci się wtedy związek z właściwą normą.
+}
+
+::KAT_02_07_10 Dalsza weryfikacja::Odnaleziono jeden akt zmieniający, a sprawa jest późniejsza. Jaki wniosek jest uzasadniony? {
+=Rozpoznano jedną zmianę; pełny stan nadal wymaga weryfikacji#To ograniczony i sprawdzalny wniosek.
+~Historia zmian jest kompletna#Odnalezienie jednego aktu nie jest dowodem kompletności.
+~Pierwotny tekst nie ma wartości nawet w badaniu historycznym#Każda redakcja jest źródłem do właściwego pytania i czasu.
+}
+
+::KAT_02_07_11 Dyrektorium::Co wykazać przed użyciem dyrektorium innego Kościoła jako obowiązującego dokumentu? {
+=Potwierdzić właściwość organu i zakres dokumentu#Sam nagłówek nie ustala obowiązywania.
+~Wystarczy podobieństwo obrządku#Obrządek nie rozstrzyga właściwości.
+~Wystarczy aktualna data pliku#Data pliku nie ustala zakresu.
+}
+
+::KAT_02_07_12 Centrum::Jak ocenić broszurę wspólnego centrum katechetycznego? {
+=Odróżnić pomoc dydaktyczną od normy przyjętej przez właściwy organ#Współpraca nie przesądza o mocy prawnej.
+~Przypisać jej automatycznie moc dyrektorium#Typ wydawcy sam nie wystarcza.
+~Pominąć cel publikacji#Cel pomaga ustalić jej właściwą rolę.
+}
+
+::KAT_02_07_13 Opis ekumeniczny::Jak zastosować kanon 625 w ćwiczeniu porównawczym? {
+=Rzetelnie opisać inną wspólnotę i osobno wskazać perspektywę katolicką#Rzetelność nie wymaga zacierania różnic.
+~Nie wskazać żadnej różnicy#Pominięcie może zniekształcić obraz.
+~Używać tylko etykiet wartościujących#Etykiety nie zastępują opisu.
+}
+
+::KAT_02_07_14 Rodzina i parafia::Co wynika z porównania kanonów 618 i 619 dla szkolnego scenariusza? {
+=Formacja rodzinna i troska wspólnoty się uzupełniają#Normy nie redukują odpowiedzialności do jednej strony.
+~Parafia zastępuje rodzinę#Tekst przyznaje rolę rodzinie.
+~Wspólnota nie ponosi żadnej odpowiedzialności#Kanon 619 wskazuje jej zadanie.
+}
+
+::KAT_02_07_15 Wykładnia::Kto może dokonać wykładni autentycznej na podstawie kan. 1498 §1? {
+=Prawodawca albo osoba której powierzył tę władzę#Uprawnienie wynika z kompetencji do wykładni autentycznej.
+~Każdy autor komentarza#Komentarz sam nie nadaje kompetencji.
+~Każdy katecheta z doświadczeniem#Doświadczenie dydaktyczne nie jest udzieleniem władzy.
+}
+
+::KAT_02_07_16 Sprawa szczególna::Jak traktować akt administracyjny wyjaśniający normę w jednej sprawie? {
+=Ustalić zakres tej sprawy bez przypisania aktowi mocy ustawy#Kan. 1498 §3 rozróżnia takie rozstrzygnięcie i ustawę.
+~Zastosować go automatycznie jako ustawę dla wszystkich#Rozstrzygnięcie szczególne nie ma takiej mocy.
+~Uznać że każdy taki akt zmienia tekst kodeksu#Nie jest to równoznaczne z nowelizacją.
+}
+
+::KAT_02_07_17 Kontekst::Od czego zaczyna się lektura zgodna z kan. 1499? {
+=Od znaczenia słów w tekście i jego kontekście#Dopiero przy niejasności sięga się dalej.
+~Od opinii najnowszego komentatora#Data komentarza nie zastępuje tekstu normy.
+~Od nieudokumentowanego zwyczaju innej wspólnoty#To nie ustala znaczenia przepisu w kontekście.
+}

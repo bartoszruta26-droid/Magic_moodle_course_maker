@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="405" viewBox="0 0 940 405" role="img" aria-labelledby="tit des">
+<title id="tit">Wrocław: ustal wydanie przed podaniem numeru</title><desc id="des">W wersji głosowanej 27 marca 2026 paragraf 5.4 to program dekanalny, 5.5 program parafialny. W pliku opublikowanym w dziale dokumentu końcowego paragraf 5.4 to program parafialny, a 5.5 ewaluacja. Zatwierdzenie nie wynika z numeru ani z nagrania: szukaj decyzji biskupa.</desc>
+<rect width="940" height="405" fill="#ffffff"/><g font-family="DejaVu Sans,sans-serif" fill="#1e3a32">
+<text x="29" y="47" font-weight="700" font-size="27">Wrocław: numer punktu zależy od wydania</text>
+<text x="29" y="79" font-size="17">Porównanie spisów treści dwóch plików z oficjalnego katalogu.</text>
+<g fill="#edf6ed" stroke="#546e5c" stroke-width="2"><rect x="29" y="111" width="423" height="143" rx="8"/><rect x="488" y="111" width="423" height="143" rx="8"/></g>
+<g font-size="19" font-weight="700"><text x="47" y="146">Wersja do głosowania, 27.03.2026</text><text x="506" y="146">Opublikowany dokument końcowy</text></g>
+<g font-size="17"><text x="47" y="185">5.4 — program dekanalny</text><text x="47" y="219">5.5 — program parafialny</text><text x="506" y="185">5.4 — program parafialny</text><text x="506" y="219">5.5 — ewaluacja programów i formacji</text></g>
+<rect x="29" y="280" width="882" height="62" rx="8" fill="#faf6ea" stroke="#766343"/>
+<text x="47" y="318" font-size="17">Zatwierdzenie sprawdź w decyzji biskupa. Nie wynika z numeru ani z transmisji.</text>
+<text x="29" y="378" font-size="16">Plansza pokazuje numerację, nie pełną listę zmian w dokumentach.</text>
+</g></svg>

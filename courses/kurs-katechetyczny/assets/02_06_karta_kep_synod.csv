@@ -1,0 +1,6 @@
+id,organ,zrodlo,oznaczenie,data_zrodlowa,znaczenie,granica
+K1,KEP,Akta KEP nr 38/2026,SEP D/2.7.6-28,2026-08-26,Dekret promulgacji z datą wejścia w życie 2026-09-18,Metryka aktu nie zastępuje treści wymagań
+K2,KEP,Akta KEP nr 38/2026,Dekret ogólny od strony 2 PDF,2026-09-18,Wymagania wobec kandydatów do stałej posługi katechisty w Polsce,Preambuły różnią się co do dnia marcowego i wymagają osobnej weryfikacji
+S1,Biskup Sandomierski,Dokumenty III Synodu,nr 187/17,2017-02-24,Zwołanie synodu,Nie jest promulgacją statutów
+S2,Biskup Sandomierski,Dokumenty III Synodu,nr 352/22,2022-06-02,Zatwierdzenie i promulgacja z obowiązywaniem od 2022-08-01,Nie potwierdza braku nowszych zmian
+S3,Biskup Sandomierski,Statuty III Synodu,nr 319–328,wydanie z 2022 r.,Wydział działający w imieniu biskupa i formacja katechetów,Nie nadaje autonomicznej władzy ustawodawczej wydziałowi
