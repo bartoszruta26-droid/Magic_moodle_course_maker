@@ -1,0 +1,5 @@
+"karta","sytuacja","co_zachowac","czego_nie_wnioskowac"
+"E","Zmienny odczyt w ruchu; osobna późniejsza obserwacja","Dwie metody, dwa czasy i opis jakości pierwszego odczytu","Pewna średnia lub rozpoznanie z dwóch nieporównywalnych wyników"
+"F","Automatyczny pomiar ciśnienia nieudany; starszy wpis istnieje","Obecny brak wartości i starszy wpis z jego godziną","Starsze ciśnienie jako aktualne"
+"G","W T1 pomiar pachowy, w T2 douszny","Miejsce, metoda i godzina obu odczytów","Rozpoznanie trendu z samej różnicy"
+"H","Zmiana kontaktu bez zmiany liczby monitora","Opis zachowania, czas, źródło i przekazanie","Stabilny stan na podstawie monitora"

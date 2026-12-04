@@ -41,7 +41,31 @@ flowchart TD
 
 Alternatywa tekstowa: najpierw podaj warunki i źródło pomiaru. Jeśli odczyt jest niestabilny, opisz ograniczenie. Jeśli jest wiarygodny, podaj wartość w kontekście, nie wyciągając z niej wniosków o całej wentylacji. W obu drogach przekaż obserwowany stan.
 
-## 4. Przypadki i pytania do omówienia
+## 4. Tętno, ciśnienie, temperatura i kontakt: cztery różne informacje
+
+NICE CG50 wymienia w ocenie hospitalizowanych dorosłych m.in. częstość pracy serca, skurczowe ciśnienie, świadomość i temperaturę obok oddychania i utlenowania [4]. To przykład zestawu obserwacji w ostrej opiece w Anglii, a nie gotowa karta, system punktowy lub harmonogram kontroli dla wszystkich polskich placówek. W tej lekcji ćwiczymy wiarygodność osobnych wpisów. Nie przenosimy progów NEWS2 ani decyzji o leczeniu i nie uzupełniamy bieżącej karty wynikiem z innej godziny.
+
+| Pole | Co przenieść z karty pomiaru | Zapis, gdy porównanie byłoby mylące |
+| --- | --- | --- |
+| Tętno lub częstość pracy serca | Jednostka, czas i metoda; dla tętna rytm tylko wtedy, gdy rzeczywiście go oceniono | „Pulsoksymetr: odczyt zmienny; z odrębnej obserwacji tętno opisano jako nieregularne”. Nie uśredniaj wartości z dwóch metod i nie wpisuj z tego rozpoznania arytmii. RCUK rozdziela obecność, częstość, jakość i regularność tętna [1]. |
+| Ciśnienie tętnicze | Czas, jednostka, ramię lub miejsce, pozycja i metoda; dopisz znany błąd aparatu lub niewłaściwy mankiet | „Aparat zgłosił błąd; brak wiarygodnego wyniku w tym momencie”. Warunki założenia mankietu i pozycja wpływają na porównywalność; AHA opisuje je dla pomiaru domowego [5], a nie jako warunki konieczne do rozpoczęcia pomocy nagłej. |
+| Temperatura | Czas, wartość i jednostka, miejsce pomiaru i metoda, jeżeli są znane | „Pierwszego pomiaru dokonano inną metodą; zmiana nie jest prostym trendem”. Nie przeliczaj automatycznie różnic między urządzeniami lub miejscami w tym ćwiczeniu. |
+| Kontakt i świadomość | Opisz konkretne zachowanie lub odpowiedź, porównanie z wcześniejszym stanem, czas oraz to, kto zaobserwował zmianę | „Według członka zespołu o T1 odpowiadał spójnie; o T2 wymagał powtórzenia polecenia”. Zapis opisu nie zastępuje odpowiednio przeprowadzonej skali. Ocena świadomości jest odrębnym obszarem podejścia RCUK [1]. |
+
+**Oddziel stan, przyrząd i czas.** Dopisek „brak wartości” jest celowy: może oznaczać „nie mierzono”, „pomiar nieudany” albo „wynik nieporównywalny”. Te kategorie nie są zamienne. W meldunku nie podawaj częściowo zebranego kompletu jako „parametrów stabilnych”. Jeśli karta opisuje pogorszenie w trakcie obserwacji, przekaż tę zmianę bez czekania na brakującą liczbę zgodnie z rolą i lokalną procedurą.
+
+### 4.1. Karty E–H: popraw jeden wpis
+
+| Karta | Fikcyjna sytuacja | Co należy zachować w poprawionym wpisie |
+| --- | --- | --- |
+| E | Monitor wyświetla zmienne tętno podczas ruchu, a późniejsza osobna obserwacja ma zapis metody i czasu. | Dwa czasy i dwie metody; pierwszy sygnał oznacz jako niestabilny, nie twórz średniej. |
+| F | Aparat nie kończy pomiaru ciśnienia. Do dyspozycji jest tylko starsza karta z innego stanowiska. | Dzisiejszy brak wiarygodnej wartości oraz starszy pomiar z pierwotną godziną; bez przepisywania go jako bieżącego. |
+| G | Wpis T1 pochodzi z pomiaru pachowego, wpis T2 z urządzenia dousznego. | Zachowaj miejsca, metody i godziny. Nie opisuj samej różnicy jako dowodu wzrostu albo spadku temperatury. |
+| H | Osoba odpowiada inaczej niż na początku obserwacji. Liczba wyświetlana na monitorze się nie zmieniła. | Zmianę zachowania, czas, źródło i czynność przekazania. Nie czekaj na rozbieżność na ekranie. |
+
+[Karty E–H (CSV)](materialy/3_2_karta_porownywalnosci_parametrow.csv) powtarzają tekst z tabeli i można je rozdzielić między zespoły. Uczestnik podaje w jednym zdaniu czas i źródło, w drugim ograniczenie oraz następny krok. Obserwator wskazuje, czy poprawiony zapis nie wprowadził wniosku, którego na karcie nie ma.
+
+## 5. Przypadki i pytania do omówienia
 
 | Kod | Czas | Fikcyjna sytuacja | Zapis lub działanie | Czego nie przyjmować |
 | --- | --- | --- | --- | --- |
@@ -52,10 +76,13 @@ Alternatywa tekstowa: najpierw podaj warunki i źródło pomiaru. Jeśli odczyt 
 
 [Karta pomiarów A–D (CSV)](materialy/3_2_karta_pomiarow.csv) powtarza klucz tabeli. Dla każdej sytuacji ułóż jedno zdanie o pomiarze i jedno o tym, czego nie wiadomo. Nie dopisuj przedziałów dopuszczalnych ani decyzji o leczeniu. Przy scenariuszu D porównaj pilność według obowiązującej ścieżki szkoleniowej, nie przez samą liczbę na ekranie.
 
-## 5. Materiały internetowe i piśmiennictwo Vancouver
+## 6. Materiały internetowe i piśmiennictwo Vancouver
 
 1. Resuscitation Council UK. [The ABCDE Approach: Breathing (B)](https://www.resus.org.uk/library/abcde-approach#breathing-b) [Internet; cyt. 4 gru 2026]. Oficjalny tekst po angielsku, Wielka Brytania. Ćwiczenie: wskaż, w których zdaniach odrębnie opisano częstość, rytm i ograniczenie pulsoksymetru.
 2. U.S. Food and Drug Administration. [Pulse Oximeter Basics](https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics) [Internet; cyt. 4 gru 2026]. Tekst regulatora USA, po angielsku. Ćwiczenie: podaj dwa źródła niedokładności i odróżnij je od opisu symptomów.
 3. Medicines and Healthcare products Regulatory Agency. [The use and regulation of pulse oximeters](https://www.gov.uk/guidance/the-use-and-regulation-of-pulse-oximeters-information-for-healthcare-professionals) [Internet; cyt. 4 gru 2026]. Tekst regulatora brytyjskiego, po angielsku. Ćwiczenie: zapisz, dlaczego trend wymaga porównywalnych okoliczności.
+
+4. National Institute for Health and Care Excellence. [Acutely ill adults in hospital: recognising and responding to deterioration. CG50, rozdział o obserwacjach fizjologicznych](https://www.nice.org.uk/guidance/cg50/resources/acutely-ill-adults-in-hospital-recognising-and-responding-to-deterioration-pdf-975500772037#page=11) [Internet; cyt. 4 gru 2026]. Oficjalne zalecenia po angielsku, Anglia; zakres: dorośli w ostrych warunkach szpitalnych, nie samodzielna interpretacja w domu.
+5. American Heart Association. [Home Blood Pressure Monitoring](https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home/) [Internet; cyt. 4 gru 2026]. Materiał edukacyjny stowarzyszenia, USA, po angielsku; przykład wpływu pozycji i doboru mankietu na pomiar, nie procedura dla ostrej opieki w Polsce. Nie kopiowano rycin; alternatywa tekstowa jest w tabeli §4.
 
 Parafrazy polskie i karta są opracowaniem dydaktycznym. Odsyłacze prowadzą do tekstów źródłowych; nie kopiowano grafik ani nagrań. Niezależna recenzja kliniczna i próba importu Moodle pozostają przed akceptacją materiału.

@@ -27,3 +27,21 @@
 ~Zamknąć obserwację na podstawie liczby#Stabilny ekran nie wyklucza pogorszenia.
 ~Zmienić samodzielnie wsparcie żeby sprawdzić wynik#To wykracza poza zakres ćwiczenia.
 }
+
+::PUL_03_02_06::Aparat nie ukończył bieżącego pomiaru ciśnienia. Jest starszy wiarygodny wpis. Jak zaznaczyć oba? {
+=Zapisać brak bieżącego wyniku i zachować starszy wpis z jego godziną#Kolejność i wiarygodność pozostają widoczne.
+~Przepisać starszą wartość jako bieżącą#Zmienia to pochodzenie wyniku.
+~Wpisać zero jako pomiar z bieżącej próby#Błąd pomiaru nie jest wartością fizjologiczną.
+}
+
+::PUL_03_02_07::W dwóch pomiarach temperatury użyto różnych miejsc i metod. Co jest uzasadnione? {
+=Opisać miejsca oraz metody i nie uznawać samej różnicy za potwierdzenie trendu#Możliwe są różnice związane z metodą.
+~Podać trend bez opisu warunków#Trudno ustalić porównywalność.
+~Usunąć oba odczyty#Wyniki są użyteczne razem z kontekstem ich powstania.
+}
+
+::PUL_03_02_08::Odczyt tętna był niestabilny w ruchu, a późniejsza osobna obserwacja ma znaną metodę i czas. Jak to zapisać? {
+=Opisać oba czasy i metody oraz jakość pierwszego sygnału#Pomiaru o niepewnej jakości nie traktuje się jak równoważnego odczytu.
+~Uśrednić oba zapisy niezależnie od źródła#Uśrednianie nie poprawia jakości sygnału.
+~Wpisać rozpoznanie rytmu z pierwszego odczytu#Fikcyjna karta nie zawiera danych do takiego wniosku.
+}
