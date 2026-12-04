@@ -28,10 +28,9 @@ flowchart TD
     B -->|Nie| D{"Ocena bezpieczna, przydatna i w kompetencjach?"}
     D -->|Nie| E["Zapisz ograniczenie i przekaż do właściwego zespołu"]
     D -->|Tak| F["Dobierz rozmowę, obserwację lub lokalne narzędzie"]
-    F --> G["Zapisz wynik, źródło danych i decyzję"]
     F --> H{"Nowy alarm lub brak tolerancji?"}
     H -->|Tak| C
-    H -->|Nie| G
+    H -->|Nie| G["Zapisz wynik, źródło danych i decyzję"]
     E --> G
 ~~~
 
@@ -85,7 +84,7 @@ Przykład fikcyjny: o 09:00 osoba odpowiadała płynnie na pytania, o 11:15 jej 
 
 W pionie grawitacja przesuwa część krwi do naczyń poniżej serca. W sprawnym układzie zmiana rozciągnięcia ścian zatoki szyjnej i łuku aorty jest sygnalizowana do pnia mózgu; odpowiedź odruchowa podtrzymuje perfuzję przez zmianę napięcia naczyń i pracy serca. Drogi czuciowe biegną m.in. z nerwami IX i X, a odpowiedź współczulna i zmiana wpływu nerwu błędnego wspierają stabilizację. Ważne są też objętość krwi krążącej, serce, naczynia i wspomaganie powrotu żylnego przez mięśnie. Dlatego nie wolno utożsamiać stwierdzonego spadku ciśnienia z uszkodzeniem jednej drogi lub określoną chorobą neurodegeneracyjną.⁶ ⁷
 
-Przed interpretacją ustal, co pacjent nazywa zawrotami. „Przez kilka sekund robi mi się ciemno przed oczami po wstaniu” opisuje inny przebieg niż wrażenie wirowania zależne od konkretnego ruchu głowy, ale samo rozróżnienie nie stawia rozpoznania. Pytaj o moment, typ dolegliwości, stan po powrocie do bezpiecznej pozycji, ewentualną utratę przytomności i odtworzenie warunków. Nie proszę o ponowne wstanie tylko po to, aby pacjent odczuł ten sam objaw.
+Przed interpretacją ustal, co pacjent nazywa zawrotami. „Przez kilka sekund robi mi się ciemno przed oczami po wstaniu” opisuje inny przebieg niż wrażenie wirowania zależne od konkretnego ruchu głowy, ale samo rozróżnienie nie stawia rozpoznania. Pytaj o moment, typ dolegliwości, stan po powrocie do bezpiecznej pozycji, ewentualną utratę przytomności i odtworzenie warunków. Nie proś o ponowne wstanie tylko po to, aby pacjent odczuł ten sam objaw.
 
 | Pytanie | Dlaczego ma znaczenie | Co nie wynika z odpowiedzi |
 |---|---|---|
@@ -225,7 +224,7 @@ W fikcyjnej karcie ustawiono brak jednoznacznego wpisu o przesiewie połykania. 
 
 Dwie osoby zgłaszają wyciekanie moczu. Pierwsza ma trudność z dotarciem do łazienki z powodu schodka w progu i braku zwykle dostępnej pomocy. Druga opisuje zmianę potrzeby oddawania moczu, trudne rozpoczęcie i utrzymujący się dyskomfort mimo łatwo dostępnej toalety. Obie chcą poprawić samodzielność, ale nie przedstawiają tej samej historii pęcherza.
 
-**Odpowiedź:** w A opisz utrudniony dostęp i czynności, które sprawiają trudność; w B opisz nowe objawy związane z mikcją i zgłoś do oceny odpowiednio do dynamiki i obecności sygnałów alarmowych. Żaden przypadek nie upoważnia do stwierdzenia przyczyny wyłącznie na podstawie wycieku.⁹ Rozróżnij, czy pacjent sam definiuje cel jako krótszą drogę do toalety, lepszą kontrolę objawów czy mniejszą potrzebę pomocy. ICF pomaga zapisać różne warstwy, nie etykietuje mechanizmu.¹⁵
+**Odpowiedź:** w pierwszej opisz utrudniony dostęp i czynności, które sprawiają trudność; w drugiej opisz nowe objawy związane z mikcją i zgłoś do oceny odpowiednio do dynamiki i obecności sygnałów alarmowych. Żaden przypadek nie upoważnia do stwierdzenia przyczyny wyłącznie na podstawie wycieku.⁹ Rozróżnij, czy pacjent sam definiuje cel jako krótszą drogę do toalety, lepszą kontrolę objawów czy mniejszą potrzebę pomocy. ICF pomaga zapisać różne warstwy, nie etykietuje mechanizmu.¹⁵
 
 ## 16.10.12. Ocena uczestnika i ćwiczenia z przekazania
 
@@ -253,9 +252,34 @@ Dwie osoby zgłaszają wyciekanie moczu. Pierwsza ma trudność z dotarciem do �
 | Ocena funkcjonalna | Opisuje potrzebę i barierę osobno od podejrzenia klinicznego | Automatycznie utożsamia ograniczenie z chorobą neurologiczną |
 | Przekazanie | Odbiorca może odtworzyć czas, powód i oczekiwany następny krok | Narracja spójna językowo, ale nie zawiera najważniejszej zmiany |
 
+## 16.10.13. Czytaj dowody na poziomie pytania, na które odpowiadają
+
+Dwie pomyłki są częste. Pierwsza polega na potraktowaniu badania trafności jako algorytmu postępowania. Druga na traktowaniu filmu demonstrującego jedno narzędzie tak, jakby potwierdzał jego trafność lub nadawał uprawnienie do użycia. W przypadku majaczenia czułość odnosi się do odsetka wykrytych osób z zaburzeniem według określonej metody odniesienia; swoistość odnosi się do osób bez zaburzenia w tej samej ocenie. Żadna z tych liczb nie mówi indywidualnie, jak bardzo prawdopodobne jest zaburzenie po uzyskaniu wyniku w innej placówce bez znajomości danych wyjściowych i metody.⁵
+
+| Źródło | W jakim celu je czytasz | Czego nie przenosisz automatycznie |
+|---|---|---|
+| NICE CG103, zalecenia 1.5–1.6 | Rozdzielenie obserwacji wskaźników, doboru skali i rozpoznania | Brytyjskiej organizacji opieki, roli zawodowej ani skali ICU na każdy oddział |
+| Oficjalny przewodnik 4AT i polska wersja | Zapoznanie z domenami narzędzia i zasadami wykonania | Modyfikacji języka, czasu i punktacji na podstawie filmu lub ćwiczenia |
+| Metaanaliza Tieges i wsp. | Ustalenie populacji, warunków porównania i ograniczeń w ocenie trafności | Czułości i swoistości jako indywidualnych szans lub gwarancji wyniku |
+| AHA i CDC STEADI | Odróżnienie definicji, mechanizmu i przebiegu konkretnego pomiaru | Zalecenia samodzielnej pionizacji lub kontroli przewlekłych dawek |
+| NICE NG128 i Canadian Stroke Best Practices | Zasady rozdziału obserwacji, przesiewu i dalszej oceny po ostrym udarze | Kanadyjskich ról, terminów lub narzędzi zamiast procedury polskiej placówki |
+| Pacjent.gov.pl | Polski kontekst publicznej informacji o pomocy i podejrzeniu udaru | Wnioskowania o etiologii lub wyboru leczenia |
+
+**Zadanie redakcyjne:** wybierz jedną wypowiedź z odgrywanego przypadku i oznacz ją jako: fakt zaobserwowany, relację, interpretację, ograniczenie albo decyzję. Potem zaznacz, która z nich zależy od kontekstu prawno-organizacyjnego. „Wytyczne NICE dla szpitali wskazują różne narzędzia zależnie od środowiska” jest stwierdzeniem o źródle; „nasz oddział użyje dziś narzędzia X” wymaga miejscowej procedury i uprawnionej osoby. Kurs nie rozstrzyga drugiego zdania.
+
+**Trzy pytania na koniec lekcji:** (1) Czy wiem, co było typowe dla tej osoby i w jakich warunkach? (2) Czy ktokolwiek zmierzył lub zaobserwował to, co właśnie zapisuję? (3) Czy zaproponowane następne działanie chroni pacjenta i mieści się w jego sytuacji oraz w uprawnieniach osób, które je podejmą? Przy niepewności bezpieczniej zapisać „nie ustalono” i przekazać konkretny problem niż przedstawiać kompletną, ale fikcyjną historię.
+
 ## Materiały audiowizualne i źródła internetowe
 
-Zwolnij tempo spotkania na podstawie potrzeb pacjenta, nie na podstawie liczby ekranów kursu. Na początek wykorzystaj oficjalną instrukcję 4AT i treść zaleceń NICE 1.6 jako równoważne dla stacji zadanie czytelnicze: wskaż różnicę między identyfikacją wskaźników, oceną narzędziową i rozpoznaniem. Nie kopiuj formularza i nie używaj zmodyfikowanej punktacji. Lista zweryfikowanych multimediów jest rozwijana osobno w tym rozdziale.
+Sprawdzenie odnośników: **4 grudnia 2026 r.** Dla nagrań potwierdzono bezpośredni adres, tytuł i kanał z metadanych. Nie potwierdzono odtwarzania, ścieżek dźwiękowych, napisów ani praw do ponownego użycia; plików i transkrypcji nie kopiowano. Podano równoważne zadania tekstowe zamiast obowiązku oglądania. Dla źródeł tekstowych „napisy” nie mają zastosowania, a dostępność pliku nie oznacza uprawnienia do jego adaptacji.
+
+| Materiał, wydawca i platforma | Język i użyteczność | Ograniczenia i zadanie równoważne |
+|---|---|---|
+| [4AT Rapid Delirium Assessment Tool Explained](https://www.youtube.com/watch?v=ncbgH_Pnkqk), Think Delirium, YouTube, film wskazany na stronie autorów 4AT | Tytuł i strona anglojęzyczne; materiał wprowadzający do obszarów narzędzia, nie wytyczna postępowania | Nie przenoś punktacji i tez z demonstracji na ICU. Zamiast filmu porównaj [polską kartę autorów](https://www.the4at.com/4at-polskie) z [ich przewodnikiem](https://www.the4at.com/userguide) i nazwij jedną barierę wykonania |
+| [Udar mózgu: zmniejsz ryzyko zgonu lub niesprawności](https://www.youtube.com/watch?v=Oc0WA3wn0xQ), Akademia NFZ, YouTube, 25.10.2022 | Polski opis i tytuł; rozmowa edukacyjna z lekarką neurologii, o identyfikacji objawów i właściwej reakcji | Film popularnonaukowy, nie protokół badania. Zadanie tekstowe: przeczytaj [Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar) i rozdziel sygnał wymagający pomocy od informacji o ryzyku |
+| [Measuring Orthostatic Blood Pressure](https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-MeasuringBP-508.pdf), Centers for Disease Control and Prevention, karta PDF | Angielski; oficjalna karta amerykańskiego przesiewu dla starszych dorosłych | Odtwórz z tekstu trzy punkty pomiaru i sposób zapisu braku odczytu. Nie traktuj karty jako polskiej procedury dla wszystkich grup |
+| [Przykładowe zastosowania 4AT](https://www.the4at.com/4atcases), autorzy The 4AT, strona WWW | Angielski; opisy autorów do zestawienia różnic między warunkami badania | Nie przeklejaj scenariuszy i nie traktuj ich jako badań trafności; rozdziel, która informacja pochodzi od obserwatora, a która od innej osoby |
+| [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke), Pacjent.gov.pl, strona WWW | Polski; oficjalna informacja o nagłych zagrożeniach i numerach 112/999 | Nie zastępuje instrukcji placówki ani decyzji dyspozytora. Zadanie: zapisz, które informacje o czasie są pewne i wskaż, czego nie trzeba testować przed uruchomieniem pomocy |
 
 ## Bibliografia
 
