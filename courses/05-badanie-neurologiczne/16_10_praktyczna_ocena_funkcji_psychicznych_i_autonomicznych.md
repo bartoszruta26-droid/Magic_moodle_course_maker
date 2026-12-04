@@ -252,6 +252,8 @@ Dwie osoby zgłaszają wyciekanie moczu. Pierwsza ma trudność z dotarciem do �
 | Ocena funkcjonalna | Opisuje potrzebę i barierę osobno od podejrzenia klinicznego | Automatycznie utożsamia ograniczenie z chorobą neurologiczną |
 | Przekazanie | Odbiorca może odtworzyć czas, powód i oczekiwany następny krok | Narracja spójna językowo, ale nie zawiera najważniejszej zmiany |
 
+**Pytania kontrolne:** [14 pytań GIFT z informacją zwrotną](question-bank/16_10.gift). Pytania dotyczą wyłącznie powyższych scenariuszy dydaktycznych i interpretacji zapisanych danych; nie stanowią testu samodzielnych uprawnień klinicznych.
+
 ## 16.10.13. Czytaj dowody na poziomie pytania, na które odpowiadają
 
 Dwie pomyłki są częste. Pierwsza polega na potraktowaniu badania trafności jako algorytmu postępowania. Druga na traktowaniu filmu demonstrującego jedno narzędzie tak, jakby potwierdzał jego trafność lub nadawał uprawnienie do użycia. W przypadku majaczenia czułość odnosi się do odsetka wykrytych osób z zaburzeniem według określonej metody odniesienia; swoistość odnosi się do osób bez zaburzenia w tej samej ocenie. Żadna z tych liczb nie mówi indywidualnie, jak bardzo prawdopodobne jest zaburzenie po uzyskaniu wyniku w innej placówce bez znajomości danych wyjściowych i metody.⁵
@@ -289,8 +291,8 @@ Sprawdzenie odnośników: **4 grudnia 2026 r.** Dla nagrań potwierdzono bezpoś
 4. The 4AT. 4AT Polski (Polish) i Clinical User Guide [Internet]. [dostęp 4 grudnia 2026]. [Polska wersja](https://www.the4at.com/4at-polskie); [instrukcja autorów](https://www.the4at.com/userguide).
 5. Tieges Z, MacLullich AMJ, Anand A, Brookes C, Cassarino M, O'Connor M, et al. Diagnostic accuracy of the 4AT for delirium detection in older adults: systematic review and meta-analysis. Age Ageing. 2021;50(3):733–743. doi:10.1093/ageing/afaa224. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33951145/).
 
-6. Juraschek SP, Biaggioni I, et al. Orthostatic Hypotension in Adults With Hypertension: A Scientific Statement From the American Heart Association. Hypertension. 2024;81(3). doi:10.1161/HYP.0000000000000236. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38205630/); [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/).
-7. Wieling W, Kaufmann H, Claydon VE, et al. Diagnosis and treatment of orthostatic hypotension. Lancet Neurol. 2022;21(8):735–746. doi:10.1016/S1474-4422(22)00169-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35841911/).
+6. Juraschek SP, Cortez MM, Flack JM, Ghazi L, Kenny RA, Rahman M, et al. Orthostatic Hypotension in Adults With Hypertension: A Scientific Statement From the American Heart Association. Hypertension. 2024;81(3):e16–e30. doi:10.1161/HYP.0000000000000236. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38205630/); [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/).
+7. Wieling W, Kaufmann H, Claydon VE, van Wijnen VK, Harms MPM, Juraschek SP, et al. Diagnosis and treatment of orthostatic hypotension. Lancet Neurol. 2022;21(8):735–746. doi:10.1016/S1474-4422(22)00169-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35841911/).
 8. Centers for Disease Control and Prevention. STEADI: Measuring Orthostatic Blood Pressure [Internet]. 2017 [dostęp 4 grudnia 2026]. [Karta pomiaru w PDF](https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-MeasuringBP-508.pdf).
 9. National Institute for Health and Care Excellence. Urinary incontinence in neurological disease: assessment and management. CG148 [Internet]. [dostęp 4 grudnia 2026]. [Zalecenia](https://www.nice.org.uk/guidance/cg148/chapter/Recommendations).
 10. Fowler CJ, Griffiths D, de Groat WC. The neural control of micturition. Nat Rev Neurosci. 2008;9(6):453–466. doi:10.1038/nrn2401. [Publikacja](https://doi.org/10.1038/nrn2401).

@@ -1,0 +1,85 @@
+// Lekcja 16.10. Jednokrotny wybór z informacją zwrotną. Kodowanie UTF-8. Przypadki fikcyjne.
+
+::NEURO_16_10_01 Fluktuacja::Pacjent dziś raz odpowiada sprawnie, a raz nie utrzymuje kontaktu. Co najlepiej opisuje sytuację? {
+~Poprawna odpowiedź później wyklucza ostrą zmianę.
+=Obie obserwacje z czasami, stan wyjściowy i źródło danych z wyraźnym opisem zmiany.#Wahania są częścią opisu. Prawidłowa odpowiedź w jednej chwili nie wyjaśnia wcześniejszego pogorszenia.
+~Uśredniony stopień współpracy bez opisu warunków.
+}
+
+::NEURO_16_10_02 OIT::CG103 dotyczy oceny wskaźników majaczenia na intensywnej terapii. Jakie narzędzia wskazuje NICE zamiast 4AT? {
+~Wyłącznie 4AT.
+~Próbę ortostatyczną lub próbę chodu.
+=CAM-ICU lub ICDSC, w ramach miejscowej procedury.#Wybór zależy od środowiska. Wynik skali nie zastępuje rozpoznania.
+}
+
+::NEURO_16_10_03 Aparat słuchowy::Bez aparatu pacjent nie słyszy polecenia. Jaki zapis jest właściwy? {
+=Wyniku niewykonanej próby nie interpretowano, odnotowano barierę słuchu.#Brak dostępu do polecenia ogranicza interpretację i porównywalność.
+~Brak odpowiedzi to pewne rozpoznanie zaburzenia uwagi.
+~Wynik wykonanej próby uznano za prawidłowy.
+}
+
+::NEURO_16_10_04 Tryb pomocy::Nagle pojawia się asymetria twarzy i nowa trudność mówienia. Co ma pierwszeństwo? {
+~Ukończenie 4AT przed zgłoszeniem.
+~Powtórne wstanie w celu potwierdzenia towarzyszących objawów.
+=Uruchomienie właściwej pomocy przy podejrzeniu udaru, bez odkładania na koniec badania.#Ostra zmiana ogniskowa nie czeka na wynik dodatkowych prób.
+}
+
+::NEURO_16_10_05 Porównanie odczytów::Leżąc odczytano 132/78, po 1 minucie 108/72, a po 3 minutach 110/71 mm Hg. Ile wynosi spadek ciśnienia skurczowego w trzeciej minucie względem leżenia? {
+~2 mm Hg.
+~24 mm Hg.
+=22 mm Hg.#Punkt odniesienia to 132 mm Hg leżąc. Odejmij 110 od 132.
+}
+
+::NEURO_16_10_06 Przerwana pionizacja::Pojawiły się objawy i przerwano próbę bez odczytu stojąc. Co zapisać? {
+~0 mm Hg w miejscu braku odczytu.
+=Objawy, czas i przyczynę przerwania oraz brak wyniku stojąc.#Brak pomiaru to nie liczba ani wynik ujemny.
+~Ujemna próba ortostatyczna, bo nie wykazano spadku.
+}
+
+::NEURO_16_10_07 Rozkurczowe::W porównywalnym pomiarze fikcyjna wartość rozkurczowa w pionie spada o 11 mm Hg, a skurczowa o 12. Jak opisać ten wynik? {
+=Podaj obie różnice i czasy. Kryterium rozkurczowe może być istotne niezależnie od skurczowego.#Klasyczne kryterium ciśnieniowe odnosi się do skurczowego lub rozkurczowego, z uwzględnieniem czasu i utrzymania spadku.
+~Uznaj wynik za normalny, gdy skurczowe spadło o mniej niż 20 mm Hg.
+~Z samej różnicy rozpoznaj konkretną chorobę neurodegeneracyjną.
+}
+
+::NEURO_16_10_08 Punkt odniesienia::Próbę rozpoczęto z siedzenia. Jak porównać ją z poprzednim protokołem leżenie–stanie? {
+~Obie są równoważne bez względu na odpoczynek.
+=Zapisz inną pozycję i nie utożsamiaj protokołów automatycznie.#Pozycja początkowa i sposób wykonywania próby należą do danych.
+~Wpisz leżenie, żeby poprzedni pomiar pozostawał porównywalny.
+}
+
+::NEURO_16_10_09 Objawy w pierwszych sekundach::Dolegliwość pojawiła się tuż po wstaniu, ale w pierwszej i trzeciej minucie dostępne wartości nie wykazały progowego spadku. Co z tego wynika? {
+~Znamy dokładne ciśnienie w chwili objawu.
+=Znamy późniejsze wartości, ale nie odtworzyliśmy ciśnienia podczas krótkiego objawu.#Zapisuj różnicę między momentem objawu a czasem odczytu.
+~Można na podstawie tych odczytów wykluczyć wszystkie przyczyny.
+}
+
+::NEURO_16_10_10 Nowe objawy pęcherza::Silny ból lędźwiowy promieniuje do nogi i tej samej doby pacjent zauważa nową zmianę czucia krocza. Czego wymaga taka kombinacja według NG127? {
+=Natychmiastowej oceny stosownie do lokalnej ścieżki.#Nie opóźniaj oceny alarmu do czasu wystąpienia pełnego zestawu objawów.
+~Oczekiwania na nietrzymanie moczu, zanim się to zgłosi.
+~Uznania, że skoro nie wykonano badania dodatkowego, można wykluczyć problem.
+}
+
+::NEURO_16_10_11 Brak kaszlu::Po ostrym udarze osoba rozmawia i nie kaszle, nie ma potwierdzonego wyniku przesiewu. Co można wnioskować? {
+~Rozmowa potwierdza bezpieczne połykanie.
+~Brak kaszlu wyklucza aspirację.
+=Ani rozmowa, ani brak kaszlu nie zastępują przesiewu przez kompetentną osobę.#Nie prowokuj próby z płynem, aby uzyskać własne potwierdzenie.
+}
+
+::NEURO_16_10_12 Udział i środowisko::Pacjent zgłasza, że ma trudność z dotarciem do toalety ze względu na próg i brak pomocy. Jak użyć perspektywy ICF? {
+=Odnotuj trudność czynności i bariery środowiskowe, bez automatycznego rozpoznania zaburzenia zwieraczy.#Opis funkcji, czynności i środowiska nie rozstrzyga etiologii.
+~Wyłącznie z opisu bariery ustal dokładny poziom uszkodzenia.
+~Każdą trudność w dostępie uznaj za potwierdzenie zatrzymania moczu.
+}
+
+::NEURO_16_10_13 Kliniczna decyzja::Co odróżnia dodatni sygnał w 4AT od rozpoznania klinicznego? {
+~Wynik 4AT sam rozstrzyga przyczynę zmiany.
+~Wynik automatycznie pozwala odstąpić od dalszej oceny.
+=Wynik uzasadnia właściwą ocenę kliniczną z uwzględnieniem ograniczeń i całej historii.#Narzędzie przesiewowe nie jest rozpoznaniem, niezależnie od szybkości uzyskania wyniku.
+}
+
+::NEURO_16_10_14 Przekazanie::Wiesz tylko, że osobę ostatnio widziano w jej zwykłym stanie o 09:00 i że nowe objawy zauważono o 11:30. Jak opisać czas? {
+~Początek na pewno o 11:30.
+=Podaj oddzielnie ostatni znany zwykły stan i chwilę zauważenia, początek nieustalony.#Moment zauważenia i początek to nie ta sama informacja.
+~Początek o 10:15, średnia dwóch godzin.
+}
