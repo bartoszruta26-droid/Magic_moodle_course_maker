@@ -188,8 +188,8 @@
 - **1.9.** Medycyna spersonalizowana — [50 podrozdziałów, pogłębienie i recenzja otwarte](1_9_medycyna_spersonalizowana.md)
 - **1.10.** Medycyna holistyczna — [50 podrozdziałów, 9. przebieg redakcyjny obejmuje audyt; recenzja kliniczna otwarta](1_10_medycyna_holistyczna.md)
 - **1.11.** Medycyna rodzinna i środowiskowa — do opracowania
-- **1.12.** Medycyna społeczna — do opracowania
-- **1.13.** Medycyna stylu życia — do opracowania
+- **1.12.** [Medycyna społeczna](1_12_medycyna_spoleczna.md) — istnieje 50 numerowanych podrozdziałów; ocena merytoryczna nie wynika z licznika
+- **1.13.** [Medycyna stylu życia](1_13_medycyna_stylu_zycia.md) — w opracowaniu
 - **1.14.** Medycyna humanitarna — do opracowania
 - **1.15.** Medycyna charytatywno-opiekuńcza — do opracowania
 - **1.16.** Medycyna duchowa i opieka duszpasterska — do opracowania
