@@ -103,6 +103,8 @@ Nazwa potoczna „lek na tarczycę” nie wystarcza do rozpoznania grupy. W ćwi
 | Jaki jest cel porównania? | Rozpoznać ideę uzupełniania niedoboru w opisie tego zastosowania. | Rozpoznać ograniczanie wytwarzania, a nie dostarczanie hormonu. |
 | Czego nie rozstrzyga? | Czy dany produkt, jego moc lub plan monitorowania odpowiada konkretnej sytuacji. | Czy w konkretnym przypadku przyczyną jest zwiększona synteza, ani jak powinien postąpić zespół. |
 
+![Dwa mechanizmy. Lewotyroksyna to syntetyczny T4. Tiamazol hamuje syntezę nowych hormonów tarczycy. Porównanie nie jest wskazówką doboru leku.](materialy/8_2_mechanizmy_tarczycowe.svg)
+
 Polskie ChPL [6,7] służą tu wyłącznie do odczytu mechanizmu i identyfikacji przykładu. Brytyjskie wytyczne NICE NG145 omawiają leczenie pierwotnej niedoczynności w innej sekcji niż postępowanie w nadczynności [8]. Taki podział pomaga dobrać pytanie do źródła, ale nie jest polską procedurą ani instrukcją wyboru produktu. Nie ustalaj typu choroby na podstawie samej nazwy leku, jednego wyniku ani listy leków bez kontekstu.
 
 | Kod | Fikcyjna sytuacja | Co można stwierdzić | Następny krok w ćwiczeniu |
