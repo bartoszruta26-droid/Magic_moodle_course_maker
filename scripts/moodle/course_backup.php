@@ -60,10 +60,14 @@ if ($profile === 'compact') {
         if ($cm->modname !== 'resource') {
             cli_error('Large embedded or non-Resource media in CM ' . $cm->id . '; compact backup stopped.');
         }
-        $excluded[$cm->id] = ['cmid' => $cm->id, 'name' => $cm->name,
-            'files' => array_map(function($f) {
-                return ['filename' => $f->filename, 'bytes' => (int)$f->filesize, 'sha1' => $f->contenthash];
-            }, $files)];
+        // The entire Resource is omitted, so record all content files, not just large ones.
+        $allfiles = get_file_storage()->get_area_files(context_module::instance($cm->id)->id,
+            'mod_resource', 'content', 0, 'filepath, filename', false);
+        $excluded[$cm->id] = ['cmid' => $cm->id, 'name' => $cm->name, 'section' => (int)$cm->sectionnum,
+            'files' => array_values(array_map(function($f) {
+                return ['filename' => $f->get_filename(), 'filepath' => $f->get_filepath(),
+                    'bytes' => (int)$f->get_filesize(), 'sha1' => $f->get_contenthash()];
+            }, $allfiles))];
     }
 }
 if (!mkdir($destination, 0700)) { cli_error('Cannot reserve destination directory.'); }

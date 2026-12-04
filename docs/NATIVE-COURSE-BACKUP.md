@@ -9,3 +9,5 @@ python -m magic_moodle.backup_inspect /private/new/compact
 ```
 
 IDs/paths are examples. A native archive and SHA-256 manifest are created; inspect before use. Native metadata and file list are checked without extraction. A compact archive is intentionally incomplete and needs excluded original resources separately for full recovery. Restore verification remains separate. GitHub CI uses only disposable synthetic courses. No REST function for native backup is assumed, and no server addon installation is requested.
+
+Compact manifest records the section number and every file in an omitted Resource content area, including smaller companion files. This is a recovery inventory, not an automatic restore of the omitted activity or its settings.
