@@ -116,6 +116,23 @@ class create_activity extends \external_api {
                     }
                 }
             }
+            // Legacy name matching is permitted only for one unambiguous module.
+            // Check under the same lock as the write, before touching any record.
+            if ($guard === null) {
+                $matches = 0;
+                foreach ($modinfo->get_cms() as $candidate) {
+                    if (empty($candidate->deletioninprogress)
+                            && $candidate->modname === $params['modname']
+                            && (int)$candidate->sectionnum === (int)$params['sectionnum']
+                            && ($candidate->name === $params['name']
+                                || ($params['idnumber'] !== '' && $candidate->idnumber === $params['idnumber']))) {
+                        $matches++;
+                    }
+                }
+                if ($matches > 1) {
+                    throw new invalid_parameter_exception('Ambiguous activity identity; reconcile existing modules before publishing.');
+                }
+            }
             foreach ($modinfo->get_cms() as $existing) {
                 if (($guard === null || (int)$existing->id === $guard['cmid'])
                         && empty($existing->deletioninprogress)

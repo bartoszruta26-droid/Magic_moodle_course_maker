@@ -403,6 +403,18 @@ final class local_magicmoodle_sync_external_test extends advanced_testcase {
         $after = json_decode(\local_magicmoodle\external\course_snapshot::execute($course->id)['snapshot'], true);
         $this->assertSame('<p>Second</p>', $after['activities'][0]['html']);
         $this->assertNotSame($before['revision'], $after['activities'][0]['revision']);
+        try {
+            \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode([
+                'action' => 'edit-basic', 'cmid' => $created['cmid'], 'revision' => $before['revision'],
+                'html' => '<p>Stale overwrite</p>',
+            ]));
+            $this->fail('A second writer with the old revision must not overwrite the first writer.');
+        } catch (\invalid_parameter_exception $e) {
+            $this->assertStringContainsString('revision', $e->getMessage());
+        }
+        $latest = json_decode(\local_magicmoodle\external\course_snapshot::execute($course->id)['snapshot'], true);
+        $this->assertSame('<p>Second</p>', $latest['activities'][0]['html']);
+        $this->assertSame($after['activities'][0]['revision'], $latest['activities'][0]['revision']);
         $this->expectException(\invalid_parameter_exception::class);
         \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode($add));
     }
@@ -545,5 +557,31 @@ final class local_magicmoodle_sync_external_test extends advanced_testcase {
         $this->assertSame(2, $DB->count_records('book_chapters', ['bookid' => $first['instanceid']]));
         $this->assertEquals(1, $DB->get_field('book_chapters', 'pagenum', ['id' => $old['stable-b']]));
         $this->assertEquals(2, $DB->get_field('book_chapters', 'pagenum', ['id' => $old['stable-a']]));
+    }
+
+    public function test_legacy_page_idnumber_migration_and_ambiguous_match(): void {
+        global $DB;
+        $course = $this->create_sync_course();
+        $api = \local_magicmoodle\external\create_activity::class;
+        $first = $api::execute($course->id, 1, 'page', 'Legacy page', '<p>Legacy</p>');
+        $migrated = $api::execute($course->id, 1, 'page', 'Legacy page', '<p>Migrated</p>', '', 'mm-migrated');
+        $this->assertSame($first['cmid'], $migrated['cmid']);
+        $this->assertSame($first['instanceid'], $migrated['instanceid']);
+        $this->assertSame('mm-migrated', $DB->get_field('course_modules', 'idnumber', ['id' => $first['cmid']]));
+        $renamed = $api::execute($course->id, 1, 'page', 'Renamed page', '<p>Renamed</p>', '', 'mm-migrated');
+        $this->assertSame($first['cmid'], $renamed['cmid']);
+        $this->getDataGenerator()->create_module('page', [
+            'course' => $course->id, 'section' => 1, 'name' => 'Renamed page',
+            'content' => '<p>Other page</p>', 'contentformat' => FORMAT_HTML,
+        ]);
+        rebuild_course_cache($course->id, true);
+        try {
+            $api::execute($course->id, 1, 'page', 'Renamed page', '<p>Must not overwrite</p>', '', 'mm-migrated');
+            $this->fail('Ambiguous legacy name must not select an arbitrary activity.');
+        } catch (\invalid_parameter_exception $e) {
+            $this->assertStringContainsString('Ambiguous activity identity', $e->getMessage());
+        }
+        $this->assertSame('<p>Renamed</p>', $DB->get_field('page', 'content', ['id' => $first['instanceid']]));
+        $this->assertSame(2, $DB->count_records('page', ['course' => $course->id]));
     }
 }
