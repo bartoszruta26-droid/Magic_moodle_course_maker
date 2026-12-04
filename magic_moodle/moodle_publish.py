@@ -213,6 +213,21 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
     payload = _course_payload(course, category_id)
     activities: list[dict[str, Any]] = []
     warnings: list[str] = []
+    if course.metadata.get("metadata", {}).get("source_format") == "markdown-outline":
+        report_path = course.root / "import-report.json"
+        try:
+            if report_path.is_symlink() or report_path.stat().st_size > 10 * 1024 * 1024:
+                raise ValueError("unsafe import report")
+            report = json.loads(report_path.read_text(encoding="utf-8"))
+            if not isinstance(report, dict) or not isinstance(report.get("missing_topics"), list):
+                raise ValueError("invalid import report")
+            if report["missing_topics"]:
+                warnings.append(f"Import Markdown: brak {len(report['missing_topics'])} tematów; uzupełnij źródła i ponów import.")
+            assets = report.get("assets", {})
+            if assets.get("missing") or assets.get("rejected"):
+                warnings.append("Import Markdown: nierozwiązane zasoby lokalne; sprawdź import-report.json.")
+        except (OSError, ValueError, TypeError, AttributeError):
+            warnings.append("Import Markdown: brak poprawnego import-report.json; nie można potwierdzić kompletności.")
     for section_index, section in enumerate(course.sections):
         for activity in section.activities:
             if activity.kind not in {"page", "label", "url", "book", "quiz", "assignment", "file", "glossary"}:

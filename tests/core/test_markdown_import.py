@@ -98,3 +98,17 @@ def test_import_copies_local_assets_and_rewrites_references(tmp_path):
     )
     assert asset.read_bytes() == b"PNGDATA"
     assert report["assets"]["copied"] == 1
+
+
+def test_imported_course_is_hidden_and_missing_topics_block_publish(tmp_path):
+    from magic_moodle.moodle_publish import build_publish_plan, publish_course
+    from magic_moodle.moodle_api import MoodleAPIError
+
+    destination = tmp_path / "draft"
+    import_markdown_course(_source_tree(tmp_path), destination)
+    course = load_course(destination)
+    plan = build_publish_plan(course, 2)
+    assert plan.course["visible"] == 0
+    assert any("brak 1 tematów" in warning for warning in plan.warnings)
+    with pytest.raises(MoodleAPIError, match="Publikacja zatrzymana"):
+        publish_course(None, course, 2, dry_run=True)

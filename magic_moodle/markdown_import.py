@@ -409,7 +409,7 @@ def import_markdown_course(
         "course": {
             "full_name": course_title,
             "short_name": course_short,
-            "visible": 1,
+            "visible": 0,
             "format": "topics",
             "lang": "pl",
         },
