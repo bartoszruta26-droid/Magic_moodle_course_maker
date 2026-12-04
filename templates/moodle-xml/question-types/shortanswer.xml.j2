@@ -1,0 +1,1 @@
+<question type="shortanswer"><name><text>{{ name | e }}</text></name><questiontext format="html"><text>{{ text | e }}</text></questiontext><usecase>0</usecase>{% for a in answers %}<answer fraction="{{ a.fraction }}" format="plain_text"><text>{{ a.text | e }}</text></answer>{% endfor %}</question>
