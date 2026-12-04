@@ -51,3 +51,10 @@ Nie potwierdzono licencji na ponowne użycie nagrań. Niczego nie kopiowano ani 
 | KAT-01-12-A06 | [Test zmiany kontaktu](../assets/01_12_test_zmiany_kontaktu.svg) | Autorski SVG z równoważnym tekstem, wyrenderowany w Inkscape. Nie zawiera danych dziecka ani rzeczywistych adresów kontaktowych. |
 | KAT-02-02-M05 / M06 | [Audiencja 21 stycznia](https://www.youtube.com/watch?v=p2eg8Z9-v2k) i [audiencja 4 lutego](https://www.youtube.com/watch?v=sVh_k4D4ECU), Vatican News | Dwie odrębne publikacje. Odczyt tytułów i wydawcy z oEmbed; bez potwierdzenia odtwarzania, napisów, języka ścieżki i licencji. Polskie teksty Stolicy Apostolskiej podano w § 16 jako równoważne dla zadań, nie jako pełne transkrypcje wydarzeń. |
 | KAT-02-02-CSV01 | [Karta porównania kanonu](../assets/02_02_karta_porownania_kanonu.csv) | Sześć autorskich wierszy zestawia dwa źródła i granice wnioskowania. Nie jest nagraniem. |
+
+### Kontrola cyklu 03:30 czasu polskiego, 4 grudnia 2026 r.
+
+| ID i lekcja | Materiał | Zweryfikowany zakres |
+|---|---|---|
+| KAT-02-03-M01 | [Audiencja 11 lutego](https://www.youtube.com/watch?v=UUk_6q7DgzY) · Vatican News, YouTube oraz [polska publikacja](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260211-udienza-generale.html) | Odczyt tytułu i kanału w oEmbed, odczyt polskiego tekstu. To inna audiencja niż dotychczasowe trzy w 2.2. Brak potwierdzenia odtwarzania, napisów, ścieżki i licencji; zadanie wykonalne na tekście. |
+| KAT-02-03-A01 | [Trzy pytania o źródło](../assets/02_03_trzy_pytania_o_zrodlo.svg) | Autorski SVG z opisem alternatywnym i równoważnym tekstem, render w Inkscape. Nie liczyć jako film. |
