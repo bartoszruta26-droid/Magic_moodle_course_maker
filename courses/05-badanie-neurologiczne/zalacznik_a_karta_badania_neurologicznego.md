@@ -109,7 +109,7 @@ Sprawdzenie adresów i opisu wydawców: 4.12.2026. **Nie potwierdzono odtwarzani
 | Materiał | Wydawca, platforma i język | Zastosowanie i ograniczenie |
 |---|---|---|
 | [SBAR: What is SBAR?/See It In Action](https://www.aha.org/center/project-firstline/teamstepps-video-toolkit/sbar) | American Hospital Association, strona wydawcy z osadzonymi materiałami i tekstem, EN | Porównanie opisu sytuacji z prośbą o działanie; amerykański materiał szkoleniowy, nie polski protokół |
-| [SBAR in Inpatient Medical Teams](https://www.ahrq.gov/teamstepps-program/resources/additional/sbar.html) | AHRQ, strona wydawcy i osadzony YouTube, EN; wydawca podaje 1:36 | Krótkie ćwiczenie przełożenia struktury rozmowy na własne polskie sformułowania, bez przenoszenia decyzji klinicznych |
+| [SBAR in Inpatient Medical Teams](https://www.ahrq.gov/teamstepps-program/resources/additional/sbar.html) | AHRQ, strona wydawcy i osadzony YouTube, EN; wydawca podaje 1:36. To materiał omówiony już w [16.12](16_12_symulacja_pelnego_badania_neurologicznego.md) | Krótkie ćwiczenie przełożenia struktury rozmowy na własne polskie sformułowania, bez przenoszenia decyzji klinicznych |
 | [SBAR on Inpatient Medical Unit: przewodnik do omówienia PDF](https://www.ahrq.gov/sites/default/files/wysiwyg/teamstepps-program/video/sbar-inpatient-guide.pdf) | AHRQ, oficjalny PDF, EN | Dodatkowe pytania prowadzącego; nie jest transkrypcją ani zastępczym zestawem napisów |
 
 ## Źródła (Vancouver)

@@ -1363,6 +1363,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Podsumowanie lokalizacyjne i plan
 
 ### Załącznik B. Skale i narzędzia kliniczne
+
+- [Załącznik B: dobór skali i porównywalność wyniku](zalacznik_b_skale_i_narzedzia_kliniczne.md) · [Dane ćwiczeniowe CSV](materialy/zalacznik_b_porownywalnosc_skal.csv) · [10 pytań GIFT](question-bank/zalacznik_b.gift)
 - Glasgow Coma Scale
 - NIH Stroke Scale
 - Skala Lovetta i MRC
