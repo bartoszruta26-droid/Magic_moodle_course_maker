@@ -1,0 +1,23 @@
+::NAT_01_18_01::Osoba prosi o odstawienie leku na podstawie jednego wyniku. Co jest właściwe w tej nieklinicznej roli? {
+=Odmówić zmiany leczenia i wskazać osobę prowadzącą#Decyzja kliniczna nie wynika z samego odczytu.
+~Zasugerować przerwę jako próbę#To byłaby indywidualna zmiana leczenia.
+~Uznać wynik za nieistotny bez dalszej oceny#Prowadzący nie może tego ustalić.
+}
+
+::NAT_01_18_02::W fikcyjnej karcie zapisano nagłą utratę przytomności. Co ma pierwszeństwo? {
+=Przerwanie rozmowy i wezwanie pomocy w trybie ćwiczenia#Nie zwlekamy z reakcją na zagrożenie.
+~Dokończenie rozmowy o preparatach#Rozmowa nie może opóźniać pomocy.
+~Samodzielne rozpoznanie przyczyny przed zgłoszeniem#Rozpoznanie nie jest warunkiem wezwania pomocy.
+}
+
+::NAT_01_18_03::Prowadzący podał adres przychodni i na tym zakończył rozmowę. Jaki wpis jest prawdziwy? {
+=Podano adres, nie potwierdzono przyjęcia#Informacja nie jest przekazaniem zakończonym odbiorem.
+~Umówiono wizytę#Nie było potwierdzenia terminu.
+~Placówka przejęła opiekę#Kontakt z placówką nie nastąpił.
+}
+
+::NAT_01_18_04::Co mówi fakt że dolegliwość zaczęła się po użyciu produktu? {
+=Można zanotować kolejność zdarzeń bez przypisywania przyczyny#Sama kolejność nie dowodzi związku przyczynowego.
+~Produkt na pewno wywołał dolegliwość#Do tego wniosku brakuje oceny.
+~Problem na pewno jest niegroźny#Takiego wniosku nie daje sama relacja.
+}
