@@ -150,11 +150,17 @@ CDC rozróżnia czas snu od jego jakości i przedstawia dziennik jako pomoc w up
 
 **Przypadek F: przesunięcie grafiku.** Osoba z pracą zmianową notuje krótsze przedziały odpoczynku po późnych dyżurach i wynik urządzenia oznaczony czerwonym kolorem. Prowadzący prosi o oddzielenie tego, co wiemy z relacji o grafiku, od algorytmicznego wyniku. Nie wypowiada się o przyczynie zmęczenia i nie diagnozuje zaburzenia. **Ocena:** uczestnik przedstawił co najmniej jedną obserwację, jej źródło, czego nie wie oraz pytanie do właściwej konsultacji.
 
+![Karta z trzema polami: obserwacja, brakujące dane i następny krok](media/1_13_trzy_pola_karty.svg)
+
+Wariant bez grafiki: „Według osoby wystąpiły trzy zapamiętane wybudzenia; rzeczywisty czas snu i przyczyna pozostają nieustalone; na konsultację przygotowujemy jedno pytanie”. Podobną kartę można wypełnić z relacją o aktywności, jeśli nazwie się źródło i nie porówna wprost niesprowadzalnych do siebie pomiarów.
+
 ## Materiały audiowizualne i źródła internetowe
+
+[NCEŻ, Talerz zdrowego żywienia – prosty sposób na to, jak odżywiać się zdrowo każdego dnia](https://www.youtube.com/watch?v=OFDPuf5n6Zw), polski kanał NCEŻ na YouTube, czas 1:34 według karty kanału, metadane sprawdzone 4.12.2026. Odtwarzanie, napisy i licencja niepotwierdzone. Materiał ogólny, nie program żywienia dla osoby z chorobą. **Zadanie:** wskaż jedno zdanie, które zapobiega potraktowaniu grafiki jako diety leczniczej, a potem odegraj przypadek D. Równoważna wersja bez odtwarzacza: [poradnik tekstowy NCEŻ](https://ncez.pzh.gov.pl/abc-zywienia-/zasady-zdrowego-zywienia/talerz-zdrowego-zywienia/) i polska instrukcja z §1.13.6.
 
 [AHRQ, Teach-Back Strategy: Video](https://www.ahrq.gov/patient-safety/reports/engage/interventions/teachback-video.html), prezentacja Kelly Smith dla amerykańskiej opieki podstawowej. Strona wydawcy zweryfikowana 4.12.2026; materiał w języku angielskim według prezentacji, [wersja YouTube osadzona przez AHRQ](https://www.youtube-nocookie.com/embed/n1TeXdMl3_I?rel=0&showinfo=0). Odtwarzanie, napisy i licencja niepotwierdzone. Alternatywa PL: odegraj przypadek C z §1.13.4, wykorzystując [opis metody AHRQ](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) jako źródło sprawdzenia i polską instrukcję jako treść ćwiczenia. Materiał nie określa polskich uprawnień klinicznych.
 
-[Samokontrola GIFT, 8 pytań](question-bank/1_13.gift). Nie jest to egzamin zawodowy.
+[Samokontrola GIFT, 14 pytań](question-bank/1_13.gift). Nie jest to egzamin zawodowy.
 
 ## Piśmiennictwo (Vancouver)
 

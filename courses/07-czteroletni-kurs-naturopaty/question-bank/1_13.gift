@@ -45,3 +45,39 @@
 ~Prowadzący wpisał dowolny cel bez konsultacji#Brakuje uzgodnienia i oceny warunków.
 ~Napisano, że każdemu ma poprawić się zdrowie#Cel wynikowy bez metody nie jest planem działania.
 }
+
+::NAT_01_13_09 Talerz i leczenie::Osoba pyta, czy ilustracja może zastąpić plan żywienia uzgodniony z zespołem opieki. Jaka odpowiedź mieści się w edukacji? {
+=Ilustracja służy rozmowie ogólnej, a zmianę indywidualnego planu trzeba omówić z zespołem opieki#Materiał nie zastępuje konsultacji w sprawie leczenia.
+~Tak, każdemu służy ten sam jadłospis#Ogólna grafika nie jest jadłospisem dla konkretnej osoby.
+~Tak, jeśli osoba kupi właściwy produkt#Zakup nie jest warunkiem edukacji.
+}
+
+::NAT_01_13_10 Dane z krokomierza::Co można poprawnie porównać między dziennikiem wybranych działań a krokomierzem innej osoby? {
+=Czy każda osoba mogła udokumentować własny uzgodniony krok#Nie utożsamiamy wyników dwóch różnych metod.
+~Dokładny wydatek energetyczny uczestników#Żaden z opisów sam nie ustala wydatku energetycznego.
+~Rozpoznanie problemu ruchowego u osoby z niższym wynikiem#Metoda nie pozwala na takie rozpoznanie.
+}
+
+::NAT_01_13_11 Dostosowanie::Co zrobić, jeśli budynek ma zamknięty podjazd, a formularz wymaga kroków? {
+=Usunąć barierę dostępu i zaoferować równoważny sposób raportowania czynności#Problemy organizacyjne wymagają działań organizatora.
+~Oceniać gotowość na podstawie braku udziału#Brak dostępu nie dowodzi braku gotowości.
+~Wymagać jednego modelu zegarka dla wszystkich#Zegarek nie usuwa bariery wejścia.
+}
+
+::NAT_01_13_12 Dziennik snu::Co wpisać, gdy osoba pamięta trzy wybudzenia, ale nie wie, ile spała? {
+=Opisać zapamiętane wybudzenia z podaniem źródła, a dokładny czas uznać za nieustalony#Nie znamy rzeczywistego czasu i nie diagnozujemy z jednego zdania.
+~Uznać czas w łóżku za dokładny czas snu#To wielkości różne.
+~Stwierdzić rozpoznanie bezsenności#Dziennik opisuje obserwacje, nie stawia rozpoznania.
+}
+
+::NAT_01_13_13 Trzy pola::Jakie pola rozdziela ćwiczeniowa karta rozmowy? {
+=Obserwację ze źródłem, niewiadomą i uzgodniony dalszy krok#Każde pole ma inną rolę i nie powinno być zastępowane diagnozą.
+~Obserwację, nazwę preparatu i dawkowanie#Zajęcia nie są doborem preparatów.
+~Pozycję w rankingu i automatyczną ocenę zdrowia#Nie porównujemy automatycznie uczestników ani ich stanu zdrowia.
+}
+
+::NAT_01_13_14 Grafika dostępna::Jaki jest dobry sposób udostępnienia ćwiczenia, gdy ktoś nie może obejrzeć filmu? {
+=Dać równoważny opis i to samo polecenie w tekście#Wersja bez odtwarzacza ma umożliwiać wykonanie zadania.
+~Obniżyć ocenę za brak odtworzenia#Format nie jest mierzoną kompetencją.
+~Wymagać logowania i nie dawać alternatywy#Nie rozwiązuje to bariery dostępu.
+}

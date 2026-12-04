@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="400" viewBox="0 0 780 400" role="img" aria-labelledby="title description" xml:lang="pl">
+<title id="title">Oddziel obserwację, ograniczenie i następny krok</title>
+<desc id="description">Trzy pola karty edukacyjnej: zapisz co i od kogo wiadomo; czego nie ustalono i nie diagnozuj; ustal następny krok w granicach roli. Przykład: osoba zgłasza trzy wybudzenia, nie znamy rzeczywistego czasu snu, przygotowujemy pytanie do konsultacji.</desc>
+<rect width="780" height="400" fill="#f3f8f6"/>
+<text x="35" y="46" font-family="sans-serif" font-size="24" font-weight="bold" fill="#17382e">Karta edukacyjna: trzy pola, nie diagnoza</text>
+<g fill="#e1efe9" stroke="#648c7c"><rect x="35" y="83" width="710" height="75" rx="8"/><rect x="35" y="176" width="710" height="75" rx="8"/><rect x="35" y="269" width="710" height="75" rx="8"/></g>
+<g font-family="sans-serif" font-size="19" font-weight="bold" fill="#17382e">
+<text x="53" y="112">1. Źródło i obserwacja</text><text x="53" y="205">2. Czego nie ustalono</text><text x="53" y="298">3. Następny krok</text>
+</g>
+<g font-family="sans-serif" font-size="16" fill="#24443a">
+<text x="53" y="137">Osoba zgłasza trzy zapamiętane wybudzenia.</text>
+<text x="53" y="230">Nie znamy rzeczywistego czasu snu, przyczyny ani rozpoznania.</text>
+<text x="53" y="323">Uzgadniamy jedno pytanie do konsultacji.</text>
+<text x="35" y="376">Przykład fikcyjny. Materiał do ćwiczenia rozmowy, nie do samodzielnej oceny zdrowia.</text>
+</g></svg>
