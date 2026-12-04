@@ -1,0 +1,29 @@
+::PUL_02_10_01 Porównanie::Osoba unika schodów i na kolejnej wizycie nie zgłasza duszności podczas wchodzenia. Jaki wniosek jest uzasadniony? {
+=Nie wiadomo, jak poradziłaby sobie teraz ze schodami#Brak próby nie jest poprawą wyniku.
+~Poprawiła się tolerancja wchodzenia#Tego zadania nie wykonano.
+~Nie występuje już żadna duszność#Opis dotyczy innego zakresu aktywności.
+}
+
+::PUL_02_10_02 Narzędzie::Której informacji dostarcza mMRC? {
+=Ograniczenia aktywności związane z dusznością#To miara określonej domeny funkcjonowania.
+~Rozpoznanie przyczyny duszności#Skala nie ustala przyczyny.
+~Wartość spirometrii#Skala nie mierzy przepływu powietrza.
+}
+
+::PUL_02_10_03 Źródło::Opiekun opisuje trudności, których osoba nie zweryfikowała. Jak zapisać tę informację? {
+=Jako relację opiekuna z określeniem sytuacji#Źródło jest częścią dowodu.
+~Jako samoocenę pacjenta#To inny informator.
+~Jako bezpośrednio zaobserwowany fakt#Nie obserwowano wykonania.
+}
+
+::PUL_02_10_04 Uczestnictwo::Osoba porusza się po domu, ale nie może dotrzeć na spotkania w budynku bez windy. Co zapisujesz osobno? {
+=Wykonanie czynności w domu, uczestnictwo poza domem i barierę budynku#To różne aspekty funkcjonowania.
+~Tylko stan płuc#Z opisu nie wynika stan płuc.
+~Tylko niezdolność do chodzenia#Opis potwierdza chodzenie w domu.
+}
+
+::PUL_02_10_05 Różne skale::Na kolejnej wizycie użyto innego narzędzia i innej wersji językowej. Jak potraktować różnicę liczb? {
+=Nie odliczać zmiany bez podstaw porównywalności#Najpierw trzeba wskazać różnice metody.
+~Odjąć wyniki, jeśli mają cyfry w podobnym zakresie#Podobne liczby nie oznaczają zgodności skali.
+~Uznać drugą liczbę za wynik pierwszego narzędzia#To byłoby przypisanie nieistniejącego pomiaru.
+}
