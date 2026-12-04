@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-04T10:41:29.412Z",
+  "lastUpdatedUtc": "2026-12-04T12:32:02.755Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "731f7dfed46c6f7dd9f2ae182954b0b69c81b4de",
+  "verifiedContentHead": "4be9761dfb741a6581d43579bbf1cb553c7ea31b",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.39.9-8",
     "budgetMinutes": 30,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "c329231d1a1ea4870bb2772e0312a95b74cbe836",
-    "baselineCi": "5/5 completed success at c329231 per 10:15 review",
+    "baseline": "d35a318ed841aaefba10085d288bec8b2abe0883",
+    "baselineCi": "5/5 success on previous exact HEAD d35a318",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
       "2.2": 10,
@@ -28,8 +28,8 @@
       "2.5": "Seven new items verified at publisher or by provider metadata: four YouTube (200 oEmbed), two Ascension podcast pages, one Vatican Radio with audio element. Three prior items remain. All with PL text alternatives. No playback/CC/reuse verified.",
       "2.6": "Vatican News xIV64KHQpuo and 3hNjfpskjOs: official metadata and parallel Press Office transcript, no playback, CC or reuse."
     },
-    "giftValidatedNew": 5,
-    "giftValidatedBankTotal": 125,
+    "giftValidatedNew": 3,
+    "giftValidatedBankTotal": 128,
     "htmlValidatedLessons": [
       "2.6"
     ],
@@ -69,25 +69,26 @@
         "state": "draft; media metadata target reached, playback and independent review and Moodle outstanding"
       },
       "2.6": {
-        "chars": 34325,
-        "beforeBibliography": 28737,
-        "tables": 9,
-        "mermaid": 1,
+        "chars": 42149,
+        "beforeBibliography": 35911,
+        "tables": 11,
+        "mermaid": 2,
         "svg": 2,
-        "gift": 17,
-        "references": 20,
+        "gift": 20,
+        "references": 22,
         "cases": 15,
+        "comparisonRecords": 3,
         "videos": 2,
-        "state": "draft; particular law workshop and new SVG reviewed locally; no Moodle or independent review"
+        "state": "draft; source scope and repeal workshop, Markdown HTML, CSV and GIFT verified locally; no Moodle or independent review"
       }
     },
-    "contentCi": "5/5 completed success at 731f7df (exact content SHA); some workflows do not target the katechesis Moodle course"
+    "contentCi": "not verified yet on this content HEAD; verify exact SHA separately"
   },
   "next": [
     {
       "id": "KAT-02-06-NEXT",
       "state": "READY",
-      "work": "Po ćwiczeniach F–O rozwiń merytoryczne rozróżnienia w 2.6, dodaj brakujące materiały audiowizualne tylko gdy trafne; nie duplikuj normy, karty ani osi czasu KEP. Rozdział roboczy nie osiągnął standardowej objętości. Recenzja i Moodle otwarte."
+      "work": "Uzupełnij 2.6 o rzeczywistą praktykę źródeł diecezjalnych i sprawdzone media bez duplikatów. Nie powtarzaj zakresu 11–13 i zmian 20–21. 20 pytań, nie zwiększać licznika. Rozdział roboczy nie osiągnął standardowej objętości. Recenzja i Moodle otwarte."
     },
     {
       "id": "KAT-02-05-MEDIA-PLAYBACK",
@@ -127,7 +128,8 @@
   ],
   "commits": [
     "410d5f44727c48ac7527ea0c73771a9a6e73854c",
-    "731f7dfed46c6f7dd9f2ae182954b0b69c81b4de"
+    "731f7dfed46c6f7dd9f2ae182954b0b69c81b4de",
+    "4be9761dfb741a6581d43579bbf1cb553c7ea31b"
   ],
   "references": [
     "course.md",
@@ -172,11 +174,12 @@
     "courses/kurs-katechetyczny/question-bank/02_05.gift": "c5d181a664d82550b17b6188b21b3a3e53da3d2e",
     "courses/kurs-katechetyczny/assets/02_05_fragment_do_moodle.html": "f041b4f7ff6c3b479d86a6790a4e56628beaeff0",
     "courses/kurs-katechetyczny/audit/02_05_proba_moodle.md": "f7dd2cdcf55353a16e75a8e9aa3c9f0831d28339",
-    "courses/kurs-katechetyczny/02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md": "217633a8be324876a630998772ae8e40a0ac44d6",
-    "courses/kurs-katechetyczny/question-bank/02_06.gift": "601e90b73fb91a34a832697fa0c10c1a2b8971a4",
+    "courses/kurs-katechetyczny/02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md": "3b427c5c767677a148abc86dab38beb1a19a0d7b",
+    "courses/kurs-katechetyczny/question-bank/02_06.gift": "62843b210d59fef555ababaa9cf21b1e6eafa825",
     "courses/kurs-katechetyczny/assets/02_06_karta_odczytu_normy.svg": "e1cd080ec380f35c612ced47b81b2b8e0c79f7f9",
     "courses/kurs-katechetyczny/assets/02_06_karta_sprawdzania_zrodel.csv": "25d54d63d42fc9cd02dc023183be896e18c96b94",
-    "courses/kurs-katechetyczny/assets/02_06_cztery_daty_dekretu_kep.svg": "80d516086251e4e4271f2d0eccf0692f83e9f004"
+    "courses/kurs-katechetyczny/assets/02_06_cztery_daty_dekretu_kep.svg": "80d516086251e4e4271f2d0eccf0692f83e9f004",
+    "courses/kurs-katechetyczny/assets/02_06_karta_zakresu_normy.csv": "b7a4c8383d5f791af96d4a8bd3d2176f03bc7656"
   },
-  "operationKey": "KAT-02-06-PARTICULAR-20261204T1030Z"
+  "operationKey": "KAT-02-06-SCOPE-CANON-20261204T1230Z"
 }
