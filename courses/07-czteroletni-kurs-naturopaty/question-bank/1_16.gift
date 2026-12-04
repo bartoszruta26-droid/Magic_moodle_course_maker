@@ -27,3 +27,21 @@
 ~Jako polskiej normy prawnej#Wytyczne NHS mają inną właściwość.
 ~Jako dowodu leczenia choroby praktyką duchową#Wytyczne opisują wsparcie, nie wykazują takiej skuteczności.
 }
+
+::NAT_01_16_06 Przekazanie::Czy prośba o rozmowę upoważnia do wysłania całej notatki? {
+=Nie. To odrębne działania i zakres trzeba ustalić osobno#Minimalizacja dotyczy konkretnego celu.
+~Tak. Rozmowa oznacza zgodę na dowolne użycie danych#Zgoda na rozmowę nie jest ogólnym upoważnieniem.
+~Tak. Jeśli odbiorca jest związany ze wspólnotą#Sama przynależność nie wyznacza uprawnień.
+}
+
+::NAT_01_16_07 Odbiór::Prośbę przekazano ale nie ma odpowiedzi. Co jest potwierdzone? {
+=Przekazanie bez potwierdzenia odbioru#Nie dopisuj terminu ani odbioru.
+~Umówiona wizyta#Brak dowodu uzgodnienia terminu.
+~Odmowa kontaktu przez odbiorcę#Brak odpowiedzi nie jest odmową.
+}
+
+::NAT_01_16_08 Nadmiar informacji::W notatce do przekazania jest opis zdrowia niepotrzebny do celu. Co zrobić w ćwiczeniu? {
+=Ograniczyć treść i sprawdzić właściwego odbiorcę#Oceniaj każde pole względem celu prośby.
+~Przekazać cały opis dla kompletności#Kompletna relacja nie musi być potrzebna do przekazania.
+~Zastąpić opis odgadniętą religią osoby#Nie przypisuj osobie przekonań.
+}

@@ -47,8 +47,31 @@ Alternatywa tekstowa: odmowa niczego nie ujmuje opiece. Zgoda na rozmowę pozwal
 | C. Osoba chce kontaktu z konkretną wspólnotą. | Potwierdź wybór, zapytaj o zgodę na przekazanie prośby i zastosuj ścieżkę placówki. | Przekazanie dokumentacji lub zorganizowanie wizyty z innej wspólnoty. |
 | D. Podczas rozmowy pojawia się nowy niepokojący objaw. | Przekaż informację właściwemu zespołowi zgodnie z procedurą, bez czekania na wizytę. | Przypisanie objawu przekonaniom lub odłożenie oceny klinicznej. |
 
+## 5. Co przekazać i jak odnotować wynik
+
+W odsłuchu rozmowy liczy się pełne zrozumienie osoby. W przekazaniu sprawy cel jest węższy: uprawniony odbiorca ma wiedzieć, czego dotyczy prośba i co należy zrobić dalej. Nie przenoś automatycznie całej rozmowy do notatki. RODO wymaga ograniczenia danych do celu i traktuje informacje ujawniające przekonania religijne lub światopoglądowe oraz dane o zdrowiu jako szczególne kategorie [4, art. 5 ust. 1 lit. c i art. 9]. Zaproszenie do rozmowy ani prośba o wizytę **nie jest samo w sobie zgodą na dowolne przekazanie danych**. W rzeczywistej opiece o podstawie, dostępności danych i kanale decyduje uprawniona placówka zgodnie z prawem i procedurą; kurs nie rozstrzyga tych kwestii za nią. Rzecznik Praw Pacjenta omawia odrębnie tajemnicę informacji uzyskanych przez osoby wykonujące zawód medyczny [5]. Te przepisy nie nadają uczestnikom kursu takich uprawnień.
+
+| Etap | Minimalny zapis w ćwiczeniu | Kontrola przed kolejnym krokiem |
+| --- | --- | --- |
+| Ustalenie | Osoba wyraziła konkretną prośbę, chce ją przemyśleć albo nie chce dalszego kontaktu. | Czy uzgodniono dokładnie, na czym ma polegać pomoc? |
+| Przekazanie | Cel prośby, rola właściwego odbiorcy i status przekazania. | Czy odbiorca i droga przekazania są potwierdzone? Czy każde dodatkowe pole jest potrzebne? |
+| Odbiór | „Przekazano, odbiór niepotwierdzony” albo aktualna informacja zwrotna. | Czy potwierdzenie dotyczy odebrania prośby, czy zaplanowania wizyty? To dwa różne fakty. |
+
+**Próba rozmowy:** odczytaj głośno notatkę, która mówi jedynie „Prośba o kontakt przekazana koordynatorowi; nie potwierdzono terminu”. Sprawdź, czy kolejna osoba rozumie, czego nie wolno obiecywać. Zmień ją, jeśli odbiorca nie jest ustalony, prośba nie została wysłana lub osoba nie chce kontynuować. Żadna z tych wersji nie służy do dokumentowania stanu zdrowia.
+
+| Kod | Fikcyjna sytuacja | Czynność lub zapis | Czego unikać |
+| --- | --- | --- | --- |
+| E | Osoba prosi tylko o kontakt z koordynatorem | Cel prośby i rola odbiorcy | Nie dodawaj diagnozy ani powodów osobistych |
+| F | Osoba zmienia zdanie przed przekazaniem | Prośby nie przekazano; dalszy kontakt według decyzji osoby | Nie wysyłaj wcześniejszego szkicu |
+| G | Wiadomość grupowa zawiera prośbę i cudze przekonania | Odrębnie ustal uprawniony kanał dla samej prośby | Nie przekazuj dalej całego wątku |
+| H | Wysłano prośbę właściwą drogą; brak potwierdzenia | Zapisz przekazano; odbiór niepotwierdzony | Nie zapisuj wizyty jako uzgodnionej |
+
+[Karta ćwiczeń E–H (CSV)](media/1_16_karta_przekazania_prosby.csv) nie jest wzorem formularza ani miejscem na rzeczywiste dane. W quizie i publicznych plikach używaj tylko sytuacji fikcyjnych.
+
 ## Piśmiennictwo
 
 1. World Health Organization. Palliative care [Internet; cyt. 4 gru 2026]. [Karta informacyjna WHO](https://www.who.int/news-room/fact-sheets/detail/palliative-care/).
 2. NHS England. NHS chaplaincy: guidelines for NHS managers on pastoral, spiritual and religious care. 2023 [Internet; cyt. 4 gru 2026]. [Wytyczne NHS England](https://www.england.nhs.uk/long-read/nhs-chaplaincy-guidelines-for-nhs-managers-on-pastoral-spiritual-and-religious-care/). Zakres: Anglia.
 3. Rzecznik Praw Pacjenta. Prawo pacjenta do opieki duszpasterskiej [Internet; cyt. 4 gru 2026]. [Informator pacjenta](https://www.gov.pl/web/rpp/prawo-pacjenta-do-opieki-duszpasterskiej). Zakres: wskazane polskie podmioty lecznicze.
+4. Parlament Europejski i Rada UE. [Rozporządzenie (UE) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL). Dz.U. UE L 119, 4 maj 2016; art. 5 ust. 1 lit. c i art. 9. [Internet; cyt. 4 gru 2026].
+5. Rzecznik Praw Pacjenta. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji) [Internet; cyt. 4 gru 2026]. Polski kontekst świadczeń zdrowotnych.

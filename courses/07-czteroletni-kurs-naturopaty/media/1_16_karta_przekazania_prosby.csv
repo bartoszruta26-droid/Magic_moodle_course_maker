@@ -1,0 +1,5 @@
+"kod","sytuacja_fikcyjna","wlasciwy_zapis","czego_unikac"
+"E","Osoba prosi tylko o kontakt z koordynatorem","Cel prośby i rola odbiorcy","Nie dodawaj diagnozy ani powodów osobistych"
+"F","Osoba zmienia zdanie przed przekazaniem","Prośby nie przekazano; dalszy kontakt według decyzji osoby","Nie wysyłaj wcześniejszego szkicu"
+"G","Wiadomość grupowa zawiera prośbę i cudze przekonania","Odrębnie ustal uprawniony kanał dla samej prośby","Nie przekazuj dalej całego wątku"
+"H","Wysłano prośbę właściwą drogą; brak potwierdzenia","Zapisz przekazano; odbiór niepotwierdzony","Nie zapisuj wizyty jako uzgodnionej"
