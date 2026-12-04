@@ -274,7 +274,7 @@ Każdy zespół czyta jedno zdanie z cudzej karty i próbuje odnaleźć je w pod
 
 **Przykładowy klucz:** dla przypadku o konferencji właściwe jest odnotowanie „warunki tej deklaracji opisuje *Apostolos suos*, art. 1, bez dowodu ich spełnienia w danym przykładzie”. Dla materiału formacyjnego właściwe jest „tekst przykładu jest mój; fragment Katechizmu wskazuję osobno”. Dla domniemanych zjawisk właściwe jest „dokument wskazuje zakres rozeznania, nie nakazuje uznania relacji aktem wiary”. Trzy podobnie brzmiące słowa, „zatwierdzono”, „przywołano” i „wyjaśniono”, nie są synonimami.
 
-## 15. Dwa nowe źródła cyfrowe: od pytania do poprawnego podpisu
+## 15. Źródła cyfrowe: od pytania do poprawnego podpisu
 
 ### 15.1. Audiencja o hierarchicznym wymiarze Kościoła
 
@@ -323,7 +323,7 @@ Dwa nagrania z tego samego wydawnictwa dotyczą **różnych dat i zadań**: pier
 
 **Studium warsztatowe.** Osoba redaguje plakat na zajęcia i podpisuje go: „Papież 7 grudnia 2023 r. ogłosił nowy Katechizm, którego lokalna wersja jest nieważna”. Popraw trzy miejsca. Po pierwsze, 2023 odnosi się do publikacji relacji, nie do dokumentu. Po drugie, osobno wskazujemy opublikowaną konstytucję i opisywaną prezentację. Po trzecie, treść części IV nie usuwa odpowiednio zatwierdzonych katechizmów lokalnych. Rozróżnienie nie polega na traktowaniu różnych tradycji jako prawnie identycznych. Kryterium: uczeń umie wskazać, z którego źródła pochodzi każde zdanie, bez dodawania sankcji prawnej, której źródło nie ustanawia. Drugie zdanie ćwiczenia można przeformułować: „Katechizm jest autentycznym punktem odniesienia dla katechezy; zatwierdzona adaptacja przekazuje treść z uwzględnieniem sytuacji adresatów”.
 
-### 15.7. Wydawca, urząd rozmówcy i gatunek nagrania: porównanie dwóch odpowiedzi
+### 15.7. Wydawca, urząd rozmówcy i gatunek nagrania: porównanie dwóch wypowiedzi
 
 | Materiał | Język, status i zakres | Równoważne zadanie tekstowe |
 |---|---|---|
@@ -336,7 +336,7 @@ Dwa nagrania z tego samego wydawnictwa dotyczą **różnych dat i zadań**: pier
 
 ## Materiały audiowizualne i źródła internetowe
 
-Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) z [KPK, kan. 747–755](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html). Wybierz kanon określający kryterium albo granicę nadawania rangi i zacytuj jego numer, nie wymyślając fragmentu. Wstępny warsztat nie wymaga filmu; osobne źródła audiowizualne będą dodawane po sprawdzeniu konkretnej treści i wykorzystania.
+Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) z [KPK, kan. 747–755](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html). Wybierz kanon określający kryterium albo granicę nadawania rangi i zacytuj jego numer, nie wymyślając fragmentu. Wstępny warsztat nie wymaga filmu; kwalifikowane publikacje i warianty tekstowe są poniżej.
 
 - [February 11, 2026 General Audience - Pope Leo XIV](https://www.youtube.com/watch?v=UUk_6q7DgzY), Vatican News, YouTube, 11.02.2026. Potwierdzono tytuł i kanał z oEmbed 4.12.2026. Język całej ścieżki, odtwarzanie, napisy i licencja niepotwierdzone. [Polski wariant tekstowy Stolicy Apostolskiej](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260211-udienza-generale.html) umożliwia to samo zadanie w § 6, lecz nie jest transkrypcją wszystkich części spotkania. Materiał katolicki, objaśniający; nie jest to nowe orzeczenie o randze każdego cytowanego zdania.⁹ ¹⁰
 

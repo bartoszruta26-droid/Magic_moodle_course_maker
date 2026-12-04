@@ -292,3 +292,13 @@ W edytowanej lekcji są dwie wersje notatki. Jedna oddaje szybki przekład relac
 
 Ćwiczebna grupa zauważa, że w PDF wczoraj udostępniono zły rok dokumentu i pomylono autora tekstu. Poprawka powinna być możliwa do skontrolowania bez odnajdywania prywatnego wątku: zapisz datę korekty, które pola się zmieniły, dowód zmiany i co odbiorca powinien dziś wykorzystać. Nie zmieniaj daty samego dokumentu na dzień edycji zajęć. Jeśli błąd polegał na ogłoszeniu nieistniejącego obowiązku, samo poprawienie przecinka nie wystarczy: nazwij pomyłkę i zmień działanie wobec uczestnika, który zgodnie z błędną instrukcją miałby coś zrobić lub czegoś zaniechać. Nie publikuj prywatnej wypowiedzi osoby, która zgłosiła błąd, bez właściwej podstawy i zgody.
 
+### 11.4. Dwie ścieżki czytania źródła
+
+![Na planszy pierwszy tor prowadzi od właściwego zgromadzenia, przez przyjęcie i organ zatwierdzający, do metryki aktu. Drugi tor prowadzi od relacji, przez odnalezienie dokumentu, do podpisu określającego granice wniosku.](assets/02_04_dwie_sciezki_odczytu.svg)
+
+Tekstowy odpowiednik grafiki: jeżeli zaczynasz od aktu, potwierdź podmiot, jego etap i to, czy wydanie ma podstawę. Potem przeczytaj konkretne zdanie i otoczenie, zanotuj rodzaj treści oraz adresata. Jeżeli zaczynasz od filmu, gazety lub streszczenia, najpierw nazwij ten materiał relacją, a potem znajdź tekst, który uzasadnia wniosek. Po ścieżce „relacja bez źródła” uczciwy podpis może nadal brzmieć „relacja” lub „do ustalenia”, nie „uchwalono”. Oświadczenie można podać jako cytat samej osoby, jeżeli zweryfikowano, co rzeczywiście powiedziała; nie wystarczy przypuszczenie z nagłówka i nie trzeba wymagać od ucznia odtworzenia filmu.
+
+### 11.5. Pytanie otwarte do następnego spotkania
+
+Wybierz dwie rzeczy z tej lekcji, które miały ten sam tytuł rodzajowy, ale różnił je autor lub zakres. Zapisz przykład „deklaracja soboru” i „wspólna deklaracja dwóch zwierzchników w dialogu ekumenicznym”. Obie mogą być rzetelnymi materiałami źródłowymi do odrębnych pytań. Następnie napisz, czego nie wolno wnioskować z pierwszej o drugiej. Rozwiązanie modelowe: z nazwy deklaracji nie wynika identyczny podmiot; trzeba odczytać tekst, rozpoznać tradycję i wskazać datę, wersję, adresata oraz zakres. Gdy nie znamy skali oddziaływania, pole zakresu pozostaje otwarte, bez przypisywania osobistych intencji sygnatariuszom.
+
