@@ -1,5 +1,15 @@
 # Magic Moodle Course Maker
 
+## Wersje i zgodność
+
+| Komponent | Wersja źródłowa | Źródło |
+|---|---|---|
+| Rdzeń Python | 0.2.0 | `magic_moodle/__init__.py` |
+| Dodatek Moodle `local_magicmoodle` | 0.1.19 alpha (2026120403) | `moodle-plugin/local/magicmoodle/version.php` |
+| Pakiet ChatGPT | 0.2.0 | `plugins/magic-moodle-course-maker-plugin/plugin.json` |
+
+Numery powyżej opisują źródła, nie potwierdzają publikacji ani instalacji. [Roadmapa](ROADMAP.md) definiuje odrębne kamienie milowe rdzenia. Wymaganie pakietu Python: >=3.10; CI rdzenia obejmuje 3.10 i 3.12. Integracyjny profil testowy: Moodle 4.1 + PHP 8.1 + MariaDB 10.6. Stan testów sprawdzać dla konkretnego SHA w GitHub Actions; nie zakładać zgodności serwera produkcyjnego na podstawie CI.
+
 Repozytorium do projektowania, walidacji, eksportu i publikacji kursów Moodle. Aktualny rdzeń aplikacyjny jest rozwijany w Pythonie (pakiet `magic_moodle`) i udostępnia wspólne usługi aplikacyjne dla interfejsów CLI, TUI, Desktop GUI, WebUI oraz lokalnego REST API. Dodatkowe narzędzia i konwertery historyczne (Bash, PHP, C/C++) pozostają w repozytorium, ale nie definiują już samodzielnie architektury całego produktu.
 
 Wersja źródłowa kursu jest przechowywana w uporządkowanych plikach YAML, Markdown i GIFT. Rdzeń odpowiada za wczytywanie, walidację, przygotowanie wersji roboczych, eksport oraz publikację obsługiwanych aktywności przez Moodle REST API. Interfejsy użytkownika powinny korzystać ze wspólnych usług `magic_moodle.application`, zamiast implementować niezależną logikę biznesową.
@@ -359,16 +369,15 @@ python3 scripts/scaffold_course.py --base courses/03-kurs-masazysta-med10 --chec
 ### 2. Budowanie kursu
 
 ```bash
-# Instalacja zależności
-
-# Budowanie wszystkich formatów
-./scripts/builders/build_course courses/01-nowy-kurs --format all
-
-# Lub konkretny format
-./scripts/builders/build_course courses/01-nowy-kurs --format xml
-./scripts/builders/build_course courses/01-nowy-kurs --format gift
-./scripts/builders/build_course courses/01-nowy-kurs --format mbz
+python -m pip install -e .
+make builders
+# Lokalny szkic; nie zapisuje na serwerze Moodle.
+build/bin/build_course --help
+# Eksport istniejącego banku pytań do XML.
+python -m magic_moodle bank-to-xml courses/03-kurs-masazysta-med10/question-bank build/questions.xml
 ```
+
+Launcher `build/bin/build_course` deleguje do `magic_moodle.draft_pipeline` i wymaga źródła, nowego katalogu docelowego, nazwy skróconej, ID kategorii oraz SHA źródła. Nie tworzy natywnego MBZ. `build/bin/build_quiz` deleguje do eksportu banku pytań XML.
 
 ### 3. Walidacja
 
@@ -388,17 +397,11 @@ python3 scripts/scaffold_course.py --base courses/03-kurs-masazysta-med10 --chec
 
 ### 4. Eksport do Moodle
 
-Wygenerowany plik `.mbz` można zaimportować do Moodle przez:
+Natywny MBZ powstaje wyłącznie przez mechanizm backupu Moodle na autoryzowanym serwerze. Zobacz [profile full i compact](docs/NATIVE-COURSE-BACKUP.md). XML banku pytań nie jest archiwum kursu. Odtwarzanie wymaga uprawnień, odrębnej zgody i weryfikacji archiwum; nie uruchamiaj go automatycznie na produkcji.
 
-**Interfejs GUI:**
-1. Zaloguj się jako administrator/kreator kursu
-2. Przejdź do: Administracja witryną → Kursy → Import
-3. Wybierz format "Moodle backup (.mbz)"
-4. Przeciągnij plik z `courses/01-nowy-kurs/output/mbz/course.mbz`
-
-**CLI Moodle:**
+**Przykład CLI odtwarzania na zatwierdzonej instalacji testowej:**
 ```bash
-php admin/cli/backup --file=/path/to/course.mbz
+php admin/cli/restore_backup.php --file=/private/course.mbz --categoryid=1
 ```
 
 **Import pytań GIFT:**
@@ -411,7 +414,7 @@ php admin/cli/backup --file=/path/to/course.mbz
 
 | Skrypt | Opis |
 |--------|------|
-| `scripts/builders/build_course.c` | Główny skrypt budujący kurs w formatach XML/GIFT/MBZ |
+| `scripts/builders/build_course.c` | Launcher lokalnego szkicu Python (bez MBZ) |
 | `scripts/validators/validate_yaml.sh` | Walidacja plików YAML względem schematów JSON Schema |
 | `scripts/validators/validate_gift.sh` | Walidacja składni plików GIFT |
 | `scripts/validators/validate_links.sh` | Sprawdzenie poprawności linków wewnętrznych |
@@ -421,13 +424,13 @@ php admin/cli/backup --file=/path/to/course.mbz
 | `scripts/converters/yaml_to_moodle_xml.php` | Konwersja YAML → Moodle XML |
 | `scripts/converters/yaml_to_gift.php` | Konwersja YAML → GIFT |
 | `scripts/converters/md_to_html.php` | Konwersja Markdown → HTML |
-| `scripts/importers/import_course.php` | Import kursu do Moodle przez REST API |
+| `scripts/importers/import_course.php` | Lokalny import Markdown do katalogu kursu, bez publikacji |
 | `scripts/builders/build_quiz.cpp` | Budowa pakietu pytań quizu (GIFT/YAML → XML) |
-| `scripts/builders/build_mbz.c` | Pakowanie wyniku budowania do formatu `.mbz` |
+| `scripts/builders/build_mbz.c` | Launcher natywnego backupu Moodle (wymaga autoryzowanego serwera) |
 | `scripts/validators/validate_course.sh` | Walidacja kompletności struktury katalogu kursu |
 | `scripts/converters/gift_to_moodle_xml.php` | Konwersja GIFT → Moodle XML |
-| `scripts/converters/moodle_xml_to_mbz.php` | Moodle XML → gotowy pakiet `.mbz` |
-| `scripts/importers/moodle_api_client.php` | Klient REST API Moodle (autoryzacja, wysyłka) |
+| `scripts/converters/moodle_xml_to_mbz.php` | Jawnie odrzuca konwersję XML banku pytań do MBZ |
+| `scripts/importers/moodle_api_client.php` | Sonda możliwości REST tylko do odczytu; dane uwierzytelniające ze środowiska |
 | `scripts/utilities/slugify.sh` | Slug nazwy katalogu/pliku wg konwencji repozytorium |
 | `scripts/utilities/link_checker.sh` | Batchowe sprawdzanie linków wewnętrznych |
 | `scripts/config.sh` | Zmienne wspólne dla wszystkich skryptów powłoki |
@@ -497,8 +500,8 @@ Projekt wykorzystuje GitHub Actions do automatyzacji:
 ## 🛠️ Wymagania
 
 - GCC/G++ (kompilator C/C++)
-- Moodle 4.0+ (do importu)
-- PHP 8.0+ (CLI)
+- Moodle 4.1.x (profil integracyjny; inne wersje wymagają odrębnej weryfikacji)
+- PHP 8.1 (profil integracyjny Moodle)
 - Bash 5.0+
 - Node.js (opcjonalnie, do narzędzi frontend)
 
