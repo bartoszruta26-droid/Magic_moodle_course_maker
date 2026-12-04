@@ -41,7 +41,28 @@ def _json_value(value: Any) -> Any:
     raise TypeError(f"Nieobsługiwany typ danych w manifeście: {type(value).__name__}")
 
 
+def _require_export_content(activity: Activity) -> None:
+    """Refuse partial snapshots of file-backed learning material."""
+    if activity.kind == "book":
+        chapters = activity.resource.get("chapters")
+        if not isinstance(chapters, list) or not chapters:
+            raise ValueError(f"Książka {activity.ref!r}: brak listy rozdziałów do eksportu.")
+        for index, chapter in enumerate(chapters, start=1):
+            ref = chapter.get("content_file") if isinstance(chapter, dict) else None
+            if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
+                raise ValueError(
+                    f"Książka {activity.ref!r}: brak treści rozdziału nr {index}."
+                )
+    elif activity.kind == "quiz":
+        ref = activity.resource.get("questions_file")
+        if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
+            raise ValueError(f"Quiz {activity.ref!r}: brak pliku pytań.")
+    elif activity.kind == "file" and not activity.content:
+        raise ValueError(f"Zasób {activity.ref!r}: brak zawartości załącznika.")
+
+
 def _activity_manifest(activity: Activity) -> dict[str, Any]:
+    _require_export_content(activity)
     return {
         "type": activity.kind,
         "ref": activity.ref,

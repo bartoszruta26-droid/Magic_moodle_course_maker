@@ -201,3 +201,76 @@ def test_mixed_book_quiz_and_file_export_preserves_order_and_bytes(tmp_path):
     assert base64.b64decode(binary_resource["content"]["karta.bin"], validate=True) == binary
     assert manifest["compatibility"]["moodle_importable"] is False
     assert str(root) not in destination.read_text(encoding="utf-8")
+
+
+def _source_with_file_activity(root: Path, kind: str) -> Path:
+    section = root / "sections" / "01"
+    section.mkdir(parents=True)
+    (root / "course.yaml").write_text(
+        "course:\n  full_name: Przykładowy kurs\n  short_name: FIXTURE\n", encoding="utf-8"
+    )
+    ref = {"book": "book", "quiz": "quiz", "file": "attachment.bin"}[kind]
+    (section / "section.yaml").write_text(
+        f"id: s1\nname: Sekcja\nmodules:\n  - type: {kind}\n    ref: {ref}\n    name: Próbna aktywność\n",
+        encoding="utf-8",
+    )
+    return section / ref
+
+
+def test_export_rejects_missing_second_book_chapter_and_leaves_existing_file(tmp_path):
+    import pytest
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    (book / "book.yaml").write_text(
+        "book:\n  chapters:\n"
+        "    - title: Jeden\n      content_file: first.md\n"
+        "    - title: Dwa\n      content_file: second.md\n",
+        encoding="utf-8",
+    )
+    (book / "first.md").write_text("Pierwszy", encoding="utf-8")
+    output = tmp_path / "existing.json"
+    output.write_bytes(b"previous output")
+    with pytest.raises(ValueError, match="brak treści rozdziału nr 2"):
+        export_course_json(load_course(source), output)
+    assert output.read_bytes() == b"previous output"
+
+
+def test_export_rejects_missing_question_file_without_creating_output(tmp_path):
+    import pytest
+
+    source = tmp_path / "source"
+    quiz = _source_with_file_activity(source, "quiz")
+    quiz.mkdir()
+    (quiz / "quiz.yaml").write_text("questions_file: missing.gift\n", encoding="utf-8")
+    output = tmp_path / "new" / "course.json"
+    with pytest.raises(ValueError, match="brak pliku pytań"):
+        export_course_json(load_course(source), output)
+    assert not output.exists()
+    assert not output.parent.exists()
+
+
+def test_export_distinguishes_empty_attachment_from_unavailable_attachment(tmp_path):
+    import pytest
+
+    source = tmp_path / "source"
+    attachment = _source_with_file_activity(source, "file")
+    with pytest.raises(ValueError, match="brak zawartości załącznika"):
+        course_manifest(load_course(source))
+    attachment.write_bytes(b"")
+    activity = course_manifest(load_course(source))["sections"][0]["activities"][0]
+    assert activity["content"] == {"attachment.bin": ""}
+
+
+def test_export_distinguishes_empty_book_chapter_from_absent_chapter(tmp_path):
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    (book / "book.yaml").write_text(
+        "book:\n  chapters:\n    - title: Pusty plik\n      content_file: empty.md\n",
+        encoding="utf-8",
+    )
+    (book / "empty.md").write_bytes(b"")
+    activity = course_manifest(load_course(source))["sections"][0]["activities"][0]
+    assert activity["content"] == {"empty.md": ""}
