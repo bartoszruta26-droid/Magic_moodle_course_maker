@@ -121,6 +121,7 @@
 
 ## Moduł 3. Badanie przedmiotowe układu oddechowego
 ### 3.1. Ocena ogólna pacjenta
+- [Rozdział roboczy: obserwacja i granice wnioskowania](3_1_ocena_ogolna_pacjenta.md)
 - Wygląd, stan odżywienia i pozycja ciała
 - Częstość, rytm i głębokość oddychania
 - Używanie dodatkowych mięśni oddechowych
