@@ -86,3 +86,26 @@ def to_gift(bank: QuestionBank) -> str:
     if [(q.name, q.qtype, q.text, q.answers) for q in actual.questions] != [(q.name, q.qtype, q.text, q.answers) for q in bank.questions]:
         raise ValueError("GIFT round-trip mismatch; use direct XML export.")
     return result
+
+def main() -> int:
+    import argparse
+    from .io_utils import atomic_write_text
+    from .moodle_xml import to_moodle_xml
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("format", choices=["gift", "xml"])
+    parser.add_argument("source", type=Path)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("--category", default="$course$/top")
+    args = parser.parse_args()
+    if args.output.exists() or args.output.is_symlink():
+        parser.error("Choose a new output file.")
+    try:
+        bank = load_yaml_bank(args.source)
+        result = to_gift(bank) if args.format == "gift" else to_moodle_xml(bank, category=args.category)
+        atomic_write_text(args.output, result)
+    except (OSError, ValueError, yaml.YAMLError) as exc:
+        parser.exit(2, f"{exc}\n")
+    return 0
+
+if __name__ == "__main__":
+    raise SystemExit(main())

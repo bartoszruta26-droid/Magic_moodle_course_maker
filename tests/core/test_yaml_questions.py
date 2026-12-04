@@ -39,3 +39,11 @@ def test_reserved_gift_syntax_fails_explicitly(tmp_path):
     p.write_text('questions: [{type: truefalse, name: q, text: "A = B", answer: false}]')
     with pytest.raises(ValueError, match="Reserved"):
         to_gift(load_yaml_bank(p))
+
+def test_direct_xml_supports_reserved_gift_text(tmp_path):
+    from magic_moodle.moodle_xml import to_moodle_xml
+    import xml.etree.ElementTree as ET
+    p = tmp_path / "q.yaml"
+    p.write_text('questions: [{type: truefalse, name: q, text: "A = B & C", answer: false}]')
+    root = ET.fromstring(to_moodle_xml(load_yaml_bank(p)))
+    assert root.find("question[@type='truefalse']/questiontext/text").text == "A = B & C"
