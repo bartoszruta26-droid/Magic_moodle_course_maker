@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-04T17:30:00Z",
+  "lastUpdatedUtc": "2026-12-04T18:30:00Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "62d485dc5a86b2395a24c762f32ec5ce92a227fd",
+  "verifiedContentHead": "e897d3b1a108799a1ae4ffa56b1eade67e24a0c2",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.41.2-1",
     "budgetMinutes": 30,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "8fb02f2184d0521e779076e247c53960b567c367",
-    "baselineCi": "5/5 success on exact 8fb02f2",
+    "baseline": "7961736d1bf7b3e806e00424b89cfea7445059b3",
+    "baselineCi": "5/5 success on exact 7961736",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
       "2.2": 10,
@@ -29,10 +29,8 @@
       "2.6": "Vatican News xIV64KHQpuo and 3hNjfpskjOs: official metadata and parallel Press Office transcript, no playback, CC or reuse."
     },
     "giftValidatedNew": 4,
-    "giftValidatedBankTotal": 138,
-    "htmlValidatedLessons": [
-      "2.7"
-    ],
+    "giftValidatedBankTotal": 142,
+    "htmlValidatedLessons": [],
     "moodleImport": "not run",
     "quality": {
       "2.3": {
@@ -82,15 +80,15 @@
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
       "2.7": {
-        "chars": 13674,
-        "tables": 5,
+        "chars": 17371,
+        "tables": 7,
         "mermaid": 2,
         "svg": 0,
-        "gift": 10,
-        "references": 6,
-        "cases": 8,
+        "gift": 14,
+        "references": 7,
+        "cases": 12,
         "videos": 0,
-        "state": "draft; comparison of CCEO 1054 and 2022 motu proprio, checked CSV, GIFT/XML and HTML; no full lesson or Moodle"
+        "state": "draft; CCEO 617–626 and four cases; GIFT and build CI success on content commit observed; no live Moodle"
       }
     },
     "contentCi": "not yet confirmed for current SHA"
@@ -99,7 +97,7 @@
     {
       "id": "KAT-02-07-DRAFT",
       "state": "READY",
-      "work": "Rozwiń 2.7: wspólne i partykularne prawo, autorskie SVG, multimedia, niezależna recenzja i Moodle; data wejścia w życie aktu z 2022 sprawdzona."
+      "work": "Dodano CCEO 617–626, cztery scenariusze i kartę. Następne: autorskie SVG, zweryfikowane multimedia, niezależna recenzja i Moodle; nie dubluj scenariuszy W9–W12."
     },
     {
       "id": "KAT-02-06-NEXT",
@@ -114,7 +112,7 @@
     {
       "id": "KAT-122-MOODLE",
       "state": "WAITING_FOR_TEST_INSTANCE",
-      "work": "Bank 128 pytań był sprawdzony wcześniej, z czego 20 dla 2.6. Ten przebieg nie zmienił GIFT ani nie wykonał testu w Moodle."
+      "work": "142 pytania w projekcie banku po dodaniu czterech do 2.7; autoryzowany test Moodle nadal otwarty."
     },
     {
       "id": "KAT-02-04-MEDIA-REVIEW",
@@ -143,16 +141,7 @@
     }
   ],
   "commits": [
-    "410d5f44727c48ac7527ea0c73771a9a6e73854c",
-    "731f7dfed46c6f7dd9f2ae182954b0b69c81b4de",
-    "4be9761dfb741a6581d43579bbf1cb553c7ea31b",
-    "0053f33b881db21107f07f2c7eb84bf8accd2436",
-    "dec2d9d5a5e07ee7af6f0cfb79e50e89a93a29b4",
-    "968331913e2a11565492caba51aef22dc600bf8f",
-    "ae37b9e46313ecae00928ceeb24b01c36be9b5ba",
-    "4297a06fdffd0cf08d82050e496f211e7196cd94",
-    "51db4599d2b40edac87851c26f2e8e7922b59153",
-    "62d485dc5a86b2395a24c762f32ec5ce92a227fd"
+    "e897d3b1a108799a1ae4ffa56b1eade67e24a0c2"
   ],
   "references": [
     "course.md",
@@ -206,10 +195,11 @@
     "courses/kurs-katechetyczny/assets/02_06_karta_kep_synod.csv": "7d1de3d835730c5407706db3707b95e97a359722",
     "courses/kurs-katechetyczny/assets/02_06_posluga_a_zadanie.csv": "5cac29d46b1020b7906341aef4231e570b4e0f1b",
     "courses/kurs-katechetyczny/assets/02_06_luka_i_odeslanie.csv": "622fa1ed6885e77c3864292a7ea3434e58a83155",
-    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "526a75afc137f5b8c1f44bc43d80361faef3ee20",
+    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "85036af6cd160a7c14496de7e0aef5cf733398e9",
     "courses/kurs-katechetyczny/assets/02_07_karta_odczytu_cceo.csv": "2dc932aba7d76a2b3c9dcefbc94d349fc7d2a4be",
-    "courses/kurs-katechetyczny/question-bank/02_07.gift": "c92ea09767378c7dbf5c90d75a2278aea342472c",
-    "courses/kurs-katechetyczny/assets/02_07_karta_wersji_cceo.csv": "f437f441ccf5b47683399de28ef8cb1533f973a9"
+    "courses/kurs-katechetyczny/question-bank/02_07.gift": "6dd7d0e35fbe20f5de6c0021c6b5d098c8069eb3",
+    "courses/kurs-katechetyczny/assets/02_07_karta_wersji_cceo.csv": "f437f441ccf5b47683399de28ef8cb1533f973a9",
+    "courses/kurs-katechetyczny/assets/02_07_karta_dyrektorium_cceo.csv": "a7fb92122867743faabf29d9f4db9771c07288b7"
   },
-  "operationKey": "KAT-02-07-CCEO-2022-20261204T1730Z"
+  "operationKey": "KAT-02-07-DYREKTORIUM-20261204T1830Z"
 }
