@@ -1,0 +1,95 @@
+# Załącznik G. Bibliografia i standardy
+
+> Indeks do kursu badania neurologicznego. Data sprawdzenia źródeł: 4 grudnia 2026 r. To mapa odsyłaczy i warsztat czytania dowodu, nie zbiór procedur klinicznych ani wykaz wszystkich wytycznych. Strony wydawców mogą się zmieniać. Przy stosowaniu konkretnej rekomendacji sprawdź jej identyfikator, sekcję, wersję, populację, jurysdykcję i miejscowe uprawnienia.
+
+## G.1. Od pytania do odpowiedniego dokumentu
+
+| Pytanie | Sięgnij najpierw | Czego z tego nie wnioskujesz |
+|---|---|---|
+| Gdzie w szlaku może powstać wzorzec? | Podręcznik neuroanatomii i [słownik F](zalacznik_f_slownik_terminologii_neurologicznej.md), następnie obraz kliniczny. | Anatomia drogi nie jest dowodem etiologii ani podstawą do samodzielnego wykluczenia stanu ostrego. |
+| Czy nowy objaw wymaga pilnego przekazu? | W miejscu pracy aktualna procedura lokalna i dokument właściwy dla danego kontekstu. Dla świadków w Polsce źródło publiczne; do nauki [C](zalacznik_c_objawy_alarmowe_w_neurologii.md), [E](zalacznik_e_przypadki_kliniczne_i_scenariusze_osce.md) oraz polskie zalecenia organizacji udaru [4–5]. | Zalecenie organizacji ZRM nie jest listą czynności dla świadka ani kompetencją nabytą z kursu. |
+| Czy test daje ważny i porównywalny wynik? | Instrukcja aktualnej wersji, typ populacji, warunki badania i badanie trafności albo rzetelności; zob. [B](zalacznik_b_skale_i_narzedzia_kliniczne.md). | Walidacja jednej wersji językowej lub jednego progu nie przenosi się automatycznie. |
+| Co wykazało badanie neurofizjologiczne? | Oryginalny raport i dokumenty o zawartości raportu, np. stanowisko AANEM [10–11]. | Nie zamieniaj wyniku „prawidłowy w badanym zakresie” w „wykluczono wszystkie choroby”. |
+| Jak dobrać cel po udarze albo przy zmianie poznawczej? | Odpowiednie zalecenia rehabilitacyjne lub geriatryczne i miary funkcjonowania, np. NG236, CG103, NG97 i ICF [12–16]. | Kwestionariusz nie zastępuje indywidualnej oceny, a brytyjski sposób organizacji nie ustanawia polskiego standardu prawnego. |
+| Czy publikacja wspiera ocenę trafności, czy leczenie? | Wybierz adekwatną metodę oceny źródła: podręcznik Cochrane dla trafności diagnostycznej albo dla efektów interwencji [17–18]. | Wysoka skuteczność leczenia nie dowodzi trafności narzędzia przesiewowego i odwrotnie. |
+
+```mermaid
+flowchart TD
+    Q["Sformułuj pytanie"] --> K{"Jaki rodzaj odpowiedzi?"}
+    K -->|Trafność| A["Badanie testu, populacja i odniesienie"]
+    K -->|Pomiar| B["Instrukcja, warunki i wersja narzędzia"]
+    K -->|Pilność lub postępowanie| C["Aktualna wytyczna i właściwa procedura"]
+    A --> L["Sprawdź zakres i przenoszalność"]
+    B --> L
+    C --> L
+    L --> D["Zapisz miejsce w źródle, decyzję i ograniczenie"]
+```
+
+W realnym zagrożeniu **nie odkładaj uruchomienia pomocy, żeby przejść po schemacie bibliograficznym**. Diagram służy wyłącznie przygotowaniu materiału i późniejszej weryfikacji.
+
+## G.2. Bibliografia podstawowa i specjalistyczna
+
+### Podręczniki i źródła podstaw badania
+
+1. Walker HK, Hall WD, Hurst JW, red. Clinical methods: the history, physical, and laboratory examinations. Wyd. 3. Boston: Butterworths; 1990. [Część IV: badanie neurologiczne](https://www.ncbi.nlm.nih.gov/books/NBK1746/). Opis klasycznego badania i precyzji języka; nie używać jako źródła aktualnych progów, ścieżek i terapii.
+2. Purves D, Augustine GJ, Fitzpatrick D, et al., red. Neuroscience. Wyd. 2. Sunderland (MA): Sinauer Associates; 2001. [Neural centers responsible for movement](https://www.ncbi.nlm.nih.gov/books/NBK10995/). Wyjaśnia podział obwodów ruchu, przydatny do uzasadnienia hipotezy, nie do samodzielnej kwalifikacji.
+3. Postuma R, Berg D. MDS clinical diagnostic criteria for Parkinson's disease (S19.001). Neurology. 2016;86(16 Suppl):S19.001. [doi:10.1212/WNL.86.16_supplement.S19.001](https://www.neurology.org/doi/10.1212/WNL.86.16_supplement.S19.001). Streszczenie autorów; [stanowisko MDS po polsku](https://pl.movementdisorders.org/MDS/Aktualno%C5%9Bci---HUASHIL/Newsroom/Dokumenty-przedstawiaj%C4%85ce-stanowisko/MDS-Pozycja-Diagnoza-PD.htm) wskazuje oryginalny zestaw kryteriów i jego zakres. Stanowisko nie jest formularzem MDS-UPDRS.
+
+### Udar, stany nagłe i organizacja opieki
+
+4. Sekcja Chorób Naczyniowych Polskiego Towarzystwa Neurologicznego. Ogólne zasady organizacji opieki i postępowania w udarze mózgu [Internet]. 2026 [cyt. 4 gru 2026]. [Rozdział o organizacji](https://udar.edu.pl/wytyczne/organizacja-leczenia/) oraz [indeks wytycznych](https://udar.edu.pl/wytyczne/). Zwróć uwagę, czy omawiany etap dotyczy świadka, dyspozytora, ZRM czy oddziału. W ćwiczeniu zapisujemy czas i jego źródło, nie przypisujemy uczestnikowi zadań ZRM.
+5. Pacjent.gov.pl. [Na ratunek](https://pacjent.gov.pl/na-ratunek) i [Jak reagować na atak epilepsji?](https://pacjent.gov.pl/jak-reagowac-na-atak-epilepsji) [Internet; cyt. 4 gru 2026]. Polskie źródło dla świadków. To nie jest podręcznik specjalistycznego postępowania klinicznego.
+6. European Stroke Organisation. [ESO Guideline Directory](https://eso-stroke.org/guidelines/eso-guideline-directory/) [Internet; cyt. 4 gru 2026]. Katalog dokumentów o odmiennym roku i zakresie; w przypisie do twierdzenia cytuj konkretną wytyczną, nie sam indeks.
+7. American Heart Association; American Stroke Association. [2026 guideline for the early management of patients with acute ischemic stroke](https://professional.heart.org/en/guidelines-statements/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-strokestr0000000000000513) [Internet; cyt. 4 gru 2026]. Dokument amerykański. Przydatny do porównania rozwiązań i do omówienia granic wyniku NIHSS, nie zastępuje polskiej organizacji.
+8. National Institute for Health and Care Excellence. Suspected neurological conditions: recognition and referral. NG127 [Internet; cyt. 4 gru 2026]. [Zalecenia dla osób >16 lat](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16). Trzeba odróżniać zalecenia ogólne dotyczące skierowania od wymagań dla konkretnego narzędzia.
+9. National Institute for Health and Care Excellence. Epilepsies in children, young people and adults. NG217 [Internet; cyt. 4 gru 2026]. [Rozdział o stanach pilnych](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures). Kliniczna wytyczna brytyjska, nie instrukcja podawania leków dla świadka.
+
+### Neurofizjologia, geriatria, rehabilitacja i funkcjonowanie
+
+10. American Association of Neuromuscular & Electrodiagnostic Medicine. [Reporting the results of nerve conduction studies and needle EMG](https://www.aanem.org/docs/default-source/documents/aanem/practice/rptresultsemgncs-pdf.pdf) [Internet; cyt. 4 gru 2026]. Stanowisko fachowe USA o zawartości raportu, nie lokalna norma prawna i nie podręcznik przeprowadzania badania.
+11. American Association of Neuromuscular & Electrodiagnostic Medicine. [Types of tests](https://www.aanem.org/clinical-practice-resources/patient-information/types-of-tests) [Internet; cyt. 4 gru 2026]. Materiał pacjencki. Pomaga rozwinąć skrót i wyjaśnić typ badania, nie zastępuje opinii o wyniku w konkretnej sytuacji.
+12. National Institute for Health and Care Excellence. Delirium: prevention, diagnosis and management in hospital and long-term care. CG103 [Internet; cyt. 4 gru 2026]. [Zalecenia](https://www.nice.org.uk/guidance/cg103/chapter/Recommendations). Wskazany kontekst kliniczny i obserwacja zmiany względem stanu wyjściowego; nie sprowadzaj zastosowania narzędzia do jednej liczby.
+13. National Institute for Health and Care Excellence. Dementia: assessment, management and support for people living with dementia and their carers. NG97 [Internet; cyt. 4 gru 2026]. [Zalecenia](https://www.nice.org.uk/guidance/ng97/chapter/recommendations). Źródło organizacji procesu, nie instrukcja samodiagnozy.
+14. National Institute for Health and Care Excellence. Stroke rehabilitation in adults. NG236 [Internet; cyt. 4 gru 2026]. [Zalecenia](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations). Zakres wielodomenowej oceny i planowania rehabilitacji w brytyjskim systemie.
+15. World Health Organization. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health) [Internet; cyt. 4 gru 2026]. Umożliwia jednoznaczne opisanie domeny funkcji, czynności i kontekstu.
+16. World Health Organization. [WHO Disability Assessment Schedule 2.0](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule) [Internet; cyt. 4 gru 2026]. Opis instrumentu powiązanego koncepcyjnie z ICF, nie jego zamiennik.
+
+### Ocena jakości dowodu
+
+17. Cochrane. [Handbook for Systematic Reviews of Diagnostic Test Accuracy](https://www.cochrane.org/authors/handbooks-and-manuals/handbook-systematic-reviews-diagnostic-test-accuracy) [Internet; cyt. 4 gru 2026]. Metody doboru badań i oceny trafności testu.
+18. Cochrane. [Handbook for Systematic Reviews of Interventions](https://www.cochrane.org/authors/handbooks-and-manuals/handbook) [Internet; cyt. 4 gru 2026]. Metody przeglądów interwencji, oceny ryzyka błędu i niepewności.
+
+## G.3. Krytyczna ocena: dwa przykłady, w których dobrą liczbę łatwo przecenić
+
+### G.3.1. Ten sam punkt odcięcia, dwie populacje
+
+Przykład arytmetyczny, w całości fikcyjny, **nie dotyczy żadnego testu neurologicznego ani klinicznej rekomendacji**. W każdej kohorcie zastosowano ten sam wymyślony test o czułości 80% i swoistości 90%. W jednej na 1000 osób 100 ma badany stan, w drugiej 20. Nie zmieniamy progu. Pomijamy niepewność oszacowań, aby wyraźnie pokazać wpływ częstości stanu.
+
+| Kohorta | Prawdziwie dodatnie | Fałszywie dodatnie | Fałszywie ujemne | Prawdziwie ujemne | Odsetek prawdziwych wśród dodatnich |
+|---|---:|---:|---:|---:|---:|
+| A: 100/1000 ze stanem | 80 | 90 | 20 | 810 | 80/170 = 47,06% |
+| B: 20/1000 ze stanem | 16 | 98 | 4 | 882 | 16/114 = 14,04% |
+
+Jeżeli częstość stanu spada przy założeniu niezmienionych parametrów, wynik dodatni w tym modelu ma inną wartość predykcyjną. W realnej zmianie populacji może się zmienić również sama trafność (m.in. inne spektrum nasilenia, warunki lub standard odniesienia). **Nie używaj wartości przykładowych do interpretacji pacjenta.** [Tabela CSV z liczbami](materialy/zalacznik-g-przyklad-trafnosci.csv) pozwala odtworzyć rachunki.
+
+### G.3.2. Pozorne porównanie dwóch wyników
+
+Zespół szkoleniowy ma dwa artykuły o teście przesiewowym. Pierwszy obejmuje osoby kierowane do poradni specjalistycznej; drugi mieszkańców placówki opiekuńczej. Tylko osoby z dodatnim wynikiem z drugiego badania otrzymują weryfikację takim samym specjalistycznym badaniem referencyjnym jak w pierwszym. Nie ogłaszaj, że wynik w drugim badaniu jest lepszy tylko dlatego, że w drugim jest mniej potwierdzonych przypadków. Najpierw ustal, jak rozpoznawano stan u osób z ujemną próbą, czy porównywalne były warunki i czy oceniający znali wynik testu. Jeśli nie można odtworzyć wiarygodnej tabeli, wpisz „porównanie nieuprawnione”, a nie „wynik mniej precyzyjny” bez uzasadnienia [17].
+
+### G.3.3. Przywołanie wytycznej w zadaniu
+
+Format lokalny: „[Wydawca, identyfikator, punkt, sprawdzenie] zaleca [parafraza] u [populacja], gdy [warunki]; w naszym przykładzie zastosowano [element dydaktyczny], ale nie [granica]”. Jeżeli inny dokument daje pozornie inną odpowiedź, najpierw porównaj populację, datę, rodzaj usługi, dostępną kompetencję, cel i to, czy pytanie dotyczy dokładności testu czy decyzji. Nie wygładzaj rozbieżności przez uśrednianie progów.
+
+## G.4. Przegląd przed kolejną edycją
+
+1. Potwierdź tytuł, wydawcę, wersję lub datę aktualizacji na stronie dokumentu. Jeśli widzisz jedynie datę przeglądu serwisu, nie wpisuj jej jako daty zalecenia.
+2. Porównaj cytowaną zasadę z właściwym punktem. Wytyczną cytuj dla rekomendacji, a źródło dla pacjentów dla komunikatu w granicach poradnika.
+3. Zapisz zakres, populację i wynik, na który dokument się powołuje. Jeśli wynik pochodzi z walidacji obcojęzycznej, sprawdź język i zastosowanie; sam przekład nie potwierdza walidacji.
+4. Odnotuj rzeczywiste zmiany w konkretnym fragmencie kursu; jeśli nic się nie zmieniło, nie przepisuj zdań wyłącznie po to, aby wykazać postęp.
+5. Zachowaj prawidłowe odnośniki, bez kopiowania kart czy ilustracji na podstawie samego dostępu do wydawcy. Jeśli link przestaje działać, szukaj wersji w autoryzowanym serwisie i odróżnij archiwum od wersji używanej obecnie.
+
+## Materiały audiowizualne i źródła internetowe
+
+- [2026 Acute Ischemic Stroke Guideline Series: New Guidance for Healthcare Professionals](https://professional.heart.org/en/science-news/video-series-ais), American Heart Association, seria na stronie wydawcy, EN. Sprawdzono stronę i opis odcinka dla pielęgniarstwa i koordynacji 04.12.2026; bez weryfikacji odtwarzania, napisów ani licencji. Zadanie: zapisz jedną organizacyjną informację z opisu, a następnie znajdź odpowiadający jej obszar w polskim rozdziale organizacyjnym [4] i wskaż, co zmienia jurysdykcja. Alternatywa tekstowa: [angielski skrót wydawcy](https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke/top-things-to-know) oraz polski rozdział [4]. Nie kopiujemy filmu ani zaleceń do repozytorium.
+
+**Granice statusu:** zweryfikowane odnośniki i lokalne rachunki nie oznaczają niezależnej recenzji klinicznej ani importu do autoryzowanego Moodle. W razie pilnego przypadku korzystaj z rzeczywistych procedur, nie z indeksu kursowego.

@@ -1415,6 +1415,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Nazwy skal i testów
 
 ### Załącznik G. Bibliografia i standardy
+- [Mapa źródeł i ćwiczenia z oceny trafności](zalacznik_g_bibliografia_i_standardy.md)
 - Podręczniki badania neurologicznego
 - Aktualne wytyczne towarzystw neurologicznych
 - Standardy udarowe i ratunkowe
