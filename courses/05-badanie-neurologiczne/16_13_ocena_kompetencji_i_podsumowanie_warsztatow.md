@@ -106,6 +106,27 @@ Otwarcie: [syntetyczna próbka do kalibracji dwóch oceniających (CSV)](materia
 
 **Przykład przeformułowania kryterium.** Kryterium „szybko uruchamia pomoc” jest nieprecyzyjne, bo tempo narracji i wydania karty nie jest stałe. Lepsze w tej stacji: „po udostępnieniu karty z nagłym pogorszeniem zwraca się do odbiorcy o przejęcie, zanim rozpocznie kolejną planową próbę”; niezależnie od tego obserwator zachowuje rzeczywistą kolejność i czas ćwiczebny. Jeżeli konkretna instytucja potrzebuje limitów minutowych, wprowadza je jawnie w zbadanym scenariuszu, a nie przemyca z czasu całej stacji. W innym wariancie podpowiedź nie jest udzielana za szybkie mówienie, ale za brak krytycznej informacji po tym samym etapie. Oceniający nie wypełnia braku okazji wynikiem „niezaliczone”.
 
+### 16.13.5.1. Ten sam pilotaż, inna miara: zgodność skorygowana o rozkłady
+
+Do tego ćwiczenia użyj wyłącznie sześciu par, w których obie osoby oceniły identyczne zachowanie. K04 (obie oceny `nieobs`) i K06 (jedna `nieobs`) nadal pozostają w rejestrze wyłączeń. Nie wstawiaj do macierzy oceny „nie pokazano”, jeśli zabrakło karty, rekwizytu lub odpowiedniej okazji. K02 to inna sytuacja: obie oceny istnieją, ale jedna osoba zaznaczyła „po podpowiedzi”, druga „nie pokazano”. To ważna rozbieżność bezpieczeństwa, którą trzeba obejrzeć osobno.
+
+| A w wierszach / B w kolumnach | Samodzielnie | Po podpowiedzi | Nie pokazano | Suma A |
+|---|---:|---:|---:|---:|
+| Samodzielnie | 3 | 1 | 0 | 4 |
+| Po podpowiedzi | 0 | 1 | 1 | 2 |
+| Nie pokazano | 0 | 0 | 0 | 0 |
+| Suma B | 3 | 2 | 1 | 6 |
+
+Zgodność obserwowana to liczba przypadków na przekątnej podzielona przez liczbę ocenialnych par: Pₒ = (3 + 1 + 0)/6 = 2/3. Współczynnik kappa Cohena używa również zgodności oczekiwanej z rozkładów brzegowych obu osób [10]. Dla tych kategorii Pₑ = (4×3 + 2×2 + 0×1)/36 = 4/9, a κ = (Pₒ − Pₑ)/(1 − Pₑ) = 2/5, czyli 0,40. Używamy wersji nominalnej bez wag, żeby pokazać sam rachunek. Nie wynika z niej, że wszystkie rodzaje rozbieżności mają taki sam skutek dydaktyczny. Jeśli Pₑ = 1, mianownik jest zerem i współczynnika się nie podaje, nawet gdy zgodność surowa wynosi 100%.
+
+| Co zobaczy prowadzący | Co wolno z tego wnioskować | Co ma zrobić |
+|---|---|---|
+| 4 z 6, Pₑ 4/9, κ 0,40 | Liczby opisują tę małą, fikcyjną macierz, nie zdolność konkretnej osoby i nie granicę zaliczenia. | Raportować z macierzą, mianownikiem i dwiema wyłączonymi obserwacjami. |
+| Po usunięciu K02 w tabeli wychodzi 4 z 5, czyli 80% zgodności surowej | Liczba zmieniła się przez wyłączenie jednej obserwacji, nie przez poprawę zachowania lub oceny. | Przywrócić oryginalną parę. Jeśli audyt faktycznie wykaże wadę stacji, zachować oba ślady i opisać podstawę wyłączenia. |
+| W O4 obie osoby używały różnych znaczeń „zamknięcia pętli” | Prawdopodobna rozbieżność definicji, nie dowód niskiej kompetencji. | Ustalić obserwowalny moment potwierdzenia, zapisać jedną instrukcję i przeprowadzić nową próbę. |
+
+[Karta ćwiczenia dla prowadzącego](materialy/16_13_macierz_zgodnosci.html) wykorzystuje tę samą macierz. Nie jest kartą uczestnika ocenianej stacji i nie zawiera danych żadnej rzeczywistej osoby. W ćwiczeniu sprawdza się, czy oboje oceniający potrafią odtworzyć mianownik i nazwać rozbieżność krytyczną. Uzgodnione po rozmowie kody prowadź osobno: nie nadpisuj nimi niezależnych ocen wejściowych i nie licz ich jako dowodu większej zgodności początkowej.
+
 ## 16.13.6. Informacja zwrotna oparta na śladzie i próba korekcyjna
 
 Krótki komentarz po stacji powinien dać kursantowi coś, co może zrobić inaczej jeszcze na tych samych zajęciach. Użyj ciągu: **sytuacja → zachowanie → skutek dla zadania → jedno działanie → dowód w powtórzeniu**. Zapis „niesystematyczna osoba” nie wskazuje sytuacji ani ruchu, który można poprawić. Zapis „po karcie z pogorszeniem wypełniłaś pole odruchów, zanim przywołałaś odbiorcę” wskazuje moment i pozwala porównać powtórzenie bez przypisywania intencji. Zacznij od udanego zachowania, które jest warte zachowania, i konkretnej zmiany. Nie ukrywaj krytycznej informacji wśród pięciu zalet; nazwij kryterium wprost i uzgodnij krótki odcinek powtórki.
@@ -252,5 +273,7 @@ Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpow
 7. McMahon E, Jimenez FA, Lawrence K, Victor J; INACSL Standards Committee. Healthcare Simulation Standards of Best Practice: Evaluation of Learning and Performance. Clin Simul Nurs. 2021;58:54–56. [doi:10.1016/j.ecns.2021.08.016](https://doi.org/10.1016/j.ecns.2021.08.016).
 8. Decker S, Sapp A, Bibin L, Chidume T, Crawford SB, Fayyaz J, et al.; INACSL Standards Committee. Healthcare Simulation Standards of Best Practice: The Debriefing Process. Clin Simul Nurs. 2025;105:101775. [doi:10.1016/j.ecns.2025.101775](https://doi.org/10.1016/j.ecns.2025.101775).
 9. Agency for Healthcare Research and Quality. TeamSTEPPS Video Debrief Guide: Debrief in Emergency Department [Internet]. [AHRQ PDF, s. 1](https://www.ahrq.gov/sites/default/files/wysiwyg/teamstepps-program/video/debrief-emergency-dept-guide.pdf).
+
+10. Cohen J. A coefficient of agreement for nominal scales. Educ Psychol Meas. 1960;20(1):37–46. [doi:10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104).
 
 **Stan materiału:** wersja robocza do niezależnego przeglądu i próby Moodle. Do sprawdzenia pozostają m.in. porównywalność kart w praktyce, zakres osoby oceniającej, napisy i odtwarzanie filmów, rzeczywiste odseparowanie klucza od stacji uczestnika i użyteczność arkusza testowego. Wszystkie dane w przykładach są syntetyczne. Sprawdzenie techniczne plików nie jest walidacją progu, poświadczeniem kompetencji ani zatwierdzeniem do formalnego egzaminu.
