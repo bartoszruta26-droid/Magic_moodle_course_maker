@@ -328,6 +328,36 @@ Otwórz [polski komunikat Międzynarodowej Komisji Teologicznej z 3.04.2025](htt
 
 **Zadanie:** Najpierw nazwij różnicę między celem takiego komentarza a funkcją podpisanej [wspólnej deklaracji z 29 listopada](https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html).¹⁷ Jeśli masz dostęp do nagrania, zanotuj mówcę i położenie omawianego fragmentu przed przypisaniem mu tezy. **Wariant bez filmu:** zamiast opierać pracę na niedostępnym nagraniu, porównaj [polski list apostolski *In unitate fidei*](https://www.vatican.va/content/leo-xiv/pl/apost_letters/documents/20251123-in-unitate-fidei.html)²² z polskim komunikatem Komisji²⁹ i nazwij różnicę między wypowiedzią doktrynalno-duszpasterską a komunikatem zapowiadającym publikację. Nie nazywaj tych tekstów transkrypcją wywiadu.
 
+## 15. Pracownia katechety: jak udokumentować jedno twierdzenie
+
+### 15.1. Od dokumentu do scenariusza spotkania
+
+W *Dei Verbum* nr 7–10 Sobór opisuje, skąd pochodzi przekaz, jak trwa w Kościele i komu powierzone jest autentyczne wyjaśnianie depozytu.¹ W *Catechesi tradendae* nr 27 Jan Paweł II podejmuje inne pytanie: jak z tego przekazu ma czerpać katecheza. Podkreśla pracę z samymi tekstami biblijnymi, lekturę w życiu Kościoła oraz związek nauczania z liturgią i praktyką.³¹ Katecheta nie musi odtwarzać układu dokumentu, ale powinien umieć wskazać, z czego wynika jego główne twierdzenie i gdzie zaczyna się jego własny sposób wyjaśnienia.
+
+![Trzy kroki do przygotowania spotkania: wskaż twierdzenie i źródło, wybierz fragment i zadanie, oddziel metodę od normy. Wersja tekstowa w zadaniu poniżej.](assets/02_02_trzy_kroki_scenariusza.svg)
+
+**Wersja tekstowa:** Pismo jest słowem Bożym spisanym pod natchnieniem. Tradycja przekazuje to, co zostało powierzone apostołom. W ujęciu katolickim Pismo i Tradycja pozostają złączone w jednym depozycie. Magisterium służy słowu Bożemu, autentycznie je wyjaśniając; nie stanowi trzeciego źródła obok Pisma i Tradycji. Schemat jest pomocą dydaktyczną, a nie samodzielną wypowiedzią doktrynalną.¹
+
+**Zadanie (15 minut):** przygotuj trzy zdania do spotkania o słuchaniu słowa Bożego. Pierwsze sformułuj jako twierdzenie ze wskazaniem numeru dokumentu. W drugim zaproponuj czynność: uczestnicy czytają Łk 24,27 i rozmawiają o tym, co zmienia wyjaśnienie tekstu. W trzecim nazwij granicę przykładu: własny sposób pracy z grupą nie staje się przez to normą liturgiczną. Porównaj swoje trzy zdania z adhortacją, zachowując podział na nauczanie Kościoła, lekturę fragmentu i decyzję metodyczną.³¹
+
+### 15.2. Jak cytować Justyna za pośrednictwem Katechizmu
+
+KKK 1345 przywołuje *Pierwszą Apologię* Justyna jako wczesne świadectwo; początek przytoczenia można porównać z rozdz. 67. KKK 1346 rozróżnia liturgię słowa i liturgię eucharystyczną jako dwie części jednego aktu kultu. KKK 1347 odczytuje ten ruch w świetle spotkania z Chrystusem w Emaus.¹² ³² Są to trzy różne funkcje tekstu: świadectwo historyczne zacytowane w Katechizmie, współczesna synteza katechetyczna i lektura teologiczna opowiadania biblijnego. Katechizm cytujący Justyna nie jest drugim, niezależnym starożytnym świadkiem tego samego fragmentu.
+
+![Trzy funkcje tekstu: Justyn opisuje, Katechizm porządkuje, Emaus oświetla teologicznie. Wersja tekstowa w akapicie poprzedzającym schemat.](assets/02_02_justyn_katechizm_emaus.svg)
+
+| Zdanie w materiałach kursanta | Co poprawić przed publikacją |
+|---|---|
+| „Justyn opisuje czytania, po nich napomnienie i wspólną modlitwę” | Wskazać *Pierwszą Apologię* 67. Jeżeli korzystano tylko z KKK, uczciwie napisać „Justyn, cytowany w KKK 1345”. |
+| „Liturgia słowa i liturgia eucharystyczna stanowią jeden akt kultu” | Wskazać KKK 1346. Nie wkładać współczesnego sformułowania w usta Justyna. |
+| „Emaus dowodzi, że kolejność i teksty każdej niedzielnej celebracji wyglądały tak samo” | Wycofać twierdzenie historyczne. KKK 1347 odwołuje się do Emaus w interpretacji teologicznej, nie jako protokołu porównującego obrzędy. |
+
+**Próba samodzielna:** oznacz dwoma kolorami fragment KKK 1345: wypowiedź Katechizmu i fragment przytoczony za Justynem. Następnie zapisz, czy treść zdania można odszukać także w rozdz. 67. W wersji dostępnej bez kolorów użyj oznaczeń „fragment autora starożytnego” i „objaśnienie Katechizmu”. Za poprawny wynik uznaje się prawidłowe przypisanie obu głosów, a nie liczbę kolorów w notatce.
+
+### 15.3. Audiencja: to samo pytanie w dwóch formach
+
+Leon XIV w audiencji z 28 stycznia 2026 r. objaśnia jedność depozytu i związek Pisma z Tradycją, odsyłając do *Dei Verbum* nr 8–10.³³ Wybierz [nagranie pełnej audiencji Vatican News](https://www.youtube.com/watch?v=EV9bhDZLA7E) albo [polski tekst audiencji Stolicy Apostolskiej](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260128-udienza-generale.html).³³ ³⁴ W obu wariantach odpowiedz: jaką różnicę w sposobie przekazu omawia audiencja i dlaczego służba wyjaśniania nie czyni z Magisterium dodatkowego źródła? Polski tekst stanowi równoważny materiał do zadania o wypowiedzi, nie transkrypcję wszystkich części nagrania. Dla filmu 4 grudnia 2026 r. odczytano tytuł i kanał z metadanych YouTube; odtwarzanie, napisy i język całej ścieżki pozostają niepotwierdzone. Nie przypisujemy nagraniu niezweryfikowanego czasu fragmentu.
+
 ## Sprawdzenie wiedzy
 
 [20 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.
@@ -364,3 +394,7 @@ Otwórz [polski komunikat Międzynarodowej Komisji Teologicznej z 3.04.2025](htt
 28. Benedykt XVI. General Audience: Saint Irenaeus of Lyons [Internet]. Watykan; 2007 mar 28 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070328.html. Wersja włoska tej samej audiencji z polskim pozdrowieniem: https://www.vatican.va/content/benedict-xvi/it/audiences/2007/documents/hf_ben-xvi_aud_20070328.html.
 29. Międzynarodowa Komisja Teologiczna. Komunikat o publikacji dokumentu na 1700. rocznicę Soboru Powszechnego w Nicei [Internet]. Watykan; 2025 kwi 3 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_pl.html.
 30. EWTN Polska. Papież Leon XIV jedzie po jedność Kościoła – z Nicei ks. Przemysław Szewczyk i M. Wolińska-Riedi [wideo w Internecie]. YouTube; 2025 lis 28 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=lKUCtHMXx4Y.
+31. Jan Paweł II. Catechesi tradendae: adhortacja apostolska, nr 27 [Internet]. Watykan; 1979 paź 16 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html.
+32. Kościół katolicki. Katechizm Kościoła Katolickiego: The Liturgical Celebration of the Eucharist, nr 1345–1347 [Internet]. Watykan [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/iv_the_liturgical_celebration_of_the_eucharist.index.html.
+33. Leon XIV. Jeden święty depozyt. Związek między Pismem Świętym a Tradycją: audiencja generalna [Internet]. Watykan; 2026 sty 28 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260128-udienza-generale.html.
+34. Vatican News. January 28, 2026 General Audience- Pope Leo XIV [wideo w Internecie]. YouTube; 2026 sty 28 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=EV9bhDZLA7E.
