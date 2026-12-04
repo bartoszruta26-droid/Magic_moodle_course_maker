@@ -95,3 +95,21 @@
 ~Uznać pierwszą próbę na pewno za kłamstwo.
 ~Rozpoznać zaburzenie funkcjonalne wyłącznie dlatego, że dane nie pasują do jednej mapy.
 }
+
+::NEURO_16_11_lovett_bierny::W symulacji prowadzący poruszył stopą, ale nie oceniono ruchu czynnego. Jaki zapis jest właściwy? {
+=Ruch bierny i brak wiarygodnej oceny czynnej#Dostrzeżenie ruchu biernego nie pozwala nadać stopnia 2.
+~Stopień 2 w skali Lovetta#Do tego potrzeba czynnego ruchu w odciążeniu zgodnie z protokołem.
+~Stopień 0 w skali MRC#Nie oceniono skurczu w ważnej próbie.
+}
+
+::NEURO_16_11_lovett_bol::Co zapisać jeśli ruch w odciążeniu widziano ale próbę przeciw grawitacji przerwano z powodu bólu przed uzyskaniem miarodajnej obserwacji? {
+=Opisać ruch w odciążeniu oraz przerwaną próbę i jej powód#To nie to samo co wiarygodnie stwierdzony brak ruchu przeciw grawitacji.
+~Potwierdzić niemożność ruchu przeciw grawitacji#Przerwanie próby nie jest wynikiem pomiaru.
+~Wykreślić obie informacje#Pierwsza obserwacja i ograniczenie drugiej pomagają zrozumieć zapis.
+}
+
+::NEURO_16_11_lovett_porownanie::Dwie karty podają 2 i 3 lecz na drugiej nie ma nazwy skali i warunków próby. Co jest uzasadnione? {
+=Zachować oba wpisy i zaznaczyć brak podstaw do jednoznacznego porównania#Sama liczba nie identyfikuje protokołu.
+~Podać procentowy przyrost siły#Skala porządkowa nie jest pomiarem procentowym.
+~Rozpoznać zmianę lokalizacji uszkodzenia#Liczby bez warunków tego nie rozstrzygają.
+}
