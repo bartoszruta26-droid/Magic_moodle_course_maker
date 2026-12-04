@@ -383,6 +383,34 @@ def test_publish_routes_book_activity_to_book_endpoint(tmp_path):
     record = next(iter(state["activities_completed"].values()))
     assert record["chapterids"] == [{"sourceid": sourceid, "chapterid": 55}]
 
+    # Simulate the original v1 manifest and verify the existing remote mapping
+    # survives conversion to v2 without allocating a new book or chapter.
+    legacy_path = tmp_path / "publish.json"
+    state["version"] = 1
+    state.pop("identity_sha256")
+    legacy_path.write_text(json.dumps(state), encoding="utf-8")
+    legacy_idnumber = next(iter(state["activities_completed"]))
+
+    class ResumeClient(FakeClient):
+        def ensure_course(self, payload):
+            raise AssertionError("Existing course must not be recreated")
+
+        def get_course_by_shortname(self, shortname):
+            return {"id": 42, "shortname": shortname}
+
+        def create_book(self, courseid, sectionnum, activity):
+            assert courseid == 42
+            assert activity["idnumber"] == legacy_idnumber
+            assert activity["chapterids"] == [{"sourceid": sourceid, "chapterid": 55}]
+            return {"created": False, "chapterids": activity["chapterids"]}
+
+    publish_course(ResumeClient(), course, 2, state_file=legacy_path)
+    migrated = json.loads(legacy_path.read_text(encoding="utf-8"))
+    assert migrated["version"] == 2
+    assert migrated["identity_sha256"]
+    assert migrated["status"] == "complete"
+    assert migrated["activities_completed"][legacy_idnumber]["chapterids"] == record["chapterids"]
+
 
 def _sample_quiz_course(tmp_path: Path):
     section = tmp_path / "sections" / "01"
