@@ -165,3 +165,24 @@
 ~Odtworzenie ciemności w staniu na potrzeby symulacji#Karta tekstowa zastępuje niebezpieczną próbę.
 ~Wpisanie że czucie ułożenia było prawidłowe#Brak pomiaru nie potwierdza prawidłowości.
 }
+
+::NEURO_16_12_seria_stale_tempo::W fikcyjnej karcie rytm od pierwszego ruchu jest wolny, a amplituda nie maleje. Jaki wpis jest najtrafniejszy? {
+=Stałe spowolnienie w obserwowanej serii, bez wyraźnej zmiany amplitudy#Opis zachowuje to, co faktycznie zapisano.
+~Narastające zmniejszanie amplitudy#Takiej zmiany nie zaobserwowano.
+~Pewna przyczyna neurologiczna spowolnienia#Opis ruchu nie rozpoznaje przyczyny.
+~Brak ograniczeń funkcjonalnych#Seria nie przesądza wyniku czynności codziennych.
+}
+
+::NEURO_16_12_seria_bol::Ból kciuka spowodował zakończenie badania przed porównywalną serią. Co należy zapisać? {
+=Próba nieporównywalna z powodu bólu, bez wyniku liczbowego#Brak miarodajnej próby to nie jej wynik ujemny.
+~Brak zmniejszania amplitudy w całej serii#Całej serii nie wykonano.
+~Wynik zerowy, bo próby nie dokończono#Nie punktuje się niewykonanej próby.
+~Pewne rozpoznanie na podstawie bólu#Ból ogranicza interpretację i nie rozstrzyga przyczyny.
+}
+
+::NEURO_16_12_seria_nieporownywalna::Dwie strony badano po różnych instrukcjach i nie nagrano początku drugiej serii. Co wolno przekazać? {
+=Różne warunki i niepełny zapis ograniczają porównanie#Należy określić warunki i braki przed wnioskowaniem.
+~Różnica na pewno pochodzi od badanego#Zadania nie były równoważne.
+~Druga seria zaczęła się od takiej samej amplitudy#Początku nie zarejestrowano.
+~Zakres pierwszej serii wystarcza do rozpoznania#Porównanie nie jest kompletną oceną kliniczną.
+}
