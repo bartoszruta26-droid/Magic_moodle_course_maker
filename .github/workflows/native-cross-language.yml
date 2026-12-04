@@ -30,6 +30,16 @@ jobs:
           cmake -S native/cpp -B build/native-cpp -DMM_ENABLE_ASM=ON -DCMAKE_BUILD_TYPE=Release
           time cmake --build build/native-cpp --parallel 2
           ctest --test-dir build/native-cpp --output-on-failure
+      - name: Test portable C++ without ASM under sanitizers
+        run: |
+          cmake -S native/cpp -B build/native-cpp-sanitized -DMM_ENABLE_ASM=OFF -DMM_ENABLE_SANITIZERS=ON -DCMAKE_BUILD_TYPE=Debug
+          cmake --build build/native-cpp-sanitized --parallel 2
+          ASAN_OPTIONS=detect_leaks=1 UBSAN_OPTIONS=halt_on_error=1 ctest --test-dir build/native-cpp-sanitized --output-on-failure
+      - name: Test ASM-enabled integration under sanitizers
+        run: |
+          cmake -S native/cpp -B build/native-asm-sanitized -DMM_ENABLE_ASM=ON -DMM_ENABLE_SANITIZERS=ON -DCMAKE_BUILD_TYPE=Debug
+          cmake --build build/native-asm-sanitized --parallel 2
+          ASAN_OPTIONS=detect_leaks=1 UBSAN_OPTIONS=halt_on_error=1 ctest --test-dir build/native-asm-sanitized --output-on-failure
       - run: python -m pytest -q tests/core/test_native_scan_experiment.py
       - run: python -m magic_moodle.native_scan_experiment --rust native/rust/target/release/mm-scan --cpp build/native-cpp/mm-scan-cpp --output build/performance/native-scan.json
       - uses: actions/upload-artifact@v4
