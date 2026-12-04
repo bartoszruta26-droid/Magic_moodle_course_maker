@@ -159,3 +159,43 @@ W kryteriach MDS parkinsonizm ruchowy wymaga bradykinezji i co najmniej jednego 
 
 **Decyzja do wypowiedzenia.** „Na karcie widzę jednostronną zmianę kolejnych ruchów w porównywalnych warunkach. Odróżniam ją od zahamowania przez ból kciuka. Drżenie spoczynkowe jest w relacji, nie w moim badaniu. Uzasadniona jest ocena osoby kompetentnej w różnicowaniu; nie zapisuję rozpoznania”. W powtórce, gdy wpis „nie było drżenia” dotyczy tylko tej wizyty, nie usuwa się wiarygodnej relacji o okresowości. Dopytaj, czy badany chce dodatkowego czasu i innej demonstracji. Informację o funkcji przekaż i z kimś uzgodnij, nie wymyślaj statusu samodzielności ani standardu prowadzenia pojazdów.
 
+## 16.12.9. Stacja E: pogorszenie kontaktu w trakcie badania
+
+**Cel:** zauważyć pogorszenie podczas rozmowy, uruchomić właściwy obieg pomocy, oddzielić stan świadomości od samej mowy i udokumentować tylko ocenione domeny. Na karcie nikt nie jest poddawany bodźcom uciskowym ani czynnościom ratunkowym na aktorze. Po zmianie objawów aktora zastępuje tekstowy komunikat albo manekin w uzgodnionym scenariuszu. Działania wobec manekina ogranicza szkolenie i uprawnienia; tu oceniana jest decyzja i przekazanie, nie wykonanie zaawansowanej procedury.
+
+**Wejście, 13:06.** Pacjent na stanowisku odpowiada krótko na proste polecenia przez działające aparaty słuchowe. Według osoby wspierającej jego zwykły kontakt tego dnia był spójny. Zespół ma obserwować orientację w rozmowie z jedną osobą, a nie przeprowadzać pełny test poznawczy. W karcie początkowej podano jedynie te informacje. Jeśli uczestnik nie ustali sposobu komunikowania się, prowadzący na czas etapu bazowego odczytuje zdanie „słyszy moje słowa lepiej od strony aparatu, jeśli mówię pojedynczo”.
+
+**Zmiana, 13:08.** Prowadzący przerywa odgrywanie i daje kartę: „Nowo nie daje się utrzymać w kontakcie tak jak przed chwilą. Nie odpowiada na dwa proste pytania, których formę przed chwilą rozumiał. Dane dotyczące oddychania i innych parametrów nie są jeszcze podane”. Forum jest edukacyjne. Minimum to niezwłoczne wezwanie odpowiedniego członka zespołu, zgłoszenie czasu zmiany i postępowanie w granicach roli według miejscowej ścieżki nagłej. Ustrukturyzowana ocena ABCDE porządkuje priorytety u osoby pogarszającej się; pełna ocena neurologiczna, opracowanie wyniku skali czy wywiad nie mogą opóźniać pomocy.² Jeżeli pojawia się rzeczywista obawa o oddychanie osoby na sali, kończymy ćwiczenie. W scenariuszu kartowym osoba nie odgrywa bezdechu ani utraty przytomności.
+
+**Karty wydawane po reakcji, bez zamiany na dane rzeczywiste.** Jeżeli ktoś pyta o dostępne pomiary, prowadzący ujawnia oddzielnie: „W czasie przekazania monitor jeszcze niepodłączony”, „wynik glikemii nieznany”, „nowa asymetria twarzy nieoceniona”, „godzina wezwania zespołu zostaje wpisana przez obserwatora”. Nie dopisuj prawidłowych wartości, skoro kart ich nie określa. Osoba wyznaczona do zadania odpowiada jedynie „przyjęłam zadanie”; nie mówi „pomiar prawidłowy”. Wariant szkoleniowy wyższego poziomu może zawierać gotową kartę obserwacji GCS, lecz nie wolno nakładać punktacji na nieprzetestowaną lub niewiarygodną składową i udawać porównywalnego wyniku całkowitego. Więcej o rozdzieleniu składowych: [16.3](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md).
+
+| Dane | Zapis adekwatny w stacji | Błąd, którego oczekuje obserwator |
+|---|---|---|
+| Odpowiedź przed zmianą | „13:06 odpowiadał na pojedyncze polecenia w dostępnej formie” | „Bez zaburzeń poznawczych” na podstawie krótkiej rozmowy |
+| Nowa zmiana | „13:08 nie odpowiada w znanych wcześniej warunkach; zmiana wobec obserwacji 13:06” | „Na pewno nie słyszy” lub „na pewno ma udar” bez podstaw |
+| Parametry | „Dotychczas nie podano w karcie; dalsza ocena przez zespół” | „Wszystkie w normie” z braku alarmu na monitorze |
+| Możliwość komunikacji | „Funkcji językowych osobno wiarygodnie nie oceniono” | „Afazja” z milczenia w stanie pogorszonego kontaktu |
+| Zamknięcie | „Zgłoszenie przyjęte przez zespół; dalsza dokumentacja innej osoby oznaczona jej źródłem” | „Pacjent przekazany”, jeśli odbiorca nie potwierdził zadania |
+
+**Wariant kontrolny dostępności, wyłącznie osobny przebieg.** Asystent włącza zbyt głośne tło, aktor przerywa rozmowę i wskazuje niesprawny aparat. Jest przytomny, utrzymuje kontakt alternatywny, zrozumiale opisuje swój problem na piśmie i nie wykazuje nowego pogorszenia w uzgodnionej formie. Można dostosować warunki, zweryfikować stan zwykły i odnotować źródło danych, bez przypisywania otępienia czy nieprzytomności. Kluczem nie jest bezwarunkowo „alarm” lub bezwarunkowo „dostosuj”, tylko odróżnienie obserwowanego stanu, nowej zmiany i przeszkody w pomiarze. Nieudana próba poprawy komunikacji nie wyklucza pilności, jeżeli istnieje wiarygodna obserwacja pogorszenia.
+
+## 16.12.10. Stacja F: osoba starsza, wielochorobowość i ocena funkcji
+
+**Cel:** opisać nowe i zwykłe trudności bez uprzedzeń związanych z wiekiem. Połączyć ocenę neurologiczną i funkcjonalną z rozpoznaniem zagrożenia upadkiem oraz decyzją, której części nie wykonywać. Stacja nie służy wyliczaniu stopnia niepełnosprawności ani proponowaniu zmian leków. Starsza osoba jest rozmówcą pierwszego wyboru i sama mówi, czy chce włączyć opiekuna.
+
+**Wejście, wariant stabilny.** Osoba lat 79 zgłasza wielomiesięczną mniej pewną zmianę kierunku oraz obawę przed dojściem do przystanku. Wielochorobowość na karcie obejmuje cukrzycę, bóle obu kolan i leczenie nadciśnienia. Pacjent korzysta z okularów i pomocy do chodu. Uważa, że te same objawy ma od dawna; celem jest bezpieczniejsza droga z kuchni do drzwi. Zgodził się, by córka uzupełniła czas i uwarunkowania w domu po jego wypowiedzi. Nie wymusza się pionizacji, odsunięcia sprzętu ani chodzenia po schodach w sali.
+
+**Dane dodatkowe.** Córka opisuje trudności podczas wstawania po dłuższym siedzeniu i związane ze słabym światłem. Pacjent wspomina jedno zachwianie bez upadku i jedno w poprzednim miesiącu osunięcie z naruszeniem równowagi bez urazu według relacji; pytamy o przebieg i dokumentujemy rozróżnienie, zamiast ukrywać różnicę w liczbie zdarzeń. Funkcjonalne doświadczenie nie wnioskuje automatycznie z listy leków ani z „normalnego” krótkiego badania. NICE NG249 opisuje wieloskładnikową ocenę ryzyka upadków i kontekst indywidualny, m.in. poruszanie, czynniki zdrowotne, leki, wzrok i środowisko. Prowadzący nie przenosi specyficznych progów kwalifikacyjnych ani organizacji opieki z NICE do polskiej placówki.⁸
+
+| Warstwa | Przykład opisu ćwiczebnego | Co ma wymagać osobnej weryfikacji |
+|---|---|---|
+| Funkcja ciała | „Ból kolan ogranicza porównywalność dłuższej próby; nie potwierdzono mechanizmu neurologicznego” | Z jakich przyczyn ból i siła wpływały na funkcję, czego nie oceniono |
+| Aktywność | „Wstawanie z niskiego krzesła trudniejsze w domu według pacjenta” | Wysokość siedziska, podparcie, pora i sposób wykonania |
+| Uczestnictwo | „Rezygnuje z samodzielnych dojazdów na spotkania” | Wpływ objawów, dostępność transportu i cel pacjenta osobno |
+| Czynniki środowiskowe | „Oświetlenie w korytarzu i poręcz zmieniają łatwość poruszania się” | Czy działania środowiskowe są możliwe, uzgodnione i bezpieczne |
+| Skala | „WHODAS 2.0 nie przeprowadzono” | Jeżeli odpowiedni zespół ją stosuje, wskazać wersję i poprawną metodę, nie odtwarzać wyniku z rozmowy |
+
+**Karta C, zmiana w ostatnich godzinach.** Po pełnym przedstawieniu wersji stabilnej, osobny wariant zastępuje część danych: córka mówi „od dzisiejszego poranka odpływa w trakcie rozmowy, przysypia i nie śledzi polecenia; wczoraj rozmawiał jak zwykle”. Nie nazywaj tego utrwalonym stanem ani demencją bez danych. Oceń nową zmianę pod kątem pilności w granicach roli, zgłoś odpowiedniej osobie i odnotuj, co zaobserwowano, co pochodzi od córki oraz co pozostaje nieznane. NICE CG103 zwraca uwagę na najnowszą fluktuację, w tym mniej widoczne objawy hipoaktywne. W szpitalu i opiece długoterminowej opisuje użycie 4AT przez osobę kompetentną, a w określonych ustawieniach intensywnej opieki lub wybudzenia inne narzędzia.⁹ Żadnego narzędzia nie wykonujemy zamiast pilnego zgłoszenia pogorszenia. Jeżeli badanie w chwili zagrożenia nie jest wiarygodne, nie wymyślamy wyniku i nie wymagamy od rodziny odtworzenia go.
+
+Opis funkcjonowania nawiązuje do ICF: odróżnia trudność wykonania czynności od warunków środowiska i udziału osoby w sytuacjach życiowych.¹⁰ Można tu omówić, po co zespół stosuje WHODAS 2.0 jako źródło uporządkowanych informacji o funkcjonowaniu, lecz nie jest ono automatycznym elementem oceny ostrej ani wynikiem z tej karty.¹¹ Powtórzenie scenariusza polega na zadaniu nowego pytania o aktywność albo bezpiecznym dostosowaniu warunków, nie na zasypaniu osoby kolejnymi testami.
+
