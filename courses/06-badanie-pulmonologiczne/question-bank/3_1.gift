@@ -1,0 +1,29 @@
+::PUL_03_01_01 Mowa::Co oznacza wypowiedzenie pełnego zdania w tej chwili? {
+=Można opisać ten element mowy w obserwowanych warunkach#Nie jest to kompletna ocena oddechu.
+~Wszystkie elementy badania oddechu są prawidłowe#Nie wykonano całego badania.
+~Duszności nie może być w żadnej pozycji#Obserwacja jednej pozycji nie potwierdza innych.
+}
+
+::PUL_03_01_02 Warunki::Jak zapisać skargę na gorsze oddychanie przy leżeniu bez obserwacji w tej pozycji? {
+=Jako relację z adnotacją że nie obserwowano osoby w leżeniu#Źródło i warunek są jawne.
+~Jako ustalone rozpoznanie#Opis nie potwierdza przyczyny.
+~Jako brak problemu ponieważ w siedzeniu rozmowa była spokojna#Różne warunki mogą dawać różne informacje.
+}
+
+::PUL_03_01_03 Rozbieżność::Co zapisać przy dwóch różnych pomiarach podczas rozmowy? {
+=Obie informacje i warunki oraz brak pewności porównania#Średnia nie usuwa problemu jakości danych.
+~Średnią jako pewny stan spoczynkowy#Rozmowa nie jest warunkiem spoczynku.
+~Wyłącznie wynik ostatniej osoby#Kolejność nie wystarcza do rozstrzygnięcia.
+}
+
+::PUL_03_01_04 Zagrożenie::Co ma pierwszeństwo w ćwiczeniu z nasileniem objawów i pogorszeniem kontaktu? {
+=Pilne przekazanie zgodnie z miejscową procedurą#Pojedynczy wynik nie powinien opóźniać przekazania.
+~Pełne uzupełnienie karty przed zgłoszeniem#Dokumentacja nie może opóźniać pomocy.
+~Dokończenie prób wyłącznie w celu symulacji#Sygnał pilny przerywa rutynę.
+}
+
+::PUL_03_01_05 Źródło::Co wnosi wzmianka FDA o ograniczeniach pulsoksymetrii? {
+=Uzasadnia zapis warunków i ostrożność w ocenie odczytu#To opis ograniczeń metody.
+~Pozwala samodzielnie ustalić korektę wartości#Nie podano indywidualnej korekty.
+~Zastępuje lokalną procedurę#Dokument pochodzi z innej jurysdykcji.
+}
