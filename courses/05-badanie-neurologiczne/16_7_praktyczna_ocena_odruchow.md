@@ -143,6 +143,48 @@ W zapisie podaj stronę, pozycję, to, czy odpowiedź była rytmiczna, oraz czy 
 
 **Bank ćwiczeń:** [12 pytań GIFT do lekcji 16.7](question-bank/16_07.gift). Kryteria dotyczą wyboru bezpiecznego i miarodajnego opisu, nie umożliwiają samodzielnego prowadzenia badania klinicznego.
 
+## 16.7.11. Od odpowiedzi przyłóżkowej do hipotezy o lokalizacji
+
+Test odruchu głębokiego obserwuje odpowiedź całego układu w jednej sytuacji: bodziec musi trafić w odpowiednie miejsce, tkanka musi otrzymać krótkie rozciągnięcie, układ nerwowy musi przewieść sygnał i wytworzyć odpowiedź, a badający musi ją zauważyć. Segment rdzenia, wejście czuciowe, nerw, mięsień i wpływ dróg zstępujących są elementami tego modelu. Różne przyczyny mogą prowadzić do podobnego wyniku na poziomie samej obserwacji.¹ Dlatego przy słabszej odpowiedzi najpierw rozdziel jakość próby od możliwej patologii: dobrze wykonywane badanie nie polega na porównywaniu samych liczb.
+
+| Wzorzec danych | Hipoteza, którą można rozważyć | Co trzeba jeszcze odróżnić |
+|---|---|---|
+| Jeden odruch wyraźnie słabszy w powtarzalnej próbie, inne porównywalne | Zmiana dotycząca elementu łuku lub okolicy badania | Wcześniejszy stan, zabieg, ograniczenie miejscowe, pozycja i pozostałe dane czuciowo-ruchowe |
+| Kilka odruchów dystalnych osłabionych obustronnie z dystalnymi objawami czuciowymi | Wzorzec pasujący do zaburzeń obwodowych, nie określenie konkretnej przyczyny | Wiek, choroby współistniejące, warunki badania, czas i dynamika; zespół objawów jest ważniejszy od pojedynczej odpowiedzi |
+| Żywy odruch z innymi danymi z tej samej lub innej kończyny | Możliwy wpływ zaburzeń kontroli zstępującej | Napięcie wyjściowe, ruch czynny po bodźcu, symetria, łączność z motoryką i czuciem |
+| Mieszany układ: słabsza odpowiedź w jednej okolicy, żywsze w innych | Możliwość jednoczesnych mechanizmów lub ograniczeń poszczególnych prób | Zgodność porównania w każdej okolicy z osobna; nie sprowadzaj całej osoby do jednej etykiety |
+| Wynik obciążony bólem lub nieporównywalną techniką | Ocena ograniczona, hipoteza nierozstrzygnięta | Wybór bezpiecznego następnego kroku: inny punkt, powtórzenie przy właściwych warunkach, konsultacja albo odroczenie |
+
+**Zastosowanie:** po rozpoznaniu wzorca wskaż najpierw jeden fakt, który go wspiera, i jeden fakt, który jeszcze do niego nie pasuje. Przykład: „Prawy odruch z mięśnia dwugłowego mniej wyraźny w dwóch porównywalnych próbach, ale zakres porównania innych odruchów jest niepełny; osoba zgłasza przewlekłą bolesność barku. Nie da się na tej podstawie przypisać poziomu uszkodzenia”. To lepsza informacja niż „deficyt C5” wpisany przed zebraniem danych. Zobacz, jak porównywać [mapę czucia w lekcji 16.6](16_6_praktyczne_badanie_czucia.md) z [oceną ruchu w 16.5](16_5_praktyczna_ocena_funkcji_motorycznych.md).
+
+### Gdy wywiad i wynik „nie pasują”
+
+Osoba może zgłaszać nietypowy chód lub pogorszenie sprawności rąk mimo braku łatwo zauważalnej odpowiedzi wyprostnej palucha. Nie zaniżaj pilności wyłącznie dlatego, że pojedynczy znak nie wystąpił; ocena zależy od przebiegu, współistniejących objawów i tego, które próby były rzeczywiście miarodajne. Brytyjskie zalecenia NICE NG127 wymieniają między innymi zaburzenia chodu, niezdarność lub osłabienie rąk albo nóg, żywe odruchy głębokie i odpowiedzi wyprostne jako ważne wyjątki od postępowania zachowawczego dotyczącego stabilnych objawów radikulopatii szyjnej; ich zapis dotyczy określonej populacji i ścieżek brytyjskich.⁷ Na kursie uczymy rozpoznania układu zmieniającego dalszą ocenę, a nie stosowania zagranicznego terminu skierowania w polskim systemie.
+
+W prospektywnym badaniu kliniczno-kontrolnym Rhee i wsp. część osób z grupy operowanej mielopatii szyjnej nie wykazała klasycznych oznak badanych w tym projekcie.⁸ Wynik nie świadczy, że odruchy są nieprzydatne; przypomina, że brak objawu z małego zestawu nie może zastąpić całościowej oceny. Była to grupa z jednego ośrodka i z określoną definicją przypadków, nie próba przesiewowa wszystkich osób z bólem szyi. Nie używaj odsetka z tego badania jako indywidualnego prawdopodobieństwa rozpoznania.
+
+### Działanie zależne od pilności, nie od skończenia tabeli
+
+```mermaid
+flowchart TD
+    A["Objaw i czas początku przedstawione w wywiadzie"] --> B{"Świeża alarmowa zmiana?"}
+    B -->|Tak| C["Przerwij planową stację i uruchom odpowiednią pomoc"]
+    B -->|Nie| D["Oceń porównywalność prób oraz dane o ruchu i czuciu"]
+    D --> E{"Ograniczenie techniczne lub niespójny wynik?"}
+    E -->|Tak| F["Zapisz ograniczenie i bezpieczny sposób wyjaśnienia"]
+    E -->|Nie| G["Zapisz rozkład i hipotezę z ograniczeniem"]
+    F --> H["Przekaż obserwację, dynamikę i następny krok"]
+    G --> H
+```
+
+**Opis schematu:** Najpierw ustala się, czy wywiad wymaga pilnego działania. Dopiero gdy jest bezpiecznie, porównuje się dane niezależne od stopnia pojedynczego odruchu. Rzetelna niepewność jest możliwym wynikiem badania; nie jest powodem, by wypisywać nieobserwowane dane.
+
+**Trzy różne przykłady decyzji:**
+
+1. **Nowe jednostronne osłabienie z nagłym zaburzeniem mowy:** pomiń dalszą stację i uruchom właściwą ścieżkę pomocy. W Polsce portal Pacjent.gov.pl wskazuje 112 lub 999 przy podejrzeniu udaru.² Jeżeli można to zrobić bez zwłoki, zanotuj wiarygodny czas początku lub ostatni moment bez objawu. Nie próbuj na podstawie zachowanego odruchu potwierdzać ani wykluczać udaru.
+2. **Narastające trudności chodu i niezgrabność dłoni zgłaszane w nieostrej sytuacji:** nie sprowadzaj problemu do jednego złego wyniku ani do typowego bólu szyi tylko z przyzwyczajenia. Przekaż dane o postępie, funkcjach, niepełnych elementach próby i potrzebie odpowiedniej oceny, zgodnie z lokalną procedurą. Nie ryzykuj próby chodu, jeżeli na stacji nie można zapewnić bezpieczeństwa.⁷˒⁸
+3. **Przewlekły miejscowy problem z podparciem i brak porównywalnej próby odruchu:** nie wpisuj zera ani nie wnioskuj o całym łuku. Wskaż, czy można odroczyć czynność, użyć bezpiecznego wariantu w zakresie uprawnień lub przekazać potrzebę ponownej oceny. Nie odwołuj jakiegokolwiek dalszego rozpoznania z powodu niewykonania stacji.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Odruchy głębokie kończyny górnej, wersja demonstracyjna](https://neurologicexam.med.utah.edu/adult/html/motor_normal.html#04). University of Utah, NeuroLogic Examination. Wydawca opisuje wybrane odruchy i podaje własną legendę skali. Na stacji porównaj przede wszystkim sposób podparcia, obserwacji i identyczność warunków, nie przepisuj legendy do innego protokołu.
@@ -158,3 +200,5 @@ Oba adresy i tytuły sprawdzono 4 grudnia 2026 r. czasu polskiego. Angielski opi
 4. Walker HK. The plantar reflex. W: Walker HK, Hall WD, Hurst JW, red. Clinical Methods: The History, Physical, and Laboratory Examinations. 3 wyd. Boston: Butterworths; 1990. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK397/). Opis typu odpowiedzi i ruchu obronnego; techniki historyczne nie stanowią instrukcji stanowiska.
 5. Araújo R, Firmino-Machado J, Correia P, Leitão-Marques M, Carvalho J, Silva M, et al. The plantar reflex: a study of observer agreement, sensitivity, and observer bias. Neurol Clin Pract. 2015;5(4):309–316. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29443235/).
 6. Zimmerman B, Hubbard JB. Clonus. StatPearls [Internet]. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30521283/). Źródło opisu zjawiska, nie instrukcja postępowania dla pacjenta.
+7. National Institute for Health and Care Excellence. Suspected neurological conditions: recognition and referral. NG127, zalecenia dla osób >16 lat, zwłaszcza 1.10.4 i 1.10.11 [Internet]. [NICE](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16). Organizacja opieki w Wielkiej Brytanii; nie zastępuje polskiej ścieżki.
+8. Rhee JM, Heflin JA, Hamasaki T, Freedman B. Prevalence of physical signs in cervical myelopathy: a prospective, controlled study. Spine (Phila Pa 1976). 2009;34(9):890–895. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19352222/).
