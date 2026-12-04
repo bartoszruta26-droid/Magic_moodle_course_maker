@@ -262,6 +262,35 @@ Poniższe rekordy są krótkimi zadaniami na zastosowanie kryteriów, nie rzeczy
 
 **Sprawdzenie rozumowania:** uczestnik oddaje cztery zdania: jakie jest źródło, jaki adresat lub zakres, jaki fakt zmienia ocenę, czego nie udało się potwierdzić. Prowadzący ocenia wniosek oraz granice wniosku osobno. Samo podanie numeru kanonu nie zastępuje powiązania go z konkretnym faktem.
 
+### 4.8. Warsztat diecezjalny: od głosu doradczego do statutu
+
+Synod diecezjalny jest sposobem wspierania biskupa w zarządzaniu konkretnym Kościołem partykularnym, a nie odrębnym od biskupa prawodawcą (kan. 460 i 466 [25]). Głos doradczy członków ma rzeczywiste znaczenie w pracy: wnosi doświadczenie, pozwala zgłaszać poprawki i wskazywać skutki dla wspólnot. Nie jest jednak tym samym co decyzja normatywna. Kan. 466 wiąże podpisanie i publikację deklaracji i dekretów synodu z autorytetem biskupa diecezjalnego. Instrukcja z 1997 r. omawia osobno zwołanie, pracę przygotowawczą, konsultację, sesje i wydanie rozstrzygnięć [26]. Nie wolno używać reguł synodu diecezjalnego zamiennie z kan. 455 dotyczącym konferencji biskupów.
+
+```mermaid
+flowchart TD
+    A["Biskup zwołuje synod"] --> B["Praca dokumentu roboczego"]
+    B --> C["Konsultacje i uwagi"]
+    C --> D["Głos doradczy zgromadzenia"]
+    D --> E["Zatwierdzenie i akt promulgacji"]
+    E --> F["Wejście w życie we wskazanym zakresie"]
+    E --> G["Sprawdź oficjalnie ogłoszony tekst i aneksy"]
+```
+
+Alternatywa tekstowa: po zwołaniu mogą następować przygotowanie projektu, konsultacje i głosowanie doradcze. Rozpoznanie prawa partykularnego wymaga ustalenia aktu właściwego prawodawcy, tekstu ogłoszonego, aneksów, wskazanego terminu i terytorium. To schemat do czytania źródła, nie zastępuje indywidualnej oceny sytuacji.
+
+#### Metryka rzeczywistej publikacji diecezjalnej
+
+W zbiorze III Synodu Diecezji Sandomierskiej są osobne strony z dekretem zwołania nr 187/17 oraz dekretem zatwierdzenia i promulgacji nr 352/22 [27]. Pierwszy świadczy o zwołaniu synodu: podpisano go 24 lutego 2017 r., a uroczyste rozpoczęcie wyznaczono na 25 marca 2017 r. Drugi podpisał biskup Krzysztof Nitkiewicz 2 czerwca 2022 r. Dokument określa statuty wraz z aneksami jako prawo partykularne diecezji i wskazuje początek obowiązywania **1 sierpnia 2022 r.** Daty wcześniejszej sesji lub głosowania nie są tą datą. To odczyt wydania z 2022 r., nie twierdzenie o niezmienności poszczególnych przepisów do dziś.
+
+| Sprawdź | Wniosek oparty na publikacji | Nie można dopisać z samego cytatu |
+|---|---|---|
+| Zwołanie, nr 187/17 | Rozpoznano osobny dokument dotyczący rozpoczęcia prac. | Wszystkie późniejsze normy wiązały od dnia inauguracji. |
+| Dekret nr 352/22 i jego aneksy | Zidentyfikowano prawodawcę, terytorium, zbiór i podaną datę obowiązywania. | Akt jest normą dla każdej diecezji albo odczyt PDF zastępuje sprawdzenie późniejszej zmiany. |
+| Rozdz. 3.4.1, nr 319–324 | Zidentyfikowano konkretne zadania organizacyjne wskazanego wydziału działającego w imieniu biskupa. | Wydział staje się drugim prawodawcą albo otrzymuje wszystkie kompetencje biskupa. |
+| Rozdz. 3.4.1, nr 326–328 | Można porównać zalecenie dotyczące wyznania wiary z wyraźniej sformułowanym obowiązkiem formacji w tym zbiorze. | Każdy punkt ma ten sam typ normatywny, a samo słowo znosi potrzebę czytania kontekstu. |
+
+**Ćwiczenie z metodą zastępczą:** w [karcie źródeł (CSV)](assets/02_06_karta_kep_synod.csv) odczytaj numery aktów i rodzaj dowodu. Gdy przeglądarka nie wspiera użytego odnośnika do strony PDF, znajdź nagłówki dekretów lub numer ustępu w spisie i zapisz, czy korzystasz z numeru drukowanego czy z licznika stron PDF. Porównaj sytuację rzeczywistą z przykładem z §4.2.1: *recognitio* wskazane w metryce aktu KEP nie jest podpisem biskupa pod sandomierskimi statutami, a zadania wydziału diecezji nie wynikają automatycznie z krajowych wymagań dla kandydatów na katechistów. Wynik zaliczenia ćwiczenia: dwa poprawne cytaty z rozróżnieniem wydawcy, zakresu i czego tekst nie dowodzi.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 [Vatican News, „Lettera Apostolica Antiquum ministerium – Papa Francesco istituisce il ministero di catechista”](https://www.youtube.com/watch?v=xIV64KHQpuo), YouTube, 11.05.2021, metadane oficjalnego kanału rozpoznane 4.12.2026. Tytuł i opis określają prezentację z Biura Prasowego; IT według strony i charakteru prezentacji. Nie poświadczono odtworzenia, kompletnej ścieżki, napisów ani prawa do dalszego użycia. **Zadanie:** wykonaj ćwiczenie E, używając [zapisu wystąpień Biura Prasowego](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/05/11/210511b.html) jako alternatywy z polskim poleceniem i [polskiego tekstu aktu](https://www.vatican.va/content/francesco/pl/motu_proprio/documents/papa-francesco-motu-proprio-20210510_antiquum-ministerium.html) jako podstawy. Nawet przy dostępie do filmu odpowiedź o normie musi wskazywać akt, nie wyłącznie omawiającą go wypowiedź.
@@ -302,4 +331,8 @@ Poniższe rekordy są krótkimi zadaniami na zastosowanie kryteriów, nie rzeczy
 23. Konferencja Episkopatu Polski. Dekret promulgacji Dekretu ogólnego w sprawie wymagań stawianych kandydującym do stałej posługi katechisty. SEP D/2.7.6-28, 26 sie 2026 [Internet; cyt. 4 gru 2026]. [Urzędowa publikacja KEP](https://episkopat.pl/doc_pr/251525.Dekret-Ogolny-Konferencji-Episkopatu-Polski-w-sprawie-wymagan).
 24. Konferencja Episkopatu Polski. Dekret ogólny w sprawie wymagań stawianych kandydującym do stałej posługi katechisty. Akta KEP nr 38/2026 [Internet; cyt. 4 gru 2026]. [Tekst aktu w PDF podlinkowanym przez KEP](https://opoka.org.pl/files/26.bkt/08/25/13/657938_kIb8_ga_Katechisty_AktaKEP38_2026.pdf#page=2).
 
-**Stan lekcji:** szkic warsztatu z chronologii, interpretacji i rozpoznawania źródeł liturgicznych. Dodano warsztat norm partykularnych i cztery przypadki L–O. Dodano warsztat adresata, terytorium i zmiany prawa oraz trzy rekordy R1–R3. Kolejno do opracowania: przykłady z jednolitego repozytorium aktów diecezjalnych i dalsze materiały dostępnościowe. Przed zamknięciem: niezależna redakcja merytoryczna oraz kontrola Moodle.
+25. Stolica Apostolska. Kodeks prawa kanonicznego, księga II, kan. 460–468, w szczególności 460 i 466 [Internet; cyt. 4 gru 2026]. [Tekst](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann460-572_en.html).
+26. Kongregacja ds. Biskupów, Kongregacja ds. Ewangelizacji Narodów. Instruction on Diocesan Synods. 19 mar 1997 [Internet; cyt. 4 gru 2026]. [Instrukcja, III–IV](https://www.vatican.va/roman_curia/congregations/cbishops/documents/rc_con_cbishops_doc_20041118_diocesan-synods-1997_en.html).
+27. Diecezja Sandomierska. Aby nieść światło Ewangelii: Dokumenty i Statuty Trzeciego Synodu Diecezji Sandomierskiej (2017–2022). Sandomierz; 2022 [Internet; cyt. 4 gru 2026]. [Zbiór, dekret nr 352/22 i rozdz. 3.4.1](https://diecezjasandomierska.pl/wp-content/uploads/2022/08/Trzeci-synod-diecezji-sandomierskiej.pdf#page=8).
+
+**Stan lekcji:** szkic warsztatu z chronologii, interpretacji i rozpoznawania źródeł liturgicznych. Dodano warsztat norm partykularnych i cztery przypadki L–O. Dodano warsztat adresata, terytorium i zmiany prawa oraz trzy rekordy R1–R3. Dodano aktualny przykład krajowy KEP z 2026 r. oraz edycję aktów III Synodu Diecezji Sandomierskiej z 2022 r. Dalsza praca: niezależna weryfikacja interpretacji, dostępne materiały kierunkowe i kontrola Moodle. Przed zamknięciem: niezależna redakcja merytoryczna oraz kontrola Moodle.
