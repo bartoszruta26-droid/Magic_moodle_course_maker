@@ -44,6 +44,25 @@ W wyjaśnieniu końcowych ustępów *Professio fidei* rozróżnia się: prawdy o
 
 **Przypadek B.** Podpis pod materiałem mówi: „To definicja nieomylna, bo plik jest w witrynie watykańskiej”. **Klucz:** poświadczenie wydawcy pomaga sprawdzić autentyczność dokumentu, nie zastępuje kryteriów kwalifikacji wypowiedzi. Sprawdź dokładne zdanie, autora i podstawę przypisanej rangi. Gdy danych nie ma, zachowaj kwalifikację „nie ustalono”.
 
+## 4. Ćwiczenie z atrybucji: sprawdzone źródło nie nadaje rangi każdemu zdaniu
+
+[Polska wersja wyjaśnienia Kongregacji Nauki Wiary](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_1998_professio-fidei_pl.html), zwłaszcza nr 5–11, podaje przykłady oraz powody odróżniania tez z trzech końcowych ustępów formuły.⁶ Nie należy redukować jej do podziału „pewne, niepewne, opinia”. Pytanie dotyczy tego, w jaki sposób konkretna treść jest podana i na jakiej podstawie oczekuje się odpowiedzi. Dokument rozróżnia przypadki ilustrujące zasady; nie daje automatycznej metody kwalifikowania każdej wypowiedzi osoby duchownej.
+
+W *Donum veritatis* nr 23–24 opisano odpowiedź na różne rodzaje nauczania oraz zastrzeżenia dotyczące formułowania sądów w dziedzinie roztropnej.⁷ Dokument zwraca się do odbiorców w określonym kontekście kościelnego powołania teologa. Nie wolno używać go w kursie do rozstrzygania sankcji wobec uczestnika, kwalifikowania stanu jego sumienia ani wymagania osobistego wyznania w rozwiązaniu zadania. Czytelnik ma natomiast wyjaśnić, dlaczego komentarz, praktyczna aplikacja i prawda przedstawiona jako definitywna nie działają w materiale dydaktycznym w ten sam sposób.
+
+![Sprawdź, kto wypowiada się w źródle, jakie twierdzenie występuje w konkretnym ustępie i w jaki sposób zostało przedstawione.](assets/02_03_trzy_pytania_o_zrodlo.svg)
+
+**Wersja tekstowa:** podmiot, treść, forma. Zapisz autora i odbiorcę; następnie dokładne twierdzenie z numerem ustępu; na końcu opisz, czy z tekstu można wyprowadzić rodzaj nauczania i w granicach której wspólnoty. Jeśli nie, sformułuj ostrożnie „odnaleziono wypowiedź, kwalifikacji nie potwierdzono”.
+
+| Materiał do sklasyfikowania | Pytanie do źródła | Granica wniosku |
+|---|---|---|
+| Formuła wiary i jej wyjaśnienie | Czy czytam samą formułę, czy komentarz wskazujący jej zakres? | Nie łącz obu jako dwóch niezależnych źródeł Objawienia. |
+| Zapisana wypowiedź papieska przytoczona w relacji prasowej | Czy mam oficjalny tekst i ustęp źródłowy, czy tylko tytuł redakcji? | Nie przypisuj tytułu redakcji autorowi wypowiedzi. |
+| Wskazanie biskupa w określonej wspólnocie | Czy to przekaz nauki, wyjaśnienie jej stosowania, czy regulacja dla określonych adresatów? | Nie przesądzaj automatycznie, że każdy przepis jest treścią wiary głoszoną w ten sam sposób. |
+| Własny scenariusz kursu | Jakie twierdzenie wynika ze źródła, a co dopisał autor ćwiczenia? | Nie nadaj przykładowi mocy wskazania Magisterium. |
+
+**Przypadek C:** osoba opisuje wizerunek z nagrania słowami „Papież używa tej ilustracji, więc to wiążąca definicja”. Najpierw ustal, czy obraz i jego podpis pochodzą z wystąpienia, redakcji nagrania czy karty kursu. Następnie odszukaj określony ustęp, z którym ilustracja ma związek. **Klucz:** można wykazać różnicę między komentarzem a znaczeniem twierdzenia, nawet jeśli nie ustalono kwalifikacji tego twierdzenia. Nie zamieniaj prośby o źródło na ocenę osobistej wiary.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) z [KPK, kan. 747–755](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html). Wybierz kanon określający kryterium albo granicę nadawania rangi i zacytuj jego numer, nie wymyślając fragmentu. Wstępny warsztat nie wymaga filmu; osobne źródła audiowizualne będą dodawane po sprawdzeniu konkretnej treści i wykorzystania.
@@ -56,3 +75,4 @@ Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican
 4. Kościół katolicki. Kodeks prawa kanonicznego, księga III, kan. 747–755 [Internet]. Watykan [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html.
 5. Jan Paweł II. Ad tuendam fidem: list apostolski motu proprio [Internet]. Watykan; 1998 maj 18 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_30061998_ad-tuendam-fidem.html.
 6. Kongregacja Nauki Wiary. Professio fidei i wyjaśnienie doktrynalne formuły końcowej, nr 5–10 [Internet]. Watykan; 1998 cze 29 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_1998_professio-fidei_en.html.
+7. Kongregacja Nauki Wiary. Donum veritatis: instrukcja o powołaniu teologa w Kościele, nr 23–24 [Internet]. Watykan; 1990 maj 24 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19900524_theologian-vocation_en.html.
