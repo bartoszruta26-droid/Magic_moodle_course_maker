@@ -29,6 +29,13 @@ jobs:
           cache: pip
       - run: python -m pip install -e ".[dev]"
       - run: python -m pytest -q
+      - name: Compile compatibility builders
+        run: make builders
+      - name: Verify native launcher help and argument forwarding
+        run: |
+          build/bin/build_course --help
+          build/bin/build_quiz --help
+          if env -u MAGIC_MOODLE_ROOT build/bin/build_mbz; then exit 1; fi
       - name: Smoke test Textual TUI
         run: python -c "from tui.app import _build_app; app = _build_app(); assert app.title == 'Magic Moodle Course Maker'"
       - run: python -m compileall -q magic_moodle webui tui desktopgui api
