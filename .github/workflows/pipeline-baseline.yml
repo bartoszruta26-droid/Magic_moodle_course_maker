@@ -1,0 +1,32 @@
+name: Offline draft pipeline baseline
+on:
+  push:
+    branches: [main, "feature/**"]
+    paths:
+      - "magic_moodle/pipeline_baseline.py"
+      - "magic_moodle/draft_pipeline.py"
+      - "tests/core/test_pipeline_baseline.py"
+      - ".github/workflows/pipeline-baseline.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        questions: [10, 100, 250]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e .
+      - run: python -m magic_moodle.pipeline_baseline --questions ${{ matrix.questions }} --output build/performance/pipeline-${{ matrix.questions }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-${{ matrix.questions }}-${{ github.sha }}
+          path: build/performance/pipeline-${{ matrix.questions }}.json
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,5 @@
+# Read-only backlog selection (MM-0.2.2-3.2)
+
+`python -m magic_moodle.backlog_queue docs/development-backlog.json /private/observations.json --version 0.2.1 --version 0.2.2 --version 0.2.3`
+
+The observations JSON is an object keyed by task ID, derived by the operator from the reconciled checkpoint. Each record contains state; DONE also requires commit_sha and verification_ref. The report validates DAG references, cycles, scope, duplicate identities, dependencies, and one ACTIVE task. An external gate requires an explicit --cleared-gate ID based on actual authorization. A reported candidate does not grant authorization. VERIFY does not unlock dependencies; explicit runtime BLOCKED is not silently overridden. Ranking is priority, milestone order, direct dependents unlocked, then stable ID. A candidate list never starts work or writes a checkpoint. Only the canonical AutoPilot operator owns the mutable queue, claims, branch and evidence verification. This helper cannot independently verify CI or external approvals.

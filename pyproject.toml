@@ -28,6 +28,9 @@ version = {attr = "magic_moodle.__version__"}
 [tool.setuptools.packages.find]
 include = ["magic_moodle*", "webui*", "tui*", "desktopgui*", "api*"]
 
+[tool.setuptools.package-data]
+webui = ["static/*.html", "static/*.css", "static/*.js"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests/core"]
 python_files = ["test_*.py"]

@@ -27,15 +27,62 @@ def cases():
         "a: 1\na: 2", "a: [1, 2", "a: !!python/object/apply:os.system ['echo unsafe']",
         "a: !!unknown value", "a: |\n  tekst\n  następny", "a: \\x00",
         "defaults: &d {x: 1}\nitem: {<<: *d, y: 2}",
+        "a: &self [*self]", "a: .nan\nb: -0.0", b"name: \xff",
         "a: 1\n---\nb: 2", "a: {x: 1, y: true}", "list: [null, true, false]",
     ]
+
+
+def semantic_equal(left, right, *, max_nodes=200000):
+    """Compare exact types, ordered mapping entries and alias/cycle topology.
+
+    Iterate rather than recursively expanding aliases. This is a benchmark
+    verifier, not a production YAML loader or a bound on parser allocations.
+    """
+    pending = [(left, right)]
+    left_to_right, right_to_left = {}, {}
+    visits = 0
+    while pending:
+        a, b = pending.pop()
+        visits += 1
+        if visits > max_nodes:
+            raise ValueError("Semantic comparison node budget exceeded.")
+        if type(a) is not type(b):
+            return False
+        if isinstance(a, (dict, list, tuple, set)):
+            aid, bid = id(a), id(b)
+            if aid in left_to_right or bid in right_to_left:
+                if left_to_right.get(aid) != bid or right_to_left.get(bid) != aid:
+                    return False
+                continue
+            left_to_right[aid], right_to_left[bid] = bid, aid
+            if len(a) != len(b):
+                return False
+            if isinstance(a, dict):
+                for (ak, av), (bk, bv) in zip(a.items(), b.items()):
+                    pending.extend(((ak, bk), (av, bv)))
+            elif isinstance(a, set):
+                # Safe YAML sets contain hashable scalar keys; compare type
+                # as well as equality (True and 1 are not interchangeable).
+                if {(type(v), repr(v)) for v in a} != {(type(v), repr(v)) for v in b}:
+                    return False
+            else:
+                pending.extend(zip(a, b))
+        elif isinstance(a, float):
+            if math.isnan(a) or math.isnan(b):
+                if not (math.isnan(a) and math.isnan(b)):
+                    return False
+            elif a != b or (a == 0 and math.copysign(1, a) != math.copysign(1, b)):
+                return False
+        elif a != b:
+            return False
+    return True
 
 
 def compare_semantics(reference, candidate, inputs):
     count = 0
     for i, source in enumerate(inputs):
         a, b = outcome(reference, source), outcome(candidate, source)
-        if a != b:
+        if not semantic_equal(a, b):
             raise ValueError(f"YAML semantic mismatch at case {i}")
         count += 1
     return count
@@ -59,7 +106,7 @@ def paired(reference, candidate, size, repetitions=30):
             start = time.perf_counter_ns()
             value = yaml.load(source, Loader=(reference, candidate)[j])
             elapsed = time.perf_counter_ns() - start
-            if value != expected:
+            if not semantic_equal(value, expected):
                 raise ValueError("Timed YAML output mismatch.")
             if i >= 3:
                 times[j].append(elapsed)
