@@ -65,43 +65,55 @@
 - Skale oceny nasilenia duszności
 - Czynniki wyzwalające, łagodzące i ograniczenia funkcjonalne
 ### 2.3. Kaszel
+- [Rozdział roboczy: wywiad, dynamika i granice interpretacji](2_3_kaszel.md)
 - Kaszel ostry, podostry i przewlekły
 - Kaszel suchy, produktywny, napadowy i szczekający
 - Pora występowania i czynniki prowokujące
 - Kaszel związany z lekami, refluksem i ekspozycjami środowiskowymi
 ### 2.4. Odkrztuszanie i plwocina
+- [Rozdział roboczy: opis plwociny, zmiana i jakość informacji](2_4_odkrztuszanie_i_plwocina.md)
 - Ilość, barwa, konsystencja i zapach plwociny
 - Zmiany charakteru wydzieliny w przebiegu choroby
 - Ropna, śluzowa i podbarwiona krwią plwocina
 - Trudności w odkrztuszaniu i zaleganie wydzieliny
 ### 2.5. Ból w klatce piersiowej i krwioplucie w wywiadzie
+- [Rozdział roboczy: chronologia bólu, źródło krwi i pilny przekaz](2_5_bol_w_klatce_piersiowej_i_krwioplucie.md)
 - Ból opłucnowy i ból związany z oddychaniem
 - Lokalizacja, promieniowanie i charakter bólu
 - Krwioplucie: początek, częstość i szacunkowa ilość
 - Różnicowanie krwioplucia z krwawieniem z górnych dróg oddechowych i przewodu pokarmowego
 ### 2.6. Objawy ogólne i pozapłucne
+- [Rozdział roboczy: dwie osie objawów, sprawność i priorytet przekazu](2_6_objawy_ogolne_i_pozaplucne.md)
 - Gorączka, dreszcze, poty nocne i osłabienie
 - Utrata masy ciała, apetytu i wyniszczenie
 - Sinica, obrzęki i ograniczenie tolerancji wysiłku
 - Objawy alergiczne, skórne, mięśniowo-stawowe i naczyniowe
 ### 2.7. Wywiad chorobowy i rodzinny
+
+- [Rozdział roboczy: oś czasu, źródła i granice wywiadu](2_7_wywiad_chorobowy_i_rodzinny.md)
 - Przebyte choroby układu oddechowego
 - Hospitalizacje, intubacje i wentylacja mechaniczna
 - Alergie, atopie i choroby autoimmunologiczne
 - Choroby płuc i nowotwory w rodzinie
 - Szczepienia i przebyte zakażenia
 ### 2.8. Leki, używki i ekspozycje
+
+- [Rozdział roboczy: leki, warunki narażenia i chronologia](2_8_leki_uzywki_i_ekspozycje.md)
 - Leki wziewne, ogólnoustrojowe i działania niepożądane
 - Palenie tytoniu i obliczanie paczkolat
 - E-papierosy, podgrzewacze tytoniu i inne inhalowane substancje
 - Ekspozycja zawodowa, środowiskowa i domowa
 - Alergeny, pyły, gazy, dymy i zanieczyszczenia powietrza
 ### 2.9. Wywiad epidemiologiczny i podróżny
+
+- [Rozdział roboczy: oś podróży i objawów, kontakt oraz cztery sceny](2_9_wywiad_epidemiologiczny_i_podrozny.md)
 - Kontakt z osobami zakaźnymi
 - Narażenie na gruźlicę i zakażenia oportunistyczne
 - Podróże, pobyt w skupiskach ludzi i ekspozycje geograficzne
 - Kontakt ze zwierzętami, ptakami, pleśnią i glebą
 ### 2.10. Ocena funkcjonowania i jakości życia
+
+- [Rozdział roboczy: funkcjonowanie, mMRC i porównanie wizyt](2_10_ocena_funkcjonowania_i_jakosci_zycia.md)
 - Ograniczenia aktywności dnia codziennego
 - Tolerancja wysiłku i poziom samodzielności
 - Skale mMRC, CAT i kwestionariusze jakości życia
@@ -109,11 +121,13 @@
 
 ## Moduł 3. Badanie przedmiotowe układu oddechowego
 ### 3.1. Ocena ogólna pacjenta
+- [Rozdział roboczy: obserwacja i granice wnioskowania](3_1_ocena_ogolna_pacjenta.md)
 - Wygląd, stan odżywienia i pozycja ciała
 - Częstość, rytm i głębokość oddychania
 - Używanie dodatkowych mięśni oddechowych
 - Mowa, tolerancja pozycji leżącej i zdolność do pełnych zdań
 ### 3.2. Ocena parametrów życiowych i utlenowania
+- [Rozdział roboczy: częstość oddechów, pulsoksymetria i wiarygodność odczytu](3_2_ocena_parametrow_zyciowych_i_utlenowania.md)
 - Częstość oddechów, tętno i ciśnienie tętnicze
 - Temperatura ciała i stan świadomości
 - Pulsoksymetria i interpretacja SpO2

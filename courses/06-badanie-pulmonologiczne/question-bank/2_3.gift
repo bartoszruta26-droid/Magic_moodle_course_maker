@@ -1,0 +1,47 @@
+::PUL_02_03_01 Pilność::Co ma pierwszeństwo, gdy krótkotrwałemu kaszlowi towarzyszą krew i wyraźna trudność oddychania? {
+=Reakcja zgodna z miejscową procedurą nagłą#Czas trwania nie zmniejsza pilności tego obrazu.
+~Najpierw pełny wywiad zawodowy#Nie powinien opóźniać pomocy.
+~Najpierw rozpoznanie infekcji#Nie da się bezpiecznie przypisać przyczyny z opisu.
+}
+
+::PUL_02_03_02 Czas::Co wynika z dziewięciu tygodni kaszlu u dorosłego według ramy CHEST? {
+=Czas jest zgodny z kategorią kaszlu przewlekłego#Określenie czasu nie jest rozpoznaniem przyczyny.
+~Przyczyna jest na pewno zawodowa#Brakuje podstaw do takiego wniosku.
+~Nie trzeba pytać o pilne objawy#Czas nie zastępuje oceny bezpieczeństwa.
+}
+
+::PUL_02_03_03 Dziecko::Dlaczego nie należy używać granicy dorosłych u dziecka? {
+=ERS oddziela ocenę dziecka i dorosłych#Rozbieżność zmienia kontekst oceny i ścieżkę.
+~Bo u dzieci czas nigdy nie ma znaczenia#Czas należy dokumentować.
+~Bo sam czas wskazuje jedną przyczynę#Czas porządkuje wywiad, nie rozpoznaje.
+}
+
+::PUL_02_03_04 Źródło::Co zachować, gdy opiekun i żłobek podają różne informacje? {
+=Dwa źródła i nieustaloną zależność między zdarzeniami#Nie wypełniaj luk bez danych.
+~Jedną odtworzoną datę początku#Nie przypisuj pewności nieweryfikowalnej dacie.
+~Diagnozę przyczyny na podstawie jednej wzmianki#Niespójna relacja nie potwierdza etiologii.
+}
+
+::PUL_02_03_05 Ekspozycja::Jak interpretować dwa dni poprawy poza pracą? {
+=To zgłoszona zależność przydatna w dalszej ocenie#Nie dowodzi samodzielnie związku przyczynowego.
+~To wystarczający dowód choroby zawodowej#Wniosek wykracza poza otrzymane dane.
+~To wyklucza kaszel istotny klinicznie#Poprawa w krótkim okresie nie wyklucza problemu.
+}
+
+::PUL_02_03_06 Puste pole::Co oznacza niewypełniona rubryka o krwi w wydzielinie? {
+=Stan nieustalony, jeżeli o to nie zapytano#W dokumentacji brak odpowiedzi różni się od zaprzeczenia.
+~Osoba na pewno zaprzeczyła#Zaprzeczenie musi być rzeczywiście uzyskane.
+~Potwierdzono poprawny wynik badania#Nie wykonano takiej oceny.
+}
+
+::PUL_02_03_07 Miejsce::Jak korzystać z brytyjskiego opisu pilności w polskim szkoleniu? {
+=Odczytać objawy, a czynności oprzeć na miejscowej procedurze#Nie przenoś numerów i organizacji innego systemu.
+~Odtworzyć w Polsce brytyjski numer poradniczy#To nie jest polska ścieżka pomocy.
+~Zignorować opis objawów ze względu na kraj#Materiał jest użyteczny porównawczo, z ograniczeniami.
+}
+
+::PUL_02_03_08 Ocena::Co zaznaczyć, gdy prowadzący nie udostępnił karty z sygnałem alarmowym? {
+=Brak okazji do obserwacji tego kryterium#Nie oceniaj reakcji na dane, których nie podano.
+~Uczestnik zignorował sygnał#Nie wykazano, że otrzymał informację.
+~Uczestnik na pewno zareagował prawidłowo#Nie ma dowodu wykonania reakcji.
+}

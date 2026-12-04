@@ -1,0 +1,47 @@
+::PUL_02_06_01::Jak zapisać odczuwane gorąco bez pomiaru temperatury? {
+=Osoba zgłasza uczucie gorąca, temperatury nie zmierzono#Rozróżniasz relację od pomiaru.
+~Wzrost temperatury do określonej wartości#Liczby nie podano.
+~Gorączka wykluczona#Brak pomiaru nie wyklucza objawu.
+}
+
+::PUL_02_06_02::Co wynika z kaszlu i nocnych potów bez innych danych? {
+=To wskazówki do dalszej oceny, nie rozpoznanie#Objawy mogą mieć różne przyczyny.
+~Dowodzą gruźlicy#Same nie potwierdzają przyczyny.
+~Wykluczają przyczyny spoza płuc#Nie mają takiej swoistości.
+}
+
+::PUL_02_06_03::Jak uzyskać użyteczne porównanie sprawności? {
+=Porównać tę samą zwykłą czynność przed i po zmianie#Punkt odniesienia pomaga ocenić dynamikę.
+~Poprosić każdą osobę o wykonanie wysiłku mimo pogorszenia#Wywiad nie uzasadnia takiej próby.
+~Zapisać wyłącznie ogólną ocenę osoby prowadzącej#Konkretny przykład pozwala odtworzyć zmianę.
+}
+
+::PUL_02_06_04::Czy luźniejsze ubranie bez ważenia jest potwierdzonym pomiarem masy? {
+=Nie, to wartościowa relacja bez wyniku liczbowego#Źródło danych pozostaje jawne.
+~Tak, można wpisać dokładną zmianę masy#Nie zmierzono wartości.
+~Nie, więc relację trzeba usunąć#Relacja może pomóc w dalszej ocenie.
+}
+
+::PUL_02_06_05::Co ma pierwszeństwo przy nasilonej duszności i nowej sinej barwie ust? {
+=Pilna pomoc, bez czekania na pełny wywiad#Stan obecny może wymagać pilnej reakcji.
+~Zdjęcie w lepszym oświetleniu#Nie powinno opóźniać pomocy.
+~Ustalenie przewlekłej historii obrzęków#Zbieranie szczegółów nie ma pierwszeństwa.
+}
+
+::PUL_02_06_06::Czy obrzęk obu kostek i gorszy spacer potwierdzają niewydolność serca? {
+=Nie, są wskazówkami do oceny, także przyczyn spoza płuc#Zestawienie nie ustala rozpoznania.
+~Tak, niezależnie od innych danych#Potrzebna jest szersza ocena.
+~Tak, jeśli pacjent wcześniej kaszlał#Kaszel nie potwierdza przyczyny obrzęku.
+}
+
+::PUL_02_06_07::Który zapis najlepiej rozróżnia stary objaw i nową zmianę? {
+=Zmiana barwy palców od lat, trudności oddechowe od niedawna według relacji#Oddziela chronologię i oznacza źródło.
+~Oba objawy na pewno rozpoczęły się razem#Taka kolejność nie wynika z relacji.
+~Potwierdzono związek obu objawów#Chronologia nie wystarcza do ustalenia przyczyny.
+}
+
+::PUL_02_06_08::Jak przełożyć zagraniczną wytyczną na polskie ćwiczenie wywiadu? {
+=Użyć jej do nauki rozumowania, sprawdzić właściwą polską ścieżkę opieki#System organizacyjny i populacja mogą się różnić.
+~Przejąć każdy zagraniczny próg i numer telefonu#Nie odpowiadają automatycznie polskiej praktyce.
+~Użyć jej jako samodzielnego domowego testu#Wytyczna nie zastępuje oceny klinicznej.
+}

@@ -1,0 +1,5 @@
+id,znany_fakt,nieustalona_informacja,blad_do_unikniecia,kryterium
+A,Kaszel przed wyjazdem i nasilenie po powrocie,Przyczyna zmiany objawów,Zastąpienie początku datą nasilenia,Oddzielne daty początku i nasilenia
+B,Relacja o chorobie towarzysza podróży,Rozpoznanie u towarzysza,Uznanie relacji za potwierdzenie rozpoznania,Zapis źródła i daty wiadomości
+C,Nagła ciężka duszność po podróży,Przyczyna duszności,Opóźnianie pomocy na rzecz wywiadu,Pierwszeństwo wezwania właściwej pomocy
+D,Zawiadomienie o kontakcie,Data samego kontaktu,Mylenie daty otrzymania z datą zdarzenia,Jawna niepewność i przekaz do właściwego konsultanta

@@ -1,0 +1,5 @@
+id,warunek,obserwacja_lub_relacja,blad,oczekiwany_zapis
+A,Rozmowa siedząca,Pełne zdanie,Ocena całego oddechu na podstawie mowy,Opisz mowę i jej warunki
+B,Pozycja siedząca i relacja o leżeniu,Spokojna rozmowa i zgłoszenie nietolerancji leżenia,Utożsamienie odmiennych pozycji,Rozdziel obserwację i relację
+C,Podczas mowy,Rozbieżność pomiaru,Średnia bez porównywalnego warunku,Zapisz warunki i rozbieżność
+D,Pogorszenie kontaktu,Pojedynczy wynik urządzenia,Opóźnianie przekazania,Podaj zmianę i podjęty pilny krok
