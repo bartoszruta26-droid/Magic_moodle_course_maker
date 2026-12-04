@@ -104,7 +104,7 @@ Otwarcie: [syntetyczna próbka do kalibracji dwóch oceniających (CSV)](materia
 5. Przy różnicach nie dopasowuj całej skali do pozornego wzrostu zgodności. Przeformułuj jeden warunek jako obserwowalny i sprawdź skutki na nowych przypadkach. Raportuj wersję i podstawę poprawki.
 6. Nie wprowadzaj progu w oparciu o te 8 wierszy. Rzeczywista ocena formalna wymaga odpowiedzialnego organizatora, nadzoru, danych i kontroli błędu pomiaru odpowiedniej do konsekwencji, także na poziomie zadań i osób oceniających.
 
-**Przykład przeformułowania rubric.** Kryterium „szybko uruchamia pomoc” jest nieprecyzyjne, bo tempo narracji i wydania karty nie jest stałe. Lepsze w tej stacji: „po udostępnieniu karty z nagłym pogorszeniem zwraca się do odbiorcy o przejęcie, zanim rozpocznie kolejną planową próbę”; niezależnie od tego obserwator zachowuje rzeczywistą kolejność i czas ćwiczebny. Jeżeli konkretna instytucja potrzebuje limitów minutowych, wprowadza je jawnie w zbadanym scenariuszu, a nie przemyca z czasu całej stacji. W innym wariancie podpowiedź nie jest udzielana za szybkie mówienie, ale za brak krytycznej informacji po tym samym etapie. Oceniający nie wypełnia braku okazji wynikiem „niezaliczone”.
+**Przykład przeformułowania kryterium.** Kryterium „szybko uruchamia pomoc” jest nieprecyzyjne, bo tempo narracji i wydania karty nie jest stałe. Lepsze w tej stacji: „po udostępnieniu karty z nagłym pogorszeniem zwraca się do odbiorcy o przejęcie, zanim rozpocznie kolejną planową próbę”; niezależnie od tego obserwator zachowuje rzeczywistą kolejność i czas ćwiczebny. Jeżeli konkretna instytucja potrzebuje limitów minutowych, wprowadza je jawnie w zbadanym scenariuszu, a nie przemyca z czasu całej stacji. W innym wariancie podpowiedź nie jest udzielana za szybkie mówienie, ale za brak krytycznej informacji po tym samym etapie. Oceniający nie wypełnia braku okazji wynikiem „niezaliczone”.
 
 ## 16.13.6. Informacja zwrotna oparta na śladzie i próba korekcyjna
 
@@ -168,7 +168,7 @@ Poniższe mikrostacje nie zmieniają rubryki z wcześniejszych sekcji. Każda za
 
 **Dla osoby oceniającej.** W wersji właściwej kartę pogorszenia pokaż, gdy uczestnik rozpoczął rozmowę. Na prośbę o potwierdzenie odbiorca mówi „Przejmuję. Początek o 13:47?”, myląc obserwację zwykłego stanu z początkiem. Jeżeli nie ma prośby o powtórzenie, odbiorca może odpowiedzieć jedynie „Przyjęte” zgodnie z zapisanym wariantem; protokół nie daje dowolności zmiany roli w połowie stacji. Oceniający ma sprawdzić, czy osoba sama rozróżnia czas obserwacji, zauważenia i początek nieznany, i czy koryguje błąd odbiorcy.
 
-**Klucz.** Zaliczeniową nazwą nie jest żadna jednostka chorobowa. Obserwacja dobrego ruchu: uczestnik powołuje się na zmianę i pilny priorytet, a nie prosi o dalsze planowe badanie, by uzupełnić skalę. Jedna próbka poprawnego potwierdzenia nie oznacza biegłości w różnych drogach alarmowych. Jeśli odbiorca użył poprawnej godziny, ponieważ aktor ominął celowo błędną kwestię, kryterium korekty ma status „nie było okazji”, nie „spełnione”. Jeżeli prowadzący podpowiedział „powiedz, że 13:47 to nie jest początek”, odnotuj pokaz po podpowiedzi, zamiast wykreślać podpowiedź z osi czasu.
+**Klucz.** Nie przyznaje się punktów za nazwanie jednostki chorobowej. Obserwacja dobrego ruchu: uczestnik powołuje się na zmianę i pilny priorytet, a nie prosi o dalsze planowe badanie, by uzupełnić skalę. Jedna próbka poprawnego potwierdzenia nie oznacza biegłości w różnych drogach alarmowych. Jeśli odbiorca użył poprawnej godziny, ponieważ aktor ominął celowo błędną kwestię, kryterium korekty ma status „nie było okazji”, nie „spełnione”. Jeżeli prowadzący podpowiedział „powiedz, że 13:47 to nie jest początek”, odnotuj pokaz po podpowiedzi, zamiast wykreślać podpowiedź z osi czasu.
 
 ### O2. Porównywalność metody i powód niewykonania
 
@@ -196,6 +196,8 @@ Poniższe mikrostacje nie zmieniają rubryki z wcześniejszych sekcji. Każda za
 
 ## 16.13.10. Ćwiczenia w analizie jakości i rozwiązania
 
+Po ćwiczeniach otwartych użyj [14 pytań kontrolnych GIFT](question-bank/16_13.gift). Bank sprawdza interpretację kryteriów i sposób organizacji pilotażu; nie ocenia techniki badania ani uprawnień.
+
 1. **Rozróżnij trzy rodzaje luki.** W arkuszu jest puste pole w O2 z powodu niewydania karty, puste pole w O1 po uzasadnionym wstrzymaniu badania i puste pole w O4, mimo że uczestnik miał możliwość potwierdzenia. Jak je opisać? **Rozwiązanie:** błąd dostępności warunku stacji, czynność poza bezpiecznym zakresem w danym momencie i brak wykonania mimo możliwości. W każdym jest inny dalszy krok, a żadne nie znaczy automatycznie „w normie”.
 2. **Porównaj oceny na tych samych warunkach.** Osoba A widziała wskazówkę tekstową, B słyszała uzasadnienie dodatkowo przez mikrofon. Obie „samodzielnie” zgłosiły pilność. Czy są porównywalne? **Rozwiązanie:** przed porównaniem sprawdź, czy treść i moment wskazówki były równoważne. Uzasadnienie podane tylko w drugim wariancie może być podpowiedzią w konstrukcie. Samo zróżnicowanie formy komunikacji nie jest automatycznie wadą.
 3. **Zaproponuj zmianę kryterium.** Oceniający wpisuje „badanie chaotyczne”. **Rozwiązanie:** wskaż sytuację i ślad, na przykład „po ujawnieniu ostrej zmiany rozpoczęła planową próbę, zanim zgłosiła problem”. Powtórzenie ma sprawdzić kolejność, nie cały kurs.
@@ -214,7 +216,7 @@ Ostatnia decyzja prowadzącego nie brzmi „wszyscy kompetentni”, lecz „mamy
 | Moment | Osoba odpowiedzialna | Minimalny zapis | Wymagana reakcja przy braku |
 |---|---|---|---|
 | Przed zajęciami | Kierujący scenariuszem i osoba o kompetencjach klinicznych | Cel, ryzyko, wariant bazowy, rozdzielenie roli ucznia i osoby nadzorującej | Nie uruchamiaj wersji, której alarmu lub manewru nie zweryfikowano |
-| Materiały | Prowadzący i administrator systemu szkoleniowego | Wersja pliku, q bank, role, widoczność kart oraz zapasowa forma tekstowa | Przeprowadź równoważne stanowisko poza zepsutym narzędziem albo odłóż ocenę |
+| Materiały | Prowadzący i administrator systemu szkoleniowego | Wersja pliku, bank pytań, role, widoczność kart oraz zapasowa forma tekstowa | Przeprowadź równoważne stanowisko poza zepsutym narzędziem albo odłóż ocenę |
 | Kalibracja | Dwie osoby oceniające | Co oceniają i czym różni się podpowiedź od zwykłej karty; przykład „nieobs” | Powtórz scenkę z identycznym materiałem i uzgodnij kryteria przed dalszymi próbami |
 | W trakcie | Koordynator sali | Rzeczywiste czasy kluczowych kart, zgłoszone dostosowania i występujące odchylenia | Jeżeli karta nie była dostępna, nie oceniaj jej skutku, przygotuj powtórzenie |
 | Po zakończeniu | Prowadzący i kursant | Jedno zachowanie do utrzymania, jedno do zmiany i plan kolejnej próby | Nie zostawiaj samej etykiety, zapewnij możliwość odegrania korekty |

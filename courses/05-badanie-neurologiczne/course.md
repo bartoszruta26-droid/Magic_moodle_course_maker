@@ -1320,6 +1320,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Dokumentowanie i przekazanie wyników
 
 ### 16.13. Ocena kompetencji i podsumowanie warsztatów
+
+- [Lekcja 16.13: wersja robocza do niezależnego przeglądu](16_13_ocena_kompetencji_i_podsumowanie_warsztatow.md) · [14 pytań GIFT](question-bank/16_13.gift) · [Dane do kalibracji CSV](materialy/16_13_kalibracja_oceniajacych.csv)
 - Obiektywna strukturyzowana ocena kliniczna (OSCE)
 - Lista kontrolna prawidłowej techniki badania
 - Ocena bezpieczeństwa i komunikacji
