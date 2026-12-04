@@ -72,6 +72,40 @@ Kan. 17 kieruje uwagę na właściwe znaczenie słów **w tekście i kontekście
 
 Uzupełnij w ćwiczeniu siedem pól: **źródło i wydawca; zakres; kanon i paragraf; tekst zmieniający; stan sprawdzenia i data; właściwy adresat lub organ; brak danych/ograniczenie**. Jedna osoba uzupełnia kartę, druga weryfikuje z oryginałem, a potem zamieniają się rolami. Nie zapisuj danych osobowych rzeczywistych uczestników ani danych dotyczących ich sumienia.
 
+### 3.3. Kalendarz normy: data aktu, promulgacja i wejście w życie
+
+W ćwiczeniu ze źródłami nie wystarczy znaleźć najpóźniejszą datę w wynikach wyszukiwania. Odnotuj osobno datę podaną w samym akcie, zdarzenie promulgacyjne i moment, od którego wiąże jego treść. Kan. 7 wiąże powstanie ustawy z promulgacją. Kan. 8 §1 jako regułę dla ustaw powszechnych wskazuje ogłoszenie w `Acta Apostolicae Sedis` i trzymiesięczną przerwę od dnia oznaczającego wydanie zeszytu. Reguła dopuszcza inny sposób promulgacji w konkretnym przypadku, niezwłoczne związanie ze względu na naturę rzeczy lub szczególnie ustanowiony inny okres. Dla ustaw partykularnych §2 odsyła do sposobu określonego przez prawodawcę; zasadniczo wiążą po miesiącu od promulgacji, chyba że określono inaczej. Kan. 9 wyznacza perspektywę na przyszłość, z wyjątkiem tego, co ustawa wyraźnie odnosi do przeszłości [5]. Te wskazówki nie zastępują obliczenia terminu w rzeczywistej sprawie.
+
+| Dowód | Co pozwala ustalić | Jakiego wniosku nie wyciągać |
+|---|---|---|
+| Podpisany tekst aktu | Datę zapisaną przez prawodawcę i rodzaj dokumentu. | Że od tego dnia każda jego norma już wiąże. |
+| Klauzula końcowa i właściwa publikacja | Wybrany sposób ogłoszenia i ewentualnie wyraźnie podany dzień obowiązywania. | Że data dodania kopii na stronie jest automatycznie datą promulgacji. |
+| Komunikat biura prasowego | Kiedy i kto omawiał dokument. | Że wystąpienie spowodowało zmianę normy. |
+| Tekst w innym języku | Możliwość porównania sensu i terminologii na potrzeby nauki. | Że tłumaczenie lub skrót zastępuje źródło prawne albo tworzy wyjątek. |
+
+**Przykład 1, 1983:** konstytucja `Sacrae disciplinae leges` została opatrzona datą 25 stycznia 1983 r. Jej końcowe rozstrzygnięcie wyznacza początek obowiązywania kodeksu na pierwszy dzień Adwentu 1983 r. [12]. W metryce ćwiczenia wpisz oba pola oddzielnie. Późniejsze zamieszczenie pliku na stronie internetowej nie zmienia metryki.
+
+**Przykład 2, 2021:** `Pascite gregem Dei` ma w treści aktu datę 23 maja 2021 r. Zgodnie z jego końcową klauzulą rewizję księgi VI należało promulgować w `L’Osservatore Romano`, następnie włączyć do AAS, a obowiązywać ma od 8 grudnia 2021 r. [10]. Biuro Prasowe 1 czerwca opublikowało wystąpienia z konferencji [13]. Na potrzeby zadania nie ustalamy osobno numeru i dnia wydania dziennika: wskazujemy tylko zarządzony kanał promulgacji, datę konferencji i datę wejścia w życie. Nie przepisuj „1 czerwca” jako daty wydania gazety bez odczytania właściwego wydania.
+
+**Przypadek F: trzy pola w tabeli.** Kursant chce podpisać zbiorczą linię „1 czerwca 2021: data aktu i wejścia w życie”. Wyjaśnij, dlaczego podpis jest błędny, i rozdziel pola. Odpowiedź: 23 maja to data samego aktu, 1 czerwca to data konferencji, 8 grudnia to wyraźnie wskazane wejście w życie. Sprawa dotycząca zdarzenia wcześniejszego wymaga sprawdzenia właściwej wersji i ewentualnych przepisów szczególnych; warsztat nie orzeka o odpowiedzialności.
+
+**Przypadek G: data w decyzji lokalnej.** Na stronie parafii jest skan pod nazwą „nowe zasady”, bez podpisu i końcowej strony, obok grafiki z datą następnego poniedziałku. W notatce roboczej zapisz „nieustalone” dla prawodawcy, trybu promulgacji i terminu obowiązywania. Poproś o pełny akt oraz wskazany sposób ogłoszenia. Nie zamieniaj ogólnej zasady miesięcznej w datę obliczoną od umieszczenia grafiki.
+
+### 3.4. Interpretacja jest obowiązkiem czytającego, ale nie każda jest autentyczna
+
+Rozróżnij wyjaśnienie formacyjne, interpretację w konkretnej sprawie i interpretację autentyczną. Kan. 16 §1 przypisuje autentyczną interpretację prawodawcy lub temu, komu ją powierzono. Jeśli wydano ją w formie ustawy, wymaga promulgacji. Gdy jedynie wyjaśnia brzmienie wcześniej pewne, może działać wstecz w znaczeniu opisanym w §2; gdy zawęża, rozszerza lub rozstrzyga wątpliwość, nie działa wstecz. Interpretacja w wyroku lub akcie administracyjnym w konkretnej sprawie nie ma z tego powodu mocy przepisu dla wszystkich (§3) [5]. Nawet udane wyjaśnienie dydaktyczne nie zmienia źródła jego autorytetu.
+
+| Etap lektury | Pytanie kontrolne | Bezpieczny zapis |
+|---|---|---|
+| Kan. 17: tekst i kontekst | Czy odczytano cały paragraf razem z sąsiednimi normami? | „W tym paragrafie mowa o X; odrębny przepis opisuje Y”. |
+| Kan. 17: gdy sens nadal wątpliwy lub niejasny | Czy sprawdzono przepisy równoległe, jeśli istnieją, oraz cel, okoliczności i zamysł prawodawcy? | „Wynik tymczasowy; potrzebne źródło równoległe lub stanowisko kompetentnej władzy”. |
+| Kan. 18: ścisła interpretacja | Czy tekst dotyczy kary, ograniczenia swobodnego wykonywania prawa albo wyjątku od ustawy? | „Nie rozciągam tej normy przez podobieństwo na niewymienioną sytuację”. |
+| Kan. 16: waga rozstrzygnięcia | Czy źródło to norma interpretacyjna właściwego podmiotu, czy decyzja w indywidualnej sprawie? | „To rozstrzygnięcie obejmuje osoby i rzeczy określone w tej sprawie, nie wszystkie parafie”. |
+
+**Przypadek H: instrukcja kursu udaje ustawę.** W komentarzu kursowym ktoś pisze, że omówienie z seminarium „autentycznie zmienia kanon”. Poproś o wskazanie podmiotu, upoważnienia i formy aktu. Jeśli ich nie ma, podpisz cytat „materiał dydaktyczny, nie źródło obowiązującej interpretacji”. Można użyć wniosku jako hipotezy do dalszej lektury, ale nie jako podstawy decyzji o czyimś prawie.
+
+**Przypadek I: wyjątek o podobnej nazwie.** Uczestnik znajduje w fikcyjnym przepisie wyjątek dotyczący jednej ściśle określonej funkcji. Chce automatycznie przenieść go na osoby pełniące funkcję o podobnej nazwie. Trafna odpowiedź: rekonstruujemy literalny zakres z całego przepisu oraz podstawy i okoliczności ustanowienia; kan. 18 nie pozwala potraktować podobieństwa tytułu jako rozszerzenia wyjątku. W ocenie warsztatowej punkt przyznaje się za wskazanie brakującej podstawy, nie za zgadywanie ostatecznego rozstrzygnięcia.
+
 ## 4. Katecheza i ustanowione posługi: trzy pytania, nie jedno
 
 ### 4.1. Kto odpowiada za przygotowanie?
@@ -101,6 +135,10 @@ W kan. 773–780 zadanie troski o katechezę i jej przygotowanie jest rozdzielon
 
 [Vatican News, „Lettera Apostolica Antiquum ministerium – Papa Francesco istituisce il ministero di catechista”](https://www.youtube.com/watch?v=xIV64KHQpuo), YouTube, 11.05.2021, metadane oficjalnego kanału rozpoznane 4.12.2026. Tytuł i opis określają prezentację z Biura Prasowego; IT według strony i charakteru prezentacji. Nie poświadczono odtworzenia, kompletnej ścieżki, napisów ani prawa do dalszego użycia. **Zadanie:** wykonaj ćwiczenie E, używając [zapisu wystąpień Biura Prasowego](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/05/11/210511b.html) jako alternatywy z polskim poleceniem i [polskiego tekstu aktu](https://www.vatican.va/content/francesco/pl/motu_proprio/documents/papa-francesco-motu-proprio-20210510_antiquum-ministerium.html) jako podstawy. Nawet przy dostępie do filmu odpowiedź o normie musi wskazywać akt, nie wyłącznie omawiającą go wypowiedź.
 
+### Materiał porównawczy: prezentacja reformy księgi VI
+
+[Vatican News, konferencja o zmianach księgi VI](https://www.youtube.com/watch?v=3hNjfpskjOs), YouTube, 1 czerwca 2021 r., metadane oficjalnego kanału rozpoznane 4.12.2026. IT według opisu i [komunikatu wydawcy](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2021/06/01/0349/00760.html); playback, napisy i licencja niepotwierdzone. To prezentacja prasowa, nie akt prawny. Alternatywa dostępna bez oglądania: porównaj [zapis wystąpień](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/06/01/210601e.html) z klauzulą w konstytucji [10], następnie wyjaśnij po polsku różnicę między datą dokumentu, dniem prezentacji i zastosowaniem normy.
+
 ## 6. Bibliografia robocza (Vancouver)
 
 1. Stolica Apostolska. Kodeks prawa kanonicznego, księga III, kan. 756–780 [Internet; cyt. 4 gru 2026]. [Tekst i oznaczenia zmian](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann756-780_en.html).
@@ -116,4 +154,6 @@ W kan. 773–780 zadanie troski o katechezę i jej przygotowanie jest rozdzielon
 11. Biuro Prasowe Stolicy Apostolskiej. Press Conference to present the Apostolic Letter *Antiquum ministerium*. 11 maja 2021 [Internet; cyt. 4 gru 2026]. [Zapis wystąpień](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/05/11/210511b.html).
 12. Jan Paweł II. *Sacrae disciplinae leges*. 25 sty 1983 [Internet; cyt. 4 gru 2026]. [Konstytucja promulgacyjna](https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_25011983_sacrae-disciplinae-leges.html).
 
-**Stan lekcji:** początek warsztatu. Kolejno do opracowania: zakres m.in. kan. 8–9, granice interpretacji i przełożenie na konkretne przypadki, dokumenty liturgiczne, dalsze ćwiczenia i pytania GIFT. Przed zamknięciem: niezależna redakcja merytoryczna oraz kontrola Moodle.
+13. Biuro Prasowe Stolicy Apostolskiej. Press Conference to present the new Book VI of the Code of Canon Law. 1 cze 2021 [Internet; cyt. 4 gru 2026]. [Zapis wystąpień](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/06/01/210601e.html).
+
+**Stan lekcji:** szkic warsztatu z ćwiczeniami chronologii i interpretacji. Kolejno do opracowania: dokumenty liturgiczne, dalsze ćwiczenia i pytania GIFT. Przed zamknięciem: niezależna redakcja merytoryczna oraz kontrola Moodle.
