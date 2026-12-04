@@ -95,6 +95,38 @@ mod tests {
                    Err(ManifestError::Overflow));
     }
     #[test]
+    fn exact_record_and_buffer_boundaries() {
+        let digest = "f".repeat(64);
+        let record = format!("{digest} {}", u64::MAX);
+        for capacity in 1..=90 {
+            for suffix in ["", "\n"] {
+                let data = format!("{record}{suffix}");
+                assert_eq!(
+                    summarize(BufReader::with_capacity(capacity, data.as_bytes())),
+                    Ok(ManifestStats { records: 1, unique: 1, logical_bytes: u64::MAX, unique_bytes: u64::MAX })
+                );
+            }
+        }
+        let oversized = format!("{digest} 18446744073709551616");
+        assert_eq!(summarize(oversized.as_bytes()), Err(ManifestError::InvalidRecord));
+    }
+
+    #[test]
+    fn reject_noncanonical_digest_and_invalid_separators() {
+        let digest = "a".repeat(64);
+        for data in [
+            format!("{} 1", digest.to_uppercase()),
+            format!("{digest}\t1"),
+            format!("{digest}  1"),
+            format!("{digest} 1\r\n"),
+            format!("{digest} 1\n\n"),
+            format!("{digest} 1\0"),
+        ] {
+            assert_eq!(summarize(data.as_bytes()), Err(ManifestError::InvalidRecord));
+        }
+    }
+
+    #[test]
     fn record_limit() {
         let line = format!("{} 1\n", "a".repeat(64));
         assert_eq!(summarize(line.repeat(MAX_RECORDS + 1).as_bytes()), Err(ManifestError::TooMany));
