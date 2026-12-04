@@ -409,4 +409,17 @@ final class local_magicmoodle_sync_external_test extends advanced_testcase {
         $this->expectException(\invalid_parameter_exception::class);
         \local_magicmoodle\external\read_media_chunk::execute($course->id, $resource['cmid'], 0, '/', 'sample.bin', str_repeat('0', 40), 0, 5);
     }
+    public function test_snapshot_cursor_pages_preserve_activity_identity(): void {
+        $course = $this->create_sync_course();
+        $first = create_resource::execute($course->id, 1, 'First', 'first.bin', base64_encode('one'));
+        $second = create_resource::execute($course->id, 1, 'Second', 'second.bin', base64_encode('two'));
+        $page1 = json_decode(\local_magicmoodle\external\course_snapshot::execute($course->id, 0, 1)['snapshot'], true);
+        $this->assertCount(1, $page1['activities']);
+        $this->assertSame((int)$first['cmid'], $page1['next_aftercmid']);
+        $page2 = json_decode(\local_magicmoodle\external\course_snapshot::execute($course->id, $page1['next_aftercmid'], 1)['snapshot'], true);
+        $this->assertCount(1, $page2['activities']);
+        $this->assertSame((int)$second['cmid'], $page2['activities'][0]['cmid']);
+        $this->assertNull($page2['next_aftercmid']);
+        $this->assertSame($page1['site_sha256'], $page2['site_sha256']);
+    }
 }
