@@ -76,7 +76,7 @@ W *Adversus haereses* III,3,1–4 Ireneusz odwołuje się do przekazu rozpoznawa
 
 **Warsztat 3: jawne i domniemane.** W parach osoba A wskazuje jeden element widoczny w znanej części tekstu Ireneusza. Osoba B wskazuje, co trzeba dopiero udowodnić. Przykład: „Tekst wymienia konkretnych następców jako część argumentu” nie jest równoznaczne z „mamy niezależne potwierdzenie wszystkich szczegółów z tej listy”. Na końcu zamieńcie role i zapiszcie jedno zdanie, które nie wykracza poza to, co oba źródła mogą potwierdzić.
 
-### 5. Materiał do porównania: Ireneusz, Benedykt i współczesny wykład
+### 5.1. Materiał do porównania: Ireneusz, Benedykt i współczesny wykład
 
 [The Catholic Theological Tradition: Irenaeus and Origen](https://www.youtube.com/watch?v=Mx7ctFxU1n8), wykład Marcellina D’Ambrosia, udostępniony na kanale Peter Brown, YouTube. Osadzenie pochodzi ze [strony wykładowcy Crossroads Initiative](https://www.crossroadsinitiative.com/media/videos/authority-in-the-early-church-irenaeus-to-origen/), która określa go jako wykład o autorytecie Pisma i Tradycji oraz kontekście Ireneusza i Orygenesa. Nie przypisujemy autorstwa kanałowi tylko dlatego, że jest nadawcą pliku. 4 grudnia 2026 r. potwierdzono tytuł, kanał i odtwarzacz o długości 32:51; po próbie uruchomienia licznik pozostał na 0:00, a kontrolka wskazywała niedostępne napisy w tej sesji. Angielski opis; dźwięk, język rzeczywistej ścieżki i licencja niepotwierdzone. Odnośnik, nie kopia.
 

@@ -77,7 +77,7 @@ W [audiencji Leona XIV z 11 lutego 2026 r. w polskiej publikacji Stolicy Apostol
 
 ## 7. Sprawdzenie wiedzy
 
-[Szesnaście pytań GIFT z informacją zwrotną](question-bank/02_03.gift). Pytania dotyczą przyporządkowania źródła i rozumienia kategorii. Nie jest to egzamin z osobistej deklaracji wiary. Po pytaniu, na które nie można odpowiedzieć na podstawie danego ustępu, kursant powinien wskazać uczciwą granicę znajomości materiału, nie zgadywać o randze.
+[Osiemnaście pytań GIFT z informacją zwrotną](question-bank/02_03.gift). Pytania dotyczą przyporządkowania źródła i rozumienia kategorii. Nie jest to egzamin z osobistej deklaracji wiary. Po pytaniu, na które nie można odpowiedzieć na podstawie danego ustępu, kursant powinien wskazać uczciwą granicę znajomości materiału, nie zgadywać o randze.
 
 ## 8. Biskup miejsca: autentyczne nauczanie nie jest tym samym co nieomylne definiowanie
 
