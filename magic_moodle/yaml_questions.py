@@ -58,3 +58,31 @@ def load_yaml_bank(path: Path) -> QuestionBank:
     if errors:
         raise ValueError("; ".join(errors))
     return bank
+
+def to_gift(bank: QuestionBank) -> str:
+    """Conservative subset: refuse fields that the existing parser cannot round-trip."""
+    from .gift import parse_gift
+    def safe(value):
+        if any(c in value for c in "\\{}=~#:\r\n"):
+            raise ValueError("Reserved GIFT syntax requires manual review; use direct XML export.")
+        return value
+    items = []
+    for q in bank.questions:
+        if q.general_feedback:
+            raise ValueError("General feedback requires direct XML export.")
+        head = "::" + safe(q.name) + ":: " + safe(q.text)
+        if q.qtype == "truefalse":
+            body = "TRUE" if q.answers[0].fraction == 100 else "FALSE"
+        elif q.qtype in {"multichoice", "shortanswer"}:
+            if q.qtype == "shortanswer" and any(a.fraction != 100 for a in q.answers):
+                raise ValueError("Weighted shortanswer requires direct XML export.")
+            body = "\n".join(("=" if a.fraction == 100 else "~" if a.fraction == 0 else f"~%{a.fraction:g}%")
+                             + safe(a.text) + ("#" + safe(a.feedback) if a.feedback else "") for a in q.answers)
+        else:
+            raise ValueError("Unsupported GIFT export type.")
+        items.append(head + " {\n" + body + "\n}\n")
+    result = "\n".join(items)
+    actual = parse_gift(result)
+    if [(q.name, q.qtype, q.text, q.answers) for q in actual.questions] != [(q.name, q.qtype, q.text, q.answers) for q in bank.questions]:
+        raise ValueError("GIFT round-trip mismatch; use direct XML export.")
+    return result

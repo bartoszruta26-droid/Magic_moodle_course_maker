@@ -25,3 +25,17 @@ def test_yaml_unsupported_type_is_not_silently_discarded(tmp_path):
     p.write_text("questions: [{type: matching, name: q, text: Match}]")
     with pytest.raises(ValueError, match="unsupported"):
         load_yaml_bank(p)
+
+def test_yaml_gift_roundtrip(tmp_path):
+    from magic_moodle.yaml_questions import to_gift
+    from magic_moodle.gift import parse_gift
+    p = tmp_path / "q.yaml"
+    p.write_text("questions: [{type: truefalse, name: q, text: Statement, answer: false}]")
+    assert parse_gift(to_gift(load_yaml_bank(p))).questions[0].answers[1].fraction == 100
+
+def test_reserved_gift_syntax_fails_explicitly(tmp_path):
+    from magic_moodle.yaml_questions import to_gift
+    p = tmp_path / "q.yaml"
+    p.write_text('questions: [{type: truefalse, name: q, text: "A = B", answer: false}]')
+    with pytest.raises(ValueError, match="Reserved"):
+        to_gift(load_yaml_bank(p))
