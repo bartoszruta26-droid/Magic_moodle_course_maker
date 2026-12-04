@@ -131,6 +131,23 @@ W kan. 773–780 zadanie troski o katechezę i jej przygotowanie jest rozdzielon
 
 [GIFT do pierwszej części lekcji](question-bank/02_06.gift) obejmuje sześć pytań dla tego warsztatu. Bank nie zastępuje napisania karty cytatu i nie jest pełnym egzaminem dla całej lekcji.
 
+### 4.3. Kiedy nie wystarcza sam KPK: prawo dotyczące liturgii
+
+Kan. 2 nie jest zgodą na swobodę w obrzędzie. Zasadniczo KPK nie określa szczegółów sprawowania czynności liturgicznych; zachowują moc dotychczasowe przepisy liturgiczne, o ile nie są sprzeczne z kanonami [3]. Gdy pytanie dotyczy słów, gestu, posługi w konkretnej celebracji lub dozwolonego wariantu, naucz się sprawdzać księgę liturgiczną opublikowaną dla właściwego terytorium, jej wprowadzenie i odnośne akty właściwej władzy. Odpowiedź o tym, gdzie szukać normy, jest inna niż odpowiedź, komu wolno ją ustanowić.
+
+Zgodnie z `Sacrosanctum Concilium` nr 22, regulacja liturgii należy do władzy kościelnej według prawa; osoba prowadząca nie zmienia obrzędu wedle własnej decyzji [14]. `Magnum principium` pozwala porównać w kan. 838 dwie czynności: Stolica Apostolska dokonuje `recognitio` adaptacji zatwierdzonych zgodnie z prawem przez konferencje; konferencje przygotowują wierne przekłady, zatwierdzają je i wydają dla swojego regionu po `confirmatio` Stolicy Apostolskiej. Biskup diecezjalny wydaje normy liturgiczne w granicach swojej kompetencji [15]. Nie zamieniaj tych terminów tylko dlatego, że oba bywają w języku potocznym tłumaczone jako „zatwierdzenie”. Zmieniona wersja kanonu obowiązuje od 1 października 2017 r., zgodnie z końcowym postanowieniem aktu [15]. Nie przenoś terminologii na inną sprawę (np. podręczniki katechetyczne z kan. 775) bez zweryfikowania jej własnego przepisu.
+
+| Pytanie parafialne | Dokument lub pole do odszukania | Granica wniosku |
+|---|---|---|
+| Czy możemy uprościć tekst w materiałach przed spotkaniem formacyjnym? | Ustal najpierw, czy chodzi o parafrazę dydaktyczną poza celebracją, a nie o zmianę formularza. | Opis katechetyczny podpisz jako parafrazę. Nie zastępuje czytania, modlitwy ani formuły podczas obrzędu. |
+| Którą wersję czytania lub modlitwy przygotować do konkretnej celebracji? | Właściwa zatwierdzona księga, dzień lub rodzaj celebracji, terytorium, wprowadzenie i dozwolone warianty. | Fragment w starym śpiewniku albo w tłumaczeniu internetowym nie ustala aktualnie obowiązującego wydania. |
+| Kto może wiążąco doprecyzować przepis lokalny? | Podmiot, rodzaj normy, forma, podstawa i granice uprawnienia. | Nie utożsamiaj kartki organizacyjnej parafii z prawem partykularnym. |
+| W instrukcji organizacyjnej napisano inaczej niż w ustawie. | Sprawdź, czy dokument jest ustawą/dekretem ogólnym właściwego prawodawcy, dekretem wykonawczym czy instrukcją w rozumieniu kan. 29–34 [16]. | Sama nazwa „dekret” lub „instrukcja” nie przesądza o mocy. Instrukcja wykonawcza nie deroguje ustawy. |
+
+**Przypadek J: scenariusz a formularz.** Prowadząca opracowała dla rodziców prostą parafrazę formuły używanej w obrzędzie. Współpracownik chce na jej podstawie zastąpić fragment zatwierdzonego formularza w celebracji. Rozwiązanie: zachowaj własną parafrazę jako jasno opisaną pomoc poza celebracją, do obrzędu wesprzyj się właściwą zatwierdzoną księgą i ustal dopuszczalne opcje z kompetentną osobą. W ocenie rozdzielamy rozpoznanie dokumentu, rozpoznanie formy działania i granicę samodzielności [3,14,15].
+
+**Przypadek K: notatka w sieci a przepis.** W folderze „liturgia” znajdują się: ustawa, zatwierdzony tekst księgi i niepodpisana lista komunikacyjna. Na liście organizacyjnej wpisano inną instrukcję niż w źródle wyższym. Zadaniem kursanta nie jest osąd duszpasterza ani publikacja zarzutu. Ma ustalić daty, wydanie, terytorium i rodzaj dokumentu, po czym zaznaczyć rozbieżność i poprosić o wyjaśnienie przed modyfikacją praktyki [16]. W [karcie klasyfikacji źródeł CSV](assets/02_06_karta_sprawdzania_zrodel.csv) wpisz osobno te informacje i pytania wymagające dalszego sprawdzenia.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 [Vatican News, „Lettera Apostolica Antiquum ministerium – Papa Francesco istituisce il ministero di catechista”](https://www.youtube.com/watch?v=xIV64KHQpuo), YouTube, 11.05.2021, metadane oficjalnego kanału rozpoznane 4.12.2026. Tytuł i opis określają prezentację z Biura Prasowego; IT według strony i charakteru prezentacji. Nie poświadczono odtworzenia, kompletnej ścieżki, napisów ani prawa do dalszego użycia. **Zadanie:** wykonaj ćwiczenie E, używając [zapisu wystąpień Biura Prasowego](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/05/11/210511b.html) jako alternatywy z polskim poleceniem i [polskiego tekstu aktu](https://www.vatican.va/content/francesco/pl/motu_proprio/documents/papa-francesco-motu-proprio-20210510_antiquum-ministerium.html) jako podstawy. Nawet przy dostępie do filmu odpowiedź o normie musi wskazywać akt, nie wyłącznie omawiającą go wypowiedź.
@@ -156,4 +173,8 @@ W kan. 773–780 zadanie troski o katechezę i jej przygotowanie jest rozdzielon
 
 13. Biuro Prasowe Stolicy Apostolskiej. Press Conference to present the new Book VI of the Code of Canon Law. 1 cze 2021 [Internet; cyt. 4 gru 2026]. [Zapis wystąpień](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/06/01/210601e.html).
 
-**Stan lekcji:** szkic warsztatu z ćwiczeniami chronologii i interpretacji. Kolejno do opracowania: dokumenty liturgiczne, dalsze ćwiczenia i pytania GIFT. Przed zamknięciem: niezależna redakcja merytoryczna oraz kontrola Moodle.
+14. Sobór Watykański II. *Sacrosanctum Concilium*, nr 22. 4 gru 1963 [Internet; cyt. 4 gru 2026]. [Tekst](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html).
+15. Franciszek. *Magnum principium*, zmienione brzmienie kan. 838. 3 wrz 2017 [Internet; cyt. 4 gru 2026]. [Tekst i data obowiązywania](https://www.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio_20170903_magnum-principium.html).
+16. Stolica Apostolska. Kodeks prawa kanonicznego, kan. 29–34 [Internet; cyt. 4 gru 2026]. [Dekrety ogólne i instrukcje](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann29-34_en.html).
+
+**Stan lekcji:** szkic warsztatu z chronologii, interpretacji i rozpoznawania źródeł liturgicznych. Kolejno do opracowania: głębszy warsztat norm partykularnych i ocena kolejnych przykładów. Przed zamknięciem: niezależna redakcja merytoryczna oraz kontrola Moodle.
