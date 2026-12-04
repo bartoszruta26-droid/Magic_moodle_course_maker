@@ -95,6 +95,30 @@ Alternatywa tekstowa: numer kanonu identyfikuje miejsce w określonym kodeksie. 
 
 [Karta wersji i dat CCEO (CSV)](assets/02_07_karta_wersji_cceo.csv) zawiera układ pomocniczy. Odpowiedź na warsztacie ma trzy zdania: którą wersję odczytano, co różni się w akcie późniejszym i jakiego dowodu potrzeba przed udzieleniem rzeczywistej odpowiedzi. Nie zapisuj danych stron ani dokumentów osób prywatnych.
 
+### 5.4. Prawo wspólne i miejscowy program katechezy
+
+CCEO nie jest gotowym scenariuszem zajęć. Określa m.in. odpowiedzialność i właściwość, a konkretny program wymaga odczytania dokumentów właściwego Kościoła i eparchii. W przykładach korzystamy z tekstu promulgacyjnego tytułu XV; nie udajemy, że odczytaliśmy obowiązujące normy konkretnej eparchii [7].
+
+| Co ustalamy | Punkt wyjścia w CCEO | Jakiego dokumentu jeszcze szukamy |
+| --- | --- | --- |
+| Odpowiedzialność rodziny i wspólnoty | Kan. 618–619: formacja przez słowo i przykład zaczyna się w rodzinie; parafia i wspólnota także mają obowiązek troski o katechezę. | Program współpracy i wsparcia rodzin, bez przerzucania całego ciężaru na jedną stronę. |
+| Właściwość w sprawie dyrektorium | Kan. 621 §1 wymienia synod biskupów Kościoła patriarchalnego lub radę hierarchów dla granic właściwego terytorium, z zachowaniem postanowień najwyższej władzy kościelnej. | Konkretne dyrektorium, wskazanie organu i zasięgu; nie przenosimy go automatycznie za granice terytorium. |
+| Organizacja katechezy w eparchii | Kan. 622 rozróżnia komisję, która może być wspólna dla kilku Kościołów na danym obszarze, i wspierające ją centrum. Kan. 623 opisuje zadanie biskupa eparchialnego oraz centrum przy kurii eparchialnej. | Dokument opisujący kompetencje właściwej eparchii; wspólne zaplecze nie oznacza wspólnego prawodawcy. |
+| Wykonanie programu w parafii | Kan. 624 rozróżnia odpowiedzialność proboszcza i udział osób pomagających, w tym odpowiednio przygotowanych pozostałych wiernych. | Normy właściwej władzy i potwierdzony zakres powierzonego zadania. Sam udział w kursie go nie powierza. |
+
+Miejsce mają zarówno Biblia i liturgia, jak i właściwe tradycje patrystyczne, hagiograficzne i ikonograficzne (kan. 621 §2). Zasada ekumeniczna z kan. 625 uzasadnia rzetelne przedstawienie innych Kościołów i wspólnot, ale nie utożsamianie wszystkich praktyk. Kan. 626 łączy integralność treści z dostosowaniem sposobu nauczania do odbiorców i ich kultury [7].
+
+### 5.5. Warsztat: ustal, skąd pochodzi decyzja
+
+| Przypadek fikcyjny | Co uczestnik ma sprawdzić | Jakiej odpowiedzi nie uznajemy |
+| --- | --- | --- |
+| W9. Zespół dostał dyrektorium innego Kościoła wschodniego. | Poproś o dokument własnego Kościoła lub eparchii i ustal zakres dokumentu porównawczego. | „Oba są wschodnie, więc przepisy są takie same”. |
+| W10. Wspólne centrum przygotowało publikację dla kilku wspólnot. | Rozdziel pomoc dydaktyczną od normy; odszukaj informację, kto i w jakiej roli wydał tekst. | „Wspólny wydawca przesądza o mocy dokumentu”. |
+| W11. W notatce nazwano tradycję sąsiedniej wspólnoty niekatolickiej „błędem organizacyjnym”. | Wskaż nazwę wspólnoty, odtwórz jej własny opis i oznacz odrębnie katolicką perspektywę. | „Rzetelny opis oznacza przyjęcie wszystkich twierdzeń”. |
+| W12. Rodzic pyta, czy udział w zajęciach zastępuje wychowanie w domu. | Ułóż dwa zdania: co wspiera rodzina, co robi wspólnota. Zaproponuj wspólne działanie, np. rozmowę o czytaniu niedzielnym. | „Program zwalnia rodzinę” albo „parafia nie ma żadnego zadania”. |
+
+[Karta rozróżniania zakresu (CSV)](assets/02_07_karta_dyrektorium_cceo.csv) pomaga zanotować dokument, właściwy organ i brakujący dowód. Jeśli znasz jedynie przepis CCEO, w polu wyniku wpisz „ustalono punkt wyjścia; nie ustalono normy miejscowej”. Przykłady nie rozstrzygają rzeczywistych spraw o kompetencję.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 39, 41. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -105,4 +129,6 @@ Alternatywa tekstowa: numer kanonu identyfikuje miejsce w określonym kodeksie. 
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-Do dalszej redakcji: dalsze przykłady zmian CCEO oraz rozróżnienia prawa wspólnego i partykularnego, rozwinięcie scen duszpasterskich, rozbudowa sześciu pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuł XV](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–626, tekst łaciński promulgacyjny; odczyt 4 XII 2026. Parafrazy własne.
+
+Do dalszej redakcji: dalsze przykłady zmian CCEO oraz rozróżnienia prawa wspólnego i partykularnego, rozwinięcie scen duszpasterskich, recenzja czternastu pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.
