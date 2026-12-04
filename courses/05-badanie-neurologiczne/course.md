@@ -1374,6 +1374,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Berg Balance Scale, TUG i Mini-BESTest
 
 ### Załącznik C. Objawy alarmowe w neurologii
+
+- [Załącznik C: alarm i bezpieczne przekazanie](zalacznik_c_objawy_alarmowe_w_neurologii.md) · [8 scenek CSV](materialy/zalacznik_c_scenki_alarmowe.csv) · [12 pytań GIFT](question-bank/zalacznik_c.gift)
 - Nagły niedowład lub zaburzenie mowy
 - Nagły, bardzo silny ból głowy
 - Nowy napad padaczkowy lub stan padaczkowy
