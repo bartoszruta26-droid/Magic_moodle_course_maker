@@ -55,3 +55,10 @@ def test_noncomparable_windows_are_rejected(problem):
         data[2]["ended_at"] = "2026-12-04T04:00:00+00:00"
     with pytest.raises(ValueError):
         compare_windows(data)
+
+
+def test_baseline_cannot_lose_previously_verified_tasks():
+    data = windows()
+    data[2]["baseline_done"] = []
+    with pytest.raises(ValueError, match="Baseline must retain"):
+        compare_windows(data)

@@ -16,6 +16,7 @@ def compare_windows(windows):
     reference = None
     summaries, counted = [], set()
     end = None
+    prior_baseline = set()
     for window in windows:
         if not isinstance(window, dict):
             raise ValueError("Expected a window object.")
@@ -41,6 +42,10 @@ def compare_windows(windows):
         end = current_end
         if not summary["elapsed_seconds"]:
             raise ValueError("A comparable window must have positive elapsed time.")
+        baseline = set(window["baseline_done"])
+        if not prior_baseline.issubset(baseline) or not counted.issubset(baseline):
+            raise ValueError("Baseline must retain previously verified tasks.")
+        prior_baseline = baseline
         if counted.intersection(summary["new_done"]):
             raise ValueError("A verified task cannot be counted in multiple windows.")
         counted.update(summary["new_done"])
