@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="468" viewBox="0 0 1080 468" role="img" aria-labelledby="name detail">
+<title id="name">Dokumentacja odpowiedzi podeszwowej</title>
+<desc id="detail">W trzech wierszach odróżniono odpowiedź możliwą do oceny, ocenę niewiarygodną podczas ruchu obronnego oraz próbę niewykonaną. Brak badania nie jest brakiem odruchu.</desc>
+<rect width="1080" height="468" rx="16" fill="#f8fafc"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#14293b">
+<text x="35" y="46" font-size="30" font-weight="700">Odpowiedź podeszwowa: trzy odrębne zapisy</text>
+<text x="36" y="78" font-size="18">Schemat dokumentacji dla stacji dydaktycznej, nie klasyfikacja rozpoznania.</text>
+<rect x="34" y="104" width="1012" height="103" rx="14" fill="#e7f2f6" stroke="#215570" stroke-width="2"/>
+<circle cx="82" cy="155" r="27" fill="#215570"/>
+<text x="82" y="163" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">1</text>
+<text x="128" y="136" font-size="22" font-weight="700">Odpowiedź możliwa do oceny</text>
+<text x="128" y="165" font-size="19">Opisz ruch palucha: zgięcie, wyprost lub brak widocznego ruchu.</text>
+<text x="128" y="190" font-size="18">Zapisz stronę i warunki próby.</text>
+<rect x="34" y="218" width="1012" height="103" rx="14" fill="#fff1d9" stroke="#744a1c" stroke-width="2"/>
+<circle cx="82" cy="269" r="27" fill="#744a1c"/>
+<text x="82" y="277" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">?</text>
+<text x="128" y="250" font-size="22" font-weight="700">Ocena niewiarygodna</text>
+<text x="128" y="279" font-size="19">Ruch obronny, ból albo brak widoczności palucha.</text>
+<text x="128" y="304" font-size="18">Nie oznaczaj odpowiedzi jako dodatniej ani ujemnej.</text>
+<rect x="34" y="332" width="1012" height="103" rx="14" fill="#edf0f4" stroke="#3d5267" stroke-width="2"/>
+<circle cx="82" cy="383" r="27" fill="#3d5267"/>
+<text x="82" y="391" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">—</text>
+<text x="128" y="364" font-size="22" font-weight="700">Próby nie wykonano</text>
+<text x="128" y="393" font-size="19">Zapisz przyczynę, np. opatrunek lub prośbę o przerwę.</text>
+<text x="128" y="418" font-size="18">Nie wpisuj braku odruchu.</text>
+</g>
+</svg>

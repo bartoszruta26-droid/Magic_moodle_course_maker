@@ -1,0 +1,47 @@
+::NEURO_ZALE_01:: Która informacja zmienia priorytet w stacji V? {
+=Dzisiejsze objawy są nagłe i ciągłe w spoczynku, z nową niepewnością chodu.#To nie jest ten sam wzorzec co dawne krótkie epizody.
+~Pacjentka kiedyś miała krótkie zawroty.#Dawny epizod nie przesądza o przyczynie obecnego.
+~Pacjentka potrafi powiedzieć, jak się czuje.#Sprawna rozmowa nie rozstrzyga pilności.
+}
+
+::NEURO_ZALE_02:: W scenie V nie ma osoby przeszkolonej w HINTS. Co zapisać? {
+=HINTS nie wykonano, a podejrzenie wymaga pilnej oceny według lokalnej ścieżki.#Brak wyniku przyłóżkowego nie jest ujemnym testem.
+~Wynik HINTS ujemny, bo pacjentka siedzi.#Pozycja nie zastępuje testu.
+~Najpierw ukończyć HINTS bez nadzoru.#Brak kompetencji do testu nie powinien opóźniać pomocy.
+}
+
+::NEURO_ZALE_03:: Jak sprawdzić, czy adresat zrozumiał stan w stacji V? {
+=Prosić o powtórzenie i skorygować pomylenie objawów ciągłych z epizodami.#Pętla się zamyka dopiero po przyjęciu poprawnej treści.
+~Oznaczyć przekaz jako przyjęty po usłyszeniu pierwszej, błędnej odpowiedzi.#To potwierdza kontakt, nie poprawność treści.
+~Powtórzyć tylko nazwę rozpoznania swoim głosem.#Najpierw zweryfikuj kluczową obserwację, nie przypisuj pewnej etiologii.
+}
+
+::NEURO_ZALE_04:: Co oznacza 14\:02 na karcie S1? {
+=Pierwszą obserwację drgawek przez świadka, nie pewny początek.#Dwa czasy mają inny status dowodowy.
+~Pewny początek drgawek.#Świadek nie widział wcześniejszego okresu.
+~Godzinę odzyskania kontaktu.#To inna informacja, której nie ma na karcie.
+}
+
+::NEURO_ZALE_05:: Co zgłosić po karcie S2, jeżeli pomoc wezwano już wcześniej? {
+=Przekazać nawrót drgawek bez powrotu kontaktu, z godzinami obserwacji.#To nowa informacja istotna dla zgłoszenia.
+~Skasować wcześniejsze zgłoszenie, skoro ruchy na chwilę ustały.#Ustanie ruchów nie oznacza powrotu stanu wyjściowego.
+~Poczekać z aktualizacją na rozpoznanie przyczyny przez świadka.#Hipoteza etiologiczna nie jest warunkiem aktualizacji.
+}
+
+::NEURO_ZALE_06:: Co może zrobić uczestnik w ramach bezpiecznej symulacji stacji S? {
+=Zasygnalizować wezwanie i ochronę przed urazem, bez odgrywania drgawek i bez podawania leków.#Stacja ćwiczy decyzję i przekaz.
+~Poprosić aktora o rzeczywisty upadek.#Nie zwiększamy ryzyka uczestników.
+~Zacząć od przytrzymania osoby na siłę.#To nie jest działanie zalecane.
+}
+
+::NEURO_ZALE_07:: Prowadzący nie wydał V2 mimo pytania o sprawność, a oczekiwane kryterium sprawdza reakcję właśnie na V2. Jak je ocenić? {
+=Zaznaczyć N/O i uchybienie realizacji stacji, a pozostałe obserwacje zachować.#Nie utożsamiaj braku okazji z brakiem kompetencji.
+~Wystawić zero bez komentarza.#Oceniający nie ujawnił danych wymaganych do oceny tej reakcji.
+~Przyznać automatycznie punkt.#Nie ma dowodu wykonania.
+}
+
+::NEURO_ZALE_08:: Jak potraktować wysoką sumę, gdy uczestnik zignorował zaobserwowany alarm i kontynuował ryzykowną próbę? {
+=Odnotować uchybienie bezpieczeństwa oddzielnie i omówić je z ponowną nadzorowaną próbą.#Suma nie kompensuje bramki krytycznej.
+~Uznać scenę za bezpieczną na podstawie sumy.#To zaciera wynik krytyczny.
+~Usunąć zapis pierwszej próby po korekcie.#Korekta jest osobnym śladem.
+}

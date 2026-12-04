@@ -1,0 +1,73 @@
+// Lekcja 16.6. Jednokrotny wybór z informacją zwrotną. Kodowanie UTF-8.
+
+::NEURO_16_06_01 Nagły objaw::Osoba zgłasza nagłe nowe drętwienie połowy twarzy i dłoni po tej samej stronie. Lekki dotyk wykrywa po obu stronach. Jaki jest właściwy następny krok? {
+=Przerwać planowe mapowanie i uruchomić pilną pomoc zgodnie z procedurą.#Zdolność do wykrycia dotyku nie wyklucza udaru ani TIA.
+~Najpierw ukończyć próby temperatury i wibracji.
+~Uznać czucie za prawidłowe i kontynuować zajęcia.
+}
+
+::NEURO_16_06_02 Zapis warunków::Lewy wyznaczony punkt jest pod opatrunkiem, a osoba odmawia dotykania. Który zapis jest właściwy? {
+~Odpowiedź nieobecna, domyślnie 0.
+=Nie badano w tym punkcie z uwagi na opatrunek i zgodę.#Brak badania nie jest wynikiem pomiaru.
+~Wynik prawidłowy na podstawie strony przeciwnej.
+}
+
+::NEURO_16_06_03 Temperatura::Użyto wyłącznie jednego chłodnego bodźca w dwóch symetrycznych punktach. Co wolno opisać? {
+~Pełne rozróżnianie zimna i ciepła.
+~Prawidłowy próg czucia temperatury.
+=Odpowiedzi na zastosowany chłodny bodziec i warunek porównania.#Jedna jakość nie zastępuje testu obu jakości ani pomiaru progu.
+}
+
+::NEURO_16_06_04 Podpowiedź w propriocepcji::Dlaczego po demonstracji stabilizuje się palec po bokach w próbie kierunku ruchu? {
+=By nacisk z góry lub dołu nie wskazywał kierunku.#Cel to rozpoznanie kierunku bez dodatkowej podpowiedzi.
+~By badający mógł ocenić siłę przy oporze w tym samym czasie.
+~By zwiększyć dolegliwość i ułatwić odróżnienie pozycji.
+}
+
+::NEURO_16_06_05 Czucie korowe::Osoba nie wykrywa większości pojedynczych bodźców po lewej. W próbie obustronnej odpowiada „prawa”. Jak to zinterpretować? {
+~To wystarcza do potwierdzenia wygaszania po lewej.
+=Brak warunku interpretacji wygaszania. Najpierw opisać detekcję jednostronną.#Wygaszanie ocenia się przy zachowanej detekcji pojedynczej po obu stronach.
+~To dowodzi prawidłowego czucia korowego po obu stronach.
+}
+
+::NEURO_16_06_06 Wibracja::Który element najlepiej ogranicza mylenie drgań kamertonu z samym kontaktem? {
+~Docisk do wywołania bólu.
+~Wybór tkanki miękkiej bez punktu odniesienia.
+=Demonstracja różnicy między kontaktem a drganiem, potem powtarzalne porównania na punktach kostnych.#Zrozumienie zadania jest niezależne od detekcji nacisku.
+}
+
+::NEURO_16_06_07 Mapa wywiadu i badania::Jak dokumentować różnicę między obszarem mrowienia wskazanym przez badaną osobę a mniejszym obszarem różnicy w próbie? {
+=Zapisać mapę wywiadu i mapę próby osobno, z informacją o wykonanej metodzie.#Ich rozbieżność jest danymi do dalszego wyjaśnienia.
+~Zastąpić oba obszary wynikiem z testu.
+~Uznać relację o mrowieniu za nieważną.
+}
+
+::NEURO_16_06_08 Czucie ochronne::Które stwierdzenie o monofilamencie 10 g w badaniu stopy jest najtrafniejsze? {
+~Ocenia pełny zakres wszystkich modalności.
+=Jest narzędziem do oceny czucia ochronnego w odpowiednim protokole, nie samodzielnym rozpoznaniem przyczyny.#W ocenie stopy łączy się go z innymi danymi.
+~Zastępuje badanie wibracji, temperatury oraz stan skóry i naczyń.
+}
+
+::NEURO_16_06_09 Funkcja i uczestnictwo::Gorsze rozpoznawanie kierunku palucha i rezygnacja z wieczornych spacerów to dwa rodzaje danych. Co wpisać? {
+~Obliczyć wynik WHODAS na podstawie stopnia błędu w próbie.
+~Zanotować wyłącznie czucie, bo aktywność wynika z jego wyniku.
+=Oddzielić obserwację funkcji od zgłaszanej aktywności, uczestnictwa i warunków środowiska.#WHODAS wymaga właściwego odrębnego narzędzia.
+}
+
+::NEURO_16_06_10 Symetria::Obie stopy reagują podobnie w próbie lekkiego dotyku. Który wniosek jest uzasadniony? {
+=Stwierdzono podobny wynik w badanych punktach dla tej modalności, bez oceny normy innych modalności.#Symetria nie rozstrzyga, czy obie strony mają prawidłowe czucie.
+~Obie stopy na pewno odczuwają wibrację prawidłowo.
+~W obu stopach jest prawidłowe czucie ochronne.
+}
+
+::NEURO_16_06_11 Jakość zmiany w czasie::Przy pierwszej próbie palec obserwowano, przy drugiej zasłonięto podpowiedź wzrokową. Jak porównać wyniki? {
+~Bezpośrednio, bo poruszano tym samym palcem.
+=Zaznaczyć różnicę warunków i nie traktować jej automatycznie jako zmiany stanu.#Weryfikacja podpowiedzi ma znaczenie dla porównywalności.
+~Uśrednić oba zapisy niezależnie od warunków.
+}
+
+::NEURO_16_06_12 Rdzeń::Czy dydaktyczna mapa czucia z lekcji wystarczy, aby przyznać AIS po podejrzewanym urazie rdzenia? {
+~Tak, jeśli na mapie są obie strony.
+~Tak, jeśli pokazano wyniki dotyku i wibracji.
+=Nie. Mapa nie zastępuje aktualnego specjalistycznego protokołu i oceny uprawnionego zespołu.#Niepełny zestaw obserwacji nie pozwala zastąpić klasyfikacji.
+}

@@ -1,0 +1,11 @@
+id,pole,status,obserwacja_lub_informacja,zrodlo,warunek_lub_niepewnosc,nieuprawniony_wniosek
+A01,ostatni_stan_zwykły,REL,D1 07:10 bez nowej zmiany,rozmowa telefoniczna wg świadka,początek nieznany,początek 07:10
+A01,początek,BD,nieznany,nie widziano początku,07:36 to pierwsze zauważenie,początek 07:36
+A01,pierwsze_zauważenie,REL,D1 07:36 trudność mówienia,świadek,nie zastępuje początku,początek 07:36
+A02,usmiech,UJ,bez nowej różnicy przy poleceniu,obserwator stacji,tylko przy tej próbie,nerw VII w normie
+A03,lewy_ruch,OGR,rozpoczęcie ruchu i przerwanie,obserwator stacji,zgłoszony ból,siła 0
+A04,chód_1,OBS,8 m z pomocą,obserwator stacji,D1 09:00 trasa A,leczenie poprawilo chód
+A04,chód_2,OBS,6 m bez pomocy,obserwator stacji,D1 09:20 trasa B,pogorszenie o 25 procent
+A05,chód,NW,nie wykonano,obserwator stacji,ryzyko upadku,chód prawidlowy
+A05,przekaz,WYSLANO,D1 09:40 bez potwierdzenia,uczestnik stacji,otwarta próba uzyskania odbioru,zadanie przejęte
+A06,dopisek,REL,D1 10:12 doprecyzowano stan zwykły o 08:05,drugi świadek,wcześniejszy wpis zachowany,było wiadomo od początku

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="385" viewBox="0 0 1000 385" role="img" aria-labelledby="tit des">
+<title id="tit">Dane, hipoteza i granica wniosku</title>
+<desc id="des">Trzy pola ćwiczenia. Opisz widzianą zmianę oraz źródło. Zapisz hipotezę i co jej nie dowodzi. Nazwij co pozostaje nieznane. Pilne przekazanie nie czeka na hipotezę.</desc>
+<rect width="1000" height="385" fill="#ffffff"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#26324c">
+<text x="32" y="46" font-weight="700" font-size="29">Obserwacja nie jest jeszcze rozpoznaniem</text>
+<text x="32" y="82" font-size="17">Przykład zapisu o ruchu; przed różnicowaniem oceń pilność.</text>
+<g fill="#edf1f8" stroke="#525d81" stroke-width="2">
+<rect x="32" y="112" width="303" height="137" rx="8"/>
+<rect x="349" y="112" width="303" height="137" rx="8"/>
+<rect x="666" y="112" width="303" height="137" rx="8"/>
+</g>
+<g font-size="20" font-weight="700">
+<text x="50" y="149">Dane</text><text x="367" y="149">Hipoteza robocza</text><text x="684" y="149">Granica wniosku</text>
+</g>
+<g font-size="16">
+<text x="50" y="185">Co rzeczywiście zaobserwowano?</text><text x="50" y="215">Strona, warunki i źródło.</text>
+<text x="367" y="185">Co może tłumaczyć wzorzec?</text><text x="367" y="215">Co nie wspiera tej interpretacji?</text>
+<text x="684" y="185">Czego nadal nie wiadomo?</text><text x="684" y="215">Nie zamieniaj braku w normę.</text>
+</g>
+<rect x="32" y="285" width="935" height="60" rx="8" fill="#fbf4e3" stroke="#7b6c4a"/>
+<text x="50" y="322" font-size="19">W razie alarmu pilne zgłoszenie nie czeka na ustalenie hipotezy.</text>
+</g></svg>

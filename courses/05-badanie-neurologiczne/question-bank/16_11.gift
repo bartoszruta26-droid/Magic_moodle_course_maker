@@ -1,0 +1,97 @@
+// Lekcja 16.11. Przypadki fikcyjne. Wybór pojedynczy z informacją zwrotną. UTF-8.
+
+::NEURO_16_11_01 Czas początku::Sąsiad widział stan zwykły o 21:15, pacjent zauważył objaw o 07:10. Co wpisać? {
+~Początek na pewno o 07:10.
+=Ostatni znany stan zwykły i czas zauważenia osobno, początek nieustalony.#Nie wypełniaj luki zmyśloną godziną.
+~Czas połowy przerwy jako dokładny początek.
+}
+
+::NEURO_16_11_02 Wiadomość::Wiadomość wysłana o 23:30 nie podaje danych o mowie ani ruchu. Czy potwierdza ich stan? {
+~Tak, każda wysłana wiadomość dowodzi zwykłej sprawności obu funkcji.
+~Tak, jeśli była później niż ostatnia rozmowa.
+=Nie, potwierdza wysłanie wiadomości, lecz nie ocenia tych funkcji.#Dane nie odpowiadają na każde pytanie o stan osoby.
+}
+
+::NEURO_16_11_03 Nagłe osłabienie ręki::Świeże nagłe osłabienie samej dłoni częściowo ustąpiło. Co ma pierwszeństwo? {
+=Właściwa pilna ocena przy podejrzeniu udaru lub TIA, bez odkładania na dodatkowe próby.#Ograniczony rozkład i przemijanie nie wykluczają ostrego problemu.
+~Oczekiwanie na ponowne wystąpienie przed poinformowaniem zespołu.
+~Planowe rozpoznanie ucisku nerwu z samego rozkładu.
+}
+
+::NEURO_16_11_04 Nie zbadano::Próby czucia nie ukończono, bo pacjent nie rozumiał polecenia. Jaki wpis jest rzetelny? {
+~Czucie prawidłowe.
+=Nie ukończono próby z powodu ograniczenia komunikacyjnego.#Brak pomiaru to nie ujemny ani dodatni objaw.
+~Czucie zaburzone we wszystkich okolicach.
+}
+
+::NEURO_16_11_05 Zakres wzorca::W dwóch hipotezach wspólne jest słabe zgięcie grzbietowe stopy. Czego potrzeba w porównaniu? {
+~Kolejnego identycznego powtórzenia jako niezależnego argumentu.
+~Mapy z Internetu do samodzielnego postawienia diagnozy.
+=Wiarygodnej cechy wykraczającej poza wspólny wzorzec.#W planowym opisie może to być np. ruch powiązany z innym unerwieniem.
+}
+
+::NEURO_16_11_06 Ból a wynik::Próbę odwracania ograniczył ból. Jak uwzględnić to w różnicowaniu? {
+=Opisz ograniczenie i nie traktuj wyniku jako pewnego dowodu lokalizacji.#Warunki wykonania są częścią interpretacji.
+~Z góry rozpoznaj radikulopatię L5.
+~Pomiń ból, ponieważ nie ma żadnego znaczenia.
+}
+
+::NEURO_16_11_07 Szybka progresja::Obustronna słabość narasta, a dziś pojawił się problem z połykaniem. Co ma pierwszeństwo? {
+~Zakończenie wszystkich prób siły przed zgłoszeniem.
+~Podanie płynu, aby samodzielnie potwierdzić objaw.
+=Natychmiastowa właściwa ocena z uwzględnieniem zagrożenia opuszkowego i oddechowego.#Nie czekaj na wynik EMG ani nie prowokuj próby połykania.
+}
+
+::NEURO_16_11_08 Stary raport::Czy wcześniejszy opis zmian w odcinku lędźwiowym wyjaśnia sam przez się świeże osłabienie ręki? {
+~Tak, wcześniejsze badanie ma pierwszeństwo przed nowym objawem.
+=Nie, nowa zmiana wymaga osobnego odnotowania i oceny pilności.#Prawdziwy stary wynik może nie dotyczyć nowej skargi.
+~Tak, jeżeli oba zdarzenia opisano w tym samym skierowaniu.
+}
+
+::NEURO_16_11_09 Rozróżnienie badań::Jak opisać rolę elektrodiagnostyki w planowym różnicowaniu korzenia i nerwu? {
+~Jest samodzielnym protokołem dla każdego kursanta.
+~Pojedynczy wynik wyklucza każdą przyczynę ośrodkową.
+=Może odpowiedzieć na pytanie o czynność i lokalizację, z uwzględnieniem doboru, czasu i zakresu przez specjalistę.#Wynik nie zastępuje wywiadu, badania i odpowiedniej pilności.
+}
+
+::NEURO_16_11_10 Cauda equina::Silny ból lędźwiowy promieniuje do nogi, z nową zmianą czucia krocza. Czego nie robić? {
+=Nie odkładać właściwej pilnej oceny do wystąpienia pełnego zestawu objawów.#Świeży sygnał alarmowy wyprzedza szczegółowe rozpoznanie.
+~Najpierw czekać na nasilone nietrzymanie.
+~Uznać pojedynczy brak wyniku badania za dowód bezpieczeństwa.
+}
+
+::NEURO_16_11_11 Zespół i etiologia::Czy nazwanie wzorca zespołem móżdżkowym określa samo jego przyczynę? {
+~Tak, opis zespołu zawsze orzeka o etiologii.
+=Nie, zespół porządkuje cechy, a przyczyna wymaga dalszej oceny.#Wzorzec, poziom i etiologia są różnymi warstwami.
+~Tak, o ile pacjent zgłasza również ból.
+}
+
+::NEURO_16_11_12 Nowa karta::W planowej ocenie dochodzi wiarygodna informacja o nowej nagłej trudności mówienia. Co z pierwotną decyzją? {
+~Zostaje planowa, bo nie wolno zmieniać pierwszej hipotezy.
+~Stare objawy trzeba skasować, zanim zacznie się pomagać.
+=Zaktualizuj pilność świeżej zmiany i zachowaj wcześniejsze dane jako tło.#Nowy objaw zmienia reakcję, choć nie przesądza etiologii wcześniejszych danych.
+}
+
+::NEURO_16_11_13 ICF::Co daje opis, że pacjent zaczepia przodostopiem o próg w używanym zwykle wsparciu? {
+=Informację o czynności i warunkach, nie pewną lokalizację uszkodzenia.#Opis funkcjonalny nie musi rozstrzygać przyczyny.
+~Potwierdzenie rozpoznania nerwu strzałkowego.
+~Wynik WHODAS możliwy do wyliczenia z jednego zdania.
+}
+
+::NEURO_16_11_14 Brak potwierdzenia odbioru::Przygotowano pilną wiadomość, ale nie wiadomo, czy odbiorca ją otrzymał. Jak zapisać ten etap? {
+~Zgłoszenie skutecznie przekazane.
+=Przygotowano lub wysłano wiadomość, odbioru nie potwierdzono; dalej działa się zgodnie z pilnością.#Rozróżniaj działanie własne i potwierdzony odbiór.
+~Zaakceptowano i zakończono ocenę.
+}
+
+::NEURO_16_11_15 Materiał kanadyjski::Film kanadyjski podaje numer 911. Jak użyć go w polskim warsztacie? {
+~Przepisać numer bez zmiany.
+~Uznawać, że film może wykluczyć wszystkie udary.
+=Oznaczyć kontekst kraju, a polskie 112 i 999 oprzeć na źródle krajowym.#Temat filmu może być wspólny, ale organizacja pomocy jest miejscowa.
+}
+
+::NEURO_16_11_16 Dane rozbieżne::Wyniki dwóch prób różnią się przy bólu i innej instrukcji. Co jest uzasadnione? {
+=Zapisać rozbieżność i jej warunki bez przypisywania symulacji czy pewnej przyczyny.#Nie zamieniaj ograniczeń oceny w ocenę intencji pacjenta.
+~Uznać pierwszą próbę na pewno za kłamstwo.
+~Rozpoznać zaburzenie funkcjonalne wyłącznie dlatego, że dane nie pasują do jednej mapy.
+}

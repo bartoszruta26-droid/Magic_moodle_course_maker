@@ -1,0 +1,9 @@
+id,obszar,wariant_a,wariant_b,istotny_kontrast,ograniczenie
+D01,ruch,od dawna opadanie stopy i nagła zmiana mowy,izolowane opadanie stopy od dawna,nowa zmiana ma pierwszeństwo,nie przypisuj obu zjawisk tej samej przyczynie
+D02,ruch,po rozpoczęciu wykonanej próby kończyna opada,próba przerwana w związku z bólem,obserwacja wykonania wobec nieinterpretowalnej próby,nie przeliczaj jej na 0
+D03,rownowaga,stopniowo narastająca zależność od wzroku,nagle dwojenie i nowa niestabilność,różna dynamika i pilność,nie wymuszaj chodu dla potwierdzenia
+D04,drzenie,obustronnie podczas utrzymania pozycji,jednostronnie w spoczynku i zgłaszane spowolnienie,warunki ruchu i inne objawy,nie ma automatycznego rozpoznania choroby
+D05,swiadomosc,utrwalona trudność pamięci i stabilny kontakt,nowa dezorientacja według świadka,zmiana względem potwierdzonego stanu typowego,nie zastępuj nowego opisu wcześniejszą etykietą
+D06,utrata_przytomnosci,krótkie ruchy i szybki odzyskany kontakt,krótkie ruchy i brak danych o kontakcie po epizodzie,brak danych o powrocie zmienia pewność,same ruchy nie rozstrzygają
+D07,bol,pieczenie bez ustalonego rozkładu,zgodny opis rozkładu i objawów czuciowych,jakości bólu nie utożsamiaj z pełnym dowodem,zgodność jest wskazówką do oceny
+D08,bol_i_funkcja,promieniowanie bez wykonanej oceny funkcji,silny ból i nowa zmiana funkcji pęcherza,objaw zgłoszony wobec nowej cechy alarmowej,nie czekaj na klasyfikację bólu przy alarmie

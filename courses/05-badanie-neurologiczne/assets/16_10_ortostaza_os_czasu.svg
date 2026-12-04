@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="465" viewBox="0 0 1000 465" role="img" aria-labelledby="title description">
+  <title id="title">Ortostaza: zmierzony lub niezmierzony punkt w czasie</title>
+  <desc id="description">Punkt odniesienia to pomiar po pięciu minutach leżenia. Przy bezpiecznym staniu pomiary po jednej i trzech minutach odnoszą się do wartości leżącej. Objaw alarmowy lub brak tolerancji oznacza przerwanie i zapisanie, czego nie zmierzono.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#24374d"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="998" height="463" rx="26" fill="#f3f6fa" stroke="#beccd9" stroke-width="2"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#14283f">
+    <text x="46" y="58" font-size="31" font-weight="700">Ortostaza: nie dopisuj brakującego pomiaru</text>
+    <text x="46" y="96" font-size="18">Schemat stacji edukacyjnej z fikcyjnymi wynikami</text>
+    <g fill="#fff" stroke="#24374d" stroke-width="2">
+      <rect x="44" y="135" width="268" height="119" rx="14"/>
+      <rect x="364" y="135" width="268" height="119" rx="14"/>
+      <rect x="684" y="135" width="268" height="119" rx="14"/>
+    </g>
+    <g font-size="23" font-weight="700">
+      <text x="65" y="174">Leżenie: 5 min</text>
+      <text x="385" y="174">Stanie: +1 min*</text>
+      <text x="705" y="174">Stanie: +3 min*</text>
+    </g>
+    <g font-size="17">
+      <text x="65" y="205">ciśnienie i tętno</text>
+      <text x="65" y="229">punkt odniesienia</text>
+      <text x="385" y="205">ciśnienie, tętno, objaw</text>
+      <text x="385" y="229">porównaj z leżeniem</text>
+      <text x="705" y="205">ciśnienie, tętno, objaw</text>
+      <text x="705" y="229">porównaj z leżeniem</text>
+    </g>
+    <g fill="none" stroke="#24374d" stroke-width="3" marker-end="url(#arrow)">
+      <path d="M315 195 H354"/>
+      <path d="M635 195 H674"/>
+      <path d="M498 257 V292"/>
+    </g>
+    <rect x="44" y="304" width="908" height="97" rx="14" fill="#fff1df" stroke="#804900" stroke-width="2"/>
+    <text x="65" y="342" font-size="22" font-weight="700" fill="#5f3000">* Jeśli niebezpiecznie lub źle tolerowane: przerwij</text>
+    <text x="65" y="376" font-size="18" fill="#402600">Opisz objaw, czas, działanie i punkt bez odczytu. Brak wyniku to nie zero.</text>
+    <text x="46" y="438" font-size="16">Materiał do symulacji i nadzorowanego omówienia; nie jest domowym protokołem.</text>
+  </g>
+</svg>

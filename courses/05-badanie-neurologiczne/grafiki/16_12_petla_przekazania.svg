@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-labelledby="title description">
+  <title id="title">Potwierdzenie przekazania w trzech krokach</title>
+  <desc id="description">Nadawca przekazuje obserwację, czas i prośbę. Odbiorca powtarza kluczowe dane i działanie. Nadawca potwierdza lub poprawia, a odbiorca ponownie potwierdza. Brak wiadomości zwrotnej nie jest przejęciem zadania.</desc>
+  <rect x="1" y="1" width="998" height="468" rx="20" fill="#ffffff" stroke="#1b364c" stroke-width="2"/>
+  <g font-family="sans-serif" fill="#172f45">
+    <text x="36" y="52" font-size="32" font-weight="bold">Przekazanie z potwierdzeniem</text>
+    <g fill="#eaf3fa" stroke="#315675" stroke-width="2">
+      <rect x="36" y="89" width="280" height="218" rx="15"/>
+      <rect x="360" y="89" width="280" height="218" rx="15"/>
+      <rect x="684" y="89" width="280" height="218" rx="15"/>
+    </g>
+    <g font-size="24" font-weight="bold">
+      <text x="55" y="131">1. A zgłasza</text>
+      <text x="379" y="131">2. B powtarza</text>
+      <text x="703" y="131">3. A sprawdza</text>
+    </g>
+    <g font-size="20">
+      <text x="55" y="180"><tspan x="55">Obserwacja i strona.</tspan><tspan x="55" dy="31">Czas oraz źródło.</tspan><tspan x="55" dy="31">Pilność i prośba.</tspan></text>
+      <text x="379" y="180"><tspan x="379">Odtwarza kluczowy</tspan><tspan x="379" dy="31">szczegół i mówi,</tspan><tspan x="379" dy="31">co przejmuje.</tspan></text>
+      <text x="703" y="180"><tspan x="703">Potwierdza albo</tspan><tspan x="703" dy="31">koryguje i ponownie</tspan><tspan x="703" dy="31">prosi o potwierdzenie.</tspan></text>
+    </g>
+    <path d="M321 199h31m-12-9 12 9-12 9m305-9h31m-12-9 12 9-12 9" fill="none" stroke="#315675" stroke-width="3"/>
+    <rect x="36" y="337" width="928" height="93" rx="13" fill="#fbf4df" stroke="#65511d" stroke-width="2"/>
+    <text x="56" y="375" font-size="22" font-weight="bold">Brak odpowiedzi to brak potwierdzenia.</text>
+    <text x="56" y="405" font-size="20">Jeżeli decyzja jest pilna, użyj właściwego kanału zastępczego i zapisz wynik.</text>
+  </g>
+</svg>

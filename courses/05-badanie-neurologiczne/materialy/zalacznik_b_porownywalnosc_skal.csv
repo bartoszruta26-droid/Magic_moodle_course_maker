@@ -1,0 +1,9 @@
+id,narzedzie,wpis_a,wpis_b,powod_ostroznosci,decyzja_warsztatowa
+B01,GCS,ta sama suma,inne składowe,różne składowe,nie nazywaj stanu bez zmian
+B02,GCS,składowa słowna nieocenialna,pozostałe składowe dostępne,brak składowej,NT z przyczyną i bez sumy
+B03,przesiew poznawczy,sesja w wersji A,sesja w innej wersji językowej,inna wersja i język,nie porównuj bez ustalenia metody
+B04,Barthel,17 bez wskazanego wariantu,75 z opisem czynności,nieustalony zakres pierwszego odczytu,potwierdź wariant obu wpisów
+B05,TUG,balkonik i trasa A,laska i trasa B,inna pomoc i otoczenie,zachowaj warunki przy każdej obserwacji
+B06,NIHSS i mRS,wynik NIHSS,brak mRS w dokumentach,różny konstrukt,nie wyliczaj mRS z NIHSS
+B07,test chroniony,prośba o skan,brak zgody na reprodukcję,niepotwierdzona licencja,oficjalny link i autorskie ćwiczenie
+B08,Lovett,ruch w odciążeniu,ponowna próba przerwana przez ból,zmiana warunków oraz brak pełnej oceny,zapisz pozycję i ograniczenie; nie przeliczaj na procent

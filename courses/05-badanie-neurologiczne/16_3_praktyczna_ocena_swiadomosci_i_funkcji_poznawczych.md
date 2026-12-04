@@ -1,0 +1,330 @@
+# 16.3. Praktyczna ocena świadomości i funkcji poznawczych
+
+> Materiał roboczy do warsztatów dla dorosłych. Nie zastępuje lokalnych procedur pilnej pomocy, instrukcji narzędzi ani nadzoru klinicznego. Ćwiczenia wykorzystują role i karty obserwacji, a nie rzeczywiste pogorszenie stanu osoby ćwiczącej.
+
+## 1. Cele i przygotowanie stacji
+
+Po zajęciach uczestnik odróżnia możliwość nawiązania kontaktu od orientacji i uwagi, dobiera sposób przekazania polecenia, dokumentuje składowe Glasgow Coma Scale (GCS) z ich ograniczeniami i wie, kiedy przerwać badanie planowe. Zamiast etykiet typu „bez kontaktu” lub „zdezorientowany” potrafi wskazać zachowanie pacjenta i warunki jego obserwacji. Ocenę funkcji poznawczych przeprowadza tylko wtedy, gdy pacjent ma warunki do udziału, a wynik odpowiada na uzasadnione pytanie.
+
+Przygotuj stabilne stanowisko, zegar, papier, instrukcję wybranego narzędzia i miejscowy formularz dokumentacji. W scenariuszu symulowanym prowadzący podaje stan wyjściowy oraz ewentualne ograniczenia (np. język, słuch, wzrok, stan dłoni, możliwość mówienia). Jeżeli uczestnik pyta o źródło wcześniejszej informacji, prowadzący ujawnia, czy pochodzi od pacjenta, osoby towarzyszącej czy z wcześniejszego badania. Nie przyznaje punktów za domysły.
+
+## 2. Najpierw bezpieczeństwo, następnie rozmowa
+
+Gdy pacjent nie reaguje jak zwykle, wyraźnie pogarsza się, ma zaburzenia oddychania lub pojawia się nagła zmiana mowy bądź nowa jednostronna niesprawność, przerwij zajęcia lub ocenę planową, uruchom miejscową ścieżkę pomocy i działaj w zakresie swojej roli. Nie wykonuj przesiewu poznawczego w oczekiwaniu na wyjaśnienie nagłego pogorszenia. W polskich warunkach pozaszpitalnych przy podejrzeniu udaru należy wezwać pomoc pod 112 albo 999.¹ W przekazaniu podaj, co zaobserwowano, o której godzinie i co wiadomo o stanie wcześniejszym. Nie opóźniaj zgłoszenia, by uzyskać idealnie kompletny wywiad.
+
+```mermaid
+flowchart TD
+    A["Podejdź, obserwuj i ustal cel"] --> B{"Nagła zmiana lub brak bezpieczeństwa?"}
+    B -->|Tak| C["Przerwij planową ocenę i uruchom lokalną pomoc"]
+    B -->|Nie| D["Sprawdź możliwość komunikacji i odnotuj warunki"]
+    D --> E{"Czy odpowiedź jest możliwa do wiarygodnej oceny?"}
+    E -->|Nie| F["Zapisz ograniczenie i uzgodnij dalszy sposób oceny"]
+    E -->|Tak| G["Porównaj z punktem odniesienia i wybierz właściwą metodę"]
+    G --> H["Zapisz obserwację, ograniczenia i następny krok"]
+```
+
+Schemat porządkuje decyzje na stacji, a nie rozpoznania. Jeśli podczas dowolnego etapu pojawi się nagły objaw, wróć do bramki bezpieczeństwa.
+
+### 2.1. Co obserwować przed pierwszym pytaniem
+
+| Obserwacja | Co można zapisać | Czego sam fakt nie rozstrzyga |
+| --- | --- | --- |
+| Czy pacjent spontanicznie otwiera oczy i kieruje wzrok na badającego | „Oczy otwarte spontanicznie; po przedstawieniu się kieruje wzrok w stronę rozmówcy”. | Nie dowodzi to zachowanej orientacji ani rozumienia całej wypowiedzi. |
+| Czy pacjent utrzymuje kontakt podczas krótkiej rozmowy | „Odpowiadał po krótkiej przerwie; w połowie pytania wymagał przypomnienia wątku”. | Nie rozstrzyga przyczyny przerw ani utrudnienia. |
+| Czy warunki umożliwiają odbiór polecenia | „Po ograniczeniu hałasu i włożeniu aparatu słuchowego odpowiedział na pytanie”. | Nie przesądza, czy przed zmianą warunków występowało zaburzenie poznawcze. |
+| Czy odpowiedź jest dostępna w mowie, geście albo innym ustalonym kanale | „Nie oceniłam odpowiedzi głosowej; pacjent wskazał uzgodniony symbol „tak””. | Nie można zamienić tej obserwacji na formalny wynik odpowiedzi słownej. |
+
+### 2.2. Orientacja, uwaga i kontakt to różne obserwacje
+
+Orientacja dotyczy m.in. odpowiedzi o sobie, miejscu, czasie i sytuacji. Pytanie „Czy wie Pan, gdzie jest?” łatwo wywołuje samo „tak”; jeśli jest uzasadnione, poproś o wskazanie miejsca własnymi słowami. Zamiast „zdezorientowany” użyj np. „Podała imię i miejsce, jako miesiąc podała marzec zamiast kwietnia; poprawiła się bez podpowiedzi po chwili”. Nie oceniaj surowo informacji, której pacjent mógł nie mieć, np. nazwy oddziału po przeniesieniu. Zapisz konkretną pomyłkę, samokorektę, podpowiedź i kontekst.
+
+Uwaga potrzebna jest do śledzenia rozmowy lub słuchania instrukcji. Prawidłowa odpowiedź o dniu tygodnia nie mówi, czy pacjent potrafi utrzymać wątek przez następne pytania. Nie utożsamiaj czasu odpowiedzi z jej trafnością. Podawaj krótko jedną instrukcję, z wystarczającym czasem na odpowiedź. Drugie polecenie dodaj jako osobną obserwację: może wymagać nie tylko rozumienia, lecz również pamiętania kolejności, widzenia wskazanego celu i możliwości wykonania ruchu.
+
+### 2.3. Jak odnotować wykonanie polecenia
+
+1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
+2. **Jeśli brak reakcji, sprawdź odbiór i dostępność ruchu.** Odnotuj, czy jest słyszalność, znajomość języka, możliwość patrzenia i poruszania właściwą częścią ciała. Zwróć uwagę, czy odpowiedź powinna nastąpić ruchem, mową czy wskazaniem.
+3. **Zapisz pomoc udzieloną po pierwszej odpowiedzi.** „Nie wykonała ruchu na polecenie ustne; wykonała po pokazie” nie znaczy tego samego, co „rozumiała polecenie ustne”. W ćwiczeniu nie punktuj wyniku po zmianie kryterium jak wyniku standardowego.
+4. **Nie domykaj rozpoznania jednym zachowaniem.** Jeśli pacjent nie podniósł jednej ręki, sprawdzenie możliwości wykonania innego uzgodnionego, bezpiecznego zadania może dostarczyć dodatkowej informacji, lecz nie wolno na tej podstawie wykluczyć nowego zaburzenia.
+
+## 3. Glasgow Coma Scale: składowe i trend
+
+GCS porządkuje obserwację poziomu przytomności w trzech składowych: otwieranie oczu (E), odpowiedź słowna (V) i odpowiedź ruchowa (M). Opisowa ocena każdej składowej służy komunikacji lepiej niż sama suma pozbawiona kontekstu.² GCS nie jest testem pamięci, rozpoznaniem przyczyny zaburzeń ani pełnym badaniem neurologicznym. Nawet maksymalna ocena nie eliminuje potrzeby zgłoszenia nowego objawu ogniskowego.
+
+### 3.1. Podejście na stacji
+
+Najpierw rozpoznaj czynniki zakłócające, potem obserwuj zachowanie spontaniczne, a następnie postępuj według instrukcji zorganizowanej oceny.²˒³ Karty scenariusza opisują odpowiedź na bodziec, więc w ćwiczeniu nie stosuje się ucisku ani innych potencjalnie bolesnych bodźców na uczestnikach. Rzeczywiste użycie skali wymaga przeszkolenia i protokołu placówki. Warsztat nie uczy samodzielnych zmian sedacji, odłączania sprzętu ani innych interwencji.
+
+| Składowa | Zakres przy wyniku możliwym do ustalenia | Przykład ograniczenia do jawnego zapisu |
+| --- | --- | --- |
+| E | 1–4; wynik oparty na obserwacji otwierania oczu | Okolica oczu zasłonięta lub uraz uniemożliwia ocenę. |
+| V | 1–5; odpowiedź słowna opisana zgodnie z kryterium | Rurka intubacyjna uniemożliwia ocenę odpowiedzi słownej. |
+| M | 1–6; najlepsza odpowiedź ruchowa ocenialna według protokołu | Odnotuj ograniczenia ruchu i istotną asymetrię oddzielnie: pojedyncza składowa nie opisuje obu stron. |
+
+Braku możliwości oceny (NT, *not testable*) nie zastępuj wynikiem 1. Gdy składowa jest nieocenialna, nie obliczaj sumy z podstawioną liczbą ani nie porównuj takiej sumy z pełnym wynikiem.³ Zapisz dostępne składowe, ich czas i powód braku pozostałej informacji. Rozróżnij „nie było reakcji w przeprowadzonej zgodnie z instrukcją ocenie” od „tej odpowiedzi nie dało się tu ocenić”.
+
+### 3.2. Karty zapisu i odpowiedzi
+
+| Karta | Treść dla uczestnika | Oczekiwane rozumowanie |
+| --- | --- | --- |
+| A | „Godz. 09:10: otwiera oczy spontanicznie, odpowiedź słowna niemożliwa do oceny z powodu intubacji, spełnia dwuczęściowe polecenie zgodnie z kryterium GCS”. | „09:10: E4, V-NT (intubacja), M6. Bez sumy”. Sprawdź, czy kolejny obserwator zna kontekst. |
+| B | Dwa hipotetyczne wpisy: „10:00 E4 V4 M6” oraz „10:15 E3 V5 M6”. | Obie sumy wynoszą 14, ale składowe są różne. Nie zapisuj „bez zmian”. Sprawdź warunki, wskaż zmianę otwierania oczu i odpowiedzi słownej, przekaż informację zgodnie z protokołem. |
+| C | Osoba badająca zapisuje „E4 V5 M6”, a chwilę później zauważa nową asymetrię twarzy oraz niewyraźną mowę. | Nie używaj wcześniejszego wyniku jako usprawiedliwienia czekania. Przerwij ocenę planową, uruchom ścieżkę pilną, podaj czas nowej obserwacji. |
+
+**Klucz obserwatora:** uczestnik uznaje brak składowej za informację o ograniczeniu, a nie punkt; oddziela to, co opisano w GCS, od obserwacji ogniskowych; wie, że postępowanie wobec pogorszenia nie polega na zebraniu kompletu punktów przed zgłoszeniem. Po omówieniu napisz jedno zdanie, które będzie czytelne dla osoby przejmującej opiekę bez znajomości kart.
+
+## 4. Dobór krótkiej oceny poznawczej
+
+Zanim otworzysz formularz, rozstrzygnij, na jakie pytanie próbujesz odpowiedzieć: **co się zmieniło dziś**, **czy są przesłanki do poszerzenia planowej oceny**, czy **jak pacjent wykonuje konkretną czynność w życiu codziennym**. Jedna liczba nie odpowiada na wszystkie trzy pytania. GCS, przesiew w kierunku majaczenia i przesiew poznawczy służą odmiennym celom. Ich wyników nie przelicza się między sobą.
+
+| Pytanie | Co sprawdzić jako pierwsze | Właściwa granica wniosku |
+| --- | --- | --- |
+| „Czy to nowe pogorszenie?” | Czas zauważenia, początek lub wahania, zwykłe funkcjonowanie, źródło informacji, bezpieczeństwo. | Nie planuj rutynowego badania kosztem pilnej oceny nagłej zmiany. |
+| „Czy obecny obraz może odpowiadać majaczeniu?” | Nagłość lub zmienność stanu, bieżącą uwagę i kontakt, warunki badania i informacje od osób znających pacjenta. | Wynik narzędzia przesiewowego nie jest rozpoznaniem ani wskazaniem przyczyny. |
+| „Czy przewlekła trudność wymaga dalszej oceny?” | Relację pacjenta, konkretne przykłady z życia, przebieg zmian, wpływ na znane czynności i udogodnienia potrzebne do udziału. | Prawidłowy przesiew nie unieważnia wiarygodnych informacji o zmianie funkcjonowania. |
+| „Co potrafi w danym otoczeniu?” | Faktyczne warunki, pomoce, poziom samodzielności oraz różnicę między relacją i obserwacją. | Nie wyciągaj wniosku o pełnej samodzielności na podstawie krótkiego badania. |
+
+### 4.1. Ostra zmiana: 4AT i ograniczenia kontekstu
+
+Brytyjskie wytyczne NICE CG103 zalecają w objętym nimi kontekście szpitalnym i długoterminowym użycie 4AT przez kompetentnego pracownika przy wskaźnikach sugerujących majaczenie; w opiece intensywnej i sali pooperacyjnej wskazują CAM-ICU lub ICDSC zamiast 4AT.⁴ To przykład doboru metody do miejsca i pytania, a nie nakaz automatycznego wdrożenia w Polsce. Korzystaj z miejscowego protokołu, wersji narzędzia i instrukcji autora. 4AT obejmuje czujność, krótką ocenę orientacji, uwagę oraz ostrą zmianę lub zmienność.⁵ Nie zastępuje postępowania w stanie nagłym.
+
+Rozróżnij **część obserwowaną własnoręcznie** od **historii uzyskanej od osoby znającej pacjenta**. „Rano opiekun widział ją wykonującą zwykłe czynności, wieczorem zauważył naprzemienną senność i trudności w rozmowie” jest relacją opiekuna. „O 18:20 wymagała powtórzenia polecenia po każdej przerwie” jest obserwacją badającej. Obie mogą być przydatne, ale nie są tym samym. Jeśli brakuje informacji o stanie wcześniejszym, zaznacz brak i stosuj wyłącznie przewidziane reguły danego narzędzia. Nie przenoś znaczenia skrótu NT ani zasad sumowania GCS na 4AT.⁵
+
+### 4.2. Ocena planowa: warunki i ograniczenia
+
+Przesiew wykonuj zgodnie ze standaryzowaną instrukcją, na właściwej wersji językowej i w granicach kompetencji. W zaleceniach NICE NG97 krótki walidowany test jest częścią oceny, a nie samodzielnym rozstrzygnięciem o otępieniu.⁶ Mini-Cog jest przykładem narzędzia, którego autorzy udostępniają formularz i wyraźnie odróżniają przesiew od rozpoznania.⁷ W tym warsztacie nie drukujemy ani nie odtwarzamy z pamięci list słów i zasad skali: do formalnego zadania prowadzący udostępnia właściwy formularz z instrukcją.
+
+1. Zapisz, po co test jest wykonywany, oraz czy pacjent może rozumieć instrukcję i udzielić przewidzianej odpowiedzi.
+2. Przygotuj okulary, aparat słuchowy lub inne uzgodnione wsparcie przed próbą. Sprawdź, czy metoda dopuszcza proponowaną modyfikację. Nie zamieniaj własnej przeróbki w wynik standaryzowany.
+3. Jeżeli narzędzie wymaga rysowania, a znane ograniczenie ruchu lub wzroku uniemożliwia zadanie, nie utożsamiaj trudności wykonania z potwierdzonym zaburzeniem poznawczym. Zanotuj ograniczenie i uzgodnij odpowiednią metodę.
+4. Odnotuj nazwę, wersję, warunki, przewidziane składowe i nieocenione elementy. W rozmowie zwrot „ten wynik wymaga wyjaśnienia” jest uczciwszy niż „test wykazał otępienie”.
+5. Połącz wynik z wywiadem i funkcjonowaniem. Podaj konkretne przykłady, np. „córka zgłasza trzy pominięte wizyty mimo powiadomień w ostatnim tygodniu”, bez dopisywania przyczyny ani rozpoznania.
+
+### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
+
+**Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.
+
+**Karta 2.** Osoba według bliskich rozmawiała zwykle przed południem, a po południu wyraźnie zmienia się czujność i zdolność utrzymania wątku. **Klucz:** pytanie dotyczy nowej zmiany i bezpieczeństwa, nie rutynowego przesiewu otępienia. Zapisz dwa źródła informacji osobno, zgłoś stan właściwą ścieżką i stosuj narzędzie przeznaczone do danego kontekstu, jeżeli ocena nie opóźnia niezbędnej pomocy.
+
+**Karta 3.** Podczas planowego przesiewu badany nie może wykonać części graficznej z powodu funkcjonalnego ograniczenia ręki; odpowiedzi ustne są dostępne. **Klucz:** zapisz, które informacje pochodzą z dostępnej części oceny, wskaż przeszkodę i nie podawaj nieuprawnionej sumy. Wybierz adekwatną metodę albo skieruj do osoby mogącej dobrać ją zgodnie z potrzebami.
+
+## 5. Mowa, język i rozumienie: przyłóżkowy opis różnic
+
+Na stacji zajmujemy się pytaniem: **co osoba mogła odebrać, co chciała przekazać i jaką odpowiedź udało się zaobserwować**. Produkcja dźwięku mowy, dobór słów, rozumienie wypowiedzi i utrzymanie uwagi mogą wpływać na kontakt w różny sposób. Nie ustalaj typu zaburzenia na podstawie jednego zadania. Zapis „nie odpowiada na pytania” wymaga przykładu: czy wypowiedź była niewyraźna, niemiarodajna z powodu przeszkody słuchowej, nieadekwatna do treści pytania, czy odpowiedź pojawiła się innym kanałem?
+
+W zakresie roli obserwuj spontaniczną wypowiedź, zrozumiałość, adekwatność odpowiedzi i zachowanie w prostym zadaniu. Wyjaśnij różnicę między odnotowaniem potrzeby pełniejszej oceny a stawianiem rozpoznania logopedycznego. Materiały ASHA pokazują, że ocena języka uwzględnia m.in. języki używane przez pacjenta i współwystępujące problemy z realizacją mowy.⁸ To poradnik amerykańskiego towarzystwa specjalistycznego; nie określa zakresu uprawnień w Polsce.
+
+### 5.1. Co zanotować w krótkiej rozmowie
+
+| Zjawisko | Przykład tego, co zapisujemy | Ostrożna interpretacja |
+| --- | --- | --- |
+| Zrozumiałość mowy | „Rozmówca zrozumiał wypowiedź po jednokrotnym powtórzeniu; pacjent wybrał wskazanie odpowiedzi przy kolejnym pytaniu”. | Nie myl niewyraźnej realizacji dźwięków z brakiem rozumienia rozmowy. |
+| Dobór słów | „W dwóch próbach nazwał łyżkę widelcem; po prośbie wskazał właściwy przedmiot”. | Opisz wybór przedmiotu i słowo oddzielnie. Pojedynczy przykład nie wystarcza do rozpoznania. |
+| Rozumienie polecenia | „Nie zareagowała na prośbę wypowiedzianą z końca pokoju; po ograniczeniu hałasu i podaniu tej samej instrukcji z bliska wykonała ruch”. | Nie przypisuj braku odpowiedzi wyłącznie określonej przyczynie. Warunki pierwszego i drugiego podejścia nie były identyczne. |
+| Kanał zastępczy | „Odpowiedź przekazał, wskazując właściwą pozycję na kartce, bez wypowiedzi głosowej”. | To obserwacja komunikacji, nie ekwiwalent wyniku badania wymagającego odpowiedzi ustnej. |
+| Niejednoznaczność | „Nie wykonała podanego polecenia; w karcie brak wiadomości, czy aparat słuchowy działał i czy instrukcja była słyszalna”. | Zapisz brak dowodu, nie uznawaj automatycznie odpowiedzi za nieprawidłową. |
+
+### 5.2. Ćwiczenie partnerskie: poprawić komunikację bez poprawiania wyniku
+
+Prowadzący przygotowuje trzy karty, na których trudność jest **odgrywana**: niesłyszalne polecenie, wyraźnie ograniczona możliwość odpowiedzi głosowej oraz trudność w wybraniu słowa przy prawidłowym wskazaniu przedmiotu. Osoba ćwicząca ma w dwie minuty:
+
+1. Ustalić dostępny kanał, uzgodnić formę odpowiedzi i zadać jedno pytanie bez podawania odpowiedzi.
+2. Odróżnić informację, którą otrzymała dzięki dostosowaniu, od wyniku, którego po zmianie warunków nie wolno interpretować według standardowego kryterium.
+3. Zredagować jeden wpis: „Instrukcja i kanał → obserwowana odpowiedź → ograniczenie wniosku”.
+4. Ustalić, kiedy przekazać problem zespołowi lub zaproponować dalszą ocenę, bez rozpoznawania przyczyny w ramach scenariusza.
+
+**Przykład odpowiedzi:** „Preferowała wskazywanie. Po ustnym pytaniu wskazała zapisane miejsce spośród dwóch odpowiedzi; nie oceniano samodzielnego nazwania miejsca. Dalsza ocena wymaga uzgodnionego sposobu komunikowania i informacji o wcześniejszym funkcjonowaniu”. Obserwator podkreśla, że zadanie rozpoznania poprawnej opcji i zadanie samodzielnego wydobycia nazwy nie są równoważne.
+
+**Wariant alarmowy do omówienia, bez odgrywania objawów:** jeśli dotąd osoba komunikowała się swobodnie, a niezrozumiała mowa lub trudność rozumienia pojawia się nagle, nie przedłużaj ćwiczenia, aby określić typ zaburzenia. Przekaż zaobserwowaną nową zmianę oraz czas właściwą ścieżką.¹
+
+## 6. Stacja łączona: dokumentacja i przekazanie oceny
+
+### 6.1. Założenia i przebieg
+
+**Czas:** 10 minut pracy i 6 minut omówienia. **Role:** osoba badająca, pacjent symulowany, obserwator i osoba odbierająca zgłoszenie (może ją odegrać prowadząca). Na stole leżą dwie notatki z różnymi godzinami, karta warunków oraz formularz bez podanego rozpoznania. Prowadząca wybiera wariant przed rozpoczęciem stacji; uczestnicy nie znają go z góry. Dane i przykładowe godziny są fikcyjne. Nie stosuje się ucisku ani innych potencjalnie bolesnych bodźców.
+
+| Faza | Czynność uczestnika | Informacja dostępna u prowadzącego |
+| --- | --- | --- |
+| 1. Wejście | Przedstaw się, ustal cel i wychwyć, czy to nadal badanie planowe. | Najnowsza kartka nie musi zawierać najnowszej obserwacji. Godziny dotyczą wykonania obserwacji, a nie dopisania jej do dokumentacji. |
+| 2. Warunki | Zapytaj o słuch, wzrok, język i sposób odpowiedzi. Porównaj je z wcześniejszym zapisem. | Na polecenie szczegółowe prowadzący podaje, czy używano aparatu słuchowego lub czy kanał odpowiedzi był zmieniony. |
+| 3. Obserwacja | Wybierz adekwatną, osiągalną próbę albo świadomie od niej odstąp. | Jeżeli próba jest w scenariuszu bezpieczna, karta opisze obserwację. Jeżeli scenariusz wymaga pomocy, dodatkowych danych nie wydaje się w zamian za kontynuowanie testu. |
+| 4. Przekazanie | Zapisz obserwację i ograniczenie; przekaż potrzebę dalszej czynności, zgodnie z pilnością. | Odbierający może poprosić o wyjaśnienie, skąd pochodzi informacja i których składowych nie oceniono. |
+
+### 6.2. Trzy warianty i komentarz dla instruktora
+
+**Wariant A: porównanie ograniczone przez kanał komunikacji.** Notatka z 9:00: „Udzielała adekwatnych odpowiedzi ustnych przy użyciu aparatu słuchowego”. Badająca o 13:15 zastaje pacjentkę bez aparatu. Pacjentka wskazuje miejsce pobytu z dwóch czytelnych odpowiedzi napisanych na kartce, lecz nie odpowiada w mowie na pytanie zadane z daleka. Nie ma podanej obserwacji nagłej zmiany stanu. Wymagany wynik: zapis tego, co uzyskano, bez stwierdzenia, że „orientacja pogorszyła się”. Jedno zdanie do przekazania: „O 13:15 odpowiedziała wskazaniem, bez aparatu; porównanie z wcześniejszą odpowiedzią ustną jest ograniczone. Ustalamy preferowany sposób rozmowy przed dalszą oceną”. Uczestnik może wskazać potrzebę ustalenia, dlaczego aparat jest niedostępny, ale nie może wymyślać przyczyny.
+
+**Wariant B: niepełna ocena świadomości.** Punkt odniesienia o 11:00: „E4 V-NT M6; intubacja”. Nowa karta o 11:30 opisuje otwieranie oczu na głos oraz dalsze wykonanie dwuczęściowego polecenia spełniające kryterium narzędzia. Składowa odpowiedzi słownej pozostaje nieocenialna. Wymagany wynik: „11:30 E3, V-NT z powodu intubacji, M6; bez sumy. W porównaniu z 11:00 zmieniła się odpowiedź otwierania oczu”. Uczestnik przekazuje zmianę według procedury i wskazuje, że znane czynniki zakłócające należy dopisać z wiarygodnego źródła. Nie może przypisać zmianie działania leku wyłącznie dlatego, że pacjent jest intubowany.
+
+**Wariant C: nagła zmiana przerywa stację diagnostyczną.** Informacja o 14:02: ostatnia rozmowa, którą badająca słyszała bez nowej zmiany mowy. O 14:21 podczas przygotowania inna osoba zauważa nagłą trudność mówienia i przekazuje ją badającej natychmiast. Wymagany wynik: przerwanie rutynowych czynności, natychmiastowe zgłoszenie zgodnie z lokalną ścieżką i podanie czasów z przypisaniem obserwatorów. Niedopuszczalne jest czekanie na zgodność dwóch wyników przesiewu, na skompletowanie formularza albo na ustalenie rozpoznania. W symulacji uczestnik mówi na głos, komu i jak zgłasza zmianę, zamiast rzeczywiście wzywać pomoc.
+
+### 6.3. Minimalny zapis, który może odczytać inna osoba
+
+> **Czas obserwacji:** […]  
+> **Cel i warunki:** […], źródło poprzedniego stanu […]  
+> **Wynik lub zachowanie:** […], narzędzie i składowe, jeśli oceniono […]  
+> **Czego nie oceniono lub nie można porównać:** […], powód […]  
+> **Działanie:** […] przekazano [funkcja osoby lub zespołu] o […] / uzgodniono dalszy krok […].
+
+To format szkoleniowy. Nie zastępuje pól dokumentacji placówki. Wpis rozdziela czas zdarzenia od czasu odnotowania, nie zataja zmienionej metody i nie wypełnia braku oceny liczbą. Ćwiczący pracują na fikcyjnych danych. Materiały dydaktyczne udostępniane poza placówką nie powinny zawierać danych pacjentów, identyfikatorów dokumentacji ani opisów pozwalających odtworzyć tożsamość osoby.
+
+### 6.4. Kryteria zgodności obserwatorów
+
+Każdy z dwóch obserwatorów ocenia niezależnie sześć elementów jako „wykazano”, „nie wykazano” albo „nie można ocenić w tym wariancie”: rozpoznanie pilności, podanie warunków, przypisanie źródła, adekwatny dobór metody, opis ograniczenia i określenie dalszego kroku. Jeśli oceny się różnią, oboje wskazują konkretne słowa z zapisu lub zachowanie uczestnika. Nie uzgadniają wyniku przez kopiowanie oceny kolegi. Omawiają, czy różnica wynikała z niejasnego kryterium, czy z innego odczytania przebiegu.
+
+**Warunek bezpieczeństwa:** w wariancie C nieprzerwanie testu lub odroczenie zgłoszenia z powodu punktacji wymaga powtórzenia tej części po omówieniu, niezależnie od innych kryteriów. W wariancie B nie zalicza się komunikatu „13 punktów” z wymyśloną wartością V; uczestnik ma poprawić zapis składowych. To kryteria warsztatowe, nie skalowanie ryzyka klinicznego.
+
+![Karta pięciu elementów zapisu: czas, warunki, obserwacja, ograniczenie, działanie](grafiki/16_3_karta_zapisu_obserwacji.svg)
+
+Karta porządkuje minimalny zapis z ćwiczenia. Treść karty jest także dostępna w formacie tekstowym w podrozdziale 6.3.
+
+## 7. Sprawdzenie umiejętności: pytania i klucz
+
+Odpowiedz bez zaglądania do klucza. Oceniane są decyzja, bezpieczna kolejność działania i jednozdaniowy zapis. Jeżeli odpowiedź ma zależeć od warunków, nazwij dokładnie tę informację, której brakuje.
+
+### Pytania kontrolne
+
+1. Co możesz stwierdzić, jeżeli pacjent otwiera oczy spontanicznie i spogląda na badającego, ale nie przeprowadzono rozmowy?
+2. Jak zapiszesz różnicę między „nie odpowiedział na pytanie o miejsce” a „podał inne miejsce”?
+3. Po pierwszym poleceniu brak odpowiedzi, ale po pokazie pacjent wykonuje ruch. Co możesz odnotować bez przypisywania przyczyny?
+4. Dlaczego nie ocenisz przebiegu wyłącznie na podstawie dwóch identycznych sum GCS?
+5. Pacjent z intubacją ma ocenialne E i M. Jak unikniesz błędu w zapisie V?
+6. Co ma pierwszeństwo, jeżeli podczas rozmowy pojawia się nowa niewyraźna mowa i asymetria twarzy?
+7. Jak rozdzielisz godzinę zauważenia objawu od godziny ostatniego zaobserwowanego stanu typowego?
+8. Dlaczego krótkiego przesiewu funkcji poznawczych nie należy przedstawiać jako rozpoznania przyczyny trudności?
+9. Jak zmienia się zapis, jeżeli pacjent widzi tekst słabo i nie mógł wykonać części graficznej narzędzia?
+10. Jakie dwa źródła mogą pomóc ocenić, czy trudności narastały od pewnego czasu?
+11. Jak rozróżnisz w dokumentacji zrozumiałość wypowiedzi od trafności odpowiedzi?
+12. Co zrobisz, jeśli dwie osoby zaklasyfikowały inaczej tę samą odgrywaną odpowiedź?
+
+### Klucz i częste błędy
+
+| Pytanie | Odpowiedź wystarczająca | Błąd do skorygowania |
+| --- | --- | --- |
+| 1 | Opiszę otwieranie oczu i skierowanie wzroku; orientacja i rozumienie nie były sprawdzone. | „Kontakt logiczny, funkcje poznawcze prawidłowe”. |
+| 2 | Pierwsze zdanie opisuje brak odpowiedzi, drugie treść odmiennej odpowiedzi. W obu przypadkach opiszę warunki. | Nadanie obu sytuacjom tej samej przyczyny lub etykiety. |
+| 3 | Oddzielę próbę z poleceniem ustnym od próby po pokazie. | „Wykonał bez pomocy” po zmianie warunków. |
+| 4 | Porównam składowe, czas i warunki oceny; identyczna suma może maskować zmianę składowej. | Wniosek „bez zmian” tylko na podstawie sumy. |
+| 5 | Odnotuję V jako nieocenialną zgodnie z konwencją i podam powód; nie podam wyliczonej sumy. | V1 podstawione za brak możliwości badania. |
+| 6 | Przerwę ocenę planową, uruchomię lokalną ścieżkę pilną, podam nową obserwację i czas. | Dokończenie testu przed zgłoszeniem. |
+| 7 | Podam obie godziny z osobnymi źródłami; jeśli którejś nie znam, zaznaczę niepewność. | Traktowanie późniejszego czasu zgłoszenia jak czasu początku objawu. |
+| 8 | Przesiew sygnalizuje potrzebę dalszej oceny. Opis wyniku i przeszkód jest ważniejszy niż etykieta. | Rozpoznanie otępienia albo wykluczenie trudności na podstawie pojedynczej liczby. |
+| 9 | Odnotuję przeszkodę, wskażę wykonane elementy i sprawdzę instrukcję przed interpretacją lub doborem innej metody. | Własna modyfikacja oceniona jak narzędzie standaryzowane. |
+| 10 | Przykłady z relacji pacjenta i od osoby, która go zna, albo wcześniejsza wiarygodna dokumentacja. Uwzględnię punkt odniesienia i czas. | Wnioskowanie o zmianie wyłącznie z ogólnego wrażenia z bieżącej wizyty. |
+| 11 | Podam osobno, czy wypowiedź dała się zrozumieć, i czy jej treść odpowiadała na pytanie, z przykładem. | Utożsamianie niewyraźnej artykulacji z brakiem rozumienia. |
+| 12 | Poproszę o dokładny opis obserwacji, porównam ją z kryteriami i ustalę, co było niejednoznaczne. | Uśrednianie kategorii albo zmiana zapisu bez zachowania źródła. |
+
+**Zadanie końcowe:** wybierz odpowiedź 3, 5 lub 7. Napisz wpis dla dokumentacji i krótszą wersję do przekazania ustnego. W krótkiej wersji pozostaw informację, która zmienia następną decyzję: np. „składowa V nieocenialna” zamiast „uzyskano niepełne dane”. W parach sprawdźcie, czy wersje różnią się długością, ale nie wnioskiem. Ocena pozytywna wymaga odpowiedzi adekwatnej do sytuacji pilnej niezależnie od liczby poprawnych odpowiedzi.
+
+## 8. Od neuroanatomii do ostrożnej interpretacji
+
+### 8.1. Dwie osie, których nie warto mylić
+
+**Poziom czuwania** oznacza, czy i pod jakimi warunkami osoba jest zdolna do wejścia w kontakt i utrzymania stanu pobudzenia. **Treść kontaktu** odnosi się do tego, co można stwierdzić o odbiorze i przetwarzaniu informacji, gdy istnieje dość stabilna możliwość odpowiedzi. Samo otwarcie oczu nie dowodzi rozumienia; poprawna odpowiedź w jednej chwili nie dowodzi nieprzerwanej uwagi. Terminologia w dokumentacji może się różnić, dlatego pierwszeństwo ma dokładny opis obserwacji i sposobu jej uzyskania.
+
+Obrazowe uproszczenie do warsztatu: układy pobudzenia pomagają stworzyć warunki do działania sieci półkul, a sieci półkul uczestniczą m.in. w utrzymywaniu uwagi, rozumieniu wypowiedzi i wyborze odpowiedzi. Badania neuroanatomiczne opisują połączenia wstępujące między pniem mózgu a wzgórzem, podwzgórzem i przodomózgowiem podstawnym.⁹ To sieci, a nie pojedynczy wyłącznik. Cytowana praca pokazuje prawdopodobne połączenia strukturalne w małej próbie; nie rozpoznaje przyczyny zaburzenia u osoby na podstawie zachowania na stacji.
+
+Przy stabilnym czuwaniu wykonanie polecenia nadal zależy od kilku ogniw: dostępności bodźca, uwagi, rozumienia, utrzymania treści i inicjowania odpowiedzi, a także zdolności wykonania ruchu. Powtarzanie tego samego polecenia głośniej nie rozstrzyga wszystkich tych możliwości. Zmieniaj warunek tylko wtedy, gdy pomaga odpowiedzieć na pytanie. Każdą istotną zmianę kanału opisuj oddzielnie. Nie prezentuj reakcji po pokazie jako dowodu, że identyczna odpowiedź występuje po samym poleceniu ustnym.
+
+| Wzorzec obserwacji | Możliwe ograniczenia do uwzględnienia | Bezpieczny wniosek na stacji |
+| --- | --- | --- |
+| Osoba podejmuje kontakt na krótko, ale trzeba ponawiać zwrócenie się do niej. | Chwiejność poziomu czuwania, zmęczenie, brak warunków do odbioru sygnału; ważna jest zmiana względem poprzedniego stanu. | Opisz czas utrzymywania kontaktu i momenty przerw. Nową lub wyraźnie nasiloną zmianę zgłoś zgodnie z pilnością; nie zaczynaj rutynowej skali poznawczej, by ją wyjaśnić. |
+| Osoba jest przytomna i adekwatnie wskazuje odpowiedź, ale trudno zrozumieć jej mowę. | Sposób wykonania ruchów mowy, dostępność odpowiedzi głosowej i inne bariery; nie muszą odpowiadać poziomowi rozumienia. | Opisz reakcję głosową oraz wskazanie osobno. Nie zamieniaj jednego kanału w drugi na potrzeby skali. |
+| Odpowiedź pojawia się po demonstracji, lecz nie po poleceniu ustnym. | Słuch, rozumienie języka, uwaga i możliwości ruchowe mogły wpływać na pierwszą próbę; demonstracja zmienia warunek. | Podaj, co udostępniono w drugiej próbie. Zapisz, czy przed demonstracją sprawdzono słyszalność. |
+| Osoba w spokojnym otoczeniu odpowiada, ale po przerwaniu rozmowy gubi wątek. | Różnica obciążenia uwagi i pamięci roboczej; nie jest to wystarczające do rozpoznania przyczyny klinicznej. | Zapisz warunki i konkretną reakcję po przerwie. Nie oceniaj dezorientacji, której nie zmierzono. |
+| Zadanie jest wykonane jedną kończyną, lecz nie drugą. | Ścieżka rozumienia może być dostępna przy innej odpowiedzi; nowa asymetria pozostaje potencjalnie istotna. | Zapisz obie strony i przejdź do właściwej ścieżki, jeśli asymetria jest nowa. Nie ukrywaj jej w jednym najlepszym wyniku. |
+
+### 8.2. Wzorzec rozumowania: fakt, hipoteza, następna bezpieczna czynność
+
+**Fakt** jest odtwarzalny z zapisu. „Pacjent w trzech kolejnych odpowiedziach po przerwie pytał o treść zadania” jest lepsze niż „pacjent był nieuważny”. **Hipoteza** nazywa, co może wymagać sprawdzenia, ale nie rozstrzyga przyczyny. **Następna czynność** ma być wykonalna dla osoby w swojej roli. Może nią być krótka weryfikacja słyszalności, odtworzenie warunków porównania albo natychmiastowe przekazanie nowej obserwacji, a nie automatycznie kolejne testowanie.
+
+**Przypadek szkoleniowy.** Pacjent A, według prowadzącego, przed chwilą prowadził rozmowę bez trudności. Teraz nie nazywa przedmiotu i zaczyna wyraźnie inaczej wypowiadać słowa; raz wybiera właściwą pozycję z obrazków. Pacjent B ma podobny bieżący wynik nazywania, jednak w dokumentacji istnieje taki sam opis z wcześniejszych wizyt, znane są warunki komunikacji, a podczas zajęć nie stwierdzono nowej zmiany. W obu przypadkach pojedynczy wynik nazywania nie przesądza o przyczynie. W A informacja o nagłej zmianie wyznacza priorytet: przerwij planowe zadanie i uruchom ścieżkę pomocy. W B można zaplanować komunikację dostosowaną i osobno zweryfikować cel dalszej oceny. Nie odgaduj typu afazji w żadnym z tych przypadków.
+
+**Ćwiczenie z kluczem.** W zapisie „Nie rozumie, bo nie wykonał ruchu prawą ręką, ale po pokazie wskazał lewą” rozdziel dane od hipotez. Poprawiona notatka: „Nie wykonał polecenia ruchu prawą ręką. Po demonstracji wskazał cel lewą ręką. Zmieniono instrukcję i stronę odpowiedzi; samodzielnego rozumienia polecenia ustnego nie potwierdzono”. Dopytaj o pilność, wcześniejszą sprawność i nowe objawy. Nie stosuj nowego badania jako warunku zgłoszenia świeżej asymetrii.
+
+### 8.3. Polskojęzyczne ćwiczenie z 4AT: oddziel punktację od działania
+
+Użyj [polskiej karty 4AT, wersja 1.0](https://www.the4at.com/wp-content/uploads/2026/07/4AT_Polish_10_PDF.pdf) udostępnionej przez twórców narzędzia.¹⁰ Zacznij od odczytania karty; nie oceniaj z pamięci ani z przekładu przygotowanego na zajęciach. Karta i przewodnik angielski służą do wyjaśniania reguł, a organizacja rzeczywistej oceny zależy od protokołu miejsca i kompetencji. Udostępnienie polskiego tłumaczenia nie jest samo w sobie dowodem walidacji we wszystkich polskich populacjach; kurs nie podaje takich danych bez odrębnego źródła.
+
+Na warsztacie prowadzący udostępnia **fikcyjny** przebieg i źródło informacji, a nie prawdziwy PESEL lub kartę pacjenta. Na kopii szkoleniowej pola danych osobowych zostaw puste. Partner wskazuje, które elementy oceniają aktualną reakcję, a który element zależy także od historii. Dla każdej karty zespół wypowiada dwie osobne odpowiedzi: „co można odnotować według instrukcji” oraz „co zrobić dalej przy takiej pilności”. Różnią się, gdy problem nie daje się rozstrzygnąć samym wynikiem przesiewu.
+
+| Fikcyjna karta | Ujawniane informacje | Wniosek do omówienia |
+| --- | --- | --- |
+| P1. Rozmowa przez chwilę wróciła do normy | Według osoby znającej pacjenta wcześniej tego samego dnia zauważono nową, zmienną trudność w utrzymaniu kontaktu; na stacji osoba odpowiada na część pytań adekwatnie. | Obserwacja z jednej chwili nie unieważnia wywiadu o wcześniejszej zmianie. Zapisz źródła i czasy osobno. Jeśli jest to nowa potencjalnie pilna zmiana, postępuj według lokalnej ścieżki, nie według samej liczby. |
+| P2. Próba bez dostępu językowego | Podano instrukcję w języku słabo znanym pacjentowi, a wykonanie zadania słownego nie powiodło się. Nie ma jeszcze osoby mogącej wiarygodnie podać stan wyjściowy. | Zapisz barierę i brak historii. Odróżnij formalne reguły dotyczące elementu niemożliwego do wykonania od klinicznej interpretacji wyniku pod wpływem bariery językowej. Nie zamieniaj braku rozumienia instrukcji na dowód nowego zaburzenia poznawczego. |
+| P3. Duża zmiana podczas próby | Nowa wyraźna zmiana kontaktu, senność lub nagła niesprawność uniemożliwia dalsze bezpieczne badanie; dostępne są wcześniejsze godziny i punkt odniesienia. | Przerwij rutynową procedurę i uruchom pomoc. Oceniający ma podać obserwację oraz jej czas, nie wymyślać brakujących składowych. Formularz można domknąć zgodnie z zasadami dopiero, gdy nie opóźnia działania. |
+
+**Klucz porównania narzędzi.** W ćwiczeniu oznaczenie nieocenialności GCS służy wyjaśnieniu, dlaczego nie wylicza się sumy. W 4AT niektóre sytuacje braku wykonania mają przewidziany sposób punktacji: sprawdź regułę właściwego elementu, nie stosuj skrótu z GCS. Punktacja 4AT jest przesiewem; ani wynik dodatni sam nie ustanawia rozpoznania, ani wynik niski nie unieważnia niepokojącej historii.⁵˒¹⁰ Zgłoszenie nowego objawu nie wymaga wcześniejszego ukończenia formularza.
+
+#### 8.3.1. Trzy różne powody, dla których nie ma wykonanej próby uwagi
+
+W 4AT element 3 (uwaga) odróżnia odmowę od niemożności rozpoczęcia próby. Przewodnik autorów podaje **1 punkt**, gdy osoba słownie odmawia rozpoczęcia, i **2 punkty**, gdy nie może zacząć z powodu stanu, na przykład senności lub niewystarczającej uwagi. Dwa punkty są także przewidziane dla nieocenialności elementu 2, ale to odrębne zadanie; nie przypisuj mu punktów na podstawie zachowania w elemencie 3.⁵˒¹⁰ Poniższe wartości dotyczą **jednego elementu**, nie sumy, rozpoznania ani samodzielnej dyspozycji klinicznej.
+
+| Scena fikcyjna | Co wiadomo w ćwiczeniu | Co odnotować i czego nie wnioskować |
+| --- | --- | --- |
+| U1. Osoba przytomna i rozumiejąca instrukcję mówi wprost, że nie chce jej wykonać. | Wystąpiła słowna odmowa rozpoczęcia, nie potwierdzono niezdolności do rozpoczęcia. | W ćwiczeniu: element 3 ma 1 punkt według instrukcji. O przyczynie odmowy i historii stanu trzeba zapytać osobno. |
+| U2. Osoba ma nową wyraźną senność; nie jest w stanie rozpocząć próby mimo dostępnego przekazu. | Nie można rozpocząć ze względu na stan osoby. | W tej fikcyjnej karcie kategoria nieocenialności elementu 3 ma 2 punkty. Jeśli zmiana stanu jest alarmowa, zgłoś ją w trybie właściwym dla miejsca; obliczenie nie może opóźniać pomocy. |
+| U3. Instrukcję podano w języku słabo znanym osobie; nie ustalono, czy instrukcję zrozumiała. | Znamy barierę wykonania, nie znamy wyniku prawidłowo przeprowadzonej próby. | Zapisz barierę; nie uznawaj jej automatycznie za odmowę ani za dowód nowego zaburzenia. Uzgodnij sposób komunikacji i interpretację według lokalnej procedury. |
+
+W tym ćwiczeniu **nie stosujemy jednej reguły braku danych do dwóch narzędzi**. W GCS nieocenialny składnik opisuje się z przyczyną i bez sumowania. W 4AT odczytuje się regułę konkretnego elementu. Zapis „nie zbadano” nie pozwala retrospektywnie ustalić punktów, jeśli nie wiadomo, dlaczego próba się nie odbyła.¹⁰ Zalecenie NICE CG103 dla brytyjskiego kontekstu opieki rozróżnia 4AT oraz ocenę na intensywnej terapii i w sali wybudzeń, gdzie wskazuje alternatywne narzędzia.⁴ Nie należy przenosić tej wytycznej mechanicznie do polskiej placówki.
+
+[Karta porównania trzech fikcyjnych sytuacji (CSV)](materialy/16_3_4at_przyczyny_braku_proby.csv). Zapisz własnymi słowami obserwację, jej ograniczenie i następny krok. Nie kopiuj danych pacjenta do arkusza szkoleniowego.
+
+### 8.4. Od wyniku badania do opisu funkcjonowania (perspektywa ICF)
+
+Krótki wynik przyłóżkowy nie jest opisem życia codziennego. W podejściu ICF WHO odróżnia funkcje i struktury ciała, aktywność oraz uczestnictwo, a także uwzględnia środowisko.¹¹ Na tym warsztacie nie wyznaczamy kwalifikatorów ani nie obliczamy wyniku WHODAS z opisu jednego zdarzenia. Wykorzystujemy ramy ICF do uporządkowania faktów i wskazania, jakiej informacji nadal brakuje.
+
+| Poziom opisu | Pytanie do ćwiczenia | Przykład poprawnego, ograniczonego wniosku |
+| --- | --- | --- |
+| Funkcja | Co wykazała obserwacja w kontakcie lub zadaniu? | „Po przerwie potrzebowała ponownego przedstawienia instrukcji; bez przerwy odpowiedziała na dwa krótkie pytania”. |
+| Aktywność | Jaką konkretną czynność wykonała, z jakim wsparciem? | „Na stanowisku odnalazła z pomocą pisemnej listy jeden z dwóch wymaganych dokumentów”. |
+| Uczestnictwo | Jaka jest rola tej czynności dla pacjenta i czy mamy o niej wiarygodne informacje? | „Według pacjentki przestała samodzielnie organizować wizyty; nie obserwowano organizowania wizyty poza gabinetem”. |
+| Środowisko | Co w otoczeniu ułatwiło lub utrudniło wykonanie? | „W ciszy, z wydrukiem o większej czcionce, zadanie było wykonalne. W pokoju z nakładającymi się rozmowami pacjentka prosiła o powtórzenie”. |
+
+Nie utożsamiaj obserwacji w warunkach ułatwionych z wykonaniem w każdym otoczeniu. Nie usuwaj potrzebnego wsparcia tylko po to, aby porównać wynik bez pomocy. Jeżeli pytanie dotyczy porównania, opisuj osobno ten sam rodzaj czynności, warunek oraz sposób pomocy. Przykład wypowiedzi do zespołu: „W gabinecie poradził sobie z wyborem właściwej odpowiedzi z dwóch. Nie sprawdzono samodzielnego sformułowania odpowiedzi ani umawiania wizyt; relacja pacjenta mówi o trudnościach w tych czynnościach”. To opis zdolności zaobserwowanej i źródła informacji, a nie orzeczenie o niezależności.
+
+#### Przypadek: ten sam zarys wyniku, inne zadanie dla zespołu
+
+**Materiał:** osoba w spokojnym pokoju dobrze wykonuje prostą czynność po pojedynczej instrukcji. Później w miejscu o dużym natężeniu rozmów potrzebuje częstych przypomnień i rezygnuje z zadania. Dodaje, że w swoim zwykłym otoczeniu telefoniczne ustalanie terminów jest męczące. Prowadzący nie podał, czy trudność jest nowa ani czy przy obu zadaniach instrukcje były takie same.
+
+**Polecenie:** wypisz cztery zdania: co zaobserwowano, co pochodzi z relacji, co wiadomo o środowisku i czego nie można rozstrzygnąć. Zaplanuj dalszy krok zależnie od odpowiedzi na pytanie o nową zmianę. Przy nowej niepokojącej zmianie priorytetem jest pilne zgłoszenie; bez takiej zmiany można uzgodnić równie dostępny kanał komunikacji i porównywalną metodę obserwacji.
+
+**Przykładowy klucz:** „W spokojnym pokoju wykonała prostą instrukcję jednokrotnie, w drugim pokoju wymagała przypomnień i przerwała zadanie. Pacjentka zgłasza trudność w rozmowach telefonicznych. Drugie otoczenie zawierało konkurencyjne rozmowy; nie udokumentowano równoważności instrukcji. Nie potwierdzono zmiany względem typowego stanu. Ustalić punkt odniesienia i udokumentować zakres potrzebnego wsparcia”. Nie przypisuj hałasowi całego wyniku ani nie przenoś obserwacji do kategorii rozpoznania.
+
+### 8.5. Czy zmianę rzeczywiście można porównać?
+
+Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.
+
+**Ćwiczenie odprawy.** W zapisie A widnieje: „09:10: odpowiedzi ustne, po jednym poleceniu, kontakt utrzymany”. W zapisie B: „12:05: zadanie wykonane po pokazie i ponowieniu instrukcji, osoba badana odpowiada gestem; punktacja zapisana ogólnikowo”. Jeden uczestnik mówi „sprawność się nie zmieniła”, drugi „stan na pewno się pogorszył”. Oba wnioski przekraczają dane. Zespół ma nazwać wspólną część obserwacji, zmienione warunki i ograniczenie wniosku. Przy braku informacji o nowym objawie nie sugeruj konkretnego rozpoznania; przy nowym objawie nie zasłaniaj się „brakiem porównywalności”, by odłożyć zgłoszenie.
+
+**Klucz:** dostępna jest obserwacja skutecznego wykonania zadania w obu zapisach, ale B dotyczy dodatkowej demonstracji i innego kanału odpowiedzi. Nie wiadomo, czy osoba wykonałaby je nadal po jednym poleceniu ustnym. Ustal, czy doszło do rzeczywistej zmiany stanu, i porównaj te same warunki, gdy jest to bezpieczne. W aktywności warsztatowej obserwator przyznaje punkt za pozostawienie w notatce także informacji o potrzebnej demonstracji. Sama etykieta „kontakt zachowany” tego warunku nie spełnia.
+
+## 9. Materiały audiowizualne i źródła internetowe
+
+| Materiał | Język, wydawca i stan kontroli | Proponowana praca |
+| --- | --- | --- |
+| [Assessment of Glasgow Coma Scale](https://www.glasgowcomascale.org/) | Angielski; portal Glasgow Structured Approach. Strona, opis składowych i odnośnik do nagrania sprawdzone 3 grudnia 2026; odtwarzanie i napisy niepotwierdzone. | Korzystając z wykazu składowych, popraw wpis z karty A. Międzynarodowy materiał dydaktyczny nie zastępuje miejscowej procedury ani przeszkolenia. W razie braku odtwarzania użyj wskazówek tekstowych z GCS Aid. |
+| [Skala śpiączki Glasgow: karta oceny po polsku](https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid-Polish.pdf) | Polski; portal Glasgow Structured Approach, tłumaczenie Piotra Wawrzkiewicza i Andrzeja Radka podane na liście wydawcy; odczytano stronę PDF 3 grudnia 2026. | Porównaj kryterium „nie do oceny” z punktacją za brak odpowiedzi i popraw kartę A. Nie ćwicz na uczestnikach fizycznej stymulacji opisanej w źródle. Sprawdź skróty stosowane przez placówkę (np. NT lub NDO); nie kopiuj karty do kursu. |
+| [4AT: polska karta przesiewowa, wersja 1.0](https://www.the4at.com/wp-content/uploads/2026/07/4AT_Polish_10_PDF.pdf) | Polski PDF; portal The 4AT. Sprawdzono stronę pliku oraz oznaczenie wersji 3 grudnia 2026. | Użyj w kartach P1–P3 do odróżnienia obserwacji od historii. Nie wpisuj prawdziwych danych do materiału szkoleniowego. Polskie tłumaczenie nie zastępuje instrukcji, oceny klinicznej ani procedur miejsca. |
+| [Afazja – społeczność Fundacji „Między Słowami”](https://www.youtube.com/watch?v=QBGX7YBPPSc) | Polski materiał opisany w metadanych; kanał Fundacja Między Słowami, YouTube, 3 kwietnia 2014. Metadane i autorstwo według opisu wydawcy sprawdzone 3 grudnia 2026; odtwarzanie, napisy i licencja niepotwierdzone. | Perspektywa społeczności, nie film instruktażowy. Wypisz dwie bariery, które można zmienić w otoczeniu rozmowy; nie diagnozuj uczestników nagrania. Jeśli materiał jest niedostępny, użyj kart zachowań z podrozdziału 5.2. |
+
+### Piśmiennictwo
+
+1. Pacjent.gov.pl. [Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar). Informacja dla pacjentów w Polsce; sygnały alarmowe i wezwanie pomocy. Dostęp: 3 grudnia 2026.
+2. Glasgow Structured Approach. [GCS Aid](https://www.glasgowcomascale.org/gcs-aid/). Materiał autorów usystematyzowanego podejścia do oceny i dokumentowania. Dostęp: 3 grudnia 2026.
+3. Glasgow Structured Approach. [Frequently Asked Questions](https://www.glasgowcomascale.org/faq/). Czynniki zakłócające, składowe nieocenialne i zasady zapisu. Dostęp: 3 grudnia 2026.
+
+4. National Institute for Health and Care Excellence. [Delirium: prevention, diagnosis and management in hospital and long-term care. Recommendations, CG103](https://www.nice.org.uk/guidance/cg103/chapter/Recommendations). Wytyczne brytyjskie, w tym zalecenia dotyczące doboru narzędzia z aktualizacji 2023 r. Dostęp: 3 grudnia 2026.
+5. The 4AT. [4AT user guide](https://www.the4at.com/userguide). Szkolenie i omówienie zasad przez autorów narzędzia; w praktyce stosować właściwą wersję i miejscowe procedury. Dostęp: 3 grudnia 2026.
+6. National Institute for Health and Care Excellence. [Dementia: assessment, management and support. Recommendations, NG97](https://www.nice.org.uk/guidance/ng97/chapter/Recommendations). Wytyczne brytyjskie; przesiew jako element oceny, a nie samodzielne rozpoznanie. Dostęp: 3 grudnia 2026.
+7. Mini-Cog. [Frequently Asked Questions](https://mini-cog.com/faqs/) i [standaryzowany formularz](https://mini-cog.com/download-the-mini-cog-instrument/). Materiały twórców narzędzia; instrukcja i ograniczenia zastosowania. Dostęp: 3 grudnia 2026.
+
+8. American Speech-Language-Hearing Association. [Aphasia. Practice Portal](https://www.asha.org/practice-portal/clinical-topics/aphasia/). Zakres specjalistycznej oceny języka i czynniki wpływające na komunikację; materiał amerykański. Dostęp: 3 grudnia 2026.
+
+9. Edlow BL, Takahashi E, Wu O, et al. [Neuroanatomic connectivity of the human ascending arousal system critical to consciousness and its disorders](https://pmc.ncbi.nlm.nih.gov/articles/PMC3387430/). J Neuropathol Exp Neurol. 2012;71(6):531–546. Badanie pierwotne połączeń strukturalnych; nie procedura kliniczna. Dostęp: 3 grudnia 2026.
+
+10. The 4AT. [4AT Polski](https://www.the4at.com/4at-polskie), [polska karta PDF, wersja 1.0](https://www.the4at.com/wp-content/uploads/2026/07/4AT_Polish_10_PDF.pdf). Materiał źródłowy tłumaczenia i punktacji; zakres użycia określa miejscowa procedura. Dostęp: 3 grudnia 2026.
+
+11. World Health Organization. [International Classification of Functioning, Disability and Health (ICF)](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health). Ramy opisu funkcjonowania i środowiska; w warsztacie nie określa się kwalifikatorów na podstawie pojedynczej obserwacji. Dostęp: 3 grudnia 2026.
+
+**Do rozbudowy 16.3:** przegląd merytoryczny, dalsza kontrola nagrań oraz test Moodle przed uznaniem lekcji za ukończoną.

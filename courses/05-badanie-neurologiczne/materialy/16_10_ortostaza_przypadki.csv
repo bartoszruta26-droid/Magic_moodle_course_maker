@@ -1,0 +1,13 @@
+przypadek,pozycja,czas_s,skurczowe_mmhg,rozkurczowe_mmhg,tetno_min,stan_wiersza,uwaga
+A,lezenie,300,132,78,70,pomiar,punkt odniesienia
+A,stanie,60,108,72,82,pomiar,asysta opisana w scenariuszu
+A,stanie,180,110,71,82,pomiar,warunki porownywalne
+B,lezenie,300,124,76,66,pomiar,punkt odniesienia
+B,stanie,60,,,,planowany_nieuzyskany,przerwanie przed odczytem podczas stanowiska
+B,stanie,180,,,,planowany_niewykonany,nie powtorzono pionizacji
+C,lezenie,300,127,75,73,pomiar,punkt odniesienia
+C,stanie,60,123,74,79,pomiar,krotkotrwaly objaw przed odczytem
+C,stanie,180,125,76,78,pomiar,brak objawu w chwili tego odczytu
+D,siedzenie,300,136,83,70,pomiar,inna pozycja wyjsciowa
+D,stanie,60,115,74,78,pomiar,nie jest to proba lezenie stanie
+D,stanie,180,,,,planowany_niewykonany,nie ma podstaw do dopisania wyniku

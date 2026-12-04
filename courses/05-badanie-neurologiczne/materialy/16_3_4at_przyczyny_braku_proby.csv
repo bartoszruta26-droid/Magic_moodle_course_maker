@@ -1,0 +1,4 @@
+id,warunek,element_3_4AT_w_cwiczeniu,czego_nie_wywnioskowac,dalszy_krok
+U1,Słowna odmowa po zrozumieniu instrukcji,1,Nie dowodzi niezdolności do wykonania,Odnotuj odmowę i odrębnie historię stanu
+U2,Niemożność rozpoczęcia z powodu nowej senności,2,Nie jest pełnym wynikiem ani rozpoznaniem,Przy alarmowej zmianie uruchom właściwą ścieżkę bez opóźniania
+U3,Brak potwierdzenia zrozumienia instrukcji,Nie przypisuj punktu na podstawie samego opisu bariery,Bariera nie dowodzi nowego zaburzenia,Uzgodnij dostępny przekaz i lokalny sposób oceny

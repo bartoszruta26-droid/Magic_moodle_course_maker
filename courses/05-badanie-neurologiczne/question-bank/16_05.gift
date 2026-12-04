@@ -1,0 +1,73 @@
+// Lekcja 16.5. UTF-8. Jednokrotny wybór z informacją zwrotną.
+
+::NEURO_16_05_01 Nowy objaw::Co zrobić w warsztacie, gdy pojawia się nowe jednostronne opadanie ręki wraz z zaburzeniem mowy? {
+=Przerwać badanie i uruchomić odpowiednią pilną pomoc.#Pilność wynika z dynamiki i charakteru objawu, a nie z kompletnego wyniku skali.
+~Najpierw ukończyć pełną ocenę oporową.
+~Poczekać na drugi test, by potwierdzić lokalizację.
+}
+
+::NEURO_16_05_02 Stopień 2::Która obserwacja odpowiada stopniowi 2 w opisanym wariancie badania? {
+~Jedynie wyczuwalny skurcz bez ruchu.
+~Ruch wyłącznie dlatego, że badający sam prowadzi kończynę.
+=Ruch własny w odciążeniu, bez pomocy w jego kierunku.#Odciążenie zmienia warunek grawitacji, a nie źródło ruchu.
+}
+
+::NEURO_16_05_03 Porównanie 2 i 3::Co odróżnia stopień 3 od stopnia 2 przy porównywalnych warunkach? {
+~Osiągnięcie określonej wartości w niutonach.
+=Zdolność do czynnego ruchu przeciw grawitacji, bez konieczności pokonania dodatkowego oporu.#Warunek przeciw grawitacji jest odmienny od próby ruchu w odciążeniu.
+~Przyznanie stopnia za sam widoczny skurcz.
+}
+
+::NEURO_16_05_04 Ocena odroczona::Co wpisać, gdy ból i prośba o przerwę uniemożliwiły miarodajną próbę oporową? {
+=Opisać zaobserwowany ruch oraz to, że oporu nie oceniono z powodu bólu.#Brak miarodajnej oceny nie jest stopniem siły.
+~Wpisywać zero w każdej nieukończonej próbie.
+~Wpisywać 5, jeśli osoba wcześniej unosiła kończynę.
+}
+
+::NEURO_16_05_05 Trofika::Jaki wniosek jest uzasadniony na podstawie mniejszego obrysu jednej łydki? {
+~Rozpoznano odnerwienie niezależnie od historii.
+~Ustalono stopień siły bez oglądania ruchu.
+=Odnotowano asymetrię obrysu; trzeba uwzględnić m.in. stan wyjściowy i porównywalność pozycji.#Kontur zależy od różnych tkanek i nie jest samodzielnym testem lokalizacji.
+}
+
+::NEURO_16_05_06 Opór bierny::Co najlepiej opisać, gdy przy ruchu biernym pojawia się opór w bolesnym stawie? {
+~Siłę mięśnia wyrażoną tym samym stopniem co opór.
+=Pozycję, kierunek, zakres, tempo i ból; wniosek o mechanizmie może pozostać niepewny.#W ruchu biernym ocenia się inną domenę niż zdolność do ruchu dowolnego.
+~Pewną spastyczność na podstawie oporu przy dowolnym tempie.
+}
+
+::NEURO_16_05_07 Próba utrzymania::Jaki zapis jest najbardziej odtwarzalny po nieoczekiwanym opadaniu ręki? {
+=Strona, pozycja, czas zauważenia i obecność lub brak widocznej pronacji.#Opisz zjawisko i warunki, zanim zapiszesz hipotezę.
+~Tylko stwierdzenie, że objaw był dodatni.
+~Stopień MRC wyliczony z samego czasu utrzymania.
+}
+
+::NEURO_16_05_08 Sekwencja::Jak opisać słabsze wykonanie ruchów naprzemiennych? {
+~Rozpoznać chorobę Parkinsona po dowolnym wolnym ruchu.
+~Dodać opór aż do uzyskania takiej samej szybkości.
+=Porównać zakres, rytm, tempo, przerwy i kompensacje po obu stronach w porównywalnych warunkach.#Opisowa próba nie jest wykonaniem formalnej skali ani samodzielnym rozpoznaniem.
+}
+
+::NEURO_16_05_09 Opis ruchów::Jak porównać ruch mimowolny w podparciu i w trakcie czynności? {
+~Wymusić maksymalne zmęczenie dla ujawnienia objawu.
+=Odnotować warunek, stronę, rytmiczność i wpływ zadania, nie przypisując automatycznie przyczyny.#Opis fenotypu i ustalenie etiologii są odrębnymi etapami.
+~Uznać każdy pojedynczy ruch za drżenie spoczynkowe.
+}
+
+::NEURO_16_05_10 Mapa niedowładu::Czy pojedyncze słabsze zginanie grzbietowe stopy wskazuje na pewną etiologię? {
+=Nie. To obserwacja do zestawienia z innymi ruchami, czuciem, odruchami, bólem i dynamiką.#Jedna próba nie rozstrzyga poziomu ani przyczyny uszkodzenia.
+~Tak; wystarczy do rozpoznania uszkodzenia konkretnego nerwu.
+~Tak; dowodzi przyczyny ośrodkowej bez innych danych.
+}
+
+::NEURO_16_05_11 Funkcjonowanie::Co wiadomo z dobrego wyniku pojedynczej próby łokcia? {
+~Ustala wynik WHODAS całej osoby.
+~Wyklucza trudność utrzymania pełnego kubka w domu.
+=Opisuje wybraną funkcję ciała w badanych warunkach, nie realne wykonywanie wszystkich czynności dnia.#Ocena funkcji ciała nie zastępuje niezależnej oceny aktywności i uczestnictwa.
+}
+
+::NEURO_16_05_12 Różnica oceniających::Jak postąpić przy ocenach 4 i 5 dwóch badających? {
+~Uznać każdą różnicę za pewną zmianę stanu.
+=Uzgodnić pozycję, opór i kryterium, a w razie utrzymania różnicy opisać oba wyniki i ograniczenia.#W skali porządkowej porównanie wymaga zgodności protokołu, nie arytmetyki.
+~Wyliczyć średnią jako obiektywny stopień.
+}
