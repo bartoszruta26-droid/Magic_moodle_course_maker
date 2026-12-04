@@ -45,3 +45,21 @@
 ~Usunąć starszą notatkę#Nie usuwamy śladu rozbieżności.
 ~Wybrać osobę o najkrótszym nazwisku#To kryterium nie ma związku z odpowiedzialnością.
 }
+
+::ENDO_08_02_09 Podejrzenie::Co pozwala zapisać kolejność zastosowania produktu i dolegliwości? {
+=Opisać czas i podejrzenie bez potwierdzania przyczyny#Następstwo w czasie jest elementem opisu, nie dowodem związku.
+~Udowodnić działanie produktu#Sam porządek czasowy nie potwierdza związku.
+~Uznać że ocena przypadku jest zamknięta#Ocena wymaga szerszych danych.
+}
+
+::ENDO_08_02_10 Identyfikacja::Co zapisać jeśli w opisie występuje tylko grupa leków? {
+=Nie ustalono nazwy podejrzewanego produktu#To jawne wskazanie braku danych minimalnych.
+~Nazwę najczęściej stosowanego produktu z grupy#Nie wolno zastępować braku domysłem.
+~Że produkt można uznać za potwierdzony#Grupa nie identyfikuje produktu.
+}
+
+::ENDO_08_02_11 Dwa tory::Co odróżnia zgłoszenie podejrzenia od kontaktu z zespołem opieki? {
+=Zgłoszenie wspiera nadzór a kontakt dotyczy bieżącej opieki#To odrębne zadania i jedno nie zastępuje drugiego.
+~Zgłoszenie jest równoznaczne z decyzją o leczeniu#Samo zgłoszenie nie jest poradą medyczną.
+~Odczyt ChPL zamyka oba tory#Odczyt dokumentu nie kończy oceny przypadku.
+}

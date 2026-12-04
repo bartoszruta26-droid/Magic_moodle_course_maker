@@ -1,0 +1,5 @@
+kod,sytuacja_fikcyjna,wniosek,blad_do_unikniecia
+I,Osoba wiąże nową dolegliwość z produktem A; kolejność zdarzeń jest orientacyjna,relacja i podejrzenie; czas przybliżony,Nie potwierdzaj przyczyny na podstawie kolejności
+J,W opisie jest dolegliwość i grupa leków; brak nazwy podejrzewanego produktu,brakuje identyfikacji produktu,Nie wybieraj produktu na podstawie podobnej nazwy
+K,Uczestnik podaje nazwę produktu i dolegliwość; brak kontaktu zgłaszającego,brakuje pola identyfikacji zgłaszającego w ćwiczeniu,Nie wpisuj prawdziwego kontaktu do publicznego ćwiczenia
+L,Ktoś odnalazł dolegliwość w sekcji działań niepożądanych ChPL,odczyt dokumentu nie potwierdza przyczyny u osoby,Nie zastępuj rozmowy z zespołem odsyłaczem do ChPL

@@ -1,6 +1,6 @@
 # 8.2. Farmakoterapia w endokrynologii
 
-> Szkic dydaktyczny, część A: odczyt dokumentacji produktu. Bez doboru preparatu, schematu, dawkowania ani decyzji o zmianie leczenia. Decyzje kliniczne należą do uprawnionego zespołu. Kolejne części powinny omówić grupy leków ze źródłami właściwymi dla każdej z nich.
+> Szkic dydaktyczny: odczyt dokumentacji produktu, przekazanie planu i opis podejrzenia działania niepożądanego. Bez doboru preparatu, schematu, dawkowania ani decyzji o zmianie leczenia. Decyzje kliniczne należą do uprawnionego zespołu. Kolejne części powinny omówić grupy leków ze źródłami właściwymi dla każdej z nich.
 
 ## 1. Cele
 
@@ -71,8 +71,32 @@ W tym ćwiczeniu nie ustalamy badań, terminów ani progów klinicznych. Spisuje
 
 [Karta śladu przekazania (CSV)](materialy/8_2_karta_monitorowania.csv) zawiera fikcyjne wiersze E–H. W każdym ćwiczeniu oceniaj identyfikowalność źródła, jasność odpowiedzialności i wskazanie następnego kroku komunikacji, nie wybór terapii.
 
+## 6. Podejrzenie działania niepożądanego: relacja, zgłoszenie i ocena
+
+„Po zmianie produktu zauważono dolegliwość” opisuje następstwo w czasie. „Osoba podejrzewa związek z produktem” wiernie oddaje jej interpretację. Żadne z tych zdań samo nie dowodzi związku przyczynowego. URPL nie oczekuje od osoby zgłaszającej oceny przyczynowości i rozróżnia informacje potrzebne do przyjęcia zgłoszenia od informacji przydatnych do oceny przypadku [4,5].
+
+| Co sprawdzasz | Co zanotować w ćwiczeniu | Co pozostaje nierozstrzygnięte |
+| --- | --- | --- |
+| Minimalne dane zgłoszenia | Czy można wskazać pacjenta i zgłaszającego oraz podać podejrzewany produkt i opisać reakcję. Używaj wyłącznie fikcyjnych identyfikatorów; zgłoszenie rzeczywiste ma osobny oficjalny formularz. | Kompletność minimum nie potwierdza mechanizmu ani rozpoznania. |
+| Oś czasu | Co osoby relacjonują, co sprawdzono w dokumentacji, czy czas jest dokładny czy przybliżony. | Sam porządek zdarzeń nie rozstrzyga przyczyny. |
+| Dane dodatkowe | Przydatne szczegóły potwierdzone w źródle, np. postać produktu i czas stosowania. Brak zapisz jawnie. | Nie zastępuj danych domysłem i nie utożsamiaj pełniejszego opisu z już przeprowadzoną oceną. |
+| Dwa tory komunikacji | Oddziel zgłoszenie do nadzoru nad bezpieczeństwem leków od kontaktu z zespołem opieki w sprawie bieżącego stanu. | Złożenie zgłoszenia nie jest poradą medyczną, oceną pilności ani decyzją o zmianie leczenia. |
+
+**Warsztat:** przygotuj jedno zdanie obserwacyjne i jedno zdanie o braku informacji. Oznacz, czy każdy element pochodzi z relacji osoby, z dokumentu, czy z własnej interpretacji. Ćwiczenie nie polega na wysłaniu zgłoszenia, zalogowaniu się do formularza lub dopisywaniu prawdziwych danych.
+
+| Kod | Fikcyjna sytuacja | Oczekiwany wniosek |
+| --- | --- | --- |
+| I | Osoba wiąże nową dolegliwość z produktem A; kolejność zdarzeń jest orientacyjna. | relacja i podejrzenie; czas przybliżony. Nie potwierdzaj przyczyny na podstawie kolejności. |
+| J | W opisie jest dolegliwość i grupa leków; brak nazwy podejrzewanego produktu. | brakuje identyfikacji produktu. Nie wybieraj produktu na podstawie podobnej nazwy. |
+| K | Uczestnik podaje nazwę produktu i dolegliwość; brak kontaktu zgłaszającego. | brakuje pola identyfikacji zgłaszającego w ćwiczeniu. Nie wpisuj prawdziwego kontaktu do publicznego ćwiczenia. |
+| L | Ktoś odnalazł dolegliwość w sekcji działań niepożądanych ChPL. | odczyt dokumentu nie potwierdza przyczyny u osoby. Nie zastępuj rozmowy z zespołem odsyłaczem do ChPL. |
+
+[Karta ćwiczeń z podejrzeniem działania niepożądanego (CSV)](materialy/8_2_karta_podejrzenia.csv) jest kopią dydaktyczną tabeli, a nie formularzem URPL ani rejestrem pacjentów.
+
 ## Piśmiennictwo (Vancouver)
 
 1. Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych. Rejestr produktów leczniczych [Internet; cyt. 4 gru 2026]. [Informacja URPL i dostęp do rejestru](https://www.gov.pl/web/urpl/rejestr-produktow-leczniczych3).
 2. European Medicines Agency. QRD product-information annotated template, version 10.4 [Internet; cyt. 4 gru 2026]. [Wzorzec ChPL dla produktów leczniczych stosowanych u ludzi, sekcje 1–4](https://www.ema.europa.eu/en/documents/template-form/qrd-product-information-annotated-template-english-version-104_en.pdf). Źródło struktury dokumentu, nie rekomendacja terapeutyczna.
 3. National Institute for Health and Care Excellence. Medicines optimisation. NG5. Zalecenie 1.4.3 [Internet; cyt. 4 gru 2026]. [Tekst wytycznych](https://www.nice.org.uk/guidance/ng5/resources/medicines-optimisation-the-safe-and-effective-use-of-medicines-to-enable-the-best-possible-outcomes-51041805253). Źródło brytyjskie; zakres przeglądu lekowego, bez przenoszenia procedur organizacyjnych.
+4. Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych. [Jak zgłosić działanie niepożądane](https://www.gov.pl/web/urpl/jak-zglosic-dzialanie-niepozadane2) [Internet; cyt. 4 gru 2026]. Polska instrukcja zgłaszania; materiał nie jest poradą kliniczną.
+5. Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych. [Minimum informacji](https://www.gov.pl/web/urpl/minimum-informacji3) [Internet; cyt. 4 gru 2026]. Rozróżnienie danych minimalnych i dodatkowych oraz roli zgłaszającego.
