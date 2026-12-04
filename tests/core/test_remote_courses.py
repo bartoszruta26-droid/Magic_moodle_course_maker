@@ -5,7 +5,7 @@ from magic_moodle.moodle_api import MoodleAPIError
 from magic_moodle.remote_courses import read_snapshot, apply_edit, READ, EDIT
 
 SITE = hashlib.sha256(b"https://example.invalid").hexdigest()
-SNAP = {"courseid": 3, "site_sha256": SITE, "activities": [{"cmid": 8, "editable": True, "revision": "a"*64}]}
+SNAP = {"courseid": 3, "site_sha256": SITE, "activities": [{"cmid": 8, "editable": True, "revision": "a"*64, "type": "page", "html": ""}]}
 
 class Fake:
     def __init__(self):
@@ -79,3 +79,11 @@ def test_snapshot_repeated_cursor_rejected():
             return {"snapshot": json.dumps({**SNAP, "next_aftercmid": 8})}
     with pytest.raises(MoodleAPIError, match="repeated"):
         read_snapshot(Repeated(), 3)
+
+def test_wrong_html_readback_fails(tmp_path):
+    fake = Fake()
+    snap = read_snapshot(fake, 3)
+    with patch("magic_moodle.remote_courses.inspect_backup", return_value={"profile":"full", "courseid":3, "site_sha256":SITE}):
+        with pytest.raises(MoodleAPIError, match="cannot be reconciled"):
+            apply_edit(fake, snap, {"action":"edit-basic", "cmid":8, "revision":"a"*64, "html":"unexpected"}, tmp_path, apply=True)
+    assert fake.calls.count(EDIT) == 1

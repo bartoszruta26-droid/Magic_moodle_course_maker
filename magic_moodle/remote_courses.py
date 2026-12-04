@@ -111,7 +111,16 @@ def apply_edit(client: MoodleClient, snapshot: dict, operation: dict, backup: Pa
             verified = result.get("cmid") == operation.get("cmid") and target.get("revision") != operation.get("revision")
         if action in {"edit-chapter", "append-chapter"}:
             verified = verified and any(c.get("chapterid") == result.get("chapterid") and c.get("title") == operation.get("title")
+                                        and c.get("html") == operation.get("html", "")
                                         for c in target.get("chapters", []))
+            if action == "edit-chapter":
+                verified = verified and result.get("chapterid") == operation.get("chapterid")
+        elif target.get("type") == "url":
+            verified = verified and target.get("externalurl") == operation.get("externalurl")
+        elif target.get("type") in {"page", "label"}:
+            verified = verified and target.get("html") == operation.get("html", "")
+        else:
+            verified = False
     if not verified:
         raise MoodleAPIError("Write outcome cannot be reconciled; do not retry automatically.")
     return {"status": "applied-readback", "result": result, "snapshot": fresh}
