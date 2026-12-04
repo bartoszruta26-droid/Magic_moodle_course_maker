@@ -109,3 +109,31 @@
 ~Jako materiał do odpytywania z pochodzenia uczestników
 ~Jako osobistą opinię dowolnego anonimowego autora
 }
+
+::KAT_02_04_wroclaw_numery::Wrocławska wersja do głosowania i wydanie opublikowane inaczej nazywają § 5.4. Jak poprawnie opisać cytat? {
+~Przepisać numer bez tytułu, bo nagłówek całości jest podobny
+~Zawsze przyjąć za wiążącą wersję z większą liczbą stron
+=Podać wydanie, numer i tytuł jednostki przed wyciągnięciem wniosku#Różnica numeracji nie pozwala identyfikować źródła po numerze w oderwaniu od wydania.
+~Zastąpić numer w obu wersjach datą nagrania
+}
+
+::KAT_02_04_ugkk_daty::Co odróżnia daty 2–12 lipca i 15 lipca 2024 r. w metryce uchwał UKGK? {
+~Obie określają datę publikacji tego samego filmu
+~Dzień 15 lipca to początek Soboru Watykańskiego II
+~Żadnej daty nie trzeba zapisywać, jeśli jest tytuł nagrania
+=Pierwsze wyznaczają okres obrad w Zarwanicy, druga datę wydania aktu w Kijowie#Miejsce i okres obrad warto odróżnić od miejsca i daty wydania dekretu.
+}
+
+::KAT_02_04_ugkk_roznica_punktow::Które stwierdzenie poprawnie odróżnia pkt 4B i 44 uchwał UKGK z 2024 r.? {
+~Punkt 44 to tytuł nagrania, a nie część aktu
+=Punkt 4B ustanawia grupę do pracy nad wydaniem, punkt 44 dotyczy akceptacji komunikatu#Funkcje konkretnych postanowień i adresaci aktu wymagają osobnego sprawdzenia.
+~Oba punkty oznaczają opublikowanie nowej księgi modlitw
+~Oba punkty zmieniają przepisy dla wszystkich parafii łacińskich
+}
+
+::KAT_02_04_recepcja_lodz_wersje::Czym jest łódzki odcinek o czytaniu dokumentu końcowego z grudnia 2026 r. wobec tekstu z 2024 r.? {
+~Nową promulgacją dokumentu w imieniu całego Kościoła
+~Wersją do głosowania II Synodu wrocławskiego
+~Odrębnym dekretem Synodu Biskupów UKGK
+=Późniejszą recepcją, która sama nie zmienia daty tekstu ani nie zastępuje odrębnego aktu#Odczytanie, promulgacja i wdrożenie to różne czynności, również przy znanym autorze.
+}
