@@ -39,3 +39,15 @@
 ~Zapis zamknięto jako gotowość do zabiegu#Odbiorca nie potwierdził rozstrzygnięcia.
 ~Przepisać jedynie że nic nie przekazano#Istnieje odnotowany odbiór skierowania.
 }
+
+::ENDO_08_03_08::Opis USG sugeruje zmianę przytarczycy ale pakiet nie zawiera oceny biochemicznej. Jaki wpis jest uzasadniony? {
+=Zapisać opis lokalizacyjny i brak oceny biochemicznej#Są to oddzielne warstwy oceny.
+~Potwierdzić pierwotną nadczynność na podstawie obrazu#Obraz lokalizacyjny nie jest podstawą takiego rozpoznania.
+~Uznać że wskazano zakres zabiegu#Brak udokumentowanego rozstrzygnięcia.
+}
+
+::ENDO_08_03_09::Udokumentowano rozpoznanie zespołu ale raporty obrazowe nie są zgodne co do lokalizacji. Co przekazać? {
+=Rozpoznanie z jego źródłem i rozbieżność lokalizacji#Nie należy rozstrzygać za zespół którego pliku użyć.
+~Odrzucić rozpoznanie wyłącznie dlatego że raporty lokalizacyjne się różnią#Raporty nie odpowiadają na pytanie o podstawę rozpoznania.
+~Wybrać lokalizację z nowszego pliku bez porównania#Data nie zastępuje wyjaśnienia różnicy.
+}
