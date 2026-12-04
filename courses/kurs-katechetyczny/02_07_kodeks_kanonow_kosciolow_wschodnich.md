@@ -179,6 +179,8 @@ flowchart TD
 
 **Odpowiednik tekstowy.** Po odnalezieniu kanonu w pierwotnym kodeksie sięgnij do aktu z 2026 r. Dla kan. 106 odnajdź dodany §3; dla kan. 126 użyj kompletnego brzmienia z art. 2. W obu przypadkach nazwij właściwy organ i granice zmiany. Przy pytaniu o czas obowiązywania odczytaj postanowienie o promulgacji odrębnie.
 
+![W kanonie 106 dodano paragraf 3, a art. 2 nadał kanonowi 126 nowe brzmienie w pięciu paragrafach.](assets/02_07_dodanie_a_nowe_brzmienie.svg)
+
 **Próba porównawcza dla uczestnika:** w dwóch zdaniach skoryguj opis „w 2026 r. najstarszy wiekiem biskup otrzymał prawo samodzielnego usunięcia patriarchy”. Pierwsze zdanie odnosi się do zwołania i kryterium starszeństwa w kan. 106 §3. Drugie nazywa odrębność głosowania, prawa do obrony i zgody papieskiej w kan. 126 §4. Podaj miejsca w źródle. Nie ustalaj winy, nie przypisuj wakatu sprawie z rzeczywistego życia i nie przytaczaj tej parafrazy jako autentycznej wykładni.
 
 **Materiały źródłowe do pracy:** łaciński i włoski tekst tego samego listu (Stolica Apostolska, [9–10]) zestawiaj w osobnych kolumnach. Wersje językowe nie są dwiema ustawami. Biuletyn Biura Prasowego z 29 sierpnia [11] potwierdza ogłoszenie informacji o akcie w tym kanale, nie zastępuje postanowienia o promulgacji w innym medium. Zadanie nie wymaga filmu; opis tekstowy i oba teksty wystarczają do porównania.

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+  <title id="title">Dwa sposoby zmiany CCEO w Mutua Concordia</title>
+  <desc id="desc">W kanonie 106 pozostawiono pierwsze dwa paragrafy i dodano trzeci. Kanon 126 otrzymał pięć paragrafów w nowym brzmieniu. To zestawienie redakcyjne, nie instrukcja postępowania.</desc>
+  <rect x="0" y="0" width="1000" height="340" rx="14" fill="#edf3fb"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#13243a">
+    <text x="44" y="55" font-size="29" font-weight="bold">Mutua Concordia: co zmieniło się w tekście?</text>
+    <g fill="#ffffff" stroke="#1b4468" stroke-width="2">
+      <rect x="44" y="90" width="442" height="172" rx="11"/><rect x="514" y="90" width="442" height="172" rx="11"/>
+    </g>
+    <g font-size="24" font-weight="bold">
+      <text x="65" y="129">Kan. 106: dodano paragraf</text>
+      <text x="535" y="129">Kan. 126: nadano brzmienie</text>
+    </g>
+    <g font-size="19">
+      <text x="65" y="171">Dotychczasowe §§1–2 są kontekstem.</text>
+      <text x="65" y="209">Art. 1 dodaje §3 o zwołaniu synodu.</text>
+      <text x="535" y="171">Art. 2 zawiera nowe §§1–5.</text>
+      <text x="535" y="209">Czytaj je razem, bez starej końcówki.</text>
+    </g>
+    <text x="44" y="309" font-size="19">Zestawienie redakcyjne. Przy cytowaniu wskaż również akt nowelizujący.</text>
+  </g>
+</svg>
