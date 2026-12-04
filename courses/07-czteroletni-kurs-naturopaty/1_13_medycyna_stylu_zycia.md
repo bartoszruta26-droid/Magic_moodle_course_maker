@@ -72,9 +72,50 @@ W karcie odnotuj: populację, rodzaj i intensywność poradnictwa opisane w źr�
 
 W ogłoszeniu B napisano: „Według badaczy każde spotkanie gwarantuje zmniejszenie ryzyka choroby serca”. Zaproponuj ostrożniejszy, prawdziwy podpis pod planem kursu. Klucz: „Porównujemy dowody dotyczące określonych programów poradnictwa i uczymy się odróżniać populacje; pojedyncze spotkanie nie daje gwarancji wyniku zdrowotnego”. W odpowiedzi wskaż, której grupy i której interwencji dotyczy przywołane źródło; nie zastępuj ich nazwą kursu.
 
+## 1.13.4. Uzgadnianie jednego działania i sprawdzenie zrozumienia
+
+Zapytaj, czy rozmówca chce rozmawiać o wybranym temacie, a następnie o warunek, w którym dałoby się wykonać mały krok. W NICE PH49 cele i plany negocjuje się z osobą, a okres oceny pozwala zrozumieć, co działa i co wymaga zmiany [4]. Plan opisuje zachowanie i okoliczność, a nie nakaz osiągnięcia wyniku medycznego. Technika teach-back polega na sprawdzeniu jakości własnego wyjaśnienia: prosisz rozmówcę o odtworzenie własnymi słowami tego, co uzgodniono [5]. Jeżeli pojawia się różnica, uprość przekaz i sprawdź ponownie. Nie przekształcaj techniki w test inteligencji ani próbę wymuszenia zgody.
+
+```mermaid
+flowchart TD
+    A["Zapytaj o zgodę na rozmowę"] --> B{"Osoba chce teraz rozmawiać?"}
+    B -->|Nie| C["Uszanuj decyzję, ustal czy wrócić"]
+    B -->|Tak| D["Rozpoznaj cel i warunki"]
+    D --> E{"Czy sprawa mieści się w edukacji?"}
+    E -->|Nie| F["Wyjaśnij granicę i skieruj do właściwej opieki"]
+    E -->|Tak| G["Uzgodnij jeden krok i warunek wykonania"]
+    G --> H["Sprawdź własne wyjaśnienie metodą teach-back"]
+    H --> I["Ustal sposób sprawdzenia i możliwość zmiany planu"]
+```
+
+Sekwencja tekstowa: zgoda → cel i warunki → granica kompetencji → uzgodniony krok → sprawdzenie jasności → termin powrotu do rozmowy. Jeśli nie ma zgody, nie wymuszaj planu; jeśli sprawa jest kliniczna, nie podstawiaj edukacji zamiast skierowania. [Karta ćwiczeniowa CSV](media/1_13_karta_rozmowy.csv) zawiera trzy fikcyjne wiersze z różnymi rezultatami, również przypadki bez ustalonego celu.
+
+### Studium przypadku i warsztat
+
+Uczestnik C chciałby zacząć od materiału o nawykach, ale nie może regularnie pojawiać się na zajęciach. Najpierw prosi o wersję tekstową. Prowadzący odpowiada: „Chcę sprawdzić, czy dobrze opisałam, co udostępnię. Jak powiesz własnymi słowami, na co się umówiliśmy?”. Oczekiwany wynik nie jest zgodą na dietę ani deklaracją zmiany wyniku badania: uczestnik opisuje wybór formy materiału i sposób przekazania pytania. Gdy mówi, że „wymagany jest zakup pakietu”, prowadzący wyjaśnia ponownie, że pakiet nie jest warunkiem uczestnictwa.
+
+## 1.13.5. Co mierzyć przy powrocie do rozmowy
+
+Najpierw ustal, czy w ogóle była okazja do wykonania zadania. Gdy sprzęt lub materiał nie został zapewniony, wynik „brak danych” nie jest równoważny „osoba nie wykonała”. Rozróżnij krótki wskaźnik procesu, potwierdzoną obserwację i informację niezbędną klinicyście. Używaj minimalnego zakresu danych: fikcyjny identyfikator, termin, obserwowalny rezultat i ograniczenie interpretacji. Nie zapisuj historii choroby, listy leków ani danych kontaktowych w ćwiczeniowym arkuszu. Gdy wystąpi niepokojący nowy objaw podczas rzeczywistej aktywności, przerwij edukacyjne ćwiczenie i postępuj zgodnie z odpowiednim zakresem opieki i zasadami bezpieczeństwa.
+
+| Jak odczytać kartę kontrolną | Co jest obserwowalne | Czego nie wnioskować |
+|---|---|---|
+| Kroku nie wykonano mimo dostępnego materiału | W ustalonym okresie nie wykonano konkretnej czynności. | Że uczestnik jest „niezdyscyplinowany” lub że leczenie się nie powiodło. |
+| Materiał nie dotarł | Organizator nie zapewnił warunku planu. | Że uczestnik nie potrafi wykonać omawianej czynności. |
+| Krok wykonano raz | Zdarzenie miało miejsce w określonym tygodniu i warunkach. | Że zmieniło się ryzyko zdrowotne lub że działanie stało się nawykiem. |
+
+**Próba porównawcza:** w fikcyjnej grupie 20 osób uzyskało dostęp do materiału, 12 odpowiedziało na ankietę, 8 z nich zgłosiło próbę wykorzystania karty. Uczestnik ma podać **8/12** dla odpowiadających i **8/20** jako minimum potwierdzonych zgłoszeń w grupie z dostępem. Nie koduj automatycznie pozostałych 8 bez odpowiedzi jako niewykonujących. Nie dodawaj wskaźnika poprawy zdrowia, skoro go nie mierzono.
+
+## Materiały audiowizualne i źródła internetowe
+
+[AHRQ, Teach-Back Strategy: Video](https://www.ahrq.gov/patient-safety/reports/engage/interventions/teachback-video.html), prezentacja Kelly Smith dla amerykańskiej opieki podstawowej. Strona wydawcy zweryfikowana 4.12.2026; materiał w języku angielskim według prezentacji, [wersja YouTube osadzona przez AHRQ](https://www.youtube-nocookie.com/embed/n1TeXdMl3_I?rel=0&showinfo=0). Odtwarzanie, napisy i licencja niepotwierdzone. Alternatywa PL: odegraj przypadek C z §1.13.4, wykorzystując [opis metody AHRQ](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) jako źródło sprawdzenia i polską instrukcję jako treść ćwiczenia. Materiał nie określa polskich uprawnień klinicznych.
+
+[Samokontrola GIFT, 8 pytań](question-bank/1_13.gift). Nie jest to egzamin zawodowy.
+
 ## Piśmiennictwo (Vancouver)
 
 1. World Health Organization. *World report on social determinants of health equity*. Geneva: WHO; 2025 [Internet; cyt. 4 gru 2026]. [Raport](https://www.who.int/publications/i/item/9789240107588).
 2. US Preventive Services Task Force. *Healthy Diet and Physical Activity for Cardiovascular Disease Prevention in Adults With Cardiovascular Risk Factors: Behavioral Counseling Interventions*. 2020 [Internet; cyt. 4 gru 2026]. [Rekomendacja](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/healthy-diet-and-physical-activity-counseling-adults-with-high-risk-of-cvd).
 3. US Preventive Services Task Force. *Healthy Diet and Physical Activity for Cardiovascular Disease Prevention in Adults Without Cardiovascular Disease Risk Factors: Behavioral Counseling Interventions*. 2022 [Internet; cyt. 4 gru 2026]. [Rekomendacja](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/healthy-lifestyle-and-physical-activity-for-cvd-prevention-adults-without-known-risk-factors-behavioral-counseling).
 4. National Institute for Health and Care Excellence. *Behaviour change: individual approaches*. PH49 [Internet; cyt. 4 gru 2026]. [Zalecenia](https://www.nice.org.uk/guidance/ph49/chapter/recommendations).
+5. Agency for Healthcare Research and Quality. *Use the Teach-Back Method: Tool 5*, Health Literacy Universal Precautions Toolkit [Internet; cyt. 4 gru 2026]. [Opis narzędzia](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html).

@@ -1,0 +1,47 @@
+::NAT_01_13_01 Edukacja::Co potwierdza wypełnienie dziennika w ćwiczeniu? {
+=Wykonanie zadania dydaktycznego#Samo wykonanie nie mierzy efektu klinicznego.
+~Skuteczność leczenia choroby#Nie ma danych o zmianie stanu zdrowia.
+~Potwierdzenie rozpoznania#Dziennik nie jest kryterium rozpoznania.
+}
+
+::NAT_01_13_02 Bariery::Który wniosek wynika z tego, że 12 z 36 odpowiadających może przyjść o 17:00? {
+=Termin odpowiada 12 ze 36 osób, które złożyły odpowiedź#To opis wyłącznie badanej grupy.
+~Jedna trzecia mieszkańców popiera program#Nie badano wszystkich mieszkańców.
+~Pozostałe osoby nie chcą zmiany#Przyczyny braku dostępności nie są ustalone.
+}
+
+::NAT_01_13_03 Przenoszenie dowodów::Co sprawdzić przed przeniesieniem zalecenia o poradnictwie do innego programu? {
+=Populację, interwencję, wynik i kontekst#Te informacje określają możliwość uogólnienia.
+~Tylko nazwę programu#Nazwa nie opisuje rzeczywistego postępowania.
+~Wyłącznie liczbę odsłon reklamy#Odsłony nie są dowodem skuteczności.
+}
+
+::NAT_01_13_04 Granica kompetencji::Co zrobić, gdy uczestnik prosi o decyzję o odstawieniu przepisanego leku? {
+=Wyjaśnić granicę edukacji i skierować pytanie do właściwego profesjonalisty#Warsztat nie zmienia leczenia.
+~Zastąpić lek materiałem z kursu#Materiał nie jest decyzją kliniczną.
+~Odstawić lek na próbę w ramach ćwiczenia#To wykracza poza granice ćwiczenia.
+}
+
+::NAT_01_13_05 Teach-back::Po co prosimy o opis uzgodnienia własnymi słowami? {
+=Aby sprawdzić, czy nasze wyjaśnienie było jasne#Gdy pozostała niejasność, zmieniamy sposób wyjaśnienia.
+~Aby zaliczyć test wiedzy o chorobie#Nie jest to test pacjenta.
+~Aby zmusić do zgody#Technika nie zastępuje zgody.
+}
+
+::NAT_01_13_06 Brak danych::Jak opisać uczestnika, który nie dostał przewidzianego materiału? {
+=Zapisać brak potrzebnego warunku i ustalić nową okazję#Nie można ocenić wykonania bez zapewnienia materiału.
+~Wpisać świadomą odmowę#Nie mamy dowodu odmowy.
+~Wpisać potwierdzony sukces#Nie zaobserwowano wykonania.
+}
+
+::NAT_01_13_07 Mianownik::Osiem spośród dwunastu osób odpowiadających na ankietę wypróbowało kartę. Co wynika z 8/12? {
+=To udział osób zgłaszających próbę wśród odpowiadających#Nie obejmuje zachowania osób bez odpowiedzi.
+~To udział wszystkich dwudziestu osób z dostępem#Dla tej grupy mamy inne pole i niepełną obserwację.
+~To odsetek poprawy zdrowia#Badano zgłoszenie próby, nie stan zdrowia.
+}
+
+::NAT_01_13_08 Wykonalność::W której sytuacji plan jest gotowy do edukacyjnej próby? {
+=Osoba wybrała krok, wskazała warunek i sposób powrotu do rozmowy#Małe obserwowalne działanie jest oddzielone od efektu klinicznego.
+~Prowadzący wpisał dowolny cel bez konsultacji#Brakuje uzgodnienia i oceny warunków.
+~Napisano, że każdemu ma poprawić się zdrowie#Cel wynikowy bez metody nie jest planem działania.
+}
