@@ -45,7 +45,7 @@ def scan(data: bytes, *, backend: str = "python", executable: Path | None = None
         raise ScanError("too_large")
     if executable is None or not executable.is_file():
         raise NativeScanError("Rust executable unavailable.")
-    if not 0 < timeout <= 60:
+    if type(timeout) not in (int, float) or not 0 < timeout <= 60:
         raise ValueError("Invalid process timeout.")
     try:
         result = subprocess.run([str(executable.resolve()), "--scan-v1"],

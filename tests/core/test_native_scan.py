@@ -59,3 +59,14 @@ def test_timeout_never_silently_falls_back(tmp_path, monkeypatch):
     monkeypatch.setattr(subprocess, "run", run)
     with pytest.raises(NativeScanError, match="timed out"):
         scan(b"x", backend="rust", executable=binary)
+
+
+@pytest.mark.parametrize("timeout", [True, False, None, "1", float("nan"), float("inf"), 0, 61])
+def test_invalid_timeout_is_rejected_before_process(tmp_path, monkeypatch, timeout):
+    binary = tmp_path / "mm-scan"
+    binary.touch()
+    def unexpected(*args, **kwargs):
+        pytest.fail("Invalid timeout must not launch a process")
+    monkeypatch.setattr(subprocess, "run", unexpected)
+    with pytest.raises(ValueError, match="Invalid process timeout"):
+        scan(b"x", backend="rust", executable=binary, timeout=timeout)
