@@ -134,6 +134,12 @@ Ten sam podręcznik może zawierać odsyłacz do normy, komentarz i scenariusz d
 
 **Ćwiczenie na tekście:** wróć do W10 i przygotuj dwie wersje krótkiej notatki. W pierwszej odsyłasz czytelnika do podręcznika jako pomocy. W drugiej chcesz zalecić działanie na podstawie normy. Podkreśl, czego brakuje do uzasadnienia drugiej wersji. Jeśli nie odnajdujesz właściwego aktu i jego zakresu, zakończ: „Zidentyfikowano pomoc dydaktyczną; nie potwierdzono podstawy do zalecenia działania”.
 
+### 5.7. Data promulgacji nie jest datą początku obowiązywania
+
+Końcowe akapity [konstytucji *Sacri Canones*](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html) [8] zawierają dwie odrębne informacje. Akt nosi datę **18 października 1990 r.**; wskazuje **1 października 1991 r.** jako początek obowiązywania przepisów kodeksu. Zestaw to z późniejszym przemówieniem Jana Pawła II z 2001 r. [3]. Przemówienie objaśnia znaczenie kodeksu i przypomina obie daty; nie stanowi aktu, który je ustanowił.
+
+**Zadanie redakcyjne:** w materiale szkoleniowym zdanie „Kodeks wszedł w życie 18 października 1990 r.” zastąp dwoma zdaniami. Pierwsze ma podać, kiedy kodeks promulgowano, drugie, kiedy jego przepisy zaczęły obowiązywać. Wskaż akapit aktu, który potwierdza drugą datę. W odrębnym zdaniu zapisz, dlaczego te daty nie wystarczą do ustalenia aktualnego brzmienia konkretnego kanonu: w tym celu trzeba jeszcze sprawdzić późniejsze zmiany, tak jak w §§5.1–5.3.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 39, 41. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -145,5 +151,6 @@ Ten sam podręcznik może zawierać odsyłacz do normy, komentarz i scenariusz d
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
 7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuł XV](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–626, tekst łaciński promulgacyjny; odczyt 4 XII 2026. Parafrazy własne.
+8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 Do dalszej redakcji: dalsze przykłady zmian CCEO oraz rozróżnienia prawa wspólnego i partykularnego, rozwinięcie scen duszpasterskich, recenzja czternastu pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.
