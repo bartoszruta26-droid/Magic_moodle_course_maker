@@ -1,0 +1,5 @@
+id,fakt_dokumentowany,relacja_lub_brak,dowod_do_uzyskania,kryterium
+E,Dwa dokumenty z różnymi datami,Osoba opisuje trzecią wersję,Uzgodnienie wykazu od właściwego zespołu,Odnotuj źródła oddzielnie bez rozstrzygania
+F,Wykaz nie wymienia dodatkowego produktu,Osoba pamięta jedynie ogólną nazwę,Potwierdzona nazwa od osoby i ocena zespołu,Nie wpisuj dawki ani rozstrzygnięcia klinicznego
+G,Liczba dojazdów 3 i potem 2,Kontrola przesunięta poza okno,Potwierdzony termin i odrębny stan wykonania,Nie utożsamiaj mniejszego obciążenia ze skutecznością
+H,Wpis o wysłaniu wiadomości,Brak potwierdzenia po stronie odbiorcy,Kontakt potwierdzony w uzgodnionym kanale,Nie zamykaj zadania na podstawie wysyłki

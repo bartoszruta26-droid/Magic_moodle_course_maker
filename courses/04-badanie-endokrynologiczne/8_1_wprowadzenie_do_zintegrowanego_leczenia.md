@@ -49,7 +49,28 @@ Alternatywa tekstowa: zacznij od celu osoby i obciążenia planem. Nazwij rozbie
 
 [Karta planu CSV](materialy/8_1_karta_koordynacji.csv). Do zaliczenia ćwiczenia potrzebne jest wskazanie celu w słowach osoby, konkretnego odbiorcy i następnego kroku. Przypadki są fikcyjne, bez danych pacjentów.
 
+## 8.1.6. Przegląd planu: uzgodnienie wykazu i ocena obciążenia to dwa zadania
+
+Wytyczne NICE NG5 opisują uzgodnienie wykazu leków jako odtworzenie rzeczywistej aktualnej listy, porównanie jej z listą w użyciu, wyjaśnienie rozbieżności i przekazanie udokumentowanego wyniku. Uwzględniają również produkty bez recepty i preparaty uzupełniające [3, §1.3]. Przegląd leczenia ma inne pytanie: jak w świetle potrzeb i doświadczeń osoby zespół ocenia korzyści, ryzyko, problemy oraz wykonalność planu [3, §1.4]. Jedno zadanie nie zastępuje drugiego. Poprawnie zebrany wykaz nie dowodzi, że schemat działa albo że można go samodzielnie uprościć. Brytyjskie wytyczne porządkują pracę zespołu; nie przenosimy z nich terminów, ról ani obowiązków prawnych do polskiej placówki.
+
+| Stan na przeglądzie | Co zapisuje uczestnik ćwiczenia | Czego nie rozstrzyga |
+|---|---|---|
+| Pacjent opisuje rutynę inną niż wpis w karcie | Dwa odrębne źródła, moment ich ustalenia i precyzyjnie opisaną różnicę. | Który zapis jest obowiązującym nowym zaleceniem. |
+| Osoba podaje dodatkowy produkt kupowany bez recepty, ale jego nazwa jest niepełna | „Produkt bez recepty według relacji; nazwa do uzgodnienia”, z konkretnym odbiorcą pytania. | Czy produkt jest bezpieczny, czy wchodzi w interakcje i czy należy go odstawić. |
+| Po uzgodnieniu wykazu plan nadal wymaga kilku wizyt w dni pracy | Pytanie do zespołu prowadzącego o możliwość uzgodnienia harmonogramu oraz miarę obciążenia istotną dla osoby. | Z której wizyty lub kontroli można bezpiecznie zrezygnować. |
+
+### 8.1.6.1. Zapis porównywalny po jednym okresie
+
+W ćwiczeniu przyjęto wyłącznie **fikcyjne** dane organizacyjne. W pierwszych 14 dniach osoba potrzebowała trzech odrębnych dojazdów do placówek. W kolejnych 14 dniach dojazdy były dwa, ale jedna konsultacja została przesunięta poza ten okres i nie została jeszcze potwierdzona. Zapis „dojazdy 3 → 2” jest poprawny jako obserwacja. Zapis „plan skuteczniejszy” nie jest: zmieniła się liczba dojazdów, ale nie wiadomo, czy wykonano potrzebną kontrolę. Po uzgodnieniu terminu odnotuj go obok miary obciążenia, nie zamiast niej. Rozróżnij wynik ważny dla osoby, wykonanie uzgodnionego kroku i ewentualny wynik kliniczny interpretowany przez właściwy zespół [1,2].
+
+W rozmowie ujawniają się czasem trzy różne braki: czego osoba **nie pamięta**, czego **nie udokumentowano** i czego **zespół jeszcze nie uzgodnił**. Oznacz każdy oddzielnie. Puste pole w karcie nie powinno być odczytane jako „nie dotyczy”. Gdy dwa zapisy dotyczą różnych okresów, nazwij okres zamiast wygładzać sprzeczność. Prowadzący prosi o neutralne zdanie do przekazania: „W relacji jest A, w dokumencie zapisano B; różnica wymaga uzgodnienia. Nie zmieniano zaleceń”.
+
+### 8.1.6.2. Ćwiczenie z kontrolą wykonania
+
+Wybierz kartę E, F, G lub H. Uzupełnij cztery pola: fakt udokumentowany, informacja z relacji, nierozstrzygnięte pytanie i dowód, po którym da się zamknąć wpis. Jeżeli nie ma podstawy do przypisania odpowiedzialności, zapisz, kogo należy o nią zapytać. Nie wpisuj miernika klinicznego bez planu zespołu. Wszystkie dane w [karcie przeglądu CSV](materialy/8_1_karta_przegladu.csv) są syntetyczne. Alternatywa tekstowa: E to konflikt relacji i dat, F to niepotwierdzona nazwa preparatu, G to spadek liczby dojazdów przy odroczonej kontroli, a H to wpis mówiący o wznowieniu kontaktu bez potwierdzenia po stronie odbiorcy.
+
 ## Piśmiennictwo (Vancouver)
 
 1. National Institute for Health and Care Excellence. Multimorbidity: clinical assessment and management. NG56 [Internet; cyt. 4 gru 2026]. [Zalecenia dotyczące obciążenia i planu](https://www.nice.org.uk/guidance/ng56/chapter/recommendations).
 2. National Institute for Health and Care Excellence. Shared decision making. NG197 [Internet; cyt. 4 gru 2026]. [Omówienie opcji, sprawdzenie zrozumienia i przegląd planu](https://www.nice.org.uk/guidance/NG197/chapter/recommendations).
+3. National Institute for Health and Care Excellence. Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes. NG5 [Internet; cyt. 4 gru 2026]. [Uzgodnienie wykazu i przegląd leków, §§1.3–1.4](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations).
