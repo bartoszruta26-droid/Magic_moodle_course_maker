@@ -218,6 +218,12 @@ Przeczytaj stwierdzenie „rodzina po przeprowadzce zgłosiła się do grupy, wi
 
 **Sprawdzenie rozumienia:** odpowiedź jest poprawna, jeśli odrębnie opisuje obserwowany udział, opiekę oraz przynależność; odróżnia moment czynności od śladu w dokumentacji; nazywa, czego nie wiadomo, i odsyła do właściwego źródła. Nie dodajemy punktów za domysł, nawet gdy brzmi prawdopodobnie. Ćwiczenie można wykonać z dwoma tekstami źródłowymi i bez nagrania.
 
+#### 5.10.4. Sprawdź równoległy kanon bez mieszania kodeksów
+
+Punkt 52 instrukcji z 2004 r. odsyła między innymi do kan. 112 §2 Kodeksu prawa kanonicznego Kościoła łacińskiego (CIC). Żeby wykonać kontrolę wersji, porównaj ten odsyłacz z art. 2 listu apostolskiego *De concordia inter Codices* z 2016 r. [13]. W tym artykule Franciszek nadał całemu kan. 112 CIC nowe brzmienie i dodał paragraf. W §2 po zmianie nadal czytamy, że nawet długotrwałe przyjmowanie sakramentów według rytu innego Kościoła sui iuris nie powoduje samo przez się przypisania do niego. Jest to podstawa kontroli sformułowania w lekcji, nie rozstrzygnięcie każdego możliwego przejścia.
+
+Szukaj w tekście aktu oznaczenia „CIC” przy zmienianym kanonie. Zestaw to z kan. 38 **CCEO**, który odpowiada na inne pytanie: o przypisanie wiernego powierzonego opiece hierarchów lub proboszczów innego Kościoła sui iuris. Z odpowiedzi dwóch kodeksów nie twórz jednego złożonego kanonu. Podpisz każdy odsyłacz skrótem kodeksu, numerem, a gdy potrzeba paragrafem. Jeśli osoba czyta tekst jedynie w przekładzie, powinna sprawdzić, czy przekład jest aktualny i jaki akt stanowi podstawę brzmienia.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–39, 41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -236,5 +242,7 @@ Przeczytaj stwierdzenie „rodzina po przeprowadzce zgłosiła się do grupy, wi
 11. Sala Stampa della Santa Sede. [Biuletyn z 29 VIII 2026, B0678](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2026/08/29.html). Kontrola publikacji informacji prasowej, włoski, odczyt 4 XII 2026.
 
 12. Papieska Rada ds. Duszpasterstwa Migrantów i Podróżujących. [Erga migrantes caritas Christi](https://www.vatican.va/roman_curia/pontifical_councils/migrants/documents/rc_pc_migrants_doc_20040514_erga-migrantes-caritas-christi_en.html). Instrukcja, 3 V 2004, nr 52–55. Wersja angielska; odczyt 4 XII 2026. Wskazania duszpasterskie zestawiono z treścią CCEO; nie są przekładem kodeksu.
+
+13. Franciscus. [De concordia inter Codices](https://www.vatican.va/content/francesco/la/motu_proprio/documents/papa-francesco-motu-proprio_20160531_de-concordia-inter-codices.html). Motu proprio, 31 V 2016, art. 2, zwłaszcza kan. 112 §2 CIC w nowym brzmieniu. Łaciński tekst Stolicy Apostolskiej; odczyt 4 XII 2026.
 
 Do dalszej redakcji: dalsze przykłady zmian CCEO oraz rozróżnienia prawa wspólnego i partykularnego, rozwinięcie scen duszpasterskich, recenzja banku pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.
