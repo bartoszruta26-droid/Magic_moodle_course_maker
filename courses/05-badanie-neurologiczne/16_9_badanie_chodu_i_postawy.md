@@ -1,6 +1,6 @@
 # 16.9. Badanie chodu i postawy
 
-> **Początek wersji roboczej.** Materiał edukacyjny do nadzorowanej stacji lub pracy na opisie. Obejmuje obserwację rozpoczęcia ruchu, zwykłego przejścia, zatrzymania i siadania. Nie jest instrukcją samodzielnych prób po upadku ani kwalifikacją do chodzenia bez pomocy. Kliniczna recenzja, próba w Moodle i rozszerzenie rozdziału pozostają otwarte.
+> **Wersja robocza do rozbudowy i recenzji klinicznej.** Materiał edukacyjny do nadzorowanej stacji lub pracy na opisie. Obejmuje fazy przejścia, warunki prób funkcjonalnych, opis wybranych wzorców i granice trudniejszych prób. Nie jest instrukcją samodzielnych prób po upadku ani kwalifikacją do chodzenia bez pomocy. Kliniczna recenzja, próba w Moodle i rozszerzenie rozdziału pozostają otwarte.
 
 ## 16.9.1. Po co dzielić zwykłe przejście na fazy
 
@@ -191,6 +191,29 @@ flowchart TD
 
 **Ocena (rubryka dydaktyczna 0–4):** obserwacja nazwana bez rozpoznania (1), podana faza i pomoc (1), realne ograniczenie (1), odpowiedni dalszy krok (1). Nawet dobry wynik językowy nie zalicza ćwiczenia, jeżeli propozycja opóźnia pomoc albo naraża osobę poprzez odebranie potrzebnej podpory.
 
+## 16.9.13. Próby bardziej wymagające: kiedy opisać cel, a wykonanie odroczyć
+
+Chód tandemowy, chód na piętach i chód na palcach mają różne cele obserwacyjne. W tandemie zmienia się podstawa i wymaganie kontroli posturalnej. W dwóch pozostałych zadaniach zmienia się wymagany udział ustawienia stopy i czynnej kontroli w obrębie stawu skokowego, a równowaga dalej wpływa na wykonanie. Sam fakt, że osoba nie podjęła zadania, nie identyfikuje uszkodzenia neurologicznego. Pokazy University of Utah są przykładami opisu sposobu badania, a nie pozwoleniem na odtworzenie próby z niezbadaną osobą.¹ ⁴
+
+| Próba lub obserwacja | Na czym polega odrębne pytanie dydaktyczne | Kiedy wynik nie odpowiada na pytanie |
+|---|---|---|
+| Chód tandemowy | Czy zwężenie podstawy zmienia kontrolę ruchu podczas przejścia? Zapisuj również użycie pomocy i etap przerwania. | Nie było bezpiecznego początku lub utrzymanie zwykłego chodu wymagało większej pomocy; rezultat nie jest „ujemny”. |
+| Chód na piętach | Czy w dopuszczonym zadaniu utrzymano wymagane ustawienie stopy i w jakiej fazie nastąpiła zmiana? | Ból, ograniczony zakres, niepełna instrukcja albo potrzeba ochrony przed upadkiem ograniczają próbę. |
+| Chód na palcach | Czy obserwacja dotyczy określonej strony, symetrii, czy kontroli ustawienia i podparcia? | Zadania nie rozpoczęto albo dołączył się nowy ból; nie wyliczaj z tego siły mięśniowej. |
+| Zwykłe przejście przy pomocy | Które fazy można uczciwie opisać w tolerowanym zadaniu? | Prawidłowa obserwacja warunku podstawowego nie przewiduje automatycznie wykonania trzech pozostałych prób. |
+
+**Przypadek J: „skoro przeszedł, niech zrobi wariant”.** Fikcyjna osoba wykonuje kilka kroków z pomocą i chce zakończyć ze względu na zmęczenie. Kursant ma gotową listę prób uzupełniających. **Klucz:** zachowaj zgodę i bezpieczeństwo; opisz to, co faktycznie widać w zwykłym przejściu, a niewykonane warianty odnotuj bez „zera”. Jeśli osoba zgłasza nagłą zmianę inną od zwykłego stanu, zastosuj bramkę bezpieczeństwa z początku lekcji.
+
+**Przypadek K: zdanie nie nadaje się do automatycznego kodowania.** „Nie chodzi na piętach” może opisywać odmowę, odroczenie, nieporównywalną metodę albo obserwowaną trudność w konkretnym zadaniu. Wskaż, której z informacji naprawdę udzielił obserwator. **Klucz:** żadne z tych znaczeń nie wymaga wymuszania próby; popraw notatkę przez wskazanie zakresu i powodu wpisu.
+
+## 16.9.14. Kontrola ustawienia stopy: uniknij rozpoznawania przyczyny z opisu kompensacji
+
+Gdy obserwujesz większe unoszenie kończyny albo nietypowe ustawienie stopy w fazie przenoszenia, odnotuj stronę i moment. Zachowanie może być częścią kompensacji utrudnionego prześwitu stopy, ale nie rozstrzyga mechanizmu. W prospektywnym badaniu Bendszus i współpracowników uczestnicy stanowili grupę skierowaną do specjalistycznej diagnostyki z objawem opadania stopy. Badanie uwzględniało różne miejsca uszkodzenia.¹³ Nie jest to podstawa do zlecania badań każdemu, kto podnosi nogę wyżej albo ma trudność w próbie na piętach.
+
+**Co można dodać do bezpiecznego przekazu:** opis ruchu oraz to, czy zmiana pojawia się stale, czy widziano ją tylko przy danym obuwiu, pomocy i tempie. Jeżeli ból w stawie, świeży uraz, zmęczenie lub inny czynnik uniemożliwia porównanie, odnotuj to bez przypisywania przyczyny. Znana od dawna używana orteza jest elementem warunków, nie „błędem badanego”. Jej zdjęcie wymaga odrębnej zasadności i bezpiecznego protokołu, a nie decyzji kursanta. Dalej ustala się potrzebę odpowiedniej oceny, a nie dobiera leczenie według tytułu nagrania.
+
+**Czytanie krytyczne demonstracji Stanford:** zwróć uwagę, czy prowadzący pokazuje cechę ruchu, używa skrótu opisującego zespół czy proponuje interpretację przyczyny. Własny zapis kursanta ma rozróżniać krótkie kroki od narastania częstotliwości kroków i sam wygląd od rozpoznania. Nie powtarzaj wszystkich potocznych analogii z demonstracji. Bez odtwarzacza porównaj terminologię z opisem na stronie wydawcy i tabelą w § 16.9.9.¹⁴
+
 Bank roboczy: [12 pytań GIFT z informacją zwrotną](question-bank/16_09.gift). Pytania dotyczą interpretacji obserwacji, jednostek i decyzji o bezpieczeństwie; nie zastępują kompetencji klinicznych.
 
 ## Materiały audiowizualne i źródła internetowe
@@ -202,6 +225,9 @@ Bank roboczy: [12 pytań GIFT z informacją zwrotną](question-bank/16_09.gift).
 - [Hemiplegic Gait Demonstration](https://neurologicexam.med.utah.edu/adult/html/gait_abnormal.html#01). Nazwij stronę i etap zadania, nie przenoś nazwy filmu na nową osobę. Wariant tekstowy: pierwszy wiersz tabeli § 16.9.9 i przypadek G.
 - [Parkinsonian Gait Demonstration](https://neurologicexam.med.utah.edu/adult/html/gait_abnormal.html#05). Rozdziel opis początku, zwykłych kroków i manewru. Wariant tekstowy: drugi wiersz tabeli § 16.9.9, bez odtwarzania manewru.
 - [Ataxic Gait Demonstration](https://neurologicexam.med.utah.edu/adult/html/gait_abnormal.html#07). Szerokość podstawy, tor i rytm opisz jako trzy cechy. Wariant tekstowy: ostatni wiersz tabeli i § 16.9.10.
+
+- [Gaits Examination](https://www.youtube.com/watch?v=FFki8FtaByw), Stanford Medicine 25, YouTube. Zweryfikowano tytuł i kanał w oEmbed oraz zgodność adresu z [publikacją Stanford z tekstem wypowiedzi](https://stanfordmedicine25.stanford.edu/the25/gait.html), 4.12.2026. Didaktyczny materiał USA; angielski tekst wydawcy, niezweryfikowana cała ścieżka audio, odtwarzanie i napisy w odtwarzaczu. Zadanie i polski odpowiednik: § 16.9.14. Nie zalicza się automatycznie do recenzji klinicznej ani nie jest normą bezpieczeństwa; nie kopiowano filmu.¹⁴
+- [Heel and Toe Walking](https://neurologicexam.med.utah.edu/adult/html/gait_normal.html#03) i [Tandem Gait](https://neurologicexam.med.utah.edu/adult/html/gait_normal.html#04), University of Utah, dwie odrębne sekcje z opisem EN.⁴ Zadanie: wskaż różnicę między celem prób na piętach lub palcach a celami próby tandemowej. Zamiast wykonywania prób użyj polskiej tabeli w § 16.9.13. Nie potwierdzono odtwarzania i napisów; linki do wydawcy, bez kopiowania.
 
 ## Bibliografia
 
@@ -217,3 +243,5 @@ Bank roboczy: [12 pytań GIFT z informacją zwrotną](question-bank/16_09.gift).
 10. Hausdorff JM, Rios DA, Edelberg HK. Gait variability and fall risk in community-living older adults: a 1-year prospective study. Arch Phys Med Rehabil. 2001;82(8):1050–1056. [PubMed](https://pubmed.ncbi.nlm.nih.gov/11494184/). Badanie ilościowe grupy, nie algorytm indywidualnej prognozy.
 11. World Health Organization. International Classification of Functioning, Disability and Health: ICF. Geneva: WHO; 2001 [cyt. 2026 gru 4]. [WHO, komponent aktywności i uczestniczenia](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=131).
 12. World Health Organization. ICF Checklist. Rev. September 2003 [Internet; cyt. 2026 gru 4]. [WHO, czynniki środowiskowe, s. 7](https://www.who.int/docs/default-source/classification/icf/icfchecklist.pdf#page=7).
+13. Bendszus M, Wessig C, Reiners K, Bartsch AJ, Solymosi L, Koltzenburg M. MR imaging in the differential diagnosis of neurogenic foot drop. AJNR Am J Neuroradiol. 2003;24(7):1283–1289. [PubMed](https://pubmed.ncbi.nlm.nih.gov/12917113/). Badanie specjalistycznej grupy, bez ekstrapolacji do przesiewu.
+14. Stanford Medicine 25. Gait Abnormalities; Gaits Examination [Internet; cyt. 2026 gru 4]. [Publikacja i tekst wystąpienia](https://stanfordmedicine25.stanford.edu/the25/gait.html), [YouTube](https://www.youtube.com/watch?v=FFki8FtaByw). Przykłady dydaktyczne, bez traktowania ich jako samodzielnych kryteriów diagnostycznych.
