@@ -1,33 +1,35 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-04T05:30Z",
+  "lastUpdatedUtc": "2026-12-04T06:30Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "6d22f113b21e5b69697c3c9bcb2a2b1dd208bc91",
+  "verifiedContentHead": "f812bcd0848124353d1fc1c7feebe400becb2da6",
   "run": {
     "mode": "NATIVE",
-    "autopilotVersion": "0.39.9-1",
+    "autopilotVersion": "0.39.9-2",
     "budgetMinutes": 30,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "608f9ca6a4f81ef214ffa84797adabb30853044f",
+    "baseline": "42883cdbc8c18ef76edab752e4985dc3e07c66d5",
     "baselineCi": "5/5 success",
-    "mediaMetadataVerifiedNew": 8,
+    "mediaMetadataVerifiedNew": 6,
     "lessonMedia": {
       "2.2": 10,
       "2.3": 10,
-      "2.4": 4
+      "2.4": 10,
+      "2.5": 0
     },
     "mediaPlayback": {
       "1038667317": "public Vimeo; first ~5.5 seconds progressed, English auto-caption track and timestamped transcript present; no full audio or syncing review; Spanish caption variant not counted",
-      "Mx7ctFxU1n8": "0:00 after play in previous run; use text, do not repeat under identical conditions"
+      "Mx7ctFxU1n8": "0:00 after play in previous run; use text, do not repeat under identical conditions",
+      "pczc1sOgxMM": "Public YouTube video title, channel and 1:21 duration verified. After intentional start remained at 0:00, readyState 0; player signals captions unavailable in this attempt. Do not retry under identical conditions."
     },
-    "giftValidatedNew": 16,
-    "giftValidatedBankTotal": 90,
+    "giftValidatedNew": 4,
+    "giftValidatedBankTotal": 94,
     "htmlValidatedLessons": [
-      "2.3",
-      "2.4"
+      "2.4",
+      "2.5"
     ],
     "moodleImport": "not run",
     "quality": {
@@ -40,48 +42,66 @@
         "references": 35
       },
       "2.4": {
-        "chars": 64554,
+        "chars": 75565,
+        "beforeBibliography": 65019,
         "tables": 11,
         "mermaid": 3,
-        "svg": 1,
-        "gift": 16,
+        "svg": 5,
+        "gift": 20,
         "references": 40,
-        "cases": 10
+        "cases": 10,
+        "videos": 10,
+        "mediaUnique": "9 YouTube / 1 Vimeo, no double-count of Spanish caption variant"
+      },
+      "2.5": {
+        "chars": 15319,
+        "tables": 3,
+        "mermaid": 1,
+        "svg": 0,
+        "gift": 0,
+        "references": 12,
+        "videos": 0,
+        "state": "partial starter unit"
       }
     },
     "contentCi": [
       [
-        "Core tests",
+        "gift",
         "in_progress",
         null
       ],
       [
-        "Build Python package",
-        "completed",
-        "success"
+        "test",
+        "in_progress",
+        null
       ],
       [
-        "Validate GIFT question bank",
-        "completed",
-        "success"
+        "build",
+        "in_progress",
+        null
       ],
       [
-        "Lint YAML files",
-        "completed",
-        "success"
+        "validate",
+        "in_progress",
+        null
       ],
       [
-        "Validate course repository",
-        "completed",
-        "success"
+        "yaml",
+        "in_progress",
+        null
       ]
     ]
   },
   "next": [
     {
+      "id": "KAT-02-05-TEXT",
+      "state": "READY",
+      "work": "Wersja robocza 2.5 ma mapę, warsztat chrztu i różnicę 1992/1997/2005. Rozbuduj osobne pracownie dla czterech części, autonomiczne przypadki, autorskie SVG, GIFT oraz nowe niepowielone multimedia, zachowując standard i oficjalne źródła."
+    },
+    {
       "id": "KAT-02-04-MEDIA-REVIEW",
       "state": "READY",
-      "work": "2.4: 4 nowe odrębne filmy, w tym 1 Vimeo z krótką kontrolą. Dobierz kolejne 6 wartościowych materiałów: historia i recepcja Soboru Watykańskiego II, sobory partykularne, porównanie Wschodu katolickiego i synodów lokalnych, możliwie różne instytucje, bez tłumaczeń tych samych filmów. Uzupełnij autorskie SVG w rzeczywistych lukach; nie wchodź ponad 40 pozycji bibliograficznych bez audytu."
+      "work": "2.4: 10 odrębnych filmów i 5 SVG. Nie powtarzaj dodawania materiałów ani wariantu ES. Odtwarzanie i napisy dla niezweryfikowanych pozycji w innych warunkach, następnie niezależna recenzja i Moodle; zachowaj 40 pozycji bibliografii."
     },
     {
       "id": "KAT-02-03-MEDIA-PLAYBACK",
@@ -96,7 +116,7 @@
     {
       "id": "KAT-122-MOODLE",
       "state": "WAITING_FOR_TEST_INSTANCE",
-      "work": "Lokalny parser sprawdził cały bank 90 pytań; potrzebny autoryzowany Moodle, niezależna recenzja i render Mermaid. Nie utożsamiać Markdown/HTML z próbą Moodle."
+      "work": "Lokalny parser sprawdził cały bank 94 pytań; potrzebny autoryzowany Moodle, niezależna recenzja i render Mermaid."
     },
     {
       "id": "KAT-01-12-MEDIA",
@@ -110,17 +130,12 @@
     }
   ],
   "commits": [
-    "c27f22d8ad03c1d5563d165241ce7e6fadb58d5f",
-    "50f7017a5047529907c5815fa09ecd67dcbbfa88",
-    "8ff1846dba68d5b93e1355876ce4af42125c441b",
-    "5e861580a0d62f0a6945901d7e4dc9f565bdb802",
-    "e61d390024f60480c7cf5baaa60b0ef969cbf31e",
-    "8758b623ef66a05d5f7a310729ad192592dc4096",
-    "7df44295f326d48c480c44a730f071e267dfd0a5",
-    "4678f2e306591964f0dbcb21cfa08dfe64ca7e3c",
-    "bf3ae97fdb1333103f50ddb7eae8e72ba2a6ab6e",
-    "4856bdcdf5486262cdd4b236650f8a830b25bb96",
-    "6d22f113b21e5b69697c3c9bcb2a2b1dd208bc91"
+    "5bf579564c99031d35df70e279752645ba8c614f",
+    "486bec58da76f97cfc33d622ae342bd84036a871",
+    "0d25f10d5a2e99e5b7608fc41a67096e1ee3b882",
+    "4463424793723b2f6bf51de03d27233d3f579e46",
+    "f3a6551258269a1441c008df6e0eb67a99560f19",
+    "f812bcd0848124353d1fc1c7feebe400becb2da6"
   ],
   "references": [
     "course.md",
@@ -137,8 +152,8 @@
     "courses/kurs-katechetyczny/assets/02_02_justyn_katechizm_emaus.svg": "6f464cb96b73804d72b188ec8215a9fd0d51245c",
     "courses/kurs-katechetyczny/assets/02_02_trzy_kroki_scenariusza.svg": "b93639d426cd3444f58f416481b033c6f3f7d5d3",
     "courses/kurs-katechetyczny/audit/01_08_01_10_audyt.md": "734c0975f1957988781d3c0cb48f5b82d67c1b89",
-    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "5175fad2a5c218f926351b92dfb0712f06a84f73",
-    "courses/kurs-katechetyczny/course.md": "eaa88dbeacefd48bf39ed236b87aab610c9feed0",
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "844396cdedf177c5a6db54c8f8d7c5edbd27a090",
+    "courses/kurs-katechetyczny/course.md": "0a197e9e2c00845bed5bd6591641e8578f2bfd04",
     "courses/kurs-katechetyczny/01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md": "8a9be13611ba38940d234ad65d782bb5e776f833",
     "courses/kurs-katechetyczny/assets/01_12_test_zmiany_kontaktu.svg": "2e597998969792af5e62a003134b24995f440c74",
     "courses/kurs-katechetyczny/assets/02_02_karta_porownania_kanonu.csv": "f1b1f9e0ddb28f8f61fc26334be610016f0e13f0",
@@ -147,10 +162,15 @@
     "courses/kurs-katechetyczny/question-bank/02_03.gift": "42375be3f602f669f7a24a93b50b3cf2cc0804c8",
     "courses/kurs-katechetyczny/assets/02_03_trzy_warstwy_notatki.svg": "60d61577a5b82d7ffb077023fca07ce9217afcca",
     "courses/kurs-katechetyczny/assets/02_03_karta_atrybucji.csv": "139c5c170f925a030522337c539d6c3d90540b26",
-    "courses/kurs-katechetyczny/02_04_sobory_powszechne_oraz_dokumenty_synodalne.md": "e187c1963c5b922b0b7b2de1c7df808bf62f6303",
+    "courses/kurs-katechetyczny/02_04_sobory_powszechne_oraz_dokumenty_synodalne.md": "2717d92c55dd9c1dcbf7aaad63780df2c3217678",
     "courses/kurs-katechetyczny/assets/02_04_karta_pochodzenia_aktu.csv": "393585d191080fb2bee0915c66d16d13eb496681",
     "courses/kurs-katechetyczny/assets/02_04_dwie_sciezki_odczytu.svg": "d73fa91fd83530ba15b19cc0f4a2d190f77ca4c0",
-    "courses/kurs-katechetyczny/question-bank/02_04.gift": "3c6a311266e657f06906770dad0fc1ff04067ce1"
+    "courses/kurs-katechetyczny/question-bank/02_04.gift": "57aa5910b640b5bd67edd789a02c4058d445759c",
+    "courses/kurs-katechetyczny/assets/02_04_cztery_daty_soboru.svg": "f275a80a18e54a983d02688c0938b368497f4ca2",
+    "courses/kurs-katechetyczny/assets/02_04_akt_i_recepcja.svg": "ab8bf3b965535b73c7445424a64eebab0736a6ea",
+    "courses/kurs-katechetyczny/assets/02_04_wroclaw_etapy_dokumentu.svg": "7001fc04fe31e81ba516d8805bbff089ab27a5f5",
+    "courses/kurs-katechetyczny/assets/02_04_ukgk_slady_dekretu.svg": "d0f69b530556d8dbf9ba68e5036150463709d344",
+    "courses/kurs-katechetyczny/02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md": "05f17a05896d68e1723e744265341f8cebef8c20"
   },
-  "operationKey": "KAT-20261204-0530"
+  "operationKey": "KAT-20261204-0630"
 }
