@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="420" viewBox="0 0 1040 420" role="img" aria-labelledby="title description">
+  <title id="title">Trzy warstwy notatki katechetycznej</title>
+  <desc id="description">Oddziel nauczanie i numer źródła, właściwą normę i jej adresata oraz autorskie ćwiczenie. Gdy nie ustalono podstawy, opisz lukę bez przypisywania dodatkowej rangi.</desc>
+  <rect x="1" y="1" width="1038" height="418" rx="22" fill="#f3f6fa" stroke="#a9bfce" stroke-width="2"/>
+  <g font-family="DejaVu Sans,sans-serif" fill="#14283f">
+    <text x="44" y="61" font-size="32" font-weight="700">Trzy warstwy notatki katechetycznej</text>
+    <text x="44" y="101" font-size="18">Przypisz każdą informację do jej rzeczywistego autora i adresata.</text>
+    <g fill="#fff" stroke="#284a6c" stroke-width="2">
+      <rect x="44" y="134" width="300" height="183" rx="16"/>
+      <rect x="370" y="134" width="300" height="183" rx="16"/>
+      <rect x="696" y="134" width="300" height="183" rx="16"/>
+    </g>
+    <g font-size="24" font-weight="700">
+      <text x="65" y="178">1. Nauczanie</text>
+      <text x="391" y="178">2. Właściwa norma</text>
+      <text x="717" y="178">3. Własne ćwiczenie</text>
+    </g>
+    <g font-size="18">
+      <text x="65" y="219">Co mówi źródło?</text><text x="65" y="250">Numer punktu i rodzaj aktu.</text><text x="65" y="281">Cytat osobno od parafrazy.</text>
+      <text x="391" y="219">Kto stanowi i dla kogo?</text><text x="391" y="250">Miejsce, rola, czas.</text><text x="391" y="281">Powszechne czy lokalne?</text>
+      <text x="717" y="219">Kto stworzył przykład?</text><text x="717" y="250">Podpisz jako opracowanie.</text><text x="717" y="281">Zachowaj treść źródła.</text>
+    </g>
+    <rect x="44" y="339" width="952" height="51" rx="13" fill="#fff2dc" stroke="#815204" stroke-width="2"/>
+    <text x="65" y="372" font-size="19" font-weight="700" fill="#563300">Brak dowodu? Nazwij, czego nie ustalono. Nie dopisuj rangi.</text>
+  </g>
+</svg>

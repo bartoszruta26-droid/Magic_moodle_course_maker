@@ -262,6 +262,12 @@ W polskiej publikacji *Catechesi tradendae* Jan Paweł II w nr 30–31 zakreśla
 
 Ćwiczenie prowadzą dwa zespoły. Pierwszy wybiera krótką notę tekstową dla osoby bez podstaw kanonicznych. Drugi tworzy kartę dla prowadzącego z punktami do sprawdzenia. Obie wersje wykorzystują tę samą tezę źródłową, lecz inaczej ją objaśniają. Zespół porównujący ma wykazać, że różnica długości, języka lub sposobu dostępu nie zmienia autora ani statusu tezy. Dla źródła tekstowego przygotuj odczyt z zachowaniem numeru punktu, a dla ilustracji uczciwie zaznacz, że jest autorską pomocą dydaktyczną, nawet jeśli powstała na podstawie oficjalnego dokumentu.
 
+![Trzy warstwy notatki katechetycznej: nauczanie, właściwa norma i własne ćwiczenie.](assets/02_03_trzy_warstwy_notatki.svg)
+
+**Opis planszy:** pod pierwszą etykietą zapisuje się punkt źródła i rodzaj nauczania; pod drugą właściwy organ, miejsce, czas i adresata normy; pod trzecią imię autora propozycji lub podpis zespołu. Nieustalone pole zostaje jawnie oznaczone. Najważniejsza umiejętność to przesunięcie zdania do właściwej rubryki bez zmieniania jego treści.
+
+**Karta ćwiczeń:** [pobierz sześć fikcyjnych rekordów CSV](assets/02_03_karta_atrybucji.csv). Każdy zespół losuje dwa, wskazuje jedną rzecz, którą da się już powiedzieć, i jedną, której wniosek wciąż nie obejmuje. W wierszu A sprawdź relację źródła do fragmentu, zanim napiszesz: „to prawda powszechna”. W C nie podawaj wymyślonej daty zatwierdzenia. W E nie stosuj cudzego przekładu jako pewnego brzmienia, a w F wyjaśnij różnicę między decyzją o towarzyszeniu i dogmatem. Karta jest przykładem, nie formularzem rozpoznania stanu duchowego.
+
 ### 14.2. Korekta po wzajemnym sprawdzeniu
 
 Każdy zespół czyta jedno zdanie z cudzej karty i próbuje odnaleźć je w podanym źródle. Gdy nie może, zespół odpowiada, czy zdanie jest prawdziwym cytatem, poprawną parafrazą, wnioskiem z zestawienia dwóch źródeł czy hipotezą. Jeżeli wersje w językach różnią się terminem ważnym dla rozwiązania, nazwij różnicę i sprawdź wersję promulgowaną lub inną podstawę wymaganą w tym kontekście. Unikaj ślepego sklejenia polskiego przekładu z inną numeracją. Pokaż ograniczenie, np. „Znalazłam komunikat i przekład, nie ustaliłam oryginału tego jednego sformułowania”, zamiast traktować lukę jako porażkę uczestnika.
