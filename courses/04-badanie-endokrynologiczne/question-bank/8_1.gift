@@ -1,0 +1,29 @@
+::ENDO_08_01_01 Uzgodnienie::Który wynik oznacza, że zakończono uzgodnienie wykazu? {
+=Porównano aktualne źródła, wyjaśniono rozbieżności i przekazano udokumentowaną listę#Uzgodnienie obejmuje wyjaśnienie i potwierdzony przekaz.
+~Znaleziono najnowszy wydruk bez sprawdzenia jego treści#Data wydruku nie rozstrzyga rozbieżności.
+~Zespół ustalił termin rozmowy#Termin nie oznacza, że czynność zakończono.
+}
+
+::ENDO_08_01_02 Przegląd::Czym różni się przegląd leczenia od sprawdzenia wykazu? {
+=Dotyczy także korzyści, problemów i wykonalności planu w świetle potrzeb osoby#Sama zgodność wpisów nie zastępuje oceny planu przez właściwy zespół.
+~Wymaga jedynie porównania dat dwóch dokumentów#Daty nie mówią, czy plan odpowiada potrzebom osoby.
+~Polega na wybraniu najkrótszej listy#Liczba pozycji nie rozstrzyga bezpieczeństwa ani skuteczności.
+}
+
+::ENDO_08_01_03 Obciążenie::Odnotowano mniej dojazdów, ale jedna konsultacja została przesunięta poza okres obserwacji. Co można potwierdzić? {
+=Mniej dojazdów w danym okresie, stan konsultacji nadal otwarty#Miara obciążenia i wykonanie kontroli to różne informacje.
+~Cały plan jest klinicznie skuteczniejszy#Same dojazdy nie mierzą efektu klinicznego.
+~Konsultacja stała się zbędna#Przesunięcie terminu nie rozstrzyga potrzeby konsultacji.
+}
+
+::ENDO_08_01_04 Brak danych::Jak opisać dodatkowy preparat, którego pełnej nazwy osoba nie pamięta? {
+=Zgłoszony według relacji, nazwa do uzgodnienia z właściwym odbiorcą#Zapis zachowuje informację i granicę pewności.
+~Wpisać najbardziej prawdopodobną nazwę jako potwierdzoną#Przypuszczenie nie zastępuje potwierdzenia.
+~Oznaczyć brak dodatkowych preparatów#Osoba zgłosiła preparat, choć brakuje dokładnej nazwy.
+}
+
+::ENDO_08_01_05 Zamknięcie::Wysłano informację do członka zespołu. Co pozwala oznaczyć przekaz jako potwierdzony? {
+=Potwierdzenie odbioru lub przejęcia zadania w ustalonym kanale#Wysłanie mówi o nadawcy, potwierdzenie o stronie odbiorcy.
+~Sam wpis nadawcy, że próbował wysłać wiadomość#Próba nie potwierdza przejęcia.
+~Upływ dnia od wysłania niezależnie od odpowiedzi#Upływ czasu nie daje dowodu odbioru.
+}
