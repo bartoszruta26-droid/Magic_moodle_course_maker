@@ -1,0 +1,6 @@
+format_version: "1.0"
+status: source-only
+outline: course.md
+shortname_prefix: MM-PILOT-NEURO
+output: external-build-directory
+requires_review: true

@@ -1,0 +1,6 @@
+id: 1
+name: "Wprowadzenie"
+modules:
+  - type: page
+    ref: page.md
+    name: "Wprowadzenie"

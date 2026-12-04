@@ -213,6 +213,9 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
     payload = _course_payload(course, category_id)
     activities: list[dict[str, Any]] = []
     warnings: list[str] = []
+    preparation_status = course.metadata.get("metadata", {}).get("preparation_status")
+    if preparation_status in {"template", "incomplete"}:
+        warnings.append("Kurs jest szablonem lub nieukończonym szkicem; wymaga przeglądu przed publikacją.")
     if course.metadata.get("metadata", {}).get("source_format") == "markdown-outline":
         report_path = course.root / "import-report.json"
         try:

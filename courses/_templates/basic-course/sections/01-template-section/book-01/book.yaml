@@ -1,0 +1,9 @@
+book:
+  name: Przykładowa książka
+  numbering: 1
+  chapters:
+    - title: Wprowadzenie
+      source_id: template-01
+      content_file: chapters/01-introduction.md
+      subchapter: false
+      hidden: false

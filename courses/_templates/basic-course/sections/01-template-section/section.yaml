@@ -1,0 +1,6 @@
+id: 1
+name: Moduł przykładowy
+modules:
+  - type: book
+    ref: book-01
+    name: Przykładowa książka

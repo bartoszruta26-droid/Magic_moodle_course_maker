@@ -1,0 +1,18 @@
+id: 1
+name: "Wprowadzenie"
+modules:
+  - type: page
+    ref: page-01-czym-jest-prawda.md
+    name: "Czym jest prawda?"
+  - type: page
+    ref: page-02-prawo-naturalne.md
+    name: "Prawo naturalne"
+  - type: label
+    ref: label-01.md
+    name: "Informacja"
+  - type: book
+    ref: book-01
+    name: "Podręcznik"
+  - type: assignment
+    ref: assignment-01
+    name: "Zadanie"

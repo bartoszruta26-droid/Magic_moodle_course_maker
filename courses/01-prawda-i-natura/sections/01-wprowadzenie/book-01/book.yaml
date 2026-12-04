@@ -1,0 +1,10 @@
+book:
+  name: Podręcznik
+  numbering: 1
+  chapters:
+    - title: Rozdział 1
+      content_file: chapters/01-chapter.md
+      subchapter: false
+    - title: Rozdział 2
+      content_file: chapters/02-chapter.md
+      subchapter: false

@@ -1,0 +1,6 @@
+id: 0
+name: "Ogłoszenia"
+modules:
+  - type: page
+    ref: page.md
+    name: "Ogłoszenia"
