@@ -64,7 +64,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 1.12. Ochrona godności i wolności uczestnika katechezy
 - Plik: `01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md`
-- Status: wersja robocza, 71179 znaków, 31 zagadnień, 3 bloki Mermaid i 5 odsyłaczy SVG; rejestr unikatowych adresów: 7 YouTube, 5 Vimeo. 03.12.2026 dodano kartę zgłoszeń, cztery próby dostępności i obiegu oraz polski materiał o dostępie do wsparcia z wariantem tekstowym. 12 pytań sytuacyjnych z kluczem. Zapis zweryfikowany; pełna recenzja treści, odtwarzanie, napisy, licencje i Moodle pozostają otwarte. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md) [12 pytań GIFT](question-bank/01_12.gift). Dodano kartę dostępności filmu i zadania bez odtwarzacza.
+- Status: wersja robocza, 75 144 znaki, 31 zagadnień, 3 bloki Mermaid i 6 odsyłaczy SVG; 7 adresów YouTube i 5 Vimeo. Dodano sprawdzenie pełnej wersji, skrótu i materiałów po zmianie kontaktu zgodnie z kontekstem art. 22b–22c, nową planszę i potwierdzono start oraz angielską transkrypcję jednego materiału Vimeo. Reszta odtwarzania i pełny audyt niepotwierdzone. [Materiał](01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md) [12 pytań GIFT](question-bank/01_12.gift). Moodle otwarte.
 
 ### Rozdział 2. Źródła wiary i hierarchia autorytetów
 - Plik: `02_00_zrodla_wiary_i_hierarchia_autorytetow.md`
@@ -76,7 +76,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
-- Status: wersja robocza, 63 472 znaki, 12 tabel, 3 Mermaid, 5 SVG, 34 źródła i 20 pytań GIFT. Warsztaty Ireneusz–Nicea oraz Justyn–Katechizm; autorska karta przygotowania scenariusza; audiencja Leona XIV z równoważnym zadaniem po polsku. Cztery bezpośrednie nagrania z potwierdzonymi tytułami i kanałami, poniżej celu 10. Pełna recenzja, odtwarzanie, napisy i Moodle otwarte. [GIFT](question-bank/02_02.gift). [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md)
+- Status: wersja robocza, 72 708 znaków, 14 tabel, 3 Mermaid, 5 SVG, 40 źródeł i 20 pytań GIFT. Dodano porównanie trzech audiencji z wariantami po polsku i warsztat kanonu Atanazy–KKK z kartą CSV. Sześć konkretnych filmów YouTube z potwierdzonymi metadanymi, poniżej celu 10. Pełna recenzja, odtwarzanie, napisy i Moodle otwarte. [GIFT](question-bank/02_02.gift) · [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md) · [Karta ćwiczeń CSV](assets/02_02_karta_porownania_kanonu.csv).
 
 #### 2.3. Magisterium Kościoła katolickiego
 - Plik: `02_03_magisterium_kosciola_katolickiego.md`

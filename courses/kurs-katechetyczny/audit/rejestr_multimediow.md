@@ -42,3 +42,12 @@ Dwa nowo dodane bezpośrednie filmy; dwa wcześniejsze ponownie potwierdzone met
 | KAT-01-08-10-HIST | [Kontrola odziedziczonych linków](01_08_01_10_audyt.md#kontrola-wybranych-odziedziczonych-adresów-4-grudnia-2026-r) | Łącznie cztery unikatowe adresy sprawdzone przez oEmbed, w tym UPJPII. Trzech pozostałych nie przywrócono do zestawu dydaktycznego. Nie dublować singapurskiego nagrania z trzech wcześniejszych list. |
 
 Nie potwierdzono licencji na ponowne użycie nagrań. Niczego nie kopiowano ani nie wgrywano z tych filmów.
+
+### Kontrola cyklu 02:30 czasu polskiego, 4 grudnia 2026 r.
+
+| ID i lekcja | Materiał | Zweryfikowany zakres |
+|---|---|---|
+| KAT-01-12-M-KCS | [Sarah Blakemore: wersja standardów przyjazna dzieciom](https://vimeo.com/811698885) · Keeping Children Safe, Vimeo | oEmbed: 2:59. Rzeczywisty start odtwarzania i postęp w początkowym fragmencie; przycisk CC zmienił stan, panel transkrypcji pokazał tekst EN z minutami. Bez pełnej kontroli ścieżki i synchronizacji napisów. Vimeo oznacza CC BY-NC-ND, bez potwierdzenia wersji. Brak kopiowania i osadzenia. [Tekst wydawcy, EN](https://www.keepingchildrensafe.global/wp-content/uploads/2023/11/KCS_HeartoftheSystem2023_Summary_EN-06072023-I.pdf#page=6) oraz polska karta ćwiczenia w lekcji; nie liczyć jako nowego filmu. |
+| KAT-01-12-A06 | [Test zmiany kontaktu](../assets/01_12_test_zmiany_kontaktu.svg) | Autorski SVG z równoważnym tekstem, wyrenderowany w Inkscape. Nie zawiera danych dziecka ani rzeczywistych adresów kontaktowych. |
+| KAT-02-02-M05 / M06 | [Audiencja 21 stycznia](https://www.youtube.com/watch?v=p2eg8Z9-v2k) i [audiencja 4 lutego](https://www.youtube.com/watch?v=sVh_k4D4ECU), Vatican News | Dwie odrębne publikacje. Odczyt tytułów i wydawcy z oEmbed; bez potwierdzenia odtwarzania, napisów, języka ścieżki i licencji. Polskie teksty Stolicy Apostolskiej podano w § 16 jako równoważne dla zadań, nie jako pełne transkrypcje wydarzeń. |
+| KAT-02-02-CSV01 | [Karta porównania kanonu](../assets/02_02_karta_porownania_kanonu.csv) | Sześć autorskich wierszy zestawia dwa źródła i granice wnioskowania. Nie jest nagraniem. |
