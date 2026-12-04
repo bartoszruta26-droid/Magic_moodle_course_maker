@@ -109,3 +109,53 @@ def test_import_explains_file_blocking_destination_without_clobbering(tmp_path, 
     with pytest.raises(MarkdownImportError, match="nie jest katalogiem"):
         import_markdown_course(source, destination)
     assert occupied.read_bytes() == b"keep this existing object\n"
+
+
+def test_outline_ignores_example_headings_and_keeps_real_modules(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "# Demo\n\n## Moduł 1. Pierwszy\n\n"
+        "```markdown\n## Moduł 9. Przykład\n### 9.1. Tylko kod\n"
+        "``` not-a-closing-fence\n### 9.2. Nadal kod\n```\n\n"
+        "### 1.1. Rzeczywisty temat\n\n"
+        "    ## Moduł 8. Wcięty przykład\n    ### 8.1. Przykład\n\n"
+        "## Moduł 2. Drugi\n\n### 2.1. Drugi temat\n",
+        encoding="utf-8",
+    )
+    outline = parse_outline(source)
+    assert [(m.number, [t.number for t in m.topics]) for m in outline] == [
+        (1, ["1.1"]), (2, ["2.1"])
+    ]
+
+
+def test_book_does_not_split_or_copy_links_from_unclosed_code_examples(tmp_path):
+    source = _source_tree(tmp_path)
+    (source.parent / "example.csv").write_text("only shown in code\n", encoding="utf-8")
+    (source.parent / "real.csv").write_text("actual resource\n", encoding="utf-8")
+    markdown = (
+        "# Temat\n\n```markdown\n``` not-a-closing-fence\n"
+        "## Przykład w kodzie\n[przykład](example.csv)\n```\n\n"
+        "    [wcięty przykład](example.csv)\n\n"
+        "## C# i przykłady ###\n[pobierz](real.csv)\n"
+    )
+    chapters = split_markdown_chapters(markdown, "Temat")
+    assert [chapter[0] for chapter in chapters] == ["Temat", "C# i przykłady"]
+    assert "".join(chapter[1] for chapter in chapters) == markdown
+
+    (source.parent / "1_1_anatomia.md").write_text(markdown, encoding="utf-8")
+    report = import_markdown_course(source, tmp_path / "converted")
+    copied = report["activities"][0]["assets"]["copied"]
+    assert [asset["source"] for asset in copied] == ["real.csv"]
+    activity = load_course(tmp_path / "converted").sections[0].activities[0]
+    contents = "\n".join(activity.content.values())
+    assert contents.count("(example.csv)") == 2
+    assert "(assets/real.csv)" in contents
+
+
+def test_chapter_offsets_preserve_crlf_and_unicode_separators():
+    source = "# Wstęp\r\nA\u2028B\r\n\r\n## Dalszy temat\r\nTreść\r\n"
+    result = split_markdown_chapters(source, "Temat")
+    assert result == [
+        ("Temat", "# Wstęp\r\nA\u2028B\r\n\r\n", False),
+        ("Dalszy temat", "## Dalszy temat\r\nTreść\r\n", True),
+    ]

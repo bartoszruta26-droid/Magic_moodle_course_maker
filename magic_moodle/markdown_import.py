@@ -6,10 +6,12 @@ import os
 import re
 import shutil
 import unicodedata
+from collections.abc import Iterator
 from dataclasses import dataclass
 from pathlib import Path
 
 import yaml
+from markdown_it import MarkdownIt
 
 
 MODULE_RE = re.compile(r"^##\s+Moduł\s+(\d+)\.\s*(.+?)\s*$", re.IGNORECASE)
@@ -52,14 +54,34 @@ def _read_source(path: Path) -> str:
         raise MarkdownImportError(f"Nie można odczytać {path}: {exc}") from exc
 
 
+def _source_lines(text: str) -> list[str]:
+    """Match the parser's CR/LF line map without splitting on Unicode separators."""
+    return re.split(r"(?<=\n)|(?<=\r)(?!\n)", text)
+
+
+def _top_level_atx_headings(markdown_text: str) -> Iterator[tuple[int, str, str]]:
+    """Yield (source line, marker, title) for real top-level ATX headings."""
+    tokens = MarkdownIt("commonmark").parse(markdown_text)
+    for index, token in enumerate(tokens):
+        if (
+            token.type == "heading_open"
+            and token.level == 0
+            and token.markup.startswith("#")
+            and token.map is not None
+        ):
+            yield token.map[0], token.markup, tokens[index + 1].content
+
+
 def parse_outline(source: Path) -> tuple[Module, ...]:
     """Odczytuje wyłącznie jawne nagłówki modułów i tematów z course.md."""
     outline = _read_source(source)
     modules: list[dict] = []
     current_module: dict | None = None
 
-    for line in outline.splitlines():
-        module_match = MODULE_RE.match(line.strip())
+    outline_lines = _source_lines(outline)
+    for index, marker, _ in _top_level_atx_headings(outline):
+        line = outline_lines[index].strip()
+        module_match = MODULE_RE.match(line) if marker == "##" else None
         if module_match:
             current_module = {
                 "number": int(module_match.group(1)),
@@ -69,7 +91,7 @@ def parse_outline(source: Path) -> tuple[Module, ...]:
             modules.append(current_module)
             continue
 
-        topic_match = TOPIC_RE.match(line.strip())
+        topic_match = TOPIC_RE.match(line) if marker == "###" else None
         if topic_match and current_module is not None:
             module_number = int(topic_match.group(1))
             if module_number != current_module["number"]:
@@ -123,26 +145,12 @@ def split_markdown_chapters(markdown_text: str, root_title: str) -> list[tuple[s
     semantyczną wewnątrz podrozdziału. Fragmenty są zapisywane bez przepisywania
     treści; ich konkatenacja jest identyczna z wejściem.
     """
-    lines = markdown_text.splitlines(keepends=True)
-    boundaries: list[tuple[int, str]] = []
-    fence_char: str | None = None
-    fence_length = 0
-    for index, line in enumerate(lines):
-        stripped = line.lstrip()
-        fence_match = re.match(r"^(`{3,}|~{3,})", stripped)
-        if fence_match:
-            marker = fence_match.group(1)
-            char = marker[0]
-            if fence_char is None:
-                fence_char, fence_length = char, len(marker)
-            elif char == fence_char and len(marker) >= fence_length:
-                fence_char, fence_length = None, 0
-            continue
-        if fence_char is not None:
-            continue
-        heading = re.match(r"^##[ \t]+(.+?)\s*#*\s*(?:\r?\n)?$", line)
-        if heading:
-            boundaries.append((index, heading.group(1).strip()))
+    lines = _source_lines(markdown_text)
+    boundaries = [
+        (index, title)
+        for index, marker, title in _top_level_atx_headings(markdown_text)
+        if marker == "##" and title
+    ]
     if not boundaries:
         return [(root_title, markdown_text, False)]
 
@@ -326,22 +334,15 @@ def _rewrite_markdown_assets(
         )
         return match.group("prefix") + match.group("quote") + updated + match.group("quote")
 
+    literal_lines: set[int] = set()
+    for token in MarkdownIt("commonmark").parse(markdown_text):
+        if token.type in {"fence", "code_block"} and token.map is not None:
+            literal_lines.update(range(*token.map))
+
     output: list[str] = []
-    fence_char: str | None = None
-    fence_length = 0
     in_style_block = False
-    for line in markdown_text.splitlines(keepends=True):
-        stripped = line.lstrip()
-        fence_match = re.match(r"^(`{3,}|~{3,})", stripped)
-        if fence_match:
-            marker = fence_match.group(1)
-            if fence_char is None:
-                fence_char, fence_length = marker[0], len(marker)
-            elif marker[0] == fence_char and len(marker) >= fence_length:
-                fence_char, fence_length = None, 0
-            output.append(line)
-            continue
-        if fence_char is not None:
+    for index, line in enumerate(_source_lines(markdown_text)):
+        if index in literal_lines:
             output.append(line)
             continue
 
