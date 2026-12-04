@@ -54,6 +54,27 @@ Alternatywa tekstowa: zacznij od celu i bezpiecznego kontaktu. Zapisz osobno pod
 
 [Karta ćwiczeń CSV](media/1_15_karta_przekazania_opieki.csv). Uczestnik po każdej scenie zapisuje trzy zdania: „Cel osoby to…”, „Mogę pomóc w…”, „Sprawę uznam za przejętą, gdy…”. Prowadzący sprawdza, czy uczestnik nie zastąpił wniosku deklaracją o uprawnieniu ani nie przypisał pomocy kategorii, której nie potwierdzono.
 
+## 1.15.6. Przerwa w pomocy: kto sprawdza następny krok
+
+Plan ciągłości powinien działać także wtedy, gdy zmienia się pracownik albo nie dochodzi do uzgodnionego kontaktu. WHO wymienia opiekę przejściową jako jedną z praktyk koordynowania wsparcia między środowiskami opieki [5, s. 36–37]. Poniższe procedury ćwiczą wyłącznie organizację i komunikację: nie przenoszą obowiązków zespołu klinicznego na osoby pomagające w kontakcie.
+
+| Co zakłócono | Co odnotować i zrobić | Czego nie wnioskować |
+| --- | --- | --- |
+| Nieobecny jest dyżurny opiekun sprawy | Wskazać zastępstwo zgodnie z zasadami organizacji. Jeśli nikt nie przejął zadania, oznaczyć je jako otwarte i zgłosić koordynatorowi. | Wpis w kalendarzu dowodzi, że zastępca podjął zadanie. |
+| Odbiorca wpisał osobę na listę oczekujących | Zapisać dokładnie ten status, uzgodniony termin ponownego sprawdzenia i kto poinformuje osobę o odpowiedzi. | Zapis na liście oznacza termin rozpoczęcia wsparcia. |
+| Uzgodniony telefon nie jest dostępny dla osoby | Zaproponować inny, akceptowany sposób kontaktu i ustalić, jak upewnić się, że informacja dotarła. | Brak odpowiedzi potwierdza rezygnację lub pozwala przekazać dane bliskim. |
+| Dwa zespoły podały sprzeczne informacje o odbiorcy | Zachować oba wpisy ze źródłami, wyróżnić nierozstrzygnięte pole i poprosić koordynatora o potwierdzenie. | Nowsza informacja automatycznie jest prawdziwa. |
+
+### 1.15.6.1. Ćwiczenie w parach: odprawa przed zmianą dyżuru
+
+Osoba A odczytuje sprawę z [karty CSV](media/1_15_karta_przekazania_opieki.csv), korzystając ze scen E–H. Osoba B powtarza własnymi słowami tylko uzgodnione zadanie, termin i pozostające otwarte pytanie. Jeżeli nie może przyjąć zadania, mówi to wprost; prowadzący zapisuje, u kogo pozostaje ono do czasu ustalenia zastępstwa. W ćwiczeniu nie wystarczy formuła „rozumiem”. Przykład fikcyjny: „Przyjmuję sprawdzenie terminu rozmowy i powrót z informacją do dyżurnego. Nie potwierdzam rozpoczęcia usługi”.
+
+### 1.15.6.2. Ocena gotowości do zamknięcia
+
+Przyznaj po jednym punkcie za rozróżnienie ostatniego faktu i obietnicy, za wskazanie właściciela kolejnego kroku, za określenie terminu lub momentu sprawdzenia oraz za dobór dostępnego i uzgodnionego kanału. Są to kryteria warsztatowe, a nie ocena kliniczna. Gdy któregoś pola nie można ustalić, uczestnik nie wypełnia go domysłem: nazywa brak i wskazuje sposób wyjaśnienia. Nawet przy pełnym wyniku ćwiczenia sprawa nie jest zamknięta, jeżeli właściwy odbiorca nie potwierdził przyjęcia zadania.
+
+[Pytania sprawdzające GIFT](question-bank/1_15.gift).
+
 ## Piśmiennictwo (Vancouver)
 
 1. World Health Organization. Integrated people-centred care [Internet; cyt. 4 gru 2026]. [Ramy opieki WHO](https://www.who.int/health-topics/integrated-people-centered-care).
@@ -61,4 +82,6 @@ Alternatywa tekstowa: zacznij od celu i bezpiecznego kontaktu. Zapisz osobno pod
 3. Pacjent.gov.pl. Pielęgniarska domowa opieka długoterminowa [Internet; cyt. 4 gru 2026]. [Oficjalny opis świadczenia](https://pacjent.gov.pl/artykul/pielegniarska-domowa-opieka-dlugoterminowa).
 4. Pacjent.gov.pl. Kiedy wezwać karetkę [Internet; cyt. 4 gru 2026]. [Informacja o pomocy alarmowej](https://pacjent.gov.pl/aktualnosc/kiedy-wezwac-karetke).
 
-> Do wykonania: niezależna weryfikacja dydaktyczna i kliniczna, opracowanie szerszej części o ciągłości oraz próba importu w Moodle.
+5. World Health Organization. Continuity and coordination of care: a practice brief to support implementation of the WHO Framework on integrated people-centred health services. Geneva: WHO; 2018 [Internet; cyt. 4 gru 2026]. [WHO, praktyka 5, s. 36–37](https://www.who.int/publications/i/item/9789241514033).
+
+> Do wykonania: niezależna weryfikacja dydaktyczna i kliniczna, próba przeglądu protokołu w symulacji zespołu oraz próba importu w Moodle.

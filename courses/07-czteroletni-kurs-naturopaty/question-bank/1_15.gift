@@ -1,0 +1,35 @@
+::NAT_01_15_01 Odpowiedzialność::Co zapisać jeśli dyżurny jest nieobecny i nikt nie przyjął jego zadania? {
+=Sprawa pozostaje otwarta i wymaga ustalenia zastępstwa#Brak zastępstwa to nie dowód wykonania.
+~Zadanie zostało przejęte zgodnie z grafikiem#Grafik sam nie poświadcza przejęcia.
+~Osoba korzystająca z pomocy zrezygnowała#Nieobecność dyżurnego nie mówi nic o woli osoby.
+}
+
+::NAT_01_15_02 Oczekiwanie::Co potwierdza wpis na listę oczekujących? {
+=Umieszczenie na liście bez potwierdzonego terminu rozpoczęcia#Status listy i rzeczywisty termin to odrębne informacje.
+~Rozpoczęcie usługi w kolejnym dniu#Wpis nie podaje terminu.
+~Brak prawa do powrotu z pytaniem#Można ustalić kto i kiedy sprawdzi odpowiedź.
+}
+
+::NAT_01_15_03 Dostępny kontakt::Jak postąpić gdy uzgodniony telefon jest dla osoby niedostępny? {
+=Uzgodnić z osobą dostępny kanał i sposób potwierdzenia odbioru#Potrzeba dostępności nie uzasadnia przeniesienia rozmowy na osobę trzecią.
+~Uznać że brak odpowiedzi jest rezygnacją#Niemożność odebrania nie jest decyzją.
+~Przekazać całość informacji bliskim#Nie wynika to z uzgodnienia z osobą.
+}
+
+::NAT_01_15_04 Sprzeczne wpisy::Co zrobić gdy dwa zespoły wskazały różnych odbiorców? {
+=Zachować oba źródła i poprosić o potwierdzenie właściwego odbiorcy#Rozbieżność zachowano bez zamiany hipotezy w fakt.
+~Zostawić nowszy wpis jako rozstrzygający#Sama data nie rozstrzyga sprzeczności.
+~Oznaczyć obie usługi jako rozpoczęte#Żaden z wpisów nie daje takiej podstawy.
+}
+
+::NAT_01_15_05 Powtórzenie zadania::Która odpowiedź na odprawie pozwala zweryfikować granicę przejęcia? {
+=Przyjmuję sprawdzenie godziny rozmowy i oddzwonię do koordynatora po potwierdzeniu#Odbiorca określił własne zadanie i dalszy krok.
+~Wszystko już zostało załatwione#Nie wiadomo kto rzeczywiście podjął działanie.
+~Brzmi dobrze i wszyscy wiedzą co robić#Ogólna zgoda nie wskazuje odpowiedzialności.
+}
+
+::NAT_01_15_06 Ocena::Czy pełna punktacja symulacji zamyka rzeczywistą sprawę? {
+=Nie: wynik ćwiczenia to nie potwierdzenie przyjęcia przez odbiorcę#Sprawę rozstrzyga ślad w rzeczywistym uzgodnieniu.
+~Tak: warsztat zastępuje potwierdzenie odbiorcy#Ćwiczenie nie tworzy zdarzenia poza szkoleniem.
+~Tak jeśli osoba ćwicząca wpisała fakt w arkuszu#Wpis wymaga rzeczywistej podstawy.
+}
