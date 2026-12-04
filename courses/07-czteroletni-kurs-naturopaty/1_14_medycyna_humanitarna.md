@@ -60,6 +60,34 @@ Alternatywa tekstowa: rozpoznaj potrzebę organizacyjną i barierę. Stan nagły
 
 [Karta ćwiczeń CSV](media/1_14_karta_dostepu_i_przekazu.csv). Prowadzący wybiera jedną scenę i prosi uczestnika o trzy rzeczy: nazwę bariery, działanie w granicach roli i odróżnienie rezultatu potwierdzonego od otwartego. Podczas analizy nie używa się danych osób korzystających z rzeczywistej pomocy.
 
+## 1.14.7. Komunikat dostępny, także gdy zawodzi pierwszy kanał
+
+Wytyczne IASC zalecają włączanie osób z niepełnosprawnościami i ich organizacji w decyzje, które ich dotyczą [6]. Wytyczne WHO opisują dostępność komunikacji na wszystkich etapach reagowania [7], a CHS 2024 rozdziela zrozumiałe informowanie i udział (zobowiązanie 1) od bezpiecznej możliwości zgłoszenia uwag lub skargi (zobowiązanie 5) [8]. To standardy organizacji pomocy, a nie dowód, że pojedynczy format jest odpowiedni dla każdej osoby.
+
+Przekaż każdej osobie ten sam **rdzeń informacji**: co się dziś zmienia, gdzie można wykonać następny krok, od kiedy dane są aktualne i jak wrócić po pomoc, gdy pierwszy sposób nie działa. Zmieniaj język, format lub kanał, nie treść decyzji. Najpierw zapytaj: „Jaka forma przekazu będzie dla Pani/Pana najwygodniejsza?”. Nie wyciągaj wniosków z wyglądu, nie narzucaj osobie towarzyszącej roli tłumacza i nie wymagaj przedstawienia rozpoznania, by dostosować sposób rozmowy. Tłumaczenie języka migowego, prosty język i tekst łatwy do czytania to różne rozwiązania; żadne nie zastępuje automatycznie pozostałych.
+
+| Sytuacja w ćwiczeniu | Co przygotować i uzgodnić | Jak sprawdzić, czy to działa |
+|---|---|---|
+| Aktualizację odczytuje się tylko przez głośnik | Umieść ten sam komunikat w formie tekstowej w miejscu, do którego osoba może dotrzeć. Uzgodnij inną formę, jeśli tekst nie odpowiada jej potrzebie. | Uczestnik wskazuje godzinę i zapasową drogę kontaktu bez polegania na głośniku. |
+| Mapa dojścia jest wyłącznie obrazem | Dodaj opis drogi w tekście i potwierdzony punkt kontaktu. Nie opieraj instrukcji tylko na kolorach ani ikonach. | Odbiorca może wskazać pierwszy krok, korzystając z samego tekstu lub innej uzgodnionej formy. |
+| Formularz ze skargą wymaga zalogowania, a połączenie internetowe nie działa | Wskaż zweryfikowaną bezpieczną alternatywę i wyjaśnij, kto będzie miał dostęp do zgłoszenia. | Osoba może znaleźć kanał bez logowania i bez podawania treści skargi przy innych. |
+| Zmieniono godziny i w obiegu są już dwa komunikaty | Oznacz datę i godzinę obowiązywania. Uaktualnij używane wersje, usuń nieaktualną kartkę i przyjmij zgłoszenia o rozbieżnościach. | Osoba, która nie widziała pierwszego komunikatu, trafia do właściwego punktu. |
+
+**Przykład do symulacji:** pierwotne „Obsługa przeniesiona. Szczegóły w internecie” zamień na „Dziś od 15.00 działa punkt informacyjny w sali B. To nie jest punkt medyczny. Jeśli nie możesz dotrzeć do sali B, pracownik przy wejściu wskaże inny sposób kontaktu”. W rzeczywistej sytuacji każde miejsce, okno czasowe i dostępność alternatywy muszą być potwierdzone przed rozpowszechnieniem komunikatu.
+
+## 1.14.8. Sprawdź dostęp bez publicznego przepytywania
+
+1. **Uzgodnij formę:** zwracaj się do osoby zainteresowanej. Włączenie osoby wspierającej uzgodnij z nią; rozmowę o sprawie prywatnej przenieś poza kolejkę.
+2. **Sprawdź własny przekaz:** „Jak, według Pani/Pana, można dziś dotrzeć do punktu informacji? Chcę sprawdzić, czy dobrze to wyjaśniłam”. Nie pytaj o nazwę niepełnosprawności i nie oceniaj poprawności języka odbiorcy.
+3. **Zrób korektę:** jeśli sposób nie działa, zmień formę albo wskaż rzeczywiście działającą alternatywę. Przy przekazaniu sprawy rozróżnij: *poinformowano*, *próbowano skontaktować się* i *potwierdzono przejęcie*.
+4. **Przyjmij informację o barierze:** nie wymagaj skargi, aby poprawić błąd. W ćwiczeniu wystarcza zapis typu „materiał tylko w formie obrazu; brakuje tekstu; zgłoszono koordynatorowi”. Nie kopiuj danych ani treści osobistej rozmowy do pliku kursu.
+
+**Ćwiczenie w parach:** jedna osoba korzysta wyłącznie z przekazu, który do niej dotarł. Druga odpowiada za komunikat. Obserwator losuje jedno zakłócenie: brak sieci, niedostępne wejście albo nieaktualna wersja informacji. Nie odgrywa się niepełnosprawności i nie używa prawdziwych danych. Ćwiczenie jest zaliczone, gdy informacja ma niezmienny rdzeń, uzgodniono działający drugi kanał, a osoba umie wskazać kolejny krok bez publicznego ujawniania prywatnych informacji. Jeśli zapasowy kanał pozostał niepotwierdzony, zaznacz to w wyniku. Nie oznaczaj takiego scenariusza jako skutecznego przekazania.
+
+## 1.14.9. Samoocena
+
+Sprawdź, czy umiesz rozróżnić komunikat ogłoszony od komunikatu, do którego ktoś ma dostęp, oraz wysyłkę od potwierdzonego przejęcia. Bank GIFT 1.14 z kluczem znajduje się w części roboczej dla prowadzącego. Przy samoocenie można użyć informacji zwrotnej w quizie. Przy ocenie punktowanej nie dodawaj pliku źródłowego z kluczem do treści uczestnika; w publicznym repozytorium taki klucz nie jest poufny. Importu i ustawień ról Moodle nie zweryfikowano.
+
 ## Piśmiennictwo (Vancouver)
 
 1. European Commission. Humanitarian principles [Internet; cyt. 4 gru 2026]. [Zasady pomocy humanitarnej](https://civil-protection-humanitarian-aid.ec.europa.eu/who/humanitarian-principles_en).
@@ -67,3 +95,6 @@ Alternatywa tekstowa: rozpoznaj potrzebę organizacyjną i barierę. Stan nagły
 3. Ministerstwo Zdrowia. System Państwowe Ratownictwo Medyczne [Internet; cyt. 4 gru 2026]. [Polska ścieżka alarmowa](https://www.gov.pl/web/zdrowie/system-panstwowe-ratownictwo-medyczne).
 4. Sphere Association. The Sphere Handbook: Humanitarian Charter and Minimum Standards in Humanitarian Response. 4th ed.; 2018 [Internet; cyt. 4 gru 2026]. [Strona wydawcy](https://spherestandards.org/handbook/).
 5. Core Humanitarian Standard. The Core Humanitarian Standard on Quality and Accountability, 2024 edition [Internet; cyt. 4 gru 2026]. [Wersje standardu i objaśnienia](https://www.corehumanitarianstandard.org/faq).
+6. Inter-Agency Standing Committee. Guidelines: inclusion of persons with disabilities in humanitarian action. IASC; 2019 [Internet; cyt. 4 gru 2026]. [Wytyczne w serwisie UNGEI](https://www.ungei.org/publication/guidelines-inclusion-persons-disabilities-humanitarian-action).
+7. World Health Organization. Guidance note on disability and emergency risk management for health. Geneva: WHO; 2013. Sekcja 2.4.3: Communication [Internet; cyt. 4 gru 2026]. [Wytyczne WHO](https://www.who.int/publications/i/item/guidance-note-on-disability-and-emergency-risk-management-for-health).
+8. CHS Alliance, Groupe URD, Sphere. Core Humanitarian Standard on Quality and Accountability. Wydanie 2024. Zobowiązania 1 i 5 [Internet; cyt. 4 gru 2026]. [Podręcznik CHS](https://handbook.corehumanitarianstandard.org/en/chs/2024).

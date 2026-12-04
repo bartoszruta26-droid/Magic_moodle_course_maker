@@ -190,7 +190,7 @@
 - **1.11.** Medycyna rodzinna i środowiskowa — do opracowania
 - **1.12.** [Medycyna społeczna](1_12_medycyna_spoleczna.md) — istnieje 50 numerowanych podrozdziałów; ocena merytoryczna nie wynika z licznika
 - **1.13.** [Medycyna stylu życia](1_13_medycyna_stylu_zycia.md) — w opracowaniu: żywienie, ruch, sen, stres, profilaktyka związana z tytoniem i alkoholem oraz ocena dowodów
-- **1.14.** [Medycyna humanitarna](1_14_medycyna_humanitarna.md) — pierwszy szkic: zasady humanitarne, granice ról, dostęp i odpowiedzialność
+- **1.14.** [Medycyna humanitarna](1_14_medycyna_humanitarna.md) — szkic: zasady humanitarne, granice ról, dostępna komunikacja i quiz GIFT
 - **1.15.** Medycyna charytatywno-opiekuńcza — do opracowania
 - **1.16.** Medycyna duchowa i opieka duszpasterska — do opracowania
 - **1.17.** Kompetencje zawodowe naturopaty — do opracowania
