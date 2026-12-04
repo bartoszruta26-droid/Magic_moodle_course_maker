@@ -58,4 +58,6 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y php-cli
           find moodle-plugin/local/magicmoodle -name '*.php' -print0 | xargs -0 -n1 php -l
-          php -l scripts/converters/md_to_html.php
+          find scripts/converters scripts/importers -name '*.php' -print0 | xargs -0 -n1 php -l
+      - name: Verify legacy offline wrappers
+        run: bash tests/shell/test_legacy_wrappers.sh
