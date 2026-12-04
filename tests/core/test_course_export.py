@@ -274,3 +274,33 @@ def test_export_distinguishes_empty_book_chapter_from_absent_chapter(tmp_path):
     (book / "empty.md").write_bytes(b"")
     activity = course_manifest(load_course(source))["sections"][0]["activities"][0]
     assert activity["content"] == {"empty.md": ""}
+
+
+def test_cli_refuses_incomplete_book_without_overwriting_export(tmp_path, capsys):
+    from magic_moodle.cli import main
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    (book / "book.yaml").write_text(
+        "book:\n  chapters:\n    - title: Brakujący\n      content_file: missing.md\n",
+        encoding="utf-8",
+    )
+    output = tmp_path / "existing.json"
+    output.write_bytes(b"last known good")
+    assert main(["course-export-json", str(source), str(output)]) == 2
+    captured = capsys.readouterr()
+    assert "BŁĄD eksportu kursu" in captured.err
+    assert "brak treści rozdziału nr 1" in captured.err
+    assert captured.out == ""
+    assert output.read_bytes() == b"last known good"
+
+    (book / "missing.md").write_text("# Przywrócona treść", encoding="utf-8")
+    assert main(["course-export-json", str(source), str(output)]) == 0
+    captured = capsys.readouterr()
+    assert "nie pakiet Moodle MBZ" in captured.out
+    assert captured.err == ""
+    manifest = json.loads(output.read_text(encoding="utf-8"))
+    assert manifest["sections"][0]["activities"][0]["content"] == {
+        "missing.md": "# Przywrócona treść"
+    }
