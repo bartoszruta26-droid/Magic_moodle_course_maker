@@ -99,7 +99,7 @@ def find_existing_chapter(chapters, title: str, slug: str):
         # format wcześniejszego generatora: NN-<slug>, gdzie slug pochodzi od tematu
         m = re.match(r"^\d+-(.+)$", base)
         core = m.group(1) if m else base
-        if core and (core == slug or core.rstrip("-") in slug or slug in core):
+        if core and core == slug:
             return c
     return None
 
@@ -117,6 +117,14 @@ def convert_section(sec: Path, dry_run: bool, keep_pages: bool, stats: dict) -> 
     pages = sorted((p for p in sec.iterdir() if p.is_file() and PAGE_RE.match(p.name)), key=natural_key)
     if not pages:
         return
+    sy = sec / "section.yaml"
+    if not sy.is_file():
+        print(f"  POMINIETO: brak section.yaml: {sec}")
+        stats["skipped"] += len(pages)
+        return
+    sd = yaml.safe_load(sy.read_text(encoding="utf-8")) or {}
+    if not isinstance(sd, dict) or not isinstance(sd.get("modules"), list):
+        raise ValueError(f"Invalid section configuration: {sy}")
     stats["sections"] += 1
     book_dir = sec / "book-01"
     chapters_dir = book_dir / "chapters"
@@ -150,6 +158,9 @@ def convert_section(sec: Path, dry_run: bool, keep_pages: bool, stats: dict) -> 
     moved = []
     merged = 0
     for src in pages:
+        if src.is_symlink():
+            stats["skipped"] += 1
+            continue
         text = src.read_text(encoding="utf-8")
         body = re.sub(r"^<!--.*?-->\s*", "", text, count=1, flags=re.DOTALL)
         title = title_from_md(body, src.stem)
@@ -166,12 +177,13 @@ def convert_section(sec: Path, dry_run: bool, keep_pages: bool, stats: dict) -> 
             extra = body.strip()
             # usuń H1 z dopisanej treści (tytuł ma rozdział)
             extra = re.sub(r"^#\s+.*\n+", "", extra)
-            if "Materiały uzupełniające ze strony tematycznej" not in cur and extra:
+            if extra and extra not in cur and "Materiały uzupełniające ze strony tematycznej" not in cur:
                 if not dry_run:
                     dst.write_text(ensure_trailing_newline(cur.rstrip() + marker + extra + "\n"), encoding="utf-8")
                 stats["chapters"] += 1
-                moved.append(src)
+                # A merge is not a byte-preserving move; keep the original page and its registration.
                 merged += 1
+            stats["skipped"] += 1
             continue
 
         idx += 1
@@ -182,13 +194,7 @@ def convert_section(sec: Path, dry_run: bool, keep_pages: bool, stats: dict) -> 
             stats["skipped"] += 1
             continue
 
-        header = (
-            f"<!--\nPlik: {Path(cf).name}\nTyp pliku: Rozdział książki (book chapter)\n"
-            f"Konwersja: Markdown → HTML\nSekcja: {sec.name}\n"
-            f"Kurs: Kwalifikacyjny Kurs Zawodowy – Naturopata\n"
-            f"Pochodzenie: przekształcono aktywność page ({src.name}) w rozdział book.\n-->\n\n"
-        )
-        content = ensure_trailing_newline(header + body.rstrip() + "\n")
+        content = text  # Preserve original Markdown exactly, including metadata and final newline.
 
         if not dry_run:
             chapters_dir.mkdir(parents=True, exist_ok=True)
@@ -217,7 +223,7 @@ def convert_section(sec: Path, dry_run: bool, keep_pages: bool, stats: dict) -> 
         moved_names = {p.name for p in moved}
         new_mods = [m for m in mods if not (m.get("type") == "page" and str(m.get("ref", "")).split("/")[-1] in moved_names)]
         removed = len(mods) - len(new_mods)
-        if new_mods and not any(m.get("type") == "book" for m in new_mods):
+        if moved and not any(m.get("type") == "book" and m.get("ref") == "book-01" for m in new_mods):
             new_mods.insert(0, {"type": "book", "ref": "book-01", "name": book.get("name", "Podręcznik sekcji")})
         sd["modules"] = new_mods
         if not dry_run:
@@ -228,15 +234,20 @@ def convert_section(sec: Path, dry_run: bool, keep_pages: bool, stats: dict) -> 
         stats["page_entries_removed"] += removed
 
     # 4) usunięcie plików page (chyba że --keep-pages)
-    if not keep_pages:
+    # Generated chapter adds/removes metadata; preserve originals by default unless exact bytes survive.
+    if not keep_pages and not dry_run:
         for p in moved:
-            if not dry_run:
-                p.unlink()
-        stats["pages_deleted"] += len(moved)
+            matches = [c for c in chapters if str(c.get("content_file", "")).endswith("-" + chapter_slug(p) + ".md")]
+            if len(matches) == 1:
+                target = book_dir / matches[0]["content_file"]
+                if target.is_file() and target.read_bytes() == p.read_bytes():
+                    p.unlink()
+                    stats["pages_deleted"] += 1
+    # Original page files may remain as archival sources; do not imply they were deleted.
 
     # 5) section.md — zamiana etykiety page na book w tabeli struktury
     smd = sec / "section.md"
-    if smd.exists():
+    if smd.exists() and not (set(pages) - set(moved)):
         t = smd.read_text(encoding="utf-8")
         t2 = re.sub(r"\|\s*page\s*\|", "| book |", t)
         t2 = t2.replace("stron tematycznych (page)", "rozdziałów podręcznika (book)")

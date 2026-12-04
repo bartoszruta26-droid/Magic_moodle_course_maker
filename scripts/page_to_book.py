@@ -204,7 +204,7 @@ def convert(course, base: Path, dry_run: bool, backup: bool) -> Stats:
             if pages:
                 pg = pages[0]
                 ptxt = pg.read_text(encoding="utf-8", errors="replace")
-                if not is_stub(ptxt) and len(ptxt) >= len(full_content):
+                if ptxt.strip() and not is_stub(ptxt):
                     chapter_src = ptxt
             if chap.exists() and chap.stat().st_size > 0 and not is_stub(
                     chap.read_text(encoding="utf-8", errors="replace")):
@@ -235,9 +235,27 @@ def convert(course, base: Path, dry_run: bool, backup: bool) -> Stats:
 
             # --- usunięcie pliku strony (jego treść jest w książce) ---------
             for pg in pages:
-                if not dry_run:
-                    backup_file(pg, backup)
-                    pg.unlink()
+                # Never delete a page unless its complete bytes are retained and its replacement is registered.
+                if dry_run or not syml.is_file() or not byaml.is_file() or not chap.is_file():
+                    st.skipped += 1
+                    continue
+                if pg.is_symlink() or pg.read_bytes() != chap.read_bytes():
+                    st.skipped += 1
+                    print(f"[KEEP] {pg}: content differs from Book")
+                    continue
+                from yaml import safe_load
+                section_data = safe_load(syml.read_text(encoding="utf-8")) or {}
+                book_data = safe_load(byaml.read_text(encoding="utf-8")) or {}
+                modules = section_data.get("modules", [])
+                registered = any(m.get("type") == "book" and m.get("ref") == bookdir.name for m in modules)
+                referenced = any(m.get("type") == "page" and m.get("ref") == pg.name for m in modules)
+                chapter_registered = any(c.get("content_file") == topic_chapter_name(t)
+                                         for c in book_data.get("book", {}).get("chapters", []))
+                if not registered or referenced or not chapter_registered:
+                    st.skipped += 1
+                    continue
+                backup_file(pg, backup)
+                pg.unlink()
                 st.log("DEL ", pg, dry_run)
                 st.removed += 1
                 st.written -= 1  # usunięcie nie jest "zapisem"
@@ -247,7 +265,7 @@ def convert(course, base: Path, dry_run: bool, backup: bool) -> Stats:
         smd = sec / "section.md"
         if smd.exists():
             txt = smd.read_text(encoding="utf-8", errors="replace")
-            if re.search(r"\|\s*Strona\s*\|", txt) or "page-" in txt:
+            if not list(sec.glob("page-*.md")) and (re.search(r"\|\s*Strona\s*\|", txt) or "page-" in txt):
                 new_txt = txt.replace("| Strona |", "| Książka (book) |")
                 new_txt = re.sub(r"\bpage-(\d{2})\b", r"book-\1", new_txt)
                 if new_txt != txt:
