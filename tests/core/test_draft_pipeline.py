@@ -1,0 +1,48 @@
+import json
+from pathlib import Path
+
+import pytest
+
+from magic_moodle.draft_pipeline import prepare_draft
+
+
+def fixture(tmp_path):
+    source = tmp_path / "source"
+    source.mkdir()
+    (source / "course.md").write_text("## Moduł 1. Pilot\n### 1.1. Test\n", encoding="utf-8")
+    (source / "1_1_test.md").write_text("# Test\n\nTreść **kontrolna**.\n", encoding="utf-8")
+    gift = source / "questions.gift"
+    gift.write_text("::p1::Dwa plus dwa? {=4 ~5}\n", encoding="utf-8")
+    resource = source / "fixture.txt"
+    resource.write_bytes(b"fixture")
+    return source / "course.md", gift, resource
+
+
+def test_prepare_hidden_course_book_file_quiz(tmp_path):
+    source, gift, resource = fixture(tmp_path)
+    dest = tmp_path / "out"
+    result = prepare_draft(source, dest, short_name="MM-PILOT-001", category_id=2,
+                           source_sha="a" * 40, gift=gift, resource=resource)
+    assert result["status"] == "prepared", result["errors"]
+    assert result["visible"] == 0
+    assert result["activity_types"] == {"book": 1, "file": 1, "quiz": 1}
+    assert result["remote_writes"] == 0
+    assert result["mbz_status"] == "not_generated"
+    plan = json.loads((dest / "publish-plan.json").read_text())
+    assert plan["course"]["visible"] == 0
+    assert all(item["sectionnum"] == 1 for item in plan["activities"])
+    assert "kontrolna" in str(plan["activities"])
+    assert (dest / "questions.xml").is_file()
+    with pytest.raises(ValueError, match="Destination"):
+        prepare_draft(source, dest, short_name="MM-PILOT-001", category_id=2, source_sha="a" * 40)
+
+
+def test_failed_preparation_leaves_no_partial_destination(tmp_path):
+    source, gift, resource = fixture(tmp_path)
+    gift.write_text("invalid gift", encoding="utf-8")
+    dest = tmp_path / "out"
+    with pytest.raises(ValueError):
+        prepare_draft(source, dest, short_name="MM-PILOT-001", category_id=2,
+                      source_sha="a" * 40, gift=gift)
+    assert not dest.exists()
+    assert not list(tmp_path.glob(".mm-draft-*"))
