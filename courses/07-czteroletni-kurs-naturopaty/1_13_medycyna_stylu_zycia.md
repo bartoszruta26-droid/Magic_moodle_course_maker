@@ -154,13 +154,51 @@ CDC rozróżnia czas snu od jego jakości i przedstawia dziennik jako pomoc w up
 
 Wariant bez grafiki: „Według osoby wystąpiły trzy zapamiętane wybudzenia; rzeczywisty czas snu i przyczyna pozostają nieustalone; na konsultację przygotowujemy jedno pytanie”. Podobną kartę można wypełnić z relacją o aktywności, jeśli nazwie się źródło i nie porówna wprost niesprowadzalnych do siebie pomiarów.
 
+## 1.13.9. Obciążenie i funkcjonowanie: pytaj o możliwą zmianę, nie o winę
+
+Odczuwane napięcie bywa związane zarówno ze zdarzeniami, jak i z warunkami życia. Brak przerwy w dyżurze, niepewność pracy, samotna opieka nad bliskim i trudny dojazd nie są cechami charakteru. WHO opisuje różnice indywidualne w reakcji na stres oraz wskazuje, że trwałe trudności wpływające na codzienność są istotne w rozmowie o profesjonalnym wsparciu [9]. Nie zastępuj tego słownikiem „silnej woli”; nie tłumacz też badanego objawu wyłącznie stresem. Jest to edukacja, nie przesiew ani diagnoza.
+
+| Pytanie otwarte | Przykładowa odpowiedź w ćwiczeniu | Co można z nią zrobić |
+|---|---|---|
+| „O czym chce Pan lub Pani rozmawiać, a co woli pominąć?” | „Nie chcę opowiadać o rodzinie, ale mogę powiedzieć o grafiku.” | Uszanuj granicę; wybierz możliwy temat, nie wypytuj o wrażliwe szczegóły. |
+| „Co stało się trudniejsze w zwykłym dniu?” | „Przekładam rozmowy, bo po zmianie brak mi sił.” | Zapisz funkcję i warunki z relacji, nie rozpoznanie zaburzenia. |
+| „Która część zależy od Pana lub Pani, a która od organizacji?” | „Nie wybieram dyżurów, mogę poprosić o przewidywalną przerwę.” | Rozróżnij indywidualną próbę od zmiany potrzebnej w środowisku. |
+| „Jak poznamy, czy pomoc jest dostępna?” | „Wiem, gdzie zapytać, ale termin pokrywa się z dyżurem.” | Oceń realną dostępność i ustal neutralny następny krok. Nie obiecuj terminu. |
+
+**Przypadek G: bez prywatnej opowieści.** Uczestnik odmawia rozmowy o życiu domowym, ale zgłasza brak przerw w pracy zmianowej. Oczekiwane: powtórzyć zakres uzgodniony przez osobę i rozważyć jedną zmianę organizacyjną. Nie zapisuj „brak motywacji” ani nie wymagaj prywatnych danych w zamian za dostęp do zajęć.
+
+## 1.13.10. Zbadaj, co faktycznie testowano: broszura nie jest programem
+
+WHO udostępnia ilustrowany poradnik *Doing What Matters in Times of Stress* [10]. Odrębny podręcznik WHO opisuje **Self-Help Plus**, program wykorzystujący ten poradnik wraz z nagraniami i prowadzonymi zajęciami [11]. Jeszcze inny dokument WHO omawia organizację samopomocy i rozróżnia części programów [12]. Sama okładka albo nazwa poradnika nie pozwala obiecać skutku programu, którego uczestnik nie otrzymał.
+
+Tol i wsp. ocenili Self-Help Plus w klastrowym badaniu losowym wśród południowosudańskich uchodźczyń w Ugandzie. Autorzy odnotowali poprawę wyniku dystresu psychicznego po trzech miesiącach w porównaniu ze wzmocnioną opieką standardową; efekt raportowano dla tej populacji i tej formy interwencji [13]. Wynik nie dowodzi wyleczenia, działania u każdej osoby ani tego, że samo przeczytanie jednego rozdziału ma ten sam efekt.
+
+| Element źródła | Co opisano w badaniu | Czego nie wolno przenieść bez dalszych danych |
+|---|---|---|
+| Populacja i miejsce | Uczestniczki z określonej społeczności uchodźczej w północnej Ugandzie | Obietnicy identycznego efektu u dowolnej osoby w Polsce. |
+| Interwencja | Ustrukturyzowany, wspierany program grupowy | Twierdzenia o skuteczności przypadkowego nagrania lub samego linku. |
+| Porównanie | Wzmocniona opieka standardowa | Twierdzenia o porównaniu ze wszystkimi metodami pomocy. |
+| Wynik i czas | Dystres psychiczny w punkcie obserwacji po trzech miesiącach | Rozpoznania choroby, trwałego wyleczenia lub zastąpienia leczenia. |
+
+**Przypadek H: reklama warsztatu.** Organizator chce nazwać wydruk poradnika „metodą o udowodnionej skuteczności dla wszystkich”. Oczekiwane: oddzielić materiał od programu i poprawić opis na „ogólny materiał edukacyjny WHO; wyniki prowadzonego programu nie są automatycznie wynikiem tego warsztatu”. Następnie wskazać populację i wynik w oryginalnym artykule. Czytelnik może wykonać zadanie bez pobierania nagrań.
+
+## 1.13.11. Granica samoobserwacji i następny krok
+
+Samoobserwacja może pomóc zebrać informacje do rozmowy, jeśli osoba tego chce. W ćwiczeniu wystarcza dobrowolny zapis trzech pól: sytuacja i źródło, wpływ na jedną czynność, następny krok lub niepewność. Nie wymagaj monitorowania w czasie rzeczywistym, ocen publicznych ani podawania historii zdrowia w pliku współdzielonym. Dopuszczaj pusty wpis i rezygnację; brak danych nie jest wynikiem ujemnym. Przypominaj, że „w ogóle nie udało się spróbować” i „nie zauważono zmiany po próbie” to odmienne obserwacje.
+
+Gdy trudności utrzymują się lub wyraźnie ograniczają funkcjonowanie, rozmowę można skierować ku odpowiedniej profesjonalnej pomocy, bez samodzielnego stawiania rozpoznania [9,14]. Przy bezpośrednim zagrożeniu zdrowia lub życia pomoc alarmowa w Polsce to **112 lub 999** [14]; nie odkładaj jej, aby dokończyć kartę lub przeprowadzić ćwiczenie. Wskazanie informacji publicznej nie daje prowadzącemu uprawnień klinicznych.
+
+**Przypadek I: pogorszenie samodzielności.** Osoba zgłasza, że od pewnego czasu coraz częściej rezygnuje ze zwykłych czynności, i pyta, czy zaradzi temu sam poradnik. Oczekiwane: uznać relację bez nazywania przyczyny, pomóc przygotować jedno pytanie do odpowiedniej konsultacji i nie obiecywać efektu broszury. Gdy pojawi się informacja o bezpośrednim zagrożeniu, przerwij edukację i zastosuj ścieżkę pomocy.
+
+**Sprawdzenie zrozumienia:** „Jak wyjaśni Pan lub Pani, po czym poznać, że rozmowa edukacyjna tu nie wystarcza? Jakie dane można bezpiecznie pominąć?” Zachęć do odpowiedzi własnymi słowami. Na zajęciach użyj [karty fikcyjnych przypadków G–I (CSV)](media/1_13_karta_wsparcia.csv); nie wypełniaj jej danymi użytkowników kursu.
+
 ## Materiały audiowizualne i źródła internetowe
 
 [NCEŻ, Talerz zdrowego żywienia – prosty sposób na to, jak odżywiać się zdrowo każdego dnia](https://www.youtube.com/watch?v=OFDPuf5n6Zw), polski kanał NCEŻ na YouTube, czas 1:34 według karty kanału, metadane sprawdzone 4.12.2026. Odtwarzanie, napisy i licencja niepotwierdzone. Materiał ogólny, nie program żywienia dla osoby z chorobą. **Zadanie:** wskaż jedno zdanie, które zapobiega potraktowaniu grafiki jako diety leczniczej, a potem odegraj przypadek D. Równoważna wersja bez odtwarzacza: [poradnik tekstowy NCEŻ](https://ncez.pzh.gov.pl/abc-zywienia-/zasady-zdrowego-zywienia/talerz-zdrowego-zywienia/) i polska instrukcja z §1.13.6.
 
 [AHRQ, Teach-Back Strategy: Video](https://www.ahrq.gov/patient-safety/reports/engage/interventions/teachback-video.html), prezentacja Kelly Smith dla amerykańskiej opieki podstawowej. Strona wydawcy zweryfikowana 4.12.2026; materiał w języku angielskim według prezentacji, [wersja YouTube osadzona przez AHRQ](https://www.youtube-nocookie.com/embed/n1TeXdMl3_I?rel=0&showinfo=0). Odtwarzanie, napisy i licencja niepotwierdzone. Alternatywa PL: odegraj przypadek C z §1.13.4, wykorzystując [opis metody AHRQ](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) jako źródło sprawdzenia i polską instrukcję jako treść ćwiczenia. Materiał nie określa polskich uprawnień klinicznych.
 
-[Samokontrola GIFT, 14 pytań](question-bank/1_13.gift). Nie jest to egzamin zawodowy.
+[Samokontrola GIFT, 20 pytań](question-bank/1_13.gift). Nie jest to egzamin zawodowy.
 
 ## Piśmiennictwo (Vancouver)
 
@@ -172,5 +210,12 @@ Wariant bez grafiki: „Według osoby wystąpiły trzy zapamiętane wybudzenia; 
 6. Narodowe Centrum Edukacji Żywieniowej. Talerz zdrowego żywienia [Internet; cyt. 4 gru 2026]. [Polski materiał edukacyjny](https://ncez.pzh.gov.pl/abc-zywienia-/zasady-zdrowego-zywienia/talerz-zdrowego-zywienia/).
 7. World Health Organization. Physical activity [Internet; cyt. 4 gru 2026]. [Informacje populacyjne WHO](https://www.who.int/news-room/fact-sheets/detail/physical-activity).
 8. Centers for Disease Control and Prevention. About Sleep [Internet; cyt. 4 gru 2026]. [Czas snu, jakość i rozmowa z zespołem opieki](https://www.cdc.gov/sleep/about/index.html).
+
+9. World Health Organization. Stress: questions and answers [Internet; cyt. 4 gru 2026]. [WHO](https://www.who.int/news-room/questions-and-answers/item/stress).
+10. World Health Organization. Doing what matters in times of stress: an illustrated guide. Geneva: WHO; 2020 [Internet; cyt. 4 gru 2026]. [Strona wydawcy z wykazem języków](https://www.who.int/publications/i/item/9789240003927/).
+11. World Health Organization. The Self-Help Plus (SH+) training manual: for training facilitators to deliver the SH+ course [Internet; cyt. 4 gru 2026]. [Podręcznik prowadzących](https://www.who.int/publications/i/item/9789240095052).
+12. World Health Organization. Psychological self-help interventions: delivering self-help for individuals, featuring Step-by-Step and Doing What Matters in Times of Stress. 2026 [Internet; cyt. 4 gru 2026]. [Dokument wdrożeniowy WHO](https://www.who.int/publications/i/item/9789240120785).
+13. Tol WA, Leku MR, Lakin DP, et al. Guided self-help to reduce psychological distress in South Sudanese female refugees in Uganda: a cluster randomised trial. Lancet Glob Health. 2020;8(2):e254–e263. [Badanie pierwotne](https://doi.org/10.1016/S2214-109X(19)30504-2).
+14. Pacjent.gov.pl. Pomoc psychiatryczna i leczenie uzależnień [Internet; cyt. 4 gru 2026]. [Polska informacja publiczna](https://pacjent.gov.pl/pomoc-psychiatryczna-i-leczenie-uzaleznien) i [polskie numery w nagłym zagrożeniu](https://pacjent.gov.pl/kiedy-wezwac-karetke).
 
 **Stan:** rozdział roboczy. Do rozbudowy: ocena jakości innych źródeł i interwencji, różne sytuacje uczestników, recenzja merytoryczna i test w Moodle.
