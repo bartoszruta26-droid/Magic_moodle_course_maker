@@ -80,6 +80,13 @@ matching, essay, description oraz proste pytania Cloze/multianswer (luki osadzon
 dopasowania GIFT oraz starszy wariant banku MED.10, w którym listy lewej
 i prawej strony są zapisane osobno i łączone według kolejności.
 
+W GIFT waga jest zapisana z oboma znakami procentu, np. `~%50%Odpowiedź`.
+Zapis `~8#Informacja zwrotna` oznacza dystraktor „8” z wagą 0.
+Wyłącznie dla historycznych źródeł kursu `03-kurs-masazysta-med10`
+zachowano zapis `~0.5# Treść` (50%) i `~-0.25# Treść` (-25%), z odstępem
+po `#`. Kopiując takie pytania poza ten kurs, zamień dawne zapisy
+na jednoznaczne `~%50%Treść` lub `~%-25%Treść`.
+
 Walidacja sprawdza unikalność nazw, treść pytań, odpowiedzi poprawne,
 punktację, liczbę par i tolerancję liczbową. Nieznana lub niepoprawna
 składnia kończy się błędem zamiast cichego pomijania pytania.
