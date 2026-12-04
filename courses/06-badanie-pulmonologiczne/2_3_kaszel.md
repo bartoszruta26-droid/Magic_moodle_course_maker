@@ -35,6 +35,43 @@ Długotrwały kaszel bywa uciążliwy społecznie i fizycznie [3]. Ustal, czy za
 
 Kaszel może pełnić funkcję ochronną, działać napadowo i współwystępować z odchrząkiwaniem. Antropomorfizowanie odruchu jako „oczyszczania” nie uzasadnia ignorowania problemu. BTS podkreśla różne cechy i możliwe mechanizmy kaszlu przewlekłego [3], a ERS rozdziela ścieżki dla dzieci i dorosłych [6]. W wywiadzie odkładaj interpretację, dopóki nie oddzielisz spostrzeżenia osoby od obserwacji badającego, informacji świadka i wyniku rzeczywiście zrobionego badania. W tej lekcji miernikiem jakości jest możliwość odtworzenia przebiegu z zapisu, nie poprawne zgadywanie jednostki chorobowej.
 
+## 5. Trzy przypadki do odtworzenia
+
+```mermaid
+flowchart TD
+    A["Zacznij od stanu osoby, nie od liczby tygodni"] --> B{"Zgłoszony lub obserwowany sygnał pilności?"}
+    B -->|Tak| C["Przerwij planową rozmowę, zastosuj miejscową procedurę"]
+    B -->|Brak w ustalonych danych| D["Oddziel początek, dynamikę, charakter i kontekst"]
+    B -->|Brak informacji| E["Zadaj jedno pytanie potrzebne do ustalenia priorytetu"]
+    E --> B
+    D --> F["Zapisz źródła, ograniczenia i następny krok"]
+    C --> F
+```
+
+Alternatywa tekstowa: zacznij od stanu i bezpieczeństwa. Przy alarmie zmień priorytet natychmiast. Gdy nie wiesz, zadaj pytanie, które może rozstrzygnąć dalszy tryb; nie kompletuj arkusza kosztem pomocy. Przy braku stwierdzonego alarmu uporządkuj opis i odnotuj niewiadome. Ten schemat uczy organizacji wywiadu; nie jest narzędziem triage zastępującym procedury.
+
+| Przypadek fikcyjny | Ustalenie w zapisie | Błąd do wychwycenia |
+|---|---|---|
+| A. Dorosła osoba kaszle od trzech dni, teraz zgłasza wyraźną trudność oddychania w spoczynku i kaszel z krwią. | Najpierw reakcja zgodna z miejscową procedurą nagłą; czas kaszlu nie jest najważniejszym elementem przekazu. Nie diagnozuj krwawienia ani przyczyny. | Zakończenie oceny stwierdzeniem „to na pewno ostry wirusowy kaszel, bo trwa krótko”. |
+| B. W relacji osoby dorosłej kaszel jest obecny od dziewięciu tygodni, nasila się w pracy, w dwa wolne dni jest go mniej; nie zgłasza krwi ani problemu z oddychaniem w spoczynku. | Czas mieści się w ramie przewlekłego kaszlu u dorosłych. Zapisz dokładną relację, czynniki w pracy i ustalone odpowiedzi na pytania o pilność; przyczynę pozostaw do oceny. | Kategoryczne przypisanie choroby zawodowej na podstawie dwóch dni przerwy albo pominięcie uporczywego objawu. |
+| C. Opiekun zgłasza kaszel dziecka „od około pięciu tygodni”. Żłobek dopiero dziś mówi o możliwym epizodzie zakrztuszenia, nikt nie potwierdził związku czasowego. | Zaznacz różne źródła, niepewny czas i informację o możliwym incydencie do przekazania w ocenie pediatrycznej; nie stosuj progu dorosłych do uspokajania opiekuna. Jeśli wystąpią obecne trudności oddechowe, zacznij od procedury pilności. | Wniosek „do ośmiu tygodni nie można nic zrobić” albo diagnoza ciała obcego z niepewnej relacji. |
+
+[CSV dla obserwatora](materialy/2_3_karta_wywiadu.csv) pozwala kodować źródło, zdarzenie, towarzyszące objawy i niewiadome bez danych pacjentów. Nie zastępuje instrukcji medycznej ani dokumentacji medycznej. Dwie osoby oceniające mogą porównać, czy zgadzają się co do tej samej wypowiedzi, zamiast oceniać styl rozmówcy.
+
+## 6. Ćwiczenie z przekazu i odpowiedzi
+
+**Zadanie 1.** Zamień „chronik, prawdopodobnie z pracy” na dwuzdaniowy przekaz możliwy do zweryfikowania przez innego słuchacza. **Możliwa odpowiedź:** „Osoba zgłasza kaszel od dziewięciu tygodni, o większym nasileniu w pracy i mniejszym w dwa ostatnie dni wolne. Źródłem jest relacja osoby; nie ustalono przyczyny ani nie wykonano w tej symulacji badania oceniającego ekspozycję”.
+
+**Zadanie 2.** W karcie A uczestnik zadał cztery dobre pytania, lecz nie zmienił priorytetu mimo niepokojącej odpowiedzi. **Klucz:** odnotuj, że pytania były rzeczowe, ale nie zastępują odpowiedniej reakcji w chwili ujawnienia sytuacji nagłej. Nie wyrównuj uchybienia sumą innych punktów. Jeżeli prowadzący nie podał danych, wpisz „brak okazji do obserwacji” i odegraj scenę ponownie z identycznym warunkiem ujawnienia.
+
+**Zadanie 3.** W kontekście C rozróżnij „pierwsze wspomnienie opiekuna”, „nowa informacja od żłobka” i „nieustalone, czy początek kaszlu miał związek z tym zdarzeniem”. **Klucz:** zapisz je w tym porządku, bez rekonstruowania brakującego związku.
+
+[Samokontrola GIFT](question-bank/2_3.gift) sprawdza opis i granice wnioskowania. Nie stanowi potwierdzenia umiejętności klinicznej.
+
+## Materiały audiowizualne i źródła internetowe
+
+[European Lung Foundation: Chronic Cough Patient Conference](https://europeanlung.org/en/get-involved/events/chronic-cough-patient-conference/), sesja 1 z wydarzenia online 7 maja 2022 r. Organizatorzy: European Lung Foundation i współpracownicy NeuroCough (ERS). Sprawdzono stronę wydawcy 04.12.2026: opis poszczególnych sesji oraz obecność nagrań. Podstawowa ścieżka angielska według opisu, a osobne językowe pozycje to materiał alternatywny, nie dodatkowy dowód. Odtwarzanie, napisy, prawo do osadzania poza stroną wydawcy oraz ponownego użycia niepotwierdzone. To spotkanie informacyjne i perspektywa pacjencka, nie wytyczna ani materiał do diagnozy. **Zadanie niezależne od dostępu do odtwarzacza:** na podstawie §3 i informacji BTS o wpływie kaszlu na funkcjonowanie [3] zaproponuj dwa otwarte pytania i wskaż, dlaczego nasilenie problemu w życiu codziennym nie przesądza o jego przyczynie.
+
 ## Piśmiennictwo (Vancouver)
 
 1. Pacjent.gov.pl. Na ratunek [Internet; cyt. 4 gru 2026]. [Polska organizacja pomocy w nagłym zagrożeniu](https://pacjent.gov.pl/na-ratunek).
