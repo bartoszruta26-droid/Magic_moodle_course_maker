@@ -65,6 +65,7 @@
 - Skale oceny nasilenia duszności
 - Czynniki wyzwalające, łagodzące i ograniczenia funkcjonalne
 ### 2.3. Kaszel
+- [Rozdział roboczy: wywiad, dynamika i granice interpretacji](2_3_kaszel.md)
 - Kaszel ostry, podostry i przewlekły
 - Kaszel suchy, produktywny, napadowy i szczekający
 - Pora występowania i czynniki prowokujące
