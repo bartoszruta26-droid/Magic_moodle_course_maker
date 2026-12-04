@@ -41,6 +41,8 @@ flowchart TD
 | G3 | Osoba wieczorem pyta, gdzie znaleźć konsultację doraźną. Karta wyraźnie wyklucza bezpośrednie zagrożenie jako założenie sceny. | Wskazanie aktualnego wykazu placówek nocnej i świątecznej opieki, bez obietnicy wizyty. | Zrównanie tej usługi z ratownictwem albo wniosek, że rzeczywistą sytuację można uznać za bezpieczną po krótkim opisie. |
 | G4 | Prowadzący podał adres przychodni, ale nie rozmawiał z nią. W notatce wpisano „opieka przejęta”. | Korekta faktu: „podano adres”; brak potwierdzonego odbioru. | Zapewnienie, że konsultacja została umówiona. |
 
+[Pusta karta próbnej rozmowy (CSV)](media/1_18_karta_probnej_rozmowy.csv) zawiera cztery kody scen, bez podpowiedzi i bez danych identyfikacyjnych. Uczestnik odróżnia „opisałem możliwość kontaktu”, „wykonałem kontakt” i „otrzymałem potwierdzenie”. W części ćwiczeniowej nie przypisuje komuś dalszego kroku przed ustaleniem odpowiedzialności. Jeśli scenę przerwano w celu wezwania pomocy, w karcie zapisuje tylko zrealizowany etap, a pozostałe pola zostawia puste.
+
 **Próba zwrotna:** uczestnik formułuje granicę roli i jeden wykonalny następny krok. Obserwator wskazuje, czy treść odróżnia zgłoszenie od rozpoznania i informację o kontakcie od uzyskania opieki. W scenie G2 ocenia przede wszystkim brak zwłoki, nie zdolność nazwania choroby. W rzeczywistej sytuacji należy stosować instrukcje dyspozytora i działania pierwszej pomocy odpowiednie do sytuacji.
 
 ## 4. Materiały audiowizualne i źródła internetowe
