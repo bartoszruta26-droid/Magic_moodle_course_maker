@@ -395,4 +395,18 @@ final class local_magicmoodle_sync_external_test extends advanced_testcase {
         $this->expectException(\invalid_parameter_exception::class);
         \local_magicmoodle\external\edit_course_content::execute($course->id, json_encode($add));
     }
+    public function test_chunk_read_pins_file_identity_and_bounds(): void {
+        $course = $this->create_sync_course();
+        $bytes = "binary\0example";
+        $resource = create_resource::execute($course->id, 1, 'File', 'sample.bin', base64_encode($bytes));
+        $hash = sha1($bytes);
+        $first = \local_magicmoodle\external\read_media_chunk::execute($course->id, $resource['cmid'], 0, '/', 'sample.bin', $hash, 0, 5);
+        $last = \local_magicmoodle\external\read_media_chunk::execute($course->id, $resource['cmid'], 0, '/', 'sample.bin', $hash, 5, 20);
+        $this->assertSame($bytes, base64_decode($first['data']) . base64_decode($last['data']));
+        $this->assertFalse($first['eof']);
+        $this->assertTrue($last['eof']);
+        $this->assertSame(strlen($bytes), $last['total']);
+        $this->expectException(\invalid_parameter_exception::class);
+        \local_magicmoodle\external\read_media_chunk::execute($course->id, $resource['cmid'], 0, '/', 'sample.bin', str_repeat('0', 40), 0, 5);
+    }
 }
