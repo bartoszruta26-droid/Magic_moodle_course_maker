@@ -237,3 +237,15 @@ def test_moodle_xml_rejects_invalid_category():
     bank = parse_gift("::q:: Question? {=Yes ~No}")
     with pytest.raises(ValueError, match="Kategoria Moodle XML"):
         to_moodle_xml(bank, category="")
+
+
+@pytest.mark.parametrize("body", ["TRUEISH", "FALSELY", "#12oops", "#12:1..2", "#12:-1"])
+def test_gift_rejects_malformed_boolean_and_numeric_answers(body):
+    with pytest.raises(GiftParseError):
+        parse_gift("::bad:: Test? {" + body + "}")
+
+
+def test_numeric_answer_retains_feedback():
+    question = parse_gift("::num:: Test? {#12.5:0.25#Good}").questions[0]
+    assert question.answers[0].feedback == "Good"
+    assert question.tolerance == 0.25

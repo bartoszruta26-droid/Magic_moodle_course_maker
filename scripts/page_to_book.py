@@ -223,7 +223,7 @@ def convert(course, base: Path, dry_run: bool, backup: bool) -> Stats:
                 txt = syml.read_text(encoding="utf-8", errors="replace")
                 if f"ref: {bookdir.name}" in txt or f'ref: "{bookdir.name}"' in txt:
                     st.skipped += 1  # już przekonwertowane
-                else:
+                elif pages and (dry_run or (chap.is_file() and all(pg.read_bytes() == chap.read_bytes() for pg in pages))):
                     new_txt, changed = swap_section_yaml(txt, bookdir.name, t.order)
                     if changed:
                         if not dry_run:

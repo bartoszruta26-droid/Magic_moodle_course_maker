@@ -13,26 +13,46 @@
 set -euo pipefail
 TOC="${1:?uzycie: $0 <spis-tresci.txt> [nazwa-kursu]}"; shift
 NAME="${1:-}"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export PYTHONPATH="$SCRIPT_DIR${PYTHONPATH:+:$PYTHONPATH}"
 
 # 1. kolejny wolny numer NN w courses/
-NUM=$(ls -1 courses/ 2>/dev/null | grep -oE '^([0-9]{2})-' | sed 's/-//' | sort -n | tail -1)
-NUM=$(( ${NUM:-0} + 1 ))
+NUM=0
+for directory in courses/[0-9][0-9]-*/; do
+  [[ -d "$directory" ]] || continue
+  prefix=${directory#courses/}
+  value=$((10#${prefix:0:2}))
+  if (( value > NUM )); then NUM=$value; fi
+done
+NUM=$((NUM + 1))
+if (( NUM > 99 )); then
+  echo "Brak wolnego dwucyfrowego numeru kursu." >&2
+  exit 2
+fi
 NN=$(printf '%02d' "$NUM")
 
 # 2. slug nazwy kursu (python course_toc.slugify - ta sama funkcja co w generatorach)
 if [ -n "$NAME" ]; then
-  SLUG=$(python3 -c "import sys; sys.path.insert(0,'scripts'); from course_toc import slugify; print(slugify(sys.argv[1], 45))" "$NAME")
+  SLUG=$(python3 -c "import sys; from course_toc import slugify; print(slugify(sys.argv[1], 45))" "$NAME")
 else
-  SLUG=$(python3 -c "import sys,re; sys.path.insert(0,'scripts'); from course_toc import parse_course, slugify; c=parse_course(sys.argv[1]); print(slugify(re.sub(r'(?i)(kwalifikacyjny|kurs|zawodowy|certyfikowanego)', '', c.name), 45))" "$TOC")
+  SLUG=$(python3 -c "import sys,re; from course_toc import parse_course, slugify; c=parse_course(sys.argv[1]); print(slugify(re.sub(r'(?i)(kwalifikacyjny|kurs|zawodowy|certyfikowanego)', '', c.name), 45))" "$TOC")
+fi
+if [[ ! "$SLUG" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]]; then
+  echo "Niepoprawny slug kursu." >&2
+  exit 2
 fi
 BASE="courses/${NN}-${SLUG}"
+if [[ -e "$BASE" || -L "$BASE" ]]; then
+  echo "Katalog kursu już istnieje: $BASE" >&2
+  exit 2
+fi
 
 # 3. szkic pustych plikow + stuby stron + szablony quizow
-python3 scripts/scaffold_course.py --toc "$TOC" --base "$BASE"
-python3 scripts/gen_page_stubs.py  --toc "$TOC" --base "$BASE"
-python3 scripts/gen_quiz_templates.py --toc "$TOC" --base "$BASE"
+python3 "$SCRIPT_DIR"/scaffold_course.py --toc "$TOC" --base "$BASE"
+python3 "$SCRIPT_DIR"/gen_page_stubs.py  --toc "$TOC" --base "$BASE"
+python3 "$SCRIPT_DIR"/gen_quiz_templates.py --toc "$TOC" --base "$BASE"
 
 # 4. kontrola struktury wzgledem spisu tresci.
 # Nie ignoruj bledu: przy set -e skrypt ma zakonczyc sie niepowodzeniem.
-python3 scripts/scaffold_course.py --toc "$TOC" --base "$BASE" --check
+python3 "$SCRIPT_DIR"/scaffold_course.py --toc "$TOC" --base "$BASE" --check
 echo "Kurs szkicowy gotowy: $BASE"

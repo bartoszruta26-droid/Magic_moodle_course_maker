@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+import math
 from dataclasses import dataclass, field
 from typing import Iterable
 
@@ -148,9 +149,10 @@ def _parse_one(name: str, text: str, body: str, line: int) -> Question:
         )
     normalized = body.strip()
     upper = normalized.upper()
-    if upper.startswith("TRUE") or upper.startswith("FALSE"):
-        correct = upper.startswith("TRUE")
-        feedback = normalized[4 if correct else 5:].lstrip("#").strip()
+    tf = re.fullmatch(r"(TRUE|FALSE)(?:\s*#(.*))?", normalized, re.I | re.S)
+    if tf:
+        correct = tf.group(1).upper() == "TRUE"
+        feedback = (tf.group(2) or "").strip()
         return Question(name, "truefalse", text, (
             Answer("true", 100.0 if correct else 0.0),
             Answer("false", 0.0 if correct else 100.0),
@@ -160,13 +162,15 @@ def _parse_one(name: str, text: str, body: str, line: int) -> Question:
         return Question(name, "essay", text, source_line=line)
 
     if upper.startswith("#"):
-        match = re.match(r"#\s*([+-]?(?:\d+(?:\.\d*)?|\.\d+))(?:\s*:\s*([\d.]+))?", normalized)
+        match = re.fullmatch(r"#\s*([+-]?(?:\d+(?:\.\d*)?|\.\d+))(?:\s*:\s*(\d+(?:\.\d*)?|\.\d+))?\s*(?:#(.*))?", normalized, re.S)
         if not match:
             raise GiftParseError(f"Linia {line}: niepoprawna odpowiedź numeryczna.")
         value = float(match.group(1))
         tolerance = float(match.group(2)) if match.group(2) else 0.0
+        if not math.isfinite(value) or not math.isfinite(tolerance):
+            raise GiftParseError(f"Linia {line}: wartość numeryczna musi być skończona.")
         return Question(name, "numerical", text, (
-            Answer(str(value), 100.0),
+            Answer(str(value), 100.0, (match.group(3) or "").strip()),
         ), tolerance=tolerance, source_line=line)
 
     numeric = re.match(

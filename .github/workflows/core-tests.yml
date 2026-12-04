@@ -15,6 +15,8 @@ jobs:
         run: |
           bash -n scripts/scaffold.sh
           bash -n tests/shell/test_scaffold_validation.sh
+          bash -n scripts/validators/validate_course.sh
+          bash -n scripts/validators/validate_gift.sh
       - name: Test scaffold validation failure handling
         run: bash tests/shell/test_scaffold_validation.sh
       - uses: actions/setup-python@v5
@@ -28,6 +30,10 @@ jobs:
       - run: python -m compileall -q magic_moodle webui tui desktopgui api
       - name: Check WebUI JavaScript syntax
         run: node --check webui/static/app.js
+      - name: Smoke test legacy validation wrappers
+        run: |
+          bash scripts/validators/validate_course.sh courses/03-kurs-masazysta-med10
+          bash scripts/validators/validate_gift.sh courses/03-kurs-masazysta-med10/question-bank
       - name: Smoke test existing MED.10 course structure
         run: python -m magic_moodle inspect courses/03-kurs-masazysta-med10
       - name: Validate MED.10 GIFT question bank

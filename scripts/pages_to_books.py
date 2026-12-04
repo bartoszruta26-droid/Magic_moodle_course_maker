@@ -161,7 +161,8 @@ def convert_section(sec: Path, dry_run: bool, keep_pages: bool, stats: dict) -> 
         if src.is_symlink():
             stats["skipped"] += 1
             continue
-        text = src.read_text(encoding="utf-8")
+        raw = src.read_bytes()
+        text = raw.decode("utf-8")
         body = re.sub(r"^<!--.*?-->\s*", "", text, count=1, flags=re.DOTALL)
         title = title_from_md(body, src.stem)
         slug = chapter_slug(src)
@@ -198,7 +199,7 @@ def convert_section(sec: Path, dry_run: bool, keep_pages: bool, stats: dict) -> 
 
         if not dry_run:
             chapters_dir.mkdir(parents=True, exist_ok=True)
-            dst.write_text(content, encoding="utf-8")
+            dst.write_bytes(raw)
         chapters.append({"title": title, "subchapter": False, "content_file": cf, "hidden": False})
         existing_files.add(cf)
         moved.append(src)

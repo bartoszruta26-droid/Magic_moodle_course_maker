@@ -83,3 +83,20 @@ for module in course.modules:
             assert f"## {subtopic.num} {subtopic.title}" in content, (page, subtopic.num)
 print("OK: nazwy stron, odnośniki i szkielety odpowiadają rzeczywistemu TOC.")
 PY
+
+# Empty courses directory and zero-padded 08/09 must not fail before validation.
+for existing in none 08 09 99; do
+  CASE="$TMP/case-$existing"
+  mkdir -p "$CASE"
+  if [[ "$existing" != none ]]; then mkdir -p "$CASE/courses/$existing-existing"; fi
+  set +e
+  OUTPUT="$(cd "$CASE" && PATH="$TMP/bin:$PATH" bash "$ROOT/scripts/scaffold.sh" "$TMP/toc.txt" "Test Course" 2>&1)"
+  STATUS=$?
+  set -e
+  if [[ "$existing" == 99 ]]; then
+    [[ "$STATUS" == 2 && "$OUTPUT" == *"Brak wolnego"* ]]
+  else
+    [[ "$STATUS" == 23 ]]
+  fi
+done
+echo "OK: pusty katalog i numeracja dziesiętna 08/09/99."
