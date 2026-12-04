@@ -292,6 +292,20 @@ Biuro Prasowe Stolicy Apostolskiej podaje wystąpienia z konferencji prasowej pr
 
 W karcie wpisz typ wykorzystanego materiału, adres, datę kontroli i jedną granicę znaczenia. Uczestnik otrzymuje informację zwrotną w rodzaju „użyłaś prawidłowego tytułu, ale etykieta rangi nie wynika z tekstu”, a nie ocenę jego wiary, życia rodzinnego lub historii religijnej. W pracy na źródłach weryfikacja dwóch tytułów nie oznacza, że obejrzano oba filmy. Uczymy się sprawdzać zarówno zawartość, jak i uczciwość deklaracji o wykonaniu zadania.
 
+### 15.4. Posługa katechisty: akt ustanawiający a jego prezentacja
+
+[Lettera Apostolica Antiquum ministerium – Papa Francesco istituisce il ministero di catechista](https://www.youtube.com/watch?v=xIV64KHQpuo), Vatican News, YouTube, 11 maja 2021 r. Tytuł włoski i nazwa kanału potwierdzone 4 grudnia 2026 r. To zapis prezentacji prasowej odrębnej od materiału o Dyrektorium z 2020 r. Nie sprawdzono odtwarzania, ścieżek, napisów ani licencji. [Urzędowy tekst prezentacji](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/05/11/210511b.html) dokumentuje wydarzenie i osoby mówiące. [Polski tekst aktu Franciszka](https://www.vatican.va/content/francesco/pl/motu_proprio/documents/papa-francesco-motu-proprio-20210510_antiquum-ministerium.html) służy do ustalenia tego, co sam akt ustanawia.¹⁵ To dwie funkcje źródłowe w jednym zadaniu, nie dwa niezależne świadectwa tej samej deklaracji.
+
+**Przypadek M.** Organizator zajęć przygotował kartę z trzema nagłówkami: „kurs przyznaje posługę”, „Biuro Prasowe ustanawia posługę” i „list papieski ustanawia posługę, a konferencja ją objaśnia”. Zadanie nie polega na ocenie osoby zapisanej na kurs. Polega na porównaniu opisów z rzeczywistymi źródłami. Ostrożny podpis oddaje różnicę między papieskim aktem ustanawiającym, wyjaśnieniem prelegentów i właściwą realizacją w Kościele lokalnym. Z faktu, że katecheta korzysta z tej lekcji, nie wynika ustanowienie do posługi ani możliwość samodzielnego stanowienia norm. Nie dopisuj przebiegu instytucji na podstawie montażu filmu.
+
+| Pytanie | Gdzie sprawdzić | Co zostaje do ustalenia |
+|---|---|---|
+| Kto podjął akt i czego on dotyczy? | Tekst *Antiquum ministerium*, zwłaszcza nr 8–9 | Jak dotyczy określonej praktyki, dla której sprawdza się właściwe źródła |
+| Kto objaśniał wydarzenie w dniu publikacji? | Urzędowy tekst konferencji i metadane filmu | Jak dokładnie wypowiedziano dane zdanie, jeśli film nie był odtworzony |
+| Czy karta szkoleniowa nadaje uczestnikowi kościelną posługę? | Rzeczywista dokumentacja i kompetentna władza, nie własna karta | Ustalenie właściwego trybu dla tego Kościoła lokalnego |
+
+**Klucz:** wybierz trzeci nagłówek i dopisz po jednym odnośniku do każdego rodzaju źródła. Gdy priorytetem jest dostępność, zadanie można zaliczyć wyłącznie na podstawie dwóch tekstów. Nie wymaga się odtwarzania ani publikowania odpowiedzi uczestnika.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) z [KPK, kan. 747–755](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html). Wybierz kanon określający kryterium albo granicę nadawania rangi i zacytuj jego numer, nie wymyślając fragmentu. Wstępny warsztat nie wymaga filmu; osobne źródła audiowizualne będą dodawane po sprawdzeniu konkretnej treści i wykorzystania.
@@ -300,6 +314,8 @@ Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican
 
 - [March 25 2026, General Audience - Pope Leo XIV](https://www.youtube.com/watch?v=JUabAWNWirk), Vatican News, YouTube, 25.03.2026. Tytuł i kanał potwierdzono w oEmbed 4.12.2026. Odtwarzanie, napisy, język całego nagrania i licencja niepotwierdzone. [Oficjalny polski tekst audiencji](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260325-udienza-generale.html) i *Lumen gentium* 25 pozwalają wykonać zadanie z § 15.1 bez odtwarzacza. Publikacja kościelna; nie jest nowym kodeksem prawa.²² ²³
 - [Conferenza Stampa di presentazione del Direttorio per la Catechesi](https://www.youtube.com/watch?v=R6N27C1bBZs), Vatican News, YouTube, 25.06.2020. Metadane tytułu i kanału potwierdzono 4.12.2026. Tytuł i opis włoskie; nie sprawdzono języka całej ścieżki, odtwarzania, napisów ani licencji. [Tekst konferencji u wydawcy](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2020/06/25/200625c.html) stanowi niezależną alternatywę i pozwala wykonać zadanie z § 15.2. Publikacja katolicka; prezentacja dokumentu, nie cały dokument.¹⁶ ²⁴
+
+- [Prezentacja *Antiquum ministerium*](https://www.youtube.com/watch?v=xIV64KHQpuo), Vatican News, YouTube, 11.05.2021, metadane potwierdzone 4.12.2026; bez potwierdzenia odtwarzania, ścieżki i napisów. Alternatywa źródłowa i zadanie w § 15.4.
 
 ## Bibliografia
 
@@ -332,3 +348,6 @@ Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican
 22. Leon XIV. Na fundamencie Apostołów. Kościół w swoim wymiarze hierarchicznym: audiencja generalna [Internet]. Watykan; 2026 mar 25 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260325-udienza-generale.html.
 23. Vatican News. March 25 2026, General Audience - Pope Leo XIV [wideo w Internecie]. YouTube; 2026 mar 25 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=JUabAWNWirk.
 24. Vatican News. Conferenza Stampa di presentazione del Direttorio per la Catechesi [wideo w Internecie]. YouTube; 2020 cze 25 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=R6N27C1bBZs.
+
+25. Biuro Prasowe Stolicy Apostolskiej. Press Conference to present the Apostolic Letter *Antiquum ministerium* [Internet]. Watykan; 2021 maj 11 [cyt. 2026 gru 4]. Dostęp: https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/05/11/210511b.html.
+26. Vatican News. Lettera Apostolica Antiquum ministerium – Papa Francesco istituisce il ministero di catechista [wideo w Internecie]. YouTube; 2021 maj 11 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=xIV64KHQpuo.
