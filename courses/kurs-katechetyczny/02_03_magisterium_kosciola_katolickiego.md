@@ -63,16 +63,33 @@ W *Donum veritatis* nr 23–24 opisano odpowiedź na różne rodzaje nauczania o
 
 **Przypadek C:** osoba opisuje wizerunek z nagrania słowami „Papież używa tej ilustracji, więc to wiążąca definicja”. Najpierw ustal, czy obraz i jego podpis pochodzą z wystąpienia, redakcji nagrania czy karty kursu. Następnie odszukaj określony ustęp, z którym ilustracja ma związek. **Klucz:** można wykazać różnicę między komentarzem a znaczeniem twierdzenia, nawet jeśli nie ustalono kwalifikacji tego twierdzenia. Nie zamieniaj prośby o źródło na ocenę osobistej wiary.
 
+## 5. Zmysł wiary i słuchanie: co wykazuje ankieta, a czego nie wykazuje
+
+W *Lumen gentium* nr 12 podmiotem opisu jest lud Boży żyjący wiarą, a nie dowolnie dobrana grupa respondentów.³ Międzynarodowa Komisja Teologiczna określa w opracowaniu o *sensus fidei* nr 113–119 różnicę między zmysłem wiary a opinią publiczną lub przewagą arytmetyczną.⁸ W kursie oznacz opracowanie Komisji jako dokument teologicznej komisji, nie nową definicję soborową. Nie używaj liczby głosów w ankiecie do automatycznego orzekania, co Kościół definitywnie naucza. Nie wynika z tego, że wyniki ankiety są bezużyteczne: mogą pokazać, czego uczestnicy nie rozumieją i jakie pytania pojawiają się w określonej wspólnocie.
+
+**Przypadek D:** ankieta w jednej grupie wykazała, że większość myli natchnienie z dosłownym podyktowaniem tekstu. Prowadzący nie może wykorzystać tego jako definicji wiary Kościoła ani jako rozpoznania duchowej kondycji uczestników. Może przeprojektować ćwiczenie, porównać odpowiedzi z konkretnymi ustępami *Dei Verbum* i sprawdzić, czy inna instrukcja pomaga rozumieć rozróżnienie. **Klucz:** ankieta tutaj jest sygnałem dydaktycznym, nie nośnikiem doktrynalnej rangi. Nie wymagaj deklaracji wiary i nie publikuj jednostkowych odpowiedzi uczestników.
+
+## 6. Audiencja i dokument soborowy: jak sprawdzić, kto co twierdzi
+
+W [audiencji Leona XIV z 11 lutego 2026 r. w polskiej publikacji Stolicy Apostolskiej](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260211-udienza-generale.html) wypowiedź o Piśmie w życiu Kościoła odsyła do *Dei Verbum* 21.¹ ⁹ Odszukaj osobno twierdzenie dokumentu i sposób, w jaki papież je objaśnia. Nie przypisuj późniejszego przykładu wprost soborowi. Gdy kursant ma tylko tytuł filmu, nie powinien przypisywać doktrynalnej rangi wymyślonemu zdaniu. Gdy ma oficjalny tekst, zakres wypowiedzi jest lepiej potwierdzony, ale nadal trzeba odróżnić objaśnianie źródła od twierdzenia, że każde zdanie wystąpienia jest definicją.
+
+**Praca krok po kroku:** (1) wskaż fragment *Dei Verbum* 21 o Piśmie i Tradycji; (2) sprawdź, który element audiencja przywołuje, a co dopowiada w jej kontekście; (3) dopisz przykład zastosowania w pracy ze słuchaczem, oznaczając, że to propozycja autora kursu. Jeśli w swoim materiale przypisujesz rangę doktrynalną zdaniu, podaj podstawę. Jeśli podstawy nie stwierdzono, pozostaw atrybucję bez samodzielnej kwalifikacji.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) z [KPK, kan. 747–755](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html). Wybierz kanon określający kryterium albo granicę nadawania rangi i zacytuj jego numer, nie wymyślając fragmentu. Wstępny warsztat nie wymaga filmu; osobne źródła audiowizualne będą dodawane po sprawdzeniu konkretnej treści i wykorzystania.
 
+- [February 11, 2026 General Audience - Pope Leo XIV](https://www.youtube.com/watch?v=UUk_6q7DgzY), Vatican News, YouTube, 11.02.2026. Potwierdzono tytuł i kanał z oEmbed 4.12.2026. Język całej ścieżki, odtwarzanie, napisy i licencja niepotwierdzone. [Polski wariant tekstowy Stolicy Apostolskiej](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260211-udienza-generale.html) umożliwia to samo zadanie w § 6, lecz nie jest transkrypcją wszystkich części spotkania. Materiał katolicki, objaśniający; nie jest to nowe orzeczenie o randze każdego cytowanego zdania.⁹ ¹⁰
+
 ## Bibliografia
 
-1. Sobór Watykański II. Dei Verbum: konstytucja dogmatyczna o Objawieniu Bożym, nr 10 [Internet]. Watykan; 1965 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html.
+1. Sobór Watykański II. Dei Verbum: konstytucja dogmatyczna o Objawieniu Bożym, nr 10 i 21 [Internet]. Watykan; 1965 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html.
 2. Kościół katolicki. Katechizm Kościoła Katolickiego: The Interpretation of the Heritage of Faith, nr 85–87 [Internet]. Watykan [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/artcile_2/iii_the_interpretation_of_the_heritage_of_faith.html.
-3. Sobór Watykański II. Lumen gentium: konstytucja dogmatyczna o Kościele, nr 25 [Internet]. Watykan; 1964 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html.
+3. Sobór Watykański II. Lumen gentium: konstytucja dogmatyczna o Kościele, nr 12 i 25 [Internet]. Watykan; 1964 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html.
 4. Kościół katolicki. Kodeks prawa kanonicznego, księga III, kan. 747–755 [Internet]. Watykan [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html.
 5. Jan Paweł II. Ad tuendam fidem: list apostolski motu proprio [Internet]. Watykan; 1998 maj 18 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_30061998_ad-tuendam-fidem.html.
 6. Kongregacja Nauki Wiary. Professio fidei i wyjaśnienie doktrynalne formuły końcowej, nr 5–10 [Internet]. Watykan; 1998 cze 29 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_1998_professio-fidei_en.html.
 7. Kongregacja Nauki Wiary. Donum veritatis: instrukcja o powołaniu teologa w Kościele, nr 23–24 [Internet]. Watykan; 1990 maj 24 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19900524_theologian-vocation_en.html.
+8. Międzynarodowa Komisja Teologiczna. Sensus fidei in the life of the Church, nr 113–119 [Internet]. Watykan; 2014 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_20140610_sensus-fidei_en.html.
+9. Leon XIV. Słowo Boże w życiu Kościoła: audiencja generalna [Internet]. Watykan; 2026 lut 11 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260211-udienza-generale.html.
+10. Vatican News. February 11, 2026 General Audience - Pope Leo XIV [wideo w Internecie]. YouTube; 2026 lut 11 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=UUk_6q7DgzY.
