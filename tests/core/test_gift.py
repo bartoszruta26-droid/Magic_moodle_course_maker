@@ -280,3 +280,14 @@ def test_incremental_source_line_preserves_late_parse_error():
     expected = source.count("\n", 0, start) + 1
     with pytest.raises(GiftParseError, match=rf"Linia {expected}: pytanie 'broken'"):
         parse_gift(source)
+
+
+@pytest.mark.parametrize("body", ["=%" + "9" * 400 + "%Tak ~Nie", "~" + "9" * 400 + "#Tak =Nie"])
+def test_rejects_nonfinite_answer_weights(body):
+    with pytest.raises(GiftParseError, match="punktacj"):
+        parse_gift("::bad:: Test? {" + body + "}")
+
+
+def test_validates_out_of_range_shortanswer_weights():
+    bank = parse_gift("::bad:: Test? {SHORTANSWER: =%150%Tak}")
+    assert any("100" in error for error in validate_question_bank(bank))
