@@ -1,0 +1,3 @@
+# Incremental early CI signal
+
+The quick_ci module maps a bounded set of known module changes to relevant regression tests and lists unknown paths explicitly. It reads a Git diff between full SHA values and does not infer a base if missing. The targeted step records runtime independently and is informational; the existing full Python matrix, PHP lint and all other required controls still run. Dependency cache remains the existing setup-python pip cache. No claim of shorter full CI until measured, and targeted selection is not complete impact analysis. Build/runtime measurement for native variants is recorded separately in native-gift-ffi. No full control is skipped.
