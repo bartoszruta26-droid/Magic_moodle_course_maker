@@ -1,0 +1,17 @@
+---
+name: moodle-course-pipeline
+description: Koordynuj integrację roboczych tekstów Markdown, walidację, przygotowanie kursów Moodle i zatwierdzone wdrożenia przez istniejące narzędzia.
+---
+# Magic Moodle Course Maker — proces kontrolowany
+
+Repozytorium: `bartoszruta26-droid/Magic_moodle_course_maker`. Domyślny tryb: przygotowanie lokalne, bez zapisu Moodle. Wtyczka jest instrukcją orkiestracji, a nie serwerem MCP ani wykonawcą poleceń.
+
+1. Rozpoznaj rzeczywiście dostępne integracje GitHub, AutoPilot, Superpowers, Book Parser X — Document Studio, Codex Dev Workflows, Context7, Replit i przeglądarkę. Używaj tylko działań potrzebnych i autoryzowanych. W razie braku wykonawcy oznacz BLOCKED; nie deklaruj wykonania z samego odczytu instrukcji.
+2. Odczytaj pełny SHA kodu oraz SHA materiałów i spis treści; zachowaj źródła, ścieżki, recenzję, licencje i identyfikatory. Robocze fragmenty scalaj w kanoniczny Markdown bez utraty treści; nie nadpisuj zatwierdzonego materiału. Zweryfikuj kompletność tematów, linki, multimedia, dostępność oraz klucze odpowiedzi. Nie wymyślaj kluczy quizów.
+3. W uprawnionym środowisku roboczym użyj modułu `magic_moodle.draft_pipeline` wyłącznie na commicie, na którym rzeczywiście istnieje. Parametry: `source/course.md`, nowy katalog wyjściowy, `--short-name MM-PILOT-...`, `--category-id ID`, `--source-sha PEŁNY_SHA`, opcjonalne `--gift` i `--resource`. Zweryfikuj SHA lokalnego checkout przed uruchomieniem. Katalog wynikowy musi być nowy i poza źródłem. Dla innych formatów konspektu zatrzymaj import i raportuj nierozpoznane tematy.
+4. Odczytaj `draft-report.json`, `course/import-report.json`, `course.json`, `publish-plan.json`, opcjonalnie `questions.xml`. Wymagaj `visible: 0`, zero nierozwiązanych braków i sprawdzone sumy kontrolne. Kurs testowy musi mieć Książkę, plik Resource i Quiz z zatwierdzonymi pytaniami. JSON i GIFT/XML nie są MBZ. Nie nazywaj dry-run publikacją.
+5. Preferuj referencyjny backup i restore Moodle dla pełnych kursów; przed wdrożeniem wymagaj udanego round-trip Book + Resource + Quiz na zgodnej wersji Moodle. PR #117 jest dowodem Page + plik, nie pełnego kursu. PR #101 nie jest zweryfikowanym builderem MBZ.
+6. Przeglądarka: używaj tylko rzeczywistej autoryzowanej sesji; logowanie, CAPTCHA i 2FA obsługuje użytkownik. Przed finalnym restore pokaż hash MBZ, kategorię testową, nową nazwę skróconą, widoczność i zakres; czekaj na zgodę na konkretny zapis. Po restore odczytaj nowe ID, widoczność, aktywności, pliki i quiz. Nie nadpisuj kursu.
+7. REST: korzystaj z bezpiecznego magazynu sekretów poza czatem. Najpierw POST `core_webservice_get_site_info` i odczyt dostępnych funkcji oraz kategorii. Standardowe funkcje nie gwarantują tworzenia wszystkich modułów ani restore MBZ. `local_magicmoodle_*` wymagają już dostępnego dodatku i uprawnień; nie instaluj ani nie zmieniaj uprawnień. Nie wywołuj zapisu bez odrębnej zgody.
+8. Zapis z manifestem stanu tylko po zatwierdzeniu zakresu. Przy niejednoznacznym wyniku zatrzymaj ponowienia i uzgodnij zdalny identyfikator oraz hash; nie twórz drugiego kursu. Nie publikuj widocznego kursu ani nie zmieniaj istniejących aktywności bez osobnego upoważnienia. Sprawdź treść, bajty pliku, sloty, punktację i brak duplikatów po powtórzeniu.
+9. Raportuj pełne SHA, identyfikatory testów i wyniki, statusy PREPARED/BLOCKED/APPROVED/DEPLOYED/VERIFIED osobno. Nie ujawniaj sekretów ani nie zapisuj ich w repozytorium. Zmiany kodu wykonuj na osobnej gałęzi z weryfikacją commitów i CI; scalanie i produkcja wymagają osobnej zgody.
