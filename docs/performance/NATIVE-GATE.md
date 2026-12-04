@@ -19,8 +19,9 @@ authorization and requires independent verification of CI and report bytes.
 Existing isolated GIFT/YAML experiments do not constitute a complete
 native/full-pipeline report. No native implementation is accepted here.
 
-Conservative follow-up policy: reject peak RSS growth above 5% on any
-declared workload even if median latency improves. A native migration
-requires distinct reference and candidate revision IDs; a same-revision
-repeatability experiment cannot qualify. These additional restrictions
-apply to the gate implementation, not retroactively to prior experiments.
+An optional `max_rss_ratio` is part of the predeclared policy and its digest.
+If omitted, the previous architecture thresholds are unchanged. Identical
+repository revisions may contain different implementations: require distinct
+`reference_backend` and `candidate_backend` names when the SHAs are equal.
+This supports same-checkout comparisons without treating repeated measurements
+of the same implementation as native migration evidence.

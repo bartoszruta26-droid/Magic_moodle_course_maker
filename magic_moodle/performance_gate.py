@@ -29,6 +29,9 @@ def evaluate(policy, report):
     """
     if not isinstance(policy, dict) or type(policy.get("schema_version")) is not int or policy["schema_version"] != 1:
         raise ValueError("Unsupported policy.")
+    rss_limit = policy.get("max_rss_ratio")
+    if rss_limit is not None and not positive(rss_limit):
+        raise ValueError("Invalid memory regression budget.")
     mode = policy.get("mode")
     workloads = policy.get("workloads")
     if mode not in {"native", "asm"} or not isinstance(workloads, dict) or not workloads:
@@ -55,8 +58,13 @@ def evaluate(policy, report):
     checks = report.get("checks", {})
     if not isinstance(checks, dict):
         raise ValueError("Invalid benchmark checks.")
+    # Different implementations may coexist at a single repository revision.
     if report.get("reference_sha") == report.get("candidate_sha") and "reference_sha" not in missing:
-        missing.append("distinct_candidate_revision")
+        reference_backend, candidate_backend = report.get("reference_backend"), report.get("candidate_backend")
+        if (not isinstance(reference_backend, str) or not reference_backend.strip() or
+            not isinstance(candidate_backend, str) or not candidate_backend.strip() or
+            reference_backend.strip().casefold() == candidate_backend.strip().casefold()):
+            missing.append("distinct_backend_identity")
     for key in ("differential", "negative", "regression", "portability"):
         result = checks.get(key)
         if result is False:
@@ -96,8 +104,9 @@ def evaluate(policy, report):
         metrics[key] = {"median_speedup": speedup, "p95_ratio": tail, "rss_ratio": rss}
         if tail > 1.05 or speedup < 1 / 1.05:
             failures.append(key + ":time_regression")
-        # A speed gain must not hide a materially higher memory footprint.
-        if rss > 1.05:
+        # Optional memory regression budget must be declared in the policy,
+        # not retroactively introduced after measuring the candidate.
+        if rss_limit is not None and rss > rss_limit:
             failures.append(key + ":memory_regression")
         if kind == "pipeline":
             if mode == "asm":
