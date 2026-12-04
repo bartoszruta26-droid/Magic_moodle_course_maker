@@ -638,4 +638,29 @@ final class local_magicmoodle_sync_external_test extends advanced_testcase {
         $this->setAdminUser();
         $this->assertSame(0, $DB->count_records('page', ['course' => $course->id]));
     }
+
+    public function test_legacy_basic_api_respects_module_and_creation_capabilities(): void {
+        global $DB;
+        $course = $this->create_sync_course();
+        $api = \local_magicmoodle\external\create_activity::class;
+        $created = $api::execute($course->id, 1, 'page', 'Protected legacy', '<p>Original</p>');
+        $teacher = $this->getDataGenerator()->create_and_enrol($course, 'editingteacher');
+        $roleid = $DB->get_field('role', 'id', ['shortname' => 'editingteacher'], MUST_EXIST);
+        assign_capability('moodle/course:manageactivities', CAP_PROHIBIT, $roleid,
+            context_module::instance($created['cmid'])->id, true);
+        assign_capability('mod/page:addinstance', CAP_PROHIBIT, $roleid,
+            context_course::instance($course->id)->id, true);
+        $this->setUser($teacher);
+        foreach (['Protected legacy', 'Forbidden new page'] as $name) {
+            try {
+                $api::execute($course->id, 1, 'page', $name, '<p>Forbidden</p>');
+                $this->fail('Legacy endpoint must enforce the same capabilities.');
+            } catch (required_capability_exception $e) {
+                $this->assertInstanceOf(required_capability_exception::class, $e);
+            }
+        }
+        $this->setAdminUser();
+        $this->assertSame(1, $DB->count_records('page', ['course' => $course->id]));
+        $this->assertSame('<p>Original</p>', $DB->get_field('page', 'content', ['id' => $created['instanceid']]));
+    }
 }

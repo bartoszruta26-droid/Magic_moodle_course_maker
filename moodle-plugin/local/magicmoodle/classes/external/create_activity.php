@@ -146,6 +146,7 @@ class create_activity extends \external_api {
                         throw new invalid_parameter_exception('An activity with this name already has a different source idnumber. Refusing to reuse it.');
                     }
     
+                    require_capability('moodle/course:manageactivities', \context_module::instance($existing->id));
                     // Re-publishing a source activity is an update, not a no-op.
                     // Keep the existing course-module and module-instance identifiers.
                     $transaction = $DB->start_delegated_transaction();
@@ -226,6 +227,7 @@ class create_activity extends \external_api {
             if ($guard !== null && $guard['cmid'] !== 0) {
                 throw new invalid_parameter_exception('Existing activity not found; refusing to create a replacement.');
             }
+            require_capability('mod/' . $params['modname'] . ':addinstance', $context);
             $moduleid = $DB->get_field('modules', 'id', ['name' => $params['modname']], MUST_EXIST);
             $safecontent = clean_text($params['content'], FORMAT_HTML);
     
