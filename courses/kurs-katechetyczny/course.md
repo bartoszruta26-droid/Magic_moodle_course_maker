@@ -88,7 +88,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.5. Katechizm Kościoła Katolickiego i jego cztery części
 - Plik: `02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md`
-- Status: rozbudowany materiał roboczy. Cztery pracownie i synteza 1 Kor 11, 50 916 znaków przed bibliografią, 11 przypadków, 5 SVG, 14 pytań i 3 nagrania z metadanymi. Do uzupełnienia: nagrania, niezależna recenzja i Moodle. [Bank GIFT](question-bank/02_05.gift). [Materiał](02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md).
+- Status: rozbudowany materiał roboczy. Cztery pracownie i synteza 1 Kor 11, 56 850 znaków przed bibliografią, 11 przypadków, 5 SVG, 14 pytań i 10 odrębnych nagrań z metadanymi i wariantami tekstowymi PL. Do uzupełnienia: odtwarzanie i napisy, niezależna recenzja i Moodle. [Bank GIFT](question-bank/02_05.gift). [Materiał](02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md).
 
 #### 2.6. Kodeks prawa kanonicznego Kościoła łacińskiego
 - Plik: `02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md`

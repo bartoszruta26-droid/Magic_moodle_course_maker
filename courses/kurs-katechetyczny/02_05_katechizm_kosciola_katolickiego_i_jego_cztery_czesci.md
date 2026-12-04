@@ -1,6 +1,6 @@
 # 2.5. Katechizm Kościoła Katolickiego i jego cztery części
 
-> **Lekcja robocza.** Mapa czterech części, warsztat o chrzcie, osobne pracownie wiary, liturgii, moralności i modlitwy oraz synteza oparta na 1 Kor 11. Przykłady nie zastępują tekstu Katechizmu, zatwierdzonego programu lokalnego ani kompetentnej decyzji kanonicznej. Propozycje o wieku, uprawnieniach i kolejności celebracji wymagają odrębnej podstawy. Do uzupełnienia: kolejne zweryfikowane materiały, recenzja i Moodle.
+> **Lekcja robocza.** Mapa czterech części, warsztat o chrzcie, osobne pracownie wiary, liturgii, moralności i modlitwy oraz synteza oparta na 1 Kor 11. Przykłady nie zastępują tekstu Katechizmu, zatwierdzonego programu lokalnego ani kompetentnej decyzji kanonicznej. Propozycje o wieku, uprawnieniach i kolejności celebracji wymagają odrębnej podstawy. Do dalszej kontroli: odtwarzanie i napisy, niezależna recenzja i Moodle.
 
 ## 1. Skąd wiadomo, jak czytać całość?
 
@@ -386,6 +386,52 @@ Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciol
 ### 5.4. Tekst do porównania z przewodnikiem lokalnym
 
 [Katechizm według bł. Edmunda Bojanowskiego](https://www.vaticannews.va/pl/kosciol/news/2023-04/katechizm-wedlug-bl-edmunda-bojanowskiego.html), materiał informacyjny polskiej redakcji Vatican News, 12.04.2023. Na stronie potwierdzono tytuł, autora relacji i opis wykorzystania układu czterech części w materiale skierowanym głównie do rodziców. Wersję podano jako **źródło tekstowe**, nie licząc jej jako nagrania. Porównaj metodę dialogową opisaną w relacji z podziałem KKK 13–17 oraz zasadą adaptacji w KKK 23–25. Pytanie: które zdanie opisuje metodę przekazu, a które odsyła do nauki Kościoła? Wspólny układ nie czyni z pomocy autorskiej drugiego tekstu typicznego.¹ ³⁰
+
+### 5.5. Siedem dodatkowych pomocy: od czytania tekstu do działania
+
+Weryfikacja 4.12.2026: potwierdzono publikacje i zakres opisany poniżej. Nie potwierdzano odtworzenia, kompletnej ścieżki językowej, napisów ani ich synchronizacji; język zaznaczono według danych wydawców. Nagrania pozostają u wydawców; zgody do ich kopiowania i warunków osadzania nie ustalono. Przy każdej wersji użyj wskazanej alternatywy tekstowej PL lub polskiego odczytu punktów KKK. Wydawnictwa i instytucje podano ze względu na konkretną publikację, nie jako źródło nowych obowiązków w Polsce.
+
+#### 5.5.1. Jak korzystać z Katechizmu?
+
+[How the Catechism Works](https://ascensionpress.com/pages/media-episode/ciy-ep5-how-the-catechism-works), Ascension, ks. Mike Schmitz, podcast EN (USA). Strona konkretnego odcinka podaje 2.01.2023 i długość 15 min. Odcinek jest objaśnieniem wydawcy; nawet deklaracja zgodności na stronie nie czyni z niego nowego tekstu KKK.
+
+**Zadanie i alternatywa tekstowa PL.** Do §2: KKK 13–17 daje mapę czterech części, a 18–25 podpowiada kierunki korzystania z tekstu i jego adaptacji. Na podstawie tych punktów opracuj dwuzdaniowy przewodnik: gdzie zacząć i do jakiego tekstu sięgnąć, aby zweryfikować parafrazę.
+
+#### 5.5.2. Początek wiary i język prologu
+
+[To Know and Love God](https://ascensionpress.com/pages/media-episode/ciy-ep4-to-know-and-love-god), Ascension, ks. Mike Schmitz, podcast EN (USA). Strona odcinka potwierdza rozpoczęcie od prologu i długość 16 min w wykazie wydawcy. Nie traktuj tytułowej interpretacji jako osobnego dogmatu ani przewodnika dobrej reakcji na każde doświadczenie.
+
+**Zadanie i alternatywa tekstowa PL.** Do §4.5: przeczytaj KKK 1–3. Ułóż osobne zdanie o inicjatywie Boga i osobne o zadaniu przekazywania wiary. Które twierdzenie nie wymaga od rozmówcy publicznego opowiadania o własnym życiu?
+
+#### 5.5.3. Chrzest: opis, celebracja i efekt
+
+[The Sacraments: Baptism](https://www.youtube.com/watch?v=YK6TjUrndC4), United States Conference of Catholic Bishops, YouTube, kontekst katechezy EN (USA). Osadzony odsyłacz na stronie USCCB oraz tytuł i kanał w metadanych YouTube (oEmbed 200). Film nie jest instrukcją oceny konkretnej celebracji ani zastępstwem lokalnego zatwierdzonego programu.
+
+**Zadanie i alternatywa tekstowa PL.** Do §4: porównaj KKK 1213 i 1267. Pierwszy punkt przedstawia miejsce chrztu w życiu chrześcijańskim i wśród sakramentów, drugi wskazuje włączenie w Kościół. Oznacz w swoich notatkach, co jest teologicznym twierdzeniem, a co pytaniem o przebieg obrzędu. Materiał tekstowy: [USCCB o chrzcie i inicjacji](https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/baptism).
+
+#### 5.5.4. Pokuta: od odczytania normy do pracy z językiem
+
+[The Sacraments: Penance](https://www.youtube.com/watch?v=MfljhoCKfog), United States Conference of Catholic Bishops, YouTube, kontekst katechezy EN (USA). Osadzenie na stronie USCCB i kanał potwierdzone (oEmbed 200). To osobny film, nie wariant nagrania o chrzcie. Nie nadaje prawa do wypytywania o spowiedź.
+
+**Zadanie i alternatywa tekstowa PL.** Do §4.7: w KKK 1422 odszukaj dwa kierunki pojednania. Opisz je na fikcyjnym przykładzie, nie pytając o czyjąkolwiek spowiedź. KKK 1423–1424 pokazuje też, że różne nazwy podkreślają różne aspekty tego samego sakramentu.
+
+#### 5.5.5. Katecheta: prezentacja a sposób towarzyszenia
+
+[Katecheci - Papieskie Wideo 12 – Grudzień 2021](https://www.youtube.com/watch?v=eN1jgt5xAuM), Pope’s Worldwide Prayer Network z Vatican Media, kanał Papieskie Wideo, YouTube. Potwierdzono tytuł, kanał (oEmbed 200) i [polską stronę producenta z tekstem](https://thepopevideo.org/december-catechists/?lang=pl). Polski jest tytuł i tekst na tej stronie; ścieżki i zsynchronizowanych napisów nie odtwarzano. To miesięczna intencja i świadectwo pastoralne, nie dokument przyznający uprawnienia.
+
+**Zadanie i alternatywa tekstowa PL.** Do §4.9: na podstawie polskiego tekstu opisz różnicę między towarzyszeniem w nauce a wygłoszeniem referatu. Zaproponuj jedno dobrowolne zadanie z KKK 23–25 dostępne również bez filmu, nie wyciągając wniosków o wymaganiach prawnych z wypowiedzi o kreatywności.
+
+#### 5.5.6. Rozeznanie: poznanie siebie a weryfikacja decyzji
+
+[LIVE dal Vaticano – Udienza Generale di Papa Francesco – 5 ottobre 2022](https://www.youtube.com/watch?v=fBB0IpEBcmA), EWTN Italia, YouTube; wskazany kredyt Vatican Media. Metadane potwierdzają tytuł i kanał (oEmbed 200); na karcie YouTube widnieje publikacja 4.10.2022, a [oficjalny zapis audiencji](https://www.vatican.va/content/francesco/pl/audiences/2022/documents/20221005-udienza-generale.html) datuje wydarzenie na 5.10.2022. Nie przypisuj nagrania do oficjalnego kanału Vatican News i nie utożsamiaj relacji EWTN z dokumentem normatywnym.
+
+**Zadanie i alternatywa tekstowa PL.** Do §4.7: w tekście PL wskaż, dlaczego dostrzeżenie własnych motywów pomaga w rozeznaniu. Następnie użyj KKK 1750–1756: czy poznanie własnej intencji wystarcza do moralnej oceny działania? Nie zbieraj prywatnych wyznań uczestników.
+
+#### 5.5.7. Kontemplacja i działanie
+
+[Udienza generale del 5 maggio 2021](https://www.vaticannews.va/it/podcast/udienza-generale-di-papa-francesco/2021/05/papa-francesco-udienza-generale-catechesi-contemplazione.html), Radio Watykańskie / Vatican News, odcinek włoskiego podcastu; relacja Adriany Masotti. Strona wydawcy potwierdza odcinek, datę, nazwisko autorki i element audio. To inne wydarzenie niż M02, które dotyczyło 19.05.2021. Nie poświadczono, że odcinek jest pełnym nagraniem audiencji.
+
+**Zadanie i alternatywa tekstowa PL.** Do §4.8: [oficjalny tekst polski audiencji](https://www.vatican.va/content/francesco/pl/audiences/2021/documents/papa-francesco_20210505_udienza-generale.html) stawia pytanie o więź kontemplacji i miłości czynnej. Po zrozumieniu tekstu zestaw jego sens z KKK 2715 oraz z przypadkiem rozproszenia z lekcji. Kontemplacja nie jest oceną wytrzymałości na brak skupienia.
 
 [Bank GIFT do samokontroli lekcji 2.5](question-bank/02_05.gift). Pytania pomagają sprawdzić pojęcia i rozróżnienia, lecz nie zastępują wykonania analizy źródła w §4.9 ani nie oceniają osobistej wiary.
 
