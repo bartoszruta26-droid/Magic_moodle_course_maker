@@ -1,6 +1,6 @@
 # 16.8. Praktyczna ocena koordynacji i równowagi
 
-> **Początek wersji roboczej do recenzji klinicznej i próbnego importu w Moodle.** Zakres: priorytet bezpieczeństwa i asekuracja, zadania w podparciu, warunki interpretacji prób stania, pierwsze porównanie ataksji. Dalsza rozbudowa przypadków i bank pytań pozostają otwarte. Materiał do zajęć z odpowiednim nadzorem, nie do samodzielnych prób po upadku, z objawami alarmowymi lub diagnozowania w domu.
+> **Początek wersji roboczej do recenzji klinicznej i próbnego importu w Moodle.** Zakres: priorytet bezpieczeństwa i asekuracja, zadania w podparciu, warunki interpretacji prób stania, pierwsze porównanie ataksji. Zawiera pierwsze sześć przypadków i osiem pytań; pełna rozbudowa, niezależna recenzja i Moodle pozostają otwarte. Materiał do zajęć z odpowiednim nadzorem, nie do samodzielnych prób po upadku, z objawami alarmowymi lub diagnozowania w domu.
 
 ## 16.8.1. Cele stacji i przygotowanie
 
@@ -73,9 +73,31 @@ W badaniu rozwojowym skali SARA oceniano osoby ze spinocerebelarną ataksją; sk
 
 **Pierwsze ćwiczenie:** „Na siedząco zadania kończyn wykonano obustronnie. Zmiany rytmu ruchu w prawej dłoni przy podobnym poleceniu powtórzyły się; ruch lewy ograniczał ból barku. Próby stania odroczono, bo nie udało się bezpiecznie zapewnić stabilnego warunku początkowego”. Dopisz hipotezę i jedno ograniczenie. **Odpowiedź modelowa:** zaobserwowano mniejszą regularność prawej dłoni w tym zadaniu; nie rozpoznano przyczyny. Druga kończyna oraz równowaga stojąca nie dostarczają w tej sesji porównywalnego potwierdzenia.
 
+## 16.8.6. Sześć przypadków uczących granic wnioskowania
+
+| Przypadek szkoleniowy | Pierwsza bezpieczna decyzja | Modelowy zapis ograniczenia |
+|---|---|---|
+| A. Nagła trudność chodu z zaburzeniem mowy | Nie zaczynaj próby równowagi i uruchom pomoc.¹ | „Nagła zmiana według osoby; próby nie wykonano, ponieważ priorytetem była pilna pomoc”. |
+| B. W spoczynku stabilny siad, lecz bez pomocy nie można bezpiecznie stanąć | Jeśli klinicznie uzasadnione, ogranicz ćwiczenie do dobrze podpartej pozycji i zgody; zaniechaj próby stania. | „Równowaga stojąca nieoceniona w tym ustawieniu. Obserwacja w siadzie nie zastępuje testu”. |
+| C. Prawa dłoń w zadaniu palec–nos wykonuje liczne korekty, lewa podnosi się tylko do zakresu tolerowanego bólem | Porównaj to, co rzeczywiście można porównać, i nie przyspieszaj dla mocniejszego wyniku. | „Prawa: korekty toru widoczne w opisywanej próbie. Lewa: ból ogranicza porównanie celu i zakresu”. |
+| D. W podporze brak stabilnego warunku przy otwartych oczach | Nie zamykaj oczu. Zapisz rodzaj asekuracji lub powód odroczenia. | „Nie oceniono zmiany zależnej od wzroku, ponieważ pierwszy warunek był niewiarygodny lub niebezpieczny”. |
+| E. Ruchy naprzemienne wolniejsze i równe po jednej stronie, szybsze i nieregularne po drugiej | Nie sprowadzaj oceny do jednej średniej prędkości. | „Tempo różne; po stronie szybszej zmienna amplituda i trudność w zmianie kierunku”. |
+| F. Wynik poprawił się przy zwykle używanej lasce, wcześniej próba odbyła się bez niej | Zachowaj pomoc; przed porównaniem sprawdź, czy zmienił się protokół, środowisko lub stan. | „Lepsza stabilność z pomocą. Nie można jeszcze przypisać różnicy poprawie samej funkcji”. |
+
+**Omówienie w parach:** dla każdego wiersza wskaż, co było danymi z wywiadu, co obserwacją i co decyzją proceduralną. Przy piątym przypadku porównaj jakość ruchu powolnego i szybkiego, zamiast stosować pojęcie „podobne tempo” do obydwu rąk. Przy szóstym przypadku nauczyciel sprawdza, czy uczestnik nie nazwał pomocy „zakłóceniem” i nie planuje odebrania jej przy ryzyku upadku. Podobny schemat zapisu przy przejściu do kolejnego dnia przyda się w lekcji o badaniu chodu.
+
+**Karta dwóch różnych celów:** A. „Opisać płynność i korekty w zadaniu kończyny w siadzie”. B. „Ocenić wybrane reakcje na zmianę pozycji w bezpiecznym, ustandaryzowanym protokole”. Zrealizowanie celu A nie pozwala oznaczyć B jako wykonanego. Nie trzeba jednak uzupełniać celu B na siłę, gdy stan osoby i warunki nie pozwalają. Konkretny powód odroczenia jest pełnowartościową informacją zespołową.
+
+Bank wstępny: [osiem pytań GIFT z informacją zwrotną](question-bank/16_08.gift). Sprawdza dobór obserwacji i decyzji, nie zdolność do samodzielnego prowadzenia neurologicznego badania w nagłym stanie.
+
 ## Materiały audiowizualne i źródła internetowe
 
-- [Coordination > Normal](https://neurologicexam.med.utah.edu/adult/html/coordination_normal.html), University of Utah, opis i odnośniki do demonstracji po angielsku.³ Przeczytano opis wybranych zadań u wydawcy 4 grudnia 2026 r. czasu polskiego; odtwarzania i napisów nie potwierdzono. Polski wariant ćwiczenia: tabele 16.8.3–16.8.4. W porównaniu zadania wybierz nazwę obserwacji; nie odtwarzaj bez nadzoru wymagającego wariantu.
+- [Finger-to-nose](https://neurologicexam.med.utah.edu/adult/html/coordination_normal.html#06), University of Utah, indywidualna sekcja demonstracji, opis EN.³ Zidentyfikuj, czym jest cel i co zmienia jego przestawienie. Polski odpowiednik: opis i tabela w 16.8.3. Materiał pokazuje przykład, nie bezpieczny zakres dla każdej osoby.
+- [Heel-to-shin](https://neurologicexam.med.utah.edu/adult/html/coordination_normal.html#09), University of Utah, indywidualna sekcja demonstracji, opis EN.³ W zapisie oddziel pozycję, tor pięty i potrzebę pomocy. Wersja PL: odczyt 16.8.3 i fikcyjny wariant z bólem lub niepełną oceną.
+- [Hand Rapid Alternating Movements](https://neurologicexam.med.utah.edu/adult/html/coordination_normal.html#05), University of Utah, indywidualna sekcja demonstracji, opis EN.³ Porównaj rytm, zakres i tempo jako osobne cechy; polski odpowiednik: przypadek E i opis zadania naprzemiennego.
+
+W trzech oddzielnych sekcjach sprawdzono tytuły i opisy u wydawcy 4 grudnia 2026 r. czasu polskiego. Odtwarzanie, język ścieżki, napisy i prawa do osadzania niepotwierdzone. To zagraniczne materiały dydaktyczne, a nie polskie standardy kwalifikowania do prób. Nie pobierano tych nagrań do repozytorium.
+
 - [STEADI — 4-Stage Balance Test](https://cdc.gov/steadi/media/pdfs/STEADI-Assessment-4Stage-508.pdf#page=1), CDC, anglojęzyczny PDF.⁴ Odczytano metodykę na stronie 1; materiał porównawczy z USA, a nie fragment instrukcji Romberga lub zgoda na samodzielne ustawienie osoby zagrożonej upadkiem. Nie jest nagraniem. Nie kopiowano materiałów wydawców.
 
 ## Bibliografia

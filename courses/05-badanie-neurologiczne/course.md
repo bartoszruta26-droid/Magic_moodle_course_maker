@@ -1262,7 +1262,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.8. Praktyczna ocena koordynacji i równowagi
 
-- [Lekcja 16.8: początek wersji roboczej](16_8_praktyczna_ocena_koordynacji_i_rownowagi.md)
+- [Lekcja 16.8: początek wersji roboczej](16_8_praktyczna_ocena_koordynacji_i_rownowagi.md) · [Wstępny bank 8 pytań GIFT](question-bank/16_08.gift)
 - Próba palec–nos
 - Próba pięta–kolano
 - Próby ruchów naprzemiennych

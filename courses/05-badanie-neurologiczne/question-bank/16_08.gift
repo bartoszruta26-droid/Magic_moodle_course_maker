@@ -1,0 +1,49 @@
+// Lekcja 16.8. Jednokrotny wybór z informacją zwrotną. Kodowanie UTF-8.
+
+::NEURO_16_08_01 Objaw alarmowy::W stacji pojawia się nagłe zaburzenie mowy i równowagi. Jaki jest priorytet? {
+=Przerwać planowe próby i uruchomić odpowiednią pomoc.#Próba nie może opóźniać pilnej oceny przy podejrzeniu udaru.
+~Potwierdzić niestabilność testem chodu po linii.
+~Zakończyć badanie koordynacji i dopiero podjąć decyzję.
+}
+
+::NEURO_16_08_02 Stanie niebezpieczne::Nie można bezpiecznie uzyskać stabilnej pozycji z otwartymi oczami. Co dalej w planowanej próbie Romberga? {
+~Wykonać etap zamknięcia oczu z tej samej pozycji.
+=Odroczyć drugą fazę i zapisać powód.#Warunek początkowy musi być bezpieczny, a brak drugiej fazy nie oznacza wyniku prawidłowego.
+~Zaznaczyć prawidłowy wynik.
+}
+
+::NEURO_16_08_03 Celowanie i ból::Próba palec–nos jest z jednej strony ograniczona bólem barku. Jak opisać porównanie? {
+~Jako pewny wynik lokalizujący uszkodzenie.
+~Jako pełną próbę bez ograniczeń.
+=Jako ograniczone porównanie z opisem obserwowanego zakresu.#Ból ogranicza wykonanie i może zmieniać porównywalność prób.
+}
+
+::NEURO_16_08_04 Rytm a tempo::Jedna ręka wykonuje ruch wolniej, ale regularnie; druga szybciej i nieregularnie. Który zapis jest lepszy? {
+=Opisać tempo i regularność oddzielnie.#Tempo nie zastępuje opisu rytmu, amplitudy i zmiany kierunku.
+~Wyliczyć średni stopień koordynacji z szybkości.
+~Szybszą stronę oznaczyć automatycznie jako prawidłową.
+}
+
+::NEURO_16_08_05 Podparcie::Przy bezpiecznej próbie użyto pomocy, którą osoba zwykle wykorzystuje. Jak traktować ten fakt? {
+~Odebrać pomoc w kolejnej próbie dla pewniejszego wyniku.
+=Zapisać użycie pomocy oraz ograniczenia porównania z próbą bez niej.#Warunki bezpieczeństwa i użyte pomoce są częścią opisu.
+~Pominąć informację, jeśli osoba utrzymała pozycję.
+}
+
+::NEURO_16_08_06 Wynik skali::Czy można uzyskać ważną standardową punktację SARA z przypadkowej mieszanki wykonanych i pominiętych prób? {
+~Tak, jeśli co najmniej jedna próba była prawidłowa.
+~Tak, za pominięte wpisać zero.
+=Nie, wpisz obserwacje i ograniczenia, a skali używaj według jej warunków.#Opis częściowego badania nie jest wynikiem standaryzowanej skali.
+}
+
+::NEURO_16_08_07 Rozróżnienie prób::Czy CDC STEADI 4-Stage Balance Test jest inną nazwą próby Romberga? {
+=Nie, to odmienny protokół i inne przeznaczenie.#Nie stosuj kryteriów jednego protokołu do innego.
+~Tak, jeśli badana osoba jest dorosła.
+~Tak, wynik można przenieść między próbami.
+}
+
+::NEURO_16_08_08 Bezpieczna reakcja::Osoba podczas próby robi krok ratunkowy i prosi o stop. Jak postąpić? {
+~Powtarzać, aż zakończy pełny czas próby.
+=Przerwać, zapewnić bezpieczną pozycję i zapisać przyczynę.#Utrata stabilności i prośba o przerwę są warunkiem zakończenia próby.
+~Pominąć zdarzenie, jeśli nie doszło do upadku.
+}
