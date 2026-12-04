@@ -132,6 +132,53 @@ Jeżeli ciężki ból lędźwiowy promieniuje do nogi i pojawia się nowe zaburz
 
 Gdy dominują dolegliwości przewlekłe bez ostrej zmiany, przydatne są opis wpływu na sen i udział w zajęciach oraz zajęcie się barierami dostępu, przy równoczesnej ocenie klinicznej według lokalnej ścieżki. Produkty chłonne, wcześniejszy sposób oddawania moczu, dostęp do pomocy i inne choroby należą do kontekstu, ale nie są substytutem rozpoznania. Nie wdrażaj samodzielnie cewnikowania, zmian płynów, ćwiczeń zwieraczy ani zleceń lekowych na podstawie tej lekcji.⁹
 
+## 16.10.8. Połykanie: sygnał, przesiew i ocena specjalistyczna
+
+W języku potocznym „połykanie” brzmi jak pojedynczy ruch. W badaniu funkcjonalnym rozdziel przygotowanie i transport w jamie ustnej, przejście przez gardło z ochroną dróg oddechowych oraz transport przełykowy. Istotna jest koordynacja, a nie sama możliwość uchwycenia przedmiotu wargami lub wykonania ruchu języka. Zmiana głosu, mowy i kontroli wydzieliny może przykuwać uwagę, ale nie jest wiarygodnym samodzielnym pomiarem bezpieczeństwa połykania. Badanie nerwów czaszkowych [z lekcji 16.4](16_4_praktyczne_badanie_nerwow_czaszkowych.md) i przesiew połykania odpowiadają na różne pytania.¹² ¹³
+
+**Obserwacja bez prowokacji** polega na zebraniu informacji o tym, co już się wydarzyło lub co jest widoczne w zwykłym kontakcie. Nie proś „o łyk na próbę” ani o dodatkowy kęs w celu potwierdzenia objawu. U pacjenta po ostrym udarze NICE i Canadian Stroke Best Practices wskazują przesiew u odpowiednio przeszkolonej osoby przed przyjęciem doustnie pokarmów, płynów i leków.¹² ¹³ To zalecenia zagraniczne w kontekście opieki udarowej, nie instrukcja postępowania dla wszystkich chorych ambulatoryjnych. Ustal aktualne zalecenie zespołu i nie omijaj go, doszukując się w lekcji własnej metody. Nie trenuj manewrów terapeutycznych ani nie dobieraj konsystencji na podstawie case'u.
+
+| Poziom | Co jest wynikiem | Jaka jest granica |
+|---|---|---|
+| Wywiad i obserwacja | Zgłoszenie kaszlu w czasie już odbytego posiłku, trudność z połykaniem śliny lub leków, zmiana głosu, narastanie objawu | Niepotwierdzonego zdarzenia nie opisuj jako własnego pomiaru; nie powtarzaj połykania na żądanie |
+| Zweryfikowany przesiew | Rezultat zatwierdzonego narzędzia z informacją, kto i kiedy wykonał je zgodnie z procedurą | Przesiew nie jest rozpoznaniem mechanizmu; nie interpretuj dowolnie pozycji pominiętych |
+| Ocena kliniczna lub instrumentalna | Decyzja o dalszym badaniu i postępowaniu z uwzględnieniem obrazu klinicznego | FEES lub VFSS wykonuje właściwy zespół; nie są próbami kursowymi |
+| Ostre zagrożenie dróg oddechowych | Natychmiastowe uruchomienie pomocy zgodnie z miejscem i rolą | Nie oczekuj na screening ani na pojawienie się kaszlu, by uznać alarm |
+
+Cicha aspiracja oznacza, że nie zawsze pojawia się wyraźny kaszel. Brak „mokrego głosu” i spokojna deklaracja pacjenta nie zastępują właściwej oceny, gdy istnieje wskazanie lub gdy nowe objawy utrzymują się.¹⁴ W dokumentacji pamiętaj o odróżnieniu „nie zaobserwowano w czasie rozmowy” od „wykluczono w wykonanym badaniu”. W ostrej sytuacji nie opóźniaj pomocy przy próbie sprawdzania, czy osoba „da jeszcze radę przełknąć”.
+
+**Przykład języka do przekazania:** „Po świeżej hospitalizacji nie potwierdziłam, czy przesiew został wykonany. W dokumentacji dostępnej w gabinecie brak wyniku; opiekun opisuje zmianę połykania względem poprzedniego tygodnia. Nie wykonywałam prób z płynem. Proszę potwierdzić aktualną ścieżkę i osobę odpowiedzialną za ocenę”. To przykładowy komunikat o niepewności, nie opis decyzji żywieniowej.
+
+## 16.10.9. Ustal kolejność konsultacji przez dynamikę
+
+Znaczenie tego samego objawu zmienia się wraz z czasem i towarzyszącymi cechami. Tabela nie rozstrzyga wszystkich stanów klinicznych. Nie traktuj jej jako narzędzia do obniżenia pilności po jednym ujemnym pytaniu. Jeżeli nie umiesz ocenić nowego objawu w wiarygodny sposób, podaj ograniczenie wraz z danymi i nie deklaruj, że problem nie istnieje.
+
+| Przykład fikcyjny | Pierwszy zakres reakcji | Czego nie robić dla potwierdzenia |
+|---|---|---|
+| Nagle nowe zaburzenie mowy i asymetria twarzy | Ścieżka alarmowa nawet gdy nie znasz wyniku 4AT; przekaż początek lub moment wykrycia i ostatnią znaną sprawność, jeśli ustalona.² ³ | Nie prowokuj chodzenia, połykania ani serii testów poznawczych |
+| Nowa senność i wyraźne pogorszenie kontaktu | Pilna ocena; przy nagłym zagrożeniu uruchom pomoc.² Jeśli warunki są odpowiednie, przekaż punkt odniesienia i wahania.¹ | Nie przypisuj pogorszenia do wcześniej rozpoznanego otępienia |
+| Dolegliwość ortostatyczna znika po przerwaniu stania, ale epizody się powtarzają | Przekaż przebieg, czasy i warunki, ustal ocenę kliniczną stosownie do objawów i miejscowej procedury.⁶ ⁷ | Nie wykluczaj problemu na podstawie jednego odczytu lub próby bez objawu |
+| Ciężki promieniujący ból lędźwi oraz nowa zmiana czucia krocza lub funkcji pęcherza | Natychmiastowa ocena zgodnie z miejscową ścieżką.¹¹ | Nie oczekuj na rozwój wszystkich objawów ani na test nieprzewidziany w Twojej roli |
+| Stopniowe trudności z połykaniem bez ostrego alarmu | Zgłoś do właściwej, adekwatnej oceny przyczyny i bezpieczeństwa; pilność zależy od kontekstu i pogorszenia | Nie wdrażaj modyfikacji diety lub manewrów bez uprawnionej oceny |
+| Przewlekłe, stabilne objawy zależne od dostępu do toalety | Planowo opisz problem funkcjonalny i oddziel go od zgłaszanych objawów pęcherza lub jelit.⁹ | Nie wyciągaj wniosku o przyczynie neurologicznej tylko z potrzeby pomocy |
+
+**Sprawdzenie zrozumienia:** poproś kolegę o odtworzenie w jednym zdaniu, czego potrzebujesz od odbiorcy i co wydarzyło się do tej chwili. „Pilny kontakt” wymaga przypisania odpowiedzialności; „zgłoszono” w dokumentacji nie jest prawdziwe, jeżeli wiadomość nikomu nie dotarła. Nie zostawiaj pacjenta w niebezpiecznej pozycji, aby przeprowadzić prezentację kursową.
+
+## 16.10.10. Dokumentacja trzech źródeł i niepełnego badania
+
+Korzystaj z [zasad dokumentacji z lekcji 9.1](9_1_standard_dokumentacji_neurologicznej.md), ale nie kopiuj z szablonu wyniku, którego nie masz. Ucz się pisać krócej dzięki rozdzieleniu zdań według źródeł. Np. „Pacjent zgłasza…”, „Opiekunka przekazała…”, „W badaniu zaobserwowano…”, „Nie oceniono…, ponieważ…”. Jeżeli osoby podają różne czasy, zachowaj oba i ustal zakres pewności. Nie zamieniaj precyzyjnego, wiarygodnego stwierdzenia „nowe od dzisiaj według osoby mieszkającej wspólnie” w nieuzasadnione „początek 07:15”.
+
+| Pole zapisu | Swoisty przykład | Ryzyko pominięcia |
+|---|---|---|
+| Moment i okoliczności | „15:10, przy drugiej próbie rozmowy; aparat słuchowy założony przez pacjenta” | Brak punktu odniesienia dla fluktuacji lub barier |
+| Obserwacja, a nie etykieta | „Wymagał powtórzenia polecenia dwukrotnie; wcześniej odpowiadał od razu” | Późniejszy odbiorca nie wie, co dokładnie zmieniło się |
+| Wynik z jednostką i warunkami | „Po 1 min stania: 108/72 mm Hg, tętno 82/min; z podparciem” | Porównanie pomiarów o nieznanej pozycji i czasie |
+| Element pominięty i powód | „Brak wyniku po 3 min: odczytów nie kontynuowano z powodu objawów” | Zapis może wyglądać na kompletne badanie ujemne |
+| Decyzja i odbiorca | „14:35: zgłoszono pielęgniarce prowadzącej, potwierdziła przyjęcie zgłoszenia i uruchomienie ścieżki oddziału” | Niejasne, kto ma wykonać kolejny krok |
+| Potrzeba funkcjonalna | „W domu nie nadąża przejść do toalety, gdy korzysta z chodzika; pomoc dostępna rano” | Jedna etykieta sugeruje problem wyłącznie w obrębie pęcherza |
+
+Perspektywa ICF rozdziela funkcje i struktury ciała, aktywności, uczestniczenie i czynniki środowiskowe.¹⁵ Nie używaj klasyfikacji do odroczenia alarmu. W stabilnym obrazie zapisz obserwację osobno od ograniczenia w życiu: „zawroty przy przejściu leżenie–stanie” to nie to samo co „od tygodnia nie wstaje samodzielnie do toalety”. Miejsca podparcia, wysokość łóżka, dostęp do pomocy lub sygnału dźwiękowego to warunki środowiska; ich znaczenie nie rozstrzyga przyczyny klinicznej. W tym ćwiczeniu nie wystawia się punktacji WHODAS i nie wnioskuje się o stopniu niepełnosprawności na podstawie jednego zachowania.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Zwolnij tempo spotkania na podstawie potrzeb pacjenta, nie na podstawie liczby ekranów kursu. Na początek wykorzystaj oficjalną instrukcję 4AT i treść zaleceń NICE 1.6 jako równoważne dla stacji zadanie czytelnicze: wskaż różnicę między identyfikacją wskaźników, oceną narzędziową i rozpoznaniem. Nie kopiuj formularza i nie używaj zmodyfikowanej punktacji. Lista zweryfikowanych multimediów jest rozwijana osobno w tym rozdziale.
@@ -150,3 +197,8 @@ Zwolnij tempo spotkania na podstawie potrzeb pacjenta, nie na podstawie liczby e
 9. National Institute for Health and Care Excellence. Urinary incontinence in neurological disease: assessment and management. CG148 [Internet]. [dostęp 4 grudnia 2026]. [Zalecenia](https://www.nice.org.uk/guidance/cg148/chapter/Recommendations).
 10. Fowler CJ, Griffiths D, de Groat WC. The neural control of micturition. Nat Rev Neurosci. 2008;9(6):453–466. doi:10.1038/nrn2401. [Publikacja](https://doi.org/10.1038/nrn2401).
 11. National Institute for Health and Care Excellence. Suspected neurological conditions: recognition and referral. NG127, 1.7.3 [Internet]. [dostęp 4 grudnia 2026]. [Zalecenia dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16).
+
+12. National Institute for Health and Care Excellence. Stroke and transient ischaemic attack in over 16s: diagnosis and initial management. NG128, 1.6 [Internet]. [dostęp 4 grudnia 2026]. [Zalecenia](https://www.nice.org.uk/guidance/ng128/chapter/recommendations).
+13. Heart and Stroke Foundation of Canada. Canadian Stroke Best Practices: Swallowing (Dysphagia), Nutrition and Oral Care [Internet]. 2025 [dostęp 4 grudnia 2026]. [Zalecenia rehabilitacji udarowej](https://www.strokebestpractices.ca/recommendations/stroke-rehabilitation-delivery/6-swallowing-nutrition-and-oral-care).
+14. Heart and Stroke Foundation of Canada. Canadian Stroke Best Practices: Inpatient Prevention and Management of Complications following Stroke [Internet]. [dostęp 4 grudnia 2026]. [Powikłania szpitalne i ryzyko cichej aspiracji](https://www.strokebestpractices.ca/recommendations/acute-stroke-management/inpatient-prevention-and-management-of-complications-following-stroke/).
+15. World Health Organization. International Classification of Functioning, Disability and Health (ICF) [Internet]. Geneva: WHO [dostęp 4 grudnia 2026]. [Opis klasyfikacji](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).
