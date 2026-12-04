@@ -69,6 +69,8 @@ Zaburzenie sodu, zmiana pragnienia, ilości oddawanego moczu lub nasilenie osła
 
 Próba: w jednej wersji przekazu zaznacz jedynie potwierdzone informacje, a w drugiej dodaj jawnie 1–2 istotne informacje nieustalone. Obserwator sprawdza, czy stan i pilność znalazły się na początku; liczba poprawnych pól nie zastępuje kryterium bezpieczeństwa. [Karta ćwiczeń (CSV)](materialy/7_9_karta_przekazu.csv), [pytania kontrolne (GIFT)](question-bank/7_9.gift).
 
+Dalsza lektura: [7.10. Ostre zaburzenia hormonalne u dzieci](7_10_ostre_zaburzenia_hormonalne_u_dzieci.md).
+
 ## 7.9.7. Materiały i źródła
 
 Tekst kampanii CDC [2] nadaje się do ćwiczenia opisu objawu, a polski materiał [1] do sprawdzenia, co powiedzieć przy wezwaniu pomocy. Dla każdej sceny uczestnik może wskazać zdanie opisujące objaw, unikając wpisywania pewnej etiologii. Nie dodano filmu bez potwierdzenia przydatności i alternatywy tekstowej.

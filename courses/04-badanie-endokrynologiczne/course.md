@@ -964,6 +964,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Zasady współpracy zespołu położniczego i endokrynologicznego
 
 ### 7.10. Ostre zaburzenia hormonalne u dzieci
+
+- [Rozdział roboczy: pilność i przekaz u dziecka](7_10_ostre_zaburzenia_hormonalne_u_dzieci.md)
 - Hipoglikemia noworodkowa i dziecięca
 - Ostra niewydolność nadnerczy u dziecka
 - Przełom tarczycowy u dziecka
