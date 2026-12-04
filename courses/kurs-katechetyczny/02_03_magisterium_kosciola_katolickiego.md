@@ -227,6 +227,47 @@ flowchart TD
 
 Za dobrze wykonaną pracę uznaj opis, który nie miesza daty wydarzenia z datą publikacji, zawiera właściwe rozróżnienie między tezą a normą i jasno pokazuje, jak źródło zostało sprawdzone. Pomyłka w przypisaniu jednej klasy nie powinna stać się oceną całego zaangażowania uczestnika. Pozwól poprawić kwalifikację po wskazaniu właściwego akapitu. Wariant tekstowy powinien umożliwiać dokładnie to samo ćwiczenie bez konieczności logowania do odtwarzacza, wyrażania zgody na śledzenie albo ujawniania prywatnych odpowiedzi.
 
+## 13. Granica między depozytem wiary a prywatnym świadectwem
+
+### 13.1. Dwie różne funkcje: wyjaśnianie depozytu i rozeznawanie relacji
+
+Według KKK 66–67 Kościół oczekuje pełni objawionej w Chrystusie, a nie kolejnego publicznego Objawienia, które poprawi albo zastąpi to, co zostało dane.¹⁹ Zgłębianie tego, jak Kościół rozumie i przekazuje otrzymane Objawienie, to inne zagadnienie niż uznanie, że pojawił się nowy materiał mający charakter depozytu. Uczestnika można prosić o odróżnienie tych dwóch zdań, ale nie o publiczną ocenę własnych doświadczeń lub wydarzeń z życia innych osób.
+
+KKK 67 odróżnia tzw. objawienia prywatne od depozytu wiary. Nie polega to na automatycznej pogardzie dla świadectwa ani na przyjęciu, że każda relacja jest dowodem boskiego pochodzenia. Inne pytanie brzmi: „czy tekst może być pomocny do przeżywania życia chrześcijańskiego?”, a inne: „czy Kościół uznał tę relację za część powszechnie obowiązującej wiary?”. Osobowo podpisany tekst, ćwiczenie rachunku sumienia, lokalny zwyczaj lub autorski kodeks nie zmienia tej granicy swoją nazwą. Nawet szeroko czytane świadectwo należy podpisać jako świadectwo, jeśli nie jest dokumentem innej klasy.
+
+### 13.2. Co w normach z 2024 r. znaczy *Nihil obstat*
+
+Polska publikacja Dykasterii Nauki Wiary z 17 maja 2024 r. w nr 11–12 odróżnia rozeznanie duszpasterskie od pozytywnego uznania za zjawisko pochodzenia Bożego.²⁰ Wskazuje, że przy *Nihil obstat* w ramach tych norm zjawisko nie staje się przedmiotem wiary, a wierni nie są zobowiązani do przyjęcia go aktem wiary. Numer 15 opisuje rolę właściwej władzy kościelnej pozostającej w dialogu z Dykasterią. Nie wolno zamienić tej struktury w zajęcia, w których nauczyciel, rodzina lub grupa sami osądzają autentyczność relacji konkretnych osób.
+
+Zachowaj też kontekst samego zwrotu. W tej lekcji mowa o jego znaczeniu w opublikowanych normach o domniemanych zjawiskach nadprzyrodzonych. Jeśli identyczne słowa występują w innym postępowaniu lub w innym rodzaju dokumentu, nie przypisujesz automatycznie tych samych skutków. Sprawdza się tytuł, wystawcę, podstawę i przedmiot aktu. Nie przekształca się kościelnej informacji duszpasterskiej w poradę medyczną, diagnozę lub polecenie porzucenia leczenia.
+
+| Warstwa | Co odnotować w materiale katechetycznym | Czego z niej nie wywodzić |
+|---|---|---|
+| KKK 66–67 | Miejsce i pełnia Objawienia w Chrystusie, odróżnienie prywatnych relacji | Rzekomego obowiązku przyjęcia nowego tekstu jako części depozytu |
+| Normy Dykasterii 2024 | Rodzaj postępowania, właściwa władza i zakres udzielonej decyzji | Że rozwiązanie duszpasterskie poświadcza w tym trybie boską autentyczność |
+| Świadectwo lub autorski kodeks | Autor, forma, kontekst i wyraźny zakres interpretacji | Powszechnej mocy kanonicznej, statusu źródła medycznego lub zgody na przymus |
+| Ćwiczenie o źródłach | Zadanie sprawdzające poprawność atrybucji | Obowiązku dzielenia się prywatną historią lub uznania interpretacji prowadzącego |
+
+### 13.3. Rozwiązanie przypadku: prośba o dopisanie „zatwierdzone”
+
+**Przypadek K.** Fikcyjna ulotka o inicjatywie modlitewnej ma dopisany zwrot „wymagane dla wszystkich wiernych”. Redaktor pokazuje link do kościelnego komunikatu, ale komunikat dotyczy tylko możliwości duszpasterskiego towarzyszenia w określonym przypadku. Nie ma decyzji odnoszącej się do tekstu ulotki ani nakładającej powszechny obowiązek. **Rozwiązanie kursanta:** usuń nadmiarową kwalifikację w ulotce, odrębnie nazwij dokument i jego zakres, nie twierdź, że decyzja dotyczy innych świadectw. Jeżeli organizator próbuje użyć takiej noty do wywarcia presji na uczestników, nie współtwórz tego komunikatu, a sprawę wymagającą oceny przekaż właściwej osobie zgodnie z zasadami ochrony godności i prywatności.
+
+**Przypadek L.** Autor reguły formacyjnej włącza do niej własną interpretację i proponuje użyć planszy, by ułatwić zapamiętanie. Kursant sprawdza, czy fragment udaje cytat z Katechizmu, a nie czy podoba mu się grafika. Prawidłowo podpisana plansza może być pomocą własną; nie jest orzeczeniem o prawdziwości prywatnej relacji. Jeżeli ktoś cytuje ten fragment w innym kursie, powinien podać jego autora i nie podmieniać źródła na ogólne „nauczanie Kościoła”.
+
+## 14. Integralność treści i dobór metody: warsztat redakcyjny
+
+### 14.1. Dobór materiału nie jest dowolnym doborem doktryny
+
+W polskiej publikacji *Catechesi tradendae* Jan Paweł II w nr 30–31 zakreśla integralność przekazu, nie wykluczając uwzględnienia wieku, sytuacji i możliwości słuchaczy.²¹ Metoda może się zmieniać, aby lepiej i rzetelniej przekazać treść, lecz nie jako pretekst do przedstawienia wybranej opinii jako całości nauki Kościoła. W 45-minutowych zajęciach nie oczekujemy zatem streszczenia wszystkich dokumentów. Uczymy się uczciwie nazwać wybrany fragment i zaplanować brakujący kontekst, zamiast wypełniać materiał powierzchowną listą cytatów. Nieprzeczytany fragment nie zostaje zastąpiony przez pewnie brzmiący dopisek.
+
+Ćwiczenie prowadzą dwa zespoły. Pierwszy wybiera krótką notę tekstową dla osoby bez podstaw kanonicznych. Drugi tworzy kartę dla prowadzącego z punktami do sprawdzenia. Obie wersje wykorzystują tę samą tezę źródłową, lecz inaczej ją objaśniają. Zespół porównujący ma wykazać, że różnica długości, języka lub sposobu dostępu nie zmienia autora ani statusu tezy. Dla źródła tekstowego przygotuj odczyt z zachowaniem numeru punktu, a dla ilustracji uczciwie zaznacz, że jest autorską pomocą dydaktyczną, nawet jeśli powstała na podstawie oficjalnego dokumentu.
+
+### 14.2. Korekta po wzajemnym sprawdzeniu
+
+Każdy zespół czyta jedno zdanie z cudzej karty i próbuje odnaleźć je w podanym źródle. Gdy nie może, zespół odpowiada, czy zdanie jest prawdziwym cytatem, poprawną parafrazą, wnioskiem z zestawienia dwóch źródeł czy hipotezą. Jeżeli wersje w językach różnią się terminem ważnym dla rozwiązania, nazwij różnicę i sprawdź wersję promulgowaną lub inną podstawę wymaganą w tym kontekście. Unikaj ślepego sklejenia polskiego przekładu z inną numeracją. Pokaż ograniczenie, np. „Znalazłam komunikat i przekład, nie ustaliłam oryginału tego jednego sformułowania”, zamiast traktować lukę jako porażkę uczestnika.
+
+**Przykładowy klucz:** dla przypadku o konferencji właściwe jest odnotowanie „warunki tej deklaracji opisuje *Apostolos suos*, art. 1, bez dowodu ich spełnienia w danym przykładzie”. Dla materiału formacyjnego właściwe jest „tekst przykładu jest mój; fragment Katechizmu wskazuję osobno”. Dla domniemanych zjawisk właściwe jest „dokument wskazuje zakres rozeznania, nie nakazuje uznania relacji aktem wiary”. Trzy podobnie brzmiące słowa, „zatwierdzono”, „przywołano” i „wyjaśniono”, nie są synonimami.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) z [KPK, kan. 747–755](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html). Wybierz kanon określający kryterium albo granicę nadawania rangi i zacytuj jego numer, nie wymyślając fragmentu. Wstępny warsztat nie wymaga filmu; osobne źródła audiowizualne będą dodawane po sprawdzeniu konkretnej treści i wykorzystania.
@@ -256,3 +297,7 @@ Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican
 
 17. Konferencja Episkopatu Polski. Wskazania dotyczące przygotowania do przyjęcia sakramentu bierzmowania, nr 2 i kontekst dokumentu [Internet]. Warszawa: KEP; 2017 [cyt. 2026 gru 4]. Dostęp: https://episkopat.pl/doc_pr/178016.wskazania-konferencji-episkopatu-polski-dotyczace-przygotowania-do-przyjecia-sakramentu-bierzmowania.
 18. Kościół katolicki. Kodeks prawa kanonicznego, księga IV, kan. 1244–1253, zwłaszcza 1251 i 1253 [Internet]. Watykan [cyt. 2026 gru 4]. Dostęp: https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann1244-1253_en.html.
+
+19. Kościół katolicki. Katechizm Kościoła Katolickiego, nr 66–67: Chrystus, Pośrednik i Pełnia całego Objawienia [Internet]. Watykan [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_1/iii_christ_jesus_mediator_and_fullness_of_all_revelation.index.html.
+20. Dykasteria Nauki Wiary. Normy postępowania w rozeznawaniu domniemanych zjawisk nadprzyrodzonych, nr 11–15 i art. 18 [Internet]. Watykan; 2024 maj 17 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_pl.html.
+21. Jan Paweł II. Catechesi tradendae: adhortacja apostolska o katechizacji, nr 30–31 [Internet]. Watykan; 1979 paź 16 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html.
