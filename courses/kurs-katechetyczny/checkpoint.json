@@ -1,40 +1,39 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-04T08:37:09Z",
+  "lastUpdatedUtc": "2026-12-04T09:32:23.183Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "fef7525cd29b522acdcd37c9c6b8c91c1559f83f",
+  "verifiedContentHead": "809481c21142adf68fd18f0c24ffabee6cf7d4d7",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.39.9-6",
     "budgetMinutes": 30,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "e59e1843a617471fb76cd0e85a090dd124d841ca",
-    "baselineCi": "5/5 success",
-    "mediaMetadataVerifiedNew": 8,
+    "baseline": "2f39f24b3bb90e2cc770c997546bc38e19b8b7e5",
+    "baselineCi": "not re-asserted this cycle",
+    "mediaMetadataVerifiedNew": 1,
     "lessonMedia": {
       "2.2": 10,
       "2.3": 10,
       "2.4": 10,
       "2.5": 10,
-      "2.6": 1
+      "2.6": 2
     },
     "mediaPlayback": {
       "1038667317": "public Vimeo; first ~5.5 seconds progressed, English auto-caption track and timestamped transcript present; no full audio or syncing review; Spanish caption variant not counted",
       "Mx7ctFxU1n8": "0:00 after play in previous run; use text, do not repeat under identical conditions",
       "pczc1sOgxMM": "Public YouTube video title, channel and 1:21 duration verified. After intentional start remained at 0:00, readyState 0; player signals captions unavailable in this attempt. Do not retry under identical conditions.",
       "2.5": "Seven new items verified at publisher or by provider metadata: four YouTube (200 oEmbed), two Ascension podcast pages, one Vatican Radio with audio element. Three prior items remain. All with PL text alternatives. No playback/CC/reuse verified.",
-      "2.6": "Vatican News xIV64KHQpuo metadata and corresponding text of source/briefing verified; no playback, CC or reuse."
+      "2.6": "Vatican News xIV64KHQpuo and 3hNjfpskjOs: official metadata and parallel Press Office transcript, no playback, CC or reuse."
     },
     "giftValidatedNew": 6,
-    "giftValidatedBankTotal": 114,
+    "giftValidatedBankTotal": 120,
     "htmlValidatedLessons": [
-      "2.5",
       "2.6"
     ],
-    "moodleImport": "not run; local GIFT-to-XML 14 and 6; accessible HTML sample in 2.5",
+    "moodleImport": "not run",
     "quality": {
       "2.3": {
         "chars": 65785,
@@ -70,50 +69,25 @@
         "state": "draft; media metadata target reached, playback and independent review and Moodle outstanding"
       },
       "2.6": {
-        "chars": 15830,
-        "tables": 4,
+        "chars": 27124,
+        "beforeBibliography": 22578,
+        "tables": 7,
         "mermaid": 1,
         "svg": 1,
-        "gift": 6,
-        "references": 12,
-        "cases": 5,
-        "videos": 1,
-        "state": "draft starter; second unit needed, local GIFT validated; no Moodle or independent review"
+        "gift": 12,
+        "references": 16,
+        "cases": 11,
+        "videos": 2,
+        "state": "draft; six new cases; no Moodle or independent review"
       }
     },
-    "contentCi": [
-      [
-        "gift",
-        "completed",
-        "success"
-      ],
-      [
-        "validate",
-        "in_progress",
-        null
-      ],
-      [
-        "build",
-        "completed",
-        "success"
-      ],
-      [
-        "test",
-        "in_progress",
-        null
-      ],
-      [
-        "yaml",
-        "completed",
-        "success"
-      ]
-    ]
+    "contentCi": "5/5 at 809481c (exact content SHA); some checks cover another course, not Moodle runtime"
   },
   "next": [
     {
       "id": "KAT-02-06-NEXT",
       "state": "READY",
-      "work": "Rozwiń 2.6 bez powielania karty normy, kan. 775 i posług. Kolejno: wdrożenie kan. 7–9 i ograniczone przykłady wersji, kan. 16–18 i granice autentycznej wykładni, związek przepisów liturgicznych z KPK, prawo powszechne/partykularne, ćwiczenia i dalsze źródła/media. Niezależna recenzja i Moodle otwarte."
+      "work": "Rozwiń praktykę z prawem partykularnym i rodzajem aktów, bez powielania ćwiczeń F–K i rozróżnienia kan. 838. Stan: 7 tabel, 12 pytań, 16 źródeł, 2 nagrania z metadanymi. Poszerzaj bez pustych powtórzeń; recenzja i Moodle otwarte."
     },
     {
       "id": "KAT-02-05-MEDIA-PLAYBACK",
@@ -123,7 +97,7 @@
     {
       "id": "KAT-122-MOODLE",
       "state": "WAITING_FOR_TEST_INSTANCE",
-      "work": "Przeszedł rzeczywisty bank katechezy 114 pytań, XML 14 w 2.5 i 6 w 2.6. Fragment HTML 2.5 i procedura testu dostępne; potrzebny autoryzowany Moodle. Zielone zadania GitHub nie dowodzą importu tego kursu."
+      "work": "CLI: 120 pytań całego banku; 12 pytań 2.6 wyeksportowanych, 36 informacji zwrotnych potwierdzonych. Fragment HTML 2.5 i procedura testu dostępne; potrzebny autoryzowany Moodle. Zielone zadania GitHub nie dowodzą importu tego kursu."
     },
     {
       "id": "KAT-02-04-MEDIA-REVIEW",
@@ -152,9 +126,9 @@
     }
   ],
   "commits": [
-    "82ee156d14d3399c146bbc1abafad590f1e68cae",
-    "e6a5145b7316515e6b0c4895952a82f88ea1e239",
-    "fef7525cd29b522acdcd37c9c6b8c91c1559f83f"
+    "56c0bcadf64640b03bd01230139e3519a6e83cb4",
+    "cd54dff307cdd81911e1b17210088af8f34d6750",
+    "809481c21142adf68fd18f0c24ffabee6cf7d4d7"
   ],
   "references": [
     "course.md",
@@ -199,9 +173,10 @@
     "courses/kurs-katechetyczny/question-bank/02_05.gift": "c5d181a664d82550b17b6188b21b3a3e53da3d2e",
     "courses/kurs-katechetyczny/assets/02_05_fragment_do_moodle.html": "f041b4f7ff6c3b479d86a6790a4e56628beaeff0",
     "courses/kurs-katechetyczny/audit/02_05_proba_moodle.md": "f7dd2cdcf55353a16e75a8e9aa3c9f0831d28339",
-    "courses/kurs-katechetyczny/02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md": "6f72951ae5293648b3fa25a574fa6e11194a39fd",
-    "courses/kurs-katechetyczny/question-bank/02_06.gift": "58c613c65fcb8cc18c4e5666abb093405ab2c316",
-    "courses/kurs-katechetyczny/assets/02_06_karta_odczytu_normy.svg": "e1cd080ec380f35c612ced47b81b2b8e0c79f7f9"
+    "courses/kurs-katechetyczny/02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md": "c468742e4133c7c9198f1bcd07cb3b6a6cee0952",
+    "courses/kurs-katechetyczny/question-bank/02_06.gift": "2a51abd25316639f8550a48077c4d09727cdb42a",
+    "courses/kurs-katechetyczny/assets/02_06_karta_odczytu_normy.svg": "e1cd080ec380f35c612ced47b81b2b8e0c79f7f9",
+    "courses/kurs-katechetyczny/assets/02_06_karta_sprawdzania_zrodel.csv": "25d54d63d42fc9cd02dc023183be896e18c96b94"
   },
-  "operationKey": "KAT-20261204-0830"
+  "operationKey": "KAT-02-06-PROMULGATION-20261204T0930Z"
 }
