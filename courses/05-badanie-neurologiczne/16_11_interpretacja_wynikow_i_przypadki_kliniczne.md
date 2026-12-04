@@ -147,7 +147,7 @@ Karta A opisuje narastanie obustronnego osłabienia przez kilka dni i zgłaszane
 
 ## 16.11.10. Przypadki kliniczne z ujawnianiem danych etapami
 
-Każdy z poniższych przypadków jest fikcyjny. Prowadzący czyta najpierw kartę pierwszą i prosi o krótkie uzasadnienie bez przydzielania etykiety chorobowej. Dopiero potem dodaje następną porcję danych. Ocenia, czy uczestnik zaktualizował właściwy poziom opisu: czas, obserwację, hipotezę anatomiczną, pilność albo pytanie do odbiorcy. W dwunastym module stanowisko symulacji można rozszerzyć o wykonanie wskazanych czynności, ale wyłącznie w bezpiecznych warunkach i w granicach szkolenia.
+Każdy z poniższych przypadków jest fikcyjny. Prowadzący czyta najpierw kartę pierwszą i prosi o krótkie uzasadnienie bez przydzielania etykiety chorobowej. Dopiero potem dodaje następną porcję danych. Ocenia, czy uczestnik zaktualizował właściwy poziom opisu: czas, obserwację, hipotezę anatomiczną, pilność albo pytanie do odbiorcy. W kolejnym rozdziale modułu stanowisko symulacji można rozszerzyć o wykonanie wskazanych czynności, ale wyłącznie w bezpiecznych warunkach i w granicach szkolenia.
 
 ### A. Niepełna chronologia po przebudzeniu
 
@@ -261,6 +261,14 @@ Przydatny krótki zapis planowy łączy cel pacjenta i ograniczenie badania, zam
 
 **Stopniowanie wniosków:** pokaż, które zdanie możesz powiedzieć z pewnością na podstawie karty („po raz drugi nie udało się podać wiarygodnego wyniku”), które jest roboczą hipotezą („wzorzec warto zbadać także poza jednym nerwem”), a które przekracza uprawnione dane („pacjent na pewno symuluje” lub „ustalono jedyną przyczynę”). Uczestnik ma znaleźć precyzyjniejszy odpowiednik zakończenia. Rozdziel jakość badania od cech osoby; prawo do przerwania nie jest dowodem etiologii.
 
+## 16.11.14. Zamknij warsztat i przygotuj się do pełnej symulacji
+
+W [spisie modułu](course.md) odszukaj ćwiczenia pełnego badania z numerem 16.12. Z tej lekcji zabierz trzy decyzje: czy ze względu na stan trzeba przerwać lub zaniechać zadań, jakie dane rzeczywiście zmieniają interpretację oraz co odbiorca ma zrobić po otrzymaniu przekazu. Dobry przebieg symulacji nie musi oznaczać, że wypełniono wszystkie pola lub że każdą próbę warto było wykonać. Zakończenie z bezpiecznym przekazaniem po rozpoznaniu alarmu jest poprawnym wynikiem scenariusza.
+
+**Do samosprawdzenia:** [16 pytań GIFT z informacją zwrotną](question-bank/16_11.gift). Po każdym niepewnym pytaniu wskaż, czy brakowało czasu, jakości próby, dowodu anatomicznego czy informacji o zakresie roli. Nie zaliczaj odpowiedzi „sprawdzę wszystko od początku”, jeżeli da się wskazać konkretną czynność lub bezpiecznie odstąpić. W wersji papierowej udziel odpowiedzi słowami zamiast odtwarzać znak punktujący z banku.
+
+W zakończeniu opisz dwa krótkie komunikaty. Pierwszy, dla uczestnika, zawiera informację zwrotną o sposobie rozumowania. Drugi, dla odbiorcy opieki, zawiera tylko dane potrzebne do przejęcia zadania. Nie mieszaj tych ról i nie udostępniaj rzeczywistych danych osobowych do arkusza kursu.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie odnośników i metadanych: **4 grudnia 2026 r.** Filmy wybrano ze względu na odmienne pytania dydaktyczne. Sprawdzono adresy oraz tytuły i kanały, lecz nie odtwarzanie, ścieżki audio, napisy ani prawa do dalszego wykorzystania. Nie kopiowano filmów i nie opierano oceny pilności na samym nagraniu. Poniżej są równoważne teksty.
@@ -278,7 +286,7 @@ Sprawdzenie odnośników i metadanych: **4 grudnia 2026 r.** Filmy wybrano ze wz
 1. Pacjent.gov.pl. Niespodziewany udar [Internet]. [dostęp 4 grudnia 2026]. [Polski materiał edukacyjny](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar).
 2. National Institute for Health and Care Excellence. Suspected neurological conditions: recognition and referral. NG127, 1.7 i 1.10 [Internet]. London: NICE [dostęp 4 grudnia 2026]. [Zalecenia dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16).
 
-3. Systematic Localisation Based on History and Clinical Examination. Malays J Med Sci. 2024;31(6). doi:10.21315/mjms2024.31.6.17. [Publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC11740810/).
+3. Samsudin MA, Manokaran T, Ali MS, Jamaluddin AAA, Sashideran DP, Heng PT, et al. Systematic Localisation Based on History and Clinical Examination. Malays J Med Sci. 2024;31(6):217–256. doi:10.21315/mjms2024.31.6.17. [Publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC11740810/).
 4. Robblee J, Katzberg H. Distinguishing Radiculopathies from Mononeuropathies. Front Neurol. 2016;7:111. doi:10.3389/fneur.2016.00111. [Publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC4942461/).
 5. Carolus AE, Becker M, Cuny J, Smektala R, Schmieder K, Brenke C. The Interdisciplinary Management of Foot Drop. Dtsch Arztebl Int. 2019;116(20):347–354. [Publikacja](https://pubmed.ncbi.nlm.nih.gov/31288916/).
 
