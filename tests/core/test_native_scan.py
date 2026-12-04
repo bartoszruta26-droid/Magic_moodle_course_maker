@@ -1,0 +1,61 @@
+from pathlib import Path
+import subprocess
+
+import pytest
+
+from magic_moodle.native_scan import MAX_BYTES, NativeScanError, ScanError, scan
+
+
+def test_reference_and_auto_are_identical():
+    data = "Żółć\r\n😀\n".encode()
+    assert scan(data) == scan(data, backend="auto")
+    assert scan(data) == {"abi": 1, "bytes": len(data), "newlines": 2}
+
+
+@pytest.mark.parametrize("data", [b"\xff", b"\xc0\x80", b"\xed\xa0\x80", b"\xe2\x82"])
+def test_invalid_utf8(data):
+    with pytest.raises(ScanError, match="invalid_utf8"):
+        scan(data)
+
+
+def test_limits_and_explicit_failure(tmp_path):
+    with pytest.raises(ScanError, match="too_large"):
+        scan(b"x" * (MAX_BYTES + 1))
+    with pytest.raises(NativeScanError, match="unavailable"):
+        scan(b"", backend="rust", executable=tmp_path / "missing")
+    with pytest.raises(ValueError):
+        scan(b"", backend="unknown")
+
+
+@pytest.mark.parametrize("output", [
+    b'{"abi":1,"bytes":3,"newlines":1}',
+    b'{"abi":1,"bytes":3,"newlines":true}',
+    b'{"abi":1,"abi":1,"bytes":3,"newlines":1}',
+    b'{"abi":2,"bytes":3,"newlines":1}',
+    b'{"abi":1,"bytes":4,"newlines":1}',
+    b'{"abi":1,"bytes":3,"newlines":4}',
+    b'not-json',
+])
+def test_adapter_contract(tmp_path, monkeypatch, output):
+    binary = tmp_path / "mm-scan"
+    binary.touch()
+    def run(args, **kw):
+        assert args == [str(binary.resolve()), "--scan-v1"]
+        assert kw["input"] == b"a\nb"
+        return subprocess.CompletedProcess(args, 0, output, b"")
+    monkeypatch.setattr(subprocess, "run", run)
+    if output == b'{"abi":1,"bytes":3,"newlines":1}':
+        assert scan(b"a\nb", backend="rust", executable=binary) == scan(b"a\nb")
+    else:
+        with pytest.raises(NativeScanError):
+            scan(b"a\nb", backend="rust", executable=binary)
+
+
+def test_timeout_never_silently_falls_back(tmp_path, monkeypatch):
+    binary = tmp_path / "mm-scan"
+    binary.touch()
+    def run(*args, **kwargs):
+        raise subprocess.TimeoutExpired(args[0], 1)
+    monkeypatch.setattr(subprocess, "run", run)
+    with pytest.raises(NativeScanError, match="timed out"):
+        scan(b"x", backend="rust", executable=binary)
