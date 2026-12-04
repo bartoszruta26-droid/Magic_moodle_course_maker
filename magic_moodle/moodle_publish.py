@@ -213,6 +213,7 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
     payload = _course_payload(course, category_id)
     activities: list[dict[str, Any]] = []
     warnings: list[str] = []
+    seen_source_idnumbers: set[str] = set()
     preparation_status = course.metadata.get("metadata", {}).get("preparation_status")
     if preparation_status in {"template", "incomplete"}:
         warnings.append("Kurs jest szablonem lub nieukończonym szkicem; wymaga przeglądu przed publikacją.")
@@ -241,6 +242,13 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
                 continue
             source_identity = f"{course.short_name}|{section.id}|{activity.kind}|{activity.ref}"
             source_idnumber = "mm-" + hashlib.sha256(source_identity.encode("utf-8")).hexdigest()[:32]
+            if source_idnumber in seen_source_idnumbers:
+                warnings.append(
+                    f"Powtórzony identyfikator źródłowy {source_idnumber} w sekcji "
+                    f"{section.id!r}; publikacja mogłaby nadpisać inną aktywność."
+                )
+                continue
+            seen_source_idnumbers.add(source_idnumber)
             item = {
                 "sectionnum": section_index,
                 "type": activity.kind,

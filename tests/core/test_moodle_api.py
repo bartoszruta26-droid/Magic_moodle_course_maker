@@ -1583,3 +1583,43 @@ def test_create_course_rejects_invalid_id(response):
     with patch.object(client, "call", return_value=response):
         with pytest.raises(MoodleAPIError, match="identyfikatora"):
             client.create_course({"shortname": "TEST"})
+
+
+def test_duplicate_activity_identity_blocks_publish_before_network(tmp_path):
+    from dataclasses import replace
+
+    course = _sample_course(tmp_path)
+    section = course.sections[0]
+    activity = section.activities[0]
+    duplicate = replace(activity, name="Inna nazwa tej samej aktywności")
+    course = replace(course, sections=(replace(section, activities=(activity, duplicate)),))
+    plan = build_publish_plan(course, 2)
+    assert len(plan.activities) == 1
+    assert any("Powtórzony identyfikator źródłowy" in warning for warning in plan.warnings)
+
+    class NoNetwork:
+        def __getattr__(self, name):
+            raise AssertionError(f"Unexpected remote call: {name}")
+
+    with pytest.raises(MoodleAPIError, match="Powtórzony identyfikator źródłowy"):
+        publish_course(NoNetwork(), course, 2)
+
+
+def test_activity_reordering_preserves_legacy_source_idnumbers(tmp_path):
+    from dataclasses import replace
+    import hashlib
+
+    course = _sample_course(tmp_path)
+    section = course.sections[0]
+    first = section.activities[0]
+    second = replace(first, ref="other.md", name="Druga aktywność")
+    original = replace(course, sections=(replace(section, activities=(first, second)),))
+    reordered = replace(course, sections=(replace(section, activities=(second, first)),))
+    before = build_publish_plan(original, 2)
+    after = build_publish_plan(reordered, 2)
+    assert not before.warnings and not after.warnings
+    expected = "mm-" + hashlib.sha256(
+        f"{course.short_name}|{section.id}|{first.kind}|{first.ref}".encode("utf-8")
+    ).hexdigest()[:32]
+    assert before.activities[0]["idnumber"] == expected
+    assert [a["idnumber"] for a in before.activities] == [a["idnumber"] for a in reversed(after.activities)]
