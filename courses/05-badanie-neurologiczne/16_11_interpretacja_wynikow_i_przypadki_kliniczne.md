@@ -70,6 +70,43 @@ Fikcyjna osoba zgłasza, że dziś nie mogła utrzymać łyżeczki prawą ręką
 
 **Rozwiązanie modelowe:** nowy nagły objaw odróżnij od przewlekłych parestezji; uruchom pilną ścieżkę podejrzenia udaru/TIA zależną od miejsca, nie czekając na pogorszenie lub pełny wynik prób.¹ ² Nie zapisuj „badanie mowy prawidłowe”, jeżeli jedynie odbyła się krótka rozmowa. Podaj ostatnią możliwą do ustalenia chwilę zwykłej sprawności, czas zauważenia i częściowe ustępowanie. Pojedynczy obszar ruchu nie dowodzi ucisku jednego nerwu, a częściowa poprawa nie uzasadnia odwołania zgłoszenia.
 
+## 16.11.5. Lokalizacja: idź od wzorca do tego, co go odróżnia
+
+Najpierw oceń, czy porównywane cechy są ocenione po właściwej stronie i w tym samym czasie. Gdy osłabienie opisano rano, a odruch zbadano po południu, nie uznawaj automatycznie, że stan był niezmienny. Następnie zapytaj, czy trudności obejmują pojedynczy ruch, kilka ruchów z tego samego nerwu, mięśnie z różnych nerwów o możliwej wspólnej składowej korzeniowej czy więcej niż jedną domenę neurologiczną. Zależności te są narzędziem porządkowania, nie testem z rozstrzygającą sumą punktów. Przeglądy lokalizacji klinicznej zwracają uwagę na łączenie wywiadu z rozkładem osłabienia, objawów czuciowych i odruchów, a nie klasyfikowanie z pojedynczej mapy.³ ⁴
+
+| Hipoteza poziomu | Zestawienie warte uwagi | Ograniczenie interpretacji |
+|---|---|---|
+| Półkula mózgu | Jednostronne ograniczenie ruchu oraz towarzysząca zmiana mowy, funkcji wzrokowo-przestrzennych lub inna cecha ośrodkowa | Brak odnotowanej afazji może oznaczać, że funkcji nie sprawdzono; nie każdy zespół półkulowy ją daje |
+| Pień mózgu i połączenia | Określona kombinacja cech nerwów czaszkowych i długich dróg, czasem z odmienną stronnością | Izolowane podwójne widzenie ma wiele przyczyn; nie dopisuj wzorca skrzyżowanego przed jego zaobserwowaniem |
+| Rdzeń kręgowy | Wzorzec obejmujący więcej niż jedną kończynę, możliwy poziom czuciowy, zmiana chodu i istotne objawy autonomiczne | Brak danego znaku w krótkiej próbie nie wyklucza procesu; pilność wynika również z przebiegu |
+| Korzeń lub splot | Cechy ruchowe wykraczające poza jeden nerw obwodowy, w połączeniu z wywiadem i czuciem | Dermatomy i miotomy nakładają się. Jeden punkt i promieniowanie nie rozstrzygają mechanizmu |
+| Nerw obwodowy | Skupienie objawów ruchowych i czuciowych w funkcjach pasujących do określonej gałęzi | Warianty anatomiczne i współistnienie innego procesu zmieniają obraz; nagły początek wymaga niezależnej oceny |
+| Złącze nerwowo-mięśniowe i mięsień | W pewnych zespołach męczliwość, objawy oczne lub opuszkowe albo przewaga osłabienia proksymalnego | Męczliwość zgłaszana w wywiadzie nie jest rozpoznaniem; pilne zaburzenie połykania lub oddychania ma pierwszeństwo |
+
+**Ośrodkowe a obwodowe:** nie zamieniaj podpór rozpoznania w konieczne warunki. W niektórych obrazach trwałym wsparciem hipotezy ośrodkowej są wzmożone odruchy, odpowiedni objaw patologiczny lub układ zajętych funkcji. Ich brak w jednym, zwłaszcza wczesnym albo ograniczonym badaniu, nie wyklucza problemu ośrodkowego. Odwrotnie, obniżony odruch w jednej sytuacji nie jest automatycznie dowodem pojedynczego ucisku nerwu; trzeba uwzględnić technikę, wzorzec, stronę i inne dane. W [badaniu odruchów](16_7_praktyczna_ocena_odruchow.md) oceniasz metodę uzyskania znaku; tutaj sprawdzasz, czy dany znak w ogóle może wspierać hipotezę. Nie wywołuj powtarzanych bodźców, jeśli wynik nie zmieni pierwszego postępowania.
+
+**Koordynacja, siła i czucie w jednym zadaniu:** sięgnięcie do celu wymaga zrozumienia polecenia, widzenia, ruchu i feedbacku czuciowego. Zakres ograniczony bólem zmienia interpretację „nietrafienia”, podobnie jak głęboki niedowład. Przypomnij sobie [lekcję o koordynacji i równowadze](16_8_praktyczna_ocena_koordynacji_i_rownowagi.md). Nie powtarzaj trudnego przejścia, by odfiltrować wszystkie alternatywne przyczyny. W fikcyjnym opisie możesz rozdzielić próby z karty i porównać, czy problem towarzyszy wyłącznie określonej pozycji, konkretnej stronie, brakowi adekwatnego czucia lub różnej intensywności bólu.
+
+## 16.11.6. Słaby ruch wspólny dla dwóch hipotez: stopa w opadaniu
+
+Trudność z uniesieniem przodostopia nie daje automatycznie rozpoznania neuropatii nerwu strzałkowego wspólnego. Część ruchów związanych z zgięciem grzbietowym może być zaburzona zarówno przy problemie z nerwem strzałkowym, jak i w obrazie z podejrzeniem korzenia L5. Zamiast powielać ćwiczenie, które obie hipotezy przewidują podobnie, na danych z fikcyjnego badania porównaj ruchy, dla których hipotezy różnią się przewidywaniem. Odwracanie przez mięsień piszczelowy tylny, unerwiany przez nerw piszczelowy, lub odwodzenie biodra mogą dostarczyć informacji wykraczających poza działanie izolowanego nerwu strzałkowego wspólnego. Są to przykłady badawcze, a nie warunki dostateczne do rozpoznania radikulopatii.⁴ ⁵
+
+| Fikcyjna karta porównawcza | Wariant A | Wariant B |
+|---|---|---|
+| Zgięcie grzbietowe i nawracanie stopy | Oba ruchy opisano jako słabsze po jednej stronie | Także opisano trudność obu ruchów |
+| Odwracanie stopy | Zasadniczo zachowane w podanym ustawieniu | Zgłoszono osłabienie, ale podczas próby wystąpił ból |
+| Odwodzenie biodra | Brak wiarygodnej próby | Słabsze po tej samej stronie w ocenie prowadzącego, wymaga wyjaśnienia ograniczenia |
+| Czucie i wywiad | Zgłaszana utrata czucia na części grzbietu stopy, ograniczone dane o początku | Zgłaszane promieniowanie bólu, mapy czucia nie ukończono |
+| Pierwszy zapis | Wzorzec może wspierać obwodowy poziom; brak pewności i danych o czasie | Rozszerzyć różnicowanie poza izolowany nerw strzałkowy; nie przesądzać L5 |
+
+Czego nie dowodzi jedna cecha? Zgadza się kolor na rycinie, ale pacjent opisuje zjawisko w innym zakresie. Mapa idealizuje granice i nie zastąpi badania, a nie każdy objaw czuciowy jest stały. Jeżeli w danej próbie pacjent nie rozumiał różnicy między nawracaniem a odwracaniem, jej wynik nie nadaje się do silnego wnioskowania. Jeżeli czas początku jest nagły albo towarzyszy szybka progresja, inne objawy ogniskowe lub sygnały rdzeniowe, reaguj stosownie do czasu i alarmu, nie do nazwy najbardziej podobnej neuropatii.²
+
+## 16.11.7. Jak nie mieszać zespołu z przyczyną
+
+Na stacji „zespół piramidowy”, „obwodowy wzorzec niedowładu”, „zespół móżdżkowy” i „możliwa mielopatia” to uporządkowanie cech, nie etiologie. Ta sama opisywana cecha ruchu może powstać z innych przyczyn, a wywołanie pojedynczego odruchu nie odtwarza całego obrazu. Czytając kartę, uzupełnij dla każdej hipotezy trzy zdania: „pasuje, ponieważ…”, „mniej pasuje, ponieważ…”, „nie ustalono…, co zmieniłoby kolejność”. Wybieraj dane, które coś rozróżniają. Jeżeli zebrano wiele powtarzanych obserwacji tej samej funkcji, nie jest to automatycznie tyle samo niezależnych argumentów.
+
+W [lekcji o funkcjach psychicznych i autonomicznych](16_10_praktyczna_ocena_funkcji_psychicznych_i_autonomicznych.md) czuwanie i uwaga wcześniej stanowiły osobne domeny. Tutaj pytamy, czy ich zmiana wpływa na wiarygodność zadań ruchowych. Nowe obniżenie czuwania i izolowana nieporadność dłoni wymagają osobnego opisu. Ustalenie, czy jest to jedna ostra przyczyna, więcej procesów lub współdziałanie warunków oceny, należy do właściwego zespołu. Nie podawaj lekcji jako podstawy do rozpoznania choroby u uczestnika albo do zarzucenia mu braku współpracy.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Wariant czytelniczy do przypadku otwierającego: przeczytaj [Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar) i [NICE NG127, w szczególności 1.7.1](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16). Sformułuj jeden wniosek o pilności i jeden o tym, czego nie da się rozpoznać samym badaniem szkoleniowym. Polski poradnik służy orientacji w nagłym wezwaniu pomocy; NICE to źródło brytyjskie o zakresie klinicznym i odrębnej organizacji usług. Nie zamieniaj zagranicznej ścieżki skierowania na polskie wymaganie prawne. Konkretne filmy są dodawane po sprawdzeniu publikacji i przygotowaniu odpowiednika tekstowego.
@@ -78,3 +115,7 @@ Wariant czytelniczy do przypadku otwierającego: przeczytaj [Niespodziewany udar
 
 1. Pacjent.gov.pl. Niespodziewany udar [Internet]. [dostęp 4 grudnia 2026]. [Polski materiał edukacyjny](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar).
 2. National Institute for Health and Care Excellence. Suspected neurological conditions: recognition and referral. NG127, 1.7 i 1.10 [Internet]. London: NICE [dostęp 4 grudnia 2026]. [Zalecenia dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16).
+
+3. Systematic Localisation Based on History and Clinical Examination. Malays J Med Sci. 2024;31(6). doi:10.21315/mjms2024.31.6.17. [Publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC11740810/).
+4. Robblee J, Katzberg H. Distinguishing Radiculopathies from Mononeuropathies. Front Neurol. 2016;7:111. doi:10.3389/fneur.2016.00111. [Publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC4942461/).
+5. Carolus AE, Becker M, Cuny J, Smektala R, Schmieder K, Brenke C. The Interdisciplinary Management of Foot Drop. Dtsch Arztebl Int. 2019;116(20):347–354. [Publikacja](https://pubmed.ncbi.nlm.nih.gov/31288916/).
