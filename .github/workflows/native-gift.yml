@@ -27,3 +27,22 @@ jobs:
           path: native/rust/target/release/mm-gift-scan
           if-no-files-found: error
           retention-days: 7
+
+  cpp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: c++ --version && cmake --version
+      - run: cmake -S native/cpp -B build/native-cpp -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build build/native-cpp --parallel
+      - run: ctest --test-dir build/native-cpp --output-on-failure
+      - run: cmake -S native/cpp -B build/native-cpp-sanitized -DMM_SANITIZE=ON -DCMAKE_BUILD_TYPE=Debug
+      - run: cmake --build build/native-cpp-sanitized --parallel
+      - run: ctest --test-dir build/native-cpp-sanitized --output-on-failure
+      - uses: actions/upload-artifact@v4
+        with:
+          name: experimental-cpp-gift-${{ github.sha }}
+          path: build/native-cpp/mm-gift-scan-cpp
+          if-no-files-found: error
+          retention-days: 7
