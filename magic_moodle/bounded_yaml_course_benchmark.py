@@ -9,21 +9,13 @@ import platform
 import statistics
 import subprocess
 import time
-from unittest.mock import patch
 
 from . import loader
-from .bounded_yaml import load_bounded_mapping
 from .course_export import to_course_json
 
 
 def load_candidate(root):
-    def read_yaml(path):
-        source=loader._read_text(path,max_bytes=2*1024*1024)
-        return load_bounded_mapping(source,backend="c")
-    # Benchmark-only local substitution, no concurrent calls or production mutation.
-    with patch.object(loader,"_read_yaml",read_yaml):
-        return loader.load_course(root)
-
+    return loader.load_course(root, yaml_backend="bounded-c")
 
 def compare(root,repetitions=10):
     reference=loader.load_course(root)

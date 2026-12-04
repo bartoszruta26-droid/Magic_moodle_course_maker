@@ -8,6 +8,7 @@ import base64
 import yaml
 
 from .models import Activity, Course, Section
+from .bounded_yaml import load_bounded_mapping, YAMLPolicyError
 
 
 class CourseLoadError(ValueError):
@@ -52,7 +53,9 @@ def _safe_path(base: Path, relative: str, label: str) -> Path:
     return candidate
 
 
-def _load_activity_resource(section_path: Path, kind: str, ref: str) -> tuple[dict[str, Any], dict[str, str]]:
+def _load_activity_resource(section_path: Path, kind: str, ref: str, *, read_yaml=None) -> tuple[dict[str, Any], dict[str, str]]:
+    if read_yaml is None:
+        read_yaml = _read_yaml
     target = _safe_path(section_path, ref, "Aktywność")
     resource: dict[str, Any] = {}
     content: dict[str, str] = {}
@@ -68,7 +71,7 @@ def _load_activity_resource(section_path: Path, kind: str, ref: str) -> tuple[di
         filename, root_key = config_names[kind]
         config_path = _safe_path(target, filename, "Konfiguracja aktywności")
         if config_path.is_file():
-            raw = _read_yaml(config_path)
+            raw = read_yaml(config_path)
             nested = raw.get(root_key) if root_key else raw
             if kind == "url" and isinstance(nested, str):
                 resource = {"url": nested}
@@ -118,7 +121,7 @@ def _load_activity_resource(section_path: Path, kind: str, ref: str) -> tuple[di
         content[target.name] = base64.b64encode(target.read_bytes()).decode("ascii")
 
     elif kind == "url" and target.is_file():
-        raw = _read_yaml(target)
+        raw = read_yaml(target)
         nested = raw.get("url", raw)
         if isinstance(nested, str):
             resource = {"url": nested}
@@ -133,14 +136,24 @@ def _load_activity_resource(section_path: Path, kind: str, ref: str) -> tuple[di
     return resource, content
 
 
-def load_course(root: str | Path) -> Course:
-    """Wczytuje course.yaml, sekcje i rozpoznane zasoby aktywności."""
+def load_course(root: str | Path, *, yaml_backend: str = "legacy") -> Course:
+    """Load a course; bounded native YAML is opt-in and rejects aliases."""
+    if yaml_backend not in {"legacy", "bounded-auto", "bounded-python", "bounded-c"}:
+        raise CourseLoadError("Nieznany backend YAML.")
+    read_yaml = _read_yaml
+    if yaml_backend != "legacy":
+        def read_yaml(path):
+            try:
+                return load_bounded_mapping(_read_text(path, max_bytes=2 * 1024 * 1024),
+                                            backend=yaml_backend.removeprefix("bounded-"))
+            except YAMLPolicyError as exc:
+                raise CourseLoadError(f"Nie można odczytać {path}: {exc}") from exc
     root = Path(root).resolve()
     course_file = _safe_path(root, "course.yaml", "Konfiguracja kursu")
     if not course_file.is_file():
         raise CourseLoadError(f"Brak pliku {course_file}")
 
-    raw = _read_yaml(course_file)
+    raw = read_yaml(course_file)
     course_data = raw.get("course")
     if not isinstance(course_data, dict):
         raise CourseLoadError("course.yaml: wymagany jest obiekt 'course'.")
@@ -164,7 +177,7 @@ def load_course(root: str | Path) -> Course:
             config_path = _safe_path(section_path, "section.yaml", "Konfiguracja sekcji")
             if not config_path.is_file():
                 continue
-            section_raw = _read_yaml(config_path)
+            section_raw = read_yaml(config_path)
             section_id = str(section_raw.get("id", section_path.name))
             section_name = section_raw.get("name", section_path.name)
             if not isinstance(section_name, str) or not section_name.strip():
@@ -183,7 +196,7 @@ def load_course(root: str | Path) -> Course:
                     raise CourseLoadError(
                         f"{config_path}: modules[{index}] wymaga niepustych pól type, ref i name."
                     )
-                resource, activity_content = _load_activity_resource(section_path, kind, ref)
+                resource, activity_content = _load_activity_resource(section_path, kind, ref, read_yaml=read_yaml)
                 activities.append(Activity(
                     kind=kind, ref=ref, name=name, config=item,
                     resource=resource, content=activity_content,

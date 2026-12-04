@@ -25,6 +25,7 @@ def _parser() -> argparse.ArgumentParser:
         cmd = commands.add_parser(name, help=f"{'Pokaż' if name == 'inspect' else 'Zweryfikuj'} strukturę kursu")
         cmd.add_argument("course", type=Path, help="Katalog zawierający course.yaml")
         cmd.add_argument("--json", action="store_true", help="Wynik w formacie JSON")
+        cmd.add_argument("--yaml-backend", choices=["legacy", "bounded-auto", "bounded-python", "bounded-c"], default="legacy", help="Opcjonalny ograniczony loader YAML; odrzuca aliasy")
 
     course_export = commands.add_parser(
         "course-export-json",
@@ -32,6 +33,7 @@ def _parser() -> argparse.ArgumentParser:
     )
     course_export.add_argument("course", type=Path, help="Katalog zawierający course.yaml")
     course_export.add_argument("destination", type=Path, help="Docelowy plik JSON")
+    course_export.add_argument("--yaml-backend", choices=["legacy", "bounded-auto", "bounded-python", "bounded-c"], default="legacy")
 
     markdown_import = commands.add_parser(
         "import-md-course", help="Importuj konspekt Markdown do katalogowego modelu kursu"
@@ -157,7 +159,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     try:
-        course = load_course(args.course)
+        course = load_course(args.course, yaml_backend=getattr(args, "yaml_backend", "legacy"))
     except CourseLoadError as exc:
         print(f"BŁĄD: {exc}", file=sys.stderr)
         return 2
