@@ -215,7 +215,7 @@ def main():
                 stream.flush()
                 os.fsync(stream.fileno())
         result = apply_edit(client, snapshot, operation, args.backup, apply=args.apply)
-    atomic_write_text(target, json.dumps(result, ensure_ascii=False, indent=2))
+    atomic_write_text(target, json.dumps(result, ensure_ascii=False, indent=2), replace=False)
     if args.command == "edit" and args.apply:
         journal.unlink()
     print("Saved private result:", target)

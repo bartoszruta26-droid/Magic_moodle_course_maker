@@ -145,7 +145,7 @@ def test_cli_lost_response_retains_pending_and_prevents_replay(edit_cli):
 def test_cli_report_failure_preserves_pending(edit_cli, monkeypatch):
     remote, fake, result, journal = edit_cli
 
-    def fail_report(path, content):
+    def fail_report(path, content, **kwargs):
         raise OSError("report write failed")
 
     monkeypatch.setattr(remote, "atomic_write_text", fail_report)
@@ -296,3 +296,34 @@ def test_chapter_action_on_page_rejected(tmp_path):
     with pytest.raises(MoodleAPIError, match="Book and valid"):
         apply_edit(fake, snap, op, tmp_path)
     assert EDIT not in fake.calls
+
+
+def test_cli_report_collision_keeps_existing_result_and_pending(edit_cli, monkeypatch):
+    remote, fake, result, journal = edit_cli
+    original = remote.atomic_write_text
+
+    def collision(path, content, **kwargs):
+        result.write_text("other result", encoding="utf-8")
+        return original(path, content, **kwargs)
+
+    monkeypatch.setattr(remote, "atomic_write_text", collision)
+    with pytest.raises(FileExistsError):
+        remote.main()
+    assert result.read_text(encoding="utf-8") == "other result"
+    assert journal.is_file()
+    assert fake.calls.count(EDIT) == 1
+    assert not list(result.parent.glob(f".{result.name}.*.tmp"))
+
+
+def test_exclusive_atomic_write_preserves_symlink_and_target(tmp_path):
+    from magic_moodle.io_utils import atomic_write_text
+
+    original = tmp_path / "original"
+    original.write_text("unchanged", encoding="utf-8")
+    alias = tmp_path / "alias"
+    alias.symlink_to(original)
+    with pytest.raises(FileExistsError):
+        atomic_write_text(alias, "new", replace=False)
+    assert alias.is_symlink()
+    assert original.read_text(encoding="utf-8") == "unchanged"
+    assert not list(tmp_path.glob(".alias.*.tmp"))
