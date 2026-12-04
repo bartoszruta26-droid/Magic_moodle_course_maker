@@ -45,11 +45,22 @@ def check_media(root: Path) -> list[dict]:
             issues.append({"file": str(path.relative_to(root)), "code": "large-media-review"})
     return issues
 
+def ethics_review(root: Path) -> dict:
+    """A review checklist, not an automated judgment about correctness or ethics."""
+    files = markdown_files(root)
+    return {"check": "ethics", "materials": [str(p.relative_to(root)) for p in files],
+            "status": "manual-review-required", "manual_review_required": True,
+            "criteria": ["clinical and factual accuracy", "source attribution", "privacy and consent",
+                         "non-discrimination and dignity", "age suitability", "copyright and licensing"]}
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("check", choices=["accessibility", "media"])
+    parser.add_argument("check", choices=["accessibility", "media", "ethics"])
     parser.add_argument("root", type=Path)
     args = parser.parse_args()
+    if args.check == "ethics":
+        print(json.dumps(ethics_review(args.root), ensure_ascii=False, indent=2))
+        return 2  # Manual review is not an automated pass.
     issues = check_accessibility(args.root) if args.check == "accessibility" else check_media(args.root)
     print(json.dumps({"check": args.check, "issues": issues, "manual_review_required": True}, ensure_ascii=False, indent=2))
     return int(bool(issues))
