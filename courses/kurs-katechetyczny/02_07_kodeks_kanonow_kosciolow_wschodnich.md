@@ -224,6 +224,24 @@ Punkt 52 instrukcji z 2004 r. odsyła między innymi do kan. 112 §2 Kodeksu pra
 
 Szukaj w tekście aktu oznaczenia „CIC” przy zmienianym kanonie. Zestaw to z kan. 38 **CCEO**, który odpowiada na inne pytanie: o przypisanie wiernego powierzonego opiece hierarchów lub proboszczów innego Kościoła sui iuris. Z odpowiedzi dwóch kodeksów nie twórz jednego złożonego kanonu. Podpisz każdy odsyłacz skrótem kodeksu, numerem, a gdy potrzeba paragrafem. Jeśli osoba czyta tekst jedynie w przekładzie, powinna sprawdzić, czy przekład jest aktualny i jaki akt stanowi podstawę brzmienia.
 
+
+### 5.11. Jubileusz Kościołów Wschodnich: jak czytać materiał duszpasterski obok CCEO
+
+Podczas spotkania 14 maja 2025 r. Leon XIV zwrócił się do uczestników Jubileuszu Kościołów Wschodnich. Odwołał się do dziedzictwa liturgicznego i duchowego Wschodu oraz do *Orientale lumen* Jana Pawła II, nr 5. Przemówienie można wykorzystać, by wyjaśnić, **dlaczego** warto poznawać i szanować odrębne tradycje. W warsztacie nie zastępuje ono lektury kan. 27–28 i 39–41 CCEO, w której pytamy **kogo i czego** dotyczą poszczególne sformułowania prawne. Konkretnego rozstrzygnięcia nie wyprowadzamy ani z ceremonii, ani z fragmentu przemówienia bez odczytania normy dotyczącej sprawy.
+
+| Materiał | Co daje uczestnikowi | Czego z niego nie ustalamy |
+|---|---|---|
+| [Polski tekst przemówienia Leona XIV](https://www.vatican.va/content/leo-xiv/pl/speeches/2025/may/documents/20250514-giubileo-chiese-orientali.html) [14] | Pozwala odszukać historyczne odwołanie do Jana Pawła II i zobaczyć, jak papież mówi o różnorodności tradycji. | Nie zastępuje przypisu do kanonu regulującego konkretne uprawnienie. |
+| [Oficjalna karta wydarzenia i materiały Vatican Media](https://www.vatican.va/content/leo-xiv/it/events/event.dir.html/content/vaticanevents/it/2025/5/14/giubileo-chiese-orientali.html) [15] | Potwierdza datę, miejsce i kontekst audiencji; na stronie wydawcy są sekcje wideo i fotografii. | Nie ustalono treści ścieżki audio, napisów ani warunków ponownego użycia. Nie przypisujemy cech konkretnej liturgii na podstawie galerii audiencji. |
+| [List apostolski Jana Pawła II *Orientale lumen*, nr 5](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html) [16] | Pozwala porównać, z jakiego kontekstu Leon XIV zaczerpnął historyczne sformułowanie. | Odesłanie do listu nie jest nowelizacją CCEO i nie pozwala zastąpić wersji promulgacyjnej kodeksu. |
+| CCEO, kan. 39–41 [1] | Wskazuje odczytywane odrębnie ujęcie dziedzictwa rytów i obowiązki dotyczące ich poznania i zachowania. | Nie uzupełniamy zapisów katechetycznych dowolnym wnioskiem z jednego wydarzenia. |
+
+#### 5.11.1. Krótkie zadanie z polskim odpowiednikiem tekstowym
+
+W polskim przemówieniu wyszukaj odwołanie do *Orientale lumen*, nr 5. Porównaj charakter tego odwołania z formułą źródłową przy kan. 41: podpisz jedno jako uzasadnienie i kontekst duszpasterski, a drugie jako tekst normatywny. Zapisz dwa zdania do planu katechezy. Pierwsze wyjaśnia, dlaczego tradycji Wschodu nie sprowadza się do różnic dekoracji albo języka. Drugie wskazuje, w jakim dokumencie trzeba sprawdzić właściwą normę, zamiast przypisywać samemu wydarzeniu moc prawodawczą.
+
+**Wariant bez odtwarzacza:** wystarczy oficjalny polski tekst wraz z odsyłaczem do nr 5 listu. Oficjalna karta wydarzenia jest opcjonalnym materiałem kontekstowym. Nie kopiowano fotografii, nie wymagamy otwierania filmu ani nie zakładamy dostępności napisów lub zgody na osadzanie.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–39, 41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -244,5 +262,9 @@ Szukaj w tekście aktu oznaczenia „CIC” przy zmienianym kanonie. Zestaw to z
 12. Papieska Rada ds. Duszpasterstwa Migrantów i Podróżujących. [Erga migrantes caritas Christi](https://www.vatican.va/roman_curia/pontifical_councils/migrants/documents/rc_pc_migrants_doc_20040514_erga-migrantes-caritas-christi_en.html). Instrukcja, 3 V 2004, nr 52–55. Wersja angielska; odczyt 4 XII 2026. Wskazania duszpasterskie zestawiono z treścią CCEO; nie są przekładem kodeksu.
 
 13. Franciscus. [De concordia inter Codices](https://www.vatican.va/content/francesco/la/motu_proprio/documents/papa-francesco-motu-proprio_20160531_de-concordia-inter-codices.html). Motu proprio, 31 V 2016, art. 2, zwłaszcza kan. 112 §2 CIC w nowym brzmieniu. Łaciński tekst Stolicy Apostolskiej; odczyt 4 XII 2026.
+
+14. Leon XIV. [Do uczestników Jubileuszu Kościołów Wschodnich](https://www.vatican.va/content/leo-xiv/pl/speeches/2025/may/documents/20250514-giubileo-chiese-orientali.html). Aula Pawła VI, 14 V 2025. Oficjalny tekst polski; odczyt 4 XII 2026.
+15. Vatican Media. [Ai partecipanti al Giubileo delle Chiese Orientali](https://www.vatican.va/content/leo-xiv/it/events/event.dir.html/content/vaticanevents/it/2025/5/14/giubileo-chiese-orientali.html). Karta wydarzenia, 14 V 2025. Interfejs włoski; odczyt strony wydawcy 4 XII 2026, odtwarzanie, napisy i ponowne użycie niezweryfikowane.
+16. Ioannes Paulus II. [Orientale lumen](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html). List apostolski, 2 V 1995, nr 5. Oficjalna wersja angielska; odczyt 4 XII 2026. Odwołanie historyczne, nie nowelizacja przywołanych kanonów.
 
 Do dalszej redakcji: dalsze przykłady zmian CCEO oraz rozróżnienia prawa wspólnego i partykularnego, rozwinięcie scen duszpasterskich, recenzja banku pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.

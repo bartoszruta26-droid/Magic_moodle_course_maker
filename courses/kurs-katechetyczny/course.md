@@ -96,7 +96,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.7. Kodeks kanonów Kościołów wschodnich
 - Plik: `02_07_kodeks_kanonow_kosciolow_wschodnich.md`
-- Status: pierwsza część robocza: zakres CCEO, Kościół sui iuris, ryt oraz warsztaty: nowelizacje z 2022 i 2026 r. oraz rozpoznawanie przynależności, rytu i opieki w kan. 36–38 (§5.10). Dalsza redakcja, recenzja i Moodle otwarte. [Materiał](02_07_kodeks_kanonow_kosciolow_wschodnich.md).
+- Status: pierwsza część robocza: zakres CCEO, Kościół sui iuris, ryt oraz warsztaty: nowelizacje z 2022 i 2026 r. oraz rozpoznawanie przynależności, rytu i opieki w kan. 36–38 (§5.10) oraz warsztat z przemówieniem jubileuszowym (§5.11). Dalsza redakcja, recenzja i Moodle otwarte. [Materiał](02_07_kodeks_kanonow_kosciolow_wschodnich.md).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
 - Plik: `02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md`
