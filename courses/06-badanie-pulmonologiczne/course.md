@@ -112,6 +112,8 @@
 - Podróże, pobyt w skupiskach ludzi i ekspozycje geograficzne
 - Kontakt ze zwierzętami, ptakami, pleśnią i glebą
 ### 2.10. Ocena funkcjonowania i jakości życia
+
+- [Rozdział roboczy: funkcjonowanie, mMRC i porównanie wizyt](2_10_ocena_funkcjonowania_i_jakosci_zycia.md)
 - Ograniczenia aktywności dnia codziennego
 - Tolerancja wysiłku i poziom samodzielności
 - Skale mMRC, CAT i kwestionariusze jakości życia

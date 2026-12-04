@@ -52,6 +52,8 @@ Alternatywa tekstowa: najpierw reaguj na nagłe zagrożenie, jeśli występuje. 
 - **CDC Yellow Book 2026**, rozdziały dla profesjonalistów [1,2], język angielski. W ćwiczeniu odczytaj elementy wywiadu bez przenoszenia amerykańskich reguł organizacyjnych do Polski. Są to opracowania instytucjonalne, a nie nagranie badania ani lokalne wytyczne prawne.
 - **GIS, informacje dla podróżujących** [3], język polski. Materiał urzędowy przydatny do zaplanowania, jak osoba zgłosi przebytą podróż w razie objawów. Komunikat dla podróżnych nie zastępuje konsultacji klinicznej ani aktualnej informacji o danym miejscu.
 
+**Dalej:** [2.10. Ocena funkcjonowania i jakości życia](2_10_ocena_funkcjonowania_i_jakosci_zycia.md).
+
 ## Bibliografia (Vancouver)
 
 1. LaRocque RC, Ryan ET. Post-travel respiratory infections. In: CDC Yellow Book: health information for international travel. 2026 ed. CDC; 2025 [Internet; cyt. 4 gru 2026]. [Rozdział CDC](https://www.cdc.gov/yellow-book/hcp/post-travel-evaluation/post-travel-respiratory-infections.html).
