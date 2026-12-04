@@ -218,9 +218,60 @@ Każdy z poniższych przypadków jest fikcyjny. Prowadzący czyta najpierw kart�
 
 **Sprawdzenie zrozumienia:** niech odbiorca powie jednym zdaniem, jaki jest najważniejszy problem i co przejmuje. Jeżeli w jego podsumowaniu alarm zamienił się w prośbę o rutynową wizytę, popraw przekaz natychmiast. Jeżeli „zgłoszono” w rzeczywistości znaczy „przygotowano wiadomość, ale nie potwierdzono jej dotarcia”, zapisz stan dokładnie i postępuj zgodnie z pilnością. W zajęciach używaj tylko fikcyjnych danych; rzeczywiste informacje przekazuje się wyłącznie we właściwym kanale osobom uprawnionym.
 
+## 16.11.12. Ćwiczenia w doborze danych i w korygowaniu wniosku
+
+### 1. Który wynik naprawdę byłby nowy?
+
+W karcie ruchowej łączysz ustalenia: pacjent nie zaczął zadania zginania grzbietowego, a w drugiej próbie nie osiągnął zakresu. Oba zdania mogą opisywać tę samą domenę w nieporównywalnych okolicznościach. Zapis „dwa niezależne objawy dowodzące konkretnej neuropatii” jest niezasadny. Wskaż jedną wiarygodną informację, której rzeczywiście brakuje, np. sposób zrozumienia polecenia lub funkcja mięśni poza zakresem jednego nerwu w przypadku planowym. Nie wybieraj trudniejszej próby tylko po to, aby przybył nowy wynik.
+
+**Klucz:** najpierw sprawdź, czy obie obserwacje odnoszą się do tego samego ruchu i sposobu wykonania. Niezależnym argumentem może być układ innych potwierdzonych zaburzeń, nie powtórzenie niejasnego polecenia. Jeżeli jest nagły początek, najważniejszą informacją jest chronologia i pilne przekazanie, a nie protokół rozstrzygający pomiędzy dwiema planowymi hipotezami.² ⁴
+
+### 2. Kwestionowanie hipotezy dominującej bez usuwania danych
+
+W planowym przypadku C najbardziej prawdopodobna wydaje się izolowana neuropatia. Dochodzi informacja, że inny badający opisał osłabienie mięśnia spoza tego nerwu. Brak wiadomości o ustawieniu, bólu i stronie zapisu. Zdecyduj, czy informacja jest (a) rozstrzygająca, (b) ważna, ale niepewna, czy (c) nieprzydatna.
+
+**Klucz:** najpierw (b). Może ona zmienić zakres hipotez, jednak nie znamy wiarygodności, strony i porównywalności. Nie wymazuj jej z dokumentacji i nie uznawaj automatycznie za rozstrzygnięcie. Poproś o sprecyzowanie opisu, a gdy zasadne, dalszą lokalizację niech przeprowadzi właściwy zespół. Stawką w tej sytuacji jest trafny kierunek oceny, a nie punkt za nazwanie dokładnego mięśnia.
+
+### 3. Zidentyfikuj, o co pyta badanie
+
+Uczestnik dostaje dwa zadania: ustalić pierwszą reakcję po nagłym zaburzeniu mowy i wskazać, jakiego typu informacja byłaby przydatna w planowym różnicowaniu nerwu strzałkowego i korzenia. Następnie w jednym zdaniu na każde zadanie podaje granicę wybranego źródła lub badania.
+
+**Klucz:** dla pierwszego zadania nie czekasz na obrazowanie przed uruchomieniem właściwej pomocy. Obrazowanie w ostrej ścieżce ma miejsce i tryb ustalone przez zespół.⁶ ⁷ W drugim zadaniu ocena elektrodiagnostyczna może pomóc w lokalizacji, ale jej zakres i czas ustala uprawniony lekarz lub właściwa pracownia.⁴ ⁹ Zdanie „jeśli test wyjdzie prawidłowy, temat jest zamknięty” powinno zostać poprawione i opatrzone warunkami badania.
+
+### 4. Powtórz przekaz po zmianie informacji
+
+Przy pierwszej karcie odnotowano stabilny wzorzec obwodowy i planowe omówienie. Przy drugiej wiarygodny świadek zgłasza nową świeżą trudność mówienia, której wcześniej nie potwierdzono. Uczestnik nie może skopiować pierwotnego zalecenia przekazania. Ustala, którą cechę dodaje, które dane zachowuje jako tło oraz jak zmienia się pilność.
+
+**Klucz:** oceń pilność świeżej cechy od nowa i uruchom właściwą ścieżkę, jeżeli odpowiada podejrzeniu ostrego stanu.¹ ² Nie uznawaj wszystkiego z pierwszej karty za fałsz: przewlekłe ograniczenie może pozostać istotną częścią stanu wyjściowego. Stwierdzenie „ocena jest teraz pilna” nie musi zmieniać na rozpoznaną etiologię żadnego z tych dwóch problemów.
+
+| Kryterium stacji | Wyraźny dowód wykonania | Typowa poprawka |
+|---|---|---|
+| Oś czasu | Odróżniono ostatni znany stan zwykły od momentu zauważenia | Zastąp nieustaloną godzinę zapisem z przytoczonym źródłem |
+| Wierność obserwacji | Odnotowano brak próby lub warunki ograniczające wynik | Nie przepisuj „prawidłowo” z szablonu |
+| Porównanie hipotez | Podano, która cecha między nimi rozróżnia, a która jest wspólna | Nie licz tej samej informacji kilkakrotnie |
+| Pilność | Alarm ma wcześniejsze miejsce niż próba, test i doprecyzowanie etiologii | Nie oczekuj na pełny zespół objawów |
+| Badanie dodatkowe | Określono konkretne pytanie i właściwą granicę użycia | Nie zamień nazwy metody w pełny protokół |
+| Przekazanie | Druga osoba może odtworzyć zmianę, moment i oczekiwane działanie | Popraw niejasne „do konsultacji” bez ustalonej pilności |
+
+## 16.11.13. Informacja przydatna do pracy z funkcją i współpracy zespołu
+
+W planowych fragmentach pomocna jest perspektywa ICF: rozdziela funkcję ciała, aktywność, uczestniczenie i wpływ otoczenia.¹³ „Słabsze zgięcie grzbietowe” nie jest jeszcze pełną informacją dla zespołu pomagającego w codziennym funkcjonowaniu. „Zaczepia przodostopiem o próg po dłuższym przejściu, z używanym zwykle wsparciem” opisuje działanie i warunki. Nie wynika z niego, jaki nerw został uszkodzony. Nie da się także z samego zestawienia orzec niepełnosprawności ani wyliczyć wyniku WHODAS. Nie przekazuj więcej danych, niż jest potrzebne właściwemu odbiorcy.
+
+Przydatny krótki zapis planowy łączy cel pacjenta i ograniczenie badania, zamiast nazywać każdy problem „zwiększonym ryzykiem”. Przykład fikcyjny: „Chce wrócić do samodzielnego przejścia przez wejście. Obserwacja w gabinecie obejmowała bezpieczne zwykłe przejście, ale nie warunki domowe. Zakres badania w planowej konsultacji ma najpierw doprecyzować lokalizację i aktualny wpływ trudności”. Jeżeli w danej sytuacji występuje alarm, taki opis funkcjonalny jest uzupełnieniem późniejszej pracy, nie pierwszym działaniem.
+
+**Stopniowanie wniosków:** pokaż, które zdanie możesz powiedzieć z pewnością na podstawie karty („po raz drugi nie udało się podać wiarygodnego wyniku”), które jest roboczą hipotezą („wzorzec warto zbadać także poza jednym nerwem”), a które przekracza uprawnione dane („pacjent na pewno symuluje” lub „ustalono jedyną przyczynę”). Uczestnik ma znaleźć precyzyjniejszy odpowiednik zakończenia. Rozdziel jakość badania od cech osoby; prawo do przerwania nie jest dowodem etiologii.
+
 ## Materiały audiowizualne i źródła internetowe
 
-Wariant czytelniczy do przypadku otwierającego: przeczytaj [Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar) i [NICE NG127, w szczególności 1.7.1](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16). Sformułuj jeden wniosek o pilności i jeden o tym, czego nie da się rozpoznać samym badaniem szkoleniowym. Polski poradnik służy orientacji w nagłym wezwaniu pomocy; NICE to źródło brytyjskie o zakresie klinicznym i odrębnej organizacji usług. Nie zamieniaj zagranicznej ścieżki skierowania na polskie wymaganie prawne. Konkretne filmy są dodawane po sprawdzeniu publikacji i przygotowaniu odpowiednika tekstowego.
+Sprawdzenie odnośników i metadanych: **4 grudnia 2026 r.** Filmy wybrano ze względu na odmienne pytania dydaktyczne. Sprawdzono adresy oraz tytuły i kanały, lecz nie odtwarzanie, ścieżki audio, napisy ani prawa do dalszego wykorzystania. Nie kopiowano filmów i nie opierano oceny pilności na samym nagraniu. Poniżej są równoważne teksty.
+
+| Materiał, wydawca i platforma | Zastosowanie i ocena | Ograniczenia i zadanie równoważne |
+|---|---|---|
+| [What to Expect During Nerve Conduction Study and EMG Test](https://www.youtube.com/watch?v=GalU9SWiYic), TheAANEM, YouTube, 17.09.2013 | Angielski opis; materiał amerykańskiego towarzystwa o odrębnych metodach elektrodiagnostycznych. Porównaj je z pytaniem z § 16.11.8 | Stary materiał dla pacjentów, nie aktualny protokół pracy polskiej pracowni. [Tekst wydawcy AANEM](https://www.aanem.org/clinical-practice-resources/patient-information/types-of-tests) wystarcza do wskazania, jaką funkcję bada każda metoda |
+| [How to Recognize and Respond to a Stroke](https://www.youtube.com/watch?v=WKGs9qbVugk), Canadian Red Cross / Croix-Rouge canadienne, YouTube, 15.10.2025 | Angielski opis; pokaz wczesnego rozpoznawania dla świadków. Kursant wyjaśnia, dlaczego film nie służy wykluczaniu wszystkich udarów | Kontekst kanadyjski; numeru 911 nie należy przenosić do polskiej instrukcji. [Polski wariant Pacjent.gov.pl](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar) pozwala wymienić objawy i podać 112/999 |
+| [Neurological Diagnostic Tests and Procedures](https://www.ninds.nih.gov/sites/default/files/2025-05/NINDS_Neurological-Diagnostic-Tests-Procedures.pdf), NINDS, broszura PDF | Angielski tekst instytucjonalny: rozróżnianie metod czynnościowych i obrazowych | Zadanie z pdf: odszukaj opis NCS i EMG, porównaj go z tabelą pytań. Nie wyprowadzaj z broszury kwalifikacji do badania |
+| [NICE NG127, 1.7](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16), NICE, strona WWW | Angielski. Porównanie podejrzenia udaru, progresji obustronnej i zespołu ogona końskiego | Wytyczne brytyjskie, nie polska procedura; własnymi słowami opisz, które cechy wymagają przerwania stacji |
+| [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke), Pacjent.gov.pl, strona WWW | Polski materiał publiczny: osadzenie decyzji w miejscu i rodzaju zagrożenia | W swojej odpowiedzi rozdziel, co zauważono, kiedy i gdzie potrzebna jest pomoc. Nie zapisuj danych osobowych w arkuszu |
 
 ## Bibliografia
 
@@ -238,3 +289,7 @@ Wariant czytelniczy do przypadku otwierającego: przeczytaj [Niespodziewany udar
 10. National Institute of Neurological Disorders and Stroke. Neurological Diagnostic Tests and Procedures [Internet]. Bethesda: NINDS [dostęp 4 grudnia 2026]. [Broszura PDF](https://www.ninds.nih.gov/sites/default/files/2025-05/NINDS_Neurological-Diagnostic-Tests-Procedures.pdf).
 11. Pacjent.gov.pl. Kiedy wezwać karetkę [Internet]. [dostęp 4 grudnia 2026]. [Polskie numery i wskazania alarmowe](https://pacjent.gov.pl/kiedy-wezwac-karetke).
 12. van Doorn PA, Van den Bergh PYK, Hadden RDM, et al. European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of Guillain–Barré syndrome. Eur J Neurol. 2023;30(12):3646–3674. doi:10.1111/ene.16073. [Publikacja](https://onlinelibrary.wiley.com/doi/full/10.1111/ene.16073).
+
+13. World Health Organization. International Classification of Functioning, Disability and Health (ICF) [Internet]. Geneva: WHO [dostęp 4 grudnia 2026]. [Opis klasyfikacji](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).
+14. TheAANEM. What to Expect During Nerve Conduction Study and EMG Test [wideo w Internecie]. YouTube; 2013 wrz 17 [dostęp 4 grudnia 2026]. [Nagranie](https://www.youtube.com/watch?v=GalU9SWiYic).
+15. Canadian Red Cross / Croix-Rouge canadienne. How to Recognize and Respond to a Stroke: First Aid Tips [wideo w Internecie]. YouTube; 2025 paź 15 [dostęp 4 grudnia 2026]. [Nagranie](https://www.youtube.com/watch?v=WKGs9qbVugk).
