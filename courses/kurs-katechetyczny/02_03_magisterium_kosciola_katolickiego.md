@@ -306,6 +306,12 @@ W karcie wpisz typ wykorzystanego materiału, adres, datę kontroli i jedną gra
 
 **Klucz:** wybierz trzeci nagłówek i dopisz po jednym odnośniku do każdego rodzaju źródła. Gdy priorytetem jest dostępność, zadanie można zaliczyć wyłącznie na podstawie dwóch tekstów. Nie wymaga się odtwarzania ani publikowania odpowiedzi uczestnika.
 
+### 15.5. Dwa zadania uzupełniające: zmysł wiary i zakres rozeznania
+
+**Zmysł wiary a opis ankiety.** [Audiencja Leona XIV z 18 marca 2026 r.](https://www.youtube.com/watch?v=ygNyAUlEFSo), Vatican News, YouTube. Tytuł i kanał potwierdzono 4 grudnia 2026 r.; nie potwierdzono ścieżki audio, odtwarzania, napisów ani licencji. [Urzędowy tekst polski](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260318-udienza-generale.html) pozwala odnieść katechezę do *Lumen gentium* 12.³ ²⁷ **Zadanie:** zapisz, o jakiej wspólnocie i rodzaju rozeznania mówi tekst, i porównaj to z ograniczoną ankietą z przypadku D. Współczesna katecheza objaśnia źródło; zasięg ankiety ani liczba wyświetleń filmu nie mierzą sensus fidei. Nie wymagamy deklaracji wiary w grupie. Wersja pisemna wystarcza do pełnego wykonania zadania.
+
+**Rozeznanie a nagłówek prasowy.** [Prezentacja nowych norm o domniemanych zjawiskach nadprzyrodzonych](https://www.youtube.com/watch?v=kRZoDCLLj1A), Vatican News, YouTube, 17 maja 2024 r. Włoski tytuł i kanał potwierdzono 4 grudnia 2026 r.; nie sprawdzono odtwarzania, języka ścieżek, napisów ani licencji. [Ogłoszenie Biura Prasowego](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2024/05/13/240513e.html) dokumentuje wydarzenie, a [polski tekst norm Dykasterii](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_pl.html) pozwala ustalić właściwy zakres.²⁰ ²⁸ **Zadanie:** zastąp fikcyjny nagłówek „Kościół zobowiązuje do uwierzenia w każde uznane zjawisko” opisem odwołującym się do punktów 11–12. Wskaż, co wynika z konkretnego tekstu norm, a czego nie można wyprowadzić z samego tytułu konferencji. Nie prowadź na zajęciach dochodzenia w sprawie prywatnej konkretnej osoby.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) z [KPK, kan. 747–755](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html). Wybierz kanon określający kryterium albo granicę nadawania rangi i zacytuj jego numer, nie wymyślając fragmentu. Wstępny warsztat nie wymaga filmu; osobne źródła audiowizualne będą dodawane po sprawdzeniu konkretnej treści i wykorzystania.
@@ -316,6 +322,8 @@ Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican
 - [Conferenza Stampa di presentazione del Direttorio per la Catechesi](https://www.youtube.com/watch?v=R6N27C1bBZs), Vatican News, YouTube, 25.06.2020. Metadane tytułu i kanału potwierdzono 4.12.2026. Tytuł i opis włoskie; nie sprawdzono języka całej ścieżki, odtwarzania, napisów ani licencji. [Tekst konferencji u wydawcy](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2020/06/25/200625c.html) stanowi niezależną alternatywę i pozwala wykonać zadanie z § 15.2. Publikacja katolicka; prezentacja dokumentu, nie cały dokument.¹⁶ ²⁴
 
 - [Prezentacja *Antiquum ministerium*](https://www.youtube.com/watch?v=xIV64KHQpuo), Vatican News, YouTube, 11.05.2021, metadane potwierdzone 4.12.2026; bez potwierdzenia odtwarzania, ścieżki i napisów. Alternatywa źródłowa i zadanie w § 15.4.
+
+- [Audiencja o ludzie kapłańskim i prorockim](https://www.youtube.com/watch?v=ygNyAUlEFSo) i [prezentacja norm o rozeznawaniu](https://www.youtube.com/watch?v=kRZoDCLLj1A), Vatican News, YouTube. Dwie różne publikacje z zadaniami oraz odrębnymi odpowiednikami tekstowymi w § 15.5. Bez sprawdzenia odtwarzania i napisów.
 
 ## Bibliografia
 
@@ -351,3 +359,6 @@ Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican
 
 25. Biuro Prasowe Stolicy Apostolskiej. Press Conference to present the Apostolic Letter *Antiquum ministerium* [Internet]. Watykan; 2021 maj 11 [cyt. 2026 gru 4]. Dostęp: https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/05/11/210511b.html.
 26. Vatican News. Lettera Apostolica Antiquum ministerium – Papa Francesco istituisce il ministero di catechista [wideo w Internecie]. YouTube; 2021 maj 11 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=xIV64KHQpuo.
+
+27. Leon XIV. Kościół, lud kapłański i prorocki: audiencja generalna [Internet]. Watykan; 2026 mar 18 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260318-udienza-generale.html.
+28. Biuro Prasowe Stolicy Apostolskiej. Notice of Press Conference on the provisions for discerning alleged supernatural phenomena [Internet]. Watykan; 2024 maj 13 [cyt. 2026 gru 4]. Dostęp: https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2024/05/13/240513e.html.
