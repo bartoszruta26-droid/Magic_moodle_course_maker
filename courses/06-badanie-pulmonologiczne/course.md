@@ -127,6 +127,7 @@
 - Używanie dodatkowych mięśni oddechowych
 - Mowa, tolerancja pozycji leżącej i zdolność do pełnych zdań
 ### 3.2. Ocena parametrów życiowych i utlenowania
+- [Rozdział roboczy: częstość oddechów, pulsoksymetria i wiarygodność odczytu](3_2_ocena_parametrow_zyciowych_i_utlenowania.md)
 - Częstość oddechów, tętno i ciśnienie tętnicze
 - Temperatura ciała i stan świadomości
 - Pulsoksymetria i interpretacja SpO2
