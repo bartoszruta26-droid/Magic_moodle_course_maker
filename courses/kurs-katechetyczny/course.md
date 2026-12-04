@@ -80,11 +80,11 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.3. Magisterium Kościoła katolickiego
 - Plik: `02_03_magisterium_kosciola_katolickiego.md`
-- Status: wersja robocza, 57 376 znaków, 10 tabel, 3 Mermaid (struktura), 2 SVG łącznie, 13 nazwanych przypadków, 18 pytań GIFT, 28 pozycji bibliograficznych. Sześć filmów z potwierdzonymi metadanymi, bez sprawdzenia odtwarzania i napisów. Dalsze multimedia, niezależna recenzja i Moodle otwarte. [Materiał](02_03_magisterium_kosciola_katolickiego.md) · [GIFT](question-bank/02_03.gift) · [Karta ćwiczeń](assets/02_03_karta_atrybucji.csv).
+- Status: wersja robocza, 65 785 znaków, 12 tabel, 3 Mermaid (struktura), 2 SVG łącznie, 18 pytań GIFT i 35 pozycji bibliograficznych. 10 filmów z potwierdzonymi metadanymi; odtwarzanie, napisy, niezależna recenzja i Moodle otwarte. [Materiał](02_03_magisterium_kosciola_katolickiego.md) · [GIFT](question-bank/02_03.gift) · [Karta ćwiczeń](assets/02_03_karta_atrybucji.csv).
 
 #### 2.4. Sobory powszechne oraz dokumenty synodalne
 - Plik: `02_04_sobory_powszechne_oraz_dokumenty_synodalne.md`
-- Status: do opracowania
+- Status: wersja robocza, 64 554 znaków, 11 tabel, 3 Mermaid (struktura), 1 SVG i 1 karta CSV, 10 przypadków, 16 pytań GIFT, 40 źródeł. 4 odrębne nagrania z metadanymi; jedno z kontrolą startu i transkrypcji. Dalsza kwerenda, niezależna recenzja i Moodle otwarte. [Materiał](02_04_sobory_powszechne_oraz_dokumenty_synodalne.md) · [GIFT](question-bank/02_04.gift) · [Karta ćwiczeń](assets/02_04_karta_pochodzenia_aktu.csv).
 
 #### 2.5. Katechizm Kościoła Katolickiego i jego cztery części
 - Plik: `02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md`

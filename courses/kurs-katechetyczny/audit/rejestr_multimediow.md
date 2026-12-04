@@ -82,3 +82,16 @@ Lekcja 2.3 ma trzy filmy ze sprawdzonymi metadanymi; poniżej dolnego celu 10. U
 | KAT-02-03-M06 | [Prezentacja norm o rozeznawaniu](https://www.youtube.com/watch?v=kRZoDCLLj1A) | Metadane Vatican News; [polski tekst norm](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_pl.html) i ćwiczenie o zakresie decyzji. Bez odtwarzania i napisów. |
 
 Żadnej licencji na ponowne użycie nie potwierdzono; nagrań nie kopiowano. 2.2 ma 10 odrębnych nagrań według metadanych, 2.3 ma 6. Weryfikacja odtwarzania i napisów oraz gotowość do publikacji pozostają odrębnymi etapami.
+
+### Kontrola cyklu 06:30 czasu polskiego (05:30 UTC), 4 grudnia 2026 r.
+
+| ID i lekcja | Materiał | Zweryfikowany zakres |
+|---|---|---|
+| KAT-02-03-M07 / M08 | [Rocznica Katechizmu](https://www.youtube.com/watch?v=uRxEhTmEJXo) i [homilia w relacji z Jubileuszu Katechetów](https://www.youtube.com/watch?v=cCSI8Kdfp9o), Vatican News – Español | Dwa odrębne wydarzenia. [Fidei depositum](https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_19921011_fidei-depositum.html) i [homilia Leona XIV](https://www.vatican.va/content/leo-xiv/en/homilies/2025/documents/20250928-omelia-giubileo-catechisti.html) odczytane jako odrębne alternatywy. Metadane potwierdzone; odtwarzanie i napisy niepotwierdzone. |
+| KAT-02-03-M09 / M10 | [Wywiad z bp. Burbidge’em](https://www.youtube.com/watch?v=sVxkmeZew1Y), USCCB; [apologetyka o nieomylności](https://www.youtube.com/watch?v=yaYHFTkYws0), Catholic Answers Live | Metadane potwierdzone. Dwie różne publikacje z USA, osobne ćwiczenia i teksty soborowe oraz KPK; film nie jest aktem. Bez odtwarzania i napisów. |
+| KAT-02-04-M01 | [Audiencja 10 maja 2023](https://www.youtube.com/watch?v=pEb1rFpYwP8), Vatican News – Español | Metadane potwierdzone; tekst audiencji i akt z 1973 r. rozdzielone w zadaniu. Brak kontroli ścieżki, odtwarzania i napisów. |
+| KAT-02-04-M02 / M03 | [Sesja końcowa Synodu](https://www.youtube.com/watch?v=A1Dw4OOgVGo) i [konferencja prasowa po Synodzie](https://www.youtube.com/watch?v=P3jZjIi1B8Y), Vatican News – Español | Osobne zdarzenia z 26.10.2024 r.; potwierdzono tytuły i kanały, obok autentyczne teksty. Bez odtwarzania i napisów. |
+| KAT-02-04-M04 | [Archbishop Etienne's Synod Experience](https://vimeo.com/1038667317), Vimeo / Archdiocese of Seattle | W przeglądarce ok. 00:05 odtwarzania i panel transkrypcji z EN (automatyczne). Nie sprawdzono całości i zgodności z dźwiękiem. Błędu nazw w transkrypcji nie przypisano mówcy. Zadanie odsyła do aktu Pawła VI i syntezy Seattle. Osobna wersja z podpisem ES nie jest innym materiałem. |
+| KAT-02-04-A01 / CSV01 | [Dwa tory odczytu](../assets/02_04_dwie_sciezki_odczytu.svg) i [karta pochodzenia aktu](../assets/02_04_karta_pochodzenia_aktu.csv) | Autorskie pomoce z alternatywą tekstową, nie są nagraniami. Nie liczono powtórnie filmu z İzniku z 2.2. |
+
+2.3: 10 odrębnych filmów z metadanymi. 2.4: 4 odrębne nagrania (3 YouTube, 1 Vimeo), poniżej celu 10. Żadnej kopii ani licencji ponownego użycia nie deklarowano. Odczyt transkrypcji nie był pełnym odsłuchem.
