@@ -166,6 +166,13 @@ def main():
                 fd = os.open(journal, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600)
             except FileExistsError as exc:
                 raise MoodleAPIError("Pending edit requires manual reconciliation; do not retry automatically.") from exc
+            # Another process can finish and remove its journal after our
+            # first result-path check but before we acquire this journal.
+            # Recheck under exclusive ownership before any remote mutation.
+            if target.exists() or target.is_symlink():
+                os.close(fd)
+                journal.unlink()
+                raise MoodleAPIError("Result appeared before edit; do not replay the operation.")
             with os.fdopen(fd, "w", encoding="utf-8") as stream:
                 json.dump({"courseid": snapshot.get("courseid"), "site_sha256": snapshot.get("site_sha256"),
                            "operation_sha256": hashlib.sha256(json.dumps(operation, sort_keys=True).encode()).hexdigest(),

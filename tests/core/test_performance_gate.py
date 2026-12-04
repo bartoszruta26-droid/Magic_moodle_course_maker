@@ -60,3 +60,32 @@ def test_changed_policy_is_rejected():
     policy["workloads"]["new"] = "small"
     with pytest.raises(ValueError, match="policy differs"):
         evaluate(policy, report)
+
+
+def test_speedup_does_not_hide_memory_regression():
+    policy, report = fixture()
+    policy["max_rss_ratio"] = 1.05
+    report["policy_sha256"] = policy_digest(policy)
+    report["results"]["course"]["candidate"]["peak_rss_bytes"] = 106
+    result = evaluate(policy, report)
+    assert result["decision"] == "NO_GO"
+    assert "course:memory_regression" in result["failures"]
+
+
+def test_same_revision_requires_distinct_backend_identity():
+    policy, report = fixture()
+    report["candidate_sha"] = report["reference_sha"]
+    assert evaluate(policy, report)["decision"] == "BLOCKED"
+    report.update(reference_backend="python", candidate_backend="rust")
+    assert evaluate(policy, report)["decision"] == "GO_CANDIDATE"
+
+
+def test_rejects_malformed_schema_and_checks():
+    policy, report = fixture()
+    report["checks"] = []
+    with pytest.raises(ValueError, match="checks"):
+        evaluate(policy, report)
+    policy, report = fixture()
+    report["schema_version"] = True
+    with pytest.raises(ValueError, match="report"):
+        evaluate(policy, report)

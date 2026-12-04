@@ -176,3 +176,20 @@ def test_missing_html_never_writes_or_prepares(tmp_path, apply):
                    tmp_path, apply=apply)
     assert EDIT not in fake.calls
 
+
+
+def test_result_created_during_journal_acquisition_blocks_replay(edit_cli, monkeypatch):
+    remote, fake, result, journal = edit_cli
+    original = remote.os.open
+
+    def race(path, flags, mode=0o777, *args, **kwargs):
+        if path == journal:
+            result.write_text("completed by another worker", encoding="utf-8")
+        return original(path, flags, mode, *args, **kwargs)
+
+    monkeypatch.setattr(remote.os, "open", race)
+    with pytest.raises(MoodleAPIError, match="Result appeared"):
+        remote.main()
+    assert fake.calls == []
+    assert result.read_text(encoding="utf-8") == "completed by another worker"
+    assert not journal.exists()
