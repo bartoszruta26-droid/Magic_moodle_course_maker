@@ -2,6 +2,8 @@
 
 ## Spis treści
 
+[Otwórz indeks z bezpośrednimi linkami do wszystkich 155 lekcji](nawigacja.md). Szczegółowy zakres tematów i załączniki pozostają poniżej.
+
 Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta geriatrycznego: od przygotowania, wywiadu i badania przyłóżkowego, przez ocenę poszczególnych funkcji układu nerwowego, po diagnostykę dodatkową, interpretację lokalizacyjną, dokumentację i warsztaty kliniczne. Uwzględnia również stany nagłe, grupy szczególne, technologie diagnostyczne oraz zagadnienia komplementarne i międzykulturowe.
 
 **Zasady merytoryczne:** badanie neurologiczne należy interpretować łącznie z wywiadem, dynamiką objawów i stanem ogólnym. Żaden pojedynczy objaw, test ani wynik obrazowania nie zastępuje całościowej oceny klinicznej. Zakres samodzielnych czynności uczestnika zależy od jego kwalifikacji zawodowych, uprawnień i lokalnych procedur. W stanach nagłych priorytetem jest bezpieczeństwo pacjenta i pilna pomoc medyczna.
