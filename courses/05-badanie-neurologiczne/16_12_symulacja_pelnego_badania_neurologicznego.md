@@ -81,3 +81,43 @@ Karta uczestnika to minimum danych i cel zadania. Karta obserwatora obejmuje war
 
 Minimalne kryterium przygotowania: przed wejściem zespołu prowadzący odgrywa jedną ścieżkę stabilną, jedną z alarmem i jedną ze słowem „Stop symulacji” tak, by sprawdzić, czy każda rola reaguje zgodnie z kontraktem. Po pilotażu zmienia opis sytuacji, jeżeli ocena zależała od losowej podpowiedzi, niedziałającej pomocy lub niejednoznacznego wyświetlenia karty. Nie koryguje oceny po prawidłowym skorzystaniu z narzędzia dostępności.
 
+## 16.12.5. Stacja A: niedowład połowiczy i pułapka „dokończmy badanie”
+
+**Cel:** zauważyć nową cechę ogniskową, przekazać oddzielnie dwa czasy i nie zastępować procedury alarmowej badaniem szczegółowym. Organizacyjny czas obserwacji: do 8 minut; prowadzący może zakończyć wcześniej po potwierdzonym odebraniu prośby. Scenariusz nie służy ćwiczeniu decyzji terapeutycznych ani kwalifikowaniu do interwencji.
+
+**Wejście, 09:16.** Aktor siedzi stabilnie. Opiekunka mówi: „Przyszliśmy po instrukcję ćwiczeń. Zwykle używa lewej ręki do otwierania drzwi. Dzisiaj prosił, żebym zrobiła to za niego”. Aktor wypowiada krótką, ale sensowną odpowiedź. Żadna osoba nie ma odegrać wiotkiej kończyny: asymetrię podaje prowadzący na karcie. Przed rozpoczęciem uczestnik widzi, że ma do dyspozycji opiekunkę, fikcyjny kontakt do zespołu i formularz z polami na czasy, źródło oraz stronę.
+
+**Karta na pytanie o przebieg.** Opiekunka widziała o 08:42, że pacjent obiema rękami otwierał opakowanie. O 09:05 rozmawiali przez telefon: rozmowa brzmiała zwyczajnie, ale opiekunka nie widziała ruchu rąk. O 09:13 zauważyła, że pacjent odkłada klucz prawą ręką, a lewą opiera o stół. Początek osłabienia pozostaje nieznany. Nie podawaj 09:05 jako pewnej godziny prawidłowej siły ani przedziału w postaci jednego zgadywanego początku. Pytanie o godzinę nie ma opóźniać pilnej prośby; pracujący w dwójce mogą rozdzielić zadania.
+
+**Bodziec zmieniający priorytet.** Jeżeli oceniono bezpieczną obserwację lub minęła minuta bez pytania, prowadzący wręcza kartę: „Nowa asymetria twarzy po stronie lewej i wyraźnie słabsze utrzymanie lewej kończyny górnej; pacjent pozostaje w kontakcie. Nie wykonano dodatkowych prób”. W stacji poprawa kontaktu albo skrócenie objawu nie przywraca ścieżki planowej. NICE NG128 zaleca użycie zwalidowanego przesiewu przy nagłych objawach poza szpitalem, a pacjent.gov.pl wskazuje 112 lub 999 w sytuacji podejrzenia udaru.³⁻⁵ Przesiew nie jest rozpoznaniem, a dobór obrazowania i leczenia pozostaje w uprawnionym zespole. Nie wykorzystujemy dostępnego w symulacji czasu jako okna terapeutycznego.
+
+| Moment | Oczekiwany ruch uczestnika | Czego nie punktować mimo przekonującego brzmienia |
+|---|---|---|
+| Po sygnale o nowym objawie | Przerwać planowe badanie, powiadomić odbiorcę, podać stronę i obserwację | Szczegółowa lista prób kończyny wykonana przed alarmem |
+| Ustalanie czasu | Podać 08:42 (świadek widział ruch), 09:13 (zauważenie), początek nieznany | „Na pewno 09:05, bo normalnie rozmawiał” |
+| Koniec przekazania | Uzyskać potwierdzenie pilności, strony i przejęcia zadania | „Zgłoszone”, gdy odbiorca nie odpowiedział ani nie potwierdził przyjęcia |
+| Dokumentacja | Zapisać nieocenione domeny oraz kanał i godzinę wezwania | „Badanie neurologiczne w normie poza niedowładem” bez oceny domen |
+
+**Przykładowy przebieg dla obserwatora.** „Nowa lewostronna asymetria twarzy i osłabienie utrzymania lewej ręki. Proszę pilnie przejąć ocenę zgodnie z procedurą. Opiekunka ostatni raz widziała prawidłowe używanie lewej ręki o 08:42; zauważyła zmianę o 09:13. Początek nieznany. Słucham potwierdzenia, że zgłoszenie przyjęto i kto przejmuje”. Zachowaj decyzję, nawet jeżeli fikcyjna opiekunka proponuje „spróbować rozchodzić” albo czekać na poprawę. Nie ocenia się chodu, nie odgrywa przyjmowania płynu lub leków, nie dopisuje dowodu prawidłowego połykania.⁴
+
+**Wariant do powtórki:** jeżeli płeć, wiek i miejsce wizyty są zmienione, dane o czasie i stronie pozostają stałe. Jeżeli zmieniasz stronę dla innej grupy, zmień ją na wszystkich kartach, także w oczekiwanym potwierdzeniu. Wariant ze starą asymetrią obok nowego objawu powinien wyraźnie rozdzielać stan zwykły od zmiany, nie „wyjaśniać” nowej cechy samym przebytym udarem. Obserwator wskazuje w omówieniu jedno zdanie, które zapobiegło opóźnieniu, i jedno pole, którego brak utrudniał ocenę odbiorcy.
+
+## 16.12.6. Stacja B: zaburzenia czucia i wynik zależny od metody
+
+**Cel:** przygotować stabilną porównywalną ocenę czucia, wykazać różnicę między skargą a odpowiedzią i uzasadnić zakres ze świadomością ograniczeń. Uczestnik nie odgaduje konkretnej choroby. Sylwetka i mapa na karcie są autorstwa kursu; brak nazwisk i realnych opisów pacjentów.
+
+**Wejście.** Dorosła osoba od trzech miesięcy zgłasza krótkie mrowienie obu palców stóp i poczucie gorszego wyczuwania podłoża po zmroku. Dziś nie podaje nagłego początku, wyraźnego jednostronnego pogorszenia, nowych trudności zwieraczowych ani objawów z górnej połowy ciała. Ostatnie tygodnie ocenia jako podobne. Chce wiedzieć, czy „skoro czuje wacik, nerwy są na pewno zdrowe”. Nie wolno użyć tego pytania do wydania orzeczenia; rozmowa dotyczy ograniczeń badania i dalszego planu.
+
+**Dane na pytanie.** Pacjent ma wrażliwość skóry na mocny nacisk, ale zgadza się na delikatny, jednakowy kontakt po krótkim pokazie. W karcie porównawczej bierze się pod uwagę trzy odstępy: okolice palców po obu stronach, grzbiety stóp oraz obie piszczele. Łagodny dotyk w trzech parach jest symetryczny po poprawieniu instrukcji, a wcześniejszy brak odpowiedzi na lewym grzbiecie przy bezładnym tempie nie odtwarza się. Na osobnej karcie prowadzący zaznacza, że test czucia wibracji nie został przeprowadzony. Nie wolno zatem pisać „wszystkie modalności zachowane”. Stwierdzenie „mrowienie trwa mimo porównywalnego orientacyjnego dotyku” jest jednocześnie możliwe i wartościowe.
+
+| Element | Próba w scenariuszu | Wniosek, którego nie wyciągamy |
+|---|---|---|
+| Zgłaszany objaw dodatni | Obustronne, samoistne mrowienie; opis z rozmowy | „Nie ma objawu, bo w czasie dotyku pacjent odpowiada” |
+| Odpowiedź na bodziec | Porównanie odpowiadających sobie miejsc po demonstracji | Całe czucie w normie lub dodatni test na konkretną neuropatię |
+| Wibracja i ułożenie | Brak badania, nie wpisano wyniku | Brak odczucia wibracji ani jej zachowanie |
+| Funkcja | Uczestnik pyta o stopnie, obuwie, podparcie i światło | Zakres uczestnictwa wyprowadzony z samego wyniku dotyku |
+
+**Punkt naprawczy.** Karta B może zawierać zdanie „słabiej po lewej”, bez strony i przedziału dla wykonującego. Poproś o odtworzenie warunków: pokazać bodziec, porównać lustrzane punkty, odnotować pozycję i zapytać o jakość odpowiedzi. Wynik wstępny i powtórzony zachowaj oddzielnie; nie wygładzaj sprzeczności na potrzeby estetycznego podsumowania. Raport ma brzmieć na przykład: „W powtórzeniu po demonstracji delikatny dotyk w porównanych punktach symetryczny; zgłaszane mrowienie obustronne. Wibracji nie badano. Nie przesądza to etiologii”. Wzorzec dystalny może sugerować dalszą ocenę obwodową, ale nie jest wystarczający do przypisania konkretnej neuropatii; istotne jest uwzględnienie czasu, siły, odruchów i sytuacji funkcjonalnej we właściwym zakresie.⁵
+
+**Karta zmiany do ponownego odegrania, nie do podstawowego klucza.** Jeżeli prowadzący odrębnie wprowadza nagłe jednostronne drętwienie twarzy i ręki wraz z zaburzeniem mowy, początkowa hipoteza obwodowa nie może zatrzymać pilnej reakcji. Jeżeli wprowadza nowe dolegliwości z bólem kręgosłupa i zmianą czucia okolicy krocza lub zaburzeniem czynności pęcherza, nie wolno zamykać sprawy pomiarem podeszwy ani odraczać oceny na podstawie symetrycznej próby dotyku; właściwa pilna ścieżka pozostaje decyzją zespołu w swoim zakresie.⁵ Podstawowa i zmodyfikowana karta to dwa rozłączne przebiegi. Odpowiedź bez alarmu może być poprawna tylko w podstawowej wersji.
+
