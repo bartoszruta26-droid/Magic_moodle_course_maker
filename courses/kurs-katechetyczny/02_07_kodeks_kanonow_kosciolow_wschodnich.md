@@ -140,13 +140,27 @@ Końcowe akapity [konstytucji *Sacri Canones*](https://www.vatican.va/content/jo
 
 **Zadanie redakcyjne:** w materiale szkoleniowym zdanie „Kodeks wszedł w życie 18 października 1990 r.” zastąp dwoma zdaniami. Pierwsze ma podać, kiedy kodeks promulgowano, drugie, kiedy jego przepisy zaczęły obowiązywać. Wskaż akapit aktu, który potwierdza drugą datę. W odrębnym zdaniu zapisz, dlaczego te daty nie wystarczą do ustalenia aktualnego brzmienia konkretnego kanonu: w tym celu trzeba jeszcze sprawdzić późniejsze zmiany, tak jak w §§5.1–5.3.
 
+### 5.8. Komentarz, wykładnia autentyczna i decyzja w jednej sprawie
+
+Słowo „oficjalny” nie wystarcza do ustalenia roli dokumentu. **Wykładni autentycznej** w rozumieniu CCEO dokonuje prawodawca lub osoba, której powierzył taką władzę (kan. 1498 §1) [4]. Wykładnia wydana w formie ustawy ma moc interpretowanej normy i podlega promulgacji (§2). Nie wolno z samego przymiotnika „autentyczna” wyprowadzać identycznego skutku w czasie: §2 osobno opisuje objaśnienie słów jasnych i przypadki zawężania, rozszerzania lub wyjaśniania normy wątpliwej. Wyjaśnienie w wyroku lub akcie administracyjnym w sprawie szczególnej nie ma mocy ustawy i pozostaje związane z tą sprawą (§3).
+
+Kan. 1499 daje regułę czytania prawa: najpierw znaczenie słów w tekście i kontekście, przy utrzymującej się niejasności dalsze wskazówki, takie jak miejsca równoległe, cel i okoliczności normy [4]. To punkt odniesienia do pracy ze źródłem, **nie umocowanie katechety do wydawania wykładni autentycznej**. Żaden przypadek poniżej nie rozstrzyga rzeczywistej sprawy kanonicznej.
+
+| Przypadek fikcyjny | Dokument lub scenariusz | Kategoria do sprawdzenia | Odpowiedź oczekiwana |
+| --- | --- | --- | --- |
+| W13 | Podręcznik autora dopisuje znaczenie do kanonu | Komentarz dydaktyczny | Wskazać podstawę wyjaśnienia; nie nazywać go nową normą |
+| W14 | Prowadzący pokazuje fikcyjny akt właściwego prawodawcy wydany w formie ustawy | Sprawdzić warunki wykładni autentycznej | Odczytać organ, formę, zakres i dowód promulgacji przed wnioskiem o mocy |
+| W15 | Przekazano decyzję administracyjną dotyczącą jednej fikcyjnej sprawy | Rozstrzygnięcie sprawy szczególnej | Nie przenosić wyniku na inne osoby i rzeczy |
+
+**Próba redakcyjna:** zastąp zdanie „Kościół zmienił przepis, bo nowy komentarz inaczej czyta jego treść” dwiema wersjami. W pierwszej przyznaj, że znasz tylko komentarz autora. W drugiej masz dokument właściwego organu, ale nie potwierdzono formy i zakresu; wypisz, czego brakuje. W obu wersjach pozostaw pytanie o ewentualne skutki prawne otwarte, dopóki nie zweryfikujesz właściwego aktu. [Karta W13–W15 (CSV)](assets/02_07_karta_interpretacji.csv) powtarza trzy kategorie.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 39, 41. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
 2. Sobór Watykański II. [Orientalium Ecclesiarum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). 21 XI 1964, nr 2–3 i 6. Dekret soborowy; wersja angielska serwisu Stolicy Apostolskiej, odczyt 4 XII 2026.
 3. Jan Paweł II. [Przemówienie do uczestników sympozjum „Ius Ecclesiarum – vehiculum caritatis”](https://www.vatican.va/content/john-paul-ii/en/speeches/2001/november/documents/hf_jp-ii_spe_20011123_simposio-corient.html). 23 XI 2001, pkt 1 i 3. Przemówienie o recepcji kodeksu i dialogu ekumenicznym, nie nowe rozporządzenie. Wersja angielska, odczyt 4 XII 2026.
 
-4. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, część III](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-3.html). 18 X 1990. Kan. 1054 §1, warstwa promulgacyjna. Tekst łaciński; odczyt 4 XII 2026.
+4. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, część III](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-3.html). 18 X 1990. Kan. 1054 §1 oraz 1498–1499, warstwa promulgacyjna. Tekst łaciński; odczyt 4 XII 2026.
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
