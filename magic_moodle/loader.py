@@ -17,9 +17,13 @@ class CourseLoadError(ValueError):
 def _read_text(path: Path, *, max_bytes: int = 10 * 1024 * 1024) -> str:
     """Read bounded UTF-8 text to avoid unbounded local-file memory use."""
     try:
-        if path.stat().st_size > max_bytes:
+        # Bound actual bytes read, not only a potentially stale stat result.
+        with path.open("rb") as stream:
+            data = stream.read(max_bytes + 1)
+        if len(data) > max_bytes:
             raise CourseLoadError(f"{path}: plik przekracza limit {max_bytes} B.")
-        return path.read_text(encoding="utf-8")
+        # Preserve Path.read_text's universal-newline behavior.
+        return data.decode("utf-8").replace("\r\n", "\n").replace("\r", "\n")
     except (OSError, UnicodeError) as exc:
         raise CourseLoadError(f"Nie można odczytać {path}: {exc}") from exc
 
