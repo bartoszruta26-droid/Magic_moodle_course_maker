@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title description" xml:lang="pl">
+  <title id="title">Trzy pytania po przeprowadzce: przynależność, ryt i opieka</title>
+  <desc id="description">Trzy równorzędne obszary. Przypisanie do Kościoła sui iuris ustala się osobno. Udział w liturgii odczytuje się z uwzględnieniem przepisów liturgicznych. Zmiana miejsca opieki nie stanowi sama przez się przejścia.</desc>
+  <rect x="0" y="0" width="1000" height="350" fill="#F4F7FA"/>
+  <text x="34" y="49" font-family="DejaVu Sans,sans-serif" fill="#17283D" font-size="29" font-weight="bold">Po przeprowadzce zadaj trzy osobne pytania</text>
+  <g font-family="DejaVu Sans,sans-serif">
+    <g transform="translate(34 78)">
+      <rect width="298" height="184" rx="14" fill="#FFFFFF" stroke="#1D4C97" stroke-width="2"/>
+      <text x="19" y="36" font-size="20" font-weight="bold" fill="#1D4C97">01  Przynależność</text>
+      <text x="19" y="80" font-size="16" fill="#17283D">Jaki Kościół sui iuris?</text>
+      <text x="19" y="111" font-size="16" fill="#17283D">Jaki dokument to potwierdza?</text>
+      <text x="19" y="156" font-size="14" font-weight="bold" fill="#1D4C97">Przejście i wpis: kan. 36–37</text>
+    </g>
+    <g transform="translate(351 78)">
+      <rect width="298" height="184" rx="14" fill="#FFFFFF" stroke="#286653" stroke-width="2"/>
+      <text x="19" y="36" font-size="20" font-weight="bold" fill="#286653">02  Udział w liturgii</text>
+      <text x="19" y="80" font-size="16" fill="#17283D">W której celebracji i w jakiej</text>
+      <text x="19" y="111" font-size="16" fill="#17283D">tradycji rodzina uczestniczy?</text>
+      <text x="19" y="156" font-size="14" font-weight="bold" fill="#286653">Przepisy liturgiczne: nr 52</text>
+    </g>
+    <g transform="translate(668 78)">
+      <rect width="298" height="184" rx="14" fill="#FFFFFF" stroke="#6D4674" stroke-width="2"/>
+      <text x="19" y="36" font-size="20" font-weight="bold" fill="#6D4674">03  Opieka</text>
+      <text x="19" y="80" font-size="16" fill="#17283D">Kto pomaga rodzinie?</text>
+      <text x="19" y="111" font-size="16" fill="#17283D">Jakiej opieki potrzebuje?</text>
+      <text x="19" y="156" font-size="13" font-weight="bold" fill="#6D4674">Bez zmiany przypisania: kan. 38</text>
+    </g>
+    <text x="34" y="312" fill="#17283D" font-size="16">Materiał dydaktyczny · CCEO 36–38 i Erga migrantes caritas Christi, nr 52–55</text>
+  </g>
+</svg>

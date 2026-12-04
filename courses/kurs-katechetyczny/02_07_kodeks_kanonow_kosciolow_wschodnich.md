@@ -210,6 +210,8 @@ Instrukcja *Erga migrantes caritas Christi* (2004), nr 52–55 [12], stosuje te 
 | Instrukcja, nr 52 | Jak obok siebie występuje zachowanie własnego dziedzictwa i udział w celebracjach innego Kościoła? | Dwa osobne zdania z zastrzeżeniem, że tekst odsyła do przepisów liturgicznych. |
 | Instrukcja, nr 53–55 | Kto organizuje opiekę i gdzie instrukcja mówi o analogii? | Wskazanie adresata, tekstu źródłowego i rodzaju wskazówki. Bez tworzenia nowej reguły dla katechisty. |
 
+![Trzy równorzędne pytania: przynależność do Kościoła sui iuris, udział w liturgii i organizacja opieki. Żadne nie stanowi automatycznej odpowiedzi na pozostałe.](assets/02_07_przynaleznosc_ryt_opieka.svg)
+
 #### 5.10.3. Mikroćwiczenie: opis, którego nie trzeba potem odkręcać
 
 Przeczytaj stwierdzenie „rodzina po przeprowadzce zgłosiła się do grupy, więc zmieniła Kościół”. Zredaguj odpowiedź w trzech wierszach: **fakt zgłoszony**, **wniosek niedopuszczalny z tego faktu**, **pytanie pozostające do właściwej weryfikacji**. Nie wymyślaj nazwy konkretnego Kościoła, chrztu, reskryptu, intencji przejścia ani świadków. W rozmowie można pytać o potrzeby przyjęcia rodziny, język i organizację katechezy bez przesądzania statusu. Jeśli chodzi o rzeczywisty chrzest, dalsze sakramenty albo zmianę przynależności, katechista przekazuje pytanie osobie właściwej duszpastersko; zespół nie zbiera w ramach ćwiczenia dokumentów uczestników.
