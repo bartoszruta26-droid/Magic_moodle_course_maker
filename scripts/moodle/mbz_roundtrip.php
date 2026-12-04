@@ -95,6 +95,14 @@ if ($mode === 'create') {
     echo "MBZ_RETRY_VERIFIED\nMBZ_FIXTURE_COURSE_ID={$course->id}\n";
     exit(0);
 }
+if ($mode === 'add-media') {
+    $courseid = (int)getenv('MBZ_COURSE_ID');
+    expect_fixture($courseid > SITEID, 'Fixture course ID missing.');
+    \local_magicmoodle\external\create_resource::execute($courseid, 1, 'Large synthetic audio', 'large.mp3',
+        base64_encode(str_repeat('A', 2048)), '', '', '', ['name', 'file'], 'pilot-large-media');
+    echo "MEDIA_FIXTURE_CREATED\n";
+    exit(0);
+}
 if ($mode === 'verify') {
     $courseid = (int)getenv('MBZ_COURSE_ID');
     expect_fixture($courseid > SITEID, 'Restored course ID missing.');

@@ -5,6 +5,7 @@ on:
     paths:
       - "moodle-plugin/local/magicmoodle/**"
       - "scripts/moodle/**"
+      - "magic_moodle/backup_inspect.py"
       - ".github/workflows/moodle-integration.yml"
   push:
     branches: [main, "feature/magic-moodle-course-maker-plugin-20261204"]
@@ -46,7 +47,9 @@ jobs:
           ini-values: max_input_vars=5000
 
       - name: Check MBZ round-trip fixture PHP syntax
-        run: php -l "$GITHUB_WORKSPACE/scripts/moodle/mbz_roundtrip.php"
+        run: |
+          php -l "$GITHUB_WORKSPACE/scripts/moodle/mbz_roundtrip.php"
+          php -l "$GITHUB_WORKSPACE/scripts/moodle/course_backup.php"
 
       - name: Clone Moodle 4.1 stable
         run: git clone --depth 1 --branch MOODLE_401_STABLE https://github.com/moodle/moodle.git /tmp/moodle
@@ -175,6 +178,28 @@ jobs:
           AFTER_ID="$(php -r 'define("CLI_SCRIPT", true); require "config.php"; global $DB; echo (int)$DB->get_field_sql("SELECT MAX(id) FROM {course}");')"
           test "$AFTER_ID" -gt "$BEFORE_ID"
           MOODLE_ROOT=/tmp/moodle MBZ_COURSE_ID="$AFTER_ID" php "$GITHUB_WORKSPACE/scripts/moodle/mbz_roundtrip.php" verify
+
+      - name: Generate and inspect full and compact native backups
+        working-directory: /tmp/moodle
+        run: |
+          COURSE_ID="$(php -r 'define("CLI_SCRIPT", true); require "config.php"; global $DB; echo (int)$DB->get_field_sql("SELECT MAX(id) FROM {course}");')"
+          MOODLE_ROOT=/tmp/moodle MBZ_COURSE_ID="$COURSE_ID" php "$GITHUB_WORKSPACE/scripts/moodle/mbz_roundtrip.php" add-media
+          for PROFILE in full compact; do
+            MOODLE_ROOT=/tmp/moodle php "$GITHUB_WORKSPACE/scripts/moodle/course_backup.php" --courseid="$COURSE_ID" --destination="/tmp/moodle-mbz/$PROFILE" --profile="$PROFILE" --threshold-bytes=1024
+            PYTHONPATH="$GITHUB_WORKSPACE" python3 -m magic_moodle.backup_inspect "/tmp/moodle-mbz/$PROFILE" > "/tmp/moodle-mbz/$PROFILE/inspection.json"
+            cat "/tmp/moodle-mbz/$PROFILE/inspection.json"
+          done
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          base = Path('/tmp/moodle-mbz')
+          full = json.loads((base/'full/inspection.json').read_text())
+          compact = json.loads((base/'compact/inspection.json').read_text())
+          assert any(f['filename'] == 'large.mp3' for f in full['large_media'])
+          assert not compact['large_media']
+          assert len(compact['excluded_resources']) == 1
+          print('NATIVE_BACKUP_PROFILES_VERIFIED')
+          PY
 
       - name: Upload Moodle MBZ round-trip evidence
         if: always()
