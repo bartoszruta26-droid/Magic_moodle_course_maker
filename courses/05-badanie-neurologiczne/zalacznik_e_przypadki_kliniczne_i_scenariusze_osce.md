@@ -51,6 +51,8 @@ Sygnał pilności ma pierwszeństwo. Strzałka do celowanego pytania nie jest zg
 
 Ocena formatywna: `1` oznacza zachowanie zaobserwowane, `0` brak mimo realnej okazji, `N/O` brak okazji, np. zaniechane ujawnienie. Wiersze krytyczne ocenia się odrębnie: wykonanie, uchybienie lub brak danych. Jeśli uchybiono bezpieczeństwu, wysoka suma pozostałych pozycji nie dowodzi bezpiecznego wykonania; jeśli brakuje okazji do obserwacji, zaplanuj powtórkę z prawidłowym ujawnieniem. Nie przeliczaj tego arkusza na wynik certyfikacyjny.
 
+[Próba przekazu po stacjach V i S (HTML)](materialy/zalacznik-e-proba-przekazu.html) przeznaczona jest na omówienie po scenie, nie jako karta startowa. W parach ćwiczy się poprawienie przekazu bez dopisywania danych i bez traktowania niepotwierdzonego odczytu jako przyjętego.
+
 ## E.3. Stacja V: ciągłe zawroty i niepewny chód
 
 **Cel:** rozpoznać, kiedy charakter objawów zmienia priorytet, nie wykluczać udaru na podstawie pojedynczej obserwacji i nie wykonywać niebezpiecznej próby pod presją. NICE opisuje nagły zespół z zawrotami, nudnościami lub wymiotami i niepewnością chodu oraz granice użycia HINTS [1,2]. To brytyjska wytyczna dla pracowników ochrony zdrowia, nie uprawnienie do wykonywania testu ani polska ścieżka organizacyjna. W scenariuszu nie ma osoby przeszkolonej i doświadczonej w jego stosowaniu; test nie jest wykonywany, a stanowisko nie prowadzi diagnostyki różnicowej przy łóżku.
