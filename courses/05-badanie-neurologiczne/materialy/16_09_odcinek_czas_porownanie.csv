@@ -1,0 +1,7 @@
+id,wariant,dystans_m,czas_s,segment,pomoc,stadium,zasada
+A1,tempo zwykłe,6,9,środkowy odcinek,laska i nadzór,ukończono,porównywalne z A2 w opisie fikcyjnym
+A2,tempo zwykłe,6,8,środkowy odcinek,laska i nadzór,ukończono,porównywalne z A1 w opisie fikcyjnym
+B1,tempo zwykłe,6,8,środkowy odcinek,laska,ukończono,odmienna metoda od B2
+B2,tempo zwykłe,10,12,całe przejście,laska,ukończono,odmienna metoda od B1
+C1,tempo zwykłe,6,10,środkowy odcinek,chodzik i nadzór,ukończono,brak porównania z C2
+C2,tempo zwykłe,,,przerwane przejście,chodzik i pomoc przy siadaniu,przerwano,nie wyliczaj wyniku ani zera

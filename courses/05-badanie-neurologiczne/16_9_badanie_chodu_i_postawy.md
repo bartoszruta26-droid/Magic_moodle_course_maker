@@ -102,6 +102,22 @@ Wytyczna NICE NG249 dla starszych osób i osób od 50. roku życia o wyższym ry
 
 **Jak uniknąć dwóch przeciwnych błędów.** Szybkie wykonanie pod nadzorem nie znosi znaczenia zgłoszonej trudności na śliskiej nawierzchni. Powolne wykonanie samo w sobie nie licencjonuje odebrania samodzielności ani nie rozstrzyga o przyczynie. Jeżeli w planowej rozmowie nie udało się ustalić wywiadu, używaj zapisu „nie ustalono”; nie wpisuj „bez upadków” z pustego pola. Przy nagłej nowej zmianie wybierz pilną ścieżkę wskazaną wcześniej, zamiast kierować się wcześniejszym wynikiem pomiaru.² ³
 
+## 16.9.8. Zapis faz i liczby: karta dla obserwatora
+
+![Cztery momenty przejścia: warunki wstawania, rozpoczęcie po zrozumianym poleceniu, przejście z opisem pomocy oraz zatrzymanie i siad. Wersja tekstowa pod planszą.](grafiki/16-9-cztery-momenty-chodu.svg)
+
+**Wersja tekstowa:** zapisz podłoże, siedzisko i potrzebne podparcie; następnie opisz początek po zrozumieniu instrukcji, rytm i stronę widocznej różnicy w zwykłym przejściu oraz to, co naprawdę obserwowano przy stopie i siadaniu. Nie dopisuj faz pominiętych i nie powtarzaj ryzykownego zadania, by uzupełnić tabelę. Zwrot ma osobne miejsce w notatce, jeśli był wykonany i bezpieczny.
+
+[Karta CSV: porównywalność odcinków i czasu](materialy/16_09_odcinek_czas_porownanie.csv). W sześciu fikcyjnych rekordach nie ma rzeczywistych danych zdrowotnych. Karta jest zadaniem z interpretacji opisu i jednostek, a nie formularzem rozpoznania lub zgodą na wykonanie pomiaru u uczestnika.
+
+| Para | Zadanie | Odpowiedź do samokontroli |
+|---|---|---|
+| A1/A2 | Podaj opisową prędkość w m/s i zapisz, dlaczego te warunki w ćwiczeniu można porównać | 6/9 ≈ 0,67 m/s; 6/8 = 0,75 m/s dla tego samego fikcyjnego segmentu i pomocy. Sama różnica nie jest progiem klinicznym i nie mówi o przyszłym ryzyku. |
+| B1/B2 | Oznacz błąd przed wnioskowaniem o zmianie | W jednym wierszu mierzono 6 m środkowego odcinka, w drugim 10 m całej trasy. Można opisać wartości osobno, nie interpretować jako bezpośrednio porównywalnego pomiaru. |
+| C1/C2 | Dlaczego puste pole nie może oznaczać zera? | Próba C2 jest przerwana; brak wiarygodnego dystansu i czasu dla ukończonego pomiaru. Odnotuj powód i etap przerwania. |
+
+**Przykład krótkiego przekazu.** „Zwykłe tempo na mierzonej części trasy, z chodzikiem i nadzorem. W jednej sesji pomiar ukończono; w kolejnej przerwano w tej fazie, a osoba usiadła przy pomocy. Nie porównuję czasów. Zapis dotyczy obserwacji w tych warunkach”. Oddziel przeliczenie jednostki od decyzji medycznej. Jeżeli w nowej sesji wystąpił nagły, nietypowy objaw, przyczyna przerwania i właściwa pomoc mają pierwszeństwo, zanim w ogóle zastanowimy się nad porównaniem.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Natural Gait](https://neurologicexam.med.utah.edu/adult/html/gait_normal.html#02), University of Utah i współtwórcy, *Adult NeuroLogic Exam*. Sprawdzono indywidualną sekcję i angielski opis 4 grudnia 2026 r. W opisie odróżnij krok zwykły od warunków porównywania. Wariant tekstowy: przykład A–B i tabela w 16.9.3. Nie jest to polska norma tempa, wskazanie do próby ani próg samodzielności. Odtwarzanie, napisy i język ścieżki niesprawdzone; materiał podlinkowano bez kopiowania.⁴
