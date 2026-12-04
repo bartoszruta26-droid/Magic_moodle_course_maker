@@ -1,0 +1,32 @@
+name: Paired offline pipeline comparison
+on:
+  push:
+    branches: [main, "feature/**"]
+    paths:
+      - "magic_moodle/paired_pipeline.py"
+      - "magic_moodle/gift.py"
+      - "magic_moodle/draft_pipeline.py"
+      - "tests/core/test_paired_pipeline.py"
+      - ".github/workflows/paired-pipeline.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m pytest -q tests/core/test_paired_pipeline.py
+      - run: python -m magic_moodle.paired_pipeline --output build/performance/paired-pipeline.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paired-pipeline-${{ github.sha }}
+          path: build/performance/paired-pipeline.json
+          if-no-files-found: error
