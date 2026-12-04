@@ -1,0 +1,23 @@
+::NAT_01_17_01 Kod zawodu::Co potwierdza pozycja 323009 w KZiS? {
+=Zaszeregowanie zawodu na potrzeby rynku pracy#Kod nie przyznaje prawa do wykonywania czynności medycznych.
+~Prawo do rozpoznawania i leczenia chorób#Do ustalenia uprawnienia potrzebna jest odrębna podstawa.
+~Skuteczność metod wymienionych w opisie pracy#Klasyfikacja nie jest oceną dowodów klinicznych.
+}
+
+::NAT_01_17_02 Dokument ukończenia::Osoba pokazuje zaświadczenie o ukończeniu kursu. Co można z niego wnioskować? {
+=Można ustalić to, co dokument poświadcza, ale nie zastępuje on podstawy uprawnienia#Zakres kursu i uprawnienie to różne kwestie.
+~Każde zaświadczenie pozwala interpretować wyniki medyczne#Sam dokument szkoleniowy tego nie ustanawia.
+~Długość kursu dowodzi prawa do zmiany farmakoterapii#Liczba lat szkolenia nie upoważnia do zmiany leczenia.
+}
+
+::NAT_01_17_03 Interakcje::Ktoś chce połączyć naturalny preparat z przyjmowanymi lekami. Jaka odpowiedź respektuje granicę roli w ćwiczeniu? {
+=Pomóc zebrać nazwy i wskazać rozmowę z lekarzem lub farmaceutą bez obietnicy bezpieczeństwa#Nazwa marketingowa nie wyklucza interakcji.
+~Zalecić próbę przez kilka dni bez konsultacji#To przejęcie indywidualnej decyzji bez oceny ryzyka.
+~Uznać preparat za bezpieczny na podstawie opisu producenta#Opis nie odpowiada na pytanie o konkretną osobę i połączenie.
+}
+
+::NAT_01_17_04 Dwie role::Prowadzący kurs wykonuje także zawód medyczny. O co powinien zadbać w rozmowie szkoleniowej? {
+=Jasno nazwać bieżącą rolę i nie przenosić automatycznie uprawnień między sytuacjami#Warunki działania i obowiązki zależą od konkretnej roli.
+~Założyć że rozmówca sam odgadnie rodzaj usługi#Niejasna rola prowadzi do mylnego oczekiwania.
+~Zastąpić uzgodnienie roli numerem klasyfikacyjnym#Kod zawodu nie definiuje czynności ani warunków.
+}
