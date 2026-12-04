@@ -207,6 +207,31 @@ flowchart TD
 
 Prowadzący omawia K i L na opisach, a nie przez nakazywanie szybkich ruchów, trudnej pozycji lub wydłużania dźwigni. Zapisz jedną różnicę między sesjami, jedną możliwą zmienną zakłócającą i jedno bezpieczne pytanie do osoby badanej. Późniejsze badanie chodu i postawy ma własną procedurę: notatka z badania koordynacji wskazuje używaną zwykle pomoc, tolerowaną pozycję i ograniczenia, ale nie może oznaczyć chodu jako zbadanego, jeżeli go nie obserwowano.
 
+## 16.8.13. Stacja szkoleniowa: uzgadnianie notatek dwóch obserwatorów
+
+**Cel:** sprawdzić, czy dwie osoby opisują to samo zjawisko w tym samym czasie i do tego samego zadania. To ćwiczenie redakcyjne i komunikacyjne. Nie mierzy rzetelności klinicznej konkretnego testu i nie daje uprawnień do jego stosowania. Wystarczą opisy symulowanych przypadków, nie trzeba odtwarzać sceny z niebezpiecznym staniem.
+
+Prowadzący daje wszystkim tę samą, fikcyjną scenę: „W podpartym siedzeniu badana osoba sięga w stronę stałego celu prawą dłonią. W dwóch z trzech prób pod koniec ruchu widać zmianę kierunku; w jednej nie. Lewą rękę badający przytrzymuje, ponieważ osoba zgłasza ból i prosi o utrzymanie podpory. O próbie stania nie rozmawiano do chwili, gdy osoba zgłosiła zmęczenie”. Uczestnicy nie dostają rozpoznania i nie oceniają intencji osoby.
+
+**Praca w trójkach:** pierwsza osoba zapisuje obserwacje bez interpretacji. Druga wydobywa elementy zmieniające porównywalność. Trzecia redaguje krótką notatkę przekazową, oznaczając źródła. Nie dodaje trzeciego powtórzenia z własnej wyobraźni, nie uogólnia po lewej wyniku prawej ręki i nie ustala przyczyny zmęczenia. Po zmianie ról grupa porównuje pierwotne notatki z brzmieniem sceny, nie z etykietą diagnostyczną.
+
+![Cztery pola zapisu: warunki, obserwacja, ograniczenie, decyzja. Przy obserwacji wskaż stronę i źródło; przy ograniczeniu zaznacz, czego nie oceniono.](grafiki/16-8-cztery-pola-notatki.svg)
+
+**Wersja tekstowa karty:** (1) warunki: pozycja, cel, wsparcie; (2) obserwacja: zadanie, strona, to co zauważono lub zgłoszono; (3) ograniczenie: na czym kończy się porównanie i dlaczego; (4) decyzja: co przekazano, przerwano albo odroczono. Jeżeli sytuacja jest nagła, uruchom pomoc przed rozwijaniem notatki. W pozostałych sytuacjach wspólna notatka nie zaciera różnicy pomiędzy obserwacją a relacją uczestnika.
+
+| Pierwotne zapisy dwóch obserwatorów | Jak uzgodnić znaczenie bez zgadywania | Poprawa udokumentowana w scenie |
+|---|---|---|
+| „Prawa: trzy zaburzenia ruchu”. „Prawa: dwie poprawki” | Rozdziel liczbę prób od liczby prób z obserwowaną zmianą | „Zmiana kierunku pod koniec ruchu w dwóch z trzech prób prawą dłonią” |
+| „Lewa prawidłowa”. „Lewa przytrzymana” | Ustal, czy instrukcja i wsparcie odpowiadały warunkom po drugiej stronie | „Lewa w podtrzymaniu; ból zgłoszony; brak porównywalnej próby” |
+| „Osłabienie mięśni”. „Osoba zgłasza zmęczenie” | Nie zamieniaj relacji o zmęczeniu w obiektywny wynik siły | „Zgłoszone zmęczenie; w tej scenie nie oceniano siły” |
+| „Nie potrafi stać samodzielnie”. „Stania nie oceniono” | Nie utożsamiaj pominięcia z niezdolnością do wykonania | „Próby stania nie wykonano; brak oceny dla warunków stojących” |
+
+**Druga runda: decyzje o dalszym sprawdzeniu.** Każda grupa szereguje trzy możliwości: opisać wynik w obecnych warunkach; odroczyć jedną część; przekazać sprawę odpowiedniemu członkowi zespołu. W scenie planowej brak porównywalnego ruchu lewej ręki nie daje podstaw do prowokowania bolesnego sięgania. Przy wariancie z nowo powstałym, nagłym zaburzeniem równowagi grupa porzuca stację ćwiczeń i przedstawia sposób pilnego przekazania. Różnica pomiędzy wariantami jest zmianą priorytetu, nie większą liczbą zadań do wykonania.¹ ² ⁶
+
+**Kalibracja języka i minimalne dane.** W symulacji można poprosić kursanta o wyjaśnienie, skąd bierze się określenie „zmiana kierunku” oraz czy odnieść je do toru przed celem czy po jego minięciu. Nie można domniemywać przyczyny, kiedy obaj obserwatorzy zgodnie widzieli zjawisko, ale nie mają innych danych. Zgodność słów nie jest dowodem trafności rozpoznania. Rozbieżność należy rozwiązywać przez powrót do definicji, ustalenie jednostki obserwacji i warunków, a nie przez wybór autorytetu. W ćwiczeniu nie potrzebujemy telefonu osoby, nazwiska, adresu, zdjęcia ani nagrania z prawdziwej wizyty; scenę można w całości odegrać na papierze.
+
+**Model krótkiego przekazu:** „W podpartym siedzeniu i przy tym samym celu prawa dłoń zmieniła tor pod koniec ruchu w dwóch z trzech symulowanych prób. Lewą podtrzymywano po zgłoszeniu bólu, dlatego nie porównuję stron. Próby stania nie wykonano. Opis dotyczy tej stacji, nie rozpoznania przyczyny”. Dłuższy zapis może uściślać ustawienie i które informacje pochodziły z relacji, ale nie powinien odwracać sensu krótkiego przekazu.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Finger-to-nose](https://neurologicexam.med.utah.edu/adult/html/coordination_normal.html#06), University of Utah, indywidualna sekcja demonstracji, opis EN.³ Zidentyfikuj, czym jest cel i co zmienia jego przestawienie. Polski odpowiednik: opis i tabela w 16.8.3. Materiał pokazuje przykład, nie bezpieczny zakres dla każdej osoby.
