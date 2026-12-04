@@ -71,6 +71,8 @@ def select_ready(backlog: dict, observations: dict, *, versions: list[str], limi
         states[key] = state
     done = {key for key, state in states.items() if state == "DONE"}
     for key, state in states.items():
+        if state == "ACTIVE" and tasks[key].get("external_gate") and key not in gates:
+            raise ValueError(f"Uncleared external gate of {key}.")
         if state in {"DONE", "ACTIVE", "VERIFY"} and not set(tasks[key]["depends_on"]) <= done:
             raise ValueError(f"Unverified dependency of {key}.")
     active = sorted(key for key, state in states.items() if state == "ACTIVE")

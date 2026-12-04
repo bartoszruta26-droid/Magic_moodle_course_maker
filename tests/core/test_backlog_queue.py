@@ -40,7 +40,7 @@ def test_dependency_unlock_and_external_gate():
 
 def test_single_active_and_unresolved_verify():
     data = backlog()
-    result = select_ready(data, {A: {"state": "ACTIVE"}}, versions=V)
+    result = select_ready(data, {A: {"state": "ACTIVE"}}, versions=V, cleared_external_gates=[A])
     assert result["ready"] == [] and result["active"] == [A]
     result = select_ready(data, {A: {"state": "VERIFY"}}, versions=V)
     assert B in result["blocked"] and A in result["verify"]
@@ -67,3 +67,8 @@ def test_cycle_is_rejected():
     tasks[0]["initial_state"] = tasks[1]["initial_state"] = "BLOCKED"
     with pytest.raises(ValueError, match="Cyclic"):
         load_graph(data)
+
+
+def test_active_task_requires_explicit_external_gate():
+    with pytest.raises(ValueError, match="Uncleared external gate"):
+        select_ready(backlog(), {A: {"state": "ACTIVE"}}, versions=V)
