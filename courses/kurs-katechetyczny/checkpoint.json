@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-04T18:30:00Z",
+  "lastUpdatedUtc": "2026-12-04T19:30:00Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "e897d3b1a108799a1ae4ffa56b1eade67e24a0c2",
+  "verifiedContentHead": "e1d266dcb3f2ccc519ab8f171f3aae41787c5c64",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.41.2-1",
     "budgetMinutes": 30,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "7961736d1bf7b3e806e00424b89cfea7445059b3",
-    "baselineCi": "5/5 success on exact 7961736",
+    "baseline": "7a37723217cf8157ab4afd2c45ac349518651e02",
+    "baselineCi": "5/5 success on exact 7a37723, prior verified observation",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
       "2.2": 10,
@@ -28,7 +28,7 @@
       "2.5": "Seven new items verified at publisher or by provider metadata: four YouTube (200 oEmbed), two Ascension podcast pages, one Vatican Radio with audio element. Three prior items remain. All with PL text alternatives. No playback/CC/reuse verified.",
       "2.6": "Vatican News xIV64KHQpuo and 3hNjfpskjOs: official metadata and parallel Press Office transcript, no playback, CC or reuse."
     },
-    "giftValidatedNew": 4,
+    "giftValidatedNew": 0,
     "giftValidatedBankTotal": 142,
     "htmlValidatedLessons": [],
     "moodleImport": "not run",
@@ -80,15 +80,15 @@
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
       "2.7": {
-        "chars": 17371,
-        "tables": 7,
+        "chars": 19101,
+        "tables": 8,
         "mermaid": 2,
-        "svg": 0,
+        "svg": 1,
         "gift": 14,
         "references": 7,
         "cases": 12,
         "videos": 0,
-        "state": "draft; CCEO 617–626 and four cases; GIFT and build CI success on content commit observed; no live Moodle"
+        "state": "draft; added source-bound visual workshop §5.6; rendering, independent review, required lesson length and Moodle outstanding"
       }
     },
     "contentCi": "not yet confirmed for current SHA"
@@ -195,11 +195,12 @@
     "courses/kurs-katechetyczny/assets/02_06_karta_kep_synod.csv": "7d1de3d835730c5407706db3707b95e97a359722",
     "courses/kurs-katechetyczny/assets/02_06_posluga_a_zadanie.csv": "5cac29d46b1020b7906341aef4231e570b4e0f1b",
     "courses/kurs-katechetyczny/assets/02_06_luka_i_odeslanie.csv": "622fa1ed6885e77c3864292a7ea3434e58a83155",
-    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "85036af6cd160a7c14496de7e0aef5cf733398e9",
+    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "9361ac21e4cc0178248d4c048216c488a358c4db",
     "courses/kurs-katechetyczny/assets/02_07_karta_odczytu_cceo.csv": "2dc932aba7d76a2b3c9dcefbc94d349fc7d2a4be",
     "courses/kurs-katechetyczny/question-bank/02_07.gift": "6dd7d0e35fbe20f5de6c0021c6b5d098c8069eb3",
     "courses/kurs-katechetyczny/assets/02_07_karta_wersji_cceo.csv": "f437f441ccf5b47683399de28ef8cb1533f973a9",
-    "courses/kurs-katechetyczny/assets/02_07_karta_dyrektorium_cceo.csv": "a7fb92122867743faabf29d9f4db9771c07288b7"
+    "courses/kurs-katechetyczny/assets/02_07_karta_dyrektorium_cceo.csv": "a7fb92122867743faabf29d9f4db9771c07288b7",
+    "courses/kurs-katechetyczny/assets/02_07_norma_a_pomoc.svg": "7e674aede315033c3cab5db560fe9433a467b83d"
   },
-  "operationKey": "KAT-02-07-DYREKTORIUM-20261204T1830Z"
+  "operationKey": "KAT-02-07-NORMA-A-POMOC-20261204T1930Z"
 }
