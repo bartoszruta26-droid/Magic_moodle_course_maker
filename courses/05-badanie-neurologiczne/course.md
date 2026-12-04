@@ -1191,6 +1191,9 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 ## Moduł 16. Praktyczne warsztaty z badania neurologicznego
 
 ### 16.1. Wprowadzenie do warsztatów
+
+- [Lekcja 16.1: materiał warsztatowy](16_1_wprowadzenie_do_warsztatow.md)
+
 - Cele i efekty kształcenia
 - Zakres kompetencji uczestników
 - Organizacja stanowisk i harmonogram
@@ -1199,6 +1202,9 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Kryteria oceny umiejętności
 
 ### 16.2. Przygotowanie do badania
+
+- [Lekcja 16.2: wersja robocza do recenzji klinicznej](16_2_przygotowanie_do_badania.md)
+
 - Weryfikacja tożsamości i zgody
 - Higiena rąk i przygotowanie sprzętu
 - Przygotowanie pacjenta i stanowiska
@@ -1207,6 +1213,9 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Zapewnienie prywatności i komfortu
 
 ### 16.3. Praktyczna ocena świadomości i funkcji poznawczych
+
+- [Lekcja 16.3: wersja robocza do recenzji klinicznej](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md)
+
 - Ocena kontaktu i orientacji
 - Ocena reakcji na polecenia
 - Zastosowanie Glasgow Coma Scale
@@ -1215,6 +1224,9 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Dokumentowanie wyniku
 
 ### 16.4. Praktyczne badanie nerwów czaszkowych
+
+- [Lekcja 16.4: wersja robocza do recenzji klinicznej](16_4_praktyczne_badanie_nerwow_czaszkowych.md)
+
 - Przygotowanie narzędzi
 - Badanie nerwu I
 - Badanie nerwu II
@@ -1228,6 +1240,9 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Interpretacja wzorców nieprawidłowości
 
 ### 16.5. Praktyczna ocena funkcji motorycznych
+
+- [Lekcja 16.5: wersja robocza do recenzji klinicznej](16_5_praktyczna_ocena_funkcji_motorycznych.md)
+
 - Oglądanie i ocena trofiki mięśni
 - Badanie siły według skali Lovetta
 - Badanie napięcia mięśniowego
