@@ -145,6 +145,73 @@ Karta A opisuje narastanie obustronnego osłabienia przez kilka dni i zgłaszane
 
 **Odpowiedź:** A wymaga natychmiastowej odpowiedniej oceny, niezależnej od dostępności EMG. Nie wykonuj próby z płynem dla potwierdzenia. W B nadal nie rozpoznajesz przyczyny; przy braku alarmu można planowo doprecyzować lokalizację i znaczenie funkcjonalne oraz ustalić konsultację na podstawie przebiegu, nie samodzielnie zlecać badanie według tabeli. Do żadnej karty nie dopisuj nieoznajmionych wyników lub negowanych objawów.
 
+## 16.11.10. Przypadki kliniczne z ujawnianiem danych etapami
+
+Każdy z poniższych przypadków jest fikcyjny. Prowadzący czyta najpierw kartę pierwszą i prosi o krótkie uzasadnienie bez przydzielania etykiety chorobowej. Dopiero potem dodaje następną porcję danych. Ocenia, czy uczestnik zaktualizował właściwy poziom opisu: czas, obserwację, hipotezę anatomiczną, pilność albo pytanie do odbiorcy. W dwunastym module stanowisko symulacji można rozszerzyć o wykonanie wskazanych czynności, ale wyłącznie w bezpiecznych warunkach i w granicach szkolenia.
+
+### A. Niepełna chronologia po przebudzeniu
+
+**Karta pierwsza:** bliski informuje, że pacjent dziś rano po przebudzeniu mówił mniej zrozumiale i miał trudność w unoszeniu prawej ręki. Podczas krótkiej rozmowy sprawność wzrosła. Pacjent mówi, że „dopiero rano to poczuł”, ale poprzedniego wieczora sam kończył zajęcia.
+
+**Karta druga:** sąsiad rozmawiał z nim wieczorem o 21:15, widział jego zwykły ruch i rozumiał wypowiedzi. O 07:10 pacjent zauważył zmianę, o 07:20 bliski potwierdził trudniejszą mowę. Wiadomość wysłana o 23:30 nie zawierała informacji o mowie ani ruchu. 
+
+**Wniosek modelowy:** piąta informacja nie zmienia chwili ostatniej wiarygodnej obserwacji mowy i ruchu. Po wykryciu podejrzenia udaru uruchamia się właściwą ścieżkę pomocy, nie czeka z telefonem na szacowanie początku między 21:15 a 07:10.¹ ² Wiadomość może poświadczyć, że użyto telefonu, ale nie rozstrzyga tych funkcji. Dalsza poprawa nie jest równoznaczna z brakiem zagrożenia. Podaj oba poranne czasy z źródłami, a nie uśrednioną porę początku.
+
+### B. Stary raport a nowa strona objawów
+
+**Karta pierwsza:** pacjent ma wyniki obrazowania kręgosłupa opisujące przewlekłe zmiany oraz kilkuletni ból dolnego odcinka. Dziś pojawiła się inna trudność: nagłe osłabienie po jednej stronie, w tym ręki, której dotąd nie dotyczyły podobne dolegliwości.
+
+**Karta druga:** wcześniejsze, stabilne objawy dotyczyły lewej kończyny dolnej; aktualne zgłoszenie dotyczy prawej ręki i nowej niesprawności podczas wykonywania prostego zadania. Niepewność dotyczy dokładnej godziny początku, a nie tego, że zadanie bez trudności wykonywano wcześniej.
+
+**Wniosek modelowy:** w tej sytuacji raport z przeszłości nie wyjaśnia automatycznie nowego obrazu. Nagłe osłabienie nawet w ograniczonym obszarze uzasadnia właściwą ostrą ocenę.² Stare wyniki można wskazać jako tło, nie jako decyzję. Odróżnij na piśmie uszeregowanie nowych cech od dopisywania pewnej etiologii naczyniowej.
+
+### C. Dwie hipotezy stopy i niewiarygodna próba
+
+**Karta pierwsza:** w leczonej ambulatoryjnie, planowej sytuacji dorosły od pewnego czasu zgłasza gorsze unoszenie prawego przodostopia. Historia nie sugeruje świeżego nagłego początku, ale sposób narastania w trakcie ostatnich dni pozostaje do zweryfikowania. Dane czuciowe jeszcze niepełne. Prowadzący udostępnia obserwacje, nie każe pacjentowi chodzić po przeszkodach.
+
+**Karta druga:** słabsze jest zgięcie grzbietowe, a w ocenie odwracania pacjent dostał dwie różne instrukcje. Późniejsze odwodzenie biodra ograniczył ból. Objaw czuciowy wystąpił w opisie na grzbiecie stopy, ale nie oceniono szerszego obszaru.
+
+**Wniosek modelowy:** punkt oznaczony jako „osłabianie odwracania” nie spełnia warunku wiarygodności, a ból ogranicza użycie drugiej cechy do rozróżnienia. Wzorzec wspólny dla obu hipotez nie rozstrzyga między nerwem obwodowym i podejrzeniem korzeniowym.⁴ ⁵ Następny krok to wiarygodne uzupełnienie danych w bezpiecznych warunkach oraz właściwa ocena kliniczna, nie zwiększanie obciążenia i nie ogłaszanie rozpoznania z mapy.
+
+### D. Osłabienie obustronne: nie czekaj na przypisanie nazwy
+
+**Karta pierwsza:** dorosły opisuje coraz większą trudność we wstawaniu i chodzeniu w ciągu kilku dni. Obie kończyny są bardziej niesprawne niż w stanie zwykłym. Można wyróżnić kilka przyczyn, ale dane nie pozwalają ich bezpiecznie uporządkować.
+
+**Karta druga:** pacjent zgłasza nową trudność w połykaniu i mówi, że głos podczas rozmowy szybciej słabnie. Nie ma jeszcze specjalistycznej oceny funkcji opuszkowych ani oddechowych. Dodatkowy wywiad o niedawnym zakażeniu nie jest potwierdzony.
+
+**Wniosek modelowy:** szybka obustronna progresja i nowe trudności opuszkowe zwiększają pilność.² ¹² Nie należy prosić o łyk wody, prowadzić kolejnej próby męczeniowej ani uzależniać pomocy od potwierdzenia zakażenia, odruchu lub elektrodiagnostyki. Uporządkuj, co rzeczywiście zgłoszono i czego zespół nie zbadał. Podejrzenie zespołu nerwowo-mięśniowego lub rdzeniowego nie jest tu publicznym rozpoznaniem.
+
+### E. Objawy w kilku układach nie muszą mieć tej samej przyczyny
+
+**Karta pierwsza:** dorosły zgłasza od dawna ból przy unoszeniu ręki i dziś nietypowy problem z ułożeniem słów. Niewprawny kursant może spróbować uzasadnić obie rzeczy jednym mechanizmem tylko dlatego, że pojawiają się w jednym opisie.
+
+**Karta druga:** z relacji osoby towarzyszącej wynika, że trudności językowe są nagłe i nowe, a ból barku nie zmienił się. Osoba raz nie podała nazwy znanego przedmiotu w rozmowie, lecz zakres funkcji językowych nie został zbadany.
+
+**Wniosek modelowy:** zanotuj oddzielną nową skargę językową i przewlekłe ograniczenie ruchu. Nie przedstawiaj jednego zdania jako potwierdzenia afazji, ale także nie ignoruj nagłej zmiany z powodu innego znanego rozpoznania.¹ ² Wniosek o potrzebie ostrej oceny nie wymaga wykazania, że każdy objaw wiąże się z tym samym ogniskiem.
+
+### F. Dokument nie odpowiada na pytanie o rdzeń
+
+**Karta pierwsza:** osoba pokazuje stary opis badania obrazowego dotyczący odcinka lędźwiowego. Materiał opisuje wcześniejsze cechy, ale obecnie zgłaszane są narastające ograniczenia w obydwu rękach i nogach oraz nowe zaburzenia sprawności chodu.
+
+**Karta druga:** karta symulacji odnotowuje możliwe dodatkowe objawy w innej domenie, lecz warunki badania i poziom czucia nie zostały potwierdzone. Nie przyznano dostępu do nowych wyników obrazowania.
+
+**Wniosek modelowy:** nie przypisz wielokończynowego obrazu do opisanego wcześniej odcinka tylko dlatego, że jego raport jest pod ręką. Nowa progresja ma własną ocenę pilności. Można wskazać pytanie o rdzeń i poziom procesu, ale dobór właściwego regionu i protokołu należy do specjalistów.⁸ Uczestnik podaje ograniczenie i prawdziwy zakres dostępnej dokumentacji, nie wymyśla poziomu uszkodzenia.
+
+## 16.11.11. Prezentacja przypadku: krócej, ale nie kosztem prawdy
+
+Ćwicz dwa przekazy: pierwszy przy nagłej potrzebie pomocy, drugi na planowej konsultacji. W pierwszym od razu pada informacja o nowej zmianie, jej pilności, miejscu i czasie. W drugim można najpierw ustalić pytanie o czynność i warunki badania, a potem krótko podać dowody za i ograniczenia. Skrót stosowany na stacji porządkuje wypowiedź, ale nie jest uprawnieniem do pominięcia wymaganych danych, udostępnienia przypadku osobie nieuprawnionej ani nagrywania konsultacji.
+
+| Kolejność w przekazaniu | Pytanie kontrolne | Przykład roboczy |
+|---|---|---|
+| Sytuacja | Kto potrzebuje pomocy, w jakim miejscu i z jakim nowym problemem? | „Nowa trudność mówienia i osłabienie prawej ręki, w poczekalni; przekaz pilny” |
+| Tło | Od kiedy wiadomo, co było wcześniej i skąd to wiemy? | „Z rozmowy z bliskim: stan zwykły wczoraj 21:15; zmiana zauważona po przebudzeniu” |
+| Obserwacja | Co naprawdę widziano, a czego nie sprawdzono? | „Kontakt nawiązany; brak pełnego badania mowy. Do stania nie zachęcano” |
+| Oczekiwane działanie | Czego potrzebujesz od odbiorcy i co już uruchomiono? | „Proszę przejąć ocenę alarmową. Dyspozytor otrzymał informację o miejscu i czasie”. |
+
+**Wersja planowa:** „Chodzi o stopniową, jednostronną trudność uniesienia przodostopia. Obserwacja obejmuje zgięcie grzbietowe, lecz odwracanie i odwodzenie biodra nie były wiarygodne w tych warunkach. Pytanie konsultacyjne: czy wzorzec pozostaje w zakresie pojedynczego nerwu, czy wymaga szerszej oceny? Zgłaszane ograniczenie funkcji: częstsze zaczepianie o próg”. W zdaniu nie ma daty, której nie ustalono, ani twierdzenia, że prawidłowo oceniono całe czucie.
+
+**Sprawdzenie zrozumienia:** niech odbiorca powie jednym zdaniem, jaki jest najważniejszy problem i co przejmuje. Jeżeli w jego podsumowaniu alarm zamienił się w prośbę o rutynową wizytę, popraw przekaz natychmiast. Jeżeli „zgłoszono” w rzeczywistości znaczy „przygotowano wiadomość, ale nie potwierdzono jej dotarcia”, zapisz stan dokładnie i postępuj zgodnie z pilnością. W zajęciach używaj tylko fikcyjnych danych; rzeczywiste informacje przekazuje się wyłącznie we właściwym kanale osobom uprawnionym.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Wariant czytelniczy do przypadku otwierającego: przeczytaj [Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar) i [NICE NG127, w szczególności 1.7.1](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16). Sformułuj jeden wniosek o pilności i jeden o tym, czego nie da się rozpoznać samym badaniem szkoleniowym. Polski poradnik służy orientacji w nagłym wezwaniu pomocy; NICE to źródło brytyjskie o zakresie klinicznym i odrębnej organizacji usług. Nie zamieniaj zagranicznej ścieżki skierowania na polskie wymaganie prawne. Konkretne filmy są dodawane po sprawdzeniu publikacji i przygotowaniu odpowiednika tekstowego.
