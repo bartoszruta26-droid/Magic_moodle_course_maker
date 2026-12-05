@@ -41,6 +41,10 @@ flowchart TD
 
 Skorzystaj z [karty wywiadu żywieniowego](materialy/8_5_karta_wywiadu_zywieniowego.csv) lub zapisz na papierze: **fakt, źródło, brak danych, pytanie do zespołu**. Nie wpisuj nazwisk ani pomiarów rzeczywistych osób. Celem jest czytelne przekazanie braków, nie ocena samodzielności ani przygotowanie jadłospisu. W dalszej redakcji przewidziano osobne przypadki dotyczące tarczycy, kości i innych tematów ze spisu.
 
+### 3.1. Samokontrola
+
+[Trzy pytania GIFT](question-bank/8_5.gift) sprawdzają rozróżnienie warunków życia, danych z dokumentacji i zatwierdzonego planu. Wariant tekstowy: przy każdej odpowiedzi wskaż jedno źródło i jeden brak, który należy przekazać.
+
 ## 4. Źródła i materiały
 
 1. American Diabetes Association Professional Practice Committee for Diabetes. [Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2026](https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well-being-to-Improve-Health-Outcomes-Standards-of-Care-in-Diabetes-2026). Diabetes Care. 2026;49(Suppl 1). Rozdział 5, ocena żywienia i indywidualizacja. Wytyczne USA, EN; odczyt 5 gru 2026.

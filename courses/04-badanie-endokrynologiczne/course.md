@@ -1045,6 +1045,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Ochrona radiologiczna i opieka kontrolna
 
 ### 8.5. Dietoterapia w leczeniu zaburzeń hormonalnych
+[Otwórz szkic 8.5: wywiad żywieniowy w cukrzycy](8_5_dietoterapia_w_leczeniu_zaburzen_hormonalnych.md) · [Karta wywiadu (CSV)](materialy/8_5_karta_wywiadu_zywieniowego.csv) · [3 pytania GIFT](question-bank/8_5.gift)
 - Żywienie w cukrzycy typu 1 i 2
 - Dietoterapia insulinooporności
 - Żywienie w otyłości i zespole metabolicznym
