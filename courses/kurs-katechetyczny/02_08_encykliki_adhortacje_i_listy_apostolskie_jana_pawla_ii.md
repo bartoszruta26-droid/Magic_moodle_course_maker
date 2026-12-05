@@ -192,6 +192,18 @@ W [encyklice *Fides et ratio*](https://www.vatican.va/content/john-paul-ii/pl/en
 
 Źródło: Jan Paweł II. *Fides et ratio*. Encyklika, 14 września 1998. Nr 1–3, 13. [Polski tekst Stolicy Apostolskiej](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) (dostęp: 5.12.2026).
 
+#### 2.10.1. Toruń 1999: ta sama kwestia w encyklice i w przemówieniu
+
+Jan Paweł II przedstawił relację wiary i rozumu w encyklice *Fides et ratio*, a potem wrócił do tego tematu w przemówieniu do rektorów na UMK. W [polskim zapisie przemówienia, nr 4–5](https://jp2online.pl/obiekt/przemowienie-na-spotkaniu-z-rektorami-wyzszych-uczelni-na-uniwersytecie-mikolaja-kopernika%3BT2JqZWN0OjM4MTk%3D), można oddzielić to, **co mówi** o wzajemnym odniesieniu wiary i rozumu, od tego, **jak zwraca się do ludzi nauki w konkretnym miejscu**. Nawiązanie do Kopernika pomaga rozpocząć rozmowę w Toruniu. Nie przedstawiaj go jako wykładu szczegółowej historii astronomii ani jako rozstrzygnięcia doświadczalnego.
+
+| Co porównać? | Zadanie w parze |
+|---|---|
+| Gatunek i adresat | Wskaż encyklikę skierowaną do szerszego kręgu odbiorców oraz przemówienie skierowane do uczestników spotkania. Nie podpisuj nagrania jako odczytania encykliki. |
+| Treść i przykład | Wskaż jedno wspólne pytanie obu tekstów oraz jeden element specyficzny dla spotkania na UMK. |
+| Granica wniosku | Przygotuj zdanie, które zaprasza do rozmowy, ale nie stawia teologii w miejscu wyniku doświadczenia. |
+
+Otwórz [kartę Toruń 1999](assets/02_08_karta_torun_1999.csv). Możesz skorzystać z metadanych i publicznego zapisu tekstowego, bez odsłuchiwania całości. Prowadzący ocenia poprawne przypisanie źródła i rozróżnienie gatunku, nie to, czy uczestnik znalazł konkretną minutę nagrania.
+
 ### 2.11. List do artystów: dzieło, interpretacja i źródło wiary
 
 W [*Liście do artystów*](https://www.vatican.va/content/john-paul-ii/pl/letters/1999/documents/hf_jp-ii_let_23041999_artists.html) Jan Paweł II odróżnia w nr 2 odpowiedzialność moralną człowieka za jego czyny od umiejętności tworzenia dzieła według reguł sztuki. W nr 12 opisuje, jak kolory, formy, dźwięki i słowo mogą pomóc odbiorcy dostrzec określony aspekt chrześcijańskiego orędzia. Dzieło nie wyczerpuje tego orędzia i nie zastępuje źródła, do którego nawiązuje. Nr 13 pokazuje, że dialog sztuki i religii nie sprowadza się do doboru ozdób do katechezy. Poniższe zastosowanie jest ćwiczeniem autorskim, nie przepisem na sztukę sakralną.
@@ -267,6 +279,8 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 ## 4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [audiencja generalna Leona XIV, 12 VIII 2026](https://www.youtube.com/watch?v=FIHxpLgbIH0), Vatican News, YouTube. Zweryfikowano tytuł, kanał wydawcy oraz identyfikator filmu we [wpisie wydarzenia Stolicy Apostolskiej](https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/8/12/udienza-generale.html); 5 XII 2026. Nie potwierdzono odtwarzania, języka ścieżki audio, napisów ani licencji. Nie kopiowano i nie osadzano nagrania w kursie. Jest to późniejsza audiencja, nie dokument Jana Pawła II. **Wariant równoważny:** [polski tekst audiencji](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260812-udienza-generale.html), akapity o niedzieli i odsyłacz do nr 75, a następnie [polski tekst listu](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/1998/documents/hf_jp-ii_apl_05071998_dies-domini.html). Temat ćwiczenia: rozróżnienie autora cytatu i autora wypowiedzi, która ten cytat przywołuje.
+
+**Archiwalne audio:** [Przemówienie do rektorów na UMK, Toruń, 7 VI 1999](https://jp2online.pl/obiekt/vii-pielgrzymka-do-polski-przemowienie-jana-pawla-ii-do-rektorow-wyzszych-uczelni-w-polsce-torun-7-czerwca-1999-r%3BT2JqZWN0OjE2OTE%3D). Mówca: Jan Paweł II. Zbiór Polskiego Radia S.A., platforma JP2online, sygnatura PR II/1999/1/237H. Według karty: PL, MP3, 31:42; metadane odczytano 5 XII 2026. Faktyczne odtwarzanie, napisy, prawo do osadzania i licencja dalszego użycia niepotwierdzone. Nie skopiowano pliku. **Równoważna wersja:** [publiczny zapis po polsku](https://jp2online.pl/obiekt/przemowienie-na-spotkaniu-z-rektorami-wyzszych-uczelni-na-uniwersytecie-mikolaja-kopernika%3BT2JqZWN0OjM4MTk%3D), nr 4–5, z ćwiczeniem §2.10.1. Zapis tekstowy jest osobną pozycją katalogową; nie przedstawiamy go jako zsynchronizowanej transkrypcji nagrania.
 
 1. Jan Paweł II. [Redemptor Hominis](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html). Encyklika. 4 III 1979; nr 14. Stolica Apostolska, wydanie PL.
 2. Jan Paweł II. [Catechesi Tradendae](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html). Adhortacja apostolska. 16 X 1979; nr 5–6, 23, 67–68. Stolica Apostolska, wydanie PL.
