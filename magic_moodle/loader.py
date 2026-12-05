@@ -165,6 +165,11 @@ def load_course(root: str | Path) -> Course:
             section_name = section_raw.get("name", section_path.name)
             if not isinstance(section_name, str) or not section_name.strip():
                 raise CourseLoadError(f"{config_path}: pole 'name' musi być tekstem.")
+            visible = section_raw.get("visible")
+            if type(visible) is bool:
+                visible = int(visible)
+            if visible is not None and (type(visible) is not int or visible not in (0, 1)):
+                raise CourseLoadError(f"{config_path}: pole 'visible' musi mieć wartość 0 albo 1.")
             modules = section_raw.get("modules", [])
             if modules is None:
                 modules = []
@@ -186,7 +191,7 @@ def load_course(root: str | Path) -> Course:
                 ))
             sections.append(Section(
                 id=section_id, name=section_name, path=section_path,
-                activities=tuple(activities),
+                activities=tuple(activities), visible=visible,
             ))
 
     description = ""

@@ -416,4 +416,6 @@ def test_import_marks_courses_sections_and_books_as_hidden_drafts(tmp_path):
     assert [a.config["visible"] for a in section.activities] == [0]
     exported = course_manifest(course)
     assert exported["course"]["metadata"]["course"]["visible"] == 0
+    assert section.visible == 0
+    assert exported["sections"][0]["visible"] == 0
     assert exported["sections"][0]["activities"][0]["config"]["visible"] == 0

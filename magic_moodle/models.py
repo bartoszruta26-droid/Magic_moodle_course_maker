@@ -22,6 +22,7 @@ class Section:
     name: str
     path: Path
     activities: tuple[Activity, ...] = ()
+    visible: int | None = None
 
 
 @dataclass(frozen=True)

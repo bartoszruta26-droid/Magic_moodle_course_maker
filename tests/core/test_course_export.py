@@ -565,3 +565,25 @@ def test_export_accepts_empty_description_file_and_unconfigured_description(tmp_
     cfg.write_text(cfg.read_text(encoding="utf-8").split("description:")[0], encoding="utf-8")
     (source / "description.md").unlink()
     assert course_manifest(load_course(source))["course"]["description"] == ""
+
+def test_export_distinguishes_explicit_section_visibility_from_legacy_default(tmp_path):
+    course = _course(tmp_path)
+    assert "visible" not in course_manifest(course)["sections"][0]
+    section_yaml = tmp_path / "sections" / "01" / "section.yaml"
+    original = section_yaml.read_text(encoding="utf-8")
+    for value, expected in (("0", 0), ("1", 1), ("false", 0), ("true", 1)):
+        section_yaml.write_text(original + f"visible: {value}\n", encoding="utf-8")
+        section = json.loads(to_course_json(load_course(tmp_path)))["sections"][0]
+        assert type(section["visible"]) is int and section["visible"] == expected
+
+def test_invalid_section_visibility_is_not_silently_discarded(tmp_path):
+    import pytest
+    from magic_moodle.loader import CourseLoadError
+
+    _course(tmp_path)
+    section_yaml = tmp_path / "sections" / "01" / "section.yaml"
+    original = section_yaml.read_text(encoding="utf-8")
+    for value in ("2", "0.5", '"0"'):
+        section_yaml.write_text(original + f"visible: {value}\n", encoding="utf-8")
+        with pytest.raises(CourseLoadError, match="visible"):
+            load_course(tmp_path)

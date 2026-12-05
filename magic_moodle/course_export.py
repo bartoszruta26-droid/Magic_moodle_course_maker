@@ -131,6 +131,7 @@ def course_manifest(course: Course) -> dict[str, Any]:
             {
                 "id": section.id,
                 "name": section.name,
+                **({"visible": section.visible} if section.visible is not None else {}),
                 "activities": [_activity_manifest(item) for item in section.activities],
             }
             for section in course.sections
