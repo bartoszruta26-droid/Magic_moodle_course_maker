@@ -522,7 +522,10 @@ def test_export_preserves_existing_manifest_for_empty_or_comment_only_question_f
     questions = quiz / "synthetic.gift"
     output = tmp_path / "existing.json"
     output.write_bytes(b"previous output")
-    for placeholder in ("", " \n\t", "\ufeff  \n // reserved\n\t// second comment\n"):
+    for placeholder in (
+        "", " \n\t", "\ufeff  \n // reserved\n\t// second comment\n",
+        "$CATEGORY: test\n// still no questions\n",
+    ):
         questions.write_text(placeholder, encoding="utf-8")
         with pytest.raises(ValueError, match="pusty plik pytań"):
             export_course_json(load_course(source), output)
@@ -534,7 +537,7 @@ def test_export_keeps_question_source_bytes_when_comments_accompany_content(tmp_
     quiz = _source_with_file_activity(source, "quiz")
     quiz.mkdir()
     (quiz / "quiz.yaml").write_text("questions_file: synthetic.GIFT\n", encoding="utf-8")
-    raw = "// komentarz roboczy\n\n::test::Próba? {=Tak ~Nie}\n"
+    raw = "$CATEGORY: próbna\n// komentarz roboczy\n\n::test::Próba? {=Tak ~Nie}\n"
     (quiz / "synthetic.GIFT").write_text(raw, encoding="utf-8")
     manifest = course_manifest(load_course(source))
     assert manifest["sections"][0]["activities"][0]["content"] == {"synthetic.GIFT": raw}
