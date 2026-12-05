@@ -1,0 +1,5 @@
+id,opis,hipoteza,brakujace_dane,krok
+IA1,"Osoba mówi że połyka wapń razem z lewotyroksyną","Możliwa interakcja dotycząca wchłaniania","Szczegóły preparatów i zalecenia","Przekazać wywiad do oceny"
+IA2,"Zgłoszono biotynę i różnice pomiędzy dwiema metodami oznaczenia","Możliwa interferencja analityczna","Metody i czas względem pobrania","Zgłosić rozbieżność zespołowi"
+IA3,"Wpis witaminy bez składu i godzin","Mechanizm niepotwierdzony","Etykieta i sposób przyjmowania","Uzupełnić dane; nie zakładać składu"
+IA4,"Zgłoszono biotynę oraz żelazo przy leczeniu lewotyroksyną","Dwa odrębne pytania","Metoda oznaczenia i rytm stosowania leków","Oddzielnie przekazać pytanie o pomiar i wchłanianie"

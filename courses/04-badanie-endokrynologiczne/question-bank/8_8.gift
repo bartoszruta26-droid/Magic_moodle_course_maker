@@ -15,3 +15,15 @@
 ~Udokumentować, że osoba nie przyjmuje suplementów.#Zgłosiła preparat, choć jego składu nie ustalono.
 =Zapisać zgłoszenie i oznaczyć skład jako niepotwierdzony.#Oddziela to informację źródłową od założenia.
 }
+
+::END_08_08_04::Czym możliwa interakcja wapnia z lewotyroksyną różni się od interferencji biotyny w opisanych przykładach? {
+=Pierwsza dotyczy wchłaniania leku, druga może dotyczyć samego pomiaru.#Nie są to dwa określenia tego samego mechanizmu.
+~Obie zawsze oznaczają błąd aparatu.#Wpływ na wchłanianie nie jest błędem aparatu.
+~Obie potwierdzają chorobę tarczycy.#Opis możliwych mechanizmów nie stanowi rozpoznania.
+}
+
+::END_08_08_05::Co zrobić z informacją, że osoba stosuje żelazo i lewotyroksynę, ale nie pamięta, kiedy je przyjmuje? {
+~Polecić odstawić żelazo przed rozmową z zespołem.#Ćwiczenie nie upoważnia do zmiany leczenia.
+=Zapisać zgłoszone preparaty, zaznaczyć nieznany czas i zgłosić pytanie właściwemu zespołowi.#Dokumentacja rozdziela obserwację i hipotezę.
+~Uznać, że tabletki przyjmowano w tej samej chwili.#Pory przyjmowania nie potwierdzono.
+}

@@ -32,6 +32,20 @@ flowchart TD
 
 **Odpowiednik tekstowy:** zapisz, na czym polega rozbieżność, co wiadomo o preparacie i czego brakuje. W przeglądzie z właściwym zespołem odróżnij wpływ na oznaczenie od innych wyjaśnień. Nie wpisuj zmiany postępowania, jeśli jej nie uzgodniono.
 
+### 2.1. Wpływ na wchłanianie nie jest błędem oznaczenia
+
+Wytyczne ETA dotyczące stosowania lewotyroksyny (LT4) wymieniają m.in. preparaty wapnia oraz soli żelaza jako możliwe czynniki ograniczające jej wchłanianie w przewodzie pokarmowym [3]. W tym mechanizmie pytanie dotyczy ilości leku wchłoniętego przez organizm. To inna sytuacja niż omówiona wyżej interferencja biotyny z niektórymi oznaczeniami laboratoryjnymi, gdy pytanie dotyczy wiarygodności pomiaru [1,2]. Sam fakt zgłoszenia preparatu nie potwierdza żadnego z tych mechanizmów u konkretnej osoby.
+
+| Sygnał w opisie | Jaka jest hipoteza do zbadania? | Co zapisać przed wnioskiem? |
+|---|---|---|
+| Osoba przyjmuje lewotyroksynę i tabletki z wapniem razem, zgodnie ze swoją relacją | Możliwy wpływ na wchłanianie | Nazwy preparatów, rzeczywiste godziny przyjmowania oraz treść dotychczasowych zaleceń, jeśli ją znamy |
+| W wywiadzie jest biotyna, a rozbieżność dotyczy też wyników z dwóch metod | Możliwa interferencja analityczna | Nazwa pomiaru, metoda jeśli znana, czas pobrania i zgłoszone stosowanie preparatu |
+| Wykaz zawiera „witaminy”, bez etykiety, i nie podano pory przyjęcia | Brak danych do przypisania mechanizmu | To, co rzeczywiście zgłoszono; skład i czas jako nieustalone |
+
+**Ćwiczenie:** w [karcie interakcji i oznaczenia](materialy/8_8_karta_interakcji_i_oznaczenia.csv) przyporządkuj każdemu opisowi: „do oceny wchłaniania”, „do oceny oznaczenia” lub „do uzupełnienia danych”. W IA4 poprawne jest wskazanie dwóch otwartych pytań, nie wymuszenie jednej odpowiedzi. Jeśli zadanie dotyczy rozmowy, wyjaśnij różnicę jednym zdaniem bez obarczania osoby winą za jej nawyki.
+
+Nie zmieniaj dawki ani godzin przyjmowania leków w oparciu o kartę szkoleniową. Nie zalecaj samodzielnego odstawiania przepisanego żelaza lub wapnia. Informację przekaż osobie prowadzącej leczenie lub farmaceucie w ramach uzgodnionej ścieżki; decyzja o postępowaniu zależy od sytuacji i właściwej oceny. Wytyczne ETA nie określają uprawnień zawodowych w Polsce.
+
 ## 3. Warsztat: informacja, nie etykieta
 
 Otwórz [kartę suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyniku.csv). Sceny SI1–SI4 są fikcyjne. W każdej wskaż jedno potwierdzone zdanie, jedną niewiadomą i jedno pytanie potrzebne do dalszej oceny. Nie próbuj nazwać choroby z pojedynczego wyniku. W SI3 oddziel obiektywną niewiedzę o preparacie od założenia, że osoba celowo pominęła informację. W SI4 rozdziel obserwowane samopoczucie od dowodu, że metoda spowodowała zmianę.
@@ -45,4 +59,6 @@ Otwórz [kartę suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyni
 1. Campi I, Feldt-Rasmussen U, Gruson D, et al. 2026 ETA guideline on interference in immunoassay measurements used in assessment of thyroid function. Eur Thyroid J. 2026;15(4):ETJ260011. [doi:10.1530/ETJ-26-0011](https://doi.org/10.1530/ETJ-26-0011).
 2. Ylli D, Soldin SJ, Stolze B, et al. Biotin interference in assays for thyroid hormones, thyrotropin and thyroglobulin. Thyroid. 2021;31(8):1160–1170. [doi:10.1089/thy.2020.0866](https://doi.org/10.1089/thy.2020.0866).
 
-Dalsza rozbudowa: odrębne ćwiczenia dotyczące interakcji z leczeniem oraz krytycznej lektury badań o metodach wspomagających. Niezależna recenzja kliniczna i import do Moodle nie zostały wykonane.
+3. Centanni M, Duntas L, Feldt-Rasmussen U, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. [doi:10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123).
+
+Dalsza rozbudowa: krytyczna lektura badań o metodach wspomagających. Niezależna recenzja kliniczna i import do Moodle nie zostały wykonane.
