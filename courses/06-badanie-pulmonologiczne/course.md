@@ -179,7 +179,7 @@
 - Perfuzja obwodowa i temperatura kończyn
 - Cechy przeciążenia prawego serca
 ### 3.9. Ocena wydolności funkcjonalnej
-[Otwórz szkic 3.9](3_9_ocena_wydolnosci_funkcjonalnej.md) · [Karta porównania prób (CSV)](materialy/3_9_karta_porownania_prob.csv) · [3 pytania GIFT](question-bank/3_9.gift)
+[Otwórz szkic 3.9](3_9_ocena_wydolnosci_funkcjonalnej.md) · [Karta porównania prób (CSV)](materialy/3_9_karta_porownania_prob.csv) · [Arkusz domen (CSV)](materialy/3_9_karta_roznych_wynikow.csv) · [5 pytań GIFT](question-bank/3_9.gift)
 - Próby marszowe i ocena tolerancji wysiłku
 - Obserwacja duszności podczas aktywności
 - Pomiar saturacji przed wysiłkiem i po wysiłku

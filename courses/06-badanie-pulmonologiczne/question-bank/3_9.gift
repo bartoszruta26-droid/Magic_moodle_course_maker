@@ -15,3 +15,15 @@
 ~Dopisać najczęstszą przyczynę przerwania.#Nie dodawaj nieweryfikowalnej informacji.
 =Odnotować przerwanie i brak udokumentowanej przyczyny.#Zostaje znany fakt bez nieuzasadnionej interpretacji.
 }
+
+::PULMO_03_09_04::Dystans w porównywalnej próbie nie zmienił się, ale osoba zgłasza mniejszą duszność przy tej samej czynności. Jak zapisać dane? {
+=Zapisać dystans i zgłaszaną duszność jako odrębne wyniki.#Dwie domeny nie muszą zmieniać się równocześnie.
+~Pominąć relację, bo dystans się nie zmienił.#Próba nie zastępuje opisu objawu.
+~Potwierdzić wzrost dystansu na podstawie relacji.#Relacja o objawie nie jest pomiarem dystansu.
+}
+
+::PULMO_03_09_05::Większy dystans w próbie, bez informacji o czynnościach w domu. Który wniosek jest uzasadniony? {
+~Codzienne funkcjonowanie na pewno się poprawiło.#Nie oceniono go w tej karcie.
+=Zapisano większy dystans; o zmianie funkcjonowania w domu brak danych.#Każda obserwacja ma własny zakres.
+~Funkcjonowanie w domu na pewno się nie zmieniło.#Brak danych nie dowodzi braku zmiany.
+}
