@@ -15,3 +15,15 @@
 ~Przekazać zasady z poprzedniego badania.#Nie można założyć, że dotyczą tej procedury.
 ~Wybrać zalecenia według nazwy pliku.#Nazwa pliku nie potwierdza zakresu dokumentu.
 }
+
+::ENDO_08_04_04::Wypis przytacza nadczynność guzkową i wzmiankę o skierowaniu na konsultację w sprawie radiojodu. Co wpisujesz do podsumowania? {
+=Rozpoznanie z wypisu i skierowanie na konsultację bez informacji o kwalifikacji.#Udokumentowano kontekst nadczynności oraz etap konsultacji.
+~Podanie radiojodu w celu leczenia nowotworu.#Wypis nie potwierdza ani podania, ani celu onkologicznego.
+~Zakończoną terapię pod warunkiem obecności słowa radiojod.#Wzmianka o metodzie nie dowodzi jej wykonania.
+}
+
+::ENDO_08_04_05::W karcie potwierdzono wykonanie leczenia radiojodem, ale nie opisano dalszej kontroli. Co przekazać? {
+=Potwierdzony zabieg i osobno brak planu kontroli w dostępnej dokumentacji.#Należy odszukać plan właściwego ośrodka, nie zastępować go domysłem.
+~Brak potrzeby kontroli.#Brak zapisu nie dowodzi, że kontroli nie zaplanowano.
+~Termin odtworzony z wcześniejszego przypadku onkologicznego.#Inny przypadek nie określa dalszego postępowania.
+}

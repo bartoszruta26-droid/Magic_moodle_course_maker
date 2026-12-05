@@ -50,7 +50,7 @@ Materiał edukacyjny ATA dla pacjentów [4] pokazuje, dlaczego konsekwencje zale
 
 ### 4.2. Samokontrola
 
-[Trzy pytania GIFT](question-bank/8_4.gift) sprawdzają rozpoznanie badania, zamiaru leczenia i granicy odpowiedzialności przy niepełnej dokumentacji. Wariant tekstowy: wyjaśnij, dlaczego opis rozmieszczenia znacznika nie dowodzi wykonania terapii, a wzmianka „rozważyć radiojod” nie przesądza o przygotowaniu. Jeśli w dokumentacji brakuje informacji o przeznaczeniu instrukcji, wskaż, kto powinien ją wyjaśnić. Odpowiedź: mów o badaniu, zamiarze lub braku potwierdzenia zgodnie ze źródłem; instrukcję wyjaśnia właściwy ośrodek.
+[Pięć pytań GIFT](question-bank/8_4.gift) sprawdzają rozpoznanie badania, zamiaru leczenia i granicy odpowiedzialności przy niepełnej dokumentacji, także w kontekście łagodnej nadczynności. Wariant tekstowy: wyjaśnij, dlaczego opis rozmieszczenia znacznika nie dowodzi wykonania terapii, a wzmianka „rozważyć radiojod” nie przesądza o przygotowaniu. Jeśli w dokumentacji brakuje informacji o przeznaczeniu instrukcji, wskaż, kto powinien ją wyjaśnić. Odpowiedź: mów o badaniu, zamiarze lub braku potwierdzenia zgodnie ze źródłem; instrukcję wyjaśnia właściwy ośrodek.
 
 ### 4.3. Radiojod przy nadczynności tarczycy: jak odczytać cel spoza onkologii
 
