@@ -50,6 +50,21 @@ Użyj [karty odczytu](media/1_20_karta_kwalifikacji.csv) lub przepisz kolumny �
 
 [Trzy pytania GIFT](question-bank/1_20.gift) sprawdzają rozpoznanie uczestnictwa, powiązania oferty z kartą ZRK oraz granicy wnioskowania o czynności klinicznej. Wariant tekstowy: dopisz do każdej sceny dwa krótkie zdania. Pierwsze zaczyna się od „Sprawdzony dokument potwierdza…”. Drugie od „Ten dokument nie rozstrzyga…”. W scenie Z3 wyjaśnij, dlaczego samo odnalezienie karty nie wystarcza do ustalenia roli wystawcy. Nie używaj nazwisk ani numerów dokumentów rzeczywistych osób.
 
+### 4.2. Dwie podobne nazwy, dwa różne dokumenty
+
+W opisie z rejestru dla MED.14 widnieje nazwa „Świadczenie usług medyczno-pielęgnacyjnych i opiekuńczych osobie chorej i niesamodzielnej” [5]. Oddzielny załącznik do obwieszczenia Ministra Zdrowia dotyczy włączenia kwalifikacji sektorowej „Świadczenie usług medyczno-opiekuńczych w środowisku domowym” do ZSK [6]. Oba dokumenty opisują kwalifikacje, ale nie ten sam zapis. Nazwy skrócone do „opieki medycznej” przestają wystarczać do ich odróżnienia. W tym ćwiczeniu nie ustalamy równoważności dokumentów ani zakresu uprawnień klinicznych.
+
+| Co porównać | A: karta ZRK dla MED.14 | B: akt włączenia kwalifikacji sektorowej |
+|---|---|---|
+| Oznaczenie | MED.14 oraz nazwa z karty. | Monitor Polski 2026 poz. 312 wskazuje akt, a nie kod MED.14 ani numer certyfikatu osoby. |
+| Co pokazuje materiał | Opis kwalifikacji wyodrębnionej w zawodzie; opis można czytać łącznie z właściwymi wymaganiami edukacyjnymi. | Obwieszczenie i załącznik określają, jaką kwalifikację włączono. To nie jest dokument potwierdzający zaliczenie walidacji przez konkretną osobę. |
+| Pytanie do zadania | Czy oferta powołuje się na dokładnie tę kwalifikację, a dokument opisuje to samo wydanie i zakres? | Czy wskazano właściwy wpis i formę walidacji oraz odrębnie bądź łącznie wykazano warunki stawiane przez aktualne przepisy dla danego zawodu? |
+| Czego nie rozstrzygamy | Zakresu praktyki osoby, której dokumentów nie odczytano. | Czy dany certyfikat wypełnia wymagania do wykonywania konkretnej czynności lub zawodu; potrzebna jest osobna weryfikacja. |
+
+**Próba z kartą:** użyj [zestawu porównawczego](media/1_20_porownanie_opisow_kwalifikacji.csv). A1: reklama pisze „MED.14” i podaje odnośnik do obwieszczenia poz. 312, bez dalszej identyfikacji. Zapisz rozbieżność: odnośnik prowadzi do innego dokumentu niż oczekiwany, lecz nie rozstrzyga to ważności całej oferty. A2: dokument potwierdza ukończenie szkolenia i cytuje nazwę kwalifikacji. Zapisz, że brakuje dowodu formalnego potwierdzenia określonej kwalifikacji. A3: karta rejestrowa jest aktualna na moment odczytu, ale nie zawiera danych o prawie do wykonywania czynności przez konkretną osobę. Nazwij właściwą ścieżkę sprawdzenia zamiast wyszukiwać kogokolwiek w rejestrze na zajęciach.
+
+**Wariant bez pobierania pliku:** przygotuj trzy zdania po jednym na scenę: identyfikacja dokumentu, granica wniosku i następne źródło. Używaj dokładnego tytułu lub oznaczenia, nie potocznej nazwy „opieka medyczna”. Nie przepisuj wykazu czynności ani nie ćwicz ich na innych osobach.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 W tej części zadanie opiera się na odczycie źródeł tekstowych. Nie przypisano filmu ani odtwarzania i napisów. Stan odczytu: 5 XII 2026.
@@ -58,3 +73,6 @@ W tej części zadanie opiera się na odczycie źródeł tekstowych. Nie przypis
 2. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Zintegrowany Rejestr Kwalifikacji (ZRK)](https://kwalifikacje.gov.pl/indywidualny/wiedza/podstawowe-pojecia/zintegrowany-rejestr-kwalifikacji-zrk/). Oficjalne objaśnienie portalu, język polski. Zastosowanie: ustal, jak odróżnić opis kwalifikacji od opisu kursu; korzystaj z karty i porównaj jej pola z [FAQ ZSK](https://kwalifikacje.gov.pl/dla-instytucji/materialy-pomocnicze/faq/).
 3. Polska. [Ustawa z dnia 17 sierpnia 2023 r. o niektórych zawodach medycznych, tekst jednolity](https://eli.gov.pl/eli/DU/2025/1730/ogl). Dz.U. 2025 poz. 1730; zakres ustawy oraz przepisy o rejestrze. ELI; korzystać wraz z aktami zmieniającymi.
 4. Ministerstwo Zdrowia. [Centralny Rejestr Osób Uprawnionych do Wykonywania Zawodu Medycznego](https://www.gov.pl/web/zdrowie/centralny-rejestr-osob-uprawnionych-do-wykonywania-zawodu-medycznego). Portal gov.pl, język polski. Przykład rejestru odnoszącego się do osób objętych daną podstawą ustawową, nie wykaz wszystkich możliwych uprawnień.
+
+5. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [ZRK, karta kwalifikacji MED.14, identyfikator wpisu 13904](https://rejestr.kwalifikacje.gov.pl/frontend/index.php?id=13904&r=kwalifikacja%2Fprint). Publiczny podgląd opisu, PL; odczyt 5 XII 2026. Przy ćwiczeniu sprawdzono nazwę i skrót, nie powiązanie z konkretnym dokumentem osoby.
+6. Minister Zdrowia. [Obwieszczenie z 16 marca 2026 r. w sprawie włączenia kwalifikacji sektorowej „Świadczenie usług medyczno-opiekuńczych w środowisku domowym” do ZSK](https://eli.gov.pl/eli/MP/2026/312/ogl). M.P. 2026 poz. 312. Akt i załącznik, PL; odczyt 5 XII 2026. Źródło nazwy i rodzaju kwalifikacji, nie decyzja o uprawnieniach konkretnej osoby.
