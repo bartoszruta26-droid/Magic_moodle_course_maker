@@ -1,27 +1,27 @@
 // Lekcja 16.11. Przypadki fikcyjne. Wybór pojedynczy z informacją zwrotną. UTF-8.
 
 ::NEURO_16_11_01 Czas początku::Sąsiad widział stan zwykły o 21:15, pacjent zauważył objaw o 07:10. Co wpisać? {
-~Początek na pewno o 07:10.
+~Początek na pewno o 07:10.#To czas zauważenia objawu, a nie potwierdzony czas początku.
 =Ostatni znany stan zwykły i czas zauważenia osobno, początek nieustalony.#Nie wypełniaj luki zmyśloną godziną.
-~Czas połowy przerwy jako dokładny początek.
+~Czas połowy przerwy jako dokładny początek.#Punkt środkowy jest obliczeniem, nie obserwacją kliniczną.
 }
 
 ::NEURO_16_11_02 Wiadomość::Wiadomość wysłana o 23:30 nie podaje danych o mowie ani ruchu. Czy potwierdza ich stan? {
-~Tak, każda wysłana wiadomość dowodzi zwykłej sprawności obu funkcji.
-~Tak, jeśli była później niż ostatnia rozmowa.
+~Tak, każda wysłana wiadomość dowodzi zwykłej sprawności obu funkcji.#Treść nie opisuje mowy ani sprawności ruchowej.
+~Tak, jeśli była później niż ostatnia rozmowa.#Późniejszy czas nie sprawia, że wiadomość zawiera brakujący opis funkcji.
 =Nie, potwierdza wysłanie wiadomości, lecz nie ocenia tych funkcji.#Dane nie odpowiadają na każde pytanie o stan osoby.
 }
 
 ::NEURO_16_11_03 Nagłe osłabienie ręki::Świeże nagłe osłabienie samej dłoni częściowo ustąpiło. Co ma pierwszeństwo? {
 =Właściwa pilna ocena przy podejrzeniu udaru lub TIA, bez odkładania na dodatkowe próby.#Ograniczony rozkład i przemijanie nie wykluczają ostrego problemu.
-~Oczekiwanie na ponowne wystąpienie przed poinformowaniem zespołu.
-~Planowe rozpoznanie ucisku nerwu z samego rozkładu.
+~Oczekiwanie na ponowne wystąpienie przed poinformowaniem zespołu.#Ustąpienie lub poprawa nagłego objawu nie zwalnia z pilnej oceny.
+~Planowe rozpoznanie ucisku nerwu z samego rozkładu.#Sam rozkład osłabienia nie uzasadnia przypisania go nerwowi ani odroczenia oceny.
 }
 
 ::NEURO_16_11_04 Nie zbadano::Próby czucia nie ukończono, bo pacjent nie rozumiał polecenia. Jaki wpis jest rzetelny? {
-~Czucie prawidłowe.
+~Czucie prawidłowe.#Nieukończona próba nie dostarcza wiarygodnego wyniku ujemnego.
 =Nie ukończono próby z powodu ograniczenia komunikacyjnego.#Brak pomiaru to nie ujemny ani dodatni objaw.
-~Czucie zaburzone we wszystkich okolicach.
+~Czucie zaburzone we wszystkich okolicach.#Nieukończona próba nie wykazała także zakresu zaburzenia.
 }
 
 ::NEURO_16_11_05 Zakres wzorca::W dwóch hipotezach wspólne jest słabe zgięcie grzbietowe stopy. Czego potrzeba w porównaniu? {
@@ -37,8 +37,8 @@
 }
 
 ::NEURO_16_11_07 Szybka progresja::Obustronna słabość narasta, a dziś pojawił się problem z połykaniem. Co ma pierwszeństwo? {
-~Zakończenie wszystkich prób siły przed zgłoszeniem.
-~Podanie płynu, aby samodzielnie potwierdzić objaw.
+~Zakończenie wszystkich prób siły przed zgłoszeniem.#Nowa trudność połykania z postępującym osłabieniem wymaga przekazania bez dokańczania prób.
+~Podanie płynu, aby samodzielnie potwierdzić objaw.#Nie prowokuj próby połykania; przekaż informację o nowym objawie.
 =Natychmiastowa właściwa ocena z uwzględnieniem zagrożenia opuszkowego i oddechowego.#Nie czekaj na wynik EMG ani nie prowokuj próby połykania.
 }
 
@@ -49,8 +49,8 @@
 }
 
 ::NEURO_16_11_09 Rozróżnienie badań::Jak opisać rolę elektrodiagnostyki w planowym różnicowaniu korzenia i nerwu? {
-~Jest samodzielnym protokołem dla każdego kursanta.
-~Pojedynczy wynik wyklucza każdą przyczynę ośrodkową.
+~Jest samodzielnym protokołem dla każdego kursanta.#Uczestnik odczytuje pytanie i zakres badania, nie zastępuje osoby badającej.
+~Pojedynczy wynik wyklucza każdą przyczynę ośrodkową.#Dobór i czas badania ograniczają możliwy wniosek; wynik nie rozstrzyga wszystkich hipotez.
 =Może odpowiedzieć na pytanie o czynność i lokalizację, z uwzględnieniem doboru, czasu i zakresu przez specjalistę.#Wynik nie zastępuje wywiadu, badania i odpowiedniej pilności.
 }
 
