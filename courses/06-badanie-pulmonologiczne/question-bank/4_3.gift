@@ -33,3 +33,9 @@
 ~Zestawić wyższy procent z większą objętością niezależnie od parametru.#Tak powstałby pozornie dodatni wynik z dwóch odmiennych pomiarów.
 ~Przyjąć, że dowolny wzrost bezwzględny sam rozstrzyga.#Wymienione kryterium dla dorosłych obejmuje warunek procentowy i objętościowy.
 }
+
+::PUL_04_03_07::W raporcie oznaczono obie serie, ale nie podano godziny podania w pracowni ani godziny drugiej serii. Co wynika z opisu? {
+=Można rozpoznać przypisanie serii; z raportu nie odtworzymy odstępu.#Tak. Są to dwa różne elementy metryki badania.
+~Odstęp na pewno odpowiadał miejscowemu protokołowi.#Samo oznaczenie serii nie potwierdza czasu.
+~Brak czasu oznacza, że w pracowni leku nie podano.#Nieudokumentowane pole nie dowodzi braku czynności.
+}

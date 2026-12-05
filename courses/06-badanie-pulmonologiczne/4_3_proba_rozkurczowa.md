@@ -57,10 +57,23 @@ W przykładach dla dorosłych sprawdź oba warunki z tabeli GINA [3] **dla tego 
 
 W [karcie par kryteriów (CSV)](materialy/4_3_karta_par_kryteriow.csv) oblicz dla każdego dostępnego parametru zmianę w ml oraz procent względem jego własnej wartości wyjściowej. Wariant bez pliku: ułóż dwa oddzielne wiersze dla PK1 i zaznacz osobno, który warunek spełnia każdy parametr. Jeżeli raport podaje wyłącznie zaokrąglone wartości, a rozstrzygnięcie wypada na granicy, nazwij ograniczenie zamiast dopisywać niewidoczną precyzję. W rzeczywistej ocenie interpretacja jakości i znaczenia wyniku należy do właściwego zespołu.
 
+## 6. Metryka przygotowania: przed badaniem i w pracowni to dwa odrębne zapisy
+
+Standard ATS/ERS [1, części *Patient Preparation* i *Bronchodilator Responsiveness Testing*] rozróżnia cel badania, informacje o lekach mogących wpływać na pomiar i procedurę wykonania próby. Przed interpretacją oddziel to, co wiadomo o lekach stosowanych przed wizytą, od tego, co odnotowano o podaniu w pracowni. Pole „przygotowanie” z samym słowem „tak” nie dostarcza daty ostatniego użycia ani szczegółów podania w pracowni. Pusta rubryka nie oznacza „nie przyjęto”; „osoba nie pamięta” też nie znaczy „nie przyjęto”.
+
+| Karta | Dane z fikcyjnego raportu | Uczciwy zapis |
+| --- | --- | --- |
+| MP1 | W skierowaniu jest lista leków; nie opisano ostatniego użycia. | „Lista dostępna, czas ostatniego użycia nieudokumentowany”. Nie odczytuj listy jako dowodu rzeczywistego przyjęcia lub odstawienia. |
+| MP2 | W raporcie obie serie są oznaczone; brak godziny podania w pracowni i godziny drugiej serii. | „Przypisanie serii potwierdzone, odstęp nieudokumentowany”. Jeśli potrzebny jest odczyt zgodności z protokołem, zapytaj pracownię. |
+| MP3 | Osoba pamięta przyjęcie leku przed wizytą, ale nie pamięta godziny; pracownia odnotowała własne podanie. | Zachowaj osobno zgłoszenie osoby i wpis pracowni. Nie używaj godziny z pracowni jako czasu dawki sprzed wizyty. |
+| MP4 | Dwa pomiary wykonano w innym celu; tylko jeden raport opisuje przygotowanie. | Nazwij cel i pola potwierdzone w każdym raporcie. Różnej dokumentacji nie sprowadzaj do jednego domyślnego protokołu. |
+
+W [karcie metryki przygotowania (CSV)](materialy/4_3_karta_metryki_przygotowania.csv) wpisz osobno cel, źródło wiadomości, informację sprzed badania, podanie w pracowni i granicę wniosku. Zamiast pliku możesz użyć pięciu pól w notatce. Porównaj MP1 z MP2: w pierwszym scenariuszu nieznany jest wcześniejszy kontekst przyjmowania leku, w drugim odstęp wewnątrz samego badania. Nie wyznaczaj na podstawie tych kart schematu przygotowania ani nie doradzaj samodzielnych zmian leczenia. Parametry i interpretacja rzeczywistej próby pozostają po stronie właściwego zespołu.
+
 ## Bibliografia
 
 1. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. Am J Respir Crit Care Med. 2019;200(8):e70–e88. [doi:10.1164/rccm.201908-1590ST](https://doi.org/10.1164/rccm.201908-1590ST).
 2. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60(1):2101499. [doi:10.1183/13993003.01499-2021](https://doi.org/10.1183/13993003.01499-2021).
 3. Global Initiative for Asthma. Summary Guide for Asthma Management and Prevention. 2026. [Tabela 1, kryteria wstępnej diagnostyki](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8); sprawdzono 5 gru 2026.
 
-**Do uzupełnienia:** odczyt komentarza pracowni o przygotowaniu, niezależna recenzja i pilotaż. Nie przeprowadzono importu Moodle.
+**Do uzupełnienia:** niezależna recenzja i pilotaż. Nie przeprowadzono importu Moodle.
