@@ -343,3 +343,32 @@ def test_import_cli_separates_missing_sources_and_unlisted_files(tmp_path, capsy
     assert report["unlisted_sources"][0]["source_file"] == "1_3_pominięta.md"
     assert report["missing_topics"][0]["topic"] == "1.2"
     assert captured.err == ""
+
+@pytest.mark.parametrize("heading", ["## **Moduł 1. Wstęp**", "__Moduł 1.__ Wstęp\n---------------"])
+def test_outline_imports_emphasized_module_and_topic_numbers(tmp_path, heading):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "# Demo\n\n" + heading + "\n\n"
+        "### **1.1.** _Anatomia_\n\n"
+        "### __1.2. Fizjologia__\n\n"
+        "### `1.3. Przykład numeracji, nie temat`\n",
+        encoding="utf-8",
+    )
+    module, = parse_outline(source)
+    assert module.title == "Wstęp"
+    assert [(topic.number, topic.title) for topic in module.topics] == [
+        ("1.1", "Anatomia"), ("1.2", "Fizjologia")
+    ]
+    report = import_markdown_course(source, tmp_path / "converted")
+    assert report["activities_created"] == 1
+    assert [row["topic"] for row in report["missing_topics"]] == ["1.2"]
+    assert report["unlisted_sources"] == []
+
+
+def test_outline_keeps_validation_for_emphasized_topic_at_wrong_level(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Wstęp\n\n## **1.1. Anatomia**\n", encoding="utf-8"
+    )
+    with pytest.raises(MarkdownImportError, match="temat 1.1 wymaga nagłówka H3"):
+        parse_outline(source)

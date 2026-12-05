@@ -59,7 +59,9 @@ def _source_lines(text: str) -> list[str]:
     return re.split(r"(?<=\n)|(?<=\r)(?!\n)", text)
 
 
-def _top_level_headings(markdown_text: str) -> Iterator[tuple[int, str, str]]:
+def _top_level_headings(
+    markdown_text: str, *, outline: bool = False,
+) -> Iterator[tuple[int, str, str]]:
     """Yield source line, semantic tag and title for top-level headings."""
     tokens = MarkdownIt("commonmark").parse(markdown_text)
     for index, token in enumerate(tokens):
@@ -68,7 +70,22 @@ def _top_level_headings(markdown_text: str) -> Iterator[tuple[int, str, str]]:
             and token.level == 0
             and token.map is not None
         ):
-            title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", tokens[index + 1].content)
+            inline = tokens[index + 1]
+            title = inline.content
+            if outline:
+                # Presentation-only emphasis can wrap the section number or title.
+                # Other inline constructs (e.g. a code example) stay literal.
+                children = inline.children or ()
+                emphasis = {"em_open", "em_close", "strong_open", "strong_close"}
+                if any(child.type in emphasis for child in children) and all(
+                    child.type in emphasis or child.type in {"text", "softbreak"}
+                    for child in children
+                ):
+                    title = "".join(
+                        "\n" if child.type == "softbreak" else child.content
+                        for child in children if child.type not in emphasis
+                    )
+            title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", title)
             yield token.map[0], token.tag, title
 
 
@@ -84,7 +101,7 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
     current_module: dict | None = None
     seen_module_numbers: set[int] = set()
 
-    for index, tag, title in _top_level_headings(outline):
+    for index, tag, title in _top_level_headings(outline, outline=True):
         module_match = MODULE_RE.match(title) if tag == "h2" else None
         if module_match:
             number = int(module_match.group(1))
