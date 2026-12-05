@@ -69,3 +69,21 @@
 ~Nie wykazano niczego istotnego.#Wypowiedź może być dowodem części umiejętności, choć nie potwierdza pełnego efektu.
 =Opisano rozróżnienie treści w wypowiedzi; nadal brakuje dowodu samodzielnego sporządzenia notatki.#Oddziel dostępny ślad od części kryterium, której nie oceniono.
 }
+
+::NAT_01_20_13::Identyczną notatkę z jednej symulacji zachowano jako TXT i PDF. Ile niezależnych wykonań przedstawiono? {
+=Jedno wykonanie.#Zmiana nośnika nie tworzy drugiej próby.
+~Dwa wykonania.#Liczba plików nie jest liczbą obserwacji.
+~Nie ma żadnego śladu.#Można opisać istniejący zapis tej jednej próby.
+}
+
+::NAT_01_20_14::Po pokazaniu rozwiązania uczestnik poprawił notatkę. Co potwierdza sama poprawiona wersja? {
+~Że pierwszy zapis był poprawny.#Późniejszy plik nie zastępuje stanu pierwotnego.
+=Że zapis został zmieniony po podaniu rozwiązania.#Nie pozwala przypisać samodzielnego rozpoznania błędu pierwszej próbie.
+~Że uczestnik nie potrafi samodzielnie wykonać żadnej podobnej próby.#Ta scena nie uzasadnia tak szerokiej oceny.
+}
+
+::NAT_01_20_15::Dwie wersje mają rozbieżne wyniki, a autor i czas modyfikacji rubryki są nieznane. Jak zapisać rezultat? {
+~Przyjąć najnowszą datę pliku jako czas obserwacji.#Czas zapisu pliku nie ustala czasu wykonania.
+~Uśrednić oba zapisy niezależnie od ich pochodzenia.#Średnia nie potwierdza porównywalności śladów.
+=Zaznaczyć rozbieżność i poszukać potwierdzonego śladu pierwotnego.#Brak danych o zmianie ogranicza wniosek, nie zastępuje dowodu.
+}
