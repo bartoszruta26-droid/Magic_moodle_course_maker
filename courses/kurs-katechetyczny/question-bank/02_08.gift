@@ -27,3 +27,15 @@
 =Podawać właściwe ustępy i sprawdzać, co wnosi każdy tekst.#Odsyłacz pozwala prześledzić argumentację, nie zastępuje czytania.
 ~Pominąć wcześniejszy list z samego powodu jego daty.#Chronologia nie zwalnia z odczytania wskazanego źródła.
 }
+
+::KAT_02_08_06::Czy autorem audiencji z 12 sierpnia 2026 r. jest Jan Paweł II, jeśli przywołano w niej jego list? {
+~Tak, bo audiencja cytuje jego dokument.#Cytat i wypowiedź, która go przywołuje, mają odrębne autorstwo.
+=Nie. Audiencję wygłosił Leon XIV, a autorem przywołanego listu jest Jan Paweł II.#Oznacz osoby i źródła oddzielnie.
+~Nie można ustalić autora żadnego z obu tekstów.#Na stronach Stolicy Apostolskiej podano autorstwo.
+}
+
+::KAT_02_08_07::Audiencja odsyła do nr 75 Dies Domini. Czy przy odtwarzaniu tego odsyłacza można podać nr 35, bo temat jest podobny? {
+=Nie. Zachowaj nr 75 jako wskazane miejsce i ewentualnie podaj nr 35 osobno jako lekturę porównawczą.#Wspólny temat nie zastępuje konkretnego adresu cytatu.
+~Tak. Numery są zamienne, jeśli mowa o niedzieli.#Ustępy odpowiadają na różne pytania.
+~Tak. Odsyłacz można zastąpić dowolnym numerem audiencji.#Wskazanie źródła pozostaje odrębne od przypisu do audiencji.
+}

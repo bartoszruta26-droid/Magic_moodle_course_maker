@@ -145,3 +145,9 @@ Lekcja 2.3 ma trzy filmy ze sprawdzonymi metadanymi; poniżej dolnego celu 10. U
 | KAT-02-07-M01 | [Odc. 49: katecheza o Eucharystii](https://synod.ugcc.ua/data/blazhennishyy-svyatoslav-prychastya-tila-i-krovi-spasytelya-e-prychastyam-vichnogo-zhyttya-nad-yakym-smert-ne-mae-vlady-5850/), abp Światosław Szewczuk. Synod Biskupów UKGK; [YouTube](https://www.youtube.com/watch?v=pw0rPJ-mD2k). | Oficjalna karta wraz z tekstem ukraińskim i identyfikatorem osadzenia. Odtwarzanie, napisy, licencja niepotwierdzone. Nie jest normą, ćwiczenie i alternatywa PL w §5.14.4. |
 | KAT-02-07-A01 | [Mapa odczytu inicjacji](../assets/02_07_mapowanie_inicjacji.svg), autorska ilustracja. | Kontrola XML oraz renderu. Alternatywa PL w §5.14.1; nie jest nagraniem. |
 | KAT-02-07-M02 | [Odc. 48: katecheza o chryzmacji](https://ugcc.ua/data/48-pechat-daru-svyatogo-duha-zaporuka-pochatok-i-fundament-duhovnogo-zhyttya-lyudyny-216/), abp Światosław Szewczuk, UKGK; [YouTube](https://www.youtube.com/watch?v=Z15T7FR9-UQ). | Odrębne osadzenie i tekst ukraiński potwierdzono 5 XII 2026. Odtwarzanie, napisy i licencja niepotwierdzone. Kontekst UKGK i tekstowe ćwiczenie PL w §5.14.4. |
+
+## Lekcja 2.8 — recepcja Dies Domini, kontrola 5 grudnia 2026 r.
+
+| ID | Materiał i wydawca | Dowód i ograniczenie |
+|---|---|---|
+| KAT-02-08-M01 | [Audiencja generalna Leona XIV, 12 VIII 2026](https://www.youtube.com/watch?v=FIHxpLgbIH0), Vatican News, YouTube | Tytuł i kanał z metadanych; identyfikator potwierdzony przez [oficjalny wpis wydarzenia](https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/8/12/udienza-generale.html). [Alternatywa tekstowa PL](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260812-udienza-generale.html) i ćwiczenie w §2.4.2. Brak potwierdzenia odtwarzania, języka audio, napisów i ponownego użycia. |
