@@ -15,3 +15,21 @@
 ~Planu na pewno nie ustalono.#Brak kopii nie dowodzi braku wcześniejszego ustalenia.
 ~Kursant może odtworzyć plan z wcześniejszego przypadku.#Inny przypadek nie potwierdza treści bieżących ustaleń.
 }
+
+::ENDO_08_05_04::Dostępna jest wyłącznie bieżąca masa ciała, a osoba zgłasza niezamierzoną zmianę masy i trudności z jedzeniem. Jaki zapis jest właściwy? {
+~Współczesny pojedynczy wynik wyklucza potrzebę oceny.#Wartość bieżąca nie opisuje przebiegu zmian ani spożycia.
+=Zachować zgłoszenie oraz brak wcześniejszego pomiaru i przekazać je do dalszej oceny.#Relacja i zweryfikowany pomiar muszą pozostać rozdzielone.
+~Wpisać samodzielnie ustalone rozpoznanie.#Brak pełnej oceny i dokumentu potwierdzającego nie pozwala dodać rozpoznania.
+}
+
+::ENDO_08_05_05::Formularz przesiewowy wskazał potrzebę dalszej oceny. Czy oznacza to potwierdzone niedożywienie? {
+=Nie. Zapisz wynik przesiewu i oddziel go od dalszej oceny.#Przesiew wskazuje kogo ocenić dokładniej, nie zastępuje rozpoznania.
+~Tak. Przesiew i rozpoznanie są równoważne.#To różne etapy oceny.
+~Nie ma potrzeby przekazać tej informacji, bo nie jest diagnozą.#Wynik przesiewu może wskazywać potrzebę dalszej pracy, choć nie rozstrzyga diagnozy.
+}
+
+::ENDO_08_05_06::W fikcyjnym opisie próby wpisano małą siłę i ból dłoni. Nie ma oceny ilości ani jakości mięśni. Co odnotować? {
+~Potwierdzoną małą masę mięśni na podstawie samej siły.#Siła oraz masa lub jakość to osobne informacje.
+~Wyłącznie ból i usunąć wynik z opisu.#Obie informacje warto zachować, nie reinterpretując pomiaru bez szerszej oceny.
+=Zapis pomiaru i jego warunki oraz brak danych o ilości lub jakości mięśni.#Pozwala to przekazać obserwację bez nadawania rozpoznania z pojedynczego wyniku.
+}

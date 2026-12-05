@@ -43,7 +43,7 @@ Skorzystaj z [karty wywiadu żywieniowego](materialy/8_5_karta_wywiadu_zywieniow
 
 ### 3.1. Samokontrola
 
-[Trzy pytania GIFT](question-bank/8_5.gift) sprawdzają rozróżnienie warunków życia, danych z dokumentacji i zatwierdzonego planu. Wariant tekstowy: przy każdej odpowiedzi wskaż jedno źródło i jeden brak, który należy przekazać.
+[Pytania 1–3 GIFT](question-bank/8_5.gift) sprawdzają rozróżnienie warunków życia, danych z dokumentacji i zatwierdzonego planu. Wariant tekstowy: przy każdej odpowiedzi wskaż jedno źródło i jeden brak, który należy przekazać.
 
 ### 3.2. Ryzyko niedożywienia i sarkopenia: dwa pytania do dalszej oceny
 
@@ -59,6 +59,8 @@ W aktualizacji konsensusu GLIM po przesiewie następuje odrębna ocena cech feno
 | N4 | W opisie badania wpisano małą siłę, ale równolegle podano ból dłoni w trakcie próby. Brak danych o ilości lub jakości mięśni. | Zachowaj zarówno wynik, jak i warunki jego uzyskania. Nie wnioskuj z niego o masie mięśniowej ani nie stawiaj rozpoznania z jednego zapisu. |
 
 **Ćwiczenie:** uzupełnij [kartę ryzyka i przekazania (CSV)](materialy/8_5_karta_ryzyka_odzywienia.csv) lub zapisz na papierze: **źródło / moment / obserwacja lub przesiew / brak / pytanie do zespołu**. Dla N1 i N4 przygotuj po jednym zdaniu rozdzielającym fakt od wniosku. Zaznacz, czy masz aktualną obserwację, zapis z wcześniejszego badania czy relację osoby. Jeśli w dokumentacji nie ma odpowiedniego badania, napisz „brak danych”, a nie „w normie”. Zastosowanie testów, interpretacja wyników i dobór postępowania pozostają w kompetencji właściwego zespołu.
+
+**Samokontrola:** [pytania 4–6 GIFT](question-bank/8_5.gift) sprawdzają, czy odróżniasz przesiew, pomiar i rozpoznanie. Wariant tekstowy: wyjaśnij, dlaczego bieżący BMI, wynik przesiewu i zgłoszona trudność przy wstawaniu wymagają różnych opisów.
 
 ## 4. Źródła i materiały
 
