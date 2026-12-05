@@ -1,0 +1,3 @@
+prog,ustalony,TP,FN,TN,FP,czulosc_proc,swoistosc_proc
+A,przed analiza,14,6,27,3,70,90
+B,po analizie tych samych danych,18,2,21,9,90,70

@@ -115,6 +115,19 @@ W tym przykładzie większy mianownik daje węższy przedział, nie inną warto�
 
 **Zadanie:** odczytaj [kartę precyzji (CSV)](materialy/zalacznik-g-precyzja.csv) lub wypisz osobno licznik, mianownik, oszacowanie i przedział. Wskaż jedną rzecz, której nie wyjaśnia żaden z tych przedziałów. Następnie zapisz, dlaczego na podstawie tych danych nie da się podać swoistości: w przykładzie nie było osób bez stanu według standardu odniesienia. Dane nie opisują żadnej skali neurologicznej ani nie służą do interpretacji wyniku pacjenta.
 
+### G.3.6. Próg ustalony przed analizą i próg dobrany po jej wykonaniu
+
+W fikcyjnym badaniu tego samego testu nie zmieniono grupy ani standardu odniesienia: 20 osób miało badany stan, a 30 go nie miało. Przed analizą zapisano próg A. Po obejrzeniu wyników sprawdzono również mniej restrykcyjny próg B: więcej wyników stało się dodatnich. Nazwy A i B nie odpowiadają żadnej skali neurologicznej ani wartości klinicznej.
+
+| Próg | Kiedy go określono | Prawdziwie dodatnie / wszystkie osoby ze stanem | Prawdziwie ujemne / wszystkie osoby bez stanu |
+| --- | --- | ---: | ---: |
+| A | Przed analizą | 14/20 = 70% | 27/30 = 90% |
+| B | Po przejrzeniu tych samych danych | 18/20 = 90% | 21/30 = 70% |
+
+W tym przykładzie wyższa czułość przy B idzie w parze z niższą swoistością. Nie oznacza to, że B jest ogólnie lepszy. Wybór zależy od zastosowania i konsekwencji błędnych klasyfikacji, których tutaj nie badano. Oszacowania dla B opisują tę samą próbę, na której próg wybrano; nie są niezależnym sprawdzeniem. STARD [19], pkt 12a, wymaga wyraźnego rozróżnienia progów określonych z góry i poszukiwanych eksploracyjnie. Metoda raportowania nie jest rekomendacją stosowania konkretnego progu u pacjenta.
+
+**Ćwiczenie:** uzupełnij [kartę progów (CSV)](materialy/zalacznik-g-progi.csv) albo policz z tabeli, ile było fałszywie dodatnich przy każdym progu. Przy A: 3, przy B: 9. Następnie zapisz dwa oddzielne zdania: „co zmieniło się po zastosowaniu innej reguły do tych samych danych?” oraz „jakiego sprawdzenia nadal brakuje?”. W drugim zdaniu wskaż ocenę na odrębnych danych, z uprzednio ustalonym progiem i jawnie opisaną populacją. Nie zastępuj tego ponownym przeliczeniem tego samego zbioru.
+
 ## G.4. Przegląd przed kolejną edycją
 
 1. Potwierdź tytuł, wydawcę, wersję lub datę aktualizacji na stronie dokumentu. Jeśli widzisz jedynie datę przeglądu serwisu, nie wpisuj jej jako daty zalecenia.
