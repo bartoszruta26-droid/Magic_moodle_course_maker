@@ -332,6 +332,15 @@ Sprawdź odpowiedzi na trzech krótkich tezach, zanim udostępnisz notatkę grup
 Za wystarczający efekt warsztatu uznaj nie podanie terminu sakramentu, lecz poprawne wskazanie **rodzaju odpowiedzi i źródła**. Gdy uczeń poprawnie wymienia trzy sakramenty, lecz w odpowiedzi miesza opis KKK z kompetencją do rozstrzygania konkretnej sytuacji, poproś o ponowną redakcję tylko ostatniego zdania. Jeżeli w notatce ma pozostać jedno zdanie dla młodszej grupy, może ono brzmieć: „Chrzest, bierzmowanie i Eucharystia należą do jednego wtajemniczenia chrześcijańskiego, a Kościoły katolickie mogą podkreślać tę jedność w różny sposób”. Dla prowadzącego pozostaw pod nim odsyłacze [7, 19–20].
 
 
+#### 5.14.4. Materiały audiowizualne i źródła internetowe: przykład ukraińsko-greckokatolicki
+
+[Katecheza o Eucharystii, odc. 49 cyklu „#dostępnie o tym, co ważne”](https://synod.ugcc.ua/data/blazhennishyy-svyatoslav-prychastya-tila-i-krovi-spasytelya-e-prychastyam-vichnogo-zhyttya-nad-yakym-smert-ne-mae-vlady-5850/), abp Światosław Szewczuk, Synod Biskupów Ukraińskiego Kościoła Greckokatolickiego, 25 kwietnia 2021 [21]. Wydawca opublikował ukraiński tekst oraz wskazał [konkretne nagranie na YouTube](https://www.youtube.com/watch?v=pw0rPJ-mD2k). **Kontrola 5 XII 2026:** potwierdzono publikację, autora, datę, ukraiński tekst oraz identyfikator filmu w osadzeniu wydawcy. Nie potwierdzono odtwarzania, ścieżki audio, napisów ani licencji na ponowne użycie; film jest linkowany, nie kopiowany. To źródło pierwotne dla wypowiedzi autora i rzetelne świadectwo katechezy UKGK; nie jest tekstem CCEO ani normą dla innych Kościołów. Odcinek jest mistagogią, czyli objaśnianiem życia sakramentalnego, nie nagraniem pokazującym jak udzielić sakramentu.
+
+**Bez odtwarzacza, po polsku:** autor posługuje się obrazami początku i wzrostu życia, aby powiązać chrzest, dar Ducha w chryzmacji i Eucharystię jako pokarm chrześcijańskiego życia. Podkreśla związek między trzema sakramentami i na Eucharystii skupia ten odcinek. To parafraza części o inicjacji, nie pełne tłumaczenie. Uczeń może wykonać to samo zadanie na podstawie tego akapitu.
+
+**Zadanie:** zapisz jedno zdanie o tym, co obraz wzrostu pomaga zrozumieć, a pod nim osobno wskaż, w którym z cytowanych kanonów sprawdzić odesłanie dotyczące celebracji. Odpowiedź może zestawić Eucharystię jako pokarm z kan. 697, ale nie może wyprowadzać z obrazu katechetycznego szczegółowych reguł udziału niemowląt. Gdy ktoś wybiera ten drugi temat, powinien zauważyć także kan. 710 oraz odesłanie do ksiąg własnego Kościoła [7, 21].
+
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -363,5 +372,7 @@ Za wystarczający efekt warsztatu uznaj nie podanie terminu sakramentu, lecz pop
 
 19. Kościół katolicki. [Catechism of the Catholic Church: How Is the Sacrament of Baptism Celebrated?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/iii_how_is_the_sacrament_of_baptism_celebrated.html). Nr 1231–1233 i 1242, oficjalny tekst EN; odczyt 5 XII 2026.
 20. Kościół katolicki. [Catechism of the Catholic Church: Confirmation in the Economy of Salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_2/i_confirmation_in_the_economy_of_salvation.html). Nr 1290–1292, oficjalny tekst EN; odczyt 5 XII 2026.
+
+21. Szewczuk Ś. [Katecheza o Eucharystii, odc. 49 cyklu „#dostępnie o tym, co ważne”](https://synod.ugcc.ua/data/blazhennishyy-svyatoslav-prychastya-tila-i-krovi-spasytelya-e-prychastyam-vichnogo-zhyttya-nad-yakym-smert-ne-mae-vlady-5850/). Synod Biskupów Ukraińskiego Kościoła Greckokatolickiego; 25 IV 2021. Tekst ukraiński i osadzenie nagrania, odczyt 5 XII 2026. Tytuł skrócony, opisowy, po polsku. Nie jest aktem prawodawczym.
 
 Do dalszej redakcji: dalsze przykłady zmian CCEO oraz rozróżnienia prawa wspólnego i partykularnego, rozwinięcie scen duszpasterskich, recenzja banku pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.

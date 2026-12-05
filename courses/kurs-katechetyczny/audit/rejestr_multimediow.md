@@ -137,3 +137,10 @@ Lekcja 2.3 ma trzy filmy ze sprawdzonymi metadanymi; poniżej dolnego celu 10. U
 | KAT-02-06-A01 | [Karta odczytu normy](../assets/02_06_karta_odczytu_normy.svg), autorska ilustracja | Zawiera opis i ma równoważny tok tekstowy w lekcji; nie jest nagraniem. |
 | KAT-02-06-M02 | [Prezentacja reformy księgi VI, 1.06.2021](https://www.youtube.com/watch?v=3hNjfpskjOs), Vatican News, YouTube | Tytuł i kanał potwierdzone 4.12.2026; język włoski wg opisu. [Komunikat i zapis wystąpień](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/06/01/210601e.html) oraz konstytucja tworzą ścieżkę bez odtwarzacza. Materiał z prezentacji, nie akt. Nie sprawdzono playbacku, napisów ani licencji. |
 | KAT-02-06-A02 | [Cztery daty dekretu KEP](../assets/02_06_cztery_daty_dekretu_kep.svg), autorska ilustracja | Daty z Akt KEP nr 31/2019, s. 26–28. Raster Inkscape skontrolowany wizualnie, tytuł i opis w SVG; równoważna tabela w lekcji. Odstępy schematyczne. Nie liczona jako nagranie. |
+
+## Lekcja 2.7 — inicjacja chrześcijańska, kontrola 5 grudnia 2026 r.
+
+| ID | Materiał i wydawca | Dowód i ograniczenie |
+|---|---|---|
+| KAT-02-07-M01 | [Odc. 49: katecheza o Eucharystii](https://synod.ugcc.ua/data/blazhennishyy-svyatoslav-prychastya-tila-i-krovi-spasytelya-e-prychastyam-vichnogo-zhyttya-nad-yakym-smert-ne-mae-vlady-5850/), abp Światosław Szewczuk. Synod Biskupów UKGK; [YouTube](https://www.youtube.com/watch?v=pw0rPJ-mD2k). | Oficjalna karta wraz z tekstem ukraińskim i identyfikatorem osadzenia. Odtwarzanie, napisy, licencja niepotwierdzone. Nie jest normą, ćwiczenie i alternatywa PL w §5.14.4. |
+| KAT-02-07-A01 | [Mapa odczytu inicjacji](../assets/02_07_mapowanie_inicjacji.svg), autorska ilustracja. | Kontrola XML oraz renderu. Alternatywa PL w §5.14.1; nie jest nagraniem. |
