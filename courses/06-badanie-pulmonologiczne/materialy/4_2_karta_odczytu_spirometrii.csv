@@ -1,0 +1,5 @@
+id,opis_fikcyjny,co_sprawdzic,granica_wniosku
+SP1,"A: FEV₁ 2,40 l i FVC 3,10 l; B: FEV₁ 2,35 l i FVC 3,25 l. Każdy parametr akceptowalny w tym samym zestawie.","Wybierz największy akceptowalny wynik każdego parametru i oblicz iloraz.","2,40 l / 3,25 l to około 0,74. Nie rozpoznawaj choroby na tej podstawie."
+SP2,"Największe FEV₁ z próby po leku, największa FVC z próby przed lekiem.","Czy z tej pary wolno zbudować wspólny iloraz?","Nie. Raportuje się dwa osobne zestawy."
+SP3,"FVC poniżej LLN, FEV₁/FVC zachowane, jakość opisana; brak TLC.","Jak opisać granicę wzorca?","Niska FVC nie potwierdza restrykcji bez odpowiedniego pomiaru TLC."
+SP4,"Raport pokazuje FEV₁, FVC i iloraz, ale nie opisuje akceptowalności ani odniesienia.","Wskaż konkretne pytanie do pracowni.","Poproś o jakość prób obu parametrów i zastosowane odniesienie; nie przesądzaj wzorca."

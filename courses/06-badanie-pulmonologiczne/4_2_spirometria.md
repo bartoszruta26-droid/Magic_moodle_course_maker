@@ -1,0 +1,56 @@
+# 4.2. Spirometria
+
+**Status:** szkic do niezależnego przeglądu klinicznego i pilotażu w Moodle. Lekcja uczy odczytu raportu u dorosłych. Nie zastępuje instrukcji kwalifikacji ani wykonania badania w pracowni. Nie jest podstawą do rozpoznania z pojedynczego wyniku ani do zlecania prób poza zakresem kompetencji.
+
+## 1. Cele i język raportu
+
+Po lekcji uczestnik potrafi:
+1. Odróżnić FEV₁, FVC i FEV₁/FVC oraz wskazać ich jednostki.
+2. Odczytać, czy raport dotyczy prób przed podaniem leku rozkurczowego, czy po nim, i nie mieszać obu zestawów.
+3. Rozdzielić ocenę jakości wyniku od opisu wzorca czynnościowego.
+4. Przygotować pytanie do pracowni, kiedy dostępne dane nie pozwalają na interpretację.
+
+| Pole | Co opisuje | Typowa pułapka |
+|---|---|---|
+| FEV₁ (litr) | Objętość wydmuchaną w pierwszej sekundzie wymuszonego wydechu | To nie jest chwilowy przepływ wydechowy |
+| FVC (litr) | Objętość uzyskaną w wymuszonym wydechu | Nie jest pomiarem całkowitej pojemności płuc (TLC) |
+| FEV₁/FVC (bez jednostki) | Udział FVC wydmuchany w pierwszej sekundzie; raport może prezentować ułamek lub procent | 0,74 odpowiada 74%, lecz nie jest „74% wartości należnej” |
+| LLN | Dolną granicę odniesienia dla danego parametru | Nie odczytuje się jej w oderwaniu od parametru i użytej populacji odniesienia |
+
+## 2. Najpierw ustal, z jakich manewrów powstała liczba
+
+Odczytaj datę, rodzaj zestawu i opis jakości. Sprawdź, czy pracownia oceniła FEV₁ i FVC osobno oraz czy wiadomo, które manewry były akceptowalne albo tylko użyteczne. Powtarzalność liczb nie zastępuje sprawdzenia techniki. Szersze omówienie wpływu kaszlu na poszczególne parametry znajduje się w [lekcji 4.1](4_1_podstawy_badan_czynnosciowych.md#41a-ten-sam-manewr-różna-ocena-fev₁-i-fvc).
+
+Według standardu ATS/ERS [1] raport podaje największe akceptowalne FEV₁ i FVC w danym zestawie. Gdy nie ma akceptowalnej wartości dla parametru, standard dopuszcza największą wartość użyteczną z odpowiednią oceną jakości. Najwyższe FEV₁ i FVC mogą pochodzić z różnych manewrów **tego samego zestawu**. Iloraz oblicza się z raportowanych wartości. Nie łączy się liczb z prób przed podaniem leku i po nim. Nie zastępuj oceny pracowni własnym wyborem wartości wyłącznie dlatego, że jest najwyższa.
+
+### Przykład obliczeniowy
+
+W fikcyjnym zestawie przed podaniem leku pracownia uznała oba parametry w obu manewrach za akceptowalne. W A uzyskano FEV₁ 2,40 l i FVC 3,10 l; w B FEV₁ 2,35 l i FVC 3,25 l. Wybór 2,40 l z A i 3,25 l z B daje iloraz 2,40 / 3,25 ≈ 0,74. Jest to **obliczenie do ćwiczenia, nie rozpoznanie**. Sama informacja o dwóch manewrach nic nie mówi o pełnej ocenie sesji.
+
+## 3. Od jakości do wzorca, nie od liczby do choroby
+
+W ogólnym standardzie interpretacji ERS/ATS [2] obniżone FEV₁/FVC względem odpowiedniej LLN wskazuje na wzorzec obturacyjny. To opis czynności, nie nazwa choroby. Wymogi konkretnej ścieżki diagnostycznej, w tym ocena po podaniu leku, są odrębnym pytaniem. Nie przenoś jednego progu między ogólną interpretacją czynnościową a rozpoznaniem konkretnej choroby. Niska FVC przy zachowanym ilorazie nie potwierdza restrykcji: do jej potwierdzenia potrzeba obniżonej TLC w odpowiednim pomiarze [2]. Jeżeli jakość jest ograniczona, zawęź wniosek zamiast nadawać etykietę na siłę.
+
+```mermaid
+flowchart TD
+    A["Ustal, który zestaw prób czytasz"] --> B["Sprawdź jakość FEV₁ i FVC"]
+    B --> C{"Czy jakość i odniesienie są opisane?"}
+    C -->|Nie| D["Nazwij brak i zapytaj pracownię"]
+    C -->|Tak| E["Opisz relację ilorazu i FVC do odniesienia"]
+    E --> F["Oddziel wzorzec od rozpoznania choroby"]
+```
+
+**Wariant tekstowy diagramu:** najpierw ustal zestaw prób i jakość obu parametrów. Jeśli raport nie podaje jakości lub odniesienia, odnotuj brak zamiast rozpoznawać wzorzec na podstawie samych liczb. Kiedy można je odczytać, opisz wynik względem odniesienia, bez nazywania przyczyny na podstawie samej spirometrii.
+
+## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
+
+Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.
+
+[Bank GIFT dla prowadzącego](question-bank/4_2.gift).
+
+## Bibliografia
+
+1. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. Am J Respir Crit Care Med. 2019;200(8):e70–e88. [doi:10.1164/rccm.201908-1590ST](https://doi.org/10.1164/rccm.201908-1590ST).
+2. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60(1):2101499. [doi:10.1183/13993003.01499-2021](https://doi.org/10.1183/13993003.01499-2021).
+
+**Do uzupełnienia:** odczyt krzywych i dokumentowanie jakości w różnych warunkach, następnie niezależna recenzja. Wymienione standardy międzynarodowe nie określają uprawnień klinicznych w Polsce.

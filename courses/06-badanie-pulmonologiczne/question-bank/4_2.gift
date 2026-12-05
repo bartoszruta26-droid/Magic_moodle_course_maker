@@ -1,0 +1,23 @@
+::PUL_04_02_01::Czy największe akceptowalne FEV₁ i FVC mogą pochodzić z różnych manewrów tego samego zestawu? {
+=Tak. Raportowane wartości można wybrać osobno w tym samym zestawie.#Standard opisuje niezależny wybór największej akceptowalnej wartości każdego parametru.
+~Nie. Każde z nich musi pochodzić z pierwszego manewru.#Numer manewru sam nie ustala wartości raportowanej.
+~Tak, dlatego wolno mieszać próby sprzed leku i po nim.#Zestawy przed podaniem leku i po nim raportuje się osobno.
+}
+
+::PUL_04_02_02::Czy FEV₁/FVC podane jako 0,74 oznacza 74 procent wartości należnej? {
+~Tak, każda liczba z przecinkiem jest wartością należną.#Zapis liczbowy nie mówi, względem czego obliczono procent.
+=Nie. Oznacza, że FEV₁ stanowi 74 procent FVC; procent wartości należnej to inne odniesienie.#W ilorazie mianownikiem jest FVC, nie wartość należna.
+~Tak, pod warunkiem że oba parametry są podane w litrach.#Wspólna jednostka nie wprowadza wartości należnej.
+}
+
+::PUL_04_02_03::Niska FVC, zachowany iloraz, brak TLC. Co można potwierdzić? {
+~Restrykcję bez dalszych informacji.#Niska FVC nie jest bezpośrednim pomiarem TLC.
+~Prawidłową TLC na podstawie samego zachowanego ilorazu.#Iloraz nie podaje całkowitej pojemności płuc.
+=Jedynie odchylenie zmierzonej FVC przy podanym ilorazie; restrykcja pozostaje niepotwierdzona.#Do potwierdzenia wzorca restrykcyjnego potrzeba pomiaru TLC.
+}
+
+::PUL_04_02_04::Czego brakuje do interpretacji samych liczb FEV₁, FVC i ilorazu bez opisu raportu? {
+=Oceny jakości, informacji o zestawie i odpowiedniego odniesienia.#Liczby same nie ujawniają warunków manewru ani granicy odniesienia.
+~Wyłącznie wieku, bo jakość zawsze można wyczytać z ilorazu.#Iloraz nie zastępuje kontroli jakości.
+~Wyłącznie potwierdzenia, że wynik wydrukowano.#Wydruk nie potwierdza jakości ani porównywalności.
+}
