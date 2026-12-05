@@ -612,3 +612,25 @@ def test_json_keeps_text_resource_line_endings(tmp_path):
         "label": {"label.md": authored},
         "assignment": {"instructions.md": authored},
     }
+
+def test_export_rejects_duplicate_section_ids_without_replacing_manifest(tmp_path):
+    import pytest
+
+    source = tmp_path / "course"
+    _course(source)
+    destination = tmp_path / "manifest.json"
+    baseline = b'{"previous":true}\n'
+    destination.write_bytes(baseline)
+    other = source / "sections" / "02"
+    other.mkdir()
+    (other / "section.yaml").write_text("id: s1\nname: Inna sekcja\n", encoding="utf-8")
+    course = load_course(source)
+
+    with pytest.raises(ValueError, match=r"Powtórzony identyfikator sekcji: 's1'"):
+        export_course_json(course, destination)
+
+    assert destination.read_bytes() == baseline
+    assert not list(tmp_path.glob(".manifest.json.*.tmp"))
+    (other / "section.yaml").write_text("id: s2\nname: Inna sekcja\n", encoding="utf-8")
+    export_course_json(load_course(source), destination)
+    assert [s["id"] for s in json.loads(destination.read_bytes())["sections"]] == ["s1", "s2"]

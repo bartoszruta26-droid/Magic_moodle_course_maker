@@ -118,6 +118,11 @@ def _activity_manifest(activity: Activity) -> dict[str, Any]:
 
 def course_manifest(course: Course) -> dict[str, Any]:
     """Build a deterministic manifest without exposing absolute filesystem paths."""
+    section_ids: set[str] = set()
+    for section in course.sections:
+        if section.id in section_ids:
+            raise ValueError(f"Powtórzony identyfikator sekcji: {section.id!r}.")
+        section_ids.add(section.id)
     return {
         "format": FORMAT,
         "format_version": FORMAT_VERSION,
