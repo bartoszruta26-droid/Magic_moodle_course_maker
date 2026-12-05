@@ -744,3 +744,22 @@ def test_invalid_direct_section_visibility_does_not_replace_manifest(tmp_path):
             assert "visible" not in exported
         else:
             assert type(exported["visible"]) is int and exported["visible"] == valid
+
+
+def test_reexport_canonicalizes_equivalent_json_once(tmp_path):
+    course = _course(tmp_path / "course")
+    destination = tmp_path / "manifest.json"
+    canonical = to_course_json(course).encode("utf-8")
+    compact = json.dumps(
+        json.loads(canonical), ensure_ascii=True, sort_keys=True, separators=(",", ":")
+    ).encode("ascii")
+    assert compact != canonical
+    destination.write_bytes(compact)
+
+    export_course_json(course, destination)
+    assert destination.read_bytes() == canonical
+    first_export = destination.stat()
+    export_course_json(course, destination)
+    second_export = destination.stat()
+    assert second_export.st_ino == first_export.st_ino
+    assert second_export.st_mtime_ns == first_export.st_mtime_ns
