@@ -65,6 +65,22 @@ W opisie z rejestru dla MED.14 widnieje nazwa „Świadczenie usług medyczno-pi
 
 **Wariant bez pobierania pliku:** przygotuj trzy zdania po jednym na scenę: identyfikacja dokumentu, granica wniosku i następne źródło. Używaj dokładnego tytułu lub oznaczenia, nie potocznej nazwy „opieka medyczna”. Nie przepisuj wykazu czynności ani nie ćwicz ich na innych osobach.
 
+### 4.3. Ten sam poziom PRK nie znaczy: to samo przygotowanie
+
+Polska Rama Kwalifikacji (PRK) porządkuje wymagania dotyczące wiedzy, umiejętności i kompetencji społecznych. Poziom przypisuje się **kwalifikacji**, zestawiając jej wymagane efekty uczenia się z charakterystykami poziomów [7–8]. Jeżeli dwa opisy mają ten sam poziom, można je zestawić na tej ogólnej skali. Z numeru nie odczytamy jednak tematu, listy czynności, warunków pomiaru ani tego, czy w świetle odrębnych przepisów oba dokumenty można wykorzystać do tego samego celu. Identyczność poziomu nie jest dowodem równoważności kwalifikacji.
+
+| Widzisz w dokumencie | Co możesz zapisać | Czego nadal brakuje |
+|---|---|---|
+| Poziom PRK i tytuł pozycji w publicznej karcie | Jak określoną kwalifikację opisano w rejestrze na dzień odczytu. | Dowodu, że opisywany dokument osoby rzeczywiście potwierdza uzyskanie tej kwalifikacji. |
+| Dwa numery na tym samym poziomie | Że obie wskazane kwalifikacje mają zgodny poziom, jeśli oba wpisy to potwierdzają. | Porównania konkretnych efektów uczenia się i kryteriów walidacji. |
+| „Szkolenie odpowiada poziomowi 5” jedynie w reklamie | Że podmiot zamieścił takie stwierdzenie. | Oznaczenia sprawdzalnej kwalifikacji, źródła przypisania poziomu i informacji o tym, jaki dokument można uzyskać. |
+| Poziom przy dokumencie dotyczącym ochrony zdrowia | Jeden element informacji o kwalifikacji. | Odrębnej podstawy do oceny możliwości wykonywania określonej czynności lub zawodu; ćwiczenie tego nie rozstrzyga. |
+
+**Ćwiczenie na fikcyjnych danych:** opisy P1 i P2 mają potwierdzony ten sam poziom. P1 dotyczy porządkowania materiałów szkoleniowych, P2 organizacji zajęć edukacyjnych. W P1 sprawdza się, czy osoba potrafi opracować przejrzysty wykaz materiałów; w P2 ocenia się przygotowanie planu zajęć. Nie są to realne wpisy ZRK. Zapisz jedną cechę wspólną, jedną różnicę w wymaganiach i jedno pytanie otwarte. Dodatkowe karty P3–P4 spytają o reklamę oraz o mylenie numeru poziomu z warunkami określonej roli.
+
+Wykorzystaj [kartę odczytu poziomu PRK](media/1_20_karta_poziomu_prk.csv) albo pracuj bez arkusza: napisz kolejno **co odczytano**, **z jakiego źródła**, **jak daleko wolno wnioskować**. Prawidłowa odpowiedź dla P1 i P2 brzmi: „poziom zgodny, treść efektów różna; nie ustalono możliwości zastępowania dokumentów”. Jeżeli w sprawie indywidualnej brakuje właściwego źródła, nazwij brak. Nie posługuj się dokumentami uczestników i nie wydawaj opinii o ich kompetencjach zawodowych.
+
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 W tej części zadanie opiera się na odczycie źródeł tekstowych. Nie przypisano filmu ani odtwarzania i napisów. Stan odczytu: 5 XII 2026.
@@ -76,3 +92,6 @@ W tej części zadanie opiera się na odczycie źródeł tekstowych. Nie przypis
 
 5. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [ZRK, karta kwalifikacji MED.14, identyfikator wpisu 13904](https://rejestr.kwalifikacje.gov.pl/frontend/index.php?id=13904&r=kwalifikacja%2Fprint). Publiczny podgląd opisu, PL; odczyt 5 XII 2026. Przy ćwiczeniu sprawdzono nazwę i skrót, nie powiązanie z konkretnym dokumentem osoby.
 6. Minister Zdrowia. [Obwieszczenie z 16 marca 2026 r. w sprawie włączenia kwalifikacji sektorowej „Świadczenie usług medyczno-opiekuńczych w środowisku domowym” do ZSK](https://eli.gov.pl/eli/MP/2026/312/ogl). M.P. 2026 poz. 312. Akt i załącznik, PL; odczyt 5 XII 2026. Źródło nazwy i rodzaju kwalifikacji, nie decyzja o uprawnieniach konkretnej osoby.
+
+7. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Poziom PRK](https://kwalifikacje.gov.pl/indywidualny/wiedza/podstawowe-pojecia/poziom-prk/). Oficjalne objaśnienie poziomu i jego oznaczenia; odczyt 5 XII 2026.
+8. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Przypisanie poziomu PRK do kwalifikacji](https://kwalifikacje.gov.pl/indywidualny/wiedza/podstawowe-pojecia/przypisanie-poziomu-prk-do-kwalifikacji/). Oficjalne objaśnienie metody porównania efektów uczenia się; odczyt 5 XII 2026.
