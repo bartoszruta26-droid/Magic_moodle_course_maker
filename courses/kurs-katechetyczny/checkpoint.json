@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-05T19:38:26.243Z",
+  "lastUpdatedUtc": "2026-12-05T20:37:13.204Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "199198ee8643f00018098c1028ff5bcd73b772b0",
+  "verifiedContentHead": "287c1a6edafd1341b682fc7d278be2fc00826c30",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "cacbb95c6a21ab4c0646da88c3de086edf040fb7",
+    "baseline": "c938b41c71780b4e03eb187193a3392410b2fe55",
     "baselineCi": "not re-run on baseline",
-    "mediaMetadataVerifiedNew": 1,
+    "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
       "2.2": 10,
       "2.3": 10,
@@ -104,31 +104,31 @@
         "formationScenarios": 4
       },
       "2.8": {
-        "chars": 50628,
-        "beforeSources": 43421,
-        "tables": 18,
+        "chars": 56082,
+        "beforeSources": 48103,
+        "tables": 19,
         "mermaid": 2,
-        "svg": 0,
+        "svg": 1,
         "gift": 20,
         "references": 19,
-        "cases": 60,
+        "cases": 64,
         "videos": 1,
-        "state": "draft; §§2.15–2.15.1 and EK1–4, one new distinct archive audio record; below 50k before source section, review and Moodle not run",
+        "state": "draft; §§2.16–2.16.1 and GD1–4, original SVG; below 50k before source section, review and Moodle not run",
         "audio": 2
       }
     },
-    "contentCi": "not run; local Pandoc HTML, four CSV rows and existing 20 GIFT/60 XML feedback verified",
+    "contentCi": "not run; local Pandoc HTML, four CSV rows, visual SVG render and existing 20 GIFT/60 XML feedback verified",
     "giftValidatedBankScope": "lesson 2.8 only in this run",
-    "startedAtUtc": "2026-12-05T19:35:22.793Z",
-    "deadlineAtUtc": "2026-12-05T20:10:22.793Z",
-    "mediaMetadataLevel": "official archive PL MP3 54:59; playback, captions and reuse not verified",
+    "startedAtUtc": "2026-12-05T20:34:36.591Z",
+    "deadlineAtUtc": "2026-12-05T21:09:36.591Z",
+    "mediaMetadataLevel": "new original SVG; no new audio/video",
     "completedWorkItems": 2
   },
   "next": [
     {
       "id": "KAT-02-08-DRAFT",
       "state": "READY",
-      "work": "§§2.15–2.15.1 ukończone jako fragmenty robocze: dar jedności i Wrocław 1997. Dalej nowe odrębne zasoby, recenzja i autoryzowany Moodle. Zachowaj bank 20 pytań."
+      "work": "§§2.16–2.16.1 i GD1–4 dodane: świadectwo Marii Magdaleny, List do kobiet i zakres decyzji liturgicznej. Dalej nowe odrębne zasoby, recenzja i Moodle; zachowaj 20 pytań."
     },
     {
       "id": "KAT-02-07-DRAFT",
@@ -177,8 +177,8 @@
     }
   ],
   "commits": [
-    "0847413f854a0a8d45cf8c12ad811749ee6d6c26",
-    "199198ee8643f00018098c1028ff5bcd73b772b0"
+    "18847e124e4f649e5d9c1541fd2d77ccbcf6cb7f",
+    "287c1a6edafd1341b682fc7d278be2fc00826c30"
   ],
   "references": [
     "course.md",
@@ -196,7 +196,7 @@
     "courses/kurs-katechetyczny/assets/02_02_justyn_katechizm_emaus.svg": "6f464cb96b73804d72b188ec8215a9fd0d51245c",
     "courses/kurs-katechetyczny/assets/02_02_trzy_kroki_scenariusza.svg": "b93639d426cd3444f58f416481b033c6f3f7d5d3",
     "courses/kurs-katechetyczny/audit/01_08_01_10_audyt.md": "734c0975f1957988781d3c0cb48f5b82d67c1b89",
-    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "0efe59d45e09bdb814b5118292aa9b940be0a8b2",
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "ee051c8d530b895d1ef72d315178f5696f0fae72",
     "courses/kurs-katechetyczny/course.md": "df9ab89ed529afc3b162f41db7028eca45c9714b",
     "courses/kurs-katechetyczny/01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md": "8a9be13611ba38940d234ad65d782bb5e776f833",
     "courses/kurs-katechetyczny/assets/01_12_test_zmiany_kontaktu.svg": "2e597998969792af5e62a003134b24995f440c74",
@@ -247,7 +247,7 @@
     "courses/kurs-katechetyczny/assets/02_07_mapowanie_inicjacji.svg": "1d4a71e70822d5b34e0d60d853f3619504bf0f7e",
     "courses/kurs-katechetyczny/assets/02_07_karta_dialogu_o_inicjacji.csv": "d84586d9b8e9b2da0d703ed9126b547e0acb74b0",
     "courses/kurs-katechetyczny/assets/02_07_karta_odpowiedzialnosci_katechetycznej.csv": "90a24c4422d115fa992778494f0aec294f122211",
-    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "b76ec7cbdfe76f8961138249a5b0935ee94ae739",
+    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "d5ae3c4497bf5e4b3a9153f5b65fbd7c61eb18b3",
     "courses/kurs-katechetyczny/assets/02_08_karta_odczytu_dokumentu.csv": "7189e8233477c2fc15228ec0f65a847e7a268664",
     "courses/kurs-katechetyczny/question-bank/02_08.gift": "37d4eb37f4a140e77cde67077a1c30ad99e747c8",
     "courses/kurs-katechetyczny/assets/02_08_karta_niedzieli.csv": "de957c0eb5c195704f8e0c204cd08b8d1a485ec4",
@@ -263,8 +263,10 @@
     "courses/kurs-katechetyczny/assets/02_08_karta_dialogu_miedzyreligijnego.csv": "e7a1a1e2a6ae0cfa86816e62107ddd1713e2b3a5",
     "courses/kurs-katechetyczny/assets/02_08_karta_torun_1999.csv": "38524fc645894eb86dda750b006649245225ea7f",
     "courses/kurs-katechetyczny/assets/02_08_karta_zysku_i_godnosci.csv": "1209405575c02c125edb17fdd9de4c9e4c5f4140",
-    "courses/kurs-katechetyczny/assets/02_08_karta_eucharystii_i_kosciola.csv": "58990c2b90385b468e5dcd11490c6007a9f48664"
+    "courses/kurs-katechetyczny/assets/02_08_karta_eucharystii_i_kosciola.csv": "58990c2b90385b468e5dcd11490c6007a9f48664",
+    "courses/kurs-katechetyczny/assets/02_08_karta_swiadectwa_i_godnosci.csv": "8dc133027e6b1781bf872167b40aefa422f6f527",
+    "courses/kurs-katechetyczny/assets/02_08_swiadectwo_i_godnosc.svg": "149a9a04f5412f92fee36beafa9309f49997fb0e"
   },
-  "operationKey": "KAT-02-08-EUCHARISTIA-20261205T1930Z",
+  "operationKey": "KAT-02-08-MAGDALENA-20261205T2030Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
