@@ -15,3 +15,15 @@
 ~Wybrać automatycznie wynik nowszy jako dokładniejszy.#Data nie zastępuje oceny metody i jakości.
 =Odnotować brak podstaw do pełnego porównania i ustalić warunki obu badań.#Różnicę liczbową należy oddzielić od jej przyczyny.
 }
+
+::PUL_04_01_04::Co wynika z kaszlu w pierwszej sekundzie pojedynczego manewru u osoby dorosłej? {
+~Z automatu oba parametry są akceptowalne, jeśli liczby się powtórzyły.#Powtarzanie się liczb nie usuwa problemu technicznego.
+=FEV₁ z tego manewru nie jest akceptowalne ani użyteczne; FVC wymaga osobnej oceny.#Kryterium wczesnego kaszlu dotyczy FEV₁, a nie automatycznego odrzucenia FVC.
+~FEV₁ można użyć na pewno, jeśli reszta wydechu wygląda dobrze.#Wczesny kaszel ogranicza właśnie wartość pierwszosekundową.
+}
+
+::PUL_04_01_05::W raporcie widnieje tylko słowo kaszel. Jak opisać jakość tego manewru? {
+=Zapisać brak informacji o czasie kaszlu i poprosić pracownię o ocenę obu parametrów.#Sam zapis nie określa, które kryterium zostało naruszone.
+~Dopisać, że kaszel był w pierwszej sekundzie.#Moment zdarzenia nie jest udokumentowany.
+~Uznać FVC za prawidłowe, bo nie podano wady próby.#Brak oceny jakości nie jest wynikiem prawidłowym.
+}

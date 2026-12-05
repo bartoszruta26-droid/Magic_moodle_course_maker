@@ -1,0 +1,5 @@
+id,obserwacja,FEV1,FVC,pytanie_do_pracowni
+JP1,"Dwie podobne próby; w obu kaszel w pierwszej sekundzie","Nieakceptowalne i nieużyteczne z tych prób","Ocena osobna; nie podano wszystkich warunków","Czy inne manewry pozwalają ocenić FEV₁ i czy oceniono FVC"
+JP2,"W pierwszej sekundzie udokumentowano zamknięcie głośni","Nieakceptowalne i nieużyteczne z tego manewru","Nieakceptowalne i nieużyteczne z tego manewru","Które inne manewry włączono do oceny"
+JP3,"Opis zawiera tylko słowo kaszel","Moment i wpływ niepotwierdzone","Wpływ i jakość niepotwierdzone","W której części wydechu wystąpił kaszel i jak oceniono krzywą"
+JP4,"Kaszel we wczesnej próbie; później odrębny manewr opisany jako akceptowalny dla FEV₁","Nie łączyć automatycznie tych prób w ocenę powtarzalności","Nie podano oceny FVC","Jaki jest zestaw akceptowalnych wartości każdego parametru"

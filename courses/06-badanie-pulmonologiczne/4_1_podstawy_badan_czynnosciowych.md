@@ -41,6 +41,20 @@ Ocena **akceptowalności** dotyczy konkretnego manewru i poszukuje problemów, k
 
 Praktyczny schemat przekazania: **pomiar + jakość + wzorzec + ograniczenie**. Przykład: „W spirometrii z udokumentowaną jakością FVC poniżej dolnej granicy normy przy zachowanym FEV₁/FVC. Nie wykonano pomiaru TLC. Na tym etapie nie można potwierdzić restrykcji”. To nie jest zalecenie doboru kolejnego badania w konkretnej sytuacji; pytanie o dalszą ocenę pozostaje po stronie zespołu klinicznego.
 
+### 4.1.A. Ten sam manewr, różna ocena FEV₁ i FVC
+
+**Cel ćwiczenia:** ustalić, czy zauważony problem techniczny dotyczy FEV₁, FVC, czy wartości obu parametrów. Poniższe przykłady dotyczą wyłącznie fikcyjnych manewrów u dorosłych. W ocenie rzeczywistej pracownia sprawdza wszystkie warunki, krzywe i dostępne próby.
+
+| Co opisano podczas manewru | Wniosek o FEV₁ z tego manewru | Wniosek o FVC z tego manewru |
+|---|---|---|
+| Kaszel w pierwszej sekundzie | Wartość nie jest akceptowalna ani użyteczna w rozumieniu standardu ATS/ERS [2, tab. 7] | Sam wczesny kaszel nie przesądza o odrzuceniu FVC; jej ocenę trzeba uzasadnić osobno |
+| Zamknięcie głośni w pierwszej sekundzie | Wartość nie spełnia kryteriów akceptowalności ani użyteczności [2, tab. 7] | Wartość nie spełnia tych kryteriów również dla FVC |
+| Zapisano tylko „kaszel”, bez informacji o czasie ani krzywej | Nie wiadomo, czy wystąpiło kryterium dyskwalifikujące FEV₁ w pierwszej sekundzie | Brakuje danych, by określić wpływ kaszlu na FVC albo potwierdzić jej jakość |
+
+**Dwie podobne próby to nie potwierdzenie jakości.** Jeśli w obu manewrach wystąpił wczesny kaszel, zbliżone FEV₁ nie uzasadniają traktowania tych wartości jako powtarzalnych wyników z akceptowalnych manewrów. Odnotuj, czego brakuje, i poproś o ocenę pracownię. Nie oznaczaj całej sesji jako bezwartościowej, jeśli informacja dotyczy wyłącznie części manewrów lub jednego parametru. Nie zakładaj też, że kolejną próbę należy wykonać za wszelką cenę.
+
+**Ćwiczenie z dokumentacji.** W [karcie jakości parametrów](materialy/4_1_karta_jakosci_parametrow.csv) znajdują się cztery opisy. Dla każdego wpisz: obserwację, ograniczenie osobno dla FEV₁ i FVC oraz jedno pytanie do pracowni. Przykład roboczego zapisu: „W próbach JP1 opisano kaszel w pierwszej sekundzie. FEV₁ z tych manewrów nie nadaje się do oceny. Nie odnotowano odrębnej oceny FVC”. Taki zapis opisuje jakość pomiaru, nie rozpoznanie choroby.
+
 ## 5. Warsztat: od danych do zakresu odpowiedzi
 
 Użyj [karty doboru badania CSV](materialy/4_1_karta_doboru_badania.csv). Wszystkie sytuacje są fikcyjne. Najpierw zasłoń ostatnią kolumnę. Przy każdym przypadku zapisz oddzielnie: jakie pytanie postawiono, co faktycznie zmierzono i czego wynik nie wykazuje. W FC2 powiedz, czy podobieństwo prób wystarczy do oceny techniki. W FC4 przygotuj pytanie do pracowni zamiast samodzielnie rozstrzygać o kontynuowaniu próby.
