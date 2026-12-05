@@ -360,6 +360,28 @@ W pkt 16–17 widać sąsiedztwo dwóch rodzajów wypowiedzi: komisja wyodrębni
 **Próba redakcyjna:** wypełnij [kartę dialogu](assets/02_07_karta_dialogu_o_inicjacji.csv) albo napisz trzy zdania bez pliku. Zamiast „Wschód zawsze udziela sakramentów tak samo” napisz „komisja zestawia praktyki danych partnerów i odnotowuje bliski związek trzech sakramentów”. Drugie zdanie niech pokaże różnicę między omówieniem kwestii w dialogu a działaniem właściwej władzy kościelnej. Trzecie ma wskazać, gdzie zwrócić się z pytaniem o rzeczywistą sprawę: do właściwej osoby duszpasterskiej, a nie do tabeli kursu. Nie ćwicz oceniania ważności przyjętych przez uczestników sakramentów i nie proś o dokumenty osobiste.
 
 
+### 5.16. Rodzina, parafia i stowarzyszenie: zadania się uzupełniają
+
+W §5.4 czytaliśmy, kto może wydać dyrektorium katechetyczne. Tu pytanie jest inne: **kto uczestniczy w formacji i czego można od niego oczekiwać według tekstu?** Kanony 617–620 poprzedzają kan. 621 o dyrektorium. Pierwsze cztery skupiają się na odpowiedzialności za formację, a kolejny określa kompetencję do stanowienia norm w opisanych warunkach. Nie wyprowadzaj tej kompetencji z samego faktu, że ktoś pomaga w katechezie.
+
+| Odczyt CCEO [7] | Adresat w tekście | Do czego odnosi się zapis | Czego sam zapis nie przesądza |
+| --- | --- | --- | --- |
+| Kan. 617 | Poszczególne Kościoły *sui iuris*, w szczególności ich biskupi | Przekazywanie katechezy mającej służyć dojrzewaniu wiary i formacji ucznia Chrystusa. | Nie opisuje konkretnego grafiku parafialnego ani sam nie zatwierdza materiału. |
+| Kan. 618 | Rodzice, osoby zastępujące rodziców i chrzestni | Rodzice mają pierwszą odpowiedzialność za formację słowem i przykładem; kanon mówi też o obowiązku osób zastępujących rodziców i chrzestnych. | Nie czyni z chrzestnego przełożonego programu parafialnego i nie ogranicza formacji do obecności na zajęciach. |
+| Kan. 619 | Parafia i każda wspólnota kościelna, obok rodziny | Troska o formację i włączenie członków do życia wspólnoty, w której mogą żyć tym, czego się nauczyli. | Nie mówi, że ogłoszenie o zajęciach samo wystarczy, ani nie określa zastępczej roli domu. |
+| Kan. 620 | Stowarzyszenia, ruchy i grupy wiernych opisane w kanonie | Troska o formację religijną własnych członków pod kierunkiem hierarchy miejsca. Przepis wymienia zarówno cele pobożności i apostolstwa, jak i dzieła miłosierdzia oraz pomocy. | Nie ustanawia każdego zespołu organizacyjnego organem wydającym dyrektorium i nie zrównuje działalności pomocowej z zatwierdzeniem programu. |
+
+**Próba redakcji na czterech fikcyjnych odpowiedziach.** Zdanie zaczynaj od adresata i czynności, a dopiero później wpisz numer kanonu. Możesz użyć [karty odpowiedzialności (CSV)](assets/02_07_karta_odpowiedzialnosci_katechetycznej.csv) albo przepisać trzy pola: **kto / do czego wzywa tekst / czego nie ustalono**.
+
+| Karta | Zdanie do poprawy | Możliwa poprawa |
+| --- | --- | --- |
+| M1 | „Skoro jest katecheta, rola rodziców kończy się przy zgłoszeniu dziecka”. | „Kan. 618 mówi o formacji przez słowo i przykład. Organizację pracy parafii czytam osobno”. |
+| M2 | „Parafia odhaczyła formację, bo rozesłała plan spotkań”. | „Plan porządkuje spotkania, ale kan. 619 mówi również o włączeniu uczestników do życia wspólnoty”. |
+| M3 | „Ruch pomagający rodzinom może sam ogłosić obowiązujące dyrektorium”. | „Kan. 620 dotyczy formacji członków; kompetencję do wydania dyrektorium należy sprawdzić w odrębnym kan. 621”. |
+| M4 | „Odpowiedzialność biskupów oznacza, że kanony o rodzinie i parafii są tylko opcjonalne”. | „Kan. 617 mówi o odpowiedzialności za katechezę na poziomie Kościołów i ich biskupów; kolejne kanony osobno wskazują zadania rodziny i wspólnoty”. |
+
+Na zakończenie przeczytaj kan. 618 i 619 w tej kolejności. Zaproponuj jeden przykład współpracy domu i parafii, np. rodzinne omówienie tekstu po spotkaniu i dobrowolne przekazanie pytania prowadzącemu. Jest to **autorski przykład realizacji**, a nie wymagany przez kodeks sposób prowadzenia zajęć. Nie wpisuj danych rodzin do karty i nie orzekaj w indywidualnych sprawach przynależności czy uprawnień. Dla rzeczywistego programu sprawdź właściwy Kościół, tekst, zakres terytorialny i obowiązujące normy miejscowe.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
