@@ -42,6 +42,23 @@ flowchart TD
 
 **Wariant tekstowy diagramu:** najpierw ustal zestaw prób i jakość obu parametrów. Jeśli raport nie podaje jakości lub odniesienia, odnotuj brak zamiast rozpoznawać wzorzec na podstawie samych liczb. Kiedy można je odczytać, opisz wynik względem odniesienia, bez nazywania przyczyny na podstawie samej spirometrii.
 
+### 4.2.A. Dlaczego raport pokazuje dwie krzywe
+
+Na krzywej **przepływ–objętość** odczytujesz przepływ (oś pionowa, l/s) względem objętości (oś pozioma, l). Wczesny kształt i narastanie do szczytowego przepływu pomagają ocenić początek wymuszonego wydechu [1]. Na krzywej **objętość–czas** obserwujesz narastanie wydmuchanej objętości (l) względem czasu (s). Widzisz, czy objętość nadal przyrastała pod koniec widocznego zapisu. Brak płaskiego końca nie przesądza samodzielnie o nieakceptowalności FVC: w tabeli 7 standard podaje również inne wskaźniki końca wydechu [1]. Te kryteria nie są instrukcją, by przedłużać próbę pomimo zagrożenia.
+
+![Dwa fikcyjne przebiegi: wykres przepływ–objętość pomaga ocenić początek, a objętość–czas pokazuje, czy objętość nadal rośnie przy końcu zapisu.](materialy/4_2_dwie_krzywe.svg)
+
+**Wariant tekstowy.** Na pierwszym schemacie linia szybko wznosi się do szczytu, a następnie opada. Na drugim linia A zbliża się do poziomu, natomiast linia B kończy się, gdy objętość nadal narasta. To schematy cech wykresu, nie dwa sparowane zapisy tego samego manewru, nie krzywe pacjenta i nie przykładowe granice normy.
+
+| Co opisano | Co warto sprawdzić w raporcie |
+|---|---|
+| Początek wygląda na opóźniony | Sprawdź uwagę pracowni o rozpoczęciu; jedna linia nie wystarcza do ustalenia przyczyny. |
+| Zapis objętość–czas urywa się podczas przyrostu | Poproś o opis końca manewru i osobną ocenę FVC oraz FEV₁. Brak wyraźnego plateau nie wystarcza do oceny wszystkich kryteriów. |
+| Dwie krzywe pokrywają się, ale pracownia opisała ten sam problem techniczny | Odróżnij zgodność między próbami od ich akceptowalności. |
+| Wydruk pokazuje tylko liczby | Zaznacz, że nie widzisz krzywych i nie możesz samodzielnie sprawdzić przebiegu manewru. |
+
+W [karcie krzywych](materialy/4_2_karta_krzywych.csv) zapisz obserwację, ograniczenie oraz jedno pytanie do osoby wykonującej badanie. Nie dopisuj wzorca choroby na podstawie kształtu szkicowego wykresu.
+
 ## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
 
 Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.
@@ -53,4 +70,4 @@ Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.c
 1. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. Am J Respir Crit Care Med. 2019;200(8):e70–e88. [doi:10.1164/rccm.201908-1590ST](https://doi.org/10.1164/rccm.201908-1590ST).
 2. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60(1):2101499. [doi:10.1183/13993003.01499-2021](https://doi.org/10.1183/13993003.01499-2021).
 
-**Do uzupełnienia:** odczyt krzywych i dokumentowanie jakości w różnych warunkach, następnie niezależna recenzja. Wymienione standardy międzynarodowe nie określają uprawnień klinicznych w Polsce.
+**Do uzupełnienia:** dokumentowanie jakości w różnych warunkach i odczyt kategorii sesji, następnie niezależna recenzja. Wymienione standardy międzynarodowe nie określają uprawnień klinicznych w Polsce.

@@ -21,3 +21,15 @@
 ~Wyłącznie wieku, bo jakość zawsze można wyczytać z ilorazu.#Iloraz nie zastępuje kontroli jakości.
 ~Wyłącznie potwierdzenia, że wynik wydrukowano.#Wydruk nie potwierdza jakości ani porównywalności.
 }
+
+::PUL_04_02_05::Który wykres pozwala śledzić narastanie wydmuchanej objętości w kolejnych sekundach? {
+=Objętość–czas.#Oś pozioma wskazuje czas, a pionowa objętość.
+~Przepływ–objętość, bo obie osie są w sekundach.#Osie mają jednostki przepływu i objętości.
+~Tabela procentów wartości należnej.#Tabela nie przedstawia przebiegu manewru w czasie.
+}
+
+::PUL_04_02_06::Czy sam brak płaskiego końca krzywej wyklucza akceptowalność FVC? {
+~Tak, istnieje tylko jedno kryterium końca wydechu.#Standard podaje więcej niż jeden wskaźnik końca wydechu.
+=Nie. Trzeba ustalić zastosowane kryterium końca i odrębną ocenę FVC.#Nie rozstrzyga się jakości próby na podstawie jednej cechy.
+~Tak, i od razu dowodzi nieakceptowalności każdego FEV₁.#Kryteria końcowej części manewru nie są automatycznie kryteriami FEV₁.
+}

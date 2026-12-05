@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" aria-labelledby="title desc">
+<title id="title">Dwa schematy krzywych spirometrycznych</title>
+<desc id="desc">Wykres lewy pokazuje szybki wzrost przepływu i jego spadek. Prawy pokazuje linię A z płaskim końcem oraz linię B, która kończy się podczas narastania objętości. Bez danych pacjenta, brak skali diagnostycznej.</desc>
+<rect width="760" height="270" fill="#ffffff"/>
+<g fill="#18324a" font-family="sans-serif" font-size="16"><text x="50" y="24">Przepływ vs objętość</text><text x="422" y="24">Objętość vs czas</text><text x="50" y="53">Przepływ (l/s)</text><text x="422" y="53">Objętość (l)</text><text x="210" y="228">Objętość (l)</text><text x="620" y="228">Czas (s)</text><text x="620" y="88">A</text><text x="576" y="144">B</text><text x="170" y="253">Schematy bez skali; nie są pomiarami pacjenta</text></g>
+<g fill="none" stroke="#394e60" stroke-width="2"><path d="M53 62V204H343"/><path d="M425 62V204H714"/></g>
+<g fill="none" stroke="#007777" stroke-width="4" stroke-linecap="round"><path d="M53 204C67 151 68 78 100 76C165 78 223 160 311 204"/><path d="M425 204C466 146 507 94 599 91H684"/></g>
+<path d="M425 204C466 145 510 142 563 136" fill="none" stroke="#8a3c18" stroke-width="4" stroke-dasharray="8 5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,5 @@
+id,fikcyjna_obserwacja,pytanie_do_pracowni,granica
+KR1,"Na wykresie przepływ–objętość początek wygląda na opóźniony.","Czy odnotowano problem początku manewru?","Sam kształt nie wyjaśnia przyczyny."
+KR2,"Na wykresie objętość–czas zapisywanie kończy się przy narastającej objętości.","Jak oceniono końcową część próby i osobno FVC oraz FEV₁?","Nie oceniaj obu parametrów przez przeniesienie jednego kryterium."
+KR3,"Krzywe pokrywają się, ale obie mają udokumentowany błąd techniczny.","Które parametry i manewry pracownia uznała za akceptowalne?","Powtarzalny błąd nie potwierdza jakości."
+KR4,"Wydruk zawiera trzy liczby bez wykresów i komentarza.","Czy są dostępne krzywe oraz oceny jakości obu parametrów?","Nie udawaj odczytu wykresów, których nie otrzymano."
