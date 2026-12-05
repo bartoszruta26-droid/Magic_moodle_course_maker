@@ -804,3 +804,29 @@ def test_export_rejects_empty_or_nonstr_activity_identity_before_writing(tmp_pat
             invalid_section = replace(section, activities=(replace(activity, **fields),))
             export_course_json(replace(course, sections=(invalid_section,)), destination)
         assert not destination.exists()
+
+
+def test_export_requires_text_activity_sources_without_replacing_manifest(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    course = _course(tmp_path / "course")
+    destination = tmp_path / "manifest.json"
+    baseline = b'{"previous":true}\n'
+    destination.write_bytes(baseline)
+    section = course.sections[0]
+    activity = section.activities[0]
+
+    for content in ({"page.md": None}, {"page.md": 42}, {"page.md": ["line"]},
+                    {7: "tekst"}, {" ": "tekst"}):
+        invalid = replace(section, activities=(replace(activity, content=content),))
+        with pytest.raises(ValueError, match=r"page\.md.*źródeł"):
+            export_course_json(replace(course, sections=(invalid,)), destination)
+        assert destination.read_bytes() == baseline
+        assert not list(tmp_path.glob(".manifest.json.*.tmp"))
+
+    for valid in ("", "Zażółć\r\n"):
+        only = replace(section, activities=(replace(activity, content={"page.md": valid}),))
+        export_course_json(replace(course, sections=(only,)), destination)
+        actual = json.loads(destination.read_bytes())["sections"][0]["activities"][0]
+        assert actual["content"] == {"page.md": valid}

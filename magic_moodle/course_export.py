@@ -105,6 +105,11 @@ def _require_export_content(activity: Activity) -> None:
 
 
 def _activity_manifest(activity: Activity) -> dict[str, Any]:
+    if not isinstance(activity.content, dict) or any(
+        not isinstance(ref, str) or not ref.strip() or not isinstance(text, str)
+        for ref, text in activity.content.items()
+    ):
+        raise ValueError(f"Aktywność {activity.ref!r}: nazwy źródeł i ich treść muszą być tekstem; nazwy nie mogą być puste.")
     _require_export_content(activity)
     return {
         "type": activity.kind,
