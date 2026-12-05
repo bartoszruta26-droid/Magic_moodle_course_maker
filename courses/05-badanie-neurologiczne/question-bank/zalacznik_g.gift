@@ -1,0 +1,11 @@
+::NEU_ZG_01::W fikcyjnej grupie 12 testów było dodatnich, 4 ujemne i 4 nierozstrzygające wśród 20 osób o potwierdzonym stanie. Jaki mianownik odpowiada czułości obliczanej wyłącznie w podzbiorze z rozstrzygającym testem i znanym odniesieniem? {
+=16.#12 dodatnich i 4 ujemne. W raporcie pokaż osobno 4 wyniki nierozstrzygające.
+~Dwadzieścia.#To mianownik wszystkich osób z potwierdzonym stanem, nie podzbioru rozstrzygniętego.
+~Dwanaście.#To liczba dodatnich, nie liczba wszystkich rozstrzygniętych przypadków ze stanem.
+}
+
+::NEU_ZG_02::U trzech osób test jest dodatni, lecz brakuje wyniku odniesienia. Co można o nich napisać na podstawie tych danych? {
+~To trzy wyniki fałszywie dodatnie.#Brak wyniku odniesienia nie oznacza braku stanu.
+=Test jest dodatni, a klasyfikacja względem standardu pozostaje nieznana.#Zapis nie rozstrzyga, czy test był trafny.
+~To trzy wyniki prawdziwie dodatnie.#Bez ustalenia stanu nie ma podstawy do takiej klasyfikacji.
+}
