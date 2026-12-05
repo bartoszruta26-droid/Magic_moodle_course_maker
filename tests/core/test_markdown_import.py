@@ -432,3 +432,22 @@ def test_numbered_topic_after_outline_boundary_cannot_attach_to_old_module(tmp_p
     with pytest.raises(MarkdownImportError, match=r"temat 1\.2 nie ma nadrzędnego modułu"):
         import_markdown_course(source, target)
     assert not target.exists()
+
+def test_import_and_json_keep_book_chapter_line_endings(tmp_path):
+    import json
+    from magic_moodle.course_export import to_course_json
+
+    source = _source_tree(tmp_path)
+    lesson_path = source.parent / "1_1_anatomia.md"
+    authored = "# Wstęp\r\n\r\nOpis.\r\n\r\n## Dalsza część\n\nZażółć.\r\n"
+    lesson_path.write_bytes(authored.encode("utf-8"))
+    target = tmp_path / "exact-chapters"
+    import_markdown_course(source, target)
+
+    section = load_course(target).sections[0]
+    activity = section.activities[0]
+    parts = [v["content_file"] for v in activity.resource["chapters"]]
+    disk = b"".join((section.path / activity.ref / name).read_bytes() for name in parts)
+    assert disk == authored.encode("utf-8")
+    exported = json.loads(to_course_json(load_course(target)))["sections"][0]["activities"][0]
+    assert "".join(exported["content"][name] for name in parts) == authored

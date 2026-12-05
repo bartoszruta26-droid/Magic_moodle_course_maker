@@ -14,12 +14,15 @@ class CourseLoadError(ValueError):
     """Błąd odczytu lub struktury danych kursu."""
 
 
-def _read_text(path: Path, *, max_bytes: int = 10 * 1024 * 1024) -> str:
+def _read_text(
+    path: Path, *, max_bytes: int = 10 * 1024 * 1024, preserve_line_endings: bool = False,
+) -> str:
     """Read bounded UTF-8 text to avoid unbounded local-file memory use."""
     try:
         if path.stat().st_size > max_bytes:
             raise CourseLoadError(f"{path}: plik przekracza limit {max_bytes} B.")
-        return path.read_text(encoding="utf-8")
+        with path.open(encoding="utf-8", newline="" if preserve_line_endings else None) as stream:
+            return stream.read()
     except (OSError, UnicodeError) as exc:
         raise CourseLoadError(f"Nie można odczytać {path}: {exc}") from exc
 
@@ -94,7 +97,7 @@ def _load_activity_resource(section_path: Path, kind: str, ref: str) -> tuple[di
                             )
                         path = _safe_path(target, chapter_file, str(config_path))
                         if path.is_file():
-                            content[chapter_file] = _read_text(path)
+                            content[chapter_file] = _read_text(path, preserve_line_endings=True)
             elif kind == "assignment":
                 markdown_file = resource.get("markdown_file")
                 if isinstance(markdown_file, str):

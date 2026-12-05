@@ -49,7 +49,8 @@ def _read_source(path: Path) -> str:
     try:
         if path.stat().st_size > MAX_SOURCE_BYTES:
             raise MarkdownImportError(f"Plik {path.name} przekracza limit 10 MiB.")
-        return path.read_text(encoding="utf-8")
+        with path.open(encoding="utf-8", newline="") as stream:
+            return stream.read()
     except (OSError, UnicodeError) as exc:
         raise MarkdownImportError(f"Nie można odczytać {path}: {exc}") from exc
 
@@ -392,7 +393,7 @@ def _rewrite_markdown_assets(
 
         rewritten = line
         newline = "\r\n" if rewritten.endswith("\r\n") else (
-            "\n" if rewritten.endswith("\n") else ""
+            rewritten[-1:] if rewritten.endswith(("\r", "\n")) else ""
         )
         body = rewritten[:-len(newline)] if newline else rewritten
         reference = _MARKDOWN_REFERENCE_RE.match(body)
@@ -517,7 +518,7 @@ def import_markdown_course(
                 rewritten_text = _rewrite_markdown_assets(
                     chapter_text, topic.source, chapters_path, asset_report, copied_assets
                 )
-                (chapters_path / chapter_name).write_text(rewritten_text, encoding="utf-8")
+                (chapters_path / chapter_name).write_bytes(rewritten_text.encode("utf-8"))
                 chapter_entries.append({
                     "title": chapter_title,
                     "subchapter": is_subchapter,
