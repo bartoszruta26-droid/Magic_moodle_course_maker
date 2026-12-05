@@ -269,6 +269,31 @@ W *Orientalium Ecclesiarum*, nr 5–6, podkreślono wartość dziedzictwa Wschod
 
 **Instrukcja dla prowadzącego:** każdej grupie wskaż ten sam odcinek łacińskiego tekstu, od kan. 39 do kan. 41, oraz nr 5–6 dekretu soborowego. Zespoły mają zaznaczyć adresata, działanie i warunek zastosowania. Grupa nie musi objaśniać całej gramatyki łacińskiej; porównuje dostępne parafrazy z numeracją i sprawdza, czy nie zmieniły sensu. Jeżeli w streszczeniu zniknął warunek lub wyjątek, zespół poprawia polskie zdanie zamiast zastępować źródło innym dokumentem. To ćwiczenie z lektury, nie ocena uprawnień konkretnej osoby.
 
+### 5.13. Katecheza o liturgii: teza doktrynalna, objaśnienie i decyzja
+
+Katecheta przygotowuje krótkie wprowadzenie dla grupy, która usłyszała dwie różne nazwy tej samej tradycji i pyta, czy inne formy liturgiczne oznaczają inną wiarę. Na zajęciach odróżniamy trzy zadania: objaśnić wspólne misterium, poprawnie przedstawić daną tradycję i wskazać, gdzie rozstrzyga się pytania o sprawowanie liturgii. Nie dzielimy odpowiedzialności według tego, kto ma najdłuższe doświadczenie w redagowaniu konspektów.
+
+W Katechizmie Kościoła Katolickiego, nr 1200–1201, rozróżniono jedność misterium paschalnego i zróżnicowanie form jego celebracji [17]. Nr 1203–1204 pozwalają omówić prawowitą różnorodność tradycji i kontekst kulturowy, a nr 1205–1206 przestrzegają przed myleniem tego, co należy wiernie zachować, z tym, co może podlegać rozwojowi i rozeznaniu. Ta lektura wyjaśnia sens różnorodności; nie daje osobie prowadzącej zajęcia kompetencji do zmiany obrzędu. *Sacrosanctum Concilium*, nr 4, wyraża szacunek dla prawowitych rytów, a nr 22 odróżnia kompetentną władzę kościelną od samodzielnych zmian w liturgii [18]. Gdy pytanie dotyczy praktyki w określonym Kościele *sui iuris*, wskaż zakres CCEO i zwróć się po właściwe źródło normy zamiast ogłaszać decyzję na podstawie konspektu.
+
+| Pytanie nad konspektem | Źródło i czynność redakcyjna | Czego materiał nie ustanawia |
+|---|---|---|
+| Jak wyjaśnić jedność i różnorodność? | KKK 1200–1201: zacznij od wspólnego misterium, dopiero potem opisz różnicę form. | Hierarchii między tradycjami ani dowolności łączenia ich elementów. |
+| Czy uproszczone objaśnienie zastępuje nazwę używaną przez wspólnotę? | Zapisz nazwę z wiarygodnego źródła danej wspólnoty i osobno dodaj parafrazę dydaktyczną. | Nowej urzędowej terminologii ani prawa do zmiany zatwierdzonego tekstu. |
+| Czy na podstawie lekcji można zmienić przebieg celebracji? | Oddziel ćwiczenie redakcyjne od decyzji liturgicznej; sprawdź kompetencje i właściwe księgi lub dokumenty. | Zezwolenia, dyspensy lub interpretacji rozstrzygającej konkretną sytuację. |
+
+#### 5.13.1. Próba redakcji na czterech krótkich zdaniach
+
+Korzystaj z [karty komentarza](assets/02_07_karta_komentarza_liturgicznego.csv), nie z rozstrzygnięć o rzeczywistych osobach lub wydarzeniach. Wariant tekstowy: przy każdym zdaniu zapisz „problem / poprawiona wersja / źródło i zakres”. Nie trzeba oglądać nagrania.
+
+| Zdanie w szkicu | Zmiana do wprowadzenia |
+|---|---|
+| L1. „Inna forma celebracji oznacza inną treść wiary”. | Rozdziel jedność misterium i różnorodność form: KKK 1200–1201. |
+| L2. „Do konspektu wpisano definicję autora; odtąd jest to obowiązująca nazwa”. | Wyraźnie oznacz definicję pomocniczą i uzgodnij nazwę ze źródłem dotyczącym danej tradycji. |
+| L3. „Możemy dowolnie zmienić tekst obrzędu, bo wyjaśnienie jest prostsze”. | Wyjaśnienie dla ucznia jest osobnym tekstem. Pytanie o rzeczywisty obrzęd skieruj do właściwej władzy kościelnej. |
+| L4. „Po jednym nagraniu wiemy, jak wygląda każda celebracja w tym Kościele”. | Nazwij miejsce, okazję i zakres materiału; nie uogólniaj filmu na wszystkie wspólnoty i księgi. |
+
+Przy sprawdzaniu odpowiedzi poproś o wskazanie zdania, które pozostaje własnym sformułowaniem autora, oraz numeru punktu, z którego korzysta. W tej części nie przypisano filmu: dwa dokumenty Stolicy Apostolskiej i tabela w pełni wystarczają do wykonania zadania. Materiał nie nadaje uprawnień i nie zastępuje właściwych decyzji.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -293,5 +318,9 @@ W *Orientalium Ecclesiarum*, nr 5–6, podkreślono wartość dziedzictwa Wschod
 14. Leon XIV. [Do uczestników Jubileuszu Kościołów Wschodnich](https://www.vatican.va/content/leo-xiv/pl/speeches/2025/may/documents/20250514-giubileo-chiese-orientali.html). Aula Pawła VI, 14 V 2025. Oficjalny tekst polski; odczyt 4 XII 2026.
 15. Vatican Media. [Ai partecipanti al Giubileo delle Chiese Orientali](https://www.vatican.va/content/leo-xiv/it/events/event.dir.html/content/vaticanevents/it/2025/5/14/giubileo-chiese-orientali.html). Karta wydarzenia, 14 V 2025. Interfejs włoski; odczyt strony wydawcy 4 XII 2026, odtwarzanie, napisy i ponowne użycie niezweryfikowane.
 16. Ioannes Paulus II. [Orientale lumen](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html). List apostolski, 2 V 1995, nr 5. Oficjalna wersja angielska; odczyt 4 XII 2026. Odwołanie historyczne, nie nowelizacja przywołanych kanonów.
+
+17. Kościół katolicki. [Catechism of the Catholic Church: Liturgical Diversity and the Unity of the Mystery](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2/liturgical_diversity_and_the_unity_of_the_mystery.index.html). Nr 1200–1206, oficjalny tekst EN, odczyt 5 XII 2026. Tezy katechetyczne przytoczono w polskiej parafrazie.
+18. Sobór Watykański II. [Sacrosanctum Concilium](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html). 4 XII 1963. Nr 4 i 22, oficjalny tekst EN, odczyt 5 XII 2026. Zasada kompetencji, nie indywidualne rozstrzygnięcie.
+
 
 Do dalszej redakcji: dalsze przykłady zmian CCEO oraz rozróżnienia prawa wspólnego i partykularnego, rozwinięcie scen duszpasterskich, recenzja banku pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.
