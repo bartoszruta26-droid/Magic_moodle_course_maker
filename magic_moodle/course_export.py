@@ -61,6 +61,21 @@ def _require_export_content(activity: Activity) -> None:
         ref = activity.resource["markdown_file"]
         if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
             raise ValueError(f"Zadanie {activity.ref!r}: brak zadeklarowanego pliku instrukcji.")
+    elif activity.kind == "glossary":
+        entries = activity.resource.get("entries")
+        if not isinstance(entries, list) or not entries:
+            raise ValueError(f"Słownik {activity.ref!r}: brak listy haseł.")
+        for index, entry in enumerate(entries, start=1):
+            if not isinstance(entry, dict) or any(
+                not isinstance(entry.get(key), str) or not entry[key].strip()
+                for key in ("term", "definition")
+            ):
+                raise ValueError(f"Słownik {activity.ref!r}: niepełne hasło nr {index}.")
+    elif activity.kind == "url":
+        url = (activity.resource.get("externalurl") or activity.resource.get("url")
+               or activity.config.get("externalurl") or activity.config.get("url"))
+        if not isinstance(url, str) or not url.strip():
+            raise ValueError(f"Odnośnik {activity.ref!r}: brak adresu.")
     elif activity.kind in {"page", "label"} and not activity.content:
         raise ValueError(f"Aktywność {activity.ref!r}: brak treści strony lub etykiety.")
     elif activity.kind == "file" and not activity.content:

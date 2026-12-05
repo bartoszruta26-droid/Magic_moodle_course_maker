@@ -358,3 +358,51 @@ def test_export_requires_declared_assignment_handout(tmp_path):
     assignment.write_text("instructions: Instrukcja w konfiguracji\n", encoding="utf-8")
     data = course_manifest(load_course(tmp_path))
     assert data["sections"][0]["activities"][0]["resource"]["instructions"] == "Instrukcja w konfiguracji"
+
+
+def test_export_rejects_incomplete_glossary_before_writing(tmp_path):
+    import pytest
+    import yaml
+
+    _course(tmp_path)
+    section = tmp_path / "sections" / "01"
+    (section / "section.yaml").write_text(
+        "id: s1\nname: Sekcja\nmodules:\n"
+        "  - type: glossary\n    ref: glossary\n    name: Słownik\n", encoding="utf-8")
+    folder = section / "glossary"
+    folder.mkdir()
+    config = folder / "glossary.yaml"
+    output = tmp_path / "out.json"
+    output.write_bytes(b"old")
+    valid = {"term": "Wąż", "definition": "Tekst autorski"}
+    for entries, message in (([], "brak listy haseł"),
+                             ([valid, {"term": "Ryba"}], "niepełne hasło nr 2")):
+        config.write_text(yaml.safe_dump({"glossary": {"entries": entries}}), encoding="utf-8")
+        with pytest.raises(ValueError, match=message):
+            export_course_json(load_course(tmp_path), output)
+        assert output.read_bytes() == b"old"
+    config.write_text(yaml.safe_dump({"glossary": {"entries": [valid]}}), encoding="utf-8")
+    exported = course_manifest(load_course(tmp_path))
+    assert exported["sections"][0]["activities"][0]["resource"]["entries"] == [valid]
+
+
+def test_export_requires_a_configured_url_without_connecting(tmp_path):
+    import pytest
+
+    _course(tmp_path)
+    section = tmp_path / "sections" / "01"
+    config = section / "section.yaml"
+    prefix = "id: s1\nname: Sekcja\nmodules:\n  - type: url\n    ref: link.yaml\n    name: Link\n"
+    config.write_text(prefix, encoding="utf-8")
+    output = tmp_path / "out" / "manifest.json"
+    with pytest.raises(ValueError, match="brak adresu"):
+        export_course_json(load_course(tmp_path), output)
+    assert not output.parent.exists()
+
+    config.write_text(prefix + "    externalurl: https://example.invalid/course\n", encoding="utf-8")
+    activity = course_manifest(load_course(tmp_path))["sections"][0]["activities"][0]
+    assert activity["config"]["externalurl"] == "https://example.invalid/course"
+    config.write_text(prefix, encoding="utf-8")
+    (section / "link.yaml").write_text("url: https://example.invalid/reference\n", encoding="utf-8")
+    activity = course_manifest(load_course(tmp_path))["sections"][0]["activities"][0]
+    assert activity["resource"]["url"] == "https://example.invalid/reference"
