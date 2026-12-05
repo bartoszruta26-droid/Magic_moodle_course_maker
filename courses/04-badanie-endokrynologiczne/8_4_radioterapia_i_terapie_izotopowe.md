@@ -1,6 +1,6 @@
 # 8.4. Radioterapia i terapie izotopowe
 
-> **Szkic dydaktyczny do recenzji klinicznej.** Pierwsza część dotyczy różnic między badaniem obrazowym, radiojodem i radioterapią z pól zewnętrznych. Punktem odniesienia jest zróżnicowany rak tarczycy u dorosłych. Materiał nie służy do kwalifikowania pacjenta, planowania ekspozycji, ustalania aktywności czy zmiany przygotowania. Nie należy przenosić zaleceń onkologicznych na łagodne choroby tarczycy ani na inne nowotwory.
+> **Szkic dydaktyczny do recenzji klinicznej.** Pierwsza część rozróżnia badanie obrazowe, radiojod i radioterapię z pól zewnętrznych w kontekście zróżnicowanego raka tarczycy u dorosłych. Odrębna część porównuje ten kontekst z łagodną nadczynnością. Materiał nie służy do kwalifikowania pacjenta, planowania ekspozycji, ustalania aktywności czy zmiany przygotowania. Nie należy przenosić zaleceń onkologicznych na łagodne choroby tarczycy ani na inne nowotwory.
 
 ## 1. Cele ćwiczenia
 
@@ -52,6 +52,21 @@ Materiał edukacyjny ATA dla pacjentów [4] pokazuje, dlaczego konsekwencje zale
 
 [Trzy pytania GIFT](question-bank/8_4.gift) sprawdzają rozpoznanie badania, zamiaru leczenia i granicy odpowiedzialności przy niepełnej dokumentacji. Wariant tekstowy: wyjaśnij, dlaczego opis rozmieszczenia znacznika nie dowodzi wykonania terapii, a wzmianka „rozważyć radiojod” nie przesądza o przygotowaniu. Jeśli w dokumentacji brakuje informacji o przeznaczeniu instrukcji, wskaż, kto powinien ją wyjaśnić. Odpowiedź: mów o badaniu, zamiarze lub braku potwierdzenia zgodnie ze źródłem; instrukcję wyjaśnia właściwy ośrodek.
 
+### 4.3. Radiojod przy nadczynności tarczycy: jak odczytać cel spoza onkologii
+
+W rozdziale pojawia się drugi kontekst: **łagodna nadczynność tarczycy u dorosłych**. Tutaj radiojod może być omawiany w celu kontroli nadmiernej czynności tarczycy, a nie w celu leczenia choroby nowotworowej. W dokumentach dotyczących zróżnicowanego raka tarczycy cele pooperacyjnego radiojodu są inne i opisano je w §2. Samo słowo „radiojod” nie rozstrzyga, który kontekst i cel dotyczą opisywanej osoby [1, 5–6].
+
+NICE NG145 rozróżnia sytuację dorosłych z chorobą Gravesa-Basedowa i dorosłych z nadczynnością związaną z guzkami [5]. Odczytujemy tę różnicę jako wskazówkę, by nie przenosić uzasadnienia z jednej grupy na drugą. W dokumentacji warto odnotować rozpoznanie **tylko wtedy, gdy je wpisano**, oraz oddzielnie: powód skierowania, etap rozmowy o metodzie i to, czego brakuje. Dolegliwości oczne zgłaszane przez osobę są informacją do przekazania właściwemu zespołowi; same nie potwierdzają orbitopatii. Wytyczne EUGOGO omawiają orbitopatię w chorobie Gravesa-Basedowa w odrębnym zakresie [7]. Nie wolno na ich podstawie kwalifikować pacjenta na podstawie tej karty albo sugerować mu zmiany leczenia.
+
+| Karta | Co widnieje w fikcyjnym dokumencie | Co wolno przekazać |
+|---|---|---|
+| N1 | „Graves-Basedow, konsultacja w sprawie radiojodu”; brak decyzji. | Podaj rozpoznanie z dokumentu i fakt skierowania na konsultację. Nie zapisuj wykonania ani wskazania onkologicznego. |
+| N2 | „Nadczynność guzkowa, rozważyć radiojod”; bez dalszego opisu. | Zapisz odnotowane rozpoznanie i etap rozważania. Nie przenoś uzasadnienia z przykładu o chorobie Gravesa-Basedowa. |
+| N3 | W przygotowaniu do konsultacji osoba wspomina o dolegliwościach ocznych; brak rozpoznania ocznego. | Opisz zgłoszoną dolegliwość i jej źródło. Nie wpisuj „orbitopatia potwierdzona” ani „radiojod uzgodniono”. |
+| N4 | Dokument potwierdza wykonanie leczenia; brak w nim ustaleń o kontroli. | Oddziel wykonanie od planu dalszego monitorowania. Poszukaj wypisu lub informacji o tym, kto i kiedy przekazuje dalszy plan. Nie wyznaczaj terminu samodzielnie. |
+
+**Ćwiczenie:** wykorzystaj [kartę porównania celów](materialy/8_4_karta_nadczynnosc_a_onkologia.csv) albo tabelę. Przy każdym wpisie podaj: „kontekst / cel, jeśli wpisany / potwierdzony etap / co trzeba wyjaśnić”. W N4 jedno zdanie ma opisywać zdarzenie już wykonane, drugie brak dokumentacji dalszego postępowania. Wytyczne angielskie i europejskie służą do lektury klinicznej; zasady kwalifikacji i kontroli w Polsce potwierdza uprawniony zespół. Nie odtwarzaj procedury i nie twórz instrukcji przygotowania.
+
 ## 5. Źródła i materiały
 
 1. Ringel MD, Sosa JA, Baloch Z, et al. [2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer](https://pubmed.ncbi.nlm.nih.gov/40844370/). Thyroid. 2025;35(8):841–985. doi:10.1177/10507256251363120. Wytyczne ATA (USA), rozdziały o pooperacyjnym radiojodzie i odrębnych celach leczenia; odczyt 5 XII 2026.
@@ -59,5 +74,9 @@ Materiał edukacyjny ATA dla pacjentów [4] pokazuje, dlaczego konsekwencje zale
 3. National Institute for Health and Care Excellence. [NG230: Evidence review L, external beam radiotherapy versus no external beam radiotherapy](https://www.nice.org.uk/guidance/ng230/evidence/l-external-beam-radiotherapy-versus-no-external-beam-radiotherapy-pdf-407307065368). NICE; 2022. Przegląd dowodów i uzasadnienie, nie dodatkowa formalna rekomendacja; odczyt 5 XII 2026.
 
 4. American Thyroid Association. [Radioactive Iodine](https://www.thyroid.org/radioactive-iodine/). Materiał informacyjny dla pacjentów, USA. Odczyt 5 XII 2026; materiał kontekstowy, nie instrukcja miejscowego ośrodka.
+
+5. National Institute for Health and Care Excellence. [Thyroid disease: assessment and management. NG145](https://www.nice.org.uk/guidance/ng145/chapter/recommendations). NICE; 2019, aktualizacja 2023; części dotyczące leczenia i monitorowania nadczynności. Wytyczne dla Anglii; dostęp 5 XII 2026.
+6. Kahaly GJ, Bartalena L, Hegedüs L, Leenhardt L, Poppe K, Pearce SH. [2018 European Thyroid Association Guideline for the Management of Graves' Hyperthyroidism](https://pubmed.ncbi.nlm.nih.gov/30283735/). Eur Thyroid J. 2018;7(4):167–186. doi:10.1159/000490384. Europejskie wytyczne poświęcone chorobie Gravesa-Basedowa, nie nadczynności o każdej etiologii; odczyt 5 XII 2026.
+7. Bartalena L, Kahaly GJ, Baldeschi L, et al. [The 2021 European Group on Graves' orbitopathy clinical practice guidelines for the medical management of Graves' orbitopathy](https://pubmed.ncbi.nlm.nih.gov/34297684/). Eur J Endocrinol. 2021;185(4):G43–G67. doi:10.1530/EJE-21-0479. Wytyczne europejskie; zakres odczytu: rola objawów ocznych jako odrębnego zagadnienia, bez stosowania schematu leczenia; dostęp 5 XII 2026.
 
 **Powiązane lekcje:** [5.6 Scyntygrafia i diagnostyka radioizotopowa](5_6_scyntygrafia_i_diagnostyka_radioizotopowa.md) i [8.3 Leczenie operacyjne](8_3_leczenie_operacyjne_w_endokrynologii.md). Nie dodano w tej wersji filmu ani materiału ilustrującego wykonanie procedury. Do niezależnej recenzji klinicznej i próbnego importu pytań na autoryzowanym Moodle.

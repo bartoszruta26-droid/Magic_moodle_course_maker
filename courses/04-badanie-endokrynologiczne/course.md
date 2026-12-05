@@ -1033,7 +1033,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 
 ### 8.4. Radioterapia i terapie izotopowe
 
-[Otwórz szkic 8.4: rozpoznanie celu i etapu terapii](8_4_radioterapia_i_terapie_izotopowe.md)
+[Otwórz szkic 8.4: rozpoznanie celu i etapu terapii](8_4_radioterapia_i_terapie_izotopowe.md) · [Karta porównania nadczynności i onkologii (CSV)](materialy/8_4_karta_nadczynnosc_a_onkologia.csv)
 
 - Leczenie radiojodem w chorobach tarczycy
 - Przygotowanie do terapii radiojodem
