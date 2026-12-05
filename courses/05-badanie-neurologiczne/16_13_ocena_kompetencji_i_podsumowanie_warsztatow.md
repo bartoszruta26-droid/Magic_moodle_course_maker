@@ -265,6 +265,8 @@ Skrócona wersja tekstowa jest użyteczna tylko wtedy, gdy nadal pozwala obserwo
 **Próba w parze bez logowania do systemu:** jedna osoba czyta obie wersje jako uczestnik, druga sprawdza zapis czasu udostępnienia, widoczność klucza i rodzaj zachowania możliwego do oceny. W [karcie wersji awaryjnej](materialy/16_13_karta_wersji_awaryjnej.csv) lub na papierze zanotuj wersje, treść i moment udostępniania, czytelność w kolejności tekstu oraz decyzję z powodem. Gdy karta podstawowa nie dotarła, nie dopisuj uczestnikowi brakującej odpowiedzi. Jeżeli nie da się potwierdzić równoważności, wynik tego elementu pozostaje nieporównywalny albo nieoceniony do czasu bezpiecznej, uzgodnionej próby. Zadanie nie ma danych pacjentów i nie zmienia zasad oceniania.
 
 
+**Samokontrola:** [bank GIFT 16.13](question-bank/16_13.gift) zawiera m.in. pytania o moment wydania karty i o różnicę między opisem a demonstracją. Plik jest roboczym materiałem dla prowadzącego, nie quizem uczestnika.
+
 ## 16.13.12. Materiały audiowizualne i źródła internetowe
 
 Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpowiedź metadanych potwierdziły tytuły i kanał, nie odtwarzanie ani napisy. Filmy są przykładami komunikacji z USA; nie stanowią protokołów leczenia ani źródeł zakresu zawodowego w Polsce. Dostępność i prawo do dalszego wykorzystania sprawdzamy przed powieleniem; tu tylko linkujemy. Polski opis zadania wraz z tekstem wydawcy lub alternatywą kursu pozwala zrealizować ćwiczenie bez odtwarzania.

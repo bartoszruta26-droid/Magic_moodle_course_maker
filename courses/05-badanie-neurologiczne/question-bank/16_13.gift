@@ -113,3 +113,15 @@
 ~Podać automatycznie kappa równą 1#Brak zdefiniowanego wyniku to nie doskonały wynik.
 ~Podać automatycznie kappa równą 0#Nie istnieje tu wyliczona wartość zero.
 }
+
+::NEURO_16_13_karta_awaryjna_faza::Wersja awaryjna pokazuje karty A i B razem, chociaż w wersji podstawowej B pojawia się po pierwszej odpowiedzi. Co zapisać? {
+~Warianty są równoważne, bo zawierają te same zdania.#Moment ujawnienia zmienia informację dostępną przed odpowiedzią.
+=Pierwsze odpowiedzi są nieporównywalne z powodu różnego momentu udostępnienia karty B.#Zapisz różnicę w warunkach zamiast punktować ją jako cechę uczestnika.
+~Każdemu z wariantu awaryjnego wpisać brak umiejętności.#Różnica w projekcie stacji nie stanowi dowodu o umiejętności.
+}
+
+::NEURO_16_13_karta_awaryjna_cel::Awaryjny wariant umożliwia słowne opisanie czynności, ale kryterium dotyczy jej demonstracji. Jaki wniosek jest prawidłowy? {
+=Opis może ocenić osobny efekt, lecz nie zastępuje obserwacji demonstracji.#Zachowaj cel, warunki i ograniczenie zamiast zmieniać kryterium w trakcie.
+~Opis potwierdza pełne wykonanie czynności.#Nie ma obserwacji wykonania.
+~Nieodbyta demonstracja dowodzi braku umiejętności.#Brak okazji nie jest wynikiem negatywnym.
+}
