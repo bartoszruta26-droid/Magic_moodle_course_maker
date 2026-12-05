@@ -1,0 +1,17 @@
+::ENDO_08_06_01::Osoba zgłasza obawę przed hipoglikemią podczas spaceru, bez opisu konkretnego epizodu. Co wiadomo? {
+=Obawa jest zgłoszoną barierą, nie potwierdzonym epizodem.#Można ją odnotować i przekazać bez diagnozowania.
+~Potwierdzono hipoglikemię podczas spaceru.#Nie podano danych potwierdzających zdarzenie.
+~Na tej podstawie należy zmienić leczenie.#Scena nie upoważnia do zmiany terapii.
+}
+
+::ENDO_08_06_02::W fikcyjnej karcie jednocześnie opisano wcześniejszy upadek i dobrą tolerancję spaceru. Co zapisać? {
+~Ryzyko upadku jest niskie, ponieważ spacer był dobrze tolerowany.#Tolerancja jednej czynności nie rozstrzyga ryzyka.
+=Obie informacje oddzielnie i brak aktualnej oceny ryzyka.#Każda obserwacja odpowiada na inne pytanie.
+~Upadku nie warto wpisywać, jeśli zainteresowany chce ćwiczyć.#Cel osoby nie unieważnia informacji o bezpieczeństwie.
+}
+
+::ENDO_08_06_03::Jest starszy plan pooperacyjny, ale brak bieżącego uzgodnienia powrotu do zajęć. Co można potwierdzić? {
+~Obowiązuje zgoda na zwiększenie intensywności.#Starszy dokument nie dowodzi aktualnej decyzji.
+~Zasadność samodzielnej zmiany planu.#Zakres ustala odpowiedzialny zespół.
+=Istnienie starszego planu i brak danych o aktualnej decyzji.#Zapisz datę i źródło, a pytanie skieruj do zespołu.
+}
