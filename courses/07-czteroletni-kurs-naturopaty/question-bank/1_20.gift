@@ -15,3 +15,15 @@
 ~Przyjąć, że uprawnienie wynika z samego wpisu w ZRK.#Rejestr opisuje kwalifikacje, nie potwierdza samodzielnie prawa do czynności.
 ~Wystarczy porównać okładki dokumentów.#Forma dokumentu nie wykazuje podstawy uprawnienia.
 }
+
+::NAT_01_20_04::Oferta podaje kod MED.14, ale odnośnik prowadzi do obwieszczenia o innej kwalifikacji sektorowej. Co zapisać? {
+=Oznaczenie i źródło nie wskazują tego samego opisu, a tożsamość kwalifikacji wymaga doprecyzowania.#Najpierw uzgodnij tytuł i oznaczenie, nie rozstrzygaj na podstawie podobnej nazwy.
+~Obwieszczenie jest drugim oznaczeniem MED.14.#W ćwiczeniu odniesiono się do różnych dokumentów.
+~Każdy dokument opiekuńczy oznacza tę samą kwalifikację.#Podobieństwo tematu nie jest dowodem tożsamości.
+}
+
+::NAT_01_20_05::Karta publicznego rejestru dokładnie opisuje kwalifikację, ale nie ma dokumentu osoby. Co można potwierdzić? {
+=Treść opisu kwalifikacji, bez potwierdzenia jej uzyskania przez konkretną osobę.#Opis ogólny i dowód osoby mają różny zakres.
+~Uzyskanie kwalifikacji przez dowolną osobę, która uczestniczyła w szkoleniu.#Brak wyniku walidacji i dokumentu.
+~Uprawnienie do każdej czynności związanej z nazwą kwalifikacji.#Do oceny czynności potrzeba odrębnej podstawy.
+}

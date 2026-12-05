@@ -48,7 +48,7 @@ Użyj [karty odczytu](media/1_20_karta_kwalifikacji.csv) lub przepisz kolumny �
 
 ### 4.1. Samokontrola: dwa odrębne pytania o dowód
 
-[Trzy pytania GIFT](question-bank/1_20.gift) sprawdzają rozpoznanie uczestnictwa, powiązania oferty z kartą ZRK oraz granicy wnioskowania o czynności klinicznej. Wariant tekstowy: dopisz do każdej sceny dwa krótkie zdania. Pierwsze zaczyna się od „Sprawdzony dokument potwierdza…”. Drugie od „Ten dokument nie rozstrzyga…”. W scenie Z3 wyjaśnij, dlaczego samo odnalezienie karty nie wystarcza do ustalenia roli wystawcy. Nie używaj nazwisk ani numerów dokumentów rzeczywistych osób.
+[Pięć pytań GIFT](question-bank/1_20.gift) sprawdzają uczestnictwo, odczyt karty ZRK, rozbieżność nazwy i źródła oraz granice wnioskowania o uprawnieniach. Wariant tekstowy: dopisz do każdej sceny dwa krótkie zdania. Pierwsze zaczyna się od „Sprawdzony dokument potwierdza…”. Drugie od „Ten dokument nie rozstrzyga…”. W scenie Z3 wyjaśnij, dlaczego samo odnalezienie karty nie wystarcza do ustalenia roli wystawcy. Nie używaj nazwisk ani numerów dokumentów rzeczywistych osób.
 
 ### 4.2. Dwie podobne nazwy, dwa różne dokumenty
 
