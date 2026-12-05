@@ -39,3 +39,15 @@
 =Nie oddziela działania konkretnej techniki od kontaktu z prowadzącym i innych cech programu.#Porównanie dotyczyło całego programu, nie tylko jednej techniki.
 ~Nie pozwala opisać żadnego wyniku dotyczącego pacjentów.#Można opisać zaobserwowane różnice z podaniem grupy i ograniczeń.
 }
+
+::ENDO_08_08_08::Raport badania nie opisuje pomiaru ani liczby zdarzeń niepożądanych. Co zapisać? {
+~Zero zdarzeń, ponieważ autorzy ich nie wymienili.#Brak raportu nie jest obserwowanym zerem.
+=Nie można ustalić liczby na podstawie raportu; sprawdzić protokół lub materiały uzupełniające.#Najpierw ustala się, jakie dane rzeczywiście zebrano i przedstawiono.
+~Interwencja z pewnością spowodowała szkodę.#Brak informacji nie stanowi dowodu związku przyczynowego.
+}
+
+::ENDO_08_08_09::U jednej spośród dwudziestu ocenionych osób odnotowano zdarzenie; do grupy przydzielono trzydzieści osób. Który zapis jest rzetelny? {
+=Jedna z dwudziestu ocenionych; podać oddzielnie dziesięć brakujących ocen.#Nieznane wyniki nie są automatycznie zerami.
+~Jedna z trzydziestu i dowód, że u reszty nic się nie stało.#Nie oceniono wszystkich osób.
+~Trzydzieści bez zdarzeń, ponieważ badanie nie było o bezpieczeństwie.#To zaprzecza podanej obserwacji.
+}

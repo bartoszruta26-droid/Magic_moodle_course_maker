@@ -60,6 +60,19 @@ Nie zmieniaj dawki ani godzin przyjmowania leków w oparciu o kartę szkoleniow�
 
 **Ćwiczenie:** w [karcie punktów końcowych](materialy/8_8_karta_punktow_koncowych.csv) przepisz każde uproszczenie tak, by podać mierzony wynik, badane osoby i jedno ograniczenie. W PK2 szukaj nazwy konkretnej skali, a w PK3 rozróżnij brak wykazanej różnicy od formalnego dowodu równoważności.
 
+### 2.3. Brak danych o szkodach nie oznacza zera zdarzeń
+
+**Cel:** sprawdzić, czy autorzy badania opisali, jak szukali zdarzeń niepożądanych i wśród ilu osób. Rozszerzenie CONSORT Harms [5] dotyczy raportowania badań randomizowanych. Wskazuje na potrzebę opisania metody zbierania danych, podania wyników według grup i wyraźnego zapisania zera, gdy zdarzeń nie zaobserwowano. To narzędzie do krytycznej lektury, nie lista warunków bezpiecznego stosowania preparatu.
+
+| Zapis w publikacji | Pytanie kontrolne | Ostrożna odpowiedź |
+|---|---|---|
+| „Zero zdarzeń” przy określonej definicji, czasie i liczbie osób objętych oceną | Czy znam jednostkę, zakres i sposoby zbierania informacji? | W tej grupie, w opisanym czasie i przy tej metodzie nie zaobserwowano zdarzeń danego typu. Nie wyklucza to rzadkich ani późniejszych szkód. |
+| Publikacja opisuje korzyści, ale nie wspomina o zbieraniu informacji o zdarzeniach | Czy w protokole lub uzupełnieniu jest opis zbierania danych? | Raport nie pozwala ustalić liczby zdarzeń. Nie podstawiamy zera. |
+| Jedna grupa była systematycznie pytana, druga mogła zgłaszać objawy spontanicznie | Czy szansa wykrycia zdarzenia była podobna? | Nie porównuj samych liczb tak, jakby sposób wykrywania był ten sam. |
+| Zapisano rezygnację części osób, ale nie podano powodów | Ile osób rzeczywiście oceniono i w jakim okresie? | Brak informacji nie potwierdza szkody, ale nie pozwala też uznać, że nie wystąpiła. |
+
+**Ćwiczenie:** wypełnij [kartę raportowania szkód](materialy/8_8_karta_raportowania_szkod.csv). W każdej fikcyjnej scenie nazwij liczbę osób rzeczywiście objętych oceną (lub jej brak), sposób zbierania informacji i okres. W RS3 nie używaj liczby wszystkich przydzielonych osób jako mianownika dla przypadku, w którym dane zebrano tylko od części. Zdarzenie po interwencji nie oznacza jeszcze, że interwencja była jego przyczyną. Nie wykorzystuj karty do decyzji o przyjmowaniu lub odstawianiu preparatów.
+
 ## 3. Warsztat: informacja, nie etykieta
 
 Otwórz [kartę suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyniku.csv). Sceny SI1–SI4 są fikcyjne. W każdej wskaż jedno potwierdzone zdanie, jedną niewiadomą i jedno pytanie potrzebne do dalszej oceny. Nie próbuj nazwać choroby z pojedynczego wyniku. W SI3 oddziel obiektywną niewiedzę o preparacie od założenia, że osoba celowo pominęła informację. W SI4 rozdziel obserwowane samopoczucie od dowodu, że metoda spowodowała zmianę.
@@ -77,4 +90,6 @@ Otwórz [kartę suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyni
 
 4. van Son J, Nyklíček I, Pop VJ, et al. The effects of a mindfulness-based intervention on emotional distress, quality of life, and HbA1c in outpatients with diabetes (DiaMind): a randomized controlled trial. Diabetes Care. 2013;36(4):823–830. [doi:10.2337/dc12-1477](https://doi.org/10.2337/dc12-1477).
 
-Dalsza rozbudowa: krytyczna lektura oceny szkód i niepełnego raportowania. Niezależna recenzja kliniczna i import do Moodle nie zostały wykonane.
+5. Junqueira DR, Zorzela L, Golder S, et al. CONSORT Harms 2022 statement, explanation, and elaboration: updated guideline for the reporting of harms in randomised trials. BMJ. 2023;381:e073725. [doi:10.1136/bmj-2022-073725](https://doi.org/10.1136/bmj-2022-073725).
+
+Dalsza rozbudowa: przykład oceny przenoszalności wyników oraz okresu obserwacji. Niezależna recenzja kliniczna i import do Moodle nie zostały wykonane.
