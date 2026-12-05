@@ -1,0 +1,17 @@
+::PULMO_03_06_01::W opisie zarejestrowano dłuższy dźwięk o charakterze muzycznym, lecz hałas uniemożliwił określenie fazy oddechu. Jak go zapisać? {
+~Na pewno dźwięk wydechowy.#Faza nie wynika z samego charakteru dźwięku.
+=Z podaną cechą dźwięku i zaznaczoną nieustaloną fazą.#Opis zachowuje obserwację bez uzupełniania luki domysłem.
+~Jako prawidłowy szmer bez dźwięków dodatkowych.#Brak wiedzy o fazie nie unieważnia stwierdzonego dźwięku.
+}
+
+::PULMO_03_06_02::W dwóch okolicach nie opisano dźwięków dodatkowych. Trzeciej nie oceniono, bo ćwiczenie przerwano. Co wynika z zapisu? {
+=Brak takich dźwięków zapisano tylko dla ocenionego zakresu, a trzecia okolica pozostaje nieoceniona.#Nie przenoś wyniku na obszar niewłączony do obserwacji.
+~Potwierdzono brak dźwięków dodatkowych także w trzeciej okolicy.#Nieocenione nie znaczy prawidłowe.
+~W trzeciej okolicy na pewno wystąpiło odchylenie.#Przerwanie nie potwierdza wyniku dodatniego.
+}
+
+::PULMO_03_06_03::Po wcześniejszym zapisie bez dźwięków dodatkowych w symulacji pojawia się istotne nowe pogorszenie. Co słusznie przekazać? {
+~Poprzedni zapis wystarcza do wykluczenia nowego problemu.#Wpis dotyczy wcześniejszego momentu.
+=Nową zmianę oraz czas jej zauważenia; wcześniejszy zapis zachować w jego kontekście.#Dalsze działanie w scenie wynika z aktualnego stanu i ustalonej ścieżki pomocy.
+~Pogorszenie najpierw zastąpić rozpoznaniem z opisu dźwięku.#Opis i pilność można przekazać bez przypisywania przyczyny.
+}

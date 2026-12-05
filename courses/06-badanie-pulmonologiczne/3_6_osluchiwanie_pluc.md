@@ -42,6 +42,10 @@ flowchart TD
 
 Uzupełnij [kartę zapisu w CSV](materialy/3_6_karta_opisu_osluchiwania.csv) albo zapisz na papierze: **gdzie / w jakich warunkach / co opisano / czego nie ustalono**. Przy S2 wyjaśnij różnicę między „faza nieznana” a „dźwięku w wydechu nie było”. Przy S4 oddziel wcześniejszą obserwację od nowej informacji. Nie odtwarzaj objawów ani głębokiego oddychania na innej osobie.
 
+### 3.1. Samokontrola
+
+[Trzy pytania GIFT](question-bank/3_6.gift) to materiał roboczy dla prowadzącego, nie opublikowany quiz. Wariant tekstowy: uzasadnij, dlaczego w S2 nie wolno dopisać fazy, w S3 nie wolno rozszerzyć odczytu, a w S4 poprzedni wpis nie zastępuje reakcji na nową informację.
+
 ## 4. Materiały audiowizualne i źródła internetowe
 
 Wersja bez odtwarzacza: cztery sceny i tabela powyżej to równoważny materiał do ćwiczenia opisu. [Tabela 1 ERS](https://publications.ersnet.org/ers-lookup/tab-link/TB1/528898) jest oficjalnym zestawieniem kategoryzacji materiału referencyjnego, nie nagraniem. Zestaw różny stopień zgodności klasyfikacji w dwóch wierszach, nie wykorzystuj kolumny z rozpoznaniem jako klucza do dźwięku. Nie potwierdzono odtwarzania żadnego nagrania, napisów ani praw do ponownego użycia; plików audio nie kopiowano.

@@ -156,6 +156,7 @@
 - Granice płuc i ruchomość dolnych granic
 - Ograniczenia i błędy badania
 ### 3.6. Osłuchiwanie płuc
+[Otwórz szkic 3.6: odczyt szmerów i granice wnioskowania](3_6_osluchiwanie_pluc.md) · [Karta opisu (CSV)](materialy/3_6_karta_opisu_osluchiwania.csv) · [3 pytania GIFT](question-bank/3_6.gift)
 - Systematyczne osłuchiwanie pól płucnych
 - Szmer pęcherzykowy i jego osłabienie
 - Świsty, furczenia, trzeszczenia i tarcie opłucnowe
