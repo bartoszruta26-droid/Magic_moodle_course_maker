@@ -139,6 +139,21 @@ Sprostowanie nieuczciwego opisu nie wymaga udawania zgody we wszystkim. I odwrot
 
 Uzupełnij [kartę dialogu (CSV)](assets/02_08_karta_dialogu_ekumenicznego.csv). Zapisz osobno tezę Jana Pawła II, opis stanowiska w fikcyjnej scenie, ewentualny wspólny punkt i różnicę. Jeśli stanowiska nie uda się przypisać, oznacz je jako niepotwierdzone. Nie przypisuj hipotetycznych poglądów prawdziwej wspólnocie ani uczestnikom kursu.
 
+### 2.8. Praca i jej podmiot: jak czytać Laborem exercens
+
+W nr 6 encykliki *Laborem exercens*¹⁰ Jan Paweł II odróżnia przedmiotowy wymiar pracy, czyli m.in. rodzaj czynności i to, czemu służy, od wymiaru podmiotowego, którego centrum jest wykonująca ją osoba. Różne zadania można oceniać pod względem wymaganych umiejętności, użyteczności lub jakości. Nie wynika z tego, że łatwiejsze lub mniej widoczne zadanie wskazuje na mniejszą wartość człowieka.
+
+W ćwiczeniu zastosuj dwie odrębne oceny. Najpierw nazwij wynik pracy i kryterium potrzebne do jego oceny. Następnie zapytaj, czy opis organizacji uwzględnia głos, rolę i godność osoby. Nie wnioskuj z tego punktu encykliki o kwalifikacji prawnej zatrudnienia, stawce ani obowiązkach konkretnej organizacji. Jest to warsztat lektury tekstu społecznego Kościoła, nie interpretacja prawa pracy.
+
+| Karta | Fikcyjna sytuacja | Zadanie |
+| --- | --- | --- |
+| PR1 | Opis warsztatu wymienia głośne wystąpienie, ale pomija osoby przygotowujące salę. | Odróżnij widoczność zadania od wartości wykonującej je osoby. |
+| PR2 | Zespół trafnie wskazuje błędy w materiale, a na tej podstawie nazywa autora „bezwartościowym”. | Zapisz konkretną ocenę wytworu, usuwając osąd osoby. |
+| PR3 | Nowe narzędzie skraca czas przygotowania, ale nikt nie pyta zespołu o zgłoszone trudności organizacyjne. | Opisz korzyść techniczną oddzielnie od pytania o warunki pracy i udział osób. |
+| PR4 | Prezentacja przypisuje normę rozliczania godzin nr 6 encykliki. | Wskaż granicę źródła: podmiotowość i etyczna orientacja pracy, a nie formularz rozliczeń. |
+
+Uzupełnij [kartę podmiotu pracy (CSV)](assets/02_08_karta_podmiotu_pracy.csv). Dla wybranej sceny zapisz dwa oddzielne zdania: **„Co można ocenić w wykonanym zadaniu?”** i **„Czego ocena zadania nie mówi o osobie?”**. Następnie wskaż, które zdanie parafrazuje źródło, a które jest propozycją organizacyjną grupy. To przejście do późniejszego rozdziału o nauce społecznej, nie zastąpienie jego źródeł.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -152,7 +167,7 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 
 ### 3.1. Samokontrola lektury
 
-[Czternaście pytań GIFT](question-bank/02_08.gift) pozwala sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
+[Szesnaście pytań GIFT](question-bank/02_08.gift) pozwala sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
 
 ## 4. Materiały audiowizualne i źródła internetowe
 
@@ -167,3 +182,4 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 7. Jan Paweł II. [Novo millennio ineunte](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html). List apostolski. 6 I 2001; nr 50. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 8. Jan Paweł II. [Familiaris consortio](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html). Adhortacja apostolska. 22 XI 1981; nr 39. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 9. Jan Paweł II. [Ut unum sint](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25051995_ut-unum-sint.html). Encyklika. 25 V 1995; nr 28–29. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
+10. Jan Paweł II. [Laborem exercens](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html). Encyklika. 14 IX 1981; nr 6. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
