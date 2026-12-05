@@ -39,3 +39,9 @@
 =Nie. Trzeba sprawdzić porozumienie oraz zakres roli i potrzebne przygotowanie.#Zgoda na pomoc nie znosi granic roli i wymagań bezpieczeństwa.
 ~Tak, jeżeli wolontariusz już przebywa na miejscu.#Obecność na miejscu nie nadaje dodatkowych kwalifikacji.
 }
+
+::NAT_01_15_08::Osoba rozumie, kto ma się skontaktować, ale nie przyjmuje zaproponowanej godziny. Co odnotować w ćwiczeniu? {
+=Odrębnie odnotować zrozumienie, brak akceptacji godziny i tylko taki następny krok, jaki rzeczywiście uzgodniono.#Zrozumienie oferty nie oznacza zgody na wszystkie jej warunki.
+~Zaznaczyć niezrozumienie, ponieważ osoba nie wybrała zaproponowanej godziny.#Można trafnie zrozumieć informację, a mimo to wybrać inne rozwiązanie.
+~Zaznaczyć przyjęcie terminu, ponieważ osoba poprawnie go powtórzyła.#Powtórzenie propozycji nie jest jej akceptacją.
+}

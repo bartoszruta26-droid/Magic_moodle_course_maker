@@ -1,0 +1,5 @@
+"id","scena_fikcyjna","co_sprawdzic","slad"
+"UO1","Osoba mówi tak i oczekuje ustalonej wizyty.","Poproś o opis następnego kroku po wyjaśnieniu różnicy.","Odbiorca sprawdzi termin; wizyty nie potwierdzono."
+"UO2","Osoba zna plan, lecz ustalony telefon nie jest dla niej dostępny.","Zapytaj o akceptowany kanał i sprawdź jego dostępność.","Zrozumienie potwierdzone; kanał do uzgodnienia."
+"UO3","Osoba rozumie ofertę i odmawia zaproponowanej godziny.","Nie traktuj odmowy jako niezrozumienia.","Godziny nie przyjęto; dopisz tylko potwierdzony dalszy krok."
+"UO4","Bliski potwierdza plan w imieniu osoby bez jej odpowiedzi.","Zwróć się do osoby i zapytaj, czy chce wsparcia w rozmowie.","Wypowiedź bliskiego nie potwierdza wyboru osoby."

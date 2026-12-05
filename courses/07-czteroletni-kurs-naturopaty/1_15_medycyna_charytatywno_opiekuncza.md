@@ -87,6 +87,18 @@ W polskiej ustawie o działalności pożytku publicznego i o wolontariacie art. 
 
 **Ćwiczenie:** w [karcie zakresu wolontariatu](media/1_15_karta_zakresu_wolontariatu.csv) wskaż, co pozostaje w zakresie, kto podejmuje decyzję o zmianie i jakie pytanie pozostaje otwarte. Uczestnik nie ocenia sytuacji klinicznej ani nie przejmuje czynności medycznych. Do ćwiczenia wystarczą fikcyjne opisy; nie kopiuj umów ani danych osób wspieranych.
 
+## 1.15.8. Sprawdź, czy kolejny krok jest dla osoby jasny i możliwy
+
+Odprawa między członkami zespołu (§1.15.6.1) nie zastępuje rozmowy z osobą wspieraną. Po wyjaśnieniu jednego kroku poproś zainteresowaną osobę, aby opowiedziała, co teraz nastąpi. To sprawdzian jasności wyjaśnienia, nie pamięci ani posłuszeństwa. AHRQ opisuje tę metodę (teach-back) w podstawowej opiece zdrowotnej [7]; poniżej służy wyłącznie do uzgodnień organizacyjnych, bez sprawdzania wiedzy medycznej i bez oceny prawnej zdolności do podejmowania decyzji.
+
+| Sygnał w rozmowie | Odpowiedź uczestnika warsztatu | Ślad po rozmowie |
+| --- | --- | --- |
+| Osoba potwierdza „tak”, ale sądzi, że termin jest już ustalony. | Powiedz inaczej: koordynatorka dopiero sprawdzi termin. Zapytaj, czego osoba oczekuje po tej rozmowie. | Zapytanie o termin; brak potwierdzenia wizyty. |
+| Osoba trafnie opisuje krok, ale nie może skorzystać z proponowanego kanału. | Zapytaj o dostępny kanał. Sprawdź, czy organizacja może go obsłużyć, zamiast wpisywać go jako uzgodniony z automatu. | Plan zrozumiały; wykonanie poprzednim kanałem niedostępne. |
+| Osoba rozumie ofertę, ale wybiera inny termin albo nie chce dalszego kontaktu. | Rozróżnij wybór od niezrozumienia. Nie ponawiaj pytania w celu wymuszenia zgody. Ustal ewentualny dalszy krok tylko wtedy, gdy jest potrzebny i przyjęty. | Rozumienie i wybór opisane oddzielnie. |
+
+**Ćwiczenie:** [karta uzgodnienia z osobą](media/1_15_karta_uzgodnienia_z_osoba.csv), sceny UO1–UO4. Osoba ćwicząca zapisuje osobno: *co wyjaśniłam*, *co osoba opisała własnymi słowami* oraz *na jaki krok się umówiliśmy*. Przykład pytania: „Chcę sprawdzić, czy dobrze to wyjaśniłam. Czego może się Pani spodziewać i kto pierwszy się odezwie?”. Gdy nie uzgodniono działania, zostaw je otwarte zamiast dopisywać zgodę.
+
 [Pytania sprawdzające GIFT](question-bank/1_15.gift).
 
 ## Piśmiennictwo (Vancouver)
@@ -99,5 +111,7 @@ W polskiej ustawie o działalności pożytku publicznego i o wolontariacie art. 
 5. World Health Organization. Continuity and coordination of care: a practice brief to support implementation of the WHO Framework on integrated people-centred health services. Geneva: WHO; 2018 [Internet; cyt. 4 gru 2026]. [WHO, praktyka 5, s. 36–37](https://www.who.int/publications/i/item/9789241514033).
 
 6. Ustawa z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie. Dz.U. 2025 poz. 1338, art. 43, 44 ust. 1 i 45 ust. 1. [Tekst jednolity](https://eli.gov.pl/eli/DU/2025/1338/ogl); [późniejsza nowelizacja Dz.U. 2026 poz. 1040](https://eli.gov.pl/eli/DU/2026/1040/ogl), sprawdzono 5 XII 2026.
+
+7. Brach C, red. AHRQ Health Literacy Universal Precautions Toolkit. 3rd ed. Rockville (MD): Agency for Healthcare Research and Quality; 2024. [Narzędzie 5: Use the Teach-Back Method](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), sprawdzono 5 XII 2026.
 
 > Do wykonania: niezależna weryfikacja dydaktyczna i kliniczna, próba przeglądu protokołu w symulacji zespołu oraz próba importu w Moodle.
