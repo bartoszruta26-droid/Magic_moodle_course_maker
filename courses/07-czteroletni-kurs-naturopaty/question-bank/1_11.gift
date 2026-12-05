@@ -63,3 +63,15 @@
 ~Potwierdzoną przyczynę wybudzeń.#Nie ustalono związku przyczynowego.
 ~Nie było wybudzeń, skoro brakuje zapisu instrumentalnego.#Brak pomiaru nie unieważnia relacji.
 }
+
+::NAT_01_11_12::Czego nie można ustalić z ostrzeżenia IMGW dla powiatu? {
+~Okresu ważności komunikatu.#To pole opisuje zakres czasowy ostrzeżenia.
+=Temperatury w konkretnej sypialni.#Komunikat regionalny nie jest pomiarem we wnętrzu.
+~Obszaru objętego komunikatem.#Obszar można sprawdzić w oficjalnym serwisie.
+}
+
+::NAT_01_11_13::Jak zinterpretować odczyty z dwóch różnych pokoi wykonane o różnych porach? {
+=Zapisać oba z miejscem i porą bez wnioskowania o trendzie dla jednego pokoju.#Zmieniły się zarówno miejsce obserwacji, jak i czas.
+~Uznać wyższy odczyt za dowód wzrostu temperatury w każdym pokoju.#Nie było powtarzanych pomiarów w każdym pomieszczeniu.
+~Pominąć oba, bo odmienne odczyty się wykluczają.#Mogą być poprawnymi obserwacjami różnych miejsc i pór.
+}

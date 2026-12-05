@@ -1,0 +1,5 @@
+id,ostrzezenie_obszarowe,obserwacja_w_mieszkaniu,dostepnosc_pomocy,przykladowy_wniosek
+UP1,Ostrzeżenie aktywne dla powiatu,Nie odczytano temperatury w mieszkaniu,Plan kontaktu nieustalony,Ostrzeżenie nie dostarcza odczytu z pokoju
+UP2,Wygasło o 20:00,O 22:00 sypialnia 29°C; o 15:00 salon 27°C,Sąsiad może pomóc; brak ustaleń,Odczyty z różnych pomieszczeń nie pokazują trendu w sypialni
+UP3,Aktywne do wieczora,Po zmroku na zewnątrz cieplej niż w pokoju,Kontakt telefoniczny potwierdzony,Zmierzch sam nie uzasadnia wietrzenia
+UP4,Brak potwierdzonego aktualnego komunikatu,Na słońcu przy szybie zanotowano 31°C,Kontakt zaplanowany; jeszcze bez potwierdzenia,Sprawdź miejsce pomiaru i oddziel plan od wykonanego kontaktu

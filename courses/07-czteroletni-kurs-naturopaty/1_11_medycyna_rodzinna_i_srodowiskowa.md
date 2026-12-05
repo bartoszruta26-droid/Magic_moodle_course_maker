@@ -879,6 +879,29 @@ Jakie objawy wskazują na stan alarmowy?
 
 Nie podawaj płynów osobie z zaburzeniami świadomości.
 
+### 1.11.20.A. Ostrzeżenie dla powiatu a warunki w mieszkaniu
+
+**Cel.** Po ćwiczeniu uczestnik potrafi oddzielić prognozę dla obszaru, odczyt wewnątrz budynku i informację o dostępności pomocy. W przekazaniu sprawy wskazuje, które dane są aktualne, które są jedynie relacją i czego jeszcze nie wiadomo.
+
+Mapa IMGW-PIB pomaga ustalić, czy ostrzeżenie dotyczy danego powiatu, kiedy zaczyna obowiązywać i kiedy zostało zmienione [1]. Nie mierzy temperatury w mieszkaniu. Wygaszenie ostrzeżenia nie oznacza, że dany pokój już się ochłodził. Z kolei jednorazowy odczyt z pokoju nie informuje, jak gorąco było wcześniej ani jakie warunki są w pozostałych pomieszczeniach. Zapis „brak danych” nie oznacza „chłodno”.
+
+| Źródło | Co wpisujemy | Czego nie wnioskujemy |
+|---|---|---|
+| Aktualne ostrzeżenie IMGW-PIB | Powiat, okres ważności i czas sprawdzenia | Temperatury przy konkretnej osobie |
+| Odczyt w pokoju | Pomieszczenie, pora i sposób odczytu; czy termometr nie stał bezpośrednio na słońcu | Przebiegu całej doby z jednej obserwacji |
+| Zgłoszenie mieszkańca | Co osoba zauważyła, kiedy i gdzie | Przyczyny dolegliwości na podstawie samego opisu |
+| Zapowiedź pomocy | Kto potwierdził kontakt i na którą porę | Że odnotowany kontakt już się odbył |
+
+**Warsztat.** W [karcie porównawczej CSV](media/1_11_karta_porownania_upalu.csv) każdy wiersz opisuje sytuację fikcyjną. Zasłoń kolumnę z przykładowym wnioskiem. Dla każdej sytuacji przygotuj krótkie przekazanie: „wiemy”, „nie wiemy”, „sprawdzamy jako następne”. Przykład UP2: „Ostrzeżenie wygasło o 20:00. O 22:00 termometr w sypialni nadal wskazuje wyższą temperaturę niż odczyt popołudniowy w innym pokoju. Nie znamy przebiegu zmian w sypialni. Sprawdzimy, czy jest dostępne chłodniejsze pomieszczenie i czy uzgodniony kontakt się odbył”. Nie porównuj odczytów z różnych miejsc tak, jakby tworzyły szereg z jednego czujnika.
+
+W zaleceniu WHO o korzystaniu z chłodniejszego powietrza nocą warunkiem jest to, że na zewnątrz jest chłodniej niż w środku [2]. Sam zmierzch tego nie dowodzi. W ćwiczeniu nie zakładaj też, że otwarcie okna jest zawsze wykonalne i bezpieczne. WHO/Europe uwzględnia potrzebę kontaktu z osobami narażonymi, zwłaszcza spędzającymi dużo czasu samotnie [3]. Dlatego „ktoś może zajrzeć” zapisz jako propozycję: dopiero zgoda, ustalona pora oraz potwierdzenie po kontakcie pomagają sprawdzić, czy wsparcie dotarło.
+
+**Granica zastosowania.** Narzędzie służy do porządkowania obserwacji, a nie do rozpoznawania przyczyny objawów. W sytuacji nagłej nie czekaj na następny pomiar ani aktualizację mapy. Ćwiczenie nie ustala uniwersalnej normy temperatury ani indywidualnych zaleceń co do leków i płynów. Wartości w fikcyjnych przykładach nie są progami klinicznymi.
+
+1. Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy. IMGW-PIB unowocześnił system map z ostrzeżeniami meteorologicznymi i hydrologicznymi dla Polski [Internet]. [cyt. 5 grudnia 2026]. Dostępne w: https://imgw.pl/imgw-pib-unowoczesnil-system-map-z-ostrzezeniami-meteorologicznymi-i-hydrologicznymi-dla-polski/
+2. World Health Organization. Heat and health [Internet]. [cyt. 5 grudnia 2026]. Dostępne w: https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health
+3. WHO Regional Office for Europe. #KeepCool in the heat [Internet]. 8 czerwca 2026 [cyt. 5 grudnia 2026]. Dostępne w: https://www.who.int/europe/news-room/fact-sheets/item/keepcool-in-the-heat
+
 ## 1.11.21. Bezpieczeństwo chemiczne
 
 ### Pogłębienie kliniczne — Toksykologia domowa
