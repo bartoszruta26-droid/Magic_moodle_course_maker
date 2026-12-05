@@ -811,6 +811,24 @@ Jak odróżnić barierę finansową od braku wiedzy?
 
 Nie zalecaj ogrzewania urządzeniami nieprzeznaczonymi do tego celu.
 
+### 1.11.19.A. Co naprawdę pokazuje niski rachunek?
+
+Niski rachunek nie rozstrzyga, czy gospodarstwo może zaspokoić swoje potrzeby energetyczne. Może wynikać z dobrej efektywności, krótszego okresu rozliczeniowego albo ograniczania korzystania z ogrzewania ze względów finansowych. Sam koszt nie mówi też, jaka część energii służyła ogrzewaniu i czy rachunek obejmuje wszystkie paliwa.
+
+Komisja Europejska w zaleceniu 2023/2407 opisuje współwystępowanie czynników związanych z dochodem, kosztami i charakterystyką energetyczną budynku [1]. Unijne centrum EPAH wskazuje, że niskie wydatki albo małe wykorzystanie ogrzewania wymagają interpretacji z innymi danymi, m.in. o mieszkaniu i odczuwanym komforcie [2]. Są to ramy obserwacji zjawiska, nie test kliniczny ani kryterium prawa konkretnej osoby do świadczenia.
+
+| Karta | Zapis fikcyjny | Wniosek w granicach danych |
+| --- | --- | --- |
+| EN1 | Dwa rachunki mają tę samą kwotę, ale jeden obejmuje miesiąc, drugi trzy miesiące. | Samych kwot nie porównuj bez ustalenia okresu i zakresu kosztów. |
+| EN2 | Rozliczenie jest niskie; domownicy mówią, że nie mogą pozwolić sobie na ogrzewanie używanych pokoi. | Oznacz rozbieżność między kwotą a relacją o barierze. Nie traktuj jej jako dowodu prawidłowych warunków. |
+| EN3 | Osoba mieszka w dobrze izolowanym lokalu i zgłasza zadowalające warunki przy niskim koszcie. | Niska kwota może być zgodna z relacją o komforcie. Nie przypisuj automatycznie problemu. |
+| EN4 | W notatce jest rachunek za prąd, ale ogrzewanie rozliczane jest osobno i danych nie ma. | Nazwij brakujące źródło; nie wpisuj zera ani pełnego kosztu ogrzewania. |
+
+Uzupełnij [kartę kontekstu kosztów (CSV)](media/1_11_karta_kontekstu_energii.csv). Zapisz okres, rodzaj wydatku, źródło informacji i brak. Zaproponuj jedno neutralne pytanie o warunki w miejscu zamieszkania. W ćwiczeniu nie zbieraj prawdziwych rachunków ani danych adresowych. Nie rozstrzygaj uprawnień, rozpoznań ani sposobu przerabiania urządzeń.
+
+1. Komisja Europejska. [Zalecenie (UE) 2023/2407 w sprawie ubóstwa energetycznego](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A32023H2407). 20 paź 2023. EUR-Lex, PL; odczyt 5 gru 2026.
+2. Energy Poverty Advisory Hub. [Energy poverty indicators dashboard](https://energy-poverty.ec.europa.eu/epah-indicators). Wskaźniki niskich wydatków i zużycia ogrzewania, EN; odczyt 5 gru 2026.
+
 ## 1.11.20. Ekspozycja na upał
 
 ### Pogłębienie kliniczne — Termoregulacja podczas upału

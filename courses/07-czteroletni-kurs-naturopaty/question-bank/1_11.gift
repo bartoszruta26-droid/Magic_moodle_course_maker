@@ -39,3 +39,15 @@
 ~Oznaczyć cały tydzień jako pokryty planem.#Ustalenie dotyczy tylko podanego terminu.
 ~Dopisać numer instytucji jako potwierdzone zastępstwo.#Możliwość kontaktu nie jest potwierdzeniem usługi.
 }
+
+::NAT_01_11_08::Czy niski rachunek sam potwierdza zaspokojenie potrzeb związanych z ogrzewaniem? {
+~Tak, jeśli rachunek został opłacony.#Termin zapłaty nie opisuje warunków mieszkaniowych.
+=Nie. Trzeba uwzględnić zakres rachunku i inne dane, w tym zgłaszane warunki.#Ta sama kwota może odpowiadać różnym sytuacjom.
+~Tak, chyba że poprzedni rachunek był wysoki.#Porównanie kwot nie zastępuje zrozumienia warunków.
+}
+
+::NAT_01_11_09::Jak zapisać koszt ogrzewania, jeśli przedstawiono tylko rachunek za prąd, a ogrzewanie rozliczane jest osobno? {
+=Oznaczyć brak danych o kosztach ogrzewania i oddzielnie wskazać znany rachunek.#Osobne rozliczenie wymaga osobnego źródła.
+~Wpisać zero w rubryce kosztu ogrzewania.#Brak danych nie jest zerem.
+~Użyć kwoty za prąd jako pełnego kosztu ogrzewania.#Zakresy nie są tożsame.
+}
