@@ -27,3 +27,9 @@
 ~Nie odnotowuj braku oznaczenia serii, bo liczby wystarczą.#Bez przypisania nie wiadomo, w jakim kierunku liczona jest zmiana.
 ~Nie pytaj pracowni o pochodzenie zestawów.#Wyjaśnienie źródła jest właściwym następnym krokiem.
 }
+
+::PUL_04_03_06::U dorosłego FEV₁ wzrosło o 15% i 180 ml, a FVC o 8% i 240 ml. Jak porównać wynik z kryterium z tabeli GINA? {
+=Sprawdzić oba warunki dla jednego parametru; w tej scenie żaden nie spełnia obu.#Tak. Nie wolno łączyć 15% z FEV₁ i 240 ml z FVC.
+~Zestawić wyższy procent z większą objętością niezależnie od parametru.#Tak powstałby pozornie dodatni wynik z dwóch odmiennych pomiarów.
+~Przyjąć, że dowolny wzrost bezwzględny sam rozstrzyga.#Wymienione kryterium dla dorosłych obejmuje warunek procentowy i objętościowy.
+}

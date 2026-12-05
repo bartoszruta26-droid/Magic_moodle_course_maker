@@ -44,10 +44,23 @@ Standard ATS/ERS [1] opisuje oddzielne raportowanie zestawów przed i po leku. S
 
 W [karcie jakości serii (CSV)](materialy/4_3_karta_jakosci_serii.csv) opisz: parametr, informację z serii przed, informację z serii po i granicę porównania. Bez pobierania pliku użyj tych czterech pól w notatce. Porównaj JR1 i JR2: w obu brakuje porównywalnego FVC, ale niewystarczający pomiar dotyczy innej serii. Określenie „nie można porównać na podstawie raportu” nie jest równoznaczne z „brak odpowiedzi rozkurczowej”. Procedury, dobór leków i decyzje należą do właściwego zespołu.
 
+## 5. Nie łącz procentu z FEV₁ z objętością z FVC
+
+W przykładach dla dorosłych sprawdź oba warunki z tabeli GINA [3] **dla tego samego parametru**. Wzrost FEV₁ może spełnić warunek procentowy, a wzrost FVC warunek objętościowy. Jeżeli żaden parametr osobno nie spełnia obu warunków, nie łącz dwóch części w jeden dodatni wynik. W technicznym opisie ERS/ATS [2] z kolei używa się odpowiedniej wartości należnej tego samego parametru, nie wyjściowej wartości z drugiej kolumny. Ćwiczenie dotyczy odczytu, nie ustalenia rozpoznania ani wyboru procedury.
+
+| Karta | Dane fikcyjne w litrach przed i po leku | Co wolno zapisać według GINA u dorosłych? |
+| --- | --- | --- |
+| PK1 | FEV₁ 1,20 → 1,38; FVC 3,00 → 3,24. | FEV₁: 15% i 180 ml; FVC: 8% i 240 ml. Dwa różne parametry nie dają łącznie spełnionego kryterium. |
+| PK2 | FEV₁ 1,50 → 1,70; FVC 3,00 → 3,24. | FEV₁: ok. 13,33% i dokładnie 200 ml, więc spełnia podany warunek. FVC odczytujemy osobno. |
+| PK3 | FEV₁ 1,660 → 1,859; FVC nieudostępnione. | Zmiana FEV₁ wynosi 199 ml i mniej niż 12%. Nie zaokrąglaj liczb przed porównaniem. Dla FVC brak danych. |
+| PK4 | FEV₁ po leku opisano jako nieużyteczne; porównywalne FVC 3,00 → 3,36. | FVC: dokładnie 12% i 360 ml. Wniosek dotyczy FVC; nie przypisuj FEV₁ odpowiedzi ani jej braku. |
+
+W [karcie par kryteriów (CSV)](materialy/4_3_karta_par_kryteriow.csv) oblicz dla każdego dostępnego parametru zmianę w ml oraz procent względem jego własnej wartości wyjściowej. Wariant bez pliku: ułóż dwa oddzielne wiersze dla PK1 i zaznacz osobno, który warunek spełnia każdy parametr. Jeżeli raport podaje wyłącznie zaokrąglone wartości, a rozstrzygnięcie wypada na granicy, nazwij ograniczenie zamiast dopisywać niewidoczną precyzję. W rzeczywistej ocenie interpretacja jakości i znaczenia wyniku należy do właściwego zespołu.
+
 ## Bibliografia
 
 1. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. Am J Respir Crit Care Med. 2019;200(8):e70–e88. [doi:10.1164/rccm.201908-1590ST](https://doi.org/10.1164/rccm.201908-1590ST).
 2. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60(1):2101499. [doi:10.1183/13993003.01499-2021](https://doi.org/10.1183/13993003.01499-2021).
 3. Global Initiative for Asthma. Summary Guide for Asthma Management and Prevention. 2026. [Tabela 1, kryteria wstępnej diagnostyki](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8); sprawdzono 5 gru 2026.
 
-**Do uzupełnienia:** interpretacja przypadków granicznych z komentarzem pracowni i niezależna recenzja. Nie przeprowadzono importu Moodle.
+**Do uzupełnienia:** odczyt komentarza pracowni o przygotowaniu, niezależna recenzja i pilotaż. Nie przeprowadzono importu Moodle.
