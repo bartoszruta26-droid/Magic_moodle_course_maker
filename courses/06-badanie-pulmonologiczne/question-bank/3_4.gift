@@ -1,0 +1,17 @@
+::PUL_03_04_01::Osoba zgłasza bolesność przy już rozpoczętej ocenie i prosi o przerwanie. Co zapisać w ćwiczeniu? {
+=Zapisać zgłoszoną bolesność i zaznaczyć że dalszej oceny nie wykonano#Przerwanie nie jest wynikiem pomiaru.
+~Wpisać brak bolesności w całej klatce#Nie dokonano pełnej oceny.
+~Dokończyć kartę bez odnotowania odmowy#Traci się informację o granicy badania.
+}
+
+::PUL_03_04_02::W fikcyjnej karcie głos był słyszalny w różnych warunkach po obu stronach badania. Co wynika z porównania drżenia? {
+=Warunki porównania nie były równoważne więc wynik pozostaje nieustalony#Nie przypisuje się różnicy pacjentowi bez porównywalnej próby.
+~Potwierdzono rozpoznanie po stronie o innym wyniku#Nie porównano stron w tych samych warunkach.
+~Brak danych oznacza prawidłowe drżenie#Stan nieoceniony nie jest wynikiem prawidłowym.
+}
+
+::PUL_03_04_03::Które stwierdzenie rozdziela obserwację rozprężania klatki od pomiaru objętości płuc? {
+=Opis ruchu ściany klatki nie jest wynikiem spirometrii#Są to odmienne źródła informacji.
+~Podobny ruch zawsze potwierdza prawidłową objętość płuc#Sam opis nie mierzy objętości.
+~Jeżeli jednej strony nie oceniono można ją oznaczyć jako symetryczną#Porównanie wymaga danych z obu stron.
+}
