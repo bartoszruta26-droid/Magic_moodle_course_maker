@@ -85,6 +85,18 @@ Nie zmieniaj dawki ani godzin przyjmowania leków w oparciu o kartę szkoleniow�
 
 **Ćwiczenie:** w [karcie okresu obserwacji](materialy/8_8_karta_okresu_obserwacji.csv) usuń po jednym nadmiernym uogólnieniu z każdej fikcyjnej notatki. W OO1 należy najpierw porównać opis rekrutacji i identyfikator badania, a w OO3 zapisać osobno wynik dla każdej skali. Na koniec opisz, czego nadal nie wiadomo o okresie po sześciu miesiącach.
 
+### 2.5. Podgrupa w badaniu nie daje prognozy dla pojedynczej osoby
+
+Analiza moderatorów z tych samych danych DiaMind [7] pytała, czy oszacowany efekt programu zależał od cech uczestników. Autorzy odnotowali różnice m.in. związane z poziomem ekstrawersji. W grupie o najwyższej ekstrawersji odnotowali także częstsze rezygnacje i wskazali, że mogło to wpływać na wynik. To możliwe wyjaśnienie autorów, nie dowód przyczyny. Losowanie dotyczyło przydziału do programu albo grupy porównawczej, nie cech osób.
+
+| Krótka notatka z warsztatu | Jak poprawić wniosek? |
+|---|---|
+| „W jednej podgrupie wynik był istotny, w drugiej nie, więc efekt na pewno się różni”. | Sprawdź bezpośrednio, czy oszacowane efekty różnią się między podgrupami. Dwie wartości istotności dla dwóch porównań nie zastępują tej oceny. |
+| „Cechy osoby pozwolą nam przewidzieć, jak zareaguje”. | Wynik podgrupy jest wynikiem zbiorowym badania, nie regułą do prognozowania reakcji tej osoby. |
+| „Wniosek dotyczy także osób spoza rekrutacji”. | Sprawdź podobieństwo populacji oraz warunków prowadzenia programu. Sama analiza podgrup w tym badaniu nie dostarcza danych o osobach niespełniających jego warunków udziału. |
+
+**Ćwiczenie:** uczestnik dostaje fikcyjne streszczenie: „Podgrupa A odniosła korzyść, podgrupa B nie”. Ma poprosić o trzy dane: oszacowanie efektu z przedziałem ufności, wynik porównania efektów między podgrupami oraz liczby osób z dostępnymi pomiarami. Nie przypisuje cechy uczestnika do decyzji o leczeniu i zapisuje, czego nie da się ustalić ze streszczenia.
+
 ## 3. Warsztat: informacja, nie etykieta
 
 Otwórz [kartę suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyniku.csv). Sceny SI1–SI4 są fikcyjne. W każdej wskaż jedno potwierdzone zdanie, jedną niewiadomą i jedno pytanie potrzebne do dalszej oceny. Nie próbuj nazwać choroby z pojedynczego wyniku. W SI3 oddziel obiektywną niewiedzę o preparacie od założenia, że osoba celowo pominęła informację. W SI4 rozdziel obserwowane samopoczucie od dowodu, że metoda spowodowała zmianę.
@@ -106,4 +118,6 @@ Otwórz [kartę suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyni
 
 6. van Son J, Nyklíček I, Pop VJ, Blonk MC, Erdtsieck RJ, Pouwer F. Mindfulness-based cognitive therapy for people with diabetes and emotional problems: long-term follow-up findings from the DiaMind randomized controlled trial. J Psychosom Res. 2014;77(1):81–84. [doi:10.1016/j.jpsychores.2014.03.013](https://doi.org/10.1016/j.jpsychores.2014.03.013).
 
-Dalsza rozbudowa: odrębny przykład oceny przenoszalności wyników do populacji spoza kryteriów włączenia. Niezależna recenzja kliniczna i import do Moodle nie zostały wykonane.
+7. Nyklíček I, van Son J, Pop VJ, Denollet J, Pouwer F. Does Mindfulness-Based Cognitive Therapy benefit all people with diabetes and comorbid emotional complaints equally? Moderators in the DiaMind trial. J Psychosom Res. 2016;91:40–47. [doi:10.1016/j.jpsychores.2016.10.009](https://doi.org/10.1016/j.jpsychores.2016.10.009).
+
+Dalsza rozbudowa: inny niż DiaMind przykład zastosowania standardu oceny efektów oraz ograniczeń dowodu. Niezależna recenzja kliniczna i import do Moodle nie zostały wykonane.
