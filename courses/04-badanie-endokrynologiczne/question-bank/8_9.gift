@@ -15,3 +15,15 @@
 ~Usunąć relację, bo pomiar jest w przedziale odniesienia.#Obserwacje kliniczne i laboratoryjne stanowią odrębne informacje.
 ~Rozpoznać przyczynę dolegliwości z samego wyniku.#Jedna liczba nie określa przyczyny utrzymujących się objawów.
 }
+
+::ENDO_08_09_04::W wypisie jest oznaczenie PTH bez daty i godziny. Co można zrobić przy odczycie szkoleniowym? {
+=Zapisać brak i ustalić, kiedy względem zabiegu wykonano pomiar.#Tak. Wczesny i późniejszy wynik odpowiadają na różne pytania.
+~Uznać bez dodatkowych danych, że pomiar wykonano po zabiegu.#Miejsce w wypisie nie potwierdza chronologii pobrania.
+~Odczytać wynik jako rozpoznanie przewlekłego zaburzenia.#Chronologia i zespół kliniczny są niezbędne do takiej oceny.
+}
+
+::ENDO_08_09_05::Jak potraktować wczesny pooperacyjny wpis o niedoczynności przytarczyc? {
+=Oddzielić wczesną obserwację od odrębnej dokumentacji utrzymywania się zaburzenia.#Tak. ESE omawia przewlekłość po ponad roku, ale wczesna ocena bezpieczeństwa odbywa się niezależnie.
+~Automatycznie przenieść go do rozpoznania przewlekłego.#Jeden wczesny wpis nie dokumentuje czasu trwania.
+~Nie przekazywać nowych objawów do czasu oceny przewlekłości.#Czas używany w klasyfikacji nie jest okresem odroczenia oceny objawów.
+}

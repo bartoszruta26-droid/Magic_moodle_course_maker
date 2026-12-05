@@ -37,9 +37,27 @@ W [karcie celu i obserwacji](materialy/8_9_karta_celu_i_obserwacji.csv) wypisz o
 
 [Bank GIFT dla prowadzącego](question-bank/8_9.gift).
 
+## 4. Po operacji tarczycy: bezpieczeństwo przytarczyc to oddzielne pytanie
+
+Zapis „zabieg wykonany zgodnie z planem” nie odpowiada na pytanie o bezpieczeństwo po zabiegu. W ćwiczeniu prowadzimy dwa oddzielne wątki: **wynik leczenia choroby, która była powodem operacji**, i **ocenę funkcji przytarczyc oraz gospodarki wapniowej**. Bez rozdzielenia tych wątków prawidłowy opis zabiegu może przesłonić brak obserwacji w okresie pooperacyjnym.
+
+Wytyczne międzynarodowego warsztatu [3] omawiają wczesny pomiar PTH po całkowitej tyreoidektomii w odniesieniu do ryzyka późniejszej, trwałej niedoczynności przytarczyc. Odczyt takiego wyniku wymaga czasu oznaczenia względem operacji i zakresu pytania. To nie jest samodzielna decyzja o dotychczasowym przebiegu, przyczynie dolegliwości ani gotowości do wypisu. Z kolei wytyczne ESE z 2025 r. [4] rozróżniają wczesne zaburzenie pooperacyjne i utrzymywanie się niedoczynności przytarczyc ponad 12 miesięcy. Próg czasu dotyczy klasyfikacji przewlekłości u dorosłych, a nie odraczania oceny nowych problemów.
+
+| Przykład fikcyjny | Czego nie rozstrzyga wpis? | Co odnotować lub przekazać? |
+| --- | --- | --- |
+| PO1. W wypisie opisano wynik zabiegu, bez informacji o oznaczeniach i objawach. | Brak wpisu nie potwierdza prawidłowego przebiegu gospodarki wapniowej. | Oddziel wynik operacji od brakującego opisu bezpieczeństwa. |
+| PO2. W teczce jest PTH, ale nie ma daty ani godziny pobrania. | Nie można ustalić, czy to wynik przedoperacyjny, wczesny czy późniejszy. | Zapisz brak czasu i zweryfikuj źródło dokumentu bez dopowiadania daty. |
+| PO3. W starej notatce jest wynik wapnia, a dziś pojawiły się nowe dolegliwości. | Wczorajszy wynik nie opisuje stanu dzisiejszego ani przyczyny objawu. | Przekaż nowe objawy zespołowi zgodnie z procedurą placówki; nie czekaj na planową kontrolę tylko dlatego, że istnieje starszy wynik. |
+| PO4. Wczesny wpis opisuje niedoczynność przytarczyc po zabiegu i zostaje automatycznie skopiowany do pola „przewlekła”. | Sam wczesny wpis nie dowodzi utrzymywania się zaburzenia przez wymagany czas. | Oddziel obserwację wczesną, okres potwierdzonego utrzymywania się zmian i rozpoznanie zespołu. |
+
+W [karcie kontroli po zabiegu](materialy/8_9_karta_kontroli_po_zabiegu.csv) wpisz dla każdego przypadku: pytanie kliniczne, czas i źródło, granicę wniosku oraz informację do przekazania. Wariant bez pliku: wypowiedz te cztery pola dla PO2 i PO3. Jest to ćwiczenie z dokumentacji osoby dorosłej, nie algorytm diagnostyczny, instrukcja wypisu ani zalecenie samodzielnego doboru badań i leczenia.
+
 ## Bibliografia
 
 1. National Institute for Health and Care Excellence. Thyroid disease: assessment and management. NG145 [Internet]. [Zalecenia, §1.4](https://www.nice.org.uk/guidance/ng145/chapter/Recommendations#follow-up-and-monitoring-of-primary-hypothyroidism), sprawdzono 5 gru 2026.
 2. American Diabetes Association Professional Practice Committee for Diabetes. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S132–S149. [doi:10.2337/dc26-s006](https://doi.org/10.2337/dc26-s006).
 
-**Dalszy zakres:** monitorowanie po zabiegu i leczeniu izotopowym, funkcjonowanie i bezpieczeństwo, odrębna recenzja kliniczna i import Moodle.
+3. Khan AA, Bilezikian JP, Brandi ML, et al. Evaluation and Management of Hypoparathyroidism Summary Statement and Guidelines from the Second International Workshop. J Bone Miner Res. 2022;37(12):2568–2585. [Pełny tekst](https://academic.oup.com/jbmr/article/37/12/2568/7500085), sprawdzono 5 gru 2026.
+4. European Society of Endocrinology. Revised European Society of Endocrinology Clinical Practice Guideline: Treatment of Chronic Hypoparathyroidism in Adults. Eur J Endocrinol. 2025;193(5):G83–G112. [doi:10.1093/ejendo/lvaf222](https://doi.org/10.1093/ejendo/lvaf222), sprawdzono 5 gru 2026.
+
+**Dalszy zakres:** monitorowanie po leczeniu izotopowym, funkcjonowanie i bezpieczeństwo, odrębna recenzja kliniczna i import Moodle.
