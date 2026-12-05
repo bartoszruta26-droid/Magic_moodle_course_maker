@@ -39,3 +39,15 @@
 ~Uznać wszystkie pory za jednakowo reprezentowane.#Odsetek ogólny nie określa rozkładu czasowego.
 ~Przyjąć, że nocą nie było zdarzeń wymagających oceny.#Brak obserwacji nie świadczy o braku zdarzeń.
 }
+
+::ENDO_08_09_08::A1c spadło, a w porównywalnych oknach CGM wzrósł czas poniżej tej samej granicy. Jak zapisać ten wynik? {
+=Zapisać osobno kierunek zmian i zakres obu obserwacji; nie ustalać bilansu leczenia tylko z tych liczb.#Tak. Obserwacja średniej i czas poniżej granicy odpowiadają na różne pytania.
+~Pominąć czas poniżej zakresu, ponieważ A1c jest niższe.#Zmiana średniej nie unieważnia informacji związanej z bezpieczeństwem.
+~Zamienić czas poniżej zakresu na liczbę epizodów bez odczytu przebiegu.#Udział czasu nie podaje liczby epizodów.
+}
+
+::ENDO_08_09_09::Dwa raporty CGM opisują czas poniżej różnych granic. Czego potrzeba przed zestawieniem? {
+=Zapisania obu granic i jednostek oraz oznaczenia braku bezpośredniej porównywalności.#Tak. Ten sam nagłówek pola nie oznacza tej samej definicji wskaźnika.
+~Przypisania różnicy wyłącznie do pogorszenia po leczeniu.#Nie można oddzielić zmiany definicji od rzeczywistej zmiany wskaźnika.
+~Potraktowania odsetków jako liczby pomiarów niezależnej od definicji.#Odsetek odnosi się do warunku ustalonego w konkretnym raporcie.
+}

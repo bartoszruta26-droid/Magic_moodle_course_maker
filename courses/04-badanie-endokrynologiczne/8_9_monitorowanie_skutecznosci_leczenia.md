@@ -67,6 +67,19 @@ Przy rozbieżności najpierw ustal datę pobrania krwi, przedział pokryty rapor
 
 W [karcie A1c i GMI (CSV)](materialy/8_9_karta_a1c_i_gmi.csv) lub w notatce zapisz osobno: źródło liczby, okres, pokrycie danych oraz granicę wniosku. Zestaw AG1 i AG2: w pierwszym przypadku problemem jest porównanie okresów, w drugim zestaw może obejmować właściwy okres, ale nie zbierać danych równomiernie. Żaden przypadek nie wymaga zmiany leczenia ani wyznaczenia zakresu glikemii.
 
+## 6. Korzyść, funkcjonowanie i bezpieczeństwo w jednym raporcie
+
+Wynik korzystniejszy dla jednego celu nie unieważnia obserwacji o bezpieczeństwie ani trudności odczuwanych przez osobę badaną. W ocenie glikemii ADA [2, zalecenie 6.1] traktuje A1c i wskaźniki CGM, w tym czas poniżej zakresu (TBR), jako informacje opisujące różne cechy przebiegu. A1c opisuje przeciętną ekspozycję w dłuższym przedziale, a TBR informuje o udziale dostępnych danych poniżej granicy przyjętej w raporcie; nie jest liczbą epizodów ani opisem ich nasilenia. Czas pogorszenia funkcjonowania zapisujemy w oddzielnym polu, z nazwaniem źródła, zamiast zakładać jego związek przyczynowy z leczeniem.
+
+| Scena fikcyjna | Co oddzielić w opisie? | Czego nie rozstrzygać? |
+| --- | --- | --- |
+| BS1. A1c jest niższe, a porównywalny raport CGM pokazuje większy TBR przy tej samej definicji. | Zapisz oba kierunki i okresy. Wskaźnik średniej i czas poniżej zakresu odpowiadają na różne pytania. | Czy bilans kliniczny jest korzystny i dlaczego zmienił się TBR. |
+| BS2. W nowszym raporcie rośnie TBR, ale zastosowano inną dolną granicę. | Do obu wartości dopisz granicę i jednostki; oznacz brak bezpośredniej porównywalności. | Czy sama sytuacja osoby się pogorszyła. |
+| BS3. Wskaźniki bez wyraźnej zmiany; osoba zgłasza trudność w wykonywaniu pracy, bez dopasowanego czasowo zapisu pomiaru. | Zanotuj wypowiedź i czas jako osobne źródło; wskaż brak powiązanych pomiarów. | Czy trudność jest skutkiem konkretnego zaburzenia lub zmiany leczenia. |
+| BS4. W opisie nie znaleziono uzgodnionego terminu ani osoby odpowiedzialnej za ocenę rozbieżności. | Oznacz brak ustalenia i skieruj pytanie do odpowiedzialnego zespołu. | Nie wpisuj wymyślonego terminu i nie podejmuj samodzielnie decyzji o leczeniu. |
+
+[Karta korzyści i bezpieczeństwa (CSV)](materialy/8_9_karta_korzysci_i_bezpieczenstwa.csv) rozdziela obserwację, ograniczenie, pytanie do zespołu i rzeczywiście uzgodniony następny kontakt. NICE [5, §1.2.15–1.2.17] zaleca dokumentować wspólne ustalenia, dalszy krok i moment przeglądu. To brytyjski punkt odniesienia do nauki komunikacji, nie lokalna procedura ani instrukcja wyznaczania terminu na podstawie tych scen. Wersja bez załącznika: opisz BS1 lub BS2 w jednym zdaniu na każde z czterech pól.
+
 ## Bibliografia
 
 1. National Institute for Health and Care Excellence. Thyroid disease: assessment and management. NG145 [Internet]. [Zalecenia, §1.4](https://www.nice.org.uk/guidance/ng145/chapter/Recommendations#follow-up-and-monitoring-of-primary-hypothyroidism), sprawdzono 5 gru 2026.
@@ -74,5 +87,7 @@ W [karcie A1c i GMI (CSV)](materialy/8_9_karta_a1c_i_gmi.csv) lub w notatce zapi
 
 3. Khan AA, Bilezikian JP, Brandi ML, et al. Evaluation and Management of Hypoparathyroidism Summary Statement and Guidelines from the Second International Workshop. J Bone Miner Res. 2022;37(12):2568–2585. [Pełny tekst](https://academic.oup.com/jbmr/article/37/12/2568/7500085), sprawdzono 5 gru 2026.
 4. European Society of Endocrinology. Revised European Society of Endocrinology Clinical Practice Guideline: Treatment of Chronic Hypoparathyroidism in Adults. Eur J Endocrinol. 2025;193(5):G83–G112. [doi:10.1093/ejendo/lvaf222](https://doi.org/10.1093/ejendo/lvaf222), sprawdzono 5 gru 2026.
+
+5. National Institute for Health and Care Excellence. Shared decision making. NG197 [Internet]. [Zalecenia §1.2.15–1.2.17](https://www.nice.org.uk/guidance/ng197/chapter/recommendations#putting-shared-decision-making-into-practice), sprawdzono 5 gru 2026.
 
 **Dalszy zakres:** monitorowanie po leczeniu izotopowym, funkcjonowanie i bezpieczeństwo, odrębna recenzja kliniczna i import Moodle.
