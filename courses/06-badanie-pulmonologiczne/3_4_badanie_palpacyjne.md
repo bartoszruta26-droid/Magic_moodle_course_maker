@@ -67,6 +67,10 @@ Celem jest odtworzenie, **kto, co i kiedy** stwierdził. Napis „symetrycznie�
 
 W osobnym wariancie ostrego pogorszenia ćwiczący nie wstrzymuje przekazania dla porządkowania notatek: mówi, co zauważono i czego potrzebuje odbiorca, zgodnie ze ścieżką z §1 [3]. Żaden zapis ćwiczeniowy nie stwierdza rozpoznania ani działania terapeutycznego.
 
+### 3.2. Samokontrola
+
+[Pięć pytań GIFT](question-bank/3_4.gift) stanowi materiał źródłowy dla prowadzącego; nie jest opublikowanym quizem. Bez importu można porównać parę kart D1 i D2: w pierwszej brakuje porównywalnego pomiaru, w drugiej relacja osoby nie jest wynikiem palpacji. Odpowiedź powinna podać, co wiadomo, jaka jest podstawa i jakiego wniosku nie wyciągamy.
+
 ## 4. Materiały internetowe i piśmiennictwo Vancouver
 
 1. Rzecznik Praw Pacjenta. [Prawo do wyrażania zgody na udzielenie świadczeń zdrowotnych](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych) [Internet; cyt. 5 gru 2026]. Polska, PL; informacja oficjalna, nie skrót wyjątków prawnych.
