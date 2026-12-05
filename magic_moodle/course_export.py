@@ -125,6 +125,9 @@ def course_manifest(course: Course) -> dict[str, Any]:
         if section.id in section_ids:
             raise ValueError(f"Powtórzony identyfikator sekcji: {section.id!r}.")
         section_ids.add(section.id)
+        visible = section.visible
+        if visible is not None and (type(visible) is not int or visible not in (0, 1)):
+            raise ValueError(f"Sekcja {section.id!r}: pole 'visible' musi mieć wartość 0 albo 1.")
     return {
         "format": FORMAT,
         "format_version": FORMAT_VERSION,

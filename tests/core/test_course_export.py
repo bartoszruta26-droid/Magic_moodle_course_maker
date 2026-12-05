@@ -714,3 +714,33 @@ def test_invalid_direct_section_id_is_rejected_before_export(tmp_path):
     valid = replace(course, sections=(replace(section, id="0042"),))
     export_course_json(valid, destination)
     assert json.loads(destination.read_bytes())["sections"][0]["id"] == "0042"
+
+def test_invalid_direct_section_visibility_does_not_replace_manifest(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    course = _course(tmp_path / "course")
+    destination = tmp_path / "manifest.json"
+    baseline = b'{"previous":true}\n'
+    destination.write_bytes(baseline)
+    section = course.sections[0]
+
+    for invalid in (2, -1, 0.0, False, "0", ""):
+        with pytest.raises(ValueError, match=r"visible.*0 albo 1"):
+            export_course_json(
+                replace(course, sections=(replace(section, visible=invalid),)),
+                destination,
+            )
+        assert destination.read_bytes() == baseline
+        assert not list(tmp_path.glob(".manifest.json.*.tmp"))
+
+    for valid in (None, 0, 1):
+        export_course_json(
+            replace(course, sections=(replace(section, visible=valid),)),
+            destination,
+        )
+        exported = json.loads(destination.read_bytes())["sections"][0]
+        if valid is None:
+            assert "visible" not in exported
+        else:
+            assert type(exported["visible"]) is int and exported["visible"] == valid
