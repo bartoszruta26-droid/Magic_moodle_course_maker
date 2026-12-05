@@ -1,0 +1,5 @@
+id,sytuacja,zrodlo,granica_porownania
+M1,Równe wartości w różnych fazach,Dwa opisy,Spoczynek i okres po aktywności nie są tym samym kontekstem
+M2,Różne metody i niepodane okno,Dwa pomiary,Wymaga ustalenia sposobu i czasu obserwacji
+M3,Opis rytmu bez liczby,Obserwacja jakościowa,Nie dopisywać częstości
+M4,Przeniesiono wcześniejszą wartość,Wcześniejsza dokumentacja,Nie oznaczać jako bieżący pomiar

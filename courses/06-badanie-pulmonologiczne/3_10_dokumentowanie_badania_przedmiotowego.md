@@ -42,7 +42,22 @@ flowchart TD
 | D3 | Osoba zgłasza zmianę, a autor notatki nie wykonał pomiaru. | Wskaż relację osoby oraz brak pomiaru; nie wpisuj zera ani normy. |
 | D4 | Poprzedni i bieżący zapis dotyczą różnych pozycji, a wcześniejszy nie podaje obszaru. | Opisz warunki i ograniczoną porównywalność; nie nazywaj tego poprawą ani pogorszeniem bez dalszych danych. |
 
-Pracuj na [karcie zapisu badania (CSV)](materialy/3_10_karta_zapisu_badania.csv) albo na papierze. Ułóż zwięzłe zdanie o tym, co wiadomo, i drugie o ograniczeniu. Partner wskazuje, czy z notatki można odtworzyć źródło, miejsce i warunki obserwacji. Uczestnicy nie wprowadzają prawdziwych danych osobowych. [Trzy pytania GIFT](question-bank/3_10.gift) służą do samokontroli.
+Pracuj na [karcie zapisu badania (CSV)](materialy/3_10_karta_zapisu_badania.csv) albo na papierze. Ułóż zwięzłe zdanie o tym, co wiadomo, i drugie o ograniczeniu. Partner wskazuje, czy z notatki można odtworzyć źródło, miejsce i warunki obserwacji. Uczestnicy nie wprowadzają prawdziwych danych osobowych. [Pięć pytań GIFT](question-bank/3_10.gift) służą do samokontroli.
+
+### 3.1. Kiedy dwie liczby są porównywalnymi obserwacjami?
+
+Dwie notatki mogą podawać częstość oddechów w tej samej jednostce, lecz opisywać odmienne warunki: inną fazę aktywności, inny sposób uzyskania liczby albo inny czas obserwacji. Zapis „oddechy/min” nie mówi sam, czy liczbę policzono, odczytano z urządzenia czy przejęto z wcześniejszej dokumentacji. Cecha jakościowa, np. „oddech okresowo nieregularny” w opisanym czasie, odpowiada na inne pytanie i nie zastępuje wartości ilościowej.
+
+Badanie eksperymentalne Hilla i współautorów u dorosłych wykazało różnice oszacowań związane m.in. z długością obserwacji [3]. Używamy go tu, aby uzasadnić zapis metody i czasu oraz ostrożność przy porównaniach. Nie przenosimy liczbowych efektów na poszczególnych pacjentów i nie wyprowadzamy z tego badania progów ani instrukcji prowadzenia oceny.
+
+| Karta | Fikcyjna notatka | Co można porównać? |
+| --- | --- | --- |
+| M1 | W obu zapisach widnieje 18/min, ale pierwszy dotyczy spoczynku, drugi okresu po aktywności. | Zgodna jest wartość liczbowa. Nie oznacza to zgodnych warunków ani niezmienionego stanu. |
+| M2 | W pierwszym zapisie jest liczba z urządzenia, w drugim liczba uzyskana ręcznie, bez opisu okna obserwacji. | Oznacz odrębne źródła i brak opisu metody. Nie interpretuj samej różnicy jako zmiany stanu. |
+| M3 | W notatce wpisano „nieregularny rytm” bez wartości ilościowej. | Zachowaj obserwację jakościową. Nie dopisuj liczby ani nie zakładaj, że częstość oceniono. |
+| M4 | Wcześniejszą wartość przeniesiono z notatki poprzedniego dnia. W bieżącej ocenie pomiaru nie wykonano. | Zachowaj datę i źródło poprzedniej wartości. Nie zapisuj jej jako bieżącego pomiaru. |
+
+Przy pomocy [karty kontekstu liczby (CSV)](materialy/3_10_karta_kontekstu_liczby.csv) wypisz: **wartość i jednostkę / rzeczywiste źródło / moment i warunki / element, którego brakuje**. Następnie sformułuj jeden wniosek, który jest możliwy na podstawie danych. To analiza fikcyjnych zapisów, nie ćwiczenie kliniczne na uczestnikach.
 
 ## 4. Bibliografia i dostępność
 
@@ -50,3 +65,4 @@ Nie dodano nagrania: przykłady, karta CSV i tekstowy opis diagramu pozwalają w
 
 1. Tuteur PG. [Chest Examination](https://www.ncbi.nlm.nih.gov/sites/books/NBK368/?report=reader). W: Walker HK, Hall WD, Hurst JW, red. *Clinical Methods: The History, Physical, and Laboratory Examinations*. Wyd. 3. Boston: Butterworths; 1990. Rozdz. 46. Źródło podręcznikowe, EN; odczyt 5 gru 2026.
 2. General Medical Council. [Good medical practice. Domain 3: Colleagues, culture and safety](https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-3-colleagues-culture-and-safety). Pkt 69–70, prowadzenie zapisów. Brytyjski standard zawodowy, EN; odczyt 5 gru 2026.
+3. Hill A, Kelly E, Horswill MS, Watson MO. [The effects of awareness and count duration on adult respiratory rate measurements: an experimental study](https://pubmed.ncbi.nlm.nih.gov/28426897/). J Clin Nurs. 2018;27(3–4):546–554. doi:10.1111/jocn.13861. Badanie pierwotne, abstrakt EN; odczyt 5 gru 2026.

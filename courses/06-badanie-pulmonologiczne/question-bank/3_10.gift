@@ -15,3 +15,15 @@
 ~Nowy wpis zawsze oznacza nowy objaw.#Data zapisu nie określa początku cechy.
 =Brakuje podstaw do prostego porównania; najpierw podaj warunki i zakres obu obserwacji.#Nie zamieniaj różnicy w zapisie w pewny wniosek kliniczny.
 }
+
+::PULM_03_10_04::Dwa zapisy podają tę samą częstość oddechów, ale opisują inne warunki. Co wiadomo? {
+~Stan kliniczny na pewno się nie zmienił.#Równa liczba nie wyrównuje różnic warunków.
+=Podano tę samą liczbę; zakres i warunki obserwacji trzeba porównać oddzielnie.#Nie podstawiaj zgodności wartości za zgodność kontekstu.
+~Wcześniejszy wynik jest z definicji nieprawidłowy.#Warunki ograniczają porównanie, nie rozstrzygają poprawności.
+}
+
+::PULM_03_10_05::Jak odnotować wcześniejszy pomiar, którego nie powtórzono w aktualnej ocenie? {
+=Zapisać go jako wcześniejszy wraz z datą i źródłem oraz wskazać brak bieżącego pomiaru.#Nie przypisuj aktualnej ocenie czynności, której nie wykonano.
+~Przepisać do rubryki bieżącego pomiaru bez daty.#Zaciera to pochodzenie wartości.
+~Wpisać zero jako wynik bieżący.#Brak wyniku nie jest wartością liczbową.
+}
