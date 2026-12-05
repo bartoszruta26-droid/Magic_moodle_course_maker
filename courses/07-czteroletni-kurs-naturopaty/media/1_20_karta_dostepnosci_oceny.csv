@@ -1,0 +1,5 @@
+id,oceniany_efekt,przeszkoda,zmiana_w_probie,granica_oceny
+D1,rozróżnianie faktu i braku w samodzielnej notatce,tekst nieczytelny dla czytnika,ta sama treść w dostępnym dokumencie,sprawdzić dostęp i zachować samodzielny zapis
+D2,samodzielny wybór faktów,nieustalona forma wsparcia,prowadzący podaje również rozwiązanie,nie potwierdzono samodzielnego wykonania
+D3,sporządzenie notatki w scenie,forma odpowiedzi utrudniona,podano tylko odpowiedź ustną,nie zastępować całego efektu bez analizy kryterium
+D4,rozróżnianie faktu i braku,bariera techniczna w dostępie,więcej czasu gdy tempo nie jest oceniane,potwierdzić zachowanie tego samego kryterium

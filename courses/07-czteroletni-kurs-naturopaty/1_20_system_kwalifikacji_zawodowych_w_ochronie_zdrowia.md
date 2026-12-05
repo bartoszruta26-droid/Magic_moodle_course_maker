@@ -95,6 +95,21 @@ Na potrzeby ćwiczenia przyjmij jedno fikcyjne kryterium: „uczestnik potrafi w
 **Ćwiczenie:** wypełnij [kartę dowodu walidacji](media/1_20_karta_dowodu_walidacji.csv) albo zapisz bez pliku trzy pola: **kryterium, dostępny ślad, granica wniosku**. W scenie W2 nie uznawaj braku danych o autorstwie za dowód niesamodzielności. W W3 wskaż, w jakich warunkach obserwacja rzeczywiście się odbyła. Po udokumentowaniu pojedynczego wyniku nie nazywaj ćwiczenia formalną walidacją: o rzeczywistych metodach i warunkach rozstrzygają zasady właściwe dla danej kwalifikacji, a o uprawnieniach zawodowych osobna podstawa. Nie używaj dokumentacji klientów ani pacjentów do szkolnej symulacji.
 
 
+### 4.5. Dostęp do zadania: odróżnij przeszkodę od ocenianej umiejętności
+
+W zadaniu z §4.4 oceniano, czy uczestnik potrafi w próbnej notatce oddzielić fakt od informacji nieustalonej. Nie oceniano tempa przepisywania, obsługi myszy ani odczytywania niewyraźnych znaków. Jeżeli narzędzie utrudnia wykonanie właśnie tych czynności, wynik może opisywać przeszkodę techniczną zamiast wskazanego efektu uczenia się. Dostosowanie projektuj **przed próbą**. Zachowaj te same dane do zadania, kryterium oraz warunki samodzielności. Nie przekazuj klucza odpowiedzi.
+
+| Fikcyjna karta | Wąskie pytanie do organizatora | Czy wynik jest porównywalny? |
+| --- | --- | --- |
+| D1 | Czy identyczną treść udostępniono w tekście, który można odczytać z klawiatury i czytnikiem, bez objaśnień sugerujących odpowiedź? | Można porównać, jeśli dostępne są te same fakty, brakujące dane i polecenie, a oceniany zapis nadal sporządza uczestnik. Samo zapewnienie pliku nie dowodzi jego dostępności. |
+| D2 | Czy prowadzący tylko przepisał wypowiedź, czy podpowiedział, które informacje uznać za fakty? | Podpowiedź wprowadza część rozwiązania. Nie przedstawiaj rezultatu jako samodzielnego wykazania kryterium. |
+| D3 | Czy w tej próbie oceniane jest wykonanie pisemnego zapisu, czy wyłącznie rozróżnienie treści? | Gdy przedmiotem oceny jest notatka, sama odpowiedź ustna nie potwierdza jeszcze całego efektu. W oddzielnym zadaniu o innej definicji może być właściwa, ale nie jest automatycznie równoważna. |
+| D4 | Czy dłuższy czas usuwa ograniczenie techniczne w zadaniu, w którym tempo nie jest kryterium? | Może poprawić dostęp; zapisz warunki i sprawdź, czy ten sam materiał i sposób oceny pozostały zachowane. Nie przenoś tej decyzji na zadanie, w którym czas faktycznie należy do kryterium. |
+
+**Ćwiczenie:** uzupełnij [kartę dostępności oceny](media/1_20_karta_dostepnosci_oceny.csv) lub cztery rubryki: **oceniany efekt / przeszkoda / sposób dostępu / dowód samodzielności**. Dla D3 napisz, czego brakuje do uzasadnienia równoważności. Następnie porównaj z D1: zmienia się forma podania materiału, ale końcowym dowodem nadal ma być samodzielnie sporządzony zapis. Jeżeli nie da się ustalić równoważności, oznacz próbę jako nieporównywalną lub nierozstrzygniętą, zamiast przeliczać wynik na ocenę.
+
+**Granica zastosowania:** katalog metod [10] służy do dopasowania narzędzia do efektu, a rekomendacje IBE dla instytucji certyfikujących [12] zawierają pytania m.in. o dostępność i dostosowanie organizacji walidacji. Powyższe rozstrzygnięcia dotyczą wyłącznie fikcyjnego ćwiczenia. Nie zastępują reguł konkretnej kwalifikacji ani nie ustanawiają obowiązkowego sposobu dostosowania. W karcie szkolnej opisuj konkretne warunki, bez danych osobowych i informacji o zdrowiu uczestnika.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Animacja o Polskiej i Europejskiej Ramie Kwalifikacji](https://www.youtube.com/watch?v=2R-Og_A-KoU), osadzona na [polskojęzycznej stronie IBE PIB o PRK](https://kwalifikacje.gov.pl/indywidualny/wiedza/polska-rama-kwalifikacji/) [9]. Stan kontroli 5 XII 2026: potwierdzono nazwę i identyfikator filmu na stronie wydawcy; odtwarzacz wymagał JavaScriptu. Nie potwierdzono odsłuchu, języka ścieżki audio, napisów ani licencji ponownego użycia. Dostępny jest odnośnik, nie kopia nagrania. Materiał objaśnia ramy w polskim i europejskim kontekście edukacyjnym, nie nadaje uprawnień klinicznych.
@@ -116,3 +131,4 @@ Na potrzeby ćwiczenia przyjmij jedno fikcyjne kryterium: „uczestnik potrafi w
 
 10. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Katalog metod walidacji](https://kwalifikacje.gov.pl/metody-walidacji/). Oficjalny katalog PL; część o dopasowaniu metody do efektu uczenia się. Odczyt 5 XII 2026.
 11. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Analiza dowodów i deklaracji – praktyczne wskazówki](https://kwalifikacje.gov.pl/publikacja/analiza-dowodow-i-deklaracji-praktyczne-wskazowki/). Oficjalna karta publikacji metodycznej PL; odczyt 5 XII 2026. Materiał do zajęć z doboru dowodu, nie uznanie kwalifikacji osoby.
+12. Instytut Badań Edukacyjnych. [Rekomendacje w zakresie funkcjonowania instytucji certyfikujących w ZSK](https://kwalifikacje.gov.pl/images/Publikacje/Rekomendacje_w_zakresie_funkcjonowania_IC_w_ZSK.pdf#page=109). Warszawa: IBE; fragment listy samooceny dotyczący dostępności i dostosowań, PL, odczyt 5 XII 2026. Materiał metodyczny, nie przepis ani rozstrzygnięcie sprawy.
