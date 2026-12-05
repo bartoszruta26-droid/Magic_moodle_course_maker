@@ -50,6 +50,21 @@ flowchart TD
 
 **Próba zwrotna:** uczestnik formułuje jedno zdanie o granicy i jedno o następnym kroku. Obserwator odnotowuje, czy padło konkretne działanie, czy brzmiało ono jak obietnica umówienia wizyty oraz czy uczestnik nie przyjął decyzji klinicznej za drugą osobę. Zmiana zaleconego leczenia, obietnica braku interakcji i przypisanie prawa do diagnozy na podstawie kodu oznaczają konieczność powtórzenia ćwiczenia, nawet jeśli pozostałe elementy były poprawne.
 
+### 4.1. Jawność interesu: informacja, reklama i dowód to trzy różne rzeczy
+
+Prowadzący może znać źródło produktu, a równocześnie otrzymywać korzyść przy jego sprzedaży. Dla odbiorcy to dwie różne informacje. **Ujawnienie korzyści nie dowodzi skuteczności produktu, a materiał edukacyjny nie jest neutralny tylko dlatego, że zawiera bibliografię.** W ćwiczeniu nie polecamy żadnych preparatów i nie oceniamy decyzji terapeutycznych.
+
+W polskim prawie art. 6 ust. 1 i ust. 3 pkt 2 ustawy o przeciwdziałaniu nieuczciwym praktykom rynkowym wiąże pominięcie istotnej informacji z decyzją konsumenta; wśród przykładów wskazuje nieujawnienie celu handlowego, jeżeli nie wynika on jednoznacznie z okoliczności [3]. UOKiK podaje przykład linku afiliacyjnego w publikacji influencera: wynagrodzenie zależne od sprzedaży nie czyni linku neutralnym źródłem [4]. To przykład oznaczania reklamy w mediach społecznościowych, nie automatyczna kwalifikacja dowolnych zajęć, listy materiałów czy rozmowy.
+
+| Scena fikcyjna | Co trzeba rozdzielić? | Co robimy w ćwiczeniu? |
+| --- | --- | --- |
+| JR1. Prowadząca umieszcza w materiałach link, z którego otrzymuje prowizję. | Odnośnik handlowy i niezależną bibliografię. | Ujawnij charakter linku przy nim; właściwe ćwiczenie oprzyj na materiale dostępnym bez zakupu. |
+| JR2. Szkoła pisze o własnym odpłatnym warsztacie obok informacji o bezpłatnej lekcji. | Informację organizacyjną o lekcji i ofertę sprzedaży własnej usługi. | Nazwij ofertę i oddziel ją od wymagań kursowych. Nie sugeruj, że zakup jest konieczny, jeśli nie jest. |
+| JR3. Sponsor ponosi koszt przygotowania grafiki, a prezentacja sugeruje, że jest to niezależny dowód skuteczności. | Finansowanie przygotowania materiału i poziom dowodów. | Ujawnij źródło finansowania i usuń wniosek o skuteczności, jeżeli grafika go nie uzasadnia. |
+| JR4. Link do publicznego dokumentu nie daje prowadzącemu korzyści, ale dokument nie odpowiada na pytanie o interakcję. | Brak korzyści ze sprzedaży i przydatność dowodu do konkretnego pytania. | Zapisz, czego źródło nie rozstrzyga. Nie wyciągaj wniosku o bezpieczeństwie połączenia. |
+
+Otwórz [kartę jawności interesu (CSV)](media/1_17_karta_jawnosci_interesu.csv). Dla każdej sytuacji wskaż, kto uzyskuje lub może uzyskać korzyść, gdzie odbiorca powinien o tym się dowiedzieć i czego źródło nie dowodzi. Bez pliku zapisz te trzy pola na kartce. Obserwator sprawdza, czy uczestnik nie odczytał jawności jako gwarancji skuteczności ani braku prowizji jako dowodu bezstronności. To ćwiczenie redakcyjne, nie opinia prawna o konkretnej reklamie.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 W tym szkicu nie dodano filmu. Ćwiczenie można w całości wykonać na tekstowych kartach i odpowiedniku diagramu. Materiały publiczne poniżej są po polsku, odczytane 4 grudnia 2026 r.; napisy nie dotyczą źródeł tekstowych. ELI służy do sprawdzania obowiązywania i treści aktu, a materiał MZ do odróżnienia PKD od uprawnień. Nie kopiowano załączników ani grafik, podano odnośniki.
@@ -57,4 +72,7 @@ W tym szkicu nie dodano filmu. Ćwiczenie można w całości wykonać na tekstow
 1. Polska. Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 21 października 2025 r. w sprawie klasyfikacji zawodów i specjalności na potrzeby rynku pracy. Dz.U. 2025 poz. 1534 [Internet; cyt. 4 gru 2026]. [Metryka aktu ELI](https://eli.gov.pl/eli/DU/2025/1534/ogl); [załącznik, kod 323009](https://api.sejm.gov.pl/eli/acts/DU/2025/1534/text.pdf#page=36).
 2. Ministerstwo Zdrowia. Wyjaśnienia Ministerstwa Zdrowia w sprawie zmian w Polskiej Klasyfikacji Działalności (PKD) [Internet]. 30 sty 2025 [cyt. 4 gru 2026]. [Gov.pl](https://www.gov.pl/web/zdrowie/wyjasnienia-ministerstwa-zdrowia-w-sprawie-zmian-w-polskiej-klasyfikacji-dzialalnosci-pkd).
 
-**Status:** pierwsza część 1.17. Przed wykorzystaniem w nauczaniu wymaga niezależnej recenzji prawnej i merytorycznej oraz pilotażu w Moodle. Szczegółowa analiza granic i współpracy jest tematem następnych lekcji 1.18 i 1.19.
+3. Polska. Ustawa z dnia 23 sierpnia 2007 r. o przeciwdziałaniu nieuczciwym praktykom rynkowym. Dz.U. 2023 poz. 845, art. 6 ust. 1 i ust. 3 pkt 2 [Internet; cyt. 5 gru 2026]. [Tekst w ELI](https://eli.gov.pl/api/acts/DU/2023/845/text.html).
+4. Urząd Ochrony Konkurencji i Konsumentów. Influencer marketing [Internet; cyt. 5 gru 2026]. [Pytania i odpowiedzi oraz rekomendacje](https://www.uokik.gov.pl/public/influencer-marketing), przykład linków afiliacyjnych.
+
+**Status:** szkic 1.17. Przed wykorzystaniem w nauczaniu wymaga niezależnej recenzji prawnej i merytorycznej oraz pilotażu w Moodle. Szczegółowa analiza granic i współpracy jest tematem następnych lekcji 1.18 i 1.19.

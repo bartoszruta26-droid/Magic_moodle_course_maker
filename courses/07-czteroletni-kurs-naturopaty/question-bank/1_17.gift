@@ -21,3 +21,15 @@
 ~Założyć że rozmówca sam odgadnie rodzaj usługi#Niejasna rola prowadzi do mylnego oczekiwania.
 ~Zastąpić uzgodnienie roli numerem klasyfikacyjnym#Kod zawodu nie definiuje czynności ani warunków.
 }
+
+::NAT_01_17_05 Jawność prowizji::Prowadzący ujawnił, że otrzymuje prowizję z linku. Co wynika z samego ujawnienia? {
+=Odbiorca uzyskuje informację o powiązaniu handlowym, ale nie dowód skuteczności.#Tak. Jawność interesu i jakość dowodów sprawdza się oddzielnie.
+~Prowizja od tej chwili zastępuje niezależny dowód.#Korzyść ze sprzedaży nie jest dowodem skuteczności.
+~Podanie prowizji ustala bezpieczeństwo przyjmowania produktu z lekami.#To odrębne pytanie, którego oznaczenie reklamy nie rozstrzyga.
+}
+
+::NAT_01_17_06 Brak prowizji::Link nie przynosi prowadzącemu korzyści, ale tekst nie ocenia interakcji. Jaki jest właściwy wniosek? {
+=Nie można z tego tekstu wywnioskować, że połączenie jest bezpieczne.#Tak. Brak korzyści finansowej nie uzupełnia brakujących dowodów.
+~Brak prowizji pozwala stwierdzić, że nie ma ryzyka interakcji.#Ocenę adekwatności źródła należy oddzielić od oceny korzyści.
+~Każdy publiczny dokument odpowiada na pytanie o łączenie preparatów.#Dokument publiczny może mieć inny zakres i cel.
+}
