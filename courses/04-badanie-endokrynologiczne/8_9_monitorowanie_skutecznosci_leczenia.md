@@ -80,6 +80,19 @@ Wynik korzystniejszy dla jednego celu nie unieważnia obserwacji o bezpieczeńst
 
 [Karta korzyści i bezpieczeństwa (CSV)](materialy/8_9_karta_korzysci_i_bezpieczenstwa.csv) rozdziela obserwację, ograniczenie, pytanie do zespołu i rzeczywiście uzgodniony następny kontakt. NICE [5, §1.2.15–1.2.17] zaleca dokumentować wspólne ustalenia, dalszy krok i moment przeglądu. To brytyjski punkt odniesienia do nauki komunikacji, nie lokalna procedura ani instrukcja wyznaczania terminu na podstawie tych scen. Wersja bez załącznika: opisz BS1 lub BS2 w jednym zdaniu na każde z czterech pól.
 
+## 7. Oznaczenia tarczycy: czy zmienił się wynik, czy warunki pomiaru?
+
+W dokumentacji monitorowania rozdziel wynik liczbowy, czas pobrania próbki, metodę oznaczenia i okoliczności mogące wpłynąć na wiarygodność. Podobnie wyglądające raporty nie dowodzą użycia tej samej metody. NICE NG145 [1, §1.2.11] omawia biotynę w kontekście podejrzenia zaburzeń tarczycy: duże spożycie z suplementów może zniekształcać oznaczenia w obu kierunkach zależnie od testu. Dokument AACC [6] wyjaśnia, że podatność zależy od zastosowanej metody. W ćwiczeniu zastosuj zasadę sprawdzenia warunków pomiaru, nie rozpoznawaj na podstawie tych kart interferencji ani jej kierunku.
+
+| Scena fikcyjna | Co zapisać | Czego nie rozstrzygać |
+| --- | --- | --- |
+| BT1. W dwóch kartach widnieje „TSH”, ale oznaczenia wykonano w różnych laboratoriach, a metody nie podano. | Zachowaj daty, jednostki, zakresy odniesienia i nazwę laboratorium dla obu wyników. Oznacz brak potwierdzenia metody. | Czy liczby można zestawić bez dodatkowych danych o pomiarze. |
+| BT2. Osoba zgłasza suplement z biotyną, ale nie pamięta, kiedy go przyjęła. | Zapisz zgłoszenie wraz z nieznanym czasem i przekaż informację zespołowi. | Czy na pewno doszło do interferencji i w jaką stronę zmieniłaby wynik. |
+| BT3. W dokumentacji skopiowano datę publikacji raportu w pole „pobranie”. | Zachowaj obie daty i źródło ich rozróżnienia; oznacz, jeśli czas pobrania pozostaje nieznany. | Czy wynik na pewno pochodzi już z okresu po zmianie leczenia. |
+| BT4. Laboratorium potwierdziło inną metodę, która nie wykorzystuje tego samego mechanizmu podatności. | Odnotuj treść komentarza wraz z oznaczeniem badania; odróżnij informację laboratoryjną od interpretacji klinicznej. | Czy rozbieżność sama przesądza o skuteczności leczenia. |
+
+W [karcie porównywalności oznaczeń (CSV)](materialy/8_9_karta_porownywalnosci_oznaczen.csv) albo na kartce zapisz osobno: pomiar, czas, informację o metodzie, udokumentowaną okoliczność i pytanie do laboratorium lub prowadzącego. Nie zalecaj zmiany leku, suplementu ani terminu badania na podstawie tego materiału. Zasady przygotowania i decyzje ustala właściwy zespół zgodnie z używaną metodą.
+
 ## Bibliografia
 
 1. National Institute for Health and Care Excellence. Thyroid disease: assessment and management. NG145 [Internet]. [Zalecenia, §1.4](https://www.nice.org.uk/guidance/ng145/chapter/Recommendations#follow-up-and-monitoring-of-primary-hypothyroidism), sprawdzono 5 gru 2026.
@@ -89,5 +102,7 @@ Wynik korzystniejszy dla jednego celu nie unieważnia obserwacji o bezpieczeńst
 4. European Society of Endocrinology. Revised European Society of Endocrinology Clinical Practice Guideline: Treatment of Chronic Hypoparathyroidism in Adults. Eur J Endocrinol. 2025;193(5):G83–G112. [doi:10.1093/ejendo/lvaf222](https://doi.org/10.1093/ejendo/lvaf222), sprawdzono 5 gru 2026.
 
 5. National Institute for Health and Care Excellence. Shared decision making. NG197 [Internet]. [Zalecenia §1.2.15–1.2.17](https://www.nice.org.uk/guidance/ng197/chapter/recommendations#putting-shared-decision-making-into-practice), sprawdzono 5 gru 2026.
+
+6. Li D, Radulescu A, Shrestha RT, et al. AACC Guidance Document on Biotin Interference in Laboratory Tests. J Appl Lab Med. 2020;5(3):575–587. [doi:10.1093/jalm/jfz010](https://doi.org/10.1093/jalm/jfz010); sprawdzono 5 gru 2026. Zob. również [NICE NG145, §1.2.11](https://www.nice.org.uk/guidance/ng145/chapter/recommendations#recommendation-1-2-11).
 
 **Dalszy zakres:** monitorowanie po leczeniu izotopowym, funkcjonowanie i bezpieczeństwo, odrębna recenzja kliniczna i import Moodle.

@@ -51,3 +51,9 @@
 ~Przypisania różnicy wyłącznie do pogorszenia po leczeniu.#Nie można oddzielić zmiany definicji od rzeczywistej zmiany wskaźnika.
 ~Potraktowania odsetków jako liczby pomiarów niezależnej od definicji.#Odsetek odnosi się do warunku ustalonego w konkretnym raporcie.
 }
+
+::ENDO_08_09_10::Osoba zgłasza przyjmowanie biotyny, lecz nie pamięta czasu, a metoda oznaczenia nie jest opisana. Co można zapisać? {
+=Zgłoszenie i brak czasu oraz pytanie do laboratorium lub zespołu o znaczenie dla zastosowanego testu.#Tak. Podatność pomiaru zależy od metody, a zgłoszenie nie potwierdza interferencji.
+~Wynik na pewno został zaniżony.#Bez informacji o metodzie i kontekście nie ma podstaw do określenia kierunku.
+~Pominąć zgłoszenie, ponieważ nie ma dokładnej godziny.#Brak daty nie unieważnia informacji mogącej mieć znaczenie dla oceny pomiaru.
+}

@@ -1099,7 +1099,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 
 ### 8.9. Monitorowanie skuteczności leczenia
 
-[Otwórz szkic 8.9](8_9_monitorowanie_skutecznosci_leczenia.md) · [Karta celu i obserwacji (CSV)](materialy/8_9_karta_celu_i_obserwacji.csv) · [Karta kontroli po zabiegu (CSV)](materialy/8_9_karta_kontroli_po_zabiegu.csv) · [Karta A1c i GMI (CSV)](materialy/8_9_karta_a1c_i_gmi.csv) · [Karta korzyści i bezpieczeństwa (CSV)](materialy/8_9_karta_korzysci_i_bezpieczenstwa.csv) · [9 pytań GIFT](question-bank/8_9.gift)
+[Otwórz szkic 8.9](8_9_monitorowanie_skutecznosci_leczenia.md) · [Karta celu i obserwacji (CSV)](materialy/8_9_karta_celu_i_obserwacji.csv) · [Karta kontroli po zabiegu (CSV)](materialy/8_9_karta_kontroli_po_zabiegu.csv) · [Karta A1c i GMI (CSV)](materialy/8_9_karta_a1c_i_gmi.csv) · [Karta korzyści i bezpieczeństwa (CSV)](materialy/8_9_karta_korzysci_i_bezpieczenstwa.csv) · [Karta porównywalności oznaczeń (CSV)](materialy/8_9_karta_porownywalnosci_oznaczen.csv) · [10 pytań GIFT](question-bank/8_9.gift)
 
 - Cele terapeutyczne i wskaźniki ich realizacji
 - Monitorowanie farmakoterapii hormonalnej
