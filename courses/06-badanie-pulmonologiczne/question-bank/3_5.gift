@@ -1,0 +1,17 @@
+::PULM_03_05_01::W porównywalnych okolicach lewy odgłos opisano jako mniej jawny. Co można powiedzieć na podstawie tej karty? {
+=Zaobserwowano różnicę w opisanych okolicach bez ustalenia przyczyny.#Wynik fizykalny nie jest samodzielnym rozpoznaniem.
+~Potwierdzono płyn w jamie opłucnej.#Brakuje pełnych danych i oceny przyczyny.
+~Wykluczono zaburzenia oddechowe po prawej stronie.#Jedno porównanie nie rozstrzyga stanu całej strony.
+}
+
+::PULM_03_05_02::Opisy wykonano w odmiennych pozycjach i nie oceniono jednej okolicy. Jaki wpis jest uzasadniony? {
+=Porównanie ograniczone przez różne warunki i brak odczytu jednej okolicy.#Nie należy uzupełniać danych, których nie uzyskano.
+~Wyniki są na pewno symetryczne.#Nie ma porównywalnych danych.
+~Brak danych oznacza wynik nieprawidłowy.#Brak oceny nie jest wynikiem pomiaru.
+}
+
+::PULM_03_05_03::Dokumentacja zawiera tylko jedno położenie dolnej granicy płuca bez dalszego porównania. Co zapisujesz? {
+=Opis granicy w danych warunkach, bez wniosku o ruchomości.#Jeden zapis położenia nie wykazuje zmiany.
+~Prawidłową ruchomość przepony.#Brak obserwacji zmiany.
+~Dowód zmniejszonej objętości płuca.#Jedno orientacyjne położenie nie mierzy objętości.
+}

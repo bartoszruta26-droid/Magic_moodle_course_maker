@@ -40,6 +40,10 @@ Wypełnij [kartę porównania opisów](materialy/3_5_karta_porownania_odglosu.cs
 | O3 | W starym badaniu zapisano położenie dolnej granicy tylko w jednym warunku. | Odnotuj wcześniejsze położenie, bez dopisywania ruchomości. |
 | O4 | Nadeszła informacja o nowym, istotnym pogorszeniu przed dokończeniem opisu. | Zapisz czas zauważenia i przerwanie dalszych prób; uruchom przewidzianą w fikcyjnym scenariuszu ścieżkę pomocy. |
 
+### 3.1. Samokontrola
+
+[Trzy pytania GIFT](question-bank/3_5.gift) stanowią materiał źródłowy dla prowadzącego, nie opublikowany quiz. Wariant tekstowy: wyjaśnij różnicę między zakresem niedostępnej obserwacji (O2) a opisanym odgłosem o nieustalonej przyczynie (O1). W O3 wskaż, dlaczego samo położenie granicy nie dowodzi jej zmiany.
+
 ## 4. Źródła i materiały
 
 1. Resuscitation Council UK. [The ABCDE Approach](https://www.resus.org.uk/library/abcde-approach) [Internet; cyt. 5 gru 2026]. Wielka Brytania, EN; zasada wczesnego wezwania pomocy. Nie przenosimy organizacji świadczeń do polskiej placówki.
