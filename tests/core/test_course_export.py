@@ -464,3 +464,50 @@ def test_export_does_not_replace_a_missing_explicit_book_file_with_inline_text(t
     with pytest.raises(ValueError, match="brak treści rozdziału nr 1"):
         export_course_json(load_course(source), output)
     assert not output.parent.exists()
+
+def test_export_requires_book_chapter_title_without_trimming_accepted_value(tmp_path):
+    import pytest
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    output = tmp_path / "manifest.json"
+    output.write_bytes(b"previous output")
+    for title in ("", "      title: '   '\n", "      title: 37\n",
+                  "      title: " + ("T" * 256) + "\n"):
+        (book / "book.yaml").write_text(
+            "book:\n  chapters:\n    - content: Treść\n" + title,
+            encoding="utf-8",
+        )
+        with pytest.raises(ValueError, match="nieprawidłowy tytuł rozdziału nr 1"):
+            export_course_json(load_course(source), output)
+        assert output.read_bytes() == b"previous output"
+
+    title = " " + ("T" * 255) + " "
+    (book / "book.yaml").write_text(
+        "book:\n  chapters:\n    - content: Treść\n"
+        f"      title: '{title}'\n",
+        encoding="utf-8",
+    )
+    export_course_json(load_course(source), output)
+    data = json.loads(output.read_text(encoding="utf-8"))
+    chapter = data["sections"][0]["activities"][0]["resource"]["chapters"][0]
+    assert chapter == {"content": "Treść", "title": title}
+
+
+def test_export_refuses_nonboolean_book_subchapter_flag(tmp_path):
+    import pytest
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    output = tmp_path / "new" / "manifest.json"
+    for value in ("'false'", "1", "null"):
+        (book / "book.yaml").write_text(
+            "book:\n  chapters:\n    - title: Próba\n      content: Treść\n"
+            f"      subchapter: {value}\n",
+            encoding="utf-8",
+        )
+        with pytest.raises(ValueError, match="subchapter rozdziału nr 1 musi być wartością logiczną"):
+            export_course_json(load_course(source), output)
+        assert not output.parent.exists()

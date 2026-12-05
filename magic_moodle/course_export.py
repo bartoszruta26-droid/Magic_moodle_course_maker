@@ -48,14 +48,23 @@ def _require_export_content(activity: Activity) -> None:
         if not isinstance(chapters, list) or not chapters:
             raise ValueError(f"Książka {activity.ref!r}: brak listy rozdziałów do eksportu.")
         for index, chapter in enumerate(chapters, start=1):
-            if (isinstance(chapter, dict) and "content_file" not in chapter
-                    and isinstance(chapter.get("content"), str)):
-                # Explicit inline text, including an empty string, belongs to resource metadata.
-                continue
-            ref = chapter.get("content_file") if isinstance(chapter, dict) else None
-            if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
+            missing = f"Książka {activity.ref!r}: brak treści rozdziału nr {index}."
+            if not isinstance(chapter, dict):
+                raise ValueError(missing)
+            if "content_file" in chapter:
+                ref = chapter["content_file"]
+                if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
+                    raise ValueError(missing)
+            # Explicit inline text, including an empty string, belongs to resource metadata.
+            elif not isinstance(chapter.get("content"), str):
+                raise ValueError(missing)
+
+            title = chapter.get("title")
+            if not isinstance(title, str) or not title.strip() or len(title.strip()) > 255:
+                raise ValueError(f"Książka {activity.ref!r}: nieprawidłowy tytuł rozdziału nr {index}.")
+            if not isinstance(chapter.get("subchapter", False), bool):
                 raise ValueError(
-                    f"Książka {activity.ref!r}: brak treści rozdziału nr {index}."
+                    f"Książka {activity.ref!r}: subchapter rozdziału nr {index} musi być wartością logiczną."
                 )
     elif activity.kind == "quiz":
         ref = activity.resource.get("questions_file")
