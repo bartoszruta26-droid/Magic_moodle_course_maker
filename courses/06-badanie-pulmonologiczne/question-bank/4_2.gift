@@ -33,3 +33,15 @@
 =Nie. Trzeba ustalić zastosowane kryterium końca i odrębną ocenę FVC.#Nie rozstrzyga się jakości próby na podstawie jednej cechy.
 ~Tak, i od razu dowodzi nieakceptowalności każdego FEV₁.#Kryteria końcowej części manewru nie są automatycznie kryteriami FEV₁.
 }
+
+::PUL_04_02_07::W jednej serii u dorosłej osoby pracownia uznała za akceptowalne trzy wyniki FEV₁ i dwa wyniki FVC. W obu parametrach różnica między dwiema największymi wartościami mieści się w 0,150 l. Co wynika z tabeli jakości ATS/ERS? {
+=FEV₁ ma stopień A, a FVC stopień B. To oceny jakości pomiaru.#Liczbę akceptowalnych wyników i ich różnicę uwzględnia się osobno dla obu parametrów.
+~Cała seria ma jedną ocenę A, bo powtarzalność jest podobna.#Osobne oceny mogą być różne ze względu na liczbę akceptowalnych wartości.
+~Przewaga litery A nad B potwierdza obturację.#Litery nie opisują wzorca czynnościowego ani choroby.
+}
+
+::PUL_04_02_08::Przed lekiem FVC ma stopień A. Po leku nie ma ani akceptowalnej, ani użytecznej wartości FVC. Jak odczytać ten raport? {
+=Po leku FVC ma stopień F; nie należy kopiować wyniku sprzed leku ani wpisywać zera.#Zestawy mają osobne oceny jakości, a brak wartości nie jest pomiarem zera.
+~Po leku FVC ma stopień U, bo wcześniej było A.#Stopień U wymaga co najmniej jednej użytecznej wartości w ocenianym zestawie.
+~Stopień A sprzed leku obowiązuje również po leku.#Oceny nie przenosi się między zestawami.
+}

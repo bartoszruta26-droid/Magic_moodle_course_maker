@@ -1,0 +1,5 @@
+"id","sytuacja_fikcyjna","sposob_sprawdzenia","oczekiwany_wniosek"
+"JS1","U osoby dorosłej przed lekiem trzy akceptowalne FEV₁; dwie największe to 2,93 i 2,82 l. Dwie akceptowalne FVC: 3,82 i 3,72 l.","Odejmij dwie największe liczby osobno i odczytaj liczby akceptowalnych prób.","FEV₁ A; FVC B w tym zestawie. Litery nie określają stanu płuc."
+"JS2","Dla FVC po leku brak prób akceptowalnych; jedna próba użyteczna.","Rozdziel akceptowalność i użyteczność.","FVC U po leku; nie przenoś tej litery na FEV₁."
+"JS3","Dla FVC nie ma próby użytecznej ani akceptowalnej.","Ustal czy dostępna jest realna wartość do ilorazu.","FVC F; nie wpisuj zera ani nie licz na jego podstawie."
+"JS4","Raport wskazuje FVC A przed lekiem, lecz nie podaje jakości FVC po leku.","Sprawdź zestaw prób i zapytaj pracownię o brak.","Ocena po leku nieznana; A z pierwszej serii jej nie zastępuje."

@@ -59,6 +59,18 @@ Na krzywej **przepływ–objętość** odczytujesz przepływ (oś pionowa, l/s) 
 
 W [karcie krzywych](materialy/4_2_karta_krzywych.csv) zapisz obserwację, ograniczenie oraz jedno pytanie do osoby wykonującej badanie. Nie dopisuj wzorca choroby na podstawie kształtu szkicowego wykresu.
 
+### 4.2.B. Ocena jakości serii: osobno FEV₁, osobno FVC
+
+Ocena jakości nie jest oceną zdrowia płuc. W standardzie technicznym ATS/ERS [1, tabela 10] literę przypisuje się całej serii prób, nie pojedynczej krzywej. Oblicza się ją osobno dla FEV₁ i FVC, a jeśli wykonano spirometrię przed i po leku, także osobno dla tych dwóch zestawów. Powtarzalność ocenia różnicę między dwiema największymi akceptowalnymi wartościami danego parametru. Nie zastępuje kryteriów akceptowalności pojedynczej próby.
+
+| Sytuacja w fikcyjnym raporcie dla osoby dorosłej | Co oznacza litera? | Czego z niej nie wynioskujemy? |
+|---|---|---|
+| FEV₁: 3 akceptowalne wartości; dwie największe to 2,93 i 2,82 l. FVC: 2 akceptowalne wartości, 3,82 i 3,72 l. | FEV₁ ma stopień A (różnica 0,11 l), a FVC stopień B (0,10 l; tylko dwie akceptowalne wartości). | Jedna wspólna litera nie opisuje poprawnie obu parametrów. Żadna litera nie przesądza, czy wynik jest prawidłowy. |
+| Dla FVC brak prób akceptowalnych, a co najmniej jedna jest użyteczna według kryteriów standardu. | FVC ma stopień U. W raporcie trzeba odróżnić wynik ograniczonej jakości od wartości spełniającej kryteria akceptowalności. | Litera U nie jest ani wynikiem prawidłowym, ani rozpoznaniem choroby. |
+| Dla FVC nie ma próby ani akceptowalnej, ani użytecznej. | FVC ma stopień F; brak podstaw do wpisania wartości jako wiarygodnego wyniku. | Nie zastępuj braku wyniku liczbą 0 i nie wyliczaj z takiego zera ilorazu. |
+
+**Ćwiczenie:** w [karcie jakości serii](materialy/4_2_karta_jakosci_serii.csv) wskaż, dla którego parametru i zestawu nadano literę. Przepisz jedno błędne zdanie z raportu, dodając ograniczenie, np. „Dla FVC w serii po leku nie uzyskano użytecznej wartości”. Przykłady nie odtwarzają pełnej tabeli ATS/ERS ani nie zastępują odrębnych kryteriów dla małych dzieci. O dalszej interpretacji rzeczywistego raportu decyduje uprawniony zespół zgodnie z lokalną procedurą.
+
 ## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
 
 Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.
@@ -70,4 +82,4 @@ Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.c
 1. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. Am J Respir Crit Care Med. 2019;200(8):e70–e88. [doi:10.1164/rccm.201908-1590ST](https://doi.org/10.1164/rccm.201908-1590ST).
 2. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60(1):2101499. [doi:10.1183/13993003.01499-2021](https://doi.org/10.1183/13993003.01499-2021).
 
-**Do uzupełnienia:** dokumentowanie jakości w różnych warunkach i odczyt kategorii sesji, następnie niezależna recenzja. Wymienione standardy międzynarodowe nie określają uprawnień klinicznych w Polsce.
+**Do uzupełnienia:** odczyt komentarza pracowni i ograniczeń poszczególnych serii, następnie niezależna recenzja. Wymienione standardy międzynarodowe nie określają uprawnień klinicznych w Polsce.
