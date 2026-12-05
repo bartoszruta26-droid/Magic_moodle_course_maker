@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-05T02:28:11.069Z",
+  "lastUpdatedUtc": "2026-12-05T03:33:09.668Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "bede9e63058d6746fa002986fbc618caa062d4f1",
+  "verifiedContentHead": "1d85b7994f8f82bc28b4bc57a3a537e0e436e46f",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.42.0-2",
     "budgetMinutes": 32,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "406917e14cb040a595311ef54f946751baee3547",
+    "baseline": "76ce87dc1dc7b9bffb342e984102b4ecf7631c41",
     "baselineCi": "not re-run on baseline",
     "mediaMetadataVerifiedNew": 1,
     "lessonMedia": {
@@ -20,7 +20,7 @@
       "2.4": 10,
       "2.5": 10,
       "2.6": 2,
-      "2.7": 1
+      "2.7": 2
     },
     "mediaPlayback": {
       "1038667317": "public Vimeo; first ~5.5 seconds progressed, English auto-caption track and timestamped transcript present; no full audio or syncing review; Spanish caption variant not counted",
@@ -28,7 +28,8 @@
       "pczc1sOgxMM": "Public YouTube video title, channel and 1:21 duration verified. After intentional start remained at 0:00, readyState 0; player signals captions unavailable in this attempt. Do not retry under identical conditions.",
       "2.5": "Seven new items verified at publisher or by provider metadata: four YouTube (200 oEmbed), two Ascension podcast pages, one Vatican Radio with audio element. Three prior items remain. All with PL text alternatives. No playback/CC/reuse verified.",
       "2.6": "Vatican News xIV64KHQpuo and 3hNjfpskjOs: official metadata and parallel Press Office transcript, no playback, CC or reuse.",
-      "pw0rPJ-mD2k": "UKGK publisher text and embedded ID, no playback, caption, independent provider metadata or reuse confirmation"
+      "pw0rPJ-mD2k": "UKGK publisher text and embedded ID, no playback, caption, independent provider metadata or reuse confirmation",
+      "Z15T7FR9-UQ": "official UGCC page and embedded ID, no playback, CC, provider metadata or reuse confirmation"
     },
     "giftValidatedNew": 0,
     "giftValidatedBankTotal": 148,
@@ -84,36 +85,36 @@
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
       "2.7": {
-        "chars": 56279,
-        "beforeBibliography": 49311,
-        "tables": 17,
+        "chars": 61070,
+        "beforeBibliography": 52943,
+        "tables": 18,
         "mermaid": 3,
         "svg": 5,
         "gift": 20,
-        "references": 21,
-        "distinctSources": 19,
+        "references": 24,
+        "distinctSources": 22,
         "cases": 15,
-        "videos": 1,
+        "videos": 2,
         "optionalMediaPages": 1,
-        "state": "draft; §5.14 KKK 1231–1233, 1242, 1290–1292 i CCEO 695 §1–2, 697, 710. SVG sprawdzone w renderze; HTML i 20 GIFT w XML. Nagranie UKGK: tylko potwierdzenie u wydawcy; odtwarzanie, napisy i ponowne użycie niezweryfikowane. Niezależna recenzja i Moodle otwarte."
+        "state": "draft; §5.15 warsztat o tekście dialogu vs CCEO. HTML i 20 GIFT→XML; pliki SVG niezmienione. Dwa materiały UKGK z tekstem i odsyłaczami potwierdzonymi u wydawcy; bez odtwarzania, napisów i ponownego użycia. Recenzja i Moodle otwarte."
       }
     },
     "contentCi": {
-      "sha": "bede9e63058d6746fa002986fbc618caa062d4f1",
+      "sha": "1d85b7994f8f82bc28b4bc57a3a537e0e436e46f",
       "total": 0,
       "success": 0,
       "state": "no checks reported at checkpoint"
     },
     "giftValidatedBankScope": "148 in preceding audit; bank unchanged in this cycle",
-    "startedAtUtc": "2026-12-05T02:26:01Z",
-    "deadlineAtUtc": "2026-12-05T02:58:01Z",
+    "startedAtUtc": "2026-12-05T03:30:33Z",
+    "deadlineAtUtc": "2026-12-05T04:02:33Z",
     "mediaMetadataLevel": "publisher entry and embedded ID only; player not verified"
   },
   "next": [
     {
       "id": "KAT-02-07-DRAFT",
       "state": "READY",
-      "work": "§5.14 dodano odczyt KKK i CCEO, SVG i pierwszą katechezę UKGK. Dalej: osobne nagrania z wiarygodnymi metadanymi, odtwarzanie i napisy, audyt prawny i niezależna recenzja, autoryzowany Moodle. Nie traktować materiału UKGK jako prawa partykularnego ani powtarzać identyfikatora filmu."
+      "work": "§5.15 dodał autorską kartę dialogu i odrębny odcinek o chryzmacji. Dalej: zweryfikować odtwarzanie/napisy w innych warunkach, poszukać dalszych adekwatnych źródeł z polską ścieżką, przeprowadzić niezależną recenzję i autoryzowany Moodle."
     },
     {
       "id": "KAT-02-06-NEXT",
@@ -169,7 +170,9 @@
     "cf161833ffe23b2f6eed91ff23cbd85cbc859bfb",
     "42b6eae180019eb761ffa68410d0efd8489b914a",
     "5016200e8b5dbc72a426bbc37b36f8da449e260e",
-    "bede9e63058d6746fa002986fbc618caa062d4f1"
+    "bede9e63058d6746fa002986fbc618caa062d4f1",
+    "3c42e67d3c09dae9e59c2a0152896d0b9859ab68",
+    "1d85b7994f8f82bc28b4bc57a3a537e0e436e46f"
   ],
   "references": [
     "course.md",
@@ -187,7 +190,7 @@
     "courses/kurs-katechetyczny/assets/02_02_justyn_katechizm_emaus.svg": "6f464cb96b73804d72b188ec8215a9fd0d51245c",
     "courses/kurs-katechetyczny/assets/02_02_trzy_kroki_scenariusza.svg": "b93639d426cd3444f58f416481b033c6f3f7d5d3",
     "courses/kurs-katechetyczny/audit/01_08_01_10_audyt.md": "734c0975f1957988781d3c0cb48f5b82d67c1b89",
-    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "7ebd012414076fa2f627b077afd87319746e7147",
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "9572817c8ddda3c473da103a913a728429913066",
     "courses/kurs-katechetyczny/course.md": "b866fc87e2c7fc362c362bbdca45672bd2a0371c",
     "courses/kurs-katechetyczny/01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md": "8a9be13611ba38940d234ad65d782bb5e776f833",
     "courses/kurs-katechetyczny/assets/01_12_test_zmiany_kontaktu.svg": "2e597998969792af5e62a003134b24995f440c74",
@@ -223,7 +226,7 @@
     "courses/kurs-katechetyczny/assets/02_06_karta_kep_synod.csv": "7d1de3d835730c5407706db3707b95e97a359722",
     "courses/kurs-katechetyczny/assets/02_06_posluga_a_zadanie.csv": "5cac29d46b1020b7906341aef4231e570b4e0f1b",
     "courses/kurs-katechetyczny/assets/02_06_luka_i_odeslanie.csv": "622fa1ed6885e77c3864292a7ea3434e58a83155",
-    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "db731899f27d4ca04b801da98bb6d1bb49644514",
+    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "4d0e4de06a5a76f16d33dcbccddf4b50344e96a2",
     "courses/kurs-katechetyczny/assets/02_07_karta_odczytu_cceo.csv": "2dc932aba7d76a2b3c9dcefbc94d349fc7d2a4be",
     "courses/kurs-katechetyczny/question-bank/02_07.gift": "f2e1f35377a31c1914b208e7ec1f918e6cafe8aa",
     "courses/kurs-katechetyczny/assets/02_07_karta_wersji_cceo.csv": "f437f441ccf5b47683399de28ef8cb1533f973a9",
@@ -235,8 +238,9 @@
     "courses/kurs-katechetyczny/assets/02_07_karta_zrodla_jubileusz.csv": "85251abae1734d95cbd9175409bd73f7616614cd",
     "courses/kurs-katechetyczny/assets/02_07_adresaci_kanonow_39_41.svg": "fb49c19641439f8a0255b826c4e3e5f5b39cf6ea",
     "courses/kurs-katechetyczny/assets/02_07_karta_komentarza_liturgicznego.csv": "db177dc82f3e26dcbd563146bf6a6efd737bbe11",
-    "courses/kurs-katechetyczny/assets/02_07_mapowanie_inicjacji.svg": "1d4a71e70822d5b34e0d60d853f3619504bf0f7e"
+    "courses/kurs-katechetyczny/assets/02_07_mapowanie_inicjacji.svg": "1d4a71e70822d5b34e0d60d853f3619504bf0f7e",
+    "courses/kurs-katechetyczny/assets/02_07_karta_dialogu_o_inicjacji.csv": "d84586d9b8e9b2da0d703ed9126b547e0acb74b0"
   },
-  "operationKey": "KAT-02-07-INITIATION-20261205T0230Z",
+  "operationKey": "KAT-02-07-DIALOGUE-20261205T0330Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
