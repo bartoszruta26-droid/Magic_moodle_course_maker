@@ -1,0 +1,5 @@
+id,obserwacja,co_zapisac,czego_nie_wnioskowac,nastepny_krok
+GW1,"Poranny i popołudniowy odczyt CO₂; różna liczba osób","Pora i liczba osób oraz warunki wentylacji","Że system zmienił sprawność","Ustalić warunki porównywalnych odczytów"
+GW2,"Po włączeniu filtra odczyt pyłu spadł a CO₂ się nie zmienił","Każdy wynik osobno z porą","Że potwierdzono poprawę wentylacji","Sprawdzić warunki filtracji i wymiany niezależnie"
+GW3,"Dwa odczyty CO₂ po różnych stronach sali; jeden przy twarzy","Miejsce i warunki każdego odczytu","Że jeden punkt opisuje całą salę","Sprawdzić instrukcję przyrządu i sposób pomiaru"
+GW4,"Działa alarm czujki CO; ktoś proponuje czekać na odczyt CO₂","Alarm CO; nie uzależniać reakcji od CO₂","Że odczyt CO₂ może odwołać alarm","Opuścić zagrożone miejsce i wezwać pomoc"

@@ -624,6 +624,25 @@ Jak odróżnić stężenie zewnętrzne od ekspozycji osobistej?
 
 Nie stosuj ozonowania w obecności ludzi.
 
+### 1.11.15.A. CO₂, CO i pył: trzy pomiary, trzy pytania
+
+**Cel:** rozpoznać, kiedy odczyt CO₂ pomaga rozmawiać o wentylacji, a kiedy potrzebne są inne dane lub natychmiastowe działanie. W brytyjskim poradniku HSE dla miejsc pracy monitor CO₂ jest pomocniczym wskaźnikiem wentylacji, a nie potwierdzeniem bezpieczeństwa powietrza [1]. W ćwiczeniu wykorzystujemy tę różnicę pojęć, nie przenosimy brytyjskich progów ani obowiązków na polskie mieszkania.
+
+| Sygnał | O czym informuje w ćwiczeniu? | Czego sam nie rozstrzyga? |
+|---|---|---|
+| Odczyt CO₂ w zajętej sali | Jak zmienia się CO₂ w miejscu pomiaru, przy określonej liczbie osób i warunkach wymiany powietrza | Poziomu CO, pyłu ani całkowitego bezpieczeństwa sali |
+| Odczyt pyłu PM2,5 | Jak opisany przyrząd oszacował stężenie frakcji pyłu w określonym miejscu i czasie | Czy wentylacja jest wystarczająca ani jakie są stężenia gazów |
+| Alarm właściwej czujki CO | Ostrzega przed możliwym zagrożeniem tlenkiem węgla [2] | Z jakiego urządzenia pochodzi zagrożenie ani czy u osób doszło do zatrucia |
+
+**Porównuj warunki, nie same liczby.** Dwa odczyty CO₂ w tej samej sali mogą różnić się dlatego, że zmieniła się liczba osób, czas ich pobytu lub warunki pomiaru. Zapisz te warunki i unikaj pomiaru tuż przy twarzy. Jeżeli po włączeniu filtracji spada odczyt pyłu, a CO₂ nie spada, obserwacje nie muszą sobie przeczyć: filtracja cząstek i wymiana powietrza to odmienne działania [1]. Nie wyprowadzaj z tego pojedynczego porównania wniosków o skuteczności konkretnego urządzenia.
+
+**Granica bezpieczeństwa:** przy alarmie czujki CO lub podejrzeniu zaczadzenia opuść zagrożone miejsce i wezwij pomoc z bezpiecznego miejsca (112 w Polsce). Nie używaj odczytu CO₂ do odwołania alarmu ani nie czekaj na kolejne pomiary [2].
+
+**Ćwiczenie:** dla przypadków GW1–GW4 z [karty gazów i wentylacji](media/1_11_karta_gazow_i_wentylacji.csv) zapisz, co zmierzono, czego nie wiadomo i czy jest to sprawa techniczna do wyjaśnienia, czy sytuacja alarmowa. W GW1 zacznij od wskazania różnicy w liczbie osób. W GW4 właściwa odpowiedź nie wymaga wykonania kolejnego pomiaru.
+
+1. Health and Safety Executive. *Using CO₂ monitors: Ventilation in the workplace*. [Poradnik HSE](https://www.hse.gov.uk/Ventilation/using-co2-monitors.htm) (dostęp: 5.12.2026).
+2. Komenda Miejska Państwowej Straży Pożarnej w Szczecinie. [Tlenek węgla: dlaczego jest niebezpieczny i jak się chronić?](https://www.gov.pl/web/kmpsp-szczecin/tlenek-wegla--cichy-zabojca-dlaczego-jest-tak-niebezpieczny-i-jak-sie-chronic) (dostęp: 5.12.2026).
+
 ## 1.11.16. Wilgoć i pleśń
 
 ### Pogłębienie kliniczne — Wilgotność budynku

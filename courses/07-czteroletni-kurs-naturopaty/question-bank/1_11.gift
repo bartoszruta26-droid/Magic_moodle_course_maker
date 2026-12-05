@@ -87,3 +87,15 @@
 ~Zapisać, że wykryto konkretny rodzaj pleśni.#Wzorzec pojawiania się plamy nie identyfikuje mikroorganizmu.
 ~Uznać, że brak zapachu wyklucza wilgoć w przegrodzie.#Brak jednego wskaźnika nie obala obserwacji innego.
 }
+
+::NAT_01_11_16::Czy odczyt CO₂ pozwala wykluczyć zagrożenie tlenkiem węgla? {
+=Nie. Miernik CO₂ i czujka CO służą do wykrywania różnych gazów.#Nie rozstrzygaj o alarmie czadu na podstawie CO₂.
+~Tak, jeśli odczyt wykonano w tym samym pokoju.#To samo miejsce nie zmienia rodzaju pomiaru.
+~Tak, gdy spadło stężenie pyłu.#Pomiar pyłu nie określa stężenia CO.
+}
+
+::NAT_01_11_17::W zajętej sali po włączeniu filtra spadł odczyt pyłu, a CO₂ pozostał podobny. Jak opisać ten wynik? {
+~Pomiary wzajemnie się wykluczają.#Dotyczą różnych wielkości.
+=Zapisać oba wyniki oddzielnie i nie wnioskować o wymianie powietrza ze spadku pyłu.#Filtracja cząstek nie zastępuje wymiany powietrza.
+~Odczyt pyłu dowodzi, że nie ma już żadnych zanieczyszczeń.#Nie oceniono wszystkich zanieczyszczeń.
+}
