@@ -214,3 +214,17 @@
 ~Prawidłowy wynik próby z niskiego krzesła#Tego ruchu nie obserwowano.
 ~Wniosek o przyczynie neurologicznej na podstawie samego bólu#Opis ograniczenia nie ustala przyczyny.
 }
+
+::NEURO_16_12_zrozumienie_bariera::Osoba wybiera komunikat pisemny i po jego odczytaniu podaje miejsce, ale nie wie z kim się skontaktować. Co odnotować? {
+=Zapisz użyty kanał i potwierdzony element, popraw brakującą informację i sprawdź ją ponownie#Częściowe odtworzenie nie potwierdza całości przekazu.
+~Zapisz pełne zrozumienie bo wiadomość odczytano#Dostęp do treści nie jest dowodem zrozumienia.
+~Wpisać wynik testu poznawczego na podstawie odpowiedzi#To ćwiczenie komunikacji, nie test poznawczy.
+~Zastąpić kontakt z osobą informacją od opiekuna#Odpowiedź opiekuna nie jest odpowiedzią osoby.
+}
+
+::NEURO_16_12_zrozumienie_opiekun::Opiekun poprawnie odtwarza kolejny krok, ale osoba nie miała możliwości własnej odpowiedzi. Co jest uzasadnione? {
+=Odnotować odpowiedź opiekuna osobno i uznać zrozumienie osoby za niepotwierdzone#Trzeba oznaczyć źródło odpowiedzi i zaproponować dostępny sposób sprawdzenia.
+~Wpisać że obie osoby zrozumiały informację#Odpowiedziała tylko jedna osoba.
+~Uznać że osoba odmówiła współpracy#Brak możliwości odpowiedzi nie jest odmową.
+~Zapisać krok jako wykonany#Odtworzenie informacji nie potwierdza jej wykonania.
+}
