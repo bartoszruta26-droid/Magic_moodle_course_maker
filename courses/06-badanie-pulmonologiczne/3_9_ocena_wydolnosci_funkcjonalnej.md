@@ -39,10 +39,24 @@ flowchart TD
 
 Uzupełnij [kartę porównania (CSV)](materialy/3_9_karta_porownania_prob.csv) lub zapisz: **typ próby / faza obserwacji / warunki / status / granica wniosku**. W scence przerwania nie proponuj kontynuacji ani modyfikacji tlenu. W sytuacji rzeczywistej nie organizuj samodzielnie próby na podstawie tej lekcji; zespół stosuje własne procedury kwalifikacji i przerwania.
 
-[Trzy pytania GIFT](question-bank/3_9.gift) sprawdzają różnice między zakończeniem, porównywalnością i fazą odczytu.
+[Pięć pytań GIFT](question-bank/3_9.gift) sprawdzają różnice między zakończeniem, porównywalnością i fazą odczytu.
+
+### 3.1. Dystans, duszność i cel osoby to różne wyniki
+
+W ocenie rehabilitacji ATS omawia odrębnie m.in. zdolność wysiłkową, duszność i jakość życia związaną ze zdrowiem [2]. Jeden dobrze udokumentowany wynik nie zastępuje pozostałych. W fikcyjnym zestawieniu opisz dla każdej domeny **co zebrano, jak i kiedy**. Jeśli osoba relacjonuje łatwiejsze zakupy, zapisz to jako informację o konkretnej czynności; nie zamieniaj jednej wypowiedzi na wynik kwestionariusza jakości życia.
+
+| Karta | Dwa wyniki w obserwacji | Jak zapisać bez zbyt szerokiego wniosku |
+| --- | --- | --- |
+| M1 | Porównywalny dystans nie zmienił się, natomiast osoba opisuje mniejszą duszność przy tej samej codziennej czynności. | Zachowaj oba wyniki. Nie skreślaj relacji z powodu niezmienionego dystansu. |
+| M2 | Dystans wzrósł, ale nic nie wiadomo o codziennym funkcjonowaniu. | Podaj wynik próby i brak danych o funkcjonowaniu. Nie dopisuj poprawy w domu. |
+| M3 | Osoba zgłasza łatwiejsze wyjście z domu po zmianie organizacji dojazdu. Nie wykonano powtórnego pomiaru. | Wskaż zmianę zgłoszoną w konkretnym kontekście. Nie przypisuj jej zmierzonej poprawie wydolności. |
+| M4 | Późniejsza karta użyła innego narzędzia do opisu duszności. | Podaj, które narzędzie kiedy zastosowano. Nie odejmuj wartości z odmiennych skal. |
+
+[Arkusz domen (CSV)](materialy/3_9_karta_roznych_wynikow.csv) można zastąpić zapisem **wynik próby / objaw / wykonanie czynności / czego nie oceniono**. Uczestnik ma sformułować jedno zdanie dla M1 i drugie dla M2, bez łączenia domen w werdykt „rehabilitacja skuteczna” lub „nieskuteczna”. Dwa wyniki mogą się różnić, nie będąc sprzeczne. Materiał nie ustala progu klinicznie istotnej zmiany dla konkretnej osoby.
 
 ## 4. Źródła i materiały
 
 Nie dodano nagrania. Schemat z wariantem tekstowym, tabela i karta CSV pozwalają przeprowadzić ćwiczenie bez odtwarzacza.
 
 1. Holland AE, Spruit MA, Troosters T, et al. [An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease](https://doi.org/10.1183/09031936.00150314). Eur Respir J. 2014;44(6):1428–1446. Standaryzacja i interpretacja, EN, odczyt 5 gru 2026. Przywołano warunki porównywania i efekt uczenia, nie zalecenia dotyczące rozpoczęcia lub przerwania próby.
+2. Rochester CL, Alison JA, Carlin B, et al. [Pulmonary Rehabilitation for Adults with Chronic Respiratory Disease: An Official American Thoracic Society Clinical Practice Guideline](https://pubmed.ncbi.nlm.nih.gov/37581410/). Am J Respir Crit Care Med. 2023;208(4):e7–e26. doi:10.1164/rccm.202306-1066ST. Wytyczne ATS, EN; odczyt 5 gru 2026. Przywołano odrębne domeny wyników, nie kwalifikację do programu.
