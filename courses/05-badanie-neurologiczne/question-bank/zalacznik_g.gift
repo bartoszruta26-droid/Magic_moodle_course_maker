@@ -45,3 +45,15 @@
 ~Jedno zdarzenie na dwadzieścia cztery osoby bez żadnych braków.#Nie przypisuj braku zdarzenia osobom bez pełnej obserwacji.
 ~Cztery osoby z definicji nie miały zdarzeń.#Brak obserwacji nie rozstrzyga wyniku.
 }
+
+::NEU_ZG_09::Czy wystarczy napisać „badanie zaślepione”, jeśli nie podano, kto nie znał którego wyniku? {
+~Tak, oba kierunki są wtedy automatycznie potwierdzone.#Potrzebny jest opis ról i dostępnych informacji.
+=Nie. Oznacz osobno dostęp osoby interpretującej test i osoby ustalającej odniesienie.#STARD 13a i 13b rozróżniają oba kierunki.
+~Tak, jeśli wszyscy otrzymali obie oceny.#Kompletność ocen nie rozstrzyga dostępu do wyników.
+}
+
+::NEU_ZG_10::Oceniający znał wywiad, ale nie znał wyniku standardu odniesienia. Jak to zapisać? {
+=Wywiad był dostępny, wynik odniesienia nie. Są to osobne informacje.#Nie utożsamiaj danych klinicznych z wynikiem odniesienia.
+~Dostęp do wywiadu oznacza dostęp do wyniku odniesienia.#Nie ma takiej zależności w opisie.
+~Oceniający nie znał żadnych danych.#Zapis ukrywa dostęp do wywiadu.
+}

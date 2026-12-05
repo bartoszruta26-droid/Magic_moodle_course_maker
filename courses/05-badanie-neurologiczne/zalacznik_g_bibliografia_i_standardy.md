@@ -141,6 +141,19 @@ STARD 2015 [19], pkt 25, uwzględnia raportowanie zdarzeń niepożądanych zwią
 
 **Ćwiczenie:** uzupełnij [kartę obserwacji (CSV)](materialy/zalacznik-g-zdarzenia.csv) i zapisz osobno: *zero przy określonej obserwacji* i *brak informacji*. W H3 wskaż, ilu osób dotyczy brak pełnego zapisu, nie zgadując ich wyniku. Te liczby są wymyślone i nie opisują ryzyka żadnego badania neurologicznego.
 
+### G.3.8. Kto znał który wynik przed oceną?
+
+W §G.3.2 pytaliśmy, kogo skierowano do weryfikacji. Teraz zakładamy, że każdy uczestnik miał obie oceny. Nadal trzeba sprawdzić, kto i kiedy otrzymał dostęp do drugiego wyniku. STARD [19], pkt 13a i 13b, formułuje to w dwóch kierunkach: informacje dostępne dla wykonawcy lub interpretującego oceniany test oraz informacje dostępne dla osoby oceniającej standard odniesienia. Wynik innego testu i wcześniej znane dane kliniczne zapisuj jako osobne kategorie.
+
+| Karta | Kto czyta test oceniany? | Kto ustala standard odniesienia? | Co wolno zapisać? |
+| --- | --- | --- | --- |
+| Z1 | Zna wcześniej zebrany wywiad, nie zna wyniku odniesienia. | Nie widzi wyniku testu. | Wzajemne wyniki nie były dostępne; przynajmniej jedna osoba znała część danych klinicznych. |
+| Z2 | Nie zna wyniku odniesienia. | Przed decyzją widzi wynik testu ocenianego. | Opisano dostęp jednostronny. Nie można opisać obu ocen jako niezależnych od wzajemnych wyników. |
+| Z3 | Autorzy piszą jedynie „ocena zaślepiona”. | Nie podano osobnej informacji. | Brakuje danych o obu kierunkach i o tym, czego dotyczyło ograniczenie. |
+| Z4 | Oba wyniki połączono po zamknięciu i zapisaniu obu ocen; odmiennego wcześniejszego dostępu nie opisano. | Dane połączono na etapie analizy. | Późniejsze zestawienie nie dowodzi znajomości wyniku przed oceną. Brakujący opis wcześniejszego dostępu pozostaje otwarty. |
+
+W Z2 wcześniejszy dostęp może wpływać na decyzję, ale z samego opisu nie wyprowadzaj wielkości ani kierunku błędu. Z kolei wzmianka o znanym wywiadzie w Z1 nie oznacza, że oceniający widział drugi wynik. Zamiast oceniać publikację jednym słowem, uzupełnij [kartę dostępu (CSV)](materialy/zalacznik-g-dostep-do-wynikow.csv): **rola / informacja / moment / czy opis jest wystarczający**. To ćwiczenie oceny publikacji, nie zalecenie odłączania informacji w opiece nad pacjentem.
+
 ## G.4. Przegląd przed kolejną edycją
 
 1. Potwierdź tytuł, wydawcę, wersję lub datę aktualizacji na stronie dokumentu. Jeśli widzisz jedynie datę przeglądu serwisu, nie wpisuj jej jako daty zalecenia.

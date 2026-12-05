@@ -1,0 +1,5 @@
+id,test_oceniany,standard_odniesienia,wniosek
+Z1,Wywiad dostępny bez wyniku odniesienia,Wynik testu niedostępny,Rozdzielić wywiad od wyników
+Z2,Wynik odniesienia niedostępny,Wynik testu znany przed decyzją,Jawnie opisać jednostronny dostęp
+Z3,Ogólna etykieta,Nie podano,Brak danych o obu kierunkach
+Z4,Wyniki połączono po ocenach,Zestawiono przy analizie,Nie dopisywać wcześniejszego dostępu
