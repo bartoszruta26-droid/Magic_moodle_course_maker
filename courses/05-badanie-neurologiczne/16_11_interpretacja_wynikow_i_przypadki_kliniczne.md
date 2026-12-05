@@ -321,7 +321,7 @@ W ćwiczeniu prowadzimy dwa oddzielne zapisy. **Opis inspirowany ICF** odpowiada
 
 W [spisie modułu](course.md) odszukaj ćwiczenia pełnego badania z numerem 16.12. Z tej lekcji zabierz trzy decyzje: czy ze względu na stan trzeba przerwać lub zaniechać zadań, jakie dane rzeczywiście zmieniają interpretację oraz co odbiorca ma zrobić po otrzymaniu przekazu. Dobry przebieg symulacji nie musi oznaczać, że wypełniono wszystkie pola lub że każdą próbę warto było wykonać. Zakończenie z bezpiecznym przekazaniem po rozpoznaniu alarmu jest poprawnym wynikiem scenariusza.
 
-**Do samosprawdzenia:** 16 pytań GIFT z informacją zwrotną **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**. Po każdym niepewnym pytaniu wskaż, czy brakowało czasu, jakości próby, dowodu anatomicznego czy informacji o zakresie roli. Nie zaliczaj odpowiedzi „sprawdzę wszystko od początku”, jeżeli da się wskazać konkretną czynność lub bezpiecznie odstąpić. W wersji papierowej udziel odpowiedzi słowami zamiast odtwarzać znak punktujący z banku.
+**Do samosprawdzenia:** 20 pytań GIFT z informacją zwrotną przy każdej odpowiedzi **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**. Po każdym niepewnym pytaniu wskaż, czy brakowało czasu, jakości próby, dowodu anatomicznego czy informacji o zakresie roli. Nie zaliczaj odpowiedzi „sprawdzę wszystko od początku”, jeżeli da się wskazać konkretną czynność lub bezpiecznie odstąpić. W wersji papierowej udziel odpowiedzi słowami zamiast odtwarzać znak punktujący z banku.
 
 W zakończeniu opisz dwa krótkie komunikaty. Pierwszy, dla uczestnika, zawiera informację zwrotną o sposobie rozumowania. Drugi, dla odbiorcy opieki, zawiera tylko dane potrzebne do przejęcia zadania. Nie mieszaj tych ról i nie udostępniaj rzeczywistych danych osobowych do arkusza kursu.
 
@@ -340,7 +340,7 @@ Sprawdzenie odnośników i metadanych: **4 grudnia 2026 r.** Filmy wybrano ze wz
 ## Bibliografia
 
 1. Pacjent.gov.pl. Niespodziewany udar [Internet]. [dostęp 4 grudnia 2026]. [Polski materiał edukacyjny](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar).
-2. National Institute for Health and Care Excellence. Suspected neurological conditions: recognition and referral. NG127, 1.7 i 1.10 [Internet]. London: NICE [dostęp 4 grudnia 2026]. [Zalecenia dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16).
+2. National Institute for Health and Care Excellence. Suspected neurological conditions: recognition and referral. NG127, 1.7 i 1.10 [Internet]. London: NICE [dostęp 4 grudnia 2026; ponowna kontrola zalecenia dotyczącego zespołu ogona końskiego 5 grudnia 2026]. [Zalecenia dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16).
 
 3. Samsudin MA, Manokaran T, Ali MS, Jamaluddin AAA, Sashideran DP, Heng PT, et al. Systematic Localisation Based on History and Clinical Examination. Malays J Med Sci. 2024;31(6):217–256. doi:10.21315/mjms2024.31.6.17. [Publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC11740810/).
 4. Robblee J, Katzberg H. Distinguishing Radiculopathies from Mononeuropathies. Front Neurol. 2016;7:111. doi:10.3389/fneur.2016.00111. [Publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC4942461/).
