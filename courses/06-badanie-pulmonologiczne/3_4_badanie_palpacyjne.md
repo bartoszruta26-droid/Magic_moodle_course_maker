@@ -45,11 +45,35 @@ flowchart TD
 
 Odczytaj [karty P1–P4 (CSV)](materialy/3_4_karty_opisu_palpacji.csv) albo użyj tabeli. Dla każdej zapisz źródło informacji, warunek porównania i to, czego nie oceniono. Druga osoba ma wskazać zdanie, które najbardziej naraża na pomylenie braku badania z wynikiem prawidłowym.
 
+### 3.1. Powtórka: odczyt dwóch zapisów bez dopisywania wyniku
+
+Celem jest odtworzenie, **kto, co i kiedy** stwierdził. Napis „symetrycznie” bez zakresu nie oznacza, że każdy element badania wykonano w porównywalnych warunkach. Z kolei określenie „dziś boli przy ruchu” może być trafnym opisem dolegliwości, ale nie jest wynikiem palpacji. Zapis wcześniejszy ma swoją datę, zakres i autora. Zachowujemy go jako dane historyczne, zamiast przepisywać bez oznaczenia do bieżącego wpisu.
+
+| Status | Dopuszczalny skrót w ćwiczeniu | Błąd w kopii podsumowania |
+|---|---|---|
+| Obserwacja z tej oceny | „Prowadzący opisał prawą okolicę; warunki zapisano na karcie”. | Rozciągnięcie oceny na drugą stronę lub na inne składowe badania. |
+| Relacja osoby | „Według osoby bolesność pojawia się przy zmianie pozycji”. | Przedstawienie tej relacji jako cechy odkrytej przez badającego. |
+| Nie oceniono | „Pole przesłonięte, nie oceniono; dalszej próby nie planowano w tej symulacji”. | Wpisanie wyniku prawidłowego albo punktacji zerowej. |
+| Oceny nieporównywalne | „Dwa opisy dotyczą odmiennych pozycji i innych okolic”. | Wyprowadzenie wniosku o zmianie między badaniami bez wspólnej podstawy. |
+
+**Ćwiczenie na papierze:** użyj [karty źródeł i warunków](materialy/3_4_karta_zrodla_obserwacji.csv). Każdy zapis oznacz jako: bieżąca obserwacja, relacja, dokument historyczny albo brak oceny; można wskazać więcej niż jedno źródło, ale każde opisuje odrębne zdanie. Nie oceniaj nikogo dotykiem. W fikcyjnym przekazaniu podaj najpierw powód rozmowy, potem tylko przydatne tło, udokumentowaną obserwację i pytanie do odbiorcy. To zastosowanie schematu SBAR z TeamSTEPPS [5], nie instrukcja rozpoznania ani obowiązujący wzór dokumentacji w Polsce.
+
+| Karta | Materiał fikcyjny | Klucz do odczytu |
+|---|---|---|
+| D1 | Wczorajszy wpis mówi o symetrii przy ocenie w siadzie. Dziś oceniono tylko jeden obszar. | Wczoraj: dane historyczne. Dziś: jeden obszar; brak porównywalnej oceny obu stron. Nie potwierdzono poprawy ani pogorszenia. |
+| D2 | Osoba zgłasza bolesność przy ruchu; na karcie nie ma oceny palpacyjnej tej okolicy. | Zachowaj relację i brak badania jako dwa fakty. Nie wpisuj „bolesny przy palpacji”. |
+| D3 | Jeden wpis opisuje wrażenie ucieplenia, drugi podaje pomiar temperatury ciała inną metodą. | Nie utożsamiaj dwóch opisów. Zanotuj rodzaj danych; jeden nie unieważnia drugiego. |
+| D4 | W notatce „bez odchyleń” nie podano elementu oceny ani warunków. | Poinformuj odbiorcę o niepełnej notatce i poproś o doprecyzowanie. Nie wypełniaj brakujących pól. |
+
+W osobnym wariancie ostrego pogorszenia ćwiczący nie wstrzymuje przekazania dla porządkowania notatek: mówi, co zauważono i czego potrzebuje odbiorca, zgodnie ze ścieżką z §1 [3]. Żaden zapis ćwiczeniowy nie stwierdza rozpoznania ani działania terapeutycznego.
+
 ## 4. Materiały internetowe i piśmiennictwo Vancouver
 
 1. Rzecznik Praw Pacjenta. [Prawo do wyrażania zgody na udzielenie świadczeń zdrowotnych](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych) [Internet; cyt. 5 gru 2026]. Polska, PL; informacja oficjalna, nie skrót wyjątków prawnych.
 2. Rzecznik Praw Pacjenta. [Prawo pacjenta do godności i intymności](https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi) [Internet; cyt. 5 gru 2026]. Polska, PL; do omówienia warunków oceny.
 3. Resuscitation Council UK. [The ABCDE Approach](https://www.resus.org.uk/library/abcde-approach) [Internet; aktualizacja lip 2024; cyt. 5 gru 2026]. Wielka Brytania, EN; do omówienia priorytetu wezwania pomocy, nie do odtwarzania procedur na uczestnikach.
 4. Tuteur PG. [Chest examination](https://www.ncbi.nlm.nih.gov/books/NBK368/). In: Walker HK, Hall WD, Hurst JW, editors. Clinical Methods: The History, Physical, and Laboratory Examinations. 3rd ed. Boston: Butterworths; 1990. Chapter 46. EN; odczyt 5 gru 2026. Klasyczny opis metodyki; nie zastępuje bieżących zaleceń klinicznych.
+
+5. Agency for Healthcare Research and Quality. [Tool: SBAR](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html) [Internet; cyt. 5 gru 2026]. USA, EN; struktura komunikacji zespołu, nie wytyczna rozpoznawania przyczyn objawów.
 
 W tej wersji nie dodano filmu. Całe ćwiczenie jest dostępne w tekście. Niezależna recenzja kliniczna, uzupełnienie metodyki pod nadzorem i import Moodle pozostają otwarte.

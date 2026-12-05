@@ -139,6 +139,8 @@
 - Ruch paradoksalny i zaciąganie przestrzeni międzyżebrowych
 - Blizny, zmiany skórne i krążenie oboczne
 ### 3.4. Badanie palpacyjne
+
+- [Karta źródeł i warunków zapisu (CSV)](materialy/3_4_karta_zrodla_obserwacji.csv)
 - [Szkic: zakres oceny, porównywalność i granice opisu](3_4_badanie_palpacyjne.md)
 - Ocena bolesności i ucieplenia
 - Rozprężanie klatki piersiowej
