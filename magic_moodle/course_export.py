@@ -70,6 +70,15 @@ def _require_export_content(activity: Activity) -> None:
         ref = activity.resource.get("questions_file")
         if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
             raise ValueError(f"Quiz {activity.ref!r}: brak pliku pytań.")
+        source = activity.content[ref]
+        # Detect a placeholder without normalizing the content stored in the manifest.
+        if not isinstance(source, str) or not source.lstrip("\ufeff").strip():
+            raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
+        if Path(ref).suffix.casefold() == ".gift" and not any(
+            line and not line.startswith(("//", "$CATEGORY:"))
+            for line in (line.strip() for line in source.lstrip("\ufeff").splitlines())
+        ):
+            raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
     elif activity.kind == "assignment" and "markdown_file" in activity.resource:
         ref = activity.resource["markdown_file"]
         if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:

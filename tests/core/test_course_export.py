@@ -511,3 +511,30 @@ def test_export_refuses_nonboolean_book_subchapter_flag(tmp_path):
         with pytest.raises(ValueError, match="subchapter rozdziału nr 1 musi być wartością logiczną"):
             export_course_json(load_course(source), output)
         assert not output.parent.exists()
+
+def test_export_preserves_existing_manifest_for_empty_or_comment_only_question_file(tmp_path):
+    import pytest
+
+    source = tmp_path / "source"
+    quiz = _source_with_file_activity(source, "quiz")
+    quiz.mkdir()
+    (quiz / "quiz.yaml").write_text("questions_file: synthetic.gift\n", encoding="utf-8")
+    questions = quiz / "synthetic.gift"
+    output = tmp_path / "existing.json"
+    output.write_bytes(b"previous output")
+    for placeholder in ("", " \n\t", "\ufeff  \n // reserved\n\t// second comment\n"):
+        questions.write_text(placeholder, encoding="utf-8")
+        with pytest.raises(ValueError, match="pusty plik pytań"):
+            export_course_json(load_course(source), output)
+        assert output.read_bytes() == b"previous output"
+
+
+def test_export_keeps_question_source_bytes_when_comments_accompany_content(tmp_path):
+    source = tmp_path / "source"
+    quiz = _source_with_file_activity(source, "quiz")
+    quiz.mkdir()
+    (quiz / "quiz.yaml").write_text("questions_file: synthetic.GIFT\n", encoding="utf-8")
+    raw = "// komentarz roboczy\n\n::test::Próba? {=Tak ~Nie}\n"
+    (quiz / "synthetic.GIFT").write_text(raw, encoding="utf-8")
+    manifest = course_manifest(load_course(source))
+    assert manifest["sections"][0]["activities"][0]["content"] == {"synthetic.GIFT": raw}
