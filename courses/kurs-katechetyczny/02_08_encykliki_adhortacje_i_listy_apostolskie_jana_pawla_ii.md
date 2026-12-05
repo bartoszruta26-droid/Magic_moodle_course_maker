@@ -124,6 +124,21 @@ flowchart TD
 
 Wypełnij [kartę współpracy (CSV)](assets/02_08_karta_katechezy_rodzinnej.csv). Najpierw nazwij tezę i numer dokumentu. Następnie zaproponuj jeden wykonalny krok w modelowej sytuacji i powiedz, czego z tekstu nie da się rozstrzygnąć, np. organizacji zajęć lub danych, jakich wymaga miejscowy program. W parach porównaj odpowiedzi bez opisywania prywatnego życia uczestników. Dla prowadzącego kryterium jest jasne rozdzielenie źródła, interpretacji i metody ćwiczenia, nie zgodność praktyk domowych z jednym szablonem.
 
+### 2.7. Dialog ekumeniczny: ku jedności bez zacierania różnic
+
+W *Ut unum sint*, nr 28⁹, Jan Paweł II wiąże dialog ekumeniczny z modlitwą i odróżnia go od zwykłej wymiany stanowisk. W nr 29 przywołuje soborowe wezwanie do usuwania niesprawiedliwych opisów innych chrześcijan, podkreśla wzajemność i mówi o dążeniu do jedności w prawdzie. Katecheza może uczynić z tego sprawdzalne zadanie: ustalić, czy poprawnie przedstawiono stanowisko rozmówcy, i odróżnić to, co obie strony już podzielają, od nierozstrzygniętego zagadnienia.
+
+Sprostowanie nieuczciwego opisu nie wymaga udawania zgody we wszystkim. I odwrotnie: nawet rzeczywista zgoda w jednym punkcie nie jest dowodem, że rozstrzygnięto pozostałe spory. Encyklika podaje kierunek dialogu; poniższa karta organizuje pracę nad tekstem. Nie wynika z niej zgoda na konkretne działanie liturgiczne, której trzeba szukać w odrębnym, właściwym źródle.
+
+| Karta | Fikcyjna sytuacja | Jak poprawić materiał? |
+| --- | --- | --- |
+| EK1 | Slajd przypisuje wszystkim innym chrześcijanom zdanie jednego rozmówcy. | Wskaż, komu rzeczywiście można przypisać wypowiedź. Stanowiska wspólnoty nie zgaduj z jednego przykładu. |
+| EK2 | Dwie strony zgodnie formułują jedną tezę, lecz rozumieją jej skutki odmiennie. | Zapisz wspólną tezę i otwartą różnicę w dwóch miejscach. |
+| EK3 | Uczestnik sądzi, że poprawienie krzywdzącego cytatu oznacza rezygnację z własnego stanowiska. | Oddziel rzetelne przedstawienie drugiej strony od zgody z jej stanowiskiem. |
+| EK4 | Zespół próbuje odczytać z nr 28 zgodę na konkretną praktykę liturgiczną. | Nie przenoś zasady dialogu na decyzję, której ustęp nie rozstrzyga. Wskaż potrzebę właściwego źródła. |
+
+Uzupełnij [kartę dialogu (CSV)](assets/02_08_karta_dialogu_ekumenicznego.csv). Zapisz osobno tezę Jana Pawła II, opis stanowiska w fikcyjnej scenie, ewentualny wspólny punkt i różnicę. Jeśli stanowiska nie uda się przypisać, oznacz je jako niepotwierdzone. Nie przypisuj hipotetycznych poglądów prawdziwej wspólnocie ani uczestnikom kursu.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -137,7 +152,7 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 
 ### 3.1. Samokontrola lektury
 
-[Dwanaście pytań GIFT](question-bank/02_08.gift) pozwala sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
+[Czternaście pytań GIFT](question-bank/02_08.gift) pozwala sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
 
 ## 4. Materiały audiowizualne i źródła internetowe
 
@@ -151,3 +166,4 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 6. Jan Paweł II. [Dives in misericordia](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html). Encyklika. 30 XI 1980; nr 14. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 7. Jan Paweł II. [Novo millennio ineunte](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html). List apostolski. 6 I 2001; nr 50. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 8. Jan Paweł II. [Familiaris consortio](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html). Adhortacja apostolska. 22 XI 1981; nr 39. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
+9. Jan Paweł II. [Ut unum sint](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25051995_ut-unum-sint.html). Encyklika. 25 V 1995; nr 28–29. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.

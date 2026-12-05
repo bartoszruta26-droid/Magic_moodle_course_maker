@@ -69,3 +69,15 @@
 ~Tak, jeśli arkusz wypełniają rodzice.#Autor dokumentu nie określa tego narzędzia.
 =Nie. Odróżnij zasadę wychowawczą od autorskiego pomysłu na pracę.#Arkusz można zaproponować, nie przypisując go dokumentowi.
 }
+
+::KAT_02_08_13::Czy rzetelne przedstawienie stanowiska rozmówcy wymaga przyjęcia tego stanowiska? {
+=Nie. Rzetelny opis jest odrębny od oceny i zgody.#Można skorygować przypisanie poglądu bez zacierania różnic.
+~Tak, każda korekta opisu oznacza zgodę.#Poprawność opisu i przyjęcie stanowiska odpowiadają na różne pytania.
+~Nie, więc nie warto ustalać autorstwa wypowiedzi.#Autorstwo jest częścią rzetelnego opisu.
+}
+
+::KAT_02_08_14::Co można zapisać po porozumieniu dwóch fikcyjnych stron w jednej kwestii? {
+~Wszystkie kwestie zostały rozstrzygnięte.#Zgoda dotyczy uzgodnionego zakresu.
+=Zapisać ustalone porozumienie i osobno kwestię jeszcze otwartą.#Nie rozszerzaj wniosku na tematy bez zgody.
+~Żadna zgodność nie istnieje, dopóki spór nie jest rozwiązany w całości.#Rzeczywisty wspólny punkt należy odnotować.
+}
