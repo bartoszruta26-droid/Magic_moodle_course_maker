@@ -398,3 +398,22 @@ def test_outline_emphasis_does_not_change_book_ids_or_chapter_source(tmp_path):
     assert exported_plain["sections"] == exported_styled["sections"]
     assert exported_plain["statistics"] == exported_styled["statistics"]
     assert exported_styled["course"]["description"] == source.read_text(encoding="utf-8")
+
+def test_import_marks_courses_sections_and_books_as_hidden_drafts(tmp_path):
+    import yaml
+    from magic_moodle.course_export import course_manifest
+
+    source = _source_tree(tmp_path)
+    destination = tmp_path / "generated"
+    import_markdown_course(source, destination, title="Kurs próbny", short_name="DRAFT")
+
+    course = load_course(destination)
+    assert course.metadata["course"]["visible"] == 0
+    assert len(course.sections) == 1
+    section = course.sections[0]
+    section_config = yaml.safe_load((section.path / "section.yaml").read_text(encoding="utf-8"))
+    assert section_config["visible"] == 0
+    assert [a.config["visible"] for a in section.activities] == [0]
+    exported = course_manifest(course)
+    assert exported["course"]["metadata"]["course"]["visible"] == 0
+    assert exported["sections"][0]["activities"][0]["config"]["visible"] == 0

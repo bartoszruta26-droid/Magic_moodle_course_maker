@@ -461,7 +461,7 @@ def import_markdown_course(
         "course": {
             "full_name": course_title,
             "short_name": course_short,
-            "visible": 1,
+            "visible": 0,
             "format": "topics",
             "lang": "pl",
         },
@@ -539,6 +539,7 @@ def import_markdown_course(
                 "type": "book",
                 "ref": activity_ref,
                 "name": f"{topic.number}. {topic.title}",
+                "visible": 0,
             })
             imported.append({
                 "module": module.number,
@@ -553,7 +554,7 @@ def import_markdown_course(
         section_config = {
             "id": module.number,
             "name": f"Moduł {module.number}: {module.title}",
-            "visible": 1,
+            "visible": 0,
             "summary": {"format": "markdown", "markdown_file": "section.md"},
             "modules": activities,
         }
