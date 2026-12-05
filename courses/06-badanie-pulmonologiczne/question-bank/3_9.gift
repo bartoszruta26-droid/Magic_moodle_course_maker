@@ -1,0 +1,17 @@
+::PULMO_03_09_01::Dystans w drugiej fikcyjnej próbie jest większy, ale zmieniono trasę. Jak zapisać rezultat? {
+=Zapisać dystanse i zmianę trasy; nie przypisywać różnicy wyłącznie zmianie stanu.#Warunki wpływają na porównywalność.
+~Potwierdzić poprawę spowodowaną leczeniem.#Zapis nie rozdziela wpływu warunków i stanu.
+~Usunąć oba pomiary z rejestru.#Można udokumentować wyniki wraz z ograniczeniem.
+}
+
+::PULMO_03_09_02::W karcie jest odczyt po zakończeniu i zgłoszenie duszności w trakcie, ale brak odczytu z chwili objawu. Co wiadomo? {
+~Odczyt końcowy był najniższy.#Brakuje danych z wcześniejszej fazy.
+=Odczyt końcowy i czas objawu to różne informacje.#Żadna z nich nie pozwala wyliczyć brakującego pomiaru.
+~Najniższe wskazanie przypadało na chwilę objawu.#Nie zarejestrowano odczytu z tej chwili.
+}
+
+::PULMO_03_09_03::Dokumentacja opisuje przerwanie próby, bez przyczyny. Jak podsumować kartę? {
+~Oznaczyć próbę jako ukończoną, bo podano jej nazwę.#Nazwa protokołu nie zastępuje statusu wykonania.
+~Dopisać najczęstszą przyczynę przerwania.#Nie dodawaj nieweryfikowalnej informacji.
+=Odnotować przerwanie i brak udokumentowanej przyczyny.#Zostaje znany fakt bez nieuzasadnionej interpretacji.
+}

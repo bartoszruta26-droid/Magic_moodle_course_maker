@@ -172,13 +172,14 @@
 
 ### 3.8. Ocena krążenia i objawów towarzyszących
 
-[Otwórz szkic 3.8: obserwacje krążenia i granice wnioskowania](3_8_ocena_krazenia_i_objawow_towarzyszacych.md) · [Karta obserwacji (CSV)](materialy/3_8_karta_obserwacji_krazenia.csv) · [3 pytania GIFT](question-bank/3_8.gift)
+[Otwórz szkic 3.8: obserwacje krążenia i granice wnioskowania](3_8_ocena_krazenia_i_objawow_towarzyszacych.md) · [Karta obserwacji (CSV)](materialy/3_8_karta_obserwacji_krazenia.csv) · [Karta jakości oksymetrii (CSV)](materialy/3_8_karta_jakosci_oksymetrii.csv) · [5 pytań GIFT](question-bank/3_8.gift)
 
 - Żyły szyjne i cechy zastoju żylnego
 - Obrzęki obwodowe i sinica
 - Perfuzja obwodowa i temperatura kończyn
 - Cechy przeciążenia prawego serca
 ### 3.9. Ocena wydolności funkcjonalnej
+[Otwórz szkic 3.9](3_9_ocena_wydolnosci_funkcjonalnej.md) · [Karta porównania prób (CSV)](materialy/3_9_karta_porownania_prob.csv) · [3 pytania GIFT](question-bank/3_9.gift)
 - Próby marszowe i ocena tolerancji wysiłku
 - Obserwacja duszności podczas aktywności
 - Pomiar saturacji przed wysiłkiem i po wysiłku
