@@ -44,7 +44,7 @@ Uzupełnij [kartę zapisu w CSV](materialy/3_6_karta_opisu_osluchiwania.csv) alb
 
 ### 3.1. Samokontrola
 
-[Trzy pytania GIFT](question-bank/3_6.gift) to materiał roboczy dla prowadzącego, nie opublikowany quiz. Wariant tekstowy: uzasadnij, dlaczego w S2 nie wolno dopisać fazy, w S3 nie wolno rozszerzyć odczytu, a w S4 poprzedni wpis nie zastępuje reakcji na nową informację.
+[Sześć pytań GIFT](question-bank/3_6.gift) to materiał roboczy dla prowadzącego, nie opublikowany quiz. Wariant tekstowy: uzasadnij, dlaczego w S2 nie wolno dopisać fazy, w S3 nie wolno rozszerzyć odczytu, a w S4 poprzedni wpis nie zastępuje reakcji na nową informację.
 
 ### 3.2. Dwie osoby słyszą ten sam materiał, ale wybierają różne nazwy
 
@@ -59,7 +59,7 @@ Zacznij od ustalenia, czy porównywane wpisy dotyczą **tego samego fragmentu, o
 
 **Co pokazują badania?** W badaniu Melbye i wsp. 12 lekarzy klasyfikowało 20 nagrań referencyjnych. Po połączeniu kategorii, także bez podziału na fazę, współczynnik zgodności Fleissa wynosił 0,62 dla dźwięków krótkich i przerywanych (*crackles*) oraz 0,59 dla zbiorczej grupy dźwięków typu *wheeze*, do której w analizie włączono *rhonchi* [4]. Te wartości mierzą zgodność oceniających, nie trafność rozpoznania choroby ani procent poprawnych odpowiedzi. Grupowanie w tym badaniu nie oznacza, że wszystkie szczegółowe terminy są synonimami. W karcie R1 zachowaj fazę, skoro dla tego fragmentu ją uzgodniono.
 
-**Ćwiczenie bez dźwięku:** przepisz dwie obserwacje z [karty porównania w CSV](materialy/3_6_porownanie_opisow.csv) w czterech rubrykach: porównywalność / wspólna obserwacja / rozbieżność / brak do wyjaśnienia. W R1 spór dotyczy podtypu, w R2 stwierdzenia obecności. W R3 i R4 najpierw sprawdź, czy w ogóle opisano tę samą obserwację. Karty są fikcyjne; nie są próbą oceny słuchu ani samodzielnych kompetencji klinicznych.
+**Ćwiczenie bez dźwięku:** przepisz dwie obserwacje z [karty porównania w CSV](materialy/3_6_porownanie_opisow.csv) w czterech rubrykach: porównywalność / wspólna obserwacja / rozbieżność / brak do wyjaśnienia. W R1 spór dotyczy podtypu, w R2 stwierdzenia obecności. W R3 i R4 najpierw sprawdź, czy w ogóle opisano tę samą obserwację. Na koniec odpowiedz na pytania 4–6 z banku: rozróżnij zgodność od trafności i wywiad od obserwacji. Karty są fikcyjne; nie są próbą oceny słuchu ani samodzielnych kompetencji klinicznych.
 
 ## 4. Materiały audiowizualne i źródła internetowe
 

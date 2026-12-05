@@ -15,3 +15,21 @@
 =Nową zmianę oraz czas jej zauważenia; wcześniejszy zapis zachować w jego kontekście.#Dalsze działanie w scenie wynika z aktualnego stanu i ustalonej ścieżki pomocy.
 ~Pogorszenie najpierw zastąpić rozpoznaniem z opisu dźwięku.#Opis i pilność można przekazać bez przypisywania przyczyny.
 }
+
+::PULMO_03_06_04::Dwie osoby opisują ten sam dłuższy niski dźwięk w tej samej fazie i okolicy, ale wybierają różne nazwy szczegółowe. Jak uzgodnić zapis? {
+~Usunąć oba opisy, bo brak jednej nazwy.#Niezgodność podtypu nie unieważnia wspólnej obserwacji.
+=Zachować wspólną obserwację oraz zaznaczyć nieuzgodniony podtyp.#Okolica i faza pozostają w zapisie wraz z rozbieżnością.
+~Skopiować wyłącznie opis osoby z dłuższym stażem.#Hierarchia nie wykazuje zgodności obu ocen ani trafności etykiety.
+}
+
+::PULMO_03_06_05::Co mierzy współczynnik Fleissa w badaniu klasyfikacji nagrań przez 12 obserwatorów? {
+=Zgodność klasyfikacji między obserwatorami z uwzględnieniem zgodności oczekiwanej przypadkowo.#To miara zgodności ocen, nie rozpoznania choroby.
+~Odsetek chorych wykrytych dzięki osłuchiwaniu.#To pytanie o czułość, nie o zgodność oceniających nagranie.
+~Odsetek poprawnych diagnoz każdego lekarza.#Klasyfikacja nagrania nie była tutaj testem trafności rozpoznania choroby.
+}
+
+::PULMO_03_06_06::Uczestnik symulacji zgłasza świszczenie nocą. W zapisie dziennym w ocenionej okolicy nie opisano dźwięków dodatkowych. Jak potraktować wpisy? {
+~Dzienny opis obala zgłoszenie nocne.#Wpis dotyczy innego czasu i rodzaju informacji.
+=Zachować zgłoszenie z wywiadu i osobno wynik dziennej obserwacji z jej zakresem.#Należy rozdzielić źródła, momenty i zakres.
+~Wpisać, że nocą wykonano osłuchiwanie z wynikiem dodatnim.#Zgłoszony objaw nie jest zapisem badania.
+}
