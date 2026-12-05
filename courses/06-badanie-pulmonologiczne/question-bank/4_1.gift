@@ -39,3 +39,21 @@
 ~Tak, gdy nie ma opisu jakości DLCO.#Brak oceny jakości tym bardziej nie uzasadnia zamiany.
 =Nie. Trzeba odnotować brak pomiaru TLC zamiast podstawiać VA.#Należy rozdzielić parametry, metody i ich ograniczenia.
 }
+
+::PUL_04_01_08::W którym miejscu standard ERS/ATS zaleca uwzględnić indywidualną hemoglobinę przy interpretacji DLCO? {
+~W skorygowaniu techniki niepełnego wdechu.#Korekta odniesienia nie zmienia jakości manewru.
+=Przy wyznaczaniu wartości należnej, z opisaniem zastosowanej korekty w raporcie.#Wartość zmierzoną oddziela się od odniesienia i podaje podstawę korekty.
+~Przez zastąpienie DLCO zmierzoną saturacją.#Są to odmienne wielkości.
+}
+
+::PUL_04_01_09::Czy prawidłowe KCO przy małej VA pozwala pominąć obniżone DLCO? {
+~Tak, ponieważ KCO jest miarą całkowitej pojemności płuc.#KCO nie jest pomiarem TLC.
+~Tak, jeśli wszystkie liczby są w jednym raporcie.#Wspólny raport nie uzasadnia zamiany wielkości.
+=Nie. Odczytuje się wszystkie parametry i jakość manewru, bez zastępowania DLCO wartością KCO.#Relacja KCO do objętości nie jest prostą korektą małej VA.
+}
+
+::PUL_04_01_10::Zmierzona wartość DLCO i jednostka są w dwóch raportach takie same, ale procent wartości należnej się zmienił. Co sprawdzić w pierwszej kolejności? {
+=Jak wyznaczono wartości należne i jakie korekty podano w obu raportach.#Inne odniesienie może zmienić procent bez zmiany wyniku zmierzonego.
+~Czy w nowszym raporcie liczba zmierzona na pewno jest mniejsza.#W przesłance obie wartości zmierzone są identyczne.
+~Czy na podstawie samego procentu można nazwać chorobę.#Procent nie wystarcza do rozpoznania ani wyjaśnienia różnicy.
+}

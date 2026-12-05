@@ -69,6 +69,21 @@ U niektórych osób z ograniczoną komunikacją części przestrzeni płucnej wy
 
 **Próba dokumentacji.** W [karcie porównania objętości](materialy/4_1_karta_porownania_objetosci.csv) wybierz jedno pytanie do pracowni dla każdego opisu. W OB1 obie wartości mają tę samą etykietę FRC, ale nie są wynikiem tej samej metody. W OB2 pierwsza liczba pochodzi z innego pomiaru i opisuje inny parametr. Nie wpisuj „spadek o …”, dopóki nie ustalisz, że zestawiasz ten sam parametr w porównywalnych warunkach.
 
+### 4.1.C. Czytanie raportu DLCO: pomiar, objętość i wartość odniesienia
+
+**Cel:** rozdzielić wartość zmierzoną, warunki manewru i punkt odniesienia. DLCO (w części raportów TLCO) opisuje wychwyt tlenku węgla w trakcie standaryzowanego manewru, a nie saturację ani bezpośrednio wydolność wysiłkową. Na wynik wpływają zarówno właściwości błony pęcherzykowo-włośniczkowej, jak i wiązanie CO z hemoglobiną [4].
+
+| Pole lub obserwacja | Co można z niego odczytać? | Czego nie rozstrzyga? |
+|---|---|---|
+| Zmierzone DLCO i jednostka | Wartość uzyskaną w danym badaniu; odróżnij ją od procentu wartości należnej | Sama liczba nie określa jakości manewru ani przyczyny odchylenia |
+| VA i KCO | VA opisuje objętość dostępną dla gazu znacznikowego w tym manewrze; KCO wiąże pomiar DLCO z tą objętością | Przy małej VA prawidłowe KCO nie „wyrównuje” małej objętości i nie unieważnia obniżonego DLCO [1,4] |
+| Adnotacja o hemoglobinie (Hb) | Informuje, czy i na jakiej podstawie uwzględniono Hb. Standard ERS/ATS zaleca uwzględniać indywidualną Hb w wartości należnej i raportować zastosowane korekty [4, tab. 4] | Zmiana procentu wartości należnej nie musi oznaczać zmiany wyniku zmierzonego; brak adnotacji nie oznacza prawidłowego Hb |
+| Jakość manewru | Informuje, czy spełniono kryteria właściwe dla testu. Uwzględnia m.in. odpowiedni wdech oraz brak przecieku [4] | Korekta odniesienia według Hb nie naprawia niepełnego wdechu ani błędu technicznego |
+
+**Kolejność odczytu:** sprawdź jednostkę i jakość, rozróżnij wartość mierzoną od należnej, a następnie odczytaj VA i KCO w kontekście całego raportu. Gdy mała VA współwystępuje ze słabą jakością wdechu, nie przypisuj całej różnicy określonej chorobie. Gdy w dwóch raportach zmierzona wartość jest identyczna, ale procent należnej jest inny, najpierw sprawdź opis odniesienia i korekt. Sam procent nie wystarcza do ustalenia zmiany fizjologicznej.
+
+**Ćwiczenie:** użyj [karty odczytu DLCO](materialy/4_1_karta_odczytu_dlco.csv). W każdym fikcyjnym opisie wskaż, co zapisano, co pozostaje nieznane i o co zapytać pracownię. W przypadku DC2 nie zastępuj DLCO wartością KCO. W DC4 nie doliczaj korekty samodzielnie; poproś o wyjaśnienie opisu użytego w raporcie.
+
 ## 5. Warsztat: od danych do zakresu odpowiedzi
 
 Użyj [karty doboru badania CSV](materialy/4_1_karta_doboru_badania.csv). Wszystkie sytuacje są fikcyjne. Najpierw zasłoń ostatnią kolumnę. Przy każdym przypadku zapisz oddzielnie: jakie pytanie postawiono, co faktycznie zmierzono i czego wynik nie wykazuje. W FC2 powiedz, czy podobieństwo prób wystarczy do oceny techniki. W FC4 przygotuj pytanie do pracowni zamiast samodzielnie rozstrzygać o kontynuowaniu próby.
@@ -82,5 +97,6 @@ Użyj [karty doboru badania CSV](materialy/4_1_karta_doboru_badania.csv). Wszyst
 1. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60(1):2101499. [doi:10.1183/13993003.01499-2021](https://doi.org/10.1183/13993003.01499-2021).
 2. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. Am J Respir Crit Care Med. 2019;200(8):e70–e88. [doi:10.1164/rccm.201908-1590ST](https://doi.org/10.1164/rccm.201908-1590ST).
 3. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [doi:10.1183/13993003.01519-2022](https://doi.org/10.1183/13993003.01519-2022).
+4. Graham BL, Brusasco V, Burgos F, et al. 2017 ERS/ATS standards for single-breath carbon monoxide uptake in the lung. Eur Respir J. 2017;49(1):1600016. [doi:10.1183/13993003.00016-2016](https://doi.org/10.1183/13993003.00016-2016).
 
 Stan opracowania: do niezależnej recenzji i sprawdzenia po imporcie do Moodle. Międzynarodowe standardy techniczne nie określają uprawnień zawodowych ani organizacji pracowni w Polsce.

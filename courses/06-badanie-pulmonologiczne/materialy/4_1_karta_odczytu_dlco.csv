@@ -1,0 +1,5 @@
+id,obserwacja,zadanie,wskazowka
+DC1,"Identyczne zmierzone DLCO 5,0 mmol/min/kPa; w drugim raporcie odnotowano korektę wartości należnej według Hb i zmienił się procent należnej.","Oddziel zmianę wartości zmierzonej od zmiany sposobu odniesienia.","Zmierzona liczba jest taka sama. Ustal sposób wyznaczania wartości należnej w obu raportach."
+DC2,"DLCO poniżej granicy odniesienia, VA mała, KCO opisano jako prawidłowe; jakość zaraportowana.","Wskaż, czego prawidłowe KCO nie rozstrzyga.","Nie zastępuje DLCO i nie potwierdza prawidłowej pojemności płuc ani konkretnego rozpoznania."
+DC3,"VA mała, a w uwagach do prób wpisano niepełny wdech. Raport zawiera także informację o Hb.","Oddziel ograniczenie techniczne od informacji o odniesieniu.","Uwzględnienie Hb nie poprawia jakości manewru. Ustal, czy pracownia uznała próbę za nadającą się do interpretacji."
+DC4,"Przy wyniku widnieje dopisek skorygowano, ale nie opisano rodzaju korekty ani danych wejściowych.","Sformułuj jedno pytanie do pracowni.","Zapytaj, co skorygowano, jakie dane wykorzystano i która liczba jest wartością zmierzoną."
