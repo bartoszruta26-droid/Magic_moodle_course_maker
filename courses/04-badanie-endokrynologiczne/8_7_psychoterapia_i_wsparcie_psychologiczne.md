@@ -33,7 +33,7 @@ flowchart TD
 | P3 | Zespół omówił możliwość konsultacji psychologicznej, ale osoba nie zdecydowała. | Zapisz opcję i otwartą decyzję. Nie przedstawiaj rozmowy jako odbytej wizyty ani udzielonej zgody. |
 | P4 | Osoba wspierająca podaje własną ocenę trudności. Nie ma jeszcze relacji pacjenta. | Oznacz źródło; nie przypisuj wypowiedzi pacjentowi ani nie zastępuj jego głosu. |
 
-Użyj [karty wsparcia (CSV)](materialy/8_7_karta_wsparcia_psychologicznego.csv). Jedna osoba opisuje przeżycie, druga formułuje notatkę, a trzecia sprawdza, czy odróżniono relację, przesiew i ustalenie. Nie proś uczestników o ujawnianie swoich doświadczeń. [Pięć pytań GIFT](question-bank/8_7.gift) służą do samokontroli. Dalsza rozbudowa lekcji obejmie dobór źródeł do już zaplanowanych tematów, bez obiecywania jednej metody dla wszystkich osób.
+Użyj [karty wsparcia (CSV)](materialy/8_7_karta_wsparcia_psychologicznego.csv). Jedna osoba opisuje przeżycie, druga formułuje notatkę, a trzecia sprawdza, czy odróżniono relację, przesiew i ustalenie. Nie proś uczestników o ujawnianie swoich doświadczeń. [Siedem pytań GIFT](question-bank/8_7.gift) służą do samokontroli. Dalsza rozbudowa lekcji obejmie dobór źródeł do już zaplanowanych tematów, bez obiecywania jednej metody dla wszystkich osób.
 
 ### 2.1. Wyniki wsparcia: co naprawdę uległo zmianie?
 
@@ -50,9 +50,25 @@ W badaniu randomizowanym STePS program wzmacniający odporność psychiczną por
 
 Użyj [karty wyników interwencji (CSV)](materialy/8_7_karta_wynikow_interwencji.csv). Nazwij populację, porównanie oraz mierzony wynik. Potem zaznacz jedno twierdzenie, którego publikacja nie rozstrzyga. Nie przenoś fikcyjnych wniosków na uczestników zajęć i nie proponuj konkretnej metody psychoterapii na podstawie samego arkusza.
 
+### 2.2. Włączenie osoby wspierającej bez zastępowania głosu pacjenta
+
+W modelowej rozmowie wsparcie bliskiego może pomagać pacjentowi zadawać pytania, powiedzieć, co jest ważne, lub zapamiętać uzgodniony dalszy krok. NICE NG197 zaleca zapytać osobę, czy chce włączyć bliskiego, opiekuna lub rzecznika, i uwzględnić jej preferencje oraz bezpieczeństwo [3]. Wskazówka pochodzi z brytyjskich wytycznych o wspólnym podejmowaniu decyzji. Nie definiuje polskich uprawnień do informacji ani zasad reprezentacji.
+
+Zapisz oddzielnie: **osobę wskazaną do wsparcia**, **zakres jej udziału** i **wypowiedzi każdej ze stron**. Sama obecność na spotkaniu nie potwierdza, że osoba wspierająca ma podejmować decyzje lub otrzymywać wszystkie informacje. Jeśli nie uzgodniono zakresu, nie uzupełniaj go domysłem.
+
+| Karta | Fikcyjna sytuacja | Co można odnotować |
+| --- | --- | --- |
+| BL1 | Pacjent prosi bliskiego tylko o pomoc w spisaniu kolejnych kroków. | Zapisz faktyczny zakres pomocy, nie przypisuj bliskiemu podejmowania decyzji. |
+| BL2 | Bliski jest obecny, ale nie odnotowano preferencji pacjenta dotyczącej jego udziału. | Wskaż obecność oraz brak ustalenia. Nie przypisuj zgody na podstawie obecności. |
+| BL3 | Pacjent chce część rozmowy prowadzić sam, a część z osobą wspierającą. | Oddziel oba zakresy i nie traktuj ich jako jednego niezmiennego ustalenia. |
+| BL4 | Pacjent i osoba wspierająca inaczej opisują obciążenie związane z chorobą. | Oznacz oba źródła i rozbieżność, bez zastępowania relacji pacjenta cudzą oceną. |
+
+Uzupełnij [kartę udziału osoby wspierającej (CSV)](materialy/8_7_karta_udzialu_bliskich.csv). Zapisz krótko zakres oraz to, czego nie ustalono. Przed przejściem do następnej sceny prowadzący sprawdza, czy uczestnik nie utożsamił udziału z reprezentacją. Ćwiczenie nie dotyczy osób rzeczywistych i nie rozstrzyga kwestii upoważnienia ani zdolności do podejmowania decyzji.
+
 ## 3. Bibliografia i dostępność
 
 Nie dodano nagrania. Ćwiczenie można wykonać z tabelą, kartą CSV i tekstowym opisem diagramu.
 
 1. American Diabetes Association Professional Practice Committee for Diabetes. [Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2026](https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932). Diabetes Care. 2026;49(Suppl 1). doi:10.2337/dc26-S005. Zalecenia 5.42 i 5.45 oraz część *Diabetes Distress*; USA, EN, odczyt 5 gru 2026.
 2. Weissberg-Benchell J, Shapiro JB, Bryant FB, Hood KK. [Supporting Teen Problem-Solving (STePS) 3 year outcomes](https://pubmed.ncbi.nlm.nih.gov/33136423/). J Consult Clin Psychol. 2020;88(11):1019–1031. doi:10.1037/ccp0000608. Badanie pierwotne, abstrakt EN; odczyt 5 gru 2026.
+3. National Institute for Health and Care Excellence. [Shared decision making (NG197): Recommendations](https://www.nice.org.uk/guidance/ng197/chapter/Recommendations). 2021; zalecenie 1.2.3. Wytyczne brytyjskie, EN; odczyt 5 gru 2026.

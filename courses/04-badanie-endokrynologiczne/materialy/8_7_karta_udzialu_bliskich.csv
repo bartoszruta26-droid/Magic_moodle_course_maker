@@ -1,0 +1,5 @@
+id,zapis_fikcyjny,co_uzgodniono,granica
+BL1,Pomoc w spisaniu ustaleń,Notowanie kolejnych kroków,Nie przypisywać decyzji bliskiemu
+BL2,Obecność bez opisu preferencji,Udział nieopisany,Nie zakładać ustalenia zakresu
+BL3,Część rozmowy osobno,Dwa różne zakresy,Nie rozszerzać udziału na całość
+BL4,Dwie różne relacje,Zapis dwóch źródeł,Nie zastępować relacji pacjenta

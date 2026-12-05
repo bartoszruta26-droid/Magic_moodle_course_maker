@@ -27,3 +27,15 @@
 ~Z całkowitym brakiem kontaktu z uczestnikami.#Takiej grupy nie opisano.
 ~Wyłącznie z uczestnikami z inną chorobą endokrynologiczną.#Badano nastolatków z cukrzycą typu pierwszego.
 }
+
+::ENDO_08_07_06::Czy sama obecność bliskiego potwierdza, że ma uczestniczyć w każdej części rozmowy? {
+~Tak, każda obecność oznacza pełny zakres udziału.#Nie wynika to z obserwacji.
+=Nie. Odróżnij obecność od faktycznie wyrażonej preferencji i uzgodnionego zakresu.#Nie zakładaj uprawnień z samej obecności.
+~Nie, zatem nigdy nie można zaprosić osoby wspierającej.#NICE wskazuje na zapytanie o preferencję osoby.
+}
+
+::ENDO_08_07_07::Co zapisać, gdy pacjent i osoba wspierająca różnie opisują tę samą trudność? {
+=Zapisać oba źródła i różnicę między nimi.#Nie przypisuj jednej wypowiedzi drugiej osobie.
+~Zapisać tylko wypowiedź bliskiego jako relację pacjenta.#Zmienia to pochodzenie informacji.
+~Wpisać średnią ocenę bez komentarza.#Taki zapis ukrywa różnicę.
+}
