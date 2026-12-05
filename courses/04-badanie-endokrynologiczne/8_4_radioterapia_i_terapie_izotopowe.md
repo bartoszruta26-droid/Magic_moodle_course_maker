@@ -42,13 +42,13 @@ Uzupełnij [kartę rozpoznania celu](materialy/8_4_karta_celu_terapii.csv). Nie 
 | R3 | Zespół omawia miejscową kontrolę choroby przez EBRT; nie ma odnotowanego startu. | Nazwać omawianą metodę i cel; nie zapisywać, że terapię rozpoczęto. |
 | R4 | W notatce „radiojod” bez celu ani informacji o etapie. | Nie można ustalić, czy to badanie, rozważana terapia czy wykonane leczenie. Poprosić o dokument źródłowy. |
 
-## 4.1. Kiedy pytanie o przygotowanie wraca do ośrodka
+### 4.1. Kiedy pytanie o przygotowanie wraca do ośrodka
 
 Jeśli w skierowaniu nie ma potwierdzenia, jakiej procedury dotyczy, uczestnik nie przekazuje instrukcji z poprzedniego badania ani porad z internetu. W ćwiczeniu najpierw znajduje nazwę ośrodka i właściwy dokument w fikcyjnej karcie. Następnie rozdziela: pytania o planowane badanie, pytania o leczenie i pytania o środki ostrożności po leczeniu. Przy informacji o możliwej ciąży lub karmieniu, albo gdy pacjent nie wie, czy dokument przygotowania nadal obowiązuje, uczestnik zapisuje brak i wskazuje potrzebę kontaktu z zespołem przed procedurą. Nie wyprowadza z tej informacji samodzielnych poleceń dotyczących leków, karmienia lub terminu.
 
 Materiał edukacyjny ATA dla pacjentów [4] pokazuje, dlaczego konsekwencje zależą od rodzaju procedury i indywidualnych okoliczności. Nie jest planem działania dla czytelnika w Polsce. W zadaniu prowadzący odczytuje pytanie „Czy zalecenie dotyczy mojego badania czy leczenia?”, a uczestnik formułuje odpowiedź złożoną z tego, co potwierdzone, oraz tego, co trzeba sprawdzić w ośrodku. Dobra odpowiedź nie zasłania braku dokumentu niezweryfikowaną poradą.
 
-## 4.2. Samokontrola
+### 4.2. Samokontrola
 
 [Trzy pytania GIFT](question-bank/8_4.gift) sprawdzają rozpoznanie badania, zamiaru leczenia i granicy odpowiedzialności przy niepełnej dokumentacji. Wariant tekstowy: wyjaśnij, dlaczego opis rozmieszczenia znacznika nie dowodzi wykonania terapii, a wzmianka „rozważyć radiojod” nie przesądza o przygotowaniu. Jeśli w dokumentacji brakuje informacji o przeznaczeniu instrukcji, wskaż, kto powinien ją wyjaśnić. Odpowiedź: mów o badaniu, zamiarze lub braku potwierdzenia zgodnie ze źródłem; instrukcję wyjaśnia właściwy ośrodek.
 
