@@ -1,0 +1,5 @@
+id,opis,co_potwierdzono,brakujaca_informacja,nastepny_krok
+KW1,"Zrzut bez daty mówi że wolno pić po przegotowaniu","Tylko treść zrzutu","Data oraz aktualizacja i właściwa sieć","Odszukać bieżący dokument wydawcy"
+KW2,"Aktualny komunikat dla ustalonego wodociągu dopuszcza opisane użycia po przegotowaniu","Sieć i warunek są podane","Pozostałe zastosowania trzeba odczytać z tekstu","Nie rozszerzać warunku na użycia nieopisane"
+KW3,"Aktualny komunikat dla tej sieci nie dopuszcza picia nawet po przegotowaniu","Zakaz spożycia dotyczy także gotowanej wody","Źródło zastępcze niewskazane w opisie","Korzystać z bezpiecznego źródła według bieżącej informacji"
+KW4,"Nowy komunikat dotyczy innej sieci w tej samej gminie","Zakres sieci nie jest ten sam","Aktualny dokument dla własnego adresu","Ustalić właściwy wodociąg i bieżący stan"

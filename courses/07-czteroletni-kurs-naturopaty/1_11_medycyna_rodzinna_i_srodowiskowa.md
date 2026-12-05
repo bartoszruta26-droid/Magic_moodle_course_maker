@@ -738,6 +738,24 @@ Czym różni się zagrożenie mikrobiologiczne od chemicznego?
 
 Nie deklaruj zdatności wody na podstawie smaku lub zapachu.
 
+### 1.11.17.A. Przeczytaj komunikat sanitarny przed wyborem działania
+
+**Cel:** rozpoznać, czy komunikat dotyczy danego ujęcia i danego sposobu użycia wody. Poniższe dwa komunikaty służą wyłącznie jako przykłady historyczne. **Nie opisują dzisiejszego stanu żadnego wodociągu.** Przy rzeczywistym zdarzeniu sprawdź najnowszy komunikat właściwego inspektora sanitarnego i ustal, który wodociąg zaopatruje adres. Pojedynczy wynik próbki, zrzut ekranu z grupy sąsiedzkiej ani brak zapachu nie zastępują tej kontroli.
+
+| Element komunikatu | Co sprawdzić | Błąd w interpretacji |
+|---|---|---|
+| Data, numer i aktualizacja | Czy późniejszy dokument zmienił lub odwołał ograniczenie dla tego samego wodociągu | Przyjęcie, że stary komunikat utracił moc tylko dlatego, że minęło kilka dni |
+| Wodociąg, ujęcie lub miejscowości | Czy podany adres i źródło wody rzeczywiście mieszczą się w opisie | Przeniesienie zaleceń na inną sieć dlatego, że jest w tej samej gminie |
+| Warunki korzystania | Których zastosowań dotyczy ograniczenie i czy tekst w ogóle dopuszcza przegotowanie | Założenie, że każdą wodę można dopuścić do picia przez gotowanie |
+| Informacja o wodzie zastępczej | Czy komunikat wskazuje sposób jej zapewnienia; czego jeszcze trzeba się dowiedzieć | Uznanie, że woda zastępcza jest dostępna w dowolnym miejscu i czasie |
+
+W przykładzie z Sannik z 8.10.2025 r. komunikat dopuszczał wskazane zastosowania konsumpcyjne po przegotowaniu do odwołania [1]. W przykładzie z Lewina Kłodzkiego z 9.05.2024 r. komunikat wykluczał picie wody także po przegotowaniu i wymieniał inne niedopuszczone zastosowania [2]. Nie utożsamiaj tych reguł i nie przenoś ich na sąsiedni wodociąg ani na inne zdarzenie.
+
+**Ćwiczenie:** w [karcie odczytu komunikatu (CSV)](media/1_11_karta_komunikatu_wodnego.csv) wskaż dla każdego opisu: źródło, datę, zakres zastosowań i jedną niewiadomą. Na końcu napisz jedno zdanie, które nie daje fałszywego poczucia bezpieczeństwa. Na przykład przy archiwalnym zrzucie: „Nie potwierdzono aktualności ani sieci. Trzeba to sprawdzić w bieżącym komunikacie”. Gdy obowiązujący komunikat zabrania spożycia także po przegotowaniu, nie proponuj gotowania jako obejścia.
+
+1. Państwowy Powiatowy Inspektor Sanitarny w Gostyninie. [Komunikat nr 5 dotyczący wodociągu w Sannikach](https://www.gov.pl/web/psse-gostynin/komunikat-nr-5-sprawie-jakosci-wody-przeznaczonej-do-spozycia-przez-ludzi-z-wodociagu-publicznego-zasilanego-ze-stacji-uzdatniania-wody-w-sannikach8102025-r). 8.10.2025. Materiał historyczny, odczyt 5.12.2026.
+2. Państwowy Powiatowy Inspektor Sanitarny w Kłodzku. [Komunikat dotyczący wodociągu Lewin Kłodzki](https://www.gov.pl/web/psse-klodzko/komunikat-panstwowego-powiatowego-inspektora-sanitarnego-w-klodzku-z-dnia-09-maja-2024-r-w-sprawie-jakosci-wody-przeznaczonej-do-spozycia-przez-ludzi---wodociag-lewin-klodzki). 9.05.2024. Materiał historyczny, odczyt 5.12.2026.
+
 ## 1.11.18. Hałas i środowisko akustyczne
 
 ### Pogłębienie kliniczne — Dawka hałasu

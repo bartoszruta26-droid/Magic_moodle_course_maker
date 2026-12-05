@@ -99,3 +99,15 @@
 =Zapisać oba wyniki oddzielnie i nie wnioskować o wymianie powietrza ze spadku pyłu.#Filtracja cząstek nie zastępuje wymiany powietrza.
 ~Odczyt pyłu dowodzi, że nie ma już żadnych zanieczyszczeń.#Nie oceniono wszystkich zanieczyszczeń.
 }
+
+::NAT_01_11_18::Co trzeba sprawdzić, mając stary zrzut komunikatu wodnego przekazany przez sąsiada? {
+=Źródło, aktualność i to, czy wskazany wodociąg zasila dany adres.#Dopiero po tym można ustalić właściwe zalecenie.
+~Tylko liczbę osób, które dalej podały zrzut.#Popularność nie potwierdza zakresu ani aktualności.
+~Tylko wygląd wody w szklance.#Wygląd nie zastępuje komunikatu.
+}
+
+::NAT_01_11_19::Czy przegotowanie zastępuje zastosowanie się do komunikatu zabraniającego picia nawet po przegotowaniu? {
+~Tak, jeśli woda nie ma zapachu.#Zapach nie jest kryterium dopuszczenia.
+=Nie. Należy postępować zgodnie z bieżącym komunikatem i korzystać ze wskazanego bezpiecznego źródła.#Dłuższe gotowanie nie znosi zakazu.
+~Tak, jeśli komunikat wydano rano.#Godzina wydania nie zmienia opisanego zakresu.
+}
