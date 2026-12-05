@@ -259,6 +259,10 @@ W kan. 39 CCEO ryty Kościołów wschodnich przedstawiono jako dziedzictwo całe
 
 Nie czytaj słowa „zachowanie” jako zakazu zwykłego tłumaczenia na zajęciach. Rozdziel trzy poziomy: **opis dla ucznia**, **praktykę własnej wspólnoty** i **normę dotyczącą zmian**. Na przykład podpis pod ilustracją można wyjaśnić prostszym językiem po konsultacji z osobą znającą terminologię. Taka redakcja nie jest zmianą tekstu liturgicznego ani decyzją w sprawie rytu. Gdy ktoś proponuje zmianę rzeczywistej celebracji, katecheta opisuje pytanie i kieruje je do właściwej władzy kościelnej; nie rozstrzyga go na podstawie własnej analogii do zwyczajów w innej parafii.
 
+![Trzy pytania: co chroni kan. 39, kto odpowiada za własny ryt według kan. 40 i kiedy kan. 41 dotyczy przygotowania do kontaktów z innym Kościołem.](assets/02_07_adresaci_kanonow_39_41.svg)
+
+**Jak czytać planszę:** pierwszy wiersz wskazuje dobro chronione, drugi zmienia pytanie na odpowiedzialność wobec własnego rytu, a trzeci dodaje warunek dotyczący kontaktów z wiernymi innego Kościoła. Jeśli w swoim streszczeniu pomijasz adresata, wróć do odpowiedniego paragrafu tabeli; jeśli pomijasz powód kontaktów, wróć do kan. 41.
+
 #### 5.12.2. Dwa dokumenty i jeden krok do samodzielnego odczytu
 
 W *Orientalium Ecclesiarum*, nr 5–6, podkreślono wartość dziedzictwa Wschodu, ochronę prawowitych tradycji i formację osób stale związanych z pracą wśród wiernych Kościołów wschodnich [2]. Na zajęciach ten tekst pomaga objaśnić sens ochrony różnorodności. Gdy jednak streszczenie ma wyjaśnić, **kto** jest adresatem określonej normy kodeksowej, zapisz numer kanonu i paragrafu z [1]. Nie przepisuj sformułowania z dekretu jako dosłownego brzmienia kodeksu. Teksty mają odmienny kontekst i zadanie; porównanie nie oznacza, że jeden jest skrótem drugiego.

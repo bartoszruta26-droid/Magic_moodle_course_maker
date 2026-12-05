@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 376" role="img" aria-labelledby="title desc">
+  <title id="title">Kanon 39, 40 i 41 CCEO: trzy pytania</title>
+  <desc id="desc">Kanon 39 mówi o dziedzictwie rytów wschodnich. Kanon 40 rozróżnia obowiązki wobec własnego rytu. Kanon 41 mówi o przygotowaniu do częstych kontaktów z wiernymi innego Kościoła wynikających z pełnionej funkcji. Żaden z tych skrótów nie potwierdza uprawnień do posług.</desc>
+  <rect x="0" y="0" width="760" height="376" fill="#ffffff"/>
+  <g fill="#edf4ff" stroke="#31517b" stroke-width="2">
+    <rect x="22" y="24" width="716" height="84" rx="8"/>
+    <rect x="22" y="120" width="716" height="84" rx="8"/>
+    <rect x="22" y="216" width="716" height="84" rx="8"/>
+  </g>
+  <g fill="#112c49" font-family="DejaVu Sans, sans-serif">
+    <g font-size="21" font-weight="bold">
+      <text x="44" y="57">39 · Co chronimy?</text>
+      <text x="44" y="153">40 · Kto odpowiada za własny ryt?</text>
+      <text x="44" y="249">41 · Kiedy trzeba poznać ryt innego Kościoła?</text>
+    </g>
+    <g font-size="16">
+      <text x="44" y="84">Dziedzictwo rytów wschodnich, które należy zachować i rozwijać.</text>
+      <text x="44" y="180">Odczytaj osobno: hierarchowie, duchowni i konsekrowani, pozostali wierni.</text>
+      <text x="44" y="276">Gdy funkcja wiąże się z częstymi kontaktami z jego wiernymi.</text>
+      <text x="24" y="343">Materiał dydaktyczny · nie jest wykazem uprawnień do posług.</text>
+    </g>
+  </g>
+</svg>
