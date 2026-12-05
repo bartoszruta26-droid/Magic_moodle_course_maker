@@ -125,6 +125,23 @@ W tej fikcyjnej karcie oceniany jest samodzielny zapis: uczestnik odróżnia fak
 
 **Granica zastosowania:** rozdział 6 poradnika IBE [13] podpowiada, by rozpatrywać m.in. autentyczność, aktualność i wystarczalność dowodów w związku z wymaganiami danej kwalifikacji. Powyższa karta jest szkolną adaptacją tej praktyki, nie procedurą nadawania kwalifikacji, sztywną regułą wieku dowodu ani decyzją o uprawnieniach.
 
+### 4.7. Wynik ogólny nie wskazuje kryterium
+
+**Cel ćwiczenia:** na podstawie próbnego komunikatu ustal, co rzeczywiście oceniono i z jakim skutkiem. Nie zgaduj wyniku pojedynczego kryterium z wyniku całej próby. Przeczytaj także, czym różnią się dokumentacja wyników i informacja przekazywana uczestnikowi w [poradniku IBE, rozdz. 6, s. 99–100](https://kwalifikacje.gov.pl/wp-content/uploads/2025/10/Jak-przygotowac-i-przeprowadzic-walidacje-2024-v1.pdf#page=99) [13].
+
+W fikcyjnej lekcji karta K1–K2 wymaga dwóch rzeczy: **K1** to wpisanie źródła w notatce ćwiczeniowej, a **K2** to oddzielenie obserwacji od wniosku. Zapis „wynik negatywny” jest ważną informacją ogólną, ale sam nie pokazuje, czego zabrakło. Komentarz „zapis był czytelny” jest wskazówką dydaktyczną, chyba że czytelność była konkretnym, ocenianym kryterium. Do rozmowy o następnym kroku przyda się ślad decyzji: identyfikator kryterium, obserwacja i wynik w tym zakresie.
+
+| Próbny zapis | Co można odczytać | Czego nadal nie wiadomo |
+|---|---|---|
+| K1 spełniono; K2 korzystało z odpowiedzi odczytanej przez prowadzącego | Jest osobny wynik K1 i ślad pomocy przy K2. | Czy była samodzielna próba K2 i jak ją przewidywała karta oceny. |
+| Wynik negatywny; brak rozpiski | Tak zakomunikowano wynik całości. | Które kryterium przesądziło i jaki materiał oceniono. |
+| Nie odnotowano K2, bo karta nie otworzyła się przed końcem | W zapisie zgłoszono problem organizacyjny. | Czy uczestnik spełniłby kryterium w porównywalnych warunkach. |
+| K1 i K2 spełniono w próbie szkolnej | Są dwie obserwacje odnoszące się do tego ćwiczenia. | Czy przeprowadzono formalną walidację, wydano dokument albo nadano uprawnienia. |
+
+**Próba własna:** zakryj dwie ostatnie kolumny w [karcie wyniku walidacji](media/1_20_karta_wyniku_walidacji.csv). Dla każdego wiersza ułóż jedno pytanie o brakujący ślad. Przy zapisie wyniku ogólnego przydatne jest pytanie: „Czy mogę zobaczyć, jaką obserwację powiązano z K2 i jaki wynik wpisano dla tego kryterium?”. Przy niedostępnej karcie zapytaj najpierw, czy w ogóle asesor miał możliwość obserwacji, a nie od razu o liczbę punktów.
+
+**Granica zastosowania:** powyższa karta służy ćwiczeniu formułowania pytań. Nie ustanawia terminu, trybu odwołania, obowiązku wydawania konkretnego dokumentu ani prawa wykonywania zawodu. W rzeczywistej sprawie sprawdza się zasady właściwe dla danej kwalifikacji i instytucji.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Animacja o Polskiej i Europejskiej Ramie Kwalifikacji](https://www.youtube.com/watch?v=2R-Og_A-KoU), osadzona na [polskojęzycznej stronie IBE PIB o PRK](https://kwalifikacje.gov.pl/indywidualny/wiedza/polska-rama-kwalifikacji/) [9]. Stan kontroli 5 XII 2026: potwierdzono nazwę i identyfikator filmu na stronie wydawcy; odtwarzacz wymagał JavaScriptu. Nie potwierdzono odsłuchu, języka ścieżki audio, napisów ani licencji ponownego użycia. Dostępny jest odnośnik, nie kopia nagrania. Materiał objaśnia ramy w polskim i europejskim kontekście edukacyjnym, nie nadaje uprawnień klinicznych.
