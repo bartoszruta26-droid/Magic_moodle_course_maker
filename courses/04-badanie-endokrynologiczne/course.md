@@ -1098,6 +1098,9 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 [Otwórz szkic 8.8](8_8_metody_komplementarne_i_integracyjne.md) · [Karta suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyniku.csv) · [Karta interakcji i oznaczenia (CSV)](materialy/8_8_karta_interakcji_i_oznaczenia.csv) · [13 pytań GIFT](question-bank/8_8.gift) · [Karta punktów końcowych (CSV)](materialy/8_8_karta_punktow_koncowych.csv) · [Karta raportowania szkód (CSV)](materialy/8_8_karta_raportowania_szkod.csv) · [Karta okresu obserwacji (CSV)](materialy/8_8_karta_okresu_obserwacji.csv) · [Karta biomarkera i korzyści (CSV)](materialy/8_8_karta_biomarkera_i_korzysci.csv)
 
 ### 8.9. Monitorowanie skuteczności leczenia
+
+[Otwórz szkic 8.9](8_9_monitorowanie_skutecznosci_leczenia.md) · [Karta celu i obserwacji (CSV)](materialy/8_9_karta_celu_i_obserwacji.csv) · [3 pytania GIFT](question-bank/8_9.gift)
+
 - Cele terapeutyczne i wskaźniki ich realizacji
 - Monitorowanie farmakoterapii hormonalnej
 - Ocena kliniczna i laboratoryjna odpowiedzi na leczenie

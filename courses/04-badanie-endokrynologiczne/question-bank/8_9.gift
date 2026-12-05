@@ -1,0 +1,17 @@
+::ENDO_08_09_01::Wynik wykonano przed faktycznym rozpoczęciem zmienionego leczenia. Gdzie zapisać go w karcie? {
+=Jako stan przed zmianą, nie jako efekt nowego leczenia.#Data rzeczywistego rozpoczęcia pomaga przypisać pomiar do właściwego okresu.
+~Jako końcowy wynik nowego leczenia, bo raport odczytano po zmianie.#Data odczytania raportu nie zastępuje daty pomiaru.
+~Jako brak wyniku, bo od tego czasu zmieniono leczenie.#Może to być użyteczny punkt odniesienia.
+}
+
+::ENDO_08_09_02::W raporcie monitorowania odnotowano korzystne A1c, lecz też epizody poniżej zakresu CGM. Co dokumentujemy? {
+=Osobno miarę glikemii i obserwację bezpieczeństwa do oceny przez zespół.#Korzystny wynik zbiorczy nie usuwa potrzeby uwzględnienia niskich odczytów.
+~Tylko A1c, bo drugi wynik nie ma znaczenia po jego sprawdzeniu.#CGM dostarcza odrębnych informacji o zakresie odczytów.
+~Samodzielną zmianę leku z karty ćwiczeniowej.#Celem jest odczyt i przekazanie informacji, a nie decyzja terapeutyczna.
+}
+
+::ENDO_08_09_03::Pacjent zgłasza utrzymujące się dolegliwości, a w pojedynczym pomiarze TSH mieści się w przedziale odniesienia. Jak to opisać? {
+=Oddzielnie zapisać TSH i relację osoby, a rozbieżność przekazać prowadzącemu.#Wynik laboratoryjny nie zastępuje oceny objawów.
+~Usunąć relację, bo pomiar jest w przedziale odniesienia.#Obserwacje kliniczne i laboratoryjne stanowią odrębne informacje.
+~Rozpoznać przyczynę dolegliwości z samego wyniku.#Jedna liczba nie określa przyczyny utrzymujących się objawów.
+}
