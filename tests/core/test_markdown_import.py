@@ -419,3 +419,16 @@ def test_import_marks_courses_sections_and_books_as_hidden_drafts(tmp_path):
     assert section.visible == 0
     assert exported["sections"][0]["visible"] == 0
     assert exported["sections"][0]["activities"][0]["config"]["visible"] == 0
+
+@pytest.mark.parametrize("boundary", ["# Osobny aneks", "## Dodatkowe informacje", "Dodatkowe informacje\n--------------------"])
+def test_numbered_topic_after_outline_boundary_cannot_attach_to_old_module(tmp_path, boundary):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "# Demo\n\n## Moduł 1. Wstęp\n\n### 1.1. Anatomia\n\n"
+        + boundary + "\n\n### 1.2. Nie należy do modułu\n",
+        encoding="utf-8",
+    )
+    target = tmp_path / "misplaced-topic"
+    with pytest.raises(MarkdownImportError, match=r"temat 1\.2 nie ma nadrzędnego modułu"):
+        import_markdown_course(source, target)
+    assert not target.exists()

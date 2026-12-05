@@ -133,6 +133,9 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
                 "number": f"{module_number}.{int(topic_match.group(2))}",
                 "title": topic_match.group(3).strip(),
             })
+        elif tag in {"h1", "h2"}:
+            # A new top-level heading closes the previous module scope.
+            current_module = None
 
     if not modules:
         raise MarkdownImportError("Nie znaleziono nagłówków H2 „Moduł N.” w konspekcie (ATX lub Setext).")
