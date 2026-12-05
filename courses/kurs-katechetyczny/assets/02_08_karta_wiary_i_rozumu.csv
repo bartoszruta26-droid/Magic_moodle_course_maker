@@ -1,0 +1,5 @@
+id,pytanie,fragment,granica,sprawdzenie
+WR1,"Jakie pytanie stawia filozofia","Fides et ratio 3","Nie myl pytania o sens z odczytem pomiaru","Podaj jedno pytanie o sens oraz jedno o dane"
+WR2,"Czy wolno dopytać o tajemnicę","Fides et ratio 13","Nie udawaj pełnego wyjaśnienia tajemnicy","Zapisz jedno zdanie wyjaśnienia i jedną granicę"
+WR3,"Czy pomiar rozstrzyga o wartości osoby","Fides et ratio 3 jako rama rozmowy","Nie przypisuj encyklice wyniku badania","Nazwij brakującą przesłankę zamiast odrzucać wyniki"
+WR4,"Czy przykład pochodzi z encykliki","Fides et ratio 1–3 lub 13","Odróżnij źródło i aplikację","Oznacz dwa zdania różnymi etykietami"

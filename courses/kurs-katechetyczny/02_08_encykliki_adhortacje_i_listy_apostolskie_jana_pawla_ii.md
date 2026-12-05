@@ -173,6 +173,25 @@ Adhortacja *Christifideles laici* nr 53 podejmuje ten sam obraz w kontekście po
 
 **Odpowiedź przykładowa SA2.** „Z adhortacji nr 53 korzystam, mówiąc o roli osoby, a nie tylko o udzielanej jej pomocy. Wybór prywatnego sposobu kontaktu jest propozycją organizacyjną w tej fikcyjnej sytuacji. Nie ma potrzeby przekazywać na forum treści odmowy ani powodów”. **Granica ćwiczenia:** to lektura teologiczna i sceny katechetyczne, nie porada kliniczna ani instrukcja prowadzenia opieki medycznej. Nie sugeruj, że otrzymanie wsparcia zależy od sposobu przeżywania cierpienia.
 
+### 2.10. Wiara i rozum: różne pytania, uczciwa rozmowa
+
+W [encyklice *Fides et ratio*](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) Jan Paweł II wiąże szukanie prawdy z pytaniami człowieka o siebie i sens życia (nr 1–3). W nr 3 szczególne miejsce przyznaje filozofii jako refleksji nad sensem i poszukiwaniu jego uzasadnienia. W nr 13 omawia odpowiedź wiary na Objawienie i przypomina, że ludzkie poznanie nie wyczerpuje tajemnicy. To dwa różne miejsca tekstu: pierwsze opisuje dociekanie, drugie mówi o tym, co w ujęciu chrześcijańskim zostaje człowiekowi objawione.
+
+| Pytanie na katechezie | Rzetelna odpowiedź prowadzącego | Błąd do wychwycenia |
+|---|---|---|
+| „Czy Katechizm i encyklika to ten sam tekst?” | Pokaż tytuł, autora, rodzaj i numer źródła, zanim streścisz treść | Podanie przypisywanego zdania bez sprawdzenia dokumentu |
+| „Czy każde pytanie o sens jest pytaniem o pomiar?” | Ustal, czy pytający chce poznać fakty, czy rozważa wartość lub znaczenie tych faktów | Uznanie, że liczba sama rozstrzyga o sensie |
+| „Czy tajemnica oznacza, że nie wolno dopytywać?” | Rozróżnij niewyczerpywalność tajemnicy od rezygnacji z wyjaśniania tego, co tekst rzeczywiście twierdzi | Zamykanie rozmowy zamiast nazwania granicy poznania |
+| „Czy przykład katechety jest częścią encykliki?” | Oznacz przykład jako zastosowanie i pokaż, do jakiego ustępu się odwołujesz | Przypisanie papieżowi własnej decyzji organizacyjnej |
+
+**Ćwiczenie w parach.** Wybierz jedną sytuację z [karty wiary i rozumu](assets/02_08_karta_wiary_i_rozumu.csv). Jedna osoba najpierw parafrazuje pytanie uczestnika bez przypisywania mu intencji. Druga wybiera numer encykliki, wypowiada jedno zdanie streszczenia, a kolejne zaczyna od „W naszym ćwiczeniu zastosujemy to tak…”. Przy zamianie ról wskażcie, które zdanie jest opisem nauczania, które wnioskiem katechety, a na które w ogóle brakuje podstaw.
+
+**Przykład warsztatowy, nie cytat.** Uczestnik pyta, czy opis mechanizmu powstawania reakcji fizjologicznej przesądza o tym, jak traktować osobę. Prowadzący nie odrzuca wiedzy o mechanizmie; prosi o wskazanie przesłanki, z której miałaby wynikać ocena moralna. Następnie osobno przedstawia, jakie pytanie o osobę stawia katecheza. Nie sugeruje, że encyklika podaje wynik badania albo regułę korzystania z opieki. W ten sposób uczy odróżniać metody uzasadniania, zamiast ustawiać je w sztucznej rywalizacji.
+
+**Kryterium samokontroli.** Poprawna odpowiedź wskazuje nr 3 albo 13, rozpoznaje typ pytania i uczciwie oddziela treść źródła od własnego przykładu. Jeśli dyskusja dotyczy tezy, której w danym ustępie nie ma, uczestnik może zapisać „nie wynika z tego tekstu” bez rozstrzygania całej sprawy.
+
+Źródło: Jan Paweł II. *Fides et ratio*. Encyklika, 14 września 1998. Nr 1–3, 13. [Polski tekst Stolicy Apostolskiej](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) (dostęp: 5.12.2026).
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
