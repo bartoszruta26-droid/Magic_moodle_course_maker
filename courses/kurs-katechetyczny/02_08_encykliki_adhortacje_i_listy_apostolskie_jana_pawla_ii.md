@@ -50,6 +50,10 @@ flowchart TD
 
 Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub zapisz na papierze: **dokument / numer / sens tekstu / mój pomysł / granica wnioskowania**. Dla każdej sytuacji wskaż fragment, którego ponowny odczyt rozstrzygnie rozbieżność. W kolejnym etapie porównamy dokumenty w obrębie jednego tematu i dobudujemy zadania do lektury dłuższych fragmentów.
 
+### 3.1. Samokontrola lektury
+
+[Trzy pytania GIFT](question-bank/02_08.gift) pozwalają sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
+
 ## 4. Materiały audiowizualne i źródła internetowe
 
 W tej części nie dodano nagrań. Zamiast nich trzy polskojęzyczne teksty w serwisie Stolicy Apostolskiej stanowią samodzielny wariant czytelniczy do pracy porównawczej. Odczytano wskazane miejsca 5 XII 2026 r.; nie kopiowano całości ani nie twierdzono, że sprawdzono odtwarzanie lub licencję materiału filmowego.
