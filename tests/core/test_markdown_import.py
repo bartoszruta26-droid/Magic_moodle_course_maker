@@ -465,3 +465,19 @@ def test_import_and_json_keep_outline_description_line_endings(tmp_path):
     assert (target / "course.md").read_bytes() == authored.encode("utf-8")
     manifest = json.loads(to_course_json(load_course(target)))
     assert manifest["course"]["description"] == authored
+
+
+def test_outline_accepts_utf8_signature_before_first_module(tmp_path):
+    source = tmp_path / "course.md"
+    source.write_bytes("\ufeff## Moduł 1. Przykład\r\n\r\n### 1.1. Pierwsza lekcja\r\n".encode("utf-8"))
+    modules = parse_outline(source)
+    assert [(m.number, [topic.number for topic in m.topics]) for m in modules] == [(1, ["1.1"])]
+
+
+def test_book_splits_first_heading_with_utf8_signature_without_dropping_bytes():
+    source = "\ufeff## Pierwszy rozdział\r\nTreść\r\n\r\n## Drugi rozdział\nKoniec"
+    chapters = split_markdown_chapters(source, "Tytuł książki")
+    assert [title for title, _, _ in chapters] == [
+        "Tytuł książki", "Pierwszy rozdział", "Drugi rozdział",
+    ]
+    assert "".join(body for _, body, _ in chapters) == source

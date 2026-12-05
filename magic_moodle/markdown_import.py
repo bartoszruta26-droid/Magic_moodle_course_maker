@@ -64,7 +64,8 @@ def _top_level_headings(
     markdown_text: str, *, outline: bool = False,
 ) -> Iterator[tuple[int, str, str]]:
     """Yield source line, semantic tag and title for top-level headings."""
-    tokens = MarkdownIt("commonmark").parse(markdown_text)
+    # Ignore a UTF-8 signature for syntax only; source slices keep original bytes.
+    tokens = MarkdownIt("commonmark").parse(markdown_text.removeprefix("\ufeff"))
     for index, token in enumerate(tokens):
         if (
             token.type == "heading_open"
