@@ -634,3 +634,25 @@ def test_export_rejects_duplicate_section_ids_without_replacing_manifest(tmp_pat
     (other / "section.yaml").write_text("id: s2\nname: Inna sekcja\n", encoding="utf-8")
     export_course_json(load_course(source), destination)
     assert [s["id"] for s in json.loads(destination.read_bytes())["sections"]] == ["s1", "s2"]
+
+def test_invalid_explicit_section_id_does_not_replace_manifest(tmp_path):
+    import pytest
+    from magic_moodle.loader import CourseLoadError
+
+    source = tmp_path / "course"
+    _course(source)
+    destination = tmp_path / "manifest.json"
+    baseline = b'{"previous":true}\n'
+    destination.write_bytes(baseline)
+    config = source / "sections" / "01" / "section.yaml"
+
+    for invalid_id in ("null", "true", "1.5", "[]", "''", "'   '"):
+        config.write_text(f"id: {invalid_id}\nname: Sekcja\n", encoding="utf-8")
+        with pytest.raises(CourseLoadError, match=r"pole 'id'"):
+            export_course_json(load_course(source), destination)
+        assert destination.read_bytes() == baseline
+
+    for id_line, expected_id in (("", "01"), ("id: 42\n", "42"), ("id: '0042'\n", "0042")):
+        config.write_text(id_line + "name: Sekcja\n", encoding="utf-8")
+        export_course_json(load_course(source), destination)
+        assert json.loads(destination.read_bytes())["sections"][0]["id"] == expected_id

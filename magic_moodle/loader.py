@@ -166,7 +166,12 @@ def load_course(root: str | Path) -> Course:
             if not config_path.is_file():
                 continue
             section_raw = _read_yaml(config_path)
-            section_id = str(section_raw.get("id", section_path.name))
+            raw_section_id = section_raw.get("id", section_path.name)
+            if type(raw_section_id) is not int and not (
+                isinstance(raw_section_id, str) and raw_section_id.strip()
+            ):
+                raise CourseLoadError(f"{config_path}: pole 'id' musi być niepustym tekstem lub liczbą całkowitą.")
+            section_id = str(raw_section_id)
             section_name = section_raw.get("name", section_path.name)
             if not isinstance(section_name, str) or not section_name.strip():
                 raise CourseLoadError(f"{config_path}: pole 'name' musi być tekstem.")
