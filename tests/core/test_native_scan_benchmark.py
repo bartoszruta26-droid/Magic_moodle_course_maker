@@ -29,3 +29,15 @@ def test_reject_semantic_mismatch(monkeypatch, tmp_path):
     monkeypatch.setattr(benchmark, "scan", bad)
     with pytest.raises(ValueError, match="semantic mismatch"):
         benchmark.measure(tmp_path / "fake", 1024, repetitions=1)
+
+
+def test_ffi_samples_and_semantic_gate(monkeypatch, tmp_path):
+    reference = benchmark.scan
+    monkeypatch.setattr(benchmark, "scan", lambda data, **kw: reference(data))
+    report = benchmark.measure(tmp_path / "fake", 1024, repetitions=3, ffi=reference)
+    assert set(report["variants"]) == {"python", "rust_cli", "rust_ffi"}
+    assert len(report["variants"]["rust_ffi"]["samples_ns"]) == 3
+    assert report["ffi_median_speedup"] > 0
+    assert report["ffi_p95_ratio"] > 0
+    with pytest.raises(ValueError, match="semantic mismatch"):
+        benchmark.measure(tmp_path / "fake", 1024, repetitions=1, ffi=lambda data: {})

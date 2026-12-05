@@ -61,7 +61,7 @@ jobs:
           python -m pytest -q tests/core/test_native_scan.py tests/core/test_native_scan_real.py tests/core/test_native_scan_benchmark.py tests/core/test_native_scan_ffi.py
       - name: Paired scan adapter timings
         working-directory: .
-        run: python -m magic_moodle.native_scan_benchmark --binary native/rust/target/release/mm-scan --output build/performance/native-scan.json
+        run: python -m magic_moodle.native_scan_benchmark --binary native/rust/target/release/mm-scan --library native/rust/target/release/libmm_scan.so --output build/performance/native-scan.json
       - uses: actions/upload-artifact@v4
         with:
           name: native-scan-${{ github.sha }}-${{ matrix.runner }}
