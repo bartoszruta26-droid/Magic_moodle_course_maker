@@ -127,6 +127,20 @@ Zgodność obserwowana to liczba przypadków na przekątnej podzielona przez lic
 
 Oddzielna karta dla prowadzącego, wymieniona w pakiecie warsztatowym, wykorzystuje tę samą macierz. Tu pozostaje publiczny przykład obliczeń do nauki, nie materiał do oceny punktowanej. Karty prowadzącego nie dołączamy do lekcji uczestnika. W ćwiczeniu sprawdza się, czy oboje oceniający potrafią odtworzyć mianownik i nazwać rozbieżność krytyczną. Uzgodnione po rozmowie kody prowadź osobno: nie nadpisuj nimi niezależnych ocen wejściowych i nie licz ich jako dowodu większej zgodności początkowej.
 
+### 16.13.5.2. Kolejność oceniania: czy zmienił się wynik, czy sposób oceniania?
+
+**Cel:** rozdzielić zmianę surowości oceniania w czasie (ang. *rater drift*) od efektu kontrastu, czyli przesunięcia oceny względem poziomu wcześniej obserwowanych osób. Żaden z tych efektów nie jest tym samym co stała różnica między dwiema osobami oceniającymi.
+
+Yeates i współautorzy przeanalizowali brytyjski egzamin OSCE, w którym między występami na żywo oceniający punktowali również wstawione nagrania. Pozycja danego nagrania w sekwencji różniła się między oceniającymi. Nagrania oceniane wcześniej otrzymały średnio więcej punktów niż oceniane później (19,9 wobec 18,6), ale nie wykazano różnicy związanej z poziomem poprzedzających występów. Analiza samych ocen rzeczywistych występów nie wykazała analogicznego wzorca.¹² To wynik dotyczący konkretnej próby, nie uniwersalna poprawka o 1,3 punktu ani podstawa zmiany progu naszego kursu.
+
+| Pytanie do pilotażu | Co zapisać osobno? | Granica wniosku |
+|---|---|---|
+| Czy ta sama fikcyjna demonstracja jest inaczej oceniana wcześniej i później? | Kod demonstracji, pozycję w sesji, identyfikator oceniającego, kryterium i pierwszy niezależny zapis | Rozbieżność wskazuje, co sprawdzić; jedna para nie pozwala obliczyć poprawki dla całego kursu |
+| Czy ocena zależy od jakości wcześniejszych demonstracji? | Kolejność, opis poprzedzającego materiału i niezmienioną rubrykę | Nie przypisuj efektu kontrastu jedynie dlatego, że późniejsza ocena jest niższa |
+| Czy w późniejszym bloku zmieniły się materiał, instrukcja lub osoba oceniająca? | Wersję karty, warunki obserwacji i zmianę składu zespołu | Różnica może wynikać z warunków, a nie z oceniania w czasie |
+
+**Próba szkoleniowa.** Użyj [karty kolejności ocen](materialy/16_13_karta_kolejnosci_ocen.csv). Przy KA1 porównaj dwa pierwsze zapisy tego samego fikcyjnego zachowania, zanim odczytasz uzgodnioną interpretację. Przy KA3 wskaż, dlaczego samo porównanie średnich nie wystarcza. Nie używaj prawdziwych nagrań uczestników ani wyników zaliczeń. Nie przeliczaj ocen: zanim prowadzący zmieni rubrykę lub przebieg stacji, potrzebna jest niezależna ocena na osobnych materiałach szkoleniowych.
+
 ## 16.13.6. Informacja zwrotna oparta na śladzie i próba korekcyjna
 
 Krótki komentarz po stacji powinien dać kursantowi coś, co może zrobić inaczej jeszcze na tych samych zajęciach. Użyj ciągu: **sytuacja → zachowanie → skutek dla zadania → jedno działanie → dowód w powtórzeniu**. Zapis „niesystematyczna osoba” nie wskazuje sytuacji ani ruchu, który można poprawić. Zapis „po karcie z pogorszeniem wypełniłaś pole odruchów, zanim przywołałaś odbiorcę” wskazuje moment i pozwala porównać powtórzenie bez przypisywania intencji. Zacznij od udanego zachowania, które jest warte zachowania, i konkretnej zmiany. Nie ukrywaj krytycznej informacji wśród pięciu zalet; nazwij kryterium wprost i uzgodnij krótki odcinek powtórki.
@@ -306,5 +320,7 @@ Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpow
 10. Cohen J. A coefficient of agreement for nominal scales. Educ Psychol Meas. 1960;20(1):37–46. [doi:10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104).
 
 11. World Wide Web Consortium, Web Accessibility Initiative. [Understanding Success Criterion 1.3.2: Meaningful Sequence](https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html). WCAG 2.2, objaśnienie informacyjne, EN; odczyt 5 gru 2026. Przywołano zachowanie kolejności mającej wpływ na znaczenie, bez deklaracji zgodności.
+
+12. Yeates P, Moult A, Cope N, McCray G, Fuller R, McKinley R. Determining influence, interaction and causality of contrast and sequence effects in objective structured clinical exams. Med Educ. 2022. [doi:10.1111/medu.14713](https://doi.org/10.1111/medu.14713).
 
 **Stan materiału:** wersja robocza do niezależnego przeglądu i próby Moodle. Do sprawdzenia pozostają m.in. porównywalność kart w praktyce, zakres osoby oceniającej, napisy i odtwarzanie filmów, rzeczywiste odseparowanie klucza od stacji uczestnika i użyteczność arkusza testowego. Wszystkie dane w przykładach są syntetyczne. Sprawdzenie techniczne plików nie jest walidacją progu, poświadczeniem kompetencji ani zatwierdzeniem do formalnego egzaminu.
