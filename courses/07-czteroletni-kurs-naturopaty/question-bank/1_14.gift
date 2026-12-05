@@ -45,3 +45,9 @@
 ~Zlecić kontrolę wyłącznie autorowi komunikatu#Autor może znać treść, lecz nie widzieć przeszkód odbiorcy.
 ~Uznać liczbę wydruków za dowód dostępności#Liczba kopii nie mierzy tego, kto może ich użyć.
 }
+
+::NAT_01_14_09::Organizacja nie odnotowała żadnego zgłoszenia, ale nie sprawdziła opublikowanego numeru telefonu. Jaki wpis jest uzasadniony? {
+=Nie odnotowano zgłoszeń; dostępność kanału należy sprawdzić odrębnie.#Rejestr nie pokazuje osób, które nie zdołały skorzystać z drogi zgłoszenia.
+~Nie było problemów, ponieważ rejestr jest pusty.#Brak odebranych zgłoszeń nie jest pomiarem liczby problemów.
+~Kanał na pewno działa, ponieważ numer znalazł się na plakacie.#Opublikowanie numeru nie potwierdza jego działania.
+}

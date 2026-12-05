@@ -1,0 +1,5 @@
+"id","scena_fikcyjna","co_sprawdzic","co_zostaje_otwarte"
+"KZ1","Na plakacie podano niedziałający numer, rejestr jest pusty.","Sprawdź numer i alternatywę z fikcyjną wiadomością.","Nie wiadomo, ile osób nie mogło wysłać zgłoszenia."
+"KZ2","Wiadomość trafia do osoby, której dotyczyłoby zastrzeżenie.","Sprawdź dostęp do odrębnego odbiorcy.","Nie potwierdzono odpowiedniego skierowania."
+"KZ3","Koordynator potwierdza przyjęcie, ale nie udzielił jeszcze odpowiedzi.","Rozdziel przyjęcie i rozpatrzenie.","Sprawa oczekuje na dalszy krok."
+"KZ4","Osoba nie chce rozmawiać o sprawie w kolejce.","Wskaż odrębną dostępną drogę i objaśnij jej granice.","Nie zbieraj szczegółów publicznie."

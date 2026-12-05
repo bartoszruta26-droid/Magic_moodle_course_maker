@@ -84,6 +84,19 @@ Przekaż każdej osobie ten sam **rdzeń informacji**: co się dziś zmienia, gd
 
 **Ćwiczenie w parach:** jedna osoba korzysta wyłącznie z przekazu, który do niej dotarł. Druga odpowiada za komunikat. Obserwator losuje jedno zakłócenie: brak sieci, niedostępne wejście albo nieaktualna wersja informacji. Nie odgrywa się niepełnosprawności i nie używa prawdziwych danych. Ćwiczenie jest zaliczone, gdy informacja ma niezmienny rdzeń, uzgodniono działający drugi kanał, a osoba umie wskazać kolejny krok bez publicznego ujawniania prywatnych informacji. Jeśli zapasowy kanał pozostał niepotwierdzony, zaznacz to w wyniku. Nie oznaczaj takiego scenariusza jako skutecznego przekazania.
 
+### 1.14.8.1. Zero zgłoszeń nie dowodzi, że kanał działa
+
+Zobowiązanie 5 standardu CHS z 2024 r. obejmuje dostępne i bezpieczne drogi zgłaszania problemów, sprawdzanie, czy ludzie wiedzą, jak z nich korzystać, oraz odpowiednie rozpatrywanie lub przekazanie zgłoszenia [8, pkt 5.1, 5.3–5.4]. Liczba zgłoszeń informuje, ile dotarło danym kanałem w określonym czasie. Nie mierzy sama w sobie ani liczby problemów, ani znajomości procedury. Przetestuj drogę fikcyjną wiadomością, bez rzeczywistych danych i bez proszenia o opis własnej krzywdy.
+
+| Sygnał w przykładowym raporcie | Co sprawdzić w ćwiczeniu? | Jak zapisać rezultat? |
+| --- | --- | --- |
+| „Zero zgłoszeń”, ale na plakacie widnieje niedziałający numer | Porównaj komunikat z aktualnym kanałem, sprawdź jego działanie testowo i wskaż dostępną alternatywę | Brak odebranych zgłoszeń w okresie, ale dostęp przez opublikowany numer niepotwierdzony |
+| Próbne zgłoszenie dotarło, lecz odsyła je osoba, której hipotetycznie dotyczyłoby zastrzeżenie | Sprawdź, czy procedura zapewnia inną drogę, komu można przekazać sprawę i jak chronione są dane | Kanał odbiera wiadomości; nie wykazano odpowiedniego przekazania w tej sytuacji |
+| Koordynator przyjął zgłoszenie i podał sposób następnego kontaktu | Zapisz osobno przyjęcie, uzgodnienie dalszego kontaktu i rzeczywiste zakończenie działania | Przyjęto; rozpatrzenie pozostaje otwarte |
+| Zgłaszający nie chce podawać danych na forum | Nie pytaj publicznie o szczegóły. Wyjaśnij dostępne drogi oraz ich rzeczywiste granice poufności | Odnotuj dostępność poufnej drogi, nie treść osobistego zgłoszenia |
+
+**Warsztat:** [karta weryfikacji kanału zgłoszeń](media/1_14_karta_weryfikacji_kanalu_zgloszen.csv). W każdej scenie podaj jeden obserwowany fakt i jedno brakujące potwierdzenie. Zgłoszenie pozorowane nie oznacza, że wszystkie osoby mają taki sam dostęp. Dane rzeczywiste i sprawy wymagające ochrony obsługuje odpowiedzialny zespół zgodnie z procedurą; ćwiczenie nie zastępuje postępowania interwencyjnego.
+
 ## 1.14.9. Samoocena
 
 Sprawdź, czy umiesz rozróżnić komunikat ogłoszony od komunikatu, do którego ktoś ma dostęp, oraz wysyłkę od potwierdzonego przejęcia. Bank GIFT 1.14 z kluczem znajduje się w części roboczej dla prowadzącego. Przy samoocenie można użyć informacji zwrotnej w quizie. Przy ocenie punktowanej nie dodawaj pliku źródłowego z kluczem do treści uczestnika; w publicznym repozytorium taki klucz nie jest poufny. Importu i ustawień ról Moodle nie zweryfikowano.
