@@ -75,3 +75,15 @@
 ~Uznać wyższy odczyt za dowód wzrostu temperatury w każdym pokoju.#Nie było powtarzanych pomiarów w każdym pomieszczeniu.
 ~Pominąć oba, bo odmienne odczyty się wykluczają.#Mogą być poprawnymi obserwacjami różnych miejsc i pór.
 }
+
+::NAT_01_11_14::Co pozwala stwierdzić pojedynczy pomiar wilgotności względnej w centrum pokoju? {
+~Że ściana za szafą nie jest zawilgocona.#Powietrze w środku pokoju i powierzchnia ściany to różne miejsca obserwacji.
+=Jaki był stan powietrza w tym miejscu i w tej chwili.#Pomiar warto zapisać z temperaturą i okolicznościami.
+~Jaka była wilgotność pokoju przez całą dobę.#Pojedynczy odczyt nie jest zapisem dobowym.
+}
+
+::NAT_01_11_15::Jak potraktować nawracającą plamę pod oknem pojawiającą się po opadach? {
+=Zapisać miejsce, czas i związek czasowy z opadem, a prawdopodobne źródło zlecić do sprawdzenia.#Zgłoszenie pozwala zbadać przyczynę bez zgadywania.
+~Zapisać, że wykryto konkretny rodzaj pleśni.#Wzorzec pojawiania się plamy nie identyfikuje mikroorganizmu.
+~Uznać, że brak zapachu wyklucza wilgoć w przegrodzie.#Brak jednego wskaźnika nie obala obserwacji innego.
+}

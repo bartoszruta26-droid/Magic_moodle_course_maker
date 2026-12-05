@@ -659,6 +659,25 @@ Dlaczego samo malowanie ściany nie rozwiązuje problemu?
 
 Nie mieszaj środków czyszczących zawierających chlor z kwasami.
 
+### 1.11.16.A. Wilgotność powietrza to nie wilgotność ściany
+
+**Cel:** rozdzielić pomiar powietrza, ślad na przegrodzie i relację lokatora; dobrać następny krok bez stawiania rozpoznania na podstawie jednego odczytu.
+
+| Co odnotowano | Co ten zapis wnosi | Czego nie rozstrzyga |
+|---|---|---|
+| Pojedynczy odczyt wilgotności względnej w środku pokoju | Stan powietrza w miejscu i chwili odczytu; przy porównaniu odnotuj też temperaturę, porę, lokalizację i warunki, np. wietrzenie | Czy za meblem albo w ścianie jest wilgotno; czy podobne warunki trwały przez całą dobę |
+| Powtarzające się krople na zimnym narożniku | Miejsce i wzorzec widocznej kondensacji. Warto udokumentować, kiedy zjawisko się powtarza | Udział poszczególnych przyczyn, w tym stanu przegrody, wymiany powietrza i źródeł pary |
+| Plama po opadach lub dawnym przecieku | Wskazówka do sprawdzenia historii zawilgocenia i oceny technicznej | Czy przeciek pozostaje aktywny; czy widoczna zmiana to pleśń bez dalszej oceny |
+| Zapach stęchlizny zgłaszany po powrocie do lokalu | Relacja warta zapisu wraz z pomieszczeniem i okolicznościami | Gatunek mikroorganizmu, rzeczywiste stężenie ani źródło zapachu |
+
+WHO traktuje kondensację, widoczny nalot, zapach wskazujący na pleśń i historię zalania jako wskazówki do oceny budynku. Nie podaje uniwersalnego progu stężenia mikroorganizmów pozwalającego orzec, że dane mieszkanie jest bezpieczne. To nie znaczy, że każdy pomiar jest zbędny: sprawdzenie wilgoci materiału przez kompetentną osobę może pomóc wyjaśnić przyczynę. Wynik techniczny i ocena objawów pozostają dwoma odrębnymi torami [1].
+
+**Ćwiczenie.** Dla przypadków WP1–WP4 z [karty obserwacji](media/1_11_karta_obserwacji_wilgoci.csv) zapisz jedno zdanie o tym, co wiadomo, jedno o niewiadomej i jedną czynność kontrolną. Na przykład w WP1 późniejszy suchy odczyt w centrum nie obala wcześniejszej obserwacji kondensacji na powierzchni. Zachowaj oba zapisy. W rubryce źródło zaznacz „obserwacja”, „pomiar” lub „relacja”, a niepotwierdzonej przyczyny nie przedstawiaj jako faktu.
+
+**Bezpieczeństwo i poufność:** nie opóźniaj oceny medycznej zgłaszanych dolegliwości tylko dlatego, że przyczyna techniczna jest w trakcie ustalania. Dokumentując uszkodzenie dla zarządcy, nie dołączaj karty medycznej ani danych zdrowotnych domowników.
+
+1. WHO Regional Office for Europe. *WHO guidelines for indoor air quality: dampness and mould*. Copenhagen: WHO; 2009. [Rozdział 5: ocena zagrożeń i wytyczne](https://www.ncbi.nlm.nih.gov/books/NBK143942/) (dostęp: 5.12.2026).
+
 ## 1.11.17. Woda i higiena
 
 ### Materiał multimedialny — YouTube
