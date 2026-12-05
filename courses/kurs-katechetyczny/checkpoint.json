@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-05T21:35:21.978Z",
+  "lastUpdatedUtc": "2026-12-05T22:27:23.579Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "bec728da7190defa898612a266a15ed0ac3fe355",
+  "verifiedContentHead": "c3d80e4024ddae56a64500316f08da1d7f707d0a",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "947ccade9e00e8ba1d20f941fab42c2827515502",
+    "baseline": "6eb07a3df805b18b409c87c90bd6b8d60e1359d8",
     "baselineCi": "not re-run on baseline",
-    "mediaMetadataVerifiedNew": 0,
+    "mediaMetadataVerifiedNew": 1,
     "lessonMedia": {
       "2.2": 10,
       "2.3": 10,
@@ -21,7 +21,7 @@
       "2.5": 10,
       "2.6": 2,
       "2.7": 2,
-      "2.8": 3
+      "2.8": 4
     },
     "mediaPlayback": {
       "1038667317": "public Vimeo; first ~5.5 seconds progressed, English auto-caption track and timestamped transcript present; no full audio or syncing review; Spanish caption variant not counted",
@@ -33,7 +33,8 @@
       "Z15T7FR9-UQ": "official UGCC page and embedded ID, no playback, CC, provider metadata or reuse confirmation",
       "FIHxpLgbIH0": "Publisher title/channel and Vatican iframe ID; no playback, audio language, CC or reuse confirmation",
       "PR II/1999/1/237H": "JP2online publisher archive metadata confirmed, PL MP3 31:42; text record N/2/8/582 accepted for educational alternative, playback/captions/reuse not verified.",
-      "PR II/1997/1/200H": "JP2online / Polish Radio, Polish audio, MP3 and 54:59 confirmed from catalogue; playback/captions/reuse not tested; Vatican Polish homily section 2 accepted as text alternative."
+      "PR II/1997/1/200H": "JP2online / Polish Radio, Polish audio, MP3 and 54:59 confirmed from catalogue; playback/captions/reuse not tested; Vatican Polish homily section 2 accepted as text alternative.",
+      "PR II/1997/1/774": "JP2online / Polish Radio, PL MP3 3:43:12 whole item, metadata only, duration of cited segment, playback/captions/reuse not tested"
     },
     "giftValidatedNew": 0,
     "giftValidatedBankTotal": 20,
@@ -104,8 +105,8 @@
         "formationScenarios": 4
       },
       "2.8": {
-        "chars": 58739,
-        "beforeSources": 50498,
+        "chars": 60195,
+        "beforeSources": 51954,
         "tables": 19,
         "mermaid": 2,
         "svg": 1,
@@ -113,8 +114,8 @@
         "references": 19,
         "cases": 68,
         "videos": 1,
-        "state": "draft; §2.17 RVM 29–31, four RM scenarios; three media; independent review and Moodle outstanding",
-        "audio": 2
+        "state": "draft; fourth separate media item verified in catalogue; playback, independent review and Moodle outstanding",
+        "audio": 3
       }
     },
     "contentCi": "not run; local Pandoc HTML, four CSV rows, visual SVG render and existing 20 GIFT/60 XML feedback verified",
@@ -128,7 +129,7 @@
     {
       "id": "KAT-02-08-DRAFT",
       "state": "READY",
-      "work": "§2.17 i RM1–4 po RVM 29–31; 20 GIFT bez zmian, etykieta poprawiona. Potrzebne dalsze zweryfikowane odrębne multimedia i recenzja; Moodle nie wykonano."
+      "work": "§2.17.1: materiały archiwalne z Dukli i alternatywa tekstowa, teraz 4 pozycje AV. Dalsza niezależna recenzja, materiały i autoryzowany test Moodle; 20 GIFT bez zmian."
     },
     {
       "id": "KAT-02-07-DRAFT",
@@ -177,8 +178,7 @@
     }
   ],
   "commits": [
-    "636bafdf1e8059ff5d4222134a9ab1c37aa563d1",
-    "bec728da7190defa898612a266a15ed0ac3fe355"
+    "c3d80e4024ddae56a64500316f08da1d7f707d0a"
   ],
   "references": [
     "course.md",
@@ -187,9 +187,9 @@
     "audit/02_05_proba_moodle.md"
   ],
   "blobs": {
-    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "c185498346afd53958d01b662009fadab2b83106",
-    "courses/kurs-katechetyczny/assets/02_08_karta_slowa_i_milczenia.csv": "152d453e4468018d67bbe9ab54912a89274c284d"
+    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "93fa2eb5bd05e1aa3e3d15ee6e44c205b411712b",
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "f96c279502251a830555709d257bcb8f4680358e"
   },
-  "operationKey": "KAT-02-08-RVM-20261205T2130Z",
+  "operationKey": "KAT-02-08-DUKLA-20261205T2230Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
