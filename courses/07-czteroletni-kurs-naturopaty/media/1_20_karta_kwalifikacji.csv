@@ -1,0 +1,5 @@
+id,material_fikcyjny,co_potwierdzono,czego_nie_wiadomo,nastepne_zrodlo
+Z1,Potwierdzenie uczestnictwa bez informacji o walidacji,,,
+Z2,Oferta podaje PRK bez nazwy kwalifikacji i identyfikatora,,,
+Z3,Znaleziono opis kwalifikacji ale rola wystawcy jest niejasna,,,
+Z4,Wpis kwalifikacji z niepotwierdzonym wnioskiem o uprawnieniach,,,
