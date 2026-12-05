@@ -97,9 +97,24 @@ W scenach poniżej nie rozpoznajemy problemu klinicznego i nie przejmujemy roli 
 | T3 | Inna osoba mówi, że „wszystko załatwi”, lecz nie ma bezpośredniego uzgodnienia z zainteresowanym. | Jest deklaracja osoby trzeciej, nie potwierdzenie preferencji odbiorcy. | Jak potwierdzić preferencję, nie ujawniając informacji o zdrowiu? |
 | T4 | Osoba potwierdziła termin i wyjaśniła, jak z niego skorzysta. | Plan jest uzgodniony; nie wiadomo jeszcze, czy kontakt się odbył. | Jak odróżnić potwierdzenie planu od realizacji, jeśli ta informacja jest potrzebna? |
 
-Wykorzystaj [kartę dostępu do POZ (CSV)](media/1_11_karta_dostepu_do_poz.csv) i [trzy pytania GIFT](question-bank/1_11.gift). Wariant bez pliku: dla T1–T4 wpisz **status / dowód / potwierdzenie, którego jeszcze brakuje**. Nie zapisuj danych rzeczywistych osób. Ćwiczenie nie ustala prawa do świadczenia ani zakresu obowiązków wybranej placówki.
+Wykorzystaj [kartę dostępu do POZ (CSV)](media/1_11_karta_dostepu_do_poz.csv) i [pytania 1–3 GIFT](question-bank/1_11.gift). Wariant bez pliku: dla T1–T4 wpisz **status / dowód / potwierdzenie, którego jeszcze brakuje**. Nie zapisuj danych rzeczywistych osób. Ćwiczenie nie ustala prawa do świadczenia ani zakresu obowiązków wybranej placówki.
 
 Źródła do odczytu: [Podstawowa opieka zdrowotna, Pacjent.gov.pl](https://pacjent.gov.pl/system-zdrowia/podstawowa-opieka-zdrowotna), materiał informacyjny PL; [Primary health care, WHO](https://www.who.int/news-room/fact-sheets/detail/primary-health-care), materiał międzynarodowy EN. Odczyt 5 XII 2026 r. Wariant tekstowy dla wcześniejszego filmu: porównaj opis zespołu POZ w portalu polskim z szerszą perspektywą WHO; nazwij jedną różnicę w zakresie, nie sugerując równoważności pojęć. Nie sprawdzano ponownie odtwarzania ani napisów.
+
+### Ćwiczenie: różne źródła po wypisie, jedno pytanie do zespołu
+
+Celem jest uzgodnienie **co wiemy i czego nie wiemy**, nie ustalenie terapii. W warsztacie każdą informację oznacz jej pochodzeniem: relacja osoby, przekazany dokument, etykieta albo potwierdzenie od zespołu. Jeśli dokument ma datę udostępnienia i inną datę sporządzenia, zapisz obie. Pusta rubryka nie oznacza odstawienia leku, a zaktualizowana karta nie zawsze jest aktualną decyzją. Raport techniczny WHO opisuje ustrukturyzowany proces uzgadniania informacji o lekach podczas przejść między miejscami opieki, z udziałem pacjenta i odpowiednio przygotowanych osób. Nie jest procedurą dla osób bez uprawnień i nie zastępuje lokalnej organizacji opieki.
+
+| Karta | Dane w scenie | Co przekazać bez podejmowania decyzji o terapii |
+| --- | --- | --- |
+| W1 | Dostępna jest tylko jedna strona wypisu. Na niej nie znaleziono nazwy preparatu zgłoszonego przez osobę. | „Na dostępnej stronie brak wpisu”; oddziel to od twierdzenia, że preparat odstawiono. |
+| W2 | Dwie notatki mają różne daty sporządzenia i wpływu. Później udostępniono tę sporządzoną wcześniej. | Podaj obie daty i opisz rozbieżność. Nie wybieraj samodzielnie dokumentu wyłącznie po dacie otrzymania. |
+| W3 | Etykieta pokazuje skład preparatu, a osoba zgłasza przerwę w jego używaniu. Brak uzgodnienia z zespołem. | Skład i sposób użycia to różne informacje. Nie przedstawiaj zgłoszonej przerwy jako formalnej decyzji. |
+| W4 | Wysłano prośbę o wyjaśnienie i potwierdzono jej odbiór. Nie ma jeszcze odpowiedzi merytorycznej. | Odbiór pytania potwierdzono; rozbieżność nadal wymaga uzgodnienia. Nie oznaczaj sprawy jako rozwiązanej. |
+
+Skorzystaj z [karty źródeł po wypisie (CSV)](media/1_11_karta_zrodel_po_wypisie.csv) albo zanotuj **adresat / co dokładnie się różni / źródła i daty / czego jeszcze nie potwierdzono**. Pytania 4–5 w [banku GIFT](question-bank/1_11.gift) sprawdzają rozróżnienie niepełnego zapisu i potwierdzonej decyzji. Nie wykorzystuj dokumentów rzeczywistych osób i nie proponuj zmiany preparatów ani dawek.
+
+Źródło: World Health Organization. [Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9). Raport techniczny, 2019, WHO/UHC/SDS/2019.9, EN; [część o uzgadnianiu informacji](https://www.who.int/docs/default-source/patient-safety/who-uhc-sds-2019-9-eng.pdf#page=32), odczyt 5 XII 2026 r. Wykorzystano rozdzielenie źródeł, odpowiedzialności i potwierdzenia, nie schematy leczenia.
 
 ## 1.11.3. Genogram i mapa wsparcia
 

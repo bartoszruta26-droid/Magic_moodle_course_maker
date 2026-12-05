@@ -1,0 +1,5 @@
+karta,zapis,zrodla,brak_do_potwierdzenia,nastepny_krok
+W1,Brak nazwy na stronie,Fragment wypisu oraz relacja,Czy wpis istnieje w pełnym dokumencie,Przekaż zakres obejrzanej strony
+W2,Dwie różne daty,Daty sporządzenia i udostępnienia,Który dokument oddaje aktualną decyzję,Przekaż obie daty
+W3,Skład i zgłoszona przerwa,Etykieta i relacja,Czy decyzję uzgodniono z zespołem,Oddziel skład od użycia
+W4,Przyjęte pytanie,Potwierdzenie odbioru,Merytoryczna odpowiedź,Odnotuj otwarte uzgodnienie
