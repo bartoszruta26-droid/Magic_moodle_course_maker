@@ -167,6 +167,9 @@
 - Ocena gardła, krtani i jakości głosu
 - Stridor, chrypka i zaburzenia połykania
 - Objawy obturacji pozaklatkowej
+
+[Otwórz szkic 3.7: źródło informacji i pilność przekazania](3_7_ocena_gornych_drog_oddechowych.md) · [Karta przekazania (CSV)](materialy/3_7_karta_przekazania.csv) · [3 pytania GIFT](question-bank/3_7.gift)
+
 ### 3.8. Ocena krążenia i objawów towarzyszących
 - Żyły szyjne i cechy zastoju żylnego
 - Obrzęki obwodowe i sinica

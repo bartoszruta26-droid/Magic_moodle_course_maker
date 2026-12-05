@@ -1,0 +1,17 @@
+::PULMO_03_07_01::Uczestnik zgłasza gorszą drożność lewego nosa, ale nie przeprowadzono ukierunkowanej oceny. Jak oddać tę informację? {
+=Zapisać zgłoszoną stronę i oddzielnie brak ukierunkowanej oceny.#Relacja nie zastępuje udokumentowanej obserwacji.
+~Potwierdzić niedrożność całych górnych dróg oddechowych.#Zakres i przyczyna nie wynikają ze zgłoszenia o nosie.
+~Oznaczyć badanie gardła i krtani jako prawidłowe.#Nie ma zapisu takiego badania.
+}
+
+::PULMO_03_07_02::W fikcyjnym scenariuszu obie osoby słyszą chrypkę przy mówieniu, lecz brak zapisu dźwięku oddechowego i danych o połykaniu. Co zachować? {
+~Rozpoznać stridor na podstawie zmienionego głosu.#Chrypka podczas mówienia nie opisuje dźwięku w czasie oddychania.
+=Opisać chrypkę w czasie mówienia oraz zaznaczyć brak danych o oddychaniu i połykaniu w tym zakresie.#Zapis nie zamienia braku danych w wynik badania.
+~Oznaczyć połykanie jako prawidłowe.#Głos nie potwierdza wyniku nieprzeprowadzonej oceny.
+}
+
+::PULMO_03_07_03::W symulacji narasta wysiłek oddechowy i pojawia się głośny dźwięk przy szyi. Fazy dźwięku nie ustalono. Co zrobić w ramach ćwiczenia? {
+~Czekać ze zgłoszeniem do określenia fazy i podtypu.#Doprecyzowanie opisu nie jest warunkiem wezwania pomocy.
+~Zastąpić pogorszenie w zapisie pewnym rozpoznaniem przyczyny.#Rozpoznania nie wyprowadza się z jednego odgłosu.
+=Przerwać ćwiczenie, zgłosić zmianę ustaloną drogą i podać tylko znane obserwacje.#Pilność w tej scenie nie zależy od nadania dźwiękowi nazwy.
+}
