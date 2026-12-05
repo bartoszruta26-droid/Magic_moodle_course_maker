@@ -235,6 +235,20 @@ flowchart TD
 
 **Przykładowy odczyt.** „Znamy czyn, ale nie znamy okoliczności i zakresu wiedzy tej osoby. Ustępy 59–61 pomagają rozpoznać, czego dotyczy osąd, a nr 62 ostrzega przed myleniem błędu z jednoznacznym wnioskiem o winie”. To odpowiedź warsztatowa. Tekst encykliki zachowuje pierwszeństwo przed jej parafrazą i przykładem.
 
+### 2.13. Redemptoris missio: dialog międzyreligijny a głoszenie
+
+**Cel:** umieć odróżnić dialog międzyreligijny, dialog ekumeniczny i formację katechetyczną. Wróć do §2.7 o rozmowie między chrześcijanami, ale nie przenoś jego nazw i kryteriów na wszystkie spotkania. Najpierw nazwij uczestników oraz cel, dopiero potem dobierz źródło.
+
+| Co opisuje źródło? | Odczyt do ćwiczenia | Czego nie dopisujemy? |
+|---|---|---|
+| *Redemptoris missio* nr 55 [15] | Dialog międzyreligijny należy do misji Kościoła, lecz jest odróżniony od bezpośredniego głoszenia. Encyklika wskazuje związek bez zastępowania jednego drugim. | Nie opisuj każdej wspólnej inicjatywy jako katechezy ani warunku, jaki ktoś musi spełnić, by otrzymać pomoc. |
+| *Redemptoris missio* nr 56–57 [15] | Dialog uwzględnia tożsamość obu stron i przybiera różne formy: od codziennego kontaktu i współpracy po bardziej wyspecjalizowaną rozmowę. | Szacunek nie wymaga zatajenia różnic. Nie mów za uczestników innej tradycji. |
+| Nota Dykasterii *Droga nadziei* [16] | Późniejszy tekst przypomina rozróżnienie dialogu życia, wspólnego działania, teologicznego i duchowego. W przywołanym miejscu objaśnia wcześniejsze dokumenty *Dialog i misja* oraz *Dialog i głoszenie*. | Nie przypisuj brzmienia późniejszej noty Janowi Pawłowi II. Nie wyciągaj z tej klasyfikacji samodzielnych wniosków o udziale w sakramentach. |
+
+**Przykład warsztatowy:** parafia i sąsiednia wspólnota innej religii razem organizują punkt zbiórki rzeczy. W zapowiedzi nazwij wspólny cel i uczciwie opisz role. Nie obiecuj, że spotkanie zastąpi formację parafialną. Nie przypisuj uczestnikom poglądów na podstawie samego udziału. Jeżeli w innym zadaniu rozmawiają katolicy i luteranie o wspólnych i odmiennych przekonaniach chrześcijańskich, uzasadnij nazwę „dialog ekumeniczny” zamiast przenosić nagłówek ze sceny pierwszej.
+
+**Próba dla prowadzącego.** Otwórz [kartę dialogu międzyreligijnego](assets/02_08_karta_dialogu_miedzyreligijnego.csv). Dla każdej sceny odnotuj rodzaj spotkania, jedno właściwe źródło z numerem ustępu, a następnie zdanie, które należy doprecyzować lub usunąć. Ćwiczenie dotyczy fikcyjnych scen, nie klasyfikowania osób w grupie. Gdy pojawia się pytanie o konkretną praktykę liturgiczną lub sakramentalną, zapisz je do sprawdzenia w odpowiednich źródłach zamiast odpowiadać przez analogię.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -268,3 +282,5 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 12. Jan Paweł II. [Christifideles laici](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_30121988_christifideles-laici.html). Adhortacja apostolska. 30 XII 1988; nr 53. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 13. Leon XIV. [Audiencja generalna: Miłosierny Samarytanin](https://www.vatican.va/content/leo-xiv/pl/audiences/2025/documents/20250528-udienza-generale.html). 28 V 2025. Stolica Apostolska, wydanie PL. Późniejsza katecheza porównawcza; odczyt 5 XII 2026.
 14. Jan Paweł II. [Veritatis splendor](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html). Encyklika. 6 VIII 1993; nr 59–62. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
+15. Jan Paweł II. [Redemptoris missio](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html). Encyklika. 7 XII 1990; nr 55–57. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
+16. Dykasteria Nauki Wiary. [Droga nadziei](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260916_nota-cammino-speranza_pl.html). Nota. 16 IX 2026. Ustępy omawiające dokumenty Dialog i misja oraz Dialog i głoszenie. Wydanie PL, odczyt 5 XII 2026.
