@@ -59,7 +59,9 @@ W realnym zagrożeniu **nie odkładaj uruchomienia pomocy, żeby przejść po sc
 17. Cochrane. [Handbook for Systematic Reviews of Diagnostic Test Accuracy](https://www.cochrane.org/authors/handbooks-and-manuals/handbook-systematic-reviews-diagnostic-test-accuracy) [Internet; cyt. 4 gru 2026]. Metody doboru badań i oceny trafności testu.
 18. Cochrane. [Handbook for Systematic Reviews of Interventions](https://www.cochrane.org/authors/handbooks-and-manuals/handbook) [Internet; cyt. 4 gru 2026]. Metody przeglądów interwencji, oceny ryzyka błędu i niepewności.
 
-## G.3. Krytyczna ocena: dwa przykłady, w których dobrą liczbę łatwo przecenić
+19. Cohen JF, Korevaar DA, Altman DG, et al. STARD 2015 guidelines for reporting diagnostic accuracy studies: explanation and elaboration. BMJ Open. 2016;6:e012799. [doi:10.1136/bmjopen-2016-012799](https://doi.org/10.1136/bmjopen-2016-012799) [cyt. 5 gru 2026].
+
+## G.3. Krytyczna ocena: jak nie przecenić dobrej liczby
 
 ### G.3.1. Ten sam punkt odcięcia, dwie populacje
 
@@ -79,6 +81,24 @@ Zespół szkoleniowy ma dwa artykuły o teście przesiewowym. Pierwszy obejmuje 
 ### G.3.3. Przywołanie wytycznej w zadaniu
 
 Format lokalny: „[Wydawca, identyfikator, punkt, sprawdzenie] zaleca [parafraza] u [populacja], gdy [warunki]; w naszym przykładzie zastosowano [element dydaktyczny], ale nie [granica]”. Jeżeli inny dokument daje pozornie inną odpowiedź, najpierw porównaj populację, datę, rodzaj usługi, dostępną kompetencję, cel i to, czy pytanie dotyczy dokładności testu czy decyzji. Nie wygładzaj rozbieżności przez uśrednianie progów.
+
+### G.3.4. Wynik nierozstrzygający to nie wynik ujemny
+
+W całkowicie fikcyjnej grupie 100 osób każdy otrzymał zapis z testu ocenianego, ale część zapisów jest nierozstrzygająca, a u części osób brakuje wyniku standardu odniesienia. Tabela nie dotyczy rzeczywistej skali ani progu klinicznego. Wypełnij [kartę mianownika (CSV)](materialy/zalacznik-g-mianownik.csv) przed przeliczeniem któregokolwiek wskaźnika.
+
+| Wynik standardu odniesienia | Test dodatni | Test ujemny | Test nierozstrzygający | Razem |
+| --- | ---: | ---: | ---: | ---: |
+| Stan obecny | 12 | 4 | 4 | 20 |
+| Stan nieobecny | 6 | 58 | 6 | 70 |
+| Brak wyniku | 3 | 5 | 2 | 10 |
+| Razem | 21 | 67 | 12 | 100 |
+
+1. **Dostępność rozstrzygającego wyniku testu w całej grupie** wynosi 88/100: do licznika wchodzą odpowiedzi dodatnie lub ujemne, niezależnie od dostępności wyniku odniesienia.
+2. **Czułość w podzbiorze z rozstrzygającym testem i znanym standardem odniesienia** wynosi 12/(12 + 4), czyli 75%. W tym mianowniku nie ma czterech znanych przypadków z niejednoznacznym testem. Wyniku nie można przypisać całej badanej grupie.
+3. **Odsetek dodatnich wyników testu wśród wszystkich 20 osób z potwierdzonym stanem** wynosi 12/20, czyli 60%. To tu osobna miara; jej niższa wartość nie oznacza, że cztery wyniki nierozstrzygające kodujemy jako prawdziwe wyniki ujemne lub że zniknęły z tabeli.
+4. **Brak wyniku odniesienia** to niewiedza o stanie, nie jego brak. Nie można nazwać trzech dodatnich z tego wiersza fałszywie dodatnimi. Nie zgaduj, jaka byłaby trafność dla pełnej grupy, bez jawnych założeń i sprawdzenia przyczyn braków.
+
+**Zadanie:** opisz słowami oba mianowniki, zanim użyjesz procentu. Następnie sprawdź, ile osób ma zarazem rozstrzygający test i znany standard (80) i wskaż, dlaczego 88 nie odpowiada na to pytanie. STARD [19], pkt 15, 16 i 23, wskazuje, co opisać o wynikach nierozstrzygających, brakach i tabeli krzyżowej. Jest standardem raportowania badań, nie zaleceniem postępowania u konkretnego pacjenta.
 
 ## G.4. Przegląd przed kolejną edycją
 
