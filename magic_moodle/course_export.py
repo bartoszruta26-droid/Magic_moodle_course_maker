@@ -120,6 +120,8 @@ def course_manifest(course: Course) -> dict[str, Any]:
     """Build a deterministic manifest without exposing absolute filesystem paths."""
     section_ids: set[str] = set()
     for section in course.sections:
+        if not isinstance(section.id, str) or not section.id.strip():
+            raise ValueError("Identyfikator sekcji musi być niepustym tekstem.")
         if section.id in section_ids:
             raise ValueError(f"Powtórzony identyfikator sekcji: {section.id!r}.")
         section_ids.add(section.id)

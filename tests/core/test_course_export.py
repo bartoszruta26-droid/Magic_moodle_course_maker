@@ -693,3 +693,24 @@ def test_invalid_explicit_section_id_does_not_replace_manifest(tmp_path):
         config.write_text(id_line + "name: Sekcja\n", encoding="utf-8")
         export_course_json(load_course(source), destination)
         assert json.loads(destination.read_bytes())["sections"][0]["id"] == expected_id
+
+def test_invalid_direct_section_id_is_rejected_before_export(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    course = _course(tmp_path / "course")
+    destination = tmp_path / "manifest.json"
+    baseline = b'{"previous":true}\n'
+    destination.write_bytes(baseline)
+    section = course.sections[0]
+
+    for invalid_id in ("", " \t", None, True, 42):
+        invalid = replace(course, sections=(replace(section, id=invalid_id),))
+        with pytest.raises(ValueError, match="Identyfikator sekcji"):
+            export_course_json(invalid, destination)
+        assert destination.read_bytes() == baseline
+        assert not list(tmp_path.glob(".manifest.json.*.tmp"))
+
+    valid = replace(course, sections=(replace(section, id="0042"),))
+    export_course_json(valid, destination)
+    assert json.loads(destination.read_bytes())["sections"][0]["id"] == "0042"
