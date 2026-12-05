@@ -33,3 +33,21 @@
 ~Wyłącznie ból i usunąć wynik z opisu.#Obie informacje warto zachować, nie reinterpretując pomiaru bez szerszej oceny.
 =Zapis pomiaru i jego warunki oraz brak danych o ilości lub jakości mięśni.#Pozwala to przekazać obserwację bez nadawania rozpoznania z pojedynczego wyniku.
 }
+
+::ENDO_08_05_07::W fikcyjnym wywiadzie zgłoszono preparat z algami, bez etykiety i wykazu składu. Co zapisać? {
+=Zapisać zgłoszenie oraz brak informacji o składzie i użyciu.#Nazwa kategorii produktu nie określa faktycznej ilości jodu.
+~Przypisać stałą ilość jodu wszystkim preparatom z algami.#Brak składu nie daje podstawy do obliczenia ilości.
+~Rozpoznać nadmiar jodu wyłącznie z nazwy produktu.#To informacja z wywiadu, nie wynik oceny podaży lub czynności tarczycy.
+}
+
+::ENDO_08_05_08::Osoba zgłosiła biotynę w dniu pobrania próbki. Brak danych o godzinie i metodzie oznaczenia. Jaki zapis jest właściwy? {
+~Z góry uznać wynik za fałszywie podwyższony.#Nie ustalono podatności metody ani kierunku ewentualnego wpływu.
+=Przekazać zgłoszony preparat, datę badania oraz braki dotyczące czasu i metody.#Dokumentujemy możliwość zakłócenia bez przesądzania, że wystąpiło.
+~Skorygować wynik samodzielnie przed przekazaniem.#Karta nie uprawnia do zmieniania wyniku laboratoryjnego.
+}
+
+::ENDO_08_05_09::Zmienił się wynik tarczycowy i deklarowana suplementacja, ale brakuje informacji o porównywalności oznaczeń. Co wynika z karty? {
+~Udowodniono, że jeden produkt spowodował zmianę czynności tarczycy.#Sama zbieżność w czasie nie wystarcza do ustalenia przyczyny.
+~Brak danych o metodzie potwierdza, że oba wyniki są błędne.#Brak nie jest dowodem błędu.
+=Trzeba zachować daty, źródła i okoliczności i przekazać pytanie o porównywalność.#Obserwacja zmian i wniosek o ich przyczynie to osobne sprawy.
+}

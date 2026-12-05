@@ -78,6 +78,8 @@ Badając fikcyjny wywiad żywieniowy, zapisz, czy rozmawiamy o **składniku, kt�
 
 **Ćwiczenie:** użyj [karty suplementów i wyników (CSV)](materialy/8_5_karta_suplementow_i_wynikow.csv) lub zapisz: **produkt i źródło / kiedy podano lub użyto / kiedy pobrano próbkę / czego nie wiadomo**. W S1 pytanie dotyczy składu i faktycznego użycia; w S2 także podatności metody pomiaru. Przykłady są fikcyjne. Nie zapisuj danych osób, nie zalecaj rozpoczynania ani odstawiania preparatu i nie wyznaczaj odstępu przed badaniem.
 
+**Samokontrola:** [pytania 7–9 GIFT](question-bank/8_5.gift) ćwiczą odróżnienie składu produktu od faktycznej podaży, zebranie danych o biotynie i zachowanie granic interpretacji przy porównaniu wyników.
+
 ## 4. Źródła i materiały
 
 1. American Diabetes Association Professional Practice Committee for Diabetes. [Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2026](https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well-being-to-Improve-Health-Outcomes-Standards-of-Care-in-Diabetes-2026). Diabetes Care. 2026;49(Suppl 1). Rozdział 5, ocena żywienia i indywidualizacja. Wytyczne USA, EN; odczyt 5 gru 2026.
