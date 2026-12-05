@@ -406,3 +406,61 @@ def test_export_requires_a_configured_url_without_connecting(tmp_path):
     (section / "link.yaml").write_text("url: https://example.invalid/reference\n", encoding="utf-8")
     activity = course_manifest(load_course(tmp_path))["sections"][0]["activities"][0]
     assert activity["resource"]["url"] == "https://example.invalid/reference"
+
+def test_export_preserves_inline_and_file_book_chapters_in_input_order(tmp_path):
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    (book / "book.yaml").write_text(
+        "book:\n  chapters:\n"
+        "    - title: Tekst z konfiguracji\n      content: |\n        Początek.\n"
+        "    - title: Pusty rozdział\n      content: ''\n      subchapter: true\n"
+        "    - title: Tekst z pliku\n      content_file: end.md\n",
+        encoding="utf-8",
+    )
+    (book / "end.md").write_text("Koniec.\n", encoding="utf-8")
+    output = tmp_path / "manifest.json"
+    export_course_json(load_course(source), output)
+    data = json.loads(output.read_text(encoding="utf-8"))
+    item = data["sections"][0]["activities"][0]
+    assert item["resource"]["chapters"] == [
+        {"title": "Tekst z konfiguracji", "content": "Początek.\n"},
+        {"title": "Pusty rozdział", "content": "", "subchapter": True},
+        {"title": "Tekst z pliku", "content_file": "end.md"},
+    ]
+    assert item["content"] == {"end.md": "Koniec.\n"}
+
+
+def test_export_refuses_implicit_or_nontext_inline_chapter_payload(tmp_path):
+    import pytest
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    output = tmp_path / "existing.json"
+    output.write_bytes(b"previous output")
+    for fragment in ("", "      content: false\n", "      content: null\n"):
+        (book / "book.yaml").write_text(
+            "book:\n  chapters:\n    - title: Brak treści\n" + fragment,
+            encoding="utf-8",
+        )
+        with pytest.raises(ValueError, match="brak treści rozdziału nr 1"):
+            export_course_json(load_course(source), output)
+        assert output.read_bytes() == b"previous output"
+
+
+def test_export_does_not_replace_a_missing_explicit_book_file_with_inline_text(tmp_path):
+    import pytest
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    (book / "book.yaml").write_text(
+        "book:\n  chapters:\n    - title: Wymagany załącznik\n"
+        "      content_file: missing.md\n      content: Inny tekst\n",
+        encoding="utf-8",
+    )
+    output = tmp_path / "new" / "manifest.json"
+    with pytest.raises(ValueError, match="brak treści rozdziału nr 1"):
+        export_course_json(load_course(source), output)
+    assert not output.parent.exists()

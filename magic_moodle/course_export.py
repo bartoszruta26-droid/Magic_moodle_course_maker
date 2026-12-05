@@ -42,12 +42,16 @@ def _json_value(value: Any) -> Any:
 
 
 def _require_export_content(activity: Activity) -> None:
-    """Refuse partial snapshots of file-backed learning material."""
+    """Refuse partial snapshots of learning material."""
     if activity.kind == "book":
         chapters = activity.resource.get("chapters")
         if not isinstance(chapters, list) or not chapters:
             raise ValueError(f"Książka {activity.ref!r}: brak listy rozdziałów do eksportu.")
         for index, chapter in enumerate(chapters, start=1):
+            if (isinstance(chapter, dict) and "content_file" not in chapter
+                    and isinstance(chapter.get("content"), str)):
+                # Explicit inline text, including an empty string, belongs to resource metadata.
+                continue
             ref = chapter.get("content_file") if isinstance(chapter, dict) else None
             if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
                 raise ValueError(
