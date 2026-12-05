@@ -15,3 +15,15 @@
 ~Że problem zdrowotny został rozwiązany.#Karta nie obejmuje oceny klinicznej.
 =Że plan kontaktu jest uzgodniony.#Nie jest to jeszcze dowód realizacji.
 }
+
+::NAT_01_11_04::Na jedynej dostępnej stronie wypisu nie ma nazwy preparatu zgłoszonego przez osobę. Co można potwierdzić? {
+=Na dostępnej stronie brak wpisu; pełnego dokumentu nie sprawdzono.#Nie utożsamiaj ograniczonego wglądu z decyzją o odstawieniu.
+~Zespół odstawił preparat.#Brak wpisu na jednej stronie nie potwierdza decyzji.
+~Preparat na pewno jest nadal zalecony.#Z wywiadu i fragmentu nie wynika aktualny plan.
+}
+
+::NAT_01_11_05::Zespół potwierdził odbiór pytania o rozbieżność po wypisie. Czy sprawę rozwiązano? {
+~Tak, ponieważ wiadomość trafiła do właściwej osoby.#Odbiór to nie odpowiedź merytoryczna.
+=Nie. Można potwierdzić odbiór, ale nie rozstrzygnięcie.#Zapisz, jakie wyjaśnienie nadal jest potrzebne.
+~Nie można nawet odnotować odbioru.#Jest ślad odbioru, tylko nie ma śladu decyzji.
+}
