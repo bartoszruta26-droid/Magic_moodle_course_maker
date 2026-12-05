@@ -1,0 +1,59 @@
+# 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
+
+**Status:** pierwsza część robocza lekcji. Obejmuje metrykę trzech dokumentów i ich odczyt na potrzeby katechezy. Nie wyczerpuje tematu ani standardu pełnej lekcji; niezależna recenzja i Moodle nie były wykonane.
+
+## 1. Od tytułu dokumentu do konkretnego ustępu
+
+Po ćwiczeniu uczestnik potrafi rozpoznać gatunek dokumentu po stronie wydawcy, podać numer ustępu oraz odróżnić tezę tekstu od własnego pomysłu na zajęcia. Sam tytuł nie przesądza o treści, mocy każdego zdania ani o tym, że dokument uchyla wcześniejszy akt. Gdy w tekście pojawia się kwestia prawna, weryfikuje się konkretny przepis, jego adresata i obowiązywanie. W [lekcji 2.7](02_07_kodeks_kanonow_kosciolow_wschodnich.md) ta zasada służyła odczytowi CCEO. Tutaj pytamy głównie, co dokument objaśnia i jak przełożyć to na pracę z grupą, bez nadawania scenariuszowi rangi nauczania Kościoła.
+
+| Dokument i metryka | Pierwszy ustęp do lektury | Pytanie do tekstu zamiast ogólnej etykiety |
+| --- | --- | --- |
+| *Redemptor Hominis*, encyklika, 4 marca 1979 r. [1] | Nr 14 | Jak troska Kościoła o konkretnego człowieka zostaje powiązana z Chrystusem i tajemnicą odkupienia? |
+| *Catechesi Tradendae*, adhortacja apostolska, 16 października 1979 r. [2] | Nr 5–6 | Jak odróżnić uczenie o Chrystusie od samego przekazywania poglądów prowadzącego? |
+| *Dies Domini*, list apostolski, 31 maja 1998 r. [3] | Nr 31; następnie dalszy kontekst rozdziału | Jak tekst łączy niedzielę z żywą obecnością Zmartwychwstałego pośród wierzących? |
+
+**Jedna metryka, trzy role.** Autor określa temat i sposób jego wyłożenia. Katecheta odczytuje właściwy ustęp i dostosowuje pytanie do odbiorcy. Uczestnik odróżnia własną odpowiedź od streszczenia dokumentu. Jeśli przekład podaje zapis odmiennie od innego wydania, zachowaj adres i język odczytanego wydania. Nie konstruuj cytatu z dwóch wersji i nie przenoś nagłówka portalu do cudzysłowu jako słów autora.
+
+## 2. Trzy drogi do jednego warsztatu
+
+### 2.1. Encyklika: przeczytaj razem „człowiek” i „Chrystus”
+
+W nr 14 *Redemptor Hominis* Jan Paweł II ujmuje człowieka w jego relacjach i okolicznościach życia, w świetle więzi z Chrystusem [1]. Dlatego zdanie „słuchamy sytuacji uczestnika” może być praktycznym następstwem lektury, ale nie jest całą tezą tekstu. W warsztacie poproś o odróżnienie opisu sytuacji człowieka od teologicznej odpowiedzi, którą dokument łączy z wcieleniem i odkupieniem. Nie przekształcaj celu w ocenę życia rodzinnego osób z grupy.
+
+### 2.2. Adhortacja: osoba Chrystusa w centrum
+
+W nr 5–6 *Catechesi Tradendae* nacisk pada na przylgnięcie do Chrystusa oraz na to, aby uczący nie stawiał siebie w miejsce Tego, którego nauczanie przekazuje [2]. Dwa ćwiczenia mogą być równie atrakcyjne, lecz tylko jedno może wyraźnie kierować do treści źródła. Nie odrzucaj pomocy dydaktycznej dlatego, że jest atrakcyjna, ale zapytaj, czy uczeń dzięki niej potrafi wskazać prawdę o Chrystusie, a nie tylko odtworzyć efektowną anegdotę.
+
+### 2.3. List: niedziela nie jest wyłącznie datą w kalendarzu
+
+Nr 31 *Dies Domini* akcentuje, że chrześcijańskie przeżywanie niedzieli odnosi się do Zmartwychwstałego obecnego pośród wierzących, a nie tylko do wspomnienia zdarzenia z przeszłości [3]. Na lekcji uczestnik może zestawić „pamiątkę wydarzenia” ze „świętowaniem obecności” i odszukać, jak sam dokument łączy oba wątki. Nie wyprowadzaj z tego pojedynczego ustępu indywidualnych rozstrzygnięć o obowiązku albo dopuszczeniu do sakramentu.
+
+~~~mermaid
+flowchart TD
+    A["Ustal pytanie katechetyczne"] --> B["Potwierdź tytuł, gatunek i numer ustępu"]
+    B --> C["Przeczytaj ustęp w jego kontekście"]
+    C --> D["Zapisz własnymi słowami tezę źródła"]
+    D --> E["Oddzielnie opisz ćwiczenie dla grupy"]
+    E --> F["Oznacz pytania, których fragment nie rozstrzyga"]
+~~~
+
+**Wariant tekstowy schematu:** nazwij pytanie, ustal metrykę i numer, przeczytaj kontekst, zapisz tezę, a dopiero później zaplanuj ćwiczenie. Nie odpowiadaj z tego fragmentu na pytanie, którego dokument tam nie podejmuje.
+
+## 3. Warsztat: odczyt i błędne skróty
+
+| Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
+| --- | --- | --- |
+| J1 | Slajd nazywa *Catechesi Tradendae* encykliką, choć wydawca podaje adhortację. | Popraw gatunek i numer ustępu. Następnie przeczytaj tezę zamiast dyskutować o niezweryfikowanej hierarchii nazw. |
+| J2 | Autor planu zajęć napisał autorskie ćwiczenie o wysłuchaniu uczestnika i opatrzył je cudzysłowem z nazwą *Redemptor Hominis*. | Usuń pozór cytatu. Opisz ćwiczenie jako własny sposób pracy inspirowany nr 14 i osobno podaj odsyłacz do tekstu. |
+| J3 | Uczestnik wnioskuje z nr 31 *Dies Domini*, że już ma odpowiedź na każdy spór o praktykę parafii. | Oddziel temat ustępu od sprawy wymagającej właściwego przepisu lub miejscowego rozstrzygnięcia. |
+| J4 | Dwie strony podają różne daty; jedna data jest w nazwie internetowego pliku, druga widnieje w dokumencie. | Zapisz datę dokumentu według metryki i odczytanego zakończenia. Nie traktuj parametrów ani nazwy pliku jako daty promulgacji. |
+
+Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub zapisz na papierze: **dokument / numer / sens tekstu / mój pomysł / granica wnioskowania**. Dla każdej sytuacji wskaż fragment, którego ponowny odczyt rozstrzygnie rozbieżność. W kolejnym etapie porównamy dokumenty w obrębie jednego tematu i dobudujemy zadania do lektury dłuższych fragmentów.
+
+## 4. Materiały audiowizualne i źródła internetowe
+
+W tej części nie dodano nagrań. Zamiast nich trzy polskojęzyczne teksty w serwisie Stolicy Apostolskiej stanowią samodzielny wariant czytelniczy do pracy porównawczej. Odczytano wskazane miejsca 5 XII 2026 r.; nie kopiowano całości ani nie twierdzono, że sprawdzono odtwarzanie lub licencję materiału filmowego.
+
+1. Jan Paweł II. [Redemptor Hominis](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html). Encyklika. 4 III 1979; nr 14. Stolica Apostolska, wydanie PL.
+2. Jan Paweł II. [Catechesi Tradendae](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html). Adhortacja apostolska. 16 X 1979; nr 5–6. Stolica Apostolska, wydanie PL.
+3. Jan Paweł II. [Dies Domini](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/1998/documents/hf_jp-ii_apl_05071998_dies-domini.html). List apostolski. 31 V 1998; nr 31. Stolica Apostolska, wydanie PL.
