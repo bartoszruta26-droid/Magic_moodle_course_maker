@@ -1,0 +1,5 @@
+id,obserwacja,interpretacja_lub_nastepny_krok
+DD1,Ta sama instrukcja i moment,Równoważny dostęp
+DD2,Treść odpowiedzi podana przed próbą,Wskazówka przed odpowiedzią
+DD3,Wskazówka dopiero w omówieniu,Oddziel zapis sprzed omówienia i po nim
+DD4,Brak treści lub czasu komunikatu,Charakter wsparcia nieustalony

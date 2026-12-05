@@ -294,6 +294,21 @@ Karta awaryjna z §16.13.11.1 pomaga ustalić, czy można odtworzyć ten sam cel
 
 **Ćwiczenie:** uzupełnij [kartę niepełnej obserwacji (CSV)](materialy/16_13_karta_niepelnej_obserwacji.csv) lub cztery rubryki: **warunek / czy można było obserwować / co faktycznie zapisano / czego nie ustalono**. Przy T1 zaznacz osobno zachowanie związane z bezpieczeństwem i czynność późniejszą. Przy T2 ustal, jak odnotować korektę scenariusza, jeśli potrzebna będzie nowa próba: z odrębnym oznaczeniem próby, a nie nadpisaniem pierwszego zapisu. Prowadzący rozpatruje ważność próby według ustalonego programu. Ćwiczenie nie zmienia progów, zasad egzaminu ani uprawnień klinicznych. Wszystkie karty są fikcyjne; nie odtwarzaj ryzyka upadku ani objawów na innych osobach.
 
+### 16.13.11.3. Doprecyzowanie instrukcji czy merytoryczna podpowiedź?
+
+W ocenie warsztatowej nie wystarcza pole „pomoc: tak/nie”. Tak samo wypowiedziane zdanie może jedynie przywrócić dostęp do instrukcji albo przekazać element odpowiedzi, którą uczestnik ma sformułować samodzielnie. Przed zajęciami zapisz w karcie, **co wolno powtórzyć bez zmiany zadania**, **co jest wskazówką merytoryczną** i **kto odnotowuje jej użycie**. Rozróżnienie między celem ćwiczeniowym a oceną wyniku jest zgodne z ramą metodyczną INACSL; poniższe oznaczenia są autorską konwencją tego warsztatu, a nie oficjalną skalą.²˒⁷
+
+| Zdarzenie w fikcyjnej stacji | Jak zapisać | Czego nie wnioskować |
+|---|---|---|
+| Prowadzący odczytuje dokładnie ten sam komunikat, który otrzymują wszyscy, bez dodawania treści; zachowano właściwy moment. | „Równoważny dostęp”; zapisz moment i format. | Odczyt sam nie oznacza podpowiedzi merytorycznej. |
+| Przed odpowiedzią prowadzący nazywa ten element przekazu, który uczestnik miał sam wybrać. | „Wskazówka przed odpowiedzią”; przytocz krótko jej treść w fikcyjnym formularzu. | Dobra odpowiedź po tej wskazówce nie potwierdza samodzielnego doboru. |
+| Element wskazano po zakończeniu zapisu pierwszej odpowiedzi, w omówieniu ćwiczenia. | Zachowaj pierwszą obserwację; osobno zapisz zachowanie po omówieniu. | Nie zastępuj wyniku pierwszej próby udanym powtórzeniem. |
+| Nie da się odtworzyć, czy prowadzący powtórzył polecenie, czy dopowiedział brakującą informację. | „Charakter wsparcia nieustalony”; omów z oceniającymi, co trzeba zmienić w rejestrze. | Nie koduj tej próby odruchowo jako samodzielnej ani jako błędu uczestnika. |
+
+**Próba dla dwojga oceniających.** W [karcie wsparcia w stacji (CSV)](materialy/16_13_karta_wsparcia_w_stacji.csv) zasłoń oczekiwaną decyzję. Oceniający osobno zapisują rodzaj wsparcia i to, czy dostępny jest ślad niezależnej próby. Rozbieżność rozstrzygaj na podstawie treści i momentu komunikatu, nie na podstawie sympatii do osoby prowadzącej. Przykład DD3: pierwsza odpowiedź pozostaje niezależna w zakresie, który faktycznie zapisano; późniejsza poprawa stanowi nową obserwację dydaktyczną, nie zmianę historii.
+
+**Warunek pilotażu:** sprawdź kartę na nowych fikcyjnych próbkach i wersjach dostępnościowych przed użyciem wyniku w formalnej ocenie. Arkusz nie zawiera danych uczestników ani pacjentów i nie potwierdza kwalifikacji klinicznych.
+
 ## 16.13.12. Materiały audiowizualne i źródła internetowe
 
 Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpowiedź metadanych potwierdziły tytuły i kanał, nie odtwarzanie ani napisy. Filmy są przykładami komunikacji z USA; nie stanowią protokołów leczenia ani źródeł zakresu zawodowego w Polsce. Dostępność i prawo do dalszego wykorzystania sprawdzamy przed powieleniem; tu tylko linkujemy. Polski opis zadania wraz z tekstem wydawcy lub alternatywą kursu pozwala zrealizować ćwiczenie bez odtwarzania.
