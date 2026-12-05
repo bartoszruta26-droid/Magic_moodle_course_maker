@@ -1032,6 +1032,9 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Opieka pooperacyjna i kontrola hormonalna
 
 ### 8.4. Radioterapia i terapie izotopowe
+
+[Otwórz szkic 8.4: rozpoznanie celu i etapu terapii](8_4_radioterapia_i_terapie_izotopowe.md)
+
 - Leczenie radiojodem w chorobach tarczycy
 - Przygotowanie do terapii radiojodem
 - Monitorowanie po leczeniu izotopowym
