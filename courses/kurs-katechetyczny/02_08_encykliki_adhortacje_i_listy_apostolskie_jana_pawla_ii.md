@@ -219,6 +219,22 @@ flowchart TD
 
 Źródło: Jan Paweł II. *List do artystów*. 4 kwietnia 1999. Nr 2, 12–13. [Polski tekst Stolicy Apostolskiej](https://www.vatican.va/content/john-paul-ii/pl/letters/1999/documents/hf_jp-ii_let_23041999_artists.html) (dostęp: 5.12.2026).
 
+### 2.12. Veritatis splendor: sąd sumienia a pewność własnego odczucia
+
+**Cel:** wyjaśnić, dlaczego w encyklice rozpoznanie moralne konkretnego czynu nie sprowadza się do uczucia ani do powtórzenia normy bez odniesienia do sytuacji. W ćwiczeniu najpierw czytamy oficjalny tekst, potem pracujemy na fikcyjnych scenach, nie na wyznaniach grupy.
+
+| Miejsce w encyklice [14] | Parafraza do katechezy | Granica wnioskowania |
+|---|---|---|
+| Nr 59 | Sumienie odnosi osąd moralny do konkretnego działania, nie tylko powtarza ogólne zalecenie. | Opis odczucia nie wystarcza do ustalenia, jaki sąd i na jakiej podstawie wydano. |
+| Nr 60–61 | Prawda o dobru jest punktem odniesienia dla sądu sumienia. Sumienie nie jest samodzielnym źródłem dobra i zła. | Zastosowanie normy wymaga rozpoznania sytuacji. Odczytanie normy nie daje prowadzącemu wiedzy o cudzych zamiarach. |
+| Nr 62 | Osąd może być błędny. Tekst odróżnia niepokonalną niewiedzę od zaniedbania poszukiwania prawdy i dobra. | Z samej niezgodności sądu z normą nie rozstrzygamy, czy błąd był zawiniony. Nie orzekamy o czyjejś winie na podstawie krótkiej scenki. |
+
+**Przykład warsztatowy.** W fikcyjnej grupie ktoś otrzymuje notatkę o nieobecnej osobie i mówi: „Mam dobre intencje, więc mogę pokazać ją wszystkim”. Poproś grupę o nazwanie czynu, a nie cech autora wypowiedzi: „udostępnienie cudzej notatki całej grupie”. Zapytaj, czego w opisie brakuje, np. czy osoba wyraziła zgodę na udostępnienie. Następnie poproś o odróżnienie dobrej deklarowanej intencji od oceny samej czynności. To ćwiczenie z lektury nr 59–62, nie rozstrzygnięcie sprawy prawnej ani ocena rzeczywistej osoby.
+
+**Próba dla prowadzącego.** Rozdaj [kartę sądu sumienia](assets/02_08_karta_osadu_sumienia.csv). W parach przygotujcie krótką odpowiedź zawierającą: (1) opis działania albo brakującego faktu; (2) wskazanie odpowiedniego ustępu; (3) granicę wniosku. Zamiast prosić o dzielenie się osobistą winą lub historią rodziny, korzystaj z zamieszczonych fikcyjnych opisów. Jeśli uczeń mówi „znałem przepis”, dopytaj, czy odróżnił przepis od jego zastosowania. Jeśli mówi „byłem pewny”, zapytaj, co pozwoliłoby sprawdzić, czy przesłanki były prawdziwe.
+
+**Przykładowy odczyt.** „Znamy czyn, ale nie znamy okoliczności i zakresu wiedzy tej osoby. Ustępy 59–61 pomagają rozpoznać, czego dotyczy osąd, a nr 62 ostrzega przed myleniem błędu z jednoznacznym wnioskiem o winie”. To odpowiedź warsztatowa. Tekst encykliki zachowuje pierwszeństwo przed jej parafrazą i przykładem.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -251,3 +267,4 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 11. Jan Paweł II. [Salvifici doloris](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html). List apostolski. 11 II 1984; nr 28–29. Stolica Apostolska, wydanie EN; parafraza PL w lekcji, odczyt 5 XII 2026.
 12. Jan Paweł II. [Christifideles laici](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_30121988_christifideles-laici.html). Adhortacja apostolska. 30 XII 1988; nr 53. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 13. Leon XIV. [Audiencja generalna: Miłosierny Samarytanin](https://www.vatican.va/content/leo-xiv/pl/audiences/2025/documents/20250528-udienza-generale.html). 28 V 2025. Stolica Apostolska, wydanie PL. Późniejsza katecheza porównawcza; odczyt 5 XII 2026.
+14. Jan Paweł II. [Veritatis splendor](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html). Encyklika. 6 VIII 1993; nr 59–62. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
