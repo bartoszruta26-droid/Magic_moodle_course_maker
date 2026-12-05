@@ -1,0 +1,17 @@
+::NAT_01_20_01::Organizator potwierdził obecność na szkoleniu, ale nie opisuje walidacji. Co wynika z dokumentu? {
+=Potwierdzono obecność, lecz nie wykazano formalnego potwierdzenia danej kwalifikacji.#Zapis uczestnictwa nie dowodzi sprawdzenia efektów.
+~Udokumentowano zdanie walidacji.#Brak wyniku walidacji lub dokumentu ją potwierdzającego.
+~Ustalono zakres uprawnień klinicznych.#Obecność na kursie nie rozstrzyga tej kwestii.
+}
+
+::NAT_01_20_02::W reklamie pojawia się poziom PRK bez nazwy kwalifikacji. Jaki dowód sprawdzić najpierw? {
+=Dokładną nazwę i identyfikator kwalifikacji oraz jej wpis.#Najpierw uzgodnij tożsamość kwalifikacji, potem odczytaj poziom i warunki.
+~Wyłącznie liczbę godzin kursu.#Liczba godzin nie wiąże oferty z kwalifikacją.
+~Cenę egzaminu.#Cena nie potwierdza wpisu.
+}
+
+::NAT_01_20_03::W ZRK odnaleziono opis kwalifikacji. Jak sprawdzić twierdzenie o możliwości wykonywania konkretnej czynności klinicznej? {
+=Ustalić osobno właściwy zawód, zakres czynności i aktualną podstawę jej wykonywania.#Opis kwalifikacji nie zastępuje źródła zasad wykonywania zawodu.
+~Przyjąć, że uprawnienie wynika z samego wpisu w ZRK.#Rejestr opisuje kwalifikacje, nie potwierdza samodzielnie prawa do czynności.
+~Wystarczy porównać okładki dokumentów.#Forma dokumentu nie wykazuje podstawy uprawnienia.
+}

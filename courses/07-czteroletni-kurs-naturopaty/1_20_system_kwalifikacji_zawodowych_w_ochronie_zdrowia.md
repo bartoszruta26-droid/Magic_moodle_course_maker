@@ -46,6 +46,10 @@ Użyj [karty odczytu](media/1_20_karta_kwalifikacji.csv) lub przepisz kolumny �
 | Z3 | Wpis ZRK opisuje kwalifikację, a dokument szkoleniowy wystawił organizator bez wskazania roli w certyfikacji. | Potwierdzono istnienie opisu, nie tożsamość wystawcy z uprawnioną instytucją dla tej kwalifikacji. |
 | Z4 | Jedna karta pokazuje efekty i sposób walidacji. Pada twierdzenie „można na tej podstawie prowadzić diagnostykę”. | Karta nie wykazuje takiego uprawnienia; oddziel pytanie o kwalifikację od pytania o wykonywanie czynności. |
 
+### 4.1. Samokontrola: dwa odrębne pytania o dowód
+
+[Trzy pytania GIFT](question-bank/1_20.gift) sprawdzają rozpoznanie uczestnictwa, powiązania oferty z kartą ZRK oraz granicy wnioskowania o czynności klinicznej. Wariant tekstowy: dopisz do każdej sceny dwa krótkie zdania. Pierwsze zaczyna się od „Sprawdzony dokument potwierdza…”. Drugie od „Ten dokument nie rozstrzyga…”. W scenie Z3 wyjaśnij, dlaczego samo odnalezienie karty nie wystarcza do ustalenia roli wystawcy. Nie używaj nazwisk ani numerów dokumentów rzeczywistych osób.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 W tej części zadanie opiera się na odczycie źródeł tekstowych. Nie przypisano filmu ani odtwarzania i napisów. Stan odczytu: 5 XII 2026.
