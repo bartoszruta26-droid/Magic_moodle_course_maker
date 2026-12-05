@@ -372,3 +372,29 @@ def test_outline_keeps_validation_for_emphasized_topic_at_wrong_level(tmp_path):
     )
     with pytest.raises(MarkdownImportError, match="temat 1.1 wymaga nagłówka H3"):
         parse_outline(source)
+
+def test_outline_emphasis_does_not_change_book_ids_or_chapter_source(tmp_path):
+    from magic_moodle.course_export import course_manifest
+
+    source = _source_tree(tmp_path)
+    lesson = "Wprowadzenie.\n\n## **Czytelny nagłówek**\nTreść.\n"
+    (source.parent / "1_1_anatomia.md").write_text(lesson, encoding="utf-8")
+    plain = tmp_path / "plain"
+    plain_report = import_markdown_course(source, plain, title="Demo", short_name="DEMO")
+    source.write_text(
+        "# Demo\n\n## **Moduł 1. Wstęp**\n\n"
+        "### **1.1.** Anatomia\n\n### _1.2. Fizjologia_\n",
+        encoding="utf-8",
+    )
+    emphasized = tmp_path / "emphasized"
+    styled_report = import_markdown_course(source, emphasized, title="Demo", short_name="DEMO")
+    assert plain_report["activities_created"] == styled_report["activities_created"] == 1
+    assert plain_report["missing_topics"] == styled_report["missing_topics"]
+    course = load_course(emphasized)
+    activity = course.sections[0].activities[0]
+    assert "".join(activity.content[x["content_file"]] for x in activity.resource["chapters"]) == lesson
+    exported_plain = course_manifest(load_course(plain))
+    exported_styled = course_manifest(course)
+    assert exported_plain["sections"] == exported_styled["sections"]
+    assert exported_plain["statistics"] == exported_styled["statistics"]
+    assert exported_styled["course"]["description"] == source.read_text(encoding="utf-8")
