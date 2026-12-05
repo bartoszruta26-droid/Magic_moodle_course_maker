@@ -14,6 +14,7 @@ pub enum NameError { Limit, Unsafe, Duplicate, InvalidUtf8 }
 /// decompression budgets, checksums and collisions on the destination filesystem.
 pub fn validate<'a>(names: impl IntoIterator<Item = &'a [u8]>) -> Result<usize, NameError> {
     let mut seen = BTreeSet::new();
+    let mut files = BTreeSet::new();
     let mut total = 0usize;
     for raw in names {
         if seen.len() == MAX_MEMBERS || raw.len() > MAX_NAME_BYTES {
@@ -29,6 +30,12 @@ pub fn validate<'a>(names: impl IntoIterator<Item = &'a [u8]>) -> Result<usize, 
             return Err(NameError::Unsafe);
         }
         if !seen.insert(canonical) { return Err(NameError::Duplicate); }
+        if !name.ends_with('/') { files.insert(canonical); }
+    }
+    for name in &seen {
+        for (index, _) in name.match_indices('/') {
+            if files.contains(&name[..index]) { return Err(NameError::Unsafe); }
+        }
     }
     Ok(seen.len())
 }
@@ -49,6 +56,15 @@ mod tests {
         }
         assert_eq!(validate([&[0xff][..]]), Err(NameError::InvalidUtf8));
     }
+    #[test]
+    fn rejects_file_used_as_parent_in_either_order() {
+        for names in [["a", "a/b"], ["a/b", "a"], ["a", "a/b/c/"], ["a/b/c", "a/b"]] {
+            assert_eq!(validate(names.iter().map(|s| s.as_bytes())), Err(NameError::Unsafe));
+        }
+        assert_eq!(validate([b"a/".as_slice(), b"a/b".as_slice()]), Ok(2));
+        assert_eq!(validate([b"a/b".as_slice(), b"a/".as_slice()]), Ok(2));
+    }
+
     #[test]
     fn duplicates_and_limits() {
         assert_eq!(validate([b"a".as_slice(), b"a/".as_slice()]), Err(NameError::Duplicate));
