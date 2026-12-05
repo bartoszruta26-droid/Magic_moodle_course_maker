@@ -57,3 +57,15 @@
 ~Dostęp do wywiadu oznacza dostęp do wyniku odniesienia.#Nie ma takiej zależności w opisie.
 ~Oceniający nie znał żadnych danych.#Zapis ukrywa dostęp do wywiadu.
 }
+
+::NEU_ZG_11::Dlaczego data tego samego dnia nie daje pewności, że znany jest odstęp między ocenami? {
+=Bez godzin lub opisu kolejności wiadomo jedynie, że podano tę samą datę.#Dokładność wniosku musi odpowiadać danym.
+~Jeżeli dzień jest ten sam, odstęp wynosi zero.#Tego nie można ustalić po samej dacie.
+~Odstęp można zawsze odczytać z wyniku testu.#Wynik nie koduje czasu drugiej oceny.
+}
+
+::NEU_ZG_12::Co warto sprawdzić, gdy osoby z dodatnim wynikiem częściej szybciej trafiały do oceny odniesienia? {
+~Wspólną średnią odstępu i nic więcej.#Średnia może ukryć różnicę między grupami.
+=Odstępy w obu grupach i ewentualne zmiany pomiędzy ocenami.#Różne ścieżki mogą ograniczać interpretację zgodności.
+~Który wynik jest z definicji prawdziwy.#Kolejność sama nie potwierdza prawdziwości wyniku.
+}

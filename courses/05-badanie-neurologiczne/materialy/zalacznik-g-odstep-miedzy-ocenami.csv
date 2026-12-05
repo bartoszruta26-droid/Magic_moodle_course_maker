@@ -1,0 +1,5 @@
+id,test_oceniany,standard_odniesienia,kwestia_do_oceny
+CZ1,Data dzienna,Ta sama data,Godzina i kolejność niepodane
+CZ2,Przed zmianą w trakcie obserwacji,Po zmianie w trakcie obserwacji,Nie przypisywać samodzielnie przyczyny rozbieżności
+CZ3,Wyniki dodatnie lub ujemne,Różny czas oczekiwania,Porównać odstępy oddzielnie
+CZ4,Wynik testu zapisany,Obserwacja bez podanego czasu,Nazwa procedury nie zastępuje opisu czasu

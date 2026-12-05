@@ -154,6 +154,19 @@ W §G.3.2 pytaliśmy, kogo skierowano do weryfikacji. Teraz zakładamy, że każ
 
 W Z2 wcześniejszy dostęp może wpływać na decyzję, ale z samego opisu nie wyprowadzaj wielkości ani kierunku błędu. Z kolei wzmianka o znanym wywiadzie w Z1 nie oznacza, że oceniający widział drugi wynik. Zamiast oceniać publikację jednym słowem, uzupełnij [kartę dostępu (CSV)](materialy/zalacznik-g-dostep-do-wynikow.csv): **rola / informacja / moment / czy opis jest wystarczający**. To ćwiczenie oceny publikacji, nie zalecenie odłączania informacji w opiece nad pacjentem.
 
+### G.3.9. Co mogło zmienić się między testem a standardem odniesienia?
+
+Nawet jeśli oba wyniki są dostępne, mogą dotyczyć stanu osoby w odmiennych momentach. STARD [19], pkt 22, każe opisać odstęp i kliniczne interwencje między wykonaniem ocenianego testu a ustaleniem wyniku według standardu odniesienia. Jeśli stan mógł się zmienić, sama różnica wyników nie mówi, czy test sklasyfikował osobę nieprawidłowo. Szczególnej uwagi wymaga sytuacja, gdy czas oczekiwania systematycznie różni się zależnie od wyniku testu.
+
+| Karta | Fikcyjny przebieg badania | Co można ocenić? |
+| --- | --- | --- |
+| CZ1 | Obie oceny odbyły się jednego dnia; nie podano godziny ani kolejności. | Znamy datę, ale nie znamy długości odstępu ani kolejności. |
+| CZ2 | Między ocenami odnotowano rozpoczęcie postępowania i zmianę zgłaszanych objawów. | Zachowaj chronologię. Nie przypisuj rozbieżności wyłącznie testowi ani wyłącznie postępowaniu. |
+| CZ3 | Osoby z dodatnim testem zwykle oceniano wcześniej niż osoby z ujemnym. | Zwróć uwagę na różne odstępy w grupach; wspólna średnia nie oddaje różnicy. |
+| CZ4 | Autorzy przyjmują obserwację jako standard odniesienia, ale nie podają jej długości. | Wniosek o porównywalności pozostaje ograniczony. Poproś o opis czasu obserwacji w publikacji. |
+
+Uzupełnij [kartę odstępu (CSV)](materialy/zalacznik-g-odstep-miedzy-ocenami.csv). Zapisz osobno czas testu, czas standardu, znane zdarzenia pomiędzy nimi oraz brak. Nie wskazuj uniwersalnego dopuszczalnego odstępu i nie wykorzystuj scenariuszy do ustalania kolejności badań w opiece nad pacjentem.
+
 ## G.4. Przegląd przed kolejną edycją
 
 1. Potwierdź tytuł, wydawcę, wersję lub datę aktualizacji na stronie dokumentu. Jeśli widzisz jedynie datę przeglądu serwisu, nie wpisuj jej jako daty zalecenia.
