@@ -148,6 +148,9 @@
 - Trzeszczenie podskórne
 - Położenie tchawicy i orientacyjna ocena symetrii
 ### 3.5. Opukiwanie klatki piersiowej
+
+[Otwórz szkic 3.5: opis odgłosu i warunków porównania](3_5_opukiwanie_klatki_piersiowej.md)
+
 - Technika opukiwania porównawczego
 - Odgłos jawny, stłumiony, bębenkowy i nadmiernie jawny
 - Granice płuc i ruchomość dolnych granic
