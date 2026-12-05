@@ -61,6 +61,8 @@ W realnym zagrożeniu **nie odkładaj uruchomienia pomocy, żeby przejść po sc
 
 19. Cohen JF, Korevaar DA, Altman DG, et al. STARD 2015 guidelines for reporting diagnostic accuracy studies: explanation and elaboration. BMJ Open. 2016;6:e012799. [doi:10.1136/bmjopen-2016-012799](https://doi.org/10.1136/bmjopen-2016-012799) [cyt. 5 gru 2026].
 
+20. NIST/SEMATECH. [e-Handbook of Statistical Methods: Confidence intervals for proportions, § 7.2.4.1](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) [Internet; cyt. 5 gru 2026]. Materiał metodyczny, EN; metoda Wilsona, bez wskazań klinicznych.
+
 ## G.3. Krytyczna ocena: jak nie przecenić dobrej liczby
 
 ### G.3.1. Ten sam punkt odcięcia, dwie populacje
@@ -99,6 +101,19 @@ W całkowicie fikcyjnej grupie 100 osób każdy otrzymał zapis z testu oceniane
 4. **Brak wyniku odniesienia** to niewiedza o stanie, nie jego brak. Nie można nazwać trzech dodatnich z tego wiersza fałszywie dodatnimi. Nie zgaduj, jaka byłaby trafność dla pełnej grupy, bez jawnych założeń i sprawdzenia przyczyn braków.
 
 **Zadanie:** opisz słowami oba mianowniki, zanim użyjesz procentu. Następnie sprawdź, ile osób ma zarazem rozstrzygający test i znany standard (80) i wskaż, dlaczego 88 nie odpowiada na to pytanie. STARD [19], pkt 15, 16 i 23, wskazuje, co opisać o wynikach nierozstrzygających, brakach i tabeli krzyżowej. Jest standardem raportowania badań, nie zaleceniem postępowania u konkretnego pacjenta.
+
+### G.3.5. Ten sam procent, inna precyzja
+
+W dwóch **fikcyjnych** niezależnych próbach pewien stan był już potwierdzony standardem odniesienia. Test rozstrzygał u wszystkich. W obu próbach udział trafnych wskazań dodatnich wynosi 80%, lecz pierwszy mianownik to 10, a drugi 100. W odróżnieniu od § G.3.4 niczego nie wyłączamy z rachunku ze względu na brak wyniku.
+
+| Próba | Trafne wskazania dodatnie / osoby z potwierdzonym stanem | Oszacowanie | 95% przedział ufności metodą Wilsona |
+| --- | ---: | ---: | ---: |
+| Mniejsza | 8/10 | 80,0% | 49,0–94,3% |
+| Większa | 80/100 | 80,0% | 71,1–86,7% |
+
+W tym przykładzie większy mianownik daje węższy przedział, nie inną wartość punktową. STARD [19], pkt 24, wskazuje na potrzebę raportowania oszacowania i jego precyzji. Dwustronne przedziały policzono według metody Wilsona [20] przy założeniu niezależności obserwacji w każdej próbie. Jeżeli badanie liczy powtórne obserwacje tej samej osoby jak niezależne, ten prosty rachunek może nie pasować do planu badania. Węższy przedział też nie naprawia błędu doboru uczestników ani złego standardu odniesienia. Nie oznacza większej przydatności testu w innej placówce, a sam fakt nakładania się przedziałów nie zastępuje testu różnicy.
+
+**Zadanie:** odczytaj [kartę precyzji (CSV)](materialy/zalacznik-g-precyzja.csv) lub wypisz osobno licznik, mianownik, oszacowanie i przedział. Wskaż jedną rzecz, której nie wyjaśnia żaden z tych przedziałów. Następnie zapisz, dlaczego na podstawie tych danych nie da się podać swoistości: w przykładzie nie było osób bez stanu według standardu odniesienia. Dane nie opisują żadnej skali neurologicznej ani nie służą do interpretacji wyniku pacjenta.
 
 ## G.4. Przegląd przed kolejną edycją
 
