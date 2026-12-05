@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-05T05:30:49Z",
+  "lastUpdatedUtc": "2026-12-05T06:28:07Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "1706bf114e4d5f2ed8bb8c4e71ecdf977538e3d3",
+  "verifiedContentHead": "39b880c585c789b6b8a90b25b570a54f6777137c",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.42.0-2",
     "budgetMinutes": 32,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "b5440333bb70aab6520ee9cf49e820657a5c8a43",
+    "baseline": "2b782dafa2f85f9355e2197764248a4564fd2d85",
     "baselineCi": "not re-run on baseline",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
@@ -31,8 +31,8 @@
       "pw0rPJ-mD2k": "UKGK publisher text and embedded ID, no playback, caption, independent provider metadata or reuse confirmation",
       "Z15T7FR9-UQ": "official UGCC page and embedded ID, no playback, CC, provider metadata or reuse confirmation"
     },
-    "giftValidatedNew": 3,
-    "giftValidatedBankTotal": 148,
+    "giftValidatedNew": 2,
+    "giftValidatedBankTotal": 5,
     "htmlValidatedLessons": [
       "2.8"
     ],
@@ -100,29 +100,29 @@
         "formationScenarios": 4
       },
       "2.8": {
-        "chars": 6751,
-        "beforeSources": 5718,
-        "tables": 2,
+        "chars": 9939,
+        "beforeSources": 8671,
+        "tables": 4,
         "mermaid": 1,
         "svg": 0,
-        "gift": 3,
-        "references": 3,
-        "cases": 4,
+        "gift": 5,
+        "references": 4,
+        "cases": 8,
         "videos": 0,
-        "state": "partial; three documents verified from the Vatican, HTML, GIFT/XML and Mermaid structure checked. Editorial threshold, more sources and media, independent review and Moodle outstanding."
+        "state": "draft; workshop Sunday sources checked; HTML and GIFT/XML checked; below editorial threshold, no Moodle or independent review"
       }
     },
-    "contentCi": "not run for this working branch",
-    "giftValidatedBankScope": "Part 2.8: 3 new questions validated; the stored aggregate from previous runs was not rerun.",
-    "startedAtUtc": "2026-12-05T05:28:39Z",
-    "deadlineAtUtc": "2026-12-05T06:00:39Z",
+    "contentCi": "not run for this exact head",
+    "giftValidatedBankScope": "lesson 2.8 only in this run",
+    "startedAtUtc": "2026-12-05T06:27:07Z",
+    "deadlineAtUtc": "2026-12-05T06:59:07Z",
     "mediaMetadataLevel": "publisher entry and embedded ID only; player not verified"
   },
   "next": [
     {
       "id": "KAT-02-08-DRAFT",
       "state": "READY",
-      "work": "Sekcja robocza: trzy formy dokumentów i ich odczyt. Rozwinąć osobne warsztaty źródłowe, znaleźć adekwatne materiały z tekstową alternatywą, uzupełnić źródła i przykłady; niezależna recenzja i Moodle otwarte."
+      "work": "Rozwinąć warsztat niedzieli o dalszą odrębną lekturę i media z alternatywą; niezależna recenzja i Moodle otwarte."
     },
     {
       "id": "KAT-02-07-DRAFT",
@@ -188,7 +188,9 @@
     "1d85b7994f8f82bc28b4bc57a3a537e0e436e46f",
     "50c652d29be386c086749e2c78a105baad0335af",
     "b642f8e4680fb634f01a7a1bf647e2304e4c0346",
-    "1706bf114e4d5f2ed8bb8c4e71ecdf977538e3d3"
+    "1706bf114e4d5f2ed8bb8c4e71ecdf977538e3d3",
+    "ad4d4ba59da0e509079c2d63dd495327e57145eb",
+    "39b880c585c789b6b8a90b25b570a54f6777137c"
   ],
   "references": [
     "course.md",
@@ -257,10 +259,11 @@
     "courses/kurs-katechetyczny/assets/02_07_mapowanie_inicjacji.svg": "1d4a71e70822d5b34e0d60d853f3619504bf0f7e",
     "courses/kurs-katechetyczny/assets/02_07_karta_dialogu_o_inicjacji.csv": "d84586d9b8e9b2da0d703ed9126b547e0acb74b0",
     "courses/kurs-katechetyczny/assets/02_07_karta_odpowiedzialnosci_katechetycznej.csv": "90a24c4422d115fa992778494f0aec294f122211",
-    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "ffb005e4d3112b78c91d5103563d43a5d506085a",
+    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "608d93cc0c7dfbdff67c80a055de15963da69461",
     "courses/kurs-katechetyczny/assets/02_08_karta_odczytu_dokumentu.csv": "7189e8233477c2fc15228ec0f65a847e7a268664",
-    "courses/kurs-katechetyczny/question-bank/02_08.gift": "7df4948cfa6b09ea02eeafbeb144216a8d111342"
+    "courses/kurs-katechetyczny/question-bank/02_08.gift": "4bfc4a8920f89647e1d5aafb5ecb56b2a45f3163",
+    "courses/kurs-katechetyczny/assets/02_08_karta_niedzieli.csv": "de957c0eb5c195704f8e0c204cd08b8d1a485ec4"
   },
-  "operationKey": "KAT-02-08-DOCS-20261205T0530Z",
+  "operationKey": "KAT-02-08-NIEDZIELA-20261205T0630Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }

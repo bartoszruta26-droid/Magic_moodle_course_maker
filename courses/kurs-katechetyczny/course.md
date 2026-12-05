@@ -101,7 +101,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
 - Plik: `02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md`
-- Status: pierwsza część robocza, poniżej standardu pełnej lekcji. [Porównanie trzech dokumentów Jana Pawła II](02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md) · [Karta odczytu CSV](assets/02_08_karta_odczytu_dokumentu.csv) · [3 pytania GIFT](question-bank/02_08.gift).
+- Status: wersja robocza, poniżej standardu pełnej lekcji. [Odczyt dokumentów Jana Pawła II i warsztat niedzieli](02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md) · [Karta odczytu CSV](assets/02_08_karta_odczytu_dokumentu.csv) · [Karta niedzieli CSV](assets/02_08_karta_niedzieli.csv) · [5 pytań GIFT](question-bank/02_08.gift).
 
 #### 2.9. Społeczna nauka Kościoła i jej źródła
 - Plik: `02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md`
