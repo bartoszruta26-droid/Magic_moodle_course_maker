@@ -324,3 +324,22 @@ def test_import_reports_numbered_sources_missing_from_outline_in_numeric_order(t
     assert len(report["missing_topics"]) == 1
     assert load_course(dest).activity_count == 1
     assert json.loads((dest / "import-report.json").read_text())["unlisted_sources"] == report["unlisted_sources"]
+
+def test_import_cli_separates_missing_sources_and_unlisted_files(tmp_path, capsys):
+    import json
+    from magic_moodle.cli import main
+
+    source = _source_tree(tmp_path)
+    (source.parent / "1_3_pominięta.md").write_text("# Próba\n", encoding="utf-8")
+    assert main(["import-md-course", str(source), str(tmp_path / "plain")]) == 0
+    captured = capsys.readouterr()
+    assert "Brakujące pliki treści: 1." in captured.out
+    assert "Numerowane pliki poza konspektem: 1." in captured.out
+    assert captured.err == ""
+
+    assert main(["import-md-course", str(source), str(tmp_path / "structured"), "--json"]) == 0
+    captured = capsys.readouterr()
+    report = json.loads(captured.out)
+    assert report["unlisted_sources"][0]["source_file"] == "1_3_pominięta.md"
+    assert report["missing_topics"][0]["topic"] == "1.2"
+    assert captured.err == ""

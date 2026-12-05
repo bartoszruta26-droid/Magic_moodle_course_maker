@@ -95,7 +95,8 @@ def main(argv: list[str] | None = None) -> int:
             print(
                 f"Zaimportowano {result['activities_created']} aktywności Book w "
                 f"{result['modules']} sekcjach. Brakujące pliki treści: "
-                f"{len(result['missing_topics'])}. Raport: "
+                f"{len(result['missing_topics'])}. Numerowane pliki poza konspektem: "
+                f"{len(result['unlisted_sources'])}. Raport: "
                 f"{args.destination / 'import-report.json'}"
             )
             print("Quizy nie zostały wygenerowane. Plik MBZ nie został utworzony.")
