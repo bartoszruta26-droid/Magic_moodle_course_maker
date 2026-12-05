@@ -1,0 +1,5 @@
+id,material,zrodlo,czas_ustalony,brak_do_przekazania
+S1,preparat z algami,relacja osoby,brak potwierdzonego okresu użycia,skład preparatu i sposób użycia
+S2,biotyna zgłoszona w dniu badania,wywiad i karta pobrania,data pobrania,godzina użycia i metoda oznaczenia
+S3,dwa produkty zawierające jod,etykiety i wpis o użyciu,czas dla jednego preparatu,dane o rzeczywistym użyciu drugiego produktu
+S4,starszy i nowszy wynik po zmianie deklarowanej suplementacji,dokumenty badania oraz relacja,daty obu pomiarów,porównywalność metody i okoliczności

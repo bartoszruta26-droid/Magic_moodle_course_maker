@@ -62,6 +62,22 @@ W aktualizacji konsensusu GLIM po przesiewie następuje odrębna ocena cech feno
 
 **Samokontrola:** [pytania 4–6 GIFT](question-bank/8_5.gift) sprawdzają, czy odróżniasz przesiew, pomiar i rozpoznanie. Wariant tekstowy: wyjaśnij, dlaczego bieżący BMI, wynik przesiewu i zgłoszona trudność przy wstawaniu wymagają różnych opisów.
 
+### 3.3. Suplement i wynik tarczycowy: dwie różne ścieżki weryfikacji
+
+Badając fikcyjny wywiad żywieniowy, zapisz, czy rozmawiamy o **składniku, który może wpływać na fizjologię**, czy o **składniku, który może wpływać na wynik oznaczenia laboratoryjnego**. To nie jest podział każdego suplementu na jedną z dwóch kategorii. To sposób na rozpoznanie, jakiego dowodu brakuje, zanim przypiszemy przyczynę wyniku. Nie wyciągaj wniosków z samej reklamy produktu ani przekonania osoby, że preparat jest „na tarczycę”.
+
+- **Jod:** karta NIH ODS odróżnia fizjologiczną rolę jodu od ryzyka nadmiernej podaży; nadmiar może zaburzać czynność tarczycy [5]. Jeżeli nazwa „algi morskie” jest znana, ale brak etykiety, nie zamieniaj nazwy na ilość. Przekaż, które informacje pochodzą z etykiety, które od osoby i których nie ma.
+- **Biotyna:** NICE zaleca zapytać o biotynę w wywiadzie przy podejrzeniu zaburzeń tarczycy, ponieważ duża podaż z suplementów może wiązać się z fałszywie wysokimi lub niskimi wynikami niektórych oznaczeń [6]. Nie oznacza to, że każdy odmienny wynik u osoby zgłaszającej biotynę jest błędny. Bez danych o metodzie badania nie zgaduj kierunku wpływu. Odnotuj czas i przekaż informację zespołowi lub laboratorium zgodnie z lokalną ścieżką. Informacja o ryzyku z brytyjskich wytycznych nie jest polskim protokołem pobrania ani zaleceniem zmiany suplementacji.
+
+| Karta | Materiał do odczytu | Co przekazać | Czego nie rozstrzygać |
+| --- | --- | --- | --- |
+| S1 | Osoba zgłasza preparat z algami. W fikcyjnej karcie nie ma etykiety ani zapisanego składu. | Nazwa podana w wywiadzie i brak składu; zaznacz, że nie ma podstawy do wyliczenia ilości. | Nie przypisuj niedoboru ani nadmiaru na podstawie kategorii produktu. |
+| S2 | Zgłoszono preparat z biotyną w dniu badania. Nie podano godziny użycia ani metody oznaczenia. | Zestaw zgłoszenie z datą pobrania; zaznacz brak czasu przyjęcia i informacji o metodzie. | Nie zmieniaj wyniku i nie określaj samodzielnie terminu powtórki. |
+| S3 | Dwa produkty mają jod w składzie, ale tylko przy jednym dokument opisuje rzeczywisty sposób użycia. | Rozdziel zawartość na etykiecie od zgłoszonego sposobu użycia. | Nie sumuj całkowitej podaży, gdy druga informacja jest niepełna. |
+| S4 | Karta ma wynik starszy i nowszy; zmieniła się też deklarowana suplementacja, brak natomiast informacji o porównywalności oznaczeń. | Zachowaj osobno daty, źródła i okoliczności każdego wyniku; przekaż pytanie o weryfikację porównywalności. | Nie przypisuj zmiany produktu ani poprawy czy pogorszenia funkcji tarczycy na tej jednej podstawie. |
+
+**Ćwiczenie:** użyj [karty suplementów i wyników (CSV)](materialy/8_5_karta_suplementow_i_wynikow.csv) lub zapisz: **produkt i źródło / kiedy podano lub użyto / kiedy pobrano próbkę / czego nie wiadomo**. W S1 pytanie dotyczy składu i faktycznego użycia; w S2 także podatności metody pomiaru. Przykłady są fikcyjne. Nie zapisuj danych osób, nie zalecaj rozpoczynania ani odstawiania preparatu i nie wyznaczaj odstępu przed badaniem.
+
 ## 4. Źródła i materiały
 
 1. American Diabetes Association Professional Practice Committee for Diabetes. [Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2026](https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well-being-to-Improve-Health-Outcomes-Standards-of-Care-in-Diabetes-2026). Diabetes Care. 2026;49(Suppl 1). Rozdział 5, ocena żywienia i indywidualizacja. Wytyczne USA, EN; odczyt 5 gru 2026.
@@ -69,5 +85,8 @@ W aktualizacji konsensusu GLIM po przesiewie następuje odrębna ocena cech feno
 
 3. Jensen GL, Cederholm T, Correia MITD, et al. [GLIM consensus approach to diagnosis of malnutrition: a 5-year update](https://onlinelibrary.wiley.com/doi/full/10.1002/jpen.2756). JPEN J Parenter Enteral Nutr. 2025. doi:10.1002/jpen.2756. Międzynarodowy konsensus, EN; odczyt 5 gru 2026.
 4. Cruz-Jentoft AJ, Bahat G, Bauer J, et al. [Sarcopenia: revised European consensus on definition and diagnosis](https://doi.org/10.1093/ageing/afy169). Age Ageing. 2019;48(1):16–31. doi:10.1093/ageing/afy169. Konsensus europejski EWGSOP2, EN; odczyt 5 gru 2026. Przytoczono jego strukturę, nie progi i nie jedyny dostępny model definicji.
+
+5. NIH Office of Dietary Supplements. [Iodine: Fact Sheet for Health Professionals](https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/). Sekcje o źródłach i nadmiernej podaży, USA, EN; odczyt 5 gru 2026. Przytoczono jakościowe ryzyko nadmiaru, nie amerykańskie normy i dawki.
+6. National Institute for Health and Care Excellence. [Thyroid disease: assessment and management. NG145, zalecenia dotyczące badania czynności tarczycy](https://www.nice.org.uk/guidance/ng145/chapter/recommendations). Zalecenie dotyczące wywiadu o biotynie, Wielka Brytania, EN; odczyt 5 gru 2026. Nie przyjęto czasu odstawienia ani instrukcji powtórzenia badania.
 
 Nie dodano nagrania; tabelę, schemat i sceny można wykonać bez odtwarzacza. Niezależna recenzja kliniczna i test Moodle pozostają otwarte.
