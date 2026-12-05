@@ -1,0 +1,58 @@
+# 4.1. Podstawy badań czynnościowych
+
+**Szkic dydaktyczny.** Pierwsza część modułu: pytanie kliniczne, dobór pomiaru, przygotowanie i jakość. Materiał nie zastępuje instrukcji laboratorium, recenzji klinicznej ani decyzji o badaniu konkretnego pacjenta.
+
+## 1. Cele uczenia się
+
+Po ćwiczeniu uczestnik umie: (1) odróżnić pytania o przepływ, objętość płuc i transfer gazu; (2) wskazać, których danych brakuje do interpretacji; (3) zapisać osobno jakość próby, obserwowany wzorzec oraz ograniczenie wniosku; (4) rozpoznać, kiedy przed próbą potrzebna jest ocena osoby odpowiedzialnej za bezpieczeństwo.
+
+## 2. Najpierw pytanie, potem wynik
+
+Badanie czynnościowe nie potwierdza samodzielnie przyczyny objawu. Uporządkuj pytanie, sprawdź sposób i jakość pomiaru, nazwij wzorzec, a dopiero później zestaw go z wywiadem i innymi danymi. Standard interpretacyjny ERS/ATS [1] opisuje wzorce fizjologiczne, nie zastępując osądu klinicznego. Standardy spirometrii [2] i pomiaru objętości [3] mówią, jak oceniać jakość danych uzyskanych różnymi metodami.
+
+| Pytanie | Potrzebny rodzaj informacji | Czego sam wynik nie rozstrzyga |
+|---|---|---|
+| Czy przepływ wydechowy wskazuje na obturację? | Spirometria: wyniki FEV₁, FVC i FEV₁/FVC oraz jakość manewrów | Przyczyny obturacji ani samodzielnego rozpoznania konkretnej choroby |
+| Czy rzeczywiście zmniejszona jest całkowita pojemność płuc? | TLC z właściwego pomiaru objętości i jego ocena jakości [1,3] | Same niskie FVC nie potwierdza restrykcji; metoda uzyskania TLC jest istotna |
+| Czy pomiar transferu gazu jest nieprawidłowy? | DLCO z opisem jakości oraz istotnych korekt, jeśli je zastosowano [1] | Mechanizmu lub przyczyny dominującej bez danych uzupełniających |
+| Czy obserwowana różnica wobec poprzedniego badania nadaje się do porównania? | Daty, metody, warunki badania, użyte odniesienie i jakość obu pomiarów | Że cała różnica odzwierciedla zmianę stanu pacjenta |
+
+FEV₁ oznacza natężoną objętość wydechową pierwszosekundową, FVC natężoną pojemność życiową, TLC całkowitą pojemność płuc, a DLCO zdolność dyfuzyjną płuc dla tlenku węgla. Są to odrębne pomiary lub wskaźniki. W przykładach „poniżej dolnej granicy normy” oznacza odniesienie do właściwego dla raportu zestawu wartości referencyjnych, nie uniwersalny procent wartości należnej.
+
+```mermaid
+flowchart TD
+    A["Sformułuj pytanie kliniczne"] --> B["Dobierz pomiar z właściwą pracownią"]
+    B --> C{"Czy jakość i warunki pozwalają odpowiedzieć?"}
+    C -->|Nie| D["Zapisz ograniczenie i uzgodnij dalszy krok"]
+    C -->|Tak| E["Nazwij wzorzec i zestaw go z kontekstem"]
+```
+
+**Odpowiednik tekstowy diagramu.** Zacznij od pytania, nie od liczby. Gdy warunki i jakość ograniczają odpowiedź, odnotuj to i skonsultuj kolejny krok. Gdy wynik jest użyteczny, opisz, jaki wzorzec pokazuje, i co nadal pozostaje niepewne.
+
+## 3. Przygotowanie: rozdziel informację od decyzji
+
+Przed próbą ustal, jakie badanie i w jakim celu zlecono, sprawdź instrukcję danej pracowni oraz zanotuj uwarunkowania wpływające na bezpieczeństwo i interpretację. Jeżeli zgłoszono problem mogący mieć znaczenie dla wykonania spirometrii, nie podejmuj decyzji wyłącznie na podstawie tabeli kursowej. Standard [2] wymienia względne przeciwwskazania, dla których właściwa jest ocena ryzyka i korzyści przez odpowiedzialny personel. Ewentualne modyfikacje leków zależą m.in. od celu badania i zaleceń zespołu prowadzącego; nie zalecaj uczestnikowi samodzielnego odstawiania terapii.
+
+**Zapis do omówienia:** „Pacjent zgłasza okoliczność mogącą wpłynąć na bezpieczeństwo próby. Przekazano ją osobie wykonującej kwalifikację w pracowni. Nie odnotowano decyzji o wykonaniu badania”. Nie dopisuj „zakwalifikowany”, jeśli nie otrzymano takiej decyzji.
+
+## 4. Akceptowalność i powtarzalność
+
+Ocena **akceptowalności** dotyczy konkretnego manewru i poszukuje problemów, które wpływają na wynik danego parametru. Ocena **powtarzalności** dotyczy zgodności między odpowiednimi manewrami [2]. Dwie podobne próby nie usuwają wspólnego błędu technicznego. Niepełny wydech może ograniczać wniosek o FVC; nie należy automatycznie przypisywać tej samej oceny każdemu innemu parametrowi. W ocenianiu objętości płuc stosuje się kryteria odpowiednie dla metody [3], a nie progi ze spirometrii.
+
+Praktyczny schemat przekazania: **pomiar + jakość + wzorzec + ograniczenie**. Przykład: „W spirometrii z udokumentowaną jakością FVC poniżej dolnej granicy normy przy zachowanym FEV₁/FVC. Nie wykonano pomiaru TLC. Na tym etapie nie można potwierdzić restrykcji”. To nie jest zalecenie doboru kolejnego badania w konkretnej sytuacji; pytanie o dalszą ocenę pozostaje po stronie zespołu klinicznego.
+
+## 5. Warsztat: od danych do zakresu odpowiedzi
+
+Użyj [karty doboru badania CSV](materialy/4_1_karta_doboru_badania.csv). Wszystkie sytuacje są fikcyjne. Najpierw zasłoń ostatnią kolumnę. Przy każdym przypadku zapisz oddzielnie: jakie pytanie postawiono, co faktycznie zmierzono i czego wynik nie wykazuje. W FC2 powiedz, czy podobieństwo prób wystarczy do oceny techniki. W FC4 przygotuj pytanie do pracowni zamiast samodzielnie rozstrzygać o kontynuowaniu próby.
+
+**Wskazówka dla prowadzącego.** Oceniaj umiejętność oddzielenia braku wykonania pomiaru od wyniku prawidłowego. W FC1 odpowiedź „TLC nie ma w raporcie” jest poprawna, a „TLC prawidłowa” nie wynika z opisu. W FC3 akceptuj wskazanie ograniczonej porównywalności bez próby nazywania przyczyny zmiany.
+
+[Bank GIFT dla prowadzącego](question-bank/4_1.gift).
+
+## Bibliografia
+
+1. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60(1):2101499. [doi:10.1183/13993003.01499-2021](https://doi.org/10.1183/13993003.01499-2021).
+2. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. Am J Respir Crit Care Med. 2019;200(8):e70–e88. [doi:10.1164/rccm.201908-1590ST](https://doi.org/10.1164/rccm.201908-1590ST).
+3. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [doi:10.1183/13993003.01519-2022](https://doi.org/10.1183/13993003.01519-2022).
+
+Stan opracowania: do niezależnej recenzji i sprawdzenia po imporcie do Moodle. Międzynarodowe standardy techniczne nie określają uprawnień zawodowych ani organizacji pracowni w Polsce.

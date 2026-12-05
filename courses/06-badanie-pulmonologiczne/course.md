@@ -194,6 +194,9 @@
 
 ## Moduł 4. Diagnostyka czynnościowa układu oddechowego
 ### 4.1. Podstawy badań czynnościowych
+
+[Otwórz szkic 4.1](4_1_podstawy_badan_czynnosciowych.md) · [Karta doboru badania (CSV)](materialy/4_1_karta_doboru_badania.csv) · [3 pytania GIFT](question-bank/4_1.gift)
+
 - Cele i wskazania do badań czynnościowych
 - Przygotowanie pacjenta i przeciwwskazania
 - Powtarzalność, akceptowalność i kontrola jakości

@@ -1,0 +1,17 @@
+::PUL_04_01_01::Co wynika z niskiego FVC przy zachowanym stosunku FEV₁/FVC bez danych o TLC? {
+~Restrykcja jest potwierdzona samą spirometrią.#Do potwierdzenia potrzebna jest informacja o TLC.
+=Można rozważyć wzorzec sugerujący restrykcję, ale bez TLC nie jest ona potwierdzona.#Obserwacja i potwierdzenie to różne etapy.
+~Brak danych o TLC oznacza, że TLC jest w normie.#Pomiar niewykonany nie jest wynikiem prawidłowym.
+}
+
+::PUL_04_01_02::Czy dwa podobne wyniki wystarczają do potwierdzenia akceptowalności manewru? {
+=Nie. Obie próby mogą powielać problem techniczny.#Ocena jakości manewru nie wynika wyłącznie z podobieństwa liczb.
+~Tak, jeżeli wykonano je w tym samym pomieszczeniu.#Miejsce nie rozwiązuje problemu techniki.
+~Tak, jeśli raport zawiera wartość procentową.#Sposób prezentacji nie potwierdza jakości manewru.
+}
+
+::PUL_04_01_03::Jak opisać porównanie dwóch wyników z różnych pracowni bez opisu jakości jednego badania? {
+~Różnicę przypisać zmianie stanu pacjenta.#Nie ustalono porównywalności danych.
+~Wybrać automatycznie wynik nowszy jako dokładniejszy.#Data nie zastępuje oceny metody i jakości.
+=Odnotować brak podstaw do pełnego porównania i ustalić warunki obu badań.#Różnicę liczbową należy oddzielić od jej przyczyny.
+}

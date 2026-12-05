@@ -1,0 +1,5 @@
+id,pytanie,dane,ograniczenie_w_opisie
+FC1,Czy można potwierdzić restrykcję,Niskie FVC z zachowanym FEV₁/FVC; bez TLC,Nie ma pomiaru objętości potrzebnego do potwierdzenia
+FC2,Czy zgodne próby gwarantują poprawną technikę,Dwa manewry przerwane w zbliżonym momencie,Wspólny problem techniczny ogranicza ocenę FVC
+FC3,Czy zmieniła się czynność płuc,Inny ośrodek i brak dawnego opisu jakości,Porównaj metodę oraz jakość przed przypisaniem różnicy zmianie biologicznej
+FC4,Czy wykonać próbę,Zgłoszono okoliczność wymagającą oceny bezpieczeństwa,Potrzebna decyzja odpowiedzialnego personelu przed próbą
