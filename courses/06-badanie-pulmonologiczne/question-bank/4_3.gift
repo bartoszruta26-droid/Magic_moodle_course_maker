@@ -15,3 +15,15 @@
 ~Wpisuję zmianę zero, bo programu nie da się uruchomić ponownie.#Nie wykonano porównania, więc nie znamy wielkości zmiany.
 ~Wnioskuję, że nie ma astmy.#Brak porównania nie daje podstaw do rozpoznania ani wykluczenia.
 }
+
+::PUL_04_03_04::FEV₁ jest porównywalne w obu seriach, ale FVC po leku opisano jako nieużyteczne. Jaki zapis jest właściwy? {
+=Porównanie FEV₁ można odnotować osobno, a ograniczenie FVC należy wskazać wprost.#Tak. Jakość dotyczy konkretnego parametru i serii.
+~Jakość FEV₁ automatycznie potwierdza jakość FVC.#Oceny FEV₁ i FVC prowadzi się oddzielnie.
+~Nieużyteczne FVC po leku można traktować jako brak zmiany.#Brak wiarygodnego pomiaru nie ustala rzeczywistej zmiany.
+}
+
+::PUL_04_03_05::Znamy dwie liczby pochodzące z badania, lecz wydruk nie mówi, która jest sprzed leku. Czego nie należy robić? {
+=Nie przypisuj wyższej liczby automatycznie do serii po leku.#Tak. Przypisanie musi pochodzić z dokumentacji lub potwierdzenia pracowni.
+~Nie odnotowuj braku oznaczenia serii, bo liczby wystarczą.#Bez przypisania nie wiadomo, w jakim kierunku liczona jest zmiana.
+~Nie pytaj pracowni o pochodzenie zestawów.#Wyjaśnienie źródła jest właściwym następnym krokiem.
+}

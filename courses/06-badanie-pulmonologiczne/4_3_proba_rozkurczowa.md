@@ -31,10 +31,23 @@ W [karcie dwóch kryteriów](materialy/4_3_karta_dwoch_kryteriow.csv) wyjaśnij 
 
 [Bank GIFT dla prowadzącego](question-bank/4_3.gift).
 
+## 4. Jakość serii przed i po leku: czego różnica liczb nie pokaże?
+
+Standard ATS/ERS [1] opisuje oddzielne raportowanie zestawów przed i po leku. Stopień jakości FEV₁ nie przenosi się automatycznie na FVC, a ocena przed lekiem nie mówi o jakości serii po leku. To ważne szczególnie dla FVC: zapis końca wydechu i ocena kolejnych manewrów mają znaczenie dla akceptowalności tego parametru. Sam brak plateau nie jest samodzielnym dowodem, że każdy manewr należy odrzucić; stosuje się pełne kryteria standardu i komentarz pracowni. W ćwiczeniu nie rekonstruujemy ich z samych dwóch wydrukowanych liczb.
+
+| Scena fikcyjna | Co jest dostępne? | Wniosek w granicach opisu |
+| --- | --- | --- |
+| JR1. FEV₁ ma porównywalną jakość w obu seriach; FVC po leku oceniono jako nieużyteczne. | Porównanie FEV₁, nie FVC. | Nie przenoś dostępności jednego parametru na drugi ani nie uzupełniaj FVC zerem. |
+| JR2. Zestaw po leku zaznaczono jako akceptowalny; FVC sprzed leku jest nieużyteczne. | Duża arytmetyczna różnica z nieodpowiedniego punktu odniesienia. | Nie oznaczaj odpowiedzi na podstawie tej różnicy. Zapisz stronę i powód ograniczenia. |
+| JR3. Obie liczby są obecne, ale raport nie rozróżnia serii. | Dane bez potwierdzonego przypisania. | Poproś pracownię o identyfikację zestawów. Wyższej liczby nie przypisuj automatycznie do serii po leku. |
+| JR4. Raport nie podaje, w jakich warunkach wykonano przygotowanie. | Sam zapis pomiarów, bez pełnego kontekstu przygotowania. | Zanotuj brak i jego zakres. Nie dopisuj, że lek odstawiono, ani nie zalecaj tego samodzielnie. |
+
+W [karcie jakości serii (CSV)](materialy/4_3_karta_jakosci_serii.csv) opisz: parametr, informację z serii przed, informację z serii po i granicę porównania. Bez pobierania pliku użyj tych czterech pól w notatce. Porównaj JR1 i JR2: w obu brakuje porównywalnego FVC, ale niewystarczający pomiar dotyczy innej serii. Określenie „nie można porównać na podstawie raportu” nie jest równoznaczne z „brak odpowiedzi rozkurczowej”. Procedury, dobór leków i decyzje należą do właściwego zespołu.
+
 ## Bibliografia
 
 1. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. Am J Respir Crit Care Med. 2019;200(8):e70–e88. [doi:10.1164/rccm.201908-1590ST](https://doi.org/10.1164/rccm.201908-1590ST).
 2. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60(1):2101499. [doi:10.1183/13993003.01499-2021](https://doi.org/10.1183/13993003.01499-2021).
 3. Global Initiative for Asthma. Summary Guide for Asthma Management and Prevention. 2026. [Tabela 1, kryteria wstępnej diagnostyki](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8); sprawdzono 5 gru 2026.
 
-**Do uzupełnienia:** komentarz do warunków przygotowania odnotowanych w raporcie, ograniczenia w odczycie FVC i niezależna recenzja. Nie przeprowadzono importu Moodle.
+**Do uzupełnienia:** interpretacja przypadków granicznych z komentarzem pracowni i niezależna recenzja. Nie przeprowadzono importu Moodle.
