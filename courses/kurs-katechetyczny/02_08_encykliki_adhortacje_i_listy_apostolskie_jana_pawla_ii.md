@@ -337,6 +337,12 @@ Zwróć uwagę na dwa poziomy tekstu. W nr 30 autor dopuszcza krótki komentarz 
 
 **Samokontrola.** Jeśli plan brzmi „po nazwie tajemnicy mówimy przez całą przerwę”, co należy zmienić? Odpowiedź: rozróżnić lekturę, ewentualny krótki komentarz i miejsce na skupienie. Jeśli prowadzący podaje konkretną długość pauzy, nie należy przypisywać tej liczby dokumentowi. W obu przypadkach uzasadnij odpowiedź numerem ustępu, nie samym przekonaniem o dobrym tempie modlitwy.
 
+#### 2.17.1. Dukla 1997: relacja archiwalna a późniejszy list
+
+**Materiał opcjonalny:** [Dukla, zapis nawiedzenia grobu Jana z Dukli](https://jp2online.pl/obiekt/dukla-nawiedzenie-przez-papieza-jana-pawla-ii-grobu-blogoslawionego-jana-z-dukli-%28ifl%29%3BT2JqZWN0OjE1OTg%3D), kolekcja Polskiego Radia S.A. w JP2online, sygn. PR II/1997/1/774. Katalog potwierdza datę 9 VI 1997 r., język PL, MP3 oraz 3:43:12 dla całego obiektu. Według opisu różaniec z rozważaniami należał do oczekiwania na przybycie papieża. Nie zidentyfikowano autora relacji ani położenia tego fragmentu w nagraniu. Nie sprawdzono odtwarzania, napisów ani praw do ponownego użycia; materiał jest odsyłaczem do archiwum, nie osadzeniem i nie obowiązkowym odsłuchem.
+
+**Zadanie z alternatywą tekstową:** przeczytaj metrykę archiwalną i [list *Rosarium Virginis Mariae*, nr 29–31](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html). W pierwszym wierszu notatki zapisz, o jakiej praktyce wspomina katalog. W drugim wskaż, co dokument z 2002 r. mówi o zapowiedzi tajemnicy, Słowie i ciszy. Następnie zapisz zdanie, którego nie potwierdza opis: np. że konkretna pauza była częścią danej dziesiątki albo że Jan Paweł II przewodniczył modlitwie podczas oczekiwania na swoje przybycie. Nie przypisuj źródłu archiwalnemu roli stenogramu i nie traktuj późniejszego dokumentu jako dowodu przebiegu wydarzenia w 1997 r.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
