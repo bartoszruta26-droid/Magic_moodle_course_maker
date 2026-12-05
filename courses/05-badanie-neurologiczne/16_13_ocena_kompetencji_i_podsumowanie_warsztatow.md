@@ -251,6 +251,20 @@ Ostatnia decyzja prowadzącego nie brzmi „wszyscy kompetentni”, lecz „mamy
 
 **Znaczenie końcowego raportu.** Dobre podsumowanie wskazuje, co pokazano, przy jakich warunkach i gdzie potrzebna jest dalsza obserwacja. Podawaj język i formę oceny, wersję kart oraz to, czy oceniający widział pełną stację, a także etapy wymagające niezależnej recenzji. Najpierw wniosek praktyczny, następnie dowód i ograniczenie; nie rankuj kursantów z użyciem sumy wymyślonej po pilotażu. Jeżeli instytucja chce wypracować materiał do decyzji wysokich konsekwencji, potrzebna będzie nowa analiza celu, doboru stacji, błędów klasyfikacji, dostępności, nadzoru i ścieżki odwoławczej. Do znalezienia problemów z dostarczaniem kart wystarczy pilotaż. Do obrony formalnego progu nie wystarczy obserwacja jednorazowa.³⁻⁴
 
+### 16.13.11.1. Sprawdź równoważność karty awaryjnej przed wznowieniem
+
+Skrócona wersja tekstowa jest użyteczna tylko wtedy, gdy nadal pozwala obserwować ten sam efekt. Przed pilotażem przygotuj pary materiałów na fikcyjnych danych: wersję podstawową i wersję powtórki z takim samym celem. Zapisz, którą treść uczestnik ma otrzymać **przed** pierwszą odpowiedzią, a którą **po** niej. Odpowiedź prowadzącego przechowuj osobno. WCAG 2.2, w objaśnieniu kryterium 1.3.2, wskazuje potrzebę zachowania kolejności czytania, gdy wpływa ona na znaczenie.¹¹ Stosujemy tę zasadę do kart tekstowych; nie jest ona sama walidacją dokładności oceny ani audytem zgodności Moodle. Ocena celu i warunków odwołuje się również do metodyki symulacji INACSL.²˒⁷
+
+| Próba fikcyjna | Co sprawdza osoba prowadząca próbę techniczną | Wniosek do rejestru |
+|---|---|---|
+| R1: karta A w innym formacie | Ta sama treść jest czytelna w tej samej fazie i nie zdradza rozwiązania; odbiorca ma tę samą rolę. | Kandydat na równoważną kartę, do potwierdzenia przez niezależną osobę w próbie. |
+| R2: odczyt zbiorczy | Wersja awaryjna zawiera zdanie z karty B zanim uczestnik zapisze pierwszą odpowiedź. | Zmieniła dostęp do informacji. Nie porównuj pierwszej odpowiedzi z wersją podstawową. |
+| R3: brak możliwej demonstracji | Zamiennik pozwala opisać ruch słowami, lecz celem punktu jest wykonanie czynności. | Opis może służyć innemu celowi. Nie zalicz wykonanego ruchu na podstawie deklaracji. |
+| R4: klucz w pliku ucznia | Po zmianie formatu komentarz prowadzącego jest widoczny razem z danymi. | Nie używaj tej wersji do oceny. Popraw rozdzielenie materiałów i ponów próbę techniczną. |
+
+**Próba w parze bez logowania do systemu:** jedna osoba czyta obie wersje jako uczestnik, druga sprawdza zapis czasu udostępnienia, widoczność klucza i rodzaj zachowania możliwego do oceny. W [karcie wersji awaryjnej](materialy/16_13_karta_wersji_awaryjnej.csv) lub na papierze zanotuj wersje, treść i moment udostępniania, czytelność w kolejności tekstu oraz decyzję z powodem. Gdy karta podstawowa nie dotarła, nie dopisuj uczestnikowi brakującej odpowiedzi. Jeżeli nie da się potwierdzić równoważności, wynik tego elementu pozostaje nieporównywalny albo nieoceniony do czasu bezpiecznej, uzgodnionej próby. Zadanie nie ma danych pacjentów i nie zmienia zasad oceniania.
+
+
 ## 16.13.12. Materiały audiowizualne i źródła internetowe
 
 Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpowiedź metadanych potwierdziły tytuły i kanał, nie odtwarzanie ani napisy. Filmy są przykładami komunikacji z USA; nie stanowią protokołów leczenia ani źródeł zakresu zawodowego w Polsce. Dostępność i prawo do dalszego wykorzystania sprawdzamy przed powieleniem; tu tylko linkujemy. Polski opis zadania wraz z tekstem wydawcy lub alternatywą kursu pozwala zrealizować ćwiczenie bez odtwarzania.
@@ -275,5 +289,7 @@ Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpow
 9. Agency for Healthcare Research and Quality. TeamSTEPPS Video Debrief Guide: Debrief in Emergency Department [Internet]. [AHRQ PDF, s. 1](https://www.ahrq.gov/sites/default/files/wysiwyg/teamstepps-program/video/debrief-emergency-dept-guide.pdf).
 
 10. Cohen J. A coefficient of agreement for nominal scales. Educ Psychol Meas. 1960;20(1):37–46. [doi:10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104).
+
+11. World Wide Web Consortium, Web Accessibility Initiative. [Understanding Success Criterion 1.3.2: Meaningful Sequence](https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html). WCAG 2.2, objaśnienie informacyjne, EN; odczyt 5 gru 2026. Przywołano zachowanie kolejności mającej wpływ na znaczenie, bez deklaracji zgodności.
 
 **Stan materiału:** wersja robocza do niezależnego przeglądu i próby Moodle. Do sprawdzenia pozostają m.in. porównywalność kart w praktyce, zakres osoby oceniającej, napisy i odtwarzanie filmów, rzeczywiste odseparowanie klucza od stacji uczestnika i użyteczność arkusza testowego. Wszystkie dane w przykładach są syntetyczne. Sprawdzenie techniczne plików nie jest walidacją progu, poświadczeniem kompetencji ani zatwierdzeniem do formalnego egzaminu.

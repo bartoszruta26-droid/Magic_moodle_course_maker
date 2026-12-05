@@ -1,0 +1,5 @@
+id,scena_fikcyjna,ta_sama_tresc,ta_sama_faza,ten_sam_cel,klucz_odrebnie,wniosek_cwiczeniowy
+R1,karta A w innym formacie,tak,tak,tak,tak,kandydat do niezależnego sprawdzenia
+R2,połączenie kart A i B,tak,nie,tak,tak,pierwsza odpowiedź nieporównywalna
+R3,opis słowny zamiast ocenianego ruchu,tak,tak,nie,tak,nie zastępuje demonstracji
+R4,klucz widoczny w materiale uczestnika,tak,tak,tak,nie,popraw zakres dostępu i ponów próbę techniczną
