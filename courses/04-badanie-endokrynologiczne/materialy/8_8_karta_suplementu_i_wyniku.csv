@@ -1,0 +1,5 @@
+id,obserwacja,potwierdzone,nieustalone,nastepne_pytanie
+SI1,"Wynik rozbieżny z poprzednim opisem; zgłoszono preparat z biotyną","Zgłoszono preparat i rozbieżność","Czas przyjęcia oraz podatność metody","Kiedy był preparat względem pobrania i jaką metodę zastosowano"
+SI2,"Dwa laboratoria podają odmienne wyniki; nazwy metod nieznane","Wyniki się różnią","Porównywalność metody i przyczyna różnicy","Jaki był zakres badania i sposób oznaczenia w obu laboratoriach"
+SI3,"Preparat opisano jako witaminy na włosy; brak etykiety","Osoba zgłasza suplement","Skład i ekspozycja na biotynę","Czy można sprawdzić nazwę i opis składu"
+SI4,"Po ćwiczeniu relaksacyjnym osoba opisuje niższe napięcie","Zgłoszono różnicę w samopoczuciu","Przyczyna zmiany i wpływ na hormony","Jaki efekt był celem i jak został oceniony"

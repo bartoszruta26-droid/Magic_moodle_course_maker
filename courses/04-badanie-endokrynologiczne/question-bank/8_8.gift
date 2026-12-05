@@ -1,0 +1,17 @@
+::END_08_08_01::Co wynika z rozbieżnego wyniku i zgłoszenia preparatu z biotyną? {
+=Można zgłosić możliwość interferencji do oceny z uwzględnieniem metody i wywiadu.#Rozbieżność ma więcej niż jedno możliwe wyjaśnienie.
+~Sam suplement potwierdza, że wynik jest fałszywy.#Potrzeba dodatkowych danych o oznaczeniu i sytuacji.
+~Rozbieżność potwierdza nadczynność tarczycy.#Pojedyncza obserwacja nie przesądza rozpoznania.
+}
+
+::END_08_08_02::Czy badanie porównujące wyniki na różnych platformach po spożyciu biotyny dowodzi jej skuteczności terapeutycznej? {
+~Tak, każda zmiana stężenia w raporcie oznacza korzyść.#Wynik oznaczenia i korzyść kliniczna nie są tym samym.
+=Nie, w przytoczonym badaniu oceniano wpływ na oznaczenia laboratoryjne.#Pytanie badawcze dotyczyło interferencji pomiarowej.
+~Tak, jeśli pomiary powtórzono na więcej niż jednej platformie.#Liczba platform nie określa skuteczności leczenia.
+}
+
+::END_08_08_03::Jak zapisać skład preparatu opisanego jako witaminy na włosy bez dostępnej etykiety? {
+~Wpisać biotynę jako potwierdzony składnik.#Nazwa potoczna nie potwierdza konkretnego składnika.
+~Udokumentować, że osoba nie przyjmuje suplementów.#Zgłosiła preparat, choć jego składu nie ustalono.
+=Zapisać zgłoszenie i oznaczyć skład jako niepotwierdzony.#Oddziela to informację źródłową od założenia.
+}

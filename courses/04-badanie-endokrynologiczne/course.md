@@ -1095,6 +1095,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Komunikacja z pacjentem stosującym metody niekonwencjonalne
 - Unikanie opóźniania leczenia o udowodnionej skuteczności
 
+[Otwórz szkic 8.8](8_8_metody_komplementarne_i_integracyjne.md) · [Karta suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyniku.csv) · [3 pytania GIFT](question-bank/8_8.gift)
+
 ### 8.9. Monitorowanie skuteczności leczenia
 - Cele terapeutyczne i wskaźniki ich realizacji
 - Monitorowanie farmakoterapii hormonalnej
