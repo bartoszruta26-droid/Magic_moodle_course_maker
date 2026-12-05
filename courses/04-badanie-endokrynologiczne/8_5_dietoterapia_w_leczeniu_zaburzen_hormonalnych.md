@@ -80,6 +80,19 @@ Badając fikcyjny wywiad żywieniowy, zapisz, czy rozmawiamy o **składniku, kt�
 
 **Samokontrola:** [pytania 7–9 GIFT](question-bank/8_5.gift) ćwiczą odróżnienie składu produktu od faktycznej podaży, zebranie danych o biotynie i zachowanie granic interpretacji przy porównaniu wyników.
 
+### 3.4. Żywienie i kości: cztery pytania przed wnioskiem
+
+Uczestnik odróżnia **spożycie zgłoszone w wywiadzie** od **wykorzystania składników przez organizm**, wyniku diagnostycznego i ryzyka złamania. Brytyjskie wytyczne NOGG w rozdziale 5 omawiają źródła wapnia w diecie oraz sytuacje, w których ocena podaży i potrzeby suplementacji może wymagać dodatkowej uwagi, m.in. przy zaburzeniach wchłaniania [7]. To punkt odniesienia do układania wywiadu, a nie polska norma spożycia ani zalecenie dla osoby z karty. Nie obliczaj z jednego posiłku podaży zwyczajowej, nie utożsamiaj jej z gęstością mineralną kości i nie zastępuj oceny złamań samą ankietą.
+
+| Karta | Materiał do odczytu | Uzasadnione pytanie | Czego nie rozstrzygać |
+| --- | --- | --- | --- |
+| B1 | Karta podaje tylko jeden dzień żywienia, odmienny od zwykłego tygodnia. | Jak wygląda przeciętny sposób jedzenia i które dane są reprezentatywne? | Nie klasyfikuj długoterminowej podaży na podstawie jednego dnia. |
+| B2 | Osoba zgłasza napój roślinny, ale nie podaje etykiety, ilości ani częstości. | Czy produkt jest wzbogacany, a jeśli tak, co mówi etykieta i jak często jest używany? | Nie przypisuj wszystkim napojom jednakowej zawartości ani wyliczonego niedoboru. |
+| B3 | Wywiad zawiera informację o przebytej operacji bariatrycznej i deklarowanej zwyczajowej diecie. | Czy zespół ma opis zabiegu, dalszego monitorowania i właściwą ścieżkę oceny wchłaniania? | Nie uznawaj samej deklarowanej podaży za dowód prawidłowego wchłaniania ani nie rozpoznawaj jego zaburzeń. |
+| B4 | W fikcyjnej karcie zapisano wcześniejsze złamanie po niewielkim urazie i informację o stosowanym preparacie. | Co, kiedy i w jakich okolicznościach odnotowano; na jakiej podstawie zespół ocenia ryzyko? | Nie traktuj preparatu jako dowodu małego ryzyka, nie klasyfikuj rozpoznania z wywiadu. |
+
+**Ćwiczenie:** uzupełnij [kartę żywienia i kości (CSV)](materialy/8_5_karta_zywienia_i_kosci.csv) albo zanotuj **źródło / czego dotyczy dowód / brakujący element / co przekazać**. W B2 rozdziel zawartość na etykiecie od użycia, w B3 podaż od wchłaniania, w B4 suplement od oceny ryzyka. [Pytania 10–11 GIFT](question-bank/8_5.gift) sprawdzają, czy zachowano te granice. Bez dawek, przepisywania preparatów i stosowania fikcyjnych danych do osób rzeczywistych.
+
 ## 4. Źródła i materiały
 
 1. American Diabetes Association Professional Practice Committee for Diabetes. [Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2026](https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well-being-to-Improve-Health-Outcomes-Standards-of-Care-in-Diabetes-2026). Diabetes Care. 2026;49(Suppl 1). Rozdział 5, ocena żywienia i indywidualizacja. Wytyczne USA, EN; odczyt 5 gru 2026.
@@ -90,5 +103,7 @@ Badając fikcyjny wywiad żywieniowy, zapisz, czy rozmawiamy o **składniku, kt�
 
 5. NIH Office of Dietary Supplements. [Iodine: Fact Sheet for Health Professionals](https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/). Sekcje o źródłach i nadmiernej podaży, USA, EN; odczyt 5 gru 2026. Przytoczono jakościowe ryzyko nadmiaru, nie amerykańskie normy i dawki.
 6. National Institute for Health and Care Excellence. [Thyroid disease: assessment and management. NG145, zalecenia dotyczące badania czynności tarczycy](https://www.nice.org.uk/guidance/ng145/chapter/recommendations). Zalecenie dotyczące wywiadu o biotynie, Wielka Brytania, EN; odczyt 5 gru 2026. Nie przyjęto czasu odstawienia ani instrukcji powtórzenia badania.
+
+7. National Osteoporosis Guideline Group. [NOGG 2024, Section 5: Non-pharmacological management of osteoporosis](https://www.nogg.org.uk/full-guideline/section-5-non-pharmacological-management-osteoporosis). Wytyczne brytyjskie, EN; odczyt 5 gru 2026. Przywołano kontekst wywiadu i oceny podaży, nie dawki ani polskie zasady kwalifikacji.
 
 Nie dodano nagrania; tabelę, schemat i sceny można wykonać bez odtwarzacza. Niezależna recenzja kliniczna i test Moodle pozostają otwarte.
