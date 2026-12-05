@@ -63,3 +63,15 @@
 ~Napisać, że wszystkie skale potwierdziły poprawę.#To pomija różnicę między wynikami.
 ~Odrzucić cały wynik obu skal jako dowód, że poprawy nie było.#Nieistotny wynik w jednej analizie nie unieważnia drugiej ani nie dowodzi braku efektu.
 }
+
+::ENDO_08_08_Q12::Po dwunastu miesiącach CATALYST wykazał niższe TPOAb w grupie selenu, lecz nie przewagę w jakości życia. Co jest uzasadnionym wnioskiem? {
+=Zaobserwowano różnicę wskaźnika laboratoryjnego, bez wykazanej przewagi w pierwszorzędowym wyniku jakości życia.#Wtórny wskaźnik nie zastępuje odrębnie mierzonego wyniku ważnego dla osoby badanej.
+~Niższe TPOAb dowodzi poprawy jakości życia.#To dwa różne wyniki, które oceniono oddzielnie.
+~Niższe TPOAb uzasadnia przerwanie prowadzonego leczenia.#Badanie obejmowało dodatek do leczenia i nie sprawdzało takiego zastąpienia.
+}
+
+::ENDO_08_08_Q13::CATALYST objął 412 osób, a okres interwencji ukończyły 332. Jak zapisać tę informację? {
+=Odrębnie podać 412 uczestników badania i 332 osoby, które ukończyły okres interwencji.#Liczba początkowa nie mówi, od ilu osób zebrano każdy pomiar końcowy.
+~Podać 412 jako liczbę osób, które ukończyły pełną interwencję.#To nie jest ta sama grupa liczbowa.
+~Podać 332 jako wszystkich uczestników badania od jego początku.#Pominięto osoby, które włączono, ale nie ukończyły okresu interwencji.
+}

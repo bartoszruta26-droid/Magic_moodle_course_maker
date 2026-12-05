@@ -97,6 +97,18 @@ Analiza moderatorów z tych samych danych DiaMind [7] pytała, czy oszacowany ef
 
 **Ćwiczenie:** uczestnik dostaje fikcyjne streszczenie: „Podgrupa A odniosła korzyść, podgrupa B nie”. Ma poprosić o trzy dane: oszacowanie efektu z przedziałem ufności, wynik porównania efektów między podgrupami oraz liczby osób z dostępnymi pomiarami. Nie przypisuje cechy uczestnika do decyzji o leczeniu i zapisuje, czego nie da się ustalić ze streszczenia.
 
+### 2.6. Selen i przeciwciała: wskaźnik laboratoryjny to nie korzyść odczuwana przez pacjenta
+
+Duńskie, wieloośrodkowe badanie z randomizacją CATALYST [8] obejmowało 412 dorosłych z niedoczynnością tarczycy związaną z autoimmunizacją, leczonych lewotyroksyną. Badano dodanie selenu albo placebo do prowadzonego leczenia. Pierwszorzędowym punktem końcowym była jakość życia po dwunastu miesiącach mierzona kwestionariuszem ThyPRO-39. Okres interwencji ukończyły 332 osoby. Przy czytaniu publikacji nie zamieniaj liczby przydzielonych osób na liczbę osób, które ukończyły interwencję.
+
+| Twierdzenie | Co pokazuje badanie? | Czego nie pokazuje? |
+|---|---|---|
+| „Selen poprawił jakość życia ponad placebo”. | Po dwunastu miesiącach nie wykazano istotnej przewagi w złożonym wyniku ThyPRO-39. Poprawa w obu grupach nie świadczy o przewadze dodatku. | Nie orzekamy, że efekt w każdej osobie był identyczny albo że formalnie dowiedziono równoważności. |
+| „Niższe stężenie przeciwciał to wyleczenie”. | W grupie selenu stwierdzono niższe stężenie przeciwciał przeciw peroksydazie tarczycowej (TPOAb) po dwunastu miesiącach. Był to punkt wtórny. | Sam wynik TPOAb nie potwierdza uzyskania korzyści odczuwanej przez pacjenta ani nie stanowi podstawy do odstawienia leczenia. |
+| „Tak będzie u każdej osoby z dodatnim wynikiem TPOAb”. | Badanie dotyczyło określonych dorosłych leczonych z powodu niedoczynności. | Nie przenosimy wyniku automatycznie na osoby z samymi dodatnimi przeciwciałami, dzieci lub ciążę. |
+
+**Ćwiczenie:** [karta biomarkera i korzyści](materialy/8_8_karta_biomarkera_i_korzysci.csv). Porównaj twierdzenia BK1 i BK2. Każde poprawione zdanie powinno podać badany wynik, grupę porównawczą i ograniczenie. W BK3 zapisz obie liczby wraz z ich znaczeniem. To warsztat oceny dowodów, a nie zalecenie stosowania selenu lub zmiany leczenia.
+
 ## 3. Warsztat: informacja, nie etykieta
 
 Otwórz [kartę suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyniku.csv). Sceny SI1–SI4 są fikcyjne. W każdej wskaż jedno potwierdzone zdanie, jedną niewiadomą i jedno pytanie potrzebne do dalszej oceny. Nie próbuj nazwać choroby z pojedynczego wyniku. W SI3 oddziel obiektywną niewiedzę o preparacie od założenia, że osoba celowo pominęła informację. W SI4 rozdziel obserwowane samopoczucie od dowodu, że metoda spowodowała zmianę.
@@ -120,4 +132,6 @@ Otwórz [kartę suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyni
 
 7. Nyklíček I, van Son J, Pop VJ, Denollet J, Pouwer F. Does Mindfulness-Based Cognitive Therapy benefit all people with diabetes and comorbid emotional complaints equally? Moderators in the DiaMind trial. J Psychosom Res. 2016;91:40–47. [doi:10.1016/j.jpsychores.2016.10.009](https://doi.org/10.1016/j.jpsychores.2016.10.009).
 
-Dalsza rozbudowa: inny niż DiaMind przykład zastosowania standardu oceny efektów oraz ograniczeń dowodu. Niezależna recenzja kliniczna i import do Moodle nie zostały wykonane.
+8. Larsen CB, Winther KH, Cramon PK, Rasmussen ÅK, Feldt-Rasmussen U, Knudsen NJ, et al. Selenium supplementation and placebo are equally effective in improving quality of life in patients with hypothyroidism. Eur Thyroid J. 2024;13(1):e230175. [doi:10.1530/ETJ-23-0175](https://doi.org/10.1530/ETJ-23-0175).
+
+Dalsza rozbudowa: wywiad i ocena jakości klinicznie istotnego wyniku w lekcji 8.9. Niezależna recenzja kliniczna i import do Moodle nie zostały wykonane.
