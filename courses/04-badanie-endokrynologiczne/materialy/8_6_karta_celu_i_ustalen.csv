@@ -1,0 +1,5 @@
+id,zapis_fikcyjny,co_wiadomo,czego_nie_wiadomo,co_uzgodnic
+U1,"Osoba chce wychodzić do ogrodu","Znamy cel osoby","Nie znamy oceny samodzielności","Potrzebna informacja o warunkach i udokumentowanej ocenie"
+U2,"Czynność ukończono z pomocą","Wykonano czynność przy wsparciu","Nie wiadomo czy potrafi wykonać ją bez wsparcia","Doprecyzować odnotowany rodzaj i zakres pomocy"
+U3,"Omówiono opcje i poproszono o czas","Decyzja jest otwarta","Nie podano terminu powrotu do rozmowy","Sprawdzić czy ustalono jak i kiedy podjąć temat"
+U4,"W notatce widnieje sprawdzimy później","Zapisano zamiar dalszego sprawdzenia","Nie podano kontaktu ani terminu","Kto i kiedy powróci do osoby"

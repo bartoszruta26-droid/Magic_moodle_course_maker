@@ -15,3 +15,15 @@
 ~Zasadność samodzielnej zmiany planu.#Zakres ustala odpowiedzialny zespół.
 =Istnienie starszego planu i brak danych o aktualnej decyzji.#Zapisz datę i źródło, a pytanie skieruj do zespołu.
 }
+
+::ENDO_08_06_04::Co zapisać, gdy omówiono opcje, ale osoba nie zdecydowała jeszcze o żadnej z nich? {
+=Zapisać, że decyzja jest otwarta, oraz rzeczywiście uzgodniony następny kontakt, jeśli jest znany.#Rozmowa o opcji nie jest decyzją o jej wdrożeniu.
+~Zapisać zgodę na pierwszą opcję.#Kolejność omawiania nie oznacza wyboru.
+~Usunąć informację o potrzebie namysłu.#To istotne dla dalszej rozmowy.
+}
+
+::ENDO_08_06_05::Na czym polega różnica między zapisanym celem udziału w spotkaniu a oceną zdolności do konkretnej czynności? {
+~To ten sam wynik w dwóch formach.#Cel nie jest obserwacją.
+~Cel pozwala samodzielnie rozszerzyć zatwierdzony plan.#Nie zastępuje oceny ani uzgodnienia z zespołem.
+=Cel opisuje to, co jest ważne dla osoby, a ocena zależy od obserwacji w określonych warunkach.#Każde z tych zdań wnosi inną informację.
+}

@@ -1059,7 +1059,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Współpraca z dietetykiem klinicznym
 
 ### 8.6. Rehabilitacja i aktywność fizyczna w endokrynologii
-[Otwórz szkic 8.6](8_6_rehabilitacja_i_aktywnosc_fizyczna_w_endokrynologii.md) · [Karta tolerancji i granic (CSV)](materialy/8_6_karta_tolerancji_i_granic.csv) · [3 pytania GIFT](question-bank/8_6.gift)
+[Otwórz szkic 8.6](8_6_rehabilitacja_i_aktywnosc_fizyczna_w_endokrynologii.md) · [Karta tolerancji i granic (CSV)](materialy/8_6_karta_tolerancji_i_granic.csv) · [Arkusz ustaleń (CSV)](materialy/8_6_karta_celu_i_ustalen.csv) · [5 pytań GIFT](question-bank/8_6.gift)
 - Rola fizjoterapii w powikłaniach endokrynologicznych
 - Rehabilitacja po operacjach endokrynologicznych
 - Aktywność fizyczna w cukrzycy
