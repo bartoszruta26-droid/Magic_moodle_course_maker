@@ -55,6 +55,20 @@ Praktyczny schemat przekazania: **pomiar + jakość + wzorzec + ograniczenie**. 
 
 **Ćwiczenie z dokumentacji.** W [karcie jakości parametrów](materialy/4_1_karta_jakosci_parametrow.csv) znajdują się cztery opisy. Dla każdego wpisz: obserwację, ograniczenie osobno dla FEV₁ i FVC oraz jedno pytanie do pracowni. Przykład roboczego zapisu: „W próbach JP1 opisano kaszel w pierwszej sekundzie. FEV₁ z tych manewrów nie nadaje się do oceny. Nie odnotowano odrębnej oceny FVC”. Taki zapis opisuje jakość pomiaru, nie rozpoznanie choroby.
 
+### 4.1.B. Ta sama etykieta FRC nie oznacza tej samej metody
+
+**Cel:** rozpoznać, kiedy różnica w raportowanych objętościach płuc może wynikać z metody albo jakości, a nie tylko ze zmiany stanu osoby. FRC to czynnościowa pojemność zalegająca, czyli objętość gazu w płucach po spokojnym wydechu. Nie jest tym samym co TLC, czyli całkowita pojemność płuc, ani RV, czyli objętość zalegająca po maksymalnym wydechu.
+
+| Pozycja w raporcie | Co opisuje? | Granica wnioskowania |
+|---|---|---|
+| FRC z pletyzmografii całego ciała | Obejmuje również przedziały niewentylowane podczas badania [3] | Nadal zależy od jakości technicznej; nie jest bezwarunkowo najlepszym oszacowaniem w każdym raporcie |
+| FRC z rozcieńczenia lub wielooddechowego wypłukiwania gazu | Opisuje objętość dostępną dla zastosowanej metody gazowej [3] | Słabo komunikujące się przedziały mogą być niedoszacowane; nie zakładaj tej samej wartości co w pletyzmografii |
+| Objętość pęcherzykowa VA z pojedynczego oddechu w badaniu DLCO | To parametr wyznaczony podczas innego rodzaju pomiaru | Nie podstawiaj VA za TLC ani za FRC mierzoną metodą wielooddechową [3] |
+
+U niektórych osób z ograniczoną komunikacją części przestrzeni płucnej wynik FRC z pletyzmografii może być wyższy niż wynik metody gazowej. Taki kierunek różnicy jest możliwy, ale sam w sobie nie pozwala obliczyć rzeczywistej pułapki powietrznej ani nazwać rozpoznania z pojedynczej pary liczb. Przed porównaniem sprawdź nazwę parametru, metodę, warunki badania, jakość i jednostkę. Zaznacz, jeśli w którymś raporcie nie podano informacji potrzebnej do interpretacji.
+
+**Próba dokumentacji.** W [karcie porównania objętości](materialy/4_1_karta_porownania_objetosci.csv) wybierz jedno pytanie do pracowni dla każdego opisu. W OB1 obie wartości mają tę samą etykietę FRC, ale nie są wynikiem tej samej metody. W OB2 pierwsza liczba pochodzi z innego pomiaru i opisuje inny parametr. Nie wpisuj „spadek o …”, dopóki nie ustalisz, że zestawiasz ten sam parametr w porównywalnych warunkach.
+
 ## 5. Warsztat: od danych do zakresu odpowiedzi
 
 Użyj [karty doboru badania CSV](materialy/4_1_karta_doboru_badania.csv). Wszystkie sytuacje są fikcyjne. Najpierw zasłoń ostatnią kolumnę. Przy każdym przypadku zapisz oddzielnie: jakie pytanie postawiono, co faktycznie zmierzono i czego wynik nie wykazuje. W FC2 powiedz, czy podobieństwo prób wystarczy do oceny techniki. W FC4 przygotuj pytanie do pracowni zamiast samodzielnie rozstrzygać o kontynuowaniu próby.

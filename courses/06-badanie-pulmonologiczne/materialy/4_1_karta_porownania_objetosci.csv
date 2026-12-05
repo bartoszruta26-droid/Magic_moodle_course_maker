@@ -1,0 +1,5 @@
+id,zapis_raportu,porownanie,czego_nie_wnioskowac,pytanie_do_pracowni
+OB1,"FRC z pletyzmografii większa niż FRC z metody gazowej","Wspólny parametr i różna metoda","Że sama różnica stanowi rozpoznanie","Jak opisano metody i jakość obu pomiarów"
+OB2,"Porównano VA z sesji DLCO z TLC z innego raportu","Dwa odmienne parametry","Że jest to spadek TLC","Czy w obu sesjach oznaczono TLC porównywalną metodą"
+OB3,"FRC podana bez metody","Metoda nieznana","Że wyniki są z tej samej techniki","Jaka metoda i jaka ocena jakości towarzyszyły wynikowi"
+OB4,"FVC poniżej granicy normy bez pomiaru TLC","Brak parametru potrzebnego do potwierdzenia","Że zmierzono niską TLC","Czy wykonano odrębną ocenę objętości płuc"

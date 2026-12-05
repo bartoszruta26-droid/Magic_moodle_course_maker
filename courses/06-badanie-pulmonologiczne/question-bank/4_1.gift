@@ -27,3 +27,15 @@
 ~Dopisać, że kaszel był w pierwszej sekundzie.#Moment zdarzenia nie jest udokumentowany.
 ~Uznać FVC za prawidłowe, bo nie podano wady próby.#Brak oceny jakości nie jest wynikiem prawidłowym.
 }
+
+::PUL_04_01_06::Czy dwie wartości FRC uzyskane pletyzmograficznie i metodą gazową są automatycznie wymienne? {
+=Nie. Metody mogą obejmować różne przestrzenie gazowe i trzeba sprawdzić jakość oraz warunki.#Sama wspólna etykieta FRC nie wystarcza do pełnego porównania.
+~Tak, jeśli raport jest z tej samej pracowni.#Wspólny wydawca raportu nie usuwa różnicy metod.
+~Tak, jeśli obie wartości podano w litrach.#Wspólna jednostka nie jest dowodem równoważności metod.
+}
+
+::PUL_04_01_07::Czy objętość pęcherzykowa VA z testu DLCO może zastąpić pomiar TLC w tym ćwiczeniu? {
+~Tak, ponieważ obie wartości opisują tę samą wielkość.#Parametry pochodzą z odmiennych pomiarów.
+~Tak, gdy nie ma opisu jakości DLCO.#Brak oceny jakości tym bardziej nie uzasadnia zamiany.
+=Nie. Trzeba odnotować brak pomiaru TLC zamiast podstawiać VA.#Należy rozdzielić parametry, metody i ich ograniczenia.
+}
