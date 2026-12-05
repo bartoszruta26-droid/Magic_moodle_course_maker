@@ -51,3 +51,21 @@
 =Kryterium wykonano w tej scenie i w opisanych warunkach.#Można potwierdzić ten ślad bez rozszerzania wniosku na całą kwalifikację.
 ~Potwierdzono spełnienie każdego kryterium w każdym środowisku.#Jedna obserwacja nie obejmuje wszystkich warunków.
 }
+
+::NAT_01_20_10::W ćwiczeniu sprawdza się, czy uczestnik samodzielnie odróżnia fakt od braku w notatce. Tekst polecenia zamieniono na dostępny plik o identycznej treści. Co jeszcze trzeba potwierdzić? {
+~Że plik ma tę samą nazwę, bez sprawdzania procesu wykonania.#Nazwa pliku nie dowodzi dostępności ani zachowania kryterium.
+=Że uczestnik odczyta te same dane i nadal samodzielnie przygotuje zapis według tego samego kryterium.#Zmiana sposobu dostępu nie powinna dostarczać części rozwiązania.
+~Że wszyscy odczytują tekst w tym samym czasie.#Tempo nie należy w tej scenie do ocenianej umiejętności.
+}
+
+::NAT_01_20_11::Prowadzący miał pomóc odczytać polecenie, ale zasugerował, które fakty należy wpisać. Co można potwierdzić? {
+=Można opisać udzieloną pomoc, lecz rezultat nie jest samodzielnym wykonaniem wskazanej części zadania.#Podanie faktów wchodzi w zakres ocenianego efektu.
+~Potwierdzono samodzielną ocenę, ponieważ zadanie ukończono.#Samo ukończenie nie rozdziela wkładu uczestnika od podpowiedzi.
+~Osoba na pewno nie potrafi wykonać takiego zadania.#Warunki próby nie pozwalają wydać takiego wniosku.
+}
+
+::NAT_01_20_12::Oceniany efekt obejmuje sporządzenie notatki. Osoba tylko ustnie rozdzieliła fakty od braków. Jaki opis jest najrzetelniejszy? {
+~Forma wypowiedzi nigdy nie ma znaczenia, więc wykonano całe zadanie.#Tu elementem kryterium jest sporządzenie określonego zapisu.
+~Nie wykazano niczego istotnego.#Wypowiedź może być dowodem części umiejętności, choć nie potwierdza pełnego efektu.
+=Opisano rozróżnienie treści w wypowiedzi; nadal brakuje dowodu samodzielnego sporządzenia notatki.#Oddziel dostępny ślad od części kryterium, której nie oceniono.
+}
