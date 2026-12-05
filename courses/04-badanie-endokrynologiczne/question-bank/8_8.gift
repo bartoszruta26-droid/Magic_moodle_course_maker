@@ -51,3 +51,15 @@
 ~Jedna z trzydziestu i dowód, że u reszty nic się nie stało.#Nie oceniono wszystkich osób.
 ~Trzydzieści bez zdarzeń, ponieważ badanie nie było o bezpieczeństwie.#To zaprzecza podanej obserwacji.
 }
+
+::ENDO_08_08_Q10::Czy dwa artykuły DiaMind opisujące te same grupy po krótkim i dłuższym czasie są dwoma niezależnymi badaniami randomizowanymi? {
+=Nie. To dwa raporty dotyczące tego samego losowania.#Czas obserwacji nie zmienia tego, kto został przydzielony do grup.
+~Tak, jeśli artykuły mają różne identyfikatory DOI.#Różne DOI oznaczają różne publikacje, niekoniecznie różne badania.
+~Tak, jeśli później użyto dodatkowej skali.#Dodatkowy pomiar nie jest niezależną rekrutacją ani randomizacją.
+}
+
+::ENDO_08_08_Q11::W raporcie DiaMind jedna skala objawów depresyjnych wykazała różnicę, a druga nie spełniła progu po korekcie. Jak to zapisać? {
+=Przypisać wniosek osobno do HADS i POMS oraz podać znaczenie zastosowanej korekty.#Wynik konkretnej skali nie zastępuje odczytu drugiej i nie rozpoznaje depresji.
+~Napisać, że wszystkie skale potwierdziły poprawę.#To pomija różnicę między wynikami.
+~Odrzucić cały wynik obu skal jako dowód, że poprawy nie było.#Nieistotny wynik w jednej analizie nie unieważnia drugiej ani nie dowodzi braku efektu.
+}

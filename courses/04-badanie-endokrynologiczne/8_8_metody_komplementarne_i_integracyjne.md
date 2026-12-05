@@ -73,6 +73,18 @@ Nie zmieniaj dawki ani godzin przyjmowania leków w oparciu o kartę szkoleniow�
 
 **Ćwiczenie:** wypełnij [kartę raportowania szkód](materialy/8_8_karta_raportowania_szkod.csv). W każdej fikcyjnej scenie nazwij liczbę osób rzeczywiście objętych oceną (lub jej brak), sposób zbierania informacji i okres. W RS3 nie używaj liczby wszystkich przydzielonych osób jako mianownika dla przypadku, w którym dane zebrano tylko od części. Zdarzenie po interwencji nie oznacza jeszcze, że interwencja była jego przyczyną. Nie wykorzystuj karty do decyzji o przyjmowaniu lub odstawianiu preparatów.
 
+### 2.4. Czas obserwacji i druga publikacja z tego samego badania
+
+**Cel:** odróżnić utrzymanie zaobserwowanego efektu w określonym czasie od powtórzenia badania w nowej populacji. Publikacja uzupełniająca DiaMind [6] opisuje dalszą obserwację osób z tego samego losowania co publikacja pierwotna [4]. Nie dodawaj liczebności obu artykułów: 139 to liczba osób losowo przydzielonych w jednym badaniu, a nie liczba osób z kompletem pomiarów po sześciu miesiącach.
+
+| Pytanie do źródła | Co można powiedzieć na podstawie dalszej obserwacji? | Jaki wniosek wykracza poza dane? |
+|---|---|---|
+| Kiedy oceniano wynik? | Po sześciu miesiącach od interwencji w porównaniu grup nadal obserwowano różnicę w odczuwanym stresie na korzyść MBCT. | „Efekt jest trwały bez ograniczenia czasu” albo „każda osoba poprawiła wynik”. |
+| Czy oba kwestionariusze objawów depresyjnych dały ten sam wniosek? | W analizie HADS wykazano różnicę. Wynik w podskali depresji POMS nie spełnił progu istotności po zastosowanej korekcie Bonferroniego. Korekta uwzględnia to, że badacze wykonali wiele porównań. | „Wszystkie skale potwierdziły utrzymanie poprawy” albo „narzędzia są zamienne”. |
+| Czy dłuższa obserwacja wykazała poprawę metaboliczną? | W tym raporcie nie wykazano istotnej różnicy między grupami w HbA1c ani w obciążeniu związanym z cukrzycą. | „Wykazano równoważność” albo „program może zastąpić leczenie cukrzycy”. |
+
+**Ćwiczenie:** w [karcie okresu obserwacji](materialy/8_8_karta_okresu_obserwacji.csv) usuń po jednym nadmiernym uogólnieniu z każdej fikcyjnej notatki. W OO1 należy najpierw porównać opis rekrutacji i identyfikator badania, a w OO3 zapisać osobno wynik dla każdej skali. Na koniec opisz, czego nadal nie wiadomo o okresie po sześciu miesiącach.
+
 ## 3. Warsztat: informacja, nie etykieta
 
 Otwórz [kartę suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyniku.csv). Sceny SI1–SI4 są fikcyjne. W każdej wskaż jedno potwierdzone zdanie, jedną niewiadomą i jedno pytanie potrzebne do dalszej oceny. Nie próbuj nazwać choroby z pojedynczego wyniku. W SI3 oddziel obiektywną niewiedzę o preparacie od założenia, że osoba celowo pominęła informację. W SI4 rozdziel obserwowane samopoczucie od dowodu, że metoda spowodowała zmianę.
@@ -92,4 +104,6 @@ Otwórz [kartę suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyni
 
 5. Junqueira DR, Zorzela L, Golder S, et al. CONSORT Harms 2022 statement, explanation, and elaboration: updated guideline for the reporting of harms in randomised trials. BMJ. 2023;381:e073725. [doi:10.1136/bmj-2022-073725](https://doi.org/10.1136/bmj-2022-073725).
 
-Dalsza rozbudowa: przykład oceny przenoszalności wyników oraz okresu obserwacji. Niezależna recenzja kliniczna i import do Moodle nie zostały wykonane.
+6. van Son J, Nyklíček I, Pop VJ, Blonk MC, Erdtsieck RJ, Pouwer F. Mindfulness-based cognitive therapy for people with diabetes and emotional problems: long-term follow-up findings from the DiaMind randomized controlled trial. J Psychosom Res. 2014;77(1):81–84. [doi:10.1016/j.jpsychores.2014.03.013](https://doi.org/10.1016/j.jpsychores.2014.03.013).
+
+Dalsza rozbudowa: odrębny przykład oceny przenoszalności wyników do populacji spoza kryteriów włączenia. Niezależna recenzja kliniczna i import do Moodle nie zostały wykonane.
