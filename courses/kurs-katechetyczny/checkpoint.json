@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-05T16:34:25Z",
+  "lastUpdatedUtc": "2026-12-05T17:35:22Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "092f77747947bd622e9e0cb8d8bca2fa78ca5adc",
+  "verifiedContentHead": "00dc73ce93ec561eba3b97da4409d566af7a4d66",
   "run": {
     "mode": "NATIVE",
-    "autopilotVersion": "0.43.3-3",
+    "autopilotVersion": "0.43.3-6",
     "budgetMinutes": 32,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "8e4bf0d9398cb0d059efbfa26561e2a64d1ee7fe",
+    "baseline": "8e3b19cf2c93f340c66d9b0fe1c9a1a9f98b7b68",
     "baselineCi": "not re-run on baseline",
-    "mediaMetadataVerifiedNew": 0,
+    "mediaMetadataVerifiedNew": 1,
     "lessonMedia": {
       "2.2": 10,
       "2.3": 10,
@@ -21,7 +21,7 @@
       "2.5": 10,
       "2.6": 2,
       "2.7": 2,
-      "2.8": 1
+      "2.8": 2
     },
     "mediaPlayback": {
       "1038667317": "public Vimeo; first ~5.5 seconds progressed, English auto-caption track and timestamped transcript present; no full audio or syncing review; Spanish caption variant not counted",
@@ -31,7 +31,8 @@
       "2.6": "Vatican News xIV64KHQpuo and 3hNjfpskjOs: official metadata and parallel Press Office transcript, no playback, CC or reuse.",
       "pw0rPJ-mD2k": "UKGK publisher text and embedded ID, no playback, caption, independent provider metadata or reuse confirmation",
       "Z15T7FR9-UQ": "official UGCC page and embedded ID, no playback, CC, provider metadata or reuse confirmation",
-      "FIHxpLgbIH0": "Publisher title/channel and Vatican iframe ID; no playback, audio language, CC or reuse confirmation"
+      "FIHxpLgbIH0": "Publisher title/channel and Vatican iframe ID; no playback, audio language, CC or reuse confirmation",
+      "PR II/1999/1/237H": "JP2online publisher archive metadata confirmed, PL MP3 31:42; text record N/2/8/582 accepted for educational alternative, playback/captions/reuse not verified."
     },
     "giftValidatedNew": 0,
     "giftValidatedBankTotal": 20,
@@ -102,29 +103,30 @@
         "formationScenarios": 4
       },
       "2.8": {
-        "chars": 39596,
-        "beforeSources": 34619,
-        "tables": 15,
+        "chars": 41902,
+        "beforeSources": 36072,
+        "tables": 16,
         "mermaid": 3,
         "svg": 0,
         "gift": 20,
         "references": 18,
-        "cases": 48,
+        "cases": 52,
         "videos": 1,
-        "state": "draft; section 2.13 Redemptoris missio and 2026 DDF comparison, DM1–DM4 CSV, HTML and 20 GIFT unchanged"
+        "state": "draft; §2.10.1 Toruń 1999 compares two genres, four CSV scenarios, audio metadata and textual alternative only; recenzja, Moodle and playback pending",
+        "audio": 1
       }
     },
     "contentCi": "not run for this edit",
     "giftValidatedBankScope": "lesson 2.8 only in this run",
-    "startedAtUtc": "2026-12-05T16:33:15Z",
-    "deadlineAtUtc": "2026-12-05T17:05:15Z",
+    "startedAtUtc": "2026-12-05T17:33:18Z",
+    "deadlineAtUtc": "2026-12-05T18:05:18Z",
     "mediaMetadataLevel": "no new media in this run"
   },
   "next": [
     {
       "id": "KAT-02-08-DRAFT",
       "state": "READY",
-      "work": "§2.13 rozdziela dialog międzyreligijny, ekumeniczny i katechezę. Następne: niepowielone materiały od wydawcy oraz niezależna recenzja. Zachować bank 20 pytań."
+      "work": "§2.10.1 i metadane audio Toruń sprawdzone; tekstowa ścieżka dostępna. Następne: niepowielone zasoby, niezależna recenzja; bez ponownego zliczania audio. Zachować bank 20 pytań."
     },
     {
       "id": "KAT-02-07-DRAFT",
@@ -173,7 +175,7 @@
     }
   ],
   "commits": [
-    "092f77747947bd622e9e0cb8d8bca2fa78ca5adc"
+    "00dc73ce93ec561eba3b97da4409d566af7a4d66"
   ],
   "references": [
     "course.md",
@@ -191,8 +193,8 @@
     "courses/kurs-katechetyczny/assets/02_02_justyn_katechizm_emaus.svg": "6f464cb96b73804d72b188ec8215a9fd0d51245c",
     "courses/kurs-katechetyczny/assets/02_02_trzy_kroki_scenariusza.svg": "b93639d426cd3444f58f416481b033c6f3f7d5d3",
     "courses/kurs-katechetyczny/audit/01_08_01_10_audyt.md": "734c0975f1957988781d3c0cb48f5b82d67c1b89",
-    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "1ac40723a63dab39141a8682653bcaa4c3fa8093",
-    "courses/kurs-katechetyczny/course.md": "d0b535aa8513ebf05689f02664e9bda72e614f3b",
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "5859d922db36eca6a09a1dd295de7715d014835d",
+    "courses/kurs-katechetyczny/course.md": "d73c8f93ed3ff272b2fc6642b60bee11bdbdfea9",
     "courses/kurs-katechetyczny/01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md": "8a9be13611ba38940d234ad65d782bb5e776f833",
     "courses/kurs-katechetyczny/assets/01_12_test_zmiany_kontaktu.svg": "2e597998969792af5e62a003134b24995f440c74",
     "courses/kurs-katechetyczny/assets/02_02_karta_porownania_kanonu.csv": "f1b1f9e0ddb28f8f61fc26334be610016f0e13f0",
@@ -242,7 +244,7 @@
     "courses/kurs-katechetyczny/assets/02_07_mapowanie_inicjacji.svg": "1d4a71e70822d5b34e0d60d853f3619504bf0f7e",
     "courses/kurs-katechetyczny/assets/02_07_karta_dialogu_o_inicjacji.csv": "d84586d9b8e9b2da0d703ed9126b547e0acb74b0",
     "courses/kurs-katechetyczny/assets/02_07_karta_odpowiedzialnosci_katechetycznej.csv": "90a24c4422d115fa992778494f0aec294f122211",
-    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "8cdddc18545dfc4d2fd57b4b85955248b4369edb",
+    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "15f39379784425d374e8a73042a5be9dfb14af74",
     "courses/kurs-katechetyczny/assets/02_08_karta_odczytu_dokumentu.csv": "7189e8233477c2fc15228ec0f65a847e7a268664",
     "courses/kurs-katechetyczny/question-bank/02_08.gift": "37d4eb37f4a140e77cde67077a1c30ad99e747c8",
     "courses/kurs-katechetyczny/assets/02_08_karta_niedzieli.csv": "de957c0eb5c195704f8e0c204cd08b8d1a485ec4",
@@ -255,8 +257,9 @@
     "courses/kurs-katechetyczny/assets/02_08_karta_wiary_i_rozumu.csv": "78fc342f6009643eb48821851684d98a49ecdc0a",
     "courses/kurs-katechetyczny/assets/02_08_karta_odczytu_dziela.csv": "f12add4a05ada12d2721e6de30c69a099e8655fc",
     "courses/kurs-katechetyczny/assets/02_08_karta_osadu_sumienia.csv": "f43ec463a168151ce70d6d9f66d293d2614bdb81",
-    "courses/kurs-katechetyczny/assets/02_08_karta_dialogu_miedzyreligijnego.csv": "e7a1a1e2a6ae0cfa86816e62107ddd1713e2b3a5"
+    "courses/kurs-katechetyczny/assets/02_08_karta_dialogu_miedzyreligijnego.csv": "e7a1a1e2a6ae0cfa86816e62107ddd1713e2b3a5",
+    "courses/kurs-katechetyczny/assets/02_08_karta_torun_1999.csv": "38524fc645894eb86dda750b006649245225ea7f"
   },
-  "operationKey": "KAT-02-08-DIALOGUE-20261205T1630Z",
+  "operationKey": "KAT-02-08-TORUN-20261205T1730Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
