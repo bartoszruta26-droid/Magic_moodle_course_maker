@@ -39,3 +39,15 @@
 ~Zapisać tylko wypowiedź bliskiego jako relację pacjenta.#Zmienia to pochodzenie informacji.
 ~Wpisać średnią ocenę bez komentarza.#Taki zapis ukrywa różnicę.
 }
+
+::ENDO_08_07_08::Co potwierdza krótkie odtworzenie uzgodnionego kroku własnymi słowami? {
+~Samodzielne wykonanie czynności w domu.#Tego jeszcze nie zaobserwowano.
+=Zrozumienie sprawdzanego kroku w tej rozmowie.#Zakres ustalenia odpowiada zakresowi sprawdzenia.
+~Poprawę wyniku metabolicznego.#Do tego potrzebny jest odrębny pomiar.
+}
+
+::ENDO_08_07_09::Jak odnotować czynność wykonaną po podpowiedzi? {
+=Zapisać wykonanie i rodzaj pomocy, bez wniosku o pełnej samodzielności.#Wsparcie jest częścią warunków próby.
+~Zapisać całkowitą samodzielność, bo wynik zadania był poprawny.#Nie odnotowano wykonania bez pomocy.
+~Pominąć próbę, bo podpowiedź nie ma znaczenia w zapisie.#Jej rola pomaga ocenić warunki wykonania.
+}

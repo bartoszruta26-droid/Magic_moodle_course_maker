@@ -1072,7 +1072,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 
 ### 8.7. Psychoterapia i wsparcie psychologiczne
 
-[Otwórz szkic 8.7](8_7_psychoterapia_i_wsparcie_psychologiczne.md) · [Karta wsparcia (CSV)](materialy/8_7_karta_wsparcia_psychologicznego.csv) · [Karta wyników interwencji (CSV)](materialy/8_7_karta_wynikow_interwencji.csv) · [Karta udziału bliskich (CSV)](materialy/8_7_karta_udzialu_bliskich.csv) · [7 pytań GIFT](question-bank/8_7.gift)
+[Otwórz szkic 8.7](8_7_psychoterapia_i_wsparcie_psychologiczne.md) · [Karta wsparcia (CSV)](materialy/8_7_karta_wsparcia_psychologicznego.csv) · [Karta wyników interwencji (CSV)](materialy/8_7_karta_wynikow_interwencji.csv) · [Karta udziału bliskich (CSV)](materialy/8_7_karta_udzialu_bliskich.csv) · [Karta sprawdzenia zrozumienia (CSV)](materialy/8_7_karta_sprawdzenia_zrozumienia.csv) · [9 pytań GIFT](question-bank/8_7.gift)
 
 - Wsparcie pacjentów z chorobami przewlekłymi
 - Adaptacja do diagnozy i leczenia
