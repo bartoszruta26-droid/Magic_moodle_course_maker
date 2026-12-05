@@ -1,0 +1,5 @@
+id,co,zrodlo,chwila,ograniczenie,nastepny_krok_w_cwiczeniu
+K1,obrzęk obu kostek,starszy wpis,przed bieżącą sceną,brak ponownej oceny,oddziel dawną obserwację od aktualnej
+K2,ograniczona ocena żył szyjnych,opis badania,chwila badania z karty,nie ustalono pozycji ani wyniku,nie dopisuj prawidłowego wyniku
+K3,chłodna kończyna,opis obserwatora,obserwacja w zimnym pomieszczeniu,nie podano innych danych o perfuzji,zachowaj warunki odczytu
+K4,narastająca duszność i zmiana zabarwienia,aktualna obserwacja w symulacji,nowe pogorszenie,przyczyna nieustalona,przerwij ćwiczenie i zgłoś zmianę
