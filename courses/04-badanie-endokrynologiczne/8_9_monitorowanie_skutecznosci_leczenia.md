@@ -93,10 +93,23 @@ W dokumentacji monitorowania rozdziel wynik liczbowy, czas pobrania próbki, met
 
 W [karcie porównywalności oznaczeń (CSV)](materialy/8_9_karta_porownywalnosci_oznaczen.csv) albo na kartce zapisz osobno: pomiar, czas, informację o metodzie, udokumentowaną okoliczność i pytanie do laboratorium lub prowadzącego. Nie zalecaj zmiany leku, suplementu ani terminu badania na podstawie tego materiału. Zasady przygotowania i decyzje ustala właściwy zespół zgodnie z używaną metodą.
 
+## 8. HbA1c po zmianie warunków biologicznych: nie orzekaj z samego trendu
+
+W §5 rozróżniono okna czasowe wyników HbA1c i GMI. Tu sprawdzamy osobną rzecz: czy okoliczność zmieniająca obrót krwinek czerwonych ogranicza wnioskowanie z HbA1c o wcześniejszej glikemii. ADA [2, część „Glycemic Assessment”] wskazuje m.in. niedokrwistość hemolityczną, niedawną transfuzję oraz leki stymulujące erytropoezę jako okoliczności mogące wpłynąć na dokładność HbA1c. W zadaniu nie wyznaczamy kierunku ani wielkości zmiany z samej informacji o zdarzeniu. Standard ADA jest opracowaniem amerykańskim; dobór miary i decyzje terapeutyczne należą do właściwego zespołu.
+
+| Scena fikcyjna | Co zapisać osobno | Jakiego wniosku unikać |
+| --- | --- | --- |
+| HA1. HbA1c spadła, a przed pobraniem odnotowano transfuzję. | Datę pobrania, zdarzenie i osobny zapis dostępnych pomiarów glukozy. | Nie przypisuj całej różnicy poprawie leczenia. |
+| HA2. HbA1c i raport CGM są rozbieżne; w dokumentacji odnotowano hemolizę. | Informację o hemolizie, zakres raportu z czujnika i jego braki. | Nie odrzucaj automatycznie CGM ani nie uznawaj go za kompletny. |
+| HA3. W dokumentacji jest opis leczenia stymulującego erytropoezę, ale brak daty rozpoczęcia. | Status „data nieustalona” i pytanie o relację do pobrania. | Nie dopisuj z pamięci daty ani kierunku zmiany. |
+| HA4. Są dwie wartości HbA1c, lecz brak informacji z okresu między pobraniami. | Daty, wyniki i brak kontekstu. | Nie dopisuj, że wystąpiła niedokrwistość; to nie wynika z różnicy. |
+
+W [karcie kontekstu HbA1c (CSV)](materialy/8_9_karta_kontekstu_a1c.csv) rozdziel wynik, udokumentowaną okoliczność, niezależne dane oraz wniosek, którego jeszcze nie można postawić. Bez pliku zapisz te cztery pola na kartce. W HA1 można rzetelnie odnotować zmianę HbA1c i transfuzję, lecz nie wolno utożsamić tego ze zweryfikowaną poprawą glikemii. Materiał nie służy wyznaczaniu terminów pobrań, rozpoznawaniu niedokrwistości ani zmianie leczenia.
+
 ## Bibliografia
 
 1. National Institute for Health and Care Excellence. Thyroid disease: assessment and management. NG145 [Internet]. [Zalecenia, §1.4](https://www.nice.org.uk/guidance/ng145/chapter/Recommendations#follow-up-and-monitoring-of-primary-hypothyroidism), sprawdzono 5 gru 2026.
-2. American Diabetes Association Professional Practice Committee for Diabetes. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S132–S149. [doi:10.2337/dc26-s006](https://doi.org/10.2337/dc26-s006), część dotycząca odczytu CGM oraz tab. 6.2, sprawdzono 5 gru 2026.
+2. American Diabetes Association Professional Practice Committee for Diabetes. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S132–S149. [doi:10.2337/dc26-s006](https://doi.org/10.2337/dc26-s006), część dotycząca oceny glikemii, ograniczeń HbA1c, odczytu CGM i tab. 6.2; sprawdzono 6 gru 2026.
 
 3. Khan AA, Bilezikian JP, Brandi ML, et al. Evaluation and Management of Hypoparathyroidism Summary Statement and Guidelines from the Second International Workshop. J Bone Miner Res. 2022;37(12):2568–2585. [Pełny tekst](https://academic.oup.com/jbmr/article/37/12/2568/7500085), sprawdzono 5 gru 2026.
 4. European Society of Endocrinology. Revised European Society of Endocrinology Clinical Practice Guideline: Treatment of Chronic Hypoparathyroidism in Adults. Eur J Endocrinol. 2025;193(5):G83–G112. [doi:10.1093/ejendo/lvaf222](https://doi.org/10.1093/ejendo/lvaf222), sprawdzono 5 gru 2026.

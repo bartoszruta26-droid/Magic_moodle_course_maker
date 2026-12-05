@@ -1,0 +1,5 @@
+id,wynik,udokumentowana_okolicznosc,granica_wniosku
+HA1,Spadek HbA1c,Transfuzja przed pobraniem,Nie przypisuj całej różnicy poprawie leczenia
+HA2,Rozbieżność HbA1c i CGM,Hemoliza; sprawdź okres i kompletność CGM,Nie wybieraj automatycznie jednego wyniku
+HA3,HbA1c po możliwej zmianie kontekstu,Erytropoeza stymulowana; data rozpoczęcia nieustalona,Nie dopisuj kierunku zmiany
+HA4,Dwa wyniki HbA1c,Brak danych z okresu między pomiarami,Nie rozpoznawaj niedokrwistości z różnicy
