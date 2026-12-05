@@ -90,6 +90,8 @@ W NG145, zalecenie 1.7.1, NICE wskazuje TSH oraz wolne hormony FT4 i FT3 jako el
 **Zadanie:** uzupełnij [kartę kontroli w CSV](materialy/8_4_karta_kontroli_po_radiojodzie.csv) albo przygotuj cztery krótkie notatki. Każda ma zawierać tylko fakt ze źródłem, brak lub ograniczenie i otwarte pytanie dla osoby uprawnionej do dalszej oceny. Za błąd uznaj wpis „wynik prawidłowy”, jeżeli oznaczenia nie widzisz, oraz wpis „kontrolę przejęto”, jeśli nie ma potwierdzenia. W ćwiczeniu nie zapisuj danych pacjentów, nie podawaj dawek ani zaleceń proceduralnych.
 
 
+**Samokontrola:** [Bank 8.4](question-bank/8_4.gift) zawiera siedem pytań. Dwa ostatnie dotyczą odczytu brakujących oznaczeń i przekazywania wyników z różnych laboratoriów.
+
 ## 5. Źródła i materiały
 
 1. Ringel MD, Sosa JA, Baloch Z, et al. [2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer](https://pubmed.ncbi.nlm.nih.gov/40844370/). Thyroid. 2025;35(8):841–985. doi:10.1177/10507256251363120. Wytyczne ATA (USA), rozdziały o pooperacyjnym radiojodzie i odrębnych celach leczenia; odczyt 5 XII 2026.

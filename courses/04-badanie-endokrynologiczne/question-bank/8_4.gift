@@ -27,3 +27,15 @@
 ~Brak potrzeby kontroli.#Brak zapisu nie dowodzi, że kontroli nie zaplanowano.
 ~Termin odtworzony z wcześniejszego przypadku onkologicznego.#Inny przypadek nie określa dalszego postępowania.
 }
+
+::ENDO_08_04_06::Po leczeniu nadczynności radiojodem widzisz raport z TSH, lecz w przekazanym zbiorze brak FT4 i FT3. Jaki wpis jest rzetelny? {
+~FT4 i FT3 na pewno mieszczą się w zakresie referencyjnym.#Z wartości TSH nie można odtworzyć wyników, których nie widzisz.
+=TSH jest dostępne, a status oznaczeń FT4 i FT3 nie jest potwierdzony w przekazanym zbiorze.#Oddziel dostępność danych od ich interpretacji i od decyzji o zleceniu.
+~FT4 i FT3 z pewnością nie oznaczono.#Brak wyniku w przekazanym zbiorze nie dowodzi braku oznaczenia.
+}
+
+::ENDO_08_04_07::Dwa wyniki po radiojodzie pochodzą z różnych laboratoriów i mają różne zakresy referencyjne. Jak je przekazać? {
+~Podać tylko daty publikacji raportów bez oznaczeń i zakresów.#Do uporządkowania serii potrzebna jest data pobrania oraz kontekst każdego raportu.
+~Wpisać trwałą niedoczynność na podstawie pojedynczego odczytu.#Nie rozstrzyga o trwałości ani o przyczynie zmiany.
+=Zachować daty pobrania, jednostki i zakresy dla obu raportów, a interpretację pozostawić uprawnionemu zespołowi.#Takie przekazanie zachowuje kontekst i nie zastępuje niezależnej oceny.
+}
