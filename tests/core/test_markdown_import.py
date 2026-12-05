@@ -578,3 +578,18 @@ def test_import_rejects_duplicate_topics_with_mixed_markdown_extensions(tmp_path
     with pytest.raises(MarkdownImportError, match=r"Więcej niż jeden plik źródłowy dla tematu 1\.1"):
         import_markdown_course(source, output)
     assert not output.exists()
+
+def test_book_chapter_label_uses_visible_text_but_keeps_lesson_bytes(tmp_path):
+    from magic_moodle.course_export import course_manifest
+
+    source = _source_tree(tmp_path)
+    lesson = "Wprowadzenie.\r\n\r\n## **Słuchanie** &amp; pauza\r\nTekst.\r\n\r\n## \\*Zapis\\*\r\nTekst drugi.\r\n"
+    (source.parent / "1_1_anatomia.md").write_bytes(lesson.encode("utf-8"))
+    target = tmp_path / "readable-chapters"
+    import_markdown_course(source, target, title="Demo", short_name="DEMO")
+    activity = load_course(target).sections[0].activities[0]
+    chapters = activity.resource["chapters"]
+    assert [chapter["title"] for chapter in chapters[1:]] == ["Słuchanie & pauza", "*Zapis*"]
+    assert "".join(activity.content[x["content_file"]] for x in chapters) == lesson
+    exported = course_manifest(load_course(target))["sections"][0]["activities"][0]
+    assert [x["title"] for x in exported["resource"]["chapters"][1:]] == ["Słuchanie & pauza", "*Zapis*"]

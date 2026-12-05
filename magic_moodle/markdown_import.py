@@ -61,7 +61,7 @@ def _source_lines(text: str) -> list[str]:
 
 
 def _top_level_headings(
-    markdown_text: str, *, outline: bool = False,
+    markdown_text: str,
 ) -> Iterator[tuple[int, str, str]]:
     """Yield source line, semantic tag and title for top-level headings."""
     # Ignore a UTF-8 signature for syntax only; source slices keep original bytes.
@@ -74,19 +74,19 @@ def _top_level_headings(
         ):
             inline = tokens[index + 1]
             title = inline.content
-            if outline:
-                # Use visible text for entities, escapes and presentation-only
-                # emphasis. Mixed markup (e.g. a code example) stays literal.
-                children = inline.children or ()
-                emphasis = {"em_open", "em_close", "strong_open", "strong_close"}
-                if children and all(
-                    child.type in emphasis or child.type in {"text", "softbreak"}
-                    for child in children
-                ):
-                    title = "".join(
-                        "\n" if child.type == "softbreak" else child.content
-                        for child in children if child.type not in emphasis
-                    )
+            # Outline IDs and book labels both use visible text for purely
+            # presentational syntax. Mixed markup remains literal, including
+            # example numbers written as inline code.
+            children = inline.children or ()
+            emphasis = {"em_open", "em_close", "strong_open", "strong_close"}
+            if children and all(
+                child.type in emphasis or child.type in {"text", "softbreak"}
+                for child in children
+            ):
+                title = "".join(
+                    "\n" if child.type == "softbreak" else child.content
+                    for child in children if child.type not in emphasis
+                )
             title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", title)
             yield token.map[0], token.tag, title
 
@@ -103,7 +103,7 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
     current_module: dict | None = None
     seen_module_numbers: set[int] = set()
 
-    for index, tag, title in _top_level_headings(outline, outline=True):
+    for index, tag, title in _top_level_headings(outline):
         module_match = MODULE_RE.match(title) if tag == "h2" else None
         if module_match:
             number = int(module_match.group(1))
