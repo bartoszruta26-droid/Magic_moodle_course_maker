@@ -140,6 +140,19 @@ Zacznij od zdania: „Czy to badanie ma wskazać budowę, funkcję, przemijając
 
 **Elektrodiagnostyka:** materiał AANEM i broszura NINDS pomagają odróżnić badania przewodnictwa nerwowego (NCS) od elektromiografii, w tym igłowej EMG.⁹ ¹⁰ W opisach klinicznych pełne badanie może łączyć metody; odpowiedź zależy od warunków, czasu i zakresu celowo wybranego przez specjalistę. Uczestnik potrafi sformułować pytanie „nerw strzałkowy wspólny czy obraz wykraczający poza ten nerw?”, nie określa miejsc wkłucia, ustawień ani samodzielnego przygotowania. Jeżeli źródło opisuje typowe doświadczenie z USA, informacje o przygotowaniu i wykonaniu u danego pacjenta pochodzą od jego pracowni.
 
+### 16.11.8.1. Rutynowe EEG: wynik zarejestrowano, ale nie rozstrzyga całej sprawy
+
+**Cel ćwiczenia:** oddzielić to, co opisano w określonym zapisie elektroencefalograficznym (EEG), od odpowiedzi na pytanie o wcześniejsze zdarzenie. NICE NG217, zalecenia 1.2.5–1.2.6, wskazuje miejsce rutynowego EEG jako badania, które może wspierać rozpoznanie w odpowiednim kontekście. Prawidłowego wyniku rutynowego EEG nie używa się do wykluczenia padaczki.¹⁹ To standard z Anglii, pomocny w czytaniu wyniku, nie polska ścieżka organizacyjna ani instrukcja rozpoznawania, zlecania czy wykonywania badania.
+
+| Fragment fikcyjnych danych | Co można zapisać | Czego nie dopisywać |
+|---|---|---|
+| Pracownia wykonała rutynowe EEG między zdarzeniami i nie opisała zmian padaczkopodobnych | W opisanym zapisie nie stwierdzono takich zmian; o wcześniejszym zdarzeniu wiadomo tyle, ile podają odrębne źródła | „Padaczka wykluczona” |
+| Pracownia zaznaczyła, że artefakty ograniczają ocenę | Zapis ma opisane ograniczenie; nie ma podstaw, aby przepisać go jako normalny bez zastrzeżeń | „Wynik prawidłowy”, gdy raport tego nie stwierdza |
+| W systemie zapisano termin, ale brak raportu | Badanie zaplanowano; wyniku jeszcze nie odczytano | „Brak zmian”, bez dostępnego opisu |
+| W dokumencie zapisano nieprawidłowości, lecz nie zarejestrowano opisywanego przez świadka epizodu | Ustal datę, rodzaj zapisu i kontekst zdarzenia; zachowaj źródła oddzielnie | „Zarejestrowano ten epizod” albo rozpoznanie wyłącznie na podstawie skrótu wyniku |
+
+**Ćwiczenie:** [karta granic raportu EEG](materialy/16_11_karta_granic_raportu_eeg.csv). W każdej scenie zapisz osobno: *co wiadomo o zdarzeniu*, *co opisano w badaniu* i *jakie pytanie pozostaje dla zespołu*. Nie podejmuj decyzji o leczeniu i nie odkładaj pilnej pomocy w scenie z objawami alarmowymi z powodu wcześniejszego wyniku.
+
 ## 16.11.9. Alarmy: dlaczego tych przypadków się nie „dokańcza”
 
 Rozpoznawanie sygnału alarmowego nie jest stawianiem rozpoznania. Nie trzeba dowieść, że osłabienie jest udarem, że jest to zespół ogona końskiego albo że szybko postępujący niedowład ma konkretną przyczynę, aby uruchomić odpowiednią pilną ocenę. Polski portal Pacjent.gov.pl opisuje przykłady nagłego zagrożenia i właściwe numery alarmowe.¹ ¹¹ Ustal w pierwszej kolejności, gdzie jesteś i kto odpowiada za uruchomienie pomocy. W placówce działaj według ścieżki miejscowej, a dokumentowanie nie powinno opóźniać pomocy.
@@ -333,3 +346,5 @@ Sprawdzenie odnośników i metadanych: **4 grudnia 2026 r.** Filmy wybrano ze wz
 
 17. Medical Research Council. Aids to the Examination of the Peripheral Nervous System. Memorandum No. 45 [Internet]. [Oryginalny opis skali, s. 7 PDF](https://www.ukri.org/wp-content/uploads/2021/12/MRC-011221-AidsToTheExaminationOfThePeripheralNervousSystem.pdf#page=7); [UKRI: licencja i atrybucja](https://www.ukri.org/councils/mrc/facilities-and-resources/find-an-mrc-facility-or-resource/mrc-muscle-scale/) [dostęp 4 grudnia 2026]. Materiał brytyjski, po angielsku. Used with the permission of the Medical Research Council, Open Government Licence 3.0. Zastosowano polską parafrazę dydaktyczną wybranych stopni, nie odtworzono arkusza ani ilustracji.
 18. National Institute of Neurological Disorders and Stroke. [Manual muscle testing muscle score, C10974](https://cde.nlm.nih.gov/deView?tinyId=MzG1y_4V0jk) [Internet]. NIH Common Data Elements [dostęp 4 grudnia 2026]. Słownik badawczy USA, EN; pokazuje odrębne podstopnie rozszerzonego zapisu, nie jest polskim protokołem klinicznym.
+
+19. National Institute for Health and Care Excellence. Epilepsies in children, young people and adults. NG217, 1.2.5–1.2.6 [Internet]. London: NICE. [Diagnosis and assessment of epilepsy](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy) [dostęp 5 grudnia 2026].

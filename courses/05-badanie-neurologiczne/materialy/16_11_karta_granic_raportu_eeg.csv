@@ -1,0 +1,5 @@
+"id","scena_fikcyjna","co_odnotowac","czego_nie_wiadomo"
+"EE1","W opisie rutynowego EEG nie wskazano zmian padaczkopodobnych.","Wniosek z konkretnego zapisu.","Zapis nie rozstrzyga, czym było wcześniejsze zdarzenie."
+"EE2","Pracownia opisała wpływ artefaktów.","Ograniczoną ocenę.","Nie ma podstaw do wpisania niezastrzeżonego wyniku prawidłowego."
+"EE3","W dokumentacji jest termin, nie ma raportu.","Badanie zaplanowane, raport niedostępny.","Nie znamy wyniku ani nie potwierdzamy wykonania."
+"EE4","Wynik nieprawidłowy; raport nie opisuje uchwycenia zdarzenia.","Wynik oraz informację od świadka w oddzielnych polach.","Związek znaleziska z konkretnym epizodem wymaga oceny."

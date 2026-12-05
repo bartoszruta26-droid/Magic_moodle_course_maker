@@ -113,3 +113,9 @@
 ~Podać procentowy przyrost siły#Skala porządkowa nie jest pomiarem procentowym.
 ~Rozpoznać zmianę lokalizacji uszkodzenia#Liczby bez warunków tego nie rozstrzygają.
 }
+
+::NEURO_16_11_20::Raport rutynowego EEG między zdarzeniami nie opisuje zmian padaczkopodobnych. Co można wnioskować w tej fikcyjnej sytuacji? {
+=Nie wykazano tych zmian w opisanym zapisie; nie używamy tego wyniku do wykluczenia padaczki.#Zakres zapisu nie zastępuje historii zdarzenia ani oceny specjalisty.
+~Wynik wyklucza padaczkę, jeśli zapis oceniono jako prawidłowy.#Prawidłowy zapis rutynowy nie wyklucza padaczki.
+~Raport dowodzi, że uchwycono opisywany przez świadka epizod.#Do tego potrzebny jest odrębny dowód zarejestrowania epizodu.
+}

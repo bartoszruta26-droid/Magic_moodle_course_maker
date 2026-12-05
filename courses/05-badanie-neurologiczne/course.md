@@ -1314,7 +1314,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.11. Interpretacja wyników i przypadki kliniczne
 
-- [Lekcja 16.11: wersja robocza do recenzji klinicznej](16_11_interpretacja_wynikow_i_przypadki_kliniczne.md) · 19 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta ćwiczeń CSV](materialy/16_11_dane_i_wnioski.csv) · [Karta oceny siły M1–M4 (CSV)](materialy/16_11_karta_porownania_sily.csv)
+- [Lekcja 16.11: wersja robocza do recenzji klinicznej](16_11_interpretacja_wynikow_i_przypadki_kliniczne.md) · 20 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta granic raportu EEG (CSV)](materialy/16_11_karta_granic_raportu_eeg.csv) · [Karta ćwiczeń CSV](materialy/16_11_dane_i_wnioski.csv) · [Karta oceny siły M1–M4 (CSV)](materialy/16_11_karta_porownania_sily.csv)
 - Zakres roboczy: 45 448 znaków, 14 numerowanych sekcji, 7 przypadków, 1 Mermaid, 1 SVG i 5 materiałów od sprawdzonych wydawców. Dwa nagrania: potwierdzone metadane bez odtwarzania i napisów. Moodle i niezależna recenzja kliniczna otwarte.
 - Łączenie danych z wywiadu i badania
 - Lokalizacja uszkodzenia
