@@ -1,0 +1,5 @@
+id,kontekst,kiedy_wybrano_porownanie,przykladowy_wniosek,kontrola
+PS1,Poradnia i oddział; miara i definicje grup w protokole,Przed analizą wyników,Analiza zgodna z udokumentowanym planem,Sprawdź liczebności i niepewność porównania
+PS2,Wybrano grupę o największej różnicy,Po obejrzeniu wyników,Analiza eksploracyjna,Sprawdź ile porównań rozważano i jak będzie weryfikowana hipoteza
+PS3,Porównanie podano bez protokołu,Brak danych,Nie można ustalić momentu wyboru,Sprawdź datę i wersję dostępnego planu
+PS4,Dwa ośrodki z różnymi sposobami oceny odniesienia,Przed analizą według planu,Plan nie usuwa ograniczenia porównywalności,Porównaj definicje i przebieg oceny odniesienia

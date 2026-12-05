@@ -69,3 +69,15 @@
 =Odstępy w obu grupach i ewentualne zmiany pomiędzy ocenami.#Różne ścieżki mogą ograniczać interpretację zgodności.
 ~Który wynik jest z definicji prawdziwy.#Kolejność sama nie potwierdza prawdziwości wyniku.
 }
+
+::NEU_ZG_13::Autorzy wybrali analizę podgrupy po zobaczeniu największej różnicy. Jak ją opisać? {
+~Jako zaplanowaną z góry, bo wybrany próg się nie zmienił.#Próg wyniku i wybór porównania to różne decyzje.
+=Jako eksploracyjną, potencjalnie tworzącą hipotezę do sprawdzenia.#Wybór zależał od obserwowanych danych.
+~Jako bezwartościową z definicji.#Ujawniona analiza eksploracyjna może mieć wartość do formułowania hipotez.
+}
+
+::NEU_ZG_14::Co można stwierdzić, gdy opis porównania nie zawiera informacji o dacie wyboru podgrup? {
+=Moment wyboru nie jest potwierdzony.#Nie należy przeklasyfikować analizy bez opisu planu lub chronologii.
+~Porównanie jest na pewno eksploracyjne.#Sam brak danych nie dowodzi chronologii.
+~Porównanie na pewno było w pierwotnym planie, bo znalazło się w wynikach.#Miejsce w publikacji nie ujawnia daty decyzji.
+}

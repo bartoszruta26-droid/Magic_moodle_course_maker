@@ -167,6 +167,25 @@ Nawet jeśli oba wyniki są dostępne, mogą dotyczyć stanu osoby w odmiennych 
 
 Uzupełnij [kartę odstępu (CSV)](materialy/zalacznik-g-odstep-miedzy-ocenami.csv). Zapisz osobno czas testu, czas standardu, znane zdarzenia pomiędzy nimi oraz brak. Nie wskazuj uniwersalnego dopuszczalnego odstępu i nie wykorzystuj scenariuszy do ustalania kolejności badań w opiece nad pacjentem.
 
+### G.3.10. Czy różnicę między grupami zaplanowano zbadać wcześniej?
+
+**Cel.** Uczestnik odróżnia analizę zmienności trafności zaplanowaną przed obejrzeniem wyników od analizy wybranej po ich poznaniu. Potrafi też wskazać trzecią odpowiedź: nie da się ustalić kolejności.
+
+Punkt 17 STARD 2015 dotyczy sposobu zgłaszania analiz zmienności trafności diagnostycznej, jeśli je wykonano. Zaleca rozróżnić analizy ustalone z góry i eksploracyjne [19]. Raport nie musi wymyślać podgrup tylko po to, aby wypełnić punkt listy. G.3.6 dotyczy tego, kiedy wybrano próg dodatniego wyniku. Tutaj próg może być taki sam dla wszystkich: pytamy o to, **kiedy i jak postanowiono porównać działanie testu**, np. w poradni planowej i na oddziale.
+
+| Co opisano w fikcyjnym raporcie | Co można powiedzieć | Co sprawdzić przed szerszym wnioskiem |
+|---|---|---|
+| Protokół sprzed analizy wymienia dwa miejsca badania, sposób przypisania oraz czułość jako miarę | Porównanie odpowiada udokumentowanemu planowi, o ile nie zmieniono jego definicji | Liczbę osób z rozpoznaniem według odniesienia w każdym miejscu i niepewność oszacowań |
+| Dopiero po obejrzeniu wyników wybrano grupę z największą obserwowaną różnicą | Ustalenie jest eksploracyjne; może prowadzić do kolejnej hipotezy | Ile porównań rozważano i czy wynik da się zweryfikować na nowych danych |
+| Publikacja podaje porównanie bez daty decyzji i bez dostępnego planu | Momentu wyboru nie ustalono | Kiedy powstała definicja grup oraz które odstępstwa autorzy wskazali w raporcie |
+| Porównywane ośrodki różnią się także sposobem ustalenia rozpoznania | Różnica w liczbach nie wyjaśnia sama, dlaczego wyniki się różnią | Czy standard odniesienia i sposób kwalifikacji są porównywalne |
+
+**Przykład liczbowy.** W fikcyjnej poradni test był dodatni u 18 z 20 osób z rozpoznaniem w standardzie odniesienia, a w fikcyjnym oddziale u 9 z 12: zaobserwowano odpowiednio 90% i 75%. Różnica opisowa to 15 punktów procentowych. Same te liczby nie pokazują, czy warunki badania, profil kierowanych osób lub sposób odczytu są powodem różnicy. Mianowniki są małe; przed wnioskiem o zmienności sprawdź niepewność porównania, definicje i pierwotny plan. Jeżeli w jednej grupie przedział ufności obejmuje wybraną wartość, a w drugiej nie, nie jest to jeszcze bezpośrednia analiza różnicy między grupami.
+
+**Ćwiczenie.** W [karcie analizy podgrup CSV](materialy/zalacznik-g-analizy-podgrup.csv) zasłoń ostatnie dwie kolumny. Dla każdej sytuacji wskaż, co faktycznie zapisano o planie, i nazwij jedną potrzebną kontrolę. W PS4 akceptuj dwuczęściową odpowiedź: „porównanie zaplanowano; interpretację różnicy ogranicza niejednakowe odniesienie”. Nie zamieniaj pierwszego zdania na „badanie potwierdza różnicę”.
+
+Punkt 17 to międzynarodowy standard raportowania prac diagnostycznych, nie zalecenie stosowania określonej próby neurologicznej w polskiej praktyce ani test potwierdzający jakość metodologii badania.
+
 ## G.4. Przegląd przed kolejną edycją
 
 1. Potwierdź tytuł, wydawcę, wersję lub datę aktualizacji na stronie dokumentu. Jeśli widzisz jedynie datę przeglądu serwisu, nie wpisuj jej jako daty zalecenia.

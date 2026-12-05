@@ -1268,7 +1268,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 ### 16.7. Praktyczna ocena odruchów
 
 - [Lekcja 16.7: wersja robocza do recenzji klinicznej](16_7_praktyczna_ocena_odruchow.md)
-- Bank 16 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta ćwiczeń CSV](materialy/16_07_karta_porownania_odruchow.csv)
+- Bank 114 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta ćwiczeń CSV](materialy/16_07_karta_porownania_odruchow.csv)
 - Dobór młotka neurologicznego
 - Badanie odruchów kończyn górnych
 - Badanie odruchów kończyn dolnych
@@ -1418,7 +1418,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Nazwy skal i testów
 
 ### Załącznik G. Bibliografia i standardy
-- [Mapa źródeł i ćwiczenia z oceny trafności](zalacznik_g_bibliografia_i_standardy.md) · [Karta mianownika (CSV)](materialy/zalacznik-g-mianownik.csv) · [Karta precyzji (CSV)](materialy/zalacznik-g-precyzja.csv) · [Karta progów (CSV)](materialy/zalacznik-g-progi.csv) · 6 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta zdarzeń (CSV)](materialy/zalacznik-g-zdarzenia.csv) · [Karta dostępu do wyników (CSV)](materialy/zalacznik-g-dostep-do-wynikow.csv) · [Karta odstępu między ocenami (CSV)](materialy/zalacznik-g-odstep-miedzy-ocenami.csv)
+- [Mapa źródeł i ćwiczenia z oceny trafności](zalacznik_g_bibliografia_i_standardy.md) · [Karta mianownika (CSV)](materialy/zalacznik-g-mianownik.csv) · [Karta precyzji (CSV)](materialy/zalacznik-g-precyzja.csv) · [Karta progów (CSV)](materialy/zalacznik-g-progi.csv) · 6 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta zdarzeń (CSV)](materialy/zalacznik-g-zdarzenia.csv) · [Karta dostępu do wyników (CSV)](materialy/zalacznik-g-dostep-do-wynikow.csv) · [Karta odstępu między ocenami (CSV)](materialy/zalacznik-g-odstep-miedzy-ocenami.csv) · [Karta analizy podgrup (CSV)](materialy/zalacznik-g-analizy-podgrup.csv)
 - Podręczniki badania neurologicznego
 - Aktualne wytyczne towarzystw neurologicznych
 - Standardy udarowe i ratunkowe
