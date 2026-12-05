@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-04T23:30:00Z",
+  "lastUpdatedUtc": "2026-12-05T00:30:00Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "f2dc0f8d93e52c97b18def634349706bd74f76a3",
+  "verifiedContentHead": "cf161833ffe23b2f6eed91ff23cbd85cbc859bfb",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.42.0-2",
     "budgetMinutes": 32,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "cbd513257aee6b85b81245c34dbaf584ba700466",
+    "baseline": "716cd0140f07c6dc6872c5cf8f608954808fc455",
     "baselineCi": "no new CI declared",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
@@ -82,21 +82,21 @@
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
       "2.7": {
-        "chars": 38723,
-        "tables": 13,
+        "chars": 42847,
+        "tables": 14,
         "mermaid": 3,
-        "svg": 3,
+        "svg": 4,
         "gift": 20,
         "references": 16,
         "distinctSources": 14,
         "cases": 15,
         "videos": 0,
-        "state": "draft; §5.11 Jubilee, official Polish text and event listing, local HTML and CSV; video playback/captions/reuse not verified; no Moodle",
+        "state": "draft; §5.12 rozróżnia kan. 39–41, aktualizacja dwóch źródeł, HTML i autorski SVG z wyrenderowaną planszą. GIFT i media bez zmian. Niezależna recenzja i Moodle otwarte.",
         "optionalMediaPages": 1
       }
     },
     "contentCi": {
-      "sha": "809e9b27b71de27f4a2d59fb0c938aa0bdbcc91f",
+      "sha": "cf161833ffe23b2f6eed91ff23cbd85cbc859bfb",
       "total": 0,
       "success": 0,
       "state": "no checks reported at checkpoint"
@@ -107,7 +107,7 @@
     {
       "id": "KAT-02-07-DRAFT",
       "state": "READY",
-      "work": "§5.11: klasyfikacja źródeł i karta T1–T4, polski tekst przemówienia oraz oficjalna karta wydarzenia. Dalej: niezależny odczyt, adekwatne materiały audiowizualne tylko z potwierdzonymi metadanymi, rozbudowa bez powtórzeń i autoryzowany Moodle."
+      "work": "§5.12 kan. 39–41 i plansza wprowadzają adresatów i warunki. Dalej: odrębne ćwiczenie o podstawie normy w katechezie, np. kan. 27–28 bez powielania §3, oraz adekwatne multimedia po weryfikacji. Nie liczyć karty jubileuszu jako zweryfikowanego filmu; recenzja/Moodle otwarte."
     },
     {
       "id": "KAT-02-06-NEXT",
@@ -158,7 +158,9 @@
     "0f7aea7a5361e50b696de52d9ee0e268452b1bfa",
     "46ca4a21d2168eb9d7f5f099ea696d4fe2977781",
     "dc6c6a4fc7427d35c1eedd022f144431937822cd",
-    "f2dc0f8d93e52c97b18def634349706bd74f76a3"
+    "f2dc0f8d93e52c97b18def634349706bd74f76a3",
+    "905dc9b933fde7e48cb20f5053da5a258842f98f",
+    "cf161833ffe23b2f6eed91ff23cbd85cbc859bfb"
   ],
   "references": [
     "course.md",
@@ -177,7 +179,7 @@
     "courses/kurs-katechetyczny/assets/02_02_trzy_kroki_scenariusza.svg": "b93639d426cd3444f58f416481b033c6f3f7d5d3",
     "courses/kurs-katechetyczny/audit/01_08_01_10_audyt.md": "734c0975f1957988781d3c0cb48f5b82d67c1b89",
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "c119bf8c2aed2be81458adf1311576ac0b2bd8e1",
-    "courses/kurs-katechetyczny/course.md": "9ce607ab375af504fb8890b4a13b81dfb6a829bb",
+    "courses/kurs-katechetyczny/course.md": "0af36e26168ff252a94b4d5e567280996cfc9c29",
     "courses/kurs-katechetyczny/01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md": "8a9be13611ba38940d234ad65d782bb5e776f833",
     "courses/kurs-katechetyczny/assets/01_12_test_zmiany_kontaktu.svg": "2e597998969792af5e62a003134b24995f440c74",
     "courses/kurs-katechetyczny/assets/02_02_karta_porownania_kanonu.csv": "f1b1f9e0ddb28f8f61fc26334be610016f0e13f0",
@@ -212,7 +214,7 @@
     "courses/kurs-katechetyczny/assets/02_06_karta_kep_synod.csv": "7d1de3d835730c5407706db3707b95e97a359722",
     "courses/kurs-katechetyczny/assets/02_06_posluga_a_zadanie.csv": "5cac29d46b1020b7906341aef4231e570b4e0f1b",
     "courses/kurs-katechetyczny/assets/02_06_luka_i_odeslanie.csv": "622fa1ed6885e77c3864292a7ea3434e58a83155",
-    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "a6ad8d45c8024f97b94e973a86e678ff4996c185",
+    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "692940a3477c9f848d04bf773be78d2a4c9a01c5",
     "courses/kurs-katechetyczny/assets/02_07_karta_odczytu_cceo.csv": "2dc932aba7d76a2b3c9dcefbc94d349fc7d2a4be",
     "courses/kurs-katechetyczny/question-bank/02_07.gift": "f2e1f35377a31c1914b208e7ec1f918e6cafe8aa",
     "courses/kurs-katechetyczny/assets/02_07_karta_wersji_cceo.csv": "f437f441ccf5b47683399de28ef8cb1533f973a9",
@@ -221,8 +223,9 @@
     "courses/kurs-katechetyczny/assets/02_07_karta_interpretacji.csv": "351d03895c60d8a9f991f288de9d8a5bdedba9ce",
     "courses/kurs-katechetyczny/assets/02_07_dodanie_a_nowe_brzmienie.svg": "5d1162ae7789327f9d250cde8da767e23f5e3486",
     "courses/kurs-katechetyczny/assets/02_07_przynaleznosc_ryt_opieka.svg": "878e419fc378a48382144e0088dd03c29c58cb78",
-    "courses/kurs-katechetyczny/assets/02_07_karta_zrodla_jubileusz.csv": "85251abae1734d95cbd9175409bd73f7616614cd"
+    "courses/kurs-katechetyczny/assets/02_07_karta_zrodla_jubileusz.csv": "85251abae1734d95cbd9175409bd73f7616614cd",
+    "courses/kurs-katechetyczny/assets/02_07_adresaci_kanonow_39_41.svg": "fb49c19641439f8a0255b826c4e3e5f5b39cf6ea"
   },
-  "operationKey": "KAT-02-07-JUBILEE-20261204T2330Z",
+  "operationKey": "KAT-02-07-CCEO-039-041-20261205T0030Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
