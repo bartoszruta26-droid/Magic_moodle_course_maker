@@ -185,6 +185,8 @@
 - Pomiar saturacji przed wysiłkiem i po wysiłku
 - Bezpieczeństwo i kryteria przerwania próby
 ### 3.10. Dokumentowanie badania przedmiotowego
+
+[Otwórz szkic 3.10](3_10_dokumentowanie_badania_przedmiotowego.md) · [Karta zapisu badania (CSV)](materialy/3_10_karta_zapisu_badania.csv) · [3 pytania GIFT](question-bank/3_10.gift)
 - Opis lokalizacji i symetrii zmian
 - Standaryzowane nazewnictwo objawów
 - Zapis wyników ilościowych i jakościowych

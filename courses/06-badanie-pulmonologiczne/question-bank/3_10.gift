@@ -1,0 +1,17 @@
+::PULM_03_10_01::Jak opisać tylne pola, jeśli ich nie osłuchano? {
+~Wynik prawidłowy, jeśli z przodu nie zapisano odchyleń.#Wyniku z jednej okolicy nie przenosi się na drugą.
+=Nieosłuchane, z podaniem znanego powodu ograniczenia.#Brak oceny nie jest wynikiem ujemnym.
+~Pominąć zakres i zaznaczyć badanie pełne.#Taki zapis nie odpowiada wykonanej ocenie.
+}
+
+::PULM_03_10_02::Czy można zapisać cechę wykrytą przy opukiwaniu jako obserwację osłuchową? {
+=Nie. Zachowaj właściwą metodę, stronę i obszar.#Metoda należy do opisu obserwacji.
+~Tak, jeśli dotyczy tej samej strony.#Ta sama okolica nie czyni metod zamiennymi.
+~Tak, gdy nie zapisujesz żadnego rozpoznania.#Brak rozpoznania nie zwalnia z dokładnego opisu.
+}
+
+::PULM_03_10_03::Dlaczego dwa opisy sporządzone w różnych pozycjach nie potwierdzają same przez się zmiany wyniku? {
+~Pozycja nie wpływa na porównywalność dokumentacji.#Istotne warunki obu obserwacji trzeba jawnie uwzględnić.
+~Nowy wpis zawsze oznacza nowy objaw.#Data zapisu nie określa początku cechy.
+=Brakuje podstaw do prostego porównania; najpierw podaj warunki i zakres obu obserwacji.#Nie zamieniaj różnicy w zapisie w pewny wniosek kliniczny.
+}
