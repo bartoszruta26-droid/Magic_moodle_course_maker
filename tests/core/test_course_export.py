@@ -74,6 +74,43 @@ def test_export_replaces_destination_without_leaving_temporary_files(tmp_path):
     assert json.loads(destination.read_text(encoding="utf-8"))["course"]["short_name"] == "TEST"
     assert list(destination.parent.glob(".manifest.json.*.tmp")) == []
 
+def test_failed_atomic_reexport_preserves_previous_manifest_and_allows_retry(tmp_path, monkeypatch):
+    from dataclasses import replace
+    import pytest
+    from magic_moodle import io_utils
+
+    original = _course(tmp_path)
+    updated = replace(original, description="Nowa treść bez zmiany struktury")
+    destination = tmp_path / "generated" / "manifest.json"
+    export_course_json(original, destination)
+    previous = destination.read_bytes()
+    expected = to_course_json(updated).encode("utf-8")
+    assert previous != expected
+    observed_calls = []
+
+    def fail_before_replace(source, target):
+        source, target = Path(source), Path(target)
+        assert target == destination
+        assert source.parent == destination.parent
+        assert source.read_bytes() == expected
+        assert target.read_bytes() == previous
+        observed_calls.append(source)
+        raise OSError("synthetic atomic replacement failure")
+
+    with monkeypatch.context() as patch:
+        patch.setattr(io_utils.os, "replace", fail_before_replace)
+        with pytest.raises(OSError, match="synthetic atomic replacement failure"):
+            export_course_json(updated, destination)
+
+    assert len(observed_calls) == 1
+    assert destination.read_bytes() == previous
+    assert list(destination.parent.iterdir()) == [destination]
+
+    export_course_json(updated, destination)
+    assert destination.read_bytes() == expected
+    assert list(destination.parent.iterdir()) == [destination]
+
+
 def test_equivalent_course_mappings_export_identical_bytes(tmp_path):
     from dataclasses import replace
 
