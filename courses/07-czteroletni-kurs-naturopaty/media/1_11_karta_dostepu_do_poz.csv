@@ -1,0 +1,5 @@
+karta,dane,status,dowod,brak_do_potwierdzenia
+T1,Prośba wysłana,Wysłano bez potwierdzenia,Własny zapis wysłania,Odbiór i termin
+T2,Termin bez dojazdu,Termin uzgodniony z barierą,Informacja o terminie,Możliwość dotarcia
+T3,Deklaracja osoby trzeciej,Brak potwierdzonej preferencji,Słowa osoby trzeciej,Uzgodnienie z zainteresowanym
+T4,Potwierdzony plan,Plan uzgodniono,Potwierdzenie zainteresowanego,Czy kontakt się odbył

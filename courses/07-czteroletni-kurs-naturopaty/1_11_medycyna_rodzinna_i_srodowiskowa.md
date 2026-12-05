@@ -86,6 +86,21 @@ Dlaczego samo przekazanie dokumentu nie gwarantuje ciągłości?
 
 Potwierdź zrozumienie planu metodą teach-back.
 
+### Ćwiczenie: zgłoszenie dotarło, ale czy dostęp jest potwierdzony?
+
+W scenach poniżej nie rozpoznajemy problemu klinicznego i nie przejmujemy roli POZ. Rozróżniamy trzy kolejne rzeczy: **znalezienie kanału kontaktu**, **otrzymanie odpowiedzi organizacyjnej** i **potwierdzenie, że osoba może skorzystać z uzgodnionego kontaktu**. Polska informacja publiczna opisuje zespół POZ i formy kontaktu; nie pozwala obiecać dostępności danej usługi w konkretnej placówce. Szersze ujęcie WHO pozwala zauważyć także bariery poza placówką, np. brak transportu lub niedostępny kanał komunikacji. Nie utożsamiamy modelu WHO z polskimi zasadami organizacji świadczeń.
+
+| Karta | Dane w fikcyjnej scenie | Co odnotować jako fakt | Następne pytanie organizacyjne |
+| --- | --- | --- | --- |
+| T1 | Wysłano prośbę do przychodni. Nie ma odpowiedzi. | Prośbę wysłano; nie potwierdzono terminu ani odbioru. | Jak osoba chce sprawdzić, czy prośba dotarła? |
+| T2 | Termin potwierdzono, ale osoba nie ma dojazdu. | Jest termin i zgłoszona bariera; dostęp w praktyce pozostaje niepewny. | Jaka możliwa zmiana jest akceptowalna dla osoby i dostępna w jej sytuacji? |
+| T3 | Inna osoba mówi, że „wszystko załatwi”, lecz nie ma bezpośredniego uzgodnienia z zainteresowanym. | Jest deklaracja osoby trzeciej, nie potwierdzenie preferencji odbiorcy. | Jak potwierdzić preferencję, nie ujawniając informacji o zdrowiu? |
+| T4 | Osoba potwierdziła termin i wyjaśniła, jak z niego skorzysta. | Plan jest uzgodniony; nie wiadomo jeszcze, czy kontakt się odbył. | Jak odróżnić potwierdzenie planu od realizacji, jeśli ta informacja jest potrzebna? |
+
+Wykorzystaj [kartę dostępu do POZ (CSV)](media/1_11_karta_dostepu_do_poz.csv) i [trzy pytania GIFT](question-bank/1_11.gift). Wariant bez pliku: dla T1–T4 wpisz **status / dowód / potwierdzenie, którego jeszcze brakuje**. Nie zapisuj danych rzeczywistych osób. Ćwiczenie nie ustala prawa do świadczenia ani zakresu obowiązków wybranej placówki.
+
+Źródła do odczytu: [Podstawowa opieka zdrowotna, Pacjent.gov.pl](https://pacjent.gov.pl/system-zdrowia/podstawowa-opieka-zdrowotna), materiał informacyjny PL; [Primary health care, WHO](https://www.who.int/news-room/fact-sheets/detail/primary-health-care), materiał międzynarodowy EN. Odczyt 5 XII 2026 r. Wariant tekstowy dla wcześniejszego filmu: porównaj opis zespołu POZ w portalu polskim z szerszą perspektywą WHO; nazwij jedną różnicę w zakresie, nie sugerując równoważności pojęć. Nie sprawdzano ponownie odtwarzania ani napisów.
+
 ## 1.11.3. Genogram i mapa wsparcia
 
 ### Pogłębienie kliniczne — Interpretacja genogramu
