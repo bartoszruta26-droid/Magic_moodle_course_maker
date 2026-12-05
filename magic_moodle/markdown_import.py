@@ -74,6 +74,11 @@ def _top_level_headings(markdown_text: str) -> Iterator[tuple[int, str, str]]:
 
 def parse_outline(source: Path) -> tuple[Module, ...]:
     """Odczytuje wyłącznie jawne nagłówki modułów i tematów z course.md."""
+    modules, _ = _parse_outline_with_sources(source)
+    return modules
+
+
+def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[dict[str, str]]]:
     outline = _read_source(source)
     modules: list[dict] = []
     current_module: dict | None = None
@@ -120,7 +125,7 @@ def parse_outline(source: Path) -> tuple[Module, ...]:
     source_by_topic: dict[str, Path] = {}
     for path in source.parent.glob("*.md"):
         match = SOURCE_RE.match(path.name)
-        if match:
+        if match and path.is_file():
             key = f"{int(match.group(1))}.{int(match.group(2))}"
             if key in source_by_topic:
                 raise MarkdownImportError(f"Więcej niż jeden plik źródłowy dla tematu {key}.")
@@ -141,8 +146,11 @@ def parse_outline(source: Path) -> tuple[Module, ...]:
                 source=source_by_topic.get(item["number"]),
             ))
         result.append(Module(module["number"], module["title"], tuple(topics)))
-    return tuple(result)
-
+    unlisted = [
+        {"topic": number, "source_file": source_by_topic[number].name, "status": "not_in_outline"}
+        for number in sorted(source_by_topic.keys() - seen, key=lambda n: tuple(map(int, n.split("."))))
+    ]
+    return tuple(result), unlisted
 
 
 def split_markdown_chapters(markdown_text: str, root_title: str) -> list[tuple[str, str, bool]]:
@@ -422,7 +430,7 @@ def import_markdown_course(
             f"Katalog docelowy {destination_path} nie jest pusty; import przerwany bez nadpisywania."
         )
 
-    modules = parse_outline(source_path)
+    modules, unlisted_sources = _parse_outline_with_sources(source_path)
     course_title = (title or " ".join(source_path.parent.name.split("-"))).strip()
     course_short = (short_name or _slug(source_path.parent.name)[:40]).strip()
     if not course_title or not course_short:
@@ -551,6 +559,7 @@ def import_markdown_course(
         "topics_in_outline": sum(len(module.topics) for module in modules),
         "activities_created": len(imported),
         "missing_topics": missing,
+        "unlisted_sources": unlisted_sources,
         "sections": section_summaries,
         "activities": imported,
         "assets": {

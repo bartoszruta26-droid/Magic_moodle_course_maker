@@ -304,3 +304,23 @@ def test_outline_preserves_lower_headings_and_literal_examples(tmp_path):
     report = import_markdown_course(source, target)
     assert report["activities_created"] == 1
     assert report["missing_topics"] == []
+
+def test_import_reports_numbered_sources_missing_from_outline_in_numeric_order(tmp_path):
+    import json
+
+    source = _source_tree(tmp_path)
+    for name in ("1_12_kolejna.md", "01_03_pominięta.md", "02_01_inna.md", "notatki.md"):
+        (source.parent / name).write_text("# Materiał fikcyjny\n", encoding="utf-8")
+    (source.parent / "1_04_katalog.md").mkdir()
+
+    dest = tmp_path / "with-unlisted-lessons"
+    report = import_markdown_course(source, dest)
+    assert report["unlisted_sources"] == [
+        {"topic": "1.3", "source_file": "01_03_pominięta.md", "status": "not_in_outline"},
+        {"topic": "1.12", "source_file": "1_12_kolejna.md", "status": "not_in_outline"},
+        {"topic": "2.1", "source_file": "02_01_inna.md", "status": "not_in_outline"},
+    ]
+    assert report["activities_created"] == 1
+    assert len(report["missing_topics"]) == 1
+    assert load_course(dest).activity_count == 1
+    assert json.loads((dest / "import-report.json").read_text())["unlisted_sources"] == report["unlisted_sources"]
