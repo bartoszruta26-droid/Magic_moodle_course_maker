@@ -451,3 +451,17 @@ def test_import_and_json_keep_book_chapter_line_endings(tmp_path):
     assert disk == authored.encode("utf-8")
     exported = json.loads(to_course_json(load_course(target)))["sections"][0]["activities"][0]
     assert "".join(exported["content"][name] for name in parts) == authored
+
+def test_import_and_json_keep_outline_description_line_endings(tmp_path):
+    import json
+    from magic_moodle.course_export import to_course_json
+
+    source = _source_tree(tmp_path)
+    authored = "# Kurs próbny\r\n\r\n## Moduł 1. Wstęp\n\n### 1.1. Anatomia\r\n"
+    source.write_bytes(authored.encode("utf-8"))
+    target = tmp_path / "exact-description"
+    import_markdown_course(source, target)
+
+    assert (target / "course.md").read_bytes() == authored.encode("utf-8")
+    manifest = json.loads(to_course_json(load_course(target)))
+    assert manifest["course"]["description"] == authored

@@ -208,7 +208,7 @@ def load_course(root: str | Path) -> Course:
         description_path = _safe_path(root, markdown_file, "description.markdown_file")
         if not description_path.is_file():
             raise CourseLoadError(f"description.markdown_file: brak pliku opisu {markdown_file!r}.")
-        description = _read_text(description_path)
+        description = _read_text(description_path, preserve_line_endings=True)
 
     return Course(
         root=root, full_name=full_name.strip(), short_name=short_name.strip(),
