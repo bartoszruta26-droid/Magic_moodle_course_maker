@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-05T03:33:09.668Z",
+  "lastUpdatedUtc": "2026-12-05T04:35:54Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "1d85b7994f8f82bc28b4bc57a3a537e0e436e46f",
+  "verifiedContentHead": "50c652d29be386c086749e2c78a105baad0335af",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.42.0-2",
     "budgetMinutes": 32,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "76ce87dc1dc7b9bffb342e984102b4ecf7631c41",
+    "baseline": "0a1da4f7f5d30246762b1db0206a0af12c3b5170",
     "baselineCi": "not re-run on baseline",
-    "mediaMetadataVerifiedNew": 1,
+    "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
       "2.2": 10,
       "2.3": 10,
@@ -85,9 +85,9 @@
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
       "2.7": {
-        "chars": 61070,
-        "beforeBibliography": 52943,
-        "tables": 18,
+        "chars": 64598,
+        "beforeBibliography": 56474,
+        "tables": 20,
         "mermaid": 3,
         "svg": 5,
         "gift": 20,
@@ -96,25 +96,21 @@
         "cases": 15,
         "videos": 2,
         "optionalMediaPages": 1,
-        "state": "draft; §5.15 warsztat o tekście dialogu vs CCEO. HTML i 20 GIFT→XML; pliki SVG niezmienione. Dwa materiały UKGK z tekstem i odsyłaczami potwierdzonymi u wydawcy; bez odtwarzania, napisów i ponownego użycia. Recenzja i Moodle otwarte."
+        "state": "draft; §5.16 rodzina, parafia, stowarzyszenia na podstawie CCEO 617–620. 20 istniejących GIFT ponownie przekonwertowano. Odtwarzanie, napisy, recenzja i Moodle otwarte.",
+        "formationScenarios": 4
       }
     },
-    "contentCi": {
-      "sha": "1d85b7994f8f82bc28b4bc57a3a537e0e436e46f",
-      "total": 0,
-      "success": 0,
-      "state": "no checks reported at checkpoint"
-    },
+    "contentCi": "not run for this working branch",
     "giftValidatedBankScope": "148 in preceding audit; bank unchanged in this cycle",
-    "startedAtUtc": "2026-12-05T03:30:33Z",
-    "deadlineAtUtc": "2026-12-05T04:02:33Z",
+    "startedAtUtc": "2026-12-05T04:34:23Z",
+    "deadlineAtUtc": "2026-12-05T05:06:23Z",
     "mediaMetadataLevel": "publisher entry and embedded ID only; player not verified"
   },
   "next": [
     {
       "id": "KAT-02-07-DRAFT",
       "state": "READY",
-      "work": "§5.15 dodał autorską kartę dialogu i odrębny odcinek o chryzmacji. Dalej: zweryfikować odtwarzanie/napisy w innych warunkach, poszukać dalszych adekwatnych źródeł z polską ścieżką, przeprowadzić niezależną recenzję i autoryzowany Moodle."
+      "work": "§5.16: cztery sceny M1–M4 i karta odczytu. Do weryfikacji: odtwarzanie/napisy materiałów, recenzja i autoryzowany Moodle. Następny niewypełniony rozdział: 2.8."
     },
     {
       "id": "KAT-02-06-NEXT",
@@ -172,7 +168,8 @@
     "5016200e8b5dbc72a426bbc37b36f8da449e260e",
     "bede9e63058d6746fa002986fbc618caa062d4f1",
     "3c42e67d3c09dae9e59c2a0152896d0b9859ab68",
-    "1d85b7994f8f82bc28b4bc57a3a537e0e436e46f"
+    "1d85b7994f8f82bc28b4bc57a3a537e0e436e46f",
+    "50c652d29be386c086749e2c78a105baad0335af"
   ],
   "references": [
     "course.md",
@@ -226,7 +223,7 @@
     "courses/kurs-katechetyczny/assets/02_06_karta_kep_synod.csv": "7d1de3d835730c5407706db3707b95e97a359722",
     "courses/kurs-katechetyczny/assets/02_06_posluga_a_zadanie.csv": "5cac29d46b1020b7906341aef4231e570b4e0f1b",
     "courses/kurs-katechetyczny/assets/02_06_luka_i_odeslanie.csv": "622fa1ed6885e77c3864292a7ea3434e58a83155",
-    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "4d0e4de06a5a76f16d33dcbccddf4b50344e96a2",
+    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "6bdb689b2e059445a34b15f280da11d32f697360",
     "courses/kurs-katechetyczny/assets/02_07_karta_odczytu_cceo.csv": "2dc932aba7d76a2b3c9dcefbc94d349fc7d2a4be",
     "courses/kurs-katechetyczny/question-bank/02_07.gift": "f2e1f35377a31c1914b208e7ec1f918e6cafe8aa",
     "courses/kurs-katechetyczny/assets/02_07_karta_wersji_cceo.csv": "f437f441ccf5b47683399de28ef8cb1533f973a9",
@@ -239,8 +236,9 @@
     "courses/kurs-katechetyczny/assets/02_07_adresaci_kanonow_39_41.svg": "fb49c19641439f8a0255b826c4e3e5f5b39cf6ea",
     "courses/kurs-katechetyczny/assets/02_07_karta_komentarza_liturgicznego.csv": "db177dc82f3e26dcbd563146bf6a6efd737bbe11",
     "courses/kurs-katechetyczny/assets/02_07_mapowanie_inicjacji.svg": "1d4a71e70822d5b34e0d60d853f3619504bf0f7e",
-    "courses/kurs-katechetyczny/assets/02_07_karta_dialogu_o_inicjacji.csv": "d84586d9b8e9b2da0d703ed9126b547e0acb74b0"
+    "courses/kurs-katechetyczny/assets/02_07_karta_dialogu_o_inicjacji.csv": "d84586d9b8e9b2da0d703ed9126b547e0acb74b0",
+    "courses/kurs-katechetyczny/assets/02_07_karta_odpowiedzialnosci_katechetycznej.csv": "90a24c4422d115fa992778494f0aec294f122211"
   },
-  "operationKey": "KAT-02-07-DIALOGUE-20261205T0330Z",
+  "operationKey": "KAT-02-07-FORMATION-20261205T0430Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
