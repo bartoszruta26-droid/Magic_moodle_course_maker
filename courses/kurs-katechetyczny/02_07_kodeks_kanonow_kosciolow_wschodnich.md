@@ -244,10 +244,31 @@ Zapisz wnioski w [karcie klasyfikacji źródeł T1–T4](assets/02_07_karta_zrod
 
 **Wariant bez odtwarzacza:** wystarczy oficjalny polski tekst wraz z odsyłaczem do nr 5 listu. Oficjalna karta wydarzenia jest opcjonalnym materiałem kontekstowym. Nie kopiowano fotografii, nie wymagamy otwierania filmu ani nie zakładamy dostępności napisów lub zgody na osadzanie.
 
+### 5.12. Zachowanie i poznawanie rytu: kto jest adresatem kanonów 39–41?
+
+W kan. 39 CCEO ryty Kościołów wschodnich przedstawiono jako dziedzictwo całego Kościoła Chrystusowego. Jest to podstawa ich zachowania i rozwijania, nie nakaz ich ujednolicenia. Kan. 40 precyzuje, kto odpowiada za własny ryt i jakiego rodzaju obowiązek go dotyczy. Kan. 41 zmienia perspektywę: chodzi o przygotowanie osób, które z racji zadania, posługi lub urzędu mają **częste kontakty** z wiernymi innego Kościoła *sui iuris*. Obejmuje to również wiernych Kościoła łacińskiego. Sam fakt jednorazowego udziału w wydarzeniu nie jest opisanym w kan. 41 warunkiem, choć może być okazją do nauki [1].
+
+#### 5.12.1. Jak odczytać trzy paragrafy i nie dopisać czwartego
+
+| Miejsce | Adresat i przedmiot | Czego z tego nie wyprowadzamy |
+|---|---|---|
+| Kan. 40 §1 | Hierarchowie mają troszczyć się o wierne zachowanie własnego rytu; ocena zmian uwzględnia jego organiczny rozwój, wzajemną życzliwość i jedność chrześcijan. | Samodzielnej zgody katechety na zmianę celebracji ani ogólnego zakazu każdego rozwoju. |
+| Kan. 40 §2 | Pozostali duchowni i członkowie instytutów życia konsekrowanego mają wiernie zachowywać własny ryt i coraz lepiej go poznawać oraz praktykować. | Ograniczenia obowiązku do tych, którzy prowadzą katechezę, lub przeniesienia ich roli na każdego uczestnika spotkania. |
+| Kan. 40 §3 | Pozostali wierni mają rozwijać znajomość i szacunek dla własnego rytu oraz go zachowywać, z uwzględnieniem wyjątków przewidzianych prawem. | Tezy „nie ma żadnych wyjątków” ani własnej listy sytuacji, w których wyjątek miałby działać. |
+| Kan. 41 | Właściwe przygotowanie do poznawania i poszanowania rytu innego Kościoła jest powiązane z częstymi kontaktami wynikającymi z pełnionej funkcji. | Automatycznej zmiany przynależności, uprawnień do posług ani wspólnej liczby godzin szkolenia. |
+
+Nie czytaj słowa „zachowanie” jako zakazu zwykłego tłumaczenia na zajęciach. Rozdziel trzy poziomy: **opis dla ucznia**, **praktykę własnej wspólnoty** i **normę dotyczącą zmian**. Na przykład podpis pod ilustracją można wyjaśnić prostszym językiem po konsultacji z osobą znającą terminologię. Taka redakcja nie jest zmianą tekstu liturgicznego ani decyzją w sprawie rytu. Gdy ktoś proponuje zmianę rzeczywistej celebracji, katecheta opisuje pytanie i kieruje je do właściwej władzy kościelnej; nie rozstrzyga go na podstawie własnej analogii do zwyczajów w innej parafii.
+
+#### 5.12.2. Dwa dokumenty i jeden krok do samodzielnego odczytu
+
+W *Orientalium Ecclesiarum*, nr 5–6, podkreślono wartość dziedzictwa Wschodu, ochronę prawowitych tradycji i formację osób stale związanych z pracą wśród wiernych Kościołów wschodnich [2]. Na zajęciach ten tekst pomaga objaśnić sens ochrony różnorodności. Gdy jednak streszczenie ma wyjaśnić, **kto** jest adresatem określonej normy kodeksowej, zapisz numer kanonu i paragrafu z [1]. Nie przepisuj sformułowania z dekretu jako dosłownego brzmienia kodeksu. Teksty mają odmienny kontekst i zadanie; porównanie nie oznacza, że jeden jest skrótem drugiego.
+
+**Instrukcja dla prowadzącego:** każdej grupie wskaż ten sam odcinek łacińskiego tekstu, od kan. 39 do kan. 41, oraz nr 5–6 dekretu soborowego. Zespoły mają zaznaczyć adresata, działanie i warunek zastosowania. Grupa nie musi objaśniać całej gramatyki łacińskiej; porównuje dostępne parafrazy z numeracją i sprawdza, czy nie zmieniły sensu. Jeżeli w streszczeniu zniknął warunek lub wyjątek, zespół poprawia polskie zdanie zamiast zastępować źródło innym dokumentem. To ćwiczenie z lektury, nie ocena uprawnień konkretnej osoby.
+
 ## 6. Źródła i dalsza praca
 
-1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–39, 41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
-2. Sobór Watykański II. [Orientalium Ecclesiarum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). 21 XI 1964, nr 2–3 i 6. Dekret soborowy; wersja angielska serwisu Stolicy Apostolskiej, odczyt 4 XII 2026.
+1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
+2. Sobór Watykański II. [Orientalium Ecclesiarum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). 21 XI 1964, nr 2–3 i 5–6. Dekret soborowy; wersja angielska serwisu Stolicy Apostolskiej, odczyt 4 XII 2026.
 3. Jan Paweł II. [Przemówienie do uczestników sympozjum „Ius Ecclesiarum – vehiculum caritatis”](https://www.vatican.va/content/john-paul-ii/en/speeches/2001/november/documents/hf_jp-ii_spe_20011123_simposio-corient.html). 23 XI 2001, pkt 1 i 3. Przemówienie o recepcji kodeksu i dialogu ekumenicznym, nie nowe rozporządzenie. Wersja angielska, odczyt 4 XII 2026.
 
 4. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, część III](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-3.html). 18 X 1990. Kan. 1054 §1 oraz 1498–1499, warstwa promulgacyjna. Tekst łaciński; odczyt 4 XII 2026.
