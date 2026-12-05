@@ -1,0 +1,5 @@
+id,scena,stan,dzialanie,rola,dowod,co_otwarte
+PK1,Automatyczne potwierdzenie formularza,,,,,
+PK2,Rejestracja przyjęła sprawdzenie dostępności,,,,,
+PK3,Brak dostępności wskazanego specjalisty,,,,,
+PK4,Termin został przekazany,,,,,

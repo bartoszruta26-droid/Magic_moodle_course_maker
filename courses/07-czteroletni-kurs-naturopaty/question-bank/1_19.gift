@@ -27,3 +27,9 @@
 ~Uznać że osoba odmawia współpracy#Niezrozumienie polecenia nie świadczy o odmowie.
 ~Uznać sprawę za rozstrzygniętą bez korekty#Pozostawia niespójną informację.
 }
+
+::NAT_01_19_06::Rejestracja obiecuje odesłać informację o dostępności terminu. Co potwierdzono? {
+=Przyjęcie określonej czynności organizacyjnej, nie ustalenie terminu.#Tak. Obietnica sprawdzenia dostępności nie potwierdza jeszcze wizyty.
+~Odbycie konsultacji.#Nie. Zadanie dotyczy tylko dostępności terminu.
+~Przejęcie odpowiedzialności za leczenie.#Nie. Deklaracja dotyczy czynności rejestracji.
+}

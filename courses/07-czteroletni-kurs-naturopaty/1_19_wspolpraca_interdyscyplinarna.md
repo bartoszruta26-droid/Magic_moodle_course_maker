@@ -61,6 +61,21 @@ W scenach W1–W4 osoba odbierająca powtarza ustalenia. W tej części rozróż
 
 **Opcjonalny materiał do porównania:** [TeamSTEPPS: Limited English Proficiency Safety: Checkback](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), AHRQ, USA. Wydawca wskazuje demonstrację YouTube o długości 57 s (dostęp do opisu 4 grudnia 2026 r., EN); odtwarzanie, napisy i ponowne użycie niepotwierdzone. Nie przypisujemy nagraniu treści poza opisem wydawcy. Alternatywa: powyższa tabela i polska instrukcja trzyosobowej sceny.
 
+### 3.2. Kto przyjął następny krok?
+
+Rozróżnij **odbiór wiadomości**, **przyjęcie określonej czynności** i **wykonanie czynności**. Pierwsze zdanie odnosi się do dostarczenia informacji, drugie do uzgodnionego działania, trzecie wymaga osobnego potwierdzenia rezultatu. Nie przypisuj odpowiedzialności osobie tylko dlatego, że była adresatem. W opisie dla celów edukacyjnych nazwij rolę, konkretną czynność i punkt sprawdzenia wyniku, o ile zostały uzgodnione. Nie wpisuj przyjęcia odpowiedzialności za leczenie, gdy przekazywany krok jest wyłącznie organizacyjny.
+
+AHRQ [5] podkreśla potrzebę wyjaśnienia, kto przyjmuje odpowiedzialność podczas klinicznego przekazania opieki. W tym ćwiczeniu przenosimy tylko zasadę jasnego uzgadniania zadań do fikcyjnego kontaktu organizacyjnego. Amerykański materiał nie jest polską procedurą ani źródłem kompetencji uczestnika.
+
+| Scena fikcyjna | Co można zapisać | Co pozostaje niepotwierdzone |
+| --- | --- | --- |
+| PK1. Przyszło automatyczne potwierdzenie formularza. | Dostarczenie do systemu; brak potwierdzenia przyjęcia zadania przez konkretną rolę. | Kto podejmie kolejny krok i kiedy sprawdzić wynik. |
+| PK2. Rejestracja deklaruje, że odeśle informację o dostępności terminu. | Rejestracja przyjęła zadanie sprawdzenia dostępności. | Termin konsultacji ani rozstrzygnięcie sprawy. |
+| PK3. Koordynator informuje, że wskazany specjalista nie jest dostępny. | Jest odpowiedź na pytanie o dostępność, brak potwierdzenia ścieżki zastępczej. | Przejęcie sprawy przez inną osobę lub dalsze działanie z jej strony. |
+| PK4. Otrzymano ustalone potwierdzenie, że rejestracja przekazała termin. | Czynność organizacyjna wykonana; zachowaj rozdział od treści konsultacji. | Czy konsultacja się odbyła i jaki miała wynik. |
+
+Uzupełnij [kartę przyjęcia następnego kroku PK1–PK4 (CSV)](media/1_19_karta_przyjecia_kroku.csv), albo zapisz w tekście: „stan / działanie / rola / dowód / co otwarte”. Druga osoba ma móc wskazać, gdzie kończy się potwierdzona informacja. Nie używaj prawdziwych danych. Nie zastępuj kontaktu z właściwą rolą własną poradą ani nie przenoś tych scen do sytuacji nagłego zagrożenia.
+
 ## 4. Materiały źródłowe i dalsza praca
 
 1. World Health Organization. [Continuity and coordination of care: a practice brief to support implementation of the WHO Framework on integrated people-centred health services](https://www.who.int/publications/i/item/9789241514033). Geneva: WHO; 2018 [cyt. 4 gru 2026]. Materiał organizacyjny WHO, EN; służy wyjaśnieniu różnicy między ciągłością a koordynacją opieki, nie poszerza uprawnień w Polsce.
@@ -68,5 +83,7 @@ W scenach W1–W4 osoba odbierająca powtarza ustalenia. W tej części rozróż
 
 3. Agency for Healthcare Research and Quality. [Use the Teach-Back Method: Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html). Health Literacy Universal Precautions Toolkit. 3rd ed. [Internet; cyt. 4 gru 2026]. Materiał dydaktyczny z USA, EN.
 4. Agency for Healthcare Research and Quality. [Tool: Check-Back (or Repeat-Back)](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html). TeamSTEPPS 3.0 [Internet; cyt. 4 gru 2026]. Opis metody potwierdzania treści komunikatu, USA, EN.
+
+5. Agency for Healthcare Research and Quality. [Tool: Handoff](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html). TeamSTEPPS 3.0 [Internet; cyt. 5 gru 2026]. Materiał szkoleniowy USA, EN; porównanie potwierdzenia i przekazania odpowiedzialności.
 
 Sprawdzenie merytoryczne, dostępność w środowisku docelowym i próbny import Moodle pozostają otwarte. Materiał filmowy jest opcjonalny; zadanie jest dostępne w całości w języku polskim na tej stronie.

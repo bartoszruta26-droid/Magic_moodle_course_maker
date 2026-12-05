@@ -195,7 +195,7 @@
 - **1.16.** [Medycyna duchowa i opieka duszpasterska](1_16_medycyna_duchowa_i_opieka_duszpasterska.md) — szkic: dobrowolność, granice ról, osiem scenariuszy, przekazywanie próśb i quiz GIFT
 - **1.17.** [Kompetencje zawodowe naturopaty](1_17_kompetencje_zawodowe_naturopaty.md) — szkic: KZiS, PKD, dokument ukończenia, uprawnienie i cztery karty ćwiczeniowe; [karta jawności interesu handlowego (CSV)](media/1_17_karta_jawnosci_interesu.csv) i [6 pytań GIFT](question-bank/1_17.gift).
 - **1.18.** [Granice kompetencji zawodowych](1_18_granice_kompetencji_zawodowych.md) — szkic: informacja, decyzja kliniczna, właściwa ścieżka pomocy i cztery sceny · [Karta fikcyjnej scenki (CSV)](media/1_18_karta_fikcyjnej_scenki.csv).
-- **1.19.** [Współpraca interdyscyplinarna](1_19_wspolpraca_interdyscyplinarna.md) — szkic: przekazanie pytania, potwierdzenie odbioru i sprawdzenie zrozumienia
+- **1.19.** [Współpraca interdyscyplinarna](1_19_wspolpraca_interdyscyplinarna.md) — szkic: przekazanie pytania, sprawdzenie zrozumienia i [karta przyjęcia następnego kroku](media/1_19_karta_przyjecia_kroku.csv)
 - **1.20.** [System kwalifikacji zawodowych w ochronie zdrowia](1_20_system_kwalifikacji_zawodowych_w_ochronie_zdrowia.md) — szkic: karta ZRK, walidacja, certyfikowanie i odrębne sprawdzenie uprawnień · [Porównanie dwóch opisów (CSV)](media/1_20_porownanie_opisow_kwalifikacji.csv) · [Karta poziomu PRK (CSV)](media/1_20_karta_poziomu_prk.csv) · [15 pytań GIFT](question-bank/1_20.gift) · [Karta wersji dowodu (CSV)](media/1_20_karta_wersji_dowodu.csv) · [Karta dostępności oceny (CSV)](media/1_20_karta_dostepnosci_oceny.csv) · [Karta dowodu walidacji (CSV)](media/1_20_karta_dowodu_walidacji.csv)
 
 ## Protokół opracowania rozdziałów
