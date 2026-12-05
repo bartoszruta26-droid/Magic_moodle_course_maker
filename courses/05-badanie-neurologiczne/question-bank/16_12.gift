@@ -200,3 +200,17 @@
 ~Pełna ocena neurologiczna jest zakończona#Nie ma takiego potwierdzenia.
 ~Nie przekazano zgłoszenia#Odbiorca potwierdził przyjęcie.
 }
+
+::NEURO_16_12_funkcja_sala_dom::Fikcyjna karta pokazuje przejście w sali przy użyciu własnej pomocy. Osoba unika drogi na zatłoczony przystanek. Jaki opis jest uzasadniony? {
+=Zapisać obserwację z jej warunkami i osobno relację o drodze na przystanek#Oba opisy mogą być prawdziwe i nie określają tego samego środowiska.
+~Opisać samodzielny chód poza salą#Nie obserwowano przejścia bez pomocy poza salą.
+~Pominąć relację, bo jest sprzeczna z obserwacją#Różne warunki nie dają podstawy do uznania sprzeczności.
+~Nadać wynik WHODAS na podstawie przejścia#Nie wykonano ustandaryzowanej oceny.
+}
+
+::NEURO_16_12_funkcja_niewykonana::Próbę wstawania z niskiego krzesła pominięto z powodu bólu, a osoba opisuje zwykłe wstawanie z wysokiego fotela. Co przekazać? {
+=Zgłaszane wstawanie z fotela i osobno brak obserwacji próby z niskiego krzesła#Niewykonana próba nie potwierdza ani utraty, ani zachowania zdolności w innych warunkach.
+~Wynik zerowy wstawania niezależnie od siedziska#Brak próby to nie wynik liczbowy.
+~Prawidłowy wynik próby z niskiego krzesła#Tego ruchu nie obserwowano.
+~Wniosek o przyczynie neurologicznej na podstawie samego bólu#Opis ograniczenia nie ustala przyczyny.
+}
