@@ -192,6 +192,33 @@ W [encyklice *Fides et ratio*](https://www.vatican.va/content/john-paul-ii/pl/en
 
 Źródło: Jan Paweł II. *Fides et ratio*. Encyklika, 14 września 1998. Nr 1–3, 13. [Polski tekst Stolicy Apostolskiej](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) (dostęp: 5.12.2026).
 
+### 2.11. List do artystów: dzieło, interpretacja i źródło wiary
+
+W [*Liście do artystów*](https://www.vatican.va/content/john-paul-ii/pl/letters/1999/documents/hf_jp-ii_let_23041999_artists.html) Jan Paweł II odróżnia w nr 2 odpowiedzialność moralną człowieka za jego czyny od umiejętności tworzenia dzieła według reguł sztuki. W nr 12 opisuje, jak kolory, formy, dźwięki i słowo mogą pomóc odbiorcy dostrzec określony aspekt chrześcijańskiego orędzia. Dzieło nie wyczerpuje tego orędzia i nie zastępuje źródła, do którego nawiązuje. Nr 13 pokazuje, że dialog sztuki i religii nie sprowadza się do doboru ozdób do katechezy. Poniższe zastosowanie jest ćwiczeniem autorskim, nie przepisem na sztukę sakralną.
+
+| Etap lektury | Przykład na fikcyjnym obrazie | Pytanie do grupy |
+|---|---|---|
+| Opis dzieła | Dwie postacie stoją przy otwartych drzwiach; jedna trzyma lampę | Co widać bez zgadywania, co autor miał na myśli? |
+| Interpretacja | Światło i otwarte drzwi można odczytać jako zaproszenie | Czy to jedyne możliwe odczytanie i na czym je opieramy? |
+| Odniesienie do źródła | Prowadzący wskazuje tekst, do którego zamierza nawiązać | Jaką część treści podpowiada obraz, a czego z niego nie odczytamy? |
+| Przekaz dostępny | Prowadzący opisuje elementy obrazu, potem oddzielnie proponuje interpretację | Czy uczestnik może odpowiedzieć bez oglądania samej grafiki? |
+
+```mermaid
+flowchart TD
+    A["Opisz zauważalne elementy"] --> B["Nazwij odczytanie jako interpretację"]
+    B --> C["Wskaż tekst źródłowy"]
+    C --> D["Porównaj zakres tekstu i obrazu"]
+    D --> E["Udostępnij równoważne zadanie opisowe"]
+```
+
+**Odpowiednik tekstowy:** zaczynamy od tego, co rzeczywiście można zobaczyć lub usłyszeć. Następnie odróżniamy interpretację od opisu i sprawdzamy ją względem osobno wskazanego tekstu. Gdy obraz albo dźwięk jest dla kogoś niedostępny, przekazujemy opis zawierający te elementy, których potrzeba do wykonania zadania, bez podawania gotowej interpretacji.
+
+**Próba w parach.** Skorzystaj z [karty odczytu dzieła](assets/02_08_karta_odczytu_dziela.csv). Jedna osoba odpowiada na podstawie krótkiego opisu, druga sprawdza, czy da się uzasadnić proponowaną interpretację na podstawie tych samych szczegółów. W scenie AD3 nazwij punkt, w którym prowadzący przypisuje autorowi własną myśl. W AD4 wyjaśnij, dlaczego samo wskazanie religijnego motywu nie zastępuje ani opisu dzieła, ani uzasadnienia teologicznego.
+
+**Kryterium samokontroli:** uczestnik formułuje trzy odrębne zdania: co zauważył, jak to odczytuje i jaki ustęp źródła wnosi osobny kontekst. Uzasadniona interpretacja może różnić się od proponowanej w przykładzie. Nie zmieniaj banku GIFT: to dodatkowe zadanie formacyjne.
+
+Źródło: Jan Paweł II. *List do artystów*. 4 kwietnia 1999. Nr 2, 12–13. [Polski tekst Stolicy Apostolskiej](https://www.vatican.va/content/john-paul-ii/pl/letters/1999/documents/hf_jp-ii_let_23041999_artists.html) (dostęp: 5.12.2026).
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
