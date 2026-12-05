@@ -1,6 +1,6 @@
 # 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
 
-**Status:** pierwsza część robocza lekcji. Obejmuje metrykę trzech dokumentów i ich odczyt na potrzeby katechezy. Nie wyczerpuje tematu ani standardu pełnej lekcji; niezależna recenzja i Moodle nie były wykonane.
+**Status:** robocza lekcja. Obejmuje metrykę dokumentów i ich odczyt na potrzeby katechezy. Nie wyczerpuje tematu ani standardu pełnej lekcji; niezależna recenzja i Moodle nie były wykonane.
 
 ## 1. Od tytułu dokumentu do konkretnego ustępu
 
@@ -39,6 +39,29 @@ flowchart TD
 
 **Wariant tekstowy schematu:** nazwij pytanie, ustal metrykę i numer, przeczytaj kontekst, zapisz tezę, a dopiero później zaplanuj ćwiczenie. Nie odpowiadaj z tego fragmentu na pytanie, którego dokument tam nie podejmuje.
 
+### 2.4. Jedna niedziela, trzy komplementarne pytania
+
+Trzy dokumenty Jana Pawła II pozwalają przygotować jedną katechezę, lecz odpowiadają na różne pytania. Nie zaczynamy od rankingu tytułów: najpierw ustalamy, czy pytanie dotyczy więzi katechezy z sakramentami, znaczenia niedzielnego zgromadzenia, czy tego, jak Eucharystia buduje wspólnotę Kościoła.
+
+| Źródło i ustęp | Co wnosi do wspólnego tematu | Czego z niego tutaj nie wyprowadzamy |
+| --- | --- | --- |
+| *Catechesi Tradendae* 23 [2] | Ukazuje wewnętrzny związek katechezy z liturgią i życiem sakramentalnym. Pomaga zapytać, czy uczeń rozumie związek tego, czego się uczy, z tym, co Kościół celebruje. | Nie nakazuje jednego scenariusza lekcji ani jednego zestawu pomocy. |
+| *Dies Domini* 32–35 [3] | W perspektywie niedzieli łączy spotkanie ze Zmartwychwstałym z wymiarem zgromadzenia Kościoła. Pomaga odróżnić dzień świeckiego odpoczynku od pełnego chrześcijańskiego sensu niedzieli. | Nie ustanawia harmonogramu konkretnej parafii ani nie rozstrzyga osobistej sytuacji uczestnika. |
+| *Ecclesia de Eucharistia* 40–41 [4] | Pomaga przeczytać niedzielną Eucharystię jako wydarzenie budujące i ujawniające więź wspólnoty kościelnej. Nr 41 odsyła także do wcześniejszego *Dies Domini*. | Odsyłacz nie oznacza, że oba dokumenty można cytować wymiennie bez ustalenia ustępu. |
+
+#### 2.4.1. Krótka lekcja porównawcza
+
+Najpierw odczytaj z grupą nr 23 adhortacji i poproś o jedno zdanie o tym, czego sama informacja słowna nie zastępuje. Następnie przeczytajcie nr 35 listu i wskażcie, dlaczego mowa jest o zgromadzeniu, a nie tylko o indywidualnym nastroju. Na koniec w nr 41 encykliki odszukajcie odsyłacz do listu. Na tablicy pozostaw dwie kolumny: **o czym mówi dany ustęp** i **jaką czynność proponuje prowadzący**. To zapobiega zarówno sprowadzeniu Eucharystii do ćwiczenia integracyjnego, jak i przypisywaniu tekstowi scenariusza stworzonego przez katechetę.
+
+| Karta | Zdanie do poprawy | Rzetelna poprawka |
+| --- | --- | --- |
+| N1 | Adhortacja poleca mój konkretny arkusz. | Arkusz jest autorski, a nr 23 uzasadnia związek tematu lekcji z liturgią. |
+| N2 | W liście niedziela to jedynie czas, w którym wierzący są w tym samym budynku. | Wskaż nr 32–35 i wyjaśnij perspektywę wspólnoty zgromadzonej w dniu Pańskim. |
+| N3 | Encyklika cytuje wcześniejszy list, więc dowolny akapit listu potwierdzi zdanie z encykliki. | Podaj ustęp encykliki oraz zakres rzeczywistego odsyłacza. Nie zastępuj jednego tekstu drugim. |
+| N4 | Autorska dyskusja po katechezie zastępuje celebrację, skoro oba działania rozwijają więź. | Oddziel funkcję ćwiczenia od znaczenia Eucharystii opisanego w tych dokumentach. |
+
+Uzupełnij [kartę niedzieli (CSV)](assets/02_08_karta_niedzieli.csv) albo zapisz trzy wiersze: **ustęp / znaczenie / mój wybór dydaktyczny**. W ostatniej rubryce zaproponuj działanie możliwe bez ujawniania prywatnych praktyk uczestników. To ćwiczenie z lektury źródeł, nie rozstrzygnięcie sprawy kanonicznej, ocena uczestnictwa ani zastępstwo liturgii.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -48,16 +71,17 @@ flowchart TD
 | J3 | Uczestnik wnioskuje z nr 31 *Dies Domini*, że już ma odpowiedź na każdy spór o praktykę parafii. | Oddziel temat ustępu od sprawy wymagającej właściwego przepisu lub miejscowego rozstrzygnięcia. |
 | J4 | Dwie strony podają różne daty; jedna data jest w nazwie internetowego pliku, druga widnieje w dokumencie. | Zapisz datę dokumentu według metryki i odczytanego zakończenia. Nie traktuj parametrów ani nazwy pliku jako daty promulgacji. |
 
-Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub zapisz na papierze: **dokument / numer / sens tekstu / mój pomysł / granica wnioskowania**. Dla każdej sytuacji wskaż fragment, którego ponowny odczyt rozstrzygnie rozbieżność. W kolejnym etapie porównamy dokumenty w obrębie jednego tematu i dobudujemy zadania do lektury dłuższych fragmentów.
+Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub zapisz na papierze: **dokument / numer / sens tekstu / mój pomysł / granica wnioskowania**. Dla każdej sytuacji wskaż fragment, którego ponowny odczyt rozstrzygnie rozbieżność. W § 2.4 zastosuj ten sam sposób czytania do trzech ustępów o jednym temacie.
 
 ### 3.1. Samokontrola lektury
 
-[Trzy pytania GIFT](question-bank/02_08.gift) pozwalają sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
+[Pięć pytań GIFT](question-bank/02_08.gift) pozwalają sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
 
 ## 4. Materiały audiowizualne i źródła internetowe
 
-W tej części nie dodano nagrań. Zamiast nich trzy polskojęzyczne teksty w serwisie Stolicy Apostolskiej stanowią samodzielny wariant czytelniczy do pracy porównawczej. Odczytano wskazane miejsca 5 XII 2026 r.; nie kopiowano całości ani nie twierdzono, że sprawdzono odtwarzanie lub licencję materiału filmowego.
+W tej części nie dodano nagrań. Zamiast nich polskojęzyczne teksty w serwisie Stolicy Apostolskiej stanowią samodzielny wariant czytelniczy do pracy porównawczej. Odczytano wskazane miejsca 5 XII 2026 r.; nie kopiowano całości ani nie twierdzono, że sprawdzono odtwarzanie lub licencję materiału filmowego.
 
 1. Jan Paweł II. [Redemptor Hominis](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html). Encyklika. 4 III 1979; nr 14. Stolica Apostolska, wydanie PL.
 2. Jan Paweł II. [Catechesi Tradendae](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html). Adhortacja apostolska. 16 X 1979; nr 5–6. Stolica Apostolska, wydanie PL.
 3. Jan Paweł II. [Dies Domini](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/1998/documents/hf_jp-ii_apl_05071998_dies-domini.html). List apostolski. 31 V 1998; nr 31. Stolica Apostolska, wydanie PL.
+4. Jan Paweł II. [Ecclesia de Eucharistia](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html). Encyklika. 17 IV 2003; nr 40–41. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
