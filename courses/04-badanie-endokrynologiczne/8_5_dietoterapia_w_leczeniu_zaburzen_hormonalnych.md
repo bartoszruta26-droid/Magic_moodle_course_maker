@@ -45,9 +45,27 @@ Skorzystaj z [karty wywiadu żywieniowego](materialy/8_5_karta_wywiadu_zywieniow
 
 [Trzy pytania GIFT](question-bank/8_5.gift) sprawdzają rozróżnienie warunków życia, danych z dokumentacji i zatwierdzonego planu. Wariant tekstowy: przy każdej odpowiedzi wskaż jedno źródło i jeden brak, który należy przekazać.
 
+### 3.2. Ryzyko niedożywienia i sarkopenia: dwa pytania do dalszej oceny
+
+W §3 ćwiczyliśmy wywiad żywieniowy. Teraz rozdzielamy **ryzyko niedożywienia** od **pytania o funkcję i stan mięśni**. Jedna osoba może potrzebować oceny obu obszarów. Pytanie o jedzenie nie jest oceną siły mięśni, a zgłoszenie problemu ze wstawaniem z krzesła nie jest wynikiem pomiaru siły.
+
+W aktualizacji konsensusu GLIM po przesiewie następuje odrębna ocena cech fenotypowych (np. ubytku masy ciała lub małej masy mięśniowej) i czynników etiologicznych (np. ograniczonego spożycia lub obciążenia chorobą) [3]. Ujemny wynik oceny pojedynczej cechy nie zastępuje całej oceny. Sama siła mięśni nie jest w tym schemacie zamiennikiem oszacowania ich masy. W konsensusie EWGSOP2 niska zmierzona siła stanowi przesłankę prawdopodobnej sarkopenii, natomiast potwierdzenie wymaga oceny ilości lub jakości mięśni [4]. To odrębne ramy oceny, a nie dwie nazwy jednego wyniku. Nie podajemy tutaj progów, diagnozy ani sposobu leczenia.
+
+| Karta | Fikcyjna informacja do przekazania | Granica wnioskowania |
+| --- | --- | --- |
+| N1 | W karcie jest jedna aktualna masa ciała; osoba zgłasza niezamierzoną zmianę masy i dłuższy okres gorszego jedzenia. | Zachowaj relację i brak wartości wcześniejszej. Sam bieżący BMI, nawet jeśli nie jest niski, nie zamyka odczytu pozostałych cech. |
+| N2 | Osoba opisuje nowe trudności przy wstawaniu; w dokumentacji nie ma pomiaru siły ani masy mięśniowej. | Oddziel zgłoszone ograniczenie od pomiaru. Przekaż, co utrudniało czynność, bez przypisywania przyczyny. |
+| N3 | W formularzu przesiewowym wpisano „wymaga dalszej oceny”; nie ma dokumentu z ostatecznym rozpoznaniem. | Zapisz rezultat przesiewu i nie dodawaj rozpoznania. Określ, kto ma potwierdzić dalszy krok w organizacji opieki. |
+| N4 | W opisie badania wpisano małą siłę, ale równolegle podano ból dłoni w trakcie próby. Brak danych o ilości lub jakości mięśni. | Zachowaj zarówno wynik, jak i warunki jego uzyskania. Nie wnioskuj z niego o masie mięśniowej ani nie stawiaj rozpoznania z jednego zapisu. |
+
+**Ćwiczenie:** uzupełnij [kartę ryzyka i przekazania (CSV)](materialy/8_5_karta_ryzyka_odzywienia.csv) lub zapisz na papierze: **źródło / moment / obserwacja lub przesiew / brak / pytanie do zespołu**. Dla N1 i N4 przygotuj po jednym zdaniu rozdzielającym fakt od wniosku. Zaznacz, czy masz aktualną obserwację, zapis z wcześniejszego badania czy relację osoby. Jeśli w dokumentacji nie ma odpowiedniego badania, napisz „brak danych”, a nie „w normie”. Zastosowanie testów, interpretacja wyników i dobór postępowania pozostają w kompetencji właściwego zespołu.
+
 ## 4. Źródła i materiały
 
 1. American Diabetes Association Professional Practice Committee for Diabetes. [Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2026](https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well-being-to-Improve-Health-Outcomes-Standards-of-Care-in-Diabetes-2026). Diabetes Care. 2026;49(Suppl 1). Rozdział 5, ocena żywienia i indywidualizacja. Wytyczne USA, EN; odczyt 5 gru 2026.
 2. Diabetes Poland. [Clinical Recommendations on the Management of Individuals with Diabetes – 2026 Position Statement of Diabetes Poland](https://ptdiab.pl/zalecenia-ptd/clinical-recommendations-on-the-management-of-individuals-with-diabetes-2026-position-statement-of-diabetes-poland). DOI: 10.5114/ctd/219306. Oficjalna karta polskiego towarzystwa, odczyt 5 gru 2026. Wskazanie aktualnego dokumentu do pracy z zespołem; w ćwiczeniu nie przytaczano jego wartości liczbowych.
+
+3. Jensen GL, Cederholm T, Correia MITD, et al. [GLIM consensus approach to diagnosis of malnutrition: a 5-year update](https://onlinelibrary.wiley.com/doi/full/10.1002/jpen.2756). JPEN J Parenter Enteral Nutr. 2025. doi:10.1002/jpen.2756. Międzynarodowy konsensus, EN; odczyt 5 gru 2026.
+4. Cruz-Jentoft AJ, Bahat G, Bauer J, et al. [Sarcopenia: revised European consensus on definition and diagnosis](https://doi.org/10.1093/ageing/afy169). Age Ageing. 2019;48(1):16–31. doi:10.1093/ageing/afy169. Konsensus europejski EWGSOP2, EN; odczyt 5 gru 2026. Przytoczono jego strukturę, nie progi i nie jedyny dostępny model definicji.
 
 Nie dodano nagrania; tabelę, schemat i sceny można wykonać bez odtwarzacza. Niezależna recenzja kliniczna i test Moodle pozostają otwarte.
