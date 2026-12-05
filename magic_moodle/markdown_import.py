@@ -75,11 +75,11 @@ def _top_level_headings(
             inline = tokens[index + 1]
             title = inline.content
             if outline:
-                # Presentation-only emphasis can wrap the section number or title.
-                # Other inline constructs (e.g. a code example) stay literal.
+                # Use visible text for entities, escapes and presentation-only
+                # emphasis. Mixed markup (e.g. a code example) stays literal.
                 children = inline.children or ()
                 emphasis = {"em_open", "em_close", "strong_open", "strong_close"}
-                if any(child.type in emphasis for child in children) and all(
+                if children and all(
                     child.type in emphasis or child.type in {"text", "softbreak"}
                     for child in children
                 ):

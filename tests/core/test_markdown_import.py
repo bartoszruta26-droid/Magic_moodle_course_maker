@@ -499,3 +499,27 @@ def test_signature_source_survives_import_load_and_local_json_manifest(tmp_path)
     assert report["activities_created"] == 1
     assert [row["title"] for row in chapters] == ["1.1. Anatomia", "Podstawy", "Powtórzenie"]
     assert "".join(book["content"][row["content_file"]] for row in chapters) == lesson
+
+
+@pytest.mark.parametrize("heading", ["### 1&#46;1. Anatomia", r"### 1\.1\. Anatomia"])
+def test_outline_matches_topic_number_from_visible_heading(tmp_path, heading):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł&nbsp;1. Wstęp\n\n" + heading + "\n\n### 1.2. **Fizjologia &amp; ruch**\n",
+        encoding="utf-8",
+    )
+    module, = parse_outline(source)
+    assert module.title == "Wstęp"
+    assert [topic.number for topic in module.topics] == ["1.1", "1.2"]
+    assert module.topics[0].source.name == "1_1_anatomia.md"
+    assert module.topics[1].title == "Fizjologia & ruch"
+
+
+def test_outline_does_not_promote_example_number_written_as_inline_code(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Wstęp\n\n### `1.9.` Przykład kodu\n\n### 1.1. Anatomia\n",
+        encoding="utf-8",
+    )
+    module, = parse_outline(source)
+    assert [topic.number for topic in module.topics] == ["1.1"]
