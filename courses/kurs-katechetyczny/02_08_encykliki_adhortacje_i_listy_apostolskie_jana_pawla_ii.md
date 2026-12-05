@@ -109,6 +109,21 @@ flowchart TD
 
 **Ćwiczenie w parach.** Każda para wybiera jedną kartę, uzupełnia [arkusz porównawczy CSV](assets/02_08_karta_milosierdzia.csv) lub pracuje na kartce, a potem formułuje dwuzdaniowy wniosek. Pierwsze zdanie zaczyna od nazwy i numeru źródła; drugie wyraźnie nazywa pomysł zespołu. Druga para sprawdza, czy uczestnik nie uzależnił pomocy od ekspozycji osoby, nie utożsamił przebaczenia z rezygnacją z odpowiedzialności i nie przypisał papieżowi swojej metody. Nie należy prosić o dzielenie się osobistymi doświadczeniami krzywdy; wystarczą sytuacje fikcyjne.
 
+### 2.6. Katecheza rodzinna: świadectwo i współpraca
+
+*Catechesi Tradendae*, nr 68², mówi o swoistym i niezastępowalnym charakterze katechezy rodzinnej. Wskazuje na świadectwo życia, wspólne podejmowanie pytań i powiązanie wychowania w wierze z codziennymi sytuacjami. Nie sprowadza tej formacji do odtworzenia w domu spotkania prowadzonego w parafii. W nr 67 ten sam dokument omawia znaczenie parafii; czytanie tych dwóch ustępów obok siebie pomaga dostrzec współpracę bez zastępowania jednego środowiska drugim.
+
+*Familiaris consortio*, nr 39⁸, opisuje wychowanie chrześcijańskie jako stopniowe dojrzewanie i ukazywanie dzieciom treści wiary w powiązaniu z życiem Kościoła. W tym samym ustępie papież wskazuje na współpracę wychowawców, a nie odizolowanie rodziny. Stąd w ćwiczeniu nie pytamy: „kto ma wyręczyć drugą stronę?”, lecz „co wnosi każde środowisko i jak może pomóc drugiemu?”. Konkretne pytania, karty i tryb spotkania są propozycją redakcyjną, nie nakazem adhortacji.
+
+| Karta | Fikcyjna sytuacja | Co można zaproponować w ćwiczeniu |
+| --- | --- | --- |
+| ROD1 | Uczestnik uważa, że obecność dziecka na zajęciach sprawia, iż rozmowa w domu już nie ma znaczenia. | Porównaj role w nr 67–68. Zapisz przykład prostego nawiązania do pytania dziecka, bez powtarzania całych zajęć. |
+| ROD2 | Rodzic nie wie, jak odpowiedzieć na pytanie o treść usłyszaną w parafii. | Oddziel przyznanie, że pytanie wymaga sprawdzenia, od obietnicy natychmiastowej odpowiedzi. Zaproponuj właściwe źródło lub rozmowę z katechetą. |
+| ROD3 | Grupa chce oceniać wszystkie rodziny na podstawie publicznej prezentacji prywatnych praktyk. | Oddziel cele formacji od metody kontroli. Zaproponuj zadanie na fikcyjnym przykładzie, bez obowiązku ujawniania życia domowego. |
+| ROD4 | W ogłoszeniu podano, że papież wymaga wypełnienia konkretnej karty na każdy tydzień. | Popraw przypis i pozostaw kartę jako dobrowolny pomysł grupy, nie przypisuj narzędzia źródłu. |
+
+Wypełnij [kartę współpracy (CSV)](assets/02_08_karta_katechezy_rodzinnej.csv). Najpierw nazwij tezę i numer dokumentu. Następnie zaproponuj jeden wykonalny krok w modelowej sytuacji i powiedz, czego z tekstu nie da się rozstrzygnąć, np. organizacji zajęć lub danych, jakich wymaga miejscowy program. W parach porównaj odpowiedzi bez opisywania prywatnego życia uczestników. Dla prowadzącego kryterium jest jasne rozdzielenie źródła, interpretacji i metody ćwiczenia, nie zgodność praktyk domowych z jednym szablonem.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -122,16 +137,17 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 
 ### 3.1. Samokontrola lektury
 
-[Dziesięć pytań GIFT](question-bank/02_08.gift) pozwala sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
+[Dwanaście pytań GIFT](question-bank/02_08.gift) pozwala sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
 
 ## 4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [audiencja generalna Leona XIV, 12 VIII 2026](https://www.youtube.com/watch?v=FIHxpLgbIH0), Vatican News, YouTube. Zweryfikowano tytuł, kanał wydawcy oraz identyfikator filmu we [wpisie wydarzenia Stolicy Apostolskiej](https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/8/12/udienza-generale.html); 5 XII 2026. Nie potwierdzono odtwarzania, języka ścieżki audio, napisów ani licencji. Nie kopiowano i nie osadzano nagrania w kursie. Jest to późniejsza audiencja, nie dokument Jana Pawła II. **Wariant równoważny:** [polski tekst audiencji](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260812-udienza-generale.html), akapity o niedzieli i odsyłacz do nr 75, a następnie [polski tekst listu](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/1998/documents/hf_jp-ii_apl_05071998_dies-domini.html). Temat ćwiczenia: rozróżnienie autora cytatu i autora wypowiedzi, która ten cytat przywołuje.
 
 1. Jan Paweł II. [Redemptor Hominis](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html). Encyklika. 4 III 1979; nr 14. Stolica Apostolska, wydanie PL.
-2. Jan Paweł II. [Catechesi Tradendae](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html). Adhortacja apostolska. 16 X 1979; nr 5–6. Stolica Apostolska, wydanie PL.
+2. Jan Paweł II. [Catechesi Tradendae](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html). Adhortacja apostolska. 16 X 1979; nr 5–6, 23, 67–68. Stolica Apostolska, wydanie PL.
 3. Jan Paweł II. [Dies Domini](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/1998/documents/hf_jp-ii_apl_05071998_dies-domini.html). List apostolski. 31 V 1998; nr 31. Stolica Apostolska, wydanie PL.
 4. Jan Paweł II. [Ecclesia de Eucharistia](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html). Encyklika. 17 IV 2003; nr 40–41. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 5. Leon XIV. [Audiencja generalna: Rok liturgiczny](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260812-udienza-generale.html). 12 VIII 2026. Tekst PL, Stolica Apostolska; część o niedzieli i przypis 2, odczyt 5 XII 2026.
 6. Jan Paweł II. [Dives in misericordia](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html). Encyklika. 30 XI 1980; nr 14. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 7. Jan Paweł II. [Novo millennio ineunte](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html). List apostolski. 6 I 2001; nr 50. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
+8. Jan Paweł II. [Familiaris consortio](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html). Adhortacja apostolska. 22 XI 1981; nr 39. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
