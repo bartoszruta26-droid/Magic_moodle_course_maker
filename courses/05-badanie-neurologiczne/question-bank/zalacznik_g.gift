@@ -33,3 +33,15 @@
 =Zmienił się kompromis pomiędzy czułością a swoistością w tym zbiorze.#Nie jest to ogólna rekomendacja wyboru progu.
 ~W obu grupach zmieniła się liczba rzeczywiście chorych.#Zmieniła się reguła wyniku testu, nie stan według standardu odniesienia.
 }
+
+::NEU_ZG_07::Publikacja podaje trafność, ale nie opisuje obserwacji zdarzeń niepożądanych. Co zapisać w arkuszu? {
+~Brak zdarzeń.#Nie można zastąpić braku raportowania zerem.
+=Wyniku nie podano.#Nieobecna informacja nie opisuje częstości.
+~Bezpieczeństwo zostało dowiedzione przez wysoką trafność.#Trafność i obserwacja zdarzeń to różne informacje.
+}
+
+::NEU_ZG_08::W fikcyjnym przykładzie standard wykonano u 24 osób, pełną obserwację opisano u 20, w tym jedno zdarzenie. Który zapis jest wierny danym? {
+=Jedno zdarzenie na dwadzieścia osób obserwowanych i cztery osoby bez pełnego zapisu.#Oddziel grupę obserwowaną od pozostałych.
+~Jedno zdarzenie na dwadzieścia cztery osoby bez żadnych braków.#Nie przypisuj braku zdarzenia osobom bez pełnej obserwacji.
+~Cztery osoby z definicji nie miały zdarzeń.#Brak obserwacji nie rozstrzyga wyniku.
+}

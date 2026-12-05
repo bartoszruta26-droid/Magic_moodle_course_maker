@@ -128,6 +128,19 @@ W tym przykładzie wyższa czułość przy B idzie w parze z niższą swoistośc
 
 **Ćwiczenie:** uzupełnij [kartę progów (CSV)](materialy/zalacznik-g-progi.csv) albo policz z tabeli, ile było fałszywie dodatnich przy każdym progu. Przy A: 3, przy B: 9. Następnie zapisz dwa oddzielne zdania: „co zmieniło się po zastosowaniu innej reguły do tych samych danych?” oraz „jakiego sprawdzenia nadal brakuje?”. W drugim zdaniu wskaż ocenę na odrębnych danych, z uprzednio ustalonym progiem i jawnie opisaną populacją. Nie zastępuj tego ponownym przeliczeniem tego samego zbioru.
 
+### G.3.7. Zdarzenia niepożądane: zero nie jest brakiem danych
+
+STARD 2015 [19], pkt 25, uwzględnia raportowanie zdarzeń niepożądanych związanych z wykonaniem ocenianego testu lub standardu odniesienia. W ćwiczeniu sprawdź **dla której procedury**, **u ilu osób** i **w jak określonym oknie** prowadzono obserwację. Tak opisane zero to wynik dotyczący danej obserwacji, a nie dowód, że metoda nie może powodować zdarzeń. Jeśli autorzy w ogóle nie podali tej informacji, pole pozostaje nieznane.
+
+| Karta | Fikcyjny zapis | Co można porównać? |
+| --- | --- | --- |
+| H1 | U wszystkich 40 wykonano test A i odnotowano brak zdarzeń w czasie wykonania. | Można zapisać 0/40 w podanym oknie. Nie znamy wyniku poza nim. |
+| H2 | Autorzy podali trafność testu A, ale nie wspomnieli o obserwacji zdarzeń. | Nie można dopisać zera ani zastąpić danych wynikiem trafności. |
+| H3 | Standard odniesienia wykonano u 24 osób, osób z kompletną obserwacją było 20; jedno zdarzenie wpisano w tej grupie. | Zachowaj 1/20 wśród obserwowanych; u czterech nie ma pełnego zapisu. Nie przenoś automatycznie wyniku na 24 osoby. |
+| H4 | W jednej grupie odnotowywano zdarzenia tylko podczas procedury, w drugiej także po jej zakończeniu. | Nie uznawaj odmiennych okien za równoważne; podaj, czego dotyczy każdy licznik. |
+
+**Ćwiczenie:** uzupełnij [kartę obserwacji (CSV)](materialy/zalacznik-g-zdarzenia.csv) i zapisz osobno: *zero przy określonej obserwacji* i *brak informacji*. W H3 wskaż, ilu osób dotyczy brak pełnego zapisu, nie zgadując ich wyniku. Te liczby są wymyślone i nie opisują ryzyka żadnego badania neurologicznego.
+
 ## G.4. Przegląd przed kolejną edycją
 
 1. Potwierdź tytuł, wydawcę, wersję lub datę aktualizacji na stronie dokumentu. Jeśli widzisz jedynie datę przeglądu serwisu, nie wpisuj jej jako daty zalecenia.

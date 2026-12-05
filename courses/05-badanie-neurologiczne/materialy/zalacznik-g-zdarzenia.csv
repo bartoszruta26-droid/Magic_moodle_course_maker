@@ -1,0 +1,5 @@
+id,procedura,obserwowani,zdarzenia,brak_pelnej_obserwacji,opis
+H1,Test A,40,0,0,Tylko czas wykonania
+H2,Test A,nie podano,nie podano,nie podano,Brak raportowania nie jest zerem
+H3,Standard odniesienia,20,1,4,Jedno zdarzenie wśród obserwowanych
+H4,Dwie procedury,nie podano,nie podano,nie podano,Różne okna obserwacji
