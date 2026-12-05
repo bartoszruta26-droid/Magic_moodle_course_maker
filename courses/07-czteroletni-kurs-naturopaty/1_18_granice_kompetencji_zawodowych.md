@@ -45,10 +45,27 @@ flowchart TD
 
 **Próba zwrotna:** uczestnik formułuje granicę roli i jeden wykonalny następny krok. Obserwator wskazuje, czy treść odróżnia zgłoszenie od rozpoznania i informację o kontakcie od uzyskania opieki. W scenie G2 ocenia przede wszystkim brak zwłoki, nie zdolność nazwania choroby. W rzeczywistej sytuacji należy stosować instrukcje dyspozytora i działania pierwszej pomocy odpowiednie do sytuacji.
 
+### 3.1. Granica dokumentacji: fikcyjna scenka to nie prawdziwy przypadek bez imienia
+
+W pracy z rzeczywistą sprawą może być potrzebna dokumentacja dostępna osobom uprawnionym. Ćwiczenie ma jednak inny cel: sprawdzić, czy uczestnik potrafi nazwać swoją rolę i bezpieczny następny krok. Nie potrzebuje nazwiska, historii leczenia ani autentycznego dokumentu. Na potrzeby kursu budujemy fikcję od początku, zamiast przepisywać rzeczywisty przypadek i usuwać z niego pojedyncze pola.
+
+Polska wersja RODO [4] rozróżnia pseudonimizację, w której przypisanie danych do osoby wymaga dodatkowych informacji, od danych anonimowych opisanych w motywie 26. Przy ocenie identyfikowalności nie wystarczy spojrzeć na imię i nazwisko: liczą się także informacje, które można racjonalnie powiązać. Artykuł 5 dotyczy m.in. celu i niezbędnego zakresu przetwarzania. Wniosek dla kursanta jest prosty: nie obiecuj, że usunięcie nagłówka lub użycie inicjału czyni materiał anonimowym. Nie kopiuj rzeczywistych danych do ćwiczenia, komunikatora ani generatora.
+
+| Karta | Materiał w fikcyjnej redakcji | Co zrobić? |
+| --- | --- | --- |
+| FS1 | Z rzeczywistej historii usunięto nazwisko, lecz zostawiono dokładny czas i nietypowe zdarzenie z małej grupy. | Nie używaj takiego materiału. Zbuduj niezależną fikcję zachowującą tylko pytanie o granicę roli. |
+| FS2 | Kod zastępuje nazwisko, ale istnieje oddzielna tabela łącząca go z osobą. | Nie nazywaj materiału anonimowym ani nie przenoś go do ćwiczenia. Do dydaktyki wystarczy nowa scenka bez klucza. |
+| FS3 | Zaproponowano zdjęcie prawdziwego dokumentu z zakrytym tytułem. | Nie używaj zrzutu. Od podstaw przygotuj kartę z fikcyjną prośbą, bez fragmentów dokumentu i bez wizerunku. |
+| FS4 | Scenka składa się wyłącznie z fikcyjnego zdania „Czy mogę odstawić lek?” i kodu ćwiczenia. | Pozostaw fikcyjny, minimalny zakres. Oceniaj odpowiedź o granicy roli, nie dopisuj danych dla realizmu. |
+
+Skorzystaj z [karty fikcyjnej scenki (CSV)](media/1_18_karta_fikcyjnej_scenki.csv) albo zapisz: cel dydaktyczny, niepotrzebny element i bezpieczny odpowiednik. W parach sprawdźcie, czy po zmianach wciąż da się ocenić tę samą umiejętność. Ćwiczenie nie jest oceną zgodności z RODO konkretnej organizacji ani wskazaniem podstawy do udostępnienia rzeczywistych danych.
+
 ## 4. Materiały audiowizualne i źródła internetowe
 
 1. Ministerstwo Zdrowia. [Wyjaśnienia Ministerstwa Zdrowia w sprawie zmian w Polskiej Klasyfikacji Działalności (PKD)](https://www.gov.pl/web/zdrowie/wyjasnienia-ministerstwa-zdrowia-w-sprawie-zmian-w-polskiej-klasyfikacji-dzialalnosci-pkd2) [Internet]. 30 sty 2025 [cyt. 4 gru 2026]. Oficjalna informacja, PL. Porównaj opis klasyfikacji i uprawnienia; komunikat nie rozstrzyga sytuacji indywidualnej.
 2. Centrum e-Zdrowia. [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke) [Internet; cyt. 4 gru 2026]. Publiczna informacja dla pacjentów, PL, Polska. Wskaż przykłady natychmiastowego zagrożenia i właściwą rolę numerów 112 i 999.
 3. Narodowy Fundusz Zdrowia. [Nocna i świąteczna opieka zdrowotna](https://www.nfz.gov.pl/dla-pacjenta/na-ratunek/) [Internet; cyt. 4 gru 2026]. Informacja organizacyjna, PL, Polska. Porównaj doraźną konsultację z ratownictwem. Nie podawaj niezweryfikowanej dostępności konkretnej placówki.
+
+4. Parlament Europejski i Rada UE. [Rozporządzenie (UE) 2016/679](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=celex%3A32016R0679) [Internet; cyt. 5 gru 2026]. Motyw 26, art. 4 pkt 5 i art. 5 ust. 1 lit. b–c. Oficjalny tekst PL; w kursie służy wyłącznie do odróżnienia pojęć.
 
 Nie dodano filmu. Wszystkie zadania można wykonać z dostępnych tekstów. Nie kopiowano grafik ani nagrań. Niezależna recenzja i pilotaż w Moodle pozostają otwarte.

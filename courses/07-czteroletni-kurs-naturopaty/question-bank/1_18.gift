@@ -21,3 +21,15 @@
 ~Produkt na pewno wywołał dolegliwość#Do tego wniosku brakuje oceny.
 ~Problem na pewno jest niegroźny#Takiego wniosku nie daje sama relacja.
 }
+
+::NAT_01_18_05::Z prawdziwej historii usunięto imię, ale zachowano datę i nietypowe zdarzenie z małej grupy. Co zrobić na potrzeby zajęć? {
+=Opracować niezależną fikcyjną scenkę, która ćwiczy tę samą umiejętność.#Tak. Ukrycie imienia nie wystarcza do wykluczenia identyfikacji.
+~Skopiować historię, bo brak imienia przesądza o anonimowości.#Połączenie pozostałych szczegółów może nadal identyfikować osobę.
+~Dopisać losowy kod i załączyć kopię dokumentu.#Kod nie usuwa informacji znajdujących się w kopii.
+}
+
+::NAT_01_18_06::Uczestnik ma przećwiczyć odmowę samodzielnej zmiany leczenia. Jak przygotować materiał? {
+=Wymyślić krótkie fikcyjne pytanie bez historii i danych identyfikacyjnych.#Tak. Do oceny tej umiejętności nie trzeba rzeczywistej dokumentacji.
+~Poprosić grupę o przyniesienie prawdziwych wypisów z zakrytą pierwszą stroną.#Inne strony mogą zawierać dane; materiał nie jest konieczny do ćwiczenia.
+~Zachować prawdziwą treść zdarzenia i zmienić tylko nazwę miejscowości.#Zmiana pojedynczego pola nie gwarantuje fikcyjności ani anonimowości.
+}
