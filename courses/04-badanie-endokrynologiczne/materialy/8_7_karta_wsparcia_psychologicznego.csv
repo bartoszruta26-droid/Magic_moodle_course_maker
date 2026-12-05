@@ -1,0 +1,5 @@
+id,zapis_fikcyjny,warstwa,co_odnotowac
+P1,Obciążenie wymaganiami leczenia,Relacja osoby,Zgłoszona trudność bez etykiety
+P2,Wynik wskazuje potrzebę rozmowy,Przesiew,Oddzielić wynik od dalszej oceny
+P3,Omówiona opcja bez decyzji,Ustalenie nieukończone,Nie wpisywać zgody ani odbytej konsultacji
+P4,Ocena osoby wspierającej,Inne źródło relacji,Wyraźnie oznaczyć źródło

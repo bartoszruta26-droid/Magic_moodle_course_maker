@@ -1071,6 +1071,9 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Monitorowanie tolerancji wysiłku
 
 ### 8.7. Psychoterapia i wsparcie psychologiczne
+
+[Otwórz szkic 8.7](8_7_psychoterapia_i_wsparcie_psychologiczne.md) · [Karta wsparcia (CSV)](materialy/8_7_karta_wsparcia_psychologicznego.csv) · [3 pytania GIFT](question-bank/8_7.gift)
+
 - Wsparcie pacjentów z chorobami przewlekłymi
 - Adaptacja do diagnozy i leczenia
 - Praca z lękiem, depresją i zaburzeniami obrazu ciała

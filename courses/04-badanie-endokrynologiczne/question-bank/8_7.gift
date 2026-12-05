@@ -1,0 +1,17 @@
+::ENDO_08_07_01::Co można zapisać po relacji o przytłoczeniu codziennymi wymaganiami leczenia? {
+~Rozpoznanie depresji bez dalszej oceny.#Zgłoszone doświadczenie nie zastępuje oceny.
+=Obciążenie opisane przez osobę oraz jego znany kontekst.#To wiernie oddaje treść rozmowy bez etykiety.
+~Brak motywacji jako fakt kliniczny.#Nie zastępuj relacji oceną zachowania.
+}
+
+::ENDO_08_07_02::Czy sygnał z przesiewu jest ukończoną oceną specjalisty? {
+=Nie. Oznacz wynik jako przesiewowy i zapisz faktycznie ustalony kolejny krok.#To odrębne etapy.
+~Tak, jeśli użyto uznanego kwestionariusza.#Narzędzie przesiewowe nie zmienia celu badania.
+~Tak, o ile zespół wspomniał o konsultacji.#Wzmianka nie jest oceną.
+}
+
+::ENDO_08_07_03::Co odnotować, jeśli konsultację omówiono, lecz osoba nie zdecydowała? {
+~Konsultacja odbyła się.#Brak dowodu wykonania.
+~Osoba wyraziła zgodę.#Samo omówienie nie jest zgodą.
+=Decyzja jest otwarta, a możliwość konsultacji została omówiona.#Zapis nie przesądza wyniku rozmowy.
+}
