@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-05T17:35:22Z",
+  "lastUpdatedUtc": "2026-12-05T19:14:23Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "00dc73ce93ec561eba3b97da4409d566af7a4d66",
+  "verifiedContentHead": "935bbfe615d7a45eeb08a09c7ecc14dc597ba3ca",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6",
-    "budgetMinutes": 32,
+    "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "8e3b19cf2c93f340c66d9b0fe1c9a1a9f98b7b68",
+    "baseline": "f8c8e1a37bba0138c3d05675309f02112a1411ff",
     "baselineCi": "not re-run on baseline",
-    "mediaMetadataVerifiedNew": 1,
+    "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
       "2.2": 10,
       "2.3": 10,
@@ -103,30 +103,30 @@
         "formationScenarios": 4
       },
       "2.8": {
-        "chars": 41902,
-        "beforeSources": 36072,
-        "tables": 16,
+        "chars": 44556,
+        "beforeSources": 38495,
+        "tables": 17,
         "mermaid": 3,
         "svg": 0,
         "gift": 20,
-        "references": 18,
-        "cases": 52,
+        "references": 19,
+        "cases": 56,
         "videos": 1,
-        "state": "draft; §2.10.1 Toruń 1999 compares two genres, four CSV scenarios, audio metadata and textual alternative only; recenzja, Moodle and playback pending",
+        "state": "draft; §2.14 Centesimus annus nr 35, karta ZG1–4; poniżej 50 tys. znaków, recenzja, Moodle i odtwarzanie otwarte",
         "audio": 1
       }
     },
-    "contentCi": "not run for this edit",
+    "contentCi": "not run; local HTML, CSV and GIFT/XML validated",
     "giftValidatedBankScope": "lesson 2.8 only in this run",
-    "startedAtUtc": "2026-12-05T17:33:18Z",
-    "deadlineAtUtc": "2026-12-05T18:05:18Z",
-    "mediaMetadataLevel": "no new media in this run"
+    "startedAtUtc": "2026-12-05T19:12:15.045Z",
+    "deadlineAtUtc": "2026-12-05T19:47:15.045Z",
+    "mediaMetadataLevel": "new text source; no new AV"
   },
   "next": [
     {
       "id": "KAT-02-08-DRAFT",
       "state": "READY",
-      "work": "§2.10.1 i metadane audio Toruń sprawdzone; tekstowa ścieżka dostępna. Następne: niepowielone zasoby, niezależna recenzja; bez ponownego zliczania audio. Zachować bank 20 pytań."
+      "work": "§2.14 zysku i godności sprawdzony; kolejne: niepowielone zasoby, niezależna recenzja, autoryzowany Moodle. Zachowaj bank 20 pytań."
     },
     {
       "id": "KAT-02-07-DRAFT",
@@ -175,7 +175,7 @@
     }
   ],
   "commits": [
-    "00dc73ce93ec561eba3b97da4409d566af7a4d66"
+    "935bbfe615d7a45eeb08a09c7ecc14dc597ba3ca"
   ],
   "references": [
     "course.md",
@@ -194,7 +194,7 @@
     "courses/kurs-katechetyczny/assets/02_02_trzy_kroki_scenariusza.svg": "b93639d426cd3444f58f416481b033c6f3f7d5d3",
     "courses/kurs-katechetyczny/audit/01_08_01_10_audyt.md": "734c0975f1957988781d3c0cb48f5b82d67c1b89",
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "5859d922db36eca6a09a1dd295de7715d014835d",
-    "courses/kurs-katechetyczny/course.md": "d73c8f93ed3ff272b2fc6642b60bee11bdbdfea9",
+    "courses/kurs-katechetyczny/course.md": "df9ab89ed529afc3b162f41db7028eca45c9714b",
     "courses/kurs-katechetyczny/01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md": "8a9be13611ba38940d234ad65d782bb5e776f833",
     "courses/kurs-katechetyczny/assets/01_12_test_zmiany_kontaktu.svg": "2e597998969792af5e62a003134b24995f440c74",
     "courses/kurs-katechetyczny/assets/02_02_karta_porownania_kanonu.csv": "f1b1f9e0ddb28f8f61fc26334be610016f0e13f0",
@@ -244,7 +244,7 @@
     "courses/kurs-katechetyczny/assets/02_07_mapowanie_inicjacji.svg": "1d4a71e70822d5b34e0d60d853f3619504bf0f7e",
     "courses/kurs-katechetyczny/assets/02_07_karta_dialogu_o_inicjacji.csv": "d84586d9b8e9b2da0d703ed9126b547e0acb74b0",
     "courses/kurs-katechetyczny/assets/02_07_karta_odpowiedzialnosci_katechetycznej.csv": "90a24c4422d115fa992778494f0aec294f122211",
-    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "15f39379784425d374e8a73042a5be9dfb14af74",
+    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "29f0de38afb2c28b01a205fed09686788477dbbd",
     "courses/kurs-katechetyczny/assets/02_08_karta_odczytu_dokumentu.csv": "7189e8233477c2fc15228ec0f65a847e7a268664",
     "courses/kurs-katechetyczny/question-bank/02_08.gift": "37d4eb37f4a140e77cde67077a1c30ad99e747c8",
     "courses/kurs-katechetyczny/assets/02_08_karta_niedzieli.csv": "de957c0eb5c195704f8e0c204cd08b8d1a485ec4",
@@ -258,8 +258,9 @@
     "courses/kurs-katechetyczny/assets/02_08_karta_odczytu_dziela.csv": "f12add4a05ada12d2721e6de30c69a099e8655fc",
     "courses/kurs-katechetyczny/assets/02_08_karta_osadu_sumienia.csv": "f43ec463a168151ce70d6d9f66d293d2614bdb81",
     "courses/kurs-katechetyczny/assets/02_08_karta_dialogu_miedzyreligijnego.csv": "e7a1a1e2a6ae0cfa86816e62107ddd1713e2b3a5",
-    "courses/kurs-katechetyczny/assets/02_08_karta_torun_1999.csv": "38524fc645894eb86dda750b006649245225ea7f"
+    "courses/kurs-katechetyczny/assets/02_08_karta_torun_1999.csv": "38524fc645894eb86dda750b006649245225ea7f",
+    "courses/kurs-katechetyczny/assets/02_08_karta_zysku_i_godnosci.csv": "1209405575c02c125edb17fdd9de4c9e4c5f4140"
   },
-  "operationKey": "KAT-02-08-TORUN-20261205T1730Z",
+  "operationKey": "KAT-02-08-ZYSK-20261205T1911Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
