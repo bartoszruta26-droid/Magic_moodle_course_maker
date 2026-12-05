@@ -187,7 +187,7 @@
 - **1.8.** Medycyna oparta na doświadczeniu klinicznym — [50 podrozdziałów, recenzja otwarta](1_8_medycyna_oparta_na_doswiadczeniu_klinicznym.md)
 - **1.9.** Medycyna spersonalizowana — [50 podrozdziałów, pogłębienie i recenzja otwarte](1_9_medycyna_spersonalizowana.md)
 - **1.10.** Medycyna holistyczna — [50 podrozdziałów, 9. przebieg redakcyjny obejmuje audyt; recenzja kliniczna otwarta](1_10_medycyna_holistyczna.md)
-- **1.11.** Medycyna rodzinna i środowiskowa — do opracowania
+- **1.11.** [Medycyna rodzinna i środowiskowa](1_11_medycyna_rodzinna_i_srodowiskowa.md) — treść robocza, uzupełniono ćwiczenie o dostępie do POZ; niezależna weryfikacja otwarta · [Karta dostępu do POZ (CSV)](media/1_11_karta_dostepu_do_poz.csv) · [3 pytania GIFT](question-bank/1_11.gift)
 - **1.12.** [Medycyna społeczna](1_12_medycyna_spoleczna.md) — istnieje 50 numerowanych podrozdziałów; ocena merytoryczna nie wynika z licznika
 - **1.13.** [Medycyna stylu życia](1_13_medycyna_stylu_zycia.md) — w opracowaniu: żywienie, ruch, sen, stres, profilaktyka związana z tytoniem i alkoholem oraz ocena dowodów
 - **1.14.** [Medycyna humanitarna](1_14_medycyna_humanitarna.md) — szkic: zasady humanitarne, granice ról, dostępna komunikacja i quiz GIFT
@@ -196,7 +196,7 @@
 - **1.17.** [Kompetencje zawodowe naturopaty](1_17_kompetencje_zawodowe_naturopaty.md) — szkic: KZiS, PKD, dokument ukończenia, uprawnienie i cztery karty ćwiczeniowe
 - **1.18.** [Granice kompetencji zawodowych](1_18_granice_kompetencji_zawodowych.md) — szkic: informacja, decyzja kliniczna, właściwa ścieżka pomocy i cztery sceny
 - **1.19.** [Współpraca interdyscyplinarna](1_19_wspolpraca_interdyscyplinarna.md) — szkic: przekazanie pytania, potwierdzenie odbioru i sprawdzenie zrozumienia
-- **1.20.** [System kwalifikacji zawodowych w ochronie zdrowia](1_20_system_kwalifikacji_zawodowych_w_ochronie_zdrowia.md) — szkic: karta ZRK, walidacja, certyfikowanie i odrębne sprawdzenie uprawnień · [Porównanie dwóch opisów (CSV)](media/1_20_porownanie_opisow_kwalifikacji.csv) · [Karta poziomu PRK (CSV)](media/1_20_karta_poziomu_prk.csv) · [12 pytań GIFT](question-bank/1_20.gift) · [Karta dostępności oceny (CSV)](media/1_20_karta_dostepnosci_oceny.csv) · [Karta dowodu walidacji (CSV)](media/1_20_karta_dowodu_walidacji.csv)
+- **1.20.** [System kwalifikacji zawodowych w ochronie zdrowia](1_20_system_kwalifikacji_zawodowych_w_ochronie_zdrowia.md) — szkic: karta ZRK, walidacja, certyfikowanie i odrębne sprawdzenie uprawnień · [Porównanie dwóch opisów (CSV)](media/1_20_porownanie_opisow_kwalifikacji.csv) · [Karta poziomu PRK (CSV)](media/1_20_karta_poziomu_prk.csv) · [15 pytań GIFT](question-bank/1_20.gift) · [Karta wersji dowodu (CSV)](media/1_20_karta_wersji_dowodu.csv) · [Karta dostępności oceny (CSV)](media/1_20_karta_dostepnosci_oceny.csv) · [Karta dowodu walidacji (CSV)](media/1_20_karta_dowodu_walidacji.csv)
 
 ## Protokół opracowania rozdziałów
 

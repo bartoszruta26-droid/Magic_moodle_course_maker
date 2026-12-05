@@ -1,0 +1,17 @@
+::NAT_01_11_01::Co potwierdza sam zapis wysłania prośby do przychodni? {
+=Że prośbę wysłano.#Nie potwierdza to odbioru ani terminu.
+~Że placówka wyznaczyła termin.#Brakuje odpowiedzi placówki.
+~Że kontakt już się odbył.#Wysłanie wiadomości nie jest realizacją uzgodnionego kontaktu.
+}
+
+::NAT_01_11_02::Termin jest potwierdzony, ale osoba zgłasza brak dojazdu. Jaki opis jest rzetelny? {
+~Dostęp jest zapewniony, bo jest termin.#Termin nie usuwa zgłoszonej bariery.
+=Jest termin, ale możliwość dotarcia pozostaje niepotwierdzona.#Zachowaj oba fakty i zapytaj o akceptowalne rozwiązanie organizacyjne.
+~Osoba na pewno zrezygnowała z kontaktu.#Nie podano jej decyzji.
+}
+
+::NAT_01_11_03::Osoba potwierdziła, że zna termin i ma plan dojazdu. Co wykazano? {
+~Że kontakt z przychodnią się odbył.#Do potwierdzenia realizacji potrzeba osobnej informacji.
+~Że problem zdrowotny został rozwiązany.#Karta nie obejmuje oceny klinicznej.
+=Że plan kontaktu jest uzgodniony.#Nie jest to jeszcze dowód realizacji.
+}
