@@ -109,6 +109,26 @@ mod gift_block_tests {
         assert_eq!(&input[start..=end], "{=A {😀} ~B}");
     }
     #[test]
+    fn escaped_backslash_parity_and_byte_offsets() {
+        for count in 0..=32 {
+            let prefix = format!("Ż😀{}", "\\".repeat(count));
+            let input = format!("{prefix}{{A}} {{B}}");
+            let (start, end) = gift_block(input.as_bytes()).unwrap();
+            let expected = if count % 2 == 0 { "{A}" } else { "{B}" };
+            assert_eq!(&input[start..=end], expected);
+            assert_eq!(start, if count % 2 == 0 { prefix.len() } else { prefix.len() + 4 });
+        }
+    }
+
+    #[test]
+    fn deeply_nested_and_size_limited_fragments() {
+        let input = format!("{}{}", "{".repeat(8192), "}".repeat(8192));
+        assert_eq!(gift_block(input.as_bytes()), Ok((0, input.len() - 1)));
+        assert_eq!(gift_block(&vec![b'{'; MAX_BYTES + 1]), Err(ScanError::TooLarge));
+        assert_eq!(gift_block(b"{A}\xff"), Err(ScanError::InvalidUtf8));
+    }
+
+    #[test]
     fn malformed() {
         for input in ["", "abc", "{abc", "{abc\\}", "\\{abc}"] {
             assert_eq!(gift_block(input.as_bytes()), Err(ScanError::UnclosedBlock));
