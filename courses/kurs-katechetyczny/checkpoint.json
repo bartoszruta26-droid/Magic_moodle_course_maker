@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-05T22:27:23.579Z",
+  "lastUpdatedUtc": "2026-12-05T23:34:46.790Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "c3d80e4024ddae56a64500316f08da1d7f707d0a",
+  "verifiedContentHead": "bca6f51967e291583a8ef04dc9961194d1437921",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "6eb07a3df805b18b409c87c90bd6b8d60e1359d8",
-    "baselineCi": "not re-run on baseline",
+    "baseline": "c2689297c9d0e5cd70bf3a35cfd0dd46e4a406bc",
+    "baselineCi": "not rerun",
     "mediaMetadataVerifiedNew": 1,
     "lessonMedia": {
       "2.2": 10,
@@ -21,7 +21,7 @@
       "2.5": 10,
       "2.6": 2,
       "2.7": 2,
-      "2.8": 4
+      "2.8": 5
     },
     "mediaPlayback": {
       "1038667317": "public Vimeo; first ~5.5 seconds progressed, English auto-caption track and timestamped transcript present; no full audio or syncing review; Spanish caption variant not counted",
@@ -34,7 +34,8 @@
       "FIHxpLgbIH0": "Publisher title/channel and Vatican iframe ID; no playback, audio language, CC or reuse confirmation",
       "PR II/1999/1/237H": "JP2online publisher archive metadata confirmed, PL MP3 31:42; text record N/2/8/582 accepted for educational alternative, playback/captions/reuse not verified.",
       "PR II/1997/1/200H": "JP2online / Polish Radio, Polish audio, MP3 and 54:59 confirmed from catalogue; playback/captions/reuse not tested; Vatican Polish homily section 2 accepted as text alternative.",
-      "PR II/1997/1/774": "JP2online / Polish Radio, PL MP3 3:43:12 whole item, metadata only, duration of cited segment, playback/captions/reuse not tested"
+      "PR II/1997/1/774": "JP2online / Polish Radio, PL MP3 3:43:12 whole item, metadata only, duration of cited segment, playback/captions/reuse not tested",
+      "PR II/2002/1/274H": "metadata and separate Vatican Polish source; no playback, captions or reuse confirmed"
     },
     "giftValidatedNew": 0,
     "giftValidatedBankTotal": 20,
@@ -105,31 +106,31 @@
         "formationScenarios": 4
       },
       "2.8": {
-        "chars": 60195,
-        "beforeSources": 51954,
+        "chars": 62920,
+        "beforeSources": 53763,
         "tables": 19,
         "mermaid": 2,
         "svg": 1,
         "gift": 20,
-        "references": 19,
+        "references": 23,
         "cases": 68,
         "videos": 1,
-        "state": "draft; fourth separate media item verified in catalogue; playback, independent review and Moodle outstanding",
-        "audio": 3
+        "state": "draft; five distinct media records with metadata, independent review and Moodle outstanding",
+        "audio": 4
       }
     },
-    "contentCi": "not run; local Pandoc HTML, four CSV rows, visual SVG render and existing 20 GIFT/60 XML feedback verified",
+    "contentCi": "not verified at checkpoint",
     "giftValidatedBankScope": "lesson 2.8 only in this run",
-    "startedAtUtc": "2026-12-05T20:34:36.591Z",
-    "deadlineAtUtc": "2026-12-05T21:09:36.591Z",
-    "mediaMetadataLevel": "new original SVG; no new audio/video",
-    "completedWorkItems": 2
+    "startedAtUtc": "2026-12-05T23:33:05.977Z",
+    "deadlineAtUtc": "2026-12-06T00:08:05.977Z",
+    "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
+    "completedWorkItems": 1
   },
   "next": [
     {
       "id": "KAT-02-08-DRAFT",
       "state": "READY",
-      "work": "§2.17.1: materiały archiwalne z Dukli i alternatywa tekstowa, teraz 4 pozycje AV. Dalsza niezależna recenzja, materiały i autoryzowany test Moodle; 20 GIFT bez zmian."
+      "work": "§2.5.1: homilia z Łagiewnik (równoważny tekst PL), 5 AV. Potrzebne jeszcze źródła, sprawdzenie nagrań, recenzja i Moodle; 20 GIFT bez zmian."
     },
     {
       "id": "KAT-02-07-DRAFT",
@@ -178,7 +179,7 @@
     }
   ],
   "commits": [
-    "c3d80e4024ddae56a64500316f08da1d7f707d0a"
+    "bca6f51967e291583a8ef04dc9961194d1437921"
   ],
   "references": [
     "course.md",
@@ -187,9 +188,9 @@
     "audit/02_05_proba_moodle.md"
   ],
   "blobs": {
-    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "93fa2eb5bd05e1aa3e3d15ee6e44c205b411712b",
-    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "f96c279502251a830555709d257bcb8f4680358e"
+    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "ff4b95b1cfeb805d9a8c3d5040f57d9ec8fd2a73",
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "ba79f0328b9860aa6728d1f73830f605bad505cb"
   },
-  "operationKey": "KAT-02-08-DUKLA-20261205T2230Z",
+  "operationKey": "KAT-02-08-LAGIEWNIKI-20261205T2330Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
