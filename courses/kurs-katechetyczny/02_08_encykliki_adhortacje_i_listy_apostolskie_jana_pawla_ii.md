@@ -321,6 +321,12 @@ Dwa teksty Jana Pawła II pozwalają przećwiczyć różnicę między odczytanie
 
 W [karcie świadectwa i godności (CSV)](assets/02_08_karta_swiadectwa_i_godnosci.csv) oddziel **zdanie o tekście, odsyłacz i granicę wniosku**. Wariant bez pliku: przeczytaj na głos po jednym zdaniu z każdego źródła, następnie zapisz własną parafrazę po polsku i oznacz jej pochodzenie. Uczestnicy nie muszą ujawniać osobistych doświadczeń. Fikcyjne sceny nie przypisują określonej roli społecznej wszystkim kobietom ani nie wydają sądów o konkretnych osobach.
 
+#### 2.16.1. Od tytułu duchowego do decyzji liturgicznej: dwa różne rodzaje świadectwa
+
+Po przeczytaniu *Mulieris dignitatem* nr 16 sięgnij do dekretu z 3 VI 2016, prot. 257/16 [21]. Dekret dotyczy kalendarza rzymskiego: zachowuje datę 22 lipca, a obchodowi św. Marii Magdaleny nadaje rangę święta. To decyzja liturgiczna późniejsza niż list Jana Pawła II, nie dodatkowy epizod z J 20. Nie zmieniaj w streszczeniu „święta” na „uroczystość”. Nie przenoś też bez sprawdzenia zakresu decyzji na kalendarze innych tradycji.
+
+**Próba porównawcza.** Jedna osoba przygotowuje zdanie o tym, czego dowiadujemy się o świadectwie Marii Magdaleny z nr 16 listu apostolskiego. Druga zapisuje, co zmienia dekret i czego nie zmienia w dacie obchodu. Trzecia sprawdza, czy odsyłacz prowadzi do dokumentu, a nie tylko do omówienia. Można wykorzystać [komunikat Biura Prasowego Stolicy Apostolskiej](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2016/06/10/160610b.html) do orientacji, ale ustalenie zakresu oprzyj na [tekście dekretu](https://www.vatican.va/roman_curia/congregations/ccdds/documents/sanctae-m-magdalenae-decretum_en.pdf#page=1). Polski opis w tym akapicie wystarcza do ćwiczenia bez czytania angielskiego; nie jest urzędowym przekładem.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -366,3 +372,5 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 
 19. Jan Paweł II. [Mulieris dignitatem](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1988/documents/hf_jp-ii_apl_15081988_mulieris-dignitatem.html). List apostolski. 15 VIII 1988; nr 16. Stolica Apostolska, wydanie EN; parafraza PL, odczyt 5 XII 2026.
 20. Jan Paweł II. [List do kobiet](https://www.vatican.va/content/john-paul-ii/en/letters/1995/documents/hf_jp-ii_let_29061995_women.html). List. 29 VI 1995; nr 3–4. Stolica Apostolska, wydanie EN; parafraza PL, odczyt 5 XII 2026.
+
+21. Kongregacja ds. Kultu Bożego i Dyscypliny Sakramentów. [Dekret w sprawie obchodu św. Marii Magdaleny](https://www.vatican.va/roman_curia/congregations/ccdds/documents/sanctae-m-magdalenae-decretum_en.pdf#page=1). Prot. 257/16. 3 VI 2016. Tekst EN, odczyt 5 XII 2026.
