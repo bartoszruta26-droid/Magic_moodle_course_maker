@@ -735,6 +735,21 @@ Dlaczego aplikacja telefonu nie zastępuje kalibrowanego pomiaru?
 
 Nagła utrata słuchu wymaga pilnej konsultacji.
 
+### 1.11.18.A. Mapa hałasu a zdarzenie z jednej nocy
+
+W ocenie danych środowiskowych oddziel: długookresowy wskaźnik przypisany do miejsca, pojedynczy zapis danego zdarzenia i relację osoby o warunkach w mieszkaniu. Każde źródło opisuje coś innego. W załączniku I dyrektywy 2002/49/WE wskaźnik nocny Lnight odnosi się do długookresowego poziomu dla pór nocnych [1]. Nie jest maksimum z wybranej nocy, pomiarem wewnątrz konkretnego pokoju ani wynikiem badania słuchu.
+
+| Karta | Dane fikcyjne | Wniosek w granicach danych |
+| --- | --- | --- |
+| HA1 | Mapa podaje wskaźnik nocny, osoba zgłasza pojedyncze głośne zdarzenie. | Zapisz oba źródła. Wskaźnik długookresowy nie potwierdza ani nie wyklucza tego zdarzenia. |
+| HA2 | Jeden zapis dotyczy punktu na zewnątrz, a drugi pokoju o nieudokumentowanych warunkach. | Zaznacz różne miejsca. Nie przenoś wartości ze źródła zewnętrznego wprost do wnętrza. |
+| HA3 | Pomiar orientacyjny pochodzi z telefonu, bez danych o ustawieniu ani kalibracji. | Opisz go jako orientacyjny. Nie zastępuj nim profesjonalnej oceny ani wyniku mapowania. |
+| HA4 | Osoba zgłasza wielokrotne wybudzenia, ale nie podaje ich czasu ani źródła dźwięku. | Zachowaj relację i brak informacji. Nie rozstrzygaj przyczyny po samym opisie. |
+
+Uzupełnij [kartę porównania danych o hałasie (CSV)](media/1_11_karta_porownania_halasu.csv). Ustal **źródło / miejsce / przedział czasu / co odnotowano / co pozostaje nieznane**. Następnie zapisz pytanie, które doprecyzuje opis bez kwestionowania relacji osoby. Ćwiczenie nie ustala limitów prawnych, nie służy do pomiarów w terenie ani do decyzji klinicznych.
+
+1. Parlament Europejski i Rada. [Dyrektywa 2002/49/WE odnosząca się do oceny i zarządzania poziomem hałasu w środowisku](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=celex%3A32002L0049). Załącznik I, pkt 2. EUR-Lex, PL; odczyt 5 gru 2026.
+
 ## Aneks dydaktyczny — ocena środowiskowa
 
 ```mermaid

@@ -51,3 +51,15 @@
 ~Wpisać zero w rubryce kosztu ogrzewania.#Brak danych nie jest zerem.
 ~Użyć kwoty za prąd jako pełnego kosztu ogrzewania.#Zakresy nie są tożsame.
 }
+
+::NAT_01_11_10::Czy wskaźnik Lnight z mapy jest maksymalnym odczytem w wybranej nocy? {
+~Tak, wskaźnik opisuje tylko najgłośniejsze zdarzenie.#Inny jest okres i sposób opisu.
+=Nie. To wskaźnik długookresowy dla pór nocnych.#Nie zastępuje odczytu konkretnego zdarzenia.
+~Tak, jeśli osoba pamięta moment obudzenia.#Relacja nie zmienia definicji wskaźnika.
+}
+
+::NAT_01_11_11::Co można zapisać z relacji o nocnych wybudzeniach bez znanego źródła dźwięku? {
+=Relację osoby oraz brak czasu lub źródła, jeśli ich nie ustalono.#Nie zamieniaj relacji w rozpoznanie przyczyny.
+~Potwierdzoną przyczynę wybudzeń.#Nie ustalono związku przyczynowego.
+~Nie było wybudzeń, skoro brakuje zapisu instrumentalnego.#Brak pomiaru nie unieważnia relacji.
+}
