@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" role="img" aria-labelledby="title description">
+  <title id="title">Świadectwo i godność: trzy pytania</title>
+  <desc id="description">Najpierw scena Marii Magdaleny w Ewangelii Jana, potem jej odczytanie przez Jana Pawła II, następnie osobny społeczny postulat Listu do kobiet. Każde pole wskazuje własne źródło.</desc>
+  <rect x="0" y="0" width="1000" height="410" fill="#f3f5f9"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#152332">
+    <text x="42" y="60" font-size="32" font-weight="bold">Świadectwo i godność</text>
+    <text x="43" y="98" font-size="21">Zapisz, które źródło odpowiada na które pytanie.</text>
+    <g fill="#ffffff" stroke="#1b4e64" stroke-width="2">
+      <rect x="42" y="132" width="278" height="170" rx="14"/>
+      <rect x="361" y="132" width="278" height="170" rx="14"/>
+      <rect x="680" y="132" width="278" height="170" rx="14"/>
+    </g>
+    <g font-size="20" font-weight="bold" fill="#1b4e64">
+      <text x="64" y="171">1 · Świadectwo</text>
+      <text x="383" y="171">2 · Interpretacja</text>
+      <text x="702" y="171">3 · Życie społeczne</text>
+    </g>
+    <g font-size="20">
+      <text x="64" y="221">Kto przekazuje wieść?</text>
+      <text x="383" y="221">Jak odczytano scenę?</text>
+      <text x="702" y="221">Jaki pada postulat?</text>
+      <text x="64" y="270">J 20,16–18</text>
+      <text x="383" y="270">Mulieris dignitatem 16</text>
+      <text x="702" y="270">List do kobiet 3–4</text>
+    </g>
+    <path d="M325 217h27m-8-7 8 7-8 7 M644 217h27m-8-7 8 7-8 7" fill="none" stroke="#1b4e64" stroke-width="3"/>
+    <text x="42" y="358" font-size="21">Wspólny motyw godności nie znosi różnic między źródłami.</text>
+  </g>
+</svg>

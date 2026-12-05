@@ -300,6 +300,27 @@ W homilii zamykającej Kongres Eucharystyczny Jan Paweł II wychodzi od tekstów
 
 **Ćwiczenie bez ścieżki audio:** otwórz [polski tekst homilii, nr 2](https://www.vatican.va/content/john-paul-ii/pl/homilies/1997/documents/hf_jp-ii_hom_19970601_statio-orbis.html). Podkreśl fragment o tym, co jest celebrowane, a w encyklice nr 23 zaznacz fragment o tym, kim stają się uczestnicy we wspólnocie Kościoła. Napisz po jednym zdaniu z numerem ustępu i odnośnikiem biblijnym. Wspólny motyw nie oznacza, że oba teksty cytują ten sam werset ani że późniejsza encyklika ma ten sam gatunek i zadanie co homilia. [Nagranie archiwalne](https://jp2online.pl/obiekt/vi-pielgrzymka-jana-pawla-ii-do-polski-homilia-wygloszona-przez-jana-pawla-ii-podczas-mszy-sw-na-placu-kongresowym-zamykajacej-kongres-eucharystyczny-wroclaw-01-06-1997%3BT2JqZWN0OjE1MjE%3D) jest opcjonalne: do oceny pracy wystarczy tekst i nie trzeba wskazywać minuty nagrania.
 
+### 2.16. Od świadectwa Marii Magdaleny do pytania o godność w życiu społecznym
+
+Dwa teksty Jana Pawła II pozwalają przećwiczyć różnicę między odczytaniem wydarzenia biblijnego a nazwaniem współczesnej niesprawiedliwości. Nie zaczynamy od deklaracji, co autor „na pewno powiedziałby dzisiaj”. Najpierw ustalamy gatunek, czas powstania, adresata i dokładny ustęp. Później możemy zapytać, jak przełożyć wniosek na konkretne zachowanie w fikcyjnej grupie katechetycznej.
+
+**Krok pierwszy: przeczytaj J 20,16–18 i nr 16 listu apostolskiego *Mulieris dignitatem* [19].** W opowieści według Jana Maria Magdalena rozpoznaje Zmartwychwstałego, gdy zwraca się do niej po imieniu, a potem przekazuje uczniom to, co jej powiedział. Papież odczytuje to powierzenie świadectwa w związku z godnością i powołaniem kobiet. Nie sprowadzaj sceny do tematu pobocznego: odnotuj, kto widzi, kto mówi i kto przyjmuje wiadomość. Nie utożsamiaj określenia „apostołka apostołów” w tym ustępie z kompletnym opisem urzędów kościelnych. Wykładnia funkcji i posług wymaga innych tekstów i innego pytania.
+
+**Krok drugi: znajdź postulat w *Liście do kobiet*, nr 3–4 [20].** List powstał w 1995 r. przed konferencją w Pekinie. Dziękczynienie i uznanie wkładu kobiet nie zamykają tematu. Autor nazywa przeszkody w życiu publicznym i wskazuje konkretne obszary sprawiedliwości, m.in. wynagrodzenie za tę samą pracę i możliwości awansu. Gdy kursant mówi „tu jest tylko pochwała”, poproś o odszukanie postulatu, którego nie widać w takim streszczeniu. Nie zamieniaj jednak apelu społecznego w twierdzenie o aktualnym prawie ani w ocenę konkretnej instytucji bez danych.
+
+![Trzy pola: świadectwo w J 20, interpretacja w Mulieris dignitatem 16 i pytanie społeczne w Liście do kobiet 3–4.](assets/02_08_swiadectwo_i_godnosc.svg)
+
+**Wersja tekstowa schematu:** zapisz kolejno świadectwo w scenie biblijnej, odczytanie tej sceny w liście apostolskim i osobny postulat społeczny w liście z 1995 r. Do każdego zdania dopisz źródło. Dwa teksty papieskie traktuj jako powiązane, ale nie zamienne.
+
+| Scena fikcyjna | Co trzeba skorygować? | Pytanie do źródła |
+| --- | --- | --- |
+| GD1. Uczeń opisuje Marię Magdalenę wyłącznie jako biernego świadka. | Pominięto, że otrzymuje i przekazuje wiadomość. | Jakie czasowniki opisują jej działanie w J 20,16–18? |
+| GD2. Prowadzący przypisuje tekstowi J 20 gotowy wykaz funkcji w parafii. | Relację ewangeliczną zamieniono w szczegółowy regulamin. | Co o świadectwie wynika z tekstu, a czego należałoby szukać w innych źródłach? |
+| GD3. Prezentacja przytacza podziękowanie z *Listu do kobiet*, potem orzeka, że nie ma postulatów społecznych. | Wniosek oparto tylko na jednym fragmencie. | Jaki konkretny postulat autor przedstawia w nr 4? |
+| GD4. Grupa odczytuje dwa teksty i ogłasza, że zna już obowiązujące przepisy o płacach. | Pomylono nauczanie społeczne i analizę aktualnego prawa. | Jak zapisać stanowisko dokumentu bez przypisywania mu mocy ustawy? |
+
+W [karcie świadectwa i godności (CSV)](assets/02_08_karta_swiadectwa_i_godnosci.csv) oddziel **zdanie o tekście, odsyłacz i granicę wniosku**. Wariant bez pliku: przeczytaj na głos po jednym zdaniu z każdego źródła, następnie zapisz własną parafrazę po polsku i oznacz jej pochodzenie. Uczestnicy nie muszą ujawniać osobistych doświadczeń. Fikcyjne sceny nie przypisują określonej roli społecznej wszystkim kobietom ani nie wydają sądów o konkretnych osobach.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -342,3 +363,6 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 17. Jan Paweł II. [Centesimus annus](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html). Encyklika. 1 V 1991; nr 35. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 
 18. Jan Paweł II. [Homilia na zakończenie 46. Międzynarodowego Kongresu Eucharystycznego](https://www.vatican.va/content/john-paul-ii/pl/homilies/1997/documents/hf_jp-ii_hom_19970601_statio-orbis.html). Wrocław, 1 VI 1997; nr 2. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
+
+19. Jan Paweł II. [Mulieris dignitatem](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1988/documents/hf_jp-ii_apl_15081988_mulieris-dignitatem.html). List apostolski. 15 VIII 1988; nr 16. Stolica Apostolska, wydanie EN; parafraza PL, odczyt 5 XII 2026.
+20. Jan Paweł II. [List do kobiet](https://www.vatican.va/content/john-paul-ii/en/letters/1995/documents/hf_jp-ii_let_29061995_women.html). List. 29 VI 1995; nr 3–4. Stolica Apostolska, wydanie EN; parafraza PL, odczyt 5 XII 2026.
