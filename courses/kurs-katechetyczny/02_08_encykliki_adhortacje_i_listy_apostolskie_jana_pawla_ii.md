@@ -261,6 +261,20 @@ flowchart TD
 
 **Próba dla prowadzącego.** Otwórz [kartę dialogu międzyreligijnego](assets/02_08_karta_dialogu_miedzyreligijnego.csv). Dla każdej sceny odnotuj rodzaj spotkania, jedno właściwe źródło z numerem ustępu, a następnie zdanie, które należy doprecyzować lub usunąć. Ćwiczenie dotyczy fikcyjnych scen, nie klasyfikowania osób w grupie. Gdy pojawia się pytanie o konkretną praktykę liturgiczną lub sakramentalną, zapisz je do sprawdzenia w odpowiednich źródłach zamiast odpowiadać przez analogię.
 
+### 2.14. Centesimus annus: dobry wynik finansowy nie wystarcza do oceny pracy
+
+W *Laborem exercens* nr 6 punktem wyjścia jest osoba jako podmiot pracy. W *Centesimus annus* nr 35 Jan Paweł II podejmuje inne pytanie: jak oceniać funkcjonowanie przedsiębiorstwa, które osiąga zysk. Dostrzega uzasadnioną funkcję zysku jako sygnału, ale nie pozwala potraktować go jako jedynego sprawdzianu. Poprawny rachunek może współistnieć z poniżaniem pracowników. To dwa uzupełniające się fragmenty Magisterium społecznego, nie dwa identyczne wywody ani gotowy plan budżetowy.
+
+| Pytanie do grupy | Co odczytujemy z dokumentów? | Co pozostaje do sprawdzenia w przykładzie? |
+| --- | --- | --- |
+| Co sygnalizuje poprawny rachunek? | *Centesimus annus* nr 35 uznaje dodatnią funkcję wyniku ekonomicznego. | Jaki okres i jaką część działalności obejmuje zestawienie? Nie opisuje ono samo warunków pracy. |
+| Dlaczego pytamy także o ludzi? | *Laborem exercens* nr 6 kieruje uwagę na osobę pracującą. *Centesimus annus* nr 35 wprost odróżnia dobry rachunek od poszanowania człowieka. | Czy sposób organizacji pracy pozwala zgłosić problem bez upokorzenia lub nacisku? |
+| Czy oba dokumenty nakazują jedną decyzję dla każdego projektu? | Wskazują, czego nie wolno pominąć w ocenie. | Konkretny wybór organizacyjny wymaga znajomości okoliczności. Nie przypisujemy papieżowi autorskich propozycji z ćwiczenia. |
+
+**Próba katechetyczna.** Fikcyjna spółdzielnia podsumowała program, pokazując nadwyżkę. Jedna osoba zwróciła uwagę, że nie może zgłosić trudności bez narażenia się na publiczną ocenę. Prowadzący prosi o dwie odpowiedzi: co można potwierdzić na podstawie rachunku, a o co trzeba zapytać osobno. Uczestnik nie ma obowiązku rozstrzygać prawdziwości zarzutu. Ma zauważyć, że dobry wynik finansowy nie jest dowodem dobrych relacji ani odpowiedzią na trudność, którą zgłoszono. W odwrotnej scenie organizator dba o ludzi, ale rachunek nie pozwala utrzymać projektu. Wtedy również nie należy pomijać jednego z dwóch pytań.
+
+**Zadanie dla prowadzącego:** rozdaj [kartę zysku i godności](assets/02_08_karta_zysku_i_godnosci.csv). Poproś, by grupa nazwała najpierw ustęp źródłowy, potem fakt z fikcyjnego opisu i dopiero na końcu własną propozycję. Dobry wynik ćwiczenia nie zależy od przyjęcia jednego modelu ekonomicznego, lecz od tego, czy uczestnicy potrafią odróżnić twierdzenie dokumentu od jego zastosowania do konkretnej historii.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -298,3 +312,4 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 14. Jan Paweł II. [Veritatis splendor](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html). Encyklika. 6 VIII 1993; nr 59–62. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 15. Jan Paweł II. [Redemptoris missio](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html). Encyklika. 7 XII 1990; nr 55–57. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 16. Dykasteria Nauki Wiary. [Droga nadziei](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260916_nota-cammino-speranza_pl.html). Nota. 16 IX 2026. Ustępy omawiające dokumenty Dialog i misja oraz Dialog i głoszenie. Wydanie PL, odczyt 5 XII 2026.
+17. Jan Paweł II. [Centesimus annus](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html). Encyklika. 1 V 1991; nr 35. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
