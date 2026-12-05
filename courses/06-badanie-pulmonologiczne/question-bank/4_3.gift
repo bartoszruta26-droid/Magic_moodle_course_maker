@@ -1,0 +1,17 @@
+::PUL_04_03_01::Do jakiej liczby odnosi się zmianę FEV₁ w technicznym kryterium ERS/ATS? {
+=Do odpowiedniej wartości należnej FEV₁.#To nie jest wynik pomiaru sprzed leku.
+~Do wyniku po leku.#Wynik po leku służy do obliczenia różnicy, nie jest tym mianownikiem.
+~Do wartości należnej FVC.#Mianownik dotyczy tego samego parametru co różnica.
+}
+
+::PUL_04_03_02::Zmiana FEV₁ odpowiada dokładnie dziesięciu procentom jego wartości należnej. Czy przekracza techniczny próg ERS/ATS? {
+=Nie. Warunek wymaga wartości większej niż dziesięć procent.#Równość nie jest przekroczeniem progu.
+~Tak. Próg definiuje co najmniej dziesięć procent.#Standard posługuje się warunkiem większym niż.
+~Tak, i to rozpoznaje astmę.#Techniczne kryterium odpowiedzi nie jest samo w sobie rozpoznaniem.
+}
+
+::PUL_04_03_03::W raporcie brak wiarygodnego FEV₁ po leku. Co wpisujesz do karty ćwiczeniowej? {
+=Odnotowuję brak obliczalnej zmiany FEV₁ i pytam o jakość drugiego zestawu.#Brak wyniku nie jest równy zeru ani wartości wyjściowej.
+~Wpisuję zmianę zero, bo programu nie da się uruchomić ponownie.#Nie wykonano porównania, więc nie znamy wielkości zmiany.
+~Wnioskuję, że nie ma astmy.#Brak porównania nie daje podstaw do rozpoznania ani wykluczenia.
+}
