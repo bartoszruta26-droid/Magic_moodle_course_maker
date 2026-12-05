@@ -538,9 +538,11 @@ def test_export_keeps_question_source_bytes_when_comments_accompany_content(tmp_
     quiz.mkdir()
     (quiz / "quiz.yaml").write_text("questions_file: synthetic.GIFT\n", encoding="utf-8")
     raw = "$CATEGORY: próbna\n// komentarz roboczy\n\n::test::Próba? {=Tak ~Nie}\n"
-    (quiz / "synthetic.GIFT").write_text(raw, encoding="utf-8")
-    manifest = course_manifest(load_course(source))
-    assert manifest["sections"][0]["activities"][0]["content"] == {"synthetic.GIFT": raw}
+    for line_ending in ("\n", "\r\n"):
+        authored = raw.replace("\n", line_ending)
+        (quiz / "synthetic.GIFT").write_bytes(authored.encode("utf-8"))
+        manifest = json.loads(to_course_json(load_course(source)))
+        assert manifest["sections"][0]["activities"][0]["content"] == {"synthetic.GIFT": authored}
 
 def test_cli_does_not_replace_manifest_when_declared_course_description_is_missing(tmp_path, capsys):
     from magic_moodle.cli import main

@@ -109,7 +109,9 @@ def _load_activity_resource(section_path: Path, kind: str, ref: str) -> tuple[di
                 if isinstance(questions_file, str):
                     path = _safe_path(target, questions_file, str(config_path))
                     if path.is_file():
-                        content[questions_file] = _read_text(path, max_bytes=2 * 1024 * 1024)
+                        content[questions_file] = _read_text(
+                            path, max_bytes=2 * 1024 * 1024, preserve_line_endings=True,
+                        )
 
     elif kind == "file" and target.is_file():
         if target.stat().st_size > 5 * 1024 * 1024:
