@@ -267,6 +267,19 @@ Skrócona wersja tekstowa jest użyteczna tylko wtedy, gdy nadal pozwala obserwo
 
 **Samokontrola:** [bank GIFT 16.13](question-bank/16_13.gift) zawiera m.in. pytania o moment wydania karty i o różnicę między opisem a demonstracją. Plik jest roboczym materiałem dla prowadzącego, nie quizem uczestnika.
 
+### 16.13.11.2. Przerwana stacja: odróżnij brak obserwacji od zaobserwowanego błędu
+
+Karta awaryjna z §16.13.11.1 pomaga ustalić, czy można odtworzyć ten sam cel. Zanim to zrobisz, zachowaj zapis pierwszej próby. **„Nie oceniono” oznacza, że nie ma podstawy do oceny wskazanego kryterium. Nie oznacza zera punktów ani pozytywnego wyniku.** Jeżeli oceniany krok był możliwy, jego warunki wystąpiły i oceniający widział zachowanie niespełniające kryterium, zapisz to osobno. Oddzielenie obserwacji od decyzji pozwala omówić zdarzenie bez uzupełniania pamięci prowadzącego domysłem. Ramę oceny i omówienia symulacji opisują standardy INACSL; poniższe oznaczenia są autorską konwencją tego ćwiczenia, nie regułą akredytacji.⁷⁻⁸
+
+| Fikcyjna karta | Co rzeczywiście zaszło | Jak zapisać ten etap |
+| --- | --- | --- |
+| T1 | W symulacji pojawił się uzgodniony sygnał przerwania. Uczestnik zatrzymał zadanie; instruktor nie udostępnił dalszej części po zatrzymaniu. | Reakcja na sygnał została zaobserwowana i może być oceniona według klucza. Dalsza czynność „nieoceniona”; nie żądaj wykonania jej mimo sygnału przerwania. |
+| T2 | Prowadzący nie podał karty B. Uczestnik nie miał możliwości odniesienia się do informacji z tej karty. | Zapisz błąd organizacji i brak warunku obserwacji. Nie oceniaj reakcji na kartę, której nie podano. |
+| T3 | Kartę B podano w planowanej fazie, ogłoszono fikcyjny sygnał zatrzymania, a uczestnik mimo tego kontynuował czynność w scenariuszu. Oceniający widział oba zdarzenia. | Odnotuj warunek, kolejność i konkretne zachowanie. Zapis dotyczy obserwowanego odstępstwa w symulacji, nie ogólnej oceny przydatności zawodowej osoby. |
+| T4 | Jeden oceniający widział ostatni krok, drugi nie miał widoku na stację. | Pierwszy zapis ma podać obserwację, drugi ma zaznaczyć brak widoczności. Nie uśredniaj „widział” i „nie widział” jako dwóch ocen tego samego zachowania. |
+
+**Ćwiczenie:** uzupełnij [kartę niepełnej obserwacji (CSV)](materialy/16_13_karta_niepelnej_obserwacji.csv) lub cztery rubryki: **warunek / czy można było obserwować / co faktycznie zapisano / czego nie ustalono**. Przy T1 zaznacz osobno zachowanie związane z bezpieczeństwem i czynność późniejszą. Przy T2 ustal, jak odnotować korektę scenariusza, jeśli potrzebna będzie nowa próba: z odrębnym oznaczeniem próby, a nie nadpisaniem pierwszego zapisu. Prowadzący rozpatruje ważność próby według ustalonego programu. Ćwiczenie nie zmienia progów, zasad egzaminu ani uprawnień klinicznych. Wszystkie karty są fikcyjne; nie odtwarzaj ryzyka upadku ani objawów na innych osobach.
+
 ## 16.13.12. Materiały audiowizualne i źródła internetowe
 
 Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpowiedź metadanych potwierdziły tytuły i kanał, nie odtwarzanie ani napisy. Filmy są przykładami komunikacji z USA; nie stanowią protokołów leczenia ani źródeł zakresu zawodowego w Polsce. Dostępność i prawo do dalszego wykorzystania sprawdzamy przed powieleniem; tu tylko linkujemy. Polski opis zadania wraz z tekstem wydawcy lub alternatywą kursu pozwala zrealizować ćwiczenie bez odtwarzania.

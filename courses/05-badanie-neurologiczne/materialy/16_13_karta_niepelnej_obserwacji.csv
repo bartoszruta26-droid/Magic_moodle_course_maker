@@ -1,0 +1,5 @@
+id,warunek,obserwacja,zapis_oceny,granica
+T1,sygnał przerwania podany,zatrzymanie zaobserwowane,reakcja do oceny według klucza,czynność po zatrzymaniu nieoceniona
+T2,karty B nie podano,nie było warunku oceny,brak obserwacji,nie przypisywać wyniku za reakcję na kartę
+T3,karta B i sygnał podane zgodnie z planem,obserwator widział kontynuację,odstępstwo do opisania według kryterium,bez uogólnienia na kompetencje zawodowe
+T4,drugi oceniający nie widział ostatniego kroku,dostępna obserwacja jednej osoby,osobne zapisy dwóch oceniających,nie uśredniać braku dowodu z obserwacją
