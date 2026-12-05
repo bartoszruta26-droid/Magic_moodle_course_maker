@@ -125,3 +125,15 @@
 ~Opis potwierdza pełne wykonanie czynności.#Nie ma obserwacji wykonania.
 ~Nieodbyta demonstracja dowodzi braku umiejętności.#Brak okazji nie jest wynikiem negatywnym.
 }
+
+::NEURO_16_13_niepelna_obserwacja_stop::Uczestnik zatrzymał symulację po uzgodnionym sygnale. Dalszej czynności nie podejmowano. Jak rozdzielić zapis kryteriów? {
+=Zapisać zaobserwowaną reakcję na sygnał, a dalszą czynność oznaczyć jako nieocenioną.#Oba kryteria mają różną dostępność dowodu.
+~Zaliczyć dalszą czynność, ponieważ reakcja na sygnał była właściwa.#Właściwe zatrzymanie nie dowodzi wykonania kolejnego etapu.
+~Uznać zatrzymanie za błąd z powodu niezakończenia stacji.#To pomija warunek zatrzymania, który należało zastosować.
+}
+
+::NEURO_16_13_niepelna_obserwacja_karta::Prowadzący nie podał karty B i nie było możliwości zareagowania na jej informację. Jaki zapis jest rzetelny? {
+~Wystawić ocenę niedostateczną za brak reakcji na kartę.#Warunek oceny nie wystąpił.
+=Odnotować brak warunku obserwacji i zachować odrębny zapis ewentualnej powtórki.#Wynik pierwszej próby nie może być dopowiedziany wynikiem z późniejszego czasu.
+~Uznać reakcję za poprawną, skoro wcześniejszy fragment poszedł dobrze.#Wcześniejsza obserwacja nie obejmowała karty B.
+}
