@@ -228,3 +228,15 @@
 ~Uznać że osoba odmówiła współpracy#Brak możliwości odpowiedzi nie jest odmową.
 ~Zapisać krok jako wykonany#Odtworzenie informacji nie potwierdza jej wykonania.
 }
+
+::NEURO_16_12_sprostowanie_nowe_zrodlo::Po przekazaniu sprawy świadek podał po raz pierwszy godzinę zauważenia zmiany. Poprzedni zapis poprawnie wskazywał brak tej informacji. Co zrobić w symulacji? {
+=Zapisać uzupełnienie z czasem uzyskania i źródłem relacji bez zamiany czasu zauważenia w czas początku.#Nowy fakt nie zmienia tego, co wiarygodnie wiedziano w chwili pierwszego zapisu.
+~Zastąpić poprzedni wpis tak, jakby godzinę znano od początku.#Traci się prawdziwy ślad tego, kiedy informacja dotarła.
+~Nadać relacji status potwierdzonego czasu początku.#Świadek podał czas zauważenia, niekoniecznie początku.
+}
+
+::NEURO_16_12_sprostowanie_brak_potwierdzenia::Podano poprawkę dotyczącą strony obserwacji. Jest wpis o wysłaniu, ale odbiorca nie odpowiedział. Jaki stan zapisać? {
+~Przekazanie zakończone, bo poprawkę wysłano.#Wysłanie nie jest potwierdzeniem odbioru ani zrozumienia.
+=Poprawkę wysłano; nie potwierdzono jej odbioru. Dalszy kontakt według uzgodnionego sposobu w scenie.#Oddziel fakt nadania od dowodu, że właściwa osoba przyjęła treść sprostowania.
+~Wiadomość została prawidłowo zrozumiana, bo zapis jest czytelny.#Czytelność nie potwierdza faktycznej reakcji odbiorcy.
+}
