@@ -217,6 +217,20 @@ Po przeczytaniu zbiorczej czułości i swoistości sprawdź **skład obu grup**,
 
 **Ćwiczenie:** w [karcie spektrum uczestników](materialy/zalacznik-g-spektrum-uczestnikow.csv) wskaż, w której grupie brakuje danych, oraz czy brak dotyczy nasilenia, rozpoznań alternatywnych czy obu. Porównując dwa raporty, nie przypisuj różnicy samemu testowi bez porównania uczestników i warunków. Nie zmieniaj postępowania klinicznego na podstawie fikcyjnych liczb.
 
+### G.3.13. Liczebność planowana, włączona i analizowana
+
+Punkt 18 STARD 2015 dotyczy **planowanej liczebności i sposobu jej ustalenia** [19]. Raport może opisać przyjętą częstość badanego stanu, spodziewaną trafność i założoną precyzję. Jeżeli autorzy podają tylko liczbę osób, które zbadano, nie znamy z tego ani planu, ani założeń. Nie dopisuj ich na podstawie końcowego wyniku. Punkt 19 dotyczy natomiast faktycznego przepływu uczestników, co pomaga odróżnić osoby włączone od osób ujętych w konkretnej analizie [19].
+
+| Liczba | Gdzie jej szukać? | Czego nie zastępuje? |
+|---|---|---|
+| Planowana | Metody, protokół lub uzasadnienie rekrutacji | Liczby rzeczywiście włączonych |
+| Włączona | Wyniki i diagram przepływu | Mianownika każdej analizy |
+| Analizowana dla danej miary | Wyniki z podanym mianownikiem i opisem braków | Planu, założeń ani powodów wyłączeń |
+
+**Model na papierze.** Plan obejmował 100 osób, włączono 80, a 65 znalazło się w analizie z dostępnymi obiema ocenami. Jeżeli 20 z tych 65 miało badany stan według standardu odniesienia, to w tym modelu mianownik czułości wynosi 20, nie 65, 80 ani 100. Nie zakładaj, że 15 osób pominiętych w analizie nie miało badanego stanu. Powód wyłączenia, ewentualne inne analizy i rzeczywistą niepewność trzeba sprawdzić w raporcie.
+
+**Ćwiczenie:** w [karcie planu liczebności](materialy/zalacznik-g-plan-liczebnosci.csv) oznacz osobno liczby planowane, włączone i analizowane. Zapisz „nie podano”, gdy nie ma podstawy do odczytu. Jeśli planu nie osiągnięto, nie uznawaj badania automatycznie za bezwartościowe; odnotuj rozbieżność i sprawdź uzyskaną precyzję oraz powody braków. Przykład nie służy do planowania badania ani podejmowania decyzji klinicznych.
+
 ## G.4. Przegląd przed kolejną edycją
 
 1. Potwierdź tytuł, wydawcę, wersję lub datę aktualizacji na stronie dokumentu. Jeśli widzisz jedynie datę przeglądu serwisu, nie wpisuj jej jako daty zalecenia.

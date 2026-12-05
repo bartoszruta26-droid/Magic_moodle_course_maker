@@ -105,3 +105,15 @@
 =Jak opisano rozkład nasilenia oraz czy podano trafność w interesującym zakresie.#Zbiorczy wynik może nie odzwierciedlać tej podgrupy.
 ~Jaki jest wynik najcięższego przypadku, bo wystarczy dla całej grupy.#Pojedynczy przypadek nie opisuje rozkładu.
 }
+
+::NEU_ZG_19::Artykuł podaje, ile osób włączono, ale nie opisuje planu. Co wynika z tej liczby? {
+=Pokazuje liczbę włączonych; planowana liczebność pozostaje nieznana.#Odpowiada to na pytanie o przebieg rekrutacji, nie o założenia.
+~Jest z definicji planowaną liczebnością.#Obie wartości mogą się różnić.
+~Jest mianownikiem każdej opublikowanej analizy.#Poszczególne analizy mogą wykorzystywać tylko część uczestników.
+}
+
+::NEU_ZG_20::W fikcyjnej analizie jest sześćdziesiąt pięć osób, z których dwadzieścia ma badany stan. Która grupa jest mianownikiem czułości w tym modelu? {
+~Wszyscy pierwotnie zaplanowani uczestnicy.#Liczba planowana nie jest mianownikiem wyniku.
+=Osoby z badanym stanem uwzględnione w analizie.#Czułość dotyczy osób z tym stanem według standardu odniesienia.
+~Osoby bez badanego stanu.#Ta grupa jest właściwa do oceny swoistości.
+}

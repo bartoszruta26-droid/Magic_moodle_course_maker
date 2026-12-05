@@ -1,0 +1,5 @@
+id,plan,wlaczeni,analizowani,pytanie_kontrolne,wniosek
+PL1,100,80,65,"Ile osób w analizie miało badany stan","Łączna liczba analizowanych nie jest mianownikiem czułości"
+PL2,nie podano,92,87,"Czy autorzy odsyłają do protokołu","Nie uznawaj 92 za zaplanowaną liczebność"
+PL3,120,120,95,"Dlaczego liczba analizowanych różni się od włączonych","Osiągnięcie celu rekrutacji nie oznacza kompletnych danych"
+PL4,50,45,45,"Jaką precyzję uzyskano i co ograniczyło rekrutację","Nieosiągnięty plan wymaga omówienia a nie automatycznego odrzucenia"
