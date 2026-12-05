@@ -541,3 +541,27 @@ def test_export_keeps_question_source_bytes_when_comments_accompany_content(tmp_
     (quiz / "synthetic.GIFT").write_text(raw, encoding="utf-8")
     manifest = course_manifest(load_course(source))
     assert manifest["sections"][0]["activities"][0]["content"] == {"synthetic.GIFT": raw}
+
+def test_cli_does_not_replace_manifest_when_declared_course_description_is_missing(tmp_path, capsys):
+    from magic_moodle.cli import main
+
+    source = tmp_path / "source"
+    course = _course(source)
+    output = tmp_path / "manifest.json"
+    export_course_json(course, output)
+    previous = output.read_bytes()
+    (source / "description.md").unlink()
+    assert main(["course-export-json", str(source), str(output)]) == 2
+    assert "description.markdown_file" in capsys.readouterr().err
+    assert output.read_bytes() == previous
+
+
+def test_export_accepts_empty_description_file_and_unconfigured_description(tmp_path):
+    source = tmp_path / "source"
+    _course(source)
+    (source / "description.md").write_text("", encoding="utf-8")
+    assert course_manifest(load_course(source))["course"]["description"] == ""
+    cfg = source / "course.yaml"
+    cfg.write_text(cfg.read_text(encoding="utf-8").split("description:")[0], encoding="utf-8")
+    (source / "description.md").unlink()
+    assert course_manifest(load_course(source))["course"]["description"] == ""

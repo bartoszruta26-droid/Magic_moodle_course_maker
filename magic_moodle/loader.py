@@ -191,12 +191,14 @@ def load_course(root: str | Path) -> Course:
 
     description = ""
     description_config = raw.get("description", {})
-    if isinstance(description_config, dict):
-        markdown_file = description_config.get("markdown_file")
-        if isinstance(markdown_file, str):
-            description_path = _safe_path(root, markdown_file, "description.markdown_file")
-            if description_path.is_file():
-                description = _read_text(description_path)
+    if isinstance(description_config, dict) and "markdown_file" in description_config:
+        markdown_file = description_config["markdown_file"]
+        if not isinstance(markdown_file, str) or not markdown_file.strip():
+            raise CourseLoadError("description.markdown_file musi być niepustą nazwą pliku.")
+        description_path = _safe_path(root, markdown_file, "description.markdown_file")
+        if not description_path.is_file():
+            raise CourseLoadError(f"description.markdown_file: brak pliku opisu {markdown_file!r}.")
+        description = _read_text(description_path)
 
     return Course(
         root=root, full_name=full_name.strip(), short_name=short_name.strip(),
