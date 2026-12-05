@@ -329,3 +329,32 @@ def test_export_requires_page_and_label_sources_without_overwriting_manifest(tmp
         (section / "page.md").write_text("", encoding="utf-8")
         data = to_course_json(load_course(root))
         assert json.loads(data)["sections"][0]["activities"][0]["content"] == {"page.md": ""}
+
+
+def test_export_requires_declared_assignment_handout(tmp_path):
+    import pytest
+
+    _course(tmp_path)
+    section = tmp_path / "sections" / "01"
+    config = section / "section.yaml"
+    config.write_text(
+        "id: s1\nname: Ćwiczenie\nmodules:\n"
+        "  - type: assignment\n    ref: a1\n    name: Zadanie\n",
+        encoding="utf-8",
+    )
+    folder = section / "a1"
+    folder.mkdir()
+    assignment = folder / "assignment.yaml"
+    destination = tmp_path / "export" / "manifest.json"
+    assignment.write_text("markdown_file: instructions.md\n", encoding="utf-8")
+    with pytest.raises(ValueError, match=r"a1.*brak zadeklarowanego pliku instrukcji"):
+        export_course_json(load_course(tmp_path), destination)
+    assert not destination.parent.exists()
+
+    (folder / "instructions.md").write_text("", encoding="utf-8")
+    data = course_manifest(load_course(tmp_path))
+    assert data["sections"][0]["activities"][0]["content"] == {"instructions.md": ""}
+
+    assignment.write_text("instructions: Instrukcja w konfiguracji\n", encoding="utf-8")
+    data = course_manifest(load_course(tmp_path))
+    assert data["sections"][0]["activities"][0]["resource"]["instructions"] == "Instrukcja w konfiguracji"

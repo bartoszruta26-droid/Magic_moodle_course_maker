@@ -57,6 +57,10 @@ def _require_export_content(activity: Activity) -> None:
         ref = activity.resource.get("questions_file")
         if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
             raise ValueError(f"Quiz {activity.ref!r}: brak pliku pytań.")
+    elif activity.kind == "assignment" and "markdown_file" in activity.resource:
+        ref = activity.resource["markdown_file"]
+        if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
+            raise ValueError(f"Zadanie {activity.ref!r}: brak zadeklarowanego pliku instrukcji.")
     elif activity.kind in {"page", "label"} and not activity.content:
         raise ValueError(f"Aktywność {activity.ref!r}: brak treści strony lub etykiety.")
     elif activity.kind == "file" and not activity.content:
