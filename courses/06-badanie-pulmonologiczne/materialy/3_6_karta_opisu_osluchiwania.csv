@@ -1,0 +1,5 @@
+id,okolica,warunki,cecha_opisu,ograniczenie,nastepny_krok_w_cwiczeniu
+S1,prawa podstawa,faza wdechu odnotowana,krótkie przerywane dźwięki,przyczyna nieustalona,zapisz stronę i fazę bez rozpoznania
+S2,okolicę zapisano w karcie,wypowiedzi w tle,dłuższy dźwięk muzyczny,faza nieustalona,zapisz cechę i ograniczenie
+S3,dostępne okolice z wyjątkiem dolnej lewej,obserwacja przerwana,nie opisano dodatkowych dźwięków w dostępnym zakresie,lewa dolna okolica bez oceny,nie rozszerzaj wniosku
+S4,wcześniej oceniany zakres z karty,nowe pogorszenie po wpisie,starszy opis bez dźwięków dodatkowych,stan aktualny nierozstrzygnięty,oddziel chwile i zastosuj ścieżkę symulacji
