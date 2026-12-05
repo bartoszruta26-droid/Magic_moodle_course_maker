@@ -139,6 +139,7 @@
 - Ruch paradoksalny i zaciąganie przestrzeni międzyżebrowych
 - Blizny, zmiany skórne i krążenie oboczne
 ### 3.4. Badanie palpacyjne
+- [Szkic: zakres oceny, porównywalność i granice opisu](3_4_badanie_palpacyjne.md)
 - Ocena bolesności i ucieplenia
 - Rozprężanie klatki piersiowej
 - Drżenie głosowe
