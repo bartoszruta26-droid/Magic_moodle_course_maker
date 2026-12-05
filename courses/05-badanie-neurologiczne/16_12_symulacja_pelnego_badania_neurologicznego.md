@@ -39,6 +39,21 @@ Rozróżnij dwa odmienne sygnały. „Alarm ćwiczebny” zmienia priorytet wewn
 
 Warunki równego dostępu: wydruk czytelny także bez koloru, możliwość odczytu na głos, dostępność karty w tekście, miejsce dla osoby używającej wózka, oświetlenie twarzy rozmówcy oraz instrukcja o alternatywnym sposobie odpowiedzi. Każdy może odmówić odgrywania czynności naruszającej jego granice; ta sama umiejętność może być pokazana na karcie lub w rozmowie. Nie nagrywamy zajęć domyślnie. Zespoły pracują na identyfikatorach stacji i fikcyjnych danych, a zasady przechowywania arkuszy określa organizator. Nie wprowadzamy nazwisk, numerów dokumentów ani danych rzeczywistych osób.
 
+### 16.12.2.1. Równoważne warianty odprawy: inny kanał, to samo zadanie
+
+Przed próbą zapisz, które zachowanie będzie obserwowane. Gdy celem jest rozróżnienie dwóch informacji o czasie, nie wymaga ono rozpoznania koloru karty ani usłyszenia pojedynczego sygnału. Można dać czytelny tekst i odczyt na głos, jeżeli oba warianty podają te same fakty, w tym niewiadome, w tym samym momencie scenariusza. Żaden wariant nie powinien wprost wskazywać, jaką odpowiedź uzna obserwator.
+
+CAST [21] proponuje elastyczne sposoby reagowania i działania w projektowaniu dostępu do nauki. Poniżej stosujemy tę zasadę do organizacji fikcyjnej odprawy. Nie oznacza ona automatycznego zastępowania czynności technicznej opisem słownym w ocenie, jeżeli celem danej stacji jest właśnie wykonanie tej czynności. Wtedy potrzebę dostosowania i jego wpływ na interpretację wyniku omawia prowadzący przed próbą.
+
+| Karta | Zmiana | Co potwierdzić przed porównaniem |
+| --- | --- | --- |
+| DA1 | Zamiast koloru karty jest również widoczny opis tekstowy. | Opis nazywa ten sam komunikat, nie podaje wcześniej odpowiedzi ani nowej informacji. |
+| DA2 | Ten sam komunikat w wersji tekstowej dostępny jest wcześniej niż komunikat dla pozostałych. | Ujednolić moment udostępnienia albo nie uznawać prób za równoważne. |
+| DA3 | Obserwator odczytuje kartę, ale dopowiada, którą informację trzeba uznać za wiarygodniejszą. | Odróżnić dostępność od podpowiedzi; w porównaniu odnotować, że uczestnik miał dodatkową wskazówkę. |
+| DA4 | Uczestnik podaje w tekście zamiast ustnie dwie informacje z ich źródłami; oceniany jest ich poprawny podział, nie sposób mówienia. | Sprawdzić te same pola we wszystkich pracach i nie porównywać tempa, jeśli nie jest celem. |
+
+W [karcie równoważności wariantów (CSV)](materialy/16_12_karta_rownowaznosci_odprawy.csv) zapisz cel, źródło komunikatu, chwilę jego udostępnienia, podpowiedzi oraz sposób oceny. Wariant tekstowy ma te same pola. Wymień się kartą z obserwatorem dopiero po uzgodnieniu, które dane są jawne podczas odprawy, a które pojawiają się w trakcie sceny. Nie zapisuj danych rzeczywistych osób.
+
 ## 16.12.3. Bramka bezpieczeństwa i ścieżka oceny
 
 ```mermaid
@@ -428,5 +443,7 @@ Sprawdzenie adresów i metadanych: **4 grudnia 2026 r.** Filmy odsyłają do wyd
 19. General Medical Council. [Good medical practice: Domain 3, recording your work clearly, accurately and legibly](https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-3-colleagues-culture-and-safety). GMC; 2024. Pkt 69–70; odczyt 5 gru 2026. Standard zawodowy Wielkiej Brytanii, przykład znaczenia czasu i autorstwa wpisu, nie podstawa prawna dokumentowania w Polsce.
 
 20. INACSL Standards Committee, Decker S, Sapp A, Bibin L, Chidume T, Crawford SB, et al. Healthcare Simulation Standards of Best Practice: The Debriefing Process. Clin Simul Nurs. 2025;105:101775. [doi:10.1016/j.ecns.2025.101775](https://doi.org/10.1016/j.ecns.2025.101775). [Publiczny opis standardu INACSL](https://www.inacsl.org/healthcare-simulation-standards-of-best-practice); odczyt 5 gru 2026.
+
+21. CAST. [Vary and honor the methods for response, navigation, and movement](https://udlguidelines.cast.org/action-expression/interaction/response-navigation-movement/). Universal Design for Learning Guidelines version 3.0 [Internet; odczyt 5 gru 2026]. Materiał dydaktyczny EN, nie standard kliniczny.
 
 **Przed użyciem dydaktycznym:** trener powinien uzgodnić scenariusz alarmowy z lokalną procedurą, potwierdzić zakres przygotowania uczestników, przeprowadzić niezależną recenzję kliniczną kart i skontrolować sposób rozdzielenia odpowiedzi w Moodle. Dodatkowo należy sprawdzić, czy odtwarzacz i materiały tekstowe są dostępne dla docelowych osób, a wymaganie filmu nie obniża możliwości wykonania ćwiczenia. Do ćwiczeń po odprawie służy 35 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**, a odpowiedzi do ćwiczeń otwartych znajdują się w 16.12.13. Do celów pilotażowych czytnik ekranu powinien odczytać znaczenie grafiki i tabel w kolejności tekstu. Publikacja robocza nie jest zatwierdzeniem klinicznym.
