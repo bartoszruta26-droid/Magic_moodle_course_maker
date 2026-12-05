@@ -145,7 +145,8 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
         raise MarkdownImportError("Konspekt nie zawiera tematów w formacie '### N.N. Tytuł'.")
 
     source_by_topic: dict[str, Path] = {}
-    for path in source.parent.glob("*.md"):
+    # Let the case-insensitive filename rule decide which Markdown files count.
+    for path in source.parent.iterdir():
         match = SOURCE_RE.match(path.name)
         if match and path.is_file():
             key = f"{int(match.group(1))}.{int(match.group(2))}"

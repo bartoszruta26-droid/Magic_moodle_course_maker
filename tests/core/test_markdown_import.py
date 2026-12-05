@@ -546,3 +546,35 @@ def test_semantically_equivalent_outline_headings_keep_book_identity_in_json(tmp
     assert exported[0] == exported[1]
     assert exported[0][0]["visible"] == 0
     assert exported[0][0]["activities"][0]["config"]["visible"] == 0
+
+
+def test_import_matches_uppercase_markdown_and_reports_unlisted_lessons(tmp_path):
+    source = _source_tree(tmp_path)
+    lesson = source.parent / "1_1_anatomia.md"
+    authored = lesson.read_bytes()
+    target_name = source.parent / "1_1_anatomia.MD"
+    lesson.rename(target_name)
+    (source.parent / "1_9_other.Md").write_text("# Osobna lekcja\n", encoding="utf-8")
+    (source.parent / "1_2_not_markdown.md.txt").write_text("Not a lesson", encoding="utf-8")
+    output = tmp_path / "uppercase-import"
+    report = import_markdown_course(source, output)
+    assert report["activities_created"] == 1
+    assert [row["topic"] for row in report["missing_topics"]] == ["1.2"]
+    assert report["unlisted_sources"] == [
+        {"topic": "1.9", "source_file": "1_9_other.Md", "status": "not_in_outline"},
+    ]
+    section, = load_course(output).sections
+    book, = section.activities
+    assert b"".join(
+        (section.path / book.ref / chapter["content_file"]).read_bytes()
+        for chapter in book.resource["chapters"]
+    ) == authored
+
+
+def test_import_rejects_duplicate_topics_with_mixed_markdown_extensions(tmp_path):
+    source = _source_tree(tmp_path)
+    (source.parent / "01_01_alternate.MD").write_text("# Another copy\n", encoding="utf-8")
+    output = tmp_path / "duplicate-import"
+    with pytest.raises(MarkdownImportError, match=r"Więcej niż jeden plik źródłowy dla tematu 1\.1"):
+        import_markdown_course(source, output)
+    assert not output.exists()
