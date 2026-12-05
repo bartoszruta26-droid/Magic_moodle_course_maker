@@ -1,0 +1,17 @@
+::ENDO_08_04_01::Opis rozkładu znacznika nie zawiera decyzji o leczeniu. Jak sklasyfikować zapis? {
+=Jako opis badania, bez potwierdzenia leczenia.#Obserwacja diagnostyczna i decyzja o terapii to oddzielne wpisy.
+~Jako potwierdzenie przebytej radioterapii wiązką zewnętrzną.#Opis dotyczy badania, nie tej metody leczenia.
+~Jako potwierdzony cel leczenia radiojodem.#Cel leczenia wymaga osobnego źródła.
+}
+
+::ENDO_08_04_02::W wypisie jest zalecenie rozważenia leczenia radiojodem. Jaki etap jest potwierdzony? {
+=Etap rozważania, bez potwierdzenia kwalifikacji lub podania.#Zamiar rozmowy nie jest decyzją ani wykonaniem.
+~Kwalifikacja do leczenia.#Wymaga jej osobnego potwierdzenia.
+~Zakończenie leczenia.#Brak potwierdzenia jego rozpoczęcia.
+}
+
+::ENDO_08_04_03::Pacjent nie wie, czy karta przygotowania dotyczy jego procedury. Co zrobić w ramach ćwiczenia? {
+=Wskazać niepewność i skierować pytanie do właściwego ośrodka.#Źródło instrukcji trzeba potwierdzić przed jej przekazaniem.
+~Przekazać zasady z poprzedniego badania.#Nie można założyć, że dotyczą tej procedury.
+~Wybrać zalecenia według nazwy pliku.#Nazwa pliku nie potwierdza zakresu dokumentu.
+}
