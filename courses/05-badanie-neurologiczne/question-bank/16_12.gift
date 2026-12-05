@@ -186,3 +186,17 @@
 ~Druga seria zaczęła się od takiej samej amplitudy#Początku nie zarejestrowano.
 ~Zakres pierwszej serii wystarcza do rozpoznania#Porównanie nie jest kompletną oceną kliniczną.
 }
+
+::NEURO_16_12_kontakt_czas::W stacji zwykły kontakt widziano o 13:06, pogorszenie o 13:08, a odcinka między tymi godzinami nie obserwowano. Jaki meldunek zachowuje dowód? {
+=Podać obie godziny i zaznaczyć że początku zmiany nie ustalono#Czas pierwszej obserwacji zmiany nie ustala jej początku.
+~Podać 13:08 jako pewny początek#Nie udokumentowano momentu pojawienia się zmiany.
+~Wstrzymać zgłoszenie aż ktoś odtworzy brakujące dwie minuty#Brak dokładnego czasu nie uzasadnia opóźniania pilnej reakcji.
+~Zastąpić czas rozpoznaniem z jednej obserwacji#Meldunek nie zastępuje różnicowania.
+}
+
+::NEURO_16_12_kontakt_odbior::Zespół przyjął zgłoszenie pogorszenia kontaktu lecz pomiary mają zostać wykonane. Co odnotować? {
+=Odbiór potwierdzony, wyniki pomiarów jeszcze nieznane#Odbiór zgłoszenia i zakończenie badania to odrębne stany.
+~Wszystkie pomiary są prawidłowe#Na karcie brak ich wyników.
+~Pełna ocena neurologiczna jest zakończona#Nie ma takiego potwierdzenia.
+~Nie przekazano zgłoszenia#Odbiorca potwierdził przyjęcie.
+}
