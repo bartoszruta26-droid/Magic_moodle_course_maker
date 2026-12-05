@@ -103,6 +103,6 @@ W [karcie porównywalności oznaczeń (CSV)](materialy/8_9_karta_porownywalnosci
 
 5. National Institute for Health and Care Excellence. Shared decision making. NG197 [Internet]. [Zalecenia §1.2.15–1.2.17](https://www.nice.org.uk/guidance/ng197/chapter/recommendations#putting-shared-decision-making-into-practice), sprawdzono 5 gru 2026.
 
-6. Li D, Radulescu A, Shrestha RT, et al. AACC Guidance Document on Biotin Interference in Laboratory Tests. J Appl Lab Med. 2020;5(3):575–587. [doi:10.1093/jalm/jfz010](https://doi.org/10.1093/jalm/jfz010); sprawdzono 5 gru 2026. Zob. również [NICE NG145, §1.2.11](https://www.nice.org.uk/guidance/ng145/chapter/recommendations#recommendation-1-2-11).
+6. Li D, Ferguson A, Cervinski MA, Lynch KL, Kyle PB. AACC Guidance Document on Biotin Interference in Laboratory Tests. J Appl Lab Med. 2020;5(3):575–587. [doi:10.1093/jalm/jfz010](https://doi.org/10.1093/jalm/jfz010); sprawdzono 5 gru 2026. Zob. również [NICE NG145, §1.2.11](https://www.nice.org.uk/guidance/ng145/chapter/recommendations).
 
 **Dalszy zakres:** monitorowanie po leczeniu izotopowym, funkcjonowanie i bezpieczeństwo, odrębna recenzja kliniczna i import Moodle.
