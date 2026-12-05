@@ -1,5 +1,9 @@
 //! Experimental byte-count/UTF-8 kernel. Not a complete GIFT parser.
-#![forbid(unsafe_code)]
+#![deny(unsafe_code)]
+
+// Only the audited C ABI boundary may construct a slice from a foreign pointer.
+#[allow(unsafe_code)]
+mod ffi;
 
 pub const ABI_VERSION: u32 = 1;
 pub const MAX_BYTES: usize = 16 * 1024 * 1024;

@@ -5,6 +5,8 @@ on:
     paths:
       - "native/rust/**"
       - "magic_moodle/native_scan.py"
+      - "magic_moodle/native_scan_ffi.py"
+      - "tests/core/test_native_scan_ffi.py"
       - "magic_moodle/native_scan_benchmark.py"
       - "tests/core/test_native_scan.py"
       - "tests/core/test_native_scan_benchmark.py"
@@ -14,6 +16,8 @@ on:
     paths:
       - "native/rust/**"
       - "magic_moodle/native_scan.py"
+      - "magic_moodle/native_scan_ffi.py"
+      - "tests/core/test_native_scan_ffi.py"
       - "magic_moodle/native_scan_benchmark.py"
       - "tests/core/test_native_scan.py"
       - "tests/core/test_native_scan_benchmark.py"
@@ -51,9 +55,10 @@ jobs:
         working-directory: .
         env:
           MM_RUST_SCAN: native/rust/target/release/mm-scan
+          MM_RUST_FFI: native/rust/target/release/libmm_scan.so
         run: |
           python -m pip install -e ".[dev]"
-          python -m pytest -q tests/core/test_native_scan.py tests/core/test_native_scan_real.py tests/core/test_native_scan_benchmark.py
+          python -m pytest -q tests/core/test_native_scan.py tests/core/test_native_scan_real.py tests/core/test_native_scan_benchmark.py tests/core/test_native_scan_ffi.py
       - name: Paired scan adapter timings
         working-directory: .
         run: python -m magic_moodle.native_scan_benchmark --binary native/rust/target/release/mm-scan --output build/performance/native-scan.json
