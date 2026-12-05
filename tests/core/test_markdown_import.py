@@ -481,3 +481,21 @@ def test_book_splits_first_heading_with_utf8_signature_without_dropping_bytes():
         "Tytuł książki", "Pierwszy rozdział", "Drugi rozdział",
     ]
     assert "".join(body for _, body, _ in chapters) == source
+
+
+def test_signature_source_survives_import_load_and_local_json_manifest(tmp_path):
+    import json
+    from magic_moodle.course_export import to_course_json
+
+    source = _source_tree(tmp_path)
+    source.write_bytes("\ufeff## Moduł 1. Wstęp\r\n\r\n### 1.1. Anatomia\r\n".encode("utf-8"))
+    lesson = "\ufeffPodstawy\r\n--------\r\nTreść.\r\n\r\n## Powtórzenie\nKoniec"
+    (source.parent / "1_1_anatomia.md").write_bytes(lesson.encode("utf-8"))
+    target = tmp_path / "signature-book"
+    report = import_markdown_course(source, target)
+    manifest = json.loads(to_course_json(load_course(target)))
+    book = manifest["sections"][0]["activities"][0]
+    chapters = book["resource"]["chapters"]
+    assert report["activities_created"] == 1
+    assert [row["title"] for row in chapters] == ["1.1. Anatomia", "Podstawy", "Powtórzenie"]
+    assert "".join(book["content"][row["content_file"]] for row in chapters) == lesson
