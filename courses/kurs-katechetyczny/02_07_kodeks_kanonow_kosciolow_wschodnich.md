@@ -294,6 +294,44 @@ Korzystaj z [karty komentarza](assets/02_07_karta_komentarza_liturgicznego.csv),
 
 Przy sprawdzaniu odpowiedzi poproś o wskazanie zdania, które pozostaje własnym sformułowaniem autora, oraz numeru punktu, z którego korzysta. W tej części nie przypisano filmu: dwa dokumenty Stolicy Apostolskiej i tabela w pełni wystarczają do wykonania zadania. Materiał nie nadaje uprawnień i nie zastępuje właściwych decyzji.
 
+### 5.14. Inicjacja chrześcijańska: jedność sakramentów a dyscyplina ich udzielania
+
+W programie dla katechetów łatwo zamienić opis własnego doświadczenia w regułę dla całego Kościoła: „najpierw w dzieciństwie chrzest, następnie pierwsza Komunia i dopiero na końcu bierzmowanie”. Taki opis może przypominać harmonogram znany uczniowi. Nie jest jednak odpowiedzią na pytanie o jedność trzech sakramentów ani przepisem dla wschodnich Kościołów katolickich. Z kolei sformułowanie „wszystko tego samego dnia, bez wyjątków” pozostawia bez odpowiedzi przypadku przewidzianego w kan. 695 §1 i pomija odesłania w kan. 697 i 710. W tytule lekcji warto mówić o *inicjacji chrześcijańskiej*: o wejściu człowieka w życie wiary Kościoła, a nie używać tu słowa „chrystianizacja”, które może kojarzyć się z historycznym procesem przyjmowania chrześcijaństwa przez społeczności.
+
+#### 5.14.1. Najpierw odczytaj, co wyjaśnia Katechizm
+
+W KKK 1233 zwróć uwagę na dwa odrębne podmioty. Pierwsze zdanie dotyczy dorosłych i wymienia katechumenat oraz wspólne zwieńczenie trzech sakramentów. Dopiero potem tekst zestawia inicjację niemowląt w tradycjach wschodnich z drogą katechezy po chrzcie w rycie rzymskim. W KKK 1242 sprawdź nazwę sakramentu: w kontekście liturgii wschodnich katechizm nazywa namaszczenie po chrzcie chryzmacją, czyli bierzmowaniem. Nie przekładaj jednak każdego napotkanego w obrzędzie słowa „namaszczenie” jako „bierzmowanie”. KKK 1291 właśnie przy opisie tradycji rzymskiej odróżnia namaszczenia, których znaki i znaczenia trzeba odczytywać we właściwym kontekście [19–20].
+
+W KKK 1292 obie tradycje opisano przez akcent, nie przez brak. Praktyka wschodnia uwydatnia jedność inicjacji, a łacińska ukazuje w szczególny sposób więź nowego chrześcijanina z biskupem i początkiem apostolskim Kościoła. Jeśli notatka brzmi „na Wschodzie nie ma więzi z biskupem” albo „na Zachodzie sakramenty nie mają ze sobą związku”, obie redakcje są zbyt mocne. Popraw je, zastępując porównanie „ma/nie ma” pytaniem „co dana tradycja mocniej uwydatnia?”. Nie wynika stąd również, że katecheza jest zbędna, kiedy sakramenty są udzielane blisko siebie; KKK 1231 wskazuje sens formacji po chrzcie niemowląt [19–20].
+
+![Trzy poziomy odczytu inicjacji: objaśnienie w KKK, dyscyplina w CCEO i dokumenty właściwego Kościoła sui iuris.](assets/02_07_mapowanie_inicjacji.svg)
+
+**Alternatywa tekstowa ilustracji:** KKK 1231–1233 i 1292 wyjaśnia jedność sakramentów i różne akcenty tradycji. CCEO 695 §1–2, 697 i 710 wyznacza ramę dyscypliny wschodniej. Prawo partykularne i własne księgi liturgiczne odpowiadają na pytania, do których kodeks wprost odsyła. Wiedza z pierwszych dwóch pól nie zastępuje źródła z trzeciego pola w sprawie indywidualnej.
+
+#### 5.14.2. Następnie przeczytaj każde odesłanie w CCEO
+
+| Miejsce w CCEO [7] | Co rzeczywiście wynika z tekstu | Czego nie dopisujemy |
+| --- | --- | --- |
+| Kan. 695 §1 | Chryzmacja ma być zasadniczo udzielona razem z chrztem; w razie rzeczywistej konieczności trzeba zatroszczyć się o jej udzielenie możliwie szybko. | Nie tworzymy listy sytuacji, które same z siebie zawsze są rzeczywistą koniecznością. |
+| Kan. 695 §2 | Jeżeli celebracje odbywają się osobno, szafarz ma powiadomić proboszcza miejsca, w którym udzielono chrztu. | Nie przenosimy obowiązku na rodzinę ani na katechetę tylko dlatego, że prowadzi kurs. |
+| Kan. 697 | Eucharystia dopełnia inicjację, następuje po chrzcie i chryzmacji możliwie szybko według prawa partykularnego własnego Kościoła sui iuris. | Nie podajemy wspólnego wieku ani odstępu czasu dla wszystkich Kościołów. |
+| Kan. 710 | Przy uczestnictwie niemowląt w Eucharystii po chrzcie i chryzmacji kodeks odsyła do przepisów własnych ksiąg liturgicznych i nakazuje stosowne środki ostrożności. | Nie wyprowadzamy z ogólnego tekstu instrukcji wykonania obrzędu dla konkretnego dziecka. |
+
+Nie myl dwóch „możliwie szybko”: w kan. 695 §1 dotyczy ono **chryzmacji** odłożonej z rzeczywistej konieczności; w kan. 697 dotyczy **Eucharystii** po chrzcie i chryzmacji z odesłaniem do prawa partykularnego. Gdy w ćwiczeniu skreślisz zdanie i nie wiesz, do którego przepisu się odnosiło, przywróć w nim nazwę sakramentu. Sprawdź również, czy słowo „partykularne” nie zostało zamienione na „dowolne miejscowe”: odesłanie wskazuje normy własnego Kościoła, nie domysł na podstawie zwyczaju w przypadkowo wybranej parafii.
+
+#### 5.14.3. Mikroćwiczenie: zredaguj odpowiedź dla grupy
+
+Prowadzący prosi ucznia o trzy zdania. W pierwszym uczeń stosuje czasownik „wyjaśnia” i podaje punkt KKK. W drugim pisze „CCEO przewiduje” oraz wskazuje kanon i, gdzie dotyczy, paragraf. W trzecim zaznacza granicę: przy pytaniu o konkretną celebrację nie ustalamy jej na podstawie tabeli kursu. Pytamy właściwą osobę duszpasterską, które przepisy danego Kościoła i które księgi należy sprawdzić. Nie zbieramy zdjęć świadectw w ćwiczeniu klasowym ani nie orzekamy, czy sakramentu udzielono.
+
+Sprawdź odpowiedzi na trzech krótkich tezach, zanim udostępnisz notatkę grupie:
+
+- **„Bierzmowanie wschodnie i łacińskie to dwa odmienne sakramenty”.** Odrzuć wniosek. KKK 1242 pozwala objaśnić nazwę chryzmacja w opisanym kontekście, a KKK 1292 wyjaśnia różne akcenty, nie dwa sakramenty.
+- **„Skoro CCEO przewiduje wyjątek, katecheta może zalecić przeniesienie chryzmacji na dowolny termin”.** Odrzuć wniosek i przywróć warunek z kan. 695 §1. Zaznacz, że §2 wskazuje osobę zobowiązaną do zawiadomienia i adresata zawiadomienia.
+- **„Dla wszystkich niemowląt same słowa z kan. 697 wystarczą jako instrukcja”.** Wskaż łącznie kan. 697 i 710. Pierwszy odsyła do prawa partykularnego, drugi przy tym zagadnieniu do własnych ksiąg liturgicznych. Ogólne porównanie nie rozstrzyga jednostkowej sytuacji.
+
+Za wystarczający efekt warsztatu uznaj nie podanie terminu sakramentu, lecz poprawne wskazanie **rodzaju odpowiedzi i źródła**. Gdy uczeń poprawnie wymienia trzy sakramenty, lecz w odpowiedzi miesza opis KKK z kompetencją do rozstrzygania konkretnej sytuacji, poproś o ponowną redakcję tylko ostatniego zdania. Jeżeli w notatce ma pozostać jedno zdanie dla młodszej grupy, może ono brzmieć: „Chrzest, bierzmowanie i Eucharystia należą do jednego wtajemniczenia chrześcijańskiego, a Kościoły katolickie mogą podkreślać tę jedność w różny sposób”. Dla prowadzącego pozostaw pod nim odsyłacze [7, 19–20].
+
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -304,7 +342,7 @@ Przy sprawdzaniu odpowiedzi poproś o wskazanie zdania, które pozostaje własny
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuł XV](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–626, tekst łaciński promulgacyjny; odczyt 4 XII 2026. Parafrazy własne.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuł XV](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–626 (tytuł XV) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
@@ -322,5 +360,8 @@ Przy sprawdzaniu odpowiedzi poproś o wskazanie zdania, które pozostaje własny
 17. Kościół katolicki. [Catechism of the Catholic Church: Liturgical Diversity and the Unity of the Mystery](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2/liturgical_diversity_and_the_unity_of_the_mystery.index.html). Nr 1200–1206, oficjalny tekst EN, odczyt 5 XII 2026. Tezy katechetyczne przytoczono w polskiej parafrazie.
 18. Sobór Watykański II. [Sacrosanctum Concilium](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html). 4 XII 1963. Nr 4 i 22, oficjalny tekst EN, odczyt 5 XII 2026. Zasada kompetencji, nie indywidualne rozstrzygnięcie.
 
+
+19. Kościół katolicki. [Catechism of the Catholic Church: How Is the Sacrament of Baptism Celebrated?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/iii_how_is_the_sacrament_of_baptism_celebrated.html). Nr 1231–1233 i 1242, oficjalny tekst EN; odczyt 5 XII 2026.
+20. Kościół katolicki. [Catechism of the Catholic Church: Confirmation in the Economy of Salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_2/i_confirmation_in_the_economy_of_salvation.html). Nr 1290–1292, oficjalny tekst EN; odczyt 5 XII 2026.
 
 Do dalszej redakcji: dalsze przykłady zmian CCEO oraz rozróżnienia prawa wspólnego i partykularnego, rozwinięcie scen duszpasterskich, recenzja banku pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.
