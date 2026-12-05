@@ -27,3 +27,15 @@
 =Zapisać zgłoszone preparaty, zaznaczyć nieznany czas i zgłosić pytanie właściwemu zespołowi.#Dokumentacja rozdziela obserwację i hipotezę.
 ~Uznać, że tabletki przyjmowano w tej samej chwili.#Pory przyjmowania nie potwierdzono.
 }
+
+::ENDO_08_08_06::Czy korzystniejszy wynik jakości życia w badaniu DiaMind jest dowodem poprawy HbA1c? {
+=Nie. HbA1c oceniano oddzielnie i nie wykazano istotnej różnicy między grupami.#Ocenę jakości życia oddziela się od wyniku glikemicznego.
+~Tak, każda poprawa samopoczucia odzwierciedla zmianę glikemii.#Z tych danych nie wolno wyprowadzić takiego wniosku.
+~Tak, jeśli pacjenci zgłaszali także mniejszy ogólny stres.#Inna skala objawów nadal nie zastępuje HbA1c.
+}
+
+::ENDO_08_08_07::Jaką granicę wniosku stawia porównanie programu grupowego z listą oczekujących? {
+~Na pewno dowodzi równoważności każdego składnika programu.#Nie było to badanie równoważności ani porównanie poszczególnych składników.
+=Nie oddziela działania konkretnej techniki od kontaktu z prowadzącym i innych cech programu.#Porównanie dotyczyło całego programu, nie tylko jednej techniki.
+~Nie pozwala opisać żadnego wyniku dotyczącego pacjentów.#Można opisać zaobserwowane różnice z podaniem grupy i ograniczeń.
+}

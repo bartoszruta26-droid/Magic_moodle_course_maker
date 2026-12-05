@@ -46,6 +46,20 @@ Wytyczne ETA dotyczące stosowania lewotyroksyny (LT4) wymieniają m.in. prepara
 
 Nie zmieniaj dawki ani godzin przyjmowania leków w oparciu o kartę szkoleniową. Nie zalecaj samodzielnego odstawiania przepisanego żelaza lub wapnia. Informację przekaż osobie prowadzącej leczenie lub farmaceucie w ramach uzgodnionej ścieżki; decyzja o postępowaniu zależy od sytuacji i właściwej oceny. Wytyczne ETA nie określają uprawnień zawodowych w Polsce.
 
+### 2.2. Samopoczucie i HbA1c to odrębne wyniki
+
+**Cel:** przeczytać badanie wspomagającej interwencji bez przenoszenia wyniku z jednego punktu końcowego na drugi. W holenderskim badaniu DiaMind losowo przydzielono 139 dorosłych pacjentów ambulatoryjnych z cukrzycą typu 1 lub 2 i obniżonym dobrostanem do grupowej terapii poznawczej opartej na uważności (MBCT; 70 osób) albo do listy oczekujących ze zwykłą opieką (69 osób) [4]. To przykład badania określonej interwencji, a nie zalecenie wypróbowania dowolnego programu uważności.
+
+| Pytanie badania | Co wynika z porównania grup? | Czego z tego nie wyprowadzamy? |
+|---|---|---|
+| Czy zmieniły się ogólny odczuwany stres, objawy depresyjne i lękowe? | W krótkiej obserwacji autorzy stwierdzili korzystniejsze wyniki w grupie MBCT. Kwestionariusze mierzyły zgłaszane objawy; nie rozpoznawały choroby u poszczególnych osób. | Nie opisujemy wszystkich rodzajów obciążenia jako poprawionych. W osobnej skali obciążenia związanego z cukrzycą nie wykazano istotnej różnicy. |
+| Czy zmieniła się jakość życia związana ze zdrowiem? | W tym badaniu odnotowano korzystniejsze wyniki w grupie MBCT. Jakość życia jest ważnym wynikiem samym w sobie. | Nie używamy jej jako zastępczego dowodu poprawy glikemii. |
+| Czy zmieniło się HbA1c? | W tym porównaniu nie wykazano istotnej różnicy. HbA1c było wynikiem wtórnym. | Nie dowodzi to ani poprawy glikemii, ani równoważności obu podejść; brak istotności nie jest dowodem zerowego efektu. |
+
+**Odczytaj grupę porównawczą.** Przy liście oczekujących nie da się oddzielić wkładu poszczególnych składników programu od wpływu kontaktu z prowadzącym, spotkań grupowych lub oczekiwań. Próba dotyczyła dorosłych z obniżonym dobrostanem, a nie wszystkich osób z cukrzycą. Wyniki nie uzasadniają zamiany ani ograniczania dotychczasowego leczenia.
+
+**Ćwiczenie:** w [karcie punktów końcowych](materialy/8_8_karta_punktow_koncowych.csv) przepisz każde uproszczenie tak, by podać mierzony wynik, badane osoby i jedno ograniczenie. W PK2 szukaj nazwy konkretnej skali, a w PK3 rozróżnij brak wykazanej różnicy od formalnego dowodu równoważności.
+
 ## 3. Warsztat: informacja, nie etykieta
 
 Otwórz [kartę suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyniku.csv). Sceny SI1–SI4 są fikcyjne. W każdej wskaż jedno potwierdzone zdanie, jedną niewiadomą i jedno pytanie potrzebne do dalszej oceny. Nie próbuj nazwać choroby z pojedynczego wyniku. W SI3 oddziel obiektywną niewiedzę o preparacie od założenia, że osoba celowo pominęła informację. W SI4 rozdziel obserwowane samopoczucie od dowodu, że metoda spowodowała zmianę.
@@ -61,4 +75,6 @@ Otwórz [kartę suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyni
 
 3. Centanni M, Duntas L, Feldt-Rasmussen U, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. [doi:10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123).
 
-Dalsza rozbudowa: krytyczna lektura badań o metodach wspomagających. Niezależna recenzja kliniczna i import do Moodle nie zostały wykonane.
+4. van Son J, Nyklíček I, Pop VJ, et al. The effects of a mindfulness-based intervention on emotional distress, quality of life, and HbA1c in outpatients with diabetes (DiaMind): a randomized controlled trial. Diabetes Care. 2013;36(4):823–830. [doi:10.2337/dc12-1477](https://doi.org/10.2337/dc12-1477).
+
+Dalsza rozbudowa: krytyczna lektura oceny szkód i niepełnego raportowania. Niezależna recenzja kliniczna i import do Moodle nie zostały wykonane.
