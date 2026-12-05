@@ -81,3 +81,15 @@
 ~Porównanie jest na pewno eksploracyjne.#Sam brak danych nie dowodzi chronologii.
 ~Porównanie na pewno było w pierwotnym planie, bo znalazło się w wynikach.#Miejsce w publikacji nie ujawnia daty decyzji.
 }
+
+::NEU_ZG_15::W badaniu próbę X wykonano tylko po nierozstrzygającej ocenie rutynowej i wykorzystano oba wyniki. Jaką rolę badano? {
+~Zastąpienie oceny rutynowej.#Pierwsza ocena nie została usunięta ze ścieżki.
+=Uzupełnienie oceny rutynowej.#Próba X dostarcza informacji po pierwszej ocenie w wybranej grupie.
+~Selekcję przed oceną rutynową.#Próba X tutaj następowała po pierwszej ocenie.
+}
+
+::NEU_ZG_16::Autorzy podali dobrą trafność próby X, lecz nie opisali jej miejsca w ścieżce. Co można napisać? {
+=Rola pozostaje niepotwierdzona i sama trafność nie uzasadnia zamiany dotychczasowego badania.#Potrzeba dowodu odnoszącego się do konkretnej ścieżki.
+~Próba na pewno nadaje się do zastąpienia dotychczasowej oceny.#Nie przedstawiono konsekwencji takiej zamiany.
+~Wysoka trafność dowodzi, że próbę stosowano jako badanie uzupełniające.#Wynik nie określa kolejności procedur.
+}

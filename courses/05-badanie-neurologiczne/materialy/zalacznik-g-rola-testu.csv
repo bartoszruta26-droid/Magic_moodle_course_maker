@@ -1,0 +1,5 @@
+id,cel,kolejnosc,rola,dowod_do_sprawdzenia
+RT1,"We wstępnej ocenie ustalić potrzebę szerszego badania","X przed Y; Y tylko według wyniku X",selekcja,"Czy wynik odniesienia ustalono też dla osób niezaproszonych na Y"
+RT2,"Doprecyzować wynik nierozstrzygający","X po nierozstrzygającym Y; interpretacja obu wyników",uzupelnienie,"Co wnosi X wśród osób z takim wynikiem Y"
+RT3,"Wykonać tę samą ocenę inną metodą","W rozważanej ścieżce X w miejscu Y zamiast Y",zastapienie,"Czy porównano skutki zastosowania X zamiast Y w odpowiedniej grupie"
+RT4,"W opisie użyto słowa diagnostyka","Nie opisano zależności X względem Y",niepotwierdzona,"Jaki był zamierzony punkt zastosowania X względem Y"

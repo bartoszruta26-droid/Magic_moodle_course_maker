@@ -186,6 +186,23 @@ Punkt 17 STARD 2015 dotyczy sposobu zgłaszania analiz zmienności trafności di
 
 Punkt 17 to międzynarodowy standard raportowania prac diagnostycznych, nie zalecenie stosowania określonej próby neurologicznej w polskiej praktyce ani test potwierdzający jakość metodologii badania.
 
+### G.3.11. Cel testu a jego miejsce w ścieżce
+
+**Zadanie:** oddziel pytanie „po co wykonuje się test?” od pytania „w którym miejscu ścieżki i obok jakich badań go użyto?”. Przykładowo „pomoc w diagnostyce” opisuje cel, ale nie rozstrzyga, czy test ma poprzedzać obecną ocenę, ją uzupełnić, czy ją zastąpić.
+
+W punkcie 3 STARD oczekuje opisu przewidywanego celu i roli ocenianego testu. W punkcie 27 oczekuje omówienia znaczenia wyników dla praktyki z uwzględnieniem tej właśnie roli [19]. Przejście od dobrych parametrów trafności do zmiany ścieżki wymaga osobnego uzasadnienia. STARD dotyczy raportowania i nie jest zgodą na wdrożenie narzędzia.
+
+| Rola | Jak ją rozpoznać w protokole | Co sprawdzić w dyskusji |
+|---|---|---|
+| Selekcja przed dotychczasową oceną (*triage*) | Próba X jest pierwsza; wynik decyduje, kto przechodzi do następnego etapu | Kto mógłby nie przejść dalej i czy te osoby miały dostęp do niezależnego ustalenia wyniku odniesienia |
+| Uzupełnienie (*add-on*) | Wynik X jest dodawany po rutynowej ocenie, np. przy wyniku nierozstrzygającym | Czy oceniono korzyść ponad to, co wiadomo już po pierwszym badaniu, w tej samej grupie adresatów |
+| Zastąpienie (*replacement*) | W rozważanej ścieżce X zajmuje miejsce dotychczasowego badania | Czy porównanie obejmuje osoby i warunki przewidziane dla zamiany oraz jej możliwe konsekwencje |
+| Rola niepotwierdzona | Autorzy podali trafność w samodzielnym pomiarze, lecz nie opisali miejsca X w ścieżce | Nie dopisywać roli na podstawie samego wyniku ani słowa „przesiew” w tytule |
+
+**Ćwiczenie na papierze.** W [karcie roli testu](materialy/zalacznik-g-rola-testu.csv) są cztery fikcyjne opisy. Najpierw przepisz cel i kolejność, osobno. Potem zaznacz rolę oraz jedną niewiadomą ważną dla wdrożenia. Sprawdź, czy w opisie tego samego wyniku zmieni się wniosek, gdy zamiast „wykonano przed” wpiszesz „wykonano tylko po ocenie nierozstrzygającej”. W pierwszym przypadku ważne jest, kogo w ogóle dopuszczono dalej, w drugim: czy dodatkowe badanie wnosi informację w wybranej podgrupie.
+
+**Granica zastosowania:** przykłady nie mają progów ani nazw rzeczywistych testów. Nie stosuj ich do decyzji o zaniechaniu badania, skierowania lub opieki w konkretnym przypadku.
+
 ## G.4. Przegląd przed kolejną edycją
 
 1. Potwierdź tytuł, wydawcę, wersję lub datę aktualizacji na stronie dokumentu. Jeśli widzisz jedynie datę przeglądu serwisu, nie wpisuj jej jako daty zalecenia.
