@@ -39,3 +39,15 @@
 ~Potwierdzony wpis w ZRK.#Z reklamy nie wynika istnienie konkretnego wpisu.
 ~Potwierdzone uprawnienie do wykonywania zawodu.#Takiego wniosku nie można wyprowadzić z numeru w reklamie.
 }
+
+::NAT_01_20_08::Portfolio zawiera prawidłową notatkę, ale nie wiadomo, kto ją opracował. Co wynika z materiału? {
+=Można ocenić treść notatki. Samodzielne wykonanie przez tę osobę wymaga dodatkowego dowodu.#Nie uprawnia to do zgadywania ani samodzielności, ani niesamodzielności.
+~Prawidłowy tekst sam potwierdza autorstwo.#Jakość tekstu nie rozstrzyga, kto go przygotował.
+~Brak danych o autorze dowodzi niesamodzielności.#Niepewność nie jest dowodem wyniku negatywnego.
+}
+
+::NAT_01_20_09::Uczestnik poprawnie oddzielił fakt od braku w jednej obserwowanej symulacji. Jaki opis jest rzetelny? {
+~Potwierdzono uprawnienie do wykonywania zawodu.#Uprawnienie wymaga odrębnej podstawy.
+=Kryterium wykonano w tej scenie i w opisanych warunkach.#Można potwierdzić ten ślad bez rozszerzania wniosku na całą kwalifikację.
+~Potwierdzono spełnienie każdego kryterium w każdym środowisku.#Jedna obserwacja nie obejmuje wszystkich warunków.
+}
