@@ -70,10 +70,23 @@ Standard ATS/ERS [1, części *Patient Preparation* i *Bronchodilator Responsive
 
 W [karcie metryki przygotowania (CSV)](materialy/4_3_karta_metryki_przygotowania.csv) wpisz osobno cel, źródło wiadomości, informację sprzed badania, podanie w pracowni i granicę wniosku. Zamiast pliku możesz użyć pięciu pól w notatce. Porównaj MP1 z MP2: w pierwszym scenariuszu nieznany jest wcześniejszy kontekst przyjmowania leku, w drugim odstęp wewnątrz samego badania. Nie wyznaczaj na podstawie tych kart schematu przygotowania ani nie doradzaj samodzielnych zmian leczenia. Parametry i interpretacja rzeczywistej próby pozostają po stronie właściwego zespołu.
 
+## 7. „Nie spełnia progu” nie kończy oceny klinicznej
+
+Najpierw rozdziel trzy poziomy zapisu: **czy porównanie było możliwe**, **czy zmiana spełniła wskazane kryterium w tej próbie** i **czego nadal nie rozstrzygnięto klinicznie**. ERS/ATS [2] traktuje wynik próby jako opis odpowiedzi fizjologicznej; sama odpowiedź nie rozróżnia wiarygodnie chorób dróg oddechowych. GINA [3, s. 9] wskazuje, że jeśli nie udokumentowano zmienności przepływu, może być potrzebna dalsza ocena, zwłaszcza gdy obraz kliniczny nadal budzi podejrzenie astmy. To ramy interpretacji, a nie instrukcja powtarzania badania ani zmiany leczenia.
+
+| Karta | Fikcyjna sytuacja | Proponowany zapis |
+| --- | --- | --- |
+| WG1 | Oba parametry mają porównywalną jakość. Raport stosuje kryterium GINA dla dorosłych i żaden parametr go nie spełnia. | „W tej próbie nie osiągnięto wskazanego progu”. Nie pisz „astma wykluczona”. |
+| WG2 | Pracownia potwierdza, że FVC po leku jest nieużyteczne. Wynik FEV₁ nie osiąga wskazanego progu. | „FEV₁: próg nieosiągnięty; FVC: brak porównywalnego pomiaru”. Nie zamieniaj ograniczenia FVC na wynik ujemny. |
+| WG3 | FEV₁ spełnia techniczne kryterium ERS/ATS, ale brak wystarczającego opisu objawów. | „Stwierdzono odpowiedź FEV₁ według ERS/ATS”. Nie zastępuj tym rozpoznania przyczyny. |
+| WG4 | Bieżący pomiar nie wykazuje odpowiedzi według podanego kryterium, ale starszy raport opisuje zmienność. | Zapisz datę, rodzaj pomiaru i kryterium dla obu dokumentów. Jeden aktualny wynik nie unieważnia wcześniejszego udokumentowanego wyniku. |
+
+**Ćwiczenie:** w [karcie granic wniosku (CSV)](materialy/4_3_karta_granic_wniosku.csv) dla każdej sceny ułóż dwa zdania: jedno o wyniku próby i drugie o ograniczeniu. Możesz wykonać zadanie bez pobierania pliku, korzystając z tabeli. Dla WG2 oba zdania powinny odróżniać wynik FEV₁ od braku porównywalnego FVC. O dalszej diagnostyce i warunkach ewentualnego kolejnego pomiaru decyduje uprawniony zespół zgodnie z kontekstem klinicznym i lokalnymi zasadami.
+
 ## Bibliografia
 
 1. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. Am J Respir Crit Care Med. 2019;200(8):e70–e88. [doi:10.1164/rccm.201908-1590ST](https://doi.org/10.1164/rccm.201908-1590ST).
 2. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60(1):2101499. [doi:10.1183/13993003.01499-2021](https://doi.org/10.1183/13993003.01499-2021).
-3. Global Initiative for Asthma. Summary Guide for Asthma Management and Prevention. 2026. [Tabela 1, kryteria wstępnej diagnostyki](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8); sprawdzono 5 gru 2026.
+3. Global Initiative for Asthma. Summary Guide for Asthma Management and Prevention. 2026. [Tabela 1, kryteria wstępnej diagnostyki](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8) oraz [dalsza ocena przy nieudokumentowanej zmienności, s. 9](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=9); sprawdzono 6 gru 2026.
 
 **Do uzupełnienia:** niezależna recenzja i pilotaż. Nie przeprowadzono importu Moodle.

@@ -1,0 +1,5 @@
+id,obserwacja,granica_wniosku
+WG1,Żaden porównywalny parametr nie spełnia kryterium GINA,Brak potwierdzenia odpowiedzi w tej próbie nie wyklucza astmy
+WG2,Kryterium nieosiągnięte dla FEV₁; po leku FVC nieużyteczne,Nie przypisuj FVC ujemnego wyniku
+WG3,FEV₁ spełnia próg ERS/ATS; opis kliniczny niepełny,Wynik próby nie rozstrzyga przyczyny
+WG4,W starszym raporcie udokumentowano zmienność,Porównaj datę i rodzaj pomiaru bez unieważniania starszego zapisu
