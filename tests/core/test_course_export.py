@@ -763,3 +763,44 @@ def test_reexport_canonicalizes_equivalent_json_once(tmp_path):
     second_export = destination.stat()
     assert second_export.st_ino == first_export.st_ino
     assert second_export.st_mtime_ns == first_export.st_mtime_ns
+
+
+def test_export_rejects_duplicate_activity_identity_without_replacing_manifest(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    course = _course(tmp_path / "course")
+    destination = tmp_path / "manifest.json"
+    baseline = b'{"previous":true}\n'
+    destination.write_bytes(baseline)
+    section = course.sections[0]
+    activity = section.activities[0]
+    duplicate = replace(activity, name="Inny tytuł, to samo źródło")
+    with pytest.raises(ValueError, match=r"Powtórzona aktywność.*s1.*page.md"):
+        export_course_json(
+            replace(course, sections=(replace(section, activities=(activity, duplicate)),)),
+            destination,
+        )
+    assert destination.read_bytes() == baseline
+    assert not list(tmp_path.glob(".manifest.json.*.tmp"))
+
+    another_section = replace(section, id="s2")
+    export_course_json(replace(course, sections=(section, another_section)), destination)
+    sections = json.loads(destination.read_bytes())["sections"]
+    assert [(s["id"], s["activities"][0]["ref"]) for s in sections] == [
+        ("s1", "page.md"), ("s2", "page.md")
+    ]
+
+
+def test_export_rejects_empty_or_nonstr_activity_identity_before_writing(tmp_path):
+    from dataclasses import replace
+    import pytest
+    course = _course(tmp_path / "course")
+    destination = tmp_path / "manifest.json"
+    section = course.sections[0]
+    activity = section.activities[0]
+    for fields in ({"ref": ""}, {"ref": 1}, {"kind": " "}, {"kind": None}):
+        with pytest.raises(ValueError, match=r"typ i odwołanie aktywności"):
+            invalid_section = replace(section, activities=(replace(activity, **fields),))
+            export_course_json(replace(course, sections=(invalid_section,)), destination)
+        assert not destination.exists()

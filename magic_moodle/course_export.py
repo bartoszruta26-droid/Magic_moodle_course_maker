@@ -125,6 +125,17 @@ def course_manifest(course: Course) -> dict[str, Any]:
         if section.id in section_ids:
             raise ValueError(f"Powtórzony identyfikator sekcji: {section.id!r}.")
         section_ids.add(section.id)
+        activity_keys: set[tuple[str, str]] = set()
+        for activity in section.activities:
+            if any(not isinstance(value, str) or not value.strip()
+                   for value in (activity.kind, activity.ref)):
+                raise ValueError(f"Sekcja {section.id!r}: typ i odwołanie aktywności muszą być niepustym tekstem.")
+            key = (activity.kind, activity.ref)
+            if key in activity_keys:
+                raise ValueError(
+                    f"Powtórzona aktywność w sekcji {section.id!r}: {activity.kind!r}, {activity.ref!r}."
+                )
+            activity_keys.add(key)
         visible = section.visible
         if visible is not None and (type(visible) is not int or visible not in (0, 1)):
             raise ValueError(f"Sekcja {section.id!r}: pole 'visible' musi mieć wartość 0 albo 1.")
