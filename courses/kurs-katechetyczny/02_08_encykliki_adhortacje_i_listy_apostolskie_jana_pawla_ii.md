@@ -327,6 +327,16 @@ Po przeczytaniu *Mulieris dignitatem* nr 16 sięgnij do dekretu z 3 VI 2016, pro
 
 **Próba porównawcza.** Jedna osoba przygotowuje zdanie o tym, czego dowiadujemy się o świadectwie Marii Magdaleny z nr 16 listu apostolskiego. Druga zapisuje, co zmienia dekret i czego nie zmienia w dacie obchodu. Trzecia sprawdza, czy odsyłacz prowadzi do dokumentu, a nie tylko do omówienia. Można wykorzystać [komunikat Biura Prasowego Stolicy Apostolskiej](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2016/06/10/160610b.html) do orientacji, ale ustalenie zakresu oprzyj na [tekście dekretu](https://www.vatican.va/roman_curia/congregations/ccdds/documents/sanctae-m-magdalenae-decretum_en.pdf#page=1). Polski opis w tym akapicie wystarcza do ćwiczenia bez czytania angielskiego; nie jest urzędowym przekładem.
 
+### 2.17. Rosarium Virginis Mariae: co wnosi słuchanie między zapowiedzią a modlitwą?
+
+W [liście apostolskim *Rosarium Virginis Mariae*, nr 29–31](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html) Jan Paweł II opisuje kolejno zapowiedź tajemnicy, słuchanie Słowa Bożego i milczenie. Tajemnica wskazuje wydarzenie do rozważenia; perykopa daje temu rozważaniu zakorzenienie w Piśmie. Cisza pozostawia miejsce na zwrócenie uwagi na usłyszane Słowo przed rozpoczęciem modlitwy ustnej. To trzy różne funkcje, nie trzy nazwy wstępu. W katechezie można poprosić uczestników, aby wskazali, co wynika z tekstu biblijnego, a co dopowiedział prowadzący. Nie trzeba przy tym oceniać cudzych przeżyć.
+
+Zwróć uwagę na dwa poziomy tekstu. W nr 30 autor dopuszcza krótki komentarz stosowny do okoliczności; komentarz pomaga zrozumieć Słowo, ale nie powinien go zastępować. W nr 31 uzasadnia przerwę między słuchaniem a modlitwą, nie podaje jednak jednolitego czasu obowiązującego wszystkie grupy. Jeśli prowadzący proponuje sygnał końca pauzy, sygnał jest jego rozwiązaniem organizacyjnym, nie przepisem zapisanym w liście. Tak samo wolniejsze czytanie w grupie młodzieżowej lub udostępnienie tekstu osobie niedosłyszącej jest propozycją dydaktyczną, a nie odrębnym wymogiem dokumentu.
+
+**Miniwarsztat.** Weź opis zwiastowania (Łk 1,26–38). Pierwsza osoba zapowiada scenę, druga udostępnia fragment w tekście, trzecia przedstawia plan krótkiej pauzy. W drugim podejściu celowo zamień perykopę na streszczenie prowadzącego lub zastąp ciszę dodatkową przemową. Porównaj oba scenariusze na [karcie Słowa i milczenia RM1–RM4 (CSV)](assets/02_08_karta_slowa_i_milczenia.csv). W każdym wariancie zapisz, które działanie jest wskazówką z listu, które propozycją prowadzącego i co można poprawić bez wypytywania uczestników o ich doświadczenie. Udostępnienie tekstu to sposób zapewnienia kontaktu ze Słowem, a nie kryterium oceniania konkretnej osoby.
+
+**Samokontrola.** Jeśli plan brzmi „po nazwie tajemnicy mówimy przez całą przerwę”, co należy zmienić? Odpowiedź: rozróżnić lekturę, ewentualny krótki komentarz i miejsce na skupienie. Jeśli prowadzący podaje konkretną długość pauzy, nie należy przypisywać tej liczby dokumentowi. W obu przypadkach uzasadnij odpowiedź numerem ustępu, nie samym przekonaniem o dobrym tempie modlitwy.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -374,3 +384,4 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 20. Jan Paweł II. [List do kobiet](https://www.vatican.va/content/john-paul-ii/en/letters/1995/documents/hf_jp-ii_let_29061995_women.html). List. 29 VI 1995; nr 3–4. Stolica Apostolska, wydanie EN; parafraza PL, odczyt 5 XII 2026.
 
 21. Kongregacja ds. Kultu Bożego i Dyscypliny Sakramentów. [Dekret w sprawie obchodu św. Marii Magdaleny](https://www.vatican.va/roman_curia/congregations/ccdds/documents/sanctae-m-magdalenae-decretum_en.pdf#page=1). Prot. 257/16. 3 VI 2016. Tekst EN, odczyt 5 XII 2026.
+22. Jan Paweł II. [Rosarium Virginis Mariae](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html). List apostolski. 16 X 2002; nr 29–31. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
