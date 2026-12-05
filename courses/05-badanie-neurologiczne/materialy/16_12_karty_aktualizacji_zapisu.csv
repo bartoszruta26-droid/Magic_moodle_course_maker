@@ -1,0 +1,5 @@
+id,material_fikcyjny,typ,czas_zdarzenia_lub_relacji,czas_sprostowania_lub_uzupelnienia,status_i_nastepny_krok
+H1,karta opisuje stronę lewą a wpis prawą,sprostowanie,zależny od karty źródłowej,bieżąca godzina zapisu,odnotuj źródło i poproś odbiorcę o powtórzenie strony
+H2,świadek po zgłoszeniu podaje czas zauważenia,nowa informacja,09:13 zauważenie,09:21 otrzymanie i zapis,początek nieustalony
+H3,aktualizacja zapisana i wysłana,aktualizacja bez potwierdzenia,nie dotyczy,zanotuj faktyczny czas aktualizacji,brak potwierdzenia i dalszy kontakt według scenariusza
+H4,dwie rozbieżne relacje czasu,niepewność,wpisz oba podane czasy z ich źródłami,faktyczny czas zapisu rozbieżności,nie ustalono jednej godziny

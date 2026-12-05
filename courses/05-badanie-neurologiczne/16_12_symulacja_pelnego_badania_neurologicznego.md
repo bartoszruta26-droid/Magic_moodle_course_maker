@@ -341,6 +341,22 @@ Po stacji zapis „ocena przekazana” należy zrekonstruować jako ciąg: nadan
 
 **Przykład rekonstrukcji wersji F.** Pacjent podał „nigdy nie upadłem”. Córka po pytaniu relacjonuje osunięcie w poprzednim miesiącu, ale nie zna wysokości, pozycji ani dalszych objawów. W zapisie nie wyliczaj jednego pewnego upadku i nie nazywaj wypowiedzi pacjenta niewiarygodną: „Pacjent zaprzecza upadkom; córka opisuje osunięcie w poprzednim miesiącu bez szczegółów pozwalających je zaklasyfikować. W obu relacjach trudność przy wstawaniu. Próby na stojąco nie wykonywano w tej stacji”. Poproś odbiorcę o powtórzenie następnego kroku: kto ustali dodatkowe informacje i kiedy będzie je można bezpiecznie zebrać.
 
+### 16.12.12.1. Karty H1–H4: co zrobić ze śladem po sprostowaniu?
+
+Ta część służy ćwiczeniu dokumentacji i komunikacji, nie podejmowaniu decyzji klinicznych. Prowadzący przekazuje fikcyjny wpis pierwotny i osobną kartę, która pojawia się po przekazaniu sprawy. Kursant ma odróżnić **błąd wymagający sprostowania** od **nowej informacji**, której w chwili pierwszego zapisu nie można było znać. Nie ocenia wstecz osoby na podstawie karty ujawnionej później.
+
+| Karta | Co się zmieniło | Model zapisu i przekazania |
+|---|---|---|
+| H1: błąd przepisu | Karta obserwacji wskazywała lewą stronę, pisemne przekazanie podało prawą. | Zidentyfikuj pierwotny wpis i błędne pole. W sprostowaniu z bieżącą godziną podaj stronę i źródło. Osobno zaznacz, kto potwierdził przyjęcie poprawki. |
+| H2: nowe źródło | W chwili pierwszego wpisu nie znano wiarygodnego czasu zauważenia; później świadek podał godzinę. | Dopisz źródło i godzinę uzyskania nowej relacji. Czas zauważenia nie jest początkiem objawu. Nie przedstawiaj pierwszego zapisu jako błędu. |
+| H3: brak potwierdzenia | Uzupełnienie zapisano i wysłano; wyznaczony odbiorca jeszcze go nie potwierdził. | Rozdziel „zapisano”, „wysłano” i „brak potwierdzenia odbioru”. W scenie postępuj według uzgodnionej ścieżki kontaktu prowadzącego. Nie oznaczaj przekazania jako domkniętego. |
+| H4: rozbieżne relacje | Dwie relacje dotyczą podobnej obserwacji, ale nie można ustalić jednej godziny. | Zachowaj źródło każdej relacji i oznacz niepewność. Nie wyliczaj średniej i nie zastępuj nieznanej godziny godziną zapisu. |
+
+**Model dwóch godzin w fikcyjnej karcie:** „09:13: czas zauważenia według relacji świadka. 09:21: relację otrzymano i udokumentowano; wcześniejszy wpis pozostaje śladem wiedzy dostępnej w chwili sporządzenia. Początek nieustalony”. Jeżeli w kolejnej scenie usłyszysz „zapisałam, więc to już przyjęte”, poproś o wskazanie oddzielnego dowodu uzyskania potwierdzenia. Rozróżnienie oparto na treningu *check-back* AHRQ i na objaśnieniu GMC dotyczącym aktualnego, czytelnego zapisu oraz czasu i autora wpisu.¹³˒¹⁹ To standardy dydaktycznie przydatne z USA i Wielkiej Brytanii, nie opis polskiego trybu zmiany rzeczywistej dokumentacji.
+
+**Próba własna:** wykorzystaj [cztery karty CSV](materialy/16_12_karty_aktualizacji_zapisu.csv) albo wykonaj zadanie bez pobierania: zapisz rodzaj zmiany, czas i źródło informacji, aktualny czas wpisu i status potwierdzenia. Dla H1 i H2 wskaż, dlaczego jeden wpis jest korektą, a drugi uzupełnieniem. Dla H3 odnotuj brak informacji bez domyślania się reakcji. Oceniający sprawdza każdą pozycję osobno. Karty nie zawierają danych pacjentów; nie używaj ich jako formularza dokumentacji placówki.
+
+
 ## 16.12.13. Omówienie, klucze i powtórzenie scenariusza
 
 Omówienie ma stałą kolejność, ale nie jest publicznym egzaminem. Najpierw nazwij emocje lub poproś o chwilę przerwy; następnie uporządkuj fakty z kart bez oceny osoby. Zrekonstruuj decyzję w horyzoncie informacji dostępnych w danej chwili. Wybierz jeden krok działający dobrze i jeden krok do ponownego odegrania. Zakończ prośbą, by uczestnik sam zapisał prosty znak rozpoznawczy albo pole do sprawdzenia przy następnej stacji. Osoby odgrywające mówią o tym, kiedy czuły się poinformowane i bezpieczne, nie o rzekomej trafności rozpoznania. Ramę opracowano na podstawie publicznego opisu standardów INACSL; nie jest to reprodukcja gotowego programu.¹
@@ -395,5 +411,7 @@ Sprawdzenie adresów i metadanych: **4 grudnia 2026 r.** Filmy odsyłają do wyd
 17. American Heart Association. Get With The Guidelines–Stroke: Hospitalization Tab. Symptom timeline [Internet]. 2025 [cyt. 4 gru 2026]. [Materiał rejestrowy AHA, pola czasu](https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-The-Guidelines-Stroke/Onboarding-Series-2025/Hospitalization_Tab_Get_With_The_Guidelines_Stroke_updates_1_25.pdf).
 
 18. National Institute for Health and Care Excellence. [Patient experience in adult NHS services: recommendations](https://www.nice.org.uk/guidance/cg138/chapter/Recommendations). CG138 [Internet; cyt. 5 gru 2026]. Anglia, EN; część 1.5 o dostępnej komunikacji i udziale osoby.
+
+19. General Medical Council. [Good medical practice: Domain 3, recording your work clearly, accurately and legibly](https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-3-colleagues-culture-and-safety). GMC; 2024. Pkt 69–70; odczyt 5 gru 2026. Standard zawodowy Wielkiej Brytanii, przykład znaczenia czasu i autorstwa wpisu, nie podstawa prawna dokumentowania w Polsce.
 
 **Przed użyciem dydaktycznym:** trener powinien uzgodnić scenariusz alarmowy z lokalną procedurą, potwierdzić zakres przygotowania uczestników, przeprowadzić niezależną recenzję kliniczną kart i skontrolować sposób rozdzielenia odpowiedzi w Moodle. Dodatkowo należy sprawdzić, czy odtwarzacz i materiały tekstowe są dostępne dla docelowych osób, a wymaganie filmu nie obniża możliwości wykonania ćwiczenia. Do ćwiczeń po odprawie służą 33 pytania GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**, a odpowiedzi do ćwiczeń otwartych znajdują się w 16.12.13. Do celów pilotażowych czytnik ekranu powinien odczytać znaczenie grafiki i tabel w kolejności tekstu. Publikacja robocza nie jest zatwierdzeniem klinicznym.
