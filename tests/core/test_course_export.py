@@ -304,3 +304,28 @@ def test_cli_refuses_incomplete_book_without_overwriting_export(tmp_path, capsys
     assert manifest["sections"][0]["activities"][0]["content"] == {
         "missing.md": "# Przywrócona treść"
     }
+
+
+def test_export_requires_page_and_label_sources_without_overwriting_manifest(tmp_path):
+    import pytest
+
+    for kind in ("page", "label"):
+        root = tmp_path / kind
+        _course(root)
+        section = root / "sections" / "01"
+        config = section / "section.yaml"
+        config.write_text(config.read_text(encoding="utf-8").replace("type: page", f"type: {kind}"),
+                          encoding="utf-8")
+        (section / "page.md").unlink()
+        destination = root / "manifest.json"
+        destination.write_bytes(b"existing manifest\n")
+
+        with pytest.raises(ValueError, match=r"page\.md.*brak treści"):
+            export_course_json(load_course(root), destination)
+        assert destination.read_bytes() == b"existing manifest\n"
+        assert not list(root.glob(".manifest.json.*.tmp"))
+
+        # An empty file is still part of the authored snapshot.
+        (section / "page.md").write_text("", encoding="utf-8")
+        data = to_course_json(load_course(root))
+        assert json.loads(data)["sections"][0]["activities"][0]["content"] == {"page.md": ""}
