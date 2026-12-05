@@ -9,3 +9,15 @@
 =Test jest dodatni, a klasyfikacja względem standardu pozostaje nieznana.#Zapis nie rozstrzyga, czy test był trafny.
 ~To trzy wyniki prawdziwie dodatnie.#Bez ustalenia stanu nie ma podstawy do takiej klasyfikacji.
 }
+
+::NEU_ZG_03::Dlaczego liczby 8/10 oraz 80/100 mają taką samą wartość punktową, ale różną precyzję? {
+=Proporcja jest taka sama, lecz różna jest liczba obserwacji.#W przedstawionej metodzie i przykładzie większy mianownik daje węższy przedział.
+~Bo mniejsza próba ma na pewno większy błąd doboru.#Szerokość przedziału nie diagnozuje błędu doboru.
+~Bo druga próba ma inny odsetek trafnych wskazań.#Obie dają tę samą wartość punktową.
+}
+
+::NEU_ZG_04::Obie fikcyjne próby obejmują tylko osoby z potwierdzonym stanem. Czego nie da się policzyć z przedstawionych danych? {
+~Udziału trafnych wskazań dodatnich wśród osób ze stanem.#Jest licznik i właściwy mianownik.
+=Swoistości testu.#Do niej potrzebne są informacje o osobach bez stanu.
+~Liczby uczestników z potwierdzonym stanem.#Podają ją oba mianowniki.
+}
