@@ -103,7 +103,7 @@ def _load_activity_resource(section_path: Path, kind: str, ref: str) -> tuple[di
                 if isinstance(markdown_file, str):
                     path = _safe_path(target, markdown_file, str(config_path))
                     if path.is_file():
-                        content[markdown_file] = _read_text(path)
+                        content[markdown_file] = _read_text(path, preserve_line_endings=True)
             elif kind == "quiz":
                 questions_file = resource.get("questions_file")
                 if isinstance(questions_file, str):
@@ -129,7 +129,7 @@ def _load_activity_resource(section_path: Path, kind: str, ref: str) -> tuple[di
             raise CourseLoadError(f"{target}: konfiguracja URL musi zawierać tekstowy adres URL lub mapę.")
 
     elif kind in {"page", "label"} and target.is_file():
-        content[target.name] = _read_text(target)
+        content[target.name] = _read_text(target, preserve_line_endings=True)
 
     return resource, content
 

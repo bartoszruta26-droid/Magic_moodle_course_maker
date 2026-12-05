@@ -589,3 +589,26 @@ def test_invalid_section_visibility_is_not_silently_discarded(tmp_path):
         section_yaml.write_text(original + f"visible: {value}\n", encoding="utf-8")
         with pytest.raises(CourseLoadError, match="visible"):
             load_course(tmp_path)
+
+def test_json_keeps_text_resource_line_endings(tmp_path):
+    _course(tmp_path)
+    section = tmp_path / "sections" / "01"
+    config = section / "section.yaml"
+    with config.open("a", encoding="utf-8") as stream:
+        stream.write("  - type: label\n    ref: label.md\n    name: Etykieta\n"
+                     "  - type: assignment\n    ref: task\n    name: Zadanie\n")
+    task = section / "task"
+    task.mkdir()
+    (task / "assignment.yaml").write_text(
+        "markdown_file: instructions.md\n", encoding="utf-8"
+    )
+    authored = "Zażółć\r\n\r\nNastępny wiersz\n"
+    for path in (section / "page.md", section / "label.md", task / "instructions.md"):
+        path.write_bytes(authored.encode("utf-8"))
+
+    activities = json.loads(to_course_json(load_course(tmp_path)))["sections"][0]["activities"]
+    assert {activity["type"]: activity["content"] for activity in activities} == {
+        "page": {"page.md": authored},
+        "label": {"label.md": authored},
+        "assignment": {"instructions.md": authored},
+    }
