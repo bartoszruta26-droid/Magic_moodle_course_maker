@@ -62,6 +62,19 @@ Najpierw odczytaj z grupą nr 23 adhortacji i poproś o jedno zdanie o tym, czeg
 
 Uzupełnij [kartę niedzieli (CSV)](assets/02_08_karta_niedzieli.csv) albo zapisz trzy wiersze: **ustęp / znaczenie / mój wybór dydaktyczny**. W ostatniej rubryce zaproponuj działanie możliwe bez ujawniania prywatnych praktyk uczestników. To ćwiczenie z lektury źródeł, nie rozstrzygnięcie sprawy kanonicznej, ocena uczestnictwa ani zastępstwo liturgii.
 
+#### 2.4.2. Jak późniejsza katecheza odczytuje list Jana Pawła II
+
+Na audiencji 12 sierpnia 2026 r. Leon XIV odwołuje się do nr 75 *Dies Domini*, by związać rytm niedzieli z Paschą i oczekiwaniem na powtórne przyjście Chrystusa [5]. Porównaj to z nr 31 i 35 listu [3]: pierwszy z tych ustępów pomaga wyjaśnić obecność Zmartwychwstałego, drugi wymiar zgromadzenia. Wspólny motyw nie pozwala zastąpić numeru 75 numerem 35 w przypisie do cytatu z audiencji. Gdy parafrazujesz wypowiedź Leona XIV o zgromadzeniu, podpisz ją jego nazwiskiem i datą; gdy omawiasz list, wskaż odpowiedni numer Jana Pawła II. Późniejszy tekst pozwala prześledzić recepcję wcześniejszego, nie jest kolejnym rozdziałem listu.
+
+| Karta | Materiał do odczytu | Co wpisać w odsyłaczu |
+| --- | --- | --- |
+| R1 | W audiencji zdanie o rytmie niedzieli ma odsyłacz do nr 75. | Podaj audiencję jako miejsce przywołania, a nr 75 listu jako źródło wcześniejszego tekstu. |
+| R2 | Własny konspekt wprowadza dyskusję o dostępie osób pracujących w niedzielę. | Oddziel zaproszenie duszpasterskie z audiencji od autorskiego pomysłu. Nie wyprowadzaj z niego indywidualnej decyzji w sprawie obowiązku. |
+| R3 | Podpis klipu nazywa audiencję wypowiedzią Jana Pawła II. | Skoryguj autora audiencji; Jan Paweł II jest autorem przywołanego listu, nie nagrania z 2026 r. |
+| R4 | Wersja wideo jest niedostępna dla uczestnika. | Porównaj polski tekst audiencji z polskim tekstem listu. Nagranie nie jest warunkiem wykonania ćwiczenia. |
+
+Użyj [karty recepcji (CSV)](assets/02_08_karta_recepcji_dies_domini.csv) albo rozpisz **autor i gatunek / właściwy ustęp / co dopowiada współczesna katecheza / gdzie zaczyna się pomysł prowadzącego**.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -75,13 +88,14 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 
 ### 3.1. Samokontrola lektury
 
-[Pięć pytań GIFT](question-bank/02_08.gift) pozwalają sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
+[Siedem pytań GIFT](question-bank/02_08.gift) pozwalają sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
 
 ## 4. Materiały audiowizualne i źródła internetowe
 
-W tej części nie dodano nagrań. Zamiast nich polskojęzyczne teksty w serwisie Stolicy Apostolskiej stanowią samodzielny wariant czytelniczy do pracy porównawczej. Odczytano wskazane miejsca 5 XII 2026 r.; nie kopiowano całości ani nie twierdzono, że sprawdzono odtwarzanie lub licencję materiału filmowego.
+**Materiał opcjonalny:** [audiencja generalna Leona XIV, 12 VIII 2026](https://www.youtube.com/watch?v=FIHxpLgbIH0), Vatican News, YouTube. Zweryfikowano tytuł, kanał wydawcy oraz identyfikator filmu we [wpisie wydarzenia Stolicy Apostolskiej](https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/8/12/udienza-generale.html); 5 XII 2026. Nie potwierdzono odtwarzania, języka ścieżki audio, napisów ani licencji. Nie kopiowano i nie osadzano nagrania w kursie. Jest to późniejsza audiencja, nie dokument Jana Pawła II. **Wariant równoważny:** [polski tekst audiencji](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260812-udienza-generale.html), akapity o niedzieli i odsyłacz do nr 75, a następnie [polski tekst listu](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/1998/documents/hf_jp-ii_apl_05071998_dies-domini.html). Temat ćwiczenia: rozróżnienie autora cytatu i autora wypowiedzi, która ten cytat przywołuje.
 
 1. Jan Paweł II. [Redemptor Hominis](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html). Encyklika. 4 III 1979; nr 14. Stolica Apostolska, wydanie PL.
 2. Jan Paweł II. [Catechesi Tradendae](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html). Adhortacja apostolska. 16 X 1979; nr 5–6. Stolica Apostolska, wydanie PL.
 3. Jan Paweł II. [Dies Domini](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/1998/documents/hf_jp-ii_apl_05071998_dies-domini.html). List apostolski. 31 V 1998; nr 31. Stolica Apostolska, wydanie PL.
 4. Jan Paweł II. [Ecclesia de Eucharistia](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html). Encyklika. 17 IV 2003; nr 40–41. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
+5. Leon XIV. [Audiencja generalna: Rok liturgiczny](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260812-udienza-generale.html). 12 VIII 2026. Tekst PL, Stolica Apostolska; część o niedzieli i przypis 2, odczyt 5 XII 2026.
