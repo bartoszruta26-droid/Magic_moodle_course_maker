@@ -196,7 +196,7 @@
 - **1.17.** [Kompetencje zawodowe naturopaty](1_17_kompetencje_zawodowe_naturopaty.md) — szkic: KZiS, PKD, dokument ukończenia, uprawnienie i cztery karty ćwiczeniowe
 - **1.18.** [Granice kompetencji zawodowych](1_18_granice_kompetencji_zawodowych.md) — szkic: informacja, decyzja kliniczna, właściwa ścieżka pomocy i cztery sceny
 - **1.19.** [Współpraca interdyscyplinarna](1_19_wspolpraca_interdyscyplinarna.md) — szkic: przekazanie pytania, potwierdzenie odbioru i sprawdzenie zrozumienia
-- **1.20.** [System kwalifikacji zawodowych w ochronie zdrowia](1_20_system_kwalifikacji_zawodowych_w_ochronie_zdrowia.md) — szkic: karta ZRK, walidacja, certyfikowanie i odrębne sprawdzenie uprawnień · [Porównanie dwóch opisów (CSV)](media/1_20_porownanie_opisow_kwalifikacji.csv)
+- **1.20.** [System kwalifikacji zawodowych w ochronie zdrowia](1_20_system_kwalifikacji_zawodowych_w_ochronie_zdrowia.md) — szkic: karta ZRK, walidacja, certyfikowanie i odrębne sprawdzenie uprawnień · [Porównanie dwóch opisów (CSV)](media/1_20_porownanie_opisow_kwalifikacji.csv) · [Karta poziomu PRK (CSV)](media/1_20_karta_poziomu_prk.csv) · [7 pytań GIFT](question-bank/1_20.gift)
 
 ## Protokół opracowania rozdziałów
 

@@ -27,3 +27,15 @@
 ~Uzyskanie kwalifikacji przez dowolną osobę, która uczestniczyła w szkoleniu.#Brak wyniku walidacji i dokumentu.
 ~Uprawnienie do każdej czynności związanej z nazwą kwalifikacji.#Do oceny czynności potrzeba odrębnej podstawy.
 }
+
+::NAT_01_20_06::Dwie karty ZRK pokazują ten sam poziom PRK przy odmiennych efektach uczenia się. Jaki wniosek jest obroniony? {
+~Obie karty potwierdzają identyczne przygotowanie do każdej roli.#Poziom nie jest listą efektów ani warunków wykonywania zawodu.
+=Zgodny jest poziom, ale zakres efektów i możliwość użycia dokumentów trzeba oceniać oddzielnie.#Ogólna skala opisuje wymagania, a nie tożsamość dwóch kwalifikacji.
+~Różne efekty dowodzą, że tylko jeden poziom jest prawidłowy.#Rozbieżność treści nie wyklucza zgodnego poziomu.
+}
+
+::NAT_01_20_07::W reklamie kursu pojawia się deklaracja poziomu 5, ale nie wskazano kwalifikacji ani karty. Co udokumentować? {
+=Stwierdzenie organizatora i brak potwierdzenia formalnego przypisania poziomu.#Odszukaj nazwę kwalifikacji i porównaj ją z właściwą kartą lub podstawą.
+~Potwierdzony wpis w ZRK.#Z reklamy nie wynika istnienie konkretnego wpisu.
+~Potwierdzone uprawnienie do wykonywania zawodu.#Takiego wniosku nie można wyprowadzić z numeru w reklamie.
+}

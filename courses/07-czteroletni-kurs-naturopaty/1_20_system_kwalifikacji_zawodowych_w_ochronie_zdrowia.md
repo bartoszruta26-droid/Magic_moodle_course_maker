@@ -83,7 +83,9 @@ Wykorzystaj [kartę odczytu poziomu PRK](media/1_20_karta_poziomu_prk.csv) albo 
 
 ## 5. Materiały audiowizualne i źródła internetowe
 
-W tej części zadanie opiera się na odczycie źródeł tekstowych. Nie przypisano filmu ani odtwarzania i napisów. Stan odczytu: 5 XII 2026.
+**Materiał opcjonalny:** [Animacja o Polskiej i Europejskiej Ramie Kwalifikacji](https://www.youtube.com/watch?v=2R-Og_A-KoU), osadzona na [polskojęzycznej stronie IBE PIB o PRK](https://kwalifikacje.gov.pl/indywidualny/wiedza/polska-rama-kwalifikacji/) [9]. Stan kontroli 5 XII 2026: potwierdzono nazwę i identyfikator filmu na stronie wydawcy; odtwarzacz wymagał JavaScriptu. Nie potwierdzono odsłuchu, języka ścieżki audio, napisów ani licencji ponownego użycia. Dostępny jest odnośnik, nie kopia nagrania. Materiał objaśnia ramy w polskim i europejskim kontekście edukacyjnym, nie nadaje uprawnień klinicznych.
+
+**Wariant bez filmu:** przeczytaj u wydawcy część o znaczeniu przypisanego poziomu. W polskiej ramie jest osiem poziomów. Poziom odnosi wymagania danej kwalifikacji do skali, ale nie wymienia wszystkich osiągnięć ani nie rozstrzyga zamienności dokumentów. W obu wariantach zapisz: „gdzie sprawdzę poziom?” oraz „gdzie sprawdzę konkretne efekty uczenia się?”. Następnie rozwiąż [siedem pytań GIFT](question-bank/1_20.gift); pytania 6 i 7 dotyczą właśnie tej różnicy.
 
 1. Polska. [Ustawa z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji, tekst jednolity](https://eli.gov.pl/eli/DU/2024/1606/ogl). Dz.U. 2024 poz. 1606; art. 2, pojęcia kwalifikacji, walidacji i certyfikowania. Rejestr ELI, Polska; korzystać wraz z aktami zmieniającymi.
 2. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Zintegrowany Rejestr Kwalifikacji (ZRK)](https://kwalifikacje.gov.pl/indywidualny/wiedza/podstawowe-pojecia/zintegrowany-rejestr-kwalifikacji-zrk/). Oficjalne objaśnienie portalu, język polski. Zastosowanie: ustal, jak odróżnić opis kwalifikacji od opisu kursu; korzystaj z karty i porównaj jej pola z [FAQ ZSK](https://kwalifikacje.gov.pl/dla-instytucji/materialy-pomocnicze/faq/).
@@ -95,3 +97,5 @@ W tej części zadanie opiera się na odczycie źródeł tekstowych. Nie przypis
 
 7. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Poziom PRK](https://kwalifikacje.gov.pl/indywidualny/wiedza/podstawowe-pojecia/poziom-prk/). Oficjalne objaśnienie poziomu i jego oznaczenia; odczyt 5 XII 2026.
 8. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Przypisanie poziomu PRK do kwalifikacji](https://kwalifikacje.gov.pl/indywidualny/wiedza/podstawowe-pojecia/przypisanie-poziomu-prk-do-kwalifikacji/). Oficjalne objaśnienie metody porównania efektów uczenia się; odczyt 5 XII 2026.
+
+9. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Co to jest Polska Rama Kwalifikacji?](https://kwalifikacje.gov.pl/indywidualny/wiedza/polska-rama-kwalifikacji/). Aktualizacja strony 19 VIII 2026; odczyt 5 XII 2026. Potwierdzono stronę wydawcy, etykietę i osadzenie animacji, nie potwierdzono playbacku.
