@@ -153,6 +153,21 @@ Zacznij od zdania: „Czy to badanie ma wskazać budowę, funkcję, przemijając
 
 **Ćwiczenie:** [karta granic raportu EEG](materialy/16_11_karta_granic_raportu_eeg.csv). W każdej scenie zapisz osobno: *co wiadomo o zdarzeniu*, *co opisano w badaniu* i *jakie pytanie pozostaje dla zespołu*. Nie podejmuj decyzji o leczeniu i nie odkładaj pilnej pomocy w scenie z objawami alarmowymi z powodu wcześniejszego wyniku.
 
+### 16.11.8.2. Podejrzenie zespołu Guillaina–Barrégo: zapisz, kiedy wykonano badanie
+
+W tym ćwiczeniu nie nadajemy rozpoznania. Uczymy się wykrywać błąd w przekazie: **prawidłowy wynik uzyskany na wczesnym etapie nie skreśla hipotezy tylko dlatego, że wynik jest prawidłowy**. W zapisie trzeba zachować obok siebie czas początku objawów, datę badania oraz nowsze dane o przebiegu. Nie myl czasu opisu lub odczytania raportu z czasem pobrania próbki lub wykonania badania.
+
+Wytyczne EAN/PNS [12] wskazują, że w pierwszym tygodniu prawidłowe stężenie białka w płynie mózgowo-rdzeniowym nie wyklucza GBS. Wczesne badanie elektrodiagnostyczne także może nie wykazać odchyleń wystarczających do rozstrzygnięcia. To różne badania, a wspólna lekcja dotyczy czasu i ograniczeń ich interpretacji, nie łączenia wyników w nową skalę. Decyzję o rozpoznaniu, potrzebie dodatkowych badań i dalszym postępowaniu podejmuje właściwy zespół kliniczny.
+
+| Scena fikcyjna | Czego materiał nie uprawnia powiedzieć? | Co zachować w przekazie? |
+| --- | --- | --- |
+| GB1. Prawidłowe białko w PMR oznaczono w drugim dniu od zgłaszanego początku osłabienia. | „GBS wykluczony”. | Rzeczywisty dzień pobrania, badany parametr i ograniczenie wczesnego wyniku. |
+| GB2. Załącznik opisuje badanie elektrodiagnostyczne bez odchyleń, ale nie ma daty wykonania. | „Badanie wykonano w odpowiednim momencie”. | Dosłowny wniosek raportu, brak daty i źródło do wyjaśnienia. |
+| GB3. Po wykonaniu badania pojawiło się nowe pogorszenie funkcji. | „Poprzedni raport opisuje aktualny stan”. | Czas i charakter zmiany w osobnym zdaniu; nie pozwól, aby stary wynik opóźnił przekazanie alarmu zgodnie z §16.11.9. |
+| GB4. W wypisie napisano „PMR w normie”, lecz nie dołączono oznaczeń. | „Każdy parametr badano i był prawidłowy”. | Zakres dostępnego dokumentu i brak danych szczegółowych, bez odtwarzania ich z pamięci. |
+
+Uzupełnij [kartę czasu badania (CSV)](materialy/16_11_karta_czasu_badania_gbs.csv) lub zanotuj cztery pola: początek, wykonanie, wynik w granicach opisu, co należy przekazać. Porównaj GB1 z GB4: jedno dotyczy ograniczenia znanego wyniku, drugie brakującego materiału źródłowego. Z lektury wytycznych europejskich nie wynikają uprawnienia do zlecania badań ani indywidualne zalecenia; w niepokojącym pogorszeniu ocena i bezpieczne przekazanie według lokalnej procedury wyprzedzają dalsze ćwiczenie.
+
 ## 16.11.9. Alarmy: dlaczego tych przypadków się nie „dokańcza”
 
 Rozpoznawanie sygnału alarmowego nie jest stawianiem rozpoznania. Nie trzeba dowieść, że osłabienie jest udarem, że jest to zespół ogona końskiego albo że szybko postępujący niedowład ma konkretną przyczynę, aby uruchomić odpowiednią pilną ocenę. Polski portal Pacjent.gov.pl opisuje przykłady nagłego zagrożenia i właściwe numery alarmowe.¹ ¹¹ Ustal w pierwszej kolejności, gdzie jesteś i kto odpowiada za uruchomienie pomocy. W placówce działaj według ścieżki miejscowej, a dokumentowanie nie powinno opóźniać pomocy.
@@ -337,7 +352,7 @@ Sprawdzenie odnośników i metadanych: **4 grudnia 2026 r.** Filmy wybrano ze wz
 9. American Association of Neuromuscular & Electrodiagnostic Medicine. Types of Tests: Needle EMG and Nerve Conduction Studies [Internet]. [dostęp 4 grudnia 2026]. [Opis dla pacjentów](https://www.aanem.org/clinical-practice-resources/patient-information/types-of-tests).
 10. National Institute of Neurological Disorders and Stroke. Neurological Diagnostic Tests and Procedures [Internet]. Bethesda: NINDS [dostęp 4 grudnia 2026]. [Broszura PDF](https://www.ninds.nih.gov/sites/default/files/2025-05/NINDS_Neurological-Diagnostic-Tests-Procedures.pdf).
 11. Pacjent.gov.pl. Kiedy wezwać karetkę [Internet]. [dostęp 4 grudnia 2026]. [Polskie numery i wskazania alarmowe](https://pacjent.gov.pl/kiedy-wezwac-karetke).
-12. van Doorn PA, Van den Bergh PYK, Hadden RDM, et al. European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of Guillain–Barré syndrome. Eur J Neurol. 2023;30(12):3646–3674. doi:10.1111/ene.16073. [Publikacja](https://onlinelibrary.wiley.com/doi/full/10.1111/ene.16073).
+12. van Doorn PA, Van den Bergh PYK, Hadden RDM, et al. European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of Guillain–Barré syndrome. Eur J Neurol. 2023;30(12):3646–3674. doi:10.1111/ene.16073. [Publikacja](https://onlinelibrary.wiley.com/doi/full/10.1111/ene.16073). Części o badaniu PMR i elektrodiagnostyce zweryfikowano 5 grudnia 2026.
 
 13. World Health Organization. International Classification of Functioning, Disability and Health (ICF) [Internet]. Geneva: WHO [dostęp 4 grudnia 2026]. [Opis klasyfikacji](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).
 14. TheAANEM. What to Expect During Nerve Conduction Study and EMG Test [wideo w Internecie]. YouTube; 2013 wrz 17 [dostęp 4 grudnia 2026]. [Nagranie](https://www.youtube.com/watch?v=GalU9SWiYic).
