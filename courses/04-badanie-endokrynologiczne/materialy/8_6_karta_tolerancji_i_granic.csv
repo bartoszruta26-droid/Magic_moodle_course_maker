@@ -1,0 +1,5 @@
+karta,zapis,zrodlo,ograniczenie,nastepny_krok
+F1,Obawa przed hipoglikemią,Relacja osoby,Brak potwierdzonego epizodu,Przekaż barierę
+F2,Objaw i odczyt,Relacja oraz zapis pomiaru,Brak czasu odczytu,Przekaż zmianę i brak
+F3,Upadek oraz deklarowana tolerancja,Wywiad,Brak oceny ryzyka,Przekaż dwa odrębne wątki
+F4,Starszy plan i aktualna prośba,Notatka i relacja,Brak aktualnego potwierdzenia,Sprawdź zakres z zespołem
