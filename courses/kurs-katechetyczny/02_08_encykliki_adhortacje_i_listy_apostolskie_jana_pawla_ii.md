@@ -275,6 +275,25 @@ W *Laborem exercens* nr 6 punktem wyjścia jest osoba jako podmiot pracy. W *Cen
 
 **Zadanie dla prowadzącego:** rozdaj [kartę zysku i godności](assets/02_08_karta_zysku_i_godnosci.csv). Poproś, by grupa nazwała najpierw ustęp źródłowy, potem fakt z fikcyjnego opisu i dopiero na końcu własną propozycję. Dobry wynik ćwiczenia nie zależy od przyjęcia jednego modelu ekonomicznego, lecz od tego, czy uczestnicy potrafią odróżnić twierdzenie dokumentu od jego zastosowania do konkretnej historii.
 
+### 2.15. Ecclesia de Eucharistia: czym różni się komunia od samego bycia razem?
+
+W §2.4 pytaliśmy, jak Eucharystia porządkuje przeżywanie niedzieli. Tu czytamy inny fragment tej samej encykliki, nr 21–24, i stawiamy inne pytanie: **skąd bierze się jedność Kościoła i dlaczego nie wyczerpuje jej dobre samopoczucie zgromadzenia?** Dwie grupy mogą spotkać się równie serdecznie, a jednak nazwanie jednego ze spotkań Eucharystią wymaga znacznie więcej niż ustalenia, jak ludzie czuli się obok siebie.
+
+**Nr 21: dar poprzedza odpowiedź wspólnoty.** Jan Paweł II odwołuje się do Ostatniej Wieczerzy i wiąże ją z ofiarą Chrystusa. Nie opowiada jedynie o powstaniu trwałej grupy przyjaciół. Kiedy wyjaśniamy ten ustęp na katechezie, zacznijmy od tego, co w ujęciu encykliki daje i czyni Chrystus; dopiero potem pytajmy, jak odpowiadają zgromadzeni. Odwrócenie porządku sprawia, że liturgia zaczyna wyglądać jak skutek wcześniejszej zgody między uczestnikami.
+
+**Nr 22: nie pomyl początku z umocnieniem.** Włączenie w Chrystusa dokument przypisuje chrztowi. Udział w ofierze eucharystycznej pogłębia tę więź; encyklika wyróżnia pełnię uczestnictwa z Komunią sakramentalną. Nie wynika z tego, że pierwsze przyjęcie Komunii zastępuje chrzest ani że można odczytać stan czyjejś więzi z Bogiem z tego, co widzimy w ławce. Gdy ktoś pyta o swoją sytuację, katecheta nie rozstrzyga jej publicznie na podstawie zachowania; może wskazać rozmowę duszpasterską, jeśli pytający tego chce.
+
+**Nr 23–24: wspólny stół jest porównaniem, nie zamiennikiem wyjaśnienia.** Paweł w 1 Kor 10,16–17 zestawia uczestnictwo w Ciele Chrystusa i jedność wielu. Encyklika sięga za nim do obrazu jednego chleba, ale nie zatrzymuje się na przyjaznej atmosferze posiłku. Na lekcji zaznacz osobno: co w obrazie pomaga zrozumieć jedność wielu oraz czego sam obraz nie dowodzi. Nie każde wspólne jedzenie jest Eucharystią. Brak przyjaznej atmosfery z kolei nie zwalnia wspólnoty z troski o pojednanie; nie jest jednak podstawą, by katecheta publicznie wydawał sąd o sakramencie lub osobach.
+
+| Sytuacja w fikcyjnej grupie | Stwierdzenie do poprawy | Wskazówka dla prowadzącego |
+| --- | --- | --- |
+| EK1. Po wspólnej kolacji uczestnik mówi, że grupa miała „swoją Eucharystię”. | Zgodę przy stole utożsamiono z sakramentem. | Uznaj wartość gościnności, ale wróć do różnicy w nr 24. |
+| EK2. W pracy domowej uczeń pisze, że dopiero Komunia włącza człowieka w Chrystusa. | Zamieniono miejscami początek i umocnienie więzi. | Poproś o odczytanie nr 22 i poprawienie obu czasowników. |
+| EK3. Po sporze w grupie pada pytanie, czy jedność miała być wyłącznie wspólnym odczuciem. | Samopoczucie przyjęto za sprawdzian komunii. | Odróżnij dar opisywany w nr 23 od konkretnych zadań pojednania. |
+| EK4. Podczas spotkania ktoś wskazuje osobę, która nie przyjęła Komunii, i domaga się wyjaśnienia. | Z obserwacji wyprowadzono sąd o czyjejś sytuacji. | Zatrzymaj ocenianie osoby i wróć do omawianej różnicy; rozmowa indywidualna wymaga jej chęci. |
+
+W [karcie lektury (CSV)](assets/02_08_karta_eucharystii_i_kosciola.csv) oznacz dla każdej sceny: zdanie, które należy skorygować; numer encykliki; oraz jedną rzecz, której nie rozstrzygamy na podstawie tej sceny. Bez pobierania pliku zapisz te trzy pola na kartce. W parach przeczytajcie po jednej odpowiedzi i sprawdźcie, czy tekst źródła wspiera wniosek, a nie tylko brzmi podobnie. Przypadki i pytania pomocnicze są propozycją dydaktyczną, nie dodatkowymi rozstrzygnięciami kościelnymi.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -299,7 +318,7 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 1. Jan Paweł II. [Redemptor Hominis](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html). Encyklika. 4 III 1979; nr 14. Stolica Apostolska, wydanie PL.
 2. Jan Paweł II. [Catechesi Tradendae](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html). Adhortacja apostolska. 16 X 1979; nr 5–6, 23, 67–68. Stolica Apostolska, wydanie PL.
 3. Jan Paweł II. [Dies Domini](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/1998/documents/hf_jp-ii_apl_05071998_dies-domini.html). List apostolski. 31 V 1998; nr 31. Stolica Apostolska, wydanie PL.
-4. Jan Paweł II. [Ecclesia de Eucharistia](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html). Encyklika. 17 IV 2003; nr 40–41. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
+4. Jan Paweł II. [Ecclesia de Eucharistia](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html). Encyklika. 17 IV 2003; nr 21–24, 40–41. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 5. Leon XIV. [Audiencja generalna: Rok liturgiczny](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260812-udienza-generale.html). 12 VIII 2026. Tekst PL, Stolica Apostolska; część o niedzieli i przypis 2, odczyt 5 XII 2026.
 6. Jan Paweł II. [Dives in misericordia](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html). Encyklika. 30 XI 1980; nr 14. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 7. Jan Paweł II. [Novo millennio ineunte](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html). List apostolski. 6 I 2001; nr 50. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
