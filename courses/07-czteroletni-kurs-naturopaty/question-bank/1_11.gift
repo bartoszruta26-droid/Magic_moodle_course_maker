@@ -27,3 +27,15 @@
 =Nie. Można potwierdzić odbiór, ale nie rozstrzygnięcie.#Zapisz, jakie wyjaśnienie nadal jest potrzebne.
 ~Nie można nawet odnotować odbioru.#Jest ślad odbioru, tylko nie ma śladu decyzji.
 }
+
+::NAT_01_11_06::Czy osoba zaznaczona na ekomapie jest już potwierdzonym zastępstwem dla opiekuna? {
+~Tak, każda relacja na mapie oznacza zgodę na zastępstwo.#Mapa opisuje kontakty, a nie przyjęte obowiązki.
+=Nie. Trzeba ustalić zgodę na zadanie i faktyczną dostępność w oznaczonym terminie.#Relację, gotowość i ustalenie zapisuje się osobno.
+~Tak, jeśli to członek rodziny.#Pokrewieństwo nie potwierdza obowiązku ani możliwości pomocy.
+}
+
+::NAT_01_11_07::Co odnotować, jeśli w ćwiczeniu uzgodniono wsparcie na sobotę, ale nie ustalono wariantu zapasowego? {
+=Zapisać ustalone wsparcie na sobotę i osobno brak wariantu zapasowego.#Luka nie podważa ustalenia, ale wymaga odrębnego pytania.
+~Oznaczyć cały tydzień jako pokryty planem.#Ustalenie dotyczy tylko podanego terminu.
+~Dopisać numer instytucji jako potwierdzone zastępstwo.#Możliwość kontaktu nie jest potwierdzeniem usługi.
+}

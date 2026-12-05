@@ -151,6 +151,23 @@ Czy brak informacji oznacza brak ryzyka?
 
 Nie wyprowadzaj diagnozy genetycznej z samego rodowodu.
 
+### 1.11.3.A. Mapa wsparcia: kontakt to nie gotowe zastępstwo
+
+Ekomapa może pokazać, z kim rodzina utrzymuje kontakt. Nie wynika z niej jednak, że ta osoba zgodziła się wykonać zadanie, może zrobić to w danym terminie lub może otrzymać informacje o stanie zdrowia. W ćwiczeniu oznacz osobno relację, zgodę na konkretną rolę, warunki dostępności i możliwość zapasową.
+
+[NICE NG150, zalecenia 1.3.12 i 1.3.14](https://www.nice.org.uk/guidance/ng150/chapter/Recommendations) wskazują, żeby podczas oceny nie zakładać chęci ani możliwości opiekunów, oraz żeby omówić opiekę zastępczą na wypadek nagłej niedostępności opiekuna. To źródło brytyjskie o wsparciu dorosłych opiekunów, nie podstawa uprawnień do usług w Polsce. Poniższe pola to opracowanie dydaktyczne, a nie formularz kliniczny ani obietnica świadczenia.
+
+| Karta | Zapis fikcyjny | Stan i następne pytanie |
+| --- | --- | --- |
+| E1 | W ekomapie sąsiadka figuruje jako częsty kontakt. | Wiadomo, kim jest kontakt; nie wiadomo, czy chce pomagać ani w czym. |
+| E2 | Krewny zgodził się na odbiór zakupów, ale tylko w weekend. | Potwierdzono określone zadanie i warunki. Nie rozszerzaj zgody na codzienne dyżury. |
+| E3 | Rodzina zna numer ośrodka, ale nie rozmawiała o zastępstwie. | Numer to możliwość kontaktu, nie uzgodniona usługa ani gwarancja dostępności. |
+| E4 | Potwierdzono osobę na sobotę; nie uzgodniono, kto ją zastąpi. | Zapisz ustalenie i lukę w planie oddzielnie. Pytanie o wariant zapasowy pozostaje otwarte. |
+
+**Ćwiczenie:** uzupełnij [kartę gotowości wsparcia (CSV)](media/1_11_karta_gotowosci_wsparcia.csv). Zapisz tylko role i warunki, bez nazwisk, danych kontaktowych ani rozpoznań. Podkreśl fragment, który w scenariuszu potwierdza uzgodnienie; gdy go nie ma, wpisz „do uzgodnienia”. Nie organizuj w ramach ćwiczenia rzeczywistej opieki.
+
+**Źródło:** National Institute for Health and Care Excellence. Supporting adult carers: NICE guideline NG150. 2020; zalecenia 1.3.12, 1.3.14. Wytyczne brytyjskie, EN; odczyt 5 gru 2026.
+
 ## 1.11.4. Wywiad środowiskowy
 
 ### Pogłębienie kliniczne — Ekspozycja środowiskowa
