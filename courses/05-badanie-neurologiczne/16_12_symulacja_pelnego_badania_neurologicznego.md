@@ -375,6 +375,19 @@ Omówienie ma stałą kolejność, ale nie jest publicznym egzaminem. Najpierw n
 
 **Uwagi o skalach.** FAST jest narzędziem przesiewowym adekwatnym do określonej sytuacji, nie wyczerpuje obrazu i nie zastępuje alarmu przy wiarygodnych objawach.⁴ Trening bezpiecznej reakcji może odbyć się bez wyniku GCS; jeżeli kompetentny zespół omawia wynik, podaje składowe i powód nieocenialności zamiast wymuszać pełną sumę.¹⁵ Opis funkcjonowania według ICF nie oznacza obliczania punktów WHODAS 2.0. Żaden wynik warsztatu nie jest poświadczeniem uprawnień, certyfikacją ani rozpoznaniem u rzeczywistej osoby. Formalna ocena umiejętności to osobny temat [16.13 w spisie kursu](course.md), z odrębnymi regułami rzetelności.
 
+### 16.12.13.1. Karta omówienia: dowód, podpowiedź i okazja do działania
+
+Po omówieniu wybierz **jedno zachowanie do sprawdzenia**, np. oddzielne wskazanie dwóch czasów i ich źródeł. Zapisz najpierw to, co rzeczywiście zaobserwowano. Zapytaj, jakie dane uczestnik miał w tej chwili, zanim nazwiesz powód decyzji. Ocenę w powtórce zaplanuj przed startem i nie zmieniaj kryterium dlatego, że zakończenie było zaskakujące. INACSL w standardzie z 2025 r. ujmuje omówienie jako zaplanowaną część symulacji, która może obejmować informację zwrotną i refleksję z prowadzącym.²⁰ Poniższe pola są autorskim ćwiczeniem, nie narzędziem certyfikacji.
+
+| Wynik obserwacji | Jak opisać go w omówieniu | Polecenie do powtórki |
+|---|---|---|
+| Zachowanie pojawiło się bez podpowiedzi | Wskaż, co wykonano i po jakiej informacji. Nie przypisuj sprawności poza tym scenariuszem. | Zmień jeden istotny szczegół, zachowując kryterium. |
+| Zachowanie pojawiło się dopiero po podpowiedzi | Zachowaj osobno to, co poprzedziło podpowiedź, i to, co nastąpiło po niej. | Przygotuj równoważną próbę bez tej podpowiedzi. |
+| Zachowania nie było mimo dostępnej okazji | Opisuj brak obserwowanego kroku, nie cechy osoby. | Wybierz bezpieczną powtórkę po informacji zwrotnej. |
+| Scenariusz nie stworzył okazji | Zapisz „nieocenione w tej próbie”; nie wpisuj zera ani zaliczenia na podstawie domysłu. | Najpierw zapewnij moment, w którym da się zaobserwować krok. |
+
+**Sprawdzenie w parach:** pobierz [kartę omówienia i powtórki](materialy/16_12_karta_omowienia_i_powtorki.csv). Rozegraj OM2, a potem OM3. Wyjaśnij różnicę między brakiem odpowiedzi odbiorcy w zagranej scenie a brakiem samej okazji do reakcji. Na koniec w jednym zdaniu zapisz warunek, po którym obserwator będzie mógł ocenić powtórkę. Ćwiczenie dotyczy symulacji, nie oceny pracy klinicznej.
+
 ## 16.12.14. Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i metadanych: **4 grudnia 2026 r.** Filmy odsyłają do wydawcy; nie pobierano i nie kopiowano materiału. Długość pochodzi z opisu AHRQ. Tytuły i kanał potwierdzono w metadanych YouTube, a odtwarzania i napisów nie potwierdzono. Angielski opis to nie gwarancja dostępnych napisów. Alternatywy tekstowe nie wymagają filmu i obejmują jednakowo zadanie dydaktyczne dla wszystkich. Nie potwierdzono warunków ponownego użycia nagrań, więc nie umieszczono ich kopii w repozytorium.
@@ -413,5 +426,7 @@ Sprawdzenie adresów i metadanych: **4 grudnia 2026 r.** Filmy odsyłają do wyd
 18. National Institute for Health and Care Excellence. [Patient experience in adult NHS services: recommendations](https://www.nice.org.uk/guidance/cg138/chapter/Recommendations). CG138 [Internet; cyt. 5 gru 2026]. Anglia, EN; część 1.5 o dostępnej komunikacji i udziale osoby.
 
 19. General Medical Council. [Good medical practice: Domain 3, recording your work clearly, accurately and legibly](https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-3-colleagues-culture-and-safety). GMC; 2024. Pkt 69–70; odczyt 5 gru 2026. Standard zawodowy Wielkiej Brytanii, przykład znaczenia czasu i autorstwa wpisu, nie podstawa prawna dokumentowania w Polsce.
+
+20. INACSL Standards Committee, Decker S, Sapp A, Bibin L, Chidume T, Crawford SB, et al. Healthcare Simulation Standards of Best Practice: The Debriefing Process. Clin Simul Nurs. 2025;105:101775. [doi:10.1016/j.ecns.2025.101775](https://doi.org/10.1016/j.ecns.2025.101775). [Publiczny opis standardu INACSL](https://www.inacsl.org/healthcare-simulation-standards-of-best-practice); odczyt 5 gru 2026.
 
 **Przed użyciem dydaktycznym:** trener powinien uzgodnić scenariusz alarmowy z lokalną procedurą, potwierdzić zakres przygotowania uczestników, przeprowadzić niezależną recenzję kliniczną kart i skontrolować sposób rozdzielenia odpowiedzi w Moodle. Dodatkowo należy sprawdzić, czy odtwarzacz i materiały tekstowe są dostępne dla docelowych osób, a wymaganie filmu nie obniża możliwości wykonania ćwiczenia. Do ćwiczeń po odprawie służy 35 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**, a odpowiedzi do ćwiczeń otwartych znajdują się w 16.12.13. Do celów pilotażowych czytnik ekranu powinien odczytać znaczenie grafiki i tabel w kolejności tekstu. Publikacja robocza nie jest zatwierdzeniem klinicznym.

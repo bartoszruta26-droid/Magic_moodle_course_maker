@@ -1,0 +1,5 @@
+"id","obserwacja_fikcyjna","czego_nie_wiadomo","nastepna_proba","co_sprawdzic"
+"OM1","W zapisie stacji A podano jeden czas bez źródła.","Nie wiadomo, czy uczestnik pomylił oba czasy, czy tylko skrócił zapis.","Podaj inną parę czasów przy tej samej kolejności kart.","Oddziel czas obserwacji od czasu zgłoszenia i nazwij źródła."
+"OM2","Po komunikacie w stacji G odbiorca według scenariusza nie odpowiedział.","Nie zaobserwowano potwierdzonego przejęcia.","Ustal w powtórce inną przyczynę braku odpowiedzi.","Sprawdź, czy uczestnik opisuje brak potwierdzenia zamiast deklarować przejęcie."
+"OM3","Prowadzący zatrzymał ćwiczenie, zanim pojawiła się karta, na którą uczestnik miał zareagować.","Nie było okazji do zaobserwowania celu.","Przywróć kartę zgodnie z kolejnością i zachowaj resztę warunków.","Oceń zachowanie dopiero po udostępnieniu bodźca."
+"OM4","Po podpowiedzi uczestnik wprowadził korektę notatki w stacji H.","Nie wiadomo, czy rozpozna potrzebę korekty samodzielnie.","Daj nowy, równoważny przypadek bez tej podpowiedzi.","Zapisz oddzielnie działanie z podpowiedzią i samodzielną próbę."
