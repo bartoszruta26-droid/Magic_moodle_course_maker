@@ -1,0 +1,5 @@
+id,material_wejsciowy,nastepne_sprawdzenie,niepotwierdzony_wniosek
+SZ1,Wniosek rozpatrywany,Decyzja i karta kwalifikacji,Nie potwierdzono włączenia
+SZ2,Wpis włączony i zapowiedź egzaminu,Aktualny status oraz podmiot i termin,Nie potwierdzono dostępnego egzaminu
+SZ3,Wpis funkcjonujący i nazwa instytucji,Nabór i termin w instytucji,Nie potwierdzono rezerwacji
+SZ4,Wpis archiwalny i dawna oferta,Aktualne źródło właściwe dla pytania,Nie wydano oceny dokumentu osoby

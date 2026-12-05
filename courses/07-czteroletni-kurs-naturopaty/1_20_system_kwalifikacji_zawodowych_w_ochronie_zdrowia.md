@@ -48,7 +48,7 @@ Użyj [karty odczytu](media/1_20_karta_kwalifikacji.csv) lub przepisz kolumny �
 
 ### 4.1. Samokontrola: dwa odrębne pytania o dowód
 
-[Pięć pytań GIFT](question-bank/1_20.gift) sprawdzają uczestnictwo, odczyt karty ZRK, rozbieżność nazwy i źródła oraz granice wnioskowania o uprawnieniach. Wariant tekstowy: dopisz do każdej sceny dwa krótkie zdania. Pierwsze zaczyna się od „Sprawdzony dokument potwierdza…”. Drugie od „Ten dokument nie rozstrzyga…”. W scenie Z3 wyjaśnij, dlaczego samo odnalezienie karty nie wystarcza do ustalenia roli wystawcy. Nie używaj nazwisk ani numerów dokumentów rzeczywistych osób.
+[Bank 15 pytań GIFT](question-bank/1_20.gift) obejmuje uczestnictwo, odczyt karty ZRK, rozbieżność nazwy i źródła oraz granice wnioskowania o uprawnieniach. Wariant tekstowy: dopisz do każdej sceny dwa krótkie zdania. Pierwsze zaczyna się od „Sprawdzony dokument potwierdza…”. Drugie od „Ten dokument nie rozstrzyga…”. W scenie Z3 wyjaśnij, dlaczego samo odnalezienie karty nie wystarcza do ustalenia roli wystawcy. Nie używaj nazwisk ani numerów dokumentów rzeczywistych osób.
 
 ### 4.2. Dwie podobne nazwy, dwa różne dokumenty
 
@@ -142,6 +142,19 @@ W fikcyjnej lekcji karta K1–K2 wymaga dwóch rzeczy: **K1** to wpisanie źród
 
 **Granica zastosowania:** powyższa karta służy ćwiczeniu formułowania pytań. Nie ustanawia terminu, trybu odwołania, obowiązku wydawania konkretnego dokumentu ani prawa wykonywania zawodu. W rzeczywistej sprawie sprawdza się zasady właściwe dla danej kwalifikacji i instytucji.
 
+### 4.8. Status wpisu, instytucja i termin to trzy różne informacje
+
+Wyszukiwarki pokazują różne etapy. [Bieżąca lista wniosków IBE PIB](https://kwalifikacje.gov.pl/dla-instytucji/zlozone-wnioski/) rozróżnia status sprawy od decyzji o włączeniu kwalifikacji. [Przewodnik IBE po ZRK](https://kwalifikacje.gov.pl/images/Publikacje/ZRK-w-praktyce.pdf#page=11) [14] z kolei objaśnia etykiety wpisów, w tym różnicę między „włączona” i „funkcjonująca”. Przewodnik służy ćwiczeniu odczytu interfejsu; w prawdziwej sprawie zachowaj datę i ustal bieżący status w aktualnym źródle. Nie odczytuj terminu z samej etykiety.
+
+| Scena fikcyjna | Co masz | Co dopiero sprawdzić |
+|---|---|---|
+| SZ1 | W wykazie jest wniosek w trakcie rozpatrywania. | Czy podjęto decyzję i czy istnieje osobna karta kwalifikacji. Nie opisuj wniosku jako uprawnienia do certyfikacji. |
+| SZ2 | Karta ma status „włączona”, ale przykładowa oferta obiecuje egzamin już w przyszłym tygodniu. | Aktualny status, wskazany podmiot i osobne potwierdzenie terminu. Sama oferta nie stanowi dowodu, że termin jest dostępny. |
+| SZ3 | Karta ma status „funkcjonująca”, a wykaz wskazuje instytucję. | Czy instytucja prowadzi nabór w określonym terminie. Nie utożsamiaj wpisu z rezerwacją miejsca. |
+| SZ4 | Wyszukiwanie zwraca wpis archiwalny i kopię dawnej oferty. | Czy opis jest aktualny dla pytania, które zadajesz. Nie orzekaj z samego statusu o ważności konkretnego dokumentu lub uprawnieniach konkretnej osoby. |
+
+W [karcie statusu ZRK (CSV)](media/1_20_karta_statusu_zrk.csv) albo na kartce zapisz: „identyfikator / źródło i data / status / instytucja / termin / co nadal niepotwierdzone”. Dla SZ2 i SZ3 wskaż, dlaczego potrzebne jest odrębne potwierdzenie daty. Nie wpisuj danych prawdziwej osoby ani nie wykorzystuj arkusza jako porady prawnej.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Animacja o Polskiej i Europejskiej Ramie Kwalifikacji](https://www.youtube.com/watch?v=2R-Og_A-KoU), osadzona na [polskojęzycznej stronie IBE PIB o PRK](https://kwalifikacje.gov.pl/indywidualny/wiedza/polska-rama-kwalifikacji/) [9]. Stan kontroli 5 XII 2026: potwierdzono nazwę i identyfikator filmu na stronie wydawcy; odtwarzacz wymagał JavaScriptu. Nie potwierdzono odsłuchu, języka ścieżki audio, napisów ani licencji ponownego użycia. Dostępny jest odnośnik, nie kopia nagrania. Materiał objaśnia ramy w polskim i europejskim kontekście edukacyjnym, nie nadaje uprawnień klinicznych.
@@ -165,3 +178,4 @@ W fikcyjnej lekcji karta K1–K2 wymaga dwóch rzeczy: **K1** to wpisanie źród
 11. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Analiza dowodów i deklaracji – praktyczne wskazówki](https://kwalifikacje.gov.pl/publikacja/analiza-dowodow-i-deklaracji-praktyczne-wskazowki/). Oficjalna karta publikacji metodycznej PL; odczyt 5 XII 2026. Materiał do zajęć z doboru dowodu, nie uznanie kwalifikacji osoby.
 12. Instytut Badań Edukacyjnych. [Rekomendacje w zakresie funkcjonowania instytucji certyfikujących w ZSK](https://kwalifikacje.gov.pl/images/Publikacje/Rekomendacje_w_zakresie_funkcjonowania_IC_w_ZSK.pdf#page=109). Warszawa: IBE; fragment listy samooceny dotyczący dostępności i dostosowań, PL, odczyt 5 XII 2026. Materiał metodyczny, nie przepis ani rozstrzygnięcie sprawy.
 13. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Jak przygotować i przeprowadzić walidację. Wskazówki dla instytucji certyfikujących](https://kwalifikacje.gov.pl/publikacja/jak-przygotowac-i-przeprowadzic-walidacje-wskazowki-dla-instytucji-certyfikujacych-2024/). Wyd. 2024, rozdz. 6 [Analiza dowodów i deklaracji](https://kwalifikacje.gov.pl/wp-content/uploads/2025/10/Jak-przygotowac-i-przeprowadzic-walidacje-2024-v1.pdf#page=82). Materiał metodyczny PL; odczyt 5 XII 2026.
+14. Instytut Badań Edukacyjnych. [Zintegrowany Rejestr Kwalifikacji w praktyce](https://kwalifikacje.gov.pl/images/Publikacje/ZRK-w-praktyce.pdf#page=11). Przewodnik PL; część „Co oznaczają poszczególne statusy kwalifikacji w ZSK?”, odczyt 6 XII 2026. Starszy materiał metodyczny, nie źródło aktualnego statusu pojedynczej kwalifikacji.
