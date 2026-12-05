@@ -73,6 +73,20 @@ Osoba A odczytuje sprawę z [karty CSV](media/1_15_karta_przekazania_opieki.csv)
 
 Przyznaj po jednym punkcie za rozróżnienie ostatniego faktu i obietnicy, za wskazanie właściciela kolejnego kroku, za określenie terminu lub momentu sprawdzenia oraz za dobór dostępnego i uzgodnionego kanału. Są to kryteria warsztatowe, a nie ocena kliniczna. Gdy któregoś pola nie można ustalić, uczestnik nie wypełnia go domysłem: nazywa brak i wskazuje sposób wyjaśnienia. Nawet przy pełnym wyniku ćwiczenia sprawa nie jest zamknięta, jeżeli właściwy odbiorca nie potwierdził przyjęcia zadania.
 
+## 1.15.7. Zmiana zadania wolontariusza: zakres, przygotowanie i odpowiedzialność
+
+**Cel:** rozpoznać, kiedy prośba o dalszą pomoc wykracza poza to, co uzgodniono z wolontariuszem. Nie utożsamiaj zgody osoby na przyjęcie pomocy z przygotowaniem i uprawnieniami osoby, która ma jej udzielić.
+
+W polskiej ustawie o działalności pożytku publicznego i o wolontariacie art. 44 ust. 1 łączy zakres, sposób i czas świadczeń wolontariusza z porozumieniem z korzystającym [6]. Art. 43 odsyła do wymagań dotyczących kwalifikacji, jeśli wynikają one z odrębnych przepisów, a art. 45 ust. 1 obejmuje informowanie o ryzyku i zasadach ochrony oraz zapewnianie bezpiecznych warunków na wskazanych w ustawie zasadach. Zmiana celu wizyty w rozmowie z osobą wspieraną nie zastępuje tych uzgodnień. Poniższe przykłady służą ocenie zakresu zadania, nie są poradą o obowiązkach konkretnej organizacji.
+
+| Prośba w fikcyjnej rozmowie | Co ustalić | Jak odnotować sprawę |
+|---|---|---|
+| „Zostań godzinę dłużej, bo kolejna osoba się spóźnia” | Czy przedłużony dyżur jest możliwy i kto formalnie przejmie dalszy krok w organizacji? | Wniosek o przedłużenie to nie potwierdzenie zastępstwa. |
+| „Skoro jesteś na miejscu, wykonaj czynność przewidzianą dla personelu” | Czy zadanie jest spoza roli lub wymaga kwalifikacji? Kto może odpowiedzieć na potrzebę? | Potrzebę zapisz i skieruj do właściwej osoby; nie przyjmuj czynności spoza roli. |
+| „Podczas wizyty zmieniły się warunki, których nie omówiono” | Czy wolontariusz zna zasady bezpieczeństwa dla nowej sytuacji i wie, kogo powiadomić? | Oddziel rozpoznaną zmianę warunków od uzgodnienia, które jeszcze nie nastąpiło. |
+
+**Ćwiczenie:** w [karcie zakresu wolontariatu](media/1_15_karta_zakresu_wolontariatu.csv) wskaż, co pozostaje w zakresie, kto podejmuje decyzję o zmianie i jakie pytanie pozostaje otwarte. Uczestnik nie ocenia sytuacji klinicznej ani nie przejmuje czynności medycznych. Do ćwiczenia wystarczą fikcyjne opisy; nie kopiuj umów ani danych osób wspieranych.
+
 [Pytania sprawdzające GIFT](question-bank/1_15.gift).
 
 ## Piśmiennictwo (Vancouver)
@@ -83,5 +97,7 @@ Przyznaj po jednym punkcie za rozróżnienie ostatniego faktu i obietnicy, za ws
 4. Pacjent.gov.pl. Kiedy wezwać karetkę [Internet; cyt. 4 gru 2026]. [Informacja o pomocy alarmowej](https://pacjent.gov.pl/aktualnosc/kiedy-wezwac-karetke).
 
 5. World Health Organization. Continuity and coordination of care: a practice brief to support implementation of the WHO Framework on integrated people-centred health services. Geneva: WHO; 2018 [Internet; cyt. 4 gru 2026]. [WHO, praktyka 5, s. 36–37](https://www.who.int/publications/i/item/9789241514033).
+
+6. Ustawa z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie. Dz.U. 2025 poz. 1338, art. 43, 44 ust. 1 i 45 ust. 1. [Tekst jednolity](https://eli.gov.pl/eli/DU/2025/1338/ogl); [późniejsza nowelizacja Dz.U. 2026 poz. 1040](https://eli.gov.pl/eli/DU/2026/1040/ogl), sprawdzono 5 XII 2026.
 
 > Do wykonania: niezależna weryfikacja dydaktyczna i kliniczna, próba przeglądu protokołu w symulacji zespołu oraz próba importu w Moodle.

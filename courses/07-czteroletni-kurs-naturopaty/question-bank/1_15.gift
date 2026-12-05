@@ -33,3 +33,9 @@
 ~Tak: warsztat zastępuje potwierdzenie odbiorcy#Ćwiczenie nie tworzy zdarzenia poza szkoleniem.
 ~Tak jeśli osoba ćwicząca wpisała fakt w arkuszu#Wpis wymaga rzeczywistej podstawy.
 }
+
+::NAT_01_15_07::Czy prośba osoby wspieranej automatycznie rozszerza zakres zadania wolontariusza? {
+~Tak, każda prośba jest nowym porozumieniem z organizacją.#Prośba i uzgodnienie z organizacją nie są tym samym.
+=Nie. Trzeba sprawdzić porozumienie oraz zakres roli i potrzebne przygotowanie.#Zgoda na pomoc nie znosi granic roli i wymagań bezpieczeństwa.
+~Tak, jeżeli wolontariusz już przebywa na miejscu.#Obecność na miejscu nie nadaje dodatkowych kwalifikacji.
+}
