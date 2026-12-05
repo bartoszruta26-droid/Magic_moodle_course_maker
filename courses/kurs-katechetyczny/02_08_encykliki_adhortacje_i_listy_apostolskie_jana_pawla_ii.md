@@ -75,6 +75,40 @@ Na audiencji 12 sierpnia 2026 r. Leon XIV odwołuje się do nr 75 *Dies Domini*,
 
 Użyj [karty recepcji (CSV)](assets/02_08_karta_recepcji_dies_domini.csv) albo rozpisz **autor i gatunek / właściwy ustęp / co dopowiada współczesna katecheza / gdzie zaczyna się pomysł prowadzącego**.
 
+### 2.5. Miłosierdzie i odpowiedzialność: encyklika a list apostolski
+
+**Cel:** uczestnik potrafi wskazać odrębną tezę każdego źródła, sprawdzić, czy propozycja pomocy zostawia osobie wybór, i oznaczyć własne rozwiązanie jako ćwiczenie, a nie nakaz Magisterium.
+
+Nr 14 *Dives in misericordia*⁶ zaczyna od powołania człowieka, który doświadcza od Boga miłosierdzia, by okazywał je innym. Jan Paweł II tłumaczy wzajemność: pomagający nie występuje jako ktoś z natury wyższy od osoby, która pomoc przyjmuje. Nie oznacza to, że oczekuje od niej odpłaty, wdzięczności czy równoważnego świadczenia. W tym samym ustępie papież odróżnia przebaczenie od pobłażliwości wobec wyrządzonego zła. Uznanie godności sprawcy nie sprawia, że naprawienie krzywdy przestaje być istotne. Ustęp nie rozstrzyga natomiast, jakie działania konkretnej instytucji będą prawnie wymagane.
+
+Nr 50 *Novo millennio ineunte*⁷, listu apostolskiego z 2001 r., kieruje uwagę na warunki, w których ludzie doświadczają wykluczenia, i na sposób okazywania pomocy. Sama skuteczność dostarczenia wsparcia nie wyczerpuje tego, co autor nazywa „wyobraźnią miłosierdzia”. Ważne jest także, czy osoba może uczestniczyć w relacji bez upokorzenia. To nie jest przeciwstawienie dobrych intencji skuteczności: źródło rozszerza pytanie o jakość działania, nie zwalnia od pytania, czy wsparcie faktycznie odpowiada na potrzebę.
+
+| Źródło i ustęp | Pytanie do tekstu | Czego sam tekst nie rozstrzyga |
+| --- | --- | --- |
+| *Dives in misericordia*, nr 14⁶ | Co odróżnia miłość miłosierną od bezczynności wobec krzywdy? | Kto w danej organizacji prowadzi przyjęcie zgłoszenia i jak je dokumentuje. |
+| *Novo millennio ineunte*, nr 50⁷ | Co poza wykonaniem świadczenia ma znaczenie w relacji z osobą korzystającą ze wsparcia? | W jakiej formie konkretna parafia lub grupa organizuje dostęp, dyżur czy transport. |
+| Arkusz ćwiczenia, opracowanie redakcyjne | Czy proponowana forma wsparcia pozostawia wybór i nie wymaga publicznego ujawnienia sytuacji? | Arkusz nie jest tekstem Jana Pawła II ani procedurą zgłaszania krzywdy. |
+
+```mermaid
+flowchart TD
+    A["Zapisz konkretną potrzebę"] --> B["Sprawdź, co faktycznie może pomóc"]
+    A --> C["Sprawdź, jak zachować godność i możliwość wyboru"]
+    B --> D["Oddziel tezę źródła od własnej metody"]
+    C --> D
+    D --> E["Nazwij niewyjaśnioną kwestię odpowiedzialności"]
+```
+
+**Jak czytać diagram:** dwie ścieżki sprawdza się obok siebie. Dobry wynik organizacyjny nie kasuje pytania o godność. Dobra forma rozmowy nie zastępuje odpowiedzi na rzeczywistą potrzebę. Ostatnie pole służy nazwaniu brakującej informacji, nie wyznaczaniu wyniku sprawy z samej lektury encykliki.
+
+| Karta | Fikcyjna sytuacja | Zadanie dla uczestnika |
+| --- | --- | --- |
+| M1 | Dyżur wypełnia plan dystrybucji, ale wyczytuje na głos nazwiska i powody korzystania ze wsparcia. | Oddziel wynik organizacyjny od doświadczenia osoby i zaproponuj dyskretną alternatywę, bez obniżania dostępności. |
+| M2 | Zespół chciałby uzależnić przekazanie wsparcia od podziękowania w relacji zdjęciowej. | Wskaż, dlaczego wzajemność nie jest warunkiem odpłaty. Zaproponuj formę bez wymuszania udziału w publikacji. |
+| M3 | Po zniszczeniu wspólnego wyposażenia prowadzący mówi, że przebaczenie zamyka rozmowę o szkodzie. | Wskaż, co źródło mówi o nienaruszaniu sprawiedliwości. Nie rozstrzygaj w imieniu zainteresowanych trybu naprawy. |
+| M4 | Na plakacie kadry widnieje stwierdzenie „Jan Paweł II wymaga zapisów przez formularz internetowy”. | Zamień je na dwa zdania: teza nr 50 i odrębna propozycja zespołu. Zapytaj, kto nie skorzysta wyłącznie z cyfrowej drogi. |
+
+**Ćwiczenie w parach.** Każda para wybiera jedną kartę, uzupełnia [arkusz porównawczy CSV](assets/02_08_karta_milosierdzia.csv) lub pracuje na kartce, a potem formułuje dwuzdaniowy wniosek. Pierwsze zdanie zaczyna od nazwy i numeru źródła; drugie wyraźnie nazywa pomysł zespołu. Druga para sprawdza, czy uczestnik nie uzależnił pomocy od ekspozycji osoby, nie utożsamił przebaczenia z rezygnacją z odpowiedzialności i nie przypisał papieżowi swojej metody. Nie należy prosić o dzielenie się osobistymi doświadczeniami krzywdy; wystarczą sytuacje fikcyjne.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -88,7 +122,7 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 
 ### 3.1. Samokontrola lektury
 
-[Siedem pytań GIFT](question-bank/02_08.gift) pozwalają sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
+[Dziesięć pytań GIFT](question-bank/02_08.gift) pozwala sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
 
 ## 4. Materiały audiowizualne i źródła internetowe
 
@@ -99,3 +133,5 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 3. Jan Paweł II. [Dies Domini](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/1998/documents/hf_jp-ii_apl_05071998_dies-domini.html). List apostolski. 31 V 1998; nr 31. Stolica Apostolska, wydanie PL.
 4. Jan Paweł II. [Ecclesia de Eucharistia](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html). Encyklika. 17 IV 2003; nr 40–41. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 5. Leon XIV. [Audiencja generalna: Rok liturgiczny](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260812-udienza-generale.html). 12 VIII 2026. Tekst PL, Stolica Apostolska; część o niedzieli i przypis 2, odczyt 5 XII 2026.
+6. Jan Paweł II. [Dives in misericordia](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html). Encyklika. 30 XI 1980; nr 14. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
+7. Jan Paweł II. [Novo millennio ineunte](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html). List apostolski. 6 I 2001; nr 50. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
