@@ -39,6 +39,10 @@ flowchart TD
 
 Uzupełnij [kartę obserwacji krążenia (CSV)](materialy/3_8_karta_obserwacji_krazenia.csv) lub zapisz: **obserwacja / jej źródło i czas / ograniczenie / pytanie do zespołu**. W K1 rozdziel czas wcześniejszego opisu od aktualnej oceny; w K4 ułóż jedno zdanie o pilnej zmianie bez podawania rozpoznania. Nie wykonuj demonstracji objawów na innych osobach.
 
+### 3.1. Samokontrola
+
+[Trzy pytania GIFT](question-bank/3_8.gift) pomagają oddzielić starszy zapis od bieżącego, wynik od warunków oraz pilne przekazanie od rozpoznania. Wariant tekstowy: wyjaśnij każdą z tych różnic na jednej karcie.
+
 ## 4. Źródła i materiały
 
 Karta i schemat z wariantem tekstowym zastępują odtwarzacz w tym ćwiczeniu. Nie dodano zewnętrznych nagrań.

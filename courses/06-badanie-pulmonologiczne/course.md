@@ -171,6 +171,9 @@
 [Otwórz szkic 3.7: źródło informacji i pilność przekazania](3_7_ocena_gornych_drog_oddechowych.md) · [Karta przekazania (CSV)](materialy/3_7_karta_przekazania.csv) · [3 pytania GIFT](question-bank/3_7.gift)
 
 ### 3.8. Ocena krążenia i objawów towarzyszących
+
+[Otwórz szkic 3.8: obserwacje krążenia i granice wnioskowania](3_8_ocena_krazenia_i_objawow_towarzyszacych.md) · [Karta obserwacji (CSV)](materialy/3_8_karta_obserwacji_krazenia.csv) · [3 pytania GIFT](question-bank/3_8.gift)
+
 - Żyły szyjne i cechy zastoju żylnego
 - Obrzęki obwodowe i sinica
 - Perfuzja obwodowa i temperatura kończyn

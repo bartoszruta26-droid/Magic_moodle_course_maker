@@ -1,0 +1,17 @@
+::PULMO_03_08_01::Starszy wpis opisuje obrzęk obu kostek. W bieżącej symulacji nie powtórzono oceny. Co można przekazać? {
+~Obrzęk utrzymuje się i przemawia za określoną przyczyną duszności.#Starszy wpis nie potwierdza bieżącego stanu ani przyczyny.
+=Odnotowano obrzęk obu kostek w poprzednim badaniu, a aktualnego stanu nie oceniono.#To chroni zarówno treść starszego zapisu, jak i granicę nowego wniosku.
+~Brak powtórzenia potwierdza, że obrzęk ustąpił.#Nieocenione nie znaczy prawidłowe.
+}
+
+::PULMO_03_08_02::W zimnym pomieszczeniu zapisano chłodną kończynę, ale brak dalszych obserwacji perfuzji. Jak odczytać kartę? {
+=Zapisać okoliczność i chłodną kończynę, a brak dodatkowej oceny wskazać wprost.#Warunki obserwacji i brak danych ograniczają wniosek.
+~Przypisać pewny stopień zaburzenia perfuzji na podstawie pojedynczej cechy.#Brak pozostałych danych nie daje podstaw do klasyfikacji.
+~Usunąć obserwację, bo otoczenie było zimne.#Czynnik ogranicza interpretację, ale nie unieważnia stwierdzonego chłodu.
+}
+
+::PULMO_03_08_03::W fikcyjnym scenariuszu narasta duszność i pojawia się nowa zmiana zabarwienia. Nie ustalono przyczyny. Co zrobić w ramach ćwiczenia? {
+~Odroczyć przekazanie do ustalenia przyczyny.#Ustalenie przyczyny nie jest warunkiem zgłoszenia pogorszenia.
+~Powołać się na poprzedni wpis jako ocenę nowej zmiany.#Wpis dotyczy innego momentu.
+=Przerwać ćwiczenie, zgłosić zmianę ustaloną drogą i przekazać aktualne obserwacje.#Opis konkretnej zmiany jest możliwy bez przypisywania mechanizmu.
+}
