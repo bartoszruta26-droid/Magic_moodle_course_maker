@@ -111,3 +111,9 @@
 =Nie. Należy postępować zgodnie z bieżącym komunikatem i korzystać ze wskazanego bezpiecznego źródła.#Dłuższe gotowanie nie znosi zakazu.
 ~Tak, jeśli komunikat wydano rano.#Godzina wydania nie zmienia opisanego zakresu.
 }
+
+::NAT_01_11_20::Co zapisać po zerwaniu rutynowej rozmowy i nieskutecznym oddzwonieniu? {
+~Stan zdrowia jest prawidłowy, ponieważ osoba nie odpowiedziała.#Brak odpowiedzi nie opisuje stanu.
+=Rozmowę przerwano, próba oddzwonienia się nie powiodła i nie potwierdzono zakończenia sprawy.#Zapis dotyczy faktów i nie przesądza wyniku.
+~Uzgodniono wcześniej niepotwierdzony termin wizyty.#Termin bez uzgodnienia nie jest potwierdzony.
+}

@@ -1867,6 +1867,18 @@ Kiedy kontakt zdalny jest niewystarczający?
 
 Nie opóźniaj pilnej pomocy przez zbieranie danych.
 
+### 1.11.45.A. Plan po przerwaniu połączenia: nie myl rozłączenia z bezpieczeństwem
+
+Przed zaplanowaną rozmową ustal, jak rozpoznacie utratę połączenia i **kto oddzwania, jakim uzgodnionym kanałem oraz co zrobić, jeśli kontaktu nie da się wznowić**. W ramach właściwej procedury ustal bieżące miejsce pobytu rozmówcy, jeśli jest potrzebne dla bezpieczeństwa. Nie podstawiaj automatycznie adresu z dokumentacji za aktualną lokalizację. Amerykańskie HHS opisuje taką organizację jako element [planu awaryjnego teleopieki](https://telehealth.hhs.gov/providers/preparing-patients-for-telehealth/creating-an-emergency-plan). To przykład planowania, a nie norma polskich uprawnień ani instrukcja amerykańskiego numeru alarmowego.
+
+| Ostatnia znana sytuacja | Działanie w symulacji | Czego nie zapisujemy |
+|---|---|---|
+| Rutynowa rozmowa, bez zgłoszonych oznak nagłego zagrożenia | Wykonaj wcześniej uzgodniony krok oddzwonienia; jeśli brak kontaktu, zapisz przerwanie i przekaż informację według procedury | Nie wpisuj „sprawa załatwiona” ani „stan prawidłowy” |
+| Przed rozłączeniem zgłoszono możliwe bezpośrednie zagrożenie życia lub zdrowia | Nie uzależniaj pomocy od odzyskania obrazu; w Polsce [zgłoś sytuację pod numerem 112](https://www.gov.pl/web/numer-alarmowy-112/jak-zglaszac) i przekaż, co faktycznie wiesz o miejscu i zdarzeniu | Nie przedstawiaj starego adresu jako potwierdzonego |
+| Po oddzwonieniu połączenie nadal nie dochodzi do skutku | Odnotuj próbę i ostatnie potwierdzone informacje; w przypadku zagrożenia wykonaj odpowiedni krok alarmowy według sytuacji | Nie traktuj braku odpowiedzi jako dowodu, że pomoc nie jest potrzebna |
+
+**Ćwiczenie:** przejdź przez cztery fikcyjne opisy z [karty przerwania teleopieki](media/1_11_karta_przerwania_teleopieki.csv). W każdym odróżnij ostatni potwierdzony fakt od wniosku, którego nie można wyciągnąć. Podczas ćwiczenia nie dzwoń na prawdziwy numer alarmowy i nie zapisuj danych osobowych. W prawdziwym zgłoszeniu podaj operatorowi znane szczegóły lokalizacji i postępuj według jego wskazówek; nie zgaduj brakującego adresu.
+
 ## 1.11.46. Fitoterapia w rodzinie
 
 ### Pogłębienie kliniczne — Ocena dowodów fitoterapii

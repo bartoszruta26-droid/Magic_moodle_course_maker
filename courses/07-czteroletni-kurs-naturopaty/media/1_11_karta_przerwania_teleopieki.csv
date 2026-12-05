@@ -1,0 +1,5 @@
+id,fikcyjna_sytuacja,zadanie,odczyt
+TP1,"Planowa rozmowa została przerwana w trakcie ustalania kolejnego terminu. Uzgodniono wcześniej oddzwonienie.","Wskaż następny krok oraz czego nie można uznać za gotowe.","Oddzwonić wybranym kanałem; nie zapisywać nieuzgodnionego terminu jako potwierdzonego."
+TP2,"Bezpośrednio przed rozłączeniem padła informacja o nagłym, poważnym zagrożeniu. Aktualne miejsce podano wcześniej.","Odróżnij odzyskiwanie obrazu od pomocy alarmowej.","Zgłosić zagrożenie bez czekania na obraz; podać znane miejsce i fakty."
+TP3,"Osoba mówi, że jest poza domem, ale połączenie kończy się przed ustaleniem miejsca. Ostatni opis wskazywał bezpośrednie zagrożenie.","Co można przekazać operatorowi o lokalizacji?","Opisać brak potwierdzonego adresu i podać tylko znane informacje; nie podstawiać adresu domowego."
+TP4,"Połączenie rutynowe przerwano. Jedna uzgodniona próba oddzwonienia nie powiodła się.","Ułóż opis wyniku bez oceny stanu zdrowia.","Połączenie przerwane, próba bez odpowiedzi; nie potwierdzono dokończenia rozmowy."
