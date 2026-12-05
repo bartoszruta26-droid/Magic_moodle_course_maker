@@ -341,6 +341,21 @@ Za wystarczający efekt warsztatu uznaj nie podanie terminu sakramentu, lecz pop
 **Zadanie:** zapisz jedno zdanie o tym, co obraz wzrostu pomaga zrozumieć, a pod nim osobno wskaż, w którym z cytowanych kanonów sprawdzić odesłanie dotyczące celebracji. Odpowiedź może zestawić Eucharystię jako pokarm z kan. 697, ale nie może wyprowadzać z obrazu katechetycznego szczegółowych reguł udziału niemowląt. Gdy ktoś wybiera ten drugi temat, powinien zauważyć także kan. 710 oraz odesłanie do ksiąg własnego Kościoła [7, 21].
 
 
+### 5.15. Głos komisji dialogu: wspólny opis nie jest przepisem kodeksu
+
+Wspólna Międzynarodowa Komisja ds. Dialogu Teologicznego między Kościołem katolickim a orientalnymi Kościołami prawosławnymi opublikowała tekst *The Sacraments in the Life of the Church*. Dykasteria podała informację o publikacji 27 I 2023 [22–23]. Dokument dotyczy konkretnego dialogu. Nazwa „orientalne Kościoły prawosławne” nie oznacza tu wschodnich Kościołów katolickich ani wszystkich Kościołów prawosławnych. W pkt 12 tekst umieszcza bliski związek chrztu, chryzmacji i Eucharystii w historii inicjacji, a w pkt 18 opisuje praktyki różnych tradycji. Zestawienie ma wartość dla katechezy, lecz nie dopisuje nowego kanonu do CCEO i nie rozstrzyga dopuszczenia konkretnej osoby do sakramentu.
+
+W pkt 16–17 widać sąsiedztwo dwóch rodzajów wypowiedzi: komisja wyodrębnia temat dalszej dyskusji dotyczący uznawania chrztu, a następnie przechodzi do opisania znaczenia namaszczenia w inicjacji. Sam fakt, że akapity stoją obok siebie, nie oznacza, że mają ten sam status albo że wszystkie kwestie omówiono z jednakowym poziomem zgody. Zachowaj nagłówek i numer punktu w notatce. Nie przepisuj opisu historycznego jako aktualnej normy gościnności sakramentalnej.
+
+| Warstwa | Pytanie do źródła | Poprawny czasownik do wykorzystania w notatce |
+| --- | --- | --- |
+| Wypowiedź komisji, pkt 12 i 18 [22] | Jak partnerzy opisują jedność inicjacji i różne praktyki? | „Komisja opisuje” albo „komisja zestawia”. |
+| Pytanie do dalszego dialogu, pkt 16 [22] | Co w tekście pozostaje przedmiotem dalszej rozmowy? | „Komisja wskazuje zagadnienie otwarte”; nie „ujednolicono praktykę”. |
+| KKK oraz katolicki CCEO [7, 19–20] | Gdzie sprawdzamy nauczanie katechetyczne, a gdzie katolicką dyscyplinę? | „Katechizm wyjaśnia”, „kodeks przewiduje”, „kodeks odsyła”. |
+
+**Próba redakcyjna:** wypełnij [kartę dialogu](assets/02_07_karta_dialogu_o_inicjacji.csv) albo napisz trzy zdania bez pliku. Zamiast „Wschód zawsze udziela sakramentów tak samo” napisz „komisja zestawia praktyki danych partnerów i odnotowuje bliski związek trzech sakramentów”. Drugie zdanie niech pokaże różnicę między omówieniem kwestii w dialogu a działaniem właściwej władzy kościelnej. Trzecie ma wskazać, gdzie zwrócić się z pytaniem o rzeczywistą sprawę: do właściwej osoby duszpasterskiej, a nie do tabeli kursu. Nie ćwicz oceniania ważności przyjętych przez uczestników sakramentów i nie proś o dokumenty osobiste.
+
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -374,5 +389,8 @@ Za wystarczający efekt warsztatu uznaj nie podanie terminu sakramentu, lecz pop
 20. Kościół katolicki. [Catechism of the Catholic Church: Confirmation in the Economy of Salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_2/i_confirmation_in_the_economy_of_salvation.html). Nr 1290–1292, oficjalny tekst EN; odczyt 5 XII 2026.
 
 21. Szewczuk Ś. [Katecheza o Eucharystii, odc. 49 cyklu „#dostępnie o tym, co ważne”](https://synod.ugcc.ua/data/blazhennishyy-svyatoslav-prychastya-tila-i-krovi-spasytelya-e-prychastyam-vichnogo-zhyttya-nad-yakym-smert-ne-mae-vlady-5850/). Synod Biskupów Ukraińskiego Kościoła Greckokatolickiego; 25 IV 2021. Tekst ukraiński i osadzenie nagrania, odczyt 5 XII 2026. Tytuł skrócony, opisowy, po polsku. Nie jest aktem prawodawczym.
+
+22. Joint International Commission for Theological Dialogue between the Catholic Church and the Oriental Orthodox Churches. [The Sacraments in the Life of the Church](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-orientali/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/en.html). Dykasteria ds. Popierania Jedności Chrześcijan; pkt 12, 16–18. Tekst dialogu, EN, odczyt 5 XII 2026.
+23. Dicastery for Promoting Christian Unity. [New document from the theological dialogue with the Oriental Orthodox Churches](https://www.christianunity.va/content/unitacristiani/en/news/2023/2023-01-27-nuovo-documento-dialogo-teologico-chiese-orientali.html). Informacja o publikacji, 27 I 2023; odczyt 5 XII 2026. Nie jest aktem zmieniającym normę kodeksową.
 
 Do dalszej redakcji: dalsze przykłady zmian CCEO oraz rozróżnienia prawa wspólnego i partykularnego, rozwinięcie scen duszpasterskich, recenzja banku pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.
