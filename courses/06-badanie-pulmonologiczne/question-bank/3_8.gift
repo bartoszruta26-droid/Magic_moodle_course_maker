@@ -15,3 +15,15 @@
 ~Powołać się na poprzedni wpis jako ocenę nowej zmiany.#Wpis dotyczy innego momentu.
 =Przerwać ćwiczenie, zgłosić zmianę ustaloną drogą i przekazać aktualne obserwacje.#Opis konkretnej zmiany jest możliwy bez przypisywania mechanizmu.
 }
+
+::PULMO_03_08_04::W fikcyjnej karcie pulsoksymetr pokazuje skaczące wartości, a dłoń się porusza. Co można zapisać? {
+~Najwyższą migającą liczbę jako pewny wynik.#Wybór skrajnej liczby nie usuwa ograniczenia pomiaru.
+=Odczyt był niestabilny i występował ruch dłoni.#Oddziel warunki od niepotwierdzonej wartości.
+~Przyczynę duszności ustaloną na podstawie skoków odczytu.#Ten zapis nie rozstrzyga mechanizmu.
+}
+
+::PULMO_03_08_05::W scence duszność wyraźnie narasta, mimo uspokajającej pojedynczej liczby z przyrządu. Co przekazać zespołowi? {
+=Nową zmianę w stanie i odczyt jako oddzielne obserwacje, bez zwłoki na ustalanie przyczyny.#Pojedyncza liczba nie anuluje obserwowanego pogorszenia.
+~Tylko liczbę, bez opisu zmiany.#Usuwa to istotną informację o przebiegu sceny.
+~Tylko własną hipotezę rozpoznania.#Hipoteza nie zastępuje źródłowych obserwacji.
+}
