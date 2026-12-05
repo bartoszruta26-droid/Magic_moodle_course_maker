@@ -1,0 +1,5 @@
+karta,stan_w_scenie,wskazanie,warunki,ograniczenie,dalsze_przekazanie
+O1,Chłodny palec,Niestabilne,Ruch dłoni,Brak potwierdzonego wyniku,Zgłoś warunki i niestabilność
+O2,Narastająca duszność,Pojedyncza liczba,Nie podano,Brak pełnego kontekstu,Przekaż pogorszenie i odczyt oddzielnie
+O3,Starsza i bieżąca notatka,Dwa odczyty,Inne urządzenie,Brak porównywalności,Podaj źródło bez wniosku o trendzie
+O4,Brak nowych danych o objawach,Niepewny,Nieustalona przyczyna,Brak podstaw do korekty,Opisz niepewność bez poprawiania liczby

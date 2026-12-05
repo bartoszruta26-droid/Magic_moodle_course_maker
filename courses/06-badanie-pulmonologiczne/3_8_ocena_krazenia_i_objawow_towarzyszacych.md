@@ -41,7 +41,20 @@ Uzupełnij [kartę obserwacji krążenia (CSV)](materialy/3_8_karta_obserwacji_k
 
 ### 3.1. Samokontrola
 
-[Trzy pytania GIFT](question-bank/3_8.gift) pomagają oddzielić starszy zapis od bieżącego, wynik od warunków oraz pilne przekazanie od rozpoznania. Wariant tekstowy: wyjaśnij każdą z tych różnic na jednej karcie.
+[Pięć pytań GIFT](question-bank/3_8.gift) pomagają oddzielić starszy zapis od bieżącego, wynik od warunków pilne przekazanie od rozpoznania oraz wskazanie przyrządu od oceny jego wiarygodności. Wariant tekstowy: wyjaśnij każdą z tych różnic na jednej karcie.
+
+### 3.2. Kiedy liczba z pulsoksymetru nie wyjaśnia obserwacji
+
+Pulsoksymetr **szacuje** wysycenie krwi tlenem. W fikcyjnym przekazaniu zachowaj oddzielnie: opis pacjenta i obserwatora, czas warunków pomiaru, wartość wyświetloną oraz informację, czy odczyt był stabilny i czy odnotowano ograniczenia. Pomiar i opis nie unieważniają się wzajemnie. FDA wymienia m.in. słabsze krążenie, temperaturę i pigmentację skóry oraz lakier do paznokci jako czynniki mogące wpływać na dokładność [3]. Na podstawie jednej karty nie wiadomo, w którą stronę odczyt mógł się zmienić; nie dodawaj samodzielnie poprawki liczbowej.
+
+| Karta | Dane w scenie | Co zachować w przekazaniu |
+| --- | --- | --- |
+| O1 | Wyświetlana wartość nie ustala się, obserwator opisuje ruch dłoni i chłodny palec. | Podaj, że wynik był niestabilny oraz jakie były warunki. Nie wybieraj najwyższej liczby ani nie podawaj średniej jako potwierdzonego pomiaru. |
+| O2 | Widać pojedynczą liczbę, a w tej samej scenie wyraźnie narasta duszność. | Przekaż obie informacje i nową zmianę ustaloną pilną drogą. Nie odkładaj przekazania tylko dlatego, że liczba wygląda uspokajająco. |
+| O3 | Starszy odczyt pochodzi z innego urządzenia; nie zapisano miejsca ani jakości pomiaru. | Wskaż pochodzenie i brak warunków. Nie ogłaszaj trendu z samej różnicy dwóch liczb. |
+| O4 | W bieżącej notatce zapisano ograniczenie wiarygodności, ale nie odnotowano jego przyczyny. | Zapisz ograniczenie bez przypisywania go wyglądowi skóry ani wyliczania skorygowanego wyniku. Nie oznaczaj niewiedzy jako prawidłowego pomiaru. |
+
+Uzupełnij [kartę jakości oksymetrii (CSV)](materialy/3_8_karta_jakosci_oksymetrii.csv) lub zapisz cztery rubryki: **stan w scenie / co pokazał przyrząd / warunki i ograniczenia / co przekazać dalej**. Dla O2 ułóż jedno zdanie, które nie rozpoczyna się od zgadywania przyczyny. Przykłady nie wprowadzają progu saturacji, nie uczą dobierania tlenu i nie zastępują zaleceń lokalnego zespołu.
 
 ## 4. Źródła i materiały
 
@@ -49,3 +62,4 @@ Karta i schemat z wariantem tekstowym zastępują odtwarzacz w tym ćwiczeniu. N
 
 1. European Society of Cardiology Task Force for the Management of Heart Failure. [2026 ESC Guidelines for the management of heart failure](https://doi.org/10.1093/eurheartj/ehag100). Eur Heart J. 2026;47(38):5346–5457. doi:10.1093/eurheartj/ehag100. Rozdział rozpoznawania, tabela 7; wytyczne europejskie, EN, odczyt 5 gru 2026.
 2. Resuscitation Council UK. [The ABCDE Approach](https://www.resus.org.uk/library/abcde-approach). Sekcje Breathing i Circulation; EN, Wielka Brytania, odczyt 5 gru 2026. Wykorzystano zasady dokumentowania warunków i wczesnego kierowania uwagi na pogorszenie.
+3. US Food and Drug Administration. [Pulse Oximeter Basics](https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics). Informacja regulatora, USA, EN; odczyt 5 gru 2026. Przywołano ograniczenia dokładności, nie zasady kwalifikacji urządzeń na polskim rynku.
