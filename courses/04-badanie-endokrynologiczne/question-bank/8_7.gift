@@ -15,3 +15,15 @@
 ~Osoba wyraziła zgodę.#Samo omówienie nie jest zgodą.
 =Decyzja jest otwarta, a możliwość konsultacji została omówiona.#Zapis nie przesądza wyniku rozmowy.
 }
+
+::ENDO_08_07_04::Czy poprawa mierzonego obciążenia związanego z chorobą sama potwierdza poprawę wyniku metabolicznego? {
+~Tak, oba wyniki zawsze zmieniają się razem.#Każdy wynik wymaga osobnego odczytu.
+=Nie. Trzeba odczytać wynik metaboliczny jako odrębny punkt końcowy.#Nie zastępuj jednego pomiaru drugim.
+~Nie, zatem poprawa psychologiczna nie ma znaczenia.#Odrębność nie oznacza braku wartości.
+}
+
+::ENDO_08_07_05::Z czym porównywano program wzmacniający odporność w badaniu STePS? {
+=Z programem edukacji diabetologicznej.#To aktywne porównanie edukacyjne.
+~Z całkowitym brakiem kontaktu z uczestnikami.#Takiej grupy nie opisano.
+~Wyłącznie z uczestnikami z inną chorobą endokrynologiczną.#Badano nastolatków z cukrzycą typu pierwszego.
+}

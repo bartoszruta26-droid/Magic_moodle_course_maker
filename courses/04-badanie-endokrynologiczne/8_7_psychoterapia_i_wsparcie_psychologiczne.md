@@ -33,10 +33,26 @@ flowchart TD
 | P3 | Zespół omówił możliwość konsultacji psychologicznej, ale osoba nie zdecydowała. | Zapisz opcję i otwartą decyzję. Nie przedstawiaj rozmowy jako odbytej wizyty ani udzielonej zgody. |
 | P4 | Osoba wspierająca podaje własną ocenę trudności. Nie ma jeszcze relacji pacjenta. | Oznacz źródło; nie przypisuj wypowiedzi pacjentowi ani nie zastępuj jego głosu. |
 
-Użyj [karty wsparcia (CSV)](materialy/8_7_karta_wsparcia_psychologicznego.csv). Jedna osoba opisuje przeżycie, druga formułuje notatkę, a trzecia sprawdza, czy odróżniono relację, przesiew i ustalenie. Nie proś uczestników o ujawnianie swoich doświadczeń. [Trzy pytania GIFT](question-bank/8_7.gift) służą do samokontroli. Dalsza rozbudowa lekcji obejmie dobór źródeł do już zaplanowanych tematów, bez obiecywania jednej metody dla wszystkich osób.
+Użyj [karty wsparcia (CSV)](materialy/8_7_karta_wsparcia_psychologicznego.csv). Jedna osoba opisuje przeżycie, druga formułuje notatkę, a trzecia sprawdza, czy odróżniono relację, przesiew i ustalenie. Nie proś uczestników o ujawnianie swoich doświadczeń. [Pięć pytań GIFT](question-bank/8_7.gift) służą do samokontroli. Dalsza rozbudowa lekcji obejmie dobór źródeł do już zaplanowanych tematów, bez obiecywania jednej metody dla wszystkich osób.
+
+### 2.1. Wyniki wsparcia: co naprawdę uległo zmianie?
+
+ADA wymienia różne podejścia do obciążenia związanego z cukrzycą, m.in. edukację i wsparcie samodzielnego postępowania (DSMES) oraz interwencje psychologiczne [1]. W tym warsztacie nie wybieramy terapii dla konkretnej osoby. Oceniamy, czy opis badania nie miesza punktów końcowych: obciążenia zgłaszanego przez uczestników, objawów depresyjnych, zachowań i wyników metabolicznych.
+
+W badaniu randomizowanym STePS program wzmacniający odporność psychiczną porównano z programem edukacji diabetologicznej u 264 osób w wieku 14–18 lat z cukrzycą typu 1 w dwóch miastach USA [2]. Autorzy opisali niższe obciążenie związane z cukrzycą w grupie programu wzmacniającego odporność oraz spadek objawów depresyjnych w tej grupie w późniejszym okresie obserwacji. Nie jest to dowód, że osoby z depresją otrzymały rozpoznanie albo że każdy taki program poprawia wyniki metaboliczne. Obserwacja w jednej grupie i jawne porównanie między grupami to różne twierdzenia.
+
+| Karta | Fikcyjna interpretacja do poprawy | Co odnotować w zamian |
+| --- | --- | --- |
+| S1 | „Skoro obciążenie spadło, poprawił się też wynik metaboliczny”. | Potrzebny jest odrębny wynik metaboliczny; nie wnioskuj z wyniku psychologicznego. |
+| S2 | „Objawy opisane w badaniu to potwierdzone rozpoznanie depresji”. | Wskaż, czy źródło opisuje objawy, przesiew czy rozpoznanie. Tych pól nie można zamieniać. |
+| S3 | „Program działa identycznie u dorosłych z inną chorobą endokrynologiczną”. | Podaj wiek, chorobę i kontekst badania. Nie uogólniaj bez dodatkowych danych. |
+| S4 | „Skoro grupa programu się poprawiła, grupa porównawcza nie otrzymała żadnego wsparcia”. | Wskaż rzeczywistą grupę porównawczą: program edukacyjny, nie brak kontaktu. |
+
+Użyj [karty wyników interwencji (CSV)](materialy/8_7_karta_wynikow_interwencji.csv). Nazwij populację, porównanie oraz mierzony wynik. Potem zaznacz jedno twierdzenie, którego publikacja nie rozstrzyga. Nie przenoś fikcyjnych wniosków na uczestników zajęć i nie proponuj konkretnej metody psychoterapii na podstawie samego arkusza.
 
 ## 3. Bibliografia i dostępność
 
 Nie dodano nagrania. Ćwiczenie można wykonać z tabelą, kartą CSV i tekstowym opisem diagramu.
 
 1. American Diabetes Association Professional Practice Committee for Diabetes. [Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2026](https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932). Diabetes Care. 2026;49(Suppl 1). doi:10.2337/dc26-S005. Zalecenia 5.42 i 5.45 oraz część *Diabetes Distress*; USA, EN, odczyt 5 gru 2026.
+2. Weissberg-Benchell J, Shapiro JB, Bryant FB, Hood KK. [Supporting Teen Problem-Solving (STePS) 3 year outcomes](https://pubmed.ncbi.nlm.nih.gov/33136423/). J Consult Clin Psychol. 2020;88(11):1019–1031. doi:10.1037/ccp0000608. Badanie pierwotne, abstrakt EN; odczyt 5 gru 2026.

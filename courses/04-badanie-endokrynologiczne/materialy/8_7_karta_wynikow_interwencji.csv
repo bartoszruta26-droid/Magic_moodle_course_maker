@@ -1,0 +1,5 @@
+id,twierdzenie_fikcyjne,co_sprawdzic,granica
+S1,Lepszy wynik psychologiczny ma dowodzić poprawy metabolicznej,Punkt końcowy,Te wyniki są osobne
+S2,Objawy mają oznaczać diagnozę,Rodzaj oceny,Nie utożsamiać objawów z rozpoznaniem
+S3,Wynik ma dotyczyć wszystkich chorych,Populacja i kontekst,Nie rozszerzać na inne choroby bez danych
+S4,Grupa porównawcza miała nie otrzymać pomocy,Interwencja porównawcza,Badanie porównywało z edukacją
