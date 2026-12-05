@@ -52,10 +52,25 @@ Wytyczne międzynarodowego warsztatu [3] omawiają wczesny pomiar PTH po całkow
 
 W [karcie kontroli po zabiegu](materialy/8_9_karta_kontroli_po_zabiegu.csv) wpisz dla każdego przypadku: pytanie kliniczne, czas i źródło, granicę wniosku oraz informację do przekazania. Wariant bez pliku: wypowiedz te cztery pola dla PO2 i PO3. Jest to ćwiczenie z dokumentacji osoby dorosłej, nie algorytm diagnostyczny, instrukcja wypisu ani zalecenie samodzielnego doboru badań i leczenia.
 
+## 5. A1c i GMI: porównaj źródło oraz okres, nie same procenty
+
+A1c pochodzi z oznaczenia hemoglobiny glikowanej. GMI (wskaźnik zarządzania glikemią) oblicza się z danych sensora glukozy i nie jest wynikiem pomiaru A1c. Można je zestawiać jako uzupełniające informacje, ale nie przepisywać jednej liczby w miejsce drugiej ani używać GMI jako laboratoryjnego A1c do rozpoznania. ADA [2, tab. 6.2] opisuje czas i kompletność danych CGM przy odczycie wskaźników. Dla analizy wzorców podaje 14 dni i co najmniej 70% danych czynnych; nie jest to gwarancja reprezentatywności, gdy np. przerwy dotyczą głównie nocy.
+
+Przy rozbieżności najpierw ustal datę pobrania krwi, przedział pokryty raportem CGM, odsetek dostępnych danych oraz ewentualne skupienie przerw w konkretnej porze. Jeżeli w dokumentacji są okoliczności mogące wpłynąć na A1c lub wiarygodność pomiaru sensorem, wpisz je jako informację do przekazania zespołowi, nie samodzielne rozpoznanie. Wytyczne ADA stanowią amerykański punkt odniesienia do nauki odczytu, nie procedurę zlecania badań w Polsce.
+
+| Scena fikcyjna | Czego nie rozstrzyga zestawienie? | Następny krok w dokumentacji |
+| --- | --- | --- |
+| AG1. Raport CGM powstał w całości po pobraniu krwi na A1c. | Różnica nie jest porównaniem pomiarów obejmujących ten sam czas. | Wpisz datę A1c i oba końce przedziału CGM. |
+| AG2. Raport podaje 75% danych, ale przerwy wypadają głównie nocą. | Sam odsetek nie potwierdza pełnego obrazu nocy. | Zapisz zarówno udział danych, jak i rozkład braków. |
+| AG3. W karcie widnieje wartość procentowa bez opisu; dokument zawiera raport CGM i osobny wynik z laboratorium. | Sam zapis procentowy nie identyfikuje pochodzenia liczby. | Sprawdź etykietę i dokument źródłowy, nie przepisuj wartości jako A1c. |
+| AG4. Opisane okresy częściowo się pokrywają, ale GMI i A1c nadal się różnią. | Rozbieżność nie rozstrzyga sama, który pomiar jest błędny ani jaka jest jej przyczyna. | Zachowaj obydwa wyniki z kontekstem i przekaż pytanie zespołowi. |
+
+W [karcie A1c i GMI (CSV)](materialy/8_9_karta_a1c_i_gmi.csv) lub w notatce zapisz osobno: źródło liczby, okres, pokrycie danych oraz granicę wniosku. Zestaw AG1 i AG2: w pierwszym przypadku problemem jest porównanie okresów, w drugim zestaw może obejmować właściwy okres, ale nie zbierać danych równomiernie. Żaden przypadek nie wymaga zmiany leczenia ani wyznaczenia zakresu glikemii.
+
 ## Bibliografia
 
 1. National Institute for Health and Care Excellence. Thyroid disease: assessment and management. NG145 [Internet]. [Zalecenia, §1.4](https://www.nice.org.uk/guidance/ng145/chapter/Recommendations#follow-up-and-monitoring-of-primary-hypothyroidism), sprawdzono 5 gru 2026.
-2. American Diabetes Association Professional Practice Committee for Diabetes. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S132–S149. [doi:10.2337/dc26-s006](https://doi.org/10.2337/dc26-s006).
+2. American Diabetes Association Professional Practice Committee for Diabetes. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S132–S149. [doi:10.2337/dc26-s006](https://doi.org/10.2337/dc26-s006), część dotycząca odczytu CGM oraz tab. 6.2, sprawdzono 5 gru 2026.
 
 3. Khan AA, Bilezikian JP, Brandi ML, et al. Evaluation and Management of Hypoparathyroidism Summary Statement and Guidelines from the Second International Workshop. J Bone Miner Res. 2022;37(12):2568–2585. [Pełny tekst](https://academic.oup.com/jbmr/article/37/12/2568/7500085), sprawdzono 5 gru 2026.
 4. European Society of Endocrinology. Revised European Society of Endocrinology Clinical Practice Guideline: Treatment of Chronic Hypoparathyroidism in Adults. Eur J Endocrinol. 2025;193(5):G83–G112. [doi:10.1093/ejendo/lvaf222](https://doi.org/10.1093/ejendo/lvaf222), sprawdzono 5 gru 2026.

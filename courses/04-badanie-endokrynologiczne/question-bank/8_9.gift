@@ -27,3 +27,15 @@
 ~Automatycznie przenieść go do rozpoznania przewlekłego.#Jeden wczesny wpis nie dokumentuje czasu trwania.
 ~Nie przekazywać nowych objawów do czasu oceny przewlekłości.#Czas używany w klasyfikacji nie jest okresem odroczenia oceny objawów.
 }
+
+::ENDO_08_09_06::GMI pochodzi z przedziału w całości po pobraniu krwi na A1c. Co zapisać najpierw? {
+=Datę A1c i przedział danych CGM, bez uznawania wartości za pomiary tego samego okresu.#Tak. Porównanie wymaga opisania pochodzenia oraz czasu.
+~Przepisać GMI jako nowe laboratoryjne A1c.#Wskaźnik obliczany z sensora nie jest oznaczeniem laboratoryjnym.
+~Uznać niższą wartość za dowód skuteczniejszego leczenia.#Same liczby z różnych okien nie ustalają skuteczności.
+}
+
+::ENDO_08_09_07::Raport CGM ma ponad siedemdziesiąt procent danych, ale ich brak dotyczy głównie nocy. Co jest właściwe? {
+=Odnotować pokrycie i rozkład przerw, bez założenia pełnego obrazu nocy.#Tak. Duży udział danych ogółem nie mówi, gdzie znajdują się braki.
+~Uznać wszystkie pory za jednakowo reprezentowane.#Odsetek ogólny nie określa rozkładu czasowego.
+~Przyjąć, że nocą nie było zdarzeń wymagających oceny.#Brak obserwacji nie świadczy o braku zdarzeń.
+}
