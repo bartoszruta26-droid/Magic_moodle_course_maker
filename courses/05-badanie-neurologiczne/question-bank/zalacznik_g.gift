@@ -21,3 +21,15 @@
 =Swoistości testu.#Do niej potrzebne są informacje o osobach bez stanu.
 ~Liczby uczestników z potwierdzonym stanem.#Podają ją oba mianowniki.
 }
+
+::NEU_ZG_05::Próg fikcyjnego testu wybrano po obejrzeniu wyników, a jego trafność opisano na tych samych osobach. Jak oznaczyć ten wynik? {
+=Jako eksploracyjny, bez niezależnego sprawdzenia progu.#Oszacowanie i wybór progu oparto na tych samych danych.
+~Jako niezależnie zweryfikowany wynik.#Powtórne obliczenie nie daje niezależnej próby.
+~Jako wynik sprzed analizy.#Chronologia wyboru została już opisana inaczej.
+}
+
+::NEU_ZG_06::W fikcyjnym badaniu próg B zwiększył czułość z 70 do 90 procent, lecz obniżył swoistość z 90 do 70 procent. Co można potwierdzić? {
+~Próg B jest najlepszy w każdym zastosowaniu.#Nie oceniono konsekwencji błędnej klasyfikacji w konkretnym celu.
+=Zmienił się kompromis pomiędzy czułością a swoistością w tym zbiorze.#Nie jest to ogólna rekomendacja wyboru progu.
+~W obu grupach zmieniła się liczba rzeczywiście chorych.#Zmieniła się reguła wyniku testu, nie stan według standardu odniesienia.
+}
