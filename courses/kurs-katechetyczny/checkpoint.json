@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-05T12:35:33.339Z",
+  "lastUpdatedUtc": "2026-12-05T13:29:18Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "f530a1b744d7b62478fdce94019064c3b5aae074",
+  "verifiedContentHead": "53144b20129798b331cf68062ded0e3c512e3908",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-1",
     "budgetMinutes": 32,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "2b1c793aaf25cb1fc823a17abb9693cf7adfd797",
+    "baseline": "4c4975ff1e7e157b407385380dbc21be024a6abc",
     "baselineCi": "not re-run on baseline",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
@@ -34,7 +34,7 @@
       "FIHxpLgbIH0": "Publisher title/channel and Vatican iframe ID; no playback, audio language, CC or reuse confirmation"
     },
     "giftValidatedNew": 2,
-    "giftValidatedBankTotal": 18,
+    "giftValidatedBankTotal": 20,
     "htmlValidatedLessons": [
       "2.8"
     ],
@@ -102,29 +102,29 @@
         "formationScenarios": 4
       },
       "2.8": {
-        "chars": 28047,
-        "beforeSources": 23830,
-        "tables": 11,
+        "chars": 31049,
+        "beforeSources": 26832,
+        "tables": 12,
         "mermaid": 2,
         "svg": 0,
-        "gift": 18,
-        "references": 13,
-        "cases": 32,
+        "gift": 20,
+        "references": 14,
+        "cases": 36,
         "videos": 1,
-        "state": "draft; section 2.9 Good Samaritan and voice of person receiving support; independent review and Moodle pending"
+        "state": "draft; section 2.10 Fides et ratio, WR1–WR4, two new validated questions; independent review and Moodle pending"
       }
     },
     "contentCi": "not checked in this run",
     "giftValidatedBankScope": "lesson 2.8 only in this run",
-    "startedAtUtc": "2026-12-05T12:34:16.119Z",
-    "deadlineAtUtc": "2026-12-05T13:06:16.119Z",
+    "startedAtUtc": "2026-12-05T13:27:42Z",
+    "deadlineAtUtc": "2026-12-05T13:59:42Z",
     "mediaMetadataLevel": "no new media in this run"
   },
   "next": [
     {
       "id": "KAT-02-08-DRAFT",
       "state": "READY",
-      "work": "Rozwijać inne obszary dokumentów; §2.8 o podmiocie pracy zapisane. Odtwarzanie i napisy wcześniejszego materiału Leona XIV niepotwierdzone."
+      "work": "§2.10 Fides et ratio zapisany. Dalsza treść: źródła i materiały o innym temacie; nie dublować pytań, odtwarzanie/napisy odrębnie."
     },
     {
       "id": "KAT-02-07-DRAFT",
@@ -173,7 +173,7 @@
     }
   ],
   "commits": [
-    "f530a1b744d7b62478fdce94019064c3b5aae074"
+    "53144b20129798b331cf68062ded0e3c512e3908"
   ],
   "references": [
     "course.md",
@@ -192,7 +192,7 @@
     "courses/kurs-katechetyczny/assets/02_02_trzy_kroki_scenariusza.svg": "b93639d426cd3444f58f416481b033c6f3f7d5d3",
     "courses/kurs-katechetyczny/audit/01_08_01_10_audyt.md": "734c0975f1957988781d3c0cb48f5b82d67c1b89",
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "1ac40723a63dab39141a8682653bcaa4c3fa8093",
-    "courses/kurs-katechetyczny/course.md": "c7c78529e6df392a9c400d70e1dc64487257cd7f",
+    "courses/kurs-katechetyczny/course.md": "00de59f78c61e8c3d03eb316328541779f9b0815",
     "courses/kurs-katechetyczny/01_12_ochrona_godnosci_i_wolnosci_uczestnika_katechezy.md": "8a9be13611ba38940d234ad65d782bb5e776f833",
     "courses/kurs-katechetyczny/assets/01_12_test_zmiany_kontaktu.svg": "2e597998969792af5e62a003134b24995f440c74",
     "courses/kurs-katechetyczny/assets/02_02_karta_porownania_kanonu.csv": "f1b1f9e0ddb28f8f61fc26334be610016f0e13f0",
@@ -242,17 +242,18 @@
     "courses/kurs-katechetyczny/assets/02_07_mapowanie_inicjacji.svg": "1d4a71e70822d5b34e0d60d853f3619504bf0f7e",
     "courses/kurs-katechetyczny/assets/02_07_karta_dialogu_o_inicjacji.csv": "d84586d9b8e9b2da0d703ed9126b547e0acb74b0",
     "courses/kurs-katechetyczny/assets/02_07_karta_odpowiedzialnosci_katechetycznej.csv": "90a24c4422d115fa992778494f0aec294f122211",
-    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "4446121dc9848a4991f2840452386e373e4a912e",
+    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "6d30f0ec7c51c24a5cc629425d814171861a3268",
     "courses/kurs-katechetyczny/assets/02_08_karta_odczytu_dokumentu.csv": "7189e8233477c2fc15228ec0f65a847e7a268664",
-    "courses/kurs-katechetyczny/question-bank/02_08.gift": "d3df52dc415379238df9385ebabdc5b7e7ab22ea",
+    "courses/kurs-katechetyczny/question-bank/02_08.gift": "37d4eb37f4a140e77cde67077a1c30ad99e747c8",
     "courses/kurs-katechetyczny/assets/02_08_karta_niedzieli.csv": "de957c0eb5c195704f8e0c204cd08b8d1a485ec4",
     "courses/kurs-katechetyczny/assets/02_08_karta_recepcji_dies_domini.csv": "ae43c43033310f97fcda5d68c6a352205363c39c",
     "courses/kurs-katechetyczny/assets/02_08_karta_milosierdzia.csv": "1079814b111af1a9eee536cf37bdd7dfebd78451",
     "courses/kurs-katechetyczny/assets/02_08_karta_katechezy_rodzinnej.csv": "33433dac8000d396e5ad4a42efa281efd054ca6b",
     "courses/kurs-katechetyczny/assets/02_08_karta_dialogu_ekumenicznego.csv": "2dce17375b916e46ba91a320ebd6300c4ca5c73f",
     "courses/kurs-katechetyczny/assets/02_08_karta_podmiotu_pracy.csv": "5388f8edbcfffb2cfc90632efdaf830ce735337a",
-    "courses/kurs-katechetyczny/assets/02_08_karta_towarzyszenia.csv": "052dbe03637849a60e63bd3e6b1b0e829837ef44"
+    "courses/kurs-katechetyczny/assets/02_08_karta_towarzyszenia.csv": "052dbe03637849a60e63bd3e6b1b0e829837ef44",
+    "courses/kurs-katechetyczny/assets/02_08_karta_wiary_i_rozumu.csv": "78fc342f6009643eb48821851684d98a49ecdc0a"
   },
-  "operationKey": "KAT-02-08-TOWARZYSZENIE-20261205T1230Z",
+  "operationKey": "KAT-02-08-FIDES-20261205T1330Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
