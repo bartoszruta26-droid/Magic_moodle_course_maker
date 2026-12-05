@@ -1,0 +1,5 @@
+id,sytuacja,zrodlo,granica_wniosku
+O1,Świst w relacji bez opisu osłuchiwania,Relacja osoby,Nie dopisywać wyniku badania
+O2,Zgoda na kategorię i różnica co do podtypu,Dwa niezależne opisy,Nie rozstrzygać podtypu bez danych
+O3,Nazwa cechy bez miejsca i fazy,Dwa zapisy,Nie przenosić szczegółów między notatkami
+O4,Prawa strona opisana jako obustronna,Notatka źródłowa,Zachować rzeczywiście udokumentowaną stronę

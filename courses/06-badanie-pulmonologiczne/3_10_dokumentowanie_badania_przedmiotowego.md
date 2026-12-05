@@ -42,7 +42,7 @@ flowchart TD
 | D3 | Osoba zgłasza zmianę, a autor notatki nie wykonał pomiaru. | Wskaż relację osoby oraz brak pomiaru; nie wpisuj zera ani normy. |
 | D4 | Poprzedni i bieżący zapis dotyczą różnych pozycji, a wcześniejszy nie podaje obszaru. | Opisz warunki i ograniczoną porównywalność; nie nazywaj tego poprawą ani pogorszeniem bez dalszych danych. |
 
-Pracuj na [karcie zapisu badania (CSV)](materialy/3_10_karta_zapisu_badania.csv) albo na papierze. Ułóż zwięzłe zdanie o tym, co wiadomo, i drugie o ograniczeniu. Partner wskazuje, czy z notatki można odtworzyć źródło, miejsce i warunki obserwacji. Uczestnicy nie wprowadzają prawdziwych danych osobowych. [Pięć pytań GIFT](question-bank/3_10.gift) służą do samokontroli.
+Pracuj na [karcie zapisu badania (CSV)](materialy/3_10_karta_zapisu_badania.csv) albo na papierze. Ułóż zwięzłe zdanie o tym, co wiadomo, i drugie o ograniczeniu. Partner wskazuje, czy z notatki można odtworzyć źródło, miejsce i warunki obserwacji. Uczestnicy nie wprowadzają prawdziwych danych osobowych. [Siedem pytań GIFT](question-bank/3_10.gift) służą do samokontroli.
 
 ### 3.1. Kiedy dwie liczby są porównywalnymi obserwacjami?
 
@@ -59,6 +59,21 @@ Badanie eksperymentalne Hilla i współautorów u dorosłych wykazało różnice
 
 Przy pomocy [karty kontekstu liczby (CSV)](materialy/3_10_karta_kontekstu_liczby.csv) wypisz: **wartość i jednostkę / rzeczywiste źródło / moment i warunki / element, którego brakuje**. Następnie sformułuj jeden wniosek, który jest możliwy na podstawie danych. To analiza fikcyjnych zapisów, nie ćwiczenie kliniczne na uczestnikach.
 
+### 3.2. Jak zachować rzetelność nazewnictwa osłuchowego?
+
+Termin osłuchowy opisuje zaobserwowaną cechę. Jeżeli w notatce nazwano ją jednym słowem, sprawdź, czy podano miejsce i fazę oddechu, o ile je odnotowano. Wypowiedź pacjenta „słyszę świst” zapisz jako relację. Nie zamieniaj jej automatycznie w udokumentowaną obserwację osłuchową.
+
+W badaniu Melbye i współautorów dwunastu lekarzy klasyfikowało dźwięki z nagrań. Zgodność ocen była wyższa przy szerszych kategoriach niż przy niektórych bardziej szczegółowych rozróżnieniach [4]. To wynik dotyczący zgodności opisów w warunkach badania, nie dowód trafności rozpoznań u konkretnych pacjentów ani sposób na rozstrzygnięcie każdego sporu o nazewnictwo. Ćwiczenie uczy zachowywać dokładność, którą rzeczywiście uzasadnia zapis, bez dopisywania szczegółów.
+
+| Karta | Fikcyjna sytuacja | Jak zapisać to wiernie? |
+| --- | --- | --- |
+| O1 | Osoba zgłasza świst w domu, a w dokumentacji nie ma wyniku osłuchiwania. | Oddziel relację osoby od stanu dokumentacji. Nie wpisuj ani dodatniego, ani ujemnego wyniku osłuchowego. |
+| O2 | Dwóch czytających nagranie różni się co do podtypu dźwięku, lecz zgadza co do szerszej kategorii. | Zachowaj wspólną kategorię i odnotuj rozbieżność. Nie wybieraj podtypu samodzielnie. |
+| O3 | W jednym zapisie podano stronę i fazę, w drugim tylko nazwę cechy. | Nie uzupełniaj drugiej notatki informacją z pierwszej bez potwierdzenia, że dotyczy tej samej obserwacji. |
+| O4 | Obserwacja po prawej została przepisana jako obustronna. | Przywróć udokumentowaną stronę; o drugiej zapisz tylko to, co rzeczywiście wiadomo. |
+
+Wypełnij [kartę nazewnictwa (CSV)](materialy/3_10_karta_nazewnictwa_osluchowego.csv). Najpierw wskaż **źródło i metodę**, potem miejsce i fazę, jeżeli są znane, a na końcu samą cechę i granicę rozróżnienia. W scenach fikcyjnych nie próbuj rozpoznawać choroby z pojedynczego sformułowania.
+
 ## 4. Bibliografia i dostępność
 
 Nie dodano nagrania: przykłady, karta CSV i tekstowy opis diagramu pozwalają wykonać zadanie bez odtwarzacza.
@@ -66,3 +81,4 @@ Nie dodano nagrania: przykłady, karta CSV i tekstowy opis diagramu pozwalają w
 1. Tuteur PG. [Chest Examination](https://www.ncbi.nlm.nih.gov/sites/books/NBK368/?report=reader). W: Walker HK, Hall WD, Hurst JW, red. *Clinical Methods: The History, Physical, and Laboratory Examinations*. Wyd. 3. Boston: Butterworths; 1990. Rozdz. 46. Źródło podręcznikowe, EN; odczyt 5 gru 2026.
 2. General Medical Council. [Good medical practice. Domain 3: Colleagues, culture and safety](https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-3-colleagues-culture-and-safety). Pkt 69–70, prowadzenie zapisów. Brytyjski standard zawodowy, EN; odczyt 5 gru 2026.
 3. Hill A, Kelly E, Horswill MS, Watson MO. [The effects of awareness and count duration on adult respiratory rate measurements: an experimental study](https://pubmed.ncbi.nlm.nih.gov/28426897/). J Clin Nurs. 2018;27(3–4):546–554. doi:10.1111/jocn.13861. Badanie pierwotne, abstrakt EN; odczyt 5 gru 2026.
+4. Melbye H, Garcia-Marcos L, Brand P, et al. [Wheezes, crackles and rhonchi: simplifying description of lung sounds increases the agreement on their classification](https://doi.org/10.1136/bmjresp-2016-000136). BMJ Open Respir Res. 2016;3(1):e000136. Badanie pierwotne, EN; odczyt 5 gru 2026.

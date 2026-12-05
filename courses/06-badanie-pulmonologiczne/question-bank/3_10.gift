@@ -27,3 +27,15 @@
 ~Przepisać do rubryki bieżącego pomiaru bez daty.#Zaciera to pochodzenie wartości.
 ~Wpisać zero jako wynik bieżący.#Brak wyniku nie jest wartością liczbową.
 }
+
+::PULM_03_10_06::Czy relacja o świszczącym oddechu jest automatycznie wynikiem osłuchiwania? {
+=Nie. Oznacz źródło relacji, a wynik osłuchiwania zapisz osobno, jeśli jest udokumentowany.#Wypowiedź i obserwacja to różne informacje.
+~Tak, oba opisy są zamienne.#Brakuje bezpośredniej obserwacji.
+~Nie, zatem notatka powinna zawierać prawidłowy wynik osłuchiwania.#Brak wyniku nie pozwala wpisać normy.
+}
+
+::PULM_03_10_07::Co odnotować, jeśli obie osoby wskazują tę samą szerszą kategorię dźwięku, ale różnią się co do podtypu? {
+~Najbardziej szczegółowy podtyp jako bezsporny.#Wyższa szczegółowość nie zastępuje zgody.
+=Uzgodnioną kategorię i rozbieżność dotyczącą podtypu.#Można zachować to, co wiadomo, bez dopisywania pewności.
+~Nie odnotowywać ich wspólnej obserwacji.#Wspólny punkt pozostaje użyteczny.
+}
