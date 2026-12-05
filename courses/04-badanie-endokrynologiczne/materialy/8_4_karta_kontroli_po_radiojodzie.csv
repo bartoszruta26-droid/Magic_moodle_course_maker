@@ -1,0 +1,5 @@
+id,material_fikcyjny,co_potwierdzono,brak_lub_ograniczenie,nastepne_pytanie_bez_diagnozy
+K1,wypis i wydruk TSH,wypis potwierdza leczenie i widać TSH,FT4 i FT3 nieudostępnione w tym zestawie,czy są inne wyniki w dokumentacji
+K2,dwa wydruki z różnych laboratoriów,daty pobrania i zakresy są odrębne,nie potwierdzono jeszcze porównywalności,kto z zespołu oceni całą serię
+K3,relacja osoby i niedostępny raport,zgłoszono zmęczenie,brak dostępnego wyniku,gdzie zespół znajdzie pełną dokumentację
+K4,wypis z zaleceniem dalszej oceny,jest wskazanie do dalszej oceny,niepotwierdzony odbiorca wyników,kto ma potwierdzić przyjęcie kontroli

@@ -67,6 +67,29 @@ NICE NG145 rozróżnia sytuację dorosłych z chorobą Gravesa-Basedowa i doros�
 
 **Ćwiczenie:** wykorzystaj [kartę porównania celów](materialy/8_4_karta_nadczynnosc_a_onkologia.csv) albo tabelę. Przy każdym wpisie podaj: „kontekst / cel, jeśli wpisany / potwierdzony etap / co trzeba wyjaśnić”. W N4 jedno zdanie ma opisywać zdarzenie już wykonane, drugie brak dokumentacji dalszego postępowania. Wytyczne angielskie i europejskie służą do lektury klinicznej; zasady kwalifikacji i kontroli w Polsce potwierdza uprawniony zespół. Nie odtwarzaj procedury i nie twórz instrukcji przygotowania.
 
+### 4.4. Kontrola po radiojodzie: z wyniku do czytelnego przekazania
+
+Ćwiczenie dotyczy osoby dorosłej po leczeniu radiojodem **z powodu nadczynności o podłożu nienowotworowym**. Nie chodzi o wybór metody leczenia ani o obserwację po leczeniu raka tarczycy. Zadanie polega na odróżnieniu wykonanego świadczenia, uzyskanego wyniku i planu dalszej oceny. Nie tworzymy harmonogramu pobrań, nie ustalamy rozpoznania i nie zmieniamy leczenia.
+
+W NG145, zalecenie 1.7.1, NICE wskazuje TSH oraz wolne hormony FT4 i FT3 jako elementy wczesnej kontroli po radiojodzie. Uzasadnienie NICE rozróżnia wczesną kontrolę od dłuższej obserwacji [5, 8]. Z kolei EANM zaznacza, że w pierwszych miesiącach odróżnienie przejściowej od utrwalonej niedoczynności może wymagać odpowiedniego śledzenia obrazu klinicznego i laboratoryjnego [9]. To uzasadnia zapisanie **kiedy i co zbadano**, ale nie pozwala interpretować pojedynczego odczytu bez kontekstu. NICE odnosi się do Anglii, a EANM do praktyki specjalistycznej w Europie. Żadna z tych publikacji nie zastępuje planu potwierdzonego dla danej osoby ani organizacji opieki w Polsce.
+
+| Pole przekazania | Co rozdzielić | Przykład bez danych identyfikujących |
+| --- | --- | --- |
+| Zdarzenie i źródło | Datę wykonania z potwierdzającego dokumentu od daty wizyty lub wzmianki. | „Wykonanie opisano w wypisie; data konsultacji nie jest datą podania”. |
+| Wynik i kompletność | Datę pobrania od daty raportu; wynik dostępny od niedostępnego. | „TSH widoczne w wydruku; FT4 i FT3 nie są widoczne w tym zestawie, nie wiemy czy je oznaczono”. |
+| Porównywalność | Jednostki i zakresy referencyjne na wydruku od wniosku o zmianie w czasie. | „Dwa raporty z różnych laboratoriów mają odmienne zakresy; trend pozostawiono do oceny”. |
+| Dalsza opieka | Potwierdzony plan od własnej propozycji i deklaracji osoby badanej. | „Wypis wskazuje zespół do kontaktu; nie odnotowano, kto przyjął odpowiedzialność za ocenę wyników”. |
+
+#### 4.4.1. Cztery sceny do sprawdzenia
+
+- **K1: jeden dostępny raport.** Wypis potwierdza leczenie, a w przekazanym raporcie widoczne jest tylko TSH. Zapisz dostępność wyniku, datę i ograniczenie materiału. Nie wpisuj „FT4 i FT3 prawidłowe” ani „nie wykonano”, jeśli ich rzeczywisty status nie jest znany.
+- **K2: dwa raporty.** Wydruki mają oddzielne daty pobrania i wydania oraz różne zakresy referencyjne. W karcie uporządkuj badania według dat pobrania i zachowaj zakresy osobno. Sam wydruk nie rozstrzyga utrwalenia zmiany czynności tarczycy.
+- **K3: dolegliwość i brak wyniku.** Osoba zgłasza utrzymujące się zmęczenie. Zapisz źródło relacji i oddziel je od danych laboratoryjnych oraz interpretacji. Dolegliwość jest powodem do przekazania informacji uprawnionemu zespołowi, nie samodzielnym dowodem niedoczynności.
+- **K4: plan bez potwierdzonego odbiorcy.** W wypisie jest zalecenie dalszej oceny, ale nie wiadomo, kto odbierze wyniki. Ustal w dokumentacji wskazane miejsce kontaktu i przekaż informację o nierozstrzygniętej odpowiedzialności. Nie przypisuj roli konkretnej jednostce na podstawie domysłu.
+
+**Zadanie:** uzupełnij [kartę kontroli w CSV](materialy/8_4_karta_kontroli_po_radiojodzie.csv) albo przygotuj cztery krótkie notatki. Każda ma zawierać tylko fakt ze źródłem, brak lub ograniczenie i otwarte pytanie dla osoby uprawnionej do dalszej oceny. Za błąd uznaj wpis „wynik prawidłowy”, jeżeli oznaczenia nie widzisz, oraz wpis „kontrolę przejęto”, jeśli nie ma potwierdzenia. W ćwiczeniu nie zapisuj danych pacjentów, nie podawaj dawek ani zaleceń proceduralnych.
+
+
 ## 5. Źródła i materiały
 
 1. Ringel MD, Sosa JA, Baloch Z, et al. [2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer](https://pubmed.ncbi.nlm.nih.gov/40844370/). Thyroid. 2025;35(8):841–985. doi:10.1177/10507256251363120. Wytyczne ATA (USA), rozdziały o pooperacyjnym radiojodzie i odrębnych celach leczenia; odczyt 5 XII 2026.
@@ -78,5 +101,8 @@ NICE NG145 rozróżnia sytuację dorosłych z chorobą Gravesa-Basedowa i doros�
 5. National Institute for Health and Care Excellence. [Thyroid disease: assessment and management. NG145](https://www.nice.org.uk/guidance/ng145/chapter/recommendations). NICE; 2019, aktualizacja 2023; części dotyczące leczenia i monitorowania nadczynności. Wytyczne dla Anglii; dostęp 5 XII 2026.
 6. Kahaly GJ, Bartalena L, Hegedüs L, Leenhardt L, Poppe K, Pearce SH. [2018 European Thyroid Association Guideline for the Management of Graves' Hyperthyroidism](https://pubmed.ncbi.nlm.nih.gov/30283735/). Eur Thyroid J. 2018;7(4):167–186. doi:10.1159/000490384. Europejskie wytyczne poświęcone chorobie Gravesa-Basedowa, nie nadczynności o każdej etiologii; odczyt 5 XII 2026.
 7. Bartalena L, Kahaly GJ, Baldeschi L, et al. [The 2021 European Group on Graves' orbitopathy clinical practice guidelines for the medical management of Graves' orbitopathy](https://pubmed.ncbi.nlm.nih.gov/34297684/). Eur J Endocrinol. 2021;185(4):G43–G67. doi:10.1530/EJE-21-0479. Wytyczne europejskie; zakres odczytu: rola objawów ocznych jako odrębnego zagadnienia, bez stosowania schematu leczenia; dostęp 5 XII 2026.
+
+8. National Institute for Health and Care Excellence. [NG145: Rationale and impact, monitoring and follow-up of hyperthyroidism](https://www.nice.org.uk/guidance/ng145/chapter/Rationale-and-impact). NICE; 2019, aktualizacja NG145 w 2023. Uzasadnienie wydawcy dotyczące różnicy między wczesnym i dłuższym monitorowaniem; odczyt 5 XII 2026.
+9. Campennì A, Avram AM, Verburg FA, Iakovou I, Hänscheid H, de Keizer B, et al. [The EANM guideline on radioiodine therapy of benign thyroid disease](https://pubmed.ncbi.nlm.nih.gov/37395802/). Eur J Nucl Med Mol Imaging. 2023;50(11):3324–3348. doi:10.1007/s00259-023-06274-5. Wytyczne specjalistyczne; odczyt 5 XII 2026, zakres: potrzeba obserwacji klinicznej i laboratoryjnej, bez odtwarzania protokołu.
 
 **Powiązane lekcje:** [5.6 Scyntygrafia i diagnostyka radioizotopowa](5_6_scyntygrafia_i_diagnostyka_radioizotopowa.md) i [8.3 Leczenie operacyjne](8_3_leczenie_operacyjne_w_endokrynologii.md). Nie dodano w tej wersji filmu ani materiału ilustrującego wykonanie procedury. Do niezależnej recenzji klinicznej i próbnego importu pytań na autoryzowanym Moodle.
