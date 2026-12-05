@@ -154,6 +154,25 @@ W ćwiczeniu zastosuj dwie odrębne oceny. Najpierw nazwij wynik pracy i kryteri
 
 Uzupełnij [kartę podmiotu pracy (CSV)](assets/02_08_karta_podmiotu_pracy.csv). Dla wybranej sceny zapisz dwa oddzielne zdania: **„Co można ocenić w wykonanym zadaniu?”** i **„Czego ocena zadania nie mówi o osobie?”**. Następnie wskaż, które zdanie parafrazuje źródło, a które jest propozycją organizacyjną grupy. To przejście do późniejszego rozdziału o nauce społecznej, nie zastąpienie jego źródeł.
 
+### 2.9. Towarzyszenie: działanie Samarytanina i głos osoby wspieranej
+
+**Pytanie lektury.** W jaki sposób dwa dokumenty Jana Pawła II pozwalają opisać pomoc bez przejmowania głosu osoby, która jej potrzebuje? Odpowiedz na podstawie konkretnych ustępów, zanim zaproponujesz sposób pracy w parafii.
+
+W liście apostolskim *Salvifici doloris* nr 28 Jan Paweł II czyta przypowieść o Samarytaninie jako wezwanie do zatrzymania się przy cierpieniu drugiego. Wrażliwość nie kończy się tu na emocji: prowadzi do konkretnej pomocy w granicach możliwości. W nr 29 autor zestawia osobiste zaangażowanie z formami zorganizowanego wsparcia. Instytucja może pomóc zorganizować działanie; nie zastępuje jednak osobistej wrażliwości [11].
+
+Adhortacja *Christifideles laici* nr 53 podejmuje ten sam obraz w kontekście powołania świeckich, pracy opiekuńczej i świadectwa osób doświadczających choroby. Osoby te nie są przedstawione wyłącznie jako odbiorcy opieki. Wspólnota ma uczyć się również od nich i brać pod uwagę ich udział [12]. **Wniosek dydaktyczny:** nie zamieniaj uznania osoby za podmiot w żądanie publicznego świadectwa ani w obowiązek ujawnienia informacji o jej zdrowiu.
+
+| Co czytamy | Co wynika z wybranego ustępu | Czego z niego nie wyprowadzamy |
+| --- | --- | --- |
+| List apostolski, nr 28 | Zauważenie potrzebującego prowadzi do konkretnej pomocy | Samo uczucie zastępuje działanie albo pozwala narzucić formę pomocy |
+| List apostolski, nr 29 | Działanie może mieć formę osobistą i zorganizowaną | Wspólnota otrzymuje przez to kompetencje medyczne |
+| Adhortacja apostolska, nr 53 | Osoba chora zachowuje własną rolę i może dawać świadectwo | Odbiorca pomocy ma mówić na forum, aby wsparcie otrzymać |
+| Audiencja Leona XIV z 28 V 2025 | Późniejsza katecheza wskazuje na odpowiedzialność wychodzącą poza pierwszy gest [13] | Treść audiencji jest fragmentem dokumentu Jana Pawła II |
+
+**Warsztat w parach.** Z [karty towarzyszenia CSV](assets/02_08_karta_towarzyszenia.csv) wybierz dwie sytuacje. Jedna osoba opisuje, co można zrobić. Druga odpowiada: „z jakiego wskazanego ustępu korzystasz i która część rozwiązania to decyzja organizacyjna?”. Zamieńcie role. W odpowiedzi rozróżnijcie propozycję i potwierdzony udział oraz odróżnijcie przekazanie sprawy właściwej osobie od porzucenia kontaktu.
+
+**Odpowiedź przykładowa SA2.** „Z adhortacji nr 53 korzystam, mówiąc o roli osoby, a nie tylko o udzielanej jej pomocy. Wybór prywatnego sposobu kontaktu jest propozycją organizacyjną w tej fikcyjnej sytuacji. Nie ma potrzeby przekazywać na forum treści odmowy ani powodów”. **Granica ćwiczenia:** to lektura teologiczna i sceny katechetyczne, nie porada kliniczna ani instrukcja prowadzenia opieki medycznej. Nie sugeruj, że otrzymanie wsparcia zależy od sposobu przeżywania cierpienia.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -167,7 +186,7 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 
 ### 3.1. Samokontrola lektury
 
-[Szesnaście pytań GIFT](question-bank/02_08.gift) pozwala sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
+[Osiemnaście pytań GIFT](question-bank/02_08.gift) pozwala sprawdzić metrykę, odróżnienie interpretacji od cytatu i zakres wniosku z ustępu. W wariancie bez quizu popraw po jednym zdaniu z kart J1–J3 i dopisz właściwe miejsce w dokumencie.
 
 ## 4. Materiały audiowizualne i źródła internetowe
 
@@ -183,3 +202,6 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 8. Jan Paweł II. [Familiaris consortio](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html). Adhortacja apostolska. 22 XI 1981; nr 39. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 9. Jan Paweł II. [Ut unum sint](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25051995_ut-unum-sint.html). Encyklika. 25 V 1995; nr 28–29. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 10. Jan Paweł II. [Laborem exercens](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html). Encyklika. 14 IX 1981; nr 6. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
+11. Jan Paweł II. [Salvifici doloris](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html). List apostolski. 11 II 1984; nr 28–29. Stolica Apostolska, wydanie EN; parafraza PL w lekcji, odczyt 5 XII 2026.
+12. Jan Paweł II. [Christifideles laici](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_30121988_christifideles-laici.html). Adhortacja apostolska. 30 XII 1988; nr 53. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
+13. Leon XIV. [Audiencja generalna: Miłosierny Samarytanin](https://www.vatican.va/content/leo-xiv/pl/audiences/2025/documents/20250528-udienza-generale.html). 28 V 2025. Stolica Apostolska, wydanie PL. Późniejsza katecheza porównawcza; odczyt 5 XII 2026.
