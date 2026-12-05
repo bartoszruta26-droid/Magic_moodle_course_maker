@@ -523,3 +523,26 @@ def test_outline_does_not_promote_example_number_written_as_inline_code(tmp_path
     )
     module, = parse_outline(source)
     assert [topic.number for topic in module.topics] == ["1.1"]
+
+
+def test_semantically_equivalent_outline_headings_keep_book_identity_in_json(tmp_path):
+    import json
+    from magic_moodle.course_export import to_course_json
+
+    source = _source_tree(tmp_path)
+    plain = "## Moduł 1. Wstęp\n\n### 1.1. Anatomia\n\n### 1.2. Fizjologia\n"
+    styled = "## Moduł&nbsp;1. Wstęp\n\n### 1&#46;1. Anatomia\n\n### 1.2. **Fizjologia**\n"
+    exported = []
+    for label, outline in [("plain", plain), ("styled", styled)]:
+        source.write_text(outline, encoding="utf-8")
+        target = tmp_path / label
+        report = import_markdown_course(source, target, title="Demo", short_name="DEMO")
+        assert report["activities_created"] == 1
+        assert [x["topic"] for x in report["missing_topics"]] == ["1.2"]
+        manifest = json.loads(to_course_json(load_course(target)))
+        assert manifest["course"]["description"] == outline
+        exported.append(manifest["sections"])
+
+    assert exported[0] == exported[1]
+    assert exported[0][0]["visible"] == 0
+    assert exported[0][0]["activities"][0]["config"]["visible"] == 0
