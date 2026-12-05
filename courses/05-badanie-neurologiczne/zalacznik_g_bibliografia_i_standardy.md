@@ -203,6 +203,20 @@ W punkcie 3 STARD oczekuje opisu przewidywanego celu i roli ocenianego testu. W 
 
 **Granica zastosowania:** przykłady nie mają progów ani nazw rzeczywistych testów. Nie stosuj ich do decyzji o zaniechaniu badania, skierowania lub opieki w konkretnym przypadku.
 
+### G.3.12. Kto miał łagodne objawy, a kogo uznano za grupę bez badanego stanu?
+
+Po przeczytaniu zbiorczej czułości i swoistości sprawdź **skład obu grup**, zanim przeniesiesz wyniki na inną populację. STARD 2015 w punkcie 21a wymaga opisu rozkładu ciężkości u uczestników z badanym stanem, a w 21b rozkładu alternatywnych rozpoznań u osób bez niego [19]. Osoby bez badanego stanu nie muszą być zdrowe. Mogą mieć podobne objawy z innej przyczyny.
+
+| Grupa w badaniu trafności | Co odczytać z publikacji? | Jaki skrót jest nieuprawniony? |
+|---|---|---|
+| Z badanym stanem według standardu odniesienia | Jak opisano i zmierzono nasilenie; ile osób było w każdej kategorii | „Dobra czułość u osób z wyraźnymi objawami obowiązuje też przy łagodnych objawach” |
+| Bez badanego stanu według standardu odniesienia | Jak często występowały inne rozpoznania i czy uczestnicy mieli podobne dolegliwości | „Brak badanego stanu oznacza brak choroby” |
+| Brak opisu jednej z grup | Zaznacz, że nie wiadomo, w jakim stopniu grupa odpowiada planowanemu zastosowaniu | „Autorzy nie podali stanów naśladujących, więc ich nie było” |
+
+**Model na papierze, nie próg praktyczny.** Załóżmy, że fikcyjna próba wykrywa 9 na 10 osób z wyraźnymi objawami i 6 na 10 z łagodnymi. W zestawie z 30 przypadkami wyraźnymi i 10 łagodnymi otrzymujemy 33/40 (82,5%). Po zamianie proporcji, bez zmiany trafności w tych sztucznych grupach, otrzymujemy 27/40 (67,5%). Różnica jest tu wyłącznie wynikiem założeń o składzie grupy. Nie pokazuje nam, jaka byłaby trafność rzeczywistej próby w poradni.
+
+**Ćwiczenie:** w [karcie spektrum uczestników](materialy/zalacznik-g-spektrum-uczestnikow.csv) wskaż, w której grupie brakuje danych, oraz czy brak dotyczy nasilenia, rozpoznań alternatywnych czy obu. Porównując dwa raporty, nie przypisuj różnicy samemu testowi bez porównania uczestników i warunków. Nie zmieniaj postępowania klinicznego na podstawie fikcyjnych liczb.
+
 ## G.4. Przegląd przed kolejną edycją
 
 1. Potwierdź tytuł, wydawcę, wersję lub datę aktualizacji na stronie dokumentu. Jeśli widzisz jedynie datę przeglądu serwisu, nie wpisuj jej jako daty zalecenia.

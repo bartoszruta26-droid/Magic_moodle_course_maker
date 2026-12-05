@@ -93,3 +93,15 @@
 ~Próba na pewno nadaje się do zastąpienia dotychczasowej oceny.#Nie przedstawiono konsekwencji takiej zamiany.
 ~Wysoka trafność dowodzi, że próbę stosowano jako badanie uzupełniające.#Wynik nie określa kolejności procedur.
 }
+
+::NEU_ZG_17::Kim mogą być osoby bez badanego stanu w raporcie o trafności? {
+=Między innymi osobami z podobnymi objawami wynikającymi z innej przyczyny.#Warto sprawdzić rozkład rozpoznań alternatywnych.
+~Wyłącznie osobami zupełnie zdrowymi.#Brak badanego stanu nie wyklucza innych rozpoznań.
+~Wyłącznie osobami z dodatnim wynikiem ocenianej próby.#Status odniesienia i wynik próby są odrębne.
+}
+
+::NEU_ZG_18::Większość uczestników z badanym stanem ma wyraźne objawy. Co warto ustalić przed zastosowaniem wyniku do osób z łagodnymi objawami? {
+~Czy artykuł ma więcej niż jednego autora.#Liczba autorów nie określa podobieństwa grup.
+=Jak opisano rozkład nasilenia oraz czy podano trafność w interesującym zakresie.#Zbiorczy wynik może nie odzwierciedlać tej podgrupy.
+~Jaki jest wynik najcięższego przypadku, bo wystarczy dla całej grupy.#Pojedynczy przypadek nie opisuje rozkładu.
+}

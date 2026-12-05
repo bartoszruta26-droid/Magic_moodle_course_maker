@@ -1,0 +1,5 @@
+id,opis_badania,obszar_stard,pytanie_do_raportu,ograniczenie
+SU1,"Prawie wszyscy uczestnicy ze stanem mają wyraźne objawy","21a","Ile osób miało łagodne objawy i jak je sklasyfikowano","Nie przenoś automatycznie czułości na łagodne przypadki"
+SU2,"Grupa bez badanego stanu to zdrowi ochotnicy","21b","Jakie podobne stany występują w populacji docelowej","Nie przenoś bez sprawdzenia swoistości na osoby z objawami"
+SU3,"Podano tylko dwie łączne liczebności","21a i 21b","Gdzie jest rozkład nasilenia i alternatywnych rozpoznań","Brak opisu nie jest informacją o nieobecności"
+SU4,"Dwa zespoły podały odmienną zbiorczą trafność","21a i 21b","Czy grupy są porównywalne pod względem obu rozkładów","Nie przypisuj całej różnicy samemu testowi"
