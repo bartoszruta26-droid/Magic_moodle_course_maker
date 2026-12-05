@@ -309,6 +309,21 @@ SBAR to kolejność rozmowy: aktualna sytuacja, istotne tło, ocena i oczekiwane
 
 **Dialog z opiekunem.** Opiekunka chce odpowiedzieć zamiast osoby słabosłyszącej. Uczestnik upewnia się, że istnieje dostępny sposób odpowiedzi, daje osobie czas i pyta ją wprost, jak opiekunka może pomóc. Ustalenie od bliskiej osoby czasu obserwacji nie daje automatycznej zgody na przekazanie jej całości dokumentacji. Jeżeli objawy utrudniają komunikację, podaj alternatywę: pismo, gest wskazania albo kontakt ze wsparciem językowym zgodnie z procedurą. Nie wykorzystuj osoby bliskiej rutynowo jako zastępstwa profesjonalnego wsparcia przy istotnych decyzjach, gdy jest ono dostępne. W ćwiczeniu nie odgrywa się realnej zgody zastępczej i nie ocenia praw do informacji na podstawie pokrewieństwa.
 
+### 16.12.11.1. Karty G1–G4: dostępny komunikat i oddzielny dowód zrozumienia
+
+Stacja ćwiczy rozmowę po przekazaniu sprawy zespołowi, w fikcyjnym wariancie bez nowych objawów. **Nie zaczynaj oceny od pytania „czy rozumie Pan/Pani?”** Ustal, czy kanał jest dostępny i czego osoba potrzebuje, zanim poprosisz o wyjaśnienie następnego kroku. W symulacji można na przykład przedstawić to samo prostym językiem na kartce, jeżeli osoba wybiera tekst i może go odczytać. Następnie poproś o opisanie lub wskazanie następnego kroku własnym sposobem. Zapisz, czy zrobiła to sama, czy podano jej gotową odpowiedź. To pomiar jakości rozmowy, nie test funkcji poznawczych, decyzja o zdolności do wyrażenia zgody ani dowód wykonania uzgodnionego kroku.¹⁴˒¹⁸
+
+| Karta | Materiał do odczytu | Ślad w dokumentacji ćwiczenia |
+|---|---|---|
+| G1 | Warunki akustyczne przeszkadzają. Osoba wybiera kartkę i po odczytaniu opisuje, gdzie uzyska zaplanowaną informację. | Zapisz preferowany kanał i rzeczywiście powtórzony krok. Nie rozciągaj potwierdzenia na inne kwestie. |
+| G2 | Osoba przytakuje. Po zmianie kanału powtarza tylko nazwę miejsca, nie wie jeszcze, z kim ma się skontaktować. | Rozdziel dostęp do komunikatu od zrozumienia. Popraw wyjaśnienie i ponownie sprawdź akurat brakujący element. |
+| G3 | Opiekun podaje bezbłędną odpowiedź, ale osoba nie miała możliwości własnej odpowiedzi. | Zapisz, kto odpowiedział. Zrozumienie osoby pozostaje niepotwierdzone; zaproponuj dostępny sposób odpowiedzi zgodny z jej preferencją. |
+| G4 | Ustalono potrzebę wsparcia językowego, lecz w chwili ćwiczenia nie było dostępne. | Zapisz, że zrozumienia nie sprawdzono, nazwij brak oraz kto ma zapewnić dalsze wyjaśnienie. Nie wpisuj oceny opartej na milczeniu. |
+
+**Próba dla pary:** odczytaj [kartę dostępności i zrozumienia](materialy/16_12_karty_zrozumienie_i_dostepnosc.csv). Jedna osoba podaje krótki komunikat, druga zgłasza warunek z fikcyjnego opisu. Trening nie wymaga odgrywania niepełnosprawności ani utrudniania komukolwiek słyszenia. W notatce zapisz: „kanał / wsparcie / kto odpowiedział / jaki element odtworzono / co pozostaje otwarte”. W G2 możesz poprawić jedno zdanie, bez dodawania dalszych instrukcji. W G3 nie przypisuj odpowiedzi opiekuna pacjentowi.
+
+NICE CG138 opisuje sposoby ułatwiania udziału osoby dorosłej w konsultacji oraz potrzebę informacji w dostępnym formacie; dotyczy angielskich usług NHS i nie przenosi się go jako procedury prawnej do Polski.¹⁸ Źródło AHRQ objaśnia sprawdzanie zrozumienia po wyjaśnieniu.¹⁴ W nagłej sytuacji używaj ścieżki z 16.12.3: nie odwlekaj wezwania pomocy dla dokończenia ćwiczenia komunikacyjnego. Materiał nie wymaga filmu; wariant tekstowy to tabela i krótki zapis w parze.
+
 ## 16.12.12. Zapis i kontrola jakości dokumentacji
 
 Przydatny zapis działa w obie strony. Osoba przyjmująca powinna móc rozdzielić warunki pomiaru od wyniku, ustalić decyzję i wskazać następne działanie. Osoba sporządzająca powinna móc wrócić do kart i uzasadnić każde zdanie. To trening odpowiedzialności za źródło, nie za ostateczną diagnozę. Użyj [syntetycznej karty stacji CSV](materialy/16_12_karta_stacji.csv) i przykładowego klucza. Plik da się otworzyć jako UTF-8 z przecinkiem; nie wpisujemy tam nagrań, nazwisk, prawdziwych godzin rzeczywistych zdarzeń ani danych medycznych. Podczas pilotażu nauczyciel decyduje, które karty udostępnić uczniom po ćwiczeniu.
@@ -378,5 +393,7 @@ Sprawdzenie adresów i metadanych: **4 grudnia 2026 r.** Filmy odsyłają do wyd
 16. Polska Rada Resuscytacji. Wytyczne resuscytacji 2025: polskie tłumaczenie wraz z kluczowymi dowodami [Internet]. [PRC](https://www.prc.krakow.pl/wytyczne-2025/).
 
 17. American Heart Association. Get With The Guidelines–Stroke: Hospitalization Tab. Symptom timeline [Internet]. 2025 [cyt. 4 gru 2026]. [Materiał rejestrowy AHA, pola czasu](https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-The-Guidelines-Stroke/Onboarding-Series-2025/Hospitalization_Tab_Get_With_The_Guidelines_Stroke_updates_1_25.pdf).
+
+18. National Institute for Health and Care Excellence. [Patient experience in adult NHS services: recommendations](https://www.nice.org.uk/guidance/cg138/chapter/Recommendations). CG138 [Internet; cyt. 5 gru 2026]. Anglia, EN; część 1.5 o dostępnej komunikacji i udziale osoby.
 
 **Przed użyciem dydaktycznym:** trener powinien uzgodnić scenariusz alarmowy z lokalną procedurą, potwierdzić zakres przygotowania uczestników, przeprowadzić niezależną recenzję kliniczną kart i skontrolować sposób rozdzielenia odpowiedzi w Moodle. Dodatkowo należy sprawdzić, czy odtwarzacz i materiały tekstowe są dostępne dla docelowych osób, a wymaganie filmu nie obniża możliwości wykonania ćwiczenia. Do ćwiczeń po odprawie służy 31 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**, a odpowiedzi do ćwiczeń otwartych znajdują się w 16.12.13. Do celów pilotażowych czytnik ekranu powinien odczytać znaczenie grafiki i tabel w kolejności tekstu. Publikacja robocza nie jest zatwierdzeniem klinicznym.

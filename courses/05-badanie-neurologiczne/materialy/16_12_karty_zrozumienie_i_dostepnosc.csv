@@ -1,0 +1,5 @@
+id,material_fikcyjny,kanal_i_wsparcie,kto_odpowiedzial,odtworzony_element,pozostalo_otwarte
+G1,Osoba wybiera kartkę i sama opisuje następny krok,,,,
+G2,Wybrano inny kanał lecz odpowiedź nie obejmuje kontaktu,,,,
+G3,Poprawnie odpowiedział opiekun bez odpowiedzi samej osoby,,,,
+G4,W chwili ćwiczenia brak wsparcia językowego,,,,

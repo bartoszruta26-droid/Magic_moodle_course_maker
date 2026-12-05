@@ -1326,7 +1326,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.12. Symulacja pełnego badania neurologicznego
 
-- [Lekcja 16.12: wersja robocza do recenzji klinicznej](16_12_symulacja_pelnego_badania_neurologicznego.md) · 31 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta stacji CSV](materialy/16_12_karta_stacji.csv) · [Karty bezpieczeństwa chodu C1–C4 (CSV)](materialy/16_12_karty_bezpieczenstwa_chodu.csv) · [Karty opisu spowolnienia D1–D4 (CSV)](materialy/16_12_karty_spowolnienie.csv) · [Karty pogorszenia kontaktu E1–E4 (CSV)](materialy/16_12_karty_pogorszenie_kontaktu.csv) · [Karty sprawności w kontekście F1–F4 (CSV)](materialy/16_12_karty_sprawnosc_w_kontekscie.csv)
+- [Lekcja 16.12: wersja robocza do recenzji klinicznej](16_12_symulacja_pelnego_badania_neurologicznego.md) · 31 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)** · [Karta stacji CSV](materialy/16_12_karta_stacji.csv) · [Karty bezpieczeństwa chodu C1–C4 (CSV)](materialy/16_12_karty_bezpieczenstwa_chodu.csv) · [Karty opisu spowolnienia D1–D4 (CSV)](materialy/16_12_karty_spowolnienie.csv) · [Karty pogorszenia kontaktu E1–E4 (CSV)](materialy/16_12_karty_pogorszenie_kontaktu.csv) · [Karty sprawności w kontekście F1–F4 (CSV)](materialy/16_12_karty_sprawnosc_w_kontekscie.csv) · [Karty dostępności i zrozumienia G1–G4 (CSV)](materialy/16_12_karty_zrozumienie_i_dostepnosc.csv)
 - Badanie pacjenta z niedowładem połowiczym
 - Badanie pacjenta z zaburzeniami czucia
 - Badanie pacjenta z ataksją
