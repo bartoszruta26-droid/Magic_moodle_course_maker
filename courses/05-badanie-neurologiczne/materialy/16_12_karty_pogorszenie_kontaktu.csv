@@ -1,0 +1,5 @@
+id,opis_fikcyjny,obserwacja_i_czas,zrodlo_lub_ograniczenie,status_przekazania
+E1,Dwie obserwacje bez danych z okresu między nimi,,,
+E2,Przybliżony czas z relacji osoby wspierającej,,,
+E3,Odbiór zgłoszenia bez wyników pomiaru,,,
+E4,Nowsza karta pogorszenia bez oceny języka,,,

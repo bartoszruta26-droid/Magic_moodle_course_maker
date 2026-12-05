@@ -238,6 +238,22 @@ Porównaj opis pierwszej, środkowej i końcowej części fikcyjnej serii. To po
 
 **Wariant kontrolny dostępności, wyłącznie osobny przebieg.** Asystent włącza zbyt głośne tło, aktor przerywa rozmowę i wskazuje niesprawny aparat. Jest przytomny, utrzymuje kontakt alternatywny, zrozumiale opisuje swój problem na piśmie i nie wykazuje nowego pogorszenia w uzgodnionej formie. Można dostosować warunki, zweryfikować stan zwykły i odnotować źródło danych, bez przypisywania otępienia czy nieprzytomności. Kluczem nie jest bezwarunkowo „alarm” lub bezwarunkowo „dostosuj”, tylko odróżnienie obserwowanego stanu, nowej zmiany i przeszkody w pomiarze. Nieudana próba poprawy komunikacji nie wyklucza pilności, jeżeli istnieje wiarygodna obserwacja pogorszenia.
 
+
+### 16.12.9.1. Karty E1–E4: ostatni kontakt, zauważona zmiana i potwierdzenie odbioru
+
+W meldunku rozdziel co najmniej trzy momenty: kiedy ostatnio sam obserwowałeś zwykły kontakt, kiedy zauważyłeś zmianę i kiedy przekazałeś informację. Czas przybliżony albo przekazany przez inną osobę oznacz wraz ze źródłem. Jeżeli nie widziałeś początku zmiany, nie zamieniaj czasu jej zauważenia na pewny czas początku. Prowadzący odczytuje wszystkie komunikaty; nie odgrywa się realnej utraty przytomności.
+
+| Karta | Dane do odczytu przez prowadzącego | Oczekiwany element meldunku |
+| --- | --- | --- |
+| E1 | O 13:06 aktor odpowiadał na prośby, o 13:08 zauważono zmianę. Przebiegu między tymi godzinami nikt nie widział. | Podaj osobno obie godziny i zaznacz, że początku nie ustalono. Nie czekaj na jego potwierdzenie przed zgłoszeniem pogorszenia. |
+| E2 | Osoba wspierająca mówi, że kontakt był zwykły „około 13:00”, ale sama tylko słyszała rozmowę. Na karcie uczestnika pierwsza obserwacja pogorszenia jest o 13:08. | Opis źródła i przybliżenia pozostaje przy godzinie 13:00; obserwacja 13:08 ma osobny zapis. Nie przeliczaj relacji na pewny wynik badania. |
+| E3 | Zespół potwierdza przyjęcie zgłoszenia i mówi, że pomiary dopiero zostaną wykonane. | Oddziel odbiór od wyniku. Nie przepisuj „wyniki prawidłowe” ani „ocena zakończona”. |
+| E4 | Tuż po pierwszym meldunku prowadzący podaje nowszą kartę z dalszym utrudnieniem kontaktu. Części badania języka nie wykonano. | Zgłoś aktualizację lokalną ścieżką i podaj moment zauważenia; utrwal odrębnie, że ocena języka jest niewykonana. Nie nazywaj mechanizmu bez podstaw. |
+
+**Powtórka**: uczestnik używa [karty meldunku E1–E4 (CSV)](materialy/16_12_karty_pogorszenie_kontaktu.csv) lub zwykłego tekstu. Nadawca zgłasza zmianę, źródło poprzedniego stanu i ustalenie pozostające w toku. Odbiorca powtarza najważniejszą różnicę oraz to, czego jeszcze nie wiadomo; obserwator oddzielnie odnotowuje, co odbiorca rzeczywiście potwierdził. Pilnego zgłoszenia nie uzależnia się od wypełnienia karty. Nie wykonuje się rzeczywistych połączeń w ramach stacji.
+
+**Przenoszalność źródła:** [NICE CG50, zalecenie 1.8 i 1.9](https://www.nice.org.uk/guidance/cg50/resources/acute-illness-in-adults-in-hospital-recognising-and-responding-to-deterioration-975500772037#page=13) dotyczy dorosłych w ostrej opiece szpitalnej w Anglii. Wskazuje, że reakcję może uruchomić również obawa kliniczna, nie tylko wynik punktowy; progi i organizacja należą do miejscowej ścieżki. W ćwiczeniu nie przyjmujemy brytyjskich progów ani nie nadajemy samodzielnych uprawnień klinicznych. Do metodyki przekazania i wczesnej pomocy porównaj [Resuscitation Council UK, The ABCDE Approach](https://www.resus.org.uk/library/abcde-approach). Oba źródła sprawdzono 5 grudnia 2026 r.
+
 ## 16.12.10. Stacja F: osoba starsza, wielochorobowość i ocena funkcji
 
 **Cel:** opisać nowe i zwykłe trudności bez uprzedzeń związanych z wiekiem. Połączyć ocenę neurologiczną i funkcjonalną z rozpoznaniem zagrożenia upadkiem oraz decyzją, której części nie wykonywać. Stacja nie służy wyliczaniu stopnia niepełnosprawności ani proponowaniu zmian leków. Starsza osoba jest rozmówcą pierwszego wyboru i sama mówi, czy chce włączyć opiekuna.
