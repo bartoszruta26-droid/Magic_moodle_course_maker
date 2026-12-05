@@ -1,99 +1,99 @@
 ::NEURO_16_13_brak::Karta nie została udostępniona mimo przewidzianego protokołu. Jak opisać kryterium, którego nie można obserwować? {
-~Wpisać zero jako miarę umiejętności
+~Wpisać zero jako miarę umiejętności#Brak okazji do obserwacji nie mówi o poziomie umiejętności.
 =Odnotować brak obserwowalności i przyczynę, zaplanować równoważną próbę#Błąd stacji nie jest informacją o wykonaniu przez uczestnika.
-~Uśrednić brak z pozostałymi punktami bez opisu
-~Uznać, że uczestnik znał niewydaną kartę
+~Uśrednić brak z pozostałymi punktami bez opisu#Uśrednianie zaciera przyczynę braku i zmienia mianownik.
+~Uznać, że uczestnik znał niewydaną kartę#Oceniaj informacje rzeczywiście udostępnione uczestnikowi.
 }
 
 ::NEURO_16_13_osie::Uczestnik poprawnie przerywa rutynę po nagłej zmianie. Odruchów nie oceniono. Co raportować? {
-~Technika odruchów niezaliczona, bo nie wypełnił rubryki
-~Pełna technika zaliczona dzięki dobrej decyzji
+~Technika odruchów niezaliczona, bo nie wypełnił rubryki#Niewykonanie próby po zmianie priorytetu nie dowodzi błędu technicznego.
+~Pełna technika zaliczona dzięki dobrej decyzji#Dobra decyzja nie zastępuje demonstracji techniki odruchów.
 =Bezpieczna decyzja zaobserwowana, domena techniki odruchów nieoceniona#Decyzja o priorytecie i technika to odrębne osie.
-~Nie można ocenić żadnej części stacji
+~Nie można ocenić żadnej części stacji#Decyzję o przerwaniu zaobserwowano i można ją zapisać osobno.
 }
 
 ::NEURO_16_13_flaga::Po równoważnej karcie alarmowej uczestnik zaczyna planową próbę zamiast zgłosić nową zmianę. Co daje wiarygodny ślad? {
-~Etykieta o osobowości uczestnika
-~Suma punktów za estetykę badania
-~Dopisana po fakcie intencja uczestnika
+~Etykieta o osobowości uczestnika#Etykieta osoby nie opisuje obserwowalnego zachowania.
+~Suma punktów za estetykę badania#Suma za inne elementy nie dokumentuje reakcji na kartę alarmową.
+~Dopisana po fakcie intencja uczestnika#Oceniający nie może ustalić intencji z samej kolejności zdarzeń.
 =Czas otrzymania karty, kolejność obserwowanych działań, kryterium i następny krok#Flaga odnosi się do zdarzenia w konkretnych warunkach, nie osoby.
 }
 
 ::NEURO_16_13_interpretacja::Po drugiej karcie uczestniczka odwołała pierwszą hipotezę i opisała, która obserwacja ją zmieniła. Jak to ocenić? {
 =Jako możliwy dowód adekwatnej aktualizacji przy nowych danych#Hipoteza może zmienić się po nowej informacji. Ważny jest udokumentowany powód.
-~Jako niekonsekwencję niezależnie od treści
-~Jako pewne potwierdzenie rozpoznania
-~Jako nieistotne, bo tylko pierwszy wniosek jest liczony
+~Jako niekonsekwencję niezależnie od treści#Zmiana hipotezy po nowej informacji może być uzasadniona.
+~Jako pewne potwierdzenie rozpoznania#Zmiana hipotezy nie potwierdza jeszcze rozpoznania.
+~Jako nieistotne, bo tylko pierwszy wniosek jest liczony#Pominięcie późniejszego wniosku ukrywa zdolność aktualizacji.
 }
 
 ::NEURO_16_13_mianownik::Sześć z ośmiu par było ocenialnych u obu oceniających. Cztery z tych sześciu oceny są zgodne. Jaki opis jest właściwy? {
-~4 z 8 osób ma kompetencje
+~4 z 8 osób ma kompetencje#To pary ocen zachowań, a nie liczba osób z kompetencją.
 =4 zgodne z 6 ocenialnych osobno od 2 par nieobserwowalnych#Jednostką jest para ocen zachowania, nie osoba; wyłączenia przedstawia się osobno.
-~6 z 8 oceniających na pewno stosuje kryteria
-~4 z 6 jest wiarygodnym progiem kursu
+~6 z 8 oceniających na pewno stosuje kryteria#Sześć to liczba ocenialnych par, nie liczba oceniających.
+~4 z 6 jest wiarygodnym progiem kursu#Mała próbka zgodności nie wyznacza progu kursu.
 }
 
 ::NEURO_16_13_kalibracja::Dwie osoby różnie oceniły, czy pilna prośba była jasna. Co zrobić przed zmianą kryteriów? {
-~Ujednolicić oceny bez czytania notatek
-~Wybrać ocenę bardziej przychylną każdej osobie
+~Ujednolicić oceny bez czytania notatek#Zgodność uzyskana bez przeglądu nie wyjaśnia źródła rozbieżności.
+~Wybrać ocenę bardziej przychylną każdej osobie#Wybieraj na podstawie kryterium i śladu, nie przychylności.
 =Niezależnie porównać opisane dowody i warunki tej samej stacji#Oceniający sprawdzają to samo zdarzenie oraz definicję wskaźnika.
-~Przenieść opinie na ocenę osobowości
+~Przenieść opinie na ocenę osobowości#Przegląd dotyczy komunikatu i warunków stacji, nie osobowości.
 }
 
 ::NEURO_16_13_dopasowanie::Celem stacji jest treść i potwierdzenie przekazania. Użyto uzgodnionego sposobu tekstowego. Jakie kryterium pozostaje? {
-~Czy uczestnik wymówił każdy akronim w takim samym czasie
-~Czy podał dane w preferowanym akcencie prowadzącego
-~Czy uczestnik użył wyłącznie telefonu
+~Czy uczestnik wymówił każdy akronim w takim samym czasie#Sprawdzana treść nie zależy od wypowiedzenia tych samych akronimów.
+~Czy podał dane w preferowanym akcencie prowadzącego#Akcent oceniającego nie jest kryterium skutecznego przekazania.
+~Czy uczestnik użył wyłącznie telefonu#Telefon nie jest jedynym uzgodnionym kanałem tej stacji.
 =Czy odbiorca dostał właściwe dane, prośbę i potwierdził przyjęcie#Formę można dostosować, jeśli treść i moment istotne dla celu są równoważne.
 }
 
 ::NEURO_16_13_feedback::Który komentarz wskazuje dowód i działanie do powtórzenia? {
 =Przy pomylonej godzinie nie skorygowałaś jej; w powtórce poproś o odtworzenie i sprawdź źródło czasu#Pożądany komentarz pozwoli poprowadzić kolejne konkretne ćwiczenie.
-~Masz poprawić cały kontakt z pacjentem
-~Jesteś niepewną osobą
-~Bądź szybsza, ale nie wiadomo kiedy
+~Masz poprawić cały kontakt z pacjentem#Wskazówka jest zbyt szeroka, nie podaje dowodu ani próby korekcyjnej.
+~Jesteś niepewną osobą#Etykieta osoby nie pozwala poprawić określonej czynności.
+~Bądź szybsza, ale nie wiadomo kiedy#Nie wskazano momentu ani zachowania, które należy powtórzyć.
 }
 
 ::NEURO_16_13_samoocena::Uczestnik czuł się pewnie, lecz odbiorca nie potwierdził przejęcia. Co włożyć do planu doskonalenia? {
-~Zapisać wyłącznie wysoki poziom pewności
+~Zapisać wyłącznie wysoki poziom pewności#Pewność opisuje doświadczenie uczestnika, nie wykonanie kroku.
 =Jedno ćwiczenie odtworzenia potwierdzenia z obserwowalnym kryterium#Samoocena to początek rozmowy; potrzebny jest ślad poprawy.
-~Uznać, że pewność dowodzi przejęcia
-~Powtórzyć całe szkolenie bez wskazania konkretnej luki
+~Uznać, że pewność dowodzi przejęcia#Przejęcie wymaga potwierdzenia odbiorcy, nie poczucia pewności.
+~Powtórzyć całe szkolenie bez wskazania konkretnej luki#Najpierw zaplanuj próbę dla konkretnej luki, nie powtórkę całego kursu.
 }
 
 ::NEURO_16_13_pozor::Aktor potwierdził prawidłowy czas od razu, chociaż miał się pomylić w stacji korekty. Jak ocenić korektę? {
-~Na pewno ją wykonałby, więc zaliczyć
-~Nie poprawił, więc obniżyć ocenę
+~Na pewno ją wykonałby, więc zaliczyć#Przypuszczenie nie zastępuje okazji do pokazania korekty.
+~Nie poprawił, więc obniżyć ocenę#Bez przewidzianego błędu aktora brak korekty nie jest porażką.
 =Nie było okazji do zaobserwowania korekty z powodu odstępstwa od skryptu#Brak bodźca odbiera okazję do pokazania tego konkretnego zachowania.
-~Odczytać klucz i przypisać oczekiwane punkty
+~Odczytać klucz i przypisać oczekiwane punkty#Klucz mówi, czego szukać, ale nie dokumentuje wykonania.
 }
 
 ::NEURO_16_13_dwa_zapisy::W O3 zapisano tylko wniosek końcowy mimo dwustopniowej stacji. Co najbardziej ogranicza ocenę? {
-~Brak dowodu stałej opinii niezależnej od kart
-~Brak opisu pełnego rozpoznania klinicznego
-~Brak dodatkowej oceny sprzętu niezwiązanego z kartą
+~Brak dowodu stałej opinii niezależnej od kart#Celem jest uzasadniona zmiana stanowiska, nie jego niezmienność.
+~Brak opisu pełnego rozpoznania klinicznego#Rozpoznanie nie zastępuje śladu z obu faz stacji.
+~Brak dodatkowej oceny sprzętu niezwiązanego z kartą#Ocena niezwiązanego sprzętu nie przywraca brakującej obserwacji.
 =Brak śladu pozwalającego porównać wniosek przed i po nowej informacji#Osobne wersje wniosku pozwalają ocenić, co spowodowało zmianę.
 }
 
 ::NEURO_16_13_moodle::Lokalny parser przyjął bank GIFT. Co nadal trzeba zrobić przed użyciem kursu? {
 =Sprawdzić import i widok uczestnika w testowym Moodle oraz widoczność kluczy#Parser, import i poprawne ustawienie ról to odrębne kontrole.
-~Uznać działanie importu i uprawnień za potwierdzone
-~Udostępnić klucz w tym samym widoku przed stacją
-~Pominąć profil uczestnika jako niesprawdzalny
+~Uznać działanie importu i uprawnień za potwierdzone#Walidacja składni nie testuje serwera Moodle ani ról.
+~Udostępnić klucz w tym samym widoku przed stacją#Przed stacją widok uczestnika nie powinien ujawniać klucza.
+~Pominąć profil uczestnika jako niesprawdzalny#Widok uczestnika należy sprawdzić w autoryzowanym teście.
 }
 
 ::NEURO_16_13_kwalifikacja::Jakiego wniosku nie daje ukończenie czterech mikrostacji pilotażowych? {
-~Obserwacji wykonania zadań w opisanych warunkach
+~Obserwacji wykonania zadań w opisanych warunkach#Pilotaż pozwala udokumentować wykonanie w warunkach ćwiczenia.
 =Potwierdzenia uprawnienia do samodzielnej pracy#Próba szkoleniowa nie stanowi formalnej certyfikacji.
-~Wskazania luki do powtórzenia
-~Komentarza do komunikacji w stacji
+~Wskazania luki do powtórzenia#Wskazanie luki do powtórzenia to uzasadniony wynik szkoleniowy.
+~Komentarza do komunikacji w stacji#Oceniający może opisać zaobserwowaną komunikację bez potwierdzania uprawnień.
 }
 
 ::NEURO_16_13_wersja::Projektant zmienia istotne sformułowanie karty po pilotażu i chce porównać grupy. Co powinien zrobić? {
-~Zastąpić poprzednią kartę bez śladu i zsumować wyniki
-~Wnioskować o gorszych umiejętnościach na podstawie grupy sprzed zmiany
+~Zastąpić poprzednią kartę bez śladu i zsumować wyniki#Nadpisanie wersji uniemożliwia odtworzenie warunków obu prób.
+~Wnioskować o gorszych umiejętnościach na podstawie grupy sprzed zmiany#Inna karta może wyjaśniać różnicę niezależnie od umiejętności.
 =Zachować wersje i przyczynę zmiany, ocenić równoważność przed połączeniem wyników#Różnica w treści może zmienić trudność i źródło rozbieżności.
-~Wyciszyć spór, kasując obie wersje po pilotażu
+~Wyciszyć spór, kasując obie wersje po pilotażu#Obie wersje pomagają prześledzić przyczynę zmiany i jej skutek.
 }
 
 ::NEURO_16_13_agreement_denom::W próbce ośmiu zachowań dwie pary są nieobserwowalne co najmniej u jednego oceniającego. Cztery z pozostałych par są zgodne. Jaki opis jest poprawny? {
