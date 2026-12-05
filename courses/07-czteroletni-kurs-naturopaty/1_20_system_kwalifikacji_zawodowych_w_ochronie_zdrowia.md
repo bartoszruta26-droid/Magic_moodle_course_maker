@@ -81,6 +81,20 @@ Polska Rama Kwalifikacji (PRK) porządkuje wymagania dotyczące wiedzy, umiejęt
 Wykorzystaj [kartę odczytu poziomu PRK](media/1_20_karta_poziomu_prk.csv) albo pracuj bez arkusza: napisz kolejno **co odczytano**, **z jakiego źródła**, **jak daleko wolno wnioskować**. Prawidłowa odpowiedź dla P1 i P2 brzmi: „poziom zgodny, treść efektów różna; nie ustalono możliwości zastępowania dokumentów”. Jeżeli w sprawie indywidualnej brakuje właściwego źródła, nazwij brak. Nie posługuj się dokumentami uczestników i nie wydawaj opinii o ich kompetencjach zawodowych.
 
 
+### 4.4. Dobierz dowód do kryterium, nie do nazwy szkolenia
+
+Na potrzeby ćwiczenia przyjmij jedno fikcyjne kryterium: „uczestnik potrafi w próbnej notatce oddzielić to, co podano w materiale, od tego, czego nie ustalono”. Nie jest to kryterium realnej kwalifikacji. Katalog IBE PIB podkreśla, że metoda musi odpowiadać charakterowi efektu uczenia się; wymienia m.in. analizę dowodów i deklaracji oraz obserwację w warunkach symulowanych [10–11]. Są to inne sposoby szukania śladu wykonania. Sam plik z nazwą kursu albo czas trwania szkolenia nie podpowiada jeszcze, czy sprawdzono wskazane zachowanie.
+
+| Co przekazano | Co można sprawdzić w zadaniu | Czego materiał nie wystarcza dowieść |
+| --- | --- | --- |
+| Zaświadczenie o uczestnictwie | Czy dokument mówi o udziale i jak opisuje szkolenie. | Samodzielnego wykonania zadania według kryterium. |
+| Notatka z portfolio | Czy w tekście rozdzielono fakt od braku i czy znane są autorstwo oraz warunki sporządzenia. | Aktualnej samodzielności, jeżeli nie wiadomo, kto przygotował notatkę. |
+| Obserwacja w krótkiej symulacji | Czy osoba wykonała wskazaną część zadania w opisanych warunkach, bez dopowiedzenia wyniku. | Umiejętności we wszystkich sytuacjach, decyzji certyfikacyjnej ani prawa do wykonywania zawodu. |
+| Sama deklaracja „robię to na co dzień” | Co osoba o sobie zgłasza i jakiego dowodu można szukać dalej. | Wyniku obserwacji albo samego spełnienia kryterium. |
+
+**Ćwiczenie:** wypełnij [kartę dowodu walidacji](media/1_20_karta_dowodu_walidacji.csv) albo zapisz bez pliku trzy pola: **kryterium, dostępny ślad, granica wniosku**. W scenie W2 nie uznawaj braku danych o autorstwie za dowód niesamodzielności. W W3 wskaż, w jakich warunkach obserwacja rzeczywiście się odbyła. Po udokumentowaniu pojedynczego wyniku nie nazywaj ćwiczenia formalną walidacją: o rzeczywistych metodach i warunkach rozstrzygają zasady właściwe dla danej kwalifikacji, a o uprawnieniach zawodowych osobna podstawa. Nie używaj dokumentacji klientów ani pacjentów do szkolnej symulacji.
+
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Animacja o Polskiej i Europejskiej Ramie Kwalifikacji](https://www.youtube.com/watch?v=2R-Og_A-KoU), osadzona na [polskojęzycznej stronie IBE PIB o PRK](https://kwalifikacje.gov.pl/indywidualny/wiedza/polska-rama-kwalifikacji/) [9]. Stan kontroli 5 XII 2026: potwierdzono nazwę i identyfikator filmu na stronie wydawcy; odtwarzacz wymagał JavaScriptu. Nie potwierdzono odsłuchu, języka ścieżki audio, napisów ani licencji ponownego użycia. Dostępny jest odnośnik, nie kopia nagrania. Materiał objaśnia ramy w polskim i europejskim kontekście edukacyjnym, nie nadaje uprawnień klinicznych.
@@ -99,3 +113,6 @@ Wykorzystaj [kartę odczytu poziomu PRK](media/1_20_karta_poziomu_prk.csv) albo 
 8. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Przypisanie poziomu PRK do kwalifikacji](https://kwalifikacje.gov.pl/indywidualny/wiedza/podstawowe-pojecia/przypisanie-poziomu-prk-do-kwalifikacji/). Oficjalne objaśnienie metody porównania efektów uczenia się; odczyt 5 XII 2026.
 
 9. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Co to jest Polska Rama Kwalifikacji?](https://kwalifikacje.gov.pl/indywidualny/wiedza/polska-rama-kwalifikacji/). Aktualizacja strony 19 VIII 2026; odczyt 5 XII 2026. Potwierdzono stronę wydawcy, etykietę i osadzenie animacji, nie potwierdzono playbacku.
+
+10. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Katalog metod walidacji](https://kwalifikacje.gov.pl/metody-walidacji/). Oficjalny katalog PL; część o dopasowaniu metody do efektu uczenia się. Odczyt 5 XII 2026.
+11. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Analiza dowodów i deklaracji – praktyczne wskazówki](https://kwalifikacje.gov.pl/publikacja/analiza-dowodow-i-deklaracji-praktyczne-wskazowki/). Oficjalna karta publikacji metodycznej PL; odczyt 5 XII 2026. Materiał do zajęć z doboru dowodu, nie uznanie kwalifikacji osoby.
