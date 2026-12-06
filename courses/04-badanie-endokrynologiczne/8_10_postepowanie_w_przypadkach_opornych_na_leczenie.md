@@ -220,6 +220,19 @@ Jeżeli laboratorium uzupełniło oznaczenie prolaktyny o ocenę po wytrąceniu 
 
 W [karcie prolaktyny po PEG (CSV)](materialy/8_10_karta_prolaktyny_po_peg.csv) rozdziel wynik źródłowy, rodzaj danej i brakujące potwierdzenie. Dla MP2 sformułuj krótkie pytanie o pełny opis laboratoryjny, a dla MP4 wskaż, której czynności nie da się potwierdzić. To ćwiczenie dokumentacji; nie określa progów ani dalszych badań lub leczenia konkretnej osoby.
 
+### 3.15. TSH i fT4: dwie wartości z odpowiednim kontekstem
+
+W zestawieniu laboratoryjnym odczytaj osobno TSH i fT4, ich jednostki, zakresy odniesienia oraz czas pobrania. [Wytyczne European Thyroid Association](https://doi.org/10.1159/000491388) [17] opisują sytuacje, w których oznaczenie samego TSH może nie wykryć ośrodkowej niedoczynności tarczycy. Dlatego w ćwiczeniu nie zastępuj nieznanego fT4 informacją, że TSH mieści się w przedziale odniesienia. Nie rozpoznawaj choroby na podstawie pojedynczej pary: przy jej interpretacji znaczenie mają m.in. kompletność, kontekst kliniczny i możliwe przyczyny rozbieżności.
+
+| Karta | Fikcyjna dokumentacja | Co można przekazać |
+| --- | --- | --- |
+| TF1 | TSH mieści się w podanym przedziale, a fT4 nie ma na wydruku. | Zachowaj wynik TSH i zaznacz brak fT4. Nie dopisuj wspólnego wniosku dla obu oznaczeń. |
+| TF2 | TSH i fT4 mają różne daty pobrania, choć są na jednej stronie. | Podaj obie daty i oddziel, że wartości nie pochodzą z jednego pobrania. |
+| TF3 | fT4 opisano jako poniżej przedziału, nie oznaczając TSH jako zwiększonego. | Przekaż obie etykiety, jednostki i kontekst. To opis rozbieżności, nie gotowe rozpoznanie. |
+| TF4 | Podsumowanie mówi „kontrolę zaplanowano”, ale brak wyniku. | Oznacz plan jako plan, nie jako potwierdzenie powtarzalności wyniku. |
+
+W [karcie pary TSH i fT4 (CSV)](materialy/8_10_karta_pary_tsh_ft4.csv) rozdziel wynik, datę, warunki oznaczenia i status uzgodnienia z osobą prowadzącą. Nie dopisuj decyzji terapeutycznej ani nie dobieraj progów z tego ćwiczenia.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -252,5 +265,7 @@ W [karcie prolaktyny po PEG (CSV)](materialy/8_10_karta_prolaktyny_po_peg.csv) r
 15. National Glycohemoglobin Standardization Program. [HbA1c Assay Interferences](https://ngsp.org/interf.asp). Tabela metod i wariantów; odczyt 6 XII 2026. Materiał techniczny EN; nie stanowi oceny indywidualnego wyniku.
 
 16. Bhasin S, Brito JP, Cunningham GR, et al. Testosterone Therapy in Men With Hypogonadism: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2018;103(5):1715–1744. [doi:10.1210/jc.2018-00229](https://doi.org/10.1210/jc.2018-00229). Zakres: kontekst warunków i sposobu oznaczania u dorosłych mężczyzn, EN; odczyt 6 XII 2026.
+
+17. Persani L, Brabant G, Dattani M, et al. 2018 European Thyroid Association (ETA) Guidelines on the Diagnosis and Management of Central Hypothyroidism. Eur Thyroid J. 2018;7(5):225–237. [doi:10.1159/000491388](https://doi.org/10.1159/000491388). Stanowisko europejskie EN, sekcja diagnostyczna; odczyt 6 XII 2026.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.

@@ -1,0 +1,5 @@
+id,wynik_lub_status,granica
+TF1,TSH w przedziale,Brak danych fT4
+TF2,Dwa odrębne pobrania,Nie jest to para jednoczasowa
+TF3,Udokumentowana rozbieżność,Brak podstaw do rozpoznania z pojedynczej pary
+TF4,Zaplanowano kontrolę,Brak potwierdzenia jej wykonania
