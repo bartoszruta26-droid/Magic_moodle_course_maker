@@ -74,8 +74,10 @@ def _mixed_outline_title(
     children: Iterable[Token], emphasis: set[str], breaks: set[str], tag: str
 ) -> str | None:
     """Recover a formatted number only when it precedes link, code or image markup."""
-    pattern = MODULE_RE if tag == "h2" else TOPIC_RE if tag == "h3" else None
-    if pattern is None:
+    # An explicitly numbered topic at H2 must still be recognized so the
+    # outline validator can report the wrong heading level.
+    patterns = (MODULE_RE, TOPIC_RE) if tag == "h2" else (TOPIC_RE,) if tag == "h3" else ()
+    if not patterns:
         return None
     plain: list[str] = []
     visible: list[str] = []
@@ -102,10 +104,11 @@ def _mixed_outline_title(
     # A dummy title allows a complete plain prefix even if its entire title
     # follows in the link/code/image. An example number inside that markup
     # cannot supply any part of the prefix.
-    if not seen_special or not pattern.match("".join(plain) + " title"):
+    if not seen_special:
         return None
+    prefix = "".join(plain) + " title"
     title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", "".join(visible))
-    return title if pattern.match(title) else None
+    return title if any(pattern.match(prefix) and pattern.match(title) for pattern in patterns) else None
 
 
 def _top_level_headings(

@@ -795,3 +795,21 @@ def test_outline_plain_number_keeps_visible_title_in_export(tmp_path, heading):
     book, = section["activities"]
     assert book["resource"]["chapters"][0]["title"] == "1.1. Anatomia"
     assert book["config"]["visible"] == section["visible"] == 0
+
+
+@pytest.mark.parametrize("heading", [
+    "## **1.1.** [Anatomia](https://example.test/lesson)",
+    "## **1.1.** `Anatomia`",
+    "## **1.1.** ![Anatomia](https://example.test/lesson.png)",
+])
+def test_outline_rejects_mixed_title_for_explicit_topic_at_wrong_level(tmp_path, heading):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Pierwszy\n\n" + heading + "\n\n"
+        "## Moduł 2. Drugi\n\n### 2.1. Poprawna lekcja\n",
+        encoding="utf-8",
+    )
+    target = tmp_path / "must-not-export"
+    with pytest.raises(MarkdownImportError, match=r"Wiersz 3: temat 1\.1 wymaga nagłówka H3"):
+        import_markdown_course(source, target)
+    assert not target.exists()
