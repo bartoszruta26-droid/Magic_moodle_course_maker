@@ -52,7 +52,20 @@ Określenia „obniżony” i „podwyższony” mają odnosić się do właści
 | DY3 | Dostępne są dwie wydrukowane wartości, ale tylko jedna ma udokumentowaną korektę hemoglobiny. | Zapisz brak informacji o porównywalności; nie ogłaszaj zmiany funkcji na podstawie samej różnicy. |
 | DY4 | Streszczenie mówi „wyższe niż ostatnio”; brak wartości odniesienia i uwag jakościowych. | Przekaż sformułowanie jako relację. Nie zamieniaj go na „powyżej górnej granicy”. |
 
-**Ćwiczenie:** na [karcie odczytu raportu (CSV)](materialy/4_6_karta_raportu_dlco.csv) zapisz: „co zmierzono / czego nie wiadomo / jakie pole raportu odczytam”. W DY3 zadaj pytanie o podstawę korekty, nie o diagnozę. [Sprawdź trzy pytania GIFT](question-bank/4_6.gift).
+**Ćwiczenie:** na [karcie odczytu raportu (CSV)](materialy/4_6_karta_raportu_dlco.csv) zapisz: „co zmierzono / czego nie wiadomo / jakie pole raportu odczytam”. W DY3 zadaj pytanie o podstawę korekty, nie o diagnozę. [Sprawdź sześć pytań GIFT](question-bank/4_6.gift).
+
+### 4.6.3.1. Wynik zmierzony, jednostka i punkt odniesienia
+
+Nie przenoś do przekazania samej liczby. [Tabela 4 standardu ERS/ATS](https://publications.ersnet.org/content/erj%3A%3A%3A49%3A%3A%3A1%3A%3A%3A1600016.full.pdf#page=26) [1] odróżnia m.in. niekorygowaną wartość DLCO, wynik skorygowany o ciśnienie barometryczne, wartość należną, procent wartości należnej oraz dolną granicę normy lub z-score. **Wartość zmierzona** ma jednostkę fizyczną, **procent wartości należnej** odnosi pomiar do wartości należnej, a **z-score** wyraża położenie względem rozkładu odniesienia na innej skali. Kolumny nie są zamienne. Gdy porównujesz wydruki, odczytaj jednostkę, rodzaj wartości i podstawę odniesienia z pełnego raportu. Jeśli ich nie potwierdzono, nazwij brak, zamiast wpisywać własną interpretację.
+
+| Karta | Materiał fikcyjny | Zapis bez nadinterpretacji |
+| --- | --- | --- |
+| JR1 | Jeden wydruk ma jednostkę mmol/(min·kPa), drugi mL/(min·mmHg). | Zapisz obie wartości z jednostkami. Nie odejmuj liczb bez wcześniejszego uzgodnienia jednostek oraz tego, czy opisują to samo. |
+| JR2 | W skrócie przekazania jest „72”, bez nazwy pola. Pełny raport ma osobną kolumnę z procentem wartości należnej. | Nie przypisuj liczbie jednostki ani wyniku z-score. Odszukaj właściwy wiersz i kolumnę. |
+| JR3 | W nowszym raporcie procent wartości należnej wzrósł, ale pracownia zmieniła równanie odniesienia. | Opisz zmianę w raportach i zmianę odniesienia. Nie utożsamiaj jej ze zmianą zmierzonej funkcji. |
+| JR4 | Jeden raport pokazuje wartość nieskorygowaną, drugi podaje „po korekcie” bez wskazania jej rodzaju. | Zachowaj oba oznaczenia; poproś o dokumentację drugiej korekty. Nie zakładaj, że dotyczyła hemoglobiny. |
+
+**Ćwiczenie:** uzupełnij [kartę jednostek i odniesienia DLCO (CSV)](materialy/4_6_karta_jednostek_i_odniesienia_dlco.csv). Rozpoznaj pole liczbowe w każdej scenie i wskaż, co trzeba uzgodnić przed porównaniem. Ćwiczenie nie ustala rozpoznania ani progu zmiany istotnej klinicznie.
 
 ## 4.6.4. Materiały audiowizualne i źródła internetowe
 

@@ -238,7 +238,7 @@
 - Interpretacja obniżonej i podwyższonej DLCO
 - Korekta wyniku i ograniczenia metody
 
-[Otwórz szkic 4.6](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md) · [Karta odczytu raportu DLCO (CSV)](materialy/4_6_karta_raportu_dlco.csv) · [Karta jakości manewrów (CSV)](materialy/4_6_karta_powtarzalnosci_dlco.csv) · [3 pytania GIFT](question-bank/4_6.gift)
+[Otwórz szkic 4.6](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md) · [Karta odczytu raportu DLCO (CSV)](materialy/4_6_karta_raportu_dlco.csv) · [Karta jakości manewrów (CSV)](materialy/4_6_karta_powtarzalnosci_dlco.csv) · [6 pytań GIFT](question-bank/4_6.gift) · [Karta jednostek i odniesienia DLCO (CSV)](materialy/4_6_karta_jednostek_i_odniesienia_dlco.csv)
 
 ### 4.7. Próby wysiłkowe i testy funkcjonalne
 - Test 6-minutowego marszu

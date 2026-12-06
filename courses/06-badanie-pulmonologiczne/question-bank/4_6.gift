@@ -15,3 +15,21 @@
 ~Potwierdzono DLCO ponad górną granicą normy.#Brakuje wymaganej informacji.
 ~Wartość jest prawidłowa.#Kierunek zmiany nie rozstrzyga o klasyfikacji.
 }
+
+::PULM_4_6_JR_01::Dwa wyniki DLCO podano w różnych jednostkach. Co zrobić przed ich porównaniem? {
+=Ustalić jednostki i sprawdzić, czy liczby odnoszą się do tego samego pola.#Bez uzgodnienia obu informacji różnica liczb nie ma jasnego znaczenia.
+~Odjąć liczby bez przeliczania, bo obie to DLCO.#Różne jednostki oznaczają inną skalę liczbową.
+~Zapisać, że różnica potwierdza pogorszenie funkcji.#Do takiego wniosku nie wystarczy porównanie liczb z wydruków.
+}
+
+::PULM_4_6_JR_02::W nowszym raporcie wzrósł procent wartości należnej, ale użyto innego równania odniesienia. Co podać? {
+=Zmianę opisanego procentu i zmianę równania odniesienia.#Oba fakty mogą wpływać na to, czy raporty da się porównać.
+~Pewną poprawę zmierzonej funkcji.#Procent wartości należnej zależy od podstawy odniesienia.
+~Brak danych laboratoryjnych z obu pomiarów.#Dane są dostępne, choć wymagają ostrożnej interpretacji.
+}
+
+::PULM_4_6_JR_03::Nowszy wynik nazwano wynikiem po korekcie, ale nie opisano jej rodzaju. Jaki zapis jest właściwy? {
+=Przekazać oznaczenie wyniku i wskazać brak informacji o rodzaju korekty.#Zachowuje to treść raportu bez przypisywania konkretnej korekty.
+~Przypisać korektę hemoglobiny bez sprawdzania.#Raport tego nie ustala.
+~Traktować wynik jako nieskorygowany.#Brak szczegółów nie jest dowodem braku korekty.
+}
