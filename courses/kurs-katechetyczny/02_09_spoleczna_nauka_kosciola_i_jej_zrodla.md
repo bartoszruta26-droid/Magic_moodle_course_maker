@@ -235,6 +235,21 @@ W [*Kompendium nauki społecznej Kościoła*, nr 193](https://press.vatican.va/r
 
 Na [karcie solidarności i zasad (CSV)](assets/02_09_karta_solidarnosci_i_zasad.csv) wskaż **gest osoby**, **regułę zespołu** oraz **dowód, który pozwoli sprawdzić, czy reguła działa**, np. krótką próbę z nowym dyżurującym bez pomocy poprzednika. Dla SL3 zaproponuj taki dowód. Dla SL4 zapisz, jak poprawić procedurę bez zastępowania jej dowolną decyzją. To autorskie zastosowanie dydaktyczne, nie interpretacja przepisów administracyjnych.
 
+### 5.14. Spotkanie z osobą przybywającą: od przyjęcia do współtworzenia
+
+**Cel:** rozpoznać, kiedy wspólnota odpowiada na pierwszą potrzebę, kiedy usuwa ryzyko, kiedy poszerza możliwości osoby, a kiedy naprawdę dopuszcza ją do współtworzenia wspólnego życia. Franciszek w *Fratelli tutti* 129 ujmuje odpowiedź na przybycie migrantów w czterech działaniach: przyjmować, chronić, promować i integrować. W pkt 130 podaje przykłady praktyczne, a w pkt 133 podkreśla wartość dialogu i różnic kulturowych. Nie chodzi o narzucenie gotowego programu ani o wyzbycie się własnej tożsamości. Poniższe przykłady są zastosowaniem dydaktycznym, nie tekstem encykliki ani wykładem prawa migracyjnego.
+
+| Karta | Fikcyjna sytuacja | Pytanie do zespołu |
+| --- | --- | --- |
+| PI1 | Nowa rodzina otrzymuje zrozumiałą informację o miejscu i godzinie spotkania. | Czy możliwość pierwszego kontaktu jest realna, czy tylko ogłoszono otwarcie drzwi? To przede wszystkim przyjęcie. |
+| PI2 | W miejscu zbiórki uczestnicy sami wskazują zaufaną osobę do rozmowy, a zespół ogranicza publiczne ujawnianie ich historii. | Czy ochrona zmniejsza ryzyko, nie odbierając osobie głosu? Nie uzależniaj pomocy od publicznego świadectwa. |
+| PI3 | Przybyła osoba wybiera kurs językowy i sposób, w jaki chce wykorzystać własne umiejętności; wolontariusz pomaga znaleźć dostępne możliwości. | Co zwiększa zdolność do samodzielnego działania, zamiast przydzielać rolę bez pytania? To wspieranie rozwoju. |
+| PI4 | Dotychczasowi i nowi mieszkańcy razem ustalają zasady klubu sąsiedzkiego. Można zgłosić poprawkę i zachować własne zwyczaje, o ile nie godzą w innych. | Czy obie strony mają wpływ na reguły? Zbadaj, czym integracja różni się od jednostronnego upodobnienia. |
+
+**Ćwiczenie:** uzupełnij [kartę przyjęcia i integracji (CSV)](assets/02_09_karta_przyjecia_i_integracji.csv). Każdy z czterech przypadków przypisz do działania, które jest w nim najlepiej widoczne, po czym dopisz inne działanie, którego jeszcze potrzeba. Te kategorie mogą się nakładać. Nie uznawaj udziału w wydarzeniu za dowód poczucia przynależności ani braku udziału za odrzucenie wspólnoty.
+
+**Źródło:** Franciszek. *Fratelli tutti*. Encyklika o braterstwie i przyjaźni społecznej. 3 października 2020; 129–130, 133. [Tekst polski Stolicy Apostolskiej](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 6 XII 2026.
+
 ## 6. Materiały i bibliografia
 
 Dwanaście tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
