@@ -378,6 +378,21 @@ W [karcie przepływu klastrów (CSV)](media/1_7_karta_przeplywu_klastrow.csv) za
 
 W badaniu krzyżowym uczestnik otrzymuje interwencje w różnych okresach. Konstrukcja jest użyteczna przy względnie stabilnym stanie i odwracalnym efekcie. Efekt przeniesienia, zmiana stanu w czasie oraz kolejność interwencji mogą zaburzać interpretację. Nie należy projektować okresów odstawienia niezbędnego leczenia bez odpowiedniej oceny klinicznej i etycznej.
 
+### 1.7.37.1. Sekwencja, okres i ślad uczestnika
+
+W badaniu krzyżowym AB/BA losowanie dotyczy **kolejności** otrzymania dwóch interwencji. Okres to miejsce pomiaru w czasie, a nie nazwa interwencji. W raporcie poszukaj osobno liczby osób przydzielonych, obserwowanych i analizowanych w każdej sekwencji i każdym okresie. [Rozszerzenie CONSORT dla badań krzyżowych](https://doi.org/10.1136/bmj.l4378) opisuje tę przejrzystość jako wymóg raportowania. Dwie obserwacje tej samej osoby nie są dwiema niezależnymi osobami.
+
+| Karta | Fikcyjna notatka | Co można sprawdzić |
+| --- | --- | --- |
+| KO1 | W pierwszym okresie AB otrzymuje A, a BA otrzymuje B. | Okres pierwszy nie jest równoznaczny z A. Odczytaj okres i interwencję z sekwencji. |
+| KO2 | W raporcie 18 uczestników ma po dwie obserwacje. | Liczba obserwacji to 36, a liczba osób 18. Sprawdź sposób uwzględnienia par. |
+| KO3 | Przed drugim okresem brakuje zapisu części osób z BA. | Zapisz skąd ubyły dane i czy podano powód. Nie zakładaj kompletnej pary ani braku efektu. |
+| KO4 | Wyniki w drugim okresie zmieniają się w obu sekwencjach. | To nie wystarcza do rozpoznania wpływu wcześniejszej interwencji. Oddziel możliwą zmianę związaną z okresem od możliwego przeniesienia efektu. |
+
+W [karcie okresów i sekwencji (CSV)](media/1_7_karta_okresow_i_sekwencji.csv) wskaż, czy liczba dotyczy osób, par albo obserwacji. Dla KO3 napisz, czego należy szukać w diagramie przepływu. Ćwiczenie nie zaleca wyboru odstępu między interwencjami ani odstawiania leczenia; dotyczy wyłącznie czytania opisu badania.
+
+Źródło: Dwan K, Li T, Altman DG, Elbourne D. CONSORT 2010 statement: extension to randomised crossover trials. BMJ. 2019;366:l4378. [doi:10.1136/bmj.l4378](https://doi.org/10.1136/bmj.l4378). Odczyt 6 XII 2026; EN, zalecenia raportowania, nie wskazania do leczenia.
+
 ## 1.7.38. Metaanaliza sieciowa
 
 Metaanaliza sieciowa łączy porównania bezpośrednie i pośrednie. Jej wiarygodność zależy m.in. od przechodniości: populacje i modyfikatory efektu muszą być dostatecznie porównywalne. Ranking interwencji nie zastępuje oceny pewności dowodów, wielkości efektu i szkód.

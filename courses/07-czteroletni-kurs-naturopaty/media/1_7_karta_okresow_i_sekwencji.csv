@@ -1,0 +1,5 @@
+id,sekwencja_lub_okres,opis,granica
+KO1,AB i BA w okresie 1,Dwie różne interwencje,Okres nie oznacza interwencji
+KO2,Oba okresy,18 osób i 36 obserwacji,Obserwacje nie są niezależnymi osobami
+KO3,BA przed okresem 2,Niepełny przepływ,Brak danych o niektórych parach
+KO4,Obie sekwencje w okresie 2,Zmiana wyników,Sam opis nie ustala przyczyny
