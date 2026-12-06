@@ -233,6 +233,21 @@ Każdy z dwóch obserwatorów ocenia niezależnie sześć elementów jako „wyk
 
 Karta porządkuje minimalny zapis z ćwiczenia. Treść karty jest także dostępna w formacie tekstowym w podrozdziale 6.3.
 
+#### 6.4.1. Zgodność ocen przed rozmową a decyzja po omówieniu
+
+**Cel ćwiczenia:** oddzielić to, czy dwoje obserwatorów niezależnie oceniło to samo kryterium jednakowo, od tego, czy po rozmowie przyjęli wspólną interpretację. Trzecia informacja to możliwość oceny: kto faktycznie miał dostęp do wskazanego fragmentu stacji? Oba pierwotne zapisy pozostają obok ewentualnego wspólnego komentarza.
+
+| Karta | Pierwotne oceny kryterium „przypisano źródło” | Po rozmowie | Co zapisać |
+| --- | --- | --- | --- |
+| ZO1 | A: „wykazano”; B: „wykazano”. Oboje słyszeli cały fragment. | Bez zmiany. | Niezależna zgodność w tym wierszu, nie dowód trafności całej stacji. |
+| ZO2 | A: „wykazano”; B: „nie wykazano”. Oboje słyszeli ten sam fragment. | Przyjęto „wykazano” po doprecyzowaniu kryterium. | Rozbieżność pierwotna i osobny zapis decyzji; nie zastępuj B nową oceną w pierwotnym zestawieniu. |
+| ZO3 | A: „wykazano”; B: „brak oceny”, bo nie słyszał fragmentu. | Wskazano ograniczenie materiału. | Nie było dwóch ocen tego samego fragmentu. Nie licz braku jako rozbieżności merytorycznej. |
+| ZO4 | A i B: „nie można ocenić w tym wariancie”, bo scenariusz nie zawierał wypowiedzi o źródle. | Kryterium oznaczono jako niemierzalne w wariancie. | Zgodność co do możliwości oceny, nie dowód, że czynność wykonano lub jej zaniechano. |
+
+[Karta CSV do ćwiczenia](./materialy/16_3_karta_zgodnosci_obserwatorow.csv). W tym zestawie tylko ZO1 i ZO2 mają dwie niezależne, merytoryczne oceny tej samej czynności: zgodność to **1 z 2 ocenialnych par**. Pozostałe dwa przypadki pokazano osobno, z powodem wyłączenia. To rachunek ćwiczeniowy, nie miara jakości całego kursu. Jeśli trzeba zademonstrować brakujący fragment ponownie, zapisz odrębną próbę, zamiast uzupełniać wstecz brakujący wiersz.
+
+**Źródło metodyczne:** Kottner J, Audigé L, Brorson S, et al. Guidelines for Reporting Reliability and Agreement Studies (GRRAS) were proposed. J Clin Epidemiol. 2011;64(1):96–106. doi:[10.1016/j.jclinepi.2010.03.002](https://doi.org/10.1016/j.jclinepi.2010.03.002). Punkt 8 dotyczy opisu warunków oceny; powyższa karta jest adaptacją dydaktyczną, nie zwalidowaną skalą i nie służy ocenie pacjentów.
+
 ## 7. Sprawdzenie umiejętności: pytania i klucz
 
 Odpowiedz bez zaglądania do klucza. Oceniane są decyzja, bezpieczna kolejność działania i jednozdaniowy zapis. Jeżeli odpowiedź ma zależeć od warunków, nazwij dokładnie tę informację, której brakuje.

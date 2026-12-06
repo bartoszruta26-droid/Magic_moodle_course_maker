@@ -1,0 +1,5 @@
+id,ocena_A,ocena_B,powod_ocenialnosci,wynik_po_omowieniu,wlacz_do_pierwotnej_zgodnosci,zgodnosc_merytoryczna
+ZO1,wykazano,wykazano,obaj słyszeli ten sam fragment,bez zmiany,tak,tak
+ZO2,wykazano,nie wykazano,obaj słyszeli ten sam fragment,uzgodniono wykazano,tak,nie
+ZO3,wykazano,brak oceny,B nie słyszał fragmentu,zapisano ograniczenie dostępu,nie,
+ZO4,nie można ocenić,nie można ocenić,wariant nie zawierał wypowiedzi o źródle,kryterium niemierzalne w wariancie,nie,
