@@ -687,3 +687,30 @@ def test_outline_does_not_promote_example_number_written_as_image_alt(tmp_path):
     )
     modules = parse_outline(source)
     assert [topic.number for topic in modules[0].topics] == ["1.1"]
+
+
+def test_image_heading_label_survives_local_json_with_stable_hidden_book_identity(tmp_path):
+    import json
+    from magic_moodle.course_export import to_course_json
+
+    source = _source_tree(tmp_path)
+    lesson_file = source.parent / "1_1_anatomia.md"
+    body = "\r\nTreść.\r\n"
+    headings = ("## Schemat A", "## ![Schemat A](https://example.test/diagram.png)")
+    snapshots = []
+    for index, heading in enumerate(headings):
+        lesson = "Wprowadzenie.\r\n\r\n" + heading + body
+        lesson_file.write_bytes(lesson.encode("utf-8"))
+        out = tmp_path / f"export-{index}"
+        import_markdown_course(source, out, title="Demo", short_name="DEMO")
+        manifest = json.loads(to_course_json(load_course(out)))
+        section, = manifest["sections"]
+        book, = section["activities"]
+        chapters = book["resource"]["chapters"]
+        assert [x["title"] for x in chapters] == ["1.1. Anatomia", "Schemat A"]
+        assert "".join(book["content"][x["content_file"]] for x in chapters) == lesson
+        assert manifest["course"]["metadata"]["course"]["visible"] == 0
+        assert section["visible"] == book["config"]["visible"] == 0
+        assert not manifest["compatibility"]["moodle_importable"]
+        snapshots.append((section["id"], book["ref"], chapters))
+    assert snapshots[0] == snapshots[1]
