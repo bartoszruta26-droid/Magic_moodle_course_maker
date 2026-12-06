@@ -64,3 +64,39 @@ jobs:
             build/performance/native-scan-rss.json
           if-no-files-found: error
           retention-days: 30
+  portable-arm64:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]"
+      - name: Build and test ARM64 NEON and portable FFI
+        run: |
+          test "$(uname -m)" = aarch64
+          cmake -S native/cpp -B build/native-arm -DMM_ENABLE_ASM=OFF -DCMAKE_BUILD_TYPE=Release
+          cmake --build build/native-arm --parallel 2
+          ctest --test-dir build/native-arm --output-on-failure
+      - name: ARM64 sanitizers
+        run: |
+          cmake -S native/cpp -B build/native-arm-sanitized -DMM_ENABLE_ASM=OFF -DMM_ENABLE_SANITIZERS=ON -DCMAKE_BUILD_TYPE=Debug
+          cmake --build build/native-arm-sanitized --parallel 2
+          ASAN_OPTIONS=detect_leaks=1 UBSAN_OPTIONS=halt_on_error=1 ctest --test-dir build/native-arm-sanitized --output-on-failure
+      - name: ARM64 differential FFI checks
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from magic_moodle.native_cpp_ffi import CppFFIScan
+          from magic_moodle.native_scan_experiment import compare, native_scan
+          lib = Path("build/native-arm/libmm_scan_ffi.so")
+          binary = Path("build/native-arm/mm-scan-cpp")
+          assert compare({"cpp_ffi": CppFFIScan(lib), "cpp_cli": lambda d: native_scan(binary, d)}) >= 100
+          try:
+              CppFFIScan(lib, asm=True)
+          except ValueError as exc:
+              assert str(exc) == "ASM unavailable."
+          else:
+              raise AssertionError("Unexpected x86 ASM availability on ARM64")
+          PY
