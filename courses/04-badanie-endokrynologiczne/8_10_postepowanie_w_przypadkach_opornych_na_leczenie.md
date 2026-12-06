@@ -46,9 +46,24 @@ W [uwagach technicznych do zalecenia 3 Endocrine Society](https://www.endocrine.
 
 **Ćwiczenie:** uzupełnij [kartę przekazania wyniku ARR (CSV)](materialy/8_10_karta_przekazania_wyniku_arr.csv) albo napisz cztery zdania według wzoru „źródło / potwierdzone dane / brak / pytanie do oceniającego”. Nie nadpisuj rozbieżnych wpisów. W przykładzie AR4 właściwym pytaniem jest „jaka lista odpowiadała dacie pobrania?”, a nie „który lek należy odstawić?”. To ćwiczenie z dokumentacji, nie interpretacja indywidualnego wyniku.
 
+### 3.2. Dwa oznaczenia TSH: najpierw ustal przebieg leczenia
+
+U osoby leczonej z powodu pierwotnej niedoczynności tarczycy różne wyniki TSH nie dowodzą same przez się, że lewotyroksyna przestała działać. W [wytycznych European Thyroid Association z 2025 r.](https://pmc.ncbi.nlm.nih.gov/articles/PMC12323320/) [3] omówiono m.in. zmianę preparatu, sposób przyjmowania oraz substancje wpływające na wchłanianie. Rozdziel **plan przepisany**, **zgłaszany przebieg** i **pomiar**. Jeśli formularz nie obejmuje daty zmiany preparatu albo daty rozpoczęcia suplementu, zaznacz brak. Odnotowana kolejność zdarzeń pozwala zadać pytanie, lecz nie potwierdza ich związku przyczynowego.
+
+| Fikcyjna sytuacja | Co warto przekazać | Czego nie rozstrzygać |
+| --- | --- | --- |
+| Po pierwszym TSH wydano inny preparat tej samej substancji; data faktycznej zamiany nieznana. | Oddziel datę wydania od zgłaszanego rozpoczęcia i od dat pobrań. | Nie przypisuj zmiany TSH preparatowi bez zgodnej chronologii. |
+| W ankiecie pojawił się preparat żelaza, bez informacji, od kiedy i jak go stosowano. | Zachowaj źródło wzmianki i poproś o uzupełnienie czasu stosowania. | Nie wpisuj interakcji jako potwierdzonej i nie zmieniaj dawkowania. |
+| W opisie drugiego badania nie ma daty pobrania, jest tylko data zatwierdzenia wyniku. | Oznacz datę zatwierdzenia i osobno brak daty próbki. | Nie obliczaj z takiej kartki odstępu od zmiany planu. |
+| Oba raporty są czytelne i datowane; relacja o przebiegu leczenia między nimi pozostaje niepełna. | Przekaż kompletne raporty z osobnym polem „przebieg nieustalony”. | Nie utożsamiaj obserwowanej różnicy z określoną przyczyną. |
+
+**Ćwiczenie:** w [karcie kontekstu TSH (CSV)](materialy/8_10_karta_kontekstu_tsh_lt4.csv) zasłoń odpowiedzi i odtwórz oś czasu. Następnie zapisz jedno otwarte, neutralne pytanie do osoby prowadzącej ocenę. W LT1 właściwe pytanie dotyczy daty rozpoczęcia stosowania innego preparatu, nie wyboru jego dawki. Nie wyznaczamy tu celu TSH, odstępów kontroli ani schematu przyjmowania. Materiał nie dotyczy m.in. ciąży ani interpretacji TSH w niedoczynności ośrodkowej.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
 2. Endocrine Society. [Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2). 14 VII 2025. Wydanie EN, odczyt 6 XII 2026. Przywołano wyłącznie jako źródło przykładu możliwej przyczyny; ćwiczenie nie ustala wskazań do badań hormonalnych.
+
+3. Centanni M, Duntas L, Feldt-Rasmussen U, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. [Pełna publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC12323320/). Części o zmianie preparatu, jedzeniu i interakcjach, EN; odczyt 6 XII 2026.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.

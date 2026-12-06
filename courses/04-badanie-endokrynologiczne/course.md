@@ -1113,7 +1113,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 
 ### 8.10. Postępowanie w przypadkach opornych na leczenie
 
-[Otwórz szkic 8.10](8_10_postepowanie_w_przypadkach_opornych_na_leczenie.md) · [Karta pozornej oporności (CSV)](materialy/8_10_karta_pozornej_opornosci.csv) · [3 pytania GIFT dla prowadzącego](question-bank/8_10.gift) · [Karta przekazania wyniku ARR (CSV)](materialy/8_10_karta_przekazania_wyniku_arr.csv)
+[Otwórz szkic 8.10](8_10_postepowanie_w_przypadkach_opornych_na_leczenie.md) · [Karta pozornej oporności (CSV)](materialy/8_10_karta_pozornej_opornosci.csv) · [3 pytania GIFT dla prowadzącego](question-bank/8_10.gift) · [Karta przekazania wyniku ARR (CSV)](materialy/8_10_karta_przekazania_wyniku_arr.csv) · [Karta kontekstu TSH (CSV)](materialy/8_10_karta_kontekstu_tsh_lt4.csv)
 
 - Weryfikacja rozpoznania i przestrzegania zaleceń
 - Ocena interakcji i przyczyn pozornego braku skuteczności

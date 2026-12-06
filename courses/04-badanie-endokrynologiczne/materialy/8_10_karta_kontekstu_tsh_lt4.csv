@@ -1,0 +1,5 @@
+id,obserwacja,zachowaj,granica
+LT1,Inny preparat wydany pomiędzy zapisami,Daty wydania i pobrań oraz relację o zamianie,Nie przypisuj przyczyny bez chronologii
+LT2,Nowa wzmianka o żelazie bez daty,Zapisz źródło i brak informacji o stosowaniu,Interakcja niepotwierdzona
+LT3,Brak daty próbki w drugim raporcie,Rozdziel pobranie i zatwierdzenie,Nie obliczaj odstępu
+LT4,Dwa pełne wyniki i niepełny przebieg leczenia,Zachowaj oba wyniki oraz opis braku,Zmiana nie ustala przyczyny
