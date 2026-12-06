@@ -1,0 +1,5 @@
+id,miara_przedmiotowa,pytanie_o_osobe,ograniczenie
+OW1,Liczba wydanych paczek,Kto wyjaśniał formularze?,Licznik nie obejmuje całego wkładu
+OW2,Czas pracy biurka,Kto teraz wpisuje dane?,Skrócenie jednej czynności może przenieść pracę
+OW3,Liczba zamkniętych spraw,Kto wdraża nowych członków?,Jednakowy licznik nie dowodzi jednakowej pracy
+OW4,Wynik miesięczny,Czy dyżury mogły się odbyć?,Liczba sama nie dowodzi braku zaangażowania

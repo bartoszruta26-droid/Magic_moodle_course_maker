@@ -183,6 +183,19 @@ W [*Fratelli tutti*, nr 221](https://www.vatican.va/content/francesco/pl/encycli
 
 W [karcie dialogu i porozumienia (CSV)](assets/02_09_karta_dialogu_i_porozumienia.csv) zapisz: **uzgodnione działanie**, **otwarte zastrzeżenie** i **sposób sprawdzenia skutków**. Następnie zaproponuj krótkie zdanie do protokołu, które nie przypisuje nikomu zgody bez potwierdzenia. Przypadki są autorskie i fikcyjne. Encyklika wskazuje zasadę rozmowy, a nie gotowy regulamin zebrania.
 
+### 5.10. Miara wydajności nie jest miarą godności osoby
+
+W [*Laborem exercens*, nr 6](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html), Jan Paweł II odróżnia pracę rozpatrywaną od strony czynności, narzędzi i rezultatów od pracy rozpatrywanej od strony osoby, która ją wykonuje. To drugie ujęcie stanowi podstawę spojrzenia na wartość pracy. W warsztacie nie odrzucamy wskaźników: sprawdzamy, czy wskaźnik rzeczywiście odpowiada na postawione pytanie i czy nie staje się jedyną miarą wkładu człowieka.
+
+| Karta | Fikcyjna sytuacja | Dwa pytania do rozdzielenia |
+| --- | --- | --- |
+| OW1 | Dyżur wydaje mniej paczek, ponieważ część czasu poświęca na wyjaśnianie niezrozumiałych formularzy. | Ile paczek wydano? Jaką pracę wykonały osoby, której licznik paczek nie obejmuje? |
+| OW2 | Nowy formularz skraca pracę przy biurku, ale przenosi wpisywanie danych na wolontariuszy. | Gdzie zaoszczędzono czas? Kto teraz wykonuje tę czynność i jakie ma warunki? |
+| OW3 | Dwie osoby zamykają tyle samo spraw, lecz jedna pomaga wdrożyć nowych członków zespołu. | Co jest równe w raportach? Czy drugi rodzaj wkładu został osobno odnotowany? |
+| OW4 | Zespół uznaje niski miesięczny wynik za dowód braku zaangażowania, choć część dyżurów odwołano. | Co mierzy liczba? Jakie dane o warunkach są potrzebne, zanim oceni się czyjś wkład? |
+
+W [karcie osoby i wyniku (CSV)](assets/02_09_karta_osoby_i_wyniku.csv) zapisz wskaźnik i jedną informację, której on nie obejmuje. Dla OW2 opisz zmianę z punktu widzenia obu grup. Dla OW4 napisz jedno zdanie, które rozdziela obserwację od oceny osoby. Zasada pochodzi z encykliki; przypadki i propozycje zapisu są autorską pracą dydaktyczną, nie normami wynagradzania ani kodeksem pracy.
+
 ## 6. Materiały i bibliografia
 
 Dziewięć tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
