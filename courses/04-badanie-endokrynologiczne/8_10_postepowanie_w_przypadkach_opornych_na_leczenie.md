@@ -233,6 +233,19 @@ W zestawieniu laboratoryjnym odczytaj osobno TSH i fT4, ich jednostki, zakresy o
 
 W [karcie pary TSH i fT4 (CSV)](materialy/8_10_karta_pary_tsh_ft4.csv) rozdziel wynik, datę, warunki oznaczenia i status uzgodnienia z osobą prowadzącą. Nie dopisuj decyzji terapeutycznej ani nie dobieraj progów z tego ćwiczenia.
 
+### 3.16. GH: pojedyncze oznaczenie nie opisuje przebiegu próby
+
+W dokumentacji rozdziel wynik pojedynczego oznaczenia hormonu wzrostu (GH) od wyników z kolejnych punktów próby dynamicznej. [Konsensus dotyczący akromegalii](https://doi.org/10.1007/s11102-023-01360-1) [18] omawia te dane w odrębnych kontekstach oraz wskazuje ograniczenia ich interpretacji. Przepisując wynik, zachowaj dokładną nazwę oznaczenia, jednostkę, moment pobrania i opis laboratorium. Jeżeli raport podaje najniższą wartość z serii, zachowaj tę etykietę; nie utożsamiaj jej z każdym pojedynczym pomiarem.
+
+| Karta | Fikcyjna dokumentacja | Co można przekazać |
+| --- | --- | --- |
+| GD1 | Raport zawiera pojedynczy wynik GH, bez informacji o próbie. | Zapisz pojedyncze oznaczenie. Nie dopisuj przebiegu ani „nadiru”. |
+| GD2 | Raport oznacza próbkę jako kontrolną w próbie, ale nie podaje momentu względem jej początku. | Zapisz podaną etykietę i brak dokładnego czasu. |
+| GD3 | Podsumowanie wskazuje najniższy wynik z oznaczonych próbek, lecz jedna zaplanowana próbka jest niedostępna. | Przekaż minimum w dostępnej części i wymień lukę. Nie domniemuj pełnej obserwacji. |
+| GD4 | W jednej notatce porównano wcześniejszy pojedynczy wynik z minimum z próby dynamicznej. | Oddziel oba źródła. Nie uznawaj różnicy liczb za prosty dowód zmiany stanu. |
+
+W [karcie GH i próby dynamicznej (CSV)](materialy/8_10_karta_gh_i_proby_dynamicznej.csv) wskaż, co pochodzi z oznaczenia, co z podsumowania i czego nie można potwierdzić. Ćwiczenie nie określa protokołu, progów, rozpoznania ani dalszego leczenia.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -267,5 +280,7 @@ W [karcie pary TSH i fT4 (CSV)](materialy/8_10_karta_pary_tsh_ft4.csv) rozdziel 
 16. Bhasin S, Brito JP, Cunningham GR, et al. Testosterone Therapy in Men With Hypogonadism: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2018;103(5):1715–1744. [doi:10.1210/jc.2018-00229](https://doi.org/10.1210/jc.2018-00229). Zakres: kontekst warunków i sposobu oznaczania u dorosłych mężczyzn, EN; odczyt 6 XII 2026.
 
 17. Persani L, Brabant G, Dattani M, et al. 2018 European Thyroid Association (ETA) Guidelines on the Diagnosis and Management of Central Hypothyroidism. Eur Thyroid J. 2018;7(5):225–237. [doi:10.1159/000491388](https://doi.org/10.1159/000491388). Stanowisko europejskie EN, sekcja diagnostyczna; odczyt 6 XII 2026.
+
+18. Giustina A, Biermasz N, Casanueva FF, et al. Consensus on criteria for acromegaly diagnosis and remission. Pituitary. 2024;27:7–22. [doi:10.1007/s11102-023-01360-1](https://doi.org/10.1007/s11102-023-01360-1). Konsensus międzynarodowy, EN; zakres: kontekst oznaczeń biochemicznych, odczyt 6 XII 2026.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.
