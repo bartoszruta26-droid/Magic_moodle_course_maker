@@ -173,7 +173,7 @@ U pacjenta z typowym złamaniem niskoenergetycznym, zwłaszcza złamaniem biodra
 
 ### 5.1. Zakres anatomiczny
 
-Standardowy pomiar centralny obejmuje projekcję przednio-tylną (PA) kręgosłupa lędźwiowego, zwykle od L1 do L4. W analizie należy wykorzystać wszystkie prawidłowo ocenialne kręgi. Kręg można wyłączyć z analizy, jeżeli występuje wyraźna zmiana strukturalna lub artefakt, który uniemożliwia wiarygodną ocenę, albo gdy różnica T-score między danym kręgiem a sąsiednim przekracza 1,0 i istnieje uzasadnienie anatomiczne do wyłączenia.
+Standardowy pomiar centralny obejmuje projekcję tylno-przednią (PA) kręgosłupa lędźwiowego, zwykle od L1 do L4. W analizie należy wykorzystać wszystkie prawidłowo ocenialne kręgi. Kręg można wyłączyć z analizy, jeżeli występuje wyraźna zmiana strukturalna lub artefakt, który uniemożliwia wiarygodną ocenę, albo gdy różnica T-score między danym kręgiem a sąsiednim przekracza 1,0 i istnieje uzasadnienie anatomiczne do wyłączenia.
 
 Jeśli nie można użyć czterech kręgów, można wykorzystać trzy, a gdy to niemożliwe – dwa. Jeżeli po wyłączeniach pozostaje tylko jeden prawidłowy kręg, klasyfikacji diagnostycznej nie należy opierać na tym pojedynczym kręgu; trzeba wykorzystać inne prawidłowe miejsce pomiaru.
 
@@ -202,6 +202,21 @@ Nie należy automatycznie akceptować analizy aparatu. Osoba wykonująca lub kon
 - granice ROI;
 - artefakty i zmiany ogniskowe;
 - zasadność wyłączenia kręgów.
+
+### 5.4. Ta sama liczba kręgów nie oznacza tego samego obszaru
+
+**Cel ćwiczenia:** rozpoznać, czy dwa raporty DXA kręgosłupa opisują te same trzony kręgów. Sama etykieta „kręgosłup lędźwiowy” nie wystarcza: zapisz użyty zestaw i przyczynę wyłączenia, jeśli ją podano. Różnicy między zestawami nie interpretuj jako zmiany BMD. Przy mniej niż czterech trzonach próg najmniejszej istotnej zmiany (LSC) musi odpowiadać precyzji dla danej kombinacji. Stanowisko ISCD nie zaleca używania jednego trzonu ani do klasyfikacji, ani do monitorowania [1].
+
+| Karta | Fikcyjna para wyników | Co zapisać przed interpretacją trendu |
+| --- | --- | --- |
+| ZK1 | Na obu raportach ujęto L1–L4; opis jakości i warunków jest zgodny. | Ten sam zestaw jest potwierdzony. Upewnij się, że pracownia potwierdziła porównywalność urządzeń i właściwą LSC. |
+| ZK2 | Pierwszy zapis: L1–L3. Drugi: L2–L4. W obu ujęto po trzy trzony. | Zestawy są różne. Nie odejmuj gotowych wartości jako zmiany tej samej okolicy; zapytaj pracownię, czy porównywalna ponowna analiza jest możliwa. |
+| ZK3 | W obu raportach L1, L3 i L4; L2 wyłączono z udokumentowanego powodu. Podano tylko LSC dla L1–L4. | Zgodność zestawu nie zastępuje odpowiedniej LSC. Nie przenoś wartości dla czterech trzonów na tę kombinację. |
+| ZK4 | Po weryfikacji pozostał tylko L3. | Nie opieraj monitorowania ani klasyfikacji na pojedynczym trzonie. Odnotuj ograniczenie i pozostaw ocenę innego ważnego miejsca uprawnionemu zespołowi. |
+
+[Karta CSV](materialy/5_8_karta_zestawu_kregow_dxa.csv). Rozdziel brak zgodnego zestawu (ZK2) od zgodnego zestawu bez właściwej LSC (ZK3). To analiza fikcyjnych zapisów u dorosłych, nie polecenie wykonania dodatkowego zdjęcia, samodzielnej edycji badania ani zalecenie leczenia.
+
+**Odniesienie:** International Society for Clinical Densitometry. [Official Adult Positions, 2023](https://iscd.org/official-positions-2023/), sekcje *Spine Region of Interest* oraz *DXA Reporting: Reporting Less Than Four Vertebrae*; odczyt 6 XII 2026.
 
 ---
 

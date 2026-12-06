@@ -1,0 +1,5 @@
+id,zestaw_wczesniej,zestaw_pozniej,lsc_w_raporcie,wniosek_dydaktyczny
+ZK1,L1-L4,L1-L4,dla L1-L4,potwierdź zgodność warunków i właściwy próg
+ZK2,L1-L3,L2-L4,brak wspólnej LSC dla tej pary,nie raportuj różnicy jako zmiany tego samego obszaru
+ZK3,L1 L3 L4,L1 L3 L4,tylko dla L1-L4,nie przenoś progu dla czterech trzonów
+ZK4,L3,L3,nie dotyczy,pojedynczy trzon nie jest podstawą klasyfikacji ani monitorowania
