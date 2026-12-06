@@ -307,7 +307,7 @@ Skrócona wersja tekstowa jest użyteczna tylko wtedy, gdy nadal pozwala obserwo
 **Próba w parze bez logowania do systemu:** jedna osoba czyta obie wersje jako uczestnik, druga sprawdza zapis czasu udostępnienia, widoczność klucza i rodzaj zachowania możliwego do oceny. W [karcie wersji awaryjnej](materialy/16_13_karta_wersji_awaryjnej.csv) lub na papierze zanotuj wersje, treść i moment udostępniania, czytelność w kolejności tekstu oraz decyzję z powodem. Gdy karta podstawowa nie dotarła, nie dopisuj uczestnikowi brakującej odpowiedzi. Jeżeli nie da się potwierdzić równoważności, wynik tego elementu pozostaje nieporównywalny albo nieoceniony do czasu bezpiecznej, uzgodnionej próby. Zadanie nie ma danych pacjentów i nie zmienia zasad oceniania.
 
 
-**Samokontrola:** [bank GIFT 16.13](question-bank/16_13.gift) zawiera m.in. pytania o moment wydania karty i o różnicę między opisem a demonstracją. Plik jest roboczym materiałem dla prowadzącego, nie quizem uczestnika.
+**Samokontrola:** porównaj moment wydania karty z momentem obserwacji. Wyjaśnij różnicę między opisem a demonstracją. Źródłowy bank GIFT z kluczem pozostaje materiałem roboczym dla prowadzącego; nie dołączamy go do treści uczestnika.
 
 ### 16.13.11.2. Przerwana stacja: odróżnij brak obserwacji od zaobserwowanego błędu
 
@@ -337,6 +337,19 @@ W ocenie warsztatowej nie wystarcza pole „pomoc: tak/nie”. Tak samo wypowied
 
 **Warunek pilotażu:** sprawdź kartę na nowych fikcyjnych próbkach i wersjach dostępnościowych przed użyciem wyniku w formalnej ocenie. Arkusz nie zawiera danych uczestników ani pacjentów i nie potwierdza kwalifikacji klinicznych.
 
+### 16.13.11.4. Sprawdź osobno widoczność wyniku, komentarza i klucza
+
+Pole „ocena jest widoczna” nie odpowiada na pytanie, czy uczestnik widzi swoją odpowiedź, komentarz albo odpowiedź wzorcową. Na autoryzowanej kopii szkoleniowej prowadzący może użyć krótkiej fikcyjnej próby do porównania widoku uczestnika i widoku prowadzącego, przed zadanym terminem i po nim. Najpierw zapisuje oczekiwany widok, potem to, co faktycznie wyświetlono. Nie ustala wyniku testu na podstawie własnego ekranu administratora ani lokalnej konwersji GIFT.
+
+| Karta | Fikcyjna obserwacja | Jak zapisać wynik próby |
+| --- | --- | --- |
+| WK1 | Prowadzący widzi komentarz i klucz, uczestnik widzi tylko liczbę punktów. | Dwa osobne widoki; nie wnioskuj o widoczności klucza na podstawie ekranu prowadzącego. |
+| WK2 | Uczestnik widzi tekst komentarza, ale nie odpowiedź wzorcową. | Zapisz te dwa elementy osobno. Sprawdź, czy treść komentarza odpowiada polityce ogłaszania informacji. |
+| WK3 | Po zmianie etapu widać inny zestaw pól. Sprawdzono tylko widok po zakończeniu. | Nie opisuj wcześniejszego widoku jako zaliczonego; wynik dotyczy jednej chwili i roli. |
+| WK4 | Bank GIFT poprawnie przekształca się w XML. Nie otwarto próby szkoleniowej jako uczestnik. | Walidacja pliku: potwierdzona. Widoczność w Moodle: niesprawdzona. |
+
+W [karcie widoczności (CSV)](materialy/16_13_karta_widocznosci_informacji.csv) zaznacz rolę, etap, zaobserwowany element i brakujący dowód. Potrzeba testowej instancji, fikcyjnych danych i zatwierdzonego sposobu testowania ról; rzeczywistej edycji ani konta kursanta nie używa się do prób. Ćwiczenie nie zmienia klucza, progów ani zasad publikacji wyników. [MoodleDocs: opcje przeglądu próby](https://docs.moodle.org/503/en/mod/quiz/mod#Review_options) [13] rozdziela typ treści widocznej po próbie od czasu i roli; dokumentacja dotyczy Moodle 5.3, a zachowanie w instancji kursu nadal wymaga testu.
+
 ## 16.13.12. Materiały audiowizualne i źródła internetowe
 
 Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpowiedź metadanych potwierdziły tytuły i kanał, nie odtwarzanie ani napisy. Filmy są przykładami komunikacji z USA; nie stanowią protokołów leczenia ani źródeł zakresu zawodowego w Polsce. Dostępność i prawo do dalszego wykorzystania sprawdzamy przed powieleniem; tu tylko linkujemy. Polski opis zadania wraz z tekstem wydawcy lub alternatywą kursu pozwala zrealizować ćwiczenie bez odtwarzania.
@@ -365,5 +378,7 @@ Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpow
 11. World Wide Web Consortium, Web Accessibility Initiative. [Understanding Success Criterion 1.3.2: Meaningful Sequence](https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html). WCAG 2.2, objaśnienie informacyjne, EN; odczyt 5 gru 2026. Przywołano zachowanie kolejności mającej wpływ na znaczenie, bez deklaracji zgodności.
 
 12. Yeates P, Moult A, Cope N, McCray G, Fuller R, McKinley R. Determining influence, interaction and causality of contrast and sequence effects in objective structured clinical exams. Med Educ. 2022. [doi:10.1111/medu.14713](https://doi.org/10.1111/medu.14713).
+
+13. MoodleDocs. [Quiz settings: Review options](https://docs.moodle.org/503/en/mod/quiz/mod#Review_options) [Internet]. Dokumentacja Moodle 5.3, EN; odczyt 6 XII 2026. Przywołano rozdzielenie roli, wyświetlanego elementu i etapu; nie przeprowadzono kontroli instancji.
 
 **Stan materiału:** wersja robocza do niezależnego przeglądu i próby Moodle. Do sprawdzenia pozostają m.in. porównywalność kart w praktyce, zakres osoby oceniającej, napisy i odtwarzanie filmów, rzeczywiste odseparowanie klucza od stacji uczestnika i użyteczność arkusza testowego. Wszystkie dane w przykładach są syntetyczne. Sprawdzenie techniczne plików nie jest walidacją progu, poświadczeniem kompetencji ani zatwierdzeniem do formalnego egzaminu.

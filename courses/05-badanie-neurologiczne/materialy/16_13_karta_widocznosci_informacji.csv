@@ -1,0 +1,5 @@
+id,rola,etap,potwierdzone,niepotwierdzone
+WK1,Prowadzący i uczestnik,Po próbie,Uczestnik widzi punkty,Widoczność klucza w innych chwilach
+WK2,Uczestnik,Po próbie,Widoczny komentarz,Odpowiedź wzorcowa niepokazana w tej próbie
+WK3,Uczestnik,Po zakończeniu,Widok po zakończeniu,Wcześniejszy widok niesprawdzony
+WK4,Bez testu roli,Konwersja lokalna,Poprawna konwersja GIFT,Brak danych o widoczności w Moodle
