@@ -1,0 +1,5 @@
+id,obserwacja,zapis,granica
+RI1,Szkolenie A i logo partnera,Potwierdzono ofertę zajęć,Nie potwierdzono certyfikującego
+RI2,B wskazuje C do walidacji,Oddziel ocenę C od certyfikowania B,Nie potwierdzono wydania dokumentu
+RI3,B figuruje przy X a oferta dotyczy Y,Porównaj identyfikatory kwalifikacji,Nie przenoś upoważnienia między wpisami
+RI4,Jest potwierdzenie zajęć i wynik oceny,Nazwij oba dokumenty osobno,Wydanie certyfikatu niepotwierdzone

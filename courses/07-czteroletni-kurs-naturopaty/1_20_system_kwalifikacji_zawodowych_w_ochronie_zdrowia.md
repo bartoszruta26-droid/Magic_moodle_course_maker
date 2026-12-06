@@ -155,6 +155,19 @@ Wyszukiwarki pokazują różne etapy. [Bieżąca lista wniosków IBE PIB](https:
 
 W [karcie statusu ZRK (CSV)](media/1_20_karta_statusu_zrk.csv) albo na kartce zapisz: „identyfikator / źródło i data / status / instytucja / termin / co nadal niepotwierdzone”. Dla SZ2 i SZ3 wskaż, dlaczego potrzebne jest odrębne potwierdzenie daty. Nie wpisuj danych prawdziwej osoby ani nie wykorzystuj arkusza jako porady prawnej.
 
+### 4.9. Kto szkoli, kto ocenia i kto wydaje dokument?
+
+W ofercie może pojawić się jedno logo, choć wymienione czynności wykonuje kilka podmiotów. Oddziel organizację zajęć, prowadzenie walidacji i wydanie certyfikatu dla konkretnej kwalifikacji. [Opis IBE PIB](https://kwalifikacje.gov.pl/dla-instytucji/instytucje-certyfikujace/) [15] wskazuje, że instytucja certyfikująca może upoważnić inny podmiot do prowadzenia walidacji, ale nadal odpowiada za jej rzetelność. Ten sam opis odróżnia uprawnienie do certyfikowania określonej kwalifikacji od samego wniosku. Zapisz role na podstawie karty kwalifikacji i informacji danej instytucji, a nie wspólnego logo lub adresu wydarzenia.
+
+| Fikcyjna sytuacja | Co zapisać | Czego nie zakładać |
+|---|---|---|
+| Ośrodek A reklamuje kurs, a w ofercie jest tylko znak „partner ZSK”. | A jest wskazany jako organizator zajęć; osobno sprawdź nazwę i identyfikator kwalifikacji oraz instytucję certyfikującą. | Logo nie potwierdza zakresu upoważnienia ani wydania certyfikatu. |
+| Instytucja B wskazuje C jako podmiot prowadzący walidację, a w opisie występuje ten sam identyfikator kwalifikacji. | Rozdziel rolę C przy ocenie od roli B w wydaniu certyfikatu; zachowaj źródło potwierdzenia. | Nie opisuj C jako wystawcy wyłącznie dlatego, że prowadzi ocenę. |
+| Wykaz wymienia B przy kwalifikacji X; oferta B dotyczy podobnie nazwanej kwalifikacji Y. | Porównaj identyfikatory i odrębne wpisy. | Upoważnienie dotyczące X nie potwierdza upoważnienia dotyczącego Y. |
+| Uczestnik ma potwierdzenie szkolenia i informację o wyniku oceny; nie ma odczytu certyfikatu. | Nazwij każdy dokument osobno, a wydanie certyfikatu pozostaw jako niepotwierdzone. | Nie wyciągaj wniosku o uprawnieniach zawodowych z samej wiadomości o wyniku. |
+
+**Ćwiczenie:** [karta ról instytucji (CSV)](media/1_20_karta_rol_instytucji.csv) zawiera cztery fikcyjne przypadki. Dla RI2 oddziel zdanie „C przeprowadził ocenę według opisu” od zdania „B jest wskazany jako instytucja certyfikująca”. W drugim zdaniu wskaż jeszcze, czy potwierdzasz rolę podmiotu, czy wydanie konkretnego dokumentu. Ćwiczenie nie rozstrzyga indywidualnych uprawnień, a wszystkie przykłady można opracować bez danych osobowych.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Animacja o Polskiej i Europejskiej Ramie Kwalifikacji](https://www.youtube.com/watch?v=2R-Og_A-KoU), osadzona na [polskojęzycznej stronie IBE PIB o PRK](https://kwalifikacje.gov.pl/indywidualny/wiedza/polska-rama-kwalifikacji/) [9]. Stan kontroli 5 XII 2026: potwierdzono nazwę i identyfikator filmu na stronie wydawcy; odtwarzacz wymagał JavaScriptu. Nie potwierdzono odsłuchu, języka ścieżki audio, napisów ani licencji ponownego użycia. Dostępny jest odnośnik, nie kopia nagrania. Materiał objaśnia ramy w polskim i europejskim kontekście edukacyjnym, nie nadaje uprawnień klinicznych.
@@ -179,3 +192,4 @@ W [karcie statusu ZRK (CSV)](media/1_20_karta_statusu_zrk.csv) albo na kartce za
 12. Instytut Badań Edukacyjnych. [Rekomendacje w zakresie funkcjonowania instytucji certyfikujących w ZSK](https://kwalifikacje.gov.pl/images/Publikacje/Rekomendacje_w_zakresie_funkcjonowania_IC_w_ZSK.pdf#page=109). Warszawa: IBE; fragment listy samooceny dotyczący dostępności i dostosowań, PL, odczyt 5 XII 2026. Materiał metodyczny, nie przepis ani rozstrzygnięcie sprawy.
 13. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Jak przygotować i przeprowadzić walidację. Wskazówki dla instytucji certyfikujących](https://kwalifikacje.gov.pl/publikacja/jak-przygotowac-i-przeprowadzic-walidacje-wskazowki-dla-instytucji-certyfikujacych-2024/). Wyd. 2024, rozdz. 6 [Analiza dowodów i deklaracji](https://kwalifikacje.gov.pl/wp-content/uploads/2025/10/Jak-przygotowac-i-przeprowadzic-walidacje-2024-v1.pdf#page=82). Materiał metodyczny PL; odczyt 5 XII 2026.
 14. Instytut Badań Edukacyjnych. [Zintegrowany Rejestr Kwalifikacji w praktyce](https://kwalifikacje.gov.pl/images/Publikacje/ZRK-w-praktyce.pdf#page=11). Przewodnik PL; część „Co oznaczają poszczególne statusy kwalifikacji w ZSK?”, odczyt 6 XII 2026. Starszy materiał metodyczny, nie źródło aktualnego statusu pojedynczej kwalifikacji.
+15. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Instytucje certyfikujące (IC)](https://kwalifikacje.gov.pl/dla-instytucji/instytucje-certyfikujace/). Części „Co robi IC?” oraz „Ile instytucji minister może upoważnić do nadawania danej kwalifikacji?”. Portal ZSK, PL; odczyt 6 XII 2026.
