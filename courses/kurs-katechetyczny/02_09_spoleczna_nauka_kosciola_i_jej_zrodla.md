@@ -222,9 +222,22 @@ W [*Dignitatis humanae*, nr 2 i 10](https://www.vatican.va/archive/hist_councils
 
 Na [karcie wolności religijnej (CSV)](assets/02_09_karta_wolnosci_religijnej.csv) wskaż, co jest zaproszeniem, co dobrowolnym udziałem, a co presją mimo słów o dobrowolności. Dla WR2 napisz komunikat, który nie ukrywa religijnego charakteru spotkania i nie domniemywa zgody. Dla WR3 oddziel sprawdzaną wiedzę od osobistego aktu wiary. Karty są fikcyjną wykładnią dydaktyczną; nie zastępują nauczania soborowego.
 
+### 5.13. Solidarność: osobisty gest i trwała zmiana zasad
+
+W [*Kompendium nauki społecznej Kościoła*, nr 193](https://press.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_pl.html) solidarność opisano z dwóch stron: jako cnotę człowieka i jako zasadę społeczną, zgodnie z którą należy kształtować instytucje. [*Sollicitudo rei socialis*, nr 38](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_30121987_sollicitudo-rei-socialis.html) wiąże ją z trwałym zaangażowaniem na rzecz dobra wspólnego. W zadaniu nie przeciwstawiamy troskliwej osoby dobrym zasadom. Sprawdzamy, czy po jej odejściu poprawiona praktyka jest nadal możliwa i kto może zgłosić, że przestała działać.
+
+| Karta | Fikcyjna sytuacja | Cnota i zasada społeczna |
+| --- | --- | --- |
+| SL1 | Wolontariusz za każdym razem pomaga przebrnąć przez nieczytelny formularz. | Pomoc ma wartość. Zespół może też uprościć formularz i wyznaczyć osobę odpowiedzialną za jego aktualność. |
+| SL2 | Zespół uzgodnił tylko wypłatę zwrotu kosztów po osobistej prośbie do koordynatora; zainteresowani nie wiedzą, że taka możliwość istnieje. | Nie zastępuj jawnej zasady serią uznaniowych gestów. Podaj warunki i prostą ścieżkę zgłoszenia. |
+| SL3 | Placówka przyjęła zasadę pomocy, ale w praktyce dostęp zależy od tego, kto jest na zmianie. | Sprawdź sposób przekazania dyżuru i odnotowania wniosku. Przyjęty dokument nie dowodzi równego dostępu. |
+| SL4 | Obowiązuje spójna procedura, ale nikogo nie wysłuchano przy jej poprawianiu. | Procedura porządkuje obowiązki, nie zastępuje odpowiedzialności za uważne potraktowanie osoby i rozpoznanie wyjątków. |
+
+Na [karcie solidarności i zasad (CSV)](assets/02_09_karta_solidarnosci_i_zasad.csv) wskaż **gest osoby**, **regułę zespołu** oraz **dowód, który pozwoli sprawdzić, czy reguła działa**, np. krótką próbę z nowym dyżurującym bez pomocy poprzednika. Dla SL3 zaproponuj taki dowód. Dla SL4 zapisz, jak poprawić procedurę bez zastępowania jej dowolną decyzją. To autorskie zastosowanie dydaktyczne, nie interpretacja przepisów administracyjnych.
+
 ## 6. Materiały i bibliografia
 
-Jedenaście tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
+Dwanaście tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
 
 1. Sobór Watykański II. Gaudium et spes: konstytucja duszpasterska o Kościele w świecie współczesnym. 7 XII 1965; nr 26 i 43. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html). Odczyt 6 XII 2026.
 2. Papieska Rada „Iustitia et Pax”. Kompendium nauki społecznej Kościoła. Nr 160–162, 185–188, 192–196. [Stolica Apostolska, wydanie PL](https://press.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_pl.html). Odczyt 6 XII 2026.
@@ -238,3 +251,4 @@ Jedenaście tekstów jest dostępnych bez wideo i stanowi pełną alternatywę d
 
 10. Leon XIV. Dilexi te: adhortacja apostolska o miłości do ubogich. 4 X 2025; nr 3 i 87. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/leo-xiv/pl/apost_exhortations/documents/20251004-dilexi-te.html). Odczyt 6 XII 2026.
 11. Sobór Watykański II. Dignitatis humanae: deklaracja o wolności religijnej. 7 XII 1965; nr 2 i 10. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html). Odczyt 6 XII 2026.
+12. Jan Paweł II. Sollicitudo rei socialis: encyklika o trosce społecznej. 30 XII 1987; nr 38. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_30121987_sollicitudo-rei-socialis.html). Odczyt 6 XII 2026.
