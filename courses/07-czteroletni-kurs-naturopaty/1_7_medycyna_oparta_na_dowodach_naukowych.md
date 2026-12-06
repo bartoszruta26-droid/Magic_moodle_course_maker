@@ -452,6 +452,23 @@ Student wybiera badanie dotyczące masażu, ćwiczeń lub fitoterapii. Określa 
 Adresy społecznościowe są propozycjami wyszukiwania, nie zweryfikowanymi nagraniami. Przed wykorzystaniem należy sprawdzić autora, zgodność tematyczną i licencję.
 
 
+### 1.7.40.1. Kto wsparł badanie, kto miał wpływ i co ujawnili autorzy?
+
+**Cel:** rozdzielić trzy pytania podczas czytania raportu z badania randomizowanego: **jakie wsparcie otrzymano**, **jaka była rola wspierającego** oraz **jakie interesy ujawnili autorzy**. W CONSORT 2025 dwie pierwsze informacje należą do punktu 5a, a trzecia do 5b. Podanie nazwy fundatora nie mówi jeszcze, kto analizował dane ani kto decydował o publikacji. Wsparcie rzeczowe lub usługowe warto zanotować nawet wtedy, gdy raport nie wskazuje przekazania środków pieniężnych. Deklaracja autorów nie zastępuje opisu ról fundatora.
+
+**Ćwiczenie:** w czterech fikcyjnych raportach przypisz każdemu polu jedną etykietę: „opisano”, „wyraźnie zaprzeczono” lub „nie podano”. Jeśli opis ról jest częściowy, wskaż dokładnie, którego etapu dotyczy brak.
+
+| Karta | Fragment fikcyjnego raportu | Wniosek ograniczony do tego, co zapisano |
+| --- | --- | --- |
+| FI1 | Fundacja sfinansowała rekrutację; podano, że nie uczestniczyła w analizie. Brak deklaracji autorów. | Dofinansowanie i brak udziału w analizie opisano. Roli w publikacji i interesów autorów nie podano. |
+| FI2 | Dostawca oddał sprzęt do dyspozycji bez opłat. Autorzy zadeklarowali brak konfliktów. | Odnotuj wsparcie rzeczowe i treść deklaracji autorów. Nie przypisuj dostawcy ani udziału, ani braku udziału w analizie. |
+| FI3 | Nie odnotowano finansowania ani wsparcia zewnętrznego. Jedna autorka jest członkinią zarządu stowarzyszenia promującego ocenianą metodę. | Brak wsparcia zewnętrznego to deklaracja o badaniu. Ujawniona rola autorki to oddzielna informacja, także bez dowodu wynagrodzenia. |
+| FI4 | Sponsor pokrył koszty, zatwierdzał plan analizy i mógł zażądać kolejnej analizy przed złożeniem artykułu. | Zapisz te role i porównaj plan z raportem. Nie wnioskuj z samej możliwości zlecenia analizy, że faktycznie ją zlecono lub zmieniono wynik. |
+
+[Karta CSV](./media/1_7_karta_finansowania_i_interesow.csv) pozwala porównać odpowiedzi. Przy niejasności sprawdź protokół, plan analiz, sekcję finansowania i deklaracje autorów; jeśli informacje się różnią, nazwij rozbieżność zamiast ją uśredniać. Brak informacji nie dowodzi ani niezależności, ani manipulacji. Ocenę wiarygodności oprzyj również na metodzie, kompletności raportu i zgodności z dokumentacją badania. Ćwiczenie nie dotyczy rekomendowania żadnej terapii.
+
+**Źródło:** Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials. BMJ. 2025;389:e081124. doi:10.1136/bmj-2024-081124. [Punkty 5a i 5b](https://www.bmj.com/content/389/bmj-2024-081124.full), odczyt 6 XII 2026.
+
 ## 1.7.41. Transportowalność wyników badań
 
 Trafność wewnętrzna dotyczy wiarygodności oszacowania efektu w badanej populacji. Trafność zewnętrzna dotyczy możliwości zastosowania wyniku poza nią. Wykluczenie seniorów, kobiet ciężarnych i osób z wielochorobowością może ograniczyć zastosowanie nawet poprawnie przeprowadzonego badania. Należy porównać rozkład modyfikatorów efektu, warunki wykonania procedury i ryzyko wyjściowe. Nie należy utożsamiać braku dowodów w podgrupie z dowodem braku działania.
