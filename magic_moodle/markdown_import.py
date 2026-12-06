@@ -76,11 +76,13 @@ def _top_level_headings(
         ):
             inline = tokens[index + 1]
             title = inline.content
-            # Book labels can show inline code without Markdown delimiters.
-            # Outline IDs still treat inline code literally so an example
-            # number cannot become a real lesson identifier.
+            # Book labels use visible code and link text, not their markup.
+            # Outline IDs still treat them literally, so an example number
+            # cannot become a real lesson identifier.
             children = inline.children or ()
             emphasis = {"em_open", "em_close", "strong_open", "strong_close"}
+            if book_labels:
+                emphasis.update({"link_open", "link_close"})
             readable = emphasis | {"text", "softbreak"}
             if book_labels:
                 readable.add("code_inline")

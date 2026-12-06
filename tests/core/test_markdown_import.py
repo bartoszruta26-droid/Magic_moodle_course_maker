@@ -608,3 +608,36 @@ def test_book_label_reads_inline_code_without_rewriting_source(tmp_path):
     chapters = book["resource"]["chapters"]
     assert chapters[1]["title"] == "Polecenie status() & opis"
     assert "".join(book["content"][item["content_file"]] for item in chapters) == lesson
+
+
+def test_book_labels_keep_link_text_without_publishing_link_markup(tmp_path):
+    import json
+    from magic_moodle.course_export import to_course_json
+
+    source = _source_tree(tmp_path)
+    lesson = (
+        "Wprowadzenie.\r\n\r\n"
+        "## **Zobacz** [opis &amp; `status()`](https://example.test/guide)\r\nTreść.\r\n\r\n"
+        "## [Dalsza lektura][refs]\r\nInna treść.\r\n\r\n"
+        "[refs]: https://example.test/references\r\n"
+    )
+    (source.parent / "1_1_anatomia.md").write_bytes(lesson.encode("utf-8"))
+    out = tmp_path / "linked-chapter-title"
+    import_markdown_course(source, out, title="Demo", short_name="DEMO")
+    manifest = json.loads(to_course_json(load_course(out)))
+    book, = manifest["sections"][0]["activities"]
+    chapters = book["resource"]["chapters"]
+    assert [x["title"] for x in chapters[1:]] == ["Zobacz opis & status()", "Dalsza lektura"]
+    assert "".join(book["content"][item["content_file"]] for item in chapters) == lesson
+
+
+def test_outline_does_not_promote_example_number_written_as_a_link(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Przykład\n\n"
+        "### [1.9.](https://example.test/guide) Wzór odnośnika\n\n"
+        "### 1.1. Rzeczywista lekcja\n",
+        encoding="utf-8",
+    )
+    module, = parse_outline(source)
+    assert [topic.number for topic in module.topics] == ["1.1"]
