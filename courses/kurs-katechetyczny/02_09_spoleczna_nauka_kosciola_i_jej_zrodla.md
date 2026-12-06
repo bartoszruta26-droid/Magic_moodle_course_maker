@@ -250,6 +250,21 @@ Na [karcie solidarności i zasad (CSV)](assets/02_09_karta_solidarnosci_i_zasad.
 
 **Źródło:** Franciszek. *Fratelli tutti*. Encyklika o braterstwie i przyjaźni społecznej. 3 października 2020; 129–130, 133. [Tekst polski Stolicy Apostolskiej](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 6 XII 2026.
 
+### 5.15. Przebaczenie nie wymaga zapomnienia ani rezygnacji z ochrony
+
+**Cel:** rozdzielić osobistą decyzję o przebaczeniu od ustalenia faktów, podjęcia działań chroniących innych i odbudowania zaufania. Franciszek w *Fratelli tutti* 241 wiąże szacunek dla osoby z obroną godności i sprzeciwem wobec dalszej krzywdy. W pkt 250–252 odróżnia przebaczenie od zapominania i bezkarności, a sprawiedliwość od zemsty. W zajęciach nie oceniamy czyjejś wiary na podstawie gotowości do kontaktu z osobą, która wyrządziła krzywdę. Ćwiczenia dotyczą fikcyjnych decyzji organizacyjnych, nie rozstrzygnięć prawnych lub terapeutycznych.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź do omówienia |
+| --- | --- | --- |
+| PO1 | Organizator chce usunąć rzeczowy zapis zdarzenia, uznając, że pamięć jest sprzeczna z przebaczeniem. | Nie utożsamiaj przebaczenia z usunięciem prawdziwych informacji. Oddziel rzetelny, odpowiednio chroniony zapis od publicznego powtarzania plotek. |
+| PO2 | Osoba poszkodowana nie chce wspólnego spotkania, choć zespół obiecuje zakończyć konflikt. | Odmowa spotkania nie uprawnia do presji. Oddziel dobrowolny kontakt od obowiązku rozpatrzenia sprawy i zapewnienia bezpieczeństwa. |
+| PO3 | Osoba odpowiedzialna przeprasza. Część zespołu chce od razu przywrócić jej dawną rolę. | Przeprosiny są odrębnym krokiem. Decyzję o roli oceniaj osobno według odpowiedzialności, rzeczywistej zmiany i ochrony innych. |
+| PO4 | Wspólnota chce reagować konsekwentnie, ale zaczyna publicznie upokarzać sprawcę. | Rozróżnij proporcjonalną odpowiedzialność od odwetu. Sprawdź, czy działanie zapobiega powtórzeniu szkody, zamiast jedynie wyładowywać gniew. |
+
+**Ćwiczenie:** uzupełnij [kartę pamięci i odpowiedzialności (CSV)](assets/02_09_karta_pamieci_i_odpowiedzialnosci.csv). W każdym przypadku zapisz oddzielnie: jakie fakty trzeba ustalić, jaka granica chroni osoby oraz czego nie można wymagać od poszkodowanego. Nie proś uczestników o ujawnianie własnych doświadczeń. Gdy w rzeczywistej sytuacji pojawia się zagrożenie, warsztat nie zastępuje odpowiedniej pomocy ani procedur ochrony.
+
+**Źródło:** Franciszek. *Fratelli tutti*. Encyklika o braterstwie i przyjaźni społecznej. 3 października 2020; 241, 250–252. [Tekst polski Stolicy Apostolskiej](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 6 XII 2026.
+
 ## 6. Materiały i bibliografia
 
 Dwanaście tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
