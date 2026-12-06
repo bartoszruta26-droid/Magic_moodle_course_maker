@@ -113,6 +113,20 @@ Przesiew wykonuj zgodnie ze standaryzowaną instrukcją, na właściwej wersji j
 4. Odnotuj nazwę, wersję, warunki, przewidziane składowe i nieocenione elementy. W rozmowie zwrot „ten wynik wymaga wyjaśnienia” jest uczciwszy niż „test wykazał otępienie”.
 5. Połącz wynik z wywiadem i funkcjonowaniem. Podaj konkretne przykłady, np. „córka zgłasza trzy pominięte wizyty mimo powiadomień w ostatnim tygodniu”, bez dopisywania przyczyny ani rozpoznania.
 
+
+#### 4.2.1. Wynik przesiewu i obserwacje codziennego funkcjonowania
+
+Rozróżnij trzy zapisy: **wynik kompletnej próby opisany przez badającego**, **próbę z nieudokumentowanymi lub zmienionymi warunkami** oraz **przykład funkcjonowania w codziennym otoczeniu**. W wytycznych NICE NG97 [6] wynik krótkiego narzędzia poznawczego w zakresie uznanym za prawidłowy nie jest samodzielną podstawą wykluczenia otępienia. Z kolei wynik przesiewu, który wymaga uwagi, nie stanowi rozpoznania. Materiały autorów Mini-Cog [7] wyraźnie odróżniają przesiew od rozpoznania. Używamy tu fikcyjnych notatek, nie treści zadań testowych ani progów.
+
+| Karta | Fikcyjna notatka | Co przekazać |
+| --- | --- | --- |
+| PF1 | Badająca opisała kompletny przesiew jako prawidłowy. Osoba bliska podała dwa nowe przykłady trudności w znanym otoczeniu. | Zachowaj wynik i odrębnie przykłady, źródło oraz przybliżony czas. Nie wykluczaj trudności na podstawie samego wyniku. |
+| PF2 | Arkusz podaje wynik wymagający dalszej oceny. Nie odnotowano dotąd danych o codziennych czynnościach. | Przekaż wynik bez rozpoznania; odnotuj brak przykładów, nie „sprawność zachowana”. |
+| PF3 | Notatka nazywa wynik prawidłowym, lecz część zadania zastąpiono własnym poleceniem bez wykazania zgodności z instrukcją. | Zapisz zaobserwowane zachowanie i odstępstwo. Nie przedstawiaj tej notatki jako potwierdzenia standardowego wyniku. |
+| PF4 | Dwie osoby bliskie opisują odmienne zachowanie w dwóch miejscach i porach. | Zachowaj obie relacje z kontekstem; nie uśredniaj ich i nie przypisuj przyczyny. |
+
+W [karcie przesiewu i funkcjonowania](materialy/16_3_karta_przesiewu_i_funkcjonowania.csv) przygotuj po jednym zdaniu przekazania dla PF1 i PF3. Pierwsze ma zachować odrębność wyniku i przykładów, drugie ma opisywać ograniczenie interpretacji. [Dwa pytania GIFT](question-bank/16_3_przesiew_i_funkcjonowanie.gift) sprawdzają, czy czytelnik nie zmienił wyniku przesiewu w decyzję diagnostyczną. Wytyczne brytyjskie są tu źródłem przykładu granicy wnioskowania, a nie lokalną procedurą.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.

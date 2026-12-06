@@ -1,0 +1,5 @@
+id,zapis_przesiewu,obserwacja_funkcjonowania,granica_wniosku
+PF1,"kompletna próba opisana jako prawidłowa","relacja osoby bliskiej o nowych trudnościach","wynik i przykłady przekazuj oddzielnie"
+PF2,"wynik wymaga dalszej oceny","brak danych o czynnościach","nie nadawaj rozpoznania ani nie uznawaj sprawności za zachowaną"
+PF3,"część zadania zastąpiono własnym poleceniem","nie podano","odnotuj odstępstwo; nie potwierdzaj wyniku standaryzowanego"
+PF4,"nie podano nowego wyniku","dwie rozbieżne relacje z innych warunków","zapisz kontekst każdej relacji bez uśredniania"

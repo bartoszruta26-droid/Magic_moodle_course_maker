@@ -1,0 +1,11 @@
+::NEUR_16_3_PF1::Przesiew opisano jako prawidłowy, a osoba bliska podała konkretne nowe trudności. Co zapisać? {
+=Odrębnie zachowaj wynik oraz relację z czasem i źródłem.#Sam wynik przesiewu nie wyklucza istotnej trudności.
+~Usuń relację jako sprzeczną z wynikiem przesiewu.#Źródła opisują różne informacje.
+~Zapisz rozpoznanie wyłącznie na podstawie relacji.#Relacja ma znaczenie, ale nie jest samodzielnym rozpoznaniem.
+}
+
+::NEUR_16_3_PF2::W części przesiewu użyto własnego polecenia bez potwierdzenia zgodności z instrukcją. Co przekazać? {
+=Zapisz obserwację i odstępstwo, nie potwierdzaj standardowego wyniku.#Nazwa w raporcie nie usuwa ograniczenia metody.
+~Potwierdź wynik standaryzowany bez zastrzeżenia.#Zmieniono część procedury.
+~Zapisz rozpoznanie na podstawie modyfikacji zadania.#Taki zapis nie uzasadnia rozpoznania.
+}
