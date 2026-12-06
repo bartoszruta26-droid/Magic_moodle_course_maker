@@ -242,7 +242,7 @@
 
 ### 4.7. Próby wysiłkowe i testy funkcjonalne
 
-[Otwórz szkic 4.7](4_7_proby_wysilkowe_i_testy_funkcjonalne.md) · [Karta odczytu próby (CSV)](materialy/4_7_karta_odczytu_proby_wysilkowej.csv) · [11 pytań GIFT](question-bank/4_7.gift) · [Karta porównania powtórzeń (CSV)](materialy/4_7_karta_porownania_powtorzen.csv) · [Karta szczytowego poboru tlenu (CSV)](materialy/4_7_karta_szczytowego_poboru_tlenu.csv) · [Karta jakości sygnału SpO₂ (CSV)](materialy/4_7_karta_jakosci_sygnalu_spo2.csv)
+[Otwórz szkic 4.7](4_7_proby_wysilkowe_i_testy_funkcjonalne.md) · [Karta odczytu próby (CSV)](materialy/4_7_karta_odczytu_proby_wysilkowej.csv) · [13 pytań GIFT](question-bank/4_7.gift) · [Karta porównania powtórzeń (CSV)](materialy/4_7_karta_porownania_powtorzen.csv) · [Karta szczytowego poboru tlenu (CSV)](materialy/4_7_karta_szczytowego_poboru_tlenu.csv) · [Karta jakości sygnału SpO₂ (CSV)](materialy/4_7_karta_jakosci_sygnalu_spo2.csv) · [Karta wentylacji i CO₂ (CSV)](materialy/4_7_karta_wentylacji_i_co2.csv)
 
 - Test 6-minutowego marszu
 - Próba wahadłowa i próby na ergometrze

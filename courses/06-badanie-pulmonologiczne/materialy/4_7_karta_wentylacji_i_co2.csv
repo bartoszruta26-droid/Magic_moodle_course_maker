@@ -1,0 +1,5 @@
+id,raport,znana_miara,ograniczenie,wniosek
+WC1,"VE/VCO₂: 32","nieustalona","brak opisu metody","nie nazywaj liczby nachyleniem ani nadirem"
+WC2,"nadir 29; nachylenie 31","dwie różne miary","fikcyjny przykład bez kwalifikacji klinicznej","zachowaj obie etykiety"
+WC3,"nachylenie dla różnych odcinków dwóch prób","nachylenie","niezgodny zakres danych","nie przypisuj różnicy wyłącznie zmianie stanu"
+WC4,"w drugiej próbie podano tylko nadir","nadir","nie podano nachylenia","nie podstawiaj jednej miary za drugą"

@@ -63,3 +63,15 @@
 ~W luce wartość na pewno była wyższa.#Nie ma odczytu z tego czasu.
 ~Luka dowodzi, że ocenialny odczyt jest błędny.#Wynik w udokumentowanej części i luka to różne informacje.
 }
+
+::PULM_4_7_WC1::Raport podaje nadir ilorazu VE/VCO₂, ale nie podaje nachylenia VE względem VCO₂. Co wpisać w porównaniu prób? {
+=Zachowaj nadir i zaznacz brak nachylenia.#Są to oddzielne miary tego samego przebiegu.
+~W polu nachylenia wpisz podany nadir.#Minimum ilorazu nie jest nachyleniem.
+~Nieznane nachylenie oznacz jako wartość zero.#Brak wyniku nie jest wartością liczbową.
+}
+
+::PULM_4_7_WC2::W dwóch raportach nachylenie VE względem VCO₂ wyznaczono na odmiennych odcinkach próby. Co trzeba uwzględnić? {
+=Różny zakres obliczeń ogranicza porównanie samych liczb.#Najpierw ustal, czy metody są porównywalne.
+~Każda różnica liczb dowodzi zmiany stanu badanego.#Same liczby nie oddzielają wpływu metody od innych przyczyn.
+~Zastąp nachylenie najniższym ilorazem w obu raportach.#Byłaby to zmiana porównywanej miary.
+}

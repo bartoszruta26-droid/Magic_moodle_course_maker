@@ -77,6 +77,22 @@ W raporcie CPET odróżniaj **VO₂peak**, czyli szczytowy pobór tlenu odnotowa
 
 W [karcie szczytowego poboru tlenu (CSV)](materialy/4_7_karta_szczytowego_poboru_tlenu.csv) dla CT1 i CT4 rozdziel obserwowany wynik od twierdzenia, którego nie potwierdzono. Dla CT2 odczytaj powód zakończenia z dokumentu, a nie z liczby. Nie stosujemy tu progów wysiłku, nie kwalifikujemy do próby ani nie podajemy instrukcji jej wykonania.
 
+
+### 4.7.3.3. Nachylenie VE względem VCO₂ a najniższy iloraz
+
+W CPET **VE** to wentylacja minutowa, a **VCO₂** to objętość wydalanego dwutlenku węgla na jednostkę czasu. **Iloraz VE/VCO₂** dotyczy określonej obserwacji albo okna uśrednienia. **Nadir ilorazu** to najniższa wartość ilorazu w analizowanym zakresie. **Nachylenie VE względem VCO₂** opisuje natomiast zależność między tymi wielkościami w wybranym odcinku danych, a nie dzielenie dwóch wartości z jednego pomiaru. Tabela 6 stanowiska ERS [2] wymienia nachylenie i nadir oddzielnie. W odczycie raportu sprawdź nazwę miary oraz sposób i zakres wyznaczenia; nie podstawiaj jednej w miejsce drugiej.
+
+| Karta | Fikcyjny fragment raportu | Co zachować przy przekazaniu |
+| --- | --- | --- |
+| WC1 | „VE/VCO₂: 32”. Nie wiadomo, czy to nachylenie, minimum ilorazu czy iloraz w wybranej fazie. | Zachowaj dokładną etykietę i wskaż, że rodzaj miary jest nieustalony. |
+| WC2 | Ten sam raport podaje „nadir ilorazu 29” oraz „nachylenie 31”. | Zachowaj obie miary. Wartości nie muszą się zgadzać i nie są dwiema wersjami jednej liczby. |
+| WC3 | Jeden raport oblicza nachylenie do określonego punktu próby, drugi obejmuje cały wysiłek. | Zanotuj różne odcinki obliczeń. Nie interpretuj samej różnicy nachyleń jako zmiany stanu. |
+| WC4 | W raporcie drugiej próby nie podano nachylenia, lecz podano nadir. | Nie uzupełniaj nachylenia wartością nadiru. Wskaż, której miary brakuje. |
+
+**Przykład czysto rachunkowy:** dwa fikcyjne, współliniowe punkty to VCO₂ 1,0 i 2,0 L/min przy VE odpowiednio 32 i 58 L/min. Ilorazy w tych punktach to 32 i 29. Nachylenie prostej między nimi to (58 − 32)/(2,0 − 1,0) = 26. Najniższy iloraz spośród tych dwóch punktów nie musi być minimum całej próby. Przykład ilustruje różnicę pojęć, nie zastępuje opracowania przebiegu CPET.
+
+Uzupełnij [kartę wentylacji i CO₂ (CSV)](materialy/4_7_karta_wentylacji_i_co2.csv). Dla WC1 i WC4 wpisz, jakiej informacji potrzebujesz przed porównaniem. Nie stosuj tych przykładów jako norm, progów ani dowodu na przyczynę ograniczenia wysiłku. Wnioski kliniczne opierają się na całym badaniu i jego kontekście.
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.
