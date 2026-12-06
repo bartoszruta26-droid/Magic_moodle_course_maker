@@ -1,0 +1,5 @@
+id,czas_i_kontekst,powod_zakonczenia,granica
+ZE1,Osiągnięto założony limit,Limit protokołu,Brak danych o dłuższej tolerancji
+ZE2,Ten sam czas przy różnych prędkościach,Nie podano,Brak dowodu porównywalności
+ZE3,Wcześniejszy koniec,Przerwa techniczna,To nie granica tolerancji
+ZE4,Sam czas,Nie podano,Nieznana prędkość i przyczyna
