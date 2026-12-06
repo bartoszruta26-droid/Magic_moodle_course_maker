@@ -1,0 +1,5 @@
+id,efekt_punktowy,pu_dolny,pu_gorny,prog_edukacyjny,obejmuje_zero,przecina_prog
+PP1,-3,-4,-2,-5,nie,nie
+PP2,-6,-9,-2,-5,nie,tak
+PP3,-7,-9,-6,-5,nie,nie
+PP4,-3,-8,2,-5,tak,tak

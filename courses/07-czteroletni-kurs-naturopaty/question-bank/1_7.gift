@@ -105,3 +105,15 @@
 ~Precyzja na pewno jest identyczna.#Identyczna liczba osób nie oznacza identycznej struktury badania.
 ~Nie trzeba sprawdzać, czy analiza uwzględniała klastry.#Na poziomie osób obserwacje z tego samego klastra mogą być zależne.
 }
+
+::NAT_1_7_PP1::Przedział nie obejmuje zera, ale przecina uzasadniony próg ważnej poprawy. Co wynika z porównania? {
+=Niepewność dotyczy ważności efektu mimo wykluczenia zera w tym modelu.#Zero i próg ważnej różnicy to dwa punkty odniesienia.
+~Praktyczna wartość jest bezsporna, bo przedział nie obejmuje zera.#To nie rozstrzyga położenia wobec progu.
+~To dowód braku efektu.#Położenie przedziału względem progu nie oznacza braku różnicy.
+}
+
+::NAT_1_7_PP2::Przedział obejmuje zero i wartości wskazujące na ważną poprawę. Jak opisać ten wynik? {
+=Zapisz oba zgodne scenariusze i wskaż nieprecyzyjność.#Przedział nie wyklucza braku różnicy ani ważnej poprawy.
+~Zapisz równoważność jako udowodnioną.#Do tego nie wystarcza objęcie zera.
+~Wybierz po odczycie inny próg, żeby potwierdzić efekt.#Próg wymaga niezależnego uzasadnienia.
+}

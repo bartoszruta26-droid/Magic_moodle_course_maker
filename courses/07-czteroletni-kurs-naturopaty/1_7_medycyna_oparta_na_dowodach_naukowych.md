@@ -73,6 +73,23 @@ NNT zależy od ryzyka wyjściowego i okresu obserwacji; nie należy przenosić g
 
 Przedział ufności opisuje niepewność oszacowania w przyjętym modelu. W klasycznej interpretacji procedura wyznaczania 95-procentowych przedziałów obejmowałaby prawdziwy parametr w około 95% powtórzeń przy spełnieniu założeń. Nie oznacza to, że każdy statystycznie istotny wynik jest klinicznie ważny. Należy porównywać efekt z uprzednio ustalonym progiem istotności klinicznej.
 
+### 1.7.9.1. Przedział względem zera i względem ważnej różnicy
+
+W odczycie badań zaznacz osobno **brak różnicy** i **uprzednio uzasadniony próg istotnego efektu**. GRADE Guidance 34 wskazuje, że w ocenie nieprecyzyjności w przeglądach znaczenie ma położenie przedziału efektu bezwzględnego względem przyjętych progów. Jest to element oceny pewności dla danego wyniku, nie samoistna reguła rekomendacji. Uzasadnienie progu i możliwość przeniesienia go na inną populację trzeba sprawdzić osobno.
+
+Poniższa skala punktowa i granica **−5 punktów** są wyłącznie fikcyjne. W tej skali wynik ujemny sprzyja interwencji; nie jest to próg dla żadnego rzeczywistego leczenia.
+
+| Karta | Efekt punktowy i 95% PU | Jak opisać zakres niepewności |
+| --- | --- | --- |
+| PP1 | −3; −4 do −2 | Przedział nie obejmuje zera, ale leży po stronie efektów mniejszych niż fikcyjna granica ważnej poprawy. |
+| PP2 | −6; −9 do −2 | Przedział nie obejmuje zera, lecz przecina −5. Dane są zgodne zarówno z mniejszą, jak i z ważną według ćwiczenia poprawą. |
+| PP3 | −7; −9 do −6 | Cały przedział leży po stronie ważnej poprawy według ćwiczenia. Ten fakt nie rozstrzyga ryzyka błędu ani bezpieczeństwa. |
+| PP4 | −3; −8 do +2 | Przedział obejmuje zero i przecina −5. Nie nazywaj tego dowodem braku efektu ani równoważności. |
+
+W [karcie przedziału i progu (CSV)](media/1_7_karta_przedzialu_i_progu.csv) rozdziel wynik punktowy od zakresu, który dopuszcza przyjęty model. Dla PP1 i PP2 napisz po jednym zdaniu różnicy. Gdy nie ma uzasadnionego progu, opisz wynik i zakres bez przypisywania im praktycznego znaczenia na podstawie progu dobranego po fakcie.
+
+Źródło: Zeng L, Brignardello-Petersen R, Hultcrantz M, et al. GRADE Guidance 34: update on rating imprecision using a minimally contextualized approach. J Clin Epidemiol. 2022;150:216–224. [doi:10.1016/j.jclinepi.2022.07.014](https://doi.org/10.1016/j.jclinepi.2022.07.014). Odczyt streszczenia 6 XII 2026; EN, metodologia oceny przeglądów, nie zalecenie kliniczne.
+
 ## 1.7.10. Przegląd systematyczny i metaanaliza
 
 Przegląd systematyczny wymaga określenia kryteriów kwalifikacji, udokumentowanego wyszukiwania, oceny ryzyka błędu i transparentnej syntezy. Metaanaliza jest metodą statystycznego łączenia wyników, jeśli ich porównywalność jest dostateczna. Heterogeniczność może wynikać z różnic populacji, interwencji lub metod.
