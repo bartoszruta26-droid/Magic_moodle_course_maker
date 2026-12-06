@@ -1,0 +1,5 @@
+id,zakres,informacja_z_raportu,bezpieczny_zapis
+VF1,zakres opisany ocenialny,brak opisanych złamań,ujemny tylko w ocenionym zakresie
+VF2,T8 nieocenialny,pozostały zakres bez opisanych złamań,nie przenoś wyniku na T8
+VF3,T11 widoczny,obraz niejednoznaczny,zachowaj niepewność i poziom
+VF4,tabela wysokości,brak oceny wizualnej,nie zastępuj wniosku pomiarem

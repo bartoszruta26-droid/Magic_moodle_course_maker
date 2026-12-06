@@ -385,6 +385,19 @@ Dalsze obrazowanie, zwykle radiogram, TK lub MRI, może być konieczne, gdy:
 
 VFA służy przede wszystkim wykrywaniu złamań kręgów, a nie pełnej diagnostyce wszystkich patologii kręgosłupa.
 
+### 9.4.1. Wynik ujemny, zakres nieocenialny i opis niejednoznaczny
+
+**Cel ćwiczenia:** przepisać wniosek VFA (oceny złamań kręgów) bez rozszerzania go na kręgi, których pracownia nie mogła ocenić. Stanowisko ISCD [1] rozróżnia m.in. kręgi nieidentyfikowalne w zakresie T7–L4 i złamania wątpliwe jako sytuacje, w których osoba interpretująca rozważa dalsze obrazowanie w kontekście całego przypadku. Osobną informacją jest deformacja widoczna tylko w pomiarze wysokości. ISCD preferuje ocenę wizualną z określeniem stopnia; same liczby morfometryczne nie zastępują tej oceny. Nie wydawaj na podstawie karty samodzielnych rozpoznań, skierowań ani zaleceń leczenia.
+
+| Karta | Fikcyjny zapis pracowni | Co przekazać bez rozszerzania wniosku? |
+| --- | --- | --- |
+| VF1 | Cały zakres opisany przez pracownię ocenialny; w tym zakresie brak opisanych złamań. | Zapisz wynik ujemny w wymienionym zakresie. Nie rozciągaj go na wszystkie poziomy kręgosłupa ani na przyszłe zdarzenia. |
+| VF2 | T8 nie daje się zidentyfikować; w pozostałym ocenionym zakresie nie opisano złamań. | Wymień T8 osobno jako nieocenialny. Brak złamań w widocznej części nie rozstrzyga tego poziomu. |
+| VF3 | Raport opisuje wątpliwą deformację T11 i zaznacza niejednoznaczny charakter obrazu. | Zachowaj znak zapytania i konkretny poziom. Nie zamieniaj opisu w „złamanie potwierdzone” ani „złamanie wykluczone”. |
+| VF4 | Dostępna jest tylko tabela wysokości trzonów. Brak opisu wizualnego i końcowego wniosku. | Zachowaj informację o źródle i brakującym opisie. Nie klasyfikuj obrazu samodzielnie z tabeli. |
+
+[Karta zakresu oceny VFA](materialy/5_8_karta_zakresu_oceny_vfa.csv). Dla każdego przykładu podaj poziom, jakość lub zakres odczytu, wniosek w brzmieniu zachowującym niepewność oraz informację brakującą dla zespołu. Ćwiczenie opiera się na międzynarodowym standardzie opisu i nie przesądza o polskiej organizacji świadczeń.
+
 ### 9.5. Schemat oceny złamania kręgu
 
 ~~~mermaid
