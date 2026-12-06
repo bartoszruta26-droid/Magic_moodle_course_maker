@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-06T06:29:19.852Z",
+  "lastUpdatedUtc": "2026-12-06T07:27:11.740Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "a31e87af4e5790118a1ddf066501bc7a3143ac24",
+  "verifiedContentHead": "998d31a153959ce09cbf0ded9a76e4484957b1f3",
   "run": {
     "mode": "NATIVE",
-    "autopilotVersion": "0.43.3-6",
+    "autopilotVersion": "0.43.3-6.3",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "490bbf67c87096b302995ee278c52efaf5ca96a7",
+    "baseline": "9b5e55ce8c83fe6368375db92e18d21651af7c73",
     "baselineCi": "not rerun",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
@@ -43,11 +43,9 @@
       "PR II/1979/1/005H": "JP2online PL MP3 37:11, place field discrepancy; PL text N/2/1/544; no playback, synchronisation, captions or reuse confirmed",
       "PR II/1979/1/048H": "JP2online PL MP3 42:42; separate PL text N/2/1/547, differing heading date noted. Playback, captions and reuse not verified."
     },
-    "giftValidatedNew": 4,
-    "giftValidatedBankTotal": 4,
-    "htmlValidatedLessons": [
-      "2.9"
-    ],
+    "giftValidatedNew": 3,
+    "giftValidatedBankTotal": 7,
+    "htmlValidatedLessons": [],
     "moodleImport": "not run",
     "quality": {
       "2.3": {
@@ -125,23 +123,23 @@
         "audio": 9
       },
       "2.9": {
-        "chars": 5987,
-        "tables": 2,
+        "chars": 8551,
+        "tables": 3,
         "mermaid": 1,
         "mermaidRendered": false,
         "svg": 0,
-        "gift": 4,
-        "references": 3,
-        "cases": 4,
+        "gift": 7,
+        "references": 4,
+        "cases": 7,
         "videos": 0,
         "audio": 0,
-        "state": "partial draft below full chapter threshold; independent review and Moodle outstanding"
+        "state": "partial; no independently reviewed draft or Moodle import"
       }
     },
-    "contentCi": "not verified at checkpoint",
-    "giftValidatedBankScope": "lesson 2.9 only in this run",
-    "startedAtUtc": "2026-12-06T06:27:14.299Z",
-    "deadlineAtUtc": "2026-12-06T07:02:14.299Z",
+    "contentCi": "not run for this revision",
+    "giftValidatedBankScope": "2.9 only; 21 explanations checked in XML",
+    "startedAtUtc": "2026-12-06T07:26:06.676Z",
+    "deadlineAtUtc": "2026-12-06T08:01:06.676Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1
   },
@@ -149,7 +147,7 @@
     {
       "id": "KAT-02-09-DRAFT",
       "state": "READY",
-      "work": "Rozwiń środki stosowania zasad na przykładach pracy, gospodarki i uczestnictwa, media z alternatywą PL, bibliografię i testy. Nie scalać poniżej standardu."
+      "work": "Rozwiń zastosowania uczestnictwa i dodaj sprawdzone medium po polsku z alternatywą; 2.9 ma ćwiczenie o pracy i 7 GIFT. Nie scalać poniżej standardu."
     },
     {
       "id": "KAT-02-08-DRAFT",
@@ -205,7 +203,8 @@
   "commits": [
     "02d587a70c7467187cfb107dab77d65d832a2445",
     "637b60469818ca34cb647445a0b5346aa7e23d8c",
-    "a31e87af4e5790118a1ddf066501bc7a3143ac24"
+    "a31e87af4e5790118a1ddf066501bc7a3143ac24",
+    "998d31a153959ce09cbf0ded9a76e4484957b1f3"
   ],
   "references": [
     "course.md",
@@ -218,10 +217,11 @@
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "5d4a34d16920c748f33b4b53c6eb8db9ba607a4f",
     "courses/kurs-katechetyczny/course.md": "35d9345c02b0ef81da2b48bb5ba258fc80753cb9",
     "courses/kurs-katechetyczny/assets/02_08_karta_bloni_1979.csv": "fb12907f063ce7706b31bdb30f0f5f6802174db5",
-    "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "2f80c71a688bb37e13da382544a318542c27106f",
+    "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "bc0f151cabc5c569e9a348805fcadc027f9a697d",
     "courses/kurs-katechetyczny/assets/02_09_karta_decyzji_spolecznej.csv": "ab8cad7edc8c1da64f80032c3ed4e0c0fd8a82e4",
-    "courses/kurs-katechetyczny/question-bank/02_09.gift": "449d1801044d2101406c1638a73fd80e59828818"
+    "courses/kurs-katechetyczny/question-bank/02_09.gift": "5c54999c81991260f1b8a2c3efa4f7ff04d63d79",
+    "courses/kurs-katechetyczny/assets/02_09_karta_godnosci_pracy.csv": "64a648aa0ba5ce0ec1b1e0e25f85d9a0a7b584fe"
   },
-  "operationKey": "6b11bfd89f108191997f2f618031f9e6|2026-12-06T06:30Z",
+  "operationKey": "6b11bfd89f108191997f2f618031f9e6|2026-12-06T07:30Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
