@@ -2,6 +2,10 @@
 #include <iostream>
 #include <string>
 #include <vector>
+#ifdef __linux__
+#include <sys/mman.h>
+#include <unistd.h>
+#endif
 int main() {
     const std::vector<std::string> valid = {"", "ABC\r\n\n", u8"Żółć😀\n", std::string(4097, '\n')};
     for (const auto& value : valid) {
@@ -79,5 +83,40 @@ int main() {
             if (mm::scan(prefix + bad).error != mm::Error::invalid_utf8) return 15;
         }
     }
+#ifdef __linux__
+    // Guard pages catch out-of-range reads even in uninstrumented assembly.
+    const long page = sysconf(_SC_PAGESIZE);
+    if (page < 1024) return 16;
+    const auto size = static_cast<std::size_t>(page);
+    void* mapping = mmap(nullptr, size * 3, PROT_NONE,
+                         MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
+    if (mapping == MAP_FAILED) return 17;
+    auto* data = static_cast<char*>(mapping) + size;
+    if (mprotect(data, size, PROT_READ | PROT_WRITE) != 0) {
+        munmap(mapping, size * 3);
+        return 18;
+    }
+    int guard_error = 0;
+    for (std::size_t length = 0; length <= 257 && !guard_error; ++length) {
+        for (char* start : {data, data + size - length}) {
+            std::size_t expected = 0;
+            for (std::size_t j = 0; j < length; ++j) {
+                start[j] = j % 3 == 0 ? '\n' : 'a';
+                expected += start[j] == '\n';
+            }
+            const std::string_view view(start, length);
+            const auto result = mm::scan(view);
+            if (result.error != mm::Error::ok || result.newlines != expected ||
+                result.bytes != length) guard_error = 19;
+            if (mm::asm_available()) {
+                const auto assembly = mm::scan(view, true);
+                if (assembly.error != mm::Error::ok || assembly.newlines != expected ||
+                    assembly.bytes != length) guard_error = 20;
+            }
+        }
+    }
+    if (munmap(mapping, size * 3) != 0) return 21;
+    if (guard_error) return guard_error;
+#endif
     return 0;
 }
