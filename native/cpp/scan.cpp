@@ -1,6 +1,11 @@
 #include "scan.hpp"
 #include <algorithm>
 #include <cstdint>
+#if defined(__SSE2__)
+#include <emmintrin.h>
+#elif defined(__aarch64__) && defined(__ARM_NEON)
+#include <arm_neon.h>
+#endif
 
 #ifdef MM_HAS_ASM
 extern "C" std::size_t mm_count_lf_asm(const char*, std::size_t) noexcept;
@@ -40,6 +45,27 @@ static bool utf8_valid(std::string_view data) noexcept {
     return true;
 }
 
+// SIMD is selected only when guaranteed by the compiler's target ISA.
+static std::size_t count_lf(std::string_view input) noexcept {
+    std::size_t i = 0, count = 0;
+#if defined(__SSE2__)
+    const auto lf = _mm_set1_epi8('\n');
+    for (; input.size() - i >= 16; i += 16) {
+        const auto v = _mm_loadu_si128(reinterpret_cast<const __m128i*>(input.data() + i));
+        unsigned mask = static_cast<unsigned>(_mm_movemask_epi8(_mm_cmpeq_epi8(v, lf)));
+        while (mask) { mask &= mask - 1; ++count; }
+    }
+#elif defined(__aarch64__) && defined(__ARM_NEON)
+    const auto lf = vdupq_n_u8('\n');
+    for (; input.size() - i >= 16; i += 16) {
+        const auto v = vld1q_u8(reinterpret_cast<const uint8_t*>(input.data() + i));
+        count += vaddvq_u8(vshrq_n_u8(vceqq_u8(v, lf), 7));
+    }
+#endif
+    for (; i < input.size(); ++i) count += input[i] == '\n';
+    return count;
+}
+
 Result scan(std::string_view input, bool use_asm) noexcept {
     if (input.size() > max_bytes) return {Error::too_large, 0, 0};
     if (!utf8_valid(input)) return {Error::invalid_utf8, 0, 0};
@@ -50,6 +76,6 @@ Result scan(std::string_view input, bool use_asm) noexcept {
         return {Error::unavailable, 0, 0};
 #endif
     }
-    return {Error::ok, input.size(), static_cast<std::size_t>(std::count(input.begin(), input.end(), '\n'))};
+    return {Error::ok, input.size(), count_lf(input)};
 }
 }

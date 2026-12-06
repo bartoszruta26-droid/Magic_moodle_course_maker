@@ -50,5 +50,12 @@ int main() {
         if (mm::scan(value).error != mm::Error::ok) return 9;
         if (mm::asm_available() && mm::scan(value, true).error != mm::Error::ok) return 10;
     }
+    // All possible LF counts in a vector and a partial tail.
+    for (std::size_t n = 0; n <= 33; ++n) {
+        std::string input(33, 'x');
+        for (std::size_t j = 0; j < n; ++j) input[j] = '\n';
+        const auto result = mm::scan(input);
+        if (result.error != mm::Error::ok || result.newlines != n) return 11;
+    }
     return 0;
 }
