@@ -1,0 +1,5 @@
+id,bmd_wczesniej_g_cm2,bmd_pozniej_g_cm2,obszar,urzadzenia,kalibracja_dla_lewego_biodra,lsc_g_cm2,typ_lsc,roznica_do_raportu_g_cm2,interpretacja
+DX1,0.780,0.810,całe lewe biodro,B-B,nie dotyczy,0.020,wewnątrz B,+0.030,przekracza LSC
+DX2,0.780,0.810,całe lewe biodro,A-B,potwierdzona,0.040,między A i B,+0.030,poniżej LSC
+DX3,0.780,0.810,całe lewe biodro,A-B,brak dowodu,,,,brak podstaw do porównania
+DX4,0.780,0.810,całe lewe biodro,A-B,tylko dla kręgosłupa,,,,brak podstaw do porównania

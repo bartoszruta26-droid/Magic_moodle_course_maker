@@ -623,6 +623,21 @@ Jeżeli BMD wzrosła z 0,720 do 0,735 g/cm², różnica wynosi 0,015 g/cm². Jes
 
 W raporcie należy przedstawić zmianę BMD w g/cm² oraz procentowo, jeżeli jest istotna i porównanie jest wiarygodne. Nie należy ogłaszać „utraty kości” na podstawie różnicy mniejszej niż LSC.
 
+### 12.5.1. Dwie wartości BMD, trzy różne wnioski
+
+Przed interpretacją różnicy sprawdź **dokładnie tę parę**: tożsamość urządzeń, stronę i obszar pomiaru (ROI), porównywalną technikę oraz jakość obu badań. Dla pary z jednego urządzenia używa się właściwej LSC wewnątrz tego systemu. Dla dwóch urządzeń trzeba sprawdzić, czy ośrodek udokumentował kalibrację krzyżową **dla porównywanego obszaru** i podał właściwą LSC międzysystemową. Próg z jednego urządzenia ani udokumentowanie kalibracji innego obszaru nie zastępuje tej informacji. Jeśli porównania nie można potwierdzić, nie podawaj ilościowej zmiany BMD; zachowaj oba wyniki z ich metadanymi. Gdy urządzenie zastąpiono bez kalibracji krzyżowej, stanowisko ISCD przewiduje wyznaczenie nowej wartości wyjściowej i LSC dla nowego systemu [1].
+
+**Ćwiczenie.** W każdym z czterech niezależnych, fikcyjnych przypadków odczyty wynoszą 0,780 i 0,810 g/cm² dla całego lewego biodra. Wartości LSC są danymi ćwiczeniowymi, nie normami ani progami terapeutycznymi. Tam, gdzie udokumentowano porównywalność, przyjmij, że podane odczyty są już wyrażone na wspólnej skali.
+
+| Karta | Dowód porównywalności | Dobór LSC i treść opisu |
+| --- | --- | --- |
+| DX1 | Oba pomiary na B, ten sam obszar i akceptowalna jakość. | LSC wewnątrz B: 0,020 g/cm². Zmiana +0,030 g/cm² przekracza próg pomiarowy. |
+| DX2 | Pierwszy pomiar na A, drugi na B; kalibracja krzyżowa potwierdzona dla tego biodra. | LSC dla pary A–B: 0,040 g/cm². Różnica +0,030 g/cm² nie osiąga progu; to nie dowód braku zmiany. |
+| DX3 | Pierwszy pomiar na A, drugi na B; brak udokumentowanej kalibracji krzyżowej. | Nie stosuje się LSC do tej pary i nie raportuje trendu. Jeśli B zastąpił A, drugi wynik może być punktem wyjścia nowej serii po przyjęciu przez pracownię. |
+| DX4 | Pierwszy pomiar na A, drugi na B; potwierdzono kalibrację tylko dla kręgosłupa. | Nie przenosi się tej kalibracji na biodro. Dla biodra nie potwierdzono podstaw do ilościowego porównania. |
+
+[Karta CSV do ćwiczenia](materialy/5_8_karta_porownywalnosci_dxa.csv). W raporcie odróżnij **„nie można porównać”** (DX3 i DX4) od **„porównano, różnica poniżej LSC”** (DX2). Nawet różnica przekraczająca LSC (DX1) nie dowodzi przyczyny zmiany, skuteczności konkretnej terapii ani zmiany indywidualnego ryzyka złamania. Ocenę prowadzi uprawniony zespół zgodnie z lokalną procedurą.
+
 ### 12.6. Kiedy kontrola może być wcześniejsza
 
 Krótsze odstępy mogą być uzasadnione, gdy spodziewana jest szybka zmiana BMD, np. przy:
