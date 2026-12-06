@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Any
 
 from .io_utils import atomic_write_text
-from .models import Activity, Course
+from .models import Activity, Course, Section
 
 
 FORMAT = "magic-moodle-course-manifest"
@@ -146,7 +146,9 @@ def course_manifest(course: Course) -> dict[str, Any]:
     if not isinstance(course.sections, (list, tuple)):
         raise ValueError("course.sections musi być listą sekcji.")
     section_ids: set[str] = set()
-    for section in course.sections:
+    for section_index, section in enumerate(course.sections):
+        if not isinstance(section, Section):
+            raise ValueError(f"course.sections[{section_index}] musi być sekcją.")
         if not isinstance(section.id, str) or not section.id.strip():
             raise ValueError("Identyfikator sekcji musi być niepustym tekstem.")
         if section.id in section_ids:
@@ -157,7 +159,9 @@ def course_manifest(course: Course) -> dict[str, Any]:
         if not isinstance(section.activities, (list, tuple)):
             raise ValueError(f"Sekcja {section.id!r}: pole 'activities' musi być listą aktywności.")
         activity_keys: set[tuple[str, str]] = set()
-        for activity in section.activities:
+        for activity_index, activity in enumerate(section.activities):
+            if not isinstance(activity, Activity):
+                raise ValueError(f"Sekcja {section.id!r}: activities[{activity_index}] musi być aktywnością.")
             if any(not isinstance(value, str) or not value.strip()
                    for value in (activity.kind, activity.ref)):
                 raise ValueError(f"Sekcja {section.id!r}: typ i odwołanie aktywności muszą być niepustym tekstem.")

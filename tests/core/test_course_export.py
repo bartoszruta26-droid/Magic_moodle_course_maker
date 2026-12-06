@@ -1020,3 +1020,29 @@ def test_export_requires_section_and_activity_sequences_without_replacing_manife
     assert json.loads(export_course_json(empty, target).read_bytes())["sections"] == []
     empty_section = replace(course, sections=[replace(section, activities=[])])
     assert json.loads(export_course_json(empty_section, target).read_bytes())["sections"][0]["activities"] == []
+
+
+def test_export_requires_section_and_activity_models_without_replacing_manifest(tmp_path):
+    import re
+    from dataclasses import replace
+    import pytest
+
+    course = _course(tmp_path)
+    section = course.sections[0]
+    activity = section.activities[0]
+    target = tmp_path / "manifest.json"
+    initial = export_course_json(course, target).read_bytes()
+
+    for wrong in (None, {}, "niewłaściwy wpis", False):
+        variant = replace(course, sections=[section, wrong])
+        with pytest.raises(ValueError, match=re.escape("course.sections[1]")):
+            export_course_json(variant, target)
+        assert target.read_bytes() == initial
+        variant = replace(course, sections=(replace(section, activities=(activity, wrong)),))
+        with pytest.raises(ValueError, match=r"s1.*activities\[1\]"):
+            export_course_json(variant, target)
+        assert target.read_bytes() == initial
+        assert not list(tmp_path.glob(".manifest.json.*.tmp"))
+
+    variant = replace(course, sections=[replace(section, activities=list(section.activities))])
+    assert export_course_json(variant, target).read_bytes() == initial
