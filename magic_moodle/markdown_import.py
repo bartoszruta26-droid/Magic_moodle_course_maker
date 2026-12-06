@@ -205,7 +205,7 @@ def split_markdown_chapters(markdown_text: str, root_title: str) -> list[tuple[s
     boundaries = [
         (index, title)
         for index, tag, title in _top_level_headings(markdown_text, book_labels=True)
-        if tag == "h2" and title
+        if tag == "h2" and title.strip()
     ]
     if not boundaries:
         return [(root_title, markdown_text, False)]

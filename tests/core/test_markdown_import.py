@@ -714,3 +714,25 @@ def test_image_heading_label_survives_local_json_with_stable_hidden_book_identit
         assert not manifest["compatibility"]["moodle_importable"]
         snapshots.append((section["id"], book["ref"], chapters))
     assert snapshots[0] == snapshots[1]
+
+
+def test_decorative_icons_do_not_create_empty_chapters_in_local_export(tmp_path):
+    import json
+    from magic_moodle.course_export import to_course_json
+
+    source = _source_tree(tmp_path)
+    lesson = (
+        "Wprowadzenie.\r\n\r\n"
+        "## ![](https://example.test/first.png) [![](https://example.test/second.png)](https://example.test/guide)\r\n"
+        "Treść w rozdziale głównym.\r\n\r\n"
+        "## Rozdział z nazwą\r\nKoniec.\r\n"
+    )
+    (source.parent / "1_1_anatomia.md").write_bytes(lesson.encode("utf-8"))
+    out = tmp_path / "export-decorative"
+    import_markdown_course(source, out, title="Demo", short_name="DEMO")
+    manifest = json.loads(to_course_json(load_course(out)))
+    book, = manifest["sections"][0]["activities"]
+    chapters = book["resource"]["chapters"]
+    assert [chapter["title"] for chapter in chapters] == ["1.1. Anatomia", "Rozdział z nazwą"]
+    assert "first.png" in book["content"][chapters[0]["content_file"]]
+    assert "".join(book["content"][chapter["content_file"]] for chapter in chapters) == lesson
