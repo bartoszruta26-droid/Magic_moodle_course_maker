@@ -1,0 +1,5 @@
+id,material,status_pojedynczej_proby,status_porownania,wniosek_cwiczacego
+PQ1,Wynik z jednej próby,Akceptowalna,Powtarzalność między próbami nieustalona,
+PQ2,Dwie zbliżone liczby,Jedna próba nieakceptowalna,Podobieństwo nie naprawia jakości,
+PQ3,Dwie akceptowalne próby,Akceptowalne,Nie podano wyniku porównania,
+PQ4,Liczba w skierowaniu i uwaga w raporcie,Ograniczenie opisane w raporcie,Sprawdź zakres interpretacji,

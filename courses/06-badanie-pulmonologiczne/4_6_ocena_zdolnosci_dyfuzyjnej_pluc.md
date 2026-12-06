@@ -28,6 +28,19 @@ flowchart TD
 
 **Tekstowy odpowiednik:** najpierw ustal, w jakim zakresie raport pozwala interpretować pomiar. Następnie odczytaj DLCO, VA i KCO wspólnie. Uzupełnij informację o odniesieniu i korektach, a na końcu opisz wzorzec bez samodzielnego rozpoznania.
 
+### 4.6.2.1. Akceptowalność manewru i powtarzalność serii
+
+[Standard ERS/ATS, tabela 3](https://publications.ersnet.org/highwire/markup/item_fulltext/536923) [1] rozdziela sprawdzenie pojedynczego manewru od porównania wyników w sesji. Według tabeli można raportować DLCO z jednego manewru spełniającego pełne kryteria akceptowalności, jeśli nie uzyskano drugiego takiego manewru. Liczba w raporcie pozostaje wynikiem z jednej próby, więc nie dowodzi powtarzalności między próbami. I odwrotnie: dwie podobne liczby nie wykazują, że obie próby były technicznie akceptowalne.
+
+| Karta | Materiał fikcyjny | Co należy zachować w przekazaniu |
+| --- | --- | --- |
+| PQ1 | Podano DLCO z jednego w pełni akceptowalnego manewru. | Wynik i liczba prób. Nie potwierdzono powtarzalności między próbami. |
+| PQ2 | Dwie wartości są zbliżone, lecz pracownia oznaczyła jedną próbę jako niespełniającą kryteriów technicznych. | Wartości są podobne, ale status jakości różny. Nie odrzucaj uwagi o jakości. |
+| PQ3 | Podsumowanie mówi „dwa akceptowalne manewry”, lecz nie podaje ich zgodności ani komentarza o powtarzalności. | Akceptowalność potwierdzono dla dwóch prób. Sprawdź pełny opis przed wpisaniem powtarzalności. |
+| PQ4 | Raport zawiera wynik opatrzony ograniczeniem jakości, a krótkie skierowanie przytacza samą liczbę. | Przekaż wynik łącznie z ograniczeniem. Nie traktuj go jak wyniku bez zastrzeżeń. |
+
+**Ćwiczenie:** uzupełnij [kartę jakości manewrów (CSV)](materialy/4_6_karta_powtarzalnosci_dlco.csv). Dla PQ1 zapisz w dwóch zdaniach, co pracownia zaraportowała i czego nie ustalono. Dla PQ2 oddziel podobieństwo liczb od statusu technicznego każdej próby. To ćwiczenie z czytania raportu, nie instrukcja wykonywania manewrów ani decyzja o powtórzeniu badania.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.
