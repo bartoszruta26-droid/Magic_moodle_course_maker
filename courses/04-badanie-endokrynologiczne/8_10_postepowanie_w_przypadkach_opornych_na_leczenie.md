@@ -137,6 +137,20 @@ W dokumentacji zapisz nazwę oznaczenia wapnia dokładnie tak, jak podaje ją la
 
 W [karcie powiązania wapnia i PTH (CSV)](materialy/8_10_karta_powiazania_wapnia_i_pth.csv) rozdziel udokumentowaną różnicę czasu (WP1) od braku informacji (WP4). Ułóż zdanie przekazania, które wskazuje oba źródła i ograniczenie. W prawdziwej dokumentacji interpretację i decyzję o dalszej ocenie pozostaw zespołowi prowadzącemu.
 
+
+### 3.9. Metanefryny: zakres odniesienia musi pasować do oznaczenia
+
+Raport może dotyczyć wolnych metanefryn w osoczu albo frakcjonowanych metanefryn w moczu. Nie zapisuj ich pod wspólną nazwą „metanefryny” bez podania materiału i rodzaju oznaczenia. Przepisz z raportu nazwę analitu, materiał, wartość z jednostką i zakres odniesienia laboratorium. Dla oznaczeń w osoczu odnotuj też potwierdzoną pozycję podczas pobrania i informację, czy podany zakres odniesienia ustalono dla tej pozycji. Wytyczna Endocrine Society [10] wiąże pozycję pobrania osocza z zakresem odniesienia. Brak zapisu pozycji nie dowodzi ani zgodności, ani niezgodności. Sama obecność dwóch wartości liczbowych nie pozwala obliczyć zmiany, jeżeli dotyczą innego materiału lub innego analitu.
+
+| Karta | Fikcyjna sytuacja | Co przekazać |
+| --- | --- | --- |
+| MN1 | W dokumencie pobrania zapisano pozycję siedzącą, a przypis do zakresu na raporcie dotyczy pozycji leżącej. | Zapisz konkretną rozbieżność i jej dwa źródła. Nie zmieniaj samodzielnie przedziału. |
+| MN2 | Raport osoczowy ma wynik i przedział, ale nie ma informacji o pozycji podczas pobrania. | Opisz brak metadanych. Nie wstawiaj pozycji z domysłu ani nie stwierdzaj nieprawidłowego pobrania. |
+| MN3 | Dwa wyniki przepisano obok siebie: osocze i mocz. | Oddziel materiał, analit i jednostki; nie podawaj łącznego trendu z tych liczb. |
+| MN4 | Podsumowanie mówi o metanefrynie, natomiast raport źródłowy dotyczy normetanefryny. | Wskaż nazwę w dokumencie źródłowym; błędna etykieta nie świadczy o zmianie stanu pacjenta. |
+
+W [karcie kontekstu metanefryn (CSV)](materialy/8_10_karta_kontekstu_metanefryn.csv) rozdziel pola „co mówi raport” oraz „czego nie potwierdzono”. Dla MN1 i MN2 zaproponuj dwa różne zdania przekazania: w pierwszym odnotuj potwierdzoną rozbieżność, w drugim brak przesłanki do porównania. To ćwiczenie uczy odczytu dokumentacji, nie sposobu pobierania próbek, progów rozpoznania ani wyboru badania. Nie rozstrzyga też, czy dana osoba ma rozpoznanie lub czy leczenie zawiodło.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -155,5 +169,7 @@ W [karcie powiązania wapnia i PTH (CSV)](materialy/8_10_karta_powiazania_wapnia
 8. Nieman LK, Biller BMK, Findling JW, et al. The diagnosis of Cushing’s syndrome: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab. 2008;93(5):1526–1540. [doi:10.1210/jc.2008-0125](https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/). Sekcja o UFC, kompletności i ograniczeniach interpretacji; historyczne źródło EN, zestawione z konsensusem [7]. Odczyt 6 XII 2026.
 
 9. Bilezikian JP, Khan AA, Silverberg SJ, et al. Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop. J Bone Miner Res. 2022;37(11):2293–2314. [doi:10.1002/jbmr.4677](https://onlinelibrary.wiley.com/doi/full/10.1002/jbmr.4677). Punkty 1 i 3.1; stanowisko międzynarodowe EN, odczyt 6 XII 2026. Przywołano rozdzielenie rodzajów oznaczeń, nie sformułowano zaleceń klinicznych.
+
+10. Lenders JWM, Duh QY, Eisenhofer G, et al. Pheochromocytoma and Paraganglioma: an Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2014;99(6):1915–1942. [Wydanie EN, zalecenia 1.1 i 1.3](https://academic.oup.com/jcem/article/99/6/1915/2537399). Odczyt 6 XII 2026. Przywołano jedynie rozróżnienie materiału i kontekstu przedziału, nie algorytm diagnostyczny.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.

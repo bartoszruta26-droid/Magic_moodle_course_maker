@@ -1,0 +1,5 @@
+id,material_z_raportu,obserwacja,zadanie,zdanie_przekazania
+MN1,osocze,Udokumentowana pozycja różni się od warunku zakresu,Wskaż dwa dokumenty i różnicę,
+MN2,osocze,Nie zapisano pozycji podczas pobrania,Zapisz brak i unikaj domysłu,
+MN3,osocze i mocz,Połączono dwie wartości z różnych materiałów,Rozdziel zapisy i nie obliczaj trendu,
+MN4,osocze,Różne nazwy analitu w podsumowaniu i raporcie,Ustal nazwę źródłową bez interpretacji rozpoznania,
