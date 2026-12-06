@@ -181,6 +181,19 @@ Rozdziel trzy pytania: co rzeczywiście opisano w obrazie, czy opis przedstawia 
 
 **Ćwiczenie:** w [karcie znaleziska MR (CSV)](materialy/16_11_karta_znaleziska_mr.csv) zasłoń odpowiedzi. Każdy przekaz skróć do dwóch zdań: „co i skąd wiemy” oraz „o co pyta zespół dalej”. Dla ZM3 odróżnij hipotezę o przyczynie bólu od faktu, że zalecenie odnotowano. W realnej zmianie stanu stosuje się odrębne zasady oceny pilności; karta nie służy do odraczania konsultacji ani rozpoznawania przyczyny.
 
+### 16.11.8.4. EKG i EEG po zdarzeniu napadowym: dwa pytania, dwa zapisy
+
+**Ćwiczenie dokumentacyjne.** Skróty EKG (elektrokardiogram) i EEG (elektroencefalogram) nie są zamienne. NICE w zaleceniu 1.2.2 [19] uzasadnia ocenę 12-odprowadzeniowego EKG po pierwszym podejrzewanym napadzie możliwością wystąpienia stanów kardiologicznych, które mogą go naśladować. Rutynowe EEG może natomiast w odpowiednim kontekście wspierać ocenę podejrzenia padaczki (§ 16.11.8.1). Jeden wynik nie zastępuje drugiego, a prawidłowy opis między zdarzeniami nie ustala przyczyny wcześniejszego epizodu. Zalecenie NICE przedstawia brytyjski kontekst kliniczny, nie polską ścieżkę zlecania badań.
+
+| Karta | Fikcyjna informacja w przekazie | Zapis, który zachowuje zakres dowodu |
+| --- | --- | --- |
+| EK1 | W wypisie zdanie „12-odprowadzeniowe EKG bez opisanych odchyleń”. Nie ma raportu EEG. | Przypisz wynik do EKG i do dostępnego wypisu. EEG oznacz jako brak dostępnego wyniku, nie jako prawidłowe ani niewykonane. |
+| EK2 | W raporcie rutynowego EEG nie opisano zmian padaczkopodobnych. W karcie skierowania widnieje plan EKG. | Zapisz oddzielnie wynik EEG i plan EKG. Nie sugeruj, że rutynowe EEG zastępuje ocenę kardiologiczną. |
+| EK3 | Podsumowanie mówi „badanie prawidłowe”, lecz nie wymienia nazwy ani daty. | Zachowaj cytowany skrót jako niezweryfikowany; ustal, jakiego badania i terminu dotyczy. Nie przypisuj go automatycznie do wcześniejszego epizodu. |
+| EK4 | Pracownia wskazała odchylenie w EKG zarejestrowanym po zdarzeniu. Żaden zapis nie obejmował samego epizodu. | Zachowaj wniosek pracowni i relację z epizodu jako dwa odrębne źródła. Nie zamieniaj odchylenia w samodzielny dowód przyczyny zdarzenia. |
+
+Otwórz [kartę EKG a EEG](materialy/16_11_karta_ekg_i_eeg.csv) i po zasłonięciu odpowiedzi podaj cztery pola: **rodzaj badania, czas względem zdarzenia, dostępne źródło, pytanie pozostające otwarte**. Przekaz nie powinien sprowadzać dwóch badań do jednego pola „wynik prawidłowy”. Scenariusze nie są instrukcją rozpoznawania przyczyny ani wykonywania badań, nie obejmują danych pacjentów i nie zastępują odrębnej oceny sytuacji alarmowej.
+
 ## 16.11.9. Alarmy: dlaczego tych przypadków się nie „dokańcza”
 
 Rozpoznawanie sygnału alarmowego nie jest stawianiem rozpoznania. Nie trzeba dowieść, że osłabienie jest udarem, że jest to zespół ogona końskiego albo że szybko postępujący niedowład ma konkretną przyczynę, aby uruchomić odpowiednią pilną ocenę. Polski portal Pacjent.gov.pl opisuje przykłady nagłego zagrożenia i właściwe numery alarmowe.¹ ¹¹ Ustal w pierwszej kolejności, gdzie jesteś i kto odpowiada za uruchomienie pomocy. W placówce działaj według ścieżki miejscowej, a dokumentowanie nie powinno opóźniać pomocy.
@@ -390,5 +403,5 @@ Sprawdzenie odnośników i metadanych: **4 grudnia 2026 r.** Filmy wybrano ze wz
 17. Medical Research Council. Aids to the Examination of the Peripheral Nervous System. Memorandum No. 45 [Internet]. [Oryginalny opis skali, s. 7 PDF](https://www.ukri.org/wp-content/uploads/2021/12/MRC-011221-AidsToTheExaminationOfThePeripheralNervousSystem.pdf#page=7); [UKRI: licencja i atrybucja](https://www.ukri.org/councils/mrc/facilities-and-resources/find-an-mrc-facility-or-resource/mrc-muscle-scale/) [dostęp 4 grudnia 2026]. Materiał brytyjski, po angielsku. Used with the permission of the Medical Research Council, Open Government Licence 3.0. Zastosowano polską parafrazę dydaktyczną wybranych stopni, nie odtworzono arkusza ani ilustracji.
 18. National Institute of Neurological Disorders and Stroke. [Manual muscle testing muscle score, C10974](https://cde.nlm.nih.gov/deView?tinyId=MzG1y_4V0jk) [Internet]. NIH Common Data Elements [dostęp 4 grudnia 2026]. Słownik badawczy USA, EN; pokazuje odrębne podstopnie rozszerzonego zapisu, nie jest polskim protokołem klinicznym.
 
-19. National Institute for Health and Care Excellence. Epilepsies in children, young people and adults. NG217, 1.2.1 i 1.2.5–1.2.6 [Internet]. London: NICE. [Diagnosis and assessment of epilepsy](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy) [dostęp 5 grudnia 2026].
+19. National Institute for Health and Care Excellence. Epilepsies in children, young people and adults. NG217, 1.2.1–1.2.2 i 1.2.5–1.2.6 [Internet]. London: NICE. [Diagnosis and assessment of epilepsy](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy) [dostęp 5 grudnia 2026].
 20. Evans RW, Burch RC, Frishberg BM, et al. Neuroimaging for Migraine: The American Headache Society Systematic Review and Evidence-Based Guideline. Headache. 2020;60(2):318–336. [doi:10.1111/head.13720](https://doi.org/10.1111/head.13720). Części Results i Discussion, EN; odczyt 6 XII 2026.

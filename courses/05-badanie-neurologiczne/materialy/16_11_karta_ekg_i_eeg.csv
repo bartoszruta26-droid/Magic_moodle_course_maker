@@ -1,0 +1,5 @@
+id,badanie_lub_skrot,dostepne_zrodlo,pytanie_do_wyjasnienia
+EK1,EKG bez opisanych odchyleń,wypis z nazwą EKG,czy dostępny jest odrębny raport EEG
+EK2,EEG bez zmian padaczkopodobnych; EKG w planie,raport EEG i skierowanie,czy jest wykonane EKG i jego odrębny opis
+EK3,badanie prawidłowe,skrót bez nazwy i daty,jakiego badania i terminu dotyczył skrót
+EK4,odchylenie w EKG po epizodzie,opis pracowni i odrębna relacja,jaką część wniosku wspiera zapis po zdarzeniu
