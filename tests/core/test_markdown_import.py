@@ -765,3 +765,33 @@ def test_outline_accepts_emphasized_number_before_title_with_inline_markup(tmp_p
     book, = data["sections"][0]["activities"]
     assert book["resource"]["chapters"][0]["title"] == "1.1. Anatomia"
     assert book["config"]["visible"] == 0
+
+
+@pytest.mark.parametrize("heading", [
+    "### 1.1. [Anatomia](https://example.test/lesson)",
+    "### 1.1. `Anatomia`",
+    "### 1.1. ![**Anatomia**](https://example.test/lesson.png)",
+    "### 1.1. ![](https://example.test/icon.png) Anatomia",
+])
+def test_outline_plain_number_keeps_visible_title_in_export(tmp_path, heading):
+    import json
+    from magic_moodle.course_export import to_course_json
+
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. [Wstęp](https://example.test/start)\n\n"
+        "### 1.[9.](https://example.test/example) Przykład\n\n"
+        + heading + "\n",
+        encoding="utf-8",
+    )
+    module, = parse_outline(source)
+    assert module.title == "Wstęp"
+    assert [(topic.number, topic.title) for topic in module.topics] == [("1.1", "Anatomia")]
+    target = tmp_path / "plain-number"
+    report = import_markdown_course(source, target)
+    data = json.loads(to_course_json(load_course(target)))
+    assert report["activities_created"] == 1
+    section, = data["sections"]
+    book, = section["activities"]
+    assert book["resource"]["chapters"][0]["title"] == "1.1. Anatomia"
+    assert book["config"]["visible"] == section["visible"] == 0

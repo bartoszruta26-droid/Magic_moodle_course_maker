@@ -142,9 +142,9 @@ def _top_level_headings(
                     for child in label_tokens if child.type not in emphasis
                 )
             elif not book_labels:
-                pattern = MODULE_RE if token.tag == "h2" else TOPIC_RE
-                if not pattern.match(title):
-                    title = _mixed_outline_title(children, emphasis, breaks, token.tag) or title
+                # The same explicitly numbered title should not change
+                # merely because its number is emphasized.
+                title = _mixed_outline_title(children, emphasis, breaks, token.tag) or title
             title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", title)
             yield token.map[0], token.tag, title
 
