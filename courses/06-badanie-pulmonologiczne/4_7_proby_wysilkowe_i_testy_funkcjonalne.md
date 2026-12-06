@@ -217,6 +217,21 @@ W stanowisku ERS [2] oceny odczuwanej duszności i zmęczenia nóg są odrębnym
 
 **Źródło:** Radtke T, Crook S, Kaltsakas G, et al. ERS statement on standardisation of cardiopulmonary exercise testing in chronic lung diseases. Eur Respir Rev. 2019;28(154):180101. doi:[10.1183/16000617.0101-2018](https://doi.org/10.1183/16000617.0101-2018). Tabela 4 i część o interpretacji; stanowisko europejskie, nie lokalna instrukcja wykonywania próby.
 
+### 4.7.3.13. W 6MWT przerwa w marszu nie oznacza przerwy w pomiarze czasu
+
+**Cel ćwiczenia:** oddzielić czas trwania próby, czas samego marszu, dystans i status zakończenia. Standard ERS/ATS [1] opisuje pomiar bez zatrzymywania zegara w czasie przerwy w marszu. Przy odczycie raportu sprawdź, czy opisano postój i wznowienie, wcześniejsze zakończenie przez zespół albo odstępstwo w działaniu zegara. Tych zdarzeń nie należy zapisywać jako jednego „przerwano”.
+
+| Karta | Fikcyjna dokumentacja | Co można zapisać |
+| --- | --- | --- |
+| PR1 | Dystans 310 m. Postój od 2:10 do 2:30; pomiar obejmował pełne 6:00 i zegar biegł w czasie postoju. | Zapisz 310 m oraz 20 s postoju. Nie przeliczaj wyniku do sześciu minut samego marszu. |
+| PR2 | Zespół zakończył obserwację przy 4:10; do tego momentu udokumentowano 180 m. W raporcie nie ma przyczyny. | Zapisz 180 m do wcześniejszego zakończenia, czas i brak zapisanej przyczyny. Nie dopisuj dystansu za pozostałe minuty. |
+| PR3 | Raport podaje 320 m po „6:00”; notatka mówi, że zegar był zatrzymany przez 30 s postoju. | Zaznacz odstępstwo i zachowaj odczyt. Nie traktuj go jako prostego odpowiednika dystansu w standardowym oknie sześciu minut. |
+| PR4 | Raport zawiera 250 m i przycisk „stop” w dzienniku urządzenia, bez objaśnienia. | Nie orzekaj, czy dotyczył zegara, marszu czy wcześniejszego zakończenia. Poproś o źródłowy zapis przebiegu, zamiast uzupełniać domysłem. |
+
+[Karta przerw w 6MWT (CSV)](materialy/4_7_karta_przerw_6mwt.csv). To ćwiczenie z czytania gotowej dokumentacji, nie instrukcja wykonania, wznawiania lub przerywania próby. Nie stosuj tej reguły automatycznie do ISWT, ESWT ani innych protokołów. Decyzje dotyczące bezpieczeństwa należą do zespołu prowadzącego.
+
+**Źródło:** Holland AE, Spruit MA, Troosters T, et al. An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease. Eur Respir J. 2014;44(6):1428–46. doi:[10.1183/09031936.00150314](https://doi.org/10.1183/09031936.00150314), część dotycząca 6MWT i dokumentowania wyniku.
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.

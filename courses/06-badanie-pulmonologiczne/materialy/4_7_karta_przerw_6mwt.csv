@@ -1,0 +1,5 @@
+id,dystans_m,czas_zapisu,postoj_s,stan_czasu,wniosek
+PR1,310,06:00,20,zegar biegł przez postój,pełne okno z odnotowanym postojem
+PR2,180,04:10,,zakończono przed czasem,dystans tylko do zakończenia; przyczyna nieudokumentowana
+PR3,320,06:00,30,zegar był zatrzymany,odstępstwo; nie utożsamiaj ze standardowym oknem
+PR4,250,,,znaczenie stop nieustalone,wymaga odczytu źródłowej dokumentacji
