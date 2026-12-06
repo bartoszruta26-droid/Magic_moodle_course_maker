@@ -1,0 +1,5 @@
+id,protokol,publikacja,lub_dodatkowy_dowod,wniosek
+PK1,"zmiana sprawności od początku po 12 tygodniach","wartość końcowa sprawności","uzasadnienia nie podano","ta sama nazwa nie gwarantuje takiej samej miary"
+PK2,"termin zmieniony w wersji v2","zmiana ujawniona","udokumentowana data i uzasadnienie","zanotuj wersje bez przypisywania intencji"
+PK3,"wcześniejsza wersja niedostępna","zgodna z bieżącym rejestrem","brak daty decyzji","zgodność bieżąca nie wykazuje ustalenia z góry"
+PK4,"odsetek spełniających warunek","średnia w grupie","brak odsetka w raporcie","nie odtwarzaj odsetka ze średniej"

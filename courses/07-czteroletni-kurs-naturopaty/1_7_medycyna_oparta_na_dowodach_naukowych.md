@@ -165,6 +165,22 @@ Porównanie publikacji z protokołem pozwala wykrywać zmianę wyniku głównego
 | Brak danych o szkodach | Czy szkody były systematycznie zbierane? |
 | Liczne podgrupy | Czy testowano interakcję i określono hipotezę wcześniej? |
 
+
+### 1.7.23.1. Ta sama nazwa wyniku nie gwarantuje tej samej definicji
+
+Po ćwiczeniu uczestnik potrafi zestawić wynik główny z protokołu, rejestru i publikacji. Porównuje **zmienną**, **sposób analizy** (np. zmianę względem początku albo wartość końcową), **sposób podsumowania w grupie** (np. średnią albo odsetek) i **termin pomiaru**. SPIRIT 2025 wymienia te elementy w pkt 16 i przewiduje przejrzystą dokumentację zmian protokołu [1]. Sama data aktualizacji rekordu nie mówi, które pole zmieniono ani kiedy podjęto decyzję.
+
+| Karta | Fikcyjna dokumentacja | Wniosek do zapisania |
+| --- | --- | --- |
+| PK1 | Protokół i artykuł używają nazwy „sprawność”. Protokół przewiduje zmianę po 12 tygodniach, artykuł przedstawia sam wynik końcowy. | Zmieniono sposób ujęcia pomiaru mimo tej samej nazwy. Sprawdź, czy podano uzasadnienie i kiedy powstało. |
+| PK2 | Protokół v2 podaje datę i uzasadnienie przesunięcia terminu pomiaru; artykuł opisuje tę zmianę. | Odnotuj obie wersje i uzasadnienie. Ujawniona zmiana sama w sobie nie dowodzi wybiórczego raportowania. |
+| PK3 | Bieżący rekord rejestrowy i artykuł są zgodne, ale nie ma wcześniejszej wersji rekordu ani daty decyzji. | Potwierdzono zgodność dostępnych tekstów, nie wykazano, że wynik był tak zdefiniowany od początku. |
+| PK4 | Protokół przewiduje odsetek osób osiągających warunek, artykuł podaje średnią grupy. | Odróżnij dwie miary; nie odtwarzaj odsetka na podstawie średniej. |
+
+W [karcie wersji punktu końcowego (CSV)](media/1_7_karta_wersji_punktu_koncowego.csv) zaznacz, czy widzisz zgodność, udokumentowaną zmianę czy brak dowodu pozwalającego ustalić kolejność zdarzeń. Dopisz źródło, datę wersji i pytanie do dalszego sprawdzenia. Rozbieżność jest wskazówką do oceny ryzyka błędu, nie dowodem intencji badaczy. To ćwiczenie lektury, nie ocena konkretnego leczenia.
+
+1. SPIRIT 2025 statement: updated guideline for protocols of randomised trials. BMJ. 2025;389:e081477. [doi:10.1136/bmj-2024-081477](https://www.bmj.com/content/389/bmj-2024-081477). Pkt 16 i 31; odczyt 6 XII 2026.
+
 ## 1.7.24. Ocena dowodów o działaniach niepożądanych
 
 Rzadkie szkody mogą nie zostać wykryte w krótkich badaniach randomizowanych. Rejestry, badania obserwacyjne i nadzór po wprowadzeniu produktu do obrotu dostarczają uzupełniających informacji. Zgłoszenie spontaniczne stanowi sygnał, a nie automatyczny dowód przyczynowości. Brak zgłoszeń nie dowodzi bezpieczeństwa, zwłaszcza gdy system zgłaszania jest niepełny.

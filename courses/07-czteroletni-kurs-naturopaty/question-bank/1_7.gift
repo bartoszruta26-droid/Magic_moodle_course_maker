@@ -81,3 +81,15 @@
 ~Dla obu wyników podaj 85 obserwacji.#Nie przenoś liczebności wyniku głównego.
 ~Dla obu wyników podaj 72 obserwacje.#Nie znamy nakładania się indywidualnych braków i nie trzeba go zakładać.
 }
+
+::NAT_1_7_PK_01::Protokół i publikacja używają nazwy sprawność, lecz tylko protokół podaje zmianę względem początku. Co zapisać? {
+=Sprawdź metrykę wyniku osobno, ponieważ wspólna nazwa nie potwierdza zgodności.#Wartość końcowa i zmiana względem początku odpowiadają na różne pytania.
+~Wyniki są na pewno zdefiniowane tak samo.#Nazwa nie wystarcza do porównania.
+~Sam ten zapis dowodzi celowego zatajenia wyniku.#Rozbieżność wymaga sprawdzenia, nie rozstrzyga intencji.
+}
+
+::NAT_1_7_PK_02::Wynik w aktualnym rejestrze zgadza się z artykułem, ale wcześniejsza wersja jest niedostępna. Co potwierdzono? {
+=Zgodność dostępnych wersji, bez potwierdzenia kiedy ustalono definicję wyniku.#Brak historii ogranicza wniosek o kolejności zdarzeń.
+~Definicja na pewno nie zmieniła się od rozpoczęcia badania.#Nie ma wcześniejszej wersji do porównania.
+~Artykuł jest na pewno niezgodny z protokołem.#Dostępne dokumenty nie dają podstaw do tego wniosku.
+}
