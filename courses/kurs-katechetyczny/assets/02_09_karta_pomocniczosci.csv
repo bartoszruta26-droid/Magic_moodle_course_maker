@@ -1,0 +1,5 @@
+id,sytuacja,zadanie_do_zachowania,wsparcie,warunek_przegladu
+PS1,"brak sali","grupa prowadzi spotkania","dostęp do sali","sprawdzić dostęp po pierwszym spotkaniu"
+PS2,"przejściowy brak osoby do rezerwacji","grupa nadal przygotowuje zajęcia","czasowe przejęcie rezerwacji","nowa osoba przyjmuje zadanie i wykonuje rezerwację"
+PS3,"informacja niedostępna","grupa decyduje o organizacji","przekazanie brakującej informacji","grupa potwierdza możliwość użycia"
+PS4,"niepotrzebna kontrola po wznowieniu","grupa organizuje spotkania","ograniczenie kontroli do potrzebnego minimum","odnotować które decyzje wracają i jakie wsparcie zostaje"

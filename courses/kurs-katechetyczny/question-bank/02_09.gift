@@ -99,3 +99,15 @@
 ~Uznaj każdy publicznie widoczny plik za wolny do skopiowania.#Możność odczytu i prawo do dalszego użycia nie są tym samym.
 ~Pomiń wpływ bariery na ludzi, jeżeli istnieje właściciel pliku.#Społeczna funkcja własności pozostaje przedmiotem rozeznania.
 }
+
+::KAT_02_09_PS1::Grupa umie poprowadzić zajęcia, ale nie ma sali. Co najlepiej odróżnia wsparcie od przejęcia zadania? {
+=Zapewnij salę, pozostawiając grupie prowadzenie zajęć.#Wsparcie usuwa barierę bez odbierania odpowiedzialności.
+~Przejmij prowadzenie wszystkich zajęć na stałe.#Brak sali nie oznacza braku zdolności prowadzenia.
+~Nie pomagaj, żeby grupa pozostała samodzielna.#Brak zasobu może uniemożliwić samodzielność.
+}
+
+::KAT_02_09_PS2::Zespół tymczasowo przejmuje rezerwacje dla grupy. Co powinien uzgodnić na początku? {
+=Zakres, termin przeglądu i warunek oddania zadania.#To odróżnia interwencję zastępczą od trwałej kontroli.
+~Przejęcie pozostałych decyzji na stałe.#Nie wynika ono z potrzeby dotyczącej rezerwacji.
+~Samą datę bez informacji o odpowiedzialności.#Data nie zastępuje kryterium przekazania zadania.
+}

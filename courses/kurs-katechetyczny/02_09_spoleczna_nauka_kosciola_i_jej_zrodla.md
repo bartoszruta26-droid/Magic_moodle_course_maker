@@ -130,6 +130,20 @@ W [karcie dobra wspólnego i środowiska (CSV)](assets/02_09_karta_dobra_wspolne
 
 W [karcie dostępu do dóbr cyfrowych (CSV)](assets/02_09_karta_dostepu_do_dobr_cyfrowych.csv) wybierz DC1 i DC3. Dla każdej sytuacji wskaż: **osobę narażoną na pominięcie**, **barierę**, **jedną zmianę** i **dowód, który odróżni realny dostęp od deklaracji**. Porównaj propozycje w parach. Pytanie do dyskusji: czy proponowane rozwiązanie umożliwia udział, czy tylko zwiększa liczbę opublikowanych plików? [Bank 2.9](question-bank/02_09.gift) sprawdza między innymi odróżnienie zasady moralnej od warunków rozpowszechniania.
 
+
+### 5.6. Pomocniczość: wsparcie nie odbiera odpowiedzialności
+
+**Źródło kościelne.** *Kompendium nauki społecznej Kościoła* [2, nr 185–188] odróżnia wspieranie mniejszych wspólnot od trwałego zastępowania ich przez większe instytucje. W nr 188 omawia wyjątkowe przypadki zastępczej interwencji państwa i granicę jej trwania. To nie jest ani nakaz bezczynności instancji wyższej, ani uzasadnienie stałego centralizowania decyzji. Fikcyjne przypadki poniżej przekładają tę różnicę na pracę parafii i fundacji; nie ustanawiają norm prawa ani procedur zarządzania kryzysowego.
+
+| Karta | Fikcyjna sytuacja | Decyzja do rozważenia |
+| --- | --- | --- |
+| PS1 | Grupa parafialna potrafi poprowadzić spotkania, ale nie ma sali. | Udostępnić salę i uzgodnić zasady korzystania, pozostawiając grupie przygotowanie i prowadzenie. |
+| PS2 | Lokalny zespół traci osobę odpowiedzialną za rezerwacje i nie może zapewnić dalszych spotkań w tym miesiącu. | Rozważyć przejęcie wyłącznie rezerwacji na określony czas i wskazać warunek oddania zadania. |
+| PS3 | Większa organizacja deklaruje „pełną samodzielność” grupy, choć po zmianie warunków nie udostępnia jej potrzebnych informacji. | Sprawdzić, czy brak wsparcia nie pozbawia grupy możliwości działania. |
+| PS4 | Grupa wznowiła samodzielną pracę, ale większa organizacja nadal zatwierdza każde spotkanie. | Zbadać, które kompetencje można zwrócić i jak potwierdzić, że grupa nie pozostanie bez potrzebnego wsparcia. |
+
+W [karcie pomocniczości (CSV)](assets/02_09_karta_pomocniczosci.csv) zapisz: **co grupa potrafi dziś**, **czego jej brakuje**, **jaki zakres przejmuje ktoś inny**, **kiedy i po czym to wsparcie się zmieni**. Dla PS1 nie dopisuj przejęcia zadania, jeśli wystarcza dostęp do zasobu. Dla PS2 wskaż nie tylko datę przeglądu, ale też dowód gotowości do oddania zadania, np. wskazanie osoby, która przyjęła odpowiedzialność i może wykonać rezerwację. W [banku pytań](question-bank/02_09.gift) sprawdź różnicę między realnym wsparciem a zastępowaniem.
+
 ## 6. Materiały i bibliografia
 
 Osiem tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
