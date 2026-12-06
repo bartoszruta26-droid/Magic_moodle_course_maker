@@ -1,19 +1,19 @@
 ::ENDO_08_10_01::Co w ćwiczeniu dokumentuje sama aktualna lista leków? {
-=Plan zapisany w dokumentacji.
-~Potwierdzenie każdej przyjętej dawki.
-~Rozpoznanie biologicznej oporności na leczenie.
+=Plan zapisany w dokumentacji.#Lista potwierdza zapis planu, nie jego wykonanie.
+~Potwierdzenie każdej przyjętej dawki.#Potwierdzenie przyjęcia wymaga odrębnych danych, a nie samej listy.
+~Rozpoznanie biologicznej oporności na leczenie.#Sam zapis planu nie rozstrzyga odpowiedzi na leczenie.
 }
 
 ::ENDO_08_10_02::W karcie jest wyłącznie podwyższony odczyt z gabinetu. Jaki wniosek jest uzasadniony? {
-=Można opisać pomiar wraz z brakiem porównywalnych danych spoza gabinetu.
-~Potwierdzono przyczynę hormonalną.
-~Wykluczono wpływ warunków pomiaru.
+=Można opisać pomiar wraz z brakiem porównywalnych danych spoza gabinetu.#Przekazanie zachowuje pomiar i jasno wskazuje brak porównania.
+~Potwierdzono przyczynę hormonalną.#Odczyt ciśnienia nie ustala przyczyny zaburzenia.
+~Wykluczono wpływ warunków pomiaru.#Bez danych o warunkach pomiaru nie można wykluczyć ich wpływu.
 }
 
 ::ENDO_08_10_03::Jak opisać zgłoszoną przerwę w dostępie do leku? {
-=Jako odrębny fakt do uzgodnienia z zespołem.
-~Jako pewny dowód braku motywacji.
-~Jako potwierdzenie nieskuteczności każdego leku.
+=Jako odrębny fakt do uzgodnienia z zespołem.#Zgłoszony problem z dostępem wymaga ustalenia przebiegu, nie oceny intencji.
+~Jako pewny dowód braku motywacji.#Przerwa w dostępie nie jest miarą motywacji.
+~Jako potwierdzenie nieskuteczności każdego leku.#Brak dostępu nie dowodzi braku działania leku.
 }
 
 ::ENDO_08_10_04::Raport ABPM zawiera średnią nocną i zastrzeżenie dotyczące kompletności. Co należy przekazać? {
