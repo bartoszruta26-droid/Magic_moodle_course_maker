@@ -59,6 +59,19 @@ U osoby leczonej z powodu pierwotnej niedoczynności tarczycy różne wyniki TSH
 
 **Ćwiczenie:** w [karcie kontekstu TSH (CSV)](materialy/8_10_karta_kontekstu_tsh_lt4.csv) zasłoń odpowiedzi i odtwórz oś czasu. Następnie zapisz jedno otwarte, neutralne pytanie do osoby prowadzącej ocenę. W LT1 właściwe pytanie dotyczy daty rozpoczęcia stosowania innego preparatu, nie wyboru jego dawki. Nie wyznaczamy tu celu TSH, odstępów kontroli ani schematu przyjmowania. Materiał nie dotyczy m.in. ciąży ani interpretacji TSH w niedoczynności ośrodkowej.
 
+### 3.3. Rozbieżność pomiarów ciśnienia: porównaj źródła, nie wybieraj wygodniejszej liczby
+
+W wytycznych europejskich ESC [1, tab. 10–11] potwierdzenie podwyższonych wartości poza gabinetem należy do oceny podejrzenia opornego nadciśnienia. Nie jest jednak jedynym elementem definicji. Pomiar domowy (HBPM) i automatyczny pomiar ambulatoryjny (ABPM) różnią się sposobem zbierania danych; ten drugi może objąć okres snu. ESC (§5.2.4–5.2.5) omawia rozbieżności między metodami i kontrolę przydatności zapisu przed wykorzystaniem średnich. Dla każdej liczby zachowaj metodę, okres, źródło oraz zgłoszone ograniczenie. Wartość spoza gabinetu bez wskazanego sposobu i okresu pomiaru nie rozwiązuje rozbieżności. Nie traktuj jej też jako dowodu, że pomiaru nie wykonano.
+
+| Fikcyjna sytuacja | Potwierdzony zapis | Co pozostawić otwarte |
+| --- | --- | --- |
+| BP1. Gabinet i dziennik domowy różnią się; w notatce domowej brakuje dat. | Dwa źródła są dostępne, okres w jednym nieustalony. | Nie wnioskuj o efekcie białego fartucha bez oceny porównywalności. |
+| BP2. Podsumowanie ABPM ma średnią nocną, ale raport nazywa nocny zapis niekompletnym. | Istnieją liczba i zastrzeżenie jakości. Przekaż oba. | Nie wpisuj, że nocna kontrola jest prawidłowa lub nieprawidłowa na podstawie samego podsumowania. |
+| BP3. Podwyższone wartości opisano w dwóch źródłach z tego samego okresu; historia leczenia jest niepełna. | Odnotuj zgodny kierunek obserwacji i niezależnie brak danych o przebiegu leczenia. | Sama zgodność pomiarów nie potwierdza oporności ani przyczyny endokrynologicznej. |
+| BP4. Przekazanie mówi tylko „domowe w normie”; nie ma raportu ani okresu. | To relacja z przekazania, nie źródłowy wynik. | Nie wpisuj ani „badanie prawidłowe”, ani „nie wykonano badania”. |
+
+**Ćwiczenie:** uzupełnij [kartę porównania źródeł (CSV)](materialy/8_10_karta_porownania_gabinet_hbpm_abpm.csv). Dla BP2 zapisz osobno informację pochodzącą z wyniku i ograniczenie pochodzące z opisu jakości. Dla BP3 zaproponuj jedno pytanie o przebieg leczenia, bez proponowania zmiany dawkowania. Przykłady uczą porządkowania dokumentacji. Nie służą do wyznaczania progów ani oceny indywidualnej osoby.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.

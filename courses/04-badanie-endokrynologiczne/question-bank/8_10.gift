@@ -15,3 +15,21 @@
 ~Jako pewny dowód braku motywacji.
 ~Jako potwierdzenie nieskuteczności każdego leku.
 }
+
+::ENDO_08_10_04::Raport ABPM zawiera średnią nocną i zastrzeżenie dotyczące kompletności. Co należy przekazać? {
+=Średnią razem z ograniczeniem i nazwą metody.#Zapis liczbowy pozostaje związany z jakością materiału źródłowego.
+~Tylko średnią jako rozstrzygnięcie.#Obecność średniej nie usuwa zastrzeżenia.
+~Informację że badania nie wykonano.#Niekompletność nie oznacza braku rejestracji.
+}
+
+::ENDO_08_10_05::Dwa pomiary z różnych miejsc są podwyższone w tym samym okresie. Przebieg leczenia jest nieudokumentowany. Co wolno zapisać? {
+=Zgodny kierunek obserwacji i brak danych o przebiegu leczenia.#Oba ustalenia mają odrębne podstawy.
+~Potwierdzoną oporność leczenia.#Obserwacje nie potwierdzają wszystkich elementów definicji.
+~Ustaloną przyczynę hormonalną.#Nie ustalono etiologii samej rozbieżności lub zgodności pomiarów.
+}
+
+::ENDO_08_10_06::Przekazano ustne podsumowanie pomiarów domowych bez dokumentu i dat. Jak je oznaczyć? {
+=Jako zgłoszoną informację bez potwierdzonego raportu i okresu.#To odróżnia relację od źródłowych danych.
+~Jako potwierdzony raport domowy.#Raport nie został odczytany.
+~Jako pewny brak pomiarów domowych.#Brak dokumentu nie dowodzi że pomiarów nie wykonano.
+}

@@ -1,0 +1,5 @@
+id,zrodlo_a,zrodlo_b,ograniczenie,wniosek_cwiczacego,pytanie_do_zespolu
+BP1,Gabinet z datą,Dziennik domowy,Brak dat dziennika,,
+BP2,Średnia nocna ABPM,Opis jakości ABPM,Zapis nocny niekompletny,,
+BP3,Wartości gabinetowe,Wartości poza gabinetem,Niepełna historia leczenia,,
+BP4,Notatka z przekazania,Brak dołączonego raportu,Metoda i okres nieustalone,,
