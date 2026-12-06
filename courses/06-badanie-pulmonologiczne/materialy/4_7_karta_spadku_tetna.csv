@@ -1,0 +1,5 @@
+id,tetno_przy_zakonczeniu,tetno_w_odpoczynku,czas_s,warunki,wniosek
+HR1,150,128,60,Aktywny odpoczynek,22/min w pierwszej minucie
+HR2,150,128,120,Nie opisano,22/min w drugiej minucie
+HR3,143,128,60,Siedzenie bez ruchu,15/min od zakończenia; maksimum 150/min to inna podstawa
+HR4,,128,60,Sygnał nieczytelny,Zmiana niepotwierdzona
