@@ -1,0 +1,5 @@
+id,Tg,TgAb,kontekst,wniosek
+TG1,Dwa wyniki,Dwa wyniki,Ta sama metoda i jednostka,Można zestawić opis techniczny bez rozpoznania
+TG2,Bieżący,Wcześniejszy,Inne daty,Brak potwierdzenia aktualnych TgAb
+TG3,Dwa wyniki,Podane,Różne metody,Nie potwierdzono porównywalności
+TG4,Skrót niejednoznaczny,Dwa pola w źródle,Sprawdź pełny raport,Nie przypisuj liczby do niewłaściwego oznaczenia

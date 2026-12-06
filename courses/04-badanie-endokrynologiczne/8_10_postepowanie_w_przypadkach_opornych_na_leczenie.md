@@ -272,6 +272,19 @@ W [karcie metabolitów witaminy D (CSV)](materialy/8_10_karta_metabolitow_witami
 
 Na [karcie peptydu C i glikemii (CSV)](materialy/8_10_karta_peptydu_c_i_glikemii.csv) zapisz odrębnie: co oznaczono, kiedy, z jakim kontekstem i czego nie ustalono. Dla PC2 i PC3 przygotuj dwa zdania do przekazania bez imputowania brakującej glikemii. Ćwiczenie opiera się na fikcyjnych raportach. Nie ustalamy progów, sposobu zlecania badania ani zmiany leczenia.
 
+### 3.19. Tyreoglobulina po leczeniu raka tarczycy: wynik, przeciwciała i porównywalność
+
+**Cel:** rozdzielić wartość tyreoglobuliny (Tg), informację o przeciwciałach anty-Tg (TgAb) i warunki porównania kolejnych pomiarów. Zalecenie ATA dla dorosłych po leczeniu zróżnicowanego raka tarczycy [21, zalecenie 47] omawia Tg i TgAb oddzielnie: obecność przeciwciał może zakłócać część oznaczeń Tg, a wyniki seryjne zależą od metody. Nie używaj wyniku TgAb z innej daty zamiast informacji z bieżącego pobrania. Jeśli oceniasz opis trendu, sprawdź nazwę oznaczenia, daty, metodę i jednostki oraz kontekst leczenia i TSH podany w dokumentacji. Wspólna jednostka nie potwierdza zgodności metod. Bez tych informacji opisz brak, zamiast potwierdzać trend.
+
+| Karta | Fikcyjna sytuacja | Co można przekazać |
+| --- | --- | --- |
+| TG1 | Z dwóch udokumentowanych pobrań są Tg i TgAb. Raporty identyfikują to samo laboratorium, metodę i jednostkę. | Dane techniczne można zestawić wraz z odnotowanym kontekstem. Z liczb nie wynika samoistnie rozpoznanie ani sposób leczenia. |
+| TG2 | Bieżące Tg opisano bez TgAb. W karcie jest wcześniejszy wpis „TgAb nie wykryto”. | Oddziel daty. Nie opisuj bieżącej próbki jako wolnej od przeciwciał na podstawie starego wpisu. |
+| TG3 | Dwa wyniki Tg mają tę samą jednostkę, ale pochodzą z różnych metod. | Zapisz fakt zmiany metody; nie nazywaj różnicy między liczbami potwierdzonym trendem. |
+| TG4 | W raporcie Tg i TgAb są osobnymi pozycjami, ale skrót w notatce zawiera tylko słowo „tyreoglobulina” bez oznaczenia pola. | Wróć do raportu źródłowego. Nie podstawiaj wyniku przeciwciał w miejsce Tg. |
+
+W [karcie Tg i TgAb (CSV)](materialy/8_10_karta_tyreoglobuliny_i_przeciwcial.csv) ustal dla TG2, której informacji brakuje dla aktualnego pobrania, a dla TG3, co ogranicza porównanie. Ćwiczenie dotyczy przekazania dokumentacji po leczeniu zróżnicowanego raka tarczycy u dorosłych. Nie jest planem badań, nie obejmuje progów i nie powinno być automatycznie stosowane po innym leczeniu tarczycy.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -314,3 +327,4 @@ Na [karcie peptydu C i glikemii (CSV)](materialy/8_10_karta_peptydu_c_i_glikemii
 20. Holt RIG, DeVries JH, Hess-Fischl A, et al. The Management of Type 1 Diabetes in Adults. The Updated 2026 Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD). Diabetes Care. 2026;49(12):2124–2165. [doi:10.2337/dci26-0122](https://diabetesjournals.org/care/article/doi/10.2337/dci26-0122/172498). Wydanie EN, ryc. 1; odczyt 6 XII 2026. Przywołano kontekst laboratoryjny w opiece nad dorosłymi, nie algorytm leczenia.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.
+21. Ringel MD, Sosa JA, Baloch Z, et al. 2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer. Thyroid. 2025;35(8):841–985. [doi:10.1177/10507256251363120](https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/). Zalecenie 47 i omówienie metod Tg/TgAb, wydanie EN; odczyt 6 XII 2026. Przywołano porównywalność raportów, nie zalecenia leczenia.
