@@ -1,0 +1,5 @@
+id,opublikowane_raporty,relacja,dowod_do_sprawdzenia
+RB1,Jeden raport z dwóch baz,Duplikat rekordu,DOI i dane bibliograficzne
+RB2,Dwa odrębne raporty,Jedno badanie,Numer rejestracji i nabór
+RB3,Dwa odrębne raporty,Powiązanie niepotwierdzone,Ośrodki i daty rekrutacji
+RB4,Dwa odrębne raporty,Jedno badanie różne wyniki,Osobny wynik i wspólny nabór

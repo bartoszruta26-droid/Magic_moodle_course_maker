@@ -27,3 +27,21 @@
 ~Badanie z pewnością wykluczono.#Oczekiwanie nie jest odmową włączenia.
 ~Badanie już współtworzy wynik analizy.#Nie potwierdzono włączenia.
 }
+
+::NAT_1_7_RB_01::Dwie publikacje mają różne DOI oraz ten sam numer badania i opis naboru. Jedna omawia późniejszą obserwację. Co zapisujesz? {
+=Dwa raporty przypisane jednemu badaniu z odrębnymi okresami obserwacji.#Różne publikacje nie muszą oznaczać niezależnych prób.
+~Dwa niezależne badania z powodu różnicy DOI.#DOI identyfikuje publikację.
+~Trzeba usunąć nowszy raport jako duplikat rekordu.#Może zawierać dodatkowe wyniki.
+}
+
+::NAT_1_7_RB_02::W dwóch raportach powtarzają się nazwiska autorów, ale brakuje jasnego powiązania prób. Jaki zapis jest właściwy? {
+=Stan niepotwierdzony i wskazanie danych do porównania.#Sprawdź identyfikator, miejsce i nabór; wspólni autorzy nie rozstrzygają.
+~Jedno badanie, ponieważ autorzy są ci sami.#Ten sam zespół może wykonać różne badania.
+~Dwa niezależne badania, ponieważ są dwa artykuły.#Dwa artykuły nie rozstrzygają relacji.
+}
+
+::NAT_1_7_RB_03::Dlaczego po połączeniu raportów tego samego badania nadal zachowujesz drugi raport? {
+=Może zawierać osobne dane o obserwacji lub działaniach niepożądanych.#Grupowanie źródeł nie oznacza ich odrzucenia.
+~Żeby dodać ponownie tę samą grupę uczestników do analizy.#To podwójne liczenie.
+~Bo wtedy nie trzeba wskazywać źródła konkretnego wyniku.#Każdy wynik powinien być identyfikowalny.
+}

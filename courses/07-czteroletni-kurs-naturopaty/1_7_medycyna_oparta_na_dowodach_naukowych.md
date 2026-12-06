@@ -207,6 +207,21 @@ Pytanie PICO należy przełożyć na synonimy, terminy indeksowane i operatory l
 Odnośniki społecznościowe są adresami wyszukiwania, a nie zweryfikowanymi pojedynczymi nagraniami. Przed wykorzystaniem należy sprawdzić autora, treść, datę, napisy i licencję.
 
 
+### 1.7.28.1. Dwie publikacje mogą opisywać jedno badanie
+
+Przy wyszukiwaniu otrzymujesz rekordy bibliograficzne. Dwa rekordy mogą odsyłać do tej samej publikacji; odrębne publikacje mogą z kolei opisywać tę samą próbę. To dwa różne etapy porządkowania. Powtórzony rekord usuwasz z listy bibliograficznej po potwierdzeniu tożsamości publikacji. Odrębnych raportów jednego badania nie wyrzucasz: grupujesz je, bo mogą opisywać inne wyniki lub momenty obserwacji. Uczestników tego samego badania nie liczysz ponownie tylko dlatego, że przybył artykuł.
+
+| Karta | Fikcyjna sytuacja | Zapis w arkuszu |
+| --- | --- | --- |
+| RB1 | Dwie bazy pokazują ten sam DOI, artykuł i numer stron. | Jeden raport, dwa ślady pochodzenia rekordu. |
+| RB2 | Dwa artykuły mają różne DOI, ale podają ten sam numer rejestracji, ośrodki i daty naboru. Jeden opisuje krótszą, drugi dłuższą obserwację. | Dwa raporty grupowane pod jednym badaniem; zachowaj różne punkty obserwacji. |
+| RB3 | Dwaj autorzy się powtarzają, lecz ośrodki i daty naboru są odmienne. Nie podano numeru rejestracyjnego. | Autorstwo nie wystarcza do połączenia. Oznacz związek jako niepotwierdzony i wskaż, co trzeba sprawdzić. |
+| RB4 | Ta sama próba ma pełny artykuł o głównym wyniku i osobny raport o działaniach niepożądanych. | Zachowaj oba źródła według wyniku; wspólnego naboru nie traktuj jako drugiego niezależnego badania. |
+
+Wypełnij [kartę łączenia raportów (CSV)](media/1_7_karta_laczenia_raportow.csv), wskazując numer badania oraz identyfikator publikacji w oddzielnych polach. Jeśli dwa raporty różnią się liczebnością, zanotuj, do którego wyniku, okresu lub podzbioru odnosi się każda liczba. Nie rozstrzygaj sporu wyborem większej próby albo dogodniejszego wyniku. Te przykłady uczą porządkowania dowodów, a nie skuteczności którejkolwiek metody.
+
+Lefebvre C, Glanville J, Briscoe S, et al. Searching for and selecting studies. W: Cochrane Handbook for Systematic Reviews of Interventions. [Rozdział 4, §4.6.1–4.6.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04). Odczyt 6 XII 2026; źródło metodyczne EN, omówienie autorskie PL.
+
 ## 1.7.29. Przyczynowość i czynniki zakłócające
 
 Zależność statystyczna nie przesądza o przyczynowości. W badaniu aktywności fizycznej stan zdrowia wyjściowego może wpływać zarówno na możliwość ćwiczenia, jak i późniejsze ryzyko hospitalizacji. Porównanie osób aktywnych i nieaktywnych bez uwzględnienia tego czynnika może zawyżać oszacowanie korzyści. Diagram przyczynowy pomaga określić założenia analizy, lecz sam nie potwierdza ich prawdziwości.
