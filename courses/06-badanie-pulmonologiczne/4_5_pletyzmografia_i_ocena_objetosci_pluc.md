@@ -1,0 +1,51 @@
+# 4.5. Pletyzmografia i ocena objętości płuc
+
+**Status:** szkic do niezależnego przeglądu klinicznego i pilotażu w Moodle. Nie jest instrukcją samodzielnego przeprowadzenia badania ani podstawą rozpoznania. Po ćwiczeniu nazwiesz TLC, RV i FRC, odróżnisz metodę od wyniku oraz wskażesz, co jeszcze trzeba ustalić przed opisaniem wzorca.
+
+## 1. Co mierzy pracownia?
+
+| Skrót | Jak go odczytać? | Pułapka w notatce |
+| --- | --- | --- |
+| TLC | Całkowita pojemność płuc: ilość gazu w płucach po maksymalnym wdechu. | Nie jest tym samym co pojemność życiowa; obejmuje także objętość zalegającą. |
+| RV | Objętość zalegająca po maksymalnym wydechu. | Nie pojawia się w wyniku jako objętość, którą można wydmuchać do spirometru. |
+| FRC | Czynnościowa pojemność zalegająca: objętość po spokojnym wydechu. | „Po wydechu” bez opisu nie rozstrzyga, czy chodzi o spokojny, czy maksymalny wydech. |
+
+W uproszczonym przykładzie rachunkowym FRC jest sumą RV i wydechowej objętości zapasowej, a TLC jest sumą RV i pojemności życiowej [1]. Odczytując raport, nie składaj wartości z różnych dni, metod lub nieporównywalnych prób tylko dlatego, że równanie arytmetyczne jest znane.
+
+## 2. Metoda, jakość, dopiero potem interpretacja
+
+Pletyzmografia wykorzystuje zmiany ciśnienia w kabinie do oszacowania objętości gazu w klatce piersiowej; pracownia łączy ten pomiar z odpowiednimi manewrami objętościowymi [1]. Metody rozcieńczenia lub wypłukiwania gazu opierają się na mieszaniu gazu z wentylowanymi przestrzeniami. Zwłaszcza przy niejednorodnej wentylacji metody mogą dać różne wyniki. Różnica nie jest sama w sobie dowodem usterki ani rozstrzygnięciem przyczyny. Zapisz metodę, uwagi o jakości i to, czy raport podaje zakres odniesienia. Nie zastępuj niepełnego badania liczbami z innej metody.
+
+```mermaid
+flowchart TD
+    A["Zidentyfikuj metodę i ocenę jakości"] --> B{"Czy TLC jest dostępna i ocenialna?"}
+    B -->|Nie| C["Zapisz ograniczenie; nie potwierdzaj restrykcji na podstawie samej FVC"]
+    B -->|Tak| D["Odczytaj TLC względem właściwego odniesienia"]
+    D --> E["Oddzielnie opisz RV lub RV/TLC i kontekst"]
+    C --> F["Przekaż obserwację i granicę wniosku"]
+    E --> F
+```
+
+**Tekstowy odpowiednik:** ustal metodę i jakość. Jeżeli TLC jest nieoznaczona lub próba nie jest ocenialna, nie potwierdzaj wzorca restrykcyjnego z samej FVC. Jeśli TLC jest dostępna, porównaj ją z odniesieniem podanym przy danej metodzie i populacji, a następnie odczytaj RV oraz stosunek RV/TLC w kontekście całego raportu [2].
+
+## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
+
+Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.
+
+Przykładowe pytanie do pracowni: „Czy możemy uzyskać ocenialną TLC i odczytać ją razem z RV oraz spirometrią?”. Decyzję o zasadności badania i metodzie podejmuje właściwy zespół kliniczny. W tym szkicu nie omawiamy kwalifikacji pacjenta do kabiny ani techniki wykonywania manewrów.
+
+| Przykład fikcyjny | Wniosek ćwiczeniowy |
+| --- | --- |
+| OP1: obniżona FVC, brak TLC | Odnotuj brak potrzebnej objętości; nie pisz „restrykcja potwierdzona”. |
+| OP2: TLC w zakresie odniesienia, odnotowany podwyższony RV/TLC | Wyróżnij zwiększony udział objętości zalegającej bez twierdzenia, że TLC jest podwyższona. |
+| OP3: różne FRC z dwóch metod, jedna bez komentarza o jakości | Zgłoś rozbieżność i brak oceny jakości; nie obliczaj z nich średniej. |
+| OP4: raport podaje RV 1,8 l i objętość zapasową wydechową 0,7 l z tej samej fikcyjnej próby | FRC w ćwiczeniu wynosi 2,5 l; bez danych odniesienia nie oceniaj jej klinicznie. |
+
+W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpierw zasłoń odpowiedzi. Każdy wiersz opisz w dwóch zdaniach: „co potwierdza raport” i „czego nie potwierdza”. [Trzy pytania GIFT](question-bank/4_5.gift) są źródłowym plikiem z kluczem dla prowadzącego, nie gotowym quizem uczestnika.
+
+## 4. Materiały i źródła
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Publikacja ERS](https://publications.ersnet.org/content/erj/62/4/2201519). EN; odczyt 6 XII 2026. Części o definicjach i porównaniu metod FRC; polska alternatywa w §§1–2.
+2. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60(1):2101499. [Publikacja ERS, ryc. 10](https://publications.ersnet.org/content/erj/60/1/2101499/). EN; odczyt 6 XII 2026. Materiał międzynarodowy; nie zastępuje lokalnej procedury ani opisu pracowni.
+
+Nie kopiowano rycin wydawcy ani nagrań. Schemat jest autorskim streszczeniem toku ćwiczenia. Do dalszej pracy: kontrola jakości raportu pracowni, osobna recenzja kliniczna i test Moodle.

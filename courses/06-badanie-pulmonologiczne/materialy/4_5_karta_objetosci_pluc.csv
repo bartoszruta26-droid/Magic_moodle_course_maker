@@ -1,0 +1,5 @@
+id,warunek,wniosek_cwiczeniowy,granica
+OP1,Obniżona FVC i brak TLC,Oznacz brak TLC,Restrykcja niepotwierdzona
+OP2,TLC w zakresie i podwyższony RV/TLC,Oddziel udział RV od całkowitej pojemności,Nie nazywaj TLC podwyższoną
+OP3,Dwie metody FRC i brak opisu jakości jednej,Ustal porównywalność,Bez uśredniania
+OP4,RV 1.8 l i ERV 0.7 l w jednej próbce,FRC 2.5 l ćwiczeniowo,Brak danych odniesienia

@@ -1,0 +1,19 @@
+$CATEGORY: Pulmonologia/4.5 Objetosci pluc
+
+::PULM_04_05_01::Co można zapisać przy obniżonej FVC i bez oznaczenia TLC? {
+=Nie potwierdzono wzorca restrykcyjnego na podstawie tej obserwacji.
+~Potwierdzono wzorzec restrykcyjny bez dodatkowych danych.
+~Brak TLC oznacza prawidłowe objętości płuc.
+}
+
+::PULM_04_05_02::W tym samym fikcyjnym pomiarze RV to 1,8 l, a wydechowa objętość zapasowa to 0,7 l. Co obejmuje ćwiczeniowy zapis? {
+=FRC wynosi 2,5 l; bez odniesienia nie oceniamy jej klinicznie.
+~TLC wynosi 2,5 l i jest prawidłowa.
+~FRC jest równa samemu RV niezależnie od innych danych.
+}
+
+::PULM_04_05_03::Co opisać najpierw, gdy dwie metody dały różną FRC? {
+=Metody i jakość prób, zanim rozstrzygnie się znaczenie różnicy.
+~Średnią obu wartości jako wspólną FRC.
+~Pewną przyczynę chorobową na podstawie samej rozbieżności.
+}
