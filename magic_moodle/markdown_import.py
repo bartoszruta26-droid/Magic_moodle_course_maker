@@ -76,9 +76,9 @@ def _mixed_outline_title(
     children: Iterable[Token], emphasis: set[str], breaks: set[str], tag: str
 ) -> str | None:
     """Recover a formatted number only when it precedes link, code or image markup."""
-    # An explicitly numbered topic at the wrong level is still recognized so the
+    # An explicitly numbered module or topic at the wrong level is recognized so the
     # outline validator can report the wrong heading level.
-    patterns = (MODULE_RE, TOPIC_RE) if tag == "h2" else (TOPIC_RE,) if tag in TOPIC_HEADING_TAGS else ()
+    patterns = (MODULE_RE, TOPIC_RE) if tag in TOPIC_HEADING_TAGS else ()
     if not patterns:
         return None
     plain: list[str] = []
@@ -168,9 +168,16 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
     inside_topic = False
 
     for index, tag, title in _top_level_headings(outline):
-        module_match = MODULE_RE.match(title) if tag == "h2" else None
+        module_match = MODULE_RE.match(title) if tag in TOPIC_HEADING_TAGS else None
         if module_match:
+            if tag in {"h4", "h5", "h6"} and inside_topic:
+                # A module-like example in an existing lesson is still prose.
+                continue
             number = int(module_match.group(1))
+            if tag != "h2":
+                raise MarkdownImportError(
+                    f"Wiersz {index + 1}: moduł {number} wymaga nagłówka H2."
+                )
             if number in seen_module_numbers:
                 raise MarkdownImportError(f"Wiersz {index + 1}: powtórzony numer modułu {number}.")
             seen_module_numbers.add(number)
