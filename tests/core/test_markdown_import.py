@@ -917,3 +917,23 @@ def test_outline_reports_wrong_level_for_explicit_number_without_final_period(tm
     )
     with pytest.raises(MarkdownImportError, match=r"Wiersz 3: temat 1\.1 wymaga nagłówka H3"):
         parse_outline(source)
+
+
+@pytest.mark.parametrize("heading", [
+    "### 1.2.3 Podsekcja",
+    "#### 1.2.3 Podsekcja",
+    "### **1.2.3** [Podsekcja](https://example.test/outline)",
+])
+def test_three_part_heading_without_final_period_is_not_a_lesson(tmp_path, heading):
+    source_dir = tmp_path / "source"
+    source_dir.mkdir()
+    outline = source_dir / "course.md"
+    outline.write_text(
+        f"## Moduł 1. Wprowadzenie\n\n{heading}\n\n### 1.2. 3 etapy pracy\n",
+        encoding="utf-8",
+    )
+    (source_dir / "1_2_etapy.md").write_text("Treść niezależnej lekcji.\n", encoding="utf-8")
+    report = import_markdown_course(outline, tmp_path / "out")
+    assert report["topics_in_outline"] == report["activities_created"] == 1
+    assert not report["missing_topics"] and not report["unlisted_sources"]
+    assert report["activities"][0]["title"] == "3 etapy pracy"

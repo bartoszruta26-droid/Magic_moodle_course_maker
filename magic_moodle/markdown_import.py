@@ -17,7 +17,7 @@ from markdown_it.token import Token
 
 MODULE_RE = re.compile(r"^Moduł\s+(\d+)\.\s*(.+?)\s*$", re.IGNORECASE)
 # A third contiguous numeric component is a subsection, not a lesson title.
-TOPIC_RE = re.compile(r"^(\d+)\.(\d+)(?:\.(?!\d+(?:\.|$))\s*|\s+)(.+?)\s*$")
+TOPIC_RE = re.compile(r"^(\d+)\.(\d+)(?:\.(?!\d+(?:[.\s]|$))\s*|\s+)(.+?)\s*$")
 TOPIC_HEADING_TAGS = {"h2", "h3", "h4", "h5", "h6"}
 SOURCE_RE = re.compile(r"^(\d+)_(\d+)_.*\.(?:md|markdown)$", re.IGNORECASE)
 MAX_SOURCE_BYTES = 10 * 1024 * 1024
