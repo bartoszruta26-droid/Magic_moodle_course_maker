@@ -55,6 +55,18 @@ def native_scan(executable, data, *, asm=False):
     return ("ok", result)
 
 
+def rust_ffi_runner(scan):
+    from .native_scan import ScanError
+    def run(data):
+        try:
+            return ("ok", scan(data))
+        except ScanError as exc:
+            if str(exc) not in ("too_large", "invalid_utf8"):
+                raise
+            return (str(exc), None)
+    return run
+
+
 def fixtures():
     rng = random.Random(20261204)
     result = [b"", b"\n", b"\r\n", "Żółć😀\n".encode(), b"\xff", b"\xc0\x80",
@@ -114,6 +126,7 @@ def main():
     parser.add_argument("--rust", type=Path, required=True)
     parser.add_argument("--cpp", type=Path, required=True)
     parser.add_argument("--cpp-library", type=Path)
+    parser.add_argument("--rust-library", type=Path)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     runners = {"rust": lambda d: native_scan(args.rust, d),
@@ -123,12 +136,17 @@ def main():
     if library is not None:
         from .native_cpp_ffi import CppFFIScan
         runners.update(cpp_ffi=CppFFIScan(library), asm_ffi=CppFFIScan(library, asm=True))
+    rust_library = args.rust_library.resolve(strict=True) if args.rust_library else None
+    if rust_library is not None:
+        from .native_scan_ffi import RustFFIScan
+        runners["rust_ffi"] = rust_ffi_runner(RustFFIScan(rust_library))
     count = compare(runners)
     result = {"source_sha": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
               "python": platform.python_version(), "platform": platform.platform(),
               "semantic_cases_passed": count, "reports": [measure(runners, size) for size in (1024, 1048576, 8388608)],
               "cpp_library_sha256": hashlib.sha256(library.read_bytes()).hexdigest() if library else None,
-              "scope": "UTF8_and_LF_scan_CLI_includes_startup_FFI_excludes_library_load" if library else "UTF8_and_byte_count_only_including_subprocess_overhead",
+              "rust_library_sha256": hashlib.sha256(rust_library.read_bytes()).hexdigest() if rust_library else None,
+              "scope": "UTF8_and_LF_scan_CLI_includes_startup_FFI_excludes_library_load" if library or rust_library else "UTF8_and_byte_count_only_including_subprocess_overhead",
               "decision": "measurement_only_no_native_backend_activation"}
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n", encoding="utf-8")

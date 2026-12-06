@@ -6,6 +6,9 @@ on:
       - "native/**"
       - "magic_moodle/native_scan_experiment.py"
       - "magic_moodle/native_cpp_ffi.py"
+      - "magic_moodle/native_scan.py"
+      - "magic_moodle/native_scan_ffi.py"
+      - "tests/core/test_native_scan_ffi.py"
       - "tests/core/test_native_cpp_ffi.py"
       - "tests/core/test_native_scan_experiment.py"
       - ".github/workflows/native-cross-language.yml"
@@ -46,8 +49,9 @@ jobs:
       - name: Real Python C++ and ASM FFI differential checks
         env:
           MM_CPP_FFI: build/native-cpp/libmm_scan_ffi.so
-        run: python -m pytest -q tests/core/test_native_scan_experiment.py tests/core/test_native_cpp_ffi.py
-      - run: python -m magic_moodle.native_scan_experiment --rust native/rust/target/release/mm-scan --cpp build/native-cpp/mm-scan-cpp --cpp-library build/native-cpp/libmm_scan_ffi.so --output build/performance/native-scan.json
+          MM_RUST_FFI: native/rust/target/release/libmm_scan.so
+        run: python -m pytest -q tests/core/test_native_scan_experiment.py tests/core/test_native_cpp_ffi.py tests/core/test_native_scan_ffi.py
+      - run: python -m magic_moodle.native_scan_experiment --rust native/rust/target/release/mm-scan --cpp build/native-cpp/mm-scan-cpp --cpp-library build/native-cpp/libmm_scan_ffi.so --rust-library native/rust/target/release/libmm_scan.so --output build/performance/native-scan.json
       - uses: actions/upload-artifact@v4
         with:
           name: native-scan-${{ github.sha }}

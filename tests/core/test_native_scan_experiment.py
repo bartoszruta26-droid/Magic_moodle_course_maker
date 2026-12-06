@@ -47,3 +47,18 @@ def test_multiple_ffi_variants_have_paired_samples():
     row = measure({"cpp_ffi": python_scan, "asm_ffi": python_scan}, 1024)
     assert set(row["timings"]) == {"python", "cpp_ffi", "asm_ffi"}
     assert all(len(value["samples_ns"]) == 30 for value in row["timings"].values())
+
+
+def test_rust_ffi_result_normalization():
+    from magic_moodle.native_scan import reference_scan
+    from magic_moodle.native_scan_experiment import rust_ffi_runner
+    assert compare({"rust_ffi": rust_ffi_runner(reference_scan)}) >= 100
+
+
+def test_rust_ffi_unexpected_errors_are_not_hidden():
+    from magic_moodle.native_scan import ScanError
+    from magic_moodle.native_scan_experiment import rust_ffi_runner
+    def broken(data):
+        raise ScanError("unexpected")
+    with pytest.raises(ScanError, match="unexpected"):
+        rust_ffi_runner(broken)(b"x")
