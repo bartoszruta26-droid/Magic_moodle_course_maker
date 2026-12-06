@@ -111,6 +111,19 @@ Przekazanie „wieczorny kortyzol podwyższony” nie mówi jeszcze, kiedy i w j
 
 Uzupełnij [kartę identyfikacji czasu i wyniku (CSV)](materialy/8_10_karta_czasu_kortyzolu_w_slinie.csv). W KS1 rozdziel czas pobrania i przyjęcia. W KS2 zapisz jedno pytanie o warunki pomiaru, bez projektowania nowego pobrania. To ćwiczenie z dokumentacji i przekazania, nie instrukcja kliniczna ani samodzielna interpretacja wyniku.
 
+### 3.7. Wolny kortyzol w moczu: wynik i kompletność zbiórki to różne informacje
+
+Opis „w granicach odniesienia” dotyczy oznaczenia w przekazanym materiale. Nie rozstrzyga samodzielnie, czy zbiórka obejmowała cały deklarowany okres. W dokumentacji odróżnij wynik z jego jednostką i zakresem laboratorium, deklarowany okres zbiórki, oraz odrębną informację o kompletności. Wytyczna Endocrine Society [8] wskazuje objętość i kreatyninę w moczu jako dane pomocnicze; nie zastępują one odnotowanego pominięcia części zbiórki. Nowszy konsensus [7] podkreśla także zmienność UFC między zbiórkami i znaczenie czynności nerek dla interpretacji. Ćwiczenie nie ustala kryterium klinicznego kompletności ani wskazań do powtórzenia badania.
+
+| Karta | Fikcyjna informacja | Co przekazać i czego nie wnioskować |
+| --- | --- | --- |
+| ZU1 | Raport oznacza wynik jako mieszczący się w zakresie, a w notatce zgłoszono nieoddaną część zbiórki. | Zachowaj obie informacje oraz ich źródła. Nie używaj wyniku do przedstawienia badania jako prawidłowo przeprowadzonego. |
+| ZU2 | Dostępna jest objętość, lecz brak zapisu o czasie zakończenia i kompletności. | Zapisz brak tych informacji; sama objętość nie wypełnia braku w metryce. |
+| ZU3 | Dostępne są dwa odmienne wyniki, a zastrzeżenie dotyczy jednej z dwóch zbiórek. | Przypisz uwagę do właściwej daty i raportu. Nie wybieraj wyniku dogodniejszego ani nie zastępuj niepełnego zapisu średnią. |
+| ZU4 | Skrót w karcie wizyty nie zawiera jednostek i przypisuje porównywanym wynikom tę samą metodę, której nie potwierdzono. | Oddziel skrót od dokumentów źródłowych i dopisz, czego nie ustalono. Nie traktuj porównania jako oceny przebiegu choroby. |
+
+W [karcie kompletności zbiórki (CSV)](materialy/8_10_karta_kompletnosci_zbiorki_ufc.csv) wskaż, w którym przypadku brak danych i w którym istnieje udokumentowane zastrzeżenie. Na koniec ułóż jedno zdanie przekazania: „W raporcie źródłowym odnotowano X; kompletność dokumentacji Y; interpretacja należy do zespołu prowadzącego”. Nie uzupełniaj pustego pola domysłem.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -125,5 +138,7 @@ Uzupełnij [kartę identyfikacji czasu i wyniku (CSV)](materialy/8_10_karta_czas
 6. Melmed S, di Filippo L, Fleseriu M, et al. [Consensus on acromegaly therapeutic outcomes: an update](https://www.nature.com/articles/s41574-025-01148-2). Nat Rev Endocrinol. 2025;21(11):718–737. doi:10.1038/s41574-025-01148-2. Zakres: interpretacja obserwacji po leczeniu, EN; odczyt 6 XII 2026.
 
 7. Fleseriu M, Auchus R, Bancos I, et al. Consensus on diagnosis and management of Cushing’s disease: a guideline update. Lancet Diabetes Endocrinol. 2021;9(12):847–875. [doi:10.1016/S2213-8587(21)00235-7](https://doi.org/10.1016/S2213-8587(21)00235-7). Zakres: pora późnowieczornego oznaczenia w ślinie i ograniczenia zespołu interpretującego. EN; odczyt 6 XII 2026.
+
+8. Nieman LK, Biller BMK, Findling JW, et al. The diagnosis of Cushing’s syndrome: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab. 2008;93(5):1526–1540. [doi:10.1210/jc.2008-0125](https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/). Sekcja o UFC, kompletności i ograniczeniach interpretacji; historyczne źródło EN, zestawione z konsensusem [7]. Odczyt 6 XII 2026.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.

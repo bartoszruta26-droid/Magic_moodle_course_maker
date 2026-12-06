@@ -87,3 +87,21 @@
 ~Założyć typową godzinę snu.#To wprowadza niepotwierdzoną informację.
 ~Traktować brak kontekstu jako potwierdzenie choroby.#Brak danych ogranicza wniosek, a nie przesądza rozpoznania.
 }
+
+::ENDO_8_10_ZU_01::Raport oznacza UFC jako wynik w zakresie, ale dokumentacja podaje pominięcie części zbiórki. Co przekazujesz? {
+=Oznaczenie wyniku wraz z osobną uwagą o niepełnej zbiórce.#Zakres wyniku nie potwierdza kompletności materiału.
+~Tylko informację o wyniku w zakresie.#Pominięcie uwagi zmienia sens przekazania.
+~Wykluczenie zaburzenia.#Ten zapis nie jest rozpoznaniem ani wykluczeniem.
+}
+
+::ENDO_8_10_ZU_02::W raporcie zapisano objętość, ale nie odnotowano końca ani kompletności zbiórki. Co oznaczasz? {
+=Brak potwierdzenia czasu i kompletności, przy zachowaniu podanej objętości.#Objętość to osobna informacja.
+~Zbiórka kompletna, bo laboratorium podało objętość.#Nie można tak zastąpić braków metryki.
+~Zbiórka na pewno niekompletna.#Brak potwierdzenia nie jest udokumentowanym pominięciem.
+}
+
+::ENDO_8_10_ZU_03::Dwa wyniki pochodzą z osobnych zbiórek. Zastrzeżenie dotyczy pierwszej. Jak je zapiszesz? {
+=Przypiszę zastrzeżenie do pierwszego raportu i zachowam dane obu.#Uwaga dotycząca jednej zbiórki nie opisuje automatycznie drugiej.
+~Przypiszę zastrzeżenie do obu bez sprawdzania.#To rozszerza informację poza jej źródło.
+~Zapiszę jedynie średnią wyników bez zastrzeżenia.#Średnia nie zastępuje udokumentowania ograniczenia.
+}

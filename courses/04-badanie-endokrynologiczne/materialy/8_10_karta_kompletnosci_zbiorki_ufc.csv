@@ -1,0 +1,5 @@
+id,raport,warunki,przekazanie
+ZU1,W zakresie,Pominięta część zbiórki,Przekaż wynik i zastrzeżenie
+ZU2,Objętość podana,Brak danych o końcu i kompletności,Nie uzupełniaj braku objętością
+ZU3,Dwa wyniki,Zastrzeżenie dotyczy jednej zbiórki,Przypisz zastrzeżenie do właściwego raportu
+ZU4,Streszczenie bez jednostek,Metoda niepotwierdzona,Sprawdź oba raporty źródłowe
