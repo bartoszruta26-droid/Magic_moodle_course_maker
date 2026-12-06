@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-06T04:29:18.971Z",
+  "lastUpdatedUtc": "2026-12-06T05:27:27.335Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "02d587a70c7467187cfb107dab77d65d832a2445",
+  "verifiedContentHead": "637b60469818ca34cb647445a0b5346aa7e23d8c",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "db2a7ec29ad1d79b604f0ce3436e205bb6902f6d",
+    "baseline": "90bfb5c8b2ae030786b1b954e4e411ea097b180d",
     "baselineCi": "not rerun",
     "mediaMetadataVerifiedNew": 1,
     "lessonMedia": {
@@ -21,7 +21,7 @@
       "2.5": 10,
       "2.6": 2,
       "2.7": 2,
-      "2.8": 9
+      "2.8": 10
     },
     "mediaPlayback": {
       "1038667317": "public Vimeo; first ~5.5 seconds progressed, English auto-caption track and timestamped transcript present; no full audio or syncing review; Spanish caption variant not counted",
@@ -39,7 +39,8 @@
       "PR II/1999/1/213": "metadata and separate Vatican Polish source; excerpt timing, playback, captions and reuse not confirmed",
       "PR II/1979/1/001H": "JP2online audio metadata PL MP3 36:59; separate PL text, part 3a; no playback, synchronisation, captions or reuse confirmed",
       "PR II/1997/1/207H": "PL MP3 59:34; date discrepancy in catalogue noted; official Polish text no. 5, playback/captions/reuse not verified",
-      "PR II/1979/1/005H": "JP2online PL MP3 37:11, place field discrepancy; PL text N/2/1/544; no playback, synchronisation, captions or reuse confirmed"
+      "PR II/1979/1/005H": "JP2online PL MP3 37:11, place field discrepancy; PL text N/2/1/544; no playback, synchronisation, captions or reuse confirmed",
+      "PR II/1979/1/048H": "JP2online PL MP3 42:42; separate PL text N/2/1/547, differing heading date noted. Playback, captions and reuse not verified."
     },
     "giftValidatedNew": 0,
     "giftValidatedBankTotal": 20,
@@ -110,23 +111,23 @@
         "formationScenarios": 4
       },
       "2.8": {
-        "chars": 72632,
-        "beforeSources": 59611,
-        "tables": 19,
+        "chars": 76361,
+        "beforeSources": 61878,
+        "tables": 20,
         "mermaid": 2,
         "svg": 1,
         "gift": 20,
-        "references": 27,
-        "cases": 68,
+        "references": 29,
+        "cases": 72,
         "videos": 1,
-        "state": "draft; nine distinct media entries, independent review and Moodle outstanding",
-        "audio": 8
+        "state": "draft; tenth distinct AV catalogue entry, playback/captions, independent review and Moodle outstanding",
+        "audio": 9
       }
     },
     "contentCi": "not verified at checkpoint",
     "giftValidatedBankScope": "lesson 2.8 only in this run",
-    "startedAtUtc": "2026-12-06T04:27:47.080Z",
-    "deadlineAtUtc": "2026-12-06T05:02:47.080Z",
+    "startedAtUtc": "2026-12-06T05:26:05.205Z",
+    "deadlineAtUtc": "2026-12-06T06:01:05.205Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1
   },
@@ -134,7 +135,7 @@
     {
       "id": "KAT-02-08-DRAFT",
       "state": "READY",
-      "work": "§2.13.1: Gniezno 1979, tekst PL i 9 AV. Następne: dziesiąty odrębny materiał, odtwarzanie/napisy, recenzja i Moodle."
+      "work": "§2.18: Błonia 1979, 10 AV z odrębnymi zapisami i alternatywami. Następne: nie dublować nagrań, sprawdzić odtwarzanie/napisy gdy dozwolone, niezależna recenzja i Moodle; rozważyć §2.9 jako następną lekcję kursu."
     },
     {
       "id": "KAT-02-07-DRAFT",
@@ -183,7 +184,8 @@
     }
   ],
   "commits": [
-    "02d587a70c7467187cfb107dab77d65d832a2445"
+    "02d587a70c7467187cfb107dab77d65d832a2445",
+    "637b60469818ca34cb647445a0b5346aa7e23d8c"
   ],
   "references": [
     "course.md",
@@ -192,9 +194,11 @@
     "audit/02_05_proba_moodle.md"
   ],
   "blobs": {
-    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "652c247dba38b21e03bf60c44806d09d1a362f40",
-    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "66ff7698956b07987fed54897f9f4f22e268c885"
+    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "a7a1f24f647cc9266298092d1a283ca449b8b1ac",
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "5d4a34d16920c748f33b4b53c6eb8db9ba607a4f",
+    "courses/kurs-katechetyczny/course.md": "5b83ea5c4784d08582ecd101a145754ef39e5ab2",
+    "courses/kurs-katechetyczny/assets/02_08_karta_bloni_1979.csv": "fb12907f063ce7706b31bdb30f0f5f6802174db5"
   },
-  "operationKey": "KAT-02-08-GNIEZNO-20261206T0430Z",
+  "operationKey": "6b11bfd89f108191997f2f618031f9e6|2026-12-06T05:30Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
