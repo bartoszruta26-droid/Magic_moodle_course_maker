@@ -441,6 +441,21 @@ Wypełnij [kartę punktu odniesienia GCS (CSV)](materialy/16_3_karta_gcs_punkt_o
 
 **Ćwiczenie:** na [karcie czasu obserwacji (CSV)](materialy/16_3_karta_czasu_obserwacji.csv) uzupełnij dla CH1 kolejność obserwacji, dla CH2 wniosek z zaznaczoną niepewnością, a dla CH4 przyczynę braku nowego punktu na osi czasu. W razie informacji o nowym pogorszeniu nie odkładaj zgłoszenia po to, by uzupełnić brakujące metadane. Ćwiczenie dotyczy czytania fikcyjnych wpisów, nie obsługi rzeczywistej dokumentacji.
 
+#### 8.5.3. Powtórny MoCA: zapisz wersję przed oceną różnicy
+
+**Cel ćwiczenia:** rozpoznać, kiedy dwa wpisy dokumentują porównywalną metodę, a kiedy do porównania brakuje informacji. MoCA Cognition opisuje alternatywne formularze do powtórnych badań, których rolą jest ograniczanie wpływu znajomości zadań. Nie jest to gwarancja braku efektu uczenia się ani podstawa do utożsamiania wszystkich wariantów. W dokumentacji odróżnij wersję równoważną tego samego narzędzia od adaptacji o innym zestawie zadań lub sposobie punktowania. Nazwa „MoCA” i sam mianownik nie zastępują tej informacji.
+
+| Karta | Fikcyjna dokumentacja | Co można z niej wywnioskować |
+| --- | --- | --- |
+| MP1 | Dwa wpisy z tą samą pełną wersją i językiem; druga ocena nastąpiła niedługo po pierwszej. | Zapisz odstęp i ponowne użycie tej samej wersji. Różnicy nie przypisuj automatycznie poprawie ani wyłącznie powtórzeniu. |
+| MP2 | Wpis wskazuje pełny formularz i jego wersję równoważną; w obu opisano język i warunki. | Można wskazać użycie alternatywnego formularza. Sama ta informacja nie rozstrzyga, czy różnica u danej osoby ma znaczenie kliniczne. |
+| MP3 | Pierwszy zapis identyfikuje wersję pełną, drugi wariant dostosowany do ograniczeń wzrokowych. | Zachowaj oba wyniki w ich oryginalnym opisie. Nie przeliczaj ich samodzielnie na wspólną skalę i nie wyciągaj trendu z samej różnicy. |
+| MP4 | Oba wpisy podają tylko nazwę testu; w jednym nie wiadomo, czy wynik zawiera korektę przewidzianą w instrukcji. | Zapis jest niewystarczający do prostego porównania. Najpierw ustal wersję i sposób punktowania u osoby odpowiedzialnej. |
+
+[Karta powtórnego przesiewu (CSV)](materialy/16_3_karta_powtornego_moca.csv). Zapisz także język, sposób przeprowadzenia, warunki badania i istotne ograniczenia. Są to ćwiczenia z odczytu dokumentacji, nie instrukcja wykonywania testu ani rozpoznawania otępienia. Treści chronionych formularzy, ich pytań i kluczy nie zamieszczono.
+
+**Źródło metodyczne:** MoCA Cognition. [MoCA Test FAQ](https://www.mocacognition.com/faq), sekcje o formularzach alternatywnych i korekcie punktacji, oraz [MoCA Paper Versions](https://www.mocacognition.com/moca-tools/moca-paper-tests), odczyt 6 XII 2026. Informacje wydawcy narzędzia, nie polska norma kompetencyjna ani zalecenie dotyczące konkretnej osoby.
+
 ## 9. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |

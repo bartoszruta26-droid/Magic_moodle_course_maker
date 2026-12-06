@@ -1,0 +1,5 @@
+id,wczesniej,pozniej,brakujacy_lub_istotny_kontekst,granica_wniosku
+MP1,pełna ta sama wersja,pełna ta sama wersja,krótki odstęp i znajomość formularza,nie rozstrzygaj przyczyny różnicy
+MP2,pełny formularz,udokumentowana wersja równoważna,język i warunki opisane,nie uznawaj różnicy za poprawę kliniczną bez kontekstu
+MP3,wersja pełna,wariant dla ograniczeń wzrokowych,inne zadania lub punktowanie,bez automatycznego przeliczenia
+MP4,niepodana wersja,niepodana wersja,nieznana korekta wyniku,uzupełnij zapis przed porównaniem
