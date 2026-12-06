@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-06T16:30:25.221Z",
+  "lastUpdatedUtc": "2026-12-06T17:36:11.632Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "fd6fb8a8b6fdc15ac6ada500ec54f77162742070",
+  "verifiedContentHead": "9160ce944d227759547ad56cfdc3ea4ad0551d85",
   "run": {
     "mode": "NATIVE",
-    "autopilotVersion": "0.43.3-6.8",
+    "autopilotVersion": "0.43.3-6.9",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "c32e61615b9b8555919a908bb730633d31fc0748",
+    "baseline": "24ed338230c2d6b048564f2bce5418adb8df3660",
     "baselineCi": "not rerun",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
@@ -126,14 +126,14 @@
         "audio": 9
       },
       "2.9": {
-        "chars": 28913,
-        "tables": 11,
+        "chars": 30694,
+        "tables": 12,
         "mermaid": 2,
         "mermaidRendered": false,
         "svg": 0,
         "gift": 20,
         "references": 9,
-        "cases": 39,
+        "cases": 43,
         "videos": 0,
         "audio": 1,
         "state": "partial; no independently reviewed draft or Moodle import"
@@ -141,8 +141,8 @@
     },
     "contentCi": "not run for this revision",
     "giftValidatedBankScope": "2.9 only; 60 feedback entries checked, GIFT unchanged",
-    "startedAtUtc": "2026-12-06T16:25:56.053Z",
-    "deadlineAtUtc": "2026-12-06T17:00:56.053Z",
+    "startedAtUtc": "2026-12-06T17:34:30.856Z",
+    "deadlineAtUtc": "2026-12-06T18:09:30.856Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1
   },
@@ -150,7 +150,7 @@
     {
       "id": "KAT-02-09-DRAFT",
       "state": "READY",
-      "work": "2.9 ma 19 pytań GIFT, 8 źródeł i jedno audio z odrębnym tekstem PL. Kontynuuj odrębną jednostkę; recenzja i Moodle otwarte."
+      "work": "2.9 ma 20 GIFT, 9 źródeł i 1 audio z alternatywą PL. §5.10: 4 karty OW o osobie i wyniku pracy. Następne: niezależna jednostka, recenzja i Moodle otwarte; nie dubluj źródeł i nagrań."
     },
     {
       "id": "KAT-02-08-DRAFT",
@@ -216,7 +216,8 @@
     "1e46cae8ad6e6b75367724e4c838ce0fdd3150ad",
     "c5fabe6747714807c69a25a263f30ae4d40f5620",
     "f02434716263b88465340d210844d9b027d5b63b",
-    "fd6fb8a8b6fdc15ac6ada500ec54f77162742070"
+    "fd6fb8a8b6fdc15ac6ada500ec54f77162742070",
+    "9160ce944d227759547ad56cfdc3ea4ad0551d85"
   ],
   "references": [
     "course.md",
@@ -227,9 +228,9 @@
   "blobs": {
     "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "a7a1f24f647cc9266298092d1a283ca449b8b1ac",
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "d5291e4ad1f0dc7d5142f415ef3c7e7e01d1a5ce",
-    "courses/kurs-katechetyczny/course.md": "1c01b19b4bacf53185d51abb54e4b3dae0b5e834",
+    "courses/kurs-katechetyczny/course.md": "91f7a5648fa66473289ddcfba2e3a71ad34531e0",
     "courses/kurs-katechetyczny/assets/02_08_karta_bloni_1979.csv": "fb12907f063ce7706b31bdb30f0f5f6802174db5",
-    "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "790071c6fd25f62578e70ee2aebc4bb3bc73743a",
+    "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "d803ae6998c75ad999a9f9267114bb7f1b7e39a0",
     "courses/kurs-katechetyczny/assets/02_09_karta_decyzji_spolecznej.csv": "ab8cad7edc8c1da64f80032c3ed4e0c0fd8a82e4",
     "courses/kurs-katechetyczny/question-bank/02_09.gift": "796cb83f02dd414e6e36fe985e6aebe63d01cd19",
     "courses/kurs-katechetyczny/assets/02_09_karta_godnosci_pracy.csv": "64a648aa0ba5ce0ec1b1e0e25f85d9a0a7b584fe",
@@ -240,8 +241,9 @@
     "courses/kurs-katechetyczny/assets/02_09_karta_pomocniczosci.csv": "daf9b153273777464b5b6f2e945a9df01066741f",
     "courses/kurs-katechetyczny/assets/02_09_karta_zasady_i_wariantu.csv": "4b0eaeb57a44aec193caeb863f358593765a11f2",
     "courses/kurs-katechetyczny/assets/02_09_karta_deklaracji_i_doswiadczenia.csv": "77628c5f7b85ad87f128372e7b71d4f493a5eb50",
-    "courses/kurs-katechetyczny/assets/02_09_karta_dialogu_i_porozumienia.csv": "2296bbd396c8a62392e710b5d2ebed35c30fe277"
+    "courses/kurs-katechetyczny/assets/02_09_karta_dialogu_i_porozumienia.csv": "2296bbd396c8a62392e710b5d2ebed35c30fe277",
+    "courses/kurs-katechetyczny/assets/02_09_karta_osoby_i_wyniku.csv": "aa7a3a441c9ed2f8ab0d71d1ee720cd1028fa90e"
   },
-  "operationKey": "6b11bfd89f108191997f2f618031f9e6|2026-12-06T16:30Z",
+  "operationKey": "6b11bfd89f108191997f2f618031f9e6|2026-12-06T17:30Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
