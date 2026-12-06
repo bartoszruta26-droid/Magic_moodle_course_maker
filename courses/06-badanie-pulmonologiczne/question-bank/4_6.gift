@@ -1,0 +1,17 @@
+::PULM_04_06_01::Jak przekazać niską DLCO i VA z KCO w zakresie odniesienia? {
+=Zapisać wszystkie trzy dane bez uznawania KCO za korektę.#KCO nie normalizuje wyniku niskiej DLCO przy małej VA.
+~Oznaczyć zdolność dyfuzyjną jako prawidłową.#Sam odczyt KCO nie upoważnia do takiego wniosku.
+~Potwierdzić restrykcję bez dodatkowych informacji.#VA nie jest zastępczym pomiarem TLC.
+}
+
+::PULM_04_06_02::W dwóch raportach różni się informacja o korekcie hemoglobiny. Co najpierw zapisać? {
+=Niewyjaśnioną porównywalność i pytanie o to jak wykonano korektę.#Udokumentuj warunki przed oceną zmiany.
+~Wniosek o poprawie po zestawieniu samych liczb.#Liczby mogą opierać się na innej podstawie.
+~Założenie że oba wyniki skorygowano identycznie.#Brak opisu nie jest dowodem.
+}
+
+::PULM_04_06_03::Który wniosek wynika z opisu wyższe niż poprzednio bez normy raportu? {
+=Opisano różnicę w czasie bez podstaw do klasyfikacji względem zakresu odniesienia.#Porównanie z wcześniejszym wynikiem nie zastępuje odniesienia.
+~Potwierdzono DLCO ponad górną granicą normy.#Brakuje wymaganej informacji.
+~Wartość jest prawidłowa.#Kierunek zmiany nie rozstrzyga o klasyfikacji.
+}

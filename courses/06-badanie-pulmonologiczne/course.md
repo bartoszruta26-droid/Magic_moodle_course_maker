@@ -237,6 +237,9 @@
 - Przygotowanie i czynniki wpływające na wynik
 - Interpretacja obniżonej i podwyższonej DLCO
 - Korekta wyniku i ograniczenia metody
+
+[Otwórz szkic 4.6](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md) · [Karta odczytu raportu DLCO (CSV)](materialy/4_6_karta_raportu_dlco.csv) · [3 pytania GIFT](question-bank/4_6.gift)
+
 ### 4.7. Próby wysiłkowe i testy funkcjonalne
 - Test 6-minutowego marszu
 - Próba wahadłowa i próby na ergometrze
