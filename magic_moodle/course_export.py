@@ -111,11 +111,17 @@ def _activity_manifest(activity: Activity) -> dict[str, Any]:
     ):
         raise ValueError(f"Aktywność {activity.ref!r}: nazwy źródeł i ich treść muszą być tekstem; nazwy nie mogą być puste.")
     _require_export_content(activity)
+    config = _json_value(activity.config)
+    if isinstance(config, dict) and "visible" in config:
+        visible = config["visible"]
+        if type(visible) not in (int, bool) or visible not in (0, 1):
+            raise ValueError(f"Aktywność {activity.ref!r}: pole 'visible' musi mieć wartość 0, 1 albo logiczną.")
+        config["visible"] = int(visible)
     return {
         "type": activity.kind,
         "ref": activity.ref,
         "name": activity.name,
-        "config": _json_value(activity.config),
+        "config": config,
         "resource": _json_value(activity.resource),
         "content": dict(sorted(activity.content.items())),
     }

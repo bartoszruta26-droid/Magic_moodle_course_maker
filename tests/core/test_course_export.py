@@ -830,3 +830,35 @@ def test_export_requires_text_activity_sources_without_replacing_manifest(tmp_pa
         export_course_json(replace(course, sections=(only,)), destination)
         actual = json.loads(destination.read_bytes())["sections"][0]["activities"][0]
         assert actual["content"] == {"page.md": valid}
+
+
+def test_export_normalizes_explicit_activity_visibility_without_inventing_a_default(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    course = _course(tmp_path / "course")
+    destination = tmp_path / "manifest.json"
+    initial = b'{"previous":true}\n'
+    destination.write_bytes(initial)
+    section = course.sections[0]
+    activity = section.activities[0]
+
+    for raw in (None, "0", "false", 0.0, -1, 2):
+        config = {**activity.config, "visible": raw}
+        altered = replace(section, activities=(replace(activity, config=config),))
+        with pytest.raises(ValueError, match=r"page\.md.*visible"):
+            export_course_json(replace(course, sections=(altered,)), destination)
+        assert destination.read_bytes() == initial
+        assert not list(tmp_path.glob(".manifest.json.*.tmp"))
+
+    for raw, result in ((False, 0), (0, 0), (True, 1), (1, 1)):
+        config = {**activity.config, "visible": raw}
+        altered = replace(section, activities=(replace(activity, config=config),))
+        export_course_json(replace(course, sections=(altered,)), destination)
+        actual = json.loads(destination.read_bytes())["sections"][0]["activities"][0]["config"]
+        assert type(actual["visible"]) is int and actual["visible"] == result
+        assert type(config["visible"]) is type(raw)
+
+    export_course_json(course, destination)
+    actual = json.loads(destination.read_bytes())["sections"][0]["activities"][0]["config"]
+    assert "visible" not in actual
