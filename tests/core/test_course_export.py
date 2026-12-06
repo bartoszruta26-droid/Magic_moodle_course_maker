@@ -996,3 +996,27 @@ def test_export_requires_metadata_objects_but_preserves_missing_legacy_course_ke
     for valid in ({}, {"x-custom": {"state": "draft"}}, {"course": {}}):
         result = export_course_json(replace(course, metadata=valid), target)
         assert json.loads(result.read_bytes())["course"]["metadata"] == valid
+
+
+def test_export_requires_section_and_activity_sequences_without_replacing_manifest(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    course = _course(tmp_path)
+    section = course.sections[0]
+    target = tmp_path / "manifest.json"
+    initial = export_course_json(course, target).read_bytes()
+
+    for value in (None, {}, "", "s1", False):
+        with pytest.raises(ValueError, match=r"course\.sections"):
+            export_course_json(replace(course, sections=value), target)
+        assert target.read_bytes() == initial
+        with pytest.raises(ValueError, match=r"s1.*activities"):
+            export_course_json(replace(course, sections=(replace(section, activities=value),)), target)
+        assert target.read_bytes() == initial
+
+    # Legacy empty lists still represent an intentional empty course or section.
+    empty = replace(course, sections=[])
+    assert json.loads(export_course_json(empty, target).read_bytes())["sections"] == []
+    empty_section = replace(course, sections=[replace(section, activities=[])])
+    assert json.loads(export_course_json(empty_section, target).read_bytes())["sections"][0]["activities"] == []

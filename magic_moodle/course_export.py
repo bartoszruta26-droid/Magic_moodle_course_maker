@@ -143,6 +143,8 @@ def course_manifest(course: Course) -> dict[str, Any]:
             raise ValueError(f"course.{field} musi być niepustym tekstem.")
     if not isinstance(course.description, str):
         raise ValueError("course.description musi być tekstem.")
+    if not isinstance(course.sections, (list, tuple)):
+        raise ValueError("course.sections musi być listą sekcji.")
     section_ids: set[str] = set()
     for section in course.sections:
         if not isinstance(section.id, str) or not section.id.strip():
@@ -152,6 +154,8 @@ def course_manifest(course: Course) -> dict[str, Any]:
         section_ids.add(section.id)
         if not isinstance(section.name, str) or not section.name.strip():
             raise ValueError(f"Sekcja {section.id!r}: pole 'name' musi być niepustym tekstem.")
+        if not isinstance(section.activities, (list, tuple)):
+            raise ValueError(f"Sekcja {section.id!r}: pole 'activities' musi być listą aktywności.")
         activity_keys: set[tuple[str, str]] = set()
         for activity in section.activities:
             if any(not isinstance(value, str) or not value.strip()
