@@ -170,13 +170,26 @@ W [*Evangelii Gaudium*, nr 231–233](https://www.vatican.va/content/francesco/p
 
 [Karta deklaracji i doświadczenia (CSV)](assets/02_09_karta_deklaracji_i_doswiadczenia.csv) oddziela to, co obiecano, od tego, co zaobserwowano. Wybierz jeden przypadek i zapisz **jakie świadectwo jest dostępne**, **czego nie potwierdza** i **jaką korektę warto sprawdzić**. Nie domagaj się ujawniania prywatnych danych, jeżeli wystarczy bezpieczna, zbiorcza informacja. Karta jest autorskim zastosowaniem dydaktycznym, nie procedurą określoną przez adhortację.
 
+### 5.9. Wspólne porozumienie nie wymaga pozornej jednomyślności
+
+W [*Fratelli tutti*, nr 221](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html) Franciszek opisuje dialog, w którym można zachować własne przekonania i zarazem uznawać prawo innych do ich przekonań. Dobro wspólne może wymagać rezygnacji z części oczekiwań, ale nie usprawiedliwia odbierania innym ich praw. W ćwiczeniu nie utożsamiamy kompromisu z tym, że jedna strona musi milczeć. Porozumienie może dotyczyć określonej czynności, nawet jeśli pozostaje różnica zdań co do dalszego celu.
+
+| Karta | Fikcyjna sytuacja | Co można uzgodnić |
+| --- | --- | --- |
+| DP1 | Dwie grupy chcą korzystać z jednej sali w tym samym czasie. | Rozważ rozkład godzin bez narzucania jednej grupie poglądów drugiej. |
+| DP2 | Zespół uzgadnia pilotaż, ale część osób nadal obawia się utraty dostępu. | Zapisz zakres wspólnej decyzji i zastrzeżenie osobno; ustal sposób ponownego sprawdzenia. |
+| DP3 | W protokole napisano „wszyscy poparli”, choć część uczestników nie zabrała głosu. | Nie utożsamiaj milczenia z poparciem. Zachowaj dokładną podstawę zapisu. |
+| DP4 | Propozycja kompromisu sprawia, że jedna grupa traci wszelką możliwość udziału. | Sprawdź, czy propozycja chroni możliwość udziału; nie nazywaj jej sprawiedliwą wyłącznie dlatego, że kończy spór. |
+
+W [karcie dialogu i porozumienia (CSV)](assets/02_09_karta_dialogu_i_porozumienia.csv) zapisz: **uzgodnione działanie**, **otwarte zastrzeżenie** i **sposób sprawdzenia skutków**. Następnie zaproponuj krótkie zdanie do protokołu, które nie przypisuje nikomu zgody bez potwierdzenia. Przypadki są autorskie i fikcyjne. Encyklika wskazuje zasadę rozmowy, a nie gotowy regulamin zebrania.
+
 ## 6. Materiały i bibliografia
 
 Dziewięć tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
 
 1. Sobór Watykański II. Gaudium et spes: konstytucja duszpasterska o Kościele w świecie współczesnym. 7 XII 1965; nr 26 i 43. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html). Odczyt 6 XII 2026.
 2. Papieska Rada „Iustitia et Pax”. Kompendium nauki społecznej Kościoła. Nr 160–162, 185–188, 192–196. [Stolica Apostolska, wydanie PL](https://press.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_pl.html). Odczyt 6 XII 2026.
-3. Franciszek. Fratelli tutti: encyklika o braterstwie i przyjaźni społecznej. 3 X 2020; nr 115–117 i 169. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html). Odczyt 6 XII 2026.
+3. Franciszek. Fratelli tutti: encyklika o braterstwie i przyjaźni społecznej. 3 X 2020; nr 115–117, 169 i 221. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html). Odczyt 6 XII 2026.
 4. Jan Paweł II. Laborem exercens: encyklika o pracy ludzkiej. 14 IX 1981; nr 6 i 19. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html). Odczyt 6 XII 2026.
 5. Jan Paweł II. Homilia podczas Mszy św. dla ludzi pracy. Gdańsk-Zaspa, 12 VI 1987; nr 6–7. [Stolica Apostolska, tekst PL](https://www.vatican.va/content/john-paul-ii/pl/homilies/1987/documents/hf_jp-ii_hom_19870612_mondo-lavoro-danzica.html). [JP2online / Polskie Radio S.A., PR II/1987/1/115H](https://jp2online.pl/obiekt/iii-pielgrzymka-do-polski-homilia-jana-pawla-ii-w-czasie-mszy-sw-odprawionej-dla-ludzi-pracy-gdansk-zaspa-12-czerwca-1987-r-%3BT2JqZWN0OjQ2Ng%3D%3D). Odczyt tekstu i metadanych 6 XII 2026.
 6. Benedykt XVI. Caritas in veritate: encyklika o integralnym rozwoju ludzkim w miłości i prawdzie. 29 VI 2009; nr 34–35. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html). Odczyt 6 XII 2026.
