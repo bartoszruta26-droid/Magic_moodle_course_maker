@@ -1,0 +1,5 @@
+id,kryteria_wlaczenia,uczestnicy,warunki,brak_do_sprawdzenia
+TR1,Dorośli bez górnej granicy wieku,Brak osób powyżej 75 lat,Bez różnic opisanych w ćwiczeniu,Dane o osóbach powyżej 75 lat
+TR2,Jak w grupie docelowej,Cechy podobne do grupy docelowej,Badanie: wsparcie codzienne; cel: kontakt cotygodniowy,Dane o programie z mniejszym wsparciem
+TR3,Nabór po ogloszeniu internetowym,Osoby które się zgłosiły,Ten sam ośrodek,Udział osób z ograniczonym dostępem cyfrowym
+TR4,Podane,Wiek podany,Brak opisu szkolenia i wsparcia,Protokół lub pełny opis interwencji

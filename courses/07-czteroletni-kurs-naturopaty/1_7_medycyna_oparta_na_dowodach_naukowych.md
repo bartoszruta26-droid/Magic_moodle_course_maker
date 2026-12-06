@@ -456,6 +456,21 @@ Adresy społecznościowe są propozycjami wyszukiwania, nie zweryfikowanymi nagr
 
 Trafność wewnętrzna dotyczy wiarygodności oszacowania efektu w badanej populacji. Trafność zewnętrzna dotyczy możliwości zastosowania wyniku poza nią. Wykluczenie seniorów, kobiet ciężarnych i osób z wielochorobowością może ograniczyć zastosowanie nawet poprawnie przeprowadzonego badania. Należy porównać rozkład modyfikatorów efektu, warunki wykonania procedury i ryzyko wyjściowe. Nie należy utożsamiać braku dowodów w podgrupie z dowodem braku działania.
 
+### 1.7.41.1. Kto mógł wziąć udział, a w jakich warunkach badano program?
+
+Po lekturze raportu wypełnij trzy pola: **kogo wolno było włączyć**, **kogo rzeczywiście włączono** i **w jakich warunkach przeprowadzono badanie**. Kryterium w protokole nie mówi, ile osób o danej cesze faktycznie zbadano. Sama nazwa miejsca też nie mówi, jakiego wsparcia udzielano. Dopiero potem porównaj te informacje z miejscem, w którym chciałbyś wykorzystać wynik. Brak danych zapisz wprost, zamiast zakładać zgodność lub brak efektu.
+
+| Przykład fikcyjny | Co mówi raport? | Co pozostaje do sprawdzenia? |
+| --- | --- | --- |
+| TR1. Dopuszczeni nie znaczy reprezentowani | Dorośli w każdym wieku spełniali kryterium wieku, ale w próbie nie było osób powyżej 75 lat. | Wynik nie opisuje bezpośrednio osób powyżej 75 lat. Brak ich w próbie nie dowodzi braku działania. |
+| TR2. Ta sama grupa, inne warunki | Uczestnicy mieli podobne cechy jak grupa docelowa. Na miejscu w badaniu dostępne było codzienne wsparcie; w planowanej usłudze kontakt jest raz w tygodniu. | Czy wynik dotyczy także programu z mniejszym wsparciem? Zgodność cech uczestników tego nie rozstrzyga. |
+| TR3. To samo miejsce, inny nabór | Badanie odbyło się w ośrodku, którego dotyczy decyzja. Uczestnicy zgłaszali się po ogłoszeniu internetowym. W usłudze mają uczestniczyć także osoby, które nie korzystają z internetu. | Jak przebiegał nabór i jaki udział miały osoby z ograniczonym dostępem cyfrowym? Ten sam adres nie zapewnia porównywalności grup. |
+| TR4. Nie opisano wsparcia | Raport podaje kryteria, wiek i miejsce, ale nie opisuje przeszkolenia realizatorów ani dodatkowego wsparcia. | Warunków nie można porównać na podstawie tego raportu. Sprawdź protokół lub opis interwencji; nie wpisuj „bez wsparcia”. |
+
+**Ćwiczenie:** uzupełnij [kartę przenoszalności (CSV)](media/1_7_karta_przenoszalnosci.csv). Dla TR2 nazwij jedną różnicę w realizacji i wypisz pytanie, na które badanie nie odpowiada. Dla TR4 oddziel brak opisu od potwierdzonego braku. Na koniec w jednym zdaniu zaznacz, do jakiej grupy i warunków bezpośrednio odnosi się wynik. Scenariusze są szkoleniowe, nie służą wyborowi terapii.
+
+**Źródło metodyczne:** Hopewell S, Chan AW, Collins GS, Hróbjartsson A, Moher D, Schulz KF, et al. [CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials](https://www.bmj.com/content/389/bmj-2024-081124). BMJ. 2025;389:e081124. doi:10.1136/bmj-2024-081124. Punkty 11, 12a i 30; anglojęzyczny standard raportowania, odczyt 6 XII 2026.
+
 ## 1.7.42. Interpretacja analiz podgrup
 
 Istotny wynik w jednej podgrupie i nieistotny w drugiej nie dowodzi różnicy efektów. Potrzebny jest test interakcji oraz ocena wiarygodności hipotezy. Analizy zaplanowane przed poznaniem wyników, oparte na uzasadnieniu biologicznym i potwierdzone niezależnie mają większą wartość niż przypadkowo odkryte zależności. W małych podgrupach przedziały ufności mogą być bardzo szerokie.
