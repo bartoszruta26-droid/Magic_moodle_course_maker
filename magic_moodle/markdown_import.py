@@ -17,7 +17,7 @@ from markdown_it.token import Token
 
 MODULE_RE = re.compile(r"^Moduł\s+(\d+)\.\s*(.+?)\s*$", re.IGNORECASE)
 # A third contiguous numeric component is a subsection, not a lesson title.
-TOPIC_RE = re.compile(r"^(\d+)\.(\d+)\.(?!\d+(?:\.|$))\s*(.+?)\s*$")
+TOPIC_RE = re.compile(r"^(\d+)\.(\d+)(?:\.(?!\d+(?:\.|$))\s*|\s+)(.+?)\s*$")
 TOPIC_HEADING_TAGS = {"h2", "h3", "h4", "h5", "h6"}
 SOURCE_RE = re.compile(r"^(\d+)_(\d+)_.*\.(?:md|markdown)$", re.IGNORECASE)
 MAX_SOURCE_BYTES = 10 * 1024 * 1024
@@ -221,7 +221,7 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
     if not modules:
         raise MarkdownImportError("Nie znaleziono nagłówków H2 „Moduł N.” w konspekcie (ATX lub Setext).")
     if not any(module["topics"] for module in modules):
-        raise MarkdownImportError("Konspekt nie zawiera tematów w formacie '### N.N. Tytuł'.")
+        raise MarkdownImportError("Konspekt nie zawiera tematów w formacie '### N.N. Tytuł' lub '### N.N Tytuł'.")
 
     source_by_topic: dict[str, Path] = {}
     # Let the case-insensitive filename rule decide which Markdown files count.

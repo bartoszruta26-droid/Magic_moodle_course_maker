@@ -879,3 +879,41 @@ def test_outline_keeps_module_like_example_within_existing_lesson(tmp_path):
     )
     (module,) = parse_outline(source)
     assert [topic.number for topic in module.topics] == ["1.1", "1.2"]
+
+
+@pytest.mark.parametrize("heading", [
+    "### 1.1 Anatomia",
+    "### **1.1** [Anatomia](https://example.test/lesson)",
+])
+def test_outline_imports_lesson_with_number_followed_by_space_without_period(tmp_path, heading):
+    import json
+    from magic_moodle.course_export import to_course_json
+
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Pierwszy\n\n"
+        "### [1.9 Przykład](https://example.test/example)\n\n"
+        + heading + "\n\n### 1.1.1. Podsekcja\n",
+        encoding="utf-8",
+    )
+    module, = parse_outline(source)
+    assert [(topic.number, topic.title) for topic in module.topics] == [("1.1", "Anatomia")]
+    target = tmp_path / "natural-number"
+    report = import_markdown_course(source, target)
+    data = json.loads(to_course_json(load_course(target)))
+    assert report["activities_created"] == 1
+    section, = data["sections"]
+    book, = section["activities"]
+    assert book["resource"]["chapters"][0]["title"] == "1.1. Anatomia"
+    assert book["config"]["visible"] == section["visible"] == 0
+
+
+def test_outline_reports_wrong_level_for_explicit_number_without_final_period(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Pierwszy\n\n## **1.1** Anat.\n\n"
+        "## Moduł 2. Drugi\n\n### 2.1. Lekcja\n",
+        encoding="utf-8",
+    )
+    with pytest.raises(MarkdownImportError, match=r"Wiersz 3: temat 1\.1 wymaga nagłówka H3"):
+        parse_outline(source)
