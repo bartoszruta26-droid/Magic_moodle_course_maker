@@ -3,6 +3,10 @@
 #include <cstdint>
 #if defined(__SSE2__)
 #include <emmintrin.h>
+#if defined(__x86_64__) && (defined(__GNUC__) || defined(__clang__))
+#include <immintrin.h>
+#define MM_RUNTIME_AVX2 1
+#endif
 #elif defined(__aarch64__) && defined(__ARM_NEON)
 #include <arm_neon.h>
 #endif
@@ -45,8 +49,28 @@ static bool utf8_valid(std::string_view data) noexcept {
     return true;
 }
 
-// SIMD is selected only when guaranteed by the compiler's target ISA.
+#ifdef MM_RUNTIME_AVX2
+// Keep AVX2 instructions inside a target-specific function, not the baseline binary.
+__attribute__((target("avx2")))
+static std::size_t count_lf_avx2(std::string_view input) noexcept {
+    const auto lf = _mm256_set1_epi8('\n');
+    std::size_t i = 0, count = 0;
+    for (; input.size() - i >= 32; i += 32) {
+        const auto v = _mm256_loadu_si256(reinterpret_cast<const __m256i*>(input.data() + i));
+        unsigned mask = static_cast<unsigned>(_mm256_movemask_epi8(_mm256_cmpeq_epi8(v, lf)));
+        while (mask) { mask &= mask - 1; ++count; }
+    }
+    for (; i < input.size(); ++i) count += input[i] == '\n';
+    return count;
+}
+#endif
+
+// The baseline SIMD follows the compiler target; AVX2 requires runtime detection.
 static std::size_t count_lf(std::string_view input) noexcept {
+#ifdef MM_RUNTIME_AVX2
+    static const bool avx2_available = __builtin_cpu_supports("avx2") != 0;
+    if (avx2_available && input.size() >= 32) return count_lf_avx2(input);
+#endif
     std::size_t i = 0, count = 0;
 #if defined(__SSE2__)
     const auto lf = _mm_set1_epi8('\n');
