@@ -1,0 +1,5 @@
+id,zapis_zrodlowy,co_przekazac,czego_nie_wnioskowac
+MK1,Tylko wynik łączny,Źródło i brak wersji oraz składowych,Nie odtwarzaj składowych z sumy
+MK2,Rozmowa przerwana przed zadaniem rysunkowym,Obserwacja ustna i przyczyna przerwy,Nie potwierdzono ukończenia próby
+MK3,Równa suma różne składowe,Oba wyniki składowe i warunki,Równa suma nie dowodzi identycznego przebiegu
+MK4,Wersja listy opisana jako inna,Brak konkretnego identyfikatora,Nie przypisuj zmiany wyniku wyłącznie wersji

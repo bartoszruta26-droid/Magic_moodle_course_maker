@@ -127,6 +127,19 @@ Rozróżnij trzy zapisy: **wynik kompletnej próby opisany przez badającego**, 
 
 W [karcie przesiewu i funkcjonowania](materialy/16_3_karta_przesiewu_i_funkcjonowania.csv) przygotuj po jednym zdaniu przekazania dla PF1 i PF3. Pierwsze ma zachować odrębność wyniku i przykładów, drugie ma opisywać ograniczenie interpretacji. [Dwa pytania GIFT](question-bank/16_3_przesiew_i_funkcjonowanie.gift) sprawdzają, czy czytelnik nie zmienił wyniku przesiewu w decyzję diagnostyczną. Wytyczne brytyjskie są tu źródłem przykładu granicy wnioskowania, a nie lokalną procedurą.
 
+#### 4.2.2. Mini-Cog: wersja i składowe nie mieszczą się w jednej liczbie
+
+**Cel:** odróżnić wynik z udokumentowanej próby od skrótu, z którego nie da się odzyskać sposobu wykonania. [Autorzy Mini-Cog, FAQ](https://mini-cog.com/faqs/) omawiają zapisywanie wersji listy słów oraz osobnych wyników dotyczących przypominania i rysunku. Gdy otrzymasz jedynie łączną liczbę, zachowaj ją jako informację ze źródła, ale nie odtwarzaj z niej wersji, składowych ani warunków. Nie wpisuj też punktów z domysłu, jeżeli zadania nie podano albo zapis nie pozwala ustalić, czy je prowadzący ocenił. Dokumentacja ocenionej odpowiedzi według reguł narzędzia to inna sytuacja niż brak wykonanej obserwacji.
+
+| Karta | Fikcyjna sytuacja | Co zachować w zapisie |
+| --- | --- | --- |
+| MK1 | Notatka zawiera nazwę testu i wynik łączny, ale nie ma numeru wersji ani składowych. | Zachowaj podany wynik i wymień braki. Nie odtwarzaj przebiegu próby z sumy. |
+| MK2 | Dostępna jest relacja o odpowiedzi ustnej. Połączenie zawiodło przed zadaniem rysunkowym. | Zapisz obserwację ustną i powód przerwania. Nie przedstawiaj rozmowy jako ukończonego testu. |
+| MK3 | Dwa kompletne wyniki łączne są równe, ale notatki pokazują, że różnią się składowe. | Przekaż obie składowe przy każdym badaniu. Nie utożsamiaj równej sumy z identycznym przebiegiem. |
+| MK4 | W kolejnym wpisie zmieniono wersję listy, ale opisano ją tylko słowem „inna”. | Zapisz zmianę i brak identyfikatora wersji. Nie przypisuj zmiany wyniku samemu doborowi listy. |
+
+**Ćwiczenie:** uzupełnij [kartę zapisu wersji Mini-Cog (CSV)](materialy/16_3_karta_zapisu_wersji_mini_cog.csv). Dla MK1 i MK2 ułóż po jednym zdaniu, które oddziela to, co wiadomo, od elementu nieudokumentowanego lub niewykonanego. Ćwiczenie nie zawiera zadań testu, list słów ani instrukcji punktowania i nie jest podstawą rozpoznania. Materiał autorów jest anglojęzyczny; dobór wersji, kompetencje i środowisko oceny ustala się osobno w miejscowym zespole.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.
