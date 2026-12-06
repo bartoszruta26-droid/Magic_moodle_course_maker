@@ -1,0 +1,17 @@
+::NAT_01_07_PG_01::Oszacowany efekt wynosi −4 w obu podgrupach. Tylko przedział A wyklucza zero. Co wynika z porównania obu przedziałów? {
+=Różna precyzja nie dowodzi różnicy między efektami.#Oszacowania są takie same, a znaczenie ma bezpośrednie porównanie efektów.
+~Program działa wyłącznie w grupie A.#Porównanie dwóch wyników istotności nie pozwala na taki wniosek.
+~Wyniki są dowodem równoważności.#Samo podobne oszacowanie nie dowodzi równoważności.
+}
+
+::NAT_01_07_PG_02::Po obejrzeniu wyników wybrano jedną z wielu podgrup z wyraźnym kontrastem. Jak to opisać? {
+=Jako obserwację eksploracyjną wymagającą potwierdzenia.#Liczba i dobór porównań zwiększają ryzyko przypadkowego odkrycia.
+~Jako zaplanowane i rozstrzygające porównanie.#Wybór nastąpił po obejrzeniu danych.
+~Jako dowód że żadna różnica nie istnieje.#Niepewne pochodzenie obserwacji nie rozstrzyga braku efektu.
+}
+
+::NAT_01_07_PG_03::Przedział kontrastu obejmuje zero i wartości uznane z góry za ważne w obie strony. Co wiadomo? {
+=Dane nie rozstrzygają różnicy ani równoważności.#Przedział pozostawia otwarte ważne różnice.
+~Wykluczono różnicę praktyczną.#Przedział obejmuje właśnie takie różnice.
+~Efekty na pewno są identyczne.#Brak rozstrzygającego kontrastu nie dowodzi identyczności.
+}

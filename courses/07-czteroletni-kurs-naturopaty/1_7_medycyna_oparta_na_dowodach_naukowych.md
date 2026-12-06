@@ -296,6 +296,21 @@ Trafność wewnętrzna dotyczy wiarygodności oszacowania efektu w badanej popul
 
 Istotny wynik w jednej podgrupie i nieistotny w drugiej nie dowodzi różnicy efektów. Potrzebny jest test interakcji oraz ocena wiarygodności hipotezy. Analizy zaplanowane przed poznaniem wyników, oparte na uzasadnieniu biologicznym i potwierdzone niezależnie mają większą wartość niż przypadkowo odkryte zależności. W małych podgrupach przedziały ufności mogą być bardzo szerokie.
 
+### 1.7.42.1. Dwie wartości p nie są testem różnicy efektów
+
+W przykładach używamy fikcyjnej skali obciążenia: mniej punktów oznacza mniejsze obciążenie. Każdy efekt to różnica średnich między programem i porównaniem w tej samej podgrupie, a nie zmiana od początku programu. Najpierw zapisz wielkość efektu i jego przedział w każdej podgrupie. Następnie ustal, czy badacze porównali **efekty między podgrupami**, na jakiej skali oraz czy zaplanowali to przed obejrzeniem danych czy dodali dopiero później. To inne pytanie niż to, czy efekt w jednej podgrupie różni się od zera.
+
+| Przykład fikcyjny | Co zawiera raport? | Co wolno zapisać? |
+| --- | --- | --- |
+| PG1. Podobny efekt, różna precyzja | A: −4 punkty (95% PU −7 do −1); B: −4 (−10 do +2). | Punktowe oszacowania są takie same. Tylko jeden przedział nie obejmuje zera, ale nie jest to dowód różnicy między podgrupami. |
+| PG2. Różne oszacowania, brak bezpośredniego porównania | A: −6 punktów, B: −1; podano dwa osobne wyniki, bez kontrastu. | Różnica oszacowań wynosi −5 punktów na tej skali. Brakuje miary niepewności bezpośredniego porównania. |
+| PG3. Wynik znaleziony po przeszukaniu wielu podgrup | Raport podaje kontrast nieobejmujący zera; analizę wybrano po poznaniu wyników. | Opisujemy obserwację jako eksploracyjną. Potrzebna jest niezależna weryfikacja, zanim stanie się podstawą decyzji. |
+| PG4. Duża niepewność kontrastu | Przedział różnicy między efektami obejmuje zero i wartości potencjalnie ważne w obu kierunkach. | Dane nie rozstrzygają różnicy; to nie dowód, że efekty są równoważne. |
+
+**Ćwiczenie:** uzupełnij [kartę odczytu podgrup (CSV)](media/1_7_karta_odczytu_podgrup.csv). Dla PG1 napisz, co jest wspólne dla obu wyników, a co odróżnia ich precyzję. Dla PG3 wskaż w raporcie element, którego potrzebujesz, aby ustalić, czy analiza była zaplanowana. Na koniec wypełnij [trzy pytania GIFT](question-bank/1_7.gift). Żaden scenariusz nie dotyczy konkretnej metody ani nie uzasadnia samodzielnej zmiany leczenia.
+
+**Źródło metodyczne:** Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki AA, Simmonds M. [Analysing data and undertaking meta-analyses. In: Cochrane Handbook for Systematic Reviews of Interventions, Chapter 10](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10). §10.11.3–10.11.5; ang. opracowanie metodyki, odczyt 6 XII 2026. Przykłady i liczby są autorskie.
+
 ## 1.7.43. Badania jakościowe i doświadczenie pacjenta
 
 Wywiady pogłębione mogą wyjaśnić bariery uczestnictwa, znaczenie objawów i przyczyny rezygnacji z programu. Analiza tematyczna wymaga jawnego opisu kodowania, doboru uczestników i refleksyjności badacza. Cytat ilustruje doświadczenie, ale nie jest miarą częstości ani dowodem przyczynowym. Wyniki jakościowe pomagają projektować interwencje i dobierać istotne klinicznie punkty końcowe.
