@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-06T03:23:49.858Z",
+  "lastUpdatedUtc": "2026-12-06T04:29:18.971Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "0a3ae97cf2545224d42bfb2da8a5cb6a87d93bd4",
+  "verifiedContentHead": "02d587a70c7467187cfb107dab77d65d832a2445",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "4cd431af4c4fe4e1af3af2295bb3f919580d0a24",
+    "baseline": "db2a7ec29ad1d79b604f0ce3436e205bb6902f6d",
     "baselineCi": "not rerun",
     "mediaMetadataVerifiedNew": 1,
     "lessonMedia": {
@@ -21,7 +21,7 @@
       "2.5": 10,
       "2.6": 2,
       "2.7": 2,
-      "2.8": 8
+      "2.8": 9
     },
     "mediaPlayback": {
       "1038667317": "public Vimeo; first ~5.5 seconds progressed, English auto-caption track and timestamped transcript present; no full audio or syncing review; Spanish caption variant not counted",
@@ -38,7 +38,8 @@
       "PR II/2002/1/274H": "metadata and separate Vatican Polish source; no playback, captions or reuse confirmed",
       "PR II/1999/1/213": "metadata and separate Vatican Polish source; excerpt timing, playback, captions and reuse not confirmed",
       "PR II/1979/1/001H": "JP2online audio metadata PL MP3 36:59; separate PL text, part 3a; no playback, synchronisation, captions or reuse confirmed",
-      "PR II/1997/1/207H": "PL MP3 59:34; date discrepancy in catalogue noted; official Polish text no. 5, playback/captions/reuse not verified"
+      "PR II/1997/1/207H": "PL MP3 59:34; date discrepancy in catalogue noted; official Polish text no. 5, playback/captions/reuse not verified",
+      "PR II/1979/1/005H": "JP2online PL MP3 37:11, place field discrepancy; PL text N/2/1/544; no playback, synchronisation, captions or reuse confirmed"
     },
     "giftValidatedNew": 0,
     "giftValidatedBankTotal": 20,
@@ -109,23 +110,23 @@
         "formationScenarios": 4
       },
       "2.8": {
-        "chars": 70369,
-        "beforeSources": 58424,
+        "chars": 72632,
+        "beforeSources": 59611,
         "tables": 19,
         "mermaid": 2,
         "svg": 1,
         "gift": 20,
-        "references": 26,
+        "references": 27,
         "cases": 68,
         "videos": 1,
-        "state": "draft; eight distinct media entries, independent review and Moodle outstanding",
-        "audio": 7
+        "state": "draft; nine distinct media entries, independent review and Moodle outstanding",
+        "audio": 8
       }
     },
     "contentCi": "not verified at checkpoint",
     "giftValidatedBankScope": "lesson 2.8 only in this run",
-    "startedAtUtc": "2026-12-06T03:21:15.672Z",
-    "deadlineAtUtc": "2026-12-06T03:56:15.672Z",
+    "startedAtUtc": "2026-12-06T04:27:47.080Z",
+    "deadlineAtUtc": "2026-12-06T05:02:47.080Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1
   },
@@ -133,7 +134,7 @@
     {
       "id": "KAT-02-08-DRAFT",
       "state": "READY",
-      "work": "§2.16.2: added Poznań 1997; verify two further distinct media, playback, independent review and authorised Moodle."
+      "work": "§2.13.1: Gniezno 1979, tekst PL i 9 AV. Następne: dziesiąty odrębny materiał, odtwarzanie/napisy, recenzja i Moodle."
     },
     {
       "id": "KAT-02-07-DRAFT",
@@ -182,7 +183,7 @@
     }
   ],
   "commits": [
-    "0a3ae97cf2545224d42bfb2da8a5cb6a87d93bd4"
+    "02d587a70c7467187cfb107dab77d65d832a2445"
   ],
   "references": [
     "course.md",
@@ -191,9 +192,9 @@
     "audit/02_05_proba_moodle.md"
   ],
   "blobs": {
-    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "c77a528e8e1521a68167526062a58e6532a0f3f3",
-    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "e2532b21e4bdd6e3d4cf75edc78bed1db8b98470"
+    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "652c247dba38b21e03bf60c44806d09d1a362f40",
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "66ff7698956b07987fed54897f9f4f22e268c885"
   },
-  "operationKey": "KAT-02-08-POZNAN-RECOVERY-20261206T0230Z",
+  "operationKey": "KAT-02-08-GNIEZNO-20261206T0430Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
