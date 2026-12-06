@@ -340,6 +340,21 @@ Fabrykowanie danych, fałszowanie wyników i plagiat naruszają integralność n
 Żywy przegląd systematyczny wykorzystuje regularnie aktualizowaną kwerendę i z góry określone zasady włączania nowych wyników. Aktualizacja nie polega na dodawaniu każdej publikacji bez oceny jakości. Zmiana rekomendacji wymaga analizy wpływu nowych danych na bilans korzyści i szkód. Dokumentacja powinna wskazywać datę ostatniej kwerendy i wersję wniosku.
 
 
+### 1.7.46.1. Data publikacji nie mówi, które badania włączono
+
+Zacznij od trzech pól: data ostatniej kwerendy, data wersji dokumentu i stan danego badania. Badanie odnalezione nie jest automatycznie badaniem uwzględnionym w analizie. W [rozdziale IV podręcznika Cochrane](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-iv) aktualizacja obejmuje kwerendę i sprawdzenie m.in. tych badań, których ukończenia lub klasyfikacji wcześniej nie potwierdzono. Poniżej ćwiczymy odczyt dokumentacji, nie interpretację skuteczności konkretnej metody.
+
+| Karta | Fikcyjna sytuacja | Co można rzetelnie zapisać |
+| --- | --- | --- |
+| WP1 | Przegląd opublikowano w październiku. Kwerenda obejmowała okres do czerwca. | Październik to data publikacji. Nie zakładaj, że wrześniowe badania znalazły się w przeglądzie. |
+| WP2 | Nowe badanie pojawia się w rejestrze, ale nie ma go wśród badań włączonych. | Zapisz, gdzie je odnaleziono i że nie potwierdzono włączenia. Nie używaj go jako dowodu na zmianę wyniku opublikowanej analizy. |
+| WP3 | Zespół oznaczył badanie jako oczekujące na klasyfikację. | Nie zaliczaj go ani do włączonych, ani do wykluczonych bez podanej decyzji. |
+| WP4 | Aktualizacja dodała małe badanie, ale przegląd nie zmienia wniosku. | Zmieniła się baza opisu, niekoniecznie wniosek. Sprawdź uzasadnienie i ograniczenia, zamiast zawsze oczekiwać odwrócenia rekomendacji. |
+
+**Ćwiczenie:** na [karcie wersji przeglądu (CSV)](media/1_7_karta_wersji_przegladu.csv) wpisz dla każdego przypadku stan badania lub jego brak. Dla WP3 zaproponuj, w którym miejscu dokumentacji szukać decyzji po aktualizacji. Nie przedstawiaj dat fikcyjnych przypadków jako aktualnego stanu wiedzy.
+
+**Źródło metodyczne:** Cochrane. Updating a review. In: Cochrane Handbook for Systematic Reviews of Interventions, version 6.5; Chapter IV. [Tekst wydawcy](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-iv). Odczyt 6 XII 2026.
+
 ## 1.7.47. Zintegrowane przypadki dydaktyczne
 
 | Fikcyjna sytuacja | Zadanie | Oczekiwany wniosek |

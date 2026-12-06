@@ -15,3 +15,15 @@
 ~Wykluczono różnicę praktyczną.#Przedział obejmuje właśnie takie różnice.
 ~Efekty na pewno są identyczne.#Brak rozstrzygającego kontrastu nie dowodzi identyczności.
 }
+
+::NAT_01_07_WP_01::Przegląd opublikowano w październiku, a kwerenda zakończyła się w czerwcu. Co wynika ze znanych dat? {
+=Daty publikacji i kwerendy opisują dwa różne etapy.#Data publikacji nie potwierdza włączenia prac znalezionych po zamknięciu kwerendy.
+~Wszystkie prace z września uwzględniono.#Nie wynika to z tych dat.
+~Październik jest także datą zakończenia kwerendy.#Raport podaje czerwiec dla tego etapu.
+}
+
+::NAT_01_07_WP_02::Badanie zapisano jako oczekujące na klasyfikację. Jaki opis jest właściwy? {
+=Potwierdzono odrębny stan oczekiwania, a nie decyzję o włączeniu lub wykluczeniu.#Status pozwala sprawdzić decyzję w następnej wersji.
+~Badanie z pewnością wykluczono.#Oczekiwanie nie jest odmową włączenia.
+~Badanie już współtworzy wynik analizy.#Nie potwierdzono włączenia.
+}
