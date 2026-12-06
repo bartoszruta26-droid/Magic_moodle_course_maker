@@ -1,0 +1,5 @@
+id,odczyt_l_min,dodatkowa_informacja,rodzaj_odniesienia,wynik_cwiczenia
+OR1,360,Drugi zgodny odczyt 440 l/min,Średnia pary 400 l/min,20% amplitudy dobowej
+OR2,360,Udokumentowany najlepszy wynik osobisty 450 l/min,Najlepszy wynik osobisty,80% najlepszego wyniku osobistego
+OR3,360,Fikcyjna wartość należna 480 l/min,Wartość należna,75% wartości należnej
+OR4,360,Notatka zawiera 80%,Nieokreślone,Nie interpretuj odsetka

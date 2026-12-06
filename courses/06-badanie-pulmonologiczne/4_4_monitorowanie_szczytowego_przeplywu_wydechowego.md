@@ -34,6 +34,19 @@ flowchart TD
 
 Użyj [karty dzienniczka PEF](materialy/4_4_karta_dzienniczka_pef.csv) albo przepisz cztery kolumny. Dla PD1–PD2 średnia dwóch **ćwiczeniowych** wartości dobowych wynosi 5%. Raport powinien zawierać „2 z 4 wierszy porównywalne” oraz przyczyny wyłączenia PD3 i PD4. Nie oznaczaj takiej próbki jako prawidłowej lub nieprawidłowej klinicznie. Prowadzący może wykorzystać [trzy pytania GIFT](question-bank/4_4.gift); to plik źródłowy z kluczem, nie quiz uczestnika.
 
+### 3.1. Ten sam odczyt, trzy różne odniesienia
+
+Nie zapisuj samego „PEF 80%”, jeśli notatka nie pozwala ustalić, do czego odniesiono liczbę. W raporcie rozdziel wynik w l/min, rodzaj odniesienia i jego źródło. Średnia z porannego i wieczornego odczytu jest mianownikiem w obliczeniu amplitudy dobowej [1, tab. 1]. Najlepszy wynik osobisty to inny punkt odniesienia używany w niektórych planach indywidualnych. Wartość należna pochodzi z normy odniesienia, nie z historii tej osoby. Takie odsetki nie są wymienne; zmienia się także pytanie, na które mają odpowiadać. W brytyjskim NG245 regularnego użycia PEF do oceny kontroli nie przyjmuje się automatycznie; może ono mieć uzasadnienie u konkretnej osoby, np. w jej indywidualnym planie [2].
+
+| Notatka z fikcyjnego arkusza | Co pozwala ustalić? |
+| --- | --- |
+| 360 i 440 l/min tego dnia, jeden miernik | Średnia pary to 400 l/min; amplituda dobowa to 20%. Nie klasyfikujemy jej klinicznie. |
+| 360 l/min, udokumentowany najlepszy wynik osobisty: 450 l/min | Liczba stanowi 80% tego konkretnego odniesienia. Nie jest to amplituda dobowa. |
+| 360 l/min, podana w scenariuszu wartość należna: 480 l/min | Liczba stanowi 75% wartości należnej. Ćwiczenie nie ustala normy dla rzeczywistej osoby. |
+| 360 l/min i notatka „80%”, bez nazwy mianownika | Odnotuj nieokreślone odniesienie; nie odtwarzaj jego typu przez zgadywanie. |
+
+**Zadanie:** w [karcie rozróżniania odniesień CSV](materialy/4_4_karta_rozrozniania_odniesien_pef.csv) zasłoń odpowiedzi i nazwij zarówno mianownik, jak i pytanie, na które można odpowiedzieć. W przykładzie OR4 poprawna odpowiedź to „brak podstaw do interpretacji odsetka”, a nie nowa strefa ani wniosek o kontroli. Liczby są wyłącznie ilustracją rachunku; nie wyznaczamy z nich stref ani decyzji o leczeniu. Źródła: [GINA 2026, część o indywidualnym planie, s. 34](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=34) oraz [BTS/NICE/SIGN NG245, zalecenia](https://www.nice.org.uk/guidance/ng245/chapter/Recommendations).
+
 ## 4. Źródła i wariant tekstowy
 
 1. Global Initiative for Asthma. Summary Guide for Asthma Management and Prevention. 2026. [Tab. 1, przypisy b–c, s. 8](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8). Wydawca: GINA, wersja EN; odczyt 6 XII 2026. Wariant PL: obliczenia i ich ograniczenia w §§2–3.
