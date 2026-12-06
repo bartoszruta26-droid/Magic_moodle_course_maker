@@ -1,0 +1,5 @@
+id,sytuacja,protokol,miara_i_jednostka,zapis_spo2,ograniczenie_lub_powod_zakonczenia
+WY1,Dwa odczyty bez przebiegu,,,,
+WY2,Dwa dystanse z różnych testów,,,,
+WY3,Moc bez informacji o wymianie gazowej,,,,
+WY4,Zakończenie przed czasem,,,,

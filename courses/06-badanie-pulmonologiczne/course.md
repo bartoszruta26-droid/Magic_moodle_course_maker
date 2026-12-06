@@ -241,6 +241,9 @@
 [Otwórz szkic 4.6](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md) · [Karta odczytu raportu DLCO (CSV)](materialy/4_6_karta_raportu_dlco.csv) · [Karta jakości manewrów (CSV)](materialy/4_6_karta_powtarzalnosci_dlco.csv) · [6 pytań GIFT](question-bank/4_6.gift) · [Karta jednostek i odniesienia DLCO (CSV)](materialy/4_6_karta_jednostek_i_odniesienia_dlco.csv)
 
 ### 4.7. Próby wysiłkowe i testy funkcjonalne
+
+[Otwórz szkic 4.7](4_7_proby_wysilkowe_i_testy_funkcjonalne.md) · [Karta odczytu próby (CSV)](materialy/4_7_karta_odczytu_proby_wysilkowej.csv) · [4 pytania GIFT](question-bank/4_7.gift)
+
 - Test 6-minutowego marszu
 - Próba wahadłowa i próby na ergometrze
 - Ocena desaturacji wysiłkowej

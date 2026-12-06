@@ -1,0 +1,23 @@
+::PULM_4_7_WY_01::Raport 6MWT zawiera SpO₂ przed marszem i po nim, lecz nie podaje przebiegu. Co można potwierdzić? {
+=Odczyty przed i po próbie, bez potwierdzonego minimum w jej trakcie.#Dwie wartości nie wyznaczają minimum całej rejestracji.
+~Wartość końcowa to na pewno minimum.#Minimum może wystąpić wcześniej.
+~Nie było żadnego odczytu SpO₂.#Dwa odczyty są zapisane.
+}
+
+::PULM_4_7_WY_02::W 6MWT i ISWT podano wyniki w metrach. Co należy zachować w notatce? {
+=Osobne wyniki z nazwami obu protokołów.#Wspólna jednostka nie czyni protokołów równoważnymi.
+~Jedną różnicę metrów jako zmianę choroby.#Nieporównywalność protokołów nie pozwala na taki wniosek.
+~Średnią obu dystansów jako wynik standardowy.#Próby opisują odrębne pomiary.
+}
+
+::PULM_4_7_WY_03::Podsumowanie podaje moc na ergometrze, ale nie wspomina o wymianie gazowej. Co można odnotować? {
+=Moc i ergometr oraz brak potwierdzenia pomiaru wymiany gazowej.#Sama moc nie potwierdza pełnego CPET.
+~Szczytowy pobór tlenu odczytany z mocy.#To odrębne miary.
+~Brak danych o obciążeniu.#Moc podano w raporcie.
+}
+
+::PULM_4_7_WY_04::Próbę zakończono przed czasem z udokumentowanego powodu. Jaki opis jest właściwy? {
+=Rzeczywisty czas, to co zmierzono i zgłoszony powód zakończenia.#Zapis nie zamienia częściowej próby na ukończony protokół.
+~Oznaczyć próbę jako ukończoną w pełnym czasie.#To przeczy raportowi.
+~Pominąć powód i zapisać tylko wynik.#Przyczyna zakończenia ma znaczenie dla odczytu.
+}

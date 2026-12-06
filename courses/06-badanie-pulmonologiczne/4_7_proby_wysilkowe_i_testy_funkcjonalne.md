@@ -1,0 +1,46 @@
+# 4.7. Próby wysiłkowe i testy funkcjonalne
+
+**Status:** szkic dydaktyczny do niezależnego przeglądu klinicznego i próbnego importu. Pracujemy na fikcyjnych raportach. Nie jest to instrukcja samodzielnego prowadzenia prób, doboru tlenu ani klasyfikowania osób do wysiłku. Punkt wyjścia: [lekcja 3.9 o wydolności funkcjonalnej](3_9_ocena_wydolnosci_funkcjonalnej.md).
+
+## 4.7.1. Najpierw nazwij próbę i jej główny wynik
+
+Po ćwiczeniu uczestnik potrafi wskazać protokół, główną miarę, warunki badania, jakość pomiaru saturacji i informację o zakończeniu. Dystans marszu nie jest tym samym co czas wytrzymałości ani szczytowy pobór tlenu. Sama nazwa „test wysiłkowy” nie rozstrzyga, co mierzono. Poniższe rozróżnienia opierają się na standardzie prób marszowych u dorosłych z przewlekłą chorobą układu oddechowego [1] i stanowisku ERS w sprawie CPET [2].
+
+| Próba | Jakiego wyniku szukać w raporcie | Czego nie zamieniać na tę miarę |
+| --- | --- | --- |
+| Test sześciominutowego marszu, 6MWT | Dystans w metrach, warunki marszu i ewentualne przerwy. | Nie zastępuj nim szczytowego poboru tlenu. |
+| Narastający test wahadłowy, ISWT | Dystans i nazwę protokołu, w którym tempo narasta w sposób wyznaczony z zewnątrz. | Nie porównuj metrów wprost do 6MWT tylko dlatego, że jednostka jest taka sama. |
+| Wytrzymałościowy test wahadłowy, ESWT | Czas wytrzymałości i zapisaną prędkość protokołu. | Nie przedstawiaj czasu jako dystansu ani nie porównuj bez ustalenia prędkości. |
+| Sercowo-płucna próba wysiłkowa, CPET | Protokół, obciążenie i pomiary wymiany gazowej, np. szczytowy pobór tlenu z jednostką. | Nie utożsamiaj każdej próby na ergometrze z CPET: sprawdź, czy rejestrowano wymianę gazową. |
+
+## 4.7.2. Najniższa saturacja i wartość końcowa
+
+W [standardzie ERS/ATS prób marszowych](https://doi.org/10.1183/09031936.00150314) [1] zwrócono uwagę, że najniższa zarejestrowana saturacja nie musi wystąpić na końcu marszu. Przy przekazaniu zachowaj oddzielnie wartość początkową, najniższą wiarygodną w dostępnej rejestracji oraz końcową, jeżeli każdą z nich faktycznie zapisano. Jeśli odczytano tylko wartość przed i po wysiłku, nie nazywaj niższej z nich minimum całej próby. Zastrzeżenie o jakości sygnału musi zostać przy wyniku. Nie wyznaczamy progu desaturacji, wskazań do tlenoterapii ani kryteriów kwalifikacji.
+
+```mermaid
+flowchart TD
+    A["Ustal nazwę i protokół próby"] --> B["Odczytaj miarę główną i jednostkę"]
+    B --> C["Oddziel SpO2 wyjściową, najniższą i końcową"]
+    C --> D["Zachowaj jakość zapisu i powód zakończenia"]
+    D --> E["Opisz różnicę tylko w granicach porównywalności"]
+```
+
+**Odpowiednik tekstowy:** ustal protokół i miarę, nazwij trzy różne momenty pomiaru saturacji, odnotuj ograniczenia zapisu i przyczynę zakończenia. Dopiero wtedy oceń, czy raporty można porównać opisowo.
+
+## 4.7.3. Cztery fikcyjne raporty
+
+| Karta | Odczyt | Właściwe przekazanie |
+| --- | --- | --- |
+| WY1 | 6MWT: podano wartości SpO₂ przed i po, bez przebiegu. | Zachowaj obie wartości. Minimum w trakcie nie jest potwierdzone. |
+| WY2 | Dwa testy mają wynik w metrach, ale jeden to 6MWT, drugi ISWT. | Podaj metodę przy każdym wyniku; nie wnioskuj o zmianie wydolności z różnicy samych metrów. |
+| WY3 | W podsumowaniu jest ergometr i wartości mocy, brak opisu wymiany gazowej. | Potwierdzono rodzaj wysiłku i moc. Nie dopisuj pomiaru VO₂ ani nazwy CPET bez pełnej dokumentacji. |
+| WY4 | Raport opisuje zakończenie przed czasem i podaje przyczynę. | Zachowaj rzeczywisty czas, zarejestrowane dane i przyczynę. Nie oznaczaj protokołu jako ukończonego zgodnie z planem. |
+
+**Ćwiczenie:** uzupełnij [kartę odczytu próby wysiłkowej (CSV)](materialy/4_7_karta_odczytu_proby_wysilkowej.csv) i [4 pytania GIFT](question-bank/4_7.gift). Przy WY1 nazwij, która obserwacja jest nieobecna. Przy WY4 oddziel decyzję o zakończeniu od przyczyny opisanej w raporcie. W rzeczywistej pracowni kwalifikacja, przeciwwskazania, monitorowanie i decyzja o przerwaniu należą do właściwie przeszkolonego zespołu zgodnie z lokalną procedurą.
+
+## 4.7.4. Materiał tekstowy i bibliografia
+
+Do zajęć wystarczą tabele, karta i dwa dokumenty wydawców. Nagranie demonstracyjne i jego dostępna polska alternatywa pozostają do doboru. Do dalszej rozbudowy: porównanie powtarzanych protokołów, warunki kontroli jakości, recenzja kliniczna i import Moodle.
+
+1. Holland AE, Spruit MA, Troosters T, et al. An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease. Eur Respir J. 2014;44(6):1428–1446. [doi:10.1183/09031936.00150314](https://doi.org/10.1183/09031936.00150314). EN; standard międzynarodowy odnoszący się tu do dorosłych z przewlekłą chorobą układu oddechowego. Odczyt 6 XII 2026.
+2. Radtke T, Crook S, Kaltsakas G, et al. ERS statement on standardisation of cardiopulmonary exercise testing in chronic lung diseases. Eur Respir Rev. 2019;28(154):180101. [doi:10.1183/16000617.0101-2018](https://doi.org/10.1183/16000617.0101-2018). EN; stanowisko dotyczące narastających prób CPET w określonym kontekście klinicznym. Odczyt 6 XII 2026.
