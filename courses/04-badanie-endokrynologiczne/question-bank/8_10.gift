@@ -51,3 +51,21 @@
 ~Potwierdzić poprawę obrazu na podstawie laboratorium.#Nie odczytano porównania obrazowego.
 ~Nie podawać poprawy biochemicznej z powodu braku obrazów.#Zachowaj to co rzeczywiście dostępne.
 }
+
+::ENDO_8_10_IG_01::Dwa wyniki IGF-I mają tę samą wartość, lecz pochodzą z różnych metod i zakresów. Co można odnotować? {
+=Identyczna jest zapisana liczba; porównywalność wymaga uwzględnienia metody i zakresu.#Wartość liczbowa nie zawiera informacji o porównywalności oznaczeń.
+~Dwa identyczne wyniki potwierdzają stabilność niezależnie od metody.#Metody i zakresy mogą się różnić.
+~Pierwszy lub drugi wynik na pewno jest błędny.#Rozbieżność metod nie dowodzi błędu analitycznego.
+}
+
+::ENDO_8_10_IG_02::W obu raportach podano metodę i zakres, lecz nie ustalono czasu względem leczenia. Jak przekazać wynik? {
+=Podać wyniki i zaznaczyć brak osi leczenia.#Porównanie zapisów nie rozstrzyga czasu odpowiedzi.
+~Przypisać ewentualną różnicę leczeniu.#Bez ustalenia kolejności i kontekstu to nieuzasadnione.
+~Pominąć oba wyniki.#Można zachować wiarygodny opis danych bez interpretacji przyczyny.
+}
+
+::ENDO_8_10_IG_03::Wynik IGF-I jest opisany jako mieszczący się w zakresie, a raport obrazowania nadal opisuje zmianę. Jak zapisać ten stan? {
+=Opisać osobno wynik laboratoryjny i obrazowy wraz z datami.#Oba źródła odpowiadają na różne pytania.
+~Uznać zmianę obrazową za nieobecną na podstawie IGF-I.#Laboratorium nie zastępuje opisu obrazu.
+~Potwierdzić nawrót na podstawie samego opisu zmiany.#Opis obrazu nie rozstrzyga nawrotu bez oceny klinicznej i porównania.
+}

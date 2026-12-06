@@ -85,6 +85,19 @@ Gdy podsumowanie mówi „brak odpowiedzi”, sprawdź, czy dotyczy stężenia p
 
 **Ćwiczenie:** uzupełnij [kartę wyniku prolaktyny (CSV)](materialy/8_10_karta_pomiaru_prolaktyny.csv). Dla PR4 napisz jedno zdanie o tym, co uległo zmianie w raporcie, oraz jedno pytanie o brakujący materiał. Nie proponuj zmiany dawki ani odstawienia leczenia.
 
+### 3.5. Porównanie IGF-I: podobna liczba nie oznacza porównywalnego pomiaru
+
+W przekazaniu po leczeniu akromegalii opis „IGF-I bez zmian” skraca kilka różnych obserwacji. Można potwierdzić, że przepisane wartości są podobne, ale porównanie wymaga daty, jednostki, zakresu referencyjnego właściwego dla wieku i metody oraz informacji o czasie względem leczenia. [Międzynarodowy konsensus diagnostyczny](https://doi.org/10.1007/s11102-023-01360-1) [5] opisuje różnice między metodami i laboratoriami oraz preferuje stosowanie tej samej dobrze zwalidowanej metody w kolejnych ocenach. [Nowszy konsensus o wynikach leczenia](https://www.nature.com/articles/s41574-025-01148-2) [6] rozróżnia ocenę biochemiczną od pozostałych elementów kontroli. Poniższe przypadki uczą dokumentacji, nie rozpoznawania remisji ani planowania badań.
+
+| Fikcyjna sytuacja | Co można przekazać | Co pozostaje nierozstrzygnięte |
+| --- | --- | --- |
+| IG1. Dwie wartości są identyczne, lecz raporty podają inne metody i inne zakresy referencyjne. | Liczby są identyczne w zapisie. Zachowaj obie metryki i oba zakresy. | Brak podstaw, by uznać stabilność biochemiczną tylko na tej podstawie. |
+| IG2. Wynik przywołano z pamięci bez jednostki; drugi ma pełny raport. | Oddziel relację od pełnego wyniku i wskaż brak oryginału pierwszego. | Nie porównuj wielkości różnicy i nie przypisuj jej chorobie ani metodzie. |
+| IG3. Metoda, jednostka i zakres są podane, ale nie wiadomo, jak daty mają się do leczenia. | Porównanie opisowe jest możliwe, oś leczenia pozostaje niepełna. | Nie wnioskuj o odpowiedzi po leczeniu z samych dat pobrań. |
+| IG4. Raport laboratoryjny opisuje wynik w zakresie, a raport obrazowania nadal opisuje zmianę. | Obie informacje mają własne źródło, datę i znaczenie. | Nie utożsamiaj opisu laboratoryjnego z brakiem zmiany albo z rozstrzygnięciem nawrotu. |
+
+**Ćwiczenie:** na [karcie porównania IGF-I (CSV)](materialy/8_10_karta_porownania_igf_i.csv) wpisz dla każdej sceny jedno zdanie, które zachowuje to, co potwierdzone, oraz jedno pytanie o brakujący kontekst. W IG1 podaj metodę i zakres osobno dla każdego wyniku. Nie przeliczaj wyniku do obcego zakresu referencyjnego i nie proponuj zmiany leczenia.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -93,5 +106,9 @@ Gdy podsumowanie mówi „brak odpowiedzi”, sprawdź, czy dotyczy stężenia p
 3. Centanni M, Duntas L, Feldt-Rasmussen U, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. [Pełna publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC12323320/). Części o zmianie preparatu, jedzeniu i interakcjach, EN; odczyt 6 XII 2026.
 
 4. Petersenn S, Fleseriu M, Casanueva FF, et al. Diagnosis and management of prolactin-secreting pituitary adenomas: a Pituitary Society international Consensus Statement. Nat Rev Endocrinol. 2023;19:722–740. [doi:10.1038/s41574-023-00886-5](https://doi.org/10.1038/s41574-023-00886-5). Ocena biochemiczna i powiązanie z obrazowaniem, EN; odczyt 6 XII 2026.
+
+5. Giustina A, Biermasz N, Casanueva FF, et al. Consensus on criteria for acromegaly diagnosis and remission. Pituitary. 2024;27:7–22. [doi:10.1007/s11102-023-01360-1](https://doi.org/10.1007/s11102-023-01360-1). Części o oznaczeniach i dalszej obserwacji, EN; odczyt 6 XII 2026.
+
+6. Melmed S, di Filippo L, Fleseriu M, et al. [Consensus on acromegaly therapeutic outcomes: an update](https://www.nature.com/articles/s41574-025-01148-2). Nat Rev Endocrinol. 2025;21(11):718–737. doi:10.1038/s41574-025-01148-2. Zakres: interpretacja obserwacji po leczeniu, EN; odczyt 6 XII 2026.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.
