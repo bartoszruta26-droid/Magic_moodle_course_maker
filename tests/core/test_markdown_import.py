@@ -548,20 +548,21 @@ def test_semantically_equivalent_outline_headings_keep_book_identity_in_json(tmp
     assert exported[0][0]["activities"][0]["config"]["visible"] == 0
 
 
-def test_import_matches_uppercase_markdown_and_reports_unlisted_lessons(tmp_path):
+@pytest.mark.parametrize(("extension", "unlisted_extension"), [("MD", "Md"), ("MARKDOWN", "Markdown")])
+def test_import_matches_uppercase_markdown_and_reports_unlisted_lessons(tmp_path, extension, unlisted_extension):
     source = _source_tree(tmp_path)
     lesson = source.parent / "1_1_anatomia.md"
     authored = lesson.read_bytes()
-    target_name = source.parent / "1_1_anatomia.MD"
+    target_name = source.parent / f"1_1_anatomia.{extension}"
     lesson.rename(target_name)
-    (source.parent / "1_9_other.Md").write_text("# Osobna lekcja\n", encoding="utf-8")
+    (source.parent / f"1_9_other.{unlisted_extension}").write_text("# Osobna lekcja\n", encoding="utf-8")
     (source.parent / "1_2_not_markdown.md.txt").write_text("Not a lesson", encoding="utf-8")
     output = tmp_path / "uppercase-import"
     report = import_markdown_course(source, output)
     assert report["activities_created"] == 1
     assert [row["topic"] for row in report["missing_topics"]] == ["1.2"]
     assert report["unlisted_sources"] == [
-        {"topic": "1.9", "source_file": "1_9_other.Md", "status": "not_in_outline"},
+        {"topic": "1.9", "source_file": f"1_9_other.{unlisted_extension}", "status": "not_in_outline"},
     ]
     section, = load_course(output).sections
     book, = section.activities
@@ -571,9 +572,10 @@ def test_import_matches_uppercase_markdown_and_reports_unlisted_lessons(tmp_path
     ) == authored
 
 
-def test_import_rejects_duplicate_topics_with_mixed_markdown_extensions(tmp_path):
+@pytest.mark.parametrize("extension", ["MD", "markdown"])
+def test_import_rejects_duplicate_topics_with_mixed_markdown_extensions(tmp_path, extension):
     source = _source_tree(tmp_path)
-    (source.parent / "01_01_alternate.MD").write_text("# Another copy\n", encoding="utf-8")
+    (source.parent / f"01_01_alternate.{extension}").write_text("# Another copy\n", encoding="utf-8")
     output = tmp_path / "duplicate-import"
     with pytest.raises(MarkdownImportError, match=r"Więcej niż jeden plik źródłowy dla tematu 1\.1"):
         import_markdown_course(source, output)

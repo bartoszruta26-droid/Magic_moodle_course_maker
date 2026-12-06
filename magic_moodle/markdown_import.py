@@ -16,7 +16,7 @@ from markdown_it import MarkdownIt
 
 MODULE_RE = re.compile(r"^Moduł\s+(\d+)\.\s*(.+?)\s*$", re.IGNORECASE)
 TOPIC_RE = re.compile(r"^(\d+)\.(\d+)\.\s*(.+?)\s*$")
-SOURCE_RE = re.compile(r"^(\d+)_(\d+)_.*\.md$", re.IGNORECASE)
+SOURCE_RE = re.compile(r"^(\d+)_(\d+)_.*\.(?:md|markdown)$", re.IGNORECASE)
 MAX_SOURCE_BYTES = 10 * 1024 * 1024
 
 
