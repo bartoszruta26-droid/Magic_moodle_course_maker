@@ -144,11 +144,24 @@ W [karcie dostępu do dóbr cyfrowych (CSV)](assets/02_09_karta_dostepu_do_dobr_
 
 W [karcie pomocniczości (CSV)](assets/02_09_karta_pomocniczosci.csv) zapisz: **co grupa potrafi dziś**, **czego jej brakuje**, **jaki zakres przejmuje ktoś inny**, **kiedy i po czym to wsparcie się zmieni**. Dla PS1 nie dopisuj przejęcia zadania, jeśli wystarcza dostęp do zasobu. Dla PS2 wskaż nie tylko datę przeglądu, ale też dowód gotowości do oddania zadania, np. wskazanie osoby, która przyjęła odpowiedzialność i może wykonać rezerwację. W [banku pytań](question-bank/02_09.gift) sprawdź różnicę między realnym wsparciem a zastępowaniem.
 
+### 5.7. Wspólna zasada, różne rozwiązania praktyczne
+
+[*Gaudium et spes*, nr 43](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html) rozróżnia odpowiedzialność świeckich za decyzje w sprawach doczesnych od nauczania Kościoła, które pomaga im formować osąd. W określonej sytuacji wierni mogą w dobrej wierze rozważać różne rozwiązania. Nie wynika z tego, że wszystkie warianty są moralnie równe ani że sama szczerość usuwa szkodę. Sobór zachęca do uczciwej rozmowy z myślą o dobru wspólnym i przestrzega przed przypisywaniem autorytetu Kościoła własnemu stanowisku w sprawie otwartej na różne rozstrzygnięcia.
+
+| Karta | Wspólna zasada lub uznana trudność | Co należy rozstrzygnąć lokalnie |
+| --- | --- | --- |
+| ZW1 | Osoby o ograniczonej mobilności powinny móc skorzystać ze spotkania. | Dwie dostępne sale różnią się kosztem i godzinami. Uzasadnij wybór dowodami, nie przypisuj go automatycznie nauczaniu Kościoła. |
+| ZW2 | W projekcie dyżurów trzeba uwzględnić potrzeby osób korzystających i możliwości wolontariuszy. | Porównaj stałe dyżury z rotacją i wskaż, jak sprawdzicie ciągłość. Dobrowolny wariant nie zwalnia z oceny konsekwencji. |
+| ZW3 | Zespół zgadza się co do pomocy osobom samotnym, ale nie wie, czy wybrana pora rzeczywiście do nich pasuje. | Ustal, jakie doświadczenie wskazuje na przewagę danej pory. Brak danych nie jest dowodem, że drugi wariant zawodzi. |
+| ZW4 | Propozycja oszczędności odbiera części uczestników jedyną dostępną drogę udziału. | Nazwij szkodę i zbadaj alternatywy. Nie broń wykluczenia samym stwierdzeniem, że wszyscy mają własną opinię. |
+
+W [karcie zasady i wariantu (CSV)](assets/02_09_karta_zasady_i_wariantu.csv) zapisz trzy odrębne zdania: **jaka zasada wiąże oba zespoły**, **co jest ich praktyczną propozycją**, **jaki fakt zmieniłby ocenę propozycji**. Następnie zapisz najmocniejszy argument osoby wybierającej inną salę w ZW1, bez przypisywania jej złej woli. To zastosowanie dydaktyczne do fikcyjnej parafii, nie regulamin ani stanowisko Kościoła w sprawie konkretnej organizacji.
+
 ## 6. Materiały i bibliografia
 
 Osiem tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
 
-1. Sobór Watykański II. Gaudium et spes: konstytucja duszpasterska o Kościele w świecie współczesnym. 7 XII 1965; nr 26. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html). Odczyt 6 XII 2026.
+1. Sobór Watykański II. Gaudium et spes: konstytucja duszpasterska o Kościele w świecie współczesnym. 7 XII 1965; nr 26 i 43. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html). Odczyt 6 XII 2026.
 2. Papieska Rada „Iustitia et Pax”. Kompendium nauki społecznej Kościoła. Nr 160–162, 185–188, 192–196. [Stolica Apostolska, wydanie PL](https://press.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_pl.html). Odczyt 6 XII 2026.
 3. Franciszek. Fratelli tutti: encyklika o braterstwie i przyjaźni społecznej. 3 X 2020; nr 115–117 i 169. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html). Odczyt 6 XII 2026.
 4. Jan Paweł II. Laborem exercens: encyklika o pracy ludzkiej. 14 IX 1981; nr 6 i 19. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html). Odczyt 6 XII 2026.
