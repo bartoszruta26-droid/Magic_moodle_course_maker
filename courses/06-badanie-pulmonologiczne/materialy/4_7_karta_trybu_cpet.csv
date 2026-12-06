@@ -1,0 +1,5 @@
+id,raport_a,raport_b,granica
+TC1,Bieżnia,Cykloergometr,Nie odróżniono wpływu trybu od zmiany stanu
+TC2,Cykloergometr z protokołem,Cykloergometr bez protokołu,Niepotwierdzona porównywalność protokołu
+TC3,Odniesienie A,Odniesienie B,Procenty nie są bezpośrednim pomiarem
+TC4,Wynik bez trybu,Wzmianka o chodzie w wywiadzie,Wywiad nie identyfikuje trybu

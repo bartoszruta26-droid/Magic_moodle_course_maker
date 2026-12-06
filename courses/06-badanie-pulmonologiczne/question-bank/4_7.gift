@@ -87,3 +87,15 @@
 ~Zastąp przyczynę interpretacją samej wartości.#Liczba nie zastępuje relacji o przerwaniu.
 ~Przepisz RER jako iloraz VE/VCO₂.#To dwie różne miary.
 }
+
+::PULM_4_7_TC1::Dwa wyniki szczytowego poboru tlenu mają tę samą jednostkę, ale raz użyto bieżni, a raz cykloergometru. Jaki wniosek jest uzasadniony? {
+=Zapisz oba wyniki i tryby, zaznaczając ograniczenie porównania.#Jednostka nie zapewnia porównywalności warunków.
+~Różnica sama potwierdza zmianę stanu.#Zmienił się również tryb próby.
+~Skreśl obie wartości jako nieważne.#Ograniczenie porównania nie unieważnia odczytów.
+}
+
+::PULM_4_7_TC2::Wynik podano jako procent wartości należnej i zmieniono odniesienie między próbami. Jak opisać porównanie? {
+=Podaj odniesienia osobno i nie utożsamiaj zmiany procentu ze zmianą pomiaru.#Procent jest zależny też od wartości odniesienia.
+~Odniesienie jest nieistotne, bo jednostką jest procent.#Sam zapis procentowy nie określa mianownika.
+~Wybierz nowsze odniesienie i przypisz je obu raportom.#Nie zmieniaj bez podstawy źródłowych warunków.
+}

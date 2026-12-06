@@ -109,6 +109,19 @@ Stanowisko ERS [2], w części dotyczącej oceny odpowiedzi wysiłkowej, opisuje
 
 W [karcie odczytu RER (CSV)](materialy/4_7_karta_rer.csv) zaznacz, którą część notatki możesz przepisać bez zastrzeżenia, a której nie. Dla RE1 i RE4 przygotuj pytanie do osoby, która sporządziła raport.
 
+### 4.7.3.5. Bieżnia i cykloergometr: ta sama miara, niekoniecznie porównywalna próba
+
+Jeśli dwa raporty CPET podają szczytowy pobór tlenu w tych samych jednostkach, zapisz jeszcze **tryb wysiłku, protokół i użyte odniesienie**, zanim opiszesz zmianę. Stanowisko ERS [2] rozróżnia protokoły dla cykloergometru i bieżni; omawia też ograniczenia bezpośredniego porównania obu trybów. Zmiana trybu nie unieważnia pojedynczego odczytu, ale same dwie liczby nie pozwalają oddzielić wpływu metody od zmiany stanu badanej osoby. Wartość zmierzona i procent wartości należnej w raporcie pozostają osobnymi polami.
+
+| Karta | Fikcyjna para raportów | Zapis do przekazania |
+| --- | --- | --- |
+| TC1 | W pierwszym raporcie bieżnia, w drugim cykloergometr. Nazwa i jednostka poboru tlenu są identyczne. | Zachowaj oba wyniki z oznaczeniem trybu. Nie interpretuj samej różnicy jako poprawy ani pogorszenia. |
+| TC2 | Oba raporty opisują cykloergometr. Tylko jeden podaje protokół narastania obciążenia. | Ten sam typ urządzenia nie uzupełnia brakującego protokołu. Oznacz ograniczenie porównania. |
+| TC3 | Oba raporty podają procent wartości należnej, ale używają różnych opisanych odniesień. | Podaj odniesienia oddzielnie. Nie traktuj zmiany procentu jako bezpośredniej zmiany pomiaru. |
+| TC4 | Wydruk podaje szczytowy pobór tlenu. Pole trybu jest puste; wzmianka o chodzie dotyczy osobnego wywiadu. | Przepisz wynik i zaznacz brak trybu. Nie wywnioskuj użycia bieżni z wywiadu. |
+
+W [karcie trybu CPET (CSV)](materialy/4_7_karta_trybu_cpet.csv) napisz dwie wersje przekazania TC1: najpierw liczby i metody, potem jedno zdanie o granicy wnioskowania. Nie przeliczaj wyniku między trybami ani nie wybieraj protokołu na podstawie ćwiczenia. Materiał dotyczy dokumentacji, nie decyzji klinicznych ani wykonywania próby.
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.
