@@ -95,3 +95,15 @@
 =„Osoba zgłasza korzystanie z poręczy; schodów nie oceniano”.#Zapis zachowuje źródło informacji i zakres faktycznej obserwacji.
 ~„Wynik badania schodów prawidłowy, bo nie odnotowano błędu”.
 }
+
+::NEU_16_08_AS_01::Dwa fikcyjne zapisy jednej pozycji SARA to lewa 0 i prawa 2 oraz lewa 1 i prawa 1. Co można odnotować? {
+=Średnia pozycji to 1 w obu zapisach, ale rozkład stron jest inny.#Uśrednienie nie zachowuje pełnej informacji o stronach.
+~Równa średnia dowodzi identycznego rozkładu.#Podane pary różnią się.
+~Całe wyniki SARA są równe.#Dane obejmują tylko jedną pozycję.
+}
+
+::NEU_16_08_AS_02::W jednej pozycji odnotowano lewą stronę, prawej nie badano. Jaki opis jest uzasadniony? {
+=Zapisać wynik lewej oraz brak oceny prawej wraz z przyczyną.#Nie ma dwóch wyników, z których można policzyć średnią.
+~Podstawić zero po prawej.#Brak badania nie jest wynikiem 0.
+~Podać wynik lewej jako średnią obu stron.#To pomija znaczenie brakującej obserwacji.
+}

@@ -143,6 +143,19 @@ WHODAS 2.0 to odrębne ogólne narzędzie oceny funkcjonowania, w tym mobilnośc
 
 **Przypadek I: punktacja bez warunku porównania.** Pierwsza notatka brzmi „SARA 12”, bez wersji i informacji o pominięciach. Druga opisuje wyłącznie lepsze celowanie w wygodniejszym siedzeniu, stania nie podjęto ze względu na stan osoby. Nie zestawiaj tych notatek jako poprawy sumarycznej. Zaproponuj zapis redakcyjny: „Dzisiaj ruch w podparciu był płynniejszy w tym zadaniu. Brak danych, aby ocenić różnicę w tym samym protokole. Próby stania nie wykonano, ponieważ potrzebne wsparcie nie było dostępne”. To szkoleniowy przykład, nie formularz kliniczny.
 
+### 16.8.9.1. Ta sama średnia nie oznacza takiego samego wyniku po obu stronach
+
+W pozycjach ruchów kończyn 5–8 skali SARA ocenia się obie strony oddzielnie, a do łącznej punktacji wchodzi średnia arytmetyczna stron.⁸ W ćwiczeniu otrzymujesz przypisane już, fikcyjne wartości pojedynczej pozycji. Nie uczymy przypisywania stopni na podstawie zachowania. Najpierw odczytaj wartości stron i warunki, potem sprawdź średnią, a na końcu nazwij informację, która ginie po przepisaniu samej średniej.
+
+| Karta | Dane w fikcyjnym formularzu | Co zachować w notatce |
+| --- | --- | --- |
+| AS1 | Lewa 0, prawa 2, pozycja 5. | Średnia tej pozycji to 1; różnicę stron zachowuje tylko zapis obu wartości. |
+| AS2 | Lewa 1, prawa 1, pozycja 5. | Średnia również wynosi 1, ale układ wpisów jest inny niż w AS1. |
+| AS3 | Lewa 2, prawa 0, pozycja 5. | Średnia nadal wynosi 1; odwrócenie stron ginie w uśrednieniu. Sprawdź zapis stron przed przekazaniem. |
+| AS4 | Lewa 2. Prawej nie oceniono, ponieważ w scenie nie ustalono bezpiecznych warunków. | Zachowaj wynik lewej i powód braku prawej. Nie podstawiaj zera ani nie przedstawiaj lewego wyniku jako średniej dwóch stron. |
+
+**Ćwiczenie:** uzupełnij [kartę wyniku stron i średniej (CSV)](materialy/16_08_sara_strony_i_srednia.csv). Sformułuj krótkie przekazanie AS1 i AS2 tak, by odbiorca usłyszał zarówno średnią, jak i układ wartości stron. Z pojedynczej pozycji nie wnioskuj o całkowitym wyniku skali, rozpoznaniu, lateralizacji uszkodzenia ani samodzielności osoby. Źródło [NINDS Common Data Elements](https://cde-fe.ninds.nih.gov/ninds/noc-report/F1346/Scale%20for%20the%20Assessment%20and%20Rating%20of%20Ataxia%20%28SARA%29) opisuje sposób agregacji; zastosowanie kliniczne zależy od właściwego formularza, kompetencji i procedury miejsca.
+
 ## 16.8.10. Zapis porównywalny i rozdzielenie obserwacji od hipotezy
 
 Dobra notatka pozwala następnej osobie ustalić, czy porównywana zmiana mogła wynikać z odmiennej instrukcji, podparcia, pomocy lub pozycji. Nie chodzi o wpisanie maksymalnej liczby danych. Zapisuj minimum konieczne do przekazania istotnych informacji; w ćwiczeniu nie używaj prawdziwego nazwiska, numeru dokumentu ani pliku z badania.
