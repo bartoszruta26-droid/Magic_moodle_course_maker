@@ -1,0 +1,5 @@
+id,vepeak_l_min,mvv_l_min,pochodzenie_mvv,miara_raportowana
+RW1,72,100,pomiar,rezerwa bezwzględna i względna
+RW2,72,90,estymacja,rezerwa bezwzględna i względna
+RW3,,,nie podano,80% MVV
+RW4,72,,brak danych,tylko VEpeak

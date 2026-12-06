@@ -148,6 +148,21 @@ W opisie wytrzymałościowego testu wahadłowego zapisz osobno czas, prędkość
 
 W [karcie zakończenia ESWT (CSV)](materialy/4_7_karta_zakonczenia_eswt.csv) określ, czy czas ma udokumentowaną przyczynę końca. Zestaw ZE1 z ZE3 i zapisz, dlaczego żaden z tych zapisów nie dowodzi samodzielnie maksymalnej tolerancji wysiłku. To ćwiczenie odczytu dokumentacji, nie instrukcja prowadzenia testu lub ustalania prędkości.
 
+### 4.7.3.8. Rezerwa wentylacyjna w CPET: z czego powstał wynik?
+
+**Cel:** odróżnić wentylację minutową w szczycie wysiłku (VEpeak) od wartości odniesienia, czyli maksymalnej dowolnej wentylacji (MVV). Przyjmij tylko tę postać wskaźnika, którą definiuje raport. W tym ćwiczeniu rezerwa bezwzględna to MVV minus VEpeak, a rezerwa względna to ta różnica podzielona przez MVV, podana w procentach. Procent wykorzystanej wentylacji to inna miara: VEpeak podzielone przez MVV. Dla tej samej pary wartości obie miary procentowe uzupełniają się do 100%, ale ich nazwy i kierunek nie są wymienne.
+
+Stanowisko ERS [2, tab. 4] odróżnia bezpośrednio zmierzoną MVV od wartości oszacowanej i opisuje więcej niż jedną metodę estymacji. Zapisz, czy MVV zmierzono, oszacowano, czy metody nie podano. Zmiana podstawy może zmienić samą liczbę nawet przy niezmienionej VEpeak. Nie rozpoznawaj przyczyny ograniczenia wysiłku na podstawie jednej liczby. Nie stosujemy progów, nie dobieramy wzoru dla pacjenta i nie prowadzimy próby na podstawie tych kart.
+
+| Karta | Fikcyjny zapis | Co zachować w przekazaniu |
+| --- | --- | --- |
+| RW1 | VEpeak 72 l/min. MVV zmierzona: 100 l/min. | Rezerwa 28 l/min i 28%. Wykorzystana część MVV wynosi 72%, nie 28%. |
+| RW2 | VEpeak także 72 l/min, ale MVV 90 l/min z estymacji. | Rezerwa 18 l/min i 20%. Różnica względem RW1 nie dowodzi pogorszenia; zmieniono podstawę porównania. |
+| RW3 | W podsumowaniu jest „80% MVV”. Nie podano osobnej wartości MVV ani sposobu jej uzyskania. | Zachowaj źródłową nazwę wskaźnika i brak danych. Nie dopisuj wartości w l/min ani nie nazywaj 80% rezerwą. |
+| RW4 | Raport ma wartość VEpeak, ale przy MVV jest „brak danych”. | Zachowaj VEpeak. Nie podstawiaj zera ani nie licz rezerwy bez podstawy. |
+
+**Ćwiczenie:** uzupełnij [kartę rezerwy wentylacyjnej (CSV)](materialy/4_7_karta_rezerwy_wentylacyjnej.csv). Wyjaśnij w jednym zdaniu, dlaczego RW1 i RW2 dają różne wyniki. Dla RW3 nazwij pola, o które trzeba dopytać przed porównaniem. To ćwiczenie rachunkowe i dokumentacyjne, nie instrukcja kliniczna.
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.
