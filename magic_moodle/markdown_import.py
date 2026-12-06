@@ -70,6 +70,36 @@ def _book_label_tokens(children: Iterable[Token]) -> Iterator[Token]:
             yield child
 
 
+def _mixed_outline_title(
+    children: Iterable[Token], emphasis: set[str], breaks: set[str], tag: str
+) -> str | None:
+    """Recover a formatted number only when it precedes code or link markup."""
+    pattern = MODULE_RE if tag == "h2" else TOPIC_RE if tag == "h3" else None
+    if pattern is None:
+        return None
+    plain: list[str] = []
+    visible: list[str] = []
+    seen_special = False
+    for child in children:
+        if child.type in {"code_inline", "link_open", "link_close"}:
+            seen_special = True
+        elif child.type not in emphasis | breaks | {"text"}:
+            return None
+        if child.type in emphasis | {"link_open", "link_close"}:
+            continue
+        value = "\n" if child.type in breaks else child.content
+        visible.append(value)
+        if not seen_special:
+            plain.append(value)
+    # A dummy title allows a complete plain prefix even if its entire title
+    # follows in the link/code. A formatted example number inside that markup
+    # cannot supply any part of the prefix.
+    if not seen_special or not pattern.match("".join(plain) + " title"):
+        return None
+    title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", "".join(visible))
+    return title if pattern.match(title) else None
+
+
 def _top_level_headings(
     markdown_text: str,
     *,
@@ -103,6 +133,10 @@ def _top_level_headings(
                     "\n" if child.type in breaks else child.content
                     for child in label_tokens if child.type not in emphasis
                 )
+            elif not book_labels:
+                pattern = MODULE_RE if token.tag == "h2" else TOPIC_RE
+                if not pattern.match(title):
+                    title = _mixed_outline_title(children, emphasis, breaks, token.tag) or title
             title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", title)
             yield token.map[0], token.tag, title
 

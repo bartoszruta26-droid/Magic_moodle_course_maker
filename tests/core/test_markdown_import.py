@@ -736,3 +736,29 @@ def test_decorative_icons_do_not_create_empty_chapters_in_local_export(tmp_path)
     assert [chapter["title"] for chapter in chapters] == ["1.1. Anatomia", "Rozdział z nazwą"]
     assert "first.png" in book["content"][chapters[0]["content_file"]]
     assert "".join(book["content"][chapter["content_file"]] for chapter in chapters) == lesson
+
+@pytest.mark.parametrize("heading", [
+    "### **1.1.** [Anatomia](https://example.test/lesson)",
+    "### **1.1.** `Anatomia`",
+])
+def test_outline_accepts_emphasized_number_before_a_link_or_code_title(tmp_path, heading):
+    import json
+    from magic_moodle.course_export import to_course_json
+
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## **Moduł 1.** [Wstęp](https://example.test/start)\n\n"
+        "### **[1.9.](https://example.test/example)** Przykład\n\n"
+        + heading + "\n",
+        encoding="utf-8",
+    )
+    module, = parse_outline(source)
+    assert module.title == "Wstęp"
+    assert [(topic.number, topic.title) for topic in module.topics] == [("1.1", "Anatomia")]
+    target = tmp_path / "mixed-outline"
+    report = import_markdown_course(source, target)
+    data = json.loads(to_course_json(load_course(target)))
+    assert report["activities_created"] == 1
+    book, = data["sections"][0]["activities"]
+    assert book["resource"]["chapters"][0]["title"] == "1.1. Anatomia"
+    assert book["config"]["visible"] == 0
