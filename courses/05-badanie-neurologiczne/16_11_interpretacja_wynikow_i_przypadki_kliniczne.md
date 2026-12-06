@@ -168,6 +168,19 @@ Wytyczne EAN/PNS [12] wskazują, że w pierwszym tygodniu prawidłowe stężenie
 
 Uzupełnij [kartę czasu badania (CSV)](materialy/16_11_karta_czasu_badania_gbs.csv) lub zanotuj cztery pola: początek, wykonanie, wynik w granicach opisu, co należy przekazać. Porównaj GB1 z GB4: jedno dotyczy ograniczenia znanego wyniku, drugie brakującego materiału źródłowego. Z lektury wytycznych europejskich nie wynikają uprawnienia do zlecania badań ani indywidualne zalecenia; w niepokojącym pogorszeniu ocena i bezpieczne przekazanie według lokalnej procedury wyprzedzają dalsze ćwiczenie.
 
+### 16.11.8.3. Znalezisko w MR nie jest automatycznie przyczyną objawu
+
+Rozdziel trzy pytania: co rzeczywiście opisano w obrazie, czy opis przedstawia możliwy związek z objawem oraz czy istnieje osobne zalecenie do omówienia. W przeglądzie i wytycznych American Headache Society [20] opisano m.in. nieswoiste zmiany istoty białej w badaniach osób ocenianych z powodu migreny. Taki opis nie jest dowodem migreny ani przyczyny bólu u pojedynczej osoby. Nie tłumaczy też sam przez się nowych objawów. Wytyczne pochodzą z USA; ćwiczenie nie ustala wskazań do obrazowania ani ścieżki skierowania w Polsce.
+
+| Fikcyjna sytuacja | Co można przekazać | Granica wniosku |
+|---|---|---|
+| Raport opisuje nieswoiste ogniska; formularz warsztatowy pyta o przyczynę bólu. | Przekaż brzmienie i datę opisu, a przyczynę oznacz jako nieustaloną. | Nie zastępuj „nieswoiste” określeniem „zmiany migrenowe”. |
+| W opisie jest „bez zmian względem poprzedniego badania”; pytanie dotyczy objawu zgłoszonego później. | Zapisz daty obu badań i osobno moment nowego zgłoszenia. | Porównanie zamknięte na wcześniejszej dacie nie ocenia późniejszego zdarzenia. |
+| Radiolog zalecił omówienie znaleziska niezależnie od pytania o ból. | Zachowaj zalecenie jako osobną rzecz do przekazania zespołowi. | Brak dowodu związku z bólem nie pozwala pominąć zalecenia. |
+| W notatce widnieje „MR prawidłowy”, a oryginalnego raportu nie ma. | Oznacz informację jako skrót z notatki; wskaż, że źródłowego opisu nie odczytano. | Nie rozszerzaj skrótu na wszystkie możliwe przyczyny objawu. |
+
+**Ćwiczenie:** w [karcie znaleziska MR (CSV)](materialy/16_11_karta_znaleziska_mr.csv) zasłoń odpowiedzi. Każdy przekaz skróć do dwóch zdań: „co i skąd wiemy” oraz „o co pyta zespół dalej”. Dla ZM3 odróżnij hipotezę o przyczynie bólu od faktu, że zalecenie odnotowano. W realnej zmianie stanu stosuje się odrębne zasady oceny pilności; karta nie służy do odraczania konsultacji ani rozpoznawania przyczyny.
+
 ## 16.11.9. Alarmy: dlaczego tych przypadków się nie „dokańcza”
 
 Rozpoznawanie sygnału alarmowego nie jest stawianiem rozpoznania. Nie trzeba dowieść, że osłabienie jest udarem, że jest to zespół ogona końskiego albo że szybko postępujący niedowład ma konkretną przyczynę, aby uruchomić odpowiednią pilną ocenę. Polski portal Pacjent.gov.pl opisuje przykłady nagłego zagrożenia i właściwe numery alarmowe.¹ ¹¹ Ustal w pierwszej kolejności, gdzie jesteś i kto odpowiada za uruchomienie pomocy. W placówce działaj według ścieżki miejscowej, a dokumentowanie nie powinno opóźniać pomocy.
@@ -363,3 +376,4 @@ Sprawdzenie odnośników i metadanych: **4 grudnia 2026 r.** Filmy wybrano ze wz
 18. National Institute of Neurological Disorders and Stroke. [Manual muscle testing muscle score, C10974](https://cde.nlm.nih.gov/deView?tinyId=MzG1y_4V0jk) [Internet]. NIH Common Data Elements [dostęp 4 grudnia 2026]. Słownik badawczy USA, EN; pokazuje odrębne podstopnie rozszerzonego zapisu, nie jest polskim protokołem klinicznym.
 
 19. National Institute for Health and Care Excellence. Epilepsies in children, young people and adults. NG217, 1.2.5–1.2.6 [Internet]. London: NICE. [Diagnosis and assessment of epilepsy](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy) [dostęp 5 grudnia 2026].
+20. Evans RW, Burch RC, Frishberg BM, et al. Neuroimaging for Migraine: The American Headache Society Systematic Review and Evidence-Based Guideline. Headache. 2020;60(2):318–336. [doi:10.1111/head.13720](https://doi.org/10.1111/head.13720). Części Results i Discussion, EN; odczyt 6 XII 2026.

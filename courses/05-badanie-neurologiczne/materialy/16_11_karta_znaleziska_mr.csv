@@ -1,0 +1,5 @@
+id,obserwacja,zapis,granica
+ZM1,Nieswoiste ogniska w opisie,Przekaż datę i niezmienioną treść,Przyczyna bólu nieustalona
+ZM2,Porównanie wcześniejsze od nowego zgłoszenia,Rozdziel daty obrazów i zdarzenia,Wynik nie obejmuje późniejszego zdarzenia
+ZM3,Odrębne zalecenie radiologa,Zachowaj je w osobnym polu,Brak związku z bólem nie znosi zalecenia
+ZM4,Skrót MR prawidłowy bez raportu,Oznacz źródło jako notatkę,Brak odczytu raportu
