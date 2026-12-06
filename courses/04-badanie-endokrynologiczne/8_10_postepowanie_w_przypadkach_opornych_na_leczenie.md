@@ -151,6 +151,19 @@ Raport może dotyczyć wolnych metanefryn w osoczu albo frakcjonowanych metanefr
 
 W [karcie kontekstu metanefryn (CSV)](materialy/8_10_karta_kontekstu_metanefryn.csv) rozdziel pola „co mówi raport” oraz „czego nie potwierdzono”. Dla MN1 i MN2 zaproponuj dwa różne zdania przekazania: w pierwszym odnotuj potwierdzoną rozbieżność, w drugim brak przesłanki do porównania. To ćwiczenie uczy odczytu dokumentacji, nie sposobu pobierania próbek, progów rozpoznania ani wyboru badania. Nie rozstrzyga też, czy dana osoba ma rozpoznanie lub czy leczenie zawiodło.
 
+### 3.10. Odczyt CGM i glukometru: nie łącz różnych chwil w jeden pomiar
+
+W opisie zdarzenia oddziel **czas objawu lub alarmu**, **czas odczytu czujnika CGM** oraz **czas pomiaru glukometrem**. Jeśli raport podaje tylko godzinę eksportu, nie przypisuj jej pomiarowi. Zachowaj źródło, jednostkę, ewentualny komunikat urządzenia i to, czy obserwacja pochodzi z relacji osoby, zrzutu ekranu czy pełnego raportu. ADA [11] wskazuje, że szybkie zmiany glukozy lub problemy z odczytem czujnika mogą dać rozbieżność. To uzasadnia osobne oznaczenie źródeł; nie pozwala ustalić przyczyny w danym przypadku.
+
+| Karta | Fikcyjna sytuacja | Co można przekazać |
+| --- | --- | --- |
+| CG1 | Wydruk pokazuje alarm o 14:02, a wynik glukometru ma znacznik 14:19. | Zapisz oba czasy. Nie opisuj wartości z glukometru jako pomiaru dokonanego w chwili alarmu. |
+| CG2 | Raport CGM ma lukę, a notatka pomija ten okres. | Wskaż przedział bez odczytu. Brak danych nie dowodzi stabilnych wartości ani braku zdarzenia. |
+| CG3 | Zrzut z czujnika obejmuje komunikat o błędzie, a odczyt glukometru jest udokumentowany osobno. | Zapisz błąd czujnika jako zdarzenie techniczne oraz drugi odczyt osobno. Nie przypisuj czujnikowi wartości z glukometru. |
+| CG4 | W notatce są objawy, ale brak odczytów powiązanych z ich czasem. | Zachowaj informację o objawach z podanym źródłem. Nie dopisuj potwierdzonego pomiaru ani rozpoznania. |
+
+W [karcie czasu CGM i glukometru (CSV)](materialy/8_10_karta_czasu_cgm_i_glukometru.csv) rozdziel czas pomiaru od czasu zdarzenia. Do planu dalszej oceny przekaż informację o brakach i rozbieżnościach. Ćwiczenie nie ustala progów, przyczyn ani sposobu postępowania w rzeczywistym epizodzie; nie służy do zmiany dawek leków lub interpretowania alarmów bez zespołu prowadzącego.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -171,5 +184,7 @@ W [karcie kontekstu metanefryn (CSV)](materialy/8_10_karta_kontekstu_metanefryn.
 9. Bilezikian JP, Khan AA, Silverberg SJ, et al. Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop. J Bone Miner Res. 2022;37(11):2293–2314. [doi:10.1002/jbmr.4677](https://onlinelibrary.wiley.com/doi/full/10.1002/jbmr.4677). Punkty 1 i 3.1; stanowisko międzynarodowe EN, odczyt 6 XII 2026. Przywołano rozdzielenie rodzajów oznaczeń, nie sformułowano zaleceń klinicznych.
 
 10. Lenders JWM, Duh QY, Eisenhofer G, et al. Pheochromocytoma and Paraganglioma: an Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2014;99(6):1915–1942. [Wydanie EN, zalecenia 1.1 i 1.3](https://academic.oup.com/jcem/article/99/6/1915/2537399). Odczyt 6 XII 2026. Przywołano jedynie rozróżnienie materiału i kontekstu przedziału, nie algorytm diagnostyczny.
+
+11. American Diabetes Association Professional Practice Committee. 7. Diabetes Technology: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1). [doi:10.2337/dc26-s007](https://doi.org/10.2337/dc26-s007). Zalecenie 7.10 i omówienie ograniczeń pomiaru; wydanie EN, kontekst amerykański. Odczyt 6 XII 2026.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.

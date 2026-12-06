@@ -1,0 +1,5 @@
+id,material_fikcyjny,wynik_potwierdzony,ograniczenie,zdanie_przekazania
+CG1,alarm oraz pomiar glukometrem,dwa różne czasy,nie równoczesna para,
+CG2,luka w raporcie czujnika,początek i koniec luki,brak danych nie oznacza stabilności,
+CG3,błąd czujnika i odczyt glukometru,oddzielne źródła,nie przypisuj wyniku czujnikowi,
+CG4,relacja o objawach,treść relacji i źródło,nie ma równoczesnego odczytu,
