@@ -295,6 +295,31 @@ Brak wyniku może zależeć od działań niepożądanych, pogorszenia stanu lub 
 | Imputacja | Jakie założenia przyjęto? |
 | Wrażliwość | Czy wniosek zmienia się przy innych założeniach? |
 
+
+### 1.7.35.1. Kto ma pomiar, a kogo obejmuje analiza?
+
+Po ćwiczeniu uczestnik potrafi odczytać z raportu trzy odrębne liczby: osoby losowo przydzielone do grupy, osoby z dostępnym wynikiem pomiaru dla danego punktu końcowego i terminu oraz osoby uwzględnione w konkretnej analizie. Umie też wskazać, gdzie szukać przyczyn różnic i jak odnotować brak wyjaśnienia.
+
+| Co odczytać | Przykład fikcyjny | Czego z tego nie wywnioskujemy |
+|---|---|---|
+| Losowy przydział w grupie | 100 osób według diagramu przepływu | Nie wiemy, czy wszystkie otrzymały interwencję lub miały pomiar |
+| Dostępność wyniku w danym terminie | 85 osób miało pomiar wyniku głównego po 12 tygodniach | Nie wiemy, czy analizę ograniczono do tych osób |
+| Liczebność analizy | Analiza po imputacji objęła 100 osób, w tym 15 bez wyniku w tym terminie | Nie oznacza to 100 wykonanych pomiarów ani poznania brakujących wartości |
+| Przyczyny różnic | W grupach brakowało po 15 wyników; w jednej częściej po pogorszeniu stanu, w drugiej po zmianie terminu kontroli | Równe liczby braków nie wykluczają błędu; same przyczyny nie dowodzą jego kierunku |
+
+Najpierw odczytaj diagram przepływu badania, następnie tabelę **konkretnego punktu końcowego oraz terminu**, a na koniec metodę postępowania z brakującymi danymi. CONSORT 2025 rozróżnia te informacje w punktach 22a, 22b, 26 i 21c [1]. Przerwanie interwencji nie świadczy automatycznie o braku pomiaru: jeśli udokumentowano późniejszą ocenę, wynik nadal może być dostępny. I odwrotnie, ukończenie interwencji nie potwierdza wykonania późniejszego pomiaru.
+
+**Ćwiczenie.** Otwórz [kartę czterech scenariuszy BD1–BD4](media/1_7_karta_przeplywu_i_brakujacych_danych.csv). W każdym wierszu powiedz, czy liczba dotyczy przydziału, pomiaru czy analizy. Jeśli raport nie rozdziela tych liczb, wskaż, czego nie można ustalić. Sprawdź odpowiedź po samodzielnym zapisie.
+
+- **BD1:** 100 analizowanych po imputacji, ale tylko 85 pomiarów w tygodniu 12. Nie nazywaj wartości imputowanych pomiarami.
+- **BD2:** 12 osób przerwało interwencję, a u 9 z nich jawnie odnotowano późniejszy wynik. Tym 9 nie przypisuj braku pomiaru.
+- **BD3:** Tabela podaje 20/80 zdarzeń wśród analizowanych przy 100 przydzielonych. Nie dziel 20 przez 100 bez metody opisującej pozostałe obserwacje: nie wiesz, ile osób miało pomiar poza grupą analizowaną.
+- **BD4:** Dwa wyniki w tej samej grupie i tym samym tygodniu mają odpowiednio 85 i 72 obserwacje. Nie przenoś mianownika wyniku głównego do wyniku dodatkowego.
+
+**Wzór krótkiej adnotacji:** „Przydzielono 100 osób; dla wyniku głównego w tygodniu 12 dostępnych było 85 pomiarów; analizą po imputacji objęto 100 osób. Przyczyny i wpływ braków opisano odrębnie”. Jeżeli nie podano przyczyn lub nie przedstawiono wyników zapowiedzianej analizy wrażliwości, wpisz „nie podano” albo „nie przedstawiono”, a nie „brak wpływu”.
+
+1. Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials. BMJ. 2025;389:e081124. doi:10.1136/bmj-2024-081124. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC11995452/).
+
 ## 1.7.36. Badania klastrowe
 
 W badaniach klastrowych randomizuje się grupy, np. placówki lub klasy. Wyniki uczestników tego samego klastra mogą być skorelowane. Ignorowanie tej zależności może zaniżać błędy standardowe. Przy równych klastrach przybliżony efekt planu wynosi 1 + (m − 1) × ICC. Dla 20 osób i ICC 0,05 wynosi 1,95. Projekt wymaga odpowiedniego uwzględnienia liczby klastrów i ich zróżnicowania.

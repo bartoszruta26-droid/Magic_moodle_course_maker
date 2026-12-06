@@ -69,3 +69,15 @@
 ~Potwierdzono poprawę dwóch z czterech i brak poprawy u pozostałych.#Jednej z czterech osób nie oceniono.
 ~Brak danych czwartej osoby nie ma znaczenia dla opisu.#Brak może zmieniać interpretację odsetka.
 }
+
+::NAT_1_7_BD_01::Do grupy przydzielono 100 osób. Wynik w 12. tygodniu zmierzono u 85, a po imputacji analiza objęła 100. Który opis jest poprawny? {
+=Pomiar był dostępny u 85 osób, a analizą objęto 100.#Imputacja nie jest pomiarem wyniku u pozostałych osób.
+~Pomiar był dostępny u wszystkich osób ujętych w analizie.#Raport mówi o 85 pomiarach, nie o 100.
+~Analiza na pewno obejmowała tylko osoby z pomiarem.#Po imputacji podano większą liczebność analizy.
+}
+
+::NAT_1_7_BD_02::W jednej grupie w 12. tygodniu wynik główny ma 85 obserwacji, a dodatkowy 72. Jak opisać dostępność? {
+=Podaj obie liczby osobno, przypisując je do odpowiednich wyników.#Wspólny termin nie oznacza wspólnego mianownika.
+~Dla obu wyników podaj 85 obserwacji.#Nie przenoś liczebności wyniku głównego.
+~Dla obu wyników podaj 72 obserwacje.#Nie znamy nakładania się indywidualnych braków i nie trzeba go zakładać.
+}

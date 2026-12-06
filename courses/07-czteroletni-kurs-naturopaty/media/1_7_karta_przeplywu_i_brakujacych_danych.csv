@@ -1,0 +1,5 @@
+id,scenariusz,przydzial,pomiar,analiza,wniosek
+BD1,"Wynik główny w tygodniu 12 po imputacji",100,85,100,"Imputacja nie jest obserwacją"
+BD2,"Wynik po przerwaniu interwencji; podgrupa 12 osób",100,"9 spośród 12 z udokumentowanym wynikiem","nie podano","Przerwanie interwencji nie jest równoznaczne z brakiem pomiaru"
+BD3,"W analizie 20 zdarzeń na 80 osób",100,"nie podano",80,"Nie można przenieść licznika 20 do mianownika 100 bez dodatkowych informacji"
+BD4,"Dwa punkty końcowe w tygodniu 12",100,"główny: 85; dodatkowy: 72","nie podano","Raportuj dostępność osobno dla każdego wyniku"
