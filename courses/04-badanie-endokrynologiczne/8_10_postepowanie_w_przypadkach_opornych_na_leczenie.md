@@ -72,11 +72,26 @@ W wytycznych europejskich ESC [1, tab. 10–11] potwierdzenie podwyższonych war
 
 **Ćwiczenie:** uzupełnij [kartę porównania źródeł (CSV)](materialy/8_10_karta_porownania_gabinet_hbpm_abpm.csv). Dla BP2 zapisz osobno informację pochodzącą z wyniku i ograniczenie pochodzące z opisu jakości. Dla BP3 zaproponuj jedno pytanie o przebieg leczenia, bez proponowania zmiany dawkowania. Przykłady uczą porządkowania dokumentacji. Nie służą do wyznaczania progów ani oceny indywidualnej osoby.
 
+### 3.4. Prolaktyna, obrazowanie i objawy: trzy osobne osie obserwacji
+
+Gdy podsumowanie mówi „brak odpowiedzi”, sprawdź, czy dotyczy stężenia prolaktyny, obrazu zmiany w przysadce czy zgłaszanych objawów. Każdy z tych elementów ma własne źródło i oś czasu. [Międzynarodowy konsensus Pituitary Society z 2023 r.](https://www.nature.com/articles/s41574-023-00886-5) [4] omawia ocenę rozbieżności między oznaczeniem, objawami i obrazowaniem. Wskazuje między innymi, że w określonych sytuacjach specjalista bierze pod uwagę wpływ warunków pomiaru lub makroprolaktynę. Samo wystąpienie rozbieżności nie ustala żadnej z tych przyczyn. W ćwiczeniu nie dobieramy progów, badań dodatkowych ani leczenia.
+
+| Sytuacja fikcyjna | Co odnotować | Czego nie rozstrzygać |
+| --- | --- | --- |
+| PR1. „Prolaktyna nadal podwyższona” to skrót bez jednostki i zakresu odniesienia. | Przekaż, że dostępne jest streszczenie, nie pełen raport; poproś o oryginalny opis. | Nie oceniaj wielkości różnicy ani oporności leczenia. |
+| PR2. Dwa oznaczenia są opisane, ale tylko przy jednym zanotowano warunki pobrania. | Oddziel daty, dane metody i zgłoszone warunki; wskaż brak. | Nie przypisuj zmiany stresowi ani nie zakładaj jednakowych warunków. |
+| PR3. Podsumowanie wymienia ocenę makroprolaktyny, lecz nie podaje jej wyniku. | Oddziel wzmiankę o ocenie od jej wyniku. | Nie zapisuj makroprolaktynemii jako potwierdzonej ani wykluczonej. |
+| PR4. Zapis laboratoryjny opisuje poprawę, ale porównanie obrazów jest niepełne, a objaw pozostaje w wywiadzie. | Oddziel zmianę biochemiczną, brak porównania obrazowego i relację o objawie. | Nie ujmuj wszystkich trzech osi jako wspólnego sukcesu albo niepowodzenia. |
+
+**Ćwiczenie:** uzupełnij [kartę wyniku prolaktyny (CSV)](materialy/8_10_karta_pomiaru_prolaktyny.csv). Dla PR4 napisz jedno zdanie o tym, co uległo zmianie w raporcie, oraz jedno pytanie o brakujący materiał. Nie proponuj zmiany dawki ani odstawienia leczenia.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
 2. Endocrine Society. [Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2). 14 VII 2025. Wydanie EN, odczyt 6 XII 2026. Przywołano wyłącznie jako źródło przykładu możliwej przyczyny; ćwiczenie nie ustala wskazań do badań hormonalnych.
 
 3. Centanni M, Duntas L, Feldt-Rasmussen U, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. [Pełna publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC12323320/). Części o zmianie preparatu, jedzeniu i interakcjach, EN; odczyt 6 XII 2026.
+
+4. Petersenn S, Fleseriu M, Casanueva FF, et al. Diagnosis and management of prolactin-secreting pituitary adenomas: a Pituitary Society international Consensus Statement. Nat Rev Endocrinol. 2023;19:722–740. [doi:10.1038/s41574-023-00886-5](https://doi.org/10.1038/s41574-023-00886-5). Ocena biochemiczna i powiązanie z obrazowaniem, EN; odczyt 6 XII 2026.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.

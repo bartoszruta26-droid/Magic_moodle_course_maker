@@ -33,3 +33,21 @@
 ~Jako potwierdzony raport domowy.#Raport nie został odczytany.
 ~Jako pewny brak pomiarów domowych.#Brak dokumentu nie dowodzi że pomiarów nie wykonano.
 }
+
+::ENDO_08_10_07::Skrót mówi że prolaktyna pozostaje podwyższona ale brak jednostki i zakresu. Co przekazać? {
+=Źródło skrótu i brak pełnego raportu.#Nie oceniaj wielkości zmiany z samego sformułowania.
+~Potwierdzoną oporność leczenia.#Raport i kontekst są niepełne.
+~Wynik w jednostce przypisanej według pamięci.#Nie wolno uzupełniać jednostki z domysłu.
+}
+
+::ENDO_08_10_08::W notatce wymieniono ocenę makroprolaktyny bez wyniku. Co wiadomo? {
+=Odnotowano wzmiankę o ocenie i nie potwierdzono jej wyniku.#Informacja o ocenie nie jest rezultatem.
+~Rozpoznano makroprolaktynemię.#Brak wyniku nie pozwala na taki wniosek.
+~Wykluczono makroprolaktynemię.#Do wykluczenia nie wystarcza sam wpis.
+}
+
+::ENDO_08_10_09::Raport laboratoryjny opisuje poprawę ale porównania obrazów brakuje. Jak przekazać wiadomość? {
+=Opisać poprawę biochemiczną oraz osobno brak porównania obrazowego.#Osie obserwacji nie są zamienne.
+~Potwierdzić poprawę obrazu na podstawie laboratorium.#Nie odczytano porównania obrazowego.
+~Nie podawać poprawy biochemicznej z powodu braku obrazów.#Zachowaj to co rzeczywiście dostępne.
+}
