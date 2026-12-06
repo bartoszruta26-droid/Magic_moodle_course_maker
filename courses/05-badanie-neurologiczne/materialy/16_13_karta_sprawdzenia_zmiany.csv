@@ -1,0 +1,5 @@
+id,material,dzialanie,obserwacja,status_oczekiwany,co_dalej
+SZ1,Karta do stacji,Poprawiono wzorzec,Nie odczytano kopii dostępnej uczestnikom,otwarte,Sprawdź wersję wydawaną uczestnikom
+SZ2,PDF i wydruk,Dodano pole,Ekran pokazuje pole a wydruk je ucina,częściowe,Sprawdź poprawiony wydruk oddzielnie
+SZ3,Karta ekranowa,Podmieniono wersję,Druga osoba odnalazła pole dostępne uczestnikom,potwierdzone dla wersji ekranowej,Zapisz wersję i nie zmieniaj wyników osób
+SZ4,Wariant tekstowy,Uzgodniono dwie wersje,Wariant tekstowy nie zawiera pola,otwarte,Popraw wariant tekstowy i powtórz kontrolę

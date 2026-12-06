@@ -206,6 +206,21 @@ Błędy warto grupować według momentu i skutku, nie nazw rozdziałów. Pomaga 
 
 Po warsztacie można sięgnąć do elementów kursu w zależności od luki. Jeżeli problemem jest organizacja badania, wróć do [kolejności badania](1_8_schemat_i_kolejnosc_badania.md) i sprawdź, kiedy zmienić zakres. Dla źródła danej i zapisu przejdź do [standardu dokumentacji](9_1_standard_dokumentacji_neurologicznej.md), następnie odtwórz raport w dwóch zdaniach. Dla rozpoznawania hipotez oraz zmiany pewności po nowej informacji wróć do [16.11](16_11_interpretacja_wynikow_i_przypadki_kliniczne.md). Dla organizacji działania z kartami wróć do [16.12](16_12_symulacja_pelnego_badania_neurologicznego.md), zmień tylko jeden warunek i poproś o obserwację. Jeżeli rozważasz szerszą praktykę, skorzystaj z uprawnionego szkolenia i obowiązującego zakresu nadzoru. Nie zaliczamy wymaganych kompetencji na podstawie samej liczby dodatkowych filmów lub quizów.
 
+### 16.13.8.1. Sprawdź zmianę warunków stacji przed kolejną grupą
+
+Omówienie ma dwa odrębne wyniki: co uczestnik może przećwiczyć oraz co prowadzący powinien poprawić w samej stacji. Jeżeli w fikcyjnej stacji przekazania wyników uczestnicy nie widzieli pola „źródło informacji”, nie przypisuj braku wyłącznie ich pamięci. Zestaw rzeczywiście wydane karty z kartą planowaną. Jeżeli problem potwierdza się w materiale, prowadzący zmienia warunek, a druga osoba sprawdza poprawioną wersję przed powtórką. Nie przeliczaj wstecz wyniku uczestnika na podstawie tego, że plik później poprawiono.
+
+TeamSTEPPS zaleca odtworzenie ważnych zdarzeń, analizę przyczyn i wprowadzenie wniosków do planu pracy zespołu.⁵ INACSL rozdziela planowane omówienie od oceny efektów uczenia.² Poniższe kryteria są autorską adaptacją dla jednej polskiej symulacji, nie przepisem egzaminacyjnym ani instrukcją postępowania z pacjentem.
+
+| Ślad przed zajęciami | Właściwa decyzja prowadzącego |
+|---|---|
+| Poprawiono plik wzorcowy, ale nie sprawdzono, którą wersję rozdaje osoba prowadząca. | Zmiana przygotowana; sprawdzenie otwarte. |
+| Nowa karta wyświetla wszystkie pola, ale wydruk dalszej grupy nadal je ucina. | Wynik zależy od nośnika; zachowaj oddzielne wyniki i popraw wydruk. |
+| Osoba sprawdzająca pobrała plik z miejsca dostępnego uczestnikowi i wykonała próbę bez dodatkowych instrukcji; pole jest dostępne w planowanym formacie. | Potwierdzono poprawkę na tym nośniku i w tej wersji, nie poprawę kompetencji grupy. |
+| Próba ujawniła, że naprawione pole nie jest już widoczne w alternatywnej wersji tekstowej. | Nie zamykaj zadania; zmodyfikuj obie wersje i powtórz niezależną kontrolę. |
+
+**Ćwiczenie.** W [karcie sprawdzenia zmiany (CSV)](materialy/16_13_karta_sprawdzenia_zmiany.csv) zasłoń kolumnę z oczekiwanym statusem. Przy każdym wierszu zapisz jeden dowód, którego brakuje, albo precyzyjnie opisz, co już sprawdzono. Dla SZ2 odpowiedź brzmi „sprawdzono tylko ekran; wydruk nie spełnia warunku”. Wiersze opisują fikcyjne materiały, nie wyniki osób, a kartę można wykorzystać bez nagrań.
+
 ## 16.13.9. Mikrostacje do oceny i jawny klucz dydaktyczny
 
 Poniższe mikrostacje nie zmieniają rubryki z wcześniejszych sekcji. Każda zawiera materiał dla uczestnika, instrukcję dla oceniającego i uzasadnienie, czemu wybrano kryterium. Wersje uczestników nie powinny zawierać klucza. Symulacja ma jawne ograniczenia: jeśli karta nie została podana, nie oceniamy wniosku zależnego od jej treści; przy rzeczywistym dyskomforcie zatrzymujemy zajęcia. Standardy pilotażu i kryteria dostępności obowiązują tak samo w małej grupie, na papierze i w komputerowej wersji Moodle.
