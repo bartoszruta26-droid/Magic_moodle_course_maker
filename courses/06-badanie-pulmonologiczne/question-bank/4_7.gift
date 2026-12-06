@@ -39,3 +39,15 @@
 ~Tak, jeśli film przygotował szpital.#Autorytet wydawcy nie uzupełnia danych o konkretnej próbie.
 ~Tak, wystarczy niższa z wartości przed i po próbie.#Te dwie wartości nie opisują całego przebiegu.
 }
+
+::PULM_4_7_CT_01::Raport podaje VO₂peak, nie opisując plateau. Co można przekazać? {
+=Udokumentowano wynik szczytowy w tej próbie, a maksimum nie jest potwierdzone.#Nie dopisuj warunku, którego raport nie potwierdza.
+~Brak wzmianki sam dowodzi, że plateau nie wystąpiło.#Brak informacji nie jest obserwacją braku zjawiska.
+~Każdy wynik szczytowy jest potwierdzonym VO₂max.#To dwa różne pojęcia.
+}
+
+::PULM_4_7_CT_02::W raporcie zapisano wynik szczytowy i powód przerwania. Jak sporządzić krótkie przekazanie? {
+=Zapisz wynik z jednostką i odnotowany powód osobno.#Liczba sama nie wyjaśnia objawu ani powodu przerwania.
+~Zastąp powód zakończenia wynikiem liczbowym.#To usunęłoby informację z raportu technicznego.
+~Zamień wynik szczytowy na rozpoznanie przyczyny objawu.#Takiego wniosku nie uzasadnia sam pomiar.
+}

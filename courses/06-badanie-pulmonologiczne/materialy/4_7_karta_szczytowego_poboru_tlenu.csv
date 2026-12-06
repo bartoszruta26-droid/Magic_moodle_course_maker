@@ -1,0 +1,5 @@
+id,wynik_z_raportu,ograniczenie,zadanie,odpowiedz_uczestnika
+CT1,VO2peak z jednostką,nie opisano plateau,zachowaj nazwę bez potwierdzania maksimum,
+CT2,VO2peak i zapis przyczyny zakończenia,powód opisany oddzielnie od wyniku,przekaż oba pola bez wywodzenia diagnozy,
+CT3,dwa wyniki z różnymi jednostkami,postać bezwzględna i względem masy,nie porównuj samych liczb,
+CT4,podsumowanie mówi maksimum a dokument podaje VO2peak,brak potwierdzenia podstawy nazwy,zgłoś rozbieżność,

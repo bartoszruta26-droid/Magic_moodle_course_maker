@@ -36,7 +36,7 @@ flowchart TD
 | WY3 | W podsumowaniu jest ergometr i wartości mocy, brak opisu wymiany gazowej. | Potwierdzono rodzaj wysiłku i moc. Nie dopisuj pomiaru VO₂ ani nazwy CPET bez pełnej dokumentacji. |
 | WY4 | Raport opisuje zakończenie przed czasem i podaje przyczynę. | Zachowaj rzeczywisty czas, zarejestrowane dane i przyczynę. Nie oznaczaj protokołu jako ukończonego zgodnie z planem. |
 
-**Ćwiczenie:** uzupełnij [kartę odczytu próby wysiłkowej (CSV)](materialy/4_7_karta_odczytu_proby_wysilkowej.csv) i [7 pytań GIFT](question-bank/4_7.gift). Przy WY1 nazwij, która obserwacja jest nieobecna. Przy WY4 oddziel decyzję o zakończeniu od przyczyny opisanej w raporcie. W rzeczywistej pracowni kwalifikacja, przeciwwskazania, monitorowanie i decyzja o przerwaniu należą do właściwie przeszkolonego zespołu zgodnie z lokalną procedurą.
+**Ćwiczenie:** uzupełnij [kartę odczytu próby wysiłkowej (CSV)](materialy/4_7_karta_odczytu_proby_wysilkowej.csv) i [9 pytań GIFT](question-bank/4_7.gift). Przy WY1 nazwij, która obserwacja jest nieobecna. Przy WY4 oddziel decyzję o zakończeniu od przyczyny opisanej w raporcie. W rzeczywistej pracowni kwalifikacja, przeciwwskazania, monitorowanie i decyzja o przerwaniu należą do właściwie przeszkolonego zespołu zgodnie z lokalną procedurą.
 
 ### 4.7.3.1. Dwie próby marszowe: odnotuj warunki przed porównaniem
 
@@ -50,6 +50,19 @@ Sam wynik w metrach nie opisuje całej próby. W porównaniu powtarzanych raport
 | PM4 | Podsumowanie podaje tylko lepszy wynik z dwóch prób i nie wskazuje, z której pochodzi. | Odróżnij wybrany wynik od obu wyników źródłowych. Bez pierwotnego zapisu nie odtwarzaj kolejności. |
 
 W [karcie porównania powtórzeń (CSV)](materialy/4_7_karta_porownania_powtorzen.csv) zapisz: metodę, kolejność, warunki wspólne i różnice oraz ograniczony wniosek. Rozróżnij „warunki się zmieniły” (PM2) od „warunków nie udokumentowano” (PM3). Decyzja o wykonaniu lub powtórzeniu próby należy do właściwego zespołu; ćwiczenie nie ustala progów ani zaleceń klinicznych.
+
+### 4.7.3.2. Szczytowy pobór tlenu nie potwierdza osiągnięcia maksimum
+
+W raporcie CPET odróżniaj **VO₂peak**, czyli szczytowy pobór tlenu odnotowany w danej próbie zgodnie z jej sposobem opracowania danych, od **VO₂max**, czyli maksymalnego poboru tlenu. Stanowisko ERS [2] omawia plateau przy wzroście obciążenia jako sposób odróżniania maksimum od wartości szczytowej. Sam najwyższy wynik w raporcie ani samo zmęczenie tego nie potwierdzają. Jeżeli raport nie dokumentuje podstawy oceny, przepisz jego dokładne oznaczenie i ograniczenie. Nie zmieniaj etykiety, nie obliczaj własnego maksimum i nie wyciągaj wniosku o przyczynie przerwania na podstawie samego wyniku.
+
+| Karta | Fikcyjna dokumentacja | Wpis do przekazania |
+| --- | --- | --- |
+| CT1 | Raport podaje VO₂peak i jednostkę, nie opisuje plateau. | Zachowaj VO₂peak. Brak zapisu plateau nie dowodzi ani osiągnięcia, ani nieosiągnięcia maksimum. |
+| CT2 | Raport podaje VO₂peak i odnotowuje zakończenie z powodu objawu. | Przekaż obie informacje osobno. Nie zamieniaj wyniku w rozpoznanie przyczyny objawu. |
+| CT3 | Dwa wyniki opisano jednostkami L/min i mL/kg/min. | Zachowaj jednostki przy liczbach. Nie porównuj wielkości bez ustalenia ich postaci i właściwego kontekstu. |
+| CT4 | Podsumowanie zawiera słowo „maksymalny”, ale udostępniony zapis techniczny podaje wyłącznie VO₂peak. | Wskaż rozbieżność nazwy i dokument źródłowy. Poproś o weryfikację opisu zamiast dopisywać brakujące kryterium. |
+
+W [karcie szczytowego poboru tlenu (CSV)](materialy/4_7_karta_szczytowego_poboru_tlenu.csv) dla CT1 i CT4 rozdziel obserwowany wynik od twierdzenia, którego nie potwierdzono. Dla CT2 odczytaj powód zakończenia z dokumentu, a nie z liczby. Nie stosujemy tu progów wysiłku, nie kwalifikujemy do próby ani nie podajemy instrukcji jej wykonania.
 
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
