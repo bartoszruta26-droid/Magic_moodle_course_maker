@@ -937,3 +937,33 @@ def test_three_part_heading_without_final_period_is_not_a_lesson(tmp_path, headi
     assert report["topics_in_outline"] == report["activities_created"] == 1
     assert not report["missing_topics"] and not report["unlisted_sources"]
     assert report["activities"][0]["title"] == "3 etapy pracy"
+
+
+@pytest.mark.parametrize("heading", [
+    "## Moduł 1 Wprowadzenie",
+    "Moduł 1 Wprowadzenie\n---------------------",
+    "## **Moduł 1** [Wprowadzenie](https://example.test/outline)",
+    "## Moduł 1. Wprowadzenie",
+])
+def test_outline_accepts_module_with_optional_terminal_period(tmp_path, heading):
+    root = tmp_path / "source"
+    root.mkdir()
+    outline = root / "course.md"
+    outline.write_text(f"{heading}\n\n### 1.1. Anatomia\n", encoding="utf-8")
+    (root / "1_1_anatomia.md").write_text("Treść testu.\n", encoding="utf-8")
+    report = import_markdown_course(outline, tmp_path / "out")
+    assert report["modules"] == report["activities_created"] == 1
+    assert report["sections"] == [{
+        "module": 1, "title": "Wprowadzenie", "topics_in_outline": 1, "activities_created": 1
+    }]
+    assert report["activities"][0]["activity_ref"] == "book-1-1-anatomia"
+
+
+def test_module_without_period_still_requires_heading_level_two(tmp_path):
+    root = tmp_path / "source"
+    root.mkdir()
+    outline = root / "course.md"
+    outline.write_text("### Moduł 1 Wprowadzenie\n\n### 1.1. Anatomia\n", encoding="utf-8")
+    with pytest.raises(MarkdownImportError, match=r"Wiersz 1: moduł 1 wymaga nagłówka H2"):
+        import_markdown_course(outline, tmp_path / "out")
+    assert not (tmp_path / "out").exists()
