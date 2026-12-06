@@ -274,6 +274,21 @@ Każdy z poniższych przypadków jest fikcyjny. Prowadzący czyta najpierw kart�
 
 **Sprawdzenie zrozumienia:** niech odbiorca powie jednym zdaniem, jaki jest najważniejszy problem i co przejmuje. Jeżeli w jego podsumowaniu alarm zamienił się w prośbę o rutynową wizytę, popraw przekaz natychmiast. Jeżeli „zgłoszono” w rzeczywistości znaczy „przygotowano wiadomość, ale nie potwierdzono jej dotarcia”, zapisz stan dokładnie i postępuj zgodnie z pilnością. W zajęciach używaj tylko fikcyjnych danych; rzeczywiste informacje przekazuje się wyłącznie we właściwym kanale osobom uprawnionym.
 
+### 16.11.11.1. Dwie zgodne notatki mogą pochodzić od jednego świadka
+
+W fikcyjnym przekazaniu po napadowym zdarzeniu oddziel bezpośrednią obserwację od jej streszczenia. Jeśli karta przyjęcia cytuje rozmowę z jednym świadkiem, a notatka w karcie konsultacji powtarza ten wpis, są dwa dokumenty, lecz nie dwie niezależne relacje. Zapisz, kto widział którą część epizodu, a kto zna ją z rozmowy lub dokumentu. Przy rozbieżności pozostaw obie wersje z informacją o ich pochodzeniu. Nie przyjmuj, że różnica wynika z błędu albo niewiarygodności osoby; mogli obserwować różne momenty.
+
+[NICE NG217, zalecenie 1.2.1](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy) [19] wskazuje relację naocznego świadka jako jedno ze źródeł przy ocenie pierwszego podejrzewanego napadu. Materiał brytyjski nie rozstrzyga procedur dostępu do danych w Polsce. W zadaniu nie rejestrujemy rzeczywistych nagrań, nie przesyłamy dokumentacji i nie wykorzystujemy ćwiczenia do rozpoznania ani do oceny pilności rzeczywistego zdarzenia.
+
+| Sytuacja w dokumentacji fikcyjnej | Zwięzły zapis z ograniczeniem |
+| --- | --- |
+| Rozmowa ze świadkiem A i dwie notatki oparte na tej rozmowie. | „Jedna relacja bezpośrednia, dwa zapisy wtórne; brak drugiego świadka”. |
+| A widział początek, B przybył później. | „A opisuje początek; B tylko stan po przybyciu”. Nie przypisuj obu osobom obserwacji całego epizodu. |
+| A ocenia długość jako „krótką”, B podaje odczyt zegara już po wejściu. | „Nie ustalono czasu trwania; odczyt B dotyczy chwili przybycia”. To dwa odrębne pola. |
+| W podsumowaniu jest nazwa rozpoznania, ale brak opisu zdarzenia. | „Nazwa w podsumowaniu; bez źródłowego opisu przebiegu”. Nie odtwarzaj objawów z tej nazwy. |
+
+Uzupełnij [kartę źródła relacji (CSV)](materialy/16_11_karta_zrodla_relacji.csv) bez nazwisk. Każdy przekaz zakończ jednym zdaniem o tym, czego nie ustalono. Przykład ZR2: „Są dwie osoby; tylko A widział początek”. Nie zamieniaj liczby zapisów na ocenę pewności.
+
 ## 16.11.12. Ćwiczenia w doborze danych i w korygowaniu wniosku
 
 ### 1. Który wynik naprawdę byłby nowy?
@@ -375,5 +390,5 @@ Sprawdzenie odnośników i metadanych: **4 grudnia 2026 r.** Filmy wybrano ze wz
 17. Medical Research Council. Aids to the Examination of the Peripheral Nervous System. Memorandum No. 45 [Internet]. [Oryginalny opis skali, s. 7 PDF](https://www.ukri.org/wp-content/uploads/2021/12/MRC-011221-AidsToTheExaminationOfThePeripheralNervousSystem.pdf#page=7); [UKRI: licencja i atrybucja](https://www.ukri.org/councils/mrc/facilities-and-resources/find-an-mrc-facility-or-resource/mrc-muscle-scale/) [dostęp 4 grudnia 2026]. Materiał brytyjski, po angielsku. Used with the permission of the Medical Research Council, Open Government Licence 3.0. Zastosowano polską parafrazę dydaktyczną wybranych stopni, nie odtworzono arkusza ani ilustracji.
 18. National Institute of Neurological Disorders and Stroke. [Manual muscle testing muscle score, C10974](https://cde.nlm.nih.gov/deView?tinyId=MzG1y_4V0jk) [Internet]. NIH Common Data Elements [dostęp 4 grudnia 2026]. Słownik badawczy USA, EN; pokazuje odrębne podstopnie rozszerzonego zapisu, nie jest polskim protokołem klinicznym.
 
-19. National Institute for Health and Care Excellence. Epilepsies in children, young people and adults. NG217, 1.2.5–1.2.6 [Internet]. London: NICE. [Diagnosis and assessment of epilepsy](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy) [dostęp 5 grudnia 2026].
+19. National Institute for Health and Care Excellence. Epilepsies in children, young people and adults. NG217, 1.2.1 i 1.2.5–1.2.6 [Internet]. London: NICE. [Diagnosis and assessment of epilepsy](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy) [dostęp 5 grudnia 2026].
 20. Evans RW, Burch RC, Frishberg BM, et al. Neuroimaging for Migraine: The American Headache Society Systematic Review and Evidence-Based Guideline. Headache. 2020;60(2):318–336. [doi:10.1111/head.13720](https://doi.org/10.1111/head.13720). Części Results i Discussion, EN; odczyt 6 XII 2026.
