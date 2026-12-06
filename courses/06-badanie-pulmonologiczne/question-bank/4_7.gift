@@ -99,3 +99,15 @@
 ~Odniesienie jest nieistotne, bo jednostką jest procent.#Sam zapis procentowy nie określa mianownika.
 ~Wybierz nowsze odniesienie i przypisz je obu raportom.#Nie zmieniaj bez podstawy źródłowych warunków.
 }
+
+::PULM_4_7_PT1::Raport podaje puls tlenowy w ml tlenu na uderzenie. Gdzie zapisać tę daną? {
+=W osobnym polu pulsu tlenowego z jednostką.#To iloraz, a nie bezpośredni pomiar objętości wyrzutowej.
+~W polu objętości wyrzutowej jako wartość zmierzoną.#Różne miary nie powinny dzielić etykiety.
+~W polu saturacji jako procent.#Puls tlenowy nie jest saturacją.
+}
+
+::PULM_4_7_PT2::Dostępna jest tylko wartość końcowa pulsu tlenowego. Czego nie da się ustalić? {
+=Czy przebieg wypłaszczył się w trakcie próby.#Pojedynczy punkt nie opisuje trajektorii.
+~Czy w ogóle podano wartość końcową.#Wartość końcowa została udokumentowana.
+~Czy wartość należy zachować w notatce.#Można ją przekazać z ograniczeniem.
+}

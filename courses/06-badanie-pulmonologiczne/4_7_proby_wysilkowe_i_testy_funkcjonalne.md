@@ -122,6 +122,19 @@ Jeśli dwa raporty CPET podają szczytowy pobór tlenu w tych samych jednostkach
 
 W [karcie trybu CPET (CSV)](materialy/4_7_karta_trybu_cpet.csv) napisz dwie wersje przekazania TC1: najpierw liczby i metody, potem jedno zdanie o granicy wnioskowania. Nie przeliczaj wyniku między trybami ani nie wybieraj protokołu na podstawie ćwiczenia. Materiał dotyczy dokumentacji, nie decyzji klinicznych ani wykonywania próby.
 
+### 4.7.3.6. Puls tlenowy: iloraz, nie bezpośredni pomiar objętości wyrzutowej
+
+Puls tlenowy to iloraz poboru tlenu i częstości rytmu serca z odpowiadającego odcinka próby. Przepisując wynik, zachowaj jednostkę, moment pomiaru i opis przebiegu, jeśli są dostępne. W stanowisku ERS [2] iloraz ten jest jedną z dodatkowych miar interpretacji CPET. Zależy on od objętości wyrzutowej i różnicy zawartości tlenu między krwią tętniczą a żylną; nie odczytuj z niego objętości wyrzutowej jako wartości zmierzonej bezpośrednio. W [badaniu porównawczym Degani-Costa i wsp.](https://doi.org/10.1183/23120541.00108-2018) [5] analizowano przebiegi w określonych grupach. Nie traktujemy tego badania jako samodzielnej podstawy rozpoznania z jednego wykresu.
+
+| Karta | Fikcyjna notatka | Co przekazać |
+| --- | --- | --- |
+| PT1 | Wydruk opisuje puls tlenowy w ml tlenu na uderzenie. | Zapisz nazwę i jednostkę. Nie przenoś liczby do rubryki objętości wyrzutowej. |
+| PT2 | Dostępna jest wartość końcowa, bez wykresu w trakcie próby. | Zachowaj wartość końcową i zaznacz brak przebiegu. Nie potwierdzaj wypłaszczenia. |
+| PT3 | W jednym raporcie zestawiono pobór tlenu przy szczycie i częstość rytmu z odpoczynku. | Nie wyliczaj z nich wspólnego ilorazu; pochodzą z różnych faz. |
+| PT4 | Raport opisuje wypłaszczenie przebiegu, ale nie podaje jego przyczyny. | Przekaż zaobserwowany opis bez zamiany go na rozpoznanie. |
+
+W [karcie pulsu tlenowego (CSV)](materialy/4_7_karta_pulsu_tlenowego.csv) oddziel samą miarę, dostępny fragment przebiegu i ograniczenie interpretacji. Dla PT2 i PT4 przygotuj zdania przekazania, które nie dodają niezaobserwanych informacji. To ćwiczenie odczytu raportu, nie instrukcja wykonania próby lub decyzji klinicznej.
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.
@@ -134,3 +147,4 @@ Odsłuch nie jest potrzebny do zadania. Do dalszej rozbudowy: warunki kontroli j
 2. Radtke T, Crook S, Kaltsakas G, et al. ERS statement on standardisation of cardiopulmonary exercise testing in chronic lung diseases. Eur Respir Rev. 2019;28(154):180101. [doi:10.1183/16000617.0101-2018](https://doi.org/10.1183/16000617.0101-2018). EN; stanowisko dotyczące narastających prób CPET w określonym kontekście klinicznym. Odczyt 6 XII 2026.
 3. Maidstone and Tunbridge Wells NHS Trust. [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s) [film, YouTube]. 14 IX 2022. Karta publikacji oraz [opis szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/), EN; metadane odczytane 6 XII 2026. Bez kontroli odtwarzania i bez kopiowania nagrania.
 4. U.S. Food and Drug Administration. [Pulse Oximeter Basics](https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics). Informacja dla konsumentów, EN; odczyt 6 XII 2026. Przywołano ograniczenia pomiaru, nie progi ani algorytm decyzji.
+5. Degani-Costa LH, Nery LE, Rodrigues MT, et al. Does oxygen pulse trajectory during incremental exercise discriminate impaired oxygen delivery from poor muscle oxygen utilisation? ERJ Open Res. 2019;5(2):00108-2018. [doi:10.1183/23120541.00108-2018](https://doi.org/10.1183/23120541.00108-2018). Badanie porównawcze w określonych grupach; odczyt metadanych i streszczenia 6 XII 2026, EN.
