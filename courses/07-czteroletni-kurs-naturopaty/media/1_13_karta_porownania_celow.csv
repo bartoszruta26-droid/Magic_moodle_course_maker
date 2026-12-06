@@ -1,0 +1,5 @@
+id,zapis_a,zapis_b,warunek_porownania,wniosek_cwiczacego
+PC1,Dwie sesje czytania,Dwie sesje zastosowania,Ta sama definicja kroku,
+PC2,Jedna próba na dwie okazje,Dwie próby na pięć okazji,Znany mianownik,
+PC3,Krok i okazje zapisane,Krok bez zapisu okazji,Kompletność obserwacji,
+PC4,Cel przed zmianą dostępności,Cel uproszczony,Data zmiany celu i dostępność,

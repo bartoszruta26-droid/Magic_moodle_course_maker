@@ -106,6 +106,19 @@ Najpierw ustal, czy w ogóle była okazja do wykonania zadania. Gdy sprzęt lub 
 
 **Próba porównawcza:** w fikcyjnej grupie 20 osób uzyskało dostęp do materiału, 12 odpowiedziało na ankietę, 8 z nich zgłosiło próbę wykorzystania karty. Uczestnik ma podać **8/12** dla odpowiadających i **8/20** jako minimum potwierdzonych zgłoszeń w grupie z dostępem. Nie koduj automatycznie pozostałych 8 bez odpowiedzi jako niewykonujących. Nie dodawaj wskaźnika poprawy zdrowia, skoro go nie mierzono.
 
+### 1.13.5.1. Gdy cel się zmienił, nie sumuj odmiennych prób
+
+[NICE PH49](https://www.nice.org.uk/guidance/ph49/chapter/recommendations) [4] zaleca planowanie przeglądu postępu i dostosowanie dalszego wsparcia do potrzeb. To źródło zdrowia publicznego w Anglii. W tym ćwiczeniu przegląd oznacza sprawdzenie, czy dwa zapisy dotyczą tego samego kroku, tej samej jednostki i porównywalnego okresu. Zmiana celu może być uzasadniona potrzebami osoby. Trzeba ją jednak odnotować, zanim zestawi się wyniki.
+
+| Karta | Dwa fikcyjne zapisy | Jak je przekazać |
+| --- | --- | --- |
+| PC1 | Dwa tygodnie po dwie sesje. W pierwszym tygodniu chodziło o przeczytanie karty, w drugim o zastosowanie jej w rozmowie. | Równe liczby dotyczą różnych czynności; nie wykazują stabilności jednego zachowania. |
+| PC2 | W tygodniu pierwszym odnotowano jedną próbę przy dwóch okazjach. W drugim dwie przy pięciu. | Zapisz 1/2 i 2/5 wraz z okresem. Liczba prób wzrosła, ale udział okazji wykorzystanych nie wzrósł. |
+| PC3 | Definicji kroku nie zmieniono, lecz nie ma zapisu liczby okazji z jednego tygodnia. | Podaj to, co wiadomo; nie wstawiaj zera ani nie wyliczaj porównywalnego odsetka. |
+| PC4 | Cel został wspólnie uproszczony po tym, jak uznano, że kartę trudno odczytać. | Zapisz, od kiedy obowiązuje nowy cel i co zmieniło się w dostępie. Nie nazywaj zmiany celu niepowodzeniem osoby. |
+
+**Ćwiczenie:** uzupełnij [kartę porównania celów (CSV)](media/1_13_karta_porownania_celow.csv). Dla PC2 oblicz odsetek i wskaż, w którym tygodniu sama liczba prób była większa. Następnie zapisz, dlaczego żaden z tych wskaźników nie dowodzi poprawy zdrowia. Dla PC4 zaproponuj neutralne pytanie o dostępność materiału, nie o winę. Karty są fikcyjne; nie zbierają danych zdrowotnych.
+
 ## 1.13.6. Od talerza edukacyjnego do pytania o warunki
 
 ### Podstawy
