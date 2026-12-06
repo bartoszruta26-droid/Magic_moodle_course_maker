@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-05T23:34:46.790Z",
+  "lastUpdatedUtc": "2026-12-06T00:35:09.985Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "bca6f51967e291583a8ef04dc9961194d1437921",
+  "verifiedContentHead": "28cfa2c4aff7819449a6eaf893d0858fea2dae13",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "c2689297c9d0e5cd70bf3a35cfd0dd46e4a406bc",
+    "baseline": "bcafd775238de5e172ffa741c0d472eb57893be4",
     "baselineCi": "not rerun",
     "mediaMetadataVerifiedNew": 1,
     "lessonMedia": {
@@ -21,7 +21,7 @@
       "2.5": 10,
       "2.6": 2,
       "2.7": 2,
-      "2.8": 5
+      "2.8": 6
     },
     "mediaPlayback": {
       "1038667317": "public Vimeo; first ~5.5 seconds progressed, English auto-caption track and timestamped transcript present; no full audio or syncing review; Spanish caption variant not counted",
@@ -35,7 +35,8 @@
       "PR II/1999/1/237H": "JP2online publisher archive metadata confirmed, PL MP3 31:42; text record N/2/8/582 accepted for educational alternative, playback/captions/reuse not verified.",
       "PR II/1997/1/200H": "JP2online / Polish Radio, Polish audio, MP3 and 54:59 confirmed from catalogue; playback/captions/reuse not tested; Vatican Polish homily section 2 accepted as text alternative.",
       "PR II/1997/1/774": "JP2online / Polish Radio, PL MP3 3:43:12 whole item, metadata only, duration of cited segment, playback/captions/reuse not tested",
-      "PR II/2002/1/274H": "metadata and separate Vatican Polish source; no playback, captions or reuse confirmed"
+      "PR II/2002/1/274H": "metadata and separate Vatican Polish source; no playback, captions or reuse confirmed",
+      "PR II/1999/1/213": "metadata and separate Vatican Polish source; excerpt timing, playback, captions and reuse not confirmed"
     },
     "giftValidatedNew": 0,
     "giftValidatedBankTotal": 20,
@@ -106,23 +107,23 @@
         "formationScenarios": 4
       },
       "2.8": {
-        "chars": 62920,
-        "beforeSources": 53763,
+        "chars": 65410,
+        "beforeSources": 55498,
         "tables": 19,
         "mermaid": 2,
         "svg": 1,
         "gift": 20,
-        "references": 23,
+        "references": 24,
         "cases": 68,
         "videos": 1,
-        "state": "draft; five distinct media records with metadata, independent review and Moodle outstanding",
-        "audio": 4
+        "state": "draft; six distinct media records with metadata, independent review and Moodle outstanding",
+        "audio": 5
       }
     },
     "contentCi": "not verified at checkpoint",
     "giftValidatedBankScope": "lesson 2.8 only in this run",
-    "startedAtUtc": "2026-12-05T23:33:05.977Z",
-    "deadlineAtUtc": "2026-12-06T00:08:05.977Z",
+    "startedAtUtc": "2026-12-06T00:33:18.690Z",
+    "deadlineAtUtc": "2026-12-06T01:08:18.690Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1
   },
@@ -130,7 +131,7 @@
     {
       "id": "KAT-02-08-DRAFT",
       "state": "READY",
-      "work": "§2.5.1: homilia z Łagiewnik (równoważny tekst PL), 5 AV. Potrzebne jeszcze źródła, sprawdzenie nagrań, recenzja i Moodle; 20 GIFT bez zmian."
+      "work": "§2.8.1: Sosnowiec 1999, archiwalny obiekt i tekst PL, 6 AV. Dalsze materiały, sprawdzenie nagrań, recenzja i Moodle; 20 GIFT bez zmian."
     },
     {
       "id": "KAT-02-07-DRAFT",
@@ -179,7 +180,7 @@
     }
   ],
   "commits": [
-    "bca6f51967e291583a8ef04dc9961194d1437921"
+    "28cfa2c4aff7819449a6eaf893d0858fea2dae13"
   ],
   "references": [
     "course.md",
@@ -188,9 +189,9 @@
     "audit/02_05_proba_moodle.md"
   ],
   "blobs": {
-    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "ff4b95b1cfeb805d9a8c3d5040f57d9ec8fd2a73",
-    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "ba79f0328b9860aa6728d1f73830f605bad505cb"
+    "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "0595c5370a35f1384a7298095944329bd0cff74c",
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "812601645ab76bb06a3c7d793e8df60149331633"
   },
-  "operationKey": "KAT-02-08-LAGIEWNIKI-20261205T2330Z",
+  "operationKey": "KAT-02-08-SOSNOWIEC-20261206T0030Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
