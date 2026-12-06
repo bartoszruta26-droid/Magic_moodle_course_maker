@@ -379,6 +379,19 @@ Zwróć uwagę na dwa poziomy tekstu. W nr 30 autor dopuszcza krótki komentarz 
 
 **Zadanie z alternatywą tekstową:** przeczytaj metrykę archiwalną i [list *Rosarium Virginis Mariae*, nr 29–31](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html). W pierwszym wierszu notatki zapisz, o jakiej praktyce wspomina katalog. W drugim wskaż, co dokument z 2002 r. mówi o zapowiedzi tajemnicy, Słowie i ciszy. Następnie zapisz zdanie, którego nie potwierdza opis: np. że konkretna pauza była częścią danej dziesiątki albo że Jan Paweł II przewodniczył modlitwie podczas oczekiwania na swoje przybycie. Nie przypisuj źródłu archiwalnemu roli stenogramu i nie traktuj późniejszego dokumentu jako dowodu przebiegu wydarzenia w 1997 r.
 
+### 2.18. Kraków 1979: analogia historyczna a sakrament bierzmowania
+
+W homilii zamykającej pielgrzymkę Jan Paweł II zestawia dojrzewanie osoby ochrzczonej z historią polskiej wspólnoty. W nr 3 sam wskazuje, że jest to analogia: św. Stanisław symbolizuje moment dojrzewania, a nie udzielenie sakramentu narodowi jako zbiorowości. W nr 4 wraca do gestu nałożenia rąk i wiąże go z wezwaniem do odpowiedzialności, świadectwa i dialogu. Z kolei [Katechizm Kościoła Katolickiego, nr 1303–1304](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_2/iii_the_effects_of_confirmation.html) objaśnia skutki sakramentu u osoby, która go przyjmuje. Homilia pomaga zrozumieć publiczną wymowę obrazu; katechizm daje odrębne, ogólne objaśnienie sakramentalne.
+
+| Sytuacja w parafii | Co pozwala powiedzieć źródło? |
+| --- | --- |
+| KB1. W zapowiedzi spotkania ktoś pisze, że na Błoniach wszyscy uczestnicy zostali bierzmowani. | Homilia posługuje się obrazem dotyczącym historii wspólnoty; nagranie nie jest rejestrem przyjęcia sakramentu przez konkretne osoby. |
+| KB2. Prowadząca chce pokazać, czym jest świadectwo po bierzmowaniu. | Nr 3 homilii łączy świadectwo z własnym powołaniem, a KKK 1303 wyjaśnia wezwanie osoby bierzmowanej do świadectwa słowem i czynem. |
+| KB3. Uczestnik utożsamia dojrzałość chrześcijańską z ukończeniem określonej liczby lat. | Porównanie życiowe w homilii nie stanowi przepisu o wieku. Do tego pytania potrzebne jest właściwe źródło normatywne. |
+| KB4. Ktoś znajduje różne daty w metryce i nagłówku tekstu. | Nazwij rozbieżność: metryki nagrania i tekstu oraz wydanie Stolicy Apostolskiej podają 10 VI; nagłówek w zapisie PL wskazuje 9 VI. Nie przypisuj przyczyny rozbieżności bez dodatkowego dowodu. |
+
+**Praca z materiałem:** wybierz nr 3 lub 4 w [zapisie PL](https://jp2online.pl/obiekt/homilia-z-mszy-na-bloniach%3BT2JqZWN0OjM1NjQ%3D). W pierwszym zdaniu nazwij, do kogo i w jakiej sytuacji mówi papież; w drugim wyjaśnij funkcję analogii; w trzecim zapisz, czego nagranie nie może potwierdzić. Do zadania wystarczą tekst i powyższe objaśnienie po polsku. [Karta ćwiczenia CSV](assets/02_08_karta_bloni_1979.csv) zawiera cztery sceny do samodzielnego uzupełnienia. Nie jest częścią punktowanego banku lekcji.
+
 ## 3. Warsztat: odczyt i błędne skróty
 
 | Karta | Fikcyjna sytuacja | Rzetelna odpowiedź |
@@ -412,6 +425,9 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 
 **Gniezno 1979: języki i pamięć wspólnoty.** [Polskie nagranie archiwalne](https://jp2online.pl/obiekt/i-pielgrzymka-do-polski-homilia-jana-pawla-ii-wygloszona-na-wzgorzu-lecha-gniezno-3-czerwca-1979-r-%3BT2JqZWN0OjIxMQ%3D%3D), Polskie Radio S.A. / JP2online, PR II/1979/1/005H, PL, MP3, 37:11 dla całego obiektu (odczyt 6 XII 2026). Tytuł i opis wskazują Gniezno, ale pole miejsca podaje Warszawę; odnotowano tę rozbieżność. [Osobna wersja tekstowa PL](https://jp2online.pl/obiekt/homilia-z-mszy-na-wzgorzu-lecha%3BT2JqZWN0OjM1NzA%3D), N/2/1/544, wystarcza do wykonania §2.13.1. Nie sprawdzono odtwarzania, napisów, synchronizacji ani praw do ponownego użycia; tylko link do wydawcy.
 
+**Kraków 1979: analogia bierzmowania dziejów.** [Polskie nagranie archiwalne](https://jp2online.pl/obiekt/i-pielgrzymka-do-polski-homilia-w-czasie-mszy-sw-odprawionej-na-bloniach%3B-krakow-10-czerwca-1979-r%3BT2JqZWN0OjI1NA%3D%3D), Polskie Radio S.A. / JP2online, PR II/1979/1/048H, MP3, 42:42, 10 VI 1979 (metadane odczytano 6 XII 2026). [Osobna wersja tekstowa PL](https://jp2online.pl/obiekt/homilia-z-mszy-na-bloniach%3BT2JqZWN0OjM1NjQ%3D), N/2/1/547, oraz [wydanie EN Stolicy Apostolskiej](https://www.vatican.va/content/john-paul-ii/en/homilies/1979/documents/hf_jp-ii_hom_19790610_polonia-cracovia-blonia-k.html), nr 3–4. Nagłówek zapisu PL wskazuje 9 VI mimo daty 10 VI w metryce. Nie sprawdzono odtwarzania, napisów, synchronizacji ani praw do ponownego użycia; materiał jest podany jako odsyłacz do wydawcy.
+
+
 1. Jan Paweł II. [Redemptor Hominis](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html). Encyklika. 4 III 1979; nr 14. Stolica Apostolska, wydanie PL.
 2. Jan Paweł II. [Catechesi Tradendae](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html). Adhortacja apostolska. 16 X 1979; nr 5–6, 23, 67–68. Stolica Apostolska, wydanie PL.
 3. Jan Paweł II. [Dies Domini](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/1998/documents/hf_jp-ii_apl_05071998_dies-domini.html). List apostolski. 31 V 1998; nr 31. Stolica Apostolska, wydanie PL.
@@ -442,3 +458,6 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 25. Jan Paweł II. [Homilia na placu Zwycięstwa](https://jp2online.pl/obiekt/homilia-z-mszy-na-placu-zwyciestwa%3BT2JqZWN0OjM1Njg%3D). Warszawa, 2 VI 1979; część 3a. Zapis PL, JP2online; [wydanie EN Stolicy Apostolskiej](https://www.vatican.va/content/john-paul-ii/en/homilies/1979/documents/hf_jp-ii_hom_19790602_polonia-varsavia.html); odczyt 6 XII 2026.
 26. Jan Paweł II. [Homilia podczas liturgii słowa z młodzieżą](https://www.vatican.va/content/john-paul-ii/pl/homilies/1997/documents/hf_jp-ii_hom_19970603_giovani-poznan.html). Poznań, 3 VI 1997; nr 5. Stolica Apostolska, wydanie PL, odczyt 6 XII 2026.
 27. Jan Paweł II. [Homilia z mszy na Wzgórzu Lecha](https://jp2online.pl/obiekt/homilia-z-mszy-na-wzgorzu-lecha%3BT2JqZWN0OjM1NzA%3D). Gniezno, 3 VI 1979. Tekst PL, JP2online, N/2/1/544; fragment o językach słowiańskich. Odczyt 6 XII 2026. Por. [Redemptoris missio, nr 52](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html).
+
+28. Jan Paweł II. [Homilia z mszy na Błoniach](https://jp2online.pl/obiekt/homilia-z-mszy-na-bloniach%3BT2JqZWN0OjM1NjQ%3D). Kraków, 10 VI 1979; nr 3–4. JP2online, zapis PL, N/2/1/547; [Stolica Apostolska, wydanie EN](https://www.vatican.va/content/john-paul-ii/en/homilies/1979/documents/hf_jp-ii_hom_19790610_polonia-cracovia-blonia-k.html). Odczyt 6 XII 2026.
+29. Stolica Apostolska. [Katechizm Kościoła Katolickiego: skutki bierzmowania](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_2/iii_the_effects_of_confirmation.html). Nr 1303–1304. Wydanie EN, omówienie własne po polsku; odczyt 6 XII 2026.
