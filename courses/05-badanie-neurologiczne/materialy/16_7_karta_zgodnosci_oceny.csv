@@ -1,0 +1,5 @@
+id,material,tryb_oceny,ograniczenie_do_ustalenia,wniosek_cwiczacego
+OZ1,To samo nagranie,Dwa niezależne opisy,Ile prób wykonano,
+OZ2,Notatka pierwszego obserwatora,Wspólne uzgodnienie,Czy odczyty były niezależne,
+OZ3,Dwa identyczne symbole,Różne legendy,Czy znaczenia są zgodne,
+OZ4,Dwie osobne próby,Brak opisu warunków jednej próby,Czy można porównać warunki,

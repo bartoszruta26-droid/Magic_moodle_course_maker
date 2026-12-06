@@ -242,6 +242,19 @@ Zgodność między badającymi mówi, czy uzyskują podobny opis w wybranych war
 
 W badaniu Araújo i wsp. porównano obserwacje odpowiedzi podeszwowych i innych używanych w tej dziedzinie prób.⁵ Nie zawsze uzyskano dobrą zgodność obserwatorów. Wnioskiem szkoleniowym nie jest rezygnacja z badania, tylko konieczność podania, co dało się zobaczyć, czy reakcja była powtarzalna i jak odróżniono ją od ruchu obronnego. Wyniku publikacji nie przenoś na jedno ćwiczenie i nie używaj go jako wartości odcinającej konieczność skierowania.
 
+### 16.7.14.1. Dwie zgodne oceny: ustal, jak doszło do zgodności
+
+W badaniu Manschota i wsp. [3] badacze oceniali zgodność między lekarzami zapisującymi odruchy przy użyciu dwóch określonych skal. Nie oceniali tym samym ani trafności rozpoznania przyczyny, ani zgodności odczytów jednego nagrania z rzeczywistym badaniem. W warsztacie trzeba zatem oddzielić to, **co było przedmiotem oceny**, od tego, **czy opisy sporządzono niezależnie**. Wspólne uzgodnienie może poprawić komunikację, ale nie jest niezależnym powtórzeniem oceny.
+
+| Karta | Materiał szkoleniowy | Co wolno powiedzieć |
+| --- | --- | --- |
+| OZ1 | Dwie osoby niezależnie opisują to samo nagranie i podają ten sam stopień według wspólnej legendy. | Zgodne są dwa odczyty jednego nagrania. Nie wykonano drugiej próby klinicznej. |
+| OZ2 | Jedna osoba wpisuje stopień, druga po zapoznaniu się z wpisem go akceptuje. | Jest zgoda na wspólny zapis. Nie ma dwóch niezależnych odczytów. |
+| OZ3 | Dwie osoby dają tę samą liczbę, lecz korzystają z odmiennych legend. | Potwierdzono zbieżność symbolu, niekoniecznie znaczenia. Porównaj opisy słowne. |
+| OZ4 | Dwóch badających wykonuje osobne próby, lecz w notatkach nie ma informacji o warunkach jednej z nich. | To dwa wykonania. Nie potwierdzono, że ich warunki pozwalają na porównanie. |
+
+**Ćwiczenie:** na [karcie zgodności oceny (CSV)](materialy/16_7_karta_zgodnosci_oceny.csv) zapisz: „jeden czy dwa pomiary / niezależny czy uzgodniony odczyt / czy legenda jest wspólna / jakie ograniczenie przekazać”. Dla OZ3 odczytaj najpierw znaczenie stopni. Dla OZ4 nie uzupełniaj warunków z pamięci innej stacji. [Trzy pytania GIFT](question-bank/16_7_zgodnosc_oceny.gift) służą wyłącznie do samokontroli. Badanie źródłowe przeprowadzono w warunkach klinicznych w Niderlandach; karty nie powtarzają jego procedury i nie służą do obliczania wiarygodności klinicznej.
+
 ## 16.7.15. Karta sześciu obserwacji: punkt, czas i porównanie
 
 W [autorskiej karcie CSV](materialy/16_07_karta_porownania_odruchow.csv) zawarto sześć fikcyjnych rekordów, bez danych osobowych. Plik służy ćwiczeniu opisu, nie zapisywaniu danych pacjenta ani ustalaniu norm klinicznych. Układ ma średnik jako separator pól. Odłóż w karcie hipotezę o mechanizmie do ostatniej kolumny własnej notatki; w pierwszej części muszą pozostać obserwacja, warunki i ograniczenia.

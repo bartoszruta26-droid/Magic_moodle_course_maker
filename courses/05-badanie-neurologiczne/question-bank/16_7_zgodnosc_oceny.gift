@@ -1,0 +1,17 @@
+::NEURO_16_07_OZ1::Dwie osoby niezależnie opisały to samo nagranie zgodnie. Co potwierdzono? {
+=Zgodność odczytów tego jednego materiału.#Niezależna ocena nie jest powtórzeniem samego pomiaru.
+~Zgodność dwóch różnych wykonań badania.#Każda osoba odczytała to samo wykonanie.
+~Rozpoznanie przyczyny odruchu.#Zgodność odczytu nie potwierdza rozpoznania.
+}
+
+::NEURO_16_07_OZ2::Dwa wyniki liczbowe są identyczne ale użyto różnych legend. Co sprawdzić? {
+=Znaczenie stopni oraz słowne opisy odpowiedzi.#Zbieżność symbolu nie wystarcza do porównania.
+~Porównać tylko cyfry bez opisów.#Cyfra może oznaczać inny stopień.
+~Uśrednić oba zapisy niezależnie od skali.#Nie ustalono zgodności skal.
+}
+
+::NEURO_16_07_OZ3::Druga osoba zaakceptowała zapis pierwszej po jego odczytaniu. Jaki to dowód? {
+=Uzgodniony opis bez dowodu dwóch niezależnych odczytów.#To inny wynik niż niezależne porównanie.
+~Wynik drugiego niezależnego pomiaru.#Nie odnotowano drugiego pomiaru.
+~Dowód braku zgodności.#Akceptacja zapisu nie oznacza rozbieżności.
+}
