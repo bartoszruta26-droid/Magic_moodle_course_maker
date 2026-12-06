@@ -1,0 +1,5 @@
+id,zapis,rodzaj_wyniku,brak_lub_roznica,wniosek
+TW1,"dwa raporty z tą samą jednostką","całkowity","nieznane warunki w jednym raporcie","nie potwierdzaj porównywalności"
+TW2,"podsumowanie różni się od źródła","wolny obliczony","błędna etykieta w podsumowaniu","zachowaj metodę raportu źródłowego"
+TW3,"wynik całkowity i komentarz SHBG","całkowity","brak wyniku wolnego","nie podstawiaj innej miary"
+TW4,"obliczenie w jednej pracowni i oznaczenie w drugiej","wolny","różne sposoby uzyskania","porównaj kontekst przed wnioskiem o zmianie"

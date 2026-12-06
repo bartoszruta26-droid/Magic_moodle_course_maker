@@ -193,6 +193,20 @@ Gdy kolejne wyniki glikemii i HbA1c znacznie się rozchodzą, nie zakładaj z g�
 
 W [karcie metody HbA1c (CSV)](materialy/8_10_karta_metody_hba1c.csv) zapisz trzy pozycje: czego dowodzi raport, czego nie wiadomo i co wymaga wyjaśnienia przez zespół lub laboratorium. Źródła mają kontekst amerykański. Ćwiczenie nie ustala diagnozy, progów, wskazań do powtórzenia badania ani zmiany leczenia.
 
+
+### 3.13. Testosteron całkowity i wolny: zachowaj rodzaj wyniku i sposób uzyskania
+
+W ćwiczeniu odczytuj z raportu **testosteron całkowity**, **testosteron wolny oznaczony określoną metodą** oraz **testosteron wolny obliczony** jako odrębne zapisy. Wartość obliczona nie jest bezpośrednim oznaczeniem. W zaleceniach Endocrine Society [16] opisano znaczenie warunków pobrania i powtarzalności testosteronu całkowitego oraz sytuacje, w których interpretacja uwzględnia między innymi SHBG, czyli białko wiążące hormony płciowe. Źródło nie uzasadnia przepisywania liczby między różnymi rodzajami wyniku. Nie przeliczaj brakujących danych i nie przypisuj rozpoznania z jednego wydruku.
+
+| Karta | Fikcyjna dokumentacja | Co można przekazać |
+| --- | --- | --- |
+| TW1 | Dwa wyniki testosteronu całkowitego mają tę samą jednostkę; przy jednym nie podano warunków pobrania. | Zapisz oba wyniki oraz brakujące warunki. Wspólna jednostka nie potwierdza pełnej porównywalności. |
+| TW2 | Podsumowanie mówi „wolny oznaczony”, lecz laboratorium opisuje wartość obliczoną. | Zachowaj opis laboratorium i zaznacz rozbieżność nazwy. |
+| TW3 | Raport zawiera wynik całkowity i komentarz o SHBG, ale nie zawiera wyniku wolnego. | Nie zastępuj wyniku wolnego wynikiem całkowitym ani komentarzem. Brak wyniku odnotuj osobno. |
+| TW4 | Jeden raport podaje wartość wolną obliczoną, drugi wynik oznaczony metodą opisaną w raporcie. | Zapisz metodę przy każdej wartości; nie wyciągaj wniosku o zmianie stanu bez wyjaśnienia różnic. |
+
+W [karcie testosteronu całkowitego i wolnego (CSV)](materialy/8_10_karta_testosteronu_calkowitego_i_wolnego.csv) zaznacz, gdzie masz metodę, gdzie jedynie nazwę w podsumowaniu i których warunków nie zapisano. Przykłady dotyczą przekazania dokumentacji, nie zalecają pobrania, stosowania progów ani leczenia.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -223,5 +237,7 @@ W [karcie metody HbA1c (CSV)](materialy/8_10_karta_metody_hba1c.csv) zapisz trzy
 14. American Diabetes Association Professional Practice Committee. 2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S27–S49. [doi:10.2337/dc26-s002](https://doi.org/10.2337/dc26-s002). Pkt 2.3–2.4; odczyt 6 XII 2026.
 
 15. National Glycohemoglobin Standardization Program. [HbA1c Assay Interferences](https://ngsp.org/interf.asp). Tabela metod i wariantów; odczyt 6 XII 2026. Materiał techniczny EN; nie stanowi oceny indywidualnego wyniku.
+
+16. Bhasin S, Brito JP, Cunningham GR, et al. Testosterone Therapy in Men With Hypogonadism: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2018;103(5):1715–1744. [doi:10.1210/jc.2018-00229](https://doi.org/10.1210/jc.2018-00229). Zakres: kontekst warunków i sposobu oznaczania u dorosłych mężczyzn, EN; odczyt 6 XII 2026.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.
