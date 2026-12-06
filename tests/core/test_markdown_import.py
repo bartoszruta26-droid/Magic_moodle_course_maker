@@ -683,6 +683,7 @@ def test_outline_does_not_promote_example_number_written_as_image_alt(tmp_path):
     source = tmp_path / "course.md"
     source.write_text(
         "## Moduł 1. Moduł\n\n### ![1.2. Przykład](img/example.png)\n"
+        "\n### **1.** ![3. Przykład](img/example.png)\n"
         "\n### 1.1. Lekcja\n", encoding="utf-8"
     )
     modules = parse_outline(source)
@@ -740,8 +741,10 @@ def test_decorative_icons_do_not_create_empty_chapters_in_local_export(tmp_path)
 @pytest.mark.parametrize("heading", [
     "### **1.1.** [Anatomia](https://example.test/lesson)",
     "### **1.1.** `Anatomia`",
+    "### **1.1.** ![**Anatomia**](https://example.test/lesson.png)",
+    "### **1.1.** ![](https://example.test/icon.png) Anatomia",
 ])
-def test_outline_accepts_emphasized_number_before_a_link_or_code_title(tmp_path, heading):
+def test_outline_accepts_emphasized_number_before_title_with_inline_markup(tmp_path, heading):
     import json
     from magic_moodle.course_export import to_course_json
 

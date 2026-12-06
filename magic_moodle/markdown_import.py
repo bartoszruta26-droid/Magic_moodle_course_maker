@@ -73,7 +73,7 @@ def _book_label_tokens(children: Iterable[Token]) -> Iterator[Token]:
 def _mixed_outline_title(
     children: Iterable[Token], emphasis: set[str], breaks: set[str], tag: str
 ) -> str | None:
-    """Recover a formatted number only when it precedes code or link markup."""
+    """Recover a formatted number only when it precedes link, code or image markup."""
     pattern = MODULE_RE if tag == "h2" else TOPIC_RE if tag == "h3" else None
     if pattern is None:
         return None
@@ -81,6 +81,14 @@ def _mixed_outline_title(
     visible: list[str] = []
     seen_special = False
     for child in children:
+        if child.type == "image":
+            seen_special = True
+            visible.append("".join(
+                "\n" if alt.type in breaks else alt.content
+                for alt in _book_label_tokens((child,))
+                if alt.type in ({"text", "code_inline"} | breaks)
+            ))
+            continue
         if child.type in {"code_inline", "link_open", "link_close"}:
             seen_special = True
         elif child.type not in emphasis | breaks | {"text"}:
@@ -92,7 +100,7 @@ def _mixed_outline_title(
         if not seen_special:
             plain.append(value)
     # A dummy title allows a complete plain prefix even if its entire title
-    # follows in the link/code. A formatted example number inside that markup
+    # follows in the link/code/image. An example number inside that markup
     # cannot supply any part of the prefix.
     if not seen_special or not pattern.match("".join(plain) + " title"):
         return None
