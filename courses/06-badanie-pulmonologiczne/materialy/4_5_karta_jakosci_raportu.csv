@@ -1,0 +1,5 @@
+id,warunek,co_zachowac,granica
+JR1,Ocenialna FRC i nieużyteczne powiązane próby,FRC oraz przyczynę braku wyników pochodnych,Nie wyliczaj TLC ani RV
+JR2,Pracownia wskazuje przydatność z zastrzeżeniem,Wartość i uwagę wraz z metodą,Nie przepisuj jako w pełni akceptowalnego
+JR3,Notatka ma słowo powtarzalne bez szczegółów,Źródło i czego dotyczyła ocena,Nie zakładaj oceny całej sesji
+JR4,Wyliczenie z dwóch odrębnych dni,Oddziel źródła i daty,To nie jest wynik TLC z tej sesji

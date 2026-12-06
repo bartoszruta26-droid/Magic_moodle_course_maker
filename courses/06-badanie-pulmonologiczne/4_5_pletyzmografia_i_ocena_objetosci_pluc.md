@@ -28,6 +28,19 @@ flowchart TD
 
 **Tekstowy odpowiednik:** ustal metodę i jakość. Jeżeli TLC jest nieoznaczona lub próba nie jest ocenialna, nie potwierdzaj wzorca restrykcyjnego z samej FVC. Jeśli TLC jest dostępna, porównaj ją z odniesieniem podanym przy danej metodzie i populacji, a następnie odczytaj RV oraz stosunek RV/TLC w kontekście całego raportu [2].
 
+### 2.1. Raport z FRC nie zawsze jest raportem z TLC i RV
+
+Oddziel ocenę pomiaru FRC od oceny spirometrii powiązanej z tym pomiarem. [Standard ERS/ATS z 2023 r., tabela 4 i jej przypis](https://publications.ersnet.org/content/erj/62/4/2201519.full) [1] uwzględnia jakość obu części oraz powtarzalność. Gdy wszystkie powiązane próby spirometryczne są nieakceptowalne i nieprzydatne, raport może zawierać tylko FRC, o ile sam ten pomiar nadaje się do raportowania. Nie przeliczaj z samej FRC brakujących TLC ani RV. Nie zastępuj pustej rubryki wartością zero. W kursie odczytujemy ocenę pracowni, a nie samodzielnie przypisujemy klasę jakości.
+
+| Fikcyjna sytuacja | Co należy zachować w opisie? |
+| --- | --- |
+| Raport zawiera ocenialną FRC, ale nie zawiera TLC ani RV z powodu jakości powiązanych prób. | Zapisz FRC i przyczynę braku pozostałych liczb. Wzorzec oparty na TLC pozostaje nierozstrzygnięty. |
+| Pomiar FRC pracownia uznała za przydatny z zastrzeżeniem, nie w pełni akceptowalny. | Przenieś zastrzeżenie razem z wartością; obie kategorie nie są równoważne. |
+| Notatka streszcza badanie jako „powtarzalne”, lecz nie mówi, które próby oceniono. | Zachowaj określenie jako opis z notatki. Zapytaj o jakość FRC, spirometrii i ocenę całej sesji oddzielnie. |
+| W podsumowaniu ręcznie wyliczono TLC, korzystając ze spirometrii z innego dnia. | Oddziel wyliczenie pomocnicze od autoryzowanego wyniku pracowni; nie dopisuj go jako TLC z tej sesji. |
+
+Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) bez danych osób. Przy JR1 opisz „co oceniono / co można odczytać / czego brakuje”. W JR3 odróżnij zgodność powtórzeń od pełnej oceny przydatności. Przykładowe pytanie do pracowni: „Które objętości są interpretowalne i jakie zastrzeżenie powinno im towarzyszyć?”. Nie podajemy reguł samodzielnego przeprowadzenia próby ani wskazań dla indywidualnej osoby.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.

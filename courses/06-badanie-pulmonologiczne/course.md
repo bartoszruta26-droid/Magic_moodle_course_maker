@@ -226,7 +226,7 @@
 - Błędy pomiarowe i zastosowanie kliniczne
 ### 4.5. Pletyzmografia i ocena objętości płuc
 
-[Otwórz szkic 4.5](4_5_pletyzmografia_i_ocena_objetosci_pluc.md) · [Karta objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) · [3 pytania GIFT](question-bank/4_5.gift)
+[Otwórz szkic 4.5](4_5_pletyzmografia_i_ocena_objetosci_pluc.md) · [Karta objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) · [3 pytania GIFT](question-bank/4_5.gift) · [Karta jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv)
 
 - Objętości i pojemności płuc
 - TLC, RV i FRC
