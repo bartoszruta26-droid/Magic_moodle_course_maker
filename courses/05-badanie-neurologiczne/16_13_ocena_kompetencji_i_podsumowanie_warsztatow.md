@@ -376,6 +376,19 @@ Instrukcja stacji powinna pozwalać znaleźć **element obsługi**, nawet gdy uc
 
 W [karcie nazw elementów (CSV)](materialy/16_13_karta_nazw_elementow_stacji.csv) oddziel nazwę sterowania, wskazówkę dodatkową i część ocenianą. Sprawdź najpierw, czy etykieta w instrukcji jest zgodna z etykietą elementu w przygotowanej wersji; sam zapis przykładu nie potwierdza działania klawiaturą ani z czytnikiem. Kryterium dotyczy obsługi treści internetowej i nie jest normą przeprowadzenia badania neurologicznego.
 
+### 16.13.11.7. Odróżnij czas obsługi od czasu ocenianej czynności
+
+Przed próbą rozdziel czas na zapoznanie się z instrukcją, czas ocenianej czynności i czas technicznego zapisu. [W3C, WCAG 2.2, pkt 2.2.1](https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html) opisuje dostępne sposoby usunięcia, dostosowania lub przedłużenia limitu w treści internetowej oraz wyjątki, m.in. dla limitu koniecznego, by zadanie zachowało sens. Nie przenoś tej zasady automatycznie na wynik egzaminu ani do procedury klinicznej. W fikcyjnej stacji ustal, który czas rzeczywiście ma związek z celem oceny, a który wynika tylko z obsługi interfejsu.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+| --- | --- | --- |
+| CS1 | Zegar rusza przy wejściu na stronę; polecenie trzeba najpierw przeczytać. | Jeżeli celem jest interpretacja, rozdziel odczyt polecenia od ocenianej próby. |
+| CS2 | Ocenia się odpowiedź na zmianę w scenariuszu wyposażonym w określony przebieg czasowy. | Uzasadnij, który odcinek jest istotny. Nie utożsamiaj z nim limitu dostępu do strony. |
+| CS3 | Interfejs wygasza formularz podczas czekania na potwierdzenie zapisu. | Zapisz osobno końcową czynność uczestnika i stan zapisu. Brak potwierdzenia nie dowodzi spóźnienia. |
+| CS4 | Nie wiadomo, czy ostrzeżenie o upływie czasu można obsłużyć klawiaturą. | Oznacz kontrolę jako niewykonaną. Nie wnioskuj o dostępności na podstawie samego opisu interfejsu. |
+
+W [karcie czasu w stacji (CSV)](materialy/16_13_karta_czasu_w_stacji.csv) zapisz odcinek, cel, podstawę i sposób sprawdzenia. Jeżeli zmiana limitu wpływa na mierzoną kompetencję, nie uznawaj samodzielnie wariantu za równoważny. Materiał nie zmienia klucza ani wyniku i nie zastępuje testu instancji Moodle.
+
 ## 16.13.12. Materiały audiowizualne i źródła internetowe
 
 Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpowiedź metadanych potwierdziły tytuły i kanał, nie odtwarzanie ani napisy. Filmy są przykładami komunikacji z USA; nie stanowią protokołów leczenia ani źródeł zakresu zawodowego w Polsce. Dostępność i prawo do dalszego wykorzystania sprawdzamy przed powieleniem; tu tylko linkujemy. Polski opis zadania wraz z tekstem wydawcy lub alternatywą kursu pozwala zrealizować ćwiczenie bez odtwarzania.
@@ -412,5 +425,7 @@ Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpow
 15. World Wide Web Consortium, Web Accessibility Initiative. [Understanding Success Criterion 1.2.3: Audio Description or Media Alternative (Prerecorded)](https://www.w3.org/WAI/WCAG22/Understanding/audio-description-or-media-alternative-prerecorded.html). WCAG 2.2, objaśnienie informacyjne, EN; odczyt 6 XII 2026.
 
 16. World Wide Web Consortium, Web Accessibility Initiative. [Understanding Success Criterion 1.3.3: Sensory Characteristics](https://www.w3.org/WAI/WCAG22/Understanding/sensory-characteristics.html). WCAG 2.2, objaśnienie informacyjne, EN; odczyt 6 XII 2026.
+
+17. World Wide Web Consortium, Web Accessibility Initiative. [Understanding Success Criterion 2.2.1: Timing Adjustable](https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html). WCAG 2.2, objaśnienie informacyjne, EN; odczyt 6 XII 2026.
 
 **Stan materiału:** wersja robocza do niezależnego przeglądu i próby Moodle. Do sprawdzenia pozostają m.in. porównywalność kart w praktyce, zakres osoby oceniającej, napisy i odtwarzanie filmów, rzeczywiste odseparowanie klucza od stacji uczestnika i użyteczność arkusza testowego. Wszystkie dane w przykładach są syntetyczne. Sprawdzenie techniczne plików nie jest walidacją progu, poświadczeniem kompetencji ani zatwierdzeniem do formalnego egzaminu.

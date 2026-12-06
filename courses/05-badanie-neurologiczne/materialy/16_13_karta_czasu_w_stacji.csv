@@ -1,0 +1,5 @@
+id,odcinek,problem,sprawdzenie
+CS1,Odczyt instrukcji,Zegar startuje przed gotowością,Rozdziel zapoznanie i ocenianą czynność
+CS2,Przebieg scenariusza,Możliwy istotny limit,Uzasadnij związek limitu z celem oceny
+CS3,Zapis wyniku,Brak potwierdzenia,Odróżnij wykonanie czynności od zapisu
+CS4,Ostrzeżenie interfejsu,Brak testu klawiaturą,Oznacz oczekujący test
