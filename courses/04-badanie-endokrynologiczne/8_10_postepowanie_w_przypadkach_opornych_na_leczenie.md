@@ -259,6 +259,19 @@ W [karcie GH i próby dynamicznej (CSV)](materialy/8_10_karta_gh_i_proby_dynamic
 
 W [karcie metabolitów witaminy D (CSV)](materialy/8_10_karta_metabolitow_witaminy_d.csv) zapisz oznaczenie, jednostkę, metodę, jeżeli jest podana, oraz informację, której brakuje. W WD1 sformułuj jedno zdanie, które nie przypisuje prawidłowości nieoznaczonemu metabolitowi. Cztery przypadki są fikcyjne. Nie stosujemy progów, wskazań do zlecania testów ani zaleceń suplementacji.
 
+### 3.18. Peptyd C i glikemia: para z jednego kontekstu
+
+**Cel:** zauważyć, kiedy dwa wyniki pochodzą z tego samego pobrania, a kiedy zestawiono je dopiero w podsumowaniu. Konsensus ADA/EASD dla dorosłych [20, ryc. 1] w omawianej sytuacji różnicowania typu cukrzycy przedstawia interpretację peptydu C razem z równocześnie oznaczoną glukozą i z informacją o czasie od posiłku. W raporcie zachowaj rodzaj próby, czas pobrania, jednostki obu wyników i odnotowane warunki. Nie podstawiaj wcześniejszej glikemii, wyniku z innego urządzenia ani zapisu o posiłku z innego dnia.
+
+| Karta | Fikcyjna sytuacja | Co można przekazać |
+| --- | --- | --- |
+| PC1 | Dokumentacja jawnie wiąże peptyd C i glukozę z tym samym pobraniem oraz podaje informację o ostatnim posiłku. | Zachowaj parę i udokumentowany kontekst. To nie jest samodzielna klasyfikacja typu cukrzycy. |
+| PC2 | Glukoza pochodzi z porannego pobrania, a peptyd C z późniejszego. Oba wyniki wpisano obok siebie. | Podaj osobne czasy. Nie nazywaj ich wynikami równoczesnymi. |
+| PC3 | Na raporcie widnieje peptyd C, a w rozmowie wspomniano o odczycie glukozy bez godziny i rodzaju pomiaru. | Rozdziel wynik laboratoryjny i relację. Równoczesności nie potwierdzono. |
+| PC4 | Jeden raport opisuje próbę stymulowaną, drugi podaje wyłącznie godzinę pobrania. | W drugim raporcie rodzaj próby pozostaje nieznany. Nie przedstawiaj obu wartości jako dwóch pomiarów w tym samym protokole. |
+
+Na [karcie peptydu C i glikemii (CSV)](materialy/8_10_karta_peptydu_c_i_glikemii.csv) zapisz odrębnie: co oznaczono, kiedy, z jakim kontekstem i czego nie ustalono. Dla PC2 i PC3 przygotuj dwa zdania do przekazania bez imputowania brakującej glikemii. Ćwiczenie opiera się na fikcyjnych raportach. Nie ustalamy progów, sposobu zlecania badania ani zmiany leczenia.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -297,5 +310,7 @@ W [karcie metabolitów witaminy D (CSV)](materialy/8_10_karta_metabolitow_witami
 18. Giustina A, Biermasz N, Casanueva FF, et al. Consensus on criteria for acromegaly diagnosis and remission. Pituitary. 2024;27:7–22. [doi:10.1007/s11102-023-01360-1](https://doi.org/10.1007/s11102-023-01360-1). Konsensus międzynarodowy, EN; zakres: kontekst oznaczeń biochemicznych, odczyt 6 XII 2026.
 
 19. Makris K, Bhattoa HP, Cavalier E, et al. Recommendations on the measurement and the clinical use of vitamin D metabolites and vitamin D binding protein: a position paper from the IFCC Committee on Bone Metabolism. Clin Chim Acta. 2021;517:171–197. [doi:10.1016/j.cca.2021.03.002](https://pmc.ncbi.nlm.nih.gov/articles/PMC8080555/). Stanowisko międzynarodowe EN, zakres: identyfikacja i porównywalność oznaczeń. Odczyt 6 XII 2026.
+
+20. Holt RIG, DeVries JH, Hess-Fischl A, et al. The Management of Type 1 Diabetes in Adults. The Updated 2026 Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD). Diabetes Care. 2026;49(12):2124–2165. [doi:10.2337/dci26-0122](https://diabetesjournals.org/care/article/doi/10.2337/dci26-0122/172498). Wydanie EN, ryc. 1; odczyt 6 XII 2026. Przywołano kontekst laboratoryjny w opiece nad dorosłymi, nie algorytm leczenia.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.

@@ -1,0 +1,5 @@
+id,kontekst,co_zachowac,granica
+PC1,Wspólne pobranie z opisem posiłku,Wyniki i jednostki oraz warunki,Brak samodzielnego rozpoznania
+PC2,Różne godziny pobrania,Dwa czasy i osobne wyniki,Nie nazywać oznaczeń równoczesnymi
+PC3,Relacja o odczycie bez czasu,Oddzielić relację i wynik laboratoryjny,Brak potwierdzonego zdarzenia wspólnego
+PC4,Stymulowana i nieopisana próba,Rodzaj próby tylko gdy podany,Nie zakładać wspólnego protokołu
