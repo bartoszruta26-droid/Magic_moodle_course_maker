@@ -1,0 +1,11 @@
+::NEUR_16_3_RW1::W dwóch wpisach składowa M jest taka sama, ale drugi opisuje nową asymetrię ruchową. Co przekazać? {
+=Zachowaj wynik i przekaż odrębnie opis nowej asymetrii oraz jej czas.#Ta sama składowa nie wyklucza zmiany między stronami.
+~Wpisz, że nie nastąpiła żadna zmiana.#Taki zapis usuwa istotną nową obserwację.
+~Rozpoznaj przyczynę na podstawie samego M.#Oceniona odpowiedź ruchowa nie ustala przyczyny.
+}
+
+::NEUR_16_3_RW2::Lewą kończynę oznaczono jako nieocenioną, a po prawej opisano reakcję. Jaka notatka jest właściwa? {
+=Odnotuj odpowiedź po prawej i odrębnie ograniczenie oceny po lewej.#Nieocenione nie oznacza braku reakcji.
+~Zapisz udokumentowany brak reakcji po lewej.#Dokument nie podaje, co zaobserwowano po lewej.
+~Załóż po lewej taką samą reakcję jak po prawej.#Nie dopisuj brakującej obserwacji.
+}

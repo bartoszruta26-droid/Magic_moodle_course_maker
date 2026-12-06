@@ -73,6 +73,19 @@ Braku możliwości oceny (NT, *not testable*) nie zastępuj wynikiem 1. Gdy skł
 
 **Klucz obserwatora:** uczestnik uznaje brak składowej za informację o ograniczeniu, a nie punkt; oddziela to, co opisano w GCS, od obserwacji ogniskowych; wie, że postępowanie wobec pogorszenia nie polega na zebraniu kompletu punktów przed zgłoszeniem. Po omówieniu napisz jedno zdanie, które będzie czytelne dla osoby przejmującej opiekę bez znajomości kart.
 
+### 3.2.1. Najlepsza odpowiedź ruchowa i opis obu stron
+
+Składowa **M** w skali Glasgow opisuje najlepszą ocenialną odpowiedź ruchową według zasad narzędzia. Polska karta autorów [2, 3] wskazuje, by obserwować obie strony i odnotować czynniki ograniczające ocenę. Najlepsza odpowiedź nie mówi jednak, że obie strony zareagowały tak samo. W scenariuszu zapisz wynik M podany w dokumentacji oraz oddzielnie stronę, zaobserwowaną różnicę i ograniczenie. Gdy składowa M jest oznaczona jako nieocenialna, nie podstawiaj punktów. Gdy ograniczenie dotyczy jednej strony, nie nazywaj jej reakcji nieobecną tylko dlatego, że nie oceniono jej w raporcie.
+
+| Karta | Fikcyjna sytuacja | Co zachować przy przekazaniu |
+| --- | --- | --- |
+| RW1 | W opisie jest wynik M i opis różnych odpowiedzi prawej i lewej kończyny. | Przekaż wynik oraz konkretne obserwacje ze stron, bez rozpoznawania przyczyny. |
+| RW2 | Raport opisuje reakcję prawej kończyny. O lewej podaje tylko, że warunki uniemożliwiły jej ocenę. | Oddziel obserwowaną reakcję od strony nieocenionej. Nie wpisuj „po lewej brak reakcji”. |
+| RW3 | Dwa wpisy mają to samo M. W nowszym zapisie jest opisana nowa asymetria. | Przekaż nową obserwację i czas właściwą ścieżką. Niezmienione M nie uzasadnia czekania. |
+| RW4 | W skróconej notatce wpisano „gorsza strona”, bez podania której i kiedy to oceniono. | Oznacz stronę i czas jako nieustalone w tym źródle. Nie uzupełniaj ich domysłem. |
+
+W [karcie GCS i obu stron (CSV)](materialy/16_3_karta_gcs_i_obu_stron.csv) napisz jedno zdanie przekazania dla każdego opisu. [Dwa pytania GIFT](question-bank/16_3_gcs_odpowiedz_ruchowa.gift) sprawdzają rozróżnienie między wynikiem sumarycznym składowej a odnotowaną obserwacją. Pracujemy na tekstach, bez stosowania bodźców i bez samodzielnego punktowania pacjentów. [Karta polska autorów GCS](https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid-Polish.pdf) sprawdzona ponownie 6 grudnia 2026 r.; nie kopiujemy karty do kursu.
+
 ## 4. Dobór krótkiej oceny poznawczej
 
 Zanim otworzysz formularz, rozstrzygnij, na jakie pytanie próbujesz odpowiedzieć: **co się zmieniło dziś**, **czy są przesłanki do poszerzenia planowej oceny**, czy **jak pacjent wykonuje konkretną czynność w życiu codziennym**. Jedna liczba nie odpowiada na wszystkie trzy pytania. GCS, przesiew w kierunku majaczenia i przesiew poznawczy służą odmiennym celom. Ich wyników nie przelicza się między sobą.
