@@ -134,6 +134,12 @@ def _activity_manifest(activity: Activity) -> dict[str, Any]:
 
 def course_manifest(course: Course) -> dict[str, Any]:
     """Build a deterministic manifest without exposing absolute filesystem paths."""
+    for field in ("full_name", "short_name"):
+        value = getattr(course, field)
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError(f"course.{field} musi być niepustym tekstem.")
+    if not isinstance(course.description, str):
+        raise ValueError("course.description musi być tekstem.")
     section_ids: set[str] = set()
     for section in course.sections:
         if not isinstance(section.id, str) or not section.id.strip():

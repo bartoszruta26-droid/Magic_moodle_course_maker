@@ -896,3 +896,29 @@ def test_export_normalizes_explicit_course_visibility_and_preserves_legacy_absen
         assert type(variant.metadata["course"]["visible"]) is raw_type
 
     assert to_course_json(load_with_visibility("false")) == to_course_json(load_with_visibility("0"))
+
+
+def test_export_requires_text_course_identity_and_description_without_replacing_manifest(tmp_path):
+    from dataclasses import replace
+
+    import pytest
+
+    course = _course(tmp_path)
+    target = tmp_path / "manifest.json"
+    initial = export_course_json(course, target).read_bytes()
+    for field, rejected in {
+        "full_name": (None, 42, " \t"),
+        "short_name": (None, False, "\n"),
+        "description": (None, 31, ["tekst"]),
+    }.items():
+        for value in rejected:
+            with pytest.raises(ValueError, match=field):
+                export_course_json(replace(course, **{field: value}), target)
+            assert target.read_bytes() == initial
+
+    for description in ("", "Linia pierwsza\r\nDruga.\r\n"):
+        variant = replace(course, full_name=" Kurs ", short_name=" TEST ", description=description)
+        data = json.loads(export_course_json(variant, target).read_bytes())["course"]
+        assert data["description"] == description
+        assert data["full_name"] == " Kurs "
+        assert data["short_name"] == " TEST "
