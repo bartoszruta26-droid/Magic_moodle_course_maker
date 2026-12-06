@@ -217,6 +217,9 @@
 - Kryteria odpowiedzi bronchodilatacyjnej
 - Interpretacja odpowiedzi i ograniczenia diagnostyczne
 ### 4.4. Monitorowanie szczytowego przepływu wydechowego
+
+[Otwórz szkic 4.4](4_4_monitorowanie_szczytowego_przeplywu_wydechowego.md) · [Karta dzienniczka PEF (CSV)](materialy/4_4_karta_dzienniczka_pef.csv) · [3 pytania GIFT](question-bank/4_4.gift)
+
 - Zasady pomiaru PEF
 - Dzienniczek PEF i zmienność dobowa
 - Strefy kontroli i indywidualny najlepszy wynik

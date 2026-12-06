@@ -1,0 +1,5 @@
+id,rano_l_min,wieczor_l_min,miernik_rano,miernik_wieczor,status,zmiennosc_proc
+PD1,380,420,A,A,porownywalne,10
+PD2,420,420,A,A,porownywalne,0
+PD3,390,,A,,brak_drugiej_wartosci,
+PD4,390,425,A,B,zmiana_miernika,

@@ -1,0 +1,17 @@
+::PUL_04_04_01::Co zrobić z wierszem dzienniczka PEF zawierającym tylko poranny wpis? {
+=Oznaczyć brak drugiej wartości i nie obliczać amplitudy dobowej.
+~Podstawić zero jako wartość wieczorną.
+~Użyć wieczornego wyniku z innego dnia.
+}
+
+::PUL_04_04_02::Dwie wartości z jednego dnia wpisano po zmianie miernika. Co odnotować przed porównaniem? {
+=Identyfikatory mierników i niepotwierdzoną porównywalność.
+~Jedynie większy wynik jako wartość poranną.
+~Pewność poprawy przepływu niezależnie od sprzętu.
+}
+
+::PUL_04_04_03::Który mianownik stosuje karta tego ćwiczenia do zmienności dobowej PEF? {
+=Średnią dwóch porównywalnych wartości z tego samego dnia.
+~Najwyższy wynik z całego cyklu.
+~Wynik wybrany z innego dzienniczka.
+}
