@@ -1,0 +1,5 @@
+id,cel,dane_wczesniej,dane_pozniej,lsc_g_cm2,wniosek_dydaktyczny
+BH1,klasyfikacja bioder,nie dotyczy,szyjka L -2.4; całe L -1.9; szyjka P -2.1; całe P -2.0,nie dotyczy,najniższy ważny T-score -2.4 z lewej szyjki
+BH2,monitorowanie średniej całych bioder,L 0.740; P 0.820,L 0.760; P 0.840,0.025,średnie 0.780 i 0.800; różnica +0.020 poniżej LSC
+BH3,sprawdzenie porównywalności,znana tylko średnia obustronna,znany tylko wynik lewego biodra,nie dotyczy,nie porównuj średniej z jedną stroną
+BH4,sprawdzenie obszaru,dostępne odczyty obu całych bioder,dostępne odczyty tylko obu szyjek,brak porównania,nie zastępuj BMD całego biodra BMD szyjki

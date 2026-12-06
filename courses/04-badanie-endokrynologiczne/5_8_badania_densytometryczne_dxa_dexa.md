@@ -229,7 +229,7 @@ W standardowej densytometrii biodra ocenia się:
 - szyjkę kości udowej (femoral neck);
 - całe biodro (total hip).
 
-Do klasyfikacji diagnostycznej wybiera się niższą prawidłową wartość T-score z szyjki lub całego biodra. Można badać jedno lub oba biodra. Jeżeli oba biodra są mierzone, do klasyfikacji stosuje się najniższy prawidłowy T-score z odpowiednich regionów, a nie średnią T-score z obu stron. W monitorowaniu obustronnym, jeżeli oba biodra były mierzone seryjnie w porównywalnych warunkach, może być używana średnia BMD całego biodra zgodnie z protokołem i stanowiskiem ISCD.
+Do klasyfikacji diagnostycznej wybiera się niższą prawidłową wartość T-score z szyjki lub całego biodra. Można badać jedno lub oba biodra. Jeżeli oba biodra są mierzone, do klasyfikacji stosuje się najniższy prawidłowy T-score z odpowiednich regionów, a nie średnią T-score z obu stron. W monitorowaniu obustronnym, jeżeli w obu terminach obie strony mają porównywalne wyniki, stosuje się średnią BMD całego lewego i całego prawego biodra zgodnie ze stanowiskiem ISCD [1]. Przykłady porównywania tej miary są w § 12.5.2.
 
 ### 6.2. Znaczenie kliniczne
 
@@ -652,6 +652,25 @@ Przed interpretacją różnicy sprawdź **dokładnie tę parę**: tożsamość u
 | DX4 | Pierwszy pomiar na A, drugi na B; potwierdzono kalibrację tylko dla kręgosłupa. | Nie przenosi się tej kalibracji na biodro. Dla biodra nie potwierdzono podstaw do ilościowego porównania. |
 
 [Karta CSV do ćwiczenia](materialy/5_8_karta_porownywalnosci_dxa.csv). W raporcie odróżnij **„nie można porównać”** (DX3 i DX4) od **„porównano, różnica poniżej LSC”** (DX2). Nawet różnica przekraczająca LSC (DX1) nie dowodzi przyczyny zmiany, skuteczności konkretnej terapii ani zmiany indywidualnego ryzyka złamania. Ocenę prowadzi uprawniony zespół zgodnie z lokalną procedurą.
+
+### 12.5.2. Dwa biodra: najniższy wskaźnik do klasyfikacji, średnia BMD do obserwacji
+
+**Cel ćwiczenia:** rozpoznać, kiedy w raporcie wybiera się pojedynczy wynik, a kiedy ocenia średnią dwóch obszarów. Obie liczby odpowiadają na różne pytania i nie są zamienne.
+
+- **Klasyfikacja densytometryczna badania obustronnego:** spośród technicznie wiarygodnych wyników z szyjek kości udowych i obszarów całego biodra po obu stronach ISCD zaleca najniższy T-score albo najniższy Z-score, zależnie od właściwego wskaźnika dla osoby badanej (§ 7). Nie uśrednia się wskaźników między stronami ani nie wybiera najniższego spośród wymieszanych T-score i Z-score [1].
+- **Porównanie kolejnych wiarygodnych badań obustronnych:** jeżeli oba biodra oceniono w obu terminach i można porównać te same obszary, do monitorowania służy średnia BMD całego lewego i całego prawego biodra w g/cm². W tej średniej nie ma wyników szyjek. Do oceny różnicy potrzebna jest LSC dla porównywanej miary i warunków pracowni; nie podstawia się automatycznie progu dla pojedynczej strony [1, por. § 12.4–12.5.1].
+- **Niesymetryczny zestaw:** jeśli na kontroli jest tylko jedna strona albo jeden obszar jest niewiarygodny, nie porównuj wyniku tej strony ze średnią dwóch bioder z wcześniejszego badania. Osobną analizę tej samej strony można rozważyć, jeśli jej dokładnie odpowiadający wcześniejszy pomiar i lokalne warunki porównania są udokumentowane. W opisie trzeba podać, że nie jest to obserwacja średniej obustronnej.
+
+**Cztery fikcyjne raporty do przećwiczenia.** Liczby pokazują dobór danych, a nie przesłanki do rozpoznania lub leczenia konkretnej osoby.
+
+| Karta | Dane w raporcie | Wniosek dotyczący dokumentacji |
+| --- | --- | --- |
+| BH1 | W bieżącej klasyfikacji stosuje się T-score. Wiarygodne wyniki: szyjka lewa −2,4, całe lewe biodro −1,9, szyjka prawa −2,1, całe prawe biodro −2,0. | Do klasyfikacji w obrębie bioder wybierz −2,4 i zapisz dokładny obszar: szyjka lewa. Nie uśredniaj czterech wskaźników. |
+| BH2 | Całe biodra: wcześniej lewe 0,740, prawe 0,820; obecnie lewe 0,760, prawe 0,840 g/cm². Warunki porównywalne; ćwiczeniowa LSC dla średniej obustronnej wynosi 0,025 g/cm². | Średnie: 0,780 i 0,800 g/cm². Różnica +0,020 g/cm² nie osiąga LSC; nie dowodzi to braku zmiany biologicznej. |
+| BH3 | Z badania wyjściowego znamy średnią dwóch bioder, z kontroli tylko BMD całego lewego biodra. Na razie brak wcześniejszego wyniku lewej strony. | Nie wyliczaj zmiany między średnią a pojedynczym obszarem. Ustal, czy istnieje osobny porównywalny wynik lewego biodra z badania wyjściowego. |
+| BH4 | Obie wizyty dały akceptowalne obrazy obu stron, lecz późniejszy wydruk zawiera tylko wyniki szyjek. | Nie podstawiaj średniej szyjek. Poproś o odczyt BMD obu obszarów całego biodra lub zaznacz brak danych do porównania tej miary. |
+
+[Karta CSV do ćwiczenia porównania obustronnego](materialy/5_8_karta_obustronnej_dxa.csv). W krótkiej odpowiedzi na kartę podaj **cel odczytu, obszar, stronę i dostępność porównywalnej pary**. Dopisek „próg pomiarowy przekroczony” nie mówi sam w sobie o przyczynie zmiany ani o postępowaniu.
 
 ### 12.6. Kiedy kontrola może być wcześniejsza
 
