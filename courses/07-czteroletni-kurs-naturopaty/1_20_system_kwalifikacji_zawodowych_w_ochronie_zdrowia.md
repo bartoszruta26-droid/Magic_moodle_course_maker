@@ -168,6 +168,19 @@ W ofercie może pojawić się jedno logo, choć wymienione czynności wykonuje k
 
 **Ćwiczenie:** [karta ról instytucji (CSV)](media/1_20_karta_rol_instytucji.csv) zawiera cztery fikcyjne przypadki. Dla RI2 oddziel zdanie „C przeprowadził ocenę według opisu” od zdania „B jest wskazany jako instytucja certyfikująca”. W drugim zdaniu wskaż jeszcze, czy potwierdzasz rolę podmiotu, czy wydanie konkretnego dokumentu. Ćwiczenie nie rozstrzyga indywidualnych uprawnień, a wszystkie przykłady można opracować bez danych osobowych.
 
+### 4.10. Autentyczne poświadczenie nie odpowiada na każde pytanie
+
+Odróżnij pochodzenie dokumentu, treść poświadczenia oraz to, czy dany dokument odpowiada na pytanie o określoną czynność zawodową. [Europass](https://europass.europa.eu/en/european-digital-credentials) [16] opisuje europejskie cyfrowe poświadczenia edukacyjne (EDC) i ich kontrole autentyczności. Wyjaśnia również, że dla poświadczeń objętych taką kontrolą można osobno sprawdzić, czy instytucja była upoważniona do nadania określonej kwalifikacji [17]. Jest to opis mechanizmu europejskiego, nie polskiego rejestru zawodowego i nie decyzja o uznaniu dokumentu. Nie przypisuj takiej kontroli dowolnemu PDF ani zrzutowi ekranu.
+
+| Scena fikcyjna | Co rzeczywiście ustalono | Czego nadal nie wiadomo |
+| --- | --- | --- |
+| PD1. Uczestnik ma zweryfikowane cyfrowe potwierdzenie obecności. | Znane są pochodzenie i treść. Dokument opisuje udział. | Nie wykazano oceny efektów uczenia się. |
+| PD2. Cyfrowy dokument opisuje zaliczone efekty, lecz nie podaje wyniku kontroli akredytacji. | Można odczytać opis efektów oraz odnotować brak wyniku kontroli. | Nie wpisuj ani „akredytacja potwierdzona”, ani „akredytacji brak”. |
+| PD3. Potwierdzono upoważnienie instytucji do nadania kwalifikacji X. Pytanie dotyczy innej czynności. | Wynik dotyczy instytucji i kwalifikacji X. | Przeniesienie tego wyniku na inną czynność wymaga odrębnej podstawy. |
+| PD4. Pokazano tylko fragment dokumentu bez opisu kontroli. | Jest fragment z twierdzeniem o osiągnięciu. | Wynik źródłowej kontroli nie jest ustalony; nie orzekaj, że dokument jest autentyczny albo fałszywy. |
+
+**Ćwiczenie:** uzupełnij [kartę zakresu poświadczenia (CSV)](media/1_20_karta_zakresu_poswiadczenia.csv). Dla PD1 nazwij różnicę między pewnością, kto wystawił dokument, a pewnością, co dokładnie zaświadczył. Dla PD3 ułóż jedno pytanie do osoby właściwej do oceny czynności. Zapisuj jedynie fikcyjne identyfikatory scen i uzasadnienie; ćwiczenie nie wymaga wysyłania dokumentów ani danych osoby.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Animacja o Polskiej i Europejskiej Ramie Kwalifikacji](https://www.youtube.com/watch?v=2R-Og_A-KoU), osadzona na [polskojęzycznej stronie IBE PIB o PRK](https://kwalifikacje.gov.pl/indywidualny/wiedza/polska-rama-kwalifikacji/) [9]. Stan kontroli 5 XII 2026: potwierdzono nazwę i identyfikator filmu na stronie wydawcy; odtwarzacz wymagał JavaScriptu. Nie potwierdzono odsłuchu, języka ścieżki audio, napisów ani licencji ponownego użycia. Dostępny jest odnośnik, nie kopia nagrania. Materiał objaśnia ramy w polskim i europejskim kontekście edukacyjnym, nie nadaje uprawnień klinicznych.
@@ -193,3 +206,5 @@ W ofercie może pojawić się jedno logo, choć wymienione czynności wykonuje k
 13. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Jak przygotować i przeprowadzić walidację. Wskazówki dla instytucji certyfikujących](https://kwalifikacje.gov.pl/publikacja/jak-przygotowac-i-przeprowadzic-walidacje-wskazowki-dla-instytucji-certyfikujacych-2024/). Wyd. 2024, rozdz. 6 [Analiza dowodów i deklaracji](https://kwalifikacje.gov.pl/wp-content/uploads/2025/10/Jak-przygotowac-i-przeprowadzic-walidacje-2024-v1.pdf#page=82). Materiał metodyczny PL; odczyt 5 XII 2026.
 14. Instytut Badań Edukacyjnych. [Zintegrowany Rejestr Kwalifikacji w praktyce](https://kwalifikacje.gov.pl/images/Publikacje/ZRK-w-praktyce.pdf#page=11). Przewodnik PL; część „Co oznaczają poszczególne statusy kwalifikacji w ZSK?”, odczyt 6 XII 2026. Starszy materiał metodyczny, nie źródło aktualnego statusu pojedynczej kwalifikacji.
 15. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Instytucje certyfikujące (IC)](https://kwalifikacje.gov.pl/dla-instytucji/instytucje-certyfikujace/). Części „Co robi IC?” oraz „Ile instytucji minister może upoważnić do nadawania danej kwalifikacji?”. Portal ZSK, PL; odczyt 6 XII 2026.
+16. Komisja Europejska. [European Digital Credentials](https://europass.europa.eu/en/european-digital-credentials). Sekcje Verification and Trust oraz Recognition, EN; odczyt 6 XII 2026.
+17. Komisja Europejska. [Accreditation in the QDR](https://europass.europa.eu/en/stakeholders/qdr/accreditation). Zakres kontroli akredytacji poświadczeń, EN; odczyt 6 XII 2026.
