@@ -156,6 +156,19 @@ W pozycjach ruchów kończyn 5–8 skali SARA ocenia się obie strony oddzielnie
 
 **Ćwiczenie:** uzupełnij [kartę wyniku stron i średniej (CSV)](materialy/16_08_sara_strony_i_srednia.csv). Sformułuj krótkie przekazanie AS1 i AS2 tak, by odbiorca usłyszał zarówno średnią, jak i układ wartości stron. Z pojedynczej pozycji nie wnioskuj o całkowitym wyniku skali, rozpoznaniu, lateralizacji uszkodzenia ani samodzielności osoby. Źródło [NINDS Common Data Elements](https://cde-fe.ninds.nih.gov/ninds/noc-report/F1346/Scale%20for%20the%20Assessment%20and%20Rating%20of%20Ataxia%20%28SARA%29) opisuje sposób agregacji; zastosowanie kliniczne zależy od właściwego formularza, kompetencji i procedury miejsca.
 
+### 16.8.9.2. Zgodność ocen w badaniu nie przesądza o zmianie u jednej osoby
+
+W oryginalnym badaniu SARA [5] autorzy uzyskali wysoką rzetelność między oceniającymi w badanej populacji z ataksją rdzeniowo-móżdżkową (ICC 0,98). ICC jest statystyką dotyczącą pomiarów w próbie, nie odsetkiem identycznych ocen. Nie mówi, o ile punktów może zmienić się pojedynczy wynik z powodu różnic pomiaru ani jaka zmiana jest ważna dla osoby badanej. Do tych pytań potrzebne są inne dane: m.in. porównywalne warunki, informacje o błędzie pomiaru i o tym, czego dotyczy zmiana. Przekazując wynik, oddziel to, co odczytałeś, od tego, czego dane jeszcze nie uzasadniają.
+
+| Karta | Fikcyjna sytuacja | Co można przekazać |
+| --- | --- | --- |
+| RS1 | W publikacji podano ICC 0,98 bez zestawienia różnic w punktach dla poszczególnych osób. | To nie znaczy, że 98% par ocen było identycznych. Nie wyliczaj z ICC tolerancji w punktach. |
+| RS2 | Dwie pełne oceny dały 12 i 13 punktów. Nie opisano warunków powtórzenia ani dokładności pomiaru w tym zastosowaniu. | Podaj różnicę jednego punktu i brak danych do jej interpretacji. Nie opisuj tego jako udowodnionego pogorszenia. |
+| RS3 | Dwa sumaryczne wyniki są takie same, lecz w kompletnych arkuszach różnią się pozycje dotyczące kończyn. | Suma nie pokazuje, które pozycje się zmieniły. Przekaż obie informacje bez wnioskowania o przyczynie. |
+| RS4 | W drugim raporcie brakuje pozycji stania, a arkusz nie potwierdza pełnego wyniku. | Nie porównuj tej notatki z pełną sumą. Zapisz brak i zachowaj dostępny opis obserwacji. |
+
+**Ćwiczenie:** uzupełnij [kartę rzetelności i zmiany w SARA (CSV)](materialy/16_08_sara_rzetelnosc_i_zmiana.csv). Dla RS1 nazwij, której informacji o parach pomiarów brakuje. Dla RS2 ułóż jedno zdanie o różnicy liczbowej i jedno o tym, czego jeszcze nie wiadomo. Karty są fikcyjne. Wartości nie stanowią progów, instrukcji wykonywania prób ani podstawy rozpoznania.
+
 ## 16.8.10. Zapis porównywalny i rozdzielenie obserwacji od hipotezy
 
 Dobra notatka pozwala następnej osobie ustalić, czy porównywana zmiana mogła wynikać z odmiennej instrukcji, podparcia, pomocy lub pozycji. Nie chodzi o wpisanie maksymalnej liczby danych. Zapisuj minimum konieczne do przekazania istotnych informacji; w ćwiczeniu nie używaj prawdziwego nazwiska, numeru dokumentu ani pliku z badania.

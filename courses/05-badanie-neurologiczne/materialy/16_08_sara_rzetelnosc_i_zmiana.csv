@@ -1,0 +1,5 @@
+id,material,granica
+RS1,ICC z publikacji,Nie jest odsetkiem identycznych ocen
+RS2,Dwie pełne oceny 12 i 13,Brak danych o błędzie i porównywalności warunków
+RS3,Taka sama suma i różne pozycje,Suma nie pokazuje układu pozycji
+RS4,Brak pozycji stania,Nie potwierdzono sumy do porównania
