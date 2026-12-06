@@ -137,6 +137,21 @@ Prowadzący przygotowuje trzy karty, na których trudność jest **odgrywana**: 
 
 **Wariant alarmowy do omówienia, bez odgrywania objawów:** jeśli dotąd osoba komunikowała się swobodnie, a niezrozumiała mowa lub trudność rozumienia pojawia się nagle, nie przedłużaj ćwiczenia, aby określić typ zaburzenia. Przekaż zaobserwowaną nową zmianę oraz czas właściwą ścieżką.¹
 
+#### 5.2.1. Język rozmowy nie jest miarą wcześniejszej sprawności
+
+W przypadku osoby posługującej się więcej niż jednym językiem zapisz oddzielnie: **język użyty teraz**, **preferowany bądź zwykle używany język w tym zadaniu** i **źródło informacji o wcześniejszym funkcjonowaniu**. Język używany w domu nie musi być językiem używanym w pracy. Płynność jednej rozmowy nie dowodzi, że drugi język jest równie dobrze znany albo że nastąpiła w nim nowa zmiana. Wytyczne edukacyjne ASHA [8] wskazują, że w ocenie wielojęzycznej przy doborze materiału znaczenie ma wcześniejszy sposób używania języków. Nie wyprowadzaj rozpoznania z pojedynczej próby.
+
+| Karta | Fikcyjna sytuacja | Zapis, który zachowuje granice obserwacji |
+| --- | --- | --- |
+| JR1 | Rozmowa odbyła się po polsku, a uczestniczka informuje, że w pracy zwykle używa ukraińskiego. | Wpisz język próby i relację uczestniczki osobno. Nie oceniano porównywalnego zadania po ukraińsku. |
+| JR2 | Wcześniejsza notatka mówi „kontakt dobry” i nie podaje języka. | Zachowaj starszą notatkę jako opis ogólny; nie zakładaj, że dotyczyła tego samego języka lub zadania. |
+| JR3 | W symulacji osoba badana odpowiada w preferowanym języku, a zespół korzysta z uprawnionego wsparcia tłumaczeniowego. | Zapisz sposób komunikacji i ewentualne zmiany w instrukcji. Nie opisuj tłumaczenia jako standaryzowanego wyniku bez sprawdzenia reguł narzędzia. |
+| JR4 | Bliska osoba mówi o nagłej trudności w języku zwykle używanym przez badaną, ale obserwator posługuje się innym językiem. | Odnotuj źródło, czas i zgłaszaną zmianę. Nie odkładaj przekazania nowej trudności, by czekać na porównanie języków. |
+
+W [karcie języków rozmowy (CSV)](materialy/16_3_karta_jezykow_rozmowy.csv) uzupełnij kolumnę z tym, czego nie oceniono. W JR4 oddziel zgłoszenie od własnej obserwacji, nie próbując ustalać typu zaburzenia. [Dwa pytania GIFT](question-bank/16_3_jezyki_rozmowy.gift) sprawdzają, czy opis zachowuje źródło danych oraz nieznane warunki porównania.
+
+Źródło [8] jest materiałem amerykańskim dla specjalistów komunikacji. Tu służy wyłącznie do uzasadnienia zapisu warunków i ograniczeń; nie określa miejscowej organizacji świadczeń ani sposobu punktowania.
+
 ## 6. Stacja łączona: dokumentacja i przekazanie oceny
 
 ### 6.1. Założenia i przebieg

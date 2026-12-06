@@ -1,0 +1,11 @@
+::NEUR_16_3_JR1::We wcześniejszej notatce wpisano „kontakt dobry” bez informacji o języku. Co wolno zapisać w porównaniu? {
+=Warunki językowe wcześniejszej rozmowy nie zostały potwierdzone.#Nie dopisuj wspólnego języka obu prób.
+~Obie rozmowy na pewno przeprowadzono w tym samym języku.#Starszy wpis tego nie określa.
+~Notatka pozwala przypisać rozpoznanie bez ponownej oceny.#Opis bez kontekstu nie potwierdza rozpoznania.
+}
+
+::NEUR_16_3_JR2::Osoba bliska zgłasza nagłą trudność w zwykle używanym języku, którym obserwator się nie posługuje. Co zachować w przekazaniu? {
+=Źródło relacji, czas i treść zmiany; nie odkładaj przekazania, by poczekać na porównanie języków.#Oddziel zgłoszenie od własnej obserwacji.
+~Zapisz wyłącznie obserwacje z własnej rozmowy i pomiń zgłoszenie.#Relacja o zmianie jest istotna, lecz musi mieć podane źródło.
+~Nazwij typ zaburzenia na podstawie samego języka rozmowy.#Ten fakt nie daje podstawy do takiego wniosku.
+}
