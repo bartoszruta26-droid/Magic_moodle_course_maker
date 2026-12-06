@@ -1,0 +1,5 @@
+id,wyniki,obserwacje,nastepny_krok
+UZ1,Pokazano i pokazano,Prośba oraz późniejszy odbiór,Rozdziel kryteria zgłoszenia i odbioru
+UZ2,Nie pokazano i nie pokazano,Brak działania albo brak okazji,Sprawdź udostępnienie karty
+UZ3,Ta sama treść,Dwie różne chwile próby,Oddziel próbę sprzed informacji zwrotnej
+UZ4,Ta sama kategoria,To samo kryterium i zdarzenie,Sprawdź nowe próbki bez uogólniania

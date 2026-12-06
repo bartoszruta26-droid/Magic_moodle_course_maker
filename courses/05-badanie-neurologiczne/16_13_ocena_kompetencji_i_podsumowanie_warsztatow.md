@@ -141,6 +141,19 @@ Yeates i współautorzy przeanalizowali brytyjski egzamin OSCE, w którym międz
 
 **Próba szkoleniowa.** Użyj [karty kolejności ocen](materialy/16_13_karta_kolejnosci_ocen.csv). Przy KA1 porównaj dwa pierwsze zapisy tego samego fikcyjnego zachowania, zanim odczytasz uzgodnioną interpretację. Przy KA3 wskaż, dlaczego samo porównanie średnich nie wystarcza. Nie używaj prawdziwych nagrań uczestników ani wyników zaliczeń. Nie przeliczaj ocen: zanim prowadzący zmieni rubrykę lub przebieg stacji, potrzebna jest niezależna ocena na osobnych materiałach szkoleniowych.
 
+### 16.13.5.3. Ten sam wynik, różne uzasadnienie: sprawdź obserwację
+
+Wysoka zgodność wyniku nie odpowiada na pytanie, czy obie osoby liczą to samo zachowanie. Jeśli A zaznacza „pokazano” po usłyszeniu prośby o pomoc, a B po usłyszeniu potwierdzenia odbioru przez drugą osobę, ten sam wpis może kryć dwa kryteria. Gdy któregoś z tych zdarzeń zabraknie w następnej stacji, oceny mogą się rozejść. Sprawdź najpierw brzmienie kryterium oraz chwilę i źródło obserwacji. Nie zmieniaj wskaźnika zgodności z §16.13.5.1 po to, aby ukryć taki problem.
+
+| Próbka fikcyjna | Co zapisali oceniający | Jak rozstrzygać w pilotażu |
+|---|---|---|
+| UZ1 | Oboje: „pokazano”; A zapisuje prośbę, B powtórzenie przyjętego zadania. | Ustal, czy karta ocenia zgłoszenie czy odbiór. Dwa kroki można ocenić osobno według jawnych kryteriów. |
+| UZ2 | Oboje: „nie pokazano”; jedna osoba opisuje brak działania, druga brak karty potrzebnej do działania. | Nie utożsamiaj błędu z brakiem okazji do obserwacji. Sprawdź, co faktycznie udostępniono. |
+| UZ3 | Oboje cytują tę samą fikcyjną odpowiedź, ale odnoszą ją do dwóch różnych chwil próby. | Sprawdź kolejność i oznacz chwilę przed informacją zwrotną oddzielnie od próby po omówieniu. |
+| UZ4 | Oboje wskazują to samo kryterium i zdarzenie, niezależnie od siebie. | To zgodna obserwacja w tej próbce, nie potwierdzenie rzetelności całego egzaminu. |
+
+W [karcie uzasadnienia ocen (CSV)](materialy/16_13_karta_uzasadnienia_ocen.csv) zasłoń ostatnią kolumnę. Porównaj osobno kategorię, kryterium i obserwację; zostaw oryginalne zapisy obu osób. Następnie ustal wspólny sposób sformułowania kryterium i przetestuj go na nowej fikcyjnej próbce, bez zastępowania poprzednich wyników. Standard INACSL o ocenie uczenia się i wykonania²˒⁷ stanowi tło metodyczne. Przykłady to autorski pilotaż, nie walidacja progu ani rekomendacja kliniczna.
+
 ## 16.13.6. Informacja zwrotna oparta na śladzie i próba korekcyjna
 
 Krótki komentarz po stacji powinien dać kursantowi coś, co może zrobić inaczej jeszcze na tych samych zajęciach. Użyj ciągu: **sytuacja → zachowanie → skutek dla zadania → jedno działanie → dowód w powtórzeniu**. Zapis „niesystematyczna osoba” nie wskazuje sytuacji ani ruchu, który można poprawić. Zapis „po karcie z pogorszeniem wypełniłaś pole odruchów, zanim przywołałaś odbiorcę” wskazuje moment i pozwala porównać powtórzenie bez przypisywania intencji. Zacznij od udanego zachowania, które jest warte zachowania, i konkretnej zmiany. Nie ukrywaj krytycznej informacji wśród pięciu zalet; nazwij kryterium wprost i uzgodnij krótki odcinek powtórki.
