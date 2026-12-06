@@ -76,6 +76,19 @@ AHRQ [5] podkreśla potrzebę wyjaśnienia, kto przyjmuje odpowiedzialność pod
 
 Uzupełnij [kartę przyjęcia następnego kroku PK1–PK4 (CSV)](media/1_19_karta_przyjecia_kroku.csv), albo zapisz w tekście: „stan / działanie / rola / dowód / co otwarte”. Druga osoba ma móc wskazać, gdzie kończy się potwierdzona informacja. Nie używaj prawdziwych danych. Nie zastępuj kontaktu z właściwą rolą własną poradą ani nie przenoś tych scen do sytuacji nagłego zagrożenia.
 
+### 3.3. Gdy wiadomość po przekazaniu trzeba poprawić
+
+Przy korekcie nazwij wcześniejszy komunikat i jedno pole, które się zmieniło. Wyślij poprawkę uzgodnionym kanałem do właściwego odbiorcy, nie zakładając, że zauważył edycję starej notatki. Zapisz osobno czas korekty i odpowiedź potwierdzającą, którą wersję odbiorca ma zastosować. Jeżeli poprzedni krok został już wykonany, nie wykreślaj go z historii. Przekaż koordynatorowi, co zrobiono na podstawie starej wersji i które dalsze działania zostają otwarte. To dostosowanie zasad [przekazania AHRQ](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html) [5] do fikcyjnej organizacji zajęć, nie polska procedura przy przekazywaniu opieki.
+
+| Ćwiczenie | Co da się wpisać w rejestrze teraz? |
+| --- | --- |
+| Koordynator zmienił salę, a wpis w systemie ogłoszeń został edytowany. | Nowa wersja jest w systemie, lecz przyjęcie poprawki przez odbiorcę nadal otwarte. |
+| Odbiorca odpowiada „widzę wiadomość”, nie wskazując sali. | Potwierdzono odbiór korekty, nie to, że odbiorca rozróżnia starą i nową salę. |
+| Odbiorca podał poprawioną salę i potwierdził, że przekaże zmianę grupie. | Przyjęto właściwą wersję i uzgodniono przekazanie; grupa jeszcze go nie potwierdziła. |
+| Część fikcyjnej grupy dostała dawną lokalizację przed korektą. | Zachowaj ślad poprzedniego działania i zaznacz potrzebę osobnego potwierdzenia, do kogo dotarła aktualizacja. |
+
+W [karcie korekty przekazania (CSV)](media/1_19_karta_korekty_przekazania.csv) zasłoń odpowiedzi; do każdego wiersza dopisz „stara informacja / bieżąca informacja / dowód przyjęcia / co jeszcze otwarte”. Przykład KP3: przyjęcie nowej wersji nie potwierdza jej dostarczenia grupie. Używaj fikcyjnych nazw miejsc, bez danych pacjentów i bez zastępowania procedur pilnego kontaktu.
+
 ## 4. Materiały źródłowe i dalsza praca
 
 1. World Health Organization. [Continuity and coordination of care: a practice brief to support implementation of the WHO Framework on integrated people-centred health services](https://www.who.int/publications/i/item/9789241514033). Geneva: WHO; 2018 [cyt. 4 gru 2026]. Materiał organizacyjny WHO, EN; służy wyjaśnieniu różnicy między ciągłością a koordynacją opieki, nie poszerza uprawnień w Polsce.

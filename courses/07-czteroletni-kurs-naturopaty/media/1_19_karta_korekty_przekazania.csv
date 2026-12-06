@@ -1,0 +1,5 @@
+id,scena,stan_potwierdzony,stan_otwarty
+KP1,Zmieniono salę w systemie,Nowa wersja zapisana,Brak potwierdzenia odbiorcy
+KP2,Adresat widzi poprawkę,Potwierdzony odbiór,Rozróżnienie starej i nowej sali
+KP3,Adresat powtórzył nową salę,Przyjęto aktualną wersję,Brak dowodu dostarczenia grupie
+KP4,Część grupy otrzymała starą salę,Zachowano ślad poprzedniego działania,Zasięg i przyjęcie korekty
