@@ -6,12 +6,13 @@ import os
 import re
 import shutil
 import unicodedata
-from collections.abc import Iterator
+from collections.abc import Iterable, Iterator
 from dataclasses import dataclass
 from pathlib import Path
 
 import yaml
 from markdown_it import MarkdownIt
+from markdown_it.token import Token
 
 
 MODULE_RE = re.compile(r"^Moduł\s+(\d+)\.\s*(.+?)\s*$", re.IGNORECASE)
@@ -60,6 +61,15 @@ def _source_lines(text: str) -> list[str]:
     return re.split(r"(?<=\n)|(?<=\r)(?!\n)", text)
 
 
+def _book_label_tokens(children: Iterable[Token]) -> Iterator[Token]:
+    """Make image text alternatives available without keeping image URLs."""
+    for child in children:
+        if child.type == "image":
+            yield from _book_label_tokens(child.children or ())
+        else:
+            yield child
+
+
 def _top_level_headings(
     markdown_text: str,
     *,
@@ -87,10 +97,11 @@ def _top_level_headings(
             readable = emphasis | {"text"} | breaks
             if book_labels:
                 readable.add("code_inline")
-            if children and all(child.type in readable for child in children):
+            label_tokens = tuple(_book_label_tokens(children)) if book_labels else children
+            if children and all(child.type in readable for child in label_tokens):
                 title = "".join(
                     "\n" if child.type in breaks else child.content
-                    for child in children if child.type not in emphasis
+                    for child in label_tokens if child.type not in emphasis
                 )
             title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", title)
             yield token.map[0], token.tag, title

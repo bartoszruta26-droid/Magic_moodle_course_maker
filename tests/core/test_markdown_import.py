@@ -661,3 +661,29 @@ def test_book_label_flattens_hard_line_break_without_altering_chapter_source():
     md = "*Ocena*  \r\n`ABPM` i [źródło](https://example.org)\r\n-----\r\nRozdział.\r\n"
     chapters = split_markdown_chapters(md, "Lekcja")
     assert chapters == [("Lekcja", "", False), ("Ocena ABPM i źródło", md, True)]
+
+
+def test_book_label_keeps_image_alt_and_link_text_not_url():
+    source = (
+        "# Wstęp\r\n\r\n"
+        "## ![**Schemat** `A`](img/summary.png) i [tabela](appendix.md)\r\n"
+        "Opis rozdziału.\r\n"
+    )
+    parts = split_markdown_chapters(source, "Książka")
+    assert [title for title, _, _ in parts] == ["Książka", "Schemat A i tabela"]
+    assert "".join(body for _, body, _ in parts) == source
+
+
+def test_book_heading_with_only_decorative_image_stays_in_current_chapter():
+    source = "# Wstęp\n\n## ![](img/divider.png)\n\nTreść.\n"
+    assert split_markdown_chapters(source, "Książka") == [("Książka", source, False)]
+
+
+def test_outline_does_not_promote_example_number_written_as_image_alt(tmp_path):
+    source = tmp_path / "course.md"
+    source.write_text(
+        "## Moduł 1. Moduł\n\n### ![1.2. Przykład](img/example.png)\n"
+        "\n### 1.1. Lekcja\n", encoding="utf-8"
+    )
+    modules = parse_outline(source)
+    assert [topic.number for topic in modules[0].topics] == ["1.1"]
