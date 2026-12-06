@@ -70,5 +70,14 @@ int main() {
             if (mm::scan(prefix + bad + suffix).error != mm::Error::invalid_utf8) return 13;
         }
     }
+    // Long ASCII prefixes ending at vector boundaries must not hide invalid UTF-8.
+    for (std::size_t offset = 0; offset <= 129; ++offset) {
+        const std::string prefix(4096 + offset, 'a');
+        const auto good = mm::scan(prefix + "\xf0\x9f\x98\x80\n");
+        if (good.error != mm::Error::ok || good.newlines != 1) return 14;
+        for (const auto& bad : {std::string("\x80"), std::string("\xf0\x9f"), std::string("\xed\xa0\x80")}) {
+            if (mm::scan(prefix + bad).error != mm::Error::invalid_utf8) return 15;
+        }
+    }
     return 0;
 }

@@ -24,9 +24,30 @@ bool asm_available() noexcept {
 #endif
 }
 
+#ifdef MM_RUNTIME_AVX2
+static bool cpu_has_avx2() noexcept {
+    static const bool available = __builtin_cpu_supports("avx2") != 0;
+    return available;
+}
+
+__attribute__((target("avx2")))
+static std::size_t ascii_prefix_avx2(std::string_view data) noexcept {
+    std::size_t i = 0;
+    for (; data.size() - i >= 32; i += 32) {
+        const auto v = _mm256_loadu_si256(reinterpret_cast<const __m256i*>(data.data() + i));
+        if (_mm256_movemask_epi8(v) != 0) break;
+    }
+    return i;
+}
+#endif
+
 static bool utf8_valid(std::string_view data) noexcept {
     const auto at = [&](std::size_t i) { return static_cast<unsigned char>(data[i]); };
-    for (std::size_t i = 0; i < data.size();) {
+    std::size_t i = 0;
+#ifdef MM_RUNTIME_AVX2
+    if (data.size() >= 32 && cpu_has_avx2()) i = ascii_prefix_avx2(data);
+#endif
+    for (; i < data.size();) {
         // Skip complete ASCII blocks only at a UTF-8 code point boundary.
 #if defined(__SSE2__)
         if (data.size() - i >= 16) {
@@ -80,8 +101,7 @@ static std::size_t count_lf_avx2(std::string_view input) noexcept {
 // The baseline SIMD follows the compiler target; AVX2 requires runtime detection.
 static std::size_t count_lf(std::string_view input) noexcept {
 #ifdef MM_RUNTIME_AVX2
-    static const bool avx2_available = __builtin_cpu_supports("avx2") != 0;
-    if (avx2_available && input.size() >= 32) return count_lf_avx2(input);
+    if (input.size() >= 32 && cpu_has_avx2()) return count_lf_avx2(input);
 #endif
     std::size_t i = 0, count = 0;
 #if defined(__SSE2__)
