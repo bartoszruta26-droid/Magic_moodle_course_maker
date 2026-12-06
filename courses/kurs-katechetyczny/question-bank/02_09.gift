@@ -51,3 +51,15 @@
 ~Udać, że sprawdzono napisy.#Stan odtwarzania i napisów pozostaje niepotwierdzony.
 ~Pominąć odniesienie historyczne.#Jest ono częścią zadania, także w wariancie tekstowym.
 }
+
+::KAT_02_09_10:: Która obserwacja najlepiej odróżnia możliwość wpływu na decyzję od informacji po jej zatwierdzeniu? {
+=Propozycję rozważono przed zatwierdzeniem i przekazano odpowiedź z uzasadnieniem.#To pokazuje drogę uwagi do decyzji, a nie obiecuje jej przyjęcia.
+~Po zatwierdzeniu rozesłano decyzję wszystkim zainteresowanym.#To może być dobra informacja, ale sama w sobie nie jest wpływem na projekt.
+~Policzono wszystkie osoby na spotkaniu.#Frekwencja nie mówi, co stało się z propozycjami.
+}
+
+::KAT_02_09_11:: W ankiecie internetowej nikt z grupy bez dostępu do internetu się nie wypowiedział. Jaki zapis jest właściwy? {
+=Nie znamy zdania tej grupy i potrzebny jest równoważny kanał udziału.#Brak odpowiedzi w niedostępnym kanale nie oznacza stanowiska.
+~Bierność grupy oznacza zgodę na wariant.#Brak wypowiedzi nie stanowi zgody.
+~Liczba innych odpowiedzi jest wystarczającym dowodem zdania tej grupy.#Ankieta nie zastępuje dostępu do udziału.
+}

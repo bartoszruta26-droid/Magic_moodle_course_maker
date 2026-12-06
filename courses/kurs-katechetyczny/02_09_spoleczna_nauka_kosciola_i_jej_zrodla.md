@@ -37,7 +37,7 @@ flowchart TD
 | SN3 | Jednorazowe wsparcie dobrze działa, ale ten sam wolontariusz od miesięcy pokrywa koszt dojazdu. | Nazwij koszt i zaproponuj jawny sposób organizacji. Solidarność nie uzasadnia przerzucenia kosztu na jedną osobę bez rozmowy. |
 | SN4 | Notatka głosi, że numer 26 nakazuje wykupić określony sprzęt. | Podaj osobno zasadę z tekstu i uzasadnienie zakupu jako decyzję organizacji; rozważ też alternatywę i warunki dostępności. |
 
-W [karcie decyzji społecznej (CSV)](assets/02_09_karta_decyzji_spolecznej.csv) dopisz po jednym zdaniu na temat źródła, faktu i uzasadnionego wariantu. Po rozmowie odpowiedz na [dziewięć pytań GIFT](question-bank/02_09.gift). Kryterium wstępnej samokontroli: w każdym przykładzie podaj numer źródła, nie myl decyzji organizacyjnej z cytatem i zaproponuj możliwą do sprawdzenia zmianę.
+W [karcie decyzji społecznej (CSV)](assets/02_09_karta_decyzji_spolecznej.csv) dopisz po jednym zdaniu na temat źródła, faktu i uzasadnionego wariantu. Po rozmowie odpowiedz na [jedenaście pytań GIFT](question-bank/02_09.gift). Kryterium wstępnej samokontroli: w każdym przykładzie podaj numer źródła, nie myl decyzji organizacyjnej z cytatem i zaproponuj możliwą do sprawdzenia zmianę.
 
 ## 5. Godność pracy: co zmienia spojrzenie na osobę?
 
@@ -61,12 +61,28 @@ W [nr 19](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/h
 
 **Zadanie bez dźwięku:** odczytaj numery 6–7. Wynotuj jedną informację historyczną i jedną zasadę, którą tekst uzasadnia niezależnie od przykładu. Następnie zaproponuj sprawiedliwszy podział obowiązków w przypadku GP1. Zapisz go jako decyzję zespołu, nie jako cytat albo dosłowny nakaz homilii. Odsłuch, jeśli jest dostępny, służy wyłącznie porównaniu, jak argument został podany; można wykonać całe zadanie z tekstem.
 
+
+### 5.2. Uczestnictwo: kto może zmienić projekt decyzji?
+
+W [*Fratelli tutti*, nr 169](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html) Franciszek przywołuje oddolne formy solidarności i potrzebę włączenia osób spychanych na margines do współtworzenia wspólnych rozwiązań. W tym numerze punktem odniesienia są ruchy ludowe i osoby, których doświadczenia łatwo pomijać. Poniższe warsztatowe pytania stosują tę zasadę do fikcyjnej parafii; encyklika nie narzuca tej procedury ani sposobu głosowania.
+
+Samo ogłoszenie decyzji jest informowaniem. Konsultacja daje osobom zainteresowanym możliwość zgłoszenia uwag, ale nie obiecuje ich przyjęcia. Dopiero gdy propozycje trafiają do osób odpowiedzialnych przed zatwierdzeniem, uczestnicy mogą wpłynąć na projekt. Ten wpływ można zapisać nawet wtedy, gdy ostatecznie wybrano inny wariant: ważne jest, co rozważono i jak podano uzasadnienie. Brak odpowiedzi nie oznacza zgody; może się okazać, że sposób zaproszenia wykluczał część osób.
+
+| Karta | Fikcyjna sytuacja | Zadanie |
+| --- | --- | --- |
+| US1 | Organizatorzy ogłaszają stałą godzinę spotkania i dopiero potem zbierają uwagi. | Oddziel informowanie od konsultacji, określ co może jeszcze zostać zmienione i kiedy. |
+| US2 | Do ankiety potrzebny jest internet, a część zainteresowanych korzysta wyłącznie z telefonu. | Zaproponuj równoważny kanał i sposób przekazania obu zestawów uwag tej samej osobie. |
+| US3 | Uczestnicy proponują wariant popołudniowy. Rada go nie wybiera, ponieważ sala jest wtedy niedostępna; przed decyzją proponuje drugi dzień. | Zapisz alternatywę i odpowiedź rady. Nie opisuj samego odrzucenia jako dowodu, że głos pominięto. |
+| US4 | Po spotkaniu podano tylko liczbę obecnych. Zapis nie mówi, kto mógł zaproponować inny wariant. | Poproś o ślad decyzji, a nie listę imienną: propozycję, odpowiedź i termin, w którym ją rozważono. |
+
+**Próba odbioru:** wypełnij [kartę wpływu na decyzję (CSV)](assets/02_09_karta_udzialu_w_decyzji.csv) i zaznacz jedną przesłankę, której w każdej sytuacji nie znamy. Wariant końcowy uzasadnij jednym zdaniem. Oddziel zasadę zaczerpniętą z encykliki od własnej propozycji organizacyjnej. Nie zapisuj danych osobowych osób z przykładów ani rzeczywistych uczestników.
+
 ## 6. Materiały i bibliografia
 
-Pięć tekstów jest dostępnych bez wideo i stanowią pełną alternatywę do wykonania tego ćwiczenia. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
+Pięć tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
 
 1. Sobór Watykański II. Gaudium et spes: konstytucja duszpasterska o Kościele w świecie współczesnym. 7 XII 1965; nr 26. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html). Odczyt 6 XII 2026.
 2. Papieska Rada „Iustitia et Pax”. Kompendium nauki społecznej Kościoła. Nr 160–162, 185–188, 192–196. [Stolica Apostolska, wydanie PL](https://press.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_pl.html). Odczyt 6 XII 2026.
-3. Franciszek. Fratelli tutti: encyklika o braterstwie i przyjaźni społecznej. 3 X 2020; nr 115–117. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html). Odczyt 6 XII 2026.
+3. Franciszek. Fratelli tutti: encyklika o braterstwie i przyjaźni społecznej. 3 X 2020; nr 115–117 i 169. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html). Odczyt 6 XII 2026.
 4. Jan Paweł II. Laborem exercens: encyklika o pracy ludzkiej. 14 IX 1981; nr 6 i 19. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html). Odczyt 6 XII 2026.
 5. Jan Paweł II. Homilia podczas Mszy św. dla ludzi pracy. Gdańsk-Zaspa, 12 VI 1987; nr 6–7. [Stolica Apostolska, tekst PL](https://www.vatican.va/content/john-paul-ii/pl/homilies/1987/documents/hf_jp-ii_hom_19870612_mondo-lavoro-danzica.html). [JP2online / Polskie Radio S.A., PR II/1987/1/115H](https://jp2online.pl/obiekt/iii-pielgrzymka-do-polski-homilia-jana-pawla-ii-w-czasie-mszy-sw-odprawionej-dla-ludzi-pracy-gdansk-zaspa-12-czerwca-1987-r-%3BT2JqZWN0OjQ2Ng%3D%3D). Odczyt tekstu i metadanych 6 XII 2026.
