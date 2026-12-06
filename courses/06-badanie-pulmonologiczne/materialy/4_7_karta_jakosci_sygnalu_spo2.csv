@@ -1,0 +1,5 @@
+id,material_fikcyjny,co_potwierdzono,czego_nie_potwierdzono,odpowiedz_uczestnika
+SJ1,Liczba w odcinku słabego sygnału,istnienie zapisu,wiarygodność tej liczby i przyczyna,
+SJ2,Dwa pomiary na granicach próby,początek i koniec,minimum w trakcie,
+SJ3,Wiarygodne minimum i luka,odczyt w ocenialnej części,wartości w luce,
+SJ4,Objaw i brak wiarygodnego sygnału,odnotowana relacja,wartość w chwili objawu,

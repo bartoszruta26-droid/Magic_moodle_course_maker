@@ -27,6 +27,19 @@ flowchart TD
 
 **Odpowiednik tekstowy:** ustal protokół i miarę, nazwij trzy różne momenty pomiaru saturacji, odnotuj ograniczenia zapisu i przyczynę zakończenia. Dopiero wtedy oceń, czy raporty można porównać opisowo.
 
+### 4.7.2.1. Najniższa liczba a najniższy wiarygodny odczyt
+
+Standard prób marszowych ERS/ATS [1] wiąże wiarygodność pomiaru SpO₂ z odpowiednią jakością sygnału tętna. W raporcie rozdziel wartość widoczną w zapisie, opis jakości sygnału oraz to, co pracownia uznała za najniższy wiarygodny odczyt. Nie przyjmuj, że każdy krótki spadek jest błędem urządzenia. Nie zastępuj też niewiarygodnego odcinka wartością z końca próby. FDA [4] przypomina, że na dokładność pulsoksymetrii wpływają m.in. krążenie obwodowe i pigmentacja skóry. Brak ostrzeżenia o jakości nie gwarantuje prawidłowości odczytu, a z samego raportu nie wylicza się indywidualnej korekty.
+
+| Karta | Fikcyjna dokumentacja | Co można przekazać |
+| --- | --- | --- |
+| SJ1 | Najniższa liczba wystąpiła w odcinku z oznaczeniem słabego sygnału; w pozostałej części są ocenialne dane. | Podaj, że najniższa liczba pochodzi z odcinka zakwestionowanego. Nie przypisuj mu przyczyny na podstawie samego kształtu zapisu. |
+| SJ2 | Zapis skrócony pokazuje tylko pomiar początkowy i końcowy, oba z potwierdzoną jakością. | Są dwie ocenialne wartości. Minimum w całej próbie nadal pozostaje nieznane. |
+| SJ3 | Raport techniczny podaje minimum ocenione jako wiarygodne i odnotowuje lukę na początku. | Podaj odczyt wraz z zakresem obserwacji. Nie opisuj odcinka bez danych. |
+| SJ4 | W notatce zapisano objaw, lecz w tej chwili nie ma wiarygodnego odczytu. | Przekaż objaw i osobno brak pomiaru. Nie ignoruj objawu z powodu luki ani nie dopisuj wartości. |
+
+W [karcie jakości sygnału SpO₂ (CSV)](materialy/4_7_karta_jakosci_sygnalu_spo2.csv) dla SJ1 i SJ3 wskaż, w którym odcinku można odczytać wynik i czego nadal nie wiadomo. Nie oceniamy na tej podstawie kwalifikacji do wysiłku, doboru tlenu ani przyczyn objawów.
+
 ## 4.7.3. Cztery fikcyjne raporty
 
 | Karta | Odczyt | Właściwe przekazanie |
@@ -36,7 +49,7 @@ flowchart TD
 | WY3 | W podsumowaniu jest ergometr i wartości mocy, brak opisu wymiany gazowej. | Potwierdzono rodzaj wysiłku i moc. Nie dopisuj pomiaru VO₂ ani nazwy CPET bez pełnej dokumentacji. |
 | WY4 | Raport opisuje zakończenie przed czasem i podaje przyczynę. | Zachowaj rzeczywisty czas, zarejestrowane dane i przyczynę. Nie oznaczaj protokołu jako ukończonego zgodnie z planem. |
 
-**Ćwiczenie:** uzupełnij [kartę odczytu próby wysiłkowej (CSV)](materialy/4_7_karta_odczytu_proby_wysilkowej.csv) i [9 pytań GIFT](question-bank/4_7.gift). Przy WY1 nazwij, która obserwacja jest nieobecna. Przy WY4 oddziel decyzję o zakończeniu od przyczyny opisanej w raporcie. W rzeczywistej pracowni kwalifikacja, przeciwwskazania, monitorowanie i decyzja o przerwaniu należą do właściwie przeszkolonego zespołu zgodnie z lokalną procedurą.
+**Ćwiczenie:** uzupełnij [kartę odczytu próby wysiłkowej (CSV)](materialy/4_7_karta_odczytu_proby_wysilkowej.csv) i [11 pytań GIFT](question-bank/4_7.gift). Przy WY1 nazwij, która obserwacja jest nieobecna. Przy WY4 oddziel decyzję o zakończeniu od przyczyny opisanej w raporcie. W rzeczywistej pracowni kwalifikacja, przeciwwskazania, monitorowanie i decyzja o przerwaniu należą do właściwie przeszkolonego zespołu zgodnie z lokalną procedurą.
 
 ### 4.7.3.1. Dwie próby marszowe: odnotuj warunki przed porównaniem
 
@@ -75,3 +88,4 @@ Odsłuch nie jest potrzebny do zadania. Do dalszej rozbudowy: warunki kontroli j
 1. Holland AE, Spruit MA, Troosters T, et al. An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease. Eur Respir J. 2014;44(6):1428–1446. [doi:10.1183/09031936.00150314](https://doi.org/10.1183/09031936.00150314). EN; standard międzynarodowy odnoszący się tu do dorosłych z przewlekłą chorobą układu oddechowego. Odczyt 6 XII 2026.
 2. Radtke T, Crook S, Kaltsakas G, et al. ERS statement on standardisation of cardiopulmonary exercise testing in chronic lung diseases. Eur Respir Rev. 2019;28(154):180101. [doi:10.1183/16000617.0101-2018](https://doi.org/10.1183/16000617.0101-2018). EN; stanowisko dotyczące narastających prób CPET w określonym kontekście klinicznym. Odczyt 6 XII 2026.
 3. Maidstone and Tunbridge Wells NHS Trust. [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s) [film, YouTube]. 14 IX 2022. Karta publikacji oraz [opis szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/), EN; metadane odczytane 6 XII 2026. Bez kontroli odtwarzania i bez kopiowania nagrania.
+4. U.S. Food and Drug Administration. [Pulse Oximeter Basics](https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics). Informacja dla konsumentów, EN; odczyt 6 XII 2026. Przywołano ograniczenia pomiaru, nie progi ani algorytm decyzji.

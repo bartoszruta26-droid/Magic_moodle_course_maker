@@ -51,3 +51,15 @@
 ~Zastąp powód zakończenia wynikiem liczbowym.#To usunęłoby informację z raportu technicznego.
 ~Zamień wynik szczytowy na rozpoznanie przyczyny objawu.#Takiego wniosku nie uzasadnia sam pomiar.
 }
+
+::PULM_4_7_SJ1::Najniższą liczbę w przebiegu zapisano przy opisanym słabym sygnale. Co przekazać? {
+=Odczyt pochodzi z odcinka o ograniczonej jakości i nie jest potwierdzonym minimum.#Zachowaj zastrzeżenie zamiast dopisywać przyczynę.
+~To na pewno wiarygodna najniższa saturacja.#Sama liczba nie usuwa zastrzeżenia o jakości.
+~Wartość końcowa automatycznie zastępuje minimum.#Pomiar końcowy dotyczy innego momentu.
+}
+
+::PULM_4_7_SJ2::Zapis zawiera ocenialne minimum i lukę w obserwacji na początku. Co mówi raport? {
+=Można opisać minimum w ocenionej części i oddzielnie wymienić lukę.#Granica czasowa należy do wyniku.
+~W luce wartość na pewno była wyższa.#Nie ma odczytu z tego czasu.
+~Luka dowodzi, że ocenialny odczyt jest błędny.#Wynik w udokumentowanej części i luka to różne informacje.
+}
