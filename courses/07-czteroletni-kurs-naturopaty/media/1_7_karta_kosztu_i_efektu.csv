@@ -1,0 +1,5 @@
+id,roznica_kosztu_pln,roznica_qaly,kierunek
+KE1,-1000,0.05,Tańsze i skuteczniejsze w oszacowaniu
+KE2,1000,-0.05,Droższe i mniej skuteczne w oszacowaniu
+KE3,1000,0.05,Większy koszt i efekt
+KE4,-1000,0,Iloraz nieokreślony

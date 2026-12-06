@@ -423,6 +423,21 @@ flowchart LR
 
 Analiza kosztowej efektywności porównuje dodatkowe koszty i dodatkowe wyniki. Hipotetyczny program kosztujący dodatkowo 2000 zł i przynoszący 0,1 QALY daje iloraz 20 000 zł/QALY. Nie przesądza to o finansowaniu: potrzebne są właściwa perspektywa, horyzont czasowy, analiza niepewności i ocena alternatyw.
 
+### 1.7.39.1. Ten sam iloraz, przeciwne wnioski o kosztach i efekcie
+
+**Cel:** zanim odczytasz iloraz, nazwij komparator i obie różnice. W tabeli odejmujemy wynik działania B od wyniku A osobno dla kosztu i efektu, przy tej samej perspektywie i okresie. [CHEERS 2022](https://www.bmj.com/content/376/bmj-2021-067975.full) traktuje perspektywę i horyzont jako odrębne informacje, a w pkt 23 zaleca przedstawienie głównych kosztów i wyników, nie tylko jednej miary zbiorczej. To standard raportowania, nie ocena jakości modelu ani decyzja płatnika.
+
+| Karta | Różnica kosztu A–B | Różnica efektu A–B | Co mówi porównanie punktowe |
+| --- | ---: | ---: | --- |
+| KE1 | −1000 zł | +0,05 QALY | W tym scenariuszu A jest tańsze i daje więcej QALY. |
+| KE2 | +1000 zł | −0,05 QALY | W tym scenariuszu A jest droższe i daje mniej QALY. Iloraz jest taki sam jak w KE1, lecz opis jest przeciwny. |
+| KE3 | +1000 zł | +0,05 QALY | A zwiększa koszt i efekt. 20 000 zł/QALY opisuje wymianę, a nie przesądza o decyzji. |
+| KE4 | −1000 zł | 0,00 QALY | Przy podanej różnicy punktowej iloraz jest nieokreślony. Punktowy wynik równy zero nie dowodzi równoważności. |
+
+**Ćwiczenie:** w [karcie kosztu i efektu (CSV)](media/1_7_karta_kosztu_i_efektu.csv) oblicz iloraz dla KE1–KE3 i wyjaśnij, dlaczego obu wartości ujemnych nie wolno ogłosić oszczędnością. Odwróć kierunek porównania w KE1: zmienią się oba znaki, a iloraz nie wyjaśni już sam, którą opcję opisujesz. Wyjaśnij, jakie dane o niepewności są potrzebne przy KE4. To liczby fikcyjne, bez wskazywania obowiązujących progów, rozpoznania ani wyboru terapii.
+
+**Źródło metodyczne:** Husereau D, Drummond M, Augustovski F, et al. Consolidated Health Economic Evaluation Reporting Standards 2022 (CHEERS 2022) statement: updated reporting guidance for health economic evaluations. BMJ. 2022;376:e067975. [doi:10.1136/bmj-2021-067975](https://www.bmj.com/content/376/bmj-2021-067975.full). Pkt 8, 9, 23–24; odczyt 6 XII 2026.
+
 ## 1.7.40. Warsztat krytycznej lektury
 
 Student wybiera badanie dotyczące masażu, ćwiczeń lub fitoterapii. Określa PICO, projekt, ryzyko błędu, wielkość efektu, przedział ufności i możliwość zastosowania wyników. Osobno analizuje szkody oraz konflikty interesów. Wniosek powinien wskazywać zarówno dane wspierające zastosowanie, jak i ograniczenia.
