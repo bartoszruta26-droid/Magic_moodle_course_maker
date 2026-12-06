@@ -69,3 +69,21 @@
 ~Uznać zmianę obrazową za nieobecną na podstawie IGF-I.#Laboratorium nie zastępuje opisu obrazu.
 ~Potwierdzić nawrót na podstawie samego opisu zmiany.#Opis obrazu nie rozstrzyga nawrotu bez oceny klinicznej i porównania.
 }
+
+::ENDO_8_10_KS_01::Na etykiecie podano godzinę przyjęcia próbki. Nie podano godziny pobrania. Co odnotować? {
+=Czas przyjęcia jest znany, ale czas pobrania nie został potwierdzony.#To dwa różne elementy metryki próbki.
+~Godzina przyjęcia jest godziną pobrania.#Nie wolno zastępować jednego zapisu drugim.
+~Badanie z pewnością wykonano w nieprawidłowym czasie.#Brak danych nie dowodzi niewłaściwego pobrania.
+}
+
+::ENDO_8_10_KS_02::Wartości w dwóch raportach różnią się, a przy jednym zapisano uwagę o jakości próbki. Co przekazać? {
+=Oba wyniki z uwagą i jej źródłem.#Ograniczenie jest częścią raportu, nawet jeśli w streszczeniu podano samą liczbę.
+~Wybrać wynik większy jako pewniejszy.#Wielkość wyniku nie potwierdza jakości.
+~Wybrać wynik mniejszy jako potwierdzenie prawidłowości.#Z dwóch wartości nie wynika taka reguła.
+}
+
+::ENDO_8_10_KS_03::Wydruk podaje godzinę pobrania u osoby o nieregularnej porze snu. Jaki zapis jest właściwy? {
+=Zachować godzinę pobrania i oddzielnie udokumentować brak kontekstu snu.#Godzina na zegarze nie opisuje sama rytmu badanego.
+~Założyć typową godzinę snu.#To wprowadza niepotwierdzoną informację.
+~Traktować brak kontekstu jako potwierdzenie choroby.#Brak danych ogranicza wniosek, a nie przesądza rozpoznania.
+}

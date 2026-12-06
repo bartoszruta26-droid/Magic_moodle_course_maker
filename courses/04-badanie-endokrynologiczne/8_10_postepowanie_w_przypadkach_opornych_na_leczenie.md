@@ -98,6 +98,19 @@ W przekazaniu po leczeniu akromegalii opis „IGF-I bez zmian” skraca kilka r�
 
 **Ćwiczenie:** na [karcie porównania IGF-I (CSV)](materialy/8_10_karta_porownania_igf_i.csv) wpisz dla każdej sceny jedno zdanie, które zachowuje to, co potwierdzone, oraz jedno pytanie o brakujący kontekst. W IG1 podaj metodę i zakres osobno dla każdego wyniku. Nie przeliczaj wyniku do obcego zakresu referencyjnego i nie proponuj zmiany leczenia.
 
+### 3.6. Kortyzol w ślinie: pora pobrania nie jest godziną przyjęcia próbki
+
+Przekazanie „wieczorny kortyzol podwyższony” nie mówi jeszcze, kiedy i w jakich warunkach pobrano materiał. [Konsensus Pituitary Society](https://doi.org/10.1016/S2213-8587(21)00235-7) [7] omawia późnowieczorny kortyzol w ślinie w odniesieniu do rytmu dobowego i zasypiania. W ćwiczeniu sprawdź **rzeczywisty czas pobrania i jego źródło**, typowy rytm snu w danym okresie, metodę i zakres podane w raporcie oraz ewentualne zastrzeżenia laboratorium. Nie zastępuj brakującej informacji godziną przyjęcia próbki ani godziną podpisania wyniku. Nie wyznaczamy godziny pobrania, progu ani badania zastępczego.
+
+| Fikcyjna sytuacja | Co przekazać | Czego sam zapis nie rozstrzyga |
+| --- | --- | --- |
+| KS1. Etykieta pokazuje przyjęcie o 08:15; brak czasu pobrania. | Oznacz godzinę przyjęcia i wprost wskaż niepotwierdzoną porę pobrania. | Nie można ocenić warunków pobrania z czasu przyjęcia. |
+| KS2. Godzina pobrania jest podana, ale opis wskazuje pracę nocną i nieregularny sen. | Przekaż obie informacje i brak ustalonego punktu odniesienia względem snu. | Równa godzina zegarowa nie wykazuje porównywalności rytmu. |
+| KS3. Dwa pełne raporty podają odmienne wyniki, a dokumentacja podaje zastrzeżenie dotyczące jednej próbki. | Zapisz oba wyniki, źródło zastrzeżenia oraz daty. | Nie wybieraj wygodniejszej wartości i nie przypisuj rozbieżności określonej chorobie. |
+| KS4. Notatka mówi „wynik prawidłowy”, bez jednostki, zakresu i metryki próbki. | Nazwij informację streszczeniem i poproś o odczyt raportu źródłowego. | Streszczenie nie dowodzi wykluczenia zaburzenia ani prawidłowej metodyki. |
+
+Uzupełnij [kartę identyfikacji czasu i wyniku (CSV)](materialy/8_10_karta_czasu_kortyzolu_w_slinie.csv). W KS1 rozdziel czas pobrania i przyjęcia. W KS2 zapisz jedno pytanie o warunki pomiaru, bez projektowania nowego pobrania. To ćwiczenie z dokumentacji i przekazania, nie instrukcja kliniczna ani samodzielna interpretacja wyniku.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -110,5 +123,7 @@ W przekazaniu po leczeniu akromegalii opis „IGF-I bez zmian” skraca kilka r�
 5. Giustina A, Biermasz N, Casanueva FF, et al. Consensus on criteria for acromegaly diagnosis and remission. Pituitary. 2024;27:7–22. [doi:10.1007/s11102-023-01360-1](https://doi.org/10.1007/s11102-023-01360-1). Części o oznaczeniach i dalszej obserwacji, EN; odczyt 6 XII 2026.
 
 6. Melmed S, di Filippo L, Fleseriu M, et al. [Consensus on acromegaly therapeutic outcomes: an update](https://www.nature.com/articles/s41574-025-01148-2). Nat Rev Endocrinol. 2025;21(11):718–737. doi:10.1038/s41574-025-01148-2. Zakres: interpretacja obserwacji po leczeniu, EN; odczyt 6 XII 2026.
+
+7. Fleseriu M, Auchus R, Bancos I, et al. Consensus on diagnosis and management of Cushing’s disease: a guideline update. Lancet Diabetes Endocrinol. 2021;9(12):847–875. [doi:10.1016/S2213-8587(21)00235-7](https://doi.org/10.1016/S2213-8587(21)00235-7). Zakres: pora późnowieczornego oznaczenia w ślinie i ograniczenia zespołu interpretującego. EN; odczyt 6 XII 2026.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.
