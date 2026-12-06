@@ -1,0 +1,5 @@
+id,czynnosc,warunki,wsparcie,zrodlo,granica
+WS1,Odnalezienie terminu,Dom,Kalendarz z przypomnieniami,Relacja osoby,Brak potwierdzenia poza domem
+WS2,Odczyt godziny,Stacja szkoleniowa,Ujednolicona instrukcja,Obserwacja instruktora,Nie obserwowano ustalania wizyty
+WS3,Odczyt godziny,Inna tura,Pytanie z wyborem,Obserwacja instruktora,Brak równoważności z poprzednią próbą
+WS4,Ocena podanej godziny,Nieokreślone,Nieudokumentowane,Wpis źródłowy,Brak podstaw dla wniosku o pełnej samodzielności

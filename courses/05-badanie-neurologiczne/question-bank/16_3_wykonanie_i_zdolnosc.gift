@@ -1,0 +1,11 @@
+::NEURO_16_3_WS_01::Pacjentka opisuje korzystanie z domowego kalendarza z przypomnieniami. Co zapisujesz? {
+=Relację o wykonaniu w domu przy określonym wsparciu.#Źródło informacji i pomoc są częścią opisu.
+~Potwierdzoną obserwację samodzielności bez wsparcia.#Nie przeprowadzono takiej obserwacji.
+~Wynik WHODAS dotyczący życia domowego.#Z pojedynczej relacji nie można go obliczyć.
+}
+
+::NEURO_16_3_WS_02::Osoba odczytała godzinę z fikcyjnego planu w ujednoliconych warunkach stacji. Co potwierdzono? {
+=Wykonanie tego zadania w warunkach stacji, nie samodzielne organizowanie wizyt.#Zakres wniosku ogranicza rzeczywiście wykonana czynność.
+~Samodzielną organizację każdej wizyty poza gabinetem.#Nie oceniano rzeczywistego planowania.
+~To, że wsparcie w codziennym otoczeniu jest zawsze zbędne.#Wynik nie obejmuje wszystkich warunków życia.
+}

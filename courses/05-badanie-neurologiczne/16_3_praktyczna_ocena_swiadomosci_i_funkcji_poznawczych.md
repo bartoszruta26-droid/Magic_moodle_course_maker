@@ -304,6 +304,21 @@ Nie utożsamiaj obserwacji w warunkach ułatwionych z wykonaniem w każdym otocz
 
 **Przykładowy klucz:** „W spokojnym pokoju wykonała prostą instrukcję jednokrotnie, w drugim pokoju wymagała przypomnień i przerwała zadanie. Pacjentka zgłasza trudność w rozmowach telefonicznych. Drugie otoczenie zawierało konkurencyjne rozmowy; nie udokumentowano równoważności instrukcji. Nie potwierdzono zmiany względem typowego stanu. Ustalić punkt odniesienia i udokumentować zakres potrzebnego wsparcia”. Nie przypisuj hałasowi całego wyniku ani nie przenoś obserwacji do kategorii rozpoznania.
 
+#### 8.4.1. Wykonanie w danym otoczeniu a zdolność w warunkach ujednoliconych
+
+W ICF **wykonanie** opisuje, co osoba robi w swoim aktualnym otoczeniu, z jego ułatwieniami i barierami. **Zdolność** odnosi się do wykonania zadania w warunkach ujednoliconych, tak by ograniczyć różnice wpływu otoczenia. Zapis „w gabinecie” sam nie potwierdza ujednolicenia warunków, a relacja o domu nie staje się bezpośrednią obserwacją. Rozróżnienie pomaga dobrze opisać kontekst. Żaden z poniższych przypadków nie pozwala obliczyć kwalifikatora ICF ani wyniku WHODAS.
+
+| Karta | Fikcyjna informacja | Wniosek ograniczony do danych |
+| --- | --- | --- |
+| WS1 | Pacjentka mówi, że w domu odnajduje terminy wizyt w kalendarzu z przypomnieniami. | Samoopis wykonania w domu z podanym ułatwieniem. Nie zweryfikowano wykonania bez pomocy ani w innych warunkach. |
+| WS2 | Przy ujednoliconej instrukcji i stanowisku osoba odczytała godzinę z fikcyjnego planu. | Wykonanie konkretnego zadania zaobserwowano w warunkach stacji. Nie badano organizowania rzeczywistej wizyty. |
+| WS3 | Ta sama osoba w innym dniu odczytuje godzinę po podaniu odpowiedzi do wyboru. | Zmieniono zadanie i sposób wsparcia. Nie przypisuj rozbieżności poprawie ani pogorszeniu funkcji. |
+| WS4 | Notatka głosi „samodzielnie ustala terminy”, ale jedyny zapis mówi, że osoba oceniła poprawność podanej godziny. | Wniosek w notatce ma szerszy zakres niż obserwacja. Podaj czynność rzeczywiście odnotowaną. |
+
+Porównaj WS1 i WS2, korzystając z [karty wykonania i zdolności (CSV)](materialy/16_3_icf_wykonanie_i_zdolnosc.csv). W odpowiedzi zbierz cztery dane: czynność, warunki, wsparcie i źródło informacji. Wskaż, o jakiej czynności nadal nie ma danych. Wsparcia nie wycofuje się tylko po to, aby stworzyć różnicę między zapisami. Ćwiczenie dotyczy dokumentacji, nie rozpoznania ani orzekania samodzielności.
+
+Źródło: World Health Organization. International Classification of Functioning, Disability and Health: ICF. Geneva: WHO; 2001. [Wprowadzenie, opis wykonania i zdolności](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=19). Wydanie EN, materiał metodyczny WHO; odczyt 6 XII 2026.
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.
