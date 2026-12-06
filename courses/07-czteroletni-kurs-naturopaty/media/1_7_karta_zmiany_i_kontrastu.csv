@@ -1,0 +1,5 @@
+id,grupy,czas,zmiana_lub_kontrast,interpretacja
+BP1,tylko A,4 tygodnie,zmiana -4,opis zmiany bez wniosku o przewadze
+BP2,A i B,4 tygodnie,zmiany -4 i -3; kontrast -1; 95% PU od -3 do +1,przedział obejmuje zero i nie dowodzi równoważności
+BP3,A i B,2 i 4 tygodnie,brak kontrastu w tym samym terminie,odszukaj wynik z terminu przewidzianego w planie
+BP4,A i B,wspólny termin,skorygowana różnica -2; 95% PU od -3 do -1,oceniaj osobno znaczenie dla uczestnika

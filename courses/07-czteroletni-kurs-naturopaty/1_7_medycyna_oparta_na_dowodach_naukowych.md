@@ -294,6 +294,25 @@ Osoby często zgłaszają się po pomoc w okresie największego nasilenia objaw�
 Samoistna poprawa, nawroty i sezonowość mogą wpływać na wynik obserwacji. W samoograniczających się infekcjach poprawa po zastosowaniu preparatu nie jest wystarczającym dowodem jego działania. Należy odróżniać czas do ustąpienia objawów od ryzyka powikłań oraz rejestrować leczenie równoległe.
 
 
+### 1.7.32.1. Poprawa po programie a różnica względem porównania
+
+**Cel:** rozdzielić zmianę zaobserwowaną w jednej grupie od efektu porównawczego w tym samym czasie. Nawet przy pełnych danych i mierzeniu tą samą skalą odpowiedzi nie są zamienne. Bland i Altman pokazali w symulacji, że osobne testowanie zmiany od początku w grupach z randomizacją może prowadzić do wniosku o różnicy między nimi, mimo że takiej różnicy nie wykazano. Do oceny użyj bezpośredniego kontrastu między grupami, zgodnego z planem analizy, z przedziałem ufności [1].
+
+| Karta | Fikcyjny odczyt raportu | Wniosek do zapisania |
+| --- | --- | --- |
+| BP1 | Tylko jedna grupa: średni wynik po czterech tygodniach spadł o 4 punkty. | To zmiana w obserwowanej grupie. Brak danych, które oddzielają efekt programu od zmian niezależnych od niego. |
+| BP2 | Grupa A: −4, grupa B: −3 punkty w cztery tygodnie. Różnica zmian A minus B: −1; 95% PU od −3 do +1. | Obie grupy się poprawiły, jeśli mniejszy wynik oznacza mniej objawów. Samo −4 nie jest przewagą A. Przedział dla porównania obejmuje zero i nie dowodzi równoważności. |
+| BP3 | Porównanie zaplanowano na 4. tydzień. Skrót porównuje spadek w A po 2 tygodniach ze spadkiem w B po 4 tygodniach. | Nie zastępuj zaplanowanego porównania danymi z dwóch różnych terminów. Odszukaj wyniki dla wspólnego terminu i sposób ich analizy. |
+| BP4 | Wynik końcowy obu grup porównano po uwzględnieniu wartości wyjściowej, zgodnie z protokołem. Skorygowana różnica A minus B wynosi −2 punkty; 95% PU od −3 do −1. | To oszacowanie porównawcze w skali wyniku, nie dwie osobne zmiany. O znaczeniu dla uczestnika nie rozstrzyga samo wykluczenie zera. |
+
+W karcie BP2 prostą różnicę zmian podano w raporcie. To ćwiczenie nie zaleca zastępowania nią zaplanowanej analizy skorygowanej (jak w BP4) ani obliczania przedziału ufności z samych średnich. Przed sformułowaniem wniosku wskaż w publikacji grupy, skalę, wspólny termin, oszacowanie porównawcze oraz informację o niepewności. Jeżeli jest tylko wynik przed i po, użyj sformułowania „zaobserwowano zmianę” zamiast „wykazano przewagę programu”.
+
+[Karta CSV: zmiana przed–po i kontrast porównawczy](media/1_7_karta_zmiany_i_kontrastu.csv).
+
+**Źródło metodologiczne**
+
+1. Bland JM, Altman DG. Comparisons against baseline within randomised groups are often used and can be highly misleading. Trials. 2011;12:264. [doi:10.1186/1745-6215-12-264](https://link.springer.com/article/10.1186/1745-6215-12-264). Badanie symulacyjne dotyczące sposobu analizy, nie skuteczności konkretnej metody.
+
 ## 1.7.33. Minimalna istotna różnica kliniczna
 
 Minimalna istotna różnica zależy od narzędzia, populacji i kontekstu. Średnia różnica między grupami nie jest tym samym co odsetek osób osiągających istotną poprawę. W hipotetycznym badaniu różnica 1 punktu na skali 0–100 może być statystycznie istotna, lecz mieć niewielkie znaczenie praktyczne. Interpretacja powinna obejmować przedział ufności oraz szkody.
