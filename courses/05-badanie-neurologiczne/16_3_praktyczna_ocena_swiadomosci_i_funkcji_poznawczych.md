@@ -385,6 +385,19 @@ W wytycznych NICE dla urazów głowy [12, pkt 1.3.3 i 1.3.5] stan sprzed urazu m
 
 Wypełnij [kartę punktu odniesienia GCS (CSV)](materialy/16_3_karta_gcs_punkt_odniesienia.csv), a potem odpowiedz na [dwa pytania GIFT](question-bank/16_3_gcs_punkt_odniesienia.gift). Jeśli z notatki nie da się ustalić stanu sprzed zdarzenia, zapisz to wprost. Brak takiej karty nie uzasadnia opóźniania zgłoszenia nowej niepokojącej obserwacji właściwą ścieżką. To warsztat zapisu, nie zadanie samodzielnej kwalifikacji lub wykonywania procedur.
 
+#### 8.5.2. Godzina obserwacji i godzina udostępnienia wpisu
+
+**Cel:** odtworzyć kolejność udokumentowanych obserwacji, a nie kolejność, w jakiej formularze pojawiły się na ekranie. Zanotuj godzinę lub przedział, do którego odnosi się wynik, oraz osobno czas udostępnienia dokumentu, jeżeli jest znany i ma znaczenie. Gdy wiadomo tylko, kiedy wpis stał się widoczny, nie podstawiaj tej godziny za godzinę badania. HL7 FHIR R4 [13] rozdziela czas, do którego odnosi się obserwacja, od chwili udostępnienia jej konkretnej wersji; to przykład modelu danych, nie wymóg, aby miejscowy system stosował te same pola.
+
+| Karta | Fikcyjna notatka | Co da się przekazać |
+| --- | --- | --- |
+| CH1 | Wpis udostępniony 11:10 opisuje obserwację z 10:30. Inny wpis udostępniony 10:58 dotyczy obserwacji z 10:50. | Później udostępniono wcześniejszą obserwację. Trend odczytuj według czasów ocen, pod warunkiem porównywalności pozostałych danych. |
+| CH2 | Notatka widoczna o 11:15 ma opis „po obchodzie”, bez godziny badania. | Podaj określenie autora oraz brak dokładnej godziny; nie wpisuj 11:15 jako czasu oceny. |
+| CH3 | Formularz z 11:25 zawiera kontrolę z 11:00 oraz osobną relację bliskiej osoby o zachowaniu około 09:00. | Przekaż obie informacje z odrębnymi czasami i źródłami; relacji nie nazywaj bezpośrednią obserwacją zespołu. |
+| CH4 | Wersję wpisu z obserwacji o 11:20 udostępniono ponownie o 12:05 po poprawieniu literówki, bez nowej oceny. | Nowsza wersja wpisu nie jest drugim pomiarem. Nie twórz dodatkowego punktu trendu. |
+
+**Ćwiczenie:** na [karcie czasu obserwacji (CSV)](materialy/16_3_karta_czasu_obserwacji.csv) uzupełnij dla CH1 kolejność obserwacji, dla CH2 wniosek z zaznaczoną niepewnością, a dla CH4 przyczynę braku nowego punktu na osi czasu. W razie informacji o nowym pogorszeniu nie odkładaj zgłoszenia po to, by uzupełnić brakujące metadane. Ćwiczenie dotyczy czytania fikcyjnych wpisów, nie obsługi rzeczywistej dokumentacji.
+
 ## 9. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |
@@ -414,5 +427,7 @@ Wypełnij [kartę punktu odniesienia GCS (CSV)](materialy/16_3_karta_gcs_punkt_o
 11. World Health Organization. [International Classification of Functioning, Disability and Health (ICF)](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health). Ramy opisu funkcjonowania i środowiska; w warsztacie nie określa się kwalifikatorów na podstawie pojedynczej obserwacji. Dostęp: 3 grudnia 2026.
 
 12. National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. [Zalecenia 1.3.3 i 1.3.5](https://www.nice.org.uk/guidance/ng232/chapter/recommendations#glasgow-coma-scale). Dostęp: 6 grudnia 2026. Wytyczne brytyjskie dotyczące urazów głowy.
+
+13. Health Level Seven International. FHIR Release 4, v4.0.1. [Observation: definicje elementów effective[x] i issued](https://hl7.org/fhir/R4/observation-definitions.html). Standard wymiany danych; nie zalecenie kliniczne. Dostęp: 6 grudnia 2026.
 
 **Do rozbudowy 16.3:** przegląd merytoryczny, dalsza kontrola nagrań oraz test Moodle przed uznaniem lekcji za ukończoną.

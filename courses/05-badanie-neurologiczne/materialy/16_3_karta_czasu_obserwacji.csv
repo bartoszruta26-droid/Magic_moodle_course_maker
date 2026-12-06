@@ -1,0 +1,5 @@
+id,czas_obserwacji,czas_udostepnienia,co_sprawdzic
+CH1,10:30 i 10:50,11:10 i 10:58,Kolejność ocen a kolejność udostępnienia
+CH2,Po obchodzie bez dokładnej godziny,11:15,Nie podstawiaj czasu publikacji
+CH3,11:00 oraz około 09:00 z relacji,11:25,Rozdziel źródła i czasy
+CH4,11:20,12:05 dla poprawionej wersji,Nowa wersja to nie nowa obserwacja
