@@ -1,0 +1,5 @@
+id,wskazowka,cel_elementu,bezpieczne_uzupelnienie
+NE1,Kształt i położenie,Otworzenie materiału,Nazwa Otwórz materiał stacji
+NE2,Sygnał dźwiękowy,Informacja o dostępności materiału,Równoległy komunikat Materiał gotowy
+NE3,Położenie zmienne po zmianie szerokości,Zapis obserwacji,Nazwa karty Zapis obserwacji
+NE4,Nazwa objawu w instrukcji,Pole odpowiedzi,Nazwa pola bez rozwiązania

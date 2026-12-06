@@ -363,6 +363,19 @@ Przygotowując nagranie do mikrostacji, zapisz osobno: co uczestnik musi usłysz
 
 [Karta dostępu do nagrania (CSV)](materialy/16_13_karta_dostepnosci_nagrania.csv) dotyczy opracowania i przeglądu stacji, nie interpretacji klinicznej. W ćwiczeniu jedna osoba porównuje dostępne wskazówki, druga sprawdza, czy opisy nie ujawniają klucza. Jeśli samo odczytanie ruchu, dźwięku albo wykonanie czynności stanowi przedmiot oceny, nie zakładaj, że opis jest wymienny z nagraniem. Najpierw ustal cel stacji i poproś o niezależną ocenę wariantu. Nie przypisuj braku kompetencji na podstawie niedostępnego bodźca. W tym ćwiczeniu nie testowano odtwarzacza, napisów ani wariantu w Moodle.
 
+### 16.13.11.6. Nazwij element interfejsu nie podpowiadając odpowiedzi
+
+Instrukcja stacji powinna pozwalać znaleźć **element obsługi**, nawet gdy uczestnik nie widzi jego położenia albo nie słyszy sygnału. [W3C, WCAG 2.2, pkt 1.3.3](https://www.w3.org/WAI/WCAG22/Understanding/sensory-characteristics.html) wyjaśnia, że wskazówki widoczne na stronie nie powinny opierać się wyłącznie na cechach zmysłowych. Przyciski można nadal wyróżniać kształtem lub kolorem, jeżeli instrukcja zawiera też ich jednoznaczne nazwy. Nie zastępuj jednak opisu elementu interfejsu interpretacją objawu, którą ma wykazać uczestnik.
+
+| Karta | Instrukcja fikcyjnej stacji | Co poprawić lub pozostawić |
+| --- | --- | --- |
+| NE1 | „Otwórz okrągły przycisk po prawej”. | Podaj rzeczywistą nazwę „Otwórz materiał stacji”; kształt i położenie mogą zostać informacją dodatkową. |
+| NE2 | „Po dźwięku przejdź dalej”. Dźwięk sygnalizuje wyłącznie załadowanie materiału. | Zapewnij równoległy dostęp do statusu „Materiał gotowy”; nie zmieniaj zadania klinicznego. |
+| NE3 | „Wybierz kartę «Zapis obserwacji» pod tabelą”. Na wąskim ekranie karta zmienia położenie. | Zachowaj nazwę karty, a zmienne położenie usuń z obowiązkowego opisu. |
+| NE4 | Osoba przygotowująca tekst proponuje podać nazwę objawu zamiast opisać, gdzie zapisać interpretację. | Nazwij pole „Interpretacja”, nie dodawaj rozwiązania. Jeżeli rozpoznanie obrazu stanowi cel, alternatywną wersję trzeba osobno ocenić. |
+
+W [karcie nazw elementów (CSV)](materialy/16_13_karta_nazw_elementow_stacji.csv) oddziel nazwę sterowania, wskazówkę dodatkową i część ocenianą. Sprawdź najpierw, czy etykieta w instrukcji jest zgodna z etykietą elementu w przygotowanej wersji; sam zapis przykładu nie potwierdza działania klawiaturą ani z czytnikiem. Kryterium dotyczy obsługi treści internetowej i nie jest normą przeprowadzenia badania neurologicznego.
+
 ## 16.13.12. Materiały audiowizualne i źródła internetowe
 
 Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpowiedź metadanych potwierdziły tytuły i kanał, nie odtwarzanie ani napisy. Filmy są przykładami komunikacji z USA; nie stanowią protokołów leczenia ani źródeł zakresu zawodowego w Polsce. Dostępność i prawo do dalszego wykorzystania sprawdzamy przed powieleniem; tu tylko linkujemy. Polski opis zadania wraz z tekstem wydawcy lub alternatywą kursu pozwala zrealizować ćwiczenie bez odtwarzania.
@@ -397,5 +410,7 @@ Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpow
 14. World Wide Web Consortium, Web Accessibility Initiative. [Understanding Success Criterion 1.2.2: Captions (Prerecorded)](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html). WCAG 2.2, objaśnienie informacyjne, EN; odczyt 6 XII 2026.
 
 15. World Wide Web Consortium, Web Accessibility Initiative. [Understanding Success Criterion 1.2.3: Audio Description or Media Alternative (Prerecorded)](https://www.w3.org/WAI/WCAG22/Understanding/audio-description-or-media-alternative-prerecorded.html). WCAG 2.2, objaśnienie informacyjne, EN; odczyt 6 XII 2026.
+
+16. World Wide Web Consortium, Web Accessibility Initiative. [Understanding Success Criterion 1.3.3: Sensory Characteristics](https://www.w3.org/WAI/WCAG22/Understanding/sensory-characteristics.html). WCAG 2.2, objaśnienie informacyjne, EN; odczyt 6 XII 2026.
 
 **Stan materiału:** wersja robocza do niezależnego przeglądu i próby Moodle. Do sprawdzenia pozostają m.in. porównywalność kart w praktyce, zakres osoby oceniającej, napisy i odtwarzanie filmów, rzeczywiste odseparowanie klucza od stacji uczestnika i użyteczność arkusza testowego. Wszystkie dane w przykładach są syntetyczne. Sprawdzenie techniczne plików nie jest walidacją progu, poświadczeniem kompetencji ani zatwierdzeniem do formalnego egzaminu.
