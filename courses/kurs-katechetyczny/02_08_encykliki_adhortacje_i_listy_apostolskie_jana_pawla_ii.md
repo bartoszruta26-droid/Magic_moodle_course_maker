@@ -162,6 +162,14 @@ W ćwiczeniu zastosuj dwie odrębne oceny. Najpierw nazwij wynik pracy i kryteri
 
 Uzupełnij [kartę podmiotu pracy (CSV)](assets/02_08_karta_podmiotu_pracy.csv). Dla wybranej sceny zapisz dwa oddzielne zdania: **„Co można ocenić w wykonanym zadaniu?”** i **„Czego ocena zadania nie mówi o osobie?”**. Następnie wskaż, które zdanie parafrazuje źródło, a które jest propozycją organizacyjną grupy. To przejście do późniejszego rozdziału o nauce społecznej, nie zastąpienie jego źródeł.
 
+#### 2.8.1. Sosnowiec 1999: człowiek nie jest narzędziem produkcji
+
+W [homilii w Sosnowcu, 14 VI 1999](https://www.vatican.va/content/john-paul-ii/pl/homilies/1999/documents/hf_jp-ii_hom_19990614_sosnowiec.html), nr 2²⁴, Jan Paweł II odnosi podmiotowy wymiar pracy do konkretnego kontekstu przemian gospodarczych. Pokazuje, co ginie z pola widzenia, gdy ceni się wyłącznie efekt materialny: między innymi czas na odpoczynek oraz troskę o rodzinę. W *Laborem exercens*, nr 6¹⁰, rozróżnienie wymiaru przedmiotowego i podmiotowego pozwala uporządkować ten przykład. Homilia nie stanowi kodeksu prawa pracy ani gotowego planu zarządzania zespołem.
+
+**Próba dla dwóch czytelników.** Pierwsza osoba wskazuje w homilii jeden przykład podporządkowania człowieka wynikowi pracy. Druga nazywa, jakiego dobra nie chroniłaby wyłącznie miara ilościowa. Wspólnie zapisują dwa zdania: co mówi tekst i jak można zastosować tę zasadę w fikcyjnym zespole, któremu dokładano dyżury bez rozmowy o ich rozkładzie. Rozwiązanie nie wymaga ujawniania prywatnych doświadczeń ani przytaczania przepisów.
+
+**Archiwalny materiał uzupełniający:** [zbiór fragmentów z Łowicza i Sosnowca, 14 VI 1999](https://jp2online.pl/obiekt/vii-pielgrzymka-jana-pawla-ii-do-polski-fragmenty-holilii-i-nabozenstw-w-lowiczu-i-sosnowcu-%2814-czerwca-1999-r-%29-%5Bifl%5D%3BT2JqZWN0OjE2NTc%3D), Polskie Radio S.A. / JP2online, PR II/1999/1/213. Katalog podaje PL, MP3 i 1:38:03 dla całego obiektu. Nie potwierdzono czasu początku wypowiedzi z Sosnowca, odtwarzania, napisów ani prawa do dalszego użycia. Metadane sprawdzono 6 XII 2026. **Wariant równoważny:** oficjalny tekst polski, nr 2, podany wyżej. Nie uznajemy go za zweryfikowaną transkrypcję czasową archiwalnego nagrania.
+
 ### 2.9. Towarzyszenie: działanie Samarytanina i głos osoby wspieranej
 
 **Pytanie lektury.** W jaki sposób dwa dokumenty Jana Pawła II pozwalają opisać pomoc bez przejmowania głosu osoby, która jej potrzebuje? Odpowiedz na podstawie konkretnych ustępów, zanim zaproponujesz sposób pracy w parafii.
@@ -376,6 +384,8 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 
 **Łagiewniki 2002: homilia o miłosierdziu.** [Obiekt JP2online](https://jp2online.pl/obiekt/viii-pielgrzymka-jana-pawla-ii-do-polski-2002-homilia-wygloszona-przez-jana-pawla-ii-w-czasie-mszy-swietej-i-konsekracji-sanktuarium-milosierdzia-bozego-w-lagiewnikach-krakow-17-08-2002%3BT2JqZWN0OjM1NDE%3D) z archiwum Polskiego Radia, PL, MP3, 30:18 dla całego obiektu, wyłącznie jako odsyłacz. [Tekst PL](https://www.vatican.va/content/john-paul-ii/pl/homilies/2002/documents/hf_jp-ii_hom_20020817_shrine-divine-mercy.html), nr 5–6, daje równoważny sposób wykonania §2.5.1. Nie licz alternatywy tekstowej jako drugiego nagrania.
 
+**Sosnowiec 1999: praca i godność człowieka.** [Obiekt JP2online](https://jp2online.pl/obiekt/vii-pielgrzymka-jana-pawla-ii-do-polski-fragmenty-holilii-i-nabozenstw-w-lowiczu-i-sosnowcu-%2814-czerwca-1999-r-%29-%5Bifl%5D%3BT2JqZWN0OjE2NTc%3D) z archiwum Polskiego Radia, PL, MP3, 1:38:03 dla całej kompilacji Łowicz–Sosnowiec. [Oficjalny tekst polski](https://www.vatican.va/content/john-paul-ii/pl/homilies/1999/documents/hf_jp-ii_hom_19990614_sosnowiec.html), nr 2, pozwala wykonać zadanie §2.8.1 bez odsłuchu.
+
 1. Jan Paweł II. [Redemptor Hominis](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html). Encyklika. 4 III 1979; nr 14. Stolica Apostolska, wydanie PL.
 2. Jan Paweł II. [Catechesi Tradendae](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html). Adhortacja apostolska. 16 X 1979; nr 5–6, 23, 67–68. Stolica Apostolska, wydanie PL.
 3. Jan Paweł II. [Dies Domini](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/1998/documents/hf_jp-ii_apl_05071998_dies-domini.html). List apostolski. 31 V 1998; nr 31. Stolica Apostolska, wydanie PL.
@@ -402,3 +412,4 @@ Skorzystaj z [karty odczytu (CSV)](assets/02_08_karta_odczytu_dokumentu.csv) lub
 21. Kongregacja ds. Kultu Bożego i Dyscypliny Sakramentów. [Dekret w sprawie obchodu św. Marii Magdaleny](https://www.vatican.va/roman_curia/congregations/ccdds/documents/sanctae-m-magdalenae-decretum_en.pdf#page=1). Prot. 257/16. 3 VI 2016. Tekst EN, odczyt 5 XII 2026.
 22. Jan Paweł II. [Rosarium Virginis Mariae](https://www.vatican.va/content/john-paul-ii/pl/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html). List apostolski. 16 X 2002; nr 29–31. Stolica Apostolska, wydanie PL, odczyt 5 XII 2026.
 23. Jan Paweł II. [Homilia podczas konsekracji Sanktuarium Bożego Miłosierdzia](https://www.vatican.va/content/john-paul-ii/pl/homilies/2002/documents/hf_jp-ii_hom_20020817_shrine-divine-mercy.html). Kraków-Łagiewniki, 17 VIII 2002; nr 5–6. Stolica Apostolska, wydanie PL, odczyt 6 XII 2026.
+24. Jan Paweł II. [Homilia podczas liturgii słowa w Sosnowcu](https://www.vatican.va/content/john-paul-ii/pl/homilies/1999/documents/hf_jp-ii_hom_19990614_sosnowiec.html). 14 VI 1999; nr 2. Stolica Apostolska, wydanie PL, odczyt 6 XII 2026.
