@@ -33,3 +33,15 @@
 ~Poprosić grupę o przyniesienie prawdziwych wypisów z zakrytą pierwszą stroną.#Inne strony mogą zawierać dane; materiał nie jest konieczny do ćwiczenia.
 ~Zachować prawdziwą treść zdarzenia i zmienić tylko nazwę miejscowości.#Zmiana pojedynczego pola nie gwarantuje fikcyjności ani anonimowości.
 }
+
+::NAT_1_18_TK_01::Osoba prosi wyłącznie o pomoc w umówieniu rozmowy. Czy ta prośba potwierdza przekazanie wyników placówce? {
+=Nie. Pomoc organizacyjna to inny zakres niż wysyłka dokumentacji.#Należy zweryfikować odrębny cel, odbiorcę i zasady, jeśli dokumenty faktycznie potrzebne.
+~Tak. Każda prośba o termin obejmuje pełną dokumentację.#To zakres niewskazany w prośbie.
+~Nie trzeba tego ustalać, jeżeli wiadomość jest krótka.#Krótka treść może nadal ujawniać dane zdrowotne.
+}
+
+::NAT_1_18_TK_02::Podano publiczny numer przychodni, bez kontaktowania się z nią. Co odnotujesz? {
+=Podano publiczny numer; nie potwierdzono rejestracji ani odbioru dokumentów.#Zapis nie może wykraczać poza dokonany krok.
+~Placówka przejęła opiekę.#Nie potwierdzono nawet kontaktu.
+~Dokumentacja została odebrana.#Nie przekazano dokumentacji.
+}

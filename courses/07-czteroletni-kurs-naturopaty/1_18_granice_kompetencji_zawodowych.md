@@ -60,6 +60,21 @@ Polska wersja RODO [4] rozróżnia pseudonimizację, w której przypisanie danyc
 
 Skorzystaj z [karty fikcyjnej scenki (CSV)](media/1_18_karta_fikcyjnej_scenki.csv) albo zapisz: cel dydaktyczny, niepotrzebny element i bezpieczny odpowiednik. W parach sprawdźcie, czy po zmianach wciąż da się ocenić tę samą umiejętność. Ćwiczenie nie jest oceną zgodności z RODO konkretnej organizacji ani wskazaniem podstawy do udostępnienia rzeczywistych danych.
 
+### 3.2. Pomoc w znalezieniu kontaktu nie oznacza przekazania dokumentacji
+
+W niepilnej sytuacji można podać publiczne dane kontaktowe placówki lub pomóc osobie ustalić następny krok. Nie wpisuj do notatki „przekazano dokumentację”, jeśli tylko wskazano adres. Nie wywódź też z prośby „pomóż mi umówić rozmowę” automatycznej zgody na wysłanie wyników, wywiadu lub zrzutów. Jeżeli instytucja rzeczywiście potrzebuje danych, osoba odpowiedzialna sprawdza cel, odbiorcę, podstawę i dopuszczony kanał. W kursie ćwiczymy te pytania na fikcyjnych danych, bez ustalania podstawy prawnej konkretnej sprawy.
+
+| Karta | Fikcyjna prośba lub zdarzenie | Jak ograniczyć działanie i zapis |
+| --- | --- | --- |
+| TK1 | Uczestnik prosi o numer telefonu do przychodni. | Podaj publiczny kontakt. Nie proś o wyniki ani nie wpisuj „przyjęto zgłoszenie”. |
+| TK2 | Prośba brzmi „pomóż mi umówić rozmowę”; ktoś proponuje dołączyć pełne wyniki. | Oddziel pomoc organizacyjną od przekazania danych. Nie wysyłaj dokumentów na podstawie tak ogólnej prośby. |
+| TK3 | Udzielono informacji o terminach, ale placówka nie potwierdziła rejestracji. | Zapisz tylko udzieloną informację. Nie obiecuj terminu i nie nazywaj jej konsultacją. |
+| TK4 | Fikcyjny odbiorca prosi o przesłanie całego wywiadu przez prywatny komunikator. | Nie przesyłaj materiału. Skieruj sprawę do osoby odpowiedzialnej za weryfikację odbiorcy i kanału. |
+
+W [karcie zakresu kontaktu (CSV)](media/1_18_karta_zakresu_kontaktu.csv) rozdziel: prośbę, faktycznie wykonane działanie, zakres danych i potwierdzony odbiór. Dla TK1 i TK2 zapisz najprostszy następny krok, który nie wymaga ujawnienia danych zdrowotnych. Przykłady nie dotyczą nagłych zdarzeń: przy bezpośrednim zagrożeniu stosuje się odrębną ścieżkę pomocy z §3, bez oczekiwania na wypełnienie karty. Sprawdź się w [banku GIFT](question-bank/1_18.gift).
+
+[RODO, art. 5 ust. 1 lit. c i art. 9](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=pl) ustanawia zasadę minimalizacji i odrębne warunki przetwarzania danych o zdrowiu. Odczyt 6 XII 2026, oficjalny tekst UE w języku polskim. Ten fragment ćwiczy granice komunikacji, nie rozstrzyga osobistego uprawnienia ani obowiązku wysyłki.
+
 ## 4. Materiały audiowizualne i źródła internetowe
 
 1. Ministerstwo Zdrowia. [Wyjaśnienia Ministerstwa Zdrowia w sprawie zmian w Polskiej Klasyfikacji Działalności (PKD)](https://www.gov.pl/web/zdrowie/wyjasnienia-ministerstwa-zdrowia-w-sprawie-zmian-w-polskiej-klasyfikacji-dzialalnosci-pkd2) [Internet]. 30 sty 2025 [cyt. 4 gru 2026]. Oficjalna informacja, PL. Porównaj opis klasyfikacji i uprawnienia; komunikat nie rozstrzyga sytuacji indywidualnej.

@@ -1,0 +1,5 @@
+id,prosba,dane,potwierdzony_krok
+TK1,Publiczny numer placówki,Bez dokumentów,Podano numer
+TK2,Pomoc w kontakcie,Nie ustalono przesłania danych,Nie wysłano wyników
+TK3,Pytanie o terminy,Bez wyników,Podano informację bez potwierdzenia rejestracji
+TK4,Pełny wywiad w prywatnym komunikatorze,Brak potwierdzenia odbiorcy i kanału,Sprawa do weryfikacji bez wysyłki
