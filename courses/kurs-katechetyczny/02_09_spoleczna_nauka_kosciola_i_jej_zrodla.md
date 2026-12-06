@@ -196,9 +196,22 @@ W [*Laborem exercens*, nr 6](https://www.vatican.va/content/john-paul-ii/pl/ency
 
 W [karcie osoby i wyniku (CSV)](assets/02_09_karta_osoby_i_wyniku.csv) zapisz wskaźnik i jedną informację, której on nie obejmuje. Dla OW2 opisz zmianę z punktu widzenia obu grup. Dla OW4 napisz jedno zdanie, które rozdziela obserwację od oceny osoby. Zasada pochodzi z encykliki; przypadki i propozycje zapisu są autorską pracą dydaktyczną, nie normami wynagradzania ani kodeksem pracy.
 
+### 5.11. Doraźna pomoc i miejsce na własną decyzję
+
+W [*Dilexi te*, nr 3 i 87](https://www.vatican.va/content/leo-xiv/pl/apost_exhortations/documents/20251004-dilexi-te.html), Leon XIV przedstawia troskę Kościoła o osoby ubogie i działanie razem z nimi. Nr 87 łączy pierwszeństwo troski z uznaniem ich aktywnej roli i krytyką pomocy, która zatrzymuje się na decydowaniu za innych. Nie przeciwstawiamy szybkiej pomocy słuchaniu: czyjeś pilne potrzeby nie powinny czekać na udział w zebraniu. Osobno pytamy, które dalsze decyzje można oddać lub otworzyć na zmianę z udziałem tych, których dotyczą.
+
+| Karta | Fikcyjna sytuacja | Dwie czynności do rozdzielenia |
+| --- | --- | --- |
+| UP1 | Osoba potrzebuje posiłku dzisiaj, a zespół planuje przebudowę punktu wydawania. | Pomóż w bieżącej potrzebie. Zaproś do rozmowy o organizacji później, bez uzależniania pomocy od udziału. |
+| UP2 | Dwie rodziny proszą o odmienną formę odbioru z powodu rozkładu pracy. | Ustal, które warianty są wykonalne. Nie przypisuj wszystkim jednego wyboru ani nie pytaj o zbędne szczegóły. |
+| UP3 | Prowadzący chce sam opowiedzieć historię uczestniczki, by uzasadnić zmianę programu. | Oddziel opis bariery od użycia czyjejś historii. Zapytaj, czy i w jakiej postaci chce zabrać głos; uszanuj odmowę. |
+| UP4 | Na przegląd programu przyszedł jeden z dziesięciu zaproszonych uczestników. | Uwzględnij jego uwagi jako jego własne. Brak reszty nie dowodzi zgody; sprawdź inny dostępny sposób zgłoszenia uwag. |
+
+Na [karcie pomocy i sprawczości (CSV)](assets/02_09_karta_pomocy_i_sprawczosci.csv) zapisz: **doraźna odpowiedź**, **decyzja, którą można współtworzyć**, **granica dobrowolności**. Dla UP1 przygotuj jedno zaproszenie bez presji. Dla UP4 napisz jedno zdanie, które nie myli obecności jednej osoby z reprezentacją całej grupy. Treść adhortacji stanowi punkt wyjścia; scenariusze są fikcyjnymi zastosowaniami dydaktycznymi, nie regułami kwalifikacji do pomocy.
+
 ## 6. Materiały i bibliografia
 
-Dziewięć tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
+Dziesięć tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
 
 1. Sobór Watykański II. Gaudium et spes: konstytucja duszpasterska o Kościele w świecie współczesnym. 7 XII 1965; nr 26 i 43. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html). Odczyt 6 XII 2026.
 2. Papieska Rada „Iustitia et Pax”. Kompendium nauki społecznej Kościoła. Nr 160–162, 185–188, 192–196. [Stolica Apostolska, wydanie PL](https://press.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_pl.html). Odczyt 6 XII 2026.
@@ -209,3 +222,5 @@ Dziewięć tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do
 7. Franciszek. Laudato si’: encyklika poświęcona trosce o wspólny dom. 24 V 2015; nr 139 i 156–159. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html). Odczyt 6 XII 2026.
 8. Leon XIV. Magnifica humanitas: encyklika o trosce o sobę ludzką w dobie sztucznej inteligencji. 15 V 2026; nr 65–67. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/leo-xiv/pl/encyclicals/documents/20260515-magnifica-humanitas.html). Odczyt 6 XII 2026.
 9. Franciszek. Evangelii Gaudium: adhortacja apostolska o głoszeniu Ewangelii w dzisiejszym świecie. 24 XI 2013; nr 231–233. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html). Odczyt 6 XII 2026.
+
+10. Leon XIV. Dilexi te: adhortacja apostolska o miłości do ubogich. 4 X 2025; nr 3 i 87. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/leo-xiv/pl/apost_exhortations/documents/20251004-dilexi-te.html). Odczyt 6 XII 2026.
