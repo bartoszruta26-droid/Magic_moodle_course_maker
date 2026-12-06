@@ -495,6 +495,21 @@ W przykładach używamy fikcyjnej skali obciążenia: mniej punktów oznacza mni
 Wywiady pogłębione mogą wyjaśnić bariery uczestnictwa, znaczenie objawów i przyczyny rezygnacji z programu. Analiza tematyczna wymaga jawnego opisu kodowania, doboru uczestników i refleksyjności badacza. Cytat ilustruje doświadczenie, ale nie jest miarą częstości ani dowodem przyczynowym. Wyniki jakościowe pomagają projektować interwencje i dobierać istotne klinicznie punkty końcowe.
 
 
+### 1.7.43.1. Cytat ilustruje temat, ale nie opisuje wszystkich doświadczeń
+
+W raporcie z wywiadów rozróżnij **wypowiedź uczestnika**, **temat zbudowany przez badaczy** i **wniosek o zakresie tematu**. COREQ, lista raportowania wywiadów i grup fokusowych, pozwala sprawdzić, czy cytaty wspierają wnioski, czy wyniki są z nimi spójne i czy opisano zróżnicowane przypadki lub mniej dominujące wątki. Przeciwna wypowiedź nie daje automatycznie nowego tematu, ale może wskazać warunek pominięty w dotychczasowej interpretacji. Zestawienie kilku cytatów nie mówi, jak często doświadczenie występuje w całej populacji ani co je spowodowało.
+
+| Karta | Materiał fikcyjny | Co można zapisać |
+| --- | --- | --- |
+| JQ1 | Jedna osoba opisuje godziny odbioru jako wygodne. | Cytat ilustruje jej doświadczenie; nie potwierdza, że godziny są wygodne dla całej grupy. |
+| JQ2 | Część rozmówców chwali stałą porę spotkania; osoba pracująca zmianowo nie może wtedy przychodzić. | Opisz odrębne doświadczenie i możliwy kontekst. Nie usuwaj go tylko dlatego, że różni się od pozostałych. |
+| JQ3 | Autor pisze, że za barierę uznał dojazd, lecz cytaty dotyczą wyłącznie godzin. | Dokumentuj niespójność między cytatami i wnioskiem. Sprawdź, czy gdzie indziej w raporcie pokazano podstawę interpretacji. |
+| JQ4 | Raport daje trzy cytaty wspierające jeden temat, ale nie opisuje odmiennych przypadków. | Napisz „nie opisano”, nie „nie wystąpiły”. Nie przeliczaj cytatów na odsetek uczestników. |
+
+**Ćwiczenie:** uzupełnij [kartę różnych doświadczeń (CSV)](media/1_7_karta_roznych_doswiadczen.csv). Dla JQ2 zaproponuj dwuzdaniowy wniosek uwzględniający oba doświadczenia. Dla JQ4 wskaż, czego nie można ustalić na podstawie samego raportu. Przykłady są autorskie; nie są prawdziwymi historiami ani zaleceniami terapeutycznymi.
+
+**Źródło metodyczne:** Tong A, Sainsbury P, Craig J. [Consolidated criteria for reporting qualitative research (COREQ): a 32-item checklist for interviews and focus groups](https://pubmed.ncbi.nlm.nih.gov/17872937/). Int J Qual Health Care. 2007;19(6):349–357. doi:10.1093/intqhc/mzm042. Tabela 2, pozycje 29–32; opracowanie metodyki raportowania, nie skala oceny skuteczności. Odczyt 6 XII 2026.
+
 ## 1.7.44. Ocena wiarygodności informacji społecznościowych
 
 Popularność filmu nie stanowi dowodu klinicznego. Należy ustalić autora, jego kompetencje, datę, źródło twierdzenia, finansowanie oraz zgodność cytatu z publikacją. Materiał reklamowy może pomijać niepowodzenia, szkody i alternatywy. Weryfikacja obejmuje dotarcie do badania pierwotnego, a nie tylko porównanie kilku filmów powtarzających tę samą informację.
