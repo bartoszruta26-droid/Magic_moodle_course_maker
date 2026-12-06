@@ -82,3 +82,29 @@ def test_reject_float_schema_and_duplicate_work():
     work = {"id": "MM-0.2.1-1", "tasks": []}
     with pytest.raises(ValueError, match="repeated work ID"):
         load_graph({"schema_version": 2, "versions": [{"version": "0.2.1", "works": [work, work]}]})
+
+
+def test_deep_dependency_chain_and_cycle():
+    tasks = []
+    for i in range(2500):
+        deps = [f"MM-0.2.1-1.{i - 1}"] if i else []
+        tasks.append({"id": f"MM-0.2.1-1.{i}", "depends_on": deps,
+                      "priority": "P0", "initial_state": "BLOCKED" if deps else "READY"})
+    data = {"schema_version": 2, "versions": [{"version": "0.2.1",
+            "works": [{"id": "MM-0.2.1-1", "tasks": tasks}]}]}
+    assert len(load_graph(data)[0]) == 2500
+    assert select_ready(data, {}, versions=["0.2.1"])["ready"] == ["MM-0.2.1-1.0"]
+    tasks[0]["depends_on"] = [tasks[-1]["id"]]
+    tasks[0]["initial_state"] = "BLOCKED"
+    with pytest.raises(ValueError, match="Cyclic"):
+        load_graph(data)
+
+
+def test_rank_prefers_more_direct_unlocks():
+    data = {"schema_version": 2, "versions": [{"version": "0.2.1",
+            "works": [{"id": "MM-0.2.1-1", "tasks": [
+                {"id": "MM-0.2.1-1.1", "depends_on": [], "priority": "P0", "initial_state": "READY"},
+                {"id": "MM-0.2.1-1.2", "depends_on": [], "priority": "P0", "initial_state": "READY"},
+                {"id": "MM-0.2.1-1.3", "depends_on": ["MM-0.2.1-1.2"], "priority": "P0", "initial_state": "BLOCKED"}
+            ]}]}]}
+    assert select_ready(data, {}, versions=["0.2.1"])["ready"] == ["MM-0.2.1-1.2", "MM-0.2.1-1.1"]

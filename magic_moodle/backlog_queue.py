@@ -40,14 +40,23 @@ def load_graph(backlog: dict) -> tuple[dict, list[str]]:
     for key, task in tasks.items():
         if any(dep not in tasks or dep == key for dep in task["depends_on"]):
             raise ValueError(f"Unknown or self prerequisite: {key}")
-    remaining = set(tasks)
-    ordered = set()
-    while remaining:
-        ready = {key for key in remaining if set(tasks[key]["depends_on"]) <= ordered}
-        if not ready:
-            raise ValueError("Cyclic task dependencies.")
-        ordered.update(ready)
-        remaining -= ready
+    # Kahn traversal: visit each dependency edge once, including deep chains.
+    indegree = {key: len(task["depends_on"]) for key, task in tasks.items()}
+    successors = {key: [] for key in tasks}
+    for key, task in tasks.items():
+        for dep in task["depends_on"]:
+            successors[dep].append(key)
+    ready = [key for key, degree in indegree.items() if degree == 0]
+    visited = 0
+    while ready:
+        key = ready.pop()
+        visited += 1
+        for successor in successors[key]:
+            indegree[successor] -= 1
+            if indegree[successor] == 0:
+                ready.append(successor)
+    if visited != len(tasks):
+        raise ValueError("Cyclic task dependencies.")
     return tasks, versions
 
 
@@ -99,9 +108,14 @@ def select_ready(backlog: dict, observations: dict, *, versions: list[str], limi
             blocked[key] = reasons
         else:
             candidates.append(key)
+    unlock_counts = {}
+    for other in scoped - done:
+        for dep in tasks[other]["depends_on"]:
+            unlock_counts[dep] = unlock_counts.get(dep, 0) + 1
+    version_rank = {version: i for i, version in enumerate(order)}
     def rank(key):
-        unlocks = sum(key in tasks[other]["depends_on"] and other not in done for other in scoped)
-        return (tasks[key]["priority"], order.index(tasks[key]["version"]), -unlocks, key)
+        return (tasks[key]["priority"], version_rank[tasks[key]["version"]],
+                -unlock_counts.get(key, 0), key)
     candidates.sort(key=rank)
     return {"ready": candidates[:limit] if not active else [],
             "ready_count": len(candidates), "blocked": blocked, "active": active,
