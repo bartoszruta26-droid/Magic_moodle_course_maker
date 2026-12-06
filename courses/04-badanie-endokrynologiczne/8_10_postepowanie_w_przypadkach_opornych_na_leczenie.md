@@ -164,6 +164,19 @@ W opisie zdarzenia oddziel **czas objawu lub alarmu**, **czas odczytu czujnika C
 
 W [karcie czasu CGM i glukometru (CSV)](materialy/8_10_karta_czasu_cgm_i_glukometru.csv) rozdziel czas pomiaru od czasu zdarzenia. Do planu dalszej oceny przekaż informację o brakach i rozbieżnościach. Ćwiczenie nie ustala progów, przyczyn ani sposobu postępowania w rzeczywistym epizodzie; nie służy do zmiany dawek leków lub interpretowania alarmów bez zespołu prowadzącego.
 
+### 3.11. Kortyzol w próbie stymulacyjnej: etykieta próbki jest częścią wyniku
+
+Rozróżnij **wynik podstawowy**, **wynik z określonego punktu próby** i **opis wartości szczytowej**. Jeżeli dokument źródłowy podaje tylko wartość z jednego punktu, nie przypisuj jej automatycznie etykiety „szczytowa”. Zachowaj dokładną nazwę analitu, jednostkę, moment względem zdarzenia w protokole i metodę oznaczenia, jeśli ją zapisano. Wytyczne Endocrine Society [12] oraz porównanie metod oznaczania [13] pokazują, że interpretacja zależy m.in. od metody. W ćwiczeniu nie wykonuje się próby, nie przenosi progów z publikacji do fikcyjnego raportu i nie stawia rozpoznania.
+
+| Karta | Fikcyjna sytuacja | Co można przekazać |
+| --- | --- | --- |
+| ST1 | W wykazie odczytów opisano próbkę podstawową i próbkę po stymulacji z podanym momentem. | Zachowaj obie etykiety; nie przedstawiaj ich jako dwóch zamiennych zwykłych oznaczeń. |
+| ST2 | Wydruk pokazuje jeden wynik i godzinę wydania. Nie podaje etapu próby. | Można potwierdzić wartość z wydruku, ale nie czas pobrania względem stymulacji ani to, że była to wartość szczytowa. |
+| ST3 | W podsumowaniu jest pojedynczy wynik „szczytowy”, lecz dokument źródłowy nazywa go tylko wartością z określonego punktu. | Wskaż rozbieżność nazwy. Nie obliczaj domniemanego szczytu z niepełnej serii. |
+| ST4 | Raporty z dwóch pracowni mają tę samą jednostkę, lecz różne metody oznaczenia. | Podaj metodę przy każdym wyniku. Nie stosuj jednego schematu oceny na podstawie wspólnej jednostki. |
+
+Uzupełnij [kartę kortyzolu w próbie stymulacyjnej (CSV)](materialy/8_10_karta_kortyzolu_w_probie_stymulacyjnej.csv), zapisując osobno treść raportu i brakującą przesłankę. Jeśli etap lub metoda nie są udokumentowane, nazwij brak i przekaż go zespołowi prowadzącemu zamiast rekonstruować protokół.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -186,5 +199,9 @@ W [karcie czasu CGM i glukometru (CSV)](materialy/8_10_karta_czasu_cgm_i_glukome
 10. Lenders JWM, Duh QY, Eisenhofer G, et al. Pheochromocytoma and Paraganglioma: an Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2014;99(6):1915–1942. [Wydanie EN, zalecenia 1.1 i 1.3](https://academic.oup.com/jcem/article/99/6/1915/2537399). Odczyt 6 XII 2026. Przywołano jedynie rozróżnienie materiału i kontekstu przedziału, nie algorytm diagnostyczny.
 
 11. American Diabetes Association Professional Practice Committee. 7. Diabetes Technology: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1). [doi:10.2337/dc26-s007](https://doi.org/10.2337/dc26-s007). Zalecenie 7.10 i omówienie ograniczeń pomiaru; wydanie EN, kontekst amerykański. Odczyt 6 XII 2026.
+
+12. Bornstein SR, Allolio B, Arlt W, et al. Diagnosis and Treatment of Primary Adrenal Insufficiency: an Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2016;101(2):364–389. [doi:10.1210/jc.2015-1710](https://doi.org/10.1210/jc.2015-1710). Wybrane aspekty dokumentacji i metod oznaczenia, wydanie EN; odczyt 6 XII 2026.
+
+13. Javorsky BR, Raff H, Carroll TB, et al. New Cutoffs for the Biochemical Diagnosis of Adrenal Insufficiency after ACTH Stimulation using Specific Cortisol Assays. J Endocr Soc. 2021;5(4):bvab022. [doi:10.1210/jendso/bvab022](https://doi.org/10.1210/jendso/bvab022). Badanie porównawcze metod, EN; odczyt 6 XII 2026. Przywołano zależność między metodą i interpretacją, nie progi kliniczne.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.

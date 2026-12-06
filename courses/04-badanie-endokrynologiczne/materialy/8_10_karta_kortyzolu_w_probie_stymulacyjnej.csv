@@ -1,0 +1,5 @@
+id,material_fikcyjny,co_potwierdzono,ograniczenie,zdanie_przekazania
+ST1,Dwie próbki z określonym etapem,wynik podstawowy i późniejszy,nie łącz etapów,
+ST2,Godzina wydania na wydruku,wynik bez etapu,brak tożsamości etapu i czasu pobrania,
+ST3,Rozbieżność streszczenia z dokumentem,wynik z określonego punktu,szczyt nie jest potwierdzony,
+ST4,Różne metody i jedna jednostka,metoda przy każdej liczbie,niewykazana porównywalność,
