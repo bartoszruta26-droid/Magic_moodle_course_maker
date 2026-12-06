@@ -57,5 +57,18 @@ int main() {
         const auto result = mm::scan(input);
         if (result.error != mm::Error::ok || result.newlines != n) return 11;
     }
+    // UTF-8 lead and continuation bytes spanning ASCII fast-path boundaries.
+    for (std::size_t offset = 0; offset < 64; ++offset) {
+        const std::string prefix(offset, 'a');
+        const std::string suffix(64, 'b');
+        for (const auto& codepoint : boundaries) {
+            const auto value = prefix + codepoint + suffix;
+            if (mm::scan(value).error != mm::Error::ok) return 12;
+        }
+        for (const auto& bad : {std::string("\x80"), std::string("\xc0\x80"),
+                                std::string("\xe2\x82"), std::string("\xf4\x90\x80\x80")}) {
+            if (mm::scan(prefix + bad + suffix).error != mm::Error::invalid_utf8) return 13;
+        }
+    }
     return 0;
 }

@@ -27,6 +27,18 @@ bool asm_available() noexcept {
 static bool utf8_valid(std::string_view data) noexcept {
     const auto at = [&](std::size_t i) { return static_cast<unsigned char>(data[i]); };
     for (std::size_t i = 0; i < data.size();) {
+        // Skip complete ASCII blocks only at a UTF-8 code point boundary.
+#if defined(__SSE2__)
+        if (data.size() - i >= 16) {
+            const auto v = _mm_loadu_si128(reinterpret_cast<const __m128i*>(data.data() + i));
+            if (_mm_movemask_epi8(v) == 0) { i += 16; continue; }
+        }
+#elif defined(__aarch64__) && defined(__ARM_NEON)
+        if (data.size() - i >= 16) {
+            const auto v = vld1q_u8(reinterpret_cast<const uint8_t*>(data.data() + i));
+            if (vmaxvq_u8(v) < 0x80) { i += 16; continue; }
+        }
+#endif
         auto first = at(i++);
         if (first < 0x80) continue;
         unsigned rest = 0;
