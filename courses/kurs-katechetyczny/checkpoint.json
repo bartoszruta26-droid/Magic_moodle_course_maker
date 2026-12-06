@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-06T19:32:35.320Z",
+  "lastUpdatedUtc": "2026-12-06T19:32:52.552Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
   "verifiedContentHead": "6d73a181018331f893b5fa290b9339230dea6c79",
@@ -204,14 +204,28 @@
     }
   ],
   "commits": [
+    "02d587a70c7467187cfb107dab77d65d832a2445",
+    "637b60469818ca34cb647445a0b5346aa7e23d8c",
+    "a31e87af4e5790118a1ddf066501bc7a3143ac24",
+    "998d31a153959ce09cbf0ded9a76e4484957b1f3",
+    "1fa73d779ac843e83f5cea5eee008c9e4c1d31f8",
+    "6a88e7b8177bc1e9c54791c50012ec932e6f83c5",
+    "7fa8b7ec3ec032930f20129fedd4443f33241e9b",
+    "2f8f007b84c2af3d88f9fc849d507042ea41c0a5",
+    "1b231ec6bede04828a1a0173819bfb654920f672",
+    "1e46cae8ad6e6b75367724e4c838ce0fdd3150ad",
+    "c5fabe6747714807c69a25a263f30ae4d40f5620",
+    "f02434716263b88465340d210844d9b027d5b63b",
+    "fd6fb8a8b6fdc15ac6ada500ec54f77162742070",
+    "9160ce944d227759547ad56cfdc3ea4ad0551d85",
+    "4f8f27338f5b86ef4dfda3479691193c2de6cc27",
     "6d73a181018331f893b5fa290b9339230dea6c79"
   ],
   "references": [
     "course.md",
     "audit/rejestr_multimediow.md",
     "audit/01_08_01_10_audyt.md",
-    "audit/02_05_proba_moodle.md",
-    "Dignitatis humanae 2/10"
+    "audit/02_05_proba_moodle.md"
   ],
   "blobs": {
     "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "a7a1f24f647cc9266298092d1a283ca449b8b1ac",
