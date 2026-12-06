@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-06T07:27:11.740Z",
+  "lastUpdatedUtc": "2026-12-06T08:35:17.420Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "998d31a153959ce09cbf0ded9a76e4484957b1f3",
+  "verifiedContentHead": "1fa73d779ac843e83f5cea5eee008c9e4c1d31f8",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6.3",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "9b5e55ce8c83fe6368375db92e18d21651af7c73",
+    "baseline": "c516d9a5d3a54e1258348665a7505bc7d64a9118",
     "baselineCi": "not rerun",
-    "mediaMetadataVerifiedNew": 0,
+    "mediaMetadataVerifiedNew": 1,
     "lessonMedia": {
       "2.2": 10,
       "2.3": 10,
@@ -22,7 +22,7 @@
       "2.6": 2,
       "2.7": 2,
       "2.8": 10,
-      "2.9": 0
+      "2.9": 1
     },
     "mediaPlayback": {
       "1038667317": "public Vimeo; first ~5.5 seconds progressed, English auto-caption track and timestamped transcript present; no full audio or syncing review; Spanish caption variant not counted",
@@ -41,11 +41,14 @@
       "PR II/1979/1/001H": "JP2online audio metadata PL MP3 36:59; separate PL text, part 3a; no playback, synchronisation, captions or reuse confirmed",
       "PR II/1997/1/207H": "PL MP3 59:34; date discrepancy in catalogue noted; official Polish text no. 5, playback/captions/reuse not verified",
       "PR II/1979/1/005H": "JP2online PL MP3 37:11, place field discrepancy; PL text N/2/1/544; no playback, synchronisation, captions or reuse confirmed",
-      "PR II/1979/1/048H": "JP2online PL MP3 42:42; separate PL text N/2/1/547, differing heading date noted. Playback, captions and reuse not verified."
+      "PR II/1979/1/048H": "JP2online PL MP3 42:42; separate PL text N/2/1/547, differing heading date noted. Playback, captions and reuse not verified.",
+      "PR II/1987/1/115H": "PL MP3 49:33 whole item, metadata only, official Polish text sections 6–7; playback/captions/reuse not verified."
     },
-    "giftValidatedNew": 3,
-    "giftValidatedBankTotal": 7,
-    "htmlValidatedLessons": [],
+    "giftValidatedNew": 2,
+    "giftValidatedBankTotal": 9,
+    "htmlValidatedLessons": [
+      "2.9"
+    ],
     "moodleImport": "not run",
     "quality": {
       "2.3": {
@@ -123,23 +126,23 @@
         "audio": 9
       },
       "2.9": {
-        "chars": 8551,
+        "chars": 10852,
         "tables": 3,
         "mermaid": 1,
         "mermaidRendered": false,
         "svg": 0,
-        "gift": 7,
-        "references": 4,
+        "gift": 9,
+        "references": 5,
         "cases": 7,
         "videos": 0,
-        "audio": 0,
+        "audio": 1,
         "state": "partial; no independently reviewed draft or Moodle import"
       }
     },
     "contentCi": "not run for this revision",
-    "giftValidatedBankScope": "2.9 only; 21 explanations checked in XML",
-    "startedAtUtc": "2026-12-06T07:26:06.676Z",
-    "deadlineAtUtc": "2026-12-06T08:01:06.676Z",
+    "giftValidatedBankScope": "2.9 only; 27 explanations checked in XML",
+    "startedAtUtc": "2026-12-06T08:33:16.722Z",
+    "deadlineAtUtc": "2026-12-06T09:08:16.722Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1
   },
@@ -147,7 +150,7 @@
     {
       "id": "KAT-02-09-DRAFT",
       "state": "READY",
-      "work": "Rozwiń zastosowania uczestnictwa i dodaj sprawdzone medium po polsku z alternatywą; 2.9 ma ćwiczenie o pracy i 7 GIFT. Nie scalać poniżej standardu."
+      "work": "Rozwiń zastosowania uczestnictwa z odrębnymi przykładami; 2.9 ma jedno audio z niezależnym tekstem PL i 9 GIFT. Nie scalać poniżej standardu."
     },
     {
       "id": "KAT-02-08-DRAFT",
@@ -204,7 +207,8 @@
     "02d587a70c7467187cfb107dab77d65d832a2445",
     "637b60469818ca34cb647445a0b5346aa7e23d8c",
     "a31e87af4e5790118a1ddf066501bc7a3143ac24",
-    "998d31a153959ce09cbf0ded9a76e4484957b1f3"
+    "998d31a153959ce09cbf0ded9a76e4484957b1f3",
+    "1fa73d779ac843e83f5cea5eee008c9e4c1d31f8"
   ],
   "references": [
     "course.md",
@@ -214,14 +218,14 @@
   ],
   "blobs": {
     "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "a7a1f24f647cc9266298092d1a283ca449b8b1ac",
-    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "5d4a34d16920c748f33b4b53c6eb8db9ba607a4f",
-    "courses/kurs-katechetyczny/course.md": "35d9345c02b0ef81da2b48bb5ba258fc80753cb9",
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "d5291e4ad1f0dc7d5142f415ef3c7e7e01d1a5ce",
+    "courses/kurs-katechetyczny/course.md": "76a949329b6889ee67685f09e9c458c75c7bdbfa",
     "courses/kurs-katechetyczny/assets/02_08_karta_bloni_1979.csv": "fb12907f063ce7706b31bdb30f0f5f6802174db5",
-    "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "bc0f151cabc5c569e9a348805fcadc027f9a697d",
+    "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "42297e802ef81260d6a7f27299a43a5f8d01d71a",
     "courses/kurs-katechetyczny/assets/02_09_karta_decyzji_spolecznej.csv": "ab8cad7edc8c1da64f80032c3ed4e0c0fd8a82e4",
-    "courses/kurs-katechetyczny/question-bank/02_09.gift": "5c54999c81991260f1b8a2c3efa4f7ff04d63d79",
+    "courses/kurs-katechetyczny/question-bank/02_09.gift": "2e9f688f0b86eee32ac23ce507645b4ebd69737b",
     "courses/kurs-katechetyczny/assets/02_09_karta_godnosci_pracy.csv": "64a648aa0ba5ce0ec1b1e0e25f85d9a0a7b584fe"
   },
-  "operationKey": "6b11bfd89f108191997f2f618031f9e6|2026-12-06T07:30Z",
+  "operationKey": "6b11bfd89f108191997f2f618031f9e6|2026-12-06T08:30Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
