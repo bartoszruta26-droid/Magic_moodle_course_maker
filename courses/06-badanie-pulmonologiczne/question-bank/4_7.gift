@@ -33,3 +33,9 @@
 ~Druga próba na pewno odbyła się bez pomocy.#Brak zapisu nie jest obserwacją.
 ~Na pewno użyto tej samej pomocy co wcześniej.#Nie wolno uzupełniać braku domysłem.
 }
+
+::PULM_4_7_MW_01::Czy film objaśniający test pozwala uzupełnić brak najniższej saturacji w odczytywanym raporcie? {
+=Nie. O najniższej wartości informuje zapis danej próby, nie materiał informacyjny.#Trzeba zachować osobno stan wiedzy z raportu i cel filmu.
+~Tak, jeśli film przygotował szpital.#Autorytet wydawcy nie uzupełnia danych o konkretnej próbie.
+~Tak, wystarczy niższa z wartości przed i po próbie.#Te dwie wartości nie opisują całego przebiegu.
+}
