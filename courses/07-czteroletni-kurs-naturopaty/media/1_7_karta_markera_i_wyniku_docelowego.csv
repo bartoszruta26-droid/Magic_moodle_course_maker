@@ -1,0 +1,5 @@
+id,material,dane,wynik_docelowy,oczekiwany_wniosek
+MZ1,fikcyjny,Związek prognostyczny bez interwencji,Obserwowane funkcjonowanie,Związek prognostyczny nie waliduje efektu
+MZ2,fikcyjny,Zmierzono marker,Brak pomiaru funkcjonowania,Opisać marker bez przypisywania efektu funkcjonalnego
+MZ3,fikcyjny,Model z innej populacji i interwencji,Przewidywanie sprawności,Nie przedstawiać przewidywania jako pomiaru ani gwarancji
+MZ4,fikcyjny,Marker i działania niepożądane raportowane osobno,Pomiar funkcjonowania jest nieprecyzyjny,Oddzielić wyniki i pozostawić niepewność

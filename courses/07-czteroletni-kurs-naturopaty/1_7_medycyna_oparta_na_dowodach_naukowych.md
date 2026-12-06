@@ -156,6 +156,23 @@ Badania prognostyczne wymagają określenia momentu rozpoczęcia obserwacji, wyn
 Zmiana biomarkera może być użyteczna, lecz nie zawsze przewiduje zmianę śmiertelności, funkcjonowania lub jakości życia. W badaniach urządzeń należy odróżniać pomiar parametrów fizycznych od korzyści klinicznej. Przykładowo zmiana przewodnictwa skóry po relaksacji nie dowodzi leczenia choroby narządowej. Student identyfikuje wynik zastępczy, mechanizm hipotetyczny oraz brakujące dane kliniczne.
 
 
+### 1.7.18.1. Marker może przewidywać rokowanie, ale nie efekt interwencji
+
+**Cel:** rozdziel trzy pytania: czy marker wiąże się z rokowaniem u osób, czy interwencja zmieniła marker i czy zmiana wywołana interwencją przewiduje jej wpływ na wynik ważny dla pacjenta. Odpowiedź na pierwsze lub drugie pytanie nie rozstrzyga trzeciego.
+
+W raporcie nazwij marker i wynik docelowy oddzielnie. Przy wyniku docelowym ustal, czy go rzeczywiście mierzono, w jakim czasie i z jaką precyzją. Jeżeli autorzy wyliczyli przewidywany wpływ na podstawie markera, zachowaj etykietę „przewidywanie” i opisz niepewność. Nie zamieniaj go na wynik obserwowany. Przy dowodach walidacji porównaj populację, rodzaj interwencji i mierzony wynik z warunkami badania. Nawet przy uzasadnionym markerze możliwe są szkody, których ten wskaźnik nie obejmuje.
+
+| Karta | Fikcyjna informacja w raporcie | Wniosek do zapisania |
+| --- | --- | --- |
+| MZ1 | W kohorcie gorszy wynik markera towarzyszył gorszemu funkcjonowaniu. Nie badano wpływu interwencji. | Wykazano związek prognostyczny w tej kohorcie, nie walidację markera jako zastępnika efektu interwencji. |
+| MZ2 | W badaniu A i B marker różni się między grupami. Nie mierzono funkcjonowania. | Opisz różnicę markera. Różnicy funkcjonowania nie zmierzono; nie zapisuj ani poprawy, ani jej braku. |
+| MZ3 | Autorzy przewidują lepszą sprawność na podstawie danych z innej populacji i innego rodzaju interwencji. Nie sprawdzili przenoszalności. | To przewidywanie z ograniczoną przenoszalnością, nie pomiar sprawności w tym badaniu. |
+| MZ4 | Raport oddzielnie podaje marker, obserwowane funkcjonowanie i działania niepożądane. Oszacowanie funkcjonowania jest nieprecyzyjne. | Podaj wszystkie trzy wyniki oddzielnie. Korzystna zmiana markera nie zawęża przedziału dla funkcjonowania i nie rozstrzyga bilansu korzyści i szkód. |
+
+**Ćwiczenie:** [karta markera i wyniku docelowego (CSV)](media/1_7_karta_markera_i_wyniku_docelowego.csv). Przepisz dla MZ2 i MZ3 po jednym zdaniu do streszczenia, zaczynając od „Zmierzono…” albo „Oszacowano pośrednio…”. Przy MZ4 zapisz, czym różni się „pomiar nieprecyzyjny” od „wyniku nie mierzono”. Karty są fikcyjne i nie oceniają żadnej metody.
+
+**Źródło metodyczne:** Manyara AM, Davies P, Stewart D, Weir CJ, Young AE, Blazeby J, et al. Reporting of surrogate endpoints in randomised controlled trial reports (CONSORT-Surrogate): extension checklist with explanation and elaboration. BMJ. 2024;386:e078524. [doi:10.1136/bmj-2023-078524](https://doi.org/10.1136/bmj-2023-078524). Punkty 6a.2 i 22.2 dotyczą uzasadnienia walidacji i interpretacji; to zalecenia raportowania, nie ocena konkretnej terapii. Odczyt 6 XII 2026.
+
 ## 1.7.19. Analiza zgodna z przydziałem i analiza według protokołu
 
 Analiza intention-to-treat zachowuje uczestników w grupach, do których zostali przydzieleni, i pomaga zachować korzyści randomizacji. Nie rozwiązuje automatycznie problemu brakujących danych. Analiza per-protocol może odpowiadać na inne pytanie, lecz selekcja osób przestrzegających protokołu może wprowadzić błąd. Interpretacja wymaga zrozumienia badanego efektu, przyczyn odstępstw oraz metod postępowania z brakami.
