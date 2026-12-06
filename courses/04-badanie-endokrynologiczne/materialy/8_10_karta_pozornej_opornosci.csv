@@ -1,0 +1,5 @@
+id,obserwacja,brak_do_sprawdzenia,granica_wniosku
+PO1,Wysoki odczyt w gabinecie,Porównywalny zapis poza gabinetem,Nie wykluczono efektu białego fartucha
+PO2,Lista leków i przerwa w dostępie,Faktyczna dostępność i realizacja planu,Brak potwierdzenia nie jest winą osoby
+PO3,Dwie wersje planu,Data i źródło uzgodnionego planu,Kopia nie dowodzi zmiany leczenia
+PO4,Cel nieosiągnięty,Przyczyna do oceny przez zespół,Nie ustalono przyczyny hormonalnej
