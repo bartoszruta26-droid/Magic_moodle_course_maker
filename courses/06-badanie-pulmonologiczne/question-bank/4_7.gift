@@ -75,3 +75,15 @@
 ~Każda różnica liczb dowodzi zmiany stanu badanego.#Same liczby nie oddzielają wpływu metody od innych przyczyn.
 ~Zastąp nachylenie najniższym ilorazem w obu raportach.#Byłaby to zmiana porównywanej miary.
 }
+
+::PULM_4_7_RE1::Wydruk pokazuje RER, lecz nie podaje fazy. Co przekazać? {
+=Odczytaną wartość ze wzmianką o nieznanej fazie.#Faza jest częścią opisu tego wyniku.
+~Potwierdzoną wartość szczytową.#Raport nie wskazuje maksimum ani fazy.
+~Potwierdzony maksymalny wysiłek.#Jedna liczba bez kontekstu tego nie dowodzi.
+}
+
+::PULM_4_7_RE2::Raport podaje RER oraz osobno przyczynę przerwania. Jak je potraktować? {
+=Przekaż miarę i oddzielnie zapisaną przyczynę.#Wartość RER nie jest wyjaśnieniem przyczyny.
+~Zastąp przyczynę interpretacją samej wartości.#Liczba nie zastępuje relacji o przerwaniu.
+~Przepisz RER jako iloraz VE/VCO₂.#To dwie różne miary.
+}

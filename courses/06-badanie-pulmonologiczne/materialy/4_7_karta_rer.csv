@@ -1,0 +1,5 @@
+id,zapis,faza,wniosek
+RE1,"RER 1,10","nie podano","wartość bez potwierdzonej fazy; nie nazywaj jej szczytową"
+RE2,"RER spoczynkowy i szczytowy","dwie odrębne fazy","nie sprowadzaj do jednego pomiaru"
+RE3,"RER przy zakończeniu i osobny zapis przyczyny","koniec próby","nie wywódź przyczyny z ilorazu"
+RE4,"RER nazwany też VE/VCO₂","nie rozstrzyga oznaczenia","zweryfikuj definicję przed porównaniem"
