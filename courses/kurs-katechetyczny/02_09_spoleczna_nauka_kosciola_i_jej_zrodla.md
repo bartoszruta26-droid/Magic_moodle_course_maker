@@ -157,9 +157,22 @@ W [karcie pomocniczości (CSV)](assets/02_09_karta_pomocniczosci.csv) zapisz: **
 
 W [karcie zasady i wariantu (CSV)](assets/02_09_karta_zasady_i_wariantu.csv) zapisz trzy odrębne zdania: **jaka zasada wiąże oba zespoły**, **co jest ich praktyczną propozycją**, **jaki fakt zmieniłby ocenę propozycji**. Następnie zapisz najmocniejszy argument osoby wybierającej inną salę w ZW1, bez przypisywania jej złej woli. To zastosowanie dydaktyczne do fikcyjnej parafii, nie regulamin ani stanowisko Kościoła w sprawie konkretnej organizacji.
 
+### 5.8. Sprawdź, co dzieje się poza deklaracją
+
+W [*Evangelii Gaudium*, nr 231–233](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html) Franciszek nie odrzuca namysłu. Zwraca uwagę, że idea ma pomagać rozumieć rzeczywistość i działać, a nie przesłaniać doświadczenie ludzi. W kontekście ewangelizacji łączy to z wprowadzaniem słowa w czyn. W ćwiczeniu nie redukujemy zasady do licznika. Pytamy natomiast, jakie doświadczenie może skorygować ocenę projektu i czy osoby, których sprawa dotyczy, mogą o nim opowiedzieć.
+
+| Karta | Fikcyjna deklaracja i obserwacja | Pytanie do zespołu |
+| --- | --- | --- |
+| DR1 | Ogłoszono otwarte spotkanie, lecz informacja dotarła tylko do dotychczasowych członków. | Kogo rzeczywiście poinformowano i jak udostępnić informację pozostałym? |
+| DR2 | Zapisano dwanaście dyżurów, lecz nie zebrano żadnego potwierdzenia ich odbycia. | Które dyżury są tylko zaplanowane, a które zostały wykonane? |
+| DR3 | Uczestnicy chwalą zebranie; osoby, które nie mogły przyjść, nie miały jak przekazać uwag. | Czy dostępna opinia opisuje również doświadczenie nieobecnych? |
+| DR4 | Powstał czytelny poradnik, ale po pierwszej próbie zespół zauważył, że pomija sytuacje bez dostępu do sieci. | Co można zmienić w poradniku i na czym oprzeć ocenę nowej wersji? |
+
+[Karta deklaracji i doświadczenia (CSV)](assets/02_09_karta_deklaracji_i_doswiadczenia.csv) oddziela to, co obiecano, od tego, co zaobserwowano. Wybierz jeden przypadek i zapisz **jakie świadectwo jest dostępne**, **czego nie potwierdza** i **jaką korektę warto sprawdzić**. Nie domagaj się ujawniania prywatnych danych, jeżeli wystarczy bezpieczna, zbiorcza informacja. Karta jest autorskim zastosowaniem dydaktycznym, nie procedurą określoną przez adhortację.
+
 ## 6. Materiały i bibliografia
 
-Osiem tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
+Dziewięć tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
 
 1. Sobór Watykański II. Gaudium et spes: konstytucja duszpasterska o Kościele w świecie współczesnym. 7 XII 1965; nr 26 i 43. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html). Odczyt 6 XII 2026.
 2. Papieska Rada „Iustitia et Pax”. Kompendium nauki społecznej Kościoła. Nr 160–162, 185–188, 192–196. [Stolica Apostolska, wydanie PL](https://press.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_pl.html). Odczyt 6 XII 2026.
@@ -169,3 +182,4 @@ Osiem tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wyko
 6. Benedykt XVI. Caritas in veritate: encyklika o integralnym rozwoju ludzkim w miłości i prawdzie. 29 VI 2009; nr 34–35. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html). Odczyt 6 XII 2026.
 7. Franciszek. Laudato si’: encyklika poświęcona trosce o wspólny dom. 24 V 2015; nr 139 i 156–159. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html). Odczyt 6 XII 2026.
 8. Leon XIV. Magnifica humanitas: encyklika o trosce o sobę ludzką w dobie sztucznej inteligencji. 15 V 2026; nr 65–67. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/leo-xiv/pl/encyclicals/documents/20260515-magnifica-humanitas.html). Odczyt 6 XII 2026.
+9. Franciszek. Evangelii Gaudium: adhortacja apostolska o głoszeniu Ewangelii w dzisiejszym świecie. 24 XI 2013; nr 231–233. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html). Odczyt 6 XII 2026.
