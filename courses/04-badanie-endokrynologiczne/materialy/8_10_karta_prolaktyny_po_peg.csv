@@ -1,0 +1,5 @@
+id,udokumentowana_dana,ograniczenie,nastepny_krok_dokumentacyjny
+MP1,Dwa stężenia w tej samej jednostce,Różny sposób uzyskania,Zachowaj etykiety obu wyników
+MP2,Procent odzysku,Brak stężenia po PEG,Przekaż procent i wskaż brak stężenia
+MP3,Wynik po PEG i jego zakres,Inne odniesienie przy wyniku wyjściowym,Zachowaj właściwą parę
+MP4,Zlecono ocenę PEG,Brak potwierdzenia wykonania lub wyniku,Oznacz stan jako niezakończony w udostępnionej dokumentacji

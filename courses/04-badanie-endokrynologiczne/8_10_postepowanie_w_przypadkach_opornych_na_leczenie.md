@@ -207,6 +207,19 @@ W ćwiczeniu odczytuj z raportu **testosteron całkowity**, **testosteron wolny 
 
 W [karcie testosteronu całkowitego i wolnego (CSV)](materialy/8_10_karta_testosteronu_calkowitego_i_wolnego.csv) zaznacz, gdzie masz metodę, gdzie jedynie nazwę w podsumowaniu i których warunków nie zapisano. Przykłady dotyczą przekazania dokumentacji, nie zalecają pobrania, stosowania progów ani leczenia.
 
+### 3.14. Prolaktyna całkowita i wynik po PEG to odrębne pola
+
+Jeżeli laboratorium uzupełniło oznaczenie prolaktyny o ocenę po wytrąceniu glikolem polietylenowym (PEG), przepisz oddzielnie **wynik wyjściowy**, **wynik po PEG w jednostce stężenia** oraz **procent odzysku**, o ile raport je zawiera. [Konsensus Pituitary Society](https://www.nature.com/articles/s41574-023-00886-5) [4] opisuje odzysk po PEG jako informację pomocną w ocenie udziału makroprolaktyny. Procent odzysku nie jest stężeniem, a wartość po PEG nie powinna bez sprawdzenia etykiety, metody i odniesienia zastępować wartości wyjściowej. Nie przeliczaj brakujących pól i nie stawiaj rozpoznania z etykiety „makroprolaktyna obecna”.
+
+| Karta | Fikcyjna dokumentacja | Co można przekazać |
+| --- | --- | --- |
+| MP1 | Wydruk pokazuje stężenie wyjściowe i osobno stężenie po PEG, oba w tej samej jednostce. | Wymień oba z ich etykietami. Jednostka nie oznacza, że liczby można przepisać do jednego pola. |
+| MP2 | W wyciągu podano tylko procent odzysku, bez stężenia po PEG. | Przekaż procent jako procent; stężenie po PEG nie jest dostępne w tym wyciągu. |
+| MP3 | Wynik po PEG ma osobny zakres odniesienia; kolega przywołuje zakres z pola prolaktyny wyjściowej. | Zachowaj parę wynik i odniesienie z tego samego pola. Nie poprawiaj klasyfikacji na podstawie innego zakresu. |
+| MP4 | W notatce napisano „PEG zlecono”. Nie ma wyniku ani adnotacji o wykonaniu. | Oddziel zlecenie od realizacji. Nie zaznaczaj obecności ani braku makroprolaktyny bez pełnego wyniku. |
+
+W [karcie prolaktyny po PEG (CSV)](materialy/8_10_karta_prolaktyny_po_peg.csv) rozdziel wynik źródłowy, rodzaj danej i brakujące potwierdzenie. Dla MP2 sformułuj krótkie pytanie o pełny opis laboratoryjny, a dla MP4 wskaż, której czynności nie da się potwierdzić. To ćwiczenie dokumentacji; nie określa progów ani dalszych badań lub leczenia konkretnej osoby.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
