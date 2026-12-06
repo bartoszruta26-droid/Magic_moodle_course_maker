@@ -31,6 +31,21 @@ flowchart TD
 
 Uzupełnij [kartę pozornej oporności (CSV)](materialy/8_10_karta_pozornej_opornosci.csv) lub sporządź równoważny zapis: „obserwacja / wiarygodność / faktyczna dostępność i stosowanie / czego nie ustalono”. Przy PO2 sformułuj neutralne pytanie o dostęp zamiast przypisywać zaniedbanie. Prowadzący może użyć [trzech pytań GIFT](question-bank/8_10.gift); ten plik zawiera klucz, nie jest quizem uczestnika.
 
+### 3.1. Przekazanie wyniku aldosteronu i reniny: oznaczenie, interpretacja, rozpoznanie
+
+Gdy w fikcyjnej karcie zapisano „ARR dodatni” albo „ARR ujemny”, sprawdź, czy to pełny opis pracowni, czy tylko skrót przepisany do skierowania. ARR oznacza stosunek aldosteronu do reniny. Zachowaj osobno obie wartości, jednostki i informację, czy dokument podaje aktywność, czy stężenie reniny. Nie przeliczaj wskaźnika między metodami tylko dlatego, że oba raporty używają tego samego skrótu. Zapisz datę próbki i źródło dokumentu, a nie samą datę wydruku.
+
+W [uwagach technicznych do zalecenia 3 Endocrine Society](https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2) [2] zwrócono uwagę na wpływ metod laboratoryjnych, niektórych leków oraz warunków pobrania. Potas jest istotnym kontekstem interpretacji: obniżona wartość może wiązać się ze zbyt niskim odczytem aldosteronu. W ćwiczeniu nie dobieramy progów ani nie zmieniamy leczenia, diety lub przygotowania do pobrania. Uczymy się wskazywać, czego nie da się ustalić z otrzymanej kartki.
+
+| Fikcyjna sytuacja | Co przekaż i czego nie wnioskuj |
+| --- | --- |
+| W podsumowaniu jest „ARR dodatni”, bez składowych i jednostek. | Zapisz, że to opis z podsumowania; poproś o źródłowy wynik. Nie wpisuj rozpoznania. |
+| Dwa raporty podają ARR, ale jeden wymienia aktywność, a drugi stężenie reniny. | Zachowaj obie metody i jednostki; same ilorazy nie dowodzą zmiany. |
+| Podsumowanie określa wynik jako ujemny, a przy tej próbce odnotowano niski potas. | Przekaż obie informacje z oznaczeniem źródła i daty. Nie uznawaj przyczyny za wykluczoną na podstawie skrótu. |
+| Lista leków pochodzi z wizyty późniejszej niż pobranie próbki. | Oznacz datę listy; stan w dniu pobrania jest nieustalony. Nie przypisuj wpływu leku bez potwierdzenia ekspozycji. |
+
+**Ćwiczenie:** uzupełnij [kartę przekazania wyniku ARR (CSV)](materialy/8_10_karta_przekazania_wyniku_arr.csv) albo napisz cztery zdania według wzoru „źródło / potwierdzone dane / brak / pytanie do oceniającego”. Nie nadpisuj rozbieżnych wpisów. W przykładzie AR4 właściwym pytaniem jest „jaka lista odpowiadała dacie pobrania?”, a nie „który lek należy odstawić?”. To ćwiczenie z dokumentacji, nie interpretacja indywidualnego wyniku.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
