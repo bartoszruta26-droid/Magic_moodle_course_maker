@@ -593,3 +593,18 @@ def test_book_chapter_label_uses_visible_text_but_keeps_lesson_bytes(tmp_path):
     assert "".join(activity.content[x["content_file"]] for x in chapters) == lesson
     exported = course_manifest(load_course(target))["sections"][0]["activities"][0]
     assert [x["title"] for x in exported["resource"]["chapters"][1:]] == ["Słuchanie & pauza", "*Zapis*"]
+
+def test_book_label_reads_inline_code_without_rewriting_source(tmp_path):
+    import json
+    from magic_moodle.course_export import to_course_json
+
+    source = _source_tree(tmp_path)
+    lesson = "Wprowadzenie.\r\n\r\n## **Polecenie** `status()` &amp; opis\r\nTreść.\r\n"
+    (source.parent / "1_1_anatomia.md").write_bytes(lesson.encode("utf-8"))
+    out = tmp_path / "readable-code-title"
+    import_markdown_course(source, out, title="Demo", short_name="DEMO")
+    manifest = json.loads(to_course_json(load_course(out)))
+    book, = manifest["sections"][0]["activities"]
+    chapters = book["resource"]["chapters"]
+    assert chapters[1]["title"] == "Polecenie status() & opis"
+    assert "".join(book["content"][item["content_file"]] for item in chapters) == lesson

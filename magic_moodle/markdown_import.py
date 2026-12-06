@@ -62,6 +62,8 @@ def _source_lines(text: str) -> list[str]:
 
 def _top_level_headings(
     markdown_text: str,
+    *,
+    book_labels: bool = False,
 ) -> Iterator[tuple[int, str, str]]:
     """Yield source line, semantic tag and title for top-level headings."""
     # Ignore a UTF-8 signature for syntax only; source slices keep original bytes.
@@ -74,15 +76,15 @@ def _top_level_headings(
         ):
             inline = tokens[index + 1]
             title = inline.content
-            # Outline IDs and book labels both use visible text for purely
-            # presentational syntax. Mixed markup remains literal, including
-            # example numbers written as inline code.
+            # Book labels can show inline code without Markdown delimiters.
+            # Outline IDs still treat inline code literally so an example
+            # number cannot become a real lesson identifier.
             children = inline.children or ()
             emphasis = {"em_open", "em_close", "strong_open", "strong_close"}
-            if children and all(
-                child.type in emphasis or child.type in {"text", "softbreak"}
-                for child in children
-            ):
+            readable = emphasis | {"text", "softbreak"}
+            if book_labels:
+                readable.add("code_inline")
+            if children and all(child.type in readable for child in children):
                 title = "".join(
                     "\n" if child.type == "softbreak" else child.content
                     for child in children if child.type not in emphasis
@@ -188,7 +190,7 @@ def split_markdown_chapters(markdown_text: str, root_title: str) -> list[tuple[s
     lines = _source_lines(markdown_text)
     boundaries = [
         (index, title)
-        for index, tag, title in _top_level_headings(markdown_text)
+        for index, tag, title in _top_level_headings(markdown_text, book_labels=True)
         if tag == "h2" and title
     ]
     if not boundaries:
