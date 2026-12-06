@@ -233,6 +233,19 @@ Porównaj opis pierwszej, środkowej i końcowej części fikcyjnej serii. To po
 
 Źródło kliniczne do zestawienia: definicja ruchowego parkinsonizmu w kryteriach MDS [7] i zakres szybkiego skierowania w [NICE NG71, §1.2](https://www.nice.org.uk/guidance/ng71/chapter/Recommendations#diagnosing-parkinsons-disease) [6]. Kryteria dotyczą oceny klinicznej; karta ćwiczy jakość opisu, nie zastosowanie całego zestawu u pacjenta. NICE dotyczy opieki w Anglii. W szkoleniu nie odtwarza się żadnej punktowanej skali i nie dostosowuje leczenia ani go nie odstawia.
 
+### 16.12.8.2. Starsze rozpoznanie, bieżąca obserwacja i pytanie do ponownej oceny
+
+W symulacji uczestnik otrzymuje notatkę o parkinsonizmie lub chorobie Parkinsona i osobną kartę z bieżącą obserwacją. Przed przekazaniem zapisz **kto, kiedy i z jakim stopniem pewności** opisał rozpoznanie. Samo rozpoznanie wymaga oceny klinicznej; nie potwierdza go stałe kopiowanie notatki. [NICE NG71, zalecenia 1.2.3 i 1.2.5](https://www.nice.org.uk/guidance/ng71/chapter/Recommendations#diagnosing-parkinsons-disease) [6] przedstawia rozpoznanie jako kliniczne i zaleca jego ponowną ocenę, gdy rozwijają się nietypowe cechy. To punkt odniesienia z Anglii. W ćwiczeniu nie ustala się rozpoznania, pilności z samego wpisu ani zasad leczenia.
+
+| Karta | Materiał fikcyjny | Przekaz, który zachowuje granice dowodu |
+| --- | --- | --- |
+| DA1 | Pierwsza konsultacja zawiera „podejrzenie parkinsonizmu”, a kolejne streszczenie pomija słowo „podejrzenie”. | Podaj starsze źródło z jego stopniem pewności. Nie traktuj skrótu jako niezależnego rozstrzygnięcia. |
+| DA2 | W aktach jest datowana opinia specjalistyczna. Dzisiejszy zapis zawiera odmienną relację o przebiegu funkcji. | Przekaż obie informacje oddzielnie, z datą i źródłem. Nowa relacja może być powodem pytania o ponowną ocenę, ale sama nie unieważnia dokumentu. |
+| DA3 | W symulacji nie ukończono próby z przyczyny opisanej w karcie. | Zapisz zakres niewykonanej próby. Nie opieraj twierdzenia o zmianie rozpoznania na braku obserwacji. |
+| DA4 | Skrót mówi tylko „rozpoznanie zweryfikowane”, bez daty i autora. | Przekaż brak danych źródłowych. Nie przypisuj wpisowi aktualności ani nie uznawaj go za fałszywy. |
+
+**Ćwiczenie:** wypełnij [kartę aktualności rozpoznania (CSV)](materialy/16_12_karta_aktualnosci_rozpoznania.csv). Zapisz jedno zdanie o źródle i jedno o tym, czego nadal nie wiadomo. W DA2 uczestnik formułuje pytanie o zakres ponownej oceny zamiast proponować zmianę rozpoznania lub leku.
+
 ## 16.12.9. Stacja E: pogorszenie kontaktu w trakcie badania
 
 **Cel:** zauważyć pogorszenie podczas rozmowy, uruchomić właściwy obieg pomocy, oddzielić stan świadomości od samej mowy i udokumentować tylko ocenione domeny. Na karcie nikt nie jest poddawany bodźcom uciskowym ani czynnościom ratunkowym na aktorze. Po zmianie objawów aktora zastępuje tekstowy komunikat albo manekin w uzgodnionym scenariuszu. Działania wobec manekina ogranicza szkolenie i uprawnienia; tu oceniana jest decyzja i przekazanie, nie wykonanie zaawansowanej procedury.
