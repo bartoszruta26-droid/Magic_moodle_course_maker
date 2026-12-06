@@ -72,3 +72,13 @@ def test_cycle_is_rejected():
 def test_active_task_requires_explicit_external_gate():
     with pytest.raises(ValueError, match="Uncleared external gate"):
         select_ready(backlog(), {A: {"state": "ACTIVE"}}, versions=V)
+
+
+def test_reject_float_schema_and_duplicate_work():
+    from magic_moodle.backlog_queue import load_graph
+    import pytest
+    with pytest.raises(ValueError, match="schema"):
+        load_graph({"schema_version": 2.0})
+    work = {"id": "MM-0.2.1-1", "tasks": []}
+    with pytest.raises(ValueError, match="repeated work ID"):
+        load_graph({"schema_version": 2, "versions": [{"version": "0.2.1", "works": [work, work]}]})

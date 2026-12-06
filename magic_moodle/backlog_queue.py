@@ -11,15 +11,20 @@ SHA = re.compile(r"[a-f0-9]{40}")
 
 
 def load_graph(backlog: dict) -> tuple[dict, list[str]]:
-    if not isinstance(backlog, dict) or backlog.get("schema_version") != 2:
+    if not isinstance(backlog, dict) or type(backlog.get("schema_version")) is not int or backlog.get("schema_version") != 2:
         raise ValueError("Unsupported backlog schema.")
     tasks, versions = {}, []
+    work_ids = set()
     for version in backlog["versions"]:
         v = version["version"]
         if not isinstance(v, str) or not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", v) or v in versions:
             raise ValueError("Invalid or repeated milestone.")
         versions.append(v)
         for work in version["works"]:
+            work_id = work["id"]
+            if not isinstance(work_id, str) or not work_id.startswith("MM-" + v + "-") or work_id in work_ids:
+                raise ValueError("Invalid or repeated work ID.")
+            work_ids.add(work_id)
             for task in work["tasks"]:
                 key = task["id"]
                 if not isinstance(key, str) or key in tasks or not key.startswith(work["id"] + ".") or not work["id"].startswith("MM-" + v + "-"):
