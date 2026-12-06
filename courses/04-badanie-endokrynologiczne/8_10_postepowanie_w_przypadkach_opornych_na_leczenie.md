@@ -124,6 +124,19 @@ Opis „w granicach odniesienia” dotyczy oznaczenia w przekazanym materiale. N
 
 W [karcie kompletności zbiórki (CSV)](materialy/8_10_karta_kompletnosci_zbiorki_ufc.csv) wskaż, w którym przypadku brak danych i w którym istnieje udokumentowane zastrzeżenie. Na koniec ułóż jedno zdanie przekazania: „W raporcie źródłowym odnotowano X; kompletność dokumentacji Y; interpretacja należy do zespołu prowadzącego”. Nie uzupełniaj pustego pola domysłem.
 
+### 3.8. Wapń i PTH: dwa wyniki nie zawsze opisują ten sam moment
+
+W dokumentacji zapisz nazwę oznaczenia wapnia dokładnie tak, jak podaje ją laboratorium: **wapń całkowity**, **wapń całkowity skorygowany względem albuminy** albo **wapń zjonizowany**. Zachowaj też jednostkę, zakres odniesienia oraz datę i godzinę pobrania. Jeśli zapis różnicuje moment wydania wyniku i pobrania, nie używaj daty wydania jako zastępstwa. Wskazówki V Międzynarodowych Warsztatów [9] rozróżniają te oznaczenia w zależności od pytania klinicznego i interpretują PTH w kontekście wapnia. Tu nie wyliczamy korekt, nie ustalamy rozpoznania ani nie orzekamy o niepowodzeniu leczenia.
+
+| Karta | Fikcyjna sytuacja | Co zachować w dokumentacji |
+| --- | --- | --- |
+| WP1 | Wapń pobrano rano, PTH po południu; wydruk wyróżnia wspólną datę. | Pełne godziny obu pobrań; nie przedstawiaj pary jako pomiaru jednoczasowego. |
+| WP2 | W opisie wizyty pojawia się „wapń po korekcie”, lecz raport źródłowy podaje tylko wapń całkowity. | Zapisz różnicę między raportem a podsumowaniem. Nie dopisuj korekty ani jej wyniku. |
+| WP3 | Dwa wydruki stosują różne jednostki i opisują inne postaci wapnia. | Zapisz każdą nazwę i jednostkę osobno; proste przeliczenie nie uczyni wyników tym samym oznaczeniem. |
+| WP4 | PTH ma datę pobrania, a wapń tylko datę wydruku, bez danych o pobraniu. | Powiązanie czasowe jest niepotwierdzone. Nie wpisuj, że próbki na pewno pobrano osobno. |
+
+W [karcie powiązania wapnia i PTH (CSV)](materialy/8_10_karta_powiazania_wapnia_i_pth.csv) rozdziel udokumentowaną różnicę czasu (WP1) od braku informacji (WP4). Ułóż zdanie przekazania, które wskazuje oba źródła i ograniczenie. W prawdziwej dokumentacji interpretację i decyzję o dalszej ocenie pozostaw zespołowi prowadzącemu.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -140,5 +153,7 @@ W [karcie kompletności zbiórki (CSV)](materialy/8_10_karta_kompletnosci_zbiork
 7. Fleseriu M, Auchus R, Bancos I, et al. Consensus on diagnosis and management of Cushing’s disease: a guideline update. Lancet Diabetes Endocrinol. 2021;9(12):847–875. [doi:10.1016/S2213-8587(21)00235-7](https://doi.org/10.1016/S2213-8587(21)00235-7). Zakres: pora późnowieczornego oznaczenia w ślinie i ograniczenia zespołu interpretującego. EN; odczyt 6 XII 2026.
 
 8. Nieman LK, Biller BMK, Findling JW, et al. The diagnosis of Cushing’s syndrome: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab. 2008;93(5):1526–1540. [doi:10.1210/jc.2008-0125](https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/). Sekcja o UFC, kompletności i ograniczeniach interpretacji; historyczne źródło EN, zestawione z konsensusem [7]. Odczyt 6 XII 2026.
+
+9. Bilezikian JP, Khan AA, Silverberg SJ, et al. Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop. J Bone Miner Res. 2022;37(11):2293–2314. [doi:10.1002/jbmr.4677](https://onlinelibrary.wiley.com/doi/full/10.1002/jbmr.4677). Punkty 1 i 3.1; stanowisko międzynarodowe EN, odczyt 6 XII 2026. Przywołano rozdzielenie rodzajów oznaczeń, nie sformułowano zaleceń klinicznych.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.

@@ -105,3 +105,15 @@
 ~Przypiszę zastrzeżenie do obu bez sprawdzania.#To rozszerza informację poza jej źródło.
 ~Zapiszę jedynie średnią wyników bez zastrzeżenia.#Średnia nie zastępuje udokumentowania ograniczenia.
 }
+
+::ENDO_8_10_WP_01::Dwa wyniki wydano tego samego dnia, ale odnotowano różne godziny pobrania. Co zapisujesz? {
+=Datę i godziny pobrania przy każdym wyniku; nie nazywam ich jednoczasowymi.#Wspólna data wydania nie zastępuje metryki pobrania.
+~Wyniki są na pewno jednoczasowe.#Raporty wskazują różne godziny.
+~Godzina wydania jest godziną pobrania.#To różne etapy.
+}
+
+::ENDO_8_10_WP_02::W raporcie źródłowym podano wapń całkowity, a streszczenie nazywa go skorygowanym. Co robisz? {
+=Zachowuję nazwę raportu źródłowego i wskazuję rozbieżność bez dopisywania korekty.#Wariant oznaczenia musi wynikać z dokumentacji.
+~Przepisuję nazwę ze streszczenia jako potwierdzoną.#Streszczenie nie rozstrzyga, czy dokonano korekty.
+~Zastępuję wynik nazwą wapń zjonizowany.#To inne oznaczenie.
+}

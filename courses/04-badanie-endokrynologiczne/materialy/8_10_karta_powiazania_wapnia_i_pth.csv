@@ -1,0 +1,5 @@
+id,raport,warunki,przekazanie
+WP1,Wspólna data na wydruku,Różne godziny pobrania,Zapisz obie godziny
+WP2,Raport i streszczenie,Różne nazwy wapnia,Zachowaj nazwę oznaczenia i wskaż różnicę
+WP3,Dwa wydruki,Różne jednostki i rodzaje,Rozdziel nazwy i jednostki
+WP4,Jeden raport bez daty pobrania,Powiązanie czasowe niepotwierdzone,Nie zastępuj datą wydruku
