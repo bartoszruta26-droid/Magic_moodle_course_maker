@@ -1,0 +1,17 @@
+::NEU_16_03_SW_01::Nie udało się skontaktować z rodziną, ale pielęgniarka opisuje własną wcześniejszą obserwację. Co wpisać? {
+=Źródło i czas obserwacji oraz osobno brak kontaktu z rodziną.#Informacja o stanie wyjściowym może pochodzić z różnych źródeł.
+~Brak danych dotyczących wcześniejszego stanu.#Dostępna jest wcześniejsza obserwacja personelu.
+~Brak zmian, bo nie ma relacji rodziny.#Brak jednego źródła nie rozstrzyga stanu.
+}
+
+::NEU_16_03_SW_02::W dwóch wpisach powtórzono treść tej samej rozmowy z opiekunem. Ile niezależnych relacji daje sam ten materiał? {
+=Jedną relację od opiekuna.#Dwa wpisy nie zmieniają pochodzenia informacji.
+~Dwie, bo są dwa wpisy.#Liczba zapisów i liczba niezależnych źródeł to różne rzeczy.
+~Żadnej, bo nie było własnej obserwacji autora wpisu.#Relacja istnieje, choć autor jej nie obserwował osobiście.
+}
+
+::NEU_16_03_SW_03::Nikt nie zna stanu wyjściowego, a nie ma wcześniejszej dokumentacji. Co można odnotować? {
+=Obserwację bieżącą i niepotwierdzony stan wyjściowy.#Dokumentujemy brak porównania, a nie brak zmiany.
+~Potwierdzony brak zmiany.#Brakuje podstawy do takiego porównania.
+~Pewną zmianę o podanej w notatce godzinie.#Godzina sporządzenia notatki nie ustala początku zmiany.
+}

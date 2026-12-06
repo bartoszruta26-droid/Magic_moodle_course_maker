@@ -1216,7 +1216,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.3. Praktyczna ocena świadomości i funkcji poznawczych
 
-- [Lekcja 16.3: wersja robocza do recenzji klinicznej](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md)
+- [Lekcja 16.3: wersja robocza do recenzji klinicznej](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md) · [Karta źródeł stanu wyjściowego (CSV)](materialy/16_3_4at_zrodla_stanu_wyjsciowego.csv) · [3 pytania GIFT](question-bank/16_3_zrodla_4at.gift)
 
 - Ocena kontaktu i orientacji
 - Ocena reakcji na polecenia

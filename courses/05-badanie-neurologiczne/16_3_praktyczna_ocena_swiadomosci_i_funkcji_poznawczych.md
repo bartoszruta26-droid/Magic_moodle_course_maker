@@ -270,6 +270,19 @@ W tym ćwiczeniu **nie stosujemy jednej reguły braku danych do dwóch narzędzi
 
 [Karta porównania trzech fikcyjnych sytuacji (CSV)](materialy/16_3_4at_przyczyny_braku_proby.csv). Zapisz własnymi słowami obserwację, jej ograniczenie i następny krok. Nie kopiuj danych pacjenta do arkusza szkoleniowego.
 
+#### 8.3.2. Stan wyjściowy w 4AT: kto, kiedy i co rzeczywiście zaobserwował?
+
+W czwartej składowej 4AT pytamy o istotną zmianę lub wahania względem stanu wyjściowego, nie tylko o zachowanie w chwili rozmowy. [Przewodnik autorów 4AT](https://www.the4at.com/userguide) dopuszcza informacje z kilku źródeł: od personelu znającego daną osobę, z dokumentacji, od opiekuna oraz z własnych wcześniejszych obserwacji. Brak kontaktu z bliskimi nie oznacza, że nie ma żadnego materiału porównawczego. Jeśli materiału nie ma, zapisz, że nie udało się potwierdzić stanu wyjściowego; nie pisz, że stan się nie zmienił. W tej części nie ustalamy punktacji ani rozpoznania.
+
+| Fikcyjna sytuacja | Zapis, który zachowuje granice dowodu |
+| --- | --- |
+| SW1. Bliscy są nieosiągalni; pielęgniarka opisuje własną obserwację z poprzedniej zmiany. | Odnotuj źródło, czas i opis zachowania. Nie zastępuj informacji „brak rozmowy z rodziną” stwierdzeniem „brak danych o zmianie”. |
+| SW2. Nikt nie zna stanu wyjściowego, brak wcześniejszego zapisu. | Zapisz obserwację bieżącą oraz „stan wyjściowy niepotwierdzony”. Nie utożsamiaj jej z brakiem zmiany. |
+| SW3. W dokumentacji dwa wpisy mają to samo brzmienie i powołują się na telefon jednej osoby. | Zapisz jedno źródło relacji, nie dwa niezależne potwierdzenia. Rozróżnij czas rozmowy i czasy wpisów. |
+| SW4. Dwie osoby podają różne godziny, ale odnoszą się do innych zachowań. | Zachowaj oba opisy z kontekstem. Nie wybieraj czasu arbitralnie i nie zapisuj wspólnego początku bez podstawy. |
+
+**Ćwiczenie:** uzupełnij [kartę źródeł stanu wyjściowego (CSV)](materialy/16_3_4at_zrodla_stanu_wyjsciowego.csv) oraz [trzy pytania samokontroli (GIFT)](question-bank/16_3_zrodla_4at.gift). W SW3 zaznacz, kto widział zdarzenie, a kto je tylko przekazał. W SW4 podaj, czego dotyczy każda godzina. W rzeczywistej sytuacji nie opóźniaj zgłoszenia nowych niepokojących objawów do chwili zdobycia wypisu lub rozmowy z opiekunem. Postępuj według lokalnej procedury i swoich kompetencji. Przewodnik angielski objaśnia narzędzie, nie zastępuje polskich zasad organizacji opieki.
+
 ### 8.4. Od wyniku badania do opisu funkcjonowania (perspektywa ICF)
 
 Krótki wynik przyłóżkowy nie jest opisem życia codziennego. W podejściu ICF WHO odróżnia funkcje i struktury ciała, aktywność oraz uczestnictwo, a także uwzględnia środowisko.¹¹ Na tym warsztacie nie wyznaczamy kwalifikatorów ani nie obliczamy wyniku WHODAS z opisu jednego zdarzenia. Wykorzystujemy ramy ICF do uporządkowania faktów i wskazania, jakiej informacji nadal brakuje.
