@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-06T22:32:32.271Z",
+  "lastUpdatedUtc": "2026-12-06T23:34:16.459Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "b9ec6f8166079cc576248e75af1c9978f0a2f2c2",
+  "verifiedContentHead": "ab37f0803c64bdb78a521c24d80f8dea6d697807",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6.11",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "cb073f8c4f7b66b243c710bfafd505b45269c827",
+    "baseline": "0e3b83a375be12f1f439a26a09a455e98abec329",
     "baselineCi": "not rerun",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
@@ -126,23 +126,23 @@
         "audio": 9
       },
       "2.9": {
-        "chars": 42523,
-        "tables": 17,
+        "chars": 44594,
+        "tables": 18,
         "mermaid": 2,
         "mermaidRendered": false,
         "svg": 0,
         "gift": 20,
         "references": 14,
-        "cases": 63,
+        "cases": 67,
         "videos": 0,
         "audio": 1,
-        "state": "partial; no independently reviewed draft or Moodle import"
+        "state": "partial; §5.16 and four cases verified locally; independent review and Moodle outstanding"
       }
     },
     "contentCi": "not run for this revision",
     "giftValidatedBankScope": "2.9 only; 60 feedback entries checked; GIFT unchanged",
-    "startedAtUtc": "2026-12-06T22:31:19.774Z",
-    "deadlineAtUtc": "2026-12-06T23:06:19.774Z",
+    "startedAtUtc": "2026-12-06T23:32:25.071Z",
+    "deadlineAtUtc": "2026-12-07T00:07:25.071Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1
   },
@@ -222,7 +222,8 @@
     "6d73a181018331f893b5fa290b9339230dea6c79",
     "b9f4b2e9e7bd626dbb09d4ee1550f6e599505b5f",
     "15ff592770566551bcd910aa0df93c250ce37ca7",
-    "b9ec6f8166079cc576248e75af1c9978f0a2f2c2"
+    "b9ec6f8166079cc576248e75af1c9978f0a2f2c2",
+    "ab37f0803c64bdb78a521c24d80f8dea6d697807"
   ],
   "references": [
     "course.md",
@@ -235,7 +236,7 @@
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "d5291e4ad1f0dc7d5142f415ef3c7e7e01d1a5ce",
     "courses/kurs-katechetyczny/course.md": "726f8bbe4e3e7b7ac7f42b5a6e5f1d7c04c267e2",
     "courses/kurs-katechetyczny/assets/02_08_karta_bloni_1979.csv": "fb12907f063ce7706b31bdb30f0f5f6802174db5",
-    "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "c7f71513040b2fc16dd7382906332f45c0e99a3a",
+    "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "e6a6736278e40e768fea6c24e36d2040de9dacf5",
     "courses/kurs-katechetyczny/assets/02_09_karta_decyzji_spolecznej.csv": "ab8cad7edc8c1da64f80032c3ed4e0c0fd8a82e4",
     "courses/kurs-katechetyczny/question-bank/02_09.gift": "796cb83f02dd414e6e36fe985e6aebe63d01cd19",
     "courses/kurs-katechetyczny/assets/02_09_karta_godnosci_pracy.csv": "64a648aa0ba5ce0ec1b1e0e25f85d9a0a7b584fe",
@@ -252,8 +253,9 @@
     "courses/kurs-katechetyczny/assets/02_09_karta_wolnosci_religijnej.csv": "8a1accd10e9ce3ad7484b6080192cb58dc7f54c1",
     "courses/kurs-katechetyczny/assets/02_09_karta_solidarnosci_i_zasad.csv": "65b1b39c78a696b80bd6d2ef3572e58555a87ccb",
     "courses/kurs-katechetyczny/assets/02_09_karta_przyjecia_i_integracji.csv": "0f1debe548f72b22367d392b141f36581743d1da",
-    "courses/kurs-katechetyczny/assets/02_09_karta_pamieci_i_odpowiedzialnosci.csv": "5ae9a0e0d635d93ea2ea381f2cd9f5f9d487329b"
+    "courses/kurs-katechetyczny/assets/02_09_karta_pamieci_i_odpowiedzialnosci.csv": "5ae9a0e0d635d93ea2ea381f2cd9f5f9d487329b",
+    "courses/kurs-katechetyczny/assets/02_09_karta_dialogu_przed_decyzja.csv": "de5847f82e05fb07f4ce88be870e47f65374d185"
   },
-  "operationKey": "katecheza:2026-12-06T22:30:00Z",
+  "operationKey": "katecheza:2026-12-06T23:30:00Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
