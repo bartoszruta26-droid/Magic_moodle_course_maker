@@ -546,6 +546,21 @@ flowchart TD
 
 Fabrykowanie danych, fałszowanie wyników i plagiat naruszają integralność naukową. Równie ważne jest ujawnienie odstępstw od protokołu, konfliktów interesów i ograniczeń. Badania z udziałem ludzi wymagają odpowiednich zabezpieczeń, świadomej zgody i oceny etycznej zgodnie z właściwymi przepisami. Nie wolno przedstawiać nieformalnego eksperymentowania na pacjentach jako rutynowej opieki.
 
+### 1.7.45.1. Sprawdź aktualny status artykułu przed użyciem wyniku
+
+**Cel:** rozróżnić sprostowanie, ostrzeżenie redakcyjne o wątpliwościach (*expression of concern*) i wycofanie artykułu (*retraction*). Otwierający się PDF nie rozstrzyga, czy zawiera najnowszą wersję i czy wynik nadal można przywołać jako dowód. Sprawdź stronę wydawcy, komunikat połączony z publikacją i tożsamość obu dokumentów. W zapisie zachowaj datę sprawdzenia, zakres zmiany i jej skutek dla konkretnego wniosku.
+
+| Karta | Fikcyjna sytuacja | Decyzja osoby czytającej |
+| --- | --- | --- |
+| RP1 | Wydawca wskazuje literówkę w nazwie ośrodka i udostępnia poprawiony artykuł; dane się nie zmieniły. | Użyj aktualnej wersji, zanotuj sprostowanie i jego zakres. Sama korekta nie unieważnia danych. |
+| RP2 | Redakcja zgłasza wątpliwość dotyczącą części danych; weryfikacja nadal trwa. | Zaznacz nierozstrzygnięty status. W ćwiczeniu oznacz sporny wynik jako warunkowy i nie opieraj na nim kluczowego wniosku. To nie jest stwierdzenie oszustwa ani formalne wycofanie. |
+| RP3 | Wydawca wycofał artykuł, ponieważ poważny błąd obliczeń podważa główny wynik. Pierwotny PDF nadal się otwiera. | Zachowaj ślad bibliograficzny i powód wycofania, ale nie licz podważonego wyniku jako dowodu skuteczności. Nie przypisuj autorom zamiaru, którego komunikat nie ustala. |
+| RP4 | Komunikat dotyczy pracy o podobnym tytule tych samych autorów, ale ma odsyłacz do innego artykułu i inny DOI publikacji docelowej. | Nie przenoś oznaczenia. Porównaj DOI lub inne jednoznaczne identyfikatory prac, których dotyczy komunikat. |
+
+[Arkusz statusu publikacji (CSV)](media/1_7_karta_statusu_publikacji.csv). Każdy scenariusz dotyczy pracy z literaturą, nie decyzji o czyimś leczeniu. Przy niejasności oddziel „brak odnalezionego komunikatu” od „na określonej stronie tego dnia sprawdzono wskazaną wersję”. Jeśli używasz artykułu jako przykładu historii błędu, oznacz to wyraźnie i nie myl z użyciem w syntezie wyników.
+
+**Źródła metodyczne:** Committee on Publication Ethics. [Retraction guidelines](https://doi.org/10.24318/cope.2019.1.4), wersja 2025, sekcje o celu i treści komunikatów; International Committee of Medical Journal Editors. [Corrections and Version Control](https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/corrections-and-version-control.html). Odczyt obu źródeł: 6 XII 2026.
+
 ## 1.7.46. Aktualizacja wiedzy i żywe przeglądy
 
 Żywy przegląd systematyczny wykorzystuje regularnie aktualizowaną kwerendę i z góry określone zasady włączania nowych wyników. Aktualizacja nie polega na dodawaniu każdej publikacji bez oceny jakości. Zmiana rekomendacji wymaga analizy wpływu nowych danych na bilans korzyści i szkód. Dokumentacja powinna wskazywać datę ostatniej kwerendy i wersję wniosku.

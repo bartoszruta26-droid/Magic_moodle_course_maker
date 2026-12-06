@@ -1,0 +1,5 @@
+id,komunikat,sprawdzenie_tozsamosci,wykorzystanie_w_wniosku,czego_nie_przesadzac
+RP1,sprostowanie,właściwa praca i poprawiona wersja,użyj aktualnej wersji z adnotacją o korekcie,korekta nie jest wycofaniem
+RP2,ostrzeżenie redakcji,potwierdź powiązanie komunikatu z artykułem,nie opieraj kluczowego wniosku na spornym wyniku,nie orzekaj o winie ani wycofaniu
+RP3,wycofanie,potwierdź publikację i powód wycofania,nie licz podważonego wyniku jako dowodu,dostępny PDF nie świadczy o statusie
+RP4,komunikat o innej pracy,porównaj DOI artykułu wskazanego w komunikacie,nie zmieniaj statusu na podstawie podobnego tytułu,współautorstwo nie łączy statusów publikacji
