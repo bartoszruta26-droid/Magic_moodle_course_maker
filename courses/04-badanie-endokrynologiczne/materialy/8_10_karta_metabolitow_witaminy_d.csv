@@ -1,0 +1,5 @@
+id,oznaczenie,pytanie,brak_do_sprawdzenia
+WD1,1.25-dihydroksywitamina D,Jakiego wyniku dotyczy dokument?,Nie ma wyniku 25(OH)D
+WD2,25(OH)D,Jaka jednostka widnieje w oryginale?,Jednostka nieprzenoszalna z sąsiedniego pola
+WD3,25(OH)D w dwóch laboratoriach,Czy metoda i jednostki pozwalają porównać wyniki?,Przeliczenie nie harmonizuje metody
+WD4,Nazwa ucięta,Czy raport identyfikuje metabolit?,Pełna nazwa niewidoczna

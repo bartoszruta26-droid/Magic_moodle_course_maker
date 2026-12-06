@@ -246,6 +246,19 @@ W dokumentacji rozdziel wynik pojedynczego oznaczenia hormonu wzrostu (GH) od wy
 
 W [karcie GH i próby dynamicznej (CSV)](materialy/8_10_karta_gh_i_proby_dynamicznej.csv) wskaż, co pochodzi z oznaczenia, co z podsumowania i czego nie można potwierdzić. Ćwiczenie nie określa protokołu, progów, rozpoznania ani dalszego leczenia.
 
+### 3.17. Witamina D: pełna nazwa oznaczenia jest częścią wyniku
+
+**Cel:** rozpoznać, czy dokument opisuje 25(OH)D, 1,25(OH)₂D czy wynik o nieustalonej nazwie. Stanowisko IFCC [19] rozróżnia metabolity i ich zastosowania. 25(OH)D służy do opisu stanu zaopatrzenia w witaminę D; stężenie biologicznie aktywnego 1,25(OH)₂D nie zastępuje oznaczenia 25(OH)D w tym pytaniu. Nazwy, jednostki i przedziały z oryginalnego raportu mają zostać przy wyniku. Nie przeliczaj wartości jednego metabolitu na wynik drugiego.
+
+| Karta | Fikcyjna sytuacja | Co przekazać |
+| --- | --- | --- |
+| WD1 | W wypisie napisano „witamina D bez odchyleń”. Załącznik opisuje tylko 1,25(OH)₂D. | Przekaż nazwę faktycznego oznaczenia. Nie zamieniaj go na wynik 25(OH)D ani nie wnioskuj o całym stanie zaopatrzenia. |
+| WD2 | Notatka podaje wartość 25(OH)D bez jednostki; obok jest wynik innego metabolitu z jednostką. | Nie przenoś jednostki z sąsiedniej pozycji. Poproś o oryginalne pola wyniku. |
+| WD3 | Dwa laboratoria podały 25(OH)D w różnych jednostkach, z innymi metodami i przedziałami odniesienia. | Ustal jednostki oraz metody przed porównaniem. Samo przeliczenie jednostki nie harmonizuje różnych metod. |
+| WD4 | Skierowanie opisuje pytanie o metabolizm witaminy D, ale skan zawiera tylko wartość z uciętą nazwą. | Nie odgaduj metabolitu z pytania na skierowaniu. Zapisz brak i pozostaw interpretację po odzyskaniu pełnego raportu. |
+
+W [karcie metabolitów witaminy D (CSV)](materialy/8_10_karta_metabolitow_witaminy_d.csv) zapisz oznaczenie, jednostkę, metodę, jeżeli jest podana, oraz informację, której brakuje. W WD1 sformułuj jedno zdanie, które nie przypisuje prawidłowości nieoznaczonemu metabolitowi. Cztery przypadki są fikcyjne. Nie stosujemy progów, wskazań do zlecania testów ani zaleceń suplementacji.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -282,5 +295,7 @@ W [karcie GH i próby dynamicznej (CSV)](materialy/8_10_karta_gh_i_proby_dynamic
 17. Persani L, Brabant G, Dattani M, et al. 2018 European Thyroid Association (ETA) Guidelines on the Diagnosis and Management of Central Hypothyroidism. Eur Thyroid J. 2018;7(5):225–237. [doi:10.1159/000491388](https://doi.org/10.1159/000491388). Stanowisko europejskie EN, sekcja diagnostyczna; odczyt 6 XII 2026.
 
 18. Giustina A, Biermasz N, Casanueva FF, et al. Consensus on criteria for acromegaly diagnosis and remission. Pituitary. 2024;27:7–22. [doi:10.1007/s11102-023-01360-1](https://doi.org/10.1007/s11102-023-01360-1). Konsensus międzynarodowy, EN; zakres: kontekst oznaczeń biochemicznych, odczyt 6 XII 2026.
+
+19. Makris K, Bhattoa HP, Cavalier E, et al. Recommendations on the measurement and the clinical use of vitamin D metabolites and vitamin D binding protein: a position paper from the IFCC Committee on Bone Metabolism. Clin Chim Acta. 2021;517:171–197. [doi:10.1016/j.cca.2021.03.002](https://pmc.ncbi.nlm.nih.gov/articles/PMC8080555/). Stanowisko międzynarodowe EN, zakres: identyfikacja i porównywalność oznaczeń. Odczyt 6 XII 2026.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.
