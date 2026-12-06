@@ -1,0 +1,5 @@
+id,material,dostepne,brakujace_lub_ujawnione,co_sprawdzic
+DN1,Napisy,Dialog,Rozmówcy,Nie dopowiadaj skuteczności przekazania
+DN2,Transkrypcja,Dialog,Wskazanie pola,Oddaj obserwowalną informację bez interpretacji
+DN3,Wersja opisowa,Gest,Wprost podana ocena,Przenieś ocenę wyłącznie do klucza
+DN4,Nagranie i opis,Napisy dialogu,Nieporównana kolejność wskazówek,Zapisz brak dowodu równoważności

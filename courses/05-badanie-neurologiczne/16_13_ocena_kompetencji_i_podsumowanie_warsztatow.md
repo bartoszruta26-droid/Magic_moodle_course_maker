@@ -350,6 +350,19 @@ Pole „ocena jest widoczna” nie odpowiada na pytanie, czy uczestnik widzi swo
 
 W [karcie widoczności (CSV)](materialy/16_13_karta_widocznosci_informacji.csv) zaznacz rolę, etap, zaobserwowany element i brakujący dowód. Potrzeba testowej instancji, fikcyjnych danych i zatwierdzonego sposobu testowania ról; rzeczywistej edycji ani konta kursanta nie używa się do prób. Ćwiczenie nie zmienia klucza, progów ani zasad publikacji wyników. [MoodleDocs: opcje przeglądu próby](https://docs.moodle.org/503/en/mod/quiz/mod#Review_options) [13] rozdziela typ treści widocznej po próbie od czasu i roli; dokumentacja dotyczy Moodle 5.3, a zachowanie w instancji kursu nadal wymaga testu.
 
+### 16.13.11.5. Dostęp do informacji w nagraniu a zachowanie zadania
+
+Przygotowując nagranie do mikrostacji, zapisz osobno: co uczestnik musi usłyszeć, co musi zobaczyć i co ma ustalić samodzielnie. W napisach można oddać dialog, osobę mówiącą i dźwięki niosące informację [14]. Jeśli ważną informację przekazuje obraz, opis lub pełna odpowiednia alternatywa uwzględnia to, czego nie ma w ścieżce dźwiękowej [15]. **Opisuje się obserwowalny szczegół, a nie rozwiązanie stacji.** Dla nagrania online objaśnienia WCAG pomagają zaplanować ten dostęp; nie potwierdzają równoważności wariantów egzaminu ani zgodności całego kursu.
+
+| Przykład fikcyjny | Czego brakuje | Co sprawdzić w wariancie stacji |
+|---|---|---|
+| DN1. Dwie osoby mówią podobnym głosem, a przekazanie zadania jest oceniane. | W napisach brak rozróżnienia osób. | Oznaczyć rozmówców; nie dodawać oceny skuteczności przekazania. |
+| DN2. Jedna osoba wskazuje zmianę na karcie bez słów. | Sam zapis dialogu nie zawiera wskazanego pola. | Oddać neutralnie, które pole wskazano, bez kwalifikowania zmiany. |
+| DN3. Wersja opisowa nazywa gest „błędem bezpieczeństwa”. | Wariant ujawnia interpretację, której wymaga polecenie. | Zachować opis gestu, a kwalifikację przenieść wyłącznie do klucza. |
+| DN4. Zweryfikowano napisy dialogu, lecz nie porównano wersji obrazowej i opisowej. | Brak dowodu, że oba warianty dają te same istotne informacje w tej samej kolejności. | Zaplanować osobny przegląd i nie oznaczać wariantu jako równoważnego z wyprzedzeniem. |
+
+[Karta dostępu do nagrania (CSV)](materialy/16_13_karta_dostepnosci_nagrania.csv) dotyczy opracowania i przeglądu stacji, nie interpretacji klinicznej. W ćwiczeniu jedna osoba porównuje dostępne wskazówki, druga sprawdza, czy opisy nie ujawniają klucza. Jeśli samo odczytanie ruchu, dźwięku albo wykonanie czynności stanowi przedmiot oceny, nie zakładaj, że opis jest wymienny z nagraniem. Najpierw ustal cel stacji i poproś o niezależną ocenę wariantu. Nie przypisuj braku kompetencji na podstawie niedostępnego bodźca. W tym ćwiczeniu nie testowano odtwarzacza, napisów ani wariantu w Moodle.
+
 ## 16.13.12. Materiały audiowizualne i źródła internetowe
 
 Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpowiedź metadanych potwierdziły tytuły i kanał, nie odtwarzanie ani napisy. Filmy są przykładami komunikacji z USA; nie stanowią protokołów leczenia ani źródeł zakresu zawodowego w Polsce. Dostępność i prawo do dalszego wykorzystania sprawdzamy przed powieleniem; tu tylko linkujemy. Polski opis zadania wraz z tekstem wydawcy lub alternatywą kursu pozwala zrealizować ćwiczenie bez odtwarzania.
@@ -380,5 +393,9 @@ Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpow
 12. Yeates P, Moult A, Cope N, McCray G, Fuller R, McKinley R. Determining influence, interaction and causality of contrast and sequence effects in objective structured clinical exams. Med Educ. 2022. [doi:10.1111/medu.14713](https://doi.org/10.1111/medu.14713).
 
 13. MoodleDocs. [Quiz settings: Review options](https://docs.moodle.org/503/en/mod/quiz/mod#Review_options) [Internet]. Dokumentacja Moodle 5.3, EN; odczyt 6 XII 2026. Przywołano rozdzielenie roli, wyświetlanego elementu i etapu; nie przeprowadzono kontroli instancji.
+
+14. World Wide Web Consortium, Web Accessibility Initiative. [Understanding Success Criterion 1.2.2: Captions (Prerecorded)](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html). WCAG 2.2, objaśnienie informacyjne, EN; odczyt 6 XII 2026.
+
+15. World Wide Web Consortium, Web Accessibility Initiative. [Understanding Success Criterion 1.2.3: Audio Description or Media Alternative (Prerecorded)](https://www.w3.org/WAI/WCAG22/Understanding/audio-description-or-media-alternative-prerecorded.html). WCAG 2.2, objaśnienie informacyjne, EN; odczyt 6 XII 2026.
 
 **Stan materiału:** wersja robocza do niezależnego przeglądu i próby Moodle. Do sprawdzenia pozostają m.in. porównywalność kart w praktyce, zakres osoby oceniającej, napisy i odtwarzanie filmów, rzeczywiste odseparowanie klucza od stacji uczestnika i użyteczność arkusza testowego. Wszystkie dane w przykładach są syntetyczne. Sprawdzenie techniczne plików nie jest walidacją progu, poświadczeniem kompetencji ani zatwierdzeniem do formalnego egzaminu.
