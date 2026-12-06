@@ -37,7 +37,7 @@ flowchart TD
 | SN3 | Jednorazowe wsparcie dobrze działa, ale ten sam wolontariusz od miesięcy pokrywa koszt dojazdu. | Nazwij koszt i zaproponuj jawny sposób organizacji. Solidarność nie uzasadnia przerzucenia kosztu na jedną osobę bez rozmowy. |
 | SN4 | Notatka głosi, że numer 26 nakazuje wykupić określony sprzęt. | Podaj osobno zasadę z tekstu i uzasadnienie zakupu jako decyzję organizacji; rozważ też alternatywę i warunki dostępności. |
 
-W [karcie decyzji społecznej (CSV)](assets/02_09_karta_decyzji_spolecznej.csv) dopisz po jednym zdaniu na temat źródła, faktu i uzasadnionego wariantu. Po rozmowie odpowiedz na [jedenaście pytań GIFT](question-bank/02_09.gift). Kryterium wstępnej samokontroli: w każdym przykładzie podaj numer źródła, nie myl decyzji organizacyjnej z cytatem i zaproponuj możliwą do sprawdzenia zmianę.
+W [karcie decyzji społecznej (CSV)](assets/02_09_karta_decyzji_spolecznej.csv) dopisz po jednym zdaniu na temat źródła, faktu i uzasadnionego wariantu. Po rozmowie odpowiedz na [trzynaście pytań GIFT](question-bank/02_09.gift). Kryterium wstępnej samokontroli: w każdym przykładzie podaj numer źródła, nie myl decyzji organizacyjnej z cytatem i zaproponuj możliwą do sprawdzenia zmianę.
 
 ## 5. Godność pracy: co zmienia spojrzenie na osobę?
 
@@ -77,12 +77,26 @@ Samo ogłoszenie decyzji jest informowaniem. Konsultacja daje osobom zainteresow
 
 **Próba odbioru:** wypełnij [kartę wpływu na decyzję (CSV)](assets/02_09_karta_udzialu_w_decyzji.csv) i zaznacz jedną przesłankę, której w każdej sytuacji nie znamy. Wariant końcowy uzasadnij jednym zdaniem. Oddziel zasadę zaczerpniętą z encykliki od własnej propozycji organizacyjnej. Nie zapisuj danych osobowych osób z przykładów ani rzeczywistych uczestników.
 
+### 5.3. Dar nie zastępuje sprawiedliwego zobowiązania
+
+W [*Caritas in veritate*, nr 34–35](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html) Benedykt XVI przedstawia logikę daru jako coś, co wykracza poza to, co należne, ale nie unieważnia sprawiedliwości. Wymiana oparta na kontrakcie i wzajemności nie jest jedynym wymiarem życia gospodarczego. Encyklika wskazuje także na dobro wspólne, solidarność i zaufanie. Fragment nie przesądza, czy dana umowa jest zgodna z prawem, ani nie określa wysokości wynagrodzeń.
+
+| Karta | Fikcyjna sytuacja | Dwie sprawy do oddzielenia |
+| --- | --- | --- |
+| DS1 | Po zleceniu usługi parafia proponuje, by wykonawca zgodził się na darowiznę zamiast wcześniej uzgodnionej zapłaty. | Oddziel wcześniej uzgodnione świadczenie od nowej, dobrowolnej propozycji. Nazwa „dar” nie rozstrzyga obowiązku. |
+| DS2 | Fundacja opłaca usługę zgodnie z uzgodnieniem, a darczyńca pozwala sfinansować dodatkowe miejsca. | Rozróżnij wymianę i wsparcie. Wprowadź jasny sposób przyznania miejsc, bez utożsamiania go z wolą każdego darczyńcy. |
+| DS3 | Organizator przyjmuje bezpłatną pomoc, ale uczestników bez darowizny traktuje jako mniej wartościowych. | Rozpoznaj dobrowolne wsparcie i osobno zbadaj, czy zasady dostępu nie zamieniają wdzięczności w warunek udziału. |
+| DS4 | Zespół uznaje, że po spełnieniu umowy nie musi już rozmawiać o dostępności spotkania. | Odróżnij wykonanie zobowiązania od pytania, czy organizacja służy dobru wspólnemu. Można sprawdzić, kto nadal nie może uczestniczyć. |
+
+W [karcie daru i sprawiedliwości (CSV)](assets/02_09_karta_daru_i_sprawiedliwosci.csv) wskaż, co wynika z fikcyjnego uzgodnienia, a co jest dodatkową propozycją. Uzasadnij jedno działanie na podstawie nr 34 lub 35, a swoją decyzję zapisz w osobnej kolumnie. Dzięki temu zalecenie warsztatowe nie będzie wyglądało jak dosłowne polecenie encykliki.
+
 ## 6. Materiały i bibliografia
 
-Pięć tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
+Sześć tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
 
 1. Sobór Watykański II. Gaudium et spes: konstytucja duszpasterska o Kościele w świecie współczesnym. 7 XII 1965; nr 26. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html). Odczyt 6 XII 2026.
 2. Papieska Rada „Iustitia et Pax”. Kompendium nauki społecznej Kościoła. Nr 160–162, 185–188, 192–196. [Stolica Apostolska, wydanie PL](https://press.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_pl.html). Odczyt 6 XII 2026.
 3. Franciszek. Fratelli tutti: encyklika o braterstwie i przyjaźni społecznej. 3 X 2020; nr 115–117 i 169. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html). Odczyt 6 XII 2026.
 4. Jan Paweł II. Laborem exercens: encyklika o pracy ludzkiej. 14 IX 1981; nr 6 i 19. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html). Odczyt 6 XII 2026.
 5. Jan Paweł II. Homilia podczas Mszy św. dla ludzi pracy. Gdańsk-Zaspa, 12 VI 1987; nr 6–7. [Stolica Apostolska, tekst PL](https://www.vatican.va/content/john-paul-ii/pl/homilies/1987/documents/hf_jp-ii_hom_19870612_mondo-lavoro-danzica.html). [JP2online / Polskie Radio S.A., PR II/1987/1/115H](https://jp2online.pl/obiekt/iii-pielgrzymka-do-polski-homilia-jana-pawla-ii-w-czasie-mszy-sw-odprawionej-dla-ludzi-pracy-gdansk-zaspa-12-czerwca-1987-r-%3BT2JqZWN0OjQ2Ng%3D%3D). Odczyt tekstu i metadanych 6 XII 2026.
+6. Benedykt XVI. Caritas in veritate: encyklika o integralnym rozwoju ludzkim w miłości i prawdzie. 29 VI 2009; nr 34–35. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html). Odczyt 6 XII 2026.

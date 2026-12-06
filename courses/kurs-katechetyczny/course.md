@@ -105,7 +105,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.9. Społeczna nauka Kościoła i jej źródła
 - Plik: `02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md`
-- Status: [częściowy szkic źródłowy](02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md) · [Karta decyzji CSV](assets/02_09_karta_decyzji_spolecznej.csv) · [11 pytań GIFT](question-bank/02_09.gift) · [Karta udziału w decyzji](assets/02_09_karta_udzialu_w_decyzji.csv) · [Homilia i wariant tekstowy](02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md#51-gdańsk-zaspa-1987-od-godności-osoby-do-solidarności); rozbudowa i recenzja otwarte.
+- Status: [częściowy szkic źródłowy](02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md) · [Karta decyzji CSV](assets/02_09_karta_decyzji_spolecznej.csv) · [13 pytań GIFT](question-bank/02_09.gift) · [Karta udziału w decyzji](assets/02_09_karta_udzialu_w_decyzji.csv) · [Karta daru i sprawiedliwości](assets/02_09_karta_daru_i_sprawiedliwosci.csv) · [Homilia i wariant tekstowy](02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md#51-gdańsk-zaspa-1987-od-godności-osoby-do-solidarności); rozbudowa i recenzja otwarte.
 
 #### 2.10. Teologia systematyczna, moralna, pastoralna i duchowości
 - Plik: `02_10_teologia_systematyczna_moralna_pastoralna_i_duchowosci.md`
