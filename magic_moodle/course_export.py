@@ -114,6 +114,9 @@ def _normalize_explicit_visibility(mapping: Any, context: str) -> None:
 
 
 def _activity_manifest(activity: Activity) -> dict[str, Any]:
+    for field in ("config", "resource"):
+        if not isinstance(getattr(activity, field), dict):
+            raise ValueError(f"Aktywność {activity.ref!r}: pole {field!r} musi być obiektem.")
     if not isinstance(activity.content, dict) or any(
         not isinstance(ref, str) or not ref.strip() or not isinstance(text, str)
         for ref, text in activity.content.items()

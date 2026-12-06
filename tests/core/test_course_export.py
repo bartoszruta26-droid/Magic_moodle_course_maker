@@ -949,3 +949,27 @@ def test_export_requires_section_and_activity_names_without_replacing_manifest(t
     exported = json.loads(export_course_json(replace(course, sections=(valid,)), target).read_bytes())
     assert exported["sections"][0]["name"] == " Rozdział ł "
     assert exported["sections"][0]["activities"][0]["name"] == " Ćwiczenie "
+
+
+def test_export_requires_activity_objects_without_replacing_manifest(tmp_path):
+    from dataclasses import replace
+
+    import pytest
+
+    course = _course(tmp_path)
+    target = tmp_path / "manifest.json"
+    initial = export_course_json(course, target).read_bytes()
+    section = course.sections[0]
+    activity = section.activities[0]
+
+    for field in ("config", "resource"):
+        for bad in (None, [], ["value"], "tekst", False):
+            altered = replace(activity, **{field: bad})
+            with pytest.raises(ValueError, match=rf"page\.md.*{field}"):
+                export_course_json(replace(course, sections=(replace(section, activities=(altered,)),)), target)
+            assert target.read_bytes() == initial
+            assert not list(tmp_path.glob(".manifest.json.*.tmp"))
+
+    data = json.loads(initial)["sections"][0]["activities"][0]
+    assert isinstance(data["config"], dict)
+    assert isinstance(data["resource"], dict)
