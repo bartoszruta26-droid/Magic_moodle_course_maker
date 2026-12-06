@@ -374,6 +374,21 @@ Porównaj WS1 i WS2, korzystając z [karty wykonania i zdolności (CSV)](materia
 
 Źródło: World Health Organization. International Classification of Functioning, Disability and Health: ICF. Geneva: WHO; 2001. [Wprowadzenie, opis wykonania i zdolności](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=19). Wydanie EN, materiał metodyczny WHO; odczyt 6 XII 2026.
 
+#### 8.4.2. WHODAS 2.0: ostatnie 30 dni to nie pojedyncza obserwacja
+
+WHODAS 2.0 opisuje trudności w funkcjonowaniu w okresie ostatnich 30 dni. To inne pytanie niż „co udało się zrobić podczas dzisiejszej obserwacji?”. WHO udostępnia m.in. wersje 12- i 36-pozycyjne oraz formularze do samooceny, wywiadu i oceny przez inną osobę. W zapisie warto podać datę, wersję, tryb oraz kto odpowiadał. **Wywiad prowadzony przez specjalistę nie staje się oceną przez osobę trzecią, jeśli w wywiadzie odpowiada sama oceniana osoba.** Przy zestawianiu dwóch zapisów sprawdź najpierw, czy odnoszą się do porównywalnych okien czasu i czy zmienił się sposób uzyskania danych. Nakładające się okna nie reprezentują niezależnych okresów.
+
+| Karta fikcyjna | Co wiadomo? | Czego nie należy dopowiadać? |
+| --- | --- | --- |
+| WD1. Udana czynność dzisiaj | Na zajęciach osoba samodzielnie odnalazła jedną informację. W wywiadzie mówi o częstych trudnościach w poprzednich 30 dniach. | Obserwacja nie unieważnia wywiadu. Oba wpisy odpowiadają na różne pytania. |
+| WD2. Osoba bliska widzi część dnia | Bliski jest obecny w weekendy i mówi, że wtedy nie zauważył trudności. | To nie jest obserwacja całego okresu ani dowód, że w dni robocze trudności nie było. |
+| WD3. Powtórzenie po tygodniu | Dwa kwestionariusze wykonano w odstępie siedmiu dni. Każdy odnosi się do poprzednich 30 dni. | Okna częściowo się pokrywają. Nie przypisuj różnicy wyłącznie temu, co zaszło od pierwszego wywiadu. |
+| WD4. Zmiana trybu i wersji | Pierwszy zapis to samoocena 12-pozycyjna, drugi to formularz 36-pozycyjny z odpowiedziami opiekuna. | Nie interpretuj samej różnicy liczb jako poprawy lub pogorszenia. Odnotuj zmianę wersji, trybu i osoby odpowiadającej. |
+
+**Ćwiczenie:** uzupełnij [kartę okresu i źródła odpowiedzi (CSV)](materialy/16_3_karta_whodas_czas_i_zrodlo.csv). W WD1 napisz osobne zdanie dla obserwacji i relacji. W WD3 ułóż dwa okna na osi czasu. W WD4 wskaż, co trzeba zweryfikować przed porównaniem. Karta jest autorska, nie zawiera pytań kwestionariusza, nie służy punktacji ani rozpoznaniu. Brak standardowego pomiaru nie opóźnia zgłoszenia świeżej, niepokojącej zmiany.
+
+**Źródło metodyczne:** Üstün TB, Kostanjsek N, Chatterji S, Rehm J, editors. [Measuring health and disability: manual for WHO Disability Assessment Schedule (WHODAS 2.0)](https://www.who.int/publications-detail-redirect/measuring-health-and-disability-manual-for-who-disability-assessment-schedule-%28-whodas-2.0%29). Geneva: World Health Organization; 2010. Instrukcje dotyczące wersji, osoby odpowiadającej i okresu odwołania; materiał anglojęzyczny, odczyt 6 XII 2026.
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.

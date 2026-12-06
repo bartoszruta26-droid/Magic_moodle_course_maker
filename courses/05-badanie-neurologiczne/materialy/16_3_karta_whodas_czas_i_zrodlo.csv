@@ -1,0 +1,5 @@
+id,obserwacja_lub_pomiar,okres,zrodlo,granica_wniosku
+WD1,Jedna udana czynność i relacja o trudnościach,Dzisiaj oraz poprzednie 30 dni,Obserwator i osoba oceniana,Nie sprowadzaj dwóch różnych informacji do jednego wyniku
+WD2,Brak zauważonych trudności,Weekendy,Osoba bliska,Nie obserwowano dni roboczych
+WD3,Dwa kwestionariusze w odstępie siedmiu dni,Każdy dotyczy poprzednich 30 dni,Sprawdź formularze,Okna zachodzą na siebie
+WD4,Samoocena 12 pozycji i ocena opiekuna 36 pozycji,Zapisz daty obu formularzy,Osoba oceniana i opiekun,Wersja i respondent są różni
