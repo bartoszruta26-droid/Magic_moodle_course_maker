@@ -922,3 +922,30 @@ def test_export_requires_text_course_identity_and_description_without_replacing_
         assert data["description"] == description
         assert data["full_name"] == " Kurs "
         assert data["short_name"] == " TEST "
+
+
+def test_export_requires_section_and_activity_names_without_replacing_manifest(tmp_path):
+    from dataclasses import replace
+
+    import pytest
+
+    course = _course(tmp_path)
+    target = tmp_path / "manifest.json"
+    initial = export_course_json(course, target).read_bytes()
+    section = course.sections[0]
+    activity = section.activities[0]
+
+    for value in (None, 42, False, " \t"):
+        invalid = replace(section, name=value)
+        with pytest.raises(ValueError, match=r"s1.*name"):
+            export_course_json(replace(course, sections=(invalid,)), target)
+        assert target.read_bytes() == initial
+        invalid = replace(section, activities=(replace(activity, name=value),))
+        with pytest.raises(ValueError, match=r"page\.md.*name"):
+            export_course_json(replace(course, sections=(invalid,)), target)
+        assert target.read_bytes() == initial
+
+    valid = replace(section, name=" Rozdział ł ", activities=(replace(activity, name=" Ćwiczenie "),))
+    exported = json.loads(export_course_json(replace(course, sections=(valid,)), target).read_bytes())
+    assert exported["sections"][0]["name"] == " Rozdział ł "
+    assert exported["sections"][0]["activities"][0]["name"] == " Ćwiczenie "
