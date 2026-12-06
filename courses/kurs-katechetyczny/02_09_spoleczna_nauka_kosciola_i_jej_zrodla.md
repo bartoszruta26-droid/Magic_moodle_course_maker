@@ -209,9 +209,22 @@ W [*Dilexi te*, nr 3 i 87](https://www.vatican.va/content/leo-xiv/pl/apost_exhor
 
 Na [karcie pomocy i sprawczości (CSV)](assets/02_09_karta_pomocy_i_sprawczosci.csv) zapisz: **doraźna odpowiedź**, **decyzja, którą można współtworzyć**, **granica dobrowolności**. Dla UP1 przygotuj jedno zaproszenie bez presji. Dla UP4 napisz jedno zdanie, które nie myli obecności jednej osoby z reprezentacją całej grupy. Treść adhortacji stanowi punkt wyjścia; scenariusze są fikcyjnymi zastosowaniami dydaktycznymi, nie regułami kwalifikacji do pomocy.
 
+### 5.12. Wolność religijna: zaproszenie, udział i odmowa
+
+W [*Dignitatis humanae*, nr 2 i 10](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), Sobór Watykański II wiąże wolność religijną z godnością osoby oraz dobrowolnością aktu wiary. Punkt 2 dotyczy wolności od przymusu, zarówno w działaniu prywatnym, jak i publicznym, z zachowaniem właściwych granic. Nie chodzi wyłącznie o możliwość odmowy: można także dobrowolnie wyrażać wiarę samemu lub z innymi. Punkt 10 odnosi tę zasadę wprost do aktu wiary. W ćwiczeniu nie rozstrzygamy prawa państwowego ani reguł działania określonej instytucji. Sprawdzamy, czy osoby znają przedmiot zaproszenia i mogą odpowiedzieć swobodnie, również przy różnicy oczekiwań.
+
+| Karta | Fikcyjna sytuacja | Co należy rozróżnić |
+| --- | --- | --- |
+| WR1 | Po zebraniu ogłoszono dobrowolną modlitwę; przewodniczący pyta publicznie, kto odmówi. | Formalna dobrowolność może nie wystarczyć. Nie żądaj publicznego uzasadnienia; pozwól po prostu nie wziąć udziału. |
+| WR2 | Część pełnoletnich uczestników sama prosi o możliwość wspólnej modlitwy po zakończeniu zajęć. | Dobrowolne wyrażanie wiary jest czymś innym niż zobowiązanie wszystkich. Jasno oddziel zajęcia od późniejszej modlitwy. |
+| WR3 | Ktoś chce wysłuchać wykładu o nabożeństwie, ale nie chce wykonywać jego gestów. | Obserwacja dydaktyczna nie jest deklaracją wiary. Ustal sposób realizacji celu bez wymogu wykonania aktu religijnego. |
+| WR4 | Uczestnik przyjął kiedyś zaproszenie do modlitwy, a dziś odmawia. | Zgoda na jedno spotkanie nie jest zgodą na stałe. Zachowaj możliwość zmiany decyzji bez upokarzania i publicznego etykietowania. |
+
+Na [karcie wolności religijnej (CSV)](assets/02_09_karta_wolnosci_religijnej.csv) wskaż, co jest zaproszeniem, co dobrowolnym udziałem, a co presją mimo słów o dobrowolności. Dla WR2 napisz komunikat, który nie ukrywa religijnego charakteru spotkania i nie domniemywa zgody. Dla WR3 oddziel sprawdzaną wiedzę od osobistego aktu wiary. Karty są fikcyjną wykładnią dydaktyczną; nie zastępują nauczania soborowego.
+
 ## 6. Materiały i bibliografia
 
-Dziesięć tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
+Jedenaście tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
 
 1. Sobór Watykański II. Gaudium et spes: konstytucja duszpasterska o Kościele w świecie współczesnym. 7 XII 1965; nr 26 i 43. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html). Odczyt 6 XII 2026.
 2. Papieska Rada „Iustitia et Pax”. Kompendium nauki społecznej Kościoła. Nr 160–162, 185–188, 192–196. [Stolica Apostolska, wydanie PL](https://press.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_pl.html). Odczyt 6 XII 2026.
@@ -224,3 +237,4 @@ Dziesięć tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do
 9. Franciszek. Evangelii Gaudium: adhortacja apostolska o głoszeniu Ewangelii w dzisiejszym świecie. 24 XI 2013; nr 231–233. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html). Odczyt 6 XII 2026.
 
 10. Leon XIV. Dilexi te: adhortacja apostolska o miłości do ubogich. 4 X 2025; nr 3 i 87. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/leo-xiv/pl/apost_exhortations/documents/20251004-dilexi-te.html). Odczyt 6 XII 2026.
+11. Sobór Watykański II. Dignitatis humanae: deklaracja o wolności religijnej. 7 XII 1965; nr 2 i 10. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html). Odczyt 6 XII 2026.
