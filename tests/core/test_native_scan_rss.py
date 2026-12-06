@@ -25,3 +25,12 @@ def test_native_requires_explicit_binary():
         rss.observe("rust", 1024)
     with pytest.raises(ValueError):
         rss.observe("unknown", 1024)
+
+
+def test_duplicate_rss_receipt_keys_rejected():
+    import json
+    from magic_moodle.native_scan_rss import _unique_pairs
+    import pytest
+    with pytest.raises(ValueError, match="Duplicate RSS receipt key"):
+        json.loads('{"worker_peak_rss_bytes": 1, "worker_peak_rss_bytes": 2}',
+                   object_pairs_hook=_unique_pairs)

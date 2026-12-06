@@ -2,6 +2,9 @@
 
 Each invocation measures a fresh Python worker and its optional CLI child.
 The separate process peaks are not summed: they are not simultaneous samples.
+Linux ru_maxrss may include inherited high-water marks after fork/exec.
+These values include process startup, fixture allocation and runtime overhead;
+they are not incremental allocations or a simultaneous process-tree peak.
 This is a scan-only observation, not a full-pipeline qualification.
 """
 from __future__ import annotations
@@ -52,6 +55,15 @@ def worker(backend, size, binary=None):
             "result": expected}
 
 
+def _unique_pairs(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError("Duplicate RSS receipt key.")
+        result[key] = value
+    return result
+
+
 def observe(backend, size, binary=None):
     if backend not in BACKENDS:
         raise ValueError("Unknown backend.")
@@ -63,8 +75,10 @@ def observe(backend, size, binary=None):
     completed = subprocess.run(args, capture_output=True, check=True, timeout=60)
     if len(completed.stdout) > 4096 or completed.stderr.strip():
         raise ValueError("Invalid RSS observation receipt.")
-    row = json.loads(completed.stdout)
-    if row["backend"] != backend or row["input_bytes"] != size:
+    row = json.loads(completed.stdout, object_pairs_hook=_unique_pairs)
+    if not isinstance(row, dict) or set(row) != {"backend", "input_bytes", "input_sha256", "worker_peak_rss_bytes", "child_peak_rss_bytes", "result"}:
+        raise ValueError("Invalid RSS observation receipt fields.")
+    if row["backend"] != backend or type(row["input_bytes"]) is not int or row["input_bytes"] != size:
         raise ValueError("RSS observation identity mismatch.")
     data = fixture(size)
     if row["input_sha256"] != hashlib.sha256(data).hexdigest() or row["result"] != python_scan(data)[1]:
@@ -76,6 +90,8 @@ def observe(backend, size, binary=None):
         raise ValueError("Missing worker RSS.")
     if backend in ("rust", "cpp", "cpp_asm") and not row["child_peak_rss_bytes"]:
         raise ValueError("Missing CLI child RSS.")
+    if backend not in ("rust", "cpp", "cpp_asm") and row["child_peak_rss_bytes"] != 0:
+        raise ValueError("Unexpected CLI child RSS.")
     return row
 
 
@@ -103,7 +119,10 @@ def main():
               "scope": "isolated_linux_worker_and_cli_child_peak_rss_not_simultaneous",
               "binary_sha256": {name: hashlib.sha256(path.read_bytes()).hexdigest()
                                 for name, path in paths.items() if path is not None},
-              "rows": rows, "authorization": "none"}
+              "rows": rows, "limitations": ["ru_maxrss_may_include_inherited_high_water_mark",
+                              "includes_startup_fixture_and_runtime_overhead",
+                              "not_incremental_allocation_or_process_tree_peak"],
+              "authorization": "none"}
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     print(json.dumps({"rss_observations": len(rows)}))
