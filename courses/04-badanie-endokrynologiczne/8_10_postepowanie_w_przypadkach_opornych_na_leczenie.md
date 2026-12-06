@@ -177,6 +177,22 @@ Rozróżnij **wynik podstawowy**, **wynik z określonego punktu próby** i **opi
 
 Uzupełnij [kartę kortyzolu w próbie stymulacyjnej (CSV)](materialy/8_10_karta_kortyzolu_w_probie_stymulacyjnej.csv), zapisując osobno treść raportu i brakującą przesłankę. Jeśli etap lub metoda nie są udokumentowane, nazwij brak i przekaż go zespołowi prowadzącemu zamiast rekonstruować protokół.
 
+
+### 3.12. HbA1c i glikemia: metoda oznaczenia jest częścią sprawdzanej rozbieżności
+
+Gdy kolejne wyniki glikemii i HbA1c znacznie się rozchodzą, nie zakładaj z góry, że pomylono się w jednym określonym badaniu albo że udokumentowano brak odpowiedzi na leczenie. Wytyczne ADA [14, pkt 2.3–2.4] opisują potrzebę wyjaśnienia utrwalonej i znacznej rozbieżności, w tym możliwości problemu z którymś oznaczeniem. W dokumentacji przechowuj pierwotne wyniki, jednostki, daty i zakres czasu, do którego odnoszą się obserwacje. Zgłoszenie rozbieżności nie wskazuje samo w sobie jej przyczyny.
+
+**Dwa pytania do rozdzielenia:** (1) Czy określony wariant hemoglobiny może zakłócać daną metodę HbA1c? (2) Czy inna okoliczność zmienia relację między HbA1c a glikemią, np. przez zmianę czasu życia krwinek? Odpowiedź dotycząca działania metody dla jednego wariantu nie odpowiada na drugie pytanie. Tabela NGSP [15] odnosi wpisy do konkretnych metod i wskazanych wariantów. Informacja „nie opisano interferencji” bez nazwania pary metoda–wariant nie potwierdza braku zakłócenia w danym przypadku.
+
+| Karta | Fikcyjna sytuacja | Co można przekazać |
+| --- | --- | --- |
+| HG1 | Raporty HbA1c i glikemii są rozbieżne; przy HbA1c nie wpisano metody. | Opisz rozbieżność i brak metody. Nie przypisuj jej niepotwierdzonemu wariantowi hemoglobiny. |
+| HG2 | W karcie wykonano adnotację „brak interferencji dla wariantu X”, ale dotyczy innej metody niż w raporcie. | Wskaż niezgodne metody. Nie przenoś adnotacji do właściwego wyniku. |
+| HG3 | Laboratorium odniosło się do konkretnej pary metoda–wariant. W wywiadzie odnotowano odrębną okoliczność wpływającą na obrót krwinek. | Zachowaj osobno obie informacje. Adnotacja o metodzie nie wyklucza ograniczenia biologicznego. |
+| HG4 | Porównanie opiera się na jednym odczycie glikemii, bez powtarzalnej rozbieżności. | Zapisz obserwację i ograniczenie zakresu. Nie przedstawiaj jednego odczytu jako utrwalonego wzorca. |
+
+W [karcie metody HbA1c (CSV)](materialy/8_10_karta_metody_hba1c.csv) zapisz trzy pozycje: czego dowodzi raport, czego nie wiadomo i co wymaga wyjaśnienia przez zespół lub laboratorium. Źródła mają kontekst amerykański. Ćwiczenie nie ustala diagnozy, progów, wskazań do powtórzenia badania ani zmiany leczenia.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -203,5 +219,9 @@ Uzupełnij [kartę kortyzolu w próbie stymulacyjnej (CSV)](materialy/8_10_karta
 12. Bornstein SR, Allolio B, Arlt W, et al. Diagnosis and Treatment of Primary Adrenal Insufficiency: an Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2016;101(2):364–389. [doi:10.1210/jc.2015-1710](https://doi.org/10.1210/jc.2015-1710). Wybrane aspekty dokumentacji i metod oznaczenia, wydanie EN; odczyt 6 XII 2026.
 
 13. Javorsky BR, Raff H, Carroll TB, et al. New Cutoffs for the Biochemical Diagnosis of Adrenal Insufficiency after ACTH Stimulation using Specific Cortisol Assays. J Endocr Soc. 2021;5(4):bvab022. [doi:10.1210/jendso/bvab022](https://doi.org/10.1210/jendso/bvab022). Badanie porównawcze metod, EN; odczyt 6 XII 2026. Przywołano zależność między metodą i interpretacją, nie progi kliniczne.
+
+14. American Diabetes Association Professional Practice Committee. 2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S27–S49. [doi:10.2337/dc26-s002](https://doi.org/10.2337/dc26-s002). Pkt 2.3–2.4; odczyt 6 XII 2026.
+
+15. National Glycohemoglobin Standardization Program. [HbA1c Assay Interferences](https://ngsp.org/interf.asp). Tabela metod i wariantów; odczyt 6 XII 2026. Materiał techniczny EN; nie stanowi oceny indywidualnego wyniku.
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.

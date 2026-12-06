@@ -1,0 +1,5 @@
+id,zapis,metoda,wariant_lub_inny_kontekst,granica_wniosku
+HG1,"utrwalona rozbieżność raportów","nie podano","nie podano","nie przypisuj przyczyny bez danych"
+HG2,"adnotacja o braku interferencji","adnotacja i raport wskazują różne metody","wariant X fikcyjny","nie przenoś adnotacji między metodami"
+HG3,"komentarz dla określonej pary metoda–wariant","wpisana","odrębna okoliczność dotycząca krwinek","ocena metody nie wyklucza zmienionej relacji HbA1c do glikemii"
+HG4,"jeden odczyt glikemii","nie dotyczy wniosku o powtarzalności","brak serii","jeden odczyt nie potwierdza utrwalonej rozbieżności"
