@@ -45,3 +45,15 @@
 ~Żeby dodać ponownie tę samą grupę uczestników do analizy.#To podwójne liczenie.
 ~Bo wtedy nie trzeba wskazywać źródła konkretnego wyniku.#Każdy wynik powinien być identyfikowalny.
 }
+
+::NAT_1_7_ZO_01::U trzech spośród czterdziestu obserwowanych osób wystąpiło łącznie siedem zdarzeń. Jaki jest odsetek osób ze zdarzeniem? {
+=Trzy spośród czterdziestu, czyli siedem i pół procent.#Licznik obejmuje osoby, nie powtórzenia zdarzeń.
+~Siedem spośród czterdziestu, czyli siedemnaście i pół procent.#Ten licznik zawiera zdarzenia, nie osoby.
+~Nie można policzyć odsetka, bo nie znamy czasu narażenia każdej osoby.#Dla opisanego odsetka znamy licznik i mianownik; czas narażenia jest potrzebny do miary tempa.
+}
+
+::NAT_1_7_ZO_02::Dwie grupy mają po siedem zdarzeń, ale nie podano liczby osób z przynajmniej jednym zdarzeniem. Co zapisać? {
+=Równa jest liczba zdarzeń, nie potwierdzono równego odsetka osób.#Powtórzenia mogą dotyczyć tych samych uczestników.
+~Odsetki osób w grupach są takie same.#Nie podano potrzebnych liczników.
+~Obie grupy mają po siedem osób ze zdarzeniem.#W raporcie nie podano liczby osób.
+}

@@ -179,6 +179,21 @@ flowchart TD
 ```
 
 
+### 1.7.24.1. Ile osób miało zdarzenie, a ile było zdarzeń?
+
+W podsumowaniu badania **liczba osób z co najmniej jednym zdarzeniem** i **łączna liczba zdarzeń** odpowiadają na różne pytania. Jedna osoba może zgłosić zdarzenie kilka razy. Dla odsetka osób zachowaj licznik, opis mianownika i okno obserwacji w każdej grupie. Dla miary tempa występowania zdarzeń potrzebny jest również czas, przez który uczestnicy byli narażeni na ich wystąpienie. Samej liczby zgłoszeń nie zapisuj jako odsetka osób ani jako tempa. Oddziel też obserwację zdarzenia od oceny, czy było ono spowodowane badaną interwencją.
+
+| Karta | Fikcyjna tabela | Co liczymy lub czego brakuje |
+| --- | --- | --- |
+| ZO1 | W tej samej grupie obserwowano 40 osób. U trzech odnotowano łącznie siedem zdarzeń w cztery tygodnie. | Odsetek osób z przynajmniej jednym zdarzeniem to 3/40 = 7,5%. Siedem to liczba zdarzeń, nie liczba osób. |
+| ZO2 | Obie grupy mają po trzy osoby z przynajmniej jednym zdarzeniem. W tym samym oknie i z użyciem tego samego narzędzia oceniono odpowiednio 40 i 60 osób. | Zapisz 3/40 = 7,5% i 3/60 = 5%. Te opisy nie rozstrzygają, czy różnica jest przypadkowa lub przyczynowa. |
+| ZO3 | Dwie grupy mają po siedem zgłoszeń; dostępne są tylko zbiorcze liczby zgłoszeń i różne czasy obserwacji. | Nie można porównać odsetków osób; do porównania tempa potrzeba porównywalnego pomiaru czasu narażenia i definicji zdarzenia. |
+| ZO4 | W jednej grupie wpisano „0”, w drugiej pole pozostawiono puste i nie opisano sposobu zbierania danych. | W pierwszej sprawdź, co liczono i u ilu osób. W drugiej nie zastępuj nieznanego wyniku zerem. |
+
+W [karcie zdarzeń i osób (CSV)](media/1_7_karta_zdarzen_i_osob.csv) uzupełnij jedno zdanie, które da się obronić wyłącznie na podstawie tabeli. Dla ZO3 nazwij konkretny brak. W badaniach terapii komplementarnych sam brak zdarzeń w małej próbie nie potwierdza bezpieczeństwa.
+
+**Źródło metodyczne:** Junqueira DR i wsp. CONSORT Harms 2022 statement, explanation, and elaboration. BMJ. 2023;381:e073725. [Wyjaśnienia o zdarzeniach nawrotowych i czasie obserwacji](https://www.bmj.com/content/381/bmj-2022-073725). Odczyt 6 XII 2026. Standard dotyczy raportowania badań randomizowanych. Fikcyjne liczby służą wyłącznie nauce czytania, nie ocenie klinicznej.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.

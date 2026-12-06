@@ -1,0 +1,5 @@
+id,zdarzenia,osoby_ze_zdarzeniem,mianownik_ocenionych,brak_do_sprawdzenia,zdanie_uczestnika
+ZO1,7,3,40,brak dla podanego odsetka,
+ZO2,nie podano,w obu grupach po 3,40 i 60,sprawdź porównywalność obserwacji,
+ZO3,w obu grupach po 7,nie podano,nie podano,liczniki osób i czas narażenia,
+ZO4,0 lub puste pole,nie wiadomo,nie podano,definicja zera i sposób zbierania danych,
