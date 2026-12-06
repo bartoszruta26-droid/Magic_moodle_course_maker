@@ -1,0 +1,5 @@
+id,obserwacja,pytanie,granica
+MP1,Różne rozkłady doświadczenia,Czy doświadczenie może zmieniać efekt względny?,Nie ustalono kierunku błędu
+MP2,Różny moment pomiaru,Czy wyniki odpowiadają na to samo pytanie?,Nie utożsamiaj dwóch terminów pomiaru
+MP3,Brak prób B–C i danych o możliwym modyfikatorze,Co można sprawdzić bez zamkniętej pętli?,Brak porównania nie potwierdza zgodności
+MP4,Porównania dają różne nieprecyzyjne oszacowania,Jakie jest źródło rozbieżności i jej niepewność?,Nie wybieraj wyniku według oczekiwań

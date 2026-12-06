@@ -404,6 +404,21 @@ flowchart LR
  B -. Porównanie pośrednie .- C
 ```
 
+### 1.7.38.1. Wspólna kontrola to początek, nie dowód porównywalności
+
+**Cel:** rozpoznać, kiedy szacunek pośredni B–C jest możliwy do wyliczenia, ale jego interpretacja wymaga sprawdzenia przechodniości. Próby A–B i A–C tworzą ścieżkę między B a C. Przed odczytaniem wyniku zapytaj, czy uczestnicy obu zestawów prób mogliby co do istotnych cech trafić do wspólnego badania A–B–C. Porównaj definicje interwencji, wynik i moment pomiaru, a następnie rozkład cech, które mogą **zmieniać względny efekt**. Czynnik rokujący o wyniku nie musi być takim modyfikatorem.
+
+| Karta | Fikcyjna sytuacja | Co można wnioskować |
+| --- | --- | --- |
+| MP1 | W A–B uczestnicy mają krótkie doświadczenie z zadaniem, w A–C znacznie dłuższe. Protokół przeglądu wskazuje doświadczenie jako możliwy modyfikator. | Szacunek da się policzyć, ale trzeba ocenić różnicę rozkładów i odnotować ograniczenie. Sama różnica nie przesądza o kierunku błędu. |
+| MP2 | W A–B wynik mierzono po zakończeniu zajęć, w A–C trzy miesiące później. Obydwie tabele nazywają wynik „poprawą”. | Najpierw ustal, czy w ogóle jest to ten sam cel analizy. Nie podstawiaj wyniku krótkoterminowego za odległy. |
+| MP3 | Brak prób B–C, a w próbach A–C nie opisano podejrzewanego modyfikatora. | Nie można porównać wyniku bezpośredniego z pośrednim w pętli A–B–C. Brak danych nie potwierdza przechodniości. |
+| MP4 | Są też próby B–C. Oszacowania bezpośrednie i pośrednie różnią się, a oba są nieprecyzyjne. | Sprawdź wielkość i niepewność rozbieżności, zgodność definicji, cechy prób i ryzyko błędu. Nie wybieraj wyniku tylko dlatego, że lepiej pasuje do oczekiwań. |
+
+**Ćwiczenie:** uzupełnij [kartę porównań pośrednich (CSV)](media/1_7_karta_porownan_posrednich.csv). Dla MP1 wskaż dane potrzebne do porównania rozkładów. Dla MP3 rozdziel „nie można sprawdzić w tej pętli” od „wykazano zgodność”. W obu przypadkach jednozdaniowy wniosek ma zawierać ograniczenie. To ćwiczenie oceny raportu, nie zalecenie wyboru interwencji.
+
+**Źródło metodyczne:** Hutton B, Salanti G, Caldwell DM, et al. The PRISMA extension statement for reporting of systematic reviews incorporating network meta-analyses of health care interventions: checklist and explanations. Ann Intern Med. 2015;162(11):777–84. [doi:10.7326/M14-2385](https://www.prisma-statement.org/nma). Zob. również [Cochrane Handbook, rozdział 11.3](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-11) w sprawie oceny przechodniości. Odczyt 6 XII 2026.
+
 ## 1.7.39. Ocena ekonomiczna
 
 Analiza kosztowej efektywności porównuje dodatkowe koszty i dodatkowe wyniki. Hipotetyczny program kosztujący dodatkowo 2000 zł i przynoszący 0,1 QALY daje iloraz 20 000 zł/QALY. Nie przesądza to o finansowaniu: potrzebne są właściwa perspektywa, horyzont czasowy, analiza niepewności i ocena alternatyw.
