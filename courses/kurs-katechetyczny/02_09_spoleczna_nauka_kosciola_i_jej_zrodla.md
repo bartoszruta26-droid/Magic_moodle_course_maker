@@ -265,6 +265,21 @@ Na [karcie solidarności i zasad (CSV)](assets/02_09_karta_solidarnosci_i_zasad.
 
 **Źródło:** Franciszek. *Fratelli tutti*. Encyklika o braterstwie i przyjaźni społecznej. 3 października 2020; 241, 250–252. [Tekst polski Stolicy Apostolskiej](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 6 XII 2026.
 
+### 5.16. Dialog przed nieodwracalną decyzją
+
+W [*Laudato si’*, nr 183–185][ls-16], Franciszek rozważa sposób dochodzenia do decyzji o możliwych skutkach dla środowiska i dobra wspólnego. Analiza ma zacząć się wraz z projektem; potrzebne są przejrzyste informacje, przesłanki do porównania wariantów i udział osób, których będą dotyczyć skutki. Udział nie kończy się przy pierwszej decyzji: przewidziano także późniejszą kontrolę. To uzupełnia §5.4. Tam pytanie brzmiało „kto poniesie koszt?”, tutaj: „kiedy i w jaki sposób te osoby mogą jeszcze wpłynąć na rozwiązanie?”.
+
+| Karta | Fikcyjna sytuacja | Co należy rozróżnić? |
+| --- | --- | --- |
+| PD1 | Parafia podpisała już umowę, a na zebraniu pyta mieszkańców, czy wolą inny wariant. | Oddziel informowanie o rozstrzygnięciu od konsultacji, która może jeszcze zmienić decyzję. Ujawnij, co pozostaje otwarte. |
+| PD2 | Dla jednej wersji prac podano koszt rozpoczęcia, dla drugiej jedynie koszt utrzymania. | Zestaw warianty na wspólnej podstawie i zaznacz brakujące dane. Nie zastępuj porównania dwiema nieporównywalnymi liczbami. |
+| PD3 | Fundacja publikuje zaproszenie, lecz osoby bez poczty elektronicznej nie mają jak zgłosić problemu z dostępem. | Odróżnij ogłoszenie od realnej możliwości udziału. Zaproponuj także prosty kanał niewymagający internetu. |
+| PD4 | Po otwarciu miejsca pracy sprawdzono zużycie energii, ale nie wrócono do zgłoszeń o hałasie objętych wcześniejszym uzgodnieniem. | Oceń nie tylko deklarowany cel, lecz także obiecany sposób kontroli skutków. Wskaż odpowiedzialną osobę, termin i kanał odpowiedzi. |
+
+**Ćwiczenie:** [karta dialogu przed decyzją](assets/02_09_karta_dialogu_przed_decyzja.csv). Każda grupa rozdziela: co jest już rozstrzygnięte, co może się zmienić i jaki dowód pozwoli wrócić do tej decyzji później. Odpowiedzi są przykładami pracy z nauczaniem społecznym, nie wykładnią przepisów środowiskowych ani oceną rzeczywistej inwestycji.
+
+[ls-16]: https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
+
 ## 6. Materiały i bibliografia
 
 Dwanaście tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
@@ -275,7 +290,7 @@ Dwanaście tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do
 4. Jan Paweł II. Laborem exercens: encyklika o pracy ludzkiej. 14 IX 1981; nr 6 i 19. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html). Odczyt 6 XII 2026.
 5. Jan Paweł II. Homilia podczas Mszy św. dla ludzi pracy. Gdańsk-Zaspa, 12 VI 1987; nr 6–7. [Stolica Apostolska, tekst PL](https://www.vatican.va/content/john-paul-ii/pl/homilies/1987/documents/hf_jp-ii_hom_19870612_mondo-lavoro-danzica.html). [JP2online / Polskie Radio S.A., PR II/1987/1/115H](https://jp2online.pl/obiekt/iii-pielgrzymka-do-polski-homilia-jana-pawla-ii-w-czasie-mszy-sw-odprawionej-dla-ludzi-pracy-gdansk-zaspa-12-czerwca-1987-r-%3BT2JqZWN0OjQ2Ng%3D%3D). Odczyt tekstu i metadanych 6 XII 2026.
 6. Benedykt XVI. Caritas in veritate: encyklika o integralnym rozwoju ludzkim w miłości i prawdzie. 29 VI 2009; nr 34–35. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html). Odczyt 6 XII 2026.
-7. Franciszek. Laudato si’: encyklika poświęcona trosce o wspólny dom. 24 V 2015; nr 139 i 156–159. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html). Odczyt 6 XII 2026.
+7. Franciszek. Laudato si’: encyklika poświęcona trosce o wspólny dom. 24 V 2015; nr 139, 156–159 i 183–185. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html). Odczyt 6 XII 2026.
 8. Leon XIV. Magnifica humanitas: encyklika o trosce o sobę ludzką w dobie sztucznej inteligencji. 15 V 2026; nr 65–67. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/leo-xiv/pl/encyclicals/documents/20260515-magnifica-humanitas.html). Odczyt 6 XII 2026.
 9. Franciszek. Evangelii Gaudium: adhortacja apostolska o głoszeniu Ewangelii w dzisiejszym świecie. 24 XI 2013; nr 231–233. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html). Odczyt 6 XII 2026.
 
