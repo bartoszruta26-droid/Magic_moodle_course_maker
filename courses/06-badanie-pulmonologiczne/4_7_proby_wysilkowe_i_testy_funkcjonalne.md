@@ -36,11 +36,24 @@ flowchart TD
 | WY3 | W podsumowaniu jest ergometr i wartości mocy, brak opisu wymiany gazowej. | Potwierdzono rodzaj wysiłku i moc. Nie dopisuj pomiaru VO₂ ani nazwy CPET bez pełnej dokumentacji. |
 | WY4 | Raport opisuje zakończenie przed czasem i podaje przyczynę. | Zachowaj rzeczywisty czas, zarejestrowane dane i przyczynę. Nie oznaczaj protokołu jako ukończonego zgodnie z planem. |
 
-**Ćwiczenie:** uzupełnij [kartę odczytu próby wysiłkowej (CSV)](materialy/4_7_karta_odczytu_proby_wysilkowej.csv) i [4 pytania GIFT](question-bank/4_7.gift). Przy WY1 nazwij, która obserwacja jest nieobecna. Przy WY4 oddziel decyzję o zakończeniu od przyczyny opisanej w raporcie. W rzeczywistej pracowni kwalifikacja, przeciwwskazania, monitorowanie i decyzja o przerwaniu należą do właściwie przeszkolonego zespołu zgodnie z lokalną procedurą.
+**Ćwiczenie:** uzupełnij [kartę odczytu próby wysiłkowej (CSV)](materialy/4_7_karta_odczytu_proby_wysilkowej.csv) i [6 pytań GIFT](question-bank/4_7.gift). Przy WY1 nazwij, która obserwacja jest nieobecna. Przy WY4 oddziel decyzję o zakończeniu od przyczyny opisanej w raporcie. W rzeczywistej pracowni kwalifikacja, przeciwwskazania, monitorowanie i decyzja o przerwaniu należą do właściwie przeszkolonego zespołu zgodnie z lokalną procedurą.
+
+### 4.7.3.1. Dwie próby marszowe: odnotuj warunki przed porównaniem
+
+Sam wynik w metrach nie opisuje całej próby. W porównaniu powtarzanych raportów 6MWT zwróć uwagę na przebieg trasy, sposób przekazywania wskazówek, odnotowane pomoce do chodzenia oraz warunki korzystania z tlenu, jeśli miało to zastosowanie. To pola do odczytu dokumentacji, nie instrukcja zmiany sprzętu lub tlenoterapii. Standard ERS/ATS [1] opisuje wpływ metodyki na wynik i efekt uczenia się przy powtarzaniu 6MWT i ISWT. Wyższy drugi wynik nie dowodzi więc samodzielnie poprawy po leczeniu. Efekt uczenia się jest możliwym wyjaśnieniem, nie rozpoznaniem przyczyny u danej osoby.
+
+| Karta | Fikcyjna para raportów | Jak ograniczyć wniosek |
+| --- | --- | --- |
+| PM1 | Pierwszy i drugi 6MWT odbyły się tego samego dnia przy zapisanych tych samych warunkach; drugi dystans jest dłuższy. | Zapisz oba dystanse i kolejność. Zaznacz możliwość efektu uczenia się, nie przypisując mu całej różnicy. |
+| PM2 | Oba raporty opisują 6MWT, ale zmienił się układ trasy. | Zachowaj wyniki osobno i nazwij zmianę warunków; nie wyciągaj wniosku z samych metrów. |
+| PM3 | Pierwszy raport opisuje użycie pomocy do chodzenia, drugi nic o niej nie mówi. | Brak wpisu oznacz jako brak informacji, nie jako próbę bez pomocy. |
+| PM4 | Podsumowanie podaje tylko lepszy wynik z dwóch prób i nie wskazuje, z której pochodzi. | Odróżnij wybrany wynik od obu wyników źródłowych. Bez pierwotnego zapisu nie odtwarzaj kolejności. |
+
+W [karcie porównania powtórzeń (CSV)](materialy/4_7_karta_porownania_powtorzen.csv) zapisz: metodę, kolejność, warunki wspólne i różnice oraz ograniczony wniosek. Rozróżnij „warunki się zmieniły” (PM2) od „warunków nie udokumentowano” (PM3). Decyzja o wykonaniu lub powtórzeniu próby należy do właściwego zespołu; ćwiczenie nie ustala progów ani zaleceń klinicznych.
 
 ## 4.7.4. Materiał tekstowy i bibliografia
 
-Do zajęć wystarczą tabele, karta i dwa dokumenty wydawców. Nagranie demonstracyjne i jego dostępna polska alternatywa pozostają do doboru. Do dalszej rozbudowy: porównanie powtarzanych protokołów, warunki kontroli jakości, recenzja kliniczna i import Moodle.
+Do zajęć wystarczą tabele, karta i dwa dokumenty wydawców. Nagranie demonstracyjne i jego dostępna polska alternatywa pozostają do doboru. Do dalszej rozbudowy: warunki kontroli jakości innych prób, recenzja kliniczna i import Moodle.
 
 1. Holland AE, Spruit MA, Troosters T, et al. An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease. Eur Respir J. 2014;44(6):1428–1446. [doi:10.1183/09031936.00150314](https://doi.org/10.1183/09031936.00150314). EN; standard międzynarodowy odnoszący się tu do dorosłych z przewlekłą chorobą układu oddechowego. Odczyt 6 XII 2026.
 2. Radtke T, Crook S, Kaltsakas G, et al. ERS statement on standardisation of cardiopulmonary exercise testing in chronic lung diseases. Eur Respir Rev. 2019;28(154):180101. [doi:10.1183/16000617.0101-2018](https://doi.org/10.1183/16000617.0101-2018). EN; stanowisko dotyczące narastających prób CPET w określonym kontekście klinicznym. Odczyt 6 XII 2026.

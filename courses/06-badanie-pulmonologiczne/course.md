@@ -242,7 +242,7 @@
 
 ### 4.7. Próby wysiłkowe i testy funkcjonalne
 
-[Otwórz szkic 4.7](4_7_proby_wysilkowe_i_testy_funkcjonalne.md) · [Karta odczytu próby (CSV)](materialy/4_7_karta_odczytu_proby_wysilkowej.csv) · [4 pytania GIFT](question-bank/4_7.gift)
+[Otwórz szkic 4.7](4_7_proby_wysilkowe_i_testy_funkcjonalne.md) · [Karta odczytu próby (CSV)](materialy/4_7_karta_odczytu_proby_wysilkowej.csv) · [6 pytań GIFT](question-bank/4_7.gift) · [Karta porównania powtórzeń (CSV)](materialy/4_7_karta_porownania_powtorzen.csv)
 
 - Test 6-minutowego marszu
 - Próba wahadłowa i próby na ergometrze

@@ -21,3 +21,15 @@
 ~Oznaczyć próbę jako ukończoną w pełnym czasie.#To przeczy raportowi.
 ~Pominąć powód i zapisać tylko wynik.#Przyczyna zakończenia ma znaczenie dla odczytu.
 }
+
+::PULM_4_7_PM_01::Drugi 6MWT tego samego dnia ma dłuższy dystans przy porównywalnych warunkach. Co wynika z dokumentacji? {
+=Drugi wynik był wyższy, a efekt uczenia się jest jednym z możliwych wyjaśnień.#Sama różnica nie przypisuje zmiany leczeniu.
+~Na pewno poprawiła się choroba podstawowa.#Tego nie ustalono z dwóch pomiarów.
+~Cała różnica musi wynikać z uczenia się.#Możliwość nie rozstrzyga przyczyny w danym przypadku.
+}
+
+::PULM_4_7_PM_02::W drugim raporcie zabrakło wzmianki o pomocy używanej przy chodzeniu. Co wpisujesz? {
+=Nie odnotowano użycia ani braku pomocy w drugiej próbie.#Brak wpisu nie przesądza warunków.
+~Druga próba na pewno odbyła się bez pomocy.#Brak zapisu nie jest obserwacją.
+~Na pewno użyto tej samej pomocy co wcześniej.#Nie wolno uzupełniać braku domysłem.
+}
