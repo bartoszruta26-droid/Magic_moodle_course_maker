@@ -265,6 +265,21 @@ Samoistna poprawa, nawroty i sezonowość mogą wpływać na wynik obserwacji. W
 
 Minimalna istotna różnica zależy od narzędzia, populacji i kontekstu. Średnia różnica między grupami nie jest tym samym co odsetek osób osiągających istotną poprawę. W hipotetycznym badaniu różnica 1 punktu na skali 0–100 może być statystycznie istotna, lecz mieć niewielkie znaczenie praktyczne. Interpretacja powinna obejmować przedział ufności oraz szkody.
 
+### 1.7.33.1. Ta sama średnia nie oznacza tej samej liczby osób z poprawą
+
+W poniższych fikcyjnych danych większa dodatnia liczba oznacza poprawę w umownej skali. Na potrzeby rachunku przyjęto co najmniej trzy punkty poprawy na osobę. **To nie jest próg kliniczny.** W badaniu rzeczywistym sprawdź, dla jakiego narzędzia, populacji i czasu uzasadniono granicę, na czym oparto jej znaczenie dla pacjenta i czy zapisano ją z góry. Progu opisującego zmianę u jednej osoby nie przykładaj mechanicznie do różnicy średnich między grupami.
+
+| Karta | Dane do odczytu | Wniosek ograniczony do danych |
+| --- | --- | --- |
+| SR1 | Grupa A: zmiany 2, 2, 2, 2. Grupa B: 0, 0, 4, 4. | Średnia poprawa to po 2 punkty. Przy założonym progu wynik osiągnęło 0/4 osób w A i 2/4 w B. |
+| SR2 | Jedyny wynik w streszczeniu to średnia poprawa 2 punkty. | Odsetka osób osiągających próg nie da się odtworzyć z samej średniej. |
+| SR3 | W grupie B za granicę przyjęto 3 punkty dopiero po obejrzeniu danych. | Nazwij analizę eksploracyjną. Nie traktuj jej jak sprawdzenia ustalonej uprzednio hipotezy. |
+| SR4 | W jednej grupie są cztery osoby, ale wynik końcowy zapisano tylko dla trzech: 0, 3 i 3. | Dwie z trzech ocenionych osób osiągnęły próg. Nie przypisuj czwartej osobie ani poprawy, ani jej braku bez uzasadnionych założeń. |
+
+W [karcie średniej i odpowiedzi (CSV)](media/1_7_karta_sredniej_i_odpowiedzi.csv) oddziel wynik grupowy od wyniku indywidualnego. Dla SR1 podaj jednocześnie średnie i odsetki, a dla SR4 nazwij mianownik. Dane nie wystarczają do oceny skuteczności ani bezpieczeństwa konkretnej metody.
+
+**Źródło metodyczne:** U.S. Food and Drug Administration. [Patient-Focused Drug Development: Incorporating Clinical Outcome Assessments Into Endpoints for Regulatory Decision-Making](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/patient-focused-drug-development-incorporating-clinical-outcome-assessments-endpoints-regulatory). Kwiecień 2023, amerykański projekt Guidance 4, nieprzeznaczony do wdrożenia. Przywołano rozróżnienie między zmianą u osoby a wynikiem grupowym. Odczyt 6 XII 2026.
+
 ## 1.7.34. Miary czasu do zdarzenia
 
 Krzywe Kaplana–Meiera szacują prawdopodobieństwo pozostawania bez zdarzenia przy uwzględnieniu obserwacji cenzorowanych. Iloraz hazardów nie jest bezpośrednio ilorazem ryzyka w określonym terminie. Interpretacja modelu proporcjonalnych hazardów wymaga oceny jego założeń. W komunikacji z pacjentem warto podawać również ryzyko bezwzględne w określonym czasie.

@@ -1,0 +1,5 @@
+id,material_fikcyjny,grupa_a,grupa_b,ograniczenie,zdanie_uczestnika
+SR1,Równe średnie,2;2;2;2,0;0;4;4,granica fikcyjna 3 punkty,
+SR2,Tylko średnia,średnia 2,brak danych,brak rozkładu indywidualnego,
+SR3,Granica wybrana po danych,brak danych,granica 3 po odczycie,wynik eksploracyjny,
+SR4,Niepełna obserwacja,0;3;3;brak,brak danych,mianownik ocenionych 3,

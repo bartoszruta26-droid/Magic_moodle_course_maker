@@ -57,3 +57,15 @@
 ~Odsetki osób w grupach są takie same.#Nie podano potrzebnych liczników.
 ~Obie grupy mają po siedem osób ze zdarzeniem.#W raporcie nie podano liczby osób.
 }
+
+::NAT_1_7_SR_01::Dwie grupy mają średnią zmianę po 2 punkty. Co to mówi o liczbie osób, które poprawiły się o co najmniej 3 punkty? {
+=Bez rozkładu lub odrębnych liczników nie znamy tej liczby.#Druga miara dotyczy osób przekraczających granicę, nie średniej.
+~W obu grupach na pewno nikt nie osiągnął trzech punktów.#Średnia poniżej granicy nie wyklucza wyników powyżej niej.
+~Liczby osób w obu grupach muszą być jednakowe.#Równe średnie nie ustalają kształtu rozkładów.
+}
+
+::NAT_1_7_SR_02::W czteroosobowej grupie zmierzono trzy osoby, dwie osiągnęły granicę poprawy. Jaki opis jest uzasadniony? {
+=Dwie z trzech ocenionych osób spełniły warunek; wynik czwartej nieznany.#Jawny mianownik nie utożsamia braku wyniku z brakiem poprawy.
+~Potwierdzono poprawę dwóch z czterech i brak poprawy u pozostałych.#Jednej z czterech osób nie oceniono.
+~Brak danych czwartej osoby nie ma znaczenia dla opisu.#Brak może zmieniać interpretację odsetka.
+}
