@@ -89,6 +89,8 @@ def measure(runners, size, repetitions=30):
     line = "Pytanie Żółć {=A ~B}\n".encode()
     data = line * (size // len(line)) + b"a" * (size % len(line))
     expected = python_scan(data)
+    if "python" in runners:
+        raise ValueError("Reference backend cannot be overridden.")
     all_runners = {"python": python_scan, **runners}
     keys = list(all_runners)
     samples = {key: [] for key in keys}
@@ -111,16 +113,22 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--rust", type=Path, required=True)
     parser.add_argument("--cpp", type=Path, required=True)
+    parser.add_argument("--cpp-library", type=Path)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     runners = {"rust": lambda d: native_scan(args.rust, d),
                "cpp": lambda d: native_scan(args.cpp, d),
                "cpp_asm": lambda d: native_scan(args.cpp, d, asm=True)}
+    library = args.cpp_library.resolve(strict=True) if args.cpp_library else None
+    if library is not None:
+        from .native_cpp_ffi import CppFFIScan
+        runners.update(cpp_ffi=CppFFIScan(library), asm_ffi=CppFFIScan(library, asm=True))
     count = compare(runners)
     result = {"source_sha": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
               "python": platform.python_version(), "platform": platform.platform(),
               "semantic_cases_passed": count, "reports": [measure(runners, size) for size in (1024, 1048576, 8388608)],
-              "scope": "UTF8_and_byte_count_only_including_subprocess_overhead",
+              "cpp_library_sha256": hashlib.sha256(library.read_bytes()).hexdigest() if library else None,
+              "scope": "UTF8_and_LF_scan_CLI_includes_startup_FFI_excludes_library_load" if library else "UTF8_and_byte_count_only_including_subprocess_overhead",
               "decision": "measurement_only_no_native_backend_activation"}
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n", encoding="utf-8")

@@ -36,3 +36,14 @@ def test_native_success_receipt_rejects_duplicate_keys_and_stderr(tmp_path, monk
         monkeypatch.setattr(subprocess, "run", lambda *a, **k: subprocess.CompletedProcess(a, 0, output, stderr))
         with pytest.raises(ValueError):
             native_scan(binary, b"x")
+
+
+def test_reference_backend_cannot_be_overridden():
+    with pytest.raises(ValueError, match="Reference backend"):
+        measure({"python": python_scan}, 1024)
+
+
+def test_multiple_ffi_variants_have_paired_samples():
+    row = measure({"cpp_ffi": python_scan, "asm_ffi": python_scan}, 1024)
+    assert set(row["timings"]) == {"python", "cpp_ffi", "asm_ffi"}
+    assert all(len(value["samples_ns"]) == 30 for value in row["timings"].values())
