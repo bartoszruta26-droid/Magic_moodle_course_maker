@@ -202,6 +202,21 @@ W stanowisku ERS [2] oceny odczuwanej duszności i zmęczenia nóg są odrębnym
 
 **Ćwiczenie:** na [karcie objawów w skali Borga (CSV)](materialy/4_7_karta_objawow_borg.csv) wypisz przedmiot, skalę i fazę. Dla BG2 oznacz nieznane pola. Dla BG4 podaj dwa zdania: o odnotowanej ocenie i o ograniczeniu jej porównania z inną próbą. Wszystkie dane są fikcyjne. Karta służy analizie raportów, nie jest instrukcją przeprowadzania próby, interpretacji progów ani diagnozowania.
 
+### 4.7.3.12. Moc na cykloergometrze i pobór tlenu to dwa różne wyniki
+
+**Cel ćwiczenia:** wskazać, która kolumna opisuje zewnętrzne obciążenie mechaniczne (WR, w W), a która odpowiedź organizmu (V̇O₂, np. w L/min). W raporcie CPET ustal protokół, fazę i chwilę lub okno uśredniania każdej wartości. Stanowisko ERS wymienia osobno szczytową moc i szczytowy pobór tlenu. Odczyty opisane jako „szczytowe” nie muszą pochodzić z jednej chwili; ich iloraz nie jest nachyleniem zależności V̇O₂ od WR. Analiza nachylenia wymaga serii pomiarów i opisanej metody, a nie dzielenia dwóch maksimów.
+
+| Karta | Fikcyjny zapis | Co można napisać na podstawie zapisu |
+| --- | --- | --- |
+| MT1 | 0 W dodatkowego obciążenia w fazie pedałowania bez obciążenia; V̇O₂ 0,48 L/min. | Zerowe nastawione obciążenie nie oznacza zerowego zużycia tlenu ani spoczynku. Zachowaj nazwę fazy. |
+| MT2 | 100 W przy końcu narastania; V̇O₂peak 1,42 L/min z okna kończącego się 20 s wcześniej. | Podaj osobno obie wartości i ich odniesienia czasowe; nie przypisuj całego okna V̇O₂ do ostatnich 100 W. |
+| MT3 | WR 70 W i V̇O₂ 1,05 L/min z tego samego etapu w raporcie; innych par nie ma. | Można opisać ten etap. Jedna para wartości nie wystarcza do wyznaczenia nachylenia. |
+| MT4 | Udokumentowano WRpeak 95 W; kanał wymiany gazowej oznaczony jako technicznie nieocenialny. | Podaj moc i przyczynę braku wyniku V̇O₂, bez podstawiania zera ani szacowania szczytowego poboru tlenu z samych W. |
+
+[Karta CSV](./materialy/4_7_karta_mocy_i_poboru_tlenu.csv). Wszystkie liczby są fikcyjne. Karta ćwiczy odczyt dokumentacji, nie ustala protokołu, normy ani kryteriów diagnostycznych. Porównanie różnych prób wymaga zgodności pytania i metodyki, nie tylko tych samych jednostek.
+
+**Źródło:** Radtke T, Crook S, Kaltsakas G, et al. ERS statement on standardisation of cardiopulmonary exercise testing in chronic lung diseases. Eur Respir Rev. 2019;28(154):180101. doi:[10.1183/16000617.0101-2018](https://doi.org/10.1183/16000617.0101-2018). Tabela 4 i część o interpretacji; stanowisko europejskie, nie lokalna instrukcja wykonywania próby.
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.

@@ -1,0 +1,5 @@
+id,faza,moc_W,pobor_tlenu_L_min,odniesienie_czasu,dozwolony_wniosek
+MT1,pedałowanie bez dodatkowego obciążenia,0,0.48,wspólna faza,0 W nie oznacza braku zużycia tlenu
+MT2,faza narastająca,100,1.42,okno V̇O₂ kończy się 20 s przed osiągnięciem 100 W,zapisz oddzielne odniesienia czasowe
+MT3,etap wspólny dla obu odczytów,70,1.05,wspólny etap,nie obliczaj nachylenia z jednej pary
+MT4,szczyt mocy,95,,kanał gazowy technicznie nieocenialny,nie podstawiaj zera ani nie szacuj V̇O₂ z W
