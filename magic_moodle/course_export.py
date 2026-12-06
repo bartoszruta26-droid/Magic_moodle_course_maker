@@ -104,6 +104,15 @@ def _require_export_content(activity: Activity) -> None:
         raise ValueError(f"Zasób {activity.ref!r}: brak zawartości załącznika.")
 
 
+def _normalize_explicit_visibility(mapping: Any, context: str) -> None:
+    """Normalize the known flag on a copy already converted to JSON data."""
+    if isinstance(mapping, dict) and "visible" in mapping:
+        visible = mapping["visible"]
+        if type(visible) not in (int, bool) or visible not in (0, 1):
+            raise ValueError(f"{context}: pole 'visible' musi mieć wartość 0, 1 albo logiczną.")
+        mapping["visible"] = int(visible)
+
+
 def _activity_manifest(activity: Activity) -> dict[str, Any]:
     if not isinstance(activity.content, dict) or any(
         not isinstance(ref, str) or not ref.strip() or not isinstance(text, str)
@@ -112,11 +121,7 @@ def _activity_manifest(activity: Activity) -> dict[str, Any]:
         raise ValueError(f"Aktywność {activity.ref!r}: nazwy źródeł i ich treść muszą być tekstem; nazwy nie mogą być puste.")
     _require_export_content(activity)
     config = _json_value(activity.config)
-    if isinstance(config, dict) and "visible" in config:
-        visible = config["visible"]
-        if type(visible) not in (int, bool) or visible not in (0, 1):
-            raise ValueError(f"Aktywność {activity.ref!r}: pole 'visible' musi mieć wartość 0, 1 albo logiczną.")
-        config["visible"] = int(visible)
+    _normalize_explicit_visibility(config, f"Aktywność {activity.ref!r}")
     return {
         "type": activity.kind,
         "ref": activity.ref,
@@ -150,6 +155,9 @@ def course_manifest(course: Course) -> dict[str, Any]:
         visible = section.visible
         if visible is not None and (type(visible) is not int or visible not in (0, 1)):
             raise ValueError(f"Sekcja {section.id!r}: pole 'visible' musi mieć wartość 0 albo 1.")
+    metadata = _json_value(course.metadata)
+    if isinstance(metadata, dict):
+        _normalize_explicit_visibility(metadata.get("course"), f"Kurs {course.short_name!r}")
     return {
         "format": FORMAT,
         "format_version": FORMAT_VERSION,
@@ -157,7 +165,7 @@ def course_manifest(course: Course) -> dict[str, Any]:
             "full_name": course.full_name,
             "short_name": course.short_name,
             "description": course.description,
-            "metadata": _json_value(course.metadata),
+            "metadata": metadata,
         },
         "sections": [
             {

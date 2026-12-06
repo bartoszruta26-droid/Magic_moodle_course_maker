@@ -862,3 +862,37 @@ def test_export_normalizes_explicit_activity_visibility_without_inventing_a_defa
     export_course_json(course, destination)
     actual = json.loads(destination.read_bytes())["sections"][0]["activities"][0]["config"]
     assert "visible" not in actual
+
+
+def test_export_normalizes_explicit_course_visibility_and_preserves_legacy_absence(tmp_path):
+    import pytest
+
+    course = _course(tmp_path)
+    source = tmp_path / "course.yaml"
+    original = source.read_text(encoding="utf-8")
+    destination = tmp_path / "manifest.json"
+    initial = export_course_json(course, destination).read_bytes()
+    assert "visible" not in json.loads(initial)["course"]["metadata"]["course"]
+
+    def load_with_visibility(value):
+        source.write_text(
+            original.replace("description:", f"  visible: {value}\ndescription:", 1),
+            encoding="utf-8",
+        )
+        return load_course(tmp_path)
+
+    for raw in ("null", "'0'", "'false'", "0.0", "2", "-1"):
+        with pytest.raises(ValueError, match=r"Kurs.*visible"):
+            export_course_json(load_with_visibility(raw), destination)
+        assert destination.read_bytes() == initial
+
+    for raw, expected, raw_type in (
+        ("false", 0, bool), ("0", 0, int), ("true", 1, bool), ("1", 1, int),
+    ):
+        variant = load_with_visibility(raw)
+        exported = json.loads(export_course_json(variant, destination).read_bytes())
+        actual = exported["course"]["metadata"]["course"]["visible"]
+        assert type(actual) is int and actual == expected
+        assert type(variant.metadata["course"]["visible"]) is raw_type
+
+    assert to_course_json(load_with_visibility("false")) == to_course_json(load_with_visibility("0"))
