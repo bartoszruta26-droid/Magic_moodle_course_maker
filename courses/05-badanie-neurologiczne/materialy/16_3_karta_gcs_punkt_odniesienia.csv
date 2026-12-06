@@ -1,0 +1,5 @@
+id,zrodlo_sprzed_zdarzenia,pierwszy_zapis_po_zdarzeniu,pozniejszy_zapis,wniosek
+PO1,"karta 08:00: E4 V4 M6","12:10: E3 V4 M6","nie podano","zapisz różnicę w E i pochodzenie obu ocen"
+PO2,"relacja opiekuna: zwykle odpowiadała krótkimi zdaniami","ocena z 12:10","nie podano","relacja o funkcjonowaniu, GCS przed zdarzeniem nieustalone"
+PO3,"brak danych","14:05; nagłówek baseline","14:25","14:05 to pierwsza ocena po zdarzeniu, nie stan przed zdarzeniem"
+PO4,"nie podano","pełny zapis E V M","V-NT z podaną przyczyną","bez porównania sum; ocenialne E i M tylko w porównywalnych warunkach"

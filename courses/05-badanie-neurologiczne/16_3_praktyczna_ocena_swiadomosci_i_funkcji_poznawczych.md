@@ -355,6 +355,22 @@ Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?
 
 **Klucz:** dostępna jest obserwacja skutecznego wykonania zadania w obu zapisach, ale B dotyczy dodatkowej demonstracji i innego kanału odpowiedzi. Nie wiadomo, czy osoba wykonałaby je nadal po jednym poleceniu ustnym. Ustal, czy doszło do rzeczywistej zmiany stanu, i porównaj te same warunki, gdy jest to bezpieczne. W aktywności warsztatowej obserwator przyznaje punkt za pozostawienie w notatce także informacji o potrzebnej demonstracji. Sama etykieta „kontakt zachowany” tego warunku nie spełnia.
 
+
+#### 8.5.1. GCS przed zdarzeniem to nie pierwszy zapis po zdarzeniu
+
+**Cel ćwiczenia:** w opisie zmiany odróżnij udokumentowane GCS sprzed zdarzenia, opis zwykłego funkcjonowania oraz pierwszy pomiar wykonany już po zdarzeniu. Podaj czas i źródło każdego wpisu. Jeśli porównujesz dwie oceny, nazwij składowe E, V i M, które rzeczywiście da się porównać, a nie tylko sumę.
+
+W wytycznych NICE dla urazów głowy [12, pkt 1.3.3 i 1.3.5] stan sprzed urazu może mieć znaczenie dla interpretacji GCS; wcześniejszy wynik nie u każdej osoby wynosił 15. To kontekst brytyjskich wytycznych urazowych, a nie próg postępowania dla wszystkich sytuacji ani dla polskiej stacji warsztatowej. Z relacji o tym, że osoba zwykle rozmawiała lub wykonywała określone zadania, **nie odtwarzaj liczby GCS**. Pierwszą ocenę po zdarzeniu można wskazać jako punkt odniesienia dla późniejszych ocen po zdarzeniu, ale nie jako pomiar stanu przed zdarzeniem.
+
+| Karta | Treść fikcyjnej notatki | Co zapisać osobno |
+| --- | --- | --- |
+| PO1 | Karta sprzed zdarzenia zawiera E4 V4 M6. Pierwszy zapis po zdarzeniu zawiera E3 V4 M6. | Podaj pochodzenie i czas obu wpisów oraz różnicę w E. Nie wnioskuj o przyczynie na podstawie różnicy. |
+| PO2 | Opiekun mówi, że przed zdarzeniem osoba zwykle odpowiadała krótkimi zdaniami. Nie ma karty GCS sprzed zdarzenia. | Zachowaj relację i jej źródło. GCS sprzed zdarzenia pozostaje nieustalone. |
+| PO3 | W dokumentacji są oceny z 14:05 i 14:25 po zdarzeniu; pierwszą nazwano „baseline”. | Rozwiń „baseline” jako pierwszy zapis po zdarzeniu. Nie przenoś go wstecz w czasie. |
+| PO4 | W starszym zapisie jest pełny GCS, w nowszym V-NT z udokumentowaną przyczyną. | Nie porównuj sum. E i M porównaj tylko wtedy, gdy były ocenialne i warunki umożliwiają porównanie. |
+
+Wypełnij [kartę punktu odniesienia GCS (CSV)](materialy/16_3_karta_gcs_punkt_odniesienia.csv), a potem odpowiedz na [dwa pytania GIFT](question-bank/16_3_gcs_punkt_odniesienia.gift). Jeśli z notatki nie da się ustalić stanu sprzed zdarzenia, zapisz to wprost. Brak takiej karty nie uzasadnia opóźniania zgłoszenia nowej niepokojącej obserwacji właściwą ścieżką. To warsztat zapisu, nie zadanie samodzielnej kwalifikacji lub wykonywania procedur.
+
 ## 9. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |
@@ -382,5 +398,7 @@ Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?
 10. The 4AT. [4AT Polski](https://www.the4at.com/4at-polskie), [polska karta PDF, wersja 1.0](https://www.the4at.com/wp-content/uploads/2026/07/4AT_Polish_10_PDF.pdf). Materiał źródłowy tłumaczenia i punktacji; zakres użycia określa miejscowa procedura. Dostęp: 3 grudnia 2026.
 
 11. World Health Organization. [International Classification of Functioning, Disability and Health (ICF)](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health). Ramy opisu funkcjonowania i środowiska; w warsztacie nie określa się kwalifikatorów na podstawie pojedynczej obserwacji. Dostęp: 3 grudnia 2026.
+
+12. National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. [Zalecenia 1.3.3 i 1.3.5](https://www.nice.org.uk/guidance/ng232/chapter/recommendations#glasgow-coma-scale). Dostęp: 6 grudnia 2026. Wytyczne brytyjskie dotyczące urazów głowy.
 
 **Do rozbudowy 16.3:** przegląd merytoryczny, dalsza kontrola nagrań oraz test Moodle przed uznaniem lekcji za ukończoną.

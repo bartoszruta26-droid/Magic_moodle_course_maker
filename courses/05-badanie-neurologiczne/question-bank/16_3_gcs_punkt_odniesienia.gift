@@ -1,0 +1,11 @@
+::NEUR_16_3_PO1::Pierwszą ocenę GCS po zdarzeniu nazwano w karcie baseline. Wcześniejszej oceny nie udostępniono. Jak ją nazwać w przekazaniu? {
+=Pierwsza zarejestrowana ocena po zdarzeniu; GCS przed zdarzeniem nieustalone.#Nazwa pola nie zmienia czasu pomiaru.
+~Potwierdzony wynik sprzed zdarzenia.#Pomiar wykonano po zdarzeniu.
+~Wynik sprzed zdarzenia da się wyliczyć z kolejnej oceny.#W szeregu brakuje pomiaru sprzed zdarzenia.
+}
+
+::NEUR_16_3_PO2::Opiekun opisuje zwykły sposób rozmowy przed zdarzeniem, ale nie podaje wyniku skali Glasgow. Co zachować? {
+=Opis funkcjonowania wraz ze źródłem, bez przypisywania wyniku GCS.#Relacja jest przydatna, ale nie dokumentuje oddzielnie składowych skali.
+~Wpisać pełny wynik GCS na podstawie samej rozmowy.#Relacja nie określa wyniku skali.
+~Pominąć relację, ponieważ nie ma punktacji.#Można zachować informację opisową bez przeliczania jej na punkty.
+}
