@@ -189,6 +189,19 @@ W stanowisku ERS [2] obserwacja po wysiłku jest odrębną fazą próby CPET. Pr
 
 **Ćwiczenie:** na [karcie spadku tętna (CSV)](materialy/4_7_karta_spadku_tetna.csv) odróżnij w HR2 czas od wielkości zmiany; w HR3 opisz dwie podstawy odejmowania, a w HR4 wpisz, dlaczego wynik nie został potwierdzony. To ćwiczenie z czytania raportu, nie instrukcja prowadzenia próby ani rozpoznawania przyczyny duszności.
 
+### 4.7.3.11. Oceny objawów w skali Borga: duszność i zmęczenie nóg zapisuj oddzielnie
+
+W stanowisku ERS [2] oceny odczuwanej duszności i zmęczenia nóg są odrębnymi informacjami z próby wysiłkowej. W przykładowym raporcie obie liczby mają wartość tylko wtedy, gdy wiadomo **czego dotyczą, w jakiej skali je zapisano i w której fazie próby je zebrano**. Zapis „Borg 4” nie rozstrzyga, czy osoba oceniała duszność, zmęczenie nóg, czy ogólny wysiłek. Wyniku przy ostatnim obciążeniu nie zastępuje się odczytem po odpoczynku. Ocen objawów nie sumuje się ani nie traktuje jako potwierdzenia przyczyny przerwania próby.
+
+| Karta | Fikcyjna sytuacja | Co można przekazać |
+| --- | --- | --- |
+| BG1 | Przy ostatnim obciążeniu w tym samym formularzu zapisano duszność 4 i zmęczenie nóg 4. | Podaj obie oceny odrębnie. Taka sama liczba nie czyni z nich jednego objawu. |
+| BG2 | „Borg 4 po zakończeniu”. Wpis nie określa objawu ani wersji skali. | Nie przypisuj liczby duszności ani nie porównuj jej z innym wynikiem bez wyjaśnienia. |
+| BG3 | Duszność wpisano przy ostatnim obciążeniu, zmęczenie nóg po minucie odpoczynku. | Zachowaj dwie fazy, nie pokazuj liczb jako pomiarów równoczesnych. |
+| BG4 | Duszność odnotowano liczbowo. Pole zmęczenia nóg jest puste; przyczynę przerwania podano osobno. | Puste pole nie oznacza zera. Przyczyny przerwania nie należy wyprowadzać z jedynej wpisanej oceny. |
+
+**Ćwiczenie:** na [karcie objawów w skali Borga (CSV)](materialy/4_7_karta_objawow_borg.csv) wypisz przedmiot, skalę i fazę. Dla BG2 oznacz nieznane pola. Dla BG4 podaj dwa zdania: o odnotowanej ocenie i o ograniczeniu jej porównania z inną próbą. Wszystkie dane są fikcyjne. Karta służy analizie raportów, nie jest instrukcją przeprowadzania próby, interpretacji progów ani diagnozowania.
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.

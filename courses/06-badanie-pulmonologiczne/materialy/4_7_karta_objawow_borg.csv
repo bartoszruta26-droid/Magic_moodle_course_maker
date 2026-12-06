@@ -1,0 +1,5 @@
+id,dusznosc,zmeczenie_nog,faza,granica
+BG1,4,4,Ostatnie obciążenie,Dwa odrębne objawy
+BG2,,,Po zakończeniu,Objaw i wersja skali nieznane
+BG3,Podano,Podano,Obciążenie i odpoczynek,Oceny nie są równoczesne
+BG4,Podano,,Nasilenie nie ustala przyczyny przerwania,Brak oceny zmęczenia to nie zero
