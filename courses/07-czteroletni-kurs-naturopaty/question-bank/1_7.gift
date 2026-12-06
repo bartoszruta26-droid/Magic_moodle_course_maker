@@ -93,3 +93,15 @@
 ~Definicja na pewno nie zmieniła się od rozpoczęcia badania.#Nie ma wcześniejszej wersji do porównania.
 ~Artykuł jest na pewno niezgodny z protokołem.#Dostępne dokumenty nie dają podstaw do tego wniosku.
 }
+
+::NAT_1_7_KL1::Losowo przydzielono placówki, a w raporcie podano też 240 uczestników. Co jest jednostką losowania? {
+=Placówka.#Liczba osób opisuje inny poziom danych.
+~Każdy z 240 uczestników.#Nie nastąpiło odrębne losowanie każdej osoby.
+~Nie da się ustalić jednostki mimo opisu.#Opis wprost wskazuje przydział placówek.
+}
+
+::NAT_1_7_KL2::Dwa badania mają po 240 osób, ale różną liczbę placówek. Co można wnioskować o precyzji? {
+=Sama liczba uczestników nie wystarcza do porównania precyzji.#Plan klastrowy i sposób analizy wpływają na informację z danych.
+~Precyzja na pewno jest identyczna.#Identyczna liczba osób nie oznacza identycznej struktury badania.
+~Nie trzeba sprawdzać, czy analiza uwzględniała klastry.#Na poziomie osób obserwacje z tego samego klastra mogą być zależne.
+}

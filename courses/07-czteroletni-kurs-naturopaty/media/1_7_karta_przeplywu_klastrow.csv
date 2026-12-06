@@ -1,0 +1,5 @@
+id,jednostka_losowania,klastry,osoby,granica_wniosku
+KL1,placówka,12,240,"240 osób nie oznacza 240 niezależnych losowań"
+KL2,placówka,"6 przydzielonych; 5 analizowanych","nie podano","odnotuj brak klastra bez zgadywania przyczyny"
+KL3,placówka,"4 i 24 w dwóch badaniach","po 240","ta sama liczba osób nie rozstrzyga o precyzji"
+KL4,klaster,"nie podano","raport podaje odsetki","odsetki nie potwierdzają adekwatnej analizy"

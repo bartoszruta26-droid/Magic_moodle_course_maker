@@ -341,6 +341,22 @@ Najpierw odczytaj diagram przepływu badania, następnie tabelę **konkretnego p
 W badaniach klastrowych randomizuje się grupy, np. placówki lub klasy. Wyniki uczestników tego samego klastra mogą być skorelowane. Ignorowanie tej zależności może zaniżać błędy standardowe. Przy równych klastrach przybliżony efekt planu wynosi 1 + (m − 1) × ICC. Dla 20 osób i ICC 0,05 wynosi 1,95. Projekt wymaga odpowiedniego uwzględnienia liczby klastrów i ich zróżnicowania.
 
 
+
+### 1.7.36.1. Policz osobno klastry i uczestników
+
+Najpierw ustal, **co przydzielono losowo**: np. placówkę lub klasę. Następnie odczytaj osobno liczby klastrów i osób na etapach przydziału i analizy. Rozszerzenie CONSORT dla badań klastrowych [1] opisuje raportowanie przepływu na odpowiednich poziomach i potrzebę jasnego wskazania, jak uwzględniono plan klastrowy. Nie zakładaj, że liczba uczestników jest zarazem liczbą niezależnych jednostek losowania.
+
+| Karta | Fikcyjna dokumentacja | Co można stwierdzić |
+| --- | --- | --- |
+| KL1 | Przydzielono losowo 12 placówek. W sumie odnotowano 240 osób. | Placówki są jednostkami losowania. Liczby osób nie pomijaj, ale nie wpisuj „240 losowań”. |
+| KL2 | W jednym ramieniu przydzielono 6 placówek i analizowano 5. Raport nie podaje, co stało się z placówką. | Odnotuj brak całego klastra bez zgadywania przyczyny. Sprawdź osobno liczby osób i zasady analizy. |
+| KL3 | Dwa badania obejmują po 240 osób, jedno w 4, drugie w 24 placówkach. | Sama liczba osób nie ustala porównywalnej precyzji. Potrzebne są m.in. plan, rozkład wielkości grup i opis analizy. |
+| KL4 | Artykuł podaje odsetki uczestników, ale nie opisuje, jak uwzględniono klastry. | Odsetki mogą być informacją opisową. Nie potwierdzają, że niepewność oszacowano odpowiednio do planu. |
+
+W [karcie przepływu klastrów (CSV)](media/1_7_karta_przeplywu_klastrow.csv) zaznacz jednostkę przydziału i poziom, którego dotyczy podana liczba. Dla KL2 zapisz jedno pytanie do autorów. Dla KL3 wyjaśnij, dlaczego dwie identyczne liczby uczestników nie wystarczą do porównania precyzji. Nie oceniaj skuteczności konkretnej metody na podstawie tych fikcyjnych danych.
+
+1. Campbell MK, Piaggio G, Elbourne DR, Altman DG; CONSORT Group. Consort 2010 statement: extension to cluster randomised trials. BMJ. 2012;345:e5661. [doi:10.1136/bmj.e5661](https://www.bmj.com/content/345/bmj.e5661.long). Wydanie EN, stosowane tu wyłącznie do odczytu raportowania badań klastrowych.
+
 ## 1.7.37. Badania krzyżowe
 
 W badaniu krzyżowym uczestnik otrzymuje interwencje w różnych okresach. Konstrukcja jest użyteczna przy względnie stabilnym stanie i odwracalnym efekcie. Efekt przeniesienia, zmiana stanu w czasie oraz kolejność interwencji mogą zaburzać interpretację. Nie należy projektować okresów odstawienia niezbędnego leczenia bez odpowiedniej oceny klinicznej i etycznej.
