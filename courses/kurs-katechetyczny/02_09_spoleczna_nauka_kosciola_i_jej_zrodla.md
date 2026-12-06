@@ -37,12 +37,27 @@ flowchart TD
 | SN3 | Jednorazowe wsparcie dobrze działa, ale ten sam wolontariusz od miesięcy pokrywa koszt dojazdu. | Nazwij koszt i zaproponuj jawny sposób organizacji. Solidarność nie uzasadnia przerzucenia kosztu na jedną osobę bez rozmowy. |
 | SN4 | Notatka głosi, że numer 26 nakazuje wykupić określony sprzęt. | Podaj osobno zasadę z tekstu i uzasadnienie zakupu jako decyzję organizacji; rozważ też alternatywę i warunki dostępności. |
 
-W [karcie decyzji społecznej (CSV)](assets/02_09_karta_decyzji_spolecznej.csv) dopisz po jednym zdaniu na temat źródła, faktu i uzasadnionego wariantu. Po rozmowie odpowiedz na [cztery pytania GIFT](question-bank/02_09.gift). Kryterium wstępnej samokontroli: w każdym przykładzie podaj numer źródła, nie myl decyzji organizacyjnej z cytatem i zaproponuj możliwą do sprawdzenia zmianę.
+W [karcie decyzji społecznej (CSV)](assets/02_09_karta_decyzji_spolecznej.csv) dopisz po jednym zdaniu na temat źródła, faktu i uzasadnionego wariantu. Po rozmowie odpowiedz na [siedem pytań GIFT](question-bank/02_09.gift). Kryterium wstępnej samokontroli: w każdym przykładzie podaj numer źródła, nie myl decyzji organizacyjnej z cytatem i zaproponuj możliwą do sprawdzenia zmianę.
 
-## 5. Materiały i bibliografia
+## 5. Godność pracy: co zmienia spojrzenie na osobę?
 
-Trzy teksty są dostępne bez wideo i stanowią pełną alternatywę do wykonania tego ćwiczenia. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, warsztat pracy i gospodarki oraz niezależny przegląd. Brak importu Moodle.
+W [Laborem exercens, nr 6](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html) Jan Paweł II odróżnia przebieg i narzędzia pracy od jej wymiaru podmiotowego. Ten drugi oznacza, że pracę wykonuje osoba zdolna do odpowiedzialności i działania, a nie tylko jednostka wydajności. Encyklika nie przeciwstawia sprawności i godności. W ćwiczeniu sprawdzamy, czy poprawa wyniku nie odbywa się kosztem osób, których udział pominięto w ocenie. Sam krótszy czas wykonania zadania nie mówi, czy warunki pracy są lepsze.
+
+W [nr 19](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html) wynagrodzenie jest ważnym, ale nie jedynym sprawdzianem sprawiedliwości. Nie jest to przepis pozwalający wyliczyć konkretną stawkę. W ćwiczeniu osobno pytamy o rolę pracownika, uzgodniony zakres i czas obowiązków oraz o zasady wynagrodzenia. Jeżeli trzeba ocenić stosunek pracy w rzeczywistej sytuacji, potrzebne są właściwe źródła prawa i konsultacja; nie rozstrzygamy tego z tekstu encykliki.
+
+| Karta | Fikcyjna sytuacja | Dwie rzeczy do zapisania |
+| --- | --- | --- |
+| GP1 | Po wdrożeniu nowego narzędzia obsługa trwa krócej, ale część przygotowań przeniosła się poza widoczny harmonogram. | Zmianę czasu obsługi i rzeczywisty zakres przygotowań. Zapytaj osoby pracujące, co zmieniło się w ich obowiązkach. |
+| GP2 | Zespół porównuje dwie propozycje wynagrodzenia bez sprawdzenia, czy obejmują takie same obowiązki i dyżury. | Co obejmuje każda propozycja i jakich danych brakuje, by porównać warunki. Nie nazywaj wyższej kwoty automatycznie sprawiedliwą. |
+| GP3 | Katecheta chce uzasadnić kwotę wynagrodzenia bezpośrednio numerem 19. | Zasadę etyczną i miejsce, gdzie zaczyna się odrębna decyzja instytucji. Nie podawaj „stawki z encykliki”. |
+
+**Ćwiczenie w rolach:** osoba przedstawiająca wynik wskazuje jedną korzyść organizacyjną, osoba wykonująca zadanie opisuje jedną zmianę warunków bez danych osobowych, a obserwator oddziela odczyt dokumentu od oceny konkretnej propozycji. W zapisie końcowym nazwij, która uwaga wymaga sprawdzenia i kto może to zrobić. Skorzystaj z [karty warsztatu o pracy (CSV)](assets/02_09_karta_godnosci_pracy.csv).
+
+## 6. Materiały i bibliografia
+
+Cztery teksty są dostępne bez wideo i stanowią pełną alternatywę do wykonania tego ćwiczenia. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
 
 1. Sobór Watykański II. Gaudium et spes: konstytucja duszpasterska o Kościele w świecie współczesnym. 7 XII 1965; nr 26. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html). Odczyt 6 XII 2026.
 2. Papieska Rada „Iustitia et Pax”. Kompendium nauki społecznej Kościoła. Nr 160–162, 185–188, 192–196. [Stolica Apostolska, wydanie PL](https://press.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_pl.html). Odczyt 6 XII 2026.
 3. Franciszek. Fratelli tutti: encyklika o braterstwie i przyjaźni społecznej. 3 X 2020; nr 115–117. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html). Odczyt 6 XII 2026.
+4. Jan Paweł II. Laborem exercens: encyklika o pracy ludzkiej. 14 IX 1981; nr 6 i 19. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html). Odczyt 6 XII 2026.

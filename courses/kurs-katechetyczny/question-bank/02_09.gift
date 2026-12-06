@@ -21,3 +21,21 @@
 ~Przypisać dokumentowi nakaz kupna wybranego sprzętu.#Numer dokumentu nie zawiera takiej instrukcji.
 ~Zrezygnować z uzasadniania własnego wyboru.#Zasada nie zastępuje porównania wariantów.
 }
+
+::KAT_02_09_05:: Co w nr 6 encykliki Laborem exercens oznacza podmiotowy wymiar pracy? {
+=Uwagę na osobę, która wykonuje pracę i podejmuje odpowiedzialne działanie.#Przebieg i narzędzia także się liczą, ale nie zastępują spojrzenia na osobę.
+~Porównanie szybkości dwóch narzędzi.#To opis sposobu wykonywania zadania.
+~Wyłącznie wysokość wynagrodzenia.#Wynagrodzenie to ważny, lecz osobny temat.
+}
+
+::KAT_02_09_06:: Narzędzie skróciło czas obsługi, ale przygotowania nie zostały ujęte w zapisie. Co sprawdzasz? {
+=Łączny zakres obowiązków i zmianę warunków pracy na podstawie rozmowy i danych.#Sam czas jednego etapu nie pokazuje skutku dla osoby pracującej.
+~Wyłącznie czas obsługi po zmianie.#Pomija przeniesione przygotowania.
+~To, czy narzędzie jest nowe.#Wiek narzędzia nie rozstrzyga kwestii obciążenia.
+}
+
+::KAT_02_09_07:: Czy nr 19 encykliki wyznacza stawkę dla fikcyjnego dyżuru? {
+=Nie. Daje kryterium etyczne, a stawka i obowiązki wymagają osobnej oceny.#Nie przedstawiaj decyzji organizacji jako rozstrzygnięcia dokumentu.
+~Tak, o ile dyżur odbywa się w instytucji kościelnej.#Dokument nie podaje stawki dla takiego zadania.
+~Nie, bo wynagrodzenie jest nieistotne dla oceny sprawiedliwości.#Nr 19 przypisuje wynagrodzeniu ważną rolę.
+}
