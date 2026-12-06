@@ -87,3 +87,15 @@
 ~Uznać salę za dostępną na podstawie samego dojazdu.#Dostęp do wejścia nie został potwierdzony.
 ~Przypisać encyklice wybór konkretnej sali.#Źródło podpowiada kryteria, nie wskazuje lokalizacji.
 }
+
+::KAT_02_09_DC1::Bezpłatne zadanie jest dostępne w aplikacji, która nie działa na starszym urządzeniu. Który wynik najlepiej potwierdzi zmniejszenie bariery? {
+=Uczestnik może wykonać równoważne zadanie w sprawdzonym, lżejszym kanale.#Możliwość wykonania jest mocniejszym dowodem niż sam link.
+~Opublikowano ten sam link w jeszcze jednym miejscu.#Link nie usuwa bariery technicznej.
+~Zespół ogłosił, że platforma jest dostępna dla wszystkich.#Deklaracja nie potwierdza działania dla pominiętej grupy.
+}
+
+::KAT_02_09_DC2::Jak odczytać zasadę powszechnego przeznaczenia dóbr w ćwiczeniu o publicznie widocznym pliku? {
+=Rozważ dostęp i społeczną funkcję dobra, a uprawnienie do kopiowania sprawdź osobno.#Zasada moralna nie ustala automatycznie licencji konkretnego pliku.
+~Uznaj każdy publicznie widoczny plik za wolny do skopiowania.#Możność odczytu i prawo do dalszego użycia nie są tym samym.
+~Pomiń wpływ bariery na ludzi, jeżeli istnieje właściciel pliku.#Społeczna funkcja własności pozostaje przedmiotem rozeznania.
+}

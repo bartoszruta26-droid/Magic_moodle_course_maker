@@ -112,9 +112,27 @@ flowchart LR
 
 W [karcie dobra wspólnego i środowiska (CSV)](assets/02_09_karta_dobra_wspolnego_i_srodowiska.csv) oddziel fakt, brakującą informację i propozycję zespołu. Zaznacz, gdzie wniosek jest odczytaniem zasady z encykliki, a gdzie lokalną decyzją. Tekst nie określa norm technicznych ani nie rozstrzyga wskazanych wyborów bez danych.
 
+
+### 5.5. Dostęp do dóbr cyfrowych: kto może naprawdę skorzystać?
+
+**Cel:** wyjaśnij różnicę między prawem własności, społeczną funkcją własności i praktycznym dostępem do dobra. Uzasadnij jedno rozwiązanie organizacyjne, które zmniejsza barierę bez ujawniania danych lub kopiowania cudzej treści bez uprawnienia.
+
+**Źródło kościelne.** Leon XIV w *Magnifica humanitas* [8, nr 65–67] łączy społeczną funkcję własności z zasadą powszechnego przeznaczenia dóbr. Przyznaje własności prywatnej właściwą rolę, ale nie traktuje jej jako bezwzględnej. Odnosi tę zasadę również do wiedzy, infrastruktury i innych dóbr cyfrowych. W dyskusji zaznacz, że encyklika daje kryterium moralnego rozeznania, a nie gotową umowę licencyjną lub nakaz otwarcia konkretnego zbioru danych.
+
+**Zastosowanie autorskie.** Zespół prowadzi w parafii otwarte spotkania formacyjne. Samo opublikowanie adresu platformy nie oznacza jeszcze, że uczestnicy dotrą do treści. Sprawdź bariery ceny, urządzenia, łącza, języka lub sposobu rejestracji. Wskaż realny odpowiednik zadania, niekoniecznie identyczny technicznie. Nie przeciwstawiaj pomocy ochronie prywatności: można poprawić dostęp do materiału bez otwierania list uczestników.
+
+| Karta | Fikcyjna sytuacja | Decyzja do rozważenia | Czego to samo źródło nie rozstrzyga |
+| --- | --- | --- | --- |
+| DC1 | Do bezpłatnej lekcji można wejść tylko z aplikacji niedostępnej na starszym urządzeniu. | Zapewnić lekką wersję treści albo czytelny wydruk z równoważnym zadaniem. | Jaka wersja produktu spełnia określone normy techniczne. |
+| DC2 | Ktoś chce poprawić dostęp, publikując całą listę zapisanych osób i ich odpowiedzi. | Oddzielić publiczne materiały od prywatnych danych; rozważyć bezpieczne podsumowanie bez danych uczestników. | Czy w konkretnym przypadku wolno udostępnić wskazany zbiór. |
+| DC3 | Plik jest publicznie widoczny, ale zespół nie zna zasad dalszego rozpowszechniania. | Odszukać warunki; rozważyć wskazanie legalnego źródła albo przygotowanie własnej alternatywy. | Czy wolno przedrukować lub wgrać plik do kursu. |
+| DC4 | Platforma deklaruje dostęp dla wszystkich, a próba pokazuje, że udział bez szybkiego internetu jest nieskuteczny. | Sprawdzić ukończenie równoważnego zadania z kanału o mniejszych wymaganiach. | Czy jedna próba potwierdza dostęp wszystkim grupom. |
+
+W [karcie dostępu do dóbr cyfrowych (CSV)](assets/02_09_karta_dostepu_do_dobr_cyfrowych.csv) wybierz DC1 i DC3. Dla każdej sytuacji wskaż: **osobę narażoną na pominięcie**, **barierę**, **jedną zmianę** i **dowód, który odróżni realny dostęp od deklaracji**. Porównaj propozycje w parach. Pytanie do dyskusji: czy proponowane rozwiązanie umożliwia udział, czy tylko zwiększa liczbę opublikowanych plików? [Bank 2.9](question-bank/02_09.gift) sprawdza między innymi odróżnienie zasady moralnej od warunków rozpowszechniania.
+
 ## 6. Materiały i bibliografia
 
-Siedem tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
+Osiem tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
 
 1. Sobór Watykański II. Gaudium et spes: konstytucja duszpasterska o Kościele w świecie współczesnym. 7 XII 1965; nr 26. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html). Odczyt 6 XII 2026.
 2. Papieska Rada „Iustitia et Pax”. Kompendium nauki społecznej Kościoła. Nr 160–162, 185–188, 192–196. [Stolica Apostolska, wydanie PL](https://press.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_pl.html). Odczyt 6 XII 2026.
@@ -123,3 +141,4 @@ Siedem tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wyk
 5. Jan Paweł II. Homilia podczas Mszy św. dla ludzi pracy. Gdańsk-Zaspa, 12 VI 1987; nr 6–7. [Stolica Apostolska, tekst PL](https://www.vatican.va/content/john-paul-ii/pl/homilies/1987/documents/hf_jp-ii_hom_19870612_mondo-lavoro-danzica.html). [JP2online / Polskie Radio S.A., PR II/1987/1/115H](https://jp2online.pl/obiekt/iii-pielgrzymka-do-polski-homilia-jana-pawla-ii-w-czasie-mszy-sw-odprawionej-dla-ludzi-pracy-gdansk-zaspa-12-czerwca-1987-r-%3BT2JqZWN0OjQ2Ng%3D%3D). Odczyt tekstu i metadanych 6 XII 2026.
 6. Benedykt XVI. Caritas in veritate: encyklika o integralnym rozwoju ludzkim w miłości i prawdzie. 29 VI 2009; nr 34–35. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html). Odczyt 6 XII 2026.
 7. Franciszek. Laudato si’: encyklika poświęcona trosce o wspólny dom. 24 V 2015; nr 139 i 156–159. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html). Odczyt 6 XII 2026.
+8. Leon XIV. Magnifica humanitas: encyklika o trosce o sobę ludzką w dobie sztucznej inteligencji. 15 V 2026; nr 65–67. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/leo-xiv/pl/encyclicals/documents/20260515-magnifica-humanitas.html). Odczyt 6 XII 2026.
