@@ -973,3 +973,26 @@ def test_export_requires_activity_objects_without_replacing_manifest(tmp_path):
     data = json.loads(initial)["sections"][0]["activities"][0]
     assert isinstance(data["config"], dict)
     assert isinstance(data["resource"], dict)
+
+
+def test_export_requires_metadata_objects_but_preserves_missing_legacy_course_key(tmp_path):
+    from dataclasses import replace
+
+    import pytest
+
+    course = _course(tmp_path)
+    target = tmp_path / "manifest.json"
+    initial = export_course_json(course, target).read_bytes()
+
+    for value in (None, [], ["value"], "tekst", False):
+        with pytest.raises(ValueError, match=r"course\.metadata"):
+            export_course_json(replace(course, metadata=value), target)
+        assert target.read_bytes() == initial
+        with pytest.raises(ValueError, match=r"course\.metadata\.course"):
+            export_course_json(replace(course, metadata={"course": value}), target)
+        assert target.read_bytes() == initial
+        assert not list(tmp_path.glob(".manifest.json.*.tmp"))
+
+    for valid in ({}, {"x-custom": {"state": "draft"}}, {"course": {}}):
+        result = export_course_json(replace(course, metadata=valid), target)
+        assert json.loads(result.read_bytes())["course"]["metadata"] == valid

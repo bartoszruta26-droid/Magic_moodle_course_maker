@@ -170,9 +170,12 @@ def course_manifest(course: Course) -> dict[str, Any]:
         visible = section.visible
         if visible is not None and (type(visible) is not int or visible not in (0, 1)):
             raise ValueError(f"Sekcja {section.id!r}: pole 'visible' musi mieć wartość 0 albo 1.")
+    if not isinstance(course.metadata, dict):
+        raise ValueError("course.metadata musi być obiektem.")
+    if "course" in course.metadata and not isinstance(course.metadata["course"], dict):
+        raise ValueError("course.metadata.course musi być obiektem.")
     metadata = _json_value(course.metadata)
-    if isinstance(metadata, dict):
-        _normalize_explicit_visibility(metadata.get("course"), f"Kurs {course.short_name!r}")
+    _normalize_explicit_visibility(metadata.get("course"), f"Kurs {course.short_name!r}")
     return {
         "format": FORMAT,
         "format_version": FORMAT_VERSION,
