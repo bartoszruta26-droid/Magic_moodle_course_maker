@@ -1,0 +1,23 @@
+::KAT_02_09_SN1::Które uzasadnienie odróżnia dobro wspólne od wyniku głosowania większości? {
+=Zapewniamy dodatkową drogę udziału osobom wyłączonym przez formularz.#Warunki udziału są częścią oceny dobra wspólnego.
+~Zamykamy konsultację, bo większość już głosowała.#Wynik głosowania nie mówi, kto nie mógł uczestniczyć.
+~Uznajemy, że każdy poza większością wyraził sprzeciw.#Brak udziału nie musi oznaczać sprzeciwu.
+}
+
+::KAT_02_09_SN2::Jak zastosować pomocniczość, gdy lokalny zespół nie ma sali? {
+=Pomóc zapewnić salę i pozostawić decyzje o programie zespołowi zdolnemu je podjąć.#Wsparcie umożliwia działanie bez niepotrzebnego przejmowania zadania.
+~Odmówić pomocy, bo sprawa jest lokalna.#Pomocniczość nie wyklucza wsparcia.
+~Przejąć wszystkie decyzje tylko z powodu sfinansowania sali.#Środki i odpowiedzialność za treść można rozdzielić.
+}
+
+::KAT_02_09_SN3::Co warto sprawdzić, gdy zbiorowa pomoc stale obciąża jednego wolontariusza? {
+=Kto ponosi koszty, czy się na nie zgodził i jakie są wspólne warianty.#Działanie solidarne uwzględnia rzeczywisty rozkład ciężarów.
+~Tylko łączną liczbę świadczeń.#Suma świadczeń nie pokazuje, kto ponosi koszty.
+~Przyjąć, że deklaracja solidarności oznacza zgodę na stałe wydatki.#Deklaracja nie zastępuje rozmowy ani zgody.
+}
+
+::KAT_02_09_SN4::Zespół powołuje się na Gaudium et spes, by kupić określony sprzęt. Jaki zapis jest uczciwy? {
+=Oddzielić zasadę dokumentu od decyzji zespołu i jej uzasadnienia.#Dokument kieruje oceną, ale nie rozstrzyga tego zakupu.
+~Przypisać dokumentowi nakaz kupna wybranego sprzętu.#Numer dokumentu nie zawiera takiej instrukcji.
+~Zrezygnować z uzasadniania własnego wyboru.#Zasada nie zastępuje porównania wariantów.
+}
