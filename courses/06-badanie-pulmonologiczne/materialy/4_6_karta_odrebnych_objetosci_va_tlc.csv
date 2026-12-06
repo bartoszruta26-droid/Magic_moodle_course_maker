@@ -1,0 +1,5 @@
+id,va_i_metoda,tlc_i_metoda,warunki,wniosek_cwiczeniowy
+VT1,3.1 L pojedynczy oddech,5.0 L pletyzmografia,ten sam dzień i akceptowalna jakość,zachowaj obie wartości bez podstawiania TLC do DLCO
+VT2,z tego tygodnia,starsza pletyzmografia,zmiana stanu między pomiarami,nie traktuj jako jednej sesji
+VT3,nieznana,nieznana,wydruk objętość 4.0 L bez metody,odszukaj nazwę parametru w źródle
+VT4,manewr ograniczonej jakości,raport pletyzmografii dostępny,jakość podano dla odrębnych badań,TLC nie usuwa ograniczenia manewru DLCO

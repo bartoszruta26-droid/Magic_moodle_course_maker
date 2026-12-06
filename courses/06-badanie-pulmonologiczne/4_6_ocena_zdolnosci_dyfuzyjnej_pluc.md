@@ -67,6 +67,19 @@ Nie przenoś do przekazania samej liczby. [Tabela 4 standardu ERS/ATS](https://p
 
 **Ćwiczenie:** uzupełnij [kartę jednostek i odniesienia DLCO (CSV)](materialy/4_6_karta_jednostek_i_odniesienia_dlco.csv). Rozpoznaj pole liczbowe w każdej scenie i wskaż, co trzeba uzgodnić przed porównaniem. Ćwiczenie nie ustala rozpoznania ani progu zmiany istotnej klinicznie.
 
+### 4.6.3.2. Dwie objętości z dwóch badań to nie dwa zapisy tego samego wyniku
+
+**Cel ćwiczenia:** powiązać objętość pęcherzykową VA z odpowiednim zapisem DLCO, a całkowitą pojemność płuc TLC z badaniem objętości płuc. W teście pojedynczego oddechu VA dotyczy przestrzeni osiągniętej przez gaz znacznikowy w danym manewrze. Jeśli rozprowadzenie gazu jest niejednorodne, zarejestrowany transfer opisuje przede wszystkim te obszary, do których dotarł gaz. Dlatego nie wolno wstawiać pletyzmograficznej TLC w miejsce VA, by przeliczyć lub „poprawić” wynik DLCO [1–2]. Porównanie VA i TLC może pomóc zespołowi dostrzec rozbieżność pomiarów, ale samo nie rozstrzyga jej przyczyny. Przed zestawieniem sprawdź czas, metodę i jakość obu badań.
+
+| Karta | Fikcyjna sytuacja w dokumentacji | Odpowiedź do warsztatu |
+| --- | --- | --- |
+| VT1 | Raport pojedynczego oddechu podaje VA 3,1 L. Odrębny raport pletyzmograficzny z tego samego dnia podaje TLC 5,0 L. Oba badania zaakceptowano. | Zachowaj obie wartości z ich metodami. Odnotuj rozbieżność i jej kontekst; nie zastępuj VA wynikiem 5,0 L i nie wnioskuj z różnicy o konkretnej chorobie. |
+| VT2 | VA jest z tego tygodnia, TLC ze starszego badania. Między pomiarami odnotowano zmianę stanu. | Pokazuj daty obok każdej liczby. Nie przedstawiaj zestawienia tak, jakby wyniki pochodziły z jednej sesji w tym samym stanie. |
+| VT3 | Wiersz „objętość: 4,0 L” nie ma nazwy parametru ani metody. | Zapisz brak identyfikacji i poszukaj źródłowego raportu. Jednostka L nie wystarcza do rozpoznania VA lub TLC. |
+| VT4 | Raport pletyzmografii jest dostępny. W raporcie DLCO pracownia oznaczyła manewr jako ograniczonej jakości. | Zachowaj zastrzeżenie przy DLCO. Prawidłowo raportowana TLC nie poprawia jakości manewru pojedynczego oddechu. |
+
+**Ćwiczenie:** [karta VA i TLC](materialy/4_6_karta_odrebnych_objetosci_va_tlc.csv). Dla każdego przypadku zapisz metodę i datę obu odczytów, jakość oraz wniosek, którego nie można wyciągnąć. Wartości są tylko przykładami do lektury raportu, nie progami klinicznymi. Podstawa: rozdział o objętości pęcherzykowej w standardzie pomiaru ERS/ATS [1] i standard interpretacji [2]. Nie jest to instrukcja samodzielnego wykonywania ani reinterpretowania badań.
+
 ## 4.6.4. Materiały audiowizualne i źródła internetowe
 
 [Omówienie standardu interpretacyjnego ERS/ATS](https://channel.ersnet.org/media-241-ersats-technical-standard-on-interpretive-strategies-for-routine-lung-function-tests), ERS Respiratory Channel, anglojęzyczna strona wydawcy. 6 XII 2026 potwierdzono tytuł i powiązanie z publikacją [2]. Nie potwierdzono odtwarzania, napisów ani praw do ponownego użycia. Zadanie nie wymaga nagrania: równoważny materiał stanowią tabela i opis procesu powyżej oraz rycina 11 w standardzie [2], bez kopiowania grafiki.
