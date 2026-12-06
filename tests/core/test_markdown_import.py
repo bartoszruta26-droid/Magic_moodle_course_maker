@@ -813,3 +813,38 @@ def test_outline_rejects_mixed_title_for_explicit_topic_at_wrong_level(tmp_path,
     with pytest.raises(MarkdownImportError, match=r"Wiersz 3: temat 1\.1 wymaga nagłówka H3"):
         import_markdown_course(source, target)
     assert not target.exists()
+
+
+
+@pytest.mark.parametrize("heading", [
+    "#### 1.1. Anatomia",
+    "##### **1.1.** [Anatomia](https://example.test/lesson)",
+    "###### **1.1.** `Anatomia`",
+])
+def test_outline_rejects_lesson_at_h4_through_h6(tmp_path, heading):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Pierwszy\n\n" + heading + "\n\n"
+        "## Moduł 2. Drugi\n\n### 2.1. Poprawna lekcja\n",
+        encoding="utf-8",
+    )
+    target = tmp_path / "must-not-export"
+    with pytest.raises(MarkdownImportError, match=r"Wiersz 3: temat 1\.1 wymaga nagłówka H3"):
+        import_markdown_course(source, target)
+    assert not target.exists()
+
+
+def test_outline_does_not_take_subsection_number_or_link_as_misplaced_lesson(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Pierwszy\n\n### 1.1. Lekcja\n\n"
+        "#### 1.1.1. Podsekcja\n\n"
+        "#### **1.1.2.** [Podsekcja](https://example.test/guide)\n\n"
+        "#### [1.9. Przykład](https://example.test/example)\n\n"
+        "### 1.2. 2. Część praktyczna\n",
+        encoding="utf-8",
+    )
+    (module,) = parse_outline(source)
+    assert [(topic.number, topic.title) for topic in module.topics] == [
+        ("1.1", "Lekcja"), ("1.2", "2. Część praktyczna")
+    ]

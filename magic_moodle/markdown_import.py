@@ -16,7 +16,9 @@ from markdown_it.token import Token
 
 
 MODULE_RE = re.compile(r"^Moduł\s+(\d+)\.\s*(.+?)\s*$", re.IGNORECASE)
-TOPIC_RE = re.compile(r"^(\d+)\.(\d+)\.\s*(.+?)\s*$")
+# A third contiguous numeric component is a subsection, not a lesson title.
+TOPIC_RE = re.compile(r"^(\d+)\.(\d+)\.(?!\d+(?:\.|$))\s*(.+?)\s*$")
+TOPIC_HEADING_TAGS = {"h2", "h3", "h4", "h5", "h6"}
 SOURCE_RE = re.compile(r"^(\d+)_(\d+)_.*\.(?:md|markdown)$", re.IGNORECASE)
 MAX_SOURCE_BYTES = 10 * 1024 * 1024
 
@@ -74,9 +76,9 @@ def _mixed_outline_title(
     children: Iterable[Token], emphasis: set[str], breaks: set[str], tag: str
 ) -> str | None:
     """Recover a formatted number only when it precedes link, code or image markup."""
-    # An explicitly numbered topic at H2 must still be recognized so the
+    # An explicitly numbered topic at the wrong level is still recognized so the
     # outline validator can report the wrong heading level.
-    patterns = (MODULE_RE, TOPIC_RE) if tag == "h2" else (TOPIC_RE,) if tag == "h3" else ()
+    patterns = (MODULE_RE, TOPIC_RE) if tag == "h2" else (TOPIC_RE,) if tag in TOPIC_HEADING_TAGS else ()
     if not patterns:
         return None
     plain: list[str] = []
@@ -163,6 +165,7 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
     modules: list[dict] = []
     current_module: dict | None = None
     seen_module_numbers: set[int] = set()
+    inside_topic = False
 
     for index, tag, title in _top_level_headings(outline):
         module_match = MODULE_RE.match(title) if tag == "h2" else None
@@ -177,10 +180,14 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
                 "topics": [],
             }
             modules.append(current_module)
+            inside_topic = False
             continue
 
-        topic_match = TOPIC_RE.match(title) if tag in {"h2", "h3"} else None
+        topic_match = TOPIC_RE.match(title) if tag in TOPIC_HEADING_TAGS else None
         if topic_match:
+            # Lower headings are valid prose within an existing H3 lesson.
+            if tag in {"h4", "h5", "h6"} and inside_topic:
+                continue
             topic_number = f"{topic_match.group(1)}.{topic_match.group(2)}"
             if tag != "h3":
                 raise MarkdownImportError(f"Wiersz {index + 1}: temat {topic_number} wymaga nagłówka H3.")
@@ -196,9 +203,13 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
                 "number": f"{module_number}.{int(topic_match.group(2))}",
                 "title": topic_match.group(3).strip(),
             })
+            inside_topic = True
         elif tag in {"h1", "h2"}:
             # A new top-level heading closes the previous module scope.
             current_module = None
+            inside_topic = False
+        elif tag == "h3":
+            inside_topic = False
 
     if not modules:
         raise MarkdownImportError("Nie znaleziono nagłówków H2 „Moduł N.” w konspekcie (ATX lub Setext).")
