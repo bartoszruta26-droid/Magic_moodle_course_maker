@@ -83,12 +83,13 @@ def _top_level_headings(
             emphasis = {"em_open", "em_close", "strong_open", "strong_close"}
             if book_labels:
                 emphasis.update({"link_open", "link_close"})
-            readable = emphasis | {"text", "softbreak"}
+            breaks = {"softbreak", "hardbreak"}
+            readable = emphasis | {"text"} | breaks
             if book_labels:
                 readable.add("code_inline")
             if children and all(child.type in readable for child in children):
                 title = "".join(
-                    "\n" if child.type == "softbreak" else child.content
+                    "\n" if child.type in breaks else child.content
                     for child in children if child.type not in emphasis
                 )
             title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", title)

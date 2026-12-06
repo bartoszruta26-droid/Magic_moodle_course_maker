@@ -641,3 +641,21 @@ def test_outline_does_not_promote_example_number_written_as_a_link(tmp_path):
     )
     module, = parse_outline(source)
     assert [topic.number for topic in module.topics] == ["1.1"]
+
+def test_outline_recognizes_formatted_setext_module_with_hard_line_break(tmp_path):
+    p = tmp_path / "course.md"
+    p.write_bytes(("**Moduł 1.**  \r\nNazwa modułu\r\n-----------\r\n"
+                   "### 1.1. Lekcja\r\n").encode("utf-8"))
+    lesson = tmp_path / "1_1_lekcja.md"
+    lesson.write_text("Treść\n", encoding="utf-8")
+    (module,) = parse_outline(p)
+    assert module.number == 1
+    assert module.title == "Nazwa modułu"
+    assert module.topics[0].number == "1.1"
+    assert module.topics[0].source == lesson
+
+
+def test_book_label_flattens_hard_line_break_without_altering_chapter_source():
+    md = "*Ocena*  \r\n`ABPM` i [źródło](https://example.org)\r\n-----\r\nRozdział.\r\n"
+    chapters = split_markdown_chapters(md, "Lekcja")
+    assert chapters == [("Lekcja", "", False), ("Ocena ABPM i źródło", md, True)]
