@@ -99,6 +99,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `02_07_kodeks_kanonow_kosciolow_wschodnich.md`
 - Status: pierwsza część robocza: zakres CCEO, Kościół sui iuris, ryt oraz warsztaty: nowelizacje z 2022 i 2026 r. oraz rozpoznawanie przynależności, rytu i opieki w kan. 36–38 (§5.10) oraz warsztat z przemówieniem jubileuszowym (§5.11) i [odczyt adresatów kan. 39–41](02_07_kodeks_kanonow_kosciolow_wschodnich.md#512-zachowanie-i-poznawanie-rytu-kto-jest-adresatem-kanonów-3941). Dalsza redakcja, recenzja i Moodle otwarte. [Materiał](02_07_kodeks_kanonow_kosciolow_wschodnich.md) · [Karta komentarza liturgicznego](assets/02_07_karta_komentarza_liturgicznego.csv).
 - [Warsztat 5.16: podział odpowiedzialności katechetycznej](02_07_kodeks_kanonow_kosciolow_wschodnich.md#516-rodzina-parafia-i-stowarzyszenie-zadania-się-uzupełniają) · [Karta ćwiczeń CSV](assets/02_07_karta_odpowiedzialnosci_katechetycznej.csv).
+- [Warsztat 5.17: wychowanie i wsparcie](02_07_kodeks_kanonow_kosciolow_wschodnich.md#517-wychowanie-pierwsza-odpowiedzialność-i-wsparcie) · [Karta ćwiczeń CSV](assets/02_07_karta_wychowania_i_wsparcia.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
 - Plik: `02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md`

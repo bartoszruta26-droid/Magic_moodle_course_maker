@@ -382,6 +382,28 @@ W §5.4 czytaliśmy, kto może wydać dyrektorium katechetyczne. Tu pytanie jest
 
 Na zakończenie przeczytaj kan. 618 i 619 w tej kolejności. Zaproponuj jeden przykład współpracy domu i parafii, np. rodzinne omówienie tekstu po spotkaniu i dobrowolne przekazanie pytania prowadzącemu. Jest to **autorski przykład realizacji**, a nie wymagany przez kodeks sposób prowadzenia zajęć. Nie wpisuj danych rodzin do karty i nie orzekaj w indywidualnych sprawach przynależności czy uprawnień. Dla rzeczywistego programu sprawdź właściwy Kościół, tekst, zakres terytorialny i obowiązujące normy miejscowe.
 
+### 5.17. Wychowanie: pierwsza odpowiedzialność i wsparcie
+
+**Cel:** rozróżnić pierwszą odpowiedzialność za wychowanie, powierzenie części zadania, wsparcie duszpasterskie i troskę o dostęp. [CCEO, kan. 627–630](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) otwiera rozdział o wychowaniu katolickim. W §5.16 przedmiotem lektury była odpowiedzialność za katechezę. W tym ćwiczeniu nie utożsamiamy całego wychowania z organizacją katechezy ani z wyborem konkretnej szkoły.
+
+| Odczyt | Na co zwrócić uwagę | Czego nie rozstrzyga ten ustęp |
+| --- | --- | --- |
+| Kan. 627 §1–2 | Odpowiedzialność spoczywa przede wszystkim na rodzicach lub osobach ich zastępujących. Gdy ich możliwości nie wystarczają, rodzice mogą powierzyć część wychowania innym i wybrać odpowiednie środki służące formacji. | Powierzenie części nie jest przejęciem całej odpowiedzialności przez prowadzącego zajęcia. |
+| Kan. 627 §3 | Przy wyborze środków wychowania mowa o sprawiedliwej wolności rodziców; przepis wyraźnie odsyła do kan. 633. | Nie urywaj zdania przed odesłaniem i nie przedstawiaj go jako podstawy do rozstrzygania prawa państwowego. |
+| Kan. 628 | Kościół troszczy się o wychowanie katolickie wraz z rodzicami; osoby, którym powierzono opiekę duszpasterską, mają im pomagać. | Wspólna troska nie znosi odrębnych ról ani nie zatwierdza konkretnego programu. |
+| Kan. 629–630 | Wychowawcy troszczą się o integralną formację. Kan. 630 zwraca uwagę na dostęp do wychowania i nauczania, zwłaszcza dla osób mających mniej środków. | Nie wyznacza jednej metody nauczania ani konkretnej formy finansowania zajęć. |
+
+**Próba redakcji na czterech fikcyjnych przypadkach:**
+
+| Karta | Zdanie do poprawy | Możliwy zapis |
+| --- | --- | --- |
+| EU1 | „Rodzina skorzystała z pomocy, więc prowadzący odtąd odpowiada za całe wychowanie”. | „Pomoc dotyczy powierzonej części. W kan. 627 §1–2 odczytujemy osobno pierwszą odpowiedzialność i możliwość powierzenia części”. |
+| EU2 | „Wybrano warsztat, więc żadne inne przepisy nie mają znaczenia”. | „Przywołując kan. 627 §3 pozostawiam odesłanie do kan. 633. Nie rozstrzygam rzeczywistego sporu”. |
+| EU3 | „Gdy rodzice uczestniczą w wychowaniu, wspólnota nie powinna im pomagać”. | „Kan. 628 mówi o trosce wraz z rodzicami i o pomocy ze strony duszpasterzy. Wsparcie nie jest zastępowaniem”. |
+| EU4 | „Warsztat był odpłatny, więc sprawę dostępności uznajemy za zamkniętą”. | „Kan. 630 zachęca do troski o dostęp, zwłaszcza osób o mniejszych środkach. W fikcyjnym projekcie można sprawdzić, czy przewidziano dostępny wariant, bez twierdzenia, że kodeks nakazuje tę konkretną formę”. |
+
+**Ćwiczenie:** uzupełnij [kartę wychowania i wsparcia (CSV)](assets/02_07_karta_wychowania_i_wsparcia.csv). W ostatniej kolumnie wpisz, co odczytałeś z tekstu, a co jest autorskim przykładem. Bez danych rodzin i bez rozstrzygania indywidualnych obowiązków.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -392,7 +414,7 @@ Na zakończenie przeczytaj kan. 618 i 619 w tej kolejności. Zaproponuj jeden pr
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuł XV](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–626 (tytuł XV) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuł XV](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
