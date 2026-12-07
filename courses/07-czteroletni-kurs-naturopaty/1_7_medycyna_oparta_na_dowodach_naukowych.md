@@ -69,6 +69,21 @@ W hipotetycznym badaniu ryzyko zdarzenia wynosi 20% w kontroli i 15% w grupie in
 
 NNT zależy od ryzyka wyjściowego i okresu obserwacji; nie należy przenosić go automatycznie na inną populację.
 
+### 1.7.8.1. Iloraz szans nie jest ilorazem ryzyka
+
+Dla dokładnie zdefiniowanego zdarzenia w danym okresie **ryzyko** dzieli liczbę osób ze zdarzeniem przez liczbę wszystkich osób w grupie. **Szanse** dzielą tę samą liczbę przez liczbę osób bez zdarzenia. RR porównuje ryzyka, a OR szanse, w obu przypadkach w kierunku „interwencja względem porównania”. W [Cochrane Handbook, § 6.4.1.1–6.4.1.3](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06) opisano, dlaczego te miary mogą być zbliżone przy rzadkim zdarzeniu, ale wyraźnie różne przy częstym. Sama miara ani podobieństwo obu wartości nie dowodzą skuteczności, wiarygodności pomiaru lub trafności przeniesienia wyniku na inną populację.
+
+| Karta | Ze zdarzeniem / wszyscy: interwencja | Ze zdarzeniem / wszyscy: porównanie | RR (do 3 miejsc) | OR (do 3 miejsc) | Odczyt |
+| --- | ---: | ---: | ---: | ---: | --- |
+| SR1 | 2/101 | 1/100 | 1,980 | 2,000 | Rzadkie zdarzenie: w tej tabeli oszacowania są bliskie, ale nie identyczne. |
+| SR2 | 80/120 | 60/120 | 1,333 | 2,000 | Ten sam OR co w SR1, ale ryzyko nie jest dwukrotnie większe: 66,7% wobec 50%. |
+| SR3 | 40/120 | 60/120 | 0,667 | 0,500 | Szanse są o połowę mniejsze; ryzyko to około dwie trzecie ryzyka porównania, nie połowa. |
+| SR4 | nie podano | nie podano | nie ustalono | 0,600 | Sam OR bez ryzyka w grupie porównania nie określa RR ani różnicy ryzyka. |
+
+**Ćwiczenie:** [karta szans i ryzyka (CSV)](media/1_7_karta_szans_i_ryzyka.csv). W SR2 szanse wynoszą 80/40 i 60/60; ryzyka to 80/120 i 60/120. Oblicz oba ilorazy i osobno różnicę ryzyka w punktach procentowych. W SR3 napisz dwa różne zdania dla OR i RR. W SR4 wskaż, jakiego ryzyka brakuje, zanim w ogóle rozważysz przeliczenie raportowanego OR. Przy oszacowaniu skorygowanym z modelu nie przypisuj mu bez wyjaśnienia wartości z surowej tabeli. Dane są fikcyjne. W rzeczywistej ocenie uwzględnij także przedziały ufności, sposób analizy, czas obserwacji i definicję zdarzenia.
+
+**Podstawa metodyczna:** Higgins JP, Li T, Deeks JJ. Chapter 6: Choosing effect measures and computing estimates of effect. W: *Cochrane Handbook for Systematic Reviews of Interventions* [Internet]. Wersja 6.5. Cochrane; 2024. § 6.4.1.1–6.4.1.3 [cyt. 2026 gru 7]. [Rozdział 6](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06).
+
 ## 1.7.9. Przedział ufności i znaczenie kliniczne
 
 Przedział ufności opisuje niepewność oszacowania w przyjętym modelu. W klasycznej interpretacji procedura wyznaczania 95-procentowych przedziałów obejmowałaby prawdziwy parametr w około 95% powtórzeń przy spełnieniu założeń. Nie oznacza to, że każdy statystycznie istotny wynik jest klinicznie ważny. Należy porównywać efekt z uprzednio ustalonym progiem istotności klinicznej.

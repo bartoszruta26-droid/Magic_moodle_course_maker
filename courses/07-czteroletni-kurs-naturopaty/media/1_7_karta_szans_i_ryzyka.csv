@@ -1,0 +1,5 @@
+id,zdarzenia_interwencja,liczebnosc_interwencja,zdarzenia_porownanie,liczebnosc_porownanie,RR,OR,odczyt
+"SR1","2","101","1","100","1.980","2.000","Rzadkie zdarzenie: w tej tabeli oszacowania są bliskie, ale nie identyczne."
+"SR2","80","120","60","120","1.333","2.000","Ten sam OR co w SR1, ale ryzyko nie jest dwukrotnie większe: 66,7% wobec 50%."
+"SR3","40","120","60","120","0.667","0.500","Szanse są o połowę mniejsze; ryzyko to około dwie trzecie ryzyka porównania, nie połowa."
+"SR4","","","","","","0.600","Sam OR bez ryzyka w grupie porównania nie określa RR ani różnicy ryzyka."
