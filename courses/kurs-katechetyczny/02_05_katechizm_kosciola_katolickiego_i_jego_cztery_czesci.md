@@ -387,6 +387,19 @@ Wersja sprawdzająca pracę samodzielną: poproś o poprawę innego zdania z ide
 
 **Praca w parach:** z [karty słowa i czynności (CSV)](assets/02_05_karta_slowa_i_czynnosci.csv) wybierz przypadek. W odpowiedzi rozróżnij obserwację, objaśnienie i granicę wniosku. Przy SC3 napisz jedno zdanie, które zapowiada nagranie jako pomoc do rozmowy, a nie odtworzenie obrzędu przez grupę. Warsztat nie ustala norm posługi ani uprawnień uczestników: przy przygotowywaniu rzeczywistej celebracji należy sięgać do odpowiednich ksiąg i właściwych wskazań dla danego obrządku.
 
+### 4.14. Ten sam element nie pełni tej samej funkcji w każdym kontekście
+
+**Cel:** rozróżnić znak z życia zwyczajnego, odniesienie biblijne i użycie liturgiczne. [KKK 1145–1152](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1/ii_how_is_the_liturgy_celebrated.html) układa je w perspektywie stworzenia, ludzkiej kultury, dziejów przymierza i działania Chrystusa w liturgii Kościoła. Podobieństwo widzialnej czynności może pomóc zrozumieć symbol, ale nie wystarcza do przypisania tej samej funkcji. Ćwiczenie dotyczy czytania Katechizmu, nie ustalania ważności obrzędów.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie do zapisania |
+| --- | --- | --- |
+| KZ1 | Mycie rąk przed posiłkiem pomaga zrozumieć doświadczenie oczyszczenia. | Rozpoznaj czynność z życia wspólnego; podobieństwo nie czyni z niej obrzędu (KKK 1148). |
+| KZ2 | Opowiadanie o obrzędach Paschy Izraela jest omawiane podczas spotkania. | Nazwij znak przymierza w jego własnym kontekście historycznym (KKK 1150). Nie utożsamiaj opowiadania z chrześcijańską celebracją. |
+| KZ3 | Grupa porównuje codzienne obmycie z rolą znaku w opisie konkretnej liturgii. | Nazwij zmianę kontekstu i odczytaj funkcję z księgi lub właściwego źródła, zamiast wnioskować z wyglądu (KKK 1151–1152). |
+| KZ4 | Uczestnik ogląda zdjęcie samego naczynia bez opisu miejsca i czynności. | Nie rozstrzygaj funkcji ani obrządku ze zdjęcia. Poproś o opis użycia i źródło. |
+
+**Ćwiczenie:** uzupełnij [kartę do ćwiczenia (CSV)](assets/02_05_karta_kontekstu_znaku.csv). W parach uzasadnij jedną odpowiedź numerem KKK i jednym konkretnym szczegółem scenariusza. Polskie opisy są omówieniem tekstu, nie tłumaczeniem urzędowym. Przypadki są fikcyjne; nie są instrukcją sprawowania obrzędu.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciola_katolickiego.md) zawiera już materiał Vatican News o rocznicy Katechizmu; w 2.5 użyj go pomocniczo do rozpoznania gatunku, **nie licz jako nowego filmu**. Metadane wydawcy potwierdzono w poprzednim przebiegu, nie potwierdzono odtwarzania i napisów. Alternatywa: `Fidei depositum` nr 3 oraz KKK 13–17. Uczestnik odpowiada na pytanie o cztery powiązane części na podstawie tych tekstów, nie na podstawie opisu filmu ani daty obchodów. Poniżej podano odrębne pomoce dla poszczególnych pracowni.
