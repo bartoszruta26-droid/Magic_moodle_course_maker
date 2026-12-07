@@ -374,6 +374,19 @@ Wersja sprawdzająca pracę samodzielną: poproś o poprawę innego zdania z ide
 
 **Praca w parach:** użyj [karty od skrótu do źródła (CSV)](assets/02_05_karta_od_skrotu_do_zrodla.csv). Zapisz: odpowiedź w jednym zdaniu, dokładny punkt wraz z typem zapisu i jedną granicę wniosku. Przy SK3 nie trzeba oceniać cudzych wyborów ani opowiadać o własnym sumieniu. Przedmiotem sprawdzenia jest sposób pracy ze źródłem. Krótka odpowiedź jest poprawna, jeśli nie przypisuje tekstowi więcej, niż rzeczywiście w nim zapisano.
 
+### 4.13. Słowo, czynność i odpowiedź zgromadzenia
+
+**Cel:** wyjaśnić znaczenie związku słowa i czynności liturgicznej, nie utożsamiając celebracji z pokazem dydaktycznym. [KKK 1153–1155](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1/ii_how_is_the_liturgy_celebrated.html) opisuje celebrację sakramentalną jako spotkanie z Ojcem w Chrystusie i Duchu Świętym. Liturgia słowa stanowi jej integralną część: Katechizm odróżnia księgę i miejsce proklamacji, zrozumiałe głoszenie słowa oraz odpowiedź zgromadzenia. W tym opisie słowa i czynności nie konkurują ze sobą. Katecheza może pomóc zrozumieć ich związek, ale objaśnianie znaku samo w sobie nie jest celebracją.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie do zapisania |
+| --- | --- | --- |
+| SC1 | Slajd pokazuje ambonę i księgę, ale podpis sprowadza je do dekoracji. | Są znakami związanymi z głoszeniem słowa; wyjaśnij ich funkcję, nie zastępując głoszenia opisem przedmiotów. |
+| SC2 | Uczestnik wymienia czytania, ale pomija psalm i aklamację. | W opisie należy też rozpoznać odpowiedź zgromadzenia. Sam wykaz głoszonych tekstów nie pokazuje dialogu. |
+| SC3 | Nauczyciel odtwarza nagranie jako pomoc i nazywa ten pokaz celebracją. | Nazwij odtworzenie materiałem dydaktycznym i powiedz, czego pomaga się nauczyć. Nie przypisuj mu funkcji celebracji. |
+| SC4 | Prowadzący odpowiada na niezrozumiały odczyt tylko przez dodanie dekoracji. | Rozdziel widoczne znaki od zrozumiałości głoszenia. Jednego nie uznawaj za zastępstwo drugiego. |
+
+**Praca w parach:** z [karty słowa i czynności (CSV)](assets/02_05_karta_slowa_i_czynnosci.csv) wybierz przypadek. W odpowiedzi rozróżnij obserwację, objaśnienie i granicę wniosku. Przy SC3 napisz jedno zdanie, które zapowiada nagranie jako pomoc do rozmowy, a nie odtworzenie obrzędu przez grupę. Warsztat nie ustala norm posługi ani uprawnień uczestników: przy przygotowywaniu rzeczywistej celebracji należy sięgać do odpowiednich ksiąg i właściwych wskazań dla danego obrządku.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciola_katolickiego.md) zawiera już materiał Vatican News o rocznicy Katechizmu; w 2.5 użyj go pomocniczo do rozpoznania gatunku, **nie licz jako nowego filmu**. Metadane wydawcy potwierdzono w poprzednim przebiegu, nie potwierdzono odtwarzania i napisów. Alternatywa: `Fidei depositum` nr 3 oraz KKK 13–17. Uczestnik odpowiada na pytanie o cztery powiązane części na podstawie tych tekstów, nie na podstawie opisu filmu ani daty obchodów. Poniżej podano odrębne pomoce dla poszczególnych pracowni.
@@ -488,5 +501,7 @@ Weryfikacja 4.12.2026: potwierdzono publikacje i zakres opisany poniżej. Nie po
 
 31. Kościół katolicki. Katechizm: wskazówki praktyczne dla czytelnika, nr 18–22 [Internet]. Watykan [cyt. 2026 gru 7]. [Prolog](https://www.vatican.va/content/catechism/en/prologue/v_practical_directions_for_using_this_catechism.html).
 32. Kościół katolicki. Katechizm: sumienie moralne, podsumowanie, nr 1795–1802 [Internet]. Watykan [cyt. 2026 gru 7]. [W skrócie](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/in_brief.html).
+
+33. Kościół katolicki. Katechizm: słowa i czynności w celebracji, nr 1153–1155 [Internet]. Watykan [cyt. 2026 gru 7]. [Tekst](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1/ii_how_is_the_liturgy_celebrated.html).
 
 *Status: robocze opracowanie. Warstwa nagrań wymaga rozbudowania; nie zweryfikowano importu Moodle, renderowania Mermaid ani niezależnej recenzji.*
