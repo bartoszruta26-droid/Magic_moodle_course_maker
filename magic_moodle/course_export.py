@@ -115,8 +115,14 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
             raise ValueError(empty_bank)
     elif activity.kind == "assignment" and "markdown_file" in activity.resource:
         ref = activity.resource["markdown_file"]
-        if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
-            raise ValueError(f"Zadanie {activity.ref!r}: brak zadeklarowanego pliku instrukcji.")
+        if not isinstance(ref, str) or not ref.strip():
+            raise ValueError(
+                f"Zadanie {activity.ref!r}: pole markdown_file musi być niepustym tekstem."
+            )
+        if ref not in activity.content:
+            raise ValueError(
+                f"Zadanie {activity.ref!r}: brak zadeklarowanego pliku instrukcji; nie wczytano {ref!r}."
+            )
     elif activity.kind == "glossary":
         entries = activity.resource.get("entries")
         if not isinstance(entries, list) or not entries:

@@ -246,7 +246,7 @@ def _source_with_file_activity(root: Path, kind: str) -> Path:
     (root / "course.yaml").write_text(
         "course:\n  full_name: Przykładowy kurs\n  short_name: FIXTURE\n", encoding="utf-8"
     )
-    ref = {"book": "book", "quiz": "quiz", "file": "attachment.bin"}[kind]
+    ref = {"book": "book", "quiz": "quiz", "file": "attachment.bin", "assignment": "assignment"}[kind]
     (section / "section.yaml").write_text(
         f"id: s1\nname: Sekcja\nmodules:\n  - type: {kind}\n    ref: {ref}\n    name: Próbna aktywność\n",
         encoding="utf-8",
@@ -1374,3 +1374,31 @@ def test_quiz_error_distinguishes_invalid_reference_from_missing_named_bank(tmp_
     with pytest.raises(ValueError, match=r"questions_file.*niepustym tekstem"):
         modified_export(replace(activity, resource={**activity.resource, "questions_file": 2}))
     assert output.read_bytes() == baseline
+
+
+def test_assignment_distinguishes_invalid_handout_reference_from_missing_named_file(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    source = tmp_path / "source"
+    folder = _source_with_file_activity(source, "assignment")
+    folder.mkdir()
+    (folder / "assignment.yaml").write_text("markdown_file: karta-zadania.md\n", encoding="utf-8")
+    (folder / "karta-zadania.md").write_text("Fikcyjna instrukcja\n", encoding="utf-8")
+    course = load_course(source)
+    section = course.sections[0]
+    activity = section.activities[0]
+    destination = tmp_path / "manifest.json"
+    export_course_json(course, destination)
+    baseline = destination.read_bytes()
+
+    def modified(item):
+        changed = replace(section, activities=(item,))
+        export_course_json(replace(course, sections=(changed,)), destination)
+
+    with pytest.raises(ValueError, match=r"nie wczytano.*karta-zadania\.md"):
+        modified(replace(activity, content={}))
+    assert destination.read_bytes() == baseline
+    with pytest.raises(ValueError, match=r"markdown_file.*niepustym tekstem"):
+        modified(replace(activity, resource={**activity.resource, "markdown_file": " "}))
+    assert destination.read_bytes() == baseline
