@@ -1,0 +1,5 @@
+karta;fikcyjna_dokumentacja;odczyt
+"KAD1";"Dziennik urządzenia potwierdza kontrolę; w raporcie próby opisano nieszczelność podczas wstrzymania oddechu.";"Zachowaj oddzielnie pozytywną kontrolę urządzenia i ograniczenie manewru. Jedno nie unieważnia drugiego."
+"KAD2";"Dwie wartości z sesji są bardzo zbliżone. Pracownia odnotowała nierozstrzygnięte odchylenie w kontroli urządzenia.";"Zbliżone wyniki nie wykluczają wspólnego błędu pomiaru. Zaznacz nierozstrzygniętą kontrolę i nie uznawaj sesji za zweryfikowaną."
+"KAD3";"Skrócony wydruk nie zawiera dziennika kontroli; podaje wyłącznie ocenę manewrów.";"W udostępnionym materiale status kontroli aparatu jest niepotwierdzony. Nie pisz, że kontroli nie wykonano."
+"KAD4";"Dziennik zawiera dodatni wynik kontroli, ale dotyczy innego urządzenia niż wskazane na raporcie.";"Nie przenoś wyniku między urządzeniami. Sprawdź identyfikator aparatu, datę kontroli i powiązanie z sesją."

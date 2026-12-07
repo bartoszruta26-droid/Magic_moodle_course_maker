@@ -147,6 +147,20 @@ W [karcie do ćwiczenia (CSV)](materialy/4_6_karta_czasu_wstrzymania_dlco.csv) z
 
 **Ćwiczenie:** w [karcie roboczej (CSV)](materialy/4_6_karta_czasu_wdechu_dlco.csv) zapisz udokumentowaną obserwację, ograniczenie i wniosek. Te fikcyjne przypadki służą ocenie dokumentacji, nie uczą samodzielnego badania ani podejmowania decyzji klinicznych.
 
+### 4.6.2.10. Kontrola aparatu a jakość manewru DLCO
+
+**Cel:** rozdzielić trzy rodzaje dowodów: kontrolę urządzenia, akceptowalność manewru i powtarzalność serii. [Standard techniczny ERS/ATS z 2017 r.](https://publications.ersnet.org/lookup/doi/10.1183/13993003.00016-2016) opisuje w tabeli 2 kontrolę i kalibrację wyposażenia, a w tabeli 3 kryteria dotyczące wykonania i zgodności prób. Są to osobne kontrole. Dwie zgodne liczby mogą być obciążone tym samym błędem systematycznym; pozytywna kontrola aparatu nie przesądza, czy pojedynczy manewr spełnił kryteria. Brak dziennika w udostępnionym raporcie nie jest dowodem, że kontrolę pominięto.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| KAD1 | Dziennik urządzenia potwierdza kontrolę; w raporcie próby opisano nieszczelność podczas wstrzymania oddechu. | Zachowaj oddzielnie pozytywną kontrolę urządzenia i ograniczenie manewru. Jedno nie unieważnia drugiego. |
+| KAD2 | Dwie wartości z sesji są bardzo zbliżone. Pracownia odnotowała nierozstrzygnięte odchylenie w kontroli urządzenia. | Zbliżone wyniki nie wykluczają wspólnego błędu pomiaru. Zaznacz nierozstrzygniętą kontrolę i nie uznawaj sesji za zweryfikowaną. |
+| KAD3 | Skrócony wydruk nie zawiera dziennika kontroli; podaje wyłącznie ocenę manewrów. | W udostępnionym materiale status kontroli aparatu jest niepotwierdzony. Nie pisz, że kontroli nie wykonano. |
+| KAD4 | Dziennik zawiera dodatni wynik kontroli, ale dotyczy innego urządzenia niż wskazane na raporcie. | Nie przenoś wyniku między urządzeniami. Sprawdź identyfikator aparatu, datę kontroli i powiązanie z sesją. |
+
+**Ćwiczenie:** uzupełnij [kartę kontroli aparatu (CSV)](materialy/4_6_karta_kontroli_aparatu_dlco.csv). Wpisz oddzielnie podstawę oceny urządzenia, informacje o wykonaniu manewru i dane o zgodności prób. W KAD2 wskaż, co pozostaje do wyjaśnienia przez pracownię. Ćwiczenie nie jest instrukcją kalibracji, ponownego badania ani podejmowania decyzji klinicznych.
+
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.

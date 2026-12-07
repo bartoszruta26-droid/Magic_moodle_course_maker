@@ -57,3 +57,9 @@
 ~Osoba na pewno oddychała tylko powietrzem.#Brak wpisu nie jest potwierdzeniem tego warunku.
 ~Różnica w wynikach na pewno wynika z tlenu.#Nie znamy sposobu przygotowania ani przyczyny ewentualnej różnicy.
 }
+
+::PULMO_4_6_KAD_01::Dwa wyniki DLCO są podobne, ale dziennik urządzenia zawiera nierozstrzygnięte odchylenie w kontroli aparatu. Co można zapisać? {
+=Niewielka różnica prób nie potwierdza prawidłowej kontroli aparatu.#Powtarzalność nie wyklucza wspólnego błędu obu pomiarów.
+~Podobieństwo liczb wystarcza do zamknięcia kontroli aparatu.#Dotyczy zgodności prób, a nie niezależnej kontroli urządzenia.
+~Każdy z wyników na pewno jest za niski.#Nie ustalono ani wielkości, ani kierunku ewentualnego błędu.
+}
