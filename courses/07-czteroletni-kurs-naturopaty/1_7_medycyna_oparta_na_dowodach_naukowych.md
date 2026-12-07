@@ -211,6 +211,21 @@ Przy 20 niezależnych testach prawdziwych hipotez zerowych na poziomie 0,05 praw
 
 **Podstawa metodyczna:** US Food and Drug Administration. *Multiple endpoints in clinical trials: guidance for industry*. Silver Spring (MD): FDA; 2022. Appendix, §5 „The Fixed-Sequence Method”. [Tekst źródłowy](https://www.fda.gov/media/162416/download#page=23). Dokument dotyczy badań leków w USA; korzystamy z opisanej metody statystycznej, a nie z jurysdykcji dokumentu.
 
+### 1.7.20.2. Wynik złożony nie opisuje automatycznie każdego składnika
+
+**Cel:** odróżnić wynik łączny od wyników dla poszczególnych zdarzeń. W ćwiczeniu złożony punkt końcowy oznacza odsetek osób z **co najmniej jednym** z dwóch zdarzeń: hospitalizacją (H) lub dodatkową wizytą ambulatoryjną (W). Każdą osobę z oboma zdarzeniami liczymy raz. To prosty wariant ryzyka w ustalonym okresie, nie model czasu do pierwszego zdarzenia. W [wytycznych metodologicznych FDA, sekcje III.C.3 i III.D.1](https://www.fda.gov/media/162416/download?attachment=#page=13) podkreślono, że wynik łączny może odzwierciedlać głównie częstszy lub mniej istotny składnik i nie rozstrzyga o efekcie dla każdego z nich.
+
+| Karta | Interwencja, osób ze zdarzeniami H / W / oba | Porównanie, osób ze zdarzeniami H / W / oba | Co można powiedzieć o fikcyjnych danych? |
+| --- | --- | --- | --- |
+| WS1 | 5 / 12 / 2 | 5 / 22 / 2 | Wynik złożony 15/100 wobec 25/100; w tym zestawie różnicę widać w wizytach, nie w liczbie osób hospitalizowanych. |
+| WS2 | 8 / 12 / 2 | 5 / 25 / 2 | Wynik złożony 18/100 wobec 28/100, mimo że w grupie interwencji było więcej osób hospitalizowanych. To sygnał do analizy, nie dowód szkody. |
+| WS3 | 12 / 15 / 7 | 15 / 16 / 2 | Wynik złożony 20/100 wobec 29/100. Zsumowanie H i W błędnie policzyłoby część osób dwa razy. |
+| WS4 | Podano tylko wynik złożony 18/100 | Podano tylko wynik złożony 28/100 | Bez rozbicia nie wiadomo, który składnik odpowiada za różnicę ani czy oba zmieniają się w tym samym kierunku. |
+
+**Ćwiczenie:** uzupełnij [kartę wyniku złożonego (CSV)](media/1_7_karta_wyniku_zlozonego.csv). Najpierw oblicz liczbę osób z przynajmniej jednym zdarzeniem jako H + W − oba. Potem zapisz dwa oddzielne zdania: jedno o wyniku łącznym i jedno o tym, czego nie wolno wnioskować o hospitalizacji. Nawet przy równych liczbach danego zdarzenia nie ogłaszaj równoważności. W prawdziwym badaniu sprawdź definicję składników, ich wagę dla uczestników, niepewność oszacowań i plan analizy. Jeśli składników nie badano w zaplanowany sposób z kontrolą wielokrotności, przedstawiaj ich wyniki jako opisowe, a nie odrębne wyniki potwierdzające.
+
+Dane są fikcyjne i nie dowodzą skuteczności ani bezpieczeństwa żadnej metody. Źródło: US Food and Drug Administration. Multiple Endpoints in Clinical Trials: Guidance for Industry. Silver Spring (MD): FDA; 2022. [Dokument](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/multiple-endpoints-clinical-trials).
+
 ## 1.7.21. Moc badania i wielkość próby
 
 Moc statystyczna oznacza prawdopodobieństwo odrzucenia hipotezy zerowej przy określonej alternatywie. Zależy od wielkości efektu, zmienności, liczebności i poziomu istotności. Małe badanie może nie wykryć ważnej różnicy. Brak istotności statystycznej nie jest dowodem równoważności. Badania równoważności i nie mniejszej skuteczności wymagają uprzednio uzasadnionych marginesów i odpowiedniego projektu.

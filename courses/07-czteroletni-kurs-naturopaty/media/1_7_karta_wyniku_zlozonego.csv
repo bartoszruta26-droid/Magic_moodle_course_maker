@@ -1,0 +1,5 @@
+id,n_interwencja,h_interwencja,w_interwencja,oba_interwencja,zlozony_interwencja,n_porownanie,h_porownanie,w_porownanie,oba_porownanie,zlozony_porownanie
+WS1,100,5,12,2,15,100,5,22,2,25
+WS2,100,8,12,2,18,100,5,25,2,28
+WS3,100,12,15,7,20,100,15,16,2,29
+WS4,100,,,,18,100,,,,28
