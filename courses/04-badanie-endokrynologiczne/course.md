@@ -649,6 +649,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Ograniczenia, promieniowanie i środki kontrastowe
 - [Ćwiczenie § 5.5.1: wymiar, jednorodność i faza w TK nadnerczy](5_4_tomografia_komputerowa_tk_w_endokrynologii.md) · [karta CSV](assets/5_4_karta_kategorii_incydentaloma_tk.csv) · [Karta zmiany średnicy nadnercza (CSV)](assets/5_4_karta_zmiany_srednicy_nadnercza.csv)
 - [Ćwiczenie § 5.5.3: kontrola hormonalna nadnerczy](5_4_tomografia_komputerowa_tk_w_endokrynologii.md#553-nadzór-hormonalny-odróżnij-rutynę-od-zmiany-sytuacji-klinicznej) · [karta CSV](assets/5_4_karta_kontroli_hormonalnej_nadnercza.csv)
+- [Ćwiczenie § 5.5.4: coroczna obserwacja w MACS](5_4_tomografia_komputerowa_tk_w_endokrynologii.md#554-macs-bez-operacji-którą-informację-kontroluje-się-corocznie) · [karta CSV](assets/5_4_karta_obserwacji_macs.csv)
 
 ### 5.5. Rezonans magnetyczny (MRI) w diagnostyce endokrynologicznej
 - MRI przysadki z protokołem dynamicznym

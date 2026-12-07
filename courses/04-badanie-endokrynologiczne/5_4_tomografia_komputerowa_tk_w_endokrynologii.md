@@ -273,6 +273,19 @@ W [karcie zmiany średnicy (CSV)](assets/5_4_karta_zmiany_srednicy_nadnercza.csv
 
 W [karcie kontroli hormonalnej (CSV)](assets/5_4_karta_kontroli_hormonalnej_nadnercza.csv) zaznacz osobno dane wyjściowe, zmianę w obserwacji i granicę wniosku. R.5.3 nie zastępuje odrębnej rekomendacji R.5.4 dla osób z już stwierdzonym łagodnym autonomicznym wydzielaniem kortyzolu ani obrazowej oceny wzrostu z R.5.2. Cztery scenariusze są fikcyjne. Lokalna ścieżka konsultacji i dobór oznaczeń nie są przedmiotem tego ćwiczenia.
 
+#### 5.5.4. MACS bez operacji: którą informację kontroluje się corocznie?
+
+**Cel:** rozdzielić ocenę chorób współistniejących od ponownej oceny hormonalnej. [ESE/ENSAT 2023, R.5.4](https://academic.oup.com/ejendo/article/189/1/G1/7198474) dotyczy osób z już stwierdzonym łagodnym autonomicznym wydzielaniem kortyzolu (MACS), które nie przeszły adrenalektomii. Wytyczne opisują coroczną ocenę chorób współistniejących potencjalnie związanych z kortyzolem. Ich pojawienie się lub pogorszenie może uzasadniać skierowanie do endokrynologa w celu ponownej oceny. To inna sytuacja niż udokumentowane wyniki wyjściowe w zakresach referencyjnych w R.5.3.
+
+| Karta | Dane w dokumentacji | Odczyt do ćwiczenia |
+| --- | --- | --- |
+| MK1 | Rozpoznanie MACS udokumentowane; bez adrenalektomii; choroby współistniejące stabilne. | Zapis rocznej oceny chorób, które mogą wiązać się z kortyzolem, to nie to samo co zlecenie corocznego panelu hormonalnego. |
+| MK2 | Rozpoznanie MACS udokumentowane; bez adrenalektomii; opisano pogorszenie kontroli nadciśnienia. | W R.5.4 pogorszenie może uzasadniać skierowanie do endokrynologa. Nie dowodzi przyczyny pogorszenia ani korzyści z zabiegu. |
+| MK3 | Rozpoznanie MACS udokumentowane; bez adrenalektomii; nie ustalono dostępności odpowiedniego nadzoru w POZ. | Nie wnioskuj o automatycznym zakończeniu opieki specjalistycznej. Możliwość przekazania monitorowania zależy od warunków opieki. |
+| MK4 | Początkowe wyniki w zakresach referencyjnych; dokumentacja nie zawiera rozpoznania MACS. | Nie stosuj R.5.4 tylko dlatego, że zmiana znajduje się w nadnerczu. Rozpoznaj przypadek omawiany w sąsiednim ćwiczeniu R.5.3. |
+
+**Debriefing:** porównaj MK1 i MK2. W obu kartach punkt wyjścia jest taki sam; zmianę sposobu oceny uzasadniają nowe dane o chorobie współistniejącej, a nie sam upływ roku. Przy MK3 odróżnij rekomendację o monitorowaniu od organizacyjnej możliwości przekazania go do POZ. [Karta obserwacji MACS (CSV)](assets/5_4_karta_obserwacji_macs.csv) zawiera fikcyjne dane. Ćwiczenie nie ustala rozpoznania, badań, terminu wizyty ani leczenia konkretnej osoby.
+
 ### 5.6. Różnicowanie wybranych zmian nadnerczy
 
 | Zmiana | Możliwe cechy TK | Ważne ograniczenia |
