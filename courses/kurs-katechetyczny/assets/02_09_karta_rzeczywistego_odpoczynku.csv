@@ -1,0 +1,5 @@
+id,scenariusz,napiecie,pytanie_kontrolne,rozwiazanie_przykladowe
+OD1,Dyżur skończony lecz trwa faktyczna obsługa telefonu,Odpoczynek nominalny a dyspozycyjność,Kto teraz przyjmuje pilne sprawy,Jawny kanał i przekazanie dyżuru
+OD2,Weekendy obsadza od miesięcy jedna osoba,Ciągłość usługi a podział obciążenia,Czy jest przygotowane zastępstwo,Rotacja z przekazaniem obowiązków
+OD3,Formularz grafiku wymaga ujawnienia praktyk,Planowanie dostępności a prywatność,Które pole jest niezbędne,Termin niedostępności bez zbędnych powodów
+OD4,Wyjątkowe zastępstwo zostało wpisane w każdy grafik,Jednorazowa pomoc a stała praktyka,Po czym rozpoznać zmianę wyjątku w regułę,Sprawdź wezwania po miesiącu i zapewnij zastępstwo
