@@ -1,0 +1,5 @@
+karta;punkt_odniesienia;obszar;potwierdzona_roznica;ograniczenie
+RO1;Pierwszy z trzech pomiarów;Ten sam porównywalny ROI;+0,050 g/cm² wobec pierwszego;Wobec poprzedniego arytmetycznie +0,020 lecz to odrębne porównanie
+RO2;Wcześniejszy raport;Całe biodro wobec szyjki po tej samej stronie;Nie ustalać;Różne ROI
+RO3;Nie podano;Sprawdź raport źródłowy;Nie odtwarzać;LSC nie zastępuje daty lub identyfikatora
+RO4;Obie daty znane;Opisany w obu zapisach;Nie potwierdzono trendu;Uwaga o nieporównywalności technicznej

@@ -698,6 +698,19 @@ Przed interpretacją różnicy sprawdź **dokładnie tę parę**: tożsamość u
 
 [Karta CSV do ćwiczenia porównania obustronnego](materialy/5_8_karta_obustronnej_dxa.csv). W krótkiej odpowiedzi na kartę podaj **cel odczytu, obszar, stronę i dostępność porównywalnej pary**. Dopisek „próg pomiarowy przekroczony” nie mówi sam w sobie o przyczynie zmiany ani o postępowaniu.
 
+### 12.5.3. Data i obszar badania odniesienia
+
+**Cel:** na podstawie raportu wskazać, które dwa pomiary porównano. [Stanowiska ISCD dla dorosłych, 2023, część o raporcie kontrolnym DXA](https://iscd.org/official-positions-2023/) wskazują, aby raport określał wcześniejsze badanie i obszar analizy (ROI) użyty do porównania. „Poprzednie badanie” i „badanie wyjściowe” nie zawsze oznaczają tę samą datę. Zapis różnicy bez daty i obszaru nie pozwala odtworzyć porównania. Poniżej są umowne liczby dydaktyczne w g/cm², nie wartości do oceny osób.
+
+| Karta | Fikcyjny zapis | Odczyt |
+| --- | --- | --- |
+| RO1 | W tym samym porównywalnym ROI uzyskano chronologicznie 0,750; 0,780; 0,800. Raport porównuje ostatnią wartość z pierwszą. | Różnica względem pierwszego pomiaru wynosi +0,050. Względem poprzedniego pomiaru wyniosłaby +0,020, ale to odrębne porównanie, które trzeba tak nazwać. |
+| RO2 | Wcześniejszy raport opisuje całe lewe biodro; aktualne zestawienie odwołuje się wyłącznie do szyjki po lewej. | Ta sama strona nie oznacza tego samego ROI. Nie przedstawiaj różnicy jako zmiany porównywalnych pomiarów. |
+| RO3 | Raport podaje zmianę procentową i lokalną LSC, ale brak daty lub identyfikatora badania odniesienia. | Zachowaj to, co podano, i oznacz brak. Sama obecność LSC nie identyfikuje porównania. |
+| RO4 | Obie daty i obszar są znane, lecz uwaga pracowni zgłasza brak porównywalności technicznej. | Nie pomijaj uwagi. Nie przeliczaj wyniku na trend tylko dlatego, że dwie liczby są dostępne. |
+
+**Ćwiczenie:** w [karcie punktu odniesienia DXA (CSV)](assets/5_8_karta_punktu_odniesienia_dxa.csv) zapisz osobno datę bazową, ROI, informację o jakości i granicę wniosku. Przed interpretacją wielkości zmiany sprawdź, czy LSC odpowiada porównywanej miarze i warunkom pracowni. Ćwiczenie nie potwierdza trendu klinicznego ani nie wyznacza leczenia.
+
 ### 12.6. Kiedy kontrola może być wcześniejsza
 
 Krótsze odstępy mogą być uzasadnione, gdy spodziewana jest szybka zmiana BMD, np. przy:

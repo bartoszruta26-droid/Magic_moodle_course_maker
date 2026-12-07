@@ -699,6 +699,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Densytometria w zaburzeniach hormonalnych
 - Monitorowanie zmian gęstości mineralnej kości
 - Czynniki zakłócające interpretację wyniku
+- [Badanie odniesienia w DXA](5_8_badania_densytometryczne_dxa_dexa.md#1253-data-i-obszar-badania-odniesienia) · [karta CSV](assets/5_8_karta_punktu_odniesienia_dxa.csv)
 
 ### 5.9. Diagnostyka radiologiczna
 - Radiogramy w ocenie zmian kostnych
