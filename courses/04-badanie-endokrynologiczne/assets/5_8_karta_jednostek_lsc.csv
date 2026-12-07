@@ -1,0 +1,5 @@
+id,bmd_odniesienia_g_cm2,bmd_kontrolna_g_cm2,lsc_g_cm2,zmiana_g_cm2,zmiana_proc,status
+JL1,0.800,0.824,0.020,0.024,3.0,powyzej
+JL2,1.000,1.024,0.020,0.024,2.4,powyzej
+JL3,0.800,0.784,0.020,-0.016,-2.0,ponizej
+JL4,0.800,0.824,,0.024,3.0,nie_oceniono

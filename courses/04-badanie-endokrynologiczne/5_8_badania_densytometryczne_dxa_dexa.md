@@ -733,6 +733,21 @@ FRAX nie został zaprojektowany do seryjnego śledzenia odpowiedzi na terapię. 
 
 ---
 
+#### 12.5.4. Jednostki zmiany i progu LSC
+
+Po sprawdzeniu porównywalności badań oblicz różnicę w g/cm², odejmując BMD badania odniesienia od BMD badania kontrolnego. Aby tę samą różnicę zapisać procentowo, podziel ją przez BMD **z badania odniesienia**. To dwie reprezentacje jednej zmiany. Nie porównuj liczby wyrażonej w procentach z wartością LSC w g/cm². Do wyrażenia progu bezwzględnego w procentach dla konkretnego przykładu użyj tej samej wartości odniesienia co przy przeliczaniu różnicy; to przeliczenie w ćwiczeniu nie zastępuje wartości LSC zweryfikowanej w pracowni.
+
+[ISCD, Official Adult Positions 2023, „Follow-Up DXA Report”](https://iscd.org/official-positions-2023/) rozdziela wskazanie badania i obszaru odniesienia, podanie lokalnej LSC oraz informację, czy zmiana jest statystycznie istotna; zmianę istotną opisuje się w g/cm² i procentowo. Jeżeli nie da się ustalić progu dla danej pary i lokalizacji, szacunek różnicy nie rozstrzyga jej istotności. Statystyczna istotność nie stanowi samodzielnego rozpoznania ani miary korzyści klinicznej.
+
+| Karta | Dane syntetyczne (założono porównywalność) | Odczyt w ćwiczeniu |
+| --- | --- | --- |
+| JL1 | BMD 0,800 → 0,824 g/cm²; LSC 0,020 g/cm². | +0,024 g/cm² = +3%; próg dla tej wartości odniesienia odpowiada 2,5%. Przekroczony w obu zapisach. |
+| JL2 | BMD 1,000 → 1,024 g/cm²; LSC 0,020 g/cm². | +0,024 g/cm² = +2,4%; próg odpowiada 2%. Ta sama różnica bezwzględna nie oznacza tego samego odsetka. |
+| JL3 | BMD 0,800 → 0,784 g/cm²; LSC 0,020 g/cm². | −0,016 g/cm² = −2%; wielkość spadku poniżej progu, nie jest dowodem braku zmiany. |
+| JL4 | BMD 0,800 → 0,824 g/cm²; brak udokumentowanej LSC. | Różnicę arytmetyczną da się obliczyć. Istotności statystycznej nie oceniono; nie wpisuj „zmiana nieistotna”. |
+
+[Karta jednostek LSC (CSV)](assets/5_8_karta_jednostek_lsc.csv). W parach przelicz JL1 i JL2 w obie strony. Podkreśl znak zmiany w raporcie i porównaj jej wielkość z dodatnią wartością graniczną, nie tracąc informacji o kierunku. Wartości są fikcyjne, nie są progami zalecanymi dla jakiejkolwiek pracowni.
+
 ## 13. Czynniki zakłócające interpretację
 
 ### 13.1. Artefakty kręgosłupa
