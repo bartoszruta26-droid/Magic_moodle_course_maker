@@ -514,6 +514,21 @@ Odsetek osób z przynajmniej jednym zdarzeniem ma mianownik w **osobach** i wyma
 **Ćwiczenie:** uzupełnij [kartę progu ujawnienia szkód (CSV)](media/1_7_karta_progu_ujawnienia_szkod.csv). Wpisz, jak wybrano wyniki do tabeli, którego mianownika użyto i gdzie są dane poza tabelą. W PUS2 samodzielnie odtwórz odsetek wspólny oraz odsetki w ramionach. To ćwiczenie z lektury artykułów, nie ocena terapii ani zalecenie dla konkretnej osoby.
 
 
+<a id="czas-trwania-i-nawrot-zdarzenia"></a>
+
+### 1.7.24.16. Czas trwania i nawrót nie wynikają z liczebności wizyt
+
+**Cel:** rozdziel datę rozpoznania, czas trwania, ponowne wystąpienie i ostatnią dostępną obserwację. [CONSORT Harms 2022, punkty 6a/6c i 14a](https://www.bmj.com/content/381/bmj-2022-073725) omawia m.in. sposób oceny w czasie, przewlekłość, metryki zdarzeń nawracających oraz okres obserwacji szkód. Są to standardy raportowania badań randomizowanych, nie definicja jednego umownego okresu oddzielającego epizody. Jeżeli raport podaje regułę oddzielania nawrotu od trwającego epizodu, zapisz ją; inaczej odnotuj, czego nie da się ustalić.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| CZS1 | Na dwóch wizytach zgłoszono 3/40 i 3/40 przypadków objawu. Brak identyfikatorów łączących wizyty. | Nie wiadomo, czy były to te same osoby i epizody. Z samych liczebności nie odczytasz utrzymywania się ani nawrotu. |
+| CZS2 | W dzienniku fikcyjnej osoby objaw zaczął się w 2. dniu, utrzymywał do 5. i był nieobecny między 6. a 8. dniem; w 9. pojawił się ponownie. | Rozdziel pierwszy zapisany epizod i kolejny. Przerwa bez objawu została udokumentowana, a nie założona. |
+| CZS3 | Objaw był zgłoszony w 7. dniu i podczas ostatniego kontaktu w 14. dniu. Dni pośrednich nie badano. | Dwa dodatnie odczyty nie potwierdzają ciągłości. Wynik przy ostatnim kontakcie nie ustala dnia ustąpienia. |
+| CZS4 | Protokół liczy nowe wystąpienia do 30. dnia, osobno mierzy długość ich trwania. Jedna grupa kończy obserwację objawów w 14. dniu. | Nie porównuj odsetka lub czasu trwania bez wskazania rzeczywistych końców obserwacji. Brak późniejszych danych nie jest brakiem późniejszych zdarzeń. |
+
+**Ćwiczenie:** uzupełnij [kartę przebiegu czasowego (CSV)](media/1_7_karta_przebiegu_czasowego_szkod.csv). Oznacz dni, dla których jest informacja dodatnia, ujemna lub brak pomiaru. Rozdziel obserwowane ustąpienie od końca dokumentacji. W próbie CZS1 nie przypisuj okresu trwania na podstawie dwóch zbiorczych odsetków. To ćwiczenie z lektury artykułów, nie zalecenie dotyczące terapii.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.

@@ -1,0 +1,5 @@
+id,sytuacja_fikcyjna,oczekiwany_odczyt,odpowiedz_uczestnika
+"CZS1","Na dwóch wizytach zgłoszono 3/40 i 3/40 przypadków objawu. Brak identyfikatorów łączących wizyty.","Nie wiadomo, czy były to te same osoby i epizody. Z samych liczebności nie odczytasz utrzymywania się ani nawrotu.",""
+"CZS2","W dzienniku fikcyjnej osoby objaw zaczął się w 2. dniu, utrzymywał do 5. i był nieobecny między 6. a 8. dniem; w 9. pojawił się ponownie.","Rozdziel pierwszy zapisany epizod i kolejny. Przerwa bez objawu została udokumentowana, a nie założona.",""
+"CZS3","Objaw był zgłoszony w 7. dniu i podczas ostatniego kontaktu w 14. dniu. Dni pośrednich nie badano.","Dwa dodatnie odczyty nie potwierdzają ciągłości. Wynik przy ostatnim kontakcie nie ustala dnia ustąpienia.",""
+"CZS4","Protokół liczy nowe wystąpienia do 30. dnia, osobno mierzy długość ich trwania. Jedna grupa kończy obserwację objawów w 14. dniu.","Nie porównuj odsetka lub czasu trwania bez wskazania rzeczywistych końców obserwacji. Brak późniejszych danych nie jest brakiem późniejszych zdarzeń.",""
