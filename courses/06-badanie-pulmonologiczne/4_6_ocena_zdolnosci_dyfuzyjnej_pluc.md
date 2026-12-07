@@ -121,6 +121,19 @@ W [karcie do ćwiczenia (CSV)](materialy/4_6_karta_czasu_wstrzymania_dlco.csv) z
 
 **Debriefing:** porównaj OP1 i OP3. Gdy raport podaje dwa znaczniki czasu, najpierw ustal, który oznacza początek wydechu. Gdy go brak, pozostaw ocenę niepotwierdzoną. [Karta okna pobrania próbki (CSV)](materialy/4_6_karta_okna_pobrania_probki_dlco.csv) uczy odczytu dokumentacji; nie zastępuje instrukcji urządzenia, oceny pracowni ani interpretacji wyniku konkretnej osoby.
 
+### 4.6.2.8. Odstęp między manewrami i udokumentowane usunięcie gazu
+
+**Cel:** rozróżnić zapis upływu czasu od zapisu kontroli pozostałości gazu znacznikowego. [Standard ERS/ATS z 2017 r.](https://publications.ersnet.org/content/erj/49/1/1600016.full) przywołuje wcześniejszy odstęp co najmniej 4 minut i opisuje, że szybki analizator gazów (RGA) może dostarczyć informacji o zakończeniu usuwania gazu z poprzedniej próby. U niektórych badanych zakończenie może zostać stwierdzone przed upływem 4 minut; nie wynika to z samej nazwy aparatu. Nie myl tego odstępu z oknem pobrania próbki liczonym w sekundach (§ 4.6.2.7).
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| OM1 | W dokumentacji podano odstęp 4 min, bez opisu aparatury i bez obserwacji gazu znacznikowego. | Zapis potwierdza odstęp, nie potwierdza bezpośrednio całkowitego usunięcia gazu. |
+| OM2 | Odstęp krótszy niż 4 min; dokumentacja opisuje szybki analizator i udokumentowaną ocenę usunięcia gazu. | Zachowaj oba dowody. Sam krótszy odstęp nie pozwala uznać manewru za nieakceptowalny. |
+| OM3 | Odstęp krótszy niż 4 min; wpisano jedynie nazwę szybkiego analizatora. | Nazwa aparatu nie jest obserwacją. Nie zastępuj brakującej dokumentacji założeniem o zakończeniu usuwania gazu. |
+| OM4 | Raport wskazuje pozostałość gazu z poprzedniego manewru; jest też informacja o zbliżonych wynikach DLCO. | Bliskość dwóch liczb nie usuwa zastrzeżenia do warunków pomiaru. Przekaż obie informacje oddzielnie. |
+
+**Debriefing:** porównaj OM2 z OM3. Zegar pokazuje w obu, że odstęp był krótszy niż 4 min; tylko w jednym zapisie podano, na czym oparto dodatkową ocenę. Na [karcie odstępu między manewrami (CSV)](materialy/4_6_karta_odstepu_miedzy_manewrami_dlco.csv) zaznacz, które dane są obserwacją, a których nie ma. Ćwiczenie nie instruuje, kiedy wykonywać kolejny manewr, i nie zastępuje instrukcji urządzenia oraz oceny pracowni.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.

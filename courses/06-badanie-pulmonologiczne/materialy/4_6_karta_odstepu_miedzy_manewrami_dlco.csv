@@ -1,0 +1,5 @@
+"karta","zapis","odczyt"
+"OM1","W dokumentacji podano odstęp 4 min, bez opisu aparatury i bez obserwacji gazu znacznikowego.","Zapis potwierdza odstęp, nie potwierdza bezpośrednio całkowitego usunięcia gazu."
+"OM2","Odstęp krótszy niż 4 min; dokumentacja opisuje szybki analizator i udokumentowaną ocenę usunięcia gazu.","Zachowaj oba dowody. Sam krótszy odstęp nie pozwala uznać manewru za nieakceptowalny."
+"OM3","Odstęp krótszy niż 4 min; wpisano jedynie nazwę szybkiego analizatora.","Nazwa aparatu nie jest obserwacją. Nie zastępuj brakującej dokumentacji założeniem o zakończeniu usuwania gazu."
+"OM4","Raport wskazuje pozostałość gazu z poprzedniego manewru; jest też informacja o zbliżonych wynikach DLCO.","Bliskość dwóch liczb nie usuwa zastrzeżenia do warunków pomiaru. Przekaż obie informacje oddzielnie."
