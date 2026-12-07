@@ -377,6 +377,19 @@ W [karcie zdarzeń i osób (CSV)](media/1_7_karta_zdarzen_i_osob.csv) uzupełnij
 
 **Debriefing:** w [karcie zera i brakujących danych (CSV)](media/1_7_karta_zera_i_braku_szkod.csv) wpisz obserwację, jej podstawę i ograniczenie. Przy ZD1 odczytaj mianownik z tabeli, a przy ZD4 podaj regułę, według której zdecydowano, co pokazać. Nie koduj pustego pola jako zera. Przykłady nie zawierają danych pacjentów i nie oceniają żadnej metody leczenia.
 
+### 1.7.24.6. Przerwanie interwencji to nie utrata obserwacji
+
+**Cel:** odróżnić przerwanie interwencji, utratę obserwacji i brak pojedynczego pomiaru. Są to osobne pytania o tę samą dokumentację. [CONSORT Harms 2022, pkt 13b](https://www.bmj.com/content/381/bmj-2022-073725) prowadzi do sprawdzenia strat i wykluczeń po randomizacji oraz ich przyczyn w każdej grupie. Pkt 16 pomaga następnie ustalić, kto znalazł się w analizie określonego wyniku. Informacja, że zdarzenie zgłoszono jako powód przerwania interwencji, nie dowodzi jeszcze, że interwencja je spowodowała.
+
+| Karta | Dane fikcyjne | Jak to zapisać? |
+| --- | --- | --- |
+| PO1 | W grupie A z 80 osób sześć przerwało interwencję z powodu zdarzeń. U pięciu z nich nadal prowadzono obserwację. U szóstej jej nie uzyskano. | Zapisz 6/80 przerwań interwencji z podanego powodu i jedną utratę wśród tych sześciu. Nie zakładaj, że była to jedyna utrata w całej grupie. |
+| PO2 | Dwie osoby z grupy B przestały odpowiadać na kontakt. Raport nie podaje, czy wcześniej przerwały interwencję, ani dlaczego kontakt się urwał. | Zapisz dwie osoby bez dalszej obserwacji i powód nieznany. Nie wpisuj przypadku do przerwań z powodu szkody ani do kategorii «brak zdarzeń». |
+| PO3 | Osoba pozostała w kontakcie z zespołem, ale dla zaplanowanej wizyty nie ma wyniku pomiaru jednego z działań niepożądanych. | Brakuje wyniku określonego pomiaru. Nie opisuj tego jako utraty całej obserwacji ani jako ujemnego wyniku. |
+| PO4 | Raport opisuje pięć osób, które przerwały interwencję, oraz trzy, które utracono z obserwacji, w tej samej grupie. Nie podaje nakładania się kategorii. | Nie sumuj do ośmiu jako stwierdzonej liczby osób. Zależnie od nakładania unikalnych osób może być od pięciu do ośmiu. |
+
+**Ćwiczenie:** w [karcie przerwania i obserwacji (CSV)](media/1_7_karta_przerwania_i_obserwacji.csv) podaj dla każdej grupy dostępne liczby, etap i przypisaną w raporcie przyczynę albo „nie podano”. Potem zaznacz, czy dane o szkodach nadal zbierano po zakończeniu interwencji i czy dotyczą tego samego okresu. Sam opis przepływu uczestników nie rozstrzyga o skuteczności, bezpieczeństwie ani przyczynowości. Cztery przypadki służą wyłącznie lekturze raportów.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.

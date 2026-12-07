@@ -1,0 +1,5 @@
+"karta","dane_fikcyjne","zapis"
+"PO1","W grupie A z 80 osób sześć przerwało interwencję z powodu zdarzeń. U pięciu z nich nadal prowadzono obserwację. U szóstej jej nie uzyskano.","Zapisz 6/80 przerwań interwencji z podanego powodu i jedną utratę wśród tych sześciu. Nie zakładaj, że była to jedyna utrata w całej grupie."
+"PO2","Dwie osoby z grupy B przestały odpowiadać na kontakt. Raport nie podaje, czy wcześniej przerwały interwencję, ani dlaczego kontakt się urwał.","Zapisz dwie osoby bez dalszej obserwacji i powód nieznany. Nie wpisuj przypadku do przerwań z powodu szkody ani do kategorii «brak zdarzeń»."
+"PO3","Osoba pozostała w kontakcie z zespołem, ale dla zaplanowanej wizyty nie ma wyniku pomiaru jednego z działań niepożądanych.","Brakuje wyniku określonego pomiaru. Nie opisuj tego jako utraty całej obserwacji ani jako ujemnego wyniku."
+"PO4","Raport opisuje pięć osób, które przerwały interwencję, oraz trzy, które utracono z obserwacji, w tej samej grupie. Nie podaje nakładania się kategorii.","Nie sumuj do ośmiu jako stwierdzonej liczby osób. Zależnie od nakładania unikalnych osób może być od pięciu do ośmiu."
