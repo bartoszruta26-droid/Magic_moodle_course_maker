@@ -1,0 +1,11 @@
+::NEURO_16_3_WPP_01::W przykładzie WHO krótka wersja IRT daje 17 punktów i około 90. percentyla. Co znaczy druga liczba? {
+=Pokazuje położenie wyniku w danym rozkładzie odniesienia.#Percentyl nie jest procentem utraconej sprawności.
+~Oznacza, że osoba utraciła 90 procent sprawności.#To nie jest interpretacja percentyla.
+~Oznacza 90 punktów w skali IRT.#Wynik skali i jego percentyl to osobne liczby.
+}
+
+::NEURO_16_3_WPP_02::W notatce widnieje 17 punktów bez wersji i metody. Co można zrobić z tabelą percentyli WHO? {
+=Najpierw ustalić wersję i metodę, zanim dobierze się tabelę.#Sama liczba nie identyfikuje danych odniesienia.
+~Automatycznie użyć tabeli krótkiej wersji.#Nie wiadomo, czy wynik do niej należy.
+~Wpisać 17. percentyl.#Punkty nie są percentylem.
+}

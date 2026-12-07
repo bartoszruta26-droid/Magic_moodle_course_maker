@@ -576,6 +576,20 @@ WHODAS 2.0 opisuje trudności w funkcjonowaniu w okresie ostatnich 30 dni. To in
 **Ćwiczenie:** uzupełnij [kartę braków w analizie (CSV)](materialy/16_3_karta_whodas_braki_w_analizie.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_braki_w_analizie.gift). Podaj wersję, liczbę i rozmieszczenie braków, cel analizy (wynik zbiorczy czy domenowy) oraz rozróżnij dane zaobserwowane od oszacowanych. Nie przeliczaj wyniku klinicznego i nie dopisuj odpowiedzi do źródłowego zapisu.
 
 
+### 8.4.9. WHODAS 2.0: punkty i percentyl to różne liczby
+
+**Cel:** rozdzielić wynik skali od jego położenia w rozkładzie odniesienia. [WHO, podręcznik WHODAS 2.0, §6.3, tabele 6.1–6.2 i ryciny 6.1–6.2](https://iris.who.int/bitstream/handle/10665/43974/9789241547598_eng.pdf#page=52) podaje osobne rozkłady dla punktacji IRT pełnej i krótkiej wersji. Percentyl odnosi wynik do określonej populacji; nie jest odsetkiem utraconej sprawności, progiem rozpoznania ani bezpośrednim pomiarem zmiany. W notatce zachowaj wersję, metodę i nazwę populacji odniesienia, jeżeli ją znasz.
+
+| Karta | Fikcyjna dokumentacja lub odczyt przykładu | Właściwy zapis |
+| --- | --- | --- |
+| WPP1 | W przykładzie WHO dla wersji 12-pozycyjnej IRT wynik 17 odpowiada około 90. percentylowi. | Zapisz oddzielnie: 17 punktów w metodzie IRT oraz około 90. percentyl według wskazanego rozkładu. Nie zamieniaj ich na 90 procent trudności. |
+| WPP2 | W wydruku jest „17”, bez nazwy wersji i metody punktacji. | Nie wybieraj tabeli percentyli na podstawie samej liczby. Najpierw ustal wersję i rodzaj wyniku. |
+| WPP3 | Raport wskazuje wynik IRT 35 w pełnej wersji, a osoba czytająca próbuje użyć tabeli dla 12 pozycji. | Do pełnej wersji służy jej własna tabela. W przykładzie WHO wynik 35 w tej wersji odpowiada około 90. percentylowi, nie wynikowi krótkiej wersji. |
+| WPP4 | Dwie notatki podają orientacyjnie ten sam percentyl, ale pochodzą z różnych narzędzi lub populacji odniesienia. | To względne położenia w różnych rozkładach. Nie wnioskuj o identycznym profilu funkcjonowania ani o braku zmiany. |
+
+**Ćwiczenie:** uzupełnij [kartę punktów i percentyla (CSV)](materialy/16_3_karta_whodas_punkty_i_percentyl.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_punkty_i_percentyl.gift). W każdej karcie wskaż, która liczba pochodzi ze skali, która z tabeli odniesienia i czego jeszcze potrzebujesz do porównania. Przykład nie służy do samodzielnej oceny ani rozpoznania.
+
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.

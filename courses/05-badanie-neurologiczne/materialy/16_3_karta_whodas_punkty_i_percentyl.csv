@@ -1,0 +1,5 @@
+karta;fikcyjna_dokumentacja;wlasciwy_zapis
+"WPP1";"W przykładzie WHO dla wersji 12-pozycyjnej IRT wynik 17 odpowiada około 90. percentylowi.";"Zapisz oddzielnie: 17 punktów w metodzie IRT oraz około 90. percentyl według wskazanego rozkładu. Nie zamieniaj ich na 90 procent trudności."
+"WPP2";"W wydruku jest „17”, bez nazwy wersji i metody punktacji.";"Nie wybieraj tabeli percentyli na podstawie samej liczby. Najpierw ustal wersję i rodzaj wyniku."
+"WPP3";"Raport wskazuje wynik IRT 35 w pełnej wersji, a osoba czytająca próbuje użyć tabeli dla 12 pozycji.";"Do pełnej wersji służy jej własna tabela. W przykładzie WHO wynik 35 w tej wersji odpowiada około 90. percentylowi, nie wynikowi krótkiej wersji."
+"WPP4";"Dwie notatki podają orientacyjnie ten sam percentyl, ale pochodzą z różnych narzędzi lub populacji odniesienia.";"To względne położenia w różnych rozkładach. Nie wnioskuj o identycznym profilu funkcjonowania ani o braku zmiany."
