@@ -1,0 +1,5 @@
+karta;fikcyjna_dokumentacja;odczyt
+"WPO1";"Protokół przewidywał analizę objawu do tygodnia 8. W artykule brakuje tabeli; podano powód i wskazano załącznik. Załącznik ma właściwy numer badania, grupy, liczby i horyzont.";"Wynik pominięto w artykule, ale można go odzyskać z załącznika. Zapisz oba źródła i miejsce w tabeli."
+"WPO2";"Protokół przewidywał pomiar do tygodnia 8; podlinkowany rejestr podaje jedynie wynik do tygodnia 4.";"Nie zastępuj późniejszego pomiaru wcześniejszym. Wpisz „wynik za osiem tygodni nieodnaleziony”; nie przesądzaj, czy go zebrano."
+"WPO3";"Raport podaje, że po zmianie protokołu odstąpiono od zbierania dzienniczków.";"Udokumentowany brak pomiaru, nie zero zdarzeń. Zapisz powód i wersję protokołu."
+"WPO4";"Tabela dla właściwego okna obserwacji podaje 0 zdarzeń w obu grupach i liczby ocenionych osób.";"Jawne zero w opisanym zbiorze. Nie rozszerzaj go na inny okres ani na nieocenione osoby."

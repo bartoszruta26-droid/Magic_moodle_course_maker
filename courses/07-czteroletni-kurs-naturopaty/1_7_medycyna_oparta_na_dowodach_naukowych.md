@@ -472,6 +472,20 @@ Odsetek osób z przynajmniej jednym zdarzeniem ma mianownik w **osobach** i wyma
 
 **Ćwiczenie:** uzupełnij [kartę czasu obserwacji szkód (CSV)](media/1_7_karta_czasu_obserwacji_szkod.csv), wpisując do streszczenia licznik, mianownik, jednostkę, horyzont i jedną granicę wniosku. Gdy nie wiesz, czy raport liczy ponowne zdarzenia u tej samej osoby, wpisz „nie podano”. To ćwiczenie z lektury artykułów, nie podstawa wyboru leczenia.
 
+### 1.7.24.13. Zaplanowany wynik, którego nie ma w artykule
+
+**Cel:** rozróżnić potwierdzone zero, pominięty wynik i brak pomiaru. [CONSORT Harms 2022, punkty 17a2 i 17c](https://www.bmj.com/content/bmj/381/bmj-2022-073725.full.pdf#page=4) rozdziela wyjaśnienie pominiętych wyników i wskazanie miejsca dostępu do danych od jawnego raportowania zera, gdy zdarzeń nie zaobserwowano. Wzmianka „szczegóły w rejestrze” nie pozwala ustalić wyniku, dopóki czytelnik nie znajdzie zapisu dla właściwego badania, grupy, miary i okna pomiaru.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| WPO1 | Protokół przewidywał analizę objawu do tygodnia 8. W artykule brakuje tabeli; podano powód i wskazano załącznik. Załącznik ma właściwy numer badania, grupy, liczby i horyzont. | Wynik pominięto w artykule, ale można go odzyskać z załącznika. Zapisz oba źródła i miejsce w tabeli. |
+| WPO2 | Protokół przewidywał pomiar do tygodnia 8; podlinkowany rejestr podaje jedynie wynik do tygodnia 4. | Nie zastępuj późniejszego pomiaru wcześniejszym. Wpisz „wynik za osiem tygodni nieodnaleziony”; nie przesądzaj, czy go zebrano. |
+| WPO3 | Raport podaje, że po zmianie protokołu odstąpiono od zbierania dzienniczków. | Udokumentowany brak pomiaru, nie zero zdarzeń. Zapisz powód i wersję protokołu. |
+| WPO4 | Tabela dla właściwego okna obserwacji podaje 0 zdarzeń w obu grupach i liczby ocenionych osób. | Jawne zero w opisanym zbiorze. Nie rozszerzaj go na inny okres ani na nieocenione osoby. |
+
+**Ćwiczenie:** uzupełnij [kartę wyników pominiętych (CSV)](media/1_7_karta_wynikow_pominietych.csv). Zapisz osobno planowaną definicję, okno, status wyniku i źródło potwierdzenia. Jeżeli odnajdziesz tylko opis planu, nie przypisuj liczby zdarzeń. Przykłady uczą weryfikacji raportów, nie oceny terapii konkretnej osoby.
+
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
