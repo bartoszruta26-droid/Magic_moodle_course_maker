@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-07T18:32:44.526Z",
+  "lastUpdatedUtc": "2026-12-07T19:33:51.927Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "5843302c590578c071a3f1f093304e950e0538c3",
+  "verifiedContentHead": "2cf975650c40a846a55ef1634eafff6d96666749",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6.11",
@@ -46,9 +46,9 @@
       "PR II/1983/1/072H": "JP2online / Polish Radio, PL MP3 55:14 whole including Angelus; Polish separate text no. 8 and AAS; metadata only, no playback, timing, captions or reuse confirmed."
     },
     "giftValidatedNew": 0,
-    "giftValidatedBankTotal": 18,
+    "giftValidatedBankTotal": 20,
     "htmlValidatedLessons": [
-      "2.5"
+      "2.7"
     ],
     "moodleImport": "not run",
     "quality": {
@@ -99,20 +99,21 @@
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
       "2.7": {
-        "chars": 67580,
-        "beforeBibliography": 59420,
-        "tables": 22,
+        "chars": 70785,
+        "beforeBibliography": 62625,
+        "tables": 24,
         "mermaid": 3,
         "svg": 5,
         "gift": 20,
         "references": 24,
         "distinctSources": 22,
-        "cases": 15,
+        "cases": 19,
         "videos": 2,
         "optionalMediaPages": 1,
-        "state": "draft; §5.17 added, HTML/CSV and GIFT/XML validated; independent review, playback and Moodle outstanding",
+        "state": "draft; §5.18; HTML, 4 CSV cases and GIFT/XML validated, independent review, playback and Moodle outstanding",
         "formationScenarios": 4,
-        "educationScenarios": 4
+        "educationScenarios": 4,
+        "schoolStatusScenarios": 4
       },
       "2.8": {
         "chars": 76361,
@@ -147,12 +148,12 @@
       }
     },
     "contentCi": "not run for this revision",
-    "giftValidatedBankScope": "2.5: 18 questions, 54 answer feedback",
-    "startedAtUtc": "2026-12-07T18:30:57.239Z",
-    "deadlineAtUtc": "2026-12-07T19:05:57.239Z",
+    "giftValidatedBankScope": "2.7: 20 questions, 60 answer feedback",
+    "startedAtUtc": "2026-12-07T19:32:39.595Z",
+    "deadlineAtUtc": "2026-12-07T20:07:39.595Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 2,
-    "lessonLastVerified": "2.7 §5.17; 4 CSV cases, HTML and existing GIFT/XML 20/60; independent review and Moodle not run"
+    "lessonLastVerified": "2.7 §5.18; CCEO 631–634, HTML/CSV and GIFT/XML 20/60"
   },
   "next": [
     {
@@ -251,7 +252,8 @@
     "2a9281694634b98f158bdab59608bb9992f85fb1",
     "e5d81eb97d31c92f141ea3d25f82f82b337a27f8",
     "42ee0939cebb608f72e53e075ef431d7b40e8f84",
-    "5843302c590578c071a3f1f093304e950e0538c3"
+    "5843302c590578c071a3f1f093304e950e0538c3",
+    "2cf975650c40a846a55ef1634eafff6d96666749"
   ],
   "references": [
     "course.md",
@@ -307,9 +309,10 @@
     "courses/kurs-katechetyczny/assets/02_05_karta_miejsca_liturgii.csv": "efa4f4c4eb2b11a7ac7de88b97993d9f782db30d",
     "courses/kurs-katechetyczny/assets/02_05_karta_prog_chrzest_pojednanie.csv": "6681f6ad034e55cbb11ef8450cc5f87d641f8e85",
     "courses/kurs-katechetyczny/assets/02_05_karta_jednosci_i_rytow.csv": "1dedf360ca9d30ffb335e231b77467683ea83310",
-    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "b3eb91085df89ab153222cfecdb1d05984540ae6",
-    "courses/kurs-katechetyczny/assets/02_07_karta_wychowania_i_wsparcia.csv": "cdd9e801605be4f106ad0be433cd9dd0d8012a0c"
+    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "27c15a33c601ce5d781ea6b816eeb3094b41237e",
+    "courses/kurs-katechetyczny/assets/02_07_karta_wychowania_i_wsparcia.csv": "cdd9e801605be4f106ad0be433cd9dd0d8012a0c",
+    "courses/kurs-katechetyczny/assets/02_07_karta_statusu_szkoly.csv": "ddcfb0e4a8369623c4b4cab57ccd89b344bf2549"
   },
-  "operationKey": "katecheza:2026-12-07T18:30Z:02.07:5.17",
+  "operationKey": "katecheza:2026-12-07T19:30Z:2.7.5.18",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
