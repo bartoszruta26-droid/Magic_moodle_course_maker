@@ -476,6 +476,21 @@ Po ustaleniu statusu szkoły (§5.18) nie zakładaj, że każda forma nadzoru ma
 **Ćwiczenie:** uzupełnij [kartę stopni kanonicznych (CSV)](assets/02_07_karta_stopni_kanonicznych.csv). Wpisz, czy masz opis zajęć, statut, akt ustanowienia lub zatwierdzenia, czy dowód dotyczący konkretnego stopnia. Dla każdej sytuacji wskaż granicę wniosku. Materiał nie ocenia konkretnej uczelni ani nie rozstrzyga uznania dyplomu przez państwo.
 
 
+<a id="komunikacja-formacja-i-publikacja"></a>
+
+### 5.22. Komunikacja: formacja odbiorców i publiczne rozpowszechnianie
+
+[CCEO, kan. 651–654](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). Kan. 651 łączy środki społecznego przekazu z głoszeniem Ewangelii i udziałem wiernych. Kan. 652 §1 opisuje zadania biskupów eparchialnych w krytycznym korzystaniu z mediów, współpracy i wsparciu dobrych inicjatyw; §2 osobno wymienia właściwe władze i kompetencje służące ochronie wiary i moralności. Kan. 653 pozostawia dokładniejsze normy dotyczące programów oraz podobnych form prawu partykularnemu. Kan. 654 odnosi normy prawa wspólnego o książkach także do technicznie odtworzonych pism i wypowiedzi przeznaczonych do publicznego rozpowszechniania. Nie wyprowadza się z tego jednej procedury zatwierdzania wszystkich materiałów. To parafraza dydaktyczna łacińskiego tekstu promulgacyjnego, nie urzędowy przekład.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| MKK1 | Parafia szkoli redaktorów w sprawdzaniu źródeł i omawia dobre przykłady katechezy. | Formacja i wspieranie dobrych inicjatyw odpowiadają kan. 652 §1; to nie jest deklaracja formalnej zgody na przyszłe publikacje. |
+| MKK2 | Zespół znalazł wypowiedź o wierze i chce ustalić normy dotyczące programu wideo w danej wspólnocie. | Po odczycie kan. 653 ustal właściwe prawo partykularne. Nie zamieniaj ogólnej normy w szczegółowy regulamin platformy. |
+| MKK3 | Nagraną konferencję doktrynalną przygotowano do publicznego udostępnienia. | Technicznie utrwalona, publicznie rozpowszechniana wypowiedź mieści się w pytaniu z kan. 654. Sprawdź właściwe normy o publikacji, nie zakładaj obowiązku identycznego dla każdego nagrania. |
+| MKK4 | Zespół nie rozpowszechnia roboczego protokołu, ale chce go później włączyć do publicznej broszury. | Oddziel obecny obieg roboczy od zamierzonego upublicznienia. Ustal treść i właściwe normy przed drukiem; sam zapis elektroniczny nie przesądza celu publicznego. |
+
+**Ćwiczenie:** uzupełnij [kartę komunikacji kanonicznej (CSV)](assets/02_07_karta_komunikacji_kanonicznej.csv). Dla każdej sytuacji wpisz cel materiału, jego spodziewany obieg, właściwy przepis i pytanie pozostające otwarte przed publikacją. Oddziel kościelną ocenę publikacji od kwestii licencji i ochrony danych.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
