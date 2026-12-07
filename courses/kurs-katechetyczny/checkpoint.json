@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-07T07:35:09.070Z",
+  "lastUpdatedUtc": "2026-12-07T08:31:48.570Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "c79f6ef78303682f7932840de7673eb2883c72b0",
+  "verifiedContentHead": "73e1543609f6325fefd0f0dbc8d541835a02214c",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6.11",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "b44698262903e1e36c3cae6362b820bfc66fdf22",
+    "baseline": "6277288a15d24212f91753cb9851547b4d17f352",
     "baselineCi": "not rerun",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
@@ -46,9 +46,9 @@
       "PR II/1983/1/072H": "JP2online / Polish Radio, PL MP3 55:14 whole including Angelus; Polish separate text no. 8 and AAS; metadata only, no playback, timing, captions or reuse confirmed."
     },
     "giftValidatedNew": 0,
-    "giftValidatedBankTotal": 20,
+    "giftValidatedBankTotal": 14,
     "htmlValidatedLessons": [
-      "2.4"
+      "2.5"
     ],
     "moodleImport": "not run",
     "quality": {
@@ -73,14 +73,14 @@
         "mediaUnique": "9 YouTube / 1 Vimeo, no double-count of Spanish caption variant"
       },
       "2.5": {
-        "chars": 65565,
-        "beforeBibliography": 57017,
-        "tables": 10,
+        "chars": 68235,
+        "beforeBibliography": 59215,
+        "tables": 11,
         "mermaid": 3,
         "svg": 5,
         "gift": 14,
-        "references": 30,
-        "cases": 11,
+        "references": 32,
+        "cases": 15,
         "videos": 6,
         "audio": 4,
         "state": "draft; media metadata target reached, playback and independent review and Moodle outstanding"
@@ -146,12 +146,12 @@
       }
     },
     "contentCi": "not run for this revision",
-    "giftValidatedBankScope": "2.9 only; 60 feedback entries checked; GIFT unchanged",
-    "startedAtUtc": "2026-12-07T07:27:07.219Z",
-    "deadlineAtUtc": "2026-12-07T08:02:07.219Z",
+    "giftValidatedBankScope": "2.5 unchanged; 42 answers and 42 answer feedback entries",
+    "startedAtUtc": "2026-12-07T08:28:13.061Z",
+    "deadlineAtUtc": "2026-12-07T09:03:13.061Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1,
-    "lessonLastVerified": "2.4 §6.4; 4 CSV; GIFT 20 / 80 answers / 20 with feedback; independent review and Moodle not run"
+    "lessonLastVerified": "2.5 §4.12; 4 CSV; HTML and GIFT/XML 14/42/42; independent review and Moodle not run"
   },
   "next": [
     {
@@ -239,7 +239,8 @@
     "cdac627ef673e361e5afa821f2cfcc17edb3b72a",
     "b64bac46016ba5d78d364d38f498394899187dca",
     "3236fc4531bc18d77b33777f830a74c69c1e4784",
-    "c79f6ef78303682f7932840de7673eb2883c72b0"
+    "c79f6ef78303682f7932840de7673eb2883c72b0",
+    "73e1543609f6325fefd0f0dbc8d541835a02214c"
   ],
   "references": [
     "course.md",
@@ -250,7 +251,7 @@
   "blobs": {
     "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "a7a1f24f647cc9266298092d1a283ca449b8b1ac",
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "90e2a30cf3172b919d7dd9ab468c30340ce1c5a7",
-    "courses/kurs-katechetyczny/course.md": "726f8bbe4e3e7b7ac7f42b5a6e5f1d7c04c267e2",
+    "courses/kurs-katechetyczny/course.md": "cd1696bb2a9f24bd389b9e59f550a2b08f47e86a",
     "courses/kurs-katechetyczny/assets/02_08_karta_bloni_1979.csv": "fb12907f063ce7706b31bdb30f0f5f6802174db5",
     "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "6f1dbd8433bfee599efd4c79d990d08c4e205df9",
     "courses/kurs-katechetyczny/assets/02_09_karta_decyzji_spolecznej.csv": "ab8cad7edc8c1da64f80032c3ed4e0c0fd8a82e4",
@@ -281,8 +282,10 @@
     "02_03_magisterium_kosciola_katolickiego.md": "30b47b535dda589bdaf59f8b21c2ca48829f3a5a",
     "assets/02_03_karta_przedmiotu_pytania.csv": "dc091e3b419fd929c5f4e48776070f404f16d239",
     "02_04_sobory_powszechne_oraz_dokumenty_synodalne.md": "a39418934679cec42b792291e43c6d61a699cc7e",
-    "assets/02_04_karta_hierarchii_prawd.csv": "8396034725f0a59c704f8d0fa12d39a1f57a4a8f"
+    "assets/02_04_karta_hierarchii_prawd.csv": "8396034725f0a59c704f8d0fa12d39a1f57a4a8f",
+    "courses/kurs-katechetyczny/02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md": "ed2b8459bb8323fe62bafa1e5b52c31f6d2eb841",
+    "courses/kurs-katechetyczny/assets/02_05_karta_od_skrotu_do_zrodla.csv": "1434e29e10ce9118f19a4a79410c38e6cce21679"
   },
-  "operationKey": "katecheza:2026-12-07T07:30Z:02.04-UR11",
+  "operationKey": "6b11bfd89f108191997f2f618031f9e6:2026-12-07T08:30:00Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
