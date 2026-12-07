@@ -536,6 +536,19 @@ WHODAS 2.0 opisuje trudności w funkcjonowaniu w okresie ostatnich 30 dni. To in
 
 **Ćwiczenie:** uzupełnij [kartę wyniku i profilu (CSV)](materialy/16_3_karta_whodas_profil_domen.csv) i odpowiedz na [dwa pytania GIFT](question-bank/16_3_whodas_profil_domen.gift). Oddziel wynik ogólny, wyniki domen i brak dokumentacji. Nie obliczaj wyników z fikcyjnych notatek i nie wyciągaj na ich podstawie wniosków diagnostycznych.
 
+#### 8.4.6. WHODAS 2.0: suma prosta a wynik ważony
+
+**Cel:** nie porównywać liczb uzyskanych różnymi metodami, nawet jeśli zapisano je w tym samym polu. W [instrukcji WHO, część Scoring](https://www.who.int/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule) proste punktowanie sumuje wartości pozycji. Metoda złożona korzysta z teorii odpowiedzi na pozycję (IRT) i przekształca wynik ogólny na skalę 0–100. Nie zakładaj, że zwykłe przeskalowanie sumy daje wynik IRT. W żadnym z przypadków nie wyznaczamy progu klinicznego.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| WM1 | W obu notatkach zapisano „20”. Jedna podaje sumę prostą, druga wynik IRT 0–100. | Zachowaj nazwy metod. Równe liczby w różnych miarach nie dowodzą takiego samego wyniku funkcjonowania. |
+| WM2 | Wydruk pokazuje wynik 20/100, lecz bez objaśnienia, jak go uzyskano. | Nie wnioskuj o metodzie IRT wyłącznie z zapisu „/100”. Odczytaj opis algorytmu lub poproś o metrykę. |
+| WM3 | Oba raporty opisują sumę prostą, lecz użyto formularza 12-pozycyjnego i 36-pozycyjnego. | Metoda sumowania jest wspólna, lecz zestaw pozycji inny. Nie odejmuj tych sum jako zmiany w czasie. |
+| WM4 | Obie daty i sposób liczenia są znane, ale nie opisano brakujących odpowiedzi. | Zapisz brak informacji o obsłudze braków; nie podstawiaj zera ani nie ogłaszaj porównywalności automatycznie. |
+
+**Ćwiczenie:** uzupełnij [kartę metod punktacji (CSV)](materialy/16_3_karta_whodas_metody_punktacji.csv) i odpowiedz na [dwa pytania GIFT](question-bank/16_3_whodas_metody_punktacji.gift). Podaj wersję, metodę, skalę i dane, których nie ma. To ćwiczenie z lektury dokumentacji, nie przeliczania wyników osób.
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.

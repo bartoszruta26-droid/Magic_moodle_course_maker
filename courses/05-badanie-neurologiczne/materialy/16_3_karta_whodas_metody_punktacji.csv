@@ -1,0 +1,5 @@
+karta;zapis_a;zapis_b;sprawdzenie;granica
+WM1;20 suma prosta;20 IRT 0–100;Metody różne;Równe liczby nie oznaczają zgodności
+WM2;20/100;Nie podano metody;Sprawdź metrykę;Sam zakres nie określa metody
+WM3;12 pozycji i suma prosta;36 pozycji i suma prosta;Różne formularze;Nie odejmuj sum
+WM4;Znana data i algorytm;Nie opisano braków;Sprawdź regułę obsługi braków;Nie zastępuj pustych pozycji zerem

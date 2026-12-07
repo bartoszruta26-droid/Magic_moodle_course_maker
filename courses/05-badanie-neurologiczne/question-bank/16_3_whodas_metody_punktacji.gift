@@ -1,0 +1,11 @@
+::NEURO_16_3_WM_01::Dwie notatki podają wynik 20. Jedna to suma prosta, druga wynik IRT. Czy można uznać wyniki za identyczne? {
+=Nie. Najpierw porównuję metodę i skalę zgodnie z metryką.#Równa liczba nie oznacza tej samej miary.
+~Tak, ponieważ użyto tego samego kwestionariusza.#Sama nazwa narzędzia nie potwierdza metody.
+~Tak, jeśli obie liczby są dodatnie.#Znak wyniku nie pozwala ustalić porównywalności.
+}
+
+::NEURO_16_3_WM_02::Wydruk pokazuje 20/100 bez opisu algorytmu. Co zapisujesz? {
+=Podany wynik i brak potwierdzenia metody.#Nie przypisuj metody na podstawie samego zakresu.
+~Potwierdzoną metodę IRT.#Opis metody nie jest dostępny.
+~Rzeczywistą zmianę względem dowolnej prostej sumy.#Nie udokumentowano wspólnej metody ani skali.
+}
