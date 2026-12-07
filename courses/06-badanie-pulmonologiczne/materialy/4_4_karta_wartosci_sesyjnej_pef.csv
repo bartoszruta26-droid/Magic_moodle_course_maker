@@ -1,0 +1,5 @@
+id,odczyty_rano,odczyty_wieczorem,inny_zapis,wniosek_cwiczeniowy
+WS1,"390;400;385","410;405;420","400 rano;420 wieczorem","Para odtworzona: 400 i 420; 4,88%"
+WS2,"400;410;390","400;405;420","390 rano;420 wieczorem; zweryfikowano datę i przypisanie","Zachowaj 390 jako wpis pierwotny; wskazana korekta na 410; 2,41%"
+WS3,,,"385;390;400;405;410;420 bez daty i sesji","Brak udokumentowanego podziału; nie wyznaczaj pary"
+WS4,"390;400;nieczytelne","410;405;420","Brak podsumowania porannego","Maksimum poranne niepotwierdzone; nie wyznaczaj pary"

@@ -47,6 +47,19 @@ Nie zapisuj samego „PEF 80%”, jeśli notatka nie pozwala ustalić, do czego 
 
 **Zadanie:** w [karcie rozróżniania odniesień CSV](materialy/4_4_karta_rozrozniania_odniesien_pef.csv) zasłoń odpowiedzi i nazwij zarówno mianownik, jak i pytanie, na które można odpowiedzieć. W przykładzie OR4 poprawna odpowiedź to „brak podstaw do interpretacji odsetka”, a nie nowa strefa ani wniosek o kontroli. Liczby są wyłącznie ilustracją rachunku; nie wyznaczamy z nich stref ani decyzji o leczeniu. Źródła: [GINA 2026, część o indywidualnym planie, s. 34](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=34) oraz [BTS/NICE/SIGN NG245, zalecenia](https://www.nice.org.uk/guidance/ng245/chapter/Recommendations).
 
+### 3.2. Najwyższy wynik z sesji a najwyższy wynik znaleziony w pliku
+
+**Cel:** sprawdzić, czy liczba w dzienniczku rzeczywiście reprezentuje sesję, do której ją przypisano. W sposobie zapisu GINA [1, tab. 1, przyp. c] z danej sesji zapisuje się najwyższy z trzech odczytów. To nie jest średnia trzech, ostatni wpis ani największa liczba z całego dnia. Poranną i wieczorną wartość wybiera się osobno; dopiero potem tworzy się parę z §2. Kursant opracowuje istniejące fikcyjne zapisy, nie prowadzi samodzielnych pomiarów ani nie interpretuje ich klinicznie.
+
+| Wiersz | Fikcyjna dokumentacja z jednego miernika | Wniosek |
+| --- | --- | --- |
+| WS1 | Rano 390, 400, 385; wieczorem 410, 405, 420 l/min. Wpisano 400 i 420. | Zapis odpowiada najwyższym wynikom obu sesji. Para daje w ćwiczeniu 20 ÷ 410, czyli około 4,88%. |
+| WS2 | Rano 400, 410, 390; wpisano 390. Wieczorem 400, 405, 420; wpisano 420. Datę, sesje i przypisanie raportu potwierdzono. | Poranny wpis odpowiada ostatniej próbie, nie maksimum. W ćwiczeniu udokumentuj zmianę 390 na 410 i zachowaj pierwotny zapis; po korekcie 10 ÷ 415 to około 2,41%. |
+| WS3 | W eksporcie jest sześć liczb, ale bez dat i etykiet sesji. | Nie grupuj według pozycji w pliku i nie twórz pary z dwóch największych liczb. Przynależność do sesji jest nieustalona. |
+| WS4 | Rano widoczne są dwa odczyty, trzeci wpis nieczytelny. Nie ma podsumowania sesji. Wieczorna sesja udokumentowana oddzielnie. | Najwyższa z dwóch widocznych liczb nie potwierdza wartości z trzech. Nie obliczaj dobowej zmienności z tej pary w ćwiczeniu; zanotuj powód braku. |
+
+**Ćwiczenie:** [karta wyboru wartości sesyjnej PEF (CSV)](materialy/4_4_karta_wartosci_sesyjnej_pef.csv). Najpierw zatrzymaj się na kolumnach z dokumentacją: zaznacz, gdzie wolno odtworzyć wynik, a gdzie brakuje informacji. W WS2 podaj w notatce osobno wartość pierwotną, poprawioną i podstawę korekty. W WS3 odróżnij sześć dostępnych liczb od dwóch dostępnych wyników sesyjnych, których w tym zapisie nie da się ustalić. W WS4 nie zastępuj nieczytelnej informacji zerem ani nie opisuj jej jako „nie wykonano”: plik nie odpowiada na pytanie, czy próba się odbyła. Dane i obliczenia są wyłącznie dydaktyczne. [GINA, tab. 1, przyp. c](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8), odczyt 7 XII 2026.
+
 ## 4. Źródła i wariant tekstowy
 
 1. Global Initiative for Asthma. Summary Guide for Asthma Management and Prevention. 2026. [Tab. 1, przypisy b–c, s. 8](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8). Wydawca: GINA, wersja EN; odczyt 6 XII 2026. Wariant PL: obliczenia i ich ograniczenia w §§2–3.
