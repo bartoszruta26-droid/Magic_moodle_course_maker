@@ -108,6 +108,19 @@ Przykłady są fikcyjne. Nie wskazują rozpoznania ani nie rozstrzygają, czy da
 
 W [karcie do ćwiczenia (CSV)](materialy/4_6_karta_czasu_wstrzymania_dlco.csv) zapisz odczyt i brakujące dane. Porównaj CZ2 z CZ3: mniejsza odległość od 10 s nie świadczy automatycznie o lepszej jakości. To fikcyjna analiza dokumentacji, nie instrukcja wykonywania testu ani samodzielna klasyfikacja kliniczna.
 
+### 4.6.2.7. Okno pobrania próbki liczy się od początku wydechu
+
+**Cel:** odróżnić czas trwania pobierania od czasu między początkiem wydechu a zakończeniem pobierania. W [tabeli 3 standardu ERS/ATS z 2017 r.](https://publications.ersnet.org/highwire/markup/item_fulltext/536923) jednym z kryteriów pełnej akceptowalności manewru DLCO jest zakończenie pobierania próbki w ciągu 4 sekund od rozpoczęcia wydechu. Nie jest to czas wstrzymania oddechu (§ 4.6.2.6), czas całego wydechu ani dowód powtarzalności między manewrami.
+
+| Karta | Fikcyjny zapis aparatu | Wniosek dotyczący jednego kryterium |
+| --- | --- | --- |
+| OP1 | Początek wydechu 0,0 s; zakończenie pobierania 4,0 s. | Zapis mieści się na granicy tego kryterium; nie określa samodzielnie klasy manewru. |
+| OP2 | Początek wydechu 0,0 s; zakończenie pobierania 4,2 s. | Zapis przekracza granicę pełnej akceptowalności dla tego kryterium. Nie przypisuj na tej podstawie całej klasy. |
+| OP3 | Początek wydechu 0,0 s; pobieranie od 3,1 do 4,1 s. | Samo pobieranie trwa 1,0 s, ale kończy się 4,1 s po starcie wydechu. To drugi z tych czasów odpowiada kryterium. |
+| OP4 | Pobranie opisano jako trwające 2,0 s; brak czasu początku wydechu względem zakończenia pobrania. | Nie można potwierdzić kryterium. Zapisz brak punktu odniesienia zamiast utożsamiać oba czasy. |
+
+**Debriefing:** porównaj OP1 i OP3. Gdy raport podaje dwa znaczniki czasu, najpierw ustal, który oznacza początek wydechu. Gdy go brak, pozostaw ocenę niepotwierdzoną. [Karta okna pobrania próbki (CSV)](materialy/4_6_karta_okna_pobrania_probki_dlco.csv) uczy odczytu dokumentacji; nie zastępuje instrukcji urządzenia, oceny pracowni ani interpretacji wyniku konkretnej osoby.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.

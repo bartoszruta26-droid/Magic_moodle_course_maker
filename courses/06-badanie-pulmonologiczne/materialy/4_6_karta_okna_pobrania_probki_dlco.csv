@@ -1,0 +1,5 @@
+"karta","zapis","odczyt"
+"OP1","Początek wydechu 0,0 s; zakończenie pobierania 4,0 s.","Zapis mieści się na granicy tego kryterium; nie określa samodzielnie klasy manewru."
+"OP2","Początek wydechu 0,0 s; zakończenie pobierania 4,2 s.","Zapis przekracza granicę pełnej akceptowalności dla tego kryterium. Nie przypisuj na tej podstawie całej klasy."
+"OP3","Początek wydechu 0,0 s; pobieranie od 3,1 do 4,1 s.","Samo pobieranie trwa 1,0 s, ale kończy się 4,1 s po starcie wydechu. To drugi z tych czasów odpowiada kryterium."
+"OP4","Pobranie opisano jako trwające 2,0 s; brak czasu początku wydechu względem zakończenia pobrania.","Nie można potwierdzić kryterium. Zapisz brak punktu odniesienia zamiast utożsamiać oba czasy."
