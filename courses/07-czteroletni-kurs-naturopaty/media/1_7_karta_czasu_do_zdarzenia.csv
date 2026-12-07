@@ -1,0 +1,5 @@
+id,material,dzien,typ,granica_wniosku
+CZ1,fikcyjny,14,Potwierdzone zdarzenie,Czas pierwszego zdarzenia
+CZ2,fikcyjny,14,Ostatnia obserwacja bez zdarzenia,Brak danych o późniejszym wyniku
+CZ3,fikcyjny,30,Dwie osoby nadal w obserwacji,Sprawdź liczebność i niepewność końcówki krzywej
+CZ4,fikcyjny,Nie dotyczy,Krzywa nie osiągnęła 50%,Nie zastępuj nieosiągniętej mediany ostatnim dniem

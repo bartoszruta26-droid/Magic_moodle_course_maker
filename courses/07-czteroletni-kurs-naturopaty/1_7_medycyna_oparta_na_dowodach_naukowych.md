@@ -353,6 +353,21 @@ W [karcie średniej i odpowiedzi (CSV)](media/1_7_karta_sredniej_i_odpowiedzi.cs
 
 Krzywe Kaplana–Meiera szacują prawdopodobieństwo pozostawania bez zdarzenia przy uwzględnieniu obserwacji cenzorowanych. Iloraz hazardów nie jest bezpośrednio ilorazem ryzyka w określonym terminie. Interpretacja modelu proporcjonalnych hazardów wymaga oceny jego założeń. W komunikacji z pacjentem warto podawać również ryzyko bezwzględne w określonym czasie.
 
+### 1.7.34.1. Koniec obserwacji nie jest zdarzeniem
+
+**Cel:** w odczycie krzywej czasu do pierwszego zdarzenia oddzielić to, co zdarzyło się uczestnikowi, od momentu, w którym przestano mieć potwierdzone dane. Przy cenzorowaniu prawostronnym wiadomo, że do czasu ostatniej wiarygodnej obserwacji zdarzenia nie stwierdzono; nie wiadomo na tej podstawie, czy i kiedy wystąpiło później. Oznaczenie cenzorowania na krzywej pomaga czytać jej zakres. Nie powoduje samo spadku oszacowania w tym punkcie, ale wpływa na liczebność pozostającą do oceny przy późniejszych zdarzeniach.
+
+| Karta | Fikcyjna informacja | Wniosek do zapisania |
+| --- | --- | --- |
+| CZ1 | W dniu 14 potwierdzono pierwsze wystąpienie zdefiniowanego zdarzenia. | To zdarzenie z określonym czasem, nie cenzorowanie. |
+| CZ2 | W dniu 14 ostatni kontakt potwierdził brak zdarzenia. Później nie było wiarygodnych danych. | To ostatni potwierdzony czas bez zdarzenia. Nie zamieniaj go na zdarzenie w dniu 14 ani na brak zdarzenia do końca całego badania. |
+| CZ3 | Po 30. dniu w tabeli „w obserwacji i bez zdarzenia” pozostały dwie osoby. | Przy odczycie końcówki krzywej podaj liczebność i dostępny przedział ufności. Nie traktuj płaskiej końcówki jako silnego dowodu braku różnicy lub trwałej ochrony. |
+| CZ4 | Podana krzywa pozostawania bez zdarzenia nie osiągnęła 50% w obserwowanym okresie. | Mediany nie osiągnięto w tym okresie. Nie zastępuj jej ostatnim dniem obserwacji ani nieskończonością. |
+
+**Ćwiczenie:** [karta czasu do pierwszego zdarzenia (CSV)](media/1_7_karta_czasu_do_zdarzenia.csv). W CZ1 i CZ2 zapisz ten sam dzień oraz odmienny typ informacji. W CZ3 wyjaśnij, jakie znaczenie ma utrata kontaktu, jeżeli może się wiązać z prawdopodobieństwem zdarzenia. W takiej sytuacji założenie o cenzorowaniu potrzebne do prostej interpretacji krzywej może być nieuzasadnione. Czasy są fikcyjne i nie są zaleceniami klinicznymi.
+
+**Źródło metodyczne:** Kaplan EL, Meier P. Nonparametric estimation from incomplete observations. J Am Stat Assoc. 1958;53(282):457–81. [doi:10.1080/01621459.1958.10501452](https://doi.org/10.1080/01621459.1958.10501452). Definicja danych cenzorowanych i konstrukcja estymatora; współczesny kontekst syntetyzowania takich danych: [Cochrane Handbook, rozdz. 6, dane typu czas do zdarzenia](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 7 XII 2026.
+
 ## 1.7.35. Brakujące dane
 
 Brak wyniku może zależeć od działań niepożądanych, pogorszenia stanu lub barier organizacyjnych. Analiza wyłącznie kompletnych przypadków może prowadzić do błędu. Wielokrotna imputacja wymaga odpowiednich założeń; nie odtwarza z pewnością rzeczywistych wartości. Analizy wrażliwości pozwalają ocenić wpływ alternatywnych założeń.
