@@ -721,6 +721,19 @@ FRAX nie został zaprojektowany do seryjnego śledzenia odpowiedzi na terapię. 
 | Implanty i metal | Silny artefakt, brak wiarygodnego pomiaru w zajętym obszarze |
 | Zmiany ogniskowe | Wynik może nie odzwierciedlać uogólnionej masy kostnej |
 
+### 13.1.1. Ograniczenie lokalne a nieocenialna lokalizacja
+
+**Cel:** nie przepisywać wartości z technicznie niewiarygodnego obszaru jako wyniku, ale też nie unieważniać przez to innego, ocenialnego obszaru. [Stanowiska ISCD dla dorosłych, 2023](https://iscd.org/official-positions-2023/) odróżniają obszar analizy kręgosłupa od innych ważnych lokalizacji i zalecają uwzględnianie ocenialnych kręgów. Przy wyłączeniu pojedynczego kręgu przez pracownię zachowaj powód i listę kręgów użytych do wyniku. Nie wykluczaj kręgu samodzielnie ani nie przeliczaj wskaźnika z wydruku. Raport nie powinien przedstawiać pomiaru technicznie nieważnego jako wiarygodnego wyniku.
+
+| Karta | Fikcyjna informacja źródłowa | Co zachować w przekazaniu |
+| --- | --- | --- |
+| OA1 | W opisie wyłączono L4 z powodu artefaktu metalu. Pracownia zatwierdziła pomiar L1–L3. | Zanotuj wyłączenie L4 i ważny wynik L1–L3. Nie podpisuj tego wyniku jako L1–L4 ani nie uznawaj całego kręgosłupa za nieocenialny. |
+| OA2 | Materiał metalowy zasłania większość odcinka lędźwiowego i pozostał tylko jeden ocenialny kręg. Biodro opisano jako technicznie ważne. | Nie przedstawiaj jednego kręgu jako podstawy klasyfikacji kręgosłupa. Zachowaj osobny ważny pomiar biodra i przekaż ograniczenie do interpretacji zespołu. |
+| OA3 | W tabeli widnieje liczba przy kręgosłupie, ale pracownia w uwagach określa tę lokalizację jako technicznie nieocenialną. | W przekazaniu pierwszeństwo ma ograniczenie źródłowego raportu. Nie przedstawiaj liczby jako rezultatu, na którym można oprzeć wniosek. |
+| OA4 | Skrót nie podaje, którą lokalizację ograniczył ruch. Opisu pracowni nie ma przy zgłoszeniu. | Nie przypisuj ograniczenia wybranej lokalizacji i nie potwierdzaj ważności pozostałych. Oznacz brak doprecyzowania i odszukaj opis. |
+
+**Ćwiczenie:** uzupełnij [kartę zakresu artefaktu (CSV)](materialy/5_8_karta_zakresu_artefaktu_dxa.csv). Zapisz lokalizację, czynnik zakłócający, zakres pozostający do oceny i brakującą informację. W OA1 i OA2 uzasadnij, dlaczego obecność artefaktu nie jest wynikiem pomiaru. Przykłady nie rozstrzygają rozpoznania ani leczenia.
+
 ### 13.2. Artefakty biodra
 
 - nieprawidłowa rotacja kończyny;

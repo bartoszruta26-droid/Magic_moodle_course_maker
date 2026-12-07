@@ -1,0 +1,5 @@
+id,material,lokalizacja_ograniczona,ocenialny_zakres,granica_wniosku
+OA1,fikcyjny,L4 artefakt metalu,L1-L3 według pracowni,Nie podpisywać jako L1-L4
+OA2,fikcyjny,Jeden ocenialny kręg lędźwiowy,Osobny technicznie ważny pomiar biodra,Nie klasyfikować kręgosłupa na podstawie jednego kręgu
+OA3,fikcyjny,Kręgosłup nieocenialny według uwag,Nie potwierdzono dla tej lokalizacji,Nie przekazywać technicznie nieważnej liczby jako wyniku
+OA4,fikcyjny,Lokalizacji nie ustalono,Nie można przypisać,Potrzebny źródłowy opis pracowni
