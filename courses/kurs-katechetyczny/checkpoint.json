@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-07T05:35:23.589Z",
+  "lastUpdatedUtc": "2026-12-07T06:30:19.435Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "b64bac46016ba5d78d364d38f498394899187dca",
+  "verifiedContentHead": "3236fc4531bc18d77b33777f830a74c69c1e4784",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6.11",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "fa31844f0332d50957eec4132cf4c54c434cb000",
+    "baseline": "87277c107302e12d825e6ce62275c91b4870a31f",
     "baselineCi": "not rerun",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
@@ -46,15 +46,15 @@
       "PR II/1983/1/072H": "JP2online / Polish Radio, PL MP3 55:14 whole including Angelus; Polish separate text no. 8 and AAS; metadata only, no playback, timing, captions or reuse confirmed."
     },
     "giftValidatedNew": 0,
-    "giftValidatedBankTotal": 20,
+    "giftValidatedBankTotal": 18,
     "htmlValidatedLessons": [
-      "2.2"
+      "2.3"
     ],
     "moodleImport": "not run",
     "quality": {
       "2.3": {
-        "chars": 65785,
-        "tables": 12,
+        "chars": 68630,
+        "tables": 13,
         "mermaid": 3,
         "svg": 2,
         "gift": 18,
@@ -147,11 +147,11 @@
     },
     "contentCi": "not run for this revision",
     "giftValidatedBankScope": "2.9 only; 60 feedback entries checked; GIFT unchanged",
-    "startedAtUtc": "2026-12-07T05:34:06.585Z",
-    "deadlineAtUtc": "2026-12-07T06:09:06.585Z",
+    "startedAtUtc": "2026-12-07T06:28:32.846Z",
+    "deadlineAtUtc": "2026-12-07T07:03:32.846Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1,
-    "lessonLastVerified": "2.2 §19; CSV four; Mermaid structure only; GIFT 20 / 60 answers / 20 with feedback; independent review and Moodle not run"
+    "lessonLastVerified": "2.3 §12.4; 4 CSV; GIFT 18/54/18 with feedback; independent review and Moodle not run"
   },
   "next": [
     {
@@ -237,7 +237,8 @@
     "2579606ca423222c89403544430bdbdd5b93dfb4",
     "b5abc5a73d39849543cd55b740195628869213a9",
     "cdac627ef673e361e5afa821f2cfcc17edb3b72a",
-    "b64bac46016ba5d78d364d38f498394899187dca"
+    "b64bac46016ba5d78d364d38f498394899187dca",
+    "3236fc4531bc18d77b33777f830a74c69c1e4784"
   ],
   "references": [
     "course.md",
@@ -275,8 +276,10 @@
     "courses/kurs-katechetyczny/assets/02_09_karta_niezaleznosci_pomocy.csv": "5d906d3d2267a8b6be42ddb920d312276f9ea898",
     "02_02_tradycja_apostolska_i_historia_jej_przekazywania.md": "c4bf4822d80d0d1616b266f36a1e0a05d801ae9f",
     "assets/02_02_karta_dei_verbum_10.csv": "5d7e326643b36dd54e76e57d7adacdd41c6088cc",
-    "course.md": "3240ed8d1e3cdb5ab3ee19703c47000d2b9efffc"
+    "course.md": "3beda96a1d983c3576190f31b9fb1a1b1b8cdcf9",
+    "02_03_magisterium_kosciola_katolickiego.md": "30b47b535dda589bdaf59f8b21c2ca48829f3a5a",
+    "assets/02_03_karta_przedmiotu_pytania.csv": "dc091e3b419fd929c5f4e48776070f404f16d239"
   },
-  "operationKey": "katecheza:2026-12-07T05:30Z:02.02-DV10",
+  "operationKey": "katecheza:2026-12-07T06:30Z:02.03-DV28-30",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
