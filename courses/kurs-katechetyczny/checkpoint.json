@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-07T04:33:35.465Z",
+  "lastUpdatedUtc": "2026-12-07T05:35:23.589Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "cdac627ef673e361e5afa821f2cfcc17edb3b72a",
+  "verifiedContentHead": "b64bac46016ba5d78d364d38f498394899187dca",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6.11",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "9f16401cac8098716f410aa3e6e9f728b31a44ab",
+    "baseline": "fa31844f0332d50957eec4132cf4c54c434cb000",
     "baselineCi": "not rerun",
-    "mediaMetadataVerifiedNew": 1,
+    "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
       "2.2": 10,
       "2.3": 10,
@@ -48,7 +48,7 @@
     "giftValidatedNew": 0,
     "giftValidatedBankTotal": 20,
     "htmlValidatedLessons": [
-      "2.9"
+      "2.2"
     ],
     "moodleImport": "not run",
     "quality": {
@@ -138,14 +138,20 @@
         "videos": 0,
         "audio": 2,
         "state": "partial; §5.1.1 and second audio (PL text alternative); HTML and GIFT/XML. Independent review, playback, rights and Moodle pending."
+      },
+      "2.2": {
+        "chars": 81576,
+        "tables": 16,
+        "gift": 20
       }
     },
     "contentCi": "not run for this revision",
     "giftValidatedBankScope": "2.9 only; 60 feedback entries checked; GIFT unchanged",
-    "startedAtUtc": "2026-12-07T04:32:26.479Z",
-    "deadlineAtUtc": "2026-12-07T05:07:26.479Z",
+    "startedAtUtc": "2026-12-07T05:34:06.585Z",
+    "deadlineAtUtc": "2026-12-07T06:09:06.585Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
-    "completedWorkItems": 1
+    "completedWorkItems": 1,
+    "lessonLastVerified": "2.2 §19; CSV four; Mermaid structure only; GIFT 20 / 60 answers / 20 with feedback; independent review and Moodle not run"
   },
   "next": [
     {
@@ -230,7 +236,8 @@
     "998b2b74248c269f6b2a2802ea11cc2cff25767e",
     "2579606ca423222c89403544430bdbdd5b93dfb4",
     "b5abc5a73d39849543cd55b740195628869213a9",
-    "cdac627ef673e361e5afa821f2cfcc17edb3b72a"
+    "cdac627ef673e361e5afa821f2cfcc17edb3b72a",
+    "b64bac46016ba5d78d364d38f498394899187dca"
   ],
   "references": [
     "course.md",
@@ -265,8 +272,11 @@
     "courses/kurs-katechetyczny/assets/02_09_karta_udzialu_w_pracy.csv": "0fb31b67b43a433cf717835f0360233c92756045",
     "courses/kurs-katechetyczny/assets/02_09_karta_reprezentacji_pracownikow.csv": "a874d6ce14b5bb927f4b9483702d7d69c13cf2bb",
     "courses/kurs-katechetyczny/assets/02_09_karta_rzeczywistego_odpoczynku.csv": "316d27b86a0e675fdad5da3527dc279821c972f0",
-    "courses/kurs-katechetyczny/assets/02_09_karta_niezaleznosci_pomocy.csv": "5d906d3d2267a8b6be42ddb920d312276f9ea898"
+    "courses/kurs-katechetyczny/assets/02_09_karta_niezaleznosci_pomocy.csv": "5d906d3d2267a8b6be42ddb920d312276f9ea898",
+    "02_02_tradycja_apostolska_i_historia_jej_przekazywania.md": "c4bf4822d80d0d1616b266f36a1e0a05d801ae9f",
+    "assets/02_02_karta_dei_verbum_10.csv": "5d7e326643b36dd54e76e57d7adacdd41c6088cc",
+    "course.md": "3240ed8d1e3cdb5ab3ee19703c47000d2b9efffc"
   },
-  "operationKey": "KATE-20261207T0430Z-2.9-5.1.1",
+  "operationKey": "katecheza:2026-12-07T05:30Z:02.02-DV10",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
