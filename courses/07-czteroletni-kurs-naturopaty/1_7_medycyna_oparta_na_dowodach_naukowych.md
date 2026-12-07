@@ -185,6 +185,21 @@ Przy 20 niezależnych testach prawdziwych hipotez zerowych na poziomie 0,05 praw
 
 Moc statystyczna oznacza prawdopodobieństwo odrzucenia hipotezy zerowej przy określonej alternatywie. Zależy od wielkości efektu, zmienności, liczebności i poziomu istotności. Małe badanie może nie wykryć ważnej różnicy. Brak istotności statystycznej nie jest dowodem równoważności. Badania równoważności i nie mniejszej skuteczności wymagają uprzednio uzasadnionych marginesów i odpowiedniego projektu.
 
+### 1.7.21.1. Margines niegorszości a brak istotnej różnicy
+
+**Cel:** odróżnić przedział względem **zera** od przedziału względem **zaplanowanego marginesu niegorszości**. W fikcyjnym badaniu wyższa liczba punktów oznacza lepszy wynik. Definiujemy różnicę jako „nowy program minus porównanie”; ustalony wcześniej margines wynosi **−5 punktów**. Przyjmujemy, że dolna granica właściwego przedziału musi leżeć **powyżej** −5, by spełnić warunek niegorszości. Gdy raport stosuje inną miarę, kierunek efektu lub regułę graniczną, odczytaj jego protokół. Margines z ćwiczenia nie jest progiem klinicznym dla rzeczywistej interwencji.
+
+W [rozszerzeniu CONSORT dla badań niegorszości i równoważności](https://jamanetwork.com/journals/jama/fullarticle/1487502) autorzy zalecają przedstawić oszacowanie efektu wraz z jego precyzją względem wybranego marginesu. Brak różnicy według klasycznego testu wyższości nie wystarcza do wykazania niegorszości. Nie dobieraj marginesu po odczytaniu wyników.
+
+| Karta | Dolna granica PU | Górna granica PU | Odczyt w ćwiczeniu |
+| --- | --- | --- | --- |
+| MN1 | −3 | 1 | Granica −5 wykluczona, zero zawarte. Przy tych założeniach wynik wspiera niegorszość, nie przewagę. |
+| MN2 | −7 | 1 | Zakres obejmuje zero i wartości gorsze od marginesu. Brak wykazanej różnicy nie rozstrzyga niegorszości. |
+| MN3 | −8 | −6 | W tym przykładzie cały zakres wskazuje na wynik gorszy nawet od uzgodnionego marginesu. |
+| MN4 | −4 | −1 | Zakres nie obejmuje zera i wskazuje niższy wynik, ale pozostaje powyżej marginesu. Niegorszość nie znaczy identyczny wynik. |
+
+**Ćwiczenie:** [Karta marginesu niegorszości](media/1_7_karta_marginesu_niegorszosci.csv). Porównaj MN1 z MN2. Oba przedziały obejmują zero, ale tylko pierwszy wyklucza stratę do umownego marginesu. W MN4 zapisz osobno kierunek wyniku i spełnienie warunku marginesu. Nie przedstawiaj tych czterech uproszczonych przypadków jako oceny całego badania: potrzebne byłyby również uzasadnienie marginesu, dobór komparatora, wiarygodność pomiaru i ocena ryzyka błędu. Piaggio G i wsp. JAMA. 2012;308(24):2594–2604. doi:10.1001/jama.2012.87802; odczyt 7 XII 2026.
+
 ## 1.7.22. Heterogeniczność metaanalizy
 
 Różnice między badaniami mogą dotyczyć populacji, dawki, wykonawcy, czasu obserwacji i sposobu pomiaru. I² opisuje względny udział heterogeniczności w obserwowanej zmienności oszacowań, lecz nie mierzy bezpośrednio klinicznej wielkości różnic. Model efektów losowych nie usuwa problemu nieporównywalnych badań. Przedział predykcji, jeśli jego obliczenie jest uzasadnione, może pomóc zrozumieć rozrzut efektów w przyszłych podobnych badaniach.

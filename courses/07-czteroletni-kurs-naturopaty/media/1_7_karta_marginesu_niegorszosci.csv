@@ -1,0 +1,5 @@
+"Karta","Dolna granica PU","Górna granica PU","Odczyt w ćwiczeniu"
+"MN1","−3","1","Granica −5 wykluczona, zero zawarte. Przy tych założeniach wynik wspiera niegorszość, nie przewagę."
+"MN2","−7","1","Zakres obejmuje zero i wartości gorsze od marginesu. Brak wykazanej różnicy nie rozstrzyga niegorszości."
+"MN3","−8","−6","W tym przykładzie cały zakres wskazuje na wynik gorszy nawet od uzgodnionego marginesu."
+"MN4","−4","−1","Zakres nie obejmuje zera i wskazuje niższy wynik, ale pozostaje powyżej marginesu. Niegorszość nie znaczy identyczny wynik."
