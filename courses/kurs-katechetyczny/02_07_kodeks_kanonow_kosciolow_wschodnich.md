@@ -404,6 +404,30 @@ Na zakończenie przeczytaj kan. 618 i 619 w tej kolejności. Zaproponuj jeden pr
 
 **Ćwiczenie:** uzupełnij [kartę wychowania i wsparcia (CSV)](assets/02_07_karta_wychowania_i_wsparcia.csv). W ostatniej kolumnie wpisz, co odczytałeś z tekstu, a co jest autorskim przykładem. Bez danych rodzin i bez rozstrzygania indywidualnych obowiązków.
 
+### 5.18. Szkoła katolicka: status w prawie i praktyka wychowawcza
+
+Po rozróżnieniu pierwszej odpowiedzialności rodziców i pomocy Kościoła postaw dwa osobne pytania: **skąd wiadomo, że szkoła jest katolicka w rozumieniu kodeksu?** oraz **czy jej codzienna praktyka odpowiada temu charakterowi?** Odpowiedź na jedno nie zastępuje odpowiedzi na drugie.
+
+| Pytanie | Podstawa w CCEO | Co to znaczy dla katechety |
+| --- | --- | --- |
+| Kto współtworzy środowisko wychowania? | Kan. 631 §1 wskazuje rodziców, nauczycieli i wspólnotę kościelną. | W projekcie wychowawczym opisz zadanie każdej strony, zamiast oczekiwać, że sama umowa ze szkołą zastąpi współpracę. |
+| Co pozwala nazwać szkołę katolicką w prawie? | Kan. 632 wskazuje erygowanie albo uznanie jej za taką przez biskupa eparchialnego lub wyższą władzę kościelną. | Nazwa, profil, modlitwa czy obecność kapelana nie dowodzą same przez się statusu. Oddziel brak dostępu do dokumentu od potwierdzonego braku uznania. |
+| Czy przewaga uczniów niekatolickich przesądza o statusie? | Kan. 634 §2 mówi o dostosowaniu zadań do okoliczności pod kierunkiem kompetentnej władzy kościelnej. | Nie zastępuj sprawdzenia według kan. 632 liczeniem uczniów. Dostosowanie formy pracy nie jest samodzielnym orzeczeniem o statusie. |
+| Czy wymagania wychowawcze mogą zastąpić program nauki? | Kan. 634 §§1 i 3 łączy środowisko wolności i miłości z celami kulturowymi oraz formacją ludzką i społeczną. | Oceń osobno jakość nauki, szacunek dla uczniów i sposób, w jaki wspólnota przekłada deklarowane wartości na praktykę. |
+
+**Warsztat: oddziel dowód statusu od oceny działania.** Najpierw zapisz jedno sprawdzalne zdanie, potem jedno pytanie otwarte. Wszystkie przypadki są fikcyjne.
+
+| Karta | Opis | Wzorcowy zapis |
+| --- | --- | --- |
+| SK1 | Folder promocyjny i praktyka modlitwy, brak zweryfikowanej informacji o uznaniu. | „Szkoła przedstawia profil katolicki. Nie ustaliliśmy jeszcze statusu według kan. 632”. |
+| SK2 | Udokumentowane uznanie przez biskupa eparchialnego. Grupa nie zbadała codziennej praktyki. | „Status w przykładzie potwierdzono; nie oceniono jeszcze realizacji zadań z kan. 634”. |
+| SK3 | W uznanej szkole większość uczniów to niekatolicy. Zespół chce wprowadzić zmiany w zajęciach. | „Skład uczniów nie przesądza sam o statusie. Ustal kierunek dostosowania z kompetentną władzą, zgodnie z kan. 634 §2”. |
+| SK4 | Grupa chce zastąpić ocenę jakości nauki oceną udziału w wydarzeniach religijnych. | „Kan. 634 §3 nie usuwa celów kulturowych, ludzkich i społecznych. Oceniaj je odrębnie”. |
+
+[Karta warsztatowa do pobrania (CSV)](assets/02_07_karta_statusu_szkoly.csv). W pracy w parach jedna osoba wskazuje podstawę w kanonie, druga skreśla z odpowiedzi wszystko, czego źródło nie rozstrzyga. W rzeczywistej sprawie zasięgnij informacji we właściwej instytucji; ta karta nie ocenia statusu konkretnej szkoły ani nie zastępuje wymogów prawa państwowego.
+
+**Źródło:** Jan Paweł II, [CCEO, kan. 631–634](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html), oficjalny tekst łaciński, odczyt 7 XII 2026. Powyżej podano opracowanie dydaktyczne, nie przekład urzędowy.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.

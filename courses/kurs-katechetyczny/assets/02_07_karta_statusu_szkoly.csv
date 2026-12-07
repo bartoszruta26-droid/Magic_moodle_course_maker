@@ -1,0 +1,5 @@
+id,sytuacja,podstawa,co_wiadomo,nastepny_krok
+SK1,Profil w folderze,632,Niepotwierdzony status,Sprawdź podstawę erygowania lub uznania
+SK2,Zweryfikowane uznanie,632 i 634,Status oddzielny od praktyki,Zbadaj realizację zadań
+SK3,Większość uczniów niekatolicka,634 §2,Skład nie rozstrzyga statusu,Ustal zasady dostosowania
+SK4,Ocena oparta wyłącznie na wydarzeniach religijnych,634 §3,Cele nauki i formacji pozostają,Oceń je osobno
