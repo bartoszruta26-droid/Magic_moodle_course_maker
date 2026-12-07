@@ -1,0 +1,5 @@
+id,srednica_cm,jednorodna,hu,faza,kategoria,wniosek
+"IN1","4.5","tak","15","TK bez kontrastu","R.2.6","Sam rozmiar nie wystarcza do przypisania kategorii R.2.5."
+"IN2","3.0","tak","24","TK bez kontrastu","R.2.6","Samo >20 HU przy udokumentowanym rozmiarze poniżej 4 cm nie należy do tej samej kategorii co IN3."
+"IN3","4.5","tak","24","TK bez kontrastu","R.2.5","Wymiary i natywne HU łącznie odpowiadają grupie o większym ryzyku; nie jest to rozpoznanie złośliwości."
+"IN4","4.5","tak","24","wyłącznie po kontraście","nieustalone","Brakuje wartości bez kontrastu. Nie przypisuj kategorii na podstawie HU z innej fazy."

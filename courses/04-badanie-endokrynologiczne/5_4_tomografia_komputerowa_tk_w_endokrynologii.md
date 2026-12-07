@@ -218,7 +218,7 @@ Rozmiar pozostaje ważnym elementem oceny, ale nie jest samodzielnym kryterium r
 - ewentualne naciekanie lub zakrzep nowotworowy;
 - obecność zmian w drugim nadnerczu i poza nadnerczami.
 
-Zmiany o średnicy ≥4 cm, niejednorodne lub o gęstości >20 HU wymagają szczególnej uwagi. W wytycznych ESE/ENSAT zmiana ≥4 cm, niejednorodna lub o HU >20 jest kategorią, w której ryzyko złośliwości jest istotniejsze i zwykle należy rozważyć postępowanie operacyjne po omówieniu w zespole wielodyscyplinarnym. Nie oznacza to, że każda taka zmiana jest rakiem; decyzja zależy od wieku, stanu pacjenta, czynności hormonalnej, obrazu, dynamiki i możliwości leczenia.
+Według [ESE/ENSAT 2023, R.2.5–R.2.6 i ryc. 5](https://academic.oup.com/ejendo/article/189/1/G1/7198474) grupa o większym ryzyku obejmuje przypadkowo wykrytą zmianę nadnercza o średnicy **co najmniej 4 cm**, która jest **niejednorodna lub ma >20 HU w TK bez kontrastu**. Sam rozmiar ≥4 cm nie wystarcza do zakwalifikowania zmiany do tej grupy; opis obrazowy nie określa też czynności hormonalnej. Przykładowo jednorodna zmiana ≥4 cm z 11–20 HU oraz zmiana <4 cm z >20 HU należą w zaleceniach do osobno ocenianych sytuacji niejednoznacznych. To kategorie obrazowe wymagające kontekstu klinicznego, nie indywidualna decyzja o leczeniu.
 
 ### 5.5. Przykładowa klasyfikacja obrazu według ESE/ENSAT 2023
 
@@ -228,9 +228,22 @@ Zmiany o średnicy ≥4 cm, niejednorodne lub o gęstości >20 HU wymagają szcz
 | Jednorodna zmiana, HU 11–20, <4 cm | zmiana niejednoznaczna, ale często łagodna | dodatkowe obrazowanie od razu lub kontrola w określonym odstępie, zależnie od kontekstu |
 | Jednorodna zmiana, HU >20, <4 cm | niejednoznaczna; wymaga indywidualizacji | omówienie wielodyscyplinarne i dodatkowa charakterystyka |
 | Zmiana niejednorodna, <4 cm | niejednoznaczna | ocena ekspercka; nie stosować automatycznie washout do heterogennej masy |
-| Zmiana ≥4 cm i niejednorodna lub HU >20 | większe ryzyko złośliwości | pilna ocena wielodyscyplinarna, zwykle rozważenie leczenia operacyjnego |
+| Zmiana ≥4 cm oraz co najmniej jedna dodatkowa cecha: niejednorodność lub >20 HU bez kontrastu | obrazowa grupa większego ryzyka (R.2.5) | ocena w zespole wielodyscyplinarnym; sam opis nie rozstrzyga o rozpoznaniu i leczeniu |
 
 Tabela przedstawia uproszczony schemat edukacyjny, a nie algorytm zastępujący pełne wytyczne. Wymiary, jednorodność, HU i kontekst kliniczny należy oceniać łącznie.
+
+#### 5.5.1. Dwie przesłanki trzeba odczytać łącznie
+
+W ćwiczeniu sprawdź wymiar, jednorodność i fazę pomiaru osobno. Następnie uzasadnij, dlaczego 4,5 cm w IN1 i 24 HU w IN2 nie działają jako dwa samodzielne skróty do R.2.5. Ćwiczenie odtwarza sposób odczytu [R.2.5–R.2.6 i ryc. 5 ESE/ENSAT](https://academic.oup.com/ejendo/article/189/1/G1/7198474), a nie kolejne kroki diagnostyki lub terapii.
+
+| Karta | Średnica (cm) | Jednorodna | Gęstość i faza | Odczyt edukacyjny |
+| --- | ---: | --- | --- | --- |
+| IN1 | 4,5 | tak | 15 HU, TK bez kontrastu | R.2.6. Sam rozmiar nie wystarcza do przypisania kategorii R.2.5. |
+| IN2 | 3,0 | tak | 24 HU, TK bez kontrastu | R.2.6. Samo >20 HU przy udokumentowanym rozmiarze poniżej 4 cm nie należy do tej samej kategorii co IN3. |
+| IN3 | 4,5 | tak | 24 HU, TK bez kontrastu | R.2.5. Wymiary i natywne HU łącznie odpowiadają grupie o większym ryzyku; nie jest to rozpoznanie złośliwości. |
+| IN4 | 4,5 | tak | 24 HU, wyłącznie po kontraście | nieustalone. Brakuje wartości bez kontrastu. Nie przypisuj kategorii na podstawie HU z innej fazy. |
+
+**Ćwiczenie:** [karta przyporządkowania wyników (CSV)](assets/5_4_karta_kategorii_incydentaloma_tk.csv). W IN4 zapisz, której informacji brakuje, zamiast uznawać zmierzoną liczbę za wynik bez kontrastu. Cztery przypadki są fikcyjne. Dobór obrazowania i postępowanie należą do uprawnionego zespołu.
 
 ### 5.6. Różnicowanie wybranych zmian nadnerczy
 
