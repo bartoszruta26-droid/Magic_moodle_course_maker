@@ -79,7 +79,10 @@ def _mixed_outline_title(
     """Recover a formatted number only when it precedes link, code or image markup."""
     # An explicitly numbered module or topic at the wrong level is recognized so the
     # outline validator can report the wrong heading level.
-    patterns = (MODULE_RE, TOPIC_RE) if tag in TOPIC_HEADING_TAGS else ()
+    if tag == "h1":
+        patterns = (TOPIC_RE,)
+    else:
+        patterns = (MODULE_RE, TOPIC_RE) if tag in TOPIC_HEADING_TAGS else ()
     if not patterns:
         return None
     plain: list[str] = []
@@ -191,7 +194,9 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
             inside_topic = False
             continue
 
-        topic_match = TOPIC_RE.match(title) if tag in TOPIC_HEADING_TAGS else None
+        # Outside any module a numbered H1 can be the document title.
+        topic_heading = tag in TOPIC_HEADING_TAGS or (tag == "h1" and current_module is not None)
+        topic_match = TOPIC_RE.match(title) if topic_heading else None
         if topic_match:
             # Lower headings are valid prose within an existing H3 lesson.
             if tag in {"h4", "h5", "h6"} and inside_topic:

@@ -990,3 +990,18 @@ def test_outline_does_not_read_dotted_module_number_as_integer_with_title(tmp_pa
         "module": 1, "title": "2026 w praktyce", "topics_in_outline": 1, "activities_created": 1
     }]
     assert report["activities"][0]["activity_ref"] == "book-1-1-anatomia"
+
+@pytest.mark.parametrize("heading", ["# 1.2. Druga lekcja", "# **1.2.** [Druga lekcja](https://example.org/)"])
+def test_numbered_h1_inside_module_is_reported_instead_of_skipped(tmp_path, heading):
+    outline = tmp_path / "course.md"
+    outline.write_text("# Kurs próbny\n\n## Moduł 1. Pierwszy\n\n### 1.1. Pierwsza lekcja\n\n" + heading + "\n", encoding="utf-8")
+    (tmp_path / "1_1_first.md").write_text("Pierwsza treść.", encoding="utf-8")
+    (tmp_path / "1_2_second.md").write_text("Druga treść.", encoding="utf-8")
+    with pytest.raises(MarkdownImportError, match=r"temat 1\.2 wymaga nagłówka H3"):
+        parse_outline(outline)
+
+
+def test_numeric_document_title_before_modules_is_not_a_lesson(tmp_path):
+    outline = tmp_path / "course.md"
+    outline.write_text("# 1.2. Numer w tytule kursu\n\n## Moduł 1. Pierwszy\n\n### 1.1. Lekcja\n", encoding="utf-8")
+    assert [topic.number for module in parse_outline(outline) for topic in module.topics] == ["1.1"]
