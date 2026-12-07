@@ -1,0 +1,5 @@
+id,proba_rozpoczeta,poprawne_miesiace,podpowiedz,punkty_elementu_3,odczyt
+UW1,tak,6,brak,1,próba rozpoczęta poniżej progu
+UW2,tak,7,brak,0,próg elementu 3 spełniony
+UW3,tak,7,jedna standardowa na początku,0,zachowaj informację o podpowiedzi
+UW4,tak,,kilkakrotne podawanie odpowiedzi,,nie odtwarzać standardowej punktacji

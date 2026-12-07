@@ -394,6 +394,19 @@ W [przewodniku autorów 4AT](https://www.the4at.com/userguide) druga składowa, 
 
 **Ćwiczenie:** [karta zapisu AMT4 (CSV)](materialy/16_3_karta_zapisu_amt4.csv). W AM3 i AM4 wpisz taką samą wartość liczbową i dwie różne linie opisu. W AM4 odnotuj warunki komunikacji (np. dostępność wspólnego języka lub wsparcia słuchu) i nie przypisuj przyczyny trudności bez danych. Osobno zaznacz, że składowa uwagi ma własną instrukcję, zob. § 8.3.1. To zadanie z czytania i przekazania dokumentacji. Nie wyprowadza wyniku całego 4AT lub rozpoznania ani nie zastępuje postępowania w rzeczywistej opiece.
 
+#### 8.3.6. Sześć i siedem poprawnych miesięcy to różne zapisy uwagi
+
+**Cel ćwiczenia:** przeczytać udokumentowany przebieg elementu 3, nie podmieniając wyniku wykonania na domysł. Według [przewodnika autorów 4AT](https://www.the4at.com/userguide) w standardowym zadaniu miesięcy wstecz siedem lub więcej poprawnych miesięcy oznacza 0 punktów w tym elemencie, a rozpoczęcie i wykonanie mniej niż siedmiu oznacza 1 punkt. W tej wersji granicą jest poprawne dojście od grudnia do czerwca. Autorzy dopuszczają jedną podpowiedź pomagającą zrozumieć początek zadania; seria podpowiedzi podających następne miesiące zmienia warunek jego wykonania. Nie odtwarzaj standardowej punktacji, gdy protokół nie został zachowany lub zapis nie pozwala go potwierdzić.
+
+| Karta | Fikcyjna obserwacja | Odczyt elementu 3 |
+|---|---|---|
+| UW1 | Osoba rozpoczęła, wymieniła poprawnie od grudnia do lipca i przerwała. | Sześć miesięcy: 1 punkt. To próba rozpoczęta, a nie nieocenialna. |
+| UW2 | Po instrukcji bez dodatkowych wskazówek wymieniła poprawnie od grudnia do czerwca. | Siedem miesięcy: 0 punktów w tym elemencie. To nie jest wynik całego 4AT. |
+| UW3 | W dokumentacji odnotowano jedną dopuszczoną podpowiedź początkową, po której zapisano poprawne dojście do czerwca bez podawania kolejnych odpowiedzi. | Przy tych warunkach: 0 punktów. W opisie zachowaj informację o podpowiedzi. |
+| UW4 | W wydruku podano „dotarła do czerwca”, ale osoba badająca kilkakrotnie podawała kolejny miesiąc. | Nie można odtworzyć standardowej punktacji z tego zapisu; opisz odstępstwo. Nie nazywaj go odmową ani nieocenialnością wskutek stanu osoby. |
+
+W [karcie granicy próby uwagi (CSV)](materialy/16_3_karta_granicy_uwagi_4at.csv) zapisz: czy próba się rozpoczęła, ile poprawnych miesięcy udokumentowano i jakiej podpowiedzi udzieliła osoba badająca. Dopiero potem wybierz dopuszczalny wniosek. Karta służy analizie fikcyjnego zapisu, nie diagnozie. W praktyce stosuje się właściwą zweryfikowaną wersję językową i lokalną procedurę; tej reguły nie przenosi się automatycznie na zadania zastępcze.
+
 ### 8.4. Od wyniku badania do opisu funkcjonowania (perspektywa ICF)
 
 Krótki wynik przyłóżkowy nie jest opisem życia codziennego. W podejściu ICF WHO odróżnia funkcje i struktury ciała, aktywność oraz uczestnictwo, a także uwzględnia środowisko.¹¹ Na tym warsztacie nie wyznaczamy kwalifikatorów ani nie obliczamy wyniku WHODAS z opisu jednego zdarzenia. Wykorzystujemy ramy ICF do uporządkowania faktów i wskazania, jakiej informacji nadal brakuje.
