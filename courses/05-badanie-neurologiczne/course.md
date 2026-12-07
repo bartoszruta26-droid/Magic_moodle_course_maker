@@ -1243,7 +1243,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.5. Praktyczna ocena funkcji motorycznych
 
-- [Lekcja 16.5: wersja robocza do recenzji klinicznej](16_5_praktyczna_ocena_funkcji_motorycznych.md)
+- [Lekcja 16.5: wersja robocza do recenzji klinicznej](16_5_praktyczna_ocena_funkcji_motorycznych.md) · [Cztery karty faz drżenia (CSV)](materialy/16_05_karta_faz_drzenia.csv)
 
 - Oglądanie i ocena trofiki mięśni
 - Badanie siły według skali Lovetta

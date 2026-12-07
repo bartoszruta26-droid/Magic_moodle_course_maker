@@ -149,6 +149,30 @@ Zacznij od obserwacji kończyny w wygodnym podparciu, potem jeśli jest to bezpi
 
 **Przypadek 6: ruch widoczny przy sięganiu po kubek.** Nagranie dydaktyczne (lub opis aktora, jeśli brak odtwarzacza) pokazuje, że ruch dłoni jest wyraźniejszy w trakcie zadania niż w podparciu. Klucz: podaj warunek, stronę i charakter ruchu; oddziel widoczny ruch od jego przyczyny. Jeśli pojawia się zbliżając do celu, opisz dynamikę, ale nie rozpoznawaj etiologii jedynie na tej podstawie [7]. Dobierz bezpieczny, lekki przedmiot i nie badaj osoby z nowymi alarmowymi objawami „dla potwierdzenia filmem”. Nagrania z prawdziwymi danymi pacjentów nie są dopuszczalne w repozytorium kursu.
 
+### 16.5.9.1. Ruch przed dotarciem do celu czy dopiero po zatrzymaniu?
+
+**Cel:** na podstawie gotowych opisów odtworzyć, w której fazie zaobserwowano rytmiczne oscylacje, bez przypisywania im rozpoznania. Pojęcie „przy celu” jest nieprecyzyjne: może oznaczać ostatni odcinek ruchu albo utrzymywanie ręki po jego zakończeniu. Według klasyfikacji MDS [7], drżenie zamiarowe jest postacią drżenia kinetycznego, którego amplituda rośnie w miarę zbliżania się do celu wzrokowego. Samo wystąpienie oscylacji w pobliżu celu nie dowodzi takiego narastania. Zjawisko rozpoczynające się dopiero po zatrzymaniu przy utrzymywanej pozycji opisz jako obserwację w fazie utrzymywania, a nie w fazie ruchu.
+
+Porównanie należy do **opisu klinicznego (oś 1)**. Rozpoznanie przyczyny (oś 2) wymaga osobnego uzasadnienia; nie wynika z wyboru jednej etykiety. Przy krótkim opisie odnotuj, czy względna amplituda była widoczna na całej analizowanej trajektorii i czy można oddzielić jej zmianę od pojedynczej korekty toru. Informacji z fazy niewidocznej, skróconej lub niewykonanej nie uzupełniaj domysłem.
+
+| Faza w opisie | Przykład poprawnego zapisu | Czego z tego nie wnioskuj |
+|---|---|---|
+| Ruch w kierunku widocznego celu | „Przed dotarciem do celu oscylacje stopniowo większe w ostatniej części ruchu” | Nie ustalaj przyczyny drżenia na podstawie tej cechy. |
+| Ruch, natężenie zbliżone na całej ocenionej trasie | „Rytmiczne oscylacje o podobnej amplitudzie od środkowej części ruchu aż do celu” | Nie nazywaj wzorca zamiarowym tylko dlatego, że zadanie miało cel. |
+| Utrzymywanie pozycji po zakończeniu ruchu | „W obserwowanym ruchu nie widziano oscylacji; pojawiły się podczas utrzymywania ręki bez podparcia” | Nie wnioskuj o narastaniu w ruchu ani o nawrocie wcześniejszego drżenia, jeśli fazy spoczynku nie oceniono. |
+| Przebieg niewidoczny | „Ujęcie pokazuje dopiero końcową pozycję; faza ruchu poza kadrem” | Nie uznawaj braku obrazu za brak zjawiska ani nie przypisuj mu fazy wstecz. |
+
+```mermaid
+flowchart TD
+    A["Ustal, które fazy widać"] --> B["Oddziel ruch do celu od utrzymywania"]
+    B --> C["W każdej ocenionej fazie opisz rytm i zmianę amplitudy"]
+    B --> D["Fazę niewidoczną oznacz jako nieocenioną"]
+    C --> E["Zapisz obserwację bez przypisywania przyczyny"]
+    D --> E
+```
+
+**Ćwiczenie na papierze.** [Cztery fikcyjne opisy faz drżenia (CSV)](materialy/16_05_karta_faz_drzenia.csv). Najpierw zakryj dwie kolumny klucza. Dla każdej karty zapisz jedno zdanie z rozdzieleniem faz i jedno ograniczenie. W DF1 wskaż, w którym odcinku udokumentowano narastanie. Uzasadnij, dlaczego w DF2 widoczny cel nie wystarcza do tego samego wniosku. Zestaw DF3 i DF4: w DF3 w obserwowanym ruchu nie widziano oscylacji; w DF4 ruchu nie pokazano. Jeżeli ktoś powie „przy celu”, poproś o doprecyzowanie: „jeszcze przed dotarciem czy dopiero po zatrzymaniu?”. Są to syntetyczne opisy do pracy z dokumentacją, nie zalecenie odtwarzania prób u pacjenta.
+
 ## 16.5.10. Dokumentacja porównywalna i znaczenie funkcjonalne
 
 Notatka ma odpowiedzieć na pytanie, czy kolejny badający jest w stanie rozpoznać tę samą próbę. Minimum to: ruch, strona, pozycja, dostępny zakres, opór lub odciążenie, wynik z nazwą skali, ból/kompensacje i czas. Jeżeli nie da się wiarygodnie wykonać próby, użyj jawnego zapisu „nie oceniono” i podaj przyczynę. Nie oznaczaj oceny przerwanej jako 0 ani 5. W tekście szkoleniowym zapis „MRC 3/5” oznacza stopień 3 z pięciu skrajnych stopni opisanych skalą 0–5, a nie ułamek siły. Dla uniknięcia niejednoznaczności można zapisać „MRC: 3 (skala 0–5)”.
@@ -289,6 +313,7 @@ Sprawdzenie adresów i metadanych wydawców: 3 grudnia 2026 r. Nagrania linkowan
 | [Motor > Normal](https://neurologicexam.med.utah.edu/adult/html/motor_normal.html), University of Utah i współtwórcy, serwis uczelniany | EN; potwierdzono opisy demonstracji siły, napięcia i prób utrzymywania. W § 16.5.4 nazwij zmianę ułożenia lub stabilizacji, która poprawia porównanie. | Materiał dydaktyczny USA; nie zastępuje instrukcji jednostki ani polskiej procedury alarmowej. [Warunki wykorzystania](https://neurologicexam.med.utah.edu/adult/html/creative-commons-license.html). |
 | [Motor > Abnormal](https://neurologicexam.med.utah.edu/adult/html/motor_abnormal.html), University of Utah i współtwórcy, serwis uczelniany | EN; opisane przykłady odchyleń ruchowych. W § 16.5.3 wybierz opis asymetrii lub ruchu, a potem oddziel to, co obserwowalne, od interpretacji autora. | Przykłady dobrane edukacyjnie; nie służą domowemu rozpoznawaniu. W razie braku odtwarzacza użyj opisu i przypadku 1. |
 | [Udar? Reaguj szybko](https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko), pacjent.gov.pl, serwis publiczny | PL, tekst; w § 16.5.2 wyznacz moment przerwania rutynowego badania innego niż pierwsza pomoc. | Edukacja publiczna, nie pełen protokół diagnostyczny. |
+| [Klasyfikacja drżenia MDS: osie i warunki występowania](https://pmc.ncbi.nlm.nih.gov/articles/PMC6530552/), zespół roboczy MDS, PubMed Central | EN, pełny tekst konsensusu specjalistycznego; zweryfikowano 7 grudnia 2026 r. W § 16.5.9.1 porównaj terminologię aktywacji i zastosuj ją do kart DF1–DF4. | Źródło międzynarodowe, nie polska procedura badania ani samodzielna podstawa rozpoznania. |
 
 ## Bibliografia
 
