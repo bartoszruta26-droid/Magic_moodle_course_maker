@@ -134,6 +134,19 @@ W [karcie do ćwiczenia (CSV)](materialy/4_6_karta_czasu_wstrzymania_dlco.csv) z
 
 **Debriefing:** porównaj OM2 z OM3. Zegar pokazuje w obu, że odstęp był krótszy niż 4 min; tylko w jednym zapisie podano, na czym oparto dodatkową ocenę. Na [karcie odstępu między manewrami (CSV)](materialy/4_6_karta_odstepu_miedzy_manewrami_dlco.csv) zaznacz, które dane są obserwacją, a których nie ma. Ćwiczenie nie instruuje, kiedy wykonywać kolejny manewr, i nie zastępuje instrukcji urządzenia oraz oceny pracowni.
 
+### 4.6.2.9. Czas wdechu i objętość wdechu to różne kryteria
+
+**Cel:** oddzielić tempo wdechu od relacji VI do VC z § 4.6.2.2. [Standard ERS/ATS, tabela 3](https://publications.ersnet.org/content/erj/49/1/1600016.full.pdf#page=22) dla pełnej akceptowalności opisuje osiągnięcie 85% objętości gazu testowego w czasie krótszym niż 4 s. To 85% końcowej objętości wdechu tego manewru, nie 85% pojemności życiowej. Spełnienie warunku czasu nie rozstrzyga o całym manewrze.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| TW1 | VI = 4,0 l, a 3,4 l osiągnięto po 3,6 s. | 3,4 l to 85% VI. Dane wspierają spełnienie warunku czasu; nie rozstrzygają o innych kryteriach. |
+| TW2 | VI = 4,0 l; zapis źródłowy wskazuje osiągnięcie 3,4 l po 4,2 s. | Dane nie spełniają warunku krótszego niż 4 s. Nie zastępuj pomiaru czasu samą objętością. |
+| TW3 | Raport podaje VI/VC = 96%, ale nie zawiera przebiegu ani czasu osiągnięcia 85% VI. | Stosunek VI do VC nie jest dowodem spełnienia kryterium czasu. |
+| TW4 | Pozycja 85% VI ma tylko zaokrąglony czas 4,0 s. | Nie rozstrzygaj granicznej wartości z zaokrąglonego wyniku. Oznacz ograniczenie dokładności i odszukaj dostępny zapis źródłowy. |
+
+**Ćwiczenie:** w [karcie roboczej (CSV)](materialy/4_6_karta_czasu_wdechu_dlco.csv) zapisz udokumentowaną obserwację, ograniczenie i wniosek. Te fikcyjne przypadki służą ocenie dokumentacji, nie uczą samodzielnego badania ani podejmowania decyzji klinicznych.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.

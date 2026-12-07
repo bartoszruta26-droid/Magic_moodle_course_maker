@@ -1,0 +1,5 @@
+"id","dokumentacja","omowienie","obserwacja","ograniczenie","wniosek"
+"TW1","VI = 4,0 l, a 3,4 l osiągnięto po 3,6 s.","3,4 l to 85% VI. Dane wspierają spełnienie warunku czasu; nie rozstrzygają o innych kryteriach.","","",""
+"TW2","VI = 4,0 l; zapis źródłowy wskazuje osiągnięcie 3,4 l po 4,2 s.","Dane nie spełniają warunku krótszego niż 4 s. Nie zastępuj pomiaru czasu samą objętością.","","",""
+"TW3","Raport podaje VI/VC = 96%, ale nie zawiera przebiegu ani czasu osiągnięcia 85% VI.","Stosunek VI do VC nie jest dowodem spełnienia kryterium czasu.","","",""
+"TW4","Pozycja 85% VI ma tylko zaokrąglony czas 4,0 s.","Nie rozstrzygaj granicznej wartości z zaokrąglonego wyniku. Oznacz ograniczenie dokładności i odszukaj dostępny zapis źródłowy.","","",""
