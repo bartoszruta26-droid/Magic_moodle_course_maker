@@ -1136,3 +1136,42 @@ def test_section_summary_distinguishes_legacy_absence_from_missing_declared_file
     )
     with pytest.raises(CourseLoadError, match=r"summary\.markdown_file: brak pliku"):
         load_course(tmp_path)
+
+
+def test_loader_reports_duplicate_activity_positions_before_export(tmp_path):
+    import pytest
+    from magic_moodle.loader import CourseLoadError
+
+    root = tmp_path / "course"
+    _course(root)
+    config_path = root / "sections" / "01" / "section.yaml"
+    config_path.write_text(
+        config_path.read_text(encoding="utf-8")
+        + "  - type: page\n    ref: page.md\n    name: Kopia strony\n",
+        encoding="utf-8",
+    )
+    with pytest.raises(CourseLoadError) as error:
+        load_course(root)
+    message = str(error.value)
+    assert "sections/01/section.yaml" in message
+    assert "modules[1]" in message and "modules[0]" in message
+    assert "page.md" in message
+
+
+def test_loader_permits_ref_reuse_across_types_and_sections(tmp_path):
+    root = tmp_path / "course"
+    _course(root)
+    section = root / "sections" / "01"
+    config_path = section / "section.yaml"
+    original = config_path.read_text(encoding="utf-8")
+    config_path.write_text(
+        original + "  - type: label\n    ref: page.md\n    name: Etykieta\n", encoding="utf-8",
+    )
+    another = root / "sections" / "02"
+    another.mkdir()
+    (another / "section.yaml").write_text(original.replace("id: s1", "id: s2"), encoding="utf-8")
+    (another / "page.md").write_text("# Druga sekcja", encoding="utf-8")
+    manifest = course_manifest(load_course(root))
+    assert [[(a["type"], a["ref"]) for a in s["activities"]] for s in manifest["sections"]] == [
+        [("page", "page.md"), ("label", "page.md")], [("page", "page.md")],
+    ]

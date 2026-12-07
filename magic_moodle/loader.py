@@ -194,6 +194,7 @@ def load_course(root: str | Path) -> Course:
             if not isinstance(modules, list):
                 raise CourseLoadError(f"{config_path}: 'modules' musi być listą.")
             activities: list[Activity] = []
+            seen_activities: dict[tuple[str, str], int] = {}
             for index, item in enumerate(modules):
                 if not isinstance(item, dict):
                     raise CourseLoadError(f"{config_path}: modules[{index}] musi być mapą.")
@@ -202,6 +203,13 @@ def load_course(root: str | Path) -> Course:
                     raise CourseLoadError(
                         f"{config_path}: modules[{index}] wymaga niepustych pól type, ref i name."
                     )
+                key = (kind, ref)
+                if key in seen_activities:
+                    raise CourseLoadError(
+                        f"{relative_config}: modules[{index}]: powtórzona aktywność "
+                        f"{kind!r}, {ref!r}; pierwsza deklaracja: modules[{seen_activities[key]}]."
+                    )
+                seen_activities[key] = index
                 resource, activity_content = _load_activity_resource(section_path, kind, ref)
                 activities.append(Activity(
                     kind=kind, ref=ref, name=name, config=item,
