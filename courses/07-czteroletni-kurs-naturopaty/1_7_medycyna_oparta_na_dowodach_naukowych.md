@@ -721,6 +721,23 @@ Zacznij od trzech pól: data ostatniej kwerendy, data wersji dokumentu i stan da
 
 W hipotetycznym badaniu ryzyko zdarzenia wynosi 12% w grupie kontrolnej i 9% w grupie interwencji w ciągu roku. Redukcja względna wynosi 25%, bezwzględna 3 punkty procentowe, a NNT po zaokrągleniu w górę 34. Jeśli ryzyko działania niepożądanego wynosi odpowiednio 2% i 4%, bezwzględny wzrost ryzyka wynosi 2 punkty procentowe, NNH 50. Nie należy odejmować NNT od NNH: zdarzenia mogą mieć różną ciężkość i znaczenie dla pacjenta. Bez liczebności grup nie można wyznaczyć precyzji tych oszacowań.
 
+### 1.7.48.1. Gdy przedział różnicy ryzyka obejmuje brak efektu
+
+**Cel:** rozpoznać, kiedy przedział dla NNT ma dwie części, i umieć opisać wynik w punktach procentowych bez sugerowania korzyści, której nie rozstrzygnięto.
+
+W przykładach zdarzenie jest niekorzystne i obserwacja trwa rok. Definiujemy **różnicę ryzyka** jako ryzyko w grupie porównania minus ryzyko w grupie interwencji. Wartość dodatnia wskazuje mniej zdarzeń przy interwencji, ujemna więcej, a zero brak różnicy. Gdy cały przedział jest po jednej stronie zera, zamień granice z punktów procentowych na ułamki, oblicz odwrotności ich bezwzględnych wartości i zapisz wynik od mniejszej do większej wartości. NNTB oznacza liczbę potrzebną dla jednej dodatkowej korzyści, NNTH dla jednej dodatkowej szkody względem porównania, w tym samym czasie obserwacji.
+
+| Karta | Różnica ryzyka, oszacowanie (95% PU) | Odczyt po przeliczeniu granic |
+| --- | --- | --- |
+| PN1 | +5 p.p. (+2 do +10) | NNTB 20, przedział od 10 do 50. |
+| PN2 | −5 p.p. (−10 do −2) | NNTH 20, przedział od 10 do 50. |
+| PN3 | +3 p.p. (−2 do +10) | Punktowo około 33,3 dla NNTB; przedział obejmuje NNTB od 10 ku nieskończoności, brak różnicy oraz NNTH od 50 ku nieskończoności. |
+| PN4 | +3 p.p. (0 do +10) | NNTB od 10 ku nieskończoności, łącznie z granicą braku różnicy; podany przedział nie sięga w stronę wzrostu ryzyka. |
+
+**Ćwiczenie:** [karta przedziału NNT (CSV)](media/1_7_karta_przedzialu_nnt.csv). W PN3 nie pisz „NNT od 10 do 50”: 10 dotyczy korzyści, 50 szkody, a różnice dowolnie bliskie zeru dają bardzo duże wartości NNT. Najczytelniejszy skrót brzmi: „Szacunek to 3 zdarzenia mniej na 100 osób; przedział od 2 więcej do 10 mniej w ciągu roku”. W PN4 dotknięcie zera nie jest tym samym co jego przekroczenie. Przy wyniku zaokrąglonym do zera sprawdź niezaokrąglone granice, zanim przypiszesz przypadek do PN3 lub PN4.
+
+Dane są fikcyjne. Sam przedział nie ocenia jakości dowodów, ryzyka innych szkód ani tego, czy różnica jest ważna dla pacjentów. Nie stanowi podstawy indywidualnej decyzji. Metoda: Altman DG. Confidence intervals for the number needed to treat. BMJ. 1998;317(7168):1309–12. [doi:10.1136/bmj.317.7168.1309](https://doi.org/10.1136/bmj.317.7168.1309). Zob. również [Cochrane Handbook, §15.4](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15).
+
 ## 1.7.49. Projekt seminarium EBM
 
 Uczestnik formułuje pytanie PICO, dokumentuje strategię wyszukiwania, wybiera badania według uprzednich kryteriów, ocenia ryzyko błędu i przedstawia wyniki bezwzględne. Odrębnie omawia bezpieczeństwo, dostępność oraz preferencje pacjenta. Wniosek zawiera datę kwerendy, poziom niepewności i warunki aktualizacji. Ocena nie zależy od tego, czy wynik potwierdza preferowaną metodę.

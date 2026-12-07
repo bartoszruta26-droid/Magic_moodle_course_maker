@@ -1,0 +1,5 @@
+id,roznica_pp,pu95_dol_pp,pu95_gora_pp,okres_miesiace,nntb_granica,nnth_granica,oczekiwany_odczyt
+PN1,5,2,10,12,10–50,,przedział wyłącznie po stronie korzyści
+PN2,-5,-10,-2,12,,10–50,przedział wyłącznie po stronie szkody
+PN3,3,-2,10,12,od 10 ku nieskończoności,od 50 ku nieskończoności,przedział obejmuje obie strony i brak różnicy
+PN4,3,0,10,12,od 10 ku nieskończoności,,przedział dotyka braku różnicy bez przekroczenia
