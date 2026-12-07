@@ -486,6 +486,20 @@ Odsetek osób z przynajmniej jednym zdarzeniem ma mianownik w **osobach** i wyma
 **Ćwiczenie:** uzupełnij [kartę wyników pominiętych (CSV)](media/1_7_karta_wynikow_pominietych.csv). Zapisz osobno planowaną definicję, okno, status wyniku i źródło potwierdzenia. Jeżeli odnajdziesz tylko opis planu, nie przypisuj liczby zdarzeń. Przykłady uczą weryfikacji raportów, nie oceny terapii konkretnej osoby.
 
 
+### 1.7.24.14. Mocny dowód korzyści nie rozstrzyga o szkodach
+
+**Cel:** napisać wyważone podsumowanie, gdy korzyści i szkody z tego samego badania opisano z różną pewnością. [CONSORT Harms 2022, punkty 20 i 22](https://www.bmj.com/content/381/bmj-2022-073725) wymaga omówienia ograniczeń danych o szkodach i interpretacji uwzględniającej korzyści, szkody oraz inne odpowiednie dowody. To standard raportowania; jego spełnienie nie oznacza, że relacja korzyści do szkód jest korzystna.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| NDS1 | Korzyść zbadano zgodnie z planem i oszacowano precyzyjnie; o szkodach raport mówi tylko na podstawie zgłoszeń spontanicznych. | Zapisz wynik korzyści osobno. Metoda wykrywania nie uzasadnia wniosku o braku szkód. |
+| NDS2 | Korzyść oceniono po dwóch tygodniach, a zgłoszenia o szkodach zbierano wyłącznie do końca tego okresu. W innym źródle opisano zdarzenie o późniejszym początku. | Nie rozstrzygaj ryzyka późnych zdarzeń z krótkiej obserwacji. Oceń drugie źródło oddzielnie, w tym populację i możliwość błędu. |
+| NDS3 | W obu grupach regularnie zadawano te same pytania o szkody, ale niewielka próba dała szeroki przedział obejmujący istotną różnicę w obie strony. | Metoda zbierania danych jest opisana; nie usuwa to nieprecyzyjności. Nie sprowadzaj wyniku do „braku różnicy”. |
+| NDS4 | Streszczenie wymienia tylko spodziewaną korzyść. Załącznik pokazuje częstsze przerwania z powodu objawów w jednej grupie i niepełną dalszą obserwację. | Uwzględnij oba wyniki oraz zastrzeżenie o brakach. Nie traktuj przerwań jako miary wszystkich szkód ani nie pomijaj ich w podsumowaniu. |
+
+**Ćwiczenie:** uzupełnij [kartę nierównych dowodów (CSV)](media/1_7_karta_nierownych_dowodow.csv). Napisz dwa zdania: osobno o wyniku korzyści i osobno o wiarygodności wyniku szkód. Trzecie zdanie niech wskazuje, jakiej obserwacji albo jakiego niezależnego źródła brakuje. Nie zamieniaj wyników z różnych skal lub okresów w jedną liczbę bez jawnego uzasadnienia. To ćwiczenie z lektury badań, nie rekomendacja terapii.
+
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
