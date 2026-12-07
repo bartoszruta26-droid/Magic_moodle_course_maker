@@ -240,6 +240,7 @@
 
 [Otwórz szkic 4.6](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md) · [Karta odczytu raportu DLCO (CSV)](materialy/4_6_karta_raportu_dlco.csv) · [Karta jakości manewrów (CSV)](materialy/4_6_karta_powtarzalnosci_dlco.csv) · [6 pytań GIFT](question-bank/4_6.gift) · [Karta jednostek i odniesienia DLCO (CSV)](materialy/4_6_karta_jednostek_i_odniesienia_dlco.csv) · [Karta kryterium objętości wdechu (CSV)](materialy/4_6_karta_kryterium_objetosci_wdechu.csv) · [Karta różnicy DLCO (CSV)](materialy/4_6_karta_roznicy_dlco.csv) · [Karta wyniku sesji DLCO (CSV)](materialy/4_6_karta_wyniku_sesji_dlco.csv) · [Karta sesji DLCO bez manewru A (CSV)](materialy/4_6_karta_dlco_bez_proby_a.csv) · [Karta czasu zatrzymania oddechu (CSV)](materialy/4_6_karta_czasu_wstrzymania_dlco.csv) · [Karta okna pobrania próbki (CSV)](materialy/4_6_karta_okna_pobrania_probki_dlco.csv) · [Karta odstępu między manewrami (CSV)](materialy/4_6_karta_odstepu_miedzy_manewrami_dlco.csv)
 - [Czas wdechu i objętość wdechu to różne kryteria](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4629-czas-wdechu-i-objętość-wdechu-to-różne-kryteria) · [Karta CSV](materialy/4_6_karta_czasu_wdechu_dlco.csv)
+- [Ten sam KCO nie oznacza tej samej DLCO](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4634-ten-sam-kco-nie-oznacza-tej-samej-dlco) · [Karta CSV](materialy/4_6_karta_kco_i_va.csv)
 
 ### 4.7. Próby wysiłkowe i testy funkcjonalne
 

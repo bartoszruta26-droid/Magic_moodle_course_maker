@@ -33,3 +33,9 @@
 ~Przypisać korektę hemoglobiny bez sprawdzania.#Raport tego nie ustala.
 ~Traktować wynik jako nieskorygowany.#Brak szczegółów nie jest dowodem braku korekty.
 }
+
+::PULMO_4_6_KV_01::Dwa fikcyjne raporty mają taki sam iloraz KCO przy różnych wartościach VA. Co wynika z samych liczb? {
+=Jednakowy iloraz nie oznacza jednakowej DLCO.#Iloraz nie określa sam wartości licznika, jeśli różne są mianowniki.
+~DLCO zawsze musi być taka sama.#Różne VA mogą towarzyszyć różnym DLCO mimo tego samego ilorazu.
+~Przyczyna różnicy jest rozpoznana.#Same liczby nie pozwalają rozpoznać przyczyny.
+}

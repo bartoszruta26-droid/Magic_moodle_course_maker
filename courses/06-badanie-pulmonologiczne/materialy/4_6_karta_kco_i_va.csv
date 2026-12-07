@@ -1,0 +1,5 @@
+karta;zapis_a;zapis_b;sprawdzenie;granica
+KV1;DLCO 12 VA 3 KCO 4;DLCO 20 VA 5 KCO 4;12/3 = 20/5 = 4;Iloraz jednakowy lecz DLCO różna
+KV2;DLCO 12 VA 3 KCO 4;DLCO 12 VA 4 KCO 3;12/3 = 4 i 12/4 = 3;Wspólna DLCO nie oznacza wspólnego VA ani KCO
+KV3;DLCO i VA poniżej zakresu odniesienia;KCO w zakresie odniesienia;Przekaż wszystkie trzy opisy;KCO nie koryguje niskiej DLCO
+KV4;Dostępny tylko zapis KCO;Brakuje VA i DLCO;Brakuje jednostki oraz jakości;Nie da się odtworzyć pełnego raportu

@@ -199,6 +199,19 @@ Nie przenoś do przekazania samej liczby. [Tabela 4 standardu ERS/ATS](https://p
 
 **Ćwiczenie:** w [karcie odczytu korekt DLCO (CSV)](materialy/4_6_karta_odczytu_korekt_dlco.csv) wpisz osobno rodzaj korekty, pole wydruku, którego dotyczy, i brakującą informację. Według [standardu ERS/ATS, część o korektach i tabela 4](https://publications.ersnet.org/highwire_display/entity_view/node/536912/full) sposób dostosowania powinien być udokumentowany. To ćwiczenie z lektury raportów, nie przeliczania pomiaru ani klasyfikowania pacjenta na podstawie fikcyjnych danych.
 
+### 4.6.3.4. Ten sam KCO nie oznacza tej samej DLCO
+
+**Cel:** rozróżnić iloraz od całkowitego wyniku pomiaru. KCO przedstawia stosunek DLCO do VA, ale VA i KCO nie są niezależnymi miarami. [Standard interpretacyjny ERS/ATS z 2022 r., rozdział o transferze gazu i rycina 11](https://publications.ersnet.org/lookup/pmid/34949706) wskazuje, że KCO w zakresie odniesienia przy małej VA nie stanowi korekty ani samodzielnego potwierdzenia prawidłowej DLCO. W przykładach czysto rachunkowych użyto tych samych jednostek i uproszczonych liczb. Nie wyznaczamy z nich wartości należnych, przedziału odniesienia ani rozpoznania.
+
+| Karta | Dane umowne | Jak zapisać wniosek |
+| --- | --- | --- |
+| KV1 | DLCO 12, VA 3, KCO 4. W drugim zapisie DLCO 20, VA 5, KCO 4. | Iloraz jest ten sam, ale DLCO i VA są różne. Nie zapisuj „wyniki identyczne”. |
+| KV2 | DLCO 12, VA 3, KCO 4. W drugim zapisie DLCO 12, VA 4, KCO 3. | Taka sama DLCO współwystępuje tu z innym VA i KCO. Różnica KCO sama nie mówi, co ją spowodowało. |
+| KV3 | Raport opisuje niskie DLCO i VA, a KCO w zakresie odniesienia. | Zachowaj wszystkie trzy opisy. KCO nie unieważnia stwierdzenia o niskiej DLCO. |
+| KV4 | W skróconej notatce podano tylko KCO, bez VA, DLCO, jednostki i informacji o jakości. | Nie uzupełniaj brakujących wyników z jednego ilorazu. Odszukaj pełny raport. |
+
+**Ćwiczenie:** uzupełnij [kartę ilorazu KCO i VA (CSV)](materialy/4_6_karta_kco_i_va.csv). Porównaj KV1 i KV2, utrzymując osobne pola dla DLCO, VA i KCO. W KV3 wskaż, które trzy dane można przekazać i czego nie można z nich wywnioskować samodzielnie.
+
 ## 4.6.4. Materiały audiowizualne i źródła internetowe
 
 [Omówienie standardu interpretacyjnego ERS/ATS](https://channel.ersnet.org/media-241-ersats-technical-standard-on-interpretive-strategies-for-routine-lung-function-tests), ERS Respiratory Channel, anglojęzyczna strona wydawcy. 6 XII 2026 potwierdzono tytuł i powiązanie z publikacją [2]. Nie potwierdzono odtwarzania, napisów ani praw do ponownego użycia. Zadanie nie wymaga nagrania: równoważny materiał stanowią tabela i opis procesu powyżej oraz rycina 11 w standardzie [2], bez kopiowania grafiki.
