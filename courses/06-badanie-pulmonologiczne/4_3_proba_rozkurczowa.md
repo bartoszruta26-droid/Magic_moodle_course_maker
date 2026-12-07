@@ -44,6 +44,21 @@ Standard ATS/ERS [1] opisuje oddzielne raportowanie zestawów przed i po leku. S
 
 W [karcie jakości serii (CSV)](materialy/4_3_karta_jakosci_serii.csv) opisz: parametr, informację z serii przed, informację z serii po i granicę porównania. Bez pobierania pliku użyj tych czterech pól w notatce. Porównaj JR1 i JR2: w obu brakuje porównywalnego FVC, ale niewystarczający pomiar dotyczy innej serii. Określenie „nie można porównać na podstawie raportu” nie jest równoznaczne z „brak odpowiedzi rozkurczowej”. Procedury, dobór leków i decyzje należą do właściwego zespołu.
 
+### 4.1. Dłuższy wydech może zmienić porównanie FVC
+
+**Cel:** sprawdzić, czy czas natężonego wydechu (**FET**) opisuje właściwy manewr w każdej serii. [ATS/ERS 2019, „Reported Values”, tabela 9](https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/) wskazuje, że raportowany FET pochodzi z manewru o największej raportowanej FVC w danym zestawie. Nie obejmuje czasu zerowego przepływu na końcu. Jeśli największe FEV₁ i FVC wybrano z różnych manewrów, nie przenoś czasu z manewru FEV₁ na FVC.
+
+Zwłaszcza u osób z ograniczeniem przepływu dłuższy wydech może zmienić zarejestrowaną FVC. To uwaga do interpretacji, nie przelicznik korygujący wynik. Nie odejmuj „nadmiarowej” objętości i nie przypisuj wyniku w całości ani czasowi, ani lekowi na podstawie tych kart. Jednakowy FET nie zastępuje niezależnej kontroli jakości, warunków i właściwego przypisania zestawów.
+
+| Karta | FVC przed → po (l) | FET przed → po (s) | Pochodzenie czasu | Bezpieczny zapis |
+| --- | --- | --- | --- | --- |
+| WQ1 | 3,10 → 3,35 | 5,2 → 8,4 | Czasy odnoszą się do źródłowych manewrów | FVC +0,25 l i czas dłuższy o 3,2 s. Różnica czasu może współtłumaczyć zmianę liczby. |
+| WQ2 | 2,80 → 3,02 | 7,0 → 7,0 | Czasy dotyczą tych samych wybranych pomiarów co FVC | FVC +0,22 l. Z dostępnych zapisów nie widać różnicy FET; to nie dowodzi przyczyny zmiany. |
+| WQ3 | 3,20 → 3,44 | 6,0 → brak danych | Czas po leku nieudokumentowany | FVC +0,24 l. Nie można porównać czasu; brak wartości to nie równość czasów. |
+| WQ4 | 2,50 → 2,70 | 6,0 → 8,0 | Czas po leku pochodzi z manewru o największym FEV₁; wpis FVC dotyczy innej próby | FVC +0,20 l. Nie przypisuj FVC czasu z manewru, którego źródłem jest FEV₁. |
+
+**Ćwiczenie:** [karta czasu wydechu (CSV)](materialy/4_3_karta_czasu_wydechu.csv). Oblicz zmianę FVC, następnie zapisz osobno, czy FET jest porównywalny i skąd pochodzi. Dla WQ1 podaj oba przesunięcia; w WQ4 poproś o czas właściwego manewru zamiast przenosić podaną wartość. Liczby są fikcyjne. W tym ćwiczeniu nie wykonuje się badania i nie stosuje progów odpowiedzi rozkurczowej. Źródło [1], odczyt 7 XII 2026.
+
 ## 5. Nie łącz procentu z FEV₁ z objętością z FVC
 
 W przykładach dla dorosłych sprawdź oba warunki z tabeli GINA [3] **dla tego samego parametru**. Wzrost FEV₁ może spełnić warunek procentowy, a wzrost FVC warunek objętościowy. Jeżeli żaden parametr osobno nie spełnia obu warunków, nie łącz dwóch części w jeden dodatni wynik. W technicznym opisie ERS/ATS [2] z kolei używa się odpowiedniej wartości należnej tego samego parametru, nie wyjściowej wartości z drugiej kolumny. Ćwiczenie dotyczy odczytu, nie ustalenia rozpoznania ani wyboru procedury.

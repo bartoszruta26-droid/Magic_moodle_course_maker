@@ -210,7 +210,7 @@
 - Kryteria jakości i najczęstsze błędy wykonania
 ### 4.3. Próba rozkurczowa
 
-[Otwórz szkic 4.3](4_3_proba_rozkurczowa.md) · [Karta dwóch kryteriów (CSV)](materialy/4_3_karta_dwoch_kryteriow.csv) · [Karta jakości serii (CSV)](materialy/4_3_karta_jakosci_serii.csv) · [Karta par kryteriów (CSV)](materialy/4_3_karta_par_kryteriow.csv) · [Karta metryki przygotowania (CSV)](materialy/4_3_karta_metryki_przygotowania.csv) · [Karta granic wniosku (CSV)](materialy/4_3_karta_granic_wniosku.csv) · [7 pytań GIFT](question-bank/4_3.gift)
+[Otwórz szkic 4.3](4_3_proba_rozkurczowa.md) · [Karta dwóch kryteriów (CSV)](materialy/4_3_karta_dwoch_kryteriow.csv) · [Karta jakości serii (CSV)](materialy/4_3_karta_jakosci_serii.csv) · [Karta par kryteriów (CSV)](materialy/4_3_karta_par_kryteriow.csv) · [Karta metryki przygotowania (CSV)](materialy/4_3_karta_metryki_przygotowania.csv) · [Karta granic wniosku (CSV)](materialy/4_3_karta_granic_wniosku.csv) · [7 pytań GIFT](question-bank/4_3.gift) · [Karta czasu wydechu (CSV)](materialy/4_3_karta_czasu_wydechu.csv)
 
 - Wskazania i przygotowanie do próby
 - Technika wykonania pomiarów przed i po leku

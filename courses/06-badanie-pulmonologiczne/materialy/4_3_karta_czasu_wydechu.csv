@@ -1,0 +1,5 @@
+"karta","fvc_przed_l","fvc_po_l","fet_przed_s","fet_po_s","pochodzenie","interpretacja"
+"WQ1","3,10","3,35","5,2","8,4","Czasy odnoszą się do źródłowych manewrów","FVC +0,25 l i czas dłuższy o 3,2 s. Różnica czasu może współtłumaczyć zmianę liczby."
+"WQ2","2,80","3,02","7,0","7,0","Czasy dotyczą tych samych wybranych pomiarów co FVC","FVC +0,22 l. Z dostępnych zapisów nie widać różnicy FET; to nie dowodzi przyczyny zmiany."
+"WQ3","3,20","3,44","6,0","","Czas po leku nieudokumentowany","FVC +0,24 l. Nie można porównać czasu; brak wartości to nie równość czasów."
+"WQ4","2,50","2,70","6,0","8,0","Czas po leku pochodzi z manewru o największym FEV₁; wpis FVC dotyczy innej próby","FVC +0,20 l. Nie przypisuj FVC czasu z manewru, którego źródłem jest FEV₁."
