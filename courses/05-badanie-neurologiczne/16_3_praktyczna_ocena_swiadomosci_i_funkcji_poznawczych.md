@@ -407,6 +407,19 @@ W [przewodniku autorów 4AT](https://www.the4at.com/userguide) druga składowa, 
 
 W [karcie granicy próby uwagi (CSV)](materialy/16_3_karta_granicy_uwagi_4at.csv) zapisz: czy próba się rozpoczęła, ile poprawnych miesięcy udokumentowano i jakiej podpowiedzi udzieliła osoba badająca. Dopiero potem wybierz dopuszczalny wniosek. Karta służy analizie fikcyjnego zapisu, nie diagnozie. W praktyce stosuje się właściwą zweryfikowaną wersję językową i lokalną procedurę; tej reguły nie przenosi się automatycznie na zadania zastępcze.
 
+#### 8.3.7. Taki sam wynik 4AT może pochodzić z różnych obserwacji
+
+**Cel:** przekazać wynik przesiewu bez utraty jego składowych i ograniczeń. Według [przewodnika autorów 4AT](https://www.the4at.com/userguide) wynik 4 lub więcej sugeruje możliwość delirium, ale nie stanowi rozpoznania. Wynik 1–3 może wskazywać na zaburzenia poznawcze. Wynik 0 nie wyklucza delirium, szczególnie gdy informacje o niedawnej zmianie są niepełne. Poniżej kolejność składowych to: czujność, AMT4, uwaga i ostra zmiana lub wahania.
+
+| Karta | Fikcyjny zapis | Wniosek |
+| --- | --- | --- |
+| PW1 | 4 + 0 + 0 + 0 = 4; wyraźnie nieprawidłowa czujność | Podaj źródło czterech punktów w obserwacji; nie opisuj tego jako czterech błędów poznawczych. |
+| PW2 | 0 + 0 + 0 + 4 = 4; udokumentowana niedawna zmiana i wahania | Zachowaj źródło i ramy czasowe relacji. Prawidłowa czujność w chwili oceny nie unieważnia wywiadu. |
+| PW3 | 0 + 2 + 2 + 0 = 4; obie próby poznawcze nieocenialne | Dwa zapisy o nieocenialności wpływają na wynik, ale nie oznaczają czterech zaobserwowanych błędów. Odnotuj przyczynę. |
+| PW4 | 0 + 0 + 0 + 0 = 0; nie udało się potwierdzić niedawnej zmiany | Zachowaj ograniczenie danych. Brak dowodu zmiany nie jest dowodem jej braku. |
+
+W [karcie do ćwiczenia (CSV)](materialy/16_3_karta_profilu_wyniku_4at.csv) zapisz odczyt i brakujące dane. Porównaj PW1–PW3: w skrócie każda suma wynosi 4, ale przekazanie samej liczby gubi inne informacje potrzebne następnej osobie oceniającej. To cztery fikcyjne zapisy do nauki dokumentacji, nie indywidualna diagnoza ani zastępstwo lokalnej procedury.
+
 ### 8.4. Od wyniku badania do opisu funkcjonowania (perspektywa ICF)
 
 Krótki wynik przyłóżkowy nie jest opisem życia codziennego. W podejściu ICF WHO odróżnia funkcje i struktury ciała, aktywność oraz uczestnictwo, a także uwzględnia środowisko.¹¹ Na tym warsztacie nie wyznaczamy kwalifikatorów ani nie obliczamy wyniku WHODAS z opisu jednego zdarzenia. Wykorzystujemy ramy ICF do uporządkowania faktów i wskazania, jakiej informacji nadal brakuje.
