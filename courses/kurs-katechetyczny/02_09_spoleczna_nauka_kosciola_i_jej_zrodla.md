@@ -288,12 +288,12 @@ Punktem wyjścia jest pytanie, czego naprawdę wymaga zadanie. Jeżeli barierą 
 
 | Karta | Fikcyjna sytuacja | Rozstrzygnięcie do uzasadnienia |
 | --- | --- | --- |
-| UP1 | Kandydat potrafi wypełniać rejestr zgłoszeń. Test rekrutacyjny wymaga obsługi niedostępnego panelu, którego później nie używa się w tej pracy. | Oceń umiejętność potrzebną do zadania w dostępnym formacie; nie utożsamiaj bariery formatu z brakiem kompetencji. |
-| UP2 | Zespół przyjął pracownicę, ale całe szkolenie oparto na nieopisanych demonstracjach, których nie może odczytać. | Uzgodnij z pracownicą sposób udostępnienia instrukcji i sprawdź, czy po szkoleniu może samodzielnie wykonać zadanie. |
-| UP3 | Dwie osoby wykonują równoważne obowiązki. Kierownik uznaje dostosowanie stanowiska za powód niższej stawki jednej osoby. | Wskaż niespójność z zasadą sprawiedliwego wynagrodzenia. Nie zastępuj rzeczywistej oceny pracy samym kosztem urządzenia. |
-| UP4 | Pracownik chce się ubiegać o koordynowanie dyżurów. Zespół z góry wybiera mu inną rolę, choć nie sprawdził jego kompetencji ani warunków pracy. | Porozmawiaj z pracownikiem. Zastosuj jawne kryteria awansu; nie myl dostosowania sposobu pracy z odebraniem wyboru. |
+| UD1 | Kandydat potrafi wypełniać rejestr zgłoszeń. Test rekrutacyjny wymaga obsługi niedostępnego panelu, którego później nie używa się w tej pracy. | Oceń umiejętność potrzebną do zadania w dostępnym formacie; nie utożsamiaj bariery formatu z brakiem kompetencji. |
+| UD2 | Zespół przyjął pracownicę, ale całe szkolenie oparto na nieopisanych demonstracjach, których nie może odczytać. | Uzgodnij z pracownicą sposób udostępnienia instrukcji i sprawdź, czy po szkoleniu może samodzielnie wykonać zadanie. |
+| UD3 | Dwie osoby wykonują równoważne obowiązki. Kierownik uznaje dostosowanie stanowiska za powód niższej stawki jednej osoby. | Wskaż niespójność z zasadą sprawiedliwego wynagrodzenia. Nie zastępuj rzeczywistej oceny pracy samym kosztem urządzenia. |
+| UD4 | Pracownik chce się ubiegać o koordynowanie dyżurów. Zespół z góry wybiera mu inną rolę, choć nie sprawdził jego kompetencji ani warunków pracy. | Porozmawiaj z pracownikiem. Zastosuj jawne kryteria awansu; nie myl dostosowania sposobu pracy z odebraniem wyboru. |
 
-**Ćwiczenie:** na [karcie udziału w pracy (CSV)](assets/02_09_karta_udzialu_w_pracy.csv) zaznacz etap, potrzebną kompetencję, barierę i dowód, że proponowana zmiana działa. Dla UP2 opisz oddzielnie dostarczenie instrukcji i sprawdzenie, czy osoba może z niej korzystać. Nie umieszczaj w karcie danych zdrowotnych. Na zakończenie odpowiedz: czy zespół otworzył drogę do odpowiedzialności, czy tylko ogłosił otwartość?
+**Ćwiczenie:** na [karcie udziału w pracy (CSV)](assets/02_09_karta_udzialu_w_pracy.csv) zaznacz etap, potrzebną kompetencję, barierę i dowód, że proponowana zmiana działa. Dla UD2 opisz oddzielnie dostarczenie instrukcji i sprawdzenie, czy osoba może z niej korzystać. Nie umieszczaj w karcie danych zdrowotnych. Na zakończenie odpowiedz: czy zespół otworzył drogę do odpowiedzialności, czy tylko ogłosił otwartość?
 
 ## 6. Materiały i bibliografia
 

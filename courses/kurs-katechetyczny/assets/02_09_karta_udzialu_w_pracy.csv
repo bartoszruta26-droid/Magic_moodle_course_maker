@@ -1,5 +1,5 @@
 id,material,etap,bariera,sprawdzenie
-UP1,fikcyjny,Rekrutacja,Niedostępny panel niepotrzebny w pracy,Sprawdzić tę samą kompetencję dostępną metodą
-UP2,fikcyjny,Szkolenie,Demonstracje bez dostępnej instrukcji,Sprawdzić użycie instrukcji i samodzielne zadanie
-UP3,fikcyjny,Wynagradzanie,Koszt dostosowania mylony z wartością pracy,Porównać równoważne obowiązki i uzasadnienie różnicy
-UP4,fikcyjny,Awans,Nieuzgodniona zmiana roli bez oceny kompetencji,Ustalić jawne kryteria i uwzględnić wybór osoby
+UD1,fikcyjny,Rekrutacja,Niedostępny panel niepotrzebny w pracy,Sprawdzić tę samą kompetencję dostępną metodą
+UD2,fikcyjny,Szkolenie,Demonstracje bez dostępnej instrukcji,Sprawdzić użycie instrukcji i samodzielne zadanie
+UD3,fikcyjny,Wynagradzanie,Koszt dostosowania mylony z wartością pracy,Porównać równoważne obowiązki i uzasadnienie różnicy
+UD4,fikcyjny,Awans,Nieuzgodniona zmiana roli bez oceny kompetencji,Ustalić jawne kryteria i uwzględnić wybór osoby
