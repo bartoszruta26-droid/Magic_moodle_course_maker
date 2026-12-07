@@ -497,6 +497,19 @@ WHODAS 2.0 opisuje trudności w funkcjonowaniu w okresie ostatnich 30 dni. To in
 
 **Źródło metodyczne:** Üstün TB, Kostanjsek N, Chatterji S, Rehm J, editors. [Measuring health and disability: manual for WHO Disability Assessment Schedule (WHODAS 2.0)](https://www.who.int/publications-detail-redirect/measuring-health-and-disability-manual-for-who-disability-assessment-schedule-%28-whodas-2.0%29). Geneva: World Health Organization; 2010. Instrukcje dotyczące wersji, osoby odpowiadającej i okresu odwołania; materiał anglojęzyczny, odczyt 6 XII 2026.
 
+#### 8.4.3. WHODAS 2.0: Nie dotyczy to nie to samo co nie może wykonać
+
+**Cel:** rozróżnić brak zastosowania, niewykonanie z przyczyny zdrowotnej i brak wpisu. [Podręcznik WHO WHODAS 2.0, §9.7](https://iris.who.int/bitstream/handle/10665/43974/9789241547598_eng.pdf?sequence=1#page=79) rozróżnia nieobecność aktywności w ostatnich 30 dniach z powodów niezwiązanych ze zdrowiem od sytuacji, w której stan zdrowia uniemożliwił czynność. Surowe puste pole nie ujawnia żadnego z tych powodów.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| NW1 | Czynność nie wystąpiła w ostatnich 30 dniach z powodu niezwiązanego ze zdrowiem. | To inna informacja niż brak trudności. Zapisz przyczynę i sprawdź kategorię «nie dotyczy» w instrukcji formularza. |
+| NW2 | Według relacji czynności nie wykonano, ponieważ stan zdrowia uniemożliwiał jej wykonanie. | Nie oznaczaj tego jako «nie dotyczy» jedynie dlatego, że czynność nie wystąpiła. |
+| NW3 | W przekazanej kopii pole jest puste; nie wiadomo, czy pytanie zadano. | Odnotuj brak informacji. Nie przypisuj ani «nie dotyczy», ani wyniku trudności. |
+| NW4 | Czynność wykonano w okresie, ale osoba opisuje wyraźną trudność. | Zachowaj obie informacje. Samo wykonanie nie oznacza braku trudności. |
+
+**Ćwiczenie:** w [karcie zapisu WHODAS (CSV)](materialy/16_3_karta_whodas_brak_i_nie_dotyczy.csv) podaj okres, fakt wykonania lub niewykonania, przyczynę podaną albo nieustaloną i granicę opisu. Materiał nie powiela pytań kwestionariusza, nie nadaje punktów i nie służy do obliczania wyniku ogólnego.
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.
