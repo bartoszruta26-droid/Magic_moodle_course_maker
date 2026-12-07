@@ -361,6 +361,19 @@ Uczestnik otrzymuje planszę z twierdzeniem: „Nie ma powodu pytać o sens modl
 Wersja sprawdzająca pracę samodzielną: poproś o poprawę innego zdania z identycznym błędem przypisania, np. „Część III znosi potrzebę czytania o sakramentach”. Nie uznawaj sprawności powtórzenia tej samej odpowiedzi za dowód rozumienia. Uczestnik powinien pokazać w nowym przykładzie, na czym polega odrębne zadanie danej części oraz dlaczego porządek wykładu nie oznacza, że można odrzucić inne punkty wyjścia. Krótka odpowiedź bez metafor jest wystarczająca, jeśli obejmuje oba elementy.¹ ⁴
 
 
+### 4.12. Od sekcji „W skrócie” do uzasadnionej odpowiedzi
+
+**Cel:** rozpoznać, kiedy formuła z podsumowania wystarcza do przypomnienia definicji, a kiedy odpowiedź wymaga odczytania wywodu, przypisu lub przywołanego źródła. W [prologu KKK, nr 18–22](https://www.vatican.va/content/catechism/en/prologue/v_practical_directions_for_using_this_catechism.html) punkty „W skrócie” mają zebrać najważniejszą treść jednostki i mogą pomóc w jej zapamiętaniu. Ten sam prolog odróżnia odesłania do Pisma Świętego od jego dosłownego cytowania i zachęca, by sprawdzać związki z innymi punktami. Nie wnioskuj o funkcji zdania tylko z tego, jaką czcionką je wyświetlono.
+
+| Karta | Materiał do sprawdzenia | Dobry następny krok |
+| --- | --- | --- |
+| SK1 | Uczestnik ma w jednym zdaniu nazwać, czym jest sumienie. | Odczytać [KKK 1796](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/in_brief.html), wskazać „W skrócie” i oznaczyć własną parafrazę. |
+| SK2 | Pytanie dotyczy także oceny czynu przed wykonaniem, w jego trakcie i po zakończeniu. | Zestawić 1796 z [KKK 1778](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html), gdzie opisano te momenty. |
+| SK3 | Na slajdzie zdanie w KKK 1795 podpisano jako wypowiedź bezpośrednio ułożoną przez redaktorów Katechizmu. | Sprawdzić oznaczenie GS 16. Oddzielić miejsce, gdzie znaleziono cytat (KKK 1795), od dzieła, z którego pochodzi (*Gaudium et spes*, nr 16). |
+| SK4 | Grupa znajduje odsyłacz biblijny poprzedzony „por.” i przedstawia sąsiednie zdanie Katechizmu jako dosłowny cytat Biblii. | Ustalić, czy zapis jest cytatem czy odesłaniem. Otworzyć podany fragment i użyć cytatu tylko z oznaczonego wydania. |
+
+**Praca w parach:** użyj [karty od skrótu do źródła (CSV)](assets/02_05_karta_od_skrotu_do_zrodla.csv). Zapisz: odpowiedź w jednym zdaniu, dokładny punkt wraz z typem zapisu i jedną granicę wniosku. Przy SK3 nie trzeba oceniać cudzych wyborów ani opowiadać o własnym sumieniu. Przedmiotem sprawdzenia jest sposób pracy ze źródłem. Krótka odpowiedź jest poprawna, jeśli nie przypisuje tekstowi więcej, niż rzeczywiście w nim zapisano.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciola_katolickiego.md) zawiera już materiał Vatican News o rocznicy Katechizmu; w 2.5 użyj go pomocniczo do rozpoznania gatunku, **nie licz jako nowego filmu**. Metadane wydawcy potwierdzono w poprzednim przebiegu, nie potwierdzono odtwarzania i napisów. Alternatywa: `Fidei depositum` nr 3 oraz KKK 13–17. Uczestnik odpowiada na pytanie o cztery powiązane części na podstawie tych tekstów, nie na podstawie opisu filmu ani daty obchodów. Poniżej podano odrębne pomoce dla poszczególnych pracowni.
@@ -472,5 +485,8 @@ Weryfikacja 4.12.2026: potwierdzono publikacje i zakres opisany poniżej. Nie po
 28. Franciszek. Audiencja ogólna o Komunii [Internet]. Watykan; 2018 mar 21 [cyt. 2026 gru 4]. [Tekst angielski](https://www.vatican.va/content/francesco/en/audiences/2018/documents/papa-francesco_20180321_udienza-generale.html).
 29. Franciszek. Audiencja o działaniu cnotliwym [Internet]. Watykan; 2024 mar 13 [cyt. 2026 gru 4]. [Tekst polski](https://www.vatican.va/content/francesco/pl/audiences/2024/documents/20240313-udienza-generale.html).
 30. Ołdakowski K. Katechizm według bł. Edmunda Bojanowskiego [Internet]. Vatican News – Polski; 2023 kwi 12 [cyt. 2026 gru 4]. [Relacja wydawcy](https://www.vaticannews.va/pl/kosciol/news/2023-04/katechizm-wedlug-bl-edmunda-bojanowskiego.html).
+
+31. Kościół katolicki. Katechizm: wskazówki praktyczne dla czytelnika, nr 18–22 [Internet]. Watykan [cyt. 2026 gru 7]. [Prolog](https://www.vatican.va/content/catechism/en/prologue/v_practical_directions_for_using_this_catechism.html).
+32. Kościół katolicki. Katechizm: sumienie moralne, podsumowanie, nr 1795–1802 [Internet]. Watykan [cyt. 2026 gru 7]. [W skrócie](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/in_brief.html).
 
 *Status: robocze opracowanie. Warstwa nagrań wymaga rozbudowania; nie zweryfikowano importu Moodle, renderowania Mermaid ani niezależnej recenzji.*
