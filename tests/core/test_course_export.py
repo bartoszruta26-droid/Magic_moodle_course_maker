@@ -1346,3 +1346,31 @@ def test_quiz_placeholder_error_identifies_bank_without_replacing_export(tmp_pat
         with pytest.raises(ValueError, match=r"pusty plik pytań.*bank-zestaw-b\.gift"):
             export_course_json(load_course(source), output)
         assert output.read_bytes() == baseline
+
+
+def test_quiz_error_distinguishes_invalid_reference_from_missing_named_bank(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    source = tmp_path / "source"
+    quiz = _source_with_file_activity(source, "quiz")
+    quiz.mkdir()
+    (quiz / "quiz.yaml").write_text("questions_file: bank-zestaw-c.gift\n", encoding="utf-8")
+    (quiz / "bank-zestaw-c.gift").write_text("::pyt::Próba? {=Tak ~Nie}\n", encoding="utf-8")
+    course = load_course(source)
+    section = course.sections[0]
+    activity = section.activities[0]
+    output = tmp_path / "manifest.json"
+    export_course_json(course, output)
+    baseline = output.read_bytes()
+
+    def modified_export(item):
+        changed = replace(section, activities=(item,))
+        export_course_json(replace(course, sections=(changed,)), output)
+
+    with pytest.raises(ValueError, match=r"nie wczytano.*bank-zestaw-c\.gift"):
+        modified_export(replace(activity, content={}))
+    assert output.read_bytes() == baseline
+    with pytest.raises(ValueError, match=r"questions_file.*niepustym tekstem"):
+        modified_export(replace(activity, resource={**activity.resource, "questions_file": 2}))
+    assert output.read_bytes() == baseline

@@ -87,8 +87,12 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
                 chapter_source_ids.add(source_key)
     elif activity.kind == "quiz":
         ref = activity.resource.get("questions_file")
-        if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
-            raise ValueError(f"Quiz {activity.ref!r}: brak pliku pytań.")
+        if not isinstance(ref, str) or not ref.strip():
+            raise ValueError(
+                f"Quiz {activity.ref!r}: brak pliku pytań; pole questions_file musi być niepustym tekstem."
+            )
+        if ref not in activity.content:
+            raise ValueError(f"Quiz {activity.ref!r}: brak pliku pytań; nie wczytano {ref!r}.")
         source = activity.content[ref]
         empty_bank = f"Quiz {activity.ref!r}: pusty plik pytań {ref!r}."
         # Detect a placeholder without normalizing the content stored in the manifest.
