@@ -499,7 +499,20 @@ TBS:
 - nie powinien być interpretowany samodzielnie;
 - może być najbardziej użyteczny u osób blisko progu decyzji terapeutycznej;
 - jest zależny od jakości obrazu i zakresu BMI przewidzianego przez producenta;
-- nie powinien być wykorzystywany do rutynowego monitorowania zmian bez odpowiedniej walidacji.
+- zgodnie z ISCD 2023 nie służy do rutynowego monitorowania i raportowania zmian w praktyce klinicznej.
+
+#### 10.5.1. BMD i TBS: inne zasady odczytu tego samego obrazu
+
+**Cel:** nie przenosić automatycznie listy kręgów wyłączonych z analizy BMD do oceny TBS. [ISCD, Official Adult Positions 2023](https://iscd.org/official-positions-2023/) rozdziela wybór ocenialnych kręgów do BMD od zasad raportowania TBS. Dla BMD kręgosłupa źródło opisuje wyłączenia związane m.in. z lokalną zmianą strukturalną lub artefaktem. Dla TBS i ryzyka FRAX skorygowanego o TBS opisuje użycie L1–L4 bez wyłączania poszczególnych kręgów, także przy umiarkowanych zmianach zwyrodnieniowych i przewlekłych lędźwiowych złamaniach kompresyjnych. Przy ciężkim artefakcie strukturalnym lub patologicznym ISCD odradza raportowanie TBS. To rozróżnienie nie upoważnia do samodzielnej kwalifikacji obrazu.
+
+| Karta | Fikcyjna dokumentacja | Odczyt w ćwiczeniu |
+| --- | --- | --- |
+| BT1 | Raport wskazuje wyłączenie jednego kręgu z BMD, a osobno podaje TBS z L1–L4 i dokumentuje ocenę jakości. | Zapisz oba zakresy osobno. Samo ich zróżnicowanie nie oznacza błędu. |
+| BT2 | Pracownia wskazała ciężki artefakt z elementów metalowych i nie podała TBS. | Zapisz brak i nazwany powód. Nie dopisuj „prawidłowy TBS” ani nie wyliczaj go z BMD pozostałych kręgów. |
+| BT3 | W opisie widnieje jedynie lista kręgów wykorzystanych do BMD. Ktoś przepisuje ją jako zakres TBS. | Nie przenoś listy. Zaznacz, że zakres TBS nie został podany, i oddziel to od oceny BMD. |
+| BT4 | Dwa wydruki zawierają różne wartości TBS. W skróconej notatce nazwano to dowodem odpowiedzi na leczenie. | Zachowaj daty i zakres pomiarów. ISCD nie zaleca rutynowego monitorowania zmian TBS; nie zamieniaj różnicy liczb w samodzielny wniosek o skuteczności. |
+
+**Ćwiczenie:** [karta BMD i TBS (CSV)](assets/5_8_karta_bmd_i_tbs.csv). Zapisz dla każdego przypadku badany parametr, podany zakres i osobno przyczynę ograniczenia albo jej brak. Materiał dotyczy lektury raportu; nie wyznacza wskazań do leczenia ani nie zastępuje oceny pracowni.
 
 ---
 

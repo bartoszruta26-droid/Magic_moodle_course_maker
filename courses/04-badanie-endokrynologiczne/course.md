@@ -701,6 +701,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Czynniki zakłócające interpretację wyniku
 - [Badanie odniesienia w DXA](5_8_badania_densytometryczne_dxa_dexa.md#1253-data-i-obszar-badania-odniesienia) · [karta CSV](assets/5_8_karta_punktu_odniesienia_dxa.csv)
 - [Jednostki zmiany i progu LSC w DXA](5_8_badania_densytometryczne_dxa_dexa.md#1254-jednostki-zmiany-i-progu-lsc) · [karta CSV](assets/5_8_karta_jednostek_lsc.csv)
+- [BMD i TBS: inne zasady odczytu](5_8_badania_densytometryczne_dxa_dexa.md#1051-bmd-i-tbs-inne-zasady-odczytu-tego-samego-obrazu) · [karta CSV](assets/5_8_karta_bmd_i_tbs.csv)
 
 ### 5.9. Diagnostyka radiologiczna
 - Radiogramy w ocenie zmian kostnych

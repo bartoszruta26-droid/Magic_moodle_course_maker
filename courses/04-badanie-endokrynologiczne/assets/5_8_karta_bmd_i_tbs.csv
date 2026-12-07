@@ -1,0 +1,5 @@
+id,bmd,tbs,granica_wniosku,nastepny_krok
+BT1,Wyłączony kręg,L1–L4,Inne zakresy nie oznaczają błędu,Zapisz oba zakresy
+BT2,Oddzielna ocena,Nie podano przez ciężki artefakt,Brak nie jest wartością prawidłową,Zachowaj przyczynę
+BT3,Podano zestaw kręgów,Brak opisu zakresu,Nie kopiuj zestawu z BMD,Oznacz brak
+BT4,Oddzielny wynik,Dwie wartości w czasie,Różnica nie jest dowodem odpowiedzi,Oznacz ograniczenie monitorowania
