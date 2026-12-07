@@ -319,6 +319,23 @@ W [karcie zdarzeń i osób (CSV)](media/1_7_karta_zdarzen_i_osob.csv) uzupełnij
 
 **Źródło metodyczne:** Junqueira DR i wsp. CONSORT Harms 2022 statement, explanation, and elaboration. BMJ. 2023;381:e073725. [Wyjaśnienia o zdarzeniach nawrotowych i czasie obserwacji](https://www.bmj.com/content/381/bmj-2022-073725). Odczyt 6 XII 2026. Standard dotyczy raportowania badań randomizowanych. Fikcyjne liczby służą wyłącznie nauce czytania, nie ocenie klinicznej.
 
+### 1.7.24.2. Czy w obu grupach tak samo wykrywano zdarzenia?
+
+**Cel:** sprawdzić, czy liczby pochodzą z porównywalnego pomiaru. Systematyczne zbieranie może polegać na stosowaniu tego samego kwestionariusza we wcześniej określonych terminach. Zgłoszenia spontaniczne mogą uzupełnić taki pomiar, zwłaszcza dla nieoczekiwanych zdarzeń, ale nie są z nim zamienne. Porównując grupy, zapisz definicję zdarzenia, metodę jego wykrywania, terminy i liczbę osób rzeczywiście ocenionych. Randomizacja nie sprawia, że różne procedury pomiarowe stają się identyczne.
+
+| Karta | Dane A | Dane B | Wniosek, na który pozwala zapis |
+| --- | --- | --- | --- |
+| WZ1 | 8/50; cotygodniowy kwestionariusz | 3/50; tylko spontaniczne zgłoszenia | Identyczne mianowniki nie wyrównują sposobu wykrywania; nie przypisuj różnicy działaniu interwencji. |
+| WZ2 | 0/50; zaplanowane oceny zakończone | Pusta komórka; brak opisu oceny | Pierwsze zero dotyczy użytej metody; druga wartość jest nieznana. |
+| WZ3 | 4/48; ta sama definicja i kwestionariusz po czterech tygodniach | 5/48; ta sama definicja i kwestionariusz po czterech tygodniach | Można opisać odsetki 8,3% i 10,4%; małe liczby nie dowodzą równoważności bezpieczeństwa. |
+| WZ4 | Osobna tabela zdarzeń zbieranych listą pytań | Dodatkowy rejestr zgłoszeń spontanicznych w obu grupach | Zachowaj oba źródła osobno i uzgodnij, które wpisy dotyczą tych samych osób lub zdarzeń. Nie sumuj tabel bez sprawdzenia. |
+
+**Debriefing:** dla WZ1 wskaż, co trzeba ustalić przed porównaniem grup. Dla WZ2 zapisz osobno „nie wykryto w opisanej procedurze” i „nie wiadomo”. Dla WZ3 oceń informację o pomiarze, zanim ocenisz wielkość różnicy. WZ4 przypomina, że uzupełniające źródło zgłoszeń nie oznacza kolejnego niezależnego pomiaru ryzyka.
+
+[Karta wykrywania zdarzeń (CSV)](media/1_7_karta_wykrywania_zdarzen.csv) zawiera fikcyjne dane do ćwiczenia, nie ocenę bezpieczeństwa żadnej metody. Nie utożsamiaj obserwowanego zdarzenia z ustaloną przyczyną.
+
+**Źródła metodyczne:** Hopewell S i wsp. CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials. BMJ. 2025;389:e081124. [Punkt 15: definicje i ocena szkód](https://pmc.ncbi.nlm.nih.gov/articles/PMC11995452/). Junqueira DR i wsp. CONSORT Harms 2022 statement, explanation, and elaboration. BMJ. 2023;381:e073725. [Metody wykrywania zdarzeń](https://www.bmj.com/content/381/bmj-2022-073725). Odczyt 7 XII 2026. Standardy dotyczą raportowania badań randomizowanych, nie rekomendacji klinicznych.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
