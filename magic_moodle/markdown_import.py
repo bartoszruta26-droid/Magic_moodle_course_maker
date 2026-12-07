@@ -19,6 +19,7 @@ from markdown_it.token import Token
 MODULE_RE = re.compile(r"^Moduł\s+(\d+)(?:\.(?!\d)\s*|\s+)(.+?)\s*$", re.IGNORECASE)
 # A third contiguous numeric component is a subsection, not a lesson title.
 TOPIC_RE = re.compile(r"^(\d+)\.(\d+)(?:\.(?!\d+(?:[.\s]|$))\s*|\s+)(.+?)\s*$")
+MODULE_ID_ONLY_RE = re.compile(r"^Moduł\s+(\d+)\.?\s*$", re.IGNORECASE)
 TOPIC_ID_ONLY_RE = re.compile(r"^(\d+\.\d+)\.?\s*$")
 TOPIC_HEADING_TAGS = {"h2", "h3", "h4", "h5", "h6"}
 SOURCE_RE = re.compile(r"^(\d+)_(\d+)_.*\.(?:md|markdown)$", re.IGNORECASE)
@@ -186,6 +187,13 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
     inside_topic = False
 
     for index, tag, title in _top_level_headings(outline):
+        if tag == "h2":
+            module_id_only = MODULE_ID_ONLY_RE.fullmatch(title)
+            if module_id_only:
+                raise MarkdownImportError(
+                    f"Wiersz {index + 1}: moduł {module_id_only.group(1)} nie ma tytułu."
+                )
+
         # A leading H1 can be the document title. Once a real module has
         # started the outline, diagnose later numbered modules marked as H1.
         module_heading = tag in TOPIC_HEADING_TAGS or (tag == "h1" and bool(modules))
