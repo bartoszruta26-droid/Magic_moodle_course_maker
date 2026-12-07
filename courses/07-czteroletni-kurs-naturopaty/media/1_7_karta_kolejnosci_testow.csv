@@ -1,0 +1,5 @@
+id,p_A,p_B,p_C,formalna_sekwencja,odczyt
+"HK1","0.018","0.041","0.004","A,B,C","Wszystkie trzy przechodzą ustaloną sekwencję przy podanym progu."
+"HK2","0.14","0.003","0.001","brak","Już A zatrzymuje formalne testowanie; B i C pozostają wynikami nominalnymi."
+"HK3","0.009","0.08","0.002","A","B zatrzymuje sekwencję; niskie nominalne p dla C nie zmienia tej decyzji."
+"HK4","0.021","0.017","0.011","nieustalone","Brak dowodu kolejności ustalonej z góry; nie potwierdzaj kontroli wielokrotności na podstawie tabeli."

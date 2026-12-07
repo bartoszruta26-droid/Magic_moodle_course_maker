@@ -181,6 +181,21 @@ Analiza intention-to-treat zachowuje uczestników w grupach, do których zostali
 
 Przy 20 niezależnych testach prawdziwych hipotez zerowych na poziomie 0,05 prawdopodobieństwo co najmniej jednego wyniku fałszywie dodatniego wynosi 1 − 0,95^20, około 64%. Dlatego należy odróżniać uprzednio określony wynik główny od analiz eksploracyjnych. Korekty wielokrotności, hierarchiczne testowanie i rejestracja protokołu pomagają ograniczać błędne wnioski.
 
+### 1.7.20.1. Wynik nominalny a wynik potwierdzający w ustalonej kolejności
+
+**Cel:** sprawdzić, które wyniki wolno opisać jako potwierdzające przy *konkretnym, zaplanowanym wcześniej* sposobie testowania. W fikcyjnym badaniu programu edukacyjnego A jest wynikiem głównym, a B i C wynikami wtórnymi. Plan zakłada stałą sekwencję A → B → C z progiem p < 0,05 na każdym kroku. Formalne sprawdzanie następnego wyniku jest możliwe tylko po przejściu poprzedniego. Wartość p obliczona dla późniejszego wyniku może zostać opisana jako nominalna; nie przełamuje blokady sekwencji. Brak dowodu efektu nie jest dowodem jego braku.
+
+| Karta | p(A) | p(B) | p(C) | Co wynika z planu |
+| --- | ---: | ---: | ---: | --- |
+| HK1 | 0,018 | 0,041 | 0,004 | Wszystkie trzy przechodzą ustaloną sekwencję przy podanym progu. |
+| HK2 | 0,14 | 0,003 | 0,001 | Już A zatrzymuje formalne testowanie; B i C pozostają wynikami nominalnymi. |
+| HK3 | 0,009 | 0,08 | 0,002 | B zatrzymuje sekwencję; niskie nominalne p dla C nie zmienia tej decyzji. |
+| HK4 | 0,021 | 0,017 | 0,011 | Brak dowodu kolejności ustalonej z góry; nie potwierdzaj kontroli wielokrotności na podstawie tabeli. |
+
+**Jak ocenić raport:** najpierw odszukaj datowany protokół lub plan analizy i sprawdź kolejność oraz próg. Następnie zapisz pierwszy wynik, który zatrzymuje sekwencję. Dopiero potem opisz pozostałe wartości jako nominalne, jeśli raport je podaje. W HK4 autor pokazał wartości z kompletu pomiarów, ale nie udostępnił ustalonej kolejności. Z samej tabeli nie da się ustalić, czy i jak kontrolowano błąd wielokrotnych porównań. Porównaj HK2 i HK3: w obu C ma niskie p, lecz różnią się wyniki uzasadnione formalnie. Użyj [karty pracy CSV](media/1_7_karta_kolejnosci_testow.csv); oddziel oszacowanie efektu wraz z jego przedziałem i znaczeniem od samego statusu testu. To przykład wyłącznie statystyczny, nie dowód skuteczności jakiejkolwiek metody.
+
+**Podstawa metodyczna:** US Food and Drug Administration. *Multiple endpoints in clinical trials: guidance for industry*. Silver Spring (MD): FDA; 2022. Appendix, §5 „The Fixed-Sequence Method”. [Tekst źródłowy](https://www.fda.gov/media/162416/download#page=23). Dokument dotyczy badań leków w USA; korzystamy z opisanej metody statystycznej, a nie z jurysdykcji dokumentu.
+
 ## 1.7.21. Moc badania i wielkość próby
 
 Moc statystyczna oznacza prawdopodobieństwo odrzucenia hipotezy zerowej przy określonej alternatywie. Zależy od wielkości efektu, zmienności, liczebności i poziomu istotności. Małe badanie może nie wykryć ważnej różnicy. Brak istotności statystycznej nie jest dowodem równoważności. Badania równoważności i nie mniejszej skuteczności wymagają uprzednio uzasadnionych marginesów i odpowiedniego projektu.
