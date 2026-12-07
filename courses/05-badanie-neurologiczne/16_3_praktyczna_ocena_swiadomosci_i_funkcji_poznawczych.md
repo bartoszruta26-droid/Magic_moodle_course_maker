@@ -368,6 +368,19 @@ W **czwartej składowej 4AT** przewodnik autorów wskazuje dwa okna dla istotnej
 
 **Ćwiczenie:** [karta dwóch okien czasu 4AT (CSV)](materialy/16_3_karta_okien_czasu_4at.csv). W OCW2 uzasadnij, dlaczego samo spełnienie pierwszego okna nie potwierdza drugiego. W OCW3 napisz dwie osobne linie: o przewlekłych trudnościach oraz o nowych wahaniach. U źródła: [4AT User Guide, składowa 4](https://www.the4at.com/userguide), odczyt 7 XII 2026. Przy podejrzeniu ostrej zmiany w rzeczywistej opiece działaj według lokalnej procedury, nie czekając na uzupełnienie karty. Materiał jest ćwiczeniem z dokumentacji, nie narzędziem samodzielnej diagnozy.
 
+#### 8.3.4. Czujność w chwili oceny a wcześniejsza senność
+
+Pierwsza składowa 4AT dotyczy **czujności podczas badania**, nie wyniku zadań orientacji i uwagi ani relacji o tym, co zaszło w nocy. W [przewodniku autorów 4AT](https://www.the4at.com/userguide), składowa 1, prawidłowa czujność oraz łagodna senność krótsza niż 10 sekund bezpośrednio po obudzeniu, po której czujność wraca do normy, mają wartość 0. Wyraźnie nieprawidłowa czujność podczas oceny ma wartość 4. Próg czasu opisuje **konkretną łagodną sytuację po obudzeniu**, a nie ogólną regułę, że każdy epizod krótszy niż 10 sekund jest prawidłowy.⁵
+
+| Karta | Co opisano w fikcyjnym zapisie | Składowa 1 na podstawie opisu | Dlaczego |
+| --- | --- | --- | --- |
+| CZ1 | Podczas całej rozmowy czujność była prawidłowa, bez pobudzenia. | 0 | Obserwacja dotyczy składowej 1, nie potwierdza stanu z poprzednich godzin. |
+| CZ2 | Po obudzeniu łagodna senność trwała około 6 sekund; potem czujność pozostawała prawidłowa. | 0 | Krótka łagodna senność po obudzeniu z pełnym powrotem nie jest tym samym co utrzymujące się zaburzenie. |
+| CZ3 | W trakcie oceny wyraźna senność powracała; trudno było utrzymać kontakt mimo chwilowych odpowiedzi. | 4 | Poprawna pojedyncza odpowiedź nie znosi opisanej nieprawidłowej czujności w trakcie oceny. |
+| CZ4 | W przekazaniu opisano wyraźną senność w nocy; zapis nie zawiera obserwacji w porze bieżącej oceny. | brak podstaw do przypisania | Relacja nocna może pomóc przy zmianie lub wahaniach, lecz nie zastępuje obserwacji dla składowej 1. |
+
+**Ćwiczenie:** [karta obserwacji czujności (CSV)](materialy/16_3_karta_czujnosci_4at.csv). W CZ2 zapisz zarówno czas, jak i pełny powrót do prawidłowej czujności; w CZ3 odnotuj, co uczestnik faktycznie obserwował, zamiast wnioskować z pojedynczej odpowiedzi. W CZ4 nie wpisuj zera ani nie twórz dodatkowej kategorii punktowej: w tym ćwiczeniu nie ma bieżących danych potrzebnych do odczytu składowej. Zapisuj źródło i godzinę osobno dla obserwacji oraz historii; patrz § 8.3.2–8.3.3. Te przykłady nie obliczają całego 4AT ani nie rozpoznają majaczenia. W realnej opiece wyraźna nowa zmiana wymaga postępowania zgodnego z lokalną procedurą; nie czekaj na uzupełnienie punktacji.
+
 ### 8.4. Od wyniku badania do opisu funkcjonowania (perspektywa ICF)
 
 Krótki wynik przyłóżkowy nie jest opisem życia codziennego. W podejściu ICF WHO odróżnia funkcje i struktury ciała, aktywność oraz uczestnictwo, a także uwzględnia środowisko.¹¹ Na tym warsztacie nie wyznaczamy kwalifikatorów ani nie obliczamy wyniku WHODAS z opisu jednego zdarzenia. Wykorzystujemy ramy ICF do uporządkowania faktów i wskazania, jakiej informacji nadal brakuje.
