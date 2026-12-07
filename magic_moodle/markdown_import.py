@@ -15,7 +15,8 @@ from markdown_it import MarkdownIt
 from markdown_it.token import Token
 
 
-MODULE_RE = re.compile(r"^Moduł\s+(\d+)(?:\.\s*|\s+)(.+?)\s*$", re.IGNORECASE)
+# A dotted module identifier is not an integer followed by a title.
+MODULE_RE = re.compile(r"^Moduł\s+(\d+)(?:\.(?!\d)\s*|\s+)(.+?)\s*$", re.IGNORECASE)
 # A third contiguous numeric component is a subsection, not a lesson title.
 TOPIC_RE = re.compile(r"^(\d+)\.(\d+)(?:\.(?!\d+(?:[.\s]|$))\s*|\s+)(.+?)\s*$")
 TOPIC_HEADING_TAGS = {"h2", "h3", "h4", "h5", "h6"}

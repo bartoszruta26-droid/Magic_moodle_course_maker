@@ -967,3 +967,26 @@ def test_module_without_period_still_requires_heading_level_two(tmp_path):
     with pytest.raises(MarkdownImportError, match=r"Wiersz 1: moduł 1 wymaga nagłówka H2"):
         import_markdown_course(outline, tmp_path / "out")
     assert not (tmp_path / "out").exists()
+
+
+@pytest.mark.parametrize("heading", [
+    "### Moduł 1.2 Uwagi warsztatowe",
+    "### **Moduł 1.2** [Uwagi](https://example.test/outline)",
+    "## Moduł 1.2. Uwagi",
+])
+def test_outline_does_not_read_dotted_module_number_as_integer_with_title(tmp_path, heading):
+    root = tmp_path / "source"
+    root.mkdir()
+    outline = root / "course.md"
+    outline.write_text(
+        f"{heading}\n\n## Moduł 1. 2026 w praktyce\n\n### 1.1 Anatomia\n",
+        encoding="utf-8",
+    )
+    (root / "1_1_anatomia.md").write_text("Treść testu.\n", encoding="utf-8")
+
+    report = import_markdown_course(outline, tmp_path / "out")
+    assert report["modules"] == report["activities_created"] == 1
+    assert report["sections"] == [{
+        "module": 1, "title": "2026 w praktyce", "topics_in_outline": 1, "activities_created": 1
+    }]
+    assert report["activities"][0]["activity_ref"] == "book-1-1-anatomia"
