@@ -71,6 +71,21 @@ Ocena jakości nie jest oceną zdrowia płuc. W standardzie technicznym ATS/ERS 
 
 **Ćwiczenie:** w [karcie jakości serii](materialy/4_2_karta_jakosci_serii.csv) wskaż, dla którego parametru i zestawu nadano literę. Przepisz jedno błędne zdanie z raportu, dodając ograniczenie, np. „Dla FVC w serii po leku nie uzyskano użytecznej wartości”. Przykłady nie odtwarzają pełnej tabeli ATS/ERS ani nie zastępują odrębnych kryteriów dla małych dzieci. O dalszej interpretacji rzeczywistego raportu decyduje uprawniony zespół zgodnie z lokalną procedurą.
 
+### 4.2.C. Początek wydechu: BEV nie jest objętością pierwszej sekundy
+
+**Cel:** odczytać z gotowego raportu, czy oceniono początek konkretnego manewru, a nie rozpoznawać chorobę z samej krzywej. W standardzie ATS/ERS [1] początek używany do pomiaru czasu wyznacza się na krzywej objętość–czas przez ekstrapolację. BEV to objętość wydechowa od maksymalnego napełnienia płuc do tak wyznaczonego punktu zerowego. Jest ona już uwzględniona w raportowanych objętościach, nie jest dodatkową wartością do odejmowania od FEV₁. Zbyt duża BEV wskazuje na niespełnienie kryterium początku; nie jest nazwą choroby.
+
+W tabeli 7 [1] BEV nie może przekraczać **większej** z dwóch wartości: 5% FVC danego manewru albo 0,100 l. W ćwiczeniu sprawdzamy tylko ten jeden warunek. Jego spełnienie nie oznacza, że spełniono pozostałe wymagania dla FEV₁ lub FVC. Jeśli raport nie podaje danych dla konkretnego manewru, nie przenoś wartości z innej krzywej, najlepszego wyniku zbiorczego ani z serii po leku.
+
+| Karta | Fikcyjny zapis | Wniosek dotyczący kryterium początku |
+| --- | --- | --- |
+| BE1 | FVC manewru 3,00 l, BEV 0,12 l. | Granica to 0,15 l. Wartość nie przekracza granicy; nie przesądza o jakości całego manewru. |
+| BE2 | FVC manewru 1,60 l, BEV 0,10 l. | Większa wartość to 0,100 l, a nie 0,080 l. Przy dokładnych liczbach ćwiczeniowych zachodzi równość, a nie przekroczenie. Zaokrąglony realny wydruk może nie pozwalać rozstrzygnąć granicy. |
+| BE3 | FVC manewru 2,00 l, BEV 0,14 l. | Przekroczono 0,100 l. Kryterium dotyczy obu parametrów dla tego manewru; nie przesądza o innych próbach z serii. |
+| BE4 | Widnieje FVC zbiorcza z serii przed lekiem i BEV innej krzywej po leku. | Nie twórz pary z obu liczb. Wskaż brak powiązania BEV i FVC dla jednej próby. |
+
+**Ćwiczenie:** [karta początku spirometrii (CSV)](materialy/4_2_karta_poczatku_spirometrii.csv). Zapisz identyfikowalną parę danych, granicę jednego kryterium i jedno zdanie o tym, czego wniosek nie obejmuje. Korzystaj z podanych danych, bez wykonywania prób na uczestnikach. Źródło [1], tabela 7 i rycina 1: [pełny tekst standardu ATS/ERS](https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/), odczyt 7 XII 2026.
+
 ## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
 
 Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.

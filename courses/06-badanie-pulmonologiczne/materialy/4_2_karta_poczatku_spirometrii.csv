@@ -1,0 +1,5 @@
+id,fvc_l,bev_l,powiazanie,granica_l,wniosek
+BE1,3.00,0.12,Ten sam manewr,0.150,Nie przekracza granicy; inne kryteria nieocenione
+BE2,1.60,0.10,Ten sam manewr,0.100,Równość przy dokładnych danych ćwiczeniowych
+BE3,2.00,0.14,Ten sam manewr,0.100,Przekracza granicę dla tego manewru
+BE4,,,Wartości z odrębnych serii,,Brak dopasowania wartości do jednej próby
