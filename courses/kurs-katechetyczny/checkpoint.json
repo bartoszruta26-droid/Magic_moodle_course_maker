@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-07T03:32:26.832Z",
+  "lastUpdatedUtc": "2026-12-07T04:33:35.465Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "b5abc5a73d39849543cd55b740195628869213a9",
+  "verifiedContentHead": "cdac627ef673e361e5afa821f2cfcc17edb3b72a",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6.11",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "9f0db1cb47b3497e76cdb6e80bae97d33a07af31",
+    "baseline": "9f16401cac8098716f410aa3e6e9f728b31a44ab",
     "baselineCi": "not rerun",
-    "mediaMetadataVerifiedNew": 0,
+    "mediaMetadataVerifiedNew": 1,
     "lessonMedia": {
       "2.2": 10,
       "2.3": 10,
@@ -22,7 +22,7 @@
       "2.6": 2,
       "2.7": 2,
       "2.8": 10,
-      "2.9": 1
+      "2.9": 2
     },
     "mediaPlayback": {
       "1038667317": "public Vimeo; first ~5.5 seconds progressed, English auto-caption track and timestamped transcript present; no full audio or syncing review; Spanish caption variant not counted",
@@ -42,7 +42,8 @@
       "PR II/1997/1/207H": "PL MP3 59:34; date discrepancy in catalogue noted; official Polish text no. 5, playback/captions/reuse not verified",
       "PR II/1979/1/005H": "JP2online PL MP3 37:11, place field discrepancy; PL text N/2/1/544; no playback, synchronisation, captions or reuse confirmed",
       "PR II/1979/1/048H": "JP2online PL MP3 42:42; separate PL text N/2/1/547, differing heading date noted. Playback, captions and reuse not verified.",
-      "PR II/1987/1/115H": "PL MP3 49:33 whole item, metadata only, official Polish text sections 6–7; playback/captions/reuse not verified."
+      "PR II/1987/1/115H": "PL MP3 49:33 whole item, metadata only, official Polish text sections 6–7; playback/captions/reuse not verified.",
+      "PR II/1983/1/072H": "JP2online / Polish Radio, PL MP3 55:14 whole including Angelus; Polish separate text no. 8 and AAS; metadata only, no playback, timing, captions or reuse confirmed."
     },
     "giftValidatedNew": 0,
     "giftValidatedBankTotal": 20,
@@ -126,23 +127,23 @@
         "audio": 9
       },
       "2.9": {
-        "chars": 56049,
+        "chars": 58826,
         "tables": 20,
         "mermaid": 3,
         "mermaidRendered": false,
         "svg": 0,
         "gift": 20,
-        "references": 15,
+        "references": 16,
         "cases": 83,
         "videos": 0,
-        "audio": 1,
-        "state": "partial; §5.20 niezależność pomocy i partnerstwo; 4 PCP, HTML/CSV/GIFT; Mermaid strukturalnie, nie renderowano. Niezależna recenzja i Moodle otwarte."
+        "audio": 2,
+        "state": "partial; §5.1.1 and second audio (PL text alternative); HTML and GIFT/XML. Independent review, playback, rights and Moodle pending."
       }
     },
     "contentCi": "not run for this revision",
     "giftValidatedBankScope": "2.9 only; 60 feedback entries checked; GIFT unchanged",
-    "startedAtUtc": "2026-12-07T03:31:09.684Z",
-    "deadlineAtUtc": "2026-12-07T04:06:09.684Z",
+    "startedAtUtc": "2026-12-07T04:32:26.479Z",
+    "deadlineAtUtc": "2026-12-07T05:07:26.479Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1
   },
@@ -228,7 +229,8 @@
     "64e5406a975d0780269b54c7e83d2606e2977a3d",
     "998b2b74248c269f6b2a2802ea11cc2cff25767e",
     "2579606ca423222c89403544430bdbdd5b93dfb4",
-    "b5abc5a73d39849543cd55b740195628869213a9"
+    "b5abc5a73d39849543cd55b740195628869213a9",
+    "cdac627ef673e361e5afa821f2cfcc17edb3b72a"
   ],
   "references": [
     "course.md",
@@ -238,10 +240,10 @@
   ],
   "blobs": {
     "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "a7a1f24f647cc9266298092d1a283ca449b8b1ac",
-    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "d5291e4ad1f0dc7d5142f415ef3c7e7e01d1a5ce",
+    "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "90e2a30cf3172b919d7dd9ab468c30340ce1c5a7",
     "courses/kurs-katechetyczny/course.md": "726f8bbe4e3e7b7ac7f42b5a6e5f1d7c04c267e2",
     "courses/kurs-katechetyczny/assets/02_08_karta_bloni_1979.csv": "fb12907f063ce7706b31bdb30f0f5f6802174db5",
-    "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "eaaeaae31d2032ed2eeb5b68b37f1d697505e3bd",
+    "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "6f1dbd8433bfee599efd4c79d990d08c4e205df9",
     "courses/kurs-katechetyczny/assets/02_09_karta_decyzji_spolecznej.csv": "ab8cad7edc8c1da64f80032c3ed4e0c0fd8a82e4",
     "courses/kurs-katechetyczny/question-bank/02_09.gift": "796cb83f02dd414e6e36fe985e6aebe63d01cd19",
     "courses/kurs-katechetyczny/assets/02_09_karta_godnosci_pracy.csv": "64a648aa0ba5ce0ec1b1e0e25f85d9a0a7b584fe",
@@ -265,6 +267,6 @@
     "courses/kurs-katechetyczny/assets/02_09_karta_rzeczywistego_odpoczynku.csv": "316d27b86a0e675fdad5da3527dc279821c972f0",
     "courses/kurs-katechetyczny/assets/02_09_karta_niezaleznosci_pomocy.csv": "5d906d3d2267a8b6be42ddb920d312276f9ea898"
   },
-  "operationKey": "KATE-20261207T0330Z-2.9-5.20",
+  "operationKey": "KATE-20261207T0430Z-2.9-5.1.1",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
