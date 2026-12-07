@@ -155,6 +155,7 @@ def load_course(root: str | Path) -> Course:
 
     sections_root = _safe_path(root, "sections", "Katalog sekcji")
     sections: list[Section] = []
+    seen_section_configs: dict[str, Path] = {}
     if sections_root.exists():
         if not sections_root.is_dir():
             raise CourseLoadError("Katalog sections musi być katalogiem.")
@@ -172,6 +173,13 @@ def load_course(root: str | Path) -> Course:
             ):
                 raise CourseLoadError(f"{config_path}: pole 'id' musi być niepustym tekstem lub liczbą całkowitą.")
             section_id = str(raw_section_id)
+            relative_config = config_path.relative_to(root)
+            if section_id in seen_section_configs:
+                raise CourseLoadError(
+                    f"{relative_config}: powtórzony identyfikator sekcji {section_id!r}; "
+                    f"pierwsza deklaracja: {seen_section_configs[section_id]}."
+                )
+            seen_section_configs[section_id] = relative_config
             section_name = section_raw.get("name", section_path.name)
             if not isinstance(section_name, str) or not section_name.strip():
                 raise CourseLoadError(f"{config_path}: pole 'name' musi być tekstem.")

@@ -1047,3 +1047,29 @@ def test_loader_reports_incomplete_declared_section_order(tmp_path):
         config_path.write_text(yaml.safe_dump(config), encoding="utf-8")
         with pytest.raises(CourseLoadError, match="source_section_order"):
             load_course(destination)
+
+
+@pytest.mark.parametrize("declared_order", [False, True])
+def test_loader_reports_duplicate_normalized_section_identity(tmp_path, declared_order):
+    from magic_moodle.loader import CourseLoadError
+
+    root = tmp_path / "draft"
+    (root / "sections" / "01-left").mkdir(parents=True)
+    (root / "sections" / "02-right").mkdir()
+    config = "course:\n  full_name: Kurs testowy\n  short_name: TEST\n"
+    if declared_order:
+        config += "metadata:\n  source_section_order: ['7', '8']\n"
+    (root / "course.yaml").write_text(config, encoding="utf-8")
+    (root / "sections" / "01-left" / "section.yaml").write_text(
+        "id: 7\nname: Historia\n", encoding="utf-8")
+    second = root / "sections" / "02-right" / "section.yaml"
+    second.write_text("id: '7'\nname: Historia\n", encoding="utf-8")
+
+    with pytest.raises(CourseLoadError, match=r"powtórzony identyfikator sekcji '7'") as error:
+        load_course(root)
+    assert "01-left/section.yaml" in str(error.value)
+    assert "02-right/section.yaml" in str(error.value)
+
+    second.write_text("id: '8'\nname: Historia\n", encoding="utf-8")
+    course = load_course(root)
+    assert [(s.id, s.name) for s in course.sections] == [("7", "Historia"), ("8", "Historia")]
