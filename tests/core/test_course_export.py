@@ -1175,3 +1175,33 @@ def test_loader_permits_ref_reuse_across_types_and_sections(tmp_path):
     assert [[(a["type"], a["ref"]) for a in s["activities"]] for s in manifest["sections"]] == [
         [("page", "page.md"), ("label", "page.md")], [("page", "page.md")],
     ]
+
+
+def test_book_export_respects_legacy_chapter_id_alias_before_reexport(tmp_path):
+    import pytest
+    import yaml
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    config = book / "book.yaml"
+    destination = tmp_path / "manifest.json"
+    first = {"title": "Wstęp", "content": "Pierwsza treść", "id": " krok-1 "}
+    second = {"title": "Rozwinięcie", "content": "Druga treść",
+              "source_id": "krok-2", "id": "krok-1"}
+
+    def export(chapters):
+        config.write_text(yaml.safe_dump({"book": {"chapters": chapters}}), encoding="utf-8")
+        export_course_json(load_course(source), destination)
+
+    export([first, second])
+    baseline = destination.read_bytes()
+    item = json.loads(baseline)["sections"][0]["activities"][0]
+    assert item["resource"]["chapters"] == [first, second]
+
+    for duplicate in ({"source_id": "krok-1"}, {"id": "krok-1"}):
+        conflicting = {key: value for key, value in second.items() if key not in {"id", "source_id"}}
+        with pytest.raises(ValueError, match=r"powtórzony source_id.*krok-1"):
+            export([first, {**conflicting, **duplicate}])
+        assert destination.read_bytes() == baseline
+        assert not list(tmp_path.glob(".manifest.json.*.tmp"))

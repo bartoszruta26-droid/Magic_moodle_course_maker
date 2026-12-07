@@ -67,9 +67,9 @@ def _require_export_content(activity: Activity) -> None:
                 raise ValueError(
                     f"Książka {activity.ref!r}: subchapter rozdziału nr {index} musi być wartością logiczną."
                 )
-            # Compare explicit identities as the publish planner does, while
-            # preserving their original values and not inventing IDs from titles.
-            explicit_id = chapter.get("source_id")
+            # Apply the same alias precedence as the publish planner without
+            # rewriting either field or inventing explicit IDs from titles.
+            explicit_id = chapter.get("source_id", chapter.get("id"))
             if isinstance(explicit_id, str) and explicit_id.strip():
                 source_key = explicit_id.strip()
                 if source_key in chapter_source_ids:
