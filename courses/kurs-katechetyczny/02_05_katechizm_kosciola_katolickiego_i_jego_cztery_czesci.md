@@ -474,6 +474,19 @@ Wersja sprawdzająca pracę samodzielną: poproś o poprawę innego zdania z ide
 
 **Ćwiczenie:** w [karcie miejsca liturgii (CSV)](assets/02_05_karta_miejsca_liturgii.csv) zapisz właściwe pojęcie, numer punktu i wniosek, którego tekst nie uzasadnia. W ostatnim zdaniu rozróżnij znaczenie teologiczne miejsca od decyzji regulowanej porządkiem konkretnej celebracji. Ćwiczenie nie udziela upoważnienia do wykonywania posług ani do wybierania miejsca celebracji.
 
+### 4.21. Chrzest, pojednanie i próg kościoła
+
+**Cel:** rozróżnić miejsce związane z sakramentem, znak przypomnienia i symbol. [KKK 1185–1186](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1/iv_where_is_the_liturgy_celebrated.html) łączy początek zgromadzenia Ludu Bożego z chrztem, a odnowę życia chrzcielnego z pokutą. Wymienia miejsce celebrowania chrztu i znak przypominający obietnice chrzcielne. Próg kościoła objaśnia natomiast jako symbol przejścia i drogi ku domowi Ojca. Te stwierdzenia nie sprowadzają wszystkich miejsc i znaków do tej samej funkcji.
+
+| Karta | KKK | Fikcyjna sytuacja | Odczyt |
+| --- | --- | --- | --- |
+| CP1 | 1185 | Ktoś nazywa miejsce celebracji chrztu i zbiornik wody święconej jedną funkcją. | Odróżnij miejsce celebracji od znaku przypomnienia obietnic chrzcielnych. |
+| CP2 | 1185 | W opisie wnętrza uwzględniono chrzest, ale pominięto pojednanie. | Wskaż, że odnowa życia chrzcielnego ma w tekście związek z pokutą i przyjęciem przebaczenia. |
+| CP3 | 1185 | Zwiedzający ocenia wnętrze tylko według walorów ekspozycyjnych. | Zwróć uwagę na ciszę i skupienie, których potrzebę wskazuje Katechizm, niezależnie od oceny estetycznej. |
+| CP4 | 1186 | Prowadzący mówi, że samo przekroczenie progu dokonuje tego, co chrzest. | Próg ma tu znaczenie symboliczne. Nie utożsamiaj wejścia do budynku z sakramentem. |
+
+**Ćwiczenie:** w [karcie chrztu, pojednania i progu (CSV)](assets/02_05_karta_prog_chrzest_pojednanie.csv) przypisz każdemu opisowi kategorię, numer punktu i jedno ograniczenie. Zapisz własnymi słowami, dlaczego przestrzeń skupienia nie jest tylko dodatkiem estetycznym. Używaj fikcyjnych opisów, bez relacjonowania cudzej spowiedzi. Ćwiczenie nie ustala norm wyposażenia konkretnego kościoła.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciola_katolickiego.md) zawiera już materiał Vatican News o rocznicy Katechizmu; w 2.5 użyj go pomocniczo do rozpoznania gatunku, **nie licz jako nowego filmu**. Metadane wydawcy potwierdzono w poprzednim przebiegu, nie potwierdzono odtwarzania i napisów. Alternatywa: `Fidei depositum` nr 3 oraz KKK 13–17. Uczestnik odpowiada na pytanie o cztery powiązane części na podstawie tych tekstów, nie na podstawie opisu filmu ani daty obchodów. Poniżej podano odrębne pomoce dla poszczególnych pracowni.
