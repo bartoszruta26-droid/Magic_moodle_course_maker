@@ -67,6 +67,21 @@ W [standardzie ERS/ATS, tabela 3](https://publications.ersnet.org/highwire/marku
 
 **Ćwiczenie:** [karta różnicy DLCO (CSV)](materialy/4_6_karta_roznicy_dlco.csv). W RD1 wpisz osobno różnicę i średnią, a w RD2 wyjaśnij, dlaczego samo zaokrąglenie wyniku nie może przesądzać o kryterium. W RD3 rozdziel podobieństwo liczb od statusu jakości, zob. § 4.6.2.1. W RD4 odnotuj, czego brakuje do oceny powtarzalności w każdej sesji, nie przesądzając, czy nastąpiła rzeczywista zmiana między wizytami. Przykłady uczą odczytu technicznego raportu, nie rozpoznania ani decyzji o ponownym badaniu.
 
+### 4.6.2.4. Wynik do raportu i ostrzeżenie o jakości sesji to dwa pola
+
+**Cel ćwiczenia:** po zakończonej technicznie sesji ustalić, którą liczbę można opisać na podstawie manewrów klasy A oraz czy wykazano powtarzalność. [Standard ERS/ATS, tabela 3 i część o kontroli jakości](https://publications.ersnet.org/content/erj/49/1/1600016.full.pdf#page=22) [1] rozróżnia pełnowartościową parę od sesji suboptymalnej. Jeżeli mimo powtórzeń udało się uzyskać tylko jeden manewr A, podaje się wynik tego manewru z uwagą o jakości. Jeżeli są co najmniej dwa A, ale nie są powtarzalne, podaje się średnią z akceptowalnych manewrów i zaznacza brak powtarzalności. W obu sytuacjach podanie wartości nie oznacza potwierdzenia jakości sesji.
+
+| Karta | Wyniki z jednej sesji (mL/min/mmHg) | Wartość raportowana z manewrów A | Uwaga jakościowa |
+| --- | --- | ---: | --- |
+| WS1 | A 18,0; A 19,0 | 18,5 | Akceptowalna i powtarzalna para. |
+| WS2 | A 18,0; A 22,0 | 20,0 | Wynik ze średniej dwóch A, ale para nie jest powtarzalna. |
+| WS3 | A 18,0; B 19,0 | 18,0 | Jeden A; nie uśredniaj z B ani nie wpisuj powtarzalności na podstawie podobieństwa liczb. |
+| WS4 | Na skróconym wydruku podano 18,5, bez klas prób | Nie da się zweryfikować podstawy wartości | Odszukaj pełny raport; nie przypisuj ani klasy A, ani powtarzalności. |
+
+**Ćwiczenie:** [karta wyniku sesji DLCO (CSV)](materialy/4_6_karta_wyniku_sesji_dlco.csv). Zapisz osobno liczbę, liczbę akceptowalnych manewrów i uwagę dla osoby interpretującej. W WS2 i WS3 nie zastępuj uwagi oceną „wynik prawidłowy”. WS4 oznacza brak dokumentacji na wydruku, a nie dowód, że nie było żadnego manewru A. Ćwiczenie nie dotyczy wyboru wyniku w sesji z udokumentowanym brakiem wszystkich manewrów A; tę sytuację rozpatruje się odrębnie według całego standardu i procedury pracowni.
+
+Przykłady są fikcyjne. Nie wskazują rozpoznania ani nie rozstrzygają, czy daną osobę należy zbadać ponownie.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.

@@ -238,7 +238,7 @@
 - Interpretacja obniżonej i podwyższonej DLCO
 - Korekta wyniku i ograniczenia metody
 
-[Otwórz szkic 4.6](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md) · [Karta odczytu raportu DLCO (CSV)](materialy/4_6_karta_raportu_dlco.csv) · [Karta jakości manewrów (CSV)](materialy/4_6_karta_powtarzalnosci_dlco.csv) · [6 pytań GIFT](question-bank/4_6.gift) · [Karta jednostek i odniesienia DLCO (CSV)](materialy/4_6_karta_jednostek_i_odniesienia_dlco.csv) · [Karta kryterium objętości wdechu (CSV)](materialy/4_6_karta_kryterium_objetosci_wdechu.csv) · [Karta różnicy DLCO (CSV)](materialy/4_6_karta_roznicy_dlco.csv)
+[Otwórz szkic 4.6](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md) · [Karta odczytu raportu DLCO (CSV)](materialy/4_6_karta_raportu_dlco.csv) · [Karta jakości manewrów (CSV)](materialy/4_6_karta_powtarzalnosci_dlco.csv) · [6 pytań GIFT](question-bank/4_6.gift) · [Karta jednostek i odniesienia DLCO (CSV)](materialy/4_6_karta_jednostek_i_odniesienia_dlco.csv) · [Karta kryterium objętości wdechu (CSV)](materialy/4_6_karta_kryterium_objetosci_wdechu.csv) · [Karta różnicy DLCO (CSV)](materialy/4_6_karta_roznicy_dlco.csv) · [Karta wyniku sesji DLCO (CSV)](materialy/4_6_karta_wyniku_sesji_dlco.csv)
 
 ### 4.7. Próby wysiłkowe i testy funkcjonalne
 

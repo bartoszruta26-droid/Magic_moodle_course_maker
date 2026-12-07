@@ -1,0 +1,5 @@
+id,jednostka,proba_1,klasa_1,proba_2,klasa_2,liczba_a,wartosc_z_a,status_powtarzalnosci
+WS1,mL/min/mmHg,18.0,A,19.0,A,2,18.5,potwierdzona
+WS2,mL/min/mmHg,18.0,A,22.0,A,2,20.0,nieuzyskana
+WS3,mL/min/mmHg,18.0,A,19.0,B,1,18.0,nieuzyskana
+WS4,mL/min/mmHg,,,,,,,brak danych do weryfikacji
