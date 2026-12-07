@@ -590,6 +590,20 @@ WHODAS 2.0 opisuje trudności w funkcjonowaniu w okresie ostatnich 30 dni. To in
 **Ćwiczenie:** uzupełnij [kartę punktów i percentyla (CSV)](materialy/16_3_karta_whodas_punkty_i_percentyl.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_punkty_i_percentyl.gift). W każdej karcie wskaż, która liczba pochodzi ze skali, która z tabeli odniesienia i czego jeszcze potrzebujesz do porównania. Przykład nie służy do samodzielnej oceny ani rozpoznania.
 
 
+### 8.4.10. WHODAS 2.0: wywiad 12+24 a niepełny formularz
+
+**Cel:** rozróżnić pozycje niezadane zgodnie z adaptacyjną ścieżką od pytań, które pozostały bez odpowiedzi. [Podręcznik WHO, rozdział 2, „12+24-item version”](https://iris.who.int/bitstream/handle/10665/43974/9789241547598_eng.pdf#page=25) opisuje odrębny tryb prowadzenia wywiadu lub badania wspomaganego komputerowo. Dalsza część zależy od odpowiedzi w części wstępnej. Mniejsza liczba zapisanych odpowiedzi może być zamierzonym wynikiem tej ścieżki, ale bez zapisu jej przebiegu nie można tego stwierdzić z samego eksportu.
+
+| Karta | Fikcyjna dokumentacja | Właściwy zapis |
+| --- | --- | --- |
+| WAD1 | Zapisano tryb 12+24 i udokumentowano, że odpowiedzi w części wstępnej nie uruchomiły dodatkowych pytań w niektórych domenach. | To nie są brakujące odpowiedzi na zadane pytania. Zapisz, że dalsza część nie została uruchomiona według reguły formularza. |
+| WAD2 | Rozszerzony blok był wskazany w wywiadzie 12+24, ale rozmowę przerwano przed jego ukończeniem. | Odróżnij przerwany blok od bloku prawidłowo pominiętego. Zachowaj przyczynę niepełności; nie dopisuj odpowiedzi. |
+| WAD3 | Dwa zapisy mają po 12 odpowiedzi. Pierwszy to wersja krótka, drugi to udokumentowany tryb adaptacyjny bez rozszerzenia. | Ta sama liczba odpowiedzi nie identyfikuje trybu. Zachowaj nazwę wersji i sposób administracji w obu zapisach. |
+| WAD4 | Wyeksportowano część pól, lecz nie zachowano wersji, przebiegu pytań ani reguły pomijania. | Nie odtwarzaj ścieżki z liczby pustych pól. Zapisz, czego nie wiadomo, i wróć do źródłowej dokumentacji. |
+
+**Ćwiczenie:** uzupełnij [kartę trybu adaptacyjnego (CSV)](materialy/16_3_karta_whodas_tryb_adaptacyjny.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_tryb_adaptacyjny.gift). Zaznacz osobno wersję, zaplanowane pominięcie, niewykonanie i brak danych o przyczynie. Karty nie przytaczają pytań WHO, nie służą punktowaniu, samodzielnej ocenie ani rozpoznawaniu.
+
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.

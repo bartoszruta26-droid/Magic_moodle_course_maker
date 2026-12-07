@@ -1,0 +1,11 @@
+::NEURO_16_3_WAD_01::W dokumentacji 12+24 blok nie został zadany zgodnie z regułą formularza. Jak go opisać? {
+=Jako blok nieuruchomiony według udokumentowanej ścieżki.#To nie jest odpowiedź na pytanie, które zadano.
+~Jako przerwany blok bez informacji o przyczynie.#Przyczynę udokumentowano.
+~Jako zestaw samodzielnie dopisanych odpowiedzi.#Nie uzupełniamy źródłowego zapisu.
+}
+
+::NEURO_16_3_WAD_02::Dwie karty mają po 12 odpowiedzi. W pierwszej zapisano wersję krótką, w drugiej adaptacyjną 12+24 bez rozszerzenia. Co przekazać? {
+=Różne tryby mimo tej samej liczby odpowiedzi.#Wersję zapisuje się oddzielnie od liczby odpowiedzi.
+~Ten sam tryb, gdyż liczba odpowiedzi wystarcza.#Liczba nie określa wersji.
+~Drugą kartę trzeba nazwać formularzem przerwanym.#Brak rozszerzenia zgodnie z regułą nie oznacza przerwania.
+}

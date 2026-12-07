@@ -1,0 +1,5 @@
+karta;fikcyjna_dokumentacja;wlasciwy_zapis
+"WAD1";"Zapisano tryb 12+24 i udokumentowano, że odpowiedzi w części wstępnej nie uruchomiły dodatkowych pytań w niektórych domenach.";"To nie są brakujące odpowiedzi na zadane pytania. Zapisz, że dalsza część nie została uruchomiona według reguły formularza."
+"WAD2";"Rozszerzony blok był wskazany w wywiadzie 12+24, ale rozmowę przerwano przed jego ukończeniem.";"Odróżnij przerwany blok od bloku prawidłowo pominiętego. Zachowaj przyczynę niepełności; nie dopisuj odpowiedzi."
+"WAD3";"Dwa zapisy mają po 12 odpowiedzi. Pierwszy to wersja krótka, drugi to udokumentowany tryb adaptacyjny bez rozszerzenia.";"Ta sama liczba odpowiedzi nie identyfikuje trybu. Zachowaj nazwę wersji i sposób administracji w obu zapisach."
+"WAD4";"Wyeksportowano część pól, lecz nie zachowano wersji, przebiegu pytań ani reguły pomijania.";"Nie odtwarzaj ścieżki z liczby pustych pól. Zapisz, czego nie wiadomo, i wróć do źródłowej dokumentacji."
