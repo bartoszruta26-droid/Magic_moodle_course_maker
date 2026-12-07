@@ -487,6 +487,19 @@ Wersja sprawdzająca pracę samodzielną: poproś o poprawę innego zdania z ide
 
 **Ćwiczenie:** w [karcie chrztu, pojednania i progu (CSV)](assets/02_05_karta_prog_chrzest_pojednanie.csv) przypisz każdemu opisowi kategorię, numer punktu i jedno ograniczenie. Zapisz własnymi słowami, dlaczego przestrzeń skupienia nie jest tylko dodatkiem estetycznym. Używaj fikcyjnych opisów, bez relacjonowania cudzej spowiedzi. Ćwiczenie nie ustala norm wyposażenia konkretnego kościoła.
 
+### 4.22. Jedność misterium i różnorodność rytów
+
+**Cel:** rozróżnić wspólne misterium paschalne od różnorodnych form jego celebracji. [KKK 1200–1204](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2.index.html) przedstawia tradycje liturgiczne jako różne sposoby celebrowania jednego misterium Chrystusa. Tradycja liturgiczna to więcej niż dobór języka, melodii lub stroju. Katechizm wymienia między innymi tradycje łacińską, bizantyjską i ormiańską; w tradycji łacińskiej podaje obok rytu rzymskiego także przykład rytu ambrozjańskiego. Nie traktuj listy przykładów jako rankingu.
+
+| Karta | Fikcyjna sytuacja | Odczyt do dyskusji |
+| --- | --- | --- |
+| JR1 | Porównano dwa opisy celebracji. Uczestnik zauważa odmienne gesty i wyciąga wniosek, że wspólnoty celebrują różne misteria. | KKK 1200: różnica formy nie wystarcza do takiego wniosku. Zapisz osobno **co** jest celebrowane i **jak** opisano celebrację. |
+| JR2 | Na slajdzie podpisano ryt ambrozjański jako „inną religię niż katolicyzm”, ponieważ nie jest rytem rzymskim. | KKK 1203 wymienia go jako przykład w obrębie tradycji łacińskiej. Popraw podpis, zamiast usuwać różnicę między rytami. |
+| JR3 | Dwa fragmenty nagrano w różnych językach, lecz urywki nie zawierają nazwy tradycji, miejsca ani kontekstu. | Nie identyfikuj rytu z samego języka. Oznacz brakujące dane i sprawdź opis źródła przed porównaniem. |
+| JR4 | Zespół pisze, że lokalne różnice są dozwolone bez względu na ich treść. | KKK 1204 łączy wyrażanie liturgii w kulturze z wiernością wspólnej wierze. Nie przenoś ćwiczenia na ocenę prawidłowości konkretnej celebracji. |
+
+**Ćwiczenie:** uzupełnij [kartę jedności i rytów (CSV)](assets/02_05_karta_jednosci_i_rytow.csv). W JR1 wypisz różnicę widoczną w opisie, następnie zapisz odrębny wniosek poparty wskazanym punktem Katechizmu. W JR3 pozostaw pole nierozstrzygnięte, jeśli metryki nie da się ustalić. Materiał nie jest instrukcją celebracji ani rozstrzygnięciem przynależności konkretnej wspólnoty.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciola_katolickiego.md) zawiera już materiał Vatican News o rocznicy Katechizmu; w 2.5 użyj go pomocniczo do rozpoznania gatunku, **nie licz jako nowego filmu**. Metadane wydawcy potwierdzono w poprzednim przebiegu, nie potwierdzono odtwarzania i napisów. Alternatywa: `Fidei depositum` nr 3 oraz KKK 13–17. Uczestnik odpowiada na pytanie o cztery powiązane części na podstawie tych tekstów, nie na podstawie opisu filmu ani daty obchodów. Poniżej podano odrębne pomoce dla poszczególnych pracowni.
