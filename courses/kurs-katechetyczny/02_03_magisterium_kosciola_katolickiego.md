@@ -227,6 +227,19 @@ flowchart TD
 
 Za dobrze wykonaną pracę uznaj opis, który nie miesza daty wydarzenia z datą publikacji, zawiera właściwe rozróżnienie między tezą a normą i jasno pokazuje, jak źródło zostało sprawdzone. Pomyłka w przypisaniu jednej klasy nie powinna stać się oceną całego zaangażowania uczestnika. Pozwól poprawić kwalifikację po wskazaniu właściwego akapitu. Wariant tekstowy powinien umożliwiać dokładnie to samo ćwiczenie bez konieczności logowania do odtwarzacza, wyrażania zgody na śledzenie albo ujawniania prywatnych odpowiedzi.
 
+### 12.4. O co dokładnie pytamy: treść, argument czy sposób przedstawienia?
+
+Gdy tekst rodzi trudność, najpierw ustal, czego dotyczy pytanie. [Instrukcja *Donum veritatis*, nr 28–30](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19900524_theologian-vocation_pl.html) opisuje szczególny przypadek teologa, który mimo badania treści i jej uzasadnienia nadal ma poważną trudność wobec nauczania przedstawionego niedefinitywnie. Dokument rozróżnia problem dotyczący samego nauczania, argumentacji lub sposobu przedstawienia. Nr 29 zwraca uwagę na odczytanie treści, racji i celu oraz gotowość do ponownego zbadania własnego stanowiska. Nr 30 w określonym przypadku wskazuje zwrócenie się do właściwej władzy kościelnej w celu wyjaśnienia, a nie zastąpienie takiego dialogu naciskiem opinii publicznej.⁷
+
+| Karta | Fikcyjna sytuacja | Co jest przedmiotem pytania? | Następny krok redakcyjny |
+| --- | --- | --- | --- |
+| PP1 | Słuchacz dostrzega, że polski komentarz używa innego określenia niż oryginalny ustęp. | Sposób przedstawienia. | Porównaj ustęp i jego parafrazę; jeśli różnica pochodzi z materiału kursu, popraw komentarz bez przypisywania zmiany dokumentowi. |
+| PP2 | Kursant rozumie treść wniosku, ale pyta, jaką rolę w uzasadnieniu odgrywa przywołana przesłanka. | Argument. | Nazwij przesłankę i wskaż miejsca wymagające wyjaśnienia. Pytanie o uzasadnienie nie jest automatycznie odrzuceniem wniosku. |
+| PP3 | W studium dotyczącym teologa poważna trudność pozostaje po lekturze pełnego tekstu, sprawdzeniu jego rangi i zbadaniu odpowiedzi. | Treść twierdzenia. | W kontekście opisanym w dokumencie teolog przedstawia konkretną trudność właściwej władzy kościelnej. Konspekt nie rozstrzyga jej za tę władzę. |
+| PP4 | Redaktor uznaje brak odpowiedzi na pytanie w trakcie spotkania za dowód błędnego nauczania. | Brak danych do takiego wniosku. | Zaznacz, że pytanie wymaga źródła lub dalszego wyjaśnienia. Nie przekształcaj braku odpowiedzi w werdykt ani w ocenę uczestnika. |
+
+**Jak przeprowadzić ćwiczenie.** W [karcie CSV](assets/02_03_karta_przedmiotu_pytania.csv) podaj najpierw dokładny ustęp, potem jedno pytanie bez dopisywania intencji autorowi. Jeśli pytanie dotyczy dwóch poziomów, zapisz je w dwóch zdaniach. Porównaj PP1 z PP3: poprawienie cudzego streszczenia tekstu to inna czynność niż przedłożenie trwałej trudności co do samego twierdzenia. Oceniaj, czy uczestnik poprawnie nazwał przedmiot pytania, przywołał źródło i wskazał granicę odpowiedzi. Dokument adresuje określoną sytuację teologa; ta karta nie nakłada procedury na zwykłe pytania kursantów, nie ocenia ich sumienia i nie rozstrzyga sporów lub sankcji.
+
 ## 13. Granica między depozytem wiary a prywatnym świadectwem
 
 ### 13.1. Dwie różne funkcje: wyjaśnianie depozytu i rozeznawanie relacji
@@ -359,7 +372,7 @@ Wariant tekstowy do zajęć: porównaj [*Lumen gentium*, 25](https://www.vatican
 4. Kościół katolicki. Kodeks prawa kanonicznego, księga III, kan. 747–755 [Internet]. Watykan [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html.
 5. Jan Paweł II. Ad tuendam fidem: list apostolski motu proprio [Internet]. Watykan; 1998 maj 18 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_30061998_ad-tuendam-fidem.html.
 6. Kongregacja Nauki Wiary. Professio fidei i wyjaśnienie doktrynalne formuły końcowej, nr 5–10 [Internet]. Watykan; 1998 cze 29 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_1998_professio-fidei_en.html.
-7. Kongregacja Nauki Wiary. Donum veritatis: instrukcja o powołaniu teologa w Kościele, nr 23–24 [Internet]. Watykan; 1990 maj 24 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19900524_theologian-vocation_en.html.
+7. Kongregacja Nauki Wiary. Donum veritatis: instrukcja o powołaniu teologa w Kościele, nr 23–24, 28–30 [Internet]. Watykan; 1990 maj 24 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19900524_theologian-vocation_en.html. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19900524_theologian-vocation_pl.html), odczyt 7 XII 2026.
 8. Międzynarodowa Komisja Teologiczna. Sensus fidei in the life of the Church, nr 113–119 [Internet]. Watykan; 2014 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_20140610_sensus-fidei_en.html.
 9. Leon XIV. Słowo Boże w życiu Kościoła: audiencja generalna [Internet]. Watykan; 2026 lut 11 [cyt. 2026 gru 4]. Dostęp: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260211-udienza-generale.html.
 10. Vatican News. February 11, 2026 General Audience - Pope Leo XIV [wideo w Internecie]. YouTube; 2026 lut 11 [cyt. 2026 gru 4]. Dostęp: https://www.youtube.com/watch?v=UUk_6q7DgzY.
