@@ -426,6 +426,28 @@ Wersja sprawdzająca pracę samodzielną: poproś o poprawę innego zdania z ide
 
 **Ćwiczenie:** wybierz kartę i w [arkuszu obrazu i słowa (CSV)](assets/02_05_karta_obrazu_i_slowa.csv) zapisz: numer punktu KKK, zdanie wyjaśnienia i granicę wniosku. Przy pracy z reprodukcją oddziel to, co rzeczywiście można zobaczyć, od interpretacji oraz szczegółów pochodzących z tradycji artystycznej. Zakończ jednym zdaniem o związku znaku z konkretnym fragmentem Ewangelii. Nie jest to przewodnik do zatwierdzania wyposażenia liturgicznego ani urzędowy przekład Katechizmu. Podstawa: oficjalna edycja watykańska (EN), odczyt 7 XII 2026.
 
+### 4.17. Niedziela i rok liturgiczny
+
+**Cel:** rozróżnić cotygodniowy i doroczny rytm celebracji oraz wskazać ich wspólną treść. [KKK 1163–1171](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1/iii_when_is_the_liturgy_celebrated.html) odróżnia niedzielne zgromadzenie od dorocznego obchodu Paschy, ale nie rozdziela ich na dwa niezależne misteria. W niedzielę wspólnota słucha słowa i celebruje Eucharystię (1166–1167). W roku liturgicznym punktem odniesienia pozostaje Triduum paschalne (1168–1169), a święta Wcielenia odsłaniają inny wymiar tego samego misterium Chrystusa (1171). Rytm celebracji nie jest wyłącznie kolekcją historycznych dat.
+
+| Karta | KKK | Sytuacja szkoleniowa | Jak odczytać punkt? |
+| --- | --- | --- | --- |
+| CL1 | 1163 i 1166–1167 | Uczeń określa niedzielę wyłącznie jako wspomnienie rocznicy. | Niedziela jest cotygodniową celebracją misterium paschalnego, z Eucharystią w centrum. |
+| CL2 | 1168–1169 i 1171 | Prowadzący przedstawia Wielkanoc i Boże Narodzenie jako równoległe, niepowiązane cykle. | Triduum jest źródłem światła dla roku liturgicznego. Święta Wcielenia odsłaniają odrębny wymiar jednej tajemnicy zbawienia. |
+
+**Sprawdzenie rozumienia:** zapisz w dwóch zdaniach, co jest wspólne niedzieli i Wielkanocy oraz co odróżnia ich miejsce w kalendarzu. Nie wnioskuj z odpowiedzi o obowiązkach w konkretnej parafii ani o dacie Wielkanocy w danym obrządku. To pytania wymagające odrębnego źródła.
+
+### 4.18. Maryja i święci w roku liturgicznym
+
+**Cel:** oddzielić teologiczne znaczenie obchodu od opowieści biograficznej i odczytać obchód w odniesieniu do Chrystusa. [KKK 1172–1173](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1/iii_when_is_the_liturgy_celebrated.html) przedstawia Maryję w związku ze zbawczym dziełem Syna. Wspominając męczenników i innych świętych, Kościół głosi misterium paschalne urzeczywistnione w ich życiu. Katecheza może więc posłużyć się konkretnym przykładem życia, ale nie powinna zastępować tym przykładem wyjaśnienia, co wspólnota celebruje.
+
+| Karta | KKK | Sytuacja szkoleniowa | Jak odczytać punkt? |
+| --- | --- | --- | --- |
+| CL3 | 1172 | Uczennica odczytuje obchód maryjny jako niezależne od Chrystusa wydarzenie zbawcze. | Katechizm ukazuje Maryję w ścisłym związku z dziełem Syna i jako owoc odkupienia. |
+| CL4 | 1173 | Grupa sporządza biografię męczennika, ale pomija jej związek z liturgią. | Biografia to materiał pomocniczy. Liturgiczne wspomnienie ukazuje misterium paschalne w tych, którzy cierpieli i zostali uwielbieni z Chrystusem. |
+
+**Ćwiczenie redakcyjne:** wybierz dwie karty z [arkusza czasu liturgicznego (CSV)](assets/02_05_karta_czasu_liturgicznego.csv): jedną o niedzieli lub roku i jedną o Maryi lub świętych. Dla każdej zapisz numer punktu, jedno zdanie o brzmieniu tezy i granicę wniosku. Zakończ zdaniem wyjaśniającym wspólny punkt odniesienia. Oceniaj pracę ze źródłem, nie osobistą pobożność uczestnika. Podstawa: oficjalna edycja watykańska (EN), odczyt 7 XII 2026; tekst powyżej jest polską syntezą dydaktyczną.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciola_katolickiego.md) zawiera już materiał Vatican News o rocznicy Katechizmu; w 2.5 użyj go pomocniczo do rozpoznania gatunku, **nie licz jako nowego filmu**. Metadane wydawcy potwierdzono w poprzednim przebiegu, nie potwierdzono odtwarzania i napisów. Alternatywa: `Fidei depositum` nr 3 oraz KKK 13–17. Uczestnik odpowiada na pytanie o cztery powiązane części na podstawie tych tekstów, nie na podstawie opisu filmu ani daty obchodów. Poniżej podano odrębne pomoce dla poszczególnych pracowni.
