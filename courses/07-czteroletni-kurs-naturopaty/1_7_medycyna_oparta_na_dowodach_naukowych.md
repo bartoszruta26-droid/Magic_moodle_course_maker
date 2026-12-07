@@ -457,6 +457,21 @@ W [karcie zdarzeń i osób (CSV)](media/1_7_karta_zdarzen_i_osob.csv) uzupełnij
 
 **Ćwiczenie:** uzupełnij [kartę zmian w planie szkód (CSV)](media/1_7_karta_zmian_w_planie_szkod.csv). Oznacz osobno moment zmiany, powód i sposób wyboru wyniku; brak pola pozostaw jawny. Przykłady służą ocenie raportu, nie wyborowi terapii ani diagnozie.
 
+### 1.7.24.12. Czas obserwacji a częstość zdarzeń
+
+**Cel:** rozpoznać, czy raport liczy osoby z przynajmniej jednym zdarzeniem w określonym okresie, czy wszystkie zdarzenia na jednostkę obserwacji. [CONSORT Harms 2022, objaśnienia do 17a, 17a2 i 17c](https://www.bmj.com/content/381/bmj-2022-073725) zaleca rozróżnić te miary, zaznaczyć uwzględnienie nawrotów oraz podać różnice w czasie obserwacji lub narażenia i ich ujęcie w analizie.
+
+Odsetek osób z przynajmniej jednym zdarzeniem ma mianownik w **osobach** i wymaga wskazania horyzontu. Wskaźnik wszystkich zdarzeń może mieć mianownik w **osobotygodniach czasu pod ryzykiem**, jeśli tak określa go badanie. Przykładowo 100 osobotygodni może pochodzić od 25 osób obserwowanych przez cztery tygodnie lub od osób o różnych długościach obserwacji. Takiej częstości nie podstawia się za ryzyko w określonym terminie. Przeliczenie na osoboczas nie usuwa automatycznie różnic w wykrywaniu zdarzeń, momentach pomiaru ani w przyczynach wcześniejszego zakończenia obserwacji.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| OS1 | W każdej grupie 12 zdarzeń, także nawrotowych. Udokumentowano odpowiednio 200 i 400 osobotygodni pod ryzykiem. | 6 i 3 zdarzenia na 100 osobotygodni. Nie znamy odsetka osób, które miały zdarzenie. |
+| OS2 | 10 ze 100 osób zgłosiło objaw do tygodnia 4 w A; 10 ze 100 do tygodnia 12 w B. | Oba odsetki wynoszą 10%, lecz horyzonty są różne. Nie znamy porównania w tym samym tygodniu. |
+| OS3 | W 200 osobotygodniach 12 zdarzeń zgłosiło 8 spośród 50 osób; dostępny jest wspólny horyzont odczytu odsetka. | 6 zdarzeń na 100 osobotygodni i 16% osób. To różne miary tego samego zestawienia. |
+| OS4 | Obie grupy rozpoczęły badanie z 50 osobami. Jedna wcześniej przerywała obserwację; raport nie podaje czasu pod ryzykiem. | Nie zastępuj rzeczywistego czasu pod ryzykiem planowanym czasem badania pomnożonym przez liczbę osób. |
+
+**Ćwiczenie:** uzupełnij [kartę czasu obserwacji szkód (CSV)](media/1_7_karta_czasu_obserwacji_szkod.csv), wpisując do streszczenia licznik, mianownik, jednostkę, horyzont i jedną granicę wniosku. Gdy nie wiesz, czy raport liczy ponowne zdarzenia u tej samej osoby, wpisz „nie podano”. To ćwiczenie z lektury artykułów, nie podstawa wyboru leczenia.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
