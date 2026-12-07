@@ -238,6 +238,19 @@ Nie przenoś do przekazania samej liczby. [Tabela 4 standardu ERS/ATS](https://p
 
 **Ćwiczenie:** uzupełnij [kartę pozycji i wysiłku (CSV)](materialy/4_6_karta_pozycji_i_wysilku_dlco.csv). Odczytaj osobno pozycję, kontekst wysiłku i brakujące informacje. To analiza dokumentacji, nie instrukcja wykonywania wysiłku ani samodzielna interpretacja kliniczna.
 
+### 4.6.3.7. Tlen przed badaniem DLCO jako warunek pomiaru
+
+**Cel:** w raporcie rozdzielić informację o tlenie podawanym przed manewrem, opis standardowych warunków oraz to, czego nie udokumentowano. [Standard ERS/ATS, część „Patient condition”](https://publications.ersnet.org/content/erj%3A%3A%3A49%3A%3A%3A1%3A%3A%3A1600016.full.pdf#page=9) uzależnia warunek przygotowania dotyczący dodatkowego tlenu od akceptowalności klinicznej. W części o [interpretacji](https://publications.ersnet.org/content/erj%3A%3A%3A49%3A%3A%3A1%3A%3A%3A1600016.full.pdf#page=23) zwraca uwagę, że ciśnienie parcjalne tlenu wdychanego należy do czynników wpływających na wynik. Nie rozstrzygaj na podstawie pojedynczej liczby, w jakich warunkach wykonano badanie.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| TO1 | Raport pracowni wyraźnie podaje oddychanie powietrzem w okresie przygotowania. | Zachowaj potwierdzony warunek przy przekazaniu wyniku. Nie wyprowadzaj z niego informacji o terapii stosowanej w domu. |
+| TO2 | W raporcie odnotowano dodatkowy tlen w przygotowaniu i decyzję pracowni o zachowaniu podawania. | Zapisz to jako warunek tej próby; nie traktuj go jako błędu bez oceny pracowni ani jako powodu do samodzielnej zmiany leczenia. |
+| TO3 | Wydruk podaje DLCO i kontrolę jakości manewru. Nie zawiera informacji o dodatkowym tlenie przed próbą. | Zapisz „warunki dotyczące dodatkowego tlenu nieudokumentowane”. Akceptowalny manewr nie dowodzi standardowych warunków przygotowania. |
+| TO4 | Dwa wyniki pochodzą z różnych zapisów: w jednym podano powietrze, w drugim dodatkowy tlen w okresie przygotowania. | Zaznacz różnicę warunków i przekaż oba opisy pracowni. Nie przypisuj całej różnicy liczb zmianie stanu ani samemu tlenowi. |
+
+**Ćwiczenie:** [karta kontekstu tlenu (CSV)](materialy/4_6_karta_kontekstu_tlenu_dlco.csv). W każdej karcie zapisz osobno to, co potwierdza raport, oraz brak lub granicę wniosku. Materiał dotyczy czytania dokumentacji; nie jest instrukcją samodzielnego odłączania tlenu, zmiany jego przepływu ani organizowania badania poza pracownią.
+
 ## 4.6.4. Materiały audiowizualne i źródła internetowe
 
 [Omówienie standardu interpretacyjnego ERS/ATS](https://channel.ersnet.org/media-241-ersats-technical-standard-on-interpretive-strategies-for-routine-lung-function-tests), ERS Respiratory Channel, anglojęzyczna strona wydawcy. 6 XII 2026 potwierdzono tytuł i powiązanie z publikacją [2]. Nie potwierdzono odtwarzania, napisów ani praw do ponownego użycia. Zadanie nie wymaga nagrania: równoważny materiał stanowią tabela i opis procesu powyżej oraz rycina 11 w standardzie [2], bez kopiowania grafiki.

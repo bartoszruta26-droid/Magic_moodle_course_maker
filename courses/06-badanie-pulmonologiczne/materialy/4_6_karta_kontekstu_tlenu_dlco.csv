@@ -1,0 +1,5 @@
+id,zapis_przygotowania,co_potwierdzono,nieuprawniony_wniosek,co_przekazac
+TO1,Powietrze przed próbą,Warunek tej sesji,Brak tlenoterapii w domu,Zapis warunku
+TO2,Dodatkowy tlen przed próbą,Decyzja pracowni,Błąd lub konieczność zmiany terapii,Warunek i ograniczenie
+TO3,Brak opisu tlenu,Jedynie jakość manewru,Próba na pewno na powietrzu,Brak informacji
+TO4,Różne warunki dwóch sesji,Różnica w dokumentacji,Jedyna przyczyna różnicy DLCO,Oba opisy do oceny

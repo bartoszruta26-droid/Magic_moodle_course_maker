@@ -51,3 +51,9 @@
 ~Tylko różnicę liczbową jako poprawę w czasie.#Różnica nie jest wyłącznie dowodem zmiany w czasie.
 ~Ten sam opis warunków, bo oba wyniki to DLCO.#Nazwa parametru nie zastępuje metryki.
 }
+
+::PULMO_4_6_TO_01::Raport DLCO opisuje akceptowalny manewr, ale nie wspomina o dodatkowym tlenie przed badaniem. Co można zapisać? {
+=Warunki dotyczące dodatkowego tlenu nie są udokumentowane.#Ocena jakości manewru nie zastępuje informacji o przygotowaniu.
+~Osoba na pewno oddychała tylko powietrzem.#Brak wpisu nie jest potwierdzeniem tego warunku.
+~Różnica w wynikach na pewno wynika z tlenu.#Nie znamy sposobu przygotowania ani przyczyny ewentualnej różnicy.
+}
