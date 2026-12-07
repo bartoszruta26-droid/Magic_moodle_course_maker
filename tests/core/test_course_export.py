@@ -1327,3 +1327,22 @@ def test_quiz_syntax_error_identifies_bank_without_question_text(tmp_path):
     assert "bank-zestaw-a.txt" in message
     assert "syntetyczna-nazwa" not in message and "Treść przykładu" not in message
     assert not output.exists()
+
+
+def test_quiz_placeholder_error_identifies_bank_without_replacing_export(tmp_path):
+    import pytest
+
+    source = tmp_path / "source"
+    quiz = _source_with_file_activity(source, "quiz")
+    quiz.mkdir()
+    (quiz / "quiz.yaml").write_text("questions_file: bank-zestaw-b.gift\n", encoding="utf-8")
+    questions = quiz / "bank-zestaw-b.gift"
+    questions.write_text("::pyt::Próba? {=Tak ~Nie}\n", encoding="utf-8")
+    output = tmp_path / "manifest.json"
+    export_course_json(load_course(source), output)
+    baseline = output.read_bytes()
+    for placeholder in ("\ufeff \n", "\ufeff// robocze\n$CATEGORY: Test\n"):
+        questions.write_text(placeholder, encoding="utf-8")
+        with pytest.raises(ValueError, match=r"pusty plik pytań.*bank-zestaw-b\.gift"):
+            export_course_json(load_course(source), output)
+        assert output.read_bytes() == baseline

@@ -90,16 +90,17 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
         if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
             raise ValueError(f"Quiz {activity.ref!r}: brak pliku pytań.")
         source = activity.content[ref]
+        empty_bank = f"Quiz {activity.ref!r}: pusty plik pytań {ref!r}."
         # Detect a placeholder without normalizing the content stored in the manifest.
         if not isinstance(source, str) or not source.lstrip("\ufeff").strip():
-            raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
+            raise ValueError(empty_bank)
         # The publish planner consumes GIFT from questions_file regardless
         # of its suffix. Apply the same format check even to legacy names.
         if not any(
             line and not line.startswith(("//", "$CATEGORY:"))
             for line in (line.strip() for line in source.lstrip("\ufeff").splitlines())
         ):
-            raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
+            raise ValueError(empty_bank)
         try:
             # Parse only for verification. The JSON retains source line endings,
             # comments and exact text; scoring and publish limits are separate.
@@ -107,7 +108,7 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
         except GiftParseError as exc:
             raise ValueError(f"Quiz {activity.ref!r}: błąd składni pliku GIFT {ref!r}.") from exc
         if not bank.questions:
-            raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
+            raise ValueError(empty_bank)
     elif activity.kind == "assignment" and "markdown_file" in activity.resource:
         ref = activity.resource["markdown_file"]
         if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
