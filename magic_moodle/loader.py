@@ -204,6 +204,20 @@ def load_course(root: str | Path) -> Course:
                 activities=tuple(activities), visible=visible,
             ))
 
+    metadata = raw.get("metadata")
+    if isinstance(metadata, dict) and "source_section_order" in metadata:
+        order = metadata["source_section_order"]
+        sections_by_id = {section.id: section for section in sections}
+        if (not isinstance(order, list)
+                or any(not isinstance(key, str) or not key.strip() for key in order)
+                or len(order) != len(sections)
+                or len(set(order)) != len(order)
+                or set(order) != set(sections_by_id)):
+            raise CourseLoadError(
+                "course.yaml: metadata.source_section_order musi wymieniać każdą sekcję dokładnie raz."
+            )
+        sections = [sections_by_id[key] for key in order]
+
     description = ""
     description_config = raw.get("description", {})
     if isinstance(description_config, dict) and "markdown_file" in description_config:

@@ -561,6 +561,7 @@ def import_markdown_course(
             "source_format": "markdown-outline",
             "source_file": source_path.name,
             "importer": "magic_moodle.markdown_import",
+            "source_section_order": [str(module.number) for module in modules],
         },
     }
     (destination_path / "course.yaml").write_text(

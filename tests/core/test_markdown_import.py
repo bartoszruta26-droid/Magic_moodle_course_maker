@@ -1005,3 +1005,45 @@ def test_numeric_document_title_before_modules_is_not_a_lesson(tmp_path):
     outline = tmp_path / "course.md"
     outline.write_text("# 1.2. Numer w tytule kursu\n\n## Moduł 1. Pierwszy\n\n### 1.1. Lekcja\n", encoding="utf-8")
     assert [topic.number for module in parse_outline(outline) for topic in module.topics] == ["1.1"]
+
+def test_import_and_manifest_preserve_explicit_outline_order(tmp_path):
+    import yaml
+    from magic_moodle.course_export import course_manifest
+
+    source = _source_tree(tmp_path)
+    order = [12, 2, 100, 99]
+    source.write_text("# Kurs próbny\n\n" + "\n".join(
+        f"## Moduł {n}. Temat\n\n### {n}.1. Lekcja\n" for n in order
+    ), encoding="utf-8")
+    for n in order:
+        (source.parent / f"{n}_1_material.md").write_text(f"Treść {n}.", encoding="utf-8")
+    destination = tmp_path / "draft"
+    report = import_markdown_course(source, destination)
+    assert [s["module"] for s in report["sections"]] == order
+    course = load_course(destination)
+    expected = [str(n) for n in order]
+    assert [s.id for s in course.sections] == expected
+    assert [s["id"] for s in course_manifest(course)["sections"]] == expected
+    assert all(s.visible == 0 and s.activities[0].config["visible"] == 0 for s in course.sections)
+
+    config_path = destination / "course.yaml"
+    legacy_config = yaml.safe_load(config_path.read_text(encoding="utf-8"))
+    legacy_config["metadata"].pop("source_section_order")
+    config_path.write_text(yaml.safe_dump(legacy_config), encoding="utf-8")
+    assert [s.id for s in load_course(destination).sections] == ["2", "100", "12", "99"]
+
+
+def test_loader_reports_incomplete_declared_section_order(tmp_path):
+    import yaml
+    from magic_moodle.loader import CourseLoadError
+
+    source = _source_tree(tmp_path)
+    destination = tmp_path / "draft"
+    import_markdown_course(source, destination)
+    config_path = destination / "course.yaml"
+    config = yaml.safe_load(config_path.read_text(encoding="utf-8"))
+    for unsupported in ([], ["2"], ["1", "1"], [1], None):
+        config["metadata"]["source_section_order"] = unsupported
+        config_path.write_text(yaml.safe_dump(config), encoding="utf-8")
+        with pytest.raises(CourseLoadError, match="source_section_order"):
+            load_course(destination)
