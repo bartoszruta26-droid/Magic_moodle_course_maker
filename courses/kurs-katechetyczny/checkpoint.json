@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-07T07:34:17.057Z",
+  "lastUpdatedUtc": "2026-12-07T07:35:09.070Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
   "verifiedContentHead": "c79f6ef78303682f7932840de7673eb2883c72b0",
@@ -151,7 +151,7 @@
     "deadlineAtUtc": "2026-12-07T08:02:07.219Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1,
-    "lessonLastVerified": "2.4 §6.4; 4 CSV; GIFT 20 / 60 answers; independent review and Moodle not run"
+    "lessonLastVerified": "2.4 §6.4; 4 CSV; GIFT 20 / 80 answers / 20 with feedback; independent review and Moodle not run"
   },
   "next": [
     {
