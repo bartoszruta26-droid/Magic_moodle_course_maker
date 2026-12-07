@@ -64,14 +64,18 @@ def _source_lines(text: str) -> list[str]:
     return re.split(r"(?<=\n)|(?<=\r)(?!\n)", text)
 
 
+_LABEL_HTML_FORMAT = re.compile(r"</?(?:em|strong|b|i)\s*>", re.I)
+_LABEL_HTML_BREAK = re.compile(r"<br\s*/?>", re.I)
+
+
 def _book_label_tokens(children: Iterable[Token]) -> Iterator[Token]:
     """Flatten image alternatives and basic inline HTML formatting in Book labels."""
     for child in children:
         if child.type == "image":
             yield from _book_label_tokens(child.children or ())
-        elif child.type == "html_inline" and re.fullmatch(r"</?(?:em|strong|b|i)\s*>", child.content, re.I):
+        elif child.type == "html_inline" and _LABEL_HTML_FORMAT.fullmatch(child.content):
             continue
-        elif child.type == "html_inline" and re.fullmatch(r"<br\s*/?>", child.content, re.I):
+        elif child.type == "html_inline" and _LABEL_HTML_BREAK.fullmatch(child.content):
             yield Token("hardbreak", "br", 0)
         else:
             yield child
@@ -80,7 +84,7 @@ def _book_label_tokens(children: Iterable[Token]) -> Iterator[Token]:
 def _mixed_outline_title(
     children: Iterable[Token], emphasis: set[str], breaks: set[str], tag: str
 ) -> str | None:
-    """Recover a formatted number only when it precedes link, code or image markup."""
+    """Recover an explicit outline number preceding decorated title text."""
     # An explicitly numbered module or topic at the wrong level is recognized so the
     # outline validator can report the wrong heading level.
     if tag == "h1":
@@ -93,6 +97,14 @@ def _mixed_outline_title(
     visible: list[str] = []
     seen_special = False
     for child in children:
+        if child.type == "html_inline":
+            seen_special = True
+            if _LABEL_HTML_FORMAT.fullmatch(child.content):
+                continue
+            if _LABEL_HTML_BREAK.fullmatch(child.content):
+                visible.append("\n")
+                continue
+            return None
         if child.type == "image":
             seen_special = True
             visible.append("".join(

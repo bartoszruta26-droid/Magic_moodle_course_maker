@@ -1089,3 +1089,39 @@ def test_book_label_does_not_remove_escaped_html_literal():
     parts = split_markdown_chapters(source, "Temat")
     assert parts[1][0] == "<em> jako przykład"
     assert "".join(body for _, body, _ in parts) == source
+
+
+@pytest.mark.parametrize("heading", [
+    "### **1.1.** <em>Anatomia</em><br />w praktyce",
+    "### 1.1. <strong>Anatomia</strong><BR>w praktyce",
+])
+def test_outline_flattens_basic_html_after_an_explicit_topic_number(tmp_path, heading):
+    import json
+    from magic_moodle.course_export import to_course_json
+
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## **Moduł 1.** <i>Wstęp</i>\n\n"
+        "### <em>1.9.</em> Przykład\n\n" + heading + "\n",
+        encoding="utf-8",
+    )
+    module, = parse_outline(source)
+    assert module.title == "Wstęp"
+    assert [(topic.number, topic.title) for topic in module.topics] == [
+        ("1.1", "Anatomia w praktyce"),
+    ]
+    target = tmp_path / "html-outline"
+    report = import_markdown_course(source, target)
+    data = json.loads(to_course_json(load_course(target)))
+    assert report["activities_created"] == 1
+    section, = data["sections"]
+    book, = section["activities"]
+    assert book["resource"]["chapters"][0]["title"] == "1.1. Anatomia w praktyce"
+    assert book["config"]["visible"] == section["visible"] == 0
+
+
+def test_outline_basic_html_title_still_reports_wrong_heading_level(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text("## Moduł 1. Wstęp\n\n## **1.1.** <em>Anatomia</em>\n", encoding="utf-8")
+    with pytest.raises(MarkdownImportError, match=r"temat 1[.]1 wymaga nagłówka H3"):
+        parse_outline(source)
