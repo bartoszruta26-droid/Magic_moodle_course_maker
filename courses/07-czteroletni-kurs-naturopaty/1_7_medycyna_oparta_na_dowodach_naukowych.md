@@ -390,6 +390,19 @@ W [karcie zdarzeń i osób (CSV)](media/1_7_karta_zdarzen_i_osob.csv) uzupełnij
 
 **Ćwiczenie:** w [karcie przerwania i obserwacji (CSV)](media/1_7_karta_przerwania_i_obserwacji.csv) podaj dla każdej grupy dostępne liczby, etap i przypisaną w raporcie przyczynę albo „nie podano”. Potem zaznacz, czy dane o szkodach nadal zbierano po zakończeniu interwencji i czy dotyczą tego samego okresu. Sam opis przepływu uczestników nie rozstrzyga o skuteczności, bezpieczeństwie ani przyczynowości. Cztery przypadki służą wyłącznie lekturze raportów.
 
+### 1.7.24.7. Taki sam iloraz ryzyka nie oznacza tej samej różnicy
+
+**Cel:** czytać razem efekt bezwzględny i względny, zgodnie z [CONSORT Harms 2022, pkt 17b](https://www.bmj.com/content/381/bmj-2022-073725). W przykładach IR1–IR3 licznik oznacza osoby z co najmniej jednym zdarzeniem w tym samym okresie, nie wszystkie epizody. Różnicę zapisujemy w kierunku A minus B, a iloraz jako A przez B. Do interpretacji realnego wyniku potrzebne są definicja, mianowniki, sposób wykrywania i niepewność oszacowania. Zmiana skali z punktów procentowych na iloraz nie zmienia danych, lecz może zmienić sposób ich odbioru.
+
+| Karta | Dane fikcyjne | Jak odczytać? |
+| --- | --- | --- |
+| IR1 | W tym samym oknie i przy tej samej definicji odnotowano co najmniej jedno zdarzenie u 4/100 osób w grupie A i 2/100 w grupie B. | A − B: 2 punkty procentowe. A/B: 2. To oszacowania z próby, a nie pewny efekt. |
+| IR2 | W drugiej, fikcyjnej próbie podano 40/100 osób w A i 20/100 w B. | A − B: 20 punktów procentowych. A/B: nadal 2. To nie jest ta sama różnica bezwzględna co w IR1. |
+| IR3 | W tym samym oknie odnotowano zdarzenie u 3/100 osób w A i 0/100 w B. | Różnica obserwowana: 3 punkty procentowe. Bezpośredni iloraz nie jest określony przy zerowym mianowniku; nie zamieniaj zera zdarzeń w pewność braku szkód. |
+| IR4 | W jednej grupie aktywnie pytano o objaw, w drugiej liczono tylko spontaniczne zgłoszenia. | Obliczenia nie naprawią różnicy w wykrywaniu. Wskaż odmienne metody przed interpretacją połączonych lub porównawczych liczb. |
+
+**Ćwiczenie:** uzupełnij [kartę różnicy i ilorazu (CSV)](media/1_7_karta_roznicy_i_ilorazu_szkod.csv). Dla IR1 i IR2 przelicz obie miary, dla IR3 zapisz granicę ilorazu, a dla IR4 nazwij brak porównywalności wykrywania. Przy realnym raporcie odszukaj przedziały ufności. Nie wyciągaj wniosków o bezpieczeństwie konkretnego produktu z fikcyjnych danych ani z samego kierunku różnicy.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
