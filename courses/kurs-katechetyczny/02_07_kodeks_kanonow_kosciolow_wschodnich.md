@@ -448,6 +448,20 @@ Po ustaleniu statusu szkoły (§5.18) nie zakładaj, że każda forma nadzoru ma
 
 **Ćwiczenie:** w [karcie nadzoru i wizytacji (CSV)](assets/02_07_karta_nadzoru_i_wizytacji.csv) wskaż przedmiot działania, właściwy kanon i jeden brakujący dokument lub fakt. Rozdziel normy kościelne od przepisów państwowych dotyczących organizacji szkół. Materiał nie rozstrzyga żadnego rzeczywistego sporu.
 
+### 5.20. Uczelnia katolicka, kurs teologiczny i centrum akademickie
+
+[CCEO, kan. 640–645](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) rozdziela misję uczelni, formalne ustanowienie lub zatwierdzenie, zakres nauczania i wsparcie akademickie. Kan. 641 opisuje rozwijanie dyscyplin zgodnie z ich metodami i z poszanowaniem wolności badań naukowych. Kan. 642 wymaga publicznego dokumentu potwierdzającego status uniwersytetu katolickiego; to inne pytanie niż uznanie stopnia w prawie państwowym. Kan. 640 §2 oddziela uczelnie i wydziały kościelne opisane w kan. 646–650 od wymienionych tam autonomicznych instytutów lub wydziałów katolickich.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| KUC1 | Uczelnia używa w promocji nazwy „katolicka”, ale nie okazuje publicznego dokumentu ustanowienia lub zatwierdzenia. | Nazwa nie wystarcza do potwierdzenia statusu. Poproś o dokument oraz ustal, jaka władza go wydała (kan. 642). |
+| KUC2 | Na uniwersytecie katolickim nie ma wydziału teologii, lecz są zajęcia teologiczne dostosowane do studentów kilku kierunków. | Kan. 643 odróżnia istnienie wydziału i prowadzenie kursów. Z opisu zajęć nie wnioskuj o istnieniu odrębnego wydziału ani o skutkach stopni. |
+| KUC3 | Świecki uniwersytet udostępnia lokal katolickiemu centrum wspierającemu studentów. | Wsparcie przy innej uczelni przewiduje kan. 645. Samo centrum nie potwierdza katolickiego statusu uczelni. |
+| KUC4 | Nowy prowadzący wykłada etykę w programie katolickiej uczelni. Zespół zna tytuł przedmiotu, lecz nie program i nie zna decyzji właściwej władzy. | Ustal, czy faktyczny przedmiot dotyczy wiary i obyczajów w rozumieniu kan. 644. Nie przypisuj obowiązku mandatu na podstawie samej nazwy. |
+
+**Ćwiczenie:** uzupełnij [kartę statusu uczelni (CSV)](assets/02_07_karta_statusu_uczelni.csv). Wskaż, czy pytanie dotyczy statusu instytucji, zajęć, osoby prowadzącej czy duszpasterstwa. Dla każdej sytuacji zanotuj jedną rzecz, której nadal nie da się dowieść. To ćwiczenie interpretacji źródła, nie ocena statutu rzeczywistej uczelni.
+
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
