@@ -221,12 +221,16 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
 
         # A lesson placeholder at the correct level is not ordinary prose:
         # otherwise its matching source file can silently be left out.
-        if tag == "h3" and current_module is not None:
+        if current_module is not None:
+            is_nested_prose = tag in {"h4", "h5", "h6"} and inside_topic
             topic_id_only = TOPIC_ID_ONLY_RE.fullmatch(title)
-            if topic_id_only:
-                raise MarkdownImportError(
-                    f"Wiersz {index + 1}: temat {topic_id_only.group(1)} nie ma tytułu."
-                )
+            if topic_id_only and not is_nested_prose:
+                number = topic_id_only.group(1)
+                if tag != "h3":
+                    raise MarkdownImportError(
+                        f"Wiersz {index + 1}: temat {number} wymaga nagłówka H3 i tytułu."
+                    )
+                raise MarkdownImportError(f"Wiersz {index + 1}: temat {number} nie ma tytułu.")
 
         # Outside any module a numbered H1 can be the document title.
         topic_heading = tag in TOPIC_HEADING_TAGS or (tag == "h1" and current_module is not None)
