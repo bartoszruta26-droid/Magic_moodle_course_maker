@@ -212,6 +212,19 @@ Nie przenoś do przekazania samej liczby. [Tabela 4 standardu ERS/ATS](https://p
 
 **Ćwiczenie:** uzupełnij [kartę ilorazu KCO i VA (CSV)](materialy/4_6_karta_kco_i_va.csv). Porównaj KV1 i KV2, utrzymując osobne pola dla DLCO, VA i KCO. W KV3 wskaż, które trzy dane można przekazać i czego nie można z nich wywnioskować samodzielnie.
 
+### 4.6.3.5. Wywiad o ekspozycji na CO a wynik COHb
+
+**Cel:** rozdzielić informację o ekspozycji na tlenek węgla (CO), oznaczenie karboksyhemoglobiny (COHb) i zapis o uwzględnieniu jej w interpretacji DLCO. [Standard ERS/ATS z 2017 r.](https://publications.ersnet.org/lookup/doi/10.1183/13993003.00016-2016) opisuje wpływ COHb na DLCO i zaleca udokumentowanie czasu ostatniego papierosa, jeśli dotyczy. Wywiad nie jest pomiarem COHb. Z kolei sama obecność wartości COHb nie wyjaśnia, czy i jak uwzględniono ją na wydruku. W ćwiczeniu nie wykonujemy korekty ani nie podajemy wskazówek przygotowania do badania.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| HB1 | Zapisano godzinę ostatniego papierosa. W kopii nie ma wartości COHb. | To udokumentowana informacja z wywiadu, nie wynik oznaczenia. |
+| HB2 | Podano wynik COHb, ale brakuje daty i informacji, czy dotyczy tej sesji DLCO. | Zachowaj wynik z zaznaczeniem niepewności co do powiązania. Nie przypisuj mu daty badania DLCO. |
+| HB3 | W polu interpretacji jest ogólne „po korekcie”, bez wskazania COHb ani hemoglobiny. | Nie utożsamiaj różnych korekt. Odczytaj pełną metrykę lub wyjaśnienie pracowni. |
+| HB4 | W opisie nie ma wywiadu o ekspozycji, wyniku COHb ani zapisu o korekcie. | Zgłoś trzy braki oddzielnie. Brak danych nie dowodzi braku ekspozycji ani jej wpływu na pomiar. |
+
+**Ćwiczenie:** uzupełnij [kartę kontekstu COHb (CSV)](materialy/4_6_karta_kontekstu_cohb.csv). Osobno wpisz wywiad, pomiar i sposób jego uwzględnienia. Fikcyjne notatki służą ocenie kompletności raportu, nie rozpoznawaniu zatrucia ani ustalaniu postępowania.
+
 ## 4.6.4. Materiały audiowizualne i źródła internetowe
 
 [Omówienie standardu interpretacyjnego ERS/ATS](https://channel.ersnet.org/media-241-ersats-technical-standard-on-interpretive-strategies-for-routine-lung-function-tests), ERS Respiratory Channel, anglojęzyczna strona wydawcy. 6 XII 2026 potwierdzono tytuł i powiązanie z publikacją [2]. Nie potwierdzono odtwarzania, napisów ani praw do ponownego użycia. Zadanie nie wymaga nagrania: równoważny materiał stanowią tabela i opis procesu powyżej oraz rycina 11 w standardzie [2], bez kopiowania grafiki.

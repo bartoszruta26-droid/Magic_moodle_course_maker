@@ -39,3 +39,9 @@
 ~DLCO zawsze musi być taka sama.#Różne VA mogą towarzyszyć różnym DLCO mimo tego samego ilorazu.
 ~Przyczyna różnicy jest rozpoznana.#Same liczby nie pozwalają rozpoznać przyczyny.
 }
+
+::PULMO_4_6_HB_01::Przy DLCO udokumentowano godzinę ostatniego papierosa, lecz nie podano wartości COHb. Co wynika z dokumentacji? {
+=Zapisano informację z wywiadu, ale nie odnotowano wartości COHb.#Jedno pole nie zastępuje drugiego.
+~Godzina pozwala odtworzyć wynik COHb.#Nie można wyznaczyć wyniku oznaczenia z samego czasu.
+~Nie było ekspozycji na CO.#Brak wyniku oznaczenia nie ujawnia stanu ekspozycji.
+}
