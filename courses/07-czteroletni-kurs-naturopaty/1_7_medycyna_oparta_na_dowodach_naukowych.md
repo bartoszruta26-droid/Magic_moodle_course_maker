@@ -403,6 +403,19 @@ W [karcie zdarzeń i osób (CSV)](media/1_7_karta_zdarzen_i_osob.csv) uzupełnij
 
 **Ćwiczenie:** uzupełnij [kartę różnicy i ilorazu (CSV)](media/1_7_karta_roznicy_i_ilorazu_szkod.csv). Dla IR1 i IR2 przelicz obie miary, dla IR3 zapisz granicę ilorazu, a dla IR4 nazwij brak porównywalności wykrywania. Przy realnym raporcie odszukaj przedziały ufności. Nie wyciągaj wniosków o bezpieczeństwie konkretnego produktu z fikcyjnych danych ani z samego kierunku różnicy.
 
+### 1.7.24.8. Zero zaobserwowanych zdarzeń nie oznacza zerowej niepewności
+
+**Cel:** pokazać, dlaczego taka sama obserwowana częstość zero daje inną precyzję przy różnej liczbie osób. W fikcyjnym modelu, w którym każde z *n* niezależnych obserwacji typu tak/nie ma to samo prawdopodobieństwo *p*, prawdopodobieństwo zera zdarzeń wynosi `(1 − p)^n`. Po zrównaniu tej wartości z 0,05 otrzymujemy dokładną jednostronną górną granicę ufności 95%: `1 − 0,05^(1/n)`. Stosujemy ten przykład do kompletnych obserwacji osób w ustalonym okresie, nie jako zamiennik właściwej analizy badania.
+
+| Karta | Dane fikcyjne | Jak odczytać? |
+| --- | --- | --- |
+| NZ1 | W tym samym oknie kompletnie obserwowano 20 osób i nie odnotowano zdarzeń. | Obserwowane 0/20; przy założeniach modelu dokładna jednostronna granica 95% wynosi około 13,91%. |
+| NZ2 | W analogicznej fikcyjnej próbie kompletnie obserwowano 200 osób, także bez zdarzeń. | Obserwowane 0/200; granica około 1,49%. To większa precyzja założonego modelu, a nie dowód, że szkoda nie występuje. |
+| NZ3 | Raport wskazuje 200 wylosowanych, ale nie wiadomo, ile osób obserwowano w zakresie tego zdarzenia. | Nie podstawiaj 200 do wzoru. Najpierw ustal, kto miał możliwą ocenę w tym samym oknie. |
+| NZ4 | Każda osoba odbyła kilka wizyt, a raport podaje 200 wizyt bez zdarzenia zamiast liczby niezależnie obserwowanych osób. | Nie traktuj wizyt jak 200 niezależnych osób; podany model nie opisuje tej struktury. |
+
+**Ćwiczenie:** w [karcie niepewności przy zerze (CSV)](media/1_7_karta_niepewnosci_przy_zerze.csv) podaj licznik, mianownik, okno i powód, dla którego wzór można albo nie można zastosować. Granica nie jest oszacowaniem ryzyka konkretnej osoby ani stwierdzeniem, że prawdziwe ryzyko z prawdopodobieństwem 95% znajduje się poniżej tej wartości. Źródło: Hanley JA, Lippman-Hand A. If nothing goes wrong, is everything all right? Interpreting zero numerators. JAMA. 1983;249(13):1743–1745. [Artykuł źródłowy](https://jamanetwork.com/journals/jama/article-abstract/385438).
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.

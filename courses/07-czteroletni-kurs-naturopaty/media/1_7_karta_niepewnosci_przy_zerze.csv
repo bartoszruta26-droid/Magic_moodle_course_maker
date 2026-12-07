@@ -1,0 +1,5 @@
+"karta","dane_fikcyjne","odczyt"
+"NZ1","W tym samym oknie kompletnie obserwowano 20 osób i nie odnotowano zdarzeń.","Obserwowane 0/20; przy założeniach modelu dokładna jednostronna granica 95% wynosi około 13,91%."
+"NZ2","W analogicznej fikcyjnej próbie kompletnie obserwowano 200 osób, także bez zdarzeń.","Obserwowane 0/200; granica około 1,49%. To większa precyzja założonego modelu, a nie dowód, że szkoda nie występuje."
+"NZ3","Raport wskazuje 200 wylosowanych, ale nie wiadomo, ile osób obserwowano w zakresie tego zdarzenia.","Nie podstawiaj 200 do wzoru. Najpierw ustal, kto miał możliwą ocenę w tym samym oknie."
+"NZ4","Każda osoba odbyła kilka wizyt, a raport podaje 200 wizyt bez zdarzenia zamiast liczby niezależnie obserwowanych osób.","Nie traktuj wizyt jak 200 niezależnych osób; podany model nie opisuje tej struktury."
