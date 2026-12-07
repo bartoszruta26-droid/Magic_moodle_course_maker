@@ -335,6 +335,21 @@ Warto pamiętać, że LDL-C nie jest bezpośrednim pomiarem liczby cząstek LDL.
 
 Klasyczne równanie Friedewalda ma ograniczoną wiarygodność przy wysokich triglicerydach, szczególnie około ≥4,5 mmol/l (≥400 mg/dl), a także przy bardzo niskich wartościach LDL-C. W takich sytuacjach laboratorium może zastosować inne zwalidowane równanie lub oznaczenie bezpośrednie. Nie należy samodzielnie przeliczać LDL-C bez znajomości metody.
 
+#### 4.3.1. Zapis metody LDL-C przed odczytem zmiany
+
+**Cel ćwiczenia:** oddzielić różnicę między raportowanymi liczbami od zmiany biologicznej, gdy laboratorium zmienia sposób wyznaczania LDL-C. Wytyczne [PTDL i PTL z 2024 r.](https://doi.org/10.5114/aoms/186191) przewidują, by raport odróżniał oznaczenie bezpośrednie od obliczenia i wskazywał użyte równanie. [Konsensus EAS/EFLM](https://eas-society.org/wp-content/uploads/2022/05/2020_Quantifying-atherogenic-lipoproteins-with-EFLM.pdf#page=3) zaleca przy obserwacji w czasie stosowanie tej samej metody, najlepiej w tym samym laboratorium. W kartach liczby są fikcyjne, w tej samej jednostce. Nie obliczano ich z rzeczywistych profili lipidowych.
+
+| Karta | Pierwszy zapis LDL-C (mg/dL) | Drugi zapis LDL-C (mg/dL) | Co wynika z porównania? |
+| --- | --- | --- | --- |
+| MLC1 | Próbka A: 108, Friedewald | Próbka A: 96, Sampson-NIH | −12 mg/dL to różnica dwóch obliczeń z tego samego pobrania, nie zmiana w czasie. |
+| MLC2 | Próbka B: 102, oznaczenie bezpośrednie | Próbka C: 89, Martin-Hopkins | Różnica −13 mg/dL jest liczbą z raportów, ale wraz z czasem zmieniła się metoda. Nie przypisuj całości zmianie biologicznej. |
+| MLC3 | Próbka D: 101, nie podano | Próbka E: 101, nie podano | Taka sama liczba nie dowodzi zgodności metody ani stabilności biologicznej. Uzupełnij metadane w pracowni. |
+| MLC4 | Próbka F: 104, Sampson-NIH | Próbka G: 95, Sampson-NIH | Zapisz różnicę −9 mg/dL. Zgodna metoda usuwa jeden powód nieporównywalności, nie wszystkie. |
+
+**Jak zapisać porównanie:** zanotuj identyfikator lub datę pobrania, metodę, jednostkę, pracownię i istotne informacje o warunkach pobrania, jeżeli są dostępne. Rozróżnij „porównano dwie metody z tej samej próbki”, „porównano różne pobrania przy zmianie metody” i „nie da się ustalić metody”. Nowszy wynik nie jest z samej daty ani lepszy, ani gorszy; oznaczenie bezpośrednie również nie zastępuje znajomości metody i kontekstu. Nie zgaduj równania na podstawie wysokości wyniku i nie przepisuj progów albo wskazań leczenia z fikcyjnego przykładu.
+
+**Ćwiczenie:** [karta metody LDL-C (CSV)](materialy/4_3_karta_metody_ldlc.csv). Oblicz drugą wartość minus pierwszą i osobno wskaż zmianę metody oraz zmianę próbki. W MLC1 napisz, dlaczego nie wolno opisywać różnicy jako reakcji na leczenie. W MLC4 wymień jeden czynnik, który nadal ogranicza interpretację, np. warunki pobrania lub naturalną zmienność. Źródła odczytano 7 XII 2026. Materiał dotyczy czytania dokumentacji, nie indywidualnej oceny ryzyka ani leczenia.
+
 ### 4.4. HDL-C
 
 HDL-C oznacza cholesterol transportowany w lipoproteinach o dużej gęstości. Niskie HDL-C jest jednym z elementów ryzyka metabolicznego, ale wysokie HDL-C nie neutralizuje automatycznie ryzyka wynikającego z wysokiego LDL-C, ApoB, Lp(a), palenia, nadciśnienia lub cukrzycy.

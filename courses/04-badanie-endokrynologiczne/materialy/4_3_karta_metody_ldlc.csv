@@ -1,0 +1,5 @@
+"karta","id_1","id_2","ldlc_1_mg_dl","ldlc_2_mg_dl","metoda_1","metoda_2","interpretacja"
+"MLC1","Próbka A","Próbka A","108","96","Friedewald","Sampson-NIH","−12 mg/dL to różnica dwóch obliczeń z tego samego pobrania, nie zmiana w czasie."
+"MLC2","Próbka B","Próbka C","102","89","oznaczenie bezpośrednie","Martin-Hopkins","Różnica −13 mg/dL jest liczbą z raportów, ale wraz z czasem zmieniła się metoda. Nie przypisuj całości zmianie biologicznej."
+"MLC3","Próbka D","Próbka E","101","101","nie podano","nie podano","Taka sama liczba nie dowodzi zgodności metody ani stabilności biologicznej. Uzupełnij metadane w pracowni."
+"MLC4","Próbka F","Próbka G","104","95","Sampson-NIH","Sampson-NIH","Zapisz różnicę −9 mg/dL. Zgodna metoda usuwa jeden powód nieporównywalności, nie wszystkie."
