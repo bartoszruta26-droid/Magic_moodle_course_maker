@@ -299,6 +299,19 @@ W [karcie kontroli hormonalnej (CSV)](assets/5_4_karta_kontroli_hormonalnej_nadn
 
 **Debriefing:** w [karcie obustronnych zmian (CSV)](assets/5_4_karta_obustronnych_zmian_nadnerczy.csv) rozdziel stronę, oznaczenie zmiany, wymiar, jednorodność i fazę. Przy OB2 nazwij brak, który uniemożliwia porównanie wymiaru z poprzednim badaniem. Przy OB4 oddziel brak danych obrazowych od danych hormonalnych. Przykłady uczą porządkowania opisu, nie rozpoznania ani wyznaczania dalszego postępowania u konkretnego pacjenta.
 
+#### 5.5.6. Wzorzec obustronny to kategoria opisu
+
+**Cel:** rozróżnić kategorię porządkującą opis od rozpoznania przyczyny. [ESE/ENSAT 2023, R.6.1.3](https://academic.oup.com/ejendo/article/189/1/G1/7198474) proponuje cztery grupy po uwzględnieniu obrazu i oceny hormonalnej: obustronny rozrost (w tym makroguzkowy), obustronne gruczolaki, dwie morfologicznie podobne zmiany bez typowych cech gruczolaka oraz dwie zmiany o różnej morfologii. Jeżeli sytuacja nie pasuje do tych grup, wytyczne przewidują indywidualną ocenę zamiast przypisywania kategorii na siłę.
+
+| Karta | Fikcyjna dokumentacja | Wniosek do ćwiczenia |
+| --- | --- | --- |
+| WO1 | Zespół opisał obustronny rozrost guzkowy, nie dwie odrębne zmiany ogniskowe. | W schemacie rozrost obustronny stanowi osobną kategorię. Nie zamieniaj opisu rozrostu na parę gruczolaków. |
+| WO2 | Każdą z dwóch odrębnych zmian oceniono w opisie jako zgodną z gruczolakiem. | W ćwiczeniu odpowiada to kategorii obustronnych gruczolaków. Nie wyprowadzaj z tej kategorii wniosku o czynności hormonalnej. |
+| WO3 | W obu nadnerczach opisano podobne zmiany, ale żadna nie ma cech typowych dla gruczolaka. | Podobieństwo morfologii i brak typowych cech gruczolaka to dwie informacje. Kategoria nie oznacza wspólnego rozpoznania ani histologii. |
+| WO4 | Zmiany mają różny wygląd. Alternatywny opis mówi wyłącznie «obustronnie» i nie zawiera danych, które pozwoliłyby je porównać. | Przy pełnej dokumentacji rozważ kategorię dwóch różnych morfologii. Przy drugim opisie pozostaw kategorię nieustaloną i wskaż brakujące dane. |
+
+**Debriefing:** w [karcie wzorca obustronnego (CSV)](assets/5_4_karta_wzorca_obustronnego.csv) zapisz kategorię roboczą albo «nieustalona», dowód z opisu i informację, której nie udało się potwierdzić. Oddziel cechy jednej zmiany (por. § 5.5.5), podobieństwo obu zmian i wynik badania hormonalnego. Przypadki fikcyjne uczą komunikacji klinicznej; nie rozpoznają choroby ani nie określają leczenia.
+
 ### 5.6. Różnicowanie wybranych zmian nadnerczy
 
 | Zmiana | Możliwe cechy TK | Ważne ograniczenia |
