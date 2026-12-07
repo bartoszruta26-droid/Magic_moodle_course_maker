@@ -1,0 +1,5 @@
+karta;zapis;zrodlo_oceny;zakres_wniosku;czego_nie_dopisywac
+GZ1;Obustronne zmiany w TK;Tylko raport obrazowy;Brak danych klinicznych w kopii;Nie stwierdzaj braku cech klinicznych
+GZ2;Brak klinicznych cech jawnego zespołu;Notatka specjalistyczna;Udokumentowano warunek kliniczny R.6.1.8;Nie rozszerzaj na inne procedury
+GZ3;Uczestnik odwraca treść zalecenia;Analiza tekstu R.6.1.8;Zalecenie nie orzeka sytuacji odwrotnej;Nie dopisuj wskazania do zabiegu
+GZ4;W notatce rozpoznano MACS;Brak opisu zakresu badania;Zachowaj rozpoznanie i oznacz brakujące pole;Nie zamieniaj skrótu w rozpoznanie jawnego zespołu

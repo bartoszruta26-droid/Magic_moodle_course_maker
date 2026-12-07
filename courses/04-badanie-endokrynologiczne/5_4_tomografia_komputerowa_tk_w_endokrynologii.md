@@ -364,6 +364,19 @@ W [karcie kontroli hormonalnej (CSV)](assets/5_4_karta_kontroli_hormonalnej_nadn
 
 **Debriefing:** w [karcie kontekstu decyzji (CSV)](assets/5_4_karta_kontekstu_decyzji_macs.csv) podaj źródło oceny obrazowej, informacje kliniczne i preferencję, o ile została udokumentowana. Brak zapisu oznacz jawnie. Ćwiczenie nie ustala wskazań do leczenia i nie wybiera opcji dla konkretnej osoby.
 
+#### 5.5.11. Co oznacza zalecenie przeciw postępowaniu?
+
+**Cel:** odtworzyć pełny warunek zalecenia bez zamieniania go w automatyczny wybór leczenia. [Wytyczne ESE/ENSAT, R.6.1.8](https://ensat.org/wp-content/uploads/2025/12/Fassnacht-Incidentaloma-Guideline-EJE-2023.pdf#page=29) sugerują, aby nie wykonywać obustronnej adrenalektomii u osób bez klinicznych cech jawnego zespołu Cushinga. Warunek dotyczy oceny klinicznej, nie samego opisu TK. Brak wzmianki w przekazanym raporcie obrazowym nie oznacza, że cechy kliniczne sprawdzono i wykluczono. Odwrócenie warunku także jest błędem: obecność cech jawnego zespołu nie jest w tym punkcie samodzielnym wskazaniem do zabiegu.
+
+| Karta | Fikcyjna dokumentacja | Granica wniosku |
+| --- | --- | --- |
+| GZ1 | W opisie TK wymieniono obustronne zmiany. Kopia nie zawiera oceny klinicznej. | Zapisz brak informacji o ocenie. Nie zastępuj jej wnioskiem z samego obrazu. |
+| GZ2 | W notatce specjalistycznej odnotowano brak cech klinicznych jawnego zespołu. | Zaznacz, że warunek odczytano z udokumentowanej oceny, a nie z TK. Nie rozszerzaj zalecenia na inne procedury. |
+| GZ3 | Uczestnik odwraca zdanie: «jeżeli cechy są obecne, punkt nakazuje zabieg». | Oddziel warunek od wniosku. Przytoczony punkt nie jest wskazaniem dla sytuacji odwrotnej. |
+| GZ4 | W notatce oznaczono rozpoznane MACS. Nie ma informacji, jaki był zakres oceny klinicznej. | Zapisz rozpoznanie i brakujące pole osobno. Nie zamieniaj skrótu MACS w potwierdzenie jawnego zespołu ani ocenę wyboru procedury. |
+
+**Ćwiczenie:** w [karcie zakresu zalecenia (CSV)](assets/5_4_karta_zakresu_zalecenia_r618.csv) podaj źródło oceny, jej zakres oraz wniosek, którego nie wolno dopisać. To ćwiczenie z lektury wytycznych i dokumentacji, nie kwalifikowanie do leczenia ani reguła dla konkretnej osoby.
+
 ### 5.6. Różnicowanie wybranych zmian nadnerczy
 
 | Zmiana | Możliwe cechy TK | Ważne ograniczenia |
