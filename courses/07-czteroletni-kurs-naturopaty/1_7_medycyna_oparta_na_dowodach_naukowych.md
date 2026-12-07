@@ -364,6 +364,19 @@ W [karcie zdarzeń i osób (CSV)](media/1_7_karta_zdarzen_i_osob.csv) uzupełnij
 
 **Debriefing:** porównaj MA1 i MA4: w pierwszym podano liczebność analizowanych, w drugim odsetka nie da się ustalić. Przy MA2 zapisz zarówno odsetki, jak i pytanie o wyłączenia; same liczby nie pokazują, czy można porównać bezpieczeństwo. [Karta populacji analizy szkód (CSV)](media/1_7_karta_populacji_analizy_szkod.csv) zawiera wyłącznie przykłady dydaktyczne, bez danych pacjentów i bez rekomendacji dotyczących interwencji.
 
+### 1.7.24.5. Zero zdarzeń to nie brak danych
+
+**Cel:** odróżnić jawnie podaną liczbę zdarzeń od braku pomiaru lub braku wyniku w raporcie. [CONSORT Harms 2022, punkty 17a2 i 17c](https://www.bmj.com/content/bmj/381/bmj-2022-073725.full.pdf#page=10) zaleca podać zero, gdy nie zaobserwowano szkód, oraz wyjaśnić pominięcie wyników i wskazać dostęp do danych. To reguła raportowania: jawne zero dotyczy określonego zdarzenia, grupy, sposobu zbierania danych i okresu, nie dowodzi ogólnego bezpieczeństwa interwencji.
+
+| Karta | Fikcyjna dokumentacja | Co można zapisać? |
+| --- | --- | --- |
+| ZD1 | Obserwacja przez cztery tygodnie obejmowała 50 osób. W danej grupie odnotowano zero zdarzeń określonego typu. | Zapisz 0/50 dla tego typu i tego okresu. To wynik obserwacji, a nie gwarancja zerowego ryzyka. |
+| ZD2 | Wynik określono jako „nie oceniano” w obu grupach. | Zapisz brak pomiaru, nie 0/50. Liczebność grupy nie mówi, że zdarzeń poszukiwano. |
+| ZD3 | W protokole zapowiedziano pomiar, ale publikacja nie zawiera wiersza, liczby ani odniesienia do danych. | Zapisz „wyniku nie podano” i odróżnij to od informacji o niewykonaniu pomiaru; zajrzyj do materiałów dodatkowych. |
+| ZD4 | Tabela pokazuje tylko pozycje, które wystąpiły u co najmniej 5% osób. Poszukiwanej pozycji nie ma. | Próg prezentacji i brak wiersza nie dowodzą zera. Sprawdź uwagę pod tabelą oraz dane bez progu, jeśli są dostępne. |
+
+**Debriefing:** w [karcie zera i brakujących danych (CSV)](media/1_7_karta_zera_i_braku_szkod.csv) wpisz obserwację, jej podstawę i ograniczenie. Przy ZD1 odczytaj mianownik z tabeli, a przy ZD4 podaj regułę, według której zdecydowano, co pokazać. Nie koduj pustego pola jako zera. Przykłady nie zawierają danych pacjentów i nie oceniają żadnej metody leczenia.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.

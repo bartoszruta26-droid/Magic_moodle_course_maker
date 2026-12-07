@@ -1,0 +1,5 @@
+"id","dokumentacja","omowienie","obserwacja","podstawa","ograniczenie"
+"ZD1","Obserwacja przez cztery tygodnie obejmowała 50 osób. W danej grupie odnotowano zero zdarzeń określonego typu.","Zapisz 0/50 dla tego typu i tego okresu. To wynik obserwacji, a nie gwarancja zerowego ryzyka.","","",""
+"ZD2","Wynik określono jako „nie oceniano” w obu grupach.","Zapisz brak pomiaru, nie 0/50. Liczebność grupy nie mówi, że zdarzeń poszukiwano.","","",""
+"ZD3","W protokole zapowiedziano pomiar, ale publikacja nie zawiera wiersza, liczby ani odniesienia do danych.","Zapisz „wyniku nie podano” i odróżnij to od informacji o niewykonaniu pomiaru; zajrzyj do materiałów dodatkowych.","","",""
+"ZD4","Tabela pokazuje tylko pozycje, które wystąpiły u co najmniej 5% osób. Poszukiwanej pozycji nie ma.","Próg prezentacji i brak wiersza nie dowodzą zera. Sprawdź uwagę pod tabelą oraz dane bez progu, jeśli są dostępne.","","",""
