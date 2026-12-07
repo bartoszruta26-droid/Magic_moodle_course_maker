@@ -1,0 +1,5 @@
+karta;definicja;moment;podsumowanie;porownywalnosc
+DZ1;Dowolny wpis albo przekroczenie progu;Nie ustalono z wyciągu;Raporty podają odsetki;Zgodność nazwy nie wystarcza
+DZ2;Wspólna skala i próg;Kiedykolwiek albo ostatnia wizyta;Odsetek osób;Różny warunek w czasie
+DZ3;Definicja narzędzie i próg zgodne;Ten sam;Ta sama populacja analizy;Sprawdź wykrywanie i braki obserwacji
+DZ4;Narzędzie i próg niepodane;Nie ustalono z wyciągu;Podano odsetek;Porównywalność nieustalona

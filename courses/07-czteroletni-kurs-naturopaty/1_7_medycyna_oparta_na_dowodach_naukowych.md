@@ -431,6 +431,19 @@ W [karcie zdarzeń i osób (CSV)](media/1_7_karta_zdarzen_i_osob.csv) uzupełnij
 
 **Źródło metodyczne:** Junqueira DR, Zorzela L, Golder S, Loke YK, Gagnier JJ, Julious SA, et al. CONSORT Harms 2022 statement, explanation, and elaboration: updated guideline for the reporting of harms in randomised trials. BMJ. 2023;381:e073725. doi:10.1136/bmj-2022-073725. [Wyjaśnienia o ustalaniu i raportowaniu szkód](https://www.bmj.com/content/381/bmj-2022-073725). Odczyt 7 XII 2026.
 
+### 1.7.24.10. Ta sama nazwa nie gwarantuje tej samej definicji
+
+**Cel:** sprawdzić, co dokładnie uznano za zdarzenie w dwóch raportach. [CONSORT Harms 2022, punkt 6a](https://www.bmj.com/content/381/bmj-2022-073725) zaleca jasno opisać zaplanowane wyniki szkód i sposób oraz czas ich oceny. Przy pomiarze systematycznym zwróć uwagę na definicję przypadku, narzędzie, próg i sposób podsumowania. To inne pytanie niż to, czy raport pominął w tabeli rzadki wynik (§ 1.7.24.5).
+
+| Karta | Fikcyjna dokumentacja | Co można porównać? |
+| --- | --- | --- |
+| DZ1 | Dwa raporty używają słowa „ból”, ale jeden liczy dowolny wpis, drugi przekroczenie umownego progu w skali. | Nazwa jest wspólna; warunek zaliczenia zdarzenia jest inny. Nie łącz podanych odsetków bez uzgodnienia definicji. |
+| DZ2 | Użyto tej samej skali i progu. Jeden raport liczy osoby, które przekroczyły próg choć raz, drugi osoby z przekroczeniem na ostatniej wizycie. | Różni się sposób podsumowania i moment oceny. Nie nazywaj tych wyników tym samym. |
+| DZ3 | Oba raporty podają identyczny opis zdarzenia, narzędzie, próg, moment i populację analizy. | Wykazano zgodność tych pól; przed porównaniem nadal sprawdź, jak zbierano dane i jak potraktowano braki. |
+| DZ4 | W skrócie przy wyniku podano odsetek i nazwę zdarzenia, ale nie opisano narzędzia ani progu. | Zachowaj podany odsetek z oznaczeniem braków. Poszukaj definicji w pełnym raporcie lub protokole; nie dopisuj jej z innego badania. |
+
+**Ćwiczenie:** uzupełnij [kartę definicji zdarzenia (CSV)](media/1_7_karta_definicji_zdarzenia.csv). Osobno zaznacz definicję, moment, sposób podsumowania i stan porównywalności. Progi i sytuacje są fikcyjne; nie służą ocenie klinicznej ani wyborowi terapii.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
