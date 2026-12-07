@@ -1,0 +1,5 @@
+id,obserwacja_1,obserwacja_2,skladowe_1,skladowe_2,suma_1,suma_2,oczekiwany_odczyt
+SG1,09:00,09:20,E4 V4 M6,E3 V5 M6,14,14,E niższe i V wyższe przy równej sumie
+SG2,10:10,10:40,E3 V4 M6,E4 V4 M5,13,13,E wyższe i M niższe przy równej sumie
+SG3,11:00,11:20,E4 V4 M6,E4 V-NT M6,14,,brak porównania sum i składowej V
+SG4,12:10,12:35,,E4 V4 M6,14,14,nie odtwarzać wcześniejszych składowych z sumy

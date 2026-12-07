@@ -510,6 +510,21 @@ Wypełnij [kartę punktu odniesienia GCS (CSV)](materialy/16_3_karta_gcs_punkt_o
 
 **Ćwiczenie:** [Karta zapisu korekty MoCA](materialy/16_3_karta_zapisu_korekty_moca.csv). W MKR1 wskaż, dlaczego różnica jednego punktu nie dowodzi zmiany funkcji poznawczych. W MKR2 odnotuj, czego nie wiadomo, bez zastępowania brakujących danych domysłem. Osobno przechowuj datę, wersję, język i ograniczenia oceny. Nie kopiujemy pytań testu i nie stosujemy progów diagnostycznych. Źródło wydawcy odczytano 7 XII 2026. Wynik wymaga interpretacji przez osoby uprawnione i w kontekście klinicznym.
 
+#### 8.5.5. Niezmieniona suma GCS nie oznacza niezmienionych składowych
+
+**Cel ćwiczenia:** porównać E, V i M między dwoma rzeczywistymi momentami obserwacji, zamiast uznać samą sumę za zapis przebiegu. [Glasgow Structured Approach: Recording the GCS](https://www.glasgowcomascale.org/recording-gcs/) zaleca przekazywanie opisów składowych, ponieważ identyczne sumy mogą oznaczać różne odpowiedzi. Przy nieocenialnej składowej nie podstawia się za nią liczby do sumy [3].
+
+| Karta | Pierwsza obserwacja | Druga obserwacja | Odczyt zapisu |
+|---|---|---|---|
+| SG1 | E4 V4 M6 (14) | E3 V5 M6 (14), porównywalne warunki | E obniżyło się, V wzrosło, M zapisano tak samo. Nie pisz „bez zmian”. |
+| SG2 | E3 V4 M6 (13) | E4 V4 M5 (13), porównywalne warunki | E wzrosło, M obniżyło się. Same składowe nie wyjaśniają przyczyny. |
+| SG3 | E4 V4 M6 (14) | E4 V-NT M6; powód nieocenialności zapisano | Brak porównania sum i oceny trendu V. E i M porównaj tylko przy udokumentowanych warunkach. |
+| SG4 | W przekazaniu podano tylko „14” | E4 V4 M6 (14) | Wiadomo, że podane sumy są takie same. Nie znamy wcześniejszych składowych; odszukaj zapis źródłowy, nie odtwarzaj go z sumy. |
+
+**Zadanie:** uzupełnij [kartę zmian składowych GCS (CSV)](materialy/16_3_karta_zmian_skladowych_gcs.csv). Dla SG1 napisz jedno zdanie przekazania z czasem obu ocen: „O 09:00 E4 V4 M6, o 09:20 E3 V5 M6; suma pozostała 14, ale zmieniły się odpowiedzi oczna i słowna”. Dodaj słowny opis faktycznie zapisanych reakcji, jeśli jest dostępny. W SG3 i SG4 zaznacz, czego nie można ustalić. Nie dopisuj urazu, przyczyny ani rozpoznania z samych liczb.
+
+Karty są fikcyjne. W rzeczywistej sytuacji nowej gorszej odpowiedzi nie należy pomijać dlatego, że suma nie spadła. Znaczenie obserwacji i dalsze działania ocenia uprawniony zespół zgodnie z kontekstem i lokalną procedurą.
+
 ## 9. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |
