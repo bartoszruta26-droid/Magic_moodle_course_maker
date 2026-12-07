@@ -577,6 +577,19 @@ Karty są fikcyjne. W rzeczywistej sytuacji nowej gorszej odpowiedzi nie należy
 
 **Debriefing:** porównaj EO2 z EO3. W obu kartach oczy są zamknięte, ale nie jest to ten sam wynik oceny. Na [karcie zapisu otwarcia oczu (CSV)](materialy/16_3_karta_zapisu_otwarcia_oczu_gcs.csv) odnotuj obserwację, ograniczenie, datę i źródło dokumentacji. Ćwiczenie dotyczy odczytu zapisu, nie wykonywania prób, rozpoznania ani decyzji klinicznych poza lokalną procedurą.
 
+#### 8.5.7. Brak słów w zapisie nie oznacza V1
+
+**Cel:** rozróżnić brak odpowiedzi głosowej w przeprowadzonej ocenie, nieocenialność i brak informacji. [Glasgow Structured Approach: karta oceny](https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid-English.pdf#page=1) oraz [FAQ](https://www.glasgowcomascale.org/faq/) odróżniają V1, czyli brak słyszalnej reakcji bez udokumentowanej przeszkody, od V–NT, gdy czynnik uniemożliwia ocenę odpowiedzi słownej. Nie zastępuj V–NT jedynką ani nie obliczaj z takiego zapisu całkowitej punktacji.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| VS1 | Zespół odnotował brak słyszalnej reakcji w przeprowadzonej ocenie i brak czynnika zakłócającego. | Zapis odpowiada V1. Nie dopisuj przyczyny ani wyniku innych składowych. |
+| VS2 | W zapisie źródłowym podano rurkę intubacyjną jako przyczynę niemożności oceny odpowiedzi słownej. | Zachowaj V–NT i przyczynę, bez wpisywania V1 albo całkowitej punktacji. |
+| VS3 | Uczestnik opisu nie używa słów, ale odnotowano jedynie jęki. | Zapis nie oznacza braku słyszalnej reakcji. W karcie skali jęki bez słów odpowiadają V2, jeżeli ocena była możliwa. |
+| VS4 | W przekazaniu zanotowano tylko «bez słów», bez opisu badania, dźwięków ani przeszkody. | Nie uzupełniaj V1, V2 ani V–NT. Oddziel brak opisu od wyniku i odszukaj zapis źródłowy. |
+
+**Ćwiczenie:** w [karcie roboczej (CSV)](materialy/16_3_karta_zapisu_odpowiedzi_slownej_gcs.csv) zapisz udokumentowaną obserwację, ograniczenie i wniosek. Te fikcyjne przypadki służą ocenie dokumentacji, nie uczą samodzielnego badania ani podejmowania decyzji klinicznych.
+
 ## 9. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |
