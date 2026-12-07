@@ -1,0 +1,5 @@
+id,vi_l,najwieksza_vc_sesji_l,va_l,najwieksza_inna_akceptowalna_va_l,vi_vc_pct,stan,uzasadnienie
+"VI1","3.60","4.00","","","90","spełnione podstawowe","Dokładnie 90% największej VC z tej samej sesji; warunek dotyczący VA nie jest w tej ścieżce potrzebny."
+"VI2","4.30","5.00","4.75","5.00","86","spełnione alternatywne","Różnica VA to 0,25 l; większa tolerancja to 5% z 5,00 l, czyli 0,25 l."
+"VI3","3.44","4.00","3.56","3.80","86","niespełnione","Różnica VA to 0,24 l; 5% z 3,80 l to 0,19 l, więc obowiązuje większa tolerancja 0,20 l."
+"VI4","3.44","4.00","3.70","","86","nie można potwierdzić alternatywnego","Nie udokumentowano VA z innego akceptowalnego manewru; nie zastępuj go TLC ani wartością z poprzedniej wizyty."

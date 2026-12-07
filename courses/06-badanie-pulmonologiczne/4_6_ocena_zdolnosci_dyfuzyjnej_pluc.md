@@ -41,6 +41,19 @@ flowchart TD
 
 **Ćwiczenie:** uzupełnij [kartę jakości manewrów (CSV)](materialy/4_6_karta_powtarzalnosci_dlco.csv). Dla PQ1 zapisz w dwóch zdaniach, co pracownia zaraportowała i czego nie ustalono. Dla PQ2 oddziel podobieństwo liczb od statusu technicznego każdej próby. To ćwiczenie z czytania raportu, nie instrukcja wykonywania manewrów ani decyzja o powtórzeniu badania.
 
+### 4.6.2.2. Objętość wdechu w DLCO: próg podstawowy i warunkowy wyjątek
+
+Ćwiczenie dotyczy **jednego warunku jakości** z tabeli 3 [standardu ERS/ATS pomiaru DLCO metodą pojedynczego oddechu](https://publications.ersnet.org/lookup/pmid/28049168) [1]. Odczytaj objętość wdechu VI w danym manewrze i największą pojemność życiową VC udokumentowaną w tej samej sesji. Podstawowy warunek to VI stanowiąca co najmniej 90% tej VC. Przy wartości od 85% do poniżej 90% sprawdź dodatkowo VA: porównaj ją z największą VA z **innych akceptowalnych manewrów**. Dopuszczalna bezwzględna różnica to większa z dwóch wartości: 0,20 l albo 5% porównawczej VA. Brak danych odniesienia nie daje podstaw do potwierdzenia wyjątku. VA i VC to różne wielkości; żadnej z nich nie zastępuj TLC.
+
+| Karta | VI / największa VC tej sesji (l) | VA próbki / największa VA z innych akceptowalnych prób (l) | Odczyt warunku |
+| --- | --- | --- | --- |
+| VI1 | 3,60 / 4,00 (90%) | niepotrzebna do tego warunku / brak danych | Dokładnie 90% największej VC z tej samej sesji; warunek dotyczący VA nie jest w tej ścieżce potrzebny. |
+| VI2 | 4,30 / 5,00 (86%) | 4,75 / 5,00 | Różnica VA to 0,25 l; większa tolerancja to 5% z 5,00 l, czyli 0,25 l. |
+| VI3 | 3,44 / 4,00 (86%) | 3,56 / 3,80 | Różnica VA to 0,24 l; 5% z 3,80 l to 0,19 l, więc obowiązuje większa tolerancja 0,20 l. |
+| VI4 | 3,44 / 4,00 (86%) | 3,70 / brak danych | Nie udokumentowano VA z innego akceptowalnego manewru; nie zastępuj go TLC ani wartością z poprzedniej wizyty. |
+
+**Ćwiczenie:** [karta sprawdzania objętości wdechu (CSV)](materialy/4_6_karta_kryterium_objetosci_wdechu.csv). W VI2 i VI3 podano taki sam odsetek VI/VC, lecz decyzja co do tego warunku jest inna. Zapisz osobno względną objętość wdechu, różnicę VA oraz podstawę jej porównania. Na granicy nie należy mechanicznie zaokrąglać wyników z wydruku na korzyść akceptowalności; przy niepełnych danych potwierdź dokładny zapis w pracowni. W VI4 zapisz, której wartości brakuje, zamiast wpisywać, że kryterium na pewno nie zostało spełnione. Potwierdzenie tego warunku nie potwierdza pełnej akceptowalności manewru ani powtarzalności pomiaru (zob. § 4.6.2.1). To przykłady czytania raportu, nie instrukcja wykonania badania ani indywidualna decyzja kliniczna.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.
