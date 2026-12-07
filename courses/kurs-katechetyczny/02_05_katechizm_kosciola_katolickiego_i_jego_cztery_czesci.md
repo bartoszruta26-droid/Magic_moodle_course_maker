@@ -413,6 +413,19 @@ Wersja sprawdzająca pracę samodzielną: poproś o poprawę innego zdania z ide
 
 **Ćwiczenie:** wypełnij [kartę funkcji śpiewu (CSV)](assets/02_05_karta_funkcji_spiewu.csv). Dla wybranej karty wskaż jedno kryterium KKK i jedną informację, której brakuje przed decyzją. Przykłady nie rozstrzygają o dopuszczeniu repertuaru. W rzeczywistej celebracji stosuje się normy właściwe dla obrządku, miejsca i czynności liturgicznej. Polskie opisy są omówieniem Katechizmu, nie tłumaczeniem urzędowym.
 
+### 4.16. Obraz i słowo w liturgii
+
+**Cel:** wyjaśnić związek świętego obrazu z Wcieleniem i odróżnić odczytanie teologiczne od oceny estetycznej. [KKK 1159–1162](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1/ii_how_is_the_liturgy_celebrated.html) wskazuje Chrystusa jako zasadniczy temat ikony liturgicznej. Wcielenie pozwala przedstawiać Syna, który stał się człowiekiem; nie oznacza, że obraz przedstawia niewidzialną naturę Boga. Słowo i obraz mogą się wzajemnie objaśniać, lecz obraz nie zastępuje głoszenia słowa. Katechizm odnosi wizerunki Maryi i świętych do Chrystusa, nie przedstawia ich jako niezależnych źródeł zbawienia.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| IO1 | Uczeń uważa, że wizerunek Chrystusa wyczerpująco przedstawia niewidzialną naturę Boga. | KKK 1159 wiąże możliwość przedstawiania Chrystusa z rzeczywistym Wcieleniem; obraz nie wyczerpuje tajemnicy Boga. |
+| IO2 | Prowadzący sądzi, że wystarczy pokazać obraz, bez odniesienia do fragmentu Ewangelii. | KKK 1160 prowadzi do wzajemnego objaśniania słowa i obrazu. Najpierw wskaż fragment, a następnie odróżnij jego treść od wyborów artysty. |
+| IO3 | Grupa opisuje obraz świętego wyłącznie jako pamiątkę po wybitnej osobie. | KKK 1161 podkreśla związek świętych z Chrystusem. Pamięć biograficzna może pomagać, ale nie wyczerpuje teologicznego sensu obrazu. |
+| IO4 | Uczestnik ocenia wyłącznie estetykę przedstawienia, nie potrafi wskazać związku z modlitwą ani słowem. | KKK 1162 zestawia kontemplację ikony z rozważaniem słowa i śpiewem, by odnosić je do przeżywanego misterium i życia wiernych. |
+
+**Ćwiczenie:** wybierz kartę i w [arkuszu obrazu i słowa (CSV)](assets/02_05_karta_obrazu_i_slowa.csv) zapisz: numer punktu KKK, zdanie wyjaśnienia i granicę wniosku. Przy pracy z reprodukcją oddziel to, co rzeczywiście można zobaczyć, od interpretacji oraz szczegółów pochodzących z tradycji artystycznej. Zakończ jednym zdaniem o związku znaku z konkretnym fragmentem Ewangelii. Nie jest to przewodnik do zatwierdzania wyposażenia liturgicznego ani urzędowy przekład Katechizmu. Podstawa: oficjalna edycja watykańska (EN), odczyt 7 XII 2026.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciola_katolickiego.md) zawiera już materiał Vatican News o rocznicy Katechizmu; w 2.5 użyj go pomocniczo do rozpoznania gatunku, **nie licz jako nowego filmu**. Metadane wydawcy potwierdzono w poprzednim przebiegu, nie potwierdzono odtwarzania i napisów. Alternatywa: `Fidei depositum` nr 3 oraz KKK 13–17. Uczestnik odpowiada na pytanie o cztery powiązane części na podstawie tych tekstów, nie na podstawie opisu filmu ani daty obchodów. Poniżej podano odrębne pomoce dla poszczególnych pracowni.
