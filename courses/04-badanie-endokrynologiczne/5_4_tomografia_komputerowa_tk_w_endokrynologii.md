@@ -338,6 +338,19 @@ W [karcie kontroli hormonalnej (CSV)](assets/5_4_karta_kontroli_hormonalnej_nadn
 
 **Debriefing:** w [karcie chorób współistniejących (CSV)](assets/5_4_karta_chorob_wspolistniejacych_macs.csv) wpisz oddzielnie dane potwierdzone, dane nieprzekazane i kwestię wymagającą oceny przez zespół. Ćwiczenie uczy poprawnego przekazywania dokumentacji; nie proponuje badań ani leczenia konkretnej osoby.
 
+#### 5.5.9. Obraz obustronny nie rozstrzyga wydolności nadnerczy
+
+**Cel:** zauważyć osobne pytanie o wydolność nadnerczy w dokumentacji wybranych obustronnych zmian. [ESE/ENSAT 2023, R.6.1.6](https://academic.oup.com/ejendo/article/189/1/G1/7198474) zaleca ocenę w kierunku niedoczynności nadnerczy przy obustronnych przerzutach, chłoniaku, naciekowej chorobie zapalnej lub krwotokach. Sama kategoria obrazu nie jest rozpoznaniem niedoczynności. Ocena wydolności nie jest też tym samym co pytanie o autonomiczne wydzielanie kortyzolu w poprzednim ćwiczeniu.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| NN1 | Dokumentacja zespołu zawiera rozpoznanie zmian przerzutowych w obu nadnerczach. Brak podsumowania oceny wydolności. | Zaznacz, że ocena czynności jest osobnym elementem zalecenia. Brak wpisu nie przesądza o wyniku. |
+| NN2 | Obraz opisano jako obustronny krwotok; osobna notatka zespołu zawiera ocenę wydolności i datę. | Zachowaj oba zapisy osobno, z datami i źródłami. Nie wyprowadzaj rozpoznania z opisu samego obrazu. |
+| NN3 | W opisie różnicowym wymieniono chłoniaka i naciek zapalny. Nie ma udokumentowanego rozstrzygnięcia rozpoznania. | Nie zamieniaj propozycji różnicowych w rozpoznanie. W przekazaniu wskaż niepewność i oddziel pytanie o czynność. |
+| NN4 | W obu badaniach występuje słowo «obustronnie», lecz w pierwszym opisano dwa gruczolaki, a w drugim obustronne zmiany naciekowe. | Nie stosuj tego samego wniosku do obu opisów. Istotny jest charakter zmian, nie sama obustronność. |
+
+**Debriefing:** w [karcie oceny wydolności nadnerczy (CSV)](assets/5_4_karta_oceny_niedoczynnosci_nadnerczy.csv) zapisz oddzielnie: obie strony i typ zmian, czy typ ustalono czy tylko rozważano, oraz jaki wniosek o czynności znajduje się w dokumentacji. Nie dopisuj wyników ani zaleceń leczenia. Ćwiczenie nie podaje progów ani schematu badań i nie zastępuje oceny klinicznej.
+
 ### 5.6. Różnicowanie wybranych zmian nadnerczy
 
 | Zmiana | Możliwe cechy TK | Ważne ograniczenia |
