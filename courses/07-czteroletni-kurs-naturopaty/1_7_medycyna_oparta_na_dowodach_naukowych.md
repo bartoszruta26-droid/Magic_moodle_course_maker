@@ -650,6 +650,30 @@ W hipotetycznym badaniu ryzyko zdarzenia wynosi 12% w grupie kontrolnej i 9% w g
 
 Uczestnik formułuje pytanie PICO, dokumentuje strategię wyszukiwania, wybiera badania według uprzednich kryteriów, ocenia ryzyko błędu i przedstawia wyniki bezwzględne. Odrębnie omawia bezpieczeństwo, dostępność oraz preferencje pacjenta. Wniosek zawiera datę kwerendy, poziom niepewności i warunki aktualizacji. Ocena nie zależy od tego, czy wynik potwierdza preferowaną metodę.
 
+### 1.7.49.1. Nie udało się uzyskać raportu to nie to samo co wykluczenie
+
+**Cel ćwiczenia:** rozliczyć etap od próby uzyskania raportu do decyzji o włączeniu, bez wpisywania domniemanych powodów wykluczenia. Punkt 16a PRISMA 2020 rozróżnia raporty, do których nie uzyskano dostępu, od raportów uzyskanych, ocenionych i wyłączonych ze wskazaniem powodu. Sam tytuł, zgodny z tematem, nie jest dowodem spełnienia kryteriów; nieczytelny odnośnik ani dostęp wyłącznie do streszczenia nie dowodzi ich niespełnienia.
+
+| Informacja z dziennika | Gdzie ująć w ćwiczeniu | Co zachować jako dowód decyzji |
+|---|---|---|
+| Rekord odrzucono w selekcji tytułu i streszczenia według uprzedniego kryterium | Rekord wyłączony na etapie przesiewu, nie raport oceniony szczegółowo | Etap, identyfikator i zastosowane kryterium |
+| Podjęto próbę uzyskania raportu; potrzebnego dokumentu nie otrzymano | Raport nieuzyskany, nie wykluczony po ocenie | Identyfikator, udokumentowane próby i data ostatniego sprawdzenia |
+| Raport jest dostępny i jednoznacznie nie spełnia uprzednio ustalonego kryterium | Raport oceniony, następnie wyłączony | Konkretne kryterium i miejsce w raporcie pozwalające odtworzyć decyzję |
+| Dwa raporty przedstawiają to samo kwalifikujące się badanie | Dwa włączone raporty, jedno badanie | Wspólny identyfikator oraz przesłanki powiązania; por. § 1.7.28.1 |
+
+```mermaid
+flowchart TD
+    A["Podjęto próbę uzyskania raportu"] --> B{"Uzyskano raport?"}
+    B -->|Nie| C["Zapisz nieuzyskanie i wykonane próby"]
+    B -->|Tak| D["Oceń według kryteriów"]
+    D -->|Udokumentowano niespełnienie| E["Zapisz powód wyłączenia"]
+    D -->|Kwalifikuje się| F["Powiąż raport z badaniem"]
+```
+
+**Warsztat:** [cztery karty przepływu raportów (CSV)](media/1_7_karta_dostepnosci_raportu.csv). Klucz szkoleniowy: przy jednym podejściu dla każdej karty cztery raporty poszukiwano, jednego nie uzyskano, trzy oceniono, jeden wyłączono, a dwa włączone raporty opisują jedno badanie. Liczniki dotyczą jedynie tego fikcyjnego fragmentu; brak w nim wcześniejszego przesiewu. Powiedz, co się zmieni w następnym cyklu, jeśli odzyskasz RK2: dopiero ocena zadecyduje o wyniku kwalifikacji. Jeśli raport uzyskano, ale nie zawiera informacji niezbędnej do decyzji, odnotuj brak tych danych i przewidziany w protokole dalszy krok. Nie zmieniaj jego statusu na „nieuzyskany” ani nie przypisuj pewnego wykluczenia samemu brakowi informacji. Zaznacz, że nieodnalezione raporty mogą ograniczać pewność wniosków, nawet jeśli liczniki są poprawne.
+
+**Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD i wsp. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. doi:10.1136/bmj.n160. [Punkt 16a u wydawcy](https://www.bmj.com/content/372/bmj.n160). Sprawdzono 7 XII 2026. PRISMA jest standardem raportowania; sama poprawna tabela nie potwierdza kompletności wyszukiwania ani jakości wniosków.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?

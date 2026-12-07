@@ -1,0 +1,5 @@
+id,proba,uzyskano,ocena,kwalifikacja,identyfikator_badania
+RK1,Tak,Tak,Pełny raport: projekt nie spełnia uprzedniego kryterium,Wyłączony z udokumentowanym powodem,
+RK2,Tak,Nie,Dostępne wyłącznie streszczenie: decyzja wymaga raportu,Raport nieuzyskany,
+RK3,Tak,Tak,Raport główny kwalifikującego się badania,Włączony,ST-01
+RK4,Tak,Tak,Raport uzupełniający badania ST-01 potwierdzony wspólnym numerem rejestracji,Włączony,ST-01
