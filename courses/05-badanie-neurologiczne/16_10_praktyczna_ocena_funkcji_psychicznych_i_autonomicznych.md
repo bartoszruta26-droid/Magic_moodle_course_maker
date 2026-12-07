@@ -137,6 +137,19 @@ Jeżeli ciężki ból lędźwiowy promieniuje do nogi i pojawia się nowe zaburz
 
 Gdy dominują dolegliwości przewlekłe bez ostrej zmiany, przydatne są opis wpływu na sen i udział w zajęciach oraz zajęcie się barierami dostępu, przy równoczesnej ocenie klinicznej według lokalnej ścieżki. Produkty chłonne, wcześniejszy sposób oddawania moczu, dostęp do pomocy i inne choroby należą do kontekstu, ale nie są substytutem rozpoznania. Nie wdrażaj samodzielnie cewnikowania, zmian płynów, ćwiczeń zwieraczy ani zleceń lekowych na podstawie tej lekcji.⁹
 
+### 16.10.7.1. Dzienniczek mikcji nie mierzy zalegania po mikcji
+
+**Cel:** w przekazaniu oddzielić objaw zgłaszany przez osobę, dane z dzienniczka oraz wynik badania zalegania. W [NICE CG148, pkt 1.1.8 i 1.1.10](https://www.nice.org.uk/guidance/cg148/chapter/Recommendations#assessment-of-lower-urinary-tract-dysfunction-in-patients-with-neurological-conditions) dzienniczek dokumentuje przyjmowane płyny, częstość mikcji i objętość oddanego moczu; pomiar ultrasonograficzny po mikcji dotyczy moczu pozostającego w pęcherzu. To różne wartości, nawet gdy obie podano w mililitrach. Odnotuj źródło, datę, rodzaj pomiaru i epizod, z którym wynik jest powiązany. Dzienniczek nie wyznacza wyniku USG, a wynik jednego badania nie zastępuje relacji o odczuciach i funkcjonowaniu.
+
+| Karta | Fikcyjna informacja | Wniosek do przekazania |
+| --- | --- | --- |
+| MZ1 | W dzienniczku zapisano oddanie 180 ml. Nie ma wyniku pomiaru po tej mikcji. | 180 ml to objętość oddana. Objętość zalegająca po tej mikcji jest nieznana. |
+| MZ2 | Osoba zgłasza uczucie niepełnego opróżnienia. Oddzielny raport pracowni opisuje USG wykonane po mikcji. | Zachowaj relację i wynik jako dwa odrębne źródła. Nie poprawiaj zgłoszonego odczucia na podstawie samego wyniku ani odwrotnie. |
+| MZ3 | Jest dzienniczek z poniedziałku i wynik USG po mikcji ze środy. W skróconej notatce oba mają jednostkę ml. | Zachowaj daty przy obu wpisach. Nie traktuj ich jak pary dotyczącej tej samej mikcji i nie wyliczaj z nich objętości przed mikcją. |
+| MZ4 | W dzienniczku jest godzina mikcji, ale pomiaru objętości nie wpisano. | Jest zapis czasu, ale objętość nie została udokumentowana. Nie podstawiaj zera i nie usuń samego wpisu o mikcji. |
+
+**Ćwiczenie:** [karta mikcji i zalegania (CSV)](materialy/16_10_karta_mikcji_i_zalegania.csv). Rozpisz każdy przypadek w polach „relacja”, „dzienniczek”, „badanie” i „brak danych”. To ćwiczenie z lektury fikcyjnych danych, nie instrukcja wykonywania USG, zmiany płynów ani rozpoznania z konkretnej wartości. NICE opisuje brytyjską ścieżkę kliniczną; przy nowym sygnale alarmowym właściwa jest pilna ocena według procedury, nie zbieranie dzienniczka zamiast niej.⁹
+
 ## 16.10.8. Połykanie: sygnał, przesiew i ocena specjalistyczna
 
 W języku potocznym „połykanie” brzmi jak pojedynczy ruch. W badaniu funkcjonalnym rozdziel przygotowanie i transport w jamie ustnej, przejście przez gardło z ochroną dróg oddechowych oraz transport przełykowy. Istotna jest koordynacja, a nie sama możliwość uchwycenia przedmiotu wargami lub wykonania ruchu języka. Zmiana głosu, mowy i kontroli wydzieliny może przykuwać uwagę, ale nie jest wiarygodnym samodzielnym pomiarem bezpieczeństwa połykania. Badanie nerwów czaszkowych [z lekcji 16.4](16_4_praktyczne_badanie_nerwow_czaszkowych.md) i przesiew połykania odpowiadają na różne pytania.¹² ¹³

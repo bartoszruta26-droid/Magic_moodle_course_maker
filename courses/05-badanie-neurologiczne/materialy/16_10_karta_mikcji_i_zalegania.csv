@@ -1,0 +1,5 @@
+id,material,dzienniczek,odrebne_zrodlo,granica_wniosku
+MZ1,fikcyjny,180 ml oddanego moczu,Brak badania po mikcji,Nie znamy objętości zalegającej
+MZ2,fikcyjny,Brak danych dzienniczkowych,Zgłoszone odczucie i odrębny raport USG,Nie zrównywać relacji z wynikiem pomiaru
+MZ3,fikcyjny,Wpis z poniedziałku,USG po mikcji ze środy,Nie łączyć w parę pomiarową
+MZ4,fikcyjny,Godzina bez objętości,Nie podano,Brak pomiaru to nie zero
