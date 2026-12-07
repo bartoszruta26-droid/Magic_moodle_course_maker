@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="247" viewBox="0 0 720 247" role="img" aria-labelledby="title description">
+  <title id="title">Od przykładu do samodzielnej odpowiedzi</title>
+  <desc id="description">Cztery etapy: wspólny przykład, pierwsza próba z korektą, przypomnienie po przerwie, nowe zadanie.</desc>
+  <g font-family="system-ui, DejaVu Sans, sans-serif">
+    <rect x="1" y="1" width="718" height="245" rx="21" fill="#FCFAF5" stroke="#BCCDCD"/>
+    <rect x="27" y="30" width="6" height="29" rx="3" fill="#315F9B" stroke="none"/>
+    <text x="45" y="53" text-anchor="start" font-size="26" font-weight="700" fill="#172A38">Od przykładu do samodzielnej odpowiedzi</text>
+        <path d="M 82 119 L 663 119" stroke="#315F9B" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="115" cy="119" r="17" fill="#315F9B"/>
+    <text x="115" y="125" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="115" y="166" text-anchor="middle" font-size="16" font-weight="700" fill="#172A38">Przykład</text>
+    <text x="115" y="195" text-anchor="middle" font-size="14" font-weight="400" fill="#425F70">Prowadzący pokazuje</text>
+    <text x="115" y="216" text-anchor="middle" font-size="14" font-weight="400" fill="#425F70">tok rozumowania.</text>
+    <circle cx="279" cy="119" r="17" fill="#315F9B"/>
+    <text x="279" y="125" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="279" y="166" text-anchor="middle" font-size="16" font-weight="700" fill="#172A38">Pierwsza próba</text>
+    <text x="279" y="195" text-anchor="middle" font-size="14" font-weight="400" fill="#425F70">Uczestnik odpowiada</text>
+    <text x="279" y="216" text-anchor="middle" font-size="14" font-weight="400" fill="#425F70">i otrzymuje korektę.</text>
+    <circle cx="443" cy="119" r="17" fill="#315F9B"/>
+    <text x="443" y="125" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="443" y="166" text-anchor="middle" font-size="16" font-weight="700" fill="#172A38">Powrót po przerwie</text>
+    <text x="443" y="195" text-anchor="middle" font-size="14" font-weight="400" fill="#425F70">Uczestnik przywołuje</text>
+    <text x="443" y="216" text-anchor="middle" font-size="14" font-weight="400" fill="#425F70">znaczenie z pamięci.</text>
+    <circle cx="607" cy="119" r="17" fill="#315F9B"/>
+    <text x="607" y="125" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="607" y="166" text-anchor="middle" font-size="16" font-weight="700" fill="#172A38">Nowe zadanie</text>
+    <text x="607" y="195" text-anchor="middle" font-size="14" font-weight="400" fill="#425F70">Uczestnik stosuje</text>
+    <text x="607" y="216" text-anchor="middle" font-size="14" font-weight="400" fill="#425F70">to samo rozróżnienie.</text>
+  </g>
+</svg>

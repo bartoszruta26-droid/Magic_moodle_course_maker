@@ -1,0 +1,47 @@
+::PUL_02_05_01::Co ma pierwszeństwo przy obecnym nagłym ostrym bólu i nasilonej duszności? {
+=Uruchomienie pomocy przed dokończeniem pełnego wywiadu#Stan obecny może wymagać pilnej reakcji.
+~Oszacowanie ilości krwi w mililitrach#Ilość nie powinna opóźniać pomocy.
+~Ustalenie pełnej historii kaszlu#Historia nie ma tu pierwszeństwa.
+}
+
+::PUL_02_05_02::Co oznacza sam zapis, że ból nasila się przy wdechu? {
+=Opis zależności objawu#Ta cecha nie rozstrzyga źródła.
+~Pewne rozpoznanie zapalenia opłucnej#Do rozpoznania potrzeba oceny klinicznej.
+~Wykluczenie innych przyczyn bólu#Pojedyncza cecha nie wyklucza innych przyczyn.
+}
+
+::PUL_02_05_03::Jak zapisać krew zgłoszoną po kaszlu bez ustalonego źródła? {
+=Pacjent zgłasza krew po kaszlu, źródło nieustalone#Rozróżniasz relację od rozpoznania.
+~Potwierdzono krwioplucie z dolnych dróg oddechowych#Kolejność nie potwierdza pochodzenia krwi.
+~Potwierdzono krwawienie z przewodu pokarmowego#Nie ma danych do potwierdzenia źródła.
+}
+
+::PUL_02_05_04::Który zapis najlepiej oddaje dwie sprzeczne relacje o kolejności? {
+=Oddzielne relacje z przypisaniem, kto co zaobserwował#Nie ukrywasz niepewności ani różnicy.
+~Wersja świadka jako ustalony fakt#Nie rozstrzygnięto wiarygodności i źródła.
+~Skrót bez informacji o rozbieżności#Rozbieżność jest użyteczną informacją.
+}
+
+::PUL_02_05_05::Co zrobić, jeśli ilości krwi nie zmierzono? {
+=Zachować słowa osoby lub zaznaczyć nieustaloną ilość#Opis nie udaje pomiaru.
+~Podać dokładną objętość na podstawie chusteczki#To pozorna precyzja.
+~Uznać ilość za bezpieczną#Brak pomiaru nie rozstrzyga pilności.
+}
+
+::PUL_02_05_06::Jak zapisać duszność, jeśli pytania nie zadano i jej nie oceniano? {
+=Nie oceniono duszności#Brak danych różni się od nieobecności.
+~Bez duszności#To niepotwierdzony zapis ujemny.
+~Duszność potwierdzona#Nie ma podstaw do potwierdzenia.
+}
+
+::PUL_02_05_07::Co warto najpierw przekazać przy eskalacji? {
+=Aktualny stan, chronologię i co pozostaje nieustalone#Informacje pomagają odbiorcy bez zgadywania etiologii.
+~Wybraną nazwę choroby bez objawów#Hipoteza nie zastąpi opisu.
+~Samą barwę krwi#Nie opisuje stanu obecnego.
+}
+
+::PUL_02_05_08::Jak wykorzystać brytyjski materiał w polskim ćwiczeniu? {
+=Porównać cechy alarmowe, ale zastosować polską ścieżkę i numery#Zagraniczne informacje nie zastępują lokalnej organizacji.
+~Przepisać numer brytyjski do polskiej karty#Numer zależy od kraju.
+~Potraktować stronę jako samodzielny algorytm rozpoznania#Jest to informacja dla pacjentów.
+}

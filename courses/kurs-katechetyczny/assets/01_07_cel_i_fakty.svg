@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="267" viewBox="0 0 720 267" role="img" aria-labelledby="title description">
+  <title id="title">Dwie informacje o drodze uczestnika</title>
+  <desc id="description">Cel zgłoszenia i wiedza o dotychczasowych sakramentach wymagają osobnego ustalenia.</desc>
+  <g font-family="system-ui, DejaVu Sans, sans-serif">
+    <rect x="1" y="1" width="718" height="265" rx="21" fill="#FCFAF5" stroke="#BCCDCD"/>
+    <rect x="27" y="30" width="6" height="29" rx="3" fill="#176653" stroke="none"/>
+    <text x="45" y="53" text-anchor="start" font-size="26" font-weight="700" fill="#172A38">Dwie informacje o drodze uczestnika</text>
+        <rect x="27" y="81" width="666" height="79" rx="15" fill="#E7F3ED" stroke="none"/>
+    <text x="43" y="104" text-anchor="start" font-size="18" font-weight="700" fill="#176653">Cel rozmowy</text>
+    <text x="43" y="129" text-anchor="start" font-size="15" font-weight="400" fill="#172A38">Lektura, inicjacja, powrót lub dialog</text>
+    <text x="675" y="129" text-anchor="end" font-size="15" font-weight="700" fill="#176653">Co osoba chce teraz zrobić?</text>
+    <rect x="27" y="172" width="666" height="79" rx="15" fill="#E9F0FA" stroke="none"/>
+    <text x="43" y="195" text-anchor="start" font-size="18" font-weight="700" fill="#315F9B">Fakty o inicjacji</text>
+    <text x="43" y="220" text-anchor="start" font-size="15" font-weight="400" fill="#172A38">Chrzest ustalony, jego brak lub wątpliwość</text>
+    <text x="675" y="220" text-anchor="end" font-size="15" font-weight="700" fill="#315F9B">Co już można wiarygodnie ustalić?</text>
+  </g>
+</svg>

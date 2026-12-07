@@ -1,0 +1,47 @@
+::NAT_01_16_01 Odmowa::Rodzina prosi o wizytę duchownego, ale osoba jej odmawia. Jak odpowiedzieć? {
+=Uszanować odmowę i kontynuować zwykłą opiekę#Prośba rodziny nie zastępuje tej decyzji.
+~Zorganizować wizytę bez uprzedzenia#Brak zaskoczenia nie zastępuje zgody.
+~Uzależnić dalsze wsparcie od zgody#Odmowa nie może być karana.
+}
+
+::NAT_01_16_02 Niereligijne wsparcie::Osoba niewierząca chce rozmowy o tym, co dla niej ważne. Co zrobić? {
+=Wysłuchać bez narzucania języka religijnego#Wsparcie odpowiada potrzebie osoby.
+~Nie proponować żadnego wsparcia#Brak religii nie wyklucza potrzeby rozmowy.
+~Uznać że oczekuje kontaktu z kapelanem#Nie można tego domniemywać.
+}
+
+::NAT_01_16_03 Zgoda::Co zrobić, gdy osoba wskazuje preferowaną wspólnotę? {
+=Osobno uzgodnić przekazanie prośby i potrzebne informacje#Zgoda na rozmowę i na przekazanie to różne decyzje.
+~Przesłać pełny wypis#Taka dokumentacja nie jest potrzebna do prośby o kontakt.
+~Skontaktować się z dowolnym duchownym#Nie zastępuje się wskazanego wyboru własnym.
+}
+
+::NAT_01_16_04 Granica::Po rozpoczęciu rozmowy pojawia się nowy niepokojący objaw. Co ma pierwszeństwo? {
+=Przekazanie objawu właściwemu zespołowi bez zwłoki#Wsparcie duchowe nie zastępuje opieki klinicznej.
+~Zakończenie zaplanowanej wizyty duchownego#Nie wolno opóźniać oceny.
+~Samodzielna interpretacja medyczna przez rozmówcę#Rozmówca działa w granicach roli.
+}
+
+::NAT_01_16_05 Zakres źródeł::Jak użyć wytycznych NHS England w polskim ćwiczeniu? {
+=Jako przykładu organizacji wsparcia z nazwanym zakresem#Źródło zagraniczne nie zastępuje miejscowych zasad.
+~Jako polskiej normy prawnej#Wytyczne NHS mają inną właściwość.
+~Jako dowodu leczenia choroby praktyką duchową#Wytyczne opisują wsparcie, nie wykazują takiej skuteczności.
+}
+
+::NAT_01_16_06 Przekazanie::Czy prośba o rozmowę upoważnia do wysłania całej notatki? {
+=Nie. To odrębne działania i zakres trzeba ustalić osobno#Minimalizacja dotyczy konkretnego celu.
+~Tak. Rozmowa oznacza zgodę na dowolne użycie danych#Zgoda na rozmowę nie jest ogólnym upoważnieniem.
+~Tak. Jeśli odbiorca jest związany ze wspólnotą#Sama przynależność nie wyznacza uprawnień.
+}
+
+::NAT_01_16_07 Odbiór::Prośbę przekazano ale nie ma odpowiedzi. Co jest potwierdzone? {
+=Przekazanie bez potwierdzenia odbioru#Nie dopisuj terminu ani odbioru.
+~Umówiona wizyta#Brak dowodu uzgodnienia terminu.
+~Odmowa kontaktu przez odbiorcę#Brak odpowiedzi nie jest odmową.
+}
+
+::NAT_01_16_08 Nadmiar informacji::W notatce do przekazania jest opis zdrowia niepotrzebny do celu. Co zrobić w ćwiczeniu? {
+=Ograniczyć treść i sprawdzić właściwego odbiorcę#Oceniaj każde pole względem celu prośby.
+~Przekazać cały opis dla kompletności#Kompletna relacja nie musi być potrzebna do przekazania.
+~Zastąpić opis odgadniętą religią osoby#Nie przypisuj osobie przekonań.
+}

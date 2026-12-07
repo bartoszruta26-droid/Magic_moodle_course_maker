@@ -1,0 +1,71 @@
+::NEURO_ANNEX_D01_pilnosc::Stare opadanie stopy i nowa nagła trudność mówienia. Który zapis jest właściwy? {
+=Osobno zapisać przewlekłą zmianę i pilnie przekazać nową#Nagła zmiana wymaga odrębnej uwagi mimo współistnienia starego objawu.
+~Przypisać obie jednej starej neuropatii#Nagła zmiana wymaga odrębnej uwagi mimo współistnienia starego objawu.
+~Ocenić wyłącznie chód przed zgłoszeniem#Nagła zmiana wymaga odrębnej uwagi mimo współistnienia starego objawu.
+}
+
+::NEURO_ANNEX_D02_proba::Czy przerwaną z powodu bólu próbę siły należy automatycznie zakodować jako zero? {
+~Tak, o ile zbadano drugą stronę#Brak pełnego wyniku nie jest pomiarem zerowym.
+~Tak, gdy brakuje innych obserwacji#Brak pełnego wyniku nie jest pomiarem zerowym.
+=Nie. Zapisz widoczny zakres, przerwanie i jego przyczynę#Brak pełnego wyniku nie jest pomiarem zerowym.
+}
+
+::NEURO_ANNEX_D03_ataxia::Co należy odnotować przy nagłym dwojeniu i niestabilności? {
+~Że niestabilność jest łagodna, jeśli twarz wygląda symetrycznie#Nagłość i współwystępujące cechy wpływają na pilność.
+=Dwie nowe cechy, czas zauważenia i brak bezpiecznej próby chodu#Nagłość i współwystępujące cechy wpływają na pilność.
+~Że dodatnia próba równowagi już wskazuje rozpoznanie#Nagłość i współwystępujące cechy wpływają na pilność.
+}
+
+::NEURO_ANNEX_D04_dane::Jak odróżnić chód związany z czuciem od zaburzeń o innej przyczynie w warsztacie? {
+=Uwzględnić warunki, rozkład danych i spójność z czuciem położenia#Pojedyncza cecha nie wystarcza do lokalizacji.
+~Rozstrzygnąć wyłącznie na podstawie szerokości podstawy#Pojedyncza cecha nie wystarcza do lokalizacji.
+~Zawsze przypisać pogorszenie po zamknięciu oczu móżdżkowi#Pojedyncza cecha nie wystarcza do lokalizacji.
+}
+
+::NEURO_ANNEX_D05_drz::Czy jedno nagranie drżenia spoczynkowego potwierdza chorobę Parkinsona? {
+~Tak, jeśli ruch po jednej stronie wydaje się regularny#Rozpoznanie choroby i opis drżenia nie są tym samym.
+~Tak, jeśli materiał ma podpis parkinsonizm#Rozpoznanie choroby i opis drżenia nie są tym samym.
+=Nie. Zapisuje warunki drżenia, dalsza ocena wymaga innych danych#Rozpoznanie choroby i opis drżenia nie są tym samym.
+}
+
+::NEURO_ANNEX_D06_mds::Jak MDS definiuje parkinsonizm ruchowy na potrzeby swoich klinicznych kryteriów? {
+~Wyłącznie obustronna trudność równowagi#Określenie zespołu nie jest jeszcze ustaleniem jego przyczyny.
+=Bradykinezja z drżeniem spoczynkowym lub sztywnością#Określenie zespołu nie jest jeszcze ustaleniem jego przyczyny.
+~Dowolne drżenie przy zachowanej szybkości ruchu#Określenie zespołu nie jest jeszcze ustaleniem jego przyczyny.
+}
+
+::NEURO_ANNEX_D07_swiadek::Jak traktować nową dezorientację u osoby z trudnościami pamięci? {
+=Oddziel zmianę od wcześniejszego stanu i podaj źródło wiadomości#Nową obserwację trzeba osobno ocenić i przekazać.
+~Załóż, że jest to zwykły przebieg wcześniejszej choroby#Nową obserwację trzeba osobno ocenić i przekazać.
+~Podaj brak zmiany bez pytania świadka#Nową obserwację trzeba osobno ocenić i przekazać.
+}
+
+::NEURO_ANNEX_D08_ruchy::Czy krótkie ruchy kończyn przy utracie przytomności same dowodzą napadu padaczkowego? {
+~Tak, bez względu na okoliczności i powrót kontaktu#Krótkie ruchy mogą wystąpić również podczas omdlenia.
+~Nie wolno odnotować ruchów bez rozpoznania napadu#Krótkie ruchy mogą wystąpić również podczas omdlenia.
+=Nie. Trzeba opisać zdarzenie przed, w trakcie i po nim#Krótkie ruchy mogą wystąpić również podczas omdlenia.
+}
+
+::NEURO_ANNEX_D09_bol::Co wynika tylko ze zgłoszenia bólu jako palącego? {
+~Dowód braku neuropatii, jeśli badanie jest niepełne#Znaczenie cechy rośnie wraz ze spójnym wywiadem i badaniem.
+=Jest to cecha wywiadu, a nie samodzielny dowód mechanizmu#Znaczenie cechy rośnie wraz ze spójnym wywiadem i badaniem.
+~Zawsze rozpoznanie radikulopatii#Znaczenie cechy rośnie wraz ze spójnym wywiadem i badaniem.
+}
+
+::NEURO_ANNEX_D10_korzen::Czy zgłaszanemu promieniowaniu bólu zawsze można nadać rozpoznanie radikulopatii? {
+=Nie. Zaburzenie funkcji korzenia wymaga odrębnych danych#Zgłaszany przebieg bólu należy oddzielić od funkcji ocenianej w badaniu.
+~Tak. Promieniowanie i zaburzenie funkcji korzenia są tym samym#Zgłaszany przebieg bólu należy oddzielić od funkcji ocenianej w badaniu.
+~Można na podstawie nasilenia bólu przypisać wynik badania odruchów#Zgłaszany przebieg bólu należy oddzielić od funkcji ocenianej w badaniu.
+}
+
+::NEURO_ANNEX_D11_brak::Co zrobić, jeśli informator nie wie, czy osoba odzyskała kontakt po utracie przytomności? {
+~Zapisać powrót jako szybki, bo drgawki były krótkie#Brak wiadomości nie jest obserwacją ani potwierdzeniem przeciwieństwa.
+~Wpisać brak kontaktu przez cały ten czas jako fakt#Brak wiadomości nie jest obserwacją ani potwierdzeniem przeciwieństwa.
+=Zaznaczyć brak danej i powiedzieć, jak ogranicza wniosek#Brak wiadomości nie jest obserwacją ani potwierdzeniem przeciwieństwa.
+}
+
+::NEURO_ANNEX_D12_model::Kiedy można przestać czekać na hipotezę i przekazać sytuację alarmową? {
+~Dopiero po wypełnieniu formularza do końca#Pilność może być jasna bez odpowiedzi o przyczynie.
+=Niezwłocznie, gdy zagrożenie wymaga zgłoszenia, niezależnie od rozpoznania#Pilność może być jasna bez odpowiedzi o przyczynie.
+~Dopiero po wyborze jednego najbardziej prawdopodobnego mechanizmu#Pilność może być jasna bez odpowiedzi o przyczynie.
+}

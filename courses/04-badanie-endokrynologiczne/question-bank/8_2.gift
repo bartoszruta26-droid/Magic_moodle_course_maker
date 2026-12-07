@@ -1,0 +1,83 @@
+::ENDO_08_02_01 Tożsamość produktu::Jak zapisać informację, gdy nazwa jest znana z relacji, ale nie potwierdzono postaci? {
+=Wpisać relację i oznaczyć postać jako niepotwierdzoną#Niepewność dotyczy konkretnego pola i można ustalić jej źródło.
+~Wybrać pierwszą charakterystykę o podobnej nazwie#Podobna nazwa nie rozstrzyga tożsamości produktu.
+~Założyć zgodność postaci, jeśli dokument ma niedawną datę#Aktualność dokumentu i tożsamość produktu to odrębne kwestie.
+}
+
+::ENDO_08_02_02 Ostrzeżenie::W którym punkcie wzorca EMA szuka się specjalnych ostrzeżeń i środków ostrożności? {
+=W punkcie 4.4#Punkt 4.4 dotyczy ostrzeżeń i środków ostrożności.
+~W punkcie 4.3#Punkt 4.3 dotyczy przeciwwskazań.
+~W punkcie 4.8#Punkt 4.8 dotyczy działań niepożądanych.
+}
+
+::ENDO_08_02_03 Dokument i plan::Co potwierdza odnalezienie wskazania w sprawdzonej ChPL? {
+=Status zapisu dla tego produktu w tym dokumencie#To nie rozstrzyga kwalifikacji ani indywidualnego planu.
+~Decyzję o zastosowaniu w indywidualnym przypadku#Odnalezienie zapisu nie zastępuje decyzji uprawnionego zespołu.
+~Fakt, że plan już uzgodniono z pacjentem#Uzgodnienie wymaga własnego udokumentowania.
+}
+
+::ENDO_08_02_04 Aktualność::Co zapisać przy wydruku bez oznaczenia wersji? {
+=Oddzielnie datę sprawdzenia i brak potwierdzenia wersji#Nie wolno utożsamiać daty sprawdzenia z datą rewizji.
+~Datę dzisiejszą jako datę zmiany dokumentu#Data odczytu nie jest datą aktualizacji.
+~Wersję najnowszego dokumentu o podobnej nazwie#Najpierw potwierdza się, którego produktu dotyczy wydruk.
+}
+
+::ENDO_08_02_05 Interakcje::Gdzie sprawdzić, czy dokument omawia interakcję z innym produktem? {
+=W punkcie 4.5 odpowiedniej ChPL#To sekcja interakcji. Sam odczyt nie jest oceną danego przypadku.
+~Wyłącznie w punkcie 4.1 tej ChPL#Punkt 4.1 opisuje wskazania, nie zastępuje sekcji interakcji.
+~W spisie dat indywidualnych wizyt#Daty wizyt nie są źródłem informacji o interakcjach.
+}
+
+::ENDO_08_02_06 Wynik::Czy widoczny wynik dowodzi że został odebrany? {
+=Nie. Dostępność i odbiór to odrębne stany#Notatka ma rozróżniać oba etapy.
+~Tak. Każdy odczyt systemu potwierdza odbiór#Widoczność nie dokumentuje działania osoby.
+~Tak. Brak uwagi oznacza wynik prawidłowy#Nie wyciągamy wniosku klinicznego z braku uwagi.
+}
+
+::ENDO_08_02_07 Odpowiedzialność::Co zapisać jeśli w planie brak odbiorcy wyniku? {
+=Brak potwierdzenia i pytanie do właściwego zespołu#To wskazuje lukę bez domysłu.
+~Nazwisko osoby z ostatniej notatki#To nie dowodzi aktualnego przydziału.
+~Że nie ma potrzeby przekazania wyniku#Nie należy mylić braku informacji z brakiem zadania.
+}
+
+::ENDO_08_02_08 Rozbieżność::Dwie datowane notatki wskazują różne osoby. Jaki jest właściwy krok w ćwiczeniu? {
+=Przekazać oba źródła i poprosić o ustalenie aktualnego przydziału#Zespół może rozstrzygnąć niejasność.
+~Usunąć starszą notatkę#Nie usuwamy śladu rozbieżności.
+~Wybrać osobę o najkrótszym nazwisku#To kryterium nie ma związku z odpowiedzialnością.
+}
+
+::ENDO_08_02_09 Podejrzenie::Co pozwala zapisać kolejność zastosowania produktu i dolegliwości? {
+=Opisać czas i podejrzenie bez potwierdzania przyczyny#Następstwo w czasie jest elementem opisu, nie dowodem związku.
+~Udowodnić działanie produktu#Sam porządek czasowy nie potwierdza związku.
+~Uznać że ocena przypadku jest zamknięta#Ocena wymaga szerszych danych.
+}
+
+::ENDO_08_02_10 Identyfikacja::Co zapisać jeśli w opisie występuje tylko grupa leków? {
+=Nie ustalono nazwy podejrzewanego produktu#To jawne wskazanie braku danych minimalnych.
+~Nazwę najczęściej stosowanego produktu z grupy#Nie wolno zastępować braku domysłem.
+~Że produkt można uznać za potwierdzony#Grupa nie identyfikuje produktu.
+}
+
+::ENDO_08_02_11 Dwa tory::Co odróżnia zgłoszenie podejrzenia od kontaktu z zespołem opieki? {
+=Zgłoszenie wspiera nadzór a kontakt dotyczy bieżącej opieki#To odrębne zadania i jedno nie zastępuje drugiego.
+~Zgłoszenie jest równoznaczne z decyzją o leczeniu#Samo zgłoszenie nie jest poradą medyczną.
+~Odczyt ChPL zamyka oba tory#Odczyt dokumentu nie kończy oceny przypadku.
+}
+
+::ENDO_08_02_12 Mechanizm::Które stwierdzenie rozróżnia omawiane grupy? {
+=Tiamazol hamuje syntezę nowych hormonów a lewotyroksyna jest syntetycznym T4#To rozróżnienie mechanizmu nie stanowi doboru terapii.
+~Oba leki hamują syntezę tak samo#Lewotyroksyna jest hormonem a nie lekiem hamującym syntezę.
+~Oba leki są tą samą substancją#Dwa właściwe dokumenty rozróżniają substancje.
+}
+
+::ENDO_08_02_13 Źródło mechanizmu::Który punkt ChPL porównano w ćwiczeniu dla mechanizmu działania? {
+=Punkt 5.1#To sekcja właściwości farmakodynamicznych.
+~Sam tytuł publikacji#Tytuł nie pokazuje mechanizmu.
+~Wyłącznie punkt wskazań klinicznych#Wskazania nie zastępują opisu mechanizmu.
+}
+
+::ENDO_08_02_14 Zakres źródła::Czy brytyjski podział wytycznej rozstrzyga polski plan leczenia? {
+=Nie. To odrębne źródło do porównania a plan ustala właściwy zespół#Należy rozdzielić kontekst wytycznej i decyzję dla osoby.
+~Tak. Każda wytyczna jest bezpośrednio obowiązująca#Zasięg źródła nie rozciąga się automatycznie.
+~Tak. Pod warunkiem że podano nazwę leku#Nazwa nie wystarcza do przejęcia schematu.
+}

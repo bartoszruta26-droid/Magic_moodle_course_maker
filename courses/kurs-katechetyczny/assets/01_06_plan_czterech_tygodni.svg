@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="326" viewBox="0 0 720 326" role="img" aria-labelledby="title description">
+  <title id="title">Cztery tygodnie wspólnej pracy</title>
+  <desc id="description">W pierwszym tygodniu grupa wybiera pytanie. Potem przywołuje treść i dobiera role, wypracowuje rozwiązanie i ocenia rezultat.</desc>
+  <g font-family="system-ui, DejaVu Sans, sans-serif">
+    <rect x="1" y="1" width="718" height="324" rx="21" fill="#FCFAF5" stroke="#BCCDCD"/>
+    <rect x="27" y="30" width="6" height="29" rx="3" fill="#176653" stroke="none"/>
+    <text x="45" y="53" text-anchor="start" font-size="26" font-weight="700" fill="#172A38">Cztery tygodnie wspólnej pracy</text>
+        <path d="M 64 101 L 64 290" stroke="#176653" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="64" cy="108" r="16" fill="#176653"/>
+    <text x="64" y="113" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="95" y="108" text-anchor="start" font-size="18" font-weight="700" fill="#172A38">Wybór wspólnego pytania</text>
+    <text x="95" y="131" text-anchor="start" font-size="15" font-weight="400" fill="#425F70">Uczestnicy wskazują fragment źródła.</text>
+    <circle cx="64" cy="167" r="16" fill="#176653"/>
+    <text x="64" y="172" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="95" y="167" text-anchor="start" font-size="18" font-weight="700" fill="#172A38">Powrót do treści i dobór ról</text>
+    <text x="95" y="190" text-anchor="start" font-size="15" font-weight="400" fill="#425F70">Każdy wybiera sposób wniesienia wkładu.</text>
+    <circle cx="64" cy="226" r="16" fill="#176653"/>
+    <text x="64" y="231" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="95" y="226" text-anchor="start" font-size="18" font-weight="700" fill="#172A38">Wspólne rozwiązanie</text>
+    <text x="95" y="249" text-anchor="start" font-size="15" font-weight="400" fill="#425F70">Dwa pokolenia współdecydują o wyniku.</text>
+    <circle cx="64" cy="285" r="16" fill="#176653"/>
+    <text x="64" y="290" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="95" y="285" text-anchor="start" font-size="18" font-weight="700" fill="#172A38">Ocena i kolejny krok</text>
+    <text x="95" y="308" text-anchor="start" font-size="15" font-weight="400" fill="#425F70">Grupa wybiera jedną zmianę po próbie.</text>
+  </g>
+</svg>

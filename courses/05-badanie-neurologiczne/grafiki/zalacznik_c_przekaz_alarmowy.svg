@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="418" viewBox="0 0 1000 418" role="img" aria-labelledby="tit des">
+<title id="tit">Przekaz alarmowy w polskiej symulacji</title>
+<desc id="des">W rzeczywistym nagłym zagrożeniu w Polsce zadzwoń pod 112 albo 999. Powiedz gdzie, co się zmieniło i jaki jest obecny stan. Podaj dostępne czasy, źródła i ograniczenia. Nie opóźniaj zgłoszenia przez wypełnianie karty.</desc>
+<rect width="1000" height="418" fill="#ffffff"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17283c">
+<text x="34" y="46" font-weight="700" font-size="29">Nowa zmiana alarmowa: najpierw zgłoszenie</text>
+<text x="34" y="81" font-size="18">W rzeczywistym nagłym zagrożeniu w Polsce: 112 lub 999.</text>
+<g fill="#eaf3f8" stroke="#435c70" stroke-width="2">
+<rect x="34" y="113" width="932" height="63" rx="8"/>
+<rect x="34" y="194" width="932" height="63" rx="8"/>
+<rect x="34" y="275" width="932" height="63" rx="8"/>
+</g>
+<g font-size="20" font-weight="700">
+<text x="52" y="152">1. Gdzie i co się zmieniło?</text>
+<text x="52" y="233">2. Jaki jest stan osoby teraz?</text>
+<text x="52" y="314">3. Jakie czasy są znane, skąd?</text>
+</g>
+<g font-size="17">
+<text x="515" y="152">Miejsce, nowy objaw, nagłość, przebieg.</text>
+<text x="515" y="233">Kontakt, oddychanie i zmiana stanu.</text>
+<text x="515" y="314">Zauważenie, ostatni stan zwykły, źródło.</text>
+<text x="34" y="384">Nie opóźniaj wezwania na rzecz pełnej karty. Nie dopisuj danych, których nie ustalono.</text>
+</g>
+</g></svg>

@@ -1,0 +1,71 @@
+::NEURO_ANNEX_C01_czas::Trudność mówienia zauważono o 08:10, ustąpiła o 08:20. Początku nikt nie widział. Co zrobić w symulacji? {
+=Przekazać informację pilnie i zapisać osobno zauważenie, ustąpienie i nieznany początek#Przemijanie nie usuwa potrzeby reakcji; poszczególne czasy mają inny sens.
+~Odwołać zgłoszenie po ustąpieniu#Przemijanie nie usuwa potrzeby reakcji; poszczególne czasy mają inny sens.
+~Podać 08:20 jako początek#Przemijanie nie usuwa potrzeby reakcji; poszczególne czasy mają inny sens.
+}
+
+::NEURO_ANNEX_C02_tempo::Który element opisu nagłego, bardzo silnego bólu głowy pomaga przekazać zagrożenie? {
+~Czy rozmówca ma wyraźną mowę w tej chwili, jako wyłączne kryterium#Ważna jest dynamika, a nie sam stopień nasilenia albo pojedyncza cecha ujemna.
+~Wyłącznie wynik pojedynczej skali, po wypełnieniu całej karty#Ważna jest dynamika, a nie sam stopień nasilenia albo pojedyncza cecha ujemna.
+=Tempo osiągnięcia maksymalnego nasilenia według rozmówcy#Ważna jest dynamika, a nie sam stopień nasilenia albo pojedyncza cecha ujemna.
+}
+
+::NEURO_ANNEX_C03_oddech::Jak reagować w scenariuszu pierwszych drgawek z niepokojącym oddychaniem? {
+~Zakończyć dokumentowanie, zanim zgłosimy problem#Kryterium czasu dla stanu drgawkowego nie uprawnia do czekania przy zagrożeniu.
+=Wezwać pomoc bez odczekiwania i przekazać obserwację oddychania#Kryterium czasu dla stanu drgawkowego nie uprawnia do czekania przy zagrożeniu.
+~Odczekać zawsze 5 minut przed każdym wezwaniem#Kryterium czasu dla stanu drgawkowego nie uprawnia do czekania przy zagrożeniu.
+}
+
+::NEURO_ANNEX_C04_stan_zwykly::U osoby z istniejącą niesprawnością po urazie pojawia się zmiana kontaktu. Co jest najważniejsze w przekazie? {
+=To, co rzeczywiście zmieniło się względem stanu zwykłego, oraz fakt urazu#Stara etykieta nie tłumaczy automatycznie nowej zmiany.
+~Sama dotychczasowa etykieta niesprawności#Stara etykieta nie tłumaczy automatycznie nowej zmiany.
+~Przypisanie nowych objawów starszej chorobie bez sprawdzenia#Stara etykieta nie tłumaczy automatycznie nowej zmiany.
+}
+
+::NEURO_ANNEX_C05_nieocenione::Gorączka, ból głowy i nowe splątanie, brak oceny karku. Jaki wpis jest poprawny? {
+~Nie zgłaszać, dopóki samodzielnie nie wywołamy wszystkich objawów#Niewykonanie próby nie oznacza wyniku ujemnego.
+~Zapisać brak sztywności, skoro jej nie udokumentowano#Niewykonanie próby nie oznacza wyniku ujemnego.
+=Pilna eskalacja w scenariuszu, brak oceny karku zapisany osobno#Niewykonanie próby nie oznacza wyniku ujemnego.
+}
+
+::NEURO_ANNEX_C06_oslabienie::Przy narastającym osłabieniu pojawia się nowa trudność oddychania. Który krok ma pierwszeństwo? {
+~Powtórzyć ćwiczenia aż do uzyskania porównywalnego pomiaru#Niepilny pomiar nie ma pierwszeństwa przed zagrożeniem oddychania.
+=Zgłosić oba fakty i aktualny stan, bez niepilnych testów siły#Niepilny pomiar nie ma pierwszeństwa przed zagrożeniem oddychania.
+~Uzupełnić skalę ręcznej oceny siły i dopiero zgłosić#Niepilny pomiar nie ma pierwszeństwa przed zagrożeniem oddychania.
+}
+
+::NEURO_ANNEX_C07_zwieracze::Co przy silnym bólu kręgosłupa z nową niemożnością oddania moczu i zmienionym czuciem w kroczu? {
+=Pilnie przekazać nową zmianę i jej moment, bez badań intymnych na stacji#Nowe zaburzenia zwieraczy nie sprowadzają się do nietrzymania.
+~Odłożyć ocenę, dopóki nie pojawi się nietrzymanie moczu#Nowe zaburzenia zwieraczy nie sprowadzają się do nietrzymania.
+~Założyć prawidłowy stan, jeśli zgłoszenie jest nieprecyzyjne#Nowe zaburzenia zwieraczy nie sprowadzają się do nietrzymania.
+}
+
+::NEURO_ANNEX_C08_chod::Nagłe dwojenie i niestabilność; brak nowej asymetrii twarzy. Co robi kursant? {
+~Wyklucza zagrożenie na podstawie symetrii twarzy#Pojedyncza ujemna cecha przesiewowa nie zastępuje obrazu sytuacji.
+~Odkłada potrzebę pomocy aż do uruchomienia szkoleniowej skali#Pojedyncza ujemna cecha przesiewowa nie zastępuje obrazu sytuacji.
+=Zgłasza obie nowe cechy i nie wymusza niebezpiecznej próby chodu#Pojedyncza ujemna cecha przesiewowa nie zastępuje obrazu sytuacji.
+}
+
+::NEURO_ANNEX_C09_zrodlo::Jak zapisać wcześniejszy zwykły kontakt, o którym mówi osoba towarzysząca? {
+~Wpisać czas rozpoczęcia badania zamiast relacji#Źródło danych pozwala odbiorcy ocenić wiarygodność.
+=Wskazać, że to relacja świadka i podać czas, jeśli go zna#Źródło danych pozwala odbiorcy ocenić wiarygodność.
+~Zaliczyć to jako własną obserwację badającego#Źródło danych pozwala odbiorcy ocenić wiarygodność.
+}
+
+::NEURO_ANNEX_C10_odpowiedzialnosc::Po wysłaniu wiadomości nie ma potwierdzenia odbioru. Co wpisać w symulacji? {
+=Brak potwierdzenia i otwarty krok w uzgodnionym trybie#Wysłanie wiadomości nie świadczy o odbiorze ani przejęciu.
+~Że zadanie zostało przejęte, ponieważ wiadomość wysłano#Wysłanie wiadomości nie świadczy o odbiorze ani przejęciu.
+~Zamknąć kartę bez odbiorcy#Wysłanie wiadomości nie świadczy o odbiorze ani przejęciu.
+}
+
+::NEURO_ANNEX_C11_film::Amerykański klip podaje lokalną procedurę. Jak użyć go w polskim ćwiczeniu? {
+~Przyjąć numer 911 jako podstawę polskiego zgłoszenia#Materiały zagraniczne nie przenoszą organizacji pomocy między krajami.
+~Zastąpić nim wszystkie wytyczne organizacyjne#Materiały zagraniczne nie przenoszą organizacji pomocy między krajami.
+=Porównać opis objawów, a dla polskiego wezwania stosować 112 lub 999#Materiały zagraniczne nie przenoszą organizacji pomocy między krajami.
+}
+
+::NEURO_ANNEX_C12_skala::Co oznacza ujemny wynik pojedynczego elementu przesiewu przy innych nowych objawach? {
+~Upoważnia do zgłoszenia, że całe badanie było prawidłowe#Przesiew i rozpoznanie są różnymi czynnościami.
+=Jest odrębną obserwacją i nie uprawnia do wykluczenia zagrożenia#Przesiew i rozpoznanie są różnymi czynnościami.
+~Wyklucza dalszą pilną ocenę bez względu na okoliczności#Przesiew i rozpoznanie są różnymi czynnościami.
+}

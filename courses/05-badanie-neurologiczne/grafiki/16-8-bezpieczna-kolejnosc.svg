@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="332" viewBox="0 0 1000 332" role="img" aria-labelledby="n d">
+<title id="n">Kolejność oceny koordynacji i równowagi</title>
+<desc id="d">Najpierw ocena ryzyka. Jeżeli to bezpieczne, zadanie w podparciu. Próba stania tylko w warunkach asekuracji. Odroczenie jest prawidłową decyzją, gdy warunek jest niebezpieczny.</desc>
+<rect width="1000" height="332" rx="18" fill="#f3f5f8"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17283c">
+<text x="35" y="52" font-size="29" font-weight="700">Wybierz próbę do bezpiecznych warunków</text>
+<text x="36" y="85" font-size="18">Nie zaczynaj od zadania najtrudniejszego.</text>
+<rect x="34" y="113" width="284" height="112" rx="14" fill="#dfedf4" stroke="#28617e"/>
+<rect x="357" y="113" width="284" height="112" rx="14" fill="#eaf4ea" stroke="#34664c"/>
+<rect x="680" y="113" width="284" height="112" rx="14" fill="#fff1d8" stroke="#946020"/>
+<path d="M322 168H350m-8-7 8 7-8 7 M645 168H673m-8-7 8 7-8 7" fill="none" stroke="#2b475e" stroke-width="2.5"/>
+<text x="51" y="152" font-size="20" font-weight="700">1. Ryzyko i wywiad</text>
+<text x="51" y="181" font-size="17">Nowy objaw? Jest podparcie?</text>
+<text x="51" y="208" font-size="16">Ustal sygnał przerwania.</text>
+<text x="374" y="152" font-size="20" font-weight="700">2. Bezpieczny początek</text>
+<text x="374" y="181" font-size="17">Obserwuj w stabilnej pozycji.</text>
+<text x="374" y="208" font-size="16">Nazwij zakres i ograniczenia.</text>
+<text x="697" y="152" font-size="20" font-weight="700">3. Próba stania</text>
+<text x="697" y="181" font-size="17">Tylko z bezpieczną asekuracją.</text>
+<text x="697" y="208" font-size="16">Jeśli warunków brak, odrocz.</text>
+<text x="35" y="287" font-size="20" font-weight="700">Objaw alarmowy lub utrata stabilności: przerwij próbę.</text>
+</g>
+</svg>

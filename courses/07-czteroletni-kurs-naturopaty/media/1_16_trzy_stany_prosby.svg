@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 418" lang="pl" role="img" aria-labelledby="nazwa opis">
+<title id="nazwa">Trzy stany prośby o wsparcie</title>
+<desc id="opis">Uzgodnienie prośby, potwierdzenie przekazania i potwierdzenie odbioru to odrębne zapisy. Termin nie wynika z samego odbioru.</desc>
+<rect width="720" height="418" rx="20" fill="#edf6f3"/>
+<text x="28" y="46" fill="#143a33" font-family="sans-serif" font-size="28" font-weight="700">Trzy stany prośby o wsparcie</text>
+<g font-family="sans-serif" fill="#143a33"><rect x="28" y="65" width="664" height="82" rx="10" fill="#fff" stroke="#28594c" stroke-width="2"/><text x="46" y="97" font-size="22" font-weight="700">1. Uzgodniono prośbę</text><text x="46" y="128" font-size="19">Osoba potwierdziła cel i właściwego odbiorcę.</text></g>
+<g font-family="sans-serif" fill="#143a33"><rect x="28" y="165" width="664" height="82" rx="10" fill="#fff" stroke="#28594c" stroke-width="2"/><text x="46" y="197" font-size="22" font-weight="700">2. Przekazano prośbę</text><text x="46" y="228" font-size="19">Zapisz czynność, nie zakładaj odbioru.</text></g>
+<g font-family="sans-serif" fill="#143a33"><rect x="28" y="265" width="664" height="82" rx="10" fill="#fff" stroke="#28594c" stroke-width="2"/><text x="46" y="297" font-size="22" font-weight="700">3. Potwierdzono odbiór</text><text x="46" y="328" font-size="19">Zapisz osobno, czy uzgodniono termin.</text></g>
+<text x="28" y="382" fill="#143a33" font-family="sans-serif" font-size="19">Zaznacz tylko etap, który został potwierdzony.</text>
+</svg>

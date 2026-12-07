@@ -1,0 +1,368 @@
+# 1.7. Medycyna oparta na dowodach naukowych
+
+> Rok I · Semestr I · Moduł 1
+
+## 1.7.1. Istota EBM
+
+Medycyna oparta na dowodach łączy wyniki właściwie zaprojektowanych badań, kompetencje kliniczne oraz cele i preferencje pacjenta. Nie oznacza mechanicznego stosowania tabel hierarchii publikacji. Pytanie o skuteczność, trafność diagnostyczną, rokowanie i doświadczenie chorego wymaga odmiennych metod badawczych. Uczestnik kursu powinien umieć ocenić uzasadnienie twierdzenia, nie przekraczając uprawnień zawodowych.
+
+## 1.7.2. Formułowanie pytania PICO
+
+Populacja, interwencja, komparator i wynik umożliwiają przekształcenie ogólnego problemu w pytanie badawcze. W badaniach nad treningiem ruchowym należy określić rodzaj ćwiczenia, populację i wynik funkcjonalny oraz okres obserwacji. Porównanie z brakiem leczenia nie odpowiada na pytanie o przewagę nad aktywnym standardem opieki.
+
+| Element | Przykład |
+|---|---|
+| P | Dorośli z przewlekłym nieswoistym bólem krzyża |
+| I | Dostosowany program ruchowy |
+| C | Standardowa opieka |
+| O | Funkcjonowanie po 12 tygodniach |
+
+## 1.7.3. Cykl pięciu kroków EBM
+
+```mermaid
+flowchart TD
+ A[Pytanie] --> B[Wyszukanie dowodów]
+ B --> C[Krytyczna ocena]
+ C --> D[Zastosowanie zgodne z kompetencjami]
+ D --> E[Ocena wyników]
+ E --> A
+```
+
+Wyszukiwanie powinno być udokumentowane, a ocena powtarzalna. Należy odnotować niekorzystne wyniki i źródła niepewności.
+
+## 1.7.4. Hierarchia dowodów zależna od pytania
+
+Randomizacja pozwala ograniczyć systematyczne różnice między grupami, ale nie jest właściwa dla każdego pytania. Badania kohortowe służą między innymi ocenie rokowania, badania trafności testu wymagają komparatora referencyjnego, a wywiady jakościowe pomagają zrozumieć doświadczenie chorego. Przegląd systematyczny słabych badań nie staje się automatycznie silnym dowodem.
+
+## 1.7.5. Ryzyko błędu systematycznego
+
+Należy rozważyć sposób przydziału uczestników, odstępstwa od założonej interwencji, braki danych, sposób pomiaru i selektywne raportowanie. Brak zaślepienia ma różne znaczenie dla obiektywnego wyniku laboratoryjnego i subiektywnej oceny bólu. Ryzyko błędu odróżnia się od nieprecyzyjności wynikającej z małej próby.
+
+## 1.7.6. Randomizacja i ukrycie przydziału
+
+Losowy przydział ogranicza wpływ znanych i nieznanych czynników zakłócających w sensie probabilistycznym. Ukrycie sekwencji przed rekrutującym zapobiega przewidywaniu przydziału; jest odrębnym działaniem od zaślepienia. Nawet prawidłowa randomizacja nie gwarantuje identyczności cech wyjściowych w małej próbie.
+
+## 1.7.7. Badania obserwacyjne
+
+W kohorcie porównuje się występowanie wyników w zależności od ekspozycji. Badanie kliniczno-kontrolne rozpoczyna się od statusu wyniku i analizuje wcześniejszą ekspozycję. Badanie przekrojowe opisuje stan w określonym czasie. Związek statystyczny może wynikać z zakłócenia, odwróconej przyczynowości albo selekcji.
+
+```mermaid
+flowchart TD
+ C[Czynnik zakłócający] --> A[Ekspozycja]
+ C --> B[Wynik]
+ A --> B
+```
+
+Przykład: osoby aktywne fizycznie mogą różnić się od nieaktywnych dostępem do opieki, wiekiem i stanem zdrowia. Sama różnica zachorowalności nie izoluje efektu ćwiczeń.
+
+## 1.7.8. Miary efektu bezwzględnego i względnego
+
+W hipotetycznym badaniu ryzyko zdarzenia wynosi 20% w kontroli i 15% w grupie interwencji. Ryzyko względne wynosi 0,75, względna redukcja 25%, bezwzględna redukcja 5 punktów procentowych, a NNT wynosi 20 w ustalonym okresie obserwacji. Te wartości nie są wynikami rzeczywistego badania.
+
+| Miara | Wynik |
+|---|---:|
+| Ryzyko kontrolne | 20% |
+| Ryzyko interwencji | 15% |
+| RR | 0,75 |
+| ARR | 0,05 |
+| NNT | 20 |
+
+NNT zależy od ryzyka wyjściowego i okresu obserwacji; nie należy przenosić go automatycznie na inną populację.
+
+## 1.7.9. Przedział ufności i znaczenie kliniczne
+
+Przedział ufności opisuje niepewność oszacowania w przyjętym modelu. W klasycznej interpretacji procedura wyznaczania 95-procentowych przedziałów obejmowałaby prawdziwy parametr w około 95% powtórzeń przy spełnieniu założeń. Nie oznacza to, że każdy statystycznie istotny wynik jest klinicznie ważny. Należy porównywać efekt z uprzednio ustalonym progiem istotności klinicznej.
+
+## 1.7.10. Przegląd systematyczny i metaanaliza
+
+Przegląd systematyczny wymaga określenia kryteriów kwalifikacji, udokumentowanego wyszukiwania, oceny ryzyka błędu i transparentnej syntezy. Metaanaliza jest metodą statystycznego łączenia wyników, jeśli ich porównywalność jest dostateczna. Heterogeniczność może wynikać z różnic populacji, interwencji lub metod.
+
+```mermaid
+flowchart TD
+ A[Protokół] --> B[Wyszukiwanie]
+ B --> C[Selekcja]
+ C --> D[Ekstrakcja danych]
+ D --> E[Ocena ryzyka błędu]
+ E --> F{Porównywalność}
+ F -->|Tak| G[Synteza ilościowa]
+ F -->|Nie| H[Synteza opisowa]
+```
+
+## 1.7.11. GRADE
+
+GRADE ocenia pewność dowodów dla poszczególnych wyników. Uwzględnia ryzyko błędu, niespójność, niebezpośredniość, nieprecyzyjność i błąd publikacji. Siła rekomendacji jest odrębnym zagadnieniem, zależnym także od bilansu efektów, wartości, zasobów i wykonalności.
+
+## 1.7.12. Materiały multimedialne i ćwiczenia
+
+Na [oficjalnym kanale Cochrane](https://www.youtube.com/@CochraneCollab) odszukaj nagrania „What are systematic reviews?”, „What is the Patient, Intervention, Comparator, Outcome (PICO) framework?” oraz wykład o randomizowanych badaniach kontrolowanych. Tytuły widnieją w publicznym katalogu; odnośnik prowadzi do kanału, a nie pojedynczych filmów. Nie sprawdzono pełnej treści ani licencji.
+
+Zadanie: przygotuj pytanie PICO i porównaj dwa hipotetyczne wyniki: redukcję ryzyka z 2% do 1% oraz z 40% do 20%. W obu przypadkach RR wynosi 0,5, ale NNT odpowiednio 100 i 5. Wyjaśnij różnicę w komunikacji z pacjentem.
+
+## 1.7.13. Trafność testów diagnostycznych
+
+Czułość to prawdopodobieństwo dodatniego wyniku u osoby z chorobą, swoistość — ujemnego wyniku u osoby bez choroby. Wartości predykcyjne zależą od częstości choroby w badanej populacji. W hipotetycznej grupie 1000 osób, przy częstości 10%, czułości 90% i swoistości 80%, otrzymamy 90 wyników prawdziwie dodatnich, 10 fałszywie ujemnych, 180 fałszywie dodatnich i 720 prawdziwie ujemnych. Dodatnia wartość predykcyjna wynosi 33,3%, ujemna 98,6%. Wynik dodatni nie jest zatem automatycznie rozpoznaniem.
+
+| Wynik | Choroba obecna | Choroba nieobecna |
+|---|---:|---:|
+| Dodatni | 90 | 180 |
+| Ujemny | 10 | 720 |
+
+## 1.7.14. Ilorazy wiarygodności i aktualizacja prawdopodobieństwa
+
+LR+ = czułość/(1 − swoistość), LR− = (1 − czułość)/swoistość. W powyższym przykładzie LR+ wynosi 4,5, a LR− 0,125. Szanse przed testem wynoszą 0,1/0,9, czyli 1/9. Po wyniku dodatnim wynoszą 0,5, co odpowiada prawdopodobieństwu 1/3. Interpretacja zależy od trafności oszacowania prawdopodobieństwa przed testem i porównywalności populacji. Nie należy stosować parametrów testu z jednej grupy do wszystkich pacjentów bez oceny bezpośredniości.
+
+## 1.7.15. Błędy w badaniach diagnostycznych
+
+Błąd spektrum występuje, gdy uczestnicy nie reprezentują zakresu ciężkości choroby spotykanego w praktyce. Błąd częściowej weryfikacji może wystąpić, gdy tylko osoby z dodatnim testem otrzymują badanie referencyjne. Błąd włączenia wyniku badanego testu do standardu referencyjnego może sztucznie zwiększyć zgodność. Ocena testu wymaga również określenia progu dodatniości, zaślepienia oceniających i sposobu postępowania z wynikami niejednoznacznymi.
+
+## 1.7.16. Badania przesiewowe i nadrozpoznawalność
+
+Wcześniejsze wykrycie choroby nie zawsze oznacza wydłużenie życia. Błąd czasu wyprzedzenia może zwiększyć obserwowany czas przeżycia od rozpoznania bez zmiany daty zgonu. Nadrozpoznawalność oznacza wykrycie choroby, która nie spowodowałaby objawów ani szkody w ciągu życia osoby. Ocena programu przesiewowego powinna uwzględniać korzyści populacyjne, szkody dalszej diagnostyki, nadmierne leczenie oraz dostępność skutecznej opieki.
+
+```mermaid
+flowchart TD
+ A[Populacja bez objawów] --> B[Test przesiewowy]
+ B --> C[Wynik dodatni]
+ B --> D[Wynik ujemny]
+ C --> E[Diagnostyka potwierdzająca]
+ E --> F[Rozpoznanie lub wykluczenie]
+ F --> G[Ocena korzyści i szkód programu]
+ D --> G
+```
+
+## 1.7.17. Ocena rokowania
+
+Badania prognostyczne wymagają określenia momentu rozpoczęcia obserwacji, wyniku, czasu obserwacji i czynników zakłócających. Model prognostyczny powinien być oceniany pod kątem dyskryminacji i kalibracji oraz walidowany w niezależnej populacji. Wysokie AUC nie gwarantuje prawidłowych prawdopodobieństw indywidualnych. Prognoza grupowa nie przesądza o przyszłości pojedynczej osoby.
+
+## 1.7.18. Wyniki zastępcze i wyniki istotne dla pacjenta
+
+Zmiana biomarkera może być użyteczna, lecz nie zawsze przewiduje zmianę śmiertelności, funkcjonowania lub jakości życia. W badaniach urządzeń należy odróżniać pomiar parametrów fizycznych od korzyści klinicznej. Przykładowo zmiana przewodnictwa skóry po relaksacji nie dowodzi leczenia choroby narządowej. Student identyfikuje wynik zastępczy, mechanizm hipotetyczny oraz brakujące dane kliniczne.
+
+
+## 1.7.19. Analiza zgodna z przydziałem i analiza według protokołu
+
+Analiza intention-to-treat zachowuje uczestników w grupach, do których zostali przydzieleni, i pomaga zachować korzyści randomizacji. Nie rozwiązuje automatycznie problemu brakujących danych. Analiza per-protocol może odpowiadać na inne pytanie, lecz selekcja osób przestrzegających protokołu może wprowadzić błąd. Interpretacja wymaga zrozumienia badanego efektu, przyczyn odstępstw oraz metod postępowania z brakami.
+
+## 1.7.20. Wielokrotne porównania
+
+Przy 20 niezależnych testach prawdziwych hipotez zerowych na poziomie 0,05 prawdopodobieństwo co najmniej jednego wyniku fałszywie dodatniego wynosi 1 − 0,95^20, około 64%. Dlatego należy odróżniać uprzednio określony wynik główny od analiz eksploracyjnych. Korekty wielokrotności, hierarchiczne testowanie i rejestracja protokołu pomagają ograniczać błędne wnioski.
+
+## 1.7.21. Moc badania i wielkość próby
+
+Moc statystyczna oznacza prawdopodobieństwo odrzucenia hipotezy zerowej przy określonej alternatywie. Zależy od wielkości efektu, zmienności, liczebności i poziomu istotności. Małe badanie może nie wykryć ważnej różnicy. Brak istotności statystycznej nie jest dowodem równoważności. Badania równoważności i nie mniejszej skuteczności wymagają uprzednio uzasadnionych marginesów i odpowiedniego projektu.
+
+## 1.7.22. Heterogeniczność metaanalizy
+
+Różnice między badaniami mogą dotyczyć populacji, dawki, wykonawcy, czasu obserwacji i sposobu pomiaru. I² opisuje względny udział heterogeniczności w obserwowanej zmienności oszacowań, lecz nie mierzy bezpośrednio klinicznej wielkości różnic. Model efektów losowych nie usuwa problemu nieporównywalnych badań. Przedział predykcji, jeśli jego obliczenie jest uzasadnione, może pomóc zrozumieć rozrzut efektów w przyszłych podobnych badaniach.
+
+## 1.7.23. Selektywne raportowanie i rejestracja badań
+
+Porównanie publikacji z protokołem pozwala wykrywać zmianę wyniku głównego, pomijanie szkód i wybiórcze przedstawianie punktów czasowych. Rejestracja badania nie gwarantuje jego jakości, ale zwiększa przejrzystość. Warto sprawdzić datę rejestracji, plan analizy oraz dostępność wyników nieopublikowanych.
+
+| Sygnał | Pytanie kontrolne |
+|---|---|
+| Zmieniony wynik główny | Czy zmiana została uzasadniona przed analizą? |
+| Brak danych o szkodach | Czy szkody były systematycznie zbierane? |
+| Liczne podgrupy | Czy testowano interakcję i określono hipotezę wcześniej? |
+
+## 1.7.24. Ocena dowodów o działaniach niepożądanych
+
+Rzadkie szkody mogą nie zostać wykryte w krótkich badaniach randomizowanych. Rejestry, badania obserwacyjne i nadzór po wprowadzeniu produktu do obrotu dostarczają uzupełniających informacji. Zgłoszenie spontaniczne stanowi sygnał, a nie automatyczny dowód przyczynowości. Brak zgłoszeń nie dowodzi bezpieczeństwa, zwłaszcza gdy system zgłaszania jest niepełny.
+
+```mermaid
+flowchart TD
+ A[Sygnał bezpieczeństwa] --> B[Ocena ciężkości i pilności]
+ B --> C[Dokumentacja ekspozycji]
+ C --> D[Ocena alternatywnych przyczyn]
+ D --> E[Właściwe zgłoszenie]
+ E --> F[Analiza zbiorcza i aktualizacja wiedzy]
+```
+
+
+## 1.7.25. Krytyczna ocena wytycznych
+
+Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
+
+## 1.7.26. Dowody w badaniach metod komplementarnych
+
+Zaślepienie uczestnika bywa trudne w badaniach ruchu, masażu i psychoterapii. Możliwe jest jednak zaślepienie oceniającego, standaryzacja procedury i wybór adekwatnego komparatora. Kontrola uwagi i kontaktu pomaga oddzielić efekt swoisty od kontekstu. Pozorowany zabieg może sam mieć działanie fizjologiczne, dlatego interpretacja wymaga ostrożności.
+
+## 1.7.27. Badania pojedynczego pacjenta
+
+Badanie N-of-1 może wykorzystywać powtarzane okresy interwencji i porównania, gdy stan jest dostatecznie stabilny, efekt odwracalny, a okresy można bezpiecznie zaplanować. Nie nadaje się do samodzielnego odstawiania koniecznych leków ani do sytuacji nagłych. Wynik może pomóc w indywidualnej decyzji, lecz nie daje automatycznej podstawy do rekomendacji populacyjnej.
+
+## 1.7.28. Wyszukiwanie i dokumentowanie literatury
+
+Pytanie PICO należy przełożyć na synonimy, terminy indeksowane i operatory logiczne. Przykładowa kwerenda szkoleniowa: (chronic low back pain OR lumbar pain) AND (exercise OR yoga) AND (randomized OR systematic review). Należy zapisać bazę, datę, filtry i kryteria selekcji. Wyszukiwanie jedynie pozytywnych wyników narusza zasadę bezstronności.
+
+### Zasoby dydaktyczne
+
+- [Cochrane Handbook](https://training.cochrane.org/handbook) — metody przeglądów systematycznych.
+- [PubMed](https://pubmed.ncbi.nlm.nih.gov/) — wyszukiwanie piśmiennictwa biomedycznego.
+- [EQUATOR Network](https://www.equator-network.org/) — standardy raportowania badań.
+- [YouTube: wyszukiwanie wykładów Cochrane o ryzyku błędu](https://www.youtube.com/results?search_query=Cochrane+risk+of+bias+randomized+trials).
+- [Vimeo: wyszukiwanie wykładów o medycynie opartej na dowodach](https://vimeo.com/search?q=evidence%20based%20medicine).
+- [YouTube: wyszukiwanie wykładów o trafności diagnostycznej](https://www.youtube.com/results?search_query=diagnostic+test+accuracy+sensitivity+specificity+lecture).
+
+Odnośniki społecznościowe są adresami wyszukiwania, a nie zweryfikowanymi pojedynczymi nagraniami. Przed wykorzystaniem należy sprawdzić autora, treść, datę, napisy i licencję.
+
+
+## 1.7.29. Przyczynowość i czynniki zakłócające
+
+Zależność statystyczna nie przesądza o przyczynowości. W badaniu aktywności fizycznej stan zdrowia wyjściowego może wpływać zarówno na możliwość ćwiczenia, jak i późniejsze ryzyko hospitalizacji. Porównanie osób aktywnych i nieaktywnych bez uwzględnienia tego czynnika może zawyżać oszacowanie korzyści. Diagram przyczynowy pomaga określić założenia analizy, lecz sam nie potwierdza ich prawdziwości.
+
+```mermaid
+flowchart LR
+ A[Stan zdrowia wyjściowego] --> B[Aktywność fizyczna]
+ A --> C[Hospitalizacja]
+ B --> C
+```
+
+## 1.7.30. Mediatory i kolidery
+
+Mediator leży na rozważanej ścieżce przyczynowej. Kontrola mediatora może usunąć część całkowitego efektu interwencji. Kolider jest wspólnym skutkiem dwóch zmiennych; warunkowanie na nim może wytworzyć pozorną zależność. Dobór zmiennych do modelu powinien wynikać z pytania przyczynowego, a nie jedynie z wartości p.
+
+## 1.7.31. Regresja do średniej
+
+Osoby często zgłaszają się po pomoc w okresie największego nasilenia objawów. Kolejny pomiar może wykazać poprawę nawet bez skutecznej interwencji. Przykładowo pacjent z wahaniami bólu zgłasza wynik 9/10, a tydzień później 6/10. Bez komparatora nie można przypisać całej zmiany zabiegowi. Powtarzane pomiary wyjściowe i odpowiednia grupa kontrolna ograniczają ten problem.
+
+## 1.7.32. Naturalny przebieg choroby
+
+Samoistna poprawa, nawroty i sezonowość mogą wpływać na wynik obserwacji. W samoograniczających się infekcjach poprawa po zastosowaniu preparatu nie jest wystarczającym dowodem jego działania. Należy odróżniać czas do ustąpienia objawów od ryzyka powikłań oraz rejestrować leczenie równoległe.
+
+
+## 1.7.33. Minimalna istotna różnica kliniczna
+
+Minimalna istotna różnica zależy od narzędzia, populacji i kontekstu. Średnia różnica między grupami nie jest tym samym co odsetek osób osiągających istotną poprawę. W hipotetycznym badaniu różnica 1 punktu na skali 0–100 może być statystycznie istotna, lecz mieć niewielkie znaczenie praktyczne. Interpretacja powinna obejmować przedział ufności oraz szkody.
+
+## 1.7.34. Miary czasu do zdarzenia
+
+Krzywe Kaplana–Meiera szacują prawdopodobieństwo pozostawania bez zdarzenia przy uwzględnieniu obserwacji cenzorowanych. Iloraz hazardów nie jest bezpośrednio ilorazem ryzyka w określonym terminie. Interpretacja modelu proporcjonalnych hazardów wymaga oceny jego założeń. W komunikacji z pacjentem warto podawać również ryzyko bezwzględne w określonym czasie.
+
+## 1.7.35. Brakujące dane
+
+Brak wyniku może zależeć od działań niepożądanych, pogorszenia stanu lub barier organizacyjnych. Analiza wyłącznie kompletnych przypadków może prowadzić do błędu. Wielokrotna imputacja wymaga odpowiednich założeń; nie odtwarza z pewnością rzeczywistych wartości. Analizy wrażliwości pozwalają ocenić wpływ alternatywnych założeń.
+
+| Problem | Pytanie kontrolne |
+|---|---|
+| Rezygnacja | Czy przyczyny różnią się między grupami? |
+| Brak pomiaru | Czy brak zależy od stanu zdrowia? |
+| Imputacja | Jakie założenia przyjęto? |
+| Wrażliwość | Czy wniosek zmienia się przy innych założeniach? |
+
+## 1.7.36. Badania klastrowe
+
+W badaniach klastrowych randomizuje się grupy, np. placówki lub klasy. Wyniki uczestników tego samego klastra mogą być skorelowane. Ignorowanie tej zależności może zaniżać błędy standardowe. Przy równych klastrach przybliżony efekt planu wynosi 1 + (m − 1) × ICC. Dla 20 osób i ICC 0,05 wynosi 1,95. Projekt wymaga odpowiedniego uwzględnienia liczby klastrów i ich zróżnicowania.
+
+
+## 1.7.37. Badania krzyżowe
+
+W badaniu krzyżowym uczestnik otrzymuje interwencje w różnych okresach. Konstrukcja jest użyteczna przy względnie stabilnym stanie i odwracalnym efekcie. Efekt przeniesienia, zmiana stanu w czasie oraz kolejność interwencji mogą zaburzać interpretację. Nie należy projektować okresów odstawienia niezbędnego leczenia bez odpowiedniej oceny klinicznej i etycznej.
+
+## 1.7.38. Metaanaliza sieciowa
+
+Metaanaliza sieciowa łączy porównania bezpośrednie i pośrednie. Jej wiarygodność zależy m.in. od przechodniości: populacje i modyfikatory efektu muszą być dostatecznie porównywalne. Ranking interwencji nie zastępuje oceny pewności dowodów, wielkości efektu i szkód.
+
+```mermaid
+flowchart LR
+ A[Standardowa opieka] --- B[Interwencja ruchowa]
+ A --- C[Interwencja edukacyjna]
+ B -. Porównanie pośrednie .- C
+```
+
+## 1.7.39. Ocena ekonomiczna
+
+Analiza kosztowej efektywności porównuje dodatkowe koszty i dodatkowe wyniki. Hipotetyczny program kosztujący dodatkowo 2000 zł i przynoszący 0,1 QALY daje iloraz 20 000 zł/QALY. Nie przesądza to o finansowaniu: potrzebne są właściwa perspektywa, horyzont czasowy, analiza niepewności i ocena alternatyw.
+
+## 1.7.40. Warsztat krytycznej lektury
+
+Student wybiera badanie dotyczące masażu, ćwiczeń lub fitoterapii. Określa PICO, projekt, ryzyko błędu, wielkość efektu, przedział ufności i możliwość zastosowania wyników. Osobno analizuje szkody oraz konflikty interesów. Wniosek powinien wskazywać zarówno dane wspierające zastosowanie, jak i ograniczenia.
+
+### Materiały do samodzielnej kwerendy
+
+- [Cochrane Training](https://training.cochrane.org/)
+- [YouTube — wykłady o diagramach przyczynowych](https://www.youtube.com/results?search_query=causal+inference+directed+acyclic+graphs+lecture)
+- [YouTube — wykłady o metaanalizie sieciowej](https://www.youtube.com/results?search_query=Cochrane+network+meta+analysis+webinar)
+- [Rutube — wykłady o medycynie opartej na dowodach](https://rutube.ru/search/?query=доказательная%20медицина)
+
+Adresy społecznościowe są propozycjami wyszukiwania, nie zweryfikowanymi nagraniami. Przed wykorzystaniem należy sprawdzić autora, zgodność tematyczną i licencję.
+
+
+## 1.7.41. Transportowalność wyników badań
+
+Trafność wewnętrzna dotyczy wiarygodności oszacowania efektu w badanej populacji. Trafność zewnętrzna dotyczy możliwości zastosowania wyniku poza nią. Wykluczenie seniorów, kobiet ciężarnych i osób z wielochorobowością może ograniczyć zastosowanie nawet poprawnie przeprowadzonego badania. Należy porównać rozkład modyfikatorów efektu, warunki wykonania procedury i ryzyko wyjściowe. Nie należy utożsamiać braku dowodów w podgrupie z dowodem braku działania.
+
+## 1.7.42. Interpretacja analiz podgrup
+
+Istotny wynik w jednej podgrupie i nieistotny w drugiej nie dowodzi różnicy efektów. Potrzebny jest test interakcji oraz ocena wiarygodności hipotezy. Analizy zaplanowane przed poznaniem wyników, oparte na uzasadnieniu biologicznym i potwierdzone niezależnie mają większą wartość niż przypadkowo odkryte zależności. W małych podgrupach przedziały ufności mogą być bardzo szerokie.
+
+## 1.7.43. Badania jakościowe i doświadczenie pacjenta
+
+Wywiady pogłębione mogą wyjaśnić bariery uczestnictwa, znaczenie objawów i przyczyny rezygnacji z programu. Analiza tematyczna wymaga jawnego opisu kodowania, doboru uczestników i refleksyjności badacza. Cytat ilustruje doświadczenie, ale nie jest miarą częstości ani dowodem przyczynowym. Wyniki jakościowe pomagają projektować interwencje i dobierać istotne klinicznie punkty końcowe.
+
+
+## 1.7.44. Ocena wiarygodności informacji społecznościowych
+
+Popularność filmu nie stanowi dowodu klinicznego. Należy ustalić autora, jego kompetencje, datę, źródło twierdzenia, finansowanie oraz zgodność cytatu z publikacją. Materiał reklamowy może pomijać niepowodzenia, szkody i alternatywy. Weryfikacja obejmuje dotarcie do badania pierwotnego, a nie tylko porównanie kilku filmów powtarzających tę samą informację.
+
+```mermaid
+flowchart TD
+ A[Twierdzenie w nagraniu] --> B[Identyfikacja źródła]
+ B --> C{Dostępna publikacja?}
+ C -->|Tak| D[Ocena projektu i wyników]
+ C -->|Nie| E[Twierdzenie niezweryfikowane]
+ D --> F[Ocena zgodności przekazu z dowodem]
+ F --> G[Wniosek z opisem niepewności]
+ E --> G
+```
+
+## 1.7.45. Etyka i integralność badań
+
+Fabrykowanie danych, fałszowanie wyników i plagiat naruszają integralność naukową. Równie ważne jest ujawnienie odstępstw od protokołu, konfliktów interesów i ograniczeń. Badania z udziałem ludzi wymagają odpowiednich zabezpieczeń, świadomej zgody i oceny etycznej zgodnie z właściwymi przepisami. Nie wolno przedstawiać nieformalnego eksperymentowania na pacjentach jako rutynowej opieki.
+
+## 1.7.46. Aktualizacja wiedzy i żywe przeglądy
+
+Żywy przegląd systematyczny wykorzystuje regularnie aktualizowaną kwerendę i z góry określone zasady włączania nowych wyników. Aktualizacja nie polega na dodawaniu każdej publikacji bez oceny jakości. Zmiana rekomendacji wymaga analizy wpływu nowych danych na bilans korzyści i szkód. Dokumentacja powinna wskazywać datę ostatniej kwerendy i wersję wniosku.
+
+
+## 1.7.47. Zintegrowane przypadki dydaktyczne
+
+| Fikcyjna sytuacja | Zadanie | Oczekiwany wniosek |
+|---|---|---|
+| Ból zmniejsza się po jednej sesji | Oceń regresję do średniej | Następstwo czasowe nie wystarcza |
+| Preparat poprawia biomarker | Oceń wynik zastępczy | Potrzebne dane o korzyści klinicznej |
+| Małe badanie nie wykazuje różnicy | Oceń precyzję | Brak istotności nie dowodzi równoważności |
+| Film obiecuje wyleczenie cukrzycy | Sprawdź dowody i ryzyko | Nie zastępować koniecznego leczenia |
+| Program ruchowy ma wysoką rezygnację | Oceń brakujące dane | Analiza samych absolwentów może być obciążona |
+
+## 1.7.48. Warsztat interpretacji ryzyka
+
+W hipotetycznym badaniu ryzyko zdarzenia wynosi 12% w grupie kontrolnej i 9% w grupie interwencji w ciągu roku. Redukcja względna wynosi 25%, bezwzględna 3 punkty procentowe, a NNT po zaokrągleniu w górę 34. Jeśli ryzyko działania niepożądanego wynosi odpowiednio 2% i 4%, bezwzględny wzrost ryzyka wynosi 2 punkty procentowe, NNH 50. Nie należy odejmować NNT od NNH: zdarzenia mogą mieć różną ciężkość i znaczenie dla pacjenta. Bez liczebności grup nie można wyznaczyć precyzji tych oszacowań.
+
+## 1.7.49. Projekt seminarium EBM
+
+Uczestnik formułuje pytanie PICO, dokumentuje strategię wyszukiwania, wybiera badania według uprzednich kryteriów, ocenia ryzyko błędu i przedstawia wyniki bezwzględne. Odrębnie omawia bezpieczeństwo, dostępność oraz preferencje pacjenta. Wniosek zawiera datę kwerendy, poziom niepewności i warunki aktualizacji. Ocena nie zależy od tego, czy wynik potwierdza preferowaną metodę.
+
+## 1.7.50. Walidacja kompetencji
+
+Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
+
+Proponowane stacje praktyczne obejmują obliczenia ryzyka, ocenę publikacji, wyszukiwanie literatury oraz rozmowę o niepotwierdzonej metodzie. Każda stacja: 10 punktów, proponowany próg 28/40, z obowiązkowym zachowaniem bezpieczeństwa. Jest to projekt dydaktyczny, nie egzamin państwowy.
+
+
+**Status:** 50 podrozdziałów zasadniczych; rozbudowa i recenzja otwarte.
+
+## Multimedialny warsztat uzupełniający
+
+[Cochrane — What are systematic reviews?](https://www.youtube.com/watch?v=egJlW4vkb1Y) — metadane i zgodność tematyczna sprawdzone 1 grudnia 2026 r.; pełnego odtworzenia nie testowano.
+
+**Zadanie:** Sformułuj pytanie PICO i wyjaśnij różnicę między przeglądem systematycznym a metaanalizą.
+
+```mermaid
+flowchart TD
+ A[Pytanie badawcze] --> B[Protokół i kryteria]
+ B --> C[Wyszukiwanie badań]
+ C --> D[Selekcja i ocena ryzyka błędu]
+ D --> E[Synteza wyników]
+ E --> F[Ocena pewności dowodów]
+```

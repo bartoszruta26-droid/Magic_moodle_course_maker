@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="398" viewBox="0 0 1000 398" role="img" aria-labelledby="tit des">
+<title id="tit">Metryka dekretu Synodu Biskupów UKGK z 2024 roku</title>
+<desc id="des">Zarwanica 2–12 lipca to czas obrad. Kijów 15 lipca to miejsce i data wydania dekretu. Adresatów identyfikuje tekst aktu. Punkty 1, 4B i 44 mają odrębne funkcje: ustalenie stanu, grupa robocza, zatwierdzenie komunikatu.</desc>
+<rect width="1000" height="398" fill="#ffffff"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#2f2a47">
+<text x="30" y="46" font-weight="700" font-size="26">UKGK: trzy pola metryki tego samego dekretu</text>
+<text x="30" y="78" font-size="17">Na podstawie angielskiej redakcji urzędowej; bez uogólnienia na inne Kościoły.</text>
+<g fill="#f3f0f8" stroke="#67577a" stroke-width="2"><rect x="30" y="110" width="298" height="119" rx="8"/><rect x="351" y="110" width="298" height="119" rx="8"/><rect x="672" y="110" width="298" height="119" rx="8"/></g>
+<g font-size="19" font-weight="700"><text x="49" y="148">Zgromadzenie</text><text x="370" y="148">Wydanie dekretu</text><text x="691" y="148">Adresaci</text></g>
+<g font-size="17"><text x="49" y="182">Zarwanica, 2–12 VII 2024</text><text x="370" y="182">Kijów, 15 VII 2024</text><text x="691" y="182">Według nagłówka aktu: UKGK</text></g>
+<rect x="30" y="263" width="940" height="100" rx="8" fill="#f8f6f1" stroke="#6b6154"/>
+<text x="49" y="301" font-size="18" font-weight="700">W obrębie tego tekstu różne punkty mają różne funkcje:</text>
+<text x="49" y="337" font-size="17">1 — stan wykonania • 4B — grupa robocza • 44 — zatwierdzenie komunikatu</text>
+</g></svg>

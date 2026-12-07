@@ -1,0 +1,47 @@
+::NEURO_ANNEX_A_01::O 07:10 słyszano zwykłą mowę, o 07:36 zauważono zmianę. Nikt nie widział jej początku. Co zapisać? {
+=Ostatni stan zwykły 07:10, zauważenie 07:36, początek nieznany#Dwie znane godziny pełnią różne role.
+~Początek 07:36, bez dodatkowych adnotacji#Dwie znane godziny pełnią różne role.
+~Początek 07:10, ponieważ odbyła się rozmowa#Dwie znane godziny pełnią różne role.
+}
+
+::NEURO_ANNEX_A_02::Który wpis opisuje wynik ujemny tylko w granicach obserwacji? {
+~Nerwy czaszkowe prawidłowe, ponieważ nie ma dalszych danych#Ujemny wynik dotyczy wykonanej próby, nie całego obszaru.
+~Brak asymetrii, choć uśmiechu nie badano#Ujemny wynik dotyczy wykonanej próby, nie całego obszaru.
+=Nie zauważono nowej asymetrii podczas wykonanego uśmiechu#Ujemny wynik dotyczy wykonanej próby, nie całego obszaru.
+}
+
+::NEURO_ANNEX_A_03::Lewą stronę oceniono częściowo i przerwano z powodu bólu. Jak to zapisać? {
+~Wpisać wynik prawej strony jako wynik obustronny#Niepełna próba nie jest sama w sobie wynikiem pomiaru siły.
+=Opisać widoczny zakres i podać ból jako przyczynę przerwania#Niepełna próba nie jest sama w sobie wynikiem pomiaru siły.
+~Automatycznie wystawić zero w skali siły#Niepełna próba nie jest sama w sobie wynikiem pomiaru siły.
+}
+
+::NEURO_ANNEX_A_04::Pierwszy odcinek pokonano z pomocą, drugi bez, inną trasą. Co można wnioskować z samych odległości? {
+=Nie pozwalają wyliczyć zmiany funkcji bez uwzględnienia różnic warunków#Obie obserwacje są użyteczne, ale nie są równoważnymi pomiarami.
+~Krótszy odcinek bezwzględnie dowodzi gorszej funkcji#Obie obserwacje są użyteczne, ale nie są równoważnymi pomiarami.
+~Drugą obserwację należy skasować, bo miała inne warunki#Obie obserwacje są użyteczne, ale nie są równoważnymi pomiarami.
+}
+
+::NEURO_ANNEX_A_05::Wiadomość wysłano, brak potwierdzenia odbioru. Jak zamknąć wpis? {
+~Zapisać, że odbiorca przejął zadanie#Udane wysłanie nie świadczy o przyjęciu odpowiedzialności.
+~Usunąć informację o próbie przekazania#Udane wysłanie nie świadczy o przyjęciu odpowiedzialności.
+=Odnotować wysłanie i otwarty krok, ustalając osobę śledzącą#Udane wysłanie nie świadczy o przyjęciu odpowiedzialności.
+}
+
+::NEURO_ANNEX_A_06::Nowy świadek podał istotną godzinę już po przekazaniu. Co zrobić z wcześniejszym wpisem? {
+~Nie aktualizować informacji, skoro raz ją przekazano#Dopisek pozwala odtworzyć, co było znane w danym momencie.
+=Zostawić pierwotny zapis, dodać godzinę i źródło dopisku oraz uzupełnić przekaz#Dopisek pozwala odtworzyć, co było znane w danym momencie.
+~Wpisać nowe dane w miejsce starego wpisu bez śladu#Dopisek pozwala odtworzyć, co było znane w danym momencie.
+}
+
+::NEURO_ANNEX_A_07::Uczestnik zauważa w scenariuszu nagłe zaburzenie mowy. Co jest pierwsze wobec wyboru dalszych pól karty? {
+=Pilne działanie i przekaz zgodnie z procedurą stacji#Karta nie powinna opóźniać właściwego działania.
+~Wypełnienie wszystkich pól karty przed zgłoszeniem#Karta nie powinna opóźniać właściwego działania.
+~Udokumentowanie prób nieprzeprowadzonych jako prawidłowych#Karta nie powinna opóźniać właściwego działania.
+}
+
+::NEURO_ANNEX_A_08::Osoba towarzysząca zgłasza wcześniejszą asymetrię, a uczestnik obserwuje uśmiech. Jak zapisać oba fakty? {
+~Zapisać oba fakty jako wynik obecnego badania#Obydwa źródła mogą być użyteczne, ale mają różną naturę.
+~Usunąć relację, ponieważ nie jest własną obserwacją#Obydwa źródła mogą być użyteczne, ale mają różną naturę.
+=Oddzielić relację o stanie zwykłym od własnej obserwacji#Obydwa źródła mogą być użyteczne, ale mają różną naturę.
+}

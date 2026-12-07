@@ -1,0 +1,29 @@
+::PUL_02_09_01 Chronologia::Kaszel rozpoczął się przed wyjazdem, po powrocie nasilił się. Co najlepiej zapisać? {
+=Początek przed wyjazdem i oddzielną datę nasilenia#Znana kolejność nie dowodzi przyczyny zmiany.
+~Początek w dniu powrotu#Nasilenie nie jest nowym początkiem.
+~Zakażenie w podróży#Z opisu nie wynika przyczyna.
+}
+
+::PUL_02_09_02 Źródło::Współpodróżny zgłaszał chorobę, ale rozpoznanie jest nieznane. Jak zapisać tę informację? {
+=Relacja współpodróżnego o chorobie bez potwierdzonego rozpoznania#Zapis zachowuje pochodzenie i stopień pewności.
+~Kontakt z potwierdzonym przypadkiem choroby#Brakuje potwierdzenia rozpoznania.
+~Nie było kontaktu#Brak rozpoznania nie wyklucza kontaktu.
+}
+
+::PUL_02_09_03 Priorytet::Podczas wywiadu pojawia się nagła ciężka duszność. Jaki priorytet ma rozmowa o trasie? {
+=Nie opóźnia wezwania właściwej pomocy#Priorytetem jest bezpieczeństwo, nie kompletność formularza.
+~Najpierw trzeba dokończyć opis całej podróży#To niepotrzebnie opóźnia działanie.
+~Najpierw należy określić przyczynę na podstawie kierunku#Kierunek nie rozstrzyga przyczyny duszności.
+}
+
+::PUL_02_09_04 Powiadomienie::Zawiadomienie dotarło w środę, a data kontaktu jest nieznana. Co można potwierdzić? {
+=Środę jako dzień doręczenia, nie jako datę kontaktu#To dwa niezależne zdarzenia.
+~Środę również jako dzień kontaktu#Czas kontaktu nie wynika z doręczenia.
+~Brak kontaktu, skoro nie ma daty#Niewiedza o dacie nie jest dowodem braku zdarzenia.
+}
+
+::PUL_02_09_05 Granica wniosku::Jaką wartość ma sama informacja, że duszność pojawiła się po długiej podróży? {
+=Jest elementem kontekstu dla oceny przez odpowiednio wykwalifikowaną osobę#Nie wyklucza przyczyn niezakaźnych ani nie przesądza rozpoznania.
+~Wystarcza do rozpoznania zakażenia#Nie wykazano przyczyny.
+~Wyklucza przyczynę niezakaźną#To nie jest kryterium wykluczenia.
+}

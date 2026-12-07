@@ -1,0 +1,5 @@
+id;warunek;ostatni_stan_zwykly;czas_stwierdzenia;poczatek;blad_do_wychwycenia
+A1;zmiana daty;03.12 22:40 według świadka;04.12 06:35 według świadka;nieustalony;wpisanie tej samej daty lub czasu zauważenia jako początku
+A2;obserwacja bezpośrednia;tuż przed 14:02 bez dokładniejszych danych;14:02 według świadka;około 14:02 według tego samego świadka;dopisanie sekund albo wcześniejszej minuty
+A3;ślad pośredni;nieustalony;11:42 według rozmówcy;nieustalony;wpisanie godziny wysłania wiadomości jako stanu zwykłego
+A4;relacje rozbieżne;nieustalony;około 10:00 według osoby pierwszej i 10:25 według drugiej;nieustalony;zamiana rozbieżności w jeden średni czas

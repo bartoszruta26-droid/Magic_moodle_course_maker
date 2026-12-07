@@ -1,0 +1,7 @@
+id,material_fikcyjny,typ_dodatkowy_zapisany,pewnosc,co_sprawdzic
+A,fragment_listu_biskupa,zrodlo_w_preambule,czesciowa,odszukac punkt nauczania i oddzielic adres lokalny
+B,termin_parafialny,komunikat_organizacyjny,potwierdzony_w_cwiczeniu,nie przypisywac terminowi rangi doktrynalnej
+C,relacja_o_posiedzeniu_komisji,brak_tekstu_deklaracji,nieustalona,nie zakladac zatwierdzenia przez plenum
+D,przyklad_autora_zajec,autorski_scenariusz,potwierdzony_w_cwiczeniu,oznaczyc pochodzenie propozycji
+E,zrzut_tlumaczenia_audiencji,brak_oryginalu,nieustalona,odszukac tekst i porownac tlumaczenie
+F,notka_o_rozeznaniu,fragment_komunikatu,czesciowa,sprawdzic przedmiot decyzji nie robic z niej dogmatu

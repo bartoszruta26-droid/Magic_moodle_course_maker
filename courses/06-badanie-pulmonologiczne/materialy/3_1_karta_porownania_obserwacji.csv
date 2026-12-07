@@ -1,0 +1,5 @@
+id,wczesniejszy_zapis,pozniejszy_zapis,co_wolno_stwierdzic
+E,nieznana godzina odczytu,godzina wydruku,czasu pomiaru nie ustalono
+F,w trakcie rozmowy,po odpoczynku,konteksty różnią się
+G,nieznane wsparcie,nieznana pozycja,brak danych do porównania
+H,osoba w kontakcie,kontakt się pogorszył,przekaż zmianę bez zwłoki

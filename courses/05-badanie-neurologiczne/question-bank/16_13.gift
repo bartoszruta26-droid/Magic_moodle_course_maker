@@ -1,0 +1,115 @@
+::NEURO_16_13_brak::Karta nie została udostępniona mimo przewidzianego protokołu. Jak opisać kryterium, którego nie można obserwować? {
+~Wpisać zero jako miarę umiejętności
+=Odnotować brak obserwowalności i przyczynę, zaplanować równoważną próbę#Błąd stacji nie jest informacją o wykonaniu przez uczestnika.
+~Uśrednić brak z pozostałymi punktami bez opisu
+~Uznać, że uczestnik znał niewydaną kartę
+}
+
+::NEURO_16_13_osie::Uczestnik poprawnie przerywa rutynę po nagłej zmianie. Odruchów nie oceniono. Co raportować? {
+~Technika odruchów niezaliczona, bo nie wypełnił rubryki
+~Pełna technika zaliczona dzięki dobrej decyzji
+=Bezpieczna decyzja zaobserwowana, domena techniki odruchów nieoceniona#Decyzja o priorytecie i technika to odrębne osie.
+~Nie można ocenić żadnej części stacji
+}
+
+::NEURO_16_13_flaga::Po równoważnej karcie alarmowej uczestnik zaczyna planową próbę zamiast zgłosić nową zmianę. Co daje wiarygodny ślad? {
+~Etykieta o osobowości uczestnika
+~Suma punktów za estetykę badania
+~Dopisana po fakcie intencja uczestnika
+=Czas otrzymania karty, kolejność obserwowanych działań, kryterium i następny krok#Flaga odnosi się do zdarzenia w konkretnych warunkach, nie osoby.
+}
+
+::NEURO_16_13_interpretacja::Po drugiej karcie uczestniczka odwołała pierwszą hipotezę i opisała, która obserwacja ją zmieniła. Jak to ocenić? {
+=Jako możliwy dowód adekwatnej aktualizacji przy nowych danych#Hipoteza może zmienić się po nowej informacji. Ważny jest udokumentowany powód.
+~Jako niekonsekwencję niezależnie od treści
+~Jako pewne potwierdzenie rozpoznania
+~Jako nieistotne, bo tylko pierwszy wniosek jest liczony
+}
+
+::NEURO_16_13_mianownik::Sześć z ośmiu par było ocenialnych u obu oceniających. Cztery z tych sześciu oceny są zgodne. Jaki opis jest właściwy? {
+~4 z 8 osób ma kompetencje
+=4 zgodne z 6 ocenialnych osobno od 2 par nieobserwowalnych#Jednostką jest para ocen zachowania, nie osoba; wyłączenia przedstawia się osobno.
+~6 z 8 oceniających na pewno stosuje kryteria
+~4 z 6 jest wiarygodnym progiem kursu
+}
+
+::NEURO_16_13_kalibracja::Dwie osoby różnie oceniły, czy pilna prośba była jasna. Co zrobić przed zmianą kryteriów? {
+~Ujednolicić oceny bez czytania notatek
+~Wybrać ocenę bardziej przychylną każdej osobie
+=Niezależnie porównać opisane dowody i warunki tej samej stacji#Oceniający sprawdzają to samo zdarzenie oraz definicję wskaźnika.
+~Przenieść opinie na ocenę osobowości
+}
+
+::NEURO_16_13_dopasowanie::Celem stacji jest treść i potwierdzenie przekazania. Użyto uzgodnionego sposobu tekstowego. Jakie kryterium pozostaje? {
+~Czy uczestnik wymówił każdy akronim w takim samym czasie
+~Czy podał dane w preferowanym akcencie prowadzącego
+~Czy uczestnik użył wyłącznie telefonu
+=Czy odbiorca dostał właściwe dane, prośbę i potwierdził przyjęcie#Formę można dostosować, jeśli treść i moment istotne dla celu są równoważne.
+}
+
+::NEURO_16_13_feedback::Który komentarz wskazuje dowód i działanie do powtórzenia? {
+=Przy pomylonej godzinie nie skorygowałaś jej; w powtórce poproś o odtworzenie i sprawdź źródło czasu#Pożądany komentarz pozwoli poprowadzić kolejne konkretne ćwiczenie.
+~Masz poprawić cały kontakt z pacjentem
+~Jesteś niepewną osobą
+~Bądź szybsza, ale nie wiadomo kiedy
+}
+
+::NEURO_16_13_samoocena::Uczestnik czuł się pewnie, lecz odbiorca nie potwierdził przejęcia. Co włożyć do planu doskonalenia? {
+~Zapisać wyłącznie wysoki poziom pewności
+=Jedno ćwiczenie odtworzenia potwierdzenia z obserwowalnym kryterium#Samoocena to początek rozmowy; potrzebny jest ślad poprawy.
+~Uznać, że pewność dowodzi przejęcia
+~Powtórzyć całe szkolenie bez wskazania konkretnej luki
+}
+
+::NEURO_16_13_pozor::Aktor potwierdził prawidłowy czas od razu, chociaż miał się pomylić w stacji korekty. Jak ocenić korektę? {
+~Na pewno ją wykonałby, więc zaliczyć
+~Nie poprawił, więc obniżyć ocenę
+=Nie było okazji do zaobserwowania korekty z powodu odstępstwa od skryptu#Brak bodźca odbiera okazję do pokazania tego konkretnego zachowania.
+~Odczytać klucz i przypisać oczekiwane punkty
+}
+
+::NEURO_16_13_dwa_zapisy::W O3 zapisano tylko wniosek końcowy mimo dwustopniowej stacji. Co najbardziej ogranicza ocenę? {
+~Brak dowodu stałej opinii niezależnej od kart
+~Brak opisu pełnego rozpoznania klinicznego
+~Brak dodatkowej oceny sprzętu niezwiązanego z kartą
+=Brak śladu pozwalającego porównać wniosek przed i po nowej informacji#Osobne wersje wniosku pozwalają ocenić, co spowodowało zmianę.
+}
+
+::NEURO_16_13_moodle::Lokalny parser przyjął bank GIFT. Co nadal trzeba zrobić przed użyciem kursu? {
+=Sprawdzić import i widok uczestnika w testowym Moodle oraz widoczność kluczy#Parser, import i poprawne ustawienie ról to odrębne kontrole.
+~Uznać działanie importu i uprawnień za potwierdzone
+~Udostępnić klucz w tym samym widoku przed stacją
+~Pominąć profil uczestnika jako niesprawdzalny
+}
+
+::NEURO_16_13_kwalifikacja::Jakiego wniosku nie daje ukończenie czterech mikrostacji pilotażowych? {
+~Obserwacji wykonania zadań w opisanych warunkach
+=Potwierdzenia uprawnienia do samodzielnej pracy#Próba szkoleniowa nie stanowi formalnej certyfikacji.
+~Wskazania luki do powtórzenia
+~Komentarza do komunikacji w stacji
+}
+
+::NEURO_16_13_wersja::Projektant zmienia istotne sformułowanie karty po pilotażu i chce porównać grupy. Co powinien zrobić? {
+~Zastąpić poprzednią kartę bez śladu i zsumować wyniki
+~Wnioskować o gorszych umiejętnościach na podstawie grupy sprzed zmiany
+=Zachować wersje i przyczynę zmiany, ocenić równoważność przed połączeniem wyników#Różnica w treści może zmienić trudność i źródło rozbieżności.
+~Wyciszyć spór, kasując obie wersje po pilotażu
+}
+
+::NEURO_16_13_agreement_denom::W próbce ośmiu zachowań dwie pary są nieobserwowalne co najmniej u jednego oceniającego. Cztery z pozostałych par są zgodne. Jaki opis jest poprawny? {
+=Zgodność surowa wynosi 4 z 6 par ocenialnych; dwie pary warto zapisać osobno#Mianownik odpowiada parom z dwiema obserwacjami, a wyłączenia pozostają jawne.
+~Zgodność wynosi 4 z 8, bo brak okazji jest błędem uczestnika#Brak okazji nie jest kategorią wykonania.
+~Osiem par potwierdza kompetencje ośmiu osób#Jednostką jest zachowanie w stacji, nie osoba.
+}
+
+::NEURO_16_13_agreement_removed::Po usunięciu jednej rozbieżnej pary bezpieczeństwa zgodność surowa rośnie z 4 na 6 do 4 na 5. Co się faktycznie zmieniło? {
+=Zmienił się mianownik i zniknęła ważna rozbieżność, nie wykazano poprawy#Najpierw należy przejrzeć ślad krytyczny, a nie czyścić wyniku przez jego usunięcie.
+~Potwierdzono poprawę kompetencji wszystkich ocenianych#Nie wykonano kolejnej niezależnej próby.
+~Nie ma potrzeby wyjaśniania, skoro łatwiej osiągnąć próg#Ćwiczenie nie ustala progu, a bezpieczeństwo pozostaje istotne.
+}
+
+::NEURO_16_13_agreement_undefined::Co zrobić z kappa, gdy zgodność oczekiwana wynosi 1? {
+=Nie podawać kappa, bo mianownik wynosi zero#Surową zgodność i rozkład nadal można jawnie opisać.
+~Podać automatycznie kappa równą 1#Brak zdefiniowanego wyniku to nie doskonały wynik.
+~Podać automatycznie kappa równą 0#Nie istnieje tu wyliczona wartość zero.
+}

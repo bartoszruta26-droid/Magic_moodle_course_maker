@@ -1,0 +1,5 @@
+id,zrodlo,stan_kontroli,brakujacy_dowod,nastepny_krok
+E,wypis,uzgodniono,odbiorca wyniku,potwierdź właściciela
+F,system wyników,wynik dostępny,potwierdzenie odbioru,zapytaj zespół
+G,dwie datowane notatki,rozbieżność,aktualna odpowiedzialność,przekaż oba źródła
+H,charakterystyka produktu,ostrzeżenie w dokumencie,indywidualny plan,potwierdź plan u zespołu

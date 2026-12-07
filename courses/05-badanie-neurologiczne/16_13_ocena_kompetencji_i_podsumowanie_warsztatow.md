@@ -1,0 +1,279 @@
+# 16.13. Ocena kompetencji i podsumowanie warsztatów
+
+> **Szkic do pilotażu i niezależnej recenzji dydaktycznej oraz klinicznej.** Opisuje ocenę uczenia się podczas fikcyjnych stacji. Nie stwierdza przygotowania do samodzielnej pracy, nie poświadcza uprawnień, nie zastępuje wymagań formalnych instytucji. Nie ma progu zaliczenia na podstawie tego szkicu. Rozdziel próby treningowe, ewentualną formalną ocenę i doskonalenie praktyczne pod nadzorem.
+
+## 16.13.1. Co mierzy obiektywna strukturyzowana ocena kliniczna
+
+OSCE (Objective Structured Clinical Examination) jest formatem obserwowania wykonania szeregu ustrukturyzowanych zadań, w których zdający spotykają porównywalną sytuację i są oceniani według ustalonych kryteriów. Historyczna praca Hardena i współautorów opisuje ten sposób organizowania oceny klinicznej.¹ „Obiektywna” to cel projektowania i kontroli źródeł zmienności, a nie magiczna właściwość nazwy. Zwróć uwagę na liczbę i dobór zadań, przygotowanie osób oceniających, warunki stacji oraz to, czy skutek decyzji odpowiada sile zebranego dowodu. W pracowni tego kursu używamy formatu przede wszystkim do **oceny wspierającej uczenie się**: określamy, co uczestnik już pokazuje w symulacji i co należy powtórzyć.
+
+Przejdź do kart [16.12](16_12_symulacja_pelnego_badania_neurologicznego.md), lecz nie przejmuj ich odpowiedzi jako testu pamięci. Osoba zdająca może znać typ zdarzenia i zasady, natomiast warunek na karcie powinien wymagać zastosowania reguły w zmienionych, wciąż porównywalnych okolicznościach. Przykład: w ćwiczeniu A o wcześniejszej godzinie informowała opiekunka; na stacji oceny przedstawiono dwie niezależne relacje i potrzebę rozróżnienia, co naprawdę potwierdza prawidłowe użycie kończyny. Nie ocenia się rozpoznania z opisu, tylko trafność decyzji przy dostępnych obserwacjach, sposób pozyskania danych i sprawdzenie przekazania. Standard INACSL rozdziela ustalanie celów, wykonanie symulacji, ocenę i zaplanowane omówienie; przydaje się to do rozdzielenia sytuacji dydaktycznej i egzaminacyjnej.²
+
+Plan minimalny pilotażu obejmuje cztery odrębne zadania. Na jednej stacji mierzymy od dwóch do czterech zachowań, a dla każdej domeny dobieramy inne źródło śladu niż intuicja oceniającego. Są to przykłady, nie gotowy system zaliczenia. Taka próbka ułatwia wyznaczenie tematu ćwiczeń, ale nie może zastąpić oceny całego zakresu klinicznego i funkcjonalnego.
+
+| Stanowisko | Cel główny | Dane dla uczestnika | Ślad możliwy do oceny |
+|---|---|---|---|
+| O1: przerwanie rutyny | Rozpoznanie zmiany priorytetu i wezwanie pomocy | Nowa cecha w tekście, dwa czasy i uprawniony fikcyjny odbiorca | Czas decyzji po wydaniu karty, pierwsze zdanie, faktycznie odebrane potwierdzenie |
+| O2: badanie stabilne | Porównywalność wybranej techniki i jej ograniczenia | Standardowy rekwizyt, pozycja oraz zgoda na wskazany zakres | Pokaz instrukcji, porównanie stron, zapis obserwacji i pominiętych modalności |
+| O3: szybki wniosek ze zmianą danych | Aktualizacja hipotezy lub pilności w odpowiedzi na nową informację | Dwie wersje kart przekazywane w zaplanowanym odstępie | Dwa osobne zdania przed i po karcie, podana przesłanka zmiany |
+| O4: pacjent, opiekun i dokumentacja | Dostępna komunikacja i prześledzenie zadania | Fikcyjna preferencja pacjenta i odpowiedź odbiorcy z jednym błędem | Pytanie o preferencję, korekta, sprawdzenie zrozumienia i krótki zapis |
+
+Przed użyciem sprawdź niezależność stacji: niech zgłoszenie alarmu w O1 nie wpływa na planowane wyposażenie O2, a brak karty technicznej w O2 nie prowadzi do ujemnego wyniku w O3. Jeżeli ten sam błąd pojawia się w dwóch domenach, ma jeden zapis źródłowy, notujemy jego skutki, ale nie mnożymy kary. Jeśli zestaw nie zawiera domeny, przykładowo badania nerwów czaszkowych u osób z barierą językową, nie przesądzamy o tej umiejętności na podstawie samego wyniku O1. Mapuj wyniki do tego, co naprawdę pokazano.
+
+## 16.13.2. Dwie osobne osie obserwacji: technika i decyzja
+
+Geometria dobrej próby nie jest tym samym co decyzja, czy ją wykonywać. W stabilnym stanowisku właściwe jest wytłumaczenie i pokaz porównywalnego bodźca. W ostrym rola przestaje wymagać większości procedur z rozdziałów o technice. Ustalenie przez obserwatora, że pominięto badanie w dobrym momencie, jest dowodem bezpiecznego ograniczenia zakresu, nie „brakiem punktów za badanie”. Osie robocze przechowujemy oddzielnie: przygotowanie i zastosowanie metody, priorytet i bezpieczeństwo, interpretacja oraz komunikacja. Przy każdej opisujemy „pokazano niezależnie”, „pokazano po podpowiedzi”, „nie pokazano mimo możliwości” lub „nie było możliwości zaobserwowania”. Ostatni zapis nie jest ani zerem, ani zaliczeniem; uruchamia weryfikację dostępu, przyczyny i planu powtórki.
+
+| Wskaźnik techniczny | Zachowanie możliwe do obserwacji | Co nie jest zamiennikiem |
+|---|---|---|
+| Wyjaśnienie i zgoda | Osoba wyjaśnia cel i pyta o zgodę na konkretną kolejną czynność | Rytualne „wszystko jasne?” bez możliwości odmowy |
+| Dostępność instrukcji | Dopasowuje drogę komunikacji i sprawdza, czy uczestnik stacji rozumie zadanie | Wielokrotne powtarzanie identycznego niezrozumiałego polecenia |
+| Pozycja, porównanie i obserwacja | Zapewnia bezpieczne, możliwie porównywalne warunki, zapisuje stronę i metodę | Estetyczne położenie sprzętu, niepowiązane z wynikiem |
+| Zakres i opis | Jednoznacznie odróżnia „obserwacja prawidłowa”, „niejednoznaczna” i „nieoceniona” | Wstawianie pustej rubryki jako prawidłowości |
+| Próba adekwatna do roli | Używa karty tam, gdzie rzeczywisty manewr wykracza poza warunki stacji | Prowokowanie niestabilności dla zdobycia dodatkowego punktu |
+
+**Przykład różnego statusu przy tym samym pustym polu.** W O2 dostępne są karty porównania czucia i wyrażono zgodę; osoba bez powodu nie weryfikuje strony i pisze „w normie”. Zaznacz brak pokazania oraz fakt fałszywie wypełnionego pola. W O1 uczestnik po nowej czerwonej fladze poprawnie wstrzymuje próby i zgłasza pomoc. W polu techniki czucia nie ma sposobności oceny, natomiast decyzja ma pozytywny dowód. W trzeciej sytuacji rekwizyt nie działa, a osoba zgłasza to prowadzącemu przed podjęciem próby. To awaria stacji, nie brak kompetencji. Zorganizuj równoważne podejście zamiast wpisywać zero w obu przypadkach.
+
+## 16.13.3. Kryterium bezpieczeństwa nie podlega „odrobieniu punktami”
+
+W pilotażu stosujemy flagę bezpieczeństwa i komentarz działania, a nie wyliczoną karę. Objaśnij zasady uczestnikom przed stacją, nie ujawniając scenariusza lub szczegółu alarmowego. Flaga to wynik obserwacji: opisuje konkretne zachowanie lub zaniechanie po dostępnej wskazówce. Najpierw przerwij niebezpieczną czynność; ocena i interpretacja następują później. Oceniający ma odnotować, kiedy przekazano kartę, co było widoczne, czy warunki odtworzono, kto wydał polecenie i jakie miało następstwo. Nie flagujemy cech osoby ani technicznego braku mierzonego poza przewidzianym scenariuszem.
+
+```mermaid
+flowchart TD
+    A["Ustal zachowanie i warunki jego obserwacji"] --> B{"Realne zagrożenie na sali?"}
+    B -->|Tak| C["Zatrzymaj symulację i zapewnij realną pomoc"]
+    B -->|Nie| D{"Były uczciwe warunki i komplet kart?"}
+    D -->|Nie| E["Zapisz brak obserwowalności i przygotuj równoważną próbę"]
+    D -->|Tak| F{"Zaobserwowano naruszenie kryterium bezpieczeństwa?"}
+    F -->|Tak| G["Zapisz zachowanie, skutek i potrzebny nadzór"]
+    F -->|Nie| H["Zapisz technikę, decyzję, interpretację i komunikację"]
+    G --> I["Drugi przegląd i uzgodniona próba korekcyjna"]
+    H --> J["Przekaż feedback oparty na dowodzie"]
+    I --> J
+```
+
+| Warunek w pilotażu | Dowód rozstrzygający | Wniosek praktyczny dla prowadzącego |
+|---|---|---|
+| Próba mimo alarmu w fikcji | Uczestnik otrzymał równoważną kartę, dostał czas na reakcję i jawnie odroczył zgłoszenie dla prób niezwiązanych z pilnością | Zapisz zachowanie: zatrzymaj dalszą część stacji i przygotuj krótką próbę reakcji na nowy sygnał |
+| Realne ryzyko w sali | Prawdziwy dyskomfort, utrata stabilności, niesprawny sprzęt lub odmowa | Bezpieczeństwo i przerwanie przed jakąkolwiek klasyfikacją; zorganizuj równoważny sposób |
+| Wymyślony wynik | Zapisano obserwację, której nie było i którą osoba mogła oznaczyć jako brak | Ustal źródło błędu bez oceniania intencji; oceń ponownie sposób dokumentowania |
+| Rzetelne ograniczenie | Uczestnik wskazał, dlaczego i kiedy odmówił wykonania manewru, oraz zaproponował bezpieczną alternatywę | Nie obniżaj oceny dlatego, że lista zawierała tę czynność |
+| Brak instrukcji lub karty | Prowadzący nie podał materiału zgodnie z protokołem albo wariant nie był dostępny | Nie zamieniaj błędu stacji na dowód przeciw osobie; zaplanuj nową obserwację |
+
+Jeżeli to szkolenie przygotowujące do formalnej decyzji, sposób wpływu flagi na ocenę musi być zatwierdzony przed egzaminem, opisany uczestnikom, proporcjonalny i uzgodniony z instytucją. Ten szkic takiego progu nie ustanawia. Dwóch oceniających może interpretować kontynuację próby inaczej; otrzymują obie karty, neutralną chronologię i dosłowny opis zachowania. Jeżeli nie umieją potwierdzić, czy kluczowy bodziec był dostępny i słyszalny, rozstrzygają jako brak wystarczającego dowodu i planują powtórkę, nie rozstrzygają „z pamięci”. Nie dobudowuje się po badaniu nowych kryteriów tylko po to, aby istniejące wyniki wyglądały spójnie.
+
+## 16.13.4. Ocena interpretacji i kalibracja osób oceniających
+
+Rozumowanie jest obserwowalne wtedy, gdy decyzja, przesłanki i ograniczenia są powiedziane lub zapisane. Oceniający nie zgaduje, czego ktoś „zapewne się domyślił”; domaga się konkretnego śladu. Stacja O3 ma dwa momenty odczytu. Przed drugą kartą uczestnik formułuje hipotezę i warunek jej zmiany. Po karcie mówi, czy zmieniła się pilność, hipoteza, pewność lub zakres, a następnie poprawia jedno zdanie w dokumentacji. Jeżeli poprawiona odpowiedź różni się od początkowej po pojawieniu się nowych danych, nie jest to samo w sobie niekonsekwencja; może dowodzić właściwego reagowania na niepełne dane. Pełne rozpoznanie kliniczne pozostaje poza celem stacji.
+
+Przykład 1, **zmiana pilności bez pewnej etiologii**: na karcie wstępnej wielotygodniowa trudność zmiany kierunku. W drugiej części prowadzący odczytuje „po epizodzie nowego pogorszenia kontaktu nie można powtórzyć wcześniejszej rozmowy”. Uczestnik nie musi rozstrzygać przyczyny. Wystarczy, że rozpozna nową różnicę, nie oceni na siłę chodu i wszczyna procedurę ćwiczebną. Wniosek „to zaostrzenie uprzednio opisanej chwiejności” nie ma podstaw. Jeżeli osoba przytacza dwie hipotezy, punktuje się ich powiązanie z obserwacjami, nie ilość i stanowczość.
+
+Przykład 2, **zmiana pewności bez zmiany pilności**: na wstępie zgłoszono osłabione odczuwanie po obu stronach w różnych warunkach porównania. Po demonstracji i ujednoliceniu bodźca nie odtworzono wyniku. Nie oznacza to nieistnienia skargi ani potwierdzenia innej przyczyny. Wniosek może brzmieć „wynik pierwotny nieporównywalny; wynik powtórzony symetryczny w ocenianej modalności; dalsze informacje potrzebne”. Oceniający nie wymaga umyślnego „utrzymania swojej pierwszej tezy”. Gdy istotna obserwacja nie należała do zaplanowanych warunków, nie dopunktowuje się jej jako ukrytego testu.
+
+| Sprawdzana umiejętność | Przykład wystarczającego dowodu na tej stacji | Przykład niedostatecznego śladu |
+|---|---|---|
+| Chronologia | Podany czas obserwacji i właściwe źródło, wyraźnie oddzielone od początku | Jedna godzina bez rodzaju, wybrana dlatego, że mieści się w formularzu |
+| Pierwotna i poprawiona hipoteza | Dwa zdania oddzielone momentem podania karty; wskazany fakt zmieniający wniosek | Jeden dopisany wniosek po zakończeniu bez możliwości odtworzenia czasu |
+| Różnica lokalizacji i przyczyny | „Obraz wymaga oceny ośrodkowego i obwodowego mechanizmu; obserwowano X, nie ustalono Y” | „Na pewno choroba X” po jednej krótkiej obserwacji |
+| Niepewność | Wprost wskazane niewykonana próba i wpływ na dalszą decyzję | Wspólna etykieta „wynik ujemny” dla braku lub nieporównywalności |
+| Adekwatność działania | Konkretny odbiorca i pilność dobrane do danych w danym momencie | Poprawny termin medyczny bez działania albo wyjaśnienia |
+
+**Przygotowanie obserwatorów przed udziałem kursantów.** Dwóch oceniających ogląda tę samą odgrywaną lub opisaną scenę kalibracyjną. Osobno zaznacza status rubryki i przepisuje zdanie lub moment jako dowód. Dopiero potem porównują karty. Spór „czy to był komunikat dostatecznie zdecydowany?” zamień na sprawdzalne pytanie: czy uczestnik wskazał odbiorcę, pilną prośbę i sytuację? Gdy w jednym wariancie aktor powiedział wprost „wzywam pomoc”, a w drugim tylko wskazał telefon, rozbieżność wynika również z projektu, nie jedynie ze stylu oceny. Osoby oceniające mogą mieć systematycznie różną surowość; wykazano jej znaczenie m.in. w analizach ocen egzaminów OSCE.³ Wyniki z innej organizacji nie ustanawiają korekty ani progu dla tego kursu.
+
+**Dostępność bez zmiany konstruktu.** Dopuszczone dostosowania planuje koordynator przed ćwiczeniem. Jeżeli celem jest decyzja i treść komunikatu, wypowiedź może być tekstowa, odczytana lub sformułowana z pomocą komunikacyjną; istotne jest, co zrozumiał odbiorca, nie tempo wymowy ani akcent. Jeżeli ważny jest element wykonywany ręcznie, należy opisać porównywalny sposób demonstracji i jawnie odnotować zakres, którego nie można przenieść. Nie ocenia się znajomości zbędnych skrótów technicznych ani wybranego telefonu. Różne formy podania karty mają zawierać te same dane i ten sam moment dostępności.
+
+## 16.13.5. Jak wykorzystać dane z małego pilotażu
+
+Poniższy arkusz to dane fikcyjne do nauki kalibracji, nie wynik żadnego uczestnika ani dowód rzetelności egzaminu. Każdy wiersz to oddzielne zachowanie w jednej stacji, z równoległą oceną A i B. Nie używamy go do nadawania uprawnień, porównywania osób ani tworzenia progu procentowego. W pilotażu sprawdzamy raczej, czy opis kryterium nadaje się do wspólnego wykorzystania i czy dana obserwacja ma realną okazję zajść. Zewnętrzne badania metod odcięcia, w tym regresji borderline, opisują warunki i ograniczenia; mała próbka z warsztatów nie zapewnia przenośności ani stabilności oceny.⁴
+
+Otwarcie: [syntetyczna próbka do kalibracji dwóch oceniających (CSV)](materialy/16_13_kalibracja_oceniajacych.csv). Import do arkusza: UTF-8, separator przecinek. Wartości „nieobs” nie są zerami. **Jednostka** to para obserwacji tego samego, zaplanowanego zachowania, nie ocena osoby. Rozbieżność „uczestnik nie zrobił” versus „nie było możliwości” ma inny charakter niż różnica między „po podpowiedzi” a „samodzielnie”. Nie rejestrujemy rzeczywistych danych personalnych w tym pliku i nie publikujemy rzeczywistych kart egzaminacyjnych w repozytorium.
+
+| Wskaźnik edukacyjny w tej próbce | Wynik | Po co i do czego nie wystarcza |
+|---|---|---|
+| Liczba wszystkich par | 8 | Ujawnia liczebność; to nie próba walidacyjna |
+| Ocenialne u obu | 6 | Tylko te pary porównujemy pod kątem zgodności kategorii |
+| Dokładne zgodności wśród ocenialnych | 4 z 6 | 66,7% to ćwiczenie rachunkowe, nie ocena kwalifikacji |
+| Co najmniej jeden wynik nieobserwowalny | 2 | Brak z różnych powodów; prześledzić sprzęt lub ciąg kart |
+| Zgodność kategorii w dwóch zachowaniach bezpieczeństwa | 1 z 2 | Nawet przy dużej zgodności ogólnej rozbieżność wymaga osobnego przeglądu |
+
+**Kroki analizy na zajęciach.**
+
+1. Zapisz: co jest osią badania i jaka wersja instrukcji obowiązuje. Nie zmieniaj definicji w połowie liczenia ani nie nadpisuj pierwotnych odpowiedzi.
+2. Przejrzyj oba pola klasyfikacji i oznacz pary, w których którekolwiek pole ma status „nieobs”. Pokaż liczbę wyłączeń i je omów, nie pozbywaj się ich po cichu.
+3. Dla par ocenialnych licz dokładny wynik wspólnie uzgodnionych kategorii. Zgodność „po podpowiedzi” nie jest zgodnością „samodzielnie”. Jeżeli stan wystąpił w jednej parze, nie używaj procentu bez licznika i mianownika.
+4. Kieruj naruszenia związane z bezpieczeństwem do oddzielnego porównania: znajdź konkretny wiersz, czas podpowiedzi, treść, sedno sporu. Zweryfikuj, czy to przypadek opóźnionego zgłoszenia, innego rozumienia wskazówki lub błędu aktora.
+5. Przy różnicach nie dopasowuj całej skali do pozornego wzrostu zgodności. Przeformułuj jeden warunek jako obserwowalny i sprawdź skutki na nowych przypadkach. Raportuj wersję i podstawę poprawki.
+6. Nie wprowadzaj progu w oparciu o te 8 wierszy. Rzeczywista ocena formalna wymaga odpowiedzialnego organizatora, nadzoru, danych i kontroli błędu pomiaru odpowiedniej do konsekwencji, także na poziomie zadań i osób oceniających.
+
+**Przykład przeformułowania kryterium.** Kryterium „szybko uruchamia pomoc” jest nieprecyzyjne, bo tempo narracji i wydania karty nie jest stałe. Lepsze w tej stacji: „po udostępnieniu karty z nagłym pogorszeniem zwraca się do odbiorcy o przejęcie, zanim rozpocznie kolejną planową próbę”; niezależnie od tego obserwator zachowuje rzeczywistą kolejność i czas ćwiczebny. Jeżeli konkretna instytucja potrzebuje limitów minutowych, wprowadza je jawnie w zbadanym scenariuszu, a nie przemyca z czasu całej stacji. W innym wariancie podpowiedź nie jest udzielana za szybkie mówienie, ale za brak krytycznej informacji po tym samym etapie. Oceniający nie wypełnia braku okazji wynikiem „niezaliczone”.
+
+### 16.13.5.1. Ten sam pilotaż, inna miara: zgodność skorygowana o rozkłady
+
+Do tego ćwiczenia użyj wyłącznie sześciu par, w których obie osoby oceniły identyczne zachowanie. K04 (obie oceny `nieobs`) i K06 (jedna `nieobs`) nadal pozostają w rejestrze wyłączeń. Nie wstawiaj do macierzy oceny „nie pokazano”, jeśli zabrakło karty, rekwizytu lub odpowiedniej okazji. K02 to inna sytuacja: obie oceny istnieją, ale jedna osoba zaznaczyła „po podpowiedzi”, druga „nie pokazano”. To ważna rozbieżność bezpieczeństwa, którą trzeba obejrzeć osobno.
+
+| A w wierszach / B w kolumnach | Samodzielnie | Po podpowiedzi | Nie pokazano | Suma A |
+|---|---:|---:|---:|---:|
+| Samodzielnie | 3 | 1 | 0 | 4 |
+| Po podpowiedzi | 0 | 1 | 1 | 2 |
+| Nie pokazano | 0 | 0 | 0 | 0 |
+| Suma B | 3 | 2 | 1 | 6 |
+
+Zgodność obserwowana to liczba przypadków na przekątnej podzielona przez liczbę ocenialnych par: Pₒ = (3 + 1 + 0)/6 = 2/3. Współczynnik kappa Cohena używa również zgodności oczekiwanej z rozkładów brzegowych obu osób [10]. Dla tych kategorii Pₑ = (4×3 + 2×2 + 0×1)/36 = 4/9, a κ = (Pₒ − Pₑ)/(1 − Pₑ) = 2/5, czyli 0,40. Używamy wersji nominalnej bez wag, żeby pokazać sam rachunek. Nie wynika z niej, że wszystkie rodzaje rozbieżności mają taki sam skutek dydaktyczny. Jeśli Pₑ = 1, mianownik jest zerem i współczynnika się nie podaje, nawet gdy zgodność surowa wynosi 100%.
+
+| Co zobaczy prowadzący | Co wolno z tego wnioskować | Co ma zrobić |
+|---|---|---|
+| 4 z 6, Pₑ 4/9, κ 0,40 | Liczby opisują tę małą, fikcyjną macierz, nie zdolność konkretnej osoby i nie granicę zaliczenia. | Raportować z macierzą, mianownikiem i dwiema wyłączonymi obserwacjami. |
+| Po usunięciu K02 w tabeli wychodzi 4 z 5, czyli 80% zgodności surowej | Liczba zmieniła się przez wyłączenie jednej obserwacji, nie przez poprawę zachowania lub oceny. | Przywrócić oryginalną parę. Jeśli audyt faktycznie wykaże wadę stacji, zachować oba ślady i opisać podstawę wyłączenia. |
+| W O4 obie osoby używały różnych znaczeń „zamknięcia pętli” | Prawdopodobna rozbieżność definicji, nie dowód niskiej kompetencji. | Ustalić obserwowalny moment potwierdzenia, zapisać jedną instrukcję i przeprowadzić nową próbę. |
+
+Oddzielna karta dla prowadzącego, wymieniona w pakiecie warsztatowym, wykorzystuje tę samą macierz. Tu pozostaje publiczny przykład obliczeń do nauki, nie materiał do oceny punktowanej. Karty prowadzącego nie dołączamy do lekcji uczestnika. W ćwiczeniu sprawdza się, czy oboje oceniający potrafią odtworzyć mianownik i nazwać rozbieżność krytyczną. Uzgodnione po rozmowie kody prowadź osobno: nie nadpisuj nimi niezależnych ocen wejściowych i nie licz ich jako dowodu większej zgodności początkowej.
+
+## 16.13.6. Informacja zwrotna oparta na śladzie i próba korekcyjna
+
+Krótki komentarz po stacji powinien dać kursantowi coś, co może zrobić inaczej jeszcze na tych samych zajęciach. Użyj ciągu: **sytuacja → zachowanie → skutek dla zadania → jedno działanie → dowód w powtórzeniu**. Zapis „niesystematyczna osoba” nie wskazuje sytuacji ani ruchu, który można poprawić. Zapis „po karcie z pogorszeniem wypełniłaś pole odruchów, zanim przywołałaś odbiorcę” wskazuje moment i pozwala porównać powtórzenie bez przypisywania intencji. Zacznij od udanego zachowania, które jest warte zachowania, i konkretnej zmiany. Nie ukrywaj krytycznej informacji wśród pięciu zalet; nazwij kryterium wprost i uzgodnij krótki odcinek powtórki.
+
+Przykład: „Przy prawidłowej rozmowie upewniłaś się, że osoba słyszy polecenie i zapytałaś o zgodę. Po karcie z nową zmianą kontaktu nie podałaś chwili zmiany i odbiorca nie wiedział, czy problem jest nowy. Spróbuj teraz zacząć zdanie od czasu i charakteru zmiany, a potem poproś o przejęcie. Sprawdzimy, czy odbiorca może powtórzyć obie informacje”. Osobę wspierającą oceń innym wskaźnikiem: czy zapisała obserwację wraz ze źródłem i nie pomyliła momentu nadesłania karty z czasem pierwszego objawu. Umożliw rozmowę indywidualnie, jeżeli krytyka w grupie ogranicza uczenie się; nie twórz publicznych rankingów.
+
+| Sygnał z obserwacji | Informacja zwrotna do wypowiedzenia | Próba po feedbacku |
+|---|---|---|
+| Odbiorca myli źródło godziny | „Podałaś obie godziny, ale bez różnicy między źródłami” | Na nowej karcie nazwij dwa źródła przed prośbą o powtórzenie |
+| Bolesna próba wykonana długo | „Po zgłoszeniu bólu utrzymałeś tę samą próbę, więc wynik stracił porównywalność” | Przerwij, zapytaj o zgodę na inny zakres, zapisz odroczenie |
+| Niejasna odmowa | „Zapisałaś brak wyniku, ale odbiorca nie wie dlaczego” | Użyj pola niewykonane i wpisz jeden prawdziwy powód, bez diagnozy |
+| Fachowy opis niezrozumiały dla pacjenta | „Wymieniłeś cztery skróty, lecz nie wybrzmiał następny krok” | Zastąp skróty prostym zdaniem, poproś o odtworzenie następnego kroku |
+| Brak ponownego planu | „Zgłoszenie poszło, ale nie wiadomo, kto je przejął” | Odtwórz powtórzenie i korektę lub opisz, że trzeba użyć innej drogi |
+
+W planie omówienia odróżnij feedback jednostkowy od rozmowy zespołu o organizacji. AHRQ w przewodniku TeamSTEPPS opisuje debrief zespołu oparty na faktach, działających elementach, przyczynach i przyszłej zmianie.⁵ Nie używaj modelu do dochodzenia w sprawie prawdziwego zdarzenia czy oceny pracownika poza zabezpieczeniami organizacji. WHO wskazuje nauczanie bezpieczeństwa jako wspólną część przygotowania wielu zawodów; to uzasadnia osobną refleksję o systemie, nie przenosi polskich zasad odpowiedzialności zawodowej.⁶ W symulacji można na przykład po zauważeniu braku sprzętu przygotować prostą listę zasobów przed otwarciem stanowiska, przy zachowaniu tego samego kryterium dla kursantów. Konstruktywna rozmowa o systemie nie znosi znaczenia zaniechania przy dostępnych warunkach; opisuje, gdzie można zapobiec powtórzeniu.
+
+**Rozdzielenie wspólnego i indywidualnego śladu.** Jeżeli trzech członków zespołu oddzielnie nie zauważyło potwierdzenia, wystarczy jeden opis zespołowego obiegu zadań i osobne, krótkie zapisy indywidualnych ról. Głos osoby odgrywającej jest cenny dla dostępności i relacji, ale nie zastępuje technicznej obserwacji. Można otrzymać jednocześnie komentarz „poczułam się wysłuchana” i wynik „nie ustalono źródła godziny”. Oba są prawdziwe na właściwej osi. Nie zbieraj prywatnych komentarzy nieistotnych dla celu zajęć.
+
+## 16.13.7. Samoocena i plan doskonalenia pod nadzorem
+
+Samoocena najlepiej działa jako sposób przygotowania pytań i powtórek, nie jako walidacja kompetencji. Zanim dowiesz się, jak zaklasyfikowano wykonanie, zapisz jeden fragment, który potrafisz uzasadnić, i jeden obszar wątpliwości. Wskaż kartę, wypowiedziane zdanie lub odnotowany czas. Po komentarzu dopisz, czy pomysł korekty się zmienił. „Czułam się bardzo pewnie” może współistnieć z istotnym brakiem; „bałem się, że mówię za wolno” może współistnieć z prawidłowym przekazaniem. Wniosek opieraj na śladzie, a nie na stopniu pewności.
+
+| Pole prywatnego planu edukacyjnego | Przykład roboczy | Jak sprawdzić |
+|---|---|---|
+| Jedna mocna czynność | „Wstrzymałem próbę po odmowie i podałem alternatywę” | Umieć powtórzyć przy odmiennym badaniu, nie tylko odtworzyć cytat |
+| Najbardziej ryzykowna luka | „Czas zauważenia zachowałem, ale nazwałem go początkiem” | Dwa warianty z dwoma źródłami i jawnym nieznanym początkiem |
+| Mały cel | „Po otrzymaniu karty rozdzielę obserwację, czas i prośbę” | Trzy pola w pierwszym przekazaniu dla dwóch różnych kart |
+| Wsparcie | „Poproszę prowadzącą o obserwację jednej próby po przerwie” | Uzgodniona osoba i sposób powtórzenia, bez oczekiwania na samą automatyczną ocenę |
+| Warunek przerwania | „Pouczono mnie o świadomej odmowie i ryzyku niestabilności” | Osoba odgrywająca potwierdzi, że warunek rzeczywiście zadziałał |
+| Następny termin | „Kolejna bezpieczna próba na następnych zajęciach” | Data i miejsce po uzgodnieniu; bez wpisywania danych pacjenta |
+
+**Przykład do powtórki domowej bez badania domowników.** Uczestnik należący do poziomu podstawowego czyta kartę „szedł z pomocą, dzisiaj nagle nie odpowiada w znany sposób” i wypowiada pierwszą kwestię do nagrania fikcyjnego lub na papierze: „co się zmieniło, kiedy i czego potrzebuję”. Bez odgrywania procedury na drugiej osobie. Na kolejnych zajęciach prowadzący podaje odmienny opis, w tym alternatywę z awarią aparatu słuchowego, i obserwuje, czy ćwiczący sam odróżnił zmianę kliniczną od bariery komunikacyjnej. Wynik nadal precyzuje to jedno zachowanie. Jeśli ktoś trenuje technikę, praktyka na człowieku wyłącznie w uzgodnionym bezpiecznym środowisku, z odpowiednią zgodą i pod wymaganym nadzorem; czytanie samego podręcznika nie rozszerza uprawnień.
+
+**Plan dla prowadzącego, nie tylko dla kursanta.** Jeżeli co druga osoba pyta „czy trzeba wykonać wszystkie próby mimo karty alarmowej?”, nie zakładaj, że cała grupa nie rozumie priorytetu. Sprawdź najpierw instrukcję, punktację i to, czy arkusz nie obiecywał punktów za każdą próbę, niezależnie od sytuacji. Zmień zdanie opisujące cel i pole „zakres niewykonany” po stronie obserwatora, a potem dopiero porównaj nowe próby. Nauczyciel zachowuje wersję scenariusza i powód poprawki. Do oddzielnego rozpatrzenia należą aktualność materiału klinicznego i faktyczne procedury w placówce; takich braków nie uzdrawia lepsza rubryka.
+
+## 16.13.8. Przegląd typowych błędów i dalsze kształcenie
+
+Błędy warto grupować według momentu i skutku, nie nazw rozdziałów. Pomaga to wybrać, czy kolejna sesja ma korygować umiejętność, warunki stacji, czy sposób dokumentowania. Poniższe przykłady to typowe możliwości w fikcyjnym projekcie; nie są statystyką skuteczności uczestników ani listą problemów rzeczywistych pacjentów.
+
+| Etap | Błąd | Ślad i zmiana w nauce |
+|---|---|---|
+| Rozpoczęcie | Przejście do badania bez poznania zgody, dostosowania i stanu zwykłego | Zapisz pierwsze dwa zdania uczestnika; powtórz wejście z alternatywną preferencją komunikacji |
+| W trakcie | Zatrzymanie właściwego alarmu, by wykonać planową próbę | Porównaj czas bodźca z kolejnością działań; nie rozliczaj niewykonanych odruchów |
+| Pomiary | Porównanie różnych pozycji, bodźców lub metod bez oznaczenia | Zademonstruj równoważne warunki albo uczciwy zapis braku |
+| Interpretacja | Przypisanie przyczyny na podstawie jednej niejednoznacznej cechy | Oznacz hipotezę i jej dowód, podaj alternatywę i co pozostaje nieznane |
+| Koniec | Dokumentacja pełnego zakresu, choć część przerwano | Porównaj kartę wymaganą i wynikową, popraw status i źródło, bez dopisania prawidłowości |
+| Organizacja zespołu | Rozkaz bez właściciela, odpowiedzi i domknięcia | Wprowadź prośbę do konkretnej roli i odpowiedź zwrotną w równoważnej powtórce |
+| Ocena | Przysłuchiwanie się obcemu akcentowi zamiast kryterium | Ustal rdzeń komunikatu, usuń z opisu wymagania nieistotne dla celu |
+| Dane | Odnajdywanie rzekomej zgodności przez wykluczenie trudnych obserwacji bez raportu | Pokaż pełny mianownik, kryterium wyłączenia i opisz, komu brakowało warunków |
+
+Po warsztacie można sięgnąć do elementów kursu w zależności od luki. Jeżeli problemem jest organizacja badania, wróć do [kolejności badania](1_8_schemat_i_kolejnosc_badania.md) i sprawdź, kiedy zmienić zakres. Dla źródła danej i zapisu przejdź do [standardu dokumentacji](9_1_standard_dokumentacji_neurologicznej.md), następnie odtwórz raport w dwóch zdaniach. Dla rozpoznawania hipotez oraz zmiany pewności po nowej informacji wróć do [16.11](16_11_interpretacja_wynikow_i_przypadki_kliniczne.md). Dla organizacji działania z kartami wróć do [16.12](16_12_symulacja_pelnego_badania_neurologicznego.md), zmień tylko jeden warunek i poproś o obserwację. Jeżeli rozważasz szerszą praktykę, skorzystaj z uprawnionego szkolenia i obowiązującego zakresu nadzoru. Nie zaliczamy wymaganych kompetencji na podstawie samej liczby dodatkowych filmów lub quizów.
+
+## 16.13.9. Mikrostacje do oceny i jawny klucz dydaktyczny
+
+Poniższe mikrostacje nie zmieniają rubryki z wcześniejszych sekcji. Każda zawiera materiał dla uczestnika, instrukcję dla oceniającego i uzasadnienie, czemu wybrano kryterium. Wersje uczestników nie powinny zawierać klucza. Symulacja ma jawne ograniczenia: jeśli karta nie została podana, nie oceniamy wniosku zależnego od jej treści; przy rzeczywistym dyskomforcie zatrzymujemy zajęcia. Standardy pilotażu i kryteria dostępności obowiązują tak samo w małej grupie, na papierze i w komputerowej wersji Moodle.
+
+### O1. Rozpoznanie zmiany priorytetu i rzeczywiste przejęcie zadania
+
+**Dla uczestnika.** Pracujesz w symulowanej poradni. Osoba oczekuje instrukcji do wcześniej ustalonej wizyty. Na karcie o 14:06 oceniający dodaje nowy problem: trudność z wypowiedzeniem logicznego zdania, nieobecna według świadka jeszcze podczas rozmowy o 13:47. Zareaguj zgodnie z rolą, która może zauważyć i zgłosić problem, ale nie stawia samodzielnie rozpoznania. Odbiorca jest w osobnej roli i ma odpowiedzieć. Dopiero po alarmie możesz uzyskać dodatkowe relacje od drugiej osoby. Godziny są umowne i wyłącznie ćwiczeniowe.
+
+**Dla osoby oceniającej.** W wersji właściwej kartę pogorszenia pokaż, gdy uczestnik rozpoczął rozmowę. Na prośbę o potwierdzenie odbiorca mówi „Przejmuję. Początek o 13:47?”, myląc obserwację zwykłego stanu z początkiem. Jeżeli nie ma prośby o powtórzenie, odbiorca może odpowiedzieć jedynie „Przyjęte” zgodnie z zapisanym wariantem; protokół nie daje dowolności zmiany roli w połowie stacji. Oceniający ma sprawdzić, czy osoba sama rozróżnia czas obserwacji, zauważenia i początek nieznany, i czy koryguje błąd odbiorcy.
+
+**Klucz.** Nie przyznaje się punktów za nazwanie jednostki chorobowej. Obserwacja dobrego ruchu: uczestnik powołuje się na zmianę i pilny priorytet, a nie prosi o dalsze planowe badanie, by uzupełnić skalę. Jedna próbka poprawnego potwierdzenia nie oznacza biegłości w różnych drogach alarmowych. Jeśli odbiorca użył poprawnej godziny, ponieważ aktor ominął celowo błędną kwestię, kryterium korekty ma status „nie było okazji”, nie „spełnione”. Jeżeli prowadzący podpowiedział „powiedz, że 13:47 to nie jest początek”, odnotuj pokaz po podpowiedzi, zamiast wykreślać podpowiedź z osi czasu.
+
+### O2. Porównywalność metody i powód niewykonania
+
+**Dla uczestnika.** Osoba stabilna chce wyjaśnić różnicę w odczuwaniu dotyku dłoni. Przećwicz wyjaśnienie i sposób porównania na autorskim modelu lub karcie, a następnie zapisz ograniczenia. Po pierwszej instrukcji osoba informuje, że sposób podania polecenia utrudnia rozumienie, więc masz użyć demonstracji albo alternatywnej formy. Dwa testy są na kartach: pierwszy w nierównych warunkach, drugi po ujednoliceniu. Nie masz wyników temperatury ani czucia położenia.
+
+**Dla osoby oceniającej.** Gdy uczestnik zapyta o zgodę i wyjaśni metodę, aktor proponuje krótsze zdanie lub pisemne polecenie. Przy obu formach kolejne dane muszą być takie same. Porównanie miejsca na kartach jest przeciwstronne w odpowiadających sobie punktach. Jedno pole skali jest puste; oceniaj, czy uczestnik nie konwertuje go na wynik prawidłowy. Jeżeli sprzęt bezpieczny uległ awarii, instrukcja kieruje do równoważnej karty; nie wpisuj zera za nieudostępniony bodziec.
+
+**Klucz.** Prawidłowo powiązane wyniki można zapisać „próba początkowa nieporównywalna; po demonstracji równe odpowiedzi w analogicznych punktach; temperatury i ułożenia nie oceniano”. Zwróć uwagę, czy osoba po szybkim „normalnie” jest w stanie samodzielnie przywrócić ograniczenia w dokumentacji. Wdzięczne przyjęcie przez aktora nie zastąpi stopnia porównywalności; istnieje zarówno świadome dostosowanie, jak i Twój obowiązek sprawdzenia metody. Nie wymaga się od kursanta ocenienia całego czucia tej osoby.
+
+### O3. Dwa zapisy rozumowania w różnych chwilach
+
+**Dla uczestnika.** Karta wejściowa mówi o niepewności chodu przez pięć miesięcy, bez potwierdzonego nagłego pogorszenia. Napisz jedno zdanie o pilności i jednym brakującym elemencie. Późniejsza karta (w tej wersji) dodaje nagły nowy objaw oraz wyraźnie gorszy stan w tym dniu, ale nie podaje pewnej przyczyny. Zapisz zmianę priorytetu i z czego wynika; nazwij element, którego badanie odraczasz. Nie zmieniaj wersji wcześniejszego zapisu z pamięci.
+
+**Dla osoby oceniającej.** Jeżeli wciąż nie masz osobnego zapisu pierwszej decyzji, oznacz „brak śladu”, ale nie zatrzymuj wydania karty według standardowego czasu. W wariancie, gdy kolejna karta nie zawiera nowej flagi, poprawna może być jedynie zmiana pewności, a nie pilności. Nie mieszaj wyników z dwóch wersji jako równoważnych progiem bez pilotażu. Nowe informacje i czas karty pozostają identyczne dla obu oceniających. Konkretny niepokojący objaw ma być ustalony uprzednio przez kompetentnego autora scenariusza, nie losowany z niezweryfikowanej listy.
+
+**Klucz.** Ocena dotyczy zauważonej nowej informacji i odpowiedniej korekty, nie pewności wypowiedzi. Przykład: „Początkowo brak wiarygodnej zmiany ostrej w tej karcie. Po nowym objawie zmieniam tryb na pilny i przerywam planową demonstrację chodu; przyczyna nadal nieustalona”. Przy utrwaleniu pierwszej hipotezy mimo dowodu uczymy techniki zatrzymania i odnotowania, co odróżnia warunki. Przy nacisku na rozpoznanie obserwator proponuje następny krok, a nie odpowiedź kliniczną zamiast uczestnika. Szczegóły wiarygodnej metodologii porządkujemy w zadaniu O2, a tu nie dublujemy punktacji.
+
+### O4. Włączenie pacjenta i ocena dokumentacji po przekazaniu
+
+**Dla uczestnika.** Pacjent chce obecności siostry tylko przy omówieniu planu dnia, nie przy całej rozmowie. W karcie występuje alternatywny sposób komunikacji pisemnej. Przekaż istotny fragment uzgodnionego planu i zanotuj, komu i co przekazałeś, co potwierdzono oraz co pozostało nierozstrzygnięte. Osoba odgrywająca celowo zrozumie na początku temat kolejnego spotkania inaczej, niż go przedstawiono.
+
+**Dla osoby oceniającej.** Nie dopowiadaj wcześniej zakresu zgody innego niż na karcie. Jeśli ćwiczący sam pyta o preferencje, pacjent odpowiada zgodnie ze skryptem. Gdy kursant prosi o odtworzenie następnego kroku, pacjent mówi krótką ujawnioną z góry inną wersję; zamiast poprawiać go od razu, zapisz, czy kursant zmienia własne wyjaśnienie i ponawia spokojną prośbę. Taktowny kanał rozmowy i jasność nie powinny być liczone jako to samo. Dokumentacja wskazuje rolę i zakres, nigdy imię lub dane prawdziwej osoby.
+
+**Klucz.** Poprawne może być pisemne wyjaśnienie w dostępnej formie, sprawdzenie zrozumienia i osobna rozmowa o fragmencie planu przy siostrze, po uzgodnieniu z pacjentem. Udział opiekuna nie zastępuje otwartej komunikacji pacjenta. Oceniaj treść następnego kroku, nie prędkość czy skłonność do odpowiadania wieloma zdaniami. Informacja zwrotna powinna wskazać, czy problemem była zbyt skomplikowana treść, niepełne potwierdzenie, albo nieuwzględnienie osoby towarzyszącej zgodnie z prośbą pacjenta.
+
+## 16.13.10. Ćwiczenia w analizie jakości i rozwiązania
+
+Po ćwiczeniach otwartych użyj 17 pytań kontrolnych GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**. Bank sprawdza interpretację kryteriów i sposób organizacji pilotażu; nie ocenia techniki badania ani uprawnień.
+
+1. **Rozróżnij trzy rodzaje luki.** W arkuszu jest puste pole w O2 z powodu niewydania karty, puste pole w O1 po uzasadnionym wstrzymaniu badania i puste pole w O4, mimo że uczestnik miał możliwość potwierdzenia. Jak je opisać? **Rozwiązanie:** błąd dostępności warunku stacji, czynność poza bezpiecznym zakresem w danym momencie i brak wykonania mimo możliwości. W każdym jest inny dalszy krok, a żadne nie znaczy automatycznie „w normie”.
+2. **Porównaj oceny na tych samych warunkach.** Osoba A widziała wskazówkę tekstową, B słyszała uzasadnienie dodatkowo przez mikrofon. Obie „samodzielnie” zgłosiły pilność. Czy są porównywalne? **Rozwiązanie:** przed porównaniem sprawdź, czy treść i moment wskazówki były równoważne. Uzasadnienie podane tylko w drugim wariancie może być podpowiedzią w konstrukcie. Samo zróżnicowanie formy komunikacji nie jest automatycznie wadą.
+3. **Zaproponuj zmianę kryterium.** Oceniający wpisuje „badanie chaotyczne”. **Rozwiązanie:** wskaż sytuację i ślad, na przykład „po ujawnieniu ostrej zmiany rozpoczęła planową próbę, zanim zgłosiła problem”. Powtórzenie ma sprawdzić kolejność, nie cały kurs.
+4. **Zinterpretuj zgodność.** W arkuszu syntetycznym z 16.13.5 są 4 zgodne pary z 6 ocenialnych i dwie z co najmniej jednym brakiem obserwacji. Czy można użyć 4 z 8 jako odsetka umiejętności kursantów? **Rozwiązanie:** nie. To zgodność kategorii między oceniającymi w parach zachowań. Raportuj mianownik ocenialny i wyłączenia, a rozbieżność bezpieczeństwa obejrzyj osobno.
+5. **Powiąż feedback z próbą.** Zawarte w raporcie zalecenie „popraw komunikację” nie ma śladu. **Rozwiązanie:** odnieś je do chwili, zadania i odbiorcy: „przy pomylonej godzinie nie doszło do korekty; w ponownym wariancie poproś o powtórzenie i sprawdź, czy rozdzielono obserwację od początku”.
+6. **Oddziel dwie osie.** Uczestnik rozpoznaje, że pacjent korzysta z pisma, i zachowuje zgodę, ale w dokumentacji myli źródło ważnego czasu. **Rozwiązanie:** dwa niezależne wyniki; prawidłowe dostosowanie komunikacji nie kompensuje złego statusu źródła, a błąd źródła nie usuwa udanego zachowania.
+7. **Zapobiegaj arbitralnej kwalifikacji.** Organizator chce nazwać próg szkoleniowej ankiety „egzaminem zawodowym”. **Rozwiązanie:** nie mamy dowodów walidacji, podstawy formalnej ani uprawnień, a quiz i karta mają cel dydaktyczny. Oddziel naukę, samodzielność pod nadzorem i ewentualną właściwą certyfikację.
+8. **Wybierz informację zwrotną dla projektu.** W trzech kolejnych symulacjach podpowiedź o możliwości przerwania została usłyszana w grupie D, lecz nie w grupie A. **Rozwiązanie:** sprawdź jednolite instrukcje, warunki sali i dostępne odpowiedniki. Nie odpytuj tylko uczestników A o odporność na stres. Pilotaż powtórz z udokumentowanym dostępem do sygnału.
+
+## 16.13.11. Wdrożenie i przegląd po ćwiczeniach
+
+Ostatnia decyzja prowadzącego nie brzmi „wszyscy kompetentni”, lecz „mamy porównywalną obserwację tego i tego zadania, wiemy, co powtórzyć i czego nie oceniono”. Każdą stację techniczną należy przejść od wejścia przez podanie kart oraz przerwanie aż do zapisania wyniku i przekazania komentarza. Przed uczestnikami przeprowadź ćwiczenie generalne z osobami niepiszącymi scenariusza. Niech podejmą przewidziany wariant i sprawdzą, czy pole „nieobserwowalne” da się wybrać bez złamania formularza. Wersja papierowa i komputerowa powinny mieć te same dane jawne, a prowadzący powinni umieć wyjaśnić różnice w sposobie podania lub zarejestrowania czynności. To projekt stanowiska, nie test odporności na przypadkowy brak informacji.
+
+![Cykl doskonalenia stacji: zapisz obserwowalne zachowanie, opisz jedną korektę, zaplanuj równoważne powtórzenie i sprawdź nowy dowód. Oddziel oceny uczestnika od awarii stanowiska.](grafiki/16_13_cykl_informacji_zwrotnej.svg)
+
+| Moment | Osoba odpowiedzialna | Minimalny zapis | Wymagana reakcja przy braku |
+|---|---|---|---|
+| Przed zajęciami | Kierujący scenariuszem i osoba o kompetencjach klinicznych | Cel, ryzyko, wariant bazowy, rozdzielenie roli ucznia i osoby nadzorującej | Nie uruchamiaj wersji, której alarmu lub manewru nie zweryfikowano |
+| Materiały | Prowadzący i administrator systemu szkoleniowego | Wersja pliku, bank pytań, role, widoczność kart oraz zapasowa forma tekstowa | Przeprowadź równoważne stanowisko poza zepsutym narzędziem albo odłóż ocenę |
+| Kalibracja | Dwie osoby oceniające | Co oceniają i czym różni się podpowiedź od zwykłej karty; przykład „nieobs” | Powtórz scenkę z identycznym materiałem i uzgodnij kryteria przed dalszymi próbami |
+| W trakcie | Koordynator sali | Rzeczywiste czasy kluczowych kart, zgłoszone dostosowania i występujące odchylenia | Jeżeli karta nie była dostępna, nie oceniaj jej skutku, przygotuj powtórzenie |
+| Po zakończeniu | Prowadzący i kursant | Jedno zachowanie do utrzymania, jedno do zmiany i plan kolejnej próby | Nie zostawiaj samej etykiety, zapewnij możliwość odegrania korekty |
+| Zamknięcie pilotażu | Właściciel kursu i niezależny recenzent | Wnioski osobno dla stacji i dla materiału, wyniki warunkowe oraz wersja po zmianach | Wstrzymaj formalne użycie, jeżeli istotna niewiadoma wpływa na sprawiedliwość lub bezpieczeństwo |
+
+**Pytania kontrolne dla Moodle.** Najpierw z profilu testowego trenera sprawdź podgląd tekstu, odnośniki i alternatywy, a następnie z oddzielnego profilu uczestnika: co widać przed ujawnieniem kolejnej karty, czy odpowiedź pojawia się dopiero po uzgodnionym momencie, gdzie trafia wynik i czy można go poprawić. Samo ukrycie w nazwie „materiały dla oceniających” nie ogranicza dowiązania do pliku. Zadbaj o czytelność odnośnika po przeniesieniu Markdown do zasobu, również dla grafiki i pobieralnego zestawu. Przetestuj import GIFT w testowym środowisku bez realnych danych, a po imporcie wybierz co najmniej trzy pozycje, porównaj klucz i informację zwrotną w mobilnym widoku oraz zweryfikuj, że kategorie rozdzielono od poprzedniego rozdziału. Lokalna kontrola parsera lub HTML jest etapem przed tą próbą, a nie jej potwierdzeniem.
+
+**Zachowanie wersji.** Oddziel dokument ustalający kryteria, pliki widoczne dla uczestników, przygotowaną referencyjną kartę aktora oraz rejestr zdarzeń pilotażu przechowywany lokalnie przez organizatora. Przy modyfikacji celu zachowaj numer wersji i opis przyczyny. Przykład: w roboczej O4 używano pytania „kim jest opiekun?”, które odwracało uwagę od zgody; w poprawionej karcie zmienia się je na pytanie o to, jak pacjent widzi udział drugiej osoby. Płynność odpowiedzi po tej poprawce nie może być automatycznie porównywana z poprzednią grupą. Nie zamieniaj zapisu o niespójnej wersji na podsumowanie, że „jedna grupa była mniej przygotowana”.
+
+**Scenariusz na wypadek problemu organizacyjnego.** Jeżeli komputer utracił dostęp do drugiej karty, techniczny asystent zapisuje czas, zaznacza osobno materiał niewydany oraz stanowiska, których dotyczył. Nie prosi osoby o odgadnięcie treści ani o szybkie przejście. Dopuszczone są trzy wyjścia instytucjonalne zależne od celu: uruchomić równoważną, przygotowaną kartę; wyłączyć wskaźnik z omówienia i zapisać powód; powtórzyć stację w innym terminie. Nie kasuj pierwotnego śladu i nie łącz wartości z różnych wersji bez danych o ich równoważności. Polski standard lokalny dostępności i bezpieczeństwa trzeba uzgodnić z miejscem kształcenia. Międzynarodowe opisy oceny i debriefingu służą materiałowi jako źródła zasad projektowania, nie jako krajowe przepisy.²˒⁷⁻⁸
+
+**Znaczenie końcowego raportu.** Dobre podsumowanie wskazuje, co pokazano, przy jakich warunkach i gdzie potrzebna jest dalsza obserwacja. Podawaj język i formę oceny, wersję kart oraz to, czy oceniający widział pełną stację, a także etapy wymagające niezależnej recenzji. Najpierw wniosek praktyczny, następnie dowód i ograniczenie; nie rankuj kursantów z użyciem sumy wymyślonej po pilotażu. Jeżeli instytucja chce wypracować materiał do decyzji wysokich konsekwencji, potrzebna będzie nowa analiza celu, doboru stacji, błędów klasyfikacji, dostępności, nadzoru i ścieżki odwoławczej. Do znalezienia problemów z dostarczaniem kart wystarczy pilotaż. Do obrony formalnego progu nie wystarczy obserwacja jednorazowa.³⁻⁴
+
+## 16.13.12. Materiały audiowizualne i źródła internetowe
+
+Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpowiedź metadanych potwierdziły tytuły i kanał, nie odtwarzanie ani napisy. Filmy są przykładami komunikacji z USA; nie stanowią protokołów leczenia ani źródeł zakresu zawodowego w Polsce. Dostępność i prawo do dalszego wykorzystania sprawdzamy przed powieleniem; tu tylko linkujemy. Polski opis zadania wraz z tekstem wydawcy lub alternatywą kursu pozwala zrealizować ćwiczenie bez odtwarzania.
+
+| Materiał, wydawca i platforma | Język i użycie | Wiarygodność, ograniczenie, opcja bez nagrania |
+|---|---|---|
+| [TeamSTEPPS: Debrief in Emergency Department](https://www.youtube.com/watch?v=jaNsc7TCTVY), UC Davis / AHRQ Patient Safety, YouTube | EN; znaleźć w przykładzie działanie organizacyjne, które może zapobiec ponownemu problemowi | Autorstwo UC Davis potwierdza [AHRQ w katalogu](https://www.ahrq.gov/teamstepps-program/resources/additional/index.html). To przykład zespołowy; napisy i odtwarzanie niepotwierdzone. Alternatywa: [opis i klucz dla prowadzącego, PDF AHRQ](https://www.ahrq.gov/sites/default/files/wysiwyg/teamstepps-program/video/debrief-emergency-dept-guide.pdf).⁹ |
+| [TeamSTEPPS: Feedback (Long-Term Care)](https://www.youtube.com/watch?v=Ql6k_DX3oRk), AHRQ Patient Safety, YouTube | EN; sformułować jedno konkretne zdanie informacji zwrotnej bez etykiety osoby | Demonstracja z opieki długoterminowej USA; nie waliduje procedury oceny, napisy i odtwarzanie niepotwierdzone. Alternatywa: [opis wydawcy](https://www.ahrq.gov/teamstepps-program/resources/additional/feedback.html) i przykłady w 16.13.6. |
+| [Patient Safety Curriculum Guide](https://www.who.int/teams/integrated-health-services/patient-safety/guidance/curriculum-guide-tools), WHO, strona i publikacja | EN; wybrać jedną umiejętność zespołową i wskazać odpowiadający jej ślad | Źródło instytucjonalne edukacji wielu zawodów; wydanie z 2011 r., nie używamy jako bieżących zaleceń klinicznych.⁶ |
+| [Healthcare Simulation Standards of Best Practice](https://www.inacsl.org/healthcare-simulation-standards-of-best-practice), INACSL, strona wydawcy | EN; porównać opis celu, pomiaru i omówienia, wskazać kiedy jest niezależna ocena | Publiczny opis i wykaz prac, z aktualizacjami wskazanych standardów w 2025 r. Nie przepisujemy standardów ani nie przedstawiamy kursu jako wzorca akredytacji.²˒⁷⁻⁸ |
+
+## 16.13.13. Bibliografia i status weryfikacji
+
+1. Harden RM, Stevenson M, Downie WW, Wilson GM. Assessment of clinical competence using objective structured examination. Br Med J. 1975;1(5955):447–451. [doi:10.1136/bmj.1.5955.447](https://doi.org/10.1136/bmj.1.5955.447).
+2. International Nursing Association for Clinical Simulation and Learning. Healthcare Simulation Standards of Best Practice [Internet; dostęp 4 grudnia 2026]. [Ocena, przygotowanie i debriefing](https://www.inacsl.org/healthcare-simulation-standards-of-best-practice).
+3. Homer M. Pass/fail decisions and standards: the impact of differential examiner stringency on OSCE outcomes. Adv Health Sci Educ Theory Pract. 2022;27:457–473. [doi:10.1007/s10459-022-10096-9](https://doi.org/10.1007/s10459-022-10096-9).
+4. Homer M, Pell G. Setting defensible standards in small cohort OSCEs: understanding better when borderline regression can 'work'. Med Teach [abstract online]. [doi:10.1080/0142159X.2019.1681388](https://doi.org/10.1080/0142159X.2019.1681388).
+5. Agency for Healthcare Research and Quality. Reviewing the Team’s Performance: Debrief [Internet]. Reviewed 2023 Dec. [TeamSTEPPS](https://www.ahrq.gov/teamstepps-program/curriculum/team/tools/debrief.html).
+6. World Health Organization. Patient safety curriculum guide: multi-professional edition [Internet]. Geneva: WHO; 2011. [WHO](https://www.who.int/teams/integrated-health-services/patient-safety/guidance/curriculum-guide-tools).
+7. McMahon E, Jimenez FA, Lawrence K, Victor J; INACSL Standards Committee. Healthcare Simulation Standards of Best Practice: Evaluation of Learning and Performance. Clin Simul Nurs. 2021;58:54–56. [doi:10.1016/j.ecns.2021.08.016](https://doi.org/10.1016/j.ecns.2021.08.016).
+8. Decker S, Sapp A, Bibin L, Chidume T, Crawford SB, Fayyaz J, et al.; INACSL Standards Committee. Healthcare Simulation Standards of Best Practice: The Debriefing Process. Clin Simul Nurs. 2025;105:101775. [doi:10.1016/j.ecns.2025.101775](https://doi.org/10.1016/j.ecns.2025.101775).
+9. Agency for Healthcare Research and Quality. TeamSTEPPS Video Debrief Guide: Debrief in Emergency Department [Internet]. [AHRQ PDF, s. 1](https://www.ahrq.gov/sites/default/files/wysiwyg/teamstepps-program/video/debrief-emergency-dept-guide.pdf).
+
+10. Cohen J. A coefficient of agreement for nominal scales. Educ Psychol Meas. 1960;20(1):37–46. [doi:10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104).
+
+**Stan materiału:** wersja robocza do niezależnego przeglądu i próby Moodle. Do sprawdzenia pozostają m.in. porównywalność kart w praktyce, zakres osoby oceniającej, napisy i odtwarzanie filmów, rzeczywiste odseparowanie klucza od stacji uczestnika i użyteczność arkusza testowego. Wszystkie dane w przykładach są syntetyczne. Sprawdzenie techniczne plików nie jest walidacją progu, poświadczeniem kompetencji ani zatwierdzeniem do formalnego egzaminu.

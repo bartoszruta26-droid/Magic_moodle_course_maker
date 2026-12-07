@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "course": "kurs-katechetyczny",
+  "lastUpdatedUtc": "2026-12-03T23:30Z",
+  "branch": "katecheza-0111-0201-20261201",
+  "pr": 122,
+  "verifiedContentHead": "3d7517f2ee0f731bfde91a60fed425ffeb46e9e6",
+  "run": {
+    "mode": "NATIVE",
+    "autopilotVersion": "0.39.5-6",
+    "budgetMinutes": 30,
+    "giftValidated": 56,
+    "mediaMetadataVerified": 4,
+    "moodleImport": "not run"
+  },
+  "next": [
+    {
+      "id": "KAT-02-02-MEDIA",
+      "state": "READY",
+      "work": "Sprawdzić odtwarzanie i napisy, dalej dobrać nowe źródła i co najmniej dwie autorskie grafiki bez dublowania materiałów."
+    },
+    {
+      "id": "KAT-122-MOODLE",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "work": "Import 56 pytań, podgląd Mermaid i pełna niezależna recenzja."
+    },
+    {
+      "id": "KAT-01-08-10-MEDIA",
+      "state": "READY",
+      "work": "Przejrzeć odziedziczone filmy, a gdzie trzeba użyć dostępnych odpowiedników. Wcześniejsze cztery paczki mają weryfikację źródeł i wstępną konwersję HTML."
+    }
+  ],
+  "commits": [
+    "f67d395bc11163d934c17ee49a9fd2e7754b5fcc",
+    "c8f6b8bd7043becc252707322a97af2875c47ba8",
+    "383ad8f5365331b8ac3da3e937c4ae6d4d273587",
+    "79df204250ed5f76c8d583e36269d4a4f30fed1d",
+    "f5838861425ec61466b68cbd8508857394d6ced7",
+    "15a90405bf467af5abac794f911b594c79b64521",
+    "3d7517f2ee0f731bfde91a60fed425ffeb46e9e6"
+  ],
+  "references": [
+    "course.md",
+    "audit/rejestr_multimediow.md",
+    "audit/01_08_01_10_audyt.md"
+  ],
+  "blobs": {
+    "courses/kurs-katechetyczny/02_02_tradycja_apostolska_i_historia_jej_przekazywania.md": "a86eea48a3a99d690fd8130a2bd41f48f190f72f",
+    "courses/kurs-katechetyczny/01_08_znaczenie_rozumu_sumienia_doswiadczenia_zyciowego_i_wolnosci_religijnej.md": "af09fd3bd430f3c5006f848b8f6d18c35fd4c452",
+    "courses/kurs-katechetyczny/01_09_katecheza_jako_proces_a_nie_jednorazowe_zaliczenie_wiadomosci.md": "fb93283cbd353dcd5110677b886b1c95888cced8",
+    "courses/kurs-katechetyczny/01_10_kompetencje_katechety_wiedza_odpowiedzialnosc_wiarygodnosc_i_swiadectwo_zycia.md": "c4e4bc7d7a3413e11c45d21b1a8a9a7e19696c67",
+    "courses/kurs-katechetyczny/assets/02_02_trzy_daty_nicei.svg": "20a10082e9d2775a18e7189fe187e58b5089ca50",
+    "courses/kurs-katechetyczny/question-bank/02_02.gift": "87dd48a422a410c494a5e61ecf92e3ec570745af"
+  }
+}

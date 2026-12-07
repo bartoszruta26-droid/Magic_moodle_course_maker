@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title description">
+  <title id="title">Warunki dobrowolnego powrotu</title>
+  <desc id="description">Ustal harmonogram, granice kontaktu, cel edukacyjny i potrzebne wsparcie. Każda kwestia wymaga uzgodnienia z zainteresowaną osobą.</desc>
+  <g font-family="system-ui, DejaVu Sans, sans-serif">
+    <rect x="1" y="1" width="718" height="298" rx="21" fill="#FCFAF5" stroke="#BCCDCD"/>
+    <rect x="27" y="30" width="6" height="29" rx="3" fill="#8B481E" stroke="none"/>
+    <text x="45" y="53" text-anchor="start" font-size="26" font-weight="700" fill="#172A38">Warunki dobrowolnego powrotu</text>
+        <rect x="27" y="77" width="327" height="91" rx="15" fill="#E9F0FA" stroke="none"/>
+    <circle cx="51" cy="103" r="12" fill="#315F9B"/>
+    <text x="51" y="108" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="73" y="108" text-anchor="start" font-size="17" font-weight="700" fill="#315F9B">Harmonogram</text>
+    <text x="42" y="141" text-anchor="start" font-size="15" font-weight="400" fill="#172A38">Uzgodnij czas i miejsce.</text>
+    <rect x="366" y="77" width="327" height="91" rx="15" fill="#F1E9F5" stroke="none"/>
+    <circle cx="390" cy="103" r="12" fill="#70487D"/>
+    <text x="390" y="108" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="412" y="108" text-anchor="start" font-size="17" font-weight="700" fill="#70487D">Dobrowolność</text>
+    <text x="381" y="141" text-anchor="start" font-size="15" font-weight="400" fill="#172A38">Sprawdź wybór i granicę kontaktu.</text>
+    <rect x="27" y="181" width="327" height="91" rx="15" fill="#E7F3ED" stroke="none"/>
+    <circle cx="51" cy="207" r="12" fill="#176653"/>
+    <text x="51" y="212" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="73" y="212" text-anchor="start" font-size="17" font-weight="700" fill="#176653">Cel edukacyjny</text>
+    <text x="42" y="245" text-anchor="start" font-size="15" font-weight="400" fill="#172A38">Wybierz źródło pasujące do pytania.</text>
+    <rect x="366" y="181" width="327" height="91" rx="15" fill="#FAEEE4" stroke="none"/>
+    <circle cx="390" cy="207" r="12" fill="#8B481E"/>
+    <text x="390" y="212" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="412" y="212" text-anchor="start" font-size="17" font-weight="700" fill="#8B481E">Wsparcie</text>
+    <text x="381" y="245" text-anchor="start" font-size="15" font-weight="400" fill="#172A38">Wskaż właściwą osobę lub procedurę.</text>
+  </g>
+</svg>

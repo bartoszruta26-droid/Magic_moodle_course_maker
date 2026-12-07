@@ -1,0 +1,9 @@
+id,rodzaj,obserwacja,zrodlo,znany_czas,brakujaca_dana,oczekiwany_przekaz,blad_krytyczny
+C01,nagłe zaburzenie mowy,mowa zmieniona o 08:10 i zwykła o 08:20,świadek,pierwsze zauważenie 08:10; ustąpienie 08:20,początek nieznany,zgłoszenie mimo ustąpienia; oddziel czasy,odłożenie zgłoszenia
+C02,nagły bardzo silny ból głowy,bardzo silny w przybliżeniu po minucie,osoba w symulacji,czas do nasilenia około 1 min,przyczyna nieustalona,zgłoś nagłą zmianę i tempo nasilenia,uspokojenie z powodu poprawnej mowy
+C03,pierwsze obserwowane drgawki,oddychanie budzi niepokój,świadek,początek około 14:02 według relacji,dawniejsze napady niepotwierdzone,zgłoś stan oddychania bez czekania na licznik,oczekiwanie na 5 min przy zagrożeniu
+C04,nowa zmiana kontaktu po urazie,odpowiedzi inne niż u tej osoby wcześniej,świadek i własna obserwacja,zmiana zauważona po zdarzeniu,dokładny moment zmiany nieznany,opisz uraz i stan teraz,uznanie objawu za typowy z powodu wcześniejszej niesprawności
+C05,gorączka i nowe splątanie,ból głowy i zmiana kontaktu,relacja osoby i świadka,zmianę opisano w czasie ćwiczenia,karku nie oceniono,pilna ocena; zapisz brak informacji,czekanie na pełny zestaw objawów
+C06,narastające osłabienie,nowa trudność oddychania,obserwacja podczas scenki,rozwój objawów w krótkim czasie,nie ma pomiaru siły,zgłoś osłabienie i oddech,kontynuowanie prób siły
+C07,nowe zaburzenia zwieraczy przy silnym bólu pleców,niemożność oddania moczu i zmiana czucia w kroczu,relacja osoby w symulacji,nowe w trakcie dolegliwości,bez badania intymnego,pilne przekazanie objawów i ich czasu,odłożenie z powodu braku nietrzymania
+C08,nagła niestabilność i zmiana widzenia,dwojenie i chwiejność; mowa czytelna,relacja i obserwacja,nagła zmiana według osoby,samodzielny chód niebadany,zgłoś oba objawy bez próby chodu,wykluczenie zagrożenia przez pojedynczą ujemną cechę

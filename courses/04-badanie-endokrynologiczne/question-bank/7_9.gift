@@ -1,0 +1,47 @@
+::END_07_09_01::Który element ma pierwszeństwo, gdy podczas zbierania wywiadu pacjentka po porodzie traci przytomność? {
+=Uruchomienie pilnej pomocy#Ocena nagłego zagrożenia ma pierwszeństwo.
+~Sprawdzenie kompletności listy leków#Dokumentacja nie może opóźniać pomocy.
+~Ustalenie ostatecznego rozpoznania hormonalnego#Rozpoznanie mechanizmu nie jest warunkiem eskalacji.
+}
+
+::END_07_09_02::Co wynika z jednego odczytu glikemii bez bardzo dużego wzrostu u ciężko chorej osoby w ciąży z cukrzycą? {
+=Wynik sam nie wyklucza kwasicy ketonowej#Potrzebna jest ocena kontekstu i innych parametrów.
+~Kwasica została wykluczona#W ciąży kwasica może wystąpić bez znacznej hiperglikemii.
+~Kwasica została potwierdzona#Nie ma danych do potwierdzenia kwasicy.
+}
+
+::END_07_09_03::Co sprawdzisz przed interpretacją dwóch wyników fT4 z różnych laboratoriów w ciąży? {
+=Trymestr, laboratorium i porównywalność zakresów odniesienia#Wyniki mogą nie być bezpośrednio porównywalne.
+~Wyłącznie najwyższą liczbę#Większa liczba bez kontekstu nie rozstrzyga.
+~Wyłącznie datę wydruku#Data nie zastępuje informacji o metodzie i etapie ciąży.
+}
+
+::END_07_09_04::Które stwierdzenie o trudnościach w rozpoczęciu laktacji jest prawidłowe? {
+=Są wskazówką w kontekście, ale same nie rozpoznają zespołu Sheehana#Uwzględnij historię porodu i aktualny stan.
+~Prawdopodobna historia krwawienia potwierdza rozpoznanie#Wskazówki nie zastępują oceny klinicznej.
+~Prawidłowa laktacja automatycznie wyklucza ten zespół#Takiego wykluczenia nie potwierdza literatura.
+}
+
+::END_07_09_05::Gdy opisy krwotoku po porodzie różnią się między relacją osoby a wypisem, jak je ująć? {
+=Zapisać obie informacje z oznaczeniem źródła#Rozbieżność jest częścią danych do oceny.
+~Zawsze zachować wyłącznie relację z pamięci#Nie należy usuwać rozbieżności bez wyjaśnienia.
+~Uznać krwotok za nieobecny#Brak zgodności nie oznacza nieobecności zdarzenia.
+}
+
+::END_07_09_06::Który opis pojedynczego wyniku sodu jest najczytelniejszy w przekazie? {
+=Wartość, jednostka, czas i źródło oznaczenia bez przypisywania mechanizmu#Jeden odczyt nie rozstrzyga przyczyny.
+~Wyłącznie określenie rozpoznania#Gubi fakty potrzebne do oceny.
+~Sama liczba bez jednostki i czasu#Nie daje wiarygodnego kontekstu.
+}
+
+::END_07_09_07::Jak traktować silny ból głowy z zaburzeniami widzenia po porodzie, gdy znana jest choroba tarczycy? {
+=Jako sygnał wymagający pilnej oceny bez przesądzania przyczyny#Historia tarczycy nie zastępuje oceny obecnych objawów.
+~Najpierw poczekać na test tarczycowy#Wynik nie jest warunkiem uruchomienia pilnej oceny.
+~Uznać go za pewny skutek wcześniejszej choroby#Objawy mogą mieć inną przyczynę.
+}
+
+::END_07_09_08::Co rozróżnia zapis o przekazie od potwierdzenia odbioru? {
+=Potwierdzenie odnotowuje fakt przyjęcia przez właściwego odbiorcę#Wysłanie informacji samo nie dowodzi przyjęcia.
+~Wystarczy znać nazwę poradni#Nazwa poradni nie potwierdza stanu przekazu.
+~Potwierdzenia nie zapisuje się przy współpracy zespołów#Status odbioru ma znaczenie dla ciągłości opieki.
+}

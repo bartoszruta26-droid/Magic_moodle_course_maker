@@ -1,0 +1,7 @@
+karta;odruch_lub_obszar;prawa;lewa;warunek_lub_nowa_informacja;klucz
+R1;kolanowy;obecny;obecny;obie strony w tej samej pozycji i bez wzmocnienia;porownaj_tylko_te_pare
+R2;skokowy;obecny bez wzmocnienia;obecny po wzmocnieniu;inne warunki;zapisz_obie_metody
+R3;podeszwowy;widoczna odpowiedz zgieciowa;ruch obronny;paluch lewy niewidoczny;lewa_ocena_niemiarodajna
+R4;skokowy;odpowiedz niewidoczna;odpowiedz niewidoczna;osoba starsza i niedawna zmiana w chodzie;nie_rozpoznawaj_z_jednego_znaku
+R5;seria odpowiedzi;rytmiczna seria;nie badano;osoba zglasza trudnosc w ubieraniu;rozdziel_funkcje_i_aktywnosc
+R6;nie_badano;nie badano;nie badano;nagle jednostronne oslabienie i zaburzenie mowy;przerwij_i_uruchom_pomoc

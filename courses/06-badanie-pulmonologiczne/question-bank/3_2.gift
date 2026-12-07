@@ -1,0 +1,29 @@
+::PUL_03_02_01::Czego nie dowodzi sam odczyt SpO₂? {
+=Prawidłowej wentylacji#SpO₂ nie jest pomiarem poziomu dwutlenku węgla.
+~Tego że wyświetlono jakąś wartość#Wartość można odczytać z wyświetlacza.
+~Tego że użyto urządzenia w scenariuszu#Fakt użycia może wynikać z opisu.
+}
+
+::PUL_03_02_02::Jak zapisać zmienny odczyt podczas ruchu? {
+=Odczyt niestabilny i odnotowano ruch#Zapis nazywa obserwowane ograniczenie.
+~Wybrać najwyższą liczbę jako pewną#Wybór skrajnej liczby nie usuwa ograniczenia.
+~Zapisać brak ruchu#To sprzeczne z obserwacją.
+}
+
+::PUL_03_02_03::Co potrzebne jest do porównania dwóch odczytów? {
+=Czas i warunki obu odczytów#Ułatwia to odróżnienie zmiany kontekstu od zmiany wyniku.
+~Tylko drugi odczyt#Bez pierwszego nie da się ocenić porównania.
+~Tylko urządzenie bez zapisu warunków#To nie wyjaśnia różnic między próbami.
+}
+
+::PUL_03_02_04::Jak odróżnić wartość z monitora od zliczania ręcznego? {
+=Zanotować źródło metody i jednostkę#Pochodzenie jest częścią wyniku.
+~Opisać każdą wartość jako ręczną#Traci się prawdziwe źródło pomiaru.
+~Wykreślić jednostkę#Jednostka jest niezbędna do odczytu zapisu.
+}
+
+::PUL_03_02_05::Kontakt się pogarsza mimo stabilnej liczby. Co jest właściwe w ćwiczeniu? {
+=Przekazać zmianę kontaktu i nie opierać się wyłącznie na liczbie#Odczyt nie zastępuje obserwacji osoby.
+~Zamknąć obserwację na podstawie liczby#Stabilny ekran nie wyklucza pogorszenia.
+~Zmienić samodzielnie wsparcie żeby sprawdzić wynik#To wykracza poza zakres ćwiczenia.
+}

@@ -1,0 +1,59 @@
+::NEURO_ANNEX_B_01::Czy ta sama suma GCS w dwóch ocenach dowodzi braku zmiany? {
+=Nie. Porównaj składowe, opis i warunki#Pojedyncza suma nie zachowuje wzorca odpowiedzi.
+~Tak, o ile obie sumy są liczbami całkowitymi#Pojedyncza suma nie zachowuje wzorca odpowiedzi.
+~Tak, nawet jeśli zmieniła się reakcja ruchowa#Pojedyncza suma nie zachowuje wzorca odpowiedzi.
+}
+
+::NEURO_ANNEX_B_02::Który zapis odpowiada oficjalnemu podejściu GCS, gdy składowa słowna jest nieocenialna? {
+~Zastąp brak jednym punktem i podaj sumę#NT nie jest wartością punktową.
+~Zastąp brak wynikiem z poprzedniego dnia#NT nie jest wartością punktową.
+=Podaj NT i jego przyczynę, pozostałe obserwacje opisz bez sumy#NT nie jest wartością punktową.
+}
+
+::NEURO_ANNEX_B_03::Jak przenieść regułę NT z GCS do NIHSS? {
+~Wszędzie zamień brak wyniku na zero#Narzędzia mają odmienne instrukcje i różne warunki uznania braku.
+=Nie przenoś automatycznie. Sprawdź instrukcję odpowiedniej pozycji NIHSS#Narzędzia mają odmienne instrukcje i różne warunki uznania braku.
+~Zawsze wpisuj NT dowolnej pozycji bez wyjaśnienia#Narzędzia mają odmienne instrukcje i różne warunki uznania braku.
+}
+
+::NEURO_ANNEX_B_04::W dokumentacji jest Barthel 17 i 75 bez metadanych. Jaki jest właściwy następny krok? {
+=Ustalić wariant, zakres i metodę obu zapisów#Dwie liczby mają sens w kontekście implementacji skali.
+~Zgłosić poprawę o 58 punktów bez dalszych danych#Dwie liczby mają sens w kontekście implementacji skali.
+~Uśrednić oba zapisy przed ustaleniem wersji#Dwie liczby mają sens w kontekście implementacji skali.
+}
+
+::NEURO_ANNEX_B_05::Który wniosek jest prawidłowy dla dwóch czasów TUG z inną pomocą i w innym otoczeniu? {
+~Zawsze uznaj krótszy czas za dowód skuteczniejszego leczenia#Różnica warunków ogranicza interpretację zmiany.
+~Przelicz krótszy czas na stopień w skali Berg#Różnica warunków ogranicza interpretację zmiany.
+=Raportuj oba czasy wraz z warunkami, bez prostego wniosku o zmianie#Różnica warunków ogranicza interpretację zmiany.
+}
+
+::NEURO_ANNEX_B_06::Czy można wyprowadzić mRS tylko z wyniku NIHSS? {
+~Tak, jeśli osoba zna wynik sprzed udaru#Nasilenie wybranych objawów i globalna niesprawność to inne informacje.
+=Nie. Każde narzędzie opisuje inny konstrukt#Nasilenie wybranych objawów i globalna niesprawność to inne informacje.
+~Tak, jeśli NIHSS jest liczbą nieujemną#Nasilenie wybranych objawów i globalna niesprawność to inne informacje.
+}
+
+::NEURO_ANNEX_B_07::W otwartym banku szkoleń ma się znaleźć pytanie o chroniony test. Co bez potwierdzonego prawa do reprodukcji? {
+=Zastosować własny scenariusz o dokumentowaniu i podać link do wydawcy#Dostęp do materiału nie jest zgodą na jego skopiowanie.
+~Wkleić test, ale usunąć nazwę wydawcy#Dostęp do materiału nie jest zgodą na jego skopiowanie.
+~Wkleić tabelę punktów, bo jest widoczna po kliknięciu#Dostęp do materiału nie jest zgodą na jego skopiowanie.
+}
+
+::NEURO_ANNEX_B_08::Co oznacza stopień 2 Lovetta w kursie? {
+~40 procent siły maksymalnej według wspólnego przelicznika#To opis wykonania ruchu w określonych warunkach, nie procent.
+~Brak skurczu bez względu na pozycję#To opis wykonania ruchu w określonych warunkach, nie procent.
+=Ruch w odciążeniu, z podaniem warunków próby#To opis wykonania ruchu w określonych warunkach, nie procent.
+}
+
+::NEURO_ANNEX_B_09::Który opis jest zgodny z użyciem testu poznawczego w ćwiczeniu? {
+~Przenieś wynik między MoCA i MMSE przez odjęcie stałej#Przesiew i rozpoznanie nie są tożsame, a wersje nie są zamienne.
+=Odnotuj użyty wariant i język, sprawdź wymogi wydawcy oraz ograniczenia#Przesiew i rozpoznanie nie są tożsame, a wersje nie są zamienne.
+~Wynik przesiewu traktuj jako gotowe rozpoznanie#Przesiew i rozpoznanie nie są tożsame, a wersje nie są zamienne.
+}
+
+::NEURO_ANNEX_B_10::Jak odróżnić rezultat Hoehn i Yahr od MDS-UPDRS? {
+=Zachować oryginalną nazwę i opis celu; nie zamieniać punktów ani stopni#Stopień i wieloczęściowa ocena nie są powtórzeniem tej samej skali.
+~Potraktować stopień Hoehn i Yahr jako sumę części MDS-UPDRS#Stopień i wieloczęściowa ocena nie są powtórzeniem tej samej skali.
+~Uzupełnić brakującą część MDS-UPDRS zerem na podstawie stopnia#Stopień i wieloczęściowa ocena nie są powtórzeniem tej samej skali.
+}

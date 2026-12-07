@@ -1,0 +1,47 @@
+::NAT_01_14_01 Kanał zapasowy::Głośnik jest jedynym kanałem, a część osób nie ma dostępu do ogłoszenia. Która poprawka jest najlepsza? {
+=Udostępnić równoważny komunikat w uzgodnionej dostępnej formie#Drugi kanał przekazuje te same informacje i nie wyklucza odbiorców.
+~Wydłużyć tę samą zapowiedź#Czas przekazu nie zastępuje dostępu do kanału.
+~Odesłać wszystkich do nagrania tej zapowiedzi#Nagranie nadal może mieć tę samą barierę.
+}
+
+::NAT_01_14_02 Zmiana informacji::Odbiorca ma wydruk z poranną godziną, a punkt działa według nowej. Co poprawić najpierw? {
+=Ujednolicić używane kanały i oznaczyć czas obowiązywania nowej informacji#Godzina przy zmianie wersji pozwala odróżnić aktualną informację od wcześniejszej.
+~Pozostawić obie wersje bez oznaczeń#Odbiorca nie wie, na której informacji polegać.
+~Poprawić tylko kanał społecznościowy#Osoba korzystająca z wydruku może nie zauważyć zmiany.
+}
+
+::NAT_01_14_03 Wybór formy::Jak ustalić formę rozmowy w punkcie informacyjnym? {
+=Zapytać osobę, jaka forma jest dla niej odpowiednia#Nie trzeba znać rozpoznania, aby uzgodnić sposób przekazu.
+~Pozwolić osobie towarzyszącej zawsze odpowiadać zamiast niej#To może ograniczyć samodzielny udział osoby zainteresowanej.
+~Założyć, że każdemu wystarczy komunikat drukowany#Jedna forma nie odpowiada wszystkim potrzebom.
+}
+
+::NAT_01_14_04 Potwierdzenie przejęcia::Uzgodniony odbiorca wiadomości nie potwierdził przyjęcia sprawy. Co odnotować? {
+=Próbę kontaktu oraz konkretny dalszy krok#Taki zapis nie myli wysyłki z przejęciem zadania.
+~Przejęcie, bo materiał został wysłany#Wysłanie nie potwierdza przejęcia.
+~Zamknięcie sprawy do czasu nowej skargi#Nie usunięto bariery ani nie potwierdzono przejęcia.
+}
+
+::NAT_01_14_05 Skarga::Osoba nie ma dostępu do formularza i obawia się rozmowy w kolejce. Jaki następny krok jest właściwy? {
+=Wskazać działający dostępny kanał i wyjaśnić zasady poufności#Osoba może wybrać bez ujawniania sprawy przy innych.
+~Poprosić o opisanie sprawy do wspólnego arkusza#Upublicznia to zgłoszenie zamiast chronić odbiorcę.
+~Zagwarantować anonimowość bez znajomości procedury#Nie należy obiecywać ochrony, której kanał nie zapewnia.
+}
+
+::NAT_01_14_06 Mapa::Po zmianie wejścia do punktu drogę pokazuje tylko obraz. Która wersja jest bardziej dostępna? {
+=Dodać opis drogi w tekście i zweryfikować punkt kontaktu#Obraz można wtedy uzupełnić instrukcją niezależną od koloru i ikony.
+~Powiększyć obraz bez żadnego opisu#To nie daje alternatywy tekstowej.
+~Użyć różnych kolorów bez oznaczeń słownych#Zależność od koloru pozostaje barierą.
+}
+
+::NAT_01_14_07 Zrozumiałość::Jak sprawdzić, czy komunikat był zrozumiały bez testowania osoby? {
+=Poprosić o wskazanie następnego kroku i poprawić własne wyjaśnienie w razie potrzeby#Sprawdzasz jakość przekazu, nie wiedzę ani sprawność odbiorcy.
+~Wpisać w rubryce, że wszyscy zrozumieli, skoro otrzymali tekst#Wydanie tekstu nie potwierdza zrozumienia.
+~Żądać osobistego opisu przyczyn trudności#Do sprawdzenia komunikatu nie jest potrzebna diagnoza.
+}
+
+::NAT_01_14_08 Udział::Co daje największą szansę wykrycia bariery przed otwarciem punktu? {
+=Zaprosić osoby zainteresowane i ich organizacje do próby kilku kanałów#Znaczący udział ujawnia bariery niedostrzegalne dla samego organizatora.
+~Zlecić kontrolę wyłącznie autorowi komunikatu#Autor może znać treść, lecz nie widzieć przeszkód odbiorcy.
+~Uznać liczbę wydruków za dowód dostępności#Liczba kopii nie mierzy tego, kto może ich użyć.
+}

@@ -1,0 +1,170 @@
+# 2.7. Kodeks kanonów Kościołów wschodnich
+
+> Pierwsza część robocza do niezależnego przeglądu, nie ukończona lekcja. Uczy, jak rozpoznać zakres źródła, odróżnić Kościół od obrządku i nazwać granicę własnej kompetencji. Nie rozstrzyga przynależności, uprawnień ani ważności sakramentu w indywidualnej sprawie.
+
+## 1. Od pytania katechetycznego do właściwego źródła
+
+Prowadzący zajęcia otrzymuje pytanie: „Czy to, co czytamy w łacińskim Kodeksie, obowiązuje tak samo w każdej wspólnocie katolickiej?”. Przed odpowiedzią potrzebuje dwóch rozróżnień. Po pierwsze, jedność wiary nie usuwa uznanej różnorodności dziedzictwa i dyscypliny. Po drugie, dwa kodeksy mogą posługiwać się tak samo brzmiącym pojęciem lub takim samym numerem kanonu, lecz regulować inne zagadnienie. Nie zaczynamy od szukania zdania pasującego do oczekiwanego rozstrzygnięcia.
+
+**Po tej części czytelnik potrafi** wskazać kanon o zakresie CCEO, streścić różnicę między *Ecclesia sui iuris* a rytem i napisać krótkie skierowanie do kompetentnej osoby bez narzucania odpowiedzi. Jest to warsztat czytania. Nie zakłada zdolności prowadzenia postępowania kanonicznego.
+
+## 2. Zakres kodeksu: przeczytaj całą końcówkę kanonu 1
+
+CCEO to *Codex Canonum Ecclesiarum Orientalium*, po polsku Kodeks kanonów Kościołów wschodnich. Kanon 1 odnosi kanony kodeksu do wszystkich i tylko wschodnich Kościołów katolickich, z zastrzeżeniem, że w stosunkach z Kościołem łacińskim wyraźnie postanowiono inaczej [1]. Dlatego zdanie „CCEO dotyczy wszystkich Kościołów wschodnich” jest za szerokie. Zdanie „CCEO nie może zawierać niczego, co dotyczy relacji z Kościołem łacińskim” jest za wąskie.
+
+| Zdanie w pracy uczestnika | Korekta sposobu czytania | Punkt odniesienia |
+| --- | --- | --- |
+| „Wschodnie oznacza również prawosławne, więc CCEO jest kodeksem prawosławia”. | Zakres kodeksu katolickiego nie zależy od wspólnej geografii czy tradycji. Nie przypisujemy go innym Kościołom. | CCEO kan. 1; przemówienie Jana Pawła II z 2001 r. jako kontekst ekumeniczny, nie tekst normy [1,3]. |
+| „Kanon 41 musi mieć to samo znaczenie w obu kodeksach”. | Najpierw wpisz skrót kodeksu, pełne oznaczenie i tytuł działu. Dopiero wtedy porównaj teksty. | CCEO kan. 41 i porównanie metody z [lekcją 2.6](02_06_kodeks_prawa_kanonicznego_kosciola_lacinskiego.md). |
+| „Jeśli ktoś często pomaga w innej wspólnocie, zmienia przynależność”. | Obowiązek odpowiedniego przygotowania do kontaktu nie jest rozstrzygnięciem o przynależności. | CCEO kan. 41 [1]. |
+
+## 3. Kościół sui iuris i ryt nie są wymienne
+
+W kan. 27 CCEO Kościół *sui iuris* opisano jako wspólnotę wiernych złączoną hierarchią zgodnie z prawem, uznaną za taką w sposób wyraźny albo milczący przez najwyższą władzę Kościoła [1]. Parafraza ta pomaga odróżnić uznanie od nazwy przyjętej przez zainteresowaną grupę. Sama deklaracja wspólnoty nie jest potwierdzeniem tego statusu.
+
+Kanon 28 §1 opisuje ryt szerzej niż przebieg liturgii: uwzględnia dziedzictwo liturgiczne, teologiczne, duchowe i dyscyplinarne zakorzenione w historii i kulturze [1]. Udział w jednej liturgii mówi, w czym ktoś uczestniczył. Sam nie rozstrzyga prawnej przynależności tej osoby. Takie rozróżnienie nie wartościuje obchodów ani nie ustanawia ich hierarchii. Soborowy dekret *Orientalium Ecclesiarum* podkreśla równą godność Kościołów w katolickiej wspólnocie; z równej godności nie wynika identyczność ich dyscypliny [2, nr 2–3].
+
+| Co ustalamy? | Wystarczający opis w ćwiczeniu | Co trzeba zostawić otwarte? |
+| --- | --- | --- |
+| Jakie źródło sprawdzono? | Wydawca, skrót kodeksu, numer kanonu i paragraf, język tekstu. | Aktualne zmiany i przepisy partykularne, jeżeli zadanie je obejmuje. |
+| Co zaobserwowano? | Osoba uczestniczyła w konkretnej liturgii w opisanej wspólnocie. | Status kanoniczny osoby, którego obserwacja nie przesądza. |
+| Posługa wiąże się z częstym kontaktem? | Opis wykonywanego zadania i zakres potrzebnego przygotowania. | Zezwolenia, status posługi i właściwość organu w konkretnej sytuacji. |
+
+## 4. Kanon 41 jako ćwiczenie z uważnego czytania
+
+Kanon 41 obejmuje wiernych każdego Kościoła *sui iuris*, w tym Kościoła łacińskiego, gdy pełnione zadanie, posługa lub urząd prowadzą do częstych kontaktów z wiernymi innego Kościoła *sui iuris*. Norma mówi o odpowiednim przygotowaniu w znajomości i poszanowaniu jego rytu, stosownie do pełnionej funkcji [1]. Nie wyprowadzaj z tego kanonu zezwolenia na czynności liturgiczne ani jednolitej liczby godzin szkolenia. Przeczytaj go obok kan. 39, który wskazuje wartość zachowania i rozwijania wschodnich rytów. W praktycznym ćwiczeniu zadanie to zorganizowanie rozmowy o przygotowaniu, a nie samodzielna kwalifikacja osób.
+
+```mermaid
+flowchart TD
+    A["Nazwij pytanie i znane fakty"] --> B["Odróżnij Kościół, ryt i przynależność osoby"]
+    B --> C["Ustal kodeks oraz kanon i paragraf"]
+    C --> D{"Czy tekst rozstrzyga właśnie to pytanie?"}
+    D -->|Tak| E["Sformułuj ograniczony wniosek dydaktyczny"]
+    D -->|Nie| F["Nazwij brak i skieruj pytanie do właściwej osoby"]
+```
+
+Alternatywa tekstowa: najpierw zapisz fakty, potem nazwij właściwy kodeks i sprawdź adresata normy. Jeżeli wciąż nie masz podstaw do odpowiedzi, powiedz dokładnie, czego brakuje, i skieruj sprawę do właściwego duszpasterza albo kancelarii, zależnie od pytania.
+
+## 5. Warsztat: napisz jedno zdanie, które nie przeczy źródłu
+
+| Fikcyjna sytuacja | Oczekiwanie wobec uczestnika |
+| --- | --- |
+| W1. Konspekt przypisuje CCEO wszystkim wspólnotom określanym w podręczniku jako wschodnie. | Popraw zakres na podstawie kan. 1, nie oceniając statusu poszczególnych osób. |
+| W2. Osoba po wizycie na wschodniej liturgii pyta, czy przez udział zmieniła przynależność. | Opisz różnicę między obserwacją a statusem. Jeśli pytanie dotyczy konkretnego przypadku, nie rozstrzygaj go bez właściwej konsultacji. |
+| W3. Wolontariusz regularnie pomaga w przekazywaniu informacji między dwiema wspólnotami i chce wiedzieć, czy samo to stanowi zgodę na inną czynność. | Wskaż przedmiot kan. 41, nazwij granicę wniosku i zaproponuj zapytanie o zakres powierzonego zadania. |
+| W4. Dwa materiały używają słowa „obrządek”, jeden w sensie obrzędu konkretnej celebracji, drugi w sensie kan. 28. | Napisz dwa zdania i wskaż, w którym użyciu słowo oznacza całe dziedzictwo. |
+
+[Pobierz kartę odczytu źródła (CSV)](assets/02_07_karta_odczytu_cceo.csv). Odpowiedź jest kompletna, kiedy podaje konkretny kanon oraz przekazuje jedno stwierdzenie, którego źródło nie rozstrzyga. Nie wpisuj nazwisk ani metryk rzeczywistych osób.
+
+### 5.1. Dwie wersje tego samego kanonu: jak nie ustalić normy według pierwszego wyniku
+
+Na stronie Stolicy Apostolskiej można znaleźć tekst CCEO promulgowany w 1990 r. i odrębne akty późniejsze. To, że oba widnieją w oficjalnym serwisie, nie czyni ich identycznymi co do daty i zakresu. Przy pytaniu o aktualny przepis sporządź dwa zapisy: **co mówi odczytywana redakcja** oraz **czy ustalono cały stan normy właściwy dla badanej sprawy**. Na tym etapie opanowujemy pierwszy krok i rozpoznawanie otwartych pytań, nie przesądzamy kompletnej aktualizacji kodeksu.
+
+**Próba źródłowa.** W tekście promulgacyjnym kan. 1054 §1 zawiera warunek wyraźnego udzielenia kompetencji hierarsze przez fundatora [4]. W art. 10 listu apostolskiego *Competentias quasdam decernere* odczytujemy inną redakcję tego samego paragrafu: wskazano sprawiedliwą i konieczną przyczynę, uprzednie wysłuchanie zainteresowanych i zasięgnięcie stanowiska właściwej rady i możliwie wierne zachowanie woli fundatora [5–6]. Nie łącz fragmentów obu wersji w jeden cytat. Wskazanie różnicy między nimi nie stanowi rozstrzygnięcia co do konkretnej dyspozycji majątkowej, związku z prawem państwowym ani właściwego organu w rzeczywistym sporze.
+
+| Wiersz kontroli | Co zostało ustalone | Czego nadal nie wiadomo z samego porównania |
+| --- | --- | --- |
+| CCEO, kan. 1054 §1, tekst łaciński promulgowany w 1990 r. | Zawiera warunek wyraźnego udzielenia kompetencji przez fundatora. | Czy nieznany stan faktyczny z innej daty powinien być oceniany według tej wersji. |
+| *Competentias quasdam decernere*, art. 10, tekst włoski i wersja angielska serwisu Stolicy Apostolskiej | Obie publikacje pozwalają odnaleźć tę samą zmianę dotyczącą CCEO 1054 §1. | Czy inne akty, zakres właściwości albo dokument fundatora mają znaczenie dla konkretnej sytuacji. |
+| Daty odczytane w zakończeniu listu | List datowano **11 lutego 2022 r.**, a jako dzień wejścia w życie wskazano **15 lutego 2022 r.** | Dnia publikacji konkretnego numeru dziennika nie ustalamy z samej daty sporządzenia; w razie potrzeby trzeba odczytać świadectwo publikacji. |
+| Art. 10 ma dwa wyraźnie oznaczone fragmenty | Cytat odnoszący się do CIC 1310 i cytat odnoszący się do CCEO 1054 nie są zamienne. | Nie można przenieść pojęcia lub kompetencji z pierwszego akapitu do drugiego tylko dlatego, że oba występują w jednym dokumencie. |
+
+### 5.2. Dwa podobne zezwolenia nie tworzą jednej reguły
+
+Art. 6 tego samego dokumentu zestawia kan. 688 §2 CIC z kan. 496 i 546 §2 CCEO [5–6]. W ćwiczeniu nie odpowiadamy na pytanie o wystąpienie konkretnej osoby z instytutu. Sprawdzamy sposób czytania: w części łacińskiej przy tekście kan. 688 §2 jest wyraźne zastrzeżenie dotyczące autonomicznego klasztoru, do którego odsyła kan. 615 CIC. Nie wolno kopiować tego zastrzeżenia do części wschodniej bez sprawdzenia jej osobnego tekstu. Zweryfikuj właściwy paragraf, typ instytutu i to, czy sprawa jest opisana jako prośba osoby, działanie przełożonego czy inna procedura. Wątek wydalenia, poruszony odrębnie w art. 7, nie jest zamiennikiem procedury z art. 6.
+
+```mermaid
+flowchart TD
+    A["Zapisz kodeks, kanon i paragraf"] --> B["Otwórz tekst pierwotny i osobno akt zmieniający"]
+    B --> C["Rozdziel wersję językową i datę wejścia w życie"]
+    C --> D{"Czy porównujesz ten sam zakres normy?"}
+    D -->|Tak| E["Nazwij różnicę między dwiema redakcjami"]
+    D -->|Nie| F["Wskaż, jakiego źródła lub faktu nadal brakuje"]
+```
+
+Alternatywa tekstowa: numer kanonu identyfikuje miejsce w określonym kodeksie. Odczytaj osobno tekst pierwotny i zmianę, sprawdź wersje oraz daty, a potem porównaj te same jednostki. Jeśli nie ustalono zakresu albo obowiązywania, nazwij tę lukę wprost.
+
+### 5.3. Warsztat: zachowaj ślad, nie dopowiadaj rozstrzygnięcia
+
+| Fikcyjna sytuacja | Czynność uczestnika | Warunek zaliczenia |
+| --- | --- | --- |
+| W5. Ulotka powołuje się wyłącznie na tekst łaciński CCEO z 1990 r. | Dodaj osobny odsyłacz do art. 10 aktu z 2022 r. | Opisz różnicę redakcji kan. 1054 §1 bez tworzenia połączonego cytatu. |
+| W6. Notatka podaje, że norma obowiązuje w nowej wersji od 11 lutego. | Odszukaj zakończenie listu. | Rozdziel datę dokumentu od wskazanego dnia wejścia w życie. |
+| W7. Materiał przepisuje warunek kan. 688 §2 CIC do tabeli CCEO. | Oznacz dwa różne bloki w art. 6. | Nie przypisujesz jednemu kodeksowi zastrzeżenia wyłącznie dlatego, że stoi obok. |
+| W8. Osoba przedstawia nowy dokument o innej dacie, ale bez pełnej treści. | Zapisz datę, nazwę i czego nie ustalono. | Nie twierdzisz, że znalezienie jednego aktu wyczerpuje historię zmian. |
+
+[Karta wersji i dat CCEO (CSV)](assets/02_07_karta_wersji_cceo.csv) zawiera układ pomocniczy. Odpowiedź na warsztacie ma trzy zdania: którą wersję odczytano, co różni się w akcie późniejszym i jakiego dowodu potrzeba przed udzieleniem rzeczywistej odpowiedzi. Nie zapisuj danych stron ani dokumentów osób prywatnych.
+
+### 5.4. Prawo wspólne i miejscowy program katechezy
+
+CCEO nie jest gotowym scenariuszem zajęć. Określa m.in. odpowiedzialność i właściwość, a konkretny program wymaga odczytania dokumentów właściwego Kościoła i eparchii. W przykładach korzystamy z tekstu promulgacyjnego tytułu XV; nie udajemy, że odczytaliśmy obowiązujące normy konkretnej eparchii [7].
+
+| Co ustalamy | Punkt wyjścia w CCEO | Jakiego dokumentu jeszcze szukamy |
+| --- | --- | --- |
+| Odpowiedzialność rodziny i wspólnoty | Kan. 618–619: formacja przez słowo i przykład zaczyna się w rodzinie; parafia i wspólnota także mają obowiązek troski o katechezę. | Program współpracy i wsparcia rodzin, bez przerzucania całego ciężaru na jedną stronę. |
+| Właściwość w sprawie dyrektorium | Kan. 621 §1 wymienia synod biskupów Kościoła patriarchalnego lub radę hierarchów dla granic właściwego terytorium, z zachowaniem postanowień najwyższej władzy kościelnej. | Konkretne dyrektorium, wskazanie organu i zasięgu; nie przenosimy go automatycznie za granice terytorium. |
+| Organizacja katechezy w eparchii | Kan. 622 rozróżnia komisję, która może być wspólna dla kilku Kościołów na danym obszarze, i wspierające ją centrum. Kan. 623 opisuje zadanie biskupa eparchialnego oraz centrum przy kurii eparchialnej. | Dokument opisujący kompetencje właściwej eparchii; wspólne zaplecze nie oznacza wspólnego prawodawcy. |
+| Wykonanie programu w parafii | Kan. 624 rozróżnia odpowiedzialność proboszcza i udział osób pomagających, w tym odpowiednio przygotowanych pozostałych wiernych. | Normy właściwej władzy i potwierdzony zakres powierzonego zadania. Sam udział w kursie go nie powierza. |
+
+Miejsce mają zarówno Biblia i liturgia, jak i właściwe tradycje patrystyczne, hagiograficzne i ikonograficzne (kan. 621 §2). Zasada ekumeniczna z kan. 625 uzasadnia rzetelne przedstawienie innych Kościołów i wspólnot, ale nie utożsamianie wszystkich praktyk. Kan. 626 łączy integralność treści z dostosowaniem sposobu nauczania do odbiorców i ich kultury [7].
+
+### 5.5. Warsztat: ustal, skąd pochodzi decyzja
+
+| Przypadek fikcyjny | Co uczestnik ma sprawdzić | Jakiej odpowiedzi nie uznajemy |
+| --- | --- | --- |
+| W9. Zespół dostał dyrektorium innego Kościoła wschodniego. | Poproś o dokument własnego Kościoła lub eparchii i ustal zakres dokumentu porównawczego. | „Oba są wschodnie, więc przepisy są takie same”. |
+| W10. Wspólne centrum przygotowało publikację dla kilku wspólnot. | Rozdziel pomoc dydaktyczną od normy; odszukaj informację, kto i w jakiej roli wydał tekst. | „Wspólny wydawca przesądza o mocy dokumentu”. |
+| W11. W notatce nazwano tradycję sąsiedniej wspólnoty niekatolickiej „błędem organizacyjnym”. | Wskaż nazwę wspólnoty, odtwórz jej własny opis i oznacz odrębnie katolicką perspektywę. | „Rzetelny opis oznacza przyjęcie wszystkich twierdzeń”. |
+| W12. Rodzic pyta, czy udział w zajęciach zastępuje wychowanie w domu. | Ułóż dwa zdania: co wspiera rodzina, co robi wspólnota. Zaproponuj wspólne działanie, np. rozmowę o czytaniu niedzielnym. | „Program zwalnia rodzinę” albo „parafia nie ma żadnego zadania”. |
+
+[Karta rozróżniania zakresu (CSV)](assets/02_07_karta_dyrektorium_cceo.csv) pomaga zanotować dokument, właściwy organ i brakujący dowód. Jeśli znasz jedynie przepis CCEO, w polu wyniku wpisz „ustalono punkt wyjścia; nie ustalono normy miejscowej”. Przykłady nie rozstrzygają rzeczywistych spraw o kompetencję.
+
+### 5.6. Karta odczytu: norma, materiał pomocniczy czy zadanie?
+
+Ten sam podręcznik może zawierać odsyłacz do normy, komentarz i scenariusz do wykorzystania na spotkaniu. Nie oceniaj całego pliku jedną etykietą: sprawdź **konkretny zapis**, który ma uzasadnić działanie. Poniższe pytania są opracowaniem dydaktycznym na podstawie CCEO, kan. 621–624 [7]. Nie przedstawiają hierarchii urzędów ani nie wyliczają uprawnień każdej struktury kościelnej.
+
+![Cztery pytania do dokumentu: kto działa, w jakiej roli, gdzie i dla kogo, oraz jak zastosować zapis.](assets/02_07_norma_a_pomoc.svg)
+
+| Pytanie z grafiki | Punkt odniesienia | Co zapisać przed użyciem |
+| --- | --- | --- |
+| Kto działa? | Kan. 621 §1 | Nazwa podmiotu i terytorium wskazane w tekście. Jeśli opracowanie nie pokazuje, kto przyjął konkretną normę, wpisz „nie ustalono”. |
+| W jakiej roli? | Kan. 622 §§1–2 | Rozróżnij rolę komisji od pomocy, którą zapewnia jej centrum. Wspólny wydawca materiału nie jest sam w sobie dowodem przyjęcia normy. |
+| Gdzie i dla kogo? | Kan. 623 §1 | Zanotuj wskazaną eparchię i zakres dokumentu. Nie przenoś zalecenia do innej eparchii tylko dlatego, że temat jest ten sam. |
+| Jak zastosować? | Kan. 624 §§1–3 | Oddziel istniejące zadanie parafii od konkretnej czynności danej osoby. Sam schemat nie może jej powierzyć zadania. |
+
+**Ćwiczenie na tekście:** wróć do W10 i przygotuj dwie wersje krótkiej notatki. W pierwszej odsyłasz czytelnika do podręcznika jako pomocy. W drugiej chcesz zalecić działanie na podstawie normy. Podkreśl, czego brakuje do uzasadnienia drugiej wersji. Jeśli nie odnajdujesz właściwego aktu i jego zakresu, zakończ: „Zidentyfikowano pomoc dydaktyczną; nie potwierdzono podstawy do zalecenia działania”.
+
+### 5.7. Data promulgacji nie jest datą początku obowiązywania
+
+Końcowe akapity [konstytucji *Sacri Canones*](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html) [8] zawierają dwie odrębne informacje. Akt nosi datę **18 października 1990 r.**; wskazuje **1 października 1991 r.** jako początek obowiązywania przepisów kodeksu. Zestaw to z późniejszym przemówieniem Jana Pawła II z 2001 r. [3]. Przemówienie objaśnia znaczenie kodeksu i przypomina obie daty; nie stanowi aktu, który je ustanowił.
+
+**Zadanie redakcyjne:** w materiale szkoleniowym zdanie „Kodeks wszedł w życie 18 października 1990 r.” zastąp dwoma zdaniami. Pierwsze ma podać, kiedy kodeks promulgowano, drugie, kiedy jego przepisy zaczęły obowiązywać. Wskaż akapit aktu, który potwierdza drugą datę. W odrębnym zdaniu zapisz, dlaczego te daty nie wystarczą do ustalenia aktualnego brzmienia konkretnego kanonu: w tym celu trzeba jeszcze sprawdzić późniejsze zmiany, tak jak w §§5.1–5.3.
+
+### 5.8. Komentarz, wykładnia autentyczna i decyzja w jednej sprawie
+
+Słowo „oficjalny” nie wystarcza do ustalenia roli dokumentu. **Wykładni autentycznej** w rozumieniu CCEO dokonuje prawodawca lub osoba, której powierzył taką władzę (kan. 1498 §1) [4]. Wykładnia wydana w formie ustawy ma moc interpretowanej normy i podlega promulgacji (§2). Nie wolno z samego przymiotnika „autentyczna” wyprowadzać identycznego skutku w czasie: §2 osobno opisuje objaśnienie słów jasnych i przypadki zawężania, rozszerzania lub wyjaśniania normy wątpliwej. Wyjaśnienie w wyroku lub akcie administracyjnym w sprawie szczególnej nie ma mocy ustawy i pozostaje związane z tą sprawą (§3).
+
+Kan. 1499 daje regułę czytania prawa: najpierw znaczenie słów w tekście i kontekście, przy utrzymującej się niejasności dalsze wskazówki, takie jak miejsca równoległe, cel i okoliczności normy [4]. To punkt odniesienia do pracy ze źródłem, **nie umocowanie katechety do wydawania wykładni autentycznej**. Żaden przypadek poniżej nie rozstrzyga rzeczywistej sprawy kanonicznej.
+
+| Przypadek fikcyjny | Dokument lub scenariusz | Kategoria do sprawdzenia | Odpowiedź oczekiwana |
+| --- | --- | --- | --- |
+| W13 | Podręcznik autora dopisuje znaczenie do kanonu | Komentarz dydaktyczny | Wskazać podstawę wyjaśnienia; nie nazywać go nową normą |
+| W14 | Prowadzący pokazuje fikcyjny akt właściwego prawodawcy wydany w formie ustawy | Sprawdzić warunki wykładni autentycznej | Odczytać organ, formę, zakres i dowód promulgacji przed wnioskiem o mocy |
+| W15 | Przekazano decyzję administracyjną dotyczącą jednej fikcyjnej sprawy | Rozstrzygnięcie sprawy szczególnej | Nie przenosić wyniku na inne osoby i rzeczy |
+
+**Próba redakcyjna:** zastąp zdanie „Kościół zmienił przepis, bo nowy komentarz inaczej czyta jego treść” dwiema wersjami. W pierwszej przyznaj, że znasz tylko komentarz autora. W drugiej masz dokument właściwego organu, ale nie potwierdzono formy i zakresu; wypisz, czego brakuje. W obu wersjach pozostaw pytanie o ewentualne skutki prawne otwarte, dopóki nie zweryfikujesz właściwego aktu. [Karta W13–W15 (CSV)](assets/02_07_karta_interpretacji.csv) powtarza trzy kategorie.
+
+## 6. Źródła i dalsza praca
+
+1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 39, 41. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
+2. Sobór Watykański II. [Orientalium Ecclesiarum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). 21 XI 1964, nr 2–3 i 6. Dekret soborowy; wersja angielska serwisu Stolicy Apostolskiej, odczyt 4 XII 2026.
+3. Jan Paweł II. [Przemówienie do uczestników sympozjum „Ius Ecclesiarum – vehiculum caritatis”](https://www.vatican.va/content/john-paul-ii/en/speeches/2001/november/documents/hf_jp-ii_spe_20011123_simposio-corient.html). 23 XI 2001, pkt 1 i 3. Przemówienie o recepcji kodeksu i dialogu ekumenicznym, nie nowe rozporządzenie. Wersja angielska, odczyt 4 XII 2026.
+
+4. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, część III](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-3.html). 18 X 1990. Kan. 1054 §1 oraz 1498–1499, warstwa promulgacyjna. Tekst łaciński; odczyt 4 XII 2026.
+5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
+6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
+
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuł XV](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–626, tekst łaciński promulgacyjny; odczyt 4 XII 2026. Parafrazy własne.
+8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
+
+Do dalszej redakcji: dalsze przykłady zmian CCEO oraz rozróżnienia prawa wspólnego i partykularnego, rozwinięcie scen duszpasterskich, recenzja czternastu pytań GIFT, zweryfikowane multimedia, niezależna recenzja i próba importu Moodle. Nie zalicza się tej części jako całej lekcji.

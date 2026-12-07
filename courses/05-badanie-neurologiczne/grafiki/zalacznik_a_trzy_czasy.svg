@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" role="img" aria-labelledby="trzy-czasy opis">
+  <title id="trzy-czasy">Trzy osobne pola czasu w scenariuszu A01</title>
+  <desc id="opis">Świadek potwierdził stan zwykły o 07:10 i pierwszy raz zauważył trudność mówienia o 07:36. Nikt nie widział początku; wpisz nieznany. Karty są polami zapisu, nie wykresem czasu.</desc>
+  <rect x="0" y="0" width="960" height="350" fill="#ffffff"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#172836">
+    <text x="35" y="48" font-size="28" font-weight="700">Trzy pola czasu • fikcyjny scenariusz A01</text>
+    <text x="35" y="83" font-size="18">Nie zastępuj nieznanego początku żadną z dwóch znanych godzin.</text>
+    <g fill="#f3f6f7" stroke="#304958" stroke-width="2">
+      <rect x="35" y="111" width="278" height="157" rx="8"/>
+      <rect x="341" y="111" width="278" height="157" rx="8"/>
+      <rect x="647" y="111" width="278" height="157" rx="8"/>
+    </g>
+    <g font-size="17" font-weight="700">
+      <text x="51" y="145">Ostatni znany stan zwykły</text>
+      <text x="357" y="145">Początek nowej zmiany</text>
+      <text x="663" y="145">Pierwsze zauważenie</text>
+    </g>
+    <g font-size="27" font-weight="700">
+      <text x="51" y="195">D1 07:10</text>
+      <text x="357" y="195">Nieznany</text>
+      <text x="663" y="195">D1 07:36</text>
+    </g>
+    <g font-size="16">
+      <text x="51" y="232">Rozmowa według świadka</text>
+      <text x="357" y="232">Brak obserwacji początku</text>
+      <text x="663" y="232">Trudność mówienia wg świadka</text>
+      <text x="35" y="306">Pola dokumentacyjne, nie wykres ani narzędzie do ustalania rozpoznania.</text>
+    </g>
+  </g>
+</svg>

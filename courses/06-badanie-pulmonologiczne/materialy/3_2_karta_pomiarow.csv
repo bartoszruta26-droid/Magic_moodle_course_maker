@@ -1,0 +1,5 @@
+"kod","czas_umowny","sytuacja","zapis","granica"
+"A","T1","Urządzenie pokazuje zmienny odczyt podczas ruchu dłoni","Zapisz niestabilny sygnał i warunki","Nie utrwal jednej liczby jako pewnej"
+"B","T2","Drugi odczyt wykonano w innej pozycji i po udokumentowanej zmianie wsparcia","Zachowaj oba wyniki wraz z różnicą warunków","Nie przypisuj zmiany wyłącznie poprawie choroby"
+"C","T3","Rytm opisano jako nieregularny; brak czasu obserwacji","Zapisz rytm i brak okresu zliczania","Nie przedstawiaj niepełnej wartości jako zweryfikowanej"
+"D","T4","Wyświetlana liczba jest stabilna; w scenariuszu pogarsza się kontakt","Przekaż zmianę kontaktu i nie traktuj liczby jako uspokajającej","Nie wnioskuj o wentylacji z samego SpO2"
