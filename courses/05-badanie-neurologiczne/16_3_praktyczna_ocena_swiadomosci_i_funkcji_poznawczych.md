@@ -590,6 +590,19 @@ Karty są fikcyjne. W rzeczywistej sytuacji nowej gorszej odpowiedzi nie należy
 
 **Ćwiczenie:** w [karcie roboczej (CSV)](materialy/16_3_karta_zapisu_odpowiedzi_slownej_gcs.csv) zapisz udokumentowaną obserwację, ograniczenie i wniosek. Te fikcyjne przypadki służą ocenie dokumentacji, nie uczą samodzielnego badania ani podejmowania decyzji klinicznych.
 
+#### 8.5.8. Brak ruchu nie zawsze oznacza M1
+
+**Cel:** rozróżnić brak ruchu w ocenie, którą dało się wykonać, od braku możliwości oceny i od braku dokumentacji. [Glasgow Structured Approach: karta oceny po polsku](https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid-Polish.pdf) rozdziela brak ruchu bez czynnika zakłócającego (M1) od składowej nie do oceny (M–NT). Jeśli składowa jest nieocenialna, nie zastępuj jej jedynką i nie podawaj sumy na podstawie pozostałych składowych. [FAQ Glasgow Coma Scale](https://www.glasgowcomascale.org/faq/).
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| MR1 | Zespół odnotował brak ruchu podczas przeprowadzonej oceny, bez czynnika uniemożliwiającego ocenę. | Zapis odpowiada M1. Nie dopisuj przyczyny ani wyników E i V. |
+| MR2 | Zespół zapisał, że trwająca blokada nerwowo-mięśniowa uniemożliwiła ocenę odpowiedzi ruchowej. | Zachowaj M–NT, przyczynę i czas. Nie wpisuj M1 ani sumy GCS. |
+| MR3 | Składowa M jest pusta w przekazanym wpisie; nie podano wyniku ani powodu niewykonania oceny. | Zapisz, że brakuje informacji; nie uzupełniaj M1 ani M–NT na podstawie pustego pola. |
+| MR4 | O 09:00 M–NT z udokumentowaną przeszkodą. O 09:40 ta przeszkoda nie ograniczała już oceny i zespół wpisał M6. | Zapisz oba czasy i warunki. M6 jest pierwszym wynikiem liczbowym w tej parze, a nie wzrostem o pięć punktów. |
+
+**Ćwiczenie:** na podstawie gotowych wpisów uzupełnij [kartę odpowiedzi ruchowej (CSV)](materialy/16_3_karta_nieocenialnej_odpowiedzi_ruchowej.csv): czas, składową i warunek jej oceny. W karcie MR4 uzasadnij, dlaczego nie wyliczasz zmiany liczbowej między wpisami. Brak danych po jednej stronie opisuj osobno (§ 8.1), niezależnie od tego, co zapisano o najlepszej odpowiedzi. Ćwiczenie nie zawiera instrukcji badania, stosowania bodźców ani modyfikowania leczenia.
+
 ## 9. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |

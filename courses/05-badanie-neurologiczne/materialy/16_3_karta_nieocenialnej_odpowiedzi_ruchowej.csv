@@ -1,0 +1,5 @@
+"karta","dane_fikcyjne","odczyt"
+"MR1","Zespół odnotował brak ruchu podczas przeprowadzonej oceny, bez czynnika uniemożliwiającego ocenę.","Zapis odpowiada M1. Nie dopisuj przyczyny ani wyników E i V."
+"MR2","Zespół zapisał, że trwająca blokada nerwowo-mięśniowa uniemożliwiła ocenę odpowiedzi ruchowej.","Zachowaj M–NT, przyczynę i czas. Nie wpisuj M1 ani sumy GCS."
+"MR3","Składowa M jest pusta w przekazanym wpisie; nie podano wyniku ani powodu niewykonania oceny.","Zapisz, że brakuje informacji; nie uzupełniaj M1 ani M–NT na podstawie pustego pola."
+"MR4","O 09:00 M–NT z udokumentowaną przeszkodą. O 09:40 ta przeszkoda nie ograniczała już oceny i zespół wpisał M6.","Zapisz oba czasy i warunki. M6 jest pierwszym wynikiem liczbowym w tej parze, a nie wzrostem o pięć punktów."
