@@ -86,6 +86,19 @@ Zapytaj, kiedy zaczęło się dwojenie, czy zmienia się z kierunkiem patrzenia 
 
 **Przykład zapisu (symulacja):** „Przy spojrzeniu w prawo prawe oko nie odwodzi się w porównaniu z lewym okiem wykonującym przywiedzenie; widzenie podwójne poziome, znika po zasłonięciu każdego z oczu. Badano w pozycji siedzącej; bez wymuszania końcowego zakresu. Początek objawu: według scenariusza dzisiaj, dokładna godzina nieustalona. Wynik przekazano prowadzącemu zgodnie z procedurą”. Zapis nie stwierdza „porażenie VI”, zanim nie ustalono szerszego obrazu.
 
+### 16.4.6.1. Dwojenie w relacji: które oko widziało i kiedy?
+
+**Cel:** przełożyć opis pacjenta na notatkę, która odróżnia dwojenie obuoczne, jednooczne i nieokreślone. Zdanie „znikło po zasłonięciu oka” nie wystarcza: nie wiadomo, które oko zasłonięto, które patrzyło i czy objaw nadal był obecny podczas drugiej obserwacji. Towarzystwo neurookulistyczne NANOS odróżnia znikanie dwojenia przy wyłączeniu **każdego** oka z osobna od utrzymywania się dwojenia przy patrzeniu wyłącznie określonym okiem [11]. To opis wzorca, nie ustalenie nerwu ani przyczyny.
+
+| Karta | Relacja w scenariuszu | Co wpisać i gdzie kończy się wniosek |
+| --- | --- | --- |
+| DW1 | W czasie tego samego epizodu osoba widziała dwa obrazy obojgiem oczu, ale po każdej z dwóch osobnych zmian na patrzenie jednym okiem widziała jeden. | Wzorzec obuoczny w relacji pacjenta. To nie jest obserwacja wykonana przez badającą osobę ani rozpoznanie przyczyny. |
+| DW2 | Patrząc wyłącznie prawym okiem, nadal widziała dwa obrazy; patrząc wyłącznie lewym, widziała jeden. | W opisanym epizodzie dwojenie przy patrzeniu prawym okiem. Zapisuj oko patrzące, nie zasłonięte. |
+| DW3 | Pacjent pamięta, że zasłonił „jedno oko” i obraz się poprawił, ale nie pamięta którego; nie porównał obu stron. | Rodzaj dwojenia nieustalony. „Poprawiło się” nie znaczy automatycznie „zniknęło całkowicie”. |
+| DW4 | Pacjent zgłasza krótkie dwojenie w drodze na wizytę. W trakcie rozmowy mówi, że już nie dwoi mu się w oczach. Nie ustalono warunków z epizodu. | Rozdziel wcześniejszy objaw od stanu w rozmowie. Nie wpisuj „bez dwojenia w wywiadzie” ani „rodzaj wykluczony”. |
+
+**Ćwiczenie na papierze:** wypełnij [kartę relacji o dwojeniu](materialy/16_04_karta_relacji_o_dwojeniu.csv). Dla DW3 i DW4 wskaż po jednej niewiadomej, którą należy przekazać dalej. Nie prowokuj nawrotu w celu uzupełnienia tabeli. Materiał NANOS jest źródłem edukacyjnym w języku angielskim, nie procedurą polskiej placówki; przy sygnale alarmowym stosuje się bramkę bezpieczeństwa z §16.4.2, bez czekania na zaklasyfikowanie rodzaju dwojenia.
+
 ## 16.4.7. Ćwiczenie z kluczem: trzy decyzje, nie trzy nazwy
 
 1. **Stabilny stan, wada refrakcji.** Osoba ma swoje okulary do bliży w domu, nie odczytuje testu do bliży, natomiast samodzielnie opisuje widzenie po obu stronach. Czy zapisać „II uszkodzony”? **Klucz:** nie. Oddziel skargę, obserwację i ograniczenie korekcji. Zaplanuj miarodajną ocenę z właściwymi okularami; sam brak wyniku ze źle dobranej próby nie lokalizuje uszkodzenia.
@@ -287,3 +300,4 @@ Sprawdzenie adresów i opisów wydawcy: 3 grudnia 2026 r. Materiały używane pr
 8. Edlow JA, Carpenter C, Akhter M, Khoujah D, Marcolini E, Meurer WJ, i wsp. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department. Acad Emerg Med. 2023;30(5):442–86. doi:10.1111/acem.14728.
 9. American Speech-Language-Hearing Association. Swallowing Screening [Internet]. ASHA Practice Portal; [cyt. 2026 gru 3]. Dostęp: https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/swallowing-screening.
 10. Dziewas R, Michou E, Trapl-Grundschober M, Lal A, Arsava EM, Bath PM, i wsp. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. Eur Stroke J. 2021;6(3):LXXXIX–CXV. doi:10.1177/23969873211039721.
+11. North American Neuro-Ophthalmology Society. Double Vision [Internet]. [cyt. 2026 gru 7]. Dostęp: https://www.nanosweb.org/files/Patient%20Brochures/English/Double_Vision.pdf#page=1.

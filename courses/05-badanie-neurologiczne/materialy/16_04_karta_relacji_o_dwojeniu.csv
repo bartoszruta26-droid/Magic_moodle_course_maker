@@ -1,0 +1,5 @@
+id,material,obserwacja_z_relacji,wniosek,czego_nie_wiadomo
+DW1,fikcyjny,Jedno widzenie przy każdym oku osobno,Wzorzec obuoczny w relacji,Przyczyna
+DW2,fikcyjny,Dwa obrazy gdy patrzy wyłącznie prawe oko,Dwojenie przy patrzeniu prawym okiem,Przyczyna
+DW3,fikcyjny,Po zasłonięciu nieokreślonego oka obraz się poprawił,Rodzaj nieustalony,Strona i całkowite ustąpienie
+DW4,fikcyjny,Objaw dawniej bez objawu w rozmowie,Oddzielić epizod od stanu podczas rozmowy,Warunki obserwacji z epizodu
