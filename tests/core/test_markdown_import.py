@@ -230,7 +230,10 @@ def test_import_setext_chapters_survive_load_and_local_json_manifest(tmp_path):
     activity = loaded.sections[0].activities[0]
     assert [x["title"] for x in activity.resource["chapters"]] == ["1.1. Anatomia", "Podstawy", "Powtórzenie"]
     assert "".join(activity.content[x["content_file"]] for x in activity.resource["chapters"]) == lesson
-    book = course_manifest(loaded)["sections"][0]["activities"][0]
+    section = course_manifest(loaded)["sections"][0]
+    assert section["summary_markdown"] == (loaded.sections[0].path / "section.md").read_text(encoding="utf-8")
+    assert "brak pliku treści" in section["summary_markdown"]
+    book = section["activities"][0]
     assert [x["title"] for x in book["resource"]["chapters"]] == ["1.1. Anatomia", "Podstawy", "Powtórzenie"]
     assert report["missing_topics"][0]["topic"] == "1.2"
 

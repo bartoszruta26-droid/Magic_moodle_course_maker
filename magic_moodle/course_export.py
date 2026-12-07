@@ -187,6 +187,8 @@ def course_manifest(course: Course) -> dict[str, Any]:
                 raise ValueError(
                     f"Aktywność {activity.ref!r} w sekcji {section.id!r}: pole 'name' musi być niepustym tekstem."
                 )
+        if section.summary_markdown is not None and not isinstance(section.summary_markdown, str):
+            raise ValueError(f"Sekcja {section.id!r}: pole 'summary_markdown' musi być tekstem.")
         visible = section.visible
         if visible is not None and (type(visible) is not int or visible not in (0, 1)):
             raise ValueError(f"Sekcja {section.id!r}: pole 'visible' musi mieć wartość 0 albo 1.")
@@ -210,6 +212,7 @@ def course_manifest(course: Course) -> dict[str, Any]:
                 "id": section.id,
                 "name": section.name,
                 **({"visible": section.visible} if section.visible is not None else {}),
+                **({"summary_markdown": section.summary_markdown} if section.summary_markdown is not None else {}),
                 "activities": [_activity_manifest(item) for item in section.activities],
             }
             for section in course.sections

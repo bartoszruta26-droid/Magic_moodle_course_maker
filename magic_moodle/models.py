@@ -23,6 +23,7 @@ class Section:
     path: Path
     activities: tuple[Activity, ...] = ()
     visible: int | None = None
+    summary_markdown: str | None = None
 
 
 @dataclass(frozen=True)

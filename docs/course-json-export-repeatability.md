@@ -17,3 +17,7 @@ Brak komunikatu i kod 0 z `cmp` oznaczają zgodność bajtów. Przy wczytywaniu 
 Jeżeli dwa różne klucze wejściowe stałyby się jednym kluczem tekstowym w JSON, eksport zgłasza błąd przed zapisem. Dotychczasowy plik docelowy pozostaje bez zmian. Najpierw rozstrzygnij, co oznaczają oba pola w źródle; nie wybieraj automatycznie ostatniej wartości.
 
 Testy regresyjne: `python -m pytest -q tests/core/test_course_export.py`. Nie wymagają konta, danych produkcyjnych ani połączenia z Moodle. Test archiwum MBZ i odtworzenie aktywności pozostają oddzielnym etapem.
+
+### Podsumowania sekcji w lokalnym manifeście
+
+Jeśli `section.yaml` deklaruje plik Markdown w `summary.markdown_file`, manifest zachowuje jego tekst w opcjonalnym polu `summary_markdown`, łącznie z zakończeniami wierszy. Jawnie pusty plik pozostaje pustym tekstem. Sekcja bez takiej deklaracji nie otrzymuje nowego pola. Brak wskazanego pliku przerywa wczytywanie zamiast tworzyć niepełną migawkę. Jest to lokalny format pośredni; ta zmiana nie publikuje podsumowań przez REST i nie tworzy MBZ.

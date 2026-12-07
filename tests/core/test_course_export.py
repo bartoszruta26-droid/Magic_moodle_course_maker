@@ -1104,3 +1104,35 @@ def test_book_export_refuses_duplicate_explicit_chapter_source_ids(tmp_path):
     write(without_ids)
     item = course_manifest(load_course(source))["sections"][0]["activities"][0]
     assert item["resource"]["chapters"] == without_ids
+
+
+def test_section_markdown_summary_is_preserved_in_local_manifest(tmp_path):
+    _course(tmp_path)
+    section = tmp_path / "sections" / "01"
+    (section / "section.yaml").write_text(
+        "id: s1\nname: Historia\nsummary:\n  format: markdown\n  markdown_file: section.md\n",
+        encoding="utf-8",
+    )
+    summary = "Zażółć\r\n\r\n# Opis sekcji"
+    path = section / "section.md"
+    path.write_bytes(summary.encode("utf-8"))
+    manifest = course_manifest(load_course(tmp_path))
+    assert manifest["sections"][0]["summary_markdown"] == summary
+    path.write_bytes(b"")
+    manifest = course_manifest(load_course(tmp_path))
+    assert manifest["sections"][0]["summary_markdown"] == ""
+
+
+def test_section_summary_distinguishes_legacy_absence_from_missing_declared_file(tmp_path):
+    import pytest
+    from magic_moodle.loader import CourseLoadError
+
+    course = _course(tmp_path)
+    assert "summary_markdown" not in course_manifest(course)["sections"][0]
+    section = tmp_path / "sections" / "01" / "section.yaml"
+    section.write_text(
+        "id: s1\nname: Historia\nsummary:\n  markdown_file: section.md\n",
+        encoding="utf-8",
+    )
+    with pytest.raises(CourseLoadError, match=r"summary\.markdown_file: brak pliku"):
+        load_course(tmp_path)

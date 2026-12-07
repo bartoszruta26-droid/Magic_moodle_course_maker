@@ -207,9 +207,19 @@ def load_course(root: str | Path) -> Course:
                     kind=kind, ref=ref, name=name, config=item,
                     resource=resource, content=activity_content,
                 ))
+            summary_markdown = None
+            summary = section_raw.get("summary")
+            if isinstance(summary, dict) and "markdown_file" in summary:
+                markdown_file = summary["markdown_file"]
+                if not isinstance(markdown_file, str) or not markdown_file.strip():
+                    raise CourseLoadError(f"{config_path}: summary.markdown_file musi być niepustą nazwą pliku.")
+                summary_path = _safe_path(section_path, markdown_file, "summary.markdown_file")
+                if not summary_path.is_file():
+                    raise CourseLoadError(f"{config_path}: summary.markdown_file: brak pliku {markdown_file!r}.")
+                summary_markdown = _read_text(summary_path, preserve_line_endings=True)
             sections.append(Section(
                 id=section_id, name=section_name, path=section_path,
-                activities=tuple(activities), visible=visible,
+                activities=tuple(activities), visible=visible, summary_markdown=summary_markdown,
             ))
 
     metadata = raw.get("metadata")
