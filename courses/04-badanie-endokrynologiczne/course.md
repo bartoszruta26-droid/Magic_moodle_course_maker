@@ -627,6 +627,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - USG nadnerczy: ograniczenia i wskazania
 - USG tkanek miękkich w chorobach endokrynnych
 - Standaryzacja opisu badania
+- [Ćwiczenie § 20.1.1: dopasowanie guzka przed porównaniem wymiarów](5_2_ultrasonografia_usg_w_endokrynologii.md) · [karta CSV](assets/5_2_karta_uzgadniania_guzkow_usg.csv)
 
 ### 5.3. Dopplerowskie badania przepływu krwi
 - Unaczynienie tarczycy w chorobie Gravesa-Basedowa

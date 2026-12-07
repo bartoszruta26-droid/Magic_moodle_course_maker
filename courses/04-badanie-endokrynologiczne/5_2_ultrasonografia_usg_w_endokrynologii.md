@@ -755,6 +755,21 @@ Badania kontrolne powinny być porównywane z uwzględnieniem:
 
 Różnice kilku milimetrów mogą wynikać z błędu pomiarowego, innego kąta przekroju, innego operatora lub jakości obrazu. Nie każda różnica oznacza rzeczywisty wzrost.
 
+### 20.1.1. Najpierw dopasuj zmianę, potem porównaj wymiary
+
+W opisie tarczycy z kilkoma zmianami **numer guzka identyfikuje pozycję w konkretnym raporcie, a nie sam guzek**. Numer może zostać nadany według kolejności opisu albo zmienić się między pracowniami. Dopiero zgodność położenia (płat, poziom i położenie w przekroju), morfologii oraz dostępnych obrazów uzasadnia porównanie wymiarów tej samej zmiany. Zbliżony wymiar nie jest niezależnym dowodem tożsamości. Jeśli dane są niewystarczające, zapisz, dlaczego nie da się wiarygodnie zestawić wyników. Nie zastępuj takiego zapisu słowami „bez zmian”.
+
+Punktem odniesienia do struktury opisu są zalecenia ETA 2023 dla dorosłych, tabela 2: lokalizacja w trzech osiach, wymiary i cechy morfologiczne [1]. Poniższe przykłady to autorskie ćwiczenie dokumentacyjne, nie dodatkowy algorytm ETA. Wymiar, interpretację kategorii i dalsze decyzje kliniczne rozpatruje się osobno.
+
+| Karta | Opis wcześniejszy | Opis kontrolny | Co można zapisać |
+| --- | --- | --- | --- |
+| ZG-1 | G1 10 × 8 × 7; P, góra, przednio. G2 15 × 12 × 11; P, dół, tylnie. | G1 15 × 12 × 11; P, dół, tylnie. G2 10 × 8 × 7; P, góra, przednio. | Opis wskazuje na ponowną numerację; potwierdzić zgodność obrazów przed porównaniem wymiarów. |
+| ZG-2 | G1 12 × 9 × 8; L, środek, przednio; lity. | G1 12 × 9 × 8; P, środek, przednio; lity. | Opisy wskazują różne płaty. Bez uzgodnienia nie ma pary porównawczej. |
+| ZG-3 | G3 9 × 7 × 6; L, dół, tylnie. Lokalizacja i cechy na zachowanych obrazach. | G3 11 × 8 × 6; L, dół, tylnie. Odpowiadająca zmiana potwierdzona na obrazach, płaszczyzny porównywalne. | Można zapisać różnice wymiarów +2, +1, 0 mm; ocena znaczenia jest osobnym krokiem. |
+| ZG-4 | Dwa guzki w środkowej części P: 8 × 7 × 6 i 9 × 7 × 6; nie podano położenia w osi przednio-tylnej. | G2 9 × 7 × 6; P, środek; nie ma dawnych obrazów do wglądu. | Raporty nie pozwalają wiarygodnie przypisać zmiany do jednego z wcześniejszych guzków. |
+
+**Jak przeprowadzić ćwiczenie.** P oznacza prawy płat, L lewy, wymiary są w milimetrach. Z [karty CSV](assets/5_2_karta_uzgadniania_guzkow_usg.csv) przygotuj cztery krótkie noty porównawcze: wskaż dane uzasadniające dopasowanie, wymień brak, jeśli pozostaje, i określ, czego nie wolno wnioskować. W ZG-1 zignorowanie lokalizacji dałoby pozorną różnicę +5 mm dla pierwszego wymiaru. W ZG-4 brak przypisania nie dowodzi pojawienia się nowej zmiany. Odnotuj daty opisów i dostępność obrazów; nie zastępuj opisu liczbą z mechanicznego porównania kolejnych wierszy. Dopiero na wiarygodnej parze użyj zasad z § 20.2. Materiał nie ustala rozpoznania ani postępowania dla pacjenta.
+
 ### 20.2. Definicja istotnego wzrostu
 
 W wytycznych dotyczących guzków tarczycy jako istotną zmianę wielkości często przyjmuje się wzrost o co najmniej 20% w co najmniej dwóch wymiarach, z minimalnym przyrostem 2 mm, albo zwiększenie objętości o ponad 50%. Kryterium to nie jest równoznaczne ze złośliwością. Może być wskazaniem do ponownej oceny klinicznej i obrazowej.
