@@ -416,6 +416,21 @@ W [karcie zdarzeń i osób (CSV)](media/1_7_karta_zdarzen_i_osob.csv) uzupełnij
 
 **Ćwiczenie:** w [karcie niepewności przy zerze (CSV)](media/1_7_karta_niepewnosci_przy_zerze.csv) podaj licznik, mianownik, okno i powód, dla którego wzór można albo nie można zastosować. Granica nie jest oszacowaniem ryzyka konkretnej osoby ani stwierdzeniem, że prawdziwe ryzyko z prawdopodobieństwem 95% znajduje się poniżej tej wartości. Źródło: Hanley JA, Lippman-Hand A. If nothing goes wrong, is everything all right? Interpreting zero numerators. JAMA. 1983;249(13):1743–1745. [Artykuł źródłowy](https://jamanetwork.com/journals/jama/article-abstract/385438).
 
+### 1.7.24.9. Zdarzenie po interwencji a ocena jego związku
+
+**Cel:** odróżnić rejestrację zdarzenia od oceny, czy mogło ono mieć związek z interwencją. Kolejność „po rozpoczęciu” mówi o czasie, nie rozstrzyga o przyczynie. W opisie badania sprawdź, kto oceniał związek, według jakich kryteriów i czy podczas oceny znał przydział grupowy. Pole „nie oceniono” oznacza brak oceny; nie zastępuj go ani wynikiem „niezwiązane”, ani „związane”.
+
+| Karta | Fikcyjny zapis w raporcie | Wniosek, który wolno zapisać |
+| --- | --- | --- |
+| OZ1 | Zapisano objaw dzień po pierwszej sesji; w rejestrze nie ma oceny związku. | Odnotowano zdarzenie po sesji. Związek pozostaje nieoceniony. |
+| OZ2 | Odnotowano 12 epizodów. Osiem poddano ocenie: dwa uznano za możliwie związane, sześć za niezwiązane; pozostałych czterech nie oceniono. | Zapisz 12 epizodów ogółem, 2/8 ocenionych jako możliwie związane i 4/12 nieocenionych. Nie podawaj 2/12 jako odsetka wśród ocenionych. To liczby epizodów, nie osób. |
+| OZ3 | Tabela pokazuje tylko trzy epizody uznane za związane. Nie ma całkowitej liczby zgłoszeń ani opisu kryteriów. | Trzy to liczba zdarzeń w wybranej kategorii, nie liczba wszystkich zdarzeń. Ustal zasady selekcji i szukaj pełnej tabeli. |
+| OZ4 | W jednej grupie oceniający znał przydział, w drugiej nie; raport zestawia odsetki zdarzeń oznaczonych jako związane. | Pole oceny nie powstawało w porównywalnych warunkach. Nie interpretuj samej różnicy etykiet jako różnicy powodowanych szkód. |
+
+**Ćwiczenie:** uzupełnij [kartę zdarzenia i oceny związku (CSV)](media/1_7_karta_zdarzenia_i_oceny_zwiazku.csv). Osobno zapisz, co odnotowano i jak oceniono związek. W OZ2 sprawdź, czy podane liczby sumują się do całkowitej liczby epizodów. W OZ3 nie przeliczaj liczby zdarzeń na ryzyko bez odpowiedniego mianownika. Ocena przypisania związku dokonana w badaniu nie jest rozpoznaniem u konkretnego pacjenta.
+
+**Źródło metodyczne:** Junqueira DR, Zorzela L, Golder S, Loke YK, Gagnier JJ, Julious SA, et al. CONSORT Harms 2022 statement, explanation, and elaboration: updated guideline for the reporting of harms in randomised trials. BMJ. 2023;381:e073725. doi:10.1136/bmj-2022-073725. [Wyjaśnienia o ustalaniu i raportowaniu szkód](https://www.bmj.com/content/381/bmj-2022-073725). Odczyt 7 XII 2026.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
