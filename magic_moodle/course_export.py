@@ -64,10 +64,13 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
             title = chapter.get("title")
             if not isinstance(title, str) or not title.strip() or len(title.strip()) > 255:
                 raise ValueError(f"Książka {activity.ref!r}: nieprawidłowy tytuł rozdziału nr {index}.")
-            if not isinstance(chapter.get("subchapter", False), bool):
+            subchapter = chapter.get("subchapter", False)
+            if not isinstance(subchapter, bool):
                 raise ValueError(
                     f"Książka {activity.ref!r}: subchapter rozdziału nr {index} musi być wartością logiczną."
                 )
+            if index == 1 and subchapter:
+                raise ValueError(f"Książka {activity.ref!r}: pierwszy rozdział nie może być podrozdziałem.")
             # Apply the same alias precedence as the publish planner without
             # rewriting either field or inventing explicit IDs from titles.
             explicit_id = chapter.get("source_id", chapter.get("id"))

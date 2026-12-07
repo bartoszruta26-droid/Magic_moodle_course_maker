@@ -1279,3 +1279,32 @@ def test_quiz_gift_validation_uses_content_not_filename_suffix(tmp_path):
     with pytest.raises(ValueError, match="błąd składni pliku GIFT"):
         export_course_json(load_course(source), output)
     assert output.read_bytes() == baseline
+
+
+def test_first_book_chapter_cannot_be_a_subchapter(tmp_path):
+    import pytest
+    import yaml
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    config = book / "book.yaml"
+    output = tmp_path / "manifest.json"
+    chapters = [
+        {"title": "Rozdział", "content": "Treść nadrzędna", "subchapter": False},
+        {"title": "Podrozdział", "content": "Treść podrzędna", "subchapter": True},
+    ]
+
+    def export():
+        config.write_text(yaml.safe_dump({"book": {"chapters": chapters}}), encoding="utf-8")
+        export_course_json(load_course(source), output)
+
+    export()
+    baseline = output.read_bytes()
+    item = json.loads(baseline)["sections"][0]["activities"][0]
+    assert item["resource"]["chapters"] == chapters
+
+    chapters[0]["subchapter"] = True
+    with pytest.raises(ValueError, match="pierwszy rozdział nie może być podrozdziałem"):
+        export()
+    assert output.read_bytes() == baseline
