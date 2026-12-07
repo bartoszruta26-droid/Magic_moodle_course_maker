@@ -1,0 +1,5 @@
+id,material,dane_z_raportu,pole_ktore_dostosowano,wniosek
+KO1,fikcyjny,Ten sam manewr i należna dostosowana do Hb,Wartość należna,Nie jest to zmiana pomiaru
+KO2,fikcyjny,Raport zawiera nieskorygowany i dostosowany pomiar,Wartość zmierzona dla ciśnienia barometrycznego,Nie utożsamiać z uwzględnieniem Hb
+KO3,fikcyjny,Hb uwzględniona bez daty jej oznaczenia,Wartość należna według standardu; sprawdzić pełny raport,Nie przypisywać oznaczeniu daty badania DLCO
+KO4,fikcyjny,DLCO po korekcie bez opisu,Nieustalone,Sprawdzić pole i typ korekty w raporcie źródłowym

@@ -80,6 +80,19 @@ Nie przenoś do przekazania samej liczby. [Tabela 4 standardu ERS/ATS](https://p
 
 **Ćwiczenie:** [karta VA i TLC](materialy/4_6_karta_odrebnych_objetosci_va_tlc.csv). Dla każdego przypadku zapisz metodę i datę obu odczytów, jakość oraz wniosek, którego nie można wyciągnąć. Wartości są tylko przykładami do lektury raportu, nie progami klinicznymi. Podstawa: rozdział o objętości pęcherzykowej w standardzie pomiaru ERS/ATS [1] i standard interpretacji [2]. Nie jest to instrukcja samodzielnego wykonywania ani reinterpretowania badań.
 
+### 4.6.3.3. Czy dostosowano pomiar, czy wartość odniesienia?
+
+**Cel:** na wydruku wskazać wartość zmierzoną, należną oraz wynik odniesiony do wartości należnej. W standardzie ERS/ATS [1] uwzględnienie hemoglobiny dotyczy **wartości należnej**, a dostosowanie do ciśnienia barometrycznego dotyczy **wartości zmierzonej**. Dlatego dwa wydruki z dwiema liczbami opisanymi ogólnie jako „po korekcie” niekoniecznie pokazują ten sam rodzaj danych. Sprawdź nagłówki, przypisy i objaśnienie pracowni. Nie odtwarzaj korekty ani nie podmieniaj danych laboratoryjnych.
+
+| Karta | Fikcyjna informacja na wydruku | Co przekazać |
+| --- | --- | --- |
+| KO1 | Dwa zestawienia dotyczą jednego manewru. W drugim uwzględniono Hb przy wartości należnej; wartość zmierzona nie zmieniła się. | Zmieniło się odniesienie, nie pomiar. Nie opisuj różnicy procentów jako zmiany funkcji między badaniami. |
+| KO2 | Wydruk pokazuje pomiar nieskorygowany i pomiar dostosowany do ciśnienia barometrycznego. | Zachowaj osobne etykiety; nie nazwij tej różnicy korektą Hb. |
+| KO3 | Raport podaje datę DLCO i zapis „Hb uwzględniono”, ale nie podaje daty wyniku Hb. | Odnotuj, co podano, i czego brakuje. Nie przypisuj Hb daty badania DLCO. |
+| KO4 | W skróconej notatce jest „DLCO po korekcie”, bez wskazania, która wartość została dostosowana. | Nie zamieniaj skrótu na stwierdzenie o hemoglobinie ani o ciśnieniu. Wróć do pełnego raportu. |
+
+**Ćwiczenie:** w [karcie odczytu korekt DLCO (CSV)](materialy/4_6_karta_odczytu_korekt_dlco.csv) wpisz osobno rodzaj korekty, pole wydruku, którego dotyczy, i brakującą informację. Według [standardu ERS/ATS, część o korektach i tabela 4](https://publications.ersnet.org/highwire_display/entity_view/node/536912/full) sposób dostosowania powinien być udokumentowany. To ćwiczenie z lektury raportów, nie przeliczania pomiaru ani klasyfikowania pacjenta na podstawie fikcyjnych danych.
+
 ## 4.6.4. Materiały audiowizualne i źródła internetowe
 
 [Omówienie standardu interpretacyjnego ERS/ATS](https://channel.ersnet.org/media-241-ersats-technical-standard-on-interpretive-strategies-for-routine-lung-function-tests), ERS Respiratory Channel, anglojęzyczna strona wydawcy. 6 XII 2026 potwierdzono tytuł i powiązanie z publikacją [2]. Nie potwierdzono odtwarzania, napisów ani praw do ponownego użycia. Zadanie nie wymaga nagrania: równoważny materiał stanowią tabela i opis procesu powyżej oraz rycina 11 w standardzie [2], bez kopiowania grafiki.
