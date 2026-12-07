@@ -461,6 +461,19 @@ Wersja sprawdzająca pracę samodzielną: poproś o poprawę innego zdania z ide
 
 **Ćwiczenie:** w [karcie Liturgii Godzin (CSV)](assets/02_05_karta_liturgii_godzin.csv) zapisz słowo-klucz, podany punkt i granicę wniosku. Zakończ zdaniem wyjaśniającym, dlaczego samo określenie pory modlitwy nie pozwala ustalić jej rodzaju. Ćwiczenie nie ustala obowiązków wynikających z urzędu, święceń ani przynależności do konkretnej wspólnoty.
 
+### 4.20. Miejsce celebracji a zgromadzenie
+
+**Cel:** wyjaśnić związek wspólnoty i miejsca celebracji bez utożsamiania duchowej świątyni z budynkiem. [KKK 1179–1181](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1/iv_where_is_the_liturgy_celebrated.html) mówi, że kult Nowego Przymierza nie jest przywiązany wyłącznie do jednego miejsca. Jednocześnie widzialny kościół jest domem modlitwy i znakiem zgromadzonej wspólnoty, a nie tylko salą zebrań. [KKK 1182–1184](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1/iv_where_is_the_liturgy_celebrated.html) pomaga osobno nazwać funkcję ołtarza, tabernakulum i ambony.
+
+| Karta | KKK | Fikcyjna sytuacja | Odczyt |
+| --- | --- | --- | --- |
+| ML1 | 1179 | Grupa utożsamia duchową świątynię wyłącznie z murami kościoła. | Odróżnij zgromadzony Lud Boży i ciało zmartwychwstałego Chrystusa od materialnego budynku. |
+| ML2 | 1180–1181 | Ktoś wnioskuje, że skoro kult nie jest przywiązany wyłącznie do jednego miejsca, budynek kościoła jest tylko salą zebrań. | Wskaż znaczenie kościoła jako domu modlitwy i miejsca zgromadzenia. Dwie tezy się nie wykluczają. |
+| ML3 | 1182–1183 | Prowadzący uznaje ołtarz i tabernakulum za dwa określenia tej samej rzeczy. | Odróżnij ołtarz związany z celebracją od tabernakulum, gdzie przechowuje się Najświętszy Sakrament. |
+| ML4 | 1184 | W opisie wnętrza nazwano ambonę dowolnym stanowiskiem do ogłoszeń. | Wyjaśnij jej związek z głoszeniem słowa Bożego. Nie rozstrzygaj w tym ćwiczeniu, kto i kiedy może z niej korzystać. |
+
+**Ćwiczenie:** w [karcie miejsca liturgii (CSV)](assets/02_05_karta_miejsca_liturgii.csv) zapisz właściwe pojęcie, numer punktu i wniosek, którego tekst nie uzasadnia. W ostatnim zdaniu rozróżnij znaczenie teologiczne miejsca od decyzji regulowanej porządkiem konkretnej celebracji. Ćwiczenie nie udziela upoważnienia do wykonywania posług ani do wybierania miejsca celebracji.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciola_katolickiego.md) zawiera już materiał Vatican News o rocznicy Katechizmu; w 2.5 użyj go pomocniczo do rozpoznania gatunku, **nie licz jako nowego filmu**. Metadane wydawcy potwierdzono w poprzednim przebiegu, nie potwierdzono odtwarzania i napisów. Alternatywa: `Fidei depositum` nr 3 oraz KKK 13–17. Uczestnik odpowiada na pytanie o cztery powiązane części na podstawie tych tekstów, nie na podstawie opisu filmu ani daty obchodów. Poniżej podano odrębne pomoce dla poszczególnych pracowni.
