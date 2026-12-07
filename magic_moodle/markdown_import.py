@@ -65,10 +65,14 @@ def _source_lines(text: str) -> list[str]:
 
 
 def _book_label_tokens(children: Iterable[Token]) -> Iterator[Token]:
-    """Make image text alternatives available without keeping image URLs."""
+    """Flatten image alternatives and basic inline HTML formatting in Book labels."""
     for child in children:
         if child.type == "image":
             yield from _book_label_tokens(child.children or ())
+        elif child.type == "html_inline" and re.fullmatch(r"</?(?:em|strong|b|i)\s*>", child.content, re.I):
+            continue
+        elif child.type == "html_inline" and re.fullmatch(r"<br\s*/?>", child.content, re.I):
+            yield Token("hardbreak", "br", 0)
         else:
             yield child
 

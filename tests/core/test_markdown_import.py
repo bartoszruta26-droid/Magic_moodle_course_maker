@@ -1076,3 +1076,16 @@ def test_loader_reports_duplicate_normalized_section_identity(tmp_path, declared
     second.write_text("id: '8'\nname: Historia\n", encoding="utf-8")
     course = load_course(root)
     assert [(s.id, s.name) for s in course.sections] == [("7", "Historia"), ("8", "Historia")]
+
+def test_book_label_keeps_visible_text_from_inline_emphasis_and_break():
+    source = "Wstęp.\r\n\r\n## <em>Pierwszy</em> <strong>krok</strong><br />i sprawdzenie\r\n\r\nTreść.\r\n"
+    parts = split_markdown_chapters(source, "Temat")
+    assert [title for title, _, _ in parts] == ["Temat", "Pierwszy krok i sprawdzenie"]
+    assert "".join(body for _, body, _ in parts) == source
+
+
+def test_book_label_does_not_remove_escaped_html_literal():
+    source = "Przed.\n\n## \\<em> jako przykład\n\nTreść.\n"
+    parts = split_markdown_chapters(source, "Temat")
+    assert parts[1][0] == "<em> jako przykład"
+    assert "".join(body for _, body, _ in parts) == source
