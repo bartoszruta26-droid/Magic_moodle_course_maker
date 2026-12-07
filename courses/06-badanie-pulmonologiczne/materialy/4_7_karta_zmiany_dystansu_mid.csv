@@ -1,0 +1,5 @@
+"karta","dane_fikcyjne","odczyt"
+"MD1","Średnia zmiana w grupie dorosłych z przewlekłą chorobą oddechową wynosi +32 m. Metodykę ujednolicono; raport podaje przedział obejmujący wartości zarówno poniżej, jak i powyżej 30 m.","Punktowe oszacowanie jest nieco większe niż 30 m, lecz przedział zawiera zmiany po obu stronach tej wartości."
+"MD2","Jedna osoba ma +32 m, ale odnotowano zmianę układu trasy.","Nie orzekaj poprawy na podstawie samego przekroczenia 30 m. Najpierw uwzględnij zmianę warunków i ograniczenia oszacowania grupowego."
+"MD3","Raport podaje +28 m średnio i nazywa ten wynik dowodem braku efektu.","Nie utożsamiaj wartości poniżej przybliżonej różnicy istotnej z zerem efektu. Sprawdź niepewność i kontekst."
+"MD4","Ktoś stosuje wartość 30 m do krótszego testu o innym protokole tylko dlatego, że oba wyniki zapisano w metrach.","Nie przenoś wartości między narzędziami ani populacjami bez weryfikacji."

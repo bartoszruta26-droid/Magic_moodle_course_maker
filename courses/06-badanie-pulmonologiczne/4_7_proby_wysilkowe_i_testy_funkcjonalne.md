@@ -258,6 +258,19 @@ W stanowisku ERS [2] oceny odczuwanej duszności i zmęczenia nóg są odrębnym
 
 **Debriefing:** w [karcie zachęt 6MWT (CSV)](materialy/4_7_karta_zachet_6mwt.csv) wpisz informację z każdego raportu oddzielnie. Rozróżnij stwierdzoną zgodność, różnicę i brak wystarczających danych. Zachowaj dystanse, ale nie próbuj przeliczać wyniku na hipotetyczny dystans bez zachęty ani ustalać przyczyny zmiany tylko na tej podstawie.
 
+### 4.7.3.16. Minimalna istotna różnica nie jest progiem rozpoznania
+
+**Cel:** odróżnić oszacowanie minimalnej istotnej zmiany dystansu 6MWT (MID) od progu rozpoznania, błędu pomiaru lub indywidualnej oceny poprawy. [Standard ERS/ATS dla dorosłych z przewlekłymi chorobami układu oddechowego](https://publications.ersnet.org/index.php/content/erj/44/6/1428) omawia wartość około 30 m. Autorzy wskazują, że większość tych oszacowań opiera się na danych grupowych i najlepiej służy interpretacji zmian średnich. Nie oznacza to automatycznej decyzji dla pojedynczej osoby ani dla innego protokołu.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| MD1 | Średnia zmiana w grupie dorosłych z przewlekłą chorobą oddechową wynosi +32 m. Metodykę ujednolicono; raport podaje przedział obejmujący wartości zarówno poniżej, jak i powyżej 30 m. | Punktowe oszacowanie jest nieco większe niż 30 m, lecz przedział zawiera zmiany po obu stronach tej wartości. |
+| MD2 | Jedna osoba ma +32 m, ale odnotowano zmianę układu trasy. | Nie orzekaj poprawy na podstawie samego przekroczenia 30 m. Najpierw uwzględnij zmianę warunków i ograniczenia oszacowania grupowego. |
+| MD3 | Raport podaje +28 m średnio i nazywa ten wynik dowodem braku efektu. | Nie utożsamiaj wartości poniżej przybliżonej różnicy istotnej z zerem efektu. Sprawdź niepewność i kontekst. |
+| MD4 | Ktoś stosuje wartość 30 m do krótszego testu o innym protokole tylko dlatego, że oba wyniki zapisano w metrach. | Nie przenoś wartości między narzędziami ani populacjami bez weryfikacji. |
+
+**Debriefing:** w [karcie zmiany dystansu (CSV)](materialy/4_7_karta_zmiany_dystansu_mid.csv) odnotuj, czy raport dotyczy grupy czy jednej osoby, czy warunki były zgodne i czy podano niepewność. Nie wyprowadzaj z wartości MID progu kwalifikacji, definicji poprawy pojedynczej osoby ani dowodu skuteczności leczenia.
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.
