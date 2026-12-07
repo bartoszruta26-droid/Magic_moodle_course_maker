@@ -1205,3 +1205,33 @@ def test_book_export_respects_legacy_chapter_id_alias_before_reexport(tmp_path):
             export([first, {**conflicting, **duplicate}])
         assert destination.read_bytes() == baseline
         assert not list(tmp_path.glob(".manifest.json.*.tmp"))
+
+
+def test_reexport_rejects_malformed_book_chapter_ids_without_replacing_snapshot(tmp_path):
+    import pytest
+    import yaml
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    config = book / "book.yaml"
+    destination = tmp_path / "manifest.json"
+
+    def export(identity):
+        chapter = {"title": "Wstęp", "content": "Treść fikcyjna", **identity}
+        config.write_text(yaml.safe_dump({"book": {"chapters": [chapter]}}), encoding="utf-8")
+        export_course_json(load_course(source), destination)
+
+    export({"source_id": " Ab.c_01-2 "})
+    baseline = destination.read_bytes()
+    activity = json.loads(baseline)["sections"][0]["activities"][0]
+    assert activity["resource"]["chapters"][0]["source_id"] == " Ab.c_01-2 "
+    for identity in ({"source_id": ""}, {"id": 7}, {"source_id": "krok 1"},
+                     {"id": "ą"}, {"source_id": "x" * 101}):
+        with pytest.raises(ValueError, match=r"source_id rozdziału nr 1"):
+            export(identity)
+        assert destination.read_bytes() == baseline
+        assert not list(tmp_path.glob(".manifest.json.*.tmp"))
+    export({})
+    activity = json.loads(destination.read_bytes())["sections"][0]["activities"][0]
+    assert "source_id" not in activity["resource"]["chapters"][0]

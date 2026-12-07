@@ -70,8 +70,14 @@ def _require_export_content(activity: Activity) -> None:
             # Apply the same alias precedence as the publish planner without
             # rewriting either field or inventing explicit IDs from titles.
             explicit_id = chapter.get("source_id", chapter.get("id"))
-            if isinstance(explicit_id, str) and explicit_id.strip():
-                source_key = explicit_id.strip()
+            if explicit_id is not None:
+                source_key = explicit_id.strip() if isinstance(explicit_id, str) else ""
+                if (not 1 <= len(source_key) <= 100
+                        or not all(ch.isascii() and (ch.isalnum() or ch in "._-") for ch in source_key)):
+                    raise ValueError(
+                        f"Książka {activity.ref!r}: source_id rozdziału nr {index} musi mieć 1–100 "
+                        "znaków ASCII (litery, cyfry, kropki, myślniki lub podkreślenia)."
+                    )
                 if source_key in chapter_source_ids:
                     raise ValueError(f"Książka {activity.ref!r}: powtórzony source_id rozdziału {source_key!r}.")
                 chapter_source_ids.add(source_key)
