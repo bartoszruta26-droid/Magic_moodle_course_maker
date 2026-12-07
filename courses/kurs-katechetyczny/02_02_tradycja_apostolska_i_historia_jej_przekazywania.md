@@ -434,6 +434,33 @@ Otwórz [autorską kartę CSV](assets/02_02_karta_porownania_kanonu.csv) lub sko
 
 **Klucz wspólny:** wskaż, kto twierdzi, o jakiej epoce i w jakim dokumencie mówi. Jest dopuszczalne, że dwa współczesne źródła używają słowa „nicejski” dla podobnej tradycji, ale odpowiadają na różne pytania. Nie traktuj porównania jako głosowania nad treścią wiary. Nie wymagaj deklaracji konfesyjnej uczestnika, sprawdź tylko dokładność przypisania.
 
+## 19. Jeden depozyt i zadanie jego interpretacji: warsztat z *Dei Verbum* 10
+
+Uczestnik odróżnia **to, co Kościołowi powierzono**, od **tego, do kogo należy autentyczne wyjaśnianie**. W [konstytucji soborowej *Dei Verbum*, nr 10](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) pierwszy akapit opisuje jeden depozyt słowa Bożego: Pismo Święte i świętą Tradycję. Mówi także o wspólnym trwaniu wiernych i pasterzy w wierze (por. Dz 2,42). Drugi akapit przypisuje autentyczną interpretację słowa spisanego lub przekazanego żywemu Urzędowi Nauczycielskiemu Kościoła. Urząd służy słowu: słucha go, strzeże i objaśnia to, co otrzymał. Trzeci akapit łączy Pismo, Tradycję i urząd, nie zrównując ich ról. Tu „autentyczna interpretacja” oznacza zadanie sprawowane z upoważnienia, a nie cechę każdej szczerej lub trafnej lektury.
+
+```mermaid
+flowchart TD
+    P["Pismo Święte"] --> D["Jeden depozyt słowa Bożego"]
+    T["Święta Tradycja"] --> D
+    M["Żywy Urząd Nauczycielski"] -->|słucha, strzeże, objaśnia| D
+    W["Wierni z pasterzami"] -->|trwają, wyznają i żyją wiarą| D
+```
+
+Schemat pokazuje różne związki z jednym depozytem. Nie przedstawia kolejnych etapów powstawania Objawienia ani hierarchii źródeł.
+
+### 19.1. Jak poprawić cztery zdania z fikcyjnego konspektu
+
+Najpierw przeczytaj nr 10 i zaznacz miejsce, które pozwala sprawdzić dane zdanie. Dopiero potem zaproponuj korektę. W parze jedna osoba broni odczytania, druga wskazuje, czego ustęp jeszcze nie rozstrzyga. Przygotuj osobne zdanie dla kursanta i notę źródłową dla prowadzącego.
+
+| ID | Zdanie do oceny | Co poprawić |
+| --- | --- | --- |
+| DP-1 | Trzy niezależne źródła: Pismo, Tradycja i Magisterium. | Rozróżnij jeden depozyt od urzędu autentycznie go interpretującego. |
+| DP-2 | Jeśli Kościół wyjaśnił dawną naukę nowym terminem, objawił nową prawdę. | Oddziel zmianę sposobu sformułowania od treści przekazywanej. |
+| DP-3 | Skoro interpretacja należy do Urzędu Nauczycielskiego, wierni tylko odbierają informacje. | Odróżnij autentyczną interpretację od wspólnego trwania, wyznawania i życia wiarą. |
+| DP-4 | Komentarz katechety pod cytatem należy czytać jako wypowiedź Magisterium. | Oznacz cytat, własne objaśnienie i konsekwencję dla zajęć. |
+
+**Klucz do omówienia.** W DP-1 dopisz, że trzeci akapit mówi o więzi, nie o trzeciej części depozytu. W DP-2 porównaj sens sformułowań, zanim ocenisz nowość; patrz § 3 i *Dei Verbum* 8. W DP-3 wymień przynajmniej jeden konkretny sposób uczestnictwa z Dz 2,42 przywołanych w nr 10, bez przypisywania wszystkim tej samej funkcji. W DP-4 sprawdź, gdzie kończy się głos źródła, a zaczyna metoda lub przykład autora konspektu. Ocena (0–3): po punkcie za trafny ustęp, poprawne rozróżnienie ról i sformułowanie granicy wniosku. Zob. [karta pracy CSV](assets/02_02_karta_dei_verbum_10.csv). To ćwiczenie opisuje nauczanie katolickie; nie przypisuje go innym tradycjom chrześcijańskim.
+
 ## Sprawdzenie wiedzy
 
 [20 pytań GIFT z informacją zwrotną](question-bank/02_02.gift). Rozpoznanie poprawnej odpowiedzi jest ćwiczeniem wstępnym. Pełne uzasadnienie na źródłach jest oceniane niezależnie w warsztatach.

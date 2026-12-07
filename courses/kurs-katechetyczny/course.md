@@ -76,7 +76,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.2. Tradycja apostolska i historia jej przekazywania
 - Plik: `02_02_tradycja_apostolska_i_historia_jej_przekazywania.md`
-- Status: wersja robocza, 78 612 znaków, 15 tabel, 10 odrębnych filmów z potwierdzonymi metadanymi. Zadania z Angelicum, WCC i wykładu o Ireneuszu. Jedna próba odtwarzania pozostała na 0:00; zadania mają odpowiedniki tekstowe. 40 źródeł i 20 GIFT. Pełna recenzja i Moodle otwarte. [GIFT](question-bank/02_02.gift) · [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md) · [Karta ćwiczeń CSV](assets/02_02_karta_porownania_kanonu.csv).
+- Status: wersja robocza, 81 576 znaków, 16 tabel, 10 odrębnych filmów z potwierdzonymi metadanymi. Zadania z Angelicum, WCC i wykładu o Ireneuszu. Jedna próba odtwarzania pozostała na 0:00; zadania mają odpowiedniki tekstowe. 40 źródeł i 20 GIFT. § 19: cztery zadania o jednym depozycie wiary i zadaniu interpretacji, na podstawie DV 10. Pełna recenzja i Moodle otwarte. [GIFT](question-bank/02_02.gift) · [Materiał](02_02_tradycja_apostolska_i_historia_jej_przekazywania.md) · [Karta ćwiczeń CSV](assets/02_02_karta_porownania_kanonu.csv). · [Karta DV 10](assets/02_02_karta_dei_verbum_10.csv).
 
 #### 2.3. Magisterium Kościoła katolickiego
 - Plik: `02_03_magisterium_kosciola_katolickiego.md`
