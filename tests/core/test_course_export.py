@@ -1046,3 +1046,26 @@ def test_export_requires_section_and_activity_models_without_replacing_manifest(
 
     variant = replace(course, sections=[replace(section, activities=list(section.activities))])
     assert export_course_json(variant, target).read_bytes() == initial
+
+
+def test_export_requires_one_attachment_per_file_activity(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    source = tmp_path / "source"
+    attachment = _source_with_file_activity(source, "file")
+    attachment.write_bytes(b"synthetic A")
+    course = load_course(source)
+    section = course.sections[0]
+    activity = section.activities[0]
+    destination = tmp_path / "manifest.json"
+    export_course_json(course, destination)
+    baseline = destination.read_bytes()
+    assert json.loads(baseline)["sections"][0]["activities"][0]["content"] == activity.content
+
+    invalid = replace(activity, content={**activity.content, "second.bin": "Qg=="})
+    snapshot = replace(course, sections=(replace(section, activities=(invalid,)),))
+    with pytest.raises(ValueError, match=r"attachment\.bin.*dokładnie jeden"):
+        export_course_json(snapshot, destination)
+    assert destination.read_bytes() == baseline
+    assert not list(tmp_path.glob(".manifest.json.*.tmp"))

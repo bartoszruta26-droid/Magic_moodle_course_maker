@@ -100,8 +100,11 @@ def _require_export_content(activity: Activity) -> None:
             raise ValueError(f"Odnośnik {activity.ref!r}: brak adresu.")
     elif activity.kind in {"page", "label"} and not activity.content:
         raise ValueError(f"Aktywność {activity.ref!r}: brak treści strony lub etykiety.")
-    elif activity.kind == "file" and not activity.content:
-        raise ValueError(f"Zasób {activity.ref!r}: brak zawartości załącznika.")
+    elif activity.kind == "file":
+        if not activity.content:
+            raise ValueError(f"Zasób {activity.ref!r}: brak zawartości załącznika.")
+        if len(activity.content) != 1:
+            raise ValueError(f"Zasób {activity.ref!r}: aktywność musi wskazywać dokładnie jeden plik.")
 
 
 def _normalize_explicit_visibility(mapping: Any, context: str) -> None:
