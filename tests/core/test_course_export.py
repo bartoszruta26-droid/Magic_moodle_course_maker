@@ -1235,3 +1235,26 @@ def test_reexport_rejects_malformed_book_chapter_ids_without_replacing_snapshot(
     export({})
     activity = json.loads(destination.read_bytes())["sections"][0]["activities"][0]
     assert "source_id" not in activity["resource"]["chapters"][0]
+
+
+def test_reexport_rejects_unclosed_gift_without_replacing_manifest(tmp_path):
+    import pytest
+
+    source = tmp_path / "source"
+    quiz = _source_with_file_activity(source, "quiz")
+    quiz.mkdir()
+    (quiz / "quiz.yaml").write_text("questions_file: synthetic.GIFT\n", encoding="utf-8")
+    questions = quiz / "synthetic.GIFT"
+    valid = "// ćwiczenie syntetyczne\r\n::fixt::Czy to fikcja? {=Tak ~Nie}\r\n"
+    questions.write_bytes(valid.encode("utf-8"))
+    output = tmp_path / "existing.json"
+    export_course_json(load_course(source), output)
+    baseline = output.read_bytes()
+    assert json.loads(baseline)["sections"][0]["activities"][0]["content"]["synthetic.GIFT"] == valid
+
+    broken = valid.replace(" ~Nie}", " ~Nie")
+    questions.write_bytes(broken.encode("utf-8"))
+    with pytest.raises(ValueError, match="błąd składni pliku GIFT"):
+        export_course_json(load_course(source), output)
+    assert output.read_bytes() == baseline
+    assert not list(tmp_path.glob(".existing.json.*.tmp"))

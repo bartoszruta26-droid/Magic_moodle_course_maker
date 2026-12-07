@@ -11,6 +11,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any
 
+from .gift import GiftParseError, LEGACY_MED10_COURSE, parse_gift
 from .io_utils import atomic_write_text
 from .models import Activity, Course, Section
 
@@ -41,7 +42,7 @@ def _json_value(value: Any) -> Any:
     raise TypeError(f"Nieobsługiwany typ danych w manifeście: {type(value).__name__}")
 
 
-def _require_export_content(activity: Activity) -> None:
+def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
     """Refuse partial snapshots of learning material."""
     if activity.kind == "book":
         chapters = activity.resource.get("chapters")
@@ -89,11 +90,20 @@ def _require_export_content(activity: Activity) -> None:
         # Detect a placeholder without normalizing the content stored in the manifest.
         if not isinstance(source, str) or not source.lstrip("\ufeff").strip():
             raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
-        if Path(ref).suffix.casefold() == ".gift" and not any(
-            line and not line.startswith(("//", "$CATEGORY:"))
-            for line in (line.strip() for line in source.lstrip("\ufeff").splitlines())
-        ):
-            raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
+        if Path(ref).suffix.casefold() == ".gift":
+            if not any(
+                line and not line.startswith(("//", "$CATEGORY:"))
+                for line in (line.strip() for line in source.lstrip("\ufeff").splitlines())
+            ):
+                raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
+            try:
+                # Parse only for verification. The JSON retains source line endings,
+                # comments and exact text; scoring and publish limits are separate.
+                bank = parse_gift(source.lstrip("\ufeff"), source_name=ref, legacy_med10=legacy_med10)
+            except GiftParseError as exc:
+                raise ValueError(f"Quiz {activity.ref!r}: błąd składni pliku GIFT.") from exc
+            if not bank.questions:
+                raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
     elif activity.kind == "assignment" and "markdown_file" in activity.resource:
         ref = activity.resource["markdown_file"]
         if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
@@ -131,7 +141,7 @@ def _normalize_explicit_visibility(mapping: Any, context: str) -> None:
         mapping["visible"] = int(visible)
 
 
-def _activity_manifest(activity: Activity) -> dict[str, Any]:
+def _activity_manifest(activity: Activity, *, legacy_med10: bool) -> dict[str, Any]:
     for field in ("config", "resource"):
         if not isinstance(getattr(activity, field), dict):
             raise ValueError(f"Aktywność {activity.ref!r}: pole {field!r} musi być obiektem.")
@@ -140,7 +150,7 @@ def _activity_manifest(activity: Activity) -> dict[str, Any]:
         for ref, text in activity.content.items()
     ):
         raise ValueError(f"Aktywność {activity.ref!r}: nazwy źródeł i ich treść muszą być tekstem; nazwy nie mogą być puste.")
-    _require_export_content(activity)
+    _require_export_content(activity, legacy_med10=legacy_med10)
     config = _json_value(activity.config)
     _normalize_explicit_visibility(config, f"Aktywność {activity.ref!r}")
     return {
@@ -203,6 +213,7 @@ def course_manifest(course: Course) -> dict[str, Any]:
     if "course" in course.metadata and not isinstance(course.metadata["course"], dict):
         raise ValueError("course.metadata.course musi być obiektem.")
     metadata = _json_value(course.metadata)
+    legacy_med10 = course.root.name == LEGACY_MED10_COURSE
     _normalize_explicit_visibility(metadata.get("course"), f"Kurs {course.short_name!r}")
     return {
         "format": FORMAT,
@@ -219,7 +230,7 @@ def course_manifest(course: Course) -> dict[str, Any]:
                 "name": section.name,
                 **({"visible": section.visible} if section.visible is not None else {}),
                 **({"summary_markdown": section.summary_markdown} if section.summary_markdown is not None else {}),
-                "activities": [_activity_manifest(item) for item in section.activities],
+                "activities": [_activity_manifest(item, legacy_med10=legacy_med10) for item in section.activities],
             }
             for section in course.sections
         ],
