@@ -1,0 +1,5 @@
+id,przekaz,zweryfikowane_zrodlo,nastepna_kontrola,ograniczenie
+PRV1,Wynik potwierdzony,Preprint v1,Sprawdź odnośnik do publikacji i oznacz status,Nie potwierdzono recenzji czasopisma
+PRV2,Dawny wynik bez niepewności,Preprint i powiązany artykuł,Porównaj wynik populację i przedziały,Nie licz wersji jako odrębnych badań
+PRV3,Trzy portale donoszą o efekcie,Wspólny komunikat prasowy oparty na preprincie,Sprawdź identyfikator pierwotnego tekstu,Liczba powtórzeń nie potwierdza wyniku
+PRV4,Autorzy opublikowali to później,Podobny artykuł z innym badaniem,Porównaj rejestrację i uczestników,Nie można przypisać późniejszego DOI

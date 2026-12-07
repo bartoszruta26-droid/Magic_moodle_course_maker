@@ -593,6 +593,21 @@ flowchart TD
  E --> G
 ```
 
+### 1.7.44.1. Którą wersję badania cytuje post?
+
+**Cel:** odróżnić informację o wyniku wstępnym od sprawdzonego cytowania publikacji końcowej. Preprint to udostępniony publicznie tekst, który nie jest przez sam fakt umieszczenia w repozytorium publikacją po recenzji czasopisma. [ICMJE](https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html) zaleca identyfikować cytowany preprint jako taki oraz łączyć go z późniejszym artykułem, jeśli ten rzeczywiście powstał. Obecność DOI ułatwia znalezienie tekstu, ale nie świadczy o jego recenzji ani jakości metod. Z kolei recenzja czasopisma nie zastępuje krytycznej oceny metod i wyniku.
+
+| Karta | Ślad źródłowy w fikcyjnym przykładzie | Co wpisać w notatce |
+| --- | --- | --- |
+| PRV1 | Post nazywa wynik „potwierdzonym”, ale prowadzi do preprintu v1 i nie wskazuje publikacji końcowej. | Zapisz rodzaj źródła, wersję i datę sprawdzenia. Uczciwy wniosek: zweryfikowano źródło twierdzenia, nie potwierdzono publikacji po recenzji. |
+| PRV2 | Serwer odsyła do artykułu o tym samym badaniu. W artykule główny wynik ma szerszy przedział ufności niż w preprincie, a post tę niepewność pomija. | Porównaj definicję wyniku, populację analizy i przedziały w obu tekstach. W razie zgodności zakresu opisz wynik z aktualnego artykułu wraz z niepewnością; nie przenoś starego wniosku bez sprawdzenia. |
+| PRV3 | Nagłówek linkuje do komunikatu prasowego, który korzysta z preprintu. Dwa portale kopiują ten sam przekaz. | To nie są trzy niezależne potwierdzenia. Odnotuj łańcuch źródeł i wróć do wersji badania przytoczonej w komunikacie. |
+| PRV4 | Znaleziono późniejszy artykuł tej samej grupy, ale jego identyfikator badania i uczestnicy są inni. | Nie przypisuj późniejszego DOI do preprintu przez podobieństwo tytułu lub autorów. Powiązanie pozostaje niepotwierdzone. |
+
+**Ćwiczenie:** [cztery karty wersji publikacji (CSV)](media/1_7_karta_preprintu_i_artykulu.csv). Dla każdej karty zapisz: co obiecuje przekaz, co można odczytać z linku oraz pierwszą niewykonaną kontrolę. W PRV2 wskaż zmianę między wersjami, zamiast liczyć obie jako dwa badania (§ 1.7.28.1). Jeśli po sprawdzeniu nie można ustalić statusu tekstu, wpisz „status niepotwierdzony” zamiast „brak recenzji”. Jeżeli po publikacji pojawiła się korekta lub wycofanie, zastosuj odrębną procedurę z § 1.7.45.1. Karty nie opisują rzeczywistych badań ani zaleceń leczenia.
+
+**Źródło metodyczne:** International Committee of Medical Journal Editors. Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals. Overlapping Publications, część „Preprints” [Internet]. [ICMJE](https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html); odczyt 7 XII 2026. To zalecenia komunikacji wydawniczej, nie metoda oceny wielkości efektu.
+
 ## 1.7.45. Etyka i integralność badań
 
 Fabrykowanie danych, fałszowanie wyników i plagiat naruszają integralność naukową. Równie ważne jest ujawnienie odstępstw od protokołu, konfliktów interesów i ograniczeń. Badania z udziałem ludzi wymagają odpowiednich zabezpieczeń, świadomej zgody i oceny etycznej zgodnie z właściwymi przepisami. Nie wolno przedstawiać nieformalnego eksperymentowania na pacjentach jako rutynowej opieki.
