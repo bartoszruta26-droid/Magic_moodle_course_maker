@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-07T11:33:05.946Z",
+  "lastUpdatedUtc": "2026-12-07T12:31:25.718Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "da1fe37aa19cbe032282550474efbacaeb72352a",
+  "verifiedContentHead": "69017e860c41640b0c321975e11f4cbcddb01e2b",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6.11",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "86d6d49d5f8de731e0c4c888b85839707e238eb4",
+    "baseline": "bb4fc31f1e913303b7cffa2d75c0297ea500681f",
     "baselineCi": "not rerun",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
@@ -73,14 +73,14 @@
         "mediaUnique": "9 YouTube / 1 Vimeo, no double-count of Spanish caption variant"
       },
       "2.5": {
-        "chars": 74301,
-        "beforeBibliography": 65027,
-        "tables": 14,
+        "chars": 76493,
+        "beforeBibliography": 67219,
+        "tables": 15,
         "mermaid": 3,
         "svg": 5,
         "gift": 14,
         "references": 33,
-        "cases": 27,
+        "cases": 31,
         "videos": 6,
         "audio": 4,
         "state": "draft; media metadata target reached, playback and independent review and Moodle outstanding"
@@ -147,11 +147,11 @@
     },
     "contentCi": "not run for this revision",
     "giftValidatedBankScope": "2.5 unchanged; 42 answers and 42 answer feedback entries",
-    "startedAtUtc": "2026-12-07T11:28:36.307Z",
-    "deadlineAtUtc": "2026-12-07T12:03:36.307Z",
+    "startedAtUtc": "2026-12-07T12:28:34.497Z",
+    "deadlineAtUtc": "2026-12-07T13:03:34.497Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1,
-    "lessonLastVerified": "2.5 §4.15; 4 CSV; HTML and GIFT/XML 14/42/42; independent review and Moodle not run"
+    "lessonLastVerified": "2.5 §4.16; four IO CSV cases, HTML and GIFT/XML 14/42/42; independent review and Moodle not run"
   },
   "next": [
     {
@@ -243,7 +243,8 @@
     "73e1543609f6325fefd0f0dbc8d541835a02214c",
     "323ef0bf0ddd35f758041b34e994682597aacb40",
     "a49f4f590ada8ac516f180ea1e57944a027fc9b8",
-    "da1fe37aa19cbe032282550474efbacaeb72352a"
+    "da1fe37aa19cbe032282550474efbacaeb72352a",
+    "69017e860c41640b0c321975e11f4cbcddb01e2b"
   ],
   "references": [
     "course.md",
@@ -254,7 +255,7 @@
   "blobs": {
     "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "a7a1f24f647cc9266298092d1a283ca449b8b1ac",
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "90e2a30cf3172b919d7dd9ab468c30340ce1c5a7",
-    "courses/kurs-katechetyczny/course.md": "4f055ed3b3be109950c73f9c896dfe05e0f52c6e",
+    "courses/kurs-katechetyczny/course.md": "0ed6d7722f6e3e200189189a385b09a1a0881ba6",
     "courses/kurs-katechetyczny/assets/02_08_karta_bloni_1979.csv": "fb12907f063ce7706b31bdb30f0f5f6802174db5",
     "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "6f1dbd8433bfee599efd4c79d990d08c4e205df9",
     "courses/kurs-katechetyczny/assets/02_09_karta_decyzji_spolecznej.csv": "ab8cad7edc8c1da64f80032c3ed4e0c0fd8a82e4",
@@ -286,12 +287,13 @@
     "assets/02_03_karta_przedmiotu_pytania.csv": "dc091e3b419fd929c5f4e48776070f404f16d239",
     "02_04_sobory_powszechne_oraz_dokumenty_synodalne.md": "a39418934679cec42b792291e43c6d61a699cc7e",
     "assets/02_04_karta_hierarchii_prawd.csv": "8396034725f0a59c704f8d0fa12d39a1f57a4a8f",
-    "courses/kurs-katechetyczny/02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md": "81e7da22745dd637101b3811510b389bbbc1c3bf",
+    "courses/kurs-katechetyczny/02_05_katechizm_kosciola_katolickiego_i_jego_cztery_czesci.md": "355e84b592a8e212bdec7f8e7b0c3628376ad6e5",
     "courses/kurs-katechetyczny/assets/02_05_karta_od_skrotu_do_zrodla.csv": "1434e29e10ce9118f19a4a79410c38e6cce21679",
     "courses/kurs-katechetyczny/assets/02_05_karta_slowa_i_czynnosci.csv": "a9298aa7b9ddc4d7f2beff892498e2f09ab3e535",
     "courses/kurs-katechetyczny/assets/02_05_karta_kontekstu_znaku.csv": "55a682111d235dbec1d40caf20399787de1cf2e3",
-    "courses/kurs-katechetyczny/assets/02_05_karta_funkcji_spiewu.csv": "62c0479c5f9fa5c2eca6472357a55288e11dbd3e"
+    "courses/kurs-katechetyczny/assets/02_05_karta_funkcji_spiewu.csv": "62c0479c5f9fa5c2eca6472357a55288e11dbd3e",
+    "courses/kurs-katechetyczny/assets/02_05_karta_obrazu_i_slowa.csv": "ed9d634b6371ee90b16ba2f079c5bbacb0da37ae"
   },
-  "operationKey": "6b11bfd89f108191997f2f618031f9e6:2026-12-07T11:30:00Z",
+  "operationKey": "6b11bfd89f108191997f2f618031f9e6:2026-12-07T12:30:00Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
