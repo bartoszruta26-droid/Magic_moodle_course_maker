@@ -400,6 +400,19 @@ Wersja sprawdzająca pracę samodzielną: poproś o poprawę innego zdania z ide
 
 **Ćwiczenie:** uzupełnij [kartę do ćwiczenia (CSV)](assets/02_05_karta_kontekstu_znaku.csv). W parach uzasadnij jedną odpowiedź numerem KKK i jednym konkretnym szczegółem scenariusza. Polskie opisy są omówieniem tekstu, nie tłumaczeniem urzędowym. Przypadki są fikcyjne; nie są instrukcją sprawowania obrzędu.
 
+### 4.15. Śpiew w liturgii: oceń funkcję, nie tylko wykonanie
+
+**Cel:** rozróżnić piękno, udział zgromadzenia i związek śpiewu z konkretną czynnością liturgiczną. [KKK 1156–1158](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1/ii_how_is_the_liturgy_celebrated.html) ujmuje muzykę jako znak, który służy celebracji. W pkt 1157 znaczenie mają piękno wyrażające modlitwę, udział zgromadzenia w przewidzianych momentach i uroczysty charakter celebracji. Punkt 1158 łączy bogactwo kultur z harmonią śpiewu, słów i czynności oraz wymaga zgodności tekstów z nauczaniem katolickim. Nie jest to lista zatwierdzonych utworów.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie do zapisania |
+| --- | --- | --- |
+| SL1 | Kandydat ma dopracowaną melodię, ale słowa są niezrozumiałe dla zgromadzenia. | Oceń osobno jakość muzyczną i funkcję modlitewną. Zapytaj, czy słowa, melodia i sposób wykonania wspierają rozumienie. |
+| SL2 | Schola przejmuje także odpowiedź przewidzianą do śpiewu całego zgromadzenia. | Odróżnij funkcję scholi od przewidzianej odpowiedzi wiernych. Kryterium dotyczy udziału w stosownych momentach, nie śpiewania wszystkiego przez wszystkich. |
+| SL3 | Wariant melodii wywodzi się z miejscowej tradycji; tekst został dowolnie zmieniony. | Doceń kontekst kulturowy i sprawdź tekst osobno. Samo pochodzenie melodii nie rozstrzyga o zgodności tekstu z nauczaniem ani o użyciu w liturgii. |
+| SL4 | Prowadzący wybiera nagranie, bo dobrze nadaje się do analizy na zajęciach. | Oznacz je jako pomoc dydaktyczną. Użyteczność w klasie nie oznacza dopuszczenia do określonej celebracji. |
+
+**Ćwiczenie:** wypełnij [kartę funkcji śpiewu (CSV)](assets/02_05_karta_funkcji_spiewu.csv). Dla wybranej karty wskaż jedno kryterium KKK i jedną informację, której brakuje przed decyzją. Przykłady nie rozstrzygają o dopuszczeniu repertuaru. W rzeczywistej celebracji stosuje się normy właściwe dla obrządku, miejsca i czynności liturgicznej. Polskie opisy są omówieniem Katechizmu, nie tłumaczeniem urzędowym.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciola_katolickiego.md) zawiera już materiał Vatican News o rocznicy Katechizmu; w 2.5 użyj go pomocniczo do rozpoznania gatunku, **nie licz jako nowego filmu**. Metadane wydawcy potwierdzono w poprzednim przebiegu, nie potwierdzono odtwarzania i napisów. Alternatywa: `Fidei depositum` nr 3 oraz KKK 13–17. Uczestnik odpowiada na pytanie o cztery powiązane części na podstawie tych tekstów, nie na podstawie opisu filmu ani daty obchodów. Poniżej podano odrębne pomoce dla poszczególnych pracowni.
