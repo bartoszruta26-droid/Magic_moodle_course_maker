@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-06T23:34:16.459Z",
+  "lastUpdatedUtc": "2026-12-07T00:29:04.823Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "ab37f0803c64bdb78a521c24d80f8dea6d697807",
+  "verifiedContentHead": "64e5406a975d0780269b54c7e83d2606e2977a3d",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6.11",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "0e3b83a375be12f1f439a26a09a455e98abec329",
+    "baseline": "51e4b15ba1240560d8a6d1c34f92b7a3de33c636",
     "baselineCi": "not rerun",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
@@ -126,23 +126,23 @@
         "audio": 9
       },
       "2.9": {
-        "chars": 44594,
-        "tables": 18,
+        "chars": 47364,
+        "tables": 19,
         "mermaid": 2,
         "mermaidRendered": false,
         "svg": 0,
         "gift": 20,
         "references": 14,
-        "cases": 67,
+        "cases": 71,
         "videos": 0,
         "audio": 1,
-        "state": "partial; §5.16 and four cases verified locally; independent review and Moodle outstanding"
+        "state": "partial; §5.17 and four cases verified locally; independent review and Moodle outstanding"
       }
     },
     "contentCi": "not run for this revision",
     "giftValidatedBankScope": "2.9 only; 60 feedback entries checked; GIFT unchanged",
-    "startedAtUtc": "2026-12-06T23:32:25.071Z",
-    "deadlineAtUtc": "2026-12-07T00:07:25.071Z",
+    "startedAtUtc": "2026-12-07T00:27:51.450Z",
+    "deadlineAtUtc": "2026-12-07T01:02:51.450Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1
   },
@@ -150,7 +150,7 @@
     {
       "id": "KAT-02-09-DRAFT",
       "state": "READY",
-      "work": "2.9 ma 20 GIFT, 10 źródeł i 1 audio z alternatywą PL. §5.11: 4 karty UP o doraźnej pomocy i sprawczości. Następne: niezależna jednostka, recenzja i Moodle; nie dubluj źródeł i nagrań."
+      "work": "§5.17 i cztery karty UD o rzeczywistym udziale w pracy; GIFT 20 bez zmian. Następne: niepowielona jednostka, niezależna recenzja i Moodle; bez powtarzania już zapisanych przypadków."
     },
     {
       "id": "KAT-02-08-DRAFT",
@@ -223,7 +223,9 @@
     "b9f4b2e9e7bd626dbb09d4ee1550f6e599505b5f",
     "15ff592770566551bcd910aa0df93c250ce37ca7",
     "b9ec6f8166079cc576248e75af1c9978f0a2f2c2",
-    "ab37f0803c64bdb78a521c24d80f8dea6d697807"
+    "ab37f0803c64bdb78a521c24d80f8dea6d697807",
+    "7be9b3fbb13848767a617b140be7d3b83cb2d835",
+    "64e5406a975d0780269b54c7e83d2606e2977a3d"
   ],
   "references": [
     "course.md",
@@ -236,7 +238,7 @@
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "d5291e4ad1f0dc7d5142f415ef3c7e7e01d1a5ce",
     "courses/kurs-katechetyczny/course.md": "726f8bbe4e3e7b7ac7f42b5a6e5f1d7c04c267e2",
     "courses/kurs-katechetyczny/assets/02_08_karta_bloni_1979.csv": "fb12907f063ce7706b31bdb30f0f5f6802174db5",
-    "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "e6a6736278e40e768fea6c24e36d2040de9dacf5",
+    "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "81558dbeefd980caac83fa987f24b16153cb4835",
     "courses/kurs-katechetyczny/assets/02_09_karta_decyzji_spolecznej.csv": "ab8cad7edc8c1da64f80032c3ed4e0c0fd8a82e4",
     "courses/kurs-katechetyczny/question-bank/02_09.gift": "796cb83f02dd414e6e36fe985e6aebe63d01cd19",
     "courses/kurs-katechetyczny/assets/02_09_karta_godnosci_pracy.csv": "64a648aa0ba5ce0ec1b1e0e25f85d9a0a7b584fe",
@@ -254,8 +256,9 @@
     "courses/kurs-katechetyczny/assets/02_09_karta_solidarnosci_i_zasad.csv": "65b1b39c78a696b80bd6d2ef3572e58555a87ccb",
     "courses/kurs-katechetyczny/assets/02_09_karta_przyjecia_i_integracji.csv": "0f1debe548f72b22367d392b141f36581743d1da",
     "courses/kurs-katechetyczny/assets/02_09_karta_pamieci_i_odpowiedzialnosci.csv": "5ae9a0e0d635d93ea2ea381f2cd9f5f9d487329b",
-    "courses/kurs-katechetyczny/assets/02_09_karta_dialogu_przed_decyzja.csv": "de5847f82e05fb07f4ce88be870e47f65374d185"
+    "courses/kurs-katechetyczny/assets/02_09_karta_dialogu_przed_decyzja.csv": "de5847f82e05fb07f4ce88be870e47f65374d185",
+    "courses/kurs-katechetyczny/assets/02_09_karta_udzialu_w_pracy.csv": "0fb31b67b43a433cf717835f0360233c92756045"
   },
-  "operationKey": "katecheza:2026-12-06T23:30:00Z",
+  "operationKey": "katecheza:2026-12-07T00:30:00Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
