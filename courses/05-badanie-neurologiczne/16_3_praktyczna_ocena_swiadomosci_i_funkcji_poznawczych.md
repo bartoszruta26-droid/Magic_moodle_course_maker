@@ -420,6 +420,19 @@ W [karcie granicy próby uwagi (CSV)](materialy/16_3_karta_granicy_uwagi_4at.csv
 
 W [karcie do ćwiczenia (CSV)](materialy/16_3_karta_profilu_wyniku_4at.csv) zapisz odczyt i brakujące dane. Porównaj PW1–PW3: w skrócie każda suma wynosi 4, ale przekazanie samej liczby gubi inne informacje potrzebne następnej osobie oceniającej. To cztery fikcyjne zapisy do nauki dokumentacji, nie indywidualna diagnoza ani zastępstwo lokalnej procedury.
 
+#### 8.3.8. Miejsce oceny wpływa na wybór narzędzia
+
+**Cel:** rozróżnić miejsce oceny, dobrane narzędzie i końcowe rozpoznanie. [NICE CG103, pkt 1.6.1–1.6.2](https://www.nice.org.uk/guidance/cg103/chapter/Recommendations#assessment-and-diagnosis) opisuje ocenę dorosłych w objętych wytyczną warunkach szpitalnych i opieki długoterminowej. Przy oznakach sugerujących delirium wskazuje 4AT, z wyjątkiem intensywnej terapii i sali wybudzeń, gdzie wskazuje CAM-ICU lub ICDSC zamiast 4AT. Wskazanie z przesiewu i rozpoznanie nie są równoważne. Tego brytyjskiego zalecenia nie traktuj jako polskiej normy organizacyjnej ani instrukcji samodzielnego prowadzenia badania.
+
+| Karta | Fikcyjna sytuacja | Co można przekazać? |
+| --- | --- | --- |
+| KD1 | Na zwykłym oddziale internistycznym u dorosłej osoby udokumentowano nową zmienność uwagi. | W sytuacji objętej CG103 rozpoznaj wskazanie do oceny 4AT przez kompetentnego pracownika. Nie wpisuj rozpoznania z samego wskazania do oceny. |
+| KD2 | Na oddziale intensywnej terapii odnotowano nowe objawy; w dokumentacji widnieje 4AT z wcześniejszego oddziału. | Przekaż dawny wynik z datą i miejscem. Dla bieżącej oceny na OIT NICE wskazuje CAM-ICU lub ICDSC, nie przeliczenie starszego 4AT. |
+| KD3 | W sali wybudzeń po zabiegu jest potrzeba oceny; nie ustalono, które narzędzie przewiduje miejscowy protokół. | Rozpoznaj kontekst pooperacyjny. W CG103 to samo odstępstwo co w OIT; w ćwiczeniu nie wybieraj narzędzia za zespół. |
+| KD4 | W placówce opieki długoterminowej zapisano wynik 4AT 4 i zakończono notatkę słowami «rozpoznano majaczenie». | Oznacz wynik jako przesiewowy. Według NICE rozpoznanie wymaga oceny przez pracownika ochrony zdrowia z odpowiednią wiedzą. |
+
+**Debriefing:** porównaj KD1 i KD2. Zmieniło się miejsce oceny, nie znaczenie poprzedniego wyniku. Na [karcie kontekstu przesiewu (CSV)](materialy/16_3_karta_kontekstu_przesiewu_delirium.csv) zapisz miejsce, datę, nazwę narzędzia i granicę wniosku. Przy KD4 popraw notatkę tak, aby rozdzielić odczyt 4AT od niezależnego rozpoznania. Brak danych nie jest wynikiem ujemnym. Przypadki nie służą podejmowaniu indywidualnych decyzji klinicznych.
+
 ### 8.4. Od wyniku badania do opisu funkcjonowania (perspektywa ICF)
 
 Krótki wynik przyłóżkowy nie jest opisem życia codziennego. W podejściu ICF WHO odróżnia funkcje i struktury ciała, aktywność oraz uczestnictwo, a także uwzględnia środowisko.¹¹ Na tym warsztacie nie wyznaczamy kwalifikatorów ani nie obliczamy wyniku WHODAS z opisu jednego zdarzenia. Wykorzystujemy ramy ICF do uporządkowania faktów i wskazania, jakiej informacji nadal brakuje.
