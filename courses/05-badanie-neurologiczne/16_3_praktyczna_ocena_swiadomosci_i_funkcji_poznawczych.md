@@ -353,6 +353,21 @@ W czwartej składowej 4AT pytamy o istotną zmianę lub wahania względem stanu 
 
 **Ćwiczenie:** uzupełnij [kartę źródeł stanu wyjściowego (CSV)](materialy/16_3_4at_zrodla_stanu_wyjsciowego.csv) oraz [trzy pytania samokontroli (GIFT)](question-bank/16_3_zrodla_4at.gift). W SW3 zaznacz, kto widział zdarzenie, a kto je tylko przekazał. W SW4 podaj, czego dotyczy każda godzina. W rzeczywistej sytuacji nie opóźniaj zgłoszenia nowych niepokojących objawów do chwili zdobycia wypisu lub rozmowy z opiekunem. Postępuj według lokalnej procedury i swoich kompetencji. Przewodnik angielski objaśnia narzędzie, nie zastępuje polskich zasad organizacji opieki.
 
+#### 8.3.3. Nie mieszaj początku zmiany z jej obecnością w ostatniej dobie
+
+W **czwartej składowej 4AT** przewodnik autorów wskazuje dwa okna dla istotnej zmiany lub wahań względem stanu wyjściowego: pojawienie się w ostatnich **dwóch tygodniach** i obecność potwierdzoną w ostatnich **24 godzinach**. Odnoś je do chwili oceny, a nie do godziny podpisania dokumentu. Poprawna odpowiedź podczas jednej rozmowy nie wyklucza udokumentowanego wahania w ciągu ostatniej doby. W ćwiczeniu nie obliczamy punktów ani rozpoznania.⁵
+
+| Karta | Fikcyjna informacja | Wniosek dotyczący dokumentacji |
+| --- | --- | --- |
+| OCW1 | Zmiana względem opisanego stanu wyjściowego pojawiła się sześć dni temu. Personel widział ten sam objaw rano, dziesięć godzin przed oceną. | Oba przedziały są udokumentowane. Opisz, kto i kiedy zauważył zmianę. |
+| OCW2 | Przejściową zmianę opisano osiem dni temu. Ostatnie potwierdzone wystąpienie było 60 godzin wcześniej; późniejsze obserwacje nie potwierdziły utrzymywania się ani wahań. | Początek mieści się w dwóch tygodniach, ale notatka nie dowodzi obecności zmiany w ostatniej dobie. |
+| OCW3 | Trudności są znane od kilku lat, lecz opisane przez opiekuna nowe, wyraźne wahania zaczęły się trzy dni temu; zaobserwowano je osiem godzin wcześniej. | Oddziel przewlekłe trudności od nowych wahań i ich dwóch okien czasowych. |
+| OCW4 | Wpis utworzony rano mówi jedynie „ostatnio obserwowano zmianę” bez czasu pierwszej lub ostatniej obserwacji. | Nie utożsamiaj czasu wpisu z czasem objawu. Oba przedziały pozostają niepotwierdzone. |
+
+**Jak przeprowadzić odczyt:** zapisz osobno godzinę aktualnej oceny, zgłoszony początek nowej zmiany i czas ostatniej obserwacji tego objawu. Jeśli osie pochodzą od różnych osób, przypisz każdemu twierdzeniu źródło. Świeży wpis może opisywać znacznie wcześniejszy epizod. Brak zapisu z ostatniej doby to brak potwierdzenia, nie dowód braku objawu. Nie wyciągaj wniosków z samej chronologii bez uwzględnienia stanu wyjściowego.
+
+**Ćwiczenie:** [karta dwóch okien czasu 4AT (CSV)](materialy/16_3_karta_okien_czasu_4at.csv). W OCW2 uzasadnij, dlaczego samo spełnienie pierwszego okna nie potwierdza drugiego. W OCW3 napisz dwie osobne linie: o przewlekłych trudnościach oraz o nowych wahaniach. U źródła: [4AT User Guide, składowa 4](https://www.the4at.com/userguide), odczyt 7 XII 2026. Przy podejrzeniu ostrej zmiany w rzeczywistej opiece działaj według lokalnej procedury, nie czekając na uzupełnienie karty. Materiał jest ćwiczeniem z dokumentacji, nie narzędziem samodzielnej diagnozy.
+
 ### 8.4. Od wyniku badania do opisu funkcjonowania (perspektywa ICF)
 
 Krótki wynik przyłóżkowy nie jest opisem życia codziennego. W podejściu ICF WHO odróżnia funkcje i struktury ciała, aktywność oraz uczestnictwo, a także uwzględnia środowisko.¹¹ Na tym warsztacie nie wyznaczamy kwalifikatorów ani nie obliczamy wyniku WHODAS z opisu jednego zdarzenia. Wykorzystujemy ramy ICF do uporządkowania faktów i wskazania, jakiej informacji nadal brakuje.
