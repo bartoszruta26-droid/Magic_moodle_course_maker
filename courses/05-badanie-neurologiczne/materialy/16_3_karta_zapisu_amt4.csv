@@ -1,0 +1,5 @@
+id,sytuacja,punkty_skladowej_2,wniosek
+"AM1","Możliwe było przeprowadzenie oceny; nie zanotowano pomyłki.","0","Nie nazywaj wyniku tej części wykluczeniem majaczenia."
+"AM2","Przeprowadzono ocenę; zanotowano jedną pomyłkę.","1","Opisz jedną pomyłkę, bez łączenia jej ze składową uwagi."
+"AM3","Ocena była możliwa; zanotowano dwie błędne odpowiedzi.","2","Wpisz dwie obserwowane pomyłki, nie nieocenialność."
+"AM4","Przy próbie nie dało się uzyskać odpowiedzi i ocenić orientacji; w opisie podano stan utrudniający wykonanie.","2","Wpisz nieocenialność i jej zaobserwowany powód, nie wymyślaj błędnych odpowiedzi."

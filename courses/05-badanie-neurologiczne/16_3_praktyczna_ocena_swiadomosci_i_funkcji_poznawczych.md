@@ -381,6 +381,19 @@ Pierwsza składowa 4AT dotyczy **czujności podczas badania**, nie wyniku zadań
 
 **Ćwiczenie:** [karta obserwacji czujności (CSV)](materialy/16_3_karta_czujnosci_4at.csv). W CZ2 zapisz zarówno czas, jak i pełny powrót do prawidłowej czujności; w CZ3 odnotuj, co uczestnik faktycznie obserwował, zamiast wnioskować z pojedynczej odpowiedzi. W CZ4 nie wpisuj zera ani nie twórz dodatkowej kategorii punktowej: w tym ćwiczeniu nie ma bieżących danych potrzebnych do odczytu składowej. Zapisuj źródło i godzinę osobno dla obserwacji oraz historii; patrz § 8.3.2–8.3.3. Te przykłady nie obliczają całego 4AT ani nie rozpoznają majaczenia. W realnej opiece wyraźna nowa zmiana wymaga postępowania zgodnego z lokalną procedurą; nie czekaj na uzupełnienie punktacji.
 
+#### 8.3.5. AMT4: dwie pomyłki i brak możliwości oceny to różne obserwacje
+
+W [przewodniku autorów 4AT](https://www.the4at.com/userguide) druga składowa, AMT4, dotyczy krótkiej oceny orientacji. W przeprowadzonej ocenie brak pomyłek ma wartość 0, jedna pomyłka wartość 1, a co najmniej dwie pomyłki wartość 2. Instrukcja przypisuje 2 również wtedy, gdy podjętej próby nie da się ocenić. Nawet przy takiej samej liczbie w rubryce dokumentacja musi zachować **co faktycznie zaobserwowano**. Sam brak wpisu lub brak wskazania, czy próbowano wykonać ocenę, nie dowodzi nieocenialności.⁵
+
+| Karta | Fikcyjna notatka | Punkty składowej 2 | Co przekazać razem z wynikiem |
+| --- | --- | ---: | --- |
+| AM1 | Możliwe było przeprowadzenie oceny; nie zanotowano pomyłki. | 0 | Nie nazywaj wyniku tej części wykluczeniem majaczenia. |
+| AM2 | Przeprowadzono ocenę; zanotowano jedną pomyłkę. | 1 | Opisz jedną pomyłkę, bez łączenia jej ze składową uwagi. |
+| AM3 | Ocena była możliwa; zanotowano dwie błędne odpowiedzi. | 2 | Wpisz dwie obserwowane pomyłki, nie nieocenialność. |
+| AM4 | Przy próbie nie dało się uzyskać odpowiedzi i ocenić orientacji; w opisie podano stan utrudniający wykonanie. | 2 | Wpisz nieocenialność i jej zaobserwowany powód, nie wymyślaj błędnych odpowiedzi. |
+
+**Ćwiczenie:** [karta zapisu AMT4 (CSV)](materialy/16_3_karta_zapisu_amt4.csv). W AM3 i AM4 wpisz taką samą wartość liczbową i dwie różne linie opisu. W AM4 odnotuj warunki komunikacji (np. dostępność wspólnego języka lub wsparcia słuchu) i nie przypisuj przyczyny trudności bez danych. Osobno zaznacz, że składowa uwagi ma własną instrukcję, zob. § 8.3.1. To zadanie z czytania i przekazania dokumentacji. Nie wyprowadza wyniku całego 4AT lub rozpoznania ani nie zastępuje postępowania w rzeczywistej opiece.
+
 ### 8.4. Od wyniku badania do opisu funkcjonowania (perspektywa ICF)
 
 Krótki wynik przyłóżkowy nie jest opisem życia codziennego. W podejściu ICF WHO odróżnia funkcje i struktury ciała, aktywność oraz uczestnictwo, a także uwzględnia środowisko.¹¹ Na tym warsztacie nie wyznaczamy kwalifikatorów ani nie obliczamy wyniku WHODAS z opisu jednego zdarzenia. Wykorzystujemy ramy ICF do uporządkowania faktów i wskazania, jakiej informacji nadal brakuje.
