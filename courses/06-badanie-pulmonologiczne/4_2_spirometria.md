@@ -86,6 +86,21 @@ W tabeli 7 [1] BEV nie może przekraczać **większej** z dwóch wartości: 5% F
 
 **Ćwiczenie:** [karta początku spirometrii (CSV)](materialy/4_2_karta_poczatku_spirometrii.csv). Zapisz identyfikowalną parę danych, granicę jednego kryterium i jedno zdanie o tym, czego wniosek nie obejmuje. Korzystaj z podanych danych, bez wykonywania prób na uczestnikach. Źródło [1], tabela 7 i rycina 1: [pełny tekst standardu ATS/ERS](https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/), odczyt 7 XII 2026.
 
+### 4.2.D. Zakończenie wydechu a ocena FVC i FEV₁
+
+**Cel:** rozdzielić ocenę końca wydechu od oceny pierwszej sekundy. [Standard techniczny ATS/ERS, tabela 7 i rycina 2](https://academic.oup.com/ajrccm/article/200/8/e70/8497012) rozróżnia kryteria akceptowalności FVC i FEV₁. Dla FVC koniec wymaga udokumentowania co najmniej jednego z przewidzianych wskaźników: plateau objętości, osiągnięcia czasu 15 sekund albo odpowiedniej zgodności FVC z dotychczasowym wynikiem z tej samej serii w warunkach opisanych przez standard. **Piętnaście sekund nie jest wymaganym minimum dla wszystkich manewrów.** To zasada odczytu gotowego raportu, nie instrukcja przedłużania próby.
+
+Jeżeli pracownia opisuje przedwczesne zakończenie po pierwszej sekundzie, FVC z tego manewru może nie spełniać wymogu zakończenia, podczas gdy FEV₁ trzeba ocenić osobno według jego kryteriów. Jeżeli przerwanie wystąpiło w pierwszej sekundzie, nie ma podstawy do uznania FEV₁ z tej próby za akceptowalną ani użyteczną. Zapisuj powód oceny, oddzielnie dla poszczególnych manewrów i dla obu parametrów. Nie myl braku danych na wydruku z dowodem błędu technicznego.
+
+| Karta | Czas wydechu (s) | Co zawiera fikcyjny raport | Wniosek |
+| --- | ---: | --- | --- |
+| KW1 | 4,2 | Potwierdzono plateau, pozostałych kryteriów w karcie nie opisano. | Odnotuj spełnienie jednego warunku końca dla FVC. Krótki czas sam nie unieważnia próby i nie oznacza, że cała próba jest akceptowalna. |
+| KW2 | 2,4 | Zapisano przedwczesne zakończenie, bez żadnego potwierdzonego wskaźnika końca. Pierwszą sekundę opisano osobno. | Nie przyjmuj FVC jako akceptowalnej z tej próby. FEV₁ oceń osobno według kryteriów i śladu z pierwszej sekundy. |
+| KW3 | 0,8 | Udokumentowano przedwczesne przerwanie przed zakończeniem pierwszej sekundy. | Wpływa na oba parametry w tej próbie: nie uznawaj jej FEV₁ za akceptowalną lub użyteczną. Nie przenoś oceny na inne manewry. |
+| KW4 | Brak | W raporcie widnieje FVC. Nie ma krzywej, opisu zakończenia ani oceny jakości. | Nie wiadomo, czy potwierdzono wymagany koniec. Nie wpisuj ani że jest prawidłowy, ani że go nie osiągnięto. |
+
+**Ćwiczenie:** [karta zakończenia wydechu (CSV)](materialy/4_2_karta_zakonczenia_wydechu.csv). Dla KW2 zapisz osobno, co można powiedzieć o FVC i czego potrzeba do oceny FEV₁. Dla KW4 wskaż, jakiej informacji brakuje, bez samodzielnego klasyfikowania manewru. Nie przeprowadzaj prób na uczestnikach ani nie formułuj rozpoznania z samej oceny technicznej. Źródło [1], odczyt 7 XII 2026.
+
 ## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
 
 Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.

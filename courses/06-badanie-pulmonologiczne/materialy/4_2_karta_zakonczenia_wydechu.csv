@@ -1,0 +1,5 @@
+"karta","czas_s","zapis","wniosek"
+"KW1","4,2","Potwierdzono plateau, pozostałych kryteriów w karcie nie opisano.","Odnotuj spełnienie jednego warunku końca dla FVC. Krótki czas sam nie unieważnia próby i nie oznacza, że cała próba jest akceptowalna."
+"KW2","2,4","Zapisano przedwczesne zakończenie, bez żadnego potwierdzonego wskaźnika końca. Pierwszą sekundę opisano osobno.","Nie przyjmuj FVC jako akceptowalnej z tej próby. FEV₁ oceń osobno według kryteriów i śladu z pierwszej sekundy."
+"KW3","0,8","Udokumentowano przedwczesne przerwanie przed zakończeniem pierwszej sekundy.","Wpływa na oba parametry w tej próbie: nie uznawaj jej FEV₁ za akceptowalną lub użyteczną. Nie przenoś oceny na inne manewry."
+"KW4","","W raporcie widnieje FVC. Nie ma krzywej, opisu zakończenia ani oceny jakości.","Nie wiadomo, czy potwierdzono wymagany koniec. Nie wpisuj ani że jest prawidłowy, ani że go nie osiągnięto."
