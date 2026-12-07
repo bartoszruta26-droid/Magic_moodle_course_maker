@@ -549,6 +549,19 @@ WHODAS 2.0 opisuje trudności w funkcjonowaniu w okresie ostatnich 30 dni. To in
 
 **Ćwiczenie:** uzupełnij [kartę metod punktacji (CSV)](materialy/16_3_karta_whodas_metody_punktacji.csv) i odpowiedz na [dwa pytania GIFT](question-bank/16_3_whodas_metody_punktacji.gift). Podaj wersję, metodę, skalę i dane, których nie ma. To ćwiczenie z lektury dokumentacji, nie przeliczania wyników osób.
 
+#### 8.4.7. WHODAS 2.0: zakres pozycji a braki odpowiedzi
+
+**Cel:** rozróżnić blok pominięty zgodnie z formularzem od pozycji bez odpowiedzi. [Podręcznik WHO, rozdział 6, w tym §6.5](https://iris.who.int/bitstream/handle/10665/43974/9789241547598_eng.pdf?sequence=1#page=53) opisuje szczególny przypadek pełnej wersji, w którym blok dotyczący pracy nie ma zastosowania i uzyskano przewidziane 32 odpowiedzi. WHO dopuszcza wynik obliczony według reguł tej wersji jako porównywalny z wynikiem z pełnych 36 pozycji. Nie znaczy to, że każda ankieta zawierająca 32 odpowiedzi kwalifikuje się do takiego porównania ani że można odjąć od siebie dwie nieopisane sumy.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| ZW1 | Zapisano przyczynę zgodnego z instrukcją pominięcia bloku pracy i komplet pozostałych 32 odpowiedzi. | Zapisz sposób przejścia przez formularz i zastosowaną metodę podsumowania. Nie oznaczaj tych czterech pól jako oceny „bez trudności”. |
+| ZW2 | Są 32 odpowiedzi, ale cztery braki pochodzą z różnych domen; blok pracy częściowo wypełniono. | To nie jest udokumentowany wariant przewidziany w instrukcji. Odczytaj status braków zamiast odtwarzać wynik na podstawie samej liczby pól. |
+| ZW3 | W kolejnych badaniach raz zastosowano uzasadnione pominięcie bloku, raz pełny formularz. Na wydrukach brak opisu metody. | Sama różna liczba pozycji nie przekreśla porównania. Bez potwierdzenia metody i warunków nie interpretuj różnicy liczb jako zmiany funkcjonowania. |
+| ZW4 | W formularzu z prawidłowo pominiętym blokiem pracy nie ma jeszcze odpowiedzi na pytanie w innej domenie. | Rozdziel przewidziane pominięcie od dodatkowego braku. Podręcznik omawia obsługę braków; zadanie nie daje prawa do dopisywania danych w zapisie indywidualnym. |
+
+**Ćwiczenie:** uzupełnij [kartę zakresu pozycji (CSV)](materialy/16_3_karta_whodas_zakres_pozycji.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_zakres_pozycji.gift). W każdym opisie podaj wersję, status bloku, liczbę odpowiedzi oraz brakujące potwierdzenie. Karty nie zawierają pytań kwestionariusza, nie nadają punktów i nie służą do samodzielnej oceny osoby.
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.

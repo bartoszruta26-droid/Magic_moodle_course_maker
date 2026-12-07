@@ -1,0 +1,5 @@
+id,liczba_odpowiedzi,status_bloku,czego_brakuje,granica_wniosku
+ZW1,32,Przewidziane pominięcie,Potwierdzenie metody podsumowania,Pominięcie nie oznacza braku trudności
+ZW2,32,Blok częściowo wypełniony,Status czterech braków,Nie traktuj jako udokumentowanego wariantu
+ZW3,32 i 36,Zakres obu określony,Metoda i warunki porównania,Liczby nie dowodzą zmiany
+ZW4,Mniej niż 32,Przewidziane pominięcie,Dodatkowa odpowiedź w innej domenie,Oddziel brak od pominięcia
