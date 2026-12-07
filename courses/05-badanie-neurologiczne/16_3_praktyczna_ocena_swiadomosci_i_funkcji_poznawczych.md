@@ -471,6 +471,19 @@ Wypełnij [kartę punktu odniesienia GCS (CSV)](materialy/16_3_karta_gcs_punkt_o
 
 **Źródło metodyczne:** MoCA Cognition. [MoCA Test FAQ](https://www.mocacognition.com/faq), sekcje o formularzach alternatywnych i korekcie punktacji, oraz [MoCA Paper Versions](https://www.mocacognition.com/moca-tools/moca-paper-tests), odczyt 6 XII 2026. Informacje wydawcy narzędzia, nie polska norma kompetencyjna ani zalecenie dotyczące konkretnej osoby.
 
+#### 8.5.4. Wynik surowy i skorygowany to dwa zapisy
+
+**Cel:** utrzymać w dokumentacji wynik surowy, wynik po korekcie oraz regułę przypisaną do konkretnego formularza. [MoCA Cognition, FAQ](https://www.mocacognition.com/faq), sekcja o wykształceniu, odróżnia pełną wersję od innych wariantów. Dla pełnej wersji opisuje dodanie jednego punktu u osób po najwyżej 12 latach nauki, z zachowaniem maksimum 30. To przykład odczytu już udokumentowanego wyniku, nie instrukcja prowadzenia testu. Nie wprowadzaj tej korekty samodzielnie, gdy dokumentacja nie podaje formularza, liczby lat edukacji lub tego, czy korektę już zastosowano.
+
+| Karta | Fikcyjna dokumentacja | Co przekazać |
+| --- | --- | --- |
+| MKR1 | Wpis pierwszy podaje surowe 24/30. Drugi zapis mówi o skorygowanym 25/30 i wskazuje to samo badanie. | Nie zapisuj poprawy w czasie. Oba wyniki mogą odnosić się do jednego badania; zachowaj oddzielnie rodzaj wartości. |
+| MKR2 | Notatka zawiera 26/30 i nazwę narzędzia, ale nic o wersji ani korekcie. | Przekaż wynik dokładnie z opisem braków. Nie wpisuj dodatkowego punktu ani nie odtwarzaj stanu wcześniejszego z domysłu. |
+| MKR3 | W starszym wpisie jest udokumentowany pełny formularz. Nowszy dotyczy adaptacji i zawiera inny zapis korekty. | Nie przenoś reguły z pełnego formularza do adaptacji. Porównanie wymaga instrukcji konkretnej wersji. |
+| MKR4 | Wpis wskazuje pełny formularz i surowy wynik 30/30. Z notatki wynika, że spełniony jest warunek edukacyjny. | Według wydawcy wynik nie może przekroczyć 30. Zapisz podstawę i brak zmiany wartości, nie dopisuj 31/30. |
+
+**Ćwiczenie:** [Karta zapisu korekty MoCA](materialy/16_3_karta_zapisu_korekty_moca.csv). W MKR1 wskaż, dlaczego różnica jednego punktu nie dowodzi zmiany funkcji poznawczych. W MKR2 odnotuj, czego nie wiadomo, bez zastępowania brakujących danych domysłem. Osobno przechowuj datę, wersję, język i ograniczenia oceny. Nie kopiujemy pytań testu i nie stosujemy progów diagnostycznych. Źródło wydawcy odczytano 7 XII 2026. Wynik wymaga interpretacji przez osoby uprawnione i w kontekście klinicznym.
+
 ## 9. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |

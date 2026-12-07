@@ -1,0 +1,5 @@
+"Karta","Fikcyjna dokumentacja","Co przekazać"
+"MKR1","Wpis pierwszy podaje surowe 24/30. Drugi zapis mówi o skorygowanym 25/30 i wskazuje to samo badanie.","Nie zapisuj poprawy w czasie. Oba wyniki mogą odnosić się do jednego badania; zachowaj oddzielnie rodzaj wartości."
+"MKR2","Notatka zawiera 26/30 i nazwę narzędzia, ale nic o wersji ani korekcie.","Przekaż wynik dokładnie z opisem braków. Nie wpisuj dodatkowego punktu ani nie odtwarzaj stanu wcześniejszego z domysłu."
+"MKR3","W starszym wpisie jest udokumentowany pełny formularz. Nowszy dotyczy adaptacji i zawiera inny zapis korekty.","Nie przenoś reguły z pełnego formularza do adaptacji. Porównanie wymaga instrukcji konkretnej wersji."
+"MKR4","Wpis wskazuje pełny formularz i surowy wynik 30/30. Z notatki wynika, że spełniony jest warunek edukacyjny.","Według wydawcy wynik nie może przekroczyć 30. Zapisz podstawę i brak zmiany wartości, nie dopisuj 31/30."
