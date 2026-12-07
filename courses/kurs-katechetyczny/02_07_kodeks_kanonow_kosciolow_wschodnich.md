@@ -428,6 +428,26 @@ Po rozróżnieniu pierwszej odpowiedzialności rodziców i pomocy Kościoła pos
 
 **Źródło:** Jan Paweł II, [CCEO, kan. 631–634](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html), oficjalny tekst łaciński, odczyt 7 XII 2026. Powyżej podano opracowanie dydaktyczne, nie przekład urzędowy.
 
+### 5.19. Nadzór nad katechezą a wizytacja szkoły
+
+Po ustaleniu statusu szkoły (§5.18) nie zakładaj, że każda forma nadzoru ma ten sam przedmiot lub tych samych adresatów. W [CCEO, kan. 635–639](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) osobno opisano troskę o dostęp do szkół katolickich, nadzór nad nauczaniem katechetycznym, uzupełnianie formacji oraz wizytację kanoniczną.
+
+| Pytanie | Podstawa | Co ustalić przed odpowiedzią |
+| --- | --- | --- |
+| Czego dotyczy nadzór? | Kan. 636 §1 odnosi się do nauczania katechetycznego w szkołach; §2 odrębnie wskazuje kompetencje wobec nauczycieli religii katolickiej. | Czy pytanie dotyczy przedmiotu, osoby prowadzącej, czy uprawnienia do wizytacji całej szkoły? To różne sprawy. |
+| Co jeśli formacja w szkole jest nieobecna lub niewystarczająca? | Kan. 637 przewiduje uzupełnienie formacji katolickiej miejscowych uczniów katolickich w razie opisanych okoliczności. | Oddziel stwierdzenie braku od oceny wystarczalności, którą przepis wiąże z osądem biskupa eparchialnego. Nie określaj samodzielnie formy uzupełnienia. |
+| Które szkoły obejmuje wizytacja? | Kan. 638 §1 dotyczy szkół katolickich w eparchii z określonym wyjątkiem i z poszanowaniem autonomii prowadzących instytutów. §2 określa zasadę w miejscu, gdzie jest kilku biskupów eparchialnych. | Sprawdź status szkoły, zakres wyjątku, fundatora lub zatwierdzającego oraz ewentualne postanowienia statutów albo szczególnej umowy. |
+| Jaka jest rola nauczycieli? | Kan. 639 akcentuje przygotowanie, świadectwo życia i współpracę przede wszystkim z rodzicami, ale też z innymi szkołami. | Zaplanuj kontakt i podział odpowiedzialności; nie przedstawiaj współpracy jako formalnego zatwierdzenia nauczyciela. |
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| NW1 | Szkoła niekatolicka prowadzi zajęcia katechetyczne. Ktoś uważa, że sam ten fakt czyni ją szkołą katolicką podlegającą wizytacji z kan. 638. | Kan. 636 dotyczy nauczania. Status szkoły i wizytacja wymagają oddzielnej podstawy. |
+| NW2 | Zespół stwierdził, że w planie brak zajęć z religii katolickiej. Nie ustalono formacji dostępnej w inny sposób. | Zapisz brak w planie i zbierz dane o faktycznej formacji. Nie zastępuj oceny właściwej władzy. |
+| NW3 | W jednym miejscu działa dwóch biskupów eparchialnych; nie wiadomo, kto założył lub zatwierdził szkołę ani co stanowią statuty. | Odczytaj §2 w całości. Nie przydzielaj wizytacji według dowolnie wybranego kryterium. |
+| NW4 | Nauczyciele i rodzice spotykają się co miesiąc. Ktoś uznaje protokół spotkania za dokument zatwierdzenia nauczyciela religii. | Spotkanie dokumentuje współpracę z kan. 639, nie wykonywanie kompetencji z kan. 636 §2. |
+
+**Ćwiczenie:** w [karcie nadzoru i wizytacji (CSV)](assets/02_07_karta_nadzoru_i_wizytacji.csv) wskaż przedmiot działania, właściwy kanon i jeden brakujący dokument lub fakt. Rozdziel normy kościelne od przepisów państwowych dotyczących organizacji szkół. Materiał nie rozstrzyga żadnego rzeczywistego sporu.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
