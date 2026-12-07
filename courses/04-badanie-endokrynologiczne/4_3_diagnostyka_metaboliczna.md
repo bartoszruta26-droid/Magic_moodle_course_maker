@@ -186,6 +186,19 @@ Wartości graniczne i sposób klasyfikacji należy odnosić do przyjętych kryte
 - wymioty, niepełne spożycie roztworu lub niewłaściwy czas pobrania unieważniają interpretację;
 - kryteria dla ciąży są odrębne i nie wolno stosować do niej tabel dla osób niebędących w ciąży.
 
+#### 3.3.1. Etykieta „120 min” nie zastępuje udokumentowanej godziny pobrania
+
+**Cel:** sprawdzić, czy liczba zapisana jako glikemia po dwóch godzinach należy do wskazanej sesji i oznacza właściwy punkt czasowy. Tabela 2.1 standardów [ADA 2026](https://doi.org/10.2337/dc26-s002) traktuje glikemię w osoczu w punkcie dwugodzinnym standaryzowanego OGTT jako osobny rodzaj wyniku [1]. Nie należy przypisywać tej roli przypadkowemu odczytowi, próbce z innego badania ani wpisowi opisanemu wyłącznie godziną uwolnienia wyniku. Nie wyznaczamy w warsztacie tolerancji czasowej; przy rozbieżności potrzebne są informacje z pracowni i właściwy lokalny protokół.
+
+| Karta | Fikcyjna dokumentacja | Wniosek do notatki |
+| --- | --- | --- |
+| OG1 | Laboratorium podało punkt odniesienia protokołu 08:15, pobranie 10:15 i zatwierdzenie o 13:30 na tym samym identyfikatorze badania. | Według zapisu odstęp wynosi 120 min. Godzina zatwierdzenia nie ma wpływu na ten rachunek. To sprawdzenie danych, nie rozpoznanie. |
+| OG2 | Pole ma etykietę „120 min”, ale potwierdzony punkt odniesienia to 08:15, a zapis pobrania to 09:45. | Odstęp wynosi 90 min. Nie nadawaj liczbie statusu wyniku dwugodzinnego; zachowaj rozbieżność i poproś o wyjaśnienie. |
+| OG3 | Jest glikemia i godzina zatwierdzenia, lecz brakuje czasu pobrania. | Odstęp nieustalony. Nie traktuj zatwierdzenia ani czasu przesłania do portalu jak czasu pobrania. |
+| OG4 | Punkt odniesienia i pobranie wyglądają na oddalone o 120 min, ale raporty mają inne daty lub różne identyfikatory sesji. | Nie twórz pary z dwóch raportów. Najpierw potwierdź przypisanie obu informacji do jednej sesji. |
+
+**Warsztat:** [cztery karty zegara OGTT (CSV)](materialy/4_3_karta_zegara_ogtt.csv). Najpierw odczytaj identyfikator badania, punkt odniesienia i rodzaj godziny. Dopiero wtedy policz odstęp. Dla każdej karty zapisz osobno to, co potwierdza dokument, i to, czego nie udało się potwierdzić. Jeśli dokumentacja jest niepełna, nie oceniaj automatycznie pozostałych pomiarów jako błędnych i nie proponuj samodzielnego powtórzenia testu. Scenariusze dotyczą odczytu dokumentacji u dorosłych poza ciążą, bez oceny decyzji klinicznych. Źródło [1], tabela 2.1, sprawdzono 7 XII 2026.
+
 ### 3.4. Hemoglobina glikowana (HbA1c)
 
 HbA1c jest frakcją hemoglobiny, która ulega nieenzymatycznej glikacji w erytrocytach. Jej stężenie odzwierciedla przeciętną ekspozycję na glukozę w okresie około 2–3 miesięcy, z większym udziałem ostatnich tygodni. HbA1c jest użyteczna w diagnostyce cukrzycy oraz monitorowaniu długoterminowej kontroli glikemii.

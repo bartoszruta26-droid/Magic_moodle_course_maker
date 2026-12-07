@@ -1,0 +1,5 @@
+id,odniesienie,pobranie,zatwierdzenie,powiazanie,klucz
+OG1,08:15,10:15,13:30,Ta sama sesja,120 minut między odniesieniem i pobraniem
+OG2,08:15,09:45,,Ta sama sesja z etykietą 120 min,90 minut; opisz rozbieżność
+OG3,08:15,,13:30,Brak czasu pobrania,Odstęp nieustalony
+OG4,08:15,10:15,,Różne daty lub identyfikatory,Nie twórz pary z osobnych sesji
