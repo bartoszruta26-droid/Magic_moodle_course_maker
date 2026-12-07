@@ -398,6 +398,20 @@ VFA służy przede wszystkim wykrywaniu złamań kręgów, a nie pełnej diagnos
 
 [Karta zakresu oceny VFA](materialy/5_8_karta_zakresu_oceny_vfa.csv). Dla każdego przykładu podaj poziom, jakość lub zakres odczytu, wniosek w brzmieniu zachowującym niepewność oraz informację brakującą dla zespołu. Ćwiczenie opiera się na międzynarodowym standardzie opisu i nie przesądza o polskiej organizacji świadczeń.
 
+### 9.4.2. VFA przy kontroli: nowo opisane nie zawsze jest nowe
+
+**Cel:** sprawdzić, czy dwa opisy pozwalają mówić o zmianie na tym samym poziomie. [ISCD, stanowiska dla dorosłych z 2023 r., „Components of a VFA Report”](https://iscd.org/wp-content/uploads/2024/03/2023-ISCD-Adult-Positions.pdf#page=22) zaleca w raporcie kontrolnym odnieść się do porównywalności badań i znaczenia ewentualnych zmian. Osobno odnotowuje się kręgi nieocenialne i opisane deformacje. Nagłówek „badanie kontrolne” nie potwierdza porównywalności każdego kręgu.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| PKV1 | W pierwszym VFA T8 był nieocenialny; w drugim T8 jest widoczny i opisano jego deformację. | Nie nazywaj jej nową na podstawie tych dwóch raportów. Nowy jest udokumentowany opis, niekoniecznie zmiana anatomiczna. |
+| PKV2 | T11 opisano w obu badaniach. Raport kontrolny potwierdza porównywalność tego poziomu i wskazuje zmianę jego kształtu. | Można przytoczyć zmianę, którą stwierdził opisujący. Nie wyznaczaj samodzielnie daty ani mechanizmu powstania. |
+| PKV3 | Pierwszy opis wskazywał deformację T12; w drugim T12 nie można wiarygodnie ocenić. | Brak potwierdzenia w drugim badaniu nie oznacza ustąpienia. Zapisz zakres nieocenialny i nie porównuj go jak dwóch pełnych odczytów. |
+| PKV4 | Bieżący raport jest dostępny; wcześniejszy widnieje tylko jako data bez opisu ani obrazu. | Podaj oddzielnie wynik bieżący i brak podstawy porównania. Nie stwierdzaj ani stabilności, ani pogorszenia. |
+
+**Ćwiczenie:** uzupełnij [kartę porównania VFA (CSV)](materialy/5_8_karta_porownania_vfa.csv). Zapisz, czy dany poziom był ocenialny w każdym badaniu i co raport stwierdza o zmianie. Jeżeli nie masz porównywalnej podstawy, wpisz „porównanie niepotwierdzone”. Nie używaj reguł najmniejszej istotnej zmiany BMD do rozpoznawania zmian kształtu kręgu. To ćwiczenie z odczytu opisu, nie samodzielna interpretacja obrazu ani zalecenie dalszej diagnostyki.
+
+
 ### 9.5. Schemat oceny złamania kręgu
 
 ~~~mermaid
