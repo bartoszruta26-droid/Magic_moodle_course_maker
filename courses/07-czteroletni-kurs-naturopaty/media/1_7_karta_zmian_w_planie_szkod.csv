@@ -1,0 +1,5 @@
+karta;stan_planu;data_lub_wersja;informacja_uzupelniajaca;granica
+ZP1;Wynik wcześniej zdefiniowany;Protokół sprzed startu;Termin oceny zachowany;Nie wnioskuj o całym badaniu
+ZP2;Zmieniono termin pomiaru;Data zmiany udokumentowana;Podano powód;Nie opisuj jako planu bez zmian
+ZP3;Nowe zdarzenie poza planem;Po przeglądzie zgłoszeń;Podano regułę wyboru;Odróżnij sygnał od wyniku planowanego
+ZP4;Autorzy deklarują plan;Brak datowanej wersji;Potrzebny protokół;Nie potwierdzono kategorii

@@ -444,6 +444,19 @@ W [karcie zdarzeń i osób (CSV)](media/1_7_karta_zdarzen_i_osob.csv) uzupełnij
 
 **Ćwiczenie:** uzupełnij [kartę definicji zdarzenia (CSV)](media/1_7_karta_definicji_zdarzenia.csv). Osobno zaznacz definicję, moment, sposób podsumowania i stan porównywalności. Progi i sytuacje są fikcyjne; nie służą ocenie klinicznej ani wyborowi terapii.
 
+### 1.7.24.11. Co zaplanowano, a co dodano po starcie?
+
+**Cel:** sprawdzić, czy wynik dotyczący szkód zaplanowano, zmieniono po starcie, czy zidentyfikowano poza planem. [CONSORT Harms 2022, punkty 6b i 6c](https://www.bmj.com/content/381/bmj-2022-073725) rozróżnia zmiany w metodach po rozpoczęciu badania oraz sposób wykrywania i wyboru wyników nieprzewidzianych. Późniejsze dodanie wyniku nie unieważnia zaobserwowanego zdarzenia. Wymaga jednak innego opisu niż wynik zdefiniowany wcześniej.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| ZP1 | Protokół przed rozpoczęciem badania określił wynik i termin oceny; raport zachował oba. | Oznacz zgodność z planem i podaj wersję protokołu. Nie oceniaj wiarygodności całego badania na podstawie tej zgodności. |
+| ZP2 | Po rozpoczęciu zmieniono termin pomiaru zaplanowanego wyniku. Podano datę i przyczynę zmiany. | Zapisz wersję pierwotną i zmienioną oraz podany powód. Nie prezentuj nowych zasad jako niezmienionego planu. |
+| ZP3 | Raport opisuje nowe zdarzenie wybrane po przeglądzie spontanicznych zgłoszeń i wyjaśnia kryteria wyboru. | Zapisz sposób wykrycia i kryteria. Wynik może sygnalizować problem, ale nie jest tym samym co analiza określona w protokole. |
+| ZP4 | Raport określa wynik jako planowany, lecz w dostępnej kopii nie ma protokołu ani daty wersji. | Podaj, co twierdzą autorzy i czego nie potwierdzono. Nie klasyfikuj go samodzielnie jako dopisanego po fakcie. |
+
+**Ćwiczenie:** uzupełnij [kartę zmian w planie szkód (CSV)](media/1_7_karta_zmian_w_planie_szkod.csv). Oznacz osobno moment zmiany, powód i sposób wyboru wyniku; brak pola pozostaw jawny. Przykłady służą ocenie raportu, nie wyborowi terapii ani diagnozie.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
