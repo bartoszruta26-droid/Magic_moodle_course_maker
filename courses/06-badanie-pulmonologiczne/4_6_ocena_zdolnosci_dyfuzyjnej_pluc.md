@@ -279,6 +279,20 @@ Nie przenoś do przekazania samej liczby. [Tabela 4 standardu ERS/ATS](https://p
 **Ćwiczenie:** uzupełnij [kartę gazu testowego i dodatkowego tlenu (CSV)](materialy/4_6_karta_gazu_testowego_i_tlenu.csv). W czterech przypadkach wskaż, co udokumentowano, czego nie podano i co pozostaje do wyjaśnienia. To ćwiczenie z lektury wydruków, nie instrukcja przygotowania gazu, zmiany tlenoterapii ani wykonania badania.
 
 
+### 4.6.3.9. Czy raport używa właściwej wersji odniesienia GLI?
+
+**Cel:** odróżnić oznaczenie „GLI” od konkretnego zestawu równań i jego zakresu. [Pierwotna publikacja ERS z 2017 r.](https://publications.ersnet.org/content/erj/50/3/1700010) opisuje równania odniesienia transferu CO, KCO i VA dla określonej w badaniu populacji i zakresu wieku 5–85 lat. [Korekta ERS z 2020 r.](https://publications.ersnet.org/content/erj/56/4/1750010) opisuje ponowną analizę i zaktualizowane równania wyprowadzone z danych osób w wieku 5–80 lat. Te zakresy nie są wymienne. To przykład dokumentowania ograniczeń i wersji, nie polecenie stosowania określonego równania u poszczególnych osób.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| WGL1 | Raport A wskazuje GLI 2017 bez wersji. Raport B wskazuje wersję po korekcie z 2020 r. | Nie zakładaj, że obie pracownie użyły tych samych współczynników. Zachowaj wersję i wynik zmierzony, zanim porównasz z-score. |
+| WGL2 | Fikcyjny uczestnik ma 83 lata. Wydruk podaje wynik względem skorygowanych równań GLI dla transferu CO. | Wiek wykracza poza podany zakres danych dla skorygowanych równań. Wydrukowana liczba nie jest dowodem, że odniesienie jest zweryfikowane dla tego wieku. |
+| WGL3 | Dokumentacja opisuje populację odniesienia inaczej niż praca o równaniach użytych w wydruku. | Odnotuj różnicę i ograniczenie przenoszalności. Nie przypisuj osoby do populacji na podstawie nazwiska lub wyglądu. |
+| WGL4 | Obok wyniku DLCO widnieje ogólny napis „GLI”, a drugi dokument opisuje równania GLI dla spirometrii. | Nie stosuj zakresu równań spirometrycznych do DLCO. Ustal nazwę, wersję i przeznaczenie tabeli z pracownią. |
+
+**Ćwiczenie:** uzupełnij [kartę wersji odniesienia GLI (CSV)](materialy/4_6_karta_wersji_odniesienia_gli.csv). Oddziel nazwę pomiaru, wersję równania, jego udokumentowany zakres oraz wartość zmierzoną. Nie przeliczaj wyniku, nie interpoluj poza zakresem i nie rozpoznawaj choroby na podstawie samych przykładów.
+
+
 ## 4.6.4. Materiały audiowizualne i źródła internetowe
 
 [Omówienie standardu interpretacyjnego ERS/ATS](https://channel.ersnet.org/media-241-ersats-technical-standard-on-interpretive-strategies-for-routine-lung-function-tests), ERS Respiratory Channel, anglojęzyczna strona wydawcy. 6 XII 2026 potwierdzono tytuł i powiązanie z publikacją [2]. Nie potwierdzono odtwarzania, napisów ani praw do ponownego użycia. Zadanie nie wymaga nagrania: równoważny materiał stanowią tabela i opis procesu powyżej oraz rycina 11 w standardzie [2], bez kopiowania grafiki.

@@ -1,0 +1,5 @@
+karta;fikcyjna_dokumentacja;odczyt
+"WGL1";"Raport A wskazuje GLI 2017 bez wersji. Raport B wskazuje wersję po korekcie z 2020 r.";"Nie zakładaj, że obie pracownie użyły tych samych współczynników. Zachowaj wersję i wynik zmierzony, zanim porównasz z-score."
+"WGL2";"Fikcyjny uczestnik ma 83 lata. Wydruk podaje wynik względem skorygowanych równań GLI dla transferu CO.";"Wiek wykracza poza podany zakres danych dla skorygowanych równań. Wydrukowana liczba nie jest dowodem, że odniesienie jest zweryfikowane dla tego wieku."
+"WGL3";"Dokumentacja opisuje populację odniesienia inaczej niż praca o równaniach użytych w wydruku.";"Odnotuj różnicę i ograniczenie przenoszalności. Nie przypisuj osoby do populacji na podstawie nazwiska lub wyglądu."
+"WGL4";"Obok wyniku DLCO widnieje ogólny napis „GLI”, a drugi dokument opisuje równania GLI dla spirometrii.";"Nie stosuj zakresu równań spirometrycznych do DLCO. Ustal nazwę, wersję i przeznaczenie tabeli z pracownią."

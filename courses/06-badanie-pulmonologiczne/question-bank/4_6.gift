@@ -69,3 +69,9 @@
 ~Na pewno nie używano dodatkowego tlenu przed badaniem.#Skład gazu testowego tego nie potwierdza.
 ~Można wpisać tę samą wartość jako ciśnienie tlenu w pęcherzykach.#Udział i ciśnienie to różne wielkości.
 }
+
+::PULMO_4_6_WGL_01::Dwa raporty DLCO podają GLI. Tylko jeden określa, że użyto równań po korekcie. Co należy rozstrzygnąć przed porównaniem wyników względem normy? {
+=Ustalić wersję równań i zakres odniesienia w obu raportach.#Wspólna nazwa GLI nie potwierdza wspólnych współczynników.
+~Uznać z-score za bezpośrednio porównywalne, ponieważ nazwa się zgadza.#Nazwa nie rozstrzyga różnic metodycznych.
+~Użyć wersji GLI dla spirometrii w obu raportach.#Odniesienia do spirometrii nie zastępują równań DLCO.
+}
