@@ -351,6 +351,19 @@ W [karcie zdarzeń i osób (CSV)](media/1_7_karta_zdarzen_i_osob.csv) uzupełnij
 
 **Źródła metodyczne:** International Council for Harmonisation. Clinical Safety Data Management: Definitions and Standards for Expedited Reporting. ICH E2A. 1994; § II.B. [Dokument źródłowy](https://database.ich.org/sites/default/files/E2A_Guideline.pdf#page=5). Junqueira DR i wsp. CONSORT Harms 2022 statement, explanation, and elaboration. BMJ. 2023;381:e073725. [Raportowanie nasilenia i powagi](https://www.bmj.com/content/381/bmj-2022-073725). Odczyt 7 XII 2026.
 
+### 1.7.24.4. Mianownik analizy szkód to nie zawsze liczba wylosowanych
+
+**Cel:** ustalić, kogo obejmuje odsetek w tabeli szkód. [CONSORT Harms 2022, punkty 13a i 16](https://www.bmj.com/content/381/bmj-2022-073725) zaleca wykazać odrębnie osoby przydzielone losowo, osoby, które otrzymały zamierzoną interwencję, i osoby uwzględnione w analizach korzyści oraz szkód. Dla każdej analizy sprawdź mianownik, regułę przypisania do grupy i wyłączenia. To standard przejrzystego raportowania, nie wskazanie jednego obowiązkowego mianownika dla wszystkich badań.
+
+| Karta | Fikcyjna dokumentacja | Co można zapisać? |
+| --- | --- | --- |
+| MA1 | Wylosowano 60 osób do grupy, 55 otrzymało interwencję, a analizę szkód wykonano u 50. Zdarzenie odnotowano u 5 analizowanych osób. | Odczytaj 5/50 = 10% w populacji użytej w analizie. Nie zamieniaj mianownika na 60 ani 55. |
+| MA2 | W obu grupach wylosowano po 60 osób. Raport podaje 4/50 i 4/40 w analizie szkód. | Opisowo to 8% i 10%. Przed wnioskiem o różnicy sprawdź, dlaczego i kogo nie uwzględniono. |
+| MA3 | Osoba zmieniła interwencję. Raport szkód grupuje według faktycznie otrzymanej interwencji, a raport korzyści według przydziału. | Oznacz dwie reguły przypisania. Nie łącz liczników i mianowników z tych tabel w jeden odsetek. |
+| MA4 | W tabeli jest 0 zdarzeń; podano tylko liczbę osób wylosowanych, nie liczbę analizowanych pod kątem szkód. | Nie wpisuj 0% dla wszystkich wylosowanych. Zapisz brak mianownika analizy. |
+
+**Debriefing:** porównaj MA1 i MA4: w pierwszym podano liczebność analizowanych, w drugim odsetka nie da się ustalić. Przy MA2 zapisz zarówno odsetki, jak i pytanie o wyłączenia; same liczby nie pokazują, czy można porównać bezpieczeństwo. [Karta populacji analizy szkód (CSV)](media/1_7_karta_populacji_analizy_szkod.csv) zawiera wyłącznie przykłady dydaktyczne, bez danych pacjentów i bez rekomendacji dotyczących interwencji.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.

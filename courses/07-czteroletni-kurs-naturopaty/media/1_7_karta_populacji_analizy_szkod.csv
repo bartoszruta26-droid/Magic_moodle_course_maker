@@ -1,0 +1,5 @@
+"karta","zapis","odczyt"
+"MA1","Wylosowano 60 osób do grupy, 55 otrzymało interwencję, a analizę szkód wykonano u 50. Zdarzenie odnotowano u 5 analizowanych osób.","Odczytaj 5/50 = 10% w populacji użytej w analizie. Nie zamieniaj mianownika na 60 ani 55."
+"MA2","W obu grupach wylosowano po 60 osób. Raport podaje 4/50 i 4/40 w analizie szkód.","Opisowo to 8% i 10%. Przed wnioskiem o różnicy sprawdź, dlaczego i kogo nie uwzględniono."
+"MA3","Osoba zmieniła interwencję. Raport szkód grupuje według faktycznie otrzymanej interwencji, a raport korzyści według przydziału.","Oznacz dwie reguły przypisania. Nie łącz liczników i mianowników z tych tabel w jeden odsetek."
+"MA4","W tabeli jest 0 zdarzeń; podano tylko liczbę osób wylosowanych, nie liczbę analizowanych pod kątem szkód.","Nie wpisuj 0% dla wszystkich wylosowanych. Zapisz brak mianownika analizy."
