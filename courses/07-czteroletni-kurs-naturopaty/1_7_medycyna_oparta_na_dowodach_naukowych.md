@@ -189,6 +189,21 @@ Moc statystyczna oznacza prawdopodobieństwo odrzucenia hipotezy zerowej przy ok
 
 Różnice między badaniami mogą dotyczyć populacji, dawki, wykonawcy, czasu obserwacji i sposobu pomiaru. I² opisuje względny udział heterogeniczności w obserwowanej zmienności oszacowań, lecz nie mierzy bezpośrednio klinicznej wielkości różnic. Model efektów losowych nie usuwa problemu nieporównywalnych badań. Przedział predykcji, jeśli jego obliczenie jest uzasadnione, może pomóc zrozumieć rozrzut efektów w przyszłych podobnych badaniach.
 
+### 1.7.22.1. Przedział wokół średniej to nie przewidywanie wyniku nowego badania
+
+W metaanalizie efektów losowych **przedział ufności (PU)** opisuje niepewność oszacowania średniego efektu w modelu. **Przedział predykcji (PP)** mówi o rozrzucie efektów między badaniami; pod odpowiednimi założeniami można go odnieść do możliwego rzeczywistego efektu w nowym, **podobnym badaniu**. Nie jest to zakres wyników osób, pomiar zgodności metod ani automatyczna prognoza dla innej populacji. [Cochrane Handbook, §10.10.4.2–3](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10) omawia te dwie wielkości oddzielnie i zwraca uwagę na zależność PP od modelu rozkładu efektów oraz ograniczenia przy małej liczbie badań.
+
+Każda karta używa fikcyjnej różnicy średnich w tej samej odwróconej skali objawów: wartość ujemna oznacza niższy wynik w grupie badanej, zero brak różnicy. Podane zakresy są materiałem do odczytu, **nie wynikami rzeczywistej metaanalizy**.
+
+| Karta | Średnia różnica | 95% PU | 95% PP | Warunki | Odczyt |
+| --- | ---: | --- | --- | --- | --- |
+| PKP1 | −6 | −8; −4 | −14; +2 | Porównywalne; wiele badań | Średnia ma korzystny kierunek, ale przedział predykcji obejmuje zero. |
+| PKP2 | −6 | −8; −4 | −10; −2 | Porównywalne; wiele badań | W obu zakresach ujemny kierunek; to nadal nie gwarancja dla pojedynczej osoby ani dowód ważności klinicznej. |
+| PKP3 | −6 | −9; −3 | −10; −2 | Tylko trzy badania | Nie uznawaj wąskiego przedziału za mocne potwierdzenie jednorodności; mała liczba badań ogranicza oszacowanie rozrzutu. |
+| PKP4 | −6 | −8; −4 | −10; −2 | Nowe miejsce z inną populacją i inną miarą | Nie przenoś zakresu na nowe miejsce bez oceny porównywalności. |
+
+**Ćwiczenie:** [karta przedziału predykcji (CSV)](media/1_7_karta_przedzialu_predykcji.csv). Porównaj PKP1 z PKP2: średnia i PU są takie same, natomiast tylko pierwszy PP przecina zero. Oba zdania mogą być prawdziwe jednocześnie: średni efekt ma określony kierunek, a w podobnym badaniu kierunek pozostaje niepewny. W PKP3 i PKP4 podaj, czego sam raport liczbowy nie mówi o jakości oszacowania lub możliwości przeniesienia wyniku. Nie wyciągaj wniosków o skuteczności konkretnej terapii i nie przekształcaj PP w indywidualne rokowanie.
+
 ## 1.7.23. Selektywne raportowanie i rejestracja badań
 
 Porównanie publikacji z protokołem pozwala wykrywać zmianę wyniku głównego, pomijanie szkód i wybiórcze przedstawianie punktów czasowych. Rejestracja badania nie gwarantuje jego jakości, ale zwiększa przejrzystość. Warto sprawdzić datę rejestracji, plan analizy oraz dostępność wyników nieopublikowanych.
