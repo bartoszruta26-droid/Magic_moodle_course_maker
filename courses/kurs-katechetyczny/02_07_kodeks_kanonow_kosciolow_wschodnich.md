@@ -462,6 +462,20 @@ Po ustaleniu statusu szkoły (§5.18) nie zakładaj, że każda forma nadzoru ma
 **Ćwiczenie:** uzupełnij [kartę statusu uczelni (CSV)](assets/02_07_karta_statusu_uczelni.csv). Wskaż, czy pytanie dotyczy statusu instytucji, zajęć, osoby prowadzącej czy duszpasterstwa. Dla każdej sytuacji zanotuj jedną rzecz, której nadal nie da się dowieść. To ćwiczenie interpretacji źródła, nie ocena statutu rzeczywistej uczelni.
 
 
+### 5.21. Wydział kościelny i skutki kanoniczne stopnia
+
+[CCEO, kan. 646–650](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) omawia uczelnie i wydziały kościelne jako odrębną kategorię. Kan. 646–647 opisują ich związek z naukami dotyczącymi Objawienia, ewangelizacją i formacją. Kan. 648 łączy ustanowienie lub zatwierdzenie kanoniczne z prawem nadawania stopni mających skutki kanoniczne. Kan. 649 przewiduje działanie Stolicy Apostolskiej albo właściwej wyższej władzy administracyjnej razem ze Stolicą Apostolską; kan. 650 odsyła do norm Stolicy Apostolskiej dotyczących statutów. Nie są to przepisy o państwowym uznawaniu dyplomów.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| SDK1 | Uczelnia katolicka prowadzi kurs teologiczny, a uczestnicy otrzymują zaświadczenie jego ukończenia. | Kurs i zaświadczenie nie dowodzą, że uczelnia lub wydział posiada prawo nadawania stopni o skutkach kanonicznych (kan. 648). |
+| SDK2 | Wydział używa nazwy „kościelny”; zespół zna statut cywilny, ale nie odnalazł aktu ustanowienia lub zatwierdzenia kanonicznego. | Nie przypisuj statusu na podstawie nazwy. Sprawdź akt i właściwą władzę zgodnie z kan. 648–649. |
+| SDK3 | Przedłożono akt, w którym wskazano ustanowienie wydziału przez właściwą wyższą władzę administracyjną działającą razem ze Stolicą Apostolską. | Odczytaj zakres aktu i uprawnienie do nadawania określonych stopni. Nie myl wspólnego działania z samą konsultacją, do której odwołuje się kan. 642 dla innej kategorii uczelni. |
+| SDK4 | Dyplom ma wykazane skutki kanoniczne, ale nie przedstawiono informacji o jego statusie w konkretnym państwie. | Nie przenoś skutków kanonicznych na porządek państwowy. W notatce nazwij to oddzielne pytanie, zamiast uznawać lub odrzucać dyplom. |
+
+**Ćwiczenie:** uzupełnij [kartę stopni kanonicznych (CSV)](assets/02_07_karta_stopni_kanonicznych.csv). Wpisz, czy masz opis zajęć, statut, akt ustanowienia lub zatwierdzenia, czy dowód dotyczący konkretnego stopnia. Dla każdej sytuacji wskaż granicę wniosku. Materiał nie ocenia konkretnej uczelni ani nie rozstrzyga uznania dyplomu przez państwo.
+
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
