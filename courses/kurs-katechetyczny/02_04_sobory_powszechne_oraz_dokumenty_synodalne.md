@@ -146,6 +146,21 @@ Uczeń zestawia zdanie Chalcedonu z umieszczonym obok zdaniem z deklaracji 1973 
 | „Wspólna wypowiedź przywróciła wtedy pełną komunię” | Nie wnioskować tego z samej podpisanej deklaracji | Odrębny akt, którego ten dokument nie zastępuje |
 | „Badacz przedstawia hipotezę o historycznym słownictwie” | Oznaczyć badacza i hipotezę, przytoczyć analizowaną edycję | Nie wystarcza do przypisania hipotezie autorytetu soborowego |
 
+### 6.4. Od wspólnego fundamentu do różnicy: jak rozumieć hierarchię prawd
+
+W [dekrecie *Unitatis redintegratio*, nr 11](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html) Sobór Watykański II łączy dwie rzeczy: rzetelne przedstawienie nauczania katolickiego w całości oraz uwzględnienie, że poszczególne prawdy mają różny związek z podstawą wiary chrześcijańskiej. „Hierarchia prawd” w tym kontekście pomaga porównywać nauczanie w dialogu ekumenicznym. Nie jest listą twierdzeń, z których prowadzący może rezygnować, ani oceną wartości osób lub wspólnot. Kiedy spotkanie zaczyna się od wspólnego pytania o Chrystusa, różnicę formuł i ich recepcji omawia się w związku z tym pytaniem, a nie zamiast niego.
+
+| Karta | Fikcyjna sytuacja | Jak skorygować tok rozmowy |
+| --- | --- | --- |
+| HP1 | Konspekt zaczyna rozmowę o Chrystusie od sporów wokół słów, bez wskazania wspólnego pytania. | Wskaż pytanie o tożsamość Chrystusa, a dopiero potem porównaj sposób opisania prawdziwego Bóstwa i człowieczeństwa. |
+| HP2 | Prowadzący uznaje, że temat omawiany później można usunąć z wykładu jako nieprawdziwy. | Kolejność wykładu nie przesądza prawdziwości ani prawa do pomijania treści; zaznacz, gdzie zostanie omówiony związek z podstawą. |
+| HP3 | Dwie wypowiedzi używają tego samego terminu, ale osadzają go w innym wywodzie. | Sprawdź, co termin oznacza w każdym źródle. Wspólne słowo nie zastępuje udokumentowanej zgody co do twierdzenia. |
+| HP4 | Uczestnik chce użyć podziału prawd do ocenienia, kto jest lepszym chrześcijaninem. | Oceniaj rozumienie argumentu i wierność źródłom. Nie twórz rankingu osób lub tradycji na podstawie zasady porządkowania nauczania. |
+
+**Jak przeprowadzić ćwiczenie.** W [karcie CSV](assets/02_04_karta_hierarchii_prawd.csv) zapisz: wspólne pytanie, dokładny ustęp obu źródeł i granicę uzasadnionej zgodności. W HP1 porównaj § 6.1 z deklaracją opisaną w § 6.2: odróżnij treść zdania od jego historycznego zastosowania. W HP2 ułóż kolejność: najpierw podstawa, potem jej związek z omawianym twierdzeniem. Zakończ zdaniem zaznaczającym, czego ta para tekstów nie rozstrzyga. Ćwiczenie opisuje zasadę z katolickiego dekretu soborowego; nie przypisuje jej automatycznie drugiej stronie dialogu.
+
+**Źródło jednostki:** Sobór Watykański II. *Unitatis redintegratio*: dekret o ekumenizmie, nr 11 [Internet]. Watykan; 1964 lis 21 [cyt. 2026 gru 7]. [Tekst oficjalny, EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html).
+
 ## 7. Synod Biskupów: słuchanie, dokument końcowy, akt Biskupa Rzymskiego
 
 ### 7.1. Kan. 342–344 i zwyczajny tryb doradczy
