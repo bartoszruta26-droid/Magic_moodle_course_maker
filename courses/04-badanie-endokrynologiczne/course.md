@@ -655,6 +655,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Ćwiczenie § 5.5.7: zakres zalecenia dotyczącego 17-OHP](5_4_tomografia_komputerowa_tk_w_endokrynologii.md#557-kiedy-zalecenie-dotyczące-17-ohp-ma-zastosowanie) · [karta CSV](assets/5_4_karta_zakresu_zalecenia_17ohp.csv)
 - [Ćwiczenie § 5.5.8: choroby współistniejące](5_4_tomografia_komputerowa_tk_w_endokrynologii.md#558-choroba-współistniejąca-nie-ustala-przyczyny) · [karta CSV](assets/5_4_karta_chorob_wspolistniejacych_macs.csv)
 - [Ćwiczenie § 5.5.9: wydolność nadnerczy](5_4_tomografia_komputerowa_tk_w_endokrynologii.md#559-obraz-obustronny-nie-rozstrzyga-wydolności-nadnerczy) · [karta CSV](assets/5_4_karta_oceny_niedoczynnosci_nadnerczy.csv)
+- [Ćwiczenie § 5.5.10: kontekst decyzji przy MACS](5_4_tomografia_komputerowa_tk_w_endokrynologii.md#5510-podobny-obraz-nie-oznacza-tej-samej-decyzji) · [karta CSV](assets/5_4_karta_kontekstu_decyzji_macs.csv)
 
 ### 5.5. Rezonans magnetyczny (MRI) w diagnostyce endokrynologicznej
 - MRI przysadki z protokołem dynamicznym

@@ -351,6 +351,19 @@ W [karcie kontroli hormonalnej (CSV)](assets/5_4_karta_kontroli_hormonalnej_nadn
 
 **Debriefing:** w [karcie oceny wydolności nadnerczy (CSV)](assets/5_4_karta_oceny_niedoczynnosci_nadnerczy.csv) zapisz oddzielnie: obie strony i typ zmian, czy typ ustalono czy tylko rozważano, oraz jaki wniosek o czynności znajduje się w dokumentacji. Nie dopisuj wyników ani zaleceń leczenia. Ćwiczenie nie podaje progów ani schematu badań i nie zastępuje oceny klinicznej.
 
+#### 5.5.10. Podobny obraz nie oznacza tej samej decyzji
+
+**Cel:** rozpoznać, które dane wspierają indywidualną rozmowę kliniczną i nie wynikają z obrazu TK. [ESE/ENSAT 2023, R.6.1.7](https://academic.oup.com/ejendo/article/189/1/G1/7198474) dotyczy obustronnego rozrostu lub obustronnych gruczolaków przy rozpoznanym łagodnym autonomicznym wydzielaniu kortyzolu (MACS). Zalecenie sugeruje indywidualizację rozważanych opcji. Wymienia wiek, płeć, stopień autonomii kortyzolu, stan ogólny, choroby współistniejące i preferencje osoby. Nie jest to algorytm, który z samego obrazu lub pojedynczego wyniku hormonalnego wybiera postępowanie.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| DM1 | Dwa fikcyjne przypadki mają podobnie opisane obustronne gruczolaki i udokumentowane MACS; ocena stanu ogólnego wyraźnie się różni. | Zachowaj informacje niezależnie. Podobny obraz nie rozstrzyga o tym, jaka decyzja będzie właściwa. |
+| DM2 | Raport opisuje stopień autonomii wydzielania kortyzolu, ale nie opisuje chorób współistniejących ani ich przebiegu. | Wskaż zakres dostępnych danych. Wynik hormonalny nie zastępuje udokumentowanej oceny klinicznej. |
+| DM3 | W notatce wpisano «zgoda», nie określono jednak, jaką opcję omówiono ani jakie preferencje zgłosiła osoba. | Nie utożsamiaj krótkiego wpisu z udokumentowaną preferencją dotyczącą konkretnej opcji. |
+| DM4 | Wspólny formularz zestawia wiek i płeć, lecz nie podaje, jak zespół uwzględnił stan ogólny i oczekiwania. | Nie twórz rankingu na podstawie tych pól. Zapisz, które informacje zostały ujęte, a których nie ma. |
+
+**Debriefing:** w [karcie kontekstu decyzji (CSV)](assets/5_4_karta_kontekstu_decyzji_macs.csv) podaj źródło oceny obrazowej, informacje kliniczne i preferencję, o ile została udokumentowana. Brak zapisu oznacz jawnie. Ćwiczenie nie ustala wskazań do leczenia i nie wybiera opcji dla konkretnej osoby.
+
 ### 5.6. Różnicowanie wybranych zmian nadnerczy
 
 | Zmiana | Możliwe cechy TK | Ważne ograniczenia |
