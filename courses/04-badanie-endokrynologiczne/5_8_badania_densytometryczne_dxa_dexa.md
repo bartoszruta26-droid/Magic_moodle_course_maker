@@ -412,6 +412,21 @@ VFA służy przede wszystkim wykrywaniu złamań kręgów, a nie pełnej diagnos
 **Ćwiczenie:** uzupełnij [kartę porównania VFA (CSV)](materialy/5_8_karta_porownania_vfa.csv). Zapisz, czy dany poziom był ocenialny w każdym badaniu i co raport stwierdza o zmianie. Jeżeli nie masz porównywalnej podstawy, wpisz „porównanie niepotwierdzone”. Nie używaj reguł najmniejszej istotnej zmiany BMD do rozpoznawania zmian kształtu kręgu. To ćwiczenie z odczytu opisu, nie samodzielna interpretacja obrazu ani zalecenie dalszej diagnostyki.
 
 
+<a id="vfa-cel-dalszego-obrazowania"></a>
+
+### 9.4.3. VFA: inne pytanie przy kontroli ryzyka, inne przy niejasnym obrazie
+
+**Cel:** rozdziel dwa powody dalszej oceny. [ISCD, stanowiska dla dorosłych z 2023 r.](https://iscd.org/official-positions-2023/) opisuje osobno kontrolne obrazowanie boczne u osób nadal wysokiego ryzyka oraz wskazania do rozważenia innej metody po VFA. W drugiej grupie są m.in. niejednoznaczne złamania, nieidentyfikowalne kręgi w zakresie T7–L4 oraz zmiany sklerotyczne lub lityczne. Decyzja o dalszym obrazowaniu opiera się na pełnym obrazie klinicznym i opisie VFA. Nie służy ona automatycznemu wyborowi rodzaju badania na podstawie etykiety, tym bardziej przy braku raportu.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| RTV1 | W porównywalnym VFA opisano brak zmian; w dokumentacji widnieje nadal wysokie ryzyko, bez nowej niejasności obrazu. | Odróżnij planową kontrolę boczną u osób nadal wysokiego ryzyka od wyjaśniania konkretnej nieocenialnej zmiany. Nie ustalaj terminu na podstawie tego ćwiczenia. |
+| RTV2 | Raport wskazuje niejednoznaczną deformację T10 i nie rozstrzyga, czy jest złamaniem. | Przekaż pytanie o charakter deformacji i zachowaj niejednoznaczność. Samo odczekanie do kolejnego VFA nie odpowiada na pytanie o zasadność innej metody. |
+| RTV3 | W opisie VFA wskazano zmianę sklerotyczną, której charakteru nie ustalono. | Nie klasyfikuj jej jako osteoporozy ani choroby nowotworowej na podstawie VFA. Przekaż sformułowanie raportu i pytanie do oceny klinicznej. |
+| RTV4 | Z dostępnej kopii można odczytać wynik BMD; opis VFA nie dotarł. | Odnotuj brak dokumentacji i najpierw ustal, czy VFA wykonano. Nie utożsamiaj niedostępnego raportu z nieocenialnym obrazem ani z prawidłowym wynikiem. |
+
+**Ćwiczenie:** użyj [karty celu dalszego obrazowania (CSV)](materialy/5_8_karta_celu_dalszego_obrazowania.csv). Zapisz: co naprawdę wynika z opisu, czego nie potwierdzono oraz czy pytanie dotyczy kontroli w czasie, charakterystyki wyniku, czy pozyskania dokumentacji. Nie ustalaj rozpoznania, rodzaju badania ani terminu; to ćwiczenie z przekazania informacji.
+
 ### 9.5. Schemat oceny złamania kręgu
 
 ~~~mermaid

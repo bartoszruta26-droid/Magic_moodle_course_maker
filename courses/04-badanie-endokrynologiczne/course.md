@@ -704,6 +704,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [BMD i TBS: inne zasady odczytu](5_8_badania_densytometryczne_dxa_dexa.md#1051-bmd-i-tbs-inne-zasady-odczytu-tego-samego-obrazu) · [karta CSV](assets/5_8_karta_bmd_i_tbs.csv)
 - [Fantom kontrolny a ocena precyzji pomiaru u osób](5_8_badania_densytometryczne_dxa_dexa.md#152-fantom-kontrolny-a-ocena-precyzji-pomiaru-u-osób) · [karta CSV](assets/5_8_karta_fantomu_i_precyzji.csv)
 - [Porównanie badań VFA](5_8_badania_densytometryczne_dxa_dexa.md#942-vfa-przy-kontroli-nowo-opisane-nie-zawsze-jest-nowe) · [karta CSV](materialy/5_8_karta_porownania_vfa.csv)
+- [Cel dalszego obrazowania po VFA](5_8_badania_densytometryczne_dxa_dexa.md#vfa-cel-dalszego-obrazowania) · [karta CSV](materialy/5_8_karta_celu_dalszego_obrazowania.csv)
 
 ### 5.9. Diagnostyka radiologiczna
 - Radiogramy w ocenie zmian kostnych
