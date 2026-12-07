@@ -105,7 +105,7 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
             # comments and exact text; scoring and publish limits are separate.
             bank = parse_gift(source.lstrip("\ufeff"), source_name=ref, legacy_med10=legacy_med10)
         except GiftParseError as exc:
-            raise ValueError(f"Quiz {activity.ref!r}: błąd składni pliku GIFT.") from exc
+            raise ValueError(f"Quiz {activity.ref!r}: błąd składni pliku GIFT {ref!r}.") from exc
         if not bank.questions:
             raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
     elif activity.kind == "assignment" and "markdown_file" in activity.resource:

@@ -1308,3 +1308,22 @@ def test_first_book_chapter_cannot_be_a_subchapter(tmp_path):
     with pytest.raises(ValueError, match="pierwszy rozdział nie może być podrozdziałem"):
         export()
     assert output.read_bytes() == baseline
+
+
+def test_quiz_syntax_error_identifies_bank_without_question_text(tmp_path):
+    import pytest
+
+    source = tmp_path / "source"
+    quiz = _source_with_file_activity(source, "quiz")
+    quiz.mkdir()
+    (quiz / "quiz.yaml").write_text("questions_file: bank-zestaw-a.txt\n", encoding="utf-8")
+    (quiz / "bank-zestaw-a.txt").write_text(
+        "::syntetyczna-nazwa::Treść przykładu {=Tak ~Nie", encoding="utf-8"
+    )
+    output = tmp_path / "manifest.json"
+    with pytest.raises(ValueError, match="błąd składni pliku GIFT") as error:
+        export_course_json(load_course(source), output)
+    message = str(error.value)
+    assert "bank-zestaw-a.txt" in message
+    assert "syntetyczna-nazwa" not in message and "Treść przykładu" not in message
+    assert not output.exists()
