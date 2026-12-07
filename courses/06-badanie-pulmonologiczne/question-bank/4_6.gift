@@ -63,3 +63,9 @@
 ~Podobieństwo liczb wystarcza do zamknięcia kontroli aparatu.#Dotyczy zgodności prób, a nie niezależnej kontroli urządzenia.
 ~Każdy z wyników na pewno jest za niski.#Nie ustalono ani wielkości, ani kierunku ewentualnego błędu.
 }
+
+::PULMO_4_6_GTD_01::Raport DLCO podaje udział tlenu w mieszaninie testowej. Brakuje wpisu o dodatkowym tlenie przed badaniem. Co można stwierdzić? {
+=Warunek mieszaniny opisano, lecz dodatkowy tlen przed badaniem pozostaje niepotwierdzony.#Dotyczą różnych etapów i wymagają osobnych wpisów.
+~Na pewno nie używano dodatkowego tlenu przed badaniem.#Skład gazu testowego tego nie potwierdza.
+~Można wpisać tę samą wartość jako ciśnienie tlenu w pęcherzykach.#Udział i ciśnienie to różne wielkości.
+}

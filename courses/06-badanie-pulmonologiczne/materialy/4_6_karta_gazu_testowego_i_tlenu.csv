@@ -1,0 +1,5 @@
+karta;fikcyjna_dokumentacja;odczyt
+"GTD1";"Dziennik opisuje tlen w mieszaninie testowej, ale nic nie mówi o tlenie przed badaniem.";"Masz opis mieszaniny do manewru, nie opis przygotowania. Status dodatkowego tlenu pozostaje niepotwierdzony."
+"GTD2";"W notatce wpisano „bez dodatkowego tlenu przed badaniem”; nie wskazano mieszaniny użytej w manewrze.";"Informacji o przygotowaniu nie podstawiaj za zapis dotyczący gazu testowego."
+"GTD3";"Charakterystyka mieszaniny testowej w dwóch raportach jest taka sama. Badania wykonano w ośrodkach o różnych ciśnieniach barometrycznych.";"Udział tlenu w mieszaninie nie mówi, że ciśnienia były takie same. Sprawdź sposób raportowania i odniesienia do ciśnienia (§4.6.3.3)."
+"GTD4";"Wydruk zawiera skrót „O₂” i jedną wartość, lecz bez wskazania, czy chodzi o mieszaninę, przygotowanie czy ciśnienie.";"Nie klasyfikuj nieopisanego pola na podstawie skrótu. Ustal znaczenie, jednostkę i miejsce zapisu w pracowni."

@@ -245,6 +245,7 @@
 - [Wywiad o ekspozycji na CO a wynik COHb](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4635-wywiad-o-ekspozycji-na-co-a-wynik-cohb) · [Karta CSV](materialy/4_6_karta_kontekstu_cohb.csv)
 - [Pozycja ciała i wysiłek jako warunki pomiaru](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4636-pozycja-ciała-i-wysiłek-jako-warunki-pomiaru) · [Karta CSV](materialy/4_6_karta_pozycji_i_wysilku_dlco.csv)
 - [Tlen przed badaniem DLCO jako warunek pomiaru](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4637-tlen-przed-badaniem-dlco-jako-warunek-pomiaru) · [Karta CSV](materialy/4_6_karta_kontekstu_tlenu_dlco.csv)
+- [Gaz testowy a dodatkowy tlen przed badaniem](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4638-gaz-testowy-a-dodatkowy-tlen-przed-badaniem) · [Karta CSV](materialy/4_6_karta_gazu_testowego_i_tlenu.csv)
 
 ### 4.7. Próby wysiłkowe i testy funkcjonalne
 

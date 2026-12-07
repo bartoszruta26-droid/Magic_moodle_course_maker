@@ -265,6 +265,20 @@ Nie przenoś do przekazania samej liczby. [Tabela 4 standardu ERS/ATS](https://p
 
 **Ćwiczenie:** [karta kontekstu tlenu (CSV)](materialy/4_6_karta_kontekstu_tlenu_dlco.csv). W każdej karcie zapisz osobno to, co potwierdza raport, oraz brak lub granicę wniosku. Materiał dotyczy czytania dokumentacji; nie jest instrukcją samodzielnego odłączania tlenu, zmiany jego przepływu ani organizowania badania poza pracownią.
 
+### 4.6.3.8. Gaz testowy a dodatkowy tlen przed badaniem
+
+**Cel:** rozróżnić informacje o mieszaninie użytej w manewrze, dodatkowym tlenie przed badaniem i warunkach ciśnieniowych. [Standard ERS/ATS, część „Inspired gas composition”](https://publications.ersnet.org/content/erj/49/1/1600016.full.pdf#page=12) omawia udział tlenu w mieszaninie do pomiaru. To inne pole niż zapis o dodatkowym tlenie podczas przygotowania (§4.6.3.7). Udział składnika w mieszaninie jest wielkością bezwymiarową, a ciśnienie ma odrębną jednostkę. Z samej etykiety gazu nie wynika ciśnienie parcjalne tlenu w pęcherzykach danej osoby ani przyczyna różnicy DLCO.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| GTD1 | Dziennik opisuje tlen w mieszaninie testowej, ale nic nie mówi o tlenie przed badaniem. | Masz opis mieszaniny do manewru, nie opis przygotowania. Status dodatkowego tlenu pozostaje niepotwierdzony. |
+| GTD2 | W notatce wpisano „bez dodatkowego tlenu przed badaniem”; nie wskazano mieszaniny użytej w manewrze. | Informacji o przygotowaniu nie podstawiaj za zapis dotyczący gazu testowego. |
+| GTD3 | Charakterystyka mieszaniny testowej w dwóch raportach jest taka sama. Badania wykonano w ośrodkach o różnych ciśnieniach barometrycznych. | Udział tlenu w mieszaninie nie mówi, że ciśnienia były takie same. Sprawdź sposób raportowania i odniesienia do ciśnienia (§4.6.3.3). |
+| GTD4 | Wydruk zawiera skrót „O₂” i jedną wartość, lecz bez wskazania, czy chodzi o mieszaninę, przygotowanie czy ciśnienie. | Nie klasyfikuj nieopisanego pola na podstawie skrótu. Ustal znaczenie, jednostkę i miejsce zapisu w pracowni. |
+
+**Ćwiczenie:** uzupełnij [kartę gazu testowego i dodatkowego tlenu (CSV)](materialy/4_6_karta_gazu_testowego_i_tlenu.csv). W czterech przypadkach wskaż, co udokumentowano, czego nie podano i co pozostaje do wyjaśnienia. To ćwiczenie z lektury wydruków, nie instrukcja przygotowania gazu, zmiany tlenoterapii ani wykonania badania.
+
+
 ## 4.6.4. Materiały audiowizualne i źródła internetowe
 
 [Omówienie standardu interpretacyjnego ERS/ATS](https://channel.ersnet.org/media-241-ersats-technical-standard-on-interpretive-strategies-for-routine-lung-function-tests), ERS Respiratory Channel, anglojęzyczna strona wydawcy. 6 XII 2026 potwierdzono tytuł i powiązanie z publikacją [2]. Nie potwierdzono odtwarzania, napisów ani praw do ponownego użycia. Zadanie nie wymaga nagrania: równoważny materiał stanowią tabela i opis procesu powyżej oraz rycina 11 w standardzie [2], bez kopiowania grafiki.
