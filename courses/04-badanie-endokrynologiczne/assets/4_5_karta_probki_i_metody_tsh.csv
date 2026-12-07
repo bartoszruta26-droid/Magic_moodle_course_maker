@@ -1,0 +1,5 @@
+id,pobranie_a,pobranie_b,metoda_a,metoda_b,co_zmieniono,wniosek
+"TP1","P01","P01","A","B","inna metoda, to samo pobranie","Jeśli pracownia potwierdza porównywalność próbek, różnica nie opisuje zmiany między pobraniami. Wymaga interpretacji metodowej."
+"TP2","P01","P02","A","A","nowe pobranie, ta sama metoda","Powtórne oznaczenie nie jest niezależnym porównaniem metod. Sprawdź warunki obydwu pobrań."
+"TP3","P01","P02","A","B","zmieniły się zarówno próbka, jak i metoda","Bez dodatkowych danych nie przypisuj różnicy wyłącznie platformie ani zmianie stanu pacjenta."
+"TP4","P01","niepodany","A","B","druga metoda znana, pochodzenie próbki niepotwierdzone","Poproś o powiązanie z pobraniem i informację o materiale. Nie zakładaj tożsamości próbki na podstawie daty wydania."

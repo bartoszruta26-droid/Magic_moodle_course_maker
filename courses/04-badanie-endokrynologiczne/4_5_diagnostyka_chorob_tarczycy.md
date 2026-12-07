@@ -536,6 +536,19 @@ Wzorzec wysokiego FT4/FT3 przy niesupresyjnym TSH może wynikać z:
 
 Rzadkich rozpoznań nie należy stawiać przed wykluczeniem przyczyn częstszych i interferencji.
 
+#### 14.4.1. Dwie metody nie muszą oznaczać dwóch pobrań
+
+Przy nietypowym TSH lub FT4 osobno zapisz **identyfikator i czas pobrania** oraz **metodę, którą uzyskano wynik**. Wytyczne ETA 2026 wskazują, że porównanie tej samej próbki w różnych immunoanalizach może pomóc w rozpoznawaniu interferencji, zwłaszcza gdy wyniki zależą od metody [2, 12]. Różnica metodowa jest wskazówką do omówienia z laboratorium, a nie samodzielnym dowodem rodzaju zakłócenia. Zgodność również nie wyklucza wszystkich interferencji, zwłaszcza jeśli testy są podatne na to samo zakłócenie. W opisie uwzględnij jednostki, zakresy odniesienia i rodzaj materiału. Decyzję o przydatności porównania, w tym zgodności materiału dla obu metod, ustala pracownia.
+
+| Karta | Pierwsze → drugie pobranie | Pierwsza → druga metoda | Wniosek do przekazania |
+| --- | --- | --- | --- |
+| TP1 | P01 → P01 | A → B | inna metoda, to samo pobranie. Jeśli pracownia potwierdza porównywalność próbek, różnica nie opisuje zmiany między pobraniami. Wymaga interpretacji metodowej. |
+| TP2 | P01 → P02 | A → A | nowe pobranie, ta sama metoda. Powtórne oznaczenie nie jest niezależnym porównaniem metod. Sprawdź warunki obydwu pobrań. |
+| TP3 | P01 → P02 | A → B | zmieniły się zarówno próbka, jak i metoda. Bez dodatkowych danych nie przypisuj różnicy wyłącznie platformie ani zmianie stanu pacjenta. |
+| TP4 | P01 → niepodany | A → B | druga metoda znana, pochodzenie próbki niepotwierdzone. Poproś o powiązanie z pobraniem i informację o materiale. Nie zakładaj tożsamości próbki na podstawie daty wydania. |
+
+**Ćwiczenie:** [karta próbki i metody (CSV)](assets/4_5_karta_probki_i_metody_tsh.csv). W TP1 i TP3 zastosowano identyczne oznaczenia metod A i B, lecz dopiero numer pobrania ujawnia, które porównanie dotyczy tej samej próbki. W TP4 zapisz, o jaką brakującą informację prosisz; nie zapisuj dwóch publikacji jako dwóch pobrań. Podaj wniosek w formie: obserwacja → niewiadoma → osoba lub jednostka, która może zweryfikować interpretację. [Wytyczne ETA 2026, rozdziały o TSH oraz FT4/FT3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13482799/), odczyt 7 XII 2026. A i B są fikcyjnymi metodami, a P01 i P02 fikcyjnymi oznaczeniami pobrania. Materiał nie zaleca zmiany terapii, odstawiania substancji ani rozpoznania z jednej pary wyników.
+
 ### 14.5. Algorytm postępowania przy wyniku niezgodnym
 
 ~~~mermaid

@@ -508,6 +508,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Interpretacja wzorców nadczynności i tyreotoksykozy
 - Wpływ ciąży, leków i chorób pozatarczycowych na wyniki
 - Monitorowanie leczenia i ryzyko interferencji
+- [Ćwiczenie § 14.4.1: ta sama próbka, inna metoda](4_5_diagnostyka_chorob_tarczycy.md) · [karta CSV](assets/4_5_karta_probki_i_metody_tsh.csv)
 
 ### 4.6. Diagnostyka osi podwzgórze–przysadka–nadnercza
 - Kortyzol poranny
