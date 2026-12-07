@@ -312,6 +312,19 @@ W [karcie kontroli hormonalnej (CSV)](assets/5_4_karta_kontroli_hormonalnej_nadn
 
 **Debriefing:** w [karcie wzorca obustronnego (CSV)](assets/5_4_karta_wzorca_obustronnego.csv) zapisz kategorię roboczą albo «nieustalona», dowód z opisu i informację, której nie udało się potwierdzić. Oddziel cechy jednej zmiany (por. § 5.5.5), podobieństwo obu zmian i wynik badania hormonalnego. Przypadki fikcyjne uczą komunikacji klinicznej; nie rozpoznają choroby ani nie określają leczenia.
 
+#### 5.5.7. Kiedy zalecenie dotyczące 17-OHP ma zastosowanie?
+
+**Cel:** rozpoznać, czy opis przypadku spełnia przesłanki konkretnego zalecenia, bez przenoszenia wskazania na wszystkie obustronne znaleziska. [ESE/ENSAT 2023, R.6.1.4](https://academic.oup.com/ejendo/article/189/1/G1/7198474) sugeruje oznaczenie 17-hydroksyprogesteronu (17-OHP) u osób z opisanym obustronnym rozrostem nadnerczy bez autonomicznego wydzielania kortyzolu. Podanym w zaleceniu celem jest wykluczenie wrodzonego przerostu nadnerczy z niedoboru 21-hydroksylazy. Obraz TK sam nie dowodzi ani braku autonomicznego wydzielania, ani obecności tego niedoboru.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zakresu zalecenia |
+| --- | --- | --- |
+| ZO1 | Obustronny rozrost; ocena zespołu nie wykazała autonomicznego wydzielania kortyzolu. | Udokumentowano obie przesłanki. R.6.1.4 sugeruje rozważenie oznaczenia 17-OHP w określonym celu różnicowym. |
+| ZO2 | Obustronny rozrost; w przekazanej dokumentacji nie ma wyniku ani podsumowania oceny wydzielania kortyzolu. | Brak dokumentu nie jest dowodem braku autonomii. Na podstawie przekazu nie można potwierdzić zakresu zalecenia. |
+| ZO3 | Dwie odrębne zmiany opisano jako gruczolaki; nie wykazano autonomii kortyzolu. | Brak autonomii to tylko jedna przesłanka. Udokumentowany wzorzec nie jest obustronnym rozrostem. |
+| ZO4 | Opis wskazuje rozrost, a zespół udokumentował autonomiczne wydzielanie kortyzolu. | Druga przesłanka nie jest spełniona. To nie jest twierdzenie, że oznaczenie jest przeciwwskazane z innych powodów. |
+
+**Debriefing:** w [karcie zakresu zalecenia (CSV)](assets/5_4_karta_zakresu_zalecenia_17ohp.csv) wskaż osobno wzorzec obrazowy, stan wiedzy o wydzielaniu kortyzolu i zakres cytatu. W ostatniej kolumnie odróżnij „nie dotyczy na podstawie tych danych” od „nie można ustalić”. Ćwiczenie nie określa progu wyniku, nie zastępuje konsultacji i nie służy do zlecania badań ani rozpoznawania przyczyny u konkretnej osoby.
+
 ### 5.6. Różnicowanie wybranych zmian nadnerczy
 
 | Zmiana | Możliwe cechy TK | Ważne ograniczenia |
