@@ -258,6 +258,21 @@ W ćwiczeniu sprawdź wymiar, jednorodność i fazę pomiaru osobno. Następnie 
 
 W [karcie zmiany średnicy (CSV)](assets/5_4_karta_zmiany_srednicy_nadnercza.csv) zapisz odrębnie daty, potwierdzenie, że chodzi o tę samą zmianę, maksymalny wymiar, jednostkę i pewność porównania. Różnicę procentową wylicz przed zaokrągleniem. Brak spełnienia progu z R.5.2 nie rozstrzyga o charakterze zmiany ani o dalszym postępowaniu. Przykłady są świadomie fikcyjne i uczą czytania wyniku, nie kierowania konkretnej osoby na badanie lub zabieg.
 
+#### 5.5.3. Nadzór hormonalny: odróżnij rutynę od zmiany sytuacji klinicznej
+
+**Cel ćwiczenia:** przeczytać osobno opis obrazu, udokumentowaną ocenę hormonalną i aktualny stan kliniczny. [ESE/ENSAT 2023, R.5.3](https://academic.oup.com/ejendo/article/189/1/G1/7198474) odradza rutynowe powtarzanie oceny hormonalnej, jeśli jej początkowe wyniki były w zakresach referencyjnych. Wyjątki to nowe cechy kliniczne wskazujące na możliwą aktywność hormonalną lub pogorszenie chorób współistniejących, np. nadciśnienia albo cukrzycy typu 2. Stwierdzenie wyjątku otwiera ponowną ocenę przez uprawniony zespół; samo nie rozpoznaje przyczyny.
+
+| Karta | Ocena wyjściowa | Zmiana w obserwacji | Co wynika z danych? | Czego nie wnioskować? |
+| --- | --- | --- | --- | --- |
+| KH1 | Wstępna ocena udokumentowana; wyniki w zakresie referencyjnym | Brak nowych cech aktywności; choroby współistniejące bez pogorszenia | Brak przesłanki do rutynowego powtarzania badań według R.5.3. | Sam upływ roku nie jest takim wskazaniem. |
+| KH2 | Wstępna ocena udokumentowana; wyniki w zakresie referencyjnym | Pojawiły się nowe cechy kliniczne potencjalnie związane z aktywnością hormonalną | Nowa informacja może uzasadniać ponowną ocenę przez właściwy zespół. | To nie dowód nadmiernego wydzielania ani dyspozycja wykonania całego panelu. |
+| KH3 | Wstępna ocena udokumentowana; wyniki w zakresie referencyjnym | W kolejnych wizytach udokumentowano pogorszenie kontroli cukrzycy typu 2 | Pogorszenie choroby współistniejącej jest wyjątkiem wskazanym w R.5.3. | Nie przypisuj pogorszenia nadnerczu bez oceny innych przyczyn. |
+| KH4 | W archiwum tylko opis TK z określeniem „łagodna” | Nie odnaleziono dokumentacji wyjściowej oceny hormonalnej | Brak danych: najpierw ustal, czy ocena wyjściowa była przeprowadzona i jaki był wynik. | Łagodny obraz nie jest wynikiem oznaczenia hormonalnego. |
+
+**Debriefing:** porównaj KH1 i KH4. Jedna karta dokumentuje wyniki w zakresach referencyjnych, druga nie dokumentuje wyników. Nie wpisuj w obu „prawidłowa ocena”. Następnie porównaj KH2 i KH3: zarówno nowe cechy, jak i pogorszenie choroby współistniejącej mogą zmienić zasadność ponownej oceny, ale żadne nie pozwala przypisać przyczyny na podstawie samej karty.
+
+W [karcie kontroli hormonalnej (CSV)](assets/5_4_karta_kontroli_hormonalnej_nadnercza.csv) zaznacz osobno dane wyjściowe, zmianę w obserwacji i granicę wniosku. R.5.3 nie zastępuje odrębnej rekomendacji R.5.4 dla osób z już stwierdzonym łagodnym autonomicznym wydzielaniem kortyzolu ani obrazowej oceny wzrostu z R.5.2. Cztery scenariusze są fikcyjne. Lokalna ścieżka konsultacji i dobór oznaczeń nie są przedmiotem tego ćwiczenia.
+
 ### 5.6. Różnicowanie wybranych zmian nadnerczy
 
 | Zmiana | Możliwe cechy TK | Ważne ograniczenia |
