@@ -140,6 +140,19 @@ W [karcie przesiewu i funkcjonowania](materialy/16_3_karta_przesiewu_i_funkcjono
 
 **Ćwiczenie:** uzupełnij [kartę zapisu wersji Mini-Cog (CSV)](materialy/16_3_karta_zapisu_wersji_mini_cog.csv). Dla MK1 i MK2 ułóż po jednym zdaniu, które oddziela to, co wiadomo, od elementu nieudokumentowanego lub niewykonanego. Ćwiczenie nie zawiera zadań testu, list słów ani instrukcji punktowania i nie jest podstawą rozpoznania. Materiał autorów jest anglojęzyczny; dobór wersji, kompetencje i środowisko oceny ustala się osobno w miejscowym zespole.
 
+#### 4.2.3. Mini-Cog: Powtórzenie i odroczone przypomnienie to różne obserwacje
+
+**Cel:** odróżnić zapis początkowej rejestracji od późniejszego przypominania i oddzielić odpowiedź spontaniczną od odpowiedzi po podpowiedzi. [Standaryzowana instrukcja autorów Mini-Cog](https://mini-cog.com/wp-content/uploads/2022/03/Standardized-English-Mini-Cog-1-19-16-EN_v1-low-1.pdf#page=1) rozdziela te etapy; wynik przypominania odnosi do odpowiedzi spontanicznych, bez podpowiedzi. Poniższe karty dotyczą wyłącznie lektury cudzej notatki. Nie odtwarzają treści zadań, sposobu podawania ani progów.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| PM1 | Odnotowano poprawne powtórzenie materiału na początku. Brakuje wpisu z etapu odroczonego przypominania. | Zapis potwierdza tylko obserwację z początku. Nie odtwarzaj późniejszego wyniku. |
+| PM2 | W etapie odroczonym prowadzący zapisał spontaniczną odpowiedź, a potem inną odpowiedź po dodatkowej podpowiedzi. | Zachowaj kolejność i rozdziel odpowiedzi. Nie doliczaj odpowiedzi po podpowiedzi do wyniku spontanicznego. |
+| PM3 | W podsumowaniu jest liczba, ale nie opisano ani etapu, ani użycia podpowiedzi. | Przekaż, że liczba pochodzi z podsumowania i nie da się ustalić jej znaczenia bez zapisu źródłowego. |
+| PM4 | Zespół odnotował możliwą ocenę odroczonego przypominania i brak spontanicznej odpowiedzi. W innym raporcie tę część pominięto. | Nie utożsamiaj obserwacji braku odpowiedzi z brakiem przeprowadzonej próby. |
+
+**Ćwiczenie:** w [karcie zapisu przypominania (CSV)](materialy/16_3_karta_zapisu_przypominania_mini_cog.csv) wskaż etap, informację o podpowiedzi i to, czego nie da się ustalić. Jeżeli autor podpisał niejednoznaczną liczbę jako wynik, zachowaj jej pochodzenie, lecz nie dopisuj przebiegu próby. Przesiew nie jest rozpoznaniem, a prawidłowy wynik sam nie wyklucza otępienia (por. [NICE NG97, pkt 1.2.4](https://www.nice.org.uk/guidance/ng97/chapter/Recommendations#diagnosis)).
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.

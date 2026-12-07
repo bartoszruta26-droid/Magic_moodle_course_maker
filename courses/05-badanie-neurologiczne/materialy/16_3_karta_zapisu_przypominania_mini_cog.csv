@@ -1,0 +1,5 @@
+"karta","dane_fikcyjne","odczyt"
+"PM1","Odnotowano poprawne powtórzenie materiału na początku. Brakuje wpisu z etapu odroczonego przypominania.","Zapis potwierdza tylko obserwację z początku. Nie odtwarzaj późniejszego wyniku."
+"PM2","W etapie odroczonym prowadzący zapisał spontaniczną odpowiedź, a potem inną odpowiedź po dodatkowej podpowiedzi.","Zachowaj kolejność i rozdziel odpowiedzi. Nie doliczaj odpowiedzi po podpowiedzi do wyniku spontanicznego."
+"PM3","W podsumowaniu jest liczba, ale nie opisano ani etapu, ani użycia podpowiedzi.","Przekaż, że liczba pochodzi z podsumowania i nie da się ustalić jej znaczenia bez zapisu źródłowego."
+"PM4","Zespół odnotował możliwą ocenę odroczonego przypominania i brak spontanicznej odpowiedzi. W innym raporcie tę część pominięto.","Nie utożsamiaj obserwacji braku odpowiedzi z brakiem przeprowadzonej próby."
