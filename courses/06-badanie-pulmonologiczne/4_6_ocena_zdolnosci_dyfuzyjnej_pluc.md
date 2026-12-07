@@ -82,6 +82,19 @@ W [standardzie ERS/ATS, tabela 3](https://publications.ersnet.org/highwire/marku
 
 Przykłady są fikcyjne. Nie wskazują rozpoznania ani nie rozstrzygają, czy daną osobę należy zbadać ponownie.
 
+### 4.6.2.5. Sesja bez manewru A: liczba orientacyjna albo brak wartości
+
+**Cel ćwiczenia:** rozróżnić wynik o ograniczonej jakości, brak wartości do raportowania oraz brak dokumentacji na wydruku. [Standard ERS/ATS, tabela 3 i opis kontroli jakości](https://publications.ersnet.org/content/erj/49/1/1600016.full.pdf#page=22) rozpatruje tu sesję już zakończoną, w której nie uzyskano żadnego manewru A. Jeśli zapisano manewry B, C lub D, podaje się średnią z manewrów tych klas i wyraźnie zaznacza odstępstwa od kryteriów akceptowalności. Manewrów F nie włącza się do średniej. Jeśli uzyskano wyłącznie F, standard nie przewiduje podania wartości DLCO; nie zastępuje się jej zerem.
+
+| Karta | Dane z jednej fikcyjnej sesji (mL/min/mmHg) | Wartość w raporcie technicznym | Co zachować w opisie |
+| --- | --- | ---: | --- |
+| BD1 | B 18,0; C 20,0; D 22,0 | 20,0 | Średnia z trzech manewrów B–D, brak A; trzeba opisać ograniczenia. |
+| BD2 | B 18,0; F 24,0 | 18,0 | Uwzględniono B; F wyłączono. Nie potwierdzono sesji o pełnej jakości. |
+| BD3 | F 18,0; F 19,0 | Nie podaje się | Dwie wartości w wydruku roboczym nie oznaczają dwóch wartości nadających się do raportu. |
+| BD4 | Skrót zawiera liczbę, lecz pominięto klasy manewrów | Nie da się zweryfikować podstawy wyniku | Brak klas nie jest dowodem, że wszystkie manewry były F albo że któryś był A. |
+
+**Ćwiczenie:** na [karcie sesji bez manewru A (CSV)](materialy/4_6_karta_dlco_bez_proby_a.csv) zapisz liczbę użytych manewrów, wynik i osobną uwagę o jakości. Porównaj BD3 z BD4: w pierwszym przypadku znamy udokumentowaną przyczynę braku raportowanej wartości, w drugim nie znamy podstawy liczby. Nie ustalaj klasy na podstawie samego wyniku ani bliskości wartości liczbowych. Ćwiczenie dotyczy odczytu dokumentacji, nie wykonywania badania ani podejmowania decyzji klinicznych.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.
