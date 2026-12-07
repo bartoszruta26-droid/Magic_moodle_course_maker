@@ -510,6 +510,19 @@ WHODAS 2.0 opisuje trudności w funkcjonowaniu w okresie ostatnich 30 dni. To in
 
 **Ćwiczenie:** w [karcie zapisu WHODAS (CSV)](materialy/16_3_karta_whodas_brak_i_nie_dotyczy.csv) podaj okres, fakt wykonania lub niewykonania, przyczynę podaną albo nieustaloną i granicę opisu. Materiał nie powiela pytań kwestionariusza, nie nadaje punktów i nie służy do obliczania wyniku ogólnego.
 
+#### 8.4.4. WHODAS 2.0: dni niemożności a dni ograniczenia
+
+**Cel:** nie liczyć tych samych dni dwukrotnie i nie zamieniać liczby dni na ocenę trudności. W podręczniku WHO [WHODAS 2.0, §7.2, pozycje H1–H3](https://iris.who.int/bitstream/handle/10665/43974/9789241547598_eng.pdf?sequence=1#page=63) osobno opisano dni z trudnościami, dni całkowitej niemożności wykonywania zwykłych zajęć z powodów zdrowotnych oraz dni ograniczenia tych zajęć. W ostatniej kategorii pomija się dni całkowitej niemożności. Nie przeliczamy tu tych danych na ogólną punktację WHODAS.
+
+| Karta | Fikcyjna informacja o ostatnich 30 dniach | Co zachować w zapisie |
+| --- | --- | --- |
+| DO1 | W czterech dniach osoba nie mogła wykonywać zwykłych zajęć. W sześciu innych dniach mogła je wykonywać częściowo. | Są dwie rozłączne liczby: 4 dni całkowitej niemożności i 6 pozostałych dni ograniczenia. |
+| DO2 | W notatce wpisano „10 dni ograniczenia, w tym 4 dni bez żadnych zwykłych zajęć”. Autor potwierdził przyczynę zdrowotną i to samo okno. | Po potwierdzeniu zakresu 10 dni podziel na 4 dni całkowitej niemożności i 6 innych dni ograniczenia. W dokumentacji cytuj także źródłowy zapis. |
+| DO3 | Dwa wpisy podają „4 dni niemożności” i „6 dni ograniczenia”, ale nie wyjaśniają, czy liczby się pokrywają. | Zachowaj obie liczby z zaznaczeniem niejasności. Nie dodawaj ani nie odejmuj ich przed ustaleniem, jak je liczono. |
+| DO4 | W tym samym oknie zgłoszono trudność w zwykłych zajęciach, ale nie ustalono liczby dni. | Trudność jest opisana, liczba dni pozostaje nieznana. Nie wpisuj zera ani nie szacuj dni na podstawie natężenia trudności. |
+
+**Ćwiczenie:** uzupełnij [kartę dni niemożności i ograniczenia (CSV)](materialy/16_3_karta_whodas_dni_ograniczenia.csv), a następnie odpowiedz na [dwa pytania GIFT](question-bank/16_3_whodas_dni_ograniczenia.gift). Oddziel okres, jednostkę, źródło i informację o tym, czy kategorie się pokrywają. To przykłady dokumentacji, nie polska adaptacja kwestionariusza ani wskazówka dotycząca rozpoznania.
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.

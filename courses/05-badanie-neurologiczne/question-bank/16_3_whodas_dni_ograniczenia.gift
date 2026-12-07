@@ -1,0 +1,11 @@
+::NEURO_16_3_DO_01::Przez cztery dni osoba nie mogła wykonywać zwykłych zajęć z powodów zdrowotnych, przez sześć innych dni wykonywała je w ograniczonym zakresie. Co zapisujesz? {
+=4 dni całkowitej niemożności i 6 innych dni ograniczenia.#Kategorie są rozłączne. Nie zaliczaj tych samych dni drugi raz.
+~4 dni całkowitej niemożności i 10 innych dni ograniczenia.#Liczba 10 obejmowałaby również cztery dni całkowitej niemożności.
+~6 dni całkowitej niemożności i 4 inne dni ograniczenia.#To odwrócenie treści dokumentacji.
+}
+
+::NEURO_16_3_DO_02::W dwóch notatkach te same 30 dni opisano jako 4 dni niemożności i 6 dni ograniczenia. Nie wiadomo, czy liczby się pokrywają. Co robisz? {
+=Zachowuję obie wartości i sprawdzam w źródle, czy kategorie zachodzą na siebie.#Nie ma podstaw do samodzielnego uzgodnienia liczb.
+~Zawsze sumuję do dziesięciu dni.#Suma wymaga potwierdzenia, że dni się nie powtarzają.
+~Odejmuję cztery od sześciu bez sprawdzania.#Nie udokumentowano, że cztery dni są częścią sześciu.
+}

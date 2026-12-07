@@ -1,0 +1,5 @@
+karta;okres;dni_niemoznosci;inne_dni_ograniczenia;granica
+DO1;30 dni;4;6;Kategorie rozłączne
+DO2;30 dni;4;6;Ustalono że cztery dni należą do dziesięciu opisanych w źródle
+DO3;30 dni;4;Nieustalone;Nie wiadomo czy źródłowa liczba sześć obejmowała dni niemożności
+DO4;30 dni;Nieustalone;Nieustalone;Opis trudności nie jest liczbą dni
