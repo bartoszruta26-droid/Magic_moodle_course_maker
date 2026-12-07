@@ -448,6 +448,19 @@ Wersja sprawdzająca pracę samodzielną: poproś o poprawę innego zdania z ide
 
 **Ćwiczenie redakcyjne:** wybierz dwie karty z [arkusza czasu liturgicznego (CSV)](assets/02_05_karta_czasu_liturgicznego.csv): jedną o niedzieli lub roku i jedną o Maryi lub świętych. Dla każdej zapisz numer punktu, jedno zdanie o brzmieniu tezy i granicę wniosku. Zakończ zdaniem wyjaśniającym wspólny punkt odniesienia. Oceniaj pracę ze źródłem, nie osobistą pobożność uczestnika. Podstawa: oficjalna edycja watykańska (EN), odczyt 7 XII 2026; tekst powyżej jest polską syntezą dydaktyczną.
 
+### 4.19. Liturgia Godzin i rytm dnia
+
+**Cel:** wyjaśnić, co oznacza modlitwa Kościoła w ciągu dnia, i nie mylić jej z dowolnym harmonogramem prywatnej modlitwy. [KKK 1174–1175](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1/iii_when_is_the_liturgy_celebrated.html) przedstawia Liturgię Godzin w zatwierdzonej formie jako publiczną modlitwę Kościoła, do której zaproszeni są także świeccy. Określenie „publiczna” nie znaczy, że każdy uczestnik musi przebywać w zgromadzeniu. KKK 1176–1177 wskazuje na znaczenie psalmów, czytań i odpowiedzi oraz ich związku z porą dnia i okresem liturgicznym. KKK 1178 objaśnia więź z Eucharystią bez stawiania znaku równości między Liturgią Godzin, Eucharystią i praktykami pobożności.
+
+| Karta | KKK | Fikcyjna sytuacja | Odczyt |
+| --- | --- | --- | --- |
+| LG1 | 1174–1175 | Uczestnik twierdzi, że Liturgia Godzin należy tylko do osób duchownych. | Ukaż ją jako modlitwę całego Ludu Bożego i odróżnij udział od szczegółowych obowiązków. |
+| LG2 | 1174–1175 | Ktoś odmawia Liturgię Godzin indywidualnie w zatwierdzonej formie. Grupa sądzi, że musi to być wyłącznie modlitwa prywatna. | Indywidualne odmawianie nie wyklucza liturgicznego charakteru. Sprawdź formę, nie tylko liczbę osób. |
+| LG3 | 1176–1177 | Grupa wyjaśnia psalm, ale nie opisuje roli czytania, odpowiedzi ani pory dnia. | Połącz psalmodię z funkcją czytania i odpowiedzi oraz z porą dnia lub okresem liturgicznym. |
+| LG4 | 1178 | Prowadzący przedstawia Eucharystię, Liturgię Godzin i adorację jako zamienne. | Opisz związek i komplementarność. Nie wyprowadzaj z tego równoważności. |
+
+**Ćwiczenie:** w [karcie Liturgii Godzin (CSV)](assets/02_05_karta_liturgii_godzin.csv) zapisz słowo-klucz, podany punkt i granicę wniosku. Zakończ zdaniem wyjaśniającym, dlaczego samo określenie pory modlitwy nie pozwala ustalić jej rodzaju. Ćwiczenie nie ustala obowiązków wynikających z urzędu, święceń ani przynależności do konkretnej wspólnoty.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 Wariant podstawowy jest tekstowy. [Lekcja 2.3 § 15.6](02_03_magisterium_kosciola_katolickiego.md) zawiera już materiał Vatican News o rocznicy Katechizmu; w 2.5 użyj go pomocniczo do rozpoznania gatunku, **nie licz jako nowego filmu**. Metadane wydawcy potwierdzono w poprzednim przebiegu, nie potwierdzono odtwarzania i napisów. Alternatywa: `Fidei depositum` nr 3 oraz KKK 13–17. Uczestnik odpowiada na pytanie o cztery powiązane części na podstawie tych tekstów, nie na podstawie opisu filmu ani daty obchodów. Poniżej podano odrębne pomoce dla poszczególnych pracowni.
