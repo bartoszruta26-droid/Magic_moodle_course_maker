@@ -1154,3 +1154,27 @@ def test_outline_keeps_leading_module_like_h1_as_document_title(tmp_path):
     (module,) = parse_outline(source)
     assert module.number == 1
     assert [topic.number for topic in module.topics] == ["1.1"]
+
+
+@pytest.mark.parametrize("heading", ["### 1.2.", "### 1.2", "### **1.2.**"])
+def test_numbered_lesson_without_title_is_not_silently_omitted(tmp_path, heading):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Pierwszy\n\n### 1.1. Lekcja\n\n" + heading + "\n",
+        encoding="utf-8",
+    )
+    (source.parent / "1_2_fikcyjna.md").write_text("Druga fikcyjna lekcja.\n", encoding="utf-8")
+    target = tmp_path / "must-not-export"
+    with pytest.raises(MarkdownImportError, match=r"Wiersz 5: temat 1[.]2 nie ma tytułu"):
+        import_markdown_course(source, target)
+    assert not target.exists()
+
+
+def test_numeric_subheading_is_not_a_titleless_lesson(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Pierwszy\n\n### 1.1. Lekcja\n\n#### 1.2.\n\nTreść przykładu.\n",
+        encoding="utf-8",
+    )
+    (module,) = parse_outline(source)
+    assert [topic.number for topic in module.topics] == ["1.1"]

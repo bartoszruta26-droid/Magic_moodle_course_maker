@@ -19,6 +19,7 @@ from markdown_it.token import Token
 MODULE_RE = re.compile(r"^Moduł\s+(\d+)(?:\.(?!\d)\s*|\s+)(.+?)\s*$", re.IGNORECASE)
 # A third contiguous numeric component is a subsection, not a lesson title.
 TOPIC_RE = re.compile(r"^(\d+)\.(\d+)(?:\.(?!\d+(?:[.\s]|$))\s*|\s+)(.+?)\s*$")
+TOPIC_ID_ONLY_RE = re.compile(r"^(\d+\.\d+)\.?\s*$")
 TOPIC_HEADING_TAGS = {"h2", "h3", "h4", "h5", "h6"}
 SOURCE_RE = re.compile(r"^(\d+)_(\d+)_.*\.(?:md|markdown)$", re.IGNORECASE)
 MAX_SOURCE_BYTES = 10 * 1024 * 1024
@@ -209,6 +210,15 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
             modules.append(current_module)
             inside_topic = False
             continue
+
+        # A lesson placeholder at the correct level is not ordinary prose:
+        # otherwise its matching source file can silently be left out.
+        if tag == "h3" and current_module is not None:
+            topic_id_only = TOPIC_ID_ONLY_RE.fullmatch(title)
+            if topic_id_only:
+                raise MarkdownImportError(
+                    f"Wiersz {index + 1}: temat {topic_id_only.group(1)} nie ma tytułu."
+                )
 
         # Outside any module a numbered H1 can be the document title.
         topic_heading = tag in TOPIC_HEADING_TAGS or (tag == "h1" and current_module is not None)
