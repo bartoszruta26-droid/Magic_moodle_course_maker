@@ -45,6 +45,19 @@ W warsztacie ustal, czy osoba wcześniej zauważyła zmianę węchu, zatkanie no
 
 **Granica próby:** domowe zapachy różnią się stężeniem, świeżością i znajomością kulturową. Wyniku nie przeliczaj na ilościową skalę węchu ani nie porównuj liczbowo między osobami.
 
+### 16.4.3.1. „Nie czuję smaku” może opisywać różne doświadczenia
+
+**Cel:** rozdzielić w notatce zapach odczuwany podczas wąchania, aromat jedzenia oraz zgłaszaną zmianę podstawowych jakości smakowych. W czasie jedzenia część aromatów dociera do obszaru węchowego od strony gardła. Dlatego pacjent może mówić o „braku smaku”, choć jego opis dotyczy rozpoznawania aromatów. [NIDCD/NIH](https://www.nidcd.nih.gov/health/taste-disorders) omawia to rozróżnienie w materiale edukacyjnym. Nie należy jednak zastępować własnej relacji pacjenta gotową etykietą: problemy z wykryciem zapachu, rozpoznaniem aromatu, smakiem lub ich zniekształceniem mogą być opisywane oddzielnie albo występować równocześnie.
+
+| Karta | Fikcyjna relacja | Poprawny zapis i jego granica |
+| --- | --- | --- |
+| WSZ1 | „Rozpoznaję, że potrawa jest słona, ale nie czuję aromatu świeżych ziół w trakcie jedzenia”. | Zapisz zgłaszaną zmianę aromatu przy zachowanym rozpoznawaniu słoności w tym przykładzie. Nie zapisuj „wszystkie smaki prawidłowe”. |
+| WSZ2 | „Czuję zapach kawy z kubka, ale cukier w napoju wydaje mi się mniej słodki”. | Zachowaj obie informacje. Pojedynczy rozpoznany zapach nie pozwala wykluczyć zaburzeń węchu, a sama relacja o słodyczy nie potwierdza deficytu smakowego. |
+| WSZ3 | „Jedzenie jest bez smaku”, bez innych szczegółów. | Zacytuj skargę i zaznacz, że domeny jeszcze nie rozdzielono. Nie przypisuj jej automatycznie pojedynczemu nerwowi. |
+| WSZ4 | „Ostatnio znane potrawy pachną inaczej; nie przestałem ich całkiem czuć”. | Odnotuj zmianę jakości odczucia, a nie całkowity brak. Doprecyzuj, czy dotyczy aromatu przy jedzeniu, zapachu przy wąchaniu, czy obu. |
+
+**Ćwiczenie na papierze:** [karta węchu, aromatu i smaku (CSV)](materialy/16_04_karta_wechu_i_smaku.csv). Zaznacz, które słowa pochodzą z relacji, czy w opisie występuje oddzielne odniesienie do zapachu, i czego nie ustalono. Przy karcie WSZ3 sformułuj jedno neutralne dopytanie, które nie podpowiada odpowiedzi. Nie podawaj pokarmów ani substancji do prób, nie stawiaj rozpoznania i nie wyciągaj wniosków z pojedynczego przykładu. Źródło instytucjonalne USA; terminologię wykorzystano dydaktycznie, bez przenoszenia zasad organizacji opieki.
+
 ## 16.4.4. Nerw II: ostrość i pole odpowiadają na różne pytania
 
 **Ostrość wzroku.** Użyj oznaczonej tablicy z właściwej odległości, z odpowiednią korekcją i bez uciskania zasłoniętego oka. Badaj każde oko oddzielnie. Dokumentuj wartość w jednostce tablicy oraz warunki; nie przeliczaj na inne skale, jeżeli nie znasz użytej procedury. Dobierz sposób odpowiedzi do możliwości osoby. Jeśli nie potrafi nazwać znaku, można skorzystać z dopasowania symboli na tablicy do tego przeznaczonej. Nie porównuj jako równoważnych wyniku czytania z telefonu i wyniku ze standaryzowanej tablicy.

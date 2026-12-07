@@ -1227,7 +1227,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 
 ### 16.4. Praktyczne badanie nerwów czaszkowych
 
-- [Lekcja 16.4: wersja robocza do recenzji klinicznej](16_4_praktyczne_badanie_nerwow_czaszkowych.md)
+- [Lekcja 16.4: wersja robocza do recenzji klinicznej](16_4_praktyczne_badanie_nerwow_czaszkowych.md) · [Karta węchu, aromatu i smaku (CSV)](materialy/16_04_karta_wechu_i_smaku.csv)
 
 - Przygotowanie narzędzi
 - Badanie nerwu I
