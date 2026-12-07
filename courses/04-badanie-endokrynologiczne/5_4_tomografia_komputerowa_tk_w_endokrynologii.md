@@ -245,6 +245,19 @@ W ćwiczeniu sprawdź wymiar, jednorodność i fazę pomiaru osobno. Następnie 
 
 **Ćwiczenie:** [karta przyporządkowania wyników (CSV)](assets/5_4_karta_kategorii_incydentaloma_tk.csv). W IN4 zapisz, której informacji brakuje, zamiast uznawać zmierzoną liczbę za wynik bez kontrastu. Cztery przypadki są fikcyjne. Dobór obrazowania i postępowanie należą do uprawnionego zespołu.
 
+#### 5.5.2. Wzrost w kontroli: odczytaj zmianę procentową i bezwzględną
+
+**Cel ćwiczenia:** oddzielić porównanie wymiarów od pierwszej klasyfikacji obrazu (§ 5.5.1). W [ESE/ENSAT 2023, R.5.2](https://ensat.org/wp-content/uploads/2025/12/Fassnacht-Incidentaloma-Guideline-EJE-2023.pdf#page=26) omawiana sytuacja dotyczy obrazowo niejednoznacznej zmiany nadnercza, gdy po wstępnej ocenie nie wykonano adrenalektomii i wykonano kontrolę. Próg wzrostu jest złożony: **więcej niż 20% oraz co najmniej 5 mm** wzrostu największego wymiaru. Względną zmianę oblicza się wobec wymiaru wyjściowego. Wyniku równego 20% nie zaliczamy do wartości większych od 20%.
+
+| Karta | Największy wymiar wcześniej → w kontroli | Zmiana | Odczyt kryterium wzrostu |
+| --- | --- | --- | --- |
+| WN1 | 30 → 36 mm, porównywalny zapis | +6 mm; +20% | Próg milimetrowy spełniony, procentowy nie. |
+| WN2 | 15 → 19 mm, porównywalny zapis | +4 mm; około +26,7% | Próg procentowy spełniony, milimetrowy nie. |
+| WN3 | 20 → 25 mm, porównywalny zapis | +5 mm; +25% | Oba warunki spełnione w danych ćwiczenia; to nie rozpoznanie ani samodzielna decyzja o leczeniu. |
+| WN4 | Starszy opis podaje tylko wymiar krótszej osi, nowy podaje największy wymiar | Brak porównywalnego pomiaru wyjściowego | Nie obliczaj przyrostu z dwóch różnych wymiarów. Odszukaj porównywalne opisy lub weryfikację obrazów. |
+
+W [karcie zmiany średnicy (CSV)](assets/5_4_karta_zmiany_srednicy_nadnercza.csv) zapisz odrębnie daty, potwierdzenie, że chodzi o tę samą zmianę, maksymalny wymiar, jednostkę i pewność porównania. Różnicę procentową wylicz przed zaokrągleniem. Brak spełnienia progu z R.5.2 nie rozstrzyga o charakterze zmiany ani o dalszym postępowaniu. Przykłady są świadomie fikcyjne i uczą czytania wyniku, nie kierowania konkretnej osoby na badanie lub zabieg.
+
 ### 5.6. Różnicowanie wybranych zmian nadnerczy
 
 | Zmiana | Możliwe cechy TK | Ważne ograniczenia |

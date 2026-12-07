@@ -1,0 +1,5 @@
+id,porownywalnosc,wymiar_wyjsciowy_mm,wymiar_kontrolny_mm,roznica_mm,roznica_proc,oba_warunki
+WN1,tak,30,36,6,20,nie
+WN2,tak,15,19,4,26.7,nie
+WN3,tak,20,25,5,25,tak
+WN4,nieporównywalna oś,,27,,,nie można ustalić

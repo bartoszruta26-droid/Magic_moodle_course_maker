@@ -647,7 +647,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - TK klatki piersiowej i jamy brzusznej w poszukiwaniu guzów ektopowych
 - TK w diagnostyce i ocenie zaawansowania nowotworów endokrynnych
 - Ograniczenia, promieniowanie i środki kontrastowe
-- [Ćwiczenie § 5.5.1: wymiar, jednorodność i faza w TK nadnerczy](5_4_tomografia_komputerowa_tk_w_endokrynologii.md) · [karta CSV](assets/5_4_karta_kategorii_incydentaloma_tk.csv)
+- [Ćwiczenie § 5.5.1: wymiar, jednorodność i faza w TK nadnerczy](5_4_tomografia_komputerowa_tk_w_endokrynologii.md) · [karta CSV](assets/5_4_karta_kategorii_incydentaloma_tk.csv) · [Karta zmiany średnicy nadnercza (CSV)](assets/5_4_karta_zmiany_srednicy_nadnercza.csv)
 
 ### 5.5. Rezonans magnetyczny (MRI) w diagnostyce endokrynologicznej
 - MRI przysadki z protokołem dynamicznym
