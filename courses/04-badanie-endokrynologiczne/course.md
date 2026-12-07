@@ -653,6 +653,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Ćwiczenie § 5.5.5: zmiany obustronne i mnogie](5_4_tomografia_komputerowa_tk_w_endokrynologii.md#555-zmiany-po-obu-stronach-wymagają-oddzielnych-opisów) · [karta CSV](assets/5_4_karta_obustronnych_zmian_nadnerczy.csv)
 - [Ćwiczenie § 5.5.6: wzorzec obustronny w opisie](5_4_tomografia_komputerowa_tk_w_endokrynologii.md#556-wzorzec-obustronny-to-kategoria-opisu) · [karta CSV](assets/5_4_karta_wzorca_obustronnego.csv)
 - [Ćwiczenie § 5.5.7: zakres zalecenia dotyczącego 17-OHP](5_4_tomografia_komputerowa_tk_w_endokrynologii.md#557-kiedy-zalecenie-dotyczące-17-ohp-ma-zastosowanie) · [karta CSV](assets/5_4_karta_zakresu_zalecenia_17ohp.csv)
+- [Ćwiczenie § 5.5.8: choroby współistniejące](5_4_tomografia_komputerowa_tk_w_endokrynologii.md#558-choroba-współistniejąca-nie-ustala-przyczyny) · [karta CSV](assets/5_4_karta_chorob_wspolistniejacych_macs.csv)
 
 ### 5.5. Rezonans magnetyczny (MRI) w diagnostyce endokrynologicznej
 - MRI przysadki z protokołem dynamicznym

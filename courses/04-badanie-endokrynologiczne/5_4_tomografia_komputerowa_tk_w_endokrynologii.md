@@ -325,6 +325,19 @@ W [karcie kontroli hormonalnej (CSV)](assets/5_4_karta_kontroli_hormonalnej_nadn
 
 **Debriefing:** w [karcie zakresu zalecenia (CSV)](assets/5_4_karta_zakresu_zalecenia_17ohp.csv) wskaż osobno wzorzec obrazowy, stan wiedzy o wydzielaniu kortyzolu i zakres cytatu. W ostatniej kolumnie odróżnij „nie dotyczy na podstawie tych danych” od „nie można ustalić”. Ćwiczenie nie określa progu wyniku, nie zastępuje konsultacji i nie służy do zlecania badań ani rozpoznawania przyczyny u konkretnej osoby.
 
+#### 5.5.8. Choroba współistniejąca nie ustala przyczyny
+
+**Cel:** rozdzielić wzorzec obrazowy, ocenę wydzielania kortyzolu i choroby współistniejące. [ESE/ENSAT 2023, R.6.1.5](https://academic.oup.com/ejendo/article/189/1/G1/7198474) zaleca u osób z obustronnym rozrostem (także makroguzkowym) lub obustronnymi gruczolakami ocenę chorób współistniejących, które mogą wiązać się z łagodnym autonomicznym wydzielaniem kortyzolu (MACS). Słowo „mogą” jest ważne: samo współwystępowanie, np. z nadciśnieniem, nie dowodzi zależności przyczynowej ani nie zastępuje odrębnej oceny hormonalnej.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| CM1 | W opisie udokumentowano obustronne gruczolaki i obecność nadciśnienia. Brak podsumowania oceny wydzielania kortyzolu. | Nadciśnienie jest udokumentowane, stan oceny hormonalnej nie. Nie rozpoznawaj MACS ani nie przypisuj mu nadciśnienia. |
+| CM2 | Zespół odnotował obustronny rozrost, MACS i cukrzycę, którą rozpoznano jeszcze przed wykonaniem TK. | Zachowaj daty i opis zespołu. Data wykrycia rozrostu w TK nie określa początku jego istnienia ani przyczyny cukrzycy. |
+| CM3 | Wzorzec obustronnego rozrostu jest opisany, lecz pole chorób współistniejących pozostawiono puste. | Nie traktuj pustego pola jako potwierdzenia ich braku. Zapisz, jakiej części dokumentacji nie przekazano. |
+| CM4 | W drugim raporcie obraz TK opisano podobnie, ale zmienił się udokumentowany przebieg choroby współistniejącej. | Porównaj stan kliniczny oddzielnie od obrazu. Stabilny obraz nie unieważnia zmiany klinicznej i nie rozstrzyga jej przyczyny. |
+
+**Debriefing:** w [karcie chorób współistniejących (CSV)](assets/5_4_karta_chorob_wspolistniejacych_macs.csv) wpisz oddzielnie dane potwierdzone, dane nieprzekazane i kwestię wymagającą oceny przez zespół. Ćwiczenie uczy poprawnego przekazywania dokumentacji; nie proponuje badań ani leczenia konkretnej osoby.
+
 ### 5.6. Różnicowanie wybranych zmian nadnerczy
 
 | Zmiana | Możliwe cechy TK | Ważne ograniczenia |
