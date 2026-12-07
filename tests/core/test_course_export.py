@@ -1069,3 +1069,37 @@ def test_export_requires_one_attachment_per_file_activity(tmp_path):
         export_course_json(snapshot, destination)
     assert destination.read_bytes() == baseline
     assert not list(tmp_path.glob(".manifest.json.*.tmp"))
+
+
+def test_book_export_refuses_duplicate_explicit_chapter_source_ids(tmp_path):
+    import pytest
+    import yaml
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    config = book / "book.yaml"
+    first = {"title": "Wprowadzenie", "content": "Pierwsza treść", "source_id": "step-1"}
+    second = {"title": "Wprowadzenie", "content": "Powtórka", "source_id": " step-2 "}
+    def write(chapters):
+        config.write_text(yaml.safe_dump({"book": {"chapters": chapters}}), encoding="utf-8")
+
+    destination = tmp_path / "manifest.json"
+    write([first, second])
+    export_course_json(load_course(source), destination)
+    baseline = destination.read_bytes()
+    item = json.loads(baseline)["sections"][0]["activities"][0]
+    assert item["resource"]["chapters"] == [first, second]
+
+    write([first, {**second, "source_id": " step-1 "}])
+    with pytest.raises(ValueError, match=r"book.*powtórzony source_id.*step-1"):
+        export_course_json(load_course(source), destination)
+    assert destination.read_bytes() == baseline
+    assert not list(tmp_path.glob(".manifest.json.*.tmp"))
+
+    # Titles are display labels, not implicit IDs in this interchange format.
+    without_ids = [{k: v for k, v in chapter.items() if k != "source_id"}
+                   for chapter in (first, second)]
+    write(without_ids)
+    item = course_manifest(load_course(source))["sections"][0]["activities"][0]
+    assert item["resource"]["chapters"] == without_ids

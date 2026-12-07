@@ -47,6 +47,7 @@ def _require_export_content(activity: Activity) -> None:
         chapters = activity.resource.get("chapters")
         if not isinstance(chapters, list) or not chapters:
             raise ValueError(f"Książka {activity.ref!r}: brak listy rozdziałów do eksportu.")
+        chapter_source_ids: set[str] = set()
         for index, chapter in enumerate(chapters, start=1):
             missing = f"Książka {activity.ref!r}: brak treści rozdziału nr {index}."
             if not isinstance(chapter, dict):
@@ -66,6 +67,14 @@ def _require_export_content(activity: Activity) -> None:
                 raise ValueError(
                     f"Książka {activity.ref!r}: subchapter rozdziału nr {index} musi być wartością logiczną."
                 )
+            # Compare explicit identities as the publish planner does, while
+            # preserving their original values and not inventing IDs from titles.
+            explicit_id = chapter.get("source_id")
+            if isinstance(explicit_id, str) and explicit_id.strip():
+                source_key = explicit_id.strip()
+                if source_key in chapter_source_ids:
+                    raise ValueError(f"Książka {activity.ref!r}: powtórzony source_id rozdziału {source_key!r}.")
+                chapter_source_ids.add(source_key)
     elif activity.kind == "quiz":
         ref = activity.resource.get("questions_file")
         if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
