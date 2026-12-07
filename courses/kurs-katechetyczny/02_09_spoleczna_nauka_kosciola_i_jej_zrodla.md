@@ -321,9 +321,34 @@ Punktem wyjścia jest pytanie, czego naprawdę wymaga zadanie. Jeżeli barierą 
 
 **Ćwiczenie:** [karta rzeczywistego odpoczynku (CSV)](assets/02_09_karta_rzeczywistego_odpoczynku.csv). Dla dwóch kart przygotuj decyzję zawierającą osobę odpowiedzialną podczas dyżuru, sposób przekazania spraw pilnych i prosty sygnał po miesiącu, że czas wolny przestał być fikcją. Możesz porównać liczbę nieplanowanych wezwań bez gromadzenia prywatnych powodów niedostępności. Wyjaśnij różnicę między zasadą moralną z dokumentu a własną propozycją organizacyjną. Warsztat nie ustala ustawowych godzin odpoczynku ani uprawnień wynikających z umowy.
 
+### 5.20. Współpraca przy pomocy a podporządkowanie jej kampanii
+
+**Pytanie warsztatowe:** co zmienia partnerstwo, a czego nie może zmieniać? W [Deus caritas est, nr 31b](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html) Benedykt XVI odróżnia niezależność chrześcijańskiej działalności charytatywnej od braku współpracy. Wspólnota może planować i współdziałać z instytucjami, ale nie powinna wykorzystywać ludzkiej potrzeby jako środka do realizacji strategii partyjnej lub ideologicznej. W **nr 28a** sprawiedliwość struktur i bezpośrednia pomoc nie zastępują się wzajemnie. Poniższe warunki i działania są przykładami do dyskusji, nie cytatem ani wykładnią prawa dotacyjnego.
+
+Rozdziel trzy decyzje: **co trzeba zapewnić dziś**, **kto ustala zasady dostępu** i **jaką rolę pełni partner**. Partner może zapewnić miejsce, koszty lub organizację transportu. Jeśli zamiast tego uzależnia dostęp od partyjnej rekomendacji albo udziału w promocji, warunek zmienia charakter pomocy. Sama nazwa partnera ani fakt finansowania publicznego tego nie rozstrzygają. Pytaj, czy odbiorca może skorzystać według tych samych zasad bez wykonywania promocyjnego zobowiązania.
+
+```mermaid
+flowchart TD
+    A["Rozpoznaj aktualną potrzebę"] --> B["Zapisz niezależne kryteria pomocy"]
+    B --> C{"Czy warunek zmienia dostęp lub wymaga udziału w promocji?"}
+    C -->|Nie| D["Uzgodnij zakres współpracy i sposób rozliczenia"]
+    C -->|Tak| E["Odrzuć warunek i zapewnij alternatywę"]
+    D --> F["Sprawdź, czy potrzebujący faktycznie skorzystali"]
+    E --> F
+```
+
+**Jak czytać diagram:** po rozpoznaniu potrzeby ustal zasady dostępu. Oceń warunek partnera względem tych zasad. W obu wariantach sprawdź, czy pomoc rzeczywiście dotarła; sama odmowa niewłaściwego warunku nie rozwiązuje pilnej potrzeby.
+
+1. **PCP01.** Samorząd udostępnia salę i rozlicza godziny jej używania; kryteria pomocy ustala zespół według potrzeb. Zapisz zakres partnerstwa i osobę odpowiedzialną za kwalifikację.
+2. **PCP02.** Darczyńca oczekuje pierwszeństwa dla osób wskazanych przez komitet wyborczy. Oddziel ofertę od kryteriów; nie przyjmuj warunku i poszukaj innego źródła.
+3. **PCP03.** Oferta transportu jest możliwa tylko wtedy, gdy odbiorcy wezmą udział w wydarzeniu promocyjnym partii. Nie uzależniaj przejazdu od udziału. Ustal bezpieczne rozwiązanie dla osób już czekających.
+4. **PCP04.** Zespół chce wstrzymać bieżącą pomoc, żeby uwydatnić potrzebę reformy, chociaż odbiorcy nie mają dziś innego źródła. Zabezpiecz potrzebę teraz i osobno udokumentuj przeszkodę wymagającą zmiany.
+
+**Ćwiczenie:** [karta niezależności pomocy (CSV)](assets/02_09_karta_niezaleznosci_pomocy.csv). Weź dwie karty. Napisz pierwszy krok do wykonania dzisiaj, jedno zdanie o warunku, którego zespół nie akceptuje, oraz jedną informację potrzebną do sprawdzenia rezultatu. W PCP01 nie traktuj zwykłego rozliczenia jako warunku politycznego. W PCP04 oddziel udokumentowanie problemu systemowego od bieżącego wsparcia. Nie przypisuj autorowi encykliki szczegółowych decyzji organizacyjnych z kart.
+
 ## 6. Materiały i bibliografia
 
-Dwanaście tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
+Materiały tekstowe są dostępne bez wideo i wystarczają do wykonania ćwiczeń. Do dalszej rozbudowy: polskie materiały audio z odrębnymi zapisami, kolejne tradycje i źródła, kolejne zastosowania w gospodarce oraz niezależny przegląd. Brak importu Moodle.
 
 1. Sobór Watykański II. Gaudium et spes: konstytucja duszpasterska o Kościele w świecie współczesnym. 7 XII 1965; nr 26, 43 i 67. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html). Odczyt 6 XII 2026.
 2. Papieska Rada „Iustitia et Pax”. Kompendium nauki społecznej Kościoła. Nr 160–162, 185–188, 192–196. [Stolica Apostolska, wydanie PL](https://press.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_pl.html). Odczyt 6 XII 2026.
@@ -338,3 +363,4 @@ Dwanaście tekstów jest dostępnych bez wideo i stanowi pełną alternatywę do
 10. Leon XIV. Dilexi te: adhortacja apostolska o miłości do ubogich. 4 X 2025; nr 3 i 87. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/leo-xiv/pl/apost_exhortations/documents/20251004-dilexi-te.html). Odczyt 6 XII 2026.
 11. Sobór Watykański II. Dignitatis humanae: deklaracja o wolności religijnej. 7 XII 1965; nr 2 i 10. [Stolica Apostolska, wydanie EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html). Odczyt 6 XII 2026.
 12. Jan Paweł II. Sollicitudo rei socialis: encyklika o trosce społecznej. 30 XII 1987; nr 38. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_30121987_sollicitudo-rei-socialis.html). Odczyt 6 XII 2026.
+13. Benedykt XVI. Deus caritas est: encyklika o miłości chrześcijańskiej. 25 XII 2005; nr 28a i 31b. [Stolica Apostolska, wydanie PL](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html). Odczyt 7 XII 2026.
