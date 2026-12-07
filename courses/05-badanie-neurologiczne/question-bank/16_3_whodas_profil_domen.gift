@@ -1,0 +1,11 @@
+::NEURO_16_3_PD_01::Dwa fikcyjne raporty WHODAS mają taki sam wynik ogólny i różne wyniki domen. Co przekazujesz? {
+=Oba profile domen obok wyników ogólnych.#Jedna liczba ogólna nie określa profilu domen.
+~Wniosek o identycznych trudnościach w każdym obszarze.#Zgodność wyniku ogólnego nie wystarcza do tego wniosku.
+~Wyłącznie wyniki ogólne, bo domeny są sprzeczne z tymi liczbami.#Odmienne profile nie są sprzecznością.
+}
+
+::NEURO_16_3_PD_02::W skrócie raportu zapisano tylko liczbę ogólną bez określenia wersji i sposobu punktacji. Co robisz przed porównaniem? {
+=Ustalam wersję i metodę, a brak danych oznaczam jawnie.#Z samej liczby nie można odtworzyć metryki.
+~Zakładam tę samą metodę co w nowszym raporcie.#To niepotwierdzone założenie.
+~Uzupełniam brakujące domeny zerami.#Brak wyniku nie oznacza braku trudności.
+}

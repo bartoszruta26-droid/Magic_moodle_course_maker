@@ -523,6 +523,19 @@ WHODAS 2.0 opisuje trudności w funkcjonowaniu w okresie ostatnich 30 dni. To in
 
 **Ćwiczenie:** uzupełnij [kartę dni niemożności i ograniczenia (CSV)](materialy/16_3_karta_whodas_dni_ograniczenia.csv), a następnie odpowiedz na [dwa pytania GIFT](question-bank/16_3_whodas_dni_ograniczenia.gift). Oddziel okres, jednostkę, źródło i informację o tym, czy kategorie się pokrywają. To przykłady dokumentacji, nie polska adaptacja kwestionariusza ani wskazówka dotycząca rozpoznania.
 
+#### 8.4.5. WHODAS 2.0: wynik ogólny nie jest profilem domen
+
+**Cel:** nie odtwarzać szczegółów funkcjonowania z jednej liczby. [WHO opisuje WHODAS 2.0](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule) w sześciu domenach: funkcje poznawcze, mobilność, samoobsługa, relacje z ludźmi, czynności życiowe i uczestnictwo. Wersja 36-pozycyjna pozwala wyliczyć wynik ogólny i wyniki domenowe. WHO opisuje wersję 12-pozycyjną jako krótką ocenę ogólną. Z samej liczby ogólnej nie ustalimy, które trudności występowały ani czy wystąpiły w każdej domenie.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| PD1 | Dwa raporty 36-pozycyjne mają taki sam wynik ogólny. Pierwszy wskazuje wyraźniejsze trudności w mobilności, drugi w uczestnictwie. | Zachowaj profile oddzielnie. Taki sam wynik ogólny nie oznacza tych samych potrzeb opisanych w domenach. |
+| PD2 | Przekazano tylko ogólny wynik wersji 12-pozycyjnej i bezpodstawnie dopisano sześć liczb domenowych. | Nie odtwarzaj profilu z wyniku ogólnego. Zaznacz, że nie dostarczono wyników domenowych. |
+| PD3 | W podsumowaniu wyniku ogólnego nie podano wersji, metody punktacji ani okresu oceny. | Nie zestawiaj mechanicznie liczby z następnym raportem. Uzupełnij metrykę przed porównaniem. |
+| PD4 | Raport oddzielnie opisuje relacje i samoobsługę, ale pomija mobilność. | Wymień dostępne domeny. Nie opisuj pominiętej domeny jako wolnej od trudności. |
+
+**Ćwiczenie:** uzupełnij [kartę wyniku i profilu (CSV)](materialy/16_3_karta_whodas_profil_domen.csv) i odpowiedz na [dwa pytania GIFT](question-bank/16_3_whodas_profil_domen.gift). Oddziel wynik ogólny, wyniki domen i brak dokumentacji. Nie obliczaj wyników z fikcyjnych notatek i nie wyciągaj na ich podstawie wniosków diagnostycznych.
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.
