@@ -56,6 +56,19 @@ Przykładowe pytanie do pracowni: „Czy możemy uzyskać ocenialną TLC i odczy
 
 W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpierw zasłoń odpowiedzi. Każdy wiersz opisz w dwóch zdaniach: „co potwierdza raport” i „czego nie potwierdza”. [Trzy pytania GIFT](question-bank/4_5.gift) są źródłowym plikiem z kluczem dla prowadzącego, nie gotowym quizem uczestnika.
 
+### 3.1. Ten sam RV/TLC może wynikać z różnych objętości
+
+**Cel:** nie mylić zwiększonego udziału procentowego objętości zalegającej ze zwiększeniem samej objętości zalegającej. RV to licznik, TLC to mianownik. Przy niezmienionym RV mniejsza TLC zwiększa iloraz. [Schemat ERS/ATS, ryc. 10](https://doi.org/10.1183/13993003.01499-2021) zaleca czytać ten wskaźnik po sprawdzeniu TLC i zestawiać go z innymi danymi, w tym z FEV₁/FVC. Podwyższone RV/TLC może wystąpić również przy niektórych wzorcach restrykcyjnych lub w próbie ograniczonej jakością. Sam wskaźnik nie rozstrzyga przyczyny.
+
+| Karta | Fikcyjna informacja | Wniosek do zapisania |
+| --- | --- | --- |
+| IL1 | W dwóch ćwiczeniowych raportach RV wynosi 2,0 l, a TLC odpowiednio 5,0 i 4,0 l. | Udział RV wynosi 40% i 50%; RV w litrach się nie zmieniła. To rachunek, nie rozpoznanie ani próg. |
+| IL2 | Raport A podaje RV 2,0 l i TLC 4,0 l, raport B RV 3,0 l i TLC 6,0 l. | Oba ilorazy dają 50%, choć objętości w litrach są różne. Nie przypisuj obu raportom identycznego wzorca. |
+| IL3 | Pracownia opisuje TLC poniżej zakresu odniesienia i podwyższone RV/TLC w ocenialnej próbie. W skrócie nie ma wyniku FEV₁/FVC. | Zachowaj oba wyniki. Nie zastępuj nieznanego FEV₁/FVC założeniem o obturacji ani nie pomijaj obniżonej TLC. |
+| IL4 | Wartość RV jest w bieżącym raporcie, a TLC tylko w opisie ze starszego badania. | Nie łącz wartości w nowy iloraz. Zapisz daty i poproś o odczyt z tej samej sesji. |
+
+**Ćwiczenie:** [karta RV/TLC i mianownika (CSV)](materialy/4_5_karta_rv_tlc_i_mianownika.csv). W IL1 rozdziel zmianę ilorazu od zmiany RV. W IL2 powiedz, czego jeszcze brakuje, by opisać wzorzec względem odniesienia. Fikcyjne liczby służą wyłącznie lekturze raportu, nie wyznaczaniu progów, rozpoznaniu ani instruktażowi pomiaru.
+
 ## 4. Materiały i źródła
 
 1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Publikacja ERS](https://publications.ersnet.org/content/erj/62/4/2201519). EN; odczyt 6 XII 2026. Części o definicjach i porównaniu metod FRC; polska alternatywa w §§1–2.

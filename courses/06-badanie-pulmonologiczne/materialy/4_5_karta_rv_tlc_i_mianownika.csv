@@ -1,0 +1,5 @@
+id,material,dane,wynik_rachunku,granica_wniosku
+IL1,fikcyjny,RV 2 l przy TLC 5 i 4 l,40% i 50%,Iloraz rośnie bez wzrostu RV
+IL2,fikcyjny,2 z 4 l oraz 3 z 6 l,50% i 50%,Identyczny iloraz nie oznacza tych samych objętości
+IL3,fikcyjny,Niska TLC i wysoki RV/TLC bez FEV1/FVC,Nie wyliczano,Nie dopisywać wyniku FEV1/FVC ani przyczyny
+IL4,fikcyjny,RV i TLC z różnych sesji,Nie wyliczano,Nie łączyć różnych sesji w nowy iloraz
