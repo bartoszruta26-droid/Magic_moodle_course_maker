@@ -90,20 +90,21 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
         # Detect a placeholder without normalizing the content stored in the manifest.
         if not isinstance(source, str) or not source.lstrip("\ufeff").strip():
             raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
-        if Path(ref).suffix.casefold() == ".gift":
-            if not any(
-                line and not line.startswith(("//", "$CATEGORY:"))
-                for line in (line.strip() for line in source.lstrip("\ufeff").splitlines())
-            ):
-                raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
-            try:
-                # Parse only for verification. The JSON retains source line endings,
-                # comments and exact text; scoring and publish limits are separate.
-                bank = parse_gift(source.lstrip("\ufeff"), source_name=ref, legacy_med10=legacy_med10)
-            except GiftParseError as exc:
-                raise ValueError(f"Quiz {activity.ref!r}: błąd składni pliku GIFT.") from exc
-            if not bank.questions:
-                raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
+        # The publish planner consumes GIFT from questions_file regardless
+        # of its suffix. Apply the same format check even to legacy names.
+        if not any(
+            line and not line.startswith(("//", "$CATEGORY:"))
+            for line in (line.strip() for line in source.lstrip("\ufeff").splitlines())
+        ):
+            raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
+        try:
+            # Parse only for verification. The JSON retains source line endings,
+            # comments and exact text; scoring and publish limits are separate.
+            bank = parse_gift(source.lstrip("\ufeff"), source_name=ref, legacy_med10=legacy_med10)
+        except GiftParseError as exc:
+            raise ValueError(f"Quiz {activity.ref!r}: błąd składni pliku GIFT.") from exc
+        if not bank.questions:
+            raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań.")
     elif activity.kind == "assignment" and "markdown_file" in activity.resource:
         ref = activity.resource["markdown_file"]
         if not isinstance(ref, str) or not ref.strip() or ref not in activity.content:
