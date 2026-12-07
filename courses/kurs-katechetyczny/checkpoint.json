@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-07T19:33:51.927Z",
+  "lastUpdatedUtc": "2026-12-07T20:29:12.598Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "2cf975650c40a846a55ef1634eafff6d96666749",
+  "verifiedContentHead": "62db9c6af6987aa4757375783e820b52779582e7",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6.11",
@@ -99,21 +99,22 @@
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
       "2.7": {
-        "chars": 70785,
-        "beforeBibliography": 62625,
-        "tables": 24,
+        "chars": 73871,
+        "beforeBibliography": 65711,
+        "tables": 26,
         "mermaid": 3,
         "svg": 5,
         "gift": 20,
         "references": 24,
         "distinctSources": 22,
-        "cases": 19,
+        "cases": 23,
         "videos": 2,
         "optionalMediaPages": 1,
-        "state": "draft; §5.18; HTML, 4 CSV cases and GIFT/XML validated, independent review, playback and Moodle outstanding",
+        "state": "draft; §5.19; HTML/CSV and GIFT/XML validated, independent review, playback and Moodle outstanding",
         "formationScenarios": 4,
         "educationScenarios": 4,
-        "schoolStatusScenarios": 4
+        "schoolStatusScenarios": 4,
+        "schoolSupervisionScenarios": 4
       },
       "2.8": {
         "chars": 76361,
@@ -149,11 +150,11 @@
     },
     "contentCi": "not run for this revision",
     "giftValidatedBankScope": "2.7: 20 questions, 60 answer feedback",
-    "startedAtUtc": "2026-12-07T19:32:39.595Z",
-    "deadlineAtUtc": "2026-12-07T20:07:39.595Z",
+    "startedAtUtc": "2026-12-07T20:27:07.158Z",
+    "deadlineAtUtc": "2026-12-07T21:02:07.158Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 2,
-    "lessonLastVerified": "2.7 §5.18; CCEO 631–634, HTML/CSV and GIFT/XML 20/60"
+    "lessonLastVerified": "2.7 §5.19; CCEO 635–639, HTML/CSV and GIFT/XML 20/60"
   },
   "next": [
     {
@@ -253,7 +254,8 @@
     "e5d81eb97d31c92f141ea3d25f82f82b337a27f8",
     "42ee0939cebb608f72e53e075ef431d7b40e8f84",
     "5843302c590578c071a3f1f093304e950e0538c3",
-    "2cf975650c40a846a55ef1634eafff6d96666749"
+    "2cf975650c40a846a55ef1634eafff6d96666749",
+    "62db9c6af6987aa4757375783e820b52779582e7"
   ],
   "references": [
     "course.md",
@@ -309,10 +311,11 @@
     "courses/kurs-katechetyczny/assets/02_05_karta_miejsca_liturgii.csv": "efa4f4c4eb2b11a7ac7de88b97993d9f782db30d",
     "courses/kurs-katechetyczny/assets/02_05_karta_prog_chrzest_pojednanie.csv": "6681f6ad034e55cbb11ef8450cc5f87d641f8e85",
     "courses/kurs-katechetyczny/assets/02_05_karta_jednosci_i_rytow.csv": "1dedf360ca9d30ffb335e231b77467683ea83310",
-    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "27c15a33c601ce5d781ea6b816eeb3094b41237e",
+    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "dbda253a582b4517e7ade81dc3c21c98b34e216d",
     "courses/kurs-katechetyczny/assets/02_07_karta_wychowania_i_wsparcia.csv": "cdd9e801605be4f106ad0be433cd9dd0d8012a0c",
-    "courses/kurs-katechetyczny/assets/02_07_karta_statusu_szkoly.csv": "ddcfb0e4a8369623c4b4cab57ccd89b344bf2549"
+    "courses/kurs-katechetyczny/assets/02_07_karta_statusu_szkoly.csv": "ddcfb0e4a8369623c4b4cab57ccd89b344bf2549",
+    "courses/kurs-katechetyczny/assets/02_07_karta_nadzoru_i_wizytacji.csv": "abb25b826a81b2098f41c75f95554bc4a5a9e4c3"
   },
-  "operationKey": "katecheza:2026-12-07T19:30Z:2.7.5.18",
+  "operationKey": "katecheza:2026-12-07T20:30Z:2.7.5.19",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
