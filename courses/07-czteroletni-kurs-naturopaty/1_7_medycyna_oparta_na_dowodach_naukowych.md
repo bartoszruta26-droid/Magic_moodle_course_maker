@@ -500,6 +500,20 @@ Odsetek osób z przynajmniej jednym zdarzeniem ma mianownik w **osobach** i wyma
 **Ćwiczenie:** uzupełnij [kartę nierównych dowodów (CSV)](media/1_7_karta_nierownych_dowodow.csv). Napisz dwa zdania: osobno o wyniku korzyści i osobno o wiarygodności wyniku szkód. Trzecie zdanie niech wskazuje, jakiej obserwacji albo jakiego niezależnego źródła brakuje. Nie zamieniaj wyników z różnych skal lub okresów w jedną liczbę bez jawnego uzasadnienia. To ćwiczenie z lektury badań, nie rekomendacja terapii.
 
 
+### 1.7.24.15. Próg pokazania wyniku nie jest progiem bezpieczeństwa
+
+**Cel:** sprawdzić, czy tabela pokazuje całe zestawienie, czy tylko wybrane zdarzenia. [CONSORT Harms 2022, objaśnienie punktu 6c](https://www.bmj.com/content/bmj/381/bmj-2022-073725.full.pdf#page=7) zwraca uwagę na arbitralne progi wyboru szkód do raportu. Oddziel warunek rozpoznania zdarzenia od warunku pokazania jego wyniku. Próg raportowania nie jest progiem klinicznym i nie dowodzi, że zdarzenia poniżej niego nie wystąpiły lub były nieistotne dla uczestników.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| PUS1 | W tabeli głównej są tylko zdarzenia występujące u co najmniej 5% uczestników w dowolnym ramieniu. W załączniku są 4/100 w A i 0/100 w B. | Brak wiersza w tabeli głównej nie oznacza zera. W podsumowaniu zachowaj liczby z załącznika i ograniczenie dotyczące rzadkich zdarzeń. |
+| PUS2 | W A zdarzenie zgłosiło 6 ze 100 osób; w B 1 ze 100. Próg 5% zdefiniowano dla wszystkich uczestników razem. | Łącznie 7/200 = 3,5%, choć w A odsetek to 6%. Podaj, który mianownik zastosowano do selekcji, nie tylko sam procent progowy. |
+| PUS3 | Tabela pokazuje tylko wyniki istotne statystycznie. Nie wiadomo, czy zebrano dane dla interesującego zdarzenia. | Wniosek brzmi „brak danych w tej tabeli”. Odszukaj wyniki dla obu grup i ich niepewność; nie podstawiaj zera ani nie wnioskuj o bezpieczeństwie. |
+| PUS4 | W głównej tabeli pominięto rzadkie zdarzenie, ale rejestr wymienia je jako poważne; licznik podano bez mianownika. | Zachowaj informację o powadze i odnotuj brak mianownika. Nie szacuj częstości ani nie pomijaj zdarzenia tylko dlatego, że jest rzadkie. |
+
+**Ćwiczenie:** uzupełnij [kartę progu ujawnienia szkód (CSV)](media/1_7_karta_progu_ujawnienia_szkod.csv). Wpisz, jak wybrano wyniki do tabeli, którego mianownika użyto i gdzie są dane poza tabelą. W PUS2 samodzielnie odtwórz odsetek wspólny oraz odsetki w ramionach. To ćwiczenie z lektury artykułów, nie ocena terapii ani zalecenie dla konkretnej osoby.
+
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.

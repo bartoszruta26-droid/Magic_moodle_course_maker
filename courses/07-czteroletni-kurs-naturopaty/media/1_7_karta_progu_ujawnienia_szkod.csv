@@ -1,0 +1,5 @@
+karta;fikcyjna_dokumentacja;odczyt
+"PUS1";"W tabeli głównej są tylko zdarzenia występujące u co najmniej 5% uczestników w dowolnym ramieniu. W załączniku są 4/100 w A i 0/100 w B.";"Brak wiersza w tabeli głównej nie oznacza zera. W podsumowaniu zachowaj liczby z załącznika i ograniczenie dotyczące rzadkich zdarzeń."
+"PUS2";"W A zdarzenie zgłosiło 6 ze 100 osób; w B 1 ze 100. Próg 5% zdefiniowano dla wszystkich uczestników razem.";"Łącznie 7/200 = 3,5%, choć w A odsetek to 6%. Podaj, który mianownik zastosowano do selekcji, nie tylko sam procent progowy."
+"PUS3";"Tabela pokazuje tylko wyniki istotne statystycznie. Nie wiadomo, czy zebrano dane dla interesującego zdarzenia.";"Wniosek brzmi „brak danych w tej tabeli”. Odszukaj wyniki dla obu grup i ich niepewność; nie podstawiaj zera ani nie wnioskuj o bezpieczeństwie."
+"PUS4";"W głównej tabeli pominięto rzadkie zdarzenie, ale rejestr wymienia je jako poważne; licznik podano bez mianownika.";"Zachowaj informację o powadze i odnotuj brak mianownika. Nie szacuj częstości ani nie pomijaj zdarzenia tylko dlatego, że jest rzadkie."
