@@ -562,6 +562,20 @@ WHODAS 2.0 opisuje trudności w funkcjonowaniu w okresie ostatnich 30 dni. To in
 
 **Ćwiczenie:** uzupełnij [kartę zakresu pozycji (CSV)](materialy/16_3_karta_whodas_zakres_pozycji.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_zakres_pozycji.gift). W każdym opisie podaj wersję, status bloku, liczbę odpowiedzi oraz brakujące potwierdzenie. Karty nie zawierają pytań kwestionariusza, nie nadają punktów i nie służą do samodzielnej oceny osoby.
 
+### 8.4.8. WHODAS 2.0: brak odpowiedzi a oszacowanie w analizie
+
+**Cel:** rozdzielić zapis tego, co uzyskano, od wartości wyliczanej do analizy. [Podręcznik WHO, §6.5](https://iris.who.int/bitstream/handle/10665/43974/9789241547598_eng.pdf#page=53) opisuje proste metody oceniane w dużych zbiorach. W krótkiej wersji pojedynczą brakującą wartość można w analizie oszacować ze średniej pozostałych odpowiedzi; reguła nie obejmuje dwóch braków. W pełnej wersji (poza odrębnym wariantem z poprzedniego ćwiczenia) przy jednym lub dwóch brakach podręcznik opisuje użycie średniej z odpowiednich domen. Gdy celem jest wynik danej domeny, dwa braki nie mogą pochodzić z tej samej domeny. Nie jest to procedura uzupełniania indywidualnej dokumentacji ani dowód, że oszacowana odpowiedź odpowiada temu, co podałaby osoba.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| BAW1 | Analiza wersji krótkiej. Brakuje jednej z 12 odpowiedzi; pozostałe są zapisane. | Podręcznik opisuje proste oszacowanie na podstawie pozostałych pozycji. W analizie oznacz metodę; w formularzu zachowaj brak. |
+| BAW2 | Analiza wersji krótkiej. Brakuje dwóch odpowiedzi, ale są w różnych domenach. | Nie stosuj prostej reguły dla pojedynczego braku. Nie przenoś tu zasad pełnego formularza. |
+| BAW3 | Analiza pełnej wersji. Brakuje po jednej odpowiedzi w dwóch różnych domenach; pozostałe pola są kompletne. | Sprawdź plan analizy. Jeśli zastosowano prostą metodę, obliczenia wykorzystują odpowiedzi we właściwej domenie, a nie wspólną średnią ankiety. |
+| BAW4 | Analiza pełnej wersji. Dwie odpowiedzi z jednej domeny są nieznane. Raport ma porównywać wyniki tej domeny. | Reguła prosta nie uzasadnia oszacowania wyniku tej domeny. Nie opisuj ewentualnej wartości jako zmierzonej. |
+
+**Ćwiczenie:** uzupełnij [kartę braków w analizie (CSV)](materialy/16_3_karta_whodas_braki_w_analizie.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_braki_w_analizie.gift). Podaj wersję, liczbę i rozmieszczenie braków, cel analizy (wynik zbiorczy czy domenowy) oraz rozróżnij dane zaobserwowane od oszacowanych. Nie przeliczaj wyniku klinicznego i nie dopisuj odpowiedzi do źródłowego zapisu.
+
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.

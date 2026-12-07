@@ -1,0 +1,5 @@
+karta;fikcyjna_dokumentacja;odczyt
+"BAW1";"Analiza wersji krótkiej. Brakuje jednej z 12 odpowiedzi; pozostałe są zapisane.";"Podręcznik opisuje proste oszacowanie na podstawie pozostałych pozycji. W analizie oznacz metodę; w formularzu zachowaj brak."
+"BAW2";"Analiza wersji krótkiej. Brakuje dwóch odpowiedzi, ale są w różnych domenach.";"Nie stosuj prostej reguły dla pojedynczego braku. Nie przenoś tu zasad pełnego formularza."
+"BAW3";"Analiza pełnej wersji. Brakuje po jednej odpowiedzi w dwóch różnych domenach; pozostałe pola są kompletne.";"Sprawdź plan analizy. Jeśli zastosowano prostą metodę, obliczenia wykorzystują odpowiedzi we właściwej domenie, a nie wspólną średnią ankiety."
+"BAW4";"Analiza pełnej wersji. Dwie odpowiedzi z jednej domeny są nieznane. Raport ma porównywać wyniki tej domeny.";"Reguła prosta nie uzasadnia oszacowania wyniku tej domeny. Nie opisuj ewentualnej wartości jako zmierzonej."

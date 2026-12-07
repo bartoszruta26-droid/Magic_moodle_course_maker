@@ -1,0 +1,11 @@
+::NEURO_16_3_BAW_01::W krótkiej wersji brakuje dwóch odpowiedzi z różnych domen. Czy można użyć opisanej przez WHO prostej metody dla jednego braku? {
+=Nie. Dwa braki wykraczają poza tę metodę dla krótkiej wersji.#Najpierw rozpoznaj wersję i liczbę braków.
+~Tak, jeśli pytania pochodzą z różnych domen.#To nie rozszerza reguły dla krótkiej wersji.
+~Tak, wystarczy wpisać brak trudności.#Brak odpowiedzi nie jest wynikiem pomiaru.
+}
+
+::NEURO_16_3_BAW_02::W pełnej wersji brakuje dwóch odpowiedzi z tej samej domeny, a celem jest porównanie wyniku tej domeny. Co wynika z instrukcji o prostej metodzie? {
+=Nie uzasadnia ona oszacowania tego wyniku domenowego w opisanej sytuacji.#Znaczenie ma rozmieszczenie braków i cel analizy.
+~Dwa braki zawsze pozwalają wyliczyć wynik dowolnej domeny.#Reguła zliczania braków sama nie wystarcza.
+~Oszacowany wynik można nazwać odpowiedzią osoby.#Oszacowanie nie jest zaobserwowaną odpowiedzią.
+}
