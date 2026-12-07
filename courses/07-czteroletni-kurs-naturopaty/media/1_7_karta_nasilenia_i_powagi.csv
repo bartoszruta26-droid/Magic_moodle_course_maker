@@ -1,0 +1,5 @@
+"karta","zapis","odczyt"
+"NP1","Protokół ocenił nasilenie bólu głowy jako duże; w zapisie nie wykazano przesłanki powagi.","Zapisz duże nasilenie. Nie przypisuj kategorii SAE wyłącznie na podstawie intensywności."
+"NP2","Nasilenie objawu oceniono jako umiarkowane, ale z jego powodu uczestnika przyjęto do szpitala.","Zachowaj oba pola. Hospitalizacja spowodowana zdarzeniem jest kryterium powagi w tym schemacie; przyczynowość nadal wymaga oddzielnej oceny."
+"NP3","W tabeli opisano przejściową obserwację w szpitalu bez danych o przyjęciu, stopniu nasilenia i innych następstwach.","Nie koduj hospitalizacji ani jej braku z domysłu. Odszukaj sposób klasyfikacji w protokole i opis zdarzenia."
+"NP4","W publikacji zapisano jedynie «brak poważnych zdarzeń»; brak tabeli zdarzeń ogółem.","Nie wnioskuj, że nie było zdarzeń albo że wszystkie odnotowane objawy były łagodne."

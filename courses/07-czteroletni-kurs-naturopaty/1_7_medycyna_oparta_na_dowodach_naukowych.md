@@ -336,6 +336,21 @@ W [karcie zdarzeń i osób (CSV)](media/1_7_karta_zdarzen_i_osob.csv) uzupełnij
 
 **Źródła metodyczne:** Hopewell S i wsp. CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials. BMJ. 2025;389:e081124. [Punkt 15: definicje i ocena szkód](https://pmc.ncbi.nlm.nih.gov/articles/PMC11995452/). Junqueira DR i wsp. CONSORT Harms 2022 statement, explanation, and elaboration. BMJ. 2023;381:e073725. [Metody wykrywania zdarzeń](https://www.bmj.com/content/381/bmj-2022-073725). Odczyt 7 XII 2026. Standardy dotyczą raportowania badań randomizowanych, nie rekomendacji klinicznych.
 
+### 1.7.24.3. Nasilenie objawu i powaga zdarzenia to dwa pola
+
+**Cel:** przeczytać tabelę bezpieczeństwa bez utożsamiania dwóch różnych klasyfikacji. W badaniach produktów leczniczych [ICH E2A, § II.B](https://database.ich.org/sites/default/files/E2A_Guideline.pdf#page=5) odróżnia stopień nasilenia objawu (*severity*) od powagi zdarzenia (*seriousness*). Pierwsza cecha dotyczy intensywności, druga określonych następstw lub medycznego znaczenia zdarzenia. W tym schemacie „SAE” oznacza poważne zdarzenie niepożądane, nie automatycznie działanie niepożądane spowodowane badaną interwencją. W innych typach badań sprawdź definicje protokołu, zamiast przenosić obowiązki raportowania z badań leków.
+
+| Karta | Fikcyjna dokumentacja | Co można zapisać? |
+| --- | --- | --- |
+| NP1 | Protokół ocenił nasilenie bólu głowy jako duże; w zapisie nie wykazano przesłanki powagi. | Zapisz duże nasilenie. Nie przypisuj kategorii SAE wyłącznie na podstawie intensywności. |
+| NP2 | Nasilenie objawu oceniono jako umiarkowane, ale z jego powodu uczestnika przyjęto do szpitala. | Zachowaj oba pola. Hospitalizacja spowodowana zdarzeniem jest kryterium powagi w tym schemacie; przyczynowość nadal wymaga oddzielnej oceny. |
+| NP3 | W tabeli opisano przejściową obserwację w szpitalu bez danych o przyjęciu, stopniu nasilenia i innych następstwach. | Nie koduj hospitalizacji ani jej braku z domysłu. Odszukaj sposób klasyfikacji w protokole i opis zdarzenia. |
+| NP4 | W publikacji zapisano jedynie «brak poważnych zdarzeń»; brak tabeli zdarzeń ogółem. | Nie wnioskuj, że nie było zdarzeń albo że wszystkie odnotowane objawy były łagodne. |
+
+**Debriefing:** porównaj NP1 i NP2; duże nasilenie nie jest warunkiem powagi. Przy NP3 zaznacz brak danych zamiast domyślnej klasyfikacji. Przy NP4 odszukaj tabelę wszystkich zdarzeń i sposób ich zbierania, zanim napiszesz wniosek o bezpieczeństwie. [Karta nasilenia i powagi (CSV)](media/1_7_karta_nasilenia_i_powagi.csv) zawiera wyłącznie przykłady dydaktyczne. Materiał nie służy do klasyfikacji indywidualnych przypadków ani składania zgłoszeń.
+
+**Źródła metodyczne:** International Council for Harmonisation. Clinical Safety Data Management: Definitions and Standards for Expedited Reporting. ICH E2A. 1994; § II.B. [Dokument źródłowy](https://database.ich.org/sites/default/files/E2A_Guideline.pdf#page=5). Junqueira DR i wsp. CONSORT Harms 2022 statement, explanation, and elaboration. BMJ. 2023;381:e073725. [Raportowanie nasilenia i powagi](https://www.bmj.com/content/381/bmj-2022-073725). Odczyt 7 XII 2026.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
