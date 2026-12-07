@@ -885,6 +885,20 @@ ISCD zaleca, aby placówka określała własny błąd precyzji na podstawie powt
 
 Są to wartości referencyjne ISCD do oceny jakości, a nie uniwersalne parametry, które można bez pomiaru przyjąć dla każdej pracowni. Ośrodek musi określić własną precyzję i LSC.
 
+### 15.2. Fantom kontrolny a ocena precyzji pomiaru u osób
+
+**Cel:** rozpoznać, czy dokument potwierdza stabilność wyposażenia, czy sposób wyznaczenia progu porównania kolejnych pomiarów. [Stanowiska ISCD dla dorosłych z 2023 r., „Quality Control” i „Precision Assessment”](https://iscd.org/official-positions-2023/) rozdzielają skan fantomu, służący kontroli kalibracji, od oceny precyzji na reprezentatywnej grupie. Ocena z repozycjonowaniem odzwierciedla m.in. zmienność ponownego ułożenia badanej osoby. Pracownia ustala własną precyzję i LSC; nie zastępuje ich danymi producenta. Po instalacji nowego systemu stanowiska przewidują ponowną ocenę precyzji.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| FDP1 | Dziennik fantomu nie wykazuje odchyleń; pracownia nie udostępniła oceny precyzji wykonanej na osobach. | Udokumentowano kontrolę stabilności urządzenia, nie miejscowy próg LSC dla porównań wyników. |
+| FDP2 | Do porównania DXA wprowadzono błąd precyzji z karty katalogowej skanera. | Tego parametru nie podstawia się za wyniki oceny precyzji danej pracowni. W raporcie pozostaw brak potwierdzonego LSC. |
+| FDP3 | Udostępniono miejscowy LSC dla całego biodra; pytanie dotyczy zmiany BMD kręgosłupa. | Próg nie jest przenośny między lokalizacjami. Sprawdź, czy podano właściwy LSC i jego jednostkę. |
+| FDP4 | Po wymianie skanera nowy dziennik fantomu jest prawidłowy; w opisie pozostał dawny LSC. | Zapis kontroli fantomu nie potwierdza aktualności dawnego LSC. Ustal aktualną ocenę precyzji i odrębnie sprawdź podstawę porównania urządzeń. |
+
+**Ćwiczenie:** uzupełnij [kartę fantomu i precyzji (CSV)](assets/5_8_karta_fantomu_i_precyzji.csv). Zapisz osobno identyfikator aparatu, lokalizację pomiaru, udokumentowaną kontrolę i informację potrzebną do porównania. Nie wyznaczaj LSC z pojedynczego badania ani nie rozstrzygaj na podstawie tych kart o leczeniu.
+
+
 ---
 
 ## 16. Interpretacja wyniku – praktyczny algorytm

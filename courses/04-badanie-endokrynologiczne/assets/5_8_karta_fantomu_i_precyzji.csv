@@ -1,0 +1,5 @@
+karta;fikcyjna_dokumentacja;odczyt
+"FDP1";"Dziennik fantomu nie wykazuje odchyleń; pracownia nie udostępniła oceny precyzji wykonanej na osobach.";"Udokumentowano kontrolę stabilności urządzenia, nie miejscowy próg LSC dla porównań wyników."
+"FDP2";"Do porównania DXA wprowadzono błąd precyzji z karty katalogowej skanera.";"Tego parametru nie podstawia się za wyniki oceny precyzji danej pracowni. W raporcie pozostaw brak potwierdzonego LSC."
+"FDP3";"Udostępniono miejscowy LSC dla całego biodra; pytanie dotyczy zmiany BMD kręgosłupa.";"Próg nie jest przenośny między lokalizacjami. Sprawdź, czy podano właściwy LSC i jego jednostkę."
+"FDP4";"Po wymianie skanera nowy dziennik fantomu jest prawidłowy; w opisie pozostał dawny LSC.";"Zapis kontroli fantomu nie potwierdza aktualności dawnego LSC. Ustal aktualną ocenę precyzji i odrębnie sprawdź podstawę porównania urządzeń."
