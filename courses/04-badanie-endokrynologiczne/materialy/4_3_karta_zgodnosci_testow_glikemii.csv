@@ -1,0 +1,5 @@
+"karta","hba1c_proc","glikemia_na_czczo_mg_dl","hba1c_dalsza_proc","pochodzenie","interpretacja"
+"RG1","6,7","118","6,6","NOWE_POBRANIE","Dwie HbA1c osiągają próg ADA; niższa glikemia nie unieważnia potwierdzenia, jeśli wyniki HbA1c są wiarygodne."
+"RG2","6,1","132","","BRAK_POWTORZENIA","W tej parze kryterium osiąga glikemia na czczo. Brak wyniku potwierdzającego; nie uśredniaj metod."
+"RG3","6,8","131","","DWA_ROZNE_TESTY","Oba różne, wiarygodne testy osiągają właściwe progi. W przykładzie spełniają regułę potwierdzenia ADA mimo pobrania podczas jednej wizyty."
+"RG4","6,6","119","6,6","KOPIA_TEGO_SAMEGO_WYNIKU","Dwie kopie tego samego oznaczenia nie są dwoma pomiarami. Nie ma udokumentowanego potwierdzenia."

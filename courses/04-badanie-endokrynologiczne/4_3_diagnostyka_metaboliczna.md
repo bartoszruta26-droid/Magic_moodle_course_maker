@@ -233,6 +233,21 @@ W takich sytuacjach należy rozważyć diagnostykę opartą na pomiarach glukozy
 
 Przeliczenia HbA1c na szacowaną średnią glikemię są przybliżeniem populacyjnym. U konkretnego pacjenta zależność może być odmienna. HbA1c nie pokazuje wahań dobowych, hipoglikemii ani zmienności glikemii. W ocenie leczenia można ją zestawiać z pomiarami glukozy, systemami ciągłego monitorowania glikemii i wskaźnikami takimi jak czas w zakresie docelowym, jeżeli są dostępne i właściwie interpretowane.
 
+#### 3.4.1. Dwa testy, dwa progi: jak zapisać rozbieżność
+
+**Cel ćwiczenia:** odróżnić wynik spełniający kryterium, wynik potwierdzający i kopię tego samego wyniku. [Standard ADA 2026, tabela 2.1 i część „Confirming the Diagnosis”](https://doi.org/10.2337/dc26-s002) opisuje u osób niebędących w ciąży regułę dotyczącą sytuacji bez jednoznacznej hiperglikemii. Potwierdzeniem mogą być dwa wiarygodne wyniki różnych testów spełniające własne kryteria, nawet z jednej wizyty, albo dwa wiarygodne wyniki tego samego testu z dwóch różnych momentów. Przy rozbieżności dwóch metod źródło nakazuje powtórzyć test, dla którego wynik osiągnął próg rozpoznania, z uwzględnieniem czynników mogących zniekształcać oznaczenie.
+
+W fikcyjnych kartach porównaj **HbA1c ≥6,5%** z **glikemią w osoczu na czczo ≥126 mg/dL**. Każdy pomiar porównuj tylko z właściwym progiem. „Poniżej progu rozpoznania cukrzycy” nie oznacza samoczynnie „w normie”. Nie sumuj i nie uśredniaj dwóch metod. Dwa eksporty tej samej informacji z systemu nie stanowią dwóch oznaczeń. Sprawdź identyfikator oznaczenia, datę i rodzaj materiału; nie zastępuj ich godziną wydrukowania.
+
+| Karta | Pierwsza HbA1c (%) | Pierwsza glikemia na czczo (mg/dL) | Dalszy zapis HbA1c (%) | Wniosek w ćwiczeniu |
+| --- | ---: | ---: | --- | --- |
+| RG1 | 6,7 | 118 | 6,6 (nowe pobranie) | Dwie HbA1c osiągają próg ADA; niższa glikemia nie unieważnia potwierdzenia, jeśli wyniki HbA1c są wiarygodne. |
+| RG2 | 6,1 | 132 | Nie zapisano | W tej parze kryterium osiąga glikemia na czczo. Brak wyniku potwierdzającego; nie uśredniaj metod. |
+| RG3 | 6,8 | 131 | Nie zapisano | Oba różne, wiarygodne testy osiągają właściwe progi. W przykładzie spełniają regułę potwierdzenia ADA mimo pobrania podczas jednej wizyty. |
+| RG4 | 6,6 | 119 | 6,6 (ta sama próbka, ten sam wynik) | Dwie kopie tego samego oznaczenia nie są dwoma pomiarami. Nie ma udokumentowanego potwierdzenia. |
+
+**Praca z kartą:** [CSV do ćwiczenia](materialy/4_3_karta_zgodnosci_testow_glikemii.csv). Zapisz osobno metodę, próg, tożsamość próbki, potwierdzenie i brakujące informacje. W RG4 wskaż, dlaczego identyczna liczba może oznaczać nowy pomiar lub kopię, a o rozstrzygnięciu decyduje jej pochodzenie. Gdy rozbieżność jest znaczna i się utrzymuje, ADA zaleca zbadanie jej przyczyny. Nie rozstrzygaj w takim przypadku na podstawie samej tabeli ani nie przypisuj rozbieżności pacjentowi. Scenariusze służą nauce czytania raportu według podanego standardu; nie zastępują oceny klinicznej ani zasad obowiązujących w danym systemie opieki.
+
 ### 3.5. Fruktozamina i albumina glikowana
 
 Fruktozamina oznacza łączną pulę glikowanych białek surowicy, a albumina glikowana – odsetek albuminy podlegającej glikacji. Parametry te odzwierciedlają przeciętną ekspozycję na glukozę z krótszego okresu, zwykle około 2–3 tygodni, ponieważ białka osocza mają krótszy czas życia niż erytrocyty.

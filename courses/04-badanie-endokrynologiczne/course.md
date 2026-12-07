@@ -467,6 +467,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Glukoza na czczo
 - Glukoza przygodna
 - Doustny test tolerancji glukozy (OGTT) · [Weryfikacja czasu pobrania w OGTT](4_3_diagnostyka_metaboliczna.md#331-etykieta-120-min-nie-zastępuje-udokumentowanej-godziny-pobrania) · [Karty CSV](materialy/4_3_karta_zegara_ogtt.csv)
+- [Dwa testy i potwierdzenie w diagnostyce glikemii](4_3_diagnostyka_metaboliczna.md#341-dwa-testy-dwa-progi-jak-zapisać-rozbieżność) · [Karty CSV](materialy/4_3_karta_zgodnosci_testow_glikemii.csv)
 - Hemoglobina glikowana (HbA1c)
 - Fruktozamina i albumina glikowana
 - Profil lipidowy: cholesterol całkowity, LDL-C, HDL-C i triglicerydy
