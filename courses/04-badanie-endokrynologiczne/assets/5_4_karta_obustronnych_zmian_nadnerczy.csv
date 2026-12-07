@@ -1,0 +1,5 @@
+"karta","zapis","odczyt"
+"OB1","Po prawej zmiana jednorodna 8 HU bez kontrastu; po lewej zmiana o niejednorodnej budowie.","Zachowaj oddzielne zapisy. Cech prawej zmiany nie przenoś na lewą."
+"OB2","Po lewej dwa ogniska o różnych wymiarach; wcześniejszy opis podaje tylko wymiar największego.","Nie przypisuj wcześniejszego wymiaru obu ogniskom. Do porównania potrzebna jest identyfikacja tej samej zmiany."
+"OB3","Dla prawej zmiany jest opis natywnego TK; dla lewej podano HU wyłącznie po kontraście.","Zapisz fazę osobno. Wartość po kontraście nie zastępuje wartości natywnej w tym samym kryterium."
+"OB4","Podano rozmiary i stronę bez opisu jednorodności; dołączono jeden wynik hormonalny.","Nie uzupełniaj cech obrazu wynikiem oznaczenia. Ocena hormonalna i odrębna charakterystyka obrazowa to różne informacje."

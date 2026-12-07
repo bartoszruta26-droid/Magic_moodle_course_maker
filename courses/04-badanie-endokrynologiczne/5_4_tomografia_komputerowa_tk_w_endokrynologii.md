@@ -286,6 +286,19 @@ W [karcie kontroli hormonalnej (CSV)](assets/5_4_karta_kontroli_hormonalnej_nadn
 
 **Debriefing:** porównaj MK1 i MK2. W obu kartach punkt wyjścia jest taki sam; zmianę sposobu oceny uzasadniają nowe dane o chorobie współistniejącej, a nie sam upływ roku. Przy MK3 odróżnij rekomendację o monitorowaniu od organizacyjnej możliwości przekazania go do POZ. [Karta obserwacji MACS (CSV)](assets/5_4_karta_obserwacji_macs.csv) zawiera fikcyjne dane. Ćwiczenie nie ustala rozpoznania, badań, terminu wizyty ani leczenia konkretnej osoby.
 
+#### 5.5.5. Zmiany po obu stronach wymagają oddzielnych opisów
+
+**Cel:** przypisać cechy obrazowe do konkretnej zmiany, nie do pary nadnerczy jako całości. W [ESE/ENSAT 2023, R.6.1.1–R.6.1.2](https://academic.oup.com/ejendo/article/189/1/G1/7198474) przy zmianach obustronnych lub mnogich każdą zmianę charakteryzuje się oddzielnie tym samym protokołem obrazowym co przy zmianie po jednej stronie. Wytyczne opisują też odrębną ocenę kliniczną i hormonalną. Wniosek o jednej zmianie nie ustala charakteru drugiej, a jeden wynik hormonalny nie jest opisem lokalizacji.
+
+| Karta | Fikcyjna dokumentacja | Wniosek do ćwiczenia |
+| --- | --- | --- |
+| OB1 | Po prawej zmiana jednorodna 8 HU bez kontrastu; po lewej zmiana o niejednorodnej budowie. | Zachowaj oddzielne zapisy. Cech prawej zmiany nie przenoś na lewą. |
+| OB2 | Po lewej dwa ogniska o różnych wymiarach; wcześniejszy opis podaje tylko wymiar największego. | Nie przypisuj wcześniejszego wymiaru obu ogniskom. Do porównania potrzebna jest identyfikacja tej samej zmiany. |
+| OB3 | Dla prawej zmiany jest opis natywnego TK; dla lewej podano HU wyłącznie po kontraście. | Zapisz fazę osobno. Wartość po kontraście nie zastępuje wartości natywnej w tym samym kryterium. |
+| OB4 | Podano rozmiary i stronę bez opisu jednorodności; dołączono jeden wynik hormonalny. | Nie uzupełniaj cech obrazu wynikiem oznaczenia. Ocena hormonalna i odrębna charakterystyka obrazowa to różne informacje. |
+
+**Debriefing:** w [karcie obustronnych zmian (CSV)](assets/5_4_karta_obustronnych_zmian_nadnerczy.csv) rozdziel stronę, oznaczenie zmiany, wymiar, jednorodność i fazę. Przy OB2 nazwij brak, który uniemożliwia porównanie wymiaru z poprzednim badaniem. Przy OB4 oddziel brak danych obrazowych od danych hormonalnych. Przykłady uczą porządkowania opisu, nie rozpoznania ani wyznaczania dalszego postępowania u konkretnego pacjenta.
+
 ### 5.6. Różnicowanie wybranych zmian nadnerczy
 
 | Zmiana | Możliwe cechy TK | Ważne ograniczenia |
