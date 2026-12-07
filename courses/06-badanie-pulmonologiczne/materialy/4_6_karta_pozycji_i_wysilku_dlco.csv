@@ -1,0 +1,5 @@
+karta;warunek_a;warunek_b;sprawdzenie;granica
+DWP1;Spoczynek na siedząco;Po wysiłku;Warunki różne;Nie przypisuj różnicy upływowi czasu
+DWP2;Celowy pomiar w leżeniu;Brak długości pozostawania w pozycji;Sprawdź metrykę sesji;Godzina wydruku nie rozstrzyga
+DWP3;Pomiar wysiłkowy;Poziom obciążenia w pełnym raporcie;Zachowaj oznaczenie;Nie przenoś wyniku do spoczynku
+DWP4;Spoczynek na siedząco;Spoczynek na siedząco;Brak danych o jakości manewrów;Nie potwierdzono pełnej porównywalności

@@ -242,6 +242,7 @@
 - [Czas wdechu i objętość wdechu to różne kryteria](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4629-czas-wdechu-i-objętość-wdechu-to-różne-kryteria) · [Karta CSV](materialy/4_6_karta_czasu_wdechu_dlco.csv)
 - [Ten sam KCO nie oznacza tej samej DLCO](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4634-ten-sam-kco-nie-oznacza-tej-samej-dlco) · [Karta CSV](materialy/4_6_karta_kco_i_va.csv)
 - [Wywiad o ekspozycji na CO a wynik COHb](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4635-wywiad-o-ekspozycji-na-co-a-wynik-cohb) · [Karta CSV](materialy/4_6_karta_kontekstu_cohb.csv)
+- [Pozycja ciała i wysiłek jako warunki pomiaru](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4636-pozycja-ciała-i-wysiłek-jako-warunki-pomiaru) · [Karta CSV](materialy/4_6_karta_pozycji_i_wysilku_dlco.csv)
 
 ### 4.7. Próby wysiłkowe i testy funkcjonalne
 

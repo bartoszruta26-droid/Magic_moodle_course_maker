@@ -45,3 +45,9 @@
 ~Godzina pozwala odtworzyć wynik COHb.#Nie można wyznaczyć wyniku oznaczenia z samego czasu.
 ~Nie było ekspozycji na CO.#Brak wyniku oznaczenia nie ujawnia stanu ekspozycji.
 }
+
+::PULMO_4_6_DWP_01::Pierwszy wynik DLCO zapisano w spoczynku na siedząco, drugi po wysiłku. Co wpisujesz do porównania? {
+=Odrębne warunki obu odczytów i granicę wniosku.#Różne warunki nie potwierdzają trendu w porównywalnym pomiarze.
+~Tylko różnicę liczbową jako poprawę w czasie.#Różnica nie jest wyłącznie dowodem zmiany w czasie.
+~Ten sam opis warunków, bo oba wyniki to DLCO.#Nazwa parametru nie zastępuje metryki.
+}

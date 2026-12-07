@@ -225,6 +225,19 @@ Nie przenoś do przekazania samej liczby. [Tabela 4 standardu ERS/ATS](https://p
 
 **Ćwiczenie:** uzupełnij [kartę kontekstu COHb (CSV)](materialy/4_6_karta_kontekstu_cohb.csv). Osobno wpisz wywiad, pomiar i sposób jego uwzględnienia. Fikcyjne notatki służą ocenie kompletności raportu, nie rozpoznawaniu zatrucia ani ustalaniu postępowania.
 
+### 4.6.3.6. Pozycja ciała i wysiłek jako warunki pomiaru
+
+**Cel:** zachować kontekst pomiaru DLCO w raporcie kontrolnym. [Standard ERS/ATS z 2017 r.](https://publications.ersnet.org/content/erj/49/1/1600016) opisuje zwykły pomiar w pozycji siedzącej. Gdy wysiłek albo pozycję leżącą wykorzystano celowo do oceny możliwości zwiększenia transferu gazu, odnotowuje się odpowiednio poziom wysiłku lub czas pozostawania w pozycji leżącej. Nie utożsamiaj takich wyników z pomiarem spoczynkowym w pozycji siedzącej ani z kolejną wizytą wykonaną w porównywalnych warunkach.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| DWP1 | Dwa wyniki opisano jako „DLCO”; pierwszy w spoczynku na siedząco, drugi po wysiłku. | Zachowaj warunki osobno. Nie opisuj różnicy jako samej zmiany w czasie. |
+| DWP2 | Pracownia celowo wykonała pomiar w pozycji leżącej. W kopii brakuje informacji o czasie pozostawania w tej pozycji. | Zapisz znaną pozycję i brakujący czas. Nie wyprowadzaj go z godziny wydruku. |
+| DWP3 | Raport zawiera wynik przy wysiłku z odnotowanym poziomem obciążenia. Skrót dokumentu gubi tę informację. | Przenieś poziom obciążenia z pełnego raportu, nie przypisuj wyniku warunkom spoczynkowym. |
+| DWP4 | W obu opisach podano pozycję siedzącą i spoczynek, ale nie ma danych o jakości manewrów. | Porównywalność tych dwóch pól nie potwierdza pełnej jakości obu badań. Zachowaj ograniczenie. |
+
+**Ćwiczenie:** uzupełnij [kartę pozycji i wysiłku (CSV)](materialy/4_6_karta_pozycji_i_wysilku_dlco.csv). Odczytaj osobno pozycję, kontekst wysiłku i brakujące informacje. To analiza dokumentacji, nie instrukcja wykonywania wysiłku ani samodzielna interpretacja kliniczna.
+
 ## 4.6.4. Materiały audiowizualne i źródła internetowe
 
 [Omówienie standardu interpretacyjnego ERS/ATS](https://channel.ersnet.org/media-241-ersats-technical-standard-on-interpretive-strategies-for-routine-lung-function-tests), ERS Respiratory Channel, anglojęzyczna strona wydawcy. 6 XII 2026 potwierdzono tytuł i powiązanie z publikacją [2]. Nie potwierdzono odtwarzania, napisów ani praw do ponownego użycia. Zadanie nie wymaga nagrania: równoważny materiał stanowią tabela i opis procesu powyżej oraz rycina 11 w standardzie [2], bez kopiowania grafiki.
