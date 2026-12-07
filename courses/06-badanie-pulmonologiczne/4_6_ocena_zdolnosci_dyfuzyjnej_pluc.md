@@ -54,6 +54,19 @@ flowchart TD
 
 **Ćwiczenie:** [karta sprawdzania objętości wdechu (CSV)](materialy/4_6_karta_kryterium_objetosci_wdechu.csv). W VI2 i VI3 podano taki sam odsetek VI/VC, lecz decyzja co do tego warunku jest inna. Zapisz osobno względną objętość wdechu, różnicę VA oraz podstawę jej porównania. Na granicy nie należy mechanicznie zaokrąglać wyników z wydruku na korzyść akceptowalności; przy niepełnych danych potwierdź dokładny zapis w pracowni. W VI4 zapisz, której wartości brakuje, zamiast wpisywać, że kryterium na pewno nie zostało spełnione. Potwierdzenie tego warunku nie potwierdza pełnej akceptowalności manewru ani powtarzalności pomiaru (zob. § 4.6.2.1). To przykłady czytania raportu, nie instrukcja wykonania badania ani indywidualna decyzja kliniczna.
 
+### 4.6.2.3. Różnica między próbami DLCO to nie procent i nie zmiana między wizytami
+
+W [standardzie ERS/ATS, tabela 3](https://publications.ersnet.org/highwire/markup/item_fulltext/536923) [1] potwierdzenie powtarzalności wymaga co najmniej dwóch akceptowalnych manewrów z tej samej sesji. Ich DLCO mogą różnić się o najwyżej **2 mL·min⁻¹·mmHg⁻¹** albo **0,67 mmol·min⁻¹·kPa⁻¹**, zależnie od jednostki użytej w raporcie. To bezwzględna różnica dwóch wartości we wspólnej jednostce, nie procent wartości należnej. Po potwierdzeniu akceptowalności i powtarzalności standard zaleca raportowanie ich średniej; nie uśredniaj automatycznie wszystkich wierszy z wydruku.
+
+| Karta | DLCO z dwóch zapisów | Jednostka | Stan pary | Odczyt |
+| --- | --- | --- | --- | --- |
+| RD1 | 18,0 oraz 20,0 | mL/min/mmHg | ta sama; dwa A | Różnica na granicy nie przekracza dozwolonego odstępu; średnia 19,0. |
+| RD2 | 5,15 oraz 5,83 | mmol/min/kPa | ta sama; dwa A | 0,68 jest większe od 0,67; nie wpisuj powtarzalności i nie zaokrąglaj liczb. |
+| RD3 | 6,02 oraz 6,20 | mmol/min/kPa | ta sama; jedno A, drugie nieakceptowalne | Mała różnica nie zamienia drugiego manewru w akceptowalny. |
+| RD4 | 20,0 oraz 20,4 | mL/min/mmHg | dwie różne wizyty; po jednym A | Porównanie między wizytami nie służy temu kryterium. |
+
+**Ćwiczenie:** [karta różnicy DLCO (CSV)](materialy/4_6_karta_roznicy_dlco.csv). W RD1 wpisz osobno różnicę i średnią, a w RD2 wyjaśnij, dlaczego samo zaokrąglenie wyniku nie może przesądzać o kryterium. W RD3 rozdziel podobieństwo liczb od statusu jakości, zob. § 4.6.2.1. W RD4 odnotuj, czego brakuje do oceny powtarzalności w każdej sesji, nie przesądzając, czy nastąpiła rzeczywista zmiana między wizytami. Przykłady uczą odczytu technicznego raportu, nie rozpoznania ani decyzji o ponownym badaniu.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.

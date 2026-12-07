@@ -1,0 +1,5 @@
+id,dlco_1,dlco_2,jednostka,zestaw,roznica,stan,uzasadnienie
+"RD1","18.0","20.0","mL/min/mmHg","ta sama; dwa A","2.0","spełnione","Różnica na granicy nie przekracza dozwolonego odstępu; średnia 19,0."
+"RD2","5.15","5.83","mmol/min/kPa","ta sama; dwa A","0.68","niespełnione dla tej pary","0,68 jest większe od 0,67; nie wpisuj powtarzalności i nie zaokrąglaj liczb."
+"RD3","6.02","6.20","mmol/min/kPa","ta sama; jedno A, drugie nieakceptowalne","0.18","brak dwóch akceptowalnych manewrów","Mała różnica nie zamienia drugiego manewru w akceptowalny."
+"RD4","20.0","20.4","mL/min/mmHg","dwie różne wizyty; po jednym A","","nie jest parą z jednej sesji","Porównanie między wizytami nie służy temu kryterium."
