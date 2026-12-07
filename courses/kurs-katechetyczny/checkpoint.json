@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-07T21:29:56.184Z",
+  "lastUpdatedUtc": "2026-12-07T22:30:17.310Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "7f5d9d52c1422db99658d3602d118ea5f6d2567f",
+  "verifiedContentHead": "4303f87bc6f16fce02bd7d6d3e6b4944293258c0",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6.11",
@@ -99,23 +99,24 @@
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
       "2.7": {
-        "chars": 76019,
-        "beforeBibliography": 67859,
-        "tables": 27,
+        "chars": 78219,
+        "beforeBibliography": 70059,
+        "tables": 28,
         "mermaid": 3,
         "svg": 5,
         "gift": 20,
         "references": 24,
         "distinctSources": 22,
-        "cases": 27,
+        "cases": 31,
         "videos": 2,
         "optionalMediaPages": 1,
-        "state": "draft; §5.20; HTML/CSV and GIFT/XML 20/60 validated, independent review, playback and Moodle outstanding",
+        "state": "draft; §5.21; HTML/CSV and GIFT/XML 20/60 validated, independent review, playback and Moodle outstanding",
         "formationScenarios": 4,
         "educationScenarios": 4,
         "schoolStatusScenarios": 4,
         "schoolSupervisionScenarios": 4,
-        "universityScenarios": 4
+        "universityScenarios": 4,
+        "canonicalDegreeScenarios": 4
       },
       "2.8": {
         "chars": 76361,
@@ -151,8 +152,8 @@
     },
     "contentCi": "not run for this revision",
     "giftValidatedBankScope": "2.7: 20 questions, 60 answer feedback",
-    "startedAtUtc": "2026-12-07T21:26:41.222Z",
-    "deadlineAtUtc": "2026-12-07T22:01:41.222Z",
+    "startedAtUtc": "2026-12-07T22:29:07.543Z",
+    "deadlineAtUtc": "2026-12-07T23:04:07.543Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 4,
     "lessonLastVerified": "2.7"
@@ -257,7 +258,8 @@
     "5843302c590578c071a3f1f093304e950e0538c3",
     "2cf975650c40a846a55ef1634eafff6d96666749",
     "62db9c6af6987aa4757375783e820b52779582e7",
-    "7f5d9d52c1422db99658d3602d118ea5f6d2567f"
+    "7f5d9d52c1422db99658d3602d118ea5f6d2567f",
+    "4303f87bc6f16fce02bd7d6d3e6b4944293258c0"
   ],
   "references": [
     "course.md",
@@ -313,12 +315,13 @@
     "courses/kurs-katechetyczny/assets/02_05_karta_miejsca_liturgii.csv": "efa4f4c4eb2b11a7ac7de88b97993d9f782db30d",
     "courses/kurs-katechetyczny/assets/02_05_karta_prog_chrzest_pojednanie.csv": "6681f6ad034e55cbb11ef8450cc5f87d641f8e85",
     "courses/kurs-katechetyczny/assets/02_05_karta_jednosci_i_rytow.csv": "1dedf360ca9d30ffb335e231b77467683ea83310",
-    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "1742584f6cd71704fc7809a1b4ed85936791dd2b",
+    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "4d5e97692503a02de1eeb44be79b9e33ec5d5248",
     "courses/kurs-katechetyczny/assets/02_07_karta_wychowania_i_wsparcia.csv": "cdd9e801605be4f106ad0be433cd9dd0d8012a0c",
     "courses/kurs-katechetyczny/assets/02_07_karta_statusu_szkoly.csv": "ddcfb0e4a8369623c4b4cab57ccd89b344bf2549",
     "courses/kurs-katechetyczny/assets/02_07_karta_nadzoru_i_wizytacji.csv": "abb25b826a81b2098f41c75f95554bc4a5a9e4c3",
-    "courses/kurs-katechetyczny/assets/02_07_karta_statusu_uczelni.csv": "b75973fb653d03fc8bafe6cf15f21130b51fa4bf"
+    "courses/kurs-katechetyczny/assets/02_07_karta_statusu_uczelni.csv": "b75973fb653d03fc8bafe6cf15f21130b51fa4bf",
+    "courses/kurs-katechetyczny/assets/02_07_karta_stopni_kanonicznych.csv": "da372316e42d3ed29c6fdbcdab6f77adf907dd7b"
   },
-  "operationKey": "katecheza:2026-12-07T21:30:00Z",
+  "operationKey": "katecheza:2026-12-07T22:30:00Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
