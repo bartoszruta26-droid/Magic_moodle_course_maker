@@ -424,7 +424,7 @@ flowchart TD
 FRAX jest narzędziem służącym do szacowania 10-letniego prawdopodobieństwa:
 
 - złamania biodra;
-- głównego złamania osteoporotycznego (major osteoporotic fracture, MOF), obejmującego kliniczne złamanie kręgu, biodra, przedramienia lub kości ramiennej.
+- głównego złamania osteoporotycznego (major osteoporotic fracture, MOF), obejmującego kliniczne złamanie kręgu, złamanie biodra, dalszego odcinka przedramienia lub bliższego końca kości ramiennej.
 
 FRAX łączy wybrane kliniczne czynniki ryzyka z wiekiem, płcią, BMI oraz – opcjonalnie – BMD szyjki kości udowej. Dostępne są modele krajowe, ponieważ częstość złamań i śmiertelność różnią się między populacjami. Należy używać właściwego modelu kraju, a nie przypadkowej wersji kalkulatora.
 
@@ -460,6 +460,19 @@ Wynik powinien być interpretowany łącznie z:
 - wynikami DXA;
 - obrazem kręgów;
 - lokalnymi progami interwencji terapeutycznej.
+
+### 10.3.1. Dwa wyniki FRAX, których nie należy sumować
+
+**Cel:** rozpoznać, czy liczba dotyczy złamania biodra, czy głównego złamania osteoporotycznego (MOF) oraz czy oba wyniki pochodzą z tego samego obliczenia. Według [FAQ twórców FRAX](https://fraxplus.org/pl/faq) MOF obejmuje złamanie biodra, kliniczne złamanie kręgu, złamanie dalszego odcinka przedramienia lub bliższego końca kości ramiennej. Złamanie biodra należy więc do wyniku złożonego. Dodawanie dwóch wartości liczyłoby to zdarzenie dwukrotnie. Wynik MOF nie oznacza również prawdopodobieństwa „dowolnego złamania”.
+
+| Karta | Fikcyjna informacja | Wniosek do przekazania |
+| --- | --- | --- |
+| FR1 | W jednym raporcie widnieje 12% dla MOF i 3% dla biodra w perspektywie 10 lat. | Podaj osobno obie wartości. Nie zapisuj „15% ogółem” ani nie używaj tych liczb jako progów. |
+| FR2 | W skróconej notatce wpisano „FRAX 6%”, bez nazwy wyniku i modelu kraju. | Wartość nie identyfikuje zdarzenia. Sprawdź raport źródłowy, nie przypisuj liczby z góry biodru lub MOF. |
+| FR3 | Pierwsze obliczenie podano bez BMD, drugie z BMD szyjki kości udowej, oba z tej samej wizyty. | Zachowaj opis danych wejściowych. Różnica nie jest zmianą BMD w czasie ani pomiarem odpowiedzi na leczenie. |
+| FR4 | Dwa obliczenia mają ten sam wpis dotyczący BMD, ale wykorzystują modele różnych krajów. | Oznacz modele oddzielnie. Nie interpretuj różnicy jako zmiany stanu osoby ani zastępczego progu z innego kraju. |
+
+**Ćwiczenie:** [karta dwóch wartości FRAX (CSV)](materialy/5_8_karta_dwoch_wynikow_frax.csv). Zapisz horyzont, nazwę punktu końcowego, model kraju oraz informację, czy do obliczenia użyto BMD z szyjki kości udowej. Nie uruchamiaj kalkulatora z rzeczywistymi danymi uczestników. Przykłady uczą odczytu, nie ustalania progów leczenia.
 
 ### 10.4. Ograniczenia FRAX
 

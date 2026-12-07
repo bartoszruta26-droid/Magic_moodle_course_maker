@@ -1,0 +1,5 @@
+id,material,dane,element_do_ustalenia,granica_wniosku
+FR1,fikcyjny,MOF 12% i biodro 3% w ciągu 10 lat,Dwa odrębne punkty końcowe,Nie sumować
+FR2,fikcyjny,FRAX 6% bez opisu,Który wynik i jaki model,Nie przypisywać punktu końcowego z domysłu
+FR3,fikcyjny,To samo spotkanie z BMD i bez BMD,Parametry wejściowe,Nie jest to zmiana stanu w czasie
+FR4,fikcyjny,Różne modele krajowe i ten sam wpis BMD,Model kraju,Nie porównywać jako zmiany klinicznej
