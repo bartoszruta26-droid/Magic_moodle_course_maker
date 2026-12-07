@@ -111,3 +111,9 @@
 ~Czy w ogóle podano wartość końcową.#Wartość końcowa została udokumentowana.
 ~Czy wartość należy zachować w notatce.#Można ją przekazać z ograniczeniem.
 }
+
+::PULM_4_7_ZM1::Dwie próby 6MWT różnią się sposobem zachęcania, a druga ma większy dystans. Co zapisać? {
+=Zachować oba dystanse i wskazać różnicę metodyki bez ustalania przyczyny poprawy#Zmiana warunku badania wpływa na porównywalność; odczyt nie określa jej udziału.
+~Potwierdzić poprawę wydolności wyłącznie na podstawie większego dystansu#Większy dystans nie jest samodzielnym dowodem, jeśli warunki prób się różnią.
+~Przeliczyć drugi dystans bez zachęty na podstawie pierwszej próby#Z tych raportów nie da się wiarygodnie obliczyć takiej korekty.
+}

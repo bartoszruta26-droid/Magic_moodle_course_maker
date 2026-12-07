@@ -245,6 +245,19 @@ W stanowisku ERS [2] oceny odczuwanej duszności i zmęczenia nóg są odrębnym
 
 **Debriefing:** użyj [karty warunków tlenowych (CSV)](materialy/4_7_karta_warunkow_tlenowych_6mwt.csv). Oddziel zgodność zapisu, potwierdzoną różnicę i dokumentację niewystarczającą do porównania. Zachowaj oba wyniki dystansu w raporcie, ale nie przypisuj różnicy samemu pacjentowi ani samemu sposobowi podawania tlenu. Nie jest to instrukcja przerywania, rozpoczynania ani modyfikowania tlenoterapii.
 
+### 4.7.3.15. Zachęta jest warunkiem próby a nie neutralnym tłem
+
+**Cel:** rozpoznać w raporcie porównywanych 6MWT standardowe komunikaty, dodatkową zachętę i brak opisu. [Standard ERS/ATS, część „Conduct” i tabela 6](https://publications.ersnet.org/content/erj/44/6/1428/) wskazuje, że sposób zachęcania wpływa na dystans. Przewiduje standaryzowane komunikaty i odróżnia je od dodatkowych zachęt słownych i pozawerbalnych. W tym ćwiczeniu nie odtwarzamy protokołu, treści komunikatów ani instrukcji prowadzenia badania.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| ZM1 | Oba raporty 6MWT odnotowują użycie takich samych standardowych komunikatów i brak dodatkowej motywacji. | Oznacz ten element metodyki jako zgodny. Sprawdź pozostałe warunki, zanim porównasz dystans. |
+| ZM2 | W pierwszej próbie zapisano standardowe komunikaty, a w drugiej częste dodatkowe zachęty. | Wskaż zmianę metodyki; nie przypisuj większego dystansu wyłącznie lepszej wydolności. |
+| ZM3 | W jednym raporcie opisano tylko standardowe komunikaty, w drugim towarzysząca osoba sygnalizowała gestami tempo. | Odnotuj pozawerbalne podpowiedzi jako dodatkowy element. Nie utożsamiaj ich ze standaryzowaną zachętą. |
+| ZM4 | Oba raporty podają dystans, ale tylko pierwszy opisuje sposób zachęcania. | Warunków drugiej próby nie potwierdzono. Brak dokumentacji nie jest informacją o braku zachęt. |
+
+**Debriefing:** w [karcie zachęt 6MWT (CSV)](materialy/4_7_karta_zachet_6mwt.csv) wpisz informację z każdego raportu oddzielnie. Rozróżnij stwierdzoną zgodność, różnicę i brak wystarczających danych. Zachowaj dystanse, ale nie próbuj przeliczać wyniku na hipotetyczny dystans bez zachęty ani ustalać przyczyny zmiany tylko na tej podstawie.
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.
