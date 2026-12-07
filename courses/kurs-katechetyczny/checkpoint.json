@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-07T01:28:54.155Z",
+  "lastUpdatedUtc": "2026-12-07T02:36:40.675Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "998b2b74248c269f6b2a2802ea11cc2cff25767e",
+  "verifiedContentHead": "2579606ca423222c89403544430bdbdd5b93dfb4",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6.11",
     "budgetMinutes": 35,
     "target": 12,
     "nextTarget": 12,
-    "baseline": "4767ee8944507381bb835bfb6cd5506c0744242d",
+    "baseline": "24d765333574c955e0e6bda5ab521cc67312ae37",
     "baselineCi": "not rerun",
     "mediaMetadataVerifiedNew": 0,
     "lessonMedia": {
@@ -126,23 +126,23 @@
         "audio": 9
       },
       "2.9": {
-        "chars": 50237,
+        "chars": 52688,
         "tables": 20,
         "mermaid": 2,
         "mermaidRendered": false,
         "svg": 0,
         "gift": 20,
         "references": 14,
-        "cases": 75,
+        "cases": 79,
         "videos": 0,
         "audio": 1,
-        "state": "partial; §5.18 and four cases verified locally; independent review and Moodle outstanding"
+        "state": "partial; §5.19 and four cases verified locally; independent review and Moodle outstanding"
       }
     },
     "contentCi": "not run for this revision",
     "giftValidatedBankScope": "2.9 only; 60 feedback entries checked; GIFT unchanged",
-    "startedAtUtc": "2026-12-07T01:27:55.598Z",
-    "deadlineAtUtc": "2026-12-07T02:02:55.598Z",
+    "startedAtUtc": "2026-12-07T02:35:02.334Z",
+    "deadlineAtUtc": "2026-12-07T03:10:02.334Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1
   },
@@ -150,7 +150,7 @@
     {
       "id": "KAT-02-09-DRAFT",
       "state": "READY",
-      "work": "§5.18 i cztery karty GP: odróżnienie opinii, przedstawicielstwa i porozumienia; GIFT 20 bez zmian. Następne: niepowielona jednostka, niezależna recenzja i Moodle."
+      "work": "§5.19 i cztery karty OD: odpoczynek w planie i faktyczna dostępność, GIFT 20 bez zmian. Następne: niepowielona jednostka, niezależna recenzja i Moodle."
     },
     {
       "id": "KAT-02-08-DRAFT",
@@ -226,7 +226,8 @@
     "ab37f0803c64bdb78a521c24d80f8dea6d697807",
     "7be9b3fbb13848767a617b140be7d3b83cb2d835",
     "64e5406a975d0780269b54c7e83d2606e2977a3d",
-    "998b2b74248c269f6b2a2802ea11cc2cff25767e"
+    "998b2b74248c269f6b2a2802ea11cc2cff25767e",
+    "2579606ca423222c89403544430bdbdd5b93dfb4"
   ],
   "references": [
     "course.md",
@@ -239,7 +240,7 @@
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "d5291e4ad1f0dc7d5142f415ef3c7e7e01d1a5ce",
     "courses/kurs-katechetyczny/course.md": "726f8bbe4e3e7b7ac7f42b5a6e5f1d7c04c267e2",
     "courses/kurs-katechetyczny/assets/02_08_karta_bloni_1979.csv": "fb12907f063ce7706b31bdb30f0f5f6802174db5",
-    "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "e6814778f7be82708efbe6ce5b7973e415221cc0",
+    "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "f07cd107db2acda66c6a9de7852d020caf777ff9",
     "courses/kurs-katechetyczny/assets/02_09_karta_decyzji_spolecznej.csv": "ab8cad7edc8c1da64f80032c3ed4e0c0fd8a82e4",
     "courses/kurs-katechetyczny/question-bank/02_09.gift": "796cb83f02dd414e6e36fe985e6aebe63d01cd19",
     "courses/kurs-katechetyczny/assets/02_09_karta_godnosci_pracy.csv": "64a648aa0ba5ce0ec1b1e0e25f85d9a0a7b584fe",
@@ -259,8 +260,9 @@
     "courses/kurs-katechetyczny/assets/02_09_karta_pamieci_i_odpowiedzialnosci.csv": "5ae9a0e0d635d93ea2ea381f2cd9f5f9d487329b",
     "courses/kurs-katechetyczny/assets/02_09_karta_dialogu_przed_decyzja.csv": "de5847f82e05fb07f4ce88be870e47f65374d185",
     "courses/kurs-katechetyczny/assets/02_09_karta_udzialu_w_pracy.csv": "0fb31b67b43a433cf717835f0360233c92756045",
-    "courses/kurs-katechetyczny/assets/02_09_karta_reprezentacji_pracownikow.csv": "a874d6ce14b5bb927f4b9483702d7d69c13cf2bb"
+    "courses/kurs-katechetyczny/assets/02_09_karta_reprezentacji_pracownikow.csv": "a874d6ce14b5bb927f4b9483702d7d69c13cf2bb",
+    "courses/kurs-katechetyczny/assets/02_09_karta_rzeczywistego_odpoczynku.csv": "316d27b86a0e675fdad5da3527dc279821c972f0"
   },
-  "operationKey": "katecheza:2026-12-07T01:30:00Z",
+  "operationKey": "katecheza:2026-12-07T02:30:00Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
