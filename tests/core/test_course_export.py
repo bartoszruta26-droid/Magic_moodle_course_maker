@@ -1402,3 +1402,28 @@ def test_assignment_distinguishes_invalid_handout_reference_from_missing_named_f
     with pytest.raises(ValueError, match=r"markdown_file.*niepustym tekstem"):
         modified(replace(activity, resource={**activity.resource, "markdown_file": " "}))
     assert destination.read_bytes() == baseline
+
+
+def test_page_and_label_reject_multiple_source_files_without_overwriting_export(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    course = _course(tmp_path / "course")
+    destination = tmp_path / "manifest.json"
+    baseline = b'{"previous":true}\n'
+    destination.write_bytes(baseline)
+    section = course.sections[0]
+    activity = section.activities[0]
+
+    for kind in ("page", "label"):
+        ambiguous = replace(activity, kind=kind, content={"page.md": "Jeden", "second.md": "Dwa"})
+        bad_section = replace(section, activities=(ambiguous,))
+        with pytest.raises(ValueError, match=r"page\.md.*dokładnie jeden plik"):
+            export_course_json(replace(course, sections=(bad_section,)), destination)
+        assert destination.read_bytes() == baseline
+        assert not list(tmp_path.glob(".manifest.json.*.tmp"))
+
+        valid = replace(activity, kind=kind, content={"page.md": ""})
+        clean_section = replace(section, activities=(valid,))
+        manifest = json.loads(to_course_json(replace(course, sections=(clean_section,))))
+        assert manifest["sections"][0]["activities"][0]["content"] == {"page.md": ""}

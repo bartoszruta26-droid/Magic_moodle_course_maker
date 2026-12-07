@@ -138,8 +138,11 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
                or activity.config.get("externalurl") or activity.config.get("url"))
         if not isinstance(url, str) or not url.strip():
             raise ValueError(f"Odnośnik {activity.ref!r}: brak adresu.")
-    elif activity.kind in {"page", "label"} and not activity.content:
-        raise ValueError(f"Aktywność {activity.ref!r}: brak treści strony lub etykiety.")
+    elif activity.kind in {"page", "label"}:
+        if not activity.content:
+            raise ValueError(f"Aktywność {activity.ref!r}: brak treści strony lub etykiety.")
+        if len(activity.content) != 1:
+            raise ValueError(f"Aktywność {activity.ref!r}: strona lub etykieta musi mieć dokładnie jeden plik treści.")
     elif activity.kind == "file":
         if not activity.content:
             raise ValueError(f"Zasób {activity.ref!r}: brak zawartości załącznika.")
