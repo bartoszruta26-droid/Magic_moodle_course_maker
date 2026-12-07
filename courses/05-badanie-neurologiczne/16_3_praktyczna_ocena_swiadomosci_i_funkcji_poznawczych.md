@@ -564,6 +564,19 @@ Wypełnij [kartę punktu odniesienia GCS (CSV)](materialy/16_3_karta_gcs_punkt_o
 
 Karty są fikcyjne. W rzeczywistej sytuacji nowej gorszej odpowiedzi nie należy pomijać dlatego, że suma nie spadła. Znaczenie obserwacji i dalsze działania ocenia uprawniony zespół zgodnie z kontekstem i lokalną procedurą.
 
+#### 8.5.6. Zamknięte oczy nie zawsze oznaczają E1
+
+**Cel:** rozróżnić obserwację braku otwarcia od niemożności oceny składowej ocznej. [Karta Glasgow Coma Scale: Assessment Aid](https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid-English.pdf#page=1) ujmuje E1 jako brak otwarcia w ocenie bez czynnika zakłócającego. Wśród zapisów nieocenialności (NT) wymienia sytuację, w której lokalna przeszkoda uniemożliwia otwarcie oczu. Jeżeli w dokumentacji brakuje informacji, nie utożsamiaj tego automatycznie z udokumentowaną nieocenialnością. Nie wyliczaj sumy z zastępczą jedynką.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| EO1 | W dokumentacji jest jasna informacja, że oczy były otwarte przed próbą. | Taki zapis odpowiada spontanicznemu otwarciu oczu (E4). Nie mówi sam w sobie o rozumieniu poleceń. |
+| EO2 | Zespół odnotował brak otwarcia w całej wykonanej ocenie i brak czynnika utrudniającego. | Zapis odpowiada E1. Nie dopisuj przyczyny ani wyniku innych składowych. |
+| EO3 | Obrzęk obu powiek uniemożliwił ocenę ruchu; zespół opisał to jako przyczynę nieocenialności. | Zachowaj E–NT oraz przyczynę. Brak możliwości oceny nie jest równoważny E1. |
+| EO4 | W przekazaniu ustnym zapisano tylko „oczy zamknięte”; nie wiadomo, jakie obserwacje przeprowadzono. | Nie rekonstruuj E1 ani NT z samego skrótu. Zapisz brak danych i odszukaj pierwotną dokumentację. |
+
+**Debriefing:** porównaj EO2 z EO3. W obu kartach oczy są zamknięte, ale nie jest to ten sam wynik oceny. Na [karcie zapisu otwarcia oczu (CSV)](materialy/16_3_karta_zapisu_otwarcia_oczu_gcs.csv) odnotuj obserwację, ograniczenie, datę i źródło dokumentacji. Ćwiczenie dotyczy odczytu zapisu, nie wykonywania prób, rozpoznania ani decyzji klinicznych poza lokalną procedurą.
+
 ## 9. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |
