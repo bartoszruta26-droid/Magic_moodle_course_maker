@@ -95,6 +95,19 @@ Przykłady są fikcyjne. Nie wskazują rozpoznania ani nie rozstrzygają, czy da
 
 **Ćwiczenie:** na [karcie sesji bez manewru A (CSV)](materialy/4_6_karta_dlco_bez_proby_a.csv) zapisz liczbę użytych manewrów, wynik i osobną uwagę o jakości. Porównaj BD3 z BD4: w pierwszym przypadku znamy udokumentowaną przyczynę braku raportowanej wartości, w drugim nie znamy podstawy liczby. Nie ustalaj klasy na podstawie samego wyniku ani bliskości wartości liczbowych. Ćwiczenie dotyczy odczytu dokumentacji, nie wykonywania badania ani podejmowania decyzji klinicznych.
 
+### 4.6.2.6. Czas zatrzymania oddechu to jedno kryterium, nie ocena całej próby
+
+**Cel:** sprawdzić, co zapis o czasie pozwala powiedzieć o jakości manewru. [Graham i wsp., ERS/ATS 2017, kryteria akceptowalności i tabela 3](https://publications.ersnet.org/content/erj/49/1/1600016.full.pdf#page=22) dla pełnej akceptowalności wymagają stabilnego obliczonego czasu 10 ± 2 s, bez oznak nieszczelności ani manewrów Valsalvy lub Müllera w tym okresie. To kryterium nie zastępuje wymagań dotyczących m.in. wdechu i pobrania próbki. Czas z obliczeń aparatu nie jest automatycznie równoważny odliczaniu przez osobę badaną.
+
+| Karta | Fikcyjny zapis | Wniosek |
+| --- | --- | --- |
+| CZ1 | 8,0 s obliczone; zapis stabilny, bez opisanych zakłóceń | Dolna granica czasu mieści się w kryterium; pozostałych kryteriów nie oceniono. |
+| CZ2 | 12,0 s obliczone; zapis stabilny, bez opisanych zakłóceń | Górna granica mieści się w kryterium; sama w sobie nie potwierdza klasy A. |
+| CZ3 | 10,0 s obliczone; pracownia odnotowała nieszczelność | Liczba mieści się w zakresie, ale nie spełniono pełnego warunku stabilnego zatrzymania oddechu bez nieszczelności. |
+| CZ4 | W notatce „około dziesięciu sekund”; brak czasu obliczonego i komentarza jakości | Nie potwierdzaj kryterium. Odczytaj pełny raport zamiast podstawiać wartość z notatki. |
+
+W [karcie do ćwiczenia (CSV)](materialy/4_6_karta_czasu_wstrzymania_dlco.csv) zapisz odczyt i brakujące dane. Porównaj CZ2 z CZ3: mniejsza odległość od 10 s nie świadczy automatycznie o lepszej jakości. To fikcyjna analiza dokumentacji, nie instrukcja wykonywania testu ani samodzielna klasyfikacja kliniczna.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.
