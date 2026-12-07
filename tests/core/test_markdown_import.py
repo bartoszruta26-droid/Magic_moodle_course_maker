@@ -1125,3 +1125,32 @@ def test_outline_basic_html_title_still_reports_wrong_heading_level(tmp_path):
     source.write_text("## Moduł 1. Wstęp\n\n## **1.1.** <em>Anatomia</em>\n", encoding="utf-8")
     with pytest.raises(MarkdownImportError, match=r"temat 1[.]1 wymaga nagłówka H3"):
         parse_outline(source)
+
+
+@pytest.mark.parametrize("heading", [
+    "# Moduł 2. Drugi",
+    "# **Moduł 2.** [Drugi](https://example.test/module)",
+    "Moduł 2. Drugi\n==============",
+])
+def test_outline_rejects_later_numbered_module_at_h1(tmp_path, heading):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Pierwszy\n\n### 1.1. Lekcja\n\n"
+        "## Wprowadzenie do dalszej części\n\n" + heading + "\n",
+        encoding="utf-8",
+    )
+    target = tmp_path / "must-not-export"
+    with pytest.raises(MarkdownImportError, match=r"Wiersz 7: moduł 2 wymaga nagłówka H2"):
+        import_markdown_course(source, target)
+    assert not target.exists()
+
+
+def test_outline_keeps_leading_module_like_h1_as_document_title(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "# Moduł 1. Poradnik\n\n## Moduł 1. Pierwszy\n\n### 1.1. Lekcja\n",
+        encoding="utf-8",
+    )
+    (module,) = parse_outline(source)
+    assert module.number == 1
+    assert [topic.number for topic in module.topics] == ["1.1"]

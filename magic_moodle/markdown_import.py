@@ -87,10 +87,7 @@ def _mixed_outline_title(
     """Recover an explicit outline number preceding decorated title text."""
     # An explicitly numbered module or topic at the wrong level is recognized so the
     # outline validator can report the wrong heading level.
-    if tag == "h1":
-        patterns = (TOPIC_RE,)
-    else:
-        patterns = (MODULE_RE, TOPIC_RE) if tag in TOPIC_HEADING_TAGS else ()
+    patterns = (MODULE_RE, TOPIC_RE) if tag == "h1" or tag in TOPIC_HEADING_TAGS else ()
     if not patterns:
         return None
     plain: list[str] = []
@@ -188,7 +185,10 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
     inside_topic = False
 
     for index, tag, title in _top_level_headings(outline):
-        module_match = MODULE_RE.match(title) if tag in TOPIC_HEADING_TAGS else None
+        # A leading H1 can be the document title. Once a real module has
+        # started the outline, diagnose later numbered modules marked as H1.
+        module_heading = tag in TOPIC_HEADING_TAGS or (tag == "h1" and bool(modules))
+        module_match = MODULE_RE.match(title) if module_heading else None
         if module_match:
             if tag in {"h4", "h5", "h6"} and inside_topic:
                 # A module-like example in an existing lesson is still prose.
