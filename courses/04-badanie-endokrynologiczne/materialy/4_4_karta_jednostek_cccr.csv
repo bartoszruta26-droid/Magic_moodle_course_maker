@@ -1,0 +1,5 @@
+id;material;wartosci_lub_ograniczenie;ocena
+CJR1;Dobowa zbiórka i powiązana czasowo krew;Ca mocz 3,00 mmol/l i surowica 2,50 mmol/l – kreatynina mocz 8,00 mmol/l i surowica 80 µmol/l;0,012 = 1,2% po ujednoliceniu jednostek
+CJR2;Tylko próbka punktowa moczu;Stosunek Ca/kreatynina 0,375 mmol/mmol;Nie jest to CCCR
+CJR3;Dobowa zbiórka i starsze wyniki krwi;Krew z poprzedniego miesiąca;Brak pary z tej samej oceny – nie podstawiaj starszych wartości
+CJR4;Powiązana krew i pełna zbiórka;Upośledzenie czynności nerek;Poprawny rachunek nie rozstrzyga o FHH

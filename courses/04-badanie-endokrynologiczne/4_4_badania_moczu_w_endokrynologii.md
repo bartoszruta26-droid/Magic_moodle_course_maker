@@ -366,6 +366,25 @@ Orientacyjna interpretacja w wybranych algorytmach:
 
 Progi te nie stanowią samodzielnego rozpoznania. Występuje istotne nakładanie się wartości u osób z FHH i pierwotną nadczynnością przytarczyc. Przed interpretacją należy uwzględnić wiek, historię rodzinną hiperkalcemii, wcześniejsze wyniki wapnia, eGFR, stężenie 25-OH-witaminy D, podaż wapnia, leki tiazydowe i lit. W przypadku podejrzenia FHH może być potrzebna ocena rodzinna i diagnostyka genetyczna.
 
+<a id="cccr-jednostki-i-zbiorka"></a>
+
+#### 8.2.1. CCCR: zgodność jednostek i powiązanie ze zbiórką
+
+**Cel ćwiczenia:** przed obliczeniem ilorazu ustal, czy cztery liczby opisują właściwe próbki i czy jednostki są zgodne osobno dla wapnia i dla kreatyniny. W konsensusie [ESE PARAT 2021](https://academic.oup.com/ejendo/article/186/2/R33/6852989) ocena CCCR przy różnicowaniu rodzinnej hipokalciurycznej hiperkalcemii (FHH) opiera się na oznaczeniach krwi powiązanych czasowo z dobową zbiórką moczu. Nie składaj indeksu z przypadkowo wybranych wyników tego samego pacjenta ani nie podstawiaj punktowego stosunku wapnia do kreatyniny w moczu zamiast CCCR.
+
+**Przykład rachunkowy:** wapń w moczu 3,00 mmol/l, w surowicy 2,50 mmol/l; kreatynina w moczu 8,00 mmol/l, w surowicy 80 µmol/l. Przelicz 80 µmol/l na 0,080 mmol/l. Następnie `CCCR = (3,00 × 0,080)/(2,50 × 8,00) = 0,012`. Iloraz nie ma jednostki. Liczba 1,2% to ten sam iloraz zapisany jako procent; bez przeliczenia nie porównuj go z progami zapisanymi jako ułamki. Błędne podstawienie 80 zamiast 0,080 daje liczbę tysiąckrotnie większą, co jest błędem jednostek, a nie cechą próbki.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| CJR1 | Cztery stężenia z przykładu, pełna zbiórka 24 h i udokumentowane oznaczenia krwi z tej oceny. | Ujednolić jednostki, obliczyć 0,012 i zachować informację o próbkach. |
+| CJR2 | Raport zawiera tylko punktowy stosunek wapń/kreatynina w moczu 0,375 mmol/mmol. | Brakuje danych z wymaganej zbiórki oraz pary oznaczeń we krwi. To nie jest CCCR. |
+| CJR3 | Stężenia w moczu pochodzą z bieżącej zbiórki; wapń i kreatynina w surowicy są z poprzedniego miesiąca. | Nie tworzyć porównywalnego CCCR z dowolnie zestawionych wyników. Oznaczyć brak powiązanej próbki krwi. |
+| CJR4 | Obliczenie w dokumentacji jest poprawne, ale odnotowano upośledzenie czynności nerek. | Poprawny rachunek nie usuwa ograniczenia interpretacji wartości w kierunku FHH. |
+
+**Ćwiczenie:** uzupełnij [kartę przypadków CSV](materialy/4_4_karta_jednostek_cccr.csv). W CJR1 podaj wynik jako ułamek i procent; przy pozostałych przypadkach zapisz, czy brakuje wymaganych danych do interpretacji, czy dane są, lecz interpretacja ma ograniczenie. Konsensus ESE wskazuje brak walidacji diagnostycznej wskaźnika dla FHH m.in. przy upośledzeniu czynności nerek, niewystarczającym zaopatrzeniu w witaminę D oraz w ciąży. Wskaźnik nie rozstrzyga też samodzielnie FHH i pierwotnej nadczynności przytarczyc ([Fifth International Workshop, 2022](https://doi.org/10.1002/jbmr.4677)). Przykłady nie są zaleceniami klinicznymi.
+
+**Źródło metodyczne:** Bollerslev J, Rejnmark L, Zahn A, et al. European expert consensus on practical management of specific aspects of parathyroid disorders in adults and in pregnancy: recommendations of the ESE Educational Program of Parathyroid Disorders (PARAT 2021). Eur J Endocrinol. 2022;186(2):R33–R63. [Pełny tekst](https://academic.oup.com/ejendo/article/186/2/R33/6852989), sekcja Q3.
+
 ### 8.3. Fosforany w moczu
 
 Fosforany są filtrowane w kłębuszkach i w dużej części odzyskiwane w kanaliku bliższym. PTH i FGF23 zmniejszają ich reabsorpcję, zwiększając fosfaturię. Ocena fosforanów w moczu jest szczególnie przydatna w różnicowaniu hipofosfatemii wynikającej z niedostatecznej podaży lub wchłaniania od utraty nerkowej.
