@@ -136,6 +136,11 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
                 for key in ("term", "definition")
             ):
                 raise ValueError(f"Słownik {activity.ref!r}: niepełne hasło nr {index}.")
+            entry_format = entry.get("format", "html")
+            if not isinstance(entry_format, str) or entry_format not in ("html", "markdown", "plain"):
+                raise ValueError(
+                    f"Słownik {activity.ref!r}: format hasła nr {index} musi być html, markdown lub plain."
+                )
             # Verify the same identity as the publish planner, but preserve
             # original terms and identifier fields in the portable manifest.
             term_key = entry["term"].strip().casefold()

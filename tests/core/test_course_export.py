@@ -1481,3 +1481,29 @@ def test_glossary_reexport_rejects_duplicate_sync_identity(tmp_path):
         with pytest.raises(ValueError, match=error):
             export_course_json(glossary(entries), path)
         assert path.read_bytes() == baseline
+
+
+
+def test_glossary_format_preflight_preserves_valid_formats_and_last_export(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    course = _course(tmp_path / "course")
+    section = course.sections[0]
+    activity = section.activities[0]
+    base = {"term": "Fikcyjna nazwa", "definition": "**fikcyjna** definicja"}
+    target = tmp_path / "manifest.json"
+
+    def glossary(entry):
+        item = replace(activity, kind="glossary", resource={"entries": [entry]}, content={})
+        return replace(course, sections=(replace(section, activities=(item,)),))
+
+    for entry in (base, *({**base, "format": f} for f in ("html", "markdown", "plain"))):
+        accepted = json.loads(export_course_json(glossary(entry), target).read_text(encoding="utf-8"))
+        assert accepted["sections"][0]["activities"][0]["resource"]["entries"] == [entry]
+
+    baseline = target.read_bytes()
+    for bad in ("md", " markdown ", "", None, 2, ["html"]):
+        with pytest.raises(ValueError, match=r"Słownik.*format.*html, markdown lub plain"):
+            export_course_json(glossary({**base, "format": bad}), target)
+        assert target.read_bytes() == baseline
