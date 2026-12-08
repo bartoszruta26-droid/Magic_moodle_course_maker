@@ -433,6 +433,23 @@ W zadaniach wartości TRP są już wyliczone z fikcyjnego, sparowanego zestawu p
 
 Kreatynina jest wykorzystywana do oceny kompletności zbiórki, obliczania wskaźników ACR i PCR, a także w wybranych obliczeniach klirensu. Klirens kreatyniny wymaga oznaczenia kreatyniny w surowicy i moczu oraz znajomości objętości i czasu zbiórki. Jest obciążony między innymi wydzielaniem kanalikowym kreatyniny i błędami zbiórki, dlatego nie jest tożsamy z eGFR wyliczanym ze wzoru.
 
+<a id="klirens-kreatyniny-a-egfr"></a>
+
+#### 8.4.1. Klirens kreatyniny ze zbiórki a eGFR w raporcie
+
+**Cel:** sprawdź, czy dwa wyniki opisują tę samą wielkość i skalę, zanim porównasz same liczby. Klirens kreatyniny z oznaczeń w moczu i surowicy oblicza się jako `(UCr / SCr) × (objętość moczu w ml / czas zbiórki w min)`. Stężenia muszą być wyrażone w tych samych jednostkach; przy takim zapisie wynik jest w ml/min i nie jest jeszcze odniesiony do powierzchni ciała. Zbiórka musi być kompletna, a oznaczenie kreatyniny w surowicy odpowiednie dla tego okresu. To nie jest pomiar GFR z użyciem egzogennego znacznika.
+
+Typowy raport eGFR u dorosłych podaje ml/min/1,73 m². Jest to **oszacowanie** uzyskane równaniem, a nie odczyt z objętości zebranej próbki. [KDIGO 2024, punkt praktyki 1.2.2.8](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=68) [1] opisuje czasową zbiórkę do pomiaru klirensu kreatyniny jako opcję do rozważenia w szczególnej sytuacji: gdy pomiar GFR jest niedostępny, a eGFR oparte na kreatyninie i cystatynie C uznano za niedokładne. Zrównanie skali nie usuwa błędów zbiórki ani różnic metod. W tym ćwiczeniu nie kwalifikujemy do badań, nie oceniamy dawkowania ani nie wyznaczamy stadium choroby.
+
+| Karta | Dane fikcyjne | Wniosek |
+| --- | --- | --- |
+| KLU1 | Mocz 6,0 mmol/l; surowica 0,10 mmol/l; objętość 1440 ml; czas 1440 min. | 60 ml/min; oba stężenia już w tych samych jednostkach. |
+| KLU2 | Mocz 6,0 mmol/l; surowica 100 µmol/l; objętość 1440 ml; czas 1440 min. | 60 ml/min; 100 µmol/l to 0,10 mmol/l, więc to te same dane co w KLU1. |
+| KLU3 | Takie same stężenia i objętość jak w KLU1, ale godzina zakończenia i kompletność zbiórki nieznane. | Nie obliczaj wiarygodnego klirensu; z etykiety dobowy nie odgaduje się czasu ani kompletności. |
+| KLU4 | Raport A: klirens kreatyniny 60 ml/min. Raport B: eGFR 60 ml/min/1,73 m². | Równe liczby nie oznaczają zgodności metod ani wartości wyrażonych w tej samej skali. Ustal sposób wyznaczenia i indeksowania. |
+
+**Ćwiczenie:** uzupełnij [kartę KLU (CSV)](materialy/4_4_karta_klirensu_i_egfr.csv). W dwóch pierwszych zadaniach pokaż, gdzie skraca się jednostka stężenia; w dwóch ostatnich wskaż, których danych brakuje, zanim będzie można zinterpretować różnicę.
+
 ## 9. Osmolalność moczu
 
 ### 9.1. Definicja i znaczenie

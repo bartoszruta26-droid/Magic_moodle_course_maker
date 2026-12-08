@@ -1,0 +1,5 @@
+"id","dane_fikcyjne","rozwiazanie"
+"KLU1","Mocz 6,0 mmol/l; surowica 0,10 mmol/l; objętość 1440 ml; czas 1440 min.","60 ml/min; oba stężenia już w tych samych jednostkach."
+"KLU2","Mocz 6,0 mmol/l; surowica 100 µmol/l; objętość 1440 ml; czas 1440 min.","60 ml/min; 100 µmol/l to 0,10 mmol/l, więc to te same dane co w KLU1."
+"KLU3","Takie same stężenia i objętość jak w KLU1, ale godzina zakończenia i kompletność zbiórki nieznane.","Nie obliczaj wiarygodnego klirensu; z etykiety dobowy nie odgaduje się czasu ani kompletności."
+"KLU4","Raport A: klirens kreatyniny 60 ml/min. Raport B: eGFR 60 ml/min/1,73 m².","Równe liczby nie oznaczają zgodności metod ani wartości wyrażonych w tej samej skali. Ustal sposób wyznaczenia i indeksowania."
