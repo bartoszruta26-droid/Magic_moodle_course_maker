@@ -1,0 +1,5 @@
+id,sytuacja_fikcyjna,oczekiwany_odczyt,odpowiedz_uczestnika
+"HDP1","Raport wskazuje Hb z oznaczenia laboratoryjnego tego dnia i wiąże ją z wartością należną DLCO.","Zapisz datę, jednostkę, pochodzenie i informację o dostosowaniu odniesienia. Nie myl Hb z parametrem COHb.",""
+"HDP2","Wydruk mówi „Hb standardowa”, bez wyniku pobrania próbki.","Podaj, że użyto założenia odniesienia, nie potwierdzonego pomiaru u osoby badanej.",""
+"HDP3","W dokumentacji są dwa wyniki Hb z różnych dat, a wydruk nie mówi, którego użyto.","Nie wybieraj nowszej liczby samodzielnie. Zapisz brak powiązania i wróć do pełnego raportu pracowni.",""
+"HDP4","Dwa wydruki pokazują tę samą zmierzoną DLCO. Tylko jeden podaje zmodyfikowaną wartość należną po uwzględnieniu Hb.","Oddziel obserwowaną wartość od zmiany odniesienia; sama różnica procentów nie dowodzi zmiany wyniku zmierzonego.",""

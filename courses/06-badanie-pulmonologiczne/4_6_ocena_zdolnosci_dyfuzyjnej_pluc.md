@@ -308,6 +308,21 @@ Nie przenoś do przekazania samej liczby. [Tabela 4 standardu ERS/ATS](https://p
 
 **Ćwiczenie:** użyj [karty ciśnienia barometrycznego (CSV)](materialy/4_6_karta_cisnienia_barometrycznego.csv). Przy każdym zapisie nazwij rodzaj ciśnienia, jednostkę, związek zapisu z czasem badania i status korekty wyniku. Gdy brakuje pochodzenia liczby lub rodzaju wyniku, wskaż, co trzeba potwierdzić w pracowni. Nie koryguj wyniku na podstawie tych przykładów.
 
+<a id="dlco-pochodzenie-wartosci-hemoglobiny"></a>
+
+### 4.6.3.11. Hemoglobina w raporcie DLCO: pomiar, założenie i data
+
+**Cel:** sprawdzić, skąd pochodzi wartość Hb wykazana obok DLCO i czy to ona posłużyła do dostosowania odniesienia. [ERS/ATS, standard DLCO z 2017 r., „Adjustment for haemoglobin”](https://publications.ersnet.org/content/erj/49/1/1600016.full.pdf#page=23) odróżnia przyjętą w równaniu standardową Hb od wartości wykorzystywanej do dostosowania wartości należnej. To dwa różne pola. Sam opis „po korekcie” nie ustala daty pobrania, konwencji ani tego, czy wprowadzono rzeczywisty wynik. Zapisywanie daty i źródła w poniższej karcie jest praktyką dokumentacyjną, nie regułą ważności oznaczenia ustaloną w ćwiczeniu.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| HDP1 | Raport wskazuje Hb z oznaczenia laboratoryjnego tego dnia i wiąże ją z wartością należną DLCO. | Zapisz datę, jednostkę, pochodzenie i informację o dostosowaniu odniesienia. Nie myl Hb z parametrem COHb. |
+| HDP2 | Wydruk mówi „Hb standardowa”, bez wyniku pobrania próbki. | Podaj, że użyto założenia odniesienia, nie potwierdzonego pomiaru u osoby badanej. |
+| HDP3 | W dokumentacji są dwa wyniki Hb z różnych dat, a wydruk nie mówi, którego użyto. | Nie wybieraj nowszej liczby samodzielnie. Zapisz brak powiązania i wróć do pełnego raportu pracowni. |
+| HDP4 | Dwa wydruki pokazują tę samą zmierzoną DLCO. Tylko jeden podaje zmodyfikowaną wartość należną po uwzględnieniu Hb. | Oddziel obserwowaną wartość od zmiany odniesienia; sama różnica procentów nie dowodzi zmiany wyniku zmierzonego. |
+
+**Ćwiczenie:** uzupełnij [kartę pochodzenia Hb (CSV)](materialy/4_6_karta_pochodzenia_hb.csv). Odczytaj wartość, jednostkę, datę, źródło i to, które pole skorygowano. Gdy nie potwierdzono użytego wyniku, napisz „źródło Hb niepotwierdzone”. Nie przeliczaj DLCO ani nie rozstrzygaj przyczyny różnicy na podstawie tych kart.
+
 ## 4.6.4. Materiały audiowizualne i źródła internetowe
 
 [Omówienie standardu interpretacyjnego ERS/ATS](https://channel.ersnet.org/media-241-ersats-technical-standard-on-interpretive-strategies-for-routine-lung-function-tests), ERS Respiratory Channel, anglojęzyczna strona wydawcy. 6 XII 2026 potwierdzono tytuł i powiązanie z publikacją [2]. Nie potwierdzono odtwarzania, napisów ani praw do ponownego użycia. Zadanie nie wymaga nagrania: równoważny materiał stanowią tabela i opis procesu powyżej oraz rycina 11 w standardzie [2], bez kopiowania grafiki.
