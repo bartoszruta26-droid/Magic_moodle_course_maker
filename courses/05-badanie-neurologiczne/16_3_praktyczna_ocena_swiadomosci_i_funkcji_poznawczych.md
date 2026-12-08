@@ -185,6 +185,25 @@ W [karcie przesiewu i funkcjonowania](materialy/16_3_karta_przesiewu_i_funkcjono
 
 **Ćwiczenie:** uzupełnij [kartę wywiadu od osoby bliskiej (CSV)](materialy/16_3_karta_wywiadu_od_bliskiego.csv) i rozwiąż [dwa pytania (GIFT)](question-bank/16_3_wywiad_od_bliskiego.gift). To lektura fikcyjnych notatek, nie kopia kwestionariuszy ani instrukcja rozpoznawania otępienia. Wytyczne powstały w kontekście brytyjskim; dobór wersji językowej, kompetencje i ścieżkę oceny ustala się lokalnie.
 
+<a id="ocena-czynnikow-odwracalnych"></a>
+
+#### 4.2.6. Podejrzenie otępienia: odnotuj ocenę możliwych odwracalnych przyczyn
+
+**Cel ćwiczenia:** oddziel obserwowaną zmianę funkcjonowania od wyniku przesiewu i od tego, jakie możliwe przyczyny już oceniono. Zapis „w ocenie” nie znaczy „wykluczono”.
+
+[NICE NG97, pkt 1.2.6](https://www.nice.org.uk/guidance/ng97/chapter/recommendations#diagnosis) [6] opisuje dalszą ocenę specjalistyczną, gdy po zbadaniu możliwych odwracalnych przyczyn nadal podejrzewa się otępienie. Wśród przykładów wymienia majaczenie, depresję, zaburzenia wzroku lub słuchu oraz wpływ leków o działaniu antycholinergicznym. Nie jest to lista ograniczająca diagnostykę ani wymóg, by w przypadku ostrej zmiany czekać na zakończenie planowej oceny. To wytyczne brytyjskie; w Polsce stosuje się miejscową ścieżkę i zakres kompetencji.
+
+W [karcie ćwiczeń CSV](materialy/16_3_karta_czynnikow_odwracalnych.csv) wpisz **obserwację**, **co zostało rzeczywiście ocenione** oraz **otwarte pytanie do przekazania**. Cztery przypadki są fikcyjne.
+
+| Karta | Zapis wejściowy | Bezpieczny wniosek do omówienia |
+|---|---|---|
+| OCP1 | Część poleceń powtarzano przy niesprawnym aparacie słuchowym. Nie ma ponownego pomiaru w udokumentowanych warunkach. | Zapisz ograniczenie słuchowe i warunki próby. Nie ustalaj z tego zapisu ani prawidłowej sprawności poznawczej, ani jej pogorszenia. |
+| OCP2 | Zmianę codziennego funkcjonowania opisano po modyfikacji farmakoterapii. Lista leków i daty wymagają uzgodnienia. | Przekaż chronologię i potrzebę przeglądu leków przez uprawnioną osobę. Kolejność zdarzeń nie dowodzi związku; ćwiczenie nie dotyczy odstawiania leków. |
+| OCP3 | W ciągu jednego dnia pojawiło się wahanie uwagi, choć wcześniej opisywano stopniowe trudności. | Oddziel nową ostrą zmianę od wcześniejszego stanu. Nie zastępuj pilnej oceny przyczyny ostrych objawów kolejnym planowym przesiewem. |
+| OCP4 | Oceniono zgłoszony niedosłuch i obniżenie nastroju. Trudności nadal narastają według badanego i bliskiej osoby; brak rozpoznania. | Zapisz wyniki dotychczasowych ocen i utrzymujące się podejrzenie do specjalistycznego rozstrzygnięcia. Nie przypisuj podtypu na podstawie przesiewu. |
+
+[Pytania sprawdzające GIFT](question-bank/16_3_czynniki_odwracalne.gift). Ćwiczenie dotyczy dokumentacji i granic wnioskowania, a nie ustalania rozpoznania lub leczenia konkretnej osoby.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.

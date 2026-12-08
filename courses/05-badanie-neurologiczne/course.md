@@ -1233,6 +1233,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - [Mini-Cog: przypominanie](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#423-mini-cog-powtórzenie-i-odroczone-przypomnienie-to-różne-obserwacje) · [Karta CSV](materialy/16_3_karta_zapisu_przypominania_mini_cog.csv)
 - [Mini-Cog: formaty raportu](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#formaty-raportu-mini-cog) · [Karta CSV](materialy/16_3_karta_formatow_mini_cog.csv) · [Pytania GIFT](question-bank/16_3_formaty_mini_cog.gift)
 - [Wywiad od osoby bliskiej](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#wywiad-od-bliskiego-a-przesiew) · [Karta CSV](materialy/16_3_karta_wywiadu_od_bliskiego.csv) · [Pytania GIFT](question-bank/16_3_wywiad_od_bliskiego.gift)
+- [Ocena możliwych odwracalnych przyczyn](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#ocena-czynnikow-odwracalnych) · [Karta CSV](materialy/16_3_karta_czynnikow_odwracalnych.csv) · [Pytania GIFT](question-bank/16_3_czynniki_odwracalne.gift)
 - [Brak słów w zapisie nie oznacza V1](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#857-brak-słów-w-zapisie-nie-oznacza-v1) · [Karta CSV](materialy/16_3_karta_zapisu_odpowiedzi_slownej_gcs.csv)
 - [Brak ruchu nie zawsze oznacza M1](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#858-brak-ruchu-nie-zawsze-oznacza-m1) · [Karta CSV](materialy/16_3_karta_nieocenialnej_odpowiedzi_ruchowej.csv)
 

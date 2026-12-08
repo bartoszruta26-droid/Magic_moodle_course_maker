@@ -1,0 +1,11 @@
+::OCP-01::Opisano zmianę funkcjonowania po zmianie leków. Brak uzgodnionych dat. Co wiadomo? {
+=Zgłoszono następstwo zdarzeń, ale dokładna chronologia i przyczyna wymagają oceny.#Związek czasowy jest wskazówką do przekazania, nie rozpoznaniem.
+~Potwierdzono działanie niepożądane.#Brakuje ustaleń pozwalających przypisać przyczynę.
+~Wynik przesiewu potwierdza podtyp otępienia.#Przesiew nie rozstrzyga o podtypie.
+}
+
+::OCP-02::Dlaczego ważne jest oznaczenie, które możliwe przyczyny oceniono? {
+=Pozwala odróżnić informacje już sprawdzone od pytań nadal otwartych.#Brak wyniku oceny nie oznacza wykluczenia przyczyny.
+~Zastępuje badanie specjalistyczne.#Nie rozstrzyga o rozpoznaniu.
+~Pozwala odłożyć ocenę każdej ostrej zmiany do kolejnego przesiewu.#Ostra zmiana ma odrębną pilność oceny.
+}
