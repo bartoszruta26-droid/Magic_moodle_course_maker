@@ -1,0 +1,5 @@
+id;etap;opis;odczyt_i_ograniczenie
+NKB1;Tytuły i streszczenia;A i B oceniają każdy rekord bez podglądu – C rozstrzyga rozbieżności;Dwie niezależne oceny – brak opisu oceny pełnych raportów
+NKB2;Pełne raporty;A i B dzielą raporty po połowie i wspólnie omawiają listy;Jedna wcześniejsza ocena każdego raportu – dyskusja nie jest niezależnym powtórzeniem
+NKB3;Pełne raporty;B zna decyzje A przed ponownym sprawdzeniem;Dwie osoby sprawdziły każdy raport – druga ocena nie była niezależna
+NKB4;Tytuły i streszczenia;Program ustala kolejność i ludzie oceniają każdy rekord;Nie odrzucono automatycznie – liczba osób na rekord nieznana

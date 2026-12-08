@@ -1162,6 +1162,25 @@ W pracy z dwiema bazami nie przenoś automatycznie zapisanej składni z jednej p
 
 **Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Pełny tekst](https://www.bmj.com/content/372/bmj.n160), pozycje 6 i 7 (sprawdzono 8 grudnia 2026 r.).
 
+<a id="niezaleznosc-kwalifikacji-badan"></a>
+
+### 1.7.49.7. Kto i jak niezależnie kwalifikował badania?
+
+**Cel:** rozdziel ocenę tytułów i streszczeń od oceny pozyskanych pełnych raportów. W każdym etapie podaj, ile osób oceniało **każdy** materiał, czy podejmowały decyzje niezależnie i jak rozwiązywano rozbieżności. Punkt 8 PRISMA 2020 dotyczy opisu procesu kwalifikacji, w tym roli automatyzacji, jeśli jej użyto. Sama obecność dwóch nazwisk nie dowodzi dwóch niezależnych ocen każdego materiału.
+
+Zaznacz różnicę między drugim głosem oddanym przed poznaniem pierwszej decyzji a kontrolą dokonaną po jej odczytaniu. W opisie automatyzacji rozdziel ustawienie kolejności od odsiania materiałów bez oceny człowieka: w obu przypadkach użyto narzędzia, lecz jego rola i zakres są inne. Jeżeli autorzy podają tylko „ocenialiśmy w zespole”, zapisz materiał jako niewystarczająco opisany, nie jako dowód samodzielnej pracy jednej osoby.
+
+| Karta | Opis fikcyjny | Co można stwierdzić |
+| --- | --- | --- |
+| NKB1 | Każdy tytuł i streszczenie oceniali na osobnych formularzach A i B; po zablokowaniu obu wpisów rozbieżności rozstrzygała osoba C. | Dwie niezależne oceny na etapie przesiewu i wskazany sposób rozstrzygnięcia. Brak danych o pełnych tekstach. |
+| NKB2 | A i B podzielili pozyskane pełne raporty na dwie rozłączne połowy. Po tygodniu wspólnie omówili listy. | Dwie osoby w zespole, ale po jednej pierwotnej ocenie każdego raportu. Omówienie list nie jest drugą niezależną oceną. |
+| NKB3 | B widziała decyzje A, zanim przejrzała każdy pełny raport. | Dwie osoby sprawdziły każdy raport, lecz druga ocena nie była niezależna w przyjętym sensie. |
+| NKB4 | Program jedynie ustawił rekordy według trafności. Autorzy ocenili wszystkie i nie podali liczby osób przypadających na rekord. | Rola narzędzia: porządkowanie, nie automatyczne odrzucanie. Obsada na rekord pozostaje nieznana. |
+
+**Praca własna:** [uzupełnij kartę NKB (CSV)](media/1_7_karta_niezaleznosci_kwalifikacji.csv). Dla NKB1 wskaż brakujące dane o ocenie raportów, a dla NKB4 zaproponuj zdanie, które pozwoli odróżnić kolejność od automatycznej decyzji. Nie wyciągaj wniosków o skuteczności interwencji na podstawie samego opisu procedury.
+
+**Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Pełny tekst](https://www.bmj.com/content/372/bmj.n160), pozycja 8 (sprawdzono 8 grudnia 2026 r.).
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
