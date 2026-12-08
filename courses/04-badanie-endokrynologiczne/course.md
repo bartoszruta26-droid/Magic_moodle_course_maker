@@ -498,6 +498,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Sód w próbce a wydalanie dobowe](4_4_badania_moczu_w_endokrynologii.md#sod-punktowy-a-dobowe-wydalanie) · [Karta ćwiczeń CSV](materialy/4_4_karta_sodu_i_czasu_zbiorki.csv)
 - [Potwierdzenie ACR a przewlekłość](4_4_badania_moczu_w_endokrynologii.md#acr-potwierdzenie-a-przewleklosc) · [Karta ćwiczeń CSV](materialy/4_4_karta_acr_i_przewleklosci.csv)
 - [ACR: próg a przeliczenie jednostki](4_4_badania_moczu_w_endokrynologii.md#acr-jednostka-a-prog) · [Karta ćwiczeń CSV](materialy/4_4_karta_przeliczen_acr.csv)
+- [ACR i PCR: ten sam mianownik, inny licznik](4_4_badania_moczu_w_endokrynologii.md#acr-pcr-albumina-a-bialko) · [Karta ćwiczeń CSV](materialy/4_4_karta_roznic_acr_pcr.csv)
 - Osmolalność moczu
 - Ciężar właściwy moczu
 - Glukozuria i ketonuria

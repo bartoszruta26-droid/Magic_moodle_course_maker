@@ -1,0 +1,5 @@
+"id","dane","odczyt"
+"ABP1","Jedna próbka: albumina 20 mg/l, białko całkowite 160 mg/l, kreatynina 2 g/l.","ACR = 10 mg/g, PCR = 80 mg/g. Różne liczniki; z samych wskaźników nie rozpoznaje się przyczyny."
+"ABP2","Albumina 20 mg/l; kreatynina 2 g/l. Brak oznaczenia białka całkowitego.","Można policzyć ACR = 10 mg/g. PCR pozostaje nieznany, nie wynosi 0."
+"ABP3","PCR pobrano rano, ACR wieczorem. Oba wyniki zapisano w mg/g.","Ta sama jednostka nie oznacza tej samej próbki. Nie wyliczaj z tej pary udziału albuminy w białku jednej próbki."
+"ABP4","W notatce „PCR 80 mg/g” przepisano jako „ACR 80 mg/g”, bez wyniku albuminy.","Popraw nazwę ze źródła. Nie stosuj kategorii albuminurii do PCR i nie wyliczaj brakującego ACR z samego PCR."

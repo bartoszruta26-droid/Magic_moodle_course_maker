@@ -635,6 +635,23 @@ Tabela kategorii podaje równolegle granice ACR w mg/g i mg/mmol. To przybliżon
 
 PCR obejmuje całkowite białko w moczu i jest przydatny, gdy podejrzewa się białkomocz inny niż albuminowy albo gdy potrzebna jest szersza ocena wydalania białek. ACR i PCR odpowiadają na częściowo różne pytania i nie powinny być traktowane jako zamienne w każdej sytuacji.
 
+<a id="acr-pcr-albumina-a-bialko"></a>
+
+#### 12.3.1. Ten sam mianownik, inny licznik: jak odczytać ACR i PCR
+
+ACR odnosi ilość albuminy do kreatyniny, a PCR odnosi do kreatyniny białko całkowite. [KDIGO 2024, rozdz. 1.3.1](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=76) zwraca uwagę, że zastąpienie pomiaru białka całkowitego samą albuminą może pominąć niealbuminowe składowe białkomoczu. Nie oznacza to, że każda różnica tych wskaźników identyfikuje konkretny rodzaj białka albo chorobę. Przed zestawieniem sprawdź nazwę oznaczenia, jednostki, tożsamość próbki i dostępność obu liczników.
+
+| Karta | Dane fikcyjne | Odczyt i granica wniosku |
+|---|---|---|
+| ABP1 | Jedna próbka: albumina 20 mg/l, białko całkowite 160 mg/l, kreatynina 2 g/l. | ACR = 10 mg/g, PCR = 80 mg/g. Różne liczniki; z samych wskaźników nie rozpoznaje się przyczyny. |
+| ABP2 | Albumina 20 mg/l; kreatynina 2 g/l. Brak oznaczenia białka całkowitego. | Można policzyć ACR = 10 mg/g. PCR pozostaje nieznany, nie wynosi 0. |
+| ABP3 | PCR pobrano rano, ACR wieczorem. Oba wyniki zapisano w mg/g. | Ta sama jednostka nie oznacza tej samej próbki. Nie wyliczaj z tej pary udziału albuminy w białku jednej próbki. |
+| ABP4 | W notatce „PCR 80 mg/g” przepisano jako „ACR 80 mg/g”, bez wyniku albuminy. | Popraw nazwę ze źródła. Nie stosuj kategorii albuminurii do PCR i nie wyliczaj brakującego ACR z samego PCR. |
+
+**Ćwiczenie:** [karta ABP (CSV)](materialy/4_4_karta_roznic_acr_pcr.csv). W dwóch pierwszych wierszach powtórz rachunek, zachowując jednostkę mg/g. W dwóch pozostałych wskaż, której informacji brakuje do uzasadnionego porównania. Dane nie są podstawą rozpoznania, doboru badań ani leczenia.
+
+**Źródło:** Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 clinical practice guideline for the evaluation and management of chronic kidney disease. Kidney Int. 2024;105(4 Suppl):S117–S314. [Rozdz. 1.3.1: pomiar albuminy i białka całkowitego](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=76). Sprawdzono 8.12.2026.
+
 ### 12.4. Potwierdzanie wyniku i czynniki przejściowe
 
 Albuminuria może przejściowo wzrosnąć w następstwie:
