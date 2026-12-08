@@ -664,6 +664,21 @@ WHODAS 2.0 opisuje trudności w funkcjonowaniu w okresie ostatnich 30 dni. To in
 
 **Ćwiczenie:** uzupełnij [kartę trudności mimo wykonania (CSV)](materialy/16_3_karta_whodas_trudnosc_nie_tylko_brak_wykonania.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_trudnosc.gift). Opisz osobno ukończenie, zgłoszoną trudność i jej kontekst. To materiał dydaktyczny, nie formularz WHO ani instrukcja stawiania rozpoznania.
 
+<a id="whodas-zdrowie-i-inne-przyczyny"></a>
+
+### 8.4.15. WHODAS 2.0: trudność związaną ze zdrowiem odróżnij od innych przeszkód
+
+**Cel:** nie uznawać każdej przeszkody za trudność wynikającą ze zdrowia. [WHO, podręcznik WHODAS 2.0, rozdz. 5, rama odniesienia 2](https://iris.who.int/bitstream/handle/10665/43974/9789241547598_eng.pdf#page=47) wskazuje, że pytania odnoszą się do trudności związanych ze stanem zdrowia, nie tylko do skutków jednej choroby. Uwzględniają m.in. następstwa chorób i urazów oraz trudności psychiczne lub emocjonalne. Zapytaj neutralnie, jak osoba rozumie przyczynę trudności. Jednoczesny problem organizacyjny nie unieważnia utrudnienia opisanego przez osobę jako zdrowotne. Sam wywiad nie potwierdza rozpoznania ani mechanizmu przyczynowego.
+
+| Karta | Fikcyjna dokumentacja | Właściwy zapis |
+| --- | --- | --- |
+| KZO1 | Osoba podała, że dotarła później z powodu odwołanego autobusu. Po dojeździe nie zgłasza utrudnienia w wykonaniu zadania. | Odnotuj przeszkodę transportową osobno. Samo opóźnienie nie potwierdza trudności zdrowotnej w czynności. |
+| KZO2 | Osoba mówi, że pracowała wolniej z powodu dolegliwości po urazie. Oddzielnie odnotowuje, że sprzęt wydano z opóźnieniem. | Dopytaj o zwykłe wykonanie i stopień zgłaszanej trudności. Nie przypisuj całej zwłoki ani wyłącznie urazowi, ani wyłącznie sprzętowi. |
+| KZO3 | Osoba opisuje trudności w rozmowie z powodu problemów emocjonalnych. Nie zgłasza trudności ruchowych. | Kontekst emocjonalny mieści się w ramie zdrowia, bez potrzeby wnioskowania o określonym rozpoznaniu. |
+| KZO4 | W notatce wpisano „nie udało się dokończyć”, bez przyczyny. Nie wiadomo, czy zabrakło materiałów, czy osoba zgłaszała trudność. | Nie wstawiaj wyniku „brak trudności” ani „niezdolność”. Najpierw doprecyzuj przyczynę i stosuj właściwe zasady formularza. |
+
+**Ćwiczenie:** uzupełnij [kartę kontekstu zdrowotnego (CSV)](materialy/16_3_karta_whodas_kontekst_zdrowotny.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_kontekst_zdrowotny.gift). Opisz powód i jego źródło, nie przypisuj rozpoznania. Ćwiczenie nie zastępuje instrukcji WHO ani uprawnień klinicznych.
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.

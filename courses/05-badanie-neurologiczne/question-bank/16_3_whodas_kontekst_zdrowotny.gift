@@ -1,0 +1,11 @@
+::NEURO_16_3_KZO_01::Osoba zgłasza opóźnienie z powodu odwołanego autobusu, ale nie opisuje utrudnienia przy wykonywaniu czynności. Jaki wniosek jest uzasadniony? {
+=Opóźnienie transportowe nie dowodzi trudności zdrowotnej w czynności.#To informacja o przeszkodzie, nie rozstrzygnięcie o zdrowiu.
+~Wynik trzeba uznać za trudność zdrowotną.#Przypisanie przyczyny wykracza poza opis.
+~Należy rozpoznać ograniczenie ruchowe.#Brak do tego danych.
+}
+
+::NEURO_16_3_KZO_02::W notatce nie podano, dlaczego nie ukończono czynności. Co zrobić najpierw? {
+=Doprecyzować powód i źródło opisu.#Nieukończenie może mieć różny kontekst.
+~Wpisać brak trudności.#Brak informacji nie potwierdza takiej odpowiedzi.
+~Przypisać niezdolność z przyczyny zdrowotnej.#Nie ustalono ani przyczyny, ani stopnia trudności.
+}
