@@ -1395,3 +1395,33 @@ def test_book_uses_visible_highlighted_label_without_rewriting():
     chapters = split_markdown_chapters(source, "Lekcja")
     assert chapters[1][0] == "Praktyka"
     assert "".join(markdown for _, markdown, _ in chapters) == source
+
+
+def test_outline_uses_visible_subscript_and_superscript_title(tmp_path):
+    source = tmp_path / "course.md"
+    source.write_text(
+        "## Moduł 1. Gazometria\n\n### 1.1. CO<sub>2</sub> w cm<sup>3</sup>\n",
+        encoding="utf-8",
+    )
+    (tmp_path / "1_1_gazometria.md").write_text("# Ćwiczenie\n", encoding="utf-8")
+    topic = parse_outline(source)[0].topics[0]
+    assert (topic.number, topic.title, topic.source.name) == (
+        "1.1", "CO2 w cm3", "1_1_gazometria.md",
+    )
+
+
+def test_book_uses_visible_subscript_title_without_altering_markdown():
+    source = "# Lekcja\n\n## CO<sub>2</sub>\n\nTreść.\n\n## <sup> </sup>\n\nDalsza treść.\n"
+    chapters = split_markdown_chapters(source, "Lekcja")
+    assert [title for title, _, _ in chapters] == ["Lekcja", "CO2"]
+    assert "".join(body for _, body, _ in chapters) == source
+
+
+def test_outline_rejects_lesson_title_with_empty_superscript(tmp_path):
+    source = tmp_path / "course.md"
+    source.write_text(
+        "## Moduł 1. Gazometria\n\n### 1.1. Dane\n\n### 1.2. <sup> </sup>\n",
+        encoding="utf-8",
+    )
+    with pytest.raises(MarkdownImportError, match=r"temat 1\.2 nie ma tytułu"):
+        parse_outline(source)
