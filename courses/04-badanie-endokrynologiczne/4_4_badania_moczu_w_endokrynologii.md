@@ -412,6 +412,23 @@ W [międzynarodowych wytycznych dotyczących dorosłych z XLH](https://pmc.ncbi.
 
 **Ćwiczenie:** uzupełnij [kartę przypadków CSV](materialy/4_4_karta_fosforanow_probek_sparowanych.csv). Przy SPF1–2 oblicz ilorazy i nazwij wielkość podaną w procentach; przy SPF3–4 wskaż brakujący warunek lub inną wielkość. Liczby są fikcyjne. Nie stosuj ich do rozpoznawania przyczyny hipofosfatemii ani doboru leczenia.
 
+<a id="trp-tmp-gfr-a-fosfatemia"></a>
+
+#### 8.3.2. TRP to ułamek, a TmP/GFR zależy także od fosfatemii
+
+**Cel ćwiczenia:** oblicz TmP/GFR metodą opisaną dla dorosłych w [międzynarodowym konsensusie dotyczącym utraty fosforanów związanej z FGF23](https://www.nature.com/articles/s41574-022-00662-x) [28] i zapisz, czym różni się od frakcji wchłaniania zwrotnego. TRP wyrażamy jako ułamek: **TRP = 1 − FE fosforanów**, gdy FE też jest ułamkiem, a nie liczbą procentową. W tym algorytmie dla TRP ≤ 0,86 mnożymy TRP przez surowicze stężenie fosforanów (P). Dla TRP > 0,86 stosujemy `TmP/GFR = (0,3 × TRP)/(1 − 0,8 × TRP) × P`. Wynik ma jednostkę stężenia P. Punkt 0,86 wybiera część wzoru; nie jest tu progiem rozpoznania choroby.
+
+W zadaniach wartości TRP są już wyliczone z fikcyjnego, sparowanego zestawu porannego. W praktyce trzeba potwierdzić, jaki protokół pobrania i algorytm zastosowało laboratorium. Odczyt wyniku zależy m.in. od wieku, czynności nerek i zakresu referencyjnego metody. Nie należy przenosić tej metody na inne protokoły ani utożsamiać przyczyny zaburzenia z pojedynczym obliczeniem.
+
+| Karta | Fikcyjne wejście | Odczyt |
+| --- | --- | --- |
+| TPF1 | TRP 0,80, P 0,60 mmol/l. | Część liniowa: TmP/GFR 0,4800 mmol/l. |
+| TPF2 | TRP 0,80, P 1,20 mmol/l. | Część liniowa: 0,9600 mmol/l. Taka sama frakcja nie oznacza takiego samego wyniku. |
+| TPF3 | TRP 0,95, P 0,60 mmol/l. | Część nieliniowa: 0,7125 mmol/l. Nie używaj prostego iloczynu 0,95 × 0,60. |
+| TPF4 | Raport podaje TRP 86%, P 0,80 mmol/l. | Przekształć 86% na 0,86. Przy równości zastosuj część liniową: 0,6880 mmol/l. |
+
+**Ćwiczenie:** uzupełnij [kartę TPF (CSV)](materialy/4_4_karta_trp_i_tmp_gfr.csv). Podaj w każdym wierszu wybraną część wzoru oraz jednostkę. Porównaj TPF1 z TPF2 bez wniosku o przyczynie zmiany, a w TPF4 wyjaśnij, dlaczego nie wolno podstawić liczby 86. Fikcyjne wyniki nie służą podejmowaniu decyzji klinicznych ani ustalaniu terapii.
+
 ### 8.4. Kreatynina w moczu
 
 Kreatynina jest wykorzystywana do oceny kompletności zbiórki, obliczania wskaźników ACR i PCR, a także w wybranych obliczeniach klirensu. Klirens kreatyniny wymaga oznaczenia kreatyniny w surowicy i moczu oraz znajomości objętości i czasu zbiórki. Jest obciążony między innymi wydzielaniem kanalikowym kreatyniny i błędami zbiórki, dlatego nie jest tożsamy z eGFR wyliczanym ze wzoru.
@@ -1324,6 +1341,8 @@ Uczestnik powinien:
 25. Johns Hopkins Medicine. 24-Hour Urine Collection. [Instrukcja dla pacjenta](https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/24hour-urine-collection).
 26. Cardiff and Vale University Health Board. 24 hour urine collection. [Instrukcja i zasady przygotowania](https://cavuhb.nhs.wales/our-services/gastroenterology-hepatology-and-endoscopy/hepatology/24-hour-urine-collection/).
 27. KDIGO. 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease – rozdział dotyczący oceny albuminurii i białkomoczu. [Dokument PDF](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
+
+28. Trombetti A, Al-Daghri N, Brandi ML, Cannata-Andía JB, Cavalier E, Chandran M, et al. Interdisciplinary management of FGF23-related phosphate wasting syndromes: a Consensus Statement on the evaluation, diagnosis and care of patients with X-linked hypophosphataemia. Nat Rev Endocrinol. 2022;18(6):366–384. [doi:10.1038/s41574-022-00662-x](https://www.nature.com/articles/s41574-022-00662-x).
 
 ### Uwagi do bibliografii
 

@@ -491,6 +491,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Wapń, fosforany i kreatynina w moczu
 - [CCCR: jednostki i zbiórka](4_4_badania_moczu_w_endokrynologii.md#cccr-jednostki-i-zbiorka) · [Karta ćwiczeń CSV](materialy/4_4_karta_jednostek_cccr.csv)
 - [Fosforany: stężenie a wydalanie frakcyjne](4_4_badania_moczu_w_endokrynologii.md#fosforany-stezenie-a-frakcja) · [Karta ćwiczeń CSV](materialy/4_4_karta_fosforanow_probek_sparowanych.csv)
+- [TRP a TmP/GFR](4_4_badania_moczu_w_endokrynologii.md#trp-tmp-gfr-a-fosfatemia) · [Karta ćwiczeń CSV](materialy/4_4_karta_trp_i_tmp_gfr.csv)
 - Osmolalność moczu
 - Ciężar właściwy moczu
 - Glukozuria i ketonuria

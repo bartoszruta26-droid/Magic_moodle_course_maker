@@ -1,0 +1,5 @@
+id;trp_w_raporcie;p_mmol_l;czesc_wzoru;tmp_gfr_mmol_l
+TPF1;0,80;0,60;liniowa;0,4800
+TPF2;0,80;1,20;liniowa;0,9600
+TPF3;0,95;0,60;nieliniowa;0,7125
+TPF4;86%;0,80;liniowa;0,6880
