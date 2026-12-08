@@ -204,6 +204,23 @@ W [karcie ćwiczeń CSV](materialy/16_3_karta_czynnikow_odwracalnych.csv) wpisz 
 
 [Pytania sprawdzające GIFT](question-bank/16_3_czynniki_odwracalne.gift). Ćwiczenie dotyczy dokumentacji i granic wnioskowania, a nie ustalania rozpoznania lub leczenia konkretnej osoby.
 
+<a id="niepewnosc-w-ocenie-neuropsychologicznej"></a>
+
+#### 4.2.7. Jak sformułować pytanie do oceny neuropsychologicznej
+
+**Cel ćwiczenia:** rozróżnij niepewność dotyczącą obecności zaburzenia poznawczego, jego przyczyny i podtypu otępienia. Zapis „do pogłębienia oceny” ma mówić, **czego jeszcze nie rozstrzygnięto**, a nie sugerować gotowe rozpoznanie.
+
+W części poświęconej rozpoznawaniu w opiece specjalistycznej [NICE NG97, pkt 1.2.11](https://www.nice.org.uk/guidance/NG97/chapter/recommendations#diagnosis-in-specialist-dementia-diagnostic-services) [6] zaleca rozważyć badanie neuropsychologiczne, gdy nie wiadomo, czy występują zaburzenia poznawcze, czy rozpoznane zaburzenia wynikają z otępienia albo który podtyp jest właściwy. „Rozważyć” nie oznacza zlecać automatycznie po każdym przesiewie. Wynik specjalistycznej oceny pomaga odpowiedzieć na konkretne pytanie, lecz sam nie zastępuje całości oceny. To wytyczne brytyjskie; miejscową ścieżkę, kompetencje, dobór narzędzi i wersji językowych ustala się lokalnie.
+
+| Karta | Fikcyjna notatka | Otwarte pytanie | Co przekazać |
+|---|---|---|---|
+| NPN1 | W krótkiej rozmowie wynik jest dobry, lecz osoba i jej bliski podają powtarzalne przykłady trudności w złożonych zadaniach. | Czy występuje zaburzenie poznawcze? | Zapisz przykłady i warunki badania, nie traktuj przesiewu jako rozstrzygnięcia. |
+| NPN2 | Dwie próby przeprowadzono w porównywalnych warunkach i udokumentowano trudności. Zespół nie ustalił jeszcze ich przyczyny. | Czy stwierdzone trudności są związane z otępieniem? | Przekaż opis trudności i zakres dotychczasowej oceny bez przypisywania przyczyny. |
+| NPN3 | Po ocenie specjalistycznej potwierdzono otępienie, ale opis profilu funkcji poznawczych nie rozstrzyga podtypu. | Który podtyp najlepiej odpowiada całości danych? | Zapisz pytanie i nierozstrzygnięte obserwacje, bez wyprowadzania podtypu z pojedynczego wyniku. |
+| NPN4 | W dniu wizyty pojawiła się nowa, zmienna trudność w utrzymaniu uwagi; dawny przesiew był stabilny. | Czy obserwowana zmiana jest ostra i wymaga oceny właściwą ścieżką? | Oddziel ostre objawy od planowej oceny neuropsychologicznej; nie zwlekaj z właściwą oceną w oczekiwaniu na test. |
+
+**Ćwiczenie:** w [karcie CSV](materialy/16_3_karta_pytania_neuropsychologicznego.csv) wybierz otwarte pytanie dla każdego przypadku i zapisz dwuzdaniowe przekazanie: pierwsze zdanie zawiera obserwację wraz ze źródłem, drugie oddziela to, co ustalono, od tego, czego jeszcze nie wiadomo. Rozwiąż [dwa pytania GIFT](question-bank/16_3_pytanie_neuropsychologiczne.gift). Ćwiczenie nie zawiera pozycji z testów i nie służy do stawiania rozpoznania ani do kierowania konkretną osobą.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.
