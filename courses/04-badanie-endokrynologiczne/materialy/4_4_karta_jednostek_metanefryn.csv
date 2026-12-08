@@ -1,0 +1,5 @@
+id;probka;wynik;dodatkowe_dane;zadanie;klucz
+JMN-01;Pełna zbiórka 24 h;200 µg/L;Całkowita objętość 1,5 L;Nazwij wielkość na raporcie i sprawdź przeliczenie;Stężenie 200 µg/L odpowiada w tym ćwiczeniu 300 µg/24 h
+JMN-02;Próbka punktowa;300 µg/g kreatyniny;Brak zbiórki dobowej;Czy wynik można porównać jako ilość dobową z JMN-01?;Nie — to stosunek do kreatyniny i wymaga właściwego zakresu
+JMN-03;Zaplanowana zbiórka 24 h;300 µg/24 h;Udokumentowano pominięcie jednej mikcji;Jak opisać ograniczenie?;Zbiórka niekompletna — etykieta jednostki nie przywraca brakującej porcji
+JMN-04;Dwa raporty zbiórek 24 h;300 µg/24 h w obu;Pierwszy dotyczy metanefryny, drugi normetanefryny;Czy zgodność liczb oznacza ten sam wynik?;Nie — dwie różne frakcje i potencjalnie różne zakresy

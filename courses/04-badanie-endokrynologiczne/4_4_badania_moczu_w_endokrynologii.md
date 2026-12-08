@@ -287,6 +287,24 @@ Kwas wanilinomigdałowy (VMA) i całkowite katecholaminy w moczu nie są obecnie
 
 U pacjenta z napadowymi bólami głowy, kołataniem serca, potami i znacznymi wzrostami ciśnienia należy ocenić pilność kliniczną. Ostry ból w klatce piersiowej, objawy neurologiczne, duszność, zaburzenia świadomości lub przełom nadciśnieniowy wymagają pilnej pomocy, a nie oczekiwania na zakończenie dobowej zbiórki.
 
+<a id="metanefryny-stezenie-a-wydalanie"></a>
+
+### 6.6. Metanefryny: stężenie, wydalanie dobowe i stosunek do kreatyniny
+
+**Cel ćwiczenia:** przed porównaniem dwóch wyników nazwać mierzoną wielkość, wskazać odpowiadające jej jednostki i oddzielić przeliczenie matematyczne od oceny jakości próbki.
+
+W zaleceniu 1.1 Endocrine Society wymienia wolne metanefryny w osoczu lub frakcjonowane metanefryny w moczu jako badania wstępne w kierunku PPGL. W uwagach do zalecenia opisuje standaryzowaną zbiórkę 24-godzinną i równoczesne oznaczenie kreatyniny w celu kontroli kompletności [5–6]. **Kreatynina użyta do oceny kompletności zbiórki nie pełni tej samej funkcji co kreatynina w mianowniku wskaźnika z próbki punktowej.** Japońskie wytyczne 2025 opisują próbkę punktową z korektą na kreatyninę w swoim algorytmie przesiewowym [7, I-2-2]; nie jest to podstawa do stosowania zakresu dla zbiórki dobowej do takiej próbki ani uniwersalny standard dla polskich laboratoriów.
+
+| Zapis na raporcie (przykładowe jednostki) | Co wynika z zapisu? | Co trzeba sprawdzić przed porównaniem? |
+| --- | --- | --- |
+| µg/L | Stężenie w konkretnej próbce, nie ilość wydalona w ciągu doby. | Czy próbka pochodzi z pełnej zbiórki, czy była punktowa; całkowita objętość, czas, metoda i frakcja. |
+| µg/24 h | Ilość odniesiona do 24 godzin zgodnie z raportem. | Kompletność i czas zbiórki, frakcja, metoda i właściwy zakres referencyjny. |
+| µg/g kreatyniny | Stosunek ilości analitu do ilości kreatyniny, nie ilość dobowa. | Typ próbki i zakres dla tej właśnie jednostki, metody i frakcji. |
+
+Przy udokumentowanej, kompletnej zbiórce 24-godzinnej i reprezentatywnej próbce z jej całej objętości działanie `200 µg/L × 1,5 L = 300 µg/24 h` jest dydaktycznym sprawdzeniem spójności jednostek. Nie podstawia się objętości samej porcji przekazanej do laboratorium. Braku mikcji nie usuwa ani prawidłowe działanie arytmetyczne, ani sam wynik kreatyniny: informację o brakującej porcji przekazuje się wprost, nie przelicza wyniku na rzekomo pełną dobę.
+
+[Otwórz kartę czterech fikcyjnych przypadków (CSV)](materialy/4_4_karta_jednostek_metanefryn.csv). Identyczne liczby w różnych jednostkach dobrano celowo; nie są progami diagnostycznymi. Wyniki pozostają ćwiczeniem z dokumentacji i nie uzasadniają rozpoznania ani wykluczenia PPGL, zmiany leków lub zlecenia obrazowania.
+
 ## 7. Dobowe wydalanie sodu i potasu
 
 ### 7.1. Sód w moczu
@@ -1249,7 +1267,7 @@ Uczestnik powinien:
 4. Recent review: Measuring cortisol in Cushing syndrome: diagnosis, monitoring, and cortisol circadian rhythm improvement. J Clin Endocrinol Metab. 2026. [Artykuł](https://academic.oup.com/jcem/article/111/6/1513/8523923).
 5. Lenders JWM, Duh QY, Eisenhofer G, Gimenez-Roqueplo AP, Grebe SKG, Murad MH, Naruse M, Pacak K, Young WF Jr. Pheochromocytoma and paraganglioma: an Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2014;99(6):1915–1942. DOI: [10.1210/jc.2014-1498](https://doi.org/10.1210/jc.2014-1498).
 6. Endocrine Society. Pheochromocytoma and Paraganglioma: Clinical Practice Guideline. [Pełny tekst](https://academic.oup.com/jcem/article/99/6/1915/2537399).
-7. Japan Endocrine Society. Japan Endocrine Society Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025. Endocr J. 2026. [Pełny tekst](https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/en).
+7. Tanabe A, Katabami T, Hashimoto S, Izawa S, Ichijo T, Otsuki M, et al. Japan Endocrine Society Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025. Endocr J. 2026;73(1):115–157. [Pełny tekst](https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/en). DOI: [10.1507/endocrj.EJ25-0165](https://doi.org/10.1507/endocrj.EJ25-0165).
 8. Mayo Clinic Laboratories. Cortisol, Free, 24 Hour, Urine. Test Catalog, CORTU. [Instrukcja badania](https://www.mayocliniclabs.com/test-catalog/overview/8546).
 9. Mayo Clinic Laboratories. Cortisol/Cortisone, Free, 24 Hour, Urine. Test Catalog. [Instrukcja badania](https://www.mayocliniclabs.com/test-catalog/overview/82948).
 10. Mayo Clinic Laboratories. Metanephrines, Fractionated, 24 Hour, Urine. Test Catalog, METAF. [Instrukcja badania](https://www.mayocliniclabs.com/test-catalog/Overview/83006).
