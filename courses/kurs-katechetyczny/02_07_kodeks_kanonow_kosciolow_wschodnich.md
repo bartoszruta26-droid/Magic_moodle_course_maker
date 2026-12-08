@@ -761,6 +761,25 @@ W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apos
 
 **Ćwiczenie:** [karta PWK (CSV)](assets/02_07_karta_warunkow_koncelebracji.csv). W PWK2 wskaż oba warunki ograniczenia. W PWK3 i PWK4 oddziel podstawę i zezwolenie od porządku sprawowania liturgii. To dydaktyczna parafraza przepisu; wątpliwości praktyczne rozstrzyga właściwa władza kościelna.
 
+<a id="dopuszczenie-goszczacego-prezbitera"></a>
+
+### 5.39. Przyjezdny prezbiter: dopuszczenie do celebracji a reguły koncelebracji
+
+**Cel:** odróżnij decyzję o dopuszczeniu przyjezdnego kapłana do celebracji od zezwolenia na koncelebrację oraz od zakazu określonego w osobnym kanonie. [Tekst CCEO, kan. 702 i 703 §§1–2](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7].
+
+- **Potwierdzenie wobec rektora kościoła (kan. 703 §1):** przyjezdny kapłan okazuje rektorowi list polecający własnego hierarchy lub rektor uzyskuje inną drogą wystarczającą pewność co do jego prawości. Nie zakładaj, że osobista znajomość przez uczestnika liturgii jest równoznaczna z takim ustaleniem przez rektora.
+- **Normy miejscowe (§2):** biskup eparchialny może wydać w tej sprawie bardziej szczegółowe normy. Obowiązują one wszystkich kapłanów, także wyjętych spod zwykłej jurysdykcji. Ćwiczenie nie zakłada istnienia ani treści szczegółowych norm żadnej konkretnej eparchii.
+- **Granice:** list polecający nie zastępuje zezwolenia z kan. 701 dla koncelebracji objętej tym przepisem. Kan. 702 zakazuje katolickim kapłanom koncelebrowania Boskiej Liturgii z niekatolickimi kapłanami lub szafarzami. Nie przekształcaj tej normy w ocenę samej obecności na liturgii ani w ogólną regułę przyjmowania sakramentów.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| DGP1 | Przyjezdny prezbiter okazuje rektorowi kościoła list polecający własnego hierarchy. | Wskaż pierwszy sposób potwierdzenia z kan. 703 §1. Nie zamieniaj listu w zezwolenie z kan. 701. |
+| DGP2 | Nie ma listu, lecz rektor ma z innego źródła wystarczającą pewność co do prawości prezbitera. | Wskaż drugą możliwość z §1. Sprawdź również, czy obowiązują szczegółowe normy eparchialne. |
+| DGP3 | Prezbiter powołuje się na wyjęcie spod zwykłej jurysdykcji, aby pominąć szczegółowe normy biskupa eparchialnego wydane w tej sprawie. | Kan. 703 §2 obejmuje także kapłanów wyjętych spod zwykłej jurysdykcji. Nie wyprowadzaj z tego kanonu dodatkowej reguły dotyczącej innej sprawy. |
+| DGP4 | Organizator proponuje wspólną celebrację katolickiego i niekatolickiego duchownego, powołując się na list polecający. | Kan. 702 zakazuje takiej koncelebracji katolickim kapłanom. List z kan. 703 nie znosi tego zakazu; sama obecność na liturgii to odrębne pytanie. |
+
+**Ćwiczenie:** [karta DGP (CSV)](assets/02_07_karta_dopuszczenia_prezbitera.csv). Wskaż adresata listu, podmiot wydający szczegółowe normy i zasadę koncelebracji za każdym razem oddzielnie. Ocena konkretnego przypadku należy do właściwej władzy kościelnej.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -771,7 +790,7 @@ W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apos
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2 i 701 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702 i 703 §§1–2 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
