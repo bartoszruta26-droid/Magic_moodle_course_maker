@@ -81,3 +81,15 @@
 ~Obie liczby są zawsze nieużyteczne, nawet gdy pozostałe kryteria są spełnione.#Nie. Samo przekroczenie nie rozstrzyga użyteczności.
 ~Należy wstawić FIVC do mianownika zamiast FVC.#Nie. To odrębne pomiary i takie podstawienie nie jest częścią kryterium.
 }
+
+::KWS-01::Spirometr objętościowy pokazuje 2,880 l, 3,030 l i 3,090 l w trzech przepływach po podaniu 3,000 l. Jak odczytać wynik? {
+=Pierwszy odczyt przekracza dozwolone odchylenie mimo średniej 3,000 l.#Tak. Granicę sprawdza się dla każdego przepływu.
+~Weryfikacja jest zaliczona, bo średnia wynosi dokładnie 3,000 l.#Nie. Średnia nie unieważnia odczytu poza granicą.
+~Pomiary z pierwszego przepływu można pominąć bez zapisu.#Nie. Pominięcie ukryłoby brak potwierdzenia w tej części zakresu.
+}
+
+::KWS-02::Czy sama ponowna kalibracja potwierdza, że spirometr po korekcie spełnia warunki techniczne? {
+=Nie. Potrzebny jest wynik weryfikacji po korekcie zgodnie z procedurą.#Tak. Zapis czynności nie jest pomiarem jej skutku.
+~Tak, jeśli przed korektą średnia z prób była prawidłowa.#Nie. Nie potwierdza to stanu po korekcie ani każdego przepływu.
+~Tak, jeśli jeden manewr pacjenta wygląda powtarzalnie.#Nie. Manewr pacjenta nie zastępuje weryfikacji toru.
+}

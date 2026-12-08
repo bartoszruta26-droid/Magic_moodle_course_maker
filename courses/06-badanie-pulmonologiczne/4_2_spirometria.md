@@ -152,6 +152,23 @@ Według tabeli 7 [standardu ATS/ERS 2019](https://pmc.ncbi.nlm.nih.gov/articles/
 
 **Ćwiczenie:** [karta FIVC i FVC (CSV)](materialy/4_2_karta_fivc_i_fvc.csv) oraz dwa nowe pytania KFW w [banku GIFT](question-bank/4_2.gift). W KFW3 wyjaśnij różnicę między odrzuceniem akceptowalności a oceną użyteczności. W KFW4 wskaż, której wielkości brakuje, i nie zastępuj FVC przez FIVC w ilorazie FEV₁/FVC. Dane są fikcyjne. Międzynarodowy standard dotyczy jakości technicznej, nie stanowi rozpoznania ani nie rozszerza kompetencji.
 
+<a id="weryfikacja-kalibracji-spirometru"></a>
+
+### 4.2.H. Weryfikacja kalibracji spirometru: oceniaj każdy przepływ osobno
+
+**Cel ćwiczenia:** na podstawie zapisów kontroli rozpoznaj, co potwierdzono dla toru pomiarowego, a czego nie można powiedzieć o wyniku pacjenta. Kalibracja ustala zależność między sygnałem a wartością mierzoną; weryfikacja sprawdza, czy odczyt pozostaje w dopuszczalnych granicach. Sam komunikat „skalibrowano” nie zastępuje udokumentowanej weryfikacji.
+
+[ATS/ERS 2019, „Equipment Quality Assurance”, tabela 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/) [1] opisuje weryfikację co najmniej codziennie strzykawką 3 l, z co najmniej trzema cyklami obejmującymi różne przepływy. Objętość w każdym przepływie ma mieścić się w granicach ±3% dla wdechu i wydechu, a dla spirometrów objętościowych sprawdza się tylko wydech. Jeśli w pomiarze stosuje się filtr w torze oddechowym, techniczny standard wymaga jego uwzględnienia również przy weryfikacji i ponownej kalibracji. Kontrola urządzenia nie zastępuje oceny akceptowalności i powtarzalności manewru konkretnej osoby.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+|---|---|---|
+| KWS1 | Spirometr objętościowy: 2,910; 3,000; 3,090 l w trzech przepływach wydechowych. Konfiguracja kontroli odpowiada konfiguracji badania. | Każdy odczyt mieści się w granicy 2,910–3,090 l w podanych dokładnych danych. To nie potwierdza jakości dowolnego manewru pacjenta. |
+| KWS2 | Weryfikacja trzech przepływów wydechowych dała 2,880; 3,030; 3,090 l. Ich średnia to 3,000 l. | Pierwszy odczyt jest poza granicą. Średnia nie zastępuje oceny każdego przepływu. |
+| KWS3 | Do badań używa się filtra w torze, ale dokumentacja weryfikacji potwierdza próbę bez filtra. Liczby są w granicach. | Nie uznawaj kontroli konfiguracji stosowanej w badaniu za potwierdzoną. |
+| KWS4 | Technik zapisał „ponownie skalibrowano”, bez wyników weryfikacji po korekcie. | W dokumentacji jest działanie korygujące, lecz nie zapis końcowej weryfikacji. Właściwa pracownia sprawdza ją według procedury. |
+
+**Ćwiczenie:** [karta kontroli CSV](materialy/4_2_karta_weryfikacji_spirometru.csv) oraz dwa pytania KWS w [banku GIFT](question-bank/4_2.gift). Oblicz odchylenia procentowe dla KWS1 i KWS2 względem 3,000 l. Przy KWS3 i KWS4 wpisz brakujący dowód, nie domyślny wynik. To ćwiczenie z dokumentacji, nie instrukcja pracy z konkretnym urządzeniem ani dopuszczenie go do badań.
+
 ## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
 
 Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.

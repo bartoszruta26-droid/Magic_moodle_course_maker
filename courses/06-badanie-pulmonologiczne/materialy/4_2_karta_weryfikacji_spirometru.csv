@@ -1,0 +1,5 @@
+id;odczyt_l;konfiguracja_lub_dowod;wniosek
+KWS1;2.910|3.000|3.090;Trzy przepływy wydechowe w spirometrze objętościowym;Każdy w granicach ćwiczenia
+KWS2;2.880|3.030|3.090;Średnia 3.000 l;Pierwszy odczyt poza granicą mimo poprawnej średniej
+KWS3;3.000|3.000|3.000;Weryfikacja bez filtra używanego w badaniu;Nie potwierdzono konfiguracji badania
+KWS4;;Udokumentowano ponowną kalibrację bez wyników kontroli po korekcie;Brak dowodu końcowej weryfikacji
