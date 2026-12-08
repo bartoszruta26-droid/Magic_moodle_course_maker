@@ -1,0 +1,11 @@
+::NEURO_16_3_KPD_01 Jednakowa punktacja::Dwie osoby z różnym przebiegiem zmian uzyskały tę samą punktację przesiewową. Jaki wniosek jest uzasadniony? {
+=Identyczna punktacja nie rozstrzyga o podtypie#Różnicowanie wymaga oceny specjalistycznej i właściwych kryteriów.
+~Osoby mają ten sam podtyp#Punktacja nie identyfikuje mechanizmu pogorszenia.
+~Badanie neurologiczne przestało być potrzebne#Skala nie zastępuje udokumentowanej oceny.
+}
+
+::NEURO_16_3_KPD_02 Brak danych::Zespół wskazał zwalidowane kryteria, lecz nie ma danych potrzebnych do ich oceny. Co zapisać? {
+=Jakich danych brakuje i że podtypu jeszcze nie ustalono#Brak dokumentacji nie przesądza o spełnieniu ani niespełnieniu kryterium.
+~Że kryteria na pewno nie są spełnione#Brak danych nie jest wynikiem ujemnym.
+~Że podtyp ustalono przez wybór nazwy kryteriów#Nazwa nie zastępuje oceny klinicznej.
+}

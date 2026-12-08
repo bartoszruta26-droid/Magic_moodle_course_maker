@@ -289,6 +289,23 @@ Przy dalszym różnicowaniu według pkt 1.2.14 zapisz osobno: **czy wynik mógł
 
 **Ćwiczenie:** uzupełnij [kartę przypadków CSV](materialy/16_3_karta_celu_dalszych_badan.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_cel_dalszych_badan.gift). Dla CDB2 wskaż pytanie do zespołu o możliwy wpływ wyniku. Dla CDB4 przepisz opis bez nieuprawnionego wniosku. To zadanie uczy komunikacji i dokumentacji, nie kwalifikacji do badania.
 
+<a id="przesiew-a-kryteria-podtypu"></a>
+
+#### 4.2.12. Wynik przesiewowy nie jest kryterium rozpoznania podtypu otępienia
+
+**Cel:** rozdziel wynik narzędzia, obraz kliniczny i zastosowanie zwalidowanych kryteriów. Brytyjskie [NICE NG97, pkt 1.2.9 i 1.2.12](https://www.nice.org.uk/guidance/ng97/chapter/recommendations) [6] odnosi ustalanie podtypu do oceny specjalistycznej. Zespół potwierdza pogorszenie funkcji poznawczych, uwzględnia odpowiednie badanie neurologiczne i badanie poznawcze oraz wyklucza odwracalne przyczyny. Gdy możliwe jest dalsze różnicowanie, zwalidowane kryteria prowadzą osąd kliniczny, a nie zastępują go. Niski wynik przesiewu nie wskazuje samodzielnie ani przyczyny, ani podtypu. Dwa takie same wyniki nie oznaczają zgodności przebiegu.
+
+**Przekazanie do zespołu:** podaj nazwę użytego narzędzia, warunki badania, zaobserwowaną zmianę oraz to, czego nie ustalono. Jeżeli przytaczasz rozpoznanie specjalistyczne, odróżnij jego źródło i zakres pewności od własnych obserwacji. Braku informacji nie wpisuj jako niespełnienia kryterium. To zapis edukacyjny, nie algorytm diagnostyczny ani opis polskich uprawnień zawodowych.
+
+| Karta | Fikcyjna sytuacja | Co można przekazać |
+| --- | --- | --- |
+| KPD1 | Z poradni przekazano wynik przesiewu i nazwę podtypu, ale nie opisano badania neurologicznego ani toku rozpoznania. | Oddziel wynik od wpisanej etykiety; nie przedstawiaj jej jako potwierdzonego podtypu. |
+| KPD2 | Specjalista stwierdza pogorszenie w ocenie wstępnej; ocena możliwych odwracalnych przyczyn jest w toku. | Zapisz etap i brakujące dane. Nie zastępuj tej oceny zastosowaniem innego progu przesiewowego. |
+| KPD3 | Dwie osoby mają taki sam wynik przesiewu, lecz różny przebieg zmian i inne wyniki badania neurologicznego. | Nie przypisuj im wspólnego podtypu. Punktacja nie wyrównuje różnic jakościowych. |
+| KPD4 | Zespół odnotował nazwę zwalidowanych kryteriów, ale nie ma części danych do ich oceny. | W notatce zachowaj brakujące dane i nierozstrzygnięte rozpoznanie; sama nazwa kryteriów nie oznacza ich spełnienia. |
+
+**Ćwiczenie:** uzupełnij [kartę przypadków CSV](materialy/16_3_karta_kryteriow_podtypu.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_kryteria_podtypu.gift). Zapisz niezależnie obserwację, jej źródło i nierozstrzygniętą kwestię. Nie próbuj rozpoznać podtypu u fikcyjnej osoby.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.

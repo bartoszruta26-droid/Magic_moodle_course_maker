@@ -1,0 +1,5 @@
+"id","sytuacja_fikcyjna","rozwiazanie"
+"KPD1","Z poradni przekazano wynik przesiewu i nazwę podtypu, ale nie opisano badania neurologicznego ani toku rozpoznania.","Oddziel wynik od wpisanej etykiety; nie przedstawiaj jej jako potwierdzonego podtypu."
+"KPD2","Specjalista stwierdza pogorszenie w ocenie wstępnej; ocena możliwych odwracalnych przyczyn jest w toku.","Zapisz etap i brakujące dane. Nie zastępuj tej oceny zastosowaniem innego progu przesiewowego."
+"KPD3","Dwie osoby mają taki sam wynik przesiewu, lecz różny przebieg zmian i inne wyniki badania neurologicznego.","Nie przypisuj im wspólnego podtypu. Punktacja nie wyrównuje różnic jakościowych."
+"KPD4","Zespół odnotował nazwę zwalidowanych kryteriów, ale nie ma części danych do ich oceny.","W notatce zachowaj brakujące dane i nierozstrzygnięte rozpoznanie; sama nazwa kryteriów nie oznacza ich spełnienia."
