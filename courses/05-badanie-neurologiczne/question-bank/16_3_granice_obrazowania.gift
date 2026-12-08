@@ -1,0 +1,11 @@
+::NEURO_16_3_NWO_01 Wynik a ocena podtypu::Jak udokumentować prawidłowy opis ¹²³I-FP-CIT SPECT podczas oceny podejrzenia otępienia z ciałami Lewy’ego? {
+=Zapisać wynik badania osobno bez wykluczenia podtypu na tej podstawie#NICE 1.2.22 rozróżnia prawidłowy wynik od wykluczenia podtypu.
+~Oznaczyć podtyp jako wykluczony#Prawidłowy wynik sam nie pozwala na taki wniosek.
+~Przepisać rezultat jako wynik scyntygrafii serca#To inne badanie i inna metoda.
+}
+
+::NEURO_16_3_NWO_02 Zlecenie a wynik::Co zapisać jeśli w dokumentacji jest zlecenie FDG-PET ale nie ma opisu badania? {
+=Wynik nie jest dostępny w dokumentacji#Zlecenie nie mówi czy badanie wykonano ani jaki był wynik.
+~Wynik jest prawidłowy#Brak dokumentu nie oznacza prawidłowego obrazu.
+~Podtyp czołowo-skroniowy jest wykluczony#Bez wyniku nie można przypisać badaniu takiego wniosku.
+}

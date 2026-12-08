@@ -321,6 +321,23 @@ Przy dalszym różnicowaniu według pkt 1.2.14 zapisz osobno: **czy wynik mógł
 
 **Ćwiczenie:** wypełnij [kartę ZNA (CSV)](materialy/16_3_karta_zmian_naczyniowych.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_zmiany_naczyniowe.gift). Przepisz ZNA4 tak, aby rozpoznać, które zdanie odtwarza opis badania, a które informuje o braku rozstrzygnięcia. Materiał nie jest oceną jednostkowego przypadku ani polskich uprawnień klinicznych.
 
+<a id="obrazowanie-nie-wyklucza-podtypu"></a>
+
+#### 4.2.14. Prawidłowy wynik obrazowania nie zamyka oceny podtypu
+
+**Cel:** w przekazaniu odróżnij prawidłowy wynik konkretnego badania od wykluczenia podtypu przez zespół kliniczny. Brytyjskie [NICE NG97, pkt 1.2.22 i 1.2.24](https://www.nice.org.uk/guidance/ng97/chapter/recommendations) [6] określa dwie granice: prawidłowy wynik ¹²³I-FP-CIT SPECT lub scyntygrafii serca ¹²³I-MIBG sam nie wyklucza otępienia z ciałami Lewy’ego, a wyniki obrazowania strukturalnego, perfuzyjnego lub metabolicznego same nie wykluczają otępienia czołowo-skroniowego. Nie znaczy to, że badania te są bez wartości albo że prawidłowy wynik potwierdza którykolwiek podtyp.
+
+Notatka ma odpowiedzieć na trzy pytania: **jakie badanie opisano**, **jaki wynik rzeczywiście zapisano** i **czy istnieje udokumentowany wniosek zespołu**. Metody i miejsca badania nie są zamienne. Zapis „nie wykonano” lub „nie ma opisu” nie może zostać przepisany jako „badanie prawidłowe”.
+
+| Karta | Fikcyjna sytuacja | Bezpieczny zapis |
+| --- | --- | --- |
+| NWO1 | W opisie ¹²³I-FP-CIT SPECT wynik określono jako prawidłowy. Ocena specjalistyczna przy podejrzeniu otępienia z ciałami Lewy’ego trwa. | Przytocz wynik badania; nie odnotowuj wykluczenia podtypu wyłącznie na tej podstawie. |
+| NWO2 | W karcie jest prawidłowy opis scyntygrafii serca ¹²³I-MIBG. Robocza notatka nazywa go „prawidłowym SPECT ¹²³I-FP-CIT”. | Zachowaj dokładną nazwę i miejsce badania. Nie przenoś wyniku pomiędzy metodami. |
+| NWO3 | Opis MR nie wskazuje zmian rozstrzygających. Dokumentacja podaje, że zespół nadal ocenia możliwe otępienie czołowo-skroniowe. | Rozdziel opis obrazowania od otwartego pytania klinicznego. Nie wnioskuj o wykluczeniu wyłącznie z opisu. |
+| NWO4 | Przy tym samym pytaniu klinicznym zapisano „FDG-PET zlecone”; nie ma wyniku. | Zapisz „wynik niedostępny w dokumentacji”, a nie „prawidłowy” lub „ujemny”. |
+
+**Ćwiczenie:** [karta NWO (CSV)](materialy/16_3_karta_granic_obrazowania.csv) i [dwa pytania GIFT](question-bank/16_3_granice_obrazowania.gift). Popraw notatkę NWO2 i wskaż, w którym przypadku nie da się odtworzyć nawet wyniku badania. To ćwiczenie dokumentacji, nie instrukcja doboru obrazowania, rozpoznawania podtypu ani rozszerzenie polskich uprawnień klinicznych.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.

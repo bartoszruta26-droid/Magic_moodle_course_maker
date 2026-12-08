@@ -1,0 +1,5 @@
+id;badanie;wpis;stan_wniosku;co_przekazac
+NWO1;123I-FP-CIT SPECT;prawidłowy;ocena_trwa;Opis wyniku bez wykluczenia podtypu
+NWO2;scyntygrafia serca 123I-MIBG;prawidłowy;nazwa_w_notatce_niezgodna;Użyj nazwy źródłowej nie przypisuj wyniku innemu badaniu
+NWO3;MR;brak zmian rozstrzygających;ocena_trwa;Oddziel opis obrazu od otwartej oceny
+NWO4;FDG-PET;zlecone;wynik_niedostepny;Nie zapisuj braku wyniku jako prawidłowego wyniku
