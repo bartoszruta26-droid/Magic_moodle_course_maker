@@ -39,3 +39,15 @@
 ~Odstęp na pewno odpowiadał miejscowemu protokołowi.#Samo oznaczenie serii nie potwierdza czasu.
 ~Brak czasu oznacza, że w pracowni leku nie podano.#Nieudokumentowane pole nie dowodzi braku czynności.
 }
+
+::PULMO_4_3_IZR_01 Stały iloraz::FEV₁ i FVC wzrosły w takim samym odsetku względem swoich wartości sprzed leku. Iloraz jest taki sam. Co wiesz o odpowiedzi? {
+=Odpowiedź ocenia się z osobnych zmian objętości i właściwego kryterium#Stały iloraz nie wyklucza zmian FEV₁ i FVC.
+~Stały iloraz oznacza że obie objętości są stałe#Licznik i mianownik mogą zmienić się proporcjonalnie.
+~Do oceny odpowiedzi wystarczy przyjąć zerową zmianę ilorazu#Kryteria opisują zmiany tych objętości a nie ilorazu.
+}
+
+::PULMO_4_3_IZR_02 Brak wartości składowych::W raporcie próby są tylko ilorazy FEV₁/FVC przed i po. Czego nadal nie można obliczyć? {
+=Zmiany FEV₁ i zmiany FVC w mililitrach#Same ilorazy nie zawierają obu wartości składowych.
+~Kierunku zmiany samego ilorazu#Obydwa ilorazy można porównać opisowo.
+~Czy raport oznacza ilorazy jako przed i po leku#Oznaczono je jako przed i po choć brak objętości.
+}

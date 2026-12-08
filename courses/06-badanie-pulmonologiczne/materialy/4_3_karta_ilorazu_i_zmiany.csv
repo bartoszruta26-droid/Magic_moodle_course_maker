@@ -1,0 +1,5 @@
+id;fev1_przed_l;fev1_po_l;fvc_przed_l;fvc_po_l;iloraz_przed;iloraz_po;zmiana_fev1_ml;zmiana_fvc_ml
+IZR1;2.00;2.30;3.00;3.60;0.667;0.639;300;600
+IZR2;2.40;2.40;3.20;3.00;0.750;0.800;0;-200
+IZR3;2.00;2.24;3.00;3.36;0.667;0.667;240;360
+IZR4;;;;;0.66;0.70;;

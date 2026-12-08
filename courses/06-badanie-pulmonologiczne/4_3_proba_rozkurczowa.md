@@ -98,6 +98,21 @@ Najpierw rozdziel trzy poziomy zapisu: **czy porównanie było możliwe**, **czy
 
 **Ćwiczenie:** w [karcie granic wniosku (CSV)](materialy/4_3_karta_granic_wniosku.csv) dla każdej sceny ułóż dwa zdania: jedno o wyniku próby i drugie o ograniczeniu. Możesz wykonać zadanie bez pobierania pliku, korzystając z tabeli. Dla WG2 oba zdania powinny odróżniać wynik FEV₁ od braku porównywalnego FVC. O dalszej diagnostyce i warunkach ewentualnego kolejnego pomiaru decyduje uprawniony zespół zgodnie z kontekstem klinicznym i lokalnymi zasadami.
 
+<a id="iloraz-a-odpowiedz-rozkurczowa"></a>
+
+## 8. Zmiana FEV₁/FVC to nie procent odpowiedzi rozkurczowej
+
+**Cel:** rozdziel iloraz opisujący wzorzec przed lub po leku od zmiany konkretnej objętości. W [standardzie ERS/ATS 2022](https://publications.ersnet.org/content/erj/60/1/2101499/) [2] odpowiedź opisuje się oddzielnie dla FEV₁ lub FVC, w odniesieniu do wartości należnej tego samego parametru. Przy odczycie przykładu z [GINA 2026, tabela 1](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8) [3] dla osoby dorosłej ocenia się wzrost FEV₁ lub FVC w odniesieniu do wyniku sprzed leku, z warunkiem procentowym i objętościowym. W żadnym z tych obliczeń nie podstawiaj zmiany FEV₁/FVC. Iloraz i objętości opisują różne informacje.
+
+| Karta | FEV₁ przed → po | FVC przed → po | Odczyt do ćwiczenia |
+| --- | --- | --- | --- |
+| IZR1 | 2,00 → 2,30 l | 3,00 → 3,60 l | Iloraz maleje z ok. 0,667 do 0,639, choć obie objętości rosną. FEV₁ rośnie o 300 ml. |
+| IZR2 | 2,40 → 2,40 l | 3,20 → 3,00 l | Iloraz rośnie z 0,750 do 0,800, bo maleje mianownik. FEV₁ się nie zmienia. |
+| IZR3 | 2,00 → 2,24 l | 3,00 → 3,36 l | Iloraz pozostaje równy 2/3. FEV₁ i FVC zmieniają się, więc stały iloraz nie jest dowodem braku odpowiedzi. |
+| IZR4 | Brak wartości | Brak wartości | W wydruku są tylko ilorazy 0,66 i 0,70. Bez wartości składowych nie obliczysz zmiany FEV₁ ani FVC. |
+
+**Ćwiczenie:** [karta IZR (CSV)](materialy/4_3_karta_ilorazu_i_zmiany.csv). Zapisz osobno zmianę FEV₁ i FVC w mililitrach oraz zmianę ilorazu. Dla IZR3 wyjaśnij, czemu iloraz się nie zmienił. W IZR4 nazwij brakujące informacje zamiast oszacowywać odpowiedź. To liczby fikcyjne, bez podstaw do rozpoznania choroby, wyboru leku albo weryfikacji jakości rzeczywistej próby.
+
 ## Bibliografia
 
 1. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. Am J Respir Crit Care Med. 2019;200(8):e70–e88. [doi:10.1164/rccm.201908-1590ST](https://doi.org/10.1164/rccm.201908-1590ST).
