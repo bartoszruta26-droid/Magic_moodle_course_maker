@@ -819,6 +819,25 @@ W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apos
 **Ćwiczenie:** [karta DNL (CSV)](assets/02_07_karta_darow_i_norm_liturgicznych.csv). W każdym przypadku wskaż przepis i przesłankę, której dotyczy zapis. Ćwiczenie nie rozstrzyga ważności konkretnej celebracji i nie zastępuje konsultacji z kompetentną władzą kościelną. Parafrazę porównano z tekstem łacińskim 8 XII 2026.
 
 
+<a id="pouczenie-i-udzielanie-eucharystii"></a>
+
+### 5.42. Pouczenie wiernych a udzielanie Eucharystii
+
+**Cel:** rozdziel, kto ma zadbać o pouczenie, kiedy przepis mówi o przyjęciu Eucharystii i kto może jej udzielać. [CCEO, kan. 708–709](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] stawia tu różne pytania.
+
+1. **Kan. 708:** miejscowi hierarchowie i proboszczowie mają zadbać o staranne pouczenie wiernych o obowiązku przyjęcia Eucharystii w niebezpieczeństwie śmierci i w terminach określonych przez tradycję lub prawo partykularne własnego Kościoła sui iuris, zwłaszcza w okresie paschalnym. Przepis nie ustanawia tu jednej szczegółowej listy terminów dla wszystkich Kościołów.
+2. **Kan. 709 §1:** Eucharystii udziela kapłan, a także diakon, jeżeli przewiduje to prawo partykularne jego Kościoła sui iuris. Udzielanie Eucharystii i przewodniczenie Boskiej Liturgii to odrębne czynności; zob. kan. 699.
+3. **Kan. 709 §2:** synod biskupów Kościoła patriarchalnego lub Rada Hierarchów mogą określić odpowiednie normy, na podstawie których również inni wierni mogą udzielać Eucharystii. Nie jest to samoczynne upoważnienie każdej osoby ani każdej parafii.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| PUE1 | W szkicu materiałów duszpasterskich jest tylko pouczenie o przyjęciu Eucharystii w okresie paschalnym. | Kan. 708 obejmuje także niebezpieczeństwo śmierci i inne czasy określone tradycją lub prawem własnego Kościoła. Pouczenie nie wyczerpuje przepisu. |
+| PUE2 | W fikcyjnym Kościele sui iuris znaleziono obowiązujący przepis partykularny przewidujący udzielanie Eucharystii przez diakona. | To przykład warunku z kan. 709 §1. Udzielanie Eucharystii to nie przewodniczenie Boskiej Liturgii. |
+| PUE3 | Parafia proponuje, by inni wierni udzielali Eucharystii. Powołuje się wyłącznie na lokalną praktykę, bez wskazania odpowiednich norm. | Kan. 709 §2 wskazuje kompetencję właściwego synodu albo Rady Hierarchów. Sama praktyka parafialna nie dowodzi istnienia takiej normy. |
+| PUE4 | Zespół powołuje się na obowiązek pouczenia z kan. 708 jako na samoistną podstawę wyznaczenia osoby do udzielania Eucharystii. | Kan. 708 mówi o obowiązku pouczenia. Osobno sprawdź normę o udzielaniu i kompetencję w kan. 709. |
+
+**Ćwiczenie:** [karta PUE (CSV)](assets/02_07_karta_pouczenia_i_udzielania.csv). Dla każdej sytuacji wskaż przepis, adresata oraz to, czego trzeba szukać w normie właściwego Kościoła. Tekst łaciński i [druk urzędowy AAS 82 (1990), s. 1205](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf#page=1205) porównano 8 XII 2026. To parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy konkretnej osoby.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
