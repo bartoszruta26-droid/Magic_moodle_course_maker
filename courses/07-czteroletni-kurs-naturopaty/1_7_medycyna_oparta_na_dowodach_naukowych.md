@@ -589,6 +589,22 @@ Odsetek osób z przynajmniej jednym zdarzeniem ma mianownik w **osobach** i wyma
 
 **Ćwiczenie:** uzupełnij [kartę zakończenia badania (CSV)](media/1_7_karta_zakonczenia_badania.csv). Dla każdego przypadku rozdziel powód decyzji, to, co zakończono, i zakres dostępnych danych o szkodach. Nie wnioskuj z tych fikcyjnych przypadków o konkretnych produktach ani o postępowaniu z pacjentem.
 
+
+<a id="prog-pomiaru-a-szkody"></a>
+
+### 1.7.24.21. Średnia pomiaru to nie liczba osób powyżej progu
+
+**Cel:** rozróżnić wynik ciągły (np. średnią zmianę na umownej skali) od wyniku zdefiniowanego przez próg dla pojedynczej osoby. Nie należy też mylić tego progu z progiem publikowania wiersza w tabeli (§1.7.24.15). [CONSORT Harms 2022, wyjaśnienia do pkt 6a i 6c](https://www.bmj.com/content/381/bmj-2022-073725) zaleca opisać metodę pomiaru, miarę, sposób podsumowania i terminy; progi zastosowane w analizie również należy zdefiniować.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| PPS1 | W obu grupach średnia zmiana wynosi +1 pkt. W A zmiany to 0, 0, 0, 4; w B to 1, 1, 1, 1. Umowny próg w ćwiczeniu to zmiana ≥3 pkt. | W A warunek spełnia 1/4 osób, w B 0/4. Równa średnia nie oznacza równego odsetka. To skala fikcyjna, nie granica kliniczna. |
+| PPS2 | Raport podaje jedynie średnią zmianę +1 pkt i liczebność grupy. | Nie można odtworzyć odsetka przekroczeń z samej średniej. Sprawdź, czy podano rozkład albo liczbę osób spełniających wcześniej zdefiniowany warunek. |
+| PPS3 | Tabela porównuje wynik ≥3 pkt na końcu badania z przyrostem ≥3 pkt względem początku. | To różne definicje. Osoba z wynikiem 2 pkt na początku i 3 pkt na końcu spełnia pierwszy warunek, lecz nie drugi. |
+| PPS4 | Raport podaje 2/20 osób spełniających próg w A i 2/20 w B, lecz dla grup uwzględniono różne terminy. | Zapisz osobno odsetek i termin. Równa liczba nie wystarcza do porównania, jeśli nie wiadomo, czy okna i sposób pomiaru były zgodne. |
+
+**Ćwiczenie:** uzupełnij [kartę wyniku ciągłego i progu pomiaru (CSV)](media/1_7_karta_progu_pomiaru_szkod.csv). Zaznacz, kto wchodzi do mianownika, czego dotyczy próg i kiedy mierzono wynik. Nie wyciągaj wniosków o bezpieczeństwie ani leczeniu z fikcyjnych danych.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
