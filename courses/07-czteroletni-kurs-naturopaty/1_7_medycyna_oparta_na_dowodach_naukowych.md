@@ -1340,6 +1340,23 @@ W prostym przypadku z [podręcznika Cochrane, §6.5.2.2](https://www.cochrane.or
 
 **Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Poz. 13d](https://www.bmj.com/content/bmj/372/bmj.n160.full.pdf#page=14). [Cochrane Handbook, rozdz. 10](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10). Sprawdzono 8 grudnia 2026 r.
 
+<a id="poziom-danych-w-metaregresji"></a>
+
+### 1.7.49.16. Średnia dla badania nie zastępuje danych o uczestnikach
+
+**Cel ćwiczenia:** ustal, czy przegląd porównuje efekty **między badaniami**, czy szacuje zmianę efektu względem cechy uczestnika **wewnątrz badań**. Przykładowo metaregresja może zestawić oszacowany efekt każdego badania z jego średnim wiekiem. Jest to pytanie o badania, nie bezpośrednio o różnice efektu między osobami w tym samym badaniu. Przeniesienie takiej zależności na osoby jest błędem ekologicznym. Losowy przydział uczestników do grup interwencji nie oznacza losowego przydziału do badań o różnych średnich wieku.
+
+| Karta | Fikcyjna sytuacja | Co można zapisać | Granica wniosku |
+| --- | --- | --- | --- |
+| PMR1 | Oszacowania pochodzą z 14 badań. Związek ze średnim wiekiem w badaniu widać w metaregresji. Nie podano efektu osobno według wieku uczestników. | Związek na poziomie badań. | Nie wynika z niego, że starsza osoba uzyska inny efekt niż młodsza osoba w tym samym badaniu. |
+| PMR2 | W badaniach średni wiek jest podobny, ale każde obejmuje osoby młodsze i starsze. W metaregresji opartej na średniej wieku nie widać zależności. | Niewielkie zróżnicowanie średnich wieku między badaniami. | Brak widocznej zależności między średnimi nie wyklucza modyfikacji efektu wewnątrz badań. |
+| PMR3 | Wszystkie badania z wyższym średnim wiekiem mają również dłuższy okres obserwacji. Kontrast dotyczy efektów oszacowanych po różnych okresach. | Charakterystyki badań współwystępują. | Z samego porównania nie da się oddzielić wpływu wieku od okresu obserwacji. |
+| PMR4 | Protokół zapowiada oszacowanie interakcji interwencji z wiekiem wewnątrz każdego badania. Raport pokazuje tylko nachylenie względem średniego wieku badań. | Zaplanowana i przedstawiona analiza mają różny poziom danych. | Oznacz analizę wewnątrz badań jako niezaraportowaną i nie podstawiaj za nią nachylenia z metaregresji. |
+
+**Praca własna:** w [karcie PMR (CSV)](media/1_7_karta_poziomu_metaregresji.csv) wypisz jednostkę porównania oraz źródło zmiennej. W PMR4 zapisz osobno, co było zaplanowane, co faktycznie pokazano i czy autorzy uzasadnili rozbieżność. Jeśli dostępne są oszacowania interakcji wewnątrz badań, sprawdź, czy odnoszą się do tej samej definicji wieku, skali efektu i terminu pomiaru, zanim potraktujesz je jako porównywalne. To ćwiczenie oceny dowodów, a nie podstawa do doboru interwencji dla osoby w określonym wieku.
+
+**Źródła metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Poz. 13e i 20c](https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/). Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki AA. [Cochrane Handbook, §10.11.5.5–6 i §10.11.6](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10). Sprawdzono 8 grudnia 2026 r.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
