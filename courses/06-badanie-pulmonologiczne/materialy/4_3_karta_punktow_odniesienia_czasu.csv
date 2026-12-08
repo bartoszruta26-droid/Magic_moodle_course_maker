@@ -1,0 +1,5 @@
+id;ostatni_przed;podanie_w_pracowni;pierwszy_po;od_manewru_min;od_podania_min;uwaga
+PCR1;09:00;09:04;09:22;22;18;Dwa różne punkty odniesienia.
+PCR2;10:12;;10:31;19;;Nie udokumentowano godziny podania.
+PCR3;;11:08;11:29;;21;Nie udokumentowano godziny ostatniego manewru przed.
+PCR4;12:02;12:09;12:07;;;Niespójna kolejność wymaga uzgodnienia źródła.

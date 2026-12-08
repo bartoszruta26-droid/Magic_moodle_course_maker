@@ -100,6 +100,22 @@ W [karcie metryki przygotowania (CSV)](materialy/4_3_karta_metryki_przygotowania
 
 **Ćwiczenie:** [karta PKM (CSV)](materialy/4_3_karta_przypisania_manewru.csv) i dwa nowe pytania w [banku GIFT](question-bank/4_3.gift). W zapisie dydaktycznym podaj identyfikator manewru, pierwotną etykietę, źródło potwierdzenia oraz status korekty. Po potwierdzonej korekcie porównuj tylko właściwie przypisane zestawy i zachowaj ocenę jakości dla każdego parametru. Przy braku potwierdzenia opisz niepewność. Nie odgaduj etykiety z wielkości FEV₁ lub FVC. To kontrola dokumentacji, nie zalecenie ponawiania badania, czasu oczekiwania ani leczenia. Odczyt źródła 8 XII 2026.
 
+<a id="dwa-punkty-odniesienia-czasu"></a>
+
+### 6.2. Czas od ostatniego manewru a czas od podania leku
+
+**Cel:** rozpoznaj, od którego zdarzenia liczony jest odstęp. W standardzie technicznym [ATS/ERS 2019, „Test Procedure”](https://www.aarc.org/wp-content/uploads/2026/06/ers-ats-standardization-of-spirometry.pdf#page=12) [1] program przy rozpoczęciu pierwszego manewru w serii po leku wyświetla czas od ostatniego manewru w serii przed lekiem. To nie jest automatycznie czas od podania leku. Jeśli potrzebna jest ocena odstępu od podania według protokołu pracowni, punktem wyjścia jest udokumentowana godzina podania w tej samej sesji. Zapis o leku przyjętym przed wizytą nie zastępuje tej godziny.
+
+| Karta | Ostatni manewr przed | Podanie w pracowni | Pierwszy manewr po | Co wolno zapisać |
+| --- | --- | --- | --- | --- |
+| PCR1 | 09:00 | 09:04 | 09:22 | 22 min od manewru; 18 min od podania. |
+| PCR2 | 10:12 | Brak godziny | 10:31 | 19 min od manewru; odstęp od podania nieustalony. |
+| PCR3 | Brak godziny | 11:08 | 11:29 | 21 min od podania; odstęp od manewru nieustalony. |
+| PCR4 | 12:02 | 12:09 | 12:07 | Dane są niespójne z etykietą „po”. Sprawdź źródło, przypisanie sesji i kolejność zdarzeń; nie zamieniaj różnicy ujemnej na dodatnią. |
+
+**Ćwiczenie:** uzupełnij [kartę PCR (CSV)](materialy/4_3_karta_punktow_odniesienia_czasu.csv), a następnie sprawdź rozróżnienie w [pytaniach GIFT](question-bank/4_3.gift). Zapisz zdarzenie początkowe, końcowe i źródło godziny. Jeżeli w eksporcie jest tylko „czas 22 min” bez nazwy pola lub definicji, nie przypisuj mu punktu początkowego przez domysł. Pokazane godziny są fikcyjne. Nie oznaczają zalecanego odstępu ani nie rozstrzygają jakości manewru, odpowiedzi rozkurczowej lub dalszego postępowania. Odczyt źródła: 8 XII 2026.
+
+
 ## 7. „Nie spełnia progu” nie kończy oceny klinicznej
 
 Najpierw rozdziel trzy poziomy zapisu: **czy porównanie było możliwe**, **czy zmiana spełniła wskazane kryterium w tej próbie** i **czego nadal nie rozstrzygnięto klinicznie**. ERS/ATS [2] traktuje wynik próby jako opis odpowiedzi fizjologicznej; sama odpowiedź nie rozróżnia wiarygodnie chorób dróg oddechowych. GINA [3, s. 9] wskazuje, że jeśli nie udokumentowano zmienności przepływu, może być potrzebna dalsza ocena, zwłaszcza gdy obraz kliniczny nadal budzi podejrzenie astmy. To ramy interpretacji, a nie instrukcja powtarzania badania ani zmiany leczenia.

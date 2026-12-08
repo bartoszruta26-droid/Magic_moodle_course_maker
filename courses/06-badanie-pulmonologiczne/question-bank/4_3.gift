@@ -63,3 +63,15 @@
 ~Usunąć ograniczenie bo etykieta jest już prawidłowa#Przypisanie i jakość opisują różne cechy pomiaru.
 ~Policzyć poprzedni i poprawiony wpis jako dwa manewry#Identyfikator nadal dotyczy jednego pomiaru.
 }
+
+::PULM_4_3_PCR_01 Dwa punkty odniesienia::Ostatni manewr przed był o 09.00, lek podano o 09.04, a pierwszy manewr po był o 09.22. Jakie odstępy wynikają z zapisu? {
+=22 min od manewru i 18 min od podania.#Każdy odstęp liczy się od innego zdarzenia.
+~22 min w obu przypadkach.#Godzina podania różni się od czasu manewru.
+~18 min od manewru i 22 min od podania.#Punkty odniesienia zostały zamienione.
+}
+
+::PULM_4_3_PCR_02 Brak godziny podania::Na ekranie widać odstęp od ostatniego manewru przed. Nie ma godziny podania leku w pracowni. Jak odnotować odstęp od podania? {
+=Nieustalony na podstawie tych danych.#Znany jest inny odstęp.
+~Taki sam jak odstęp na ekranie.#Ekran odnosi się do manewru.
+~Zastąp go godziną leku przyjętego przed wizytą.#To inne zdarzenie niż podanie w pracowni.
+}
