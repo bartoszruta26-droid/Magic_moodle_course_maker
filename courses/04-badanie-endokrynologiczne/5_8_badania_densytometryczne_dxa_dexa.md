@@ -1162,6 +1162,21 @@ Raport kontrolny powinien ponadto zawierać:
 
 **Ćwiczenie:** uzupełnij [kartę sformułowań raportu DXA (CSV)](materialy/5_8_karta_sformulowan_raportu_dxa.csv). Wskaż, co potwierdza dokument, czego nie potwierdza i jak zachować informację bez dodawania rozpoznania. Nie koryguj samodzielnie autoryzowanego wyniku ani nie ustalaj leczenia.
 
+<a id="dxa-minimum-i-dodatki"></a>
+
+### 19.5. Czy informacja dodatkowa zastępuje minimum raportu DXA?
+
+**Cel:** rozdziel wynik pomiaru, wymagane elementy identyfikacji i interpretacji oraz informacje dodatkowe. [ISCD, stanowiska dla dorosłych z 2023 r.](https://iscd.org/official-positions-2023/) przedstawia osobno minimum raportu wyjściowego i elementy opcjonalne. Odsetek względem populacji odniesienia czy sugestia dodatkowego badania innego niż pomiar BMD nie zastępują danych o pomiarze. Braku dodatkowej rekomendacji nie należy utożsamiać ani z brakiem ważnego wyniku, ani z wykluczeniem potrzeby dalszej oceny. Stanowisko to punkt odniesienia dla lektury dokumentu, nie polski przepis określający kompetencje zawodowe.
+
+| Karta | Fikcyjna dokumentacja | Właściwy odczyt |
+| --- | --- | --- |
+| MDD1 | W opisie jest „84% wartości względem populacji odniesienia”, ale nie podano bezwzględnej BMD w g/cm² ani regionu pomiaru. | Wskaźnik dodatkowy nie zastępuje BMD i regionu. Nie przedstawiaj 84% jako procentowej zmiany od poprzedniego badania. |
+| MDD2 | W raporcie wyjściowym są dane pomiaru i klasyfikacja, gdy ma zastosowanie. Nie ma zalecenia dotyczącego innego rodzaju obrazowania. | Brak tej sugestii nie jest sam w sobie brakiem minimalnego pola. Nie wyciągaj z milczenia wniosku, że inne badanie jest zbędne. |
+| MDD3 | Jest uwaga o możliwości oceny wtórnych przyczyn niskiej BMD, ale nie opisano, dlaczego jeden z wykonanych pomiarów pominięto w raporcie. | Dodatkowa uwaga nie zastępuje opisu ograniczenia technicznego i przyczyny pominięcia. |
+| MDD4 | Nie podano precyzyjnej daty następnej kontroli z powodu ograniczonych informacji klinicznych, ale raport kontrolny zawiera ogólną rekomendację dalszej oceny BMD. | Rozróżnij ogólną rekomendację od ustalenia konkretnego odstępu. Nie dopisuj terminu z tabeli ani z własnego założenia. |
+
+**Ćwiczenie:** uzupełnij [kartę minimum i elementów dodatkowych (CSV)](materialy/5_8_karta_pol_obowiazkowych_i_dodatkowych.csv). Wskaż pole pomiarowe, ograniczenie, ewentualny dodatek i to, czego brakuje do odczytu. Nie podejmuj na tej podstawie decyzji o leczeniu ani o skierowaniu na konkretne badanie.
+
 ## 20. Ćwiczenia praktyczne
 
 ### Ćwiczenie 1. Dobór parametru T-score lub Z-score
