@@ -529,6 +529,21 @@ Odsetek osób z przynajmniej jednym zdarzeniem ma mianownik w **osobach** i wyma
 
 **Ćwiczenie:** uzupełnij [kartę przebiegu czasowego (CSV)](media/1_7_karta_przebiegu_czasowego_szkod.csv). Oznacz dni, dla których jest informacja dodatnia, ujemna lub brak pomiaru. Rozdziel obserwowane ustąpienie od końca dokumentacji. W próbie CZS1 nie przypisuj okresu trwania na podstawie dwóch zbiorczych odsetków. To ćwiczenie z lektury artykułów, nie zalecenie dotyczące terapii.
 
+<a id="objaw-wyjsciowy-i-nowe-zdarzenie"></a>
+
+### 1.7.24.17. Objaw po rozpoczęciu badania nie zawsze jest nowy
+
+**Cel:** rozdziel obecność objawu w danym dniu, nowe wystąpienie i pogorszenie objawu obecnego wcześniej. [CONSORT Harms 2022, objaśnienie do pkt 6a](https://www.bmj.com/content/381/bmj-2022-073725) zaleca czytelne opisanie definicji, narzędzia pomiaru, miary wyniku i czasu oceny. Wśród możliwych miar jest zmiana od stanu wyjściowego, odrębna od bezwzględnego wyniku w dniu oceny. To, co w konkretnym badaniu zaliczono jako nowe lub nasilone, wymaga odczytania jego własnej definicji. Ustalenie kolejności nie rozstrzyga przyczyny.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| OWS1 | Dziennik przed badaniem i po starcie: objaw obecny na tym samym stopniu; raport liczy nowe wystąpienia i pogorszenia. | Nie oznaczaj utrzymującego się objawu jako nowego ani nasilonego. Zachowaj go w opisie występowania objawów. |
+| OWS2 | Przed startem na tej samej skali zapisano 2 punkty, na kontroli 4. Protokół przy tej skali określa wzrost o 2 punkty jako pogorszenie. | Zgodnie z fikcyjną definicją jest to pogorszenie objawu istniejącego, nie jego pierwsze wystąpienie. Taka reguła nie dowodzi związku z interwencją. |
+| OWS3 | Na kontroli odnotowano objaw, ale wyjściowego pomiaru dla tej osoby nie ma. | Zapisz obecność objawu i brak informacji wyjściowej; nie klasyfikuj go jako nowego z samego późniejszego zapisu. |
+| OWS4 | Tabela A liczy nowe przypadki wśród osób bez objawu wyjściowo, tabela B liczy pogorszenia wśród osób z objawem wyjściowo. | Zachowaj oddzielne definicje i mianowniki. Z procentów nie odtwarzaj jednego wspólnego ryzyka. |
+
+**Ćwiczenie:** uzupełnij [kartę objawu wyjściowego (CSV)](media/1_7_karta_objawu_wyjsciowego.csv). Dla każdej sytuacji wpisz stan wyjściowy, stan późniejszy, definicję oraz grupę, do której odnosi się mianownik. Nie traktuj progu z fikcyjnego protokołu jako progu klinicznego. Nie uzupełniaj nieznanego stanu wyjściowego wartością zero.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
