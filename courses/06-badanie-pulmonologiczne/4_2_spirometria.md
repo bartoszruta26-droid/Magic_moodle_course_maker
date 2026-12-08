@@ -203,6 +203,23 @@ Przy porównaniu wyciągnij najpierw liczby w litrach. Sprawdź jakość manewr�
 
 **Ćwiczenie:** uzupełnij [kartę RSP (CSV)](materialy/4_2_karta_rownan_i_porownania.csv) i rozwiąż dwa nowe pytania w [banku GIFT](question-bank/4_2.gift). Dla RSP1 wpisz różnicę w punktach procentowych oraz różnicę w litrach. Dla RSP3 wskaż brakujące dane. Nie zastępuj oceny longitudinalnej decyzją na podstawie dwóch liczb.
 
+<a id="stosunek-a-dolna-granica-odniesienia"></a>
+
+### 4.2.K. FEV₁/FVC: dolna granica odniesienia nie jest stałą wartością 0,70
+
+**Cel:** naucz się oddzielać zmierzony iloraz od progu właściwego dla zastosowanego odniesienia. [Standard ERS/ATS interpretacji badań czynnościowych, tabela 1](https://publications.ersnet.org/content/erj/60/1/2101499) [2] przy klasyfikacji wyniku względem populacji odniesienia opisuje dolną granicę normy (LLN), zwykle odpowiadającą 5. percentylowi, a nie stały próg FEV₁/FVC równy 0,70. Dolna granica wyznaczona z odpowiedniego modelu może znaleźć się po obu stronach 0,70. Fikcyjne granice w tabeli służą wyłącznie do odczytu raportu; nie są liczbami do użycia w rzeczywistym badaniu.
+
+Przy granicznej wartości sprawdź nazwę równania, zgodność serii przed lub po leku, dane wejściowe i jakość manewrów. Rozdziel wartość pokazaną po zaokrągleniu od klasyfikacji obliczonej dokładniej. Wynik poniżej granicy nie rozpoznaje samodzielnie choroby, a brak takiej flagi nie wyklucza jej bez kontekstu klinicznego. Ćwiczenie dotyczy klasyfikacji względem populacji referencyjnej według standardu technicznego, nie kryteriów diagnostycznych konkretnej choroby.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| RDL1 | FEV₁/FVC 0,72; dolna granica odniesienia 0,75, ta sama seria. | Wynik poniżej granicy w tym raporcie, choć przekracza 0,70. To odczyt względem odniesienia, nie rozpoznanie choroby. |
+| RDL2 | FEV₁/FVC 0,68; dolna granica odniesienia 0,65, ta sama seria. | Wynik nie jest poniżej podanej granicy. Porównanie ze stałym 0,70 odpowiadałoby innemu kryterium. |
+| RDL3 | FEV₁/FVC 0,71 w raporcie; nie podano granicy ani modelu referencyjnego. | Nie odtwarzaj granicy ze stałego progu ani z samej punktacji. Zdobądź parametry z tej serii. |
+| RDL4 | Wydruk pokazuje 0,70 dla wyniku i granicy; pracownia oznaczyła wynik poniżej granicy. | Dwie zaokrąglone liczby mogą ukryć różnicę. Sprawdź niezaokrąglone wartości, podstawę klasyfikacji i jakość próby. |
+
+**Ćwiczenie:** uzupełnij [kartę RDL (CSV)](materialy/4_2_karta_stosunku_i_lln.csv). W RDL1 i RDL2 wskaż, dlaczego zastąpienie granicy raportu stałą liczbą zmienia wynik porównania. W RDL4 napisz jedno pytanie do pracowni zamiast samodzielnie korygować flagę.
+
 ## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
 
 Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.

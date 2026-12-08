@@ -1,0 +1,5 @@
+"id","dokumentacja_fikcyjna","rozwiazanie"
+"RDL1","FEV₁/FVC 0,72; dolna granica odniesienia 0,75, ta sama seria.","Wynik poniżej granicy w tym raporcie, choć przekracza 0,70. To odczyt względem odniesienia, nie rozpoznanie choroby."
+"RDL2","FEV₁/FVC 0,68; dolna granica odniesienia 0,65, ta sama seria.","Wynik nie jest poniżej podanej granicy. Porównanie ze stałym 0,70 odpowiadałoby innemu kryterium."
+"RDL3","FEV₁/FVC 0,71 w raporcie; nie podano granicy ani modelu referencyjnego.","Nie odtwarzaj granicy ze stałego progu ani z samej punktacji. Zdobądź parametry z tej serii."
+"RDL4","Wydruk pokazuje 0,70 dla wyniku i granicy; pracownia oznaczyła wynik poniżej granicy.","Dwie zaokrąglone liczby mogą ukryć różnicę. Sprawdź niezaokrąglone wartości, podstawę klasyfikacji i jakość próby."
