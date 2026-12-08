@@ -1234,3 +1234,40 @@ def test_number_only_module_label_in_lesson_prose_is_not_a_module(tmp_path):
         encoding="utf-8",
     )
     assert [module.number for module in parse_outline(source)] == [1]
+
+
+@pytest.mark.parametrize(("heading", "error"), [
+    ("## Moduł 2. <!-- notatka robocza -->", r"moduł 2 nie ma tytułu"),
+    ("### 1.2. <!-- notatka robocza -->", r"temat 1[.]2 nie ma tytułu"),
+    ("## 1.2. <!-- nie tytuł -->", r"temat 1[.]2 wymaga nagłówka H3 i tytułu"),
+    ("Moduł 2. <!-- notatka robocza -->\n---", r"moduł 2 nie ma tytułu"),
+])
+def test_outline_comment_is_not_a_visible_title(tmp_path, heading, error):
+    source = _source_tree(tmp_path)
+    source.write_text("## Moduł 1. Wstęp\n\n### 1.1. Lekcja\n\n" + heading + "\n",
+                      encoding="utf-8")
+    target = tmp_path / "output"
+    with pytest.raises(MarkdownImportError, match=error):
+        import_markdown_course(source, target)
+    assert not target.exists()
+
+
+def test_inline_comments_do_not_become_outline_title_text(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text("## <!-- redakcja --> Moduł 1. Wstęp\n\n"
+                      "### 1.1. <!-- robocza --> Lekcja\n", encoding="utf-8")
+    (module,) = parse_outline(source)
+    assert module.title == "Wstęp"
+    assert module.topics[0].title == "Lekcja"
+
+
+def test_book_uses_visible_headings_and_keeps_source_comments():
+    source = "# Lekcja\n\n## <!-- notatka -->\n\nTekst.\n\n## Tytuł <!-- robocza -->\n\nWięcej.\n"
+    chapters = split_markdown_chapters(source, "Lekcja")
+    assert [title for title, _, _ in chapters] == ["Lekcja", "Tytuł"]
+    assert "".join(content for _, content, _ in chapters) == source
+
+
+def test_book_keeps_escaped_comment_literal_in_heading():
+    source = "# Lekcja\n\n## Znak \\<!-- to tekst -->\n\nTreść.\n"
+    assert split_markdown_chapters(source, "Lekcja")[1][0] == "Znak <!-- to tekst -->"

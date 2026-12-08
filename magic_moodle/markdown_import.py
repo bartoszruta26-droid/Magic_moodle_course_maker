@@ -70,9 +70,19 @@ _LABEL_HTML_FORMAT = re.compile(r"</?(?:em|strong|b|i)\s*>", re.I)
 _LABEL_HTML_BREAK = re.compile(r"<br\s*/?>", re.I)
 
 
+def _is_html_comment(token: Token) -> bool:
+    return (
+        token.type == "html_inline"
+        and token.content.startswith("<!--")
+        and token.content.endswith("-->")
+    )
+
+
 def _book_label_tokens(children: Iterable[Token]) -> Iterator[Token]:
     """Flatten image alternatives and basic inline HTML formatting in Book labels."""
     for child in children:
+        if _is_html_comment(child):
+            continue
         if child.type == "image":
             yield from _book_label_tokens(child.children or ())
         elif child.type == "html_inline" and _LABEL_HTML_FORMAT.fullmatch(child.content):
@@ -127,8 +137,8 @@ def _mixed_outline_title(
     # cannot supply any part of the prefix.
     if not seen_special:
         return None
-    prefix = "".join(plain) + " title"
-    title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", "".join(visible))
+    prefix = "".join(plain).lstrip() + " title"
+    title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", "".join(visible)).strip()
     return title if any(pattern.match(prefix) and pattern.match(title) for pattern in patterns) else None
 
 
@@ -151,7 +161,9 @@ def _top_level_headings(
             # Book labels use visible code and link text, not their markup.
             # Outline IDs still treat them literally, so an example number
             # cannot become a real lesson identifier.
-            children = inline.children or ()
+            original_children = inline.children or ()
+            # Comments are editorial source, not a visible heading label.
+            children = tuple(child for child in original_children if not _is_html_comment(child))
             emphasis = {"em_open", "em_close", "strong_open", "strong_close"}
             if book_labels:
                 emphasis.update({"link_open", "link_close"})
@@ -160,7 +172,7 @@ def _top_level_headings(
             if book_labels:
                 readable.add("code_inline")
             label_tokens = tuple(_book_label_tokens(children)) if book_labels else children
-            if children and all(child.type in readable for child in label_tokens):
+            if original_children and all(child.type in readable for child in label_tokens):
                 title = "".join(
                     "\n" if child.type in breaks else child.content
                     for child in label_tokens if child.type not in emphasis
@@ -170,6 +182,8 @@ def _top_level_headings(
                 # merely because its number is emphasized.
                 title = _mixed_outline_title(children, emphasis, breaks, token.tag) or title
             title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", title)
+            if len(children) != len(original_children):
+                title = title.strip()
             yield token.map[0], token.tag, title
 
 
