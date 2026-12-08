@@ -1306,3 +1306,28 @@ def test_book_label_flattens_plain_inline_html_without_rewriting_source():
     chapters = split_markdown_chapters(source, "Lekcja")
     assert chapters[1][0] == "Praktyka uzupełnienie"
     assert "".join(markdown for _, markdown, _ in chapters) == source
+
+
+@pytest.mark.parametrize("heading", ["### 1.2.", "### **1.2.**", "1.2.\n---"])
+def test_outline_rejects_number_only_orphan_before_first_module(tmp_path, heading):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "# Kurs fikcyjny\n\n" + heading + "\n\n"
+        "## Moduł 1. Wstęp\n\n### 1.1. Lekcja\n",
+        encoding="utf-8",
+    )
+    (source.parent / "1_2_fikcyjna.md").write_text("Druga fikcyjna lekcja.\n", encoding="utf-8")
+    target = tmp_path / "output"
+    with pytest.raises(MarkdownImportError, match=r"Wiersz 3: temat 1[.]2 nie ma nadrzędnego modułu ani tytułu"):
+        import_markdown_course(source, target)
+    assert not target.exists()
+
+
+def test_outline_keeps_number_only_h1_as_document_title(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "# 1.2.\n\n## Moduł 1. Wstęp\n\n### 1.1. Lekcja\n",
+        encoding="utf-8",
+    )
+    (module,) = parse_outline(source)
+    assert [topic.number for topic in module.topics] == ["1.1"]
