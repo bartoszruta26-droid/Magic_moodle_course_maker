@@ -1,0 +1,11 @@
+::NEURO_16_3_PPO_01 Godzina zauważenia::Odbiorca powtarza godzinę zauważenia jako godzinę początku. Jak domknąć komunikację? {
+=Wyjaśnić różnicę i potwierdzić ponowne odtworzenie skorygowanej informacji.#Zauważenie i początek to nie ta sama informacja.
+~Przyjąć powtórzenie jako wystarczające.#Powtórzony sens jest inny niż zamierzony.
+~Przepisać tę samą godzinę jako początek.#Dopisano informację której nadawca nie miał.
+}
+
+::NEURO_16_3_PPO_02 Przyjęty krok::Odbiorca trafnie powtórzył obserwację i przyjął uzgodnione działanie. Co wykazano? {
+=Potwierdzono zrozumienie i przyjęcie działania bez potwierdzenia wykonania.#Wykonanie wymaga odrębnego potwierdzenia.
+~Działanie zostało już wykonane.#Przyjęcie zadania i wykonanie to osobne etapy.
+~Potwierdzono tylko wpis do dziennika.#Rozmowa potwierdziła treść i przyjęcie zadania.
+}

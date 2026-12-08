@@ -1,0 +1,5 @@
+"karta","sytuacja","zapis"
+"PPO1","Wpisano zmianę stanu do dziennika. Nikt nie potwierdził odczytu.","Zapis potwierdza wpis, nie dotarcie wiadomości. W symulacji użyj kanału przewidzianego w procedurze i odnotuj brak potwierdzenia."
+"PPO2","Odbiorca powtórzył 09:40 jako moment początku trudności. Nadawca podał tylko godzinę zauważenia, a początku nie zna.","Wyjaśnij różnicę między zauważeniem a początkiem. Poproś o ponowne odtworzenie poprawionej informacji i zapisz obie wartości jako osobne pola."
+"PPO3","Odbiorca trafnie powtórzył obserwację i ograniczenie, ale dalszy krok nie został przypisany.","Potwierdzono treść, lecz nie ustalono odpowiedzialności za następny krok. Doprecyzuj ją, zamiast wpisywać, że zadanie przyjęto."
+"PPO4","Odbiorca powtórzył zmianę i ograniczenie, nadawca potwierdził poprawność, a odbiorca przyjął dalszy krok.","Można zapisać kto, kiedy i co przyjął. To nie jest jeszcze dowód wykonania dalszego kroku."

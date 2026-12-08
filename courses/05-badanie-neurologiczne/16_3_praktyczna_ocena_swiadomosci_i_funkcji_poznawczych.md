@@ -501,6 +501,23 @@ W [karcie języków rozmowy (CSV)](materialy/16_3_karta_jezykow_rozmowy.csv) uzu
 
 To format szkoleniowy. Nie zastępuje pól dokumentacji placówki. Wpis rozdziela czas zdarzenia od czasu odnotowania, nie zataja zmienionej metody i nie wypełnia braku oceny liczbą. Ćwiczący pracują na fikcyjnych danych. Materiały dydaktyczne udostępniane poza placówką nie powinny zawierać danych pacjentów, identyfikatorów dokumentacji ani opisów pozwalających odtworzyć tożsamość osoby.
 
+<a id="potwierdzenie-przekazania-obserwacji"></a>
+
+#### 6.3.1. Potwierdzenie przekazania: odbiór, zrozumienie i dalsze działanie
+
+**Cel:** w symulowanej stacji odróżnij wpis w dokumentacji od potwierdzonego przekazania. W technice [TeamSTEPPS Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) odbiorca odtwarza najważniejsze elementy wiadomości, a nadawca potwierdza albo koryguje ich treść. [Moduł komunikacji TeamSTEPPS](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html) oddziela to sprawdzenie od przyjęcia odpowiedzialności za działanie. W tej stacji powtórz obserwację z jej źródłem i czasem, kluczowe ograniczenie oraz ustalony następny krok. Jeśli elementu nie potwierdzono, nazwij dokładnie, którego.
+
+| Karta | Fikcyjna sytuacja | Zapis i granica wniosku |
+|---|---|---|
+| PPO1 | Wpisano zmianę stanu do dziennika. Nikt nie potwierdził odczytu. | Zapis potwierdza wpis, nie dotarcie wiadomości. W symulacji użyj kanału przewidzianego w procedurze i odnotuj brak potwierdzenia. |
+| PPO2 | Odbiorca powtórzył 09:40 jako moment początku trudności. Nadawca podał tylko godzinę zauważenia, a początku nie zna. | Wyjaśnij różnicę między zauważeniem a początkiem. Poproś o ponowne odtworzenie poprawionej informacji i zapisz obie wartości jako osobne pola. |
+| PPO3 | Odbiorca trafnie powtórzył obserwację i ograniczenie, ale dalszy krok nie został przypisany. | Potwierdzono treść, lecz nie ustalono odpowiedzialności za następny krok. Doprecyzuj ją, zamiast wpisywać, że zadanie przyjęto. |
+| PPO4 | Odbiorca powtórzył zmianę i ograniczenie, nadawca potwierdził poprawność, a odbiorca przyjął dalszy krok. | Można zapisać kto, kiedy i co przyjął. To nie jest jeszcze dowód wykonania dalszego kroku. |
+
+**Ćwiczenie:** [karta PPO (CSV)](materialy/16_3_karta_potwierdzenia_przekazania.csv) oraz [dwa pytania GIFT](question-bank/16_3_potwierdzenie_przekazania.gift). Odegraj scenkę PPO2. W zapisie zachowaj: „obserwację zauważono o 09:40; początku nie ustalono”. Następnie w oddzielnym wierszu zanotuj, co odbiorca powtórzył po korekcie i czy uzgodniono dalszy krok. Technikę potwierdzenia stosuj bez odkładania uruchomienia właściwej pilnej ścieżki. Materiał AHRQ (USA) służy ćwiczeniu komunikacji, nie ustala polskich procedur ani zakresu uprawnień.
+
+**Źródło metodyczne:** Agency for Healthcare Research and Quality (US). TeamSTEPPS: Communication. Check-Back; Overview of Key Concepts and Tools [Internet]. Rockville (MD): AHRQ; [dostęp: 8 XII 2026].
+
 ### 6.4. Kryteria zgodności obserwatorów
 
 Każdy z dwóch obserwatorów ocenia niezależnie sześć elementów jako „wykazano”, „nie wykazano” albo „nie można ocenić w tym wariancie”: rozpoznanie pilności, podanie warunków, przypisanie źródła, adekwatny dobór metody, opis ograniczenia i określenie dalszego kroku. Jeśli oceny się różnią, oboje wskazują konkretne słowa z zapisu lub zachowanie uczestnika. Nie uzgadniają wyniku przez kopiowanie oceny kolegi. Omawiają, czy różnica wynikała z niejasnego kryterium, czy z innego odczytania przebiegu.
