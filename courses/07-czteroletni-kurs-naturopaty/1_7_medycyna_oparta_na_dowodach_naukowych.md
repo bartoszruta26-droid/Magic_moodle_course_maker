@@ -1181,6 +1181,25 @@ Zaznacz różnicę między drugim głosem oddanym przed poznaniem pierwszej decy
 
 **Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Pełny tekst](https://www.bmj.com/content/372/bmj.n160), pozycja 8 (sprawdzono 8 grudnia 2026 r.).
 
+<a id="pozyskanie-danych-z-raportow"></a>
+
+### 1.7.49.8. Kwalifikacja raportu to nie wydobywanie z niego danych
+
+**Cel ćwiczenia:** po włączeniu badania odrębnie ustal, jak przeniesiono dane z raportów do tabeli przeglądu. [PRISMA 2020, pozycja 9](https://www.bmj.com/content/372/bmj.n160) dotyczy m.in. liczby osób zbierających dane z każdego raportu, ich niezależności oraz sposobu uzyskiwania lub potwierdzania informacji u autorów badań. Jeżeli korzystano z automatyzacji, opisz jej rzeczywistą rolę. Weryfikacja formularza wypełnionego przez pierwszą osobę nie jest niezależnym powtórzeniem zbierania danych. Zapis o dwóch osobach kwalifikujących raporty z pozycji 8 nie rozstrzyga, kto później przepisał liczby.
+
+**Ślad danych:** przy spornej wartości zachowaj źródło pierwotnego wpisu, odpowiedź badaczy (jeśli ją otrzymano), informację o tym, czego dotyczy, i uzasadnienie wyboru wartości końcowej. Wysłanie pytania nie oznacza potwierdzenia. Dopisanie do tabeli niezweryfikowanej liczby z automatycznego odczytu nie jest równoznaczne z kontrolą jej znaczenia, jednostki czy mianownika.
+
+| Karta | Fikcyjna dokumentacja | Odczyt do ćwiczenia |
+| --- | --- | --- |
+| ZDR1 | Dwie osoby niezależnie kwalifikowały teksty. Następnie A spisała liczby, a B sprawdził jej formularz po jego otwarciu. | Rozdziel niezależną kwalifikację przez dwie osoby od zebrania danych przez jedną osobę z późniejszą kontrolą. |
+| ZDR2 | Dwie osoby osobno zapisały mianowniki. Rozbieżność rozstrzygnięto, porównując podpis tabeli i opis populacji. | Zapisz zakres obu niezależnych odczytów i podstawę rozstrzygnięcia zamiast uśredniać liczby. |
+| ZDR3 | Wysłano prośbę o rozrzut pomiaru, ale badacze jeszcze nie odpowiedzieli. | Oznacz prośbę bez potwierdzenia: brak odpowiedzi nie dostarcza liczby i nie oznacza zera. |
+| ZDR4 | Program odczytał tabelę z pliku PDF. Zespół potwierdził liczbę i jednostkę w oryginale. | Automatyzacja wspierała przeniesienie danych, a osobno odnotowano sprawdzenie. Nie wnioskuj z tego o niezależnym odczycie drugiej osoby. |
+
+**Praca własna:** [uzupełnij kartę ZDR (CSV)](media/1_7_karta_zbierania_danych_z_raportow.csv). W ZDR2 zaproponuj zapis, z którego kolejna osoba odtworzy wybór mianownika, a w ZDR3 wpisz status „nie uzyskano potwierdzenia”. To ćwiczenie z raportowania, nie ocena skuteczności interwencji.
+
+**Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Pełny tekst](https://www.bmj.com/content/372/bmj.n160), pozycja 9 (sprawdzono 8 grudnia 2026 r.).
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?

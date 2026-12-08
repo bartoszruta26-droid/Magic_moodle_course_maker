@@ -1,0 +1,5 @@
+id;obserwacja;wniosek;czego_nie_dowodzi
+ZDR1;Niezależna kwalifikacja i późniejsza kontrola formularza A przez B;Zbieranie danych przez A i sprawdzenie przez B;Nie dowodzi podwójnego niezależnego zebrania liczb
+ZDR2;Odrębne odczyty mianowników różnią się;Zapisz oba odczyty i źródło rozstrzygnięcia;Nie uzasadnia średniej z dwóch mianowników
+ZDR3;Prośba do badaczy o rozrzut pozostaje bez odpowiedzi;Oznacz brak uzyskanego potwierdzenia;Nie dowodzi wartości zero ani nie dostarcza wyniku
+ZDR4;Program odczytuje tabelę i zespół potwierdza liczbę i jednostkę;Oddziel automatyczny odczyt od późniejszej kontroli;Nie dowodzi niezależności weryfikatorów
