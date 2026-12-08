@@ -1,0 +1,5 @@
+id,zapis_fikcyjny,sprawdz,odczyt_uczestnika
+POI1,24 pełne odcinki i część następnego,Liczba ukończonych odcinków i dystans główny,
+POI2,Pierwszy odcinek rozpoczęty lecz nieukończony,Zero w wykonanej próbie czy brak wyniku,
+POI3,Tylko czas bez potwierdzenia odcinków,Rola pomiaru czasu i brakujący dokument,
+POI4,Dwa równe dystanse lecz różny zakres dokumentacji,Dystans i powód zakończenia osobno,
