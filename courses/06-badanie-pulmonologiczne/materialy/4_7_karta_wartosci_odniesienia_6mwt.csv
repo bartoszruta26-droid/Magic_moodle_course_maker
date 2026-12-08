@@ -1,0 +1,5 @@
+id,sytuacja,wniosek
+"WOD1","Po dwóch odczytach dokumentacji dystans jest ten sam: 420 m. W raporcie A wartość należna wynosi 600 m, w B 525 m.","Procenty to odpowiednio 70% i 80%. Różnica pochodzi tutaj z mianownika, a nie z dystansu."
+"WOD2","Dystans 360 m i 80% innej wartości należnej; w drugim przykładzie dystans 440 m i również 80%.","Jednakowe procenty względem różnych wartości należnych nie oznaczają tego samego dystansu ani wyników tej samej osoby."
+"WOD3","Tabela zawiera 74% wartości należnej, ale brak dystansu w metrach, równania i wartości należnej.","Nie odtwarzaj pomiaru. Zaznacz, że dokument pozwala przepisać procent, ale nie odtworzyć podstawy obliczenia."
+"WOD4","Oba raporty mają podany dystans i procent, ale w jednym nie opisano trasy i użytej populacji odniesienia.","Przepisz wyniki oddzielnie. Nie interpretuj różnicy jako zmiany wydolności bez sprawdzenia warunków oraz równania."

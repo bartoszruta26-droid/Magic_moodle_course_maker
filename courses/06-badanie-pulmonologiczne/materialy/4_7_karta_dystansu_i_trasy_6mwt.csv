@@ -1,0 +1,5 @@
+id,sytuacja,wniosek
+"DTR1","Trasa 30 m. Zapisano 12 pełnych odcinków po 30 m i jeszcze 8 m przejścia.","Dystans 368 m. Zapisz osobno liczbę pełnych odcinków i pomiar ostatniej części."
+"DTR2","Trasa 30 m. Formularz definiuje okrążenie jako 60 m. Zanotowano sześć okrążeń i 8 m.","Dystans 368 m. Nie mnożysz liczby okrążeń przez długość jednego przejścia."
+"DTR3","W raporcie widnieje 12 odcinków, lecz nie podano długości trasy ani ostatniej części.","Dystansu nie można odtworzyć z tego zapisu. Brak danych nie jest ani zerem, ani upoważnieniem do podstawienia długości ze standardu."
+"DTR4","Archiwum: na trasie 20 m wynik 380 m; w kolejnym raporcie na trasie 30 m wynik 400 m.","Różnica raportowana to 20 m, lecz zmieniły się trasa i liczba nawrotów. Samo odejmowanie nie pozwala przypisać różnicy zmianie wydolności."

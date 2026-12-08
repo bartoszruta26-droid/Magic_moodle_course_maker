@@ -303,6 +303,36 @@ W stanowisku ERS [2] oceny odczuwanej duszności i zmęczenia nóg są odrębnym
 
 **Ćwiczenie:** uzupełnij [kartę jednostek VO₂peak i masy (CSV)](materialy/4_7_karta_vo2_i_masy_ciala.csv). Zapisz jednostkę, mianownik lub równanie odniesienia, jeśli je udokumentowano. Arytmetyka służy wyłącznie czytaniu fikcyjnych raportów; nie wyznacza rozpoznania ani nie zastępuje kontroli jakości i warunków próby.
 
+<a id="dystans-6mwt-i-trasa"></a>
+
+### 4.7.3.19. Dystans 6MWT: jawnie zapisz trasę i niepełny odcinek
+
+**Cel:** sprawdź, z czego pochodzi raportowany dystans. [Standard techniczny ERS/ATS dla dorosłych z przewlekłymi chorobami układu oddechowego](https://publications.ersnet.org/content/erj/44/6/1428/) [1] zaleca płaską trasę długości co najmniej 30 m i uwzględnienie końcowego niepełnego odcinka. Przed rachunkiem sprawdź, co w danym zapisie oznacza „odcinek” lub „okrążenie”. Na potrzeby kart odcinek oznacza pojedyncze przejście między końcami trasy; pełne przejście tam i z powrotem to dwa takie odcinki.
+
+| Karta | Fikcyjna sytuacja | Zapis i granica wniosku |
+|---|---|---|
+| DTR1 | Trasa 30 m. Zapisano 12 pełnych odcinków po 30 m i jeszcze 8 m przejścia. | Dystans 368 m. Zapisz osobno liczbę pełnych odcinków i pomiar ostatniej części. |
+| DTR2 | Trasa 30 m. Formularz definiuje okrążenie jako 60 m. Zanotowano sześć okrążeń i 8 m. | Dystans 368 m. Nie mnożysz liczby okrążeń przez długość jednego przejścia. |
+| DTR3 | W raporcie widnieje 12 odcinków, lecz nie podano długości trasy ani ostatniej części. | Dystansu nie można odtworzyć z tego zapisu. Brak danych nie jest ani zerem, ani upoważnieniem do podstawienia długości ze standardu. |
+| DTR4 | Archiwum: na trasie 20 m wynik 380 m; w kolejnym raporcie na trasie 30 m wynik 400 m. | Różnica raportowana to 20 m, lecz zmieniły się trasa i liczba nawrotów. Samo odejmowanie nie pozwala przypisać różnicy zmianie wydolności. |
+
+**Praca własna:** [karta DTR (CSV)](materialy/4_7_karta_dystansu_i_trasy_6mwt.csv). W DTR1 i DTR2 opisz, dlaczego różne liczniki prowadzą do tego samego wyniku. W DTR3 odnotuj brak potrzebnej informacji, a w DTR4 oddziel rachunek od wniosku. To ćwiczenie z odczytu dokumentacji, nie instrukcja wykonania próby ani rozpoznanie. Źródło sprawdzono 9 XII 2026 czasu polskiego.
+
+<a id="dystans-6mwt-i-odniesienie"></a>
+
+### 4.7.3.20. Dystans 6MWT: metry a procent wartości należnej
+
+**Cel:** rozdziel wynik pomiaru od wyniku odniesionego do przewidywanej wartości. [Standard techniczny ERS/ATS](https://publications.ersnet.org/content/erj/44/6/1428/) [1] wskazuje dystans jako główny wynik 6MWT. Jeżeli używa się równań referencyjnych, zaleca w miarę możliwości równanie opracowane i sprawdzone w miejscowej populacji. Przed porównaniem procentów sprawdź, czy podano równanie, warunki badania i potrzebne dane wejściowe. W kartach wartości należne są fikcyjnymi danymi do rachunku, nie normami.
+
+| Karta | Fikcyjna sytuacja | Zapis i granica wniosku |
+|---|---|---|
+| WOD1 | Po dwóch odczytach dokumentacji dystans jest ten sam: 420 m. W raporcie A wartość należna wynosi 600 m, w B 525 m. | Procenty to odpowiednio 70% i 80%. Różnica pochodzi tutaj z mianownika, a nie z dystansu. |
+| WOD2 | Dystans 360 m i 80% innej wartości należnej; w drugim przykładzie dystans 440 m i również 80%. | Jednakowe procenty względem różnych wartości należnych nie oznaczają tego samego dystansu ani wyników tej samej osoby. |
+| WOD3 | Tabela zawiera 74% wartości należnej, ale brak dystansu w metrach, równania i wartości należnej. | Nie odtwarzaj pomiaru. Zaznacz, że dokument pozwala przepisać procent, ale nie odtworzyć podstawy obliczenia. |
+| WOD4 | Oba raporty mają podany dystans i procent, ale w jednym nie opisano trasy i użytej populacji odniesienia. | Przepisz wyniki oddzielnie. Nie interpretuj różnicy jako zmiany wydolności bez sprawdzenia warunków oraz równania. |
+
+**Praca własna:** [karta WOD (CSV)](materialy/4_7_karta_wartosci_odniesienia_6mwt.csv). W WOD1 sprawdź obie proporcje. W WOD3 wypisz dane, których nie dało się odczytać z raportu. Oddziel wynik w metrach, wynik względem odniesienia i ocenę kliniczną. To ćwiczenie z odczytu dokumentacji, nie instrukcja wykonania próby ani rozpoznanie. Źródło sprawdzono 9 XII 2026 czasu polskiego.
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.
