@@ -1,0 +1,5 @@
+"id","sytuacja","odczyt"
+"TWS1","Wykres ma dwa punkty z przedziałami, po jednym dla badania. Nie ma podsumowania i autorzy piszą, że nie łączyli oszacowań.","To prezentacja wyników poszczególnych badań, nie dowód metaanalizy."
+"TWS2","Dla badania C raport podaje RR = 0,85, ale brak przedziału i danych do jego odtworzenia.","Zachowaj wynik w tabeli i jawnie oznacz brak precyzji. Nie rysuj odcinka o zerowej szerokości."
+"TWS3","Jeden panel przedstawia RR, drugi różnicę średnich w punktach.","Rozdziel panele i podpisz jednostki oraz wartości zerowego efektu: 1 dla RR, 0 dla różnicy średnich."
+"TWS4","Tabela porządkuje badania według tygodnia obserwacji, a wykres według roku publikacji.","Opisz obie reguły i zachowaj identyfikatory badań oraz punktów czasowych. Zmiana kolejności nie zmienia oszacowań."

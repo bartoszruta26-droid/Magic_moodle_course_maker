@@ -1295,6 +1295,32 @@ W prostym przypadku z [podręcznika Cochrane, §6.5.2.2](https://www.cochrane.or
 
 **Źródła metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Poz. 13b](https://www.bmj.com/content/372/bmj.n160). [Cochrane Handbook, §6.5.2.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06) (sprawdzono 8 grudnia 2026 r.).
 
+<a id="tabela-i-wykres-bez-wyniku-lacznego"></a>
+
+### 1.7.49.14. Tabela i wykres wyników nie są dowodem wykonania metaanalizy
+
+**Cel:** rozpoznaj, co autorzy zaplanowali pokazać i czy wykres przedstawia wyniki pojedynczych badań, oszacowanie łączne, czy oba. [PRISMA 2020, poz. 13c](https://www.bmj.com/content/bmj/372/bmj.n160.full.pdf#page=14) dotyczy opisu metod tabelarycznego lub graficznego przedstawiania wyników. Obejmuje także przeglądy bez metaanalizy. Podaj, które wyniki pokazano, jak dobrano kolumny lub osie, jak pogrupowano badania i co oznaczają symbole. Punkt 13d dotyczy metod syntezy; sam układ graficzny ich nie zastępuje.
+
+![Dwa wyniki RR z przedziałami, bez podsumowania. Te same liczby podano w tabeli.](media/1_7_wykres_przedzialow_bez_syntezy.svg)
+
+| Wiersz | RR | Przedział ufności 95% |
+| --- | ---: | --- |
+| Badanie A | 0,75 | 0,55–1,05 |
+| Badanie B | 1,20 | 0,80–1,65 |
+
+**Jak czytać przykład:** rysunek i tabela przedstawiają te same dwie fikcyjne obserwacje. Oś RR jest logarytmiczna; linia odniesienia oznacza RR = 1. Oba przedziały obejmują 1. Nie pokazano oszacowania łącznego, nie wyznaczono wag i nie liczono wyniku z wykresu. Brak oszacowania łącznego w rysunku nie rozstrzyga jeszcze, czy autorzy policzyli je gdzie indziej; sprawdź opis metod i wyniki.
+
+| Karta | Fikcyjna sytuacja | Odczyt do ćwiczenia |
+| --- | --- | --- |
+| TWS1 | Wykres ma dwa punkty z przedziałami, po jednym dla badania. Nie ma podsumowania i autorzy piszą, że nie łączyli oszacowań. | To prezentacja wyników poszczególnych badań, nie dowód metaanalizy. |
+| TWS2 | Dla badania C raport podaje RR = 0,85, ale brak przedziału i danych do jego odtworzenia. | Zachowaj wynik w tabeli i jawnie oznacz brak precyzji. Nie rysuj odcinka o zerowej szerokości. |
+| TWS3 | Jeden panel przedstawia RR, drugi różnicę średnich w punktach. | Rozdziel panele i podpisz jednostki oraz wartości zerowego efektu: 1 dla RR, 0 dla różnicy średnich. |
+| TWS4 | Tabela porządkuje badania według tygodnia obserwacji, a wykres według roku publikacji. | Opisz obie reguły i zachowaj identyfikatory badań oraz punktów czasowych. Zmiana kolejności nie zmienia oszacowań. |
+
+**Praca własna:** [karta TWS (CSV)](media/1_7_karta_tabeli_i_wykresu_syntezy.csv). Wskaż wartość odniesienia, rodzaj i punkt czasowy wyniku oraz ewentualny wynik łączny. Oddziel brak przedziału od dowodu dużej precyzji. Przykład nie dotyczy skuteczności ani bezpieczeństwa żadnej metody.
+
+**Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Poz. 13c–13d](https://www.bmj.com/content/bmj/372/bmj.n160.full.pdf#page=14). Sprawdzono 8 grudnia 2026 r. Wykres autorski, dane fikcyjne.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?

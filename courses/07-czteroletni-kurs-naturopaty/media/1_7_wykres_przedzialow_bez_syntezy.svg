@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240" role="img" aria-labelledby="figure-title figure-desc" xml:lang="pl">
+<title id="figure-title">Dwa oddzielne wyniki badań, bez oszacowania łącznego</title>
+<desc id="figure-desc">Iloraz ryzyka na osi logarytmicznej. Badanie A: 0,75, przedział 0,55–1,05. Badanie B: 1,20, przedział 0,80–1,65. W obu przedział obejmuje 1. Dane fikcyjne.</desc>
+<rect width="720" height="240" fill="#ffffff"/>
+<g fill="#14263f" font-family="sans-serif" font-size="16">
+<text x="24" y="34" font-size="21" font-weight="700">Wyniki badań bez metaanalizy</text>
+<text x="24" y="58">Dane fikcyjne · punkt: RR · odcinek: przedział ufności 95%</text>
+<line x1="140" x2="540" y1="170" y2="170" stroke="#14263f" stroke-width="2"/>
+<line x1="340" x2="340" y1="69" y2="170" stroke="#56657b" stroke-width="2" stroke-dasharray="5 6"/>
+<g><text x="24" y="95">Badanie A</text><line x1="167.50" x2="354.08" y1="90" y2="90" stroke="#164f92" stroke-width="4"/><circle cx="256.99" cy="90" r="6" fill="#14263f"/><text x="556" y="95">0,75 [0,55–1,05]</text></g>
+<g><text x="24" y="149">Badanie B</text><line x1="275.61" x2="484.49" y1="144" y2="144" stroke="#164f92" stroke-width="4"/><circle cx="392.61" cy="144" r="6" fill="#14263f"/><text x="556" y="149">1,20 [0,80–1,65]</text></g>
+<g><line x1="140.00" x2="140.00" y1="170" y2="178" stroke="#14263f" stroke-width="2"/><text x="140.00" y="199" text-anchor="middle">0,5</text></g>
+<g><line x1="340.00" x2="340.00" y1="170" y2="178" stroke="#14263f" stroke-width="2"/><text x="340.00" y="199" text-anchor="middle">1</text></g>
+<g><line x1="540.00" x2="540.00" y1="170" y2="178" stroke="#14263f" stroke-width="2"/><text x="540.00" y="199" text-anchor="middle">2</text></g>
+<text x="340" y="226" text-anchor="middle">Iloraz ryzyka (RR), oś logarytmiczna</text>
+</g>
+</svg>
