@@ -161,6 +161,21 @@ W [karcie do ćwiczenia (CSV)](materialy/4_6_karta_czasu_wstrzymania_dlco.csv) z
 **Ćwiczenie:** uzupełnij [kartę kontroli aparatu (CSV)](materialy/4_6_karta_kontroli_aparatu_dlco.csv). Wpisz oddzielnie podstawę oceny urządzenia, informacje o wykonaniu manewru i dane o zgodności prób. W KAD2 wskaż, co pozostaje do wyjaśnienia przez pracownię. Ćwiczenie nie jest instrukcją kalibracji, ponownego badania ani podejmowania decyzji klinicznych.
 
 
+<a id="dlco-kontrola-biologiczna-dwa-progi"></a>
+
+### 4.6.2.11. Kontrola biologiczna DLCO: dwa sposoby wyrażenia odchylenia
+
+**Cel:** rozpoznać, czy wpis z dziennika dotyczy kontroli pracowni, a nie zmiany wyniku osoby badanej. [Standard ERS/ATS, część „Calibration and quality control”](https://doi.org/10.1183/13993003.00016-2016) opisuje w kontroli biologicznej porównanie wyniku osoby kontrolnej ze średnią wcześniejszych jej pomiarów. W jednostce mL·min⁻¹·mmHg⁻¹, przy odchyleniu większym niż 12% **lub** większym niż 3 jednostki standard wskazuje na konieczność powtórzenia tej kontroli przez pracownię. Nie potrzeba przekroczenia obu progów. Nie są to kryteria powtarzalności manewrów badania osoby ani próg klinicznej zmiany między wizytami. Ta część dotyczy wyłącznie lektury fikcyjnego dziennika, nie wykonywania kontroli.
+
+| Karta | Średnia odniesienia | Wpis z kontroli | Odczyt |
+| --- | ---: | ---: | --- |
+| KBL1 | 20,0 | 22,5 | Odchylenie 2,5 jednostki i 12,5%; przekroczono warunek procentowy, mimo że różnica bezwzględna nie przekracza 3. |
+| KBL2 | 40,0 | 43,2 | Odchylenie 3,2 jednostki i 8%; przekroczono warunek bezwzględny, mimo że odsetek jest poniżej 12%. |
+| KBL3 | 25,0 | 28,0 | W danych ćwiczeniowych podane liczby są dokładne: 3,0 jednostki i 12,0%. Sama równość nie jest przekroczeniem; to nie potwierdza wszystkich pozostałych kontroli. |
+| KBL4 | Nie podano | 24,0 | Nie ustalaj odchylenia ani statusu z samej wartości bieżącej. Potwierdź średnią, jednostkę i identyfikację wpisu z pracownią. |
+
+**Ćwiczenie:** uzupełnij [kartę kontroli biologicznej DLCO (CSV)](materialy/4_6_karta_kontroli_biologicznej_dlco.csv). Najpierw porównaj wartości w tej samej jednostce; odchylenie procentowe odnieś do średniej z dziennika, nie do bieżącego wpisu. Przy odczycie rzeczywistego wydruku liczby mogą być zaokrąglone: nie przesądzaj progu, gdy zapis źródłowy nie pozwala ustalić przekroczenia. Nie zmieniaj wyniku pacjenta na podstawie tych liczb.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.
