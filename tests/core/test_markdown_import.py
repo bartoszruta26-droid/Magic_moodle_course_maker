@@ -1331,3 +1331,22 @@ def test_outline_keeps_number_only_h1_as_document_title(tmp_path):
     )
     (module,) = parse_outline(source)
     assert [topic.number for topic in module.topics] == ["1.1"]
+
+
+@pytest.mark.parametrize(("heading", "expected"), [
+    ("# 1.2. Lekcja", "wymaga nagłówka H3"),
+    ("# **1.2.**", "nie ma nadrzędnego modułu ani tytułu"),
+    ("1.2. Lekcja\n========", "wymaga nagłówka H3"),
+])
+def test_numbered_h1_after_a_module_cannot_be_a_second_document_title(tmp_path, heading, expected):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "# Kurs fikcyjny\n\n## Moduł 1. Wstęp\n\n### 1.1. Lekcja\n\n"
+        "## Informacje dodatkowe\n\n" + heading + "\n",
+        encoding="utf-8",
+    )
+    (source.parent / "1_2_fikcyjna.md").write_text("Druga fikcyjna lekcja.\n", encoding="utf-8")
+    target = tmp_path / "output"
+    with pytest.raises(MarkdownImportError, match=rf"Wiersz 9: temat 1[.]2 {expected}"):
+        import_markdown_course(source, target)
+    assert not target.exists()

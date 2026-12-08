@@ -242,8 +242,9 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
 
         # A lesson placeholder at the correct level is not ordinary prose:
         # otherwise its matching source file can silently be left out.
-        # Outside any module a numbered H1 can be the document title.
-        topic_heading = tag in TOPIC_HEADING_TAGS or (tag == "h1" and current_module is not None)
+        # A numbered H1 can be the document title only before the first
+        # module, not after a prose heading closes an existing module.
+        topic_heading = tag in TOPIC_HEADING_TAGS or (tag == "h1" and bool(modules))
         topic_id_only = TOPIC_ID_ONLY_RE.fullmatch(title) if topic_heading else None
         if topic_id_only and not is_nested_prose:
             number = topic_id_only.group(1)
