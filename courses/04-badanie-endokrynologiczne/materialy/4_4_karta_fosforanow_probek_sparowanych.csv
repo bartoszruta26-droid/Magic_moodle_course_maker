@@ -1,0 +1,5 @@
+id;fosforany_mocz_mmol_l;fosforany_surowica_mmol_l;kreatynina_mocz_mmol_l;kreatynina_surowica_mmol_l;status_pary;fe_proc;uwaga
+SPF1;6.00;0.60;9.00;0.090;Potwierdzona;10;Fikcyjny przykład rachunkowy
+SPF2;6.00;1.20;9.00;0.090;Potwierdzona;5;Identyczne stężenie w moczu nie daje tej samej frakcji
+SPF3;6.00;;9.00;;Brak sparowanej krwi;;Nie podstawiaj starszych wartości
+SPF4;;;;;Raport podaje tylko TmP/GFR;;Nie przepisuj TmP/GFR jako procentu

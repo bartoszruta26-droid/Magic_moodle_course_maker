@@ -395,6 +395,23 @@ FE fosforanów (%) = (fosforany w moczu × kreatynina w surowicy) / (fosforany w
 
 Do interpretacji potrzebne są równocześnie pobrane próbki krwi i moczu. Wynik zależy od pory pobrania, posiłku, podaży fosforanów, PTH, FGF23, witaminy D i czynności nerek. W wyspecjalizowanej diagnostyce można wyznaczać próg nerkowy dla fosforanów, w tym TmP/GFR. Nie należy rozpoznawać nerkowej utraty fosforanów na podstawie samego stężenia fosforanów w moczu.
 
+<a id="fosforany-stezenie-a-frakcja"></a>
+
+#### 8.3.1. Fosforany: to samo stężenie w moczu, różne wydalanie frakcyjne
+
+**Cel ćwiczenia:** oblicz FE fosforanów tylko z powiązanych próbek, a następnie odróżnij wynik procentowy od stężenia i TmP/GFR. Stężenie w moczu zależy także od rozcieńczenia próbki. W ilorazie z §8.3 uwzględnia się również surowicze stężenie fosforanów i stosunek stężeń kreatyniny. Sama liczba w moczu nie określa, jaka część przefiltrowanych fosforanów została wydalona. Jednostki należy uzgodnić osobno dla fosforanów i kreatyniny.
+
+W [międzynarodowych wytycznych dotyczących dorosłych z XLH](https://pmc.ncbi.nlm.nih.gov/articles/PMC12261105/) TmP/GFR oblicza się z jednoczesnych oznaczeń fosforanów i kreatyniny we krwi oraz moczu pobranym na czczo, według opisanego protokołu porannego. To przykład protokołu chorobowo swoistego, nie instrukcja samodzielnego badania. TmP/GFR odzwierciedla próg nerkowy w jednostkach stężenia, a FE fosforanów jest odsetkiem. Nie zamieniaj ich nazw ani nie przenoś wartości referencyjnej jednego parametru na drugi.
+
+| Karta | Fikcyjne dane | Odczyt |
+| --- | --- | --- |
+| SPF1 | Fosforany: mocz 6,00 i surowica 0,60 mmol/l. Kreatynina: mocz 9,00 i surowica 0,090 mmol/l. Próbki sparowane. | `(6 × 0,090)/(0,60 × 9) × 100% = 10%`. Jest to rachunek, nie rozpoznanie. |
+| SPF2 | Te same wartości moczu i kreatyniny, lecz sparowana surowica zawiera 1,20 mmol/l fosforanów. | FE wynosi 5%, mimo takiego samego stężenia fosforanów w moczu. Nie porównuj tych procentów bez kontekstu. |
+| SPF3 | Dostępna próbka moczu i stężenia we krwi sprzed tygodnia, bez powiązanej próbki krwi. | Nie obliczaj FE z tego zestawu. Wpisz, jakiej pary brakuje. |
+| SPF4 | Raport podaje TmP/GFR w mmol/l bez oznaczenia FE. | Nie przepisuj liczby jako procent ani nie stosuj jej do klasyfikacji bez kontekstu. |
+
+**Ćwiczenie:** uzupełnij [kartę przypadków CSV](materialy/4_4_karta_fosforanow_probek_sparowanych.csv). Przy SPF1–2 oblicz ilorazy i nazwij wielkość podaną w procentach; przy SPF3–4 wskaż brakujący warunek lub inną wielkość. Liczby są fikcyjne. Nie stosuj ich do rozpoznawania przyczyny hipofosfatemii ani doboru leczenia.
+
 ### 8.4. Kreatynina w moczu
 
 Kreatynina jest wykorzystywana do oceny kompletności zbiórki, obliczania wskaźników ACR i PCR, a także w wybranych obliczeniach klirensu. Klirens kreatyniny wymaga oznaczenia kreatyniny w surowicy i moczu oraz znajomości objętości i czasu zbiórki. Jest obciążony między innymi wydzielaniem kanalikowym kreatyniny i błędami zbiórki, dlatego nie jest tożsamy z eGFR wyliczanym ze wzoru.
