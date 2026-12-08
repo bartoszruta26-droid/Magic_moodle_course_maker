@@ -344,7 +344,7 @@ Najważniejsze zasady ISCD dotyczące dzieci:
 - w braku złamania kręgu rozpoznanie osteoporozy wymaga klinicznie istotnego wywiadu złamaniowego oraz Z-score ≤ -2,0;
 - jedno lub więcej złamań kompresyjnych kręgów, przy braku miejscowej choroby i urazu wysokoenergetycznego, może wskazywać na osteoporozę dziecięcą niezależnie od samej wartości BMD;
 - należy uwzględnić wzrost, masę ciała, stadium Tannera i wiek kostny, jeśli są dostępne;
-- u dzieci z niskim wzrostem lub opóźnieniem wzrastania należy rozważyć korektę interpretacji względem wzrostu lub BMC, zgodnie z protokołem pediatrycznym.
+- u dzieci z niskim wzrostem lub opóźnieniem wzrastania należy uwzględnić korektę zależną od miejsca pomiaru (zob. § 8.2).
 
 ### 8.1. Klinicznie istotny wywiad złamaniowy w pediatrii
 
@@ -354,6 +354,38 @@ ISCD wskazuje jako istotny między innymi:
 - co najmniej trzy złamania kości długich do 19. roku życia.
 
 Kryteria te muszą być interpretowane w kontekście mechanizmu urazu, chorób kości, aktywności fizycznej i innych czynników. Z-score powyżej -2,0 nie wyklucza kruchości kości ani zwiększonego ryzyka złamania.
+
+<a id="dxa-korekta-wzrastania"></a>
+
+### 8.2. Korekta wyniku DXA zależy od miejsca pomiaru
+
+Arealna BMD (aBMD, g/cm²) opiera się na rzucie kości. Wielkość kości wpływa na odczyt, dlatego w pediatrycznej DXA nie wystarczy dopisać do wyniku informacji o niskim wzroście. U dziecka z niskim wzrostem lub opóźnieniem wzrastania stanowisko ISCD rozróżnia metody dla dwóch typowych lokalizacji: dla kręgosłupa w projekcji PA wskazuje BMAD (szacowaną pozorną gęstość mineralną kości) lub korektę według Z-score wzrostu, a dla całego ciała z wyłączeniem głowy (TBLH) korektę według Z-score wzrostu. To korekty interpretacji BMC (zawartości mineralnej kości) i aBMD. Z-score wzrostu nie jest wartością, którą wystarczy odjąć od Z-score BMD. Raport powinien określić użyte dane referencyjne i metodę korekty.
+
+| ID | Dane z fikcyjnego raportu | Pytanie | Klucz |
+|---|---|---|---|
+| PWR1 | PA kręgosłupa; niski wzrost; podano wyłącznie nieskorygowany Z-score aBMD. | Czy wynik opisano z uwzględnieniem wzrastania? | Nie. W tej lokalizacji ISCD wskazuje BMAD lub korektę według Z-score wzrostu; trzeba ustalić zastosowaną metodę. |
+| PWR2 | TBLH; opóźnienie wzrastania; w raporcie jako jedyną korektę wpisano BMAD. | Czy można przyjąć tę samą metodę dla obu lokalizacji? | Nie. Dla TBLH stanowisko wskazuje korektę według Z-score wzrostu; zapis należy wyjaśnić z pracownią. |
+| PWR3 | PA kręgosłupa: Z-score aBMD -2,3 przed korektą i -1,6 po udokumentowanej korekcie wzrostowej. | Czy wyższy wynik po korekcie oznacza poprawę w czasie? | Nie. To jeden pomiar opisany na dwa sposoby; nie należy wnioskować o zmianie między wizytami ani wykluczać kruchości. |
+| PWR4 | TBLH u 12-latka; wynik wydrukowano jako T-score, bez źródła norm. | Czy zmiana etykiety T-score na Z-score wystarczy? | Nie. Trzeba użyć właściwej pediatrycznej bazy i odnotować jej źródło; wskaźnik należy obliczyć, a nie przemianować. |
+
+[Karta ćwiczeń PWR (CSV)](materialy/5_8_karta_korekty_wzrastania_dxa.csv).
+
+<a id="dxa-kontrola-pediatryczna"></a>
+
+### 8.3. Jak odczytać serię pediatrycznych raportów DXA
+
+Zacznij od wskazania do kontroli, lokalizacji pomiaru i oceny technicznej porównywalności. Następnie odnotuj, jak zmieniły się wzrost i masa oraz czy przy obu badaniach podano źródło norm i w ten sam sposób uwzględniono wzrastanie. Sam fakt, że dwa raporty używają słowa „Z-score”, nie wystarcza: po zmianie urządzenia lub oprogramowania trzeba sprawdzić, czy dane referencyjne są odpowiednie dla danej konfiguracji. Gdy porównywalność nie została ustalona, opisz tę niepewność zamiast przypisywać różnicę zmianie stanu kości.
+
+| ID | Dane z fikcyjnego raportu | Pytanie | Klucz |
+|---|---|---|---|
+| PKD1 | W raporcie kontrolnym podano dwa Z-score, ale nie zmianę wzrostu i masy. | Czy znana jest pełna podstawa oceny seryjnej? | Nie. Udokumentować zmiany wzrostu i masy oraz sprawdzić porównywalność techniczną badań. |
+| PKD2 | Po aktualizacji oprogramowania zmieniono bazę referencyjną; opis nie wskazuje zgodności z poprzednią analizą. | Czy różnica Z-score sama potwierdza zmianę kostną? | Nie. Ustalić poprawność bazy dla sprzętu i oprogramowania oraz sprawdzić porównywalność metod. |
+| PKD3 | W badaniu wyjściowym zestawiono nieskorygowany Z-score TBLH, w kontroli tylko wskaźnik po korekcie wzrostowej. | Czy odjąć od siebie liczby i opisać trend? | Nie. Najpierw porównać wyniki opisane tą samą udokumentowaną metodą lub wskazać brak porównywalności. |
+| PKD4 | Dwa badania opisano jako technicznie porównywalne; metoda korekty i baza są zgodne; podano dane antropometryczne i wskazanie. | Co dokumentujemy zamiast samodzielnego rozpoznania? | Zmianę właściwych Z-score BMC i aBMD, kiedy dostępne, wraz z kontekstem wzrastania; interpretację kliniczną pozostawić zespołowi prowadzącemu. |
+
+[Karta ćwiczeń PKD (CSV)](materialy/5_8_karta_kontroli_pediatrycznej_dxa.csv).
+
+**Źródło dla §§ 8.2–8.3:** stanowisko [ISCD Pediatric Positions 2019](https://iscd.org/learn/official-positions/pediatric-positions/), część dotycząca interpretacji i raportowania DXA u dzieci i młodzieży (poz. 2 w bibliografii). Jest to międzynarodowe stanowisko techniczne, nie polska norma prawna ani podstawa do indywidualnej diagnozy. Przykłady nie zawierają danych pacjentów.
 
 ---
 
@@ -1535,7 +1567,7 @@ D. Każdy pacjent wymaga corocznej DXA
 ## 25. Bibliografia i wiarygodne źródła
 
 1. International Society for Clinical Densitometry. **2023 ISCD Official Adult Positions.** ISCD; 2023. Dostęp: https://iscd.org/official-positions-2023/
-2. International Society for Clinical Densitometry. **2023 ISCD Official Pediatric Positions.** ISCD; 2019. Dostęp: https://iscd.org/learn/official-positions/pediatric-positions/
+2. International Society for Clinical Densitometry. **Pediatric Positions.** ISCD; 2019. Dostęp: https://iscd.org/learn/official-positions/pediatric-positions/
 3. International Society for Clinical Densitometry. **Precision Assessment and Calculator FAQs.** ISCD. Dostęp: https://iscd.org/resources/precision-assessment-calculator-faqs/
 4. International Society for Clinical Densitometry. **DXA Machine Cross-Calibration Tool and Official Positions.** ISCD. Dostęp: https://iscd.org/
 5. LeBoff MS, Greenspan SL, Insogna KL, Lewiecki EM, Saag KG, Singer AJ, Siris ES. The clinician's guide to prevention and treatment of osteoporosis. *Osteoporos Int.* 2022;33:2049–2102. doi:10.1007/s00198-021-05900-y.

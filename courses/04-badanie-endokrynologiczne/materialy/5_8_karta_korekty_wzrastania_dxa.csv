@@ -1,0 +1,5 @@
+id;dane_fikcyjne;pytanie;uzasadnienie
+"PWR1";"PA kręgosłupa; niski wzrost; podano wyłącznie nieskorygowany Z-score aBMD.";"Czy wynik opisano z uwzględnieniem wzrastania?";"Nie. W tej lokalizacji ISCD wskazuje BMAD lub korektę według Z-score wzrostu; trzeba ustalić zastosowaną metodę."
+"PWR2";"TBLH; opóźnienie wzrastania; w raporcie jako jedyną korektę wpisano BMAD.";"Czy można przyjąć tę samą metodę dla obu lokalizacji?";"Nie. Dla TBLH stanowisko wskazuje korektę według Z-score wzrostu; zapis należy wyjaśnić z pracownią."
+"PWR3";"PA kręgosłupa: Z-score aBMD -2,3 przed korektą i -1,6 po udokumentowanej korekcie wzrostowej.";"Czy wyższy wynik po korekcie oznacza poprawę w czasie?";"Nie. To jeden pomiar opisany na dwa sposoby; nie należy wnioskować o zmianie między wizytami ani wykluczać kruchości."
+"PWR4";"TBLH u 12-latka; wynik wydrukowano jako T-score, bez źródła norm.";"Czy zmiana etykiety T-score na Z-score wystarczy?";"Nie. Trzeba użyć właściwej pediatrycznej bazy i odnotować jej źródło; wskaźnik należy obliczyć, a nie przemianować."

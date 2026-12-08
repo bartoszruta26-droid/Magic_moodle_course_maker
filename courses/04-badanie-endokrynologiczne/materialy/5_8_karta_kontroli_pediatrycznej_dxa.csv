@@ -1,0 +1,5 @@
+id;dane_fikcyjne;pytanie;uzasadnienie
+"PKD1";"W raporcie kontrolnym podano dwa Z-score, ale nie zmianę wzrostu i masy.";"Czy znana jest pełna podstawa oceny seryjnej?";"Nie. Udokumentować zmiany wzrostu i masy oraz sprawdzić porównywalność techniczną badań."
+"PKD2";"Po aktualizacji oprogramowania zmieniono bazę referencyjną; opis nie wskazuje zgodności z poprzednią analizą.";"Czy różnica Z-score sama potwierdza zmianę kostną?";"Nie. Ustalić poprawność bazy dla sprzętu i oprogramowania oraz sprawdzić porównywalność metod."
+"PKD3";"W badaniu wyjściowym zestawiono nieskorygowany Z-score TBLH, w kontroli tylko wskaźnik po korekcie wzrostowej.";"Czy odjąć od siebie liczby i opisać trend?";"Nie. Najpierw porównać wyniki opisane tą samą udokumentowaną metodą lub wskazać brak porównywalności."
+"PKD4";"Dwa badania opisano jako technicznie porównywalne; metoda korekty i baza są zgodne; podano dane antropometryczne i wskazanie.";"Co dokumentujemy zamiast samodzielnego rozpoznania?";"Zmianę właściwych Z-score BMC i aBMD, kiedy dostępne, wraz z kontekstem wzrastania; interpretację kliniczną pozostawić zespołowi prowadzącemu."
