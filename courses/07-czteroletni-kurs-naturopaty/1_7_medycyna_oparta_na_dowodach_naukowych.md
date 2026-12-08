@@ -1067,6 +1067,22 @@ flowchart TD
 
 **Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD i wsp. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. doi:10.1136/bmj.n160. [Punkt 16a u wydawcy](https://www.bmj.com/content/372/bmj.n160). Sprawdzono 7 XII 2026. PRISMA jest standardem raportowania; sama poprawna tabela nie potwierdza kompletności wyszukiwania ani jakości wniosków.
 
+
+<a id="wlaczenie-do-przegladu-a-synteza"></a>
+
+### 1.7.49.2. Badanie włączone do przeglądu nie musi wejść do każdej syntezy
+
+**Cel:** rozdzielić kwalifikację do przeglądu od udziału w konkretnej syntezie. [Lista PRISMA 2020, pkt 5 i 13a](https://www.prisma-statement.org/s/PRISMA_2020_checklist-ab3g.pdf#page=1) rozróżnia kryteria całego przeglądu i proces przypisywania badań do poszczególnych syntez. [Objaśnienia, pkt 20a](https://www.bmj.com/content/372/bmj.n160) pomagają sprawdzić, jakie badania rzeczywiście wnoszą dane do wyniku. Sama obecność badania w tabeli nie dowodzi udziału w każdym połączonym oszacowaniu.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| WPS1 | Przegląd obejmuje dwie populacje. Badanie dorosłych spełnia ogólne kryteria, lecz nie należy do syntezy dotyczącej wyłącznie młodzieży. | Zostaje w przeglądzie. W arkuszu syntezy zanotuj niedopasowanie populacji, nie wykluczenie z całego przeglądu. |
+| WPS2 | Dla badania dostępny jest wynik po 4 tygodniach, ale nie udało się uzyskać danych po 12 tygodniach, których dotyczy osobna synteza. | Odróżnij termin z danymi od terminu bez danych. Nie wpisuj zera ani nie podstawiaj wcześniejszej wartości. |
+| WPS3 | Zespół prezentuje wyniki dwóch badań osobno, ponieważ zastosowane miary nie dają uzasadnionego wspólnego oszacowania. | Brak wspólnej liczby nie oznacza braku wyników. Odszukaj uzasadnienie i sprawdź, czy indywidualne rezultaty są dostępne. |
+| WPS4 | Przegląd włączył osiem badań; syntezy dwóch wyników objęły odpowiednio pięć i sześć badań. | Nie sumuj 5 i 6 jako liczby unikatowych badań. Sprawdź identyfikatory, bo to samo badanie może wnosić dane do obu wyników. |
+
+**Ćwiczenie:** w [karcie przeglądu i syntezy (CSV)](media/1_7_karta_przegladu_i_syntezy.csv) wpisz osobno decyzję dla całego przeglądu, nazwę konkretnej syntezy i podstawę uwzględnienia lub braku danych. PRISMA dotyczy przejrzystości raportowania; nie rozstrzyga sama o rzetelności metaanalizy ani o skuteczności konkretnej metody.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
