@@ -1665,3 +1665,30 @@ def test_json_book_chapter_limit_matches_local_publish_plan(tmp_path):
     with pytest.raises(ValueError, match="od 1 do 200 rozdziałów"):
         export_course_json(oversized, output)
     assert output.read_bytes() == before
+
+def test_glossary_plain_preserves_literal_notation_in_local_publish_plan(tmp_path):
+    from dataclasses import replace
+
+    from magic_moodle.moodle_publish import build_publish_plan
+
+    course = _course(tmp_path)
+    section = course.sections[0]
+    activity = section.activities[0]
+    definition = "_waga_ & wartość\r\nDrugi wiersz"
+
+    def glossary(format):
+        item = replace(activity, kind="glossary", content={}, resource={"entries": [
+            {"term": "Notacja", "definition": definition, "format": format}
+        ]})
+        return replace(course, sections=(replace(section, activities=(item,)),))
+
+    plain = glossary("plain")
+    manifest = course_manifest(plain)["sections"][0]["activities"][0]["resource"]["entries"][0]
+    assert manifest["definition"] == definition
+    plan = build_publish_plan(plain, 1)
+    assert not plan.warnings
+    assert plan.activities[0]["entries"][0]["definition"] == (
+        "<p>_waga_ &amp; wartość<br>\nDrugi wiersz</p>"
+    )
+    markdown = build_publish_plan(glossary("markdown"), 1)
+    assert "<em>waga</em>" in markdown.activities[0]["entries"][0]["definition"]

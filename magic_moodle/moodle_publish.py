@@ -5,6 +5,7 @@ import base64
 import hashlib
 import json
 import re
+from html import escape
 from pathlib import Path
 from dataclasses import dataclass
 from typing import Any
@@ -389,10 +390,13 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
                         entries_invalid = True
                         continue
                     seen_sourceids.add(sourceid)
-                    definition_html = (
-                        definition if entry_format == "html"
-                        else _markdown_to_html(definition)
-                    )
+                    if entry_format == "html":
+                        definition_html = definition
+                    elif entry_format == "plain":
+                        lines = definition.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+                        definition_html = "<p>" + "<br>\n".join(escape(line) for line in lines) + "</p>"
+                    else:
+                        definition_html = _markdown_to_html(definition)
                     total_entry_bytes += len(term.strip().encode("utf-8")) + len(definition_html.encode("utf-8"))
                     if len(definition_html) > 100000 or total_entry_bytes > 5 * 1024 * 1024:
                         warnings.append(f"Słownik '{activity.name}': treść haseł przekracza limit 5 MiB lub 100 000 znaków na definicję.")
