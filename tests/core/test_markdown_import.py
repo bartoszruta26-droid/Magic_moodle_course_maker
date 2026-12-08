@@ -1271,3 +1271,19 @@ def test_book_uses_visible_headings_and_keeps_source_comments():
 def test_book_keeps_escaped_comment_literal_in_heading():
     source = "# Lekcja\n\n## Znak \\<!-- to tekst -->\n\nTreść.\n"
     assert split_markdown_chapters(source, "Lekcja")[1][0] == "Znak <!-- to tekst -->"
+
+
+@pytest.mark.parametrize(("heading", "error"), [
+    ("## Moduł 2. <strong></strong>", r"moduł 2 nie ma tytułu"),
+    ("### 1.2. <br>", r"temat 1[.]2 nie ma tytułu"),
+    ("## Moduł 2. ![](decorative.png)", r"moduł 2 nie ma tytułu"),
+    ("### 1.2. <b> </b>", r"temat 1[.]2 nie ma tytułu"),
+])
+def test_outline_rejects_number_with_invisible_title_markup(tmp_path, heading, error):
+    source = _source_tree(tmp_path)
+    source.write_text("## Moduł 1. Wstęp\n\n### 1.1. Lekcja\n\n" + heading + "\n",
+                      encoding="utf-8")
+    target = tmp_path / "output"
+    with pytest.raises(MarkdownImportError, match=error):
+        import_markdown_course(source, target)
+    assert not target.exists()

@@ -99,9 +99,9 @@ def _mixed_outline_title(
     """Recover an explicit outline number preceding decorated title text."""
     # An explicitly numbered module or topic at the wrong level is recognized so the
     # outline validator can report the wrong heading level.
-    patterns = (MODULE_RE, TOPIC_RE) if tag == "h1" or tag in TOPIC_HEADING_TAGS else ()
-    if not patterns:
+    if tag != "h1" and tag not in TOPIC_HEADING_TAGS:
         return None
+    patterns = ((MODULE_RE, MODULE_ID_ONLY_RE), (TOPIC_RE, TOPIC_ID_ONLY_RE))
     plain: list[str] = []
     visible: list[str] = []
     seen_special = False
@@ -139,7 +139,12 @@ def _mixed_outline_title(
         return None
     prefix = "".join(plain).lstrip() + " title"
     title = re.sub(r"[^\S\n]*\n[^\S\n]*", " ", "".join(visible)).strip()
-    return title if any(pattern.match(prefix) and pattern.match(title) for pattern in patterns) else None
+    # Formatting-only titles still identify a structural heading. Return
+    # its visible ID so the regular missing-title check handles it.
+    for pattern, id_only in patterns:
+        if pattern.match(prefix) and (pattern.match(title) or id_only.fullmatch(title)):
+            return title
+    return None
 
 
 def _top_level_headings(
