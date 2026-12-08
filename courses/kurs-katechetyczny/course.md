@@ -101,6 +101,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.16: podział odpowiedzialności katechetycznej](02_07_kodeks_kanonow_kosciolow_wschodnich.md#516-rodzina-parafia-i-stowarzyszenie-zadania-się-uzupełniają) · [Karta ćwiczeń CSV](assets/02_07_karta_odpowiedzialnosci_katechetycznej.csv).
 - [Warsztat 5.17: wychowanie i wsparcie](02_07_kodeks_kanonow_kosciolow_wschodnich.md#517-wychowanie-pierwsza-odpowiedzialność-i-wsparcie) · [Karta ćwiczeń CSV](assets/02_07_karta_wychowania_i_wsparcia.csv).
 - [Warsztat 5.30: chrzest zwyczajny i konieczność](02_07_kodeks_kanonow_kosciolow_wschodnich.md#chrzest-zwyczajny-i-koniecznosc) · [Karta ćwiczeń CSV](assets/02_07_karta_szafarza_chrztu.csv).
+- [Warsztat 5.31: chrzest na obcym terytorium](02_07_kodeks_kanonow_kosciolow_wschodnich.md#chrzest-na-obcym-terytorium) · [Karta ćwiczeń CSV](assets/02_07_karta_terytorium_i_chrztu.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
 - Plik: `02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md`

@@ -625,6 +625,23 @@ W zwyczajnym przypadku szafarzem jest kapłan. Kan. 677 §1 wiąże sprawowanie 
 
 **Ćwiczenie:** uzupełnij [kartę szafarza chrztu (CSV)](assets/02_07_karta_szafarza_chrztu.csv), wskazując kanon i paragraf, fakty, których nie podano, i granicę wniosku. Kanony odnoszą się do zakresu CCEO omawianego w lekcji. To parafraza dydaktyczna tekstu łacińskiego, nie instrukcja obrzędu, urzędowy przekład ani rozstrzygnięcie sprawy pastoralnej.
 
+<a id="chrzest-na-obcym-terytorium"></a>
+
+### 5.31. Chrzest na obcym terytorium: zezwolenie i przynależność
+
+**Cel ćwiczenia:** rozróżnij terytorium sprawowania chrztu, przynależność do Kościoła sui iuris i to, kto może udzielić zezwolenia lub wyznaczyć szafarza. [CCEO, kan. 678 §1](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) mówi o godziwym sprawowaniu chrztu na obcym terytorium: wymaga należytego zezwolenia. Proboszcz należący do innego Kościoła sui iuris nie może odmówić tego zezwolenia kapłanowi Kościoła, do którego ma być przypisana osoba chrzczona. Obowiązek nieodmawiania w opisanej sytuacji nie oznacza, że można pominąć kwestię zezwolenia.
+
+Paragraf 2 opisuje inną sytuację: tam, gdzie mieszka niemało wiernych bez proboszcza Kościoła sui iuris, do którego są przypisani, biskup eparchialny ma, o ile to możliwe, wyznaczyć prezbitera tego samego Kościoła do udzielania chrztu. Nie jest to samoczynne uprawnienie wynikające z obecności wspólnoty. Kanon nie pozwala wnioskować o przypisaniu osoby do Kościoła wyłącznie z miejsca celebracji.
+
+| Karta | Fikcyjna sytuacja | CCEO, kan. 678 | Wzorcowy odczyt |
+| --- | --- | --- | --- |
+| TCH1 | Planowana celebracja odbędzie się na terytorium obcym dla kapłana. Opis nie potwierdza uzyskania zezwolenia. | §1 | Samo zaproszenie nie dowodzi należytego zezwolenia. Zapisz brak informacji, nie wydawaj orzeczenia o ważności. |
+| TCH2 | Kapłan należy do Kościoła, do którego ma być przypisana osoba chrzczona; właściwy proboszcz należy do innego Kościoła sui iuris. | §1 | Rozpoznaj, komu i w jakiej sytuacji nie wolno odmówić zezwolenia. Nie utożsamiaj tego z brakiem wymogu zezwolenia. |
+| TCH3 | W miejscowości mieszka wielu wiernych danego Kościoła sui iuris, ale nie mają proboszcza swojego Kościoła. | §2 | Jeśli to możliwe, biskup eparchialny wyznacza prezbitera tego samego Kościoła do udzielania chrztu. |
+| TCH4 | Opiekunowie wskazali kościół, w którym chcieliby zorganizować obrzęd; nie ustalono przynależności osoby chrzczonej. | §1 | Miejsce celebracji i przypisanie do Kościoła sui iuris to różne informacje. Nie zgaduj przynależności na podstawie adresu. |
+
+**Ćwiczenie:** uzupełnij [kartę terytorium i chrztu (CSV)](assets/02_07_karta_terytorium_i_chrztu.csv). Dla TCH2 zapisz osobno: jaki jest obowiązek proboszcza i jaki jest wymóg dotyczący celebracji. Dla TCH3 wskaż, kto wyznacza prezbitera i jakie ograniczenie zawiera tekst. To parafraza dydaktyczna łacińskiego CCEO, nie urzędowy przekład, porada pastoralna ani ocena rzeczywistej ważności chrztu.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
