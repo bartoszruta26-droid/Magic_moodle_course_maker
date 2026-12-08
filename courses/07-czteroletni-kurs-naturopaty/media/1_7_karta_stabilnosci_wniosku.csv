@@ -1,0 +1,5 @@
+"id","sytuacja_fikcyjna","granica_wniosku"
+"SWN1","Analiza podstawowa: 4,0 pkt (95% PU 3,2–4,8). Po zmianie założenia o brakujących danych: 3,8 pkt (3,1–4,5).","W obu wariantach cały przedział pozostaje powyżej umownej granicy 3 pkt. Wniosek jest stabilny przy tej jednej zmianie, nie przy wszystkich możliwych założeniach."
+"SWN2","Analiza podstawowa: 4,0 pkt (3,2–4,8). Wariant: 4,0 pkt (2,1–5,9).","Oszacowanie punktowe się nie zmieniło, ale drugi przedział obejmuje wartości poniżej granicy 3 pkt. Wniosek o wielkości efektu jest mniej pewny."
+"SWN3","Wariant podstawowy dotyczy wyniku po 4 tygodniach, a porównywany raport dotyczy wyłącznie wyniku po 12 tygodniach.","Jeżeli pytanie podstawowe dotyczyło 4 tygodni, wynik po 12 tygodniach opisuje inny punkt czasowy. Nie nazywaj różnicy skutkiem zmiany jednego założenia analizy."
+"SWN4","Dla tego samego wyniku porównano równocześnie inny model i inny sposób uwzględnienia brakujących danych. Wniosek zmienił się.","Zmiana dotyczy łącznie dwóch decyzji. Bez wariantów pośrednich nie przypisuj wpływu wyłącznie jednej z nich."

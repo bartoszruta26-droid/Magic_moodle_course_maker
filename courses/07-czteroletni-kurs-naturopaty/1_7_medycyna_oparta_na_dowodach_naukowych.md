@@ -1357,6 +1357,23 @@ W prostym przypadku z [podręcznika Cochrane, §6.5.2.2](https://www.cochrane.or
 
 **Źródła metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Poz. 13e i 20c](https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/). Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki AA. [Cochrane Handbook, §10.11.5.5–6 i §10.11.6](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10). Sprawdzono 8 grudnia 2026 r.
 
+<a id="wrazliwosc-a-stabilnosc-wniosku"></a>
+
+### 1.7.49.17. Analiza wrażliwości: czy wniosek pozostaje taki sam?
+
+**Cel:** sprawdź, czy po zmianie założenia dotyczącego tego samego pytania nadal można sformułować ten sam wniosek. [Cochrane Handbook, §10.14](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10) opisuje analizę wrażliwości jako zestawianie różnych sposobów oszacowania tego samego wyniku. [PRISMA 2020, poz. 13f i 20d](https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/) oddziela opis metod od przedstawienia wyników takich analiz. Porównuj nie tylko znak i wielkość oszacowania, ale także niepewność oraz to, czy oceniano nadal tę samą populację, miarę, porównanie i termin.
+
+| Karta | Fikcyjna sytuacja | Granica wniosku |
+|---|---|---|
+| SWN1 | Analiza podstawowa: 4,0 pkt (95% PU 3,2–4,8). Po zmianie założenia o brakujących danych: 3,8 pkt (3,1–4,5). | W obu wariantach cały przedział pozostaje powyżej umownej granicy 3 pkt. Wniosek jest stabilny przy tej jednej zmianie, nie przy wszystkich możliwych założeniach. |
+| SWN2 | Analiza podstawowa: 4,0 pkt (3,2–4,8). Wariant: 4,0 pkt (2,1–5,9). | Oszacowanie punktowe się nie zmieniło, ale drugi przedział obejmuje wartości poniżej granicy 3 pkt. Wniosek o wielkości efektu jest mniej pewny. |
+| SWN3 | Wariant podstawowy dotyczy wyniku po 4 tygodniach, a porównywany raport dotyczy wyłącznie wyniku po 12 tygodniach. | Jeżeli pytanie podstawowe dotyczyło 4 tygodni, wynik po 12 tygodniach opisuje inny punkt czasowy. Nie nazywaj różnicy skutkiem zmiany jednego założenia analizy. |
+| SWN4 | Dla tego samego wyniku porównano równocześnie inny model i inny sposób uwzględnienia brakujących danych. Wniosek zmienił się. | Zmiana dotyczy łącznie dwóch decyzji. Bez wariantów pośrednich nie przypisuj wpływu wyłącznie jednej z nich. |
+
+**Praca własna:** w [karcie SWN (CSV)](media/1_7_karta_stabilnosci_wniosku.csv) wypisz pytanie podstawowe, zmienioną decyzję, oszacowanie, przedział oraz zdanie, które chcesz utrzymać albo złagodzić. Próg 3 pkt jest umownym progiem ćwiczenia, nie parametrem klinicznym. Zbieżność wariantów nie usuwa wspólnego ryzyka błędu, a niezgodność jest informacją o niepewności, nie zachętą do opisania wyłącznie wygodniejszego wyniku.
+
+**Źródła metodyczne:** Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki AA. Cochrane Handbook, rozdz. 10, §10.14. Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration. BMJ. 2021;372:n160. Sprawdzono 8 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
