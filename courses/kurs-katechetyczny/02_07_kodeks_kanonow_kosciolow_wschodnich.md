@@ -874,6 +874,40 @@ Z zachowaniem kan. 1013 kan. 716 usilnie zaleca biskupom eparchialnym, w miarę 
 
 **Ćwiczenie:** [karta OIZ (CSV)](assets/02_07_karta_ofiary_i_intencji.csv). Przypisz do każdego zdania jedną kategorię: „dozwolenie z warunkiem”, „zalecenie” lub „obowiązek z zastrzeżeniem”. W OIZ4 powiedz, czego trzeba się dowiedzieć przed zastosowaniem norm innego Kościoła: o przynależności wiernego, treści aktualnej normy i o tym, czy ofiarodawca zaznaczył inną wolę. Parafrazę porównano z oficjalnym tekstem łacińskim 8 XII 2026. Nie ustalamy wysokości ofiary, rozliczeń ani praktyki konkretnej wspólnoty.
 
+<a id="dyspozycja-i-publiczny-charakter"></a>
+
+### 5.45. Dyspozycja do przyjęcia Eucharystii a sytuacja publiczna
+
+**Cel:** rozróżnij perspektywę osoby świadomej ciężkiego grzechu od osobnego przepisu dotyczącego niedopuszczenia do przyjęcia Eucharystii. [CCEO, kan. 711–712](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7].
+
+Kan. 711 dotyczy zarówno sprawowania Boskiej Liturgii, jak i przyjmowania Eucharystii przez osobę świadomą ciężkiego grzechu. Wyjątek wymaga zarazem poważnej racji i braku możliwości przyjęcia sakramentu pokuty. Wówczas kanon wymaga aktu żalu doskonałego, obejmującego postanowienie przystąpienia do tego sakramentu możliwie szybko. Kan. 712 odrębnie odnosi się do niedopuszczenia do przyjęcia Eucharystii osób, których niegodność ma charakter publiczny. Nie jest podstawą do publicznego wnioskowania o czyimś sumieniu z pogłosek ani do orzekania przez grupę katechetyczną.
+
+| Karta | Fikcyjna sytuacja | Kanon | Rozróżnienie |
+|---|---|---|---|
+| DCP1 | Fikcyjna notatka pomija warunek poważnej racji, bo chwilowo nie ma dostępu do spowiedzi. | 711 | Sam brak możliwości przyjęcia sakramentu pokuty nie spełnia obu warunków wyjątku. |
+| DCP2 | W streszczeniu oba warunki wyjątku są podane, ale pominięto zamiar przystąpienia do sakramentu pokuty. | 711 | Uzupełnij opis aktu żalu doskonałego o postanowienie możliwie szybkiego przystąpienia do sakramentu. |
+| DCP3 | Scenariusz używa kan. 711 wyłącznie w odniesieniu do uczestników, pomijając celebransa. | 711 | Zauważ, że przepis wymienia zarówno sprawowanie Boskiej Liturgii, jak i przyjmowanie Eucharystii. |
+| DCP4 | Autor utożsamia prywatne podejrzenie i powtarzaną pogłoskę z publicznym stanem przewidzianym w kanonie. | 712 | Nie rozstrzygaj na podstawie pogłoski. Rozpoznaj odrębny przedmiot normy i odsyłaj do właściwej posługi duszpasterskiej. |
+
+**Ćwiczenie:** [karta DCP (CSV)](assets/02_07_karta_dyspozycji_i_charakteru_publicznego.csv). W DCP1 i DCP2 wskaż, którego elementu brakuje. W DCP4 nie dopisuj faktów o osobie, tylko nazwij, czego tekst przepisu nie pozwala wywnioskować. Parafrazę porównano z oficjalnym tekstem łacińskim 8 XII 2026. Materiał nie jest przekładem urzędowym ani rozstrzygnięciem indywidualnym.
+
+<a id="pojednanie-i-czestotliwosc"></a>
+
+### 5.46. Pojednanie i częstotliwość przystępowania do pokuty
+
+**Cel:** odróżnij opis sakramentu i jego skutków od normy o przystępowaniu do niego. [CCEO, kan. 718–719](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7].
+
+Kan. 718 wiąże nawrócenie po chrzcie z prowadzeniem przez Ducha Świętego, żalem za grzechy i zamiarem nowego życia. Przez posługę kapłana, po wyznaniu grzechów i przyjęciu należnego zadośćuczynienia, wierni otrzymują przebaczenie od Boga oraz pojednanie z Kościołem. Kanon wskazuje też, że sakrament wspiera życie chrześcijańskie i przygotowuje do Eucharystii. Kan. 719 mówi o możliwie szybkim przyjęciu sakramentu przez osobę świadomą ciężkiego grzechu, a wszystkim wiernym usilnie zaleca częste przystępowanie, szczególnie w okresach postu i pokuty zachowywanych w ich własnym Kościele sui iuris.
+
+| Karta | Fikcyjna sytuacja | Kanon | Rozróżnienie |
+|---|---|---|---|
+| PCP1 | W szkicu pojednanie opisano wyłącznie jako poprawę samopoczucia po rozmowie. | 718 | Odróżnij możliwe przeżycie od przebaczenia od Boga i pojednania z Kościołem, o których mówi przepis. |
+| PCP2 | Materiały utożsamiają zadośćuczynienie z uzyskaniem przebaczenia własnym działaniem. | 718 | Zachowaj rozróżnienie: przebaczenie otrzymuje się od Boga; kanon opisuje również przyjęcie należnego zadośćuczynienia. |
+| PCP3 | Notatka zastępuje możliwie szybkie przystąpienie po ciężkim grzechu ogólną zachętą na okres postu. | 719 | Rozdziel wskazanie dotyczące świadomości ciężkiego grzechu od zalecenia częstego przystępowania skierowanego do wszystkich. |
+| PCP4 | Autor używa jednego kalendarza pokutnego jako normy dla wszystkich katolickich Kościołów wschodnich. | 719 | Przepis odwołuje się do okresów zachowywanych w swoim Kościele sui iuris; nie ustanawiaj wspólnego kalendarza. |
+
+**Ćwiczenie:** [karta PCP (CSV)](assets/02_07_karta_pojednania_i_czestotliwosci.csv). W PCP3 zapisz osobno adresata i treść obu zdań kanonu. Nie pytaj uczestników o ich osobiste doświadczenia ani o treść spowiedzi. Parafrazę porównano z oficjalnym tekstem łacińskim 8 XII 2026. Materiał nie jest przekładem urzędowym ani rozstrzygnięciem indywidualnym.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -884,7 +918,7 @@ Z zachowaniem kan. 1013 kan. 716 usilnie zaleca biskupom eparchialnym, w miarę 
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707 sprawdzono 8 XII 2026.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
