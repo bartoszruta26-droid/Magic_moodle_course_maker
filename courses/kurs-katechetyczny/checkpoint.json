@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-08T06:29:10.770Z",
+  "lastUpdatedUtc": "2026-12-08T07:38:25.300Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "dd7a9e5107b9902b0a73dea3dfb2e8ce9836188a",
+  "verifiedContentHead": "7caaa837843dbdc47f7c37f1b3e81fe87a9fcac7",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6.11",
@@ -99,18 +99,18 @@
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
       "2.7": {
-        "chars": 99649,
-        "beforeBibliography": 91489,
-        "tables": 30,
+        "chars": 102488,
+        "beforeBibliography": 94328,
+        "tables": 31,
         "mermaid": 3,
         "svg": 5,
         "gift": 20,
         "references": 24,
         "distinctSources": 22,
-        "cases": 39,
+        "cases": 43,
         "videos": 2,
         "optionalMediaPages": 1,
-        "state": "draft; §5.29; HTML/CSV and GIFT/XML 20/60 validated, independent review, playback and Moodle outstanding",
+        "state": "draft; §5.30; HTML/CSV and GIFT/XML 20/60 validated, independent review, playback and Moodle outstanding",
         "formationScenarios": 4,
         "educationScenarios": 4,
         "schoolStatusScenarios": 4,
@@ -124,7 +124,8 @@
         "censorAndReissueScenarios": 4,
         "publicWorshipScenarios": 4,
         "participationAndSacramentsScenarios": 4,
-        "liturgicalBookAndParticipationScenarios": 4
+        "liturgicalBookAndParticipationScenarios": 4,
+        "ordinaryAndNecessityBaptismScenarios": 4
       },
       "2.8": {
         "chars": 76361,
@@ -160,15 +161,15 @@
     },
     "contentCi": "not run for this revision",
     "giftValidatedBankScope": "2.7: 20 questions, 60 answer feedback",
-    "startedAtUtc": "2026-12-08T06:27:17.009Z",
-    "deadlineAtUtc": "2026-12-08T07:02:17.009Z",
+    "startedAtUtc": "2026-12-08T07:35:25.403Z",
+    "deadlineAtUtc": "2026-12-08T08:10:25.403Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1,
     "lessonLastVerified": {
       "0": "2",
       "1": ".",
       "2": "7",
-      "2.7": "2026-12-08T06:29:10.770Z"
+      "2.7": "2026-12-08T07:38:25.300Z"
     }
   },
   "next": [
@@ -185,7 +186,7 @@
     {
       "id": "KAT-02-07-DRAFT",
       "state": "READY",
-      "work": "§5.17: cztery sceny EU1–EU4 i karta odczytu kan. 627–630. Do sprawdzenia odtwarzanie/napisy, recenzja i Moodle; nie dubluj scenariuszy."
+      "work": "§5.30: cztery sceny SZC1–SZC4, kan. 675–677. Dalej: odrębna recenzja treści, przypięte CI i Moodle; nie dublować kart."
     },
     {
       "id": "KAT-02-06-NEXT",
@@ -280,7 +281,8 @@
     "bbbb4a8c79b88155696448849ab71e30542b256e",
     "caedbde779dca9d273fb4601fc7560ffda43298a",
     "abe0f1a14a9eb0817b5e3e99753c19a6be213466",
-    "dd7a9e5107b9902b0a73dea3dfb2e8ce9836188a"
+    "dd7a9e5107b9902b0a73dea3dfb2e8ce9836188a",
+    "7caaa837843dbdc47f7c37f1b3e81fe87a9fcac7"
   ],
   "references": [
     "course.md",
@@ -292,7 +294,7 @@
   "blobs": {
     "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "a7a1f24f647cc9266298092d1a283ca449b8b1ac",
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "90e2a30cf3172b919d7dd9ab468c30340ce1c5a7",
-    "courses/kurs-katechetyczny/course.md": "fee99cb475e5e59ba05a11ed70ca8e01813ece0b",
+    "courses/kurs-katechetyczny/course.md": "48c02c24fa3588c1189cddd9ff718948a79ad826",
     "courses/kurs-katechetyczny/assets/02_08_karta_bloni_1979.csv": "fb12907f063ce7706b31bdb30f0f5f6802174db5",
     "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "6f1dbd8433bfee599efd4c79d990d08c4e205df9",
     "courses/kurs-katechetyczny/assets/02_09_karta_decyzji_spolecznej.csv": "ab8cad7edc8c1da64f80032c3ed4e0c0fd8a82e4",
@@ -336,7 +338,7 @@
     "courses/kurs-katechetyczny/assets/02_05_karta_miejsca_liturgii.csv": "efa4f4c4eb2b11a7ac7de88b97993d9f782db30d",
     "courses/kurs-katechetyczny/assets/02_05_karta_prog_chrzest_pojednanie.csv": "6681f6ad034e55cbb11ef8450cc5f87d641f8e85",
     "courses/kurs-katechetyczny/assets/02_05_karta_jednosci_i_rytow.csv": "1dedf360ca9d30ffb335e231b77467683ea83310",
-    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "a053807437fa94a1a387fee0caa1c529205b8610",
+    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "3a6830a3f079adc8aaf33c4b296f58c5abd6cf8c",
     "courses/kurs-katechetyczny/assets/02_07_karta_wychowania_i_wsparcia.csv": "cdd9e801605be4f106ad0be433cd9dd0d8012a0c",
     "courses/kurs-katechetyczny/assets/02_07_karta_statusu_szkoly.csv": "ddcfb0e4a8369623c4b4cab57ccd89b344bf2549",
     "courses/kurs-katechetyczny/assets/02_07_karta_nadzoru_i_wizytacji.csv": "abb25b826a81b2098f41c75f95554bc4a5a9e4c3",
@@ -349,8 +351,9 @@
     "courses/kurs-katechetyczny/assets/02_07_karta_opinii_i_ponownego_wydania.csv": "4376f94877dff5b2d7b3f12513805c6c90eb0db5",
     "courses/kurs-katechetyczny/assets/02_07_karta_kultu_publicznego_i_prywatnego.csv": "145b5472588907554a5153637f2dcd5e8f91bd0b",
     "courses/kurs-katechetyczny/assets/02_07_karta_udzialu_i_sakramentow.csv": "5202eaf31f9858027860cd6d4bfc94f68b52b226",
-    "courses/kurs-katechetyczny/assets/02_07_karta_udzialu_i_ksieg_liturgicznych.csv": "6951ce67805717404210cd1c9cc285445dd6b99f"
+    "courses/kurs-katechetyczny/assets/02_07_karta_udzialu_i_ksieg_liturgicznych.csv": "6951ce67805717404210cd1c9cc285445dd6b99f",
+    "courses/kurs-katechetyczny/assets/02_07_karta_szafarza_chrztu.csv": "25c15ecb13ca9738ae716c3e1ea68153f2def532"
   },
-  "operationKey": "katecheza:2026-12-08T06:30Z:CCEO-673-674",
+  "operationKey": "katecheza:2026-12-08T07:30Z:CCEO-675-677",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
