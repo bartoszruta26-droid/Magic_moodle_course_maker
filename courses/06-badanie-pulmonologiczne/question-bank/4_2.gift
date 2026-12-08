@@ -45,3 +45,15 @@
 ~Po leku FVC ma stopień U, bo wcześniej było A.#Stopień U wymaga co najmniej jednej użytecznej wartości w ocenianym zestawie.
 ~Stopień A sprzed leku obowiązuje również po leku.#Oceny nie przenosi się między zestawami.
 }
+
+::ZFE-01::Dla manewrów o FVC 2,40 l i 3,20 l użyto FEF₂₅–₇₅. Co wynika z definicji odcinka? {
+=Granice wydmuchanej objętości mogą być różne, bo zależą od FVC manewru.#Te same ułamki różnych FVC wyznaczają inne wartości w litrach.
+~Odcinek to zawsze 0,25 do 0,75 l.#Zapis dotyczy ułamków FVC, nie stałych objętości.
+~Oba odcinki są tym samym procentem wartości należnej FVC.#Granice wynikają z FVC danego manewru.
+}
+
+::ZFE-02::FEF₂₅–₇₅ jest niski, a FEV₁/FVC nie jest poniżej LLN. Który zapis jest właściwy? {
+=Opisać wartości oddzielnie; sam niski FEF₂₅–₇₅ nie rozpoznaje choroby małych dróg oddechowych.#Ten przepływ jest nieswoisty i zależy od jakości manewru.
+~Rozpoznać chorobę małych dróg oddechowych na podstawie FEF₂₅–₇₅.#Sam parametr nie potwierdza rozpoznania.
+~Wykluczyć wszystkie choroby układu oddechowego na podstawie ilorazu.#Iloraz nie odpowiada na wszystkie pytania kliniczne.
+}

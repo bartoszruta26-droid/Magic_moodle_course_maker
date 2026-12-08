@@ -101,6 +101,23 @@ Jeżeli pracownia opisuje przedwczesne zakończenie po pierwszej sekundzie, FVC 
 
 **Ćwiczenie:** [karta zakończenia wydechu (CSV)](materialy/4_2_karta_zakonczenia_wydechu.csv). Dla KW2 zapisz osobno, co można powiedzieć o FVC i czego potrzeba do oceny FEV₁. Dla KW4 wskaż, jakiej informacji brakuje, bez samodzielnego klasyfikowania manewru. Nie przeprowadzaj prób na uczestnikach ani nie formułuj rozpoznania z samej oceny technicznej. Źródło [1], odczyt 7 XII 2026.
 
+<a id="zakres-fef-a-fvc"></a>
+
+### 4.2.E. FEF₂₅–₇₅: to samo oznaczenie, nie zawsze ten sam zakres objętości
+
+**Cel ćwiczenia:** rozpoznaj, czego dotyczy średni przepływ w środkowej połowie wymuszonego wydechu i dlaczego nie zastępuje FEV₁/FVC. Liczby 25 i 75 wyznaczają punkty jako ułamki **FVC danego manewru**, a nie procent wartości należnej. ATS/ERS [1] zwraca uwagę na zależność wyniku od jakości FVC i wysiłku. Według standardu interpretacyjnego [2] przepływ ten jest zmienny i nieswoisty; niska wartość sama nie rozpoznaje choroby małych dróg oddechowych.
+
+Pracuj na [karcie ćwiczeń CSV](materialy/4_2_karta_zakresu_fef.csv). Przed porównaniem odnotuj rodzaj zestawu prób, FVC manewrów, ocenę jakości i źródło etykiety odniesienia. Obliczone niżej punkty opisują **objętość wydmuchaną od początku danego wydechu**; nie dowodzą, że porównano ten sam zakres bezwzględnych objętości płuc.
+
+| Karta | Dane fikcyjne | Wniosek do omówienia |
+|---|---|---|
+| ZFE1 | W manewrze A FVC wynosi 2,40 l, w B 3,20 l. | Zakres 25–75% to odpowiednio 0,60–1,80 l oraz 0,80–2,40 l. Sama nazwa wskaźnika nie oznacza identycznych granic. |
+| ZFE2 | Po podaniu leku FEF₂₅–₇₅ wzrósł, zmieniła się też FVC. | Zapisz osobno zmianę obu wartości i warunki pomiaru. Nie uznawaj wzrostu samego FEF₂₅–₇₅ za dowód dodatniej odpowiedzi; jest to inne pytanie niż interpretacja standardowych parametrów próby. |
+| ZFE3 | FEF₂₅–₇₅ poniżej zakresu odniesienia, FEV₁/FVC nie poniżej LLN. | Opisz parametry oddzielnie. Niski FEF₂₅–₇₅ sam nie pozwala ustalić wzorca obturacyjnego ani rozpoznać choroby małych dróg oddechowych. Prawidłowy iloraz nie wyklucza wszystkich chorób układu oddechowego. |
+| ZFE4 | Raport wyświetla FEF₂₅–₇₅, ale operator opisał nieakceptowalną FVC bez możliwości oceny jej wiarygodności. | Zaznacz ograniczenie jakości; wyświetlenie liczby nie jest potwierdzeniem ważności pomiaru. |
+
+Ćwiczenie korzysta z międzynarodowych standardów ATS/ERS [1–2]. Nie służy kwalifikowaniu do badania ani samodzielnemu rozpoznawaniu chorób.
+
 ## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
 
 Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.
