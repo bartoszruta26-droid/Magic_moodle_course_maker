@@ -727,6 +727,21 @@ W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apos
 
 **Ćwiczenie:** uzupełnij [kartę ZWC (CSV)](assets/02_07_karta_zawiadomienia_i_wpisu_chryzmacji.csv). W ZWC2 zapisz, które zdarzenie potwierdzono i jakiej informacji nadal brakuje. W ZWC3 nazwij problem z dokumentacją bez orzekania o sakramencie. To parafraza dydaktyczna; w rzeczywistej sprawie księgi i świadectwa obsługuje właściwa władza kościelna.
 
+<a id="celebracja-a-uczestnictwo-w-liturgii"></a>
+
+### 5.37. Boska Liturgia: celebrowanie, posługa i czynne uczestnictwo
+
+**Cel:** rozpoznaj, co w opisie liturgii oznacza władzę celebrowania, co właściwą posługę, a co czynne uczestnictwo wiernych. [CCEO, kan. 699 §§1–3](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf#page=1204) [7] przypisuje władzę celebrowania Boskiej Liturgii biskupom i prezbiterom. Odrębnie wymienia udział diakonów poprzez właściwą im posługę według ksiąg liturgicznych. Udział innych wiernych opisuje w związku z chrztem i chryzmacją, w sposób określony w księgach liturgicznych lub prawie partykularnym. Przyjęcie Ciała i Krwi Pańskiej z tej samej Ofiary jest tu opisane jako pełniejszy udział, nie jako podstawa utożsamienia uczestnika z celebransem.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| RBL1 | W opisie diakon podejmuje właściwą mu posługę. Uczeń nazywa go z tego powodu celebransem Eucharystii. | Kan. 699 §§1–2 odróżnia władzę celebrowania od własnej posługi diakona. |
+| RBL2 | Katecheta twierdzi, że tylko osoby pełniące odrębną funkcję są czynnymi uczestnikami liturgii. | Kan. 699 §3 opisuje czynny udział pozostałych wiernych. Widoczna funkcja nie jest jedyną miarą udziału. |
+| RBL3 | Ktoś odczytuje „pełniej” przy przyjęciu Eucharystii jako stwierdzenie, że bez przyjęcia nie ma żadnego udziału. | Paragraf 3 mówi o czynnym uczestnictwie i o pełniejszym udziale. Nie utożsamia obu określeń. |
+| RBL4 | Uczestnik kopiuje opis szczegółowej posługi z innego Kościoła sui iuris i przypisuje go wszystkim. | Dla konkretnej formy sprawdź właściwe księgi lub prawo partykularne. Ogólne rozróżnienie ról nie ujednolica obrzędów. |
+
+**Ćwiczenie:** uzupełnij [kartę RBL (CSV)](assets/02_07_karta_rol_w_boskiej_liturgii.csv). W RBL1 nazwij dwie różne role, a w RBL3 przepisz zdanie tak, aby pozostawić sens słowa „pełniej”. Parafraza ma charakter dydaktyczny. Nie rozstrzyga, czy konkretna osoba może przyjąć sakrament ani jak ma wykonać czynność liturgiczną.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -737,7 +752,7 @@ W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apos
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuł XV](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694 i 696 §§1–3 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuł XV](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3 i 699 §§1–3 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
