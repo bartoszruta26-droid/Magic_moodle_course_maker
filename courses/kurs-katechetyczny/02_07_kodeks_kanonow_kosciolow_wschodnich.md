@@ -574,6 +574,24 @@ W kan. 668 §1 kult publiczny oznacza kult sprawowany **w imieniu Kościoła**, 
 
 **Ćwiczenie:** uzupełnij [kartę kultu publicznego i prywatnego (CSV)](assets/02_07_karta_kultu_publicznego_i_prywatnego.csv). Zapisz osobno jawność, działanie w imieniu Kościoła, podstawę wyznaczenia i zatwierdzenie aktu. To ćwiczenie z lektury kodeksu, nie ocena ważności żadnej rzeczywistej celebracji.
 
+
+<a id="udzial-w-kulcie-a-sakramenty"></a>
+
+### 5.28. Udział w kulcie nie jest tym samym co przyjęcie sakramentu
+
+[CCEO, kan. 670–671](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) rozdziela obecność i udział katolików w kulcie innych chrześcijan od sprawowania i przyjmowania sakramentów. W kan. 670 §1 chodzi o słuszną przyczynę i zachowanie norm biskupa eparchialnego lub wyższej władzy, z uwzględnieniem stopnia komunii. §2 dotyczy innej decyzji: biskup eparchialny może w określonych warunkach i zgodnie z prawem partykularnym zezwolić na użycie katolickiego miejsca przez innych chrześcijan. Takie zezwolenie nie rozstrzyga kwestii sakramentów.
+
+W kan. 671 §1 zasadą jest udzielanie i przyjmowanie sakramentów w obrębie komunii katolickiej. §§2–4 określają odrębne warunki dotyczące pokuty, Eucharystii i namaszczenia chorych. Czytaj je z uwzględnieniem kierunku prośby: katolik zwraca się do ministra niekatolickiego (§2), wierny wschodniego Kościoła pozostającego poza pełną komunią prosi ministra katolickiego (§3) albo prosi inny chrześcijanin poza pełną komunią (§4). Nie przenoś automatycznie warunków z jednego paragrafu na drugi.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| USK1 | Katolik chce być obecny na nabożeństwie innej wspólnoty chrześcijańskiej. Zaproszenie milczy o sakramentach. | Odczytaj kan. 670 §1 i normy właściwej władzy dla udziału w kulcie. Samo zaproszenie nie dowodzi dopuszczalności przyjęcia sakramentu. |
+| USK2 | Katolik pyta o przyjęcie sakramentu od ministra niekatolickiego, bo nie może dotrzeć do ministra katolickiego. | Sam brak dostępu nie wystarcza. W §2 sprawdź m.in. konieczność lub rzeczywisty pożytek duchowy, ważność danego sakramentu w tym Kościele i unikanie niebezpieczeństwa błędu lub indyferentyzmu. |
+| USK3 | Wierny wschodniego Kościoła poza pełną komunią sam prosi katolickiego ministra o jeden z wymienionych sakramentów. | Zacznij od §3: dobrowolna prośba i należyte usposobienie nie są tym samym co samo uczestnictwo w nabożeństwie. Nie dopisuj warunku niebezpieczeństwa śmierci z §4. |
+| USK4 | Inny chrześcijanin poza pełną komunią nie ma dostępu do posługującego we własnej wspólnocie. | §4 wymaga także m.in. niebezpieczeństwa śmierci lub innej poważnej konieczności ocenionej przez właściwą władzę, dobrowolnej prośby, odpowiedniego wyznania wiary w dany sakrament i należytego usposobienia. Brak jednego faktu nie jest podstawą do samodzielnego rozstrzygnięcia. |
+
+**Ćwiczenie:** uzupełnij [kartę udziału w kulcie i sakramentów (CSV)](assets/02_07_karta_udzialu_i_sakramentow.csv). Zapisz rodzaj prośby, kierunek, odpowiedni paragraf i braki. Uwzględnij §5, gdy analizujesz stanowienie norm partykularnych. To dydaktyczna parafraza łacińskiego tekstu, nie decyzja dotycząca rzeczywistej osoby ani wykładnia prawa państwowego.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
