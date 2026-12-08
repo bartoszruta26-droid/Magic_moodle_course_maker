@@ -838,6 +838,25 @@ W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apos
 
 **Ćwiczenie:** [karta PUE (CSV)](assets/02_07_karta_pouczenia_i_udzielania.csv). Dla każdej sytuacji wskaż przepis, adresata oraz to, czego trzeba szukać w normie właściwego Kościoła. Tekst łaciński i [druk urzędowy AAS 82 (1990), s. 1205](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf#page=1205) porównano 8 XII 2026. To parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy konkretnej osoby.
 
+<a id="udzielanie-i-przechowywanie-eucharystii"></a>
+
+### 5.43. Udzielanie, przygotowanie i przechowywanie Eucharystii
+
+**Cel:** nie używaj przepisu o przechowywaniu Eucharystii jako odpowiedzi na pytanie o warunki jej udzielania lub o przygotowanie wiernych. [CCEO, kan. 713–714](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] porządkuje trzy odrębne kwestie.
+
+1. **Kan. 713 §1:** Eucharystii udziela się podczas Boskiej Liturgii, chyba że słuszna przyczyna przemawia za innym rozwiązaniem.
+2. **Kan. 713 §2:** w kwestii przygotowania przez post, modlitwy i inne czynności wierni zachowują wiernie normy Kościoła sui iuris, do którego są przypisani, również poza jego terytorium, o ile to możliwe.
+3. **Kan. 714 §§1–2:** w kościołach, w których odbywa się kult publiczny i przynajmniej niekiedy w miesiącu sprawowana jest Boska Liturgia, Eucharystię przechowuje się zwłaszcza dla chorych, z zachowaniem przepisów własnych ksiąg liturgicznych i z najwyższą czcią. Przechowywanie podlega nadzorowi i kierownictwu miejscowego hierarchy.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| UPE1 | Materiał szkoleniowy mówi, że Eucharystii w obrządkach wschodnich nie wolno udzielić poza Boską Liturgią w żadnej sytuacji. | Kan. 713 §1 podaje zasadę udzielania podczas Boskiej Liturgii i dopuszcza inną sytuację ze słusznej przyczyny. Nie rozstrzygaj tu, czy konkretna sytuacja spełnia ten warunek. |
+| UPE2 | Autor materiału zakłada, że wyjazd poza obszar własnego Kościoła zawsze zwalnia wiernego z jego norm przygotowania. | Kan. 713 §2 odnosi zachowanie norm także do pobytu poza terytorium, o ile jest to możliwe. To nie ujednolicenie praktyk różnych Kościołów. |
+| UPE3 | Opis miejsca uwzględnia publiczny kult, ale nie podaje, jak często odprawia się tam Boską Liturgię. | Kan. 714 §1 wymienia oba elementy. Zaznacz, że brakuje informacji o częstotliwości; nie uzupełniaj jej przez domysł. |
+| UPE4 | W notatce „głównie dla chorych” zamieniono na „wyłącznie dla chorych”, a nadzór przypisano osobie wybranej przez grupę. | Kan. 714 §1 wskazuje chorych w szczególności, nie wyłącznie. Zgodnie z §2 nadzór i kierownictwo należą do miejscowego hierarchy. |
+
+**Ćwiczenie:** [karta UPE (CSV)](assets/02_07_karta_udzielania_i_przechowywania.csv). Nazwij przedmiot przepisu, wskaż warunek, a przy braku danych zostaw pytanie otwarte. Parafrazę porównano z tekstem łacińskim 8 XII 2026. Nie jest to urzędowy przekład ani rozstrzygnięcie sprawy konkretnej wspólnoty.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
