@@ -1,0 +1,5 @@
+"id","sytuacja_fikcyjna","granica_wniosku"
+"GAG1","Podczas stosowania empagliflozyny pasek wykazuje obecność glukozy w moczu. Brakuje porównywalnych oznaczeń glikemii.","Glukozuria może odzwierciedlać działanie leku. Nie jest wystarczającym dowodem pogorszenia wyrównania glikemii ani sama w sobie dowodem błędu paska."
+"GAG2","Raport opisuje niższy 1,5-AG, a w dokumentacji przy tym pobraniu odnotowano stosowanie inhibitora SGLT2.","Niski 1,5-AG w tym kontekście nie pozwala ustalić nasilenia skoków glikemii. Zapisz ograniczenie przy interpretacji, nie jako błąd laboratorium."
+"GAG3","Porównano 1,5-AG sprzed włączenia leku i z okresu jego stosowania. Stan ekspozycji nie widnieje w wykresie.","Odnotuj zmianę warunków pomiaru. Spadek wskaźnika nie jest samodzielnym dowodem pogorszenia glikemii."
+"GAG4","Dodatnią glukozurię i niski 1,5-AG potraktowano jako dwa niezależne potwierdzenia nieprawidłowej kontroli glikemii u osoby przyjmującej inhibitor SGLT2.","Nie sumuj ich jak niezależnych potwierdzeń. Obie interpretacje ogranicza ten sam kontekst farmakologiczny."

@@ -572,6 +572,21 @@ Możliwe przyczyny:
 
 U osoby leczonej inhibitorem SGLT2 glukozuria może występować mimo glikemii, która nie jest znacznie zwiększona. Nie wolno zatem interpretować dodatniego paska na glukozę jako samodzielnego dowodu niewyrównanej cukrzycy. Z kolei ujemny wynik glukozy w moczu nie wyklucza cukrzycy.
 
+<a id="glukozuria-i-anhydroglucitol"></a>
+
+#### 11.1.1. Glukozuria i 1,5-AG: dwa wyniki, wspólne ograniczenie
+
+**Cel:** rozdziel wykrycie glukozy w moczu od użycia wyniku do oceny wyrównania glikemii. W amerykańskiej [informacji o empagliflozynie, sekcja 7](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565) opisano dwa odrębne ograniczenia przy inhibitorach SGLT2: zwiększone wydalanie glukozy z moczem utrudnia wykorzystanie glukozurii jako wskaźnika wyrównania glikemii, a oznaczenie 1,5-anhydroglucitolu (1,5-AG) również nie jest wtedy wiarygodnym wskaźnikiem tego celu. Ograniczona interpretacja kliniczna nie jest dowodem błędnego pomiaru analitycznego.
+
+| Karta | Fikcyjna sytuacja | Granica wniosku |
+|---|---|---|
+| GAG1 | Podczas stosowania empagliflozyny pasek wykazuje obecność glukozy w moczu. Brakuje porównywalnych oznaczeń glikemii. | Glukozuria może odzwierciedlać działanie leku. Nie jest wystarczającym dowodem pogorszenia wyrównania glikemii ani sama w sobie dowodem błędu paska. |
+| GAG2 | Raport opisuje niższy 1,5-AG, a w dokumentacji przy tym pobraniu odnotowano stosowanie inhibitora SGLT2. | Niski 1,5-AG w tym kontekście nie pozwala ustalić nasilenia skoków glikemii. Zapisz ograniczenie przy interpretacji, nie jako błąd laboratorium. |
+| GAG3 | Porównano 1,5-AG sprzed włączenia leku i z okresu jego stosowania. Stan ekspozycji nie widnieje w wykresie. | Odnotuj zmianę warunków pomiaru. Spadek wskaźnika nie jest samodzielnym dowodem pogorszenia glikemii. |
+| GAG4 | Dodatnią glukozurię i niski 1,5-AG potraktowano jako dwa niezależne potwierdzenia nieprawidłowej kontroli glikemii u osoby przyjmującej inhibitor SGLT2. | Nie sumuj ich jak niezależnych potwierdzeń. Obie interpretacje ogranicza ten sam kontekst farmakologiczny. |
+
+**Ćwiczenie:** [karta GAG (CSV)](materialy/4_4_karta_glukozurii_i_15ag.csv). Nazwij parametr, materiał, datę, udokumentowaną ekspozycję na lek i wniosek, którego sam wynik nie uzasadnia. Przypadki nie mają progów terapeutycznych i nie stanowią wskazówki do zmiany przyjmowania leku. Źródło: National Library of Medicine (US). DailyMed: JARDIANCE, empagliflozin; prescribing information, section 7. Sprawdzono 8 XII 2026. Amerykańska informacja służy objaśnieniu ograniczeń oznaczeń, nie zastępuje lokalnej charakterystyki produktu ani oceny klinicznej.
+
 ### 11.2. Ketonuria
 
 Paski do badania ketonów w moczu wykorzystują zwykle reakcję nitroprusydkową, która wykrywa przede wszystkim acetooctan. Nie mierzy bezpośrednio beta-hydroksymaślanu, który jest głównym krążącym ciałem ketonowym w cukrzycowej kwasicy ketonowej.
