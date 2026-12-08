@@ -11,6 +11,7 @@ from typing import Any
 from urllib.parse import unquote, urlsplit
 
 from .activity_urls import normalize_activity_url
+from .book_options import is_book_numbering
 from .gift import LEGACY_MED10_COURSE, GiftParseError, parse_gift, validate_question_bank
 from .io_utils import atomic_write_text
 from .models import Course
@@ -619,7 +620,7 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
                         "files": chapter_files,
                     })
                 numbering = activity.resource.get("numbering", 1)
-                if isinstance(numbering, bool) or not isinstance(numbering, int) or numbering not in {0, 1, 2, 3}:
+                if not is_book_numbering(numbering):
                     warnings.append(f"Książka '{activity.name}': numbering musi mieć wartość 0, 1, 2 lub 3.")
                     continue
                 if len(planned_chapters) != len(chapters):

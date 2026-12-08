@@ -1594,3 +1594,40 @@ def test_url_export_matches_planner_without_rewriting_source_or_replacing_last_m
         with pytest.raises(ValueError, match="bezwzględny adres HTTP lub HTTPS"):
             export_course_json(course_with_typo, output)
         assert output.read_bytes() == original
+
+
+def test_book_numbering_matches_local_publish_plan_without_replacing_last_manifest(tmp_path):
+    import pytest
+    import yaml
+
+    from magic_moodle.moodle_publish import build_publish_plan
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    config = book / "book.yaml"
+    output = tmp_path / "manifest.json"
+
+    def prepare(fields):
+        book_data = {"chapters": [{"title": "Rozdział", "content": "<p>Syntetyczna treść.</p>"}]}
+        config.write_text(yaml.safe_dump({"book": {**book_data, **fields}}), encoding="utf-8")
+        return load_course(source)
+
+    for value in (0, 1, 2, 3):
+        course = prepare({"numbering": value})
+        assert course_manifest(course)["sections"][0]["activities"][0]["resource"]["numbering"] == value
+        assert build_publish_plan(course, 1).activities[0]["numbering"] == value
+    default = prepare({})
+    export_course_json(default, output)
+    original = output.read_bytes()
+    assert "numbering" not in json.loads(original)["sections"][0]["activities"][0]["resource"]
+    assert build_publish_plan(default, 1).activities[0]["numbering"] == 1
+
+    for value in (-1, 4, True, 1.0, "2", None):
+        invalid = prepare({"numbering": value})
+        plan = build_publish_plan(invalid, 1)
+        assert not plan.activities
+        assert any("numbering musi mieć wartość 0, 1, 2 lub 3" in text for text in plan.warnings)
+        with pytest.raises(ValueError, match="numbering musi mieć wartość 0, 1, 2 lub 3"):
+            export_course_json(invalid, output)
+        assert output.read_bytes() == original

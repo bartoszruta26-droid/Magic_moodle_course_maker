@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any
 
 from .activity_urls import normalize_activity_url
+from .book_options import is_book_numbering
 from .gift import GiftParseError, LEGACY_MED10_COURSE, parse_gift
 from .io_utils import atomic_write_text
 from .models import Activity, Course, Section
@@ -47,6 +48,9 @@ def _json_value(value: Any) -> Any:
 def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
     """Refuse partial snapshots of learning material."""
     if activity.kind == "book":
+        numbering = activity.resource.get("numbering", 1)
+        if not is_book_numbering(numbering):
+            raise ValueError(f"Książka {activity.ref!r}: numbering musi mieć wartość 0, 1, 2 lub 3.")
         chapters = activity.resource.get("chapters")
         if not isinstance(chapters, list) or not chapters:
             raise ValueError(f"Książka {activity.ref!r}: brak listy rozdziałów do eksportu.")
