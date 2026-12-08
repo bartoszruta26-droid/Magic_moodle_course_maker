@@ -540,6 +540,23 @@ Kan. 661 rozróżnia licencję wyrażoną samym *imprimatur*, aprobatę oraz dod
 
 **Ćwiczenie:** uzupełnij [kartę zakresu zgody wydawniczej (CSV)](assets/02_07_karta_zakresu_zgody_wydawniczej.csv). Osobno wpisz rodzaj dokumentu, wydanie, miejsce użycia i brakujący dowód. Przykłady nie rozstrzygają ważności żadnej rzeczywistej publikacji ani kompetencji w konkretnej eparchii.
 
+<a id="opinia-decyzja-i-ponowne-wydanie"></a>
+
+### 5.26. Co jest opinią, decyzją i zezwoleniem na ponowne wydanie?
+
+[CCEO, kan. 664–666](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) rozróżnia kontrolę treści książki, odpowiedzialność za dobór materiałów oraz ochronę dzieła autora i tekstów urzędowych. Kan. 664 pozwala hierarsze miejsca powierzyć ocenę cenzorom. Wydają oni pisemną opinię, kierując się nauką katolicką podawaną przez autentyczne Magisterium, bez względu na osoby. Przychylna opinia nie udziela jeszcze licencji ani aprobaty. Hierarcha podejmuje decyzję według roztropnego osądu i podaje swoje imię przy udzieleniu zgody; przy odmowie przekazuje autorowi jej powody.
+
+Kan. 665 rozróżnia materiały eksponowane, sprzedawane i rozprowadzane w kościołach od widowisk pod patronatem. Do odpowiedzialnych za dobór tych ostatnich należą proboszczowie, rektorzy kościołów i kierujący szkołami katolickimi. Kan. 666 chroni zarówno osobisty, jak i majątkowy wymiar twórczości. Ponowne wydanie tekstów ustaw lub aktów urzędowych władzy kościelnej czy ich autentycznych zbiorów wymaga licencji tej władzy albo władzy wyższej i zachowania określonych przez nią warunków. Normy bardziej szczegółowe należą do prawa partykularnego danego Kościoła *sui iuris*, przy zachowaniu świeckich przepisów o prawach autora. Ani opinia cenzora, ani wskazanie publicznego źródła nie rozstrzyga tych kwestii.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| OPW1 | Redaktor ma przychylną opinię cenzora bez własnej decyzji hierarchy. | Samą opinię odnotuj jako opinię. Nie przedstawiaj jej jako licencji lub aprobaty. |
+| OPW2 | Wydawca po odmowie pyta, czy autor może poznać jej przyczyny. | Rozróżnij decyzję od opinii. Kan. 664 §3 przewiduje przekazanie autorowi powodów odmowy. |
+| OPW3 | Szkoła katolicka rozważa objęcie patronatem widowiska, którego nie organizuje w kościele. | Sprawdź odpowiedzialność za dobór przedsięwzięcia pod patronatem zgodnie z kan. 665 §2, zamiast sprowadzać sprawę do sprzedaży książek w kościele. |
+| OPW4 | Zespół zamierza ponownie wydać autentyczny zbiór aktów eparchii. Ma kopię tekstu, lecz nie ma licencji. | Ustal właściwą władzę i warunki zgodnie z kan. 666 §2. Oddziel kościelne zezwolenie od ewentualnych wymogów prawa świeckiego. |
+
+**Ćwiczenie:** uzupełnij [kartę opinii i ponownego wydania (CSV)](assets/02_07_karta_opinii_i_ponownego_wydania.csv). Dla każdego przypadku nazwij dokument, właściwy podmiot i brakującą informację. Fikcyjne przykłady nie rozstrzygają praw autorskich ani uprawnień do rzeczywistej publikacji.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
