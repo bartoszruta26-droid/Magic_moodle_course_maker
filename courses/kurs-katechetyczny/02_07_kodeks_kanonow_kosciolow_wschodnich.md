@@ -742,6 +742,25 @@ W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apos
 
 **Ćwiczenie:** uzupełnij [kartę RBL (CSV)](assets/02_07_karta_rol_w_boskiej_liturgii.csv). W RBL1 nazwij dwie różne role, a w RBL3 przepisz zdanie tak, aby pozostawić sens słowa „pełniej”. Parafraza ma charakter dydaktyczny. Nie rozstrzyga, czy konkretna osoba może przyjąć sakrament ani jak ma wykonać czynność liturgiczną.
 
+<a id="celebracja-indywidualna-i-koncelebracja"></a>
+
+### 5.38. Celebracja indywidualna i koncelebracja: trzy odrębne pytania
+
+**Cel:** odróżnij kryterium duszpasterskie, ograniczenie jednoczesnej celebracji w tym samym miejscu i warunki koncelebracji między duchownymi różnych katolickich Kościołów sui iuris. [CCEO, kan. 700 §§1–2 i 701](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf#page=1204) [7] rozwija rozróżnienie ról z §5.37, ale reguluje inną kwestię: formę celebrowania przez uprawnionych duchownych.
+
+- **Wybór formy:** kan. 700 §1 każe brać pod uwagę przede wszystkim potrzeby duszpasterskie wiernych. §2 zachęca, by w miarę możliwości prezbiterzy celebrowali wspólnie pod przewodnictwem biskupa albo z innym prezbiterem, aby ukazać jedność kapłaństwa i Ofiary. Prawo do indywidualnego celebrowania pozostaje, ale nie w tym samym czasie, w którym w tym samym kościele odbywa się koncelebracja.
+- **Różne katolickie Kościoły sui iuris:** kan. 701 przewiduje słuszną przyczynę i zezwolenie biskupa eparchialnego. Wszyscy przestrzegają ksiąg liturgicznych pierwszego celebransa; należy unikać mieszania obrzędów, a zachowanie szat i oznak własnego Kościoła jest pożądane. Nie utożsamiaj zachowania własnych szat z dowolnością wyboru ksiąg.
+- **Granica:** kan. 701 nie jest ogólną podstawą do koncelebracji z duchownymi spoza pełnej komunii katolickiej. Katecheza porządkuje odczyt kanonów i nie wydaje zezwoleń w konkretnych sytuacjach.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| PWK1 | Organizator mówi, że koncelebracja ma być wybrana niezależnie od potrzeb wiernych. | Wskaż §1 i potrzebę uwzględnienia wiernych; zachęta z §2 nie usuwa kryterium duszpasterskiego. |
+| PWK2 | W tym samym kościele i czasie odbywa się koncelebracja. Ktoś powołuje się na zachowane prawo do odrębnej celebracji. | Zapisz oba warunki z §2 razem: to samo miejsce i ten sam czas. Nie wyprowadź ogólnego zakazu celebracji indywidualnej. |
+| PWK3 | Duchowni dwóch katolickich Kościołów sui iuris mają słuszną przyczynę i ustalili wspólne księgi, ale nie potwierdzili zezwolenia. | Sama przyczyna i porządek obrzędu nie zastępują zezwolenia biskupa eparchialnego. |
+| PWK4 | Jest zezwolenie; uczestnicy chcą zachować własne szaty i dowolnie łączyć teksty z dwóch ksiąg. | Odróżnij pożądane zachowanie własnych szat i oznak od wymogu ksiąg pierwszego celebransa i unikania synkretyzmu. |
+
+**Ćwiczenie:** [karta PWK (CSV)](assets/02_07_karta_warunkow_koncelebracji.csv). W PWK2 wskaż oba warunki ograniczenia. W PWK3 i PWK4 oddziel podstawę i zezwolenie od porządku sprawowania liturgii. To dydaktyczna parafraza przepisu; wątpliwości praktyczne rozstrzyga właściwa władza kościelna.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -752,7 +771,7 @@ W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apos
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuł XV](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3 i 699 §§1–3 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2 i 701 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
