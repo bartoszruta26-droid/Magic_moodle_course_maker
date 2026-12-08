@@ -116,6 +116,21 @@ W [karcie metryki przygotowania (CSV)](materialy/4_3_karta_metryki_przygotowania
 **Ćwiczenie:** uzupełnij [kartę PCR (CSV)](materialy/4_3_karta_punktow_odniesienia_czasu.csv), a następnie sprawdź rozróżnienie w [pytaniach GIFT](question-bank/4_3.gift). Zapisz zdarzenie początkowe, końcowe i źródło godziny. Jeżeli w eksporcie jest tylko „czas 22 min” bez nazwy pola lub definicji, nie przypisuj mu punktu początkowego przez domysł. Pokazane godziny są fikcyjne. Nie oznaczają zalecanego odstępu ani nie rozstrzygają jakości manewru, odpowiedzi rozkurczowej lub dalszego postępowania. Odczyt źródła: 8 XII 2026.
 
 
+<a id="data-manewru-a-sesja"></a>
+
+### 6.3. Data manewru a data wydruku i tożsamość sesji
+
+**Cel:** odtwórz chronologię manewrów bez łączenia pomiarów z różnych sesji. [ATS/ERS 2019, „Reporting”](https://www.aarc.org/wp-content/uploads/2026/06/ers-ats-standardization-of-spirometry.pdf#page=13) [1] wymaga rejestrowania daty i czasu każdego manewru. Godzina wykonania pomaga zweryfikować przypisanie do serii przed i po leku, ale nie zastępuje potwierdzenia sesji, etykiety serii i źródła danych. W porównaniu odrębnych badań pora dnia może mieć znaczenie. Nie jest jednak podstawą do samodzielnej korekty wyniku według stałego procentu.
+
+| Karta | Fikcyjna sytuacja | Co można odczytać | Granica wniosku |
+| --- | --- | --- | --- |
+| DMR1 | Eksport pokazuje „przed 09:00” z 4 grudnia i „po 09:20” z 5 grudnia; są to różne sesje. | Godziny pozornie dzieli 20 minut, ale pomiary dzieli data i sesja. | Nie zestawiaj tych manewrów jako jednej próby. |
+| DMR2 | Wydruk utworzono o 12:00. W sesji A manewr wykonano o 08:53, co potwierdza rejestr aparatu. | 12:00 to czas utworzenia wydruku, 08:53 to czas wykonania manewru. | Do odtworzenia kolejności użyj godziny wykonania. |
+| DMR3 | Dwa wiersze mają datę 7 grudnia i godzinę 10:06 podaną z dokładnością do minuty. Brak kolejności, identyfikatora oraz informacji o serii. | Zapis czasu nie rozróżnia pomiarów. | Nie nadawaj etykiet „przed” i „po” na podstawie kolejności w tabeli. |
+| DMR4 | Niezależne badania z 2 i 6 grudnia wykonano o 08:15 i 15:10. Raport nie zawiera porównywalnego opisu warunków. | Godzina badania różni się. To informacja o warunkach porównania. | Nie przypisuj różnicy wyłącznie porze dnia i nie stosuj stałej poprawki. |
+
+**Ćwiczenie:** w [karcie DMR (CSV)](materialy/4_3_karta_dat_manewrow.csv) zapisz oddzielnie datę i godzinę wykonania, datę i godzinę utworzenia raportu, sesję i źródło potwierdzenia. Jeżeli rekord nie pozwala ustalić kolejności, oznacz ją jako niepotwierdzoną. [Pytania GIFT](question-bank/4_3.gift) sprawdzają rozpoznanie kuszącej, lecz błędnej pary pomiarów z różnych dni i odróżnienie pomiaru od wydruku. Dane są fikcyjne. To ćwiczenie dokumentacji technicznej, bez oceny wskazań, jakości klinicznej ani decyzji o leczeniu. Źródło sprawdzono 8 XII 2026.
+
 ## 7. „Nie spełnia progu” nie kończy oceny klinicznej
 
 Najpierw rozdziel trzy poziomy zapisu: **czy porównanie było możliwe**, **czy zmiana spełniła wskazane kryterium w tej próbie** i **czego nadal nie rozstrzygnięto klinicznie**. ERS/ATS [2] traktuje wynik próby jako opis odpowiedzi fizjologicznej; sama odpowiedź nie rozróżnia wiarygodnie chorób dróg oddechowych. GINA [3, s. 9] wskazuje, że jeśli nie udokumentowano zmienności przepływu, może być potrzebna dalsza ocena, zwłaszcza gdy obraz kliniczny nadal budzi podejrzenie astmy. To ramy interpretacji, a nie instrukcja powtarzania badania ani zmiany leczenia.

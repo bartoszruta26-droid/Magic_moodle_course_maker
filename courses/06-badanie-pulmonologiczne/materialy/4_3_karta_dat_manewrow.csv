@@ -1,0 +1,5 @@
+"id","sytuacja_fikcyjna","co_mozna_odczytac","granica_wniosku"
+"DMR1","Eksport pokazuje „przed 09:00” z 4 grudnia i „po 09:20” z 5 grudnia; są to różne sesje.","Godziny pozornie dzieli 20 minut, ale pomiary dzieli data i sesja.","Nie zestawiaj tych manewrów jako jednej próby."
+"DMR2","Wydruk utworzono o 12:00. W sesji A manewr wykonano o 08:53, co potwierdza rejestr aparatu.","12:00 to czas utworzenia wydruku, 08:53 to czas wykonania manewru.","Do odtworzenia kolejności użyj godziny wykonania."
+"DMR3","Dwa wiersze mają datę 7 grudnia i godzinę 10:06 podaną z dokładnością do minuty. Brak kolejności, identyfikatora oraz informacji o serii.","Zapis czasu nie rozróżnia pomiarów.","Nie nadawaj etykiet „przed” i „po” na podstawie kolejności w tabeli."
+"DMR4","Niezależne badania z 2 i 6 grudnia wykonano o 08:15 i 15:10. Raport nie zawiera porównywalnego opisu warunków.","Godzina badania różni się. To informacja o warunkach porównania.","Nie przypisuj różnicy wyłącznie porze dnia i nie stosuj stałej poprawki."

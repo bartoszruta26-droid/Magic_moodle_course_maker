@@ -75,3 +75,15 @@
 ~Taki sam jak odstęp na ekranie.#Ekran odnosi się do manewru.
 ~Zastąp go godziną leku przyjętego przed wizytą.#To inne zdarzenie niż podanie w pracowni.
 }
+
+::PULM_4_3_DMR_01 Inna data i sesja::Godzina przed to 09.00 w dniu 4 grudnia, a godzina po to 09.20 w innej sesji 5 grudnia. Jak odczytać taki eksport? {
+=Nie zestawiać rekordów jako jednej próby.#Najpierw potwierdza się datę i tożsamość sesji.
+~Zapisać odstęp 20 minut w jednej próbie.#Podobna godzina nie oznacza wspólnej daty ani sesji.
+~Przyjąć dzień późniejszego rekordu dla obu wartości.#Zmiana daty bez dowodu nie odtwarza przebiegu.
+}
+
+::PULM_4_3_DMR_02 Czas utworzenia raportu::Wydruk powstał w południe, a rejestr aparatu podaje wykonanie manewru o 08.53. Jaką godzinę wpisać dla manewru? {
+=08.53 z rejestru aparatu.#Czas utworzenia wydruku jest osobnym zdarzeniem.
+~12.00 z wydruku.#To nie jest czas wykonania pomiaru.
+~Średnią obu godzin.#Obie godziny opisują różne zdarzenia.
+}
