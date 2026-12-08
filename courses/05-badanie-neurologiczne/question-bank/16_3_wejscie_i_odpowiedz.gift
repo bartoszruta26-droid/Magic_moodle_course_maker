@@ -1,0 +1,11 @@
+::NEURO_16_3_WKO_01 Czytanie na głos::Osoba odczytała zdanie na głos bez dalszego zadania. Który zapis opisuje tylko to co zaobserwowano? {
+=Odczytała zdanie na głos. Rozumienia treści nie oceniano.#Odczyt i zadanie dotyczące znaczenia nie są tym samym.
+~Potwierdzono rozumienie tekstu.#Nie było odpowiedzi dotyczącej znaczenia.
+~Wykluczono trudności w tworzeniu wypowiedzi.#Odczyt gotowego tekstu nie jest spontaniczną wypowiedzią.
+}
+
+::NEURO_16_3_WKO_02 Zmiana kilku warunków::Po skróceniu instrukcji i dodaniu ilustracji osoba wskazała odpowiedź. Co wynika z porównania prób? {
+=Opisz odpowiedź po zmianach bez przypisywania jej jednemu warunkowi.#Jednoczesna zmiana kilku warunków nie pozwala ich rozdzielić.
+~Ilustracja była jedyną przyczyną poprawy.#Zmieniła się także długość instrukcji.
+~Wyniki obu prób są bezpośrednio porównywalne.#Instrukcje podano w odmiennych warunkach.
+}

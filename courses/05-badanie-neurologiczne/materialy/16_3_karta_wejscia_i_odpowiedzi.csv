@@ -1,0 +1,5 @@
+id;scenariusz;forma_polecenia;odpowiedz;granica_wniosku
+WKO1;Odczyt bez pytania o sens;pisemna;głośne odczytanie;Nie oceniano rozumienia treści.
+WKO2;Cicha lektura instrukcji;pisemna;wskazanie przedmiotu;Nie oceniano rozumienia słuchowego ani nazywania.
+WKO3;Wzór pozostaje widoczny;widoczny zapis do przepisania;przepisanie wzoru;Nie oceniano samodzielnego tworzenia zdania.
+WKO4;Krótsze polecenie z ilustracją po pierwszej próbie;ustna potem pisemna z ilustracją;wskazanie w drugiej próbie;Nie ustalono wpływu jednej konkretnej zmiany.

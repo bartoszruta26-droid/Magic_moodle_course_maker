@@ -420,6 +420,24 @@ W [karcie języków rozmowy (CSV)](materialy/16_3_karta_jezykow_rozmowy.csv) uzu
 
 Źródło [8] jest materiałem amerykańskim dla specjalistów komunikacji. Tu służy wyłącznie do uzasadnienia zapisu warunków i ograniczeń; nie określa miejscowej organizacji świadczeń ani sposobu punktowania.
 
+<a id="wejscie-i-odpowiedz"></a>
+
+#### 5.2.2. Polecenie i odpowiedź: zapis dwóch niezależnych kanałów
+
+**Cel:** zapisz osobno, w jakiej formie podano informację i jaką odpowiedź można było zaobserwować. Odpowiedź wskazaniem po cichym przeczytaniu zdania to inna obserwacja niż głośne przeczytanie tego zdania. Głośne odczytanie pozwala opisać brzmienie wypowiedzi, ale bez zadania odnoszącego się do sensu nie pozwala ustalić, czy tekst został zrozumiany. Z kolei przepisanie widocznego tekstu nie jest samodzielnym sformułowaniem odpowiedzi pisemnej.
+
+[ASHA, *Aphasia*, sekcje „Overview” i „Assessment”](https://www.asha.org/Practice-Portal/Clinical-Topics/Aphasia/) [8] wyróżnia rozumienie wypowiedzi i tekstu oraz tworzenie wypowiedzi ustnej i pisemnej. W tych scenariuszach wykorzystujemy rozróżnienie do opisu obserwacji, a nie do rozpoznawania afazji. Gdy w jednej próbie zmienia się kilka warunków, nie przypisuj zmiany odpowiedzi wyłącznie jednemu z nich.
+
+| Karta | Fikcyjna sytuacja | Co można zapisać | Czego nie ustalono |
+| --- | --- | --- | --- |
+| WKO1 | Osoba przeczytała zdanie na głos. Nie było pytania o jego znaczenie ani zadania na podstawie treści. | Odczytanie zdania na głos. | Rozumienia treści. |
+| WKO2 | Po cichym przeczytaniu krótkiej instrukcji osoba wskazała zgodny z nią przedmiot. | Instrukcja pisemna, odpowiedź przez wskazanie w tej próbie. | Rozumienia polecenia słuchowego i samodzielnego nazwania przedmiotu. |
+| WKO3 | Osoba przepisała przykład, który pozostawał przed nią. Nie poproszono o własne zdanie. | Przepisanie wzoru bez zmiany jego treści. | Samodzielnego sformułowania wypowiedzi pisemnej. |
+| WKO4 | Po braku reakcji na polecenie mówione osoba otrzymała krótsze polecenie na piśmie z ilustracją i wskazała odpowiedź. | Zmieniły się długość, forma oraz obecność ilustracji. | Która zmiana pomogła i jak osoba odpowiedziałaby na samo krótsze polecenie. |
+
+**Ćwiczenie:** w [karcie kanałów (CSV)](materialy/16_3_karta_wejscia_i_odpowiedzi.csv) wpisz formę polecenia, sposób odpowiedzi i granicę wniosku. Zapis „czyta ze zrozumieniem” zastąp przykładem powiązanym z konkretnym zadaniem. [Dwa pytania GIFT](question-bank/16_3_wejscie_i_odpowiedz.gift) sprawdzają rozróżnienie odczytania i rozumienia oraz wpływ zmiany więcej niż jednego warunku. To opis dydaktyczny oparty na amerykańskim materiale specjalistycznym, nie zamiennik standaryzowanego badania ani polskich zasad kierowania do specjalisty.
+
+
 ## 6. Stacja łączona: dokumentacja i przekazanie oceny
 
 ### 6.1. Założenia i przebieg
