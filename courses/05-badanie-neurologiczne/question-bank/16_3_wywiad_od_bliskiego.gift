@@ -1,0 +1,11 @@
+::WOB-01::Nie udało się uzyskać relacji osoby, która dobrze zna badanego. Co zapisać? {
+=Wywiad od badanego i brak dostępnych informacji od informatora.#Brak drugiego źródła nie rozstrzyga o występowaniu zmian.
+~Brak trudności w codziennym funkcjonowaniu.#Niedostępny informator nie dostarcza danych o funkcjonowaniu.
+~Wynik testu poznawczego informatora.#Nie wykonano takiej oceny.
+}
+
+::WOB-02::Kwestionariusz FAQ uzupełniła osoba bliska. Jak opisać ten dokument? {
+=Jako ustrukturyzowane uzupełnienie wywiadu od osoby bliskiej, z podaniem respondenta.#To inne źródło niż zadania wykonane przez badanego.
+~Jako bezpośredni wynik krótkiego testu poznawczego badanego.#Badany nie wykonywał w tym formularzu testu poznawczego.
+~Jako samodzielne rozpoznanie kliniczne.#Zapis od informatora nie zastępuje odrębnej oceny klinicznej.
+}

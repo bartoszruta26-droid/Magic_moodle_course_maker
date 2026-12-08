@@ -169,6 +169,22 @@ W [karcie przesiewu i funkcjonowania](materialy/16_3_karta_przesiewu_i_funkcjono
 
 **Ćwiczenie:** uzupełnij [kartę formatów Mini-Cog (CSV)](materialy/16_3_karta_formatow_mini_cog.csv) i odpowiedz na [dwa pytania kontrolne (GIFT)](question-bank/16_3_formaty_mini_cog.gift). Podaj format źródłowy, datę, wersję, jeśli ją zapisano, i ograniczenie porównania. Nie jest to instrukcja przeprowadzania testu ani podstawa rozpoznania. Źródło jest anglojęzyczne; dobór wersji, organizację i kompetencje ustala miejscowy zespół.
 
+
+<a id="wywiad-od-bliskiego-a-przesiew"></a>
+
+#### 4.2.5. Wywiad z osobą bliską uzupełnia, ale nie zastępuje oceny poznawczej
+
+[NICE NG97, pkt 1.2.1–1.2.5](https://www.nice.org.uk/guidance/ng97/chapter/Recommendations#diagnosis) [6] rozróżnia rozmowę z osobą ocenianą, informacje od kogoś, kto ją dobrze zna, oraz krótki standaryzowany test poznawczy. W wywiadzie od informatora można rozważyć narzędzie porządkujące zapis, takie jak IQCODE lub FAQ. To nie jest ta sama miara co odpowiedzi osoby ocenianej w teście. Dokumentuj, kto jest autorem obserwacji, z jakiego okresu ona pochodzi i czy informator faktycznie zna wcześniejsze funkcjonowanie.
+
+| Karta | Fikcyjna dokumentacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| WOB1 | Wynik krótkiego testu mieści się w oczekiwanym zakresie, ale bliska osoba opisuje kilka nowych, datowanych trudności w codziennym życiu. | Zachowaj oba źródła i przykłady zmian. Wynik w oczekiwanym zakresie sam nie wyklucza otępienia. Zapis nie stanowi też samodzielnego rozpoznania. |
+| WOB2 | Osoba oceniana opisuje trudności, a w dniu wizyty nie ma dostępnego informatora. | Zapisz wywiad od osoby ocenianej, brak drugiego źródła i możliwość późniejszego uzupełnienia. Nie traktuj braku informatora jako potwierdzenia nieobecności zmian. |
+| WOB3 | Dwie osoby bliskie podają różne przykłady, bo widują badanego przy innych czynnościach. | Przypisz przykłady do źródeł i kontekstów. Nie uśredniaj relacji opisowych ani nie licz ich jako dwóch testów poznawczych. |
+| WOB4 | W notatce wpisano „badany uzyskał wynik FAQ”, lecz formularz wypełniła osoba bliska. | Zapisz, kto odpowiedział, jakiego narzędzia użyto i że formularz uzupełnia wywiad. Nie przedstawiaj go jako testu wykonanego przez badanego. |
+
+**Ćwiczenie:** uzupełnij [kartę wywiadu od osoby bliskiej (CSV)](materialy/16_3_karta_wywiadu_od_bliskiego.csv) i rozwiąż [dwa pytania (GIFT)](question-bank/16_3_wywiad_od_bliskiego.gift). To lektura fikcyjnych notatek, nie kopia kwestionariuszy ani instrukcja rozpoznawania otępienia. Wytyczne powstały w kontekście brytyjskim; dobór wersji językowej, kompetencje i ścieżkę oceny ustala się lokalnie.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.
