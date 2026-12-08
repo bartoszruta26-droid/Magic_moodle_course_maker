@@ -1350,3 +1350,21 @@ def test_numbered_h1_after_a_module_cannot_be_a_second_document_title(tmp_path, 
     with pytest.raises(MarkdownImportError, match=rf"Wiersz 9: temat 1[.]2 {expected}"):
         import_markdown_course(source, target)
     assert not target.exists()
+
+
+@pytest.mark.parametrize("heading", [
+    "### 1.2.3) Przykład",
+    "### 1.2.3: Przykład",
+    "1.2.3) Przykład\n----------------",
+])
+def test_three_component_number_followed_by_punctuation_is_not_a_lesson(tmp_path, heading):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Wstęp\n\n### 1.1. Lekcja\n\n### 1.3. 2026 w praktyce\n\n"
+        + heading + "\n",
+        encoding="utf-8",
+    )
+    (module,) = parse_outline(source)
+    assert [(topic.number, topic.title) for topic in module.topics] == [
+        ("1.1", "Lekcja"), ("1.3", "2026 w praktyce"),
+    ]
