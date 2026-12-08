@@ -634,6 +634,21 @@ WHODAS 2.0 opisuje trudności w funkcjonowaniu w okresie ostatnich 30 dni. To in
 
 **Ćwiczenie:** uzupełnij [kartę zmienności dni (CSV)](materialy/16_3_karta_whodas_zmiennosc_dni.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_zmiennosc_dni.gift). Oznacz, czy wpis opisuje pojedynczy dzień, kilka obserwacji, czy ocenę badanego okresu przez respondenta. Materiał nie powiela pytań WHO, nie służy punktowaniu ani rozpoznaniu.
 
+<a id="whodas-zwykle-wsparcie-a-samodzielnosc"></a>
+
+### 8.4.13. WHODAS 2.0: zwykle dostępna pomoc a ocena samodzielności
+
+**Cel:** nie zastępować odpowiedzi o zwykłym wykonaniu czynności hipotetycznym wynikiem bez pomocy. W [podręczniku WHO, rozdz. 5, rama odniesienia 5](https://iris.who.int/bitstream/handle/10665/43974/9789241547598_eng.pdf?sequence=1#page=47) ocena trudności uwzględnia sposób, w jaki osoba zwykle wykonuje czynność, także zazwyczaj używane pomoce i wsparcie drugiej osoby. Dodatkowe pytanie o warunki z pomocą i bez pomocy można opisać osobno, jeśli celem rozmowy jest ustalenie znaczenia wsparcia. Nie trzeba odbierać pomocy ani wykonywać ryzykownej próby. Pomoc przy czynności nie jest tym samym co udzielenie odpowiedzi w imieniu osoby badanej (§8.4.11).
+
+| Karta | Fikcyjna dokumentacja | Właściwy zapis |
+| --- | --- | --- |
+| WSP1 | Przy codziennym zadaniu osoba zwykle używa pomocy technicznej i zgłasza niewielką trudność. W wywiadzie podaje większą trudność bez pomocy. | W polu zwykłego wykonania zachowaj odpowiedź dotyczącą używania pomocy. Drugi opis opatrz osobną etykietą warunków bez pomocy. |
+| WSP2 | Osoba zgłasza brak trudności przy codziennych przypomnieniach drugiej osoby. Ktoś chce wnioskować, że przypomnienia nie są potrzebne. | Brak trudności opisuje zwykłe warunki z przypomnieniami, nie wykonanie bez nich. Nazwij wsparcie w dokumentacji. |
+| WSP3 | Wsparcie było dostępne tylko raz podczas specjalnej wizyty, a przez pozostałe dni warunki były inne. | Nie przedstawiaj jednorazowej sytuacji jako zwykłego sposobu wykonania. Zanotuj ją oddzielnie i doprecyzuj typowe warunki badanego okresu. |
+| WSP4 | Osoba bliska rutynowo pomaga w czynności, ale kwestionariusz wypełnia sama osoba badana. | Wpisz pomoc jako warunek wykonania, a osobę badaną jako źródło odpowiedzi. Nie oznaczaj takiej odpowiedzi jako zastępczej. |
+
+**Ćwiczenie:** uzupełnij [kartę zwykłego wsparcia (CSV)](materialy/16_3_karta_whodas_zwykle_wsparcie.csv) oraz rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_zwykle_wsparcie.gift). Rozdziel trudność, typową dostępność pomocy i źródło odpowiedzi. Jest to ćwiczenie dokumentacyjne, nie formularz WHO, próba samodzielności ani ocena uprawnień do opieki.
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.

@@ -1,0 +1,11 @@
+::NEURO_16_3_WSP_01::Osoba zgłasza różną trudność przy zwykłym wykonaniu z pomocą i w dodatkowej ocenie bez pomocy. Który zapis odpowiada zwykłemu wykonaniu? {
+=Odpowiedź dotycząca zwykłego wykonania z pomocą.#Drugi opis zachowujemy oddzielnie wraz z jego warunkami.
+~Wyłącznie hipotetyczna trudność bez pomocy.#To inne pytanie niż zwykłe wykonanie.
+~Średnia z obu opisów.#Oceny dotyczą odrębnych warunków i nie należy ich łączyć.
+}
+
+::NEURO_16_3_WSP_02::Osoba bliska pomaga w czynności, lecz odpowiedzi udziela sama osoba badana. Co odnotować? {
+=Wsparcie w wykonaniu i odpowiedź osoby badanej.#Warunek czynności i źródło odpowiedzi zapisujemy osobno.
+~Odpowiedź zastępczą tylko dlatego, że ktoś pomaga.#Pomoc w czynności nie oznacza odpowiedzi w imieniu chorego.
+~Brak danych o wsparciu, bo odpowiedź była własna.#Własna odpowiedź może opisywać trudność przy wsparciu.
+}
