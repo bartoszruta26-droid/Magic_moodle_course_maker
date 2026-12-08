@@ -592,6 +592,21 @@ Na początku cukrzycowej kwasicy ketonowej paski moczowe mogą niedoszacowywać 
 
 W podejrzeniu DKA preferuje się ilościowy pomiar beta-hydroksymaślanu we krwi, ocenę gazometrii, elektrolitów i glikemii. Ketonuria nie może opóźniać pilnej pomocy pacjentowi z wymiotami, bólem brzucha, odwodnieniem, przyspieszonym oddechem, zaburzeniami świadomości lub podejrzeniem kwasicy. DKA może wystąpić także przy glikemii niższej niż dawniej oczekiwano, między innymi podczas leczenia inhibitorami SGLT2.
 
+<a id="ketony-czas-i-material"></a>
+
+#### 11.3.1. Ketony: rozbieżność wyniku a różnica oznaczanej substancji
+
+**Cel:** odróżnij zmianę stężenia tej samej substancji od zestawienia różnych oznaczeń. [Uzgodnienie ADA/EASD i partnerów dotyczące ostrych stanów hiperglikemicznych u dorosłych](https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/) [19] wskazuje, że reakcja nitroprusydkowa oznacza acetooctan, lecz nie mierzy beta-hydroksymaślanu. Na początku cukrzycowej kwasicy ketonowej (DKA) odczyn moczu może zaniżać ocenę ketonemii; później może nadal być silny, gdy stężenie beta-hydroksymaślanu we krwi spada i część związku jest przekształcana w acetooctan. Sam wynik moczu nie rozstrzyga o ustąpieniu DKA.
+
+| Karta | Fikcyjna sytuacja | Granica wniosku |
+|---|---|---|
+| KCM1 | W pierwszej parze zapisów odczyn moczu jest słaby, a ilościowe oznaczenie beta-hydroksymaślanu we krwi jest podwyższone. | Są to różne oznaczenia. Słaby odczyn moczu nie wyklucza istotnej ketonemii i nie uzasadnia odłożenia pilnej oceny przy objawach alarmowych. |
+| KCM2 | W kolejnych zapisach z obserwacji szpitalnej beta-hydroksymaślan we krwi spada, a odczyn moczu rośnie z + do ++. | Taki przebieg nie jest sprzecznością samą w sobie. Odczyt moczu nie potwierdza pogorszenia ani zakończenia kwasicy. |
+| KCM3 | Pierwszą próbkę moczu pobrano rano, a krew kilka godzin później; raport złożony udostępniono jednocześnie. | Godzina raportu nie oznacza wspólnego pobrania. Porównanie różnych oznaczeń nie opisuje stanu w jednej chwili. |
+| KCM4 | W kartotece wpisano „ketony 2” bez jednostki, materiału ani metody. | Nie wiadomo, czy to klasa paska, czy stężenie we krwi. Poproś o oryginalny zapis; nie zamieniaj plusów na mmol/l. |
+
+**Ćwiczenie:** uzupełnij [kartę KCM (CSV)](materialy/4_4_karta_ketonow_i_czasu.csv) o oznaczaną substancję, materiał, metodę, jednostkę lub kategorię i czas pobrania. Zapisz osobno informację, której brakuje, oraz granicę porównania. Przykłady dokumentacji nie określają progów, leczenia ani rozpoznania konkretnej osoby. Przy podejrzeniu ostrego stanu odczyt paska nie zastępuje pilnej oceny. Źródło [19] dotyczy dorosłych; pełny tekst porównano 8.12.2026.
+
 ## 12. Albuminuria i białkomocz
 
 ### 12.1. Albuminuria a białkomocz
