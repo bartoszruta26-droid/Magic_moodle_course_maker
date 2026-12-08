@@ -69,3 +69,15 @@
 ~Wynik dowodzi obturacji górnych dróg oddechowych.#Standard wskazuje taką możliwość, a nie samodzielny test rozpoznawczy.
 ~Wynik pozwala pominąć pozostałe kryteria FEV₁ i FVC.#Te parametry wymagają pełnej oceny jakości.
 }
+
+::KFW-01::FVC wynosi 4,000 l, a FIVC z tego samego manewru 4,195 l. Który wniosek jest prawidłowy? {
+=Różnica 0,195 l nie przekracza większej granicy 0,200 l, ale nie potwierdza akceptowalności całej próby.#Tak. Pięć procent FVC jest tu większe niż 0,100 l.
+~Różnica przekracza granicę, bo zawsze należy użyć 0,100 l.#Nie. Porównujemy z większą z dwóch wartości.
+~Próba jest w pełni akceptowalna bez dalszej kontroli.#Nie. Oceniono tylko jedno kryterium.
+}
+
+::KFW-02::Różnica FIVC i FVC przekracza właściwą granicę w tabeli 7 ATS/ERS. Co można zapisać? {
+=Nie spełniono tego kryterium akceptowalności. Użyteczność wymaga osobnego sprawdzenia.#Tak. Tabela rozróżnia akceptowalność i użyteczność.
+~Obie liczby są zawsze nieużyteczne, nawet gdy pozostałe kryteria są spełnione.#Nie. Samo przekroczenie nie rozstrzyga użyteczności.
+~Należy wstawić FIVC do mianownika zamiast FVC.#Nie. To odrębne pomiary i takie podstawienie nie jest częścią kryterium.
+}

@@ -135,6 +135,23 @@ W [standardzie technicznym ATS/ERS 2019, „Start of Forced Expiration”](https
 
 **Ćwiczenie:** na [karcie czasu narastania (CSV)](materialy/4_2_karta_narastania_pef.csv) policz różnice bez zaokrąglania danych wejściowych. Dla TNP3 zapisz pytanie o przebieg początku i ocenę jakości przez pracownię; dla TNP4 wskaż, którego punktu brakuje. W banku [GIFT](question-bank/4_2.gift) znajdziesz dwa pytania TNP. Wszystkie dane są fikcyjne. Międzynarodowy standard opisuje jakość techniczną, a nie lokalny zakres kompetencji lub indywidualne rozpoznanie.
 
+<a id="fivc-kontrola-jakosci"></a>
+
+### 4.2.G. Wdech po wydechu: FIVC i kontrola początku manewru
+
+**Cel ćwiczenia:** na podstawie dwóch objętości z tego samego manewru sprawdź jedno kryterium akceptowalności. FVC to natężona pojemność życiowa wydechowa, a FIVC w tym ćwiczeniu oznacza natężoną pojemność życiową wdechową zmierzoną w maksymalnym wdechu na końcu tego samego manewru. Jeśli końcowy wdech daje wyraźnie większą objętość niż wydech, rozbieżność wskazuje na potrzebę oceny, czy wydech rozpoczęto po pełnym wdechu. Nie łącz FIVC z jednego manewru z FVC z innego.
+
+Według tabeli 7 [standardu ATS/ERS 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/) [1], gdy FIVC jest większa od FVC, sprawdza się, czy **FIVC − FVC ≤ większa z wartości: 0,100 l albo 5% FVC**. To kryterium **akceptowalności** FEV₁ i FVC, ale nie odrębny wymóg ich **użyteczności** w tabeli 7. Przekroczenie nie wystarcza do orzeczenia, że obie wartości są nieużyteczne; o tym decydują pozostałe kryteria. Spełnienie tej jednej granicy nie potwierdza pełnej jakości manewru. Bez końcowego zapisu wdechu nie obliczaj różnicy ani nie wstawiaj zera; sposób dokumentacji zależy od protokołu, możliwości urządzenia i oceny pracowni.
+
+| Karta | FVC (l) | FIVC (l) | Różnica (l) | Granica (l) | Odczyt tego kryterium |
+|---|---:|---:|---:|---:|---|
+| KFW1 | 1,600 | 1,700 | 0,100 | 0,100 | Równa granicy w podanych dokładnych danych. |
+| KFW2 | 4,000 | 4,195 | 0,195 | 0,200 | Nie przekracza granicy; nie oznacza akceptacji całej próby. |
+| KFW3 | 2,400 | 2,540 | 0,140 | 0,120 | Przekracza granicę akceptowalności; zapisz ograniczenie, nie rozpoznanie. |
+| KFW4 | 3,100 | — | — | 0,155 | Brak FIVC; różnicy nie można sprawdzić. |
+
+**Ćwiczenie:** [karta FIVC i FVC (CSV)](materialy/4_2_karta_fivc_i_fvc.csv) oraz dwa nowe pytania KFW w [banku GIFT](question-bank/4_2.gift). W KFW3 wyjaśnij różnicę między odrzuceniem akceptowalności a oceną użyteczności. W KFW4 wskaż, której wielkości brakuje, i nie zastępuj FVC przez FIVC w ilorazie FEV₁/FVC. Dane są fikcyjne. Międzynarodowy standard dotyczy jakości technicznej, nie stanowi rozpoznania ani nie rozszerza kompetencji.
+
 ## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
 
 Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.

@@ -1,0 +1,5 @@
+id;fvc_l;fivc_l;roznica_l;granica_l;wniosek
+KFW1;1.600;1.700;0.100;0.100;Równa granicy w danych ćwiczeniowych
+KFW2;4.000;4.195;0.195;0.200;Nie przekracza granicy – pozostałe warunki do oceny
+KFW3;2.400;2.540;0.140;0.120;Przekracza granicę akceptowalności – użyteczność oceń osobno
+KFW4;3.100;;;0.155;Bez FIVC nie wylicza się różnicy
