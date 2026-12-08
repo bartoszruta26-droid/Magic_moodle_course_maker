@@ -1,0 +1,5 @@
+id,zapis_fikcyjny,sprawdz,odczyt_uczestnika
+FMC1,Kategoria z karty graficznej i suma z formularza standaryzowanego,Format i powód braku różnicy liczbowej,
+FMC2,Kopia z rysunkiem bez nazwy wariantu,Pochodzenie i brak etykiety wariantu,
+FMC3,Wspólny format przy brakujących warunkach drugiej oceny,Warunki i wersja listy oraz składowe,
+FMC4,Dwa wpisy z tą samą kategorią,Czy zachowano składowe i warunki,

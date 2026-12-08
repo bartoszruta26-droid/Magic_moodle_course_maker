@@ -153,6 +153,22 @@ W [karcie przesiewu i funkcjonowania](materialy/16_3_karta_przesiewu_i_funkcjono
 
 **Ćwiczenie:** w [karcie zapisu przypominania (CSV)](materialy/16_3_karta_zapisu_przypominania_mini_cog.csv) wskaż etap, informację o podpowiedzi i to, czego nie da się ustalić. Jeżeli autor podpisał niejednoznaczną liczbę jako wynik, zachowaj jej pochodzenie, lecz nie dopisuj przebiegu próby. Przesiew nie jest rozpoznaniem, a prawidłowy wynik sam nie wyklucza otępienia (por. [NICE NG97, pkt 1.2.4](https://www.nice.org.uk/guidance/ng97/chapter/Recommendations#diagnosis)).
 
+
+<a id="formaty-raportu-mini-cog"></a>
+
+#### 4.2.4. Mini-Cog: wynik opisowy to nie wynik liczbowy
+
+**Cel:** rozpoznać, czy dokument podaje kategorię z wariantu graficznego, czy sumę liczbową z formularza standaryzowanego. [Strona autorów narzędzia](https://mini-cog.com/download-the-mini-cog-instrument/) rozróżnia wariant do szybkiego przesiewu bez wymagania zapisu liczbowego i formularz standaryzowany zalecany m.in. dla większości zastosowań z powtarzanymi ocenami. „Graficzny” oznacza tu konkretną odmianę narzędzia, nie dowolny formularz zawierający rysunek. Sama nazwa „Mini-Cog” nie wystarcza do ustalenia formatu.
+
+| Karta | Fikcyjna notatka | Co można przekazać |
+| --- | --- | --- |
+| FMC1 | Pierwsza notatka podaje wyłącznie kategorię z karty graficznej; druga dokumentuje wynik liczbowy formularza standaryzowanego. | Zachowaj oba wyniki w ich oryginalnym formacie. Nie obliczaj różnicy punktów ani nie rekonstruuj liczby z kategorii. |
+| FMC2 | Kopia formularza zawiera rysunek, ale nie ma oznaczenia wariantu. | Nie określaj wariantu na podstawie obecności rysunku. Zapisz, jaką informację udało się odczytać i czego nie ustalono. |
+| FMC3 | Dwa wyniki liczbowe pochodzą z formularzy standaryzowanych, lecz przy drugim nie zapisano warunków oceny ani wersji listy. | Sam wspólny format nie potwierdza pełnej porównywalności. Zachowaj daty, składowe i luki w zapisie (§4.2.2); nie przypisuj różnicy wyłącznie zmianie poznawczej. |
+| FMC4 | Identyczna kategoria widnieje w dwóch wpisach z karty graficznej. Brak zapisu składowych. | Można powiedzieć, że zapisana kategoria się powtórzyła. Nie wynika z tego, że składowe lub codzienne funkcjonowanie były takie same. |
+
+**Ćwiczenie:** uzupełnij [kartę formatów Mini-Cog (CSV)](materialy/16_3_karta_formatow_mini_cog.csv) i odpowiedz na [dwa pytania kontrolne (GIFT)](question-bank/16_3_formaty_mini_cog.gift). Podaj format źródłowy, datę, wersję, jeśli ją zapisano, i ograniczenie porównania. Nie jest to instrukcja przeprowadzania testu ani podstawa rozpoznania. Źródło jest anglojęzyczne; dobór wersji, organizację i kompetencje ustala miejscowy zespół.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.

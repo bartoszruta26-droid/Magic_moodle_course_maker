@@ -1,0 +1,11 @@
+::FMC-01::Pierwszy wpis podaje kategorię z wariantu graficznego Mini-Cog, drugi podaje sumę z formularza standaryzowanego. Co zrobić? {
+=Zapisać oba wyniki w ich oryginalnym formacie i nie odejmować punktów.#Kategoria nie jest liczbą, której można użyć do obliczenia różnicy.
+~Zastąpić kategorię najbliższą sumą punktów.#Z samej kategorii nie odtworzysz sumy.
+~Uznać wpisy za nieważne ze względu na inny format.#Zachowaj to, co faktycznie zapisano, i wskaż granicę porównania.
+}
+
+::FMC-02::W dwóch notatkach z karty graficznej zapisano tę samą kategorię, bez składowych. Jaki wniosek jest uzasadniony? {
+=Powtórzyła się zapisana kategoria, ale nie wiadomo, czy składowe były takie same.#Opis zachowuje poziom szczegółowości źródła.
+~Obie składowe pozostały z pewnością bez zmian.#Kategoria nie ujawnia wartości składowych.
+~Codzienne funkcjonowanie na pewno się nie zmieniło.#Kategoria przesiewowa nie zastępuje niezależnego opisu funkcjonowania.
+}

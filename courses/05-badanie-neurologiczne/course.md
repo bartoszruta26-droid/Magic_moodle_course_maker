@@ -1231,6 +1231,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - [WHODAS: trudność mimo wykonania](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#whodas-trudnosc-mimo-wykonania) · [Karta CSV](materialy/16_3_karta_whodas_trudnosc_nie_tylko_brak_wykonania.csv) · [2 pytania GIFT](question-bank/16_3_whodas_trudnosc.gift)
 - [WHODAS: zdrowie i inne przyczyny](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#whodas-zdrowie-i-inne-przyczyny) · [Karta CSV](materialy/16_3_karta_whodas_kontekst_zdrowotny.csv) · [2 pytania GIFT](question-bank/16_3_whodas_kontekst_zdrowotny.gift)
 - [Mini-Cog: przypominanie](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#423-mini-cog-powtórzenie-i-odroczone-przypomnienie-to-różne-obserwacje) · [Karta CSV](materialy/16_3_karta_zapisu_przypominania_mini_cog.csv)
+- [Mini-Cog: formaty raportu](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#formaty-raportu-mini-cog) · [Karta CSV](materialy/16_3_karta_formatow_mini_cog.csv) · [Pytania GIFT](question-bank/16_3_formaty_mini_cog.gift)
 - [Brak słów w zapisie nie oznacza V1](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#857-brak-słów-w-zapisie-nie-oznacza-v1) · [Karta CSV](materialy/16_3_karta_zapisu_odpowiedzi_slownej_gcs.csv)
 - [Brak ruchu nie zawsze oznacza M1](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#858-brak-ruchu-nie-zawsze-oznacza-m1) · [Karta CSV](materialy/16_3_karta_nieocenialnej_odpowiedzi_ruchowej.csv)
 
