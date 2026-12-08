@@ -1,0 +1,11 @@
+::NEURO_16_3_WPA_01 Treść odpowiedzi::Bliski podał nazwę miejsca. Osoba powtórzyła ją po nim. Który zapis jest właściwy? {
+=Odnotowano powtórzenie po podaniu nazwy przez bliskiego.#Źródło nazwy i odpowiedź osoby zapisuje się oddzielnie.
+~Potwierdzono samodzielne przypomnienie nazwy.#Nazwa padła przed próbą przypomnienia.
+~Osoba nie przekazała żadnej odpowiedzi.#Powtórzenie było obserwowalną odpowiedzią.
+}
+
+::NEURO_16_3_WPA_02 Sprostowanie::Osoba zaprzeczyła interpretacji gestu jako prośby o przerwę i wskazała prośbę o ciszę. Co zachować w notatce? {
+=Odrzuconą interpretację i wskazaną przez osobę prośbę.#Pozwala to oddzielić domysł rozmówcy od odpowiedzi osoby.
+~Tylko pierwotną interpretację partnera.#Osoba jej nie potwierdziła.
+~Wniosek o ogólnym rozumieniu wszystkich poleceń.#Obserwacja dotyczy jednej wymiany.
+}

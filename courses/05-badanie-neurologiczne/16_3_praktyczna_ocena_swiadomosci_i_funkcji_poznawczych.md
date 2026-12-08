@@ -438,6 +438,23 @@ W [karcie języków rozmowy (CSV)](materialy/16_3_karta_jezykow_rozmowy.csv) uzu
 **Ćwiczenie:** w [karcie kanałów (CSV)](materialy/16_3_karta_wejscia_i_odpowiedzi.csv) wpisz formę polecenia, sposób odpowiedzi i granicę wniosku. Zapis „czyta ze zrozumieniem” zastąp przykładem powiązanym z konkretnym zadaniem. [Dwa pytania GIFT](question-bank/16_3_wejscie_i_odpowiedz.gift) sprawdzają rozróżnienie odczytania i rozumienia oraz wpływ zmiany więcej niż jednego warunku. To opis dydaktyczny oparty na amerykańskim materiale specjalistycznym, nie zamiennik standaryzowanego badania ani polskich zasad kierowania do specjalisty.
 
 
+<a id="podpowiedz-a-wsparcie"></a>
+
+#### 5.2.3. Wsparcie rozmowy a podanie treści odpowiedzi
+
+**Cel:** rozdziel, kto przekazał informację, kto udostępnił sposób odpowiedzi i co osoba zrobiła samodzielnie. Pusta kartka, chwila na odpowiedź lub uzgodniony gest mogą ułatwić udział bez wskazywania treści. Podane możliwości zmieniają zadanie na wybór; podanie nazwy przez drugą osobę przed odpowiedzią zmienia je na próbę z podpowiedzią lub powtórzeniem. W rozmowie można sprawdzić własne rozumienie gestu i dać osobie możliwość sprostowania. W dokumentacji zachowaj różnicę między własną obserwacją a interpretacją rozmówcy.
+
+| Karta | Fikcyjna sytuacja | Co można zapisać | Czego nie ustalono |
+| --- | --- | --- | --- |
+| WPA1 | Po ustnym pytaniu rozmówca położył pustą kartkę i długopis. Osoba sama zapisała nazwę miejsca. | Udzielono dostępu do pisania; nazwę zapisała osoba badana. | Nie oceniono spontanicznego nazwania w mowie. |
+| WPA2 | Rozmówca pokazał trzy równorzędnie przedstawione nazwy miejsc i opcję „żadne”. Osoba wskazała jedną z nazw. | Osoba wybrała nazwę z podanych możliwości. | Wskazanie opcji nie potwierdza samodzielnego wydobycia nazwy. |
+| WPA3 | Bliski powiedział nazwę miejsca przed odpowiedzią. Osoba ją powtórzyła. | Nazwę najpierw podał bliski; zaobserwowano powtórzenie. | Nie oceniono samodzielnego przypomnienia nazwy. |
+| WPA4 | Rozmówca zaproponował interpretację gestu: „Chce pani przerwę?”. Osoba zaprzeczyła i wskazała obrazek z napisem „ciszej”. | Pierwszą interpretację odrzucono; osoba wskazała inną prośbę. | Nie przypisuj osobie pierwszej interpretacji ani nie wnioskuj z gestu o ogólnym poziomie rozumienia. |
+
+**Praca własna:** w [karcie WPA (CSV)](materialy/16_3_karta_wsparcia_i_autorstwa.csv) zaznacz dostęp do odpowiedzi, wybór podanej treści lub podpowiedź. Dla każdej sytuacji opisz dokładnie pierwszą odpowiedź i ewentualne sprostowanie, zamiast wpisywać „kontakt dobry” albo „brak kontaktu”. [Dwa pytania GIFT](question-bank/16_3_wsparcie_i_autorstwo.gift) sprawdzają autorstwo odpowiedzi i zapis sprostowania.
+
+[ASHA. Aphasia: Practice Portal](https://www.asha.org/practice-portal/clinical-topics/aphasia/) [8] opisuje usuwanie barier w rozmowie i wspieranie uczestnictwa poprzez pracę z partnerami komunikacyjnymi. Powyższe przypadki są autorskimi ćwiczeniami dokumentacji obserwacji, nie protokołem terapii, diagnozy ani sposobem przyznawania punktów po zmianie warunków narzędzia. Źródło amerykańskie, sprawdzone 8 grudnia 2026 r.
+
 ## 6. Stacja łączona: dokumentacja i przekazanie oceny
 
 ### 6.1. Założenia i przebieg
