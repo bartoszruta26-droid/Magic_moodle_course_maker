@@ -1,0 +1,5 @@
+id,zapis_fikcyjny,co_sprawdzic,wniosek_czytelnika
+BRD1,Lokalna baza męska opisana jako odniesienie dla T-score szyjki,Wskaźnik i faktyczna baza oraz wymagania lokalne,
+BRD2,Przed menopauzą dostępny tylko T-score kręgosłupa,Preferowany wskaźnik i dostępność odpowiednich danych,
+BRD3,Różny T-score przy takiej samej zaokrąglonej BMD na dwóch aparatach,Zestaw kręgów i baza oraz kalibracja,
+BRD4,Wspólna baza NHANES III przy braku cross-kalibracji szyjki,Baza wskaźnika a porównywalność BMD,

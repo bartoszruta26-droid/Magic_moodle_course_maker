@@ -312,6 +312,24 @@ T-score zależy od bazy referencyjnej. ISCD zaleca ujednolicone bazy referencyjn
 
 Wyniki z różnych producentów lub urządzeń nie muszą być bezpośrednio porównywalne. Nie należy traktować różnicy w T-score jako rzeczywistej zmiany biologicznej bez oceny BMD w g/cm², kalibracji i LSC.
 
+
+<a id="bazy-referencyjne-dxa-cwiczenie"></a>
+
+#### 7.6.1. DXA: baza referencyjna nie jest podstawą porównania w czasie
+
+**Cel ćwiczenia:** rozróżnić trzy odrębne rzeczy: mierzoną BMD, bazę służącą do wyliczenia wskaźnika oraz techniczne warunki porównania kolejnych pomiarów. Punktem odniesienia są [stanowiska ISCD dla dorosłych](https://iscd.org/official-positions-2023/) (poz. 1), części o bazach T-score i Z-score oraz o cross-kalibracji. Zasady raportowania należy stosować z uwzględnieniem wymagań lokalnych.
+
+| Fikcyjna sytuacja | Co sprawdzić | Wniosek |
+|---|---|---|
+| BRD1. U mężczyzny w wieku 64 lat oprogramowanie oznacza bazę T-score dla szyjki jako „mężczyźni, populacja lokalna”. | Czy etykieta odpowiada faktycznie wybranej bazie i wymaganiom miejscowym? | W stanowisku ISCD punktem odniesienia dla T-score szyjki jest baza NHANES III; u mężczyzn ISCD przewiduje wspólną bazę kobiecą bez dostosowania do grupy etnicznej, z zastrzeżeniem wymagań lokalnych. Sama etykieta nie pozwala obliczyć poprawionego wyniku ani rozpoznać choroby. |
+| BRD2. U kobiety przed menopauzą tabela zawiera wyłącznie T-score kręgosłupa i lokalną tabelę odniesienia. | Który wskaźnik należy odczytać i czy pracownia ma odpowiednie dane referencyjne? | W tej grupie ISCD preferuje Z-score. Właściwe dane lokalne mogą służyć do wyliczenia Z-score, ale nie do zastąpienia bazy T-score. Nie można przeliczyć brakującego Z-score z samego T-score. |
+| BRD3. W wydrukach ze starego i nowego aparatu T-score kręgosłupa wynosi odpowiednio −1,6 i −1,9. Oba wydruki podają BMD 0,850 g/cm²; brak danych o cross-kalibracji. | Sprawdzić urządzenie, zestaw kręgów, jakość pomiaru, wersję bazy i kalibrację. | Różnica wskaźnika nie dowodzi ubytku kości; taki sam zaokrąglony odczyt BMD również nie dowodzi stabilności przy nieustalonej porównywalności. |
+| BRD4. Dwa badania szyjki na różnych urządzeniach wskazują tę samą bazę NHANES III, lecz nie ma cross-kalibracji dla tej lokalizacji. | Oddzielić zgodność bazy do wskaźnika od możliwości ilościowego porównania BMD. | Wspólna baza T-score nie zastępuje cross-kalibracji urządzeń dla badanego obszaru. Nie raportować ilościowego trendu między aparatami na podstawie tych danych. |
+
+**Klucz:** najpierw ustal, czy pytanie dotyczy klasyfikacji, odniesienia do rówieśników czy zmiany w czasie. Następnie sprawdź właściwy wskaźnik i obszar. W porównaniu seryjnym sprawdź porównywalność BMD oraz właściwy LSC (§12.4), zamiast odejmować wartości T-score. Są to przykłady dydaktyczne, bez danych pacjentów i bez decyzji terapeutycznych.
+
+[Karta ćwiczeń BRD1–BRD4 do własnego uzupełnienia (CSV)](materialy/5_8_karta_baz_referencyjnych_dxa.csv).
+
 ---
 
 ## 8. Densytometria u dzieci i młodzieży
