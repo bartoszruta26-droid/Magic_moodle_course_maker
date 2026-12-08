@@ -426,6 +426,21 @@ Wynik może być podawany w mg/dl albo nmol/l. Nie wolno stosować jednego uniwe
 
 Wartości około ≥50 mg/dl lub ≥105–125 nmol/l są często uznawane za zwiększające ryzyko, lecz progi różnią się między zaleceniami i metodami. W europejskim dokumencie aktualizującym ESC/EAS z 2025 r. podwyższone Lp(a) może służyć jako modyfikator ryzyka u osób z ryzykiem umiarkowanym lub blisko progu decyzyjnego. Nie należy z pojedynczej wartości Lp(a) wyprowadzać samodzielnej decyzji o leczeniu bez oceny całkowitego ryzyka.
 
+<a id="porownanie-wynikow-lpa"></a>
+
+#### 4.9.1. Dwa raporty Lp(a): wspólna jednostka to za mało
+
+**Cel:** sprawdź, czy dwa wyniki można zestawić, zanim nazwiesz różnicę zmianą w czasie. [Konsensus EAS z 2022 r.](https://doi.org/10.1093/eurheartj/ehac361) [8] zaleca raportowanie w jednostce, w której skalibrowano oznaczenie, i odradza uniwersalny przelicznik między stężeniem masowym i molowym. Różnice między oznaczeniami mogą wynikać m.in. z wrażliwości metody na wielkość izoform apo(a). [Aktualizacja ESC/EAS z 2025 r., §6](https://academic.oup.com/eurheartj/article/46/42/4359/8234482) również zwraca uwagę na zmienność między oznaczeniami. Nie wyprowadzaj z punktów odcięcia przelicznika dla próbki.
+
+| Karta | Fikcyjna dokumentacja | Najbezpieczniejszy zapis |
+|---|---|---|
+| LPA1 | Kopia wyniku podaje «Lp(a): 60» bez jednostki. | Wstrzymaj porównanie. Odczytaj oryginalny raport i dopisz jednostkę i metodę, jeśli je podano. |
+| LPA2 | Raport A: 48 mg/dl; raport B: 105 nmol/l. Podsumowanie twierdzi, że wartość wzrosła. | Liczby zapisano na dwóch odmiennych skalach. Zachowaj oryginalne jednostki i nie licz różnicy ani procentowej zmiany. |
+| LPA3 | W dwóch laboratoriach użyto nmol/l, ale zastosowane oznaczenia były inne i nie podano dowodu ich porównywalności. | Wspólna jednostka nie potwierdza porównywalności metod. Opisz różnicę w dwóch raportach bez przypisywania jej zmianie biologicznej. |
+| LPA4 | Tabela porównuje punkty odcięcia z dwóch europejskich dokumentów. Uczestnik chce z nich wyliczyć stały mnożnik. | Punkty odcięcia służą do interpretacji w swoich dokumentach. Nie są równaniem przeliczeniowym dla wyniku konkretnej osoby. |
+
+**Ćwiczenie:** [karta LPA (CSV)](materialy/4_3_karta_porownania_lpa.csv). W LPA2 zapisz obie wartości tak, jak widnieją w raportach. W LPA3 dopisz pytanie o nazwę i porównywalność metody, podczas gdy w LPA4 odnotuj źródło i rok każdego progu. Są to ćwiczenia z czytania dokumentów, bez obliczania ryzyka, rozpoznania ani doboru leczenia. Źródła sprawdzono 8 XII 2026.
+
 ### 4.10. Czy profil lipidowy musi być pobrany na czczo?
 
 W wielu sytuacjach profil lipidowy można oznaczyć bez pozostawania na czczo. Pobranie na czczo może być przydatne, gdy:

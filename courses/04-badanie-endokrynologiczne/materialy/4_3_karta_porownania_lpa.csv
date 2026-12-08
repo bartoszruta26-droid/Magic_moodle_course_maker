@@ -1,0 +1,5 @@
+"karta","raport","zapis"
+"LPA1","Kopia wyniku podaje «Lp(a): 60» bez jednostki.","Wstrzymaj porównanie. Odczytaj oryginalny raport i dopisz jednostkę i metodę, jeśli je podano."
+"LPA2","Raport A: 48 mg/dl; raport B: 105 nmol/l. Podsumowanie twierdzi, że wartość wzrosła.","Liczby zapisano na dwóch odmiennych skalach. Zachowaj oryginalne jednostki i nie licz różnicy ani procentowej zmiany."
+"LPA3","W dwóch laboratoriach użyto nmol/l, ale zastosowane oznaczenia były inne i nie podano dowodu ich porównywalności.","Wspólna jednostka nie potwierdza porównywalności metod. Opisz różnicę w dwóch raportach bez przypisywania jej zmianie biologicznej."
+"LPA4","Tabela porównuje punkty odcięcia z dwóch europejskich dokumentów. Uczestnik chce z nich wyliczyć stały mnożnik.","Punkty odcięcia służą do interpretacji w swoich dokumentach. Nie są równaniem przeliczeniowym dla wyniku konkretnej osoby."

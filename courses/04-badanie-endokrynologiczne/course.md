@@ -472,6 +472,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Hemoglobina glikowana (HbA1c)
 - Fruktozamina i albumina glikowana
 - Profil lipidowy: cholesterol całkowity, LDL-C, HDL-C i triglicerydy · [Karta metody LDL-C (CSV)](materialy/4_3_karta_metody_ldlc.csv)
+- [Porównanie wyników Lp(a)](4_3_diagnostyka_metaboliczna.md#porownanie-wynikow-lpa) · [Karta LPA (CSV)](materialy/4_3_karta_porownania_lpa.csv)
 - ApoB, ApoA1 i lipoproteina(a)
 - Elektrolity: sód, potas, chlorki i wodorowęglany
 - Wapń całkowity i zjonizowany
