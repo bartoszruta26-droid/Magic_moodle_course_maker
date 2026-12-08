@@ -1321,6 +1321,25 @@ W prostym przypadku z [podręcznika Cochrane, §6.5.2.2](https://www.cochrane.or
 
 **Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Poz. 13c–13d](https://www.bmj.com/content/bmj/372/bmj.n160.full.pdf#page=14). Sprawdzono 8 grudnia 2026 r. Wykres autorski, dane fikcyjne.
 
+<a id="model-syntezy-i-wagi-badan"></a>
+
+### 1.7.49.15. Model syntezy i wagi badań: czego potrzeba do odtworzenia wyniku
+
+[PRISMA 2020, poz. 13d](https://www.bmj.com/content/bmj/372/bmj.n160.full.pdf#page=14) dotyczy opisu i uzasadnienia metod syntezy. Jeśli wykonano metaanalizę, w opisie powinny być m.in. model, sposób oceny zróżnicowania wyników oraz użyte oprogramowanie. Nazwa programu nie zastępuje informacji o modelu i sposobie obliczeń. Brak podstaw do łączenia wyników nie jest powodem, by dobierać model wyłącznie w celu uzyskania wspólnej liczby.
+
+[Cochrane Handbook, §10.3.1–2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10) pokazuje, że w prostym podejściu odwrotności wariancji waga w modelu efektu wspólnego wynosi 1/SE². Odpowiedni wariant modelu efektów losowych uwzględnia dodatkowo wariancję między badaniami τ². Poniższe liczby obrazują rachunek na wspólnej skali, nie wybór modelu dla rzeczywistego przeglądu.
+
+| Karta | Fikcyjna sytuacja | Odczyt do ćwiczenia |
+| --- | --- | --- |
+| WMS1 | Obydwa badania mają po 50 uczestników. SE oszacowania wynosi 0,10 w A i 0,20 w B. | W prostym modelu efektu wspólnego wagi 1/SE² wynoszą 100 i 25. Ta sama liczebność nie gwarantuje tej samej precyzji. |
+| WMS2 | Oszacowania A i B na wspólnej skali to 1 i 3 punkty. Przyjęto wagi 100 i 25. | Oszacowanie łączne to 1,4 punktu. Średnia nieważona 2,0 nie odtwarza podanej metody. |
+| WMS3 | W demonstracji efektów losowych przyjęto fikcyjną wariancję między badaniami τ² = 0,01. SE pozostają 0,10 i 0,20. | Przy wagach 1/(SE² + τ²) otrzymujemy 50 i 20, czyli inne proporcje. Nie oszacowano τ² z tych dwóch badań. |
+| WMS4 | Raport opisuje jedynie „połączono wyniki w programie”, nie podaje modelu ani sposobu obliczenia niepewności. | Nie odgaduj metody z wyglądu tabeli. Brak opisu ogranicza możliwość odtworzenia, ale nie dowodzi sam przez się błędu obliczeń. |
+
+**Praca własna:** [karta WMS (CSV)](media/1_7_karta_wag_i_modelu.csv). Oddziel wybór modelu od rachunku wag i od interpretacji wyniku. W WMS3 τ² jest podana jedynie jako założenie demonstracji, a nie jako wiarygodna ocena zróżnicowania. Przykład nie dotyczy skuteczności ani bezpieczeństwa żadnej metody.
+
+**Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Poz. 13d](https://www.bmj.com/content/bmj/372/bmj.n160.full.pdf#page=14). [Cochrane Handbook, rozdz. 10](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10). Sprawdzono 8 grudnia 2026 r.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?

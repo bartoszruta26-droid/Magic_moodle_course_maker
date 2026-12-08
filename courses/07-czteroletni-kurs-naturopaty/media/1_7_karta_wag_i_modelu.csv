@@ -1,0 +1,5 @@
+"id","sytuacja","odczyt"
+"WMS1","Obydwa badania mają po 50 uczestników. SE oszacowania wynosi 0,10 w A i 0,20 w B.","W prostym modelu efektu wspólnego wagi 1/SE² wynoszą 100 i 25. Ta sama liczebność nie gwarantuje tej samej precyzji."
+"WMS2","Oszacowania A i B na wspólnej skali to 1 i 3 punkty. Przyjęto wagi 100 i 25.","Oszacowanie łączne to 1,4 punktu. Średnia nieważona 2,0 nie odtwarza podanej metody."
+"WMS3","W demonstracji efektów losowych przyjęto fikcyjną wariancję między badaniami τ² = 0,01. SE pozostają 0,10 i 0,20.","Przy wagach 1/(SE² + τ²) otrzymujemy 50 i 20, czyli inne proporcje. Nie oszacowano τ² z tych dwóch badań."
+"WMS4","Raport opisuje jedynie „połączono wyniki w programie”, nie podaje modelu ani sposobu obliczenia niepewności.","Nie odgaduj metody z wyglądu tabeli. Brak opisu ogranicza możliwość odtworzenia, ale nie dowodzi sam przez się błędu obliczeń."
