@@ -4,6 +4,7 @@ This is an interchange/debugging format, not a Moodle MBZ backup.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import stat
@@ -127,12 +128,34 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
         entries = activity.resource.get("entries")
         if not isinstance(entries, list) or not entries:
             raise ValueError(f"Słownik {activity.ref!r}: brak listy haseł.")
+        seen_terms: set[str] = set()
+        seen_source_ids: set[str] = set()
         for index, entry in enumerate(entries, start=1):
             if not isinstance(entry, dict) or any(
                 not isinstance(entry.get(key), str) or not entry[key].strip()
                 for key in ("term", "definition")
             ):
                 raise ValueError(f"Słownik {activity.ref!r}: niepełne hasło nr {index}.")
+            # Verify the same identity as the publish planner, but preserve
+            # original terms and identifier fields in the portable manifest.
+            term_key = entry["term"].strip().casefold()
+            if term_key in seen_terms:
+                raise ValueError(f"Słownik {activity.ref!r}: powtórzone hasło nr {index}.")
+            seen_terms.add(term_key)
+            explicit_id = entry.get("source_id", entry.get("id"))
+            if explicit_id is None:
+                source_key = "term-" + hashlib.sha256(term_key.encode("utf-8")).hexdigest()[:32]
+            else:
+                source_key = explicit_id.strip() if isinstance(explicit_id, str) else ""
+                if (not 1 <= len(source_key) <= 100
+                        or not all(ch.isascii() and (ch.isalnum() or ch in "._-") for ch in source_key)):
+                    raise ValueError(
+                        f"Słownik {activity.ref!r}: source_id hasła nr {index} musi mieć 1–100 "
+                        "znaków ASCII (litery, cyfry, kropki, myślniki lub podkreślenia)."
+                    )
+            if source_key in seen_source_ids:
+                raise ValueError(f"Słownik {activity.ref!r}: powtórzony source_id hasła nr {index}.")
+            seen_source_ids.add(source_key)
     elif activity.kind == "url":
         url = (activity.resource.get("externalurl") or activity.resource.get("url")
                or activity.config.get("externalurl") or activity.config.get("url"))

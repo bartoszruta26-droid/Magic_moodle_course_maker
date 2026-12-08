@@ -1449,3 +1449,35 @@ def test_export_rejects_stale_section_order_without_replacing_manifest(tmp_path)
     data = json.loads(export_course_json(agreeing, target).read_text(encoding="utf-8"))
     assert [section["id"] for section in data["sections"]] == ["s2", "s1"]
     assert data["course"]["metadata"]["source_section_order"] == ["s2", "s1"]
+
+
+def test_glossary_reexport_rejects_duplicate_sync_identity(tmp_path):
+    from dataclasses import replace
+    import hashlib
+    import pytest
+
+    course = _course(tmp_path / "course")
+    section = course.sections[0]
+    activity = section.activities[0]
+
+    def glossary(entries):
+        item = replace(activity, kind="glossary", resource={"entries": entries}, content={})
+        return replace(course, sections=(replace(section, activities=(item,)),))
+
+    one = {"term": "  ŁÓDŹ ", "definition": "Pierwsza definicja"}
+    two = {"term": "Most", "definition": "Druga definicja"}
+    path = tmp_path / "manifest.json"
+    baseline = export_course_json(glossary([one, {**two, "id": "most"}]), path).read_bytes()
+    exported = json.loads(baseline)["sections"][0]["activities"][0]["resource"]["entries"]
+    assert exported == [one, {**two, "id": "most"}]
+
+    fallback_id = "term-" + hashlib.sha256("łódź".encode("utf-8")).hexdigest()[:32]
+    for entries, error in (
+        ([one, {**two, "term": "łódź"}], "powtórzone hasło"),
+        ([{**one, "id": "port"}, {**two, "source_id": " port "}], "powtórzony source_id"),
+        ([one, {**two, "source_id": fallback_id}], "powtórzony source_id"),
+        ([one, {**two, "source_id": 8}], "source_id.*1–100"),
+    ):
+        with pytest.raises(ValueError, match=error):
+            export_course_json(glossary(entries), path)
+        assert path.read_bytes() == baseline
