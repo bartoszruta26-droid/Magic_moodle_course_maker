@@ -1,0 +1,11 @@
+::NEURO_16_3_TWY_01::Osoba ukończyła zwykle wykonywaną czynność i zgłaszała, że wymagała ona więcej wysiłku ze względu na stan zdrowia. Co odnotować? {
+=Zakończenie czynności oraz zgłoszoną trudność, której stopień trzeba doprecyzować.#Skuteczne wykonanie nie wyklucza trudności.
+~Brak trudności, bo zadanie zostało zakończone.#Ukończenie nie rozstrzyga o wysiłku ani o stopniu trudności.
+~Najwyższą kategorię trudności bez dopytywania.#Sam opis większego wysiłku nie przypisuje kategorii.
+}
+
+::NEURO_16_3_TWY_02::Wykonanie zadania rozpoczęło się później wyłącznie dlatego, że czekano na materiały. Jak odczytać samo opóźnienie? {
+=Nie opisuje ono jeszcze trudności związanej ze zdrowiem.#Czas oczekiwania i tempo wykonania to różne informacje.
+~Oznacza, że osoba wykonywała zadanie wolniej.#Opóźniony start nie pozwala ustalić tempa czynności.
+~Zastępuje odpowiedź o trudności w typowych warunkach.#Potrzebna jest odrębna odpowiedź dotycząca zwykłego wykonania.
+}

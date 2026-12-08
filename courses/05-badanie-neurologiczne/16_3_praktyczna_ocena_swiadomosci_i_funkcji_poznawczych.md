@@ -649,6 +649,21 @@ WHODAS 2.0 opisuje trudności w funkcjonowaniu w okresie ostatnich 30 dni. To in
 
 **Ćwiczenie:** uzupełnij [kartę zwykłego wsparcia (CSV)](materialy/16_3_karta_whodas_zwykle_wsparcie.csv) oraz rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_zwykle_wsparcie.gift). Rozdziel trudność, typową dostępność pomocy i źródło odpowiedzi. Jest to ćwiczenie dokumentacyjne, nie formularz WHO, próba samodzielności ani ocena uprawnień do opieki.
 
+<a id="whodas-trudnosc-mimo-wykonania"></a>
+
+### 8.4.14. WHODAS 2.0: wykonanie czynności nie wyklucza trudności
+
+**Cel:** nie mylić ukończenia zadania z brakiem trudności. [Podręcznik WHO, rozdz. 5, rama odniesienia 1](https://iris.who.int/bitstream/handle/10665/43974/9789241547598_eng.pdf#page=46) wskazuje, że trudność może ujawniać się przez dodatkowy wysiłek, ból lub dyskomfort, wolniejsze wykonanie albo zmianę sposobu działania. Dopytaj o zwykłe warunki i o trudność związaną ze zdrowiem w ostatnich 30 dniach. Samo występowanie któregoś z tych sygnałów nie ustala stopnia trudności. W wywiadzie odróżnij opis respondenta od własnej obserwacji i nie narzucaj odpowiedzi.
+
+| Karta | Fikcyjna dokumentacja | Właściwy zapis |
+| --- | --- | --- |
+| TWY1 | Osoba regularnie kończy porządkowanie dokumentów, ale opisuje większy wysiłek związany ze zmęczeniem. | Zachowaj informację „skończone” i osobno zapisz zgłoszony wysiłek. Doprecyzuj stopień trudności, zamiast wpisywać „brak”. |
+| TWY2 | Osoba wkłada przedmioty do torby samodzielnie, lecz w trakcie tej czynności zgłasza ból. | Samodzielność i ból mogą współwystępować. Nie ustalaj kategorii trudności na podstawie samego słowa „ból”. |
+| TWY3 | Osoba spakowała torbę później, bo czekała na dostarczenie materiałów; po ich otrzymaniu wykonała zadanie bez zgłaszanych utrudnień. | Opóźnienie organizacyjne nie dowodzi wolniejszego wykonania z powodu zdrowia. Oddziel czas oczekiwania od wykonania. |
+| TWY4 | Osoba od pewnego czasu układa te same rzeczy w niższej szufladzie, aby ograniczyć ruch nasilający dyskomfort. | Odnotuj zmianę sposobu wykonania i dopytaj o trudność w zwykłych warunkach. Nie sprawdzaj jej przez odtwarzanie niewygodnej czynności. |
+
+**Ćwiczenie:** uzupełnij [kartę trudności mimo wykonania (CSV)](materialy/16_3_karta_whodas_trudnosc_nie_tylko_brak_wykonania.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_trudnosc.gift). Opisz osobno ukończenie, zgłoszoną trudność i jej kontekst. To materiał dydaktyczny, nie formularz WHO ani instrukcja stawiania rozpoznania.
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.
