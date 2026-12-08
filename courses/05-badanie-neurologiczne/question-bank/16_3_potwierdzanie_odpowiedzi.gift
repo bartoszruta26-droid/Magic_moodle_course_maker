@@ -1,0 +1,11 @@
+::NEURO_16_3_STN_01 Różne sygnały::Osoba mówi tak i jednocześnie samodzielnie wskazuje kartę nie. Co zapisać? {
+=Zapisać oba sygnały i poprosić o doprecyzowanie bez podpowiedzi.#Nie ma podstaw do rozstrzygnięcia rozbieżności za osobę.
+~Zapisać tak ponieważ sygnał słowny zawsze jest ważniejszy.#Kanały wymagają uzgodnienia a nie automatycznego pierwszeństwa.
+~Zapisać brak kontaktu.#Zaobserwowano reakcje które wymagają wyjaśnienia.
+}
+
+::NEURO_16_3_STN_02 Brak dostępnego sygnału::Nie uzgodniono dostępnego ruchu odpowiedzi i osoba nie podnosi ręki. Co oznacza obserwacja? {
+=Brak możliwego do odczytania sygnału w tej próbie.#Nie ustalono że brak ruchu oznacza nie.
+~Potwierdzoną odmowę.#Milczenie lub brak ruchu nie rozstrzyga treści.
+~Potwierdzoną zgodę.#Nie zaobserwowano potwierdzenia treści.
+}

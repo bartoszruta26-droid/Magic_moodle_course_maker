@@ -470,6 +470,21 @@ W [karcie języków rozmowy (CSV)](materialy/16_3_karta_jezykow_rozmowy.csv) uzu
 
 **Ćwiczenie:** [karta WMT (CSV)](materialy/16_3_karta_wyrazistosci_i_tresci.csv) i [dwa pytania GIFT](question-bank/16_3_wyrazistosc_i_tresc.gift). Odnotuj, co słuchacz potrafił odczytać z wypowiedzi, co było poprawne lub nieustalone w treści i jak warunki wpływają na porównanie. Nagła zmiana mowy wymaga właściwej pilnej ścieżki, nie dodatkowej próby na potrzeby ćwiczenia (zob. §5.2). Źródła ASHA (USA) sprawdzono 8 XII 2026; są tu podstawą języka dokumentacji, nie polskiego zakresu uprawnień ani skali punktacji.
 
+<a id="potwierdzanie-sygnalu-tak-nie"></a>
+
+#### 5.2.5. Czy sygnał „tak” lub „nie” potwierdza treść odpowiedzi?
+
+**Cel:** w scenariuszu ćwiczeniowym oddziel reakcję, jej interpretację i potwierdzony komunikat. [ASHA: *Aphasia*](https://www.asha.org/practice-portal/clinical-topics/aphasia/) [8] opisuje komunikację wielokanałową, a [NICE NG236, zalecenia dotyczące komunikacji](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations) omawia wsparcie komunikacji podczas rehabilitacji po udarze. Na potrzeby stacji umów się na dostępny sposób odpowiedzi i pozwól osobie poprawić sposób, w jaki odczytałaś jej komunikat. Nie zaznaczaj odpowiedzi za nią. Jeśli kanały pozostają niespójne, zachowaj rozbieżność w zapisie.
+
+| Karta | Fikcyjna sytuacja | Zapis i granica wniosku |
+|---|---|---|
+| STN1 | Osoba potakuje zarówno na pytanie o włączenie światła, jak i na pytanie o pozostawienie go wyłączonego. | Zapisz obie reakcje i pytania. Nie wybieraj za osobę. Zaproponuj wskazanie opcji albo użycie znanego sposobu komunikacji. |
+| STN2 | Wypowiedziane «tak» różni się od samodzielnego wskazania karty «nie». | Zapisz rozbieżność z nazwą obu kanałów. Poproś o doprecyzowanie bez podpowiedzi; nie rozstrzygaj na podstawie tego, która forma jest wygodniejsza do zapisania. |
+| STN3 | Osoba odczytuje dwie krótkie opcje, wskazuje jedną, a po neutralnym podsumowaniu wskazuje ją ponownie. | Można opisać zgodne wskazania dotyczące tej konkretnej czynności. To nie jest wynik testu poznawczego ani dowód rozumienia każdej złożonej informacji. |
+| STN4 | Osoba nie podnosi ręki na prośbę o zasygnalizowanie zgody, ale nie ustalono dostępnego ruchu ani metody alternatywnej. | Nie zapisuj ciszy jako odmowy. Wskaż brak możliwego do odczytania sygnału i ustal dostępny kanał. |
+
+**Ćwiczenie:** [karta STN (CSV)](materialy/16_3_karta_potwierdzania_odpowiedzi.csv) i [dwa pytania GIFT](question-bank/16_3_potwierdzanie_odpowiedzi.gift). W STN2 zapisz osobno to, co usłyszano, co wskazano i co pozostaje nieustalone. Nie uznawaj jednej zgodnej pary odpowiedzi za dowód globalnej sprawności poznawczej ani za ocenę zdolności do wyrażenia świadomej zgody. To nie jest instrukcja punktowania i nie odkłada pilnej oceny przy nagłej zmianie. Źródła z USA i Wielkiej Brytanii sprawdzono 8 XII 2026; nie definiują polskiego zakresu uprawnień.
+
 ## 6. Stacja łączona: dokumentacja i przekazanie oceny
 
 ### 6.1. Założenia i przebieg
