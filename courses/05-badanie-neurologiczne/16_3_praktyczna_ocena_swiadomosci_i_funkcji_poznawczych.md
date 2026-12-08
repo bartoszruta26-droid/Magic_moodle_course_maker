@@ -238,6 +238,23 @@ Pamięć epizodyczna słowna dotyczy zapamiętania nowych treści przekazanych s
 
 **Ćwiczenie:** uzupełnij [kartę przypadków CSV](materialy/16_3_karta_pamieci_epizodycznej.csv) oraz rozwiąż [dwa pytania GIFT](question-bank/16_3_pamiec_epizodyczna.gift). W każdym przypadku zapisz osobno obserwację, ograniczenie i pytanie do oceny specjalistycznej. Karty nie zawierają pozycji standaryzowanych testów i nie służą rozpoznawaniu u konkretnej osoby.
 
+<a id="tempo-pogorszenia-i-sciezka-neurologiczna"></a>
+
+#### 4.2.9. Tempo pogorszenia: opis przebiegu a dobór ścieżki oceny
+
+**Cel ćwiczenia:** zapisz oś czasu i oddziel utratę funkcji postępującą w krótkim okresie od nagłego, zmiennego zaburzenia uwagi oraz od jednorazowego odczytu przesiewu. W [NICE NG97, pkt 1.2.7](https://www.nice.org.uk/guidance/ng97/chapter/Recommendations) [6] podejrzenie szybko postępującego otępienia jest wskazaniem do skierowania do ośrodka neurologicznego z dostępem do badań potrzebnych do różnicowania, w tym badania płynu mózgowo-rdzeniowego. Chodzi o dostęp do diagnostyki, nie o automatyczne zlecanie badania każdej osobie ani o przypisanie choroby Creutzfeldta–Jakoba na podstawie tempa zmian. Zalecenie dotyczy brytyjskiej organizacji opieki; w Polsce właściwą ścieżkę ustala zespół zgodnie z pilnością i lokalnymi procedurami.
+
+W przekazaniu wskaż **ostatni znany stan wyjściowy, pierwszą zauważoną zmianę, dwa konkretne przykłady utraty samodzielności oraz źródło każdej informacji**. Zanotuj, czy stan znacząco zmieniał się w ciągu dnia, czy problem narastał między wizytami, albo czy brakuje danych o tempie. Jedna punktacja nie mierzy dynamiki. Nowej nagłej zmiany czujności lub uwagi nie odkładaj do planowej diagnostyki pogorszenia poznawczego: wymaga oceny ostrego stanu według właściwej ścieżki. Fikcyjne odstępy poniżej służą odróżnieniu opisów, nie są progami diagnostycznymi.
+
+| Karta | Fikcyjna obserwacja | Co przekazać |
+| --- | --- | --- |
+| TPG1 | Dwa tygodnie temu osoba samodzielnie prowadziła terminarz i przygotowywała posiłki; dziś bliscy opisują, że nie wykonuje już żadnej z tych czynności samodzielnie. | Przekaż datowany spadek dwóch funkcji i źródło. Ocena podejrzenia szybkiego postępu należy do zespołu; nie rozpoznawaj przyczyny. |
+| TPG2 | Osoba z przewlekłymi trudnościami od rana naprzemiennie śpi i nie utrzymuje uwagi, choć wczoraj rozmawiała jak zwykle. | Oddziel nagłą zmianę od stanu wyjściowego. Nie czekaj na planowy przesiew; przekaż informację ścieżką ostrej oceny. |
+| TPG3 | Dostępna jest tylko punktacja z jednej wizyty. Notatka „ostatnio gorzej” nie zawiera przykładu ani daty. | Tempo nieustalone. Uzupełnij oś czasu i źródła, nie dopisuj „szybko postępujące”. |
+| TPG4 | Dwie notatki z kolejnych wizyt powtarzają to samo stwierdzenie jednego świadka; żadna nie dokumentuje nowej utraty funkcji. | Zapisz, że opis powtórzono, ale nie ma drugiego niezależnego pomiaru zmian. |
+
+**Ćwiczenie:** uzupełnij [kartę przypadków CSV](materialy/16_3_karta_tempa_pogorszenia.csv) oraz rozwiąż [dwa pytania GIFT](question-bank/16_3_tempo_pogorszenia.gift). W TPG1 zapisz konkretne zmiany bez nazwy rozpoznania; przy TPG2 wskaż, dlaczego dawny wynik przesiewu nie zastępuje oceny bieżącej zmiany. Materiał nie jest wykazem wskazań do badań inwazyjnych.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.
