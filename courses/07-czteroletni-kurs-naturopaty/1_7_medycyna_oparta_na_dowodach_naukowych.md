@@ -544,6 +544,21 @@ Odsetek osób z przynajmniej jednym zdarzeniem ma mianownik w **osobach** i wyma
 
 **Ćwiczenie:** uzupełnij [kartę objawu wyjściowego (CSV)](media/1_7_karta_objawu_wyjsciowego.csv). Dla każdej sytuacji wpisz stan wyjściowy, stan późniejszy, definicję oraz grupę, do której odnosi się mianownik. Nie traktuj progu z fikcyjnego protokołu jako progu klinicznego. Nie uzupełniaj nieznanego stanu wyjściowego wartością zero.
 
+<a id="poziom-grupowania-zdarzen"></a>
+
+### 1.7.24.18. Ogólna kategoria i konkretne zdarzenie nie są tym samym wynikiem
+
+**Cel:** rozpoznać, czy tabela raportuje pojedynczy typ zdarzenia czy zbiorczą kategorię. [CONSORT Harms 2022, objaśnienie grupowania zdarzeń](https://www.bmj.com/content/bmj/381/bmj-2022-073725.full.pdf#page=8) zaleca opisać sposób i poziom grupowania, użyty słownik kodowania oraz to, czy grupowanie ustalono przed analizą, czy dopiero później. Nazwa kategorii nie mówi, które składowe do niej przydzielono ani czy ta sama osoba występuje w więcej niż jednym wierszu. Nie porównuj szerokiej kategorii z pojedynczym objawem tak, jakby były jednym wynikiem.
+
+| Karta | Fikcyjna dokumentacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| GZD1 | W tej samej grupie i w tym samym okresie wpisano 8 osób z nudnościami, 5 z biegunką, a przy kategorii obejmującej wyłącznie oba te zdarzenia podano 10 unikalnych osób. | Trzy osoby figurują w obu wierszach: 8 + 5 − 10 = 3. Zsumowanie do 13 zawyżyłoby liczbę osób w tej kategorii. |
+| GZD2 | Artykuł A podaje zbiorcze „dolegliwości trawienne”, artykuł B tylko nudności i biegunkę w osobnych wierszach. | Bez mapowania składników i danych o nakładaniu nie porównuj tych liczb bezpośrednio. Zgodne brzmienie części nazw nie wystarcza. |
+| GZD3 | Protokół przewidywał wyniki dla osobnych typów zdarzeń; w artykule pojawiła się także grupa zdefiniowana po obejrzeniu danych. | Oddziel analizę zaplanowaną od dodatkowego grupowania. Oznaczenie analizy jako późniejszej pomaga ocenić wynik, ale samo go nie unieważnia. |
+| GZD4 | Raport wskazuje nazwę słownika, lecz pomija jego wersję i nie wyjaśnia, na którym poziomie wybrano kody do zestawienia. | Zapisz brakujące informacje. Sama nazwa słownika nie potwierdza, że dwa raporty połączyły te same zdarzenia. |
+
+**Ćwiczenie:** uzupełnij [kartę grupowania zdarzeń (CSV)](media/1_7_karta_grupowania_zdarzen.csv). Zanotuj skład kategorii, jednostkę liczbową, populację, okres i poziom grupowania. Zaokrąglonych procentów nie używaj do odtwarzania dokładnego nakładania. Wniosków z fikcyjnych danych nie przenoś na konkretne produkty ani na ocenę bezpieczeństwa pacjenta.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
