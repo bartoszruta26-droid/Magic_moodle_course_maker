@@ -10,6 +10,7 @@ from dataclasses import dataclass
 from typing import Any
 from urllib.parse import unquote, urlsplit
 
+from .activity_urls import normalize_activity_url
 from .gift import LEGACY_MED10_COURSE, GiftParseError, parse_gift, validate_question_bank
 from .io_utils import atomic_write_text
 from .models import Course
@@ -637,19 +638,8 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
                         f"Aktywność URL '{activity.name}' nie zawiera pola externalurl/url."
                     )
                     continue
-                normalized_url = target_url.strip()
-                try:
-                    parsed_url = urlsplit(normalized_url)
-                    valid_url = (
-                        parsed_url.scheme.lower() in {"http", "https"}
-                        and bool(parsed_url.hostname)
-                        and not any(character.isspace() for character in normalized_url)
-                    )
-                    if parsed_url.port is not None:
-                        valid_url = valid_url and 1 <= parsed_url.port <= 65535
-                except ValueError:
-                    valid_url = False
-                if not valid_url:
+                normalized_url = normalize_activity_url(target_url)
+                if normalized_url is None:
                     warnings.append(
                         f"Aktywność URL '{activity.name}' ma nieprawidłowy adres: "
                         "wymagany jest bezwzględny adres HTTP lub HTTPS."

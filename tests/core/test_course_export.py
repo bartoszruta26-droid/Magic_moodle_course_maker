@@ -1558,3 +1558,39 @@ def test_glossary_entry_limit_matches_publish_plan_without_truncating(tmp_path):
     with pytest.raises(ValueError, match=r"Słownik.*500 haseł"):
         export_course_json(glossary(501), target)
     assert target.read_bytes() == baseline
+
+
+def test_url_export_matches_planner_without_rewriting_source_or_replacing_last_manifest(tmp_path):
+    from dataclasses import replace
+
+    import pytest
+
+    from magic_moodle.moodle_publish import build_publish_plan
+
+    course = _course(tmp_path)
+    section = course.sections[0]
+    template = section.activities[0]
+
+    def with_url(resource, config):
+        activity = replace(template, kind="url", ref="link.yaml", name="Link",
+                           resource=resource, config=config, content={})
+        return replace(course, sections=[replace(section, activities=[activity])])
+
+    raw = "  https://example.invalid:8443/course?mode=demo#unit  "
+    valid = with_url({"url": raw}, {"externalurl": "https://example.invalid/legacy"})
+    output = tmp_path / "manifest.json"
+    export_course_json(valid, output)
+    original = output.read_bytes()
+    entry = json.loads(original)["sections"][0]["activities"][0]
+    assert entry["resource"]["url"] == raw
+    assert build_publish_plan(valid, 1).activities[0]["externalurl"] == raw.strip()
+
+    for malformed in ("lessons/intro", "https://example.invalid/course intro",
+                      "https://example.invalid:65536/course"):
+        course_with_typo = with_url({"url": malformed}, {"externalurl": raw})
+        plan = build_publish_plan(course_with_typo, 1)
+        assert not plan.activities
+        assert any("bezwzględny adres HTTP lub HTTPS" in warning for warning in plan.warnings)
+        with pytest.raises(ValueError, match="bezwzględny adres HTTP lub HTTPS"):
+            export_course_json(course_with_typo, output)
+        assert output.read_bytes() == original

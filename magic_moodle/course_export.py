@@ -12,6 +12,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any
 
+from .activity_urls import normalize_activity_url
 from .gift import GiftParseError, LEGACY_MED10_COURSE, parse_gift
 from .io_utils import atomic_write_text
 from .models import Activity, Course, Section
@@ -171,6 +172,10 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
                or activity.config.get("externalurl") or activity.config.get("url"))
         if not isinstance(url, str) or not url.strip():
             raise ValueError(f"Odnośnik {activity.ref!r}: brak adresu.")
+        if normalize_activity_url(url) is None:
+            raise ValueError(
+                f"Odnośnik {activity.ref!r}: wymagany jest bezwzględny adres HTTP lub HTTPS."
+            )
     elif activity.kind in {"page", "label"}:
         if not activity.content:
             raise ValueError(f"Aktywność {activity.ref!r}: brak treści strony lub etykiety.")
