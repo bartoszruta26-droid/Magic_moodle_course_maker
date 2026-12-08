@@ -908,6 +908,38 @@ Kan. 718 wiąże nawrócenie po chrzcie z prowadzeniem przez Ducha Świętego, �
 
 **Ćwiczenie:** [karta PCP (CSV)](assets/02_07_karta_pojednania_i_czestotliwosci.csv). W PCP3 zapisz osobno adresata i treść obu zdań kanonu. Nie pytaj uczestników o ich osobiste doświadczenia ani o treść spowiedzi. Parafrazę porównano z oficjalnym tekstem łacińskim 8 XII 2026. Materiał nie jest przekładem urzędowym ani rozstrzygnięciem indywidualnym.
 
+<a id="tryb-zwyczajny-i-wyjatek-pokuty"></a>
+
+### 5.47. Tryb zwyczajny i wyjątki w sakramencie pokuty
+
+[CCEO, kan. 720–721](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] odróżnia sposób zwyczajny, warunki wyjątkowej absolucji udzielanej jednocześnie wielu osobom i wymagania wobec przyjmującego. Kan. 720 §1 wskazuje spowiedź indywidualną i integralną oraz rozgrzeszenie jako zwyczajny sposób pojednania osoby świadomej ciężkiego grzechu. Z takiej spowiedzi zwalnia tylko niemożność fizyczna lub moralna; wówczas pojednanie jest możliwe również w inny sposób. Nie jest to automatycznie podstawa do absolucji ogólnej.
+
+Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualnej spowiedzi: niebezpieczeństwo śmierci połączone z brakiem czasu na posługę wobec poszczególnych osób albo poważną konieczność w warunkach opisanych w normie. Sam liczny udział w uroczystości lub pielgrzymce nie wystarcza do uznania takiej konieczności. Poważną konieczność stwierdza biskup eparchialny (§3). Kan. 721 odrębnie wymaga właściwego usposobienia i postanowienia wyznania w odpowiednim czasie, indywidualnie, grzechów ciężkich, których obecnie nie można w ten sposób wyznać. W miarę możliwości wyjaśnia się te warunki i zachęca każdą osobę do aktu żalu, także w niebezpieczeństwie śmierci.
+
+| Karta | Fikcyjna sytuacja | Kanon | Rozróżnienie |
+|---|---|---|---|
+| TSW1 | Autor notatki zamienia niemożność fizyczną lub moralną na zwykłą niedogodność. | 720 §1 | Trudność organizacyjna nie jest automatycznie niemożnością wskazaną w przepisie; oddziel zwykły sposób pojednania od wyjątku. |
+| TSW2 | Grupa przywołuje wyłącznie liczbę osób podczas pielgrzymki jako uzasadnienie poważnej konieczności. | 720 §2, 2° i §3 | Sam tłum nie wystarcza. Nie rozstrzygaj w imieniu biskupa eparchialnego. |
+| TSW3 | Opis wymienia niebezpieczeństwo śmierci, lecz nie mówi, czy jest czas na posługę poszczególnym osobom. | 720 §2, 1° | Zaznacz brak drugiej informacji zamiast wyciągać wniosek z samej pierwszej przesłanki. |
+| TSW4 | Streszczenie opisuje warunki udzielenia absolucji, pomija jednak to, czego wymaga się od przyjmującego. | 721 §§1–2 | Rozdziel warunki udzielenia i przyjęcia: m.in. właściwe usposobienie i postanowienie indywidualnego wyznania w odpowiednim czasie. |
+
+**Ćwiczenie:** [karta TSW (CSV)](assets/02_07_karta_trybu_spowiedzi_i_wyjatku.csv). W TSW2 i TSW3 podkreśl brakujące przesłanki. W TSW4 zapisz, które zdanie dotyczy szafarza, a które przyjmującego. Nie rozstrzygamy żadnej konkretnej sprawy sumienia. Parafrazę porównano z oficjalnym tekstem łacińskim 9 XII 2026 czasu polskiego. Materiał nie jest przekładem urzędowym ani rozstrzygnięciem indywidualnym.
+
+<a id="szafarz-i-uprawnienie-pokuty"></a>
+
+### 5.48. Święcenia, uprawnienie i zakres jego użycia
+
+[CCEO, kan. 722 §§1–4 i 723 §1](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] odróżnia szafarza sakramentu, uprawnienie do jego sprawowania oraz warunki korzystania z tego uprawnienia. Szafarzem jest wyłącznie kapłan. Biskup ma wskazaną w §2 możliwość z mocy prawa; wyraźny sprzeciw biskupa eparchialnego w przypadku szczególnym dotyczy w tym paragrafie godziwości. Prezbiter do ważnego działania potrzebuje również uprawnienia, wynikającego z prawa albo nadania przez właściwą władzę (§3). Przykładowo proboszcz dysponuje nim z urzędu w granicach właściwości (kan. 723 §1). Przy używaniu uprawnienia poza własnym środowiskiem kan. 722 §4 rozróżnia ważność od godziwości i wymienia dodatkowe warunki; nie przenoś automatycznie zastrzeżenia dotyczącego biskupa w §2 na odrębny przepis dotyczący prezbitera.
+
+| Karta | Fikcyjna sytuacja | Kanon | Rozróżnienie |
+|---|---|---|---|
+| SUP1 | Notatka przypisuje prowadzącemu katechezę możliwość udzielania sakramentu na podstawie funkcji dydaktycznej. | 722 §1 | Posługa dydaktyczna nie jest przesłanką wymienioną w normie o szafarzu. |
+| SUP2 | Podano, że szafarz jest prezbiterem, ale pominięto, skąd ma wymagane uprawnienie. | 722 §3 | Odróżnij święcenia od uprawnienia. Brak danych nie jest dowodem ani posiadania, ani braku uprawnienia. |
+| SUP3 | Raport powołuje się na urząd proboszcza, nie podaje jednak miejsca lub zakresu, którego dotyczy pytanie. | 723 §1 | Wskaż granice właściwości urzędu. Dopiero wtedy odczytaj normę o korzystaniu z uprawnienia w tym kontekście. |
+| SUP4 | Autor chce z jednego przepisu o biskupie wyprowadzić identyczny skutek dla każdego prezbitera. | 722 §§2–4 | Wróć do właściwego paragrafu i oddziel ważność od godziwości. Nie przenoś warunków między adresatami. |
+
+**Ćwiczenie:** [karta SUP (CSV)](assets/02_07_karta_szafarza_i_uprawnienia_pokuty.csv). Dla SUP2 i SUP4 przygotuj trzy pola notatki: adresat, źródło uprawnienia, wymienione warunki. Nie orzekaj ważności rzeczywistego sakramentu w ćwiczeniu. Parafrazę porównano z oficjalnym tekstem łacińskim 9 XII 2026 czasu polskiego. Materiał nie jest przekładem urzędowym ani rozstrzygnięciem indywidualnym.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -918,7 +950,7 @@ Kan. 718 wiąże nawrócenie po chrzcie z prowadzeniem przez Ducha Świętego, �
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
