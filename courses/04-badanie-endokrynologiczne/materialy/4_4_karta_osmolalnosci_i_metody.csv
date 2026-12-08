@@ -1,0 +1,5 @@
+id;probki;metoda_1;odczyt_1;metoda_2;odczyt_2;ograniczenie
+OMC-01;ta_sama;pasek;1.010;refraktometria;1.020;Nie znamy osmolalności ani przyczyny rozbieżności
+OMC-02;ta_sama_po_kontrascie;refraktometria;1.031;osmometria;420 mOsm/kg wody;Brak podstaw do korekty liczbowej
+OMC-03;rozne_08_i_14;pasek;1.010;osmometria;480 mOsm/kg wody;Nie przenoś wyniku pomiędzy próbkami
+OMC-04;jedna;nieudokumentowana;1.015;;;Brak wyniku zmierzonej osmolalności

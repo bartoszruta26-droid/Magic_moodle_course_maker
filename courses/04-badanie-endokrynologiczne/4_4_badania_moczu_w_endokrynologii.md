@@ -529,6 +529,25 @@ Osmolalność i ciężar właściwy są powiązane, ale nie są tym samym. Cię�
 
 Jeśli ocena zdolności zagęszczania moczu ma znaczenie diagnostyczne, preferuje się bezpośredni pomiar osmolalności. Ciężar właściwy może być użyteczny orientacyjnie, ale nie powinien zastępować osmolalności w specjalistycznej diagnostyce poliurii i polidypsji.
 
+<a id="osmolalnosc-a-metoda-ciezaru-wlasciwego"></a>
+
+#### 9.4.1. Ten sam opis wyniku nie oznacza tej samej metody
+
+**Cel ćwiczenia:** przed porównaniem dwóch wpisów rozpoznać, czy chodzi o szacunkowy wynik z paska, gęstość względną ustaloną refraktometrycznie czy osmolalność zmierzoną osmometrem.
+
+W polskich raportach termin „ciężar właściwy” może oznaczać gęstość względną moczu. Pasek szacuje ją na podstawie reakcji z jonami w moczu; refraktometria wykorzystuje współczynnik załamania światła. Osmometr mierzący obniżenie temperatury krzepnięcia dostarcza innej wielkości: osmolalności w mOsm/kg wody. Nie ma uniwersalnego przelicznika z ciężaru właściwego na osmolalność. Nawet przy dwóch odczytach z jednej próbki nie wolno traktować ich zamiennie.
+
+| Przypadek fikcyjny | Dane udostępnione uczącemu się | Co można zapisać | Czego nadal nie wiadomo |
+|---|---|---|---|
+| OMC-01 | W tej samej próbce: „1,010 z paska” i „1,020 z refraktometru” | Metody są różne; odczyty należy zachować wraz z nazwami metod. | Która substancja wpłynęła na rozbieżność ani ile wynosi osmolalność. |
+| OMC-02 | Próbka po badaniu z kontrastem jodowym; refraktometria 1,031 i osmometria 420 mOsm/kg wody | To dwa osobne wyniki. W opisie należy zachować informację o kontraście. | Nie można przypisać całej rozbieżności kontrastowi ani obliczyć korekty. |
+| OMC-03 | Pasek 1,010 o 08:00 i osmometria 480 mOsm/kg wody o 14:00, różne mikcje | Wpisy dotyczą dwóch różnych próbek. | Nie wiadomo, jak wyglądałaby osmolalność próbki z 08:00. |
+| OMC-04 | „1,015” bez opisanej metody, podczas gdy zadanie wymaga zmierzonej osmolalności | Metoda nieudokumentowana; brak wyniku mierzonego osmometrem. | Liczby nie przepisuje się jako mOsm/kg wody ani nie stosuje do niej wzoru szacującego. |
+
+**Wniosek do dyskusji:** przy porównaniu odczytów najpierw sprawdź czas i identyfikator próbki, potem metodę oraz jednostkę, a dopiero na końcu interpretuj wielkość. Dane z tabeli służą wyłącznie do nauki czytania raportu; nie są progami diagnostycznymi ani wskazaniem do samodzielnej zmiany leczenia.
+
+[Karta czterech ćwiczeń CSV](materialy/4_4_karta_osmolalnosci_i_metody.csv). Źródło: [EFLM European Urinalysis Guideline 2023](https://doi.org/10.1515/cclm-2024-0070), §§ 5.2.1.4, 5.4.1.1–5.4.1.2 i 5.4.2.2–5.4.2.3 (poz. 30).
+
 ## 10. Ciężar właściwy moczu
 
 Ciężar właściwy jest stosunkiem gęstości moczu do gęstości wody w określonych warunkach pomiaru. Wynik zależy od ilości i masy rozpuszczonych substancji. Paski testowe oceniają go pośrednio, a refraktometria mierzy współczynnik załamania światła.
@@ -1401,6 +1420,7 @@ Uczestnik powinien:
 
 28. Trombetti A, Al-Daghri N, Brandi ML, Cannata-Andía JB, Cavalier E, Chandran M, et al. Interdisciplinary management of FGF23-related phosphate wasting syndromes: a Consensus Statement on the evaluation, diagnosis and care of patients with X-linked hypophosphataemia. Nat Rev Endocrinol. 2022;18(6):366–384. [doi:10.1038/s41574-022-00662-x](https://www.nature.com/articles/s41574-022-00662-x).
 29. Jędrusik P, Symonides B, Wojciechowska E, Gryglas A, Gaciong Z. Diagnostic value of potassium level in a spot urine sample as an index of 24-hour urinary potassium excretion in unselected patients hospitalized in a hypertension unit. PLoS One. 2017;12(6):e0180117. [doi:10.1371/journal.pone.0180117](https://doi.org/10.1371/journal.pone.0180117).
+30. Kouri TT, Hofmann W, Falbo R, Oyaert M, Schubert S, Gertsen JB, et al. The EFLM European Urinalysis Guideline 2023. Clin Chem Lab Med. 2024;62(9):1653–1786. [doi:10.1515/cclm-2024-0070](https://doi.org/10.1515/cclm-2024-0070).
 
 ### Uwagi do bibliografii
 
