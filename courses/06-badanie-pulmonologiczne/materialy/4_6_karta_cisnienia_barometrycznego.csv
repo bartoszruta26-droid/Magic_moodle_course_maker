@@ -1,0 +1,5 @@
+id,sytuacja_fikcyjna,oczekiwany_odczyt,odpowiedz_uczestnika
+"CBD1","Raport podaje 100 kPa w polu ciśnienia otoczenia oraz oddzielne wartości DLCO przed i po korekcie.","100 kPa opisuje warunek pomiaru; nie jest wynikiem DLCO. Przekaż już skorygowaną wartość z jej etykietą, nie powtarzaj korekty.",""
+"CBD2","Pierwszy wydruk podaje ciśnienie w mmHg, drugi w kPa. Oba zachowują datę i miejsce badania.","Nie porównuj samych liczb. Upewnij się, że w obu przypadkach jest to ciśnienie otoczenia, i zachowaj jednostki.",""
+"CBD3","Otrzymano jeden wynik DLCO oraz dzisiejszą wartość ciśnienia z aplikacji pogodowej; badanie wykonano przed tygodniem.","Nie zastępuj warunku z badania późniejszą liczbą. Zapisz brak potwierdzonego ciśnienia i statusu korekty w oryginalnym raporcie.",""
+"CBD4","Dwa raporty mają to samo ciśnienie otoczenia, ale tylko jeden określa, czy wynik dostosowano.","Równe ciśnienie nie potwierdza tego samego sposobu raportowania. Ustal brakującą etykietę przed zestawieniem wyników.",""

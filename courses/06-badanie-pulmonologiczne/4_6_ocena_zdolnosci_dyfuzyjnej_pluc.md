@@ -293,6 +293,21 @@ Nie przenoś do przekazania samej liczby. [Tabela 4 standardu ERS/ATS](https://p
 **Ćwiczenie:** uzupełnij [kartę wersji odniesienia GLI (CSV)](materialy/4_6_karta_wersji_odniesienia_gli.csv). Oddziel nazwę pomiaru, wersję równania, jego udokumentowany zakres oraz wartość zmierzoną. Nie przeliczaj wyniku, nie interpoluj poza zakresem i nie rozpoznawaj choroby na podstawie samych przykładów.
 
 
+<a id="dlco-cisnienie-z-czasu-badania"></a>
+
+### 4.6.3.10. Ciśnienie z czasu pomiaru i status korekty DLCO
+
+**Cel:** w notatce zachować osobno warunek pomiaru, jednostkę i informację, czy wynik jest już skorygowany. [ERS/ATS, standard DLCO z 2017 r., tabela 4 i część o ciśnieniu barometrycznym](https://doi.org/10.1183/13993003.00016-2016) traktuje ciśnienie barometryczne jako czynnik środowiskowy i odróżnia zmierzoną DLCO od wartości skorygowanej do warunków standardowych. Ciśnienie otoczenia nie jest ciśnieniem parcjalnym tlenu ani jednostką samego wyniku. Ćwiczenie dotyczy odczytu etykiet, nie przeliczania wyniku ani przypisywania różnicy chorobie.
+
+| Karta | Fikcyjny raport | Właściwy zapis |
+| --- | --- | --- |
+| CBD1 | Raport podaje 100 kPa w polu ciśnienia otoczenia oraz oddzielne wartości DLCO przed i po korekcie. | 100 kPa opisuje warunek pomiaru; nie jest wynikiem DLCO. Przekaż już skorygowaną wartość z jej etykietą, nie powtarzaj korekty. |
+| CBD2 | Pierwszy wydruk podaje ciśnienie w mmHg, drugi w kPa. Oba zachowują datę i miejsce badania. | Nie porównuj samych liczb. Upewnij się, że w obu przypadkach jest to ciśnienie otoczenia, i zachowaj jednostki. |
+| CBD3 | Otrzymano jeden wynik DLCO oraz dzisiejszą wartość ciśnienia z aplikacji pogodowej; badanie wykonano przed tygodniem. | Nie zastępuj warunku z badania późniejszą liczbą. Zapisz brak potwierdzonego ciśnienia i statusu korekty w oryginalnym raporcie. |
+| CBD4 | Dwa raporty mają to samo ciśnienie otoczenia, ale tylko jeden określa, czy wynik dostosowano. | Równe ciśnienie nie potwierdza tego samego sposobu raportowania. Ustal brakującą etykietę przed zestawieniem wyników. |
+
+**Ćwiczenie:** użyj [karty ciśnienia barometrycznego (CSV)](materialy/4_6_karta_cisnienia_barometrycznego.csv). Przy każdym zapisie nazwij rodzaj ciśnienia, jednostkę, związek zapisu z czasem badania i status korekty wyniku. Gdy brakuje pochodzenia liczby lub rodzaju wyniku, wskaż, co trzeba potwierdzić w pracowni. Nie koryguj wyniku na podstawie tych przykładów.
+
 ## 4.6.4. Materiały audiowizualne i źródła internetowe
 
 [Omówienie standardu interpretacyjnego ERS/ATS](https://channel.ersnet.org/media-241-ersats-technical-standard-on-interpretive-strategies-for-routine-lung-function-tests), ERS Respiratory Channel, anglojęzyczna strona wydawcy. 6 XII 2026 potwierdzono tytuł i powiązanie z publikacją [2]. Nie potwierdzono odtwarzania, napisów ani praw do ponownego użycia. Zadanie nie wymaga nagrania: równoważny materiał stanowią tabela i opis procesu powyżej oraz rycina 11 w standardzie [2], bez kopiowania grafiki.
