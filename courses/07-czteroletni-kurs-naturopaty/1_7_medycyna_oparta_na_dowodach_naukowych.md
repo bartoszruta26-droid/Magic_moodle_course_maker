@@ -1219,6 +1219,25 @@ Zaznacz różnicę między drugim głosem oddanym przed poznaniem pierwszej decy
 
 **Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Pełny tekst](https://www.bmj.com/content/372/bmj.n160), pozycja 10a (sprawdzono 8 grudnia 2026 r.).
 
+<a id="zmienne-poza-wynikiem-prisma"></a>
+
+### 1.7.49.10. Zmienne poza wynikiem: co odczytano, a co założono?
+
+**Cel:** rozdziel wynik badania od charakterystyk uczestników, sposobu prowadzenia interwencji, miejsca badania i źródeł finansowania. [PRISMA 2020, pozycja 10b](https://www.bmj.com/content/372/bmj.n160) zaleca zdefiniowanie pozostałych zmiennych, których szukano, oraz jawne opisanie założeń dotyczących braków lub niejasnych informacji. Nie utożsamiaj braku opisu z nieobecnością danej cechy, a wnioskowania zespołu z faktem stwierdzonym przez autorów.
+
+**Ślad danych:** zapisuj nazwę pola i jego definicję, miejsce w raporcie i dosłowny sens dostępnej informacji oraz oddzielny status: „podano”, „nie podano” albo „przyjęto założenie”. Jeżeli założenie wpłynęło na grupowanie badań, zachowaj też uzasadnienie i wskaż, gdzie wynik będzie zależeć od tej decyzji. Oznaczenie statusu służy przejrzystości, nie zastępuje oceny jakości badania.
+
+| Karta | Fikcyjna dokumentacja | Odczyt do ćwiczenia |
+| --- | --- | --- |
+| BZP1 | Raport opisuje finansowanie zakupu materiałów, ale nie wspomina o sponsorze całego badania. | Odnotuj zakres wsparcia i brak informacji o pozostałej części; nie wpisuj „brak finansowania”. |
+| BZP2 | Autorzy piszą „zajęcia grupowe”, lecz nie podają czasu trwania spotkania. | Zachowaj znaną formę i oznacz nieznany czas. Nie przepisuj 60 minut z innego badania jako faktu. |
+| BZP3 | Raport opisuje uczestników jako osoby dorosłe bez podania dolnej granicy wieku. Zespół w analizie przyjął co najmniej 18 lat. | Przytocz tekst źródła, wyraźnie oznacz założenie o granicy i uzasadnij, dlaczego zespół je przyjął. |
+| BZP4 | Jedna publikacja podaje dane o kraju, druga opisuje kilka ośrodków bez nazw krajów. | Zdefiniuj pola osobno. Informacja o liczbie ośrodków nie pozwala uzupełnić brakującego kraju. |
+
+**Praca własna:** [uzupełnij kartę BZP (CSV)](media/1_7_karta_zmiennych_i_zalozen_prisma.csv). W BZP1 wpisz zakres ujawnionego wsparcia, a w BZP3 zapisz osobno opis źródłowy i założenie. Karta ćwiczy ocenę metody raportowania, nie skuteczność interwencji.
+
+**Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Pełny tekst](https://www.bmj.com/content/372/bmj.n160), pozycja 10b (sprawdzono 8 grudnia 2026 r.).
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
