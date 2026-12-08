@@ -1,0 +1,5 @@
+id;co_sprawdzono;zapisy_o_dacie;strategia;wniosek
+ZDS1;Baza A i rejestr B;2024-05-15 / 2025-02-11;Nie jest przedmiotem przypadku;Data publikacji 2026 nie zastępuje dwóch dat
+ZDS2;Bazy A i C;Obie daty opisane;Tylko pełna strategia A;Dla C brakuje wykonanej strategii i filtrów
+ZDS3;Rejestr;2026-03-20;Rekordy z lat 2010–2023;Granica filtra nie jest datą zapytania
+ZDS4;Strona internetowa;Brak daty;Lista terminów i filtrów jest dostępna;Nie można ocenić aktualności dla tego źródła

@@ -1143,6 +1143,25 @@ Najpierw nazwij wynik, porównanie i okno obserwacji. W kolumnie „21” zaznac
 
 **Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [doi:10.1136/bmj.n160](https://www.bmj.com/content/372/bmj.n160), pozycje 14–15 i 21–22 (sprawdzono 8 grudnia 2026 r.).
 
+<a id="data-i-strategia-wyszukiwania"></a>
+
+### 1.7.49.6. Data ostatniego wyszukiwania nie zastępuje strategii
+
+**Cel ćwiczenia:** przeczytaj metody przeglądu i wskaż, co faktycznie przeszukano, kiedy to zrobiono i jakie zapytanie zastosowano. Pozycja **6** PRISMA 2020 dotyczy źródeł i daty ostatniego przeszukania lub konsultacji każdego z nich. Pozycja **7** dotyczy pełnych strategii dla baz, rejestrów i stron, wraz z zastosowanymi filtrami i ograniczeniami. Data publikacji artykułu, granica lat dopuszczonych w zapytaniu i data uruchomienia zapytania to trzy odrębne informacje.
+
+W pracy z dwiema bazami nie przenoś automatycznie zapisanej składni z jednej platformy do drugiej. Jeżeli autorzy podają załącznik, sprawdź, czy zawiera faktyczne zapytanie dla wskazanego źródła i czy podano ograniczenia. Brak zapisu filtra nie dowodzi, że go nie było. Odtworzenie zapytania w późniejszym dniu może zwrócić inny zbiór rekordów; opisane metody pomagają wyjaśnić zmianę, ale nie gwarantują identycznego wyniku ani kompletności przeglądu.
+
+| Karta | Fikcyjna dokumentacja | Wniosek do wpisania |
+| --- | --- | --- |
+| ZDS1 | Artykuł opublikowano w 2026 r. Bazę A przeszukano 15 maja 2024 r., rejestr B 11 lutego 2025 r. | Zapisz datę osobno dla każdego źródła. Nie przypisuj obu źródłom daty publikacji lub nowszej daty rejestru. |
+| ZDS2 | Dla bazy A podano datę i pełną strategię. Dla bazy C podano datę oraz zdanie „analogicznie”, bez składni i filtrów. | Dla C można ustalić datę, ale nie odtworzyć pełnej strategii na podstawie tej informacji. |
+| ZDS3 | Rejestr sprawdzono 20 marca 2026 r. z filtrem rekordów z lat 2010–2023. | Rok 2023 to granica filtra, a rok 2026 to data wykonania. Zanotuj obie informacje. |
+| ZDS4 | Dla strony jest dokładna lista terminów i filtrów, ale nie podano daty ostatniej konsultacji. | Zapisz, że opisano kwerendę, lecz nie można ustalić aktualności dla tego źródła. |
+
+**Praca własna:** [pobierz kartę ZDS (CSV)](media/1_7_karta_dat_i_strategii_wyszukiwania.csv) i wpisz po jednym następnym kroku dla ZDS2 i ZDS4, np. sprawdzenie wersjonowanego załącznika metod lub dziennika wyszukiwania. Brak danych oznacz wprost. Karty są fikcyjne i uczą odczytu dokumentacji, nie oceny skuteczności terapii.
+
+**Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Pełny tekst](https://www.bmj.com/content/372/bmj.n160), pozycje 6 i 7 (sprawdzono 8 grudnia 2026 r.).
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
