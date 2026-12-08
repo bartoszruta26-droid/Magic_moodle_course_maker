@@ -609,10 +609,13 @@ def import_markdown_course(
         )
 
     modules, unlisted_sources = _parse_outline_with_sources(source_path)
-    course_title = (title or " ".join(source_path.parent.name.split("-"))).strip()
-    course_short = (short_name or _slug(source_path.parent.name)[:40]).strip()
-    if not course_title or not course_short:
-        raise MarkdownImportError("Tytuł i nazwa skrócona kursu nie mogą być puste.")
+    course_title = " ".join(source_path.parent.name.split("-")) if title is None else title
+    course_short = _slug(source_path.parent.name)[:40] if short_name is None else short_name
+    if not isinstance(course_title, str) or not course_title.strip():
+        raise MarkdownImportError("Tytuł kursu musi być niepustym tekstem.")
+    if not isinstance(course_short, str) or not course_short.strip():
+        raise MarkdownImportError("Nazwa skrócona kursu musi być niepustym tekstem.")
+    course_title, course_short = course_title.strip(), course_short.strip()
 
     # Resolve Book limits before the first write. Keep the validated parts so
     # the generated Book comes from the same source revision we just checked.

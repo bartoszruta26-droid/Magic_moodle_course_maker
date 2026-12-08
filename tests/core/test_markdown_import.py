@@ -1495,3 +1495,16 @@ def test_import_preflights_book_limits_before_writing_and_allows_corrected_retry
     assert len(chapters) == 200 and chapters[1]["title"] == "ą" * 255
     assert "".join(book.content[c["content_file"]] for c in chapters) == text
     assert len(course_manifest(model)["sections"][0]["activities"]) == 2
+
+@pytest.mark.parametrize("key,diagnostic", [("title", "Tytuł kursu"), ("short_name", "Nazwa skrócona kursu")])
+@pytest.mark.parametrize("value", ["", " \t", 0, False, 42])
+def test_import_explicit_invalid_course_name_does_not_fall_back(tmp_path, key, diagnostic, value):
+    source = _source_tree(tmp_path)
+    dest = tmp_path / "new-result"
+    with pytest.raises(MarkdownImportError, match=diagnostic):
+        import_markdown_course(source, dest, **{key: value})
+    assert not dest.exists()
+    import_markdown_course(source, dest, **{key: "  Jawna nazwa  "})
+    course = load_course(dest)
+    assert (course.full_name if key == "title" else course.short_name) == "Jawna nazwa"
+    assert (course.short_name if key == "title" else course.full_name) == "source"
