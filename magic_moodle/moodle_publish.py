@@ -11,6 +11,7 @@ from dataclasses import dataclass
 from typing import Any
 from urllib.parse import unquote, urlsplit
 
+from .activity_intro import valid_short_intro
 from .activity_urls import normalize_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering
 from .gift import LEGACY_MED10_COURSE, GiftParseError, parse_gift, validate_question_bank
@@ -261,7 +262,7 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
                     warnings.append(f"Quiz '{activity.name}' musi zawierać od 1 do 250 pytań.")
                     continue
                 intro = activity.resource.get("intro", "")
-                if not isinstance(intro, str) or len(intro) > 20000:
+                if not valid_short_intro(intro):
                     warnings.append(f"Quiz '{activity.name}': intro musi być tekstem do 20 000 znaków.")
                     continue
                 timelimit = activity.resource.get("time_limit", 0)
@@ -410,7 +411,7 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
                 if entries_invalid or len(planned_entries) != len(entries):
                     continue
                 intro_source = activity.resource.get("intro", "")
-                if not isinstance(intro_source, str) or len(intro_source) > 20000:
+                if not valid_short_intro(intro_source):
                     warnings.append(f"Słownik '{activity.name}': intro musi być tekstem do 20 000 znaków.")
                     continue
                 item.update({
@@ -440,7 +441,7 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
                     warnings.append(f"Plik '{activity.name}': rozmiar musi mieścić się w zakresie 1 B–5 MiB.")
                     continue
                 intro_source = activity.resource.get("intro", "")
-                if not isinstance(intro_source, str) or len(intro_source) > 20000:
+                if not valid_short_intro(intro_source):
                     warnings.append(f"Plik '{activity.name}': intro musi być tekstem do 20 000 znaków.")
                     continue
                 item.update({

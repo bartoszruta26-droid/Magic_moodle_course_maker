@@ -12,6 +12,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any
 
+from .activity_intro import valid_short_intro
 from .activity_urls import normalize_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering
 from .gift import GiftParseError, LEGACY_MED10_COURSE, parse_gift
@@ -47,6 +48,10 @@ def _json_value(value: Any) -> Any:
 
 def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
     """Refuse partial snapshots of learning material."""
+    short_intro_kinds = {"quiz": "Quiz", "file": "Plik", "glossary": "Słownik"}
+    if activity.kind in short_intro_kinds and not valid_short_intro(activity.resource.get("intro", "")):
+        label = short_intro_kinds[activity.kind]
+        raise ValueError(f"{label} {activity.ref!r}: intro musi być tekstem do 20 000 znaków.")
     if activity.kind == "book":
         numbering = activity.resource.get("numbering", 1)
         if not is_book_numbering(numbering):
@@ -132,9 +137,6 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
                 f"Zadanie {activity.ref!r}: brak zadeklarowanego pliku instrukcji; nie wczytano {ref!r}."
             )
     elif activity.kind == "glossary":
-        intro = activity.resource.get("intro", "")
-        if not isinstance(intro, str) or len(intro) > 20000:
-            raise ValueError(f"Słownik {activity.ref!r}: intro musi być tekstem do 20 000 znaków.")
         entries = activity.resource.get("entries")
         if not isinstance(entries, list) or not entries:
             raise ValueError(f"Słownik {activity.ref!r}: brak listy haseł.")

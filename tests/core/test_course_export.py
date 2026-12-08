@@ -1729,3 +1729,57 @@ def test_glossary_intro_preflight_matches_plan_and_preserves_manifest(tmp_path):
         with pytest.raises(ValueError, match="intro musi być tekstem do 20 000 znaków"):
             export_course_json(invalid, output)
         assert output.read_bytes() == original
+
+
+def _check_quiz_or_file_intro_preflight(tmp_path, kind):
+    from dataclasses import replace
+
+    import pytest
+
+    from magic_moodle.moodle_publish import build_publish_plan
+
+    course = _course(tmp_path / "course")
+    section = course.sections[0]
+    activity = section.activities[0]
+    output = tmp_path / "manifest.json"
+    if kind == "quiz":
+        content = {"questions.gift": "::Q::Fikcyjne pytanie? {=Tak ~Nie}"}
+        resource = {"questions_file": "questions.gift"}
+    else:
+        content = {"synthetic.txt": "c3ludGV0eWN6bmUK"}
+        resource = {}
+
+    def prepare(extra):
+        item = replace(activity, kind=kind, content=content, resource={**resource, **extra})
+        return replace(course, sections=(replace(section, activities=(item,)),))
+
+    absent = prepare({})
+    planned = build_publish_plan(absent, 1)
+    assert planned.activities and not planned.warnings
+    assert "intro" not in course_manifest(absent)["sections"][0]["activities"][0]["resource"]
+
+    value = "_tekst_\n" + "ą" * (20000 - len("_tekst_\n"))
+    valid = prepare({"intro": value})
+    original = export_course_json(valid, output).read_bytes()
+    item = json.loads(original)["sections"][0]["activities"][0]
+    assert item["resource"]["intro"] == value
+    assert item["content"] == content
+    plan = build_publish_plan(valid, 1)
+    assert not plan.warnings and plan.activities
+
+    for malformed in (None, 42, value + "ć"):
+        bad = prepare({"intro": malformed})
+        rejected = build_publish_plan(bad, 1)
+        assert not rejected.activities
+        assert any("intro musi być tekstem do 20 000 znaków" in warning for warning in rejected.warnings)
+        with pytest.raises(ValueError, match="intro musi być tekstem do 20 000 znaków"):
+            export_course_json(bad, output)
+        assert output.read_bytes() == original
+
+
+def test_quiz_intro_preflight_matches_plan_and_preserves_manifest(tmp_path):
+    _check_quiz_or_file_intro_preflight(tmp_path, "quiz")
+
+
+def test_file_intro_preflight_matches_plan_and_preserves_manifest(tmp_path):
+    _check_quiz_or_file_intro_preflight(tmp_path, "file")
