@@ -1,0 +1,5 @@
+id;typ_liczby;n_do_sredniej;wartosc_zrodlowa;sd_wyliczone;uwaga
+BSO1;SE_sredniej_jednej_grupy;25;0.60;3.00;Wyliczone z SE a nie podane w raporcie
+BSO2;SE_sredniej_jednej_grupy;16;0.60;2.40;N wyniku nie N zapisanych
+BSO3;SE_roznicy_srednich;;0.60;;Nie stosuj wzoru dla jednej grupy
+BSO4;nieokreslona;;0.60;;Najpierw ustal rodzaj statystyki

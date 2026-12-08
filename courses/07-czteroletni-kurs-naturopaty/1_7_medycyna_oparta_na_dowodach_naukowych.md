@@ -1276,6 +1276,25 @@ Zaznacz różnicę między drugim głosem oddanym przed poznaniem pierwszej decy
 
 **Źródła metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Poz. 12](https://www.bmj.com/content/372/bmj.n160). [Cochrane Handbook, rozdz. 6, §§ 6.5.1.1–6.5.1.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06) (sprawdzono 8 grudnia 2026 r.).
 
+<a id="przeliczenie-se-na-sd-prisma"></a>
+
+### 1.7.49.13. Zanim przeliczysz błąd standardowy na odchylenie standardowe
+
+**Cel:** rozpoznaj, co opisuje liczba podana jako SE, i zapisz wszystkie dane potrzebne do jej przeliczenia. [PRISMA 2020, poz. 13b](https://www.bmj.com/content/372/bmj.n160) dotyczy raportowania przygotowania danych do syntezy, w tym przeliczeń i postępowania z brakującymi statystykami opisowymi. Nie nakazuje jednej metody postępowania przy każdym braku.
+
+W prostym przypadku z [podręcznika Cochrane, §6.5.2.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06) SE jest błędem standardowym **średniej z jednej grupy**, a n oznacza liczbę osób, które wniosły wynik do obliczenia tej samej średniej. Wtedy SD = SE × √n. SD opisuje zróżnicowanie pomiarów, a SE precyzję oszacowania średniej. Nie stosuj tego prostego przeliczenia do SE różnicy między średnimi ani do skorygowanych oszacowań bez ustalenia ich metody.
+
+| Karta | Fikcyjna dokumentacja | Odczyt do ćwiczenia |
+| --- | --- | --- |
+| BSO1 | Średnia jednej grupy; n = 25 z wynikiem; SE = 0,60 punktu. | SD = 3,00 punkty. Oznacz SD jako wyliczone z SE, nie wprost podane w raporcie. |
+| BSO2 | Pierwotnie zapisano 25 osób, ale średnią po interwencji i jej SE = 0,60 policzono z prostych pomiarów 16 osób. | Dla tej średniej SD = 2,40 punktu. Nie podstawiaj liczby zapisanych uczestników. |
+| BSO3 | SE = 0,60 dotyczy różnicy średnich między dwiema grupami, a nie średniej jednej grupy. | Prosty wzór dla jednej grupy tu nie wystarcza. Zachowaj typ oszacowania i nie przenoś SE do kolumny SD. |
+| BSO4 | Tabela mówi „średnia ± 0,60”, ale nie podaje, co oznacza druga liczba. | Nie nazywaj jej SE ani SD bez wyjaśnienia. Brak identyfikacji liczby nie jest zerowym SD. |
+
+**Praca własna:** [uzupełnij kartę BSO (CSV)](media/1_7_karta_przeliczenia_se_i_sd.csv). W wierszach BSO1 i BSO2 zachowaj źródłowe SE, liczebność dla danej średniej i nową wartość SD. W pozostałych przypadkach zapisz, które pole pozostaje niepotwierdzone. Ćwiczenie dotyczy odtwarzalności przeliczeń; nie rozstrzyga, czy wyniki nadają się do wspólnej syntezy ani czy interwencja działa.
+
+**Źródła metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Poz. 13b](https://www.bmj.com/content/372/bmj.n160). [Cochrane Handbook, §6.5.2.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06) (sprawdzono 8 grudnia 2026 r.).
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
