@@ -1,0 +1,5 @@
+id;fev1_l;fvc_l;svc_l;fivc_l;fev1_fvc;fev1_svc;granica
+MPS1;2.80;3.50;4.00;;0.80;0.70;Zapisuj mianowniki osobno
+MPS2;;;;;;;Sprawdź definicję VC w wydruku
+MPS3;;;3.80;;;;Niewiarygodnej FVC nie zastępuje się SVC
+MPS4;;;;3.60;;;FIVC nie jest powolną pojemnością życiową

@@ -235,6 +235,23 @@ Przy granicznej wartości sprawdź nazwę równania, zgodność serii przed lub 
 
 **Ćwiczenie:** uzupełnij [kartę WMT (CSV)](materialy/4_2_karta_fvc_i_tlc.csv). W WMT1 i WMT2 porównaj te same dane spirometryczne przy różnej dostępności wyniku TLC; w WMT4 zapisz, o co trzeba dopytać pracownię. To ćwiczenie z czytania raportów, nie kwalifikowanie do badań ani rozpoznawanie choroby.
 
+<a id="fvc-i-powolna-pojemnosc-zyciowa"></a>
+
+### 4.2.M. Ta sama FEV₁, dwa różne mianowniki: FVC i SVC
+
+**Cel:** przeczytaj nazwę i pochodzenie mianownika przed oceną ilorazu. FVC to natężona pojemność życiowa wyznaczona w manewrze wymuszonego wydechu. SVC to pojemność życiowa zmierzona przy powolnym manewrze. [ERS/ATS 2022, część „Obstructive ventilatory impairments”](https://publications.ersnet.org/lookup/doi/10.1183/13993003.01499-2021) [2] omawia różnicę między tymi pomiarami oraz wcześniejszy sposób zapisu FEV₁/VC z największą dostępną pojemnością życiową. Jeżeli w archiwalnym raporcie widzisz „VC”, sprawdź definicję pracowni. Nie zakładaj, że oznacza FVC lub SVC bez opisu metody. FIVC z § 4.2.G, czyli pojemność życiowa z natężonego wdechu na końcu manewru, nie jest zapisem powolnego manewru.
+
+**Klucz:** ten sam licznik i większy dodatni mianownik dają mniejszy iloraz. To zmiana rachunkowa, nie dowód pogorszenia funkcji. Progu odniesienia opisanego jako FEV₁/FVC nie przenosi się automatycznie na iloraz z innym mianownikiem. Nie zmieniaj nazw pól w raporcie i nie używaj SVC do uzupełnienia brakującej FVC.
+
+| Karta | Dane fikcyjne | Jak sformułować odczyt |
+| --- | --- | --- |
+| MPS1 | W tej samej sesji FEV₁ 2,80 l, FVC 3,50 l, SVC 4,00 l. | FEV₁/FVC = 0,80, a iloraz FEV₁/SVC = 0,70. Różne mianowniki dają różne liczby, bez rozstrzygania diagnozy. |
+| MPS2 | Dwa wydruki podają iloraz 0,76. Jeden opisuje FEV₁/FVC, drugi FEV₁/VC bez definicji VC. | Nie opisuj wyników jako równoważnych. Najpierw ustal rodzaj manewru i podstawę odniesienia drugiego ilorazu. |
+| MPS3 | Powolny manewr dał SVC 3,80 l. FVC oznaczono jako niewiarygodną z powodu przerwania wydechu. | Zachowaj SVC jako osobny wynik. Nie wpisuj 3,80 l w pole FVC i nie raportuj z tego FEV₁/FVC. |
+| MPS4 | Raport zawiera FIVC 3,60 l po natężonym wydechu. W spisie pomiarów nie ma powolnego manewru. | Nie przepisuj FIVC do pola SVC. Wskaż brak pomiaru SVC. |
+
+**Ćwiczenie:** [karta MPS (CSV)](materialy/4_2_karta_fvc_i_svc.csv). W MPS1 policz oba ilorazy i podpisz ich mianowniki. W MPS2 zapisz jedno pytanie do pracowni, a w MPS3 oznacz niedostępny iloraz bez podstawiania innego pomiaru. To ćwiczenie odczytu raportu; nie wykonuj ani nie interpretuj badania konkretnej osoby.
+
 ## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
 
 Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.
