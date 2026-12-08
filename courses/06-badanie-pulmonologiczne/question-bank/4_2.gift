@@ -105,3 +105,15 @@
 ~Brak wpisu dowodzi błędnego ustawienia zera.#Nie. To brak potwierdzenia, nie wykazany błąd.
 ~Weryfikacja 3 l dowodzi, że zero było poprawne w każdym późniejszym manewrze.#Nie. To odrębne kontrole.
 }
+
+::RSP-01::Pomiar FEV₁ 2,40 l przeliczono z wartościami należnymi 3,00 l i 3,20 l. Co wolno zapisać? {
+=Procent wynosi odpowiednio 80% i 75%, choć pomiar w litrach jest ten sam.#Tak. Zmienił się mianownik.
+~Wynik zmalał o 0,15 l.#Nie. Obie wartości zmierzone to 2,40 l.
+~Zmiana procentu sama dowodzi pogorszenia.#Nie. Nie zmieniono pomiaru, tylko jego odniesienie.
+}
+
+::RSP-02::Starszy raport podaje tylko procent bez wyniku w litrach i bez nazwy zestawu odniesienia. Co pomoże porównać pomiary? {
+=Pełny raport z wynikiem zmierzonym, jakością i zastosowanym odniesieniem.#Tak. Najpierw ustal podstawę porównania.
+~Odczyt tego procentu jako z-score.#Nie. To odrębne wielkości.
+~Przyjęcie, że w obu raportach użyto identycznego modelu.#Nie. Tego nie potwierdza dostępna dokumentacja.
+}

@@ -186,6 +186,23 @@ Według tabeli 7 [standardu ATS/ERS 2019](https://pmc.ncbi.nlm.nih.gov/articles/
 
 **Ćwiczenie:** [uzupełnij kartę ZPS (CSV)](materialy/4_2_karta_zerowania_przeplywu.csv). Dla ZPS2 nazwij błąd i dwa parametry, których dotyczy. Dla ZPS3 wskaż zapis, o który trzeba poprosić pracownię. Przykłady służą ocenie dokumentacji, nie rozpoznawaniu chorób ani obsłudze konkretnego urządzenia.
 
+<a id="zmiana-rownan-a-porownanie-spirometrii"></a>
+
+### 4.2.J. Ta sama objętość, inny procent: co zmieniło się w raporcie?
+
+**Cel:** w dwóch raportach zaznacz osobno wartość zmierzoną, np. FEV₁ w litrach, i wynik względem odniesienia, np. procent wartości należnej albo z-score. [Standard ERS/ATS interpretacji badań czynnościowych, część „Reference equations”](https://doi.org/10.1183/13993003.01499-2021) [2] zaleca dokumentowanie i komunikowanie zmiany równań referencyjnych, bo zmiana samego odniesienia może zmienić wynik przedstawiony względem normy. W ćwiczeniu procent obliczamy dzieląc wynik zmierzony przez wartość należną i mnożąc przez 100; **procent wartości należnej nie jest z-score ani samodzielnym kryterium rozpoznania**.
+
+Przy porównaniu wyciągnij najpierw liczby w litrach. Sprawdź jakość manewrów, etap przed lub po leku, dane wejściowe przyjęte w obu raportach i wersję zestawu równań. Jeśli chcesz odróżnić wpływ zmiany odniesienia od różnicy pomiarów, poproś o odczyt na spójnej podstawie lub o ocenę pracowni. Nie przeliczaj z-score na podstawie samego procentu ani nie dopisuj nazwy modelu z pamięci. Przykłady niżej są rachunkami fikcyjnymi, nie progami istotnej zmiany klinicznej.
+
+| Karta | Fikcyjne dane | Odczyt |
+| --- | --- | --- |
+| RSP1 | Ten sam pomiar FEV₁ 2,40 l przeliczono w dwóch modelach. Wartości należne to 3,00 i 3,20 l. | 80% i 75% wartości należnej. Zmieniło się odniesienie, nie zapis pomiaru. |
+| RSP2 | W dwóch raportach FEV₁ wynosi 2,40 i 2,25 l, a wartość należna w obu wynosi 3,00 l. | Różnica pomiarów to −0,15 l. Sama ta liczba nie rozstrzyga przyczyny ani istotności klinicznej. |
+| RSP3 | Starszy opis wymienia tylko 80% wartości należnej; brak liczby w litrach i danych o odniesieniu. | Nie można odtworzyć bezwzględnej zmiany z samych procentów. Najpierw odszukaj pełny raport. |
+| RSP4 | Dwa raporty różnią się z-score, ale tylko jeden podaje konkretną wersję równań. | Nie przypisuj różnicy wyłącznie badanej osobie ani wyłącznie modelowi. Najpierw ustal podstawę obu wyników. |
+
+**Ćwiczenie:** uzupełnij [kartę RSP (CSV)](materialy/4_2_karta_rownan_i_porownania.csv) i rozwiąż dwa nowe pytania w [banku GIFT](question-bank/4_2.gift). Dla RSP1 wpisz różnicę w punktach procentowych oraz różnicę w litrach. Dla RSP3 wskaż brakujące dane. Nie zastępuj oceny longitudinalnej decyzją na podstawie dwóch liczb.
+
 ## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
 
 Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.
