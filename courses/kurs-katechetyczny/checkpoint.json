@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-08T12:34:40.958Z",
+  "lastUpdatedUtc": "2026-12-08T12:34:50.830Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
   "verifiedContentHead": "3a78d0fe006cb753db9b9ac12c0945d9d9a0ebb3",
@@ -164,17 +164,73 @@
         "gift": 20
       }
     },
-    "contentCi": "NOT_RUN on 931c30ab7c2f49ccb0414a796da2f428f121c861",
+    "contentCi": "NOT_RUN for current content SHA",
     "giftValidatedBankScope": "2.7: 20 questions, 60 answer feedback",
     "startedAtUtc": "2026-12-08T12:33:07.664Z",
     "deadlineAtUtc": "2026-12-08T13:08:07.664Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1,
     "lessonLastVerified": {
-      "2.7": "3a78d0fe006cb753db9b9ac12c0945d9d9a0ebb3"
+      "2.7": "2026-12-08T12:34:50.830Z"
     }
   },
-  "next": "Uzgodnić recenzję §5.35; przed następną zmianą sprawdzić, czy oddzielna chryzmacja i jej udokumentowanie są już wyjaśnione.",
+  "next": [
+    {
+      "id": "KAT-02-09-DRAFT",
+      "state": "READY",
+      "work": "§5.19 i cztery karty OD: odpoczynek w planie i faktyczna dostępność, GIFT 20 bez zmian. Następne: niepowielona jednostka, niezależna recenzja i Moodle."
+    },
+    {
+      "id": "KAT-02-08-DRAFT",
+      "state": "READY",
+      "work": "§2.18: Błonia 1979, 10 AV z odrębnymi zapisami i alternatywami. Następne: nie dublować nagrań, sprawdzić odtwarzanie/napisy gdy dozwolone, niezależna recenzja i Moodle; rozważyć §2.9 jako następną lekcję kursu."
+    },
+    {
+      "id": "KAT-02-07-DRAFT",
+      "state": "READY",
+      "work": "§5.35: cztery scenariusze WGC1–WGC4, CCEO kan. 696 §§1–3. Nadal: niezależna recenzja, przypięte CI i Moodle. Następnie ustalić, czy osobna chryzmacja i jej udokumentowanie są już wyjaśnione."
+    },
+    {
+      "id": "KAT-02-06-NEXT",
+      "state": "READY",
+      "work": "Warsztat P1–P4 i L1–L4 dodany. Następne: materiały z odczytem i alternatywą, niezależna recenzja oraz autoryzowany Moodle. Zachowaj 20 pytań; nie rozstrzygaj rozbieżności metryki KEP bez dowodu."
+    },
+    {
+      "id": "KAT-02-05-MEDIA-PLAYBACK",
+      "state": "READY",
+      "work": "Dziesięć odrębnych publikacji z metadanymi. Gdy możliwe sprawdź odtwarzanie/napisy; nie kopiuj, nie dubluj wariantów. Dwie odpowiedzi dopracowane wyłącznie w feedbacku."
+    },
+    {
+      "id": "KAT-122-MOODLE",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "work": "PR #122 scalony; 148 odrębnych pytań na aktualnej gałęzi po scaleniu potwierdzono konwersją XML. Autoryzowany test Moodle i recenzja nadal otwarte."
+    },
+    {
+      "id": "KAT-02-04-MEDIA-REVIEW",
+      "state": "READY",
+      "work": "2.4: 10 odrębnych filmów i 5 SVG. Nie powtarzaj dodawania materiałów ani wariantu ES. Odtwarzanie i napisy dla niezweryfikowanych pozycji w innych warunkach, następnie niezależna recenzja i Moodle; zachowaj 40 pozycji bibliografii."
+    },
+    {
+      "id": "KAT-02-03-MEDIA-PLAYBACK",
+      "state": "READY",
+      "work": "2.3 ma 10 odrębnych filmów z metadanymi. Nie dodawać duplikatów. Tam gdzie możliwe sprawdzić odtwarzanie/napisy; recenzja i import Moodle otwarte."
+    },
+    {
+      "id": "KAT-02-02-MEDIA",
+      "state": "READY",
+      "work": "2.2 ma 10 odrębnych nagrań z metadanymi, nie liczyć ponownie. Wykład D’Ambrosia pozostawał 0:00, CC niedostępne w teście. Jeśli zmienią się warunki, wtedy odtwarzanie/napisy; alternatywy tekstowe działają."
+    },
+    {
+      "id": "KAT-01-12-MEDIA",
+      "state": "READY",
+      "work": "Vimeo KCS 811698885: początek odtwarza się, tekst angielski dostępny; nie ponawiać samego testu startu. Oceń zgodność napisów według możliwości albo wybierz inne nieweryfikowane nagranie."
+    },
+    {
+      "id": "KAT-01-08-10-MEDIA",
+      "state": "READY",
+      "work": "Skontroluj istniejące nagrania pod kątem odtwarzania i napisów, bez liczenia katalogów i duplikatów."
+    }
+  ],
   "commits": [
     "02d587a70c7467187cfb107dab77d65d832a2445",
     "637b60469818ca34cb647445a0b5346aa7e23d8c",
@@ -310,6 +366,6 @@
     "courses/kurs-katechetyczny/assets/02_07_karta_myronu_i_szafarza.csv": "ce9cf3fee825ba9d733915a1807058ae64a824ab",
     "courses/kurs-katechetyczny/assets/02_07_karta_waznosc_i_godziwosc_chryzmacji.csv": "fc3a05fe7c0748a2cd7deb4d1895db1196ece18c"
   },
-  "operationKey": "KATE-2026-12-08T12:30Z-2.7-5.35",
+  "operationKey": "2026-12-08T12:30:00Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
