@@ -659,6 +659,23 @@ Zapisz oddzielnie: co wiadomo, skąd to wiadomo, czego nie udało się potwierdz
 
 **Ćwiczenie:** uzupełnij [kartę przypadków CSV](assets/02_07_karta_watpliwosci_co_do_chrztu.csv). W WCH2 nazwij źródło, którego jeszcze nie sprawdzono, a w WCH3 wskaż, co odróżnia przypadek od wstępnej niepewności. Jest to dydaktyczna parafraza łacińskiego tekstu CCEO, nie orzeczenie o faktycznej ważności sakramentu ani porada pastoralna.
 
+<a id="chrzest-powiadomienie-i-wpis"></a>
+
+### 5.33. Chrzest: świadek, powiadomienie i wpis to różne czynności
+
+**Cel ćwiczenia:** w opisie celebracji rozpoznaj, kto dba o możliwość poświadczenia, kto przekazuje informację po celebracji i kto odpowiada za wpis. [CCEO, kan. 688–690](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) rozdziela te obowiązki. Jeżeli nie ma chrzestnego, szafarz ma zadbać przynajmniej o świadka, który będzie mógł poświadczyć celebrację (kan. 688). To inne zagadnienie niż ustalenie, czy dana osoba spełnia warunki zostania chrzestnym.
+
+Proboszcz miejsca celebracji ma starannie i bez zwłoki odnotować chrzest w księdze chrztów (kan. 689 §1). Kanon rozróżnia m.in. miejsce i dzień chrztu, miejsce urodzenia i Kościół sui iuris, do którego przypisano osobę ochrzczoną. Gdy chrztu nie udzielił ten proboszcz i nie odbył się on w jego obecności, szafarz ma go powiadomić (kan. 690). Samo przesłanie informacji nie dowodzi jeszcze wpisu, a wpis przechowuje informację o celebracji: nie jest drugą celebracją ani nie zmienia sam z siebie przypisania do Kościoła. Szczególne przypadki objęte kan. 689 §§2–3 wykraczają poza to ćwiczenie.
+
+| Karta | Fikcyjna sytuacja | Odczyt do ćwiczenia |
+| --- | --- | --- |
+| OCH1 | Opis nie wskazuje chrzestnego; szafarz zadbał o obecność osoby, która może poświadczyć celebrację. | Kan. 688 rozróżnia role świadka i chrzestnego. Nie nazywaj świadka chrzestnym wyłącznie dlatego, że był obecny. |
+| OCH2 | Proboszcz nie udzielał chrztu ani nie był obecny. Szafarz potwierdził, że przekazał mu informację; nie ma jeszcze potwierdzenia wpisu. | Rozdziel czynność z kan. 690 od wpisu z kan. 689 §1. Nie zapisuj „wpisano”, jeśli potwierdzono tylko powiadomienie. |
+| OCH3 | W opisie miejsce urodzenia jest inne niż miejsce celebracji, a przypisanie do Kościoła sui iuris ustalono osobno. | Zachowaj trzy informacje odrębnie; nie zamieniaj miejsca urodzenia na miejsce chrztu. |
+| OCH4 | Proboszcz miejsca nie udzielał chrztu osobiście, ale był obecny. | Sam fakt, że nie był szafarzem, nie spełnia obu przesłanek kan. 690. Obowiązek zadbania o wpis pozostaje odrębny. |
+
+**Ćwiczenie:** przy każdym przypadku w [karcie CSV](assets/02_07_karta_odnotowania_chrztu.csv) wskaż czynność, osobę odpowiedzialną i to, czego nie potwierdza opis. Nie wpisuj rzeczywistych danych parafialnych ani nie twórz odpisu. To parafraza dydaktyczna łacińskiego CCEO, nie orzeczenie o ważności sakramentu ani porada dotycząca konkretnej sprawy.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
