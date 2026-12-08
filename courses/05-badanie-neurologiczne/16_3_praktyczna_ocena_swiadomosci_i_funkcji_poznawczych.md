@@ -619,6 +619,21 @@ WHODAS 2.0 opisuje trudności w funkcjonowaniu w okresie ostatnich 30 dni. To in
 
 **Ćwiczenie:** uzupełnij [kartę źródła odpowiedzi (CSV)](materialy/16_3_karta_whodas_zrodlo_odpowiedzi.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_zrodlo_odpowiedzi.gift). Jeśli zmieniła się osoba odpowiadająca, opisz tę zmianę obok wyniku, zamiast uzgadniać głosy przez dopisywanie brakujących odpowiedzi. To ćwiczenie z dokumentacji, nie formularz WHO, instrukcja punktowania ani podstawa rozpoznania.
 
+<a id="whodas-lepsze-i-gorsze-dni"></a>
+
+### 8.4.12. WHODAS 2.0: jak zapisać zmienność lepszych i gorszych dni?
+
+**Cel:** nie zastępować oceny całego okresu wynikiem z najlepszego, najgorszego ani ostatniego dnia. [Podręcznik WHO, rozdz. 5, rama odniesienia 4](https://iris.who.int/bitstream/handle/10665/43974/9789241547598_eng.pdf#page=47) wskazuje, że przy zmiennej trudności odpowiedź osoby badanej powinna uwzględniać lepsze i gorsze dni w okresie 30 dni. Nie polega to na samodzielnym uśrednianiu przez prowadzącego kilku kategorii ani na uzupełnianiu niewiadomych dni zerami. Szczegółowy zapis nowego pogorszenia pozostaje odrębny od przekrojowej oceny okresu.
+
+| Karta | Fikcyjna dokumentacja | Właściwy zapis |
+| --- | --- | --- |
+| WZD1 | Osoba opisuje naprzemiennie lepsze i trudniejsze dni, a dziś czynność udała się bez pomocy. | Nie podstawiaj dzisiejszej obserwacji za ocenę okresu. Zachowaj ogólną ocenę osoby oraz osobno dzisiejszy zapis. |
+| WZD2 | W odpowiedzi przywołano jedyny wyjątkowo trudny dzień i nie opisano pozostałych. | Odnotuj, że to przykład najgorszego dnia. Do odpowiedzi o całym okresie potrzebne jest uwzględnienie także pozostałych dni. |
+| WZD3 | W notatce są opisane dwa dni, dla pozostałych brak danych; formularz nie zawiera oceny ogólnej. | Nie licz średniej z dwóch notatek w imieniu osoby badanej. Zapisz brak oceny całego okresu. |
+| WZD4 | Jest odpowiedź uwzględniająca lepsze i gorsze dni oraz oddzielny opis nowego pogorszenia z dzisiejszej obserwacji. | Nie zastępuj jednego drugim. Opis nowego zdarzenia przekazuje się odrębnie, bez czekania na przeliczenie kwestionariusza. |
+
+**Ćwiczenie:** uzupełnij [kartę zmienności dni (CSV)](materialy/16_3_karta_whodas_zmiennosc_dni.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_zmiennosc_dni.gift). Oznacz, czy wpis opisuje pojedynczy dzień, kilka obserwacji, czy ocenę badanego okresu przez respondenta. Materiał nie powiela pytań WHO, nie służy punktowaniu ani rozpoznaniu.
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.

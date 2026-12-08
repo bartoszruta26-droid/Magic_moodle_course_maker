@@ -1,0 +1,11 @@
+::NEURO_16_3_WZD_01::Osoba podaje tylko przykład najtrudniejszego dnia w ostatnich 30 dniach. Jak go zapisać? {
+=Jako odrębny przykład, nie jako ocenę całego okresu.#Ocena okresu uwzględnia również lepsze i inne dni.
+~Jako gotową ocenę całego okresu.#Jeden dzień nie reprezentuje pełnego okresu.
+~Jako brak trudności, jeśli dziś było lepiej.#Dzisiejsza obserwacja nie wymazuje wcześniejszego przykładu.
+}
+
+::NEURO_16_3_WZD_02::Są dwie notatki z różnych dni, bez odpowiedzi za cały okres. Co przekazać? {
+=Obie obserwacje oraz brak oceny całego okresu.#Nie podstawia się własnego oszacowania za odpowiedź respondenta.
+~Średnią z opisanych dni w miejscu odpowiedzi.#Nie znamy pozostałych dni ani odpowiedzi ogólnej.
+~Brakujące dni wpisać jako bez trudności.#Brak zapisu nie oznacza braku trudności.
+}

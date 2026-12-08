@@ -1,0 +1,5 @@
+id,sytuacja_fikcyjna,oczekiwany_odczyt,odpowiedz_uczestnika
+"WZD1","Osoba opisuje naprzemiennie lepsze i trudniejsze dni, a dziś czynność udała się bez pomocy.","Nie podstawiaj dzisiejszej obserwacji za ocenę okresu. Zachowaj ogólną ocenę osoby oraz osobno dzisiejszy zapis.",""
+"WZD2","W odpowiedzi przywołano jedyny wyjątkowo trudny dzień i nie opisano pozostałych.","Odnotuj, że to przykład najgorszego dnia. Do odpowiedzi o całym okresie potrzebne jest uwzględnienie także pozostałych dni.",""
+"WZD3","W notatce są opisane dwa dni, dla pozostałych brak danych; formularz nie zawiera oceny ogólnej.","Nie licz średniej z dwóch notatek w imieniu osoby badanej. Zapisz brak oceny całego okresu.",""
+"WZD4","Jest odpowiedź uwzględniająca lepsze i gorsze dni oraz oddzielny opis nowego pogorszenia z dzisiejszej obserwacji.","Nie zastępuj jednego drugim. Opis nowego zdarzenia przekazuje się odrębnie, bez czekania na przeliczenie kwestionariusza.",""
