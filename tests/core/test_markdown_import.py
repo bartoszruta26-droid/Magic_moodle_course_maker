@@ -1287,3 +1287,22 @@ def test_outline_rejects_number_with_invisible_title_markup(tmp_path, heading, e
     with pytest.raises(MarkdownImportError, match=error):
         import_markdown_course(source, target)
     assert not target.exists()
+
+
+@pytest.mark.parametrize("heading", [
+    "### 1.1. <span>Praktyka</span>",
+    "### 1.1. <small>Praktyka</small>",
+])
+def test_outline_title_removes_plain_inline_html_without_changing_lesson_identity(tmp_path, heading):
+    source = _source_tree(tmp_path)
+    source.write_text("## Moduł 1. Wstęp\n\n" + heading + "\n", encoding="utf-8")
+    (module,) = parse_outline(source)
+    (topic,) = module.topics
+    assert (topic.number, topic.title, topic.source.name) == ("1.1", "Praktyka", "1_1_anatomia.md")
+
+
+def test_book_label_flattens_plain_inline_html_without_rewriting_source():
+    source = "# Lekcja\n\n## <span>Praktyka</span> <small>uzupełnienie</small>\n\nTreść.\n"
+    chapters = split_markdown_chapters(source, "Lekcja")
+    assert chapters[1][0] == "Praktyka uzupełnienie"
+    assert "".join(markdown for _, markdown, _ in chapters) == source
