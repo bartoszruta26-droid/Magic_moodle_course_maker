@@ -592,6 +592,22 @@ W kan. 671 §1 zasadą jest udzielanie i przyjmowanie sakramentów w obrębie ko
 
 **Ćwiczenie:** uzupełnij [kartę udziału w kulcie i sakramentów (CSV)](assets/02_07_karta_udzialu_i_sakramentow.csv). Zapisz rodzaj prośby, kierunek, odpowiedni paragraf i braki. Uwzględnij §5, gdy analizujesz stanowienie norm partykularnych. To dydaktyczna parafraza łacińskiego tekstu, nie decyzja dotycząca rzeczywistej osoby ani wykładnia prawa państwowego.
 
+
+<a id="czynny-udzial-i-ksiegi-liturgiczne"></a>
+
+### 5.29. Czynny udział wiernych i przepisy liturgiczne to dwie sprawy
+
+[CCEO, kan. 673–674](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) łączy dwie zasady. Kan. 673 mówi, że sprawowanie sakramentów, szczególnie Boskiej Liturgii, ma jako działanie Kościoła odbywać się z czynnym udziałem wiernych, na ile to możliwe. Kan. 674 §1 nakazuje dokładne zachowanie tego, co zapisano w księgach liturgicznych. Zgodnie z §2 szafarz sprawuje sakramenty według przepisów liturgicznych własnego Kościoła *sui iuris*, chyba że prawo stanowi inaczej lub szafarz otrzymał szczególne uprawnienie od Stolicy Apostolskiej. Ani chęć ułatwienia udziału, ani samo zaproszenie nie dowodzą takiego wyjątku.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| UKL1 | Uczestnicy chcą przygotować się do odpowiedzi lub śpiewu przewidzianego w celebracji. | To przykład wspierania czynnego udziału w ramach przepisu, nie jego zmiana. Konkretne formy udziału odczytuje się we właściwych księgach i normach. |
+| UKL2 | Organizator proponuje zastąpić fragment zatwierdzonego obrzędu własnym tekstem, aby zwiększyć udział grupy. | Cel duszpasterski nie zwalnia z kan. 674 §1. Oddziel cel przygotowania od ewentualnej właściwej podstawy zmiany. |
+| UKL3 | Szafarz otrzymuje zaproszenie do wspólnoty innego Kościoła *sui iuris*. W ogłoszeniu nie ma podstawy do użycia innych przepisów liturgicznych. | Zaproszenie nie dowodzi wyjątku z §2. W zapisie ustal własny Kościół szafarza i podstawę prawną ewentualnego wyjątku, nie rozstrzygaj na podstawie miejsca samej celebracji. |
+| UKL4 | Opis ćwiczenia przywołuje szczególne uprawnienie udzielone szafarzowi, lecz pomija jego zakres. | Odnotuj brak zakresu. Nie przenoś uprawnienia na inne osoby, celebracje lub sytuacje bez odczytania dokumentu. |
+
+**Ćwiczenie:** uzupełnij [kartę udziału i ksiąg liturgicznych (CSV)](assets/02_07_karta_udzialu_i_ksieg_liturgicznych.csv). Zapisz osobno możliwość udziału, właściwą normę i podstawę wyjątku, jeśli ją podano. To parafraza dydaktyczna, nie zgoda na zmianę celebracji ani ocena ważności rzeczywistego sakramentu.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
