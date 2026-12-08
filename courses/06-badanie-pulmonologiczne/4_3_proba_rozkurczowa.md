@@ -59,6 +59,21 @@ Zwłaszcza u osób z ograniczeniem przepływu dłuższy wydech może zmienić za
 
 **Ćwiczenie:** [karta czasu wydechu (CSV)](materialy/4_3_karta_czasu_wydechu.csv). Oblicz zmianę FVC, następnie zapisz osobno, czy FET jest porównywalny i skąd pochodzi. Dla WQ1 podaj oba przesunięcia; w WQ4 poproś o czas właściwego manewru zamiast przenosić podaną wartość. Liczby są fikcyjne. W tym ćwiczeniu nie wykonuje się badania i nie stosuje progów odpowiedzi rozkurczowej. Źródło [1], odczyt 7 XII 2026.
 
+<a id="cztery-pola-jakosci-spirometrii"></a>
+
+### 4.2. Cztery pola jakości: parametr × seria
+
+**Cel:** przypisz stopień jakości do konkretnego parametru i właściwej serii, zanim porównasz liczby. [ATS/ERS 2019, „Grading the Quality of the Test Session”, tabela 10](https://www.aarc.org/wp-content/uploads/2026/06/ers-ats-standardization-of-spirometry.pdf#page=14) [1] opisuje oddzielne stopnie dla FEV₁ i FVC oraz dla zestawów manewrów przed i po leku. Stopień dotyczy zestawu, nie pojedynczej próby, i nie jest oceną zdrowia płuc. W tym ćwiczeniu nie nadajemy stopni z niepełnych danych; odczytujemy to, co potwierdza raport.
+
+| Karta | Fikcyjna sytuacja | Zapis i granica wniosku |
+|---|---|---|
+| CJS1 | Raport wskazuje: przed FEV₁ A i FVC C, po FEV₁ B i FVC A. | Zachowaj cztery przypisania. Ocena A dla FVC po leku nie zmienia jakości FVC przed lekiem ani FEV₁ po leku. |
+| CJS2 | Na skróconym wydruku widnieje tylko „A”; nie podano parametru ani serii. | Nie kopiuj A do czterech pól. Poproś o pełny raport lub odnotuj brak identyfikacji. |
+| CJS3 | Oprogramowanie pokazuje, że jeden manewr po leku miał akceptowalne FVC, lecz brak stopnia serii FVC po leku. | Ocena pojedynczego manewru nie zastępuje stopnia całej serii, który uwzględnia m.in. liczbę akceptowalnych prób i powtarzalność. |
+| CJS4 | W raporcie FEV₁ po leku ma stopień U, a FVC po leku ma A. | U i A dotyczą dwóch różnych parametrów. U oznacza wartość użyteczną mimo braku akceptowalnego manewru dla tego parametru, nie potwierdzenie rozpoznania ani wykluczenie odpowiedzi. |
+
+**Ćwiczenie:** uzupełnij [kartę CJS (CSV)](materialy/4_3_karta_stopni_jakosci_serii.csv) i rozwiąż [pytania GIFT](question-bank/4_3.gift). W notatce zapisz osobno cztery przypisania: FEV₁ przed, FVC przed, FEV₁ po i FVC po. Brak danych oznacz w tym polu, którego dotyczy. Bez dostępu do pełnego raportu nie wyliczaj stopnia z jednej wartości ani nie interpretuj go jako wyniku próby rozkurczowej. Źródło sprawdzono 8 XII 2026; przypadki nie rozstrzygają jakości badania żadnej osoby.
+
 ## 5. Nie łącz procentu z FEV₁ z objętością z FVC
 
 W przykładach dla dorosłych sprawdź oba warunki z tabeli GINA [3] **dla tego samego parametru**. Wzrost FEV₁ może spełnić warunek procentowy, a wzrost FVC warunek objętościowy. Jeżeli żaden parametr osobno nie spełnia obu warunków, nie łącz dwóch części w jeden dodatni wynik. W technicznym opisie ERS/ATS [2] z kolei używa się odpowiedniej wartości należnej tego samego parametru, nie wyjściowej wartości z drugiej kolumny. Ćwiczenie dotyczy odczytu, nie ustalenia rozpoznania ani wyboru procedury.

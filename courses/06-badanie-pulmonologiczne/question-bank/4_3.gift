@@ -87,3 +87,15 @@
 ~12.00 z wydruku.#To nie jest czas wykonania pomiaru.
 ~Średnią obu godzin.#Obie godziny opisują różne zdarzenia.
 }
+
+::PULM_4_3_CJS_01 Zakres stopnia::Na skróconym wydruku jest litera A bez nazwy parametru i serii. Co można zapisać? {
+=Nie ustalono, do którego parametru i serii należy stopień.#Ocena dotyczy określonego parametru i zestawu manewrów.
+~FEV₁ i FVC w obu seriach mają A.#Jedna litera nie potwierdza czterech przypisań.
+~Po leku uzyskano odpowiedź kliniczną.#Stopień jakości nie oznacza odpowiedzi.
+}
+
+::PULM_4_3_CJS_02 Seria i manewr::Jeden manewr po leku miał akceptowalne FVC. Brakuje stopnia serii. Co wynika z opisu? {
+=Potwierdzono akceptowalność tego manewru, ale stopnia całej serii nie podano.#Stopień zależy także od pozostałych manewrów i zasad powtarzalności.
+~Seria po leku otrzymała A.#Brak podstaw do takiego przypisania.
+~Jakość FEV₁ przed lekiem jest potwierdzona.#Opis dotyczy FVC po leku.
+}

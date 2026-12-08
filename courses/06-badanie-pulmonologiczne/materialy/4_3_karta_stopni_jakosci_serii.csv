@@ -1,0 +1,5 @@
+"id","sytuacja_fikcyjna","zapis_i_granica"
+"CJS1","Raport wskazuje: przed FEV₁ A i FVC C, po FEV₁ B i FVC A.","Zachowaj cztery przypisania. Ocena A dla FVC po leku nie zmienia jakości FVC przed lekiem ani FEV₁ po leku."
+"CJS2","Na skróconym wydruku widnieje tylko „A”; nie podano parametru ani serii.","Nie kopiuj A do czterech pól. Poproś o pełny raport lub odnotuj brak identyfikacji."
+"CJS3","Oprogramowanie pokazuje, że jeden manewr po leku miał akceptowalne FVC, lecz brak stopnia serii FVC po leku.","Ocena pojedynczego manewru nie zastępuje stopnia całej serii, który uwzględnia m.in. liczbę akceptowalnych prób i powtarzalność."
+"CJS4","W raporcie FEV₁ po leku ma stopień U, a FVC po leku ma A.","U i A dotyczą dwóch różnych parametrów. U oznacza wartość użyteczną mimo braku akceptowalnego manewru dla tego parametru, nie potwierdzenie rozpoznania ani wykluczenie odpowiedzi."
