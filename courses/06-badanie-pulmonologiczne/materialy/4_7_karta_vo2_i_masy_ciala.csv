@@ -1,0 +1,5 @@
+id,zapis_fikcyjny,sprawdz,odczyt_uczestnika
+VMK1,1.80 L/min przy 90 i 75 kg,Zmiana ilorazu przy stałym liczniku,
+VMK2,25 mL/kg/min przy 60 i 80 kg,Przeliczenie na L/min dla obu mianowników,
+VMK3,Wartość na kilogram bez danych o masie,Źródło i data użytego mianownika,
+VMK4,Równe wartości L/min i różne procenty,Podstawa wartości należnej,

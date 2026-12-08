@@ -287,6 +287,22 @@ W stanowisku ERS [2] oceny odczuwanej duszności i zmęczenia nóg są odrębnym
 
 **Ćwiczenie:** uzupełnij [kartę pełnych odcinków ISWT (CSV)](materialy/4_7_karta_odcinkow_iswt.csv). Zaznacz, gdzie dystans wynika z ukończonych odcinków, a gdzie brakuje informacji. To odczyt fikcyjnych raportów z protokołu opisanego dla dorosłych z przewlekłymi chorobami układu oddechowego, nie instrukcja prowadzenia lub przerywania próby.
 
+
+<a id="vo2-bazowy-i-na-kilogram"></a>
+
+### 4.7.3.18. W CPET zmiana masy ciała może zmienić wynik na kilogram
+
+**Cel:** rozdzielić wartość bezwzględną VO₂peak od wartości odniesionej do masy ciała i od procentu wartości należnej. [Stanowisko ERS o CPET](https://pmc.ncbi.nlm.nih.gov/articles/PMC9488712/) [2] omawia zapis w litrach na minutę i w mililitrach na kilogram na minutę oraz różne równania odniesienia. Gdy wiadomo, że raport użył podanej masy, wartość na kilogram można prześledzić: pomnóż L/min przez 1000 i podziel przez masę w kg. Procent wartości należnej nie jest żadną z tych jednostek i wymaga ustalenia podstawy odniesienia.
+
+| Karta | Fikcyjna dokumentacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| VMK1 | Pierwszy zapis: 1,80 L/min przy 90 kg. Drugi: ta sama wartość 1,80 L/min przy 75 kg. | Wartość na kilogram wynosi odpowiednio 20 i 24 mL/kg/min. Zmiana ilorazu wynika w tym przykładzie z mianownika, nie ze zmiany bezwzględnego poboru tlenu. |
+| VMK2 | Raporty podają po 25 mL/kg/min, przy masach odpowiednio 60 i 80 kg. | Wartości bezwzględne to 1,50 i 2,00 L/min, jeśli podane masy były mianownikami. Równa wartość na kilogram nie oznacza równego wyniku bezwzględnego. |
+| VMK3 | Raport podaje 22 mL/kg/min, lecz nie ujawnia użytej masy. W innej notatce jest pomiar masy z poprzedniego roku. | Nie podstawiaj go automatycznie. Zachowaj podany wynik i adnotację o brakującym mianowniku. |
+| VMK4 | Porównanie zawiera dwa takie same wyniki w L/min, ale różne procenty wartości należnej. | Sprawdź równanie odniesienia, populację i dane wejściowe przed wnioskiem. Z samych procentów nie ustalisz przyczyny różnicy. |
+
+**Ćwiczenie:** uzupełnij [kartę jednostek VO₂peak i masy (CSV)](materialy/4_7_karta_vo2_i_masy_ciala.csv). Zapisz jednostkę, mianownik lub równanie odniesienia, jeśli je udokumentowano. Arytmetyka służy wyłącznie czytaniu fikcyjnych raportów; nie wyznacza rozpoznania ani nie zastępuje kontroli jakości i warunków próby.
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.
