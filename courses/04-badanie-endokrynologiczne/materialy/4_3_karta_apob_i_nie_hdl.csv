@@ -1,0 +1,5 @@
+id,dokumentacja,wniosek
+"ANH1","Ta sama próbka: TC 190 mg/dl i HDL-C 50 mg/dl. ApoB nie oznaczono.","Nie-HDL-C wynosi 140 mg/dl. Pole ApoB pozostaje nieoznaczone; wyliczenie cholesterolu go nie zastępuje."
+"ANH2","W raporcie TC 190 mg/dl pochodzi z pobrania A, a HDL-C 50 mg/dl z pobrania B.","Nie obliczaj wyniku jednego lipidogramu z dwóch pobrań. Odszukaj odpowiadające sobie składniki tego samego panelu."
+"ANH3","Dwa panele dają po 140 mg/dl nie-HDL-C; osobne oznaczenia ApoB to 85 i 110 mg/dl.","Identyczne stężenie cholesterolu nie przesądza o takim samym stężeniu ApoB. Opisz wyniki osobno i nie wyprowadzaj z nich kategorii ryzyka."
+"ANH4","W panelu nie-HDL-C i ApoB mają liczbę 95, oba w mg/dl.","Zbieżność liczb nie uzasadnia zamiany nazw w tabeli ani zastosowania wspólnego celu. Przenieś wynik razem z nazwą i jednostką."

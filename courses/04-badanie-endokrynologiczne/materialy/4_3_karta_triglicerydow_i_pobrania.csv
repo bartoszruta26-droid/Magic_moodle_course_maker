@@ -1,0 +1,5 @@
+id,dokumentacja,wniosek
+"TGP1","Raport: TG 420 mg/dl; pole opisuje pobranie jako nie na czczo.","Obie przesłanki z przykładu są udokumentowane. Wskaż zapis w zaleceniach, nie zlecając badania."
+"TGP2","Raport: TG 400 mg/dl; wyraźnie nie na czczo.","Równość nie jest przekroczeniem. To nie oznacza, że wynik jest prawidłowy ani że nie potrzeba dalszej oceny."
+"TGP3","Raport: TG 420 mg/dl; brak informacji o posiłku, pobranie o 8:00.","Nie przypisuj stanu na czczo z godziny. Zapisz brak i zachowaj wartość w oryginalnej jednostce."
+"TGP4","Raport: TG 420 mg/dl; udokumentowane pobranie na czczo.","Nie używaj reguły powtórzenia dotyczącej wyraźnie próbek nie na czczo. Wynik nadal wymaga odrębnej interpretacji zgodnie z kontekstem."

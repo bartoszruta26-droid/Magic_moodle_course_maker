@@ -412,6 +412,21 @@ ApoB może być szczególnie użyteczna przy:
 
 ApoB nie zastępuje całej oceny ryzyka. Należy interpretować ją według właściwych celów i kategorii ryzyka.
 
+<a id="apob-a-cholesterol-nie-hdl"></a>
+
+#### 4.7.1. ApoB i nie-HDL-C: dwie różne wielkości mimo tej samej jednostki
+
+**Cel:** sprawdź nazwę oznaczenia, pochodzenie składników i rachunek. Nie-HDL-C określa stężenie cholesterolu w lipoproteinach innych niż HDL. ApoB oznacza stężenie białka i przybliża liczbę lipoprotein aterogennych zawierających ApoB. Porównanie dwóch liczb w mg/dl nie oznacza, że oznaczenia mierzą to samo. Z nie-HDL-C nie wylicza się ApoB przez prosty przelicznik. [PTDL/PTL, 2024, s. 17](https://www.ptdl.pl/ptdl/wp-content/uploads/2024/07/DL_1-2024_Wytyczne_PTDL_2024_PUBL.pdf#page=17) [28]; odczyt 8 XII 2026.
+
+| Karta | Fikcyjna dokumentacja | Wniosek w ćwiczeniu |
+|---|---|---|
+| ANH1 | Ta sama próbka: TC 190 mg/dl i HDL-C 50 mg/dl. ApoB nie oznaczono. | Nie-HDL-C wynosi 140 mg/dl. Pole ApoB pozostaje nieoznaczone; wyliczenie cholesterolu go nie zastępuje. |
+| ANH2 | W raporcie TC 190 mg/dl pochodzi z pobrania A, a HDL-C 50 mg/dl z pobrania B. | Nie obliczaj wyniku jednego lipidogramu z dwóch pobrań. Odszukaj odpowiadające sobie składniki tego samego panelu. |
+| ANH3 | Dwa panele dają po 140 mg/dl nie-HDL-C; osobne oznaczenia ApoB to 85 i 110 mg/dl. | Identyczne stężenie cholesterolu nie przesądza o takim samym stężeniu ApoB. Opisz wyniki osobno i nie wyprowadzaj z nich kategorii ryzyka. |
+| ANH4 | W panelu nie-HDL-C i ApoB mają liczbę 95, oba w mg/dl. | Zbieżność liczb nie uzasadnia zamiany nazw w tabeli ani zastosowania wspólnego celu. Przenieś wynik razem z nazwą i jednostką. |
+
+**Ćwiczenie:** [karty ANH (CSV)](materialy/4_3_karta_apob_i_nie_hdl.csv). W ANH1 sprawdź odejmowanie, w ANH2 wskaż brakujący wynik z właściwego pobrania, a w ANH3 odróżnij obserwację liczbową od oceny ryzyka. Materiał do nauki odczytu raportu, nie porada kliniczna.
+
 ### 4.8. Apolipoproteina A1 (ApoA1)
 
 ApoA1 jest głównym białkiem strukturalnym HDL i uczestniczy w odwrotnym transporcie cholesterolu. Oznaczenie ApoA1 może być elementem rozszerzonej oceny lipidowej, jednak nie jest rutynowo konieczne u każdego pacjenta. Wskaźniki ApoB/ApoA1 mogą być stosowane w określonych kontekstach, ale nie zastępują standardowej oceny ryzyka i decyzji opartych na aktualnych wytycznych.
@@ -452,6 +467,21 @@ W wielu sytuacjach profil lipidowy można oznaczyć bez pozostawania na czczo. P
 - wymaga tego konkretna procedura lub decyzja kliniczna.
 
 Należy odnotować, czy próbkę pobrano na czczo, czy po posiłku. Nie należy opóźniać koniecznej oceny klinicznej wyłącznie z powodu braku postu.
+
+<a id="triglicerydy-stan-na-czczo"></a>
+
+#### 4.10.1. Triglicerydy: warunek pobrania zmienia sposób odczytu reguły
+
+**Cel:** odróżnij nieznany stan na czczo od wyraźnie zapisanego pobrania po posiłku. Według PTDL/PTL (2024) pobranie na czczo nie jest warunkiem rutynowego lipidogramu. Przy TG przekraczających 400 mg/dl w próbce pobranej nie na czczo zalecenia opisują rozważenie powtórzenia lipidogramu na czczo. Jest to warunek z dokumentu o wiarygodności i dalszej ocenie pomiaru, nie próg rozpoznania ani instrukcja dla konkretnej osoby. Poniżej ćwiczymy wyłącznie granicę zapisaną w mg/dl. [PTDL/PTL, 2024, s. 6](https://www.ptdl.pl/ptdl/wp-content/uploads/2024/07/DL_1-2024_Wytyczne_PTDL_2024_PUBL.pdf#page=6) [28]; odczyt 8 XII 2026.
+
+| Karta | Fikcyjna dokumentacja | Wniosek w ćwiczeniu |
+|---|---|---|
+| TGP1 | Raport: TG 420 mg/dl; pole opisuje pobranie jako nie na czczo. | Obie przesłanki z przykładu są udokumentowane. Wskaż zapis w zaleceniach, nie zlecając badania. |
+| TGP2 | Raport: TG 400 mg/dl; wyraźnie nie na czczo. | Równość nie jest przekroczeniem. To nie oznacza, że wynik jest prawidłowy ani że nie potrzeba dalszej oceny. |
+| TGP3 | Raport: TG 420 mg/dl; brak informacji o posiłku, pobranie o 8:00. | Nie przypisuj stanu na czczo z godziny. Zapisz brak i zachowaj wartość w oryginalnej jednostce. |
+| TGP4 | Raport: TG 420 mg/dl; udokumentowane pobranie na czczo. | Nie używaj reguły powtórzenia dotyczącej wyraźnie próbek nie na czczo. Wynik nadal wymaga odrębnej interpretacji zgodnie z kontekstem. |
+
+**Ćwiczenie:** [karty TGP (CSV)](materialy/4_3_karta_triglicerydow_i_pobrania.csv). Dla TGP2 podkreśl różnicę między „>” a „≥”. W TGP3 oddziel znaną godzinę i nieznany stan pobrania. Nie przypisuj rozpoznania ani nie wyciągaj wniosków o przyczynie różnic między próbkami. Materiał do nauki odczytu raportu, nie porada kliniczna.
 
 ### 4.11. Dyslipidemia wtórna – kontekst endokrynologiczny
 
@@ -1629,6 +1659,8 @@ Poniższe źródła stanowią podstawę do dalszej nauki. Zalecenia należy spra
 25. Clinical and Laboratory Standards Institute. *Collection of Diagnostic Venous Blood Specimens*. CLSI PRE02. 8th ed. Wayne, PA: CLSI; 2025. [CLSI](https://clsi.org/).
 26. Clinical and Laboratory Standards Institute. *Measurement of Glycated Hemoglobin in Blood*. CLSI C50. Wayne, PA: CLSI. [CLSI](https://clsi.org/).
 27. American College of Cardiology. *An Update on Lipoprotein(a): The Latest on Testing, Treatment, and Guideline Recommendations*. [ACC – Lp(a)](https://www.acc.org/).
+
+28. Solnica B, Sygitowicz G, Sitkiewicz D, Jóźwiak J, Kasperczyk S, Broncel M, et al. 2024 Guidelines of the Polish Society of Laboratory Diagnostics and the Polish Lipid Association on laboratory diagnostics of lipid metabolism disorders. *Arch Med Sci*. 2024;20(2):357–374. DOI: [10.5114/aoms/186191](https://doi.org/10.5114/aoms/186191). Dostęp 8 XII 2026.
 
 **Data dostępu do źródeł internetowych:** 27 listopada 2026 r.  
 **Uwaga bibliograficzna:** przed wykorzystaniem materiału w formalnym programie kształcenia należy sprawdzić aktualne wydania dokumentów, erraty, lokalne rekomendacje i dostępność pełnych tekstów.

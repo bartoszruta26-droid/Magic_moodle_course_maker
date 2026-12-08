@@ -473,6 +473,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Fruktozamina i albumina glikowana
 - Profil lipidowy: cholesterol całkowity, LDL-C, HDL-C i triglicerydy · [Karta metody LDL-C (CSV)](materialy/4_3_karta_metody_ldlc.csv)
 - [Porównanie wyników Lp(a)](4_3_diagnostyka_metaboliczna.md#porownanie-wynikow-lpa) · [Karta LPA (CSV)](materialy/4_3_karta_porownania_lpa.csv)
+- [ApoB i nie-HDL-C: dwie różne wielkości mimo tej samej jednostki](4_3_diagnostyka_metaboliczna.md#apob-a-cholesterol-nie-hdl) · [Karty ANH (CSV)](materialy/4_3_karta_apob_i_nie_hdl.csv)
+- [Triglicerydy: warunek pobrania zmienia sposób odczytu reguły](4_3_diagnostyka_metaboliczna.md#triglicerydy-stan-na-czczo) · [Karty TGP (CSV)](materialy/4_3_karta_triglicerydow_i_pobrania.csv)
 - ApoB, ApoA1 i lipoproteina(a)
 - Elektrolity: sód, potas, chlorki i wodorowęglany
 - Wapń całkowity i zjonizowany
