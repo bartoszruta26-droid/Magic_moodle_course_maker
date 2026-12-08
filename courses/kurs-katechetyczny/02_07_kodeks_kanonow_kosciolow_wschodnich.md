@@ -712,9 +712,24 @@ W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apos
 
 **Ćwiczenie:** wypełnij [kartę WGC (CSV)](assets/02_07_karta_waznosc_i_godziwosc_chryzmacji.csv). Zaznacz, gdzie rozstrzygnięcie opiera się na przynależności, gdzie na uprawnieniu szafarza, a gdzie brakuje faktów. Przypadki uczą lektury normy i nie są instrukcją celebracji ani oceną sakramentu konkretnej osoby.
 
+<a id="chryzmacja-zawiadomienie-a-wpis"></a>
+
+### 5.36. Chryzmacja: zawiadomienie, adnotacja i świadectwo
+
+**Cel:** sprawdź, co potwierdza każde z trzech zdarzeń: przekazanie wiadomości, odnotowanie w księdze i ujęcie adnotacji w świadectwie. [Kan. 695 §2 CCEO](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] przewiduje, że przy odrębnej celebracji szafarz zawiadamia proboszcza miejsca udzielenia chrztu. [Kan. 296 §2 CCEO](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html) [1] dotyczy czego innego: odnotowania udzielenia chryzmacji w księdze ochrzczonych i uwzględnienia adnotacji w świadectwie chrztu. Nie wyprowadzaj z wysłania wiadomości pewności, że ktoś już dokonał wpisu, ani z braku adnotacji w kopii dokumentu pewności, że sakramentu nie udzielono.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| ZWC1 | Chrzest odbył się w miejscowości A, a odrębna chryzmacja w B; rodzina mieszka w C. | Według kan. 695 §2 szafarz powiadamia proboszcza miejsca chrztu, czyli A; zamieszkanie nie jest tu kryterium. |
+| ZWC2 | Szafarz wysłał zawiadomienie, ale nie wiadomo, czy uzupełniono księgę. | Odnotuj wysłanie zawiadomienia, nie potwierdzony wpis. Kan. 296 §2 wskazuje księgę ochrzczonych jako miejsce adnotacji. |
+| ZWC3 | W księdze ochrzczonych odnotowano chryzmację, ale nie ujęto adnotacji w wydanym świadectwie chrztu. | Kan. 296 §2 obejmuje także przytoczenie adnotacji w świadectwie. Nie myl kompletności dokumentu z ważnością sakramentu. |
+| ZWC4 | Chrzest i chryzmacja miały miejsce wspólnie. Uczeń stosuje kan. 695 §2, by uzasadnić wysłanie powiadomienia o odrębnej celebracji. | Paragraf dotyczy celebracji odrębnej. Wspólna celebracja nie znosi odnotowania udzielenia chryzmacji według kan. 296 §2. |
+
+**Ćwiczenie:** uzupełnij [kartę ZWC (CSV)](assets/02_07_karta_zawiadomienia_i_wpisu_chryzmacji.csv). W ZWC2 zapisz, które zdarzenie potwierdzono i jakiej informacji nadal brakuje. W ZWC3 nazwij problem z dokumentacją bez orzekania o sakramencie. To parafraza dydaktyczna; w rzeczywistej sprawie księgi i świadectwa obsługuje właściwa władza kościelna.
+
 ## 6. Źródła i dalsza praca
 
-1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
+1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
 2. Sobór Watykański II. [Orientalium Ecclesiarum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). 21 XI 1964, nr 2–3 i 5–6. Dekret soborowy; wersja angielska serwisu Stolicy Apostolskiej, odczyt 4 XII 2026.
 3. Jan Paweł II. [Przemówienie do uczestników sympozjum „Ius Ecclesiarum – vehiculum caritatis”](https://www.vatican.va/content/john-paul-ii/en/speeches/2001/november/documents/hf_jp-ii_spe_20011123_simposio-corient.html). 23 XI 2001, pkt 1 i 3. Przemówienie o recepcji kodeksu i dialogu ekumenicznym, nie nowe rozporządzenie. Wersja angielska, odczyt 4 XII 2026.
 
