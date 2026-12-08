@@ -707,6 +707,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Cel dalszego obrazowania po VFA](5_8_badania_densytometryczne_dxa_dexa.md#vfa-cel-dalszego-obrazowania) · [karta CSV](materialy/5_8_karta_celu_dalszego_obrazowania.csv)
 - [Punkt odniesienia kontroli DXA](5_8_badania_densytometryczne_dxa_dexa.md#dxa-badanie-wyjsciowe-a-ostatnia-kontrola) · [karta CSV](materialy/5_8_karta_punktu_odniesienia_dxa.csv)
 - [Cel kontroli BMD i porównywalność](5_8_badania_densytometryczne_dxa_dexa.md#dxa-udokumentowany-cel-kontroli) · [karta CSV](materialy/5_8_karta_celu_kontroli_bmd.csv)
+- [Granice sformułowań raportu DXA](5_8_badania_densytometryczne_dxa_dexa.md#dxa-granice-sformulowan-raportu) · [karta CSV](materialy/5_8_karta_sformulowan_raportu_dxa.csv)
 
 ### 5.9. Diagnostyka radiologiczna
 - Radiogramy w ocenie zmian kostnych

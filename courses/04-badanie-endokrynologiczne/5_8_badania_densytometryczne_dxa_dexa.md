@@ -1147,6 +1147,21 @@ Raport kontrolny powinien ponadto zawierać:
 
 ---
 
+<a id="dxa-granice-sformulowan-raportu"></a>
+
+### 19.4. Czego nie dopisywać do wniosku z raportu DXA?
+
+**Cel:** rozpoznać, czy zdanie opisuje pomiar, porównanie w czasie czy nieuprawnioną interpretację. [ISCD, „DXA Report: Items That Should Not Be Included”](https://iscd.org/official-positions-2023/) odradza stwierdzanie utraty masy kostnej, jeśli nie zna się wcześniejszej gęstości, stopniowanie osteopenii lub osteoporozy potocznymi przymiotnikami i nadawanie osobnych rozpoznań według ROI. Nie podawaj wyniku z lokalizacji technicznie nieważnej ani nie przekształcaj porównania z populacją odniesienia w „wiek kości”. W raporcie pozostają osobne ważne wyniki z różnych obszarów i informacja o ograniczeniach, nawet jeśli nie wolno w taki sposób formułować odrębnych rozpoznań.
+
+| Karta | Fikcyjny skrót raportu | Właściwy odczyt |
+| --- | --- | --- |
+| SRD1 | „Doszło do utraty masy kostnej”. To pierwszy udostępniony pomiar; wcześniejszej BMD nie ustalono. | Pojedynczy wynik opisuje stan podczas badania. Nie wykazuje zmiany w czasie. |
+| SRD2 | „Umiarkowana osteopenia”. W dokumencie jest osobno prawidłowo oznaczone miejsce i wskaźnik. | Zachowaj dokładną nazwę wskaźnika i miejsca. Przymiotnika nie przedstawiaj jako uzgodnionego stopnia densytometrycznego. |
+| SRD3 | „Odrębne rozpoznania z biodra i kręgosłupa”. W tabeli są dwa wyniki z różnych obszarów. | Dwie wartości można zachować oddzielnie. Nie twórz na ich podstawie dwóch rozpoznań w podsumowaniu. |
+| SRD4 | „Kości osiemdziesięciolatka” zastępują informację o wyniku w raporcie osoby w innym wieku. | Metafora nie zastępuje wskaźnika, populacji odniesienia, lokalizacji ani ograniczeń raportu. |
+
+**Ćwiczenie:** uzupełnij [kartę sformułowań raportu DXA (CSV)](materialy/5_8_karta_sformulowan_raportu_dxa.csv). Wskaż, co potwierdza dokument, czego nie potwierdza i jak zachować informację bez dodawania rozpoznania. Nie koryguj samodzielnie autoryzowanego wyniku ani nie ustalaj leczenia.
+
 ## 20. Ćwiczenia praktyczne
 
 ### Ćwiczenie 1. Dobór parametru T-score lub Z-score
