@@ -1,0 +1,11 @@
+::NEURO_16_3_WZO_01::Osoba badana sama odpowiada, a prowadzący zapisuje jej słowa podczas wywiadu telefonicznego. Kto jest źródłem? {
+=Osoba badana; prowadzący zapisuje odpowiedzi.#Tryb wywiadu nie zmienia tego, kto odpowiadał.
+~Osoba prowadząca, bo to ona wpisywała odpowiedzi.#Zapis nie oznacza samodzielnego udzielenia odpowiedzi.
+~Źródło nieznane, bo wywiad był telefoniczny.#Telefon opisuje sposób kontaktu, nie pochodzenie odpowiedzi.
+}
+
+::NEURO_16_3_WZO_02::Pierwszy zapis to samoopis, drugi to relacja osoby trzeciej. Oba mają 12 pozycji. Jak porównać? {
+=Odnotować oba źródła i ograniczenie porównania.#Liczba pozycji nie potwierdza równoważności perspektyw.
+~Scalić odpowiedzi w jedną kartę, bo liczba pozycji jest taka sama.#To ukrywa zmianę respondenta.
+~Każdą różnicę uznać za zmianę funkcjonowania.#Różnica źródeł może mieć znaczenie dla odczytu.
+}

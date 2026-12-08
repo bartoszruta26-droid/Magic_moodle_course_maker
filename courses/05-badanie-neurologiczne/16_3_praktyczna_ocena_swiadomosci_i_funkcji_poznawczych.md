@@ -604,6 +604,21 @@ WHODAS 2.0 opisuje trudności w funkcjonowaniu w okresie ostatnich 30 dni. To in
 **Ćwiczenie:** uzupełnij [kartę trybu adaptacyjnego (CSV)](materialy/16_3_karta_whodas_tryb_adaptacyjny.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_tryb_adaptacyjny.gift). Zaznacz osobno wersję, zaplanowane pominięcie, niewykonanie i brak danych o przyczynie. Karty nie przytaczają pytań WHO, nie służą punktowaniu, samodzielnej ocenie ani rozpoznawaniu.
 
 
+<a id="whodas-kto-udzielil-odpowiedzi"></a>
+
+### 8.4.11. WHODAS 2.0: kto udzielił odpowiedzi?
+
+**Cel:** rozdziel długość formularza, sposób jego przeprowadzenia i osobę, która udzieliła odpowiedzi. [WHO: wersje i tryby WHODAS 2.0](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule) odróżnia samoopis, wywiad i perspektywę osoby trzeciej. Wersje 12- i 36-pozycyjna występują w kilku trybach. Odczytanie pytań lub zapisanie wybranych odpowiedzi przez inną osobę nie oznacza, że udzieliła ona tych odpowiedzi. Gdy nie wiadomo, kto odpowiadał, wpisz „źródło odpowiedzi niepotwierdzone”.
+
+| Karta | Fikcyjna dokumentacja | Właściwy zapis |
+| --- | --- | --- |
+| WZO1 | Osoba sama odpowiada na pytania zadawane przez prowadzącego przez telefon. | Źródło: osoba badana; tryb: wywiad telefoniczny. Prowadzący nie staje się źródłem odpowiedzi przez ich zapisanie. |
+| WZO2 | Bliska osoba samodzielnie opisuje codzienne funkcjonowanie badanej osoby w przewidzianej do tego wersji kwestionariusza. | Zapisz, że to perspektywa osoby trzeciej. Nie oznaczaj odpowiedzi jako samoopisu ani jako oceny prowadzącego. |
+| WZO3 | Osoba badana wybiera odpowiedzi, a osoba wspierająca jedynie zaznacza wskazane pola. | Odnotuj sposób wsparcia i kto wybrał odpowiedź. Samo wpisanie jej przez drugą osobę nie zmienia źródła. |
+| WZO4 | W notatce z pierwszego spotkania jest samoopis, a w drugim raporcie relacja bliskiej osoby; oba zapisy mają 12 pozycji. | Nie przedstawiaj różnicy jako samej zmiany funkcjonowania. Zachowaj źródło obu relacji i wynikające z niego ograniczenie porównania. |
+
+**Ćwiczenie:** uzupełnij [kartę źródła odpowiedzi (CSV)](materialy/16_3_karta_whodas_zrodlo_odpowiedzi.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_whodas_zrodlo_odpowiedzi.gift). Jeśli zmieniła się osoba odpowiadająca, opisz tę zmianę obok wyniku, zamiast uzgadniać głosy przez dopisywanie brakujących odpowiedzi. To ćwiczenie z dokumentacji, nie formularz WHO, instrukcja punktowania ani podstawa rozpoznania.
+
 ### 8.5. Czy zmianę rzeczywiście można porównać?
 
 Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?** Zapisz rodzaj zadania, język i sposób odpowiedzi. **Czy osoba ma porównywalną możliwość odpowiedzi?** Wyjaśnij użycie pomocy i zmiany w słyszeniu, widzeniu lub ruchu. **Czy wiesz, kiedy stan się zmienił?** Odróżnij własną obserwację, relację i godzinę wpisu. **Czy jest powód, by nie czekać na porównanie?** W sytuacji nagłej dokumentuj to, co dostępne, i nie uzależniaj reakcji od wyniku powtórnej próby.
