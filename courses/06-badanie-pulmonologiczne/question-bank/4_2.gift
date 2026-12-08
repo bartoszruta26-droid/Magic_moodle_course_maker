@@ -57,3 +57,15 @@
 ~Rozpoznać chorobę małych dróg oddechowych na podstawie FEF₂₅–₇₅.#Sam parametr nie potwierdza rozpoznania.
 ~Wykluczyć wszystkie choroby układu oddechowego na podstawie ilorazu.#Iloraz nie odpowiada na wszystkie pytania kliniczne.
 }
+
+::TNP-01::Przepływ osiąga 10% PEF w 25 ms i 90% PEF w 175 ms. Ile wynosi czas narastania opisany w ATS/ERS 2019? {
+=150 ms.#Odejmij czas niższego progu od czasu wyższego progu tej samej próby.
+~175 ms.#To odczyt czasu przy 90% PEF, nie odstęp między progami.
+~25 ms.#To odczyt czasu przy 10% PEF, nie odstęp między progami.
+}
+
+::TNP-02::Czas narastania między progami wyniósł 180 ms. Jaki wniosek jest uzasadniony? {
+=Odstęp jest dłuższy od opisanego warunku; trzeba sprawdzić kontekst i ocenę techniczną bez rozpoznawania przyczyny.#Sam czas nie wskazuje jednoznacznie, dlaczego narastanie było wolniejsze.
+~Wynik dowodzi obturacji górnych dróg oddechowych.#Standard wskazuje taką możliwość, a nie samodzielny test rozpoznawczy.
+~Wynik pozwala pominąć pozostałe kryteria FEV₁ i FVC.#Te parametry wymagają pełnej oceny jakości.
+}

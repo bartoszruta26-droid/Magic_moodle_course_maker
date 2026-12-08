@@ -118,6 +118,23 @@ Pracuj na [karcie ćwiczeń CSV](materialy/4_2_karta_zakresu_fef.csv). Przed por
 
 Ćwiczenie korzysta z międzynarodowych standardów ATS/ERS [1–2]. Nie służy kwalifikowaniu do badania ani samodzielnemu rozpoznawaniu chorób.
 
+<a id="czas-narastania-przeplywu"></a>
+
+### 4.2.F. Czas narastania do PEF nie jest czasem do szczytu
+
+**Cel ćwiczenia:** rozpoznaj, co mierzy odstęp między osiągnięciem 10% i 90% PEF oraz których wniosków nie daje ten pomiar. PEF to szczytowy przepływ wydechowy, a czas narastania w tym ujęciu oblicza się jako **t₉₀ − t₁₀** na rosnącym odcinku przebiegu. Oba punkty muszą pochodzić z tej samej próby i odnosić się do tego samego PEF. Nie jest to czas od początku zapisu do osiągnięcia PEF ani objętość wstecznej ekstrapolacji (BEV).
+
+W [standardzie technicznym ATS/ERS 2019, „Start of Forced Expiration”](https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/) [1] oczekuje się szybkiego wzrostu przepływu; odstęp między 10% a 90% PEF powinien wynosić co najwyżej 150 ms. Autorzy odnotowują, że może być większy przy obturacji górnych dróg oddechowych. Dłuższy odstęp nie dowodzi jednak jej obecności. Samo spełnienie orientacyjnego warunku początku nie potwierdza akceptowalności FEV₁ ani FVC; te parametry ocenia się według pełnych kryteriów i udokumentowanych okoliczności próby. Bez osi czasu lub bez tabeli punktów z tej próby samego obrazu przepływ–objętość nie należy traktować jako pomiaru czasu w milisekundach.
+
+| Karta | t₁₀ (ms) | t₉₀ (ms) | Różnica (ms) | Wniosek |
+|---|---:|---:|---:|---|
+| TNP1 | 18 | 138 | 120 | Poniżej 150 ms; to nie jest potwierdzenie pełnej jakości manewru. |
+| TNP2 | 25 | 175 | 150 | Wartość równa granicy w danych ćwiczeniowych. |
+| TNP3 | 24 | 204 | 180 | Powyżej granicy. Poproś o opis początku i kontekst; nie przypisuj przyczyny. |
+| TNP4 | 18 | — | — | Brak czasu przy 90% PEF. Nie obliczaj i nie wpisuj zera. |
+
+**Ćwiczenie:** na [karcie czasu narastania (CSV)](materialy/4_2_karta_narastania_pef.csv) policz różnice bez zaokrąglania danych wejściowych. Dla TNP3 zapisz pytanie o przebieg początku i ocenę jakości przez pracownię; dla TNP4 wskaż, którego punktu brakuje. W banku [GIFT](question-bank/4_2.gift) znajdziesz dwa pytania TNP. Wszystkie dane są fikcyjne. Międzynarodowy standard opisuje jakość techniczną, a nie lokalny zakres kompetencji lub indywidualne rozpoznanie.
+
 ## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
 
 Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.

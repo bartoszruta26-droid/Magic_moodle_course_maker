@@ -203,7 +203,7 @@
 - Interpretacja wyniku w kontekście klinicznym
 ### 4.2. Spirometria
 
-[Otwórz szkic 4.2](4_2_spirometria.md) · [Karta odczytu spirometrii (CSV)](materialy/4_2_karta_odczytu_spirometrii.csv) · [10 pytań GIFT](question-bank/4_2.gift) · [Karta krzywych (CSV)](materialy/4_2_karta_krzywych.csv) · [Karta jakości serii (CSV)](materialy/4_2_karta_jakosci_serii.csv) · [Karta początku spirometrii (CSV)](materialy/4_2_karta_poczatku_spirometrii.csv) · [Karta zakończenia wydechu (CSV)](materialy/4_2_karta_zakonczenia_wydechu.csv) · [Zakres FEF₂₅–₇₅](4_2_spirometria.md#zakres-fef-a-fvc) · [Karta ćwiczeń CSV](materialy/4_2_karta_zakresu_fef.csv)
+[Otwórz szkic 4.2](4_2_spirometria.md) · [Karta odczytu spirometrii (CSV)](materialy/4_2_karta_odczytu_spirometrii.csv) · [12 pytań GIFT](question-bank/4_2.gift) · [Karta krzywych (CSV)](materialy/4_2_karta_krzywych.csv) · [Karta jakości serii (CSV)](materialy/4_2_karta_jakosci_serii.csv) · [Karta początku spirometrii (CSV)](materialy/4_2_karta_poczatku_spirometrii.csv) · [Karta zakończenia wydechu (CSV)](materialy/4_2_karta_zakonczenia_wydechu.csv) · [Zakres FEF₂₅–₇₅](4_2_spirometria.md#zakres-fef-a-fvc) · [Karta ćwiczeń CSV](materialy/4_2_karta_zakresu_fef.csv) · [Czas narastania do PEF](4_2_spirometria.md#czas-narastania-przeplywu) · [Karta TNP (CSV)](materialy/4_2_karta_narastania_pef.csv)
 - Pojemność życiowa i natężona pojemność życiowa
 - FEV1, FVC i wskaźnik FEV1/FVC
 - Krzywa przepływ–objętość i objętość–czas

@@ -1,0 +1,5 @@
+"id","t10_ms","t90_ms","roznica_ms","wniosek"
+"TNP1","18","138","120","Poniżej 150 ms; to nie jest potwierdzenie pełnej jakości manewru."
+"TNP2","25","175","150","Wartość równa granicy w danych ćwiczeniowych."
+"TNP3","24","204","180","Powyżej granicy. Poproś o opis początku i kontekst; nie przypisuj przyczyny."
+"TNP4","18","","","Brak czasu przy 90% PEF. Nie obliczaj i nie wpisuj zera."
