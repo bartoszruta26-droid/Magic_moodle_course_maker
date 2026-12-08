@@ -1200,6 +1200,25 @@ Zaznacz różnicę między drugim głosem oddanym przed poznaniem pierwszej decy
 
 **Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Pełny tekst](https://www.bmj.com/content/372/bmj.n160), pozycja 9 (sprawdzono 8 grudnia 2026 r.).
 
+<a id="domena-a-wybor-wyniku-prisma"></a>
+
+### 1.7.49.9. Domena wyniku a wybór liczby do zebrania
+
+**Cel ćwiczenia:** oddziel pytanie „czego szukano?” od „którą spośród pasujących liczb zebrano?”. Domena to obszar wyniku, np. jakość snu. Jedno badanie może podać kilka pasujących wyników w tej domenie: z różnych skal, terminów lub populacji analizy. [PRISMA 2020, pozycja 10a](https://www.bmj.com/content/372/bmj.n160) zaleca zdefiniować poszukiwane wyniki i podać, czy szukano wszystkich zgodnych z domeną. Jeżeli nie, opisz regułę wyboru. To kryterium przejrzystego raportowania, nie nakaz łączenia wszystkich pomiarów w jedną metaanalizę.
+
+**Ślad decyzji:** zachowaj definicję domeny i okno czasowe, oznaczenie dostępnych miar i analiz oraz regułę zastosowaną do każdej wybranej liczby. Gdy reguła się zmieniła, wskaż zmianę i jej uzasadnienie. Oddziel wynik poza zakresem od wyniku w zakresie, którego nie odnaleziono. Sam zapis „przegląd opiera się na 20 badaniach” nie mówi, które liczby wybrano z każdego z nich.
+
+| Karta | Fikcyjna dokumentacja | Odczyt do ćwiczenia |
+| --- | --- | --- |
+| DWR1 | Jedno badanie podało wynik dotyczący jakości snu w dwóch różnych skalach po 4 tygodniach. | Dwie miary mogą odpowiadać tej samej domenie; opisz obie albo podaj regułę wyboru. Nie licz ich jako dwóch badań. |
+| DWR2 | Przegląd dotyczył wyniku po 8–12 tygodniach. Badanie podało ten sam wskaźnik po 4 i 12 tygodniach. | W opisanym oknie mieści się wynik po 12 tygodniach. Odróżnij termin niezgodny z kryterium od wyniku, którego nie odnaleziono. |
+| DWR3 | Artykuł podał wynik dla wszystkich osób przydzielonych losowo oraz dla osób, które ukończyły badanie. | To różne populacje analizy. Jeśli wybierano jedną, opisz regułę i jej zastosowanie. |
+| DWR4 | Obie miary pasowały do definicji, lecz zespół po odczytaniu liczb zmienił kolejność ich wyboru. | Ujawnij poprzednią i zmienioną regułę, powód i moment zmiany. Zgodność zakresu nie usprawiedliwia ukrycia wyboru. |
+
+**Praca własna:** [uzupełnij kartę DWR (CSV)](media/1_7_karta_wyboru_wyniku.csv). W DWR2 zaznacz, która obserwacja jest poza założonym oknem, a w DWR4 zapisz, jaka informacja pozwoli czytelnikowi odtworzyć zmianę. Przypadki uczą oceny dokumentacji, nie skuteczności konkretnej metody.
+
+**Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Pełny tekst](https://www.bmj.com/content/372/bmj.n160), pozycja 10a (sprawdzono 8 grudnia 2026 r.).
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
