@@ -110,6 +110,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.38: warunki koncelebracji](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-indywidualna-i-koncelebracja) · [Karta ćwiczeń CSV](assets/02_07_karta_warunkow_koncelebracji.csv).
 - [Warsztat 5.39: dopuszczenie przyjezdnego prezbitera](02_07_kodeks_kanonow_kosciolow_wschodnich.md#dopuszczenie-goszczacego-prezbitera) · [Karta ćwiczeń CSV](assets/02_07_karta_dopuszczenia_prezbitera.csv).
 - [Warsztat 5.40: dzień i miejsce Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#dzien-i-miejsce-boskiej-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_dnia_i_miejsca_liturgii.csv).
+- [Warsztat 5.41: dary, normy własne i wyjątek](02_07_kodeks_kanonow_kosciolow_wschodnich.md#dary-i-normy-liturgiczne) · [Karta ćwiczeń CSV](assets/02_07_karta_darow_i_norm_liturgicznych.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II

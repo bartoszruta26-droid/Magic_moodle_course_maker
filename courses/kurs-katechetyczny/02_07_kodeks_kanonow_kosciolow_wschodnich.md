@@ -799,6 +799,26 @@ W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apos
 
 **Ćwiczenie:** [karta DML (CSV)](assets/02_07_karta_dnia_i_miejsca_liturgii.csv). Dla każdej sytuacji wskaż, czy brak dotyczy dnia, miejsca czy formy i jaki przepis go dotyczy. To dydaktyczna parafraza. Sprawy praktyczne należy ustalać z kompetentną władzą kościelną, uwzględniając właściwe normy partykularne. Tekst sprawdzono 8 XII 2026.
 
+<a id="dary-i-normy-liturgiczne"></a>
+
+### 5.41. Dary, normy własne i wyjątek: czego dotyczy każdy przepis
+
+**Cel:** rozdziel wspólne wymaganie dotyczące darów od zwyczajnej normy własnego Kościoła i od ograniczonego wyjątku. [CCEO, kan. 706–707](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] opisuje te kwestie w trzech krokach:
+
+1. **Kan. 706:** w Boskiej Liturgii ofiarowuje się świeżo sporządzony chleb wyłącznie pszenny, bez niebezpieczeństwa zepsucia, i naturalne, niezepsute wino z winogron.
+2. **Kan. 707 §1:** do prawa partykularnego każdego Kościoła sui iuris należy dokładne określenie m.in. sposobu sporządzenia chleba eucharystycznego, modlitw przygotowawczych kapłana, postu eucharystycznego, szat oraz czasu i miejsca celebracji. Takie odesłanie nie znosi wspólnej normy o darach i nie stanowi jednej receptury dla wszystkich Kościołów.
+3. **Kan. 707 §2:** wyjątek dotyczy szat liturgicznych i chleba innego Kościoła sui iuris w razie niedostępności własnych, przy uniknięciu zdziwienia wiernych (łac. *remota christifidelium admiratione*). Nie rozszerzaj go na wino, na dowolny zamiennik ani na ogólną zgodę na łączenie obrzędów.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| DNL1 | Ktoś uznaje, że odesłanie do prawa partykularnego pozwala zastąpić naturalne wino gronowe dowolnym napojem. | Kan. 706 nadal określa wymaganie wspólne; kan. 707 §1 nie zawiera takiego zwolnienia. |
+| DNL2 | Materiał szkoleniowy podaje jeden czas postu jako wyczerpującą regułę dla wszystkich Kościołów sui iuris. | Odszukaj normę partykularną właściwego Kościoła. Kan. 707 §1 jest odesłaniem, nie podaje tu jednego czasu. |
+| DNL3 | Własny chleb i własne szaty są dostępne, lecz organizator preferuje te z innego Kościoła sui iuris. | Sama preferencja nie wykazuje przesłanki niedostępności z §2. |
+| DNL4 | Brakuje własnego chleba i szat; dostępne są ze wskazanego innego Kościoła sui iuris. Brakuje informacji o warunku dotyczącym wiernych. | Zidentyfikuj zakres §2 i zaznacz brak informacji o drugiej przesłance. Nie orzekaj, że wyjątek został już potwierdzony. |
+
+**Ćwiczenie:** [karta DNL (CSV)](assets/02_07_karta_darow_i_norm_liturgicznych.csv). W każdym przypadku wskaż przepis i przesłankę, której dotyczy zapis. Ćwiczenie nie rozstrzyga ważności konkretnej celebracji i nie zastępuje konsultacji z kompetentną władzą kościelną. Parafrazę porównano z tekstem łacińskim 8 XII 2026.
+
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -809,7 +829,7 @@ W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apos
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707 sprawdzono 8 XII 2026.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
