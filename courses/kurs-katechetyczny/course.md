@@ -105,6 +105,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.32: chrzest a uzasadniona wątpliwość](02_07_kodeks_kanonow_kosciolow_wschodnich.md#chrzest-a-uzasadniona-watpliwosc) · [Karta ćwiczeń CSV](assets/02_07_karta_watpliwosci_co_do_chrztu.csv).
 - [Warsztat 5.33: chrzest, powiadomienie i wpis](02_07_kodeks_kanonow_kosciolow_wschodnich.md#chrzest-powiadomienie-i-wpis) · [Karta ćwiczeń CSV](assets/02_07_karta_odnotowania_chrztu.csv).
 - [Warsztat 5.34: myron i szafarz chryzmacji](02_07_kodeks_kanonow_kosciolow_wschodnich.md#chryzmacja-myron-i-szafarz) · [Karta ćwiczeń CSV](assets/02_07_karta_myronu_i_szafarza.csv).
+- [Warsztat 5.35: ważność i godziwość chryzmacji](02_07_kodeks_kanonow_kosciolow_wschodnich.md#chryzmacja-waznosc-i-godziwosc) · [Karta ćwiczeń CSV](assets/02_07_karta_waznosc_i_godziwosc_chryzmacji.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
 - Plik: `02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md`

@@ -693,6 +693,25 @@ Kan. 693 dotyczy sporządzenia świętego myronu. Zastrzega tę czynność bisku
 
 **Ćwiczenie:** uzupełnij [kartę MYS (CSV)](assets/02_07_karta_myronu_i_szafarza.csv). Podkreśl czasownik opisujący badaną czynność: „wyjaśnia”, „sporządza” lub „udziela”. Jeśli pojawia się termin celebracji, sprawdź odrębną normę. To parafraza dydaktyczna CCEO, nie instrukcja liturgiczna ani ocena ważności konkretnej celebracji.
 
+<a id="chryzmacja-waznosc-i-godziwosc"></a>
+
+### 5.35. Chryzmacja między Kościołami sui iuris: ważność a godziwość
+
+**Cel:** dla tego samego przypadku odpowiedz na dwa różne pytania: czy wskazana przynależność do Kościoła ogranicza ważne udzielenie sakramentu oraz jakie dodatkowe okoliczności trzeba ustalić, by mówić o godziwym udzieleniu. Nie zamieniaj obu rozstrzygnięć w jedno pytanie „czy wolno?”.
+
+W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] §1 obejmuje ważne udzielanie chryzmacji przez prezbiterów wschodnich wiernym każdego Kościoła sui iuris, w tym łacińskiego, wraz z chrztem albo osobno, z odrębnymi zasadami co do terminu z kan. 695. W odwrotnej sytuacji §2 odsyła do zakresu uprawnienia prezbitera łacińskiego, który udziela sakramentu wiernemu wschodniemu. Nie wolno więc odczytać obu kierunków jako identycznych.
+
+§3 dotyczy godziwości. Wobec wiernych innego Kościoła sui iuris wymienia podleganie danemu prezbiterowi, chrzest, którego prezbiter zgodnie z prawem udziela z innego tytułu, albo niebezpieczeństwo śmierci. Zachowuje przy tym odpowiednie porozumienia pomiędzy Kościołami sui iuris. Brak danych o tych przesłankach oznacza, że przykład nie pozwala rozstrzygnąć godziwości, nie zaś automatycznie nieważność.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+| --- | --- | --- |
+| WGC1 | Wschodni prezbiter; wierny łaciński; pozostałych okoliczności nie podano. | Kan. 696 §1 obejmuje wiernych łacińskich; do oceny godziwości potrzebne są odrębne ustalenia według §3. |
+| WGC2 | Łaciński prezbiter; wierny wschodni; nie ustalono zakresu uprawnienia. | Kan. 696 §2 odsyła do uprawnienia danego prezbitera. Nie zakładaj jego istnienia ani braku. |
+| WGC3 | Wschodni prezbiter; wierny innego Kościoła sui iuris, którego ten prezbiter z innego tytułu zgodnie z prawem chrzci. | Jest to jedna z przesłanek §3; sprawdź też mające zastosowanie porozumienia między Kościołami. |
+| WGC4 | Wierny innego Kościoła sui iuris znalazł się w niebezpieczeństwie śmierci. Uczeń stosuje §3, ale pomija §2 w przypadku prezbitera łacińskiego. | Niebezpieczeństwo śmierci jest przesłanką dotyczącą godziwości w §3; nie zastępuje odczytania zakresu uprawnień według §2. |
+
+**Ćwiczenie:** wypełnij [kartę WGC (CSV)](assets/02_07_karta_waznosc_i_godziwosc_chryzmacji.csv). Zaznacz, gdzie rozstrzygnięcie opiera się na przynależności, gdzie na uprawnieniu szafarza, a gdzie brakuje faktów. Przypadki uczą lektury normy i nie są instrukcją celebracji ani oceną sakramentu konkretnej osoby.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -703,7 +722,7 @@ Kan. 693 dotyczy sporządzenia świętego myronu. Zastrzega tę czynność bisku
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuł XV](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuł XV](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694 i 696 §§1–3 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
