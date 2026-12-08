@@ -1,0 +1,5 @@
+id;data_pobrania_1;data_pobrania_2;relacja_probek;acr_1_mg_g;acr_2_mg_g;wniosek_czasowy
+APC-01;2026-02-03;;jedna_losowa;52;;Brak odrębnej próbki potwierdzającej
+APC-02;2026-02-03;2026-02-10;druga_pierwsza_poranna;52;48;Dwie próbki odstęp 7 dni nie dokumentuje 3 miesięcy
+APC-03;2026-02-10;;kopia_tego_samego_raportu;48;;Data kopii nie jest datą pobrania
+APC-04;2026-02-03;2026-05-12;dwie_pierwsze_poranne;48;46;Ponad 3 miesiące między pobraniami bez ustalenia przyczyny

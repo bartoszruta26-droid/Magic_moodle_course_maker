@@ -633,6 +633,23 @@ Albuminuria może przejściowo wzrosnąć w następstwie:
 
 Wynik dodatni należy potwierdzić w odpowiednich warunkach. Rozpoznanie przewlekłej choroby nerek wymaga wykazania nieprawidłowości utrzymujących się co najmniej 3 miesiące albo innych dowodów przewlekłego uszkodzenia. Pojedynczy dodatni ACR nie wystarcza do stwierdzenia przewlekłości.
 
+<a id="acr-potwierdzenie-a-przewleklosc"></a>
+
+#### 12.4.1. Potwierdzenie wyniku ACR nie jest jeszcze dowodem przewlekłości
+
+**Cel ćwiczenia:** oddziel trzy pytania: czy dostępny jest wynik ACR, czy jest potwierdzenie w kolejnej próbce i czy dokumentacja daje podstawę do oceny utrzymywania się nieprawidłowości. [KDIGO 2024, punkt praktyki 1.3.1.2](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=39) wskazuje potwierdzenie ACR co najmniej 30 mg/g (co najmniej 3 mg/mmol w jednostkach użytych w tabeli KDIGO) z próbki losowej przez kolejną porcję pierwszego porannego moczu ze środkowego strumienia. [Punkty 1.1.3.1–1.1.3.2](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=34) osobno omawiają ocenę przewlekłości, czyli co najmniej trzech miesięcy, z uwzględnieniem m.in. wcześniejszych pomiarów, wywiadu i innych dowodów klinicznych.
+
+| Karta | Dokumentacja fikcyjna | Co zapisać osobno |
+|---|---|---|
+| APC-01 | 3 lutego: losowa próbka, ACR 52 mg/g. Brak kolejnej próbki. | Wynik podwyższony, niepotwierdzony w kolejnej porannej próbce. Sama data ani liczba nie dowodzą przewlekłości. |
+| APC-02 | 3 lutego: ACR 52 mg/g w próbce losowej; 10 lutego: 48 mg/g w nowej próbce z pierwszej porannej mikcji, ze środkowego strumienia. Brak wcześniejszych danych. | Ponowny wynik także podwyższony. Dwie próbki w odstępie tygodnia nie dokumentują trzech miesięcy. |
+| APC-03 | Raport autoryzowany 10 lutego i jego kopia z 12 maja wskazują ten sam identyfikator próbki i tę samą datę pobrania. | To jedna próbka. Data skopiowania wyniku nie jest datą nowego pobrania. |
+| APC-04 | Dwie odrębne poranne próbki, 3 lutego i 12 maja: 48 i 46 mg/g. W dokumentacji opisano porównywalną metodę. | Wyniki z dat oddalonych o ponad trzy miesiące mogą wspierać ocenę przewlekłości. Nie ustalają przyczyny. |
+
+**Pytanie kontrolne:** która karta wnosi nową próbkę, ale nie dokumentuje upływu trzech miesięcy? APC-02. W APC-03 upłynął czas między zapisami, nie między pobraniami. Przy odczycie prawdziwego raportu sprawdź tożsamość próbki, datę pobrania i kontekst kliniczny. Materiał nie jest zaleceniem oczekiwania ani samodzielnego rozpoznawania bądź leczenia.
+
+[Karta czterech ćwiczeń CSV](materialy/4_4_karta_acr_i_przewleklosci.csv). Źródło: KDIGO 2024, poz. 1 i 27 w bibliografii rozdziału.
+
 ### 12.5. Znaczenie w endokrynologii
 
 ACR jest szczególnie ważny w ocenie ryzyka i monitorowaniu powikłań cukrzycy oraz nadciśnienia. Albuminuria może także występować w chorobach nerek niezwiązanych bezpośrednio z cukrzycą. Wynik należy zestawić z eGFR, ciśnieniem, glikemią, czasem trwania cukrzycy, badaniem ogólnym moczu i objawami klinicznymi.

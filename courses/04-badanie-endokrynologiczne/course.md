@@ -496,6 +496,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Osmolalność a metoda pomiaru ciężaru właściwego](4_4_badania_moczu_w_endokrynologii.md#osmolalnosc-a-metoda-ciezaru-wlasciwego) · [Karta ćwiczeń CSV](materialy/4_4_karta_osmolalnosci_i_metody.csv)
 - [Potas: stężenie, stosunek i wydalanie](4_4_badania_moczu_w_endokrynologii.md#potas-stezenie-stosunek-i-wydalanie) · [Karta ćwiczeń CSV](materialy/4_4_karta_potasu_i_kreatyniny.csv)
 - [Sód w próbce a wydalanie dobowe](4_4_badania_moczu_w_endokrynologii.md#sod-punktowy-a-dobowe-wydalanie) · [Karta ćwiczeń CSV](materialy/4_4_karta_sodu_i_czasu_zbiorki.csv)
+- [Potwierdzenie ACR a przewlekłość](4_4_badania_moczu_w_endokrynologii.md#acr-potwierdzenie-a-przewleklosc) · [Karta ćwiczeń CSV](materialy/4_4_karta_acr_i_przewleklosci.csv)
 - Osmolalność moczu
 - Ciężar właściwy moczu
 - Glukozuria i ketonuria
