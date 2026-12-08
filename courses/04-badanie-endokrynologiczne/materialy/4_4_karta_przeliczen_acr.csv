@@ -1,0 +1,5 @@
+"id","wejscie","jednostka_wejsciowa","wyliczenie","jednostka_wyjsciowa","wniosek"
+"APJ1","30","mg/g","3.390","mg/mmol","Wartość po przeliczeniu to 3,39 mg/mmol, a nie liczba 3 z tabeli kategorii."
+"APJ2","3","mg/mmol","26.55","mg/g","Po dzieleniu przez 0,113 otrzymujesz około 26,55 mg/g, nie 30 mg/g."
+"APJ3","300","mg/g","33.900","mg/mmol","300 mg/g i 30 mg/mmol to progi podane równolegle, a nie równe liczby po konwersji."
+"APJ4","28","mg/g","3.164","mg/mmol","Obydwa zapisy z tej samej próbki nie oznaczają wzrostu ACR; rozbieżne etykiety blisko progu wymagają sprawdzenia oryginału i reguły raportowania."

@@ -608,11 +608,28 @@ Kategorie KDIGO:
 
 | Kategoria | ACR | Znaczenie |
 |---|---:|---|
-| A1 | poniżej 30 mg/g, czyli poniżej 3 mg/mmol | Prawidłowa lub nieznacznie zwiększona albuminuria |
-| A2 | 30–300 mg/g, czyli 3–30 mg/mmol | Umiarkowanie zwiększona albuminuria |
-| A3 | powyżej 300 mg/g, czyli powyżej 30 mg/mmol | Znacznie zwiększona albuminuria |
+| A1 | <30 mg/g lub <3 mg/mmol | Prawidłowa lub nieznacznie zwiększona albuminuria |
+| A2 | 30–300 mg/g lub 3–30 mg/mmol | Umiarkowanie zwiększona albuminuria |
+| A3 | >300 mg/g lub >30 mg/mmol | Znacznie zwiększona albuminuria |
 
 Kategorie należy stosować zgodnie z jednostkami i zakresem laboratorium. U osób o małej lub dużej masie mięśniowej stosunek do kreatyniny może być obciążony odmienną interpretacją.
+
+<a id="acr-jednostka-a-prog"></a>
+
+#### 12.2.1. Przybliżone progi w dwóch jednostkach a przeliczenie wyniku
+
+Tabela kategorii podaje równolegle granice ACR w mg/g i mg/mmol. To przybliżone odpowiedniki klasyfikacyjne, nie matematyczna równość liczb. W tabeli przeliczników na s. S127 [KDIGO 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=12) podano: **ACR w mg/mmol = ACR w mg/g × 0,113**; w odwrotnym kierunku dzielimy przez 0,113. Nie zastępuj wartości pomiaru najbliższym progiem. Zachowaj oryginalną jednostkę i wartość oraz oznacz liczbę wyliczoną. Nie dodawaj do wyniku laboratoryjnego pozornej dokładności tylko dlatego, że kalkulator pokazuje więcej cyfr.
+
+| Karta | Pierwotny zapis | Przeliczenie dydaktyczne | Wniosek |
+|---|---:|---:|---|
+| APJ1 | 30 mg/g | 3,39 mg/mmol | Wartość po przeliczeniu to 3,39 mg/mmol, a nie liczba 3 z tabeli kategorii. |
+| APJ2 | 3 mg/mmol | 26,55 mg/g | Po dzieleniu przez 0,113 otrzymujesz około 26,55 mg/g, nie 30 mg/g. |
+| APJ3 | 300 mg/g | 33,9 mg/mmol | 300 mg/g i 30 mg/mmol to progi podane równolegle, a nie równe liczby po konwersji. |
+| APJ4 | 28 mg/g | 3,164 mg/mmol | Obydwa zapisy z tej samej próbki nie oznaczają wzrostu ACR; rozbieżne etykiety blisko progu wymagają sprawdzenia oryginału i reguły raportowania. |
+
+**Jak ocenić porównanie:** Najpierw ustal, czy porównywane zapisy dotyczą różnych pobrań, czy tego samego wyniku po zmianie jednostki. Zapisz jednostkę zastosowanej granicy i regułę klasyfikacji; nie uzgadniaj rozbieżności zaokrąglaniem do oczekiwanej kategorii. Z dwóch zapisów tej samej próbki nie wnioskuj o trendzie ani przewlekłości. [Karta ćwiczeń APJ (CSV)](materialy/4_4_karta_przeliczen_acr.csv) zawiera wyłącznie liczby fikcyjne; nie jest narzędziem do stawiania rozpoznania ani wyboru leczenia.
+
+**Źródło:** Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 clinical practice guideline for the evaluation and management of chronic kidney disease. Kidney Int. 2024;105(4 Suppl):S117–S314. [S127: przeliczniki i kategorie albuminurii](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=12). Sprawdzono 8.12.2026.
 
 ### 12.3. Wskaźnik białko/kreatynina (PCR)
 
