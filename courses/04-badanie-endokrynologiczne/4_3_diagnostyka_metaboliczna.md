@@ -734,6 +734,29 @@ Wynik należy powtórzyć po ustąpieniu czynnika przejściowego, jeśli stan kl
 
 Albuminuria dotyczy albuminy. Białkomocz całkowity obejmuje różne białka, w tym albuminę, immunoglobuliny i białka cewkowe. Prawidłowy uACR nie wyklucza wszystkich postaci białkomoczu. W wybranych sytuacjach należy oznaczyć wskaźnik białko/kreatynina (uPCR), wykonać badanie ogólne moczu lub dalsze badania zgodnie z podejrzeniem klinicznym.
 
+<a id="uacr-potwierdzenie-a-przewleklosc"></a>
+
+### 8.5. Potwierdzenie wyniku uACR a udokumentowanie przewlekłości
+
+**Cel ćwiczenia:** rozróżnij rodzaj wyniku, sposób jego potwierdzenia i dowód utrzymywania się nieprawidłowości. Dwa dodatnie wyniki w krótkim odstępie nie odpowiadają na to samo pytanie co udokumentowanie przewlekłości.
+
+| Pytanie | Dane potrzebne do odpowiedzi | Czego nie rozstrzyga ten krok? |
+|---|---|---|
+| Czy pasek wykazał albuminę lub białko? | Rodzaj paska i badany parametr. Dodatni wynik półilościowy należy potwierdzić ilościowo w laboratorium, najlepiej jako stosunek do kreatyniny: ACR dla albuminy lub PCR dla białka. | Nie wyznacza samodzielnie kategorii albuminurii. |
+| Czy podwyższony uACR w próbce przygodnej znajduje potwierdzenie? | KDIGO zaleca po wyniku przygodnym ≥30 mg/g (≥3 mg/mmol w konwencji progów wytycznej) kontrolę w pierwszej porannej próbce ze środkowego strumienia. Zachowaj oryginalną jednostkę i odnotuj możliwe czynniki przejściowe. | Potwierdzenie blisko pierwszego pobrania nie dowodzi trwania nieprawidłowości przez co najmniej trzy miesiące. |
+| Czy są dowody przewlekłości? | Sprawdź datowane wyniki wcześniejsze i dalsze oraz, gdy mają zastosowanie, inne dowody wymienione przez KDIGO, np. obrazowanie lub wywiad wskazujący na przewlekłość. | Nie ustala samoistnie przyczyny. Nie należy odraczać oceny podejrzenia stanu ostrego do upływu trzech miesięcy. |
+
+[Karta ćwiczeń CSV](materialy/4_3_karta_potwierdzenia_uacr.csv). Przypadki są fikcyjne. W każdym zapisz osobno: co otrzymano, co potwierdzono i czego nadal nie wiadomo.
+
+| Przypadek | Dane w ćwiczeniu | Omówienie |
+|---|---|---|
+| ACR1 | Dodatni pasek na albuminę, brak laboratoryjnego uACR. | Jest sygnał do potwierdzenia ilościowego; nie ma wartości pozwalającej przypisać kategorię uACR. |
+| ACR2 | W próbce przygodnej uACR 52 mg/g; po 10 dniach w próbce porannej 47 mg/g. Brak innych danych. | Podwyższenie potwierdzono w porannej próbce. Dziesięć dni nie dokumentuje przewlekłości. |
+| ACR3 | Po objawowym zakażeniu dróg moczowych, w trakcie którego uACR wynosił 58 mg/g, poranna kontrola po ustąpieniu objawów wynosi 12 mg/g. | Podwyższenia nie potwierdzono w tej kontroli. Nie wyklucza to przewlekłej choroby nerek opartej na innych kryteriach. |
+| ACR4 | Dwie udokumentowane poranne próbki, 8 stycznia i 12 maja, uACR odpowiednio 46 i 49 mg/g; bez odnotowanych czynników przejściowych. | Porównywalne wyniki w odstępie ponad trzech miesięcy wspierają ocenę przewlekłości. Wnioski kliniczne zależą także od eGFR, wywiadu i pozostałych danych. |
+
+**Źródło i zakres:** pozycja 10 w bibliografii, [KDIGO 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf), punkty praktyczne 1.1.1.2, 1.1.3.1–2, 1.3.1.1–3 oraz tabela 16. Międzynarodowe wytyczne wykorzystano do nauki czytania wyników, nie jako protokół indywidualnej diagnostyki.
+
 ## 9. Próby wątrobowe i metabolizm wątrobowy
 
 ### 9.1. Zakres podstawowych badań
