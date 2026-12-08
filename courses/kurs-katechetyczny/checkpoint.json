@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-08T13:33:25.133Z",
+  "lastUpdatedUtc": "2026-12-08T14:36:59.629Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "5775feb4376a4045e5cbdf51a564b7d8123a4eb4",
+  "verifiedContentHead": "d03db71da195d2ab7965189a3845fbb01a6b8f06",
   "run": {
     "mode": "NATIVE",
     "autopilotVersion": "0.43.3-6.11",
@@ -99,9 +99,9 @@
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
       "2.7": {
-        "chars": 117665,
-        "beforeBibliography": 109415,
-        "tables": 43,
+        "chars": 119712,
+        "beforeBibliography": 111451,
+        "tables": 44,
         "mermaid": 3,
         "svg": 5,
         "gift": 20,
@@ -110,7 +110,7 @@
         "cases": 55,
         "videos": 2,
         "optionalMediaPages": 1,
-        "state": "draft; §5.36; HTML/CSV and GIFT/XML 20/60 validated; independent review, playback and Moodle outstanding",
+        "state": "draft; §5.37; HTML/CSV and GIFT/XML 20/60 validated; independent review, playback and Moodle outstanding",
         "formationScenarios": 4,
         "educationScenarios": 4,
         "schoolStatusScenarios": 4,
@@ -131,7 +131,8 @@
         "baptismRecordingScenarios": 4,
         "chrismationMyronScenarios": 4,
         "chrismationValidityLiceityScenarios": 4,
-        "chrismationRecordingScenarios": 4
+        "chrismationRecordingScenarios": 4,
+        "divineLiturgyRolesScenarios": 4
       },
       "2.8": {
         "chars": 76361,
@@ -167,12 +168,12 @@
     },
     "contentCi": "NOT_RUN for current content SHA",
     "giftValidatedBankScope": "2.7: 20 questions, 60 answer feedback",
-    "startedAtUtc": "2026-12-08T13:31:55.057Z",
-    "deadlineAtUtc": "2026-12-08T14:06:55.057Z",
+    "startedAtUtc": "2026-12-08T14:35:15.656Z",
+    "deadlineAtUtc": "2026-12-08T15:10:15.656Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1,
     "lessonLastVerified": {
-      "2.7": "2026-12-08T13:33:25.133Z"
+      "2.7": "2026-12-08T14:36:59.629Z"
     }
   },
   "next": [
@@ -189,7 +190,7 @@
     {
       "id": "KAT-02-07-DRAFT",
       "state": "READY",
-      "work": "§5.36: cztery scenariusze ZWC obejmują zawiadomienie, odnotowanie i świadectwo. Nie dublować. Niezależna recenzja, przypięte CI i Moodle nadal otwarte."
+      "work": "§5.37: cztery scenariusze RBL rozróżniają celebrowanie, posługę i czynny udział. Nie dublować. Niezależna recenzja, przypięte CI i Moodle nadal otwarte."
     },
     {
       "id": "KAT-02-06-NEXT",
@@ -291,7 +292,8 @@
     "da897cc344ea5283b64f1ac2c96cd3afcc0ecaa0",
     "931c30ab7c2f49ccb0414a796da2f428f121c861",
     "3a78d0fe006cb753db9b9ac12c0945d9d9a0ebb3",
-    "5775feb4376a4045e5cbdf51a564b7d8123a4eb4"
+    "5775feb4376a4045e5cbdf51a564b7d8123a4eb4",
+    "d03db71da195d2ab7965189a3845fbb01a6b8f06"
   ],
   "references": [
     "course.md",
@@ -303,7 +305,7 @@
   "blobs": {
     "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "a7a1f24f647cc9266298092d1a283ca449b8b1ac",
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "90e2a30cf3172b919d7dd9ab468c30340ce1c5a7",
-    "courses/kurs-katechetyczny/course.md": "34c56a36c21a19a2672dbf82cce77cb47f3e2cfe",
+    "courses/kurs-katechetyczny/course.md": "dcb1d95ae910e1509f32e22afddc157582cd7808",
     "courses/kurs-katechetyczny/assets/02_08_karta_bloni_1979.csv": "fb12907f063ce7706b31bdb30f0f5f6802174db5",
     "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "6f1dbd8433bfee599efd4c79d990d08c4e205df9",
     "courses/kurs-katechetyczny/assets/02_09_karta_decyzji_spolecznej.csv": "ab8cad7edc8c1da64f80032c3ed4e0c0fd8a82e4",
@@ -347,7 +349,7 @@
     "courses/kurs-katechetyczny/assets/02_05_karta_miejsca_liturgii.csv": "efa4f4c4eb2b11a7ac7de88b97993d9f782db30d",
     "courses/kurs-katechetyczny/assets/02_05_karta_prog_chrzest_pojednanie.csv": "6681f6ad034e55cbb11ef8450cc5f87d641f8e85",
     "courses/kurs-katechetyczny/assets/02_05_karta_jednosci_i_rytow.csv": "1dedf360ca9d30ffb335e231b77467683ea83310",
-    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "e0bc793d67a1bffc85e64046b4b2ed341e236095",
+    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "3845221330921d1e2a5cad15bc7727d6aafb423b",
     "courses/kurs-katechetyczny/assets/02_07_karta_wychowania_i_wsparcia.csv": "cdd9e801605be4f106ad0be433cd9dd0d8012a0c",
     "courses/kurs-katechetyczny/assets/02_07_karta_statusu_szkoly.csv": "ddcfb0e4a8369623c4b4cab57ccd89b344bf2549",
     "courses/kurs-katechetyczny/assets/02_07_karta_nadzoru_i_wizytacji.csv": "abb25b826a81b2098f41c75f95554bc4a5a9e4c3",
@@ -367,8 +369,9 @@
     "courses/kurs-katechetyczny/assets/02_07_karta_odnotowania_chrztu.csv": "6db62f634f45f3cf88ed5a532bfb9a62999d45b1",
     "courses/kurs-katechetyczny/assets/02_07_karta_myronu_i_szafarza.csv": "ce9cf3fee825ba9d733915a1807058ae64a824ab",
     "courses/kurs-katechetyczny/assets/02_07_karta_waznosc_i_godziwosc_chryzmacji.csv": "fc3a05fe7c0748a2cd7deb4d1895db1196ece18c",
-    "courses/kurs-katechetyczny/assets/02_07_karta_zawiadomienia_i_wpisu_chryzmacji.csv": "bf2f26359c373d5c62e4b62d356ca8a5050a5779"
+    "courses/kurs-katechetyczny/assets/02_07_karta_zawiadomienia_i_wpisu_chryzmacji.csv": "bf2f26359c373d5c62e4b62d356ca8a5050a5779",
+    "courses/kurs-katechetyczny/assets/02_07_karta_rol_w_boskiej_liturgii.csv": "35fd6656879803510bd9a0d742473329f4dd5af4"
   },
-  "operationKey": "2026-12-08T13:30:00Z",
+  "operationKey": "2026-12-08T14:30:00Z",
   "baseMain": "948172b20290bc743f71909ba82d3df0173333c5"
 }
