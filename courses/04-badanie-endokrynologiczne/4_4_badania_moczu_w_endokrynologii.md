@@ -336,6 +336,29 @@ Potas w moczu pomaga ocenić, czy nerki odpowiednio ograniczają jego wydalanie 
 
 W hipokaliemii wydalanie potasu powinno być fizjologicznie ograniczone. Utrzymujące się wydalanie mimo niskiego stężenia potasu we krwi może sugerować utratę nerkową, ale wynik należy oceniać z uwzględnieniem diuretyków, podaży potasu, magnezu, równowagi kwasowo-zasadowej i czynności nerek.
 
+<a id="potas-stezenie-stosunek-i-wydalanie"></a>
+
+#### 7.2.1. Potas: stężenie, stosunek do kreatyniny i wydalanie dobowe
+
+**Cel ćwiczenia:** rozpoznać, czy liczba opisuje ilość potasu na litr moczu, ilość potasu na jednostkę kreatyniny czy sumę potasu wydalonego w ciągu 24 godzin.
+
+- **Próbka punktowa:** stężenie potasu (mmol/l) zależy m.in. od rozcieńczenia moczu. Nie zawiera informacji o objętości z całej doby.
+- **Stosunek K/kreatynina:** dzieli się dwa oznaczenia z tej samej próbki. Gdy oba wyrażono w mmol/l, jednostką stosunku jest mmol potasu na mmol kreatyniny. Stosunek częściowo uwzględnia rozcieńczenie, lecz zależy też od mianownika. Nie porównuj go liczbowo z wynikiem podanym na gram kreatyniny bez uzgodnienia jednostek.
+- **Wydalanie w konkretnej dobie:** stężenie w wymieszanej, kompletnej zbiórce 24-godzinnej mnoży się przez jej całkowitą objętość w litrach. Nie należy mnożyć stężenia z próbki punktowej przez objętość odrębnej zbiórki.
+
+| Przypadek fikcyjny | Dane wejściowe | Wynik do zapisania | Czego nie wnioskować |
+|---|---|---|---|
+| PKD-01 | Punktowo: K 20 mmol/l i kreatynina 5 mmol/l | K/kreatynina = 4 mmol/mmol | To nie 20 mmol/24 h ani 4 mmol/24 h. |
+| PKD-02 | Punktowo: K 40 mmol/l i kreatynina 10 mmol/l | K/kreatynina = 4 mmol/mmol | Dwukrotnie wyższe stężenie K niż w PKD-01 nie dowodzi dwukrotnie wyższego wydalania. |
+| PKD-03 | Punktowo: K 20 mmol/l i kreatynina 10 mmol/l | K/kreatynina = 2 mmol/mmol | Równe stężenia K w PKD-01 i PKD-03 nie oznaczają równych stosunków. Różnica mianownika sama nie wyjaśnia przyczyny. |
+| PKD-04 | Pełna zbiórka 24 h: K 20 mmol/l w odmierzonej próbce z wymieszanej zbiórki; objętość całkowita 1,5 l | Wydalanie = 30 mmol/24 h | To wynik z tej zbiórki; nie zastępuje się go punktowym 20 mmol/l z PKD-01. |
+
+**Pytanie kontrolne:** która para jest zgodna po uwzględnieniu mianownika? PKD-01 i PKD-02 mają ten sam stosunek, choć różnią się stężeniem obu analitów. Nie oznacza to, że ich objętości dobowe ani wydalanie dobowe były identyczne. W PKD-04 rozstrzyga pochodzenie próbki i objętość całej kompletnej zbiórki, a nie sam zapis „20 mmol/l”.
+
+**Granica interpretacji.** W badaniu porównawczym z polskiego oddziału leczenia nadciśnienia stosunek z próbki punktowej nie zastępował pomiaru wydalania w konkretnej dobie u poszczególnych osób. Badanie nie ustanawia uniwersalnego progu rozpoznania przyczyn hipokaliemii. Liczby w tabeli uczą jednostek, a nie klasyfikacji chorych. Ocenę laboratoryjną łączy się z aktualnym wynikiem we krwi i kontekstem wskazanym w § 7.2 i § 7.4.
+
+[Karta czterech ćwiczeń CSV](materialy/4_4_karta_potasu_i_kreatyniny.csv). Źródło: Jędrusik i wsp. [badanie oryginalne](https://doi.org/10.1371/journal.pone.0180117) (poz. 29).
+
 ### 7.3. Zależności kliniczne
 
 | Sytuacja | Możliwy wzorzec moczu | Konieczne uzupełnienie |
@@ -1377,6 +1400,7 @@ Uczestnik powinien:
 27. KDIGO. 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease – rozdział dotyczący oceny albuminurii i białkomoczu. [Dokument PDF](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf).
 
 28. Trombetti A, Al-Daghri N, Brandi ML, Cannata-Andía JB, Cavalier E, Chandran M, et al. Interdisciplinary management of FGF23-related phosphate wasting syndromes: a Consensus Statement on the evaluation, diagnosis and care of patients with X-linked hypophosphataemia. Nat Rev Endocrinol. 2022;18(6):366–384. [doi:10.1038/s41574-022-00662-x](https://www.nature.com/articles/s41574-022-00662-x).
+29. Jędrusik P, Symonides B, Wojciechowska E, Gryglas A, Gaciong Z. Diagnostic value of potassium level in a spot urine sample as an index of 24-hour urinary potassium excretion in unselected patients hospitalized in a hypertension unit. PLoS One. 2017;12(6):e0180117. [doi:10.1371/journal.pone.0180117](https://doi.org/10.1371/journal.pone.0180117).
 
 ### Uwagi do bibliografii
 

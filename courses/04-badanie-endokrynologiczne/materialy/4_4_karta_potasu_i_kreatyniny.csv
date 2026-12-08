@@ -1,0 +1,5 @@
+id;material;potas_mmol_l;kreatynina_mmol_l;objetosc_zbiorki_l;czas_zbiorki_h;wynik;jednostka;ograniczenie
+PKD-01;probka_punktowa;20;5;;;4;mmol/mmol;Bez dobowej objętości
+PKD-02;probka_punktowa;40;10;;;4;mmol/mmol;To samo K/kreatynina co PKD-01 mimo wyższego stężenia K
+PKD-03;probka_punktowa;20;10;;;2;mmol/mmol;Stężenie K takie jak w PKD-01 nie oznacza równego stosunku
+PKD-04;kompletna_zbiorka;20;;1.5;24;30;mmol/24 h;Tylko wydalanie w tej kompletnej zbiórce
