@@ -1,0 +1,5 @@
+id;albumina_a_mg_l;albumina_b_mg_l;kreatynina_a_g_l;kreatynina_b_g_l;acr_a_mg_g;acr_b_mg_g;wydalanie_a_mg_d;wydalanie_b_mg_d;wniosek
+AMN1;24;24;1.2;0.6;20;40;;;Zmiana ilorazu nie dowodzi zmiany wydalania.
+AMN2;24;48;1.2;2.4;20;20;;;Dwa stężenia zmieniły się, iloraz taki sam.
+AMN3;30;30;0.6;1.2;50;25;32;32;Spadek ACR i zgodne wyniki dobowe to dwa zapisy.
+AMN4;24;24;1.2;;20;;;;Nie podstawiaj mianownika z innej próbki.

@@ -631,6 +631,26 @@ Tabela kategorii podaje równolegle granice ACR w mg/g i mg/mmol. To przybliżon
 
 **Źródło:** Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 clinical practice guideline for the evaluation and management of chronic kidney disease. Kidney Int. 2024;105(4 Suppl):S117–S314. [S127: przeliczniki i kategorie albuminurii](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=12). Sprawdzono 8.12.2026.
 
+<a id="mianownik-acr-a-wydalanie"></a>
+
+#### 12.2.2. Zmiana mianownika ACR nie dowodzi zmiany dobowego wydalania albuminy
+
+[Tab. 16 KDIGO 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=39) rozróżnia zmienność albuminy lub białka od zmienności kreatyniny w moczu. Mniejsze wydalanie kreatyniny może dać wyższy wskaźnik ACR w stosunku do wyniku uzyskanego ze zbiórki czasowej; przy większym wydalaniu kreatyniny zależność może być odwrotna. Z samej pojedynczej wartości kreatyniny w g/l nie obliczysz jej wydalania w g/dobę. Stężenie w próbce zależy również od rozcieńczenia.
+
+**Jak czytać liczby:** podziel stężenie albuminy w mg/l przez stężenie kreatyniny w g/l z tej samej próbki. Otrzymasz mg/g, nie mg/dobę. Dobowe wydalanie albuminy z udokumentowanej zbiórki i ACR z próbki punktowej mają odrębne jednostki i mogą zachowywać się inaczej. Nie stosuj fikcyjnej dobowej ilości kreatyniny jako przelicznika.
+
+| Karta | Albumina (mg/l) A → B | Kreatynina (g/l) A → B | ACR (mg/g) A → B | Co wynika z porównania |
+|---|---:|---:|---:|---|
+| AMN1 | 24 → 24 | 1,2 → 0,6 | 20 → 40 | W tym rachunku zmienia się mianownik; samo podwojenie ACR nie mówi, że podwoiło się wydalanie albuminy. |
+| AMN2 | 24 → 48 | 1,2 → 2,4 | 20 → 20 | Oba stężenia się podwoiły, iloraz pozostał taki sam. Z liczb nie wynika, co spowodowało zmianę stężeń. |
+| AMN3 | 30 → 30 | 0,6 → 1,2 | 50 → 25 | W fikcyjnym raporcie dwa odrębne wyniki z kompletnych zbiórek wynoszą po 32 mg/dobę. Zapisz osobno zmianę ACR i zgodność wyników dobowych; nie zastępuj jednego drugim. |
+| AMN4 | 24 → 24 | 1,2 → brak | 20 → nie można obliczyć | Raport B pokazuje albuminę, ale kreatynina 0,6 g/l pochodzi z trzeciej próbki. Nie wstawiaj jej do mianownika B. |
+
+**Ćwiczenie:** [karta AMN (CSV)](materialy/4_4_karta_mianownika_acr.csv). Wskaż wartość zmierzoną, wartość wyliczoną, źródło jednostek i ewentualny brak. Przykłady nie rozstrzygają przyczyny zmiany, nie są wskazaniem do zbiórki ani do leczenia. To praktyka odczytu dokumentacji na fikcyjnych danych.
+
+**Źródło:** Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 clinical practice guideline for the evaluation and management of chronic kidney disease. Kidney Int. 2024;105(4 Suppl):S117–S314. [S154, tabela 16](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=39). Odczyt 8 XII 2026.
+
+
 ### 12.3. Wskaźnik białko/kreatynina (PCR)
 
 PCR obejmuje całkowite białko w moczu i jest przydatny, gdy podejrzewa się białkomocz inny niż albuminowy albo gdy potrzebna jest szersza ocena wydalania białek. ACR i PCR odpowiadają na częściowo różne pytania i nie powinny być traktowane jako zamienne w każdej sytuacji.

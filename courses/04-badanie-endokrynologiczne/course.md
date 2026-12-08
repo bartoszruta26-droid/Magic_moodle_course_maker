@@ -480,6 +480,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Próby wątrobowe
 - Kwas moczowy
 - Albuminuria i wskaźnik albumina/kreatynina
+- [ACR: wpływ mianownika a wydalanie dobowe](4_4_badania_moczu_w_endokrynologii.md#mianownik-acr-a-wydalanie) · [Karta ćwiczeń AMN (CSV)](materialy/4_4_karta_mianownika_acr.csv)
 - Markery stanu zapalnego w odpowiednim kontekście
 - Ocena ryzyka sercowo-metabolicznego
 
