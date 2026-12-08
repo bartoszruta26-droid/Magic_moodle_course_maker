@@ -1259,6 +1259,23 @@ Zaznacz różnicę między drugim głosem oddanym przed poznaniem pierwszej decy
 
 **Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Pełny tekst](https://www.bmj.com/content/372/bmj.n160), pozycje 11 i 18 (sprawdzono 8 grudnia 2026 r.).
 
+<a id="miara-syntezy-a-sposob-prezentacji"></a>
+
+### 1.7.49.12. Miara użyta do syntezy a miara pokazana czytelnikowi
+
+**Cel:** dla każdego ocenianego wyniku wskazać miarę, w której połączono dane, oraz miarę, w której przedstawiono oszacowanie. [PRISMA 2020, poz. 12](https://www.bmj.com/content/372/bmj.n160) wymaga opisu miar dla poszczególnych wyników. Autorzy mogą wyrazić oszacowanie w innej formie w tabeli dla czytelnika: trzeba wtedy rozpoznać, co zostało policzone oraz na jakiej podstawie przeliczono wartość.
+
+| Karta | Fikcyjna sytuacja | Odczyt i granica wniosku |
+| --- | --- | --- |
+| MSP1 | Badania mierzą sprawność tą samą skalą. Synteza i tabela podają różnicę średnich (MD) 4 punkty. | To różnica w punktach danej skali, nie 4% uczestników. Sam wynik nie wskazuje progu ważnej poprawy. |
+| MSP2 | Różne skale mierzą porównywalną sprawność. W syntezie użyto standaryzowanej różnicy średnich (SMD); w tabeli podano wynik przeliczony na punkty jednej skali. | Rozróżnij SMD od punktów. Odszukaj skalę odniesienia i zastosowane odchylenie standardowe; samą liczbę punktów nie można przypisać wszystkim skalom. |
+| MSP3 | Iloraz ryzyka zdarzenia wynosi 0,80. W przykładzie ryzyko w grupie porównawczej to 100 na 1000, zatem 80 na 1000 po przeliczeniu. | W tym scenariuszu różnica to 20 mniej na 1000. Założenie: ryzyko porównawcze 100 na 1000. |
+| MSP4 | Zachowano ten sam iloraz 0,80, ale w drugim przykładzie ryzyko porównawcze to 25 na 1000, zatem 20 na 1000 po przeliczeniu. | W tym scenariuszu różnica to 5 mniej na 1000. Ta sama miara względna nie wymusza identycznej różnicy bezwzględnej. |
+
+**Praca własna:** [uzupełnij kartę MSP (CSV)](media/1_7_karta_miary_syntezy.csv). W MSP2 sprawdź, czy obie skale mają ten sam kierunek, zanim uznasz znak oszacowania za porównywalny. Dla MSP3 i MSP4 policz wynik na 1000: pomnóż ryzyko odniesienia przez 0,80, po czym odejmij ryzyko odniesienia. Dane są ćwiczeniem rachunkowym, nie oceną korzyści ani szkód rzeczywistej interwencji.
+
+**Źródła metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Poz. 12](https://www.bmj.com/content/372/bmj.n160). [Cochrane Handbook, rozdz. 6, §§ 6.5.1.1–6.5.1.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06) (sprawdzono 8 grudnia 2026 r.).
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?

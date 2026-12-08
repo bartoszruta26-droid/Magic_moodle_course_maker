@@ -1,0 +1,5 @@
+id;miara_syntezy;prezentacja;ryzyko_odniesienia_na_1000;ryzyko_po_przeliczeniu_na_1000;roznica_na_1000;kontrola
+MSP1;MD;punkty_tego_samego_narzedzia;;;;Jednostka skali i próg ważnej zmiany
+MSP2;SMD;punkty_skali_odniesienia;;;;Skala kierunek i odchylenie odniesienia
+MSP3;RR_0.80;liczba_zdarzen_na_1000;100;80;-20;Ujawnij ryzyko odniesienia
+MSP4;RR_0.80;liczba_zdarzen_na_1000;25;20;-5;Ta sama miara względna różna różnica bezwzględna
