@@ -255,6 +255,23 @@ W przekazaniu wskaż **ostatni znany stan wyjściowy, pierwszą zauważoną zmia
 
 **Ćwiczenie:** uzupełnij [kartę przypadków CSV](materialy/16_3_karta_tempa_pogorszenia.csv) oraz rozwiąż [dwa pytania GIFT](question-bank/16_3_tempo_pogorszenia.gift). W TPG1 zapisz konkretne zmiany bez nazwy rozpoznania; przy TPG2 wskaż, dlaczego dawny wynik przesiewu nie zastępuje oceny bieżącej zmiany. Materiał nie jest wykazem wskazań do badań inwazyjnych.
 
+<a id="niepelnosprawnosc-intelektualna-zmiana-adaptacyjna"></a>
+
+#### 4.2.10. Niepełnosprawność intelektualna: zmiana względem własnego funkcjonowania
+
+**Cel ćwiczenia:** ustal, czy osoba potrzebuje dziś więcej pomocy przy czynności, którą wcześniej wykonywała w porównywalnych warunkach. Nie myl stałej potrzeby wsparcia z jego nowym zwiększeniem. [NICE NG97, pkt 1.2.8](https://www.nice.org.uk/guidance/ng97/chapter/Recommendations) [6] odsyła do NG54. W brytyjskim NG54 [14] ocena może obejmować dostosowane narzędzia oraz śledzenie funkcji poznawczych i adaptacyjnych w czasie. Punkt 1.7.13 o ocenie wyjściowego funkcjonowania adaptacyjnego dotyczy wprost dorosłych z zespołem Downa. Nie jest to próg punktowy ani polska procedura kierowania.
+
+**Porównuj czynność i rodzaj pomocy, nie tylko wynik.** Zapisz: co osoba robiła, w jakim otoczeniu, z jakim wsparciem, z jaką regularnością i kto to obserwował. Następnie zapisz, co jest inne teraz. Jedno przypomnienie słowne, wskazanie następnego kroku i fizyczne wykonanie czynności za osobę to różne obserwacje. Zbierz też wypowiedź samej osoby w dostępnej dla niej formie; relacja bliskich i dawne zapisy są oddzielnymi źródłami, nie zamiennikami jej perspektywy. Gdy zmienił się plan dnia, sposób podawania wskazówek albo otoczenie, odnotuj to przed wnioskiem o utracie umiejętności. NG54 (1.7.8–1.7.9 i 1.7.12) odróżnia dobór odpowiednich narzędzi od ograniczonej interpretacji wyniku narzędzia niedostosowanego.
+
+| Karta | Fikcyjna sytuacja | Wniosek do dokumentacji |
+| --- | --- | --- |
+| ZFA1 | W znanym mieszkaniu osoba od lat ubiera się po przygotowaniu odzieży i jednym przypomnieniu. Dzisiaj wykonała tę samą czynność z identycznym wsparciem. | Stała potrzeba wsparcia; ta obserwacja nie dokumentuje nowego pogorszenia. |
+| ZFA2 | W tych samych warunkach osoba wcześniej odkładała naczynia po jednym przypomnieniu. Od kilku tygodni potrzebuje prowadzenia przy kolejnych krokach. | Nowe zwiększenie wsparcia przy znanej czynności; podaj źródło, okres i rodzaj pomocy, nie rozpoznanie. |
+| ZFA3 | W nowym ośrodku nie odnalazła swoich rzeczy. W dotychczasowym miejscu korzystała z własnych oznaczeń, których teraz nie ma. | Wyniki nie są od razu porównywalne; sprawdź dostępną pomoc oraz opis zachowania w znanym otoczeniu. |
+| ZFA4 | Dostępna jest tylko punktacja z niedostosowanego testu. Osoba i nowy opiekun nie potrafią wskazać dotychczasowego poziomu pomocy przy konkretnej czynności. | Stan wyjściowy nieustalony. Wynik opisz z ograniczeniem; nie uznawaj braku danych za brak zmiany ani za jej dowód. |
+
+**Ćwiczenie:** dla każdej sytuacji uzupełnij [kartę CSV](materialy/16_3_karta_zmiany_funkcjonowania_adaptacyjnego.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_funkcjonowanie_adaptacyjne.gift). W ZFA2 podaj, czego potrzeba do oceny przyczyny. W ZFA3 zaproponuj porównanie w możliwie równoważnych warunkach, nie odtwarzanie formalnej punktacji. Rozmowa i karty służą nauce dokumentacji, nie rozpoznawaniu otępienia. Zasady oceny nagłej zmiany z §4.2.9 nadal obowiązują.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.
@@ -931,5 +948,6 @@ Karty są fikcyjne. W rzeczywistej sytuacji nowej gorszej odpowiedzi nie należy
 12. National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. [Zalecenia 1.3.3 i 1.3.5](https://www.nice.org.uk/guidance/ng232/chapter/recommendations#glasgow-coma-scale). Dostęp: 6 grudnia 2026. Wytyczne brytyjskie dotyczące urazów głowy.
 
 13. Health Level Seven International. FHIR Release 4, v4.0.1. [Observation: definicje elementów effective[x] i issued](https://hl7.org/fhir/R4/observation-definitions.html). Standard wymiany danych; nie zalecenie kliniczne. Dostęp: 6 grudnia 2026.
+14. National Institute for Health and Care Excellence. Mental health problems in people with learning disabilities: prevention, assessment and management. [Zalecenia NG54](https://www.nice.org.uk/guidance/ng54/chapter/recommendations). 2016. Dostęp: 8 grudnia 2026. Brytyjskie zalecenia 1.7.5, 1.7.8–1.7.9 i 1.7.12–1.7.13 dotyczące oceny, doboru narzędzi i punktu odniesienia.
 
 **Do rozbudowy 16.3:** przegląd merytoryczny, dalsza kontrola nagrań oraz test Moodle przed uznaniem lekcji za ukończoną.
