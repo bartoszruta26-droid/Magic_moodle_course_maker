@@ -14,6 +14,8 @@ import yaml
 from markdown_it import MarkdownIt
 from markdown_it.token import Token
 
+from .book_options import MAX_BOOK_CHAPTERS
+
 
 # A dotted module identifier is not an integer followed by a title.
 MODULE_RE = re.compile(r"^Moduł\s+(\d+)(?:\.(?!\d)\s*|\s+)(.+?)\s*$", re.IGNORECASE)
@@ -612,6 +614,27 @@ def import_markdown_course(
     if not course_title or not course_short:
         raise MarkdownImportError("Tytuł i nazwa skrócona kursu nie mogą być puste.")
 
+    # Resolve Book limits before the first write. Keep the validated parts so
+    # the generated Book comes from the same source revision we just checked.
+    prepared_chapters: dict[str, list[tuple[str, str, bool]]] = {}
+    for module in modules:
+        for topic in module.topics:
+            if topic.source is None:
+                continue
+            parts = split_markdown_chapters(_read_source(topic.source), f"{topic.number}. {topic.title}")
+            if len(parts) > MAX_BOOK_CHAPTERS:
+                raise MarkdownImportError(
+                    f"Temat {topic.number} ({topic.source.name}): książka nie może zawierać "
+                    f"więcej niż {MAX_BOOK_CHAPTERS} rozdziałów."
+                )
+            for index, (chapter_title, _, _) in enumerate(parts, start=1):
+                if len(chapter_title.strip()) > 255:
+                    raise MarkdownImportError(
+                        f"Temat {topic.number} ({topic.source.name}): tytuł rozdziału nr {index} "
+                        "przekracza 255 znaków."
+                    )
+            prepared_chapters[topic.number] = parts
+
     destination_path.mkdir(parents=True, exist_ok=True)
     shutil.copy2(source_path, destination_path / "course.md")
 
@@ -664,8 +687,7 @@ def import_markdown_course(
             activity_path = section_path / activity_ref
             chapters_path = activity_path / "chapters"
             chapters_path.mkdir(parents=True)
-            source_text = _read_source(topic.source)
-            chapter_parts = split_markdown_chapters(source_text, f"{topic.number}. {topic.title}")
+            chapter_parts = prepared_chapters.pop(topic.number)
             chapter_entries: list[dict] = []
             asset_report = {"copied": [], "missing": [], "rejected": []}
             copied_assets: dict[str, str] = {}

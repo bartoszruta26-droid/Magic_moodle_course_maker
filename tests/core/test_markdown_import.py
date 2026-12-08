@@ -1460,3 +1460,38 @@ def test_book_label_strips_only_recognized_formatted_tokens_without_changing_con
         "Lekcja", "Materiały", '<span class="term">Dosłowny zapis</span>',
     ]
     assert "".join(body for _, body, _ in chapters) == source
+
+@pytest.mark.parametrize("problem", ["chapter_count", "chapter_title", "root_title"])
+def test_import_preflights_book_limits_before_writing_and_allows_corrected_retry(tmp_path, problem):
+    # The first valid topic must not be written when a later topic fails preflight.
+    source = _source_tree(tmp_path)
+    later = source.parent / "1_2_fizjologia.md"
+    later.write_text("Treść.\n", encoding="utf-8")
+    initial_outline = source.read_text(encoding="utf-8")
+    if problem == "chapter_count":
+        later.write_text("".join(f"\n## Rozdział {n}\n\nTreść.\n" for n in range(1, 201)),
+                         encoding="utf-8")
+    elif problem == "chapter_title":
+        later.write_text(f"## {'ą' * 256}\n\nTreść.\n", encoding="utf-8")
+    else:
+        source.write_text(initial_outline.replace("Fizjologia", "ą" * 251), encoding="utf-8")
+    dest = tmp_path / "new-result"
+    expected = r"Temat 1\.2 .*" + (r"więcej niż 200" if problem == "chapter_count" else r"255 znaków")
+    with pytest.raises(MarkdownImportError, match=expected):
+        import_markdown_course(source, dest)
+    assert not dest.exists()
+    assert set(p.name for p in source.parent.iterdir()) == {"course.md", "1_1_anatomia.md", later.name}
+
+    source.write_text(initial_outline, encoding="utf-8")
+    text = "## " + "ą" * 255 + "\n\nTreść.\n"
+    text += "".join(f"\n## Rozdział {n}\n\nTreść.\n" for n in range(2, 200))
+    later.write_text(text, encoding="utf-8")
+    report = import_markdown_course(source, dest)
+    assert report["activities_created"] == 2
+    from magic_moodle.course_export import course_manifest
+    model = load_course(dest)
+    book = model.sections[0].activities[1]
+    chapters = book.resource["chapters"]
+    assert len(chapters) == 200 and chapters[1]["title"] == "ą" * 255
+    assert "".join(book.content[c["content_file"]] for c in chapters) == text
+    assert len(course_manifest(model)["sections"][0]["activities"]) == 2
