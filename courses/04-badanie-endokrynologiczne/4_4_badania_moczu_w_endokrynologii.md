@@ -240,6 +240,25 @@ Przy istotnym upośledzeniu czynności nerek UFC może być mniej przydatny, pon
 
 Pacjent z postępującym osłabieniem mięśni proksymalnych, łatwym siniaczeniem i szerokimi purpurowymi rozstępami ma dwa wyniki UFC powyżej zakresu referencyjnego. Przed uznaniem wyników za potwierdzenie hiperkortyzolemii należy sprawdzić kompletność zbiórek, objętość, kreatyninę, czynność nerek, metodę oznaczenia, leki oraz możliwość czynnościowej aktywacji osi kortyzolowej. Następnym krokiem jest dalsza diagnostyka prowadzona przez lekarza, a nie samodzielne zlecanie obrazowania nadnerczy.
 
+<a id="oznaczenie-ufc-a-niezalezna-zbiorka"></a>
+
+### 5.6. Dwa oznaczenia UFC nie zawsze oznaczają dwie zbiórki
+
+**Cel ćwiczenia:** przed porównaniem wyników wolnego kortyzolu w moczu (UFC) odróżnij liczbę oznaczeń laboratoryjnych od liczby odrębnych, ocenialnych okresów zbiórki. Dwie porcje z jednej zbiórki albo ponowne oznaczenie tego samego materiału mogą pomóc ocenić pomiar, ale nie odzwierciedlają zmienności wydalania między okresami.
+
+Endocrine Society zaleca co najmniej dwa oznaczenia, jeśli wybrano UFC jako test wstępny [2]. Konsensus Pituitary Society z 2021 r. opisuje odrębne zbiórki 24-godzinne jako sposób uwzględnienia zmienności u tej samej osoby. **Dla każdej zbiórki** sprawdź identyfikator, początek i koniec, kompletność, objętość, jednostkę, metodę oraz dokumentację oceny jakości, w tym kreatyninę według procedury laboratorium. Dwie różne daty wydania wyniku nie są dowodem dwóch zbiórek.
+
+| Karta | Dane w fikcyjnym raporcie | Wzorcowy zapis |
+|---|---|---|
+| NZU1 | Dwa wyniki z dwóch porcji oznaczonych kodami A1 i A2, oba z tej samej zbiórki Z01. | Dwa oznaczenia, jeden okres zbiórki. Nie wnioskuj o zmienności między dniami. |
+| NZU2 | Z01 i Z02 mają odrębne i udokumentowane okresy po 24 h; obie zbiórki oceniono jako kompletne. | Dwie odrębne zbiórki. Zapisz wyniki i warunki każdego okresu osobno; kompletność dokumentacji nie jest rozpoznaniem. |
+| NZU3 | Dwa wyniki zatwierdzono w odstępie tygodnia, ale brak kodów zbiórek i czasów rozpoczęcia. | Liczba ocenialnych zbiórek jest nieustalona. Poproś o powiązanie oznaczeń z okresami, nie zgaduj z dat zatwierdzenia. |
+| NZU4 | Z01 oceniono jako kompletną, a dla Z02 zgłoszono pominięcie mikcji. | Odnotuj dwie rozpoczęte zbiórki, lecz tylko jedną bez wskazanego problemu kompletności. Drugi okres wymaga oceny; nie uśredniaj wyników jako równoważnych. |
+
+**Ćwiczenie:** uzupełnij [kartę identyfikacji zbiórek (CSV)](materialy/4_4_karta_niezaleznych_zbiorek_ufc.csv) polami „oznaczenia”, „okresy zbiórki” i „informacja, której jeszcze brakuje”. Karta nie zaleca wyboru testu, zmiany leczenia ani rozpoznania z pojedynczego wyniku.
+
+**Źródło uzupełniające:** Fleseriu M, Auchus R, Bancos I, Ben-Shlomo A, Bertherat J, Biermasz NR, et al. Consensus on diagnosis and management of Cushing’s disease: a guideline update. Lancet Diabetes Endocrinol. 2021;9(12):847–875. doi:10.1016/S2213-8587(21)00235-7. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC8743006/), część dotycząca dobowego UFC. Międzynarodowy konsensus wykorzystano do nauki interpretacji dokumentacji.
+
 ## 6. Metanefryny i normetanefryny w moczu
 
 ### 6.1. Podstawy biochemiczne

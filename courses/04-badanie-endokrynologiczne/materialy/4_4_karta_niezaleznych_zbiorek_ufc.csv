@@ -1,0 +1,5 @@
+id,scena_fikcyjna,sprawdz,wniosek_czytelnika
+NZU1,Dwie porcje z jednej zbiórki Z01,Liczba oznaczeń i liczba okresów,
+NZU2,Dwie kompletne zbiórki z odrębnymi okresami,Daty i jakość każdej zbiórki,
+NZU3,Dwie daty zatwierdzenia bez kodów zbiórek,Pochodzenie obu porcji,
+NZU4,Z02 z pominiętą mikcją,Różnica między odrębnością a kompletnością,

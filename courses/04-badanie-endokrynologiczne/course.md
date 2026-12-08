@@ -485,7 +485,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 
 ### 4.4. Badania moczu w endokrynologii
 - Badanie ogólne moczu
-- Dobowe wydalanie wolnego kortyzolu
+- Dobowe wydalanie wolnego kortyzolu · [Oznaczenie UFC a niezależna zbiórka](4_4_badania_moczu_w_endokrynologii.md#oznaczenie-ufc-a-niezalezna-zbiorka) · [Karta ćwiczeń CSV](materialy/4_4_karta_niezaleznych_zbiorek_ufc.csv)
 - Metanefryny i normetanefryny w moczu
 - Dobowe wydalanie sodu i potasu
 - Wapń, fosforany i kreatynina w moczu
