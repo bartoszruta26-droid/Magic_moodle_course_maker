@@ -574,6 +574,21 @@ Odsetek osób z przynajmniej jednym zdarzeniem ma mianownik w **osobach** i wyma
 
 **Ćwiczenie:** uzupełnij [kartę zaślepienia oceny szkód (CSV)](media/1_7_karta_zaslepienia_oceny_szkod.csv). Dla każdej roli oznacz „znała”, „nie znała” lub „nie podano”. Dopisz, na którym etapie mogła powstać różnica między grupami. Ćwiczenie dotyczy oceny raportu, nie decyzji klinicznych.
 
+<a id="przyczyna-zakonczenia-badania"></a>
+
+### 1.7.24.20. Dlaczego badanie zakończyło się wcześniej?
+
+**Cel:** nie mylić powodu zakończenia całego badania z powodem przerwania interwencji przez jedną osobę (§1.7.24.6). [CONSORT 2025, pkt 23b](https://www.consort-spirit.org/item23b-whythetrialended) zaleca podać, dlaczego badanie się zakończyło lub zostało przerwane. Z [pkt 16b](https://www.consort-spirit.org/item16b-interimanalyses) sprawdź, czy wykonano analizę pośrednią, co ją uruchomiło, czy była zaplanowana i jak opisano regułę przerwania. Powód decyzji nie zastępuje wyników ani opisu czasu obserwacji.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| PZB1 | Rekrutację zamknięto wcześniej po zaplanowanej analizie sygnału szkód. Raport osobno opisuje dalszą obserwację już włączonych osób. | Zapisz sygnał jako powód decyzji. Nie utożsamiaj końca rekrutacji z końcem zbierania danych ani z dowodem związku przyczynowego dla każdego zdarzenia. |
+| PZB2 | Badanie zakończono przed terminem z powodu utraty finansowania. W krótkim raporcie nie podano danych o szkodach. | Powód jest organizacyjny. Brak danych nie potwierdza ani bezpieczeństwa, ani wykrycia niebezpieczeństwa. |
+| PZB3 | Rekrutację przerwano po analizie korzyści; dla szkód dostępny jest krótszy czas obserwacji niż planowano. | Odrębnie oceń kompletność i czas obserwacji szkód. Wynik dotyczący korzyści nie uzupełnia brakującej obserwacji. |
+| PZB4 | Abstrakt podaje „zakończono wcześniej”. Nie wskazuje, czy decyzję podjęto po analizie danych. | Nie przypisuj przyczyny. Sprawdź pełny raport, protokół i plan analiz; zapisz „nie podano”, jeśli nadal jej nie ustalono. |
+
+**Ćwiczenie:** uzupełnij [kartę zakończenia badania (CSV)](media/1_7_karta_zakonczenia_badania.csv). Dla każdego przypadku rozdziel powód decyzji, to, co zakończono, i zakres dostępnych danych o szkodach. Nie wnioskuj z tych fikcyjnych przypadków o konkretnych produktach ani o postępowaniu z pacjentem.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
