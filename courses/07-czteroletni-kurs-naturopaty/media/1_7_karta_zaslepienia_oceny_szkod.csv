@@ -1,0 +1,5 @@
+id,material,etap,co_sprawdzic,wniosek_czytelnika
+ZOS1,Jawny przydział uczestnika i kodowanie bez wiedzy o przydziale,Zgłoszenie i kodowanie,Kto znał przydział w każdym etapie,
+ZOS2,Opisano tylko zaślepienie oceny korzyści,Ocena szkód,Brak informacji a brak zaślepienia,
+ZOS3,Ujawnienie przydziału po pierwszych wizytach,Końcowa klasyfikacja,Zakres i moment ujawnienia,
+ZOS4,Ten sam formularz i jawny przydział,Interpretacja,Standaryzacja a zaślepienie,

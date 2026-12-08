@@ -559,6 +559,21 @@ Odsetek osób z przynajmniej jednym zdarzeniem ma mianownik w **osobach** i wyma
 
 **Ćwiczenie:** uzupełnij [kartę grupowania zdarzeń (CSV)](media/1_7_karta_grupowania_zdarzen.csv). Zanotuj skład kategorii, jednostkę liczbową, populację, okres i poziom grupowania. Zaokrąglonych procentów nie używaj do odtwarzania dokładnego nakładania. Wniosków z fikcyjnych danych nie przenoś na konkretne produkty ani na ocenę bezpieczeństwa pacjenta.
 
+<a id="kto-ocenial-szkody"></a>
+
+### 1.7.24.19. Kto nie znał przydziału przy ocenie szkód?
+
+**Cel:** rozróżnić osobę zgłaszającą objaw, osobę zbierającą dane i osobę, która klasyfikowała zgłoszenie. Samo określenie „badanie zaślepione” nie odpowiada na pytanie, czy każda z tych osób znała przydział. [CONSORT Harms 2022, pkt 11a](https://www.bmj.com/content/bmj/381/bmj-2022-073725.full.pdf#page=7) i [CONSORT 2025, pkt 15](https://www.consort-spirit.org/item15-harms) zalecają opisać role, sposób oceny szkód oraz zaślepienie oceniających. Jeśli zaślepienie nie było możliwe, sprawdź, czy w grupach ujednolicono pytania, terminy i kryteria. Taka standaryzacja nie jest równoznaczna z zaślepieniem.
+
+| Karta | Fikcyjna dokumentacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| ZOS1 | Uczestnicy znali przydział. Zgłaszali objawy w ankiecie; dokumentację kodował niezależny zespół bez informacji o grupie. | Zaślepienie zespołu może ograniczać różnice w kodowaniu, ale nie cofa możliwych różnic w samym zgłaszaniu objawów. |
+| ZOS2 | W opisie podano, że zaślepiono osoby oceniające korzyści. Szkody rejestrowała inna osoba; o jej zaślepieniu nie napisano. | Zaślepienie oceny szkód nie jest potwierdzone. Nie przypisuj mu ani stanu „tak”, ani „nie” bez dalszego źródła. |
+| ZOS3 | Oceniający nie znał przydziału podczas pierwszych wizyt, ale poznał go przed końcową klasyfikacją części zgłoszeń. | Zapisz etap i zakres ujawnienia. Brak zaślepienia w części ocen nie przesądza o kierunku ani wielkości ewentualnego błędu. |
+| ZOS4 | W obu grupach stosowano ten sam formularz i te same terminy. Oceniający znał przydział i interpretował swobodny opis objawu. | Jednolita procedura pomaga porównywać obserwacje, ale nie usuwa ryzyka odmiennej interpretacji opisów. |
+
+**Ćwiczenie:** uzupełnij [kartę zaślepienia oceny szkód (CSV)](media/1_7_karta_zaslepienia_oceny_szkod.csv). Dla każdej roli oznacz „znała”, „nie znała” lub „nie podano”. Dopisz, na którym etapie mogła powstać różnica między grupami. Ćwiczenie dotyczy oceny raportu, nie decyzji klinicznych.
+
 ## 1.7.25. Krytyczna ocena wytycznych
 
 Wytyczne powinny opisywać metody wyszukiwania dowodów, sposób formułowania rekomendacji, konflikty interesów, zakres populacji i aktualizację. AGREE II służy ocenie jakości procesu tworzenia wytycznych, nie jest automatycznym potwierdzeniem każdej rekomendacji. Różnice między wytycznymi mogą wynikać z daty, zasobów, wartości i odmiennego bilansu korzyści oraz szkód.
