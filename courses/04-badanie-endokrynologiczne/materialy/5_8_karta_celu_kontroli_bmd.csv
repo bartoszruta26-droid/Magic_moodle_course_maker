@@ -1,0 +1,5 @@
+id,opis,pytanie_kontrolne,dowod_porownywalnosci,brak_do_uzupelnienia
+CKB1,Tylko wpis kontrola,,Poprzedni pomiar w pracowni,
+CKB2,Cel opisany bez raportu,Ocena zmiany BMD,Brak raportu wcześniejszego obszaru,
+CKB3,Nowe zdarzenie w dokumentacji,Weryfikacja aktualności dotychczasowego celu,Raport wcześniejszego badania,
+CKB4,Wspólny kalendarz dla urządzenia,,Ten sam model nie przesądza porównywalności,

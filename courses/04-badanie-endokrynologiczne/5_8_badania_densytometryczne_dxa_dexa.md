@@ -1093,6 +1093,21 @@ Raport kontrolny powinien ponadto zawierać:
 
 **Ćwiczenie:** uzupełnij [kartę punktu odniesienia DXA (CSV)](materialy/5_8_karta_punktu_odniesienia_dxa.csv). Odczytaj okres, aparat, ROI i stronę, potem podaj różnicę w g/cm². Jeśli podajesz procent, użyj BMD z wybranej daty w mianowniku i zapisz tę datę obok wartości. To ćwiczenie z lektury raportu; nie wyznacza rozpoznania ani terminu badania.
 
+<a id="dxa-udokumentowany-cel-kontroli"></a>
+
+#### 19.2.2. Cel kontroli i możliwość porównania to dwa osobne pola
+
+**Cel ćwiczenia:** ocenić kompletność dokumentacji przed przekazaniem informacji o planowanej kontroli BMD. [ISCD, stanowiska dla dorosłych z 2023 r., „Follow-Up BMD Measurements” i „Follow-Up DXA Report”](https://iscd.org/official-positions-2023/) wskazują, że badanie kontrolne powinno odpowiadać na określone pytanie i mieć szansę wpłynąć na dalsze postępowanie. Odstęp między badaniami ustala się indywidualnie. Sam cel nie dowodzi, że dwa wyniki da się porównać ilościowo. I odwrotnie: technicznie porównywalne pomiary nie zastępują wskazania, po co badanie ma zostać wykonane. Zapisuj te dwie informacje niezależnie, bez ustalania terminu na podstawie samego ćwiczenia.
+
+| Karta | Fikcyjna dokumentacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| CKB1 | W rubryce wskazania wpisano tylko „kontrola”, ale pracownia ma wcześniejszy porównywalny pomiar. | Zaznacz, że istnieje potencjalny punkt odniesienia, ale pozostaje niejasne, na jakie pytanie kontrola ma odpowiedzieć. |
+| CKB2 | Celem jest ocena zmiany BMD w obserwacji. W dokumentacji nie ma odczytywalnego raportu wcześniej badanego obszaru. | Cel jest opisany; możliwości wyliczenia zmiany jeszcze nie potwierdzono. Odnotuj brak i poszukaj raportu źródłowego. |
+| CKB3 | Są wcześniejszy raport i jasno opisany cel. Odnotowano też nowe zdarzenie istotne dla oceny ryzyka. | Przekaż zdarzenie wraz z datą do oceny klinicznej. Poprzednio wpisany odstęp nie wystarcza do samodzielnego wyznaczenia nowej daty. |
+| CKB4 | Zespół chce używać jednego kalendarza kontroli dla wszystkich osób z tym samym modelem aparatu. | Model urządzenia dotyczy technicznego porównania. Nie uzasadnia przyjęcia wspólnego odstępu dla różnych sytuacji klinicznych. |
+
+**Ćwiczenie:** w [karcie celu kontroli BMD (CSV)](materialy/5_8_karta_celu_kontroli_bmd.csv) zapisz pytanie, dostępny dowód porównywalności, brakującą informację i osobę odpowiedzialną za doprecyzowanie. Nie wyciągaj wniosku o rozpoznaniu, leczeniu ani terminie na podstawie samych wpisów w karcie.
+
 ### 19.3. Przykładowy szablon raportu
 
 **Dane badania**
