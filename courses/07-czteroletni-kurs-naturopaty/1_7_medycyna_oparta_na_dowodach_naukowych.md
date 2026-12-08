@@ -1442,6 +1442,27 @@ W prostym przypadku z [podręcznika Cochrane, §6.5.2.2](https://www.cochrane.or
 
 **Źródło metodyczne:** Higgins JPT, Savović J, Page MJ, Elbers RG, Sterne JAC. Assessing risk of bias in a randomized trial. Cochrane Handbook, wersja 6.5, rozdz. 8, §8.2.2 i 8.4.4. Odczyt 8 XII 2026.
 
+<a id="kierunek-efektu-bez-metaanalizy"></a>
+
+### 1.7.49.21. Kierunek efektu to nie liczba wyników istotnych statystycznie
+
+**Cel:** rozpoznaj, co można powiedzieć o zestawie badań, gdy metaanalizy oszacowań nie da się rzetelnie wykonać. [Cochrane Handbook, §§12.2.1.3 i 12.2.2.1](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-12) rozróżnia podsumowanie według kierunku oszacowania od liczenia badań z wynikiem istotnym statystycznie. To drugie jest niewłaściwe: dwa identyczne oszacowania mogą dać różne wartości p, np. z powodu różnej precyzji. Wynik nieistotny nie stanowi dowodu zerowego efektu.
+
+W zestawieniu kierunków z góry ustal, który wynik i moment pomiaru odpowiadają pytaniu, co oznacza korzyść na każdej skali i co stanowi niezależną jednostkę. Nie zgaduj kierunku, gdy raport nie podaje danych potrzebnych do jego określenia. Pokaż, ile badań rzeczywiście wniosło informację, i osobno ujawnij braki. Sama przewaga kierunków nie informuje o średnim efekcie, jego znaczeniu klinicznym ani pewności dowodów. Tam, gdzie są dostępne, pokaż także oszacowania i ich przedziały.
+
+| Karta | Fikcyjna sytuacja | Klucz interpretacji |
+|---|---|---|
+| KEM1 | Dwa badania podały różnicę +3 punkty na skali, gdzie wyżej to lepiej. Przedziały: [0,5; 5,5] i [-1; 7]. | Oba oszacowania wskazują ten sam kierunek, lecz mają różną precyzję. Drugiego nie opisuj jako wykazującego brak efektu. |
+| KEM2 | Trzy niezależne badania tego samego wyniku: +2, +1 i -4 punkty. Wszystkie skale mają ten sam kierunek: wyżej to lepiej. | Dwa z trzech oszacowań wskazują korzyść. 2/3 to udział badań, nie odsetek uczestników ani łączna wielkość efektu. |
+| KEM3 | Badanie A: wynik sprawności +4, wyżej to lepiej. Badanie B tej samej domeny: wynik ograniczenia -3, wyżej to gorzej. | Po sprawdzeniu zgodności domeny i punktu czasowego oba wskazują poprawę, choć znaki algebraiczne są różne. |
+| KEM4 | Jeden zespół opisał to samo randomizowane badanie w raporcie i artykule. W obu kierunek jest korzystny; drugie niezależne badanie daje wynik niekorzystny. | Zestawienie ma jedno badanie korzystne i jedno niekorzystne, nie dwa do jednego. Publikacja nie jest jednostką niezależną. |
+| KEM5 | Dla trzech badań podano dwa kierunki korzystne, a dla trzeciego jedynie p = 0,38 bez znaku i danych grup. | Kierunek trzeciego jest nieustalony. Nie uzupełniaj go domysłem i jawnie odnotuj brak zamiast doliczać badanie do kategorii „bez efektu”. |
+| KEM6 | Dwa małe badania wykazały kierunek korzystny, jedno większe niekorzystny. Nie można odtworzyć wariancji wszystkich oszacowań. | Taki opis nie waży badań według precyzji. Pokaż rozmiary prób, ryzyko błędu i dostępne oszacowania obok zestawienia kierunków; nie wyprowadzaj zaleceń. |
+
+**Praca własna:** [karta KEM (CSV)](media/1_7_karta_kierunku_efektu.csv). W KEM2 zapisz licznik, mianownik i jednostkę. W KEM3 zapisz, dlaczego jeden znak trzeba odwrócić przed porównaniem. W KEM5 dopisz, jakich danych potrzeba, by ustalić kierunek. Liczby są hipotetyczne i nie opisują skuteczności konkretnej metody.
+
+**Źródło metodyczne:** McKenzie JE, Brennan SE. Synthesizing and presenting findings using other methods. In: Higgins JPT, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al., editors. Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [Rozdział 12](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-12). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?

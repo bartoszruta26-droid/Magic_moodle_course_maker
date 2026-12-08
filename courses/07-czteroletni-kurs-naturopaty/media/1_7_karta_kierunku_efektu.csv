@@ -1,0 +1,7 @@
+id;dane_fikcyjne;klucz
+"KEM1";"Dwa badania podały różnicę +3 punkty na skali, gdzie wyżej to lepiej. Przedziały: [0,5; 5,5] i [-1; 7].";"Oba oszacowania wskazują ten sam kierunek, lecz mają różną precyzję. Drugiego nie opisuj jako wykazującego brak efektu."
+"KEM2";"Trzy niezależne badania tego samego wyniku: +2, +1 i -4 punkty. Wszystkie skale mają ten sam kierunek: wyżej to lepiej.";"Dwa z trzech oszacowań wskazują korzyść. 2/3 to udział badań, nie odsetek uczestników ani łączna wielkość efektu."
+"KEM3";"Badanie A: wynik sprawności +4, wyżej to lepiej. Badanie B tej samej domeny: wynik ograniczenia -3, wyżej to gorzej.";"Po sprawdzeniu zgodności domeny i punktu czasowego oba wskazują poprawę, choć znaki algebraiczne są różne."
+"KEM4";"Jeden zespół opisał to samo randomizowane badanie w raporcie i artykule. W obu kierunek jest korzystny; drugie niezależne badanie daje wynik niekorzystny.";"Zestawienie ma jedno badanie korzystne i jedno niekorzystne, nie dwa do jednego. Publikacja nie jest jednostką niezależną."
+"KEM5";"Dla trzech badań podano dwa kierunki korzystne, a dla trzeciego jedynie p = 0,38 bez znaku i danych grup.";"Kierunek trzeciego jest nieustalony. Nie uzupełniaj go domysłem i jawnie odnotuj brak zamiast doliczać badanie do kategorii „bez efektu”."
+"KEM6";"Dwa małe badania wykazały kierunek korzystny, jedno większe niekorzystny. Nie można odtworzyć wariancji wszystkich oszacowań.";"Taki opis nie waży badań według precyzji. Pokaż rozmiary prób, ryzyko błędu i dostępne oszacowania obok zestawienia kierunków; nie wyprowadzaj zaleceń."
