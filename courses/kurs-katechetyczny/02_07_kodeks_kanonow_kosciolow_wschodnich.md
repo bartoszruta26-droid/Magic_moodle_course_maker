@@ -523,6 +523,23 @@ Przy ponownym wydaniu księgi, jej zatwierdzonego przekładu liturgicznego lub c
 
 **Ćwiczenie:** uzupełnij [kartę aprobaty i wznowień (CSV)](assets/02_07_karta_aprobaty_i_wznowien.csv). Oddziel opis planowanego użycia, wersję tekstu, właściwy kanon, podmiot i dokument. Uzasadnij, dlaczego dowód dla oryginału, przekładu i przedruku nie jest w każdym przypadku tym samym dowodem.
 
+<a id="dokument-zgody-wersja-i-eparchia"></a>
+
+### 5.25. Co potwierdza zgoda i czy obejmuje tę wersję oraz eparchię?
+
+[CCEO, kan. 660–663](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) pozwala oddzielić cztery pytania: gdzie tekst ma być ogłoszony, jaki dokument wydano, kto był właściwy i czego dokładnie dotyczył dokument. Kan. 660 dotyczy publikowania w periodykach zwyczajowo i jawnie atakujących religię katolicką albo dobre obyczaje. W tej sytuacji wymaga słusznej i rozumnej przyczyny, a od duchownych i członków instytutów zakonnych dodatkowo licencji właściwej władzy. Nie jest to ogólny zakaz zabierania głosu w czasopismach niekościelnych.
+
+Kan. 661 rozróżnia licencję wyrażoną samym *imprimatur*, aprobatę oraz dodatkową pochwałę lub błogosławieństwo udzielone przez biskupa eparchialnego albo władzę wyższą. Samo *imprimatur* dotyczy braku błędów w wierze i obyczajach; nie jest formalnie tym samym co aprobata. Kan. 662 określa właściwość do udzielenia licencji lub aprobaty, o ile prawo wyraźnie nie stanowi inaczej: może to być m.in. własny hierarcha miejsca autora albo hierarcha miejsca publikacji. Członkowie instytutów zakonnych w sprawach określonych w §2 potrzebują także licencji swojego wyższego przełożonego zgodnie z typikiem lub statutami. Kan. 663 §1 ogranicza wcześniejszą zgodę, aprobatę, pochwałę lub błogosławieństwo do pierwotnego tekstu, nie do nowych wydań i przekładów; dla przedruku liturgicznego por. przepis szczególny z §5.24. Z kolei §2 wymaga wyraźnej zgody hierarchy miejsca innej eparchii na użycie tam wskazanych wydań Pisma lub innych książek wymagających aprobaty. To odrębna kwestia od sprawdzenia wersji i praw do publikacji.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| ZWE1 | Książkę oznaczono *imprimatur*. Redaktor przedstawia je jako formalną aprobatę dla każdego zastosowania. | Najpierw nazwij dokument zgodnie z kan. 661. Sprawdź odrębnie, czy zamierzone użycie wymaga aprobaty. |
+| ZWE2 | Autor zakonny przygotowuje publikację o wierze. Redakcja ma licencję od właściwej władzy miejsca, ale nie odnotowała licencji wyższego przełożonego. | Sprawdź dodatkowy wymóg kan. 662 §2 i właściwe normy instytutu. Dokumenty nie zastępują się wzajemnie. |
+| ZWE3 | Łączy się rozdziały oryginału z nowym przekładem. Na okładce skopiowano zgodę dotyczącą pierwotnego tekstu. | Rozpoznaj nową wersję i zakres dokumentu. Kan. 663 §1 nie pozwala automatycznie przenieść dawnej zgody na przekład. |
+| ZWE4 | Zatwierdzone wydanie Pisma ma być użyte w innej eparchii, bez zmiany tekstu. | Zachowanie wersji nie usuwa pytania o użycie w innej eparchii. Sprawdź wyraźną zgodę właściwego hierarchy zgodnie z kan. 663 §2. |
+
+**Ćwiczenie:** uzupełnij [kartę zakresu zgody wydawniczej (CSV)](assets/02_07_karta_zakresu_zgody_wydawniczej.csv). Osobno wpisz rodzaj dokumentu, wydanie, miejsce użycia i brakujący dowód. Przykłady nie rozstrzygają ważności żadnej rzeczywistej publikacji ani kompetencji w konkretnej eparchii.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
