@@ -493,6 +493,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Fosforany: stężenie a wydalanie frakcyjne](4_4_badania_moczu_w_endokrynologii.md#fosforany-stezenie-a-frakcja) · [Karta ćwiczeń CSV](materialy/4_4_karta_fosforanow_probek_sparowanych.csv)
 - [TRP a TmP/GFR](4_4_badania_moczu_w_endokrynologii.md#trp-tmp-gfr-a-fosfatemia) · [Karta ćwiczeń CSV](materialy/4_4_karta_trp_i_tmp_gfr.csv)
 - [Klirens kreatyniny a eGFR](4_4_badania_moczu_w_endokrynologii.md#klirens-kreatyniny-a-egfr) · [Karta ćwiczeń CSV](materialy/4_4_karta_klirensu_i_egfr.csv)
+- [Sód w próbce a wydalanie dobowe](4_4_badania_moczu_w_endokrynologii.md#sod-punktowy-a-dobowe-wydalanie) · [Karta ćwiczeń CSV](materialy/4_4_karta_sodu_i_czasu_zbiorki.csv)
 - Osmolalność moczu
 - Ciężar właściwy moczu
 - Glukozuria i ketonuria

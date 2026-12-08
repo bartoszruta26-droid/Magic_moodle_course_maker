@@ -313,6 +313,23 @@ Wydalanie sodu w moczu odzwierciedla bilans sodowy w określonym czasie, ale jeg
 
 Sód w próbce punktowej jest często wykorzystywany w diagnostyce hiponatremii. Wówczas należy pobrać równocześnie krew i mocz, oznaczyć osmolalność osocza i moczu, stężenie sodu w surowicy oraz ocenić stan kliniczny. Stężenie sodu w moczu nie jest równoważne dobowemu wydalaniu sodu.
 
+<a id="sod-punktowy-a-dobowe-wydalanie"></a>
+
+#### 7.1.1. Sód w próbce, wydalanie w konkretnej dobie i zwyczajowe spożycie
+
+**Cel:** sprawdź, co faktycznie zmierzono i do jakiego okresu odnosi się liczba. W kompletnej 24-godzinnej zbiórce ilość wydalonego sodu oblicza się jako stężenie sodu w próbce reprezentującej całą zbiórkę (mmol/l) pomnożone przez całkowitą objętość zbiórki (l). Nie wykonuj tego rachunku z jednorazowego stężenia i domniemanej objętości. Nie nazywaj wyniku ze zbiórki niekompletnej ilością wydaloną w pełnej dobie.
+
+[WHO Europa, omówienie pomiarów sodu w moczu, s. 26 pliku PDF](https://iris.who.int/bitstream/handle/10665/350359/WHO-EURO-2016-4443-44206-62425-eng.pdf?isAllowed=y&sequence=1#page=26) rozróżnia pomiar w zbiórce dobowej i ocenę zwyczajowego spożycia. U pojedynczej osoby wartość z jednego dnia nie zastępuje powtarzanych pomiarów, a pojedyncza próbka punktowa nie daje wiarygodnego pomiaru wydalania z 24 godzin. Metoda szacowania w populacji i indywidualny wynik laboratoryjny to różne zastosowania. Poniższe przypadki są fikcyjne; nie wyznaczają wskazań do leczenia, badania ani diety.
+
+| Karta | Dane fikcyjne | Wniosek |
+| --- | --- | --- |
+| SDZ1 | Stężenie 60 mmol/l w jednorazowej próbce; brak zbiórki dobowej. | Można przytoczyć stężenie w próbce. Nie można pomnożyć go przez założoną objętość dobową i przedstawić jako pomiar. |
+| SDZ2 | W próbce z pełnej zbiórki 24 h: 60 mmol/l; objętość 2,0 l. | 120 mmol wydalone podczas tej doby, a nie stężenie w surowicy ani miara nawyków z wielu dni. |
+| SDZ3 | Raport opisuje zbiórkę jako dobową, ale część moczu z tego okresu nie trafiła do pojemnika. | Obliczona ilość dotyczyłaby jedynie zebranego materiału; nie nazywaj jej pełnym dobowym wydalaniem. |
+| SDZ4 | U jednej osoby dwie kompletne zbiórki z różnych dni dały 120 i 180 mmol/24 h. | Podaj oddzielne okresy. Średnia 150 mmol/24 h opisuje dwie zbiórki, a nie z definicji zwyczajowe spożycie. |
+
+**Ćwiczenie:** uzupełnij [kartę SDZ (CSV)](materialy/4_4_karta_sodu_i_czasu_zbiorki.csv). W SDZ1 i SDZ2 przy tej samej liczbie stężenia zapisz dwa różne rodzaje wniosku. W SDZ4 przypisz średniej dokładnie taki okres, jaki obejmują dane.
+
 ### 7.2. Potas w moczu
 
 Potas w moczu pomaga ocenić, czy nerki odpowiednio ograniczają jego wydalanie w hipokaliemii, albo czy wydalają go nadmiernie. Można wykorzystać próbkę punktową z oznaczeniem kreatyniny lub zbiórkę dobową. Wybór zależy od pilności, warunków klinicznych i dostępności.
