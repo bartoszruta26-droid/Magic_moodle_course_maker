@@ -1105,6 +1105,25 @@ W [karcie ćwiczeń CSV](media/1_7_karta_wrazliwosci_syntezy.csv) wpisz **pytani
 
 **Źródło:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. doi:10.1136/bmj.n160. [Pełny tekst](https://www.bmj.com/content/372/bmj.n160), punkty 13e, 13f, 20c i 20d. PRISMA jest standardem raportowania; kompletne sprawozdanie nie dowodzi poprawności metod ani skuteczności interwencji.
 
+<a id="zmiany-protokolu-i-dostepnosc-materialow"></a>
+
+### 1.7.49.4. Opis zmian protokołu i dostępność materiałów to osobne kontrole
+
+**Cel ćwiczenia:** po lekturze raportu zaznacz osobno, czy można ustalić, co zmieniono względem zapowiedzi, i czy można dotrzeć do materiałów faktycznie użytych w analizie. W PRISMA 2020 punkt **24c** dotyczy opisu i uzasadnienia zmian informacji podanych przy rejestracji lub w protokole. Punkt **27** dotyczy tego, które materiały są publicznie dostępne i gdzie ich szukać. Numer rejestracyjny, dostęp do protokołu oraz brak rejestracji lub protokołu zapisuj zgodnie z punktami 24a–b; brak wzmianki nie dowodzi ich nieistnienia.
+
+W karcie odnotuj wcześniejszy zapis, zmianę i podane uzasadnienie. Jeżeli raport podaje, kiedy zapadła decyzja, zanotuj, czy nastąpiło to przed poznaniem wyników, czy po nim. Osobno sprawdź wzór formularza zbierania danych, dane wydobyte z badań, zbiór faktycznie użyty w analizie, kod i inne materiały. Odróżniaj „publiczne”, „na wniosek”, „nieudostępnione” oraz „brak informacji”. Otwarte dane nie wyjaśniają decyzji o zmianie planu; dobry opis zmian nie udostępnia kodu. Sama obecność plików to warunek podjęcia próby odtworzenia, a nie jej wynik.
+
+| Karta | Plan i jego wykonanie | Materiały | Wniosek do zapisania |
+| --- | --- | --- | --- |
+| ZPD-01 | Przed odczytem wyników rozszerzono zakres wyszukiwania po wykryciu błędu indeksowania; raport podaje obie wersje i powód. | Publiczne: kwerendy i formularz. Zbioru analitycznego ani kodu nie udostępniono. | Zmiana opisana; publiczne są tylko wskazane materiały. |
+| ZPD-02 | Raport wskazuje inny pierwotny punkt końcowy niż wersja protokołu; przyczyny i momentu zmiany nie podano. | Publiczne: dane użyte w syntezie i kod odpowiadający wersji publikacji. | Można próbować odtworzyć wynik; nie można ustalić warunków zmiany planu. |
+| ZPD-03 | Autorzy deklarują brak zmian; czytelnik ma wersjonowany protokół. | Formularz i kod są publiczne, dane analityczne dostępne po akceptacji wniosku. | Dostęp kontrolowany nie oznacza publicznej dostępności danych. |
+| ZPD-04 | Raport nie wskazuje protokołu ani rejestracji i nie określa, czy je przygotowano. | Link opisano jako „materiały”, ale prowadzi tylko do streszczenia. | Nie można potwierdzić ani porównania planu z wykonaniem, ani dostępu do plików. |
+
+**Praca własna:** [pobierz kartę ZPD (CSV)](media/1_7_karta_zmian_protokolu_i_dostepnosci.csv). Dla ZPD-02 wskaż, dlaczego publiczny kod nie rozstrzyga, czy zmiana punktu końcowego była zależna od poznanych wyników. Dla ZPD-03 odpowiedz, czy czytelnik bez zgody może odtworzyć analizę z tych samych danych. Następnie dla każdego przypadku zapisz jeden sprawdzalny następny krok. Przypadki są fikcyjne. Ocena kompletności raportowania nie jest oceną skuteczności, wiarygodności całego przeglądu ani zaleceniem klinicznym.
+
+**Źródło metodyczne:** Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ. 2021;372:n71. doi:10.1136/bmj.n71. [Lista kontrolna PRISMA 2020, s. 2, pozycje 24a–c i 27](https://www.prisma-statement.org/s/PRISMA_2020_checklist-ab3g.pdf#page=2) (sprawdzono 8 grudnia 2026 r.).
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
