@@ -780,6 +780,25 @@ W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apos
 
 **Ćwiczenie:** [karta DGP (CSV)](assets/02_07_karta_dopuszczenia_prezbitera.csv). Wskaż adresata listu, podmiot wydający szczegółowe normy i zasadę koncelebracji za każdym razem oddzielnie. Ocena konkretnego przypadku należy do właściwej władzy kościelnej.
 
+<a id="dzien-i-miejsce-boskiej-liturgii"></a>
+
+### 5.40. Dzień i miejsce Boskiej Liturgii: dwa warunki, dwa pytania
+
+**Cel:** sprawdź osobno dzień, miejsce i formę celebracji. [CCEO, kan. 704–705](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] pozwala odróżnić te pytania od dopuszczenia przyjezdnego prezbitera omówionego w §5.39.
+
+- **Dzień (kan. 704):** sprawowanie Boskiej Liturgii jest zalecane we wszystkie dni oprócz dni wyłączonych przez księgi liturgiczne Kościoła sui iuris, do którego kapłan jest przypisany. W tym ćwiczeniu nie przyjmujemy jednej wspólnej listy dni dla wszystkich Kościołów.
+- **Miejsce (kan. 705):** §1 dotyczy celebracji kapłana katolickiego przy ołtarzu dowolnego Kościoła katolickiego. §2 wymaga zezwolenia miejscowego hierarchy na celebrację w świątyni niekatolickiej. Nie utożsamiaj zezwolenia na miejsce z zezwoleniem na koncelebrację ani z dopuszczeniem do celebracji konkretnego przyjezdnego kapłana.
+- **Forma celebracji:** kan. 702 dotyczy koncelebracji z niekatolickimi kapłanami lub szafarzami. Nie opisuje samej dostępności miejsca ani samej obecności wiernych.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| DML1 | Na wybrany dzień księgi liturgiczne Kościoła sui iuris, do którego należy prezbiter, przewidują wyłączenie. Organizator powołuje się na możliwość celebracji przy katolickim ołtarzu. | Rozdziel dzień od miejsca. Kan. 705 §1 nie uchyla wyłączenia wskazanego w kan. 704. |
+| DML2 | Termin jest dopuszczalny; jako miejsce zaproponowano ołtarz innego katolickiego Kościoła sui iuris. | Wskaż zakres kan. 705 §1. Nie myl miejsca z zezwoleniem na koncelebrację ani z dopuszczeniem przyjezdnego kapłana. |
+| DML3 | Katolicki prezbiter ma celebrować w niekatolickiej świątyni. Dostęp do budynku uzgodniono z gospodarzem, nie ustalono wymaganej licencji. | Zgoda gospodarza nie zastępuje zezwolenia miejscowego hierarchy z kan. 705 §2. Ćwiczenie nie rozstrzyga warunków udostępnienia miejsca. |
+| DML4 | Organizator ma zgodę dotyczącą miejsca w niekatolickiej świątyni i proponuje koncelebrację z niekatolickim szafarzem. | Zezwolenie dotyczące miejsca nie uchyla zakazu koncelebracji z kan. 702. |
+
+**Ćwiczenie:** [karta DML (CSV)](assets/02_07_karta_dnia_i_miejsca_liturgii.csv). Dla każdej sytuacji wskaż, czy brak dotyczy dnia, miejsca czy formy i jaki przepis go dotyczy. To dydaktyczna parafraza. Sprawy praktyczne należy ustalać z kompetentną władzą kościelną, uwzględniając właściwe normy partykularne. Tekst sprawdzono 8 XII 2026.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -790,7 +809,7 @@ W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apos
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702 i 703 §§1–2 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
