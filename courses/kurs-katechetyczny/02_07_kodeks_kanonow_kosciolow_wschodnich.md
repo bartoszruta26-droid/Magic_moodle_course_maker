@@ -557,6 +557,23 @@ Kan. 665 rozróżnia materiały eksponowane, sprzedawane i rozprowadzane w kośc
 
 **Ćwiczenie:** uzupełnij [kartę opinii i ponownego wydania (CSV)](assets/02_07_karta_opinii_i_ponownego_wydania.csv). Dla każdego przypadku nazwij dokument, właściwy podmiot i brakującą informację. Fikcyjne przykłady nie rozstrzygają praw autorskich ani uprawnień do rzeczywistej publikacji.
 
+<a id="kult-publiczny-i-prywatny-w-cceo"></a>
+
+### 5.27. Czy modlitwa dostępna publicznie jest kultem publicznym w rozumieniu kodeksu?
+
+[CCEO, kan. 667–669](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) rozpoczyna tytuł o kulcie Bożym i sakramentach. Kan. 667 ujmuje sakramenty jako widzialne znaki, przez które Chrystus działa mocą Ducha Świętego i włącza człowieka w swoje Ciało, Kościół. Podkreśla też obowiązek zachowania przepisów Kościoła w ich sprawowaniu i przyjmowaniu.
+
+W kan. 668 §1 kult publiczny oznacza kult sprawowany **w imieniu Kościoła**, przez osoby prawnie do tego wyznaczone i za pomocą aktów zatwierdzonych przez władzę kościelną. Publiczność, otwarte drzwi czy transmisja nie zastępują tych przesłanek. Określenie „prywatny” w tym kanonie nie oznacza „niejawny” ani nie ocenia wartości modlitwy. §2 odsyła w sprawie regulowania kultu publicznego do władzy wskazanej w kan. 657, z zachowaniem kan. 199 §1; inni nie zmieniają samodzielnie ustalonych przez nią przepisów. Od tego należy odróżnić kan. 669: zatwierdzanie lub określanie wymogów ważności sakramentów należy wyłącznie do najwyższej władzy Kościoła.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| KPR1 | Grupa osób transmituje własną wspólną modlitwę. Nie ma informacji, że działa w imieniu Kościoła. | Transmisja dowodzi jawności, nie spełnienia kan. 668 §1. Nie rozstrzygaj na podstawie liczby widzów. |
+| KPR2 | Zatwierdzony akt jest sprawowany w imieniu Kościoła przez osoby prawnie wyznaczone; udział ludzi jest ograniczony. | Ograniczony dostęp nie usuwa wskazanych przesłanek kultu publicznego w sensie kanonu. |
+| KPR3 | Organizator chce samodzielnie zmienić ustalone przepisy obrzędu, bo przygotował własny scenariusz wydarzenia. | Oddziel plan organizacyjny od władzy regulującej kult. Sprawdź odesłania z kan. 668 §2; sam scenariusz nie zmienia przepisów. |
+| KPR4 | Uczestnik utożsamia uprawnienie do ułożenia programu spotkania z uprawnieniem do ustalenia wymogów ważności sakramentu. | To różne sprawy. Kan. 669 rezerwuje określanie wymogów ważności najwyższej władzy Kościoła. |
+
+**Ćwiczenie:** uzupełnij [kartę kultu publicznego i prywatnego (CSV)](assets/02_07_karta_kultu_publicznego_i_prywatnego.csv). Zapisz osobno jawność, działanie w imieniu Kościoła, podstawę wyznaczenia i zatwierdzenie aktu. To ćwiczenie z lektury kodeksu, nie ocena ważności żadnej rzeczywistej celebracji.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
