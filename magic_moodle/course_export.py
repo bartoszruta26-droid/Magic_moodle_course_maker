@@ -128,6 +128,9 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
         entries = activity.resource.get("entries")
         if not isinstance(entries, list) or not entries:
             raise ValueError(f"Słownik {activity.ref!r}: brak listy haseł.")
+        # Match the publish planner. Never truncate a dictionary to fit.
+        if len(entries) > 500:
+            raise ValueError(f"Słownik {activity.ref!r}: przekroczono limit 500 haseł.")
         seen_terms: set[str] = set()
         seen_source_ids: set[str] = set()
         for index, entry in enumerate(entries, start=1):

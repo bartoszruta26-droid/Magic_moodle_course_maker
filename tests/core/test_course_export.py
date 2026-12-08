@@ -1532,3 +1532,29 @@ def test_glossary_term_length_preflight_keeps_last_export(tmp_path):
     with pytest.raises(ValueError, match=r"Słownik.*hasł[oa].*255 znaków"):
         export_course_json(glossary("  " + "ą" * 256 + "  "), target)
     assert target.read_bytes() == baseline
+
+
+def test_glossary_entry_limit_matches_publish_plan_without_truncating(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    course = _course(tmp_path / "course")
+    section = course.sections[0]
+    activity = section.activities[0]
+    target = tmp_path / "manifest.json"
+
+    def glossary(count):
+        entries = [{"term": f"Hasło {index}", "definition": f"Przykład {index}"}
+                   for index in range(1, count + 1)]
+        item = replace(activity, kind="glossary", content={}, resource={"entries": entries})
+        return replace(course, sections=(replace(section, activities=(item,)),))
+
+    baseline = export_course_json(glossary(500), target).read_bytes()
+    item = json.loads(baseline)["sections"][0]["activities"][0]
+    entries = item["resource"]["entries"]
+    assert len(entries) == 500
+    assert [entries[index]["term"] for index in (0, 499)] == ["Hasło 1", "Hasło 500"]
+
+    with pytest.raises(ValueError, match=r"Słownik.*500 haseł"):
+        export_course_json(glossary(501), target)
+    assert target.read_bytes() == baseline
