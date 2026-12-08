@@ -1,0 +1,5 @@
+id;obserwacja;stan_weryfikacji;wniosek
+ZPS1;Zmienny przepływ zgłoszony podczas ustawiania zera;Brak potwierdzonego powtórzenia;Powtórzyć ustawianie zera zgodnie z procedurą
+ZPS2;Wykazano błędne zero, chociaż program oznaczył próbę jako poprawną;Wykazana wada techniczna tej próby;FEV₁ i FVC nie spełniają kryteriów akceptowalności ani użyteczności
+ZPS3;Dodatnia kontrola 3 l i brak wpisu o zerze przed próbą;Potwierdzono inną kontrolę;Niepotwierdzone ustawienie zera – sprawdzić dokumentację
+ZPS4;Po korekcie zera uzyskano nową próbę;Ponowna próba po korekcie;Ocenić nową próbę osobno – nie przeliczać poprzedniej

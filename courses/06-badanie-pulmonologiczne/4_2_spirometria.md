@@ -169,6 +169,23 @@ Według tabeli 7 [standardu ATS/ERS 2019](https://pmc.ncbi.nlm.nih.gov/articles/
 
 **Ćwiczenie:** [karta kontroli CSV](materialy/4_2_karta_weryfikacji_spirometru.csv) oraz dwa pytania KWS w [banku GIFT](question-bank/4_2.gift). Oblicz odchylenia procentowe dla KWS1 i KWS2 względem 3,000 l. Przy KWS3 i KWS4 wpisz brakujący dowód, nie domyślny wynik. To ćwiczenie z dokumentacji, nie instrukcja pracy z konkretnym urządzeniem ani dopuszczenie go do badań.
 
+<a id="zerowanie-przeplywu-a-jakosc-manewru"></a>
+
+### 4.2.I. Poziom zerowy przepływu: dwa różne pytania o jakość
+
+**Cel:** rozdziel ustawienie poziomu odpowiadającego brakowi przepływu od sprawdzenia, czy tor poprawnie mierzy objętość w ruchu. Według [ATS/ERS 2019, „Equipment Quality Assurance”, tabela 7 i rycina E13](https://academic.oup.com/ajrccm/article/200/8/e70/8497012) [1] urządzenie ustala poziom zerowy przy zablokowanym przepływie przed kalibracją, jej weryfikacją i badaniem. Zmienny przepływ wykryty podczas ustawiania zera albo istotna zmiana tego poziomu wymaga powtórzenia tej czynności. To inna kontrola niż próby strzykawką 3 l opisane w §4.2.H. Chodzi o działanie według instrukcji urządzenia i procedury pracowni, a nie samodzielne poprawianie krzywej.
+
+**Wniosek dla raportu:** jeśli wykazano błędne ustawienie poziomu zerowego dla danego manewru, według tabeli 7 zarówno FEV₁, jak i FVC nie spełniają kryteriów **akceptowalności ani użyteczności**. Powtarzalne liczby lub komunikat programu nie znoszą rozpoznanego błędu technicznego. Jeżeli w przekazanym raporcie po prostu nie ma wpisu o zerowaniu, zapisz, że nie możesz potwierdzić tej kontroli z dostępnej dokumentacji. Nie jest to dowód, że zerowanie nie nastąpiło lub było błędne.
+
+| Karta | Fikcyjny zapis | Wniosek |
+| --- | --- | --- |
+| ZPS1 | Podczas ustawiania zera urządzenie zgłosiło zmienny przepływ. Nie ma ponownego potwierdzenia. | Kontrola punktu zerowego wymaga powtórzenia; nie nazywaj jej zaliczoną. |
+| ZPS2 | Dziennik dokumentuje błędne zero dla wskazanej próby. Program nadał jej automatyczną ocenę pozytywną. | Dla tej próby FEV₁ i FVC nie są akceptowalne ani użyteczne według tabeli 7. |
+| ZPS3 | Rano kontrola 3 l była dodatnia. W przekazanym raporcie brak informacji, jak ustalono zero przed badaniem. | Weryfikacji objętości nie używaj jako dowodu prawidłowego zera przed manewrem. Stan kontroli nieustalony. |
+| ZPS4 | Po wykryciu przesunięcia zera ustawiono je ponownie i uzyskano nową próbę. | Oceń nową próbę osobno; korekta nie naprawia wcześniejszego pomiaru ani nie zastępuje pozostałych kryteriów jakości. |
+
+**Ćwiczenie:** [uzupełnij kartę ZPS (CSV)](materialy/4_2_karta_zerowania_przeplywu.csv). Dla ZPS2 nazwij błąd i dwa parametry, których dotyczy. Dla ZPS3 wskaż zapis, o który trzeba poprosić pracownię. Przykłady służą ocenie dokumentacji, nie rozpoznawaniu chorób ani obsłudze konkretnego urządzenia.
+
 ## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
 
 Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.

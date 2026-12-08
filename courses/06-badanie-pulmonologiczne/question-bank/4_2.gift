@@ -93,3 +93,15 @@
 ~Tak, jeśli przed korektą średnia z prób była prawidłowa.#Nie. Nie potwierdza to stanu po korekcie ani każdego przepływu.
 ~Tak, jeśli jeden manewr pacjenta wygląda powtarzalnie.#Nie. Manewr pacjenta nie zastępuje weryfikacji toru.
 }
+
+::ZPS-01::Dla konkretnej próby wykazano błędne ustawienie zera przepływu. Co wynika z tabeli 7 ATS i ERS? {
+=FEV₁ i FVC nie spełniają kryteriów akceptowalności ani użyteczności.#Tak. Dotyczy to obu parametrów z tej próby.
+~Trzeba odrzucić tylko FVC, bo FEV₁ mierzono przez krótszy czas.#Nie. Prawidłowy poziom zerowy jest wymagany dla obu parametrów.
+~Dobra powtarzalność dwóch prób zastępuje ustawienie zera.#Nie. Zgodne wyniki mogą zachować ten sam błąd techniczny.
+}
+
+::ZPS-02::Ranna kontrola strzykawką 3 l została zaliczona, ale brak wpisu o zerze przed badaniem. Który zapis jest rzetelny? {
+=Nie można potwierdzić ustawienia zera z dostępnej dokumentacji.#Tak. Zaliczona kontrola objętości nie potwierdza innej czynności przed próbą.
+~Brak wpisu dowodzi błędnego ustawienia zera.#Nie. To brak potwierdzenia, nie wykazany błąd.
+~Weryfikacja 3 l dowodzi, że zero było poprawne w każdym późniejszym manewrze.#Nie. To odrębne kontrole.
+}
