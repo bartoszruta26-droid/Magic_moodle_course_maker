@@ -1783,3 +1783,55 @@ def test_quiz_intro_preflight_matches_plan_and_preserves_manifest(tmp_path):
 
 def test_file_intro_preflight_matches_plan_and_preserves_manifest(tmp_path):
     _check_quiz_or_file_intro_preflight(tmp_path, "file")
+
+
+def test_assignment_intro_preflight_checks_effective_instruction_source(tmp_path):
+    from dataclasses import replace
+
+    import pytest
+
+    from magic_moodle.moodle_publish import build_publish_plan
+
+    course = _course(tmp_path / "course")
+    section = course.sections[0]
+    activity = section.activities[0]
+    output = tmp_path / "manifest.json"
+    title = "_Instrukcja_\n"
+    at_limit = title + "ą" * (100000 - len(title))
+
+    def assignment(resource, content=None):
+        item = replace(activity, kind="assignment", content=content or {}, resource=resource)
+        return replace(course, sections=(replace(section, activities=(item,)),))
+
+    absent = assignment({})
+    assert build_publish_plan(absent, 1).activities
+    assert "intro" not in course_manifest(absent)["sections"][0]["activities"][0]["resource"]
+    inline = assignment({"intro": at_limit})
+    assert course_manifest(inline)["sections"][0]["activities"][0]["resource"]["intro"] == at_limit
+    assert build_publish_plan(inline, 1).activities
+
+    # A configured Markdown file takes precedence over an unused inline value.
+    from_file = assignment({"intro": None, "markdown_file": "instructions.md"},
+                           {"instructions.md": at_limit})
+    original = export_course_json(from_file, output).read_bytes()
+    item = json.loads(original)["sections"][0]["activities"][0]
+    assert item["content"]["instructions.md"] == at_limit
+    assert item["resource"]["intro"] is None
+    assert build_publish_plan(from_file, 1).activities
+
+    variants = [
+        assignment({"intro": None}),
+        assignment({"intro": 42}),
+        assignment({"intro": at_limit + "ć"}),
+        assignment({"intro": "Valid fallback", "markdown_file": "instructions.md"},
+                   {"instructions.md": at_limit + "ć"}),
+        assignment({"intro": "Valid fallback", "markdown_file": "instructions.md"},
+                   {"instructions.md": 42}),
+    ]
+    for invalid in variants:
+        plan = build_publish_plan(invalid, 1)
+        assert not plan.activities
+        assert any("intro musi być tekstem do 100 000 znaków" in warning for warning in plan.warnings)
+        with pytest.raises(ValueError, match="intro musi być tekstem do 100 000 znaków|ich treść muszą być tekstem"):
+            export_course_json(invalid, output)
+        assert output.read_bytes() == original

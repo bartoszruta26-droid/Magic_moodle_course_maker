@@ -11,7 +11,7 @@ from dataclasses import dataclass
 from typing import Any
 from urllib.parse import unquote, urlsplit
 
-from .activity_intro import valid_short_intro
+from .activity_intro import valid_assignment_intro, valid_short_intro
 from .activity_urls import normalize_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering
 from .gift import LEGACY_MED10_COURSE, GiftParseError, parse_gift, validate_question_bank
@@ -227,6 +227,14 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
                 continue
             source_identity = f"{course.short_name}|{section.id}|{activity.kind}|{activity.ref}"
             source_idnumber = "mm-" + hashlib.sha256(source_identity.encode("utf-8")).hexdigest()[:32]
+            if activity.kind == "assignment":
+                intro_source = activity.resource.get("intro", "")
+                markdown_file = activity.resource.get("markdown_file")
+                if markdown_file:
+                    intro_source = activity.content.get(markdown_file, intro_source)
+                if not valid_assignment_intro(intro_source):
+                    warnings.append(f"Zadanie '{activity.name}': intro musi być tekstem do 100 000 znaków.")
+                    continue
             item = {
                 "sectionnum": section_index,
                 "type": activity.kind,
@@ -452,13 +460,6 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
                     "syncfields": ["name", "file"] + (["intro"] if "intro" in activity.resource else []),
                 })
             if activity.kind == "assignment":
-                intro_source = activity.resource.get("intro", "")
-                markdown_file = activity.resource.get("markdown_file")
-                if markdown_file:
-                    intro_source = activity.content.get(markdown_file, intro_source)
-                if not isinstance(intro_source, str) or len(intro_source) > 100000:
-                    warnings.append(f"Zadanie '{activity.name}': intro musi być tekstem do 100 000 znaków.")
-                    continue
                 submissiontype = activity.resource.get("submission_type")
                 if submissiontype is None:
                     configured_types = activity.resource.get("submission_types", ["file", "onlinetext"])

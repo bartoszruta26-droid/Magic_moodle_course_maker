@@ -12,7 +12,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any
 
-from .activity_intro import valid_short_intro
+from .activity_intro import valid_assignment_intro, valid_short_intro
 from .activity_urls import normalize_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering
 from .gift import GiftParseError, LEGACY_MED10_COURSE, parse_gift
@@ -126,16 +126,21 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
             raise ValueError(f"Quiz {activity.ref!r}: błąd składni pliku GIFT {ref!r}.") from exc
         if not bank.questions:
             raise ValueError(empty_bank)
-    elif activity.kind == "assignment" and "markdown_file" in activity.resource:
-        ref = activity.resource["markdown_file"]
-        if not isinstance(ref, str) or not ref.strip():
-            raise ValueError(
-                f"Zadanie {activity.ref!r}: pole markdown_file musi być niepustym tekstem."
-            )
-        if ref not in activity.content:
-            raise ValueError(
-                f"Zadanie {activity.ref!r}: brak zadeklarowanego pliku instrukcji; nie wczytano {ref!r}."
-            )
+    elif activity.kind == "assignment":
+        intro = activity.resource.get("intro", "")
+        if "markdown_file" in activity.resource:
+            ref = activity.resource["markdown_file"]
+            if not isinstance(ref, str) or not ref.strip():
+                raise ValueError(
+                    f"Zadanie {activity.ref!r}: pole markdown_file musi być niepustym tekstem."
+                )
+            if ref not in activity.content:
+                raise ValueError(
+                    f"Zadanie {activity.ref!r}: brak zadeklarowanego pliku instrukcji; nie wczytano {ref!r}."
+                )
+            intro = activity.content[ref]
+        if not valid_assignment_intro(intro):
+            raise ValueError(f"Zadanie {activity.ref!r}: intro musi być tekstem do 100 000 znaków.")
     elif activity.kind == "glossary":
         entries = activity.resource.get("entries")
         if not isinstance(entries, list) or not entries:
