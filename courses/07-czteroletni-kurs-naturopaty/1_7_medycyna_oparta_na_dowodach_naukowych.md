@@ -1374,6 +1374,23 @@ W prostym przypadku z [podręcznika Cochrane, §6.5.2.2](https://www.cochrane.or
 
 **Źródła metodyczne:** Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki AA. Cochrane Handbook, rozdz. 10, §10.14. Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration. BMJ. 2021;372:n160. Sprawdzono 8 XII 2026.
 
+<a id="pewnosc-konkretnego-wyniku"></a>
+
+### 1.7.49.18. Pewność dotyczy konkretnego wyniku, nie całego przeglądu
+
+**Cel:** przeczytaj wiersz tabeli podsumowania dowodów tak, by rozdzielić cztery rzeczy: co oceniano, jak duży był szacowany efekt, jaki jest zakres niepewności i jak autorzy uzasadnili ocenę pewności. [PRISMA 2020, poz. 15 i 22](https://www.bmj.com/content/372/bmj.n160) odróżnia opis metody oceny od podania ocen dla poszczególnych wyników. [Cochrane Handbook, §14.2–14.3](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14) pokazuje, jak dokumentować osąd GRADE i jego uzasadnienie. Samo spełnienie wymogu raportowania PRISMA nie przesądza o ocenie GRADE.
+
+| Karta | Fikcyjna dokumentacja | Wniosek |
+|---|---|---|
+| PDW1 | Sprawność po 12 tygodniach: średnio o 4 pkt lepiej; autorzy: wysoka pewność. Poważne zdarzenia po 12 tygodniach: RR 1,00 (95% PU 0,40–2,50); autorzy: niska pewność z powodu nieprecyzyjności. | Przytocz osobno ocenę sprawności i ocenę szkód. Wynik RR 1,00 nie dowodzi braku wzrostu ryzyka. |
+| PDW2 | Dwie syntezy pokazują RR 0,80 i identyczny przedział. Dla jednej autorzy wskazują istotną pośredniość populacji, dla drugiej nie. | Identyczne oszacowania i przedziały nie wymuszają identycznej oceny GRADE. Zachowaj uzasadnienie autorów dla każdej syntezy. |
+| PDW3 | W tabeli podano wysoką pewność dla niewielkiej różnicy: 2 mniej zdarzenia na 1000 osób. Dla innego wyniku podano 80 mniej na 1000, ale niską pewność. | Nie nazywaj mniejszej różnicy większą tylko dlatego, że ma wyższą ocenę pewności. Nie traktuj większego oszacowania jako równie wiarygodnego. |
+| PDW4 | Dla przerwań po 12 tygodniach autorzy podali oszacowanie, ale nie pokazali oceny pewności; ocenę podali tylko dla przerwań po 4 tygodniach. | Zapisz: dla 12 tygodni nie podano oceny. Nie przepisuj oceny z 4 tygodni i nie wstawiaj samodzielnie kategorii „bardzo niska”. |
+
+**Praca własna:** w [karcie PDW (CSV)](media/1_7_karta_pewnosci_dla_wyniku.csv) dla każdej sytuacji podkreśl oszacowanie, a oddzielnie zaznacz ocenę i jej uzasadnienie. Jeśli oceny nie ma, odróżnij to od opublikowanej oceny „bardzo niska”. Spróbuj podsumować korzyść i szkodę w dwóch zdaniach; nie uśredniaj ocen pewności. Żadna z liczb nie opisuje rzeczywistej terapii. Wysoka pewność nie jest zaleceniem stosowania interwencji.
+
+**Źródła metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration. BMJ. 2021;372:n160. Schünemann HJ, Higgins JPT, Vist GE, Glasziou P, Akl EA, Skoetz N, et al. Completing ‘Summary of findings’ tables and grading the certainty of the evidence. Cochrane Handbook. Rozdz. 14, §14.2–14.3. Sprawdzono 8 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
