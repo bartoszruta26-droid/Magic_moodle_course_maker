@@ -218,7 +218,7 @@
 - Interpretacja odpowiedzi i ograniczenia diagnostyczne
 ### 4.4. Monitorowanie szczytowego przepływu wydechowego
 
-[Otwórz szkic 4.4](4_4_monitorowanie_szczytowego_przeplywu_wydechowego.md) · [Karta dzienniczka PEF (CSV)](materialy/4_4_karta_dzienniczka_pef.csv) · [3 pytania GIFT](question-bank/4_4.gift) · [Karta rozróżniania odniesień PEF (CSV)](materialy/4_4_karta_rozrozniania_odniesien_pef.csv) · [Karta wyboru wartości sesyjnej PEF (CSV)](materialy/4_4_karta_wartosci_sesyjnej_pef.csv)
+[Otwórz szkic 4.4](4_4_monitorowanie_szczytowego_przeplywu_wydechowego.md) · [Karta dzienniczka PEF (CSV)](materialy/4_4_karta_dzienniczka_pef.csv) · [5 pytań GIFT](question-bank/4_4.gift) · [Karta rozróżniania odniesień PEF (CSV)](materialy/4_4_karta_rozrozniania_odniesien_pef.csv) · [Karta wyboru wartości sesyjnej PEF (CSV)](materialy/4_4_karta_wartosci_sesyjnej_pef.csv) · [Konteksty procentu PEF](4_4_monitorowanie_szczytowego_przeplywu_wydechowego.md#procent-pef-i-kontekst) · [Karta PKT (CSV)](materialy/4_4_karta_kontekstow_procentu_pef.csv)
 
 - Zasady pomiaru PEF
 - Dzienniczek PEF i zmienność dobowa

@@ -32,7 +32,7 @@ flowchart TD
 | PD3 | 390 / brak wpisu | A / brak | Bez drugiej wartości nie obliczaj; zero byłoby innym wynikiem. |
 | PD4 | 390 / 425 | A / B | Zaznacz zmianę miernika; nie łącz liczb automatycznie. |
 
-Użyj [karty dzienniczka PEF](materialy/4_4_karta_dzienniczka_pef.csv) albo przepisz cztery kolumny. Dla PD1–PD2 średnia dwóch **ćwiczeniowych** wartości dobowych wynosi 5%. Raport powinien zawierać „2 z 4 wierszy porównywalne” oraz przyczyny wyłączenia PD3 i PD4. Nie oznaczaj takiej próbki jako prawidłowej lub nieprawidłowej klinicznie. Prowadzący może wykorzystać [trzy pytania GIFT](question-bank/4_4.gift); to plik źródłowy z kluczem, nie quiz uczestnika.
+Użyj [karty dzienniczka PEF](materialy/4_4_karta_dzienniczka_pef.csv) albo przepisz cztery kolumny. Dla PD1–PD2 średnia dwóch **ćwiczeniowych** wartości dobowych wynosi 5%. Raport powinien zawierać „2 z 4 wierszy porównywalne” oraz przyczyny wyłączenia PD3 i PD4. Nie oznaczaj takiej próbki jako prawidłowej lub nieprawidłowej klinicznie. Prowadzący może wykorzystać [pięć pytań GIFT](question-bank/4_4.gift); to plik źródłowy z kluczem, nie quiz uczestnika.
 
 ### 3.1. Ten sam odczyt, trzy różne odniesienia
 
@@ -59,6 +59,21 @@ Nie zapisuj samego „PEF 80%”, jeśli notatka nie pozwala ustalić, do czego 
 | WS4 | Rano widoczne są dwa odczyty, trzeci wpis nieczytelny. Nie ma podsumowania sesji. Wieczorna sesja udokumentowana oddzielnie. | Najwyższa z dwóch widocznych liczb nie potwierdza wartości z trzech. Nie obliczaj dobowej zmienności z tej pary w ćwiczeniu; zanotuj powód braku. |
 
 **Ćwiczenie:** [karta wyboru wartości sesyjnej PEF (CSV)](materialy/4_4_karta_wartosci_sesyjnej_pef.csv). Najpierw zatrzymaj się na kolumnach z dokumentacją: zaznacz, gdzie wolno odtworzyć wynik, a gdzie brakuje informacji. W WS2 podaj w notatce osobno wartość pierwotną, poprawioną i podstawę korekty. W WS3 odróżnij sześć dostępnych liczb od dwóch dostępnych wyników sesyjnych, których w tym zapisie nie da się ustalić. W WS4 nie zastępuj nieczytelnej informacji zerem ani nie opisuj jej jako „nie wykonano”: plik nie odpowiada na pytanie, czy próba się odbyła. Dane i obliczenia są wyłącznie dydaktyczne. [GINA, tab. 1, przyp. c](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8), odczyt 7 XII 2026.
+
+<a id="procent-pef-i-kontekst"></a>
+
+### 3.3. Gdzie w raporcie pojawiło się „20%”?
+
+**Cel:** rozpoznaj procent różnicy pomiędzy zapisami, procent zmiany od wyniku wyjściowego oraz procent dobowy odnoszony do średniej pary. [GINA 2026](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=30) odróżnia pomiar przed i po leku od dzienniczka. Zaleca używanie tego samego miernika, bo różne urządzenia mogą dawać różne wyniki. Opis różnicy między miernikami nie jest instrukcją kalibracji. [BTS/NICE/SIGN NG245](https://www.nice.org.uk/guidance/ng245/chapter/Recommendations) umieszcza dwutygodniowy dzienniczek w części brytyjskiej ścieżki diagnostycznej, gdy spirometria jest niedostępna lub opóźniona. Nie przenoś kryterium jednego dokumentu na inny protokół ani na pojedynczy dzień.
+
+| Karta | Fikcyjna dokumentacja | Zapis i granica wniosku |
+|---|---|---|
+| PKT1 | W dwóch osobnych sesjach PEF wyniósł 400 i 480 l/min. Użyto różnych urządzeń. | Procent różnicy między zapisami nie określa odpowiedzi na lek. Zmiana urządzenia ogranicza porównywalność; nie koryguj jej stałym mnożnikiem. |
+| PKT2 | Opis badania podaje wynik przed i po leku, z tej samej sesji; raport zapisuje wzrost PEF o 20% względem wartości przed próbą. | To zmiana względem wartości wyjściowej, a nie zmienność dobowa. Zachowaj typ próby, mianownik i zastrzeżenia raportu; nie orzekaj rozpoznania. |
+| PKT3 | W jednym dniu zapisano 360 i 440 l/min z tego samego miernika. Uczestnik chce opisać «dwa tygodnie zmienności 20%». | Dla tej pary wynik rachunku wynosi 20%. Nie podano pozostałych dni, więc nie ma średniej dla pełnej serii. |
+| PKT4 | Dzienniczek opisano jako dwutygodniowy, ale podsumowanie «PEF 20%» nie wskazuje mianownika ani liczby par w obliczeniu. | Nazwa okresu nie wystarcza do ustalenia miary. Wróć do tabeli pomiarów albo poproś o opis sposobu obliczenia. |
+
+**Ćwiczenie:** [karta PKT (CSV)](materialy/4_4_karta_kontekstow_procentu_pef.csv) i [bank GIFT](question-bank/4_4.gift). W PKT2 zapisz kategorię zmiany bez kopiowania wzoru z §2. W PKT3 sprawdź rachunek: 100 × 80 ÷ 400 = 20% dla jednej pary, a nie dla dwóch tygodni. Dopisz, czym różni się wynik tej pary od nieopisanego procentu w PKT4. Wartości są fikcyjne. Nie stosuje się ich do samodzielnej interpretacji pomiarów lub modyfikacji leczenia. Źródła sprawdzono 8 XII 2026.
 
 ## 4. Źródła i wariant tekstowy
 

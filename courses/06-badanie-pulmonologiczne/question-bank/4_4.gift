@@ -15,3 +15,15 @@
 ~Najwyższy wynik z całego cyklu.
 ~Wynik wybrany z innego dzienniczka.
 }
+
+::PUL_04_04_04::Co oznacza 20 procent obliczone z pary PEF 360 i 440 l/min tego samego dnia? {
+=Amplitudę odniesioną do średniej tej jednej pary.#Różnica wynosi 80 a średnia 400 l/min.
+~Średnią zmienność całego dwutygodniowego okresu.#Brakuje wyników z innych dni.
+~Wzrost po leku względem wyniku przed próbą.#Para pochodzi z dzienniczka a nie z próby przed i po leku.
+}
+
+::PUL_04_04_05::W raporcie PEF różni się o 20 procent po zmianie urządzenia. Czy można użyć tej liczby jako potwierdzonej odpowiedzi na lek? {
+=Nie. Warunki pomiaru się różnią i nie opisano próby przed i po leku.#Różnicy nie można samodzielnie przypisać konkretnej przyczynie.
+~Tak ponieważ zapisano ten sam odsetek.#Sam odsetek nie identyfikuje mianownika ani procedury.
+~Tak po odjęciu stałego błędu miernika.#Nie udokumentowano indywidualnej korekty porównania.
+}
