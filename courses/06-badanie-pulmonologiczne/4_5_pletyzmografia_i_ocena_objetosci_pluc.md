@@ -41,6 +41,21 @@ Oddziel ocenę pomiaru FRC od oceny spirometrii powiązanej z tym pomiarem. [Sta
 
 Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) bez danych osób. Przy JR1 opisz „co oceniono / co można odczytać / czego brakuje”. W JR3 odróżnij zgodność powtórzeń od pełnej oceny przydatności. Przykładowe pytanie do pracowni: „Które objętości są interpretowalne i jakie zastrzeżenie powinno im towarzyszyć?”. Nie podajemy reguł samodzielnego przeprowadzenia próby ani wskazań dla indywidualnej osoby.
 
+<a id="metoda-frc-i-powiazanie-spirometrii"></a>
+
+### 2.2. Spirometria niepowiązana z FRC: reguła zależy od metody
+
+**Cel:** sprawdź, czy opisane manewry były powiązane z pomiarem FRC, zanim odczytasz wyprowadzone TLC (całkowitą pojemność płuc) i RV (objętość zalegającą). Według [sprostowanej tabeli 3 ERS/ATS](https://doi.org/10.1183/13993003.51519-2022) [3] niepowiązana spirometria nie jest przydatna do tego wyliczenia w pletyzmografii. Przy FRC mierzonej metodą rozcieńczenia helu albo wielooddechowego wypłukiwania gazu taka spirometria może być przydatna z zastrzeżeniem przy spełnionym warunku stabilności końca wydechu przed fazą pomiaru. To kryterium jednej części badania, nie gwarancja jakości całego wyniku. Nie używaj daty wizyty jako zastępczego dowodu powiązania.
+
+| Karta | Fikcyjna informacja | Wniosek do zapisania |
+|---|---|---|
+| MPS1 | Pletyzmografia; przy TLC użyto osobnej niepowiązanej spirometrii z tej samej wizyty. | Ta sama wizyta nie oznacza powiązania prób. Nie potwierdzaj TLC i RV na tej podstawie; zapytaj pracownię o raportowalne objętości. |
+| MPS2 | Rozcieńczenie helu; pracownia potwierdziła stabilną objętość końcowo-wydechową przed fazą pomiaru i oceniła niepowiązaną próbę jako przydatną z zastrzeżeniem. | Zachowaj metodę i zastrzeżenie. To nie jest pełna akceptowalność manewru ani potwierdzenie wszystkich elementów jakości sesji. |
+| MPS3 | Wielooddechowe wypłukiwanie gazu (MBW); niepowiązana spirometria, a przed pomiarem FRC objętość końcowo-wydechowa była niestabilna. | W tej konfiguracji skorygowana tabela 3 wskazuje odrzucenie niepowiązanej spirometrii do wyprowadzania TLC i RV. |
+| MPS4 | W skrócie raportu zapisano tylko „FRC wykonano”, bez metody, sposobu powiązania i oceny jakości. | Nie przenoś wyjątku przewidzianego dla metod rozcieńczeniowych na nieznaną metodę. Poproś o pełny opis pracowni. |
+
+**Ćwiczenie:** uzupełnij [kartę MPS (CSV)](materialy/4_5_karta_metody_i_powiazania_spirometrii.csv) i rozwiąż dwa nowe pytania w [banku GIFT](question-bank/4_5.gift). W MPS1 i MPS4 nazwij pierwsze pytanie do pracowni. W MPS2 i MPS3 wyjaśnij, dlaczego nie wolno pominąć opisu stabilności. Materiał dotyczy lektury fikcyjnych raportów, nie samodzielnego prowadzenia manewru ani rozpoznania.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.
@@ -54,7 +69,7 @@ Przykładowe pytanie do pracowni: „Czy możemy uzyskać ocenialną TLC i odczy
 | OP3: różne FRC z dwóch metod, jedna bez komentarza o jakości | Zgłoś rozbieżność i brak oceny jakości; nie obliczaj z nich średniej. |
 | OP4: raport podaje RV 1,8 l i objętość zapasową wydechową 0,7 l z tej samej fikcyjnej próby | FRC w ćwiczeniu wynosi 2,5 l; bez danych odniesienia nie oceniaj jej klinicznie. |
 
-W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpierw zasłoń odpowiedzi. Każdy wiersz opisz w dwóch zdaniach: „co potwierdza raport” i „czego nie potwierdza”. [Trzy pytania GIFT](question-bank/4_5.gift) są źródłowym plikiem z kluczem dla prowadzącego, nie gotowym quizem uczestnika.
+W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpierw zasłoń odpowiedzi. Każdy wiersz opisz w dwóch zdaniach: „co potwierdza raport” i „czego nie potwierdza”. [Pięć pytań GIFT](question-bank/4_5.gift) są źródłowym plikiem z kluczem dla prowadzącego, nie gotowym quizem uczestnika.
 
 ### 3.1. Ten sam RV/TLC może wynikać z różnych objętości
 
@@ -73,5 +88,6 @@ W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpi
 
 1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Publikacja ERS](https://publications.ersnet.org/content/erj/62/4/2201519). EN; odczyt 6 XII 2026. Części o definicjach i porównaniu metod FRC; polska alternatywa w §§1–2.
 2. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60(1):2101499. [Publikacja ERS, ryc. 10](https://publications.ersnet.org/content/erj/60/1/2101499/). EN; odczyt 6 XII 2026. Materiał międzynarodowy; nie zastępuje lokalnej procedury ani opisu pracowni.
+3. Bhakta NR, McGowan A, Ramsey KA, et al. Sprostowanie tabeli 3 do standardu ERS/ATS pomiaru objętości płuc. Eur Respir J. 2023;62(5):2251519. [doi:10.1183/13993003.51519-2022](https://doi.org/10.1183/13993003.51519-2022). EN; odczyt 8 XII 2026.
 
 Nie kopiowano rycin wydawcy ani nagrań. Schemat jest autorskim streszczeniem toku ćwiczenia. Do dalszej pracy: kontrola jakości raportu pracowni, osobna recenzja kliniczna i test Moodle.

@@ -17,3 +17,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Średnią obu wartości jako wspólną FRC.
 ~Pewną przyczynę chorobową na podstawie samej rozbieżności.
 }
+
+::PULM_04_05_04::Czy ta sama wizyta dowodzi powiązania spirometrii z FRC w pletyzmografii? {
+=Nie. Należy sprawdzić opis powiązania prób w raporcie pracowni.#Zbieżność dat nie dowodzi powiązania proceduralnego.
+~Tak. Data wystarcza do wyprowadzenia objętości.#Kryterium dotyczy związku prób a nie samej daty.
+~Tak. Sama powtarzalność FRC potwierdza również spirometrię.#To odrębne składniki jakości.
+}
+
+::PULM_04_05_05::Co odnotować gdy pracownia przy rozcieńczeniu helu oceniła niepowiązaną spirometrię jako przydatną z zastrzeżeniem? {
+=Zachować metodę i zastrzeżenie jakości przy odczycie raportu.#Przydatność z zastrzeżeniem nie oznacza pełnej akceptowalności.
+~Uznać że sesja w całości spełniła wszystkie kryteria.#Ocena dotyczy jednego składnika.
+~Przenieść tę ocenę automatycznie na pletyzmografię.#Kryterium zależy od metody.
+}
