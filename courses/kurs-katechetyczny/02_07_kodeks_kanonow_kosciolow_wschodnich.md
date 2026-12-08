@@ -491,6 +491,21 @@ Po ustaleniu statusu szkoły (§5.18) nie zakładaj, że każda forma nadzoru ma
 
 **Ćwiczenie:** uzupełnij [kartę komunikacji kanonicznej (CSV)](assets/02_07_karta_komunikacji_kanonicznej.csv). Dla każdej sytuacji wpisz cel materiału, jego spodziewany obieg, właściwy przepis i pytanie pozostające otwarte przed publikacją. Oddziel kościelną ocenę publikacji od kwestii licencji i ochrony danych.
 
+<a id="wydania-pisma-ksiegi-liturgiczne-i-modlitewniki"></a>
+
+### 5.23. Wydania Pisma, księgi liturgiczne i modlitewniki
+
+[CCEO, kan. 655–656](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). Kan. 655 §§1–2 dotyczy szerokiego dostępu do Pisma Świętego i troski o właściwe przekłady oraz objaśnienia. Paragraf 3 odróżnia aprobatę kościelną wydania do użytku liturgicznego lub katechetycznego od co najmniej licencji kościelnej pozostałych wydań. Kan. 656 osobno rozróżnia aprobatę ksiąg używanych w celebracjach liturgicznych i licencję ksiąg modlitw oraz nabożeństw przeznaczonych do użytku publicznego lub prywatnego wiernych. Aprobata i licencja nie są zamienne. Parafraza odwołuje się do tekstu łacińskiego i nie rozstrzyga statusu konkretnej publikacji.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| WPK1 | Do stałych zajęć katechetycznych zestawiono dwa wydania Pisma, ale tylko przy jednym zweryfikowano aprobatę kościelną. | Wybierając wydanie do użytku katechetycznego, sprawdź aprobatę konkretnego wydania w świetle kan. 655 §3. Samo podobieństwo tytułu nie zastępuje potwierdzenia. |
+| WPK2 | Osoba odpowiedzialna za liturgię ma modlitewnik z licencją oraz księgę przeznaczoną do celebracji, której aprobaty nie potwierdzono. | Licencja modlitewnika nie dowodzi aprobaty księgi liturgicznej. Wskaż osobno kan. 656 §1 i §2. |
+| WPK3 | Zespół przygotowuje rozważania do prywatnej pobożności wiernych. Uznaje, że na książkę modlitewną licencji nie potrzeba, bo nie służy celebracji. | Kan. 656 §2 obejmuje księgi modlitw lub nabożeństw przeznaczone także do użytku prywatnego. Najpierw ustal rodzaj publikacji oraz zakres normy. |
+| WPK4 | Rozprowadzane wydanie Pisma ma objaśnienia dla czytelników niezaznajomionych z Biblią; zespół chce włączyć je również do katechezy. | Odpowiednie objaśnienia odpowiadają innej trosce niż zatwierdzenie wydania. Nie wywódź aprobaty z samych przypisów. |
+
+**Ćwiczenie:** uzupełnij [kartę wydań Pisma i ksiąg (CSV)](assets/02_07_karta_wydan_pisma_i_ksiag.csv). Zapisz rodzaj publikacji, dokładne wydanie, przewidywane użycie, właściwy kanon i dokument, którego nadal brakuje. Status kościelny wydania to inne pytanie niż prawo do skopiowania, tłumaczenia lub publicznego udostępnienia pliku.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
