@@ -1,0 +1,5 @@
+id,sytuacja,odczyt,wniosek
+"EPP1","Program oferowano po losowym przydziale. Część zaproszonych z niego nie skorzystała, ale dla wszystkich uzyskano pomiar.","Efekt przydziału","Zachowuje się pierwotne grupy. Brak udziału w zajęciach nie oznacza braku pomiaru."
+"EPP2","Zestawiono wyłącznie osoby, które ukończyły program, z grupą kontrolną. Na ukończenie wpływała początkowa motywacja.","Selekcja po przydziale","Nie nazywaj różnicy efektem przestrzegania protokołu bez metody uwzględniającej selekcję."
+"EPP3","Po zmianie programu autorzy przenieśli osoby do kolumny tego, co ostatecznie otrzymały.","Analiza według otrzymanej interwencji","Nie jest to analiza według przydziału. Samo losowanie nie gwarantuje porównywalności nowych kolumn."
+"EPP4","Raport zachował pierwotny przydział, ale wyłączył osoby bez pomiaru.","Wynik osób z pomiarem","Sprawdź, dla ilu osób brakuje obserwacji i jak potraktowano braki. Sama etykieta ITT nie wystarcza."

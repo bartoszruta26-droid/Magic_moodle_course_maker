@@ -765,6 +765,23 @@ Najpierw odczytaj diagram przepływu badania, następnie tabelę **konkretnego p
 
 1. Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials. BMJ. 2025;389:e081124. doi:10.1136/bmj-2024-081124. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC11995452/).
 
+<a id="graniczne-zalozenie-a-brakujace-dane"></a>
+
+### 1.7.35.2. Ile brakujących wyników zmieniłoby kierunek różnicy?
+
+**Cel:** wyznacz granicę założenia, a nie odgaduj brakujące dane. W fikcyjnym badaniu losowo przydzielono po 100 osób do A i B. Po 12 tygodniach w A potwierdzono poprawę u 49 z 90 osób z dostępnym pomiarem, a w B u 53 ze 100. Dla każdej hipotetycznej liczby popraw wśród 10 osób bez pomiaru w A zachowaj mianownik 100 i odsetek B równy 53%. Oblicz różnicę A minus B. [Cochrane Handbook, §8.5](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08) wyjaśnia, że w ocenie ryzyka błędu liczy się m.in. to, czy wiarygodne założenia o brakach mogłyby istotnie zmienić wynik.
+
+| Karta | Założenie | Hipotetyczny odsetek A | Różnica A minus B |
+|---|---|---|---|
+| GZB1 | Hipotetycznie żadna z 10 osób bez pomiaru w A nie uzyskała poprawy. | 49% | −4 pkt proc. |
+| GZB2 | Hipotetycznie poprawę uzyskały 4 osoby bez pomiaru w A. | 53% | 0 pkt proc. |
+| GZB3 | Hipotetycznie poprawę uzyskało 5 osób bez pomiaru w A. | 54% | +1 pkt proc. |
+| GZB4 | Hipotetycznie poprawę uzyskało wszystkich 10 osób bez pomiaru w A. | 59% | +6 pkt proc. |
+
+**Praca własna:** [karta GZB (CSV)](media/1_7_karta_granicznego_zalozenia_brakow.csv). Wskaż, kiedy różnica znika, a kiedy zmienia znak. Uzasadnij, dlaczego 49/90 jest odsetkiem wśród zbadanych, nie odsetkiem wszystkich przydzielonych do A. Żadna z granic nie jest przedziałem ufności, progiem klinicznym ani oszacowaniem prawdziwych braków. Wiarygodność założeń trzeba ocenić na podstawie powodów i czasu utraty pomiarów, a nie na podstawie samego rachunku.
+
+**Źródło metodyczne:** Higgins JPT, Savović J, Page MJ, Elbers RG, Sterne JAC. Assessing risk of bias in a randomized trial. Cochrane Handbook, wersja 6.5, rozdz. 8, §8.5. Odczyt 8 XII 2026.
+
 ## 1.7.36. Badania klastrowe
 
 W badaniach klastrowych randomizuje się grupy, np. placówki lub klasy. Wyniki uczestników tego samego klastra mogą być skorelowane. Ignorowanie tej zależności może zaniżać błędy standardowe. Przy równych klastrach przybliżony efekt planu wynosi 1 + (m − 1) × ICC. Dla 20 osób i ICC 0,05 wynosi 1,95. Projekt wymaga odpowiedniego uwzględnienia liczby klastrów i ich zróżnicowania.
@@ -1407,6 +1424,23 @@ W prostym przypadku z [podręcznika Cochrane, §6.5.2.2](https://www.cochrane.or
 **Praca własna:** [karta PKP (CSV)](media/1_7_karta_porownania_pico.csv). W trzech kolumnach własnej notatki zapisz porównanie oczekiwane, porównanie rzeczywiste oraz powód, dla którego różnica może zmienić wniosek. Gdy raport podaje tylko etykietę „zwykła opieka”, poszukaj opisu w metodach lub protokole; nie dopisuj przebiegu opieki na podstawie domysłu. W PKP3 i PKP4 nazwij odmienne pytania, zanim ocenisz pewność. Przykłady nie dotyczą żadnej rzeczywistej interwencji.
 
 **Źródła metodyczne:** Schünemann HJ, Higgins JPT, Vist GE, Glasziou P, Akl EA, Skoetz N, et al. Completing ‘Summary of findings’ tables and grading the certainty of the evidence. Cochrane Handbook. Rozdz. 14, §14.2.2. GRADE Book. Indirectness [Internet]. Sprawdzono 8 XII 2026.
+
+<a id="efekt-przydzialu-a-protokol"></a>
+
+### 1.7.49.20. Efekt przydziału to inne pytanie niż efekt przestrzegania protokołu
+
+**Cel:** przeczytaj najpierw pytanie, potem sposób zestawienia grup. [Cochrane Handbook, §§8.2.2 i 8.4.4](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08) oddziela efekt przydziału do programu od efektu stosowania się do określonej interwencji. To drugie pytanie nie jest błędne, ale nie wystarczy do niego odrzucić wszystkich, którzy nie ukończyli programu. Okoliczności wpływające na ukończenie mogą wpływać również na wynik. Zmiana przynależności w analizie i brak pomiaru to osobne problemy.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić | Granica wniosku |
+|---|---|---|---|
+| EPP1 | Program oferowano po losowym przydziale. Część zaproszonych z niego nie skorzystała, ale dla wszystkich uzyskano pomiar. | Efekt przydziału | Zachowuje się pierwotne grupy. Brak udziału w zajęciach nie oznacza braku pomiaru. |
+| EPP2 | Zestawiono wyłącznie osoby, które ukończyły program, z grupą kontrolną. Na ukończenie wpływała początkowa motywacja. | Selekcja po przydziale | Nie nazywaj różnicy efektem przestrzegania protokołu bez metody uwzględniającej selekcję. |
+| EPP3 | Po zmianie programu autorzy przenieśli osoby do kolumny tego, co ostatecznie otrzymały. | Analiza według otrzymanej interwencji | Nie jest to analiza według przydziału. Samo losowanie nie gwarantuje porównywalności nowych kolumn. |
+| EPP4 | Raport zachował pierwotny przydział, ale wyłączył osoby bez pomiaru. | Wynik osób z pomiarem | Sprawdź, dla ilu osób brakuje obserwacji i jak potraktowano braki. Sama etykieta ITT nie wystarcza. |
+
+**Praca własna:** [karta EPP (CSV)](media/1_7_karta_efektu_przydzialu_i_protokolu.csv). Dla każdej karty zapisz pytanie, regułę przypisania do grupy, obecność pomiaru i możliwy błąd. W EPP2 nazwij, która cecha może wpływać na selekcję. Nie wyprowadzaj skuteczności konkretnej metody z fikcyjnego zestawu.
+
+**Źródło metodyczne:** Higgins JPT, Savović J, Page MJ, Elbers RG, Sterne JAC. Assessing risk of bias in a randomized trial. Cochrane Handbook, wersja 6.5, rozdz. 8, §8.2.2 i 8.4.4. Odczyt 8 XII 2026.
 
 ## 1.7.50. Walidacja kompetencji
 

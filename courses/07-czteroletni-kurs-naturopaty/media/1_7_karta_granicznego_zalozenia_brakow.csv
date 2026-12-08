@@ -1,0 +1,5 @@
+id,sytuacja,odczyt,wniosek
+"GZB1","Hipotetycznie żadna z 10 osób bez pomiaru w A nie uzyskała poprawy.","49%","−4 pkt proc."
+"GZB2","Hipotetycznie poprawę uzyskały 4 osoby bez pomiaru w A.","53%","0 pkt proc."
+"GZB3","Hipotetycznie poprawę uzyskało 5 osób bez pomiaru w A.","54%","+1 pkt proc."
+"GZB4","Hipotetycznie poprawę uzyskało wszystkich 10 osób bez pomiaru w A.","59%","+6 pkt proc."
