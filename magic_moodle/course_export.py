@@ -230,6 +230,12 @@ def course_manifest(course: Course) -> dict[str, Any]:
         raise ValueError("course.metadata musi być obiektem.")
     if "course" in course.metadata and not isinstance(course.metadata["course"], dict):
         raise ValueError("course.metadata.course musi być obiektem.")
+    if "source_section_order" in course.metadata:
+        order = course.metadata["source_section_order"]
+        if not isinstance(order, list) or order != [section.id for section in course.sections]:
+            raise ValueError(
+                "course.metadata.source_section_order musi być zgodna z kolejnością sekcji w eksporcie."
+            )
     metadata = _json_value(course.metadata)
     legacy_med10 = course.root.name == LEGACY_MED10_COURSE
     _normalize_explicit_visibility(metadata.get("course"), f"Kurs {course.short_name!r}")

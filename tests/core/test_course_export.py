@@ -1427,3 +1427,25 @@ def test_page_and_label_reject_multiple_source_files_without_overwriting_export(
         clean_section = replace(section, activities=(valid,))
         manifest = json.loads(to_course_json(replace(course, sections=(clean_section,))))
         assert manifest["sections"][0]["activities"][0]["content"] == {"page.md": ""}
+
+
+def test_export_rejects_stale_section_order_without_replacing_manifest(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    course = _course(tmp_path)
+    first = course.sections[0]
+    second = replace(first, id="s2", name="Sekcja 2", activities=())
+    course = replace(course, sections=(second, first))
+    target = tmp_path / "manifest.json"
+    initial = export_course_json(course, target).read_bytes()
+    for order in (["s1", "s2"], ["s2", "s2"], ["s2", "missing"], "s2,s1", None):
+        variant = replace(course, metadata={**course.metadata, "source_section_order": order})
+        with pytest.raises(ValueError, match=r"metadata\.source_section_order"):
+            export_course_json(variant, target)
+        assert target.read_bytes() == initial
+
+    agreeing = replace(course, metadata={**course.metadata, "source_section_order": ["s2", "s1"]})
+    data = json.loads(export_course_json(agreeing, target).read_text(encoding="utf-8"))
+    assert [section["id"] for section in data["sections"]] == ["s2", "s1"]
+    assert data["course"]["metadata"]["source_section_order"] == ["s2", "s1"]
