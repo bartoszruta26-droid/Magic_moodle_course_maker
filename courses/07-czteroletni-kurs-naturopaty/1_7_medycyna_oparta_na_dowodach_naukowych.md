@@ -1391,6 +1391,23 @@ W prostym przypadku z [podręcznika Cochrane, §6.5.2.2](https://www.cochrane.or
 
 **Źródła metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration. BMJ. 2021;372:n160. Schünemann HJ, Higgins JPT, Vist GE, Glasziou P, Akl EA, Skoetz N, et al. Completing ‘Summary of findings’ tables and grading the certainty of the evidence. Cochrane Handbook. Rozdz. 14, §14.2–14.3. Sprawdzono 8 XII 2026.
 
+<a id="porownanie-pico-w-przegladzie"></a>
+
+### 1.7.49.19. Czy grupa porównawcza odpowiada pytaniu przeglądu?
+
+**Cel:** sprawdź literę **C** w pytaniu PICO, czyli warunki porównania, nawet jeśli wszystkie raporty używają tej samej nazwy. W [Cochrane Handbook, §14.2.2 i tabeli 14.2.b](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14) grupa porównawcza jest jedną z osi oceny bezpośredniości dowodów. [GRADE Book: *Indirectness*](https://book.gradepro.org/guideline/indirectness) zaleca pytać, czy różnica między zadanym a rzeczywiście zbadanym porównaniem prawdopodobnie istotnie wpływa na efekt. Nie obniżaj pewności automatycznie za każdą różnicę w opisie. Osobno sprawdź, czy same oszacowania z poszczególnych badań są zgodne.
+
+| Karta | Fikcyjna sytuacja | Granica wniosku |
+|---|---|---|
+| PKP1 | Pytanie dotyczy dodania programu do zwykłej opieki. W badaniu aktywne wsparcie otrzymuje wyłącznie grupa z programem, a kontrola jest na liście oczekujących. | Porównanie z listą oczekujących nie odpowiada wprost na pytanie o dodatkowy efekt ponad istniejące wsparcie. |
+| PKP2 | Dwa badania nazywają grupę kontrolną «zwykłą opieką». W jednym obejmuje ona cotygodniowy kontakt; w drugim wyłącznie materiały do samodzielnej pracy. | Nie zakładaj tożsamości porównania na podstawie nazwy. Zapisz zakres obu wariantów i rozważ, czy różnice mogły wpłynąć na oszacowanie. |
+| PKP3 | Wszystkie badania porównały program z listą oczekujących; dają spójne wyniki. Pytanie przeglądu dotyczy porównania z aktywnym wsparciem. | Spójność nie usuwa niedopasowania porównania. To pytanie o pośredniość wobec PICO, nie o niespójność między badaniami. |
+| PKP4 | Nazwa porównania i warunki odpowiadają pytaniu, ale w dwóch porównywalnych badaniach oszacowania wyraźnie się różnią. | Sam rozrzut nie dowodzi pośredniości. Najpierw zastanów się nad niespójnością i możliwymi przyczynami różnic. |
+
+**Praca własna:** [karta PKP (CSV)](media/1_7_karta_porownania_pico.csv). W trzech kolumnach własnej notatki zapisz porównanie oczekiwane, porównanie rzeczywiste oraz powód, dla którego różnica może zmienić wniosek. Gdy raport podaje tylko etykietę „zwykła opieka”, poszukaj opisu w metodach lub protokole; nie dopisuj przebiegu opieki na podstawie domysłu. W PKP3 i PKP4 nazwij odmienne pytania, zanim ocenisz pewność. Przykłady nie dotyczą żadnej rzeczywistej interwencji.
+
+**Źródła metodyczne:** Schünemann HJ, Higgins JPT, Vist GE, Glasziou P, Akl EA, Skoetz N, et al. Completing ‘Summary of findings’ tables and grading the certainty of the evidence. Cochrane Handbook. Rozdz. 14, §14.2.2. GRADE Book. Indirectness [Internet]. Sprawdzono 8 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
