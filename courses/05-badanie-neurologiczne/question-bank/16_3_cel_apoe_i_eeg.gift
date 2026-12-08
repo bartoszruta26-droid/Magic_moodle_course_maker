@@ -1,0 +1,11 @@
+::NEURO_16_3_CAG_01 APOE a cel oceny::Jak wykorzystać istniejący wynik genotypowania APOE w notatce dotyczącej możliwego podtypu otępienia? {
+=Zapisać rodzaj dokumentu bez potwierdzania choroby Alzheimera na tej podstawie#NICE 1.2.18 rozróżnia ten wynik od rozpoznania.
+~Uznać wynik za dowód rozpoznania#Genotypowanie APOE nie służy temu celowi diagnostycznemu.
+~Zapisać że genetyczne przyczyny wczesnego początku nigdy nie występują#To sprzeczne z rozróżnieniem z punktu 1.2.19.
+}
+
+::NEURO_16_3_CAG_02 EEG a wniosek::Co wpisać przy prawidłowym opisie EEG i braku rozstrzygnięcia podtypu? {
+=Zachować opis EEG i odnotować że nie rozstrzyga tego pytania#Nie utożsamiaj wyniku badania z oceną kliniczną podtypu.
+~Wpisać chorobę Alzheimera jako wykluczoną#Prawidłowy opis EEG nie daje takiego rozstrzygnięcia.
+~Usunąć informację o EEG jako zawsze zbędną#Zalecenie dotyczy określonego celu a nie wszystkich zastosowań EEG.
+}

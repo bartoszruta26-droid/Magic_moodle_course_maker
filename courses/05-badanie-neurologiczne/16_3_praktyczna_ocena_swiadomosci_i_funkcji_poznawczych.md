@@ -338,6 +338,21 @@ Notatka ma odpowiedzieć na trzy pytania: **jakie badanie opisano**, **jaki wyni
 
 **Ćwiczenie:** [karta NWO (CSV)](materialy/16_3_karta_granic_obrazowania.csv) i [dwa pytania GIFT](question-bank/16_3_granice_obrazowania.gift). Popraw notatkę NWO2 i wskaż, w którym przypadku nie da się odtworzyć nawet wyniku badania. To ćwiczenie dokumentacji, nie instrukcja doboru obrazowania, rozpoznawania podtypu ani rozszerzenie polskich uprawnień klinicznych.
 
+<a id="apoe-eeg-a-cel-oceny"></a>
+
+#### 4.2.15. APOE i EEG: sprawdź, na jakie pytanie odpowiada wynik
+
+**Cel:** nie przedstawiaj istniejącego wyniku jako odpowiedzi na pytanie o podtyp, którego dane badanie nie rozstrzyga. Brytyjskie [NICE NG97, pkt 1.2.18–1.2.19](https://www.nice.org.uk/guidance/ng97/chapter/recommendations) [6] odradza genotypowanie apolipoproteiny E (APOE) i elektroencefalografię (EEG) do rozpoznawania choroby Alzheimera. Osobno zaznacza, że u części osób choroba Alzheimera o wczesnym początku ma przyczynę genetyczną. Nie ma sprzeczności: nieprzydatność konkretnego testu do tego rozpoznania nie wyklucza genetycznego podłoża w części przypadków. Zalecenie dotyczy celu diagnostycznego, a nie wszystkich możliwych zastosowań EEG lub badań genetycznych.
+
+| Karta | Fikcyjna sytuacja | Bezpieczny zapis |
+| --- | --- | --- |
+| CAG1 | Do wywiadu dołączono wynik genotypowania APOE. W roboczej notatce nazwano go potwierdzeniem choroby Alzheimera. | Wskaż nazwę i źródło dokumentu, ale nie wpisuj rozpoznania na podstawie genotypowania. |
+| CAG2 | Raport EEG sporządzono w związku z odrębnym pytaniem klinicznym. Notatka nie podaje, co dokładnie oceniano. | Nie przypisuj badaniu nieudokumentowanego celu. Zachowaj rzeczywisty opis i nazwij brak informacji. |
+| CAG3 | Wynik EEG opisano jako prawidłowy. Ktoś chce z tego powodu wpisać „choroba Alzheimera wykluczona”. | Prawidłowy zapis EEG nie rozstrzyga tego pytania. Nie zmieniaj opisu badania w wykluczenie podtypu. |
+| CAG4 | W wywiadzie odnotowano stosunkowo wczesny początek zmian i dodatkowe pytanie o wywiad rodzinny. | Przekaż obie informacje zespołowi. Nie zakładaj ani dziedziczności, ani jej braku wyłącznie na podstawie wieku. |
+
+**Ćwiczenie:** [karta CAG (CSV)](materialy/16_3_karta_apoe_i_eeg.csv) i [dwa pytania GIFT](question-bank/16_3_cel_apoe_i_eeg.gift). Wskaż jedno zdanie, które powtarza fakt z dokumentu, oraz jedno, które dopisuje nieuprawniony wniosek. Ćwiczenie dotyczy interpretacji dokumentacji, nie doboru badań, porady genetycznej ani polskich uprawnień klinicznych.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.

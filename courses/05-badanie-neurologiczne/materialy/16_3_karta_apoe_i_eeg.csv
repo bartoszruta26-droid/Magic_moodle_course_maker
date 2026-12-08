@@ -1,0 +1,5 @@
+id;material;cel_udokumentowany;czego_nie_wnioskowac
+CAG1;wynik APOE;genotypowanie;To nie potwierdzenie rozpoznania Alzheimera
+CAG2;opis EEG;odrębny cel bez szczegółów;Nie dopisuj celu badania
+CAG3;prawidłowy opis EEG;opis zapisu;To nie wykluczenie rozpoznania Alzheimera
+CAG4;wywiad;wczesny początek i pytanie rodzinne;Sam wiek nie przesądza dziedziczności
