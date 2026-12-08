@@ -132,6 +132,9 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
                 f"Zadanie {activity.ref!r}: brak zadeklarowanego pliku instrukcji; nie wczytano {ref!r}."
             )
     elif activity.kind == "glossary":
+        intro = activity.resource.get("intro", "")
+        if not isinstance(intro, str) or len(intro) > 20000:
+            raise ValueError(f"Słownik {activity.ref!r}: intro musi być tekstem do 20 000 znaków.")
         entries = activity.resource.get("entries")
         if not isinstance(entries, list) or not entries:
             raise ValueError(f"Słownik {activity.ref!r}: brak listy haseł.")

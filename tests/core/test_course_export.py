@@ -1692,3 +1692,40 @@ def test_glossary_plain_preserves_literal_notation_in_local_publish_plan(tmp_pat
     )
     markdown = build_publish_plan(glossary("markdown"), 1)
     assert "<em>waga</em>" in markdown.activities[0]["entries"][0]["definition"]
+
+def test_glossary_intro_preflight_matches_plan_and_preserves_manifest(tmp_path):
+    from dataclasses import replace
+
+    import pytest
+
+    from magic_moodle.moodle_publish import build_publish_plan
+
+    course = _course(tmp_path)
+    section = course.sections[0]
+    activity = section.activities[0]
+    output = tmp_path / "manifest.json"
+
+    def glossary(extra):
+        item = replace(activity, kind="glossary", content={}, resource={
+            "entries": [{"term": "Przykład", "definition": "<p>Treść.</p>"}],
+            **extra,
+        })
+        return replace(course, sections=(replace(section, activities=(item,)),))
+
+    absent = glossary({})
+    assert "intro" not in course_manifest(absent)["sections"][0]["activities"][0]["resource"]
+    assert build_publish_plan(absent, 1).activities
+    at_limit = "ą" * 20000
+    valid = glossary({"intro": at_limit})
+    original = export_course_json(valid, output).read_bytes()
+    assert json.loads(original)["sections"][0]["activities"][0]["resource"]["intro"] == at_limit
+    assert build_publish_plan(valid, 1).activities
+
+    for value in (None, 42, at_limit + "ć"):
+        invalid = glossary({"intro": value})
+        plan = build_publish_plan(invalid, 1)
+        assert not plan.activities
+        assert any("intro musi być tekstem do 20 000 znaków" in warning for warning in plan.warnings)
+        with pytest.raises(ValueError, match="intro musi być tekstem do 20 000 znaków"):
+            export_course_json(invalid, output)
+        assert output.read_bytes() == original
