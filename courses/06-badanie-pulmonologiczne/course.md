@@ -242,6 +242,7 @@
 - [Czas wdechu i objętość wdechu to różne kryteria](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4629-czas-wdechu-i-objętość-wdechu-to-różne-kryteria) · [Karta CSV](materialy/4_6_karta_czasu_wdechu_dlco.csv)
 - [Kontrola aparatu a jakość manewru DLCO](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#46210-kontrola-aparatu-a-jakość-manewru-dlco) · [Karta CSV](materialy/4_6_karta_kontroli_aparatu_dlco.csv)
 - [Kontrola biologiczna DLCO](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#dlco-kontrola-biologiczna-dwa-progi) · [Karta CSV](materialy/4_6_karta_kontroli_biologicznej_dlco.csv)
+- [DLCO: zakłócenia wstrzymania oddechu](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#dlco-zaklocenie-cisnienia) · [Karta CSV](materialy/4_6_karta_zaklocenia_cisnienia_dlco.csv)
 - [Ten sam KCO nie oznacza tej samej DLCO](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4634-ten-sam-kco-nie-oznacza-tej-samej-dlco) · [Karta CSV](materialy/4_6_karta_kco_i_va.csv)
 - [Wywiad o ekspozycji na CO a wynik COHb](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4635-wywiad-o-ekspozycji-na-co-a-wynik-cohb) · [Karta CSV](materialy/4_6_karta_kontekstu_cohb.csv)
 - [Pozycja ciała i wysiłek jako warunki pomiaru](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4636-pozycja-ciała-i-wysiłek-jako-warunki-pomiaru) · [Karta CSV](materialy/4_6_karta_pozycji_i_wysilku_dlco.csv)

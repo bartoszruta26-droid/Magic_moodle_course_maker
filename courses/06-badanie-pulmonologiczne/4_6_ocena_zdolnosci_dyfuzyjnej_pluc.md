@@ -176,6 +176,21 @@ W [karcie do ćwiczenia (CSV)](materialy/4_6_karta_czasu_wstrzymania_dlco.csv) z
 
 **Ćwiczenie:** uzupełnij [kartę kontroli biologicznej DLCO (CSV)](materialy/4_6_karta_kontroli_biologicznej_dlco.csv). Najpierw porównaj wartości w tej samej jednostce; odchylenie procentowe odnieś do średniej z dziennika, nie do bieżącego wpisu. Przy odczycie rzeczywistego wydruku liczby mogą być zaokrąglone: nie przesądzaj progu, gdy zapis źródłowy nie pozwala ustalić przekroczenia. Nie zmieniaj wyniku pacjenta na podstawie tych liczb.
 
+<a id="dlco-zaklocenie-cisnienia"></a>
+
+### 4.6.2.12. Zmiana ciśnienia podczas wstrzymania oddechu: uwaga o jakości, nie korekta wyniku
+
+**Cel:** rozpoznać, kiedy różnica między liczbami może wynikać z przebiegu manewru. Graham BL i wsp. *2017 ERS/ATS standards for single-breath carbon monoxide uptake in the lung*. Eur Respir J. 2017;49(1):1600016. [Część o wstrzymaniu oddechu i rycina 3](https://publications.ersnet.org/content/erj/49/1/1600016). W standardzie wysiłek typu Valsalvy może obniżyć zmierzoną DLCO, a wysiłek typu Müllera ją podwyższyć, m.in. przez odmienny wpływ na objętość krwi w klatce piersiowej. To możliwe kierunki wpływu, nie reguła pozwalająca odgadnąć przyczynę na podstawie samej liczby ani przeliczyć zakłóconego wyniku. [Tabela 3](https://publications.ersnet.org/highwire/markup/item_fulltext/536923) wymaga braku oznak obu manewrów przy pełnej akceptowalności.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| ZCD1 | Czas 10,1 s. Pracownia odnotowała wysiłek typu Valsalvy; DLCO w tej próbie niższa od pozostałych. | Niższy wynik jest zgodny z możliwym kierunkiem zakłócenia. Nie przypisuj mu przyczyny na pewno i nie traktuj prawidłowego czasu jako zniesienia uwagi o jakości. |
+| ZCD2 | Czas 9,8 s. Odnotowano wysiłek typu Müllera; DLCO w tej próbie wyższa. | Wyższa liczba może być skutkiem zakłócenia. Nie wybieraj jej dlatego, że jest najwyższa. |
+| ZCD3 | Dwie wartości są zbliżone, lecz przy obu próbach pracownia wskazała oznaki tego samego zakłócenia. | Zgodne liczby nie zastępują akceptowalności. Zachowaj obie uwagi o jakości zamiast traktować bliskość liczb jako dowód prawidłowej sesji. |
+| ZCD4 | Wartość odbiega od innych. W dostępnym fragmencie raportu nie ma opisu wstrzymania oddechu ani wykresu. | Nie rozpoznawaj rodzaju zakłócenia z kierunku odchylenia. Potwierdź ocenę jakości w pełnej dokumentacji pracowni. |
+
+**Ćwiczenie:** uzupełnij [kartę zakłóceń przy wstrzymaniu oddechu (CSV)](materialy/4_6_karta_zaklocenia_cisnienia_dlco.csv). Wskaż, co zapisano o próbie, co pozostaje hipotezą i czego nie ustalisz bez oceny pracowni. Omawiaj fikcyjne zapisy; nie odtwarzaj manewrów ani nie obliczaj poprawek.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.
