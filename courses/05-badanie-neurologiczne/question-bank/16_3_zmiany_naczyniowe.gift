@@ -1,0 +1,11 @@
+::NEURO_16_3_ZNA_01 Obraz a rozpoznanie::Co wolno wywnioskować wyłącznie z opisu licznych zmian naczyniowych? {
+=Można przytoczyć wynik obrazowania bez rozstrzygania podtypu#NICE 1.2.27 odróżnia ciężar zmian od rozpoznania.
+~Otępienie naczyniowe zostało potwierdzone#Sam obraz nie rozstrzyga rozpoznania.
+~Rozpoznano każdą inną przyczynę pogorszenia#Opis zmian nie ocenia wszystkich przyczyn.
+}
+
+::NEURO_16_3_ZNA_02 Brak zapisu::Co odnotować, jeśli brakuje notatki specjalistycznej, a w opisie TK wymieniono zmiany naczyniowe? {
+=Źródło opisu obrazowania i brak potwierdzenia wniosku specjalisty#To dwie różne informacje.
+~Że nie było pogorszenia funkcjonowania#Niepełna dokumentacja nie rozstrzyga przebiegu.
+~Że obraz potwierdza każde przytoczone rozpoznanie#Nie zastępuje niezależnego źródła rozpoznania.
+}

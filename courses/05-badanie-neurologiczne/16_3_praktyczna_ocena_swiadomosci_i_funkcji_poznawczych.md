@@ -306,6 +306,21 @@ Przy dalszym różnicowaniu według pkt 1.2.14 zapisz osobno: **czy wynik mógł
 
 **Ćwiczenie:** uzupełnij [kartę przypadków CSV](materialy/16_3_karta_kryteriow_podtypu.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_kryteria_podtypu.gift). Zapisz niezależnie obserwację, jej źródło i nierozstrzygniętą kwestię. Nie próbuj rozpoznać podtypu u fikcyjnej osoby.
 
+<a id="zmiany-naczyniowe-a-rozpoznanie"></a>
+
+#### 4.2.13. Obciążenie zmianami naczyniowymi nie rozpoznaje podtypu
+
+**Cel:** nie zamieniaj opisu obrazu w rozpoznanie. Brytyjskie [NICE NG97, pkt 1.2.27](https://www.nice.org.uk/guidance/ng97/chapter/recommendations) [6] wskazuje, że nie należy rozpoznawać otępienia naczyniowego wyłącznie na podstawie obciążenia zmianami naczyniowymi. W notatce zachowaj trzy odrębne informacje: czego dotyczy opis obrazowania, co wiadomo o zmianie funkcji i jej przebiegu oraz jaki wniosek rzeczywiście postawił zespół kliniczny. Brak danych nie jest ani potwierdzeniem, ani wykluczeniem podtypu. Nie próbuj interpretować skanów ani wyznaczać progu zmian na podstawie tego ćwiczenia.
+
+| Karta | Fikcyjna sytuacja | Co można przekazać |
+| --- | --- | --- |
+| ZNA1 | Opis obrazowania wskazuje liczne zmiany naczyniowe; brak informacji o zmianie codziennego funkcjonowania. | Przekaż opis jako wynik badania, nie jako rozpoznanie. Wskaż brak danych o funkcjonowaniu. |
+| ZNA2 | Przy porównaniu opisów dwóch osób podano podobne nasilenie zmian, ale przebieg pogorszenia jest różny. | Nie rozstrzygaj o wspólnym podtypie. Przytocz różnice w przebiegu zamiast ujednolicać dokumentację. |
+| ZNA3 | Osoba przytacza dawne rozpoznanie z pamięci. Dostępny opis TK zawiera zmiany naczyniowe, ale nie ma notatki z oceny specjalistycznej. | Ustal źródło obu informacji. Nie przedstawiaj opisu TK jako dowodu dawnego rozpoznania. |
+| ZNA4 | W przekazaniu znalazło się zdanie „rozległe zmiany = potwierdzone otępienie naczyniowe”. | Zastąp skrót dwoma zapisami: co opisano w obrazie i czego nie ustalono w ocenie klinicznej. |
+
+**Ćwiczenie:** wypełnij [kartę ZNA (CSV)](materialy/16_3_karta_zmian_naczyniowych.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_zmiany_naczyniowe.gift). Przepisz ZNA4 tak, aby rozpoznać, które zdanie odtwarza opis badania, a które informuje o braku rozstrzygnięcia. Materiał nie jest oceną jednostkowego przypadku ani polskich uprawnień klinicznych.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.
