@@ -113,6 +113,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.41: dary, normy własne i wyjątek](02_07_kodeks_kanonow_kosciolow_wschodnich.md#dary-i-normy-liturgiczne) · [Karta ćwiczeń CSV](assets/02_07_karta_darow_i_norm_liturgicznych.csv).
 - [Warsztat 5.42: pouczenie wiernych i udzielanie Eucharystii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#pouczenie-i-udzielanie-eucharystii) · [Karta ćwiczeń CSV](assets/02_07_karta_pouczenia_i_udzielania.csv).
 - [Warsztat 5.43: udzielanie, przygotowanie i przechowywanie Eucharystii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#udzielanie-i-przechowywanie-eucharystii) · [Karta ćwiczeń CSV](assets/02_07_karta_udzielania_i_przechowywania.csv).
+- [Warsztat 5.44: ofiara, intencja i zwyczaj](02_07_kodeks_kanonow_kosciolow_wschodnich.md#ofiara-intencja-i-zwyczaj) · [Karta ćwiczeń CSV](assets/02_07_karta_ofiary_i_intencji.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II

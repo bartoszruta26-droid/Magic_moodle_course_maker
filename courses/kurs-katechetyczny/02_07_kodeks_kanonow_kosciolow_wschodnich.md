@@ -857,6 +857,23 @@ W [CCEO, kan. 696 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apos
 
 **Ćwiczenie:** [karta UPE (CSV)](assets/02_07_karta_udzielania_i_przechowywania.csv). Nazwij przedmiot przepisu, wskaż warunek, a przy braku danych zostaw pytanie otwarte. Parafrazę porównano z tekstem łacińskim 8 XII 2026. Nie jest to urzędowy przekład ani rozstrzygnięcie sprawy konkretnej wspólnoty.
 
+<a id="ofiara-intencja-i-zwyczaj"></a>
+
+### 5.44. Ofiara, intencja i zwyczaj: trzy różne pytania
+
+**Cel:** rozpoznaj, co pozwala przyjąć ofiarę i czyje normy należy uwzględnić, bez przedstawiania ofiary jako ceny. [CCEO, kan. 715–717](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] odróżnia zatwierdzony zwyczaj dotyczący ofiar za celebrację Boskiej Liturgii w intencji wiernych od prawowitego zwyczaju dotyczącego Liturgii Uprzednio Poświęconych Darów i wspomnień podczas Boskiej Liturgii (kan. 715 §§1–2).
+
+Z zachowaniem kan. 1013 kan. 716 usilnie zaleca biskupom eparchialnym, w miarę możliwości, wprowadzenie praktyki przyjmowania przy Boskiej Liturgii tylko ofiar składanych z własnej inicjatywy przez wiernych. Zachęca też kapłanów do sprawowania Boskiej Liturgii w intencjach wiernych, zwłaszcza potrzebujących, również bez ofiary. Kan. 717 nakłada na kapłana przyjmującego ofiarę na Boską Liturgię od wiernego innego Kościoła sui iuris poważny obowiązek przestrzegania norm tego Kościoła dotyczących ofiary, chyba że z woli ofiarodawcy wynika co innego.
+
+| Karta | Fikcyjna sytuacja | Kanon | Rozróżnienie |
+|---|---|---|---|
+| OIZ1 | Wierni składają kapłanowi dobrowolną ofiarę z intencją Boskiej Liturgii zgodnie z uznanym zwyczajem. | 715 §1 | Odróżnij dozwolone przyjęcie ofiary w opisanych warunkach od żądania zapłaty za celebrację. |
+| OIZ2 | Przy Liturgii Uprzednio Poświęconych Darów notatka zakłada możliwość przyjmowania ofiar, lecz nie wskazuje prawowitego zwyczaju. | 715 §2 | Ustal, czy wskazano wymagany zwyczaj. Nie przenoś automatycznie reguły z §1. |
+| OIZ3 | Osoba uboga prosi o celebrację w swojej intencji, ale nie może złożyć ofiary. | 716 | Wskaż zachętę, by kapłan chętnie celebrował także bez ofiary, szczególnie w intencjach potrzebujących. Brak ofiary nie jest przedstawiony jako przeszkoda. |
+| OIZ4 | Kapłan przyjmuje ofiarę na Boską Liturgię od wiernego innego Kościoła sui iuris. Notatka nie podaje, by ofiarodawca postanowił inaczej. | 717 | Nie zakładaj pierwszeństwa zwyczaju miejsca. Punktem odniesienia są normy Kościoła ofiarodawcy, z zastrzeżeniem wskazanym w kanonie. |
+
+**Ćwiczenie:** [karta OIZ (CSV)](assets/02_07_karta_ofiary_i_intencji.csv). Przypisz do każdego zdania jedną kategorię: „dozwolenie z warunkiem”, „zalecenie” lub „obowiązek z zastrzeżeniem”. W OIZ4 powiedz, czego trzeba się dowiedzieć przed zastosowaniem norm innego Kościoła: o przynależności wiernego, treści aktualnej normy i o tym, czy ofiarodawca zaznaczył inną wolę. Parafrazę porównano z oficjalnym tekstem łacińskim 8 XII 2026. Nie ustalamy wysokości ofiary, rozliczeń ani praktyki konkretnej wspólnoty.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
