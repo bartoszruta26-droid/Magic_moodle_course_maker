@@ -220,6 +220,21 @@ Przy granicznej wartości sprawdź nazwę równania, zgodność serii przed lub 
 
 **Ćwiczenie:** uzupełnij [kartę RDL (CSV)](materialy/4_2_karta_stosunku_i_lln.csv). W RDL1 i RDL2 wskaż, dlaczego zastąpienie granicy raportu stałą liczbą zmienia wynik porównania. W RDL4 napisz jedno pytanie do pracowni zamiast samodzielnie korygować flagę.
 
+<a id="niska-fvc-i-wzorzec-mieszany"></a>
+
+### 4.2.L. Niska FVC przy obturacji nie potwierdza wzorca mieszanego
+
+**Cel:** ustal, który wynik rozstrzyga o drugim składniku wzorca mieszanego. [Standard ERS/ATS z 2022 r., część „Mixed ventilatory impairments”](https://publications.ersnet.org/content/erj/60/1/2101499/) [2] opisuje wzorzec mieszany jako współwystępowanie FEV₁/FVC i całkowitej pojemności płuc (TLC) poniżej ich dolnych granic odniesienia. Jeżeli iloraz jest niski i FVC również jest niska, spirometria nie pozwala sama rozstrzygnąć, czy TLC jest zmniejszona. W tym zestawieniu **FVC nie zastępuje TLC**. Odróżnij funkcjonalną klasyfikację badania od rozpoznania choroby.
+
+| Karta | Dane fikcyjne | Jak sformułować odczyt |
+| --- | --- | --- |
+| WMT1 | FEV₁/FVC oraz FVC poniżej LLN. Brak wyniku TLC. | Spirometria wskazuje obturację; niska FVC sama nie dowodzi współistniejącej restrykcji. |
+| WMT2 | FEV₁/FVC poniżej LLN, FVC poniżej LLN; zmierzona TLC w zakresie odniesienia. | Niska FVC nie potwierdza restrykcji. Nie opisuj tego zestawienia jako potwierdzonego wzorca mieszanego. |
+| WMT3 | FEV₁/FVC i TLC poniżej swoich LLN; oba wiarygodne wyniki z porównywalnego badania. | Wyniki spełniają czynnościową definicję wzorca mieszanego, nie wskazują samodzielnie jego przyczyny. |
+| WMT4 | W wydruku FEV₁/FVC i FVC są niskie. W innym raporcie TLC ma flagę niską, ale nie wiadomo, czy to ta sama seria ani czy pomiar był wiarygodny. | Odnotuj brak danych o porównywalności i jakości. Nie łącz liczb automatycznie w jeden wniosek. |
+
+**Ćwiczenie:** uzupełnij [kartę WMT (CSV)](materialy/4_2_karta_fvc_i_tlc.csv). W WMT1 i WMT2 porównaj te same dane spirometryczne przy różnej dostępności wyniku TLC; w WMT4 zapisz, o co trzeba dopytać pracownię. To ćwiczenie z czytania raportów, nie kwalifikowanie do badań ani rozpoznawanie choroby.
+
 ## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
 
 Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.

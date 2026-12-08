@@ -1,0 +1,5 @@
+"id","dane_fikcyjne","rozwiazanie"
+"WMT1","FEV₁/FVC oraz FVC poniżej LLN. Brak wyniku TLC.","Spirometria wskazuje obturację; niska FVC sama nie dowodzi współistniejącej restrykcji."
+"WMT2","FEV₁/FVC poniżej LLN, FVC poniżej LLN; zmierzona TLC w zakresie odniesienia.","Niska FVC nie potwierdza restrykcji. Nie opisuj tego zestawienia jako potwierdzonego wzorca mieszanego."
+"WMT3","FEV₁/FVC i TLC poniżej swoich LLN; oba wiarygodne wyniki z porównywalnego badania.","Wyniki spełniają czynnościową definicję wzorca mieszanego, nie wskazują samodzielnie jego przyczyny."
+"WMT4","W wydruku FEV₁/FVC i FVC są niskie. W innym raporcie TLC ma flagę niską, ale nie wiadomo, czy to ta sama seria ani czy pomiar był wiarygodny.","Odnotuj brak danych o porównywalności i jakości. Nie łącz liczb automatycznie w jeden wniosek."
