@@ -1083,6 +1083,28 @@ flowchart TD
 
 **Ćwiczenie:** w [karcie przeglądu i syntezy (CSV)](media/1_7_karta_przegladu_i_syntezy.csv) wpisz osobno decyzję dla całego przeglądu, nazwę konkretnej syntezy i podstawę uwzględnienia lub braku danych. PRISMA dotyczy przejrzystości raportowania; nie rozstrzyga sama o rzetelności metaanalizy ani o skuteczności konkretnej metody.
 
+<a id="wrazliwosc-a-zroznicowanie-syntezy"></a>
+
+### 1.7.49.3. Analiza podgrup i analiza wrażliwości odpowiadają na różne pytania
+
+**Cel ćwiczenia:** ustal, czy autorzy badali możliwe przyczyny zróżnicowania między wynikami badań, czy sprawdzali, jak wnioski zmieniają się przy innym założeniu analizy. Jeśli opracowanie zawiera obie analizy, opisz je osobno.
+
+| Pytanie | Gdzie szukać w raporcie zgodnym z PRISMA 2020? | Co zapisać? |
+|---|---|---|
+| Czy efekt różni się zależnie od właściwości badań, np. czasu obserwacji? | Metody 13e i wyniki 20c: poszukiwanie możliwych przyczyn zróżnicowania. | Zmienna grupująca, kryteria podgrup, oszacowania z niepewnością i bezpośrednia ocena różnicy między podgrupami, jeśli ją podano. |
+| Czy wynik syntezy pozostaje podobny po zmianie metody lub zestawu danych? | Metody 13f i wyniki 20d: analiza wrażliwości. | Wynik podstawowy, zmienione założenie, wynik po zmianie i zakres wniosku. Zbliżone wyniki nie dowodzą odporności na wszystkie pozostałe założenia. |
+
+W [karcie ćwiczeń CSV](media/1_7_karta_wrazliwosci_syntezy.csv) wpisz **pytanie analizy**, **co porównano** i **czego raport nie pozwala stwierdzić**. Przypadki są fikcyjne.
+
+| Karta | Zapis w raporcie | Wniosek do omówienia |
+|---|---|---|
+| AWS1 | Autorzy osobno zestawiają wyniki badań trwających 4–6 i 10–12 tygodni. Pokazują przedziały obu oszacowań, lecz nie podają bezpośredniej oceny różnicy. | To analiza możliwego źródła zróżnicowania. Nie wolno uznać podgrup za różne tylko dlatego, że wynik w jednej spełnia próg istotności, a w drugiej nie. |
+| AWS2 | Dla tego samego wyniku i terminu autorzy powtarzają syntezę, pomijając prace o wysokim ryzyku błędu systematycznego. | To analiza wrażliwości, jeśli służy sprawdzeniu odporności wyniku podstawowego. Zapisz, które dane pominięto i jak zmieniła się niepewność, nie tylko kierunek oszacowania. |
+| AWS3 | Metody zapowiadają alternatywny model syntezy. W tekście i dostępnych załącznikach brak wyniku tego wariantu. | Zapisz „analiza zapowiedziana, wyniku nie przedstawiono w sprawdzonych materiałach”, nie „wynik odporny” ani „analizy nie wykonano”. |
+| AWS4 | Dla jednego wyniku sprawdzono różnicę według czasu obserwacji, a niezależnie przeliczono syntezę po zmianie modelu. | Wypełnij dwa wiersze karty raportu. Pierwszy dotyczy zróżnicowania, drugi odporności na jedno konkretne założenie. |
+
+**Źródło:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. doi:10.1136/bmj.n160. [Pełny tekst](https://www.bmj.com/content/372/bmj.n160), punkty 13e, 13f, 20c i 20d. PRISMA jest standardem raportowania; kompletne sprawozdanie nie dowodzi poprawności metod ani skuteczności interwencji.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
