@@ -1368,3 +1368,30 @@ def test_three_component_number_followed_by_punctuation_is_not_a_lesson(tmp_path
     assert [(topic.number, topic.title) for topic in module.topics] == [
         ("1.1", "Lekcja"), ("1.3", "2026 w praktyce"),
     ]
+
+
+def test_outline_uses_visible_highlighted_title_with_stable_identity(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text("## Moduł 1. Wstęp\n\n### 1.1. <mark>Praktyka</mark>\n", encoding="utf-8")
+    (module,) = parse_outline(source)
+    (topic,) = module.topics
+    assert (topic.number, topic.title, topic.source.name) == ("1.1", "Praktyka", "1_1_anatomia.md")
+
+
+def test_outline_rejects_empty_highlighted_title(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Wstęp\n\n### 1.1. Lekcja\n\n### 1.2. <mark> </mark>\n",
+        encoding="utf-8",
+    )
+    target = tmp_path / "output"
+    with pytest.raises(MarkdownImportError, match=r"temat 1[.]2 nie ma tytułu"):
+        import_markdown_course(source, target)
+    assert not target.exists()
+
+
+def test_book_uses_visible_highlighted_label_without_rewriting():
+    source = "# Lekcja\n\n## <mark>Praktyka</mark>\n\nTreść.\n"
+    chapters = split_markdown_chapters(source, "Lekcja")
+    assert chapters[1][0] == "Praktyka"
+    assert "".join(markdown for _, markdown, _ in chapters) == source

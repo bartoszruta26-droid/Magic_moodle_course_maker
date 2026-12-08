@@ -67,7 +67,7 @@ def _source_lines(text: str) -> list[str]:
     return re.split(r"(?<=\n)|(?<=\r)(?!\n)", text)
 
 
-_LABEL_HTML_FORMAT = re.compile(r"</?(?:em|strong|b|i|span|small)\s*>", re.I)
+_LABEL_HTML_FORMAT = re.compile(r"</?(?:em|strong|b|i|span|small|mark)\s*>", re.I)
 _LABEL_HTML_BREAK = re.compile(r"<br\s*/?>", re.I)
 
 
