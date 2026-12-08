@@ -191,6 +191,21 @@ W [karcie do ćwiczenia (CSV)](materialy/4_6_karta_czasu_wstrzymania_dlco.csv) z
 
 **Ćwiczenie:** uzupełnij [kartę zakłóceń przy wstrzymaniu oddechu (CSV)](materialy/4_6_karta_zaklocenia_cisnienia_dlco.csv). Wskaż, co zapisano o próbie, co pozostaje hipotezą i czego nie ustalisz bez oceny pracowni. Omawiaj fikcyjne zapisy; nie odtwarzaj manewrów ani nie obliczaj poprawek.
 
+<a id="dlco-rga-probka-wirtualna"></a>
+
+### 4.6.2.13. Wirtualna próbka RGA: sprawdź początek i koniec okna
+
+**Cel:** rozdziel warunek początku okna próbki od warunku jego zakończenia. Szybki analizator gazów (RGA) pozwala wyznaczyć wirtualną próbkę na podstawie przebiegu przepływu i stężeń. [Graham i wsp., ERS/ATS 2017, tabela 3](https://publications.ersnet.org/content/erj/49/1/1600016.full.pdf#page=22) rozdziela zakończenie pobierania w ciągu 4 sekund od początku wydechu i rozpoczęcie wirtualnego okna RGA po wypłukaniu przestrzeni martwej. Drugi warunek odnosi się do początkowej fazy **tego** wydechu, nie do usuwania gazu pozostałego po poprzednim manewrze (§4.6.2.8). Liczby poniżej są fikcyjne; nie są proponowanymi nastawami pracy aparatu.
+
+| Karta | Koniec wypłukania | Okno wirtualne od początku wydechu | Wniosek |
+| --- | ---: | --- | --- |
+| WPR1 | 1,1 s | 0,9–3,4 s | Koniec mieści się w 4 s, ale okno zaczyna się przed końcem wypłukania. |
+| WPR2 | 0,8 s | 1,0–3,8 s | Oba warunki dotyczące okna są opisane jako spełnione; nie przesądza to o pełnej akceptowalności próby. |
+| WPR3 | Nie podano | 1,0–3,8 s | O końcu okna można wnioskować, o początku względem wypłukania nie. Potrzeba wykresu lub zapisu pracowni. |
+| WPR4 | 0,8 s | 1,0–4,2 s | Początek okna jest po wypłukaniu, lecz koniec przekracza 4 s od początku wydechu. |
+
+**Ćwiczenie:** uzupełnij [kartę wirtualnej próbki RGA (CSV)](materialy/4_6_karta_probki_wirtualnej_rga.csv). Zapisz osobno ocenę początku i końca. Nie zmieniaj danych źródłowych ani nie przesuwaj okna samodzielnie.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.
