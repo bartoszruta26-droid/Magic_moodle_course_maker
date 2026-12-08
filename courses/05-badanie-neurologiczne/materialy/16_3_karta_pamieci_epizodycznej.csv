@@ -1,0 +1,5 @@
+id;sytuacja;co_zapisac;czego_nie_wnioskowac
+PES1;Zbadano orientację – brak próby pamięci epizodycznej słownej;Wskaż nieocenioną funkcję;Nie traktuj orientacji jako pomiaru pamięci
+PES2;Niski wynik jednej próby – ocena możliwych odwracalnych przyczyn trwa;Zapisz wynik i otwarty etap;Nie przypisuj podtypu z jednej próby
+PES3;Osoba nie słyszała części instrukcji i materiału;Wynik niemiarodajny w tych warunkach;Nie zamieniaj braku miarodajnego pomiaru na zero
+PES4;Wynik oczekiwany w próbie – wywiad wskazuje narastające trudności;Zachowaj oba źródła informacji;Nie wykluczaj otępienia samą punktacją

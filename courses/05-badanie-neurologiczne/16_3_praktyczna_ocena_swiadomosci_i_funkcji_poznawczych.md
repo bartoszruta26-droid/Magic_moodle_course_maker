@@ -221,6 +221,23 @@ W części poświęconej rozpoznawaniu w opiece specjalistycznej [NICE NG97, pkt
 
 **Ćwiczenie:** w [karcie CSV](materialy/16_3_karta_pytania_neuropsychologicznego.csv) wybierz otwarte pytanie dla każdego przypadku i zapisz dwuzdaniowe przekazanie: pierwsze zdanie zawiera obserwację wraz ze źródłem, drugie oddziela to, co ustalono, od tego, czego jeszcze nie wiadomo. Rozwiąż [dwa pytania GIFT](question-bank/16_3_pytanie_neuropsychologiczne.gift). Ćwiczenie nie zawiera pozycji z testów i nie służy do stawiania rozpoznania ani do kierowania konkretną osobą.
 
+<a id="pamiec-epizodyczna-a-podtyp"></a>
+
+#### 4.2.8. Próba pamięci epizodycznej słownej a rozpoznanie podtypu
+
+**Cel ćwiczenia:** rozróżnij dodanie próby badającej określoną funkcję od rozpoznania przyczyny obserwowanych trudności. W ocenie specjalistycznej [NICE NG97, pkt 1.2.9–1.2.10](https://www.nice.org.uk/guidance/NG97/chapter/recommendations#diagnosis-in-specialist-dementia-diagnostic-services) [6] zaleca uwzględnić próbę pamięci epizodycznej słownej przy podejrzeniu choroby Alzheimera. Ustalenie podtypu, jeżeli jest możliwe, opiera się na ocenie specjalistycznej z odpowiednim badaniem neurologicznym i oceną poznawczą, po potwierdzeniu pogorszenia funkcji i wykluczeniu odwracalnych przyczyn. Jedna próba nie rozstrzyga podtypu.
+
+Pamięć epizodyczna słowna dotyczy zapamiętania nowych treści przekazanych słowami oraz ich późniejszego przypominania. Nie jest tym samym co poprawna orientacja w dacie, znajomość znaczenia słów ani płynność wypowiedzi. Do dokumentacji wpisz nazwę i wersję językową użytego narzędzia, warunki badania i ograniczenia interpretacji. Jeżeli nie da się ustalić, czy osoba usłyszała bądź zrozumiała instrukcję, odróżnij „próba niemiarodajna” od „osoba nie zapamiętała”. Nie zastępuj nieuzyskanego wyniku zerem. Dobór narzędzia i norm należy do właściwego specjalisty; NG97 opisuje ścieżkę brytyjską.
+
+| Karta | Fikcyjna sytuacja | Zapis przydatny do dalszej oceny |
+| --- | --- | --- |
+| PES1 | W planowej ocenie specjalista rozważa chorobę Alzheimera; dotychczasowe badanie opisuje orientację, lecz nie obejmuje próby pamięci epizodycznej słownej. | Nazwij brakujący obszar. Wynik orientacji nie zastępuje planowanej próby pamięci. |
+| PES2 | Wynik jednej prawidłowo przeprowadzonej próby jest niski, ale nie zakończono oceny odwracalnych przyczyn. | Zapisz obserwację i niezakończony etap oceny. Nie wpisuj podtypu na podstawie punktacji. |
+| PES3 | Osoba zgłasza, że nie usłyszała całej instrukcji i części treści. | Wskaż ograniczenie warunków. Nie wpisuj zera ani nie interpretuj wyniku jako potwierdzonego deficytu. |
+| PES4 | Krótka próba pamięci jest w zakresie oczekiwanym dla zastosowanych norm, ale wywiad opisuje narastające trudności w złożonych czynnościach. | Przekaż obie informacje. Pojedynczy wynik nie rozstrzyga rozbieżności ani nie wyklucza otępienia. |
+
+**Ćwiczenie:** uzupełnij [kartę przypadków CSV](materialy/16_3_karta_pamieci_epizodycznej.csv) oraz rozwiąż [dwa pytania GIFT](question-bank/16_3_pamiec_epizodyczna.gift). W każdym przypadku zapisz osobno obserwację, ograniczenie i pytanie do oceny specjalistycznej. Karty nie zawierają pozycji standaryzowanych testów i nie służą rozpoznawaniu u konkretnej osoby.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.

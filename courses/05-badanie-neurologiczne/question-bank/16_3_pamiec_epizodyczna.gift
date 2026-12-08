@@ -1,0 +1,11 @@
+::NEURO16_3_PES01::Co wnosi próba pamięci epizodycznej słownej do oceny osoby z podejrzeniem choroby Alzheimera? {
+=Ocenia określony obszar funkcjonowania poznawczego i dopełnia ocenę specjalistyczną.#Tak. Ustalenie podtypu wymaga całości danych.
+~Samodzielnie ustala podtyp, gdy wynik wypada poniżej normy.#Nie. Pojedyncza próba nie określa przyczyny trudności.
+~Można ją zastąpić poprawną odpowiedzią na pytanie o datę.#Nie. Orientacja i pamięć epizodyczna to różne obszary oceny.
+}
+
+::NEURO16_3_PES02::Jak zapisać próbę, gdy nie ustalono, czy osoba usłyszała całą instrukcję i materiał? {
+=Opisać przeszkodę i nie interpretować punktacji jako wiarygodnego pomiaru pamięci.#Tak. Warunki odbioru materiału ograniczają realizację zadania.
+~Zapisać zero jako miarę zaburzenia pamięci.#Nie. Zero nie jest zastępnikiem za pomiar niemiarodajny.
+~Uznać, że próba jest porównywalna z normą niezależnie od przeszkody.#Nie. Porównanie wymaga zgodności warunków z założeniami narzędzia.
+}
