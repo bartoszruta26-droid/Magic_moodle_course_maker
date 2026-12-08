@@ -506,6 +506,23 @@ Po ustaleniu statusu szkoły (§5.18) nie zakładaj, że każda forma nadzoru ma
 
 **Ćwiczenie:** uzupełnij [kartę wydań Pisma i ksiąg (CSV)](assets/02_07_karta_wydan_pisma_i_ksiag.csv). Zapisz rodzaj publikacji, dokładne wydanie, przewidywane użycie, właściwy kanon i dokument, którego nadal brakuje. Status kościelny wydania to inne pytanie niż prawo do skopiowania, tłumaczenia lub publicznego udostępnienia pliku.
 
+<a id="aprobata-przekladu-i-zgodnosc-wznowienia"></a>
+
+### 5.24. Aprobata tekstu i przekładu a potwierdzenie zgodności wznowienia
+
+[CCEO, kan. 657–659](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) odróżnia aprobatę tekstów liturgicznych, aprobatę tłumaczenia przeznaczonego do liturgii i potwierdzenie zgodności przedruku z wydaniem zatwierdzonym. W Kościele patriarchalnym kan. 657 §1 powierza aprobatę tekstów liturgicznych patriarsze za zgodą synodu biskupów danego Kościoła i po uprzednim rozpoznaniu (*recognitio*) przez Stolicę Apostolską. W metropolitalnym Kościele *sui iuris* odpowiednio działa metropolita za zgodą rady hierarchów, również po uprzednim *recognitio*. W pozostałych Kościołach właściwa jest Stolica Apostolska, a w określonych przez nią granicach również właściwi biskupi i ich prawnie ustanowione zgromadzenia. Przy przekładach do liturgii §2 wskazuje te same władze, lecz w wypadku Kościołów patriarchalnych i metropolitalnych wymienia przedłożenie relacji Stolicy Apostolskiej. Nie utożsamiaj automatycznie tych dwóch procedur.
+
+Przy ponownym wydaniu księgi, jej zatwierdzonego przekładu liturgicznego lub części kan. 657 §3 wymaga stwierdzenia zgodności z wydaniem zatwierdzonym przez poświadczenie właściwego hierarchy miejsca w rozumieniu kan. 662 §1. Nie używaj poświadczenia przedruku jako zastępczej aprobaty nowego, zmienionego tekstu. Przy zmianie tekstów liturgicznych §4 odsyła do kan. 40 §1. Na zajęciach odróżnij też kan. 658 (aprobata katechizmów, szkolnych tekstów katechetycznych i ich przekładów; także innych książek o wierze lub obyczajach, jeśli stanowią podstawę katechezy) od kan. 659 (zalecenie co najmniej licencji dla pism objaśniających wiarę lub obyczaje, z zachowaniem surowszych przepisów instytutów życia konsekrowanego). Przykłady poniżej są fikcyjne; przed zastosowaniem konkretnego przepisu sprawdza się również prawo partykularne i dokumenty określające kompetencję.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| ATP1 | W Kościele patriarchalnym redakcja przedstawia nowy tekst liturgiczny oraz opracowany na jego podstawie przekład do liturgii. | Prowadź dwie odrębne ścieżki dowodowe: tekst według §1, przekład według §2. Sprawdź, kto zatwierdza i jaki etap dotyczy Stolicy Apostolskiej. |
+| ATP2 | Wznowienie zatwierdzonej księgi ma nową okładkę; redakcja twierdzi, że nie zmieniła tekstu. | Zweryfikuj zgodność z dokładnym wydaniem zatwierdzonym i poświadczenie według §3. Sama deklaracja redakcji nie jest poświadczeniem. |
+| ATP3 | W wydaniu opisanym jako przedruk redaktor zmienił słowa modlitwy liturgicznej. | Odnotuj różnicę. Nie poświadczaj zgodności bez porównania i nie korzystaj automatycznie z trybu przedruku; sprawdź §4 i dalsze wymagania. |
+| ATP4 | W szkole książka o wierze ma stać się podstawą katechezy zamiast dodatkową lekturą. | Zmieniła się funkcja publikacji. Sprawdź wymóg aprobaty z kan. 658 §2, zamiast poprzestać na ogólnym zaleceniu z kan. 659. |
+
+**Ćwiczenie:** uzupełnij [kartę aprobaty i wznowień (CSV)](assets/02_07_karta_aprobaty_i_wznowien.csv). Oddziel opis planowanego użycia, wersję tekstu, właściwy kanon, podmiot i dokument. Uzasadnij, dlaczego dowód dla oryginału, przekładu i przedruku nie jest w każdym przypadku tym samym dowodem.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
