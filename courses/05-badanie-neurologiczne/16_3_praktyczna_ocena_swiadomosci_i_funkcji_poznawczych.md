@@ -272,6 +272,23 @@ W przekazaniu wskaż **ostatni znany stan wyjściowy, pierwszą zauważoną zmia
 
 **Ćwiczenie:** dla każdej sytuacji uzupełnij [kartę CSV](materialy/16_3_karta_zmiany_funkcjonowania_adaptacyjnego.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_funkcjonowanie_adaptacyjne.gift). W ZFA2 podaj, czego potrzeba do oceny przyczyny. W ZFA3 zaproponuj porównanie w możliwie równoważnych warunkach, nie odtwarzanie formalnej punktacji. Rozmowa i karty służą nauce dokumentacji, nie rozpoznawaniu otępienia. Zasady oceny nagłej zmiany z §4.2.9 nadal obowiązują.
 
+<a id="obrazowanie-strukturalne-a-dalsze-badania"></a>
+
+#### 4.2.11. Obrazowanie strukturalne a dalsze badania: jakie pytanie pozostaje otwarte?
+
+**Cel:** odróżnij cel obrazowania strukturalnego od warunków rozważenia dalszych badań służących ustaleniu podtypu otępienia. W brytyjskim [NICE NG97, pkt 1.2.13–1.2.14 i 1.2.17](https://www.nice.org.uk/guidance/ng97/chapter/recommendations) [6] obrazowanie strukturalne wspiera poszukiwanie odwracalnych przyczyn i różnicowanie podtypów. Wskazany wyjątek dotyczy sytuacji, w której otępienie jest już dobrze ustalone **i** podtyp jest jasny. To inne pytanie niż to, czy wykonać dodatkowe badanie ukierunkowane na podtyp.
+
+Przy dalszym różnicowaniu według pkt 1.2.14 zapisz osobno: **czy wynik mógłby pomóc ustalić podtyp** oraz **czy ustalenie podtypu mogłoby zmienić postępowanie**. Dopiero potwierdzenie obu przesłanek uzasadnia rozważenie dalszego badania w opisanej ścieżce; nie wybiera za zespół konkretnego testu. Przy braku informacji zapisz „nie ustalono”, a nie „nie ma wskazań”. Sam wynik TK albo MR nie wystarcza do wykluczenia choroby Alzheimera (pkt 1.2.17). Materiał opisuje ramę brytyjskich wytycznych i nie zastępuje decyzji klinicznej ani polskich procedur.
+
+| Karta | Fikcyjna sytuacja | Co można przekazać |
+| --- | --- | --- |
+| CDB1 | Zespół potwierdził pogorszenie funkcji, ale nie zakończył oceny przyczyn i nie ustalił podtypu. | Zapisz osobno nierozstrzygnięte pytanie o strukturalną przyczynę i pytanie o podtyp. Nie traktuj punktacji jako odpowiedzi na oba. |
+| CDB2 | Zespół podał, że badanie może różnicować dwa podtypy. Nie opisano jednak, jaka decyzja zależy od wyniku. | Pierwsza przesłanka jest opisana; wpływ rozpoznania podtypu na postępowanie nie jest ustalony. |
+| CDB3 | Zespół określił dwa możliwe podtypy i wskazał decyzję, która zmieni się zależnie od różnicowania. | Przekaż obie przesłanki do oceny specjalistycznej. Karta nie wskazuje rodzaju badania ani nie rozstrzyga podtypu. |
+| CDB4 | W notatce wpisano „nie potwierdzono charakterystycznych zmian w badaniu MR”, po czym ktoś dopisał „wykluczono chorobę Alzheimera”. | Rozdziel opis obrazowania od wniosku diagnostycznego; ten pojedynczy wynik nie uzasadnia dopisku. |
+
+**Ćwiczenie:** uzupełnij [kartę przypadków CSV](materialy/16_3_karta_celu_dalszych_badan.csv) i rozwiąż [dwa pytania GIFT](question-bank/16_3_cel_dalszych_badan.gift). Dla CDB2 wskaż pytanie do zespołu o możliwy wpływ wyniku. Dla CDB4 przepisz opis bez nieuprawnionego wniosku. To zadanie uczy komunikacji i dokumentacji, nie kwalifikacji do badania.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.

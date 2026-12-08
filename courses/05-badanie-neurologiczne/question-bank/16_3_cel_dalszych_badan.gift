@@ -1,0 +1,11 @@
+::NEURO16_3_CDB01::Jakiego warunku brakuje, gdy dalsze badanie mogłoby rozróżnić podtypy, ale nie opisano wpływu na opiekę? {
+=Ustalenia, czy wiedza o podtypie zmieni postępowanie.#Tak. W NG97 pkt 1.2.14 są dwie odrębne przesłanki.
+~Potwierdzenia, że badanie jest nowsze niż poprzednie.#Nie. Sama kolejność w czasie nie odpowiada na pytanie o postępowanie.
+~Zastąpienia oceny klinicznej krótkim wynikiem przesiewowym.#Nie. Punktacja nie rozwiązuje tego pytania.
+}
+
+::NEURO16_3_CDB02::Co zapisać, gdy opis MR nie potwierdza zmian charakterystycznych dla choroby Alzheimera? {
+=Zapisz wynik obrazowania i zaznacz, że sam nie wyklucza choroby Alzheimera.#Tak. To odrębne poziomy wnioskowania.
+~Potwierdza to pewne wykluczenie choroby Alzheimera.#Nie. Pojedynczy wynik MR nie rozstrzyga wykluczenia.
+~Sam opis wskazuje inny pewny podtyp otępienia.#Nie. Nie przypisuj podtypu bez weryfikacji specjalistycznej.
+}

@@ -1,0 +1,5 @@
+id;obserwacja;pytanie;granica
+CDB1;Potwierdzono pogorszenie, przyczyna i podtyp pozostają niejasne;Jakie pytania dotyczą struktury, a jakie podtypu;Punktacja nie zastępuje oceny przyczyn
+CDB2;Badanie może rozróżnić podtypy;Co zmieni wynik w postępowaniu;Druga przesłanka niepotwierdzona
+CDB3;Możliwe różnicowanie i wskazana decyzja zależna od podtypu;Czy zespół uznaje obie przesłanki za spełnione;Nie wybieraj rodzaju testu na podstawie karty
+CDB4;MR nie potwierdził zmian charakterystycznych;Jak zapisano wynik obrazowania i czego nie rozstrzyga;Sam MR nie wyklucza choroby Alzheimera

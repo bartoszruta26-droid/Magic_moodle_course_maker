@@ -1238,6 +1238,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - [Pamięć epizodyczna słowna a podtyp](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#pamiec-epizodyczna-a-podtyp) · [Karta CSV](materialy/16_3_karta_pamieci_epizodycznej.csv) · [Pytania GIFT](question-bank/16_3_pamiec_epizodyczna.gift)
 - [Tempo pogorszenia i ścieżka oceny](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#tempo-pogorszenia-i-sciezka-neurologiczna) · [Karta CSV](materialy/16_3_karta_tempa_pogorszenia.csv) · [Pytania GIFT](question-bank/16_3_tempo_pogorszenia.gift)
 - [Zmiana funkcjonowania adaptacyjnego](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#niepelnosprawnosc-intelektualna-zmiana-adaptacyjna) · [Karta CSV](materialy/16_3_karta_zmiany_funkcjonowania_adaptacyjnego.csv) · [Pytania GIFT](question-bank/16_3_funkcjonowanie_adaptacyjne.gift)
+- [Obrazowanie a dalsze badania](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#obrazowanie-strukturalne-a-dalsze-badania) · [Karta CSV](materialy/16_3_karta_celu_dalszych_badan.csv) · [Pytania GIFT](question-bank/16_3_cel_dalszych_badan.gift)
 - [Brak słów w zapisie nie oznacza V1](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#857-brak-słów-w-zapisie-nie-oznacza-v1) · [Karta CSV](materialy/16_3_karta_zapisu_odpowiedzi_slownej_gcs.csv)
 - [Brak ruchu nie zawsze oznacza M1](16_3_praktyczna_ocena_swiadomosci_i_funkcji_poznawczych.md#858-brak-ruchu-nie-zawsze-oznacza-m1) · [Karta CSV](materialy/16_3_karta_nieocenialnej_odpowiedzi_ruchowej.csv)
 
