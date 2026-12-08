@@ -1124,6 +1124,25 @@ W karcie odnotuj wcześniejszy zapis, zmianę i podane uzasadnienie. Jeżeli rap
 
 **Źródło metodyczne:** Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ. 2021;372:n71. doi:10.1136/bmj.n71. [Lista kontrolna PRISMA 2020, s. 2, pozycje 24a–c i 27](https://www.prisma-statement.org/s/PRISMA_2020_checklist-ab3g.pdf#page=2) (sprawdzono 8 grudnia 2026 r.).
 
+<a id="brak-wynikow-a-pewnosc-dowodow"></a>
+
+### 1.7.49.5. Ryzyko błędu z powodu brakujących wyników a pewność dowodów
+
+**Cel ćwiczenia:** napisz osobno, co wiadomo o brakujących wynikach w konkretnej syntezie i co wiadomo o pewności dowodów dla ocenianego wyniku. W PRISMA 2020 punkt **21** dotyczy przedstawienia wyników oceny ryzyka błędu spowodowanego brakującymi wynikami dla każdej ocenianej syntezy. Punkt **22** dotyczy podania ocen pewności dowodów dla poszczególnych ocenianych wyników. Punkty **14 i 15** odpowiadają tym pytaniom w opisie metod. PRISMA określa, co raportować; nie nadaje poziomu pewności i nie nakazuje uzyskać identycznej oceny we wszystkich syntezach.
+
+Najpierw nazwij wynik, porównanie i okno obserwacji. W kolumnie „21” zaznacz, czy autorzy ocenili możliwość selektywnego niepublikowania badań lub nieujawniania ich wyników. W kolumnie „22” zanotuj, czy podali ocenę pewności i jej uzasadnienie. Brak wyniku konkretnej osoby w badaniu nie oznacza sam przez się wybiórczego raportowania całego wyniku badania w syntezie. Niskie ryzyko wynikające z brakujących wyników nie wyklucza obniżenia pewności z innych powodów, np. z powodu szerokiego przedziału. Nie przypisuj autorom oceny, której nie opublikowali.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| RBP-01 | W dwóch rejestrach zapowiedziano ocenę przerwań po 12 tygodniach; zgodnych wyników nie odnaleziono. Autorzy ocenili wysokie ryzyko błędu z tego powodu; nie podali poziomu pewności dowodów. | Ocena 21 jest dostępna; oceny 22 nie można odtworzyć z samej oceny 21. |
+| RBP-02 | Autorzy ocenili niskie ryzyko błędu z powodu brakujących wyników. W podsumowaniu wskazali niską pewność dla sprawności po sześciu miesiącach i uzasadnili ją nieprecyzyjnością. | Obie oceny zapisujemy osobno. Nie są sprzeczne. |
+| RBP-03 | Dla bólu po czterech tygodniach podano umiarkowaną pewność. W tabeli błędu z powodu brakujących wyników jest tylko synteza bólu po 12 tygodniach. | Oceny 21 dla 12 tygodni nie przenosimy na cztery tygodnie; ocena 22 dotyczy czterech tygodni. |
+| RBP-04 | Raport opisuje odpływ uczestników w dwóch badaniach, ale nie opisuje oceny wybiórczego braku wyników na poziomie syntezy. | Odpływ jest informacją o badaniach, nie potwierdzeniem wykonania oceny 21. |
+
+**Praca własna:** [pobierz kartę RBP (CSV)](media/1_7_karta_ryzyka_braku_wynikow_i_pewnosci.csv). Dla RBP-01 zaproponuj jedno publiczne źródło dokumentacji, w którym można poszukać brakujących wyników. Dla RBP-02 wyjaśnij w dwóch zdaniach, dlaczego kompletność raportów nie zawęża automatycznie przedziału efektu. Przykłady nie dotyczą żadnej metody leczenia; nie służą podejmowaniu decyzji klinicznych.
+
+**Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [doi:10.1136/bmj.n160](https://www.bmj.com/content/372/bmj.n160), pozycje 14–15 i 21–22 (sprawdzono 8 grudnia 2026 r.).
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?

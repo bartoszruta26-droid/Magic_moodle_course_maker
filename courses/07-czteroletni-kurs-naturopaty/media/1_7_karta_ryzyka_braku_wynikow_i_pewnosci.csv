@@ -1,0 +1,5 @@
+id;wynik_i_czas;ocena_brakujacych_wynikow_21;ocena_pewnosci_22;wniosek
+RBP-01;Przerwania po 12 tygodniach;Podano wysokie ryzyko po porównaniu z rejestrami;Nie podano;Nie przypisuj poziomu pewności z jednej oceny ryzyka
+RBP-02;Sprawność po sześciu miesiącach;Podano niskie ryzyko;Niska pewność z powodu nieprecyzyjności;Dwie oceny mogą być różne
+RBP-03;Ból po czterech tygodniach;Podano tylko dla 12 tygodni;Umiarkowana dla czterech tygodni;Nie przenoś ocen między horyzontami
+RBP-04;Wynik syntezy opisany bez osobnej tabeli;Raport podaje jedynie odpływ w badaniach;Brak informacji w przykładzie;Odpływ uczestników nie dokumentuje oceny na poziomie syntezy
