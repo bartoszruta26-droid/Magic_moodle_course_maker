@@ -303,6 +303,22 @@ Wynik może być także zmieniony przez:
 
 Glukometr służy do monitorowania i podejmowania określonych decyzji w opiece nad pacjentem, ale wynik urządzenia przyłóżkowego nie powinien być bezkrytycznie traktowany jako laboratoryjne kryterium rozpoznania cukrzycy.
 
+
+<a id="probka-glukozy-przez-czas"></a>
+
+#### 3.8.1. Dla glukozy czas pobrania i czas oddzielenia osocza to różne dane
+
+[Zalecenia laboratoryjne AACC/ADA, część „Glucose”](https://pmc.ncbi.nlm.nih.gov/articles/PMC10516260/) (poz. 3) opisują ubytek glukozy z próbki wskutek glikolizy prowadzonej przez komórki po pobraniu. Wskazują, że sam fluorek sodu nie zapewnia natychmiastowego zahamowania glikolizy. Nie należy jednak korygować indywidualnego wyniku przez doliczenie średniego ubytku z publikacji. Należy odróżnić warunki pobrania, stabilizacji lub rozdzielenia próbki od godziny raportowania.
+
+| Karta | Fikcyjna sytuacja | Co wynika z dokumentacji |
+| --- | --- | --- |
+| PGL1 | Próbkę pobrano punktualnie w przewidzianej minucie OGTT, ale opis podaje opóźnione oddzielenie osocza bez informacji o stabilizacji. | Termin pobrania jest udokumentowany, lecz nie potwierdza jakości przedanalitycznej. Wynik może być zaniżony; z notatki nie da się ustalić o ile. |
+| PGL2 | Wpis „probówka z fluorkiem” jest jedyną informacją o postępowaniu z próbką. | Nie utożsamiaj obecności fluorku z natychmiastową ochroną. Ustal skład dodatku i oś czasu zgodnie z dokumentacją laboratorium. |
+| PGL3 | Wynik zatwierdzono nazajutrz; laboratorium udokumentowało wcześniejsze oddzielenie osocza zgodnie ze swoją procedurą. | Późne zatwierdzenie nie dowodzi opóźnionego rozdzielenia. Zachowaj osobne znaczniki czasu i nie wnioskuj o całej jakości z jednej daty. |
+| PGL4 | W dwóch raportach uzyskano tę samą liczbę. Tylko jeden z nich zawiera informację o materiale, dodatku i czasie stabilizacji. | Nie opisuj obu próbek jako równie dobrze udokumentowanych. W drugim raporcie pozostaw brak potwierdzenia warunków, nie domyślaj się ubytku. |
+
+**Ćwiczenie:** uzupełnij [kartę jakości próbki glukozy (CSV)](materialy/4_3_karta_przedanalityki_glukozy.csv). Zaznacz, czego zapis dowodzi, czego nie i co wyjaśnić z laboratorium. Są to przykłady dydaktyczne, bez zaleceń leczenia, nowych progów czy instrukcji pobierania krwi. Należy uwzględniać procedury właściwej pracowni.
+
 ## 4. Profil lipidowy i lipoproteiny
 
 ### 4.1. Znaczenie profilu lipidowego

@@ -466,7 +466,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 ### 4.3. Diagnostyka metaboliczna
 - Glukoza na czczo
 - Glukoza przygodna
-- Doustny test tolerancji glukozy (OGTT) · [Weryfikacja czasu pobrania w OGTT](4_3_diagnostyka_metaboliczna.md#331-etykieta-120-min-nie-zastępuje-udokumentowanej-godziny-pobrania) · [Karty CSV](materialy/4_3_karta_zegara_ogtt.csv)
+- Doustny test tolerancji glukozy (OGTT) · [Weryfikacja czasu pobrania w OGTT](4_3_diagnostyka_metaboliczna.md#331-etykieta-120-min-nie-zastępuje-udokumentowanej-godziny-pobrania) · [Karty CSV](materialy/4_3_karta_zegara_ogtt.csv) · [Warunki próbki glukozy](4_3_diagnostyka_metaboliczna.md#probka-glukozy-przez-czas) · [Karta CSV](materialy/4_3_karta_przedanalityki_glukozy.csv)
 - [Dwa testy i potwierdzenie w diagnostyce glikemii](4_3_diagnostyka_metaboliczna.md#341-dwa-testy-dwa-progi-jak-zapisać-rozbieżność) · [Karty CSV](materialy/4_3_karta_zgodnosci_testow_glikemii.csv)
 - Hemoglobina glikowana (HbA1c)
 - Fruktozamina i albumina glikowana

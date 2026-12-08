@@ -1,0 +1,5 @@
+id,zapis_fikcyjny,co_sprawdzic,wniosek_czytelnika
+PGL1,Punktualne pobranie z opóźnionym oddzieleniem osocza,Pobranie i stabilizacja osobno,
+PGL2,Tylko adnotacja o fluorku,Skład dodatku i udokumentowany czas,
+PGL3,Późne zatwierdzenie przy wcześniejszym oddzieleniu,Trzy zdarzenia na osi czasu bez domysłów,
+PGL4,Identyczna liczba przy różnej kompletności dokumentacji,Porównywalność dowodów a wartość liczbowa,
