@@ -1,0 +1,5 @@
+id;zapis_w_metodach;zapis_w_wynikach;co_sprawdzic
+MRY1;wersja_domeny_regula_role;podsumowanie_bez_rozbicia;Wyniki przypisane poszczególnym badaniom i domenom
+MRY2;wersja_i_adaptacja_nieopisane;oceny_i_uzasadnienia_przy_badaniach;Wersja narzędzia i powód pominięcia domeny
+MRY3;ocena_poszczegolnych_wynikow;dwie_oceny_w_roznych_terminach;Zachowaj czas pomiaru oraz uzasadnienie każdej oceny
+MRY4;program_wyszukuje_ludzie_oceniaja;nie_dotyczy_przykladu;Sposób walidacji programu i osobny zapis decyzji ludzi

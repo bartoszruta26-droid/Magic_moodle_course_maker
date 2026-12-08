@@ -1238,6 +1238,27 @@ Zaznacz różnicę między drugim głosem oddanym przed poznaniem pierwszej decy
 
 **Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Pełny tekst](https://www.bmj.com/content/372/bmj.n160), pozycja 10b (sprawdzono 8 grudnia 2026 r.).
 
+<a id="metoda-i-wyniki-oceny-ryzyka-bledu"></a>
+
+### 1.7.49.11. Metoda oceny ryzyka błędu nie zastępuje jej wyników
+
+**Cel:** sprawdź, czy przegląd pozwala zarówno odtworzyć sposób oceniania, jak i ustalić, jakie zastrzeżenia dotyczą poszczególnych badań. [PRISMA 2020, poz. 11 i 18](https://www.bmj.com/content/372/bmj.n160) rozdziela opis metody od przedstawienia ocen. To wytyczne raportowania, a nie narzędzie do wydania oceny.
+
+- **Metoda (11):** nazwa i wersja narzędzia, oceniane domeny, ewentualne modyfikacje i reguła oceny ogólnej, jeżeli ją stosowano. Dopisz, kto oceniał i jak rozwiązywano różnice. Przy automatyzacji ustal, który etap obejmowała i jak oceniono jej działanie.
+- **Wyniki (18):** poszukaj ocen, które można przypisać do każdego włączonego badania, oraz domen i uzasadnień pozwalających zrozumieć ocenę. Jeżeli narzędzie stosowano do poszczególnych wyników badania, zachowaj także identyfikator takiego wyniku i jego czas pomiaru.
+- **Granica wniosku:** nie zamieniaj jednej ogólnej noty „jakość 7/10” na ocenę konkretnej domeny. Brak zapisu o metodzie nie dowodzi, że oceny w ogóle nie wykonano.
+
+| Karta | Fikcyjna dokumentacja | Co można zweryfikować? |
+| --- | --- | --- |
+| MRY1 | W metodach podano wersję narzędzia, domeny, regułę oceny ogólnej i role zespołu. W wynikach jest tylko „5 z 8 badań z zastrzeżeniami”. | Jest opis metody, ale nie wiadomo, które badania i domeny dotyczą tych pięciu ocen. |
+| MRY2 | Tabela pokazuje oceny i uzasadnienia przy każdym badaniu. Autorzy nie podali wersji narzędzia ani nie wyjaśnili pominięcia jednej domeny. | Wyniki można przypisać do badań; metoda nie pozwala ustalić wersji i sposobu adaptacji narzędzia. |
+| MRY3 | W jednym badaniu wynik sprawności po sześciu tygodniach oceniono inaczej niż ten sam wynik po sześciu miesiącach. Oba wpisy mają osobne uzasadnienie. | Zachowaj obie oceny z czasem pomiaru. Nie przenoś oceny z wcześniejszego wyniku na późniejszy. |
+| MRY4 | Program wyszukiwał fragmenty raportów. Dwie osoby oceniały domeny na podstawie raportów. Nie opisano jednak sprawdzenia, czy program pomijał istotne fragmenty. | Program wspierał wyszukiwanie, a nie wydawał ocen. Brak opisu walidacji nie dowodzi, że program popełnił błąd. |
+
+**Praca własna:** [uzupełnij kartę MRY (CSV)](media/1_7_karta_metody_oceny_ryzyka_bledu.csv). W MRY1 wskaż brakującą informację w wynikach, a w MRY4 zapisz osobno rolę programu, rolę ludzi i nieudokumentowaną kontrolę. Nie oceniaj na tej podstawie skuteczności ani bezpieczeństwa konkretnej interwencji.
+
+**Źródło metodyczne:** Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. [Pełny tekst](https://www.bmj.com/content/372/bmj.n160), pozycje 11 i 18 (sprawdzono 8 grudnia 2026 r.).
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
