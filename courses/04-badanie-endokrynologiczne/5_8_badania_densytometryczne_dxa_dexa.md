@@ -1078,6 +1078,21 @@ Raport kontrolny powinien ponadto zawierać:
 - opis nowych artefaktów lub zmian anatomicznych;
 - zalecenie dotyczące kolejnego pomiaru.
 
+<a id="dxa-badanie-wyjsciowe-a-ostatnia-kontrola"></a>
+
+#### 19.2.1. Badanie wyjściowe i ostatnia kontrola to różne punkty odniesienia
+
+**Cel:** rozpoznać, którą datę i który region zainteresowania (ROI) wykorzystano w porównaniu. [ISCD, stanowiska dla dorosłych z 2023 r., „Follow-Up DXA Report”](https://iscd.org/official-positions-2023/) wskazuje na konieczność podania wcześniejszego badania, porównywanego ROI, lokalnej najmniejszej istotnej zmiany (LSC) i informacji o porównywalności badań z innych aparatów. Dwie różnice wyprowadzone z różnych dat mogą mieć inne znaki bez sprzeczności. Nie przesądzaj znaczenia klinicznego na podstawie znaku ani nie wybieraj daty wstecz tak, aby wzmocnić oczekiwany wniosek.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| PRO1 | Porównywalne wyniki całego lewego biodra: wyjściowo 0,780, na poprzedniej kontroli 0,820, teraz 0,810 g/cm². | Względem badania wyjściowego: +0,030 g/cm²; względem poprzedniej kontroli: −0,010 g/cm². Podaj oba okresy; bez właściwej LSC nie nazywaj różnic istotnymi. |
+| PRO2 | W podsumowaniu jest „+3%” bez wskazania daty lub pomiaru, od którego policzono procent. | Brak punktu odniesienia. Poszukaj daty, ROI i wartości bazowej w pełnym raporcie; nie zakładaj ostatniego badania. |
+| PRO3 | Ostatnia wizyta odbyła się na innym aparacie, bez udokumentowanej kalibracji krzyżowej; starszy raport dotyczy obecnego aparatu. | Sama kolejność dat nie zapewnia porównywalności. Zweryfikuj, czy jest ważne porównanie ze starszym badaniem, i nazwij wybrany okres. |
+| PRO4 | Bieżący opis odnosi lewe całe biodro do starszej lewej strony. W skróconej tabeli poprzedni pomiar prawej strony jest bliższy datą. | Nie zamieniaj strony, by użyć nowszej daty. Zachowaj dokładną stronę i ROI oraz opisz ewentualne braki. |
+
+**Ćwiczenie:** uzupełnij [kartę punktu odniesienia DXA (CSV)](materialy/5_8_karta_punktu_odniesienia_dxa.csv). Odczytaj okres, aparat, ROI i stronę, potem podaj różnicę w g/cm². Jeśli podajesz procent, użyj BMD z wybranej daty w mianowniku i zapisz tę datę obok wartości. To ćwiczenie z lektury raportu; nie wyznacza rozpoznania ani terminu badania.
+
 ### 19.3. Przykładowy szablon raportu
 
 **Dane badania**

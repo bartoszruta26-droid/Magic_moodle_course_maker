@@ -1,0 +1,5 @@
+id,sytuacja_fikcyjna,oczekiwany_odczyt,odpowiedz_uczestnika
+"PRO1","Porównywalne wyniki całego lewego biodra: wyjściowo 0,780, na poprzedniej kontroli 0,820, teraz 0,810 g/cm².","Względem badania wyjściowego: +0,030 g/cm²; względem poprzedniej kontroli: −0,010 g/cm². Podaj oba okresy; bez właściwej LSC nie nazywaj różnic istotnymi.",""
+"PRO2","W podsumowaniu jest „+3%” bez wskazania daty lub pomiaru, od którego policzono procent.","Brak punktu odniesienia. Poszukaj daty, ROI i wartości bazowej w pełnym raporcie; nie zakładaj ostatniego badania.",""
+"PRO3","Ostatnia wizyta odbyła się na innym aparacie, bez udokumentowanej kalibracji krzyżowej; starszy raport dotyczy obecnego aparatu.","Sama kolejność dat nie zapewnia porównywalności. Zweryfikuj, czy jest ważne porównanie ze starszym badaniem, i nazwij wybrany okres.",""
+"PRO4","Bieżący opis odnosi lewe całe biodro do starszej lewej strony. W skróconej tabeli poprzedni pomiar prawej strony jest bliższy datą.","Nie zamieniaj strony, by użyć nowszej daty. Zachowaj dokładną stronę i ROI oraz opisz ewentualne braki.",""
