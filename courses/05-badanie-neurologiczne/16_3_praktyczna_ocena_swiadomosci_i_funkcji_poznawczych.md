@@ -485,6 +485,21 @@ W [karcie języków rozmowy (CSV)](materialy/16_3_karta_jezykow_rozmowy.csv) uzu
 
 **Ćwiczenie:** [karta STN (CSV)](materialy/16_3_karta_potwierdzania_odpowiedzi.csv) i [dwa pytania GIFT](question-bank/16_3_potwierdzanie_odpowiedzi.gift). W STN2 zapisz osobno to, co usłyszano, co wskazano i co pozostaje nieustalone. Nie uznawaj jednej zgodnej pary odpowiedzi za dowód globalnej sprawności poznawczej ani za ocenę zdolności do wyrażenia świadomej zgody. To nie jest instrukcja punktowania i nie odkłada pilnej oceny przy nagłej zmianie. Źródła z USA i Wielkiej Brytanii sprawdzono 8 XII 2026; nie definiują polskiego zakresu uprawnień.
 
+<a id="powtorzenie-a-samodzielna-wypowiedz"></a>
+
+#### 5.2.6. Powtórzenie słowa a samodzielna wypowiedź
+
+**Cel:** nazwij, jakiego działania dotyczy obserwacja: samodzielnego nazwania, powtórzenia po wzorze, rozumienia wypowiedzi czy odpowiedzi spontanicznej. [Portal ASHA: *Aphasia*, część „Assessment — Language”](https://www.asha.org/practice-portal/clinical-topics/aphasia/) [8] opisuje te sprawności osobno. W zapisie zaznacz, czy wzór był dostępny przed reakcją oraz czy rzeczywiście próbowano sprawdzić rozumienie. Nie zmieniaj reguł żadnego narzędzia standaryzowanego na podstawie tych scenek.
+
+| Karta | Fikcyjna sytuacja | Zapis i granica wniosku |
+|---|---|---|
+| PSN1 | Na widok kubka osoba nie podaje nazwy. Po usłyszeniu słowa «kubek» powtarza je wyraźnie. | Zapisz oddzielnie brak samodzielnej nazwy i udane powtórzenie po wzorze. Nie zaliczaj powtórzenia jako tworzenia nazwy. |
+| PSN2 | Osoba powtarza zdanie «Proszę wskazać drzwi», ale nie wskazuje drzwi. Nie oceniono, czy może wygodnie wykonać ruch. | Poprawne powtórzenie nie rozstrzyga o rozumieniu, a brak wskazania nie rozstrzyga o jego braku. Zapisz oba fakty oraz nieustaloną dostępność ruchu. |
+| PSN3 | Osoba przepisuje etykietę «okno» z karty. Nie sprawdzono odczytania etykiety ani wyboru odpowiadającego obrazka. | Udokumentuj przepisanie widocznego wzoru. Nie przypisuj mu potwierdzenia rozumienia pisanego wyrazu ani samodzielnego doboru słowa. |
+| PSN4 | Osoba spontanicznie mówi «zimno», a później nie powtarza zdania podanego przez prowadzącego. | Odnotuj spontaniczny komunikat niezależnie od próby powtórzenia. Nie sprowadzaj obu obserwacji do jednego określenia „mowa zachowana” lub „mowa nieobecna”. |
+
+**Ćwiczenie:** [karta PSN (CSV)](materialy/16_3_karta_powtorzenia_i_nazywania.csv) i [dwa pytania GIFT](question-bank/16_3_powtorzenie_i_nazywanie.gift). Dla PSN1 zapisz dwie obserwacje w kolejności prób. W PSN2 odróżnij wynik powtórzenia od przeszkody, której nie oceniono. W PSN3 powiedz, jakie dodatkowe informacje byłyby potrzebne do odrębnego opisu rozumienia, bez przedstawiania ich jako już zbadanych. To ćwiczenie dokumentacyjne, nie rozpoznanie afazji, ocena zdolności do decyzji ani instrukcja postępowania w nagłym stanie. Źródło ASHA (USA) sprawdzono 8 XII 2026; nie definiuje polskiego zakresu uprawnień.
+
 ## 6. Stacja łączona: dokumentacja i przekazanie oceny
 
 ### 6.1. Założenia i przebieg

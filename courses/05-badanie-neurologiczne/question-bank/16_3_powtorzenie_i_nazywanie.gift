@@ -1,0 +1,11 @@
+::NEURO_16_3_PSN_01 Powtórzenie po wzorze::Osoba nie nazwała kubka samodzielnie. Powtórzyła poprawnie nazwę podaną przez prowadzącego. Jak to zapisać? {
+=Samodzielna nazwa nie padła. Powtórzenie po wzorze było poprawne.#To dwie różne obserwacje z tego samego spotkania.
+~Samodzielne nazywanie potwierdzone.#Podanie wzoru zmieniło zadanie.
+~Brak jakiejkolwiek odpowiedzi słownej.#W drugiej próbie odpowiedź słowna padła.
+}
+
+::NEURO_16_3_PSN_02 Powtórzenie a rozumienie::Osoba powtórzyła krótkie polecenie, ale go nie wykonała. Nie oceniono dostępności ruchu. Co wynika z opisu? {
+=Potwierdzono powtórzenie. Rozumienie i możliwość wykonania ruchu pozostają nieustalone.#Nie wolno przypisać obu wynikom tej samej interpretacji.
+~Poprawne powtórzenie dowodzi rozumienia całego polecenia.#Powtórzenie nie jest niezależną próbą rozumienia.
+~Brak wykonania dowodzi braku rozumienia.#Opis nie pozwala wykluczyć problemu z wykonaniem ruchu.
+}
