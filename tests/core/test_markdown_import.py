@@ -1213,3 +1213,24 @@ def test_numbered_lesson_at_wrong_outline_level_without_title_is_not_omitted(tmp
     with pytest.raises(MarkdownImportError, match=r"Wiersz 5: temat 1[.]2 wymaga nagłówka H3 i tytułu"):
         import_markdown_course(source, target)
     assert not target.exists()
+
+@pytest.mark.parametrize("heading", ["# Moduł 2.", "### **Moduł 2**", "Moduł 2.\n========"])
+def test_numbered_module_at_wrong_outline_level_without_title_is_not_omitted(tmp_path, heading):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Pierwszy\n\n### 1.1. Lekcja\n\n" + heading + "\n",
+        encoding="utf-8",
+    )
+    target = tmp_path / "must-not-export"
+    with pytest.raises(MarkdownImportError, match=r"Wiersz 5: moduł 2 wymaga nagłówka H2 i tytułu"):
+        import_markdown_course(source, target)
+    assert not target.exists()
+
+
+def test_number_only_module_label_in_lesson_prose_is_not_a_module(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Pierwszy\n\n### 1.1. Lekcja\n\n#### Moduł 2.\n\nTekst.\n",
+        encoding="utf-8",
+    )
+    assert [module.number for module in parse_outline(source)] == [1]

@@ -187,16 +187,18 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
     inside_topic = False
 
     for index, tag, title in _top_level_headings(outline):
-        if tag == "h2":
-            module_id_only = MODULE_ID_ONLY_RE.fullmatch(title)
-            if module_id_only:
-                raise MarkdownImportError(
-                    f"Wiersz {index + 1}: moduł {module_id_only.group(1)} nie ma tytułu."
-                )
-
-        # A leading H1 can be the document title. Once a real module has
-        # started the outline, diagnose later numbered modules marked as H1.
+        # A leading H1 can be the document title. Lower headings inside
+        # a lesson can be prose rather than part of the course outline.
         module_heading = tag in TOPIC_HEADING_TAGS or (tag == "h1" and bool(modules))
+        is_nested_prose = tag in {"h4", "h5", "h6"} and inside_topic
+        module_id_only = MODULE_ID_ONLY_RE.fullmatch(title) if module_heading else None
+        if module_id_only and not is_nested_prose:
+            number = module_id_only.group(1)
+            if tag != "h2":
+                raise MarkdownImportError(
+                    f"Wiersz {index + 1}: moduł {number} wymaga nagłówka H2 i tytułu."
+                )
+            raise MarkdownImportError(f"Wiersz {index + 1}: moduł {number} nie ma tytułu.")
         module_match = MODULE_RE.match(title) if module_heading else None
         if module_match:
             if tag in {"h4", "h5", "h6"} and inside_topic:
@@ -222,7 +224,6 @@ def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[
         # A lesson placeholder at the correct level is not ordinary prose:
         # otherwise its matching source file can silently be left out.
         if current_module is not None:
-            is_nested_prose = tag in {"h4", "h5", "h6"} and inside_topic
             topic_id_only = TOPIC_ID_ONLY_RE.fullmatch(title)
             if topic_id_only and not is_nested_prose:
                 number = topic_id_only.group(1)
