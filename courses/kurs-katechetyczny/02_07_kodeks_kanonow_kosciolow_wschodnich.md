@@ -608,6 +608,23 @@ W kan. 671 §1 zasadą jest udzielanie i przyjmowanie sakramentów w obrębie ko
 
 **Ćwiczenie:** uzupełnij [kartę udziału i ksiąg liturgicznych (CSV)](assets/02_07_karta_udzialu_i_ksieg_liturgicznych.csv). Zapisz osobno możliwość udziału, właściwą normę i podstawę wyjątku, jeśli ją podano. To parafraza dydaktyczna, nie zgoda na zmianę celebracji ani ocena ważności rzeczywistego sakramentu.
 
+<a id="chrzest-zwyczajny-i-koniecznosc"></a>
+
+### 5.30. Chrzest: odróżnij znaczenie, minimum obrzędu i uprawnienie szafarza
+
+[CCEO, kan. 675–677](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) prowadzi przez trzy odrębne pytania. Kan. 675 opisuje znaczenie chrztu, wskazuje obmycie naturalną wodą z wezwaniem Ojca, Syna i Ducha Świętego oraz odróżnia przyjęcie chrztu od zdolności przyjęcia pozostałych sakramentów. Kan. 676 dotyczy zakresu obrzędu w **pilnej konieczności**: wolno ograniczyć się do tego, co konieczne do ważności. Kan. 677 odróżnia porządek zwyczajny od dopuszczenia określonych szafarzy w **przypadku konieczności**. Odpowiedź na pytanie o zakres obrzędu nie rozstrzyga sama o tym, kto może go sprawować.
+
+W zwyczajnym przypadku szafarzem jest kapłan. Kan. 677 §1 wiąże sprawowanie chrztu, z zachowaniem prawa partykularnego, z własnym proboszczem osoby chrzczonej albo innym kapłanem za zezwoleniem tego proboszcza lub miejscowego hierarchy. Kanon przewiduje domniemanie zezwolenia z poważnej przyczyny. W konieczności §2 wskazuje diakona, a gdy go nie ma lub nie może sprawować chrztu, innego duchownego, członka instytutu życia konsekrowanego lub innego wiernego. Dla ojca lub matki podaje szczególny warunek: brak innej osoby, która zna sposób udzielania chrztu i jest dostępna. Nie przenoś tu bez sprawdzenia zakresu formuły z kodeksu łacińskiego.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy odczyt |
+| --- | --- | --- |
+| SZC1 | Rodzina zaprasza znajomego kapłana do zwykłej celebracji. W opisie nie ma informacji o zezwoleniu ani poważnej przyczynie. | Samo zaproszenie nie dowodzi zezwolenia. Odczytaj §1 i nazwij brakujące informacje; nie wydawaj orzeczenia o rzeczywistym sakramencie. |
+| SZC2 | W opisie pilnej konieczności ktoś wnioskuje, że krótszy obrzęd oznacza dowolnego szafarza. | Kan. 676 odpowiada o zakresie obrzędu, a kan. 677 §2 o szafarzu. Nie zastępuj jednego drugim. |
+| SZC3 | W sytuacji konieczności nie ma diakona; zgłoszona osoba jest wiernym, ale jej rola nie została potwierdzona. | Rozpoznaj gałąź §2 i odnotuj nieweryfikowalną przesłankę. Opis ćwiczenia nie upoważnia do działania w realnej sprawie. |
+| SZC4 | W opisie rodzic i inna dostępna osoba znają sposób udzielenia chrztu. Ktoś uznaje pokrewieństwo za wystarczające. | Dla rodzica §2 zawiera dodatkowy warunek, którego opis nie spełnia. Nie rozszerzaj wyjątku na każdy przypadek konieczności. |
+
+**Ćwiczenie:** uzupełnij [kartę szafarza chrztu (CSV)](assets/02_07_karta_szafarza_chrztu.csv), wskazując kanon i paragraf, fakty, których nie podano, i granicę wniosku. Kanony odnoszą się do zakresu CCEO omawianego w lekcji. To parafraza dydaktyczna tekstu łacińskiego, nie instrukcja obrzędu, urzędowy przekład ani rozstrzygnięcie sprawy pastoralnej.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
