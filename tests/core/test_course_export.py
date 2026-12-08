@@ -1631,3 +1631,37 @@ def test_book_numbering_matches_local_publish_plan_without_replacing_last_manife
         with pytest.raises(ValueError, match="numbering musi mieć wartość 0, 1, 2 lub 3"):
             export_course_json(invalid, output)
         assert output.read_bytes() == original
+
+def test_json_book_chapter_limit_matches_local_publish_plan(tmp_path):
+    import pytest
+    import yaml
+
+    from magic_moodle.moodle_publish import build_publish_plan
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    output = tmp_path / "manifest.json"
+
+    def prepare(count):
+        chapters = [{"title": f"Rozdział {index}", "content": "<p>Ćwiczenie.</p>"}
+                    for index in range(1, count + 1)]
+        (book / "book.yaml").write_text(
+            yaml.safe_dump({"book": {"chapters": chapters}}), encoding="utf-8")
+        return load_course(source)
+
+    ready = prepare(200)
+    before = export_course_json(ready, output).read_bytes()
+    exported = json.loads(before)["sections"][0]["activities"][0]["resource"]["chapters"]
+    planned = build_publish_plan(ready, 1).activities[0]["chapters"]
+    expected = [f"Rozdział {index}" for index in range(1, 201)]
+    assert [row["title"] for row in exported] == expected
+    assert [row["title"] for row in planned] == expected
+
+    oversized = prepare(201)
+    plan = build_publish_plan(oversized, 1)
+    assert not plan.activities
+    assert any("od 1 do 200 rozdziałów" in warning for warning in plan.warnings)
+    with pytest.raises(ValueError, match="od 1 do 200 rozdziałów"):
+        export_course_json(oversized, output)
+    assert output.read_bytes() == before

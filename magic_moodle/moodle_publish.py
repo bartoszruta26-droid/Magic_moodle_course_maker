@@ -11,7 +11,7 @@ from typing import Any
 from urllib.parse import unquote, urlsplit
 
 from .activity_urls import normalize_activity_url
-from .book_options import is_book_numbering
+from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering
 from .gift import LEGACY_MED10_COURSE, GiftParseError, parse_gift, validate_question_bank
 from .io_utils import atomic_write_text
 from .models import Course
@@ -546,8 +546,8 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
                 })
             if activity.kind == "book":
                 chapters = activity.resource.get("chapters", [])
-                if not isinstance(chapters, list) or not chapters or len(chapters) > 200:
-                    warnings.append(f"Książka '{activity.name}' musi zawierać od 1 do 200 rozdziałów.")
+                if not isinstance(chapters, list) or not chapters or len(chapters) > MAX_BOOK_CHAPTERS:
+                    warnings.append(f"Książka '{activity.name}' musi zawierać od 1 do {MAX_BOOK_CHAPTERS} rozdziałów.")
                     continue
                 planned_chapters = []
                 seen_chapter_sourceids = set()

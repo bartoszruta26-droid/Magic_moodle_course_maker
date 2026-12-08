@@ -13,7 +13,7 @@ from pathlib import Path
 from typing import Any
 
 from .activity_urls import normalize_activity_url
-from .book_options import is_book_numbering
+from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering
 from .gift import GiftParseError, LEGACY_MED10_COURSE, parse_gift
 from .io_utils import atomic_write_text
 from .models import Activity, Course, Section
@@ -54,6 +54,8 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
         chapters = activity.resource.get("chapters")
         if not isinstance(chapters, list) or not chapters:
             raise ValueError(f"Książka {activity.ref!r}: brak listy rozdziałów do eksportu.")
+        if len(chapters) > MAX_BOOK_CHAPTERS:
+            raise ValueError(f"Książka {activity.ref!r} musi zawierać od 1 do {MAX_BOOK_CHAPTERS} rozdziałów.")
         chapter_source_ids: set[str] = set()
         for index, chapter in enumerate(chapters, start=1):
             missing = f"Książka {activity.ref!r}: brak treści rozdziału nr {index}."
