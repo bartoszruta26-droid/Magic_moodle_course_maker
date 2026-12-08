@@ -642,6 +642,23 @@ Paragraf 2 opisuje inną sytuację: tam, gdzie mieszka niemało wiernych bez pro
 
 **Ćwiczenie:** uzupełnij [kartę terytorium i chrztu (CSV)](assets/02_07_karta_terytorium_i_chrztu.csv). Dla TCH2 zapisz osobno: jaki jest obowiązek proboszcza i jaki jest wymóg dotyczący celebracji. Dla TCH3 wskaż, kto wyznacza prezbitera i jakie ograniczenie zawiera tekst. To parafraza dydaktyczna łacińskiego CCEO, nie urzędowy przekład, porada pastoralna ani ocena rzeczywistej ważności chrztu.
 
+<a id="chrzest-a-uzasadniona-watpliwosc"></a>
+
+### 5.32. Chrzest: brak wpisu nie przesądza, czy sakrament sprawowano
+
+**Cel ćwiczenia:** oddziel ustalenie, że wcześniejszego chrztu nie było, od braku dokumentu i od uzasadnionej wątpliwości co do faktu lub ważności celebracji. [CCEO, kan. 679](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) określa, że zdolny do przyjęcia chrztu jest tylko człowiek dotąd nieochrzczony. Kan. 672 §1 wyklucza powtarzanie chrztu, chryzmacji świętym myronem i święceń. Zgodnie z §2 udzielenie pod warunkiem dotyczy sytuacji, w której po poważnym zbadaniu sprawy nadal pozostaje roztropna wątpliwość, czy sakrament rzeczywiście albo ważnie sprawowano.
+
+Zapisz oddzielnie: co wiadomo, skąd to wiadomo, czego nie udało się potwierdzić i czy sprawę zbadał właściwy duszpasterz. Brak wyniku poszukiwania w jednej księdze nie jest dowodem, że chrztu nie było. Przy ustalaniu faktu chrztu sam CCEO przewiduje również określone dowody inne niż wpis w księdze (kan. 691); materiał ćwiczeniowy nie zastępuje oceny, czy spełniono warunki tego kanonu. Nie opisuj chrztu warunkowego jako powtórzenia potwierdzonego chrztu.
+
+| Karta | Fikcyjna sytuacja | Odczyt do ćwiczenia |
+| --- | --- | --- |
+| WCH1 | Kompetentny duszpasterz potwierdził fakt i ważność wcześniejszego chrztu. Osoba prosi o chrzest z powodu przeniesienia do innej wspólnoty. | Kan. 672 §1: nie powtarza się chrztu. Kwestię przynależności rozpatruje się osobno. |
+| WCH2 | W najbliższej parafii nie znaleziono wpisu. Rodzina pamięta celebrację w innej miejscowości; jeszcze nie sprawdzono tego źródła. | Zapisz brak wpisu w jednej księdze i wskaż dalsze ustalenia. Nie przypisuj braku chrztu ani nie przesądzaj warunkowości. |
+| WCH3 | Po poważnym zbadaniu sprawy właściwy duszpasterz nadal ma roztropną wątpliwość co do tego, czy chrzest ważnie sprawowano. | To przesłanki opisane w kan. 672 §2. Nie nazywaj tej sytuacji powtórzeniem potwierdzonego chrztu. |
+| WCH4 | Po sprawdzeniu okoliczności ustalono, że wcześniej nie sprawowano chrztu. | Kan. 679 odnosi się do osoby nieochrzczonej. Sam status nie rozstrzyga pozostałych wymagań przygotowania i celebracji. |
+
+**Ćwiczenie:** uzupełnij [kartę przypadków CSV](assets/02_07_karta_watpliwosci_co_do_chrztu.csv). W WCH2 nazwij źródło, którego jeszcze nie sprawdzono, a w WCH3 wskaż, co odróżnia przypadek od wstępnej niepewności. Jest to dydaktyczna parafraza łacińskiego tekstu CCEO, nie orzeczenie o faktycznej ważności sakramentu ani porada pastoralna.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126 i 152. Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
