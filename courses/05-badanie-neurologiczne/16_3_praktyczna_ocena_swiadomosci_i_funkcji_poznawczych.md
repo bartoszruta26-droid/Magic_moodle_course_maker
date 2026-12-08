@@ -455,6 +455,21 @@ W [karcie języków rozmowy (CSV)](materialy/16_3_karta_jezykow_rozmowy.csv) uzu
 
 [ASHA. Aphasia: Practice Portal](https://www.asha.org/practice-portal/clinical-topics/aphasia/) [8] opisuje usuwanie barier w rozmowie i wspieranie uczestnictwa poprzez pracę z partnerami komunikacyjnymi. Powyższe przypadki są autorskimi ćwiczeniami dokumentacji obserwacji, nie protokołem terapii, diagnozy ani sposobem przyznawania punktów po zmianie warunków narzędzia. Źródło amerykańskie, sprawdzone 8 grudnia 2026 r.
 
+<a id="wyrazistosc-mowy-a-tresc"></a>
+
+#### 5.2.4. Wyrazistość mowy nie mówi sama o trafności treści
+
+**Cel:** osobno zapisz, na ile wypowiedź dało się zrozumieć jako dźwięk i co da się ustalić o treści odpowiedzi. [ASHA: *Dysarthria in Adults*](https://www.asha.org/practice-portal/clinical-topics/dysarthria-in-adults/) opisuje aspekty motoryczne mowy, m.in. artykulację i fonację, oraz rolę specjalistycznej oceny. [ASHA: *Aphasia*](https://www.asha.org/practice-portal/clinical-topics/aphasia/) [8] opisuje trudności językowe dotyczące m.in. rozumienia, tworzenia wypowiedzi, czytania i pisania. Kategorie mogą współwystępować; pojedyncza obserwacja nie pozwala różnicować zaburzeń. Zamiast przypisywać rozpoznanie, zapisz zadanie, warunki, dostępną treść i to, czego nie można było ocenić.
+
+| Karta | Fikcyjna sytuacja | Zapis i granica wniosku |
+|---|---|---|
+| WMT1 | Odpowiedź była niewyraźna, ale po uzgodnieniu pisania osoba samodzielnie zapisała nazwę przedmiotu. | Wypowiedź była niejednoznaczna dla słuchacza; w tej próbie osoba podała nazwę na piśmie. Nie oceniano globalnej sprawności językowej. |
+| WMT2 | Słowa były wyraźne, ale osoba dwukrotnie podała nazwę innego przedmiotu. | Zapisz dosłownie rozpoznaną odpowiedź i warunki zadania. Wyraźne brzmienie nie dowodzi trafnej odpowiedzi, ale sam błąd nie ustala przyczyny. |
+| WMT3 | W rozmowie przy hałasie odpowiedź pozostała nieczytelna; po przejściu do cichego miejsca słuchacz zrozumiał wypowiedź. | Odnotuj warunki słyszenia. Różnicy nie można samodzielnie przypisać zmianie neurologicznej. |
+| WMT4 | Osoba towarzysząca zauważa nagłą zmianę mowy i podaje czas, od którego ją obserwuje. | Przekaż obserwację, jej źródło i czas właściwą ścieżką. Nie odkładaj pilnej oceny, by klasyfikować typ trudności. |
+
+**Ćwiczenie:** [karta WMT (CSV)](materialy/16_3_karta_wyrazistosci_i_tresci.csv) i [dwa pytania GIFT](question-bank/16_3_wyrazistosc_i_tresc.gift). Odnotuj, co słuchacz potrafił odczytać z wypowiedzi, co było poprawne lub nieustalone w treści i jak warunki wpływają na porównanie. Nagła zmiana mowy wymaga właściwej pilnej ścieżki, nie dodatkowej próby na potrzeby ćwiczenia (zob. §5.2). Źródła ASHA (USA) sprawdzono 8 XII 2026; są tu podstawą języka dokumentacji, nie polskiego zakresu uprawnień ani skali punktacji.
+
 ## 6. Stacja łączona: dokumentacja i przekazanie oceny
 
 ### 6.1. Założenia i przebieg

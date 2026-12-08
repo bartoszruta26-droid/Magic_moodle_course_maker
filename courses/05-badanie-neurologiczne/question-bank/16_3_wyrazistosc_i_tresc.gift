@@ -1,0 +1,11 @@
+::NEURO_16_3_WMT_01 Czytelność i treść::Słowa były wyraźne, ale osoba podała nazwę innego przedmiotu. Co najtrafniej zapisać? {
+=Odpowiedź była wyraźna; odnotować podaną nazwę i warunki próby.#Wyrazistość i trafność wypowiedzi to różne obserwacje.
+~Wyraźna mowa potwierdza prawidłową treść odpowiedzi.#Zrozumiałe brzmienie nie oznacza poprawnej odpowiedzi.
+~Przypisać konkretne rozpoznanie na podstawie tej próby.#Jedna obserwacja nie rozstrzyga przyczyny.
+}
+
+::NEURO_16_3_WMT_02 Zmiana warunków::Słuchacz zrozumiał osobę dopiero po przejściu do cichszego miejsca. Jaki wniosek jest uprawniony? {
+=Opisać zmianę warunków i to co zrozumiano.#Nie jest to samoistny dowód zmiany stanu neurologicznego.
+~Stwierdzić że trudność językowa ustąpiła.#Nie oceniono jej w porównywalnych warunkach.
+~Odrzucić pierwszą notatkę jako błędną.#Pierwszy zapis opisuje inne warunki odbioru.
+}
