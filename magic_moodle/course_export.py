@@ -136,6 +136,8 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
                 for key in ("term", "definition")
             ):
                 raise ValueError(f"Słownik {activity.ref!r}: niepełne hasło nr {index}.")
+            if len(entry["term"].strip()) > 255:
+                raise ValueError(f"Słownik {activity.ref!r}: nazwa hasła nr {index} przekracza 255 znaków.")
             entry_format = entry.get("format", "html")
             if not isinstance(entry_format, str) or entry_format not in ("html", "markdown", "plain"):
                 raise ValueError(

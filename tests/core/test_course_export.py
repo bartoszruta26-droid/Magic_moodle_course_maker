@@ -1507,3 +1507,28 @@ def test_glossary_format_preflight_preserves_valid_formats_and_last_export(tmp_p
         with pytest.raises(ValueError, match=r"Słownik.*format.*html, markdown lub plain"):
             export_course_json(glossary({**base, "format": bad}), target)
         assert target.read_bytes() == baseline
+
+
+def test_glossary_term_length_preflight_keeps_last_export(tmp_path):
+    from dataclasses import replace
+    import pytest
+
+    course = _course(tmp_path / "course")
+    section = course.sections[0]
+    activity = section.activities[0]
+    target = tmp_path / "manifest.json"
+
+    def glossary(term):
+        item = replace(activity, kind="glossary", content={}, resource={
+            "entries": [{"term": term, "definition": "Przykładowa definicja"}]
+        })
+        return replace(course, sections=(replace(section, activities=(item,)),))
+
+    term = "  " + "ą" * 255 + "  "
+    baseline = export_course_json(glossary(term), target).read_bytes()
+    item = json.loads(baseline)["sections"][0]["activities"][0]
+    assert item["resource"]["entries"][0]["term"] == term
+
+    with pytest.raises(ValueError, match=r"Słownik.*hasł[oa].*255 znaków"):
+        export_course_json(glossary("  " + "ą" * 256 + "  "), target)
+    assert target.read_bytes() == baseline
