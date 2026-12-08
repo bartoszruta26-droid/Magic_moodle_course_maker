@@ -353,6 +353,21 @@ Notatka ma odpowiedzieć na trzy pytania: **jakie badanie opisano**, **jaki wyni
 
 **Ćwiczenie:** [karta CAG (CSV)](materialy/16_3_karta_apoe_i_eeg.csv) i [dwa pytania GIFT](question-bank/16_3_cel_apoe_i_eeg.gift). Wskaż jedno zdanie, które powtarza fakt z dokumentu, oraz jedno, które dopisuje nieuprawniony wniosek. Ćwiczenie dotyczy interpretacji dokumentacji, nie doboru badań, porady genetycznej ani polskich uprawnień klinicznych.
 
+<a id="pmr-wiek-i-wynik-dodatni"></a>
+
+### 4.2.16. Badanie płynu mózgowo-rdzeniowego: dodatni wynik a wniosek kliniczny
+
+**Cel:** rozdziel wynik opisany przez laboratorium, interpretację specjalisty i wniosek o podtypie otępienia. Brytyjskie [NICE NG97, pkt 1.2.14–1.2.16](https://www.nice.org.uk/guidance/NG97/chapter/recommendations) [6] omawia badania uzupełniające w kontekście niepewnego rozpoznania i możliwej zmiany postępowania. W pkt 1.2.16 zwraca uwagę, że z wiekiem rośnie ryzyko wyniku fałszywie dodatniego w badaniu płynu mózgowo-rdzeniowego (PMR) w tej ścieżce diagnostycznej. Nie jest to próg wieku ani podstawa do odrzucenia wyniku u konkretnej osoby.
+
+| Karta | Fikcyjna sytuacja | Bezpieczny zapis |
+| --- | --- | --- |
+| PWA1 | W raporcie specjalistycznym u starszej osoby wynik PMR opisano jako dodatni. W roboczym streszczeniu pojawia się „choroba Alzheimera potwierdzona”. | Zachowaj wniosek laboratorium oddzielnie od rozpoznania klinicznego i zaznacz, że dokument nie uzasadnia takiego skrótu. |
+| PWA2 | Ktoś odrzuca ten sam opis słowami „u starszej osoby wynik musi być fałszywie dodatni”. | Większa możliwość fałszywie dodatniego wyniku nie dowodzi błędu u danej osoby. Przekaż raport bez arbitralnej reinterpretacji. |
+| PWA3 | W kopii notatki jest tylko „PMR +”, bez źródła, rodzaju oznaczenia i komentarza specjalisty. | Odnotuj niepełność opisu i poproś o dokument źródłowy zwykłą ścieżką. Nie zgaduj, czego dotyczył znak plus. |
+| PWA4 | Dwie notatki powtarzają dodatni wynik pochodzący z tego samego dokumentu. | Zapisz jedno źródło wyniku. Nie przedstawiaj kopii zapisu jako potwierdzenia innym badaniem. |
+
+**Ćwiczenie:** [karta PWA (CSV)](materialy/16_3_karta_pmr_i_wieku.csv) i [dwa pytania GIFT](question-bank/16_3_pmr_wiek_i_wniosek.gift). Wskaż, skąd pochodzi wynik, czego brakuje do jego interpretacji i kto tę interpretację udokumentował. Nie wyliczaj prawdopodobieństwa rozpoznania na podstawie samego wieku, nie proponuj progu oznaczenia i nie używaj ćwiczenia jako instrukcji zlecania badań. Wskazówki NICE opisują praktykę brytyjską i nie określają zakresu kompetencji w Polsce. Sprawdzono 8 grudnia 2026 r.
+
 ### 4.3. Ćwiczenie: zlecenie oceny w dwóch zdaniach
 
 **Karta 1.** Pacjent zgłasza przewlekłą trudność w porządkowaniu zadań, ale w krótkiej rozmowie jest zorientowany i pozostaje w kontakcie. **Klucz:** orientacja nie rozstrzyga o funkcjonowaniu przy zadaniach wymagających planowania. Zanotuj przebieg i przykłady, uzgodnij odpowiedni przesiew lub dalszą ocenę. Nie używaj GCS jako testu funkcji wykonawczych.

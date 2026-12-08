@@ -1,0 +1,11 @@
+::NEURO_16_3_PWA_01 Dodatni opis badania PMR::Jak zapisać istniejący dodatni opis PMR u starszej osoby bez udokumentowanej interpretacji podtypu? {
+=Zapisać opis źródłowy i zaznaczyć że nie potwierdza samodzielnie podtypu#Wynik badania to nie to samo co wniosek kliniczny.
+~Wpisać automatyczne potwierdzenie choroby Alzheimera#NICE zwraca uwagę na możliwość wyników fałszywie dodatnich.
+~Uznać wynik za fałszywy z racji wieku#Zależność od wieku nie rozstrzyga o prawdziwości pojedynczego wyniku.
+}
+
+::NEURO_16_3_PWA_02 Znak plus bez źródła::Co zrobić gdy w przekazanej kopii jest tylko zapis PMR plus bez opisu oznaczenia? {
+=Odnotować brak szczegółów i zwrócić się o dokument źródłowy#Bez oznaczenia i opisu nie przypisuj znakowi konkretnego znaczenia.
+~Wpisać że wszystkie badane wskaźniki były dodatnie#Kopia nie wskazuje żadnego konkretnego oznaczenia.
+~Uznawać dwie kopie tego samego wpisu za niezależne wyniki#Liczba kopii nie zwiększa liczby niezależnych oznaczeń.
+}
