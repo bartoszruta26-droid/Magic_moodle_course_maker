@@ -51,3 +51,15 @@
 ~Kierunku zmiany samego ilorazu#Obydwa ilorazy można porównać opisowo.
 ~Czy raport oznacza ilorazy jako przed i po leku#Oznaczono je jako przed i po choć brak objętości.
 }
+
+::PULMO_4_3_PKM_01 Niepełne przypisanie manewru::W raporcie nie podano czy manewr wykonano przed lekiem czy po. Wartość FEV₁ jest najwyższa. Co można zapisać? {
+=Oznaczyć brak potwierdzenia serii i zwrócić się do pracowni#Wielkość FEV₁ nie wskazuje czasu ani zestawu.
+~Wpisać serię po leku na podstawie największej wartości#Identyfikacja serii wymaga potwierdzenia ze źródła.
+~Użyć tego manewru w obu zestawach#Ten sam pomiar nie może przedstawiać dwóch różnych etapów badania.
+}
+
+::PULMO_4_3_PKM_02 Skutek potwierdzonej korekty::Pracownia poprawiła etykietę manewru z przed na po. Wcześniejszy opis zawiera ograniczenie jakości FVC. Co pozostaje? {
+=Zachować ograniczenie jakości i odczytać manewr w potwierdzonym zestawie#Sama korekta etykiety nie zmienia wykonania ani jakości pomiaru.
+~Usunąć ograniczenie bo etykieta jest już prawidłowa#Przypisanie i jakość opisują różne cechy pomiaru.
+~Policzyć poprzedni i poprawiony wpis jako dwa manewry#Identyfikator nadal dotyczy jednego pomiaru.
+}

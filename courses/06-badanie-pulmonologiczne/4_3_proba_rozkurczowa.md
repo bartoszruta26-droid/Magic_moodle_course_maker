@@ -85,6 +85,21 @@ Standard ATS/ERS [1, części *Patient Preparation* i *Bronchodilator Responsive
 
 W [karcie metryki przygotowania (CSV)](materialy/4_3_karta_metryki_przygotowania.csv) wpisz osobno cel, źródło wiadomości, informację sprzed badania, podanie w pracowni i granicę wniosku. Zamiast pliku możesz użyć pięciu pól w notatce. Porównaj MP1 z MP2: w pierwszym scenariuszu nieznany jest wcześniejszy kontekst przyjmowania leku, w drugim odstęp wewnątrz samego badania. Nie wyznaczaj na podstawie tych kart schematu przygotowania ani nie doradzaj samodzielnych zmian leczenia. Parametry i interpretacja rzeczywistej próby pozostają po stronie właściwego zespołu.
 
+<a id="przypisanie-manewru-przed-i-po"></a>
+
+### 6.1. Błędna etykieta „przed” lub „po”: korekta nie zmienia pomiaru
+
+**Cel:** sprawdź, czy etykieta na wydruku odpowiada faktycznej kolejności wykonania. Standard [ATS/ERS 2019, „Test Procedure” i „Reported Values”](https://www.aarc.org/wp-content/uploads/2026/06/ers-ats-standardization-of-spirometry.pdf#page=12) [1] przewiduje, że spirometr pozwala operatorowi poprawić oznaczenie manewru między zestawami przed i po podaniu leku. Dzięki temu prawidłowy technicznie manewr nie przepada wyłącznie z powodu omyłki w oznaczeniu. Wyniki raportuje się osobno dla obu zestawów. Opis funkcji urządzenia nie daje odbiorcy raportu uprawnienia do samodzielnej edycji dokumentacji.
+
+| Karta | Dane z fikcyjnego raportu | Odczyt i granica wniosku |
+| --- | --- | --- |
+| PKM1 | Pierwotna etykieta „przed”. Dziennik pracowni jednoznacznie przypisuje ten sam identyfikator manewru do zestawu po leku. | Przekaż rozbieżność pracowni. W ćwiczeniu odczytaj aktualny, udokumentowany zestaw „po”, jeżeli pracownia potwierdziła korektę. |
+| PKM2 | Na wydruku brak etykiety serii i dziennika; manewr ma najwyższe FEV₁ wśród pokazanych prób. | Wartość FEV₁ nie identyfikuje serii. Bez potwierdzenia nie przypisuj manewru do porównania przed–po. |
+| PKM3 | Pracownia zatwierdziła korektę: manewr M4 trafia z zestawu „przed” do zestawu „po”. Stary PDF pozostaje w dokumentacji. | Zachowaj identyfikator i powiąż pomiar z właściwą wersją raportu. Nie licz manewru M4 dwukrotnie. |
+| PKM4 | Dane źródłowe potwierdzają zestaw „po”, ale pracownia odnotowała ograniczenie jakości FVC tego manewru. | Poprawna etykieta nie zmienia jakości wyniku. Zachowaj osobno przypisanie serii oraz ocenę FVC. |
+
+**Ćwiczenie:** [karta PKM (CSV)](materialy/4_3_karta_przypisania_manewru.csv) i dwa nowe pytania w [banku GIFT](question-bank/4_3.gift). W zapisie dydaktycznym podaj identyfikator manewru, pierwotną etykietę, źródło potwierdzenia oraz status korekty. Po potwierdzonej korekcie porównuj tylko właściwie przypisane zestawy i zachowaj ocenę jakości dla każdego parametru. Przy braku potwierdzenia opisz niepewność. Nie odgaduj etykiety z wielkości FEV₁ lub FVC. To kontrola dokumentacji, nie zalecenie ponawiania badania, czasu oczekiwania ani leczenia. Odczyt źródła 8 XII 2026.
+
 ## 7. „Nie spełnia progu” nie kończy oceny klinicznej
 
 Najpierw rozdziel trzy poziomy zapisu: **czy porównanie było możliwe**, **czy zmiana spełniła wskazane kryterium w tej próbie** i **czego nadal nie rozstrzygnięto klinicznie**. ERS/ATS [2] traktuje wynik próby jako opis odpowiedzi fizjologicznej; sama odpowiedź nie rozróżnia wiarygodnie chorób dróg oddechowych. GINA [3, s. 9] wskazuje, że jeśli nie udokumentowano zmienności przepływu, może być potrzebna dalsza ocena, zwłaszcza gdy obraz kliniczny nadal budzi podejrzenie astmy. To ramy interpretacji, a nie instrukcja powtarzania badania ani zmiany leczenia.

@@ -1,0 +1,5 @@
+"id","dane","odczyt"
+"PKM1","Pierwotna etykieta „przed”. Dziennik pracowni jednoznacznie przypisuje ten sam identyfikator manewru do zestawu po leku.","Przekaż rozbieżność pracowni. W ćwiczeniu odczytaj aktualny, udokumentowany zestaw „po”, jeżeli pracownia potwierdziła korektę."
+"PKM2","Na wydruku brak etykiety serii i dziennika; manewr ma najwyższe FEV₁ wśród pokazanych prób.","Wartość FEV₁ nie identyfikuje serii. Bez potwierdzenia nie przypisuj manewru do porównania przed–po."
+"PKM3","Pracownia zatwierdziła korektę: manewr M4 trafia z zestawu „przed” do zestawu „po”. Stary PDF pozostaje w dokumentacji.","Zachowaj identyfikator i powiąż pomiar z właściwą wersją raportu. Nie licz manewru M4 dwukrotnie."
+"PKM4","Dane źródłowe potwierdzają zestaw „po”, ale pracownia odnotowała ograniczenie jakości FVC tego manewru.","Poprawna etykieta nie zmienia jakości wyniku. Zachowaj osobno przypisanie serii oraz ocenę FVC."
