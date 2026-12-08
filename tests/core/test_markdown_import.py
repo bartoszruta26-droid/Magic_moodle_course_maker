@@ -1425,3 +1425,38 @@ def test_outline_rejects_lesson_title_with_empty_superscript(tmp_path):
     )
     with pytest.raises(MarkdownImportError, match=r"temat 1\.2 nie ma tytułu"):
         parse_outline(source)
+
+
+def test_outline_uses_visible_title_with_presentation_attributes(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        '## Moduł 1. Wstęp\n\n### 1.1. <span class="term" lang="pl">Praktyka</span>\n',
+        encoding="utf-8",
+    )
+    (module,) = parse_outline(source)
+    (topic,) = module.topics
+    assert (topic.number, topic.title, topic.source.name) == ("1.1", "Praktyka", "1_1_anatomia.md")
+
+
+def test_outline_rejects_empty_title_with_presentation_attributes_before_writing(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text(
+        "## Moduł 1. Wstęp\n\n### 1.1. <span class='term'> </span>\n",
+        encoding="utf-8",
+    )
+    target = tmp_path / "output"
+    with pytest.raises(MarkdownImportError, match=r"temat 1[.]1 nie ma tytułu"):
+        import_markdown_course(source, target)
+    assert not target.exists()
+
+
+def test_book_label_strips_only_recognized_formatted_tokens_without_changing_content():
+    source = (
+        '# Lekcja\n\n## <span lang="pl" dir="ltr">Materiały</span>\n\n'
+        r'## \<span class="term">Dosłowny zapis\</span>' + "\n"
+    )
+    chapters = split_markdown_chapters(source, "Lekcja")
+    assert [title for title, _, _ in chapters] == [
+        "Lekcja", "Materiały", '<span class="term">Dosłowny zapis</span>',
+    ]
+    assert "".join(body for _, body, _ in chapters) == source
