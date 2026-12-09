@@ -460,6 +460,40 @@ ERS/ATS zaleca czas narastania analizatora poniżej 100 ms do 90% stężenia doc
 
 1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Equipment](https://publications.ersnet.org/content/erj/62/4/2201519). Odczyt 9 XII 2026.
 
+<a id="frc-mbw-przestrzen-aparaturowa-masa"></a>
+
+### 2.27. MBW: oceniaj całkowitą przestrzeń martwą aparatury w odniesieniu do masy
+
+W części „Equipment” standardu ERS/ATS 2023 zaleca się minimalizację całkowitej przestrzeni martwej aparatury do poniżej 2 mL/kg. Porównanie dotyczy kompletnego zestawu użytego do pomiaru i masy osoby, nie samego ustnika ani anatomicznej przestrzeni martwej. Objętość sprzętu i jego opór opisują różne właściwości. Wynik liczbowego sprawdzenia tego warunku nie jest całościową oceną ważności próby.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| PAM1 | Zestaw ma 30 mL przestrzeni martwej; masa w fikcyjnym protokole to 20 kg. | 30/20 = 1,5 mL/kg. Osiągnięto cel poniżej 2; pozostałe kontrole są niezależne. |
+| PAM2 | Zestaw ma 40 mL, masa to 20 kg. | 40/20 = 2,0 mL/kg. Wartość graniczna nie spełnia warunku poniżej 2. |
+| PAM3 | Podano 12 mL dla ustnika. Po jego dodaniu do układu nie podano wartości dla całej konfiguracji. | Nie uznawaj pomiaru pojedynczego elementu za ocenę całkowitej przestrzeni aparatury. |
+| PAM4 | Ustalono 1,4 mL/kg, ale nie podano informacji o oporze aparatury. | Odnotuj wynik wyłącznie dla przestrzeni martwej. Opór pozostaje odrębną właściwością. |
+
+**Ćwiczenie:** [karta PAM (CSV)](materialy/4_5_karta_przestrzen_aparaturowa_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). Przykłady dydaktyczne nie służą do kwalifikacji osoby ani przeliczania jej wyniku.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Equipment i Calculations](https://doi.org/10.1183/13993003.01519-2022). Odczyt 9 XII 2026.
+
+<a id="frc-mbw-korekta-odcinka-aparatu"></a>
+
+### 2.28. MBW: korekta objętości między czujnikiem a osobą to nie kontrola całego zestawu
+
+W obliczeniach ERS/ATS objętość pośrednia FRC* z bilansu gazu obejmuje także objętość odcinka aparatury między czujnikiem a osobą. Standard opisuje jej odjęcie, a następnie przeliczenie wyniku do BTPS (warunków temperatury ciała, ciśnienia otoczenia i nasycenia parą wodną). Próg całkowitej przestrzeni aparatury i udokumentowanie tej korekty odpowiadają na różne pytania. W fikcyjnych liczbach poniżej objętości przed przeliczeniem są w tych samych warunkach. Nie stosuj ćwiczenia do ręcznej korekty wyniku z urządzenia.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| KMA1 | W symulacji FRC* wynosi 1,200 L, a przestrzeń między osobą i czujnikiem 30 mL. | Po odjęciu, przed BTPS: 1,170 L. To nie jest jeszcze wynik BTPS. |
+| KMA2 | Raport podaje tylko końcowe FRC w BTPS, bez szczegółów obliczeń. | Nie odejmuj niczego ponownie. Zapisz brak wglądu w korektę i zapytaj pracownię, jeśli ma znaczenie dla porównania. |
+| KMA3 | Podano przestrzeń całego zestawu, ale nie wskazano objętości odcinka między osobą a czujnikiem. | Nie podstawiaj automatycznie całkowitej wartości jako odcinka do korekty. Najpierw potwierdź konfigurację. |
+| KMA4 | Oprogramowanie udokumentowało odjęcie odcinka i BTPS, lecz nie ma dowodu kontroli przestrzeni kompletnego zestawu. | Zapisz potwierdzony sposób obliczenia; ocena sprzętu w przeliczeniu na kg pozostaje odrębna. |
+
+**Ćwiczenie:** [karta KMA (CSV)](materialy/4_5_karta_korekta_martwej_aparatury_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). Przykłady dydaktyczne nie służą do kwalifikacji osoby ani przeliczania jej wyniku.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Equipment i Calculations](https://doi.org/10.1183/13993003.01519-2022). Odczyt 9 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.

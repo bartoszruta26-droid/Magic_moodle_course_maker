@@ -1,0 +1,5 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"PAM1","Zestaw ma 30 mL przestrzeni martwej; masa w fikcyjnym protokole to 20 kg.","30/20 = 1,5 mL/kg. Osiągnięto cel poniżej 2; pozostałe kontrole są niezależne."
+"PAM2","Zestaw ma 40 mL, masa to 20 kg.","40/20 = 2,0 mL/kg. Wartość graniczna nie spełnia warunku poniżej 2."
+"PAM3","Podano 12 mL dla ustnika. Po jego dodaniu do układu nie podano wartości dla całej konfiguracji.","Nie uznawaj pomiaru pojedynczego elementu za ocenę całkowitej przestrzeni aparatury."
+"PAM4","Ustalono 1,4 mL/kg, ale nie podano informacji o oporze aparatury.","Odnotuj wynik wyłącznie dla przestrzeni martwej. Opór pozostaje odrębną właściwością."

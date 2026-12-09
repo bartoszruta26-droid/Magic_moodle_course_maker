@@ -341,3 +341,27 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Łącznie 200 Hz, więc oba kanały spełniają warunek.#Nie sumuje się kanałów do tego celu.
 ~Na tej podstawie potwierdzono poprawną synchronizację.#Nie mierzono względnego przesunięcia sygnałów.
 }
+
+::PUL45_PAM1:: Cały zestaw ma przestrzeń martwą 40 mL przy masie 20 kg. Czy wynik jest poniżej 2 mL/kg? {
+=Nie; jest równy 2 mL/kg.#Warunek jest ścisły.
+~Tak; wartości równe granicy są poniżej.#Równość nie jest wartością poniżej progu.
+~Nie da się dzielić przez masę.#W tym celu używa się ilorazu.
+}
+
+::PUL45_PAM2:: Podano tylko objętość przestrzeni martwej ustnika. Co można potwierdzić? {
+=Objętość badanego elementu, nie całego zestawu.#Brak pomiaru pełnej konfiguracji.
+~Cel całego zestawu na pewno osiągnięto.#Wynik elementu nie wystarcza.
+~Opór zestawu na pewno jest mały.#Opór to odrębna właściwość.
+}
+
+::PUL45_KMA1:: W ćwiczeniu FRC* \= 1,200 L, a odpowiedni odcinek aparatury ma 30 mL. Ile pozostaje przed BTPS? {
+=1,170 L.#Odjęto 0,030 L w tych samych warunkach.
+~1,230 L.#Objętość odcinka się odejmuje.
+~1,170 L to już wynik BTPS.#Przeliczenia jeszcze nie wykonano.
+}
+
+::PUL45_KMA2:: Na wydruku jest wynik końcowy FRC w BTPS, bez danych pośrednich. Co zrobić w ćwiczeniu? {
+=Nie odejmować od wyniku żadnej objętości ponownie.#Najpierw ustal źródło i etap korekty.
+~Odjąć objętość ustnika zawsze drugi raz.#Taki krok może podwójnie uwzględnić korektę.
+~Uznać, że aparatura na pewno spełnia wszystkie kryteria.#Wydruk nie potwierdza tych kontroli.
+}

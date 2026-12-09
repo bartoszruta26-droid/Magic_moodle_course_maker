@@ -1,0 +1,5 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"KMA1","W symulacji FRC* wynosi 1,200 L, a przestrzeń między osobą i czujnikiem 30 mL.","Po odjęciu, przed BTPS: 1,170 L. To nie jest jeszcze wynik BTPS."
+"KMA2","Raport podaje tylko końcowe FRC w BTPS, bez szczegółów obliczeń.","Nie odejmuj niczego ponownie. Zapisz brak wglądu w korektę i zapytaj pracownię, jeśli ma znaczenie dla porównania."
+"KMA3","Podano przestrzeń całego zestawu, ale nie wskazano objętości odcinka między osobą a czujnikiem.","Nie podstawiaj automatycznie całkowitej wartości jako odcinka do korekty. Najpierw potwierdź konfigurację."
+"KMA4","Oprogramowanie udokumentowało odjęcie odcinka i BTPS, lecz nie ma dowodu kontroli przestrzeni kompletnego zestawu.","Zapisz potwierdzony sposób obliczenia; ocena sprzętu w przeliczeniu na kg pozostaje odrębna."
