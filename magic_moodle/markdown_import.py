@@ -203,10 +203,9 @@ def _top_level_headings(
             # cannot become a real lesson identifier.
             original_children = inline.children or ()
             # Comments are editorial source, not a visible heading label.
-            children = tuple(
-                child for child in _without_empty_anchors(tuple(original_children))
-                if not _is_html_comment(child)
-            )
+            # Ignore comments first so a comment-only fragment target is empty.
+            uncommented = tuple(child for child in original_children if not _is_html_comment(child))
+            children = tuple(_without_empty_anchors(uncommented))
             emphasis = {"em_open", "em_close", "strong_open", "strong_close"}
             if book_labels:
                 emphasis.update({"link_open", "link_close"})

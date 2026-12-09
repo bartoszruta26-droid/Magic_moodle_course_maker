@@ -1670,3 +1670,25 @@ def test_import_rejects_names_the_publish_plan_cannot_use(tmp_path, key, diagnos
     course = load_course(dest)
     assert course.full_name == "ą" * 255
     assert course.short_name == "ż" * 100
+
+
+@pytest.mark.parametrize("placeholder", ["<!-- anchor -->", " &nbsp;<!-- notebook --> "])
+def test_outline_ignores_comment_inside_empty_fragment_anchor(tmp_path, placeholder):
+    source = tmp_path / "course.md"
+    source.write_text(
+        f"## <a id='mod'>{placeholder}</a> Moduł 1. Wprowadzenie\n\n"
+        f"### <a id='topic'>{placeholder}</a> 1.1. Temat\n",
+        encoding="utf-8",
+    )
+    (module,) = parse_outline(source)
+    (topic,) = module.topics
+    assert (module.number, module.title, topic.number, topic.title) == (
+        1, "Wprowadzenie", "1.1", "Temat"
+    )
+
+
+def test_book_omits_empty_anchor_with_comment_from_title_but_keeps_bytes():
+    text = "Treść.\r\n\r\n## <a id='temat'><!-- cel odsyłacza --></a> Praktyka\r\n"
+    result = split_markdown_chapters(text, "Start")
+    assert [title for title, _, _ in result] == ["Start", "Praktyka"]
+    assert "".join(body for _, body, _ in result) == text
