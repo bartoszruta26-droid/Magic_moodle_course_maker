@@ -12,7 +12,7 @@ from .activity_urls import resolve_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
 from .gift import LEGACY_MED10_COURSE
 from .glossary_options import glossary_issue
-from .models import Activity, Course
+from .models import Activity, Course, Section
 from .quiz_options import EMPTY, INVALID, quiz_bank_issue
 from .visibility import has_invalid_explicit_visibility, valid_visibility_flag
 
@@ -56,7 +56,13 @@ def validate_course(course: Course) -> ValidationReport:
         report.add("error", "COURSE_VISIBILITY_INVALID", root / "course.yaml",
                    "Pole visible kursu musi mieć wartość 0, 1 albo logiczną.")
 
+    if not isinstance(course.sections, (list, tuple)):
+        report.add("error", "COURSE_SECTIONS_INVALID", root / "course.yaml",
+                   "Kurs musi zawierać listę sekcji.")
+        return report
+
     if ("source_section_order" in course.metadata
+            and all(isinstance(section, Section) for section in course.sections)
             and (not isinstance(course.metadata["source_section_order"], list)
                  or course.metadata["source_section_order"] != [section.id for section in course.sections])):
         report.add("error", "COURSE_SECTION_ORDER_INVALID", root / "course.yaml",
@@ -66,7 +72,11 @@ def validate_course(course: Course) -> ValidationReport:
         report.add("warning", "NO_SECTIONS", root, "Kurs nie zawiera wykrytych sekcji.")
 
     seen_ids: set[str] = set()
-    for section in course.sections:
+    for index, section in enumerate(course.sections):
+        if not isinstance(section, Section):
+            report.add("error", "SECTION_INVALID", root / "course.yaml",
+                       f"Pozycja nr {index + 1} musi być sekcją.")
+            continue
         section_root = section.path.resolve()
         if not section_root.is_relative_to(root):
             report.add("error", "SECTION_OUTSIDE_COURSE", section.path,
@@ -79,15 +89,27 @@ def validate_course(course: Course) -> ValidationReport:
         if section.visible is not None and not valid_visibility_flag(section.visible, allow_boolean=False):
             report.add("error", "SECTION_VISIBILITY_INVALID", config,
                        "Znormalizowane pole visible sekcji musi mieć wartość 0 albo 1.")
-        if section.id in seen_ids:
+        if not isinstance(section.id, str) or not section.id.strip():
+            report.add("error", "SECTION_ID_INVALID", config,
+                       "Identyfikator sekcji musi być niepustym tekstem.")
+        elif section.id in seen_ids:
             report.add("error", "DUPLICATE_SECTION_ID", config,
                        f"Powtórzony identyfikator sekcji: {section.id}.")
-        seen_ids.add(section.id)
+        else:
+            seen_ids.add(section.id)
+        if not isinstance(section.name, str) or not section.name.strip():
+            report.add("error", "SECTION_NAME_INVALID", config,
+                       "Nazwa sekcji musi być niepustym tekstem.")
 
         summary = section.path / "section.md"
         if not summary.is_file():
             report.add("warning", "SECTION_SUMMARY_MISSING", section.path,
                        "Brak opcjonalnego pliku section.md.")
+
+        if not isinstance(section.activities, (list, tuple)):
+            report.add("error", "SECTION_ACTIVITIES_INVALID", config,
+                       "Sekcja musi zawierać listę aktywności.")
+            continue
 
         seen_activity_keys: set[tuple[str, str]] = set()
         for activity in section.activities:

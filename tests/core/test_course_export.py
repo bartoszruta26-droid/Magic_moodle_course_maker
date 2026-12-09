@@ -2342,3 +2342,36 @@ def test_validation_detects_stale_order_and_malformed_section_summary_before_exp
     with pytest.raises(ValueError, match="summary_markdown"):
         export_course_json(bad_summary, dest)
     assert dest.read_bytes() == baseline
+
+
+def test_validation_rejects_malformed_section_model_before_export(tmp_path):
+    from dataclasses import replace
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path / "course")
+    section = course.sections[0]
+    dest = tmp_path / "manifest.json"
+    baseline = export_course_json(course, dest).read_bytes()
+    for sections, code, message in (
+        (None, "COURSE_SECTIONS_INVALID", "listą sekcji"),
+        ({"s1": section}, "COURSE_SECTIONS_INVALID", "listą sekcji"),
+        (("Sekcja",), "SECTION_INVALID", "musi być sekcją"),
+        ((replace(section, id=[]),), "SECTION_ID_INVALID", "Identyfikator"),
+        ((replace(section, id=" "),), "SECTION_ID_INVALID", "Identyfikator"),
+        ((replace(section, name=False),), "SECTION_NAME_INVALID", "name"),
+        ((replace(section, activities=None),), "SECTION_ACTIVITIES_INVALID", "listą aktywności"),
+    ):
+        candidate = replace(course, sections=sections)
+        assert [x.code for x in validate_course(candidate).errors] == [code]
+        with pytest.raises(ValueError, match=message):
+            export_course_json(candidate, dest)
+        assert dest.read_bytes() == baseline
+
+    tracked = replace(course, sections=(None, section),
+                      metadata={**course.metadata, "source_section_order": ["s1"]})
+    assert [x.code for x in validate_course(tracked).errors] == ["SECTION_INVALID"]
+
+    valid = replace(course, sections=[replace(section, activities=list(section.activities))])
+    assert not validate_course(valid).errors
+    assert export_course_json(valid, dest).read_bytes() == baseline
