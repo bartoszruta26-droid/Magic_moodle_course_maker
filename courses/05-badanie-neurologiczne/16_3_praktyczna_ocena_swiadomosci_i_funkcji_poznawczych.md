@@ -272,6 +272,42 @@ NICE wskazuje, że wybór prób i interpretacja uwzględniają wcześniejsze mo�
 
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.18.11](https://www.nice.org.uk/guidance/NG252/chapter/rehabilitation-to-maintain-improve-or-support-function) i [uzasadnienie](https://www.nice.org.uk/guidance/ng252/chapter/Rationale-and-impact). Odczyt 9 XII 2026. Wytyczne brytyjskie nie zastępują lokalnych procedur ani zakresu uprawnień.
 
+<a id="zmeczenie-kierunek-i-zmiennosc"></a>
+
+### 2.2.15. Zmęczenie a codzienne zadanie: dwa kierunki obserwacji
+
+W rozmowie opisz zarówno to, jak zmęczenie wpływa na działanie, jak i to, jak działanie wpływa na później odczuwane zmęczenie. Zbieraj przykłady z lepszego i gorszego okresu, zapisując porę, warunki i źródło. Jednorazowe dobre wykonanie nie wyklucza trudności poza gabinetem. Obserwacja po zadaniu nie dowodzi sama przyczyny.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| ZDK1 | Zadanie wykonano poprawnie w gabinecie. Osoba opisuje, że po podobnej czynności w domu odkłada rozmowę telefoniczną. | Zapisz dobre wykonanie i zgłoszony późniejszy wpływ oddzielnie. Nie wpisuj braku zmęczenia. |
+| ZDK2 | W dniach z silniejszym zmęczeniem osoba prosi o krótsze instrukcje. Nie wiadomo, czy instrukcje wpływają na późniejsze zmęczenie. | Udokumentuj wpływ na odbiór polecenia. Drugi kierunek pozostaje nieustalony. |
+| ZDK3 | Zadanie trwało śladowo dłużej po porannych zakupach; osoba nie odczuła różnicy w zmęczeniu. | Zapisz czas i zgłoszenie osobno. Sam czas wykonania nie rozstrzyga o występowaniu zmęczenia. |
+| ZDK4 | Jest tylko notatka z gorszego dnia; zaplanowano ponowną rozmowę. | Zapisz brak opisu dnia lepszego, nie zakładaj stałego nasilenia na podstawie jednej obserwacji. |
+| ZDK5 | Osoba zauważa problem po wysiłku, a bliski opisuje trudności już przed nim. | Każdą relację zapisz z zakresem czasu. Doprecyzuj, czy dotyczy tej samej sytuacji, zamiast uśredniać relacje. |
+
+**Ćwiczenie:** [karta ZDK (CSV)](materialy/16_3_karta_zdk.csv) i [dwa pytania GIFT](question-bank/16_3_zdk.gift). Rozdziel obserwację od interpretacji. Ćwiczenie nie zastępuje oceny klinicznej.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.14.1–1.14.3](https://www.nice.org.uk/guidance/NG252/chapter/rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie, nie określają uprawnień w Polsce.
+
+<a id="zmeczenie-czynnik-zgloszony-i-oceniony"></a>
+
+### 2.2.16. Wzmianka o czynniku to nie potwierdzona przyczyna zmęczenia
+
+W ocenie rehabilitacyjnej NICE zaleca sprawdzenie czynników mogących wpływać na zmęczenie, w razie potrzeby z udziałem specjalisty. W dokumentacji rozdziel: czynnik zasugerowany, czynnik rzeczywiście oceniony i wniosek zespołu. Zbieżność z gorszym snem, zmianą leków lub innym objawem nie pozwala sama przypisać przyczyny. Ćwiczenie dotyczy przekazania informacji, nie zlecania badań ani zmiany leczenia.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| ZCP1 | Osoba wiąże nasilenie zmęczenia z gorszym snem; jakości snu dotąd nie oceniono. | Zapisz relację i status „nie oceniono”. Przekaż informację właściwemu członkowi zespołu, bez przypisywania przyczyny. |
+| ZCP2 | Dziennik opisuje zmianę po zmianie leku, ale brak dokładnego czasu i dawki. | Zachowaj zgłoszoną chronologię z ograniczeniem. Nie formułuj polecenia zmiany leku. |
+| ZCP3 | W notatce wpisano „brak innych czynników”; nie odnotowano, o co zapytano. | Nie uznawaj ogólnego wpisu za pełną ocenę. Doprecyzuj jej faktyczny zakres. |
+| ZCP4 | Zespół ocenił sen; kwestie żywienia i inne możliwe obciążenia nie zostały omówione. | Wskaż zakres i wynik oceny snu oraz obszary pozostające nierozpoznane, bez generalizacji. |
+| ZCP5 | Osoba nie jest pewna, czy objaw nasila się z gorszym nastrojem, a opiekun ma inną obserwację. | Zapisz dwie perspektywy i niepewność. Nie używaj różnicy relacji do stawiania rozpoznania. |
+
+**Ćwiczenie:** [karta ZCP (CSV)](materialy/16_3_karta_zcp.csv) i [dwa pytania GIFT](question-bank/16_3_zcp.gift). Rozdziel obserwację od interpretacji. Ćwiczenie nie zastępuje oceny klinicznej.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.14.4](https://www.nice.org.uk/guidance/NG252/chapter/rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie, nie określają uprawnień w Polsce.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.

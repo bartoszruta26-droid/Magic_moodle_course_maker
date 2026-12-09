@@ -1,0 +1,11 @@
+::ZCP01:: Jaki status nadać zgłoszeniu o gorszym śnie przed jego oceną? {
+=Czynnik zgłoszony, jeszcze nie oceniony.#Relacja nie jest potwierdzeniem mechanizmu.
+~Potwierdzona przyczyna.#Na to nie ma jeszcze podstawy.
+~Brak jakichkolwiek czynników.#Brak oceny nie jest ustaleniem ujemnym.
+}
+
+::ZCP02:: Co wynika z adnotacji o ocenie snu bez informacji o pozostałych obszarach? {
+=Można opisać zakres oceny snu, a pozostałe obszary oznaczyć jako nieudokumentowane.#Zasięg wniosku powinien odpowiadać zasięgowi oceny.
+~Wszystkie możliwe czynniki zostały ocenione.#Nie ma dokumentacji pełnego zakresu.
+~Całą ocenę należy wpisać jako niewykonaną.#Ocena snu została odnotowana.
+}

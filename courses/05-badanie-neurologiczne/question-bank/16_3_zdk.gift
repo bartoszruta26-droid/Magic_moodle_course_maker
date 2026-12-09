@@ -1,0 +1,11 @@
+::ZDK01:: Jak zapisać prawidłowe wykonanie próby i zgłoszoną trudność w domu? {
+=Zachować obie informacje z rozróżnieniem kontekstu.#Pojedyncza próba nie rozstrzyga o działaniu poza nią.
+~Odrzucić relację z domu.#Jedna obserwacja nie wyklucza trudności w innym otoczeniu.
+~Wynik testu należy zmienić wstecz.#Relacja nie zastępuje kryteriów punktacji.
+}
+
+::ZDK02:: Czy zmęczenie opisane po czynności samo wystarcza do ustalenia przyczyny? {
+=Nie. Ustala kolejność w relacji, nie potwierdza mechanizmu.#Należy rozdzielić chronologię od wnioskowania o przyczynie.
+~Tak, każda wcześniejsza czynność jest przyczyną.#Sama kolejność nie dowodzi związku przyczynowego.
+~Nie, więc relację trzeba usunąć.#Relacja ma wartość opisową mimo ograniczenia.
+}
