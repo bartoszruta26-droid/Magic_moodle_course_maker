@@ -1641,6 +1641,42 @@ Według stanowiska ISCD nowe złamanie lub pojawienie się nowego czynnika ryzyk
 
 1. International Society for Clinical Densitometry. Official Adult Positions 2023. [Follow-up BMD Measurements](https://iscd.org/official-positions-2023/). Odczyt 9 XII 2026. Stanowisko międzynarodowe; decyzje kliniczne zależą od lokalnych wytycznych i kompetencji.
 
+<a id="tbs-zakres-bmi-i-oprogramowanie"></a>
+
+### 19.14. Warunek zakresu BMI dla TBS dotyczy zastosowanego oprogramowania
+
+W stanowisku ISCD dla dorosłych stosowanie TBS (wskaźnika tekstury kości beleczkowej) ograniczono do zakresu BMI zalecanego przez producenta. W karcie odczytu zapisz zakres właściwy dla zastosowanego oprogramowania oraz informację, czy można go odnieść do badania. Nie wpisuj jednego uniwersalnego zakresu dla wszystkich produktów. Spełnienie warunku BMI nie zastępuje sprawdzenia obrazu ani innych warunków jakości.
+
+| ID | Fikcyjna sytuacja | Klucz interpretacji |
+| --- | --- | --- |
+| ZBO1 | Jest wynik TBS i udokumentowany BMI, ale w raporcie nie określono użytego oprogramowania. | Nie zakładaj zakresu z innego urządzenia. Oznacz brak potwierdzenia zakresu zastosowania. |
+| ZBO2 | Pracownia potwierdza, że BMI leży poza zakresem zalecanym dla zastosowanego oprogramowania. | Odnotuj ograniczenie TBS; nie opisuj go jako prawidłowego wyniku. Jakość innych pomiarów ocenia się oddzielnie. |
+| ZBO3 | BMI mieści się w zalecanym zakresie, ale obraz zawiera zgłoszony ciężki artefakt. | Warunek BMI i warunek jakości obrazu są odrębne. Nie przełamuj ograniczenia obrazu samym BMI. |
+| ZBO4 | W starszym raporcie użyto innej wersji oprogramowania; jej warunków nie znamy. | Nie przenoś granic z nowszego raportu na starszy bez potwierdzenia. |
+| ZBO5 | Informacja o BMI pochodzi z późniejszego badania, a danych z dnia pomiaru nie przytoczono. | Oddziel daty. Nie traktuj późniejszego wpisu jako dowodu, że warunek wcześniejszego odczytu był spełniony. |
+
+**Praca własna:** [karta ZBO (CSV)](assets/5_8_karta_tbs_zakres_bmi.csv). Zapisz obserwację, jej podstawę i ograniczenie. Materiał dydaktyczny, nie indywidualna porada.
+
+1. International Society for Clinical Densitometry. Official Adult Positions 2023. [Trabecular Bone Score](https://iscd.org/official-positions-2023/). Odczyt 9 XII 2026. Stanowisko międzynarodowe, nie określa uprawnień ani prawa w Polsce.
+
+<a id="tbs-korekta-frax-a-porownanie"></a>
+
+### 19.15. FRAX z korektą TBS i bez niej to nie dwa pomiary w czasie
+
+Stanowisko ISCD traktuje TBS jako dane pomocnicze do korekty oszacowanego ryzyka, gdy użyteczny wynik jest dostępny. Wersja oszacowania z korektą TBS i bez niej mogą powstać tego samego dnia z tego samego badania. Dla każdego wyniku ustal datę, rodzaj przewidywanego zdarzenia, model oraz to, czy i jak uwzględniono TBS. Liczb nie uśrednia się i nie przedstawia jako obserwowanego efektu leczenia.
+
+| ID | Fikcyjna sytuacja | Klucz interpretacji |
+| --- | --- | --- |
+| KFP1 | Na raporcie są obliczenia FRAX bez korekty i z korektą TBS dla tego samego dnia. | Opisz dwa warianty obliczenia. Różnica nie mierzy zmiany stanu w czasie. |
+| KFP2 | W starszym raporcie był tylko FRAX bez korekty, a w nowszym tylko wynik skorygowany. | Nie przypisuj różnicy samej zmianie stanu. Ustal porównywalność modelu i danych wejściowych. |
+| KFP3 | Podano wartość TBS obok FRAX, ale nie opisano, czy wprowadzono ją do obliczenia. | Sąsiadujące liczby nie potwierdzają zastosowania korekty. |
+| KFP4 | Dwa wyniki dotyczą odpowiednio biodra i głównego złamania osteoporotycznego, oba po korekcie TBS. | Rozróżnij przewidywane zdarzenia. Jedna korekta nie czyni z nich tej samej miary. |
+| KFP5 | W komentarzu zalecono interpretację wyłącznie na podstawie TBS, bez innych danych. | TBS nie jest samodzielną podstawą decyzji terapeutycznej. Przekaż ograniczenie do zespołu, nie formułuj zalecenia leczenia. |
+
+**Praca własna:** [karta KFP (CSV)](assets/5_8_karta_tbs_korekta_frax.csv). Zapisz obserwację, jej podstawę i ograniczenie. Materiał dydaktyczny, nie indywidualna porada.
+
+1. International Society for Clinical Densitometry. Official Adult Positions 2023. [Trabecular Bone Score](https://iscd.org/official-positions-2023/). Odczyt 9 XII 2026. Stanowisko międzynarodowe, nie określa uprawnień ani prawa w Polsce.
+
 ## 20. Ćwiczenia praktyczne
 
 ### Ćwiczenie 1. Dobór parametru T-score lub Z-score

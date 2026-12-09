@@ -740,6 +740,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Pomiar wykonany, wynik pominięty i wynik z zastrzeżeniem](5_8_badania_densytometryczne_dxa_dexa.md#dxa-pomiar-wykonany-a-zaraportowany) · [karta WPZ (CSV)](assets/5_8_karta_pomiaru_i_raportu.csv)
 - [Cel ponownego pomiaru to coś więcej niż upływ czasu](5_8_badania_densytometryczne_dxa_dexa.md#dxa-cel-kontroli-a-kalendarz) · [karta CKD (CSV)](assets/5_8_karta_cel_kontroli_dxa.csv)
 - [Nowe złamanie lub nowy czynnik ryzyka zmienia kontekst kontroli](5_8_badania_densytometryczne_dxa_dexa.md#dxa-nowe-zdarzenie-a-kontrola) · [karta NZD (CSV)](assets/5_8_karta_nowe_zdarzenie_dxa.csv)
+- [Warunek zakresu BMI dla TBS dotyczy zastosowanego oprogramowania](5_8_badania_densytometryczne_dxa_dexa.md#tbs-zakres-bmi-i-oprogramowanie) · [karta ZBO (CSV)](assets/5_8_karta_tbs_zakres_bmi.csv)
+- [FRAX z korektą TBS i bez niej to nie dwa pomiary w czasie](5_8_badania_densytometryczne_dxa_dexa.md#tbs-korekta-frax-a-porownanie) · [karta KFP (CSV)](assets/5_8_karta_tbs_korekta_frax.csv)
 - [Porównanie badań VFA](5_8_badania_densytometryczne_dxa_dexa.md#942-vfa-przy-kontroli-nowo-opisane-nie-zawsze-jest-nowe) · [karta CSV](materialy/5_8_karta_porownania_vfa.csv)
 - [Cel dalszego obrazowania po VFA](5_8_badania_densytometryczne_dxa_dexa.md#vfa-cel-dalszego-obrazowania) · [karta CSV](materialy/5_8_karta_celu_dalszego_obrazowania.csv)
 - [Pediatryczna VFA i cel dodatkowego obrazowania](5_8_badania_densytometryczne_dxa_dexa.md#vfa-pediatryczna-decyzja-obrazowa) · [karta CSV](materialy/5_8_karta_pediatrycznej_vfa.csv)

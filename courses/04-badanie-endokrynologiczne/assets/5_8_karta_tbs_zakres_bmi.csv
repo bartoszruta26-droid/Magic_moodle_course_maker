@@ -1,0 +1,6 @@
+"ID","Fikcyjna sytuacja","Klucz interpretacji"
+"ZBO1","Jest wynik TBS i udokumentowany BMI, ale w raporcie nie określono użytego oprogramowania.","Nie zakładaj zakresu z innego urządzenia. Oznacz brak potwierdzenia zakresu zastosowania."
+"ZBO2","Pracownia potwierdza, że BMI leży poza zakresem zalecanym dla zastosowanego oprogramowania.","Odnotuj ograniczenie TBS; nie opisuj go jako prawidłowego wyniku. Jakość innych pomiarów ocenia się oddzielnie."
+"ZBO3","BMI mieści się w zalecanym zakresie, ale obraz zawiera zgłoszony ciężki artefakt.","Warunek BMI i warunek jakości obrazu są odrębne. Nie przełamuj ograniczenia obrazu samym BMI."
+"ZBO4","W starszym raporcie użyto innej wersji oprogramowania; jej warunków nie znamy.","Nie przenoś granic z nowszego raportu na starszy bez potwierdzenia."
+"ZBO5","Informacja o BMI pochodzi z późniejszego badania, a danych z dnia pomiaru nie przytoczono.","Oddziel daty. Nie traktuj późniejszego wpisu jako dowodu, że warunek wcześniejszego odczytu był spełniony."

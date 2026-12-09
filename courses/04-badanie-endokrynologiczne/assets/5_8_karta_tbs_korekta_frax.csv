@@ -1,0 +1,6 @@
+"ID","Fikcyjna sytuacja","Klucz interpretacji"
+"KFP1","Na raporcie są obliczenia FRAX bez korekty i z korektą TBS dla tego samego dnia.","Opisz dwa warianty obliczenia. Różnica nie mierzy zmiany stanu w czasie."
+"KFP2","W starszym raporcie był tylko FRAX bez korekty, a w nowszym tylko wynik skorygowany.","Nie przypisuj różnicy samej zmianie stanu. Ustal porównywalność modelu i danych wejściowych."
+"KFP3","Podano wartość TBS obok FRAX, ale nie opisano, czy wprowadzono ją do obliczenia.","Sąsiadujące liczby nie potwierdzają zastosowania korekty."
+"KFP4","Dwa wyniki dotyczą odpowiednio biodra i głównego złamania osteoporotycznego, oba po korekcie TBS.","Rozróżnij przewidywane zdarzenia. Jedna korekta nie czyni z nich tej samej miary."
+"KFP5","W komentarzu zalecono interpretację wyłącznie na podstawie TBS, bez innych danych.","TBS nie jest samodzielną podstawą decyzji terapeutycznej. Przekaż ograniczenie do zespołu, nie formułuj zalecenia leczenia."
