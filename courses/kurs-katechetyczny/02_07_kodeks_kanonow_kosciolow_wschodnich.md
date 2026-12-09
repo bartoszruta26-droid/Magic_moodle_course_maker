@@ -1300,6 +1300,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty PWI (CSV)](assets/02_07_karta_podstawy_i_wiedzy.csv). Zapisz osobno podane fakty, właściwy przepis i to, czego nie da się ustalić na podstawie scenki. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna, nie decyzja w indywidualnej sprawie.
 
+<a id="cceo-przyczyny-i-wlasciwosc"></a>
+
+### 5.73. Przyczyny przeszkód i właściwość do udzielenia dyspensy
+
+[CCEO, kan. 766–767](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 766 rozróżnia odmienne przyczyny przeszkód od powtórzenia tej samej przyczyny. Dla tej drugiej sytuacji ustanawia regułę z określonymi wyjątkami; nie należy przenosić ich na cały katalog. Kan. 767 §1 opisuje uprawnienia biskupa eparchialnego i hierarchy instytutu życia konsekrowanego wobec podległych im osób, z wyjątkiem m.in. spraw skierowanych do forum sądowego i przeszkód z odsyłacza do kan. 762 §1 nr 2–4. W przypadkach zastrzeżonych §2 rozróżnia właściwość patriarchy oraz Stolicy Apostolskiej według położenia zamieszkania lub quasi-zamieszkania. Ustalenie właściwości nie oznacza udzielenia dyspensy.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| PWY1 | W teczce są dwa opisy tego samego fikcyjnego zdarzenia. Czy liczba zapisów sama wykazuje dwie przeszkody? | Nie. Porównaj przyczyny, a nie liczbę kartek. Oddziel też wielokrotny opis tego samego zdarzenia od rzeczywistego powtórzenia przyczyny. |
+| PWY2 | Ustalono dwie odrębne przyczyny. Uczestnik zakłada, że formularz może uwzględnić tylko jedną. | Kan. 766 rozróżnia odmienne przyczyny. Nie pomijaj drugiej tylko dlatego, że sprawy dotyczą jednej osoby. |
+| PWY3 | Hipotetyczna przeszkoda opiera się na fakcie przekazanym już do rozpoznania sądowego. Ktoś powołuje się wyłącznie na miejscową kompetencję ogólną. | Najpierw uwzględnij wyjątek z §1 i sprawdź regułę właściwości §2. Nie utożsamiaj własnej wiedzy o sprawie z prawem do decyzji. |
+| PWY4 | Hipotetyczny kandydat w sprawie zastrzeżonej mieszka poza granicami terytorium właściwego Kościoła patriarchalnego i nie ma w jego granicach quasi-zamieszkania. | Dla wypadków określonych w §2 właściwa jest w tym układzie Stolica Apostolska. Zapis o miejscu służy analizie właściwości, nie rozstrzyga wniosku. |
+
+**Ćwiczenie:** [karty PWY (CSV)](assets/02_07_karta_przyczyn_i_wlasciwosci.csv). Przy każdej sytuacji odnotuj, co wynika z normy, a co wymaga ustalenia w rzeczywistych aktach. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna, nie decyzja w indywidualnej sprawie.
+
+<a id="cceo-zakres-dyspensy"></a>
+
+### 5.74. Co obejmuje dyspensa i czego nadal nie rozstrzyga?
+
+[CCEO, kan. 767 §3 i 768](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 767 §3 dotyczy wyjątkowej sytuacji pilnej i ukrytej przy spełnieniu określonych warunków. Uprawnienie spowiednika dotyczy wtedy wyłącznie godziwego wykonywania święceń już przyjętych, z obowiązkiem możliwie szybkiego zwrócenia się do właściwej władzy. Kan. 768 §1 wymaga wskazania wszystkich przeszkód we wniosku i odróżnia zatajenie w złej wierze od przemilczenia w dobrej wierze, przy którym również istnieją wyraźne wyjątki. §3 dotyczy stopni święceń w zakresie dyspensy ogólnej od przeszkód do ich przyjęcia, nie zastępuje jednak decyzji o dopuszczeniu.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| ZDY1 | Kandydat przywołuje tryb pilny z kan. 767 §3 jako tytuł do przyjęcia pierwszego stopnia. | Ten przepis dotyczy wykonywania już przyjętych święceń, nie dopuszczenia do ich przyjęcia. |
+| ZDY2 | W scenariuszu przyjęto wyjątkowe warunki z kan. 767 §3. W notatce wpisano: „nie trzeba się już zwracać do właściwej władzy”. | Zachowaj warunek możliwie szybkiego zwrócenia się do właściwej władzy. Doraźne rozwiązanie nie zastępuje tego kroku. |
+| ZDY3 | W fikcyjnym wniosku nie wymieniono przeszkody; następnie pojawia się pytanie, czy ujęto ją w dyspensie ogólnej. | Rozróżnij dobrą i złą wiarę oraz sprawdź wyjątki, w tym odsyłacz do kan. 762 §1 nr 4 i sprawy skierowane do forum sądowego. Nie ustalaj faktów na podstawie samego braku wpisu. |
+| ZDY4 | Akta hipotetycznie zawierają dyspensę ogólną od przeszkód do przyjęcia święceń. Ktoś uznaje ją za decyzję przyjmującą kandydata na każdy stopień. | Odróżnij zakres dyspensy opisany w §3 od dopuszczenia, spełnienia innych wymagań i samego obrzędu. |
+
+**Ćwiczenie:** [karty ZDY (CSV)](assets/02_07_karta_zakresu_dyspensy.csv). Przy każdej sytuacji odnotuj, co wynika z normy, a co wymaga ustalenia w rzeczywistych aktach. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna, nie decyzja w indywidualnej sprawie.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
