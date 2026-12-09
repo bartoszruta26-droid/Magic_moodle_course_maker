@@ -118,6 +118,22 @@ Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) be
 
 **Praca własna:** [karta CPF (CSV)](materialy/4_5_karta_czestosci_pantingu.csv) i [bank GIFT lekcji](question-bank/4_5.gift). Porównaj CPF1 i CPF5: przy tej samej częstości zmienia się jakość zapisu. W CPF6 wskaż brakujące dane i uzasadnij, dlaczego nie wolno dopisać oceny całej sesji. Scenki służą do czytania opisu pomiaru, nie do samodzielnego przeprowadzania badania ani podejmowania decyzji klinicznych. Źródło odczytano 9 XII 2026.
 
+<a id="frc-stabilnosc-przed-zastawka"></a>
+
+### 2.7. Stabilny poziom końcowowydechowy przed zamknięciem zastawki
+
+**Cel:** rozdziel jakość oddechów przed zamknięciem zastawki od oceny powtarzalności między próbami (§2.3). [ERS/ATS 2023, tabela 2 i jej przypis](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=17) [1] opisuje stabilność na podstawie co najmniej trzech spokojnych oddechów. Różnica między największą a najmniejszą objętością końcowowydechową ma mieścić się w granicy 15% objętości oddechowej. W ćwiczeniach objętość oddechowa jest jawnie podana; **nie** dziel przez średnią poziomów końcowowydechowych ani przez średnią FRC. Stabilność przed zamknięciem nie zastępuje kontroli zapisu przy zamkniętej zastawce (§2.6), oceny powiązanej spirometrii ani oceny sesji.
+
+| ID | Fikcyjna sytuacja | Klucz do odczytu |
+|---|---|---|
+| SPZ1 | Trzy spokojne oddechy; objętości końcowowydechowe 2,50; 2,54; 2,55 l. Objętość oddechowa w ćwiczeniu 0,50 l. | Rozstęp 0,05 l to 10% objętości oddechowej. Spełnia warunek stabilności, a nie wszystkie kryteria akceptowalności próby. |
+| SPZ2 | Trzy narastające kolejne poziomy 2,50; 2,55; 2,60 l. Objętość oddechowa 0,50 l. | Rozstęp 0,10 l to 20%. Nie spełnia warunku; narastanie w spokojnych oddechach jest osobną obserwacją jakościową. |
+| SPZ3 | Trzy poziomy 2,500; 2,545; 2,575 l. Objętość oddechowa 0,500 l. | 0,075 l to dokładnie 15%. Mieści się w granicy dla tej obserwacji. Nie zaokrąglaj liczb przed porównaniem. |
+| SPZ4 | Zapisano tylko dwa udokumentowane końce wydechu o różnicy 0,01 l. | Liczby są sobie bliskie, ale dwa oddechy nie wystarczają do potwierdzenia warunku co najmniej trzech. |
+| SPZ5 | W notatce wpisano 5% dla rozstępu odrębnych FRC w sesji. Brak zapisu oddechów przed zamknięciem zastawki. | Powtarzalność między próbami nie dowodzi stabilności oddechów przed zamknięciem. Wskaźniki odnoszą się do innych danych i mianowników. |
+
+**Praca własna:** [karta SPZ (CSV)](materialy/4_5_karta_stabilnosci_przed_zastawka.csv) i [bank GIFT lekcji](question-bank/4_5.gift). Oblicz stosunki dla SPZ1–SPZ3, a następnie zapisz osobno, co można udokumentować dla SPZ4 i SPZ5. Scenki służą czytaniu raportu technicznego; nie są instrukcją samodzielnego badania ani poradą kliniczną. Źródło odczytano 9 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.

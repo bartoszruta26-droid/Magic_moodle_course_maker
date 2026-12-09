@@ -101,3 +101,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Próba zawsze spełnia wszystkie kryteria.#Częstość nie rozstrzyga pozostałych warunków.
 ~Każda próba powyżej 1,0 Hz jest automatycznie odrzucana.#Tabela dopuszcza część prób w zależności od obturacji i reszty kryteriów.
 }
+
+::PUL45_SPZ1::Rozstęp objętości końcowowydechowych dla trzech spokojnych oddechów to 0,05 l. Objętość oddechowa wynosi 0,50 l. Co wynika z tego zapisu? {
+=Rozstęp to 10 procent objętości oddechowej i mieści się w granicy stabilności.#Tak. Nie przesądza to o jakości całej sesji.
+~Rozstęp trzeba podzielić przez średnią FRC.#Byłby to mianownik innego wskaźnika.
+~Potwierdzono poprawność wszystkich prób.#Opis dotyczy jednego odcinka zapisu.
+}
+
+::PUL45_SPZ2::Dwie objętości końcowowydechowe są prawie identyczne. Czy wystarcza to do potwierdzenia stabilności przed zamknięciem zastawki? {
+=Nie. Brakuje co najmniej trzeciego udokumentowanego oddechu.#Tak. Mała różnica nie zastępuje wymaganej liczby oddechów.
+~Tak, dowolne dwa oddechy są wystarczające.#To nie spełnia liczebności opisanej w standardzie.
+~Tak, jeśli potem FRC było powtarzalne.#Powtarzalność osobnych prób nie jest tym samym pomiarem.
+}

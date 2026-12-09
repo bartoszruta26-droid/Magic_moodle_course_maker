@@ -1,0 +1,6 @@
+"id","sytuacja","klucz"
+"SPZ1","Trzy spokojne oddechy; objętości końcowowydechowe 2,50; 2,54; 2,55 l. Objętość oddechowa w ćwiczeniu 0,50 l.","Rozstęp 0,05 l to 10% objętości oddechowej. Spełnia warunek stabilności, a nie wszystkie kryteria akceptowalności próby."
+"SPZ2","Trzy narastające kolejne poziomy 2,50; 2,55; 2,60 l. Objętość oddechowa 0,50 l.","Rozstęp 0,10 l to 20%. Nie spełnia warunku; narastanie w spokojnych oddechach jest osobną obserwacją jakościową."
+"SPZ3","Trzy poziomy 2,500; 2,545; 2,575 l. Objętość oddechowa 0,500 l.","0,075 l to dokładnie 15%. Mieści się w granicy dla tej obserwacji. Nie zaokrąglaj liczb przed porównaniem."
+"SPZ4","Zapisano tylko dwa udokumentowane końce wydechu o różnicy 0,01 l.","Liczby są sobie bliskie, ale dwa oddechy nie wystarczają do potwierdzenia warunku co najmniej trzech."
+"SPZ5","W notatce wpisano 5% dla rozstępu odrębnych FRC w sesji. Brak zapisu oddechów przed zamknięciem zastawki.","Powtarzalność między próbami nie dowodzi stabilności oddechów przed zamknięciem. Wskaźniki odnoszą się do innych danych i mianowników."
