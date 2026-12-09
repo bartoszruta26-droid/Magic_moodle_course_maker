@@ -1,0 +1,11 @@
+::NR16_PPZ1::Osoba sama otworzyła kalendarz i odczytała poprawną godzinę. Co wolno zapisać? {
+=Samodzielnie użyła pomocy i poprawnie odczytała wpis.#Tak. Obserwacja dotyczy wykonania z pomocą.
+~Odtworzyła godzinę bez korzystania z pomocy.#Kalendarz był dostępny i został użyty.
+~Używa kalendarza samodzielnie we wszystkich sytuacjach.#Jedna scenka nie pozwala rozszerzyć wniosku.
+}
+
+::NR16_PPZ2::Osoba odnalazła właściwy wpis po wskazaniu kalendarza. Co odnotować? {
+=Udzieloną wskazówkę i samodzielne odszukanie wpisu po niej.#Tak. To dwa różne elementy wykonania.
+~Samodzielne rozpoczęcie bez wskazówki.#Nie odpowiada opisowi próby.
+~Że badająca podała poprawną godzinę.#Wskazanie pomocy nie oznacza podania odpowiedzi.
+}

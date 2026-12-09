@@ -56,6 +56,22 @@ Uwaga potrzebna jest do śledzenia rozmowy lub słuchania instrukcji. Prawidłow
 
 **Ćwiczenie:** [karta UWF (CSV)](materialy/16_3_karta_uwagi_wzrokowej.csv) i [dwa pytania GIFT](question-bank/16_3_uwaga_wzrokowa_w_zadaniu.gift). W UWF1 pokaż, czego próba przy stole nie rozstrzyga; w UWF4 wskaż, dlaczego obserwacja ruchu nie zastępuje potwierdzenia spostrzeżenia. Źródło odczytano 9 XII 2026; brytyjskie wytyczne nie określają zakresu uprawnień w Polsce.
 
+<a id="pomoc-pamieciowa-w-zadaniu"></a>
+
+#### 2.2.2. Pomoc pamięciowa: rozpoczęcie, odszukanie i użycie informacji
+
+[NICE NG236, zalecenia 1.5.5–1.5.6](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations) rozróżnia ocenę pamięci i wpływu trudności na codzienność od korzystania z pomocy zewnętrznych w rehabilitacji po udarze. W tej stacji dokumentujemy wyłącznie **wykonanie zadania z dostępną pomocą**. Oddziel, kto zainicjował użycie pomocy, kto odnalazł wpis i czy osoba poprawnie użyła informacji. Jeśli porównujesz dwie obserwacje, najpierw sprawdź, czy podano taką samą instrukcję i udzielono porównywalnego wsparcia. Nie przenoś wyniku scenki na skalę standaryzowanego testu.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+|---|---|---|
+| PPZ1 | Osoba samodzielnie otworzyła kalendarz i odnalazła umówioną godzinę. | Zapisz samodzielne sięgnięcie po pomoc i poprawne użycie. Nie opisuj tego jako odtworzenia godziny z pamięci. |
+| PPZ2 | Osoba znalazła godzinę po wskazaniu kalendarza; nikt nie podał odpowiedzi. | Zapisz podpowiedź użycia pomocy i samodzielne odczytanie godziny. Nie przypisuj samodzielnej inicjacji. |
+| PPZ3 | Badająca otworzyła właściwą stronę i odczytała godzinę; osoba powtórzyła ją poprawnie. | Udokumentuj, kto odszukał i podał informację. Powtórzenie nie dowodzi samodzielnego korzystania z kalendarza. |
+| PPZ4 | Osoba otworzyła kalendarz bez pomocy, ale odczytała wpis z sąsiedniego dnia. | Oddziel samodzielne uruchomienie strategii od błędnego wyboru wpisu. Nie rozstrzygaj przyczyny z jednej obserwacji. |
+| PPZ5 | W rozmowie osoba mówi, że używa kalendarza w domu. W scenariuszu nie obserwowano jej przy tym zadaniu. | Oznacz informację jako samoopis. Nie zapisuj wyniku obserwacji ani nie wnioskuj o samodzielności w innych warunkach. |
+
+**Ćwiczenie:** [karta PPZ (CSV)](materialy/16_3_karta_korzystania_z_pomocy_pamieciowych.csv) i [dwa pytania GIFT](question-bank/16_3_korzystanie_z_pomocy_pamieciowych.gift). Porównaj PPZ1–PPZ3: końcowa odpowiedź może być taka sama, chociaż kto inny znajduje wpis i podaje informację. W PPZ4 zapisz osobno to, co wykonano samodzielnie, i to, czego nie wykonano prawidłowo. Nie odbieraj potrzebnego wsparcia po to, by uzyskać wynik na stacji. To materiał ćwiczeniowy na podstawie brytyjskich wytycznych rehabilitacyjnych odczytanych 9 XII 2026, nie instrukcja postępowania w ostrym stanie ani rozszerzenie polskich kompetencji.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
