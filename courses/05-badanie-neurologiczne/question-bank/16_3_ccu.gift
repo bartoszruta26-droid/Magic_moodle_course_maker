@@ -1,0 +1,11 @@
+::CCU01:: W gabinecie po wskazówce udało się przekazać prośbę. Brak danych spoza gabinetu. Co zapisać? {
+=Wykonanie w gabinecie z pomocą; użycie poza nim niepotwierdzone.#Oceniono konkretną sytuację.
+~Samodzielność w każdej rozmowie.#To szerszy wniosek niż dowód.
+~Nie przeprowadzono żadnej próby.#Próba gabinetowa się odbyła.
+}
+
+::CCU02:: Osoba sama relacjonuje jedną udaną rozmowę poza gabinetem. Co odnotować? {
+=Opisać zdarzenie i wskazać, że to relacja osoby.#Źródło i warunki pozostają widoczne.
+~Opisać jako bezpośrednią obserwację zespołu.#Zespół nie widział rozmowy.
+~Uznać brak użycia strategii.#Relacja dotyczy jej użycia.
+}

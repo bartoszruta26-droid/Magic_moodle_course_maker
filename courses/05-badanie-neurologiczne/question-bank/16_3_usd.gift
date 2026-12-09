@@ -1,0 +1,11 @@
+::USD01:: Wpis potwierdza obecność bliskiego na szkoleniu, ale nie wykonanie ćwiczenia. Co jest potwierdzone? {
+=Udział w spotkaniu, nie umiejętność ani efekt.#Obecność nie dowodzi działania.
+~Samodzielna obsługa każdej rozmowy.#Tego nie sprawdzono.
+~Odmowa wsparcia przez bliskiego.#Brak danych nie dowodzi odmowy.
+}
+
+::USD02:: Jedna osoba z otoczenia użyła strategii w próbie domowej. Jak raportować? {
+=Wynik konkretnej próby u tej osoby.#Wniosek nie obejmuje nieobserwowanych uczestników.
+~Zastosowanie przez wszystkich bliskich.#Innych nie sprawdzono.
+~Nie było obserwacji w domu.#Opis potwierdza próbę domową.
+}

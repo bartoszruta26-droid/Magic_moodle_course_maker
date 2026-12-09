@@ -380,6 +380,40 @@ Celem wsparcia komunikacji jest funkcjonalna zmiana w sytuacjach ważnych dla os
 
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.19.4–5](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie, nie określają uprawnień w Polsce.
 
+<a id="komunikacja-cwiczenie-a-uzycie"></a>
+
+### 2.2.21. Ćwiczenie komunikacji a jej użycie w codziennym zadaniu
+
+NICE zaleca rozważenie nauki umiejętności komunikacyjnych, które osoba może ćwiczyć i wykorzystywać w codziennym otoczeniu. Podczas przekazania informacji zapisuj osobno cel osoby, warunki ćwiczenia i obserwację z innego otoczenia. Udane ćwiczenie w gabinecie może opisywać wykonanie w tych warunkach, nie dowodzi jednak użycia umiejętności w każdej sytuacji.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| CCU1 | W spokojnej sali osoba przekazała prośbę po przypomnieniu, lecz nie ma jeszcze opisu użycia poza salą. | Odnotuj poprawne wykonanie po pomocy i brak dowodu użycia w innym otoczeniu. |
+| CCU2 | Osoba relacjonuje, że raz spontanicznie skorzystała z wyuczonej strategii podczas zakupów. | Zapisz konkretną sytuację i źródło relacji; nie przedstawiaj jej jako obserwacji prowadzącego ani jako reguły. |
+| CCU3 | Rozmowa ma inne tempo i partnera niż ćwiczenie; osoba skorzystała z pomocy. | Opisz warunki i zakres wsparcia, zamiast sprowadzać wynik do słów „potrafi” albo „nie potrafi”. |
+| CCU4 | W dokumentacji jest zaplanowane użycie strategii w codziennym zadaniu, bez późniejszego zapisu. | Zapisz plan jako plan, a wykonanie i wynik jako niepotwierdzone. |
+
+**Ćwiczenie:** [karta CCU (CSV)](materialy/16_3_karta_ccu.csv) i [dwa pytania GIFT](question-bank/16_3_ccu.gift). Scenariusze uczą dokumentacji, nie zalecają indywidualnego postępowania.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.19.6](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie, nie określają uprawnień w Polsce.
+
+<a id="komunikacja-udzial-szkolenie-dowod"></a>
+
+### 2.2.22. Szkolenie partnera rozmowy a sprawdzenie jego zachowania
+
+NICE wskazuje, że można rozważyć prowadzoną przez specjalistę terapii mowy i języka edukację bliskich i opiekunów. W zapisie rozdziel obecność na spotkaniu, zachowanie przećwiczone w zadaniu i późniejszą obserwację rozmowy. Pilnuj uzgodnionego udziału osoby i tego, czy sposób wsparcia pomaga jej samodzielnie przekazać informację, zamiast zastępować jej wypowiedź.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| USD1 | Bliski był na spotkaniu, ale nie odnotowano jego udziału w ćwiczeniu. | Zapisz obecność, nie przypisuj wykonania ani skuteczności wsparcia. |
+| USD2 | W scenie pracy w parach partner poczekał na odpowiedź i potwierdził znaczenie bez dopowiadania. | Opisz zachowanie w ćwiczeniu. Nie przenoś wyniku na kontakty poza nim bez danych. |
+| USD3 | Bliski zgłasza, że często odpowiada zamiast osoby, choć umówiła się na pomoc po jej sygnale. | Zachowaj oddzielnie relację o wykonaniu i preferowany sposób pomocy; nie przypisuj zgodności z planem. |
+| USD4 | W próbie domowej potwierdzono poprawne zachowanie jednej osoby; druga nie uczestniczyła w próbie. | Nie przypisuj wyniku całej rodzinie. Zapisz zakres, czas i źródło obserwacji. |
+
+**Ćwiczenie:** [karta USD (CSV)](materialy/16_3_karta_usd.csv) i [dwa pytania GIFT](question-bank/16_3_usd.gift). Scenariusze uczą dokumentacji, nie zalecają indywidualnego postępowania.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.19.7](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie, nie określają uprawnień w Polsce.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
