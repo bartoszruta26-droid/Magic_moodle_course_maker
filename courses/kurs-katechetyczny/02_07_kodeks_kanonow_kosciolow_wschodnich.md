@@ -1330,6 +1330,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty ZDY (CSV)](assets/02_07_karta_zakresu_dyspensy.csv). Przy każdej sytuacji odnotuj, co wynika z normy, a co wymaga ustalenia w rzeczywistych aktach. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna, nie decyzja w indywidualnej sprawie.
 
+<a id="cceo-akta-i-ocena-biskupa"></a>
+
+### 5.75. Akta kandydata a ocena biskupa udzielającego święceń
+
+[CCEO, kan. 769–770](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Władza dopuszczająca gromadzi dokumenty wymagane w danej sytuacji, w tym odpowiednie świadectwa sakramentalne, dokumenty dotyczące studiów i świadectwa określone w kan. 769. Dokumenty pozostają w archiwum tej władzy. Biskup udzielający święceń może oprzeć się na poświadczeniu zdatności zawartym w prawnie wystawionych dymisoriach, ale nie jest tym związany. Jeżeli w sumieniu uznaje kandydata za niezdatnego, nie powinien udzielać mu święceń.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| AKB1 | Do pierwszych święceń zaczęto kompletować tylko świadectwa ukończenia studiów. | Odróżnij dokument studiów od wymaganych świadectw chrztu i chryzmacji świętym myronem oraz pozostałych dokumentów. |
+| AKB2 | W fikcyjnych aktach kandydata pozostającego w małżeństwie jest świadectwo małżeństwa, ale brak pisemnej zgody żony. | Wskaż osobno oba dokumenty wymienione w kan. 769 §1 nr 2. Nie zastępuj jednego drugim. |
+| AKB3 | Biskup otrzymał prawnie wystawione dymisoria. W fikcyjnym scenariuszu mimo to uznaje kandydata za niezdatnego. | Dymisoria nie zobowiązują go do udzielenia święceń; kan. 770 zachowuje jego odpowiedzialność. |
+| AKB4 | Po zgromadzeniu akt ktoś chce zastąpić archiwum władzy dopuszczającej luźnym zestawem kopii uczestników. | Kan. 769 §2 wskazuje archiwum tej władzy. Posiadanie kopii nie potwierdza wypełnienia tego obowiązku. |
+
+**Ćwiczenie:** [karty AKB (CSV)](assets/02_07_karta_akt_i_oceny.csv). Wskaż właściwego aktora i oddziel dokument lub czynność przygotowawczą od decyzji. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani ocena rzeczywistej osoby.
+
+<a id="cceo-podanie-imion-i-przygotowanie"></a>
+
+### 5.76. Podanie imion, dochodzenie i przygotowanie duchowe
+
+[CCEO, kan. 771–772](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kodeks rozróżnia publiczne podanie imion kandydatów w ich kościołach parafialnych według prawa partykularnego, zgłoszenie znanych przeszkód właściwemu adresatowi oraz zebranie świadectw o życiu i obyczajach. Sposób odbycia rekolekcji przed święceniami też określa prawo partykularne. Nie wynika z tych przepisów, że powinno się publicznie udostępniać całe akta, ani że ogłoszenie zastępuje dopuszczenie.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| PID1 | Opublikowano imię fikcyjnego kandydata. Osoba prowadząca szkolenie uznała to za dowód udzielenia święceń. | Podanie imienia następuje w ramach przygotowania i nie dowodzi ani dopuszczenia, ani dokonania obrzędu. |
+| PID2 | Osoba twierdzi, że zna przeszkodę; zamierza opisać ją publicznie w sieci. | Kan. 771 §2 wymienia biskupa eparchialnego lub proboszcza jako adresata zgłoszenia przed święceniami; to nie polecenie publicznego ujawnienia. |
+| PID3 | W aktach znajduje się wzmianka o ogłoszeniu, ale nie ma świadectwa o badaniu życia i obyczajów. | Odróżnij publikację od dochodzenia i pisma do kurii. Sama wzmianka o ogłoszeniu nie dowodzi przeprowadzenia dochodzenia. |
+| PID4 | Organizator fikcyjnego kursu wyznacza jednolitą liczbę dni rekolekcji i przypisuje ją kan. 772. | Sprawdź odpowiednie prawo partykularne. Kan. 772 wymaga przygotowania duchowego, ale nie ustala wprost tej liczby dni. |
+
+**Ćwiczenie:** [karty PID (CSV)](assets/02_07_karta_podania_imion_i_przygotowania.csv). Wskaż właściwego aktora i oddziel dokument lub czynność przygotowawczą od decyzji. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani ocena rzeczywistej osoby.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.

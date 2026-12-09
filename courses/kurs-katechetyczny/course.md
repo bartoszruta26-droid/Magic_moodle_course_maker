@@ -144,6 +144,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.72: Podstawa przeszkody, zwyczaj i niewiedza](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-podstawa-i-wiedza) · [Karty PWI (CSV)](assets/02_07_karta_podstawy_i_wiedzy.csv).
 - [Warsztat 5.73: Przyczyny przeszkód i właściwość do udzielenia dyspensy](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-przyczyny-i-wlasciwosc) · [Karty PWY (CSV)](assets/02_07_karta_przyczyn_i_wlasciwosci.csv).
 - [Warsztat 5.74: Co obejmuje dyspensa i czego nadal nie rozstrzyga?](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-zakres-dyspensy) · [Karty ZDY (CSV)](assets/02_07_karta_zakresu_dyspensy.csv).
+- [Warsztat 5.75: Akta kandydata a ocena biskupa udzielającego święceń](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-akta-i-ocena-biskupa) · [Karty AKB (CSV)](assets/02_07_karta_akt_i_oceny.csv).
+- [Warsztat 5.76: Podanie imion, dochodzenie i przygotowanie duchowe](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-podanie-imion-i-przygotowanie) · [Karty PID (CSV)](assets/02_07_karta_podania_imion_i_przygotowania.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
