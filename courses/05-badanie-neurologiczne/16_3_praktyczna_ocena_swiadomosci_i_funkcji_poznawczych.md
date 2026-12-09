@@ -414,6 +414,40 @@ NICE wskazuje, że można rozważyć prowadzoną przez specjalistę terapii mowy
 
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.19.7](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie, nie określają uprawnień w Polsce.
 
+<a id="skierowanie-a-bank-glosu"></a>
+
+### 2.2.23. Propozycja skierowania do banku głosu a potwierdzenie kolejnego etapu
+
+W obrębie populacji objętej NG252 NICE zaleca wczesne skierowanie do usługi zachowania głosu, oferowane osobom, które tracą głos lub prawdopodobnie go utracą. Zachowanie głosu (ang. voice banking) polega na przygotowaniu próbek do utworzenia spersonalizowanego głosu syntetycznego. W dokumentacji propozycja, decyzja osoby, skierowanie i wykonanie są osobnymi wpisami. Jest to ścieżka dostępu do wsparcia komunikacji, nie próba diagnostyczna ani metoda zahamowania utraty głosu. W przewidywaniu utraty głosu wykorzystuj ocenę właściwego zespołu, nie dowolne odchylenie w badaniu.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| SWG1 | Zespół odnotował spodziewaną utratę głosu i zaproponował wczesne skierowanie; osoba chce najpierw omówić opcje. | Zapisz ofertę i potrzebę rozmowy. Nie wpisuj wysłanego skierowania ani odmowy. |
+| SWG2 | Osoba wybrała konsultację; skierowanie wysłano, brak potwierdzenia terminu. | Zapisz wysłanie i stan potwierdzenia. Nie oznaczaj konsultacji jako odbytej. |
+| SWG3 | Ośrodek potwierdził przyjęcie skierowania i podał datę spotkania. | Zapisz termin i źródło potwierdzenia. Nie oznaczaj głosu jako zapisanego. |
+| SWG4 | W ćwiczeniu przesiewowym mowa była cicha; nie oceniono ryzyka utraty głosu. | Opisz zaobserwowaną cechę i warunki. Nie przypisuj rozpoznania ani kwalifikacji do usługi na podstawie pojedynczej próby. |
+
+**Ćwiczenie:** [karta SWG (CSV)](materialy/16_3_karta_swg.csv) i [dwa pytania GIFT](question-bank/16_3_swg.gift).
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenie 1.19.8](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie nie określają uprawnień w Polsce.
+
+<a id="bank-glosu-a-uzycie-w-komunikacji"></a>
+
+### 2.2.24. Zapisany głos nie oznacza dostępnego sposobu porozumiewania się
+
+Poniższa część rozwija ćwiczenie dokumentacyjne, nie dodaje nakazów do zalecenia NICE. Rozdziel nagranie próbek, dostępność głosu na urządzeniu, faktyczne użycie w określonym zadaniu i preferowany sposób komunikowania się. Uzgodnienie skierowania nie oznacza zgody na nagrywanie lub przekazanie plików do innego celu. W materiałach kursu nie wykorzystuj głosu osób badanych; wystarczy opis fikcyjnej sytuacji.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| WGU1 | Usługa potwierdziła zapis próbek; nie wiadomo, czy utworzono gotowy głos. | Zapisz potwierdzony etap. Nie dopisuj gotowości do użycia. |
+| WGU2 | Urządzenie odtworzyło syntetyczny głos po uruchomieniu przez prowadzącego. | Zapisz próbę odtwarzania i pomoc prowadzącego. Nie przypisuj samodzielnego prowadzenia rozmowy. |
+| WGU3 | Osoba sprawnie użyła tablicy obrazkowej, a jeszcze nie przetestowała głosu syntetycznego. | Dokumentuj obie informacje oddzielnie. Nie umniejszaj wartości potwierdzonego sposobu komunikowania się. |
+| WGU4 | Prowadzący zaproponował publikację rzeczywistej próbki jako materiału kursowego po konsultacji. | Nie używaj rzeczywistego nagrania na potrzeby ćwiczenia. Zastąp je autorskim opisem fikcyjnej sytuacji. |
+
+**Ćwiczenie:** [karta WGU (CSV)](materialy/16_3_karta_wgu.csv) i [dwa pytania GIFT](question-bank/16_3_wgu.gift).
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenie 1.19.8](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie nie określają uprawnień w Polsce.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.

@@ -1,0 +1,11 @@
+::WGU01:: Prowadzący uruchomił odtwarzanie głosu na urządzeniu. Co wykazała próba? {
+=Odtwarzanie w warunkach próby z pomocą.#Nie oceniono samodzielnej rozmowy.
+~Samodzielną rozmowę w domu.#To inne środowisko i zadanie.
+~Brak alternatywnych sposobów rozmowy.#Tego nie badano.
+}
+
+::WGU02:: Jak przygotować ćwiczenie o dokumentowaniu zapisu głosu? {
+=Użyć fikcyjnego opisu i nie umieszczać głosu osoby badanej.#Ćwiczenie nie wymaga danych osoby.
+~Dołączyć nagranie po samym skierowaniu.#Skierowanie nie uprawnia do publikacji.
+~Przyjąć, że zapis próbek dowodzi skutecznego użycia w rozmowie.#To oddzielne obserwacje.
+}

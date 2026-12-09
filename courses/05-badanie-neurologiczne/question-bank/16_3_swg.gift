@@ -1,0 +1,11 @@
+::SWG01:: Osoba prosi o rozmowę po otrzymaniu propozycji wczesnego skierowania. Co potwierdzono? {
+=Ofertę i potrzebę omówienia opcji.#Nie potwierdzono wysłania skierowania.
+~Odbytą konsultację.#Nie ma takiego dowodu.
+~Odmowę.#Prośba o rozmowę nie oznacza odmowy.
+}
+
+::SWG02:: Ośrodek potwierdza termin. Jak zapisać ten etap? {
+=Wizyta zaplanowana, termin potwierdzony przez ośrodek.#Dostęp do konsultacji nie jest jej wykonaniem.
+~Próbki zapisano.#Nie potwierdzono nagrania.
+~Głos jest gotowy do użycia.#Nie sprawdzono gotowości.
+}
