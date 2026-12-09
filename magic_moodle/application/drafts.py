@@ -4,7 +4,9 @@ from __future__ import annotations
 
 import hashlib
 import json
+import sqlite3
 import threading
+from contextlib import contextmanager
 import uuid
 from dataclasses import asdict, dataclass, replace
 from datetime import datetime, timezone
@@ -89,6 +91,30 @@ class CourseDraftService:
             raise CourseDraftValidationError("Katalog wersji roboczych wychodzi poza katalog kursów.")
         return resolved
 
+    @contextmanager
+    def _write_lock(self):
+        """Serialize cooperating writers across processes on a local filesystem.
+
+        SQLite releases its OS locks when a process exits. JSON remains the
+        on-disk interchange format; this lock is not a two-file transaction.
+        """
+        with self._lock:
+            database = self._drafts_dir() / ".writer-lock.sqlite3"
+            if database.is_symlink() or (database.exists() and not database.is_file()):
+                raise CourseDraftValidationError("Nieprawidłowy plik blokady wersji roboczych.")
+            connection = sqlite3.connect(database, timeout=2.0, isolation_level=None)
+            try:
+                try:
+                    connection.execute("BEGIN IMMEDIATE")
+                except sqlite3.OperationalError as exc:
+                    raise CourseDraftConflictError(
+                        "Nie można uzyskać blokady zapisu wersji roboczych."
+                    ) from exc
+                yield
+            finally:
+                # Closing the connection releases the lock, including on errors.
+                connection.close()
+
     @staticmethod
     def _validate_draft_id(draft_id: str) -> str:
         try:
@@ -171,10 +197,20 @@ class CourseDraftService:
         return path
 
     def _write_snapshot(self, draft: CourseDraft) -> None:
-        atomic_write_text(
-            self._snapshot_path(draft.draft_id, draft.revision),
-            self._serialize(draft),
-        )
+        path = self._snapshot_path(draft.draft_id, draft.revision)
+        content = self._serialize(draft)
+        if len(content.encode("utf-8")) > _MAX_DRAFT_BYTES:
+            raise CourseDraftValidationError("Wersja robocza przekracza limit zapisu.")
+        try:
+            atomic_write_text(path, content, replace=False)
+        except FileExistsError as exc:
+            # A previous interrupted write may have published a snapshot but
+            # not its current pointer. Never erase that recovery evidence.
+            if path.is_symlink() or self._read_snapshot(draft.draft_id, draft.revision) != draft:
+                raise CourseDraftConflictError(
+                    "Rewizja historyczna już istnieje i różni się od zapisu; "
+                    "wymagane uzgodnienie historii."
+                ) from exc
 
     def _read_snapshot(self, draft_id: str, revision: int) -> CourseDraft:
         path = self._snapshot_path(draft_id, revision)
@@ -205,7 +241,7 @@ class CourseDraftService:
             base_digest=_course_digest(course),
             changes={},
         )
-        with self._lock:
+        with self._write_lock():
             self._write_snapshot(draft)
             atomic_write_text(self._draft_path(draft.draft_id), self._serialize(draft))
         return draft
@@ -262,7 +298,7 @@ class CourseDraftService:
                 clean[key] = _validate_text(value, f"{mapping_name}.{key}", maximum=_MAX_NAME_LENGTH)
             normalized[mapping_name] = clean
 
-        with self._lock:
+        with self._write_lock():
             current = self._read(draft_id)
             if current.revision != expected_revision:
                 raise CourseDraftConflictError(
@@ -308,7 +344,7 @@ class CourseDraftService:
 
     def history(self, draft_id: str) -> list[CourseDraft]:
         """Return immutable snapshots in ascending revision order."""
-        with self._lock:
+        with self._write_lock():
             current = self._read(draft_id)
             directory = self._history_dir(current.draft_id)
             snapshots: dict[int, CourseDraft] = {}
@@ -322,6 +358,8 @@ class CourseDraftService:
                         snapshots[revision] = snapshot
                 except (ValueError, CourseDraftNotFoundError):
                     continue
+            if current.revision in snapshots and snapshots[current.revision] != current:
+                raise CourseDraftConflictError("Bieżąca rewizja różni się od historii; wymagane uzgodnienie.")
             if current.revision not in snapshots:
                 # Backfill the current revision for drafts created before history support.
                 self._write_snapshot(current)

@@ -244,3 +244,84 @@ def test_restore_requires_current_revision_and_existing_snapshot(tmp_path: Path)
         service.restore(draft.draft_id, expected_revision=1, target_revision=1)
     with pytest.raises(CourseDraftNotFoundError):
         service.restore(draft.draft_id, expected_revision=2, target_revision=99)
+
+
+def test_independent_services_cannot_overwrite_same_revision(tmp_path):
+    from concurrent.futures import ThreadPoolExecutor
+    from threading import Barrier
+
+    courses = tmp_path / "courses"
+    make_course(courses / "sample")
+    first = CourseDraftService(courses)
+    draft = first.create("sample")
+    barrier = Barrier(2)
+
+    def update(name):
+        service = CourseDraftService(courses)
+        barrier.wait(timeout=5)
+        try:
+            return service.update(draft.draft_id, expected_revision=1,
+                                  changes={"full_name": name})
+        except CourseDraftConflictError:
+            return None
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        results = list(pool.map(update, ["A", "B"]))
+    winners = [item for item in results if item is not None]
+    assert len(winners) == 1
+    assert first.get(draft.draft_id) == winners[0]
+    assert first.history(draft.draft_id) == [draft, winners[0]]
+
+
+def test_writer_lock_is_shared_with_another_process(tmp_path):
+    import subprocess
+    import sys
+
+    courses = tmp_path / "courses"
+    make_course(courses / "sample")
+    service = CourseDraftService(courses)
+    draft = service.create("sample")
+    script = (
+        "import sys; from magic_moodle.application import "
+        "CourseDraftService, CourseDraftConflictError\n"
+        "try:\n"
+        " CourseDraftService(sys.argv[1]).update(sys.argv[2], expected_revision=1, "
+        "changes={'full_name': 'child'})\n"
+        "except CourseDraftConflictError:\n"
+        " sys.exit(0)\n"
+        "sys.exit(1)\n"
+    )
+    with service._write_lock():
+        completed = subprocess.run([sys.executable, "-c", script, str(courses), draft.draft_id],
+                                   capture_output=True, timeout=15)
+        assert completed.returncode == 0, completed.stderr.decode()
+    assert service.get(draft.draft_id) == draft
+    assert service.update(draft.draft_id, expected_revision=1,
+                          changes={"full_name": "parent"}).revision == 2
+
+
+def test_interrupted_current_write_preserves_orphan_snapshot(tmp_path, monkeypatch):
+    from magic_moodle.application import drafts as implementation
+
+    courses = tmp_path / "courses"
+    make_course(courses / "sample")
+    service = CourseDraftService(courses)
+    draft = service.create("sample")
+    current = service._draft_path(draft.draft_id)
+    real_write = implementation.atomic_write_text
+
+    def fail_current(path, content, **kwargs):
+        if path == current:
+            raise OSError("simulated failure")
+        return real_write(path, content, **kwargs)
+
+    monkeypatch.setattr(implementation, "atomic_write_text", fail_current)
+    with pytest.raises(OSError):
+        service.update(draft.draft_id, expected_revision=1, changes={"full_name": "first"})
+    orphan = service._snapshot_path(draft.draft_id, 2)
+    original = orphan.read_bytes()
+    monkeypatch.setattr(implementation, "atomic_write_text", real_write)
+    with pytest.raises(CourseDraftConflictError, match="uzgodnienie historii"):
+        service.update(draft.draft_id, expected_revision=1, changes={"full_name": "second"})
+    assert orphan.read_bytes() == original
+    assert service.get(draft.draft_id) == draft
