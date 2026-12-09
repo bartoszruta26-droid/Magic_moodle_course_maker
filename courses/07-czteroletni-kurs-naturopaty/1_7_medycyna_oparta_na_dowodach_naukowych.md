@@ -1766,6 +1766,36 @@ W poniższych ćwiczeniach mediana jest nieważona. Wartości od Q1 do Q3 opisuj
 
 **Źródło metodyczne:** Cochrane Handbook for Systematic Reviews of Interventions. Chapter 23: Including variants on randomized trials. Version 6.5.1. Cochrane. [§23.2.7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23). Odczyt 9 XII 2026.
 
+<a id="odtwarzanie-korelacji-ab-ba"></a>
+
+### 1.7.49.39. Odtwarzanie korelacji z kompletnych par w badaniu AB/BA
+
+**Cel:** rozpoznać, kiedy trzy odchylenia standardowe pozwalają obliczyć korelację, a kiedy potrzebne są inne dane lub jawne założenie.
+
+Dla wyników E i C tych samych uczestników rozpisz wariancję różnicy: `SD(E − C)² = SD(E)² + SD(C)² − 2 × r × SD(E) × SD(C)`. Jeśli oba SD pomiarów są dodatnie, można odtworzyć `r = [SD(E)² + SD(C)² − SD(E − C)²] / [2 × SD(E) × SD(C)]`. Sprawdź, czy trzy SD dotyczą tych samych kompletnych par, tej samej miary i zgodnych jednostek. Sama zgodność liczebności nie dowodzi, że osoby są te same. W przybliżeniu dla badania AB/BA opartym na zbiorczych wynikach Cochrane zakłada też, że średnia i SD danej interwencji są takie same niezależnie od okresu jej podania. Wyliczenie korelacji nie usuwa efektu okresu ani efektu przeniesienia.
+
+| Zapis | Jak go traktować |
+| --- | --- |
+| Korelacja odtworzona z danych własnego badania | Oszacowanie dla określonej miary i grupy kompletnych par. |
+| Korelacja przeniesiona z innego badania | Założenie w badaniu docelowym, nawet jeżeli pochodzi z rzeczywistych danych. |
+| Korelacja przyjęta bez danych sparowanych | Założenie wymagające uzasadnienia i analizy wrażliwości. |
+| Wynik spoza przedziału od −1 do 1 | Sygnał do sprawdzenia danych i precyzji raportu, nie gotowa wartość do imputacji. |
+
+**Ćwiczenia (dane fikcyjne):**
+
+| ID | Sytuacja | Klucz |
+| --- | --- | --- |
+| OKP1 | SD wyników E i C wynoszą 5 i 4, a SD różnic E − C wynosi 3. Wszystkie dane odnoszą się do tych samych kompletnych par. | Korelacja wynosi (25 + 16 − 9)/40 = 0,80. To oszacowanie dla tych par, nie pomiar w innym badaniu. |
+| OKP2 | SD E obejmuje 22 osoby, SD C 20 osób, a SD różnic 18 kompletnych par. | Nie podstawiaj do wzoru wartości z różnych zbiorów. Poproś o trzy SD dla tych samych par. |
+| OKP3 | Wszystkie trzy SD opisano jako sparowane: 2, 2 i 5. | Wynik −2,125 nie jest dopuszczalną korelacją. Sprawdź jednostkę, zakres danych i zapis liczb; nie obcinaj wyniku do −1. |
+| OKP4 | SD pomiarów pochodzą z połączonych okresów, lecz opis wskazuje na systematyczną zmianę po przejściu do drugiego okresu. | Nie zakładaj przenoszalności przybliżenia. Sprawdź dane według okresu i sekwencji lub skonsultuj model. |
+| OKP5 | Dwa porównywalne badania pozwalają oszacować korelacje 0,20 i 0,80, a trzecie nie podaje SD różnic. | Podaj oba źródła i uzasadnij wiarygodny zakres do sprawdzenia. Rozbieżność przemawia przeciw bezrefleksyjnemu przyjęciu jednej liczby. |
+| OKP6 | Po zmianie korelacji przyjętej do imputacji z 0,20 na 0,80 wniosek syntezy zależy od wybranej wartości. | Pokaż oba wyniki i opisz zależność wniosku od założenia. Nie wybieraj po fakcie korzystniejszego wariantu. |
+
+[Karta OKP (CSV)](media/1_7_karta_odtwarzania_korelacji_ab_ba.csv). To ćwiczenie z metodologii, nie wskazanie skuteczności ani zalecenie dotyczące interwencji.
+
+1. Higgins JPT, Eldridge S, Li T. Including variants on randomized trials. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5.1. Cochrane. [§23.2.7.3 i tabela 23.2.b](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?

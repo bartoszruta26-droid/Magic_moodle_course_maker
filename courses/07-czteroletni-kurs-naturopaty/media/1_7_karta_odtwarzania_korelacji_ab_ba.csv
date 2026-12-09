@@ -1,0 +1,7 @@
+id,sytuacja,klucz
+"OKP1","SD wyników E i C wynoszą 5 i 4, a SD różnic E − C wynosi 3. Wszystkie dane odnoszą się do tych samych kompletnych par.","Korelacja wynosi (25 + 16 − 9)/40 = 0,80. To oszacowanie dla tych par, nie pomiar w innym badaniu."
+"OKP2","SD E obejmuje 22 osoby, SD C 20 osób, a SD różnic 18 kompletnych par.","Nie podstawiaj do wzoru wartości z różnych zbiorów. Poproś o trzy SD dla tych samych par."
+"OKP3","Wszystkie trzy SD opisano jako sparowane: 2, 2 i 5.","Wynik −2,125 nie jest dopuszczalną korelacją. Sprawdź jednostkę, zakres danych i zapis liczb; nie obcinaj wyniku do −1."
+"OKP4","SD pomiarów pochodzą z połączonych okresów, lecz opis wskazuje na systematyczną zmianę po przejściu do drugiego okresu.","Nie zakładaj przenoszalności przybliżenia. Sprawdź dane według okresu i sekwencji lub skonsultuj model."
+"OKP5","Dwa porównywalne badania pozwalają oszacować korelacje 0,20 i 0,80, a trzecie nie podaje SD różnic.","Podaj oba źródła i uzasadnij wiarygodny zakres do sprawdzenia. Rozbieżność przemawia przeciw bezrefleksyjnemu przyjęciu jednej liczby."
+"OKP6","Po zmianie korelacji przyjętej do imputacji z 0,20 na 0,80 wniosek syntezy zależy od wybranej wartości.","Pokaż oba wyniki i opisz zależność wniosku od założenia. Nie wybieraj po fakcie korzystniejszego wariantu."
