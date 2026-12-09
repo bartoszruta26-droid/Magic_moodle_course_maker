@@ -1463,6 +1463,38 @@ W zestawieniu kierunków z góry ustal, który wynik i moment pomiaru odpowiadaj
 
 **Źródło metodyczne:** McKenzie JE, Brennan SE. Synthesizing and presenting findings using other methods. In: Higgins JPT, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al., editors. Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [Rozdział 12](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-12). Odczyt 9 XII 2026.
 
+<a id="swim-wybor-do-syntezy"></a>
+
+### 1.7.49.22. Które badania otrzymały pierwszeństwo w opisie bez metaanalizy?
+
+[SWiM, pozycja 4](https://www.bmj.com/content/368/bmj.l6890.long) dotyczy przejrzystego uzasadnienia, gdy nie wszystkie wyniki włączone do przeglądu otrzymują ten sam nacisk w opisie lub w głównej syntezie. Reguła może dotyczyć projektu badania, ryzyka błędu albo bezpośredniości wobec pytania. Nie myl pierwszeństwa w opisie z wykluczeniem całego badania. Jeśli zmiana dotyczyła grupowania w stosunku do protokołu, pozycja 1b wymaga wskazania oraz uzasadnienia tej zmiany.
+
+| Karta | Fikcyjna sytuacja | Klucz interpretacji |
+|---|---|---|
+| WWS1 | Do przeglądu włączono pięć badań. W głównej syntezie jednego wyniku opisano trzy randomizowane badania, ponieważ tylko one miały właściwy punkt czasowy. | Zachowaj osobno pięć badań w przeglądzie i trzy w tej syntezie; opisz regułę, a nie sam licznik. |
+| WWS2 | Autorzy eksponują jedyne badanie z wynikiem korzystnym, nie opisując metody wyboru. | Sama zgodność z oczekiwanym kierunkiem nie uzasadnia priorytetu. Zażądaj reguły i informacji, jak pozostałe badania wpłynęły na wniosek. |
+| WWS3 | Do głównego opisu autorzy wybrali badania o mniejszym ryzyku błędu; resztę przedstawili osobno z uzasadnieniem. | Oceń przydatność reguły do pytania, czytelność uzasadnienia i to, czy da się ustalić przypisanie każdego badania. Nie uznawaj samej etykiety za jakość. |
+| WWS4 | Ustalono nowe kryterium po przeczytaniu wyników, bo planowany pomiar nie występował w żadnym badaniu. | Zaznacz, że reguła powstała po fakcie, i uzasadnij zmianę; nie przedstawiaj jej jako zapisanej w pierwotnym protokole. |
+
+**Praca własna:** [karta WWS (CSV)](media/1_7_karta_wyboru_wynikow_swim.csv). Dla WWS1 rozdziel kryterium włączenia do przeglądu od kryterium udziału w głównej syntezie.
+
+<a id="swim-wniosek-i-ograniczenia"></a>
+
+### 1.7.49.23. Do jakich danych odsyła wniosek z syntezy?
+
+[SWiM, pozycje 8–9](https://www.bmj.com/content/368/bmj.l6890.long) pomagają prześledzić drogę od wniosku do danych konkretnego porównania i wyniku. Opisz metodę i miarę, wskaż badania wnoszące dane oraz rozdziel treść wniosku od pewności dowodów. Ograniczenia syntezy powinny mówić, jak użyte metody lub dostępne dane zawężają odpowiedź na pytanie. SWiM służy do raportowania; rzetelny opis ograniczeń nie zastępuje odpowiedniej metody syntezy ani nie potwierdza skuteczności interwencji.
+
+| Karta | Fikcyjna sytuacja | Klucz interpretacji |
+|---|---|---|
+| WOW1 | Podany wynik dotyczy uczestników programu i porównania z listą oczekujących po 8 tygodniach, lecz streszczenie mówi ogólnie o poprawie po roku. | Zawęź zdanie do faktycznego porównania, wyniku i czasu. Nie rozciągaj wniosku na okres bez danych. |
+| WOW2 | Przegląd ma 600 uczestników, ale opis konkretnego wyniku opiera się na 90 osobach z dwóch badań. | Dla tego wyniku podaj właściwe dwa badania i 90 osób. Liczebność całego przeglądu nie jest liczebnością każdej syntezy. |
+| WOW3 | Można było ustalić kierunek, ale nie wspólną wielkość efektu; autorzy piszą «poprawa była duża». | Zapisz, że metoda nie oszacowała wielkości efektu, i popraw wniosek. Sama zgodność kierunków nie wystarcza do zdania o skali korzyści. |
+| WOW4 | W dwóch badaniach kierunek jest podobny, ale oba mają poważne ograniczenia i dotyczą innej populacji niż pytanie przeglądu. | Oddziel opis kierunku od pewności i bezpośredniości dowodu. Pokazanie ograniczeń wyjaśnia, dlaczego samo podobieństwo nie kończy oceny. |
+
+**Praca własna:** [karta WOW (CSV)](media/1_7_karta_ograniczen_swim.csv). Popraw jedno fikcyjne zdanie tak, aby można je było przypisać do konkretnego porównania i wyniku.
+
+**Źródło metodyczne:** Campbell M, McKenzie JE, Sowden A, Katikireddi SV, Brennan SE, Ellis S, et al. Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline. BMJ. 2020;368:l6890. [doi:10.1136/bmj.l6890](https://www.bmj.com/content/368/bmj.l6890.long). Odczyt 9 XII 2026. Przykłady nie są dowodami skuteczności żadnej metody.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
