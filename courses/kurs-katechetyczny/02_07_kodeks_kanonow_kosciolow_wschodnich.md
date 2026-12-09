@@ -1540,6 +1540,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty NPZ (CSV)](assets/02_07_karta_nowa_przeszkoda_zwyczaj.csv). Wskaż normę i zakres dowodów. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
 
+<a id="cceo-zakaz-czasowy-a-klauzula"></a>
+
+### 5.89. Zakaz czasowy i klauzula zrywająca to nie to samo
+
+[CCEO, kan. 794 §§1–2](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Hierarcha miejsca może w szczególnym przypadku zakazać małżeństwa na pewien czas, gdy istnieje i trwa poważna przyczyna. Przepis obejmuje podległych mu wiernych niezależnie od miejsca pobytu, a także innych wiernych jego własnego Kościoła sui iuris faktycznie przebywających w granicach eparchii. Zakaz nie jest sam przez się klauzulą zrywającą. Jeżeli hierarcha miejsca sprawuje władzę w granicach terytorium Kościoła patriarchalnego, klauzulę zrywającą może dodać patriarcha; w pozostałych przypadkach wyłącznie Stolica Apostolska.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| ZCK1 | Przedstawiono opis szczególnego przypadku i poważnej przyczyny. Brak wskazania czasu albo potwierdzenia, że przyczyna nadal trwa. | Nie traktuj opisu jako podstawy zakazu bezterminowego. Rozróżnij przyczynę, zakres czasowy i stan dowodów. |
+| ZCK2 | Wierny podlegający hierarsze miejsca przebywa czasowo poza eparchią. | Nie wykluczaj zastosowania przepisu tylko ze względu na pobyt. Ustal podległość oraz pozostałe warunki. |
+| ZCK3 | Osoba nie podlega hierarsze, należy do innego Kościoła sui iuris i przebywa w jego eparchii. | Sam pobyt nie spełnia opisanej w kan. 794 §1 przesłanki dotyczącej innych wiernych własnego Kościoła sui iuris. |
+| ZCK4 | Fikcyjna notatka nazywa zakaz zrywającym, lecz nie wskazuje aktu patriarchalnego ani apostolskiego. | Nie wnioskuj o nieważności z samego zakazu. Sprawdź, jaki akt wydano i do kogo należała kompetencja. |
+
+**Ćwiczenie:** [karty ZCK (CSV)](assets/02_07_karta_zakaz_czasowy_klauzula.csv). Wskaż właściwą normę i brakujący dowód. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
+<a id="cceo-dyspensa-kompetencja-wyjatek"></a>
+
+### 5.90. Dyspensa zależy od rodzaju przeszkody i kompetencji
+
+[CCEO, kan. 795 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. W zwykłym trybie hierarcha miejsca może dyspensować od przeszkód prawa kościelnego osoby wskazane w §1, z wyjątkami dotyczącymi święceń, określonego wieczystego ślubu publicznego czystości i małżonkobójstwa. Przy przeszkodzie ze ślubu w instytucie zakonnym §1 wyłącza z zastrzeżenia zgromadzenia na prawie eparchialnym. §2 zastrzega wskazane dyspensy Stolicy Apostolskiej i określa także kompetencję patriarchy w zakresie małżonkobójstwa i ślubu w zgromadzeniach dowolnego statusu prawnego. §3 wyklucza dyspensę od pokrewieństwa w linii prostej lub w drugim stopniu linii bocznej. Reguł szczególnych z kan. 796–797 nie należy mieszać z trybem zwykłym.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| DKW1 | W zwykłym trybie do miejscowego hierarchy skierowano prośbę dotyczącą przeszkody wynikającej ze święceń. | Nie wpisuj jej jako zwykłej kompetencji miejscowej. Sprawdź zastrzeżenie z §§1–2. |
+| DKW2 | Nie podano, czy zgromadzenie jest na prawie eparchialnym, choć sprawa dotyczy publicznego, wieczystego ślubu czystości. | Ustal typ zgromadzenia i rodzaj ślubu przed określeniem właściwej władzy. Nie wywódź statusu z nazwy wspólnoty. |
+| DKW3 | Fikcyjna karta dotyczy rodzeństwa, a autor sugeruje skierowanie do wyższej władzy po dyspensę. | Rozpoznaj drugi stopień w linii bocznej i regułę, że od tej przeszkody nie udziela się dyspensy. |
+| DKW4 | W aktach znajduje się prośba o dyspensę, lecz nie przedstawiono aktu jej udzielenia. | Odróżnij wniosek od decyzji kompetentnej władzy; nie rozstrzygaj na tej podstawie o ważności. |
+
+**Ćwiczenie:** [karty DKW (CSV)](assets/02_07_karta_dyspensa_kompetencja.csv). Wskaż właściwą normę i brakujący dowód. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
