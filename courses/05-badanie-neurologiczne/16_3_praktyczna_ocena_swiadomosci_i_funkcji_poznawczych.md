@@ -482,6 +482,23 @@ NICE NG252, zalecenie 1.8.21, wskazuje na dostosowania umożliwiające udział w
 
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252; 2025. [Zalecenia 1.8.20–1.8.21](https://www.nice.org.uk/guidance/ng252/chapter/Assessing-rehabilitation-needs-and-goal-setting). Odczyt 9 XII 2026. Wytyczne brytyjskie nie określają uprawnień w Polsce.
 
+<a id="zroznicowanie-funkcjonowania-w-czasie"></a>
+
+### 2.2.27. Jedna pora badania nie opisuje funkcjonowania przez cały dzień
+
+W ocenie potrzeb rehabilitacyjnych NICE NG252 zaleca ustalić, jak funkcjonowanie i potrzeby zmieniają się w środowisku życia, w porach dnia i pomiędzy dniami oraz w dłuższym czasie. Opis ćwiczeniowy rozdziela to, co zaobserwowano podczas spotkania, od tego, co zgłosiła osoba lub jej bliscy. Przypisz każdej informacji źródło, porę, czynność i warunki. Gdy porównywane sytuacje różnią się na kilku osiach naraz, nie przypisuj różnicy jednej przyczynie. Nie czekaj na planowe powtórzenie przy nagłym nowym pogorszeniu: postępuj według lokalnej procedury.
+
+| ID | Fikcyjna sytuacja | Klucz do ćwiczenia |
+| --- | --- | --- |
+| ZFT1 | W gabinecie o 9:00 osoba czyta instrukcję, ale zgłasza trudność wieczorem w domu. | Zapisz oba źródła, porę i miejsce. Nie ustalaj przyczyny na podstawie dwóch różnych sytuacji. |
+| ZFT2 | W tym samym domu zadanie raz wykonane bez pomocy, raz z pomocą w kolejnych dniach. | Zapisz poziom pomocy i oba dni. Ustal, czy instrukcja i warunki były porównywalne. |
+| ZFT3 | W domu krótka wiadomość jest czytana poprawnie, w pracy po godzinie wielozadaniowej pracy obowiązuje dłuższa instrukcja. | Nie traktuj opisów jak powtórzeń tego samego pomiaru. Doprecyzuj zadanie i obciążenie. |
+| ZFT4 | Jest jeden dawny opis z domu i aktualna obserwacja gabinetowa bez informacji z domu. | Zapisz lukę dotyczącą obecnej sytuacji w domu. Nie wnioskuj o zmianie długoterminowej wyłącznie z tych obserwacji. |
+
+**Ćwiczenie:** [karta (CSV)](materialy/16_3_karta_zft.csv). Najpierw przygotuj własny zapis, potem porównaj go z kluczem. Przypadki fikcyjne.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252; 2025. [Zalecenie 1.8.18](https://www.nice.org.uk/guidance/NG252/chapter/assessing-rehabilitation-needs-and-goal-setting#holistic-rehabilitation-needs-assessment). Odczyt 9 XII 2026. Wytyczne brytyjskie nie określają uprawnień w Polsce.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
