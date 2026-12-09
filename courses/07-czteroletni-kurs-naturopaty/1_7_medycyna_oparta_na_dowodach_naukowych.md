@@ -1690,6 +1690,25 @@ W poniższych ćwiczeniach mediana jest nieważona. Wartości od Q1 do Q3 opisuj
 
 **Źródło metodyczne:** Higgins JP, Li T, Deeks JJ, editors. Choosing effect measures and computing estimates of effect. In: Higgins JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al., editors. Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.5.2.7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
 
+<a id="md-smd-wynik-koncowy-a-zmiana"></a>
+
+### 1.7.49.35. Wynik końcowy i zmiana od początku: kiedy nie wolno mieszać mianowników?
+
+**Cel:** dobrać miarę efektu do tego, co odczytano z raportu. W badaniach randomizowanych [Cochrane, §10.5.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10) dopuszcza co do zasady łączenie różnicy średnich (MD) wartości końcowych z MD zmian w tej samej jednostce, o ile badania odpowiadają na porównywalne pytanie. Przed łączeniem sprawdź wynik, czas, kierunek i miarę niepewności. Nie przenoś tej reguły automatycznie na standaryzowaną różnicę średnich (SMD): zróżnicowanie między osobami w punkcie czasu to nie zróżnicowanie indywidualnych zmian. Jeżeli badanie podaje średnią zmianę, potrzebna jest miara zmienności właściwa tej zmianie, nie podmieniona bez uzasadnienia wartość z końca badania.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| WKZ1 | Fikcyjne badanie A raportuje średnie po 8 tygodniach: 14 i 12 punktów. B raportuje średnie zmiany po 8 tygodniach: 4 i 2 punkty. Ta sama skala, kierunek i pytanie. | Obie MD wynoszą +2 punkty. Przy porównywalnych badaniach oba rodzaje danych mogą wejść do metaanalizy MD, z własnymi SD i liczebnościami. |
+| WKZ2 | W obu badaniach MD wynosi 2, ale łączne SD wyniku końcowego to 4, a SD zmiany to 2. | Proste ilorazy wynoszą 0,50 i 1,00. To różne mianowniki; nie łącz standardowo takich SMD tylko dlatego, że oba wyniki są bez jednostki. |
+| WKZ3 | Raport opisuje zmianę jako początek minus koniec, choć protokół przeglądu używa końca minus początek. | Ujednolić znak średniej zmiany przed syntezą. Sama zmiana znaku nie zmienia SD; sprawdź też kolejność porównywanych grup. |
+| WKZ4 | W tabeli opisano średnią zmianę, lecz podano tylko SD wartości końcowej. Analityk chce połączyć te pola w jednej parze danych. | Nie podstawiaj SD wartości końcowej do średniej zmiany. Odszukaj właściwą miarę niepewności lub zapisz, czego brakuje. |
+| WKZ5 | W jednym badaniu oba wyniki są dostępne dla tych samych uczestników. Zespół chce wprowadzić oba jako osobne badania. | Nie licz tej samej próby dwukrotnie. Zastosuj ustaloną wcześniej regułę wyboru; drugą wersję wykorzystaj ewentualnie w analizie wrażliwości. |
+| WKZ6 | Raport podaje różnicę średnich skorygowaną o wynik wyjściowy wraz z jej błędem standardowym, lecz nie podaje średnich i SD dla ramion. | Zachowaj to jako skorygowane oszacowanie. Przy zgodnym pytaniu można rozważyć ogólną metodę odwrotnej wariancji, bez tworzenia fikcyjnych danych dla ramion. |
+
+**Praca własna:** [karta WKZ (CSV)](media/1_7_karta_wyniku_koncowego_i_zmiany.csv). W WKZ2 porównaj proste ilorazy dla obu typów SD bez poprawki małej próby; nie traktuj ich jako pełnych analiz SMD. W WKZ3 pokaż, jak zmienia się zapis wartości `−3` przy odwróceniu kierunku, a w WKZ5 wybierz regułę przed obejrzeniem oszacowań. To demonstracja na fikcyjnych danych, nie ocena żadnej terapii.
+
+**Źródło metodyczne:** Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki AA. Analysing data and undertaking meta-analyses. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§10.5.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
