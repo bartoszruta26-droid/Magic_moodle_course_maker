@@ -1,0 +1,5 @@
+id,sytuacja,klucz
+"RWP1","Raport zawiera wynik i model aparatu, lecz pomija wersję oprogramowania oraz źródło norm.","Rozróżnij identyfikację urządzenia od informacji potrzebnej do odtworzenia sposobu wyliczenia wyniku."
+"RWP2","W opisie jest liczba, ale brak oceny jakości technicznej i powodu skierowania.","Zaznacz dwie niezależne luki: wiarygodność pomiaru i pytanie, na które miał odpowiedzieć."
+"RWP3","Dostępny jest wynik oceny wieku kostnego, lecz nie odnotowano go. Brak danych o stadium Tannera.","Wskaż pominięty dostępny wynik i nie uzupełniaj niedostępnego stadium domysłem."
+"RWP4","Opis wyjściowy zawiera wymagane dane, ale nie proponuje terminu następnego badania.","Brak opcjonalnego zalecenia nie jest tym samym co brak informacji o jakości lub metodzie pomiaru."

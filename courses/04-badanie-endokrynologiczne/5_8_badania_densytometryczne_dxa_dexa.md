@@ -436,6 +436,36 @@ Zacznij od wskazania do kontroli, lokalizacji pomiaru i oceny technicznej porów
 
 ---
 
+<a id="dxa-pediatryczna-raport-wyjsciowy"></a>
+
+### 8.6. Raport wyjściowy: czego nie zastąpi sam wynik
+
+W [stanowisku ISCD dla dzieci i młodzieży](https://iscd.org/learn/official-positions/pediatric-positions/) (poz. 2) raport wyjściowy pozwala ustalić, dlaczego i jak wykonano badanie oraz jak wyliczono i zinterpretowano wynik. Sama liczba nie zastępuje technicznej jakości, wersji oprogramowania, źródła danych referencyjnych, zastosowanej korekty ani danych istotnych dla interpretacji. Jeżeli stadium Tannera albo wynik oceny wieku kostnego jest dostępny, uwzględnia się go w raporcie. Rekomendacja dotycząca potrzeby i terminu kolejnego badania jest fakultatywna.
+
+| ID | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| RWP1 | Raport zawiera wynik i model aparatu, lecz pomija wersję oprogramowania oraz źródło norm. | Rozróżnij identyfikację urządzenia od informacji potrzebnej do odtworzenia sposobu wyliczenia wyniku. |
+| RWP2 | W opisie jest liczba, ale brak oceny jakości technicznej i powodu skierowania. | Zaznacz dwie niezależne luki: wiarygodność pomiaru i pytanie, na które miał odpowiedzieć. |
+| RWP3 | Dostępny jest wynik oceny wieku kostnego, lecz nie odnotowano go. Brak danych o stadium Tannera. | Wskaż pominięty dostępny wynik i nie uzupełniaj niedostępnego stadium domysłem. |
+| RWP4 | Opis wyjściowy zawiera wymagane dane, ale nie proponuje terminu następnego badania. | Brak opcjonalnego zalecenia nie jest tym samym co brak informacji o jakości lub metodzie pomiaru. |
+
+[Karta ćwiczeń (CSV)](materialy/5_8_karta_raportu_wyjsciowego_dxa.csv). Przykłady nie zawierają danych pacjentów i nie służą do samodzielnych decyzji klinicznych.
+
+<a id="dxa-pediatryczna-wczesne-dziecinstwo"></a>
+
+### 8.7. Wczesne dzieciństwo: wykonalność nie oznacza użyteczności
+
+W osobnej części [stanowiska ISCD dla dzieci i młodzieży](https://iscd.org/learn/official-positions/pediatric-positions/) (poz. 2) rozróżniono możliwość wykonania pomiaru u małych dzieci od użyteczności konkretnej lokalizacji i wskaźnika. Dla kręgosłupa lędźwiowego opisano wykonalność i powtarzalność w wieku 0–5 lat, a dla całego ciała w wieku od 3 lat. Poniżej 3 lat pomiar BMC całego ciała ma ograniczoną użyteczność, m.in. z powodu wykonalności i braku norm; aBMD w tej lokalizacji nie jest rutynowe. W grupie poniżej 5 lat wpływ opóźnionego wzrastania należy uwzględniać interpretacyjnie, ale stanowisko nie daje podstaw do prostego wyliczenia jego wpływu. Nie jest to wskazanie do wykonania badania na podstawie samego wieku.
+
+| ID | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| WDD1 | W ćwiczeniu mowa o technicznie ocenialnym pomiarze odcinka lędźwiowego u dwulatka. | Odróżnij wykonalność metody od wskazania do badania i od prawidłowej interpretacji konkretnego wyniku. |
+| WDD2 | Dla dwulatka uzyskano liczbę BMC całego ciała. Z raportu nie wynika, czy istnieje adekwatne odniesienie rówieśnicze. | Uzyskanie liczby nie usuwa ograniczeń norm ani przydatności klinicznej w tym wieku. |
+| WDD3 | Wykładowca wnioskuje, że od ukończenia 3 lat należy rutynowo wykonywać pomiar całego ciała. | Granica udokumentowanej wykonalności nie oznacza wskazania do rutynowego badania. |
+| WDD4 | U czterolatka opisano opóźnione wzrastanie. W fikcyjnym komentarzu zaproponowano arbitralny współczynnik korekty. | Uwzględnij wzrastanie w ocenie ograniczeń. Nie wyliczaj wpływu na podstawie współczynnika, którego źródło nie podaje. |
+
+[Karta ćwiczeń (CSV)](materialy/5_8_karta_wczesnego_dziecinstwa_dxa.csv). Przykłady nie zawierają danych pacjentów i nie służą do samodzielnych decyzji klinicznych.
+
 ## 9. Ocena złamań kręgów – VFA
 
 ### 9.1. Cel badania

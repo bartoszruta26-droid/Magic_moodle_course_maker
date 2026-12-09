@@ -729,6 +729,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Niski Z-score i wywiad złamaniowy to osobne dane](5_8_badania_densytometryczne_dxa_dexa.md#dxa-pediatryczna-wywiad) · [karta CSV](materialy/5_8_karta_wywiadu_zlamaniowego.csv)
 - [Wskazanie do kontroli nie wynika z samego upływu czasu](5_8_badania_densytometryczne_dxa_dexa.md#dxa-pediatryczna-termin) · [karta CSV](materialy/5_8_karta_terminu_kontroli_dxa.csv)
 - [Lokalizacja i baza w pediatrycznej DXA](5_8_badania_densytometryczne_dxa_dexa.md#dxa-pediatryczna-lokalizacja) · [karta LPD (CSV)](materialy/5_8_karta_pediatrycznych_lokalizacji_dxa.csv)
+- [Raport wyjściowy: czego nie zastąpi sam wynik](5_8_badania_densytometryczne_dxa_dexa.md#dxa-pediatryczna-raport-wyjsciowy) · [karta (CSV)](materialy/5_8_karta_raportu_wyjsciowego_dxa.csv)
+- [Wczesne dzieciństwo: wykonalność nie oznacza użyteczności](5_8_badania_densytometryczne_dxa_dexa.md#dxa-pediatryczna-wczesne-dziecinstwo) · [karta (CSV)](materialy/5_8_karta_wczesnego_dziecinstwa_dxa.csv)
 - [Punkt odniesienia kontroli DXA](5_8_badania_densytometryczne_dxa_dexa.md#dxa-badanie-wyjsciowe-a-ostatnia-kontrola) · [karta CSV](materialy/5_8_karta_punktu_odniesienia_dxa.csv)
 - [Cel kontroli BMD i porównywalność](5_8_badania_densytometryczne_dxa_dexa.md#dxa-udokumentowany-cel-kontroli) · [karta CSV](materialy/5_8_karta_celu_kontroli_bmd.csv)
 - [Granice sformułowań raportu DXA](5_8_badania_densytometryczne_dxa_dexa.md#dxa-granice-sformulowan-raportu) · [karta CSV](materialy/5_8_karta_sformulowan_raportu_dxa.csv)
