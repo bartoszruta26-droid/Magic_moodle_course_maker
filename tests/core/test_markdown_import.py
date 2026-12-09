@@ -1547,3 +1547,39 @@ def test_book_keeps_escaped_fragment_target_as_literal_heading_text():
     chapters = split_markdown_chapters(source, "Lekcja")
     assert chapters[1][0] == '<a id="próba"></a>'
     assert "".join(markdown for _, markdown, _ in chapters) == source
+
+
+@pytest.mark.parametrize("heading", [
+    '### 1.1. <a id="punkt"> </a> Praktyka',
+    "### <a name='punkt'> \t </a> 1.1. Praktyka",
+])
+def test_outline_ignores_whitespace_inside_fragment_target(tmp_path, heading):
+    source = _source_tree(tmp_path)
+    source.write_text('## <a id="modul"> </a> Moduł 1. Wstęp\n\n' + heading + '\n',
+                      encoding="utf-8")
+    (module,) = parse_outline(source)
+    (topic,) = module.topics
+    assert (module.number, module.title) == (1, "Wstęp")
+    assert (topic.number, topic.title, topic.source.name) == ("1.1", "Praktyka", "1_1_anatomia.md")
+
+
+def test_whitespace_fragment_target_alone_fails_before_output(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text('## Moduł 1. Wstęp\n\n### 1.1. <a id="punkt"> </a>\n',
+                      encoding="utf-8")
+    target = tmp_path / "output"
+    with pytest.raises(MarkdownImportError, match=r"Wiersz 3: temat 1[.]1 nie ma tytułu"):
+        import_markdown_course(source, target)
+    assert not target.exists()
+
+
+def test_book_omits_blank_fragment_but_keeps_nonblank_and_original_source():
+    source = (
+        '# Lekcja\n\n## <a id="punkt"> </a> Praktyka\n\nTreść.\n\n'
+        '## <a id="istotna">Zapis</a>\n\nDalsza treść.\n'
+    )
+    chapters = split_markdown_chapters(source, "Lekcja")
+    assert [title for title, _, _ in chapters] == [
+        "Lekcja", "Praktyka", '<a id="istotna">Zapis</a>',
+    ]
+    assert "".join(body for _, body, _ in chapters) == source

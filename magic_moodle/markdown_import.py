@@ -93,15 +93,21 @@ def _without_empty_anchors(children: tuple[Token, ...]) -> Iterator[Token]:
     index = 0
     while index < len(children):
         token = children[index]
-        if (
-            index + 1 < len(children)
-            and token.type == "html_inline"
-            and _EMPTY_ANCHOR_OPEN.fullmatch(token.content)
-            and children[index + 1].type == "html_inline"
-            and _EMPTY_ANCHOR_CLOSE.fullmatch(children[index + 1].content)
-        ):
-            index += 2
-            continue
+        if token.type == "html_inline" and _EMPTY_ANCHOR_OPEN.fullmatch(token.content):
+            end = index + 1
+            while (
+                end < len(children)
+                and children[end].type == "text"
+                and not children[end].content.strip(" \t")
+            ):
+                end += 1
+            if (
+                end < len(children)
+                and children[end].type == "html_inline"
+                and _EMPTY_ANCHOR_CLOSE.fullmatch(children[end].content)
+            ):
+                index = end + 1
+                continue
         yield token
         index += 1
 
