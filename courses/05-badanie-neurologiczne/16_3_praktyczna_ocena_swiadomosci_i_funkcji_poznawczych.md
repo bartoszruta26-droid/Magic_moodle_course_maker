@@ -136,6 +136,22 @@ Uwaga potrzebna jest do śledzenia rozmowy lub słuchania instrukcji. Prawidłow
 
 **Ćwiczenie:** [karta WCC (CSV)](materialy/16_3_karta_celu_codziennego.csv) i [dwa pytania GIFT](question-bank/16_3_cel_codzienny.gift). W WCC2 podpisz źródło każdego celu; w WCC4 zapisz mocną stronę i granicę obserwacji. Brytyjskie wytyczne rehabilitacyjne odczytano 9 XII 2026. Materiał nie jest oceną kliniczną ani określeniem polskich kompetencji zawodowych.
 
+<a id="przekazanie-strategii-osobie-wspierajacej"></a>
+
+#### 2.2.7. Jak przekazać uzgodnioną strategię osobie wspierającej
+
+[NICE NG252, zalecenia 1.18.17–1.18.18](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function) łączą uzgadnianie sposobów kompensacji z wyjaśnianiem ich bliskim lub opiekunom uczestniczącym w rehabilitacji, aby mogli wspierać osobę poza zajęciami. W fikcyjnej karcie zapisujemy **kto rozpoczyna zadanie, na czym polega uzgodniona pomoc, w którym momencie została udzielona i co rzeczywiście zaobserwowano**. Dokumentacja nie może przypisać samodzielności przy pominięciu pomocy ani uznać zmienionych warunków za powtórzenie tej samej próby. Przekazanie informacji o strategii nie jest zgodą na udostępnianie całej oceny. To ćwiczenie dokumentacyjne, nie zalecenie do stosowania określonej strategii u konkretnej osoby.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+|---|---|---|
+| PSW1 | Osoba uzgodniła korzystanie z listy przed wyjściem. Bliski zna cel, ale od razu wykonuje wszystkie kroki. | Odróżnij zastępowanie od uzgodnionego wspierania. Ustal i odnotuj rodzaj pomocy, który osoba akceptuje, oraz kto rozpoczyna działanie. |
+| PSW2 | Bliski otrzymał ogólne hasło „pomagaj w pamiętaniu”, bez ustalenia kiedy i w jakiej formie. | Zapisz konkretną strategię, sytuację oraz zakres pomocy w uzgodnionym przykładzie. Ogólny opis celu nie dokumentuje przekazania sposobu wsparcia. |
+| PSW3 | W gabinecie osoba używa krótkiej listy. W głośnym miejscu bliski zastępuje ją kilkoma poleceniami naraz. | Odnotuj zmianę otoczenia i sposobu pomocy. Obserwacja nie mówi, jak ta sama lista działałaby poza gabinetem. |
+| PSW4 | Osoba sama zaczyna czynność, a po neutralnym wskazaniu na listę wykonuje resztę. | Zapisz osobno inicjatywę i moment wskazówki. Ukończenie nie jest tym samym co wykonanie bez jakiejkolwiek pomocy. |
+| PSW5 | Osoba chce, by wskazówki znał jeden konkretny opiekun. Inna osoba prosi o wszystkie wyniki oceny. | Odróżnij wyjaśnienie uzgodnionej strategii od udostępniania wyników. Ustal właściwego odbiorcę, podstawę i zakres, nie zakładaj zgody na wszystko. |
+
+**Ćwiczenie:** [karta PSW (CSV)](materialy/16_3_karta_przekazania_strategii.csv) i [dwa pytania GIFT](question-bank/16_3_przekazanie_strategii.gift). Dla PSW3 rozdziel zmianę otoczenia od zmiany sposobu pomocy, a dla PSW4 zapisz w jednym zdaniu przebieg bez słowa „samodzielnie” użytego bez kwalifikacji. Źródło brytyjskie odczytano 9 XII 2026; materiał nie wyznacza zakresu uprawnień klinicznych w Polsce.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
