@@ -365,3 +365,27 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Odjąć objętość ustnika zawsze drugi raz.#Taki krok może podwójnie uwzględnić korektę.
 ~Uznać, że aparatura na pewno spełnia wszystkie kryteria.#Wydruk nie potwierdza tych kontroli.
 }
+
+::PUL45_KOD1:: Wykonano rano kalibrację analizatora, brak zapisu kontroli przed bieżącym badaniem. Co potwierdzono? {
+=Kalibrację, ale nie kontrolę przed tym badaniem.#Są to oddzielne wpisy.
+~Wszystkie kontrole dnia.#Nie udokumentowano wszystkich.
+~Żadnej kontroli.#Kalibracja jest udokumentowana.
+}
+
+::PUL45_KOD2:: Co potwierdza kontrola strzykawką opisana w tej lekcji? {
+=Dokładność toru przepływu i objętości.#Nie zastępuje pracy z analizatorem gazów.
+~Kalibrację gazową.#To odrębna kontrola.
+~Wynik badanej osoby.#To sprawdzenie techniczne.
+}
+
+::PUL45_KBR1:: Kontrola biologiczna jest udokumentowana na początku miesiąca; później pojawia się podejrzenie błędu. Co wynika z wpisu? {
+=Zrealizowano kontrolę okresową, ale nie kontrolę po późniejszym podejrzeniu.#Standard przewiduje oba przypadki.
+~Nie trzeba rozpatrywać późniejszego podejrzenia.#Wymaga osobnej oceny.
+~Wszystkie pomiary są błędne.#Tego nie da się ustalić z samego wpisu.
+}
+
+::PUL45_KBR2:: Udokumentowano kontrolę biologiczną na innym stanowisku. Co można potwierdzić? {
+=Tylko kontrolę wskazanego stanowiska.#Tożsamość badanego stanowiska pozostaje istotna.
+~Kontrolę obu stanowisk.#Nie ma takiego dowodu.
+~Kalibrację analizatora gazowego na obu stanowiskach.#To dodatkowo inny rodzaj sprawdzenia.
+}

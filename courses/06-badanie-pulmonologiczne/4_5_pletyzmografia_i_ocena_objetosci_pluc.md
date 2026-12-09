@@ -494,6 +494,40 @@ W obliczeniach ERS/ATS objętość pośrednia FRC* z bilansu gazu obejmuje takż
 
 1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Equipment i Calculations](https://doi.org/10.1183/13993003.01519-2022). Odczyt 9 XII 2026.
 
+<a id="mbw-kalibracja-a-odczyt-przed-badaniem"></a>
+
+### 2.29. MBW: kalibracja dzienna nie zastępuje kontroli przed badaniem
+
+W części „Quality control” ERS/ATS rozróżnia kontrolę stężenia gazu znacznikowego względem oczekiwanej wartości przed badaniem każdej osoby, dwupunktową kalibrację analizatorów gazu przed każdym dniem badań oraz sprawdzenie urządzenia do pomiaru przepływu i objętości co najmniej raz dziennie przy użyciu strzykawki kalibracyjnej. W fikcyjnej karcie zapisuj rodzaj kontroli, czas oraz konfigurację. Spełnienie jednego warunku nie zastępuje pozostałych.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| KOD1 | Rano wykonano kalibrację analizatora gazu. Przed kolejnym badaniem nie zapisano kontroli wartości odniesienia. | Potwierdzono kalibrację, nie kontrolę przed tym badaniem. |
+| KOD2 | Przed każdym badaniem zapisano stężenie odniesienia; brak dowodu kalibracji dwupunktowej w danym dniu. | Nie uznawaj odczytów w jednym punkcie za kalibrację dwupunktową. |
+| KOD3 | Strzykawką potwierdzono pomiar przepływu i objętości; nie ma wpisu o analizatorze gazu. | Zapis potwierdza kontrolę jednego toru, nie obu. |
+| KOD4 | Wpis „kontrola OK” nie wskazuje dnia, układu ani rodzaju sprawdzenia. | Nie przypisuj go automatycznie do wszystkich kontroli. Poproś o uzupełnienie zakresu. |
+
+**Ćwiczenie:** [karta (CSV)](materialy/4_5_karta_kalibracja_i_poziom_odniesienia_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). Przykłady uczą odczytu dokumentacji, nie podejmowania decyzji klinicznych.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Quality control](https://doi.org/10.1183/13993003.01519-2022). Odczyt 9 XII 2026.
+
+<a id="mbw-kontrola-biologiczna-a-kalendarz"></a>
+
+### 2.30. MBW: kontrola biologiczna okresowa i po podejrzeniu błędu
+
+ERS/ATS zaleca kontrolę biologiczną raz w miesiącu oraz zawsze, gdy podejrzewa się błąd. To zapis odrębny od kalibracji i sprawdzeń aparatury. W ćwiczeniu sprawdź, czy dowód odnosi się do tego samego stanowiska i konfiguracji, oraz czy podejrzenie powstało przed czy po ostatniej kontroli. Z samych wpisów jakości nie wyciągaj wniosków o stanie osoby badanej.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| KBR1 | Kontrolę biologiczną wykonano na początku miesiąca. Tydzień później pojawiło się udokumentowane podejrzenie błędu. | Nie uznawaj wpisu okresowego za kontrolę adekwatną do późniejszego podejrzenia. |
+| KBR2 | W protokole jest kontrola biologiczna z innego stanowiska. | Zachowaj źródło wpisu; nie przenoś wyniku na sprawdzany zestaw. |
+| KBR3 | Dwa dni z rzędu sprawdzono przepływ i objętość. Brakuje wpisu miesięcznej kontroli biologicznej. | Nie utożsamiaj dwóch rodzajów dowodu. Pozostaw brak potwierdzenia kontroli biologicznej. |
+| KBR4 | Odczyt kontrolny uznano za nietypowy, ale rejestr nie pokazuje rozstrzygnięcia ani dalszego sprawdzenia. | Zapisz niezamkniętą ocenę jakości, nie diagnozę ani potwierdzenie prawidłowości przyszłych pomiarów. |
+
+**Ćwiczenie:** [karta (CSV)](materialy/4_5_karta_kontrola_biologiczna_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). Przykłady uczą odczytu dokumentacji, nie podejmowania decyzji klinicznych.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Quality control](https://doi.org/10.1183/13993003.01519-2022). Odczyt 9 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.

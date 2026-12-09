@@ -1,0 +1,5 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"KBR1","Kontrolę biologiczną wykonano na początku miesiąca. Tydzień później pojawiło się udokumentowane podejrzenie błędu.","Nie uznawaj wpisu okresowego za kontrolę adekwatną do późniejszego podejrzenia."
+"KBR2","W protokole jest kontrola biologiczna z innego stanowiska.","Zachowaj źródło wpisu; nie przenoś wyniku na sprawdzany zestaw."
+"KBR3","Dwa dni z rzędu sprawdzono przepływ i objętość. Brakuje wpisu miesięcznej kontroli biologicznej.","Nie utożsamiaj dwóch rodzajów dowodu. Pozostaw brak potwierdzenia kontroli biologicznej."
+"KBR4","Odczyt kontrolny uznano za nietypowy, ale rejestr nie pokazuje rozstrzygnięcia ani dalszego sprawdzenia.","Zapisz niezamkniętą ocenę jakości, nie diagnozę ani potwierdzenie prawidłowości przyszłych pomiarów."

@@ -1,0 +1,5 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"KOD1","Rano wykonano kalibrację analizatora gazu. Przed kolejnym badaniem nie zapisano kontroli wartości odniesienia.","Potwierdzono kalibrację, nie kontrolę przed tym badaniem."
+"KOD2","Przed każdym badaniem zapisano stężenie odniesienia; brak dowodu kalibracji dwupunktowej w danym dniu.","Nie uznawaj odczytów w jednym punkcie za kalibrację dwupunktową."
+"KOD3","Strzykawką potwierdzono pomiar przepływu i objętości; nie ma wpisu o analizatorze gazu.","Zapis potwierdza kontrolę jednego toru, nie obu."
+"KOD4","Wpis „kontrola OK” nie wskazuje dnia, układu ani rodzaju sprawdzenia.","Nie przypisuj go automatycznie do wszystkich kontroli. Poproś o uzupełnienie zakresu."
