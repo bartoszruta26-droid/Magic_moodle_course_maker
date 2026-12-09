@@ -36,7 +36,7 @@ def _read_yaml(path: Path) -> dict[str, Any]:
 
 def _safe_path(base: Path, relative: str, label: str) -> Path:
     """Resolve a relative path and reject absolute paths and symlink escapes."""
-    if not isinstance(relative, str) or not relative or "\\x00" in relative:
+    if not isinstance(relative, str) or not relative or "\x00" in relative:
         raise CourseLoadError(f"{label}: ścieżka musi być niepustym tekstem.")
     supplied = Path(relative)
     if supplied.is_absolute():

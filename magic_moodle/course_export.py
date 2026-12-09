@@ -24,7 +24,13 @@ def _json_value(value: Any) -> Any:
     if isinstance(value, Path):
         return value.as_posix()
     if isinstance(value, dict):
-        return {str(key): _json_value(item) for key, item in value.items()}
+        result = {}
+        for key, item in value.items():
+            normalized = str(key)
+            if normalized in result:
+                raise ValueError("Powtórzony klucz manifestu po konwersji do JSON.")
+            result[normalized] = _json_value(item)
+        return result
     if isinstance(value, (list, tuple)):
         return [_json_value(item) for item in value]
     if isinstance(value, float) and not math.isfinite(value):

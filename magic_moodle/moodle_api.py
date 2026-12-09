@@ -8,13 +8,26 @@ import ssl
 import urllib.error
 import urllib.parse
 import urllib.request
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any, Mapping
 from urllib.parse import urlsplit, urlunsplit
 
 
 class MoodleAPIError(RuntimeError):
     """Transport, authentication or Moodle application-level error."""
+
+
+def _unique_json_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError("Duplicate JSON response key.")
+        result[key] = value
+    return result
+
+
+def _reject_json_constant(value):
+    raise ValueError("Non-finite JSON response value.")
 
 
 class _NoRedirectHandler(urllib.request.HTTPRedirectHandler):
@@ -47,7 +60,7 @@ def _flatten(value: Any, prefix: str = "") -> list[tuple[str, str]]:
 @dataclass(frozen=True)
 class MoodleConfig:
     base_url: str
-    token: str
+    token: str = field(repr=False)
     timeout: float = 30.0
     verify_tls: bool = True
 
@@ -139,8 +152,9 @@ class MoodleClient:
         if len(raw) > 8 * 1024 * 1024:
             raise MoodleAPIError("Odpowiedź Moodle przekracza limit 8 MiB.")
         try:
-            result = json.loads(raw.decode("utf-8"))
-        except (UnicodeError, json.JSONDecodeError):
+            result = json.loads(raw.decode("utf-8"), object_pairs_hook=_unique_json_object,
+                                parse_constant=_reject_json_constant)
+        except (UnicodeError, ValueError, RecursionError):
             preview = raw[:300].decode("utf-8", errors="replace")
             if self.config.token:
                 preview = preview.replace(self.config.token, "[REDACTED]")
