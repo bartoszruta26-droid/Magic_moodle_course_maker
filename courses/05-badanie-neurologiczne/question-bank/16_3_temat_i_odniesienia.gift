@@ -1,0 +1,11 @@
+::NEURO_16_3_TOW_01 Temat i odniesienie::Osoba utrzymuje temat opowieści, lecz z wypowiedzi nie wiadomo, kto otrzymał klucze. Jak to opisać? {
+=Odrębnie odnotować utrzymanie tematu i niejasne odniesienie.#Te dwie cechy wypowiedzi mogą się różnić.
+~Ocenić cały opis jako spójny pod każdym względem.#Utrzymanie tematu nie wyjaśnia odniesienia.
+~Wpisać, że temat nie został utrzymany.#Tego scenariusz nie opisuje.
+}
+
+::NEURO_16_3_TOW_02 Przypomnienie tematu::Osoba wraca do wątku dopiero wtedy, gdy rozmówca przypomina pytanie. Co zapisać? {
+=Zachowanie przed przypomnieniem i powrót do tematu po wskazówce.#Odpowiedź po pomocy nie potwierdza samodzielnego utrzymania wątku.
+~Zanotować wyłącznie powrót do tematu jako samodzielny.#Pomija warunek, który zmienił przebieg rozmowy.
+~Rozpoznać zaburzenie pamięci na podstawie tej obserwacji.#Jedna scenka nie pozwala ustalić mechanizmu trudności.
+}

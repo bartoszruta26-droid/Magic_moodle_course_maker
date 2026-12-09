@@ -515,6 +515,21 @@ W [karcie języków rozmowy (CSV)](materialy/16_3_karta_jezykow_rozmowy.csv) uzu
 
 **Ćwiczenie:** [karta TWA (CSV)](materialy/16_3_karta_trybu_wypowiedzi.csv) i [dwa pytania GIFT](question-bank/16_3_tryb_wypowiedzi.gift). W TWA1 zapisz obserwację bez etykiety diagnostycznej. W TWA2 nazwij dwie różnice między próbami, których nie wolno utożsamiać. Materiał ASHA dotyczy praktyki w USA i nie wyznacza polskiego zakresu uprawnień. Scenki nie są narzędziem klinicznym i nie zastępują ścieżki pomocy w razie nagłej zmiany mowy opisanej dalej w lekcji.
 
+<a id="temat-i-odniesienia-w-wypowiedzi"></a>
+
+#### 5.2.8. Główna myśl wypowiedzi a jasność odniesień
+
+**Cel:** odróżnij wypowiedzenie poprawnych słów od przekazania sensu całości. [ASHA: *Right Hemisphere Disorder*, części o dyskursie i ocenie języka](https://www.asha.org/practice-portal/clinical-topics/right-hemisphere-disorder/) [16] rozróżnia m.in. utrzymanie tematu i powiązanie myśli (spójność wypowiedzi) od tego, czy słuchacz może jednoznacznie ustalić, do kogo lub czego odnoszą się kolejne wyrażenia. W tych scenkach zapis dotyczy komunikacji, nie rozpoznania ani lokalizacji uszkodzenia. Zaznacz, czy próbą była rozmowa, opis czy odtworzenie opowieści, jakie podano wskazówki i co osoba przekazała bez pomocy.
+
+| Karta | Fikcyjna sytuacja | Zapis i granica wniosku |
+|---|---|---|
+| TOW1 | Osoba poprawnie nazywa poszczególne przedmioty na ilustracji, lecz w opisie całej sceny nie mówi, co łączy działania postaci. | Oddziel odnotowane nazwy od nieprzekazanej głównej myśli. Nie wnioskuj z tego jednego zadania o lokalizacji uszkodzenia. |
+| TOW2 | Opowieść pozostaje na zadany temat. W zdaniu «podał mu klucze» nie wiadomo jednak, komu je podano. | Zapisz, że temat został utrzymany, lecz odniesienie zaimka pozostało niejasne. To dwie odrębne cechy wypowiedzi. |
+| TOW3 | Rozmówca powtarza trzy szczegóły ze scenki. Na pytanie o sens całości podaje odpowiedź niezwiązaną z opisem. | Odróżnij odtworzone szczegóły od ujęcia głównej myśli. Nie przypisuj wyniku od razu problemom z pamięcią lub rozumieniem. |
+| TOW4 | W swobodnej rozmowie osoba zmienia wątek przy każdej przerwie. Gdy rozmówca przypomina temat pytania, wraca do niego. | Zapisz przerwy oraz udzieloną wskazówkę. Wypowiedź po przypomnieniu nie opisuje samodzielnego utrzymania wątku. |
+
+**Ćwiczenie:** [karta TOW (CSV)](materialy/16_3_karta_tematu_i_odniesien.csv) i [dwa pytania GIFT](question-bank/16_3_temat_i_odniesienia.gift). Dla TOW2 zapisz osobno temat i niejasne odniesienie. Dla TOW4 rozdziel obserwacje sprzed podpowiedzi i po niej. Nie twórz punktacji klinicznej z tych kart. Źródło ASHA odczytano 9 XII 2026; materiał amerykański nie określa polskiego zakresu uprawnień.
+
 ## 6. Stacja łączona: dokumentacja i przekazanie oceny
 
 ### 6.1. Założenia i przebieg
@@ -1158,5 +1173,6 @@ Karty są fikcyjne. W rzeczywistej sytuacji nowej gorszej odpowiedzi nie należy
 13. Health Level Seven International. FHIR Release 4, v4.0.1. [Observation: definicje elementów effective[x] i issued](https://hl7.org/fhir/R4/observation-definitions.html). Standard wymiany danych; nie zalecenie kliniczne. Dostęp: 6 grudnia 2026.
 14. National Institute for Health and Care Excellence. Mental health problems in people with learning disabilities: prevention, assessment and management. [Zalecenia NG54](https://www.nice.org.uk/guidance/ng54/chapter/recommendations). 2016. Dostęp: 8 grudnia 2026. Brytyjskie zalecenia 1.7.5, 1.7.8–1.7.9 i 1.7.12–1.7.13 dotyczące oceny, doboru narzędzi i punktu odniesienia.
 15. American Speech-Language-Hearing Association. [Acquired Apraxia of Speech. Practice Portal](https://www.asha.org/practice-portal/clinical-topics/acquired-apraxia-of-speech/). Materiał specjalistyczny (USA), zakres oceny mowy i jej różnicowanie. Dostęp: 9 grudnia 2026.
+16. American Speech-Language-Hearing Association. [Right Hemisphere Disorder. Practice Portal](https://www.asha.org/practice-portal/clinical-topics/right-hemisphere-disorder/). Materiał specjalistyczny (USA), opis dyskursu i oceny komunikacji. Dostęp: 9 grudnia 2026.
 
 **Do rozbudowy 16.3:** przegląd merytoryczny, dalsza kontrola nagrań oraz test Moodle przed uznaniem lekcji za ukończoną.
