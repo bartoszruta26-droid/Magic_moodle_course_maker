@@ -1,0 +1,11 @@
+::ODW01:: Czy zmienność wykonania sama uzasadnia rozpoznanie FND? {
+=Nie. Opisz warunki i różnice, nie stawiając rozpoznania z samej zmienności.#Obserwacja i rozpoznanie to odrębne zadania.
+~Tak, jeśli różnica pojawiła się po przerwie.#Przerwa nie ustala przyczyny.
+~Tak, gdy nie ma punktacji standardowej.#Brak punktacji nie jest kryterium rozpoznania.
+}
+
+::ODW02:: Co zapisać przy lepszym wykonaniu po dodaniu wskazówki? {
+=Oddzielne wyniki z opisem wskazówki i momentu jej podania.#Warunki są potrzebne do odczytu różnicy.
+~Najwyższy wynik jako standardowy bez wskazówki.#Zmodyfikowane warunki nie dają wyniku standardowego.
+~Diagnozę z odpowiedzi na pomoc.#To obserwacja funkcjonalna, nie samodzielna diagnoza.
+}

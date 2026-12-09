@@ -1,0 +1,6 @@
+id,sytuacja,klucz
+"ODW1","Specjalistka ocenia osobę z wcześniej rozpoznanym FND; w planie opisuje obserwację na dwóch wizytach, z pomocą i bez pomocy.","Zapisz, którą metodę rozważono i po co. Opisz oddzielnie wyniki i warunki, bez nadawania punktów testu standardowego."
+"ODW2","W fikcyjnej karcie zapisano różne wykonanie po przerwie, ale jednocześnie zmieniono instrukcję i poziom hałasu.","Nie da się wyizolować wpływu przerwy. Zapisz wszystkie zmiany oraz porównuj tylko to, co odnotowano."
+"ODW3","W zadaniu z kartą pomocy osoba kończy dwa kroki, zaś bez niej kończy jeden.","To dane o dwóch warunkach wykonania, nie automatyczny dowód poprawy funkcji ani mechanizmu zaburzenia."
+"ODW4","Pojedynczy wynik jest zmienny, a prowadzący oznacza FND jako pewne rozpoznanie.","Zmienność obserwacji nie rozpoznaje FND. Zapisz wynik i ograniczenie, pozostawiając rozpoznanie właściwej ocenie."
+"ODW5","Użyto podpowiedzi po pierwszej odpowiedzi; formularz ma tylko jedno pole na wynik.","Zachowaj wynik przed i po pomocy w opisie. Nie wpisuj zmodyfikowanej obserwacji jako samodzielnego wyniku standardowego."

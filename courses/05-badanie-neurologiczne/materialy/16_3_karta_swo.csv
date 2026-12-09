@@ -1,0 +1,6 @@
+id,sytuacja,klucz
+"SWO1","Aktualna próba mieści się w zakresie odniesienia. Osoba opisuje, że wcześniej samodzielnie planowała podróże, a teraz wymaga listy kroków.","Odnotuj aktualny wynik i zgłoszoną zmianę funkcjonalną oddzielnie. Zakres odniesienia nie zaprzecza indywidualnej zmianie."
+"SWO2","Rodzina opisuje dawne zdolności jako wysokie, ale nie ma wcześniejszej punktacji z tej samej próby.","Oznacz relację jako źródło opisowe. Nie odejmuj aktualnego wyniku od domniemanej punktacji wyjściowej."
+"SWO3","Dwa wyniki pochodzą z identycznej próby, lecz dawny wykonano w innym języku i z innymi pomocami.","Sprawdź porównywalność wersji i warunków. Ta sama nazwa testu nie wystarcza do wyznaczenia zmiany."
+"SWO4","Osoba nie ma dokumentacji sprzed pogorszenia, a zgłoszenie bliskiego jest ogólnikowe.","Wpisz, że punkt wyjścia jest nieustalony. Nie zrównuj nieznanego stanu wcześniejszego z normą."
+"SWO5","Dwa opisy różnią się: osoba pamięta samodzielne zadania, bliski opisuje wcześniejsze wsparcie. Oba odnoszą się do innych czynności.","Zachowaj źródło, zadanie i okres każdego opisu. Różnice najpierw uściślij, nie łącz relacji w jedną punktację."

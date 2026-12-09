@@ -1,0 +1,11 @@
+::SWO01:: Co wynika z wyniku w zakresie odniesienia i relacji o spadku samodzielności? {
+=Norma i relacja odpowiadają na różne pytania; dokumentuj obie.#Brak odstępstwa od normy nie wyklucza zmiany indywidualnej.
+~Relację trzeba odrzucić, bo wynik jest w normie.#Robiłoby to z normy porównanie z własnym stanem wcześniejszym.
+~Zmiana jest już obliczona w punktach.#Brak wcześniejszej porównywalnej punktacji.
+}
+
+::SWO02:: Jak opisać wcześniejsze możliwości, gdy znana jest tylko ogólna relacja? {
+=Przytoczyć źródło i ograniczenie, bez dorabiania wyniku liczbowego.#Relacja nie jest wynikiem pomiaru.
+~Wstawić przeciętną wartość dla wieku jako wynik osoby.#Norma nie jest indywidualnym pomiarem.
+~Wpisać brak zmiany.#Nieznany stan wcześniejszy nie dowodzi stabilności.
+}

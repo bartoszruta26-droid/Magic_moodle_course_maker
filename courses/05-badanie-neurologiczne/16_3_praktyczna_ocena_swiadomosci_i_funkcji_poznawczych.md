@@ -236,6 +236,42 @@ Profil nie jest sumą punktów. NICE wymienia orientację, tempo przetwarzania, 
 
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.18.8–1.18.9](https://www.nice.org.uk/guidance/NG252/chapter/rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie nie zastępują lokalnych procedur ani zakresu uprawnień.
 
+<a id="ocena-dynamiczna-obserwacja-zmiany-warunkow"></a>
+
+#### 2.2.13. Ocena dynamiczna: opisz zmianę warunków, nie domyślną przyczynę
+
+NICE przedstawia próby standaryzowane i ocenę funkcjonalną jako komplementarne. U osób z rozpoznanym funkcjonalnym zaburzeniem neurologicznym (FND) zaleca rozważyć, czy obserwacja i próby dynamiczne mogą zastąpić testy standardowe. W ćwiczeniu oznacza to zapis wykonania w czasie i przy różnych warunkach, nie improwizowany wynik normatywny. Różnica między próbami nie pozwala sama rozpoznać FND, przypisać przyczyny ani ocenić intencji osoby.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| ODW1 | Specjalistka ocenia osobę z wcześniej rozpoznanym FND; w planie opisuje obserwację na dwóch wizytach, z pomocą i bez pomocy. | Zapisz, którą metodę rozważono i po co. Opisz oddzielnie wyniki i warunki, bez nadawania punktów testu standardowego. |
+| ODW2 | W fikcyjnej karcie zapisano różne wykonanie po przerwie, ale jednocześnie zmieniono instrukcję i poziom hałasu. | Nie da się wyizolować wpływu przerwy. Zapisz wszystkie zmiany oraz porównuj tylko to, co odnotowano. |
+| ODW3 | W zadaniu z kartą pomocy osoba kończy dwa kroki, zaś bez niej kończy jeden. | To dane o dwóch warunkach wykonania, nie automatyczny dowód poprawy funkcji ani mechanizmu zaburzenia. |
+| ODW4 | Pojedynczy wynik jest zmienny, a prowadzący oznacza FND jako pewne rozpoznanie. | Zmienność obserwacji nie rozpoznaje FND. Zapisz wynik i ograniczenie, pozostawiając rozpoznanie właściwej ocenie. |
+| ODW5 | Użyto podpowiedzi po pierwszej odpowiedzi; formularz ma tylko jedno pole na wynik. | Zachowaj wynik przed i po pomocy w opisie. Nie wpisuj zmodyfikowanej obserwacji jako samodzielnego wyniku standardowego. |
+
+**Ćwiczenie:** [karta ODW (CSV)](materialy/16_3_karta_odw.csv) i [dwa pytania GIFT](question-bank/16_3_odw.gift). Opisz podstawę i ograniczenie wniosku. Materiał nie jest instrukcją rozpoznawania ani leczenia.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.18.9–1.18.10](https://www.nice.org.uk/guidance/NG252/chapter/rehabilitation-to-maintain-improve-or-support-function) i [uzasadnienie](https://www.nice.org.uk/guidance/ng252/chapter/Rationale-and-impact). Odczyt 9 XII 2026. Wytyczne brytyjskie nie zastępują lokalnych procedur ani zakresu uprawnień.
+
+<a id="stan-wczesniejszy-a-punkt-odniesienia"></a>
+
+#### 2.2.14. Punkt odniesienia: stan wcześniejszy a zakres normy
+
+NICE wskazuje, że wybór prób i interpretacja uwzględniają wcześniejsze możliwości sensoryczne, poznawcze, intelektualne i komunikacyjne. Ustal, czy stan wcześniejszy pochodzi ze zweryfikowanego wyniku, opisu typowego działania, relacji osoby lub bliskiego, czy jest nieznany. Porównanie z własnymi możliwościami i porównanie z normą to różne pytania. Nie wyliczaj zmiany liczbowej z relacji opisowej ani nie używaj braku danych jako dowodu prawidłowości.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| SWO1 | Aktualna próba mieści się w zakresie odniesienia. Osoba opisuje, że wcześniej samodzielnie planowała podróże, a teraz wymaga listy kroków. | Odnotuj aktualny wynik i zgłoszoną zmianę funkcjonalną oddzielnie. Zakres odniesienia nie zaprzecza indywidualnej zmianie. |
+| SWO2 | Rodzina opisuje dawne zdolności jako wysokie, ale nie ma wcześniejszej punktacji z tej samej próby. | Oznacz relację jako źródło opisowe. Nie odejmuj aktualnego wyniku od domniemanej punktacji wyjściowej. |
+| SWO3 | Dwa wyniki pochodzą z identycznej próby, lecz dawny wykonano w innym języku i z innymi pomocami. | Sprawdź porównywalność wersji i warunków. Ta sama nazwa testu nie wystarcza do wyznaczenia zmiany. |
+| SWO4 | Osoba nie ma dokumentacji sprzed pogorszenia, a zgłoszenie bliskiego jest ogólnikowe. | Wpisz, że punkt wyjścia jest nieustalony. Nie zrównuj nieznanego stanu wcześniejszego z normą. |
+| SWO5 | Dwa opisy różnią się: osoba pamięta samodzielne zadania, bliski opisuje wcześniejsze wsparcie. Oba odnoszą się do innych czynności. | Zachowaj źródło, zadanie i okres każdego opisu. Różnice najpierw uściślij, nie łącz relacji w jedną punktację. |
+
+**Ćwiczenie:** [karta SWO (CSV)](materialy/16_3_karta_swo.csv) i [dwa pytania GIFT](question-bank/16_3_swo.gift). Opisz podstawę i ograniczenie wniosku. Materiał nie jest instrukcją rozpoznawania ani leczenia.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.18.11](https://www.nice.org.uk/guidance/NG252/chapter/rehabilitation-to-maintain-improve-or-support-function) i [uzasadnienie](https://www.nice.org.uk/guidance/ng252/chapter/Rationale-and-impact). Odczyt 9 XII 2026. Wytyczne brytyjskie nie zastępują lokalnych procedur ani zakresu uprawnień.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
