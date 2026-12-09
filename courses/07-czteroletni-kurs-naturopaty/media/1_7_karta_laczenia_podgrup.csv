@@ -1,0 +1,7 @@
+"id","sytuacja","klucz"
+"LPS1","W jednym ramieniu są dwie rozłączne podgrupy. Jedna ma n = 10 i średnią 4, druga n = 30 i średnią 8; obie mają SD = 2.","N = 40, średnia = 7; SD po połączeniu wynosi około 2,64. Uwzględnij liczebności i oddalenie średnich obu grup od średniej łącznej."
+"LPS2","Zestawiono surowe średnie 4 i 8, pominięto liczebności, wpisano średnią 6.","Średnia o równych wagach nie zastępuje średniej osób w obu podgrupach. Najpierw ustal liczebność dla tego wyniku."
+"LPS3","Raport podaje jedną tabelę po 4 tygodniach, drugą po 8 tygodniach. Obie dotyczą tych samych osób.","Nie sumuj liczebności ani nie łącz rozrzutów jak dla dwóch niezależnych podgrup. To powtórne obserwacje, nie dodatkowi uczestnicy."
+"LPS4","Do połączenia zaproponowano wyniki w skali 0–10 i w innej skali 0–100 bez zweryfikowanego odwzorowania.","Nie uśredniaj surowych wartości. Ustal ten sam konstrukt, miarę, jednostkę, kierunek i punkt czasowy."
+"LPS5","W badaniu trójramiennym dwa rozłączne ramiona pasują do jednej kategorii interwencji z protokołu, a trzecie jest wspólnym komparatorem.","Jeśli łączenie odpowiada pytaniu, udokumentuj połączone ramię i nie licz tego samego komparatora dwukrotnie w tej samej syntezie."
+"LPS6","Dla jednej podgrupy podano średnią i liczebność, lecz nie SD; w tabeli jest odrębna kolumna SE dotycząca różnicy między całymi ramionami.","Nie używaj SE różnicy jako SD podgrupy. Jeżeli nie da się odzyskać potrzebnej informacji, zaznacz brak SD po połączeniu zamiast wpisywać zero."

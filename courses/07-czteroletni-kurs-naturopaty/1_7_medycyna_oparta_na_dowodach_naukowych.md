@@ -1652,6 +1652,25 @@ W poniższych ćwiczeniach mediana jest nieważona. Wartości od Q1 do Q3 opisuj
 
 **Źródło metodyczne:** Higgins JP, Li T, Deeks JJ, editors. Choosing effect measures and computing estimates of effect. In: Higgins JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al., editors. Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§§6.5.2.1 i 6.5.2.8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
 
+<a id="laczenie-podgrup-srednia-i-sd"></a>
+
+### 1.7.49.33. Średnia i odchylenie po połączeniu rozłącznych podgrup
+
+**Cel:** odtworzyć podsumowanie surowych wyników jednej grupy na podstawie dwóch rozłącznych części, zamiast uśredniać gotowe średnie i odchylenia. Dla tej samej miary w tym samym czasie dodaj liczebności i policz średnią ważoną liczebnością. Następnie dla każdej podgrupy dodaj dwa składniki sumy kwadratów: `(n − 1) × SD²` za rozrzut wewnątrz podgrupy i `n × (średnia podgrupy − średnia łączna)²` za różnicę średnich. Podziel sumę przez `N − 1` i wybierz dodatni pierwiastek (albo zero przy braku rozrzutu). Zakładamy odchylenia standardowe próby. To SD surowych wyników po połączeniu, nie błąd standardowy ani odchylenie używane wyłącznie do opisu zmienności wewnątrz podgrup.
+
+| ID | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| LPS1 | W jednym ramieniu są dwie rozłączne podgrupy. Jedna ma n = 10 i średnią 4, druga n = 30 i średnią 8; obie mają SD = 2. | N = 40, średnia = 7; SD po połączeniu wynosi około 2,64. Uwzględnij liczebności i oddalenie średnich obu grup od średniej łącznej. |
+| LPS2 | Zestawiono surowe średnie 4 i 8, pominięto liczebności, wpisano średnią 6. | Średnia o równych wagach nie zastępuje średniej osób w obu podgrupach. Najpierw ustal liczebność dla tego wyniku. |
+| LPS3 | Raport podaje jedną tabelę po 4 tygodniach, drugą po 8 tygodniach. Obie dotyczą tych samych osób. | Nie sumuj liczebności ani nie łącz rozrzutów jak dla dwóch niezależnych podgrup. To powtórne obserwacje, nie dodatkowi uczestnicy. |
+| LPS4 | Do połączenia zaproponowano wyniki w skali 0–10 i w innej skali 0–100 bez zweryfikowanego odwzorowania. | Nie uśredniaj surowych wartości. Ustal ten sam konstrukt, miarę, jednostkę, kierunek i punkt czasowy. |
+| LPS5 | W badaniu trójramiennym dwa rozłączne ramiona pasują do jednej kategorii interwencji z protokołu, a trzecie jest wspólnym komparatorem. | Jeśli łączenie odpowiada pytaniu, udokumentuj połączone ramię i nie licz tego samego komparatora dwukrotnie w tej samej syntezie. |
+| LPS6 | Dla jednej podgrupy podano średnią i liczebność, lecz nie SD; w tabeli jest odrębna kolumna SE dotycząca różnicy między całymi ramionami. | Nie używaj SE różnicy jako SD podgrupy. Jeżeli nie da się odzyskać potrzebnej informacji, zaznacz brak SD po połączeniu zamiast wpisywać zero. |
+
+**Praca własna:** [karta LPS (CSV)](media/1_7_karta_laczenia_podgrup.csv). W LPS1 sprawdź, że suma kwadratów wewnątrz podgrup to 152, składnik różnic między średnimi to 120, a mianownik to 39. Dla LPS3 i LPS5 wskaż, w którym miejscu mogłoby dojść do podwójnego policzenia tych samych osób. Dane są fikcyjne. Wniosek nie dotyczy skuteczności ani bezpieczeństwa żadnej metody.
+
+**Źródło metodyczne:** Higgins JP, Li T, Deeks JJ, editors. Choosing effect measures and computing estimates of effect. In: Higgins JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al., editors. Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.5.2.10, tabela 6.5.a](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
