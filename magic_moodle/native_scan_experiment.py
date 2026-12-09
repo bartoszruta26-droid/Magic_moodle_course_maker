@@ -5,6 +5,7 @@ import argparse
 import hashlib
 import json
 import math
+import os
 from pathlib import Path
 import platform
 import random
@@ -13,6 +14,7 @@ import subprocess
 import time
 
 from .native_evidence_io import binary_digest, publish_report
+from .native_process import run_bounded
 
 MAX_BYTES = 16 * 1024 * 1024
 
@@ -31,8 +33,8 @@ def native_scan(executable, data, *, asm=False):
     executable = Path(executable).resolve(strict=True)
     if not executable.is_file():
         raise ValueError("Native executable must be a regular file.")
-    run = subprocess.run([str(executable), "--scan-v1-asm" if asm else "--scan-v1"],
-                         input=data, capture_output=True, timeout=30, check=False)
+    run = run_bounded([str(executable), "--scan-v1-asm" if asm else "--scan-v1"],
+                      input=data, timeout=30, limit=1024)
     if run.returncode in (4, 5):
         expected = b"too_large" if run.returncode == 4 else b"invalid_utf8"
         if run.stderr.strip() != expected or run.stdout.strip():
@@ -156,6 +158,7 @@ def main():
               "cpp_library_sha256": before.get("cpp_library"),
               "rust_library_sha256": before.get("rust_library"),
               "scope": "UTF8_and_LF_scan_CLI_includes_startup_FFI_excludes_library_load" if library or rust_library else "UTF8_and_byte_count_only_including_subprocess_overhead",
+              "cli_transport": "bounded_posix_capture_with_temporary_input_file" if os.name == "posix" else "legacy_capture_postread_limit",
               "decision": "measurement_only_no_native_backend_activation"}
     if before != {name: binary_digest(path) for name, path in artifacts.items()}:
         raise ValueError("Native artifact changed during measurement.")

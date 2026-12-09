@@ -5,6 +5,8 @@ on:
     paths:
       - "native/**"
       - "magic_moodle/native_scan_experiment.py"
+      - "magic_moodle/native_process.py"
+      - "tests/core/test_native_process.py"
       - "magic_moodle/native_scan_rss.py"
       - "magic_moodle/native_evidence_io.py"
       - "magic_moodle/native_evidence_validate.py"
@@ -56,7 +58,7 @@ jobs:
         env:
           MM_CPP_FFI: build/native-cpp/libmm_scan_ffi.so
           MM_RUST_FFI: native/rust/target/release/libmm_scan.so
-        run: python -m pytest -q tests/core/test_native_scan_experiment.py tests/core/test_native_cpp_ffi.py tests/core/test_native_scan_ffi.py tests/core/test_native_scan_rss.py tests/core/test_native_evidence_io.py tests/core/test_native_evidence_validate.py
+        run: python -m pytest -q tests/core/test_native_scan_experiment.py tests/core/test_native_cpp_ffi.py tests/core/test_native_scan_ffi.py tests/core/test_native_scan_rss.py tests/core/test_native_evidence_io.py tests/core/test_native_evidence_validate.py tests/core/test_native_process.py
       - run: python -m magic_moodle.native_scan_experiment --rust native/rust/target/release/mm-scan --cpp build/native-cpp/mm-scan-cpp --cpp-library build/native-cpp/libmm_scan_ffi.so --rust-library native/rust/target/release/libmm_scan.so --output build/performance/native-scan.json
       - name: Isolated backend RSS measurements
         run: python -m magic_moodle.native_scan_rss --rust native/rust/target/release/mm-scan --cpp build/native-cpp/mm-scan-cpp --rust-library native/rust/target/release/libmm_scan.so --cpp-library build/native-cpp/libmm_scan_ffi.so --output build/performance/native-scan-rss.json

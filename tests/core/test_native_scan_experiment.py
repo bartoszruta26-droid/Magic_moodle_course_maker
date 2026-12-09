@@ -26,6 +26,7 @@ def test_native_success_receipt_rejects_duplicate_keys_and_stderr(tmp_path, monk
     import subprocess
     import pytest
     from magic_moodle.native_scan_experiment import native_scan
+    from magic_moodle import native_scan_experiment
     binary = tmp_path / "scan"
     binary.touch()
     for output, stderr in [
@@ -33,7 +34,7 @@ def test_native_success_receipt_rejects_duplicate_keys_and_stderr(tmp_path, monk
         (b'{"abi":1,"bytes":1,"newlines":0}', b"unexpected"),
         (b" " * 1025, b""),
     ]:
-        monkeypatch.setattr(subprocess, "run", lambda *a, **k: subprocess.CompletedProcess(a, 0, output, stderr))
+        monkeypatch.setattr(native_scan_experiment, "run_bounded", lambda *a, **k: subprocess.CompletedProcess(a, 0, output, stderr))
         with pytest.raises(ValueError):
             native_scan(binary, b"x")
 

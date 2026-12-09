@@ -65,6 +65,7 @@ def _unique_pairs(pairs):
 
 
 from .native_evidence_io import binary_digest, publish_report
+from .native_process import run_bounded
 
 
 def observe(backend, size, binary=None):
@@ -75,7 +76,7 @@ def observe(backend, size, binary=None):
     args = [sys.executable, "-m", "magic_moodle.native_scan_rss", "--worker", backend, "--size", str(size)]
     if binary is not None:
         args += ["--binary", str(Path(binary).resolve(strict=True))]
-    completed = subprocess.run(args, capture_output=True, check=True, timeout=60)
+    completed = run_bounded(args, check=True, timeout=60, limit=4096)
     if len(completed.stdout) > 4096 or completed.stderr.strip():
         raise ValueError("Invalid RSS observation receipt.")
     row = json.loads(completed.stdout, object_pairs_hook=_unique_pairs)
