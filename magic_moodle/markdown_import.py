@@ -76,6 +76,8 @@ _LABEL_HTML_FORMAT = re.compile(
     re.I,
 )
 _LABEL_HTML_BREAK = re.compile(r"<br\s*/?>", re.I)
+_EMPTY_ANCHOR_OPEN = re.compile(r"""<a\s+(?:id|name)\s*=\s*(?:"[^\s"<>]+"|'[^\s'<>]+')\s*>""", re.I)
+_EMPTY_ANCHOR_CLOSE = re.compile(r"</a\s*>", re.I)
 
 
 def _is_html_comment(token: Token) -> bool:
@@ -84,6 +86,24 @@ def _is_html_comment(token: Token) -> bool:
         and token.content.startswith("<!--")
         and token.content.endswith("-->")
     )
+
+
+def _without_empty_anchors(children: tuple[Token, ...]) -> Iterator[Token]:
+    """Ignore paired, empty fragment targets in labels, never in the source."""
+    index = 0
+    while index < len(children):
+        token = children[index]
+        if (
+            index + 1 < len(children)
+            and token.type == "html_inline"
+            and _EMPTY_ANCHOR_OPEN.fullmatch(token.content)
+            and children[index + 1].type == "html_inline"
+            and _EMPTY_ANCHOR_CLOSE.fullmatch(children[index + 1].content)
+        ):
+            index += 2
+            continue
+        yield token
+        index += 1
 
 
 def _book_label_tokens(children: Iterable[Token]) -> Iterator[Token]:
@@ -176,7 +196,10 @@ def _top_level_headings(
             # cannot become a real lesson identifier.
             original_children = inline.children or ()
             # Comments are editorial source, not a visible heading label.
-            children = tuple(child for child in original_children if not _is_html_comment(child))
+            children = tuple(
+                child for child in _without_empty_anchors(tuple(original_children))
+                if not _is_html_comment(child)
+            )
             emphasis = {"em_open", "em_close", "strong_open", "strong_close"}
             if book_labels:
                 emphasis.update({"link_open", "link_close"})

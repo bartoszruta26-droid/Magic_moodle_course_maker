@@ -1508,3 +1508,42 @@ def test_import_explicit_invalid_course_name_does_not_fall_back(tmp_path, key, d
     course = load_course(dest)
     assert (course.full_name if key == "title" else course.short_name) == "Jawna nazwa"
     assert (course.short_name if key == "title" else course.full_name) == "source"
+
+
+@pytest.mark.parametrize("heading", [
+    '### <a id="praktyka"></a> 1.1. Praktyka',
+    "### 1.1. <a name='praktyka'></a> **Praktyka**",
+    '### 1.1. Praktyka <a id="próba"></a>',
+])
+def test_outline_ignores_empty_fragment_targets_in_numbered_labels(tmp_path, heading):
+    source = _source_tree(tmp_path)
+    source.write_text('## <a id="wstep"></a> Moduł 1. Wstęp\n\n' + heading + '\n',
+                      encoding="utf-8")
+    (module,) = parse_outline(source)
+    (topic,) = module.topics
+    assert (module.number, module.title) == (1, "Wstęp")
+    assert (topic.number, topic.title, topic.source.name) == ("1.1", "Praktyka", "1_1_anatomia.md")
+
+
+def test_outline_fragment_target_alone_is_not_a_lesson_title(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text('## Moduł 1. Wstęp\n\n### 1.1. <a id="pusta"></a>\n',
+                      encoding="utf-8")
+    destination = tmp_path / "output"
+    with pytest.raises(MarkdownImportError, match=r"Wiersz 3: temat 1[.]1 nie ma tytułu"):
+        import_markdown_course(source, destination)
+    assert not destination.exists()
+
+
+def test_book_fragment_targets_are_removed_from_labels_but_retained_in_text():
+    source = '# Lekcja\n\n## <a id="próba"></a> Praktyka\n\nTreść.\n'
+    chapters = split_markdown_chapters(source, "Lekcja")
+    assert chapters[1][0] == "Praktyka"
+    assert "".join(markdown for _, markdown, _ in chapters) == source
+
+
+def test_book_keeps_escaped_fragment_target_as_literal_heading_text():
+    source = '# Lekcja\n\n## &lt;a id="próba"&gt;&lt;/a&gt;\n\nTreść.\n'
+    chapters = split_markdown_chapters(source, "Lekcja")
+    assert chapters[1][0] == '<a id="próba"></a>'
+    assert "".join(markdown for _, markdown, _ in chapters) == source
