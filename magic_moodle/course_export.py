@@ -12,7 +12,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any
 
-from .activity_content import single_source_content_issue
+from .activity_content import activity_map_issue, single_source_content_issue
 from .activity_intro import valid_assignment_intro, valid_short_intro
 from .activity_urls import resolve_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
@@ -160,14 +160,10 @@ def _normalize_explicit_visibility(mapping: Any, context: str) -> None:
 
 
 def _activity_manifest(activity: Activity, *, legacy_med10: bool) -> dict[str, Any]:
-    for field in ("config", "resource"):
-        if not isinstance(getattr(activity, field), dict):
-            raise ValueError(f"Aktywność {activity.ref!r}: pole {field!r} musi być obiektem.")
-    if not isinstance(activity.content, dict) or any(
-        not isinstance(ref, str) or not ref.strip() or not isinstance(text, str)
-        for ref, text in activity.content.items()
-    ):
-        raise ValueError(f"Aktywność {activity.ref!r}: nazwy źródeł i ich treść muszą być tekstem; nazwy nie mogą być puste.")
+    issue = activity_map_issue(activity)
+    if issue is not None:
+        _, message = issue
+        raise ValueError(f"Aktywność {activity.ref!r}: {message}")
     _require_export_content(activity, legacy_med10=legacy_med10)
     config = _json_value(activity.config)
     _normalize_explicit_visibility(config, f"Aktywność {activity.ref!r}")

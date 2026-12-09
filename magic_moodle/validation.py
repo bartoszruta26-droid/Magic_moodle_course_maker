@@ -6,7 +6,7 @@ from pathlib import Path
 
 import yaml
 
-from .activity_content import single_source_content_issue
+from .activity_content import activity_map_issue, single_source_content_issue
 from .activity_intro import valid_assignment_intro, valid_short_intro
 from .activity_urls import resolve_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
@@ -147,6 +147,11 @@ def validate_course(course: Course) -> ValidationReport:
             if not isinstance(activity.name, str) or not activity.name.strip():
                 report.add("error", "ACTIVITY_NAME_INVALID", config,
                            f"Nazwa aktywności {activity.ref!r} musi być niepustym tekstem.")
+            map_issue = activity_map_issue(activity)
+            if map_issue is not None:
+                code, message = map_issue
+                report.add("error", code, config, f"Aktywność {activity.ref!r}: {message}")
+                continue
             if has_invalid_explicit_visibility(activity.config):
                 report.add("error", "ACTIVITY_VISIBILITY_INVALID", config,
                            f"Pole visible aktywności {activity.ref!r} musi mieć wartość 0, 1 albo logiczną.")

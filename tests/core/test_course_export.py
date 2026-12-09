@@ -2406,3 +2406,38 @@ def test_validation_rejects_malformed_course_descriptor_before_export(tmp_path):
     snapshot = course_manifest(valid)
     assert snapshot["course"]["description"] == ""
     assert snapshot["course"]["metadata"] == {}
+
+
+def test_validation_and_export_agree_on_activity_map_shape(tmp_path):
+    from dataclasses import replace
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path / "course")
+    section = course.sections[0]
+    activity = section.activities[0]
+    dest = tmp_path / "manifest.json"
+    baseline = export_course_json(course, dest).read_bytes()
+    for field, value, code, message in (
+        ("config", [], "ACTIVITY_CONFIG_INVALID", "config"),
+        ("resource", "tekst", "ACTIVITY_RESOURCE_INVALID", "resource"),
+        ("content", None, "ACTIVITY_CONTENT_MAP_INVALID", "nazwy źródeł"),
+        ("content", {"": "tekst"}, "ACTIVITY_CONTENT_MAP_INVALID", "nazwy źródeł"),
+        ("content", {"page.md": 0}, "ACTIVITY_CONTENT_MAP_INVALID", "nazwy źródeł"),
+    ):
+        candidate = replace(course, sections=(replace(section, activities=(
+            replace(activity, **{field: value}),
+        )),))
+        error, = validate_course(candidate).errors
+        assert error.code == code
+        assert error.path.endswith("section.yaml") and activity.ref in error.message
+        with pytest.raises(ValueError, match=message):
+            export_course_json(candidate, dest)
+        assert dest.read_bytes() == baseline
+
+    valid = replace(course, sections=(replace(section, activities=(
+        replace(activity, config={}, resource={}, content={"page.md": ""}),
+    )),))
+    assert not validate_course(valid).errors
+    snapshot = course_manifest(valid)["sections"][0]["activities"][0]
+    assert snapshot["content"] == {"page.md": ""}
