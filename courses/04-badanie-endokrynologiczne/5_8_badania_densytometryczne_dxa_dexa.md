@@ -466,6 +466,22 @@ W osobnej części [stanowiska ISCD dla dzieci i młodzieży](https://iscd.org/l
 
 [Karta ćwiczeń (CSV)](materialy/5_8_karta_wczesnego_dziecinstwa_dxa.csv). Przykłady nie zawierają danych pacjentów i nie służą do samodzielnych decyzji klinicznych.
 
+<a id="dxa-pediatryczna-precyzja-populacji"></a>
+
+### 8.8. Precyzja DXA zależy od miejsca i badanej populacji
+
+[ISCD Pediatric Positions 2019](https://iscd.org/learn/official-positions/pediatric-positions/) (poz. 2) wskazuje, że precyzję trzeba oceniać dla każdego miejsca pomiaru w próbie reprezentatywnej dla badanej populacji. W ćwiczeniu oddziel trzy pytania: czy są właściwe dane referencyjne do Z-score, czy oszacowano precyzję dla tej lokalizacji i populacji, oraz czy dwa konkretne badania są technicznie porównywalne. Odpowiedź na jedno nie zastępuje odpowiedzi na pozostałe. Nie podstawiaj progu z innej lokalizacji lub innej populacji, gdy brakuje właściwego oszacowania. Scenariusze służą wyłącznie czytaniu dokumentacji.
+
+| ID | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| PPD1 | Placówka zna precyzję pomiaru kręgosłupa u dorosłych. W ćwiczeniu porównuje wynik kręgosłupa u dzieci. | To samo miejsce nie potwierdza reprezentatywności grupy. Poproś o właściwe dane precyzji. |
+| PPD2 | Oceniono precyzję TBLH w reprezentatywnej grupie dzieci. Raport dotyczy bocznego dystalnego uda. | Nie przenoś wyniku pomiędzy lokalizacjami. Sprawdź dowód dla faktycznego miejsca pomiaru. |
+| PPD3 | Pracownia publikuje normy Z-score dla lokalizacji, ale nie opisuje precyzji powtórzeń. | Normy do wyznaczania Z-score to nie wynik oceny powtarzalności pracy daną metodą. |
+| PPD4 | Podano precyzję dla odpowiedniego miejsca i reprezentatywnej grupy, lecz nie potwierdzono porównywalności dwóch badań. | Dane o precyzji nie zastępują sprawdzenia danych każdej sesji, urządzenia i metody analizy. |
+| PPD5 | Raport opisuje precyzję dla właściwego miejsca i grupy oraz dokumentuje techniczne warunki porównania. | Uznaj te informacje za udokumentowane. Nie utożsamiaj przekroczenia technicznego progu zmiany z oceną jej znaczenia klinicznego. |
+
+[Karta precyzji pediatrycznej (CSV)](materialy/5_8_karta_precyzji_pediatrycznej_dxa.csv). W PPD1 i PPD2 wskaż, który z dwóch składników zgodności trzeba jeszcze potwierdzić. Źródło odczytano 9 XII 2026. Materiał nie służy do samodzielnych decyzji klinicznych.
+
 ## 9. Ocena złamań kręgów – VFA
 
 ### 9.1. Cel badania

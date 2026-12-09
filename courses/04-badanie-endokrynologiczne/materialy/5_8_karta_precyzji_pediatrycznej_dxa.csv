@@ -1,0 +1,6 @@
+id,sytuacja,klucz
+"PPD1","Placówka zna precyzję pomiaru kręgosłupa u dorosłych. W ćwiczeniu porównuje wynik kręgosłupa u dzieci.","To samo miejsce nie potwierdza reprezentatywności grupy. Poproś o właściwe dane precyzji."
+"PPD2","Oceniono precyzję TBLH w reprezentatywnej grupie dzieci. Raport dotyczy bocznego dystalnego uda.","Nie przenoś wyniku pomiędzy lokalizacjami. Sprawdź dowód dla faktycznego miejsca pomiaru."
+"PPD3","Pracownia publikuje normy Z-score dla lokalizacji, ale nie opisuje precyzji powtórzeń.","Normy do wyznaczania Z-score to nie wynik oceny powtarzalności pracy daną metodą."
+"PPD4","Podano precyzję dla odpowiedniego miejsca i reprezentatywnej grupy, lecz nie potwierdzono porównywalności dwóch badań.","Dane o precyzji nie zastępują sprawdzenia danych każdej sesji, urządzenia i metody analizy."
+"PPD5","Raport opisuje precyzję dla właściwego miejsca i grupy oraz dokumentuje techniczne warunki porównania.","Uznaj te informacje za udokumentowane. Nie utożsamiaj przekroczenia technicznego progu zmiany z oceną jej znaczenia klinicznego."

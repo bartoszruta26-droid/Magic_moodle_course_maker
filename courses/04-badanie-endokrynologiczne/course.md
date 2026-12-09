@@ -731,6 +731,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Lokalizacja i baza w pediatrycznej DXA](5_8_badania_densytometryczne_dxa_dexa.md#dxa-pediatryczna-lokalizacja) · [karta LPD (CSV)](materialy/5_8_karta_pediatrycznych_lokalizacji_dxa.csv)
 - [Raport wyjściowy: czego nie zastąpi sam wynik](5_8_badania_densytometryczne_dxa_dexa.md#dxa-pediatryczna-raport-wyjsciowy) · [karta (CSV)](materialy/5_8_karta_raportu_wyjsciowego_dxa.csv)
 - [Wczesne dzieciństwo: wykonalność nie oznacza użyteczności](5_8_badania_densytometryczne_dxa_dexa.md#dxa-pediatryczna-wczesne-dziecinstwo) · [karta (CSV)](materialy/5_8_karta_wczesnego_dziecinstwa_dxa.csv)
+- [Precyzja pediatrycznej DXA według miejsca i populacji](5_8_badania_densytometryczne_dxa_dexa.md#dxa-pediatryczna-precyzja-populacji) · [karta (CSV)](materialy/5_8_karta_precyzji_pediatrycznej_dxa.csv)
 - [Punkt odniesienia kontroli DXA](5_8_badania_densytometryczne_dxa_dexa.md#dxa-badanie-wyjsciowe-a-ostatnia-kontrola) · [karta CSV](materialy/5_8_karta_punktu_odniesienia_dxa.csv)
 - [Cel kontroli BMD i porównywalność](5_8_badania_densytometryczne_dxa_dexa.md#dxa-udokumentowany-cel-kontroli) · [karta CSV](materialy/5_8_karta_celu_kontroli_bmd.csv)
 - [Granice sformułowań raportu DXA](5_8_badania_densytometryczne_dxa_dexa.md#dxa-granice-sformulowan-raportu) · [karta CSV](materialy/5_8_karta_sformulowan_raportu_dxa.csv)
