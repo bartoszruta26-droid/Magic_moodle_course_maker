@@ -2441,3 +2441,37 @@ def test_validation_and_export_agree_on_activity_map_shape(tmp_path):
     assert not validate_course(valid).errors
     snapshot = course_manifest(valid)["sections"][0]["activities"][0]
     assert snapshot["content"] == {"page.md": ""}
+
+
+def test_metadata_preflight_matches_json_export_and_preserves_existing_file(tmp_path):
+    from dataclasses import replace
+    from datetime import date
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path / "course")
+    dest = tmp_path / "manifest.json"
+    baseline = export_course_json(course, dest).read_bytes()
+    for data, error_type, message in (
+        ({"custom": {"nested": [float("inf")]}}, ValueError, "nieskończoności"),
+        ({"custom": {7: "liczba", "7": "tekst"}}, ValueError, "Powtórzony klucz"),
+        ({"custom": {"nested": [set()]}}, TypeError, "Nieobsługiwany typ"),
+    ):
+        candidate = replace(course, metadata={**course.metadata, **data})
+        error, = validate_course(candidate).errors
+        assert error.code == "COURSE_METADATA_JSON_INVALID"
+        assert message in error.message
+        assert error.path.endswith("course.yaml")
+        with pytest.raises(error_type, match=message):
+            export_course_json(candidate, dest)
+        assert dest.read_bytes() == baseline
+
+    valid = replace(course, metadata={**course.metadata, "custom": {
+        "when": date(2026, 12, 9), "steps": ("pierwszy", "drugi"),
+    }})
+    assert not validate_course(valid).errors
+    snapshot = course_manifest(valid)
+    assert snapshot["course"]["metadata"]["custom"] == {
+        "when": "2026-12-09", "steps": ["pierwszy", "drugi"],
+    }
+    assert isinstance(valid.metadata["custom"]["when"], date)

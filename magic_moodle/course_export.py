@@ -6,9 +6,7 @@ from __future__ import annotations
 
 import hashlib
 import json
-import math
 import stat
-from datetime import date, datetime
 from pathlib import Path
 from typing import Any
 
@@ -19,6 +17,7 @@ from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_
 from .gift import LEGACY_MED10_COURSE
 from .io_utils import atomic_write_text
 from .glossary_options import glossary_issue
+from .manifest_values import manifest_json_value
 from .models import Activity, Course, Section
 from .quiz_options import EMPTY, INVALID, quiz_bank_issue
 from .visibility import has_invalid_explicit_visibility, valid_visibility_flag
@@ -26,28 +25,6 @@ from .visibility import has_invalid_explicit_visibility, valid_visibility_flag
 
 FORMAT = "magic-moodle-course-manifest"
 FORMAT_VERSION = 1
-
-
-def _json_value(value: Any) -> Any:
-    if isinstance(value, (datetime, date)):
-        return value.isoformat()
-    if isinstance(value, Path):
-        return value.as_posix()
-    if isinstance(value, dict):
-        result: dict[str, Any] = {}
-        for key, item in value.items():
-            json_key = str(key)
-            if json_key in result:
-                raise ValueError("Powtórzony klucz po konwersji do JSON.")
-            result[json_key] = _json_value(item)
-        return dict(sorted(result.items()))
-    if isinstance(value, (list, tuple)):
-        return [_json_value(item) for item in value]
-    if isinstance(value, float) and not math.isfinite(value):
-        raise ValueError("Manifest JSON nie może zawierać NaN ani nieskończoności.")
-    if value is None or isinstance(value, (str, int, float, bool)):
-        return value
-    raise TypeError(f"Nieobsługiwany typ danych w manifeście: {type(value).__name__}")
 
 
 def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
@@ -165,14 +142,14 @@ def _activity_manifest(activity: Activity, *, legacy_med10: bool) -> dict[str, A
         _, message = issue
         raise ValueError(f"Aktywność {activity.ref!r}: {message}")
     _require_export_content(activity, legacy_med10=legacy_med10)
-    config = _json_value(activity.config)
+    config = manifest_json_value(activity.config)
     _normalize_explicit_visibility(config, f"Aktywność {activity.ref!r}")
     return {
         "type": activity.kind,
         "ref": activity.ref,
         "name": activity.name,
         "config": config,
-        "resource": _json_value(activity.resource),
+        "resource": manifest_json_value(activity.resource),
         "content": dict(sorted(activity.content.items())),
     }
 
@@ -232,7 +209,7 @@ def course_manifest(course: Course) -> dict[str, Any]:
             raise ValueError(
                 "course.metadata.source_section_order musi być zgodna z kolejnością sekcji w eksporcie."
             )
-    metadata = _json_value(course.metadata)
+    metadata = manifest_json_value(course.metadata)
     legacy_med10 = course.root.name == LEGACY_MED10_COURSE
     _normalize_explicit_visibility(metadata.get("course"), f"Kurs {course.short_name!r}")
     return {

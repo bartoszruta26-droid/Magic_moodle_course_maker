@@ -12,6 +12,7 @@ from .activity_urls import resolve_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
 from .gift import LEGACY_MED10_COURSE
 from .glossary_options import glossary_issue
+from .manifest_values import manifest_json_value
 from .models import Activity, Course, Section
 from .quiz_options import EMPTY, INVALID, quiz_bank_issue
 from .visibility import has_invalid_explicit_visibility, valid_visibility_flag
@@ -67,6 +68,12 @@ def validate_course(course: Course) -> ValidationReport:
         report.add("error", "COURSE_METADATA_INVALID", root / "course.yaml",
                    "Metadane kursu muszą być obiektem.")
         metadata = {}
+    else:
+        try:
+            manifest_json_value(metadata)
+        except (TypeError, ValueError) as error:
+            report.add("error", "COURSE_METADATA_JSON_INVALID", root / "course.yaml",
+                       f"Metadane nie nadają się do eksportu JSON: {error}")
     if "course" in metadata and not isinstance(metadata["course"], dict):
         report.add("error", "COURSE_METADATA_CONFIG_INVALID", root / "course.yaml",
                    "Pole course w metadanych musi być obiektem.")
