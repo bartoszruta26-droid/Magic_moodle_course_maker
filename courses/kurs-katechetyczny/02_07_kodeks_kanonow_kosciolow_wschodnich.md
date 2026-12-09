@@ -1090,6 +1090,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty (CSV)](assets/02_07_karta_namaszczenia_szafarza_i_zgody.csv). Wskaż właściwy kanon i granicę wniosku. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna dla katolickich Kościołów wschodnich; nie porada medyczna ani rozstrzygnięcie rzeczywistej sprawy duszpasterskiej.
 
+<a id="namaszczenie-domniemanie-woli"></a>
+
+### 5.59. Namaszczenie chorych: domniemanie woli to nie wyrażona prośba
+
+[CCEO, kan. 740](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] przewiduje domniemanie dotyczące woli przyjęcia namaszczenia przez ciężko chorego wiernego, który utracił zmysły lub używanie rozumu. Przepis odnosi je do niebezpieczeństwa śmierci, a w innym czasie także do osądu kapłana. W zapisie dydaktycznym odróżniaj prośbę wyrażoną wprost, fakty, na których opiera się domniemanie, i zakres osądu kapłana. Nie przenoś kanonicznego domniemania na zgodę na leczenie ani decyzje cywilne.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| NDW1 | Ciężko chora wierna świadomie i wyraźnie prosi o namaszczenie. | W scence jest wyrażona prośba, a nie potrzeba wywodzenia jej z domniemania tego kanonu. |
+| NDW2 | Ciężko chory wierny utracił przytomność; scenariusz podaje niebezpieczeństwo śmierci. | Zidentyfikuj przesłanki domniemania w tekście. Nie zapisuj, że chory wypowiedział prośbę. |
+| NDW3 | W podobnej scence nie opisano niebezpieczeństwa śmierci. | Kanon uwzględnia osąd kapłana także w innym czasie. Nie traktuj go jako automatycznego potwierdzenia zgody. |
+| NDW4 | Osoba czytająca chce na tej podstawie zapisać zgodę na procedurę medyczną. | Rozróżnij przedmiot normy: chodzi o przyjęcie określonego sakramentu, nie o leczenie. |
+
+**Ćwiczenie:** [karty (CSV)](assets/02_07_karta_namaszczenia_i_domniemania.csv). Wskaż warunek zastosowania i powiedz, czego dana norma nie rozstrzyga. Tekst łaciński odczytano 9 XII 2026. Parafraza dla katolickich Kościołów wschodnich; nie porada medyczna ani orzeczenie w rzeczywistej sprawie.
+
+<a id="namaszczenie-olej-i-ksiega"></a>
+
+### 5.60. Namaszczenie chorych: właściwy olej i forma w konieczności
+
+[CCEO, kan. 741–742](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] rozdziela normę o oleju od normy o sposobie sprawowania namaszczenia. Olej ma być pobłogosławiony; zasadniczo czyni to udzielający kapłan, chyba że prawo partykularne jego Kościoła sui iuris stanowi inaczej. W zwykłym toku zachowuje się słowa, porządek i sposób określone w księgach liturgicznych. W razie konieczności kan. 742 wskazuje, że wystarcza jedno namaszczenie z właściwą formułą; nie jest to swobodna zmiana obrzędu. Materiał nie powtarza instrukcji liturgicznej ani treści formuły.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| NOF1 | Podano, że olej pobłogosławił inny kapłan, ale nie wiadomo, co przewiduje właściwe prawo partykularne. | Sprawdź normę własnego Kościoła sui iuris. Brak danych nie dowodzi zgodności ani niezgodności. |
+| NOF2 | W zwykłej sytuacji prowadzący chce samodzielnie uprościć porządek tylko dla wygody. | Punktem odniesienia pozostają księgi liturgiczne. Wygody nie utożsamiaj z przypadkiem konieczności. |
+| NOF3 | W fikcyjnym przykładzie wyraźnie stwierdzono przypadek konieczności. | Wskaż zakres wyjątku w kan. 742: jedno namaszczenie z właściwą formułą. |
+| NOF4 | Uczestnik zakłada, że krótszy sposób opisany w kan. 742 uchyla osobną normę o oleju. | Oddziel zakres obu przepisów. Wyjątku dotyczącego liczby namaszczeń nie rozciągaj na olej. |
+
+**Ćwiczenie:** [karty (CSV)](assets/02_07_karta_namaszczenia_oleju_i_formy.csv). Wskaż warunek zastosowania i powiedz, czego dana norma nie rozstrzyga. Tekst łaciński odczytano 9 XII 2026. Parafraza dla katolickich Kościołów wschodnich; nie porada medyczna ani orzeczenie w rzeczywistej sprawie.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -1100,7 +1130,7 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–739 sprawdzono 9 XII 2026.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–742 sprawdzono 9 XII 2026.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.

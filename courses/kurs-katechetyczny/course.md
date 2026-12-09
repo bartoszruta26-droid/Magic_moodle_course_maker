@@ -128,6 +128,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.56: Miejsce właściwe a wyjątek uzasadniony](02_07_kodeks_kanonow_kosciolow_wschodnich.md#miejsce-poslugi-pokuty) · [Karty ćwiczeń (CSV)](assets/02_07_karta_miejsca_pokuty.csv).
 - [Warsztat 5.57: Namaszczenie chorych: cel sakramentu i troska o jego dostępność](02_07_kodeks_kanonow_kosciolow_wschodnich.md#namaszczenie-chorych-i-troska) · [Karty ćwiczeń (CSV)](assets/02_07_karta_namaszczenia_i_troski.csv).
 - [Warsztat 5.58: Namaszczenie chorych: ważność, zgoda i konieczność](02_07_kodeks_kanonow_kosciolow_wschodnich.md#namaszczenie-szafarz-i-zgoda) · [Karty ćwiczeń (CSV)](assets/02_07_karta_namaszczenia_szafarza_i_zgody.csv).
+- [Warsztat 5.59: Namaszczenie chorych: domniemanie woli to nie wyrażona prośba](02_07_kodeks_kanonow_kosciolow_wschodnich.md#namaszczenie-domniemanie-woli) · [Karty ćwiczeń (CSV)](assets/02_07_karta_namaszczenia_i_domniemania.csv).
+- [Warsztat 5.60: Namaszczenie chorych: właściwy olej i forma w konieczności](02_07_kodeks_kanonow_kosciolow_wschodnich.md#namaszczenie-olej-i-ksiega) · [Karty ćwiczeń (CSV)](assets/02_07_karta_namaszczenia_oleju_i_formy.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
