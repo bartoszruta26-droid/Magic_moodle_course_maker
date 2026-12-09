@@ -70,3 +70,21 @@ def test_invalid_timeout_is_rejected_before_process(tmp_path, monkeypatch, timeo
     monkeypatch.setattr(subprocess, "run", unexpected)
     with pytest.raises(ValueError, match="Invalid process timeout"):
         scan(b"x", backend="rust", executable=binary, timeout=timeout)
+
+
+@pytest.mark.parametrize("code,out,err,expected", [
+    (4, b"", b"too_large\n", ScanError),
+    (5, b"", b"invalid_utf8\n", ScanError),
+    (4, b"", b"invalid_utf8\n", NativeScanError),
+    (5, b"unexpected", b"invalid_utf8\n", NativeScanError),
+    (5, b"", b"", NativeScanError),
+    (0, b'{"abi":1,"bytes":3,"newlines":1}', b"warning", NativeScanError),
+    (0, b'{"abi":1,"bytes":3,"newlines":1}', b" " * 1025, NativeScanError),
+])
+def test_native_scan_receipt_errors(tmp_path, monkeypatch, code, out, err, expected):
+    binary = tmp_path / "mm-scan"
+    binary.touch()
+    monkeypatch.setattr(subprocess, "run",
+                        lambda *a, **k: subprocess.CompletedProcess(a[0], code, out, err))
+    with pytest.raises(expected):
+        scan(b"a\nb", backend="rust", executable=binary)

@@ -52,14 +52,17 @@ def scan(data: bytes, *, backend: str = "python", executable: Path | None = None
                                 input=data, capture_output=True, timeout=timeout, check=False)
     except (OSError, subprocess.TimeoutExpired) as exc:
         raise NativeScanError("Rust scan process unavailable or timed out.") from exc
-    if result.returncode == 4:
-        raise ScanError("too_large")
-    if result.returncode == 5:
-        raise ScanError("invalid_utf8")
+    if len(result.stdout) > 1024 or len(result.stderr) > 1024:
+        raise NativeScanError("Unexpected Rust scan response size.")
+    if result.returncode in (4, 5):
+        expected = b"too_large" if result.returncode == 4 else b"invalid_utf8"
+        if result.stdout.strip() or result.stderr.strip() != expected:
+            raise NativeScanError("Malformed Rust scan error receipt.")
+        raise ScanError(expected.decode("ascii"))
     if result.returncode != 0:
         raise NativeScanError("Rust scan failed.")
-    if len(result.stdout) > 1024:
-        raise NativeScanError("Unexpected Rust scan response size.")
+    if result.stderr.strip():
+        raise NativeScanError("Malformed Rust scan success receipt.")
     try:
         def unique_object(pairs):
             obj = {}
