@@ -168,6 +168,22 @@ Uwaga potrzebna jest do śledzenia rozmowy lub słuchania instrukcji. Prawidłow
 
 **Ćwiczenie:** [karta APO (CSV)](materialy/16_3_karta_aktywnosci_i_obserwacji.csv) i [dwa pytania GIFT](question-bank/16_3_aktywnosc_i_obserwacja.gift). Dla APO1 i APO2 podaj po jednym zdaniu z obserwacją oraz po jednym z jej ograniczeniem. Odczyt źródła brytyjskiego: 9 XII 2026. Materiał nie jest indywidualnym zaleceniem ani rozpoznaniem.
 
+<a id="pomoc-pamieciowa-a-wynik-treningu"></a>
+
+#### 2.2.9. Pomoc pamięciowa a wynik ćwiczenia pamięci
+
+[NICE NG252, zalecenie 1.18.16](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function) zaleca omówienie i uzgodnienie z osobą sposobów radzenia sobie z trudnościami pamięci i uczenia się w codzienności. Rozróżnia pomoce kompensacyjne, takie jak terminarz, od ćwiczeń nakierowanych na podtrzymanie lub odtwarzanie tych funkcji. W dokumentacji rozdziel: **uzgodniony cel i pomoc, wykonanie w codziennej sytuacji oraz wynik konkretnego ćwiczenia**. Lepsze wykonanie z pomocą jest wartościowym wynikiem funkcjonalnym, ale nie jest pomiarem pamięci bez pomocy. Wynik ćwiczenia nie potwierdza sam przez się przeniesienia efektu poza sesję.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+|---|---|---|
+| PIT1 | Osoba wybiera papierowy terminarz i z jego pomocą dociera na zaplanowane spotkanie. | Zapisz wybór strategii i wykonanie z pomocą. Nie wnioskuj o poprawie pamięci bez terminarza. |
+| PIT2 | W ćwiczeniu komputerowym osoba po powtórzeniach zapamiętuje więcej elementów. Nie obserwowano jej w codziennym zadaniu. | Zapisz wynik konkretnego ćwiczenia. Przeniesienie efektu na codzienność pozostaje nieocenione. |
+| PIT3 | Osoba używa kalendarza do wizyt i niezależnie ćwiczy zapamiętywanie par słów. W dokumentacji jest tylko jeden wynik łączny. | Zapisz osobno zastosowanie pomocy w codziennym celu oraz wynik ćwiczenia. Jeden wskaźnik nie pokazuje, co się zmieniło. |
+| PIT4 | Zespół zaproponował aplikację. Osoba wybrała notes, którego nie miała jeszcze okazji wypróbować. | Odróżnij propozycję od uzgodnionego sposobu i od wyniku próby. Nie oznaczaj żadnej metody jako sprawdzonej. |
+| PIT5 | Po włączeniu przypomnień i równoczesnej zmianie harmonogramu osoba rzadziej opuszcza spotkania. | Zapisz wynik funkcjonalny oraz obie zmiany. Nie przypisuj efektu wyłącznie przypomnieniom ani poprawie pamięci. |
+
+**Ćwiczenie:** [karta PIT (CSV)](materialy/16_3_karta_pomocy_i_treningu.csv) i [dwa pytania GIFT](question-bank/16_3_pomoc_i_trening.gift). Dla PIT3 zaproponuj dwie oddzielne rubryki obserwacji. Dla PIT5 wskaż, czego nie da się ustalić ze wspólnej zmiany dwóch warunków. Źródło brytyjskie odczytano 9 XII 2026; materiał służy ćwiczeniu dokumentacji, nie wyborowi terapii dla konkretnej osoby.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.

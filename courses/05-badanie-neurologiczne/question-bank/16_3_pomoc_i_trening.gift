@@ -1,0 +1,11 @@
+::PIT01::Osoba dociera na spotkanie, korzystając z uzgodnionego terminarza. Który zapis opisuje potwierdzony wynik? {
+=Dotarła na spotkanie z pomocą terminarza.#To obserwacja wykonania w konkretnym warunku.
+~Potwierdzono poprawę pamięci bez pomocy.#Nie obserwowano wykonania bez terminarza.
+~Potwierdzono skuteczność każdej formy treningu pamięci.#Nie oceniono innych metod ani zadań.
+}
+
+::PIT02::Po powtórzeniach osoba poprawiła wynik ćwiczenia komputerowego. Nie obserwowano zadań codziennych. Co wynika z notatki? {
+=Poprawił się wynik tego ćwiczenia; przeniesienie efektu na codzienność nie zostało ocenione.#To rozdziela obserwację od niepotwierdzonego wniosku.
+~Brak danych z codzienności dowodzi, że nie zmieniło się funkcjonowanie.#Brak obserwacji nie dowodzi braku zmiany.
+~Wynik potwierdza mniejszą potrzebę pomocy poza sesją.#Nie zbadano potrzeby pomocy w codziennych sytuacjach.
+}
