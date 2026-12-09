@@ -52,7 +52,26 @@ def validate_course(course: Course) -> ValidationReport:
     if not (root / "course.yaml").is_file():
         report.add("error", "COURSE_CONFIG_MISSING", root, "Brak course.yaml.")
 
-    if has_invalid_explicit_visibility(course.metadata.get("course")):
+    for field in ("full_name", "short_name"):
+        value = getattr(course, field)
+        if not isinstance(value, str) or not value.strip():
+            report.add("error", "COURSE_NAME_INVALID", root / "course.yaml",
+                       f"Pole {field} kursu musi być niepustym tekstem.")
+
+    if not isinstance(course.description, str):
+        report.add("error", "COURSE_DESCRIPTION_INVALID", root / "course.yaml",
+                   "Opis kursu musi być tekstem.")
+
+    metadata = course.metadata
+    if not isinstance(metadata, dict):
+        report.add("error", "COURSE_METADATA_INVALID", root / "course.yaml",
+                   "Metadane kursu muszą być obiektem.")
+        metadata = {}
+    if "course" in metadata and not isinstance(metadata["course"], dict):
+        report.add("error", "COURSE_METADATA_CONFIG_INVALID", root / "course.yaml",
+                   "Pole course w metadanych musi być obiektem.")
+
+    if has_invalid_explicit_visibility(metadata.get("course")):
         report.add("error", "COURSE_VISIBILITY_INVALID", root / "course.yaml",
                    "Pole visible kursu musi mieć wartość 0, 1 albo logiczną.")
 
@@ -61,10 +80,10 @@ def validate_course(course: Course) -> ValidationReport:
                    "Kurs musi zawierać listę sekcji.")
         return report
 
-    if ("source_section_order" in course.metadata
+    if ("source_section_order" in metadata
             and all(isinstance(section, Section) for section in course.sections)
-            and (not isinstance(course.metadata["source_section_order"], list)
-                 or course.metadata["source_section_order"] != [section.id for section in course.sections])):
+            and (not isinstance(metadata["source_section_order"], list)
+                 or metadata["source_section_order"] != [section.id for section in course.sections])):
         report.add("error", "COURSE_SECTION_ORDER_INVALID", root / "course.yaml",
                    "Pole source_section_order musi odpowiadać kolejności sekcji eksportu.")
 
