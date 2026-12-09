@@ -1,0 +1,11 @@
+::NR16_ZDK1::Osoba w scence reaguje dopiero po zmianie pytania na bezpośrednią prośbę. Co odnotować? {
+=Odpowiedź na każde sformułowanie osobno i dostarczoną wskazówkę.#Tak. Zmiana zdania zmienia warunki obserwacji.
+~Rozpoznanie na podstawie pierwszej próby.#Sama scenka nie przesądza o przyczynie reakcji.
+~Tylko drugą odpowiedź jako wynik pierwszego pytania.#Taki zapis ukrywa zmianę warunków.
+}
+
+::NR16_ZDK2::Dwie interpretacje są zgodne ze scenką. Osoba prosi o więcej kontekstu. Jak odczytać odpowiedź? {
+=Prośba o wyjaśnienie może być adekwatna przy niejednoznaczności.#Tak. Najpierw oceń, czy zadanie dostarczało wystarczających danych.
+~Brak wyboru zawsze dowodzi deficytu.#Ustalenie nie wynika z tej obserwacji.
+~Zasadne jest narzucenie pierwszej interpretacji bez objaśnienia.#Brak przesłanek do preferencji jednej wersji.
+}

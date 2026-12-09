@@ -545,6 +545,21 @@ W [karcie języków rozmowy (CSV)](materialy/16_3_karta_jezykow_rozmowy.csv) uzu
 
 **Ćwiczenie:** [karta TIN (CSV)](materialy/16_3_karta_tresci_i_intonacji.csv) i [dwa pytania GIFT](question-bank/16_3_tresc_i_intonacja.gift). Dla TIN2 zapisz osobno to, co osoba rozpoznaje i co sama sygnalizuje. W TIN3 zaznacz zmianę warunków zamiast łączyć oba wyniki. Źródło odczytano 9 XII 2026; materiał amerykański nie określa zakresu uprawnień w Polsce.
 
+<a id="znaczenie-doslowne-i-kontekst"></a>
+
+#### 5.2.10. Znaczenie dosłowne a znaczenie wynikające z sytuacji
+
+**Cel:** rozdziel, co rozmówca powiedział wprost, od tego, jaki zamiar można rozsądnie wywnioskować z sytuacji. [ASHA: *Right Hemisphere Disorder*, części o wnioskowaniu i języku niedosłownym](https://www.asha.org/practice-portal/clinical-topics/right-hemisphere-disorder/) [16] opisuje znaczenie kontekstu dla rozumienia wypowiedzi. W tych fikcyjnych scenkach zanotuj wersję zdania, dane dostępne uczestnikowi i udzieloną wskazówkę. Zwróć uwagę na znajomość zwrotu i język; nie uznawaj odpowiedzi dosłownej za błędną tam, gdzie sytuacja nie wyznacza jednej interpretacji. To ćwiczenie dokumentacji, nie narzędzie rozpoznawania zaburzenia ani lokalizacji uszkodzenia.
+
+| Karta | Fikcyjna sytuacja | Zapis i granica wniosku |
+|---|---|---|
+| ZDK1 | W scenie z otwartym oknem rozmówca mówi: «Zrobiło się chłodno». Osoba powtarza treść i nie podejmuje działania. Nie podano zadania do wykonania. | Zapisz dosłowną odpowiedź. Zdanie może być uwagą albo prośbą; nie uznawaj braku działania za błąd bez określenia kontekstu. |
+| ZDK2 | Po opisie, że jedna osoba ma zajęte ręce, uczestnik odczytuje pytanie «Czy możesz zamknąć okno?» tylko jako pytanie o możliwość. Reaguje po użyciu bezpośredniej prośby. | Zapisz reakcję osobno dla obu sformułowań. Zmiana pytania dostarcza wskazówki; wynik nie rozstrzyga przyczyny. |
+| ZDK3 | Osoba nie zna użytego zwrotu przenośnego. Po zastąpieniu go prostym zdaniem poprawnie objaśnia treść sceny. | Oddziel znajomość zwrotu od rozumienia sceny. Zanotuj użyty język, zwrot oraz zmianę sformułowania. |
+| ZDK4 | Dwie interpretacje wypowiedzi są zgodne z opisem. Osoba prosi o dopowiedzenie, zanim udzieli odpowiedzi. | Prośba o kontekst może być adekwatną reakcją. Nie zamieniaj niejednoznacznego zadania w ocenę deficytu. |
+
+**Ćwiczenie:** [karta ZDK (CSV)](materialy/16_3_karta_znaczenia_i_kontekstu.csv) oraz [dwa pytania GIFT](question-bank/16_3_znaczenie_i_kontekst.gift). W ZDK2 oddziel odpowiedzi przed i po zmianie sformułowania. W ZDK4 wskaż, dlaczego prośby o doprecyzowanie nie można automatycznie uznać za błąd. Źródło odczytano 9 XII 2026; materiał amerykański nie określa zakresu uprawnień w Polsce.
+
 ## 6. Stacja łączona: dokumentacja i przekazanie oceny
 
 ### 6.1. Założenia i przebieg
