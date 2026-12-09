@@ -1,0 +1,6 @@
+"id","scenka","granica wniosku"
+"PLD1","Operator wykonał po trzy skany u 15 osób reprezentujących populację pracowni. Pomiędzy skanami odtwarzano pozycję.","Układ odpowiada pierwszej opcji ISCD. Sam protokół nie dowodzi osiągnięcia akceptowalnej precyzji."
+"PLD2","Operator wykonał po dwa skany u 30 osób, ale uczestnicy przez cały czas pozostali w tej samej pozycji.","Liczebność jest odpowiednia dla drugiej opcji, ale brak repozycjonowania nie odzwierciedla powtarzalności całej procedury klinicznej."
+"PLD3","Wykonano po jednym skanie u 45 osób; zespół uznał, że 45 skanów jest równoważne układowi 15 × 3.","Nie można z tego projektu wyznaczyć zmienności powtórzeń u tej samej osoby. Liczba skanów nie zastępuje odpowiedniej struktury pomiarów."
+"PLD4","Czterech operatorów ma wspólny wynik, ale jeden przekracza przyjętą granicę akceptowalnego błędu.","Nie ukrywaj nieakceptowalnego wyniku w średniej placówki; ISCD dopuszcza łączenie przy akceptowalnej indywidualnej precyzji. Osobno wróć do szkolenia i oceny."
+"PLD5","Po wymianie skanera uzyskano poprawny wynik kontroli fantomu. Formularz zachował wcześniejszy wynik oceny precyzji operatora jako aktualny.","To dwa różne dowody. ISCD wskazuje ponowną ocenę precyzji po instalacji nowego systemu; kontrola fantomu jej nie zastępuje."

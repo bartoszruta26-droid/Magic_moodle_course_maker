@@ -1168,6 +1168,22 @@ Są to wartości referencyjne ISCD do oceny jakości, a nie uniwersalne parametr
 
 ---
 
+<a id="dxa-precyzja-lokalny-protokol"></a>
+
+### 15.7. Jak sprawdzić, czy lokalne badanie precyzji DXA ma właściwy układ
+
+**Cel:** rozróżnić liczbę skanów od liczby powtórzeń u tej samej osoby. W [stanowiskach ISCD dla dorosłych z 2023 r., „Precision Assessment”](https://iscd.org/official-positions-2023/) dwa układy to 15 osób badanych trzykrotnie albo 30 osób badanych dwukrotnie, z ponownym ustawieniem między pomiarami. Wymaga to reprezentatywnego doboru dla danej pracowni. Błąd precyzji wyznacza się jako RMS-SD, czyli pierwiastek średniej kwadratów odchyleń standardowych, a LSC jako najmniejszą istotną zmianę na poziomie ufności 95%. Są to wielkości lokalne: deklaracja producenta nie zastępuje oceny. Nie myl oceny jednego operatora z łącznym wynikiem placówki ani oceny precyzji z kalibracją pomiędzy aparatami.
+
+| Karta | Fikcyjna sytuacja | Granica wniosku |
+|---|---|---|
+| PLD1 | Operator wykonał po trzy skany u 15 osób reprezentujących populację pracowni. Pomiędzy skanami odtwarzano pozycję. | Układ odpowiada pierwszej opcji ISCD. Sam protokół nie dowodzi osiągnięcia akceptowalnej precyzji. |
+| PLD2 | Operator wykonał po dwa skany u 30 osób, ale uczestnicy przez cały czas pozostali w tej samej pozycji. | Liczebność jest odpowiednia dla drugiej opcji, ale brak repozycjonowania nie odzwierciedla powtarzalności całej procedury klinicznej. |
+| PLD3 | Wykonano po jednym skanie u 45 osób; zespół uznał, że 45 skanów jest równoważne układowi 15 × 3. | Nie można z tego projektu wyznaczyć zmienności powtórzeń u tej samej osoby. Liczba skanów nie zastępuje odpowiedniej struktury pomiarów. |
+| PLD4 | Czterech operatorów ma wspólny wynik, ale jeden przekracza przyjętą granicę akceptowalnego błędu. | Nie ukrywaj nieakceptowalnego wyniku w średniej placówki; ISCD dopuszcza łączenie przy akceptowalnej indywidualnej precyzji. Osobno wróć do szkolenia i oceny. |
+| PLD5 | Po wymianie skanera uzyskano poprawny wynik kontroli fantomu. Formularz zachował wcześniejszy wynik oceny precyzji operatora jako aktualny. | To dwa różne dowody. ISCD wskazuje ponowną ocenę precyzji po instalacji nowego systemu; kontrola fantomu jej nie zastępuje. |
+
+**Praca własna:** [karta PLD (CSV)](assets/5_8_karta_precyzji_lokalnego_protokolu.csv). Przy każdej scence zaznacz osobno: reprezentatywność, powtórzenia, ponowne pozycjonowanie i wynik precyzji. Jeżeli dane nie wystarczają, wskaż brakujące pole zamiast kwalifikować pomiar. Źródło odczytano 9 XII 2026. Przykłady uczą oceny dokumentacji; nie instruują kursanta w wykonywaniu dodatkowych ekspozycji. Faktyczna procedura wymaga uprawnionego zespołu, zgody uczestników i przestrzegania miejscowych reguł ochrony radiologicznej.
+
 ## 16. Interpretacja wyniku – praktyczny algorytm
 
 ### 16.1. Kolejność analizy
