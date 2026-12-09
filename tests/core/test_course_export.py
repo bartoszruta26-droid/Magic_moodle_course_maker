@@ -2502,3 +2502,50 @@ def test_manifest_rejects_circular_metadata_without_replacing_export(tmp_path):
     with pytest.raises(ValueError, match="odwołań cyklicznych"):
         export_course_json(invalid, dest)
     assert dest.read_bytes() == baseline
+
+
+def test_activity_map_values_preflight_agrees_with_atomic_export(tmp_path):
+    from dataclasses import replace
+    from datetime import date
+
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path / "course")
+    section = course.sections[0]
+    activity = section.activities[0]
+    dest = tmp_path / "manifest.json"
+    baseline = export_course_json(course, dest).read_bytes()
+
+    def with_maps(**maps):
+        return replace(course, sections=(replace(section, activities=(
+            replace(activity, **maps),
+        )),))
+
+    cycle = {}
+    cycle["self"] = cycle
+    for field in ("config", "resource"):
+        for bad, kind, message in (
+            ({"nested": [float("nan")]}, ValueError, "NaN"),
+            ({"nested": {7: 1, "7": 2}}, ValueError, "Powtórzony klucz"),
+            ({"nested": [set()]}, TypeError, "Nieobsługiwany typ"),
+            ({"nested": cycle}, ValueError, "odwołań cyklicznych"),
+        ):
+            candidate = with_maps(**{field: bad})
+            issue, = validate_course(candidate).errors
+            assert issue.code == "ACTIVITY_MANIFEST_JSON_INVALID"
+            assert field in issue.message and message in issue.message
+            assert issue.path.endswith("section.yaml")
+            with pytest.raises(kind, match=message):
+                export_course_json(candidate, dest)
+            assert dest.read_bytes() == baseline
+
+    common = {"when": date(2026, 12, 10), "labels": ("a", "b")}
+    valid = with_maps(config={"custom": common}, resource={"custom": common})
+    assert not validate_course(valid).errors
+    snapshot = course_manifest(valid)["sections"][0]["activities"][0]
+    assert snapshot["config"]["custom"] == snapshot["resource"]["custom"] == {
+        "when": "2026-12-10", "labels": ["a", "b"],
+    }
+    assert snapshot["config"]["custom"] is not snapshot["resource"]["custom"]
+    assert isinstance(common["when"], date)
