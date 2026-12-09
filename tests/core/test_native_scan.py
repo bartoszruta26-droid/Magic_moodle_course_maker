@@ -1,8 +1,11 @@
 from pathlib import Path
+import os
+import sys
 import subprocess
 
 import pytest
 
+from magic_moodle import native_scan
 from magic_moodle.native_scan import MAX_BYTES, NativeScanError, ScanError, scan
 
 
@@ -43,7 +46,7 @@ def test_adapter_contract(tmp_path, monkeypatch, output):
         assert args == [str(binary.resolve()), "--scan-v1"]
         assert kw["input"] == b"a\nb"
         return subprocess.CompletedProcess(args, 0, output, b"")
-    monkeypatch.setattr(subprocess, "run", run)
+    monkeypatch.setattr(native_scan, "_run_scan_process", run)
     if output == b'{"abi":1,"bytes":3,"newlines":1}':
         assert scan(b"a\nb", backend="rust", executable=binary) == scan(b"a\nb")
     else:
@@ -56,7 +59,7 @@ def test_timeout_never_silently_falls_back(tmp_path, monkeypatch):
     binary.touch()
     def run(*args, **kwargs):
         raise subprocess.TimeoutExpired(args[0], 1)
-    monkeypatch.setattr(subprocess, "run", run)
+    monkeypatch.setattr(native_scan, "_run_scan_process", run)
     with pytest.raises(NativeScanError, match="timed out"):
         scan(b"x", backend="rust", executable=binary)
 
@@ -67,7 +70,7 @@ def test_invalid_timeout_is_rejected_before_process(tmp_path, monkeypatch, timeo
     binary.touch()
     def unexpected(*args, **kwargs):
         pytest.fail("Invalid timeout must not launch a process")
-    monkeypatch.setattr(subprocess, "run", unexpected)
+    monkeypatch.setattr(native_scan, "_run_scan_process", unexpected)
     with pytest.raises(ValueError, match="Invalid process timeout"):
         scan(b"x", backend="rust", executable=binary, timeout=timeout)
 
@@ -84,7 +87,34 @@ def test_invalid_timeout_is_rejected_before_process(tmp_path, monkeypatch, timeo
 def test_native_scan_receipt_errors(tmp_path, monkeypatch, code, out, err, expected):
     binary = tmp_path / "mm-scan"
     binary.touch()
-    monkeypatch.setattr(subprocess, "run",
+    monkeypatch.setattr(native_scan, "_run_scan_process",
                         lambda *a, **k: subprocess.CompletedProcess(a[0], code, out, err))
     with pytest.raises(expected):
         scan(b"a\nb", backend="rust", executable=binary)
+
+
+@pytest.mark.skipif(os.name != "posix", reason="POSIX bounded pipe transport")
+@pytest.mark.parametrize("stream", ["stdout", "stderr"])
+def test_real_process_rejects_excess_output(stream):
+    code = "import sys; sys." + stream + ".buffer.write(b'x' * 1000000)"
+    with pytest.raises(NativeScanError, match="response size"):
+        native_scan._run_scan_process([sys.executable, "-c", code], input=b"", timeout=5)
+
+
+@pytest.mark.skipif(os.name != "posix", reason="POSIX bounded pipe transport")
+def test_real_process_drains_both_streams_with_full_input():
+    code = ("import sys; data = sys.stdin.buffer.read(); "
+            "sys.stdout.buffer.write(str(len(data)).encode()); "
+            "sys.stderr.buffer.write(b'x' * 1024)")
+    result = native_scan._run_scan_process([sys.executable, "-c", code],
+                                          input=b"x" * (1024 * 1024), timeout=5)
+    assert result.returncode == 0
+    assert result.stdout == b"1048576"
+    assert result.stderr == b"x" * 1024
+
+
+@pytest.mark.skipif(os.name != "posix", reason="POSIX bounded pipe transport")
+def test_real_process_timeout():
+    with pytest.raises(subprocess.TimeoutExpired):
+        native_scan._run_scan_process(
+            [sys.executable, "-c", "import time; time.sleep(10)"], input=b"", timeout=0.2)
