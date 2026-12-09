@@ -1,0 +1,7 @@
+"id","scenka","klucz"
+"EPK1","Fikcyjna grupa liczy 210 osób. Klastry mają po 21 osób, a założone ICC to 0,05.","Efekt planu DE = 2; przybliżona liczebność efektywna = 105. W badaniu nadal uczestniczyło 210 osób."
+"EPK2","Po 210 osób w dwóch grupach, z odpowiednio 42 i 84 zdarzeniami. Dla obu grup DE = 2.","Dla wyniku dwudzielnego dziel obie liczby: 21/105 i 42/105. Odsetki pozostają 20% i 40%, a ich iloraz 0,5; zmienia się informacja o precyzji."
+"EPK3","Błąd standardowy 0,10 z analizy nieuwzględniającej klastrów; DE wynosi 2.","W wariancie korekty błędu standardowego otrzymasz około 0,141. Nie modyfikuj jednocześnie liczebności w tej samej analizie."
+"EPK4","Raport podaje oszacowanie efektu wraz z błędem standardowym z modelu uwzględniającego klastry.","Zweryfikuj opis metody. Nie stosuj ponownie efektu planu, jeśli analiza już właściwie go uwzględnia."
+"EPK5","Brakuje ICC. W dwóch scenariuszach wrażliwości porównano ICC 0,02 i 0,10 przy M = 21.","Efekt planu wynosi odpowiednio 1,4 i 3, a liczebność efektywna dla 210 osób około 150 i 70. Zapisz podstawę scenariuszy, nie przedstawiaj ich jako pomiaru."
+"EPK6","Klastry są silnie zróżnicowane pod względem wielkości; raport pokazuje tylko średnią.","Przybliżenie z prostą średnią nie rozstrzyga wiarygodności syntezy. Poszukaj właściwie skorygowanego oszacowania lub wsparcia statystycznego."

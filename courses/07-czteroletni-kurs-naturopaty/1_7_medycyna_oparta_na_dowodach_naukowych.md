@@ -1709,6 +1709,25 @@ W poniższych ćwiczeniach mediana jest nieważona. Wartości od Q1 do Q3 opisuj
 
 **Źródło metodyczne:** Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki AA. Analysing data and undertaking meta-analyses. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§10.5.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10). Odczyt 9 XII 2026.
 
+<a id="klastry-efektywna-proba-i-se"></a>
+
+### 1.7.49.36. Dane klastrowe w metaanalizie: liczebność efektywna albo korekta błędu
+
+**Cel:** rozpoznać, kiedy skorygowano precyzję wyniku z badania z randomizacją grup. Najpierw szukaj oszacowania i błędu standardowego z poprawnej analizy uwzględniającej klastry. Przy jego braku [Cochrane, §23.1.4–23.1.5](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23) przedstawia metody przybliżone: użycie liczebności efektywnej albo zwiększenie błędu standardowego z analizy, która pominęła klastrowanie. Przy równych klastrach w ćwiczeniu używamy `DE = 1 + (M − 1) × ICC`, gdzie M to wielkość klastra, a ICC oznacza korelację wewnątrzklastrową. W drugim podejściu mnożymy błąd standardowy przez pierwiastek z DE. To dwa sposoby uwzględniania tego samego problemu, nie dwa kroki do zastosowania razem.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| EPK1 | Fikcyjna grupa liczy 210 osób. Klastry mają po 21 osób, a założone ICC to 0,05. | Efekt planu DE = 2; przybliżona liczebność efektywna = 105. W badaniu nadal uczestniczyło 210 osób. |
+| EPK2 | Po 210 osób w dwóch grupach, z odpowiednio 42 i 84 zdarzeniami. Dla obu grup DE = 2. | Dla wyniku dwudzielnego dziel obie liczby: 21/105 i 42/105. Odsetki pozostają 20% i 40%, a ich iloraz 0,5; zmienia się informacja o precyzji. |
+| EPK3 | Błąd standardowy 0,10 z analizy nieuwzględniającej klastrów; DE wynosi 2. | W wariancie korekty błędu standardowego otrzymasz około 0,141. Nie modyfikuj jednocześnie liczebności w tej samej analizie. |
+| EPK4 | Raport podaje oszacowanie efektu wraz z błędem standardowym z modelu uwzględniającego klastry. | Zweryfikuj opis metody. Nie stosuj ponownie efektu planu, jeśli analiza już właściwie go uwzględnia. |
+| EPK5 | Brakuje ICC. W dwóch scenariuszach wrażliwości porównano ICC 0,02 i 0,10 przy M = 21. | Efekt planu wynosi odpowiednio 1,4 i 3, a liczebność efektywna dla 210 osób około 150 i 70. Zapisz podstawę scenariuszy, nie przedstawiaj ich jako pomiaru. |
+| EPK6 | Klastry są silnie zróżnicowane pod względem wielkości; raport pokazuje tylko średnią. | Przybliżenie z prostą średnią nie rozstrzyga wiarygodności syntezy. Poszukaj właściwie skorygowanego oszacowania lub wsparcia statystycznego. |
+
+**Praca własna:** [karta EPK (CSV)](media/1_7_karta_efektywnej_proby_klastrowej.csv). W EPK2 porównaj odsetki przed i po korekcie, a w EPK5 wskaż, która liczba opisuje uczestników rzeczywistych, a która przybliżoną ilość informacji. Założenia i liczby są fikcyjne. Materiał nie ocenia skuteczności ani bezpieczeństwa żadnej metody.
+
+**Źródło metodyczne:** Cochrane Handbook for Systematic Reviews of Interventions. Chapter 23: Including variants on randomized trials. Version 6.5. Cochrane; 2024. [§23.1.4–23.1.5](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
