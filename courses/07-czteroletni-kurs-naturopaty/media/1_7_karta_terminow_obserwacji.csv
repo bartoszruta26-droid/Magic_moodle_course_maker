@@ -1,0 +1,7 @@
+id,sytuacja,klucz
+"WTO1","120 uczestników oceniono po 6 tygodniach i znów po 6 miesiącach. Oba wyniki wpisano w jednym wykresie w dwóch niezależnych wierszach.","To nie są dwa niezależne badania ani 240 osób. Zastosuj oddzielne zaplanowane okna albo metodę, która uwzględnia zależność."
+"WTO2","W protokole zaplanowano osobne analizy w oknach 4–8 i 20–28 tygodni; jedno badanie ma wynik w obu oknach.","Może wnieść dane do obu osobnych analiz. Nie opisuj jednak obu oszacowań jako niezależnych dowodów na wzrost efektu w czasie."
+"WTO3","Najpóźniejszy wynik w jednym badaniu jest po 8 tygodniach, w drugim po 2 latach.","Słowo «najpóźniejszy» nie zapewnia porównywalności czasu. Zapisz rzeczywiste okresy i oceń ich zgodność z pytaniem."
+"WTO4","Plan wskazał 12 tygodni, ale do wykresu wybrano 4 tygodnie, bo wynik wyglądał korzystniej.","Nie przedstawiaj wyboru jako zaplanowanego. Oznacz odchylenie i ryzyko wybiórczego raportowania."
+"WTO5","Raport nie zawiera tabeli dla 12 tygodni, ale podaje oszacowanie czasu do pierwszego zdarzenia z całej obserwacji.","To odmienny wynik. Sprawdź zgodność z pytaniem przeglądu, nie wpisuj go w miejsce ryzyka w 12. tygodniu."
+"WTO6","Dwa artykuły tego samego badania podają odpowiednio wyniki z 3 i 12 miesięcy.","Zachowaj jeden identyfikator badania i dwa terminy. Nie licz każdego raportu jako odrębnego badania."

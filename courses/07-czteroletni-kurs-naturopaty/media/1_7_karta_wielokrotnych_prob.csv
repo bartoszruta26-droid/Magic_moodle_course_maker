@@ -1,0 +1,7 @@
+id,sytuacja,klucz
+"WPR1","W grupie wylosowano 20 osób. Każda mogła wykonać do trzech prób; odnotowano 48 prób.","Zapisz 20 jako liczbę osób, 48 jako liczbę prób. Nie buduj przedziału jak dla 48 niezależnych uczestników."
+"WPR2","W 48 próbach odnotowano 12 sukcesów. Wykonało je 7 z 20 osób.","Na poziomie prób to 12/48 = 25%, na poziomie osób 7/20 = 35%. To różne pytania, a nie dwie wersje tego samego wyniku."
+"WPR3","Po pierwszym sukcesie kolejna próba nie jest wykonywana; część osób przerywa także z innych przyczyn.","Sprawdź, co decyduje o liczbie prób. Proporcja wśród prób nie odpowiada wprost wynikowi wśród wszystkich przydzielonych osób."
+"WPR4","Raport podaje jedynie łączną liczbę sukcesów i prób, bez przypisania prób do osób.","Nie odtwarzaj liczby osób z sukcesem z samych sum. Poszukaj wyniku na poziomie osoby albo adekwatnej analizy grupowania."
+"WPR5","Raport podaje oszacowanie dla prób wraz z błędem standardowym z modelu uwzględniającego osobę.","Zweryfikuj definicję wyniku i model. Nie traktuj prób jako niezależnych ani nie koryguj automatycznie kolejny raz."
+"WPR6","Niektóre osoby wylosowano, ale nie rozpoczęły żadnej próby. Autor nie opisuje ich w tabeli sukcesów.","Odróżnij brak obserwacji od zaobserwowanego braku sukcesu. Sprawdź, jak autorzy zdefiniowali populację analizy i postąpili z brakami."

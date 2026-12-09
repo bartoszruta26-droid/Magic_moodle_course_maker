@@ -1822,6 +1822,44 @@ Nie rozstrzygaj projektu na podstawie samego słowa „miejsce” lub liczby w t
 
 1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5.1. Cochrane. [§6.2.1, §6.2.7–8 i §6.3](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
 
+<a id="wiele-terminow-obserwacji"></a>
+
+### 1.7.49.41. Kilka terminów obserwacji to nie kilka niezależnych badań
+
+W standardowej metaanalizie nie umieszczaj kilku wyników z różnych terminów tego samego badania w jednym porównaniu tak, jakby pochodziły od niezależnych uczestników. Cochrane opisuje m.in. planowanie osobnych analiz według przedziałów czasu, wybór jednego istotnego punktu oraz analizę całej obserwacji na odpowiednich danych. Wybór najdłuższej dostępnej obserwacji może wprowadzić nieporównywalność, jeśli w różnych badaniach „najdłuższa” oznacza inny okres.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+| --- | --- | --- |
+| WTO1 | 120 uczestników oceniono po 6 tygodniach i znów po 6 miesiącach. Oba wyniki wpisano w jednym wykresie w dwóch niezależnych wierszach. | To nie są dwa niezależne badania ani 240 osób. Zastosuj oddzielne zaplanowane okna albo metodę, która uwzględnia zależność. |
+| WTO2 | W protokole zaplanowano osobne analizy w oknach 4–8 i 20–28 tygodni; jedno badanie ma wynik w obu oknach. | Może wnieść dane do obu osobnych analiz. Nie opisuj jednak obu oszacowań jako niezależnych dowodów na wzrost efektu w czasie. |
+| WTO3 | Najpóźniejszy wynik w jednym badaniu jest po 8 tygodniach, w drugim po 2 latach. | Słowo «najpóźniejszy» nie zapewnia porównywalności czasu. Zapisz rzeczywiste okresy i oceń ich zgodność z pytaniem. |
+| WTO4 | Plan wskazał 12 tygodni, ale do wykresu wybrano 4 tygodnie, bo wynik wyglądał korzystniej. | Nie przedstawiaj wyboru jako zaplanowanego. Oznacz odchylenie i ryzyko wybiórczego raportowania. |
+| WTO5 | Raport nie zawiera tabeli dla 12 tygodni, ale podaje oszacowanie czasu do pierwszego zdarzenia z całej obserwacji. | To odmienny wynik. Sprawdź zgodność z pytaniem przeglądu, nie wpisuj go w miejsce ryzyka w 12. tygodniu. |
+| WTO6 | Dwa artykuły tego samego badania podają odpowiednio wyniki z 3 i 12 miesięcy. | Zachowaj jeden identyfikator badania i dwa terminy. Nie licz każdego raportu jako odrębnego badania. |
+
+**Praca własna:** [karta WTO (CSV)](media/1_7_karta_terminow_obserwacji.csv). Zapisz jednostkę, moment obserwacji oraz to, czego nie da się ustalić ze zbiorczej tabeli. Materiał nie jest oceną żadnej interwencji ani zaleceniem.
+
+1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.2.4](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
+<a id="proby-w-obrebie-osoby"></a>
+
+### 1.7.49.42. Wielokrotne próby: jednostka przydziału a jednostka obserwacji
+
+Jeżeli losowano osoby, wiele prób tej samej osoby nie tworzy wielu niezależnie wylosowanych jednostek. Rozróżnij odsetek udanych prób od odsetka osób z co najmniej jedną udaną próbą. Dla analizy prób trzeba sprawdzić, czy uwzględniono ich grupowanie w osobach i czy liczba prób lub sposób ich kończenia zależy od wyników. Prosta zamiana mianownika nie przelicza jednej miary na drugą.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+| --- | --- | --- |
+| WPR1 | W grupie wylosowano 20 osób. Każda mogła wykonać do trzech prób; odnotowano 48 prób. | Zapisz 20 jako liczbę osób, 48 jako liczbę prób. Nie buduj przedziału jak dla 48 niezależnych uczestników. |
+| WPR2 | W 48 próbach odnotowano 12 sukcesów. Wykonało je 7 z 20 osób. | Na poziomie prób to 12/48 = 25%, na poziomie osób 7/20 = 35%. To różne pytania, a nie dwie wersje tego samego wyniku. |
+| WPR3 | Po pierwszym sukcesie kolejna próba nie jest wykonywana; część osób przerywa także z innych przyczyn. | Sprawdź, co decyduje o liczbie prób. Proporcja wśród prób nie odpowiada wprost wynikowi wśród wszystkich przydzielonych osób. |
+| WPR4 | Raport podaje jedynie łączną liczbę sukcesów i prób, bez przypisania prób do osób. | Nie odtwarzaj liczby osób z sukcesem z samych sum. Poszukaj wyniku na poziomie osoby albo adekwatnej analizy grupowania. |
+| WPR5 | Raport podaje oszacowanie dla prób wraz z błędem standardowym z modelu uwzględniającego osobę. | Zweryfikuj definicję wyniku i model. Nie traktuj prób jako niezależnych ani nie koryguj automatycznie kolejny raz. |
+| WPR6 | Niektóre osoby wylosowano, ale nie rozpoczęły żadnej próby. Autor nie opisuje ich w tabeli sukcesów. | Odróżnij brak obserwacji od zaobserwowanego braku sukcesu. Sprawdź, jak autorzy zdefiniowali populację analizy i postąpili z brakami. |
+
+**Praca własna:** [karta WPR (CSV)](media/1_7_karta_wielokrotnych_prob.csv). Zapisz jednostkę, moment obserwacji oraz to, czego nie da się ustalić ze zbiorczej tabeli. Materiał nie jest oceną żadnej interwencji ani zaleceniem.
+
+1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.2.1 i 6.2.6](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
