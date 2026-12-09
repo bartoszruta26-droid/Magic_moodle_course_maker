@@ -1118,6 +1118,22 @@ Są to wartości referencyjne ISCD do oceny jakości, a nie uniwersalne parametr
 
 **Ćwiczenie:** [karta KDS (CSV)](assets/5_8_karta_kontroli_dxa_po_serwisie.csv). Dla KDS2 rozdziel potwierdzony serwis od niewykazanej kontroli średniej BMD fantomu. W KDS5 nazwij brakujący dowód porównywalności, nie szacując zmiany wyniku. Stanowiska ISCD odczytano 9 XII 2026. Są standardem zawodowym; nie zastępują zaleceń producenta, przepisów ani procedury miejscowej pracowni. Dane są fikcyjne, bez rozstrzygania o badaniu lub leczeniu konkretnej osoby.
 
+<a id="dxa-zmiana-a-dodanie-aparatu"></a>
+
+### 15.4. Zmiana a dodanie aparatu: dwa różne protokoły kalibracji
+
+[ISCD, stanowiska dla dorosłych z 2023 r., „Cross-Calibration of DXA: Changing Hardware or Systems” i „Adding Hardware or Systems”](https://iscd.org/official-positions-2023/) rozróżnia przypadki organizacyjne. Gdy zmieniono sprzęt bez wymiany systemu albo wymieniono system na tę samą technologię (producent i model), opisana metoda obejmuje po 10 skanów fantomu z repozycjonowaniem przed i po zmianie przez jednego operatora. Różnica średniej BMD większa niż 1% stanowi podstawę do kontaktu z producentem. Gdy drugi skaner tej samej technologii dołącza do działającego systemu z myślą o pomiarach na obu urządzeniach, protokół obejmuje pomiary tego samego fantomu kręgosłupa na obu aparatach w 20 różnych dniach. Tu różnica większa niż 0,5% podlega innemu trybowi korekty i powtórnej weryfikacji. Nie są to progi zmiany BMD osoby badanej ani zamienniki najmniejszej istotnej zmiany (LSC).
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+|---|---|---|
+| ZDA1 | Wymieniono element sprzętowy, a cały system pozostał. Protokół zawiera 10 skanów fantomu z ponownym umieszczeniem przed i po zmianie. Różnica średniej BMD fantomu to 1,20%. | Przekracza 1% w procedurze dotyczącej zmiany. Zapis dotyczy kontaktu z producentem w sprawie aparatu, nie interpretacji wyniku pacjenta. |
+| ZDA2 | W tej samej procedurze pracownia uzyskała niezaokrągloną różnicę dokładnie 1,00%. | Nie jest to wynik większy niż 1%. Sam rachunek nie potwierdza pełnego spełnienia procedury ani nie zastępuje wymagań lokalnych. |
+| ZDA3 | Do czynnej pracowni dołączono drugi aparat tej samej technologii z myślą o pomiarach na obu. Różnica średnich z porównania fantomu to 0,70%. | Odczytaj próg dla dodanego aparatu: różnica przekracza 0,5%. Nie stosuj progu 1% z procedury zmiany. |
+| ZDA4 | Dołączono drugi aparat tej samej technologii. Udostępniono 20 skanów w jednym dniu, ale nie ma pomiarów z 20 różnych dni. | Liczba skanów nie zastępuje warunku rozłożenia pomiarów. Nie potwierdzaj wykonania opisanego protokołu. |
+| ZDA5 | Wymieniono cały system na urządzenie innej technologii. W raporcie jest tylko tabela porównań fantomu i propozycja wyliczenia trendu BMD pacjenta. | Nie przenoś dwóch opisanych procedur na zmianę technologii. Ustal odrębną kalibrację krzyżową oraz właściwe miejsce i LSC; bez potwierdzonej podstawy nie wyliczaj ilościowego trendu. |
+
+**Ćwiczenie:** [karta ZDA (CSV)](assets/5_8_karta_kalibracji_zmiana_i_dodanie.csv). W ZDA1 i ZDA3 zapisz najpierw, czy chodzi o zmianę, czy o dodanie urządzenia, a dopiero potem oceń odczyt względem opisanego progu. W ZDA4 odróżnij liczbę skanów od liczby dni. Stanowiska ISCD sprawdzono 9 XII 2026. Stosuje się również lokalne reguły i instrukcję producenta. Wszystkie dane są fikcyjne; ćwiczenie nie dotyczy indywidualnych decyzji diagnostycznych ani leczniczych.
+
 ---
 
 ## 16. Interpretacja wyniku – praktyczny algorytm
