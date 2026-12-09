@@ -1,0 +1,6 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"SKM1","Stwierdzono nieszczelność w trakcie wypłukiwania, a pod koniec wystąpiły trzy niskie oddechy.","Zapisz, że kryterium końca spełniono, ale próbę odrzucono z powodu niezależnej nieszczelności."
+"SKM2","Z wydruku da się ustalić wyłącznie trzy oddechy pod progiem. Brakuje adnotacji lub przebiegu do oceny szczelności.","Potwierdź wyłącznie kryterium końca. Szczelność nieustalona, nie nazywaj próby w pełni akceptowalną."
+"SKM3","Oceniono cały odcinek wypłukiwania, nie znaleziono oznak przecieku, lecz poniżej progu były tylko dwa oddechy.","Brak cech przecieku nie zastępuje kryterium końca. Zapisz przyczynę odrzucenia oddzielnie."
+"SKM4","Dwie próby dały zbliżone FRC, ale w jednej z nich potwierdzono przeciek podczas wypłukiwania.","Wyklucz próbę z przeciekiem; podobny wynik liczbowy nie nadaje jej jakości. Nie oceniaj powtarzalności na takiej parze."
+"SKM5","W tabeli operator zanotował „artefakt”, bez oznaczenia miejsca i wyjaśnienia.","Nie wpisuj w jego miejsce „nieszczelność”. Poproś o odpowiedni fragment i opis zdarzenia."

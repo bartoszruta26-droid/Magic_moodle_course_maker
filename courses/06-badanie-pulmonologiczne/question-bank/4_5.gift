@@ -245,3 +245,27 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Pełną akceptowalność, gdy później spełniono kryterium końca.#Kryterium końca nie usuwa błędu fazy wstępnej.
 ~Wartość prawidłową, skoro nie mierzono CO₂.#Brak CO₂ nie przesądza o stabilności objętości.
 }
+
+::PUL45_MOP1:: Pierwszy oddech wypłukiwania jest mały po połknięciu śliny. Poza tym warunki spełniono. {
+=Może pozostać użyteczny z ostrożnością.#Potwierdzono określony rodzaj nieregularności.
+~Odrzucenie obowiązuje na podstawie każdego małego oddechu.#Nie jest to równoznaczne ze wstrzymaniem oddychania.
+~Pełna akceptowalność niezależnie od zapisu.#To wyjątek od pełnej akceptowalności.
+}
+
+::PUL45_MOP2:: Na pierwszym oddechu wypłukiwania potwierdzono jego wstrzymanie. Znacznik później nie wzrósł. {
+=Próbę należy odrzucić z powodu zdarzenia w pierwszym oddechu.#Kryterium stosuje się odrębnie dla pierwszego oddechu.
+~Próba jest użyteczna, bo nie wzrósł znacznik.#To nie reguła dla pierwszego oddechu.
+~Wstrzymanie wystarcza do rozpoznania choroby.#Ćwiczenie dotyczy jakości, nie diagnozy.
+}
+
+::PUL45_SKM1:: Kryterium końca spełniono, ale operator stwierdził przeciek podczas wypłukiwania. {
+=Próbę odrzuć; odnotuj, że kryterium końca spełniono.#Kryteria są niezależne.
+~Przyjmij próbę, jeśli FRC jest podobna do drugiej.#Zbliżone liczby nie usuwają błędu jakości.
+~Nie odnotowuj końca próby.#Decyzja o odrzuceniu nie usuwa dowodu spełnienia innego kryterium.
+}
+
+::PUL45_SKM2:: Raport opisuje wyłącznie trzy oddechy pod progiem. Brak oceny szczelności. Co wynika z opisu? {
+=Potwierdzono koniec, ale szczelność pozostaje nieustalona.#Brak wzmianki nie zastępuje kontroli.
+~Potwierdzono brak przecieku.#Opis nie zawiera takiego wniosku.
+~Potwierdzono przeciek.#Braku danych nie można uznać za obserwację.
+}

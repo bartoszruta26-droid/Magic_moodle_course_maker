@@ -1,0 +1,6 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"MOP1","Przed przełączeniem, w drugim z ostatnich trzech oddechów, zapisano pojedynczy mały oddech; poza nim kryteria spełniono.","Zapis może być użyteczny z ostrożnością. Nie klasyfikuj tego automatycznie jako pauzy oddechowej."
+"MOP2","Pierwszy oddech wypłukiwania jest mały i opisano połknięcie śliny, bez innych nieprawidłowości.","Zapis może być użyteczny z ostrożnością; oddziel nieregularność od potwierdzonego wstrzymania oddechu."
+"MOP3","Na pierwszym oddechu wypłukiwania potwierdzono wstrzymanie oddechu; znacznik później nie wzrósł.","Odrzuć manewr na podstawie fazy i zdarzenia. Brak późniejszego wzrostu nie zmienia tej reguły."
+"MOP4","System zapisał krótki brak próbek przepływu tuż przy przełączeniu. Brak zapisu zastępczego.","Nie potwierdzaj ani małego oddechu, ani pauzy. Zapisz lukę i nie przyznawaj pełnej akceptowalności na jej podstawie."
+"MOP5","Mały oddech wystąpił w części adaptacyjnej, przed ostatnimi trzema oddechami fazy wstępnej; dalszy zapis jest dostępny.","Sprawdź właściwe okno oceny. Nie przenoś klasyfikacji z wcześniejszej części zapisu na ostatnie trzy oddechy."

@@ -318,6 +318,42 @@ Przed włączeniem wypłukiwania ocenia się stabilność końcowowydechowej obj
 
 1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Tabela 5](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=19) i [rycina uzupełniająca S4](https://publications.ersnet.org/content/erj/62/4/2201519/DC1/embed/inline-supplementary-material-1.pdf#page=17). Odczyt 9 XII 2026.
 
+<a id="frc-mbw-maly-oddech-i-pauza"></a>
+
+### 2.19. MBW: mały oddech nie oznacza zatrzymania oddychania
+
+W tabeli 5 mały lub nieregularny oddech związany z połknięciem śliny rozróżnia się od wstrzymania oddechu i od wyraźnego westchnięcia. Izolowany mały oddech wśród ostatnich trzech w fazie wstępnej albo jako pierwszy oddech wypłukiwania może pozostawić zapis użyteczny z ostrożnością, jeśli inne warunki są spełnione. Potwierdzone wstrzymanie oddechu w tych samych miejscach przemawia za odrzuceniem. Nie utożsamiaj luki w rejestracji z rzeczywistą pauzą i nie przenoś automatycznie reguły dotyczącej późnego wypłukiwania na pierwszy oddech.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| MOP1 | Przed przełączeniem, w drugim z ostatnich trzech oddechów, zapisano pojedynczy mały oddech; poza nim kryteria spełniono. | Zapis może być użyteczny z ostrożnością. Nie klasyfikuj tego automatycznie jako pauzy oddechowej. |
+| MOP2 | Pierwszy oddech wypłukiwania jest mały i opisano połknięcie śliny, bez innych nieprawidłowości. | Zapis może być użyteczny z ostrożnością; oddziel nieregularność od potwierdzonego wstrzymania oddechu. |
+| MOP3 | Na pierwszym oddechu wypłukiwania potwierdzono wstrzymanie oddechu; znacznik później nie wzrósł. | Odrzuć manewr na podstawie fazy i zdarzenia. Brak późniejszego wzrostu nie zmienia tej reguły. |
+| MOP4 | System zapisał krótki brak próbek przepływu tuż przy przełączeniu. Brak zapisu zastępczego. | Nie potwierdzaj ani małego oddechu, ani pauzy. Zapisz lukę i nie przyznawaj pełnej akceptowalności na jej podstawie. |
+| MOP5 | Mały oddech wystąpił w części adaptacyjnej, przed ostatnimi trzema oddechami fazy wstępnej; dalszy zapis jest dostępny. | Sprawdź właściwe okno oceny. Nie przenoś klasyfikacji z wcześniejszej części zapisu na ostatnie trzy oddechy. |
+
+**Ćwiczenie:** [karta MOP (CSV)](materialy/4_5_karta_maly_oddech_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). To ćwiczenie z odczytu fikcyjnego zapisu, nie instrukcja samodzielnego badania.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Tabela 5](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=19). Odczyt 9 XII 2026.
+
+<a id="frc-mbw-szczelnosc-i-kryterium-konca"></a>
+
+### 2.20. MBW: szczelność i prawidłowy koniec to odrębne warunki
+
+Stwierdzona nieszczelność w trakcie wypłukiwania stanowi odrębny powód odrzucenia próby. Trzy kolejne oddechy poniżej stężenia docelowego nie unieważniają przecieku. Sam brak wzmianki o przecieku w skrócie raportu też nie potwierdza, że oceniono szczelność. Rozróżnij udokumentowaną obserwację, nieprzeprowadzoną kontrolę i nierozstrzygnięte pochodzenie artefaktu.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| SKM1 | Stwierdzono nieszczelność w trakcie wypłukiwania, a pod koniec wystąpiły trzy niskie oddechy. | Zapisz, że kryterium końca spełniono, ale próbę odrzucono z powodu niezależnej nieszczelności. |
+| SKM2 | Z wydruku da się ustalić wyłącznie trzy oddechy pod progiem. Brakuje adnotacji lub przebiegu do oceny szczelności. | Potwierdź wyłącznie kryterium końca. Szczelność nieustalona, nie nazywaj próby w pełni akceptowalną. |
+| SKM3 | Oceniono cały odcinek wypłukiwania, nie znaleziono oznak przecieku, lecz poniżej progu były tylko dwa oddechy. | Brak cech przecieku nie zastępuje kryterium końca. Zapisz przyczynę odrzucenia oddzielnie. |
+| SKM4 | Dwie próby dały zbliżone FRC, ale w jednej z nich potwierdzono przeciek podczas wypłukiwania. | Wyklucz próbę z przeciekiem; podobny wynik liczbowy nie nadaje jej jakości. Nie oceniaj powtarzalności na takiej parze. |
+| SKM5 | W tabeli operator zanotował „artefakt”, bez oznaczenia miejsca i wyjaśnienia. | Nie wpisuj w jego miejsce „nieszczelność”. Poproś o odpowiedni fragment i opis zdarzenia. |
+
+**Ćwiczenie:** [karta SKM (CSV)](materialy/4_5_karta_szczelnosc_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). To ćwiczenie z odczytu fikcyjnego zapisu, nie instrukcja samodzielnego badania.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Tabela 5](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=19). Odczyt 9 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.
