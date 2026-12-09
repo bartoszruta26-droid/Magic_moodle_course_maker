@@ -1060,6 +1060,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty (CSV)](assets/02_07_karta_miejsca_pokuty.csv). Wskaż właściwy paragraf i oddziel to, co ustalono, od informacji brakującej. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna dla katolickich Kościołów wschodnich, nie rozstrzygnięcie rzeczywistej sprawy.
 
+<a id="namaszczenie-chorych-i-troska"></a>
+
+### 5.57. Namaszczenie chorych: cel sakramentu i troska o jego dostępność
+
+[CCEO, kan. 737–738](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] opisuje namaszczenie jako posługę sakramentalną wobec ciężko chorych wiernych. Kan. 737 §1 wskazuje m.in. łaskę, umocnienie nadzieją życia wiecznego i pomoc w przeżywaniu choroby. Nie jest to obietnica określonego wyniku leczenia. W Kościołach, w których istnieje zwyczaj posługi kilku kapłanów, §2 poleca go zachowywać, o ile to możliwe. Kan. 738 zachęca wiernych do przyjmowania sakramentu w ciężkiej chorobie i wskazuje rolę duszpasterzy i bliskich w zapewnieniu posługi w odpowiednim czasie.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| NCT1 | W scenariuszu wierna jest ciężko chora, ale nie opisano bezpośredniego niebezpieczeństwa śmierci. | Nie sprowadzaj kan. 738 do ostatnich godzin życia. Rozróżnij ciężką chorobę od niebezpieczeństwa śmierci. |
+| NCT2 | Prowadzący utożsamił pomoc w chorobie z obietnicą fizycznego wyzdrowienia. | Rozróżnij objaśnienie celu sakramentalnego od prognozy klinicznej. |
+| NCT3 | W danej wspólnocie istnieje zwyczaj posługi kilku kapłanów, ale tym razem jest nie do zrealizowania. | Uwzględnij klauzulę możliwości. Nie wywódź ogólnego warunku ważności z opisu zwyczaju. |
+| NCT4 | Bliscy chorego pomagają skontaktować się z duszpasterzem. | Przypisz bliskim rolę troski o dostępność posługi, a nie funkcję szafarza. |
+
+**Ćwiczenie:** [karty (CSV)](assets/02_07_karta_namaszczenia_i_troski.csv). Wskaż właściwy kanon i granicę wniosku. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna dla katolickich Kościołów wschodnich; nie porada medyczna ani rozstrzygnięcie rzeczywistej sprawy duszpasterskiej.
+
+<a id="namaszczenie-szafarz-i-zgoda"></a>
+
+### 5.58. Namaszczenie chorych: ważność, zgoda i konieczność
+
+[CCEO, kan. 739 §§1–2](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] osobno ujmuje ważność oraz porządek sprawowania. Ważnie udzielają sakramentu wszyscy i tylko kapłani. Wobec powierzonych wiernych posługa należy do proboszcza, wikariusza parafialnego i innych kapłanów, którym z urzędu powierzono ich duszpasterstwo. Inny kapłan może jej godziwie udzielić za ich zgodą, przynajmniej domniemaną; w przypadku konieczności przepis mówi także o obowiązku posługi. Fikcyjne ćwiczenie nie rozstrzyga, czy konkretna sytuacja spełnia przesłankę konieczności.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| NSZ1 | Fikcyjna karta pyta, czy osoba świecka mogłaby ważnie udzielić samego sakramentu. | Odróżnij wsparcie chorego od szafarstwa; kan. 739 §1 wskazuje kapłanów. |
+| NSZ2 | Wikariusz parafialny sprawuje posługę wobec osoby powierzonej jego duszpasterstwu. | Wskaż rolę wskazaną w §2 zamiast opisywać ją jako wizytę obcego szafarza. |
+| NSZ3 | Przyjezdny kapłan ma zgodę właściwego duszpasterza i nie występuje szczególna konieczność. | Oddziel podstawę godziwego udzielenia od ważności; zgoda odnosi się do porządku posługi. |
+| NSZ4 | W scenariuszu wskazano przypadek konieczności i dostępnego kapłana. | Odnotuj, że §2 przewiduje w takim wypadku także obowiązek, a nie tylko możliwość. |
+
+**Ćwiczenie:** [karty (CSV)](assets/02_07_karta_namaszczenia_szafarza_i_zgody.csv). Wskaż właściwy kanon i granicę wniosku. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna dla katolickich Kościołów wschodnich; nie porada medyczna ani rozstrzygnięcie rzeczywistej sprawy duszpasterskiej.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -1070,7 +1100,7 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–736 sprawdzono 9 XII 2026.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–739 sprawdzono 9 XII 2026.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.

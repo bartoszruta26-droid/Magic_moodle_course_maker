@@ -126,6 +126,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.54: Użycie wiedzy to nie to samo co jej ujawnienie](02_07_kodeks_kanonow_kosciolow_wschodnich.md#wiedza-ze-spowiedzi-i-zarzadzanie) · [Karty ćwiczeń (CSV)](assets/02_07_karta_uzycia_wiedzy_spowiedzi.csv).
 - [Warsztat 5.55: Dostępność spowiedzi a pilność prośby](02_07_kodeks_kanonow_kosciolow_wschodnich.md#dostepnosc-pokuty) · [Karty ćwiczeń (CSV)](assets/02_07_karta_dostepnosci_pokuty.csv).
 - [Warsztat 5.56: Miejsce właściwe a wyjątek uzasadniony](02_07_kodeks_kanonow_kosciolow_wschodnich.md#miejsce-poslugi-pokuty) · [Karty ćwiczeń (CSV)](assets/02_07_karta_miejsca_pokuty.csv).
+- [Warsztat 5.57: Namaszczenie chorych: cel sakramentu i troska o jego dostępność](02_07_kodeks_kanonow_kosciolow_wschodnich.md#namaszczenie-chorych-i-troska) · [Karty ćwiczeń (CSV)](assets/02_07_karta_namaszczenia_i_troski.csv).
+- [Warsztat 5.58: Namaszczenie chorych: ważność, zgoda i konieczność](02_07_kodeks_kanonow_kosciolow_wschodnich.md#namaszczenie-szafarz-i-zgoda) · [Karty ćwiczeń (CSV)](assets/02_07_karta_namaszczenia_szafarza_i_zgody.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
