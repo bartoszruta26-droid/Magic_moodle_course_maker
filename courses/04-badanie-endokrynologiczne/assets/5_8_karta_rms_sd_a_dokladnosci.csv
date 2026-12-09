@@ -1,0 +1,6 @@
+id,sytuacja,wniosek
+"RPD1","Fikcyjna kontrola względem wartości odniesienia: X = 1,000; pomiary 1,029 i 1,031 g/cm².","Wyniki są blisko siebie, ale oba odbiegają od odniesienia. Sama powtarzalność nie potwierdza dokładności."
+"RPD2","SD czterech fikcyjnych osób dla jednego ROI: 0,003; 0,004; 0,005; 0,006 g/cm². Każda ma tyle samo powtórzeń.","RMS-SD = √0,0000215 ≈ 0,004637 g/cm². Średnia arytmetyczna SD = 0,0045 g/cm² i nie jest wynikiem RMS-SD."
+"RPD3","Dydaktyczny błąd precyzji dla całego biodra: 0,007 g/cm²; dla kręgosłupa brak lokalnych danych.","Dla biodra LSC przy 95% ≈ 0,01939 g/cm². Nie przenoś progu na kręgosłup ani nie oceniaj samej dokładności na jego podstawie."
+"RPD4","Producent podaje błąd precyzji, a raport pracowni nie dokumentuje lokalnego pomiaru dla wskazanego ROI.","Nie zastępuj lokalnej oceny liczbą z katalogu. Zaznacz, że nie potwierdzono progu dla tego porównania."
+"RPD5","Lokalny błąd precyzji jest w g/cm², a w podsumowaniu jest jedynie procentowy próg bez opisu sposobu wyliczenia.","Nie mnożysz progu drugi raz i nie traktujesz g/cm² jak procentu. Ustal jednostkę, miejsce i pochodzenie użytego progu."

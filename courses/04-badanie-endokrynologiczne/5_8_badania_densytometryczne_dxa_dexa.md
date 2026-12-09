@@ -1200,6 +1200,22 @@ Są to wartości referencyjne ISCD do oceny jakości, a nie uniwersalne parametr
 
 **Praca własna:** [karta OCP (CSV)](assets/5_8_karta_okien_oceny_precyzji.csv). Utwórz dwa pola dat: zakres zbierania danych operatora i odstęp w każdej udokumentowanej parze. W OCP3 dopisz osobno czas awarii i zakres naprawy. Źródło odczytano 9 XII 2026. Ćwiczenie dotyczy wyłącznie czytania fikcyjnych rejestrów; nie jest instrukcją wykonywania dodatkowych ekspozycji.
 
+<a id="dxa-rms-sd-a-dokladnosc"></a>
+
+### 15.9. Błąd precyzji RMS-SD a dokładność i lokalny próg LSC
+
+**Cel:** wyjaśnić, co ustala ocena powtarzalności i czego nie ustala. Zgodnie z [ISCD, „Precision Assessment & Calculator FAQs”](https://iscd.org/resources/precision-assessment-calculator-faqs/) precyzja opisuje powtarzalność przy braku rzeczywistej zmiany, a dokładność odnosi się do zgodności z wartością odniesienia. W przykładzie z równą liczbą powtórzeń u każdej osoby RMS-SD to pierwiastek ze średniej kwadratów odchyleń standardowych poszczególnych osób. Nie jest to średnia arytmetyczna SD ani odchylenie wszystkich wartości BMD zebranych w jedną kolumnę. Przy przyjętej przez ISCD ufności 95% próg LSC w tych samych jednostkach wynosi 2,77 × błąd precyzji. [Stanowisko ISCD dla dorosłych](https://iscd.org/official-positions-2023/) wymaga ustalenia błędu i LSC przez placówkę, nie zastępowania ich wartością producenta.
+
+| Karta | Fikcyjna sytuacja | Granica wniosku |
+|---|---|---|
+| RPD1 | Fikcyjna kontrola względem wartości odniesienia: X = 1,000; pomiary 1,029 i 1,031 g/cm². | Wyniki są blisko siebie, ale oba odbiegają od odniesienia. Sama powtarzalność nie potwierdza dokładności. |
+| RPD2 | SD czterech fikcyjnych osób dla jednego ROI: 0,003; 0,004; 0,005; 0,006 g/cm². Każda ma tyle samo powtórzeń. | RMS-SD = √0,0000215 ≈ 0,004637 g/cm². Średnia arytmetyczna SD = 0,0045 g/cm² i nie jest wynikiem RMS-SD. |
+| RPD3 | Dydaktyczny błąd precyzji dla całego biodra: 0,007 g/cm²; dla kręgosłupa brak lokalnych danych. | Dla biodra LSC przy 95% ≈ 0,01939 g/cm². Nie przenoś progu na kręgosłup ani nie oceniaj samej dokładności na jego podstawie. |
+| RPD4 | Producent podaje błąd precyzji, a raport pracowni nie dokumentuje lokalnego pomiaru dla wskazanego ROI. | Nie zastępuj lokalnej oceny liczbą z katalogu. Zaznacz, że nie potwierdzono progu dla tego porównania. |
+| RPD5 | Lokalny błąd precyzji jest w g/cm², a w podsumowaniu jest jedynie procentowy próg bez opisu sposobu wyliczenia. | Nie mnożysz progu drugi raz i nie traktujesz g/cm² jak procentu. Ustal jednostkę, miejsce i pochodzenie użytego progu. |
+
+**Praca własna:** [karta RPD (CSV)](assets/5_8_karta_rms_sd_a_dokladnosci.csv). W RPD2 zachowaj pełną dokładność do końca rachunku i wskaż, w którym kroku powstaje jednostka `(g/cm²)²`. Jest to przykład rachunkowy z czterema osobami, nie wystarczający projekt rzeczywistej oceny precyzji (zob. §15.7). Próg LSC nie znosi wymogu porównywalności badań i nie jest progiem klinicznym leczenia. Źródła odczytano 9 XII 2026.
+
 ## 16. Interpretacja wyniku – praktyczny algorytm
 
 ### 16.1. Kolejność analizy
