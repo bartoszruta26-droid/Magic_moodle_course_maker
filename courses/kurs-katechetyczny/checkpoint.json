@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-09T18:32:29.367Z",
+  "lastUpdatedUtc": "2026-12-09T19:28:47.890Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "0b5ab78100036972f4a6d3145d7d22d2814b535d",
+  "verifiedContentHead": "c4774e868904ca76a69119c47f7ca756af42737c",
   "run": {
     "mode": "DIRECT_GITHUB",
     "autopilotVersion": null,
@@ -99,7 +99,7 @@
         "videos": 2,
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
-      "2.7": "§§5.85–5.86: HTML×2, 8 CSV, bank 20/60 bez zmian; recenzja i Moodle otwarte.",
+      "2.7": "§§5.87–5.88: HTML×2, 8 CSV, bank 20/60 bez zmian; recenzja i Moodle otwarte.",
       "2.8": {
         "chars": 76361,
         "beforeSources": 61878,
@@ -134,12 +134,12 @@
     },
     "contentCi": "NOT_RUN",
     "giftValidatedBankScope": "2.7: 20 questions, 60 answer feedback",
-    "startedAtUtc": "2026-12-09T18:31:14.022Z",
-    "deadlineAtUtc": "2026-12-09T19:06:14.022Z",
+    "startedAtUtc": "2026-12-09T19:27:44.533Z",
+    "deadlineAtUtc": "2026-12-09T20:02:44.533Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 8,
     "lessonLastVerified": {
-      "2.7": "2026-12-09T18:32:29.367Z"
+      "2.7": "2026-12-09T19:28:47.890Z"
     }
   },
   "next": [
@@ -156,7 +156,7 @@
     {
       "id": "KAT-02-07-DRAFT",
       "state": "READY",
-      "work": "§§5.85–5.86: kan. 786–789 i osiem przypadków. Następne: sprawdzić pokrycie kan. 790–793; niezależna recenzja i Moodle otwarte."
+      "work": "§§5.87–5.88: kan. 790–793 i osiem przypadków. Następne: sprawdzić pokrycie kan. 794–795; niezależna recenzja i Moodle otwarte."
     },
     {
       "id": "KAT-02-06-NEXT",
@@ -287,7 +287,8 @@
     "b8d9352d3a2619c79a080b5ce9bd87ce71515750",
     "e0eb6cad21a2dcf1b084db1f35725edba146b129",
     "cf1683d659b90323c4cdbfa3b6b17227d552fb74",
-    "0b5ab78100036972f4a6d3145d7d22d2814b535d"
+    "0b5ab78100036972f4a6d3145d7d22d2814b535d",
+    "c4774e868904ca76a69119c47f7ca756af42737c"
   ],
   "references": [
     "course.md",
@@ -326,7 +327,7 @@
     "courses/kurs-katechetyczny/assets/02_09_karta_niezaleznosci_pomocy.csv": "5d906d3d2267a8b6be42ddb920d312276f9ea898",
     "02_02_tradycja_apostolska_i_historia_jej_przekazywania.md": "c4bf4822d80d0d1616b266f36a1e0a05d801ae9f",
     "assets/02_02_karta_dei_verbum_10.csv": "5d7e326643b36dd54e76e57d7adacdd41c6088cc",
-    "course.md": "94a07256855443257975b64ccbc0c0e5eaf8ac62",
+    "course.md": "74fc0b761618c5ad46029973ad4965d3813aa4ba",
     "02_03_magisterium_kosciola_katolickiego.md": "30b47b535dda589bdaf59f8b21c2ca48829f3a5a",
     "assets/02_03_karta_przedmiotu_pytania.csv": "dc091e3b419fd929c5f4e48776070f404f16d239",
     "02_04_sobory_powszechne_oraz_dokumenty_synodalne.md": "a39418934679cec42b792291e43c6d61a699cc7e",
@@ -390,7 +391,7 @@
     "courses/kurs-katechetyczny/assets/02_07_karta_namaszczenia_oleju_i_formy.csv": "a02d5eda67f5b38375c0cc7e53165bf6a78e47b4",
     "assets/02_07_karta_swiecen_i_szafarza.csv": "dcb8651cdda49ca15a29b0c06df9ccdc27354c1b",
     "assets/02_07_karta_mandatu_i_udzialu_biskupow.csv": "169ec12bf3e63f3b90fa4c7bf731c024dc415ad7",
-    "02_07_kodeks_kanonow_kosciolow_wschodnich.md": "1de8224b3e8d2208d71bc63bbdd3a2325d2d8afd",
+    "02_07_kodeks_kanonow_kosciolow_wschodnich.md": "7256735d32f4da1ca89379090e6291fe00e7e242",
     "assets/02_07_karta_biskupa_wlasnego_i_pism.csv": "8d73885bb9dffc60b3e9f2d2eb1e81f065ff662e",
     "assets/02_07_karta_kosciola_i_miejsca_swiecen.csv": "a182e1e5a0f8878ea302db150aa62fb48aededc2",
     "assets/02_07_karta_wydawania_pism.csv": "824281b740e13047166557c03023ef8c09e4169e",
@@ -414,8 +415,10 @@
     "assets/02_07_karta_przygotowania_i_towarzyszenia.csv": "ac6da342edbf8ec1336cbc7861bb6f8593c4a97c",
     "assets/02_07_karta_badania_i_wyjatku_dowodowego.csv": "39fe7fb5b6f26d09dd13cd0da536dc04e0e3f871",
     "assets/02_07_karta_przeszkoda_i_wynik.csv": "06ff5a3c797cfc926f4583218833fbb9ce580a81",
-    "assets/02_07_karta_zezwolenie_a_waznosc.csv": "28f22c9d8aaa1a568b5f7fe474369f6691599a4a"
+    "assets/02_07_karta_zezwolenie_a_waznosc.csv": "28f22c9d8aaa1a568b5f7fe474369f6691599a4a",
+    "assets/02_07_karta_przeszkoda_zrywajaca_forum.csv": "a28e8be3d266f7d07b1edddb03c691eec55e4ded",
+    "assets/02_07_karta_nowa_przeszkoda_zwyczaj.csv": "731ab0be341f22a7cf199dcb2a8f2f37736f6e47"
   },
-  "operationKey": "2026-12-09T18:30:00Z",
+  "operationKey": "2026-12-09T19:30:00Z",
   "baseMain": "b480300c092d57b696d8f0c6da53846d277e1c3e"
 }
