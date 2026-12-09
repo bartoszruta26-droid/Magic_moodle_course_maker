@@ -1,0 +1,6 @@
+"id","sytuacja","klucz"
+"RHE1","Pod koniec rejestracji zawartość helu zmieniła się z 6,420% na 6,405% w 30 sekund. Przebieg nie wskazuje nieszczelności.","Zmiana wynosi 0,015 punktu procentowego; mieści się poniżej 0,02. To spełnia opisany warunek końca wyrównywania, nie wszystkie warunki jakości FRC."
+"RHE2","W 30 sekund stężenie zmieniło się z 6,420% na 6,400%; w ćwiczeniu liczby są niezaokrąglone.","Zmiana wynosi dokładnie 0,020 punktu procentowego. Nie jest mniejsza od granicy opisanej w standardzie."
+"RHE3","Osoba odczytująca dokumentację ma tylko 25 sekund zapisu z małą zmianą stężenia.","Nie potwierdzaj kryterium z 30 sekund. Zaznacz, że dokumentacja nie pokazuje wymaganego okna."
+"RHE4","Końcowe liczby są bliskie, ale na wykresie wcześniej wystąpił nagły spadek i pracownia odnotowała podejrzenie nieszczelności.","Oceń kompletność zapisu i zestaw wynik z adnotacją o nieszczelności w dokumentacji. Mała końcowa zmiana nie unieważnia zdarzenia technicznego."
+"RHE5","W karcie kontroli technicznej zapisano dryf analizatora w 10 minut. W raporcie próby nie pokazano przebiegu stężenia w wymaganym przedziale.","Nie zastępuj przebiegu rejestracji wynikiem kontroli analizatora. Są to osobne dowody z różnymi oknami czasu."

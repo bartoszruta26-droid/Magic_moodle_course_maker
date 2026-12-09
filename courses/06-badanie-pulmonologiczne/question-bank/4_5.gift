@@ -137,3 +137,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Wystarczy największy pomiar niezależnie od liczby manewrów.#Liczba kwalifikujących się pomiarów należy do kryterium.
 ~Należy zastosować średnią dwóch wartości jako FVC.#To nie jest metoda przewidziana w sprostowaniu.
 }
+
+::PUL45_RHE1::Stężenie helu zmieniło się z 6,420 do 6,400 procent w ciągu 30 sekund. Wartości są niezaokrąglone. Czy spełnia to kryterium zmiany mniejszej niż 0,02 procent? {
+=Nie. Różnica równa 0,020 punktu procentowego nie jest mniejsza od progu.#Tak. Jest to test nierówności ścisłej.
+~Tak, każda zmiana równa progowi spełnia kryterium.#Tutaj obowiązuje wartość mniejsza, nie mniejsza lub równa.
+~Nie trzeba sprawdzać czasu, jeśli wartości są bliskie.#Okno 30 sekund jest częścią warunku.
+}
+
+::PUL45_RHE2::Jest wynik kontroli dryfu analizatora z okna 10 minut, lecz nie ma potrzebnego odcinka próby. Co można potwierdzić? {
+=Można opisać kontrolę analizatora, ale nie potwierdzić równowagi tej próby bez jej zapisu.#Tak. To inne pomiary i inne okna czasu.
+~Kontrola analizatora zawsze zastępuje indywidualny zapis.#Nie. Kontroluje urządzenie, nie przebieg tej próby.
+~Brak danych oznacza wartość zmiany równą zero.#Nieobserwowana zmiana nie jest wynikiem zerowym.
+}

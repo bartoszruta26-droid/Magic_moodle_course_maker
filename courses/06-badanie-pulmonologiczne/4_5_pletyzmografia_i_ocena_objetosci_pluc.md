@@ -166,6 +166,22 @@ Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) be
 
 **Ćwiczenie:** [karta SFV (CSV)](materialy/4_5_karta_svc_fvc.csv) i [bank GIFT](question-bank/4_5.gift). Przelicz litry na mililitry w SFV1–SFV4, a w SFV5 odróżnij liczbę prób od liczby kwalifikujących się pomiarów. Źródło odczytano 9 XII 2026. Przykłady nie zastępują oceny pracowni.
 
+<a id="frc-rownowaga-helu"></a>
+
+### 2.10. Rozcieńczenie helu: kiedy zapis potwierdza osiągnięcie równowagi?
+
+**Cel:** odróżnić kryterium zakończenia wyrównywania stężenia helu od kontroli analizatora i od oceny całego badania. [Standard ERS/ATS z 2023 r., część „Helium dilution”, rysunek 8](https://doi.org/10.1183/13993003.01519-2022) [1] opisuje stężenie monitorowane w czasie, m.in. dla oceny nieszczelności. Wyrównywanie uznaje się za zakończone, gdy zmiana stężenia jest mniejsza niż 0,02% w ciągu 30 sekund. W kartach wartości są zapisane na skali procentowej, więc odejmujemy je w punktach procentowych, nie liczymy procentowej zmiany względem liczby początkowej. Nie przypisujemy temu kryterium znaczenia progu dla rozpoznania choroby, jakości całej sesji ani powtarzalności między próbami.
+
+| ID | Fikcyjna sytuacja | Klucz techniczny |
+|---|---|---|
+| RHE1 | Pod koniec rejestracji zawartość helu zmieniła się z 6,420% na 6,405% w 30 sekund. Przebieg nie wskazuje nieszczelności. | Zmiana wynosi 0,015 punktu procentowego; mieści się poniżej 0,02. To spełnia opisany warunek końca wyrównywania, nie wszystkie warunki jakości FRC. |
+| RHE2 | W 30 sekund stężenie zmieniło się z 6,420% na 6,400%; w ćwiczeniu liczby są niezaokrąglone. | Zmiana wynosi dokładnie 0,020 punktu procentowego. Nie jest mniejsza od granicy opisanej w standardzie. |
+| RHE3 | Osoba odczytująca dokumentację ma tylko 25 sekund zapisu z małą zmianą stężenia. | Nie potwierdzaj kryterium z 30 sekund. Zaznacz, że dokumentacja nie pokazuje wymaganego okna. |
+| RHE4 | Końcowe liczby są bliskie, ale na wykresie wcześniej wystąpił nagły spadek i pracownia odnotowała podejrzenie nieszczelności. | Oceń kompletność zapisu i zestaw wynik z adnotacją o nieszczelności w dokumentacji. Mała końcowa zmiana nie unieważnia zdarzenia technicznego. |
+| RHE5 | W karcie kontroli technicznej zapisano dryf analizatora w 10 minut. W raporcie próby nie pokazano przebiegu stężenia w wymaganym przedziale. | Nie zastępuj przebiegu rejestracji wynikiem kontroli analizatora. Są to osobne dowody z różnymi oknami czasu. |
+
+**Ćwiczenie:** [karta RHE (CSV)](materialy/4_5_karta_rownowagi_helu.csv) i [bank GIFT](question-bank/4_5.gift). Porównaj RHE1 z RHE2 oraz oceń, czego brakuje w RHE3 i RHE5. W RHE4 nie wydawaj rozpoznania z kształtu samego zapisu. Źródło odczytano 9 XII 2026. To odczyt fikcyjnych danych, nie instrukcja wykonania badania.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.
