@@ -1120,6 +1120,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty (CSV)](assets/02_07_karta_namaszczenia_oleju_i_formy.csv). Wskaż warunek zastosowania i powiedz, czego dana norma nie rozstrzyga. Tekst łaciński odczytano 9 XII 2026. Parafraza dla katolickich Kościołów wschodnich; nie porada medyczna ani orzeczenie w rzeczywistej sprawie.
 
+<a id="cceo-swiecenia-i-szafarz"></a>
+
+### 5.61. Święcenia: działanie Ducha Świętego i szafarz
+
+[CCEO, kan. 743–744](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 743 opisuje sakramentalne święcenia dokonywane przez biskupa w mocy Ducha Świętego oraz posługę otrzymywaną w różnych stopniach. Kan. 744 wskazuje biskupa jako jedynego ważnego szafarza święceń oraz opisuje nałożenie rąk i modlitwę przepisaną przez Kościół. Te normy nie przeciwstawiają działania Ducha Świętego obrzędowi.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| SZS1 | Osoba mówi, że rozeznała w modlitwie powołanie. | Oddziel osobiste rozeznanie od sakramentalnych święceń opisanych w kan. 743–744. |
+| SZS2 | Kapłan prowadzi modlitwę za kandydata, ale nie jest biskupem. | Modlitwa za kandydata nie zastępuje udzielenia święceń przez biskupa. |
+| SZS3 | Scenka mówi tylko o modlitwie prowadzonej przez biskupa. | Opis nie potwierdza obrzędu święceń; kan. 744 łączy szafarza, nałożenie rąk i przepisaną modlitwę. |
+| SZS4 | Uczestnik przypisuje wszystkim stopniom święceń te same funkcje. | Kan. 743 mówi o udziale w posłudze w różnych stopniach; nie utożsamiaj ich zakresu. |
+
+**Ćwiczenie:** [karty (CSV)](assets/02_07_karta_swiecen_i_szafarza.csv). Wskaż normę i brakującą przesłankę. Tekst łaciński odczytano 9 XII 2026. Parafraza dotyczy katolickich Kościołów wschodnich. Fikcyjne scenki nie rozstrzygają rzeczywistych spraw i nie są instrukcją liturgiczną.
+
+<a id="cceo-mandat-i-udzial-biskupow"></a>
+
+### 5.62. Święcenia biskupie: mandat i udział biskupów
+
+[CCEO, kan. 745–746](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 745 zastrzega święcenia biskupie zgodnie z prawem Biskupowi Rzymu, patriarsze lub metropolicie i wymaga uprzedniego ustalenia istnienia prawowitego mandatu. Kan. 746 §1 dotyczy zwykłego udziału trzech biskupów oraz wyjątku w skrajnej konieczności. §2 pozwala, by drugi i trzeci należeli do innego Kościoła sui iuris, gdy nie mogą być obecni biskupi z Kościoła pierwszego biskupa udzielającego święceń.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| SMB1 | W scenariuszu jest trzech biskupów, lecz nie podano potwierdzenia mandatu. | Obecność biskupów nie jest dowodem mandatu. Przesłanki z dwóch kanonów sprawdza się osobno. |
+| SMB2 | Podano skrajną konieczność, ale nie ma informacji o mandacie. | Wskaż zakres wyjątku z kan. 746 §1. Nie dopisuj wyjątku od kan. 745. |
+| SMB3 | Nie mogą być obecni współszafarze z Kościoła sui iuris pierwszego biskupa udzielającego święceń. | Kan. 746 §2 przewiduje w takim przypadku możliwość udziału drugiego i trzeciego biskupa z innego Kościoła sui iuris. |
+| SMB4 | Formator przywołuje jedynie osobiste przekonanie o wyborze kandydata. | Rozeznanie nie jest samo w sobie dokumentacją, że uprzednio ustalono istnienie prawowitego mandatu. |
+
+**Ćwiczenie:** [karty (CSV)](assets/02_07_karta_mandatu_i_udzialu_biskupow.csv). Wskaż normę i brakującą przesłankę. Tekst łaciński odczytano 9 XII 2026. Parafraza dotyczy katolickich Kościołów wschodnich. Fikcyjne scenki nie rozstrzygają rzeczywistych spraw i nie są instrukcją liturgiczną.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -1130,7 +1160,7 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–742 sprawdzono 9 XII 2026.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–746 sprawdzono 9 XII 2026.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
