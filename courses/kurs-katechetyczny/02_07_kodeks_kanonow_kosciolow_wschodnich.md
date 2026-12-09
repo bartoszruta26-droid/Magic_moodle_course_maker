@@ -1180,6 +1180,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty (CSV)](assets/02_07_karta_kosciola_i_miejsca_swiecen.csv). Wskaż przedmiot każdej normy i dokument, którego brakuje do rozstrzygnięcia fikcyjnego przykładu. Tekst łaciński odczytano 9 XII 2026. Parafraza dla katolickich Kościołów wschodnich, nie decyzja w indywidualnej sprawie.
 
+<a id="cceo-kto-wydaje-pisma-dymisoryjne"></a>
+
+### 5.65. Kto może wystawić pismo dymisoryjne i jakie świadectwa są potrzebne?
+
+[CCEO, kan. 750–751](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. W nauce o święceniach diakonatu i prezbiteratu odróżniaj osobę uprawnioną do wystawienia pisma od biskupa udzielającego święceń na podstawie tego pisma. Kan. 750 wymienia własnego biskupa eparchialnego, administratora Kościoła patriarchalnego i administratora eparchii. W ostatnim przypadku wymaga zgody kolegium konsultorów eparchialnych. Zachowuje odesłania do przepisów szczególnych, a §2 obejmuje przypadki odrzucenia kandydata odpowiednio przez patriarchę lub biskupa eparchialnego. Kan. 751 wymaga wcześniejszego uzyskania wszystkich świadectw przewidzianych prawem. W ćwiczeniu nie tworzymy zastępczej listy dokumentów ani wzoru pisma.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| WPD1 | Kandydat okazuje podpis własnego biskupa eparchialnego, lecz brakuje jednego ze świadectw wymaganych przez prawo. | Odróżnij uprawnienie wystawcy od wymogu wcześniejszego zebrania świadectw. Sam podpis nie potwierdza spełnienia kan. 751. |
+| WPD2 | Administrator eparchii ma komplet świadectw, ale nie odnotowano zgody kolegium konsultorów eparchialnych. | Świadectwa nie zastępują zgody właściwej dla tego wystawcy na podstawie kan. 750 §1, 2°. |
+| WPD3 | Patriarcha odrzucił kandydata. Administrator Kościoła patriarchalnego chce wystawić pismo na podstawie nowo nadesłanych dokumentów. | Kan. 750 §2 przewiduje zakaz wydawania pism temu, kogo odrzucił patriarcha. Nie traktuj nowych dokumentów jako automatycznego uchylenia zakazu. |
+| WPD4 | Podano tylko funkcję wystawcy, bez danych potrzebnych do rozróżnienia normy ogólnej i sytuacji objętych odesłaniami dla instytutów. | Zaznacz, że kan. 750 §1 zachowuje kan. 472, 537 i 560 §1. Nie rozstrzygaj szczególnego przypadku bez ustalenia podstawy. |
+
+**Ćwiczenie:** [karty (CSV)](assets/02_07_karta_wydawania_pism.csv). W każdym przypadku wskaż, czy brak dotyczy uprawnienia do wystawienia pisma, warunku jego wydania czy podstawy do oceny szczególnego przypadku.
+
+<a id="cceo-adresat-i-trwanie-pism"></a>
+
+### 5.66. Adresat pisma dymisoryjnego a ograniczenie lub odwołanie pisma
+
+[CCEO, kan. 752–753](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Własny biskup eparchialny może kierować pismo do biskupa tego samego Kościoła sui iuris. Skierowanie go do biskupa Kościoła innego niż Kościół kandydata wymaga zezwolenia władz wskazanych w kan. 748 §2. Kan. 753 rozróżnia ograniczenie lub odwołanie pisma przez wystawcę lub jego następcę od samego ustania uprawnienia wystawcy: to ostatnie nie wygasza już udzielonego pisma. Nie wyciągaj z tej normy wniosku o spełnieniu innych wymogów święceń.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| ATP1 | Własny biskup eparchialny chce skierować pismo do biskupa tego samego Kościoła sui iuris w innej eparchii. | Odróżnij adresata pisma z kan. 752 od miejsca celebracji i odrębnej kwestii kan. 749. |
+| ATP2 | Adresat jest biskupem innego Kościoła sui iuris niż kandydat. Pismo zawiera ogólną informację o kwalifikacjach, lecz brak wzmianki o wymaganym zezwoleniu. | Sprawdź zezwolenie władz wskazanych w kan. 748 §2. Dokument o kwalifikacjach nie jest zamiennikiem zezwolenia. |
+| ATP3 | Po wydaniu pisma ustało uprawnienie jego wystawcy. Nie ma informacji o odwołaniu pisma. | Ustanie uprawnienia wystawcy samo nie wygasza pisma. Ustal, czy doszło do ograniczenia lub odwołania przez wystawcę albo następcę. |
+| ATP4 | Następca ograniczył zakres uprzednio wydanego pisma. Prowadzący zajęcia przyjmuje, że ważny jest tylko pierwotny zapis. | Kan. 753 pozwala na ograniczenie lub odwołanie. Czytaj aktualny zakres pisma, nie tylko jego pierwotną treść. |
+
+**Ćwiczenie:** [karty (CSV)](assets/02_07_karta_adresata_i_trwania_pism.csv). Porównaj ATP1 i ATP2, a następnie wskaż różnicę między ATP3 a ATP4. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna dla katolickich Kościołów wschodnich, nie indywidualna decyzja kanoniczna.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -1190,7 +1220,7 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–749 sprawdzono 9 XII 2026.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–753 sprawdzono 9 XII 2026.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.

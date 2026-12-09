@@ -134,6 +134,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.62: Święcenia biskupie: mandat i udział biskupów](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-mandat-i-udzial-biskupow) · [Karty ćwiczeń (CSV)](assets/02_07_karta_mandatu_i_udzialu_biskupow.csv).
 - [Warsztat 5.63: Święcenia diakona i prezbitera: biskup własny a pisma dymisoryjne](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-biskup-wlasny-i-pisma) · [Karty ćwiczeń (CSV)](assets/02_07_karta_biskupa_wlasnego_i_pism.csv).
 - [Warsztat 5.64: Przypisanie do innego Kościoła sui iuris a święcenia w obcej eparchii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-kosciol-a-miejsce-swiecen) · [Karty ćwiczeń (CSV)](assets/02_07_karta_kosciola_i_miejsca_swiecen.csv).
+- [Warsztat 5.65: Kto może wystawić pismo i jakie świadectwa są potrzebne?](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-kto-wydaje-pisma-dymisoryjne) · [Karty WPD (CSV)](assets/02_07_karta_wydawania_pism.csv).
+- [Warsztat 5.66: Adresat pisma i trwanie jego skutków](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-adresat-i-trwanie-pism) · [Karty ATP (CSV)](assets/02_07_karta_adresata_i_trwania_pism.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
