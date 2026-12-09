@@ -29,3 +29,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Uznać że sesja w całości spełniła wszystkie kryteria.#Ocena dotyczy jednego składnika.
 ~Przenieść tę ocenę automatycznie na pletyzmografię.#Kryterium zależy od metody.
 }
+
+::PULMO_4_5_RFM_01::Trzy rozpatrywane wyniki FRC w pletyzmografii to 2,925 l, 3,000 l i 3,075 l. Ile wynosi względny rozstęp i co potwierdza? {
+=5 procent i spełnienie warunku liczbowego, bez rozstrzygania klasy całej sesji.#Rozstęp 0,150 l dzielimy przez średnią 3,000 l.
+~0,150 procent i pełną akceptowalność.#0,150 l jest różnicą w litrach, nie względnym rozstępem.
+~10 procent według progu dla rozcieńczenia helu.#Próg zależy od metody i nie jest wynikiem pomiaru.
+}
+
+::PULMO_4_5_RFM_02::W raporcie MBW jest tylko jeden wynik FRC. Jak opisać porównanie między próbami? {
+=Nie można potwierdzić powtarzalności z jednego odczytu.#Brakuje drugiej obserwacji do porównania.
+~Wynik spełnia próg, bo rozstęp wynosi zero.#Brak serii nie jest dowodem zgodności obserwacji.
+~Przypisać klasę najlepszą na podstawie samego raportu.#Nie oceniono innych kryteriów sesji.
+}

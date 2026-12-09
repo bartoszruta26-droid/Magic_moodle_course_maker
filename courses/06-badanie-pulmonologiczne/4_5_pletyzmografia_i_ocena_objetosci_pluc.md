@@ -56,6 +56,21 @@ Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) be
 
 **Ćwiczenie:** uzupełnij [kartę MPS (CSV)](materialy/4_5_karta_metody_i_powiazania_spirometrii.csv) i rozwiąż dwa nowe pytania w [banku GIFT](question-bank/4_5.gift). W MPS1 i MPS4 nazwij pierwsze pytanie do pracowni. W MPS2 i MPS3 wyjaśnij, dlaczego nie wolno pominąć opisu stabilności. Materiał dotyczy lektury fikcyjnych raportów, nie samodzielnego prowadzenia manewru ani rozpoznania.
 
+<a id="frc-powtarzalnosc-i-metoda"></a>
+
+### 2.3. Powtarzalność FRC: ten sam rachunek, próg zależny od metody
+
+**Cel:** rozpoznaj, czego dotyczy procent w roboczej ocenie jakości pomiaru czynnościowej pojemności zalegającej (FRC). [Standard ERS/ATS z 2023 r., część o odtwarzalności pomiarów i tabele klasyfikacji jakości](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=16) [1] opisuje względny rozstęp: od najwyższej wartości odjąć najniższą, podzielić przez średnią z rozpatrywanych prób i wyrazić w procentach. Najlepszy próg zgodności to nie więcej niż 5% dla pletyzmografii, a nie więcej niż 10% dla MBW i rozcieńczenia helu. Pracownia ustala, które próby są akceptowalne lub użyteczne według kryteriów danej metody. W kartach z trzema liczbami przyjęto te pomiary jako materiał do rachunku; nie uczy to pomijania prób, by zmieścić się w progu.
+
+| Karta | Metoda | Fikcyjne FRC (l) | Względny rozstęp | Granica wniosku |
+|---|---|---|---|---|
+| RFM1 | Pletyzmografia | 2,925 / 3,000 / 3,075 | 5,00% | Na granicy 5%. Spełniono analizowane kryterium liczbowe, nie potwierdzono klasy całej sesji. |
+| RFM2 | Pletyzmografia | 2,900 / 3,000 / 3,100 | 6,67% | Powyżej 5%. Nie stosuj progu 10% tylko dlatego, że wszystkie wartości dotyczą FRC. |
+| RFM3 | Rozcieńczenie helu | 2,850 / 3,000 / 3,150 | 10,00% | Na granicy 10% dla tej metody. Nie interpretuj wyniku jako porównania z wartością należną. |
+| RFM4 | Wielooddechowe wypłukiwanie gazu (MBW) | 3,000 (jeden pomiar) | Nie oblicza się | Pojedynczy pomiar nie wykazuje zgodności między próbami; nie wpisuj 0% jako dowodu powtarzalności. |
+
+**Ćwiczenie:** [karta RFM (CSV)](materialy/4_5_karta_powtarzalnosci_frc.csv). W RFM1 oblicz (3,075 − 2,925)/3,000 × 100 = 5,00%. W RFM2 nie podejmuj decyzji na podstawie różnicy w litrach ani zaokrąglonej liczby. W RFM4 zapisz, dlaczego jeden odczyt nie jest serią. Progi dotyczą jakości technicznej, nie rozpoznania ani zmiany między wizytami. Stanowisko międzynarodowe odczytano 9 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.

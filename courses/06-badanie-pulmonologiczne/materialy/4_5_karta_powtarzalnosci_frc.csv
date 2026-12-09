@@ -1,0 +1,5 @@
+id;metoda;frc_l;rozstep_wzgledny;klucz
+"RFM1";"Pletyzmografia";"2,925 / 3,000 / 3,075";"5,00%";"Na granicy 5%. Spełniono analizowane kryterium liczbowe, nie potwierdzono klasy całej sesji."
+"RFM2";"Pletyzmografia";"2,900 / 3,000 / 3,100";"6,67%";"Powyżej 5%. Nie stosuj progu 10% tylko dlatego, że wszystkie wartości dotyczą FRC."
+"RFM3";"Rozcieńczenie helu";"2,850 / 3,000 / 3,150";"10,00%";"Na granicy 10% dla tej metody. Nie interpretuj wyniku jako porównania z wartością należną."
+"RFM4";"Wielooddechowe wypłukiwanie gazu (MBW)";"3,000 (jeden pomiar)";"Nie oblicza się";"Pojedynczy pomiar nie wykazuje zgodności między próbami; nie wpisuj 0% jako dowodu powtarzalności."
