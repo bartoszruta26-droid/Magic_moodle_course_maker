@@ -426,6 +426,40 @@ MBW łączy informację o przepływie z informacją o stężeniu znacznika. Stan
 
 1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Equipment](https://publications.ersnet.org/content/erj/62/4/2201519.full). Odczyt 9 XII 2026.
 
+<a id="frc-mbw-blad-stezenia-wzgledny"></a>
+
+### 2.25. MBW: dokładność stężenia przy początku i przy końcu to dwie kontrole
+
+W standardzie ERS/ATS dokładność stężenia końcowowydechowego znacznika odnosi się do wartości odniesienia: do 1% względnie dla stężenia początkowego i do 5% względnie dla stężenia przy warunku końca. Przy 80% N₂ pierwszy limit oznacza 0,8 punktu procentowego, a przy 2% N₂ drugi oznacza 0,1 punktu procentowego. To wymagania dla pomiaru sygnału, nie dowód, że manewr właściwie zakończono.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| BSM1 | Dla odniesienia 80% N₂ wskazanie w próbie aparaturowej wyniosło 79,3%. | Różnica 0,7 punktu procentowego mieści się w granicy 0,8 dla tej wartości odniesienia. |
+| BSM2 | Dla odniesienia 2% N₂ wskazanie wyniosło 2,12%. | Różnica 0,12 punktu procentowego przekracza granicę 0,1. Nie stosuj limitu z wyższego stężenia. |
+| BSM3 | Sprawdzono tylko punkt 80% N₂ i spełniono jego warunek. | Niska część zakresu nie została zweryfikowana; bez osobnej obserwacji nie podawaj wyniku tej kontroli. |
+| BSM4 | Pośredni odczyt N₂ obliczono z sygnałów O₂ i CO₂, ale podano wyłącznie ich indywidualne dokładności. | Nie traktuj oddzielnych certyfikatów jako dowodu dokładności wyliczanego N₂. Potrzebny jest wynik dla tego sygnału. |
+
+**Ćwiczenie:** [karta BSM (CSV)](materialy/4_5_karta_blad_stezenia_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). Przykłady uczą odczytu dokumentacji aparaturowej, nie kwalifikacji do badania.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Equipment](https://publications.ersnet.org/content/erj/62/4/2201519). Odczyt 9 XII 2026.
+
+<a id="frc-mbw-odpowiedz-a-probkowanie"></a>
+
+### 2.26. MBW: czas odpowiedzi analizatora to nie liczba próbek na sekundę
+
+ERS/ATS zaleca czas narastania analizatora poniżej 100 ms do 90% stężenia docelowego oraz próbkowanie co najmniej 100 Hz na kanał przepływu i stężenia. Pierwsza wartość opisuje odpowiedź na zmianę stężenia, druga częstotliwość rejestrowania sygnałów. Samo gęste próbkowanie nie skraca odpowiedzi czujnika i nie zastępuje odrębnej kontroli synchronizacji.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| OPK1 | Odpowiedź do 90% trwa 80 ms. Kanał gazowy próbkowany jest przy 120 Hz, a przepływ przy 80 Hz. | Odpowiedź spełnia opisany próg, ale nie każdy kanał spełnia minimum próbkowania. |
+| OPK2 | Oba kanały mają 100 Hz, czas odpowiedzi do 90% wynosi 120 ms. | Spełniono minimum częstotliwości obu kanałów, nie zalecenie dotyczące odpowiedzi analizatora. |
+| OPK3 | Raport podaje 100 ms do 90%, a w opisie zmieniono zapis „poniżej” na „nie więcej niż”. | Przytocz dokładnie zalecenie z granicą ostrą. Nie traktuj 100 ms jako wyniku poniżej 100 ms. |
+| OPK4 | Znamy częstotliwość obu kanałów, ale czas odpowiedzi podano bez określenia, czy chodzi o osiągnięcie 90%. | Brakuje podstawy do porównania tego czasu z wartością odniesienia w zaleceniu. |
+
+**Ćwiczenie:** [karta OPK (CSV)](materialy/4_5_karta_odpowiedz_probkowanie_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). Przykłady uczą odczytu dokumentacji aparaturowej, nie kwalifikacji do badania.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Equipment](https://publications.ersnet.org/content/erj/62/4/2201519). Odczyt 9 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.

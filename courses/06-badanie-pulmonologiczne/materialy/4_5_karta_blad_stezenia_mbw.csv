@@ -1,0 +1,5 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"BSM1","Dla odniesienia 80% N₂ wskazanie w próbie aparaturowej wyniosło 79,3%.","Różnica 0,7 punktu procentowego mieści się w granicy 0,8 dla tej wartości odniesienia."
+"BSM2","Dla odniesienia 2% N₂ wskazanie wyniosło 2,12%.","Różnica 0,12 punktu procentowego przekracza granicę 0,1. Nie stosuj limitu z wyższego stężenia."
+"BSM3","Sprawdzono tylko punkt 80% N₂ i spełniono jego warunek.","Niska część zakresu nie została zweryfikowana; bez osobnej obserwacji nie podawaj wyniku tej kontroli."
+"BSM4","Pośredni odczyt N₂ obliczono z sygnałów O₂ i CO₂, ale podano wyłącznie ich indywidualne dokładności.","Nie traktuj oddzielnych certyfikatów jako dowodu dokładności wyliczanego N₂. Potrzebny jest wynik dla tego sygnału."

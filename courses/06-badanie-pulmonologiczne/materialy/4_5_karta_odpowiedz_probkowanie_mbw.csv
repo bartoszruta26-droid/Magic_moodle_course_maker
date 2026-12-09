@@ -1,0 +1,5 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"OPK1","Odpowiedź do 90% trwa 80 ms. Kanał gazowy próbkowany jest przy 120 Hz, a przepływ przy 80 Hz.","Odpowiedź spełnia opisany próg, ale nie każdy kanał spełnia minimum próbkowania."
+"OPK2","Oba kanały mają 100 Hz, czas odpowiedzi do 90% wynosi 120 ms.","Spełniono minimum częstotliwości obu kanałów, nie zalecenie dotyczące odpowiedzi analizatora."
+"OPK3","Raport podaje 100 ms do 90%, a w opisie zmieniono zapis „poniżej” na „nie więcej niż”.","Przytocz dokładnie zalecenie z granicą ostrą. Nie traktuj 100 ms jako wyniku poniżej 100 ms."
+"OPK4","Znamy częstotliwość obu kanałów, ale czas odpowiedzi podano bez określenia, czy chodzi o osiągnięcie 90%.","Brakuje podstawy do porównania tego czasu z wartością odniesienia w zaleceniu."

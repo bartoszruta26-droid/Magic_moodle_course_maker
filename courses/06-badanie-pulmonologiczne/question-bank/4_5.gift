@@ -317,3 +317,27 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Pełna synchronizacja.#Nie sprawdzono jej.
 ~Brak wszystkich kontroli aparatury.#Dwie kontrole wykonano.
 }
+
+::PUL45_BSM1:: Dla stężenia odniesienia 2% N₂ limit podano jako 5% względnie. Ile to punktów procentowych? {
+=0,1 punktu procentowego.#Pięć procent z dwóch procent wynosi 0,1 punktu procentowego.
+~5 punktów procentowych.#To myli błąd względny z bezwzględnym.
+~0,8 punktu procentowego.#Ten przykład dotyczy innego stężenia odniesienia.
+}
+
+::PUL45_BSM2:: Czy pozytywna kontrola dokładności przy wysokim stężeniu rozstrzyga kontrolę na niskim stężeniu? {
+=Nie, potrzebny jest odrębny dowód.#Różne punkty mają osobne granice względem odniesienia.
+~Tak, każda granica jest taka sama.#Odniesienia i względne granice są różne.
+~Oznacza, że manewr pacjenta na pewno dobiegł końca.#Kontrola aparatury nie dowodzi przebiegu manewru.
+}
+
+::PUL45_OPK1:: Oba kanały mają 100 Hz, ale analizator osiąga 90% w 120 ms. Który warunek nie został spełniony? {
+=Warunek czasu odpowiedzi.#120 ms nie jest poniżej 100 ms.
+~Warunek częstotliwości obu kanałów.#100 Hz to podane minimum.
+~Żaden, ponieważ 100 Hz zastępuje pomiar odpowiedzi.#To odrębne właściwości.
+}
+
+::PUL45_OPK2:: Kanał gazowy ma 120 Hz, a przepływ 80 Hz. Jak odczytać wymaganie próbkowania? {
+=Kanał przepływu nie osiąga minimum.#Minimum dotyczy każdego kanału oddzielnie.
+~Łącznie 200 Hz, więc oba kanały spełniają warunek.#Nie sumuje się kanałów do tego celu.
+~Na tej podstawie potwierdzono poprawną synchronizację.#Nie mierzono względnego przesunięcia sygnałów.
+}
