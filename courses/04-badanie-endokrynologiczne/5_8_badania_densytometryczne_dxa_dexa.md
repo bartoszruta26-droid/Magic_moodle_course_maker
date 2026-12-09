@@ -1150,6 +1150,22 @@ Są to wartości referencyjne ISCD do oceny jakości, a nie uniwersalne parametr
 
 **Ćwiczenie:** [karta KRT (CSV)](assets/5_8_karta_dxa_rozne_technologie.csv). Wyjaśnij różnicę między dwoma ograniczeniami czasu w KRT3 i wskaż, dlaczego samo dostarczenie jednego progu LSC nie wystarcza w KRT4 i KRT5. Stanowiska ISCD sprawdzono 9 XII 2026. To odczyt dokumentacji na danych fikcyjnych, nie instrukcja wykonywania ekspozycji ani indywidualna decyzja kliniczna.
 
+<a id="dxa-dodana-flota-i-lsc"></a>
+
+### 15.6. Skanery tej samej technologii w jednej pracowni i w różnych lokalizacjach
+
+[ISCD, stanowiska dla dorosłych z 2023 r., „Cross-Calibration of DXA: Adding Hardware or Systems” i „BMD Comparison Between Facilities”](https://iscd.org/official-positions-2023/) odróżnia kalibrację między skanerami od oszacowania precyzji operatorów. Przy rozbudowie floty skanerów tej samej technologii, po odpowiedniej kalibracji krzyżowej, wspólny budynek lub kampus i ten sam zespół techników pozwalają użyć LSC aparatu indeksowego do porównania między skanerami. Jeśli placówki są odległe albo różnią się technikami lub badaną populacją, potrzebna jest ocena precyzji w każdej lokalizacji. Stanowisko dopuszcza wówczas wyznaczenie wspólnej wartości LSC z indywidualnych ocen zgodnie z zasadami ISCD; nie polega to na wybraniu najniższej wartości. Brak kalibracji krzyżowej wyklucza ilościowe raportowanie zmiany BMD między tymi aparatami, nawet jeśli każdy aparat ma własny próg.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+|---|---|---|
+| LMP1 | Dodano skaner tego samego modelu na tym samym kampusie; oba obsługuje ten sam zespół. Udokumentowano kalibrację krzyżową oraz LSC skanera indeksowego dla badanego miejsca. | Sprawdź wymienione warunki i zakres kalibracji. W opisanym układzie ISCD dopuszcza użycie LSC aparatu indeksowego do porównań między skanerami. |
+| LMP2 | Skanery są w tym samym budynku, ale obsługują je różni technicy. Istnieje wpis o kalibracji krzyżowej, lecz brakuje oceny precyzji jednego zespołu. | Wspólny budynek nie zastępuje wymogu dotyczącego zespołu. Ustal brakujące oceny precyzji i właściwą podstawę LSC, zamiast przyjmować próg indeksowy. |
+| LMP3 | Identyczne skanery są w dwóch odległych placówkach. Dokumenty potwierdzają tylko model urządzeń i coroczny serwis. | Nie używaj LSC do ilościowego porównania między tymi urządzeniami bez kalibracji krzyżowej. Wspólny model i serwis nie są jej dowodem. |
+| LMP4 | Sieć dostarczyła kalibrację i indywidualne oceny precyzji we wszystkich placówkach. W raporcie wybrano wyłącznie najlepszy próg jednego technika, bez uzasadnienia. | Sprawdź zasady agregacji ocen i zakres porównania; nie uznawaj najniższego progu za domyślną wartość dla wszystkich skanerów. |
+| LMP5 | Po przeniesieniu obserwacji do nieskalibrowanego krzyżowo aparatu z własnym LSC w podsumowaniu pozostawiono procentową zmianę od wyniku z poprzedniego aparatu. | Oznacz, że brak podstawy do ilościowego porównania wstecz. Wynik na nowym aparacie może być nowym punktem odniesienia, nie dowodem zmiany ani jej braku. |
+
+**Ćwiczenie:** [karta LMP (CSV)](assets/5_8_karta_dxa_lsc_miedzy_placowkami.csv). W LMP2 i LMP3 wskaż oddzielnie brak dotyczący oceny precyzji i brak dotyczący porównywalności urządzeń. W LMP5 zaproponuj zapis, który nie sugeruje poprawy, pogorszenia ani stabilności między nieporównywalnymi pomiarami. Stanowiska ISCD sprawdzono 9 XII 2026. Dane fikcyjne; nie jest to indywidualne zalecenie ani instrukcja ekspozycji.
+
 ---
 
 ## 16. Interpretacja wyniku – praktyczny algorytm
