@@ -1623,3 +1623,31 @@ def test_import_uses_same_outline_snapshot_for_parse_and_output(tmp_path, monkey
     assert (new_destination / "course.md").read_bytes() == updated
     assert retry["sections"][0]["title"] == "Drugi zapis"
     assert retry["activities"][0]["title"] == "Inna lekcja"
+
+
+@pytest.mark.parametrize("blank", ["\u00a0", "&nbsp;", "&#160;"])
+def test_nonbreaking_space_in_fragment_anchor_is_not_a_visible_label(tmp_path, blank):
+    source = _source_tree(tmp_path)
+    outline = (
+        f'## <a id="modul">{blank}</a> Moduł 1. Wstęp\n\n'
+        f'### 1.1. <a id="punkt">{blank}</a> Praktyka\n'
+    )
+    source.write_text(outline, encoding="utf-8")
+    (module,) = parse_outline(source)
+    (topic,) = module.topics
+    assert (module.number, module.title) == (1, "Wstęp")
+    assert (topic.number, topic.title, topic.source.name) == ("1.1", "Praktyka", "1_1_anatomia.md")
+    lesson = f'# Lekcja\n\n## <a id="punkt">{blank}</a> Praktyka\n\nTreść.\n'
+    chapters = split_markdown_chapters(lesson, "Lekcja")
+    assert chapters[1][0] == "Praktyka"
+    assert "".join(body for _, body, _ in chapters) == lesson
+
+
+def test_nonbreaking_space_fragment_alone_fails_before_output(tmp_path):
+    source = _source_tree(tmp_path)
+    source.write_text('## Moduł 1. Wstęp\n\n### 1.1. <a id="punkt">&nbsp;</a>\n',
+                      encoding="utf-8")
+    target = tmp_path / "output"
+    with pytest.raises(MarkdownImportError, match=r"Wiersz 3: temat 1[.]1 nie ma tytułu"):
+        import_markdown_course(source, target)
+    assert not target.exists()

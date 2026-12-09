@@ -98,7 +98,8 @@ def _without_empty_anchors(children: tuple[Token, ...]) -> Iterator[Token]:
             while (
                 end < len(children)
                 and children[end].type == "text"
-                and not children[end].content.strip(" \t")
+                # Markdown decodes &nbsp; and numeric entities into text tokens.
+                and not children[end].content.strip(" \t\u00a0")
             ):
                 end += 1
             if (
