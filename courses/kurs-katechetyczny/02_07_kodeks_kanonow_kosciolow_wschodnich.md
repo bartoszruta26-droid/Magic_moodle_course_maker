@@ -1630,6 +1630,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty NIW (CSV)](assets/02_07_karta_nieplodnosc_i_wezel.csv). Zaznacz właściwą normę i granicę wniosku. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie.
 
+<a id="cceo-chrzest-dowod-a-domniemanie"></a>
+
+### 5.95. Brak ustalonego chrztu a pewność co do jego nieprzyjęcia
+
+[CCEO, kan. 803 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. W ocenie małżeństwa objętego wschodnim prawem katolickim odróżnij stwierdzony brak chrztu drugiej strony od wątpliwości co do chrztu w chwili celebracji. Dla sytuacji opisanej w §2 (chrzest wątpliwy lub strona w chwili celebracji powszechnie uważana za ochrzczoną) działa domniemanie ważności z kan. 779, dopóki nie ustali się z pewnością chrztu jednej i braku chrztu drugiej strony. §3 odsyła do kan. 814 w sprawie warunków dyspensy. To nie jest zgoda domyślna ani reguła dla każdej pary poza zakresem CCEO.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| CSN1 | Nie odnaleziono metryki, a inne informacje pozostają niejednoznaczne. | Brak dokumentu nie dowodzi braku chrztu. Rozdziel braki w aktach od ustaleń faktycznych. |
+| CSN2 | W fikcyjnych aktach strona w chwili celebracji powszechnie uchodziła za ochrzczoną. | Odczytaj §2 wraz z kan. 779. Nie zastępuj domniemania prywatnym osądem. |
+| CSN3 | W materiale szkoleniowym pewny chrzest jednej strony i pewny brak chrztu drugiej strony są ustalone. | Rozpoznaj odrębne pytanie o przeszkodę i status ewentualnej dyspensy. Nie uznawaj jej bez dowodu. |
+| CSN4 | Dokumentacja opisuje dwie osoby ochrzczone, należące do różnych wspólnot. | Nie nazywaj tej różnicy brakiem chrztu. Ustal odrębne przepisy właściwe dla sytuacji. |
+
+**Ćwiczenie:** [karty CSN (CSV)](assets/02_07_karta_chrzest_i_domniemanie.csv). Odczyt łacińskiego źródła: 10 XII 2026 czasu polskiego. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie.
+
+<a id="cceo-swiecenia-slub-a-wolnosc"></a>
+
+### 5.96. Święcenia, publiczny ślub wieczysty i niezależna ocena wolności
+
+[CCEO, kan. 804–806](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 804 dotyczy przyjętych święceń, a kan. 805 publicznego wieczystego ślubu czystości złożonego w instytucie zakonnym. Nie zastępuj tych przesłanek samym przygotowaniem do święceń czy prywatną obietnicą. Kan. 806 odrębnie odnosi się do osoby uprowadzonej lub zatrzymanej z zamiarem zawarcia z nią małżeństwa. Tekst wymaga późniejszego oddzielenia tej osoby od sprawcy, bezpiecznego i wolnego miejsca oraz jej własnego swobodnego wyboru. Nie ćwicz odtwarzania przemocy, a w realnej sprawie nie wnioskuj o wolności z podpisu czy z samej zmiany miejsca.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| SSW1 | Osoba jest w formacji, ale w symulacji nie przyjęła święceń. | Etapu przygotowania nie utożsamiaj ze stanem wskazanym w kan. 804. |
+| SSW2 | Opis wspomina tymczasowe zobowiązanie albo prywatną obietnicę. | Nie przypisuj im automatycznie skutku kan. 805. Odczytaj wszystkie cechy normy. |
+| SSW3 | Fikcyjne akta potwierdzają publiczny wieczysty ślub czystości w instytucie zakonnym. | Rozpoznaj przesłankę kan. 805. Nie zastępuj jej pytaniem o przyjęcie święceń. |
+| SSW4 | Fikcyjna notatka podaje przeniesienie osoby do innego miejsca, ale nie ustala bezpieczeństwa ani swobody jej wyboru. | Nie uznawaj zwolnienia przeszkody na podstawie zmiany miejsca. Nie rozstrzygaj konkretnej sprawy bez właściwej oceny. |
+
+**Ćwiczenie:** [karty SSW (CSV)](assets/02_07_karta_swiecenia_slub_wolnosc.csv). Odczyt łacińskiego źródła: 10 XII 2026 czasu polskiego. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
