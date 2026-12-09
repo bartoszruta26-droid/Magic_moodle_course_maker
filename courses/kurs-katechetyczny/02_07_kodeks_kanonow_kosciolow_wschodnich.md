@@ -1390,6 +1390,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty SZP (CSV)](assets/02_07_karta_swiadectwa_i_powiadomienia.csv). Wskaż, o jakiej czynności i o jakim dowodzie mowa. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład, wzór świadectwa ani rozstrzygnięcie sprawy.
 
+<a id="cceo-przymierze-i-rowne-obowiazki"></a>
+
+### 5.79. Przymierze, sakrament i wzajemne obowiązki
+
+[CCEO, kan. 776–777](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 776 §1 opisuje małżeństwo jako przymierze oparte na osobistej, nieodwołalnej zgodzie, tworzące wspólnotę całego życia. Wskazuje na dobro małżonków oraz zrodzenie i wychowanie potomstwa jako ukierunkowanie przymierza. Według §2 ważne małżeństwo między ochrzczonymi jest z tej racji sakramentem; przepis nie pozwala zastąpić badania ważności samą informacją o chrzcie. §3 wymienia jedność i nierozerwalność, a kan. 777 mówi o równych prawach i obowiązkach małżonków w tym, co należy do wspólnoty życia małżeńskiego.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| PRO1 | Ktoś twierdzi, że wystarczy wiedzieć, iż obie strony są ochrzczone, aby orzec ważność każdego zawartego przez nie związku. | Kan. 776 §2 zakłada ważność. Dane o chrzcie nie rozstrzygają pozostałych przesłanek. |
+| PRO2 | W fikcyjnej rozmowie uczestnik uznaje wychowanie potomstwa za jedyne ukierunkowanie przymierza. | Przepis obejmuje też dobro małżonków. Nie zamieniaj opisu ukierunkowania w ocenę konkretnej osoby lub pary. |
+| PRO3 | Karta kursu umieszcza jedność i nierozerwalność jako dwie zupełnie opcjonalne preferencje. | W kan. 776 §3 są istotnymi przymiotami małżeństwa, nie katalogiem dodatkowych preferencji. |
+| PRO4 | Scenka opisuje jednego małżonka jako jedynego posiadacza praw w całej wspólnocie życia. | Kan. 777 wskazuje równe prawa i obowiązki w sprawach tej wspólnoty; nie rozstrzyga tu podziału obowiązków w konkretnej rodzinie. |
+
+**Ćwiczenie:** [karty PRO (CSV)](assets/02_07_karta_przymierze_i_rowne_obowiazki.csv). Zapisz, jakie pytanie rozstrzyga dany przepis, a jakiej odpowiedzi nie daje. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
+<a id="cceo-dopuszczalnosc-i-przychylnosc-prawa"></a>
+
+### 5.80. Dopuszczalność zawarcia a domniemanie ważności
+
+[CCEO, kan. 778–779](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 778 podaje zasadę ogólną: mogą zawrzeć małżeństwo ci, którym prawo tego nie zabrania. Kan. 779 dotyczy innego pytania: w razie wątpliwości co do już zawartego małżeństwa należy opowiadać się za jego ważnością, dopóki nie zostanie wykazane coś przeciwnego. Nie jest to dowód, że w danym przypadku dopełniono wszystkich wymogów, ani zwolnienie ze sprawdzenia przeszkód przed zawarciem małżeństwa.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| DDM1 | Przed celebracją prowadzący zastępuje sprawdzenie okoliczności cytatem o domniemaniu ważności. | Rozdziel sprawdzenie przed celebracją od oceny już zawartego związku. Kan. 779 nie zastępuje pierwszego. |
+| DDM2 | Po celebracji pojawia się niesprawdzona relacja o przeszkodzie. | Odróżnij wątpliwość od dowodu. Sama relacja nie pozwala ogłosić nieważności. |
+| DDM3 | Ktoś interpretuje kan. 778 jako prawo do zawarcia małżeństwa mimo zakazu wynikającego z prawa. | Zasada ma w przepisie warunek: dotyczy osób, których prawo nie wyłącza. |
+| DDM4 | Uczestnik twierdzi, że według kan. 779 żaden przeciwny dowód nie może wpłynąć na ocenę. | Przepis obowiązuje w razie wątpliwości, dopóki nie udowodniono przeciwieństwa. Nie przesądza wyniku sprawy. |
+
+**Ćwiczenie:** [karty DDM (CSV)](assets/02_07_karta_dopuszczalnosc_i_domniemanie.csv). Zapisz, jakie pytanie rozstrzyga dany przepis, a jakiej odpowiedzi nie daje. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.

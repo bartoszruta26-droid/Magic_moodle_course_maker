@@ -148,6 +148,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.76: Podanie imion, dochodzenie i przygotowanie duchowe](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-podanie-imion-i-przygotowanie) · [Karty PID (CSV)](assets/02_07_karta_podania_imion_i_przygotowania.csv).
 - [Warsztat 5.77: Celebracja święceń a wpis po jej dokonaniu](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-czas-i-wpis-swiecen) · [Karty CWS (CSV)](assets/02_07_karta_celebracji_i_wpisu.csv).
 - [Warsztat 5.78: Świadectwo święceń i zawiadomienie parafii chrztu](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-swiadectwo-i-powiadomienie) · [Karty SZP (CSV)](assets/02_07_karta_swiadectwa_i_powiadomienia.csv).
+- [Warsztat 5.79: Przymierze, sakrament i wzajemne obowiązki](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-przymierze-i-rowne-obowiazki) · [Karty PRO (CSV)](assets/02_07_karta_przymierze_i_rowne_obowiazki.csv).
+- [Warsztat 5.80: Dopuszczalność zawarcia a domniemanie ważności](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-dopuszczalnosc-i-przychylnosc-prawa) · [Karty DDM (CSV)](assets/02_07_karta_dopuszczalnosc_i_domniemanie.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
