@@ -1,0 +1,7 @@
+id,sytuacja,klucz
+"MSW1","Raport podaje jedynie, że nie wykonano metaanalizy.","Metoda zastępcza i jej uzasadnienie nie są opisane."
+"MSW2","Raport pokazuje medianę różnic średnich dla wyniku A. Dla B wylicza tylko kierunki zgodnie z opisanym kryterium.","Zapisz dwie metody i dwa zakresy wnioskowania. Nie przypisuj wynikom tej samej miary."
+"MSW3","W części metod wymieniono wykres, a nie podano sposobu tworzenia podsumowania.","Wykres opisuje prezentację. Nie wnioskuj z niego o wykonaniu syntezy statystycznej."
+"MSW4","Dla wyniku A część badań podała tylko kierunek, dlatego autorzy opisali sposób jego klasyfikacji.","Uzasadnienie wynika z dostępności danych. Nie odtwarzaj z kierunków łącznej wielkości efektu."
+"MSW5","Autorzy przedstawili medianę oszacowań i nazwali ją średnią ważoną uczestnikami.","Mediana oszacowań badań nie jest średnią ważoną uczestnikami. Zgłoś rozbieżność nazwy z operacją."
+"MSW6","Porównania dało się opisać osobno, lecz raport nie podaje, jak potraktowano dwa wyniki pochodzące z jednego badania.","Nie zgaduj reguły wyboru ani nie traktuj powtórzonych obserwacji jako niezależnych."

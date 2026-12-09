@@ -1540,6 +1540,40 @@ W zestawieniu kierunków z góry ustal, który wynik i moment pomiaru odpowiadaj
 
 **Ćwiczenie:** [karta GSP (CSV)](media/1_7_karta_grup_i_zmian_swim.csv). W GSP2 powiedz, które pierwotne pytanie pozostaje bez odpowiedzi. Porównaj GSP3 i GSP4: etykieta jest inną zmianą niż granica między grupami. Źródło odczytano 9 XII 2026. Te przykłady nie dają podstaw do wnioskowania o skuteczności ani bezpieczeństwie interwencji.
 
+<a id="swim-metoda-dla-wyniku"></a>
+
+### 1.7.49.27. Metoda syntezy ma odpowiadać na pytanie o konkretny wynik
+
+[Pozycja 3 SWiM](https://pmc.ncbi.nlm.nih.gov/articles/PMC7190266/) dotyczy opisu i uzasadnienia sposobu syntezy dla każdego wyniku, gdy metaanalizy oszacowań efektu nie można wykonać. Zapis „bez metaanalizy” określa, czego nie zrobiono, a „opisowo” samo w sobie nie identyfikuje czynności. Na podstawie raportu wskaż wynik, użyte dane, operację, powód jej wyboru i pytanie, na które pozwala odpowiedzieć. Jedna metoda przy wyniku A nie przesądza, że zastosowano ją również przy wyniku B.
+
+| ID | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| MSW1 | Raport podaje jedynie, że nie wykonano metaanalizy. | Metoda zastępcza i jej uzasadnienie nie są opisane. |
+| MSW2 | Raport pokazuje medianę różnic średnich dla wyniku A. Dla B wylicza tylko kierunki zgodnie z opisanym kryterium. | Zapisz dwie metody i dwa zakresy wnioskowania. Nie przypisuj wynikom tej samej miary. |
+| MSW3 | W części metod wymieniono wykres, a nie podano sposobu tworzenia podsumowania. | Wykres opisuje prezentację. Nie wnioskuj z niego o wykonaniu syntezy statystycznej. |
+| MSW4 | Dla wyniku A część badań podała tylko kierunek, dlatego autorzy opisali sposób jego klasyfikacji. | Uzasadnienie wynika z dostępności danych. Nie odtwarzaj z kierunków łącznej wielkości efektu. |
+| MSW5 | Autorzy przedstawili medianę oszacowań i nazwali ją średnią ważoną uczestnikami. | Mediana oszacowań badań nie jest średnią ważoną uczestnikami. Zgłoś rozbieżność nazwy z operacją. |
+| MSW6 | Porównania dało się opisać osobno, lecz raport nie podaje, jak potraktowano dwa wyniki pochodzące z jednego badania. | Nie zgaduj reguły wyboru ani nie traktuj powtórzonych obserwacji jako niezależnych. |
+
+**Ćwiczenie:** [karta (CSV)](media/1_7_karta_metody_swim.csv). Zapisz osobno informację podaną w raporcie i pytanie, na które raport nie odpowiada. Źródło odczytano 9 XII 2026. Scenariusze dotyczą odczytu metody i nie są zaleceniami klinicznymi.
+
+<a id="swim-procedura-oceny-pewnosci"></a>
+
+### 1.7.49.28. Ocena pewności: metoda, wynik i uzasadnienie to trzy informacje
+
+[Pozycja 6 SWiM](https://pmc.ncbi.nlm.nih.gov/articles/PMC7190266/) dotyczy metod oceny pewności ustaleń syntezy. Pozycja 8 rozróżnia raportowanie ustaleń i pewności dla konkretnych porównań i wyników. Odczytując przegląd, rozdziel nazwę narzędzia lub procedury, wynik oceny oraz podane uzasadnienie. Brak opisu metody nie oznacza sam przez się, że jej nie użyto; oznacza, że opis nie pozwala ustalić, jak powstała ocena. Brak metaanalizy nie jest powodem, by automatycznie przypisać określony poziom pewności.
+
+| ID | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| OPW1 | Przy wyniku A podano «niska pewność», bez informacji, jak ją oceniono. | Odnotuj podany poziom. Metoda oceny pozostaje nieopisana. |
+| OPW2 | W metodach opisano ocenę pewności, lecz przy wyniku B jej nie podano. | Nie przenoś oceny z innego wyniku. Procedura i rezultat oceny to różne informacje. |
+| OPW3 | Wynik A oceniono z uzasadnieniem dotyczącym nieprecyzyjności, ale w streszczeniu widnieje tylko poziom. | Szukaj uzasadnienia przy wyniku, nie domyślaj się go z samej etykiety. |
+| OPW4 | Raport podaje ocenę ryzyka błędu trzech badań, nie opisuje jednak oceny pewności ustaleń syntezy. | Ocena poszczególnych badań może zasilać procedurę, ale jej nie zastępuje. |
+| OPW5 | Dwa wyniki pochodzą z tej samej grupy badań. Dla jednego zgłaszano duże braki danych, dla drugiego nie. | Wspólna lista badań nie przesądza o wspólnej ocenie ani o jej uzasadnieniu. |
+| OPW6 | Raport nie wykonał metaanalizy. Recenzent chce wyłącznie na tej podstawie wpisać «bardzo niska pewność». | Najpierw odczytaj metodę i ocenę dla danego ustalenia. Nie przypisuj poziomu mechanicznie. |
+
+**Ćwiczenie:** [karta (CSV)](media/1_7_karta_procedury_pewnosci_swim.csv). Zapisz osobno informację podaną w raporcie i pytanie, na które raport nie odpowiada. Źródło odczytano 9 XII 2026. Scenariusze dotyczą odczytu metody i nie są zaleceniami klinicznymi.
+
 **Źródło metodyczne:** Campbell M, McKenzie JE, Sowden A, Katikireddi SV, Brennan SE, Ellis S, et al. Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline. BMJ. 2020;368:l6890. [doi:10.1136/bmj.l6890](https://www.bmj.com/content/368/bmj.l6890.long). Odczyt 9 XII 2026. Przykłady nie są dowodami skuteczności żadnej metody.
 
 ## 1.7.50. Walidacja kompetencji

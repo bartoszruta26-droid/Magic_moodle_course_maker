@@ -1,0 +1,7 @@
+id,sytuacja,klucz
+"OPW1","Przy wyniku A podano «niska pewność», bez informacji, jak ją oceniono.","Odnotuj podany poziom. Metoda oceny pozostaje nieopisana."
+"OPW2","W metodach opisano ocenę pewności, lecz przy wyniku B jej nie podano.","Nie przenoś oceny z innego wyniku. Procedura i rezultat oceny to różne informacje."
+"OPW3","Wynik A oceniono z uzasadnieniem dotyczącym nieprecyzyjności, ale w streszczeniu widnieje tylko poziom.","Szukaj uzasadnienia przy wyniku, nie domyślaj się go z samej etykiety."
+"OPW4","Raport podaje ocenę ryzyka błędu trzech badań, nie opisuje jednak oceny pewności ustaleń syntezy.","Ocena poszczególnych badań może zasilać procedurę, ale jej nie zastępuje."
+"OPW5","Dwa wyniki pochodzą z tej samej grupy badań. Dla jednego zgłaszano duże braki danych, dla drugiego nie.","Wspólna lista badań nie przesądza o wspólnej ocenie ani o jej uzasadnieniu."
+"OPW6","Raport nie wykonał metaanalizy. Recenzent chce wyłącznie na tej podstawie wpisać «bardzo niska pewność».","Najpierw odczytaj metodę i ocenę dla danego ustalenia. Nie przypisuj poziomu mechanicznie."
