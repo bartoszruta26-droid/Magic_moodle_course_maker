@@ -448,6 +448,40 @@ Poniższa część rozwija ćwiczenie dokumentacyjne, nie dodaje nakazów do zal
 
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenie 1.19.8](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie nie określają uprawnień w Polsce.
 
+<a id="dostep-do-oceny-a-nie-wykluczenie"></a>
+
+### 2.2.25. Trudność udziału nie uzasadnia pominięcia obszaru oceny
+
+NICE NG252, zalecenie 1.8.20, dotyczy całościowej oceny potrzeb rehabilitacyjnych: trudności komunikacyjne, pamięciowe, w uczeniu się lub inne trudności poznawcze nie są podstawą wyłączania osoby z którejś części oceny. W zapisie rozdziel, która dziedzina została oceniona, którą trzeba jeszcze ocenić i co faktycznie utrudniło udział. Niedostępny sposób pytania nie jest dowodem braku potrzeby rehabilitacji w danej dziedzinie.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| DOU1 | Nie omówiono uczestnictwa w pracy, ponieważ osoba komunikuje się wolno. | Oznacz obszar jako nieoceniony. Nie wnioskuj o potrzebach na podstawie tempa odpowiedzi. |
+| DOU2 | Zespół odroczył część spotkania, by zapewnić uzgodniony sposób komunikacji. | Zapisz zakres odroczenia i ustalony następny krok. Nie oznaczaj oceny jako zakończonej. |
+| DOU3 | Osoba potwierdziła wskazaniem, że chce omówić samodzielny dojazd; w rozmowie ustnej nie uzyskano odpowiedzi. | Zapisz odpowiedź i warunki jej uzyskania. Nie przypisuj braku zainteresowania na podstawie próby ustnej. |
+| DOU4 | Oceniono poruszanie w domu, ale nie szkołę ani dojazd. W podsumowaniu jest tylko zdanie o braku problemów poza domem. | Rozdziel wniosek z domu od obszarów nieocenionych. Nie przenoś wyniku między środowiskami. |
+
+**Ćwiczenie:** [karta DOU (CSV)](materialy/16_3_karta_dou.csv). Materiał dydaktyczny, nie indywidualna ocena ani zalecenie.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252; 2025. [Zalecenia 1.8.20–1.8.21](https://www.nice.org.uk/guidance/ng252/chapter/Assessing-rehabilitation-needs-and-goal-setting). Odczyt 9 XII 2026. Wytyczne brytyjskie nie określają uprawnień w Polsce.
+
+<a id="dostosowanie-udzialu-a-pomiar"></a>
+
+### 2.2.26. Dostosowanie udziału nie jest zamiennikiem wyniku testu
+
+NICE NG252, zalecenie 1.8.21, wskazuje na dostosowania umożliwiające udział w rehabilitacji. W ćwiczeniu oznacza to zapis, co zaproponowano i co pomogło osobie uczestniczyć. Jeżeli zmieniono procedurę standaryzowanego testu, opisz odstępstwo i nie opisuj wyniku jako porównywalnego z normami bez podstawy. Dostosowanie udziału, zgłoszona potrzeba i wynik pomiaru to różne informacje.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| DUP1 | W spotkaniu zastosowano krótkie komunikaty i przerwy; osoba wskazała dwa cele. | Odnotuj zastosowane dostosowania i własne cele osoby. Nie wnioskuj o wyniku skali. |
+| DUP2 | W zadaniu standaryzowanym dodano podpowiedzi niewskazane w instrukcji. | Zapisz sposób wykonania i odstępstwo. Nie porównuj wyniku z normą bez podstawy. |
+| DUP3 | Zaproponowano pokazanie odpowiedzi obrazkami, ale materiału nie było na spotkaniu. | Zapisz propozycję, nie jej zastosowanie ani efekt. |
+| DUP4 | Po zmianie pory spotkania osoba dłużej uczestniczyła w rozmowie; pamięci nie sprawdzano. | Zapisz obserwację udziału, jej warunki i ograniczenia. Nie deklaruj poprawy pamięci. |
+
+**Ćwiczenie:** [karta DUP (CSV)](materialy/16_3_karta_dup.csv). Materiał dydaktyczny, nie indywidualna ocena ani zalecenie.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252; 2025. [Zalecenia 1.8.20–1.8.21](https://www.nice.org.uk/guidance/ng252/chapter/Assessing-rehabilitation-needs-and-goal-setting). Odczyt 9 XII 2026. Wytyczne brytyjskie nie określają uprawnień w Polsce.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
