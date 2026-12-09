@@ -120,6 +120,22 @@ Uwaga potrzebna jest do śledzenia rozmowy lub słuchania instrukcji. Prawidłow
 
 **Ćwiczenie:** [karta WCB (CSV)](materialy/16_3_karta_instrukcji_oceny.csv) i [dwa pytania GIFT](question-bank/16_3_instrukcja_oceny.gift). Napisz po jednym zdaniu ogólnego wyjaśnienia dla WCB1 i notatki o zmienionych warunkach dla WCB4. Brytyjskie wytyczne rehabilitacyjne odczytano 9 XII 2026; materiał nie jest diagnozą ani ustaleniem kompetencji zawodowych.
 
+<a id="wynik-oceny-a-cel-codzienny"></a>
+
+#### 2.2.6. Od wyniku próby do rozmowy o ważnym zadaniu codziennym
+
+[NICE NG252, zalecenie 1.18.13](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function) wiąże planowanie rehabilitacji poznawczej z oceną, codziennym funkcjonowaniem, preferencjami osoby, zachowanymi umiejętnościami oraz informacjami od bliskich i opiekunów. W tej stacji dokumentacyjnej oddziel cztery pola: obserwowany wynik, przykład z codziennego życia ze źródłem informacji, priorytet zgłoszony przez samą osobę oraz niewiadomą do dalszego ustalenia. Ukończenie próbki nie oznacza osiągnięcia celu poza gabinetem. Fikcyjne notatki nie są decyzjami o planie rehabilitacji.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+|---|---|---|
+| WCC1 | Osoba poprawnie czyta krótką listę w gabinecie. W domu gubi kolejność czynności podczas przygotowania wyjścia i chce od tego zacząć rozmowę. | Zapisz oddzielnie zachowaną sprawność czytania, zgłoszoną trudność w domu i priorytet osoby. Próba gabinetowa nie rozstrzyga wykonania domowego zadania. |
+| WCC2 | Osoba towarzysząca chce omawiać prowadzenie kalendarza; uczestnik wskazuje samodzielny powrót do zajęć w bibliotece. | Zapisz, kto zgłosił każdy cel. Nie zastępuj głosu osoby relacją bliskiego; uzgodnienie celów pozostaje odrębnym etapem. |
+| WCC3 | W głośnej grupie osoba przerywa zadanie, a w rozmowie indywidualnej samodzielnie opisuje następną czynność. | Odnotuj oba konteksty. Nie uogólniaj wyniku na każde zajęcie grupowe ani na wszystkie zadania indywidualne. |
+| WCC4 | Osoba sama zaczyna korzystać z własnej listy. Gdy układ listy się zmienia, prosi o pomoc i kontynuuje. | Zapisz samodzielnie rozpoczętą strategię i miejsce, gdzie potrzebna jest pomoc. Nie opisuj osoby wyłącznie przez trudność. |
+| WCC5 | Ktoś na podstawie krótkiej próby proponuje gotowy plan, choć nie ustalono codziennej trudności ani preferencji osoby. | Oznacz brakujące dane potrzebne do rozmowy i planowania. Nie wywódź indywidualnych zaleceń z jednego wyniku. |
+
+**Ćwiczenie:** [karta WCC (CSV)](materialy/16_3_karta_celu_codziennego.csv) i [dwa pytania GIFT](question-bank/16_3_cel_codzienny.gift). W WCC2 podpisz źródło każdego celu; w WCC4 zapisz mocną stronę i granicę obserwacji. Brytyjskie wytyczne rehabilitacyjne odczytano 9 XII 2026. Materiał nie jest oceną kliniczną ani określeniem polskich kompetencji zawodowych.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.

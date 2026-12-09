@@ -1,0 +1,11 @@
+::NR16_WCC1::Osoba czyta poprawnie w gabinecie, lecz zgłasza trudność z kolejnością czynności przed wyjściem z domu. Jak to zapisać? {
+=Odrębnie odnotować wynik próby i zgłoszony przykład z domu.#Tak. Są to dwa różne konteksty i źródła danych.
+~Pominąć trudność, bo wynik próby jest poprawny.#Czytanie w gabinecie nie sprawdza wykonania innego zadania w domu.
+~Uznać z samej relacji, że osoba nie potrafi czytać.#Opis nie dotyczy braku umiejętności czytania.
+}
+
+::NR16_WCC2::Bliski podaje inny priorytet niż sama osoba. Jak przygotować notatkę do rozmowy? {
+=Zachować oba cele i wskazać ich źródła, bez zastępowania jednego drugim.#Tak. Obie informacje są przydatne, ale nie są tą samą preferencją.
+~Wpisać cel bliskiego jako wypowiedź osoby badanej.#To zmienia źródło i znaczenie informacji.
+~Uznać, że różnica propozycji oznacza deficyt poznawczy.#Rozbieżność celów nie stanowi rozpoznania.
+}
