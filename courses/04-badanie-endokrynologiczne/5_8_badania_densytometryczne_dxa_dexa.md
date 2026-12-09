@@ -415,6 +415,23 @@ Zacznij od wskazania do kontroli, lokalizacji pomiaru i oceny technicznej porów
 
 [Karta ćwiczeń (CSV)](materialy/5_8_karta_terminu_kontroli_dxa.csv). Źródło odczytano 9 XII 2026. Przykłady nie zawierają danych pacjentów i nie stanowią indywidualnej oceny ani wskazania do badania.
 
+<a id="dxa-pediatryczna-lokalizacja"></a>
+
+### 8.5. Lokalizacja pomiaru i baza referencyjna muszą do siebie pasować
+
+**Cel:** odczytaj raport, nie kwalifikuj dziecka do badania. [Stanowisko ISCD, „DXA Interpretation and Reporting in Children and Adolescents”](https://iscd.org/text-pediatric-positions/) (poz. 2 w bibliografii) wskazuje PA kręgosłupa i TBLH jako preferowane obszary u większości dzieci. Inne lokalizacje mają odrębne warunki przydatności. Bliższy koniec kości udowej może mieć zastosowanie m.in. przy ograniczonym obciążaniu nóg lub potrzebie ciągłości obserwacji w dorosłości; wymagane są odpowiednie dane referencyjne. Jedna trzecia kości promieniowej to odrębny wariant dla chodzących dzieci, gdy innych obszarów nie można zmierzyć i są dane referencyjne. Dalszy odcinek kości udowej w projekcji bocznej (LDF) może być użyteczny u dzieci niechodzących lub gdy trudności techniczne utrudniają pomiar w typowych obszarach. Nie podstawiaj bazy z innego obszaru i nie porównuj różnych lokalizacji tak, jakby stanowiły serię jednego pomiaru. Bezpieczne ułożenie pozostaje osobnym warunkiem.
+
+| Karta | Fikcyjna sytuacja | Klucz dydaktyczny |
+|---|---|---|
+| LPD1 | Raport opisuje PA kręgosłupa i całe ciało z wyłączeniem głowy (TBLH). Skrót notatki zamienia TBLH na całe ciało z głową. | Zachowaj oznaczenie TBLH. Uznanie obszaru za typowy nie uzasadnia zamiany obszaru ani interpretacji wyniku bez danych referencyjnych. |
+| LPD2 | U fikcyjnego nastolatka o ograniczonym obciążaniu nóg pracownia podała ocenialny pomiar bliższego końca kości udowej wraz z pediatryczną bazą dla tego obszaru. | Opisz uzasadnienie i bazę. Pomiary w tej lokalizacji nie są równoznaczne z LDF ani nie dowodzą choroby. |
+| LPD3 | Dziecko chodzi, a typowych obszarów nie można zbadać. Raport dotyczy 1/3 kości promieniowej, ale nie dokumentuje właściwych pediatrycznych danych referencyjnych. | Zapisz ograniczenie. Możliwość użycia tej lokalizacji jest warunkowa; z samego wyniku nie wyprowadzaj klasyfikacji. |
+| LPD4 | U dziecka niechodzącego standardową akwizycję ograniczają artefakty ortopedyczne. Wykonano ocenialny LDF i podano właściwą bazę. | Zachowaj opis lokalizacji, przyczynę zastosowania i ograniczenia. Nie zastępuj nieuzyskanego pomiaru kręgosłupa wynikiem z LDF. |
+| LPD5 | W dokumentacji na początku podano badanie okolicy biodra, a potem LDF. Notatka odejmuje od siebie dwa Z-score. | Nie opisuj różnicy jako zmiany seryjnej: pomiary pochodzą z różnych obszarów. Ustal cel badania i porównywalną serię. |
+| LPD6 | We wniosku wpisano lubiany wariant badania, ale nie można zapewnić bezpiecznego ułożenia do pomiaru. | Wskaż przeszkodę niezależnie od dostępności aparatu i norm. Materiał nie instruuje, jak wymuszać pozycję lub obchodzić warunek bezpieczeństwa. |
+
+[Karta ćwiczeń LPD (CSV)](materialy/5_8_karta_pediatrycznych_lokalizacji_dxa.csv). W LPD2 i LPD4 wskaż różnicę między obszarami kości udowej. W LPD3 oddziel przesłankę wyboru lokalizacji od warunku oceny wyniku. Stanowisko międzynarodowe odczytano 9 XII 2026; materiał nie jest polską normą prawną, indywidualną kwalifikacją ani instruktażem badania.
+
 **Źródło dla §§ 8.2–8.3:** stanowisko [ISCD Pediatric Positions 2019](https://iscd.org/learn/official-positions/pediatric-positions/), część dotycząca interpretacji i raportowania DXA u dzieci i młodzieży (poz. 2 w bibliografii). Jest to międzynarodowe stanowisko techniczne, nie polska norma prawna ani podstawa do indywidualnej diagnozy. Przykłady nie zawierają danych pacjentów.
 
 ---
