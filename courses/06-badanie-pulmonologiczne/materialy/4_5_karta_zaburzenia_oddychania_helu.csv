@@ -1,0 +1,6 @@
+id,sytuacja,klucz
+"KPH1","W trakcie rozcieńczania wystąpił pojedynczy kaszel. Nie ma przecieku, a pozostałe kryteria są spełnione.","Próba może być użyteczna z ostrożnością, lecz kaszel nie pozwala uznać jej za w pełni akceptowalną."
+"KPH2","W trakcie rozcieńczania wystąpił kaszel i udokumentowano przeciek. Końcowy odcinek wygląda płasko.","Przeciek wymusza odrzucenie niezależnie od wyglądu końcowego odcinka."
+"KPH3","Krzywa rozcieńczania jest niejednorodna. Nie wykryto przecieku, warunek końca i pozostałe kryteria spełniono.","Niejednorodność należy opisać; pojedyncza próba może być użyteczna z ostrożnością."
+"KPH4","Po włączeniu do obiegu wystąpiło krótkie wstrzymanie oddechu i nie osiągnięto kryterium końca próby.","Brak przecieku nie usuwa drugiego powodu odrzucenia. Odnotuj niespełnienie kryterium końca."
+"KPH5","Raport wskazuje kaszel i podaje FRC. Nie ma danych pozwalających sprawdzić przeciek.","Nie wpisuj, że przeciek wykluczono. Na podstawie skrótu nie potwierdzisz użyteczności próby."

@@ -214,6 +214,22 @@ Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) be
 
 **Ćwiczenie:** [karta PKH (CSV)](materialy/4_5_karta_przerwy_miedzy_probami_helu.csv) i [bank GIFT](question-bank/4_5.gift). Zamień czasy w PKH1 i PKH2 na sekundy; w PKH3 zapisz, której informacji brakuje. Przykłady uczą odczytu zapisów, nie wykonywania badania. Źródło odczytano 9 XII 2026.
 
+<a id="frc-hel-kaszel-a-przeciek"></a>
+
+### 2.13. Rozcieńczenie helu: kaszel, przeciek i ocena pojedynczej próby
+
+[Tabela 6 standardu ERS/ATS z 2023 r.](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=20) rozróżnia zapis akceptowalny, użyteczny z ostrożnością i odrzucony. Podczas rozcieńczania pojedyncze westchnienie, kaszel lub wstrzymanie oddechu **bez przecieku** nie wykluczają użyteczności, jeśli pozostałe warunki są spełnione. Potwierdzony przeciek lub niespełnienie warunku końca próby są natomiast podstawą odrzucenia. Oceniaj przyczynę i moment zakłócenia osobno; reguła dotyczy rozcieńczania helu, nie jest automatycznie regułą dla wypłukiwania gazu ani oceną całej sesji.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+|---|---|---|
+| KPH1 | W trakcie rozcieńczania wystąpił pojedynczy kaszel. Nie ma przecieku, a pozostałe kryteria są spełnione. | Próba może być użyteczna z ostrożnością, lecz kaszel nie pozwala uznać jej za w pełni akceptowalną. |
+| KPH2 | W trakcie rozcieńczania wystąpił kaszel i udokumentowano przeciek. Końcowy odcinek wygląda płasko. | Przeciek wymusza odrzucenie niezależnie od wyglądu końcowego odcinka. |
+| KPH3 | Krzywa rozcieńczania jest niejednorodna. Nie wykryto przecieku, warunek końca i pozostałe kryteria spełniono. | Niejednorodność należy opisać; pojedyncza próba może być użyteczna z ostrożnością. |
+| KPH4 | Po włączeniu do obiegu wystąpiło krótkie wstrzymanie oddechu i nie osiągnięto kryterium końca próby. | Brak przecieku nie usuwa drugiego powodu odrzucenia. Odnotuj niespełnienie kryterium końca. |
+| KPH5 | Raport wskazuje kaszel i podaje FRC. Nie ma danych pozwalających sprawdzić przeciek. | Nie wpisuj, że przeciek wykluczono. Na podstawie skrótu nie potwierdzisz użyteczności próby. |
+
+**Ćwiczenie:** [karta KPH (CSV)](materialy/4_5_karta_zaburzenia_oddychania_helu.csv) i [pytania GIFT](question-bank/4_5.gift). W KPH1 i KPH2 wskaż, który element zmienia klasyfikację mimo tego samego objawu w trakcie próby. W KPH5 zapisz informację brakującą, a nie pozornie prawidłowy wynik. Odczyt źródła: 9 XII 2026. Ćwiczenie dotyczy fikcyjnej dokumentacji, nie daje podstaw do rozpoznania ani prowadzenia badania.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.

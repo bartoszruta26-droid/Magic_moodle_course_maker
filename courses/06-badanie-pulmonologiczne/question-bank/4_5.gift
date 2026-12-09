@@ -173,3 +173,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Tylko zaokrąglenia różnicy startów do pełnych minut.#Zaokrąglenie nie dostarcza brakujących czasów.
 ~Nic nie brakuje, bo różnica startów jest czasem odpoczynku.#To nie są te same przedziały.
 }
+
+::PUL45_KPH1:: W trakcie rozcieńczania helu wystąpił pojedynczy kaszel bez przecieku; pozostałe warunki zostały spełnione. Co wynika z tabeli 6? {
+=Manewr może być użyteczny z ostrożnością.#Kaszel bez przecieku nie oznacza automatycznego odrzucenia, ale nie daje pełnej akceptowalności.
+~Manewr staje się w pełni akceptowalny.#Kaszel jest odstępstwem od warunków pełnej akceptowalności.
+~Każdy kaszel wymusza odrzucenie.#Tabela odróżnia kaszel z udokumentowanym przeciekiem od kaszlu bez przecieku.
+}
+
+::PUL45_KPH2:: Po kaszlu w czasie rozcieńczania helu stwierdzono przeciek. Końcowy odcinek krzywej wygląda płasko. Jak sklasyfikować manewr? {
+=Odrzucić ze względu na przeciek.#Wygląd końca próby nie unieważnia stwierdzonego przecieku.
+~Zachować jako w pełni akceptowalny.#Stwierdzony przeciek wyklucza tę ocenę.
+~Zachować z ostrożnością tylko dlatego, że odcinek jest płaski.#Użyteczność przy kaszlu zakłada brak przecieku oraz spełnienie pozostałych kryteriów.
+}
