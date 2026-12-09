@@ -1030,6 +1030,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty (CSV)](assets/02_07_karta_uzycia_wiedzy_spowiedzi.csv). Nazwij rolę, źródło informacji i zakres normy. Tekst łaciński odczytano 9 XII 2026. To parafraza dydaktyczna prawa katolickich Kościołów wschodnich, nie instrukcja rozstrzygania obowiązków w prawie państwowym ani realnego zgłoszenia.
 
+<a id="dostepnosc-pokuty"></a>
+
+### 5.55. Dostępność spowiedzi a pilność prośby
+
+[CCEO, kan. 735 §§1–2](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] odróżnia ciężki obowiązek zorganizowania posługi wobec powierzonych wiernych od obowiązku konkretnego kapłana w sytuacji pilnej. W zwykłym trybie chodzi o umożliwienie spowiedzi indywidualnej w dogodnych dniach i godzinach oraz o zapewnienie posługi tym, którzy proszą o nią w stosownym czasie. Przy pilnej potrzebie obowiązek sprawowania dotyczy każdego kapłana mającego odpowiednie uprawnienie; w niebezpieczeństwie śmierci dotyczy także innego kapłana. Przepis o obowiązku nie zastępuje odrębnego przepisu o ważności i godziwości absolucji w niebezpieczeństwie śmierci (kan. 725).
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| DSP1 | Osoba odpowiedzialna za duszpasterstwo z urzędu wskazuje tylko jeden termin, z którego powierzeni wierni praktycznie nie mogą skorzystać. | Sprawdź rzeczywistą dostępność terminów spowiedzi indywidualnej (§1), nie tylko istnienie ogłoszenia. |
+| DSP2 | Wierny prosi o spowiedź w stosownym czasie. Osoba, której powierzono duszpasterstwo z urzędu, nie może jej sama przyjąć. | Rozróżnij obowiązek zapewnienia posługi od twierdzenia, że zawsze musi jej udzielić osobiście (§1). |
+| DSP3 | W ćwiczeniu wskazano pilną potrzebę, lecz nie niebezpieczeństwo śmierci. Dostępny kapłan ma uprawnienie do sprawowania sakramentu. | Wskaż obowiązek uprawnionego kapłana z §2; nie rozciągaj wyjątku śmiertelnego na każdą pilną potrzebę. |
+| DSP4 | W scenariuszu występuje niebezpieczeństwo śmierci. Obecny kapłan nie ma zwyczajnego uprawnienia. | Odróżnij obowiązek z kan. 735 §2 od podstawy ważnej i godziwej absolucji z kan. 725. |
+
+**Ćwiczenie:** [karty (CSV)](assets/02_07_karta_dostepnosci_pokuty.csv). Wskaż właściwy paragraf i oddziel to, co ustalono, od informacji brakującej. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna dla katolickich Kościołów wschodnich, nie rozstrzygnięcie rzeczywistej sprawy.
+
+<a id="miejsce-poslugi-pokuty"></a>
+
+### 5.56. Miejsce właściwe a wyjątek uzasadniony
+
+[CCEO, kan. 736 §§1–2](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] ustanawia kościół jako właściwe miejsce sprawowania pokuty, z zachowaniem prawa partykularnego. Choroba lub inna słuszna przyczyna może uzasadniać sprawowanie poza miejscem właściwym. Przy analizie sprawdź kolejno normę o miejscu, właściwe prawo partykularne i fakty istotne dla wyjątku. Samo miejsce nie rozstrzyga odrębnego pytania o uprawnienia szafarza.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| MPS1 | Wierny pyta o zwykłe miejsce sprawowania pokuty. Nie wskazano ani choroby, ani innej słusznej przyczyny. | Punktem wyjścia jest kościół. Odpowiedź zachowuje zastrzeżenie prawa partykularnego (§1). |
+| MPS2 | Chora osoba nie może dotrzeć do kościoła i prosi o posługę w domu. | Choroba może uzasadniać inne miejsce (§2); z samego miejsca nie wnioskuj o uprawnieniach konkretnego szafarza. |
+| MPS3 | Organizator proponuje inne miejsce, ale nie opisuje przyczyny ani właściwego prawa partykularnego. | Nie uznawaj wyjątku za wykazany. Wskaż, które informacje są potrzebne do oceny. |
+| MPS4 | Uczestnik zakłada, że wyłącznie choroba może uzasadnić sprawowanie poza miejscem właściwym. | §2 przewiduje również inną słuszną przyczynę; nie utożsamiaj jej z dowolnym życzeniem. |
+
+**Ćwiczenie:** [karty (CSV)](assets/02_07_karta_miejsca_pokuty.csv). Wskaż właściwy paragraf i oddziel to, co ustalono, od informacji brakującej. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna dla katolickich Kościołów wschodnich, nie rozstrzygnięcie rzeczywistej sprawy.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -1040,7 +1070,7 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–734 sprawdzono 9 XII 2026.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–736 sprawdzono 9 XII 2026.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.

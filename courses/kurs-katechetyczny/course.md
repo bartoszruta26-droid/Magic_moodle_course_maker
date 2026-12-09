@@ -124,6 +124,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.52: Kiedy zastrzeżenie nie wywołuje skutku](02_07_kodeks_kanonow_kosciolow_wschodnich.md#wyjatki-zastrzezenia-absolucji) · [Karty ćwiczeń (CSV)](assets/02_07_karta_wyjatkow_zastrzezenia.csv).
 - [Warsztat 5.53: Pieczęć spowiedzi a obowiązek zachowania tajemnicy](02_07_kodeks_kanonow_kosciolow_wschodnich.md#pieczec-i-tajemnica-pokuty) · [Karty ćwiczeń (CSV)](assets/02_07_karta_pieczeci_i_tajemnicy.csv).
 - [Warsztat 5.54: Użycie wiedzy to nie to samo co jej ujawnienie](02_07_kodeks_kanonow_kosciolow_wschodnich.md#wiedza-ze-spowiedzi-i-zarzadzanie) · [Karty ćwiczeń (CSV)](assets/02_07_karta_uzycia_wiedzy_spowiedzi.csv).
+- [Warsztat 5.55: Dostępność spowiedzi a pilność prośby](02_07_kodeks_kanonow_kosciolow_wschodnich.md#dostepnosc-pokuty) · [Karty ćwiczeń (CSV)](assets/02_07_karta_dostepnosci_pokuty.csv).
+- [Warsztat 5.56: Miejsce właściwe a wyjątek uzasadniony](02_07_kodeks_kanonow_kosciolow_wschodnich.md#miejsce-poslugi-pokuty) · [Karty ćwiczeń (CSV)](assets/02_07_karta_miejsca_pokuty.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
