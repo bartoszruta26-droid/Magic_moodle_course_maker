@@ -1,0 +1,11 @@
+::NR16_UWF1::Próba przy stole nie wykazała trudności, a w fikcyjnym posiłku osoba pomija przedmioty po jednej stronie. Co zapisać? {
+=Oba wyniki i warunki każdej próby.#Tak. Obserwacja w zadaniu codziennym uzupełnia próbę przy stole.
+~Tylko wynik próby przy stole.#Pominięto istotny kontekst funkcjonalny.
+~Rozpoznanie wyłącznie na podstawie posiłku.#Jedna scenka nie rozstrzyga przyczyny.
+}
+
+::NR16_UWF2::Osoba zauważa przedmiot po wskazówce. Jak udokumentować tę obserwację? {
+=Osobno zapisać reakcję przed pomocą i po niej.#Tak. Wskazówka zmieniła warunki.
+~Wpisać samodzielne zauważenie bez wskazówki.#Nie odpowiada to opisowi scenki.
+~Uznać wynik po pomocy za zbędny.#Wynik może być użyteczny, jeśli warunki są opisane.
+}

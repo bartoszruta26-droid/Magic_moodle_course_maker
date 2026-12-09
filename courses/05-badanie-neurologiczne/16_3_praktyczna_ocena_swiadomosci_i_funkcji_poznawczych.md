@@ -40,6 +40,22 @@ Orientacja dotyczy m.in. odpowiedzi o sobie, miejscu, czasie i sytuacji. Pytanie
 
 Uwaga potrzebna jest do śledzenia rozmowy lub słuchania instrukcji. Prawidłowa odpowiedź o dniu tygodnia nie mówi, czy pacjent potrafi utrzymać wątek przez następne pytania. Nie utożsamiaj czasu odpowiedzi z jej trafnością. Podawaj krótko jedną instrukcję, z wystarczającym czasem na odpowiedź. Drugie polecenie dodaj jako osobną obserwację: może wymagać nie tylko rozumienia, lecz również pamiętania kolejności, widzenia wskazanego celu i możliwości wykonania ruchu.
 
+<a id="uwaga-wzrokowa-w-zadaniu"></a>
+
+#### 2.2.1. Uwaga wzrokowa w próbie standaryzowanej i w zadaniu codziennym
+
+[NICE NG236, zalecenia 1.5.3 i 1.5.7](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations) łączy ocenę standaryzowaną po udarze z obserwacją wpływu trudności na wykonywanie codziennych zadań. W scenkach rozdziel wynik próby od zachowania podczas symulowanego zadania. Zapisz stronę i położenie bodźca, warunki oświetlenia i widzenia, sposób odpowiedzi oraz rodzaj udzielonej pomocy. Obserwacja pominięcia nie rozstrzyga sama, czy przyczyną jest uwaga, widzenie, trudność ruchowa czy warunki próby. Zadania poniżej są fikcyjne i nie zastępują standaryzowanej oceny. Dotyczą rehabilitacji, nie podejrzenia nowego udaru: w nagłym pogorszeniu najpierw obowiązuje ścieżka bezpieczeństwa z §2.1.
+
+| Karta | Fikcyjna sytuacja | Klucz obserwacji |
+|---|---|---|
+| UWF1 | Osoba poprawnie wykonuje krótką próbę przy stole, ale podczas symulowanego posiłku pomija część przedmiotów leżących po jednej stronie. | Zapisz oba wyniki i warunki. Wynik przy stole nie unieważnia obserwacji w zadaniu codziennym. |
+| UWF2 | Osoba znajduje przedmioty po zmianie ich położenia. Nie wiadomo, czy podczas pierwszej próby widziała je wyraźnie. | Zapisz ustawienie i zmianę warunków. Nie wyjaśniaj pojedynczego pominięcia wyłącznie uwagą przestrzenną. |
+| UWF3 | W symulacji ubierania osoba pomija jeden element, a po neutralnej wskazówce go zauważa. | Rozdziel zachowanie spontaniczne od wykonania po pomocy; nie wpisuj obu jako zaliczonej próby bez wsparcia. |
+| UWF4 | Podczas jednej próby badany nie sięga w stronę przedmiotu. W ćwiczeniu nie odnotowano sprawności ręki ani tego, czy przedmiot rozpoznał. | Zapisz brakujące informacje. Brak sięgnięcia nie dowodzi sam w sobie braku spostrzeżenia. |
+| UWF5 | Raport opisuje zachowanie przy stole i w codziennym zadaniu, lecz streszczenie zawiera jedynie wynik punktowy. | Zachowaj obserwację funkcjonalną jako osobny dowód. Dopisz warunki, wsparcie i ograniczenia obu zapisów. |
+
+**Ćwiczenie:** [karta UWF (CSV)](materialy/16_3_karta_uwagi_wzrokowej.csv) i [dwa pytania GIFT](question-bank/16_3_uwaga_wzrokowa_w_zadaniu.gift). W UWF1 pokaż, czego próba przy stole nie rozstrzyga; w UWF4 wskaż, dlaczego obserwacja ruchu nie zastępuje potwierdzenia spostrzeżenia. Źródło odczytano 9 XII 2026; brytyjskie wytyczne nie określają zakresu uprawnień w Polsce.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
