@@ -1,0 +1,5 @@
+"id","sytuacja","klucz"
+"CCP1","W karcie edukacyjnej podano odsetek czasu w przedziale z sensora stosowanego w monitorowaniu ciąży.","Traktuj go jako miarę monitorowania w tym protokole, nie jako wynik badania rozpoznającego cukrzycę ciążową."
+"CCP2","Na wydruku widnieje wartość z sensora w godzinie planowanego pobrania, lecz nie ma wyniku glukozy z próbki.","Nie uzupełniaj brakującej próbki wartością sensora."
+"CCP3","Dwa raporty przedstawiają ten sam odsetek czasu w przedziale, ale mają różne granice przedziałów.","Zapisz użyte zakresy i nie utożsamiaj odsetków jako pomiaru tej samej ekspozycji."
+"CCP4","Uczestnik ćwiczenia proponuje zastosować zakres opisany dla ciężarnych z typem 1 jako uniwersalny próg diagnostyczny.","Odrzuć przeniesienie celu terapeutycznego do diagnozy. Sprawdź właściwy protokół i populację."

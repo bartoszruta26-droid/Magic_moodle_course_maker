@@ -1,0 +1,5 @@
+"id","sytuacja","klucz"
+"CMR1","W symulacji na raporcie sensorowym widnieje kilka wartości powyżej granicy ustawionej w aplikacji.","Opisz przekroczenie progu raportu jako obserwację. Nie zamieniaj progu aplikacji na kryterium rozpoznania."
+"CMR2","Osoba ma zapis bez alarmów w krótkim okresie i brak badania laboratoryjnego.","Nie wykluczaj choroby na podstawie alarmów ani krótkiego zapisu."
+"CMR3","Raport porównuje dwa tygodnie i pokazuje inną średnią.","Zapisz zmianę monitorowanego okresu, nie zmianę statusu diagnostycznego."
+"CMR4","Oddzielnie dostępny jest wynik badania osocza z określonym protokołem oraz raport CGM.","Zachowaj różne typy i cele pomiarów. Nie uśredniaj ich jako dwóch powtórzeń tego samego testu."

@@ -392,11 +392,45 @@ Porównanie czasu w zakresie (TIR) zaczyna się od sprawdzenia dolnej i górnej 
 
 1. American Diabetes Association Professional Practice Committee for Diabetes. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises. Diabetes Care. 2026;49(Suppl 1). [Rozdział 6, tabela 6.2](https://doi.org/10.2337/dc26-s006). Odczyt 9 XII 2026.
 
+<a id="cgm-monitorowanie-a-rozpoznanie"></a>
+
+#### 3.6.5. Raport CGM nie jest samodzielnym testem diagnostycznym
+
+Średnia, czas w przedziale i trend z sensora opisują okres monitorowania. W rozdziale 2 standardu ADA 2026 uznano dowody za niewystarczające do stosowania CGM w badaniu przesiewowym lub rozpoznawaniu stanu przedcukrzycowego albo cukrzycy. Raport z sensora nie zastępuje odpowiednio dobranego badania diagnostycznego ani jego interpretacji. Nie przedstawiaj izolowanego trendu jako potwierdzenia lub wykluczenia rozpoznania.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| CMR1 | W symulacji na raporcie sensorowym widnieje kilka wartości powyżej granicy ustawionej w aplikacji. | Opisz przekroczenie progu raportu jako obserwację. Nie zamieniaj progu aplikacji na kryterium rozpoznania. |
+| CMR2 | Osoba ma zapis bez alarmów w krótkim okresie i brak badania laboratoryjnego. | Nie wykluczaj choroby na podstawie alarmów ani krótkiego zapisu. |
+| CMR3 | Raport porównuje dwa tygodnie i pokazuje inną średnią. | Zapisz zmianę monitorowanego okresu, nie zmianę statusu diagnostycznego. |
+| CMR4 | Oddzielnie dostępny jest wynik badania osocza z określonym protokołem oraz raport CGM. | Zachowaj różne typy i cele pomiarów. Nie uśredniaj ich jako dwóch powtórzeń tego samego testu. |
+
+**Ćwiczenie:** [karty CMR (CSV)](materialy/4_3_karta_cgm_monitorowanie_a_rozpoznanie.csv). Materiał dydaktyczny, nie rozpoznanie ani zalecenie indywidualne.
+
+1. American Diabetes Association Professional Practice Committee. Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1). [Rozdział 2](https://doi.org/10.2337/dc26-s002). Odczyt 10 XII 2026 czasu polskiego. Wytyczne amerykańskie, nie polski protokół diagnostyczny.
+
 ### 3.7. Glikemia w ciąży – odrębność kryteriów
 
 Ciąża zmienia fizjologię gospodarki węglowodanowej, a kryteria rozpoznawania cukrzycy ciążowej są odrębne od kryteriów dla osób niebędących w ciąży. W zależności od przyjętego protokołu stosuje się jedno- lub dwuetapową strategię diagnostyczną, z innymi wartościami progowymi i czasami pobrania.
 
 Nie należy przenosić progów OGTT dla populacji nieciężarnej na kobietę w ciąży. Interpretacja i dalsze postępowanie należą do zespołu prowadzącego ciążę zgodnie z aktualnymi zaleceniami. HbA1c nie zastępuje właściwego testu w diagnostyce cukrzycy ciążowej w zalecanym okresie ciąży.
+
+<a id="ciaza-cgm-a-protokol"></a>
+
+#### 3.7.1. Cel monitorowania w ciąży nie zastępuje procedury diagnostycznej
+
+Zalecenia ADA 2026 opisują CGM w rozdziale o prowadzeniu ciąży jako narzędzie wspierające monitorowanie i osiąganie celów glikemii, szczególnie w cukrzycy typu 1. To inne pytanie niż rozpoznanie cukrzycy ciążowej według właściwego protokołu. Porównując wyniki, zapisz etap (ocena diagnostyczna albo monitorowanie), źródło danych i zastosowany standard; nie przenoś celów między różnymi populacjami lub sposobami pomiaru.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| CCP1 | W karcie edukacyjnej podano odsetek czasu w przedziale z sensora stosowanego w monitorowaniu ciąży. | Traktuj go jako miarę monitorowania w tym protokole, nie jako wynik badania rozpoznającego cukrzycę ciążową. |
+| CCP2 | Na wydruku widnieje wartość z sensora w godzinie planowanego pobrania, lecz nie ma wyniku glukozy z próbki. | Nie uzupełniaj brakującej próbki wartością sensora. |
+| CCP3 | Dwa raporty przedstawiają ten sam odsetek czasu w przedziale, ale mają różne granice przedziałów. | Zapisz użyte zakresy i nie utożsamiaj odsetków jako pomiaru tej samej ekspozycji. |
+| CCP4 | Uczestnik ćwiczenia proponuje zastosować zakres opisany dla ciężarnych z typem 1 jako uniwersalny próg diagnostyczny. | Odrzuć przeniesienie celu terapeutycznego do diagnozy. Sprawdź właściwy protokół i populację. |
+
+**Ćwiczenie:** [karty CCP (CSV)](materialy/4_3_karta_ciaza_cgm_a_protokol.csv). Materiał dydaktyczny, nie rozpoznanie ani zalecenie indywidualne.
+
+1. American Diabetes Association Professional Practice Committee. Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1). [Rozdział 15](https://doi.org/10.2337/dc26-S015). Odczyt 10 XII 2026 czasu polskiego. Wytyczne amerykańskie, nie polski protokół diagnostyczny.
 
 ### 3.8. Przedanalityczne pułapki oznaczania glukozy
 
