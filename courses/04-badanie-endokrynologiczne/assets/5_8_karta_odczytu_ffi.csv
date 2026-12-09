@@ -1,0 +1,6 @@
+id,sytuacja,wniosek
+"OFI1","Obraz pełnej długości kości udowej ma artefakt zasłaniający oceniany odcinek. Opis zaznacza, że nie może go ocenić.","Zapisz ograniczenie techniczne. Nie wpisuj, że w odcinku nie było zmian."
+"OFI2","Opis wskazuje rozlane pogrubienie warstwy korowej bez ogniskowego pogrubienia bocznego.","Rozlane pogrubienie samo jest nieswoiste. Zachowaj opis bez zamiany na rozpoznanie."
+"OFI3","Opis wskazuje niepewne ogniskowe pogrubienie bocznej warstwy korowej bez poprzecznej linii przejaśnienia.","W materiałach ISCD cechy te należą do kategorii pośredniej. Nie wpisuj potwierdzonego złamania; zaznacz potrzebę wyjaśnienia przez zespół kliniczny."
+"OFI4","W ocenialnym obrazie opisano wyraźne ogniskowe pogrubienie bocznej warstwy korowej i poprzeczną linię przejaśnienia.","To cechy wysokiego prawdopodobieństwa niepełnego złamania atypowego przesiewowo. Przekaż wynik do pilnej oceny zgodnie z opisem i lokalną ścieżką, bez samodzielnego rozpoznania."
+"OFI5","Raport DXA zawiera wyłącznie BMD bliższego końca kości udowej. Nie wymienia FFI.","Nie traktuj BMD jako opisu przesiewowego pełnej długości kości. Odnotuj, że FFI nie udokumentowano."

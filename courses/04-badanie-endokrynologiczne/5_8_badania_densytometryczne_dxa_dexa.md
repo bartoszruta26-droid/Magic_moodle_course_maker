@@ -620,6 +620,22 @@ flowchart TD
 
 ---
 
+<a id="dxa-ffi-jakosc-i-opis"></a>
+
+### 9.6. Obrazowanie pełnej długości kości udowej: jakość i granice wyniku przesiewowego
+
+[ISCD, Official Adult Positions 2023, „Reporting Results from Full-Femur Imaging”](https://iscd.org/official-positions-2023/) opisuje FFI jako badanie przesiewowe w kierunku niepełnych atypowych złamań kości udowej. Jest to inne badanie niż omówiona wyżej VFA kręgów i inny rodzaj informacji niż pomiar BMD. Najpierw ustal, czy obraz jest ocenialny. Następnie odróżnij cechy małego, pośredniego lub dużego prawdopodobieństwa od potwierdzonego rozpoznania. Rozlane pogrubienie warstwy korowej jest samo w sobie nieswoiste. Przy wyraźnym ogniskowym pogrubieniu bocznej warstwy korowej wraz z poprzeczną linią przejaśnienia stanowisko wskazuje pilną konsultację i dalsze obrazowanie.
+
+| Karta | Fikcyjna sytuacja | Granica wniosku |
+|---|---|---|
+| OFI1 | Obraz pełnej długości kości udowej ma artefakt zasłaniający oceniany odcinek. Opis zaznacza, że nie może go ocenić. | Zapisz ograniczenie techniczne. Nie wpisuj, że w odcinku nie było zmian. |
+| OFI2 | Opis wskazuje rozlane pogrubienie warstwy korowej bez ogniskowego pogrubienia bocznego. | Rozlane pogrubienie samo jest nieswoiste. Zachowaj opis bez zamiany na rozpoznanie. |
+| OFI3 | Opis wskazuje niepewne ogniskowe pogrubienie bocznej warstwy korowej bez poprzecznej linii przejaśnienia. | W materiałach ISCD cechy te należą do kategorii pośredniej. Nie wpisuj potwierdzonego złamania; zaznacz potrzebę wyjaśnienia przez zespół kliniczny. |
+| OFI4 | W ocenialnym obrazie opisano wyraźne ogniskowe pogrubienie bocznej warstwy korowej i poprzeczną linię przejaśnienia. | To cechy wysokiego prawdopodobieństwa niepełnego złamania atypowego przesiewowo. Przekaż wynik do pilnej oceny zgodnie z opisem i lokalną ścieżką, bez samodzielnego rozpoznania. |
+| OFI5 | Raport DXA zawiera wyłącznie BMD bliższego końca kości udowej. Nie wymienia FFI. | Nie traktuj BMD jako opisu przesiewowego pełnej długości kości. Odnotuj, że FFI nie udokumentowano. |
+
+**Praca własna:** [karta OFI (CSV)](assets/5_8_karta_odczytu_ffi.csv). W OFI1 i OFI5 odróżnij nieocenialny fragment od braku informacji, że wykonano FFI. W OFI4 zapisz osobno cechę odczytaną z opisu i dalszy krok wskazany przez właściwy zespół. Odczyt źródła: 9 XII 2026. Ćwiczenie dotyczy fikcyjnej dokumentacji, nie interpretacji obrazów pacjenta.
+
 ## 10. Ocena ryzyka złamań z użyciem FRAX
 
 ### 10.1. Cel narzędzia
