@@ -1,0 +1,5 @@
+id,sytuacja,zapis
+"TIN1","W symulacji użyto tych samych słów jako pytania i oznajmienia. Osoba powtórzyła słowa poprawnie, ale nie odróżniła sposobu ich wypowiedzenia.","Zapisz osobno poprawne powtórzenie i odczyt intonacji. Nie rozpoznawaj zaburzenia z jednej próby."
+"TIN2","Osoba poprawnie rozpoznaje pytanie w mowie badającej, ale sama w tej sytuacji nie sygnalizuje pytania zmianą intonacji.","Oddziel obserwację rozumienia od obserwacji wytwarzania. Jedno nie przesądza o drugim."
+"TIN3","Pierwszą próbę przerwano z powodu rozmów w tle. W spokojnym pomieszczeniu osoba zauważa różnicę w intonacji.","Opisz warunki obu prób. Brak odpowiedzi w hałasie nie jest równoważny wynikowi w warunkach zapewniających dostęp do komunikatu."
+"TIN4","Po odczytaniu neutralnego zdania uczestnik prosi o kontekst, zanim oceni emocję. Badająca nie podała jednoznacznego kontekstu.","Odnotuj niejednoznaczność materiału. Odpowiedź nie powinna zostać automatycznie uznana za błąd."

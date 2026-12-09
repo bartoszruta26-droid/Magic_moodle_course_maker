@@ -530,6 +530,21 @@ W [karcie języków rozmowy (CSV)](materialy/16_3_karta_jezykow_rozmowy.csv) uzu
 
 **Ćwiczenie:** [karta TOW (CSV)](materialy/16_3_karta_tematu_i_odniesien.csv) i [dwa pytania GIFT](question-bank/16_3_temat_i_odniesienia.gift). Dla TOW2 zapisz osobno temat i niejasne odniesienie. Dla TOW4 rozdziel obserwacje sprzed podpowiedzi i po niej. Nie twórz punktacji klinicznej z tych kart. Źródło ASHA odczytano 9 XII 2026; materiał amerykański nie określa polskiego zakresu uprawnień.
 
+<a id="intonacja-tresc-i-odbior"></a>
+
+#### 5.2.9. Treść słów a odbiór i użycie intonacji
+
+**Cel:** rozdziel, jakie słowa uczestnik usłyszał lub wypowiedział, od tego, jakie znaczenie nadał zmianom sposobu mówienia. [ASHA: *Right Hemisphere Disorder*, część o prozodii](https://www.asha.org/practice-portal/clinical-topics/right-hemisphere-disorder/) [16] odróżnia m.in. funkcję językową intonacji (np. sygnalizowanie pytania) od funkcji emocjonalnej; osobno można opisać rozumienie i wytwarzanie takich sygnałów. Zapisz sposób podania, hałas, warunki słyszenia, użyty język i dostępny kontekst. To obserwacja komunikacji, nie punktowana próba kliniczna, lokalizacja uszkodzenia ani ocena zdolności decyzyjnej.
+
+| Karta | Fikcyjna sytuacja | Zapis i granica wniosku |
+|---|---|---|
+| TIN1 | W symulacji użyto tych samych słów jako pytania i oznajmienia. Osoba powtórzyła słowa poprawnie, ale nie odróżniła sposobu ich wypowiedzenia. | Zapisz osobno poprawne powtórzenie i odczyt intonacji. Nie rozpoznawaj zaburzenia z jednej próby. |
+| TIN2 | Osoba poprawnie rozpoznaje pytanie w mowie badającej, ale sama w tej sytuacji nie sygnalizuje pytania zmianą intonacji. | Oddziel obserwację rozumienia od obserwacji wytwarzania. Jedno nie przesądza o drugim. |
+| TIN3 | Pierwszą próbę przerwano z powodu rozmów w tle. W spokojnym pomieszczeniu osoba zauważa różnicę w intonacji. | Opisz warunki obu prób. Brak odpowiedzi w hałasie nie jest równoważny wynikowi w warunkach zapewniających dostęp do komunikatu. |
+| TIN4 | Po odczytaniu neutralnego zdania uczestnik prosi o kontekst, zanim oceni emocję. Badająca nie podała jednoznacznego kontekstu. | Odnotuj niejednoznaczność materiału. Odpowiedź nie powinna zostać automatycznie uznana za błąd. |
+
+**Ćwiczenie:** [karta TIN (CSV)](materialy/16_3_karta_tresci_i_intonacji.csv) i [dwa pytania GIFT](question-bank/16_3_tresc_i_intonacja.gift). Dla TIN2 zapisz osobno to, co osoba rozpoznaje i co sama sygnalizuje. W TIN3 zaznacz zmianę warunków zamiast łączyć oba wyniki. Źródło odczytano 9 XII 2026; materiał amerykański nie określa zakresu uprawnień w Polsce.
+
 ## 6. Stacja łączona: dokumentacja i przekazanie oceny
 
 ### 6.1. Założenia i przebieg
