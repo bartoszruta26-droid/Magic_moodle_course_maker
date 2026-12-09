@@ -1,0 +1,6 @@
+"ID","Fikcyjna sytuacja","Klucz interpretacji"
+"CKD1","W dokumentacji jest przypomnienie „minęło 12 miesięcy”, ale nie opisano celu.","Zapisz datę i brak określonego celu. Nie traktuj przypomnienia jako samodzielnego wskazania."
+"CKD2","W skierowaniu wskazano ocenę zmian podczas leczenia i sposób wykorzystania wyniku przy kolejnej konsultacji.","Oddziel cel i celowość porównania od wyniku, którego jeszcze nie ma."
+"CKD3","Dwie osoby miały pomiar tego samego dnia, ale różnią się punktem wyjścia i rodzajem leczenia.","Wspólna data nie oznacza wspólnego terminu kontroli. Opisz czynniki przekazane zespołowi."
+"CKD4","Przy kopiowaniu raportu przeniesiono dawną sugestię terminu bez aktualizacji przesłanek.","Zapisz poprzednią propozycję jako historyczną. Nie przedstawiaj jej jako aktualnego ustalenia."
+"CKD5","Jest dokładna data kontroli, ale brak informacji o obszarze wyjściowym i porównywalności.","Rozdziel przyjęty termin od technicznej możliwości interpretacji zmiany. Poproś o dokumentację porównania."

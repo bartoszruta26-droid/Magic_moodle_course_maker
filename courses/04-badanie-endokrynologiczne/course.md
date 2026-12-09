@@ -738,6 +738,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [T-score z różnych metod: porównywalność ograniczona do wskazanego zastosowania](5_8_badania_densytometryczne_dxa_dexa.md#dxa-porownywanie-metod-i-projekcji) · [karta MPD (CSV)](assets/5_8_karta_metody_i_projekcje_dxa.csv)
 - [Precyzja wydruku DXA a ocena zmiany](5_8_badania_densytometryczne_dxa_dexa.md#dxa-format-prezentacji-a-zmiana) · [karta PDW (CSV)](assets/5_8_karta_precyzji_wydruku.csv)
 - [Pomiar wykonany, wynik pominięty i wynik z zastrzeżeniem](5_8_badania_densytometryczne_dxa_dexa.md#dxa-pomiar-wykonany-a-zaraportowany) · [karta WPZ (CSV)](assets/5_8_karta_pomiaru_i_raportu.csv)
+- [Cel ponownego pomiaru to coś więcej niż upływ czasu](5_8_badania_densytometryczne_dxa_dexa.md#dxa-cel-kontroli-a-kalendarz) · [karta CKD (CSV)](assets/5_8_karta_cel_kontroli_dxa.csv)
+- [Nowe złamanie lub nowy czynnik ryzyka zmienia kontekst kontroli](5_8_badania_densytometryczne_dxa_dexa.md#dxa-nowe-zdarzenie-a-kontrola) · [karta NZD (CSV)](assets/5_8_karta_nowe_zdarzenie_dxa.csv)
 - [Porównanie badań VFA](5_8_badania_densytometryczne_dxa_dexa.md#942-vfa-przy-kontroli-nowo-opisane-nie-zawsze-jest-nowe) · [karta CSV](materialy/5_8_karta_porownania_vfa.csv)
 - [Cel dalszego obrazowania po VFA](5_8_badania_densytometryczne_dxa_dexa.md#vfa-cel-dalszego-obrazowania) · [karta CSV](materialy/5_8_karta_celu_dalszego_obrazowania.csv)
 - [Pediatryczna VFA i cel dodatkowego obrazowania](5_8_badania_densytometryczne_dxa_dexa.md#vfa-pediatryczna-decyzja-obrazowa) · [karta CSV](materialy/5_8_karta_pediatrycznej_vfa.csv)

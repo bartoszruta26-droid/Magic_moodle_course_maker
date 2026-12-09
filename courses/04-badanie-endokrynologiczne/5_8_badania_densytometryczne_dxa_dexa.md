@@ -1605,6 +1605,42 @@ Stanowisko ISCD zaleca, by w raporcie wyjaśnić przyczynę nieuwzględnienia wy
 
 1. International Society for Clinical Densitometry. [Official Adult Positions: Baseline DXA Report: Minimum Requirements](https://iscd.org/official-positions-2023/). ISCD; 2023. Odczyt 9 XII 2026. Stanowisko międzynarodowe, nie polski przepis określający kompetencje zawodowe.
 
+<a id="dxa-cel-kontroli-a-kalendarz"></a>
+
+### 19.12. Cel ponownego pomiaru to coś więcej niż upływ czasu
+
+ISCD zaleca, by ponowny pomiar BMD miał określony cel, a wynik mógł wpłynąć na dalsze postępowanie. Termin kontroli ustala się indywidualnie, uwzględniając m.in. wiek, wyjściową BMD, rodzaj leczenia i inne czynniki związane z utratą kości. Zapis „od ostatniego badania minął rok” opisuje kalendarz, nie pytanie kliniczne.
+
+| ID | Fikcyjna sytuacja | Klucz interpretacji |
+| --- | --- | --- |
+| CKD1 | W dokumentacji jest przypomnienie „minęło 12 miesięcy”, ale nie opisano celu. | Zapisz datę i brak określonego celu. Nie traktuj przypomnienia jako samodzielnego wskazania. |
+| CKD2 | W skierowaniu wskazano ocenę zmian podczas leczenia i sposób wykorzystania wyniku przy kolejnej konsultacji. | Oddziel cel i celowość porównania od wyniku, którego jeszcze nie ma. |
+| CKD3 | Dwie osoby miały pomiar tego samego dnia, ale różnią się punktem wyjścia i rodzajem leczenia. | Wspólna data nie oznacza wspólnego terminu kontroli. Opisz czynniki przekazane zespołowi. |
+| CKD4 | Przy kopiowaniu raportu przeniesiono dawną sugestię terminu bez aktualizacji przesłanek. | Zapisz poprzednią propozycję jako historyczną. Nie przedstawiaj jej jako aktualnego ustalenia. |
+| CKD5 | Jest dokładna data kontroli, ale brak informacji o obszarze wyjściowym i porównywalności. | Rozdziel przyjęty termin od technicznej możliwości interpretacji zmiany. Poproś o dokumentację porównania. |
+
+**Praca własna:** [karta CKD (CSV)](assets/5_8_karta_cel_kontroli_dxa.csv). Rozdziel okoliczność, cel kontroli, stan danych i granice wniosku. Materiał dydaktyczny, nie indywidualna porada.
+
+1. International Society for Clinical Densitometry. Official Adult Positions 2023. [Follow-up BMD Measurements](https://iscd.org/official-positions-2023/). Odczyt 9 XII 2026. Stanowisko międzynarodowe; decyzje kliniczne zależą od lokalnych wytycznych i kompetencji.
+
+<a id="dxa-nowe-zdarzenie-a-kontrola"></a>
+
+### 19.13. Nowe złamanie lub nowy czynnik ryzyka zmienia kontekst kontroli
+
+Według stanowiska ISCD nowe złamanie lub pojawienie się nowego czynnika ryzyka to istotna informacja przy planowaniu kontrolnego pomiaru, a oczekiwanie na BMD nie powinno opóźniać wtórnej profilaktyki złamań. Czynniki sprzyjające szybkiej zmianie BMD mogą wpływać na odstęp między pomiarami, ale nie wyznaczają jednej automatycznej daty. Ćwiczenie dotyczy dokumentacji i przekazania informacji zespołowi, nie samodzielnego kierowania na badanie ani leczenia.
+
+| ID | Fikcyjna sytuacja | Klucz interpretacji |
+| --- | --- | --- |
+| NZD1 | Po sporządzeniu planu kontroli odnotowano nowe potwierdzone złamanie. | Uzupełnij chronologię i przekaż informację zespołowi. Nie przedstawiaj terminu pomiaru jako warunku rozpoczęcia oceny wtórnej profilaktyki. |
+| NZD2 | W konsultacji wymieniono nowy czynnik ryzyka, ale nie ma jeszcze wyniku kolejnego DXA. | Odnotuj zmianę kontekstu i jej źródło. Nie wnioskuj z tego o kierunku ani wielkości zmiany BMD. |
+| NZD3 | Po dłuższym unieruchomieniu ktoś wpisuje sztywną datę kontroli, powołując się jedynie na czynnik ryzyka. | Czynnik może uzasadniać rozważenie krótszego odstępu, ale nie pozwala sam wyznaczyć konkretnej daty. |
+| NZD4 | W relacji jest podejrzenie niedawnego złamania, bez wiarygodnego potwierdzenia w dostępnej dokumentacji. | Zachowaj status podejrzenia i przekaż je zespołowi. Nie opisuj jako potwierdzonego zdarzenia ani nie klasyfikuj go na podstawie BMD. |
+| NZD5 | Kolejny termin jest już ustalony, a informacja o nowym złamaniu pojawiła się dopiero po ustaleniu daty. | Zachowaj oba znaczniki czasu i wskaż, że nowej informacji nie uwzględniono w poprzednim planie. To nie samodzielna decyzja o przesunięciu terminu. |
+
+**Praca własna:** [karta NZD (CSV)](assets/5_8_karta_nowe_zdarzenie_dxa.csv). Rozdziel okoliczność, cel kontroli, stan danych i granice wniosku. Materiał dydaktyczny, nie indywidualna porada.
+
+1. International Society for Clinical Densitometry. Official Adult Positions 2023. [Follow-up BMD Measurements](https://iscd.org/official-positions-2023/). Odczyt 9 XII 2026. Stanowisko międzynarodowe; decyzje kliniczne zależą od lokalnych wytycznych i kompetencji.
+
 ## 20. Ćwiczenia praktyczne
 
 ### Ćwiczenie 1. Dobór parametru T-score lub Z-score
