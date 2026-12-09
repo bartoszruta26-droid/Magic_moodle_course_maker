@@ -120,6 +120,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.48: święcenia, uprawnienie i zakres jego użycia](02_07_kodeks_kanonow_kosciolow_wschodnich.md#szafarz-i-uprawnienie-pokuty) · [Karta ćwiczeń CSV](assets/02_07_karta_szafarza_i_uprawnienia_pokuty.csv).
 - [Warsztat 5.49: źródło i nadanie uprawnienia](02_07_kodeks_kanonow_kosciolow_wschodnich.md#nadanie-uprawnienia-pokuty) · [Karta NUP (CSV)](assets/02_07_karta_nadania_uprawnienia_pokuty.csv).
 - [Warsztat 5.50: niebezpieczeństwo śmierci, cofnięcie i ustanie](02_07_kodeks_kanonow_kosciolow_wschodnich.md#zagrozenie-zycia-i-cofniecie-uprawnienia) · [Karta ZUP (CSV)](assets/02_07_karta_zagrozenia_i_cofniecia_uprawnienia.csv).
+- [Warsztat 5.51: Zastrzeżenie absolucji a ogólne uprawnienie do spowiadania](02_07_kodeks_kanonow_kosciolow_wschodnich.md#zastrzezenie-absolucji) · [Karty ćwiczeń (CSV)](assets/02_07_karta_zastrzezenia_absolucji.csv).
+- [Warsztat 5.52: Kiedy zastrzeżenie nie wywołuje skutku](02_07_kodeks_kanonow_kosciolow_wschodnich.md#wyjatki-zastrzezenia-absolucji) · [Karty ćwiczeń (CSV)](assets/02_07_karta_wyjatkow_zastrzezenia.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II

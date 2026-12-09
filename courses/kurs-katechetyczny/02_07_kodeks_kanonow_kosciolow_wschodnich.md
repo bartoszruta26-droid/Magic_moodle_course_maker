@@ -970,6 +970,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karta ZUP (CSV)](assets/02_07_karta_zagrozenia_i_cofniecia_uprawnienia.csv). Porównaj ZUP2 i ZUP4: w pierwszym scenariuszu pytasz o akt i właściwą władzę, w drugim o ustanie podstawy. Tekst łaciński sprawdzono 9 XII 2026. Parafraza ma charakter dydaktyczny i nie rozstrzyga ważności ani godziwości konkretnego sakramentu.
 
+<a id="zastrzezenie-absolucji"></a>
+
+### 5.51. Zastrzeżenie absolucji a ogólne uprawnienie do spowiadania
+
+[CCEO, kan. 727–728](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Zastrzeżenie dotyczy rozgrzeszenia w oznaczonej sprawie, a nie automatycznej utraty całego uprawnienia do sprawowania pokuty. Kan. 727 uzależnia ustanowienie zastrzeżenia od wymaganej zgody odpowiednio synodu biskupów Kościoła patriarchalnego, rady hierarchów albo Stolicy Apostolskiej. Kan. 728 wskazuje sprawy zastrzeżone Stolicy Apostolskiej (§1) oraz biskupowi eparchialnemu (§2). Wyrażenie opisujące właściwą władzę odczytuj z konkretnego przepisu, nie z ogólnej funkcji urzędowej kapłana.
+
+| Karta | Fikcyjna sytuacja | Kanon | Rozróżnienie |
+|---|---|---|---|
+| ZAA1 | Notatka duszpasterska nazywa sprawę „zastrzeżoną”, ale nie podaje normy ani podstawy jej ustanowienia. | 727 | Nie potwierdzaj zastrzeżenia na podstawie samej notatki. Ustal normę i wymaganą zgodę. |
+| ZAA2 | Fikcyjna karta dydaktyczna wprost kwalifikuje przypadek jako bezpośrednie naruszenie pieczęci sakramentalnej. | 728 §1 pkt 1 | Wskazana w przepisie władza to Stolica Apostolska; odrębnie sprawdza się, czy zachodzi wyjątek. |
+| ZAA3 | Karta odsyła wprost do kan. 728 §2, lecz uczestnik automatycznie wpisuje Stolicę Apostolską. | 728 §2 | Popraw rubrykę: właściwy w tekście jest biskup eparchialny. Nie rozstrzygaj kwalifikacji rzeczywistego przypadku. |
+| ZAA4 | Wyłącznie jedna sprawa podlega zastrzeżeniu, ale uczestnik uznaje, że kapłan utracił uprawnienie we wszystkich sprawach. | 727–728 i 726 | Oddziel zastrzeżenie w konkretnej sprawie od cofnięcia całego uprawnienia. |
+
+**Ćwiczenie:** [karty ZAA (CSV)](assets/02_07_karta_zastrzezenia_absolucji.csv). Wskaż właściwą normę i oddziel jej skutek od innych przesłanek. Tekst łaciński sprawdzono 9 XII 2026. To parafraza dydaktyczna, nie rozstrzygnięcie rzeczywistej sprawy.
+
+<a id="wyjatki-zastrzezenia-absolucji"></a>
+
+### 5.52. Kiedy zastrzeżenie nie wywołuje skutku
+
+[CCEO, kan. 729](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] wymienia sytuacje, w których zastrzeżenie rozgrzeszenia od grzechu nie ma mocy: wskazane przypadki dotyczące chorego, który nie może wyjść z domu, i osoby przystępującej do spowiedzi w związku z zawarciem małżeństwa; roztropną ocenę spowiednika, że nie można zwrócić się do właściwej władzy bez poważnej niedogodności dla penitenta lub ryzyka naruszenia pieczęci; oraz przebywanie poza terytorium wykonywania władzy przez organ zastrzegający. Brak skutku zastrzeżenia nie zwalnia z innych, odrębnie obowiązujących warunków.
+
+| Karta | Fikcyjna sytuacja | Kanon | Rozróżnienie |
+|---|---|---|---|
+| WZA1 | W ćwiczeniu osoba chora nie może wyjść z domu i przystępuje tam do spowiedzi. | 729 pkt 1 | Sprawdź przesłankę wprost nazwaną w kanonie, nie uzależniaj jej od wcześniejszego pobytu w szpitalu. |
+| WZA2 | Fikcyjna osoba odnotowała tylko, że do ślubu pozostało kilka tygodni; nie wiadomo, czy przystępuje do spowiedzi w związku z zawarciem małżeństwa. | 729 pkt 1 | Nie zastępuj istotnego związku samą datą wpisaną do kalendarza. |
+| WZA3 | Spowiednik roztropnie ocenia, że prośba do właściwej władzy wiązałaby się z ryzykiem naruszenia pieczęci. | 729 pkt 2 | Nie opisuj sposobu ujawnienia treści; w ćwiczeniu zidentyfikuj samą przesłankę odmiennego skutku. |
+| WZA4 | W symulacji miejsce spowiedzi leży poza granicami terytorium, na którym władza zastrzegająca wykonuje swoją władzę. | 729 pkt 3 | Porównaj miejsce z zakresem władzy właściwego organu; nie uogólniaj wyjątku na każde przemieszczenie. |
+
+**Ćwiczenie:** [karty WZA (CSV)](assets/02_07_karta_wyjatkow_zastrzezenia.csv). Wskaż właściwą normę i oddziel jej skutek od innych przesłanek. Tekst łaciński sprawdzono 9 XII 2026. To parafraza dydaktyczna, nie rozstrzygnięcie rzeczywistej sprawy.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -980,7 +1010,7 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2 i 724–726 sprawdzono 9 XII 2026.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2 i 724–729 sprawdzono 9 XII 2026.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
