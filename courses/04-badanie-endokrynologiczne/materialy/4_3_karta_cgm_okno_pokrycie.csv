@@ -1,0 +1,6 @@
+"Karta","Fikcyjna sytuacja","Co wynika z dokumentacji"
+"PGM1","Raport opisano jako 14-dniowy; czujnik był aktywny przez 50% okna.","Rozdziel zakres kalendarza od pokrycia. Nie opisuj danych jako spełniających punkt odniesienia 70%."
+"PGM2","Raport ma 14 dni i dokładnie 70% aktywnych danych.","Wartość osiąga punkt odniesienia z tabeli. Nadal ustal, jak rozkładały się przerwy."
+"PGM3","Dwa raporty mają po 75%. W pierwszym nie ma większości nocy, w drugim przerwy są rozłożone w różnych porach.","Nie uznawaj porównywalności nocnego profilu na podstawie tego samego procentu."
+"PGM4","W brakującym okresie wykres nie pokazuje niskich wartości.","Brak rejestracji nie potwierdza braku niskiej glikemii."
+"PGM5","Fikcyjny raport z CGM ma pełne pokrycie. Autor proponuje użyć go jako jedynego przesiewu.","Pełne pokrycie poprawia opis okna, ale nie zmienia rodzaju dowodu ani zakresu zaleceń ADA."

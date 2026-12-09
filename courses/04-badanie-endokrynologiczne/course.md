@@ -470,6 +470,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Dwa testy i potwierdzenie w diagnostyce glikemii](4_3_diagnostyka_metaboliczna.md#341-dwa-testy-dwa-progi-jak-zapisać-rozbieżność) · [Karty CSV](materialy/4_3_karta_zgodnosci_testow_glikemii.csv)
 - [Wariant hemoglobiny: najpierw ustal metodę oznaczenia](4_3_diagnostyka_metaboliczna.md#hba1c-interferencja-metody) · [Karty IMH (CSV)](materialy/4_3_karta_interferencji_metody_hba1c.csv)
 - [Zmiana wieku erytrocytów: problem interpretacji mimo poprawnej metody](4_3_diagnostyka_metaboliczna.md#hba1c-obrot-erytrocytow) · [Karty OEH (CSV)](materialy/4_3_karta_obrotu_erytrocytow_hba1c.csv)
+- [Zakres raportu CGM to nie czas aktywnej rejestracji](4_3_diagnostyka_metaboliczna.md#cgm-raport-okno-i-pokrycie) · [Karty PGM (CSV)](materialy/4_3_karta_cgm_okno_pokrycie.csv)
+- [GMI i laboratoryjne HbA1c są różnymi pomiarami ekspozycji](4_3_diagnostyka_metaboliczna.md#gmi-to-nie-laboratoryjne-hba1c) · [Karty GML (CSV)](materialy/4_3_karta_gmi_i_hba1c.csv)
 - [Potwierdzenie uACR a przewlekłość](4_3_diagnostyka_metaboliczna.md#uacr-potwierdzenie-a-przewleklosc) · [Karta ćwiczeń CSV](materialy/4_3_karta_potwierdzenia_uacr.csv)
 - Hemoglobina glikowana (HbA1c)
 - Fruktozamina i albumina glikowana

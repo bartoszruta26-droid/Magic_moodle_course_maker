@@ -320,6 +320,44 @@ Przed interpretacją należy znać stężenie albuminy, czynność nerek i wątr
 | Albumina glikowana | Glikację albuminy | Około 2–3 tygodni | Zależność od metabolizmu albuminy |
 | CGM – wskaźniki pochodne | Profil glikemii z czujnika | Zwykle ostatnie 10–14 dni lub inny okres raportu | Błędy czujnika, opóźnienie płynów śródmiąższowych, nie jest równoważne badaniu laboratoryjnemu |
 
+<a id="cgm-raport-okno-i-pokrycie"></a>
+
+#### 3.6.1. Zakres raportu CGM to nie czas aktywnej rejestracji
+
+Tabela 6.2 ADA 2026 podaje 14 dni jako standardowy okres oceny wzorca oraz co najmniej 70% aktywnych danych jako punkt odniesienia dla interpretacji wskaźników w tym oknie. Obok procentu sprawdź, kiedy gromadzono dane: ta sama kompletność może obejmować różne pory i sytuacje, a brak zapisów nie dowodzi braku zdarzeń. To kontrola raportu służącego monitorowaniu, nie kryterium rozpoznania. Rozdział 2 ADA 2026 wskazuje na niewystarczające podstawy do użycia CGM w badaniu przesiewowym lub rozpoznawaniu stanu przedcukrzycowego albo cukrzycy.
+
+| Karta | Fikcyjna sytuacja | Co wynika z dokumentacji |
+| --- | --- | --- |
+| PGM1 | Raport opisano jako 14-dniowy; czujnik był aktywny przez 50% okna. | Rozdziel zakres kalendarza od pokrycia. Nie opisuj danych jako spełniających punkt odniesienia 70%. |
+| PGM2 | Raport ma 14 dni i dokładnie 70% aktywnych danych. | Wartość osiąga punkt odniesienia z tabeli. Nadal ustal, jak rozkładały się przerwy. |
+| PGM3 | Dwa raporty mają po 75%. W pierwszym nie ma większości nocy, w drugim przerwy są rozłożone w różnych porach. | Nie uznawaj porównywalności nocnego profilu na podstawie tego samego procentu. |
+| PGM4 | W brakującym okresie wykres nie pokazuje niskich wartości. | Brak rejestracji nie potwierdza braku niskiej glikemii. |
+| PGM5 | Fikcyjny raport z CGM ma pełne pokrycie. Autor proponuje użyć go jako jedynego przesiewu. | Pełne pokrycie poprawia opis okna, ale nie zmienia rodzaju dowodu ani zakresu zaleceń ADA. |
+
+**Ćwiczenie:** [karty PGM (CSV)](materialy/4_3_karta_cgm_okno_pokrycie.csv). Materiał dydaktyczny, nie rozpoznanie ani porada dotycząca leczenia.
+
+1. American Diabetes Association Professional Practice Committee for Diabetes. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises. Diabetes Care. 2026;49(Suppl 1). [Rozdział 6, tabela 6.2 i zalecenie 6.1](https://doi.org/10.2337/dc26-s006). Odczyt 9 XII 2026.
+2. American Diabetes Association Professional Practice Committee for Diabetes. Diagnosis and Classification of Diabetes. Diabetes Care. 2026;49(Suppl 1). [Rozdział 2 i zalecenie 2.4](https://doi.org/10.2337/dc26-s002). Odczyt 9 XII 2026. Wytyczne amerykańskie, nie określają polskich uprawnień zawodowych.
+
+<a id="gmi-to-nie-laboratoryjne-hba1c"></a>
+
+#### 3.6.2. GMI i laboratoryjne HbA1c są różnymi pomiarami ekspozycji
+
+GMI (*glucose management indicator*) jest wskaźnikiem wyliczanym z danych CGM i wyrażanym na skali zbliżonej do HbA1c. Nie jest oznaczeniem glikowanej hemoglobiny we krwi. Przy różnicy najpierw porównaj okno czujnika i datę pobrania, kompletność raportu oraz informacje o jakości czujnika, metodzie i obrocie erytrocytów. Wnioskuj tylko z potwierdzonych danych. ADA 2026 opisuje CGM i oznaczenia glikowanych białek jako możliwe sposoby monitorowania, nie jako nowe progi rozpoznania; przy zmienionej relacji HbA1c do glikemii rozdział 2 wskazuje na kryteria glukozy w osoczu.
+
+| Karta | Fikcyjna sytuacja | Co wynika z dokumentacji |
+| --- | --- | --- |
+| GML1 | Na tej samej stronie podano GMI 6,8% i laboratoryjne HbA1c 6,8%. | Te same liczby nie są tym samym oznaczeniem i nie tworzą dwóch testów potwierdzających. |
+| GML2 | HbA1c pobrano przed zmianą warunków, a GMI dotyczy dwóch tygodni następujących po niej. | Zapisz oba okresy. Różnica nie jest sama dowodem usterki metody. |
+| GML3 | GMI i HbA1c są rozbieżne, lecz brak informacji o pokryciu CGM i o obrocie erytrocytów. | Nie przypisuj przyczyny. Zapisz brakujące informacje i potrzebę dalszej oceny. |
+| GML4 | Na wydruku wpisano tylko „6,9%”, bez nazwy wskaźnika i typu badania. | Nie zgaduj, że to HbA1c. Potwierdź pochodzenie wartości przed interpretacją. |
+| GML5 | W notatce zaproponowano fruktozaminę jako orientacyjny wskaźnik monitorowania, po czym nazwano ją potwierdzeniem rozpoznania. | Oddziel rolę monitorowania od reguł rozpoznania. Nie przypisuj alternatywnemu markerowi progów HbA1c. |
+
+**Ćwiczenie:** [karty GML (CSV)](materialy/4_3_karta_gmi_i_hba1c.csv). Materiał dydaktyczny, nie rozpoznanie ani porada dotycząca leczenia.
+
+1. American Diabetes Association Professional Practice Committee for Diabetes. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises. Diabetes Care. 2026;49(Suppl 1). [Rozdział 6, tabela 6.2 i zalecenie 6.1](https://doi.org/10.2337/dc26-s006). Odczyt 9 XII 2026.
+2. American Diabetes Association Professional Practice Committee for Diabetes. Diagnosis and Classification of Diabetes. Diabetes Care. 2026;49(Suppl 1). [Rozdział 2 i zalecenie 2.4](https://doi.org/10.2337/dc26-s002). Odczyt 9 XII 2026. Wytyczne amerykańskie, nie określają polskich uprawnień zawodowych.
+
 ### 3.7. Glikemia w ciąży – odrębność kryteriów
 
 Ciąża zmienia fizjologię gospodarki węglowodanowej, a kryteria rozpoznawania cukrzycy ciążowej są odrębne od kryteriów dla osób niebędących w ciąży. W zależności od przyjętego protokołu stosuje się jedno- lub dwuetapową strategię diagnostyczną, z innymi wartościami progowymi i czasami pobrania.
