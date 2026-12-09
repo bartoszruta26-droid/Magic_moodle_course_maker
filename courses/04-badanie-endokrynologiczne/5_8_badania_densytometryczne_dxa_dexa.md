@@ -1184,6 +1184,22 @@ Są to wartości referencyjne ISCD do oceny jakości, a nie uniwersalne parametr
 
 **Praca własna:** [karta PLD (CSV)](assets/5_8_karta_precyzji_lokalnego_protokolu.csv). Przy każdej scence zaznacz osobno: reprezentatywność, powtórzenia, ponowne pozycjonowanie i wynik precyzji. Jeżeli dane nie wystarczają, wskaż brakujące pole zamiast kwalifikować pomiar. Źródło odczytano 9 XII 2026. Przykłady uczą oceny dokumentacji; nie instruują kursanta w wykonywaniu dodatkowych ekspozycji. Faktyczna procedura wymaga uprawnionego zespołu, zgody uczestników i przestrzegania miejscowych reguł ochrony radiologicznej.
 
+<a id="dxa-dwa-okna-oceny-precyzji"></a>
+
+### 15.8. Dwa zegary w ocenie precyzji DXA: zbieranie zestawu i odstęp u jednej osoby
+
+**Cel:** nie mylić czasu zebrania wszystkich danych operatora z odstępem między powtórzeniami dla jednej osoby. [ISCD, „Precision Assessment & Calculator FAQs”](https://iscd.org/resources/precision-assessment-calculator-faqs/) nie podaje sztywnego czasu kompletowania zestawu, jeśli technika pozostaje stała. Krótszy okres może ograniczyć wpływ niedostrzeżonych zmian aparatury. W ramach pojedynczego zestawu powtórzeń odstęp ma inne znaczenie: zbyt długi może wprowadzić rzeczywistą zmianę badanego parametru obok zmienności pomiaru. Gdy w trakcie zbierania doszło do istotnej naprawy, ocenę wcześniejszych zapisów uzależnij od charakteru zdarzenia. To nie jest protokół kalibracji dwóch urządzeń ani zalecenie terminu rutynowej kontroli klinicznej.
+
+| Karta | Fikcyjna sytuacja | Granica wniosku |
+|---|---|---|
+| OCP1 | Cały nabór do fikcyjnej oceny trwał 42 dni. Powtórzenia każdej osoby wykonano w jednym dniu, a technikę i stan aparatu udokumentowano jako stabilne. | Nie odrzucaj automatycznie zestawu za przekroczenie 30 dni. Sprawdź stabilność techniki, wyposażenia i pozostałe warunki protokołu. |
+| OCP2 | Zestaw zamknięto po 21 dniach, lecz u jednej osoby odstęp między dwiema próbami wyniósł 18 dni. | Krótki czas zbierania całego zestawu nie potwierdza krótkiego odstępu w danej parze. Oznacz możliwość rzeczywistej zmiany zamiast przypisywać całą różnicę nieprecyzyjności. |
+| OCP3 | W połowie zbierania zestawu nastąpiła awaria i istotna naprawa; przedtem i potem wypełniono po kilka kart. | Nie łącz rejestrów automatycznie. Sprawdź charakter awarii i naprawy; część wykonana przed zdarzeniem może wymagać odrębnej oceny i wymiany danych. |
+| OCP4 | Daty powtórzeń są znane, ale operator w połowie okresu zmienił sposób pozycjonowania. | Brak sztywnej liczby dni dotyczy stabilnej techniki. Udokumentowana zmiana techniki wymaga odrębnej oceny zamiast założenia porównywalności. |
+| OCP5 | Jest jedynie data podpisania zbiorczego protokołu. Nie ma dat poszczególnych skanów ani informacji o zmianach aparatury. | Oznacz oba braki oddzielnie. Nie wyliczaj z daty podpisu odstępów pomiaru ani nie zakładaj braku zmian wyposażenia. |
+
+**Praca własna:** [karta OCP (CSV)](assets/5_8_karta_okien_oceny_precyzji.csv). Utwórz dwa pola dat: zakres zbierania danych operatora i odstęp w każdej udokumentowanej parze. W OCP3 dopisz osobno czas awarii i zakres naprawy. Źródło odczytano 9 XII 2026. Ćwiczenie dotyczy wyłącznie czytania fikcyjnych rejestrów; nie jest instrukcją wykonywania dodatkowych ekspozycji.
+
 ## 16. Interpretacja wyniku – praktyczny algorytm
 
 ### 16.1. Kolejność analizy

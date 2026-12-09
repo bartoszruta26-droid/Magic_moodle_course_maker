@@ -1,0 +1,6 @@
+"id","scenka","granica wniosku"
+"OCP1","Cały nabór do fikcyjnej oceny trwał 42 dni. Powtórzenia każdej osoby wykonano w jednym dniu, a technikę i stan aparatu udokumentowano jako stabilne.","Nie odrzucaj automatycznie zestawu za przekroczenie 30 dni. Sprawdź stabilność techniki, wyposażenia i pozostałe warunki protokołu."
+"OCP2","Zestaw zamknięto po 21 dniach, lecz u jednej osoby odstęp między dwiema próbami wyniósł 18 dni.","Krótki czas zbierania całego zestawu nie potwierdza krótkiego odstępu w danej parze. Oznacz możliwość rzeczywistej zmiany zamiast przypisywać całą różnicę nieprecyzyjności."
+"OCP3","W połowie zbierania zestawu nastąpiła awaria i istotna naprawa; przedtem i potem wypełniono po kilka kart.","Nie łącz rejestrów automatycznie. Sprawdź charakter awarii i naprawy; część wykonana przed zdarzeniem może wymagać odrębnej oceny i wymiany danych."
+"OCP4","Daty powtórzeń są znane, ale operator w połowie okresu zmienił sposób pozycjonowania.","Brak sztywnej liczby dni dotyczy stabilnej techniki. Udokumentowana zmiana techniki wymaga odrębnej oceny zamiast założenia porównywalności."
+"OCP5","Jest jedynie data podpisania zbiorczego protokołu. Nie ma dat poszczególnych skanów ani informacji o zmianach aparatury.","Oznacz oba braki oddzielnie. Nie wyliczaj z daty podpisu odstępów pomiaru ani nie zakładaj braku zmian wyposażenia."
