@@ -1,0 +1,7 @@
+"karta","sytuacja","klucz"
+"NWM1","W tygodniu 12. żyjąca uczestniczka nie odpowiedziała na ankietę.","Sprawność jest co do zasady określona; pomiaru brakuje. Opisz brak osobno, nie nadając zera."
+"NWM2","Uczestnik zmarł w tygodniu 8.; pomiar sprawności przewidziano na tydzień 12.","Nie ma wyniku tej skali w tygodniu 12. pod zwykłą definicją. Zero oznaczałoby narzuconą wartość, nie obserwację."
+"NWM3","Średnia sprawność osób żyjących to 72 i 68; do terminu zmarło 19 i 5 osób.","Zapisz średnie i zgony osobno. Na podstawie samych średnich ocalałych nie wnioskuj o efekcie przydziału dla całej próby."
+"NWM4","Raport definiuje wynik „zgon do tygodnia 12. lub niesamodzielność w tygodniu 12.”, z pełną obserwacją.","Ustal pierwszy warunek i oceń drugi u osób żyjących. Zdarzenie złożone licz raz na osobę; przedstaw także każdą składową i jej mianownik."
+"NWM5","Raport podaje jedynie wynik złożony bez definicji niesamodzielności ani oddzielnych liczb.","Nie rekonstruuj składowych z jednej proporcji. Poszukaj definicji, reguł analizy i tabeli składowych."
+"NWM6","Zespół po odczytaniu wyników zdecydował, że zgon zajmie najgorszą kategorię.","Taka reguła zmienia pytanie; nie nazywaj jej zwykłą imputacją ani analizą zaplanowaną z góry. Zapisz moment zmiany i traktuj wynik jako dodatkowy."

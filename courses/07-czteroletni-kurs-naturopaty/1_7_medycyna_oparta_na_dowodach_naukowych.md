@@ -1860,6 +1860,44 @@ Jeżeli losowano osoby, wiele prób tej samej osoby nie tworzy wielu niezależni
 
 1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.2.1 i 6.2.6](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
 
+<a id="wynik-warunkowy-po-przydziale"></a>
+
+### 1.7.49.43. Wynik mierzony po zdarzeniu pośrednim: kto trafia do mianownika?
+
+Niektóre wyniki mają sens dopiero po zdarzeniu pośrednim, np. czas samodzielnego ukończenia drugiego etapu istnieje tylko u osób, które na ten etap weszły. Jeśli wejście następuje po losowaniu, przydział może zmienić zarówno liczebność, jak i skład podzbiorów. Samo losowanie całej próby nie czyni więc porównania uczestników drugiego etapu porównaniem randomizowanym. Rozróżnij opis podzbioru od osobnego, dokładnie zdefiniowanego wyniku dla wszystkich wylosowanych.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+| --- | --- | --- |
+| WZW1 | W obu ramionach po 100 osób; do drugiego etapu przeszło 60 i 30. | Zapisz oddzielnie przydzielonych i zakwalifikowanych. Różne podzbiory powstały po losowaniu. |
+| WZW2 | Drugi etap ukończyło 30 z 60 i 18 z 30 osób, które do niego weszły. | Warunkowe odsetki to 50% i 60%; ukończenie całej ścieżki to 30/100 i 18/100 przy znanych losach wszystkich. Jeden wynik nie poprawia drugiego; opisują inne pytania. |
+| WZW3 | Po obu stronach do etapu drugiego weszło po 40 osób. | Jednakowa liczebność nie dowodzi jednakowego składu ani zachowania porównywalności po selekcji. |
+| WZW4 | W protokole zapowiedziano analizę czasu tylko wśród osób, które weszły do etapu drugiego. | Zapowiedź ogranicza dowolność raportowania, ale nie usuwa selekcji po losowaniu. Opisz adresatów wyniku. |
+| WZW5 | W drugim ramieniu żadna osoba nie weszła do drugiego etapu ze 100. | Warunkowy odsetek ukończenia to brak wartości, nie 0%. Przy pełnej obserwacji odsetek ukończenia całej ścieżki wynosi 0/100. |
+| WZW6 | W raporcie pozostawiono niewyjaśnione losy 8 wylosowanych osób. | Nie utożsamiaj nieznanego przebiegu z brakiem ukończenia. Poproś o przepływ uczestników i sposób postępowania z brakami. |
+
+**Praca własna:** [karta WZW (CSV)](media/1_7_karta_wyniku_warunkowego.csv). Wypisz osobno liczbę wylosowanych, populację wyniku oraz powód, dla którego obserwacja jest nieobecna. To przykłady metodyczne, nie zalecenia kliniczne.
+
+1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.9](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
+<a id="wynik-niezdefiniowany-a-brak-danych"></a>
+
+### 1.7.49.44. Wynik niezdefiniowany nie jest wynikiem równym zero
+
+Rozdziel wynik możliwy do określenia, lecz nieodnotowany, od wyniku, którego po określonym zdarzeniu nie da się zdefiniować. Przykładowo niezmierzony wynik sprawności u żyjącej osoby to inna sytuacja niż brak możliwości określenia sprawności w tym samym terminie po śmierci. Wpisanie zera nie jest neutralnym uzupełnieniem. Wynik złożony lub uporządkowanie stanów może odpowiedzieć na inne pytanie, ale wymaga jawnej definicji, uzasadnienia i pokazania składowych.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+| --- | --- | --- |
+| NWM1 | W tygodniu 12. żyjąca uczestniczka nie odpowiedziała na ankietę. | Sprawność jest co do zasady określona; pomiaru brakuje. Opisz brak osobno, nie nadając zera. |
+| NWM2 | Uczestnik zmarł w tygodniu 8.; pomiar sprawności przewidziano na tydzień 12. | Nie ma wyniku tej skali w tygodniu 12. pod zwykłą definicją. Zero oznaczałoby narzuconą wartość, nie obserwację. |
+| NWM3 | Średnia sprawność osób żyjących to 72 i 68; do terminu zmarło 19 i 5 osób. | Zapisz średnie i zgony osobno. Na podstawie samych średnich ocalałych nie wnioskuj o efekcie przydziału dla całej próby. |
+| NWM4 | Raport definiuje wynik „zgon do tygodnia 12. lub niesamodzielność w tygodniu 12.”, z pełną obserwacją. | Ustal pierwszy warunek i oceń drugi u osób żyjących. Zdarzenie złożone licz raz na osobę; przedstaw także każdą składową i jej mianownik. |
+| NWM5 | Raport podaje jedynie wynik złożony bez definicji niesamodzielności ani oddzielnych liczb. | Nie rekonstruuj składowych z jednej proporcji. Poszukaj definicji, reguł analizy i tabeli składowych. |
+| NWM6 | Zespół po odczytaniu wyników zdecydował, że zgon zajmie najgorszą kategorię. | Taka reguła zmienia pytanie; nie nazywaj jej zwykłą imputacją ani analizą zaplanowaną z góry. Zapisz moment zmiany i traktuj wynik jako dodatkowy. |
+
+**Praca własna:** [karta NWM (CSV)](media/1_7_karta_wyniku_niezdefiniowanego.csv). Wypisz osobno liczbę wylosowanych, populację wyniku oraz powód, dla którego obserwacja jest nieobecna. To przykłady metodyczne, nie zalecenia kliniczne.
+
+1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.9](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
