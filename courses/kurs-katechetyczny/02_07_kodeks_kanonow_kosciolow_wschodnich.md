@@ -1510,6 +1510,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty ZHM (CSV)](assets/02_07_karta_zezwolenie_a_waznosc.csv). Nazwij organ, przedmiot czynności i granicę wniosku. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
 
+<a id="cceo-przeszkoda-zrywajaca-i-forum"></a>
+
+### 5.87. Skutek przeszkody zrywającej a sposób jej wykazania
+
+[CCEO, kan. 790–791](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 790 odróżnia przeszkodę zrywającą od wymogu dotyczącego godziwości celebracji. W znaczeniu tego kanonu przeszkoda uniemożliwia ważne zawarcie małżeństwa, nawet gdy dotyczy tylko jednej strony, o ile rzeczywiście zachodzi i nie została zniesiona. Kan. 791 rozróżnia przeszkodę publiczną i tajną według możliwości udowodnienia jej na forum zewnętrznym, nie według liczby osób, które o niej słyszały.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| PZF1 | W warunkach fikcyjnego zadania wykazano, że przeszkoda zrywająca dotyczy tylko jednej strony. | Nie uchylaj skutku dlatego, że druga strona jej nie podlega; zakres normy obejmuje również taki przypadek. |
+| PZF2 | Rozeszła się plotka, ale nie wskazano dowodu pozwalającego wykazać przeszkodę. | Nie utożsamiaj rozgłosu z publicznym charakterem przeszkody. Sama plotka nie dowodzi także jej istnienia. |
+| PZF3 | Sprawę znają nieliczne osoby, lecz przy założeniach ćwiczenia można ją dowodowo ustalić na forum zewnętrznym. | Kryterium publicznego charakteru stanowi możliwość wykazania, nie liczba wtajemniczonych. |
+| PZF4 | W aktach widnieje wyłącznie wymóg zezwolenia z poprzedniego ćwiczenia, bez ustalenia przeszkody zrywającej. | Nie zamieniaj ograniczenia dotyczącego godziwego pobłogosławienia w orzeczenie o nieważności. |
+
+**Ćwiczenie:** [karty PZF (CSV)](assets/02_07_karta_przeszkoda_zrywajaca_forum.csv). Wskaż normę i zakres dowodów. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
+<a id="cceo-nowa-przeszkoda-a-zwyczaj"></a>
+
+### 5.88. Prawo partykularne, decyzja miejscowa i zwyczaj mają różne granice
+
+[CCEO, kan. 792–793](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 792 uzależnia ustanowienie przeszkody zrywającej w prawie partykularnym Kościoła sui iuris od najpoważniejszej przyczyny, konsultacji z zainteresowanymi biskupami eparchialnymi innych Kościołów sui iuris oraz konsultacji ze Stolicą Apostolską. Władza niższa nie może ustanawiać nowych przeszkód zrywających. Kan. 793 odrzuca zwyczaj tworzący nową przeszkodę albo przeciwny przeszkodom istniejącym. W opisie ćwiczenia badamy podstawę normy, nie kwalifikujemy osób.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| NPZ1 | W parafii od lat powtarzano miejscowy zakaz i uznano go za nową przeszkodę zrywającą. | Wieloletnia praktyka nie ustanawia takiej przeszkody; oddziel zwyczaj od wiążącej podstawy prawnej. |
+| NPZ2 | Projekt normy partykularnej wskazuje najpoważniejszą przyczynę, lecz brak konsultacji ze Stolicą Apostolską. | Zaznacz brak elementu wymaganego przez kan. 792. Nie traktuj samej przyczyny jako kompletnej podstawy. |
+| NPZ3 | W fikcyjnych aktach przedstawiono opinię zainteresowanych biskupów i zabieg o konsultację ze Stolicą Apostolską, ale nie ma dowodu ustanowienia normy. | Czynności przygotowawcze nie są dowodem obowiązywania normy. Zapytaj o potwierdzony akt. |
+| NPZ4 | Miejscowa praktyka ignoruje już istniejącą przeszkodę. | Zwyczaj przeciwny istniejącej przeszkodzie jest odrzucony; nie przypisuj mu skutku uchylenia. |
+
+**Ćwiczenie:** [karty NPZ (CSV)](assets/02_07_karta_nowa_przeszkoda_zwyczaj.csv). Wskaż normę i zakres dowodów. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.

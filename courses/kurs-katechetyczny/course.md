@@ -156,6 +156,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.84: Badanie przedślubne a wyjątkowy sposób udokumentowania faktów](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-badanie-i-dowod-w-niebezpieczenstwie) · [Karty BWD (CSV)](assets/02_07_karta_badania_i_wyjatku_dowodowego.csv).
 - [Warsztat 5.85: Znana przeszkoda, autentyczny dokument i nierozstrzygnięta wątpliwość](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-przeszkoda-i-wynik-badania) · [Karty ZPW (CSV)](assets/02_07_karta_przeszkoda_i_wynik.csv).
 - [Warsztat 5.86: Zezwolenie hierarchy miejsca dotyczy godziwego pobłogosławienia](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-zezwolenie-hierarchy-a-waznosc) · [Karty ZHM (CSV)](assets/02_07_karta_zezwolenie_a_waznosc.csv).
+- [Warsztat 5.87: Skutek przeszkody zrywającej a sposób jej wykazania](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-przeszkoda-zrywajaca-i-forum) · [Karty PZF (CSV)](assets/02_07_karta_przeszkoda_zrywajaca_forum.csv).
+- [Warsztat 5.88: Prawo partykularne, decyzja miejscowa i zwyczaj mają różne granice](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-nowa-przeszkoda-a-zwyczaj) · [Karty NPZ (CSV)](assets/02_07_karta_nowa_przeszkoda_zwyczaj.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
