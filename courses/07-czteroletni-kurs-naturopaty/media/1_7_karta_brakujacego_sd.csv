@@ -1,0 +1,7 @@
+"id","sytuacja","klucz"
+"BSD1","W dwóch niezależnych ramionach jest po 25 osób. Różnica średnich to 2 punkty. Rozważono przykładowe SD po 2 lub po 4 punkty w obu ramionach.","Różnica średnich pozostaje równa 2. Błąd standardowy wynosi około 0,57 albo 1,13; większe SD zmniejsza wagę w analizie z odwrotnością wariancji."
+"BSD2","W tych samych fikcyjnych danych różnicę 2 punkty dzieli się przez wspólne SD 2 albo 4, bez korekty małej próby.","Prosty wynik standaryzowany wynosi 1 albo 0,5. Tutaj wyższe SD zmienia również oszacowanie efektu, a nie tylko jego precyzję."
+"BSD3","Brak SD tylko dla jednego z kilkunastu małych badań; jest potencjalnie podobne źródło danych z tą samą skalą i czasem pomiaru.","Sprawdź możliwość odzyskania SD z raportu lub od autorów. Jeśli porównywalne źródło jest uzasadnione, oznacz podstawienie i pokaż analizę wrażliwości."
+"BSD4","W większości badań nie raportowano SD. Zespół chce wstawić do wszystkich jedną liczbę, by uzyskać wynik łączny.","Cochrane odradza imputację w takiej sytuacji. Rozważ opis wyników i braków zamiast wymuszać syntezę ilościową."
+"BSD5","Przy zmianie założonego SD oszacowanie łączne lub jego interpretacja wyraźnie się zmienia.","Pokaż zakres wariantów i opisz zależność wniosku od założenia. Nie wybieraj po fakcie jednego wariantu tylko dlatego, że wspiera oczekiwanie."
+"BSD6","W tabeli nie odróżniono SD odczytanego z raportu od SD przejętego z innego badania.","Dodaj oznaczenie źródła, wyniku, skali, czasu i założenia. Nie przedstawiaj imputowanych danych jako zmierzonych."

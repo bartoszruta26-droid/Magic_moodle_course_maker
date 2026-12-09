@@ -1671,6 +1671,25 @@ W poniższych ćwiczeniach mediana jest nieważona. Wartości od Q1 do Q3 opisuj
 
 **Źródło metodyczne:** Higgins JP, Li T, Deeks JJ, editors. Choosing effect measures and computing estimates of effect. In: Higgins JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al., editors. Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.5.2.10, tabela 6.5.a](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
 
+<a id="brakujace-sd-a-miara-efektu"></a>
+
+### 1.7.49.34. Brak odchylenia standardowego: co zmienia przyjęte założenie?
+
+**Cel:** odróżnić odzyskanie brakującej liczby z danych o tym samym wyniku od imputacji opartej na zewnętrznym założeniu. Najpierw poszukaj informacji w raporcie i materiałach uzupełniających albo wyjaśnienia od autorów. Jeżeli SD pozostaje niedostępne, [Cochrane, §6.5.2.7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06) opisuje ostrożne postępowanie, gdy braki dotyczą niewielkiej części badań i danych. Przy większości badań bez SD rozważ inne podsumowanie, zamiast wypełniać te pola automatycznie. W prostym porównaniu niezależnych średnich większe SD zwiększa błąd standardowy różnicy i zmniejsza jej wagę przy ważeniu odwrotnością wariancji. Przy standaryzowanej różnicy średnich SD wpływa też na mianownik miary efektu. Wynik zmieniający się wraz z założeniem należy tak opisać.
+
+| ID | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| BSD1 | W dwóch niezależnych ramionach jest po 25 osób. Różnica średnich to 2 punkty. Rozważono przykładowe SD po 2 lub po 4 punkty w obu ramionach. | Różnica średnich pozostaje równa 2. Błąd standardowy wynosi około 0,57 albo 1,13; większe SD zmniejsza wagę w analizie z odwrotnością wariancji. |
+| BSD2 | W tych samych fikcyjnych danych różnicę 2 punkty dzieli się przez wspólne SD 2 albo 4, bez korekty małej próby. | Prosty wynik standaryzowany wynosi 1 albo 0,5. Tutaj wyższe SD zmienia również oszacowanie efektu, a nie tylko jego precyzję. |
+| BSD3 | Brak SD tylko dla jednego z kilkunastu małych badań; jest potencjalnie podobne źródło danych z tą samą skalą i czasem pomiaru. | Sprawdź możliwość odzyskania SD z raportu lub od autorów. Jeśli porównywalne źródło jest uzasadnione, oznacz podstawienie i pokaż analizę wrażliwości. |
+| BSD4 | W większości badań nie raportowano SD. Zespół chce wstawić do wszystkich jedną liczbę, by uzyskać wynik łączny. | Cochrane odradza imputację w takiej sytuacji. Rozważ opis wyników i braków zamiast wymuszać syntezę ilościową. |
+| BSD5 | Przy zmianie założonego SD oszacowanie łączne lub jego interpretacja wyraźnie się zmienia. | Pokaż zakres wariantów i opisz zależność wniosku od założenia. Nie wybieraj po fakcie jednego wariantu tylko dlatego, że wspiera oczekiwanie. |
+| BSD6 | W tabeli nie odróżniono SD odczytanego z raportu od SD przejętego z innego badania. | Dodaj oznaczenie źródła, wyniku, skali, czasu i założenia. Nie przedstawiaj imputowanych danych jako zmierzonych. |
+
+**Praca własna:** [karta BSD (CSV)](media/1_7_karta_brakujacego_sd.csv). W BSD1 użyj pierwiastka z sumy `SD₁²/n₁ + SD₂²/n₂`; w BSD2 oblicz prosty iloraz bez korekty małej próby, nie utożsamiając go z każdą implementacją SMD. Zapisz osobno zmianę miary efektu i zmianę precyzji. To fikcyjna demonstracja metodologiczna, nie ocena korzyści ani szkód żadnej metody.
+
+**Źródło metodyczne:** Higgins JP, Li T, Deeks JJ, editors. Choosing effect measures and computing estimates of effect. In: Higgins JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al., editors. Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.5.2.7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
