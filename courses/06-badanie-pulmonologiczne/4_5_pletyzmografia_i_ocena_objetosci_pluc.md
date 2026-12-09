@@ -354,6 +354,42 @@ Stwierdzona nieszczelność w trakcie wypłukiwania stanowi odrębny powód odrz
 
 1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Tabela 5](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=19). Odczyt 9 XII 2026.
 
+<a id="frc-mbw-znacznik-i-fazy"></a>
+
+### 2.21. MBW: faza przygotowawcza zależy od pochodzenia znacznika
+
+W opisie standardowej metody N₂ znacznik znajduje się już w płucach: przed fazą wypłukiwania badany oddycha powietrzem, a podczas wypłukiwania przechodzi na tlen. W opisanym wariancie z gazem egzogennym przed właściwą fazą wypłukiwania wprowadza się mieszaninę ze znacznikiem do osiągnięcia równowagi składu, następnie przechodzi na powietrze. Czytaj zapis w świetle zadeklarowanego protokołu, nie jako instrukcję podawania gazów.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| ZFM1 | Raport opisuje N₂ jako znacznik i przejście z powietrza na tlen. | Zapis jest zgodny z kolejnością faz metody N₂ opisanej w standardzie; osobno oceń dane o jakości. |
+| ZFM2 | W raporcie oznaczono znacznik egzogenny, zapis fazy nasycania i następnie przejście na powietrze. | Oznacz rozdzielnie nasycanie i wypłukiwanie. Sprawdź, czy osiągnięcie równowagi rzeczywiście udokumentowano. |
+| ZFM3 | Raport dla N₂ wymienia powietrze przed wypłukiwaniem, ale nie wspomina o wprowadzaniu znacznika. | Nie oczekuj fazy nasycania znacznikiem egzogennym dla tej metody. |
+| ZFM4 | Protokół deklaruje egzogenny znacznik, lecz wydruk oznacza przejście wyłącznie jako „gaz B”. | Nie zgaduj, czym jest „gaz B”. Poproś o klucz oznaczeń i komplet faz. |
+| ZFM5 | Na udostępnionym wykresie widać spadek procentu znacznika, lecz brakuje identyfikacji gazu i typu metody. | Sam kształt krzywej nie rozstrzyga protokołu. Opisz brakujące metadane. |
+
+**Ćwiczenie:** [karta ZFM (CSV)](materialy/4_5_karta_znacznik_fazy_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). Przykłady uczą odczytu dokumentacji, nie kwalifikacji do badania.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Measurement technique](https://publications.ersnet.org/content/erj/62/4/2201519?ctkey=shareline). Odczyt 9 XII 2026.
+
+<a id="frc-mbw-rownowaga-a-stabilnosc"></a>
+
+### 2.22. MBW: równowaga znacznika nie potwierdza stabilnej objętości
+
+W wariancie egzogennym udokumentowanie równowagi mieszaniny na końcu nasycania i udokumentowanie stabilnej objętości przy przełączeniu to dwie kontrole odrębnych cech zapisu. Zaznacz, na jakiej podstawie odnotowano każdą z nich. Liczba sekund od rozpoczęcia rejestracji, sama etykieta fazy ani ukończenie wypłukiwania nie zastępują odpowiednich danych.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| RSM1 | Pracownia potwierdziła równowagę składu, ale oznaczyła wyraźne przesunięcie objętości przed przełączeniem. | Odnotuj osiągniętą równowagę i oddzielny błąd fazy wstępnej. Nie uznawaj równowagi za dowód stabilności. |
+| RSM2 | Objętość w okolicy przełączenia jest stabilna, lecz nie pokazano końca nasycania znacznikiem egzogennym. | Zapisz stabilność objętości oraz brak potwierdzenia równowagi, nie jej stwierdzony brak. |
+| RSM3 | W metryce odnotowano 60 sekund od podłączenia do interfejsu; brakuje obu przebiegów. | Sam czas nie potwierdza równowagi ani stabilności. |
+| RSM4 | Pracownia potwierdziła oba warunki wstępne, ale nie przekazała końca wypłukiwania. | Można opisać dwie kontrole startu. Ocena zakończenia i całości pozostaje otwarta. |
+| RSM5 | Napisano „nasycanie zakończone”, bez śladu lub opisu równowagi; później zapisano prawidłowy koniec. | Etykietę i wynik końca zapisz osobno. Poproś o podstawę oceny nasycania. |
+
+**Ćwiczenie:** [karta RSM (CSV)](materialy/4_5_karta_rownowaga_stabilnosc_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). Przykłady uczą odczytu dokumentacji, nie kwalifikacji do badania.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Measurement technique](https://publications.ersnet.org/content/erj/62/4/2201519?ctkey=shareline). Odczyt 9 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.

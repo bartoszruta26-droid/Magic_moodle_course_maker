@@ -1,0 +1,6 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"ZFM1","Raport opisuje N₂ jako znacznik i przejście z powietrza na tlen.","Zapis jest zgodny z kolejnością faz metody N₂ opisanej w standardzie; osobno oceń dane o jakości."
+"ZFM2","W raporcie oznaczono znacznik egzogenny, zapis fazy nasycania i następnie przejście na powietrze.","Oznacz rozdzielnie nasycanie i wypłukiwanie. Sprawdź, czy osiągnięcie równowagi rzeczywiście udokumentowano."
+"ZFM3","Raport dla N₂ wymienia powietrze przed wypłukiwaniem, ale nie wspomina o wprowadzaniu znacznika.","Nie oczekuj fazy nasycania znacznikiem egzogennym dla tej metody."
+"ZFM4","Protokół deklaruje egzogenny znacznik, lecz wydruk oznacza przejście wyłącznie jako „gaz B”.","Nie zgaduj, czym jest „gaz B”. Poproś o klucz oznaczeń i komplet faz."
+"ZFM5","Na udostępnionym wykresie widać spadek procentu znacznika, lecz brakuje identyfikacji gazu i typu metody.","Sam kształt krzywej nie rozstrzyga protokołu. Opisz brakujące metadane."

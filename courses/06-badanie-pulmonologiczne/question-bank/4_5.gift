@@ -269,3 +269,27 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Potwierdzono brak przecieku.#Opis nie zawiera takiego wniosku.
 ~Potwierdzono przeciek.#Braku danych nie można uznać za obserwację.
 }
+
+::PUL45_ZFM1:: Raport deklaruje MBW wykorzystujące azot obecny w płucach. Czy brak etapu wprowadzenia znacznika egzogennego jest uchybieniem? {
+=Nie, to inna metoda; sprawdź dane dotyczące właściwej fazy wstępnej.#Pochodzenie znacznika zmienia opis faz.
+~Tak, każda próba wymaga wprowadzenia egzogennego gazu.#Standard odróżnia warianty.
+~Nie można wtedy analizować żadnego śladu.#Można opisać dostępne elementy właściwej metody.
+}
+
+::PUL45_ZFM2:: Wykres opisano jako „gaz B”, bez klucza. Jak zaklasyfikować etap? {
+=Pozostawić identyfikację niepotwierdzoną i uzyskać opis protokołu.#Etykieta nie ujawnia składu.
+~Przyjąć, że to powietrze.#Wykres tego nie potwierdza.
+~Uznać właściwy gaz na podstawie samego FRC.#Wartość FRC nie identyfikuje gazu.
+}
+
+::PUL45_RSM1:: W wariancie egzogennym potwierdzono równowagę składu, ale stwierdzono niestabilną objętość przy przełączeniu. Co odnotować? {
+=Oddzielnie spełnienie warunku równowagi i błąd stabilności.#Jedna obserwacja nie wyklucza drugiej.
+~Oba warunki spełniono.#Równowaga mieszaniny nie opisuje objętości.
+~Żadnej kontroli nie przeprowadzono.#Opis zawiera dwie osobne obserwacje.
+}
+
+::PUL45_RSM2:: Przez 60 sekund rejestrowano przygotowanie, lecz nie ma przebiegów ani opisu kontroli. Co potwierdzono? {
+=Czas przygotowania; równowagi i stabilności nie można potwierdzić na tej podstawie.#Czas nie zastępuje odpowiednich obserwacji.
+~Tylko równowagę gazu.#Brakuje danych o składzie.
+~Tylko stabilność objętości.#Brakuje danych o objętości.
+}

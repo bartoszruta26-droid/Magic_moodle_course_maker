@@ -1,0 +1,6 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"RSM1","Pracownia potwierdziła równowagę składu, ale oznaczyła wyraźne przesunięcie objętości przed przełączeniem.","Odnotuj osiągniętą równowagę i oddzielny błąd fazy wstępnej. Nie uznawaj równowagi za dowód stabilności."
+"RSM2","Objętość w okolicy przełączenia jest stabilna, lecz nie pokazano końca nasycania znacznikiem egzogennym.","Zapisz stabilność objętości oraz brak potwierdzenia równowagi, nie jej stwierdzony brak."
+"RSM3","W metryce odnotowano 60 sekund od podłączenia do interfejsu; brakuje obu przebiegów.","Sam czas nie potwierdza równowagi ani stabilności."
+"RSM4","Pracownia potwierdziła oba warunki wstępne, ale nie przekazała końca wypłukiwania.","Można opisać dwie kontrole startu. Ocena zakończenia i całości pozostaje otwarta."
+"RSM5","Napisano „nasycanie zakończone”, bez śladu lub opisu równowagi; później zapisano prawidłowy koniec.","Etykietę i wynik końca zapisz osobno. Poproś o podstawę oceny nasycania."
