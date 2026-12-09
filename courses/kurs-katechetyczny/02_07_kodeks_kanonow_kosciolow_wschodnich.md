@@ -1000,6 +1000,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty WZA (CSV)](assets/02_07_karta_wyjatkow_zastrzezenia.csv). Wskaż właściwą normę i oddziel jej skutek od innych przesłanek. Tekst łaciński sprawdzono 9 XII 2026. To parafraza dydaktyczna, nie rozstrzygnięcie rzeczywistej sprawy.
 
+<a id="pieczec-i-tajemnica-pokuty"></a>
+
+### 5.53. Pieczęć spowiedzi a obowiązek zachowania tajemnicy
+
+[CCEO, kan. 733 §§1–2](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] odróżnia nienaruszalną pieczęć sakramentalną spowiednika od obowiązku zachowania tajemnicy, który wiąże także tłumacza i inne osoby, jeśli poznały treść grzechów ze spowiedzi. Kanon wyraźnie nie ogranicza zakazu zdradzenia penitenta do wypowiedzenia jego nazwiska. W ćwiczeniu nie odtwarzamy żadnej spowiedzi: rozpoznajemy role i rodzaj chronionej informacji.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| PTS1 | W scenariuszu spowiednik nie używa imienia, ale słuchacz może jednoznacznie ustalić tożsamość penitenta na podstawie aluzji. | Oceń ryzyko zdradzenia słowem lub znakiem, nie tylko brak nazwiska. |
+| PTS2 | Przy fikcyjnej spowiedzi asystował tłumacz językowy i poznał treść. | Wskaż obowiązek zachowania tajemnicy z §2, bez utożsamiania roli tłumacza ze spowiednikiem. |
+| PTS3 | Osoba trzecia uzyskała wiadomość o grzechach ze spowiedzi, choć nie uczestniczyła w niej jako tłumacz. | Nie zawężaj §2 do zamkniętej listy ról. Istotne jest pochodzenie wiadomości. |
+| PTS4 | Przygotowano całkowicie wymyśloną kartę o rolach, bez informacji pochodzącej ze spowiedzi. | Karta nie wymaga przywołania rzeczywistej treści. Zachowaj fikcyjność przykładów. |
+
+**Ćwiczenie:** [karty (CSV)](assets/02_07_karta_pieczeci_i_tajemnicy.csv). Nazwij rolę, źródło informacji i zakres normy. Tekst łaciński odczytano 9 XII 2026. To parafraza dydaktyczna prawa katolickich Kościołów wschodnich, nie instrukcja rozstrzygania obowiązków w prawie państwowym ani realnego zgłoszenia.
+
+<a id="wiedza-ze-spowiedzi-i-zarzadzanie"></a>
+
+### 5.54. Użycie wiedzy to nie to samo co jej ujawnienie
+
+[CCEO, kan. 734 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] chroni przed wykorzystaniem wiedzy uzyskanej ze spowiedzi na niekorzyść penitenta, nawet gdy nie występuje ryzyko jej ujawnienia. Osoba sprawująca władzę nie może posługiwać się taką wiedzą w zarządzaniu na forum zewnętrznym. Kanon odrębnie stanowi, że kierujący instytucją wychowawczą zasadniczo nie powinni spowiadać własnych wychowanków. W scenariuszach odróżniaj kompetencję, źródło wiadomości i cel jej użycia.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| UWS1 | Spowiednik zamierza oprzeć niekorzystne dla penitenta działanie na wiedzy ze spowiedzi, ale niczego nikomu nie mówi. | To nadal pytanie o niedopuszczalne użycie wiedzy z §1, nie tylko o ujawnienie. |
+| UWS2 | Osoba pełniąca urząd chce wykorzystać wyłącznie wiadomość ze spowiedzi przy zewnętrznej decyzji administracyjnej. | Oddziel urząd od forum sakramentalnego: §2 wyklucza takie użycie. |
+| UWS3 | Raport opisuje dwa źródła wiedzy, ale nie wiadomo, które było podstawą decyzji. | Nie twierdź, że decyzja ma niezależną podstawę bez jej wykazania. Nie uzupełniaj raportu treścią spowiedzi. |
+| UWS4 | Uczestnik odczytuje §3 jako bezwzględny zakaz wobec każdej osoby zaangażowanej w edukację. | Zachowaj zakres normy: chodzi o kierujących instytucjami w odniesieniu do własnych wychowanków, zasadniczo. |
+
+**Ćwiczenie:** [karty (CSV)](assets/02_07_karta_uzycia_wiedzy_spowiedzi.csv). Nazwij rolę, źródło informacji i zakres normy. Tekst łaciński odczytano 9 XII 2026. To parafraza dydaktyczna prawa katolickich Kościołów wschodnich, nie instrukcja rozstrzygania obowiązków w prawie państwowym ani realnego zgłoszenia.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -1010,7 +1040,7 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2 i 724–729 sprawdzono 9 XII 2026.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–734 sprawdzono 9 XII 2026.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
