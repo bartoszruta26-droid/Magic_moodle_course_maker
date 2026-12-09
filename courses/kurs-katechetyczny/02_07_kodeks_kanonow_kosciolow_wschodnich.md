@@ -1360,6 +1360,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty PID (CSV)](assets/02_07_karta_podania_imion_i_przygotowania.csv). Wskaż właściwego aktora i oddziel dokument lub czynność przygotowawczą od decyzji. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani ocena rzeczywistej osoby.
 
+<a id="cceo-czas-i-wpis-swiecen"></a>
+
+### 5.77. Celebracja święceń a wpis po jej dokonaniu
+
+[CCEO, kan. 773 i 774 §1](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 773 podaje zwyczajną regułę celebracji w kościele w niedzielę lub dzień świąteczny, przy możliwie licznym udziale wiernych, z zastrzeżeniem słusznej przyczyny przemawiającej za odmiennym rozwiązaniem. Kan. 774 §1 dotyczy innego etapu: po celebracji w specjalnej księdze przechowywanej w archiwum kurii eparchialnej odnotowuje się imiona wyświęconych i biskupa udzielającego święceń oraz miejsce i datę. Wymogi dotyczące miejsca, czasu i rejestracji należy omawiać odrębnie od pytania o ważność sakramentu.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| CWS1 | Program przewiduje celebrację w niedzielę, lecz wydarzenie dopiero zaplanowano. | Plan odzwierciedla zwyczajną regułę czasu. Nie dowodzi, że święceń już udzielono ani że istnieje wpis. |
+| CWS2 | W fikcyjnym opisie celebrację wyznaczono poza niedzielą i dniem świątecznym. Ktoś uznaje ją z tego powodu za nieważną. | Kan. 773 przewiduje możliwość odstępstwa ze słusznej przyczyny. Z samej daty nie rozstrzygaj ważności. |
+| CWS3 | Notatka robocza po wydarzeniu podaje miejsce i dzień, ale nie identyfikuje szafarza. | Kan. 774 §1 wymienia też wyświęconych i biskupa udzielającego święceń. Skrót nie potwierdza pełnego wpisu. |
+| CWS4 | Uczestnik przywołuje publiczną relację i zdjęcia jako dowód, że dokonano wpisu do księgi. | Oddziel relację o wydarzeniu od zapisu w archiwum kurii. Jedno nie potwierdza automatycznie drugiego. |
+
+**Ćwiczenie:** [karty CWS (CSV)](assets/02_07_karta_celebracji_i_wpisu.csv). Wskaż, o jakiej czynności i o jakim dowodzie mowa. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład, wzór świadectwa ani rozstrzygnięcie sprawy.
+
+<a id="cceo-swiadectwo-i-powiadomienie"></a>
+
+### 5.78. Świadectwo święceń i zawiadomienie parafii chrztu
+
+[CCEO, kan. 774 §2 i 775](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Biskup udzielający święceń przekazuje każdemu wyświęconemu autentyczne świadectwo ich przyjęcia. Gdy święceń udzielono na podstawie dymisoriów, wyświęcony przedstawia świadectwo własnemu biskupowi eparchialnemu albo wyższemu przełożonemu w celu odnotowania w odpowiedniej księdze. Kan. 775 opisuje osobną czynność: biskup eparchialny albo wyższy przełożony przekazuje wiadomość o święceniach każdego diakona proboszczowi, u którego odnotowano chrzest wyświęconego. Nie utożsamiaj świadectwa, wpisu i zawiadomienia.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| SZP1 | Fikcyjna notatka wymienia wystawione świadectwo, ale nie wskazuje przekazania wiadomości do parafii chrztu diakona. | Świadectwo i zawiadomienie to inne czynności. Bez odrębnego dowodu nie stwierdzaj, że powiadomiono proboszcza. |
+| SZP2 | Kandydat otrzymał dymisoria przed celebracją i uważa je za świadectwo po święceniach. | Dymisoria i świadectwo przyjętych święceń mają inną funkcję. Dokument przygotowawczy nie potwierdza późniejszego wydarzenia. |
+| SZP3 | Święceń udzielił inny biskup na podstawie prawnie wystawionych dymisoriów. Fikcyjna notatka wspomina tylko wydanie świadectwa. | Oddziel wystawienie świadectwa od przedstawienia go własnemu biskupowi eparchialnemu lub wyższemu przełożonemu. |
+| SZP4 | Zawiadomienie ma trafić do parafii zamieszkania, choć chrzest odnotowano gdzie indziej. | Kan. 775 wskazuje proboszcza, u którego odnotowano chrzest. Bieżące zamieszkanie nie jest tym samym kryterium. |
+
+**Ćwiczenie:** [karty SZP (CSV)](assets/02_07_karta_swiadectwa_i_powiadomienia.csv). Wskaż, o jakiej czynności i o jakim dowodzie mowa. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład, wzór świadectwa ani rozstrzygnięcie sprawy.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
