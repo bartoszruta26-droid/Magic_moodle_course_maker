@@ -1960,3 +1960,46 @@ def test_validation_flags_book_numbering_and_subchapter_options_before_export(tm
         with pytest.raises(ValueError, match=error):
             export_course_json(course, output)
         assert output.read_bytes() == previous
+
+
+def test_validation_and_export_agree_on_explicit_book_chapter_ids(tmp_path):
+    import pytest
+    import yaml
+
+    from magic_moodle.validation import validate_course
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    config = book / "book.yaml"
+    output = tmp_path / "manifest.json"
+    first = {"title": "Ten sam tytuł", "content": "", "id": "stary-1"}
+    second = {"title": "Ten sam tytuł", "content": "Drugi rozdział", "id": "stary-1"}
+
+    def load(chapters):
+        config.write_text(yaml.safe_dump({"book": {"chapters": chapters}}), encoding="utf-8")
+        return load_course(source)
+
+    # Export allows duplicate titles and preserves an explicitly supplied ID
+    # (including surrounding whitespace) when the effective keys differ.
+    for field in (" oddzielny_2 ", None):
+        chapters = [first, {**second, "source_id": field}]
+        good = load(chapters)
+        assert validate_course(good).ok
+        previous = export_course_json(good, output).read_bytes()
+        assert json.loads(previous)["sections"][0]["activities"][0]["resource"]["chapters"] == chapters
+
+    for chapter, finding, message in (
+        (second, "BOOK_CHAPTER_SOURCE_ID_DUPLICATE", "powtórzony source_id"),
+        ({**second, "source_id": " stary-1 "}, "BOOK_CHAPTER_SOURCE_ID_DUPLICATE", "powtórzony source_id"),
+        ({**second, "source_id": ""}, "BOOK_CHAPTER_SOURCE_ID_INVALID", "source_id rozdziału nr 2"),
+        ({**second, "source_id": "spacja w środku"}, "BOOK_CHAPTER_SOURCE_ID_INVALID", "source_id rozdziału nr 2"),
+        ({**second, "source_id": 5}, "BOOK_CHAPTER_SOURCE_ID_INVALID", "source_id rozdziału nr 2"),
+        ({**second, "source_id": "x" * 101}, "BOOK_CHAPTER_SOURCE_ID_INVALID", "source_id rozdziału nr 2"),
+    ):
+        bad = load([first, chapter])
+        errors = validate_course(bad).errors
+        assert [(err.code, "nr 2" in err.message) for err in errors] == [(finding, True)]
+        with pytest.raises(ValueError, match=message):
+            export_course_json(bad, output)
+        assert output.read_bytes() == previous

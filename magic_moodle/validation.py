@@ -6,7 +6,7 @@ from pathlib import Path
 
 import yaml
 
-from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering
+from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
 from .models import Course
 
 
@@ -89,6 +89,7 @@ def validate_course(course: Course) -> ValidationReport:
                     report.add("error", "BOOK_CHAPTER_COUNT_INVALID", target,
                                f"Książka musi zawierać od 1 do {MAX_BOOK_CHAPTERS} rozdziałów.")
                     continue
+                chapter_source_ids: set[str] = set()
                 for index, chapter in enumerate(chapters):
                     chapter_file = chapter.get("content_file") if isinstance(chapter, dict) else None
                     if isinstance(chapter, dict):
@@ -103,6 +104,17 @@ def validate_course(course: Course) -> ValidationReport:
                         if not isinstance(title, str) or not title.strip() or len(title.strip()) > 255:
                             report.add("error", "BOOK_CHAPTER_TITLE_INVALID", target,
                                        f"Niepoprawny tytuł rozdziału nr {index + 1}; limit to 255 znaków.")
+                        explicit_id = chapter.get("source_id", chapter.get("id"))
+                        if explicit_id is not None:
+                            key = normalized_book_source_id(explicit_id)
+                            if key is None:
+                                report.add("error", "BOOK_CHAPTER_SOURCE_ID_INVALID", target,
+                                           f"Niepoprawny source_id rozdziału nr {index + 1}; oczekiwano 1–100 znaków ASCII identyfikatora.")
+                            elif key in chapter_source_ids:
+                                report.add("error", "BOOK_CHAPTER_SOURCE_ID_DUPLICATE", target,
+                                           f"Powtórzony source_id rozdziału nr {index + 1}: {key!r}.")
+                            else:
+                                chapter_source_ids.add(key)
                     if isinstance(chapter, dict) and "content_file" not in chapter:
                         # Match export: an explicit inline string, even empty,
                         # is distinct from an absent or mistyped text source.

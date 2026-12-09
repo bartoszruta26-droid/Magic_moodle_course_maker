@@ -14,7 +14,7 @@ from typing import Any
 
 from .activity_intro import valid_assignment_intro, valid_short_intro
 from .activity_urls import normalize_activity_url
-from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering
+from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
 from .gift import GiftParseError, LEGACY_MED10_COURSE, parse_gift
 from .io_utils import atomic_write_text
 from .models import Activity, Course, Section
@@ -88,9 +88,8 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
             # rewriting either field or inventing explicit IDs from titles.
             explicit_id = chapter.get("source_id", chapter.get("id"))
             if explicit_id is not None:
-                source_key = explicit_id.strip() if isinstance(explicit_id, str) else ""
-                if (not 1 <= len(source_key) <= 100
-                        or not all(ch.isascii() and (ch.isalnum() or ch in "._-") for ch in source_key)):
+                source_key = normalized_book_source_id(explicit_id)
+                if source_key is None:
                     raise ValueError(
                         f"Książka {activity.ref!r}: source_id rozdziału nr {index} musi mieć 1–100 "
                         "znaków ASCII (litery, cyfry, kropki, myślniki lub podkreślenia)."
