@@ -1,0 +1,11 @@
+::KEO01:: Przed próbą osoba zgłasza napięcie. W trakcie potrzebuje powtórzenia polecenia. Który zapis jest uzasadniony? {
+=Zgłosiła napięcie; instrukcję trzeba było powtórzyć.#Zapisy rozróżniają relację osoby i obserwację, bez przypisywania przyczyny.
+~Napięcie spowodowało wszystkie trudności.#Z samego współwystąpienia nie wynika taki związek.
+~Powtórzenie polecenia stanowi rozpoznanie zaburzenia lękowego.#Pojedyncza obserwacja nie wyznacza rozpoznania.
+}
+
+::KEO02:: W ocenie łączonej opisano orientację, ale nie ma zapisu samopoczucia ani zachowania. Co wpisać w podsumowaniu? {
+=Samopoczucie i zachowanie nie zostały udokumentowane.#Brak zapisu nie przesądza, czy dokonano obserwacji ani jaki był jej wynik.
+~Samopoczucie i zachowanie były prawidłowe.#To wniosek bez dowodu.
+~Wynik orientacji pozwala uzupełnić oba brakujące obszary.#Orientacja, samopoczucie i zachowanie opisują różne informacje.
+}

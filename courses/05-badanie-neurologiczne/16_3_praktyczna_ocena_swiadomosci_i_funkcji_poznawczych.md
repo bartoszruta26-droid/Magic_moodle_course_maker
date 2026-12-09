@@ -184,6 +184,22 @@ Uwaga potrzebna jest do śledzenia rozmowy lub słuchania instrukcji. Prawidłow
 
 **Ćwiczenie:** [karta PIT (CSV)](materialy/16_3_karta_pomocy_i_treningu.csv) i [dwa pytania GIFT](question-bank/16_3_pomoc_i_trening.gift). Dla PIT3 zaproponuj dwie oddzielne rubryki obserwacji. Dla PIT5 wskaż, czego nie da się ustalić ze wspólnej zmiany dwóch warunków. Źródło brytyjskie odczytano 9 XII 2026; materiał służy ćwiczeniu dokumentacji, nie wyborowi terapii dla konkretnej osoby.
 
+<a id="kontekst-emocjonalny-a-wynik-oceny"></a>
+
+#### 2.2.10. Kontekst emocjonalny a wynik obserwacji poznawczej
+
+[NICE NG252, zalecenia 1.18.5–1.18.6](https://www.nice.org.uk/guidance/NG252/chapter/rehabilitation-to-maintain-improve-or-support-function) wskazuje, że w łączonej ocenie neuropsychologicznej trzeba uwzględnić funkcje poznawcze, samopoczucie emocjonalne i zachowanie. Trudności emocjonalne mogą wpływać na funkcjonowanie poznawcze. W zapisie rozdziel jednak **zgłoszone samopoczucie, widoczne zachowanie, warunki badania i wynik zadania**. Ich współwystąpienie nie pozwala samo w sobie ustalić, co spowodowało wynik. Nie zastępuj nieznanej przyczyny etykietą diagnostyczną i nie traktuj brakujących danych jako prawidłowych.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+|---|---|---|
+| KEO1 | Przed zadaniem osoba mówi, że jest bardzo zdenerwowana. Podczas próby potrzebuje dwóch powtórzeń instrukcji. | Zapisz zgłoszenie i obserwację oddzielnie. Nie przypisuj potrzeby powtórzeń wyłącznie napięciu. |
+| KEO2 | W dzienniku widnieje gorszy wynik. W tym samym dniu odnotowano obniżony nastrój i inną porę badania. | Udokumentuj okoliczności i warunek porównania. Dane nie wskazują samodzielnie przyczyny zmiany. |
+| KEO3 | Bliski opisuje niepokój przed wizytą, a osoba opisuje tylko trudność ze zrozumieniem instrukcji. | Zachowaj oba źródła i rozbieżność bez przypisywania jednemu z opisów statusu rozpoznania. |
+| KEO4 | Notatka po ocenie łączonej zawiera wynik orientacji, ale nie opisuje samopoczucia ani zachowania. | Wskaż, których obszarów nie udokumentowano. Brak zapisu nie oznacza stanu prawidłowego. |
+| KEO5 | W spokojniejszej sali osoba poprawnie kończy ćwiczenie. Zmieniono też format polecenia. | Zapisz wykonanie i obie zmiany. Nie rozstrzygaj, która zmiana odpowiada za wynik. |
+
+**Ćwiczenie:** [karta KEO (CSV)](materialy/16_3_karta_kontekstu_emocjonalnego.csv) i [dwa pytania GIFT](question-bank/16_3_kontekst_emocjonalny.gift). W KEO1 napisz osobno, co zgłosiła osoba, a co zaobserwowano. W KEO5 wskaż, dlaczego nie da się ustalić wpływu jednego czynnika. Źródło brytyjskie odczytano 9 XII 2026; materiał nie służy rozpoznawaniu zaburzeń ani podejmowaniu indywidualnych decyzji klinicznych.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
