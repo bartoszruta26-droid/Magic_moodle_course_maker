@@ -1,0 +1,7 @@
+"karta","sytuacja","klucz"
+"IRC1","A: 5 zdarzeń na 100 osobomiesięcy. B: 30 zdarzeń na 100 osobolat.","B to 2,5 zdarzenia na 100 osobomiesięcy, przy 12 miesiącach na rok. Iloraz A/B to 2, różnica to +2,5 zdarzenia na 100 osobomiesięcy."
+"IRC2","To samo porównanie zapisano w osobolatach: 60 i 30 na 100 osobolat.","Iloraz nadal wynosi 2, różnica wynosi +30 zdarzeń na 100 osobolat. Liczba zmienia się wraz z jednostką."
+"IRC3","A miało 6 zdarzeń na 100 osobomiesięcy, B 3 na 100 osobomiesięcy. Odwrócono kolejność ramion.","Dla B/A iloraz to 0,5, a dla B minus A różnica wynosi −3 na 100 osobomiesięcy. Zapisz kierunek."
+"IRC4","A: 0 zdarzeń, 40 osobomiesięcy; B: 0 zdarzeń, 50 osobomiesięcy.","Surowa różnica wynosi 0 w tej próbie, iloraz 0/0 jest niezdefiniowany. Nie wpisuj ilorazu 1 ani dowodu równoważności."
+"IRC5","Podano pięć zdarzeń i zero czasu pod ryzykiem dla tej samej pozycji.","Nie wyliczaj częstości. To niespójny mianownik, a nie duży dodatni iloraz."
+"IRC6","W skrócie widnieje symbol RR i wartość 2, bez nazwy miary.","Sprawdź, czy chodzi o iloraz częstości, ryzyka czy inną miarę. Nie rozstrzygaj w oparciu o sam skrót."

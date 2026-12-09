@@ -1936,6 +1936,44 @@ Rozkład kategorii można opisać bez nadawania im liczbowych odstępów. W mode
 
 1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.6.1–2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
 
+<a id="iloraz-i-roznica-czestosci"></a>
+
+### 1.7.49.47. Iloraz i różnica częstości wymagają zgodnych jednostek
+
+Częstość to liczba zdarzeń odniesiona do czasu obserwacji pod ryzykiem. Przed porównaniem sprowadź obie częstości do tej samej jednostki. Po wspólnej zmianie skali jednostka skraca się w ilorazie, lecz pozostaje przy różnicy. Jeśli liczy się zdarzenia powtarzalne, żadna z tych liczb nie zastępuje odsetka osób.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+| --- | --- | --- |
+| IRC1 | A: 5 zdarzeń na 100 osobomiesięcy. B: 30 zdarzeń na 100 osobolat. | B to 2,5 zdarzenia na 100 osobomiesięcy, przy 12 miesiącach na rok. Iloraz A/B to 2, różnica to +2,5 zdarzenia na 100 osobomiesięcy. |
+| IRC2 | To samo porównanie zapisano w osobolatach: 60 i 30 na 100 osobolat. | Iloraz nadal wynosi 2, różnica wynosi +30 zdarzeń na 100 osobolat. Liczba zmienia się wraz z jednostką. |
+| IRC3 | A miało 6 zdarzeń na 100 osobomiesięcy, B 3 na 100 osobomiesięcy. Odwrócono kolejność ramion. | Dla B/A iloraz to 0,5, a dla B minus A różnica wynosi −3 na 100 osobomiesięcy. Zapisz kierunek. |
+| IRC4 | A: 0 zdarzeń, 40 osobomiesięcy; B: 0 zdarzeń, 50 osobomiesięcy. | Surowa różnica wynosi 0 w tej próbie, iloraz 0/0 jest niezdefiniowany. Nie wpisuj ilorazu 1 ani dowodu równoważności. |
+| IRC5 | Podano pięć zdarzeń i zero czasu pod ryzykiem dla tej samej pozycji. | Nie wyliczaj częstości. To niespójny mianownik, a nie duży dodatni iloraz. |
+| IRC6 | W skrócie widnieje symbol RR i wartość 2, bez nazwy miary. | Sprawdź, czy chodzi o iloraz częstości, ryzyka czy inną miarę. Nie rozstrzygaj w oparciu o sam skrót. |
+
+**Praca własna:** [karta IRC (CSV)](media/1_7_karta_iloraz_roznica_czestosci.csv). Dla przykładu zapisz porównywaną miarę, jednostkę i ograniczenie. Przykłady metodyczne, nie zalecenia kliniczne.
+
+1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
+<a id="oszacowanie-czestosci-i-niepewnosc"></a>
+
+### 1.7.49.48. Raportowane oszacowanie częstości: zachowaj model i niepewność
+
+Jeśli publikacja podaje iloraz lub różnicę częstości bez surowych danych, nadal można odnotować to oszacowanie z podaną niepewnością. Do ważenia w syntezie trzeba znać lub wiarygodnie odzyskać miarę niepewności zgodną z metodą. Zachowaj definicję zdarzenia, kierunek porównania, zakres korekty i sposób uwzględnienia zdarzeń powtarzalnych. Ręczne odtworzenie surowego ilorazu nie daje automatycznie tego samego wyniku co model autorów.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+| --- | --- | --- |
+| OCN1 | Publikacja podaje skorygowany iloraz 0,75 i 95% PU 0,60–0,94, ale bez zliczeń. | Zapisz oszacowanie, przedział i udokumentowaną korektę. Nie odtwarzaj unikatowej tablicy z tych liczb. |
+| OCN2 | Dane surowe dają iloraz 0,80, a model skorygowany 0,72. | Zachowaj oba wyniki z nazwami i wybierz według planu syntezy, nie według wielkości efektu. |
+| OCN3 | Podano iloraz 0,75, ale brak przedziału, SE i innych danych do odzyskania niepewności. | Zachowaj liczbę w opisie. Nie traktuj jej jako wystarczającej do ważenia metodą odwrotności wariancji. |
+| OCN4 | Z tego samego badania pobrano surowy i skorygowany iloraz dla tych samych uczestników i zdarzeń. | Nie licz ich jako dwóch niezależnych badań. Drugie oszacowanie może wspierać analizę wrażliwości. |
+| OCN5 | W modelu A uwzględniono powtórne zdarzenia, a model B dotyczy czasu do pierwszego zdarzenia. | To różne wyniki; zgodna jednostka czasu nie czyni ich równoważnymi. |
+| OCN6 | Podano wartość 0,4 oraz 95% PU, ale nie wiadomo, czy to różnica częstości czy iloraz. | Ustal typ miary i jednostkę przed łączeniem badań. Nie podstawiaj liczby do wzoru wyłącznie dlatego, że jest przedział. |
+
+**Praca własna:** [karta OCN (CSV)](media/1_7_karta_oszacowania_czestosci.csv). Dla przykładu zapisz porównywaną miarę, jednostkę i ograniczenie. Przykłady metodyczne, nie zalecenia kliniczne.
+
+1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?

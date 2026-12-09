@@ -1,0 +1,7 @@
+"karta","sytuacja","klucz"
+"OCN1","Publikacja podaje skorygowany iloraz 0,75 i 95% PU 0,60–0,94, ale bez zliczeń.","Zapisz oszacowanie, przedział i udokumentowaną korektę. Nie odtwarzaj unikatowej tablicy z tych liczb."
+"OCN2","Dane surowe dają iloraz 0,80, a model skorygowany 0,72.","Zachowaj oba wyniki z nazwami i wybierz według planu syntezy, nie według wielkości efektu."
+"OCN3","Podano iloraz 0,75, ale brak przedziału, SE i innych danych do odzyskania niepewności.","Zachowaj liczbę w opisie. Nie traktuj jej jako wystarczającej do ważenia metodą odwrotności wariancji."
+"OCN4","Z tego samego badania pobrano surowy i skorygowany iloraz dla tych samych uczestników i zdarzeń.","Nie licz ich jako dwóch niezależnych badań. Drugie oszacowanie może wspierać analizę wrażliwości."
+"OCN5","W modelu A uwzględniono powtórne zdarzenia, a model B dotyczy czasu do pierwszego zdarzenia.","To różne wyniki; zgodna jednostka czasu nie czyni ich równoważnymi."
+"OCN6","Podano wartość 0,4 oraz 95% PU, ale nie wiadomo, czy to różnica częstości czy iloraz.","Ustal typ miary i jednostkę przed łączeniem badań. Nie podstawiaj liczby do wzoru wyłącznie dlatego, że jest przedział."
