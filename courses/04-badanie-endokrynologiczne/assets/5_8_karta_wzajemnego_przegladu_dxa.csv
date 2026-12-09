@@ -1,0 +1,6 @@
+id,sytuacja,wlasciwy_odczyt
+"WPR1","Tygodniowa kontrola fantomu mieści się w granicach pracowni. W opisie kontrolnym nie wskazano badania odniesienia.","To odrębne osie jakości. Kontrola fantomu nie uzupełnia brakującego wskazania badania i regionu porównania."
+"WPR2","Dwie osoby uznały opis za czytelny, ale brak dowodu kalibracji krzyżowej po wymianie aparatu.","Spójność raportu nie zastępuje dowodu technicznego. Nie potwierdzaj porównywalności na tej podstawie."
+"WPR3","Jeden czytający znajduje datę badania odniesienia, drugi znajduje tylko datę podpisania raportu.","Zestawcie rozpatrywane pola z fikcyjną dokumentacją. Zapiszcie różnicę znaczeń zamiast uzgadniać datę głosowaniem."
+"WPR4","Różnica w słownictwie nie zmienia sensu; w innym raporcie autor użył określenia „ubytek” bez danych porównawczych.","Rozróżnij sugestię stylistyczną od wniosku bez odpowiedniego dowodu; drugi przykład jest tematem wzajemnego uczenia się."
+"WPR5","W fikcyjnej karcie pominięto region z powodu artefaktu, lecz wyjaśnienie znajduje się jedynie na arkuszu technicznym, nie w opisie.","Sprawdź, czy odbiorca raportu ma podaną przyczynę pominięcia. Sam arkusz techniczny nie uzupełnia tekstu przeznaczonego dla czytającego."

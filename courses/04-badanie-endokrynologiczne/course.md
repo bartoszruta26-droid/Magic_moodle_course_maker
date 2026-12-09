@@ -732,6 +732,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [RMS-SD, dokładność i lokalny LSC](5_8_badania_densytometryczne_dxa_dexa.md#dxa-rms-sd-a-dokladnosc) · [karta RPD (CSV)](assets/5_8_karta_rms_sd_a_dokladnosci.csv)
 - [Warunek precyzji przed połączeniem danych operatorów](5_8_badania_densytometryczne_dxa_dexa.md#dxa-zespol-i-warunek-precyzji) · [karta PZP (CSV)](assets/5_8_karta_precyzji_zespolu.csv)
 - [Wynik przesiewowy FFI i jakość obrazu](5_8_badania_densytometryczne_dxa_dexa.md#dxa-ffi-jakosc-i-opis) · [karta OFI (CSV)](assets/5_8_karta_odczytu_ffi.csv)
+- [Wzajemny przegląd raportów DXA a kontrola urządzenia](5_8_badania_densytometryczne_dxa_dexa.md#dxa-wzajemny-przeglad-raportow) · [karta WPR (CSV)](assets/5_8_karta_wzajemnego_przegladu_dxa.csv)
+- [Od znalezionej rozbieżności do sprawdzenia kolejnej serii raportów](5_8_badania_densytometryczne_dxa_dexa.md#dxa-cykl-jakosci-opisu) · [karta CJR (CSV)](assets/5_8_karta_cyklu_jakosci_opisu_dxa.csv)
 - [Porównanie badań VFA](5_8_badania_densytometryczne_dxa_dexa.md#942-vfa-przy-kontroli-nowo-opisane-nie-zawsze-jest-nowe) · [karta CSV](materialy/5_8_karta_porownania_vfa.csv)
 - [Cel dalszego obrazowania po VFA](5_8_badania_densytometryczne_dxa_dexa.md#vfa-cel-dalszego-obrazowania) · [karta CSV](materialy/5_8_karta_celu_dalszego_obrazowania.csv)
 - [Pediatryczna VFA i cel dodatkowego obrazowania](5_8_badania_densytometryczne_dxa_dexa.md#vfa-pediatryczna-decyzja-obrazowa) · [karta CSV](materialy/5_8_karta_pediatrycznej_vfa.csv)

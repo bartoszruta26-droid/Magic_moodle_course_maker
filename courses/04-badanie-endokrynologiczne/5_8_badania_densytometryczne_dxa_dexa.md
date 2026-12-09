@@ -1495,6 +1495,42 @@ Raport kontrolny powinien ponadto zawierać:
 
 **Ćwiczenie:** uzupełnij [kartę minimum i elementów dodatkowych (CSV)](materialy/5_8_karta_pol_obowiazkowych_i_dodatkowych.csv). Wskaż pole pomiarowe, ograniczenie, ewentualny dodatek i to, czego brakuje do odczytu. Nie podejmuj na tej podstawie decyzji o leczeniu ani o skierowaniu na konkretne badanie.
 
+<a id="dxa-wzajemny-przeglad-raportow"></a>
+
+### 19.6. Wzajemny przegląd raportów DXA a kontrola urządzenia
+
+ISCD zaleca wewnętrzny program wzajemnego uczenia się przy opisywaniu DXA. Ocena opisu nie zastępuje badań fantomu, oceny precyzji operatora ani kontroli kalibracji opisanych w §15. W ćwiczeniu jedna osoba sprawdza czytelność i kompletność przygotowanego raportu, druga wskazuje dokument źródłowy, a rozbieżności omawia się w odniesieniu do określonej reguły. Ten podział ról to propozycja dydaktyczna, nie wymaganie ISCD. Używaj wyłącznie fikcyjnych materiałów bez identyfikatorów pacjentów.
+
+| Karta | Fikcyjna dokumentacja | Właściwy odczyt |
+| --- | --- | --- |
+| WPR1 | Tygodniowa kontrola fantomu mieści się w granicach pracowni. W opisie kontrolnym nie wskazano badania odniesienia. | To odrębne osie jakości. Kontrola fantomu nie uzupełnia brakującego wskazania badania i regionu porównania. |
+| WPR2 | Dwie osoby uznały opis za czytelny, ale brak dowodu kalibracji krzyżowej po wymianie aparatu. | Spójność raportu nie zastępuje dowodu technicznego. Nie potwierdzaj porównywalności na tej podstawie. |
+| WPR3 | Jeden czytający znajduje datę badania odniesienia, drugi znajduje tylko datę podpisania raportu. | Zestawcie rozpatrywane pola z fikcyjną dokumentacją. Zapiszcie różnicę znaczeń zamiast uzgadniać datę głosowaniem. |
+| WPR4 | Różnica w słownictwie nie zmienia sensu; w innym raporcie autor użył określenia „ubytek” bez danych porównawczych. | Rozróżnij sugestię stylistyczną od wniosku bez odpowiedniego dowodu; drugi przykład jest tematem wzajemnego uczenia się. |
+| WPR5 | W fikcyjnej karcie pominięto region z powodu artefaktu, lecz wyjaśnienie znajduje się jedynie na arkuszu technicznym, nie w opisie. | Sprawdź, czy odbiorca raportu ma podaną przyczynę pominięcia. Sam arkusz techniczny nie uzupełnia tekstu przeznaczonego dla czytającego. |
+
+**Ćwiczenie:** [karta WPR (CSV)](assets/5_8_karta_wzajemnego_przegladu_dxa.csv). Oddziel obserwację, jej podstawę i ograniczenie. Materiał nie służy klasyfikacji wyników rzeczywistej pracowni ani podejmowaniu decyzji klinicznych.
+
+1. International Society for Clinical Densitometry. [Official Adult Positions: DXA Reporting – Quality Assurance](https://iscd.org/official-positions-2023/). ISCD; 2023. Odczyt 9 XII 2026. Stanowisko międzynarodowe, nie polski przepis określający kompetencje zawodowe.
+
+<a id="dxa-cykl-jakosci-opisu"></a>
+
+### 19.7. Od znalezionej rozbieżności do sprawdzenia kolejnej serii raportów
+
+To ćwiczenie z organizacji programu wzajemnego uczenia się, nie standard liczbowy ISCD. Po wykryciu powtarzalnego problemu wybierz czytelną regułę, zapisz, które raporty kwalifikują się do odczytu, i uzgodnij sposób sprawdzenia następnej serii. Mierz kompletność pola wśród raportów, w których rzeczywiście miało zastosowanie. Proporcja z próbki nie daje podstaw do porównania okresów, jeśli zmienił się typ raportów, sposób doboru albo definicja pola.
+
+| Karta | Fikcyjna dokumentacja | Właściwy odczyt |
+| --- | --- | --- |
+| CJR1 | Kontrolę pola odniesienia wykonano w 8 raportach kontrolnych, z których 6 podało poprzednie badanie i region. Dodatkowo odczytano 4 raporty wyjściowe. | Dla pola porównania zapisz 6/8, czyli 75%. Czterech raportów wyjściowych nie zaliczaj do mianownika bez odrębnego uzasadnienia. |
+| CJR2 | W pierwszej serii wystarczała data poprzedniego badania. W drugiej wymagana była data i ROI. | Nie porównuj odsetków bez ponownego odczytu według wspólnej definicji. Zapisz zmianę kryterium. |
+| CJR3 | Po zmianie szablonu pojawiło się pole z badaniem odniesienia, ale w przykładowym raporcie pozostało puste. | Dodanie pola jest działaniem, nie dowodem poprawy. W kolejnej serii sprawdź, czy pole zostało poprawnie wypełnione tam, gdzie jest potrzebne. |
+| CJR4 | Jeden sprawdzający zaznaczył brak pola, drugi brak dostępu do pliku źródłowego. | Zapisz oddzielnie stwierdzony brak i niemożność oceny. Nie zastępuj nieznanego wyniku ani oceną pozytywną, ani usterką. |
+| CJR5 | Po poprawce zespół ponownie czyta ten sam poprawiony raport i widzi uzupełnione pole. | Potwierdzono poprawę tego przykładu. Trwałość zmiany wymaga osobnego odczytu następnej, porównywalnej serii. |
+
+**Ćwiczenie:** [karta CJR (CSV)](assets/5_8_karta_cyklu_jakosci_opisu_dxa.csv). Oddziel obserwację, jej podstawę i ograniczenie. Materiał nie służy klasyfikacji wyników rzeczywistej pracowni ani podejmowaniu decyzji klinicznych.
+
+1. International Society for Clinical Densitometry. [Official Adult Positions: DXA Reporting – Quality Assurance](https://iscd.org/official-positions-2023/). ISCD; 2023. Odczyt 9 XII 2026. Stanowisko międzynarodowe, nie polski przepis określający kompetencje zawodowe.
+
 ## 20. Ćwiczenia praktyczne
 
 ### Ćwiczenie 1. Dobór parametru T-score lub Z-score

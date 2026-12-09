@@ -1,0 +1,6 @@
+id,sytuacja,wlasciwy_odczyt
+"CJR1","Kontrolę pola odniesienia wykonano w 8 raportach kontrolnych, z których 6 podało poprzednie badanie i region. Dodatkowo odczytano 4 raporty wyjściowe.","Dla pola porównania zapisz 6/8, czyli 75%. Czterech raportów wyjściowych nie zaliczaj do mianownika bez odrębnego uzasadnienia."
+"CJR2","W pierwszej serii wystarczała data poprzedniego badania. W drugiej wymagana była data i ROI.","Nie porównuj odsetków bez ponownego odczytu według wspólnej definicji. Zapisz zmianę kryterium."
+"CJR3","Po zmianie szablonu pojawiło się pole z badaniem odniesienia, ale w przykładowym raporcie pozostało puste.","Dodanie pola jest działaniem, nie dowodem poprawy. W kolejnej serii sprawdź, czy pole zostało poprawnie wypełnione tam, gdzie jest potrzebne."
+"CJR4","Jeden sprawdzający zaznaczył brak pola, drugi brak dostępu do pliku źródłowego.","Zapisz oddzielnie stwierdzony brak i niemożność oceny. Nie zastępuj nieznanego wyniku ani oceną pozytywną, ani usterką."
+"CJR5","Po poprawce zespół ponownie czyta ten sam poprawiony raport i widzi uzupełnione pole.","Potwierdzono poprawę tego przykładu. Trwałość zmiany wymaga osobnego odczytu następnej, porównywalnej serii."
