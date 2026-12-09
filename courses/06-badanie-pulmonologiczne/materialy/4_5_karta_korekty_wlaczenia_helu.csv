@@ -1,0 +1,6 @@
+"id","scenka","klucz techniczny"
+"KWH1","Wydruk pokazuje znacznik włączenia do obiegu oraz ciągły zapis spirometrii wokół znacznika. Widać, że nie przypada on na spokojny koniec wydechu.","Oddziel obserwację momentu włączenia od końca wyrównywania stężenia. Zapis umożliwia uprawnionemu operatorowi ocenę udokumentowanej korekty."
+"KWH2","Na wydruku jest adnotacja „korekta automatyczna”, ale brakuje zapisu spirometrii wokół włączenia do obiegu.","Można potwierdzić adnotację, nie można niezależnie potwierdzić zasadności ani wartości korekty z przedstawionej dokumentacji."
+"KWH3","Krzywa stężenia helu ustabilizowała się pod koniec, lecz wydruk nie pokazuje chwili włączenia do obiegu.","Nie traktuj równowagi stężenia jako dowodu prawidłowej objętości na początku. To inne zdarzenia i inne fragmenty zapisu."
+"KWH4","W zapisie stężenia pojawił się nagły spadek, a program podaje osobno korektę momentu włączenia.","Korekta momentu włączenia nie usuwa nieszczelności. Zgłoszenie nagłego spadku i ocenę jakości prześledź oddzielnie w dokumentacji."
+"KWH5","W podsumowaniu jest tylko wartość FRC po korekcie do BTPS. Czy da się stąd odczytać miejsce włączenia do obiegu?","Nie. Przeliczenie warunków gazu na BTPS i korekta momentu włączenia mają różne cele. Jeden zapis nie jest dowodem drugiego."

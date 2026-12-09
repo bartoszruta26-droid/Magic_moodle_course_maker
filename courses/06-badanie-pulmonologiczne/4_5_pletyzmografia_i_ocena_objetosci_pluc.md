@@ -182,6 +182,22 @@ Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) be
 
 **Ćwiczenie:** [karta RHE (CSV)](materialy/4_5_karta_rownowagi_helu.csv) i [bank GIFT](question-bank/4_5.gift). Porównaj RHE1 z RHE2 oraz oceń, czego brakuje w RHE3 i RHE5. W RHE4 nie wydawaj rozpoznania z kształtu samego zapisu. Źródło odczytano 9 XII 2026. To odczyt fikcyjnych danych, nie instrukcja wykonania badania.
 
+<a id="frc-hel-korekta-momentu-wlaczenia"></a>
+
+### 2.11. Rozcieńczenie helu: co potwierdza korektę momentu włączenia do obiegu?
+
+**Cel:** rozróżnić warunek początkowej objętości od ustabilizowania stężenia na końcu. [Standard ERS/ATS z 2023 r., „Measurement of FRC using helium dilution”, „Calculations”, rycina uzupełniająca S5](https://doi.org/10.1183/13993003.01519-2022) [1] opisuje korektę, gdy włączenie do obiegu nie nastąpiło na poziomie FRC. Wskazuje wartość ciągłego zapisu spirometrii, na którym operator może potwierdzić lub skorygować ocenę programu. Z wydruku samej wartości nie odtwarzaj własnej poprawki. Odróżnij korektę momentu włączenia od przeliczenia warunków gazu na BTPS, równowagi stężenia i oceny nieszczelności.
+
+| ID | Fikcyjna sytuacja | Klucz techniczny |
+|---|---|---|
+| KWH1 | Wydruk pokazuje znacznik włączenia do obiegu oraz ciągły zapis spirometrii wokół znacznika. Widać, że nie przypada on na spokojny koniec wydechu. | Oddziel obserwację momentu włączenia od końca wyrównywania stężenia. Zapis umożliwia uprawnionemu operatorowi ocenę udokumentowanej korekty. |
+| KWH2 | Na wydruku jest adnotacja „korekta automatyczna”, ale brakuje zapisu spirometrii wokół włączenia do obiegu. | Można potwierdzić adnotację, nie można niezależnie potwierdzić zasadności ani wartości korekty z przedstawionej dokumentacji. |
+| KWH3 | Krzywa stężenia helu ustabilizowała się pod koniec, lecz wydruk nie pokazuje chwili włączenia do obiegu. | Nie traktuj równowagi stężenia jako dowodu prawidłowej objętości na początku. To inne zdarzenia i inne fragmenty zapisu. |
+| KWH4 | W zapisie stężenia pojawił się nagły spadek, a program podaje osobno korektę momentu włączenia. | Korekta momentu włączenia nie usuwa nieszczelności. Zgłoszenie nagłego spadku i ocenę jakości prześledź oddzielnie w dokumentacji. |
+| KWH5 | W podsumowaniu jest tylko wartość FRC po korekcie do BTPS. Czy da się stąd odczytać miejsce włączenia do obiegu? | Nie. Przeliczenie warunków gazu na BTPS i korekta momentu włączenia mają różne cele. Jeden zapis nie jest dowodem drugiego. |
+
+**Ćwiczenie:** [karta KWH (CSV)](materialy/4_5_karta_korekty_wlaczenia_helu.csv) i [bank GIFT](question-bank/4_5.gift). W KWH2 zapisz osobno: co deklaruje system, jaki zapis pokazano i czego nie można sprawdzić. Przykłady uczą odczytu dokumentacji, nie przygotowania aparatury ani wykonywania badania. Źródło odczytano 9 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.

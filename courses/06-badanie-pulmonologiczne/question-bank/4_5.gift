@@ -149,3 +149,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Kontrola analizatora zawsze zastępuje indywidualny zapis.#Nie. Kontroluje urządzenie, nie przebieg tej próby.
 ~Brak danych oznacza wartość zmiany równą zero.#Nieobserwowana zmiana nie jest wynikiem zerowym.
 }
+
+::PUL45_KWH1:: Program deklaruje korektę momentu włączenia do obiegu, lecz nie pokazano zapisu spirometrii z tej chwili. Co zapisać? {
+=Korektę zgłoszono, ale nie można jej potwierdzić z przedstawionego zapisu.#Adnotacja nie zastępuje fragmentu pozwalającego ocenić moment włączenia.
+~Korektę zweryfikowano, ponieważ podał ją program.#Odczyt adnotacji nie weryfikuje zasadności korekty.
+~Brak zapisu oznacza, że korekta wynosi zero.#Brak obserwacji nie jest obserwacją zera.
+}
+
+::PUL45_KWH2:: Widać wyrównanie stężenia helu pod koniec próby. Czy dowodzi ono, że włączenie do obiegu nastąpiło na poziomie FRC? {
+=Nie. Te dwa zdarzenia należy udokumentować niezależnie.#Równowaga odnosi się do końca, a moment włączenia do początku pomiaru.
+~Tak. Stabilne stężenie zawsze potwierdza początkową objętość.#Stabilizacja nie identyfikuje położenia znacznika na zapisie spirometrii.
+~Tak, jeśli raport zawiera oznaczenie BTPS.#Przeliczenie warunków gazu nie wskazuje momentu włączenia.
+}
