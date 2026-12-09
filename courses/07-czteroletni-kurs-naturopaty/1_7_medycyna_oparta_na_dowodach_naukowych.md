@@ -1614,6 +1614,25 @@ W poniższych ćwiczeniach mediana jest nieważona. Wartości od Q1 do Q3 opisuj
 
 **Źródło metodyczne:** McKenzie JE, Brennan SE. Synthesizing and presenting findings using other methods. In: Higgins JPT, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al., editors. Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [Rozdział 12, §12.2.1.1 i tabela 12.2.a](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-12). Odczyt 9 XII 2026.
 
+<a id="odtwarzanie-se-z-przedzialu"></a>
+
+### 1.7.49.31. Czy można odzyskać błąd standardowy z przedziału ufności?
+
+**Cel:** sprawdzić, czy brak osobnej kolumny SE jest brakiem danych, czy da się tę wartość odzyskać z raportu. W §1.7.49.30 rozpatrywano sytuację, w której nie udało się odzyskać wiarygodnej miary precyzji. Tutaj przed obliczeniem ustal miarę efektu, poziom ufności i metodę konstrukcji przedziału. Dla przedziału symetrycznego na badanej skali, opartego na przybliżeniu normalnym, jego szerokość odpowiada dwóm wartościom krytycznym razy SE. Dla 95% użyj 3,92; dla 90% w tym samym przybliżeniu 3,29. Dla miar ilorazowych analizowanych na skali logarytmicznej rachunek prowadź na tej skali. Nie traktuj każdej pary granic jako tego samego rodzaju przedziału.
+
+| ID | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| OPU1 | RD = 0,0200; 95% CI od −0,0192 do 0,0592. W opisie podano symetryczny przedział z przybliżenia normalnego. | Szerokość 0,0784 podziel przez 3,92. SE = 0,0200 na skali różnicy ryzyka, czyli 2 punkty procentowe. To nie SD pojedynczych obserwacji. |
+| OPU2 | RD = 0,0200; 90% CI od −0,0129 do 0,0529. Konstrukcja jak w OPU1. | Szerokość 0,0658 podziel przez 3,29, nie przez 3,92. Otrzymasz SE około 0,0200. |
+| OPU3 | Podano RR i jego dodatnie granice 95% CI zbudowanego na skali logarytmicznej. | Najpierw oblicz logarytm naturalny obu granic, potem ich różnicę podziel przez 3,92. Wynik to SE dla ln(RR), nie dla surowego RR. |
+| OPU4 | Raport opisuje wyłącznie statystyczną istotność jako p < 0,05, bez podania metody i dokładnej wartości. | Nie podstawiaj 0,05 jako dokładnej liczby do odzyskiwania SE. Poszukaj przedziału albo potwierdzonego wyniku analizy. |
+| OPU5 | W małej próbie przedział dla różnicy średnich wyznaczono rozkładem t, a opis nie zawiera liczby stopni swobody. | Nie podstawiaj dzielnika normalnego. Sprawdź metodę, parametry i ewentualne dane do obliczenia; niewiadomą oznacz jako brak. |
+| OPU6 | Szerokość wykresu opisano jako zakres kwartylowy oszacowań z kilku badań, nie przedział ufności jednego oszacowania. | Nie przeliczaj go na SE używając dzielnika 3,92. Wróć do oszacowania z konkretnego badania i jego danych o precyzji. |
+
+**Praca własna:** [karta OPU (CSV)](media/1_7_karta_odtwarzania_se_z_ci.csv). Sprawdź rachunki OPU1 i OPU2. W OPU4–OPU6 napisz osobno, jakich danych brakuje lub dlaczego podany zakres nie niesie potrzebnej informacji. To ćwiczenie z metodologii odczytu raportu, nie ocena skuteczności, szkód ani rekomendacja żadnej metody.
+
+**Źródło metodyczne:** Higgins JP, Li T, Deeks JJ, editors. Choosing effect measures and computing estimates of effect. In: Higgins JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al., editors. Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [Rozdział 6, §§6.3.1–6.3.2 i 6.5.2.3](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
