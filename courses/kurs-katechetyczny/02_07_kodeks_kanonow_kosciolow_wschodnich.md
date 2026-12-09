@@ -1240,6 +1240,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty WOD (CSV)](assets/02_07_karta_wolnosci_i_odmowy.csv). Porównaj WOD1 i WOD2, a następnie odróżnij samą odmowę w WOD3 od odrębnej przeszkody w WOD4. Tekst łaciński odczytano 9 XII 2026. Parafraza dla celów katechetycznych, nie indywidualna decyzja kanoniczna.
 
+<a id="cceo-wymagania-i-wiek"></a>
+
+### 5.69. Wymagania do godziwego przyjęcia święceń, wiek i dyspensa
+
+[CCEO, kan. 758–759](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 758 dotyczy godziwego udzielenia święceń. Wymaga m.in. przyjęcia chryzmacji świętym myrem, odpowiednich dyspozycji i przygotowania, wymaganego wieku oraz zachowania przewidzianych prawem niższych stopni i odstępów. Nie zastępuje przesłanki ważności opisanej w kan. 754. Kan. 758 §3 odsyła przy dopuszczeniu osób pozostających w małżeństwie do prawa partykularnego własnego Kościoła sui iuris lub do norm szczególnych Stolicy Apostolskiej. Kan. 759 §1 wskazuje ukończone 23 lata do diakonatu i 24 do prezbiteratu, z zachowaniem wyższego wieku wymaganego przez właściwe prawo partykularne. §2 rezerwuje dyspensę przekraczającą rok od wieku ustalonego prawem wspólnym patriarsze przy zamieszkaniu lub quasi-zamieszkaniu w granicach terytorium Kościoła patriarchalnego, a w pozostałych przypadkach Stolicy Apostolskiej. Nie wywódź stąd kompetencji do innych dyspens.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| WWD1 | Kandydat ma ukończone 23 lata i rozważa diakonat; katecheta zna tylko regułę wspólną. | Wiek z prawa wspólnego to jedna przesłanka. Sprawdź prawo partykularne i odrębne wymagania kan. 758. |
+| WWD2 | Fikcyjne prawo partykularne danego Kościoła wymaga 26 lat do prezbiteratu; kandydat ukończył 24. | Próg 24 lat z prawa wspólnego nie uchyla wyższego wieku. Przykład nie zakłada udzielenia dyspensy. |
+| WWD3 | Brak 18 miesięcy do wieku określonego prawem wspólnym. Kandydat ma quasi-zamieszkanie w granicach terytorium Kościoła patriarchalnego. | Odróżnij rezerwację dyspensy patriarsze od decyzji o jej udzieleniu. Miejsce samego obrzędu nie zastępuje ustalenia quasi-zamieszkania. |
+| WWD4 | Osoba pozostająca w małżeństwie uważa, że kodeks zawsze dopuszcza ją bez dodatkowych warunków. | Sprawdź odesłanie §3; kodeks nie daje automatycznej decyzji ani jednolitej reguły dla wszystkich Kościołów sui iuris. |
+
+**Ćwiczenie:** [karty WWD (CSV)](assets/02_07_karta_wymagan_i_wieku.csv). Dla każdej scenki zapisz, jaką przesłankę potwierdza materiał, a czego jeszcze nie wiadomo. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna, nie decyzja w indywidualnej sprawie.
+
+<a id="cceo-studia-i-deklaracja"></a>
+
+### 5.70. Studia przed diakonatem i własnoręczna deklaracja kandydata
+
+[CCEO, kan. 760–761](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 760 odróżnia kandydata przygotowywanego do prezbiteratu od kandydata do diakonatu bez takiego przeznaczenia. W pierwszym przypadku norma wskazuje pomyślne ukończenie czwartego roku studiów filozoficzno-teologicznych, o ile właściwy synod biskupów Kościoła patriarchalnego lub rada hierarchów nie postanowiły inaczej; w drugim pomyślne ukończenie trzeciego roku studiów wskazanych w kan. 354. Jeżeli ten drugi kandydat zostanie później dopuszczony do drogi do prezbiteratu, wymaga to uprzedniego odpowiedniego uzupełnienia studiów teologicznych. Kan. 761 wymaga od kandydata do diakonatu lub prezbiteratu własnoręcznie podpisanej deklaracji przekazanej właściwemu biskupowi eparchialnemu albo wyższemu przełożonemu. Deklaracja obejmuje wolną decyzję, przyjęcie obowiązków, trwałe oddanie się posłudze i prośbę o dopuszczenie. Nie jest aktem dopuszczenia.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| SDK1 | Kandydat do diakonatu przygotowuje się do prezbiteratu i pomyślnie ukończył trzeci rok; nie wykazano odmiennej normy dla tej ścieżki. | Nie stosuj do niego progu przewidzianego w §2; sprawdź regułę §1. |
+| SDK2 | Kandydat do diakonatu, nieprzeznaczony do prezbiteratu, ukończył trzeci rok studiów wskazanych w kan. 354. | To odpowiada warunkowi studiów z §2, lecz nie rozstrzyga pozostałych wymagań ani dopuszczenia. |
+| SDK3 | Diakon z drugiej ścieżki otrzymuje możliwość dalszego przygotowania do prezbiteratu. | Ustal zakres potrzebnego uzupełnienia studiów; samo wcześniejsze ukończenie trzeciego roku nie zastępuje tego kroku. |
+| SDK4 | Opiekun podpisuje pismo zamiast kandydata i nazywa dokument decyzją o dopuszczeniu. | Kan. 761 przewiduje podpis samego kandydata i jego prośbę. Nie utożsamiaj jej z decyzją właściwej władzy. |
+
+**Ćwiczenie:** [karty SDK (CSV)](assets/02_07_karta_studiow_i_deklaracji.csv). Dla każdej scenki zapisz, jaką przesłankę potwierdza materiał, a czego jeszcze nie wiadomo. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna, nie decyzja w indywidualnej sprawie.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.

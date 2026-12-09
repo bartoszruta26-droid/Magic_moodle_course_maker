@@ -138,6 +138,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.66: Adresat pisma i trwanie jego skutków](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-adresat-i-trwanie-pism) · [Karty ATP (CSV)](assets/02_07_karta_adresata_i_trwania_pism.csv).
 - [Warsztat 5.67: Warunek ważności i rekurs](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-waznosc-a-rekurs) · [Karty WRK (CSV)](assets/02_07_karta_waznosci_i_rekursu.csv).
 - [Warsztat 5.68: Wolność przyjęcia święceń i odmowa](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-wolnosc-i-odmowa) · [Karty WOD (CSV)](assets/02_07_karta_wolnosci_i_odmowy.csv).
+- [Warsztat 5.69: Wymagania do godziwego przyjęcia święceń, wiek i dyspensa](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-wymagania-i-wiek) · [Karty WWD (CSV)](assets/02_07_karta_wymagan_i_wieku.csv).
+- [Warsztat 5.70: Studia przed diakonatem i własnoręczna deklaracja kandydata](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-studia-i-deklaracja) · [Karty SDK (CSV)](assets/02_07_karta_studiow_i_deklaracji.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
