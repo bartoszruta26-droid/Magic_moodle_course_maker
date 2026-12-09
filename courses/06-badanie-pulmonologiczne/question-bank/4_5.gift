@@ -89,3 +89,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Na pewno złożona restrykcja.#Nie zweryfikowano FEV₁/FVC.
 ~Na pewno wzorzec mieszany.#Nie potwierdzono obniżonego FEV₁/FVC.
 }
+
+::PUL45_CPF1::Podczas pletyzmografii częstość wynosi 0,8 Hz, ale sygnał ciśnienia jest obcięty po przekroczeniu zakresu przetwornika. Co wynika z opisu? {
+=Odrzuć tę próbę FRC mimo właściwej częstości.#Tak. Obcięcie sygnału wpływa na akceptowalność zapisu.
+~Zaakceptuj próbę wyłącznie na podstawie częstości.#Częstość nie zastępuje kryteriów jakości zapisu.
+~Uznaj automatycznie całą sesję za bezwartościową.#Najpierw oceń poszczególne próby, potem całą sesję.
+}
+
+::PUL45_CPF2::W opisie podano 1,3 Hz, ale brakuje informacji o obturacji i przebiegach. Jaki wniosek jest uzasadniony? {
+=Nie można potwierdzić akceptowalności na podstawie samej częstości.#Tak. Potrzebne są brakujące informacje o spirometrii i zapisie.
+~Próba zawsze spełnia wszystkie kryteria.#Częstość nie rozstrzyga pozostałych warunków.
+~Każda próba powyżej 1,0 Hz jest automatycznie odrzucana.#Tabela dopuszcza część prób w zależności od obturacji i reszty kryteriów.
+}

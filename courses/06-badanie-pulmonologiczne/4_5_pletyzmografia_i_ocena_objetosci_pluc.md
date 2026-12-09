@@ -101,6 +101,23 @@ Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) be
 
 **Ćwiczenie:** [karta SPF (CSV)](materialy/4_5_karta_sredniej_i_par_frc.csv) oraz [bank GIFT](question-bank/4_5.gift). Dla SPF1 zapisz trzy sumy przed obliczeniem średniej. Dla SPF3 zachowaj źródło TLC i wskaż, dlaczego zastosowano 3,35 l, a nie średnią VC. Źródło odczytano 9 XII 2026. Te wyliczenia dotyczą interpretacji fikcyjnego raportu, nie przebiegu manewru ani decyzji klinicznej.
 
+<a id="frc-panting-i-jakosc"></a>
+
+### 2.6. Szybkość pantingu i jakość pojedynczej próby FRC
+
+**Cel:** wyjaśnij, dlaczego sama częstość niewielkich ruchów oddechowych przy zamkniętej zastawce nie wystarcza do zaakceptowania pomiaru. [Standard ERS/ATS z 2023 r., tabela 2](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=17) [1] dotyczy tutaj pojedynczej próby pomiaru objętości gazu w klatce piersiowej w pletyzmografii, a nie klasy całej sesji ani pomiaru oporu dróg oddechowych. Ocenia m.in. stabilność poziomu końcowowydechowego, kształt i nakładanie się zapisów, dryf oraz częstość. Podstawowy zakres to 0,5–1,0 Hz; możliwość akceptacji powyżej 1,0 do 1,5 Hz zależy m.in. od braku lub minimalnej obturacji w spirometrii. Najpierw oceń pojedynczą próbę, potem powtarzalność i spirometrię powiązaną (§§2.2–2.5).
+
+| ID | Fikcyjna sytuacja | Klucz do oceny |
+|---|---|---|
+| CPF1 | 0,8 Hz; stabilny poziom końcowowydechowy i pokrywające się proste odcinki przebiegu, bez dryfu. | Częstość mieści się w podstawowym zakresie. Pozostałe warunki podane w karcie także przemawiają za akceptowalnością; nie oznacza to oceny całej sesji. |
+| CPF2 | 1,3 Hz; brak lub minimalna obturacja w spirometrii; wszystkie pozostałe kryteria akceptowalne. | Tabela dopuszcza ten zakres przy braku lub minimalnej obturacji. Nie odrzucaj automatycznie tylko dlatego, że wartość przekracza 1,0 Hz. |
+| CPF3 | 1,6 Hz i istotna obturacja potwierdzona w spirometrii. Pozostałe elementy podane jako poprawne. | W tym połączeniu częstości i obturacji tabela nakazuje odrzucić próbę pomiaru FRC. |
+| CPF4 | 0,4 Hz przy prawidłowo wyglądających pozostałych elementach próby. | Częstość poniżej 0,5 Hz jest kryterium odrzucenia. Uzasadnienie dotyczy jakości pomiaru, nie stanu klinicznego. |
+| CPF5 | 0,8 Hz, ale sygnał ciśnienia w ustach został obcięty po przekroczeniu zakresu przetwornika. | Próbę należy odrzucić mimo właściwej częstości. Poprawny parametr nie usuwa nieprawidłowości zapisu. |
+| CPF6 | 1,3 Hz; nie podano danych spirometrycznych o stopniu obturacji. Brakuje także opisu przebiegów. | Z dostępnego opisu nie da się potwierdzić akceptowalności. Wskaż, o jakie dane należy uzupełnić raport, zamiast wpisywać klasę całej sesji. |
+
+**Praca własna:** [karta CPF (CSV)](materialy/4_5_karta_czestosci_pantingu.csv) i [bank GIFT lekcji](question-bank/4_5.gift). Porównaj CPF1 i CPF5: przy tej samej częstości zmienia się jakość zapisu. W CPF6 wskaż brakujące dane i uzasadnij, dlaczego nie wolno dopisać oceny całej sesji. Scenki służą do czytania opisu pomiaru, nie do samodzielnego przeprowadzania badania ani podejmowania decyzji klinicznych. Źródło odczytano 9 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.
