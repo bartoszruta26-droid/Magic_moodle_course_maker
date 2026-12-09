@@ -1150,6 +1150,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty (CSV)](assets/02_07_karta_mandatu_i_udzialu_biskupow.csv). Wskaż normę i brakującą przesłankę. Tekst łaciński odczytano 9 XII 2026. Parafraza dotyczy katolickich Kościołów wschodnich. Fikcyjne scenki nie rozstrzygają rzeczywistych spraw i nie są instrukcją liturgiczną.
 
+<a id="cceo-biskup-wlasny-i-pisma"></a>
+
+### 5.63. Święcenia diakona i prezbitera: biskup własny a pisma dymisoryjne
+
+[CCEO, kan. 747–748 §1](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 747 przewiduje święcenia diakonatu lub prezbiteratu przez własnego biskupa eparchialnego albo przez innego biskupa na podstawie prawowitych pism dymisoryjnych. Chodzi o dokumenty potrzebne do udzielenia święceń przez innego biskupa, nie o rezygnację kandydata z urzędu. Kan. 748 §1 odróżnia kandydata, który ma zostać przypisany do eparchii, od już do niej przypisanego. Dla pierwszego istotna jest eparchia jego miejsca zamieszkania w znaczeniu kanonicznym albo eparchia, dla której służby gotowość deklarował pisemnie; dla drugiego jest to eparchia jego przypisania.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| BWP1 | Kandydat ma zostać przypisany do eparchii; wiadomo tylko, w której eparchii znajduje się planowana świątynia. | Miejsce ceremonii nie rozstrzyga o biskupie własnym. Sprawdź przesłanki z kan. 748 §1. |
+| BWP2 | Kandydat jest już przypisany do eparchii A, a przebywa czasowo w B. | Przy odczycie kan. 748 §1 odróżnij czasowy pobyt od ustalonego przypisania. |
+| BWP3 | Ma święcić inny biskup. Prowadzący wskazuje ustne zaproszenie na uroczystość. | Zaproszenie nie jest samo w sobie dowodem istnienia prawowitych pism z kan. 747. |
+| BWP4 | Dokument opisuje wybór kandydata na diakona, ale nie wskazuje relacji eparchialnej ani dokumentów. | Oddziel opis wyboru od ustalenia biskupa własnego i podstawy działania innego biskupa. |
+
+**Ćwiczenie:** [karty (CSV)](assets/02_07_karta_biskupa_wlasnego_i_pism.csv). Wskaż przedmiot każdej normy i dokument, którego brakuje do rozstrzygnięcia fikcyjnego przykładu. Tekst łaciński odczytano 9 XII 2026. Parafraza dla katolickich Kościołów wschodnich, nie decyzja w indywidualnej sprawie.
+
+<a id="cceo-kosciol-a-miejsce-swiecen"></a>
+
+### 5.64. Przypisanie do innego Kościoła sui iuris a święcenia w obcej eparchii
+
+[CCEO, kan. 748 §2 i 749](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 748 §2 dotyczy święcenia przez biskupa eparchialnego podległego mu kandydata przypisanego do innego Kościoła sui iuris. Wymaga zezwolenia Stolicy Apostolskiej; przewiduje także możliwość udzielenia go przez patriarchę w opisanym przypadku kandydata przypisanego do Kościoła patriarchalnego i mającego zamieszkanie lub quasi-zamieszkanie w sensie kanonicznym w granicach terytorium tego Kościoła. Kan. 749 osobno dotyczy celebracji w obcej eparchii i zezwolenia jej biskupa, z zastrzeżeniem możliwego odmiennego przepisu prawa partykularnego Kościoła patriarchalnego odnoszącego się do patriarchy.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| KMS1 | Kandydat należy do innego Kościoła sui iuris, ale uroczystość ma się odbyć w eparchii biskupa udzielającego święceń. | Brak zmiany miejsca nie usuwa pytania z kan. 748 §2 o przypisanie i odpowiednie zezwolenie. |
+| KMS2 | Kandydat należy do tego samego Kościoła sui iuris, ale biskup ma celebrować w obcej eparchii. | Odrębnie rozpoznaj kwestię zezwolenia dotyczącą miejsca z kan. 749. |
+| KMS3 | Powołano się na możliwość udzielenia zezwolenia przez patriarchę, ale brak wiadomości o miejscu zamieszkania kandydata. | Sprawdź przypisanie i warunek miejsca zamieszkania na terytorium, zamiast zakładać zastosowanie tej możliwości. |
+| KMS4 | Przedłożono pismo dotyczące obcej eparchii. Uczestnik uznaje je za dowód spełnienia wszystkich wymogów wobec kandydata. | Najpierw ustal, czego dokument dotyczy. Zezwolenie na celebrację w danym miejscu nie rozstrzyga automatycznie kwestii z kan. 747 i 748. |
+
+**Ćwiczenie:** [karty (CSV)](assets/02_07_karta_kosciola_i_miejsca_swiecen.csv). Wskaż przedmiot każdej normy i dokument, którego brakuje do rozstrzygnięcia fikcyjnego przykładu. Tekst łaciński odczytano 9 XII 2026. Parafraza dla katolickich Kościołów wschodnich, nie decyzja w indywidualnej sprawie.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -1160,7 +1190,7 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–746 sprawdzono 9 XII 2026.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–749 sprawdzono 9 XII 2026.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.

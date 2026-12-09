@@ -132,6 +132,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.60: Namaszczenie chorych: właściwy olej i forma w konieczności](02_07_kodeks_kanonow_kosciolow_wschodnich.md#namaszczenie-olej-i-ksiega) · [Karty ćwiczeń (CSV)](assets/02_07_karta_namaszczenia_oleju_i_formy.csv).
 - [Warsztat 5.61: Święcenia: działanie Ducha Świętego i szafarz](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-swiecenia-i-szafarz) · [Karty ćwiczeń (CSV)](assets/02_07_karta_swiecen_i_szafarza.csv).
 - [Warsztat 5.62: Święcenia biskupie: mandat i udział biskupów](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-mandat-i-udzial-biskupow) · [Karty ćwiczeń (CSV)](assets/02_07_karta_mandatu_i_udzialu_biskupow.csv).
+- [Warsztat 5.63: Święcenia diakona i prezbitera: biskup własny a pisma dymisoryjne](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-biskup-wlasny-i-pisma) · [Karty ćwiczeń (CSV)](assets/02_07_karta_biskupa_wlasnego_i_pism.csv).
+- [Warsztat 5.64: Przypisanie do innego Kościoła sui iuris a święcenia w obcej eparchii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-kosciol-a-miejsce-swiecen) · [Karty ćwiczeń (CSV)](assets/02_07_karta_kosciola_i_miejsca_swiecen.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
