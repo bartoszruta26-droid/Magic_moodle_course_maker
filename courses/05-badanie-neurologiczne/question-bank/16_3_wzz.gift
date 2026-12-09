@@ -1,0 +1,11 @@
+::WZZ01:: Przekazano ulotkę, ale nie sprawdzono jej zrozumienia. Co odnotować? {
+=Przekazano materiał; zrozumienia nie sprawdzono.#Zapis rozróżnia wykonanie i wynik.
+~Osoba zrozumiała plan.#Tego nie zweryfikowano.
+~Edukacja nie odbyła się w żadnej formie.#Materiał został przekazany.
+}
+
+::WZZ02:: Osoba zgadza się na omówienie z bliskim jednego przykładu, lecz nie wywiadu. Co to oznacza? {
+=Rozmowa ma pozostać w uzgodnionym zakresie.#Zgoda dotyczy określonej treści.
+~Można udostępnić cały wywiad.#Na to osoba nie wyraziła zgody.
+~Nie można przekazać żadnego przykładu.#Osoba zgodziła się na jeden przykład.
+}

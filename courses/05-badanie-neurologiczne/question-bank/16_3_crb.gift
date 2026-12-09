@@ -1,0 +1,11 @@
+::CRB01:: Bliski zadeklarował uzgodnioną reakcję, ale jeszcze jej nie obserwowano. Jaki to stan? {
+=Deklaracja; zastosowanie i efekt niepotwierdzone.#Intencja nie jest wynikiem.
+~Zastosowanie i poprawa potwierdzone.#Nie ma takiej obserwacji.
+~Nie było żadnych ustaleń.#Zapisano deklarację odnoszącą się do uzgodnienia.
+}
+
+::CRB02:: Co zapisać, gdy cel osoby dotyczy udziału w spotkaniu, a zespół mierzy wynik skali? {
+=Cel udziału i wynik skali jako odrębne informacje.#Miernik może wspierać ocenę, ale nie zastępuje celu osoby.
+~Tylko wynik skali, bo jest liczbowy.#Liczba nie opisuje automatycznie uczestnictwa.
+~Cel jako osiągnięty, gdy zaplanowano pomiar.#Plan nie potwierdza osiągnięcia.
+}

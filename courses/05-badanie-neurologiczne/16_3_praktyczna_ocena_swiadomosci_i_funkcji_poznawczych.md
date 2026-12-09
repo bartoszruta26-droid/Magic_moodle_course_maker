@@ -308,6 +308,42 @@ W ocenie rehabilitacyjnej NICE zaleca sprawdzenie czynników mogących wpływać
 
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.14.4](https://www.nice.org.uk/guidance/NG252/chapter/rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie, nie określają uprawnień w Polsce.
 
+<a id="wyjasnienie-zmiennosci-zmeczenia"></a>
+
+### 2.2.17. Wysłuchanie wyjaśnienia nie oznacza, że osoba je zrozumiała
+
+W rehabilitacji przewlekłych zaburzeń neurologicznych NICE zaleca rozmawiać z osobą o zmienności zmęczenia i jego wpływie na codzienność, a także pomagać bliskim zrozumieć jego skutki. W notatce osobno zapisz treść wyjaśnienia, odpowiedź osoby i to, czego nie sprawdzono. Przy włączaniu bliskich najpierw ustal, czy osoba tego chce i jaki zakres informacji można udostępnić.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| WZZ1 | Osoba mówi: „Rano zdążyłam zrobić śniadanie, a po południu trudniej mi się skupić”. | Odnotuj przykład wahań podany przez osobę; nie zapisuj, że ustalono ich przyczynę. |
+| WZZ2 | W przekazanej ulotce opisano wpływ zmęczenia na koncentrację. Nie było rozmowy o przykładach. | Wpisz „materiał przekazano; zrozumienia nie sprawdzono” zamiast „osoba rozumie”. |
+| WZZ3 | Na pytanie, jak zmienność objawu może u niej wyglądać, osoba podaje konkretny przykład z dnia. | Zapisz, jaki element osoba wyjaśniła własnymi słowami. Nie wnioskuj z tego o rozumieniu całego planu. |
+| WZZ4 | Osoba chce, by bliska osoba usłyszała praktyczny przykład, ale nie szczegóły wywiadu. | Potwierdź i respektuj uzgodniony zakres; nie traktuj obecności bliskiej osoby jako zgody na całą rozmowę. |
+| WZZ5 | Bliski podaje przykład, natomiast zdanie osoby nie jest znane. | Rozdziel relację bliskiego od wypowiedzi osoby. Nie dopisuj akceptacji ani sprzeciwu. |
+
+**Ćwiczenie:** [karta WZZ (CSV)](materialy/16_3_karta_wzz.csv) i [dwa pytania GIFT](question-bank/16_3_wzz.gift). Scenariusze uczą dokumentacji, nie zalecają indywidualnego postępowania.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.14.5–6](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie, nie określają uprawnień w Polsce.
+
+<a id="cel-osoby-i-reakcja-bliskich"></a>
+
+### 2.2.18. Cel osoby, reakcja bliskich i wynik to trzy różne informacje
+
+NICE łączy sposób wspierania osoby z tym, co jest dla niej ważne, oraz z całościowym planem rehabilitacji. Na stacji rozdziel preferowaną aktywność, uzgodnioną reakcję bliskich, przekazanie sprawy zespołowi i to, co rzeczywiście wynika z późniejszej obserwacji. Nie wpisuj obietnicy, propozycji ani pojedynczej próby jako potwierdzonej poprawy.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| CRB1 | Osoba chciałaby spędzić część spotkania rodzinnego przy wspólnym stole, a zespół proponuje wyłącznie lepszy wynik skali. | Zapisz cel z perspektywy osoby oddzielnie od pomiaru. Przekaż obie informacje do uzgodnienia z zespołem. |
+| CRB2 | Osoba prosi bliskiego, by najpierw zapytał, czy pomoc jest potrzebna, zamiast organizować wszystko za nią. | Opisz uzgodniony sposób reagowania, nie wpisuj samodzielności ani skuteczności bez obserwacji. |
+| CRB3 | Bliski deklaruje, że będzie pytał o potrzebę wsparcia; nie było jeszcze okazji. | Odnotuj deklarację. Wykonanie i efekt pozostają niepotwierdzone. |
+| CRB4 | Spotkanie rodzinne raz się odbyło; osoba podała, że skorzystała z pomocy przy jednej czynności. | Zapisz konkretną aktywność, warunki i relację osoby. Nie uogólniaj na wszystkie sytuacje. |
+| CRB5 | Dwie osoby z otoczenia proponują różne rozwiązania, a osoba nie zdecydowała, co przyjąć. | Rozróżnij propozycje od uzgodnionego planu i zachowaj otwarte rozstrzygnięcie. |
+
+**Ćwiczenie:** [karta CRB (CSV)](materialy/16_3_karta_crb.csv) i [dwa pytania GIFT](question-bank/16_3_crb.gift). Scenariusze uczą dokumentacji, nie zalecają indywidualnego postępowania.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.14.6–7](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie, nie określają uprawnień w Polsce.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
