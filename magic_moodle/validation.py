@@ -6,6 +6,7 @@ from pathlib import Path
 
 import yaml
 
+from .activity_intro import valid_assignment_intro
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
 from .gift import LEGACY_MED10_COURSE
 from .models import Course
@@ -132,9 +133,21 @@ def validate_course(course: Course) -> ValidationReport:
                 if not activity.resource:
                     report.add("warning", "ASSIGNMENT_CONFIG_MISSING", target,
                                "Nie wczytano konfiguracji assignment.yaml.")
-                if not activity.content:
-                    report.add("warning", "ASSIGNMENT_INSTRUCTIONS_MISSING", target,
-                               "Brak pliku instrukcji wskazanego przez markdown_file.")
+                intro = activity.resource.get("intro", "")
+                if "markdown_file" in activity.resource:
+                    ref = activity.resource["markdown_file"]
+                    if not isinstance(ref, str) or not ref.strip():
+                        report.add("error", "ASSIGNMENT_INSTRUCTIONS_REF_INVALID", target,
+                                   "Pole markdown_file musi być niepustym tekstem.")
+                        continue
+                    if ref not in activity.content:
+                        report.add("error", "ASSIGNMENT_INSTRUCTIONS_MISSING", target,
+                                   f"Nie wczytano zadeklarowanego pliku instrukcji {ref!r}.")
+                        continue
+                    intro = activity.content[ref]
+                if not valid_assignment_intro(intro):
+                    report.add("error", "ASSIGNMENT_INTRO_INVALID", target,
+                               "Instrukcja zadania musi być tekstem do 100 000 znaków.")
 
             elif activity.kind == "glossary":
                 entries = activity.resource.get("entries")

@@ -2034,3 +2034,41 @@ def test_quiz_validation_matches_export_for_empty_and_malformed_banks(tmp_path):
         with pytest.raises(ValueError, match=error):
             export_course_json(course, output)
         assert output.read_bytes() == previous
+
+
+def test_assignment_validation_matches_export_for_effective_instructions(tmp_path):
+    import pytest
+    import yaml
+    from magic_moodle.validation import validate_course
+
+    root = tmp_path / "synthetic"
+    task = _source_with_file_activity(root, "assignment")
+    task.mkdir()
+    output = tmp_path / "manifest.json"
+    cfg = task / "assignment.yaml"
+
+    def load(config):
+        cfg.write_text(yaml.safe_dump(config, allow_unicode=True), encoding="utf-8")
+        return load_course(root)
+
+    inline = load({"intro": "Ćwiczenie fikcyjne."})
+    assert not any(x.code.startswith("ASSIGNMENT_") for x in validate_course(inline).findings)
+    previous = export_course_json(inline, output).read_bytes()
+
+    (task / "instructions.md").write_text("", encoding="utf-8")
+    good = load({"intro": None, "markdown_file": "instructions.md"})
+    assert validate_course(good).ok
+    assert export_course_json(good, output).is_file()
+    previous = output.read_bytes()
+    (task / "instructions.md").write_text("x" * 100_001, encoding="utf-8")
+    for config, issue, message in (
+        ({"intro": "Rezerwa", "markdown_file": "absent.md"}, "ASSIGNMENT_INSTRUCTIONS_MISSING", "nie wczytano"),
+        ({"intro": "Rezerwa", "markdown_file": 3}, "ASSIGNMENT_INSTRUCTIONS_REF_INVALID", "niepustym tekstem"),
+        ({"intro": "Rezerwa", "markdown_file": "instructions.md"}, "ASSIGNMENT_INTRO_INVALID", "100 000"),
+        ({"intro": False}, "ASSIGNMENT_INTRO_INVALID", "100 000"),
+    ):
+        candidate = load(config)
+        assert [x.code for x in validate_course(candidate).errors] == [issue]
+        with pytest.raises(ValueError, match=message):
+            export_course_json(candidate, output)
+        assert output.read_bytes() == previous
