@@ -1,0 +1,6 @@
+"id","scenka","klucz techniczny"
+"PKH1","Rozcieńczanie helu trwało 3 min 20 s, a udokumentowana przerwa między manewrami 6 min 40 s. Nie wskazano potrzeby przedłużenia odstępu.","400 s to dwukrotność 200 s. Spełniona jest ogólna granica czasu, nie wszystkie warunki jakości."
+"PKH2","Rozcieńczanie trwało 3 min 20 s, a przerwa wyniosła 6 min 39 s. Czasy zapisano z dokładnością do sekundy.","399 s jest krótsze niż 400 s. Nie zaokrąglaj w górę; tabela 6 klasyfikuje zbyt krótki odstęp jako kryterium odrzucenia."
+"PKH3","Udokumentowano godzinę rozpoczęcia obu prób, lecz nie zapisano końca ani czasu trwania rozcieńczania w pierwszej.","Nie utożsamiaj różnicy startów z przerwą między manewrami. Potrzebny jest czas trwania rozcieńczania i możliwy do wyodrębnienia odstęp."
+"PKH4","W dokumentacji ciężkiej obturacji pracownia odnotowała potrzebę dłuższej przerwy. Zapis pokazuje jedynie dwukrotność czasu rozcieńczania.","Nie zastępuj oceny pracowni ogólnym minimum. Standard dopuszcza potrzebę dłuższego odstępu; z danych nie wynika jedna uniwersalna dodatkowa liczba minut."
+"PKH5","Przerwa odpowiada ogólnemu warunkowi, ale pracownia odnotowała nieszczelność w powtórzeniu.","Warunek czasu nie usuwa nieszczelności. Zapisz oba kryteria oddzielnie i nie uznawaj powtórzenia za pełnowartościowe tylko na podstawie odstępu."

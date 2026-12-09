@@ -161,3 +161,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Tak. Stabilne stężenie zawsze potwierdza początkową objętość.#Stabilizacja nie identyfikuje położenia znacznika na zapisie spirometrii.
 ~Tak, jeśli raport zawiera oznaczenie BTPS.#Przeliczenie warunków gazu nie wskazuje momentu włączenia.
 }
+
+::PUL45_PKH1:: Rozcieńczanie helu trwało 200 sekund. Przerwa między manewrami wyniosła dokładnie 400 sekund. Nie wskazano potrzeby dłuższego odstępu. Co potwierdza zapis? {
+=Osiągnięcie ogólnego minimum czasu między manewrami.#Nie potwierdza pozostałych kryteriów jakości.
+~Przerwa jest zbyt krótka, bo wymagane jest więcej niż 400 sekund.#Ogólny zapis mówi co najmniej, więc granica należy do wymaganego zakresu.
+~Potwierdzenie pełnej jakości obu manewrów FRC.#Odstęp jest tylko jednym warunkiem.
+}
+
+::PUL45_PKH2:: Dostępne są wyłącznie godziny rozpoczęcia dwóch manewrów. Czego brakuje do oceny przerwy według standardu helu? {
+=Informacji pozwalającej ustalić czas rozcieńczania i rzeczywistą przerwę między manewrami.#Różnica startów obejmuje także pierwszą próbę.
+~Tylko zaokrąglenia różnicy startów do pełnych minut.#Zaokrąglenie nie dostarcza brakujących czasów.
+~Nic nie brakuje, bo różnica startów jest czasem odpoczynku.#To nie są te same przedziały.
+}

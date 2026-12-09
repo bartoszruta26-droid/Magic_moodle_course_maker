@@ -198,6 +198,22 @@ Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) be
 
 **Ćwiczenie:** [karta KWH (CSV)](materialy/4_5_karta_korekty_wlaczenia_helu.csv) i [bank GIFT](question-bank/4_5.gift). W KWH2 zapisz osobno: co deklaruje system, jaki zapis pokazano i czego nie można sprawdzić. Przykłady uczą odczytu dokumentacji, nie przygotowania aparatury ani wykonywania badania. Źródło odczytano 9 XII 2026.
 
+<a id="frc-hel-czas-przerwy"></a>
+
+### 2.12. Rozcieńczenie helu: odstęp między dwiema próbami to osobny warunek
+
+**Cel:** sprawdzić, czy dokumentacja pozwala odróżnić czas rozcieńczania od przerwy między manewrami. [Standard ERS/ATS z 2023 r., „Measurement of FRC using helium dilution”, tabela 6](https://doi.org/10.1183/13993003.01519-2022) [1] jako ogólne minimum wskazuje co najmniej dwukrotność czasu rozcieńczania; przy ciężkiej obturacji lub chorobie pęcherzowej może być potrzebna dłuższa przerwa. Nie zamieniaj kryterium akceptowalności zapisu w instrukcję samodzielnego przeprowadzania badania. Spełnienie odstępu nie potwierdza szczelności, równowagi stężenia ani zgodności obu wyników FRC.
+
+| ID | Fikcyjna sytuacja | Klucz techniczny |
+|---|---|---|
+| PKH1 | Rozcieńczanie helu trwało 3 min 20 s, a udokumentowana przerwa między manewrami 6 min 40 s. Nie wskazano potrzeby przedłużenia odstępu. | 400 s to dwukrotność 200 s. Spełniona jest ogólna granica czasu, nie wszystkie warunki jakości. |
+| PKH2 | Rozcieńczanie trwało 3 min 20 s, a przerwa wyniosła 6 min 39 s. Czasy zapisano z dokładnością do sekundy. | 399 s jest krótsze niż 400 s. Nie zaokrąglaj w górę; tabela 6 klasyfikuje zbyt krótki odstęp jako kryterium odrzucenia. |
+| PKH3 | Udokumentowano godzinę rozpoczęcia obu prób, lecz nie zapisano końca ani czasu trwania rozcieńczania w pierwszej. | Nie utożsamiaj różnicy startów z przerwą między manewrami. Potrzebny jest czas trwania rozcieńczania i możliwy do wyodrębnienia odstęp. |
+| PKH4 | W dokumentacji ciężkiej obturacji pracownia odnotowała potrzebę dłuższej przerwy. Zapis pokazuje jedynie dwukrotność czasu rozcieńczania. | Nie zastępuj oceny pracowni ogólnym minimum. Standard dopuszcza potrzebę dłuższego odstępu; z danych nie wynika jedna uniwersalna dodatkowa liczba minut. |
+| PKH5 | Przerwa odpowiada ogólnemu warunkowi, ale pracownia odnotowała nieszczelność w powtórzeniu. | Warunek czasu nie usuwa nieszczelności. Zapisz oba kryteria oddzielnie i nie uznawaj powtórzenia za pełnowartościowe tylko na podstawie odstępu. |
+
+**Ćwiczenie:** [karta PKH (CSV)](materialy/4_5_karta_przerwy_miedzy_probami_helu.csv) i [bank GIFT](question-bank/4_5.gift). Zamień czasy w PKH1 i PKH2 na sekundy; w PKH3 zapisz, której informacji brakuje. Przykłady uczą odczytu zapisów, nie wykonywania badania. Źródło odczytano 9 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.
