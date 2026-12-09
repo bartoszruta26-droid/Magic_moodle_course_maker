@@ -12,6 +12,8 @@ import statistics
 import subprocess
 import time
 
+from .native_evidence_io import binary_digest, publish_report
+
 MAX_BYTES = 16 * 1024 * 1024
 
 
@@ -140,16 +142,24 @@ def main():
     if rust_library is not None:
         from .native_scan_ffi import RustFFIScan
         runners["rust_ffi"] = rust_ffi_runner(RustFFIScan(rust_library))
+    artifacts = {"rust": args.rust, "cpp": args.cpp}
+    if library is not None:
+        artifacts["cpp_library"] = library
+    if rust_library is not None:
+        artifacts["rust_library"] = rust_library
+    before = {name: binary_digest(path) for name, path in artifacts.items()}
     count = compare(runners)
     result = {"source_sha": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
               "python": platform.python_version(), "platform": platform.platform(),
               "semantic_cases_passed": count, "reports": [measure(runners, size) for size in (1024, 1048576, 8388608)],
-              "cpp_library_sha256": hashlib.sha256(library.read_bytes()).hexdigest() if library else None,
-              "rust_library_sha256": hashlib.sha256(rust_library.read_bytes()).hexdigest() if rust_library else None,
+              "binary_sha256": before,
+              "cpp_library_sha256": before.get("cpp_library"),
+              "rust_library_sha256": before.get("rust_library"),
               "scope": "UTF8_and_LF_scan_CLI_includes_startup_FFI_excludes_library_load" if library or rust_library else "UTF8_and_byte_count_only_including_subprocess_overhead",
               "decision": "measurement_only_no_native_backend_activation"}
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    if before != {name: binary_digest(path) for name, path in artifacts.items()}:
+        raise ValueError("Native artifact changed during measurement.")
+    publish_report(args.output, result)
     print(json.dumps({"semantic_cases_passed": count, "reports": [
         {"input_bytes": row["input_bytes"], "medians_ns": {key: value["median_ns"] for key, value in row["timings"].items()}}
         for row in result["reports"]]}))

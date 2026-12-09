@@ -64,6 +64,9 @@ def _unique_pairs(pairs):
     return result
 
 
+from .native_evidence_io import binary_digest, publish_report
+
+
 def observe(backend, size, binary=None):
     if backend not in BACKENDS:
         raise ValueError("Unknown backend.")
@@ -113,18 +116,19 @@ def main():
         parser.error("All four native paths and output required.")
     paths = dict(python=None, rust=args.rust, cpp=args.cpp, cpp_asm=args.cpp,
                  rust_ffi=args.rust_library, cpp_ffi=args.cpp_library, asm_ffi=args.cpp_library)
+    before = {name: binary_digest(path) for name, path in paths.items() if path is not None}
     rows = [observe(backend, size, paths[backend]) for size in (1024, 1048576, 8388608)
             for backend in BACKENDS]
     report = {"source_sha": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
               "scope": "isolated_linux_worker_and_cli_child_peak_rss_not_simultaneous",
-              "binary_sha256": {name: hashlib.sha256(path.read_bytes()).hexdigest()
-                                for name, path in paths.items() if path is not None},
+              "binary_sha256": before,
               "rows": rows, "limitations": ["ru_maxrss_may_include_inherited_high_water_mark",
                               "includes_startup_fixture_and_runtime_overhead",
                               "not_incremental_allocation_or_process_tree_peak"],
               "authorization": "none"}
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    if before != {name: binary_digest(path) for name, path in paths.items() if path is not None}:
+        raise ValueError("Native artifact changed during RSS measurement.")
+    publish_report(args.output, report)
     print(json.dumps({"rss_observations": len(rows)}))
     return 0
 
