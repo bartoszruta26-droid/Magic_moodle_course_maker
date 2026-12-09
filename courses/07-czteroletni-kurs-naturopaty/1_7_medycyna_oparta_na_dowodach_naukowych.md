@@ -1593,6 +1593,27 @@ W zestawieniu kierunków z góry ustal, który wynik i moment pomiaru odpowiadaj
 
 **Źródło metodyczne:** Campbell M, McKenzie JE, Sowden A, Katikireddi SV, Brennan SE, Ellis S, et al. Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline. BMJ. 2020;368:l6890. [doi:10.1136/bmj.l6890](https://www.bmj.com/content/368/bmj.l6890.long). Odczyt 9 XII 2026. Przykłady nie są dowodami skuteczności żadnej metody.
 
+<a id="swim-mediana-oszacowan"></a>
+
+### 1.7.49.30. Mediana oszacowań opisuje badania, nie efekt łączny
+
+**Cel ćwiczenia:** odróżnić opis rozkładu oszacowań od wnioskowania o wielkości i precyzji efektu. Jeśli porównywalne oszacowania są dostępne, lecz brakuje wiarygodnych miar precyzji i nie da się ich wiarygodnie odtworzyć, można opisać medianę oraz zakres obserwowanych oszacowań. Najpierw sprawdź, czy liczby odnoszą się do tego samego pytania, miary, kierunku i punktu czasowego. Pokaż wyniki poszczególnych badań obok podsumowania i powiedz wprost, jakich danych brakuje.
+
+W poniższych ćwiczeniach mediana jest nieważona. Wartości od Q1 do Q3 opisują rozkład obserwowanych oszacowań, a IQR w sensie szerokości jest różnicą Q3 − Q1. Ani granice kwartylowe, ani minimum i maksimum nie pokazują precyzji statystycznej mediany ani nie przewidują wyniku nowego badania. W odróżnieniu od §1.7.49.29 tutaj dostępne są oszacowania wielkości efektu, nie tylko wartości p.
+
+| ID | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| MOS1 | Pięć niezależnych badań raportuje różnice średnich w tej samej skali po 8 tygodniach: −4, −1, 2, 5, 9. Dla trzech brakuje miary precyzji i nie da się jej odtworzyć. | Mediana obserwowanych oszacowań to 2 punkty, rozstęp min–maks to −4 do 9 punktów. To opis pięciu liczb, nie efekt łączny. |
+| MOS2 | Dla 11 porównywalnych oszacowań podano medianę 2 i przedział od Q1 = −1 do Q3 = 5. Recenzent zmienia etykietę na 95% CI. | Q1–Q3 opisuje środkową część rozkładu obserwowanych oszacowań. To nie przedział ufności ani przedział predykcji. |
+| MOS3 | Trzy badania z n = 30, 60 i 800 osobami dały odpowiednio 6, 4 i 0 punktów różnicy. Podano nieważoną medianę 4. | Każde badanie dostarczyło jedną liczbę. Mediana 4 nie jest wynikiem ważonym liczebnością ani precyzją i nie oznacza poprawy o 4 punkty u typowego uczestnika. |
+| MOS4 | Trzy raporty podają liczby 4, 8 i 12, ale jeden w skali 0–10, drugi w skali 0–100, a trzeci odwraca kierunek interpretacji. | Nie obliczaj mediany surowych liczb. Sprawdź wspólną domenę wyniku i możliwość uprawnionego ujednolicenia skali oraz kierunku. Inaczej przedstaw wyniki oddzielnie. |
+| MOS5 | Dwa artykuły opisują tę samą próbę i ten sam wynik, punkt czasowy oraz analizę. Oba trafiły do tabeli mediany. | Połącz informacje z raportów, ale tej samej estymaty nie licz dwa razy. Ujawnij regułę wyboru i powiązanie wierszy z badaniami. |
+| MOS6 | Pięć badań ma oszacowania, a dwa dalsze pasują do pytania, lecz nie podają danych pozwalających uzyskać oszacowanie. | Podaj liczbę badań z danymi i dwa braki wraz z przyczyną. Nie wstawiaj zer za brakujące wartości i nie przypisuj mediany wszystkim siedmiu badaniom. |
+
+**Praca własna:** [karta MOS (CSV)](media/1_7_karta_mediany_oszacowan.csv). Uporządkuj liczby z MOS1 i wskaż medianę oraz minimum i maksimum. W MOS2 popraw podpis tabeli tak, aby rozróżniał kwartyle od przedziału ufności. W MOS6 podaj mianownik każdej informacji: pięć badań w podsumowaniu i siedem w grupie kwalifikującej się do tego porównania. Wszystkie dane są fikcyjne, bez rekomendacji dotyczących rzeczywistych metod.
+
+**Źródło metodyczne:** McKenzie JE, Brennan SE. Synthesizing and presenting findings using other methods. In: Higgins JPT, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al., editors. Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [Rozdział 12, §12.2.1.1 i tabela 12.2.a](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-12). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
