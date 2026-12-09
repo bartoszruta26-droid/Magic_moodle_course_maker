@@ -1,0 +1,6 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"SPG1","Zestawienie wykazało maksymalną różnicę 7 ms dla całego syntetycznego odcinka.","W tej próbie dochowano wymagania czasowego. Nie wnioskuj o dokładności stężeń."
+"SPG2","Na początku różnica wynosi 5 ms, a pod koniec 16 ms.","Nie spełniono warunku dla całego odcinka. Udokumentuj, w którym miejscu ujawniła się rozbieżność."
+"SPG3","Gaz i przepływ przeszły osobne kontrole wartości, ale nie badano ich zgrania.","Odnotuj wykonane kontrole i brak oceny synchronizacji."
+"SPG4","Notatka mówi „przesunięcie 8”, bez jednostki.","Nie interpretuj liczby jako milisekund bez potwierdzenia jednostki."
+"SPG5","Prawidłowy koniec próby zapisano, a wyniku kontroli synchronizacji nie przekazano.","Potwierdź wyłącznie warunek końca. Status kontroli aparatury pozostaje nieznany."

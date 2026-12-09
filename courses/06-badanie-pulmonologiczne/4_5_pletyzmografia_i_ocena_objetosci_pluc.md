@@ -390,6 +390,42 @@ W wariancie egzogennym udokumentowanie równowagi mieszaniny na końcu nasycania
 
 1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Measurement technique](https://publications.ersnet.org/content/erj/62/4/2201519?ctkey=shareline). Odczyt 9 XII 2026.
 
+<a id="frc-mbw-kontrola-przeplywu-i-objetosci"></a>
+
+### 2.23. MBW: sprawdzenie przepływu nie potwierdza pomiaru objętości
+
+W wymaganiach aparaturowych ERS/ATS dla MBW ocenę dokładności chwilowego przepływu (do 5% w zakresie przepływów używanym w badaniu) opisano odrębnie od ogólnej dokładności pomiaru objętości (do 3%, sprawdzanej strzykawką wzorcową). Dla objętości oddechowej u małych dzieci standard podaje szczególną regułę, której nie używamy w zadaniach dla dorosłych. Zapis o kontroli jednego parametru nie potwierdza drugiego ani jakości pomiaru wykonanego u osoby.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| KPO1 | W raporcie stanowiska testowego dla dorosłych jest błąd przepływu 4% we właściwym zakresie, lecz brak wyniku kontroli objętości. | Przepływ w tym zapisie mieści się w granicy. Oceny objętości nie potwierdzono. |
+| KPO2 | Błąd objętości wyniósł 2%, ale w części zakresu błąd pomiaru przepływu wyniósł 7%. | Objętość spełnia podany warunek, przepływ w tym zakresie nie. Nie uśredniaj obu kryteriów. |
+| KPO3 | W dokumentacji urządzenia jest wpis „kalibracja”, bez wyniku ani wskazania sprawdzanego sygnału. | Nie przypisuj wyniku żadnemu parametrowi. Ustal faktyczny zakres i wynik kontroli. |
+| KPO4 | Pomiar przepływu przy jednej prędkości wykazał błąd 3%; raport nie obejmuje reszty zakresu. | Zapisz wynik tylko dla sprawdzonego punktu. Nie opisuj całego zakresu jako potwierdzonego. |
+| KPO5 | Oba parametry aparaturowe udokumentowano, natomiast próba z udziałem osoby miała potwierdzony przeciek. | Nie przenoś zgodności urządzenia na akceptację próby. To oddzielne zapisy. |
+
+**Ćwiczenie:** [karta KPO (CSV)](materialy/4_5_karta_kontrola_przeplywu_objetosci_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). Przykłady uczą odczytu dokumentacji, nie kwalifikacji do badania.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Equipment](https://publications.ersnet.org/content/erj/62/4/2201519.full). Odczyt 9 XII 2026.
+
+<a id="frc-mbw-synchronizacja-przeplywu-i-gazu"></a>
+
+### 2.24. MBW: synchronizacja sygnałów to osobna kontrola aparatury
+
+MBW łączy informację o przepływie z informacją o stężeniu znacznika. Standard ERS/ATS przewiduje dokładność ich zgrania w czasie w granicach 10 ms w całym okresie wypłukiwania. Kontrola amplitudy albo pojedyncza obserwacja na początku nie potwierdza zgrania przez cały zapis. Ćwiczenie dotyczy czytania protokołu, nie modyfikowania aparatury.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| SPG1 | Zestawienie wykazało maksymalną różnicę 7 ms dla całego syntetycznego odcinka. | W tej próbie dochowano wymagania czasowego. Nie wnioskuj o dokładności stężeń. |
+| SPG2 | Na początku różnica wynosi 5 ms, a pod koniec 16 ms. | Nie spełniono warunku dla całego odcinka. Udokumentuj, w którym miejscu ujawniła się rozbieżność. |
+| SPG3 | Gaz i przepływ przeszły osobne kontrole wartości, ale nie badano ich zgrania. | Odnotuj wykonane kontrole i brak oceny synchronizacji. |
+| SPG4 | Notatka mówi „przesunięcie 8”, bez jednostki. | Nie interpretuj liczby jako milisekund bez potwierdzenia jednostki. |
+| SPG5 | Prawidłowy koniec próby zapisano, a wyniku kontroli synchronizacji nie przekazano. | Potwierdź wyłącznie warunek końca. Status kontroli aparatury pozostaje nieznany. |
+
+**Ćwiczenie:** [karta SPG (CSV)](materialy/4_5_karta_synchronizacja_sygnalow_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). Przykłady uczą odczytu dokumentacji, nie kwalifikacji do badania.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Equipment](https://publications.ersnet.org/content/erj/62/4/2201519.full). Odczyt 9 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.

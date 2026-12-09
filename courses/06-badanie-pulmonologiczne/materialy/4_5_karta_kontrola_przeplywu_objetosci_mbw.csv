@@ -1,0 +1,6 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"KPO1","W raporcie stanowiska testowego dla dorosłych jest błąd przepływu 4% we właściwym zakresie, lecz brak wyniku kontroli objętości.","Przepływ w tym zapisie mieści się w granicy. Oceny objętości nie potwierdzono."
+"KPO2","Błąd objętości wyniósł 2%, ale w części zakresu błąd pomiaru przepływu wyniósł 7%.","Objętość spełnia podany warunek, przepływ w tym zakresie nie. Nie uśredniaj obu kryteriów."
+"KPO3","W dokumentacji urządzenia jest wpis „kalibracja”, bez wyniku ani wskazania sprawdzanego sygnału.","Nie przypisuj wyniku żadnemu parametrowi. Ustal faktyczny zakres i wynik kontroli."
+"KPO4","Pomiar przepływu przy jednej prędkości wykazał błąd 3%; raport nie obejmuje reszty zakresu.","Zapisz wynik tylko dla sprawdzonego punktu. Nie opisuj całego zakresu jako potwierdzonego."
+"KPO5","Oba parametry aparaturowe udokumentowano, natomiast próba z udziałem osoby miała potwierdzony przeciek.","Nie przenoś zgodności urządzenia na akceptację próby. To oddzielne zapisy."

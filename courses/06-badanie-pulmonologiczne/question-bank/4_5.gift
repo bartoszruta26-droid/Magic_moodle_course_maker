@@ -293,3 +293,27 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Tylko równowagę gazu.#Brakuje danych o składzie.
 ~Tylko stabilność objętości.#Brakuje danych o objętości.
 }
+
+::PUL45_KPO1:: W raporcie objętość spełnia warunek, ale przepływ w części zakresu przekracza granicę. Co zapisać? {
+=Zgodność objętości i niezależną niezgodność przepływu.#To odrębne pomiary aparaturowe.
+~Pełną zgodność aparatu.#Przepływ nie spełnia warunku.
+~Brak danych o obu parametrach.#Raport podaje oba wyniki.
+}
+
+::PUL45_KPO2:: W raporcie przepływu jest jeden punkt z małym błędem. Czego nie potwierdzono? {
+=Przestrzegania granicy w całym używanym zakresie przepływów.#Jeden punkt nie reprezentuje wszystkich warunków.
+~Że zbadano ten jeden punkt.#Wynik punktu podano.
+~Że wynik w tym punkcie jest niedopuszczalny.#Takiego wniosku nie uzasadnia opis.
+}
+
+::PUL45_SPG1:: Na początku sygnały różnią się o 5 ms, a na końcu o 16 ms. Jaki jest wynik kontroli? {
+=Warunek zgrania nie jest spełniony w całym odcinku.#Ocena obejmuje również koniec.
+~Warunek jest spełniony dzięki początkowym 5 ms.#Dobry początek nie zastępuje kontroli końca.
+~Nie można odnotować żadnej obserwacji.#Są dwie udokumentowane różnice.
+}
+
+::PUL45_SPG2:: Osobno sprawdzono wartości przepływu i stężenia, bez ich porównania w czasie. Co jest potwierdzone? {
+=Kontrole wartości; synchronizacja pozostaje niezweryfikowana.#Dokładność wartości nie potwierdza przesunięcia czasowego.
+~Pełna synchronizacja.#Nie sprawdzono jej.
+~Brak wszystkich kontroli aparatury.#Dwie kontrole wykonano.
+}
