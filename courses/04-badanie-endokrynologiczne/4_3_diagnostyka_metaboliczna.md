@@ -358,6 +358,40 @@ GMI (*glucose management indicator*) jest wskaźnikiem wyliczanym z danych CGM i
 1. American Diabetes Association Professional Practice Committee for Diabetes. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises. Diabetes Care. 2026;49(Suppl 1). [Rozdział 6, tabela 6.2 i zalecenie 6.1](https://doi.org/10.2337/dc26-s006). Odczyt 9 XII 2026.
 2. American Diabetes Association Professional Practice Committee for Diabetes. Diagnosis and Classification of Diabetes. Diabetes Care. 2026;49(Suppl 1). [Rozdział 2 i zalecenie 2.4](https://doi.org/10.2337/dc26-s002). Odczyt 9 XII 2026. Wytyczne amerykańskie, nie określają polskich uprawnień zawodowych.
 
+<a id="cgm-progi-zawarte-a-przedzialy"></a>
+
+#### 3.6.3. Progi zagnieżdżone a odrębne przedziały w raporcie CGM
+
+W raporcie monitorowania TBR poniżej 54 mg/dL należy do czasu poniżej 70 mg/dL, a TAR powyżej 250 mg/dL należy do czasu powyżej 180 mg/dL. Nie sumuj udziału nadrzędnego z jego częścią. Dwa zagnieżdżone udziały można odjąć tylko wtedy, gdy dotyczą tego samego okna, tego samego mianownika i zgodnych granic; po zaokrągleniu jest to przybliżenie. To odczyt danych do monitorowania, nie ocena indywidualnych celów.
+
+| Karta | Fikcyjna sytuacja | Co wynika z dokumentacji |
+| --- | --- | --- |
+| CZP1 | W tym samym oknie i na tym samym mianowniku TBR <70 wynosi 5%, a TBR <54 wynosi 1%. | Około 4% przypada na 54 do mniej niż 70 mg/dL. Łącznie poniżej 70 pozostaje ok. 5%, nie 6%. |
+| CZP2 | TAR >180 wynosi 25%, a TAR >250 wynosi 7% dla tej samej próby. | Około 18% przypada na wartości powyżej 180 do 250 mg/dL włącznie; nie dodawaj 7% ponownie. |
+| CZP3 | TBR <70 wynosi 4% w całym raporcie, a <54 wynosi 2% tylko w nocy. | Nie odejmuj tych udziałów: mają różny mianownik. |
+| CZP4 | Dwie wartości TBR wyświetlono po zaokrągleniu do pełnych procentów. | Różnicę, o ile zakres i mianownik są zgodne, opisuj jako przybliżenie, a nie dokładny udział. |
+
+**Ćwiczenie:** [karty CZP (CSV)](materialy/4_3_karta_cgm_zagniezdzone_progi.csv). Fikcyjne zapisy nie stanowią wskazań do leczenia.
+
+1. American Diabetes Association Professional Practice Committee for Diabetes. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises. Diabetes Care. 2026;49(Suppl 1). [Rozdział 6, tabela 6.2](https://doi.org/10.2337/dc26-s006). Odczyt 9 XII 2026.
+
+<a id="cgm-punkty-procentowe-a-zmiana"></a>
+
+#### 3.6.4. Zmiana TIR w punktach procentowych nie oznacza tego samego co zmiana względna
+
+Porównanie czasu w zakresie (TIR) zaczyna się od sprawdzenia dolnej i górnej granicy zakresu, okna rejestracji, kompletności oraz kontekstu. Jeśli porównanie jest zasadne, odejmij odsetki, by podać zmianę w punktach procentowych. Zmiana względna jest ilorazem różnicy i wartości początkowej, gdy jest ona większa od zera. Odróżniaj też zmianę odsetka od liczby godzin i od zmiany pozostałych wskaźników.
+
+| Karta | Fikcyjna sytuacja | Co wynika z dokumentacji |
+| --- | --- | --- |
+| TPP1 | Dwa porównywalne raporty pokazują TIR 60% i 66%. | Różnica to +6 punktów procentowych, względnie +10%. Zapisz jednostkę zmiany. |
+| TPP2 | W pierwszym raporcie zakres wynosi 70–180 mg/dL; w drugim użyto innego zakresu, choć oba pokazują 70%. | Nie porównuj tych odsetków bez ujednolicenia granic. |
+| TPP3 | TIR jest wyższy, ale wzrósł też udział czasu poniżej zakresu. | Zapisz oba wyniki. Sam wzrost TIR nie świadczy o poprawie każdego wskaźnika. |
+| TPP4 | Dwa raporty pokazują ten sam TIR, ale czas aktywnej rejestracji był różny. | Równe udziały nie dowodzą równej liczby godzin. Zachowaj mianownik każdego raportu. |
+
+**Ćwiczenie:** [karty TPP (CSV)](materialy/4_3_karta_cgm_pp_i_porownanie.csv). Fikcyjne zapisy nie stanowią wskazań do leczenia.
+
+1. American Diabetes Association Professional Practice Committee for Diabetes. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises. Diabetes Care. 2026;49(Suppl 1). [Rozdział 6, tabela 6.2](https://doi.org/10.2337/dc26-s006). Odczyt 9 XII 2026.
+
 ### 3.7. Glikemia w ciąży – odrębność kryteriów
 
 Ciąża zmienia fizjologię gospodarki węglowodanowej, a kryteria rozpoznawania cukrzycy ciążowej są odrębne od kryteriów dla osób niebędących w ciąży. W zależności od przyjętego protokołu stosuje się jedno- lub dwuetapową strategię diagnostyczną, z innymi wartościami progowymi i czasami pobrania.
