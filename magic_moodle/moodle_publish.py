@@ -827,6 +827,23 @@ def _load_or_create_publish_state(
     return state
 
 
+def _positive_id(value):
+    return type(value) is int and value > 0
+
+
+def _validate_activity_receipt(activity, result):
+    expected_type = {"file": "resource", "assignment": "assign"}.get(
+        activity["type"], activity["type"])
+    if (not isinstance(result, dict)
+            or not _positive_id(result.get("cmid"))
+            or not _positive_id(result.get("instanceid"))
+            or result.get("modname") != expected_type
+            or type(result.get("created")) is not bool
+            or type(result.get("updated")) is not bool
+            or (result["created"] and result["updated"])):
+        raise MoodleAPIError("Nieprawidłowe potwierdzenie zapisu aktywności Moodle.")
+
+
 def publish_course(
     client: MoodleClient,
     course: Course,
@@ -900,7 +917,8 @@ def publish_course(
         try:
             if state is not None and state.get("course_id") is not None:
                 remote_course = client.get_course_by_shortname(plan.course["shortname"])
-                if not remote_course or int(remote_course.get("id", 0)) != state["course_id"]:
+                if (not isinstance(remote_course, dict) or not _positive_id(remote_course.get("id"))
+                        or remote_course["id"] != state["course_id"]):
                     raise MoodleAPIError(
                         "Kurs zapisany w manifeście nie istnieje już pod oczekiwaną nazwą skróconą. "
                         "Nie utworzono nowego kursu automatycznie."
@@ -908,7 +926,11 @@ def publish_course(
                 created = False
             else:
                 remote_course, created = client.ensure_course(plan.course)
-            course_id = int(remote_course["id"])
+            if (not isinstance(remote_course, dict) or not _positive_id(remote_course.get("id"))
+                    or remote_course.get("shortname") != plan.course["shortname"]
+                    or type(created) is not bool):
+                raise MoodleAPIError("Nieprawidłowe potwierdzenie tożsamości kursu Moodle.")
+            course_id = remote_course["id"]
             if state is not None:
                 state["course_id"] = course_id
                 state["course_created"] = bool(created)
@@ -924,6 +946,13 @@ def publish_course(
             for index, section in enumerate(course.sections):
                 try:
                     result = client.update_section(course_id, index, section.name)
+                    if (not isinstance(result, dict)
+                            or not _positive_id(result.get("courseid"))
+                            or result["courseid"] != course_id
+                            or type(result.get("sectionnum")) is not int
+                            or result["sectionnum"] != index
+                            or type(result.get("updated")) is not bool):
+                        raise MoodleAPIError("Nieprawidłowe potwierdzenie zapisu sekcji Moodle.")
                 except Exception as exc:
                     if state is not None:
                         state["status"] = "partial"
@@ -978,6 +1007,7 @@ def publish_course(
                         result = client.create_glossary(course_id, activity["sectionnum"], glossary_activity)
                     else:
                         result = client.create_activity(course_id, activity["sectionnum"], activity)
+                    _validate_activity_receipt(activity, result)
                 except Exception as exc:
                     if state is not None:
                         state["status"] = "partial"
@@ -992,8 +1022,8 @@ def publish_course(
                         f"Publikacja przerwana na aktywności {position}/{len(plan.activities)}: "
                         f"'{activity['name']}' (typ {activity['type']}, idnumber {activity['idnumber']}). "
                         f"Poprzednio obsłużono {len(activity_results)} aktywności. "
-                        "Po usunięciu przyczyny można bezpiecznie ponowić całe polecenie; "
-                        "kurs i już utworzone aktywności zostaną rozpoznane po identyfikatorach źródłowych. "
+                        "Przed ponowieniem sprawdź rzeczywisty wynik operacji w Moodle; "
+                        "brak potwierdzenia nie oznacza braku zapisu. "
                         f"Szczegóły: {exc}"
                     ) from exc
                 activity_results.append(result)

@@ -367,10 +367,10 @@ def test_publish_routes_book_activity_to_book_endpoint(tmp_path):
             return ({"id": 42, "shortname": "KBOOK"}, True)
 
         def update_section(self, courseid, sectionnum, name):
-            return {"section": sectionnum}
+            return {"courseid": courseid, "sectionnum": sectionnum, "updated": True}
 
         def create_book(self, courseid, sectionnum, activity):
-            return {"modname": "book", "name": activity["name"], "created": True,
+            return {"cmid": 101, "instanceid": 201, "modname": "book", "updated": False, "name": activity["name"], "created": True,
                     "chapterids": [{"sourceid": activity["chapters"][0]["sourceid"], "chapterid": 55}]}
 
         def create_activity(self, *args):
@@ -403,7 +403,8 @@ def test_publish_routes_book_activity_to_book_endpoint(tmp_path):
             assert courseid == 42
             assert activity["idnumber"] == legacy_idnumber
             assert activity["chapterids"] == [{"sourceid": sourceid, "chapterid": 55}]
-            return {"created": False, "chapterids": activity["chapterids"]}
+            return {"cmid": 101, "instanceid": 201, "modname": "book", "created": False,
+                    "updated": True, "chapterids": activity["chapterids"]}
 
     publish_course(ResumeClient(), course, 2, state_file=legacy_path)
     migrated = json.loads(legacy_path.read_text(encoding="utf-8"))
@@ -523,11 +524,11 @@ def test_publish_routes_quiz_to_native_gift_import_endpoint(tmp_path):
             return ({"id": 42, "shortname": "QUIZTEST"}, True)
 
         def update_section(self, courseid, sectionnum, name):
-            return {"section": sectionnum}
+            return {"courseid": courseid, "sectionnum": sectionnum, "updated": True}
 
         def create_quiz(self, courseid, sectionnum, activity):
             assert activity["questioncount"] == 2
-            return {"modname": "quiz", "name": activity["name"], "questioncount": 2,
+            return {"cmid": 101, "instanceid": 201, "modname": "quiz", "name": activity["name"], "questioncount": 2,
                     "created": True, "updated": False, "giftsha256": activity["giftsha256"]}
 
         def create_activity(self, *args):
@@ -749,11 +750,11 @@ def test_publish_routes_assignment_to_assignment_endpoint(tmp_path):
             return ({"id": 42, "shortname": "ASSIGNTEST"}, True)
 
         def update_section(self, courseid, sectionnum, name):
-            return {"section": sectionnum}
+            return {"courseid": courseid, "sectionnum": sectionnum, "updated": True}
 
         def create_assignment(self, courseid, sectionnum, activity):
             assert activity["submissiontype"] == "both"
-            return {"modname": "assign", "name": activity["name"], "created": True}
+            return {"cmid": 101, "instanceid": 201, "modname": "assign", "updated": False, "name": activity["name"], "created": True}
 
         def create_activity(self, *args):
             raise AssertionError("Assignment must use create_assignment")
@@ -867,11 +868,11 @@ def test_publish_routes_file_to_moodle_resource_endpoint(tmp_path):
             return ({"id": 42, "shortname": "FILETEST"}, True)
 
         def update_section(self, courseid, sectionnum, name):
-            return {"section": sectionnum}
+            return {"courseid": courseid, "sectionnum": sectionnum, "updated": True}
 
         def create_resource(self, courseid, sectionnum, activity):
             assert activity["filename"] == "manual.pdf"
-            return {"modname": "resource", "name": activity["name"], "created": True,
+            return {"cmid": 101, "instanceid": 201, "modname": "resource", "updated": False, "name": activity["name"], "created": True,
                     "filename": activity["filename"], "sha256": "b" * 64}
 
         def create_activity(self, *args):
@@ -1026,11 +1027,11 @@ def test_publish_routes_glossary_to_native_glossary_endpoint(tmp_path):
             return ({"id": 42, "shortname": "GLOSSARYTEST"}, True)
 
         def update_section(self, courseid, sectionnum, name):
-            return {"section": sectionnum}
+            return {"courseid": courseid, "sectionnum": sectionnum, "updated": True}
 
         def create_glossary(self, courseid, sectionnum, activity):
             assert activity["entrycount"] == 1
-            return {"modname": "glossary", "name": activity["name"], "created": True,
+            return {"cmid": 101, "instanceid": 201, "modname": "glossary", "updated": False, "name": activity["name"], "created": True,
                     "entryids": [{"sourceid": activity["entries"][0]["sourceid"], "entryid": 88}]}
 
         def create_activity(self, *args):
@@ -1137,13 +1138,14 @@ def test_partial_publish_failure_reports_resume_identity_and_progress(tmp_path):
             return ({"id": 42, "shortname": "TEST"}, True)
 
         def update_section(self, courseid, sectionnum, name):
-            return {"section": sectionnum}
+            return {"courseid": courseid, "sectionnum": sectionnum, "updated": True}
 
         def create_activity(self, courseid, sectionnum, activity):
             self.calls += 1
             if self.calls == 2:
                 raise MoodleAPIError("symulowany błąd Moodle")
-            return {"created": True}
+            return {"cmid": 101, "instanceid": 201, "modname": activity["type"],
+                    "created": True, "updated": False}
 
     with pytest.raises(MoodleAPIError) as error:
         publish_course(FailingClient(), course, 2)
@@ -1151,7 +1153,7 @@ def test_partial_publish_failure_reports_resume_identity_and_progress(tmp_path):
     assert "2/2" in message
     assert "idnumber mm-" in message
     assert "Poprzednio obsłużono 1 aktywności" in message
-    assert "bezpiecznie ponowić" in message
+    assert "Przed ponowieniem" in message
 
 
 @pytest.mark.parametrize("timeout", [0, -1, float("inf"), float("nan")])
@@ -1235,7 +1237,7 @@ class _StatefulPublishClient:
         return {"id": 42, "shortname": shortname}
 
     def update_section(self, courseid, sectionnum, name):
-        return {"section": sectionnum}
+        return {"courseid": courseid, "sectionnum": sectionnum, "updated": True}
 
     def create_activity(self, courseid, sectionnum, activity):
         self.activity_calls += 1
@@ -1245,6 +1247,8 @@ class _StatefulPublishClient:
             "cmid": 100 + self.activity_calls,
             "instanceid": 200 + self.activity_calls,
             "created": self.activity_calls == 1,
+            "updated": self.activity_calls != 1,
+            "modname": activity["type"],
         }
 
 
@@ -1307,7 +1311,7 @@ def test_publish_state_manifest_persists_partial_failure_for_safe_retry(tmp_path
     course = _sample_course(tmp_path / "course")
     state_file = tmp_path / "publish.json"
     client = _StatefulPublishClient(fail_activity=True)
-    with pytest.raises(MoodleAPIError, match="bezpiecznie ponowić"):
+    with pytest.raises(MoodleAPIError, match="Przed ponowieniem"):
         publish_course(client, course, 2, state_file=state_file)
     state = json.loads(state_file.read_text(encoding="utf-8"))
     assert state["status"] == "partial"
@@ -1422,7 +1426,7 @@ def test_publish_reports_existing_basic_activity_as_updated(tmp_path):
             return ({"id": 42, "shortname": "TEST"}, False)
 
         def update_section(self, courseid, sectionnum, name):
-            return {"section": sectionnum}
+            return {"courseid": courseid, "sectionnum": sectionnum, "updated": True}
 
         def create_activity(self, courseid, sectionnum, activity):
             return {
@@ -1680,3 +1684,32 @@ def test_publication_lock_canonicalizes_parent_alias(tmp_path):
         with pytest.raises(MoodleAPIError, match="Manifest publikacji jest zajęty"):
             with _publish_state_lock(alias):
                 pytest.fail("Aliased manifest bypassed its lock.")
+
+
+@pytest.mark.parametrize("receipt", [None, [], {}, {"cmid": True, "instanceid": 2, "modname": "page", "created": True, "updated": False},
+    {"cmid": 1, "instanceid": 2, "modname": "quiz", "created": True, "updated": False},
+    {"cmid": 1, "instanceid": 2, "modname": "page", "created": True, "updated": True}])
+def test_publish_rejects_invalid_activity_receipts(tmp_path, receipt):
+    course = _sample_course(tmp_path / "course")
+    state_path = tmp_path / "publish.json"
+    class Client(_StatefulPublishClient):
+        def create_activity(self, *args):
+            return receipt
+    with pytest.raises(MoodleAPIError, match="Nieprawidłowe potwierdzenie zapisu aktywności"):
+        publish_course(Client(), course, 2, state_file=state_path)
+    state = json.loads(state_path.read_text())
+    assert state["status"] == "partial"
+    assert state["activities_completed"] == {}
+
+
+def test_publish_rejects_wrong_section_receipt_before_activity(tmp_path):
+    course = _sample_course(tmp_path / "course")
+    state_path = tmp_path / "publish.json"
+    class Client(_StatefulPublishClient):
+        def update_section(self, courseid, sectionnum, name):
+            return {"courseid": courseid + 1, "sectionnum": sectionnum, "updated": True}
+    client = Client()
+    with pytest.raises(MoodleAPIError, match="Nieprawidłowe potwierdzenie zapisu sekcji"):
+        publish_course(client, course, 2, state_file=state_path)
+    assert client.activity_calls == 0
+    assert json.loads(state_path.read_text())["sections_completed"] == []
