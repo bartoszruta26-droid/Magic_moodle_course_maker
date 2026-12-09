@@ -726,7 +726,9 @@ def _publish_plan_fingerprint(plan: PublishPlan, course: Course) -> str:
 def _write_publish_state(path: Path, state: dict[str, Any]) -> None:
     try:
         content = json.dumps(state, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
-        atomic_write_text(path, content)
+        if len(content.encode("utf-8")) > 1024 * 1024:
+            raise ValueError("Manifest przekracza limit 1 MiB.")
+        atomic_write_text(path, content, sync_directory=True)
     except (OSError, TypeError, ValueError) as exc:
         raise MoodleAPIError(f"Nie można bezpiecznie zapisać manifestu publikacji: {exc}") from exc
 
@@ -783,10 +785,11 @@ def _load_or_create_publish_state(
         identity_fingerprint = _publish_plan_identity_fingerprint(plan, course)
         if (
             state.get("format") != "magic-moodle-publish-state"
-            or state.get("version") not in {1, 2}
+            or type(state.get("version")) is not int
+            or state.get("version") not in {1, 2, 3}
             or state.get("course_shortname") != course.short_name
             or state.get("moodle_site_sha256") != site_fingerprint
-            or (state.get("version") == 2 and state.get("identity_sha256") != identity_fingerprint)
+            or (state.get("version") in {2, 3} and state.get("identity_sha256") != identity_fingerprint)
             or (state.get("version") == 1 and state.get("plan_sha256") != plan_fingerprint)
         ):
             raise MoodleAPIError(
@@ -802,14 +805,25 @@ def _load_or_create_publish_state(
             state.get("activities_completed"), dict
         ):
             raise MoodleAPIError("Manifest publikacji zawiera nieprawidłowy zapis postępu.")
-        if state.get("version") == 1:
-            state["version"] = 2
+        if state["version"] < 3:
+            # Old manifests never recorded intent before a remote mutation.
+            if state.get("status") != "complete" or state.get("pending_operation") is not None:
+                raise MoodleAPIError("Starszy nieukończony manifest wymaga uzgodnienia z Moodle przed ponowieniem.")
+            state["version"] = 3
             state["identity_sha256"] = identity_fingerprint
+            state["pending_operation"] = None
+        if "pending_operation" not in state:
+            raise MoodleAPIError("Manifest v3 nie zawiera dziennika operacji.")
+        if state["pending_operation"] is not None:
+            raise MoodleAPIError("Nieznany skutek poprzedniej operacji; wymagane uzgodnienie z Moodle przed ponowieniem.")
+        if state.get("status") not in {"started", "in_progress", "complete"}:
+            raise MoodleAPIError("Manifest publikacji wymaga uzgodnienia stanu.")
         return state
 
     state = {
         "format": "magic-moodle-publish-state",
-        "version": 2,
+        "version": 3,
+        "pending_operation": None,
         "identity_sha256": _publish_plan_identity_fingerprint(plan, course),
         "course_shortname": course.short_name,
         "plan_sha256": plan_fingerprint,
@@ -825,6 +839,21 @@ def _load_or_create_publish_state(
     }
     _write_publish_state(path, state)
     return state
+
+
+def _record_publish_intent(path, state, step, *, activity_id=None):
+    if state is None:
+        return
+    if state.get("pending_operation") is not None:
+        raise MoodleAPIError("Nierozstrzygnięta operacja publikacji.")
+    state["pending_operation"] = {
+        "step": step,
+        "course_id": state.get("course_id"),
+        "activity_idnumber": activity_id,
+        "plan_sha256": state["plan_sha256"],
+    }
+    state["status"] = "in_progress"
+    _write_publish_state(path, state)
 
 
 def _positive_id(value):
@@ -854,9 +883,8 @@ def publish_course(
 ) -> dict[str, Any]:
     """Publish a course and optionally persist a secret-free, resumable progress manifest.
 
-    Re-running with the same manifest replays idempotent operations. Completed
-    steps are recorded for auditability but are deliberately rechecked against
-    Moodle rather than blindly skipped.
+    Completed steps are replayed only when no unresolved intent remains.
+    An interrupted mutation with unknown outcome blocks automatic retries.
     """
     plan = build_publish_plan(course, category_id)
     if plan.warnings:
@@ -925,6 +953,7 @@ def publish_course(
                     )
                 created = False
             else:
+                _record_publish_intent(state_path, state, "ensure_course")
                 remote_course, created = client.ensure_course(plan.course)
             if (not isinstance(remote_course, dict) or not _positive_id(remote_course.get("id"))
                     or remote_course.get("shortname") != plan.course["shortname"]
@@ -938,12 +967,14 @@ def publish_course(
                 state["plan_sha256"] = _publish_plan_fingerprint(plan, course)
                 state["identity_sha256"] = _publish_plan_identity_fingerprint(plan, course)
                 state["status"] = "in_progress"
+                state["pending_operation"] = None
                 state["failed_step"] = None
                 state["last_error_type"] = None
                 _write_publish_state(state_path, state)
 
             section_results = []
             for index, section in enumerate(course.sections):
+                _record_publish_intent(state_path, state, f"section:{index}")
                 try:
                     result = client.update_section(course_id, index, section.name)
                     if (not isinstance(result, dict)
@@ -965,18 +996,21 @@ def publish_course(
                     raise MoodleAPIError(
                         f"Publikacja przerwana podczas aktualizacji sekcji {index} ('{section.name}'). "
                         f"Kurs '{course.short_name}' został już utworzony lub odnaleziony. "
-                        f"Można ponowić publikację po usunięciu przyczyny błędu. Szczegóły: {exc}"
+                        f"Przed ponowieniem uzgodnij wynik operacji w Moodle. Szczegóły: {exc}"
                     ) from exc
                 section_results.append(result)
                 if state is not None:
                     if index not in state["sections_completed"]:
                         state["sections_completed"].append(index)
+                    state["pending_operation"] = None
                     state["failed_step"] = None
                     state["last_error_type"] = None
                     _write_publish_state(state_path, state)
 
             activity_results = []
             for position, activity in enumerate(plan.activities, start=1):
+                _record_publish_intent(state_path, state, f"activity:{position}",
+                                       activity_id=activity["idnumber"])
                 try:
                     if activity["type"] == "book":
                         book_activity = dict(activity)
@@ -1039,6 +1073,7 @@ def publish_course(
                         **({"filename": result.get("filename"), "sha256": result.get("sha256")} if activity["type"] == "file" and isinstance(result, dict) else {}),
                         **({"giftsha256": result.get("giftsha256")} if activity["type"] == "quiz" and isinstance(result, dict) else {}),
                     }
+                    state["pending_operation"] = None
                     state["failed_step"] = None
                     state["failed_activity_idnumber"] = None
                     state["last_error_type"] = None

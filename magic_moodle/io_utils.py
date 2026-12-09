@@ -6,7 +6,8 @@ import tempfile
 from pathlib import Path
 
 
-def atomic_write_text(destination: str | Path, content: str, *, replace: bool = True) -> Path:
+def atomic_write_text(destination: str | Path, content: str, *, replace: bool = True,
+                      sync_directory: bool = False) -> Path:
     """Publish fsynced text atomically; optionally refuse an existing destination."""
     path = Path(destination)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -32,6 +33,13 @@ def atomic_write_text(destination: str | Path, content: str, *, replace: bool = 
             # Same-directory hard link publishes a complete file exclusively.
             # No exists-then-replace race; unsupported filesystems fail closed.
             os.link(temporary, path)
+        if sync_directory and os.name == "posix":
+            # The rename/link must also reach the containing directory.
+            fd = os.open(path.parent, os.O_RDONLY | getattr(os, "O_DIRECTORY", 0))
+            try:
+                os.fsync(fd)
+            finally:
+                os.close(fd)
         return path
     finally:
         if temporary is not None:

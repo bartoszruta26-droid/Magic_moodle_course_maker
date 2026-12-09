@@ -384,7 +384,7 @@ def test_publish_routes_book_activity_to_book_endpoint(tmp_path):
     assert record["chapterids"] == [{"sourceid": sourceid, "chapterid": 55}]
 
     # A legacy v1 manifest with an identical plan must keep the original
-    # remote Book and chapter mapping during conversion to v2.
+    # remote Book and chapter mapping during conversion to v3.
     legacy_path = tmp_path / "publish.json"
     state["version"] = 1
     state.pop("identity_sha256")
@@ -408,7 +408,7 @@ def test_publish_routes_book_activity_to_book_endpoint(tmp_path):
 
     publish_course(ResumeClient(), course, 2, state_file=legacy_path)
     migrated = json.loads(legacy_path.read_text(encoding="utf-8"))
-    assert migrated["version"] == 2
+    assert migrated["version"] == 3
     assert migrated["identity_sha256"]
     assert migrated["status"] == "complete"
     assert migrated["activities_completed"][legacy_idnumber]["chapterids"] == record["chapterids"]
@@ -1263,7 +1263,7 @@ def test_publish_state_manifest_records_progress_without_secrets(tmp_path):
     state = json.loads(state_text)
     assert result["state_file"] == str(state_file)
     assert state["format"] == "magic-moodle-publish-state"
-    assert state["version"] == 2
+    assert state["version"] == 3
     assert state["identity_sha256"]
     assert state["status"] == "complete"
     assert state["course_id"] == 42
@@ -1713,3 +1713,89 @@ def test_publish_rejects_wrong_section_receipt_before_activity(tmp_path):
         publish_course(client, course, 2, state_file=state_path)
     assert client.activity_calls == 0
     assert json.loads(state_path.read_text())["sections_completed"] == []
+
+
+@pytest.mark.parametrize("stage", ["ensure_course", "section:0", "activity:1"])
+def test_publish_intent_precedes_remote_mutation_and_blocks_retry(tmp_path, stage):
+    course = _sample_course(tmp_path / "course")
+    state_path = tmp_path / "publish.json"
+
+    class Interrupted(BaseException):
+        pass
+
+    def interrupt(step):
+        state = json.loads(state_path.read_text())
+        assert state["pending_operation"]["step"] == step
+        assert state["status"] == "in_progress"
+        raise Interrupted()
+
+    class Client(_StatefulPublishClient):
+        def ensure_course(self, payload):
+            if stage == "ensure_course":
+                interrupt(stage)
+            return super().ensure_course(payload)
+
+        def update_section(self, courseid, sectionnum, name):
+            if stage == "section:0":
+                interrupt(stage)
+            return super().update_section(courseid, sectionnum, name)
+
+        def create_activity(self, courseid, sectionnum, activity):
+            if stage == "activity:1":
+                interrupt(stage)
+            return super().create_activity(courseid, sectionnum, activity)
+
+    with pytest.raises(Interrupted):
+        publish_course(Client(), course, 2, state_file=state_path)
+    before = state_path.read_bytes()
+    retry = _StatefulPublishClient()
+    with pytest.raises(MoodleAPIError, match="Nieznany skutek"):
+        publish_course(retry, course, 2, state_file=state_path)
+    assert retry.ensure_calls == retry.lookup_calls == retry.activity_calls == 0
+    assert state_path.read_bytes() == before
+
+
+def test_publish_does_not_send_mutation_if_intent_write_fails(tmp_path, monkeypatch):
+    from magic_moodle import moodle_publish
+    course = _sample_course(tmp_path / "course")
+    state_path = tmp_path / "publish.json"
+    real_write = moodle_publish._write_publish_state
+
+    def fail_intent(path, state):
+        if state.get("pending_operation") is not None:
+            raise MoodleAPIError("simulated journal failure")
+        return real_write(path, state)
+
+    monkeypatch.setattr(moodle_publish, "_write_publish_state", fail_intent)
+    client = _StatefulPublishClient()
+    with pytest.raises(MoodleAPIError, match="journal failure"):
+        publish_course(client, course, 2, state_file=state_path)
+    assert client.ensure_calls == 0
+    assert json.loads(state_path.read_text())["pending_operation"] is None
+
+
+def test_success_clears_intent_and_preserves_receipt(tmp_path):
+    course = _sample_course(tmp_path / "course")
+    path = tmp_path / "publish.json"
+    publish_course(_StatefulPublishClient(), course, 2, state_file=path)
+    state = json.loads(path.read_text())
+    assert state["version"] == 3
+    assert state["pending_operation"] is None
+    assert state["status"] == "complete"
+    assert len(state["activities_completed"]) == 1
+
+
+@pytest.mark.parametrize("version", [1, 2])
+def test_unfinished_legacy_manifest_requires_reconciliation(tmp_path, version):
+    course = _sample_course(tmp_path / "course")
+    path = tmp_path / "publish.json"
+    publish_course(_StatefulPublishClient(), course, 2, state_file=path)
+    state = json.loads(path.read_text())
+    state["version"] = version
+    state["status"] = "partial"
+    state.pop("pending_operation")
+    path.write_text(json.dumps(state))
+    client = _StatefulPublishClient()
+    with pytest.raises(MoodleAPIError, match="Starszy nieukończony manifest"):
+        publish_course(client, course, 2, state_file=path)
+    assert client.ensure_calls == client.lookup_calls == client.activity_calls == 0
