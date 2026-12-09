@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-09T06:31:54.779Z",
+  "lastUpdatedUtc": "2026-12-09T07:29:21.871Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "4852bc08d82b7a0820d884c5b5b6ad2fc75f70a3",
+  "verifiedContentHead": "e1fe99ea520312a10d0436a7752e54f2433c76cf",
   "run": {
     "mode": "DIRECT_GITHUB",
     "autopilotVersion": null,
@@ -100,9 +100,9 @@
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
       "2.7": {
-        "chars": 174661,
-        "beforeBibliography": 166189,
-        "tables": 69,
+        "chars": 178771,
+        "beforeBibliography": 170299,
+        "tables": 71,
         "mermaid": 3,
         "svg": 5,
         "gift": 20,
@@ -111,7 +111,7 @@
         "cases": 75,
         "videos": 2,
         "optionalMediaPages": 1,
-        "state": "draft; §§5.61–5.62, 8 fictional scenarios; HTML/CSV and GIFT/XML 20/60 validated; no independent review, CI or Moodle import",
+        "state": "draft; §§5.63–5.64, 8 fictional scenarios; HTML/CSV and GIFT/XML 20/60 validated; no independent review, CI or Moodle import",
         "formationScenarios": 4,
         "educationScenarios": 4,
         "schoolStatusScenarios": 4,
@@ -158,7 +158,9 @@
         "anointingPresumptionScenarios": 4,
         "anointingFormScenarios": 4,
         "ordinationMinisterScenarios": 4,
-        "ordinationMandateScenarios": 4
+        "ordinationMandateScenarios": 4,
+        "ordinationProperBishopScenarios": 4,
+        "ordinationChurchAndLocationScenarios": 4
       },
       "2.8": {
         "chars": 76361,
@@ -199,7 +201,7 @@
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 1,
     "lessonLastVerified": {
-      "2.7": "2026-12-09T06:31:54.779Z"
+      "2.7": "2026-12-09T07:29:21.871Z"
     }
   },
   "next": [
@@ -216,7 +218,7 @@
     {
       "id": "KAT-02-07-DRAFT",
       "state": "READY",
-      "work": "Kontynuować 2.7 od kan. 747–750, po sprawdzeniu podstawy i deduplikacji. §§5.61–5.62 sprawdzone lokalnie; potrzebne niezależna recenzja i Moodle."
+      "work": "Kontynuować 2.7 od kan. 750–753 po sprawdzeniu podstawy i deduplikacji. §§5.63–5.64 sprawdzone lokalnie; potrzebne niezależna recenzja i Moodle."
     },
     {
       "id": "KAT-02-06-NEXT",
@@ -335,7 +337,8 @@
     "932afed7583de2e974a4a2d259ac4b13396b444b",
     "735ea4737540125bcb25023ce124e292910dbb02",
     "47d426e0929d9d271161187f0116c4a1cd415ad8",
-    "4852bc08d82b7a0820d884c5b5b6ad2fc75f70a3"
+    "4852bc08d82b7a0820d884c5b5b6ad2fc75f70a3",
+    "e1fe99ea520312a10d0436a7752e54f2433c76cf"
   ],
   "references": [
     "course.md",
@@ -374,7 +377,7 @@
     "courses/kurs-katechetyczny/assets/02_09_karta_niezaleznosci_pomocy.csv": "5d906d3d2267a8b6be42ddb920d312276f9ea898",
     "02_02_tradycja_apostolska_i_historia_jej_przekazywania.md": "c4bf4822d80d0d1616b266f36a1e0a05d801ae9f",
     "assets/02_02_karta_dei_verbum_10.csv": "5d7e326643b36dd54e76e57d7adacdd41c6088cc",
-    "course.md": "d172599126f599fa2574bd17932444040f094bbe",
+    "course.md": "017442bc465093afe9435293545002bd2a48cd67",
     "02_03_magisterium_kosciola_katolickiego.md": "30b47b535dda589bdaf59f8b21c2ca48829f3a5a",
     "assets/02_03_karta_przedmiotu_pytania.csv": "dc091e3b419fd929c5f4e48776070f404f16d239",
     "02_04_sobory_powszechne_oraz_dokumenty_synodalne.md": "a39418934679cec42b792291e43c6d61a699cc7e",
@@ -438,8 +441,10 @@
     "courses/kurs-katechetyczny/assets/02_07_karta_namaszczenia_oleju_i_formy.csv": "a02d5eda67f5b38375c0cc7e53165bf6a78e47b4",
     "assets/02_07_karta_swiecen_i_szafarza.csv": "dcb8651cdda49ca15a29b0c06df9ccdc27354c1b",
     "assets/02_07_karta_mandatu_i_udzialu_biskupow.csv": "169ec12bf3e63f3b90fa4c7bf731c024dc415ad7",
-    "02_07_kodeks_kanonow_kosciolow_wschodnich.md": "f545ba0534b973a18321195ffd1ab733bf5744f8"
+    "02_07_kodeks_kanonow_kosciolow_wschodnich.md": "84bac74b6ed4b6e4dc7a08b7c07a61ccc445d31c",
+    "assets/02_07_karta_biskupa_wlasnego_i_pism.csv": "8d73885bb9dffc60b3e9f2d2eb1e81f065ff662e",
+    "assets/02_07_karta_kosciola_i_miejsca_swiecen.csv": "a182e1e5a0f8878ea302db150aa62fb48aededc2"
   },
-  "operationKey": "2026-12-09T06:30:00Z",
+  "operationKey": "2026-12-09T07:30:00Z",
   "baseMain": "b480300c092d57b696d8f0c6da53846d277e1c3e"
 }
