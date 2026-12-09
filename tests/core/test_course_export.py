@@ -1878,3 +1878,39 @@ def test_validation_and_export_agree_on_inline_and_file_book_content(tmp_path):
         with pytest.raises(ValueError, match="treści rozdziału nr 2"):
             export_course_json(course, output)
         assert output.read_bytes() == previous
+
+
+def test_validation_rejects_book_count_and_titles_blocking_export(tmp_path):
+    import pytest
+    import yaml
+
+    from magic_moodle.validation import validate_course
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    config = book / "book.yaml"
+    output = tmp_path / "manifest.json"
+
+    def load(chapters):
+        config.write_text(yaml.safe_dump({"book": {"chapters": chapters}}), encoding="utf-8")
+        return load_course(source)
+
+    valid = [{"title": f" {'ą' * 252}{i:03d} ", "content": ""} for i in range(200)]
+    course = load(valid)
+    assert validate_course(course).ok
+    previous = export_course_json(course, output).read_bytes()
+
+    for bad in ([], valid + [{"title": "Nadmiar", "content": ""}]):
+        course = load(bad)
+        assert [err.code for err in validate_course(course).errors] == ["BOOK_CHAPTER_COUNT_INVALID"]
+        with pytest.raises(ValueError, match="listy rozdziałów|200 rozdziałów"):
+            export_course_json(course, output)
+        assert output.read_bytes() == previous
+
+    for bad_title in (" ", 42, "ą" * 256):
+        course = load([valid[0], {"title": bad_title, "content": ""}])
+        assert [err.code for err in validate_course(course).errors] == ["BOOK_CHAPTER_TITLE_INVALID"]
+        with pytest.raises(ValueError, match="tytuł"):
+            export_course_json(course, output)
+        assert output.read_bytes() == previous
