@@ -1,0 +1,7 @@
+id,sytuacja,klucz
+"LWP1","Są cztery dokładne wartości p, ale część dotyczy hipotezy o korzyści, a część hipotezy o szkodzie.","Nie łącz liczb tak, jakby dotyczyły wspólnej hipotezy kierunkowej. Sprawdź treść hipotez oraz sposób ustalenia kierunku."
+"LWP2","Dwa raporty przedstawiają wyniki tej samej grupy uczestników w tym samym czasie.","Nie używaj obu wartości p jako niezależnych danych w metodzie wymagającej niezależności."
+"LWP3","W dwóch artykułach podano jedynie «p < 0,05». Recenzent podstawia do obliczeń dokładne 0,05.","Nierówność nie dostarcza dokładnej wartości. Nie opisuj uproszczenia jako wiernego odtworzenia obliczenia."
+"LWP4","Test łączny dla wspólnej hipotezy dał p = 0,01. Raport nie zawiera oszacowań wielkości efektu.","Opis dotyczy dowodu względem wspólnej hipotezy zerowej, nie siły ani klinicznej wielkości efektu."
+"LWP5","Test łączny nie odrzucił hipotezy zerowej. Autor wnioskuje, że wszystkie badania potwierdziły brak różnicy.","Nieodrzucenie hipotezy nie potwierdza braku efektu w każdym badaniu ani równoważności."
+"LWP6","Wynik testu łącznego jest wyraźny, ale raport nie pokazuje, które badania wniosły dane ani jak różniły się ich szacunki.","Poproś o wykaz danych wejściowych i wyniki poszczególnych badań. Sam test łączny nie wskazuje, że efekt wystąpił w każdym badaniu."

@@ -1574,6 +1574,23 @@ W zestawieniu kierunków z góry ustal, który wynik i moment pomiaru odpowiadaj
 
 **Ćwiczenie:** [karta (CSV)](media/1_7_karta_procedury_pewnosci_swim.csv). Zapisz osobno informację podaną w raporcie i pytanie, na które raport nie odpowiada. Źródło odczytano 9 XII 2026. Scenariusze dotyczą odczytu metody i nie są zaleceniami klinicznymi.
 
+<a id="swim-laczenie-wartosci-p"></a>
+
+### 1.7.49.29. Połączenie wartości p nie daje łącznej wielkości efektu
+
+[Cochrane Handbook, rozdz. 12](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-12) opisuje łączenie wartości p jako jedną z metod stosowanych, gdy brakuje oszacowań efektu i ich precyzji. Przy odczycie przykładu sprawdź, czy wartości odpowiadają tej samej hipotezie kierunkowej, jak ustalono kierunek i czy sposób obchodzenia się z zależnością danych jest zgodny z wybraną metodą. Wartość p z testu łącznego nie jest przeciętną różnicą, procentową korzyścią ani dowodem, że każdy uczestnik lub każde badanie wykazuje efekt. Sama etykieta „istotne” nie pozwala odtworzyć obliczeń z wartości p. W odróżnieniu od §1.7.49.21 ćwiczenie dotyczy odczytu testu łącznego, nie liczenia kierunków.
+
+| ID | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| LWP1 | Są cztery dokładne wartości p, ale część dotyczy hipotezy o korzyści, a część hipotezy o szkodzie. | Nie łącz liczb tak, jakby dotyczyły wspólnej hipotezy kierunkowej. Sprawdź treść hipotez oraz sposób ustalenia kierunku. |
+| LWP2 | Dwa raporty przedstawiają wyniki tej samej grupy uczestników w tym samym czasie. | Nie używaj obu wartości p jako niezależnych danych w metodzie wymagającej niezależności. |
+| LWP3 | W dwóch artykułach podano jedynie «p < 0,05». Recenzent podstawia do obliczeń dokładne 0,05. | Nierówność nie dostarcza dokładnej wartości. Nie opisuj uproszczenia jako wiernego odtworzenia obliczenia. |
+| LWP4 | Test łączny dla wspólnej hipotezy dał p = 0,01. Raport nie zawiera oszacowań wielkości efektu. | Opis dotyczy dowodu względem wspólnej hipotezy zerowej, nie siły ani klinicznej wielkości efektu. |
+| LWP5 | Test łączny nie odrzucił hipotezy zerowej. Autor wnioskuje, że wszystkie badania potwierdziły brak różnicy. | Nieodrzucenie hipotezy nie potwierdza braku efektu w każdym badaniu ani równoważności. |
+| LWP6 | Wynik testu łącznego jest wyraźny, ale raport nie pokazuje, które badania wniosły dane ani jak różniły się ich szacunki. | Poproś o wykaz danych wejściowych i wyniki poszczególnych badań. Sam test łączny nie wskazuje, że efekt wystąpił w każdym badaniu. |
+
+**Praca własna:** [karta LWP (CSV)](media/1_7_karta_laczenia_wartosci_p.csv). W LWP4 napisz jedno zdanie o tym, czego dotyczy liczba, i drugie o brakującym oszacowaniu. W LWP2 wskaż, dlaczego identyfikator badania ma znaczenie. Źródło odczytano 9 XII 2026. Materiał nie dotyczy rzeczywistej skuteczności ani bezpieczeństwa żadnej metody.
+
 **Źródło metodyczne:** Campbell M, McKenzie JE, Sowden A, Katikireddi SV, Brennan SE, Ellis S, et al. Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline. BMJ. 2020;368:l6890. [doi:10.1136/bmj.l6890](https://www.bmj.com/content/368/bmj.l6890.long). Odczyt 9 XII 2026. Przykłady nie są dowodami skuteczności żadnej metody.
 
 ## 1.7.50. Walidacja kompetencji
