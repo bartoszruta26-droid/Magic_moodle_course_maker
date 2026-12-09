@@ -1270,6 +1270,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty SDK (CSV)](assets/02_07_karta_studiow_i_deklaracji.csv). Dla każdej scenki zapisz, jaką przesłankę potwierdza materiał, a czego jeszcze nie wiadomo. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna, nie decyzja w indywidualnej sprawie.
 
+<a id="cceo-przyjecie-i-wykonywanie"></a>
+
+### 5.71. Przeszkoda do przyjęcia święceń a przeszkoda do wykonywania święceń
+
+[CCEO, kan. 762–763](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Pierwszy kanon określa przeszkody do przyjęcia święceń, a drugi do wykonywania święceń. Przy odczytywaniu akt najpierw ustal, czy rozpatrywane jest dopuszczenie kandydata, czy wykonywanie już przyjętych święceń. Kan. 763 nr 1 wiąże przeszkodę do wykonywania z niedozwolonym przyjęciem święceń w czasie, gdy dana osoba była dotknięta przeszkodą do ich przyjęcia. Nie orzekaj stąd o ważności sakramentu. Dla czynów z kan. 762 §1 nr 2–6 §2 stawia własne warunki; nie rozciągaj ich automatycznie na wszystkie punkty katalogu.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| PWS1 | Fikcyjna notatka pyta, czy kandydat może przyjąć święcenia pomimo wskazanego stanu rzeczy. Inna dotyczy posługi po święceniach. | W pierwszej sprawie bada się przeszkodę do przyjęcia, w drugiej do wykonywania. Zaznacz różne przedmioty oceny. |
+| PWS2 | Akta hipotetycznie potwierdzają, że święcenia przyjęto niedozwolone w czasie, gdy istniała przeszkoda do ich przyjęcia. | Rozpoznaj odniesienie kan. 763 nr 1. Nie zamieniaj normy o wykonywaniu święceń w orzeczenie o ich nieważności. |
+| PWS3 | Do karty nowo ochrzczonego wpisano: „zawsze wykluczony”, bez wzmianki o ocenie przez hierarchę. | Sprawdź zastrzeżenie kan. 762 §1 nr 8. Stan akt nie pozwala zastąpić przewidzianej w kanonie oceny. |
+| PWS4 | Uczestnik stosuje warunki kan. 762 §2 do każdego punktu §1, także do nieukończonego rozliczenia sprawowanego zarządu. | Odczytaj zakres odesłania: §2 dotyczy czynów z nr 2–6. Nie stosuj go do nr 7 automatycznie. |
+
+**Ćwiczenie:** [karty PWS (CSV)](assets/02_07_karta_przyjecia_i_wykonywania.csv). Zapisz osobno podane fakty, właściwy przepis i to, czego nie da się ustalić na podstawie scenki. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna, nie decyzja w indywidualnej sprawie.
+
+<a id="cceo-podstawa-i-wiedza"></a>
+
+### 5.72. Podstawa przeszkody, zwyczaj i niewiedza
+
+[CCEO, kan. 764–765](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 764 nie pozwala ustanawiać przeszkód do przyjęcia lub wykonywania święceń w prawie partykularnym i odrzuca zwyczaj wprowadzający nową przeszkodę lub sprzeczny z przeszkodą prawa wspólnego. Nie znosi to wszelkich norm partykularnych: por. odesłania w kan. 758–759 do wybranych wymagań dopuszczenia. Według kan. 765 niewiedza o przeszkodach nie zwalnia od nich. Zarówno brak wiedzy, jak i brak informacji w teczce są czymś innym niż ustalenie, czy przeszkoda rzeczywiście zachodzi.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| PWI1 | Lokalny dokument nazywa dodatkową cechę kandydata „nową przeszkodą kanoniczną”. | Ustal podstawę i rzeczywisty charakter wymagania. Prawo partykularne nie może ustanowić takiej przeszkody w rozumieniu kan. 764. |
+| PWI2 | W fikcyjnej rozmowie wieloletni zwyczaj przedstawiono jako wystarczający do uchylenia istniejącej przeszkody prawa wspólnego. | Zwyczaj sprzeczny z przeszkodą ustanowioną w prawie wspólnym nie jest podstawą do jej pominięcia. |
+| PWI3 | Zgodnie z fikcyjną, właściwą normą partykularną przyjęto wyższy wiek niż w prawie wspólnym. Uczestnik uważa, że kan. 764 unieważnia każdy lokalny wymóg. | Odróżnij nową przeszkodę od wymogu wieku podwyższonego w granicach odesłania kan. 759 §1. |
+| PWI4 | Ktoś twierdzi, że wystarczy nie znać przeszkody, by nie obowiązywała. Akta ponadto nie przesądzają, czy zachodzi. | Kan. 765 nie uznaje niewiedzy za zwolnienie. Braki w aktach oznacz jako braki; nie rozstrzygaj w żadną stronę. |
+
+**Ćwiczenie:** [karty PWI (CSV)](assets/02_07_karta_podstawy_i_wiedzy.csv). Zapisz osobno podane fakty, właściwy przepis i to, czego nie da się ustalić na podstawie scenki. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna, nie decyzja w indywidualnej sprawie.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
