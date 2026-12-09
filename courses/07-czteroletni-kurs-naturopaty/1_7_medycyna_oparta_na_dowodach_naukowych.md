@@ -1493,6 +1493,36 @@ W zestawieniu kierunków z góry ustal, który wynik i moment pomiaru odpowiadaj
 
 **Praca własna:** [karta WOW (CSV)](media/1_7_karta_ograniczen_swim.csv). Popraw jedno fikcyjne zdanie tak, aby można je było przypisać do konkretnego porównania i wyniku.
 
+<a id="swim-kolejnosc-prezentacji"></a>
+
+### 1.7.49.24. Kolejność w tabeli to nie waga badania
+
+[SWiM, pozycja 7](https://www.bmj.com/content/368/bmj.l6890.long) dotyczy sposobu przedstawienia danych. Nazwij zastosowane tabele lub wykresy, opisz cechy użyte do ustalenia kolejności badań i umożliw powiązanie wpisów z badaniami. Gdy układ tabeli i wykresu jest różny, wspólny identyfikator pozwala porównać konkretne wyniki bez dopasowania wierszy „na oko”. Pozycja na liście nie jest miarą wkładu liczbowego, wagi ani pewności.
+
+| Karta | Fikcyjna sytuacja | Klucz dydaktyczny |
+|---|---|---|
+| KPS1 | W tabeli badania ułożono według projektu, ale podpis nie wyjaśnia porządku. | Podaj regułę układu i identyfikatory źródeł; miejsce w tabeli nie oznacza większej wagi. |
+| KPS2 | Tabela jest posortowana alfabetycznie, a wykres według obserwowanego efektu. W obu podano wspólny identyfikator. | Zestaw dane po identyfikatorze, nie według pozycji. Opisz różne reguły układu. |
+| KPS3 | Dwie publikacje opisują to samo badanie, ale są pokazane jako dwa niezależne wyniki tego samego pomiaru. | Sprawdź, czy oba wiersze pochodzą z jednego badania i jednego pomiaru; oznacz relację, zamiast liczyć dwa niezależne wyniki. |
+| KPS4 | Wykres ma wiersze uporządkowane według ryzyka błędu, ale nie podaje, do jakich badań należą. | Dodaj odsyłacze do konkretnych źródeł; sama legenda ryzyka nie przywraca identyfikowalności. |
+
+[Karta ćwiczeń (CSV)](media/1_7_karta_kolejnosci_prezentacji_swim.csv). Źródło odczytano 9 XII 2026. Przykłady uczą oceny sposobu raportowania; nie potwierdzają skuteczności ani bezpieczeństwa żadnej metody.
+
+<a id="swim-wzorzec-eksploracyjny"></a>
+
+### 1.7.49.25. Wzorzec między badaniami to hipoteza, nie dowód przyczyny
+
+[SWiM, pozycja 5](https://www.bmj.com/content/368/bmj.l6890.long) wymaga opisu, jak badano zróżnicowanie zgłaszanych efektów. Gdy analiza statystyczna nie była możliwa, można opisać porównanie cech badań i widocznych wzorców, podając, które cechy wybrano wcześniej, a które po obejrzeniu danych. To sposób na postawienie hipotezy. Nie pozwala odróżnić kilku współwystępujących wyjaśnień ani wyciągać wniosków o zależności u poszczególnych uczestników.
+
+| Karta | Fikcyjna sytuacja | Klucz dydaktyczny |
+|---|---|---|
+| WES1 | W opisie zestawiono wyniki według długości obserwacji, zgodnie z uprzednim planem. Nie obliczano interakcji. | Oznacz sposób porównania jako opisowy. Planowanie z góry zwiększa przejrzystość, ale nie zastępuje testu. |
+| WES2 | Grupowanie według miejsca badania pojawiło się dopiero po zobaczeniu odmiennego wyniku. | Oznacz je jako analizę po obejrzeniu danych i potraktuj jako hipotezę. |
+| WES3 | Badania z krótką kontrolą objęły inną populację i użyły innej skali niż badania z długą kontrolą. | Nie przypisuj rozbieżności jedynie długości kontroli; wskaż współwystępujące różnice. |
+| WES4 | W przeglądzie w ogóle nie badano przyczyn różnic i nie ma danych potrzebnych do rozdzielenia cech. | Podaj, że zróżnicowania nie wyjaśniono. Brak analizy nie potwierdza podobieństwa wyników. |
+
+[Karta ćwiczeń (CSV)](media/1_7_karta_wzorca_eksploracyjnego_swim.csv). Źródło odczytano 9 XII 2026. Przykłady uczą oceny sposobu raportowania; nie potwierdzają skuteczności ani bezpieczeństwa żadnej metody.
+
 **Źródło metodyczne:** Campbell M, McKenzie JE, Sowden A, Katikireddi SV, Brennan SE, Ellis S, et al. Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline. BMJ. 2020;368:l6890. [doi:10.1136/bmj.l6890](https://www.bmj.com/content/368/bmj.l6890.long). Odczyt 9 XII 2026. Przykłady nie są dowodami skuteczności żadnej metody.
 
 ## 1.7.50. Walidacja kompetencji

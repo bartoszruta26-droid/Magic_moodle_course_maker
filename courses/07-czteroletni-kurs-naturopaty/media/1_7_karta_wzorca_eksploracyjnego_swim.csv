@@ -1,0 +1,5 @@
+id,sytuacja,klucz
+"WES1","W opisie zestawiono wyniki według długości obserwacji, zgodnie z uprzednim planem. Nie obliczano interakcji.","Oznacz sposób porównania jako opisowy. Planowanie z góry zwiększa przejrzystość, ale nie zastępuje testu."
+"WES2","Grupowanie według miejsca badania pojawiło się dopiero po zobaczeniu odmiennego wyniku.","Oznacz je jako analizę po obejrzeniu danych i potraktuj jako hipotezę."
+"WES3","Badania z krótką kontrolą objęły inną populację i użyły innej skali niż badania z długą kontrolą.","Nie przypisuj rozbieżności jedynie długości kontroli; wskaż współwystępujące różnice."
+"WES4","W przeglądzie w ogóle nie badano przyczyn różnic i nie ma danych potrzebnych do rozdzielenia cech.","Podaj, że zróżnicowania nie wyjaśniono. Brak analizy nie potwierdza podobieństwa wyników."

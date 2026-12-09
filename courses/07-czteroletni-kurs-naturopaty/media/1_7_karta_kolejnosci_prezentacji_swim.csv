@@ -1,0 +1,5 @@
+id,sytuacja,klucz
+"KPS1","W tabeli badania ułożono według projektu, ale podpis nie wyjaśnia porządku.","Podaj regułę układu i identyfikatory źródeł; miejsce w tabeli nie oznacza większej wagi."
+"KPS2","Tabela jest posortowana alfabetycznie, a wykres według obserwowanego efektu. W obu podano wspólny identyfikator.","Zestaw dane po identyfikatorze, nie według pozycji. Opisz różne reguły układu."
+"KPS3","Dwie publikacje opisują to samo badanie, ale są pokazane jako dwa niezależne wyniki tego samego pomiaru.","Sprawdź, czy oba wiersze pochodzą z jednego badania i jednego pomiaru; oznacz relację, zamiast liczyć dwa niezależne wyniki."
+"KPS4","Wykres ma wiersze uporządkowane według ryzyka błędu, ale nie podaje, do jakich badań należą.","Dodaj odsyłacze do konkretnych źródeł; sama legenda ryzyka nie przywraca identyfikowalności."
