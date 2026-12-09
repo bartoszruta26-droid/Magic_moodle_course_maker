@@ -1,0 +1,6 @@
+"id","sytuacja","klucz"
+"CRZ1","Osoba poprawnie mówi, że ma przygotować dwie koperty z kartami. Znaczniki wkłada dopiero po pokazaniu kolejności.","Zapisz oddzielnie rozpoznanie celu i wykonanie kolejności po wsparciu. Nie uznawaj wykonania za samodzielne."
+"CRZ2","Osoba kończy obie koperty, ale powtarza pierwszą regułę po wyraźnie zapowiedzianej zmianie.","Odnotuj regułę przed zmianą i to, czego użyto po zmianie. Sprawdź dostępność instrukcji; nie przypisuj przyczyny z jednej scenki."
+"CRZ3","Osoba sama zauważa, że karta trafiła do niewłaściwej koperty, i poprawia ułożenie.","Zapisz samodzielne zauważenie i korektę, odrębnie od początkowej pomyłki i końcowego wykonania."
+"CRZ4","Osoba kończy po przypomnieniu «sprawdź obie koperty»; prowadząca nie wskazuje błędu ani rozwiązania.","Podaj ogólną wskazówkę i późniejszą reakcję. Nie zapisuj ani samodzielnej inicjacji kontroli, ani podania odpowiedzi."
+"CRZ5","W notatce wpisano «wynik prawidłowy», bez opisu reguły, warunków i wskazówek.","Nie odtwarzaj przebiegu z samej oceny. Wymień brakujące informacje i nie przeliczaj notatki na wynik standaryzowanego testu."

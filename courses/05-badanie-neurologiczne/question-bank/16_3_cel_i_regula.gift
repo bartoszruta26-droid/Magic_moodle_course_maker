@@ -1,0 +1,11 @@
+::NR16_CRZ1::Osoba sama zauważyła niewłaściwie ułożoną kartę i ją przełożyła. Co zapisać? {
+=Pierwotną pomyłkę oraz samodzielne zauważenie i korektę.#Tak. Końcowy rezultat nie wyczerpuje opisu wykonania.
+~Wyłącznie pomyłkę, bez wzmianki o korekcie.#Pominięto zmianę zaobserwowaną w trakcie.
+~Wynik testu standaryzowanego.#Scenka nie jest standaryzowanym pomiarem.
+}
+
+::NR16_CRZ2::Osoba wykonała poprawnie zadanie po komunikacie sprawdź obie koperty. Co odnotować? {
+=Podaną wskazówkę i reakcję osoby po niej.#Tak. Można opisać samodzielne wykonanie poprawki po wsparciu, nie samodzielne zainicjowanie kontroli.
+~Że badająca podała rozwiązanie.#Komunikat nie wskazywał właściwej odpowiedzi.
+~Że osoba rozpoczęła kontrolę bez żadnego wsparcia.#Opis potwierdza udzielenie wskazówki.
+}

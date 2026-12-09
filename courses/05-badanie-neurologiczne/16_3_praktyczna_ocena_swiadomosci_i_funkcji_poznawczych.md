@@ -72,6 +72,22 @@ Uwaga potrzebna jest do śledzenia rozmowy lub słuchania instrukcji. Prawidłow
 
 **Ćwiczenie:** [karta PPZ (CSV)](materialy/16_3_karta_korzystania_z_pomocy_pamieciowych.csv) i [dwa pytania GIFT](question-bank/16_3_korzystanie_z_pomocy_pamieciowych.gift). Porównaj PPZ1–PPZ3: końcowa odpowiedź może być taka sama, chociaż kto inny znajduje wpis i podaje informację. W PPZ4 zapisz osobno to, co wykonano samodzielnie, i to, czego nie wykonano prawidłowo. Nie odbieraj potrzebnego wsparcia po to, by uzyskać wynik na stacji. To materiał ćwiczeniowy na podstawie brytyjskich wytycznych rehabilitacyjnych odczytanych 9 XII 2026, nie instrukcja postępowania w ostrym stanie ani rozszerzenie polskich kompetencji.
 
+<a id="cel-i-regula-zadania"></a>
+
+#### 2.2.3. Rozpoznanie celu, zastosowanie reguły i korekta to różne obserwacje
+
+[NICE NG252, zalecenia 1.18.4 oraz 1.18.8–1.18.9](https://www.nice.org.uk/guidance/ng252/chapter/rehabilitation-to-maintain-improve-or-support-function) odróżnia ocenę kilku domen funkcji poznawczych od pojedynczej próby i zaleca uwzględnienie oceny funkcjonalnej obok testów standaryzowanych. W tym ćwiczeniu nie wykonujemy testu klinicznego. Opisujemy fikcyjne zadanie porządkowania kart: czy osoba rozpoznała cel, jakiej reguły użyła, czy sama zauważyła pomyłkę i jakiego wsparcia udzielono. Poprawny efekt końcowy nie przesądza, że wszystkie kroki wykonano samodzielnie. Trudność przy jednym zadaniu nie określa jej przyczyny ani zakresu sprawności w innych warunkach.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+|---|---|---|
+| CRZ1 | Osoba poprawnie mówi, że ma przygotować dwie koperty z kartami. Znaczniki wkłada dopiero po pokazaniu kolejności. | Zapisz oddzielnie rozpoznanie celu i wykonanie kolejności po wsparciu. Nie uznawaj wykonania za samodzielne. |
+| CRZ2 | Osoba kończy obie koperty, ale powtarza pierwszą regułę po wyraźnie zapowiedzianej zmianie. | Odnotuj regułę przed zmianą i to, czego użyto po zmianie. Sprawdź dostępność instrukcji; nie przypisuj przyczyny z jednej scenki. |
+| CRZ3 | Osoba sama zauważa, że karta trafiła do niewłaściwej koperty, i poprawia ułożenie. | Zapisz samodzielne zauważenie i korektę, odrębnie od początkowej pomyłki i końcowego wykonania. |
+| CRZ4 | Osoba kończy po przypomnieniu «sprawdź obie koperty»; prowadząca nie wskazuje błędu ani rozwiązania. | Podaj ogólną wskazówkę i późniejszą reakcję. Nie zapisuj ani samodzielnej inicjacji kontroli, ani podania odpowiedzi. |
+| CRZ5 | W notatce wpisano «wynik prawidłowy», bez opisu reguły, warunków i wskazówek. | Nie odtwarzaj przebiegu z samej oceny. Wymień brakujące informacje i nie przeliczaj notatki na wynik standaryzowanego testu. |
+
+**Ćwiczenie:** [karta CRZ (CSV)](materialy/16_3_karta_celu_i_reguly.csv) i [dwa pytania GIFT](question-bank/16_3_cel_i_regula.gift). Porównaj CRZ3 i CRZ4: rezultat może być taki sam, ale moment i źródło sprawdzenia są inne. W CRZ2 oddziel niesprawdzony odbiór instrukcji od reakcji, którą rzeczywiście opisano. Brytyjskie wytyczne rehabilitacyjne odczytano 9 XII 2026; to pomoc w opisie obserwacji, a nie diagnoza, punktacja ani polski zakres uprawnień.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
