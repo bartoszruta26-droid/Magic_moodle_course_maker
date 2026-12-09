@@ -7,7 +7,9 @@ from pathlib import Path
 import yaml
 
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
+from .gift import LEGACY_MED10_COURSE
 from .models import Course
+from .quiz_options import EMPTY, INVALID, quiz_bank_issue
 
 
 @dataclass(frozen=True)
@@ -153,9 +155,17 @@ def validate_course(course: Course) -> ValidationReport:
                     report.add("warning", "QUIZ_CONFIG_MISSING", target,
                                "Nie wczytano konfiguracji quiz.yaml.")
                 questions_file = activity.resource.get("questions_file")
-                if not isinstance(questions_file, str) or questions_file not in activity.content:
+                if (not isinstance(questions_file, str) or not questions_file.strip()
+                        or questions_file not in activity.content):
                     report.add("error", "QUIZ_QUESTIONS_MISSING", target,
                                "Brak pliku pytań wskazanego przez questions_file.")
+                else:
+                    issue = quiz_bank_issue(activity.content[questions_file], source_name=questions_file,
+                                            legacy_med10=course.root.name == LEGACY_MED10_COURSE)
+                    if issue == EMPTY:
+                        report.add("error", issue, target, f"Pusty plik pytań {questions_file!r}.")
+                    elif issue == INVALID:
+                        report.add("error", issue, target, f"Błąd składni pliku GIFT {questions_file!r}.")
 
     # Sprawdź składnię wszystkich plików YAML w kursie, z pominięciem kopii zapasowych.
     for path in root.rglob("*"):

@@ -15,9 +15,10 @@ from typing import Any
 from .activity_intro import valid_assignment_intro, valid_short_intro
 from .activity_urls import normalize_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
-from .gift import GiftParseError, LEGACY_MED10_COURSE, parse_gift
+from .gift import LEGACY_MED10_COURSE
 from .io_utils import atomic_write_text
 from .models import Activity, Course, Section
+from .quiz_options import EMPTY, INVALID, quiz_bank_issue
 
 
 FORMAT = "magic-moodle-course-manifest"
@@ -105,26 +106,11 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
             )
         if ref not in activity.content:
             raise ValueError(f"Quiz {activity.ref!r}: brak pliku pytań; nie wczytano {ref!r}.")
-        source = activity.content[ref]
-        empty_bank = f"Quiz {activity.ref!r}: pusty plik pytań {ref!r}."
-        # Detect a placeholder without normalizing the content stored in the manifest.
-        if not isinstance(source, str) or not source.lstrip("\ufeff").strip():
-            raise ValueError(empty_bank)
-        # The publish planner consumes GIFT from questions_file regardless
-        # of its suffix. Apply the same format check even to legacy names.
-        if not any(
-            line and not line.startswith(("//", "$CATEGORY:"))
-            for line in (line.strip() for line in source.lstrip("\ufeff").splitlines())
-        ):
-            raise ValueError(empty_bank)
-        try:
-            # Parse only for verification. The JSON retains source line endings,
-            # comments and exact text; scoring and publish limits are separate.
-            bank = parse_gift(source.lstrip("\ufeff"), source_name=ref, legacy_med10=legacy_med10)
-        except GiftParseError as exc:
-            raise ValueError(f"Quiz {activity.ref!r}: błąd składni pliku GIFT {ref!r}.") from exc
-        if not bank.questions:
-            raise ValueError(empty_bank)
+        issue = quiz_bank_issue(activity.content[ref], source_name=ref, legacy_med10=legacy_med10)
+        if issue == EMPTY:
+            raise ValueError(f"Quiz {activity.ref!r}: pusty plik pytań {ref!r}.")
+        if issue == INVALID:
+            raise ValueError(f"Quiz {activity.ref!r}: błąd składni pliku GIFT {ref!r}.")
     elif activity.kind == "assignment":
         intro = activity.resource.get("intro", "")
         if "markdown_file" in activity.resource:

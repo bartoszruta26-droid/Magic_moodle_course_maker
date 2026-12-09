@@ -2003,3 +2003,34 @@ def test_validation_and_export_agree_on_explicit_book_chapter_ids(tmp_path):
         with pytest.raises(ValueError, match=message):
             export_course_json(bad, output)
         assert output.read_bytes() == previous
+
+
+def test_quiz_validation_matches_export_for_empty_and_malformed_banks(tmp_path):
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    root = tmp_path / "synthetic"
+    quiz = _source_with_file_activity(root, "quiz")
+    quiz.mkdir()
+    (quiz / "quiz.yaml").write_text("questions_file: bank.txt\n", encoding="utf-8")
+    questions = quiz / "bank.txt"
+    output = tmp_path / "manifest.json"
+    valid = "\ufeff// comment\r\n::synth::Synthetic question? {=Yes ~No}\r\n"
+    questions.write_bytes(valid.encode())
+    good = load_course(root)
+    assert validate_course(good).ok
+    previous = export_course_json(good, output).read_bytes()
+    assert json.loads(previous)["sections"][0]["activities"][0]["content"]["bank.txt"] == valid
+    for data, code, error in (
+        ("\ufeff \n", "QUIZ_QUESTIONS_EMPTY", "pusty plik pytań"),
+        ("\ufeff// comment\n$CATEGORY: Example\n", "QUIZ_QUESTIONS_EMPTY", "pusty plik pytań"),
+        ("::secret-fixture::Synthetic question {=Yes ~No", "QUIZ_GIFT_INVALID", "błąd składni"),
+    ):
+        questions.write_text(data, encoding="utf-8")
+        course = load_course(root)
+        findings = validate_course(course).errors
+        assert [x.code for x in findings] == [code]
+        assert "bank.txt" in findings[0].message and "secret-fixture" not in findings[0].message
+        with pytest.raises(ValueError, match=error):
+            export_course_json(course, output)
+        assert output.read_bytes() == previous
