@@ -1480,6 +1480,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty BWD (CSV)](assets/02_07_karta_badania_i_wyjatku_dowodowego.csv). Wskaż, o jaką funkcję normy chodzi i czego z niej samodzielnie nie wyprowadzisz. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
 
+<a id="cceo-przeszkoda-i-wynik-badania"></a>
+
+### 5.85. Znana przeszkoda, autentyczny dokument i nierozstrzygnięta wątpliwość
+
+[CCEO, kan. 786–788](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 786 dotyczy ujawnienia przed ślubem znanej przeszkody proboszczowi lub hierarsze miejsca. Kan. 787 nakazuje proboszczowi, który przeprowadził badanie, niezwłocznie powiadomić o jego wyniku autentycznym dokumentem proboszcza, do którego należy pobłogosławienie małżeństwa. Jeśli po starannym badaniu wciąż istnieje wątpliwość co do istnienia przeszkody, zgodnie z kan. 788 proboszcz przedstawia sprawę hierarsze miejsca. Przekazanie ustalenia i rozstrzygnięcie sprawy to różne czynności.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| ZPW1 | Wierny ma wiarygodną wiedzę o przeszkodzie przed fikcyjnym ślubem. | Wskaż zgłoszenie proboszczowi lub hierarsze miejsca; nie przedstawiaj prywatnego ustalenia jako orzeczenia. |
+| ZPW2 | Proboszcz przeprowadził badanie w innej parafii niż ta, w której proboszcz pobłogosławi małżeństwo. | Wynik przekazuje niezwłocznie autentycznym dokumentem temu proboszczowi; sama ustna wzmianka nie jest wskazaną formą. |
+| ZPW3 | Po starannym badaniu nadal nie wiadomo, czy przeszkoda istnieje. | Proboszcz kieruje sprawę do hierarchy miejsca; wątpliwości nie wpisuje jako dowodu istnienia albo braku przeszkody. |
+| ZPW4 | Parafia błogosławienia otrzymała autentyczny dokument z wynikiem badania. | Dokument poświadcza przekazany wynik. Nie zastępuje wymaganego skierowania sprawy w razie utrzymującej się wątpliwości. |
+
+**Ćwiczenie:** [karty ZPW (CSV)](assets/02_07_karta_przeszkoda_i_wynik.csv). Nazwij organ, przedmiot czynności i granicę wniosku. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
+<a id="cceo-zezwolenie-hierarchy-a-waznosc"></a>
+
+### 5.86. Zezwolenie hierarchy miejsca dotyczy godziwego pobłogosławienia
+
+[CCEO, kan. 789](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 789 rozdziela możliwość ważnego zawarcia małżeństwa od zakazu jego błogosławienia przez kapłana bez zezwolenia hierarchy miejsca w wymienionych sytuacjach. Zalicza do nich m.in. małżeństwo, którego nie można zawrzeć lub uznać według prawa cywilnego, oraz przypadek obowiązków naturalnych wobec osoby trzeciej lub dzieci z poprzedniego związku. Punkt 6 wymaga przy udzielaniu zezwolenia odpowiedniego uwzględnienia kan. 814. Samo zezwolenie nie zastępuje weryfikacji warunków ważności ani nie wywołuje automatycznych skutków cywilnych.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| ZHM1 | Fikcyjne małżeństwo, zgodnie z założeniem ćwiczenia, nie może zostać uznane według właściwego prawa cywilnego. | Rozpoznaj przypadek z pkt 2 i wymóg zezwolenia, a nie automatyczną nieważność kanoniczną. Nie oceniaj prawa rzeczywistego państwa w tym zadaniu. |
+| ZHM2 | Jedna osoba ma obowiązki naturalne wobec dzieci z poprzedniego związku. | Rozpoznaj pkt 3 i potrzebę zezwolenia. Wykonanie ćwiczenia nie ustala zakresu realnych obowiązków. |
+| ZHM3 | Jedna osoba jest objęta orzeczeniem kościelnym zakazującym kolejnego małżeństwa bez spełnienia warunków. | Rozpoznaj opis pkt 5. Nie zakładaj, że sama zgoda zastępuje sprawdzenie treści orzeczenia i określonych warunków. |
+| ZHM4 | Fikcyjna osoba publicznie porzuciła wiarę katolicką, ale nie przystąpiła do innego Kościoła. | W opisie z pkt 6 brak przejścia nie wyłącza wymogu zezwolenia; hierarcha stosuje odpowiednio kan. 814. |
+
+**Ćwiczenie:** [karty ZHM (CSV)](assets/02_07_karta_zezwolenie_a_waznosc.csv). Nazwij organ, przedmiot czynności i granicę wniosku. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
