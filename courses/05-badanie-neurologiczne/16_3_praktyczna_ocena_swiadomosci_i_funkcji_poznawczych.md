@@ -560,6 +560,21 @@ W [karcie języków rozmowy (CSV)](materialy/16_3_karta_jezykow_rozmowy.csv) uzu
 
 **Ćwiczenie:** [karta ZDK (CSV)](materialy/16_3_karta_znaczenia_i_kontekstu.csv) oraz [dwa pytania GIFT](question-bank/16_3_znaczenie_i_kontekst.gift). W ZDK2 oddziel odpowiedzi przed i po zmianie sformułowania. W ZDK4 wskaż, dlaczego prośby o doprecyzowanie nie można automatycznie uznać za błąd. Źródło odczytano 9 XII 2026; materiał amerykański nie określa zakresu uprawnień w Polsce.
 
+<a id="naprawa-nieporozumienia"></a>
+
+#### 5.2.11. Zauważenie nieporozumienia to nie to samo co jego naprawienie
+
+[ASHA, Right Hemisphere Disorder: Discourse](https://www.asha.org/practice-portal/clinical-topics/right-hemisphere-disorder/) rozróżnia trudność w zauważeniu zerwania komunikacji i trudność w skutecznym przywróceniu porozumienia, nawet gdy problem został zauważony. Na stacji dydaktycznej użyj neutralnej scenki z wyborem przedmiotu lub doprecyzowaniem miejsca. Zapisz osobno kto zauważył nieporozumienie, jaki sygnał otrzymała osoba, co zrobiła oraz czy rozmówcy potwierdzili ten sam sens. Neutralne „Nie wiem, o które miejsce chodzi” nie podaje odpowiedzi; wymienienie konkretnej odpowiedzi zmienia warunki. Brak okazji do reakcji różni się od obserwowanej nieskutecznej próby. Nie ustalaj z jednej scenki rozpoznania, lokalizacji uszkodzenia ani zdolności do podejmowania decyzji.
+
+| Karta | Fikcyjna sytuacja | Klucz obserwacji |
+|---|---|---|
+| NNR1 | Rozmówca wybiera nie ten przedmiot. Osoba sama zauważa pomyłkę i wskazuje właściwy. | Odnotuj wykrycie nieporozumienia i samodzielną zmianę kanału z mowy na gest. |
+| NNR2 | Rozmówca mówi «Nie rozumiem, o które miejsce chodzi», bez sugerowania odpowiedzi. Osoba doprecyzowuje miejsce własnymi słowami. | Odnotuj skuteczne doprecyzowanie po neutralnym sygnale. Nie przypisuj samodzielnego wykrycia nieporozumienia. |
+| NNR3 | Rozmówca wymienia możliwą odpowiedź; osoba ją powtarza. Nie ma dalszego potwierdzenia jej zamiaru. | Oddziel powtórzenie podanej treści od samodzielnego doprecyzowania. Zamierzony komunikat nie jest potwierdzony. |
+| NNR4 | Rozmówca przerywa, zanim osoba zareaguje na pierwsze nieporozumienie. Scenkę zakończono w tym momencie. | Nie było obserwowalnej okazji do reakcji. Zapisz warunki i ograniczenie zamiast «nie potrafi poprawić». |
+
+**Ćwiczenie:** [karta NNR (CSV)](materialy/16_3_karta_naprawy_nieporozumienia.csv) i [dwa pytania GIFT](question-bank/16_3_naprawa_nieporozumienia.gift). Porównaj NNR1 z NNR2: treść może zostać doprecyzowana w obu scenkach, ale samodzielne zauważenie pomyłki wykazano tylko w pierwszej. Źródło odczytano 9 XII 2026; materiał amerykański nie określa zakresu uprawnień w Polsce.
+
 ## 6. Stacja łączona: dokumentacja i przekazanie oceny
 
 ### 6.1. Założenia i przebieg

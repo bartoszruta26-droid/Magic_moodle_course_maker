@@ -1,0 +1,11 @@
+::NR16_NNR1::Osoba doprecyzowuje sens własnymi słowami po neutralnym sygnale rozmówcy. Co można odnotować? {
+=Naprawę nieporozumienia po sygnale bez podania odpowiedzi.#Tak. Nie udowodniono samodzielnego zauważenia.
+~Samodzielne wykrycie nieporozumienia bez sygnału.#Sygnał rozmówcy poprzedzał reakcję.
+~Brak skutecznego doprecyzowania.#W scence doprecyzowanie nastąpiło.
+}
+
+::NR16_NNR2::Scenkę zakończono, zanim osoba mogła zareagować na nieporozumienie. Jaki zapis jest właściwy? {
+=Brak obserwowalnej okazji do reakcji w tych warunkach.#Tak. Nie oceniono skuteczności próby.
+~Osoba nie potrafi doprecyzować komunikatu.#Braku próby nie można tak zinterpretować.
+~Osoba miała okazję i jej próba była nieskuteczna.#Nie zarejestrowano próby.
+}

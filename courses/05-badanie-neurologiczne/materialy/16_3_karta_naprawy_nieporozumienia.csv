@@ -1,0 +1,5 @@
+id,sytuacja,klucz
+"NNR1","Rozmówca wybiera nie ten przedmiot. Osoba sama zauważa pomyłkę i wskazuje właściwy.","Odnotuj wykrycie nieporozumienia i samodzielną zmianę kanału z mowy na gest."
+"NNR2","Rozmówca mówi «Nie rozumiem, o które miejsce chodzi», bez sugerowania odpowiedzi. Osoba doprecyzowuje miejsce własnymi słowami.","Odnotuj skuteczne doprecyzowanie po neutralnym sygnale. Nie przypisuj samodzielnego wykrycia nieporozumienia."
+"NNR3","Rozmówca wymienia możliwą odpowiedź; osoba ją powtarza. Nie ma dalszego potwierdzenia jej zamiaru.","Oddziel powtórzenie podanej treści od samodzielnego doprecyzowania. Zamierzony komunikat nie jest potwierdzony."
+"NNR4","Rozmówca przerywa, zanim osoba zareaguje na pierwsze nieporozumienie. Scenkę zakończono w tym momencie.","Nie było obserwowalnej okazji do reakcji. Zapisz warunki i ograniczenie zamiast «nie potrafi poprawić»."
