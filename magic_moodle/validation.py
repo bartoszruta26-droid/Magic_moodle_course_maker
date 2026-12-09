@@ -13,6 +13,7 @@ from .gift import LEGACY_MED10_COURSE
 from .glossary_options import glossary_issue
 from .models import Course
 from .quiz_options import EMPTY, INVALID, quiz_bank_issue
+from .visibility import has_invalid_explicit_visibility, valid_visibility_flag
 
 
 @dataclass(frozen=True)
@@ -50,6 +51,10 @@ def validate_course(course: Course) -> ValidationReport:
     if not (root / "course.yaml").is_file():
         report.add("error", "COURSE_CONFIG_MISSING", root, "Brak course.yaml.")
 
+    if has_invalid_explicit_visibility(course.metadata.get("course")):
+        report.add("error", "COURSE_VISIBILITY_INVALID", root / "course.yaml",
+                   "Pole visible kursu musi mieć wartość 0, 1 albo logiczną.")
+
     if not course.sections:
         report.add("warning", "NO_SECTIONS", root, "Kurs nie zawiera wykrytych sekcji.")
 
@@ -61,6 +66,9 @@ def validate_course(course: Course) -> ValidationReport:
                        "Katalog sekcji wychodzi poza katalog kursu.")
             continue
         config = section_root / "section.yaml"
+        if section.visible is not None and not valid_visibility_flag(section.visible, allow_boolean=False):
+            report.add("error", "SECTION_VISIBILITY_INVALID", config,
+                       "Znormalizowane pole visible sekcji musi mieć wartość 0 albo 1.")
         if section.id in seen_ids:
             report.add("error", "DUPLICATE_SECTION_ID", config,
                        f"Powtórzony identyfikator sekcji: {section.id}.")
@@ -72,6 +80,9 @@ def validate_course(course: Course) -> ValidationReport:
                        "Brak opcjonalnego pliku section.md.")
 
         for activity in section.activities:
+            if has_invalid_explicit_visibility(activity.config):
+                report.add("error", "ACTIVITY_VISIBILITY_INVALID", config,
+                           f"Pole visible aktywności {activity.ref!r} musi mieć wartość 0, 1 albo logiczną.")
             target = (section_root / activity.ref).resolve()
             if not target.exists():
                 report.add("error", "ACTIVITY_REF_MISSING", config,

@@ -20,6 +20,7 @@ from .io_utils import atomic_write_text
 from .glossary_options import glossary_issue
 from .models import Activity, Course, Section
 from .quiz_options import EMPTY, INVALID, quiz_bank_issue
+from .visibility import has_invalid_explicit_visibility, valid_visibility_flag
 
 
 FORMAT = "magic-moodle-course-manifest"
@@ -155,7 +156,7 @@ def _normalize_explicit_visibility(mapping: Any, context: str) -> None:
     """Normalize the known flag on a copy already converted to JSON data."""
     if isinstance(mapping, dict) and "visible" in mapping:
         visible = mapping["visible"]
-        if type(visible) not in (int, bool) or visible not in (0, 1):
+        if has_invalid_explicit_visibility(mapping):
             raise ValueError(f"{context}: pole 'visible' musi mieć wartość 0, 1 albo logiczną.")
         mapping["visible"] = int(visible)
 
@@ -225,7 +226,7 @@ def course_manifest(course: Course) -> dict[str, Any]:
         if section.summary_markdown is not None and not isinstance(section.summary_markdown, str):
             raise ValueError(f"Sekcja {section.id!r}: pole 'summary_markdown' musi być tekstem.")
         visible = section.visible
-        if visible is not None and (type(visible) is not int or visible not in (0, 1)):
+        if visible is not None and not valid_visibility_flag(visible, allow_boolean=False):
             raise ValueError(f"Sekcja {section.id!r}: pole 'visible' musi mieć wartość 0 albo 1.")
     if not isinstance(course.metadata, dict):
         raise ValueError("course.metadata musi być obiektem.")

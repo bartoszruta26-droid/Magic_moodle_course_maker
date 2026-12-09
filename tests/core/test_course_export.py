@@ -2157,3 +2157,42 @@ def test_url_validation_uses_export_and_plan_address_precedence(tmp_path):
         with pytest.raises(ValueError):
             export_course_json(bad, output)
         assert output.read_bytes() == previous
+
+
+def test_validation_and_export_agree_on_explicit_visibility_flags(tmp_path):
+    from dataclasses import replace
+
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path)
+    section = course.sections[0]
+    activity = section.activities[0]
+    output = tmp_path / "manifest.json"
+    assert validate_course(course).ok
+    previous = export_course_json(course, output).read_bytes()
+
+    def change(course_flag, section_flag, activity_flag):
+        return replace(course, metadata={**course.metadata, "course": {
+            **course.metadata["course"], "visible": course_flag
+        }}, sections=(replace(section, visible=section_flag,
+                            activities=(replace(activity, config={**activity.config, "visible": activity_flag}),)),))
+
+    for variant, finding in (
+        (change("0", 0, False), "COURSE_VISIBILITY_INVALID"),
+        (change(False, True, 0), "SECTION_VISIBILITY_INVALID"),
+        (change(False, 0, "0"), "ACTIVITY_VISIBILITY_INVALID"),
+        (change(False, 0, None), "ACTIVITY_VISIBILITY_INVALID"),
+    ):
+        assert [x.code for x in validate_course(variant).errors] == [finding]
+        with pytest.raises(ValueError, match="visible"):
+            export_course_json(variant, output)
+        assert output.read_bytes() == previous
+
+    valid = change(False, 0, False)
+    assert validate_course(valid).ok
+    data = json.loads(export_course_json(valid, output).read_bytes())
+    assert data["course"]["metadata"]["course"]["visible"] == 0
+    assert data["sections"][0]["visible"] == 0
+    assert data["sections"][0]["activities"][0]["config"]["visible"] == 0
+    assert valid.metadata["course"]["visible"] is False
