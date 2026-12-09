@@ -75,3 +75,15 @@
 ~Uznać z-score za bezpośrednio porównywalne, ponieważ nazwa się zgadza.#Nazwa nie rozstrzyga różnic metodycznych.
 ~Użyć wersji GLI dla spirometrii w obu raportach.#Odniesienia do spirometrii nie zastępują równań DLCO.
 }
+
+::PULMO_4_6_CTJ_01::Czas wdechu wynosi 2,0 s. Od jego początku próbkę pobierano od 10,1 do 11,1 s. Jaki obliczony czas daje metoda Jonesa i Meade’a? {
+=10,0 s.#Środek próbki to 10,6 s, początek przedziału to 0,6 s.
+~10,6 s.#Trzeba jeszcze odjąć czas od początku wdechu do 30 procent jego trwania.
+~11,1 s.#Koniec okna nie jest jego środkiem ani początkiem przedziału.
+}
+
+::PULMO_4_6_CTJ_02::W raporcie jest obliczony czas 10,0 s i odnotowano nieszczelność w tej fazie. Co można potwierdzić? {
+=Spełniono warunek liczbowy, lecz nie wolno uznać całego kryterium ani całego manewru za spełniony na tej podstawie.#Zakres czasu nie unieważnia informacji o zakłóceniu.
+~Manewr bez zastrzeżeń, ponieważ czas wynosi dokładnie 10 sekund.#Informacja o nieszczelności pozostaje istotna dla jakości.
+~Wynik przelicza się z samej pauzy oddechowej.#Pauza nie jest równoważna przedziałowi Jonesa i Meade’a.
+}

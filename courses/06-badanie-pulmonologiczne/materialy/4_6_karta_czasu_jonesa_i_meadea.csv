@@ -1,0 +1,5 @@
+id;wdech_s;poczatek_okna_s;koniec_okna_s;czas_obliczony_s;klucz
+"CTJ1";"2,0";"10,1";"11,1";"10,0";"Spełnia wyłącznie warunek liczbowy. Sama pauza i obliczony czas nie są tą samą liczbą."
+"CTJ2";"2,0";"12,1";"13,1";"12,0";"Wartość leży na górnej granicy warunku liczbowego 8–12 s. O pozostałych kryteriach nic nie wiadomo."
+"CTJ3";"2,0";"12,5";"13,5";"12,4";"Wartość przekracza 12 s. Nie zastępuj jej krótszą chwilą bez przepływu ani nie przypisuj klasy całemu manewrowi na podstawie tej karty."
+"CTJ4";"2,0";"nie podano";"11,1";"nieustalony";"Podano koniec okna, ale nie jego początek; środka nie da się ustalić z tych danych."

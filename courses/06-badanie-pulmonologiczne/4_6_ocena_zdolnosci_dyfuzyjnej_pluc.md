@@ -206,6 +206,23 @@ W [karcie do ćwiczenia (CSV)](materialy/4_6_karta_czasu_wstrzymania_dlco.csv) z
 
 **Ćwiczenie:** uzupełnij [kartę wirtualnej próbki RGA (CSV)](materialy/4_6_karta_probki_wirtualnej_rga.csv). Zapisz osobno ocenę początku i końca. Nie zmieniaj danych źródłowych ani nie przesuwaj okna samodzielnie.
 
+<a id="dlco-czas-jonesa-i-meadea"></a>
+
+### 4.6.2.14. Czas Jonesa i Meade’a a czas samej pauzy
+
+**Cel:** rozpoznaj, co w raporcie oznacza obliczony czas wstrzymania oddechu. [Graham i wsp., ERS/ATS 2017, rycina 7 i część o czasie wstrzymania oddechu](https://publications.ersnet.org/content/erj/49/1/1600016.full.pdf#page=15) opisują metodę Jonesa i Meade’a: od chwili odpowiadającej 30% czasu wdechu do środka okresu pobierania próbki wydechowej. Czas obejmuje więc część wdechu i część wydechu; nie jest to po prostu odstęp od zakończenia wdechu do rozpoczęcia wydechu.
+
+Jeżeli znaczniki odczytano na tej samej osi czasu, której zero oznacza początek wdechu, od średniej z czasu początku i końca pobierania odejmij 0,30 × czas wdechu. W CTJ1 środek okna to (10,1 + 11,1)/2 = 10,6 s, a początek obliczanego przedziału to 0,6 s. Daje to 10,0 s. Zakres 8–12 s jest tylko warunkiem liczbowym; stabilność, nieszczelność i pozostałe kryteria ocenia się osobno (zob. §4.6.2.6). W ćwiczeniu nie koryguj raportu aparatu ani nie zmieniaj okna próbki.
+
+| Karta | Czas wdechu (s) | Początek okna (s) | Koniec okna (s) | Obliczony czas (s) | Wniosek |
+| --- | ---: | ---: | ---: | ---: | --- |
+| CTJ1 | 2,0 | 10,1 | 11,1 | 10,0 | Spełnia wyłącznie warunek liczbowy. Sama pauza i obliczony czas nie są tą samą liczbą. |
+| CTJ2 | 2,0 | 12,1 | 13,1 | 12,0 | Wartość leży na górnej granicy warunku liczbowego 8–12 s. O pozostałych kryteriach nic nie wiadomo. |
+| CTJ3 | 2,0 | 12,5 | 13,5 | 12,4 | Wartość przekracza 12 s. Nie zastępuj jej krótszą chwilą bez przepływu ani nie przypisuj klasy całemu manewrowi na podstawie tej karty. |
+| CTJ4 | 2,0 | nie podano | 11,1 | nieustalony | Podano koniec okna, ale nie jego początek; środka nie da się ustalić z tych danych. |
+
+**Ćwiczenie:** [karta CTJ (CSV)](materialy/4_6_karta_czasu_jonesa_i_meadea.csv). Wskaż, której wartości brakuje w CTJ4 i dlaczego czas do końca okna nie jest szukanym czasem. Liczby są fikcyjne. Międzynarodowy standard techniczny nie wyznacza samodzielnych uprawnień klinicznych ani ustawień aparatu w pracowni. Źródło sprawdzono 9 XII 2026.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.
