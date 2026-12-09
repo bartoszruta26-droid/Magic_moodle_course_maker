@@ -152,6 +152,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.80: Dopuszczalność zawarcia a domniemanie ważności](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-dopuszczalnosc-i-przychylnosc-prawa) · [Karty DDM (CSV)](assets/02_07_karta_dopuszczalnosc_i_domniemanie.csv).
 - [Warsztat 5.81: Prawo mające zastosowanie do małżeństwa i skutki cywilne](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-porzadki-prawne-malzenstwa) · [Karty PPM (CSV)](assets/02_07_karta_porzadkow_prawnych_malzenstwa.csv).
 - [Warsztat 5.82: Zaręczyny nie zastępują zgody małżeńskiej](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-zareczyny-a-celebracja) · [Karty ZMC (CSV)](assets/02_07_karta_zareczyn_i_celebracji.csv).
+- [Warsztat 5.83: Przygotowanie i towarzyszenie małżonkom to odrębne zadania](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-przygotowanie-a-towarzyszenie-malzonkom) · [Karty PTM (CSV)](assets/02_07_karta_przygotowania_i_towarzyszenia.csv).
+- [Warsztat 5.84: Badanie przedślubne a wyjątkowy sposób udokumentowania faktów](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-badanie-i-dowod-w-niebezpieczenstwie) · [Karty BWD (CSV)](assets/02_07_karta_badania_i_wyjatku_dowodowego.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II

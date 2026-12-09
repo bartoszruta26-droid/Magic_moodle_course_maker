@@ -1450,6 +1450,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty ZMC (CSV)](assets/02_07_karta_zareczyn_i_celebracji.csv). Zapisz, które pytanie dotyczy prawa lub formy kanonicznej, a którego przepis nie rozstrzyga. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
 
+<a id="cceo-przygotowanie-a-towarzyszenie-malzonkom"></a>
+
+### 5.83. Przygotowanie i towarzyszenie małżonkom to odrębne zadania
+
+[CCEO, kan. 783](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 783 §1 obejmuje katechezę dostosowaną do młodych i dorosłych oraz osobiste przygotowanie narzeczonych. Ogólna katecheza i przygotowanie dwojga do małżeństwa mają odrębne cele. Kan. 783 §2 mocno zaleca przyjęcie Eucharystii w czasie celebracji katolickim narzeczonym. To zalecenie odróżnia się od przesłanki ważności. Po celebracji §3 wskazuje na dalszą pomoc małżonkom w dochowaniu przymierza i życiu rodzinnym.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| PTM1 | Młodzież poznaje znaczenie małżeństwa i wzajemne obowiązki małżonków na ogólnych zajęciach. | To przykład katechezy z §1, nie dowód osobistego przygotowania konkretnej pary. |
+| PTM2 | Narzeczeni odbywają rozmowę o przygotowaniu do nowego stanu życia. | To wymiar osobistego przygotowania. Samo odnotowanie rozmowy nie zastępuje odrębnego badania przedślubnego. |
+| PTM3 | W scenariuszu ktoś uważa, że brak przyjęcia Eucharystii podczas celebracji sam przesądza o nieważności. | Nie wynika to z §2. Przepis kieruje do katolickich narzeczonych mocne zalecenie, a nie taki warunek ważności. |
+| PTM4 | Po ślubie małżonkowie zgłaszają potrzebę rozmowy i wsparcia duszpasterskiego. | Rozpoznaj odrębny etap z §3, a nie powtórzenie formalności przygotowania. |
+
+**Ćwiczenie:** [karty PTM (CSV)](assets/02_07_karta_przygotowania_i_towarzyszenia.csv). Wskaż, o jaką funkcję normy chodzi i czego z niej samodzielnie nie wyprowadzisz. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
+<a id="cceo-badanie-i-dowod-w-niebezpieczenstwie"></a>
+
+### 5.84. Badanie przedślubne a wyjątkowy sposób udokumentowania faktów
+
+[CCEO, kan. 784–785](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 784 odsyła do norm partykularnych danego Kościoła sui iuris, ustalanych po konsultacji z biskupami eparchialnymi innych Kościołów sui iuris sprawującymi władzę na tym samym terenie. Badanie dotyczy zwłaszcza chrztu i stanu wolnego. Kan. 785 §1 wymaga, by przed celebracją było wiadomo, że nic nie stoi na przeszkodzie jej ważności i godziwości. W niebezpieczeństwie śmierci, gdy nie można uzyskać innych dowodów i nie ma przesłanek przeciwnych, §2 dopuszcza oświadczenie narzeczonych o ich chrzcie i braku przeszkód, w stosownym przypadku również pod przysięgą. Ten wyjątek dotyczy wykazania faktów, nie usuwa istniejącej przeszkody.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| BWD1 | Fikcyjna para przedstawia wymagane w swoim Kościele dokumenty; przedstawiciel innego Kościoła chce automatycznie użyć własnej listy. | Zastosuj rozróżnienie Kościołów i ich prawa partykularnego; nie ujednolicaj listy bez ustalenia podstawy. |
+| BWD2 | Ślub odbywa się w zwykłych warunkach, ale uzyskanie dokumentów jest czasochłonne. | Wygoda lub pośpiech nie uruchamia wyjątku z §2. Nie zastępuj norm badania samym oświadczeniem na tej podstawie. |
+| BWD3 | Trwa niebezpieczeństwo śmierci, brak innych możliwych dowodów i nic nie przemawia przeciw oświadczeniu o chrzcie i braku przeszkód. | Scenka spełnia opis przesłanek dowodowych §2. Przysięga zależy od okoliczności; wyjątek nie jest samodzielnym orzeczeniem o ważności. |
+| BWD4 | W niebezpieczeństwie śmierci pojawia się wiarygodna informacja konkretna, sprzeczna z oświadczeniem o braku przeszkód. | Nie traktuj oświadczenia jako wystarczającego na podstawie §2 wbrew przesłance przeciwnej. Nie myl trybu dowodowego z usunięciem przeszkody. |
+
+**Ćwiczenie:** [karty BWD (CSV)](assets/02_07_karta_badania_i_wyjatku_dowodowego.csv). Wskaż, o jaką funkcję normy chodzi i czego z niej samodzielnie nie wyprowadzisz. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
