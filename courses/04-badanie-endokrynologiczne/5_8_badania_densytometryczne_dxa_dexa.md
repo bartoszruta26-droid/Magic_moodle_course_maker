@@ -1216,6 +1216,22 @@ Są to wartości referencyjne ISCD do oceny jakości, a nie uniwersalne parametr
 
 **Praca własna:** [karta RPD (CSV)](assets/5_8_karta_rms_sd_a_dokladnosci.csv). W RPD2 zachowaj pełną dokładność do końca rachunku i wskaż, w którym kroku powstaje jednostka `(g/cm²)²`. Jest to przykład rachunkowy z czterema osobami, nie wystarczający projekt rzeczywistej oceny precyzji (zob. §15.7). Próg LSC nie znosi wymogu porównywalności badań i nie jest progiem klinicznym leczenia. Źródła odczytano 9 XII 2026.
 
+<a id="dxa-zespol-i-warunek-precyzji"></a>
+
+### 15.10. Błąd precyzji operatora jako warunek wyznaczenia LSC dla zespołu
+
+**Cel:** rozdziel ocenę poszczególnych osób wykonujących DXA od wyznaczania błędu precyzji i najmniejszej istotnej zmiany (LSC) dla pracowni. W [ISCD Adult Positions, „Precision Assessment”](https://iscd.org/text-based-official-adult-positions/) łączenie danych operatorów zależy od tego, czy wynik każdej osoby mieści się w ustalonym zakresie akceptowalności. Granice dla różnych miejsc pomiaru podano już w §15.1. Nie zastępują one lokalnego LSC; ten służy ocenie porównywalnych wyników BMD, nie dopuszczeniu operatora do wspólnego obliczenia. Średnia z PZP2 jest ilustracją błędnego skrótu, nie procedurą wyznaczenia LSC.
+
+| Karta | Fikcyjna sytuacja | Granica wniosku |
+|---|---|---|
+| PZP1 | Dwie osoby w pracowni mają udokumentowane wyniki dla całego biodra, oba w ustalonym zakresie akceptowalności. | Można rozważyć łączenie danych dla tej lokalizacji przy ustalaniu błędu i LSC pracowni; nadal potrzebna jest właściwa metoda obliczenia. |
+| PZP2 | Fikcyjne błędy dla całego biodra to 1,4% i 2,0%. Prosta średnia wynosi 1,7%. | Średnia poniżej 1,8% nie usuwa wyniku osoby powyżej granicy ISCD. Nie jest podstawą wspólnego LSC; stanowisko przewiduje ponowne szkolenie. |
+| PZP3 | Jedna osoba ma potwierdzony wynik dla kręgosłupa, lecz dla całego biodra istnieje tylko wynik jej koleżanki. | Brak indywidualnego wyniku dla danej lokalizacji nie jest wynikiem pozytywnym. Nie zastępuj go oceną innego miejsca ani innej osoby. |
+| PZP4 | Po szkoleniu zmieniła się technika pozycjonowania, a formularz nadal pokazuje dawny wynik jako jedyny aktualny. | Zgodnie z ISCD zmianę umiejętności należy uwzględnić przez ponowną ocenę. Opisz, którą technikę lub okres dotyczy wynik. |
+| PZP5 | Podano granicę akceptowalności operatora z tabeli, lecz nie lokalny LSC dla porównywanych badań. | Nie wpisuj ogólnej granicy jako własnego progu placówki i nie rozstrzygaj w ten sposób, czy BMD się zmieniła. |
+
+**Praca własna:** [karta PZP (CSV)](assets/5_8_karta_precyzji_zespolu.csv). W PZP2 wskaż, który warunek musi spełnić każda osoba przed połączeniem danych, a w PZP5 nazwij brakujący wynik lokalny. Materiał dydaktyczny nie jest instrukcją wykonywania dodatkowych ekspozycji. Źródło odczytano 9 XII 2026.
+
 ## 16. Interpretacja wyniku – praktyczny algorytm
 
 ### 16.1. Kolejność analizy

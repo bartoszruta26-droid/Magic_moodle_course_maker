@@ -1,0 +1,6 @@
+id,sytuacja,wniosek
+"PZP1","Dwie osoby w pracowni mają udokumentowane wyniki dla całego biodra, oba w ustalonym zakresie akceptowalności.","Można rozważyć łączenie danych dla tej lokalizacji przy ustalaniu błędu i LSC pracowni; nadal potrzebna jest właściwa metoda obliczenia."
+"PZP2","Fikcyjne błędy dla całego biodra to 1,4% i 2,0%. Prosta średnia wynosi 1,7%.","Średnia poniżej 1,8% nie usuwa wyniku osoby powyżej granicy ISCD. Nie jest podstawą wspólnego LSC; stanowisko przewiduje ponowne szkolenie."
+"PZP3","Jedna osoba ma potwierdzony wynik dla kręgosłupa, lecz dla całego biodra istnieje tylko wynik jej koleżanki.","Brak indywidualnego wyniku dla danej lokalizacji nie jest wynikiem pozytywnym. Nie zastępuj go oceną innego miejsca ani innej osoby."
+"PZP4","Po szkoleniu zmieniła się technika pozycjonowania, a formularz nadal pokazuje dawny wynik jako jedyny aktualny.","Zgodnie z ISCD zmianę umiejętności należy uwzględnić przez ponowną ocenę. Opisz, którą technikę lub okres dotyczy wynik."
+"PZP5","Podano granicę akceptowalności operatora z tabeli, lecz nie lokalny LSC dla porównywanych badań.","Nie wpisuj ogólnej granicy jako własnego progu placówki i nie rozstrzygaj w ten sposób, czy BMD się zmieniła."
