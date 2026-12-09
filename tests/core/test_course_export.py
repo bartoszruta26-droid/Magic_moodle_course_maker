@@ -2310,3 +2310,35 @@ def test_validation_rejects_activity_fields_that_cannot_form_a_manifest(tmp_path
         assert [x.code for x in validate_course(candidate).errors] == [code]
         with pytest.raises(ValueError, match="niepustym tekstem"):
             course_manifest(candidate)
+
+
+def test_validation_detects_stale_order_and_malformed_section_summary_before_export(tmp_path):
+    from dataclasses import replace
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path / "course")
+    first = course.sections[0]
+    second = replace(first, id="s2", summary_markdown="")
+    dest = tmp_path / "manifest.json"
+    baseline = export_course_json(course, dest).read_bytes()
+
+    base = replace(course, sections=(second, first))
+    for value in (["s1", "s2"], ["s2", "s2"], ("s2", "s1"), None):
+        invalid = replace(base, metadata={**base.metadata, "source_section_order": value})
+        assert [x.code for x in validate_course(invalid).errors] == ["COURSE_SECTION_ORDER_INVALID"]
+        with pytest.raises(ValueError, match="source_section_order"):
+            export_course_json(invalid, dest)
+        assert dest.read_bytes() == baseline
+
+    valid = replace(base, metadata={**base.metadata, "source_section_order": ["s2", "s1"]})
+    assert not validate_course(valid).errors
+    snapshot = course_manifest(valid)
+    assert [row["id"] for row in snapshot["sections"]] == ["s2", "s1"]
+    assert snapshot["sections"][0]["summary_markdown"] == ""
+
+    bad_summary = replace(valid, sections=(replace(second, summary_markdown=0), first))
+    assert [x.code for x in validate_course(bad_summary).errors] == ["SECTION_SUMMARY_INVALID"]
+    with pytest.raises(ValueError, match="summary_markdown"):
+        export_course_json(bad_summary, dest)
+    assert dest.read_bytes() == baseline

@@ -56,6 +56,12 @@ def validate_course(course: Course) -> ValidationReport:
         report.add("error", "COURSE_VISIBILITY_INVALID", root / "course.yaml",
                    "Pole visible kursu musi mieć wartość 0, 1 albo logiczną.")
 
+    if ("source_section_order" in course.metadata
+            and (not isinstance(course.metadata["source_section_order"], list)
+                 or course.metadata["source_section_order"] != [section.id for section in course.sections])):
+        report.add("error", "COURSE_SECTION_ORDER_INVALID", root / "course.yaml",
+                   "Pole source_section_order musi odpowiadać kolejności sekcji eksportu.")
+
     if not course.sections:
         report.add("warning", "NO_SECTIONS", root, "Kurs nie zawiera wykrytych sekcji.")
 
@@ -67,6 +73,9 @@ def validate_course(course: Course) -> ValidationReport:
                        "Katalog sekcji wychodzi poza katalog kursu.")
             continue
         config = section_root / "section.yaml"
+        if section.summary_markdown is not None and not isinstance(section.summary_markdown, str):
+            report.add("error", "SECTION_SUMMARY_INVALID", section_root / "section.md",
+                       "Wczytane podsumowanie sekcji musi być tekstem.")
         if section.visible is not None and not valid_visibility_flag(section.visible, allow_boolean=False):
             report.add("error", "SECTION_VISIBILITY_INVALID", config,
                        "Znormalizowane pole visible sekcji musi mieć wartość 0 albo 1.")
