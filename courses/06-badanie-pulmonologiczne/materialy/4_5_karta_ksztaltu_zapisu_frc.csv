@@ -1,0 +1,6 @@
+"id","sytuacja","klucz"
+"KZF1","Po stabilnym oddechu i przy właściwej częstości zapisy są zamknięte, proste odcinki się pokrywają, bez dryfu.","Opis kształtu spełnia warunki akceptowalności dla tego przykładu. Potwierdź pozostałe kryteria oddzielnie."
+"KZF2","Po zamknięciu zastawki proste odcinki są równoległe, ale rozdzielone wskutek dryfu termicznego. Nie zgłoszono kryteriów odrzucenia.","Tabela 2 pozwala rozważyć kategorię użyteczną z ostrożnością. Nie oznaczaj śladu jako akceptowalnego."
+"KZF3","Tylko część przebiegów jest domknięta lub tylko część prostych się pokrywa. Nie podano jawnego kryterium odrzucenia.","Rozważ kategorię użyteczną z ostrożnością i poproś o pełny zapis. Nie zamieniaj częściowego spełnienia warunku w pełne."
+"KZF4","Częstość mieści się w podstawowym zakresie, ale w zapisie nie ma prostych odcinków.","Kształt stanowi kryterium odrzucenia tej próby mimo właściwej częstości. Nadal oceń pozostałe próby osobno."
+"KZF5","Opis mówi tylko o dryfie bez rozróżnienia jego nasilenia, kształtu i nakładania się odcinków.","Nie przypisuj kategorii z samej informacji o obecności dryfu. Potrzebny jest opis lub zapis pozwalający zastosować kryteria tabeli."

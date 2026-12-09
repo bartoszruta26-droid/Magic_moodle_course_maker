@@ -134,6 +134,22 @@ Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) be
 
 **Praca własna:** [karta SPZ (CSV)](materialy/4_5_karta_stabilnosci_przed_zastawka.csv) i [bank GIFT lekcji](question-bank/4_5.gift). Oblicz stosunki dla SPZ1–SPZ3, a następnie zapisz osobno, co można udokumentować dla SPZ4 i SPZ5. Scenki służą czytaniu raportu technicznego; nie są instrukcją samodzielnego badania ani poradą kliniczną. Źródło odczytano 9 XII 2026.
 
+<a id="frc-ksztalt-zapisu-i-dryf"></a>
+
+### 2.8. Kształt zapisu podczas zamknięcia zastawki i dryf
+
+**Cel:** nie mylić przebiegu akceptowalnego z przebiegiem użytecznym z ostrożnością ani z zapisem odrzuconym. [Tabela 2 standardu ERS/ATS z 2023 r.](https://doi.org/10.1183/13993003.01519-2022) [1] rozróżnia m.in. pokrywające się proste bez dryfu lub proste z minimalnym dryfem, od prostych równoległych rozdzielonych przez dryf. Nadmierny dryf lub brak prostych odcinków jest kryterium odrzucenia, nie tylko powodem obniżenia oceny. W fikcyjnych przypadkach poniżej oceniamy pojedynczy zapis FRC w pletyzmografii, nie tor ciśnienia w innym badaniu, klasę całej sesji ani przyczynę objawów.
+
+| ID | Fikcyjna sytuacja | Klucz techniczny |
+|---|---|---|
+| KZF1 | Po stabilnym oddechu i przy właściwej częstości zapisy są zamknięte, proste odcinki się pokrywają, bez dryfu. | Opis kształtu spełnia warunki akceptowalności dla tego przykładu. Potwierdź pozostałe kryteria oddzielnie. |
+| KZF2 | Po zamknięciu zastawki proste odcinki są równoległe, ale rozdzielone wskutek dryfu termicznego. Nie zgłoszono kryteriów odrzucenia. | Tabela 2 pozwala rozważyć kategorię użyteczną z ostrożnością. Nie oznaczaj śladu jako akceptowalnego. |
+| KZF3 | Tylko część przebiegów jest domknięta lub tylko część prostych się pokrywa. Nie podano jawnego kryterium odrzucenia. | Rozważ kategorię użyteczną z ostrożnością i poproś o pełny zapis. Nie zamieniaj częściowego spełnienia warunku w pełne. |
+| KZF4 | Częstość mieści się w podstawowym zakresie, ale w zapisie nie ma prostych odcinków. | Kształt stanowi kryterium odrzucenia tej próby mimo właściwej częstości. Nadal oceń pozostałe próby osobno. |
+| KZF5 | Opis mówi tylko o dryfie bez rozróżnienia jego nasilenia, kształtu i nakładania się odcinków. | Nie przypisuj kategorii z samej informacji o obecności dryfu. Potrzebny jest opis lub zapis pozwalający zastosować kryteria tabeli. |
+
+**Ćwiczenie:** [karta KZF (CSV)](materialy/4_5_karta_ksztaltu_zapisu_frc.csv) i [bank GIFT](question-bank/4_5.gift). Porównaj KZF1 i KZF2: proste nie zawsze się pokrywają. Dla KZF5 napisz jedno pytanie do pracowni o brakujący opis. Źródło odczytano 9 XII 2026. Ćwiczenie nie zastępuje instrukcji urządzenia ani oceny osoby uprawnionej do badania.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.

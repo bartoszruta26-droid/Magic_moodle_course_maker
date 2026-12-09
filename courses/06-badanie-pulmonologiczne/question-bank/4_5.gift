@@ -113,3 +113,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Tak, dowolne dwa oddechy są wystarczające.#To nie spełnia liczebności opisanej w standardzie.
 ~Tak, jeśli potem FRC było powtarzalne.#Powtarzalność osobnych prób nie jest tym samym pomiarem.
 }
+
+::PUL45_KZF1::Proste odcinki zapisu przy zamkniętej zastawce są równoległe i rozdzielone przez dryf termiczny. Nie ma kryterium odrzucenia. Jak sklasyfikować sam opis przebiegu? {
+=Może być użyteczny z ostrożnością, lecz nie jako zapis w pełni akceptowalny.#Tak. Równoległość nie oznacza pokrywania się odcinków.
+~Jest w pełni akceptowalny, bo odcinki są proste.#Proste rozdzielone dryfem nie spełniają tego samego warunku jakości.
+~Automatycznie odrzuca całą sesję.#Opis odnosi się do jednego przebiegu, nie do wszystkich prób.
+}
+
+::PUL45_KZF2::Częstość jest odpowiednia, ale w zapisie nie ma prostych odcinków. Co z tą próbą FRC? {
+=Odrzuć tę próbę na podstawie kryterium kształtu zapisu.#Tak. Właściwa częstość nie znosi kryterium odrzucenia.
+~Zaakceptuj ją na podstawie samej częstości.#Częstość jest tylko jednym warunkiem.
+~Użyj jej zawsze z ostrożnością.#Brak prostych odcinków nie należy do tej kategorii.
+}
