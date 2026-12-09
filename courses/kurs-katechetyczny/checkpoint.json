@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-09T14:27:55.598Z",
+  "lastUpdatedUtc": "2026-12-09T15:36:02.583Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "bfcbff0bc7fdb26f1643bb1b30aa8884bfc894dc",
+  "verifiedContentHead": "b8d9352d3a2619c79a080b5ce9bd87ce71515750",
   "run": {
     "mode": "DIRECT_GITHUB",
     "autopilotVersion": null,
     "budgetMinutes": 35,
-    "target": "2.7 §§5.59–5.60",
-    "nextTarget": "2.7: odrębna tematyka święceń po kontroli duplikatów",
+    "target": "2.7 §§5.79–5.80",
+    "nextTarget": "2.7: zakres prawa kanonicznego i skutki cywilne, jeśli następny fragment nie jest pokryty",
     "baseline": "80868bfb798db3b12baa42813cdfb29d3df3c49f",
     "baselineCi": "not rerun",
     "mediaMetadataVerifiedNew": 0,
@@ -99,7 +99,7 @@
         "videos": 2,
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
-      "2.7": "§§5.77–5.78: HTML×2, 8 CSV, bank 20/60; recenzja i Moodle otwarte.",
+      "2.7": "§§5.79–5.80: HTML×2, 8 CSV, bank 20/60 bez zmian; recenzja i Moodle otwarte.",
       "2.8": {
         "chars": 76361,
         "beforeSources": 61878,
@@ -134,12 +134,12 @@
     },
     "contentCi": "NOT_RUN",
     "giftValidatedBankScope": "2.7: 20 questions, 60 answer feedback",
-    "startedAtUtc": "2026-12-09T14:26:47.424Z",
-    "deadlineAtUtc": "2026-12-09T15:01:47.424Z",
+    "startedAtUtc": "2026-12-09T15:34:37.215Z",
+    "deadlineAtUtc": "2026-12-09T16:09:37.215Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 8,
     "lessonLastVerified": {
-      "2.7": "2026-12-09T14:27:55.598Z"
+      "2.7": "2026-12-09T15:36:02.583Z"
     }
   },
   "next": [
@@ -156,7 +156,7 @@
     {
       "id": "KAT-02-07-DRAFT",
       "state": "READY",
-      "work": "Po zamknięciu kan. 743–775 przejrzyj rzeczywiste braki w odrębnych tematach; §§5.77–5.78 zweryfikowano lokalnie. Oczekuje niezależna recenzja i Moodle."
+      "work": "§§5.79–5.80: kan. 776–779 i osiem przypadków. Następne: sprawdzić pokrycie kan. 780–782; niezależna recenzja i Moodle otwarte."
     },
     {
       "id": "KAT-02-06-NEXT",
@@ -283,7 +283,8 @@
     "d9db5b307fc1bc5f23a4173973e1c9dada2cf91e",
     "57ff4aa8ec13d2327c0b55223b2d316e08488acf",
     "e0cd0a8384eaecfe6e0beefd54f52136d7d81d44",
-    "bfcbff0bc7fdb26f1643bb1b30aa8884bfc894dc"
+    "bfcbff0bc7fdb26f1643bb1b30aa8884bfc894dc",
+    "b8d9352d3a2619c79a080b5ce9bd87ce71515750"
   ],
   "references": [
     "course.md",
@@ -322,7 +323,7 @@
     "courses/kurs-katechetyczny/assets/02_09_karta_niezaleznosci_pomocy.csv": "5d906d3d2267a8b6be42ddb920d312276f9ea898",
     "02_02_tradycja_apostolska_i_historia_jej_przekazywania.md": "c4bf4822d80d0d1616b266f36a1e0a05d801ae9f",
     "assets/02_02_karta_dei_verbum_10.csv": "5d7e326643b36dd54e76e57d7adacdd41c6088cc",
-    "course.md": "e7f8a7996dfb8236b619418ec4711cad61cf2ca0",
+    "course.md": "d06357a7ae3806c4c67b4e16d9458dcd0459aa39",
     "02_03_magisterium_kosciola_katolickiego.md": "30b47b535dda589bdaf59f8b21c2ca48829f3a5a",
     "assets/02_03_karta_przedmiotu_pytania.csv": "dc091e3b419fd929c5f4e48776070f404f16d239",
     "02_04_sobory_powszechne_oraz_dokumenty_synodalne.md": "a39418934679cec42b792291e43c6d61a699cc7e",
@@ -386,7 +387,7 @@
     "courses/kurs-katechetyczny/assets/02_07_karta_namaszczenia_oleju_i_formy.csv": "a02d5eda67f5b38375c0cc7e53165bf6a78e47b4",
     "assets/02_07_karta_swiecen_i_szafarza.csv": "dcb8651cdda49ca15a29b0c06df9ccdc27354c1b",
     "assets/02_07_karta_mandatu_i_udzialu_biskupow.csv": "169ec12bf3e63f3b90fa4c7bf731c024dc415ad7",
-    "02_07_kodeks_kanonow_kosciolow_wschodnich.md": "21a2de9f3032db38ba6154a63edcc6ca41ee177e",
+    "02_07_kodeks_kanonow_kosciolow_wschodnich.md": "905a8e00bbce372176b9e917621a254947a5848a",
     "assets/02_07_karta_biskupa_wlasnego_i_pism.csv": "8d73885bb9dffc60b3e9f2d2eb1e81f065ff662e",
     "assets/02_07_karta_kosciola_i_miejsca_swiecen.csv": "a182e1e5a0f8878ea302db150aa62fb48aededc2",
     "assets/02_07_karta_wydawania_pism.csv": "824281b740e13047166557c03023ef8c09e4169e",
@@ -402,8 +403,10 @@
     "assets/02_07_karta_akt_i_oceny.csv": "b07c83120b9cf59e785d84d8017cb720d2f5e9d5",
     "assets/02_07_karta_podania_imion_i_przygotowania.csv": "54fa6424b24a11e367965f93096f503d9623437e",
     "assets/02_07_karta_celebracji_i_wpisu.csv": "ce627662e294a69c5222c752f0bc8b11eb3ae6d6",
-    "assets/02_07_karta_swiadectwa_i_powiadomienia.csv": "f6e0aebe7f50548ffa80c272fc8c1d34b30e4e87"
+    "assets/02_07_karta_swiadectwa_i_powiadomienia.csv": "f6e0aebe7f50548ffa80c272fc8c1d34b30e4e87",
+    "assets/02_07_karta_przymierze_i_rowne_obowiazki.csv": "a36091a25220da9676c6cda66bb0c1d31a419d50",
+    "assets/02_07_karta_dopuszczalnosc_i_domniemanie.csv": "bb9698194d7616bed86473dced372dedde33aaec"
   },
-  "operationKey": "2026-12-09T14:30:00Z",
+  "operationKey": "2026-12-09T15:30:00Z",
   "baseMain": "b480300c092d57b696d8f0c6da53846d277e1c3e"
 }
