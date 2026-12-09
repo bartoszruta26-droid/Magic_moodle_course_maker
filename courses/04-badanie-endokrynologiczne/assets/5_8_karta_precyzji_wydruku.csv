@@ -1,0 +1,7 @@
+"Karta","Fikcyjna dokumentacja","Właściwy odczyt"
+"PDW1","Wydruk zawiera BMD 0,900 g/cm², T-score −1,7, BMC 31,76 g i pole 43,25 cm².","Każdą liczbę odczytaj z etykietą, jednostką i przeznaczeniem; różna liczba cyfr nie świadczy o błędzie."
+"PDW2","W fikcyjnej karcie roboczej wartości 0,9001 i 0,9204 g/cm² są dostępne przed formatowaniem wydruku.","Różnica +0,0203 g/cm² przekracza przykładowy próg 0,020; ta para drukuje się jako 0,900 i 0,920."
+"PDW3","W drugiej fikcyjnej parze wartości 0,9004 i 0,9201 g/cm² dają na wydruku te same dwie liczby.","Różnica +0,0197 g/cm² nie osiąga przykładowego progu 0,020. Sam wydruk nie rozstrzyga między dwiema parami."
+"PDW4","Podano procent względem bazy 82% i równolegle zmianę od poprzedniego badania +2%.","Pierwszy procent opisuje odniesienie do bazy; drugi to zmiana pomiędzy pomiarami. Nie odejmuj tych procentów od siebie."
+"PDW5","Program wyświetla „0,8900” zamiast „0,890”.","Dodatkowe zero zmienia format, nie wykazuje lepszej precyzji pracowni ani nie aktualizuje LSC."
+"PDW6","W podsumowaniu jest tylko T-score, a pytanie dotyczy rzeczywistej zmiany BMD.","Nie wyliczaj zmiany BMD z samej punktacji. Poszukaj porównywalnego regionu, wyniku w jednostkach BMD i oceny LSC."

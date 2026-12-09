@@ -1567,6 +1567,44 @@ Taka sama nazwa wskaźnika nie oznacza porównywalności między urządzeniami, 
 
 1. International Society for Clinical Densitometry. [Official Adult Positions: General Recommendations oraz QCT and pQCT](https://iscd.org/official-positions-2023/). ISCD; 2023. Odczyt 9 XII 2026. Stanowisko międzynarodowe, nie polski przepis określający kompetencje zawodowe.
 
+<a id="dxa-format-prezentacji-a-zmiana"></a>
+
+### 19.10. Precyzja wydruku DXA a ocena zmiany
+
+ISCD preferuje w raportach trzy miejsca dziesiętne dla BMD, jedno dla T-score i Z-score, dwa dla BMC i powierzchni oraz liczbę całkowitą dla procentu względem bazy referencyjnej. To format prezentacji, a nie samodzielna miara precyzji pomiaru. Jeśli wydrukowane wartości dają różnicę w pobliżu LSC, nie przesądzaj, jak pracownia oceniła wynik na podstawie właściwej pary pomiarów. Poproś o odnotowane porównanie i jego podstawę, nie dopisuj cyfr. Przykładowy próg 0,020 g/cm² jest fikcyjny, nie uniwersalny.
+
+| Karta | Fikcyjna dokumentacja | Właściwy odczyt |
+| --- | --- | --- |
+| PDW1 | Wydruk zawiera BMD 0,900 g/cm², T-score −1,7, BMC 31,76 g i pole 43,25 cm². | Każdą liczbę odczytaj z etykietą, jednostką i przeznaczeniem; różna liczba cyfr nie świadczy o błędzie. |
+| PDW2 | W fikcyjnej karcie roboczej wartości 0,9001 i 0,9204 g/cm² są dostępne przed formatowaniem wydruku. | Różnica +0,0203 g/cm² przekracza przykładowy próg 0,020; ta para drukuje się jako 0,900 i 0,920. |
+| PDW3 | W drugiej fikcyjnej parze wartości 0,9004 i 0,9201 g/cm² dają na wydruku te same dwie liczby. | Różnica +0,0197 g/cm² nie osiąga przykładowego progu 0,020. Sam wydruk nie rozstrzyga między dwiema parami. |
+| PDW4 | Podano procent względem bazy 82% i równolegle zmianę od poprzedniego badania +2%. | Pierwszy procent opisuje odniesienie do bazy; drugi to zmiana pomiędzy pomiarami. Nie odejmuj tych procentów od siebie. |
+| PDW5 | Program wyświetla „0,8900” zamiast „0,890”. | Dodatkowe zero zmienia format, nie wykazuje lepszej precyzji pracowni ani nie aktualizuje LSC. |
+| PDW6 | W podsumowaniu jest tylko T-score, a pytanie dotyczy rzeczywistej zmiany BMD. | Nie wyliczaj zmiany BMD z samej punktacji. Poszukaj porównywalnego regionu, wyniku w jednostkach BMD i oceny LSC. |
+
+**Ćwiczenie:** [karta PDW (CSV)](assets/5_8_karta_precyzji_wydruku.csv). Wypisz osobno wynik, warunki jego interpretacji i to, czego nie wiadomo. Nie podejmuj decyzji klinicznych na podstawie scenek.
+
+1. International Society for Clinical Densitometry. [Official Adult Positions: DXA Decimal Digits oraz Follow-Up DXA Report](https://iscd.org/official-positions-2023/). ISCD; 2023. Odczyt 9 XII 2026. Stanowisko międzynarodowe, nie polski przepis określający kompetencje zawodowe.
+
+<a id="dxa-pomiar-wykonany-a-zaraportowany"></a>
+
+### 19.11. Pomiar wykonany, wynik pominięty i wynik z zastrzeżeniem
+
+Stanowisko ISCD zaleca, by w raporcie wyjaśnić przyczynę nieuwzględnienia wyniku wykonanego badania albo opisać czynnik mogący zakłócać odczyt BMD w badaniu technicznie akceptowalnym. W ćwiczeniu oznacz osobno, co zeskanowano, dla którego miejsca podano wynik i jakie zastrzeżenie zapisano. Nie stawiaj znaku równości między brakiem liczby, wynikiem z zastrzeżeniem i nieprzeprowadzeniem pomiaru.
+
+| Karta | Fikcyjna dokumentacja | Właściwy odczyt |
+| --- | --- | --- |
+| WPZ1 | Zeskanowano oba biodra, ale lewego wyniku nie podano z powodu wskazanego przez pracownię artefaktu. | Zapisz, że skan wykonano, a wyniku nie zaraportowano z opisanej przyczyny. Nie przypisuj lewej stronie wyniku prawej. |
+| WPZ2 | Wydruk podaje BMD kręgosłupa z adnotacją o okoliczności mogącej wpływać na odczyt. | Zachowaj wynik i zastrzeżenie. Nie usuwaj informacji o ograniczeniu, przepisując samą liczbę. |
+| WPZ3 | W raporcie nie ma liczby dla przedramienia i nie wiadomo, czy je zeskanowano. | Oznacz brak dokumentacji. Nie wpisuj «prawidłowe», «odrzucone» ani «niewykonane» bez potwierdzenia. |
+| WPZ4 | Liczba dla biodra jest podana bez strony, choć wykonano dwa odrębne pomiary. | Doprecyzuj stronę i ROI. Nie przypisuj opisu do strony na podstawie kolejności wierszy. |
+| WPZ5 | Wynik wyjściowy pochodził z obszaru, którego przy powtórzeniu nie uwzględniono w raporcie. | Nie przenoś wcześniejszego wyniku jako bieżącego. Odnotuj przerwę w porównaniu i powód, jeśli opisany. |
+| WPZ6 | Raport technicznie akceptowalnego badania zawiera czynnik zakłócający. Ktoś usuwa adnotację jako sprzeczną z akceptacją. | Akceptacja techniczna i wpływ na interpretację to odrębne informacje. Zachowaj obie. |
+
+**Ćwiczenie:** [karta WPZ (CSV)](assets/5_8_karta_pomiaru_i_raportu.csv). Wypisz osobno wynik, warunki jego interpretacji i to, czego nie wiadomo. Nie podejmuj decyzji klinicznych na podstawie scenek.
+
+1. International Society for Clinical Densitometry. [Official Adult Positions: Baseline DXA Report: Minimum Requirements](https://iscd.org/official-positions-2023/). ISCD; 2023. Odczyt 9 XII 2026. Stanowisko międzynarodowe, nie polski przepis określający kompetencje zawodowe.
+
 ## 20. Ćwiczenia praktyczne
 
 ### Ćwiczenie 1. Dobór parametru T-score lub Z-score

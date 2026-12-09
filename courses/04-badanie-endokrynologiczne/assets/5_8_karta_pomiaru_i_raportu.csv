@@ -1,0 +1,7 @@
+"Karta","Fikcyjna dokumentacja","Właściwy odczyt"
+"WPZ1","Zeskanowano oba biodra, ale lewego wyniku nie podano z powodu wskazanego przez pracownię artefaktu.","Zapisz, że skan wykonano, a wyniku nie zaraportowano z opisanej przyczyny. Nie przypisuj lewej stronie wyniku prawej."
+"WPZ2","Wydruk podaje BMD kręgosłupa z adnotacją o okoliczności mogącej wpływać na odczyt.","Zachowaj wynik i zastrzeżenie. Nie usuwaj informacji o ograniczeniu, przepisując samą liczbę."
+"WPZ3","W raporcie nie ma liczby dla przedramienia i nie wiadomo, czy je zeskanowano.","Oznacz brak dokumentacji. Nie wpisuj «prawidłowe», «odrzucone» ani «niewykonane» bez potwierdzenia."
+"WPZ4","Liczba dla biodra jest podana bez strony, choć wykonano dwa odrębne pomiary.","Doprecyzuj stronę i ROI. Nie przypisuj opisu do strony na podstawie kolejności wierszy."
+"WPZ5","Wynik wyjściowy pochodził z obszaru, którego przy powtórzeniu nie uwzględniono w raporcie.","Nie przenoś wcześniejszego wyniku jako bieżącego. Odnotuj przerwę w porównaniu i powód, jeśli opisany."
+"WPZ6","Raport technicznie akceptowalnego badania zawiera czynnik zakłócający. Ktoś usuwa adnotację jako sprzeczną z akceptacją.","Akceptacja techniczna i wpływ na interpretację to odrębne informacje. Zachowaj obie."
