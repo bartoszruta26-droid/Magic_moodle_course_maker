@@ -1,0 +1,11 @@
+::KWS01:: Jest skierowanie na ocenę potrzeb w zakresie komunikacji wspomagającej. Co jest potwierdzone? {
+=Skierowanie; wynik oceny i wybór narzędzia nie są potwierdzone.#Skierowanie poprzedza decyzję, nie zastępuje jej.
+~Dobór i skuteczność konkretnego urządzenia.#Brakuje tych danych.
+~Brak jakichkolwiek potrzeb komunikacyjnych.#Skierowanie nie stanowi takiego wniosku.
+}
+
+::KWS02:: W jednej próbie z tablicą osoba podała trzy z czterech odpowiedzi. Jak zapisać ten wynik? {
+=Wynik konkretnej próby wraz z warunkami i pomocą.#Zasięg wniosku odpowiada zasięgowi obserwacji.
+~Pełna samodzielność we wszystkich zadaniach.#Tego nie oceniono.
+~Brak możliwości korzystania z tablicy.#Trzy odpowiedzi zaobserwowano.
+}

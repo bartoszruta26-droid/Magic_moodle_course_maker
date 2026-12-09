@@ -1,0 +1,11 @@
+::KPS01:: Wpisano podejrzenie trudności, ale specjalista nie wykonał jeszcze przesiewu. Co wynika z notatki? {
+=Podejrzenie zapisano, a wynik przesiewu nie jest dostępny.#Te etapy nie są zamienne.
+~Przesiew był dodatni.#Nie został wykonany.
+~Przesiew wykluczył trudność.#Brak wyniku nie daje takiego wniosku.
+}
+
+::KPS02:: Przesiew doprowadził do skierowania na dalszą ocenę. Co należy zachować w zapisie? {
+=Informację o wykonanym przesiewie i oczekującej dalszej ocenie.#Każdy etap ma odrębny status.
+~Wpis o zakończeniu pełnej oceny.#Skierowanie nie jest potwierdzeniem wykonania.
+~Pewne rozpoznanie na podstawie samego skierowania.#Zlecenie oceny nie jest rozpoznaniem.
+}

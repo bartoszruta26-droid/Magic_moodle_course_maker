@@ -344,6 +344,42 @@ NICE łączy sposób wspierania osoby z tym, co jest dla niej ważne, oraz z ca�
 
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.14.6–7](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie, nie określają uprawnień w Polsce.
 
+<a id="komunikacja-przesiew-a-ocena"></a>
+
+### 2.2.19. Wywiad o komunikacji, przesiew i ocena specjalistyczna to różne etapy
+
+W rehabilitacji przewlekłych zaburzeń neurologicznych wywiad obejmuje zarówno mocne strony, jak i trudności w komunikacji. NICE odróżnia ich podejrzenie od wstępnego przesiewu prowadzonego przez specjalistę terapii mowy i języka oraz od ewentualnej dalszej oceny. W notatce zapisz wykonany etap, źródło informacji i wpływ trudności na codzienne zadania. Zachowaj lokalną ścieżkę kierowania; ćwiczenie nie dotyczy nagłego początku objawów.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| KPS1 | Osoba mówi, że bez trudu wskazuje odpowiedź, ale trudno jej przekazać dłuższą wypowiedź. | Oddziel zachowaną możliwość od zgłoszonej trudności. Zapisz źródło; nie nazywaj tej rozmowy przesiewem. |
+| KPS2 | W dokumentacji jest opis podejrzenia trudności, ale spotkanie ze specjalistą jeszcze się nie odbyło. | Oznacz przesiew jako niewykonany. Podejrzenie nie jest wynikiem przesiewu. |
+| KPS3 | Przesiew przeprowadzono; notatka zaleca dalszą ocenę, bez rozpoznania. | Zapisz datę i wynik przesiewu oraz oczekujący etap. Nie dopisuj rozpoznania. |
+| KPS4 | Specjalista stwierdza w ćwiczeniu poważną trudność komunikacyjną, zaś osoba opisuje niewykonalne codzienne rozmowy. | W przekazaniu sprawy zaznacz funkcjonalny wpływ i potrzebę priorytetowej oceny według kompetencji zespołu. |
+| KPS5 | Bliski podaje trudność w rozmowie telefonicznej, a osoba opisuje swobodną rozmowę twarzą w twarz. | Zapisz różne sytuacje i źródła. Nie uznawaj jednej relacji za zaprzeczenie drugiej. |
+
+**Ćwiczenie:** [karta KPS (CSV)](materialy/16_3_karta_kps.csv) i [dwa pytania GIFT](question-bank/16_3_kps.gift). Scenariusze uczą dokumentacji, nie zalecają indywidualnego postępowania.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.19.1–3](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie, nie określają uprawnień w Polsce.
+
+<a id="komunikacja-wspomagajaca-status"></a>
+
+### 2.2.20. Ocena potrzeby narzędzia komunikacji nie oznacza jego doboru
+
+Celem wsparcia komunikacji jest funkcjonalna zmiana w sytuacjach ważnych dla osoby. W razie ciężkiej trudności NICE przewiduje skierowanie na ocenę wyposażenia do komunikacji wspomagającej i alternatywnej, gdy jest to klinicznie uzasadnione. Opisz oddzielnie skierowanie, wynik oceny, ewentualne uzgodnienie narzędzia oraz obserwację użycia. Nie przypisuj urządzeniu skuteczności przed sprawdzeniem.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| KWS1 | W opisie jest skierowanie na ocenę potrzeb komunikacyjnych, bez terminu i wyniku. | Oznacz skierowanie jako zlecone. Nie zamieniaj go w decyzję o konkretnym narzędziu. |
+| KWS2 | Użyto tablicy w jednej symulowanej rozmowie; osoba wskazała trzy z czterech odpowiedzi. | Zapisz sytuację, wsparcie i obserwację. Nie uogólniaj wyniku na codzienną samodzielność. |
+| KWS3 | Osoba chce przede wszystkim móc przekazać, że potrzebuje przerwy; aplikacja ma wiele innych funkcji. | Zapisz cel komunikacyjny osoby. Liczba funkcji nie dowodzi przydatności do tego celu. |
+| KWS4 | Rodzina opisuje, że narzędzie pomaga w domu, ale w pracowni nie obserwowano jego użycia. | Oznacz relację rodziny i kontekst domowy. Nie przypisuj pomiaru pracowni. |
+| KWS5 | Zespół ocenił możliwości, ale nie odnotował wyboru narzędzia ani wyniku próby. | Odróżnij wykonaną ocenę od niepotwierdzonego doboru i użycia. |
+
+**Ćwiczenie:** [karta KWS (CSV)](materialy/16_3_karta_kws.csv) i [dwa pytania GIFT](question-bank/16_3_kws.gift). Scenariusze uczą dokumentacji, nie zalecają indywidualnego postępowania.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.19.4–5](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie, nie określają uprawnień w Polsce.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
