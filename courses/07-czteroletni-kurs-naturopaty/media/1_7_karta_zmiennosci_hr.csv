@@ -1,0 +1,5 @@
+"id","sytuacja","klucz"
+"ZHR1","Oba hazardy maleją w czasie, ale przy każdym rozważanym czasie ich iloraz wynosi 0,7.","Sam spadek hazardów nie narusza proporcjonalności. W przykładzie iloraz pozostaje stały."
+"ZHR2","Raport podaje HR 0,82 dla całej obserwacji oraz sygnalizuje wyraźnie różne oszacowania w dwóch okresach.","Nie opisuj HR 0,82 jako efektu w każdym okresie. Zapisz okresy, model oraz dostępne przedziały."
+"ZHR3","Krzywe wyglądają podobnie, ale liczebności w ryzyku pod koniec są małe i nie podano oceny założenia.","Zapisz ograniczenia oceny. Sam wygląd krzywych nie potwierdza proporcjonalności."
+"ZHR4","Artykuł podaje HR w okresach 0–6 i 6–12 miesięcy dla tej samej randomizowanej próby.","Zachowaj wspólny identyfikator badania. Nie traktuj obu oszacowań jak niezależnych badań."

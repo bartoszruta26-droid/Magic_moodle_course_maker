@@ -2086,6 +2086,23 @@ Przed porównaniem odtworzonego wyniku z raportowanym uzgodnij definicję zdarze
 1. Higgins JPT, Li T, Deeks JJ, red. Choosing effect measures and computing estimates of effect. Cochrane Handbook; 2024. [§6.8.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06).
 2. Guyot P, Ades AE, Ouwens MJNM, Welton NJ. Enhanced secondary analysis of survival data: reconstructing the data from published Kaplan-Meier survival curves. BMC Med Res Methodol. 2012;12:9. [doi:10.1186/1471-2288-12-9](https://doi.org/10.1186/1471-2288-12-9). Odczyt 9 XII 2026.
 
+<a id="hr-zmienny-w-czasie"></a>
+
+### 1.7.49.55. Jeden iloraz hazardów nie opisuje efektu w każdej części obserwacji
+
+Proporcjonalność hazardów oznacza w tym kontekście stałość ich ilorazu w czasie, nie stałość hazardu w każdym ramieniu. Gdy dane sugerują, że iloraz zmienia się w czasie, nie przypisuj jednej wartości HR każdemu okresowi ani nie zastępuj nieznanych wyników obliczeniami z wykresu. Sprawdź model, okres obserwacji, sposób oceny założenia i precyzję. Wczesny i późny wynik z tego samego badania nie są wynikami dwóch niezależnych badań. Przykłady uczą odczytu raportu, nie wyboru terapii ani samodzielnego doboru modelu do danych.
+
+| ID | Fikcyjna sytuacja | Klucz do ćwiczenia |
+| --- | --- | --- |
+| ZHR1 | Oba hazardy maleją w czasie, ale przy każdym rozważanym czasie ich iloraz wynosi 0,7. | Sam spadek hazardów nie narusza proporcjonalności. W przykładzie iloraz pozostaje stały. |
+| ZHR2 | Raport podaje HR 0,82 dla całej obserwacji oraz sygnalizuje wyraźnie różne oszacowania w dwóch okresach. | Nie opisuj HR 0,82 jako efektu w każdym okresie. Zapisz okresy, model oraz dostępne przedziały. |
+| ZHR3 | Krzywe wyglądają podobnie, ale liczebności w ryzyku pod koniec są małe i nie podano oceny założenia. | Zapisz ograniczenia oceny. Sam wygląd krzywych nie potwierdza proporcjonalności. |
+| ZHR4 | Artykuł podaje HR w okresach 0–6 i 6–12 miesięcy dla tej samej randomizowanej próby. | Zachowaj wspólny identyfikator badania. Nie traktuj obu oszacowań jak niezależnych badań. |
+
+**Ćwiczenie:** [karta (CSV)](media/1_7_karta_zmiennosci_hr.csv). Najpierw przygotuj własny zapis, potem porównaj go z kluczem. Przypadki fikcyjne.
+
+1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. Cochrane Handbook for Systematic Reviews of Interventions. [§6.8.1](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06#section-6-8-1). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
