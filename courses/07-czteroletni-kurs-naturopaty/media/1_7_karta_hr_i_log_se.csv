@@ -1,0 +1,7 @@
+"karta","sytuacja","klucz"
+"HLS1","HR A/B = 0,64; 95% PU Walda 0,48–0,85.","ln(HR) ≈ −0,446; SE ≈ 0,146. Zapisz sposób odtworzenia."
+"HLS2","Raport podaje współczynnik Coxa −0,40 oraz SE 0,12.","Zapisz parę −0,40 i 0,12; nie logarytmuj ponownie współczynnika."
+"HLS3","HR 0,64 opisano przedziałem 0,48–0,85 o poziomie 90%.","Nie stosuj dzielnika 3,92. Ustal metodę przedziału i właściwy mnożnik."
+"HLS4","HR 0,64; granice po zaokrągleniu pokazano jako 0,00–0,85.","Dolna granica nie nadaje się do logarytmowania. Zdobądź wartości dokładniejsze lub SE."
+"HLS5","Dwa HR 0,70 uzyskano z modeli różniących się zestawem czynników towarzyszących.","Zapisz modele oddzielnie i zastosuj regułę wyboru z protokołu, nie wybieraj po wąskości PU."
+"HLS6","Odtworzono ln(HR A/B) = −0,446 i SE = 0,146; protokół wymaga B/A.","Zmień znak efektu na +0,446. SE pozostaje 0,146."

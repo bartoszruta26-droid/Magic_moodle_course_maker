@@ -1,0 +1,7 @@
+"karta","sytuacja","klucz"
+"LME1","Dla A względem B: O−E = −8; V = 25.","ln(HR) ≈ −0,32; SE = 0,20; HR ≈ 0,73. Oznacz odtworzenie z log-rank."
+"LME2","Dla A względem B: O−E = 8; V = 25.","ln(HR) ≈ +0,32, SE = 0,20. Ustal znaczenie zdarzenia przed oceną kierunku."
+"LME3","Raport podaje mediany 8 i 12 miesięcy, bez statystyki ani krzywych.","Nie wpisuj 8/12 jako HR. Zapisz, że HR i jego SE nie dają się stąd odtworzyć."
+"LME4","Podano bezkierunkową wartość p testu log-rank, bez liczby zdarzeń i znaku efektu.","Nie przypisuj znaku ani nie odtwarzaj pary efekt–SE z samego p."
+"LME5","Podano O−E = 0 oraz V = 0.","Nie dziel przez zero i nie zapisuj HR = 1. Brak użytecznego oszacowania."
+"LME6","Dla tego samego wyniku dostępne są skorygowany Cox i nieskorygowany log-rank.","Nie licz jako dwóch badań. Zapisz różnicę metod i zastosuj zaplanowaną regułę wyboru."

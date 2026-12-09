@@ -2012,6 +2012,44 @@ Iloraz hazardów (HR) porównuje chwilowe tempa zdarzeń wśród osób pozostaj�
 
 1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
 
+<a id="hr-do-syntezy-skala-log"></a>
+
+### 1.7.49.51. Do syntezy HR zapisuj efekt i niepewność na skali logarytmicznej
+
+Jeżeli raport podaje współczynnik z modelu Coxa i jego błąd standardowy, użyj ich na skali logarytmicznej. Jeśli podaje HR i dwustronny 95-procentowy przedział Walda, można odtworzyć w przybliżeniu SE = [ln(górna granica) − ln(dolna granica)] / 3,92. Przybliżenie nie służy do automatycznego przeliczania przedziałów innego typu, a zaokrąglenie granic może pogorszyć dokładność. Zapisuj definicję zdarzenia, grupę odniesienia, model i zestaw zmiennych; identyczna liczba HR nie dowodzi porównywalności modeli.
+
+| Karta | Sytuacja fikcyjna | Odpowiedź i uzasadnienie |
+|---|---|---|
+| HLS1 | HR A/B = 0,64; 95% PU Walda 0,48–0,85. | ln(HR) ≈ −0,446; SE ≈ 0,146. Zapisz sposób odtworzenia. |
+| HLS2 | Raport podaje współczynnik Coxa −0,40 oraz SE 0,12. | Zapisz parę −0,40 i 0,12; nie logarytmuj ponownie współczynnika. |
+| HLS3 | HR 0,64 opisano przedziałem 0,48–0,85 o poziomie 90%. | Nie stosuj dzielnika 3,92. Ustal metodę przedziału i właściwy mnożnik. |
+| HLS4 | HR 0,64; granice po zaokrągleniu pokazano jako 0,00–0,85. | Dolna granica nie nadaje się do logarytmowania. Zdobądź wartości dokładniejsze lub SE. |
+| HLS5 | Dwa HR 0,70 uzyskano z modeli różniących się zestawem czynników towarzyszących. | Zapisz modele oddzielnie i zastosuj regułę wyboru z protokołu, nie wybieraj po wąskości PU. |
+| HLS6 | Odtworzono ln(HR A/B) = −0,446 i SE = 0,146; protokół wymaga B/A. | Zmień znak efektu na +0,446. SE pozostaje 0,146. |
+
+[Karta ćwiczeń (CSV)](media/1_7_karta_hr_i_log_se.csv). Materiał dydaktyczny; przykłady nie są wynikami rzeczywistych badań ani wskazaniem klinicznym.
+
+**Źródło:** Higgins JPT, Li T, Deeks JJ, red. Choosing effect measures and computing estimates of effect. W: Cochrane Handbook for Systematic Reviews of Interventions. Cochrane; 2024. [Rozdział 6, §§6.3.2 i 6.8.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06).
+
+<a id="logrank-a-nie-mediana"></a>
+
+### 1.7.49.52. Statystyka log-rank może pomóc odtworzyć HR, same mediany nie wystarczą
+
+Dla danych log-rank z jasno określoną grupą badaną (O−E) jest różnicą między liczbą obserwowanych i oczekiwanych zdarzeń w tej grupie, a (V) jej wariancją używaną w teście. Przy zgodnej definicji wynik można przybliżyć jako ln(HR) ≈ (O−E)/V i SE ≈ 1/√V, przy V > 0. Nie zastępuj V liczbą zdarzeń. Nie dziel median czasu między grupami, aby uzyskać HR. Jeśli raport nie wystarcza, oznacz brak i skontaktuj się z autorem badania lub zaplanuj odtwarzanie krzywych z pomocą statystyka; takiego oszacowania nie oznaczaj jako bezpośrednio raportowanego.
+
+| Karta | Sytuacja fikcyjna | Odpowiedź i uzasadnienie |
+|---|---|---|
+| LME1 | Dla A względem B: O−E = −8; V = 25. | ln(HR) ≈ −0,32; SE = 0,20; HR ≈ 0,73. Oznacz odtworzenie z log-rank. |
+| LME2 | Dla A względem B: O−E = 8; V = 25. | ln(HR) ≈ +0,32, SE = 0,20. Ustal znaczenie zdarzenia przed oceną kierunku. |
+| LME3 | Raport podaje mediany 8 i 12 miesięcy, bez statystyki ani krzywych. | Nie wpisuj 8/12 jako HR. Zapisz, że HR i jego SE nie dają się stąd odtworzyć. |
+| LME4 | Podano bezkierunkową wartość p testu log-rank, bez liczby zdarzeń i znaku efektu. | Nie przypisuj znaku ani nie odtwarzaj pary efekt–SE z samego p. |
+| LME5 | Podano O−E = 0 oraz V = 0. | Nie dziel przez zero i nie zapisuj HR = 1. Brak użytecznego oszacowania. |
+| LME6 | Dla tego samego wyniku dostępne są skorygowany Cox i nieskorygowany log-rank. | Nie licz jako dwóch badań. Zapisz różnicę metod i zastosuj zaplanowaną regułę wyboru. |
+
+[Karta ćwiczeń (CSV)](media/1_7_karta_logrank_i_mediana.csv). Materiał dydaktyczny; przykłady nie są wynikami rzeczywistych badań ani wskazaniem klinicznym.
+
+**Źródło:** Higgins JPT, Li T, Deeks JJ, red. Choosing effect measures and computing estimates of effect. W: Cochrane Handbook for Systematic Reviews of Interventions. Cochrane; 2024. [Rozdział 6, §§6.3.2 i 6.8.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06).
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
