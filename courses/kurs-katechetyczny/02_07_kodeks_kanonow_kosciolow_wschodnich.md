@@ -1210,6 +1210,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty (CSV)](assets/02_07_karta_adresata_i_trwania_pism.csv). Porównaj ATP1 i ATP2, a następnie wskaż różnicę między ATP3 a ATP4. Tekst łaciński odczytano 9 XII 2026. Parafraza dydaktyczna dla katolickich Kościołów wschodnich, nie indywidualna decyzja kanoniczna.
 
+<a id="cceo-waznosc-a-rekurs"></a>
+
+### 5.67. Warunek ważności po stronie przyjmującego a dopuszczenie do prezbiteratu
+
+[CCEO, kan. 754–755](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. W prawie katolickich Kościołów wschodnich kan. 754 wskazuje, że święcenia może ważnie przyjąć tylko ochrzczony mężczyzna. To warunek po stronie przyjmującego, nie deklaracja, że inne wymagania zostały spełnione lub że ktoś ma automatyczne prawo do święceń. Kan. 755 odnosi się do diakona podległego biskupowi eparchialnemu albo wyższemu przełożonemu i przeznaczonemu do prezbiteratu. Zabronienie mu przejścia do prezbiteratu wymaga najpoważniejszej przyczyny, nawet jeśli jest ona ukryta, z zachowaniem prawa rekursu zgodnie z prawem.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| WRK1 | Uczestnik czyta kan. 754 i traktuje wymieniony warunek ważności jako pełny wykaz wymaganych kwalifikacji. | Odróżnij warunek dotyczący osoby przyjmującej od innych warunków ważności i przepisów o godziwym dopuszczeniu. Jeden kanon ich nie zastępuje. |
+| WRK2 | Dokumentacja powołuje się wyłącznie na pozytywną opinię formatora, lecz nie wykazuje ustalenia przesłanki wymienionej w kan. 754. | Nie zastępuj sprawdzenia warunku ważności opinią o przygotowaniu. Nie rozstrzygaj w ćwiczeniu sprawy konkretnej osoby. |
+| WRK3 | W scenariuszu własny przełożony rozważa zakaz dopuszczenia diakona przeznaczonego do prezbiteratu. W notatce wskazano wyłącznie wygodę organizacyjną. | Wskaż, że kan. 755 wymaga najpoważniejszej przyczyny. Nie utożsamiaj jej ze zwykłą zmianą planu. |
+| WRK4 | Właściwy przełożony twierdzi, że powołanie się na nieujawnioną przyczynę wyklucza możliwość kwestionowania rozstrzygnięcia. | Kanon dopuszcza przyczynę ukrytą, ale zachowuje prawo rekursu według prawa. Nie przesądzaj treści ani wyniku rekursu. |
+
+**Ćwiczenie:** [karty WRK (CSV)](assets/02_07_karta_waznosci_i_rekursu.csv). Zaznacz, gdzie mowa o warunku ważności, gdzie o podstawie decyzji, a gdzie o możliwości jej zakwestionowania.
+
+<a id="cceo-wolnosc-i-odmowa"></a>
+
+### 5.68. Wolność przyjęcia święceń i wykonywanie przyjętego już stopnia
+
+[CCEO, kan. 756–757](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 756 zabrania zarówno zmuszania do przyjęcia święceń, jak i odciągania od nich osoby zdatnej według prawa. Kan. 757 odróżnia odmowę przyjęcia stopnia wyższego od prawa wykonywania stopnia już przyjętego. Wskazuje wyjątki: przeszkodę kanoniczną albo inną poważną przyczynę ocenioną przez biskupa eparchialnego lub wyższego przełożonego. Nie stosuj tych norm jako oceny stanu konkretnej osoby ani jako reguły dotyczącej innej wspólnoty.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+|---|---|---|
+| WOD1 | Przełożony próbuje wymusić przyjęcie święceń argumentem, że wspólnocie brakuje duchownych. | Potrzeba wspólnoty nie uzasadnia przymusu. Odróżnij rozmowę o rozeznaniu od wywierania nacisku. |
+| WOD2 | Osobę uznaną zgodnie z prawem za zdatną próbuje się odwieść za pomocą nacisku niezwiązanego z oceną jej zdatności. | Kan. 756 obejmuje również odciąganie zdatnej osoby. Nie myl tego zakazu z decyzją opartą na przesłankach kan. 755. |
+| WOD3 | Diakon nie przyjmuje wyższego stopnia. Nie wskazano przeszkody kanonicznej ani innej poważnej przyczyny, a z samej odmowy wywiedziono zakaz posługi. | Sama odmowa nie stanowi podstawy zakazu wykonywania już przyjętego stopnia. To inne pytanie niż dopuszczenie do wyższego. |
+| WOD4 | W fikcyjnym uzasadnieniu wskazano odrębną przeszkodę kanoniczną. Uczestnik uznaje, że po odmowie wyższego stopnia nigdy nie wolno ograniczyć wykonywania posługi. | Kan. 757 przewiduje wyjątki. Ustal odrębną podstawę i właściwość decydenta; scenka nie orzeka o zastosowaniu wyjątku. |
+
+**Ćwiczenie:** [karty WOD (CSV)](assets/02_07_karta_wolnosci_i_odmowy.csv). Porównaj WOD1 i WOD2, a następnie odróżnij samą odmowę w WOD3 od odrębnej przeszkody w WOD4. Tekst łaciński odczytano 9 XII 2026. Parafraza dla celów katechetycznych, nie indywidualna decyzja kanoniczna.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -1220,7 +1250,7 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–753 sprawdzono 9 XII 2026.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2, 724–729 i 733–757 sprawdzono 9 XII 2026.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
