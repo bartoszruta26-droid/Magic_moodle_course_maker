@@ -248,6 +248,44 @@ W fikcyjnych kartach porównaj **HbA1c ≥6,5%** z **glikemią w osoczu na czczo
 
 **Praca z kartą:** [CSV do ćwiczenia](materialy/4_3_karta_zgodnosci_testow_glikemii.csv). Zapisz osobno metodę, próg, tożsamość próbki, potwierdzenie i brakujące informacje. W RG4 wskaż, dlaczego identyczna liczba może oznaczać nowy pomiar lub kopię, a o rozstrzygnięciu decyduje jej pochodzenie. Gdy rozbieżność jest znaczna i się utrzymuje, ADA zaleca zbadanie jej przyczyny. Nie rozstrzygaj w takim przypadku na podstawie samej tabeli ani nie przypisuj rozbieżności pacjentowi. Scenariusze służą nauce czytania raportu według podanego standardu; nie zastępują oceny klinicznej ani zasad obowiązujących w danym systemie opieki.
 
+<a id="hba1c-interferencja-metody"></a>
+
+#### 3.4.2. Wariant hemoglobiny: najpierw ustal metodę oznaczenia
+
+Interferencja analityczna może zależeć od pary: konkretny wariant hemoglobiny i konkretna metoda pomiaru HbA1c. Wyniku dla jednego analizatora nie przenosi się na drugi nawet wtedy, gdy oba raportują w tych samych jednostkach. W tabeli NGSP brak danych o kombinacji nie oznacza potwierdzonego braku interferencji. Przy utrzymującej się znacznej rozbieżności HbA1c i pomiarów glukozy oceń możliwość problemu z każdym z oznaczeń, zamiast zakładać błąd tylko po jednej stronie.
+
+| Karta | Fikcyjna sytuacja | Wniosek w ćwiczeniu |
+| --- | --- | --- |
+| IMH1 | W raporcie podano wariant hemoglobiny, ale brakuje identyfikacji metody HbA1c. | Zapisz, że nie można przypisać konkretnej interferencji. Ustal metodę z laboratorium. |
+| IMH2 | Dwa wyniki pochodzą z różnych metod, a brak interferencji dla danego wariantu potwierdzono tylko dla jednej z nich. | Nie przenoś wyniku sprawdzenia na drugą metodę; porównaj dowody osobno. |
+| IMH3 | W dokumentacji metody nie ma pozycji dla oznaczonego wariantu. | Brak danych nie jest wynikiem negatywnym. Nie oznaczaj metody jako wolnej od interferencji dla tej pary. |
+| IMH4 | Metoda jest standaryzowana, lecz jej dokumentacja wskazuje interferencję przy danym wariancie. | Rozdziel zgodność ze standardem od podatności na interferencję. Nie przyjmuj, że standaryzacja usuwa tę rozbieżność. |
+| IMH5 | HbA1c i wielokrotne wyniki glukozy różnią się znacznie. Nie znamy jakości przygotowania próbek glukozy. | Sprawdź pochodzenie i warunki obu zestawów, nie przypisuj rozbieżności wyłącznie wariantowi hemoglobiny. |
+
+**Praca z kartą:** [CSV IMH](materialy/4_3_karta_interferencji_metody_hba1c.csv). Ćwiczenie dotyczy weryfikacji raportu, nie rozpoznania ani leczenia rzeczywistej osoby.
+
+1. National Glycohemoglobin Standardization Program. [Factors that Interfere with HbA1c Test Results](https://ngsp.org/factors.asp). Odczyt 9 XII 2026.
+2. American Diabetes Association Professional Practice Committee. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S27–S49. [doi:10.2337/dc26-s002](https://doi.org/10.2337/dc26-s002), zalecenia 2.3–2.4. Kontekst amerykańskich wytycznych klinicznych.
+
+<a id="hba1c-obrot-erytrocytow"></a>
+
+#### 3.4.3. Zmiana wieku erytrocytów: problem interpretacji mimo poprawnej metody
+
+Skrócenie przeżycia erytrocytów lub mniejszy średni wiek krwinek może zaniżać HbA1c względem rzeczywistej ekspozycji na glukozę niezależnie od metody oznaczenia. Przykład to hemoliza lub okres odtwarzania krwinek po utracie krwi. Zmiana analizatora nie normalizuje wieku krwinek. Gdy stan kliniczny zmienia relację HbA1c do glikemii, ADA 2026 wskazuje do rozpoznawania cukrzycy kryteria oparte na glukozie w osoczu, nie przeliczanie HbA1c ani zastępowanie jej dowolnym wskaźnikiem monitorowania.
+
+| Karta | Fikcyjna sytuacja | Wniosek w ćwiczeniu |
+| --- | --- | --- |
+| OEH1 | W dokumentacji ćwiczenia potwierdzono skrócone przeżycie erytrocytów. Dwie różne metody dały podobną HbA1c. | Podobieństwo wyników nie wyklucza zaniżenia wynikającego z biologii krwinek. |
+| OEH2 | Metoda nie wykazuje interferencji przy ustalonym wariancie. Jednocześnie potwierdzono hemolizę. | Oddziel dowód o metodzie od ograniczenia interpretacji, którego zmiana metody nie usuwa. |
+| OEH3 | Wynik wykonano po niedawnym krwawieniu, ale daty pobrania i okresu odtwarzania krwinek nie odnotowano. | Uzupełnij chronologię. Nie próbuj obliczać skorygowanej HbA1c. |
+| OEH4 | Przy zmienionej relacji HbA1c do glikemii podano tylko oszacowanie z systemu ciągłego monitorowania glukozy. | Nie zamieniaj wskaźnika monitorowania na kryterium rozpoznania z glukozy w osoczu. |
+| OEH5 | Autor opisu nazywa każdą niedokrwistość dowodem zaniżenia HbA1c. | Nie wyprowadzaj kierunku z samej etykiety. Ustal mechanizm i kontekst wskazane w dokumentacji. |
+
+**Praca z kartą:** [CSV OEH](materialy/4_3_karta_obrotu_erytrocytow_hba1c.csv). Ćwiczenie dotyczy weryfikacji raportu, nie rozpoznania ani leczenia rzeczywistej osoby.
+
+1. National Glycohemoglobin Standardization Program. [Factors that Interfere with HbA1c Test Results](https://ngsp.org/factors.asp). Odczyt 9 XII 2026.
+2. American Diabetes Association Professional Practice Committee. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S27–S49. [doi:10.2337/dc26-s002](https://doi.org/10.2337/dc26-s002), zalecenia 2.3–2.4. Kontekst amerykańskich wytycznych klinicznych.
+
 ### 3.5. Fruktozamina i albumina glikowana
 
 Fruktozamina oznacza łączną pulę glikowanych białek surowicy, a albumina glikowana – odsetek albuminy podlegającej glikacji. Parametry te odzwierciedlają przeciętną ekspozycję na glukozę z krótszego okresu, zwykle około 2–3 tygodni, ponieważ białka osocza mają krótszy czas życia niż erytrocyty.

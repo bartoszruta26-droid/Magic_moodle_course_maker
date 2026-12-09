@@ -1,0 +1,6 @@
+id,sytuacja,decyzja
+"IMH1","W raporcie podano wariant hemoglobiny, ale brakuje identyfikacji metody HbA1c.","Zapisz, że nie można przypisać konkretnej interferencji. Ustal metodę z laboratorium."
+"IMH2","Dwa wyniki pochodzą z różnych metod, a brak interferencji dla danego wariantu potwierdzono tylko dla jednej z nich.","Nie przenoś wyniku sprawdzenia na drugą metodę; porównaj dowody osobno."
+"IMH3","W dokumentacji metody nie ma pozycji dla oznaczonego wariantu.","Brak danych nie jest wynikiem negatywnym. Nie oznaczaj metody jako wolnej od interferencji dla tej pary."
+"IMH4","Metoda jest standaryzowana, lecz jej dokumentacja wskazuje interferencję przy danym wariancie.","Rozdziel zgodność ze standardem od podatności na interferencję. Nie przyjmuj, że standaryzacja usuwa tę rozbieżność."
+"IMH5","HbA1c i wielokrotne wyniki glukozy różnią się znacznie. Nie znamy jakości przygotowania próbek glukozy.","Sprawdź pochodzenie i warunki obu zestawów, nie przypisuj rozbieżności wyłącznie wariantowi hemoglobiny."
