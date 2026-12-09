@@ -230,6 +230,22 @@ Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) be
 
 **Ćwiczenie:** [karta KPH (CSV)](materialy/4_5_karta_zaburzenia_oddychania_helu.csv) i [pytania GIFT](question-bank/4_5.gift). W KPH1 i KPH2 wskaż, który element zmienia klasyfikację mimo tego samego objawu w trakcie próby. W KPH5 zapisz informację brakującą, a nie pozornie prawidłowy wynik. Odczyt źródła: 9 XII 2026. Ćwiczenie dotyczy fikcyjnej dokumentacji, nie daje podstaw do rozpoznania ani prowadzenia badania.
 
+<a id="frc-mbw-kaszel-i-gaz-znacznikowy"></a>
+
+### 2.14. Wielooddechowe wypłukiwanie gazu: moment kaszlu i przebieg znacznika
+
+[Tabela 5 standardu ERS/ATS z 2023 r.](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=19) rozróżnia pierwszy oddech wypłukiwania od kolejnych. Kaszel, westchnienie lub wstrzymanie oddechu w pierwszym oddechu stanowią powód odrzucenia. W dalszej fazie takie zdarzenie bez wzrostu końcowowydechowego stężenia znacznika może pozostawić próbę użyteczną z ostrożnością, jeżeli nie występuje inne kryterium odrzucenia. Jeśli stężenie wzrosło w związku z zakłóceniem, próbę odrzuca się. Kryterium końca ocenia się oddzielnie: chodzi o trzy kolejne oddechy objętości oddechowej poniżej stężenia docelowego. Nie przenoś tu reguły dla rozcieńczenia helu z §2.13.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+|---|---|---|
+| KMZ1 | Kaszel wystąpił w pierwszym oddechu fazy wypłukiwania. Nie widać wzrostu stężenia znacznika. | Odrzuć manewr: tabela 5 osobno wymienia kaszel w pierwszym oddechu. |
+| KMZ2 | Kaszel wystąpił później; stężenie końcowowydechowe znacznika nie wzrosło, pozostałe warunki spełniono. | Manewr może być użyteczny z ostrożnością. Nie jest w pełni akceptowalny. |
+| KMZ3 | Po późnym kaszlu stężenie końcowowydechowe znacznika wzrosło. | Odrzuć manewr. Zanotuj wzrost w związku z zakłóceniem i nie wnioskuj z niego o rozpoznaniu choroby. |
+| KMZ4 | Przy późnym kaszlu nie pokazano przebiegu znacznika po zdarzeniu. | Brak zapisu nie jest dowodem braku wzrostu. Oznacz brak podstawy do klasyfikacji tej cechy. |
+| KMZ5 | W późnej części próby odnotowano westchnienie bez wzrostu znacznika, ale nie było trzech kolejnych oddechów poniżej stężenia docelowego. | Nie uznawaj próby za użyteczną: kryterium końca próby nie zostało spełnione. |
+
+**Ćwiczenie:** [karta KMZ (CSV)](materialy/4_5_karta_kaszlu_i_znacznika_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). W KMZ1 i KMZ2 wskaż, dlaczego identyczna informacja o braku wzrostu może prowadzić do innej oceny użyteczności. W KMZ4 odróżnij wynik nieznany od potwierdzonego braku wzrostu. Odczyt źródła: 9 XII 2026. Materiał dotyczy fikcyjnych zapisów, nie samodzielnego prowadzenia badania.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.

@@ -1,0 +1,6 @@
+id,sytuacja,klucz
+"KMZ1","Kaszel wystąpił w pierwszym oddechu fazy wypłukiwania. Nie widać wzrostu stężenia znacznika.","Odrzuć manewr: tabela 5 osobno wymienia kaszel w pierwszym oddechu."
+"KMZ2","Kaszel wystąpił później; stężenie końcowowydechowe znacznika nie wzrosło, pozostałe warunki spełniono.","Manewr może być użyteczny z ostrożnością. Nie jest w pełni akceptowalny."
+"KMZ3","Po późnym kaszlu stężenie końcowowydechowe znacznika wzrosło.","Odrzuć manewr. Zanotuj wzrost w związku z zakłóceniem i nie wnioskuj z niego o rozpoznaniu choroby."
+"KMZ4","Przy późnym kaszlu nie pokazano przebiegu znacznika po zdarzeniu.","Brak zapisu nie jest dowodem braku wzrostu. Oznacz brak podstawy do klasyfikacji tej cechy."
+"KMZ5","W późnej części próby odnotowano westchnienie bez wzrostu znacznika, ale nie było trzech kolejnych oddechów poniżej stężenia docelowego.","Nie uznawaj próby za użyteczną: kryterium końca próby nie zostało spełnione."

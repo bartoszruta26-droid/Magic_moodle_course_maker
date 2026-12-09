@@ -185,3 +185,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Zachować jako w pełni akceptowalny.#Stwierdzony przeciek wyklucza tę ocenę.
 ~Zachować z ostrożnością tylko dlatego, że odcinek jest płaski.#Użyteczność przy kaszlu zakłada brak przecieku oraz spełnienie pozostałych kryteriów.
 }
+
+::PUL45_KMZ1:: W pierwszym oddechu fazy wypłukiwania gazu wystąpił kaszel. Nie ma wzrostu stężenia znacznika. Co wynika z tabeli 5? {
+=Manewr należy odrzucić ze względu na kaszel w pierwszym oddechu.#Reguła dla późniejszej fazy nie ma zastosowania.
+~Manewr jest w pełni akceptowalny dzięki brakowi wzrostu.#Brak wzrostu nie usuwa kryterium dotyczącego pierwszego oddechu.
+~Można użyć wyniku z ostrożnością według reguły dla późniejszego kaszlu.#Moment kaszlu zmienia klasyfikację.
+}
+
+::PUL45_KMZ2:: Po późnym kaszlu w MBW odnotowano wzrost końcowowydechowego stężenia znacznika. Co wynika z tabeli 5? {
+=Manewr należy odrzucić.#Wzrost znacznika po zakłóceniu wyklucza zastosowanie reguły dla późnego kaszlu bez wzrostu.
+~Wynik jest użyteczny niezależnie od przebiegu stężenia.#Zmiana końcowowydechowego stężenia jest kryterium oceny.
+~Stężenie dowodzi rozpoznania choroby na podstawie tej próby.#To informacja o jakości manewru, nie samodzielne rozpoznanie.
+}
