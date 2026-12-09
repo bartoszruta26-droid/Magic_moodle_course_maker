@@ -17,6 +17,7 @@ from .activity_urls import normalize_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
 from .gift import LEGACY_MED10_COURSE
 from .io_utils import atomic_write_text
+from .glossary_options import glossary_issue
 from .models import Activity, Course, Section
 from .quiz_options import EMPTY, INVALID, quiz_bank_issue
 
@@ -127,47 +128,9 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
         if not valid_assignment_intro(intro):
             raise ValueError(f"Zadanie {activity.ref!r}: intro musi być tekstem do 100 000 znaków.")
     elif activity.kind == "glossary":
-        entries = activity.resource.get("entries")
-        if not isinstance(entries, list) or not entries:
-            raise ValueError(f"Słownik {activity.ref!r}: brak listy haseł.")
-        # Match the publish planner. Never truncate a dictionary to fit.
-        if len(entries) > 500:
-            raise ValueError(f"Słownik {activity.ref!r}: przekroczono limit 500 haseł.")
-        seen_terms: set[str] = set()
-        seen_source_ids: set[str] = set()
-        for index, entry in enumerate(entries, start=1):
-            if not isinstance(entry, dict) or any(
-                not isinstance(entry.get(key), str) or not entry[key].strip()
-                for key in ("term", "definition")
-            ):
-                raise ValueError(f"Słownik {activity.ref!r}: niepełne hasło nr {index}.")
-            if len(entry["term"].strip()) > 255:
-                raise ValueError(f"Słownik {activity.ref!r}: nazwa hasła nr {index} przekracza 255 znaków.")
-            entry_format = entry.get("format", "html")
-            if not isinstance(entry_format, str) or entry_format not in ("html", "markdown", "plain"):
-                raise ValueError(
-                    f"Słownik {activity.ref!r}: format hasła nr {index} musi być html, markdown lub plain."
-                )
-            # Verify the same identity as the publish planner, but preserve
-            # original terms and identifier fields in the portable manifest.
-            term_key = entry["term"].strip().casefold()
-            if term_key in seen_terms:
-                raise ValueError(f"Słownik {activity.ref!r}: powtórzone hasło nr {index}.")
-            seen_terms.add(term_key)
-            explicit_id = entry.get("source_id", entry.get("id"))
-            if explicit_id is None:
-                source_key = "term-" + hashlib.sha256(term_key.encode("utf-8")).hexdigest()[:32]
-            else:
-                source_key = explicit_id.strip() if isinstance(explicit_id, str) else ""
-                if (not 1 <= len(source_key) <= 100
-                        or not all(ch.isascii() and (ch.isalnum() or ch in "._-") for ch in source_key)):
-                    raise ValueError(
-                        f"Słownik {activity.ref!r}: source_id hasła nr {index} musi mieć 1–100 "
-                        "znaków ASCII (litery, cyfry, kropki, myślniki lub podkreślenia)."
-                    )
-            if source_key in seen_source_ids:
-                raise ValueError(f"Słownik {activity.ref!r}: powtórzony source_id hasła nr {index}.")
-            seen_source_ids.add(source_key)
+        issue = glossary_issue(activity.resource.get("entries"))
+        if issue is not None:
+            raise ValueError(f"Słownik {activity.ref!r}: {issue[1]}")
     elif activity.kind == "url":
         url = (activity.resource.get("externalurl") or activity.resource.get("url")
                or activity.config.get("externalurl") or activity.config.get("url"))

@@ -9,6 +9,7 @@ import yaml
 from .activity_intro import valid_assignment_intro
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
 from .gift import LEGACY_MED10_COURSE
+from .glossary_options import glossary_issue
 from .models import Course
 from .quiz_options import EMPTY, INVALID, quiz_bank_issue
 
@@ -150,18 +151,10 @@ def validate_course(course: Course) -> ValidationReport:
                                "Instrukcja zadania musi być tekstem do 100 000 znaków.")
 
             elif activity.kind == "glossary":
-                entries = activity.resource.get("entries")
-                if not isinstance(entries, list) or not entries:
-                    report.add("error", "GLOSSARY_ENTRIES_MISSING", target,
-                               "Słownik musi zawierać niepustą listę entries.")
-                else:
-                    for index, entry in enumerate(entries):
-                        if not isinstance(entry, dict) or not all(
-                            isinstance(entry.get(key), str) and entry[key].strip()
-                            for key in ("term", "definition")
-                        ):
-                            report.add("error", "GLOSSARY_ENTRY_INVALID", target,
-                                       f"Niepoprawny wpis słownika nr {index + 1}; wymagane są term i definition.")
+                issue = glossary_issue(activity.resource.get("entries"))
+                if issue is not None:
+                    code, message = issue
+                    report.add("error", code, target, f"Słownik {activity.ref!r}: {message}")
 
             elif activity.kind == "quiz":
                 if not activity.resource:

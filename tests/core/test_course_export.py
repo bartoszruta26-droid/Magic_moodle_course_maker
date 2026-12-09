@@ -246,7 +246,7 @@ def _source_with_file_activity(root: Path, kind: str) -> Path:
     (root / "course.yaml").write_text(
         "course:\n  full_name: Przykładowy kurs\n  short_name: FIXTURE\n", encoding="utf-8"
     )
-    ref = {"book": "book", "quiz": "quiz", "file": "attachment.bin", "assignment": "assignment"}[kind]
+    ref = {"book": "book", "quiz": "quiz", "file": "attachment.bin", "assignment": "assignment", "glossary": "glossary"}[kind]
     (section / "section.yaml").write_text(
         f"id: s1\nname: Sekcja\nmodules:\n  - type: {kind}\n    ref: {ref}\n    name: Próbna aktywność\n",
         encoding="utf-8",
@@ -2072,3 +2072,48 @@ def test_assignment_validation_matches_export_for_effective_instructions(tmp_pat
         with pytest.raises(ValueError, match=message):
             export_course_json(candidate, output)
         assert output.read_bytes() == previous
+
+
+def test_glossary_validation_matches_portable_export_preflight(tmp_path):
+    import hashlib
+
+    import pytest
+    import yaml
+    from magic_moodle.validation import validate_course
+
+    root = tmp_path / "synthetic"
+    glossary = _source_with_file_activity(root, "glossary")
+    glossary.mkdir()
+    manifest = tmp_path / "manifest.json"
+    first = {"term": "  ŁÓDŹ ", "definition": "Przykład", "format": "plain"}
+    second = {"term": "Most", "definition": "Drugi wpis", "id": " stary-2 "}
+
+    def load(entries):
+        (glossary / "glossary.yaml").write_text(
+            yaml.safe_dump({"glossary": {"entries": entries}}, allow_unicode=True), encoding="utf-8"
+        )
+        return load_course(root)
+
+    good = load([first, second])
+    assert validate_course(good).ok
+    previous = export_course_json(good, manifest).read_bytes()
+    assert json.loads(previous)["sections"][0]["activities"][0]["resource"]["entries"] == [first, second]
+
+    implicit = "term-" + hashlib.sha256("łódź".encode()).hexdigest()[:32]
+    for entries, expected in (
+        ([], "GLOSSARY_ENTRIES_MISSING"),
+        ([first] * 501, "GLOSSARY_ENTRY_COUNT_INVALID"),
+        ([first, {**second, "definition": ""}], "GLOSSARY_ENTRY_INVALID"),
+        ([first, {**second, "term": "x" * 256}], "GLOSSARY_TERM_TOO_LONG"),
+        ([first, {**second, "format": "unknown"}], "GLOSSARY_ENTRY_FORMAT_INVALID"),
+        ([first, {**second, "term": "łódź"}], "GLOSSARY_TERM_DUPLICATE"),
+        ([first, {**second, "source_id": "id ze spacją"}], "GLOSSARY_SOURCE_ID_INVALID"),
+        ([first, {**second, "source_id": implicit}], "GLOSSARY_SOURCE_ID_DUPLICATE"),
+    ):
+        candidate = load(entries)
+        errors = validate_course(candidate).errors
+        assert [x.code for x in errors] == [expected]
+        with pytest.raises(ValueError) as exc:
+            export_course_json(candidate, manifest)
+        assert any(str(exc.value).endswith(x.message) for x in errors)
+        assert manifest.read_bytes() == previous
