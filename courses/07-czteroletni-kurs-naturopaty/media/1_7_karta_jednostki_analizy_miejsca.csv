@@ -1,0 +1,7 @@
+id,sytuacja,klucz
+"JAM1","Losowano 48 osób. Oboje oczu każdej osoby otrzymało to samo przypisanie; raport liczy 96 obserwacji.","Zapisz 48 osób i 96 obserwacji oddzielnie. Oczu jednej osoby nie traktuj jako niezależnych jednostek."
+"JAM2","U każdej z 30 osób losowano, która strona jamy ustnej otrzyma wariant A, a która B.","Porównanie odbywa się w obrębie osoby. Sprawdź sposób uwzględnienia par; nie wpisuj 30 + 30 niezależnych osób."
+"JAM3","Tabela podaje wyłącznie wyniki dla 60 miejsc po stronie A i 60 po stronie B. Nie opisuje losowania.","Liczba miejsc nie pozwala ustalić schematu. Sprawdź protokół lub poproś o opis przydziału i powiązań."
+"JAM4","Przy jednakowym przypisaniu obu oczu model uwzględnia grupowanie w obrębie osoby i podaje oszacowanie oraz SE.","Jeśli miara odpowiada pytaniu przeglądu, rozważ użycie zweryfikowanego oszacowania i SE. Nie koryguj grupowania ponownie."
+"JAM5","W 36-osobowym badaniu porównywano dwie strony ciała, ale u sześciu osób brakuje pomiaru jednej strony.","Zostało 30 kompletnych par. Sprawdź sposób analizy braków; 66 dostępnych pomiarów nie daje 66 niezależnych osób."
+"JAM6","Raport opisuje efekt przypisania wariantu na wynik pojedynczego miejsca; przegląd dotyczy osób z co najmniej jednym zdarzeniem.","To różne wyniki. Bez odpowiednich danych na poziomie osoby nie zamieniaj jednego na drugi przez podmianę mianownika."

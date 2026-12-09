@@ -1796,6 +1796,32 @@ Dla wyników E i C tych samych uczestników rozpisz wariancję różnicy: `SD(E 
 
 1. Higgins JPT, Eldridge S, Li T. Including variants on randomized trials. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5.1. Cochrane. [§23.2.7.3 i tabela 23.2.b](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23). Odczyt 9 XII 2026.
 
+<a id="jednostka-analizy-miejsca"></a>
+
+### 1.7.49.40. Kilka miejsc pomiaru u jednej osoby: grupowanie czy parowanie?
+
+**Cel:** rozdzielić jednostkę losowania, jednostkę pomiaru i jednostkę analizy oraz sprawdzić, czy wynik odpowiada pytaniu przeglądu.
+
+| Schemat przydziału | Co trzeba zachować w analizie |
+| --- | --- |
+| Jedno przypisanie dla osoby; to samo przypisanie we wszystkich badanych miejscach | Obserwacje z różnych miejsc tej samej osoby tworzą grupę. Pominięcie dodatniej zależności może zawęzić przedział i zawyżyć wagę badania. |
+| Różne przypisania w miejscach tej samej osoby | Wyniki są sparowane przez uczestnika. W prostym porównaniu przy dodatniej zależności zignorowanie par może poszerzyć przedział i zaniżyć wagę badania. |
+
+Nie rozstrzygaj projektu na podstawie samego słowa „miejsce” lub liczby w tabeli. Do arkusza ekstrakcji wpisz sposób przydziału, liczbę osób i miejsc, definicję wyniku oraz sposób obliczenia niepewności. Uwzględnienie zależności nie zamienia wyniku na poziomie miejsca w wynik na poziomie osoby.
+
+| ID | Sytuacja fikcyjna | Klucz |
+| --- | --- | --- |
+| JAM1 | Losowano 48 osób. Oboje oczu każdej osoby otrzymało to samo przypisanie; raport liczy 96 obserwacji. | Zapisz 48 osób i 96 obserwacji oddzielnie. Oczu jednej osoby nie traktuj jako niezależnych jednostek. |
+| JAM2 | U każdej z 30 osób losowano, która strona jamy ustnej otrzyma wariant A, a która B. | Porównanie odbywa się w obrębie osoby. Sprawdź sposób uwzględnienia par; nie wpisuj 30 + 30 niezależnych osób. |
+| JAM3 | Tabela podaje wyłącznie wyniki dla 60 miejsc po stronie A i 60 po stronie B. Nie opisuje losowania. | Liczba miejsc nie pozwala ustalić schematu. Sprawdź protokół lub poproś o opis przydziału i powiązań. |
+| JAM4 | Przy jednakowym przypisaniu obu oczu model uwzględnia grupowanie w obrębie osoby i podaje oszacowanie oraz SE. | Jeśli miara odpowiada pytaniu przeglądu, rozważ użycie zweryfikowanego oszacowania i SE. Nie koryguj grupowania ponownie. |
+| JAM5 | W 36-osobowym badaniu porównywano dwie strony ciała, ale u sześciu osób brakuje pomiaru jednej strony. | Zostało 30 kompletnych par. Sprawdź sposób analizy braków; 66 dostępnych pomiarów nie daje 66 niezależnych osób. |
+| JAM6 | Raport opisuje efekt przypisania wariantu na wynik pojedynczego miejsca; przegląd dotyczy osób z co najmniej jednym zdarzeniem. | To różne wyniki. Bez odpowiednich danych na poziomie osoby nie zamieniaj jednego na drugi przez podmianę mianownika. |
+
+**Praca własna:** [karta JAM (CSV)](media/1_7_karta_jednostki_analizy_miejsca.csv). Dla JAM1 i JAM2 odnotuj osobno jednostkę przydziału i pomiaru. W JAM3 opisz brak informacji zamiast przypisywać schemat domyślnie. Ćwiczenie nie dotyczy wyboru interwencji.
+
+1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5.1. Cochrane. [§6.2.1, §6.2.7–8 i §6.3](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
