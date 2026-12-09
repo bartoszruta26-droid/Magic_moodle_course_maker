@@ -723,6 +723,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Jednostki zmiany i progu LSC w DXA](5_8_badania_densytometryczne_dxa_dexa.md#1254-jednostki-zmiany-i-progu-lsc) · [karta CSV](assets/5_8_karta_jednostek_lsc.csv)
 - [BMD i TBS: inne zasady odczytu](5_8_badania_densytometryczne_dxa_dexa.md#1051-bmd-i-tbs-inne-zasady-odczytu-tego-samego-obrazu) · [karta CSV](assets/5_8_karta_bmd_i_tbs.csv)
 - [Fantom kontrolny a ocena precyzji pomiaru u osób](5_8_badania_densytometryczne_dxa_dexa.md#152-fantom-kontrolny-a-ocena-precyzji-pomiaru-u-osób) · [karta CSV](assets/5_8_karta_fantomu_i_precyzji.csv)
+- [Kontrola fantomu po serwisie](5_8_badania_densytometryczne_dxa_dexa.md#dxa-kontrola-po-serwisie) · [karta KDS (CSV)](assets/5_8_karta_kontroli_dxa_po_serwisie.csv)
 - [Porównanie badań VFA](5_8_badania_densytometryczne_dxa_dexa.md#942-vfa-przy-kontroli-nowo-opisane-nie-zawsze-jest-nowe) · [karta CSV](materialy/5_8_karta_porownania_vfa.csv)
 - [Cel dalszego obrazowania po VFA](5_8_badania_densytometryczne_dxa_dexa.md#vfa-cel-dalszego-obrazowania) · [karta CSV](materialy/5_8_karta_celu_dalszego_obrazowania.csv)
 - [Pediatryczna VFA i cel dodatkowego obrazowania](5_8_badania_densytometryczne_dxa_dexa.md#vfa-pediatryczna-decyzja-obrazowa) · [karta CSV](materialy/5_8_karta_pediatrycznej_vfa.csv)

@@ -1,0 +1,6 @@
+"id","sytuacja","klucz"
+"KDS1","Protokół producenta nie określa cyklu skanów fantomu, a dziennik zawiera wyłącznie comiesięczne kontrole.","Dla takiej sytuacji ISCD zaleca skany okresowe co najmniej raz w tygodniu. Zapis miesięczny nie potwierdza realizacji tego zalecenia."
+"KDS2","Po serwisie zapisano godzinę i nazwę naprawionej części, ale nie odnotowano sprawdzenia średniej BMD fantomu.","Zapis serwisowy potwierdza czynność techniczną, nie wynik kontroli po serwisie. Poproś o odrębny zapis weryfikacji."
+"KDS3","Wykres kontroli wykazuje długotrwały trend. Ostatni pomiar nie przekroczył zapisanego progu interwencji.","Pokaż przebieg i wynik w odniesieniu do lokalnych progów. Jedna próbka nie zastępuje przeglądu trendu ani nie uzasadnia wniosku o przyczynie."
+"KDS4","W ćwiczeniu wynik fantomu przekroczył ustalony próg wezwania serwisu, ale rubryka działań korygujących jest pusta.","Odnotuj przekroczenie i brak dowodu działania zgodnie z procedurą pracowni. Nie dopisuj wykonania serwisu i nie interpretuj wyniku fantomu jako wyniku pacjenta."
+"KDS5","Pracownia wykazała prawidłowy odczyt fantomu po serwisie. Do porównania podano jednak starszy wynik z innego aparatu.","Sprawdzenie po serwisie tego aparatu nie potwierdza samo z siebie zgodności obu aparatów. Do takiego porównania potrzebna jest osobna podstawa i właściwy LSC."

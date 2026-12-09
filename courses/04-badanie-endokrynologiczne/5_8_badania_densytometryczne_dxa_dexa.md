@@ -1102,6 +1102,22 @@ Są to wartości referencyjne ISCD do oceny jakości, a nie uniwersalne parametr
 **Ćwiczenie:** uzupełnij [kartę fantomu i precyzji (CSV)](assets/5_8_karta_fantomu_i_precyzji.csv). Zapisz osobno identyfikator aparatu, lokalizację pomiaru, udokumentowaną kontrolę i informację potrzebną do porównania. Nie wyznaczaj LSC z pojedynczego badania ani nie rozstrzygaj na podstawie tych kart o leczeniu.
 
 
+<a id="dxa-kontrola-po-serwisie"></a>
+
+### 15.3. Kontrola fantomu po serwisie: dowód, nie sam wpis o naprawie
+
+[ISCD, stanowiska dla dorosłych z 2023 r., „Phantom Scanning and Calibration”](https://iscd.org/official-positions-2023/) rozdziela konserwację aparatu według zaleceń producenta, okresowe sprawdzanie fantomu, przegląd przebiegu pomiarów i odrębną weryfikację średniej BMD fantomu po serwisie. Zalecenie skanowania fantomu co najmniej raz w tygodniu podano dla sytuacji, w której protokół producenta tego nie określa. Program kontroli obejmuje również ustalenie i stosowanie progów działania oraz prowadzenie dziennika serwisu. Poniżej uczymy się odczytywać dokumentację, nie wyznaczać uniwersalny próg interwencji.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+|---|---|---|
+| KDS1 | Protokół producenta nie określa cyklu skanów fantomu, a dziennik zawiera wyłącznie comiesięczne kontrole. | Dla takiej sytuacji ISCD zaleca skany okresowe co najmniej raz w tygodniu. Zapis miesięczny nie potwierdza realizacji tego zalecenia. |
+| KDS2 | Po serwisie zapisano godzinę i nazwę naprawionej części, ale nie odnotowano sprawdzenia średniej BMD fantomu. | Zapis serwisowy potwierdza czynność techniczną, nie wynik kontroli po serwisie. Poproś o odrębny zapis weryfikacji. |
+| KDS3 | Wykres kontroli wykazuje długotrwały trend. Ostatni pomiar nie przekroczył zapisanego progu interwencji. | Pokaż przebieg i wynik w odniesieniu do lokalnych progów. Jedna próbka nie zastępuje przeglądu trendu ani nie uzasadnia wniosku o przyczynie. |
+| KDS4 | W ćwiczeniu wynik fantomu przekroczył ustalony próg wezwania serwisu, ale rubryka działań korygujących jest pusta. | Odnotuj przekroczenie i brak dowodu działania zgodnie z procedurą pracowni. Nie dopisuj wykonania serwisu i nie interpretuj wyniku fantomu jako wyniku pacjenta. |
+| KDS5 | Pracownia wykazała prawidłowy odczyt fantomu po serwisie. Do porównania podano jednak starszy wynik z innego aparatu. | Sprawdzenie po serwisie tego aparatu nie potwierdza samo z siebie zgodności obu aparatów. Do takiego porównania potrzebna jest osobna podstawa i właściwy LSC. |
+
+**Ćwiczenie:** [karta KDS (CSV)](assets/5_8_karta_kontroli_dxa_po_serwisie.csv). Dla KDS2 rozdziel potwierdzony serwis od niewykazanej kontroli średniej BMD fantomu. W KDS5 nazwij brakujący dowód porównywalności, nie szacując zmiany wyniku. Stanowiska ISCD odczytano 9 XII 2026. Są standardem zawodowym; nie zastępują zaleceń producenta, przepisów ani procedury miejscowej pracowni. Dane są fikcyjne, bez rozstrzygania o badaniu lub leczeniu konkretnej osoby.
+
 ---
 
 ## 16. Interpretacja wyniku – praktyczny algorytm
