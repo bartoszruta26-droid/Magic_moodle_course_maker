@@ -1,0 +1,6 @@
+"id","sytuacja","klucz"
+"SFV1","Wiek 45 lat. SVC 3,85 l; FVC 4,00 l z tej samej sesji. Spirometria powiązana, pozostałe wymagania dla próby spełnione.","Różnica 150 ml mieści się na granicy kryterium akceptowalności. To ocena spirometrii użytej do wyliczenia objętości, nie rozpoznanie."
+"SFV2","Wiek 45 lat. SVC 3,80 l; FVC 4,00 l. W pozostałych danych nie wskazano kryterium odrzucenia.","Różnica 200 ml nie spełnia progu 150 ml, ale mieści się w granicy użyteczności 250 ml. Interpretuj technicznie z ostrożnością."
+"SFV3","Wiek 45 lat. SVC 3,75 l; FVC 4,00 l; wartości w ćwiczeniu niezaokrąglone.","Różnica równa 250 ml jest na granicy użyteczności, nie powyżej granicy odrzucenia. Nadal sprawdź inne warunki."
+"SFV4","Wiek 45 lat. SVC 3,749 l; FVC 4,000 l, wartości niezaokrąglone.","Różnica 251 ml przekracza granicę użyteczności. Nie zaokrąglaj liczb tak, żeby próba osiągnęła próg 250 ml."
+"SFV5","Nie wykonano spirometrii natężonej w tej sesji. Udokumentowano tylko dwie pojemności życiowe spełniające kryteria pojedynczego manewru.","Nie podstawiaj największej z dwóch jako zamiennika w tej tabeli. Sprostowanie przewiduje co najmniej trzy kwalifikujące się pomiary i wybór największego."

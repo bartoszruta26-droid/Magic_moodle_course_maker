@@ -125,3 +125,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Zaakceptuj ją na podstawie samej częstości.#Częstość jest tylko jednym warunkiem.
 ~Użyj jej zawsze z ostrożnością.#Brak prostych odcinków nie należy do tej kategorii.
 }
+
+::PUL45_SFV1::U osoby powyżej 6 lat różnica FVC minus SVC wynosi dokładnie 250 ml. Inne warunki nie wymuszają odrzucenia. Co wynika z poprawionej tabeli 3 ERS i ATS? {
+=To granica użyteczności z ostrożnością, nie granica akceptowalnej spirometrii.#Tak. W tym wieku kryterium akceptowalności używa mniejszej różnicy.
+~Każda różnica równa 250 ml wymusza odrzucenie.#Tabela odrzuca z tego powodu przy różnicy większej niż 250 ml.
+~Wynik potwierdza obturację.#To kryterium jakości, nie progu rozpoznania.
+}
+
+::PUL45_SFV2::W tej sesji nie wykonano spirometrii natężonej. Są dwie pojemności życiowe spełniające wymagania pojedynczego manewru. Co z regułą zamiennika FVC z tabeli 3? {
+=Dwa kwalifikujące się pomiary nie spełniają warunku co najmniej trzech.#Tak. Sam wybór największej wartości nie zastępuje wymaganego minimum.
+~Wystarczy największy pomiar niezależnie od liczby manewrów.#Liczba kwalifikujących się pomiarów należy do kryterium.
+~Należy zastosować średnią dwóch wartości jako FVC.#To nie jest metoda przewidziana w sprostowaniu.
+}

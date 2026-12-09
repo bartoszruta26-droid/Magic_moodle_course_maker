@@ -150,6 +150,22 @@ Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) be
 
 **Ćwiczenie:** [karta KZF (CSV)](materialy/4_5_karta_ksztaltu_zapisu_frc.csv) i [bank GIFT](question-bank/4_5.gift). Porównaj KZF1 i KZF2: proste nie zawsze się pokrywają. Dla KZF5 napisz jedno pytanie do pracowni o brakujący opis. Źródło odczytano 9 XII 2026. Ćwiczenie nie zastępuje instrukcji urządzenia ani oceny osoby uprawnionej do badania.
 
+<a id="frc-roznica-svc-fvc"></a>
+
+### 2.9. Różnica SVC i FVC: granica akceptowalności a granica użyteczności
+
+**Cel:** przeczytać poprawioną tabelę jakości spirometrii stosowanej do wyliczania objętości zalegającej (RV) i całkowitej pojemności płuc (TLC) po pomiarze FRC. W [oficjalnym sprostowaniu tabeli 3 ERS/ATS z 2023 r.](https://doi.org/10.1183/13993003.51519-2022) [3] dla wieku powyżej 6 lat SVC może być niższa od FVC najwyżej o 150 ml w kryterium akceptowalnej spirometrii powiązanej. Jeżeli nie spełnia tego progu, ale różnica nie przekracza 250 ml, to kryterium może dać kategorię użyteczną z ostrożnością, o ile nie ma przesłanki odrzucenia. Różnica ponad 250 ml w tej grupie wieku jest przesłanką odrzucenia. Dla wieku do 6 lat obowiązują inne progi opisane w sprostowaniu. Nie jest to kryterium rozpoznania obturacji ani samodzielna ocena całej sesji.
+
+| ID | Fikcyjna sytuacja | Klucz techniczny |
+|---|---|---|
+| SFV1 | Wiek 45 lat. SVC 3,85 l; FVC 4,00 l z tej samej sesji. Spirometria powiązana, pozostałe wymagania dla próby spełnione. | Różnica 150 ml mieści się na granicy kryterium akceptowalności. To ocena spirometrii użytej do wyliczenia objętości, nie rozpoznanie. |
+| SFV2 | Wiek 45 lat. SVC 3,80 l; FVC 4,00 l. W pozostałych danych nie wskazano kryterium odrzucenia. | Różnica 200 ml nie spełnia progu 150 ml, ale mieści się w granicy użyteczności 250 ml. Interpretuj technicznie z ostrożnością. |
+| SFV3 | Wiek 45 lat. SVC 3,75 l; FVC 4,00 l; wartości w ćwiczeniu niezaokrąglone. | Różnica równa 250 ml jest na granicy użyteczności, nie powyżej granicy odrzucenia. Nadal sprawdź inne warunki. |
+| SFV4 | Wiek 45 lat. SVC 3,749 l; FVC 4,000 l, wartości niezaokrąglone. | Różnica 251 ml przekracza granicę użyteczności. Nie zaokrąglaj liczb tak, żeby próba osiągnęła próg 250 ml. |
+| SFV5 | Nie wykonano spirometrii natężonej w tej sesji. Udokumentowano tylko dwie pojemności życiowe spełniające kryteria pojedynczego manewru. | Nie podstawiaj największej z dwóch jako zamiennika w tej tabeli. Sprostowanie przewiduje co najmniej trzy kwalifikujące się pomiary i wybór największego. |
+
+**Ćwiczenie:** [karta SFV (CSV)](materialy/4_5_karta_svc_fvc.csv) i [bank GIFT](question-bank/4_5.gift). Przelicz litry na mililitry w SFV1–SFV4, a w SFV5 odróżnij liczbę prób od liczby kwalifikujących się pomiarów. Źródło odczytano 9 XII 2026. Przykłady nie zastępują oceny pracowni.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.
