@@ -1570,6 +1570,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty DKW (CSV)](assets/02_07_karta_dyspensa_kompetencja.csv). Wskaż właściwą normę i brakujący dowód. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
 
+<a id="cceo-dyspensa-niebezpieczenstwo-i-zwloka"></a>
+
+### 5.91. Niebezpieczeństwo śmierci a poważna szkoda wynikająca ze zwłoki
+
+[CCEO, kan. 796–797](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. W naglącym niebezpieczeństwie śmierci kan. 796 §1 przewiduje dla hierarchy miejsca kompetencję do dyspensowania wskazanych osób od przepisanej formy i przeszkód prawa kościelnego, z wyjątkiem przeszkody święceń kapłańskich. §2 określa zastępcze uprawnienia wskazanych duchownych wyłącznie przy niemożności zwrócenia się do hierarchy; kompetencja spowiednika dotyczy przeszkody tajnej i forum wewnętrznego. Osobny przypadek z kan. 797 to ujawnienie przeszkody po dopełnieniu przygotowań, gdy zwłoka do uzyskania dyspensy niesie prawdopodobne niebezpieczeństwo poważnego zła. W tym trybie inne są wyłączenia (kan. 795 §1 nr 1 i 2), a osoby z kan. 796 §2 mogą działać w sprawie tajnej przy spełnieniu określonych tam warunków. §2 kan. 797 obejmuje także uważnienie, jeżeli istnieje takie samo niebezpieczeństwo zwłoki i brak czasu na zwrócenie się do kompetentnej władzy.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| DWN1 | Opisano naglące niebezpieczeństwo śmierci i przeszkodę święceń kapłańskich. | Wskaż wyjątek w kan. 796 §1. Nagłość nie znosi tego wyłączenia. |
+| DWN2 | Jest naglące niebezpieczeństwo, ale hierarcha miejsca może zostać osiągnięty w sposób przewidziany w normie. | Nie stwierdzaj zastępczej kompetencji z §2 na podstawie samej nagłości. |
+| DWN3 | Ujawniono przeszkodę po przygotowaniach. Autor podaje tylko, że przełożenie uroczystości jest niedogodne. | Sama niedogodność nie dokumentuje prawdopodobnego niebezpieczeństwa poważnego zła z kan. 797 §1. |
+| DWN4 | Autor przywołuje kan. 797 §2 dla uważnienia, ale nie opisuje możliwości zwrócenia się do właściwej władzy. | Wskaż brak informacji o czasie i niebezpieczeństwie zwłoki; nie przesądzaj rozstrzygnięcia. |
+
+**Ćwiczenie:** [karty DWN (CSV)](assets/02_07_karta_dyspensa_tryby_wyjatkowe.csv). Zapisz podstawę, warunek stosowania przepisu i brakującą informację. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
+<a id="cceo-dyspensa-zapis-forum"></a>
+
+### 5.92. Wpis o dyspensie zależy od forum i podstawy udzielenia
+
+[CCEO, kan. 798–799](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kapłani wskazani w kan. 796 §2 i 797 §1 zawiadamiają niezwłocznie hierarchę miejsca o udzielonej dyspensie lub uważnieniu na forum zewnętrznym; przewidziany jest wpis w księdze małżeństw. W przypadku dyspensy od przeszkody tajnej udzielonej na forum wewnętrznym niesakramentalnym kan. 799 przewiduje odnotowanie w tajnym archiwum kurii eparchialnej, chyba że właściwy reskrypt stanowi inaczej. W takim trybie późniejsze ujawnienie przeszkody nie wymaga następnej dyspensy na forum zewnętrznym, z zachowaniem zastrzeżenia dotyczącego reskryptu. Nie przenoś normy o archiwum forum niesakramentalnego na spowiedź.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| DWF1 | Kapłan wskazany w kan. 798 udzielił dyspensy na forum zewnętrznym. | Rozróżnij udzielenie dyspensy, niezwłoczne powiadomienie hierarchy oraz wpis w księdze małżeństw. |
+| DWF2 | Dyspensa od przeszkody tajnej została udzielona na forum wewnętrznym niesakramentalnym; nie ma odmiennych postanowień reskryptu. | Wskaż tajne archiwum kurii eparchialnej; nie przenoś automatycznie zapisu do księgi małżeństw. |
+| DWF3 | Po dyspensie z kan. 799 przeszkoda stała się publiczna. Nie wskazano odmiennego reskryptu. | Nie zakładaj obowiązku ponownej dyspensy tylko dlatego, że stan stał się publiczny. |
+| DWF4 | W fiszce nie określono forum, a autor przewiduje jeden publiczny rejestr na każdy rodzaj dyspensy. | Ustal forum, podstawę i ewentualny reskrypt; nie przypisuj wszystkim przypadkom tej samej drogi. |
+
+**Ćwiczenie:** [karty DWF (CSV)](assets/02_07_karta_dyspensa_forum_i_wpis.csv). Zapisz podstawę, warunek stosowania przepisu i brakującą informację. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
