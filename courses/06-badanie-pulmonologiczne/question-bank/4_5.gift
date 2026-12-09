@@ -41,3 +41,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Wynik spełnia próg, bo rozstęp wynosi zero.#Brak serii nie jest dowodem zgodności obserwacji.
 ~Przypisać klasę najlepszą na podstawie samego raportu.#Nie oceniono innych kryteriów sesji.
 }
+
+::PUL45_KSF1::Próby FRC i SVC mają klasę A, a powtarzalność FRC ma klasę B. Jaka jest klasa ogólna w tym ćwiczeniu? {
+=B, ponieważ ogranicza ją najniższa składowa.#Dobrze. Tutaj jest to powtarzalność.
+~A, ponieważ dwa składniki mają A.#Klasa nie wynika z przewagi dwóch lepszych ocen.
+~Nie można określić oceny mimo trzech klas.#W ćwiczeniu podano wszystkie trzy klasy.
+}
+
+::PUL45_KSF2::Kopia raportu nie podaje klasy powtarzalności, a pozostałe dwie klasy to A. Co zapisać? {
+=Nie potwierdzać A bez ustalenia oceny powtarzalności.#Dobrze. Brak pola nie dowodzi jakości ani odrzucenia.
+~Wpisać A, ponieważ pozostałe klasy są zgodne.#Zgodność nie zastępuje brakującej składowej.
+~Wpisać odrzucenie całej sesji.#Brak oceny w kopii nie dowodzi odrzucenia.
+}

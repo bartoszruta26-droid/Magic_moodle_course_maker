@@ -1,0 +1,5 @@
+id,sytuacja,wniosek
+"KSF1","Próby FRC: A. Powtarzalność FRC: A. Powolna pojemność życiowa (SVC): B.","Klasa ogólna B. Wysoka ocena FRC nie usuwa ograniczenia SVC."
+"KSF2","Próby FRC: A. Powtarzalność FRC: B. SVC: A.","Klasa ogólna B. Ograniczeniem jest powtarzalność, nie liczba prób."
+"KSF3","Próby FRC: A. SVC: A. W kopii raportu brakuje klasy powtarzalności.","Nie potwierdzaj klasy A. Nazwij brakujący składnik."
+"KSF4","Żadna próba spirometryczna nie nadaje się do wykorzystania. Pracownia podała raportowalną wartość FRC.","Zachowaj FRC i zastrzeżenie. Nie dopisuj TLC ani RV."

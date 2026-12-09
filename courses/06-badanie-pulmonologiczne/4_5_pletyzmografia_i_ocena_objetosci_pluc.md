@@ -71,6 +71,21 @@ Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) be
 
 **Ćwiczenie:** [karta RFM (CSV)](materialy/4_5_karta_powtarzalnosci_frc.csv). W RFM1 oblicz (3,075 − 2,925)/3,000 × 100 = 5,00%. W RFM2 nie podejmuj decyzji na podstawie różnicy w litrach ani zaokrąglonej liczby. W RFM4 zapisz, dlaczego jeden odczyt nie jest serią. Progi dotyczą jakości technicznej, nie rozpoznania ani zmiany między wizytami. Stanowisko międzynarodowe odczytano 9 XII 2026.
 
+<a id="frc-klasa-calej-sesji"></a>
+
+### 2.4. Ocena sesji uwzględnia najsłabszą składową
+
+**Cel:** czytaj klasy nadane przez pracownię, nie punktuj samodzielnie manewrów. [ERS/ATS 2023, tabela 4](https://publications.ersnet.org/index.php/ers-lookup/tab-link/TB4/600034) [1] uwzględnia ocenę prób FRC, powolnej pojemności życiowej (SVC) i powtarzalności FRC. Na ocenę ogólną wpływa najniższa z tych trzech klas, a nie ich średnia. Brak jednej klasy w kopii raportu nie oznacza klasy A ani sam przez się nie dowodzi odrzucenia próby. Przypis tabeli odrębnie opisuje przypadek, w którym żadna próba spirometryczna nie nadaje się do wykorzystania: nie wyprowadzamy TLC i RV z samej FRC.
+
+| Karta | Fikcyjna informacja | Wniosek do zapisania |
+|---|---|---|
+| KSF1 | Próby FRC: A. Powtarzalność FRC: A. Powolna pojemność życiowa (SVC): B. | Klasa ogólna B. Wysoka ocena FRC nie usuwa ograniczenia SVC. |
+| KSF2 | Próby FRC: A. Powtarzalność FRC: B. SVC: A. | Klasa ogólna B. Ograniczeniem jest powtarzalność, nie liczba prób. |
+| KSF3 | Próby FRC: A. SVC: A. W kopii raportu brakuje klasy powtarzalności. | Nie potwierdzaj klasy A. Nazwij brakujący składnik. |
+| KSF4 | Żadna próba spirometryczna nie nadaje się do wykorzystania. Pracownia podała raportowalną wartość FRC. | Zachowaj FRC i zastrzeżenie. Nie dopisuj TLC ani RV. |
+
+**Ćwiczenie:** [karta KSF (CSV)](materialy/4_5_karta_klasy_sesji_frc.csv) oraz [bank GIFT](question-bank/4_5.gift). W KSF1 i KSF2 wskaż różne źródła tej samej oceny B. W KSF3 nazwij brakujący składnik. Źródło odczytano 9 XII 2026. Ocena jakości technicznej nie zastępuje rozpoznania ani decyzji o powtórzeniu rzeczywistego badania.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.
@@ -84,7 +99,7 @@ Przykładowe pytanie do pracowni: „Czy możemy uzyskać ocenialną TLC i odczy
 | OP3: różne FRC z dwóch metod, jedna bez komentarza o jakości | Zgłoś rozbieżność i brak oceny jakości; nie obliczaj z nich średniej. |
 | OP4: raport podaje RV 1,8 l i objętość zapasową wydechową 0,7 l z tej samej fikcyjnej próby | FRC w ćwiczeniu wynosi 2,5 l; bez danych odniesienia nie oceniaj jej klinicznie. |
 
-W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpierw zasłoń odpowiedzi. Każdy wiersz opisz w dwóch zdaniach: „co potwierdza raport” i „czego nie potwierdza”. [Pięć pytań GIFT](question-bank/4_5.gift) są źródłowym plikiem z kluczem dla prowadzącego, nie gotowym quizem uczestnika.
+W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpierw zasłoń odpowiedzi. Każdy wiersz opisz w dwóch zdaniach: „co potwierdza raport” i „czego nie potwierdza”. [Dziewięć pytań GIFT](question-bank/4_5.gift) są źródłowym plikiem z kluczem dla prowadzącego, nie gotowym quizem uczestnika.
 
 ### 3.1. Ten sam RV/TLC może wynikać z różnych objętości
 
