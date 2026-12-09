@@ -1,0 +1,110 @@
+name: Cross-language scan comparison
+on:
+  push:
+    branches: [main, "feature/**"]
+    paths:
+      - "native/**"
+      - "magic_moodle/native_scan_experiment.py"
+      - "magic_moodle/native_process.py"
+      - "tests/core/test_native_process.py"
+      - "magic_moodle/native_scan_rss.py"
+      - "magic_moodle/native_evidence_io.py"
+      - "magic_moodle/native_evidence_validate.py"
+      - "tests/core/test_native_evidence_io.py"
+      - "tests/core/test_native_evidence_validate.py"
+      - "tests/core/test_native_scan_rss.py"
+      - "magic_moodle/native_cpp_ffi.py"
+      - "magic_moodle/native_scan.py"
+      - "magic_moodle/native_scan_ffi.py"
+      - "tests/core/test_native_scan_ffi.py"
+      - "tests/core/test_native_cpp_ffi.py"
+      - "tests/core/test_native_scan_experiment.py"
+      - ".github/workflows/native-cross-language.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]"
+      - run: rustup toolchain install 1.85.1 --profile minimal
+      - name: Build Rust release
+        working-directory: native/rust
+        run: |
+          cargo test --locked
+          time cargo build --locked --release
+      - name: Build C++ and ASM release
+        run: |
+          cmake -S native/cpp -B build/native-cpp -DMM_ENABLE_ASM=ON -DCMAKE_BUILD_TYPE=Release
+          time cmake --build build/native-cpp --parallel 2
+          ctest --test-dir build/native-cpp --output-on-failure
+      - name: Test portable C++ without ASM under sanitizers
+        run: |
+          cmake -S native/cpp -B build/native-cpp-sanitized -DMM_ENABLE_ASM=OFF -DMM_ENABLE_SANITIZERS=ON -DCMAKE_BUILD_TYPE=Debug
+          cmake --build build/native-cpp-sanitized --parallel 2
+          ASAN_OPTIONS=detect_leaks=1 UBSAN_OPTIONS=halt_on_error=1 ctest --test-dir build/native-cpp-sanitized --output-on-failure
+      - name: Test ASM-enabled integration under sanitizers
+        run: |
+          cmake -S native/cpp -B build/native-asm-sanitized -DMM_ENABLE_ASM=ON -DMM_ENABLE_SANITIZERS=ON -DCMAKE_BUILD_TYPE=Debug
+          cmake --build build/native-asm-sanitized --parallel 2
+          ASAN_OPTIONS=detect_leaks=1 UBSAN_OPTIONS=halt_on_error=1 ctest --test-dir build/native-asm-sanitized --output-on-failure
+      - name: Real Python C++ and ASM FFI differential checks
+        env:
+          MM_CPP_FFI: build/native-cpp/libmm_scan_ffi.so
+          MM_RUST_FFI: native/rust/target/release/libmm_scan.so
+        run: python -m pytest -q tests/core/test_native_scan_experiment.py tests/core/test_native_cpp_ffi.py tests/core/test_native_scan_ffi.py tests/core/test_native_scan_rss.py tests/core/test_native_evidence_io.py tests/core/test_native_evidence_validate.py tests/core/test_native_process.py
+      - run: python -m magic_moodle.native_scan_experiment --rust native/rust/target/release/mm-scan --cpp build/native-cpp/mm-scan-cpp --cpp-library build/native-cpp/libmm_scan_ffi.so --rust-library native/rust/target/release/libmm_scan.so --output build/performance/native-scan.json
+      - name: Isolated backend RSS measurements
+        run: python -m magic_moodle.native_scan_rss --rust native/rust/target/release/mm-scan --cpp build/native-cpp/mm-scan-cpp --rust-library native/rust/target/release/libmm_scan.so --cpp-library build/native-cpp/libmm_scan_ffi.so --output build/performance/native-scan-rss.json
+      - name: Validate timing and RSS evidence before upload
+        run: python -m magic_moodle.native_evidence_validate --timing build/performance/native-scan.json --rss build/performance/native-scan-rss.json --source-sha "$(git rev-parse HEAD)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-scan-${{ github.sha }}
+          path: |
+            build/performance/native-scan.json
+            build/performance/native-scan-rss.json
+          if-no-files-found: error
+          retention-days: 30
+  portable-arm64:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]"
+      - name: Build and test ARM64 NEON and portable FFI
+        run: |
+          test "$(uname -m)" = aarch64
+          cmake -S native/cpp -B build/native-arm -DMM_ENABLE_ASM=OFF -DCMAKE_BUILD_TYPE=Release
+          cmake --build build/native-arm --parallel 2
+          ctest --test-dir build/native-arm --output-on-failure
+      - name: ARM64 sanitizers
+        run: |
+          cmake -S native/cpp -B build/native-arm-sanitized -DMM_ENABLE_ASM=OFF -DMM_ENABLE_SANITIZERS=ON -DCMAKE_BUILD_TYPE=Debug
+          cmake --build build/native-arm-sanitized --parallel 2
+          ASAN_OPTIONS=detect_leaks=1 UBSAN_OPTIONS=halt_on_error=1 ctest --test-dir build/native-arm-sanitized --output-on-failure
+      - name: ARM64 differential FFI checks
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from magic_moodle.native_cpp_ffi import CppFFIScan
+          from magic_moodle.native_scan_experiment import compare, native_scan
+          lib = Path("build/native-arm/libmm_scan_ffi.so")
+          binary = Path("build/native-arm/mm-scan-cpp")
+          assert compare({"cpp_ffi": CppFFIScan(lib), "cpp_cli": lambda d: native_scan(binary, d)}) >= 100
+          try:
+              CppFFIScan(lib, asm=True)
+          except ValueError as exc:
+              assert str(exc) == "ASM unavailable."
+          else:
+              raise AssertionError("Unexpected x86 ASM availability on ARM64")
+          PY
