@@ -355,6 +355,21 @@ ISCD wskazuje jako istotny między innymi:
 
 Kryteria te muszą być interpretowane w kontekście mechanizmu urazu, chorób kości, aktywności fizycznej i innych czynników. Z-score powyżej -2,0 nie wyklucza kruchości kości ani zwiększonego ryzyka złamania.
 
+<a id="dxa-pediatryczna-wywiad"></a>
+
+#### 8.1.1. Niski Z-score i wywiad złamaniowy to osobne dane
+
+Na podstawie [ISCD, Definition of Osteoporosis](https://iscd.org/text-pediatric-positions/) (poz. 2 w bibliografii) uczestnik porządkuje trzy informacje: miarodajny wynik BMD, liczbę i wiek w chwili złamań kości długich oraz obecność potwierdzonego złamania kompresyjnego kręgu. Wobec braku złamania kompresyjnego niskie Z-score BMD (≤ −2,0) nie zastępuje istotnego wywiadu; sam wywiad z kolei nie zastępuje wyniku. Potwierdzone złamanie kompresyjne kręgu, po wykluczeniu miejscowej choroby i urazu wysokoenergetycznego, jest odrębną sytuacją i nie zależy od przekroczenia tego progu Z-score. Wartość wyższa od −2,0 nie wyklucza kruchości.
+
+| ID | Fikcyjna sytuacja | Klucz dydaktyczny |
+|---|---|---|
+| WZD1 | U 12-latka Z-score BMD wynosi −2,3. Nie zgłoszono złamań kości długich ani złamania kompresyjnego kręgu. | Niski wynik opisz jako informację densytometryczną. Brak podstaw, by z niego samego wyprowadzać rozpoznanie. |
+| WZD2 | W fikcyjnym dossier 16-latka wystąpiły trzy udokumentowane złamania kości długich (w wieku 11, 13 i 15 lat). Z-score wynosi −1,7. Nie stwierdzono kompresyjnego złamania kręgu. | Wywiad spełnia warunek liczbowy, lecz Z-score nie spełnia drugiej przesłanki. Nie wykluczaj kruchości. |
+| WZD3 | W wieku 7 i 9 lat wystąpiły dwa złamania kości długich. Z-score wynosi dokładnie −2,0. Nie stwierdzono kompresyjnego złamania kręgu. | W ćwiczeniu spełniono oba warunki w tej ścieżce; dokładnie −2,0 wlicza się do progu. Rozpoznanie pozostaje zadaniem klinicznym. |
+| WZD4 | Z-score wynosi −1,1. Opis jednoznacznie potwierdza złamanie kompresyjne kręgu bez miejscowej choroby lub urazu wysokoenergetycznego. | Nie przenoś dwuprzesłankowej reguły z sytuacji bez złamania kręgu. Wynik BMD pozostaje elementem oceny, a nie warunkiem tej ścieżki. |
+
+[Karta ćwiczeń (CSV)](materialy/5_8_karta_wywiadu_zlamaniowego.csv). Źródło odczytano 9 XII 2026. Przykłady nie zawierają danych pacjentów i nie stanowią indywidualnej oceny ani wskazania do badania.
+
 <a id="dxa-korekta-wzrastania"></a>
 
 ### 8.2. Korekta wyniku DXA zależy od miejsca pomiaru
@@ -384,6 +399,21 @@ Zacznij od wskazania do kontroli, lokalizacji pomiaru i oceny technicznej porów
 | PKD4 | Dwa badania opisano jako technicznie porównywalne; metoda korekty i baza są zgodne; podano dane antropometryczne i wskazanie. | Co dokumentujemy zamiast samodzielnego rozpoznania? | Zmianę właściwych Z-score BMC i aBMD, kiedy dostępne, wraz z kontekstem wzrastania; interpretację kliniczną pozostawić zespołowi prowadzącemu. |
 
 [Karta ćwiczeń PKD (CSV)](materialy/5_8_karta_kontroli_pediatrycznej_dxa.csv).
+
+<a id="dxa-pediatryczna-termin"></a>
+
+### 8.4. Wskazanie do kontroli nie wynika z samego upływu czasu
+
+[ISCD, DXA Assessment in Children and Adolescents](https://iscd.org/text-pediatric-positions/) (poz. 2 w bibliografii) podaje minimalny odstęp między badaniami jako 6–12 miesięcy **jeśli kontrola jest wskazana**. To nie powszechny kalendarz badań, nie samoistne wskazanie i nie reguła maksymalnego odstępu. W ćwiczeniu najpierw ustal pytanie kliniczne, które ma rozstrzygnąć pomiar, następnie odczytaj udokumentowany odstęp i porównywalność badań. Nie wyznaczaj konkretnej daty na podstawie samego arkusza.
+
+| ID | Fikcyjna sytuacja | Klucz dydaktyczny |
+|---|---|---|
+| TKD1 | Upłynęło 12 miesięcy, ale dokumentacja nie podaje wskazania do ponownego pomiaru. | Sprawdź, czy istnieje wskazanie; sam odstęp nie uzasadnia wykonania kolejnego badania. |
+| TKD2 | We wniosku wpisano kontrolę po czterech miesiącach i powołano się wyłącznie na zakres 6–12 miesięcy ISCD. | Zauważ sprzeczność uzasadnienia z przywołanym zakresem. Nie ustalaj terminu w miejsce zespołu prowadzącego. |
+| TKD3 | Przy kontroli po dziewięciu miesiącach udokumentowano wskazanie, ale zmieniono system pomiarowy bez opisu porównywalności. | Odstęp nie wyrównuje różnic metody. Nie interpretuj różnicy liczbowej jako potwierdzonej zmiany. |
+| TKD4 | Ktoś zakwalifikował kontrolę po 14 miesiącach jako niedopuszczalną, bo „12 miesięcy to maksimum”. | To błędne odczytanie reguły minimalnego odstępu. W procesie klinicznym należy odrębnie ocenić zasadność konkretnego terminu. |
+
+[Karta ćwiczeń (CSV)](materialy/5_8_karta_terminu_kontroli_dxa.csv). Źródło odczytano 9 XII 2026. Przykłady nie zawierają danych pacjentów i nie stanowią indywidualnej oceny ani wskazania do badania.
 
 **Źródło dla §§ 8.2–8.3:** stanowisko [ISCD Pediatric Positions 2019](https://iscd.org/learn/official-positions/pediatric-positions/), część dotycząca interpretacji i raportowania DXA u dzieci i młodzieży (poz. 2 w bibliografii). Jest to międzynarodowe stanowisko techniczne, nie polska norma prawna ani podstawa do indywidualnej diagnozy. Przykłady nie zawierają danych pacjentów.
 

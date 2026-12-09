@@ -1,0 +1,5 @@
+id,sytuacja,klucz
+"WZD1","U 12-latka Z-score BMD wynosi −2,3. Nie zgłoszono złamań kości długich ani złamania kompresyjnego kręgu.","Niski wynik opisz jako informację densytometryczną. Brak podstaw, by z niego samego wyprowadzać rozpoznanie."
+"WZD2","W fikcyjnym dossier 16-latka wystąpiły trzy udokumentowane złamania kości długich (w wieku 11, 13 i 15 lat). Z-score wynosi −1,7. Nie stwierdzono kompresyjnego złamania kręgu.","Wywiad spełnia warunek liczbowy, lecz Z-score nie spełnia drugiej przesłanki. Nie wykluczaj kruchości."
+"WZD3","W wieku 7 i 9 lat wystąpiły dwa złamania kości długich. Z-score wynosi dokładnie −2,0. Nie stwierdzono kompresyjnego złamania kręgu.","W ćwiczeniu spełniono oba warunki w tej ścieżce; dokładnie −2,0 wlicza się do progu. Rozpoznanie pozostaje zadaniem klinicznym."
+"WZD4","Z-score wynosi −1,1. Opis jednoznacznie potwierdza złamanie kompresyjne kręgu bez miejscowej choroby lub urazu wysokoenergetycznego.","Nie przenoś dwuprzesłankowej reguły z sytuacji bez złamania kręgu. Wynik BMD pozostaje elementem oceny, a nie warunkiem tej ścieżki."

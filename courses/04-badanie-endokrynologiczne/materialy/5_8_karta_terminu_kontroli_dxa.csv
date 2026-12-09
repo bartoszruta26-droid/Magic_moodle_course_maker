@@ -1,0 +1,5 @@
+id,sytuacja,klucz
+"TKD1","Upłynęło 12 miesięcy, ale dokumentacja nie podaje wskazania do ponownego pomiaru.","Sprawdź, czy istnieje wskazanie; sam odstęp nie uzasadnia wykonania kolejnego badania."
+"TKD2","We wniosku wpisano kontrolę po czterech miesiącach i powołano się wyłącznie na zakres 6–12 miesięcy ISCD.","Zauważ sprzeczność uzasadnienia z przywołanym zakresem. Nie ustalaj terminu w miejsce zespołu prowadzącego."
+"TKD3","Przy kontroli po dziewięciu miesiącach udokumentowano wskazanie, ale zmieniono system pomiarowy bez opisu porównywalności.","Odstęp nie wyrównuje różnic metody. Nie interpretuj różnicy liczbowej jako potwierdzonej zmiany."
+"TKD4","Ktoś zakwalifikował kontrolę po 14 miesiącach jako niedopuszczalną, bo „12 miesięcy to maksimum”.","To błędne odczytanie reguły minimalnego odstępu. W procesie klinicznym należy odrębnie ocenić zasadność konkretnego terminu."
