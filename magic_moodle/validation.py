@@ -6,6 +6,7 @@ from pathlib import Path
 
 import yaml
 
+from .activity_content import single_source_content_issue
 from .activity_intro import valid_assignment_intro
 from .activity_urls import resolve_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
@@ -92,6 +93,13 @@ def validate_course(course: Course) -> ValidationReport:
                 report.add("error", "ACTIVITY_REF_OUTSIDE_SECTION", config,
                            f"Odwołanie '{activity.ref}' wychodzi poza katalog sekcji.")
                 continue
+
+            issue = single_source_content_issue(activity.kind, activity.content)
+            if issue is not None:
+                message = ("Nie wczytano jedynego źródła treści aktywności."
+                           if issue == "SINGLE_SOURCE_CONTENT_MISSING"
+                           else "Aktywność musi wskazywać dokładnie jedno źródło treści.")
+                report.add("error", issue, target, message)
 
             if activity.kind == "book":
                 if not activity.resource:

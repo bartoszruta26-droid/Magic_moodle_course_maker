@@ -2196,3 +2196,32 @@ def test_validation_and_export_agree_on_explicit_visibility_flags(tmp_path):
     assert data["sections"][0]["visible"] == 0
     assert data["sections"][0]["activities"][0]["config"]["visible"] == 0
     assert valid.metadata["course"]["visible"] is False
+
+
+def test_validation_and_export_agree_on_single_source_activity_content(tmp_path):
+    from dataclasses import replace
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path / "course")
+    section = course.sections[0]
+    activity = section.activities[0]
+    destination = tmp_path / "manifest.json"
+    baseline = b'{"previous":true}\n'
+    destination.write_bytes(baseline)
+    for kind in ("page", "label", "file"):
+        for content, expected in (
+            ({}, "SINGLE_SOURCE_CONTENT_MISSING"),
+            ({"page.md": "Fikcyjna treść", "extra.md": "Druga treść"}, "SINGLE_SOURCE_CONTENT_MULTIPLE"),
+        ):
+            candidate = replace(activity, kind=kind, content=content)
+            variant = replace(course, sections=(replace(section, activities=(candidate,)),))
+            assert [finding.code for finding in validate_course(variant).errors] == [expected]
+            with pytest.raises(ValueError, match="brak|dokładnie jeden"):
+                export_course_json(variant, destination)
+            assert destination.read_bytes() == baseline
+
+        blank = replace(activity, kind=kind, content={"page.md": ""})
+        variant = replace(course, sections=(replace(section, activities=(blank,)),))
+        assert not validate_course(variant).errors
+        assert course_manifest(variant)["sections"][0]["activities"][0]["content"] == {"page.md": ""}

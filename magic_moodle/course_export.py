@@ -12,6 +12,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any
 
+from .activity_content import single_source_content_issue
 from .activity_intro import valid_assignment_intro, valid_short_intro
 from .activity_urls import resolve_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
@@ -140,16 +141,13 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
             raise ValueError(
                 f"Odnośnik {activity.ref!r}: wymagany jest bezwzględny adres HTTP lub HTTPS."
             )
-    elif activity.kind in {"page", "label"}:
-        if not activity.content:
-            raise ValueError(f"Aktywność {activity.ref!r}: brak treści strony lub etykiety.")
-        if len(activity.content) != 1:
-            raise ValueError(f"Aktywność {activity.ref!r}: strona lub etykieta musi mieć dokładnie jeden plik treści.")
-    elif activity.kind == "file":
-        if not activity.content:
-            raise ValueError(f"Zasób {activity.ref!r}: brak zawartości załącznika.")
-        if len(activity.content) != 1:
-            raise ValueError(f"Zasób {activity.ref!r}: aktywność musi wskazywać dokładnie jeden plik.")
+    elif (issue := single_source_content_issue(activity.kind, activity.content)) is not None:
+        missing = issue == "SINGLE_SOURCE_CONTENT_MISSING"
+        if activity.kind == "file":
+            detail = "brak zawartości załącznika" if missing else "aktywność musi wskazywać dokładnie jeden plik"
+            raise ValueError(f"Zasób {activity.ref!r}: {detail}.")
+        detail = "brak treści strony lub etykiety" if missing else "strona lub etykieta musi mieć dokładnie jeden plik treści"
+        raise ValueError(f"Aktywność {activity.ref!r}: {detail}.")
 
 
 def _normalize_explicit_visibility(mapping: Any, context: str) -> None:
