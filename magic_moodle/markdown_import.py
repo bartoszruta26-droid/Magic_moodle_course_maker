@@ -231,12 +231,13 @@ def _top_level_headings(
 
 def parse_outline(source: Path) -> tuple[Module, ...]:
     """Odczytuje wyłącznie jawne nagłówki modułów i tematów z course.md."""
-    modules, _ = _parse_outline_with_sources(source)
+    modules, _ = _parse_outline_with_sources(source, _read_source(source))
     return modules
 
 
-def _parse_outline_with_sources(source: Path) -> tuple[tuple[Module, ...], list[dict[str, str]]]:
-    outline = _read_source(source)
+def _parse_outline_with_sources(
+    source: Path, outline: str
+) -> tuple[tuple[Module, ...], list[dict[str, str]]]:
     modules: list[dict] = []
     current_module: dict | None = None
     seen_module_numbers: set[int] = set()
@@ -637,7 +638,10 @@ def import_markdown_course(
             f"Katalog docelowy {destination_path} nie jest pusty; import przerwany bez nadpisywania."
         )
 
-    modules, unlisted_sources = _parse_outline_with_sources(source_path)
+    # Keep one exact UTF-8 snapshot for parsing and for the copied outline.
+    # Otherwise an edit during preflight can produce an inconsistent course.
+    outline = _read_source(source_path)
+    modules, unlisted_sources = _parse_outline_with_sources(source_path, outline)
     course_title = " ".join(source_path.parent.name.split("-")) if title is None else title
     course_short = _slug(source_path.parent.name)[:40] if short_name is None else short_name
     if not isinstance(course_title, str) or not course_title.strip():
@@ -668,7 +672,7 @@ def import_markdown_course(
             prepared_chapters[topic.number] = parts
 
     destination_path.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(source_path, destination_path / "course.md")
+    (destination_path / "course.md").write_bytes(outline.encode("utf-8"))
 
     course_config = {
         "format_version": "1.0",

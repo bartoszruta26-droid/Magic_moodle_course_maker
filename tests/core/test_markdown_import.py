@@ -1583,3 +1583,43 @@ def test_book_omits_blank_fragment_but_keeps_nonblank_and_original_source():
         "Lekcja", "Praktyka", '<a id="istotna">Zapis</a>',
     ]
     assert "".join(body for _, body, _ in chapters) == source
+
+
+def test_import_uses_same_outline_snapshot_for_parse_and_output(tmp_path, monkeypatch):
+    from magic_moodle import markdown_import
+
+    source = _source_tree(tmp_path)
+    original = ("\ufeff# Fikcyjny kurs\r\n\r\n## Moduł 1. Pierwszy zapis\r\n\r\n"
+                "### 1.1. Pierwsza lekcja\r\n").encode("utf-8")
+    updated = original.replace(b"Pierwszy zapis", b"Drugi zapis").replace(
+        b"Pierwsza lekcja", b"Inna lekcja")
+    source.write_bytes(original)
+
+    original_read = markdown_import._read_source
+    outline_reads = 0
+
+    def read_at_edit(path):
+        nonlocal outline_reads
+        text = original_read(path)
+        if path == source:
+            outline_reads += 1
+            if outline_reads == 1:
+                source.write_bytes(updated)
+        return text
+
+    monkeypatch.setattr(markdown_import, "_read_source", read_at_edit)
+    destination = tmp_path / "course-export"
+    result = import_markdown_course(source, destination)
+    assert outline_reads == 1
+    assert (destination / "course.md").read_bytes() == original
+    assert source.read_bytes() == updated
+    assert result["sections"][0]["title"] == "Pierwszy zapis"
+    assert result["activities"][0]["title"] == "Pierwsza lekcja"
+    assert load_course(destination).activity_count == 1
+
+    new_destination = tmp_path / "next-export"
+    retry = import_markdown_course(source, new_destination)
+    assert outline_reads == 2
+    assert (new_destination / "course.md").read_bytes() == updated
+    assert retry["sections"][0]["title"] == "Drugi zapis"
+    assert retry["activities"][0]["title"] == "Inna lekcja"
