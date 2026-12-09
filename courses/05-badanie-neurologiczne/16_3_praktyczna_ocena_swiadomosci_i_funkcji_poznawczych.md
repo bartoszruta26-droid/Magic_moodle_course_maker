@@ -500,6 +500,21 @@ W [karcie języków rozmowy (CSV)](materialy/16_3_karta_jezykow_rozmowy.csv) uzu
 
 **Ćwiczenie:** [karta PSN (CSV)](materialy/16_3_karta_powtorzenia_i_nazywania.csv) i [dwa pytania GIFT](question-bank/16_3_powtorzenie_i_nazywanie.gift). Dla PSN1 zapisz dwie obserwacje w kolejności prób. W PSN2 odróżnij wynik powtórzenia od przeszkody, której nie oceniono. W PSN3 powiedz, jakie dodatkowe informacje byłyby potrzebne do odrębnego opisu rozumienia, bez przedstawiania ich jako już zbadanych. To ćwiczenie dokumentacyjne, nie rozpoznanie afazji, ocena zdolności do decyzji ani instrukcja postępowania w nagłym stanie. Źródło ASHA (USA) sprawdzono 8 XII 2026; nie definiuje polskiego zakresu uprawnień.
 
+<a id="tryb-wypowiedzi-automatycznej"></a>
+
+#### 5.2.7. Wypowiedź automatyczna a mówienie na zadany temat
+
+**Cel:** zapisz, w jakim zadaniu wystąpiła trudność mówienia, bez nazywania przyczyny na podstawie jednej różnicy. [ASHA: *Acquired Apraxia of Speech*, część „Screening” i „Comprehensive Assessment”](https://www.asha.org/practice-portal/clinical-topics/acquired-apraxia-of-speech/) [15] opisuje porównywanie mowy automatycznej z wypowiedzią spontaniczną oraz próbami powtarzania. Różnice między próbami są informacją do dalszej oceny. Mogą współwystępować trudności językowe i wykonawcze, a sama obserwacja nie rozstrzyga, czy chodzi o apraksję mowy, dyzartrię lub afazję. W notatce zachowaj cel zadania, obecność wzoru, długość wypowiedzi, znajomość treści i to, co faktycznie usłyszał obserwator.
+
+| Karta | Fikcyjna sytuacja | Zapis i granica wniosku |
+|---|---|---|
+| TWA1 | W scenie ułożona wcześniej formuła przywitania brzmi płynnie. Osoba zatrzymuje się i poprawia dźwięki przy samodzielnym opisie zdjęcia. | Napisz osobno, jak przebiegły oba zadania. Płynna formuła nie dowodzi płynnej wypowiedzi spontanicznej. Nie rozpoznawaj przyczyny z tej różnicy. |
+| TWA2 | Krótkie, znajome wyrażenie osoba mówi bez przerwy; przy dłuższej wypowiedzi występują pauzy. Zadania różnią się również liczbą słów. | Zapisz różnicę w długości i znajomości materiału. Nie przypisuj pauz wyłącznie temu, że jedno zadanie było bardziej automatyczne. |
+| TWA3 | W dwóch powtórzeniach tego samego słowa prowadzący słyszy różne zniekształcenia. Nie oceniano rozumienia, siły ani koordynacji narządów mowy. | Opisz obie realizacje z informacją o wspólnym wzorze. Nie traktuj zmienności jako samodzielnego kryterium rozpoznania. |
+| TWA4 | Odpowiedź na pytanie jest trudna do zrozumienia, ale po odtworzeniu słuchacz zna już temat i łatwiej odczytuje tę samą wypowiedź. | Oddziel obserwowaną wymowę od wpływu informacji dostępnej słuchaczowi. Zmiana zrozumiałości nie dowodzi zmiany samej realizacji. |
+
+**Ćwiczenie:** [karta TWA (CSV)](materialy/16_3_karta_trybu_wypowiedzi.csv) i [dwa pytania GIFT](question-bank/16_3_tryb_wypowiedzi.gift). W TWA1 zapisz obserwację bez etykiety diagnostycznej. W TWA2 nazwij dwie różnice między próbami, których nie wolno utożsamiać. Materiał ASHA dotyczy praktyki w USA i nie wyznacza polskiego zakresu uprawnień. Scenki nie są narzędziem klinicznym i nie zastępują ścieżki pomocy w razie nagłej zmiany mowy opisanej dalej w lekcji.
+
 ## 6. Stacja łączona: dokumentacja i przekazanie oceny
 
 ### 6.1. Założenia i przebieg
@@ -1142,5 +1157,6 @@ Karty są fikcyjne. W rzeczywistej sytuacji nowej gorszej odpowiedzi nie należy
 
 13. Health Level Seven International. FHIR Release 4, v4.0.1. [Observation: definicje elementów effective[x] i issued](https://hl7.org/fhir/R4/observation-definitions.html). Standard wymiany danych; nie zalecenie kliniczne. Dostęp: 6 grudnia 2026.
 14. National Institute for Health and Care Excellence. Mental health problems in people with learning disabilities: prevention, assessment and management. [Zalecenia NG54](https://www.nice.org.uk/guidance/ng54/chapter/recommendations). 2016. Dostęp: 8 grudnia 2026. Brytyjskie zalecenia 1.7.5, 1.7.8–1.7.9 i 1.7.12–1.7.13 dotyczące oceny, doboru narzędzi i punktu odniesienia.
+15. American Speech-Language-Hearing Association. [Acquired Apraxia of Speech. Practice Portal](https://www.asha.org/practice-portal/clinical-topics/acquired-apraxia-of-speech/). Materiał specjalistyczny (USA), zakres oceny mowy i jej różnicowanie. Dostęp: 9 grudnia 2026.
 
 **Do rozbudowy 16.3:** przegląd merytoryczny, dalsza kontrola nagrań oraz test Moodle przed uznaniem lekcji za ukończoną.
