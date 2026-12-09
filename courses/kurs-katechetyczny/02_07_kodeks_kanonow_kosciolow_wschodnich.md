@@ -1420,6 +1420,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty DDM (CSV)](assets/02_07_karta_dopuszczalnosc_i_domniemanie.csv). Zapisz, jakie pytanie rozstrzyga dany przepis, a jakiej odpowiedzi nie daje. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
 
+<a id="cceo-porzadki-prawne-malzenstwa"></a>
+
+### 5.81. Prawo mające zastosowanie do małżeństwa i skutki cywilne
+
+[CCEO, kan. 780–781](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 780 §1 rozróżnia prawo Boże i kanoniczne, które regulują małżeństwo także wtedy, gdy tylko jedna strona jest katolicka, oraz kompetencję władzy cywilnej co do skutków czysto cywilnych. W małżeństwie strony katolickiej i ochrzczonej strony niekatolickiej §2 odsyła ponadto, z zachowaniem prawa Bożego, do własnego prawa małżeńskiego Kościoła lub wspólnoty strony niekatolickiej, a gdy go nie ma, do prawa wiążącego tę stronę. Kan. 781 dotyczy osobno sytuacji, w której Kościół ocenia ważność małżeństwa ochrzczonych niekatolików. Dla prawa i formy liczy się sytuacja w chwili celebracji; przepis o formie wymaga publicznego wyrażenia zgody, a jeżeli co najmniej jedna strona należy do niekatolickiego Kościoła wschodniego, także celebracji w obrzędzie świętym.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| PPM1 | Uczestnik zakłada, że małżeństwo z jedną stroną katolicką podlega tylko prawu państwowemu. | Kan. 780 §1 nadal wskazuje prawo Boże i kanoniczne; skutki czysto cywilne pozostają odrębnym zagadnieniem. |
+| PPM2 | Strona niekatolicka jest ochrzczona i należy do wspólnoty bez własnego prawa małżeńskiego. | §2 nie kończy ustalenia na braku prawa własnego. Odsyła wtedy do prawa, któremu podlega strona niekatolicka. |
+| PPM3 | Przy ćwiczeniu z kan. 781 ktoś używa wyłącznie obecnej przynależności wyznaniowej stron, bez sprawdzenia stanu w chwili celebracji. | Zapisz moment, na który trzeba ustalić prawo i formę. Obecna przynależność sama nie zastępuje tych danych. |
+| PPM4 | Fikcyjne ćwiczenie o małżeństwie ochrzczonych niekatolików opisuje publiczną zgodę, ale pomija obrzęd; jedna strona należy do niekatolickiego Kościoła wschodniego. | Wskaż, że kan. 781 osobno wymienia obrzęd święty w tym przypadku. Sam zapis publicznej zgody nie odpowiada na drugą część pytania. |
+
+**Ćwiczenie:** [karty PPM (CSV)](assets/02_07_karta_porzadkow_prawnych_malzenstwa.csv). Zapisz, które pytanie dotyczy prawa lub formy kanonicznej, a którego przepis nie rozstrzyga. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
+<a id="cceo-zareczyny-a-celebracja"></a>
+
+### 5.82. Zaręczyny nie zastępują zgody małżeńskiej
+
+[CCEO, kan. 782](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 782 §1 wiąże zaręczyny z tradycją Kościołów wschodnich i odsyła do prawa partykularnego właściwego Kościoła sui iuris. Według §2 przyrzeczenie małżeństwa nie daje podstawy do żądania jego celebracji. Przepis odrębnie odnosi się do naprawienia szkody, jeżeli jest należne. Samo odwołanie zaręczyn nie pozwala wnioskować o automatycznym obowiązku zapłaty ani o skutkach na gruncie prawa państwowego.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| ZMC1 | Fikcyjna scenka zakłada, że publiczne zaręczyny umożliwiają przymuszenie do celebracji. | §2 nie przewiduje takiego żądania. Zaręczyny nie są zgodą małżeńską. |
+| ZMC2 | Uczestnik po przeczytaniu §2 uznaje, że każda szkoda jest automatycznie należna. | Przepis mówi o naprawieniu szkody, jeżeli jest należne. Nie przesądza roszczenia z samego faktu zaręczyn. |
+| ZMC3 | Dwa Kościoły sui iuris mają w scenariuszu różne reguły dotyczące formy zaręczyn; prowadzący chce przenieść normę jednego do drugiego. | Najpierw ustal właściwy Kościół i jego prawo partykularne. §1 nie ustanawia jednej powszechnej formy. |
+| ZMC4 | Scenka miesza pytanie o ewentualny zwrot kosztów z żądaniem zawarcia małżeństwa. | Rozdziel kategorie i nie wyprowadzaj skutku cywilnego z samego przepisu kanonicznego. |
+
+**Ćwiczenie:** [karty ZMC (CSV)](assets/02_07_karta_zareczyn_i_celebracji.csv). Zapisz, które pytanie dotyczy prawa lub formy kanonicznej, a którego przepis nie rozstrzyga. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
