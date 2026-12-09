@@ -88,6 +88,22 @@ Uwaga potrzebna jest do śledzenia rozmowy lub słuchania instrukcji. Prawidłow
 
 **Ćwiczenie:** [karta CRZ (CSV)](materialy/16_3_karta_celu_i_reguly.csv) i [dwa pytania GIFT](question-bank/16_3_cel_i_regula.gift). Porównaj CRZ3 i CRZ4: rezultat może być taki sam, ale moment i źródło sprawdzenia są inne. W CRZ2 oddziel niesprawdzony odbiór instrukcji od reakcji, którą rzeczywiście opisano. Brytyjskie wytyczne rehabilitacyjne odczytano 9 XII 2026; to pomoc w opisie obserwacji, a nie diagnoza, punktacja ani polski zakres uprawnień.
 
+<a id="warunki-porownania-obserwacji"></a>
+
+#### 2.2.4. Czy dwie obserwacje poznawcze są porównywalne?
+
+[NICE NG252, zalecenia 1.18.11–1.18.12](https://www.nice.org.uk/guidance/NG252/chapter/rehabilitation-to-maintain-improve-or-support-function) wskazuje, że przy doborze i interpretacji oceny poznawczej trzeba uwzględnić wcześniejsze możliwości osoby, wymagania zadania, otoczenie, aktualne objawy i kontekst językowy. Zawsze oddziel obserwowany wynik od hipotezy o przyczynie zmiany. Przykładowy zapis: „zadanie i sposób podania instrukcji; warunki; to, co osoba zgłosiła; to, co wykonano; różnice między próbami”. Nie przenoś wyniku zmodyfikowanej próby do norm testu bez podstawy w instrukcji narzędzia.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+|---|---|---|
+| WPO1 | W cichym pokoju opisano poprawne wykonanie. W kolejnym dniu, w hałasie, zadanie było wolniejsze i wykonano je częściowo. | Zapisz oba wyniki wraz z otoczeniem i wymaganiami zadania. Nie przypisuj różnicy samemu pogorszeniu funkcji. |
+| WPO2 | Pod koniec dłuższej wizyty osoba zgłasza narastający ból i prosi o przerwę. Zadanie nie zostało ukończone. | Zapisz zgłoszenie, moment przerwania i zakres wykonanej części. Nie zamieniaj przerwanego zadania na zero ani nie przesądzaj przyczyny. |
+| WPO3 | Osoba zwykle korzysta z aparatów słuchowych, ale podczas próby ustnej ich nie miała. Nie wiadomo, czy usłyszała końcową instrukcję. | Oddziel obserwowaną reakcję od niepotwierdzonego odbioru. Nie opisuj wyniku jako pewnego braku zapamiętania. |
+| WPO4 | Polecenia podano w języku, którego osoba używa rzadko. Brak danych, jak wykonywała podobne zadania przed zachorowaniem. | Odnotuj język i nieznany stan wyjściowy. Nie przypisuj trudności nowemu zaburzeniu ani nie zakładaj sprawności na podstawie wykształcenia. |
+| WPO5 | Po przerwie osoba ukończyła kolejny zestaw, ale zestaw miał mniej elementów i instrukcję powtórzono. | Rozdziel przerwę, zmianę zadania i powtórzenie. Wynik pokazuje wykonanie w innych warunkach, nie efekt samej przerwy. |
+
+**Ćwiczenie:** [karta WPO (CSV)](materialy/16_3_karta_warunkow_oceny.csv) i [dwa pytania GIFT](question-bank/16_3_warunki_oceny.gift). Porównaj WPO1 i WPO5. Wymień, co się zmieniło, oraz jedno wyjaśnienie, którego nie można ustalić na podstawie tych danych. Brytyjskie wytyczne rehabilitacyjne odczytano 9 XII 2026; to scenki do nauki dokumentacji, nie diagnoza, punktacja ani polski zakres uprawnień.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.

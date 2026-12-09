@@ -1,0 +1,11 @@
+::NR16_WPO1::Po przerwie osoba dostała krótszy zestaw i powtórzoną instrukcję. Co wolno zapisać? {
+=Jak wykonano nowy zestaw oraz które warunki zmieniono.#Tak. Sama przerwa nie została odizolowana od innych zmian.
+~Że przerwa sama wyjaśnia poprawę.#Zmieniono również zestaw i podanie polecenia.
+~Że nowszy wynik jest bezpośrednio porównywalny ze starszym.#Porównywalność wymaga uwzględnienia różnic zadania.
+}
+
+::NR16_WPO2::Nie wiadomo, czy osoba bez aparatu słuchowego usłyszała całą instrukcję. Nie wykonała ostatniego kroku. Jak to opisać? {
+=Opisać brak ostatniego kroku i niepotwierdzony odbiór instrukcji.#Tak. Opis oddziela zachowanie od wniosku o przyczynie.
+~Wpisać pewny brak zapamiętania ostatniego kroku.#Nie potwierdzono, że instrukcja została usłyszana.
+~Zastąpić obserwację zerem w wyniku standardowego testu.#Scenka nie jest standaryzowaną próbą.
+}

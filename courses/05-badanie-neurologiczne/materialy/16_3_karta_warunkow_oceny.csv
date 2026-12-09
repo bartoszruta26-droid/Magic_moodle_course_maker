@@ -1,0 +1,6 @@
+"id","sytuacja","klucz"
+"WPO1","W cichym pokoju opisano poprawne wykonanie. W kolejnym dniu, w hałasie, zadanie było wolniejsze i wykonano je częściowo.","Zapisz oba wyniki wraz z otoczeniem i wymaganiami zadania. Nie przypisuj różnicy samemu pogorszeniu funkcji."
+"WPO2","Pod koniec dłuższej wizyty osoba zgłasza narastający ból i prosi o przerwę. Zadanie nie zostało ukończone.","Zapisz zgłoszenie, moment przerwania i zakres wykonanej części. Nie zamieniaj przerwanego zadania na zero ani nie przesądzaj przyczyny."
+"WPO3","Osoba zwykle korzysta z aparatów słuchowych, ale podczas próby ustnej ich nie miała. Nie wiadomo, czy usłyszała końcową instrukcję.","Oddziel obserwowaną reakcję od niepotwierdzonego odbioru. Nie opisuj wyniku jako pewnego braku zapamiętania."
+"WPO4","Polecenia podano w języku, którego osoba używa rzadko. Brak danych, jak wykonywała podobne zadania przed zachorowaniem.","Odnotuj język i nieznany stan wyjściowy. Nie przypisuj trudności nowemu zaburzeniu ani nie zakładaj sprawności na podstawie wykształcenia."
+"WPO5","Po przerwie osoba ukończyła kolejny zestaw, ale zestaw miał mniej elementów i instrukcję powtórzono.","Rozdziel przerwę, zmianę zadania i powtórzenie. Wynik pokazuje wykonanie w innych warunkach, nie efekt samej przerwy."
