@@ -1651,3 +1651,22 @@ def test_nonbreaking_space_fragment_alone_fails_before_output(tmp_path):
     with pytest.raises(MarkdownImportError, match=r"Wiersz 3: temat 1[.]1 nie ma tytułu"):
         import_markdown_course(source, target)
     assert not target.exists()
+
+
+@pytest.mark.parametrize("key,diagnostic,value", [
+    ("title", "Tytuł kursu", "ą" * 256),
+    ("short_name", "Nazwa skrócona kursu", "ż" * 101),
+    ("title", "Tytuł kursu", "Tytuł\nciąg dalszy"),
+    ("short_name", "Nazwa skrócona kursu", "Kurs\t01"),
+])
+def test_import_rejects_names_the_publish_plan_cannot_use(tmp_path, key, diagnostic, value):
+    source = _source_tree(tmp_path)
+    dest = tmp_path / "course-export"
+    with pytest.raises(MarkdownImportError, match=diagnostic):
+        import_markdown_course(source, dest, **{key: value})
+    assert not dest.exists()
+    import_markdown_course(source, dest, title="  " + "ą" * 255 + "  ",
+                           short_name="  " + "ż" * 100 + "  ")
+    course = load_course(dest)
+    assert course.full_name == "ą" * 255
+    assert course.short_name == "ż" * 100

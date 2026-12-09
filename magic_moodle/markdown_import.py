@@ -650,6 +650,12 @@ def import_markdown_course(
     if not isinstance(course_short, str) or not course_short.strip():
         raise MarkdownImportError("Nazwa skrócona kursu musi być niepustym tekstem.")
     course_title, course_short = course_title.strip(), course_short.strip()
+    # A generated course should satisfy the same name constraints as the
+    # local publish planner, before the importer writes the first file.
+    if len(course_title) > 255 or any(ord(char) < 32 for char in course_title):
+        raise MarkdownImportError("Tytuł kursu musi mieć do 255 znaków bez znaków sterujących.")
+    if len(course_short) > 100 or any(ord(char) < 32 for char in course_short):
+        raise MarkdownImportError("Nazwa skrócona kursu musi mieć do 100 znaków bez znaków sterujących.")
 
     # Resolve Book limits before the first write. Keep the validated parts so
     # the generated Book comes from the same source revision we just checked.
