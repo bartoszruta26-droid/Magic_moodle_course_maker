@@ -1,0 +1,7 @@
+"karta","sytuacja","klucz"
+"PPO1","Za sukces uznano tylko dobry wynik.","30/100 wobec 40/100: −10 punktów procentowych dla A minus B."
+"PPO2","Za sukces uznano wynik dobry lub pośredni.","90/100 wobec 70/100: +20 punktów procentowych dla A minus B."
+"PPO3","Czytelnik twierdzi, że jeden z dwóch wyników musi być błędny, bo mają różne znaki.","Sprawdź definicję sukcesu; oba rachunki są zgodne z tymi samymi danymi."
+"PPO4","Autor zobaczył wyniki i w artykule podał tylko korzystniejszy próg.","Zapisz, że wybór nastąpił po odczycie danych; poszukaj protokołu i pełnej tabeli."
+"PPO5","Dwa badania raportują odpowiednio tylko próg dobry i tylko próg co najmniej pośredni.","Nie porównuj tych odsetków jako tego samego wyniku. Poszukaj liczebności kategorii i uzgodnij wspólną definicję."
+"PPO6","Raport podaje 90/100 i 70/100 dla wyniku co najmniej pośredniego, ale nie rozbija tej grupy.","Nie można odtworzyć odsetków dobrego wyniku. Brak podziału nie oznacza zera."

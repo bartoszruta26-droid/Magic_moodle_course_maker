@@ -1,0 +1,7 @@
+"karta","sytuacja","klucz"
+"KPO1","Dla A i B z poprzedniego ćwiczenia liczymy OR dla dobrego wyniku.","(30/70)/(40/60) ≈ 0,64; to OR dla jednego progu, nie wspólny OR."
+"KPO2","Dla tych samych osób liczymy OR dla dobrego lub pośredniego wyniku.","(90/10)/(70/30) ≈ 3,86. To wskazówka, by sprawdzić założenie modelu; dwie liczby nie są formalnym testem."
+"KPO3","Przydzielono kody słaby=0, pośredni=1, dobry=2.","Średnie A=1,20 i B=1,10. Podaj kodowanie i nadal pokaż trzy kategorie."
+"KPO4","Przypisano słaby=0, pośredni=1, dobry=10, zachowując kolejność.","Średnie A=3,60 i B=4,30. Znak różnicy odwraca się mimo niezmienionego porządku."
+"KPO5","Raport nazywa wynik OR=1,5, ale nie podaje, co jest sukcesem ani czy użyto modelu porządkowego.","Nie traktuj 1,5 jako wspólnego OR ani jako 50% więcej osób. Odczytaj model, kierunek porównania, progi i niepewność."
+"KPO6","Inne badanie używa zdefiniowanej skali wielopozycyjnej i analizuje średni wynik liczbowy.","Zapisz konstrukcję skali i jednostkę. Nie przenoś automatycznie arbitralnego kodowania trzech kategorii do uzasadnionej skali punktowej."

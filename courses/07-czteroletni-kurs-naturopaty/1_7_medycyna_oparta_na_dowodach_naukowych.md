@@ -1898,6 +1898,44 @@ Rozdziel wynik możliwy do określenia, lecz nieodnotowany, od wyniku, którego 
 
 1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.9](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
 
+<a id="prog-wyniku-porzadkowego"></a>
+
+### 1.7.49.45. Dwa progi tej samej skali odpowiadają na różne pytania
+
+Wynik ma trzy uporządkowane poziomy: dobry, pośredni, słaby. Przy pełnej obserwacji w ramieniu A jest 30, 60 i 10 osób, a w B 40, 30 i 30. Próg „tylko dobry” daje różnicę A minus B równą −10 punktów procentowych; próg „co najmniej pośredni” daje +20. Zmiana znaku nie jest błędem rachunkowym: zmienia się definicja zdarzenia. Wybierz uzasadniony próg przed odczytem wyników i zachowaj pełny rozkład.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+| --- | --- | --- |
+| PPO1 | Za sukces uznano tylko dobry wynik. | 30/100 wobec 40/100: −10 punktów procentowych dla A minus B. |
+| PPO2 | Za sukces uznano wynik dobry lub pośredni. | 90/100 wobec 70/100: +20 punktów procentowych dla A minus B. |
+| PPO3 | Czytelnik twierdzi, że jeden z dwóch wyników musi być błędny, bo mają różne znaki. | Sprawdź definicję sukcesu; oba rachunki są zgodne z tymi samymi danymi. |
+| PPO4 | Autor zobaczył wyniki i w artykule podał tylko korzystniejszy próg. | Zapisz, że wybór nastąpił po odczycie danych; poszukaj protokołu i pełnej tabeli. |
+| PPO5 | Dwa badania raportują odpowiednio tylko próg dobry i tylko próg co najmniej pośredni. | Nie porównuj tych odsetków jako tego samego wyniku. Poszukaj liczebności kategorii i uzgodnij wspólną definicję. |
+| PPO6 | Raport podaje 90/100 i 70/100 dla wyniku co najmniej pośredniego, ale nie rozbija tej grupy. | Nie można odtworzyć odsetków dobrego wyniku. Brak podziału nie oznacza zera. |
+
+**Praca własna:** [karta PPO (CSV)](media/1_7_karta_progi_porzadkowe.csv). Dla każdego wyniku zapisz definicję, kierunek efektu i informację, której brakuje. Przykłady metodyczne, nie zalecenia kliniczne.
+
+1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.6.1–2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
+<a id="model-i-kodowanie-kategorii"></a>
+
+### 1.7.49.46. Porządek kategorii nie wyznacza odległości między nimi
+
+Rozkład kategorii można opisać bez nadawania im liczbowych odstępów. W modelu proporcjonalnych szans jeden iloraz szans opisuje oba progi, jeżeli wspólny efekt na skali logarytmu szans jest rozsądnym założeniem. Pojedynczy iloraz dla jednego progu nie jest takim wynikiem. Średnia z kodów to jeszcze inne podejście: zmiana odstępów między kodami może zmienić wniosek, nawet jeśli nie zmienia kolejności kategorii.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+| --- | --- | --- |
+| KPO1 | Dla A i B z poprzedniego ćwiczenia liczymy OR dla dobrego wyniku. | (30/70)/(40/60) ≈ 0,64; to OR dla jednego progu, nie wspólny OR. |
+| KPO2 | Dla tych samych osób liczymy OR dla dobrego lub pośredniego wyniku. | (90/10)/(70/30) ≈ 3,86. To wskazówka, by sprawdzić założenie modelu; dwie liczby nie są formalnym testem. |
+| KPO3 | Przydzielono kody słaby=0, pośredni=1, dobry=2. | Średnie A=1,20 i B=1,10. Podaj kodowanie i nadal pokaż trzy kategorie. |
+| KPO4 | Przypisano słaby=0, pośredni=1, dobry=10, zachowując kolejność. | Średnie A=3,60 i B=4,30. Znak różnicy odwraca się mimo niezmienionego porządku. |
+| KPO5 | Raport nazywa wynik OR=1,5, ale nie podaje, co jest sukcesem ani czy użyto modelu porządkowego. | Nie traktuj 1,5 jako wspólnego OR ani jako 50% więcej osób. Odczytaj model, kierunek porównania, progi i niepewność. |
+| KPO6 | Inne badanie używa zdefiniowanej skali wielopozycyjnej i analizuje średni wynik liczbowy. | Zapisz konstrukcję skali i jednostkę. Nie przenoś automatycznie arbitralnego kodowania trzech kategorii do uzasadnionej skali punktowej. |
+
+**Praca własna:** [karta KPO (CSV)](media/1_7_karta_model_porzadkowy.csv). Dla każdego wyniku zapisz definicję, kierunek efektu i informację, której brakuje. Przykłady metodyczne, nie zalecenia kliniczne.
+
+1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.6.1–2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
