@@ -118,6 +118,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.46: pojednanie i częstotliwość przystępowania do pokuty](02_07_kodeks_kanonow_kosciolow_wschodnich.md#pojednanie-i-czestotliwosc) · [Karta ćwiczeń CSV](assets/02_07_karta_pojednania_i_czestotliwosci.csv).
 - [Warsztat 5.47: tryb zwyczajny i wyjątki w sakramencie pokuty](02_07_kodeks_kanonow_kosciolow_wschodnich.md#tryb-zwyczajny-i-wyjatek-pokuty) · [Karta ćwiczeń CSV](assets/02_07_karta_trybu_spowiedzi_i_wyjatku.csv).
 - [Warsztat 5.48: święcenia, uprawnienie i zakres jego użycia](02_07_kodeks_kanonow_kosciolow_wschodnich.md#szafarz-i-uprawnienie-pokuty) · [Karta ćwiczeń CSV](assets/02_07_karta_szafarza_i_uprawnienia_pokuty.csv).
+- [Warsztat 5.49: źródło i nadanie uprawnienia](02_07_kodeks_kanonow_kosciolow_wschodnich.md#nadanie-uprawnienia-pokuty) · [Karta NUP (CSV)](assets/02_07_karta_nadania_uprawnienia_pokuty.csv).
+- [Warsztat 5.50: niebezpieczeństwo śmierci, cofnięcie i ustanie](02_07_kodeks_kanonow_kosciolow_wschodnich.md#zagrozenie-zycia-i-cofniecie-uprawnienia) · [Karta ZUP (CSV)](assets/02_07_karta_zagrozenia_i_cofniecia_uprawnienia.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II

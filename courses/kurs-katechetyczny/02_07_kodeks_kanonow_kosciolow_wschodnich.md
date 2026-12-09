@@ -940,6 +940,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karta SUP (CSV)](assets/02_07_karta_szafarza_i_uprawnienia_pokuty.csv). Dla SUP2 i SUP4 przygotuj trzy pola notatki: adresat, źródło uprawnienia, wymienione warunki. Nie orzekaj ważności rzeczywistego sakramentu w ćwiczeniu. Parafrazę porównano z oficjalnym tekstem łacińskim 9 XII 2026 czasu polskiego. Materiał nie jest przekładem urzędowym ani rozstrzygnięciem indywidualnym.
 
+<a id="nadanie-uprawnienia-pokuty"></a>
+
+### 5.49. Uprawnienie przełożonego z urzędu a szczególne nadanie
+
+[CCEO, kan. 723 §2 i 724 §§1–2](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] rozróżnia własne uprawnienie związane z urzędem od kompetencji do jego nadania prezbiterowi. Kan. 723 §2 dotyczy przełożonego będącego kapłanem w instytucie zakonnym lub stowarzyszeniu życia wspólnego na wzór zakonników, prawa papieskiego lub patriarchalnego. Zakres obejmuje członków własnego instytutu oraz osoby przebywające w jego domu dniem i nocą. W przypadku nadania specjalnego kan. 724 §1 przypisuje hierarsze miejsca nadanie względem wszystkich wiernych. Kan. 724 §2 pozwala przełożonemu instytutu życia konsekrowanego, jeżeli ma wykonawczą władzę rządzenia, nadać prezbiterowi uprawnienie wskazane w kan. 723 §2 zgodnie z typikiem lub statutami.
+
+| Karta | Fikcyjna sytuacja | Kanon | Rozróżnienie |
+|---|---|---|---|
+| NUP1 | Przełożony instytutu prawa patriarchalnego jest kapłanem. Pytanie dotyczy członka tego instytutu. | 723 §2 | Norma przewiduje źródło uprawnienia z urzędu wobec członków. Nie uogólniaj tego na nieograniczoną grupę wiernych. |
+| NUP2 | Przełożony jest kapłanem, a fikcyjna osoba z zewnątrz przyszła do domu tylko na krótki wieczorny wykład. | 723 §2 | Nie utożsamiaj jednorazowej obecności z przebywaniem w domu dniem i nocą. Sprawdź, czy istnieje inna podstawa. |
+| NUP3 | Fikcyjny prezbiter prosi o specjalne nadanie uprawnienia względem dowolnych wiernych. | 724 §1 | W tym trybie właściwy jest wyłącznie hierarcha miejsca. Nie przenoś na to nadanie reguły dotyczącej uprawnienia przełożonego z urzędu. |
+| NUP4 | Przełożony instytutu życia konsekrowanego ma władzę wykonawczą. Zamierza nadać prezbiterowi uprawnienie w zakresie kan. 723 §2. | 724 §2 | Odczytaj typik lub statuty oraz zakres nadania. Nie rozszerzaj go automatycznie na wszystkich wiernych. |
+
+**Ćwiczenie:** [karta NUP (CSV)](assets/02_07_karta_nadania_uprawnienia_pokuty.csv). Porównaj NUP1 i NUP4: zapisz, kto ma uprawnienie, kto może je nadać i wobec kogo ono działa. Tekst łaciński sprawdzono 9 XII 2026. Parafraza ma charakter dydaktyczny i nie rozstrzyga ważności ani godziwości konkretnego sakramentu.
+
+<a id="zagrozenie-zycia-i-cofniecie-uprawnienia"></a>
+
+### 5.50. Niebezpieczeństwo śmierci, cofnięcie i ustanie uprawnienia
+
+[CCEO, kan. 725 i 726 §§1–3](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7] oddziela szczególną normę absolucji w niebezpieczeństwie śmierci od zwykłego trwania uprawnienia. W niebezpieczeństwie śmierci każdy kapłan może ważnie i godziwie udzielić rozgrzeszenia od wszelkich grzechów, również w obecności innego kapłana mającego uprawnienie. Poza tym przypadkiem nie zastępuje to zwykłej podstawy. Cofnięcie w kan. 726 §1 wymaga poważnej przyczyny, a zasięg skutku §2 zależy od tego, która właściwa władza cofa uprawnienie. §3 wymienia także utratę urzędu, przynależności do eparchii albo miejsca zamieszkania jako podstawy ustania wskazanego w nim uprawnienia z kan. 722 §4.
+
+| Karta | Fikcyjna sytuacja | Kanon | Rozróżnienie |
+|---|---|---|---|
+| ZUP1 | W fikcyjnym przykładzie zachodzi niebezpieczeństwo śmierci, a obecny jest również inny kapłan ze zwykłym uprawnieniem. | 725 | Obecność drugiego kapłana nie znosi szczególnej normy. Nie wyprowadzaj z tego zwyczajnego uprawnienia poza opisaną sytuacją. |
+| ZUP2 | Notatka używa słowa «odwołano», ale nie wskazuje organu, podstawy ani powodu ingerencji. | 726 §§1–2 | Cofnięcie wymaga poważnej przyczyny. Bez wskazania właściwej władzy i źródła uprawnienia nie ustalaj zasięgu skutku. |
+| ZUP3 | W jednym dossier cofnięcia dokonał hierarcha, o którym mowa w 722 §4; w drugim inna właściwa władza. | 726 §2 | Pierwszy skutek opisano jako powszechny, drugi ogranicza się do obszaru właściwości cofającego. To rozróżnienie nie przesądza o innych podstawach uprawnienia. |
+| ZUP4 | W scenariuszu ustał urząd będący podstawą uprawnienia z kan. 722 §4. Nie wydano odrębnego aktu cofnięcia. | 726 §3 | Cofnięcie i ustanie to odrębne przypadki. Sprawdź powiązanie konkretnego uprawnienia z utraconą podstawą. |
+
+**Ćwiczenie:** [karta ZUP (CSV)](assets/02_07_karta_zagrozenia_i_cofniecia_uprawnienia.csv). Porównaj ZUP2 i ZUP4: w pierwszym scenariuszu pytasz o akt i właściwą władzę, w drugim o ustanie podstawy. Tekst łaciński sprawdzono 9 XII 2026. Parafraza ma charakter dydaktyczny i nie rozstrzyga ważności ani godziwości konkretnego sakramentu.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
@@ -950,7 +980,7 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 5. Franciszek. [Competentias quasdam decernere](https://www.vatican.va/content/francesco/it/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). List apostolski motu proprio, 11 II 2022. Art. 6, 7, 10 i postanowienie końcowe o wejściu w życie. Tekst włoski; odczyt 4 XII 2026.
 6. Franciszek. [Competentias quasdam decernere: wersja angielska](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220211-motu-proprio-assegnare-alcune-competenze.html). Serwis Stolicy Apostolskiej. Druga wersja językowa tego samego dokumentu, nie odrębna norma; odczyt 4 XII 2026.
 
-7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego.
+7. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium, tytuły XV i XVI](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html). 18 X 1990. Kan. 617–630 (tytuł XV; kan. 627–630 sprawdzono 7 XII 2026), kan. 692–694, 696 §§1–3, 699 §§1–3, 700 §§1–2, 701–702, 703 §§1–2 i 704–705 (sprawdzono 8 XII 2026) oraz kan. 695 §1–2, 697 i 710 (tytuł XVI), tekst łaciński promulgacyjny; odczyt odpowiednio 4 i 5 XII 2026. Parafrazy własne. Kan. 706–707, 711–712 i 718–719 sprawdzono 8 XII 2026; kan. 720–723 §1 sprawdzono 9 XII 2026 czasu polskiego. Kan. 723 §2 i 724–726 sprawdzono 9 XII 2026.
 8. Ioannes Paulus II. [Sacri Canones](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_sacri-canones.html). Konstytucja apostolska, 18 X 1990. AAS 82 (1990), s. 1033–1044. Końcowe postanowienia o promulgacji i początku obowiązywania; wersja łacińska, odczyt 4 XII 2026.
 
 9. Leo XIV. [Mutua Concordia, wydanie łacińskie](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html). Motu proprio, 29 VIII 2026. Art. 1–2, odwołanie do kan. 152 i klauzula promulgacyjna; odczyt 4 XII 2026.
