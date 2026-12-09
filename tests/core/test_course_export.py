@@ -2262,3 +2262,51 @@ def test_course_validator_checks_short_intro_without_rewriting_source(tmp_path):
             with pytest.raises(ValueError, match="20 000"):
                 export_course_json(candidate, destination)
             assert destination.read_bytes() == baseline
+
+
+def test_validation_rejects_duplicate_activity_identity_at_the_same_boundary_as_export(tmp_path):
+    from dataclasses import replace
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path / "course")
+    section = course.sections[0]
+    activity = section.activities[0]
+    duplicate = replace(activity, name="Inna nazwa tej samej strony")
+    combined = replace(course, sections=(replace(section, activities=(activity, duplicate)),))
+    destination = tmp_path / "manifest.json"
+    baseline = export_course_json(course, destination).read_bytes()
+
+    err, = validate_course(combined).errors
+    assert err.code == "DUPLICATE_ACTIVITY_IDENTITY"
+    assert err.path.endswith("section.yaml") and "page.md" in err.message
+    with pytest.raises(ValueError, match="Powtórzona aktywność"):
+        export_course_json(combined, destination)
+    assert destination.read_bytes() == baseline
+
+    distinct_sections = replace(course, sections=(section, replace(section, id="s2")))
+    assert not validate_course(distinct_sections).errors
+    assert course_manifest(distinct_sections)["statistics"]["activity_count"] == 2
+
+
+def test_validation_rejects_activity_fields_that_cannot_form_a_manifest(tmp_path):
+    from dataclasses import replace
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path / "course")
+    section = course.sections[0]
+    activity = section.activities[0]
+    for fields, code in (
+        ({"kind": " "}, "ACTIVITY_IDENTITY_INVALID"),
+        ({"ref": None}, "ACTIVITY_IDENTITY_INVALID"),
+        ({"ref": "   "}, "ACTIVITY_IDENTITY_INVALID"),
+        ({"name": ""}, "ACTIVITY_NAME_INVALID"),
+        ({"name": False}, "ACTIVITY_NAME_INVALID"),
+    ):
+        candidate = replace(course, sections=(
+            replace(section, activities=(replace(activity, **fields),)),
+        ))
+        assert [x.code for x in validate_course(candidate).errors] == [code]
+        with pytest.raises(ValueError, match="niepustym tekstem"):
+            course_manifest(candidate)

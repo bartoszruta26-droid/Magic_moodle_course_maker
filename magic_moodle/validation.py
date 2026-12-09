@@ -12,7 +12,7 @@ from .activity_urls import resolve_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
 from .gift import LEGACY_MED10_COURSE
 from .glossary_options import glossary_issue
-from .models import Course
+from .models import Activity, Course
 from .quiz_options import EMPTY, INVALID, quiz_bank_issue
 from .visibility import has_invalid_explicit_visibility, valid_visibility_flag
 
@@ -80,7 +80,23 @@ def validate_course(course: Course) -> ValidationReport:
             report.add("warning", "SECTION_SUMMARY_MISSING", section.path,
                        "Brak opcjonalnego pliku section.md.")
 
+        seen_activity_keys: set[tuple[str, str]] = set()
         for activity in section.activities:
+            if not isinstance(activity, Activity) or any(
+                not isinstance(value, str) or not value.strip()
+                for value in (activity.kind, activity.ref)
+            ):
+                report.add("error", "ACTIVITY_IDENTITY_INVALID", config,
+                           "Typ i odwołanie aktywności muszą być niepustym tekstem.")
+                continue
+            key = (activity.kind, activity.ref)
+            if key in seen_activity_keys:
+                report.add("error", "DUPLICATE_ACTIVITY_IDENTITY", config,
+                           f"Powtórzona aktywność w sekcji {section.id!r}: {activity.kind!r}, {activity.ref!r}.")
+            seen_activity_keys.add(key)
+            if not isinstance(activity.name, str) or not activity.name.strip():
+                report.add("error", "ACTIVITY_NAME_INVALID", config,
+                           f"Nazwa aktywności {activity.ref!r} musi być niepustym tekstem.")
             if has_invalid_explicit_visibility(activity.config):
                 report.add("error", "ACTIVITY_VISIBILITY_INVALID", config,
                            f"Pole visible aktywności {activity.ref!r} musi mieć wartość 0, 1 albo logiczną.")
