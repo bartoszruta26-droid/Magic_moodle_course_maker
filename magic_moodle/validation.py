@@ -7,6 +7,7 @@ from pathlib import Path
 import yaml
 
 from .activity_intro import valid_assignment_intro
+from .activity_urls import resolve_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
 from .gift import LEGACY_MED10_COURSE
 from .glossary_options import glossary_issue
@@ -155,6 +156,14 @@ def validate_course(course: Course) -> ValidationReport:
                 if issue is not None:
                     code, message = issue
                     report.add("error", code, target, f"Słownik {activity.ref!r}: {message}")
+
+            elif activity.kind == "url":
+                _, issue = resolve_activity_url(activity.resource, activity.config)
+                if issue == "URL_ADDRESS_MISSING":
+                    report.add("error", issue, target, "Odnośnik nie zawiera pola externalurl/url.")
+                elif issue is not None:
+                    report.add("error", issue, target,
+                               "Odnośnik musi być bezwzględnym adresem HTTP lub HTTPS.")
 
             elif activity.kind == "quiz":
                 if not activity.resource:

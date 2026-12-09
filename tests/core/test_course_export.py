@@ -2117,3 +2117,43 @@ def test_glossary_validation_matches_portable_export_preflight(tmp_path):
             export_course_json(candidate, manifest)
         assert any(str(exc.value).endswith(x.message) for x in errors)
         assert manifest.read_bytes() == previous
+
+
+def test_url_validation_uses_export_and_plan_address_precedence(tmp_path):
+    import pytest
+    import yaml
+    from magic_moodle.validation import validate_course
+    from magic_moodle.moodle_publish import build_publish_plan
+
+    source = tmp_path / "synthetic"
+    _course(source)
+    section = source / "sections" / "01"
+    config = section / "section.yaml"
+    url_config = section / "link.yaml"
+    output = tmp_path / "manifest.json"
+    good = "https://example.invalid/course"
+
+    def load(resource, module):
+        config.write_text(yaml.safe_dump({"id": "s1", "name": "Sekcja", "modules": [
+            {"type": "url", "ref": "link.yaml", "name": "Link", **module}
+        ]}), encoding="utf-8")
+        url_config.write_text(yaml.safe_dump({"url": resource}), encoding="utf-8")
+        return load_course(source)
+
+    candidate = load({}, {"externalurl": good})
+    assert validate_course(candidate).ok
+    assert build_publish_plan(candidate, 1).activities[0]["externalurl"] == good
+    previous = export_course_json(candidate, output).read_bytes()
+
+    for resource, fields, finding in (
+        ({}, {}, "URL_ADDRESS_MISSING"),
+        ({"url": "   "}, {"externalurl": good}, "URL_ADDRESS_MISSING"),
+        ({"url": "course/unit"}, {"externalurl": good}, "URL_ADDRESS_INVALID"),
+    ):
+        bad = load(resource, fields)
+        assert [x.code for x in validate_course(bad).errors] == [finding]
+        plan = build_publish_plan(bad, 1)
+        assert not plan.activities and plan.warnings
+        with pytest.raises(ValueError):
+            export_course_json(bad, output)
+        assert output.read_bytes() == previous

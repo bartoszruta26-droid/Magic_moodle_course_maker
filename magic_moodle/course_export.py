@@ -13,7 +13,7 @@ from pathlib import Path
 from typing import Any
 
 from .activity_intro import valid_assignment_intro, valid_short_intro
-from .activity_urls import normalize_activity_url
+from .activity_urls import resolve_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
 from .gift import LEGACY_MED10_COURSE
 from .io_utils import atomic_write_text
@@ -132,11 +132,10 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
         if issue is not None:
             raise ValueError(f"Słownik {activity.ref!r}: {issue[1]}")
     elif activity.kind == "url":
-        url = (activity.resource.get("externalurl") or activity.resource.get("url")
-               or activity.config.get("externalurl") or activity.config.get("url"))
-        if not isinstance(url, str) or not url.strip():
+        _, issue = resolve_activity_url(activity.resource, activity.config)
+        if issue == "URL_ADDRESS_MISSING":
             raise ValueError(f"Odnośnik {activity.ref!r}: brak adresu.")
-        if normalize_activity_url(url) is None:
+        if issue is not None:
             raise ValueError(
                 f"Odnośnik {activity.ref!r}: wymagany jest bezwzględny adres HTTP lub HTTPS."
             )

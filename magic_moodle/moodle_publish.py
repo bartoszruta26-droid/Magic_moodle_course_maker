@@ -12,7 +12,7 @@ from typing import Any
 from urllib.parse import unquote, urlsplit
 
 from .activity_intro import valid_assignment_intro, valid_short_intro
-from .activity_urls import normalize_activity_url
+from .activity_urls import resolve_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering
 from .gift import LEGACY_MED10_COURSE, GiftParseError, parse_gift, validate_question_bank
 from .io_utils import atomic_write_text
@@ -634,19 +634,13 @@ def build_publish_plan(course: Course, category_id: int) -> PublishPlan:
                 item["chapters"] = planned_chapters
                 item["numbering"] = numbering
             if activity.kind == "url":
-                target_url = (
-                    activity.resource.get("externalurl")
-                    or activity.resource.get("url")
-                    or activity.config.get("externalurl")
-                    or activity.config.get("url")
-                )
-                if not isinstance(target_url, str) or not target_url.strip():
+                normalized_url, issue = resolve_activity_url(activity.resource, activity.config)
+                if issue == "URL_ADDRESS_MISSING":
                     warnings.append(
                         f"Aktywność URL '{activity.name}' nie zawiera pola externalurl/url."
                     )
                     continue
-                normalized_url = normalize_activity_url(target_url)
-                if normalized_url is None:
+                if issue is not None:
                     warnings.append(
                         f"Aktywność URL '{activity.name}' ma nieprawidłowy adres: "
                         "wymagany jest bezwzględny adres HTTP lub HTTPS."
