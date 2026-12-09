@@ -8,20 +8,35 @@ from typing import Any
 
 
 def manifest_json_value(value: Any) -> Any:
+    """Copy JSON-compatible values and reject circular container references."""
+    try:
+        return _convert(value, set())
+    except RecursionError as error:
+        raise ValueError("Struktura manifestu JSON jest zbyt głęboka.") from error
+
+
+def _convert(value: Any, active: set[int]) -> Any:
     if isinstance(value, (datetime, date)):
         return value.isoformat()
     if isinstance(value, Path):
         return value.as_posix()
-    if isinstance(value, dict):
-        result: dict[str, Any] = {}
-        for key, item in value.items():
-            json_key = str(key)
-            if json_key in result:
-                raise ValueError("Powtórzony klucz po konwersji do JSON.")
-            result[json_key] = manifest_json_value(item)
-        return dict(sorted(result.items()))
-    if isinstance(value, (list, tuple)):
-        return [manifest_json_value(item) for item in value]
+    if isinstance(value, (dict, list, tuple)):
+        identity = id(value)
+        if identity in active:
+            raise ValueError("Manifest JSON nie może zawierać odwołań cyklicznych.")
+        active.add(identity)
+        try:
+            if isinstance(value, dict):
+                result: dict[str, Any] = {}
+                for key, item in value.items():
+                    json_key = str(key)
+                    if json_key in result:
+                        raise ValueError("Powtórzony klucz po konwersji do JSON.")
+                    result[json_key] = _convert(item, active)
+                return dict(sorted(result.items()))
+            return [_convert(item, active) for item in value]
+        finally:
+            active.remove(identity)
     if isinstance(value, float) and not math.isfinite(value):
         raise ValueError("Manifest JSON nie może zawierać NaN ani nieskończoności.")
     if value is None or isinstance(value, (str, int, float, bool)):

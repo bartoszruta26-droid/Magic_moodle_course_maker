@@ -2475,3 +2475,30 @@ def test_metadata_preflight_matches_json_export_and_preserves_existing_file(tmp_
         "when": "2026-12-09", "steps": ["pierwszy", "drugi"],
     }
     assert isinstance(valid.metadata["custom"]["when"], date)
+
+
+def test_manifest_rejects_circular_metadata_without_replacing_export(tmp_path):
+    from dataclasses import replace
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path / "course")
+    dest = tmp_path / "manifest.json"
+    baseline = export_course_json(course, dest).read_bytes()
+    repeating = {"label": "Wspólny opis"}
+    valid = replace(course, metadata={**course.metadata, "one": repeating, "two": [repeating]})
+    assert not validate_course(valid).errors
+    snapshot = course_manifest(valid)["course"]["metadata"]
+    assert snapshot["one"] == snapshot["two"][0] == {"label": "Wspólny opis"}
+    assert snapshot["one"] is not snapshot["two"][0]
+
+    parent = {}
+    child = [parent]
+    parent["child"] = child
+    invalid = replace(course, metadata={**course.metadata, "custom": parent})
+    issue, = validate_course(invalid).errors
+    assert issue.code == "COURSE_METADATA_JSON_INVALID"
+    assert "odwołań cyklicznych" in issue.message
+    with pytest.raises(ValueError, match="odwołań cyklicznych"):
+        export_course_json(invalid, dest)
+    assert dest.read_bytes() == baseline
