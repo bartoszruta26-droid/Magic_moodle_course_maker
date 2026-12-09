@@ -114,7 +114,7 @@ Przykładowe pytanie do pracowni: „Czy możemy uzyskać ocenialną TLC i odczy
 | OP3: różne FRC z dwóch metod, jedna bez komentarza o jakości | Zgłoś rozbieżność i brak oceny jakości; nie obliczaj z nich średniej. |
 | OP4: raport podaje RV 1,8 l i objętość zapasową wydechową 0,7 l z tej samej fikcyjnej próby | FRC w ćwiczeniu wynosi 2,5 l; bez danych odniesienia nie oceniaj jej klinicznie. |
 
-W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpierw zasłoń odpowiedzi. Każdy wiersz opisz w dwóch zdaniach: „co potwierdza raport” i „czego nie potwierdza”. [Jedenaście pytań GIFT](question-bank/4_5.gift) są źródłowym plikiem z kluczem dla prowadzącego, nie gotowym quizem uczestnika.
+W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpierw zasłoń odpowiedzi. Każdy wiersz opisz w dwóch zdaniach: „co potwierdza raport” i „czego nie potwierdza”. [Trzynaście pytań GIFT](question-bank/4_5.gift) to źródłowym plikiem z kluczem dla prowadzącego, nie gotowym quizem uczestnika.
 
 ### 3.1. Ten sam RV/TLC może wynikać z różnych objętości
 
@@ -128,6 +128,21 @@ W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpi
 | IL4 | Wartość RV jest w bieżącym raporcie, a TLC tylko w opisie ze starszego badania. | Nie łącz wartości w nowy iloraz. Zapisz daty i poproś o odczyt z tej samej sesji. |
 
 **Ćwiczenie:** [karta RV/TLC i mianownika (CSV)](materialy/4_5_karta_rv_tlc_i_mianownika.csv). W IL1 rozdziel zmianę ilorazu od zmiany RV. W IL2 powiedz, czego jeszcze brakuje, by opisać wzorzec względem odniesienia. Fikcyjne liczby służą wyłącznie lekturze raportu, nie wyznaczaniu progów, rozpoznaniu ani instruktażowi pomiaru.
+
+<a id="tlc-i-wzorzec-mieszany"></a>
+
+### 3.2. Niska FVC przy niskim FEV₁/FVC: czego nie rozstrzyga spirometria
+
+[Standard interpretacyjny ERS/ATS, ryc. 10 i część o wzorcu mieszanym](https://publications.ersnet.org/content/erj/60/1/2101499) [2] opiera to rozróżnienie na dwóch ocenialnych wynikach poniżej dolnych granic ich własnych zakresów odniesienia: FEV₁/FVC i TLC. Przy niskich FEV₁/FVC oraz FVC bez wiarygodnego pomiaru TLC nie można rozstrzygnąć, czy współistnieje restrykcja. Obniżona FVC może wiązać się m.in. ze zwiększoną objętością zalegającą. W ćwiczeniu najpierw sprawdź jakość i źródło pomiaru TLC, następnie odczytaj wartości względem ich granic osobno. Klasyfikacja fizjologiczna nie jest rozpoznaniem przyczyny choroby.
+
+| Karta | Fikcyjna informacja | Wniosek do zapisania |
+|---|---|---|
+| WMT1 | FEV₁/FVC oraz FVC poniżej dolnej granicy normy. Brak ocenialnej TLC. | Raport nie pozwala potwierdzić ani wykluczyć towarzyszącej restrykcji. Nie rozpoznawaj wzorca mieszanego z samej FVC. |
+| WMT2 | FEV₁/FVC poniżej granicy, TLC w zakresie odniesienia, RV podwyższona w ocenialnej sesji. | Kryterium wzorca mieszanego nie jest spełnione. Podwyższona RV może pomóc wyjaśnić obniżoną FVC, jeżeli ją opisano. |
+| WMT3 | FEV₁/FVC i TLC poniżej dolnych granic odniesienia; obie wartości ocenialne i z tej samej oceny. | W ćwiczeniu spełniono fizjologiczne kryterium wzorca mieszanego. Nie przypisuj przyczyny klinicznej. |
+| WMT4 | TLC poniżej dolnej granicy przy FEV₁/FVC w zakresie odniesienia; obie wartości ocenialne. | Obniżona TLC wspiera klasyfikację restrykcyjną, ale bez obniżonego FEV₁/FVC kryterium wzorca mieszanego nie jest spełnione. |
+
+**Ćwiczenie:** [karta TLC i wzorca mieszanego (CSV)](materialy/4_5_karta_tlc_i_wzorca_mieszanego.csv). Porównaj WMT1 z WMT2: brak wyniku nie jest równoważny wynikowi w zakresie odniesienia. Źródło odczytano 9 XII 2026. To ćwiczenie z odczytu raportu, nie instrukcja pomiaru ani samodzielnej diagnozy.
 
 ## 4. Materiały i źródła
 

@@ -65,3 +65,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~3,35 l.#To wartość VC, nie RV.
 ~5,05 l.#To raportowana TLC, od której trzeba odjąć VC.
 }
+
+::PUL45_WMT1::FEV₁/FVC i FVC są niskie, ale brakuje ocenialnej TLC. Co wynika z takiego raportu? {
+=Nie rozstrzyga on, czy współistnieje restrykcja.#Tak. Sama niska FVC nie zastępuje ocenialnej TLC.
+~Na pewno potwierdza wzorzec mieszany.#Brakuje jednego kryterium.
+~Na pewno wyklucza restrykcję.#Brak wyniku nie zastępuje wyniku w zakresie odniesienia.
+}
+
+::PUL45_WMT2::Które ocenialne pomiary poniżej własnych dolnych granic spełniają fizjologiczne kryterium wzorca mieszanego? {
+=FEV₁/FVC oraz TLC.#Tak. Obie wielkości muszą spełniać podane kryterium.
+~FEV₁/FVC oraz FVC bez wyniku TLC.#Niska FVC nie zastępuje TLC.
+~TLC oraz RV przy FEV₁/FVC w zakresie odniesienia.#W tym przykładzie brakuje obniżonego FEV₁/FVC.
+}

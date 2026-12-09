@@ -1,0 +1,5 @@
+id,sytuacja,klucz
+"WMT1","FEV₁/FVC oraz FVC poniżej dolnej granicy normy. Brak ocenialnej TLC.","Raport nie pozwala potwierdzić ani wykluczyć towarzyszącej restrykcji. Nie rozpoznawaj wzorca mieszanego z samej FVC."
+"WMT2","FEV₁/FVC poniżej granicy, TLC w zakresie odniesienia, RV podwyższona w ocenialnej sesji.","Kryterium wzorca mieszanego nie jest spełnione. Podwyższona RV może pomóc wyjaśnić obniżoną FVC, jeżeli ją opisano."
+"WMT3","FEV₁/FVC i TLC poniżej dolnych granic odniesienia; obie wartości ocenialne i z tej samej oceny.","W ćwiczeniu spełniono fizjologiczne kryterium wzorca mieszanego. Nie przypisuj przyczyny klinicznej."
+"WMT4","TLC poniżej dolnej granicy przy FEV₁/FVC w zakresie odniesienia; obie wartości ocenialne.","Obniżona TLC wspiera klasyfikację restrykcyjną, ale bez obniżonego FEV₁/FVC kryterium wzorca mieszanego nie jest spełnione."
