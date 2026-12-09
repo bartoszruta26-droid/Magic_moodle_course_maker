@@ -1633,6 +1633,25 @@ W poniższych ćwiczeniach mediana jest nieważona. Wartości od Q1 do Q3 opisuj
 
 **Źródło metodyczne:** Higgins JP, Li T, Deeks JJ, editors. Choosing effect measures and computing estimates of effect. In: Higgins JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al., editors. Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [Rozdział 6, §§6.3.1–6.3.2 i 6.5.2.3](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
 
+<a id="sd-zmiany-pomiary-sparowane"></a>
+
+### 1.7.49.32. Odchylenie standardowe zmiany wymaga informacji o parach
+
+**Cel:** rozróżnić średnią zmianę, odchylenie standardowe pojedynczego pomiaru i odchylenie standardowe indywidualnych zmian. Dla tej samej grupy osób zmierzonych dwukrotnie średnia różnic odpowiada różnicy średnich tych samych osób. Natomiast SD zmiany nie jest różnicą dwóch SD. Dla statystyk obliczonych na tych samych parach można użyć zależności: `SD_zmiany = sqrt(SD_przed² + SD_po² − 2 × r × SD_przed × SD_po)`, gdzie `r` jest korelacją pomiarów przed i po wewnątrz grupy. Jeśli trzeba przyjąć `r` z innego źródła, wynik oznacz jako wartość imputowaną. Zapisz uzasadnienie i sprawdź, czy wniosek zmienia się dla różnych uzasadnionych wartości korelacji.
+
+| ID | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| SDZ1 | W tej samej grupie z kompletem obu pomiarów SD przed i po wynosi po 10, a korelacja dla par r = 0,50. | SD zmiany wynosi 10. Użyto par tej samej grupy, a nie korelacji między grupami. |
+| SDZ2 | Te same SD po 10; przyjęto scenariusze r = 0,00 i r = 0,75, bo rzeczywistej korelacji nie zaraportowano. | Otrzymasz około 14,14 i 7,07. To dwa wyniki zależne od założeń, nie wartości zaobserwowane. |
+| SDZ3 | Raport opisuje pomiar początkowy u 80 osób i końcowy u 65. Nie wiadomo, czy początkowe SD dotyczy właśnie tych 65. | Nie łącz obu SD w rachunku dla par. Ustal sposób wyznaczania statystyk i poszukaj podsumowania dla wspólnej próby. |
+| SDZ4 | Inne badanie wykorzystało tę samą skalę, ale miało znacznie dłuższy odstęp między pomiarami i inną populację. | Nie przenoś korelacji automatycznie. Jeśli użycie wartości jest uzasadnione, opisz źródło, założenia i analizę wrażliwości. |
+| SDZ5 | W dwóch badaniach średnia zmiana wynosi 4 punkty. Jedno nie podaje SD zmiany ani informacji o powiązaniu pomiarów. | Ta sama średnia nie oznacza takiego samego rozrzutu indywidualnych zmian. Odnotuj brak zamiast odejmować SD lub wpisywać zero. |
+| SDZ6 | Zmiana założonej korelacji zmienia wniosek syntezy przy niezmienionych średnich. | Powiedz, że wniosek zależy od założenia o korelacji; przedstaw warianty, zamiast eksponować jeden wybrany wynik. |
+
+**Praca własna:** [karta SDZ (CSV)](media/1_7_karta_sd_zmiany.csv). Przelicz SDZ1 i SDZ2. Następnie zapisz, dlaczego wyniku SDZ3 nie wolno obliczyć z tych dwóch kolumn. Dane są fikcyjne; ćwiczenie nie dotyczy bezpieczeństwa ani skuteczności żadnej metody.
+
+**Źródło metodyczne:** Higgins JP, Li T, Deeks JJ, editors. Choosing effect measures and computing estimates of effect. In: Higgins JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al., editors. Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§§6.5.2.1 i 6.5.2.8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
