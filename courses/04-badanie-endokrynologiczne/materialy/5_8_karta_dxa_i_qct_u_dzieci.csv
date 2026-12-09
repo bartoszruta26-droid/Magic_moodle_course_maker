@@ -1,0 +1,6 @@
+id,sytuacja,klucz
+"DQD1","Pierwszy raport zawiera BMC w gramach, a drugi aBMD w g/cm².","Nie odejmuj liczb. Jedna opisuje zawartość mineralną, druga odnosi ją do pola projekcji."
+"DQD2","W opisie QCT podano objętościową gęstość, a w DXA powierzchniową gęstość. Obie kolumny nazwano «BMD».","Zapisz metodę, jednostkę i lokalizację. Wspólny skrót nie daje podstaw do bezpośredniego porównania ani przeliczenia."
+"DQD3","Opis pediatrycznej pQCT zawiera oszacowanie, ale bez wskazania odpowiednich danych referencyjnych.","Nie zastępuj brakującej bazy normami DXA. Samo uzyskanie liczby nie potwierdza jej interpretacji klinicznej."
+"DQD4","W scenariuszu jest doświadczony zespół i odpowiednie dane referencyjne dla pediatrycznej metody objętościowej.","Odróżnij możliwość użycia w takim kontekście od twierdzenia, że QCT jest preferowanym badaniem pediatrycznym."
+"DQD5","W tabeli pozostawiono tylko «0,82 BMD», bez metody, miejsca i jednostki.","Wstrzymaj porównanie i sprawdź raport źródłowy. Nie odgaduj jednostki z wielkości liczby."

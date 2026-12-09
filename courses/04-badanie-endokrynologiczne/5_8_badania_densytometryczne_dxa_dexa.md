@@ -482,6 +482,22 @@ W osobnej części [stanowiska ISCD dla dzieci i młodzieży](https://iscd.org/l
 
 [Karta precyzji pediatrycznej (CSV)](materialy/5_8_karta_precyzji_pediatrycznej_dxa.csv). W PPD1 i PPD2 wskaż, który z dwóch składników zgodności trzeba jeszcze potwierdzić. Źródło odczytano 9 XII 2026. Materiał nie służy do samodzielnych decyzji klinicznych.
 
+<a id="dxa-qct-pediatryczne-odczyty"></a>
+
+### 8.9. BMC, aBMD i vBMD opisują różne wielkości
+
+[ISCD Pediatric Positions 2019](https://iscd.org/learn/official-positions/pediatric-positions/) (poz. 2) wskazuje DXA jako metodę preferowaną dla zawartości mineralnej kości (BMC, np. w g) i powierzchniowej gęstości mineralnej (aBMD, np. w g/cm²). Wynik objętościowej gęstości mineralnej (vBMD) z metody tomograficznej dotyczy innej wielkości. QCT, pQCT i HR-pQCT są w tym stanowisku przede wszystkim metodami badawczymi u dzieci; użycie kliniczne jest możliwe, gdy dostępne są odpowiednie dane referencyjne i kompetencje. Nie określono preferowanej metody klinicznego QCT u dzieci i młodzieży. W ćwiczeniu najpierw odczytaj metodę, wielkość, jednostkę i lokalizację, a dopiero potem oceń, czy raporty odpowiadają na to samo pytanie.
+
+| ID | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| DQD1 | Pierwszy raport zawiera BMC w gramach, a drugi aBMD w g/cm². | Nie odejmuj liczb. Jedna opisuje zawartość mineralną, druga odnosi ją do pola projekcji. |
+| DQD2 | W opisie QCT podano objętościową gęstość, a w DXA powierzchniową gęstość. Obie kolumny nazwano «BMD». | Zapisz metodę, jednostkę i lokalizację. Wspólny skrót nie daje podstaw do bezpośredniego porównania ani przeliczenia. |
+| DQD3 | Opis pediatrycznej pQCT zawiera oszacowanie, ale bez wskazania odpowiednich danych referencyjnych. | Nie zastępuj brakującej bazy normami DXA. Samo uzyskanie liczby nie potwierdza jej interpretacji klinicznej. |
+| DQD4 | W scenariuszu jest doświadczony zespół i odpowiednie dane referencyjne dla pediatrycznej metody objętościowej. | Odróżnij możliwość użycia w takim kontekście od twierdzenia, że QCT jest preferowanym badaniem pediatrycznym. |
+| DQD5 | W tabeli pozostawiono tylko «0,82 BMD», bez metody, miejsca i jednostki. | Wstrzymaj porównanie i sprawdź raport źródłowy. Nie odgaduj jednostki z wielkości liczby. |
+
+[Karta porównania DXA i QCT (CSV)](materialy/5_8_karta_dxa_i_qct_u_dzieci.csv). W DQD1 i DQD2 wskaż, dlaczego prosta zmiana jednostki nie tworzy porównywalnego pomiaru. Źródło odczytano 9 XII 2026. To ćwiczenie z lektury dokumentacji, nie zalecenie wyboru badania ani instrukcja ekspozycji.
+
 ## 9. Ocena złamań kręgów – VFA
 
 ### 9.1. Cel badania
