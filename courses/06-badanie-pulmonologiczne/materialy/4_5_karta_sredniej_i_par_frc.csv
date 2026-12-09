@@ -1,0 +1,5 @@
+id,sytuacja,wniosek
+"SPF1","Pracownia zatwierdziła trzy pary FRC/IC: 2,95/2,05; 3,00/2,15; 3,05/1,95 l.","Raportowana FRC wynosi 3,00 l, a TLC wynosi 5,05 l jako średnia sum 5,00; 5,15; 5,00 l."
+"SPF2","Na osobnej kartce jest FRC 3,40 l bez powiązanej IC. Pracownia nie włączyła jej do wyznaczenia TLC.","Nie mieszaj jej ze zbiorem zatwierdzonym dla TLC. Brak przypisania IC nie oznacza IC równej zero."
+"SPF3","Raportowana TLC to 5,05 l. Przydatne, uznane przez pracownię VC wynoszą 3,20; 3,35 i 3,30 l.","W tym ćwiczeniu RV wynosi 1,70 l: od raportowanej TLC odjęto największą VC, a nie średnią VC."
+"SPF4","W skrócie raportu zapisano FRC i IC z różnych dni, bez opisu powiązania prób.","Nie odtwarzaj TLC z tych liczb. Ustal, czy istnieje wynik pracowni oparty na odpowiednich próbach z tej samej sesji."

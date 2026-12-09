@@ -86,6 +86,21 @@ Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) be
 
 **Ćwiczenie:** [karta KSF (CSV)](materialy/4_5_karta_klasy_sesji_frc.csv) oraz [bank GIFT](question-bank/4_5.gift). W KSF1 i KSF2 wskaż różne źródła tej samej oceny B. W KSF3 nazwij brakujący składnik. Źródło odczytano 9 XII 2026. Ocena jakości technicznej nie zastępuje rozpoznania ani decyzji o powtórzeniu rzeczywistego badania.
 
+<a id="frc-tlc-i-rv-raportowanie"></a>
+
+### 2.5. Średnia FRC, pary FRC–IC i wybór pojemności życiowej
+
+**Cel:** odtwórz rachunek z już ocenionych przez pracownię, fikcyjnych danych. W części o powiązanej spirometrii [standard ERS/ATS 2023, s. 5 PDF](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=5) [1] opisuje raportowaną FRC jako średnią z akceptowalnych pomiarów wykorzystanych do obliczenia TLC. Raportowana TLC jest średnią sum tych FRC i odpowiadających im powiązanych IC (pojemności wdechowych). RV to różnica między raportowaną TLC a największą odpowiednią VC (pojemnością życiową) z badania. Nie jest to przepis na dobieranie niesprawdzonych prób ani na interpretację pojedynczej liczby bez pełnego raportu.
+
+| Karta | Fikcyjna informacja | Wniosek do zapisania |
+|---|---|---|
+| SPF1 | Pracownia zatwierdziła trzy pary FRC/IC: 2,95/2,05; 3,00/2,15; 3,05/1,95 l. | Raportowana FRC wynosi 3,00 l, a TLC wynosi 5,05 l jako średnia sum 5,00; 5,15; 5,00 l. |
+| SPF2 | Na osobnej kartce jest FRC 3,40 l bez powiązanej IC. Pracownia nie włączyła jej do wyznaczenia TLC. | Nie mieszaj jej ze zbiorem zatwierdzonym dla TLC. Brak przypisania IC nie oznacza IC równej zero. |
+| SPF3 | Raportowana TLC to 5,05 l. Przydatne, uznane przez pracownię VC wynoszą 3,20; 3,35 i 3,30 l. | W tym ćwiczeniu RV wynosi 1,70 l: od raportowanej TLC odjęto największą VC, a nie średnią VC. |
+| SPF4 | W skrócie raportu zapisano FRC i IC z różnych dni, bez opisu powiązania prób. | Nie odtwarzaj TLC z tych liczb. Ustal, czy istnieje wynik pracowni oparty na odpowiednich próbach z tej samej sesji. |
+
+**Ćwiczenie:** [karta SPF (CSV)](materialy/4_5_karta_sredniej_i_par_frc.csv) oraz [bank GIFT](question-bank/4_5.gift). Dla SPF1 zapisz trzy sumy przed obliczeniem średniej. Dla SPF3 zachowaj źródło TLC i wskaż, dlaczego zastosowano 3,35 l, a nie średnią VC. Źródło odczytano 9 XII 2026. Te wyliczenia dotyczą interpretacji fikcyjnego raportu, nie przebiegu manewru ani decyzji klinicznej.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.
@@ -99,7 +114,7 @@ Przykładowe pytanie do pracowni: „Czy możemy uzyskać ocenialną TLC i odczy
 | OP3: różne FRC z dwóch metod, jedna bez komentarza o jakości | Zgłoś rozbieżność i brak oceny jakości; nie obliczaj z nich średniej. |
 | OP4: raport podaje RV 1,8 l i objętość zapasową wydechową 0,7 l z tej samej fikcyjnej próby | FRC w ćwiczeniu wynosi 2,5 l; bez danych odniesienia nie oceniaj jej klinicznie. |
 
-W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpierw zasłoń odpowiedzi. Każdy wiersz opisz w dwóch zdaniach: „co potwierdza raport” i „czego nie potwierdza”. [Dziewięć pytań GIFT](question-bank/4_5.gift) są źródłowym plikiem z kluczem dla prowadzącego, nie gotowym quizem uczestnika.
+W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpierw zasłoń odpowiedzi. Każdy wiersz opisz w dwóch zdaniach: „co potwierdza raport” i „czego nie potwierdza”. [Jedenaście pytań GIFT](question-bank/4_5.gift) są źródłowym plikiem z kluczem dla prowadzącego, nie gotowym quizem uczestnika.
 
 ### 3.1. Ten sam RV/TLC może wynikać z różnych objętości
 

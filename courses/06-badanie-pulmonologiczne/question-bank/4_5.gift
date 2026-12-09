@@ -53,3 +53,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Wpisać A, ponieważ pozostałe klasy są zgodne.#Zgodność nie zastępuje brakującej składowej.
 ~Wpisać odrzucenie całej sesji.#Brak oceny w kopii nie dowodzi odrzucenia.
 }
+
+::PUL45_SPF1::Które dane służą do wyprowadzenia TLC w ćwiczeniu SPF1? {
+=Sumy FRC i odpowiadających im powiązanych IC zaakceptowanych przez pracownię.#Tak. Uśrednia się sumy z właściwych par.
+~Największa FRC dodana do niezależnej największej IC.#Nie. To mogłyby być dwie różne próby.
+~Wszystkie FRC, nawet bez przypisanej IC.#Nie. Brakującej IC nie należy zastępować zerem.
+}
+
+::PUL45_SPF2::W SPF3 raportowana TLC to 5,05 l, a największa odpowiednia VC to 3,35 l. Jaka jest RV w ćwiczeniu? {
+=1,70 l.#Dobrze. Od 5,05 l odejmuje się 3,35 l.
+~3,35 l.#To wartość VC, nie RV.
+~5,05 l.#To raportowana TLC, od której trzeba odjąć VC.
+}
