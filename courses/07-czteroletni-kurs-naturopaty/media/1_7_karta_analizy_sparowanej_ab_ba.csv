@@ -1,0 +1,7 @@
+id,sytuacja,klucz
+"ASB1","16 osób dostarczyło po dwa pomiary. Średnia różnica E minus C wynosi 3, a SD różnic 8.","Błąd standardowy sparowanej różnicy to 8/√16 = 2. Użyj 16 par, nie 32 niezależnych osób."
+"ASB2","Autor podaje średnią i SD oddzielnie dla E i C, bez SD różnic, korelacji ani danych indywidualnych.","Z samych dwóch SD nie odtworzysz dokładnej precyzji różnicy sparowanej. Poszukaj wyniku analizy sparowanej."
+"ASB3","Raport podaje średnią różnicę i przedział ufności z analizy sparowanej, ale brak tabeli surowych wyników.","Brak surowej tabeli nie przesądza o braku użytecznych danych. Sprawdź sposób wyznaczenia przedziału i liczbę par."
+"ASB4","Pierwszy okres wybrano dopiero po uzyskaniu istotnego testu przeniesienia.","To wybór zależny od danych, obarczony ryzykiem błędu. Nie przedstawiaj go jako decyzji ustalonej w protokole."
+"ASB5","Protokół przeglądu z góry ogranicza analizę do pierwszego okresu, uzasadniając nieodwracalność efektu.","Pierwszy okres przypomina porównanie równoległe. Zapisz uzasadnienie, utratę informacji oraz sprawdź, czy takie dane raportowano wybiórczo."
+"ASB6","W obu sekwencjach wyniki okresu drugiego są wyższe, niezależnie od interwencji.","To wzorzec zgodny z wpływem okresu, lecz nie rozstrzyga mechanizmu. Nie stosuj uproszczonego rachunku bez sprawdzenia założeń."

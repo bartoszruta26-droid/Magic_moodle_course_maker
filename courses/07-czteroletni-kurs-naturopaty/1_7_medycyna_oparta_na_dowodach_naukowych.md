@@ -1728,6 +1728,25 @@ W poniższych ćwiczeniach mediana jest nieważona. Wartości od Q1 do Q3 opisuj
 
 **Źródło metodyczne:** Cochrane Handbook for Systematic Reviews of Interventions. Chapter 23: Including variants on randomized trials. Version 6.5. Cochrane; 2024. [§23.1.4–23.1.5](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23). Odczyt 9 XII 2026.
 
+<a id="analiza-sparowana-ab-ba-w-syntezie"></a>
+
+### 1.7.49.37. Badanie krzyżowe w metaanalizie: wynik i precyzja na podstawie par
+
+**Cel:** sprawdzić, czy precyzję oszacowano dla właściwej jednostki analizy. W prostym dwusekwencyjnym badaniu krzyżowym, jeżeli wpływ okresu i przeniesienie efektu nie stanowią problemu, można analizować różnice wyników E − C u tych samych osób. [Cochrane, §23.2.4–23.2.7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23) opisuje planowaną z góry analizę pierwszego okresu, analizę par oraz możliwości odtworzenia danych. Użycie samego pierwszego okresu wymaga uzasadnienia i może utracić dużo informacji. Wybór okresu po obejrzeniu wyników testu przeniesienia nie daje takiej samej ochrony przed błędem jak plan zapisany wcześniej.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| ASB1 | 16 osób dostarczyło po dwa pomiary. Średnia różnica E minus C wynosi 3, a SD różnic 8. | Błąd standardowy sparowanej różnicy to 8/√16 = 2. Użyj 16 par, nie 32 niezależnych osób. |
+| ASB2 | Autor podaje średnią i SD oddzielnie dla E i C, bez SD różnic, korelacji ani danych indywidualnych. | Z samych dwóch SD nie odtworzysz dokładnej precyzji różnicy sparowanej. Poszukaj wyniku analizy sparowanej. |
+| ASB3 | Raport podaje średnią różnicę i przedział ufności z analizy sparowanej, ale brak tabeli surowych wyników. | Brak surowej tabeli nie przesądza o braku użytecznych danych. Sprawdź sposób wyznaczenia przedziału i liczbę par. |
+| ASB4 | Pierwszy okres wybrano dopiero po uzyskaniu istotnego testu przeniesienia. | To wybór zależny od danych, obarczony ryzykiem błędu. Nie przedstawiaj go jako decyzji ustalonej w protokole. |
+| ASB5 | Protokół przeglądu z góry ogranicza analizę do pierwszego okresu, uzasadniając nieodwracalność efektu. | Pierwszy okres przypomina porównanie równoległe. Zapisz uzasadnienie, utratę informacji oraz sprawdź, czy takie dane raportowano wybiórczo. |
+| ASB6 | W obu sekwencjach wyniki okresu drugiego są wyższe, niezależnie od interwencji. | To wzorzec zgodny z wpływem okresu, lecz nie rozstrzyga mechanizmu. Nie stosuj uproszczonego rachunku bez sprawdzenia założeń. |
+
+**Praca własna:** [karta ASB (CSV)](media/1_7_karta_analizy_sparowanej_ab_ba.csv). Dla ASB1 zapisz miarę efektu (3) i jej błąd standardowy (2) w oddzielnych polach. W ASB2 oznacz brak niezbędnej informacji, zamiast liczyć dwa pomiary jednej osoby jak dwie niezależne osoby. Przy analizie przybliżonej opisz założenia i sprawdź jej wrażliwość. Materiał dotyczy fikcyjnych danych i nie jest zaleceniem zmiany ani odstawienia leczenia.
+
+**Źródło metodyczne:** Cochrane Handbook for Systematic Reviews of Interventions. Chapter 23: Including variants on randomized trials. Version 6.5.1. Cochrane. [§23.2.4–23.2.7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
