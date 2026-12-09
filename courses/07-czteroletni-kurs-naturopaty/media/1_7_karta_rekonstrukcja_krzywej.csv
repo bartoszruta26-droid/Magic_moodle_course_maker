@@ -1,0 +1,5 @@
+"karta","sytuacja","klucz"
+"KRD1","Jest czytelna krzywa, ale nie ma tabeli osób pod ryzykiem ani liczby zdarzeń.","Zapisz ograniczenie i nie nazywaj odtworzonego HR dokładnym tylko dzięki czytelnemu wykresowi."
+"KRD2","Dwie krzywe podpisano A i B, lecz tabela pod wykresem nie ma nazw grup.","Przed użyciem potwierdź zgodność grup tabeli i krzywych; nie przypisuj według położenia."
+"KRD3","Od autora otrzymano prawdziwą tabelę wyników zbiorczych, a z wykresu odtworzono czasy pojedynczych wierszy.","Zachowaj oddzielnie wyniki raportowane i wiersze odtworzone."
+"KRD4","W tabeli pod krzywą liczba pod ryzykiem maleje z 50 do 30.","Nie wpisuj automatycznie 20 zdarzeń. Różnica może obejmować zakończenie obserwacji bez zdarzenia."

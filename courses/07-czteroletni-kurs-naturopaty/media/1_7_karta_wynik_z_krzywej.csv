@@ -1,0 +1,5 @@
+"karta","sytuacja","klucz"
+"WZR1","Odtworzono medianę bliską raportowanej; nie sprawdzono odtworzonego HR.","Potwierdzono zbieżność median, nie jakość oszacowania HR."
+"WZR2","Raport podaje skorygowany HR, a z krzywych grupowych uzyskano nieskorygowane porównanie.","Zapisz różne modele. Nie interpretuj różnicy wyłącznie jako błędu odczytu."
+"WZR3","Wynik raportowany i odtworzony odnoszą się do tej samej populacji i punktu końcowego.","Nie licz ich jako dwóch badań. Zastosuj protokół wyboru oraz opisz ewentualną analizę wrażliwości."
+"WZR4","Wykres kończy się po roku; raportowany HR obejmuje do dwóch lat.","Nie traktuj oszacowań jak powtórzenia tej samej analizy; zapisz różne okna."

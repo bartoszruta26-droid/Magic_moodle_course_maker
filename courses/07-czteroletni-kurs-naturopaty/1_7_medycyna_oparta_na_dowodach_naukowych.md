@@ -2050,6 +2050,42 @@ Dla danych log-rank z jasno określoną grupą badaną (O−E) jest różnicą m
 
 **Źródło:** Higgins JPT, Li T, Deeks JJ, red. Choosing effect measures and computing estimates of effect. W: Cochrane Handbook for Systematic Reviews of Interventions. Cochrane; 2024. [Rozdział 6, §§6.3.2 i 6.8.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06).
 
+<a id="rekonstrukcja-krzywej-a-dane-zrodlowe"></a>
+
+### 1.7.49.53. Rekonstrukcja z krzywej nie jest zbiorem danych źródłowych
+
+Z opublikowanej krzywej Kaplana–Meiera można czasem odtworzyć przybliżone czasy zdarzeń i cenzorowania. To dane zrekonstruowane, nie rzeczywiste wiersze z badania. W pracy Guyot i wsp. dokładność odtworzenia ilorazu hazardów zależała m.in. od dostępności tabeli liczby osób pod ryzykiem lub łącznej liczby zdarzeń. Nie uogólniaj dokładności poza sposób i przykłady sprawdzone w publikacji.
+
+| Karta | Sytuacja fikcyjna | Odpowiedź i uzasadnienie |
+|---|---|---|
+| KRD1 | Jest czytelna krzywa, ale nie ma tabeli osób pod ryzykiem ani liczby zdarzeń. | Zapisz ograniczenie i nie nazywaj odtworzonego HR dokładnym tylko dzięki czytelnemu wykresowi. |
+| KRD2 | Dwie krzywe podpisano A i B, lecz tabela pod wykresem nie ma nazw grup. | Przed użyciem potwierdź zgodność grup tabeli i krzywych; nie przypisuj według położenia. |
+| KRD3 | Od autora otrzymano prawdziwą tabelę wyników zbiorczych, a z wykresu odtworzono czasy pojedynczych wierszy. | Zachowaj oddzielnie wyniki raportowane i wiersze odtworzone. |
+| KRD4 | W tabeli pod krzywą liczba pod ryzykiem maleje z 50 do 30. | Nie wpisuj automatycznie 20 zdarzeń. Różnica może obejmować zakończenie obserwacji bez zdarzenia. |
+
+[Karta ćwiczeń (CSV)](media/1_7_karta_rekonstrukcja_krzywej.csv). Materiał dydaktyczny, nie zalecenie kliniczne.
+
+1. Higgins JPT, Li T, Deeks JJ, red. Choosing effect measures and computing estimates of effect. Cochrane Handbook; 2024. [§6.8.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06).
+2. Guyot P, Ades AE, Ouwens MJNM, Welton NJ. Enhanced secondary analysis of survival data: reconstructing the data from published Kaplan-Meier survival curves. BMC Med Res Methodol. 2012;12:9. [doi:10.1186/1471-2288-12-9](https://doi.org/10.1186/1471-2288-12-9). Odczyt 9 XII 2026.
+
+<a id="wynik-z-wykresu-a-wynik-raportowany"></a>
+
+### 1.7.49.54. Sprawdzaj odtworzony wynik, nie dubluj dowodu
+
+Przed porównaniem odtworzonego wyniku z raportowanym uzgodnij definicję zdarzenia, grupę odniesienia, populację, horyzont i model. Analiza odtworzona z krzywych grup nie przejmuje automatycznie korekt z modelu wielozmiennowego. Jeżeli obie liczby dotyczą tego samego badania, nie traktuj ich jak dwóch niezależnych obserwacji. Rozbieżność zachowaj w rejestrze wraz z metodą i ograniczeniami.
+
+| Karta | Sytuacja fikcyjna | Odpowiedź i uzasadnienie |
+|---|---|---|
+| WZR1 | Odtworzono medianę bliską raportowanej; nie sprawdzono odtworzonego HR. | Potwierdzono zbieżność median, nie jakość oszacowania HR. |
+| WZR2 | Raport podaje skorygowany HR, a z krzywych grupowych uzyskano nieskorygowane porównanie. | Zapisz różne modele. Nie interpretuj różnicy wyłącznie jako błędu odczytu. |
+| WZR3 | Wynik raportowany i odtworzony odnoszą się do tej samej populacji i punktu końcowego. | Nie licz ich jako dwóch badań. Zastosuj protokół wyboru oraz opisz ewentualną analizę wrażliwości. |
+| WZR4 | Wykres kończy się po roku; raportowany HR obejmuje do dwóch lat. | Nie traktuj oszacowań jak powtórzenia tej samej analizy; zapisz różne okna. |
+
+[Karta ćwiczeń (CSV)](media/1_7_karta_wynik_z_krzywej.csv). Materiał dydaktyczny, nie zalecenie kliniczne.
+
+1. Higgins JPT, Li T, Deeks JJ, red. Choosing effect measures and computing estimates of effect. Cochrane Handbook; 2024. [§6.8.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06).
+2. Guyot P, Ades AE, Ouwens MJNM, Welton NJ. Enhanced secondary analysis of survival data: reconstructing the data from published Kaplan-Meier survival curves. BMC Med Res Methodol. 2012;12:9. [doi:10.1186/1471-2288-12-9](https://doi.org/10.1186/1471-2288-12-9). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
