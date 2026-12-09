@@ -1914,3 +1914,49 @@ def test_validation_rejects_book_count_and_titles_blocking_export(tmp_path):
         with pytest.raises(ValueError, match="tytuł"):
             export_course_json(course, output)
         assert output.read_bytes() == previous
+
+
+def test_validation_flags_book_numbering_and_subchapter_options_before_export(tmp_path):
+    import pytest
+    import yaml
+
+    from magic_moodle.validation import validate_course
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    config = book / "book.yaml"
+    output = tmp_path / "manifest.json"
+    chapters = [{"title": "Rozdział", "content": ""},
+                {"title": "Podrozdział", "content": "", "subchapter": True}]
+
+    def load(**overrides):
+        config.write_text(yaml.safe_dump({"book": {"chapters": chapters, **overrides}}), encoding="utf-8")
+        return load_course(source)
+
+    for value in (0, 1, 2, 3):
+        assert validate_course(load(numbering=value)).ok
+    default = load()
+    assert validate_course(default).ok
+    previous = export_course_json(default, output).read_bytes()
+
+    variants = [
+        ({"numbering": value}, "BOOK_NUMBERING_INVALID", "numbering")
+        for value in (-1, 4, True, 1.0, "2", None)
+    ] + [
+        ({"chapters": [{**chapters[0], "subchapter": value}, chapters[1]]}, code, error)
+        for value, code, error in (
+            (True, "BOOK_FIRST_CHAPTER_NESTED", "pierwszy rozdział"),
+            ("false", "BOOK_SUBCHAPTER_INVALID", "subchapter"),
+            (0, "BOOK_SUBCHAPTER_INVALID", "subchapter"),
+        )
+    ] + [
+        ({"chapters": [chapters[0], {**chapters[1], "subchapter": None}]},
+         "BOOK_SUBCHAPTER_INVALID", "subchapter")
+    ]
+    for options, code, error in variants:
+        course = load(**options)
+        assert [finding.code for finding in validate_course(course).errors] == [code]
+        with pytest.raises(ValueError, match=error):
+            export_course_json(course, output)
+        assert output.read_bytes() == previous

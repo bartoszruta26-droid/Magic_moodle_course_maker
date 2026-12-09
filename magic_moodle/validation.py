@@ -6,7 +6,7 @@ from pathlib import Path
 
 import yaml
 
-from .book_options import MAX_BOOK_CHAPTERS
+from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering
 from .models import Course
 
 
@@ -81,6 +81,9 @@ def validate_course(course: Course) -> ValidationReport:
                 if not activity.resource:
                     report.add("warning", "BOOK_CONFIG_MISSING", target,
                                "Nie wczytano konfiguracji book.yaml.")
+                if not is_book_numbering(activity.resource.get("numbering", 1)):
+                    report.add("error", "BOOK_NUMBERING_INVALID", target,
+                               "Opcja numbering musi mieć wartość 0, 1, 2 lub 3.")
                 chapters = activity.resource.get("chapters", [])
                 if not isinstance(chapters, list) or not 1 <= len(chapters) <= MAX_BOOK_CHAPTERS:
                     report.add("error", "BOOK_CHAPTER_COUNT_INVALID", target,
@@ -89,6 +92,13 @@ def validate_course(course: Course) -> ValidationReport:
                 for index, chapter in enumerate(chapters):
                     chapter_file = chapter.get("content_file") if isinstance(chapter, dict) else None
                     if isinstance(chapter, dict):
+                        subchapter = chapter.get("subchapter", False)
+                        if not isinstance(subchapter, bool):
+                            report.add("error", "BOOK_SUBCHAPTER_INVALID", target,
+                                       f"Opcja subchapter rozdziału nr {index + 1} musi być wartością logiczną.")
+                        elif index == 0 and subchapter:
+                            report.add("error", "BOOK_FIRST_CHAPTER_NESTED", target,
+                                       "Pierwszy rozdział nie może być podrozdziałem.")
                         title = chapter.get("title")
                         if not isinstance(title, str) or not title.strip() or len(title.strip()) > 255:
                             report.add("error", "BOOK_CHAPTER_TITLE_INVALID", target,
