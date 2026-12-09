@@ -104,6 +104,22 @@ Uwaga potrzebna jest do śledzenia rozmowy lub słuchania instrukcji. Prawidłow
 
 **Ćwiczenie:** [karta WPO (CSV)](materialy/16_3_karta_warunkow_oceny.csv) i [dwa pytania GIFT](question-bank/16_3_warunki_oceny.gift). Porównaj WPO1 i WPO5. Wymień, co się zmieniło, oraz jedno wyjaśnienie, którego nie można ustalić na podstawie tych danych. Brytyjskie wytyczne rehabilitacyjne odczytano 9 XII 2026; to scenki do nauki dokumentacji, nie diagnoza, punktacja ani polski zakres uprawnień.
 
+<a id="wyjasnienie-celu-bez-podpowiedzi"></a>
+
+#### 2.2.5. Jak wyjaśnić cel próby bez podawania rozwiązania
+
+[NICE NG252, zalecenie 1.18.12](https://www.nice.org.uk/guidance/ng252/chapter/Rehabilitation-to-maintain-improve-or-support-function) zaleca poinformowanie osoby przed testem poznawczym o jego celu i formacie, z wyjątkiem sytuacji, w której to unieważniłoby próbę. Rozróżnij ogólne wyjaśnienie dla osoby badanej, instrukcję przewidzianą dla konkretnego narzędzia oraz dodatkową wskazówkę do rozwiązania. Jeśli podczas oceny zmieniono instrukcję, odnotuj zmianę i jej moment. To scenki szkoleniowe z wymyśloną instrukcją, nie reguły punktacji żadnego rzeczywistego narzędzia.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+|---|---|---|
+| WCB1 | Osoba pyta, po co będzie wykonywała krótkie zadanie. Instrukcja symulowanego narzędzia pozwala omówić ogólny cel i sposób odpowiedzi. | Wyjaśnij cel i przebieg w dopuszczonym zakresie. Nie dodawaj rozwiązania ani kryteriów poprawnej odpowiedzi. |
+| WCB2 | Prowadzący chce przed próbą pokazać tę samą kartę, którą uczestnik ma potem sam rozpoznać. Instrukcja dopuszcza jedynie odrębny przykład. | Podaj tylko dozwolony przykład. Pokazanie ocenianego materiału zmienia warunki i nie może być pominięte w zapisie. |
+| WCB3 | Osoba prosi o wyjaśnienie sposobu odpowiedzi. Instrukcja dopuszcza powtórzenie polecenia, ale nie objaśnianie właściwej strategii. | Rozróżnij przytoczenie instrukcji od podpowiadania sposobu rozwiązania. Udokumentuj dopuszczone powtórzenie. |
+| WCB4 | W trakcie próby udzielono niedozwolonej wskazówki. Końcowa odpowiedź jest prawidłowa. | Zapisz wskazówkę i wynik po wsparciu. Nie raportuj tego wykonania jako samodzielnego wyniku standaryzowanego. |
+| WCB5 | Osoba nie chce rozpoczynać zadania przed wyjaśnieniem, a zbyt szczegółowy opis zaburzyłby jego warunki. | Nie naciskaj. Omów ogólny cel i możliwości z uprawnioną osobą, bez zdradzania ocenianej treści. Brak zgody na próbę nie jest zerowym wynikiem. |
+
+**Ćwiczenie:** [karta WCB (CSV)](materialy/16_3_karta_instrukcji_oceny.csv) i [dwa pytania GIFT](question-bank/16_3_instrukcja_oceny.gift). Napisz po jednym zdaniu ogólnego wyjaśnienia dla WCB1 i notatki o zmienionych warunkach dla WCB4. Brytyjskie wytyczne rehabilitacyjne odczytano 9 XII 2026; materiał nie jest diagnozą ani ustaleniem kompetencji zawodowych.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.

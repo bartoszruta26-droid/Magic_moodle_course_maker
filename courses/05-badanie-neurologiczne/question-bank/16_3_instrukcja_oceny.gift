@@ -1,0 +1,11 @@
+::NR16_WCB1::Instrukcja pozwala powtórzyć polecenie, ale nie podawać strategii rozwiązania. Co jest właściwym rozróżnieniem? {
+=Można powtórzyć dozwoloną instrukcję i odnotować to, nie dodając strategii.#Tak. Powtórzenie instrukcji i podanie strategii to odrębne działania.
+~Skoro można powtórzyć polecenie, można też pokazać rozwiązanie.#Upoważnienie do powtórzenia polecenia nie obejmuje rozwiązania.
+~Każde dozwolone powtórzenie trzeba traktować jak nieprawidłową odpowiedź.#Nie wynika to z warunków fikcyjnej próby.
+}
+
+::NR16_WCB2::Po niedozwolonej wskazówce osoba podała właściwą odpowiedź. Co wynika z tej obserwacji? {
+=Można opisać wykonanie po pomocy i wskazać odstępstwo od instrukcji.#Tak. Końcowa odpowiedź nie dowodzi samodzielnego wykonania.
+~Można potwierdzić wynik uzyskany bez pomocy.#Opis potwierdza udzielenie pomocy.
+~Należy automatycznie przypisać wynik zerowy w dowolnym teście.#Punktacji nie ustala się z samej scenki.
+}
