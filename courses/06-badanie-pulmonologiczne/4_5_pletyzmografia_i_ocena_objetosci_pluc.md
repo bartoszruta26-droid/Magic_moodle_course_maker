@@ -528,6 +528,23 @@ ERS/ATS zaleca kontrolę biologiczną raz w miesiącu oraz zawsze, gdy podejrzew
 
 1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Measurement of FRC using MBW: Quality control](https://doi.org/10.1183/13993003.01519-2022). Odczyt 9 XII 2026.
 
+<a id="mbw-bilans-gazu-a-zapis-frc"></a>
+
+### 2.31. MBW: bilans gazu daje wynik pośredni, a nie gotową FRC
+
+W zapisie dydaktycznym równania (6) ERS/ATS 2023 podziel objętość netto wydychanego znacznika przez różnicę jego frakcji końcowowydechowych na początku i na końcu. Odejmowanie przestrzeni aparatury pomiędzy osobą i czujnikiem oraz przeliczenie do BTPS następują później (por. §2.28). Standard nie zaleca dodatkowej korekty na dyfuzję azotu z tkanek. Nie myl oznaczenia wyniku z potwierdzeniem jakości próby. To fikcyjne ćwiczenie rachunkowe i dokumentacyjne, nie instrukcja obsługi aparatury ani przeliczania raportu pacjenta.
+
+| ID | Fikcyjna sytuacja | Klucz do ćwiczenia |
+| --- | --- | --- |
+| BGM1 | Netto wydychano 0,304 L znacznika. Frakcje końcowowydechowe na początku i końcu to 0,78 i 0,02. | FRC* = 0,304 / (0,78 − 0,02) = 0,400 L. Wynik przed korektami, nie FRC raportowana. |
+| BGM2 | Te same stężenia zapisano w procentach: 78% i 2%. | Różnica to 76 punktów procentowych, czyli ułamek 0,76. Dzielenie przez 76 zamiast 0,76 daje wynik sto razy za mały. |
+| BGM3 | W zestawieniu jest tylko objętość całego wydychanego gazu, brak objętości netto znacznika. | Nie podstawiaj objętości całej mieszaniny. Do bilansu potrzeba objętości netto znacznika wydychanego podczas wypłukiwania. |
+| BGM4 | Starszy raport N₂ opisuje korektę dyfuzji azotu z tkanek, nowszy nie. | Odnotuj różnicę w algorytmie i wersji. ERS/ATS 2023 nie zaleca tej korekty. Nie przeliczaj ręcznie raportu ani nie przypisuj różnicy wyłącznie temu etapowi. |
+
+**Ćwiczenie:** [karta BGM (CSV)](materialy/4_5_karta_bilansu_gazu_mbw.csv). Najpierw podpisz licznik, mianownik i jednostkę końcową, dopiero potem porównaj z kluczem.
+
+Źródło: Bhakta NR, McGowan A, Ramsey KA i wsp. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Rozdział MBW, równanie (6)](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=12). Odczyt 9 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.

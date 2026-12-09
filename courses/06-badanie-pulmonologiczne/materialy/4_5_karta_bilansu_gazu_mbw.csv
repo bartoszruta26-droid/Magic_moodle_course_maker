@@ -1,0 +1,5 @@
+"id","sytuacja","klucz"
+"BGM1","Netto wydychano 0,304 L znacznika. Frakcje końcowowydechowe na początku i końcu to 0,78 i 0,02.","FRC* = 0,304 / (0,78 − 0,02) = 0,400 L. Wynik przed korektami, nie FRC raportowana."
+"BGM2","Te same stężenia zapisano w procentach: 78% i 2%.","Różnica to 76 punktów procentowych, czyli ułamek 0,76. Dzielenie przez 76 zamiast 0,76 daje wynik sto razy za mały."
+"BGM3","W zestawieniu jest tylko objętość całego wydychanego gazu, brak objętości netto znacznika.","Nie podstawiaj objętości całej mieszaniny. Do bilansu potrzeba objętości netto znacznika wydychanego podczas wypłukiwania."
+"BGM4","Starszy raport N₂ opisuje korektę dyfuzji azotu z tkanek, nowszy nie.","Odnotuj różnicę w algorytmie i wersji. ERS/ATS 2023 nie zaleca tej korekty. Nie przeliczaj ręcznie raportu ani nie przypisuj różnicy wyłącznie temu etapowi."
