@@ -1,0 +1,7 @@
+id,sytuacja,klucz
+"SBK1","Średnia różnica E − C wynosi 4 punkty. Połączone SD pomiarów wynosi 8 punktów; SD różnic sparowanych wynosi 5 punktów.","Surowa standaryzacja względem pomiarów to 4/8 = 0,50. Dzielenie przez SD różnic daje 0,80 i odpowiada innej standaryzacji."
+"SBK2","Dwie analizy MD mają tę samą różnicę 4 punkty i te same dane brzegowe. Zmienia się tylko założona korelacja w parze.","W tych warunkach MD nadal wynosi 4; zmienić się może błąd standardowy i waga wyniku."
+"SBK3","Analityk przyjął korelację z zewnętrznego badania, choć różniły się momenty pomiaru.","Dokumentuj źródło, podobieństwa i ograniczenia. Rozważ zakres wiarygodnych założeń i sprawdź wpływ na wynik syntezy."
+"SBK4","W alternatywnej metodzie autorzy odtwarzają SMD z MD i błędu standardowego, używając założonej korelacji.","Sprawdź, czy korelacja zmienia samą wartość SMD, a nie tylko jej precyzję. Nie przedstawiaj wyniku jako bezpośrednio odczytanego z raportu."
+"SBK5","W tabeli opisano wyłącznie miarę standaryzowaną obliczoną przez SD różnic. Brakuje SD pomiarów i parametrów potrzebnych do odtworzenia porównywalnego SMD.","Oznacz brak potrzebnych danych. Nie łącz obu typów standaryzacji pod wspólną nazwą tylko dlatego, że są bez jednostek."
+"SBK6","Analiza wrażliwości po zmianie korelacji modyfikuje szerokość przedziału i wniosek o precyzji.","Raportuj wniosek jako zależny od założenia i zaznacz, że korelacji nie zmierzono bezpośrednio."

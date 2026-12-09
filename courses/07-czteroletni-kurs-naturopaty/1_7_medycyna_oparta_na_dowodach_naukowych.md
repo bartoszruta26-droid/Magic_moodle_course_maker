@@ -1747,6 +1747,25 @@ W poniższych ćwiczeniach mediana jest nieważona. Wartości od Q1 do Q3 opisuj
 
 **Źródło metodyczne:** Cochrane Handbook for Systematic Reviews of Interventions. Chapter 23: Including variants on randomized trials. Version 6.5.1. Cochrane. [§23.2.4–23.2.7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23). Odczyt 9 XII 2026.
 
+<a id="smd-mianownik-badanie-krzyzowe"></a>
+
+### 1.7.49.38. Standaryzacja w badaniu krzyżowym: SD pomiarów a SD różnic
+
+**Cel:** sprawdzić, jaki mianownik użyto i na co wpływa założona korelacja. W [Cochrane, §23.2.7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23) preferowana standaryzowana różnica średnich (SMD) używa rozproszenia pomiarów, a nie odchyleń standardowych różnic tych samych osób. Gdy średnią różnicę w oryginalnej skali (MD) i rozproszenie pomiarów odczytano bezpośrednio, korelacja w parze wpływa na oszacowanie precyzji, nie na odczytaną MD. W alternatywnym sposobie odtwarzania SMD z MD i jej błędu standardowego założona korelacja może wpływać także na wielkość efektu. Dlatego zapisuj sposób obliczenia obok wartości, sprawdzaj wiarygodne scenariusze i odróżniaj dane zmierzone od imputowanych.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| SBK1 | Średnia różnica E − C wynosi 4 punkty. Połączone SD pomiarów wynosi 8 punktów; SD różnic sparowanych wynosi 5 punktów. | Surowa standaryzacja względem pomiarów to 4/8 = 0,50. Dzielenie przez SD różnic daje 0,80 i odpowiada innej standaryzacji. |
+| SBK2 | Dwie analizy MD mają tę samą różnicę 4 punkty i te same dane brzegowe. Zmienia się tylko założona korelacja w parze. | W tych warunkach MD nadal wynosi 4; zmienić się może błąd standardowy i waga wyniku. |
+| SBK3 | Analityk przyjął korelację z zewnętrznego badania, choć różniły się momenty pomiaru. | Dokumentuj źródło, podobieństwa i ograniczenia. Rozważ zakres wiarygodnych założeń i sprawdź wpływ na wynik syntezy. |
+| SBK4 | W alternatywnej metodzie autorzy odtwarzają SMD z MD i błędu standardowego, używając założonej korelacji. | Sprawdź, czy korelacja zmienia samą wartość SMD, a nie tylko jej precyzję. Nie przedstawiaj wyniku jako bezpośrednio odczytanego z raportu. |
+| SBK5 | W tabeli opisano wyłącznie miarę standaryzowaną obliczoną przez SD różnic. Brakuje SD pomiarów i parametrów potrzebnych do odtworzenia porównywalnego SMD. | Oznacz brak potrzebnych danych. Nie łącz obu typów standaryzacji pod wspólną nazwą tylko dlatego, że są bez jednostek. |
+| SBK6 | Analiza wrażliwości po zmianie korelacji modyfikuje szerokość przedziału i wniosek o precyzji. | Raportuj wniosek jako zależny od założenia i zaznacz, że korelacji nie zmierzono bezpośrednio. |
+
+**Praca własna:** [karta SBK (CSV)](media/1_7_karta_smd_w_badaniu_krzyzowym.csv). W SBK1 wykonaj oba ilorazy i podpisz ich mianowniki. To uproszczona demonstracja bez korekty małopróbkowej; nie zastępuje obliczeń metaanalizy. W SBK4 wskaż, w którym kroku korelacja jest założeniem. Przykłady nie oceniają skuteczności ani bezpieczeństwa żadnej metody.
+
+**Źródło metodyczne:** Cochrane Handbook for Systematic Reviews of Interventions. Chapter 23: Including variants on randomized trials. Version 6.5.1. Cochrane. [§23.2.7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
