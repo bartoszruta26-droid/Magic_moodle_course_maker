@@ -1,0 +1,7 @@
+"karta","sytuacja","klucz"
+"COC1","Osobę obserwowano przez sześć miesięcy bez zdarzenia i zakończono obserwację.","Zapisz sześć miesięcy z informacją o cenzorowaniu. Nie stwierdzaj braku zdarzenia w miesiącu dwunastym."
+"COC2","W miesiącu czwartym potwierdzono zdarzenie, niezależnie od późniejszego końca badania.","Dla wyniku czasu do pierwszego zdarzenia użyj miesiąca czwartego, a nie daty zamknięcia projektu."
+"COC3","Startuje 5 osób. Najpierw występuje jedno zdarzenie, potem jedna obserwacja jest cenzorowana, następnie występuje kolejne zdarzenie.","Tuż przed drugim zdarzeniem pod ryzykiem są 3 osoby. Szacunek pozostawania bez zdarzenia po drugim wynosi (4/5) × (2/3) = 8/15; odcięcie samo nie obniża krzywej."
+"COC4","Po utracie obserwacji zespół przypisał wszystkim brak zdarzenia do końca roku.","To nie wynika z danych. Opisz różnicę między rzeczywiście obserwowanym okresem a późniejszym nieznanym stanem."
+"COC5","Średni czas policzono wyłącznie wśród osób, u których wystąpiło zdarzenie.","Wynik opisuje tę podgrupę. Nie zastępuje analizy czasu do zdarzenia uwzględniającej cenzorowanie."
+"COC6","W jednym ramieniu z obserwacji częściej wychodziły osoby z nasilonymi trudnościami.","Zaznacz możliwy związek utraty obserwacji z wynikiem. Krzywa nie usuwa automatycznie tego źródła błędu."

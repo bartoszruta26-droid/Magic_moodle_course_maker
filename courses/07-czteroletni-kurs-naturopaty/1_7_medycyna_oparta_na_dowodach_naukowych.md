@@ -1974,6 +1974,44 @@ Jeśli publikacja podaje iloraz lub różnicę częstości bez surowych danych, 
 
 1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
 
+<a id="czas-obserwacji-a-cenzorowanie"></a>
+
+### 1.7.49.49. Cenzorowanie zachowuje informację do ostatniej obserwacji
+
+W analizie czasu do zdarzenia odnotuj początek odliczania, czas zaobserwowanego zdarzenia lub ostatni moment bez zdarzenia oraz typ zakończenia obserwacji. Prawostronne cenzorowanie nie przypisuje zdarzenia w momencie odcięcia, ale też nie dowodzi jego braku później. Odczyt krzywej wymaga sprawdzenia liczby osób nadal obserwowanych; wiele utrat związanych ze stanem badanych może ograniczać wniosek.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+| --- | --- | --- |
+| COC1 | Osobę obserwowano przez sześć miesięcy bez zdarzenia i zakończono obserwację. | Zapisz sześć miesięcy z informacją o cenzorowaniu. Nie stwierdzaj braku zdarzenia w miesiącu dwunastym. |
+| COC2 | W miesiącu czwartym potwierdzono zdarzenie, niezależnie od późniejszego końca badania. | Dla wyniku czasu do pierwszego zdarzenia użyj miesiąca czwartego, a nie daty zamknięcia projektu. |
+| COC3 | Startuje 5 osób. Najpierw występuje jedno zdarzenie, potem jedna obserwacja jest cenzorowana, następnie występuje kolejne zdarzenie. | Tuż przed drugim zdarzeniem pod ryzykiem są 3 osoby. Szacunek pozostawania bez zdarzenia po drugim wynosi (4/5) × (2/3) = 8/15; odcięcie samo nie obniża krzywej. |
+| COC4 | Po utracie obserwacji zespół przypisał wszystkim brak zdarzenia do końca roku. | To nie wynika z danych. Opisz różnicę między rzeczywiście obserwowanym okresem a późniejszym nieznanym stanem. |
+| COC5 | Średni czas policzono wyłącznie wśród osób, u których wystąpiło zdarzenie. | Wynik opisuje tę podgrupę. Nie zastępuje analizy czasu do zdarzenia uwzględniającej cenzorowanie. |
+| COC6 | W jednym ramieniu z obserwacji częściej wychodziły osoby z nasilonymi trudnościami. | Zaznacz możliwy związek utraty obserwacji z wynikiem. Krzywa nie usuwa automatycznie tego źródła błędu. |
+
+**Praca własna:** [karta COC (CSV)](media/1_7_karta_czas_cenzorowanie.csv). Podaj typ wyniku i granice tego, co wiadomo. Przykłady metodyczne, nie zalecenia kliniczne.
+
+1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
+<a id="iloraz-hazardow-a-ryzyko-w-terminie"></a>
+
+### 1.7.49.50. Iloraz hazardów nie mówi, ile osób miało zdarzenie do danej daty
+
+Iloraz hazardów (HR) porównuje chwilowe tempa zdarzeń wśród osób pozostających pod ryzykiem. Nie jest ilorazem skumulowanych ryzyk do danego terminu ani różnicą punktów procentowych. W zapisie zachowaj kierunek porównania, przedział ufności i okres analizy. Jeśli tempo względne zmienia się w czasie, sprawdź, co ma oznaczać jedna podana liczba i czy uzasadniono model.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+| --- | --- | --- |
+| IHR1 | Raport podaje HR A/B = 0,70 i 95% PU 0,55–0,89, ale brak tabeli ryzyka po roku. | Zapisz HR z przedziałem. Nie obliczaj z niego rocznego odsetka ani różnicy ryzyk. |
+| IHR2 | W kompletnych danych po roku zdarzenie miało 12/100 osób w A i 20/100 w B. | Ryzyko w terminie: 12% i 20%, iloraz 0,60, różnica −8 punktów procentowych. To nie jest obliczenie HR. |
+| IHR3 | W jednym raporcie po roku część osób utracono z obserwacji przed końcem. | Nie traktuj nieznanego stanu jako braku zdarzenia w prostym ilorazie. Poszukaj właściwie oszacowanego ryzyka dla wspólnego terminu. |
+| IHR4 | Raport pokazuje krzywe, które przecinają się, i podaje jeden HR bez omówienia założeń. | Zaznacz wątpliwość co do stałości relacji w czasie; sam wykres nie zastępuje oceny modelu. |
+| IHR5 | Porównanie odwrócono z A/B na B/A. W pierwotnym zapisie HR wynosił 0,50. | Nowy iloraz wynosi 2, jeśli dotyczy dokładnie tego samego modelu i okresu. Powiedz, które ramię jest odniesieniem. |
+| IHR6 | Podano HR około 1, ale przedział obejmuje zarówno umiarkowanie niższe, jak i wyższe wartości. | Nie opisuj wyniku jako dowodu równoważności. Zapisz niepewność i granice wniosku. |
+
+**Praca własna:** [karta IHR (CSV)](media/1_7_karta_hazard_i_ryzyko.csv). Podaj typ wyniku i granice tego, co wiadomo. Przykłady metodyczne, nie zalecenia kliniczne.
+
+1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. [§6.8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06). Odczyt 9 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?

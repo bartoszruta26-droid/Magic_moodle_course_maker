@@ -1,0 +1,7 @@
+"karta","sytuacja","klucz"
+"IHR1","Raport podaje HR A/B = 0,70 i 95% PU 0,55–0,89, ale brak tabeli ryzyka po roku.","Zapisz HR z przedziałem. Nie obliczaj z niego rocznego odsetka ani różnicy ryzyk."
+"IHR2","W kompletnych danych po roku zdarzenie miało 12/100 osób w A i 20/100 w B.","Ryzyko w terminie: 12% i 20%, iloraz 0,60, różnica −8 punktów procentowych. To nie jest obliczenie HR."
+"IHR3","W jednym raporcie po roku część osób utracono z obserwacji przed końcem.","Nie traktuj nieznanego stanu jako braku zdarzenia w prostym ilorazie. Poszukaj właściwie oszacowanego ryzyka dla wspólnego terminu."
+"IHR4","Raport pokazuje krzywe, które przecinają się, i podaje jeden HR bez omówienia założeń.","Zaznacz wątpliwość co do stałości relacji w czasie; sam wykres nie zastępuje oceny modelu."
+"IHR5","Porównanie odwrócono z A/B na B/A. W pierwotnym zapisie HR wynosił 0,50.","Nowy iloraz wynosi 2, jeśli dotyczy dokładnie tego samego modelu i okresu. Powiedz, które ramię jest odniesieniem."
+"IHR6","Podano HR około 1, ale przedział obejmuje zarówno umiarkowanie niższe, jak i wyższe wartości.","Nie opisuj wyniku jako dowodu równoważności. Zapisz niepewność i granice wniosku."
