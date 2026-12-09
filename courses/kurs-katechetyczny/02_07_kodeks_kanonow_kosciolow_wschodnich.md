@@ -1600,6 +1600,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty DWF (CSV)](assets/02_07_karta_dyspensa_forum_i_wpis.csv). Zapisz podstawę, warunek stosowania przepisu i brakującą informację. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie sprawy.
 
+<a id="cceo-wiek-waznosc-a-godziwosc"></a>
+
+### 5.93. Próg ważności, próg godziwości i prawo cywilne
+
+[CCEO, kan. 800 §§1–2](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. W nauce czytania przepisów rozdziel warunek wieku dotyczący ważności według prawa powszechnego i ewentualny wyższy wiek dla godziwego zawarcia małżeństwa w prawie partykularnym właściwego Kościoła sui iuris. Żaden z tych zapisów nie dowodzi spełnienia warunków cywilnych ani nie jest zachętą do małżeństwa osób małoletnich. Ćwiczenie dotyczy klasyfikacji źródeł i nie służy do ustalania, czy konkretna osoba może zawrzeć małżeństwo.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| WWG1 | Poradnik podaje warunek ważności z kodeksu jako jedyny warunek godziwej celebracji. | Oddziel zakres §1 i możliwość ustanowienia wyższego wieku dla godziwości w §2. |
+| WWG2 | W fiszce jest norma innego Kościoła sui iuris, bez wskazania, czy dotyczy omawianej sytuacji. | Przed użyciem ustal zakres przepisu oraz jego źródło. Nie zakładaj jednakowych norm partykularnych. |
+| WWG3 | Opracowanie kanoniczne nic nie mówi o prawie cywilnym. | Nie wnioskuj z tego o cywilnej dopuszczalności. Ustal odrębną podstawę lub odnotuj, że pozostaje poza zakresem. |
+| WWG4 | W notatce wskazano jeden przepis i ogłoszono rozstrzygnięcie o całości warunków. | Zapisz, jaki warunek w istocie zweryfikowano. Odczyt pojedynczej normy nie wystarcza do rozstrzygnięcia. |
+
+**Ćwiczenie:** [karty WWG (CSV)](assets/02_07_karta_wiek_waznosc_godziwosc.csv). Zaznacz właściwą normę i granicę wniosku. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie.
+
+<a id="cceo-przeszkoda-faktyczna-a-ustalenie"></a>
+
+### 5.94. Niezdolność, niepłodność i ustalenie wcześniejszego węzła
+
+[CCEO, kan. 801–802](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 801 odróżnia uprzednią i trwałą niezdolność do współżycia małżeńskiego od niepłodności. Przy wątpliwości prawnej lub faktycznej co do tej niezdolności §2 nie pozwala z samej wątpliwości wyprowadzić zakazu zawarcia ani stwierdzenia nieważności. Sama niepłodność nie zakazuje małżeństwa ani go nie unieważnia; §3 zachowuje odesłanie do odrębnej normy o podstępie (kan. 821). Kan. 802 rozdziela trwający uprzedni węzeł od wymogu zgodnego z prawem i pewnego ustalenia nieważności lub rozwiązania wcześniejszego małżeństwa przed kolejną celebracją. Nie przeprowadza się w tym ćwiczeniu oceny zdrowotnej ani postępowania sądowego.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| NIW1 | W pomocniczym materiale niepłodność nazwana jest automatycznie przeszkodą zrywającą. | Rozróżnij ją od pojęcia z §1. Zapisz, że odesłanie do kan. 821 dotyczy odrębnego pytania o podstęp. |
+| NIW2 | Fikcyjna notatka przedstawia wyłącznie wątpliwość co do istnienia przeszkody z kan. 801. | Nie traktuj wątpliwości jako rozpoznania ani dowodu nieważności. Zastosuj rozróżnienie z §2. |
+| NIW3 | W zestawieniu wskazano trwający wcześniejszy węzeł jako zwykłą nieprawidłowość dokumentacji. | Oddziel przeszkodę węzła z kan. 802 §1 od kwestii ustalenia stanu z §2. |
+| NIW4 | Jedyną informacją jest prywatne przekonanie o nieważności wcześniejszego małżeństwa. | Nie zastępuje ono wymaganego pewnego i zgodnego z prawem ustalenia. Ćwiczenie nie rozstrzyga sprawy. |
+
+**Ćwiczenie:** [karty NIW (CSV)](assets/02_07_karta_nieplodnosc_i_wezel.csv). Zaznacz właściwą normę i granicę wniosku. Odczyt łacińskiego źródła: 9 XII 2026. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.

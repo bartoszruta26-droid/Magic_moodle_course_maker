@@ -162,6 +162,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.90: Dyspensa zależy od rodzaju przeszkody i kompetencji](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-dyspensa-kompetencja-wyjatek) · [Karty DKW (CSV)](assets/02_07_karta_dyspensa_kompetencja.csv).
 - [Warsztat 5.91: Niebezpieczeństwo śmierci a poważna szkoda wynikająca ze zwłoki](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-dyspensa-niebezpieczenstwo-i-zwloka) · [Karty DWN (CSV)](assets/02_07_karta_dyspensa_tryby_wyjatkowe.csv).
 - [Warsztat 5.92: Wpis o dyspensie zależy od forum i podstawy udzielenia](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-dyspensa-zapis-forum) · [Karty DWF (CSV)](assets/02_07_karta_dyspensa_forum_i_wpis.csv).
+- [Warsztat 5.93: Próg ważności, próg godziwości i prawo cywilne](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-wiek-waznosc-a-godziwosc) · [Karty WWG (CSV)](assets/02_07_karta_wiek_waznosc_godziwosc.csv).
+- [Warsztat 5.94: Niezdolność, niepłodność i ustalenie wcześniejszego węzła](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-przeszkoda-faktyczna-a-ustalenie) · [Karty NIW (CSV)](assets/02_07_karta_nieplodnosc_i_wezel.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
