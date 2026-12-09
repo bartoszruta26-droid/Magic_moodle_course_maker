@@ -725,6 +725,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Fantom kontrolny a ocena precyzji pomiaru u osób](5_8_badania_densytometryczne_dxa_dexa.md#152-fantom-kontrolny-a-ocena-precyzji-pomiaru-u-osób) · [karta CSV](assets/5_8_karta_fantomu_i_precyzji.csv)
 - [Porównanie badań VFA](5_8_badania_densytometryczne_dxa_dexa.md#942-vfa-przy-kontroli-nowo-opisane-nie-zawsze-jest-nowe) · [karta CSV](materialy/5_8_karta_porownania_vfa.csv)
 - [Cel dalszego obrazowania po VFA](5_8_badania_densytometryczne_dxa_dexa.md#vfa-cel-dalszego-obrazowania) · [karta CSV](materialy/5_8_karta_celu_dalszego_obrazowania.csv)
+- [Pediatryczna VFA i cel dodatkowego obrazowania](5_8_badania_densytometryczne_dxa_dexa.md#vfa-pediatryczna-decyzja-obrazowa) · [karta CSV](materialy/5_8_karta_pediatrycznej_vfa.csv)
 - [Punkt odniesienia kontroli DXA](5_8_badania_densytometryczne_dxa_dexa.md#dxa-badanie-wyjsciowe-a-ostatnia-kontrola) · [karta CSV](materialy/5_8_karta_punktu_odniesienia_dxa.csv)
 - [Cel kontroli BMD i porównywalność](5_8_badania_densytometryczne_dxa_dexa.md#dxa-udokumentowany-cel-kontroli) · [karta CSV](materialy/5_8_karta_celu_kontroli_bmd.csv)
 - [Granice sformułowań raportu DXA](5_8_badania_densytometryczne_dxa_dexa.md#dxa-granice-sformulowan-raportu) · [karta CSV](materialy/5_8_karta_sformulowan_raportu_dxa.csv)

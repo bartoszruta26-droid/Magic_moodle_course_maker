@@ -477,6 +477,21 @@ VFA służy przede wszystkim wykrywaniu złamań kręgów, a nie pełnej diagnos
 
 **Ćwiczenie:** użyj [karty celu dalszego obrazowania (CSV)](materialy/5_8_karta_celu_dalszego_obrazowania.csv). Zapisz: co naprawdę wynika z opisu, czego nie potwierdzono oraz czy pytanie dotyczy kontroli w czasie, charakterystyki wyniku, czy pozyskania dokumentacji. Nie ustalaj rozpoznania, rodzaju badania ani terminu; to ćwiczenie z przekazania informacji.
 
+<a id="vfa-pediatryczna-decyzja-obrazowa"></a>
+
+### 9.4.4. Pediatryczna VFA: kiedy dalsze obrazowanie może zmienić decyzję
+
+[ISCD Pediatric Positions 2019, „VFA in Pediatric Patients”](https://iscd.org/learn/official-positions/pediatric-positions/) (poz. 2 w bibliografii) dopuszcza VFA wykonywaną metodą DXA zamiast radiografii do wykrywania objawowych i bezobjawowych złamań kręgów u dzieci oraz wskazuje półilościową metodę Genanta. Przy nieocenialnym kręgu lub pojedynczym wyniku stopnia 1 dalsze obrazowanie rozważa się w świetle tego, czy wykrycie albo potwierdzenie złamania wpłynie na postępowanie. Obraz nietypowy dla złamania osteoporotycznego jest odrębną przesłanką do rozważenia dodatkowej oceny. Nie przenoś samych progów stosowanych w części dotyczącej dorosłych na te scenariusze.
+
+| Karta | Fikcyjna sytuacja | Granica wniosku |
+|---|---|---|
+| VPW1 | VFA jest nieocenialna na wskazanym poziomie; potwierdzenie złamania zmieniłoby dalsze postępowanie. | Rozważenie dodatkowego obrazowania ma konkretny cel. Nie wpisuj «brak złamania» na nieocenialnym poziomie. |
+| VPW2 | Opis wskazuje pojedynczy stopień 1 wg Genanta. Potwierdzenie tego jednego wyniku zmieniłoby decyzję zespołu. | Pediatryczne stanowisko przewiduje rozważenie dodatkowego obrazowania w tym kontekście. Sam zapis stopnia nie jest automatycznym zleceniem. |
+| VPW3 | W opisie pojedynczego stopnia 1 nie odnotowano, czy potwierdzenie zmieni postępowanie. | Zapisz nieustalony wpływ wyniku na decyzję i skieruj pytanie do zespołu oceniającego. Nie zakładaj obowiązku powtórki ani jej zbędności. |
+| VPW4 | Opis obrazu zawiera cechę nietypową dla złamania osteoporotycznego; radiolog wskazał podejrzenie wady rozwojowej. | To osobny powód rozważenia dalszej oceny. Nie sprowadzaj obrazu do stopnia według Genanta ani nie przesądzaj rozpoznania. |
+
+**Ćwiczenie:** [karta VPW (CSV)](materialy/5_8_karta_pediatrycznej_vfa.csv). Osobno zaznacz ocenialność obrazu, zgłoszoną cechę i decyzję, którą może zmienić jej potwierdzenie. Zestaw VPW2 z VPW3: ten sam opis obrazu nie daje tej samej podstawy, jeśli brakuje informacji o skutku decyzji. Źródło odczytano 9 XII 2026. To przykłady dokumentacji, nie zalecenia badań dla konkretnej osoby.
+
 ### 9.5. Schemat oceny złamania kręgu
 
 ~~~mermaid
