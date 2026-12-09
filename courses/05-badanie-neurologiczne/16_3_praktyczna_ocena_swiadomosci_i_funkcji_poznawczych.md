@@ -152,6 +152,22 @@ Uwaga potrzebna jest do śledzenia rozmowy lub słuchania instrukcji. Prawidłow
 
 **Ćwiczenie:** [karta PSW (CSV)](materialy/16_3_karta_przekazania_strategii.csv) i [dwa pytania GIFT](question-bank/16_3_przekazanie_strategii.gift). Dla PSW3 rozdziel zmianę otoczenia od zmiany sposobu pomocy, a dla PSW4 zapisz w jednym zdaniu przebieg bez słowa „samodzielnie” użytego bez kwalifikacji. Źródło brytyjskie odczytano 9 XII 2026; materiał nie wyznacza zakresu uprawnień klinicznych w Polsce.
 
+<a id="aktywnosc-podtrzymujaca-a-dowod-zmiany"></a>
+
+#### 2.2.8. Aktywność wspierająca a potwierdzona zmiana poznawcza
+
+[NICE NG252, zalecenia 1.18.14–1.18.15](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=56) odróżnia rozmowę o sposobach wspierania funkcji poznawczych od wsparcia dotyczącego czynników ryzyka ich pogorszenia, z przekazaniem do odpowiedniego specjalisty w razie potrzeby. W tej stacji dokumentacyjnej oddziel **preferowaną aktywność, rzeczywiste uczestnictwo, obserwowany wynik i ewentualną kwestię do dalszej oceny**. Poprawa w powtarzanej grze może być prawdziwą obserwacją dotyczącą tej gry, ale nie jest automatycznie dowodem ogólnej poprawy poznawczej ani działania określonej terapii.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+|---|---|---|
+| APO1 | Osoba wybiera klub książki zamiast zadanej przez rodzinę łamigłówki. Odnotowano udział w dwóch spotkaniach. | Zapisz wybór osoby i potwierdzony udział. Samo uczestnictwo nie potwierdza zmiany zdolności poznawczych. |
+| APO2 | Po kilku powtórzeniach tej samej gry osoba ją kończy szybciej. Nie porównano innych czynności. | Udokumentuj zmianę wyniku w konkretnej grze i powtarzanie zadania. Nie uogólniaj wyniku na pamięć lub funkcjonowanie poza zadaniem. |
+| APO3 | W notatce wpisano „brak chęci do kontaktów”, choć osoba podała brak dogodnego dojazdu. | Oddziel dostępność aktywności od preferencji i od wyniku oceny. Zapisz zgłoszoną barierę bez przypisywania przyczyn poznawczych. |
+| APO4 | Na spotkaniu osoba zgłasza gorszy sen; opiekun chce na tej podstawie wpisać przyczynę wyniku testu. | Zapisz zgłoszenie ze źródłem i czasem oraz temat do właściwej oceny. Nie rozpoznawaj przyczyny z jednego współwystępującego objawu. |
+| APO5 | Zespół uzgodnił temat rozmowy o czynnikach ryzyka i zapisał, że przekaże go do odpowiedniego specjalisty. | Rozdziel rozmowę, faktycznie dokonane przekazanie i efekt kliniczny. Zaplanowanego kontaktu nie oznaczaj jako wykonanego. |
+
+**Ćwiczenie:** [karta APO (CSV)](materialy/16_3_karta_aktywnosci_i_obserwacji.csv) i [dwa pytania GIFT](question-bank/16_3_aktywnosc_i_obserwacja.gift). Dla APO1 i APO2 podaj po jednym zdaniu z obserwacją oraz po jednym z jej ograniczeniem. Odczyt źródła brytyjskiego: 9 XII 2026. Materiał nie jest indywidualnym zaleceniem ani rozpoznaniem.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
