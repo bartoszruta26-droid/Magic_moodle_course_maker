@@ -2225,3 +2225,40 @@ def test_validation_and_export_agree_on_single_source_activity_content(tmp_path)
         variant = replace(course, sections=(replace(section, activities=(blank,)),))
         assert not validate_course(variant).errors
         assert course_manifest(variant)["sections"][0]["activities"][0]["content"] == {"page.md": ""}
+
+
+def test_course_validator_checks_short_intro_without_rewriting_source(tmp_path):
+    from dataclasses import replace
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path / "course")
+    section = course.sections[0]
+    activity = section.activities[0]
+    destination = tmp_path / "manifest.json"
+    baseline = b'{"previous":true}\n'
+    destination.write_bytes(baseline)
+    resources = {
+        "quiz": ({"questions_file": "questions.gift"}, {"questions.gift": "::Q::Fikcyjne pytanie? {=Tak ~Nie}"}),
+        "file": ({}, {"page.md": ""}),
+        "glossary": ({"entries": [{"term": "Przykład", "definition": "Treść"}]}, {}),
+    }
+    for kind, (resource, content) in resources.items():
+        def variant(extra):
+            item = replace(activity, kind=kind, content=content, resource={**resource, **extra})
+            return replace(course, sections=(replace(section, activities=(item,)),))
+
+        at_limit = "ą" * 20_000
+        for extra in ({}, {"intro": ""}, {"intro": at_limit}):
+            candidate = variant(extra)
+            assert not validate_course(candidate).errors
+            actual = course_manifest(candidate)["sections"][0]["activities"][0]["resource"]
+            assert ("intro" in actual) == ("intro" in extra)
+            assert actual.get("intro") == extra.get("intro")
+
+        for intro in (None, True, 0, at_limit + "ć"):
+            candidate = variant({"intro": intro})
+            assert [x.code for x in validate_course(candidate).errors] == ["ACTIVITY_SHORT_INTRO_INVALID"]
+            with pytest.raises(ValueError, match="20 000"):
+                export_course_json(candidate, destination)
+            assert destination.read_bytes() == baseline
