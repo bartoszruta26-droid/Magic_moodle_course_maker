@@ -77,3 +77,15 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~FEV₁/FVC oraz FVC bez wyniku TLC.#Niska FVC nie zastępuje TLC.
 ~TLC oraz RV przy FEV₁/FVC w zakresie odniesienia.#W tym przykładzie brakuje obniżonego FEV₁/FVC.
 }
+
+::PUL45_RPZ1::TLC jest niska, RV/TLC podwyższony, a FEV₁/FVC jest w zakresie odniesienia. Którą gałąź schematu opisuje taki fikcyjny raport? {
+=Złożoną restrykcję.#Tak. Podwyższony udział RV nie oznacza automatycznie wzorca mieszanego.
+~Wzorzec mieszany bez względu na FEV₁/FVC.#Tutaj FEV₁/FVC nie jest obniżony.
+~Prostą restrykcję mimo podwyższonego ilorazu.#W tej gałęzi oba ilorazy pozostają w zakresie odniesienia.
+}
+
+::PUL45_RPZ2::TLC jest niska i RV/TLC podwyższony, ale FEV₁/FVC jest nieocenialny. Co zapisać? {
+=Brakuje danych do rozróżnienia złożonej restrykcji i wzorca mieszanego.#Tak. Nieocenialny wynik nie jest wynikiem prawidłowym.
+~Na pewno złożona restrykcja.#Nie zweryfikowano FEV₁/FVC.
+~Na pewno wzorzec mieszany.#Nie potwierdzono obniżonego FEV₁/FVC.
+}

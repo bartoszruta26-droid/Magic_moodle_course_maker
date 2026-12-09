@@ -1,0 +1,6 @@
+id,sytuacja,klucz
+"RPZ1","TLC poniżej dolnej granicy odniesienia; FRC/TLC i RV/TLC w zakresie odniesienia, odczyty ocenialne.","W schemacie objętościowym odpowiada to prostej restrykcji. Nie przypisuj przyczyny."
+"RPZ2","TLC poniżej dolnej granicy, RV/TLC powyżej górnej, a FEV₁/FVC w zakresie odniesienia.","To przykład złożonej restrykcji w schemacie. Sam podwyższony RV/TLC nie oznacza wzorca mieszanego."
+"RPZ3","TLC poniżej dolnej granicy, FRC/TLC powyżej górnej; FEV₁/FVC poniżej dolnej granicy.","Dane odpowiadają wzorcowi mieszanemu. Nie zastępuj obniżonego FEV₁/FVC interpretacją samej FRC."
+"RPZ4","TLC poniżej dolnej granicy; RV/TLC podwyższony, ale FEV₁/FVC nieocenialny.","Brakuje informacji do rozróżnienia gałęzi złożonej i mieszanej. Nie uznawaj braku za wynik prawidłowy."
+"RPZ5","W podsumowaniu jest niska TLC, ale brak raportu obu ilorazów objętości. Wartość FEV₁/FVC podano w zakresie odniesienia.","Można odnotować niską TLC przy potwierdzonej jakości, lecz brak podstaw do rozróżnienia prostej i złożonej restrykcji."

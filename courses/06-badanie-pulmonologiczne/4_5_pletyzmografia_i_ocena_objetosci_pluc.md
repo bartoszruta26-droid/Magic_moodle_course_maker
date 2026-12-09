@@ -114,7 +114,7 @@ Przykładowe pytanie do pracowni: „Czy możemy uzyskać ocenialną TLC i odczy
 | OP3: różne FRC z dwóch metod, jedna bez komentarza o jakości | Zgłoś rozbieżność i brak oceny jakości; nie obliczaj z nich średniej. |
 | OP4: raport podaje RV 1,8 l i objętość zapasową wydechową 0,7 l z tej samej fikcyjnej próby | FRC w ćwiczeniu wynosi 2,5 l; bez danych odniesienia nie oceniaj jej klinicznie. |
 
-W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpierw zasłoń odpowiedzi. Każdy wiersz opisz w dwóch zdaniach: „co potwierdza raport” i „czego nie potwierdza”. [Trzynaście pytań GIFT](question-bank/4_5.gift) to źródłowym plikiem z kluczem dla prowadzącego, nie gotowym quizem uczestnika.
+W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpierw zasłoń odpowiedzi. Każdy wiersz opisz w dwóch zdaniach: „co potwierdza raport” i „czego nie potwierdza”. [Piętnaście pytań GIFT](question-bank/4_5.gift) to źródłowym plikiem z kluczem dla prowadzącego, nie gotowym quizem uczestnika.
 
 ### 3.1. Ten sam RV/TLC może wynikać z różnych objętości
 
@@ -143,6 +143,22 @@ W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpi
 | WMT4 | TLC poniżej dolnej granicy przy FEV₁/FVC w zakresie odniesienia; obie wartości ocenialne. | Obniżona TLC wspiera klasyfikację restrykcyjną, ale bez obniżonego FEV₁/FVC kryterium wzorca mieszanego nie jest spełnione. |
 
 **Ćwiczenie:** [karta TLC i wzorca mieszanego (CSV)](materialy/4_5_karta_tlc_i_wzorca_mieszanego.csv). Porównaj WMT1 z WMT2: brak wyniku nie jest równoważny wynikowi w zakresie odniesienia. Źródło odczytano 9 XII 2026. To ćwiczenie z odczytu raportu, nie instrukcja pomiaru ani samodzielnej diagnozy.
+
+<a id="tlc-restrykcja-prosta-i-zlozona"></a>
+
+### 3.3. Prosta i złożona restrykcja: odczyt ilorazów po ocenie TLC
+
+[ERS/ATS 2022, ryc. 10](https://publications.ersnet.org/ers-lookup/tab-link/F10/590225) [2] rozpoczyna interpretację objętości od TLC. Gdy wiarygodna TLC jest niska, prawidłowe FRC/TLC i RV/TLC odpowiadają w schemacie prostej restrykcji. Jeśli co najmniej jeden z tych ilorazów przekracza górną granicę odniesienia, sprawdza się FEV₁/FVC: wartość nieobniżona odpowiada gałęzi złożonej restrykcji, a obniżona, w połączeniu z niską TLC, wzorcowi mieszanemu. Nie zastępuj brakujących lub nieocenialnych danych wartościami prawidłowymi. To opis wzorca czynnościowego, a nie ustalenie choroby ani samodzielna interpretacja wyniku pacjenta.
+
+| Karta | Fikcyjna informacja | Wniosek do zapisania |
+|---|---|---|
+| RPZ1 | TLC poniżej dolnej granicy odniesienia; FRC/TLC i RV/TLC w zakresie odniesienia, odczyty ocenialne. | W schemacie objętościowym odpowiada to prostej restrykcji. Nie przypisuj przyczyny. |
+| RPZ2 | TLC poniżej dolnej granicy, RV/TLC powyżej górnej, a FEV₁/FVC w zakresie odniesienia. | To przykład złożonej restrykcji w schemacie. Sam podwyższony RV/TLC nie oznacza wzorca mieszanego. |
+| RPZ3 | TLC poniżej dolnej granicy, FRC/TLC powyżej górnej; FEV₁/FVC poniżej dolnej granicy. | Dane odpowiadają wzorcowi mieszanemu. Nie zastępuj obniżonego FEV₁/FVC interpretacją samej FRC. |
+| RPZ4 | TLC poniżej dolnej granicy; RV/TLC podwyższony, ale FEV₁/FVC nieocenialny. | Brakuje informacji do rozróżnienia gałęzi złożonej i mieszanej. Nie uznawaj braku za wynik prawidłowy. |
+| RPZ5 | W podsumowaniu jest niska TLC, ale brak raportu obu ilorazów objętości. Wartość FEV₁/FVC podano w zakresie odniesienia. | Można odnotować niską TLC przy potwierdzonej jakości, lecz brak podstaw do rozróżnienia prostej i złożonej restrykcji. |
+
+**Ćwiczenie:** [karta RPZ (CSV)](materialy/4_5_karta_restrykcji_prostej_i_zlozonej.csv). Porównaj RPZ2 z RPZ4: ta sama informacja o objętościach pozostawia różny zakres wniosku, zależnie od jakości FEV₁/FVC. Źródło odczytano 9 XII 2026.
 
 ## 4. Materiały i źródła
 
