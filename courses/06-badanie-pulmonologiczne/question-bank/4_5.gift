@@ -197,3 +197,27 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Wynik jest użyteczny niezależnie od przebiegu stężenia.#Zmiana końcowowydechowego stężenia jest kryterium oceny.
 ~Stężenie dowodzi rozpoznania choroby na podstawie tej próby.#To informacja o jakości manewru, nie samodzielne rozpoznanie.
 }
+
+::PUL45_KOM1:: W MBW przy progu 2,00% wiarygodne wartości dokładne to 1,98%, 2,00% i 1,97%. Czy to trzy kolejne oddechy poniżej progu? {
+=Nie, wartość równa progowi przerywa sekwencję.#Warunek jest ściśle poniżej progu.
+~Tak, równość liczy się jako wartość niższa.#Równość nie jest wartością niższą.
+~Tak, bo średnia jest poniżej progu.#Kryterium dotyczy kolejnych oddechów, nie ich średniej.
+}
+
+::PUL45_KOM2:: Trzy oddechy spełniły kryterium końca, ale wykryto przeciek. Co odnotować? {
+=Spełnienie kryterium końca i odrzucenie z powodu przecieku.#Każdą cechę jakości zapisuje się oddzielnie.
+~Pełną akceptowalność na podstawie końca próby.#Przeciek jest osobnym kryterium odrzucenia.
+~Automatyczne rozpoznanie choroby.#Przeciek dotyczy jakości pomiaru.
+}
+
+::PUL45_OPM1:: Po wypłukiwaniu 150 s czekano 330 s, lecz znacznik nie wrócił do poziomu wyjściowego. Czy odstęp spełnia warunki? {
+=Nie, brak powrotu jest odrębnym kryterium.#Odpowiedni czas nie zastępuje powrotu stężenia.
+~Tak, wystarczy przekroczyć 300 s.#Informacja o stężeniu pozostaje konieczna.
+~Tak, jeśli poprzedni manewr miał trzy niskie oddechy.#Kryterium końca poprzedniej próby nie potwierdza wyrównania.
+}
+
+::PUL45_OPM2:: W raporcie są tylko odstęp 330 s i czas wypłukiwania 150 s. Co można zatwierdzić? {
+=Spełnienie kryterium czasu; powrót znacznika niepotwierdzony.#To dwa niezależnie dokumentowane warunki.
+~Spełnienie obu warunków.#Czas nie dowodzi powrotu stężenia.
+~Potwierdzony brak powrotu.#Brak zapisu nie jest dowodem braku powrotu.
+}

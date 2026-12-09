@@ -1,0 +1,6 @@
+id,sytuacja,klucz
+"KOM1","Stężenie wyjściowe 80,00%; trzy kolejne wartości to 1,98%; 1,97%; 1,96%.","Granica 2,00%; kryterium końca spełniono przy trzecim oddechu, o ile wartości są wiarygodne i dotyczą właściwego sygnału."
+"KOM2","Stężenie wyjściowe 80,00%; wartości dokładne 1,98%; 2,00%; 1,97%.","Równość 2,00% przerywa sekwencję oddechów poniżej granicy."
+"KOM3","Wydruk pokazuje 2,00%, ale podaje tylko dwa miejsca po przecinku. Granica wynosi 2,00%.","Nie wiadomo, czy wartość niezaokrąglona jest poniżej granicy. Potrzebny zapis o odpowiedniej precyzji."
+"KOM4","Zapisano 1,93%; 1,88%; brak odczytu; 1,91% przy granicy 2,00%.","Trzy niskie odczyty nie dokumentują trzech kolejnych oddechów bez przerwy w danych."
+"KOM5","Udokumentowano trzy oddechy poniżej granicy, lecz zapis wykazuje przeciek.","Kryterium końca jest odrębnym polem. Przeciek pozostaje podstawą odrzucenia manewru."

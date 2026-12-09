@@ -1,0 +1,6 @@
+id,sytuacja,klucz
+"OPM1","Wypłukiwanie trwało 150 s. Oczekiwanie trwało 300 s, a powrót znacznika udokumentowano.","Oba warunki odstępu spełniono; nadal odrębnie sprawdź pozostałą jakość manewru."
+"OPM2","Wypłukiwanie trwało 150 s. Oczekiwanie wyniosło 299 s, choć znacznik wrócił do poziomu wyjściowego.","299 s jest krótsze niż 300 s. Powrót znacznika nie zastępuje kryterium czasu."
+"OPM3","Po wypłukiwaniu 150 s czekano 330 s. Znacznik nadal nie wrócił do wartości wyjściowej.","Czas spełniony, powrót nie. Nie uznawaj odstępu za prawidłowy."
+"OPM4","Po wypłukiwaniu 150 s czekano 330 s, ale raport nie podaje stężenia przed powtórzeniem.","Czas potwierdzony, powrót nieznany. Nie zaznaczaj spełnienia obu warunków."
+"OPM5","Faza wypłukiwania trwała 150 s, a początki dwóch faz dzieliło 420 s.","Na pozostałe etapy i oczekiwanie zostaje najwyżej 270 s, mniej niż 300 s. Nie licz 420 s jako przerwy."

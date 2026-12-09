@@ -246,6 +246,42 @@ Użyj [karty jakości raportu (CSV)](materialy/4_5_karta_jakosci_raportu.csv) be
 
 **Ćwiczenie:** [karta KMZ (CSV)](materialy/4_5_karta_kaszlu_i_znacznika_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). W KMZ1 i KMZ2 wskaż, dlaczego identyczna informacja o braku wzrostu może prowadzić do innej oceny użyteczności. W KMZ4 odróżnij wynik nieznany od potwierdzonego braku wzrostu. Odczyt źródła: 9 XII 2026. Materiał dotyczy fikcyjnych zapisów, nie samodzielnego prowadzenia badania.
 
+<a id="frc-mbw-kryterium-konca"></a>
+
+### 2.15. MBW: stężenie docelowe i trzy kolejne oddechy
+
+Końcowowydechowe stężenie znacznika ma być **poniżej jednej czterdziestej stężenia wyjściowego** w co najmniej trzech kolejnych oddechach przy objętości oddechowej. Wynik równy granicy nie jest poniżej niej. Jeśli raport przedstawia jedynie wartości zaokrąglone, nie ustalaj wyniku granicznego na podstawie takiego wydruku. Spełnienie kryterium końca nie przesądza o użyteczności całego manewru.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| KOM1 | Stężenie wyjściowe 80,00%; trzy kolejne wartości to 1,98%; 1,97%; 1,96%. | Granica 2,00%; kryterium końca spełniono przy trzecim oddechu, o ile wartości są wiarygodne i dotyczą właściwego sygnału. |
+| KOM2 | Stężenie wyjściowe 80,00%; wartości dokładne 1,98%; 2,00%; 1,97%. | Równość 2,00% przerywa sekwencję oddechów poniżej granicy. |
+| KOM3 | Wydruk pokazuje 2,00%, ale podaje tylko dwa miejsca po przecinku. Granica wynosi 2,00%. | Nie wiadomo, czy wartość niezaokrąglona jest poniżej granicy. Potrzebny zapis o odpowiedniej precyzji. |
+| KOM4 | Zapisano 1,93%; 1,88%; brak odczytu; 1,91% przy granicy 2,00%. | Trzy niskie odczyty nie dokumentują trzech kolejnych oddechów bez przerwy w danych. |
+| KOM5 | Udokumentowano trzy oddechy poniżej granicy, lecz zapis wykazuje przeciek. | Kryterium końca jest odrębnym polem. Przeciek pozostaje podstawą odrzucenia manewru. |
+
+**Ćwiczenie:** [karta KOM (CSV)](materialy/4_5_karta_koniec_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). Ćwiczenie dotyczy odczytu fikcyjnego zapisu, nie samodzielnego prowadzenia badania.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Procedura MBW](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=12) i [tabela 5](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=19). Odczyt 9 XII 2026.
+
+<a id="frc-mbw-odstep-i-powrot"></a>
+
+### 2.16. MBW: odstęp między manewrami a powrót znacznika
+
+Przy ocenie odstępu między manewrami porównaj rzeczywisty czas oczekiwania z co najmniej dwukrotnością czasu poprzedniego wypłukiwania i sprawdź, czy końcowowydechowe stężenie znacznika powróciło do wartości wyjściowej. Według tabeli 5 za krótki odstęp lub brak powrotu stanowią podstawę odrzucenia. Czas od jednego początku do drugiego obejmuje poprzedni manewr i nie jest czasem oczekiwania. Nie zastępuj nieznanego przebiegu informacją o czasie.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| OPM1 | Wypłukiwanie trwało 150 s. Oczekiwanie trwało 300 s, a powrót znacznika udokumentowano. | Oba warunki odstępu spełniono; nadal odrębnie sprawdź pozostałą jakość manewru. |
+| OPM2 | Wypłukiwanie trwało 150 s. Oczekiwanie wyniosło 299 s, choć znacznik wrócił do poziomu wyjściowego. | 299 s jest krótsze niż 300 s. Powrót znacznika nie zastępuje kryterium czasu. |
+| OPM3 | Po wypłukiwaniu 150 s czekano 330 s. Znacznik nadal nie wrócił do wartości wyjściowej. | Czas spełniony, powrót nie. Nie uznawaj odstępu za prawidłowy. |
+| OPM4 | Po wypłukiwaniu 150 s czekano 330 s, ale raport nie podaje stężenia przed powtórzeniem. | Czas potwierdzony, powrót nieznany. Nie zaznaczaj spełnienia obu warunków. |
+| OPM5 | Faza wypłukiwania trwała 150 s, a początki dwóch faz dzieliło 420 s. | Na pozostałe etapy i oczekiwanie zostaje najwyżej 270 s, mniej niż 300 s. Nie licz 420 s jako przerwy. |
+
+**Ćwiczenie:** [karta OPM (CSV)](materialy/4_5_karta_przerwa_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). Ćwiczenie dotyczy odczytu fikcyjnego zapisu, nie samodzielnego prowadzenia badania.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Procedura MBW](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=12) i [tabela 5](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=19). Odczyt 9 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.
