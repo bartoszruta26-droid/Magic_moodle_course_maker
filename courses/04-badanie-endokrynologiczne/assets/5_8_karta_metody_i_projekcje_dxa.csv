@@ -1,0 +1,6 @@
+id,sytuacja,wlasciwy_odczyt
+"MPD1","Wydruk QUS pięty zawiera T-score. W podsumowaniu zastosowano klasyfikację WHO jak dla centralnego DXA biodra.","Nie przenoś tej klasyfikacji na QUS pięty. Zidentyfikuj metodę i oddziel jej własną interpretację."
+"MPD2","Raport opisuje T-score szyjki kości udowej z dwuwymiarowej projekcji QCT i wskazuje odpowiednie odniesienie.","To przykład szczególnego zastosowania z pozycji ISCD. Nie jest dowodem, że wszystkie wyniki QCT są zamienne z DXA."
+"MPD3","Fikcyjna karta porównuje BMD objętościową kręgosłupa z QCT i powierzchniową z DXA, po czym podaje procent zmiany.","Nie twórz wspólnego procentu ze wskaźników różnych wielkości. Zapisz osobno metodę i jednostki."
+"MPD4","Wydruk zawiera T-score bez nazwy urządzenia, oprogramowania, regionu ani bazy odniesienia.","To niewystarczające do oceny zastosowania danej klasyfikacji. Poproś o brakujące pola, zamiast domyślnie przyjmować DXA."
+"MPD5","Dwa T-score dla całego biodra pochodzą kolejno z projekcji QCT i z DXA. Równoważność diagnostyczną uznano za dowód zmiany w czasie.","Wniosek wykracza poza opisany wyjątek. Klasyfikacja i porównanie zmian to różne zastosowania."

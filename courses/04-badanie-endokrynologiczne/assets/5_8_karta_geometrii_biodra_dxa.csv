@@ -1,0 +1,6 @@
+id,sytuacja,wlasciwy_odczyt
+"GBD1","W raporcie u kobiety po menopauzie podano HAL, a streszczenie nazywa ten wynik samodzielnym wyznacznikiem ryzyka.","Rozróżnij związek w populacji i indywidualne oszacowanie. Sam HAL nie potwierdza ryzyka w określonej kategorii."
+"GBD2","Opis przenosi związek HAL z ryzykiem z badania kobiet po menopauzie na inny, nieopisany zbiór.","Wskaż problem przenoszalności. Nie rozszerzaj wniosku poza wskazaną populację bez dowodu."
+"GBD3","W fikcyjnej karcie użyto CSA i kąta szyjkowo-trzonowego (NSA) jako podstawy do przypisania ryzyka złamania biodra.","To przykładowe wskaźniki, których ISCD nie zaleca do tego celu. Nie traktuj ich jak wyniku standardowego pomiaru BMD."
+"GBD4","Porównano HAL w dwóch badaniach i napisano, że różnica dowodzi skuteczności leczenia.","Stanowisko nie zaleca monitorowania tym wskaźnikiem. Zmiana liczby nie jest bezpośrednim dowodem skuteczności."
+"GBD5","W tabeli obok BMD umieszczono dodatni wskaźnik geometrii i potraktowano go jako drugi T-score tego samego regionu.","Zapisz je jako różne wielkości. Wynik geometrii nie zastępuje wskaźnika gęstości ani klasyfikacji."

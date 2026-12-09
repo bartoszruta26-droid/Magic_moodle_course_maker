@@ -1531,6 +1531,42 @@ To ćwiczenie z organizacji programu wzajemnego uczenia się, nie standard liczb
 
 1. International Society for Clinical Densitometry. [Official Adult Positions: DXA Reporting – Quality Assurance](https://iscd.org/official-positions-2023/). ISCD; 2023. Odczyt 9 XII 2026. Stanowisko międzynarodowe, nie polski przepis określający kompetencje zawodowe.
 
+<a id="dxa-geometria-biodra-a-zastosowanie"></a>
+
+### 19.8. Geometria biodra: zależność w badaniach to nie dowód przydatności pomiaru u osoby
+
+ISCD opisuje związek długości osi biodra (HAL) z ryzykiem złamania biodra u kobiet po menopauzie. To obserwacja dla określonej populacji, nie podstawa do zamiany HAL w T-score, odczyt FRAX lub próg decyzji. Inne wymienione wskaźniki geometrii (CSA, OD, SM, BR, CSMI, NSA) nie powinny służyć do oceny ryzyka złamania biodra. ISCD nie zaleca używania wymienionych wskaźników geometrii, w tym HAL, do rozpoczynania leczenia ani monitorowania. W raporcie rozdziel nazwę cechy, jej zastosowanie i ograniczenie.
+
+| Karta | Fikcyjna dokumentacja | Właściwy odczyt |
+| --- | --- | --- |
+| GBD1 | W raporcie u kobiety po menopauzie podano HAL, a streszczenie nazywa ten wynik samodzielnym wyznacznikiem ryzyka. | Rozróżnij związek w populacji i indywidualne oszacowanie. Sam HAL nie potwierdza ryzyka w określonej kategorii. |
+| GBD2 | Opis przenosi związek HAL z ryzykiem z badania kobiet po menopauzie na inny, nieopisany zbiór. | Wskaż problem przenoszalności. Nie rozszerzaj wniosku poza wskazaną populację bez dowodu. |
+| GBD3 | W fikcyjnej karcie użyto CSA i kąta szyjkowo-trzonowego (NSA) jako podstawy do przypisania ryzyka złamania biodra. | To przykładowe wskaźniki, których ISCD nie zaleca do tego celu. Nie traktuj ich jak wyniku standardowego pomiaru BMD. |
+| GBD4 | Porównano HAL w dwóch badaniach i napisano, że różnica dowodzi skuteczności leczenia. | Stanowisko nie zaleca monitorowania tym wskaźnikiem. Zmiana liczby nie jest bezpośrednim dowodem skuteczności. |
+| GBD5 | W tabeli obok BMD umieszczono dodatni wskaźnik geometrii i potraktowano go jako drugi T-score tego samego regionu. | Zapisz je jako różne wielkości. Wynik geometrii nie zastępuje wskaźnika gęstości ani klasyfikacji. |
+
+**Ćwiczenie:** [karta GBD (CSV)](assets/5_8_karta_geometrii_biodra_dxa.csv). Oddziel metodę, wynik i zastosowanie; nie podejmuj decyzji klinicznej w oparciu o te scenariusze.
+
+1. International Society for Clinical Densitometry. [Official Adult Positions: Hip Geometry](https://iscd.org/official-positions-2023/). ISCD; 2023. Odczyt 9 XII 2026. Stanowisko międzynarodowe, nie polski przepis określający kompetencje zawodowe.
+
+<a id="dxa-porownywanie-metod-i-projekcji"></a>
+
+### 19.9. T-score z różnych metod: porównywalność ograniczona do wskazanego zastosowania
+
+Taka sama nazwa wskaźnika nie oznacza porównywalności między urządzeniami, metodami czy lokalizacjami. ISCD oddziela ogólną zasadę od określonego wyjątku: T-score szyjki lub całego biodra obliczony z dwuwymiarowej projekcji danych QCT może być równoważny odpowiadającemu T-score DXA dla klasyfikacji według kryteriów WHO. Nie rozszerzaj tej równoważności na objętościową gęstość kręgosłupa w QCT ani na ocenę zmiany między metodami. W fikcyjnym raporcie zapisz metodę, region i bazę referencyjną, zamiast polegać na samej nazwie wskaźnika.
+
+| Karta | Fikcyjna dokumentacja | Właściwy odczyt |
+| --- | --- | --- |
+| MPD1 | Wydruk QUS pięty zawiera T-score. W podsumowaniu zastosowano klasyfikację WHO jak dla centralnego DXA biodra. | Nie przenoś tej klasyfikacji na QUS pięty. Zidentyfikuj metodę i oddziel jej własną interpretację. |
+| MPD2 | Raport opisuje T-score szyjki kości udowej z dwuwymiarowej projekcji QCT i wskazuje odpowiednie odniesienie. | To przykład szczególnego zastosowania z pozycji ISCD. Nie jest dowodem, że wszystkie wyniki QCT są zamienne z DXA. |
+| MPD3 | Fikcyjna karta porównuje BMD objętościową kręgosłupa z QCT i powierzchniową z DXA, po czym podaje procent zmiany. | Nie twórz wspólnego procentu ze wskaźników różnych wielkości. Zapisz osobno metodę i jednostki. |
+| MPD4 | Wydruk zawiera T-score bez nazwy urządzenia, oprogramowania, regionu ani bazy odniesienia. | To niewystarczające do oceny zastosowania danej klasyfikacji. Poproś o brakujące pola, zamiast domyślnie przyjmować DXA. |
+| MPD5 | Dwa T-score dla całego biodra pochodzą kolejno z projekcji QCT i z DXA. Równoważność diagnostyczną uznano za dowód zmiany w czasie. | Wniosek wykracza poza opisany wyjątek. Klasyfikacja i porównanie zmian to różne zastosowania. |
+
+**Ćwiczenie:** [karta MPD (CSV)](assets/5_8_karta_metody_i_projekcje_dxa.csv). Oddziel metodę, wynik i zastosowanie; nie podejmuj decyzji klinicznej w oparciu o te scenariusze.
+
+1. International Society for Clinical Densitometry. [Official Adult Positions: General Recommendations oraz QCT and pQCT](https://iscd.org/official-positions-2023/). ISCD; 2023. Odczyt 9 XII 2026. Stanowisko międzynarodowe, nie polski przepis określający kompetencje zawodowe.
+
 ## 20. Ćwiczenia praktyczne
 
 ### Ćwiczenie 1. Dobór parametru T-score lub Z-score
