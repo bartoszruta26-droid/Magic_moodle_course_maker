@@ -725,6 +725,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Fantom kontrolny a ocena precyzji pomiaru u osób](5_8_badania_densytometryczne_dxa_dexa.md#152-fantom-kontrolny-a-ocena-precyzji-pomiaru-u-osób) · [karta CSV](assets/5_8_karta_fantomu_i_precyzji.csv)
 - [Kontrola fantomu po serwisie](5_8_badania_densytometryczne_dxa_dexa.md#dxa-kontrola-po-serwisie) · [karta KDS (CSV)](assets/5_8_karta_kontroli_dxa_po_serwisie.csv)
 - [Zmiana a dodanie aparatu DXA](5_8_badania_densytometryczne_dxa_dexa.md#dxa-zmiana-a-dodanie-aparatu) · [karta ZDA (CSV)](assets/5_8_karta_kalibracji_zmiana_i_dodanie.csv)
+- [Kalibracja różnych technologii DXA](5_8_badania_densytometryczne_dxa_dexa.md#dxa-kalibracja-rozne-technologie) · [karta KRT (CSV)](assets/5_8_karta_dxa_rozne_technologie.csv)
 - [Porównanie badań VFA](5_8_badania_densytometryczne_dxa_dexa.md#942-vfa-przy-kontroli-nowo-opisane-nie-zawsze-jest-nowe) · [karta CSV](materialy/5_8_karta_porownania_vfa.csv)
 - [Cel dalszego obrazowania po VFA](5_8_badania_densytometryczne_dxa_dexa.md#vfa-cel-dalszego-obrazowania) · [karta CSV](materialy/5_8_karta_celu_dalszego_obrazowania.csv)
 - [Pediatryczna VFA i cel dodatkowego obrazowania](5_8_badania_densytometryczne_dxa_dexa.md#vfa-pediatryczna-decyzja-obrazowa) · [karta CSV](materialy/5_8_karta_pediatrycznej_vfa.csv)

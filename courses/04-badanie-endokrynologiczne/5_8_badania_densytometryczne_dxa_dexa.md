@@ -1134,6 +1134,22 @@ Są to wartości referencyjne ISCD do oceny jakości, a nie uniwersalne parametr
 
 **Ćwiczenie:** [karta ZDA (CSV)](assets/5_8_karta_kalibracji_zmiana_i_dodanie.csv). W ZDA1 i ZDA3 zapisz najpierw, czy chodzi o zmianę, czy o dodanie urządzenia, a dopiero potem oceń odczyt względem opisanego progu. W ZDA4 odróżnij liczbę skanów od liczby dni. Stanowiska ISCD sprawdzono 9 XII 2026. Stosuje się również lokalne reguły i instrukcję producenta. Wszystkie dane są fikcyjne; ćwiczenie nie dotyczy indywidualnych decyzji diagnostycznych ani leczniczych.
 
+<a id="dxa-kalibracja-rozne-technologie"></a>
+
+### 15.5. Kalibracja różnych technologii: zastąpienie systemu a praca dwóch aparatów
+
+[ISCD, stanowiska dla dorosłych z 2023 r.](https://iscd.org/official-positions-2023/) opisuje osobne podejścia do kalibracji krzyżowej DXA. Przy zastąpieniu całego systemu aparatem innej technologii tego samego producenta albo aparatem innego producenta jedno z podejść obejmuje 30 reprezentatywnych osób, jeden pomiar na starym aparacie i dwa na nowym w ciągu 60 dni. Gdy stary aparat nadal pracuje, a dodano skaner innej technologii, preferowane podejście wyznacza skaner indeksowy i obejmuje co najmniej 30 reprezentatywnych osób, po dwa pomiary na każdym z obu aparatów w ciągu 60 dni oraz odstęp nie większy niż 30 dni dla jednej osoby. Ilościowe porównanie między systemami wymaga dokumentacji kalibracji dla miejsca pomiaru i odpowiedniego międzyaparatowego progu najmniejszej istotnej zmiany (LSC). Po ocenie precyzji nowego aparatu porównania dwóch badań na tym aparacie opierają się na jego własnym LSC.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+|---|---|---|
+| KRT1 | Stary system zastąpiono nowym o innej technologii. W 60-dniowym oknie zbadano 30 osób reprezentujących populację pracowni, po razie na starym systemie i po dwa razy na nowym. | Liczebność i układ pomiarów odpowiadają jednemu z podejść ISCD dla zastąpienia systemu. Nadal sprawdź miejsca, zależność między aparatami i wyliczony LSC. |
+| KRT2 | Nowy system innej technologii dołączył do pozostającego w użyciu skanera indeksowego. U każdej z 30 osób wykonano jeden pomiar na indeksowym i dwa na nowym. | Nie przenoś układu opisanego dla zastąpienia aparatu. Preferowany protokół dodania systemu przewiduje dwa pomiary na każdym urządzeniu. |
+| KRT3 | Wszystkie pomiary ukończono w 60 dni, lecz u jednej z osób objętych protokołem odstęp między pomiarami na różnych aparatach wyniósł 31 dni. | Warunek okna całego programu nie zastępuje limitu 30 dni dla jednej osoby w preferowanym protokole dodania systemu. Nie przedstawiaj kompletu jako spełniającego oba warunki. |
+| KRT4 | Porównanie między aparatami potwierdzono dla kręgosłupa lędźwiowego, lecz dokumentacja nie zawiera kalibracji dla bliższego końca kości udowej. | Nie stosuj LSC ani wniosku z kręgosłupa do biodra. W opisie biodra odnotuj brak podstawy do ilościowego porównania między systemami. |
+| KRT5 | Oba bieżące wyniki tej samej osoby po wymianie aparatu wykonano na nowym systemie; pracownia ustaliła już jego własny LSC. W arkuszu wstawiono próg między starym i nowym systemem. | Użyj do tych dwóch pomiarów właściwego LSC nowego systemu dla miejsca badania, nie wartości dotyczącej porównania stary–nowy. |
+
+**Ćwiczenie:** [karta KRT (CSV)](assets/5_8_karta_dxa_rozne_technologie.csv). Wyjaśnij różnicę między dwoma ograniczeniami czasu w KRT3 i wskaż, dlaczego samo dostarczenie jednego progu LSC nie wystarcza w KRT4 i KRT5. Stanowiska ISCD sprawdzono 9 XII 2026. To odczyt dokumentacji na danych fikcyjnych, nie instrukcja wykonywania ekspozycji ani indywidualna decyzja kliniczna.
+
 ---
 
 ## 16. Interpretacja wyniku – praktyczny algorytm
