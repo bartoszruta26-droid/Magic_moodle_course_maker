@@ -1,0 +1,5 @@
+"id","sytuacja","klucz"
+"RMT1","Do 12 miesięcy RMST wynosi 9,5 miesiąca w grupie A oraz 8 miesięcy w B. Oblicz A minus B.","1,5 miesiąca średniego czasu bez zdarzenia w zakresie do 12 miesięcy. To nie jest różnica czasu u każdej osoby."
+"RMT2","Dwa artykuły podają różnicę RMST 1,5 miesiąca. Jeden stosuje 12 miesięcy, drugi 24.","Nie utożsamiaj oszacowań. Zapisz horyzont i definicję zdarzenia, zanim zdecydujesz o ich porównywalności."
+"RMT3","Artykuł ustalił horyzont na 24 miesiące, lecz pod koniec tego okresu jedno ramię ma bardzo nieliczne obserwacje.","Odczytaj liczebności w ryzyku i niepewność. Nie wyliczaj z samego horyzontu pewności oszacowania."
+"RMT4","W streszczeniu różnicę RMST nazwano różnicą median czasu do zdarzenia.","Rozróżnij pole pod krzywą do ustalonego punktu od czasu, w którym krzywa osiąga 0,5. Nie przeliczaj jednego na drugie bez danych."

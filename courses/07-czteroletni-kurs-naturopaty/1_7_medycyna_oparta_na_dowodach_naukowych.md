@@ -2103,6 +2103,23 @@ Proporcjonalność hazardów oznacza w tym kontekście stałość ich ilorazu w 
 
 1. Higgins JPT, Li T, Deeks JJ. Choosing effect measures and computing estimates of effect. Cochrane Handbook for Systematic Reviews of Interventions. [§6.8.1](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06#section-6-8-1). Odczyt 9 XII 2026.
 
+<a id="rmst-wspolny-horyzont"></a>
+
+### 1.7.49.56. Ograniczony średni czas ma sens tylko z podanym horyzontem
+
+Ograniczony średni czas przeżycia lub czas bez określonego zdarzenia (RMST) to pole pod odpowiednią krzywą do ustalonego punktu czasu. Wynik ma jednostkę czasu. Jego różnica między grupami dotyczy tylko zdefiniowanego zdarzenia i wybranego okresu, nie całego życia. Przed zestawieniem oszacowań zapisz punkt początkowy, zdarzenie, horyzont, kierunek odejmowania i niepewność. Preferuj horyzont ustalony z góry i sprawdź, czy obie grupy mają dane, które pozwalają go wiarygodnie ocenić. Miara nie jest ilorazem hazardów, medianą ani prawdopodobieństwem w jednym punkcie.
+
+| ID | Fikcyjna sytuacja | Klucz do ćwiczenia |
+| --- | --- | --- |
+| RMT1 | Do 12 miesięcy RMST wynosi 9,5 miesiąca w grupie A oraz 8 miesięcy w B. Oblicz A minus B. | 1,5 miesiąca średniego czasu bez zdarzenia w zakresie do 12 miesięcy. To nie jest różnica czasu u każdej osoby. |
+| RMT2 | Dwa artykuły podają różnicę RMST 1,5 miesiąca. Jeden stosuje 12 miesięcy, drugi 24. | Nie utożsamiaj oszacowań. Zapisz horyzont i definicję zdarzenia, zanim zdecydujesz o ich porównywalności. |
+| RMT3 | Artykuł ustalił horyzont na 24 miesiące, lecz pod koniec tego okresu jedno ramię ma bardzo nieliczne obserwacje. | Odczytaj liczebności w ryzyku i niepewność. Nie wyliczaj z samego horyzontu pewności oszacowania. |
+| RMT4 | W streszczeniu różnicę RMST nazwano różnicą median czasu do zdarzenia. | Rozróżnij pole pod krzywą do ustalonego punktu od czasu, w którym krzywa osiąga 0,5. Nie przeliczaj jednego na drugie bez danych. |
+
+**Ćwiczenie:** [karta RMT (CSV)](media/1_7_karta_rmst_horyzont.csv). Najpierw podpisz zdarzenie oraz granicę czasu, a dopiero potem interpretuj liczbę. Przypadki fikcyjne, bez zaleceń terapeutycznych.
+
+1. Royston P, Parmar MKB. Restricted mean survival time: an alternative to the hazard ratio for the design and analysis of randomized trials with a time-to-event outcome. BMC Med Res Methodol. 2013;13:152. [Artykuł źródłowy](https://link.springer.com/article/10.1186/1471-2288-13-152). Odczyt 10 XII 2026 czasu polskiego.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
