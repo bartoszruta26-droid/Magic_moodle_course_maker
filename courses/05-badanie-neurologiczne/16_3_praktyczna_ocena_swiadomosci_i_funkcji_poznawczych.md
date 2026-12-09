@@ -200,6 +200,42 @@ Uwaga potrzebna jest do śledzenia rozmowy lub słuchania instrukcji. Prawidłow
 
 **Ćwiczenie:** [karta KEO (CSV)](materialy/16_3_karta_kontekstu_emocjonalnego.csv) i [dwa pytania GIFT](question-bank/16_3_kontekst_emocjonalny.gift). W KEO1 napisz osobno, co zgłosiła osoba, a co zaobserwowano. W KEO5 wskaż, dlaczego nie da się ustalić wpływu jednego czynnika. Źródło brytyjskie odczytano 9 XII 2026; materiał nie służy rozpoznawaniu zaburzeń ani podejmowaniu indywidualnych decyzji klinicznych.
 
+<a id="wspolne-planowanie-poznanie-komunikacja"></a>
+
+#### 2.2.11. Wspólne planowanie oceny poznawczej i komunikacji
+
+Gdy podejrzewa się zaburzenie poznawczo-komunikacyjne, NICE zaleca planowanie i ocenę rehabilitacji poznawczej równolegle z pracą nad mową, językiem i komunikacją. W notatce roboczej wskaż wspólne zadanie osoby, pytania dla obu specjalistów i moment zestawienia wyników. Równoległość nie oznacza, że wszystkie próby trzeba przeprowadzić podczas jednej wizyty ani że jedna profesja zastępuje drugą. Dostosowanie formy komunikacji zapisz oddzielnie od wyniku próby; nie zmieniaj kryteriów standaryzowanego wyniku.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| RKP1 | Osoba w zwykłej rozmowie używa poprawnych zdań, ale gubi wątek przy wyjaśnianiu sekwencji działań. | Zapisz konkretną trudność i warunki. Przekaż obserwację do obu obszarów oceny; nie klasyfikuj jej wyłącznie jako językowej albo wyłącznie pamięciowej. |
+| RKP2 | W planie ocenę poznawczą wpisano dopiero po zakończeniu całej terapii komunikacji, choć oba zespoły mogą zacząć przegląd w tym tygodniu. | Zaproponuj równoległe planowanie i ustal wspólne pytanie, zamiast uzależniać jeden obszar od zakończenia drugiego. |
+| RKP3 | Dwie wizyty odbędą się w różnych dniach, z powodu obciążenia osoby. Obaj specjaliści uzgodnili jeden cel i termin wymiany wyników. | Różne daty nie wykluczają równoległego planowania. Zapisz warunki i to, które wnioski nadal są wstępne. |
+| RKP4 | Osoba po pisemnej podpowiedzi potrafi streścić rozmowę. W próbie bez podpowiedzi nie kończy streszczenia. | Zachowaj oba zapisy. Wykonanie z pomocą jest informacją funkcjonalną, nie wynikiem próby bez pomocy. |
+| RKP5 | Do oceny poznawczej przekazano tylko informację «mowa płynna». Brakuje danych o organizacji wypowiedzi przy zadaniach codziennych. | Oznacz brak. Uzgodnij konkretną obserwację i sposób jej przekazania bez wnioskowania o całej komunikacji z płynności mowy. |
+
+**Ćwiczenie:** [karta RKP (CSV)](materialy/16_3_karta_rkp.csv) i [dwa pytania GIFT](question-bank/16_3_rkp.gift). Opisz wynik i jego granice; ćwiczenie nie pozwala stawiać rozpoznania.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.18.4 i 1.18.7](https://www.nice.org.uk/guidance/NG252/chapter/rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie nie zastępują lokalnych procedur ani zakresu uprawnień.
+
+<a id="profil-mocne-slabe-strony-poznawcze"></a>
+
+#### 2.2.12. Profil funkcji poznawczych: mocne strony, trudności i braki
+
+Profil nie jest sumą punktów. NICE wymienia orientację, tempo przetwarzania, funkcje wzrokowe, przestrzenne i percepcyjne, język, uwagę i pamięć roboczą, uczenie się i pamięć, funkcje wykonawcze oraz poznanie społeczne. Łącz próby standaryzowane i obserwację zadań codziennych, zachowując pochodzenie i warunki każdej informacji. W tabeli profilu wpisz obserwowane mocne strony i trudności, a jeśli danego obszaru nie oceniono lub wynik nie pozwala go ocenić, oznacz odpowiednio brak lub niepewność.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| PMP1 | Osoba orientuje się w miejscu i dacie, ale przy nowym zadaniu nie utrzymuje reguły mimo poprawnego jej powtórzenia. | Zapisz orientację jako mocną stronę w tej próbie i opisz oddzielnie utrzymanie reguły. Nie diagnozuj domeny na podstawie samego zachowania. |
+| PMP2 | Odpowiedzi są trafne bez limitu czasu, lecz osoba nie kończy wielu pozycji w próbie ograniczonej czasowo. | Oddziel trafność od tempa; odnotuj limit i inne możliwe wymagania zadania. |
+| PMP3 | Nie wykonano próby poznania społecznego, choć wynik krótkiego badania przesiewowego zapisano jako prawidłowy. | Nie uzupełniaj profilu ogólną oceną. W tej domenie zaznacz brak danych. |
+| PMP4 | Po przeczytaniu notatki osoba prawidłowo realizuje trzy kroki; po odroczeniu bez notatki przypomina sobie jeden. | Pierwszy wynik opisuje korzystanie z pomocy w zadaniu, drugi przypominanie w innych warunkach. Nie zastępuj jednego drugim. |
+| PMP5 | W kwestionariuszu zapisano trudności w orientowaniu się w nowej przestrzeni; w znanym pokoju osoba trafnie wskazuje wyjście. | Zachowaj relację i obserwację jako różne źródła i sytuacje. Znane pomieszczenie nie rozstrzyga wykonania w nowym. |
+
+**Ćwiczenie:** [karta PMP (CSV)](materialy/16_3_karta_pmp.csv) i [dwa pytania GIFT](question-bank/16_3_pmp.gift). Opisz wynik i jego granice; ćwiczenie nie pozwala stawiać rozpoznania.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Zalecenia 1.18.8–1.18.9](https://www.nice.org.uk/guidance/NG252/chapter/rehabilitation-to-maintain-improve-or-support-function). Odczyt 9 XII 2026. Wytyczne brytyjskie nie zastępują lokalnych procedur ani zakresu uprawnień.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.

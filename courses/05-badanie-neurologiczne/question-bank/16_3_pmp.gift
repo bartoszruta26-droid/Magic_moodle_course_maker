@@ -1,0 +1,11 @@
+::PMP01:: Jak odnotować poznanie społeczne, jeśli nie oceniano go, ale przesiew był prawidłowy? {
+=Brak danych o tej domenie.#Wynik przesiewowy nie dostarcza niezmierzonych informacji.
+~Prawidłowe bez dalszych zastrzeżeń.#To nie wynika z zapisu.
+~Zaburzone, bo brakuje próby.#Brak danych nie jest wynikiem nieprawidłowym.
+}
+
+::PMP02:: Co najlepiej uzasadniają poprawne odpowiedzi bez limitu i mała liczba ukończonych odpowiedzi z limitem? {
+=Opis trafności i tempa w dwóch warunkach, bez wnioskowania o przyczynie.#Różne warunki pozwalają opisać profil, ale nie wystarczają do przypisania mechanizmu.
+~Jednoznaczne zaburzenie pamięci.#Zadanie nie izoluje pamięci od pozostałych wymagań.
+~Zastąpienie obu wyników jedną oceną prawidłową.#Taki zapis ukrywa różnicę warunków.
+}
