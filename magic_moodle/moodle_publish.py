@@ -5,6 +5,8 @@ import base64
 import hashlib
 import json
 import re
+import sqlite3
+from contextlib import contextmanager, nullcontext
 from pathlib import Path
 from dataclasses import dataclass
 from typing import Any
@@ -729,6 +731,34 @@ def _write_publish_state(path: Path, state: dict[str, Any]) -> None:
         raise MoodleAPIError(f"Nie można bezpiecznie zapisać manifestu publikacji: {exc}") from exc
 
 
+@contextmanager
+def _publish_state_lock(path: Path):
+    """Serialize cooperating publishers sharing a manifest on a local filesystem.
+
+    The SQLite transaction is only a lock, not a transaction on Moodle.
+    Distinct manifests, hosts or non-cooperating writers are not covered.
+    """
+    if path.is_symlink():
+        raise MoodleAPIError("Plik manifestu publikacji nie może być dowiązaniem symbolicznym.")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    canonical = path.resolve()
+    database = canonical.with_name(canonical.name + ".lock.sqlite3")
+    if database.is_symlink() or (database.exists() and not database.is_file()):
+        raise MoodleAPIError("Nieprawidłowy plik blokady publikacji.")
+    try:
+        connection = sqlite3.connect(database, timeout=0, isolation_level=None)
+    except sqlite3.Error as exc:
+        raise MoodleAPIError("Nie można otworzyć blokady manifestu publikacji.") from exc
+    try:
+        try:
+            connection.execute("BEGIN IMMEDIATE")
+        except sqlite3.Error as exc:
+            raise MoodleAPIError("Manifest publikacji jest zajęty lub blokada jest niedostępna.") from exc
+        yield
+    finally:
+        connection.close()
+
+
 def _load_or_create_publish_state(
     path: Path, plan: PublishPlan, site: dict[str, Any], course: Course
 ) -> dict[str, Any]:
@@ -861,156 +891,157 @@ def publish_course(
         )
 
     state_path = Path(state_file).expanduser() if state_file is not None else None
-    state = (
-        _load_or_create_publish_state(state_path, plan, site, course)
-        if state_path is not None else None
-    )
+    with _publish_state_lock(state_path) if state_path is not None else nullcontext():
+        state = (
+            _load_or_create_publish_state(state_path, plan, site, course)
+            if state_path is not None else None
+        )
 
-    try:
-        if state is not None and state.get("course_id") is not None:
-            remote_course = client.get_course_by_shortname(plan.course["shortname"])
-            if not remote_course or int(remote_course.get("id", 0)) != state["course_id"]:
-                raise MoodleAPIError(
-                    "Kurs zapisany w manifeście nie istnieje już pod oczekiwaną nazwą skróconą. "
-                    "Nie utworzono nowego kursu automatycznie."
-                )
-            created = False
-        else:
-            remote_course, created = client.ensure_course(plan.course)
-        course_id = int(remote_course["id"])
-        if state is not None:
-            state["course_id"] = course_id
-            state["course_created"] = bool(created)
-            # Content may change between runs; identity remains bound to this course/site.
-            state["plan_sha256"] = _publish_plan_fingerprint(plan, course)
-            state["identity_sha256"] = _publish_plan_identity_fingerprint(plan, course)
-            state["status"] = "in_progress"
-            state["failed_step"] = None
-            state["last_error_type"] = None
-            _write_publish_state(state_path, state)
-
-        section_results = []
-        for index, section in enumerate(course.sections):
-            try:
-                result = client.update_section(course_id, index, section.name)
-            except Exception as exc:
-                if state is not None:
-                    state["status"] = "partial"
-                    state["failed_step"] = f"section:{index}"
-                    state["last_error_type"] = type(exc).__name__
-                    try:
-                        _write_publish_state(state_path, state)
-                    except MoodleAPIError:
-                        pass
-                raise MoodleAPIError(
-                    f"Publikacja przerwana podczas aktualizacji sekcji {index} ('{section.name}'). "
-                    f"Kurs '{course.short_name}' został już utworzony lub odnaleziony. "
-                    f"Można ponowić publikację po usunięciu przyczyny błędu. Szczegóły: {exc}"
-                ) from exc
-            section_results.append(result)
+        try:
+            if state is not None and state.get("course_id") is not None:
+                remote_course = client.get_course_by_shortname(plan.course["shortname"])
+                if not remote_course or int(remote_course.get("id", 0)) != state["course_id"]:
+                    raise MoodleAPIError(
+                        "Kurs zapisany w manifeście nie istnieje już pod oczekiwaną nazwą skróconą. "
+                        "Nie utworzono nowego kursu automatycznie."
+                    )
+                created = False
+            else:
+                remote_course, created = client.ensure_course(plan.course)
+            course_id = int(remote_course["id"])
             if state is not None:
-                if index not in state["sections_completed"]:
-                    state["sections_completed"].append(index)
+                state["course_id"] = course_id
+                state["course_created"] = bool(created)
+                # Content may change between runs; identity remains bound to this course/site.
+                state["plan_sha256"] = _publish_plan_fingerprint(plan, course)
+                state["identity_sha256"] = _publish_plan_identity_fingerprint(plan, course)
+                state["status"] = "in_progress"
                 state["failed_step"] = None
                 state["last_error_type"] = None
                 _write_publish_state(state_path, state)
 
-        activity_results = []
-        for position, activity in enumerate(plan.activities, start=1):
-            try:
-                if activity["type"] == "book":
-                    book_activity = dict(activity)
+            section_results = []
+            for index, section in enumerate(course.sections):
+                try:
+                    result = client.update_section(course_id, index, section.name)
+                except Exception as exc:
                     if state is not None:
-                        previous = state["activities_completed"].get(activity["idnumber"], {})
-                        book_activity["chapterids"] = previous.get("chapterids", [])
-                    result = client.create_book(course_id, activity["sectionnum"], book_activity)
-                elif activity["type"] == "quiz":
-                    quiz_activity = dict(activity)
-                    if state is not None:
-                        previous = state["activities_completed"].get(activity["idnumber"], {})
-                        quiz_activity["previousgiftsha256"] = previous.get("giftsha256", "")
-                    result = client.create_quiz(course_id, activity["sectionnum"], quiz_activity)
-                elif activity["type"] == "assignment":
-                    result = client.create_assignment(course_id, activity["sectionnum"], activity)
-                elif activity["type"] == "file":
-                    resource_activity = dict(activity)
-                    if state is not None:
-                        previous = state["activities_completed"].get(activity["idnumber"], {})
-                        resource_activity["previousfilename"] = previous.get("filename", "")
-                        resource_activity["previoussha256"] = previous.get("sha256", "")
-                    result = client.create_resource(course_id, activity["sectionnum"], resource_activity)
-                elif activity["type"] == "glossary":
-                    glossary_activity = dict(activity)
-                    if state is not None:
-                        previous = state["activities_completed"].get(activity["idnumber"], {})
-                        glossary_activity["entryids"] = previous.get("entryids", [])
-                    result = client.create_glossary(course_id, activity["sectionnum"], glossary_activity)
-                else:
-                    result = client.create_activity(course_id, activity["sectionnum"], activity)
-            except Exception as exc:
+                        state["status"] = "partial"
+                        state["failed_step"] = f"section:{index}"
+                        state["last_error_type"] = type(exc).__name__
+                        try:
+                            _write_publish_state(state_path, state)
+                        except MoodleAPIError:
+                            pass
+                    raise MoodleAPIError(
+                        f"Publikacja przerwana podczas aktualizacji sekcji {index} ('{section.name}'). "
+                        f"Kurs '{course.short_name}' został już utworzony lub odnaleziony. "
+                        f"Można ponowić publikację po usunięciu przyczyny błędu. Szczegóły: {exc}"
+                    ) from exc
+                section_results.append(result)
                 if state is not None:
-                    state["status"] = "partial"
-                    state["failed_step"] = f"activity:{position}"
-                    state["failed_activity_idnumber"] = activity["idnumber"]
-                    state["last_error_type"] = type(exc).__name__
-                    try:
-                        _write_publish_state(state_path, state)
-                    except MoodleAPIError:
-                        pass
-                raise MoodleAPIError(
-                    f"Publikacja przerwana na aktywności {position}/{len(plan.activities)}: "
-                    f"'{activity['name']}' (typ {activity['type']}, idnumber {activity['idnumber']}). "
-                    f"Poprzednio obsłużono {len(activity_results)} aktywności. "
-                    "Po usunięciu przyczyny można bezpiecznie ponowić całe polecenie; "
-                    "kurs i już utworzone aktywności zostaną rozpoznane po identyfikatorach źródłowych. "
-                    f"Szczegóły: {exc}"
-                ) from exc
-            activity_results.append(result)
+                    if index not in state["sections_completed"]:
+                        state["sections_completed"].append(index)
+                    state["failed_step"] = None
+                    state["last_error_type"] = None
+                    _write_publish_state(state_path, state)
+
+            activity_results = []
+            for position, activity in enumerate(plan.activities, start=1):
+                try:
+                    if activity["type"] == "book":
+                        book_activity = dict(activity)
+                        if state is not None:
+                            previous = state["activities_completed"].get(activity["idnumber"], {})
+                            book_activity["chapterids"] = previous.get("chapterids", [])
+                        result = client.create_book(course_id, activity["sectionnum"], book_activity)
+                    elif activity["type"] == "quiz":
+                        quiz_activity = dict(activity)
+                        if state is not None:
+                            previous = state["activities_completed"].get(activity["idnumber"], {})
+                            quiz_activity["previousgiftsha256"] = previous.get("giftsha256", "")
+                        result = client.create_quiz(course_id, activity["sectionnum"], quiz_activity)
+                    elif activity["type"] == "assignment":
+                        result = client.create_assignment(course_id, activity["sectionnum"], activity)
+                    elif activity["type"] == "file":
+                        resource_activity = dict(activity)
+                        if state is not None:
+                            previous = state["activities_completed"].get(activity["idnumber"], {})
+                            resource_activity["previousfilename"] = previous.get("filename", "")
+                            resource_activity["previoussha256"] = previous.get("sha256", "")
+                        result = client.create_resource(course_id, activity["sectionnum"], resource_activity)
+                    elif activity["type"] == "glossary":
+                        glossary_activity = dict(activity)
+                        if state is not None:
+                            previous = state["activities_completed"].get(activity["idnumber"], {})
+                            glossary_activity["entryids"] = previous.get("entryids", [])
+                        result = client.create_glossary(course_id, activity["sectionnum"], glossary_activity)
+                    else:
+                        result = client.create_activity(course_id, activity["sectionnum"], activity)
+                except Exception as exc:
+                    if state is not None:
+                        state["status"] = "partial"
+                        state["failed_step"] = f"activity:{position}"
+                        state["failed_activity_idnumber"] = activity["idnumber"]
+                        state["last_error_type"] = type(exc).__name__
+                        try:
+                            _write_publish_state(state_path, state)
+                        except MoodleAPIError:
+                            pass
+                    raise MoodleAPIError(
+                        f"Publikacja przerwana na aktywności {position}/{len(plan.activities)}: "
+                        f"'{activity['name']}' (typ {activity['type']}, idnumber {activity['idnumber']}). "
+                        f"Poprzednio obsłużono {len(activity_results)} aktywności. "
+                        "Po usunięciu przyczyny można bezpiecznie ponowić całe polecenie; "
+                        "kurs i już utworzone aktywności zostaną rozpoznane po identyfikatorach źródłowych. "
+                        f"Szczegóły: {exc}"
+                    ) from exc
+                activity_results.append(result)
+                if state is not None:
+                    state["activities_completed"][activity["idnumber"]] = {
+                        "type": activity["type"],
+                        "name": activity["name"],
+                        "cmid": result.get("cmid") if isinstance(result, dict) else None,
+                        "instanceid": result.get("instanceid") if isinstance(result, dict) else None,
+                        "created": result.get("created") if isinstance(result, dict) else None,
+                        **({"entryids": result.get("entryids", [])} if activity["type"] == "glossary" and isinstance(result, dict) else {}),
+                        **({"chapterids": result.get("chapterids", [])} if activity["type"] == "book" and isinstance(result, dict) else {}),
+                        **({"filename": result.get("filename"), "sha256": result.get("sha256")} if activity["type"] == "file" and isinstance(result, dict) else {}),
+                        **({"giftsha256": result.get("giftsha256")} if activity["type"] == "quiz" and isinstance(result, dict) else {}),
+                    }
+                    state["failed_step"] = None
+                    state["failed_activity_idnumber"] = None
+                    state["last_error_type"] = None
+                    _write_publish_state(state_path, state)
+
             if state is not None:
-                state["activities_completed"][activity["idnumber"]] = {
-                    "type": activity["type"],
-                    "name": activity["name"],
-                    "cmid": result.get("cmid") if isinstance(result, dict) else None,
-                    "instanceid": result.get("instanceid") if isinstance(result, dict) else None,
-                    "created": result.get("created") if isinstance(result, dict) else None,
-                    **({"entryids": result.get("entryids", [])} if activity["type"] == "glossary" and isinstance(result, dict) else {}),
-                    **({"chapterids": result.get("chapterids", [])} if activity["type"] == "book" and isinstance(result, dict) else {}),
-                    **({"filename": result.get("filename"), "sha256": result.get("sha256")} if activity["type"] == "file" and isinstance(result, dict) else {}),
-                    **({"giftsha256": result.get("giftsha256")} if activity["type"] == "quiz" and isinstance(result, dict) else {}),
-                }
+                state["status"] = "complete"
                 state["failed_step"] = None
                 state["failed_activity_idnumber"] = None
                 state["last_error_type"] = None
                 _write_publish_state(state_path, state)
-
-        if state is not None:
-            state["status"] = "complete"
-            state["failed_step"] = None
-            state["failed_activity_idnumber"] = None
-            state["last_error_type"] = None
-            _write_publish_state(state_path, state)
-        return {
-            "dry_run": False,
-            "course": remote_course,
-            "course_created": created,
-            "sections_updated": len(section_results),
-            # Keep the legacy key for callers; the new keys make synchronization outcomes explicit.
-            "activities_created": activity_results,
-            "activities_processed": activity_results,
-            "activities_updated": [
-                item for item in activity_results
-                if isinstance(item, dict) and item.get("updated") is True
-            ],
-            "state_file": str(state_path) if state_path is not None else None,
-        }
-    except MoodleAPIError:
-        raise
-    except Exception as exc:
-        if state is not None:
-            state["status"] = "partial"
-            state["last_error_type"] = type(exc).__name__
-            try:
-                _write_publish_state(state_path, state)
-            except MoodleAPIError:
-                pass
-        raise MoodleAPIError(f"Nieoczekiwany błąd publikacji Moodle: {type(exc).__name__}") from exc
+            return {
+                "dry_run": False,
+                "course": remote_course,
+                "course_created": created,
+                "sections_updated": len(section_results),
+                # Keep the legacy key for callers; the new keys make synchronization outcomes explicit.
+                "activities_created": activity_results,
+                "activities_processed": activity_results,
+                "activities_updated": [
+                    item for item in activity_results
+                    if isinstance(item, dict) and item.get("updated") is True
+                ],
+                "state_file": str(state_path) if state_path is not None else None,
+            }
+        except MoodleAPIError:
+            raise
+        except Exception as exc:
+            if state is not None:
+                state["status"] = "partial"
+                state["last_error_type"] = type(exc).__name__
+                try:
+                    _write_publish_state(state_path, state)
+                except MoodleAPIError:
+                    pass
+            raise MoodleAPIError(f"Nieoczekiwany błąd publikacji Moodle: {type(exc).__name__}") from exc

@@ -1641,3 +1641,42 @@ def test_duplicate_source_ids_block_before_network(tmp_path, duplicate_section):
     changed = replace(course, sections=(section, section) if duplicate_section else (duplicate,))
     with pytest.raises(MoodleAPIError, match="Powtórzony identyfikator"):
         publish_course(object(), changed, 2)
+
+
+def test_publication_lock_rejects_concurrent_manifest_writer(tmp_path):
+    from magic_moodle.moodle_publish import _publish_state_lock
+
+    course = _sample_course(tmp_path / "course")
+    state_path = tmp_path / "state" / "publish.json"
+    client = _StatefulPublishClient()
+    with _publish_state_lock(state_path):
+        with pytest.raises(MoodleAPIError, match="Manifest publikacji jest zajęty"):
+            publish_course(client, course, 2, state_file=state_path)
+    assert client.ensure_calls == 0
+    assert client.activity_calls == 0
+    assert not state_path.exists()
+    result = publish_course(client, course, 2, state_file=state_path)
+    assert result["course"]["id"] == 42
+
+
+def test_publication_lock_released_after_exception(tmp_path):
+    from magic_moodle.moodle_publish import _publish_state_lock
+
+    state_path = tmp_path / "publish.json"
+    with pytest.raises(RuntimeError, match="simulated"):
+        with _publish_state_lock(state_path):
+            raise RuntimeError("simulated failure")
+    with _publish_state_lock(state_path):
+        assert not state_path.exists()
+
+
+def test_publication_lock_canonicalizes_parent_alias(tmp_path):
+    from magic_moodle.moodle_publish import _publish_state_lock
+
+    (tmp_path / "folder").mkdir()
+    state_path = tmp_path / "publish.json"
+    alias = tmp_path / "folder" / ".." / "publish.json"
+    with _publish_state_lock(state_path):
+        with pytest.raises(MoodleAPIError, match="Manifest publikacji jest zajęty"):
+            with _publish_state_lock(alias):
+                pytest.fail("Aliased manifest bypassed its lock.")
