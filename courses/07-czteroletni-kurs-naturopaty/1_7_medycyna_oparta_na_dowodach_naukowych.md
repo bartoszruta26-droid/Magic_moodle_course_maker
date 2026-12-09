@@ -1523,6 +1523,23 @@ W zestawieniu kierunków z góry ustal, który wynik i moment pomiaru odpowiadaj
 
 [Karta ćwiczeń (CSV)](media/1_7_karta_wzorca_eksploracyjnego_swim.csv). Źródło odczytano 9 XII 2026. Przykłady uczą oceny sposobu raportowania; nie potwierdzają skuteczności ani bezpieczeństwa żadnej metody.
 
+<a id="swim-grupy-z-protokolu"></a>
+
+### 1.7.49.26. Które porównania faktycznie znalazły się w jednej grupie?
+
+[SWiM, pozycje 1a–1b](https://discovery.ucl.ac.uk/id/eprint/10092670/1/bmj.l6890.full.pdf#page=2) zaleca opisać grupy użyte do syntezy i podać powód ich utworzenia. Mogą zależeć od populacji, interwencji, wyniku lub projektu badań. Gdy układ zmienił się po sporządzeniu protokołu, trzeba opisać zmianę i jej uzasadnienie. W ćwiczeniu sporządź dwa zapisy: **plan** i **wykonanie**, z identyfikatorem badania, porównaniem i punktem czasowym. Oddziel zmianę sposobu pogrupowania od zmiany samej etykiety, kolejności prezentacji albo nadania pierwszeństwa w opisie. Zmiana może być uzasadniona, ale przejrzysty opis nie usuwa ryzyka, że wpłynęły na nią poznane wyniki.
+
+| Karta | Fikcyjna sytuacja | Klucz dydaktyczny |
+|---|---|---|
+| GSP1 | Protokół rozdzielał porównanie z brakiem interwencji i porównanie z aktywnym programem. Autor opisał oba jako jedną grupę bez uzasadnienia. | Odtwórz dwa pytania porównawcze. Nie przypisuj wspólnemu opisowi odpowiedzi na oba pytania. |
+| GSP2 | Po zebraniu badań nie było danych po 12 miesiącach. Autorzy przedstawili osobno okres 3 i 6 miesięcy. | Odnotuj plan i przejście do innych okresów wraz z przyczyną. Nie nazywaj krótszych wyników wynikiem po roku. |
+| GSP3 | Autor zmienił nazwę grupy na krótszą, ale zachował tę samą definicję i przypisanie wszystkich porównań. | Zweryfikuj, że zmieniła się etykieta, a nie zakres. Sama nowa nazwa nie dowodzi zmiany analizy. |
+| GSP4 | Po odczytaniu wyników rozdzielono grupę według nowego wieku granicznego. Raport nie odnotował, kiedy ani dlaczego. | Zapisz różnicę względem protokołu, potrzebę uzasadnienia i ostrożność interpretacji po obejrzeniu danych. |
+| GSP5 | Jedna publikacja obejmuje dwie populacje. Wynik rozdzielono w raporcie dla każdej, a w syntezie zapisano je jako dwa niezależne badania. | Odróżnij dwa wyniki od dwóch badań. Zapisz identyfikator badania przy obu i wskaż potrzebę oceny zależności. |
+| GSP6 | Raport opisuje grupy według wyniku mierzonego u uczestników. Protokół jest niedostępny, więc czytelnik nie może porównać planu z wykonaniem. | Zapisz brak dostępu i nie zakładaj, że grupowanie pozostało takie samo ani że zostało zmienione. |
+
+**Ćwiczenie:** [karta GSP (CSV)](media/1_7_karta_grup_i_zmian_swim.csv). W GSP2 powiedz, które pierwotne pytanie pozostaje bez odpowiedzi. Porównaj GSP3 i GSP4: etykieta jest inną zmianą niż granica między grupami. Źródło odczytano 9 XII 2026. Te przykłady nie dają podstaw do wnioskowania o skuteczności ani bezpieczeństwie interwencji.
+
 **Źródło metodyczne:** Campbell M, McKenzie JE, Sowden A, Katikireddi SV, Brennan SE, Ellis S, et al. Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline. BMJ. 2020;368:l6890. [doi:10.1136/bmj.l6890](https://www.bmj.com/content/368/bmj.l6890.long). Odczyt 9 XII 2026. Przykłady nie są dowodami skuteczności żadnej metody.
 
 ## 1.7.50. Walidacja kompetencji
