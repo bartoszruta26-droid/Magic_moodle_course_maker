@@ -1835,3 +1835,46 @@ def test_assignment_intro_preflight_checks_effective_instruction_source(tmp_path
         with pytest.raises(ValueError, match="intro musi być tekstem do 100 000 znaków|ich treść muszą być tekstem"):
             export_course_json(invalid, output)
         assert output.read_bytes() == original
+
+
+def test_validation_and_export_agree_on_inline_and_file_book_content(tmp_path):
+    import pytest
+    import yaml
+    from magic_moodle.validation import validate_course
+
+    source = tmp_path / "source"
+    book = _source_with_file_activity(source, "book")
+    book.mkdir()
+    (book / "chapter.md").write_text("Treść z osobnego pliku.", encoding="utf-8")
+    config = book / "book.yaml"
+    output = tmp_path / "manifest.json"
+    chapters = [
+        {"title": "Inline", "content": "Treść przenośna."},
+        {"title": "Pusty, ale jawny", "content": ""},
+        {"title": "Plik", "content_file": "chapter.md"},
+    ]
+
+    def load(chapter_rows):
+        config.write_text(yaml.safe_dump({"book": {"chapters": chapter_rows}}), encoding="utf-8")
+        return load_course(source)
+
+    course = load(chapters)
+    assert validate_course(course).ok
+    export_course_json(course, output)
+    previous = output.read_bytes()
+    assert json.loads(previous)["sections"][0]["activities"][0]["resource"]["chapters"] == chapters
+
+    for invalid in (
+        {"title": "Brak tekstu"},
+        {"title": "Nie tekst", "content": 7},
+        {"title": "Brak pliku", "content_file": "missing.md", "content": "Nie zastępuje pliku."},
+        {"title": "Niejawne źródło", "content_file": "", "content": "Również nie zastępuje."},
+    ):
+        course = load([chapters[0], invalid, chapters[2]])
+        errors = validate_course(course).errors
+        assert [(err.code, "nr 2" in err.message) for err in errors] == [
+            ("BOOK_CHAPTER_CONTENT_MISSING", True),
+        ]
+        with pytest.raises(ValueError, match="treści rozdziału nr 2"):
+            export_course_json(course, output)
+        assert output.read_bytes() == previous

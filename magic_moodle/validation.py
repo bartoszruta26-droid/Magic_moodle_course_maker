@@ -83,7 +83,14 @@ def validate_course(course: Course) -> ValidationReport:
                 chapters = activity.resource.get("chapters", [])
                 for index, chapter in enumerate(chapters if isinstance(chapters, list) else []):
                     chapter_file = chapter.get("content_file") if isinstance(chapter, dict) else None
-                    if not isinstance(chapter_file, str) or chapter_file not in activity.content:
+                    if isinstance(chapter, dict) and "content_file" not in chapter:
+                        # Match export: an explicit inline string, even empty,
+                        # is distinct from an absent or mistyped text source.
+                        has_content = isinstance(chapter.get("content"), str)
+                    else:
+                        has_content = (isinstance(chapter_file, str) and bool(chapter_file.strip())
+                                       and chapter_file in activity.content)
+                    if not has_content:
                         report.add("error", "BOOK_CHAPTER_CONTENT_MISSING", target,
                                    f"Brak treści rozdziału nr {index + 1} ({chapter_file!r}).")
 
