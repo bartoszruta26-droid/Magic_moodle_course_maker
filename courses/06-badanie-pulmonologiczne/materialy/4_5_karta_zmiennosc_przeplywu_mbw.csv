@@ -1,0 +1,6 @@
+id,sytuacja,klucz
+"ZPM1","W fazie wstępnej i wypłukiwaniu przepływ jest umiarkowanie zmienny bez forsowania; CO₂ wynosi około 5%, nie ma innego kryterium odrzucenia.","Zapis może być użyteczny z ostrożnością. Umiarkowana zmienność nie jest tym samym co brak odstępstwa."
+"ZPM2","Przepływ w fazie wypłukiwania jest silnie nieregularny, chociaż CO₂ wynosi około 5%.","Silna nieregularność jest podstawą odrzucenia; CO₂ jej nie unieważnia."
+"ZPM3","W opisie jest umiarkowana zmienność bez widocznego forsowania; CO₂ nie mierzono.","Odnotuj brak CO₂ i to, co potwierdza wykres. Nie dopisuj wartości ani nie utożsamiaj jej braku z udokumentowaną hiperwentylacją."
+"ZPM4","Przy silnie nieregularnym przepływie zapis wskazuje CO₂ poza zakresem 4–6%, lecz na końcu spełniono kryterium znacznika.","Odrzuć manewr na podstawie wzorca. Poprawny koniec nie unieważnia wcześniejszego zakłócenia."
+"ZPM5","Raport zawiera tylko średnią CO₂, bez przebiegu przepływu w ocenianej fazie.","Sama średnia nie ustala regularności. Należy odnotować brak podstawy do oceny tej cechy."

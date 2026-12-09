@@ -221,3 +221,27 @@ $CATEGORY: Pulmonologia/4.5 Objetosci pluc
 ~Spełnienie obu warunków.#Czas nie dowodzi powrotu stężenia.
 ~Potwierdzony brak powrotu.#Brak zapisu nie jest dowodem braku powrotu.
 }
+
+::PUL45_ZPM1:: W manewrze MBW przepływ jest silnie nieregularny mimo CO₂ około 5%. Jak to odczytać? {
+=Silna nieregularność pozostaje podstawą odrzucenia.#CO₂ nie unieważnia obserwacji przepływu.
+~Prawidłowe CO₂ zastępuje ocenę przepływu.#Ocena obejmuje różne cechy zapisu.
+~To dowód konkretnej choroby.#Ćwiczenie dotyczy jakości manewru, nie rozpoznania.
+}
+
+::PUL45_ZPM2:: CO₂ nie mierzono, ale do oceny dostępny jest wykres oddychania. Który zapis jest właściwy? {
+=CO₂ nie oceniono; opisz to, co widać na wykresie.#Brak pomiaru nie jest wynikiem liczbowym.
+~CO₂ 5%, bo tak często wygląda spokojne oddychanie.#Nie wolno dopisywać pomiaru.
+~Na pewno wystąpiła hiperwentylacja.#Nie wynika to z braku pomiaru.
+}
+
+::PUL45_POM1:: Która informacja zmienia ocenę przesunięcia objętości w trakcie wypłukiwania? {
+=Czy w związku z przesunięciem wzrosło końcowowydechowe stężenie znacznika.#Wzrost jest istotnym powodem odrzucenia manewru.
+~Wyłącznie to, że utworzono raport końcowy.#Raport nie zastępuje oceny zapisu.
+~To, że CO₂ nie mierzono, bez uwzględnienia znacznika.#CO₂ i znacznik mają odrębne role.
+}
+
+::PUL45_POM2:: W fazie wstępnej tuż przed włączeniem objętość na końcu każdego z trzech kolejnych oddechów wyraźnie rośnie. Co zapisujesz? {
+=Wyraźne przesunięcie w fazie wstępnej jako podstawę odrzucenia.#Nie wymaga przenoszenia reguły dotyczącej późnego wzrostu znacznika.
+~Pełną akceptowalność, gdy później spełniono kryterium końca.#Kryterium końca nie usuwa błędu fazy wstępnej.
+~Wartość prawidłową, skoro nie mierzono CO₂.#Brak CO₂ nie przesądza o stabilności objętości.
+}

@@ -282,6 +282,42 @@ Przy ocenie odstępu między manewrami porównaj rzeczywisty czas oczekiwania z 
 
 1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Procedura MBW](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=12) i [tabela 5](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=19). Odczyt 9 XII 2026.
 
+<a id="frc-mbw-zmiennosc-przeplywu"></a>
+
+### 2.17. MBW: zmienność przepływu i zapis CO₂
+
+W tabeli 5 i przykładowych zapisach S4 rozróżnia się umiarkowaną zmienność przepływu bez forsowania lub oznak hiperwentylacji od silnie nieregularnego wejścia lub przebiegu manewru. Jeśli mierzono CO₂, przebieg zgodny z zakresem 4–6% w przykładzie wspiera ocenę wzorca oddychania, ale prawidłowa wartość CO₂ nie usuwa silnej nieregularności. Jeśli nie mierzono CO₂, zapisz to wprost; ocenę przepływu oprzyj na rzeczywistym zapisie, nie na wpisanej domyślnie liczbie.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| ZPM1 | W fazie wstępnej i wypłukiwaniu przepływ jest umiarkowanie zmienny bez forsowania; CO₂ wynosi około 5%, nie ma innego kryterium odrzucenia. | Zapis może być użyteczny z ostrożnością. Umiarkowana zmienność nie jest tym samym co brak odstępstwa. |
+| ZPM2 | Przepływ w fazie wypłukiwania jest silnie nieregularny, chociaż CO₂ wynosi około 5%. | Silna nieregularność jest podstawą odrzucenia; CO₂ jej nie unieważnia. |
+| ZPM3 | W opisie jest umiarkowana zmienność bez widocznego forsowania; CO₂ nie mierzono. | Odnotuj brak CO₂ i to, co potwierdza wykres. Nie dopisuj wartości ani nie utożsamiaj jej braku z udokumentowaną hiperwentylacją. |
+| ZPM4 | Przy silnie nieregularnym przepływie zapis wskazuje CO₂ poza zakresem 4–6%, lecz na końcu spełniono kryterium znacznika. | Odrzuć manewr na podstawie wzorca. Poprawny koniec nie unieważnia wcześniejszego zakłócenia. |
+| ZPM5 | Raport zawiera tylko średnią CO₂, bez przebiegu przepływu w ocenianej fazie. | Sama średnia nie ustala regularności. Należy odnotować brak podstawy do oceny tej cechy. |
+
+**Ćwiczenie:** [karta ZPM (CSV)](materialy/4_5_karta_zmiennosc_przeplywu_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). Ćwiczenie dotyczy odczytu fikcyjnego zapisu, nie samodzielnego prowadzenia badania.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Tabela 5](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=19) i [rycina uzupełniająca S4](https://publications.ersnet.org/content/erj/62/4/2201519/DC1/embed/inline-supplementary-material-1.pdf#page=17). Odczyt 9 XII 2026.
+
+<a id="frc-mbw-przesuniecie-objetosci"></a>
+
+### 2.18. MBW: przesunięcie objętości końcowowydechowej w dwóch fazach
+
+Przed włączeniem wypłukiwania ocenia się stabilność końcowowydechowej objętości płuc w ostatnich trzech oddechach fazy wstępnej. Wyraźne przesuwanie się poziomu końca wydechu w jednym kierunku jest osobnym powodem odrzucenia. W fazie wypłukiwania oceń również, czy przesunięciu towarzyszy wzrost końcowowydechowego stężenia znacznika. Jeżeli przy niestabilności nie ma tego wzrostu, zapis może być użyteczny z ostrożnością przy braku innych powodów odrzucenia. Brak zapisu stężenia nie potwierdza braku wzrostu.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| POM1 | Tuż przed włączeniem wypłukiwania końcowa objętość płuc rośnie w każdym z ostatnich trzech oddechów; przesunięcie jest wyraźne. | Taki przebieg fazy wstępnej przemawia za odrzuceniem. Nie przenoś na tę fazę warunku o późniejszym wzroście znacznika. |
+| POM2 | W trakcie wypłukiwania poziom końca wydechu się zmienił, a końcowowydechowe stężenie znacznika wzrosło w związku ze zmianą. | Odrzuć manewr i zapisz obie obserwacje; nie rozpoznawaj choroby na podstawie tej cechy. |
+| POM3 | W trakcie wypłukiwania stwierdzono niestabilność objętości bez wzrostu znacznika. Pozostałe warunki spełniono. | Wynik może być użyteczny z ostrożnością, nie w pełni akceptowalny tylko dlatego, że znacznik nie wzrósł. |
+| POM4 | Przesunięcie odnotowano, lecz brakuje kanału znacznika w tym odcinku. | Nie nazywaj wzrostu nieobecnym. Odnotuj brak danych potrzebnych do oceny tego kryterium. |
+| POM5 | Zdanie w opisie brzmi: «poziom końca wydechu zmienny», bez informacji czy przed włączeniem, czy w trakcie wypłukiwania. | Poproś o oznaczenie fazy i odpowiedni przebieg. Kryteria różnią się zależnie od momentu. |
+
+**Ćwiczenie:** [karta POM (CSV)](materialy/4_5_karta_przesuniecie_objetosci_mbw.csv) i [pytania GIFT](question-bank/4_5.gift). Ćwiczenie dotyczy odczytu fikcyjnego zapisu, nie samodzielnego prowadzenia badania.
+
+1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Tabela 5](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=19) i [rycina uzupełniająca S4](https://publications.ersnet.org/content/erj/62/4/2201519/DC1/embed/inline-supplementary-material-1.pdf#page=17). Odczyt 9 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.
