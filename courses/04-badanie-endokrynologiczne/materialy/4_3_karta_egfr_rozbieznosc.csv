@@ -1,0 +1,5 @@
+"Karta","Fikcyjna sytuacja","Klucz"
+"ERR1","Na tej samej próbce eGFRcr wynosi 80, a eGFRcys 50 ml/min/1,73 m².","65 to średnia dwóch wpisów, nie potwierdzony eGFRcr-cys ani zmierzony GFR."
+"ERR2","Przy pierwszej wizycie raportowano eGFRcr, a przy drugiej eGFRcys.","Nie wnioskuj z samego zestawienia o trendzie. Zapisz sposób oszacowania dla każdego wyniku."
+"ERR3","Przy małej masie mięśniowej dokładność eGFRcr może być ograniczona, a ocena ma wpłynąć na decyzję.","Zidentyfikuj wskazane w wytycznej równanie łączone i zapisz, dlaczego samo eGFRcr może być niewystarczające."
+"ERR4","Współistnieją czynniki zaburzające oba markery, a wybór kategorii ma istotne znaczenie.","Nie uznawaj równania łączonego za pomiar. Rozpoznaj okoliczność, w której zespół kliniczny może potrzebować dokładniejszego pomiaru."

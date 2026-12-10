@@ -872,6 +872,40 @@ Cystatyna C jest białkiem produkowanym przez komórki jądrzaste, filtrowanym p
 
 Oznaczenie cystatyny C może poprawić ocenę filtracji u pacjentów, u których kreatynina jest mało wiarygodna lub gdy precyzja eGFR ma znaczenie dla decyzji klinicznej. Połączenie kreatyniny i cystatyny C zwykle zwiększa dokładność szacowania w porównaniu z pojedynczym markerem.
 
+<a id="egfr-czynniki-pozanerkowe"></a>
+
+#### 7.4.1. Co może zmienić marker bez odpowiadającej zmiany filtracji?
+
+Kreatynina i cystatyna C nie są pomiarami filtracji. Na stężenie kreatyniny mogą wpływać m.in. masa mięśniowa, dieta oraz niektóre leki zmieniające wydzielanie kanalikowe. Na cystatynę C również działają czynniki inne niż filtracja: w tabeli 8 KDIGO omówiono m.in. palenie i współistniejące choroby. W zadaniu opisz, który marker mógł się zmienić i czego nie da się ustalić z samych liczb. Przykłady nie rozstrzygają, że u danej osoby rzeczywiście nie zmieniła się filtracja.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+| --- | --- | --- |
+| ECP1 | Po okresie unieruchomienia zmalała masa mięśniowa i obniżyła się kreatynina. | Poprawa eGFRcr może częściowo wynikać z mniejszej produkcji kreatyniny; wynik nie dowodzi poprawy filtracji. |
+| ECP2 | W wywiadzie odnotowano zwiększenie masy mięśniowej i świeże stosowanie suplementu kreatyny. | Rozdziel informacje o składzie ciała i suplemencie od samej funkcji nerek; nie przypisuj całej różnicy GFR. |
+| ECP3 | Po zmianie leku, który może hamować wydzielanie kanalikowe kreatyniny, eGFRcr się obniżył. | Uzgodnij oś czasu; możliwa jest zmiana stężenia markera niezależna od GFR, ale nie wykluczaj równoczesnej zmiany klinicznej. |
+| ECP4 | Raport opiera się wyłącznie na cystatynie C; w wywiadzie odnotowano palenie. | Odnotuj ograniczenie eGFRcys. Inny marker nie oznacza braku czynników pozanerkowych. |
+
+**Ćwiczenie:** [karty ECP (CSV)](materialy/4_3_karta_egfr_czynniki_pozanerkowe.csv). Fikcyjne dane służą wyłącznie nauce dokumentacji i interpretacji; nie są podstawą rozpoznania ani zmiany leczenia.
+
+1. Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117–S314. [Rozdział 1.2.2 i tabela 8](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=64). Odczyt: 10 XII 2026.
+
+<a id="egfr-rozbieznosc-a-rownanie"></a>
+
+#### 7.4.2. Rozbieżność eGFR nie jest średnią dwóch pomiarów
+
+Jeżeli eGFR z kreatyniny jest mniej wiarygodny, a od GFR zależy decyzja kliniczna, KDIGO 2024 zaleca eGFRcr-cys, czyli wynik równania wykorzystującego oba markery (zalecenie 1.2.2.1). Równanie nie jest średnią arytmetyczną odczytów eGFRcr i eGFRcys. Dwa oszacowania mogą się różnić kierunkiem i wielkością; uwzględnij okoliczności i nie wybieraj wyniku wyłącznie dlatego, że lepiej pasuje do oczekiwań. Również wynik łączony może być niepewny. Jeżeli przy ważnej decyzji potrzeba większej dokładności, KDIGO opisuje rolę pomiaru GFR metodą z klirensem egzogennego markera (punkt praktyczny 1.2.2.2).
+
+| Karta | Fikcyjna sytuacja | Klucz |
+| --- | --- | --- |
+| ERR1 | Na tej samej próbce eGFRcr wynosi 80, a eGFRcys 50 ml/min/1,73 m². | 65 to średnia dwóch wpisów, nie potwierdzony eGFRcr-cys ani zmierzony GFR. |
+| ERR2 | Przy pierwszej wizycie raportowano eGFRcr, a przy drugiej eGFRcys. | Nie wnioskuj z samego zestawienia o trendzie. Zapisz sposób oszacowania dla każdego wyniku. |
+| ERR3 | Przy małej masie mięśniowej dokładność eGFRcr może być ograniczona, a ocena ma wpłynąć na decyzję. | Zidentyfikuj wskazane w wytycznej równanie łączone i zapisz, dlaczego samo eGFRcr może być niewystarczające. |
+| ERR4 | Współistnieją czynniki zaburzające oba markery, a wybór kategorii ma istotne znaczenie. | Nie uznawaj równania łączonego za pomiar. Rozpoznaj okoliczność, w której zespół kliniczny może potrzebować dokładniejszego pomiaru. |
+
+**Ćwiczenie:** [karty ERR (CSV)](materialy/4_3_karta_egfr_rozbieznosc.csv). Fikcyjne dane służą wyłącznie nauce dokumentacji i interpretacji; nie są podstawą rozpoznania ani zmiany leczenia.
+
+1. Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117–S314. [Rozdział 1.2.2 i tabela 8](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=64). Odczyt: 10 XII 2026.
+
 ### 7.5. Mocznik
 
 Mocznik jest końcowym produktem metabolizmu azotu i powstaje w wątrobie. Jego stężenie zależy od filtracji nerkowej, podaży białka, katabolizmu, nawodnienia, krwawienia z przewodu pokarmowego i czynności wątroby.

@@ -477,6 +477,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Raport CGM nie jest samodzielnym testem diagnostycznym](4_3_diagnostyka_metaboliczna.md#cgm-monitorowanie-a-rozpoznanie) · [Karty CMR (CSV)](materialy/4_3_karta_cgm_monitorowanie_a_rozpoznanie.csv)
 - [Cel monitorowania w ciąży nie zastępuje procedury diagnostycznej](4_3_diagnostyka_metaboliczna.md#ciaza-cgm-a-protokol) · [Karty CCP (CSV)](materialy/4_3_karta_ciaza_cgm_a_protokol.csv)
 - [Potwierdzenie uACR a przewlekłość](4_3_diagnostyka_metaboliczna.md#uacr-potwierdzenie-a-przewleklosc) · [Karta ćwiczeń CSV](materialy/4_3_karta_potwierdzenia_uacr.csv)
+- [Co może zmienić marker bez odpowiadającej zmiany filtracji?](4_3_diagnostyka_metaboliczna.md#egfr-czynniki-pozanerkowe) · [Karty ECP (CSV)](materialy/4_3_karta_egfr_czynniki_pozanerkowe.csv)
+- [Rozbieżność eGFR nie jest średnią dwóch pomiarów](4_3_diagnostyka_metaboliczna.md#egfr-rozbieznosc-a-rownanie) · [Karty ERR (CSV)](materialy/4_3_karta_egfr_rozbieznosc.csv)
 - Hemoglobina glikowana (HbA1c)
 - Fruktozamina i albumina glikowana
 - Profil lipidowy: cholesterol całkowity, LDL-C, HDL-C i triglicerydy · [Karta metody LDL-C (CSV)](materialy/4_3_karta_metody_ldlc.csv)
