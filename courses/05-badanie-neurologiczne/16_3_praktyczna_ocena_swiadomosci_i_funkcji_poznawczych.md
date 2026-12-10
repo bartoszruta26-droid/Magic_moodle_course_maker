@@ -647,6 +647,26 @@ W ocenie potrzeb rehabilitacyjnych osoba badana może chcieć udziału kogoś bl
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Punkty 1.8.6–1.8.7](https://www.nice.org.uk/guidance/ng252/chapter/Assessing-rehabilitation-needs-and-goal-setting). Odczyt: 10 XII 2026.
 
 
+<a id="potrzeby-rehabilitacyjne-wiele-metod"></a>
+
+### 2.2.35. Kilka sposobów oceny, gdy trudno opisać potrzeby
+
+Niektóre skutki przewlekłego zaburzenia neurologicznego są słabo widoczne w krótkiej rozmowie albo trudne do opisania przez samą osobę. NICE NG252 zaleca w takim przypadku ocenę kilkoma metodami, w tym obserwacją. Rozmowa i uzgodniona obserwacja dają różne informacje. **Obserwacja nie zastępuje relacji osoby, a zgodność obu źródeł nie oznacza, że sprawdzono wszystkie obszary.** Oznacz oddzielnie opis osoby, warunki obserwacji, wsparcie i ograniczenia wnioskowania.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| RWM1 | Osoba mówi, że «radzi sobie w sklepie». W symulacji wyboru trzech zakupów gubi miejsce na liście po krótkim przerwaniu. | Zachowaj samoopis i obserwację oddzielnie. Zapytaj, czego używa w rzeczywistym sklepie i kiedy spotyka podobne przerwy. |
+| RWM2 | Uczestniczka nie wskazuje trudności w otwartym pytaniu. Z podanym przykładem i planszą opisuje problem z kolejnością czynności. | Odnotuj, co umożliwiło opis. Milczenie po pierwszym pytaniu nie jest dowodem braku trudności ani braku wglądu. |
+| RWM3 | W krótkiej rozmowie osoba odpowiada płynnie. W uzgodnionej próbie organizacji wizyty potrzebuje wskazówki, by wrócić do planu po zmianie tematu. | Opisz warunek i konkretną wskazówkę. Z płynności rozmowy nie wyciągaj wniosku o organizacji dłuższego zadania. |
+| RWM4 | Osoba zgłasza trudność z układaniem kilku spraw naraz. W obserwowanym zadaniu wykonuje jedną czynność bez trudności. | Zapisz oba wyniki. Próba jednej czynności nie sprawdza jeszcze sytuacji zgłoszonej przez osobę. |
+| RWM5 | W notatce z symulacji nie zapisano rodzaju podpowiedzi. Z relacji osoby wynika korzystanie z własnych przypomnień. | Nie wpisuj samodzielności ani stałej potrzeby pomocy na podstawie niepełnego zapisu. Ustal brakujące warunki, zanim porównasz metody. |
+| RWM6 | Samoopis i notatka z obserwacji są zgodne co do trudności przy powrocie do przerwanej czynności. Nie ma obserwacji innych zadań. | Zapisz zgodność dla tego zadania. Nie uogólniaj jej na pamięć lub funkcjonowanie w każdej sytuacji. |
+
+**Ćwiczenie:** [karty RWM (CSV)](materialy/16_3_karta_wielu_metod_oceny.csv). Dla każdej sytuacji napisz dwa krótkie zdania, jedno o tym, co powiedziała osoba, a drugie o tym, co zaobserwowano. Zaproponuj jedno pytanie uzupełniające bez sugerowania odpowiedzi. Jeśli źródła się różnią, nazwij dokładnie różnicę w zadaniu lub warunkach, zamiast uznawać którąś relację za nieprawdziwą. Fikcyjne ćwiczenie nie służy rozpoznawaniu zaburzenia ani ocenie wiarygodności osób. Wytyczna dotyczy brytyjskiego kontekstu rehabilitacji, nie zastępuje procedury pracowni.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Punkty 1.8.12–1.8.13](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=24). Odczyt: 10 XII 2026.
+
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
