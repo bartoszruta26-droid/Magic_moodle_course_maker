@@ -1,0 +1,7 @@
+"Karta","Odstęp","Powrót tętna","Powrót SpO₂","Odczyt zapisu"
+"PTM1","30 min","tak","tak","Oba warunki dotyczące odstępu i powrotu do wartości wyjściowych udokumentowano. Nie jest to samodzielna kwalifikacja do próby."
+"PTM2","25 min","tak","tak","Powrót obu wskaźników nie zastępuje wymaganego odstępu."
+"PTM3","35 min","nie","tak","Odstęp jest wystarczający, ale nie odnotowano powrotu tętna do wartości wyjściowej."
+"PTM4","40 min","tak","nie","Sam powrót tętna nie potwierdza powrotu obu wskaźników."
+"PTM5","35 min","tak","brak zapisu","Nie wiadomo, czy SpO₂ wróciła do wartości wyjściowej. Brak zapisu nie jest wynikiem pomiaru."
+"PTM6","brak zapisu","tak","tak","Oba powroty odnotowano, lecz odstęp między próbami pozostaje niepotwierdzony."

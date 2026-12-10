@@ -376,6 +376,28 @@ W raporcie CPET odróżnij **nachylenie podane dla opisanego zakresu pomiarów**
 **Źródło:** Radtke T, Crook S, Kaltsakas G, Louvaris Z, Berton D, Urquhart DS, et al. ERS statement on standardisation of cardiopulmonary exercise testing in chronic lung diseases. Eur Respir Rev. 2019;28(154):180101. [doi:10.1183/16000617.0101-2018](https://doi.org/10.1183/16000617.0101-2018), część dotycząca interpretacji i raportowania. Odczyt: 10 XII 2026. Stanowisko europejskie, nie lokalna instrukcja wykonywania próby.
 
 
+<a id="test-marszowy-odstep-i-powrot"></a>
+
+### 4.7.3.23. Odstęp przed powtórnym marszem a powrót do wartości wyjściowych
+
+**Cel:** sprawdź, czy dokumentacja pozwala oddzielnie potwierdzić odstęp czasu i odtworzenie warunków wyjściowych przed drugą próbą. Dla pary 6MWT lub ISWT wykonywanych tego samego dnia u dorosłych z przewlekłą chorobą układu oddechowego w celu ustalenia stabilnego punktu odniesienia standard ERS/ATS wskazuje **co najmniej 30 minut odstępu** oraz **powrót tętna i SpO₂ do wartości wyjściowych** przed drugą próbą. To przerwa między próbami, nie postój w trakcie sześciominutowego marszu.
+
+W materiale do nauki odczytuj te dowody osobno. Sam czas nie potwierdza powrotu pomiarów. Brak wyniku przed powtórzeniem nie potwierdza ani powrotu, ani jego braku. Zapisz dokładnie, którego warunku nie udokumentowano, zanim zestawisz wynik z inną próbą.
+
+| Karta | Odstęp | Powrót tętna | Powrót SpO₂ | Odczyt zapisu |
+| --- | --- | --- | --- | --- |
+| PTM1 | 30 min | tak | tak | Oba warunki dotyczące odstępu i powrotu do wartości wyjściowych udokumentowano. Nie jest to samodzielna kwalifikacja do próby. |
+| PTM2 | 25 min | tak | tak | Powrót obu wskaźników nie zastępuje wymaganego odstępu. |
+| PTM3 | 35 min | nie | tak | Odstęp jest wystarczający, ale nie odnotowano powrotu tętna do wartości wyjściowej. |
+| PTM4 | 40 min | tak | nie | Sam powrót tętna nie potwierdza powrotu obu wskaźników. |
+| PTM5 | 35 min | tak | brak zapisu | Nie wiadomo, czy SpO₂ wróciła do wartości wyjściowej. Brak zapisu nie jest wynikiem pomiaru. |
+| PTM6 | brak zapisu | tak | tak | Oba powroty odnotowano, lecz odstęp między próbami pozostaje niepotwierdzony. |
+
+**Ćwiczenie:** [karty PTM (CSV)](materialy/4_7_karta_odstepu_testu_marszowego.csv). Dopisz do każdej karty, czy brakuje dowodu, czy odnotowano niespełnienie warunku. Karty dotyczą fikcyjnej dokumentacji. Nie służą podejmowaniu decyzji o uruchomieniu, odroczeniu lub przerwaniu rzeczywistej próby; te zależą od oceny zespołu i procedury pracowni.
+
+**Źródło:** Holland AE, Spruit MA, Troosters T, Puhan MA, Pepin V, Saey D, et al. An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease. Eur Respir J. 2014;44(6):1428–46. [doi:10.1183/09031936.00150314](https://doi.org/10.1183/09031936.00150314), część dotycząca powtarzanych prób tego samego dnia. Odczyt: 10 XII 2026.
+
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.
