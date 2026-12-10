@@ -516,6 +516,25 @@ W wytycznych NICE NG252 zalecenie 1.8.17 uwzględnia ocenę trudności widzenia 
 
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252; 2025. [Zalecenie 1.8.17](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=25). Odczyt 10 XII 2026. Wytyczne brytyjskie nie określają uprawnień w Polsce.
 
+<a id="udzial-w-codziennym-zyciu-a-wynik-proby"></a>
+
+### 2.2.29. Wynik próby nie opisuje udziału we wszystkich ważnych obszarach życia
+
+W ocenie potrzeb rehabilitacyjnych NICE NG252 zaleca zwrócić uwagę na udział w codziennym życiu, m.in. w edukacji, pracy, aktywnościach społecznych, wypoczynku i relacjach (1.8.19). Wynik krótkiej próby opisuje wykonanie konkretnego zadania, nie udział we wszystkich wymienionych obszarach. W zapisie rozdziel: co zaobserwowano, co zgłasza badana osoba lub ktoś z jej otoczenia, w jakich warunkach występuje trudność i które aktywności są dla niej ważne. Jeśli któregoś obszaru nie omówiono, oznacz to zamiast wpisywać „bez trudności”. Tematy wrażliwe omawiaj z szacunkiem dla wyboru i prywatności osoby.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| ZUC1 | Osoba poprawnie wykonuje krótką próbę w gabinecie. Wskazuje, że nie może śledzić kilku głosów w czasie zajęć. | Odnotuj zadanie i warunki jego wykonania. Zapytaj o konkretną barierę udziału w zajęciach, zamiast uznać dobry wynik za wystarczający. |
+| ZUC2 | Osoba organizuje proste zadania przy biurku, lecz ma trudność z naprzemienną obsługą zgłoszeń i rozmów w pracy. | Rozdziel prawidłowe wykonanie próby od zgłaszanych wymagań pracy. Nie rozstrzygaj na tej podstawie o zdolności zawodowej. |
+| ZUC3 | Osoba wróciła do samodzielnych zakupów, ale wycofała się z ulubionej gry zespołowej z powodu trudności śledzenia reguł. | Nie zastępuj pytania o uczestnictwo społeczne informacją o samodzielności w zakupach. Zapisz ważność celu słowami osoby. |
+| ZUC4 | Bliska osoba wymienia trudności w kontaktach, a badany w tym momencie nie chce omawiać relacji. | Zapisz, czyja to obserwacja i że temat nie został omówiony. Nie przedstawiaj odmowy jako braku potrzeby lub dowodu konkretnej trudności. |
+| ZUC5 | Osoba wykonuje próbę po przypomnieniu instrukcji, lecz chce samodzielnie dołączyć do zajęć w bibliotece. | Zapisz udzielone wsparcie i oczekiwany udział oddzielnie. Nie utożsamiaj wykonania z pomocą z wykonaniem niezależnym. |
+| ZUC6 | W opisie dobrze udokumentowano powrót do pracy, ale nie rozmawiano o odpoczynku i aktywności społecznej. | Oznacz te obszary jako nieomówione, nie jako prawidłowe. Ustal, czy są dla osoby istotne w planowaniu dalszej oceny. |
+
+**Ćwiczenie:** [karty ZUC (CSV)](materialy/16_3_karta_zuc.csv). Dla każdej sytuacji wskaż, jaki udział w życiu opisano, skąd pochodzi informacja i czego nie ustalono. Przypadki fikcyjne, bez rozpoznań, zaleceń czy oceny uprawnień.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252; 2025. [Ocena potrzeb rehabilitacyjnych, zalecenie 1.8.19](https://www.nice.org.uk/guidance/NG252/chapter/assessing-rehabilitation-needs-and-goal-setting). Odczyt 10 XII 2026. Wytyczne brytyjskie nie określają uprawnień w Polsce.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
