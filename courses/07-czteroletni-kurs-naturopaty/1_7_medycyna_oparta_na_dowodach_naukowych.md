@@ -2156,6 +2156,31 @@ Odczytaj **przedział ufności kontrastu**, a nie nakładanie się dwóch osobny
 
 1. Royston P, Parmar MKB. Restricted mean survival time: an alternative to the hazard ratio for the design and analysis of randomized trials with a time-to-event outcome. BMC Med Res Methodol. 2013;13:152. [Artykuł źródłowy](https://link.springer.com/article/10.1186/1471-2288-13-152). Odczyt: 10 XII 2026.
 
+<a id="rmst-a-czas-utracony"></a>
+
+### 1.7.49.59. Średni czas bez zdarzenia i średni czas utracony
+
+**Cel ćwiczenia:** dla tego samego pierwszego zdarzenia i wspólnego horyzontu \(h\) przejdź od różnicy średniego czasu bez zdarzenia (RMST) do różnicy średniego czasu utraconego (RMTL), nie zmieniając kolejności grup.
+
+W modelu z jednym rozpatrywanym zdarzeniem RMST to pole pod krzywą prawdopodobieństwa pozostawania bez zdarzenia od 0 do \(h\). Pozostałe pole w prostokącie o wysokości 1 to RMTL: **RMTL = h − RMST**. Odjęcie wyników grup w tej samej kolejności daje **RMTL(A) − RMTL(B) = −[RMST(A) − RMST(B)]**. Dodatnia różnica RMST i ujemna różnica RMTL nie są dwoma niezależnymi wynikami. To dwa opisy tego samego kontrastu wyrażone w jednostkach czasu.
+
+**Zadanie:** zakryj kolumny RMTL i obie różnice. Oblicz je ponownie, a następnie odczytaj znak i jednostkę. Dane są fikcyjne.
+
+| ID | h (mies.) | RMST A | RMST B | RMTL A | RMTL B | ΔRMST A−B | ΔRMTL A−B | Odczyt |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| RUT-01 | 12 | 9 | 8 | 3 | 4 | 1 | -1 | A ma średnio o miesiąc więcej bez zdarzenia i o miesiąc mniej utraconego czasu. |
+| RUT-02 | 12 | 7 | 9 | 5 | 3 | -2 | 2 | A ma krótszy czas bez zdarzenia i dłuższy czas utracony. |
+| RUT-03 | 10 | 8 | 8 | 2 | 2 | 0 | 0 | Obie różnice są zerowe; nie dowodzi to identyczności przebiegu krzywych. |
+| RUT-04 | 6 | 6 | 5,25 | 0 | 0,75 | 0,75 | -0,75 | Zerowy oszacowany czas utracony dotyczy tylko wspólnego horyzontu. |
+| RUT-05 | 24 | 18,5 | 17 | 5,5 | 7 | 1,5 | -1,5 | Obie miary wyrażono w miesiącach, a nie w punktach procentowych. |
+| RUT-06 | 12 | 10 | 9,5 | 2 | 2,5 | 0,5 | -0,5 | Po zamianie kolejności grup odwrócą się oba znaki; pytanie się nie zmieni. |
+
+**Granica wniosku:** nie odejmuj wartości oszacowanych do różnych horyzontów. Nie zastępuj miary czasu utraconego z konkretnej przyczyny sumarycznym \(h-\mathrm{RMST}\) dla wszystkich zdarzeń konkurujących. Znak kontrastu opisuje kierunek, ale nie mówi sam w sobie o precyzji ani o znaczeniu praktycznym.
+
+[Karta RUT do samodzielnych obliczeń (CSV)](media/1_7_karta_rmst_i_rmtl.csv).
+
+**Źródło:** Zhao L, Tian L, Uno H, Solomon SD, Pfeffer MA, Schindler JS, et al. On the restricted mean survival time curve in survival analysis. Biometrics. 2016;72(1):215–221. [doi:10.1111/biom.12384](https://doi.org/10.1111/biom.12384).
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
