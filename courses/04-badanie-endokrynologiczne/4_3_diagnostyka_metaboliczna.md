@@ -1019,6 +1019,26 @@ Wynik należy powtórzyć po ustąpieniu czynnika przejściowego, jeśli stan kl
 
 Albuminuria dotyczy albuminy. Białkomocz całkowity obejmuje różne białka, w tym albuminę, immunoglobuliny i białka cewkowe. Prawidłowy uACR nie wyklucza wszystkich postaci białkomoczu. W wybranych sytuacjach należy oznaczyć wskaźnik białko/kreatynina (uPCR), wykonać badanie ogólne moczu lub dalsze badania zgodnie z podejrzeniem klinicznym.
 
+<a id="uacr-upcr-ta-sama-probka"></a>
+
+#### 8.4.1. Dwa liczniki w jednej próbce: uACR i uPCR
+
+W obu stosunkach mianownikiem jest kreatynina w moczu. Liczniki jednak się różnią: **uACR dotyczy albuminy**, a **uPCR białka całkowitego**. KDIGO osobno opisuje oznaczenia albuminurii i białkomoczu. Odnotowuje też, że albuminowy test paskowy może nie wykrywać innych białek. Nie wpisuj PCR do tabeli kategorii A i nie wyprowadzaj przyczyny rozbieżności z tych liczb. Przed zestawieniem sprawdź nazwę oznaczenia, jednostki i to, czy raporty dotyczą tej samej próbki.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| APP1 | Jedna próbka: uACR 24 mg/g, uPCR 160 mg/g. | Wskaźniki mają wspólną jednostkę, ale różne liczniki. Kategorię albuminurii odczytuj z uACR, nie z liczby 160. |
+| APP2 | Jedna próbka: albumina 30 mg/l, białko całkowite 160 mg/l, kreatynina 2 g/l. | Dla danych ćwiczebnych uACR = 15 mg/g, uPCR = 80 mg/g. Zanotuj, który licznik użyto w każdym rachunku. |
+| APP3 | uACR 40 mg/g oraz uPCR 40 mg/mmol z jednej próbki. | Jednostki mianownika różnią się. Równe liczby nie oznaczają równych wartości analitycznych. |
+| APP4 | uACR 24 mg/g z próbki z poniedziałku, uPCR 100 mg/g z próbki z piątku. | Nie odejmuj tych wyników jako składu jednej próbki. Zanotuj oddzielne pobrania. |
+| APP5 | Dodatni pasek na białko całkowite i brak ilościowego pomiaru albuminy. | Nie podstawiaj wyniku paska do tabeli kategorii A. Ustal, jaki parametr zmierzono i czym go potwierdzono. |
+| APP6 | Laboratorium odnotowało albuminę 30 mg/l, lecz nie podało stężenia kreatyniny ani uACR. | Zachowaj stężenie albuminy. Bez mianownika nie wyliczysz stosunku i nie porównasz liczby z progiem w mg/g. |
+
+**Ćwiczenie:** [karty APP (CSV)](materialy/4_3_karta_uacr_upcr.csv). W APP2 policz oba stosunki, a w APP4 i APP6 zapisz, dlaczego żądane przeliczenie nie jest uzasadnione. Używamy danych fikcyjnych bez rozpoznawania przyczyny, dobierania badań konkretnej osobie lub podejmowania decyzji o leczeniu.
+
+**Źródło:** Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117–S314. [Punkty praktyczne 1.3.1.1–1.3.1.3 oraz tabela 16](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=39). Odczyt: 10 XII 2026.
+
+
 <a id="uacr-potwierdzenie-a-przewleklosc"></a>
 
 ### 8.5. Potwierdzenie wyniku uACR a udokumentowanie przewlekłości

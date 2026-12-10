@@ -1,0 +1,7 @@
+"Karta","Fikcyjna dokumentacja","Odczyt zapisu"
+"APP1","Jedna próbka: uACR 24 mg/g, uPCR 160 mg/g.","Wskaźniki mają wspólną jednostkę, ale różne liczniki. Kategorię albuminurii odczytuj z uACR, nie z liczby 160."
+"APP2","Jedna próbka: albumina 30 mg/l, białko całkowite 160 mg/l, kreatynina 2 g/l.","Dla danych ćwiczebnych uACR = 15 mg/g, uPCR = 80 mg/g. Zanotuj, który licznik użyto w każdym rachunku."
+"APP3","uACR 40 mg/g oraz uPCR 40 mg/mmol z jednej próbki.","Jednostki mianownika różnią się. Równe liczby nie oznaczają równych wartości analitycznych."
+"APP4","uACR 24 mg/g z próbki z poniedziałku, uPCR 100 mg/g z próbki z piątku.","Nie odejmuj tych wyników jako składu jednej próbki. Zanotuj oddzielne pobrania."
+"APP5","Dodatni pasek na białko całkowite i brak ilościowego pomiaru albuminy.","Nie podstawiaj wyniku paska do tabeli kategorii A. Ustal, jaki parametr zmierzono i czym go potwierdzono."
+"APP6","Laboratorium odnotowało albuminę 30 mg/l, lecz nie podało stężenia kreatyniny ani uACR.","Zachowaj stężenie albuminy. Bez mianownika nie wyliczysz stosunku i nie porównasz liczby z progiem w mg/g."
