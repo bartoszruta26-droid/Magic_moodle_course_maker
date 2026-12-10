@@ -545,6 +545,23 @@ W zapisie dydaktycznym równania (6) ERS/ATS 2023 podziel objętość netto wydy
 
 Źródło: Bhakta NR, McGowan A, Ramsey KA i wsp. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Rozdział MBW, równanie (6)](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf#page=12). Odczyt 9 XII 2026.
 
+<a id="frc-metoda-a-trend"></a>
+
+### 2.32. Zmiana metody FRC nie jest sama dowodem zmiany stanu
+
+W standardzie ERS/ATS pomiar pletyzmograficzny odnosi się do gazu podatnego na sprężanie, a FRC z MBW do objętości końcowowydechowej w obszarach komunikujących się z otwarciem dróg oddechowych. Metody mogą zatem dawać odmienne liczby. Każda ma też własne warunki i ograniczenia jakości. W ćwiczeniu nie utożsamiaj różnicy metod z objętością określonej przestrzeni płucnej ani ze zmianą stanu w czasie. Obok obu wartości zapisz metodę, okoliczności i ocenę jakości, jeśli jest dostępna.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| ZMF1 | FRC w pletyzmografii wynosi 3,1 L, a w MBW podczas tej samej fikcyjnej wizyty 2,7 L. | Różnica 0,4 L dotyczy dwóch metod. Nie zapisuj jej jako dokładnej objętości uwięzionego gazu. |
+| ZMF2 | W raporcie kontrolnym FRC jest niższa, ale zmieniono pletyzmografię na wypłukiwanie gazu. | Ustal metody i jakość obu pomiarów. Samo obniżenie po zmianie metody nie potwierdza poprawy. |
+| ZMF3 | Raport opisuje zwiększoną FRC z pletyzmografii i wzmiankę o problemie jakości próby. | Zachowaj zastrzeżenie jakości. Sama etykieta metody nie usuwa ryzyka błędu pomiaru. |
+| ZMF4 | Dwa zestawienia mają jednostkę L i ten sam skrót FRC, ale jedno nie podaje metody. | Nie uzupełniaj jej domysłem. Oznacz raport jako niewystarczający do prostego porównania metod. |
+
+**Ćwiczenie:** [karta ZMF (CSV)](materialy/4_5_karta_zmiany_metody_frc.csv). Rozdziel porównanie metod od porównania wizyt. Ćwiczenie nie służy do rozpoznania ani do wyboru badania dla konkretnej osoby.
+
+1. Bhakta NR, McGowan A, Ramsey KA i wsp. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Tabela 1 i opisy metod](https://doi.org/10.1183/13993003.01519-2022). Odczyt 10 XII 2026.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.

@@ -1,0 +1,5 @@
+"id","sytuacja","klucz"
+"ZMF1","FRC w pletyzmografii wynosi 3,1 L, a w MBW podczas tej samej fikcyjnej wizyty 2,7 L.","Różnica 0,4 L dotyczy dwóch metod. Nie zapisuj jej jako dokładnej objętości uwięzionego gazu."
+"ZMF2","W raporcie kontrolnym FRC jest niższa, ale zmieniono pletyzmografię na wypłukiwanie gazu.","Ustal metody i jakość obu pomiarów. Samo obniżenie po zmianie metody nie potwierdza poprawy."
+"ZMF3","Raport opisuje zwiększoną FRC z pletyzmografii i wzmiankę o problemie jakości próby.","Zachowaj zastrzeżenie jakości. Sama etykieta metody nie usuwa ryzyka błędu pomiaru."
+"ZMF4","Dwa zestawienia mają jednostkę L i ten sam skrót FRC, ale jedno nie podaje metody.","Nie uzupełniaj jej domysłem. Oznacz raport jako niewystarczający do prostego porównania metod."
