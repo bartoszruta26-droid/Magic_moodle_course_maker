@@ -2616,3 +2616,37 @@ def test_invalid_unicode_in_manifest_metadata_is_reported_before_write(tmp_path)
     assert not validate_course(valid).errors
     snapshot = export_course_json(valid, dest).read_text(encoding="utf-8")
     assert '"Żółć": "🍀"' in snapshot
+
+
+def test_invalid_unicode_in_source_name_or_body_is_reported_before_write(tmp_path):
+    from dataclasses import replace
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path / "course")
+    dest = tmp_path / "manifest.json"
+    baseline = export_course_json(course, dest).read_bytes()
+    section = course.sections[0]
+    activity = section.activities[0]
+
+    def with_content(content):
+        return replace(course, sections=(replace(section, activities=(
+            replace(activity, content=content),
+        )),))
+
+    invalid = chr(0xD800)
+    for content in ({"lesson.md": invalid}, {f"lekcja{invalid}.md": "Treść"}):
+        candidate = with_content(content)
+        issue, = validate_course(candidate).errors
+        assert issue.code == "ACTIVITY_CONTENT_ENCODING_INVALID"
+        assert "UTF-8" in issue.message
+        assert invalid not in issue.message
+        with pytest.raises(ValueError, match="UTF-8") as error:
+            export_course_json(candidate, dest)
+        assert invalid not in str(error.value)
+        assert dest.read_bytes() == baseline
+
+    valid = with_content({"Żółć.md": "Treść 🍀"})
+    assert not validate_course(valid).errors
+    snapshot = export_course_json(valid, dest).read_text(encoding="utf-8")
+    assert '"Żółć.md": "Treść 🍀"' in snapshot

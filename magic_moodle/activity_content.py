@@ -26,4 +26,11 @@ def activity_map_issue(activity) -> tuple[str, str] | None:
     ):
         return ("ACTIVITY_CONTENT_MAP_INVALID",
                 "nazwy źródeł i ich treść muszą być tekstem; nazwy nie mogą być puste.")
+    try:
+        for ref, text in activity.content.items():
+            ref.encode("utf-8")
+            text.encode("utf-8")
+    except UnicodeEncodeError:
+        return ("ACTIVITY_CONTENT_ENCODING_INVALID",
+                "nazwy źródeł i ich treść muszą dać się zapisać jako UTF-8.")
     return None
