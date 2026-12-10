@@ -240,6 +240,27 @@ Tabela 4 standardu ERS/ATS [1] opisuje raportowanie średnich z akceptowalnych i
 
 1. Graham BL, Brusasco V, Burgos F, Cooper BG, Jensen R, Kendrick A, et al. 2017 ERS/ATS standards for single-breath carbon monoxide uptake in the lung. Eur Respir J. 2017;49(1):1600016. [Tabela 4](https://publications.ersnet.org/content/erj%3A%3A%3A49%3A%3A%3A1%3A%3A%3A1600016.full.pdf#page=26). Odczyt 10 XII 2026.
 
+<a id="dlco-pola-raportu-a-rodzaj-aparatu"></a>
+
+### 4.6.2.16. Które pola raportu DLCO zależą od rodzaju aparatu?
+
+Tabela 4 standardu ERS/ATS rozróżnia pola wymagane, zależne od techniki oraz zalecane i opcjonalne. **RGA** to system z analizatorem gazów o szybkiej odpowiedzi. W tym systemie tabela wymaga raportowania anatomicznej przestrzeni martwej określanej metodą Fowlera i całkowitej pojemności płuc wyznaczonej na podstawie pojedynczego oddechu (TLCsb). Nie zastępuj ich objętością pęcherzykową VA ani wynikiem z osobnego badania objętości płuc. Brak danych o aparacie pozostaw jako brak, nie jako domyślną metodę.
+
+W tej samej tabeli dla VA wymagana jest wartość w warunkach BTPS i dolna granica normy lub z-score (dopuszczalne obie pozycje); procent należnej VA jest opcjonalny. Klasa jakości jest zalecana, ale uwagi operatora z liczbą manewrów i liczbą manewrów akceptowalnych są wymagane. W ocenie oddziel brak wymaganego pola raportu od nieakceptowalnego manewru. Nie stosuj karty jako samodzielnego certyfikatu jakości.
+
+| Karta | Fikcyjny zapis | Ocena kompletności |
+| --- | --- | --- |
+| PRD1 | Potwierdzono aparat RGA; wpisano VA, ale nie wpisano anatomicznej przestrzeni martwej Fowlera ani TLCsb. | Zaznacz brak obu pozycji wymaganych dla RGA w tabeli 4. VA nie zastępuje żadnej z nich. |
+| PRD2 | Dokumentacja jednoznacznie wskazuje system niebędący RGA; tych dwóch pozycji nie ma w raporcie. | Nie oznaczaj takiego braku jako naruszenia tego warunku tabeli 4. Pozostałe wymagane pola oceń oddzielnie. |
+| PRD3 | Brak informacji o rodzaju analizatora; pola Fowlera i TLCsb są puste. | Nie zakładaj ani awarii, ani spełnienia warunku. Ustal typ systemu przed oceną tych dwóch pozycji. |
+| PRD4 | Podano klasę jakości, ale nie podano liczby wykonanych i akceptowalnych manewrów. | Zalecana klasa jakości nie zastępuje wymaganej informacji w uwagach operatora. |
+| PRD5 | Wpisano VA w litrach i z-score VA, ale nie wpisano procentu wartości należnej VA. | Sam brak VA w procentach nie jest brakiem wymaganego przez tabelę 4 pola; procent jest opcjonalny. |
+| PRD6 | Podano VA w litrach i procent wartości należnej, ale nie ma ani dolnej granicy normy, ani z-score VA. | Pole opcjonalne nie zastępuje wymaganej dolnej granicy normy lub z-score. Nie orzekaj z tych danych o kompletności całego badania. |
+
+**Ćwiczenie:** [karty PRD (CSV)](materialy/4_6_karta_pol_raportu_dlco.csv). Dane są fikcyjne. Karta służy ćwiczeniu kompletności opisu, nie rozpoznawaniu chorób ani interpretacji indywidualnych wyników.
+
+1. Graham BL, Brusasco V, Burgos F, Cooper BG, Jensen R, Kendrick A, et al. 2017 ERS/ATS standards for single-breath carbon monoxide uptake in the lung. Eur Respir J. 2017;49(1):1600016. [Tabela 4](https://publications.ersnet.org/content/erj%3A%3A%3A49%3A%3A%3A1%3A%3A%3A1600016.full.pdf#page=26). Odczyt: 10 XII 2026.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.

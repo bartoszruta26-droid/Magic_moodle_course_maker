@@ -1,0 +1,7 @@
+"Karta","Fikcyjny zapis","Ocena kompletności"
+"PRD1","Potwierdzono aparat RGA; wpisano VA, ale nie wpisano anatomicznej przestrzeni martwej Fowlera ani TLCsb.","Zaznacz brak obu pozycji wymaganych dla RGA w tabeli 4. VA nie zastępuje żadnej z nich."
+"PRD2","Dokumentacja jednoznacznie wskazuje system niebędący RGA; tych dwóch pozycji nie ma w raporcie.","Nie oznaczaj takiego braku jako naruszenia tego warunku tabeli 4. Pozostałe wymagane pola oceń oddzielnie."
+"PRD3","Brak informacji o rodzaju analizatora; pola Fowlera i TLCsb są puste.","Nie zakładaj ani awarii, ani spełnienia warunku. Ustal typ systemu przed oceną tych dwóch pozycji."
+"PRD4","Podano klasę jakości, ale nie podano liczby wykonanych i akceptowalnych manewrów.","Zalecana klasa jakości nie zastępuje wymaganej informacji w uwagach operatora."
+"PRD5","Wpisano VA w litrach i z-score VA, ale nie wpisano procentu wartości należnej VA.","Sam brak VA w procentach nie jest brakiem wymaganego przez tabelę 4 pola; procent jest opcjonalny."
+"PRD6","Podano VA w litrach i procent wartości należnej, ale nie ma ani dolnej granicy normy, ani z-score VA.","Pole opcjonalne nie zastępuje wymaganej dolnej granicy normy lub z-score. Nie orzekaj z tych danych o kompletności całego badania."
