@@ -1845,6 +1845,42 @@ Kan. 825 dotyczy małżeństwa zawartego pod wpływem przymusu lub ciężkiej bo
 **Źródło:** [CCEO, kan. 825](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt tekstu łacińskiego 10 XII 2026; parafraza dydaktyczna.
 
 
+<a id="cceo-warunek-a-motyw"></a>
+
+### 5.108. Warunek dotyczący zgody a motyw decyzji
+
+Kan. 826 CCEO wyklucza ważne zawarcie małżeństwa pod warunkiem. W lekturze fikcyjnego opisu odróżniaj warunek, od którego osoba uzależnia samą zgodę małżeńską, od pragnienia, motywu lub ustalenia organizacyjnego. Słowo «jeśli» wypowiedziane w rozmowie nie wystarcza do ustalenia treści aktu woli; jego brak nie przesądza, że warunku nie było.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| WZM1 | W opisie osoba wyraźnie uzależnia zgodę małżeńską od przyszłej przeprowadzki partnera. | Wskaż uzależnienie samej zgody jako przesłankę do oceny według kan. 826, nie jako prośbę logistyczną. |
+| WZM2 | Osoba bardzo chce wspólnej przeprowadzki, lecz w opisie nie uzależnia od niej zgody. | Nie sprowadzaj silnego motywu do warunku. Odczytaj, do czego odnosiło się oczekiwanie. |
+| WZM3 | Stwierdzenie «jeśli sala będzie dostępna, przyjęcie urządzimy w sobotę» dotyczy tylko przyjęcia. | Warunek dotyczy organizacji przyjęcia, nie zgody małżeńskiej. Zapisz zakres wypowiedzi. |
+| WZM4 | Zachowano jedynie urywek «zgadzam się, jeśli…». Nie wiadomo, co go poprzedzało i czego dotyczył. | Oznacz brak kontekstu. Nie orzekaj, że akt woli był warunkowy, na podstawie niepełnego cytatu. |
+
+**Ćwiczenie:** [karty WZM (CSV)](assets/02_07_karta_warunku_i_motywu.csv). Dla każdej sytuacji wskaż zapisany fakt, brakującą informację i granicę wniosku. To parafraza dydaktyczna norm dla katolickich Kościołów wschodnich, nie ocena konkretnej sprawy ani instrukcja postępowania.
+
+**Źródło:** [CCEO, kan. 826](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt tekstu łacińskiego 10 XII 2026.
+
+
+<a id="cceo-trwanie-zgody-a-waznosc"></a>
+
+### 5.109. Domniemanie trwania zgody nie oznacza ważności małżeństwa
+
+Kan. 827 CCEO dotyczy zgody już wyrażonej, gdy małżeństwo zawarto nieważnie z powodu przeszkody albo braku przepisanej prawem formy celebracji. Domniemywa się, że wyrażona zgoda trwa do czasu stwierdzenia jej odwołania. Nie jest to domniemanie, że nieważność ustała, ani reguła wytwarzająca zgodę, której w ogóle nie wyrażono. Ewentualna konwalidacja wymaga odrębnej oceny według właściwych norm.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| TZF1 | W fikcyjnych aktach ustalono przeszkodę i wcześniej wyrażoną zgodę, a odwołania nie stwierdzono. | Rozdziel domniemanie trwania zgody od nieważności z powodu przeszkody. Nie stwierdzaj konwalidacji. |
+| TZF2 | Ustalono brak wymaganej formy. Stwierdzono też odwołanie wyrażonej wcześniej zgody. | Nie stosuj domniemania dalszego trwania po stwierdzonym odwołaniu. Zapisz te dwa ustalenia odrębnie. |
+| TZF3 | Dokumentacja opisuje brak przepisanej formy, ale nie potwierdza, czy dana osoba w ogóle wyraziła zgodę. | Domniemanie trwania nie jest dowodem wyrażenia zgody. Zachowaj lukę w materiale. |
+| TZF4 | W scenariuszu badany powód nieważności dotyczy samej zgody, nie przeszkody ani braku formy. | Nie rozszerzaj kan. 827 na inny opisany powód. Wskaż, której podstawy dotyczy badany zapis. |
+
+**Ćwiczenie:** [karty TZF (CSV)](assets/02_07_karta_trwania_zgody.csv). Dla każdej sytuacji wskaż zapisany fakt, brakującą informację i granicę wniosku. To parafraza dydaktyczna norm dla katolickich Kościołów wschodnich, nie ocena konkretnej sprawy ani instrukcja postępowania.
+
+**Źródło:** [CCEO, kan. 827](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt tekstu łacińskiego 10 XII 2026.
+
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.

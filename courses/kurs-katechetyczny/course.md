@@ -177,6 +177,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.105: Opinia o nieważności nie zastępuje ustalenia woli](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-opinia-niewaznosc-a-zgoda) · [Karty ONZ (CSV)](assets/02_07_karta_opinii_i_zgody.csv).
 - [Warsztat 5.106: Zewnętrzne wyrażenie zgody a pozytywny akt wykluczenia](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-domniemanie-a-wykluczenie) · [Karty DWY (CSV)](assets/02_07_karta_domniemania_i_wykluczenia.csv).
 - [Warsztat 5.107: Poważna bojaźń z zewnątrz a wybór małżeństwa](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-bojazn-a-wybor) · [Karty BWY (CSV)](assets/02_07_karta_bojazni_i_wyboru.csv).
+- [Warsztat 5.108: Warunek dotyczący zgody a motyw decyzji](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-warunek-a-motyw) · [Karty WZM (CSV)](assets/02_07_karta_warunku_i_motywu.csv).
+- [Warsztat 5.109: Domniemanie trwania zgody nie oznacza ważności małżeństwa](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-trwanie-zgody-a-waznosc) · [Karty TZF (CSV)](assets/02_07_karta_trwania_zgody.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
