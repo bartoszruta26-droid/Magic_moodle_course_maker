@@ -1739,6 +1739,40 @@ Kan. 817 CCEO opisuje zgodę jako akt woli, w którym strony wzajemnie oddają i
 
 **Materiały:** [karty ZOP (CSV)](assets/02_07_karta_zgody_malzenskiej.csv). Źródło: [CCEO, kan. 817 i 819](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt tekstu łacińskiego 10 XII 2026; parafraza dydaktyczna, nie urzędowy przekład.
 
+<a id="cceo-blad-osoba-a-cecha"></a>
+
+### 5.102. Błąd co do osoby a błąd co do jej cechy
+
+Kan. 820 §1 dotyczy błędu co do osoby. §2 dotyczy przekonania o cesze rzeczywiście zamierzonej osoby. Błąd co do cechy nie unieważnia małżeństwa tylko dlatego, że cecha skłoniła do jego zawarcia. Tekst wyróżnia przypadek, w którym dana cecha była zamierzona bezpośrednio i przede wszystkim. Na potrzeby ćwiczenia odróżnij treść zamierzenia w chwili wyrażenia zgody od znaczenia cechy przypisanego jej dopiero z perspektywy późniejszych zdarzeń.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| BOC1 | Fikcyjny opis zakłada, że pomylono tożsamość dwóch osób o tym samym imieniu. | Ustal, czy pomyłka dotyczyła tego, kim jest konkretna osoba, a nie jej życiorysu. |
+| BOC2 | Osobę rozpoznano, ale przyjęto nieprawdziwą informację o jej zawodzie. | To informacja o cesze, nie o tożsamości. Sam opis nie mówi, jaką rolę ta cecha miała w akcie woli. |
+| BOC3 | Bohater mówi, że pewna cecha zadecydowała o rozpoczęciu przygotowań. Zapis zgody nic o niej nie mówi. | Motyw rozpoczęcia przygotowań nie wykazuje bezpośredniego i zasadniczego zamierzenia tej cechy przy wyrażaniu zgody. |
+| BOC4 | Z późniejszej relacji i wcześniejszej notatki wynikają różne opisy znaczenia danej cechy. | Zaznacz różnicę źródeł i czasu. Nie rozstrzygaj, które świadectwo jest wiarygodne. |
+
+**Ćwiczenie:** [karty BOC (CSV)](assets/02_07_karta_bledu_co_do_osoby.csv). Wypisz osobno to, co opisano jako fakt, przypuszczenie i brak danych. Nie rozstrzygaj ważności rzeczywistego małżeństwa.
+
+**Źródło:** [CCEO, kan. 820 §§1–2](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt tekstu łacińskiego 10 XII 2026; parafraza dydaktyczna.
+
+<a id="cceo-podstep-do-uzyskania-zgody"></a>
+
+### 5.103. Podstęp w celu uzyskania zgody a późniejsze odkrycie rozbieżności
+
+Kan. 821 odróżnia zwykłą rozbieżność informacji od sytuacji, w której ktoś zawiera małżeństwo zwiedziony podstępem użytym w celu uzyskania zgody. Tekst odnosi podstęp do cechy drugiej strony, która ze swojej natury może poważnie zakłócić wspólnotę życia małżeńskiego. Oddziel pytanie o wprowadzenie w błąd, jego cel, cechę i jej znaczenie. Nie utożsamiaj osobistego rozczarowania po ślubie z przesłankami tego kanonu.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| PZG1 | Notatka dokumentuje błędną informację; nie wiadomo, skąd pochodziła ani czy podano ją celowo. | Brak danych o podstępie i jego celu. Sama nieprawdziwa informacja nie wykazuje przesłanek kan. 821. |
+| PZG2 | W fikcyjnym opisie zdanie celowo zmieniono, by uzyskać zgodę, ale dotyczyło wyłącznie miejsca uroczystości. | Oddziel opis zamiaru od przedmiotu wprowadzenia w błąd. Kanon dotyczy cechy drugiej strony. |
+| PZG3 | W relacji nazwano cechę drugiej osoby istotną, nie opisano jednak działania ani celu wprowadzenia w błąd. | Ocena znaczenia cechy nie zastępuje ustalenia podstępu i jego celu. |
+| PZG4 | Dwie relacje zgadzają się co do tego, że rozbieżność odkryto później, ale różnią się co do informacji przekazanych przed zgodą. | Zapisz datę ujawnienia oddzielnie od tego, co wiadomo o chwili zgody. Nie uzupełniaj luk domysłem. |
+
+**Ćwiczenie:** [karty PZG (CSV)](assets/02_07_karta_podstepu_i_zgody.csv). Wypisz osobno to, co opisano jako fakt, przypuszczenie i brak danych. Nie rozstrzygaj ważności rzeczywistego małżeństwa.
+
+**Źródło:** [CCEO, kan. 821](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt tekstu łacińskiego 10 XII 2026; parafraza dydaktyczna.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
