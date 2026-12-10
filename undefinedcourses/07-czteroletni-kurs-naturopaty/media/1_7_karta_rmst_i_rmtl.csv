@@ -1,0 +1,7 @@
+id;h_mies;rmst_A_mies;rmst_B_mies;rmtl_A_mies;rmtl_B_mies;roznica_rmst_A_minus_B_mies;roznica_rmtl_A_minus_B_mies;odczyt
+RUT-01;12;9;8;3;4;1;-1;A ma średnio o miesiąc więcej bez zdarzenia i o miesiąc mniej utraconego czasu.
+RUT-02;12;7;9;5;3;-2;2;A ma krótszy czas bez zdarzenia i dłuższy czas utracony.
+RUT-03;10;8;8;2;2;0;0;"Obie różnice są zerowe; nie dowodzi to identyczności przebiegu krzywych."
+RUT-04;6;6;5,25;0;0,75;0,75;-0,75;Zerowy oszacowany czas utracony dotyczy tylko wspólnego horyzontu.
+RUT-05;24;18,5;17;5,5;7;1,5;-1,5;Obie miary wyrażono w miesiącach, a nie w punktach procentowych.
+RUT-06;12;10;9,5;2;2,5;0,5;-0,5;"Po zamianie kolejności grup odwrócą się oba znaki; pytanie się nie zmieni."
