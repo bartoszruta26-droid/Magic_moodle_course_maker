@@ -333,6 +333,27 @@ W stanowisku ERS [2] oceny odczuwanej duszności i zmęczenia nóg są odrębnym
 
 **Praca własna:** [karta WOD (CSV)](materialy/4_7_karta_wartosci_odniesienia_6mwt.csv). W WOD1 sprawdź obie proporcje. W WOD3 wypisz dane, których nie dało się odczytać z raportu. Oddziel wynik w metrach, wynik względem odniesienia i ocenę kliniczną. To ćwiczenie z odczytu dokumentacji, nie instrukcja wykonania próby ani rozpoznanie. Źródło sprawdzono 9 XII 2026 czasu polskiego.
 
+<a id="6mwt-najlepszy-wynik-czy-srednia"></a>
+
+### 4.7.3.21. W 6MWT najlepszy dystans z dwóch prób nie jest ich średnią
+
+**Cel:** oddziel dwa wyniki źródłowe, regułę wyboru i różnicę między wizytami. Standard ERS/ATS [1] dla dorosłych z przewlekłymi chorobami układu oddechowego zaleca dwie próby i zapis najlepszego dystansu, gdy pomiar służy ocenie zmiany w czasie lub odpowiedzi na leczenie. Uzasadnieniem jest wpływ powtórzenia próby na wynik. Nie wynika stąd, że każdy pojedynczy 6MWT jest nieważny: standard rozróżnia od tego jednorazowe użycie wyniku. Sam dokument nie jest instrukcją wykonywania lub kwalifikowania do próby.
+
+Jeżeli masz dwa odpowiednie dystanse, do tego porównania wybierz większy; nie zastępuj go średnią ani automatycznie drugim wynikiem. Obok wartości zapisz liczbę i warunki prób, sposób wyboru i czego nie można potwierdzić. Nie odtwarzaj nieodnotowanego wyniku. Jeżeli warunki lub sposób wyboru różnią się między wizytami, wskaż tę różnicę przed interpretacją zmiany.
+
+| Karta | Fikcyjny raport | Jak odczytać zapis |
+| --- | --- | --- |
+| WDM1 | Dwa kwalifikujące się 6MWT w tych samych warunkach: 305 m i 329 m. | 329 m według reguły najlepszego dystansu, nie średnia 317 m. Zachowaj oba odczyty. |
+| WDM2 | Dwie porównywalne próby: najpierw 351 m, potem 340 m. | 351 m. Wynik lepszy nie oznacza obowiązkowo wyniku drugiej próby. |
+| WDM3 | Raport z wizyty wyjściowej zawiera jeden wynik 290 m. Na następnej wizycie wpisano lepszy z dwóch: 319 m. | Różnica udokumentowanych wartości wynosi 29 m, ale sposób wyboru nie jest zgodny. Same liczby nie dowodzą odpowiedzi na leczenie. |
+| WDM4 | Obie wizyty dokumentują po dwa porównywalne wyniki: 295 i 315 m, następnie 322 i 339 m. | Różnica najlepszych dystansów wynosi 24 m. Jest to obliczenie, nie wniosek o skuteczności ani praktycznym znaczeniu. |
+| WDM5 | W podsumowaniu znajdują się 390 m i 365 m. Dłuższy marsz był na innej trasie, a odczyty nazwano równoważnymi. | Zachowaj oba zapisy i wskaż zmianę trasy. Nie wybieraj maksimum bez sprawdzenia, czy obie próby można zestawić. |
+| WDM6 | W jednorazowym raporcie opisano 330 m i nie odnotowano drugiej próby. Cel raportu nie został podany. | Zapisz 330 m jako jeden udokumentowany wynik. Nie dopisuj drugiej próby ani powodu jej braku. |
+
+**Ćwiczenie:** [karty WDM (CSV)](materialy/4_7_karta_wyboru_wyniku_6mwt.csv). Dla WDM1–WDM4 zaznacz wartości źródłowe, regułę podsumowania i wszelkie ograniczenia. Wyższy dystans nie rozstrzyga przyczyny zmiany i nie zastępuje oceny klinicznej.
+
+**Źródło:** Holland AE, Spruit MA, Troosters T, Puhan MA, Pepin V, Saey D, et al. An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease. Eur Respir J. 2014;44(6):1428–46. [doi:10.1183/09031936.00150314](https://doi.org/10.1183/09031936.00150314), część o powtarzalności i efekcie uczenia się, odczyt 10 XII 2026.
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.
