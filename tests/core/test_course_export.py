@@ -2579,3 +2579,40 @@ def test_invalid_activity_maps_skip_kind_checks_without_skipping_neighbors(tmp_p
     ]
     assert "config" in errors[0].message and "resource" in errors[1].message
     assert checked == [(neighbor.resource, neighbor.config)]
+
+
+def test_invalid_unicode_in_manifest_metadata_is_reported_before_write(tmp_path):
+    from dataclasses import replace
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path / "course")
+    dest = tmp_path / "manifest.json"
+    baseline = export_course_json(course, dest).read_bytes()
+    invalid_text = chr(0xD800)
+    for data in ({"nested": [invalid_text]}, {"nested": {invalid_text: "opis"}}):
+        candidate = replace(course, metadata={**course.metadata, "custom": data})
+        issue, = validate_course(candidate).errors
+        assert issue.code == "COURSE_METADATA_JSON_INVALID"
+        assert "UTF-8" in issue.message
+        with pytest.raises(ValueError, match="UTF-8"):
+            export_course_json(candidate, dest)
+        assert dest.read_bytes() == baseline
+
+    section = course.sections[0]
+    activity = section.activities[0]
+    for field in ("config", "resource"):
+        candidate = replace(course, sections=(replace(section, activities=(
+            replace(activity, **{field: {"opis": invalid_text}}),
+        )),))
+        issue, = validate_course(candidate).errors
+        assert issue.code == "ACTIVITY_MANIFEST_JSON_INVALID"
+        assert field in issue.message and "UTF-8" in issue.message
+        with pytest.raises(ValueError, match="UTF-8"):
+            export_course_json(candidate, dest)
+        assert dest.read_bytes() == baseline
+
+    valid = replace(course, metadata={**course.metadata, "custom": {"Żółć": "🍀"}})
+    assert not validate_course(valid).errors
+    snapshot = export_course_json(valid, dest).read_text(encoding="utf-8")
+    assert '"Żółć": "🍀"' in snapshot

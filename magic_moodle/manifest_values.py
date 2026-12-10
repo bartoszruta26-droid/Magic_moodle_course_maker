@@ -15,11 +15,19 @@ def manifest_json_value(value: Any) -> Any:
         raise ValueError("Struktura manifestu JSON jest zbyt głęboka.") from error
 
 
+def _utf8_text(value: str) -> str:
+    try:
+        value.encode("utf-8")
+    except UnicodeEncodeError as error:
+        raise ValueError("Tekst w metadanych manifestu musi dać się zapisać jako UTF-8.") from error
+    return value
+
+
 def _convert(value: Any, active: set[int]) -> Any:
     if isinstance(value, (datetime, date)):
         return value.isoformat()
     if isinstance(value, Path):
-        return value.as_posix()
+        return _utf8_text(value.as_posix())
     if isinstance(value, (dict, list, tuple)):
         identity = id(value)
         if identity in active:
@@ -29,7 +37,7 @@ def _convert(value: Any, active: set[int]) -> Any:
             if isinstance(value, dict):
                 result: dict[str, Any] = {}
                 for key, item in value.items():
-                    json_key = str(key)
+                    json_key = _utf8_text(str(key))
                     if json_key in result:
                         raise ValueError("Powtórzony klucz po konwersji do JSON.")
                     result[json_key] = _convert(item, active)
@@ -39,6 +47,8 @@ def _convert(value: Any, active: set[int]) -> Any:
             active.remove(identity)
     if isinstance(value, float) and not math.isfinite(value):
         raise ValueError("Manifest JSON nie może zawierać NaN ani nieskończoności.")
-    if value is None or isinstance(value, (str, int, float, bool)):
+    if isinstance(value, str):
+        return _utf8_text(value)
+    if value is None or isinstance(value, (int, float, bool)):
         return value
     raise TypeError(f"Nieobsługiwany typ danych w manifeście: {type(value).__name__}")
