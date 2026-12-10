@@ -2549,3 +2549,33 @@ def test_activity_map_values_preflight_agrees_with_atomic_export(tmp_path):
     }
     assert snapshot["config"]["custom"] is not snapshot["resource"]["custom"]
     assert isinstance(common["when"], date)
+
+
+def test_invalid_activity_maps_skip_kind_checks_without_skipping_neighbors(tmp_path, monkeypatch):
+    from dataclasses import replace
+    from magic_moodle import validation
+
+    course = _course(tmp_path / "course")
+    section = course.sections[0]
+    for ref in ("broken", "neighbor"):
+        (section.path / ref).mkdir()
+    activity = section.activities[0]
+    broken = replace(activity, kind="url", ref="broken", content={},
+                     config={"custom": float("nan")}, resource={"custom": set()})
+    neighbor = replace(activity, kind="url", ref="neighbor", content={},
+                       config={}, resource={})
+    checked = []
+    resolve = validation.resolve_activity_url
+
+    def track(resource, config):
+        checked.append((resource, config))
+        return resolve(resource, config)
+
+    monkeypatch.setattr(validation, "resolve_activity_url", track)
+    candidate = replace(course, sections=(replace(section, activities=(broken, neighbor)),))
+    errors = validation.validate_course(candidate).errors
+    assert [error.code for error in errors] == [
+        "ACTIVITY_MANIFEST_JSON_INVALID", "ACTIVITY_MANIFEST_JSON_INVALID", "URL_ADDRESS_MISSING",
+    ]
+    assert "config" in errors[0].message and "resource" in errors[1].message
+    assert checked == [(neighbor.resource, neighbor.config)]

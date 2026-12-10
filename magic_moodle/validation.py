@@ -159,12 +159,16 @@ def validate_course(course: Course) -> ValidationReport:
                 code, message = map_issue
                 report.add("error", code, config, f"Aktywność {activity.ref!r}: {message}")
                 continue
+            manifest_invalid = False
             for field in ("config", "resource"):
                 try:
                     manifest_json_value(getattr(activity, field))
                 except (TypeError, ValueError) as error:
+                    manifest_invalid = True
                     report.add("error", "ACTIVITY_MANIFEST_JSON_INVALID", config,
                                f"Aktywność {activity.ref!r}, pole {field}: {error}")
+            if manifest_invalid:
+                continue
             if has_invalid_explicit_visibility(activity.config):
                 report.add("error", "ACTIVITY_VISIBILITY_INVALID", config,
                            f"Pole visible aktywności {activity.ref!r} musi mieć wartość 0, 1 albo logiczną.")
