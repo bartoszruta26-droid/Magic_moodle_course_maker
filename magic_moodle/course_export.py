@@ -122,6 +122,8 @@ def _require_export_content(activity: Activity, *, legacy_med10: bool) -> None:
     elif (issue := single_source_content_issue(activity.kind, activity.content)) is not None:
         missing = issue == "SINGLE_SOURCE_CONTENT_MISSING"
         if activity.kind == "file":
+            if issue == "FILE_CONTENT_BASE64_INVALID":
+                raise ValueError(f"Zasób {activity.ref!r}: nieprawidłowe kodowanie base64 załącznika.")
             detail = "brak zawartości załącznika" if missing else "aktywność musi wskazywać dokładnie jeden plik"
             raise ValueError(f"Zasób {activity.ref!r}: {detail}.")
         detail = "brak treści strony lub etykiety" if missing else "strona lub etykieta musi mieć dokładnie jeden plik treści"

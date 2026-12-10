@@ -216,9 +216,11 @@ def validate_course(course: Course) -> ValidationReport:
 
             issue = single_source_content_issue(activity.kind, activity.content)
             if issue is not None:
-                message = ("Nie wczytano jedynego źródła treści aktywności."
-                           if issue == "SINGLE_SOURCE_CONTENT_MISSING"
-                           else "Aktywność musi wskazywać dokładnie jedno źródło treści.")
+                message = {
+                    "SINGLE_SOURCE_CONTENT_MISSING": "Nie wczytano jedynego źródła treści aktywności.",
+                    "SINGLE_SOURCE_CONTENT_MULTIPLE": "Aktywność musi wskazywać dokładnie jedno źródło treści.",
+                    "FILE_CONTENT_BASE64_INVALID": "Załącznik ma nieprawidłowe kodowanie base64.",
+                }[issue]
                 report.add("error", issue, target, message)
 
             if activity.kind == "book":

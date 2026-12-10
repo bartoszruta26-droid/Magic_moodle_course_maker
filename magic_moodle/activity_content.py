@@ -1,6 +1,8 @@
 """Shared snapshot requirements for single-source Moodle activities."""
 from __future__ import annotations
 
+import base64
+
 
 SINGLE_SOURCE_KINDS = frozenset({"page", "label", "file"})
 
@@ -12,6 +14,16 @@ def single_source_content_issue(kind: str, content: object) -> str | None:
         return "SINGLE_SOURCE_CONTENT_MISSING"
     if len(content) != 1:
         return "SINGLE_SOURCE_CONTENT_MULTIPLE"
+    if kind == "file":
+        encoded = next(iter(content.values()))
+        if not isinstance(encoded, str):
+            return "FILE_CONTENT_BASE64_INVALID"
+        try:
+            # Empty bytes are valid in the portable snapshot, even though
+            # Moodle's publish plan has a separate minimum file size.
+            base64.b64decode(encoded, validate=True)
+        except (ValueError, base64.binascii.Error):
+            return "FILE_CONTENT_BASE64_INVALID"
     return None
 
 

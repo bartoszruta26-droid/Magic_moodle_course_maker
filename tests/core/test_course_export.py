@@ -2768,3 +2768,40 @@ def test_loaded_yaml_section_order_is_rechecked_before_reexport(tmp_path):
     with pytest.raises(ValueError, match=r"metadata\.metadata\.source_section_order"):
         export_course_json(conflict, target)
     assert target.read_bytes() == before
+
+
+def test_file_snapshot_rejects_malformed_base64_without_replacing_export(tmp_path):
+    import base64
+    from dataclasses import replace
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    root = tmp_path / "course"
+    source = _source_with_file_activity(root, "file")
+    payload = b"\x00\xffsynthetic bytes"
+    source.write_bytes(payload)
+    course = load_course(root)
+    section = course.sections[0]
+    activity = section.activities[0]
+    target = tmp_path / "manifest.json"
+    export_course_json(course, target)
+    before = target.read_bytes()
+
+    def with_attachment(value):
+        item = replace(activity, content={source.name: value})
+        return replace(course, sections=(replace(section, activities=(item,)),))
+
+    for invalid in ("not-base64", "YQ", "YWJj\n", "ł"):
+        snapshot = with_attachment(invalid)
+        assert [x.code for x in validate_course(snapshot).errors] == ["FILE_CONTENT_BASE64_INVALID"]
+        with pytest.raises(ValueError, match="nieprawidłowe kodowanie base64"):
+            export_course_json(snapshot, target)
+        assert target.read_bytes() == before
+
+    for raw in (payload, b""):
+        encoded = base64.b64encode(raw).decode("ascii")
+        snapshot = with_attachment(encoded)
+        assert validate_course(snapshot).ok
+        export_course_json(snapshot, target)
+        result = json.loads(target.read_bytes())["sections"][0]["activities"][0]
+        assert base64.b64decode(result["content"][source.name], validate=True) == raw
