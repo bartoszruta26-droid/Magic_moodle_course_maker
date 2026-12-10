@@ -962,6 +962,28 @@ Sama kreatynina nie wystarcza do pełnej klasyfikacji. Należy zestawić eGFR z 
 
 **Źródło:** Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117–S314. [Punkt praktyczny 1.1.4.1](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=34); klasyfikacja CGA, tabele kategorii GFR i albuminurii. Odczyt: 10 XII 2026.
 
+<a id="ryzyko-nerkowe-model-i-horyzont"></a>
+
+#### 7.6.2. Wynik modelu ryzyka wymaga podania punktu końcowego i horyzontu
+
+**Cel:** odczytaj oszacowanie bezwzględnego ryzyka niewydolności nerek bez mylenia go z kategorią G, przyczyną PChN lub rozpoznaniem. KDIGO 2024, zalecenie 2.2.1, odnosi zastosowanie zewnętrznie zwalidowanego równania do osób z PChN w kategoriach G3–G5. Punkt praktyczny 2.2.4 ostrzega, że równanie opracowane dla G3–G5 może nie być wiarygodne w G1–G2. Wyniku nie przenosi się między populacjami tylko dlatego, że kalkulator pozwala wprowadzić liczby.
+
+Zanotuj **nazwę modelu, populację, wynik, definicję przewidywanego zdarzenia, horyzont i kompletność danych wejściowych**. W ćwiczeniach nie uruchamiamy kalkulatora i nie przypisujemy prognoz realnej osobie. Nie przeliczamy arbitralnie ryzyka na inny okres ani nie wnioskujemy z procentu o rozpoznaniu lub przyczynie.
+
+| Karta | Fikcyjna dokumentacja | Rozróżnienie |
+| --- | --- | --- |
+| MRN1 | U osoby z ustaloną PChN G3b raport podaje 4% ryzyka niewydolności nerek w 5 lat z modelu zwalidowanego w odpowiedniej populacji. | Zapisz 4%, pięcioletni horyzont, punkt końcowy i nazwę modelu. Nie opisuj 4% jako udziału już utraconej filtracji. |
+| MRN2 | U osoby z ustaloną PChN G2 oprogramowanie wyświetla procent z równania opracowanego dla G3–G5. Brak danych o walidacji w G2. | Oznacz, że przydatność tego modelu w G2 jest niepotwierdzona. Wynik kalkulatora nie daje dowodu walidacji. |
+| MRN3 | Porównano 5% w 2 lata i 5% w 5 lat. Opisy nie ustalają wspólnego horyzontu. | Zachowaj oba horyzonty. Sama równość procentów nie wystarcza do uznania prognoz za porównywalne. |
+| MRN4 | Raport podaje 7%, ale nie określa, czy chodzi o niewydolność nerek, zdarzenie sercowo-naczyniowe czy inny wynik. | Nie przypisuj punktu końcowego domyślnie. Poproś o opis modelu i znacznik czasu prognozy. |
+| MRN5 | W wymaganym polu uACR wpisano 0, choć laboratorium nie podało wyniku. | Oznacz brak wejścia. Nie przedstawiaj liczby otrzymanej po podstawieniu zera jako potwierdzonego oszacowania. |
+| MRN6 | Raport podaje to samo oszacowanie u dwóch osób z PChN, lecz nie wyjaśnia przyczyny ich choroby. | Oszacowanie dotyczy przyszłego punktu końcowego. Nie zastępuje ustalenia przyczyny ani odrębnej oceny klinicznej. |
+
+**Ćwiczenie:** [karty MRN (CSV)](materialy/4_3_karta_modelu_ryzyka_nerkowego.csv). Oznacz, które pole uniemożliwia odczyt w MRN2–MRN5. To karta szkoleniowa, nie protokół skierowań ani indywidualna prognoza.
+
+**Źródło:** Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117–S314. [Zalecenie 2.2.1 i punkt praktyczny 2.2.4](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=41). Odczyt: 10 XII 2026.
+
+
 ## 8. Albuminuria i wskaźnik albumina/kreatynina w moczu
 
 ### 8.1. Znaczenie albuminurii

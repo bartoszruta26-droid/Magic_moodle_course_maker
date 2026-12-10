@@ -1,0 +1,7 @@
+"Karta","Fikcyjna dokumentacja","Rozróżnienie"
+"MRN1","U osoby z ustaloną PChN G3b raport podaje 4% ryzyka niewydolności nerek w 5 lat z modelu zwalidowanego w odpowiedniej populacji.","Zapisz 4%, pięcioletni horyzont, punkt końcowy i nazwę modelu. Nie opisuj 4% jako udziału już utraconej filtracji."
+"MRN2","U osoby z ustaloną PChN G2 oprogramowanie wyświetla procent z równania opracowanego dla G3–G5. Brak danych o walidacji w G2.","Oznacz, że przydatność tego modelu w G2 jest niepotwierdzona. Wynik kalkulatora nie daje dowodu walidacji."
+"MRN3","Porównano 5% w 2 lata i 5% w 5 lat. Opisy nie ustalają wspólnego horyzontu.","Zachowaj oba horyzonty. Sama równość procentów nie wystarcza do uznania prognoz za porównywalne."
+"MRN4","Raport podaje 7%, ale nie określa, czy chodzi o niewydolność nerek, zdarzenie sercowo-naczyniowe czy inny wynik.","Nie przypisuj punktu końcowego domyślnie. Poproś o opis modelu i znacznik czasu prognozy."
+"MRN5","W wymaganym polu uACR wpisano 0, choć laboratorium nie podało wyniku.","Oznacz brak wejścia. Nie przedstawiaj liczby otrzymanej po podstawieniu zera jako potwierdzonego oszacowania."
+"MRN6","Raport podaje to samo oszacowanie u dwóch osób z PChN, lecz nie wyjaśnia przyczyny ich choroby.","Oszacowanie dotyczy przyszłego punktu końcowego. Nie zastępuje ustalenia przyczyny ani odrębnej oceny klinicznej."
