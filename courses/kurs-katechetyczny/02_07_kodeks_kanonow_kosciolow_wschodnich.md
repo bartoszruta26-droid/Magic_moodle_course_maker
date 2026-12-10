@@ -1720,6 +1720,25 @@ Kan. 814 rozróżnia trzy warunki: strona katolicka deklaruje gotowość usunię
 
 **Ćwiczenie:** [karty PDP (CSV)](assets/02_07_karta_przyrzeczenia_i_pomocy.csv). Źródło: [CCEO, kan. 814–816](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt 10 XII 2026. Parafraza dydaktyczna; nie urzędowy przekład ani rozstrzygnięcie sprawy.
 
+<a id="cceo-zgoda-osoby-a-potwierdzenie"></a>
+
+### 5.101. Zgoda małżeńska jest aktem woli, a nie wpisem w dokumentacji
+
+Kan. 817 CCEO opisuje zgodę jako akt woli, w którym strony wzajemnie oddają i przyjmują siebie w nieodwołalnym przymierzu, aby ustanowić małżeństwo. Nie może jej zastąpić żadna władza ludzka. Od aktu woli odróżnij jego udokumentowanie, przygotowanie i zezwolenie wymagane w szczególnej sytuacji. Kan. 819 opisuje minimum wiedzy o małżeństwie jako trwałej wspólnocie mężczyzny i kobiety ukierunkowanej na potomstwo przez pewnego rodzaju współdziałanie płciowe. Nie czyni z egzaminu katechetycznego ani z powtórzenia formuły dowodu zgody.
+
+**Ćwiczenie:** dla każdej karty zapisz osobno, czy materiał opisuje wypowiedź samej osoby, pomoc w komunikowaniu, pouczenie, decyzję władzy czy dokument. Jeżeli nie da się ustalić własnego aktu woli, oznacz granicę informacji. Nie stawiaj rozpoznań o zdolności konkretnej osoby ani nie rozstrzygaj ważności rzeczywistego małżeństwa.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| ZOP1 | Rodzice deklarują, że obie osoby chcą ślubu. Jedna osoba nie wyraziła własnej decyzji w opisanej sytuacji. | Deklaracja rodziców nie zastępuje aktu woli osoby. Zapisz jedynie, co faktycznie powiedzieli rodzice. |
+| ZOP2 | Jest zezwolenie hierarchy i protokół przygotowania; fikcyjny opis nie mówi, jak strony wyraziły zgodę. | Dokumenty potwierdzają inne czynności niż zgoda. Brak danych nie jest samoistnym dowodem nieważności. |
+| ZOP3 | Asystent pomaga użyć dostępnego sposobu porozumiewania się. W opisie odróżniono własną odpowiedź osoby od słów asystenta. | Pomoc w przekazaniu własnej wypowiedzi nie jest wyrażeniem zgody za drugą osobę. Nie oceniaj z tego przykładu formy celebracji. |
+| ZOP4 | Prowadzący zakłada, że krótkie wyjaśnienie zastąpi to, czego osoba nie wie o małżeństwie. | Pouczenie pomaga zrozumieć treść, lecz nie stanowi aktu woli. Kan. 819 mówi o minimum wiedzy, a kan. 817 o zgodzie. |
+| ZOP5 | Uczestnik odpowiada poprawnie na pytanie o treść kanonu podczas kursu, lecz nie podejmuje decyzji o ślubie. | Znajomość definicji nie jest złożeniem zgody. Zachowaj osobny zapis wyniku lekcji i czynności dotyczących małżeństwa. |
+| ZOP6 | W archiwum brak dokumentu; dwie notatki różnią się co do tego, co odnotowano podczas celebracji. | Oddziel fakt braku dokumentu, sprzeczność relacji i ewentualne rozstrzygnięcie sprawy. Nie uzupełniaj zgody domysłem i nie wydawaj orzeczenia. |
+
+**Materiały:** [karty ZOP (CSV)](assets/02_07_karta_zgody_malzenskiej.csv). Źródło: [CCEO, kan. 817 i 819](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt tekstu łacińskiego 10 XII 2026; parafraza dydaktyczna, nie urzędowy przekład.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
