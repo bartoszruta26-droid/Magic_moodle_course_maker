@@ -1,0 +1,7 @@
+"Karta","Tydzień i status","Zarejestrowane Z1 / 5","Oszacowanie CIF Z1","Sprawdzenie"
+"CNO1","1:C, 2:Z1, 3:Z2","1/5","1/4","Przed Z1 stracono obserwację jednej osoby; cztery osoby są jeszcze w zbiorze ryzyka, a S przed Z1 wynosi 1."
+"CNO2","1:Z2, 2:Z1, 3:C","1/5","1/5","Z2 przed Z1 zmniejsza zarówno S, jak i liczebność zbioru ryzyka. Późniejsze C nie zmienia wcześniejszego przyrostu."
+"CNO3","1:Z2, 2:C, 3:Z1","1/5","4/15","Przed Z1 mamy trzy osoby w zbiorze ryzyka i S równe 4/5: po Z2 zmalało S, po C nie."
+"CNO4","1:Z1, 2:C, 3:Z2, 4:Z1","2/5","7/15","Dodaj 1/5 z chwili 1 oraz (4/5 × 2/3)/2 z chwili 4."
+"CNO5","1:C, 2:Z2, 3:C, 4:Z1","1/5","3/8","Przed ostatnim Z1 są dwie osoby w zbiorze ryzyka, a S wynosi 3/4."
+"CNO6","1:C, 2:Z2, 3:Z1, 4:Z1","2/5","1/2","Dwa przyrosty wynoszą po 1/4; po pierwszym Z1 maleje i S, i liczba obserwowanych osób bez zdarzenia."

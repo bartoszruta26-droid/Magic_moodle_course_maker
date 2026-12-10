@@ -2231,6 +2231,30 @@ Dla porównania odtwórz rachunek **nieodpowiadający temu pytaniu**: usuń z da
 **Źródło:** Conner SC, Trinquart L. Estimation and modeling of the restricted mean time lost in the presence of competing risks. Stat Med. 2021;40(9):2177–2196. [doi:10.1002/sim.8896](https://pmc.ncbi.nlm.nih.gov/articles/PMC8889377/). Odczyt: 10 XII 2026.
 
 
+<a id="cif-przy-niepelnej-obserwacji"></a>
+
+### 1.7.49.62. Ryzyko do wspólnej daty przy niepełnej obserwacji
+
+**Cel:** rozdziel liczbę zaobserwowanych zdarzeń od oszacowania ryzyka do określonej daty. Osoba, której obserwacja kończy się przed datą graniczną, wnosi informację do ostatniego momentu, w którym ją obserwowano. Nie wolno potraktować jej jako osoby, o której wiadomo, że do końca okna nie doświadczyła zdarzenia.
+
+W każdym fikcyjnym przykładzie obserwację zaczyna pięć osób, a horyzont wynosi **4 tygodnie włącznie**. Z1 to pierwsze zdarzenie badane, Z2 to zdarzenie konkurujące wykluczające późniejsze Z1 jako pierwsze zdarzenie, a C to utrata obserwacji bez wcześniejszego zdarzenia. W każdym wierszu zdarzenia dotyczą różnych osób, bez remisów; niewymienione osoby obserwowano bez zdarzenia przez całe okno. Prosty ułamek to liczba **zarejestrowanych** Z1 do horyzontu podzielona przez 5, a nie automatycznie ryzyko.
+
+**Rachunek Aalen–Johansena:** zacznij od S = 1. Przed każdym Z1 dodaj do CIF wartość S sprzed tego czasu podzieloną przez liczbę osób jeszcze obserwowanych i wolnych od zdarzeń (n). Następnie przy Z1 lub Z2 pomnóż S przez (n − 1)/n i zmniejsz n o jeden. Przy C zmniejsz tylko n. S oznacza tu oszacowanie prawdopodobieństwa pozostawania bez **obu** typów zdarzeń. W ćwiczeniu estymację oparto na założeniu niezależnego cenzorowania; przy utracie zależnej od nieobserwowanego ryzyka rachunek sam nie usuwa błędu.
+
+| Karta | Tydzień i status | Zarejestrowane Z1 / 5 | Oszacowanie CIF Z1 | Sprawdzenie |
+| --- | --- | --- | --- | --- |
+| CNO1 | 1:C, 2:Z1, 3:Z2 | 1/5 | 1/4 | Przed Z1 stracono obserwację jednej osoby; cztery osoby są jeszcze w zbiorze ryzyka, a S przed Z1 wynosi 1. |
+| CNO2 | 1:Z2, 2:Z1, 3:C | 1/5 | 1/5 | Z2 przed Z1 zmniejsza zarówno S, jak i liczebność zbioru ryzyka. Późniejsze C nie zmienia wcześniejszego przyrostu. |
+| CNO3 | 1:Z2, 2:C, 3:Z1 | 1/5 | 4/15 | Przed Z1 mamy trzy osoby w zbiorze ryzyka i S równe 4/5: po Z2 zmalało S, po C nie. |
+| CNO4 | 1:Z1, 2:C, 3:Z2, 4:Z1 | 2/5 | 7/15 | Dodaj 1/5 z chwili 1 oraz (4/5 × 2/3)/2 z chwili 4. |
+| CNO5 | 1:C, 2:Z2, 3:C, 4:Z1 | 1/5 | 3/8 | Przed ostatnim Z1 są dwie osoby w zbiorze ryzyka, a S wynosi 3/4. |
+| CNO6 | 1:C, 2:Z2, 3:Z1, 4:Z1 | 2/5 | 1/2 | Dwa przyrosty wynoszą po 1/4; po pierwszym Z1 maleje i S, i liczba obserwowanych osób bez zdarzenia. |
+
+**Ćwiczenie:** [karty CNO (CSV)](media/1_7_karta_cif_i_cenzorowania.csv). Porównaj CNO2 i CNO3: oba mają po jednym Z1, Z2 i C, ale utrata obserwacji przypada po Z1 w pierwszym wierszu i przed nim w drugim. Opisz, dlaczego samo podanie liczby utraconych uczestników nie wystarcza do odtworzenia ryzyka. Do odczytu rzeczywistego raportu potrzebujesz również daty granicznej, definicji obu zdarzeń i informacji o tym, kiedy oraz dlaczego kończyła się obserwacja. Fikcyjne liczby nie opisują skuteczności ani bezpieczeństwa preparatu.
+
+**Źródło:** Allignol A, Beyersmann J, Schmoor C. Statistical issues in the analysis of adverse events in time-to-event data. Pharm Stat. 2016;15(4):297–305. [doi:10.1002/pst.1739, rycina 2](https://www.uni-ulm.de/fileadmin/website_uni_ulm/mawi.inst.105/News/Allignol_et_al-2016-Pharmaceutical_Statistics.pdf#page=4). Odczyt: 10 XII 2026.
+
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
