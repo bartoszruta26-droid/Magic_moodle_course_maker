@@ -2207,6 +2207,30 @@ Dla każdego typu pola liczymy osobno: **RMTL typu k** to pole pod krzywą skumu
 **Źródło:** Conner SC, Trinquart L. Estimation and modeling of the restricted mean time lost in the presence of competing risks. Stat Med. 2021;40(9):2177–2196. [Artykuł źródłowy, doi:10.1002/sim.8896](https://pubmed.ncbi.nlm.nih.gov/33567477/). Odczyt: 10 XII 2026.
 
 
+<a id="cif-a-dopelnienie-kaplana-meiera"></a>
+
+### 1.7.49.61. Dwa różne rachunki: skumulowana częstość a dopełnienie Kaplana–Meiera
+
+**Cel:** sprawdź, jak zmienia się odczyt raportu, gdy zdarzenie drugiego typu potraktowano jak zwykłe cenzorowanie zamiast jak zdarzenie konkurujące. Zdarzenie konkurujące Z2 wyklucza późniejsze odnotowanie Z1 jako pierwszego zdarzenia. To nie to samo co utrata informacji o dalszych losach uczestnika.
+
+W sześciu fikcyjnych czteroosobowych grupach nie ma utraty obserwacji przed h. W tak uproszczonym przykładzie skumulowana częstość Z1 (CIF) do h to liczba osób z pierwszym zdarzeniem Z1 podzielona przez cztery. Strzałki podają kolejność zdarzeń różnych osób, bez remisów. Osoby niewymienione nie miały zdarzenia do h.
+
+Dla porównania odtwórz rachunek **nieodpowiadający temu pytaniu**: usuń z dalszych zbiorów ryzyka osoby z Z2 tak, jakby zostały tylko ocenzorowane. Przy każdym Z1 pomnóż dotychczasowe oszacowanie przeżycia przez `(n − 1)/n`, gdzie n to liczba jeszcze obserwowanych osób bez dotychczasowego zdarzenia przed tym momentem. Odejmij końcowy iloczyn od 1, czyli oblicz `1 − KM`. Ten rachunek nie jest oceną rzeczywistej skumulowanej częstości Z1 przy konkurencji Z2. Przy utracie obserwacji przed h sam prosty iloraz zdarzeń i liczby uczestników także nie zastępuje odpowiedniej estymacji.
+
+| Karta | Kolejność zdarzeń do h | CIF Z1 | 1 − KM po potraktowaniu Z2 jako cenzorowania | Wyjaśnienie |
+| --- | --- | --- | --- | --- |
+| CKM1 | Z2 → Z1 | 1/4 | 1/3 | Usunięcie Z2 przed Z1 zmniejsza mianownik u ryzyka w celowo nieadekwatnym rachunku. |
+| CKM2 | Z1 → Z2 | 1/4 | 1/4 | Z2 występuje po ostatnim Z1, więc tu nie zmienia rachunku. To nie jest uzasadnienie metody. |
+| CKM3 | Z2 → Z2 → Z1 | 1/4 | 1/2 | Dwie osoby miały zdarzenie konkurujące przed jedynym Z1. |
+| CKM4 | Z2 → Z1 → Z1 | 2/4 | 2/3 | W skumulowanej częstości do h oba Z1 odnosimy do pełnej czwórki. |
+| CKM5 | Z2 → Z2 | 0/4 | 0 | Nie obserwowano Z1 w oknie. Nie jest to dowód, że w populacji ryzyko wynosi zero. |
+| CKM6 | Z1 → Z1 → Z2 | 2/4 | 1/2 | Ostatnie Z2 nie zmienia wcześniejszych przyrostów. Równość w tym wierszu jest cechą fikcyjnych danych. |
+
+**Ćwiczenie:** [karty CKM (CSV)](media/1_7_karta_cif_i_km.csv). Porównaj CKM1 i CKM2. Liczba zdarzeń każdego typu jest taka sama, ale zmienia się ich kolejność, a wraz z nią wynik drugiej metody. Nie interpretuj różnicy jako efektu terapii.
+
+**Źródło:** Conner SC, Trinquart L. Estimation and modeling of the restricted mean time lost in the presence of competing risks. Stat Med. 2021;40(9):2177–2196. [doi:10.1002/sim.8896](https://pmc.ncbi.nlm.nih.gov/articles/PMC8889377/). Odczyt: 10 XII 2026.
+
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?

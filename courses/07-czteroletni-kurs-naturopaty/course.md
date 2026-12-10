@@ -187,6 +187,7 @@
 - [Przedział dla różnicy RMST a przedziały osobnych grup](1_7_medycyna_oparta_na_dowodach_naukowych.md#rmst-przedzial-dla-roznicy) · [Karty RPR (CSV)](media/1_7_karta_rmst_przedzial_roznicy.csv).
 - [Średni czas bez zdarzenia a czas utracony](1_7_medycyna_oparta_na_dowodach_naukowych.md#rmst-a-czas-utracony) · [Karta RUT (CSV)](media/1_7_karta_rmst_i_rmtl.csv).
 - [Czas utracony przy zdarzeniach konkurujących](1_7_medycyna_oparta_na_dowodach_naukowych.md#rmtl-zdarzenia-konkurujace) · [Karta RZK (CSV)](media/1_7_karta_rmtl_zdarzenia_konkurujace.csv).
+- [Skumulowana częstość a dopełnienie Kaplana–Meiera](1_7_medycyna_oparta_na_dowodach_naukowych.md#cif-a-dopelnienie-kaplana-meiera) · [Karty CKM (CSV)](media/1_7_karta_cif_i_km.csv).
 - **1.8.** Medycyna oparta na doświadczeniu klinicznym — [50 podrozdziałów, recenzja otwarta](1_8_medycyna_oparta_na_doswiadczeniu_klinicznym.md)
 - **1.9.** Medycyna spersonalizowana — [50 podrozdziałów, pogłębienie i recenzja otwarte](1_9_medycyna_spersonalizowana.md)
 - **1.10.** Medycyna holistyczna — [50 podrozdziałów, 9. przebieg redakcyjny obejmuje audyt; recenzja kliniczna otwarta](1_10_medycyna_holistyczna.md)
