@@ -1809,6 +1809,42 @@ Kan. 823 mówi, że wiedza lub opinia o nieważności małżeństwa niekonieczni
 **Źródło:** [CCEO, kan. 823](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt tekstu łacińskiego 10 XII 2026; parafraza dydaktyczna.
 
 
+<a id="cceo-domniemanie-a-wykluczenie"></a>
+
+### 5.106. Zewnętrzne wyrażenie zgody a pozytywny akt wykluczenia
+
+Kan. 824 §1 ustanawia domniemanie zgodności wewnętrznej zgody ze słowami lub znakami użytymi podczas zawierania małżeństwa. W §2 opisano wykluczenie samego małżeństwa, jego istotnego elementu albo istotnej właściwości przez pozytywny akt woli jednej lub obu stron. W odczycie rozdziel, co wyrażono, jakie są dane z chwili zgody i czy opis dotyczy aktu woli, a nie samej wątpliwości, nastroju lub późniejszego zachowania.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| DWY1 | W fikcyjnym opisie są słowa zgody. Nie ma informacji o odmiennym zamiarze. | Rozpoznaj domniemanie. Nie przedstawiaj go jako niepodważalnej znajomości wewnętrznej woli. |
+| DWY2 | Jedna z osób opisała stres przed obrzędem, lecz nic nie mówi o wykluczeniu małżeństwa ani jego elementu. | Stres nie wykazuje pozytywnego aktu wykluczenia. Zapisz zakres dostępnej relacji. |
+| DWY3 | Relacja dotycząca chwili zawierania małżeństwa wskazuje na stanowczą wolę wykluczenia samego związku, mimo zewnętrznych znaków zgody. | Odróżnij twierdzenie o wykluczeniu od samej rozbieżności poglądów. Wskaż potrzebę sprawdzenia źródła i czasu relacji. |
+| DWY4 | Fikcyjna notatka opisuje późniejsze odstąpienie od wcześniejszej decyzji, bez informacji o chwili zgody. | Zapisz późniejsze zdarzenie osobno. Samo nie przesądza, jaka wola istniała przy zawieraniu małżeństwa. |
+
+**Ćwiczenie:** [karty DWY (CSV)](assets/02_07_karta_domniemania_i_wykluczenia.csv). Wskaż, co wynika z opisu, co jest jedynie twierdzeniem rozmówcy i czego brakuje. Przypadki są fikcyjne. W rzeczywistej sprawie ocena należy do właściwej władzy kościelnej; ćwiczenie nie zastępuje indywidualnej pomocy ani oceny bezpieczeństwa.
+
+**Źródło:** [CCEO, kan. 824](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt tekstu łacińskiego 10 XII 2026; parafraza dydaktyczna.
+
+
+<a id="cceo-bojazn-a-wybor"></a>
+
+### 5.107. Poważna bojaźń z zewnątrz a wybór małżeństwa
+
+Kan. 825 dotyczy małżeństwa zawartego pod wpływem przymusu lub ciężkiej bojaźni pochodzącej z zewnątrz, nawet jeśli nie wzbudzono jej umyślnie, gdy osoba jest zmuszona wybrać małżeństwo, by się od niej uwolnić. Zwróć uwagę na powagę i źródło opisanej sytuacji, jej związek z wyborem oraz to, czego nie wiadomo. Nie utożsamiaj trudnej rozmowy, samego lęku czy późniejszej skargi z pełnym ustaleniem przesłanek.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| BWY1 | Osoba denerwowała się uroczystością; opis nie wskazuje na działanie ani nacisk z zewnątrz. | Nie wnioskuj z samego stresu o spełnieniu przesłanki zewnętrznej ciężkiej bojaźni. |
+| BWY2 | W fikcyjnej relacji jest poważny nacisk z zewnątrz. Nie wiadomo, czy to on zmusił osobę do wyboru małżeństwa. | Rozdziel informację o okolicznościach od informacji o wpływie na zgodę. Odnotuj brak danych o związku. |
+| BWY3 | Opis wskazuje ciężką bojaźń z zewnątrz i przymus wyboru małżeństwa w celu uwolnienia się od niej. Brak dowodu zamierzonego wywołania bojaźni. | Nie dopisuj zamiaru jako koniecznej przesłanki. Wskaż odrębne ustalenia wymagane przez tekst kanonu. |
+| BWY4 | Dwie relacje dotyczą poważnego nacisku, lecz jedna umieszcza go dopiero po uroczystości. | Nie przenoś późniejszych wydarzeń do chwili zgody. Zachowaj rozbieżność w chronologii. |
+
+**Ćwiczenie:** [karty BWY (CSV)](assets/02_07_karta_bojazni_i_wyboru.csv). Wskaż, co wynika z opisu, co jest jedynie twierdzeniem rozmówcy i czego brakuje. Przypadki są fikcyjne. W rzeczywistej sprawie ocena należy do właściwej władzy kościelnej; ćwiczenie nie zastępuje indywidualnej pomocy ani oceny bezpieczeństwa.
+
+**Źródło:** [CCEO, kan. 825](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt tekstu łacińskiego 10 XII 2026; parafraza dydaktyczna.
+
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
