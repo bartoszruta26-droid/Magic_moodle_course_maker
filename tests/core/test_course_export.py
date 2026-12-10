@@ -2730,3 +2730,41 @@ def test_invalid_identity_encoding_is_reported_before_path_lookup_or_export(tmp_
     snapshot = json.loads(export_course_json(valid, dest).read_text(encoding="utf-8"))
     assert snapshot["sections"][0]["id"] == "dział-🍀"
     assert snapshot["sections"][0]["activities"][0]["ref"] == actual_name
+
+
+def test_loaded_yaml_section_order_is_rechecked_before_reexport(tmp_path):
+    from dataclasses import replace
+
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    _course(tmp_path)
+    second = tmp_path / "sections" / "02"
+    second.mkdir()
+    (second / "section.yaml").write_text("id: s2\nname: Druga\n", encoding="utf-8")
+    config = tmp_path / "course.yaml"
+    config.write_text(config.read_text(encoding="utf-8")
+                      + "metadata:\n  source_section_order: [s2, s1]\n", encoding="utf-8")
+    loaded = load_course(tmp_path)
+    target = tmp_path / "manifest.json"
+    export_course_json(loaded, target)
+    before = target.read_bytes()
+    assert [s["id"] for s in json.loads(before)["sections"]] == ["s2", "s1"]
+    assert validate_course(loaded).ok
+
+    # Modifying the in-memory ordering without synchronizing YAML-derived
+    # metadata would produce a manifest with contradictory ordering.
+    stale = replace(loaded, sections=tuple(reversed(loaded.sections)))
+    malformed = replace(loaded, metadata={**loaded.metadata, "metadata": {"source_section_order": "s2"}})
+    for candidate in (stale, malformed):
+        assert [x.code for x in validate_course(candidate).errors] == ["COURSE_SECTION_ORDER_INVALID"]
+        with pytest.raises(ValueError, match=r"metadata\.metadata\.source_section_order"):
+            export_course_json(candidate, target)
+        assert target.read_bytes() == before
+
+    # A legacy flat declaration cannot take precedence over a stale one
+    # loaded from course.yaml; retain and check both when both are present.
+    conflict = replace(stale, metadata={**stale.metadata, "source_section_order": ["s1", "s2"]})
+    with pytest.raises(ValueError, match=r"metadata\.metadata\.source_section_order"):
+        export_course_json(conflict, target)
+    assert target.read_bytes() == before

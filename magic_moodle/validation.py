@@ -15,6 +15,7 @@ from .glossary_options import glossary_issue
 from .manifest_values import manifest_json_value, manifest_text_is_utf8
 from .models import Activity, Course, Section
 from .quiz_options import EMPTY, INVALID, quiz_bank_issue
+from .section_order import inconsistent_section_order
 from .visibility import has_invalid_explicit_visibility, valid_visibility_flag
 
 
@@ -93,12 +94,11 @@ def validate_course(course: Course) -> ValidationReport:
                    "Kurs musi zawierać listę sekcji.")
         return report
 
-    if ("source_section_order" in metadata
-            and all(isinstance(section, Section) for section in course.sections)
-            and (not isinstance(metadata["source_section_order"], list)
-                 or metadata["source_section_order"] != [section.id for section in course.sections])):
-        report.add("error", "COURSE_SECTION_ORDER_INVALID", root / "course.yaml",
-                   "Pole source_section_order musi odpowiadać kolejności sekcji eksportu.")
+    if all(isinstance(section, Section) for section in course.sections):
+        invalid_order = inconsistent_section_order(metadata, [section.id for section in course.sections])
+        if invalid_order is not None:
+            report.add("error", "COURSE_SECTION_ORDER_INVALID", root / "course.yaml",
+                       f"Pole {invalid_order} musi odpowiadać kolejności sekcji eksportu.")
 
     if not course.sections:
         report.add("warning", "NO_SECTIONS", root, "Kurs nie zawiera wykrytych sekcji.")

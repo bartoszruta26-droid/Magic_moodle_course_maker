@@ -20,6 +20,7 @@ from .glossary_options import glossary_issue
 from .manifest_values import manifest_json_value, manifest_text_is_utf8
 from .models import Activity, Course, Section
 from .quiz_options import EMPTY, INVALID, quiz_bank_issue
+from .section_order import inconsistent_section_order
 from .visibility import has_invalid_explicit_visibility, valid_visibility_flag
 
 
@@ -226,12 +227,9 @@ def course_manifest(course: Course) -> dict[str, Any]:
         raise ValueError("course.metadata musi być obiektem.")
     if "course" in course.metadata and not isinstance(course.metadata["course"], dict):
         raise ValueError("course.metadata.course musi być obiektem.")
-    if "source_section_order" in course.metadata:
-        order = course.metadata["source_section_order"]
-        if not isinstance(order, list) or order != [section.id for section in course.sections]:
-            raise ValueError(
-                "course.metadata.source_section_order musi być zgodna z kolejnością sekcji w eksporcie."
-            )
+    invalid_order = inconsistent_section_order(course.metadata, [section.id for section in course.sections])
+    if invalid_order is not None:
+        raise ValueError(f"course.{invalid_order} musi być zgodna z kolejnością sekcji w eksporcie.")
     metadata = manifest_json_value(course.metadata)
     legacy_med10 = course.root.name == LEGACY_MED10_COURSE
     _normalize_explicit_visibility(metadata.get("course"), f"Kurs {course.short_name!r}")
