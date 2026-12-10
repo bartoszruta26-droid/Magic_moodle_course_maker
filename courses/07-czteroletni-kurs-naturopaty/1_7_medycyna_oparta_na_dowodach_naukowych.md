@@ -2120,6 +2120,23 @@ Ograniczony średni czas przeżycia lub czas bez określonego zdarzenia (RMST) t
 
 1. Royston P, Parmar MKB. Restricted mean survival time: an alternative to the hazard ratio for the design and analysis of randomized trials with a time-to-event outcome. BMC Med Res Methodol. 2013;13:152. [Artykuł źródłowy](https://link.springer.com/article/10.1186/1471-2288-13-152). Odczyt 10 XII 2026 czasu polskiego.
 
+<a id="rmst-obliczenie-pola-schodkowego"></a>
+
+### 1.7.49.57. Jak policzyć RMST z krzywej schodkowej
+
+Między kolejnymi zdarzeniami wysokość krzywej schodkowej jest stała. Do ustalonego horyzontu pomnóż długość każdego przedziału przez udział pozostający bez zdarzenia i dodaj pola prostokątów. W zapisie `3:0.8` liczba 0,8 obowiązuje od 3. miesiąca do następnego skoku. Jeżeli horyzont przecina stopień, licz wyłącznie część przedziału do horyzontu. Nie zatrzymuj liczenia na ostatnim widocznym zdarzeniu, jeśli zakres obserwacji pozwala ocenić dalszy odcinek. Nie dopisuj jednak pola poza udokumentowanym horyzontem.
+
+| Karta | Horyzont | RMST A | RMST B | A minus B | Co sprawdzić |
+| --- | ---: | ---: | ---: | ---: | --- |
+| RPS1 | 6 mies. | 5,4 | 4,8 | 0,6 | Połowa czasu ma różne wysokości, więc pola różnią się o 0,6 miesiąca. |
+| RPS2 | 6 mies. | 4,4 | 5,0 | -0,6 | Obie krzywe mają po 0,5 przy horyzoncie, ale B dłużej utrzymuje wyższy odsetek bez zdarzenia. |
+| RPS3 | 5 mies. | 4,0 | 4,3 | -0,3 | Dolicz tylko ostatni miesiąc od 4 do 5 w A; skok dokładnie w punkcie 5 w B ma zerowy wkład do pola. |
+| RPS4 | 8 mies. | 5,9 | 6,05 | -0,15 | Wcześniejsza przewaga A nie gwarantuje dodatniego RMST A minus B, jeśli po 5. miesiącu przewaga się odwraca. |
+
+**Praca własna:** [karty RPS (CSV)](media/1_7_karta_rmst_pole_schodkowe.csv). W RPS1 dla A: 3 × 1 + 3 × 0,8 = 5,4 miesiąca. Dla B: 3 × 1 + 3 × 0,6 = 4,8 miesiąca. W RPS2 pokaż, dlaczego identyczna wysokość na końcu nie daje identycznego pola. Gdy w RPS4 kończysz rachunek w 5. miesiącu, różnica jest dodatnia (+0,6 miesiąca); przy wspólnym horyzoncie 8 miesięcy staje się ujemna. Pokazuje to zależność wniosku od horyzontu, a nie powód, by wybierać horyzont po obejrzeniu danych. Dane fikcyjne, bez przedziałów ufności i bez wniosku klinicznego.
+
+1. Royston P, Parmar MKB. Restricted mean survival time: an alternative to the hazard ratio for the design and analysis of randomized trials with a time-to-event outcome. BMC Med Res Methodol. 2013;13:152. [Artykuł źródłowy](https://link.springer.com/article/10.1186/1471-2288-13-152). Odczyt: 10 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
