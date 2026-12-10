@@ -941,6 +941,27 @@ KDIGO zaleca klasyfikowanie przewlekłej choroby nerek według:
 
 Sama kreatynina nie wystarcza do pełnej klasyfikacji. Należy zestawić eGFR z uACR, badaniem ogólnym moczu, wywiadem, obrazowaniem i innymi markerami uszkodzenia nerek.
 
+<a id="cga-nie-ustala-przyczyny"></a>
+
+#### 7.6.1. Kategorie G i A nie ustalają przyczyny choroby nerek
+
+**Cel:** zapisz osobno potwierdzoną przyczynę, przypuszczenie o przyczynie i brak danych. W klasyfikacji KDIGO CGA litera C opisuje przyczynę, G kategorię GFR, a A kategorię albuminurii. Punkt praktyczny 1.1.4.1 wskazuje, że ustalenie przyczyny wymaga kontekstu klinicznego i odpowiednich danych, m.in. wywiadu, badania, wyników laboratoryjnych i obrazowania. Nie oznacza to wykonania wszystkich możliwych badań u każdej osoby. Takie same G i A mogą występować przy różnych przyczynach. Kody G i A nie zastępują także dowodu przewlekłości (§7.3.1).
+
+**Ćwiczenie:** dla każdego raportu oddziel ustalenie od wniosku, którego dokumentacja nie uzasadnia. eGFR podano w ml/min/1,73 m². Przykłady dotyczą odczytu fikcyjnej dokumentacji, nie rozpoznawania PChN na podstawie pojedynczych wyników.
+
+| Karta | Fikcyjny zapis | Co można odnotować |
+| --- | --- | --- |
+| CNP1 | W ustalonej PChN raport podaje eGFR 48 i uACR 52 mg/g. Przyczyny nie podano. | G3a i A2. Przyczyna nieudokumentowana w dostępnym raporcie. |
+| CNP2 | Drugi raport zawiera eGFR 48 i uACR 52 mg/g u osoby z cukrzycą, ale nie opisuje oceny przyczyny. | Również G3a i A2. Sama cukrzyca nie zastępuje udokumentowanej oceny przyczyny. |
+| CNP3 | U osoby z ustaloną PChN i udokumentowaną przyczyną bieżący eGFR wynosi 38. Nie ma aktualnego uACR. | Odczytaj G3b, zachowaj ustaloną przyczynę z jej źródłem. Aktualne A nieustalone, a nie A1. |
+| CNP4 | Dwa raporty wskazują G3a A2. W jednym przyczynę podano w podsumowaniu nefrologicznym, w drugim tylko przypuszczenie. | Zapisz różny status ustalenia C, mimo tych samych kategorii G i A. |
+| CNP5 | W notatce różne uACR opisano liczbą 40, lecz raz użyto mg/g, a raz mg/mmol. | Pierwszy zapis odpowiada A2, drugi A3. Ustal jednostkę przed porównaniem; żaden wynik nie identyfikuje przyczyny. |
+| CNP6 | Raport opisuje prawidłową kategorię albuminurii i udokumentowane inne cechy przewlekłego uszkodzenia; przyczyna nadal w ocenie. | A1 nie wyklucza ustalonej PChN. Nie przypisuj przyczyny z samej kategorii albuminurii. |
+
+[Karty CNP (CSV)](materialy/4_3_karta_CGA_a_przyczyna.csv). W CNP3 wskaż, dlaczego brak pomiaru uACR nie oznacza kategorii A1. W CNP5 podaj obie jednostki w odpowiedzi.
+
+**Źródło:** Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117–S314. [Punkt praktyczny 1.1.4.1](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=34); klasyfikacja CGA, tabele kategorii GFR i albuminurii. Odczyt: 10 XII 2026.
+
 ## 8. Albuminuria i wskaźnik albumina/kreatynina w moczu
 
 ### 8.1. Znaczenie albuminurii

@@ -1,0 +1,7 @@
+id;zapis;odczyt
+CNP1;W ustalonej PChN raport podaje eGFR 48 i uACR 52 mg/g. Przyczyny nie podano.;G3a i A2. Przyczyna nieudokumentowana w dostępnym raporcie.
+CNP2;Drugi raport zawiera eGFR 48 i uACR 52 mg/g u osoby z cukrzycą, ale nie opisuje oceny przyczyny.;Również G3a i A2. Sama cukrzyca nie zastępuje udokumentowanej oceny przyczyny.
+CNP3;U osoby z ustaloną PChN i udokumentowaną przyczyną bieżący eGFR wynosi 38. Nie ma aktualnego uACR.;Odczytaj G3b, zachowaj ustaloną przyczynę z jej źródłem. Aktualne A nieustalone, a nie A1.
+CNP4;Dwa raporty wskazują G3a A2. W jednym przyczynę podano w podsumowaniu nefrologicznym, w drugim tylko przypuszczenie.;Zapisz różny status ustalenia C, mimo tych samych kategorii G i A.
+CNP5;W notatce różne uACR opisano liczbą 40, lecz raz użyto mg/g, a raz mg/mmol.;"Pierwszy zapis odpowiada A2, drugi A3. Ustal jednostkę przed porównaniem; żaden wynik nie identyfikuje przyczyny."
+CNP6;"Raport opisuje prawidłową kategorię albuminurii i udokumentowane inne cechy przewlekłego uszkodzenia; przyczyna nadal w ocenie.";A1 nie wyklucza ustalonej PChN. Nie przypisuj przyczyny z samej kategorii albuminurii.
