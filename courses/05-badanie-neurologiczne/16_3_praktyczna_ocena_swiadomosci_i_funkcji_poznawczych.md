@@ -577,6 +577,32 @@ Ocena celu może się opierać np. na rozmowie o powrocie do ważnej czynności.
 
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Punkt 1.9.7, Goal setting](https://www.nice.org.uk/guidance/NG252/chapter/assessing-rehabilitation-needs-and-goal-setting). Odczyt: 10 XII 2026.
 
+<a id="aspiracje-w-nauce-i-pracy"></a>
+
+### 2.2.32. Cel nauki lub pracy nie wynika z punktacji poznawczej
+
+W zapisie rozdziel trzy informacje: **co osoba chce robić**, **w czym jest mocna albo czego potrzebuje przy konkretnym zadaniu** i **co udało się potwierdzić w obecnych warunkach**. Jeśli prowadzisz ponowną ocenę potrzeb, wróć do ustalonego celu związanego z nauką, szkoleniem lub pracą, nawet kiedy punktacja się nie zmieniła. Nie zakładaj, że jedynym właściwym celem jest powrót do poprzedniej roli. W przypadku młodej osoby uwzględnij także etap rozwoju i spodziewaną zmianę wymagań w szkole lub na szkoleniu.
+
+| Element notatki | Przykładowe pytanie |
+| --- | --- |
+| Aspiracja osoby | „Co chce Pani kontynuować, do czego wrócić albo co zmienić?” |
+| Mocna strona i warunki | „Jakie zadanie było możliwe, z jakim wsparciem i w jakim otoczeniu?” |
+| Następny dowód | „Po czym w tej konkretnej sytuacji będzie można poznać, że udało się zrobić krok w stronę celu?” |
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| ANP1 | Osoba chce pozostać w pracy, ale ma trudność z zapamiętywaniem ustnych poleceń w hałasie. | Zapisz zamiar pozostania, konkretne zadanie i warunki jego wykonywania. Nie wyprowadzaj z wyniku przesiewu decyzji o zdolności do pracy. |
+| ANP2 | Kursant chce wrócić na zajęcia i posługuje się skutecznie pisemną listą punktów podczas zadań indywidualnych. | Zapisz działającą strategię. Ustal, czy wspiera także udział w zajęciach grupowych, zamiast zakładać ten sam efekt w innej sytuacji. |
+| ANP3 | Osoba nie chce wracać do poprzedniego zawodu; interesuje ją inne szkolenie. Bliski nalega na powrót. | Zapisz osobno wypowiedź osoby i opinię bliskiego. Omów potrzeby związane z wybranym szkoleniem, nie narzucając starego celu. |
+| ANP4 | Nastolatek dobrze wykonuje krótkie zadania w cichej sali i chce przejść do następnego etapu nauki. | Ustal jego priorytet w sposób dostosowany do wieku i opisz, jakie nowe wymagania mogą pojawić się w kolejnym etapie. Wynik z sali nie rozstrzyga udziału w szkole. |
+| ANP5 | Podczas ponownej oceny osoba ma ten sam wynik, ale rezygnuje z celu powrotu do pełnego wymiaru i chce zacząć od krótszych zajęć. | Wróć do rozmowy o celu mimo niezmiennej punktacji. Zapisz jego nową treść oraz co pozwoli ocenić postęp. |
+| ANP6 | Osoba nadal chce kontynuować szkolenie. Przestała natomiast uczestniczyć po zmianie platformy i utracie napisów. | Oddziel zmianę bariery środowiskowej od zmiany aspiracji lub funkcji poznawczych. Ustal, jak bezpiecznie sprawdzić dostęp do materiału. |
+
+**Ćwiczenie:** [karty ANP (CSV)](materialy/16_3_karta_anp.csv). Do każdej karty dopisz jedno pytanie do osoby i jeden obserwowalny wskaźnik udziału. Jeśli odpowiedź pochodzi od kogoś innego, oznacz rozmówcę i nie przypisuj jego słów osobie badanej. Przykłady służą nauce dokumentacji planowej; nie zastępują kwalifikacji do pracy, orzeczenia ani indywidualnej oceny specjalistycznej. Brytyjskie wytyczne nie ustalają polskich procedur szkolnych ani pracowniczych.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Punkty 1.9.9–1.9.12, For education, training and work](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=28). Odczyt: 10 XII 2026.
+
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
