@@ -166,6 +166,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.94: Niezdolność, niepłodność i ustalenie wcześniejszego węzła](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-przeszkoda-faktyczna-a-ustalenie) · [Karty NIW (CSV)](assets/02_07_karta_nieplodnosc_i_wezel.csv).
 - [Warsztat 5.95: Brak ustalonego chrztu a pewność co do jego nieprzyjęcia](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-chrzest-dowod-a-domniemanie) · [Karty CSN (CSV)](assets/02_07_karta_chrzest_i_domniemanie.csv).
 - [Warsztat 5.96: Święcenia, publiczny ślub wieczysty i niezależna ocena wolności](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-swiecenia-slub-a-wolnosc) · [Karty SSW (CSV)](assets/02_07_karta_swiecenia_slub_wolnosc.csv).
+- [Warsztat 5.97: Pokrewieństwo i powinowactwo: takie same stopnie nie zawsze dają ten sam skutek](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-pokrewienstwo-a-powinowactwo) · [Karty PPP (CSV)](assets/02_07_karta_pokrewienstwa_i_powinowactwa.csv).
+- [Warsztat 5.98: Chrzest i adopcja: odrębne źródła więzi](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-wiez-duchowa-a-adopcja) · [Karty WDA (CSV)](assets/02_07_karta_wiezi_duchowej_i_adopcji.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II

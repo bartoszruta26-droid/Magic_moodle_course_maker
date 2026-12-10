@@ -1660,6 +1660,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty SSW (CSV)](assets/02_07_karta_swiecenia_slub_wolnosc.csv). Odczyt łacińskiego źródła: 10 XII 2026 czasu polskiego. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie.
 
+<a id="cceo-pokrewienstwo-a-powinowactwo"></a>
+
+### 5.97. Pokrewieństwo i powinowactwo: takie same stopnie nie zawsze dają ten sam skutek
+
+[CCEO, kan. 808–809](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. W kan. 808 pokrewieństwo powoduje nieważność w linii prostej bez ograniczenia stopnia, a w linii bocznej do czwartego stopnia włącznie. W kan. 809 powinowactwo stanowi przeszkodę w każdym stopniu linii prostej i w drugim stopniu linii bocznej. Przy wątpliwości, czy strony są spokrewnione w którymkolwiek stopniu linii prostej lub w drugim stopniu linii bocznej, kan. 808 §3 nie pozwala dopuścić do małżeństwa na podstawie nierozstrzygniętego opisu. Materiał nie dotyczy ustalania skutków cywilnych ani udzielania dyspens w rzeczywistej sprawie.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| PPP1 | Opis mówi o pokrewieństwie w czwartym stopniu linii bocznej. | Czwarty stopień mieści się w kan. 808 §2; nie odczytuj granicy jako wyłączającej stopień czwarty. |
+| PPP2 | W opisie występuje tylko powinowactwo w trzecim stopniu linii bocznej. | Nie przenoś zakresu kan. 808 §2 na kan. 809; ta cecha sama nie wypełnia kan. 809 §1. |
+| PPP3 | Fikcyjne akta potwierdzają powinowactwo w linii prostej, bez podania stopnia. | Kan. 809 §1 obejmuje wszystkie stopnie linii prostej. Najpierw potwierdź rodzaj więzi i linię. |
+| PPP4 | Opis nie rozstrzyga, czy zachodzi pokrewieństwo w drugim stopniu linii bocznej. | Odróżnij wątpliwość od wykluczenia więzi; zastosuj zasadę z kan. 808 §3 bez rozstrzygania na podstawie braku danych. |
+
+**Ćwiczenie:** [karty PPP (CSV)](assets/02_07_karta_pokrewienstwa_i_powinowactwa.csv). Odczyt łacińskiego źródła: 10 XII 2026 czasu polskiego. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie.
+
+<a id="cceo-wiez-duchowa-a-adopcja"></a>
+
+### 5.98. Chrzest i adopcja: odrębne źródła więzi
+
+[CCEO, kan. 811–812](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Kan. 811 §1 wiąże pokrewieństwo duchowe z chrztem: dotyczy ono chrzestnego w relacji do ochrzczonego i jego rodziców. Przy ponowieniu chrztu pod warunkiem §2 przewiduje, że więź nie powstaje, jeśli ponownie nie uczestniczy ten sam chrzestny. Nie zaprzecza to więzi już istniejącej z innej, ustalonej podstawy. Kan. 812 odnosi się do prawnego pokrewieństwa z adopcji w linii prostej albo w drugim stopniu linii bocznej. W pracy z fikcyjną kartą rozdziel, która więź jest w ogóle opisana, od jej kanonicznego skutku.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| WDA1 | Karta potwierdza, że osoba była chrzestną dziecka; w przykładzie chodzi o relację tej osoby z rodzicem dziecka. | Rodzic ochrzczonego należy do zakresu kan. 811 §1. Nie ograniczaj przepisu do pary chrzestny–ochrzczony. |
+| WDA2 | W dokumentacji ponowienia chrztu pod warunkiem wskazano innego chrzestnego niż pierwotnie. | Z samego ponowienia nie wyprowadzaj powstania więzi według kan. 811 §2; osobno badaj ewentualną wcześniejszą podstawę. |
+| WDA3 | Jedyny opis to wieloletnia opieka bez ustalenia adopcji. | Nie przedstawiaj opieki jako dowodu prawnego pokrewieństwa z adopcji. |
+| WDA4 | Fikcyjna adopcja tworzy prawne pokrewieństwo w drugim stopniu linii bocznej. | Wskazana linia i stopień mieszczą się w kan. 812; nie podstawiaj pod tę normę zasad pokrewieństwa duchowego. |
+
+**Ćwiczenie:** [karty WDA (CSV)](assets/02_07_karta_wiezi_duchowej_i_adopcji.csv). Odczyt łacińskiego źródła: 10 XII 2026 czasu polskiego. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
