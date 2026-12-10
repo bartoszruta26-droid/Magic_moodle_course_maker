@@ -535,6 +535,27 @@ W ocenie potrzeb rehabilitacyjnych NICE NG252 zaleca zwrócić uwagę na udział
 
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252; 2025. [Ocena potrzeb rehabilitacyjnych, zalecenie 1.8.19](https://www.nice.org.uk/guidance/NG252/chapter/assessing-rehabilitation-needs-and-goal-setting). Odczyt 10 XII 2026. Wytyczne brytyjskie nie określają uprawnień w Polsce.
 
+<a id="ocena-potrzeb-wsparcia-a-wynik-poznawczy"></a>
+
+### 2.2.30. Potrzeba wsparcia w codziennym życiu nie wynika z wyniku przesiewu
+
+W planowej ocenie rozdziel wynik próby, opis funkcjonowania oraz pytanie o wsparcie w codziennych warunkach. Zalecenie NICE NG252 1.8.23 wskazuje, by rozmawiać z osobą, a gdy jest to właściwe także z rodziną lub opiekunami, o potrzebach w zakresie pomocy społecznej i o tym, czy potrzebna jest odrębna ocena. Jest to wytyczna dla systemu brytyjskiego. Ćwiczenie wykorzystuje zasadę rozmowy i rozróżnienia etapów, a nie przenosi procedur ani uprawnień brytyjskich do Polski.
+
+W notatce zapisz, **kto opisał potrzebę, jakiej czynności ona dotyczy i jaki kolejny krok uzgodniono**. Potrzeba zgłoszona, ocena rozpoczęta i decyzja właściwej instytucji to trzy różne stany. Nie oznaczaj nieomówionego obszaru jako «bez potrzeby pomocy».
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| OSP1 | W krótkiej próbie wykonano polecenie bez pomocy, ale osoba opisuje brak możliwości dotarcia na zajęcia. | Zapisz wynik próby i potrzebę rozmowy o dojeździe osobno; sprawne wykonanie polecenia nie usuwa bariery transportowej. |
+| OSP2 | Wynik przesiewu jest niższy niż w poprzednim badaniu, lecz nie omówiono sytuacji domowej. | Nie wpisuj automatycznie potrzeby stałej pomocy ani jej braku. Zapytaj o czynności, dostępne wsparcie i oczekiwania. |
+| OSP3 | Osoba mówi, że chce znów robić zakupy; bliski zgłasza, że zmieniły się jego możliwości towarzyszenia. | Zachowaj głos osoby i informację bliskiego jako odrębne ustalenia. Ustal, czy potrzebna jest dalsza ocena wsparcia. |
+| OSP4 | W karcie wpisano wyłącznie «przekazano informację o możliwości rozmowy z pracownikiem socjalnym». | Nie opisuj świadczenia jako przyznanego ani oceny jako wykonanej. Oddziel informację, skierowanie, odebranie zgłoszenia i wynik. |
+| OSP5 | Osoba odmawia rozmowy o finansach podczas pierwszej wizyty, ale chce omówić organizację zajęć. | Nie wpisuj «brak potrzeb społecznych». Oznacz temat jako nieomówiony i odnotuj uzgodniony zakres rozmowy. |
+| OSP6 | Dotychczasowe wsparcie pokrywało dojazd w tygodniu; nowy plan zajęć obejmuje soboty. | Sprawdź zakres i dostępność pomocy w nowych warunkach. To osobne pytanie, niezależne od niezmienionego wyniku poznawczego. |
+
+**Ćwiczenie:** [karty OSP (CSV)](materialy/16_3_karta_osp.csv). Są to fikcyjne zapisy do nauki rozdzielania dowodów, a nie ocena kwalifikacji do świadczeń ani porada kliniczna.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Punkt 1.8.23, Related assessments](https://www.nice.org.uk/guidance/NG252/chapter/assessing-rehabilitation-needs-and-goal-setting). Odczyt: 10 XII 2026.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
