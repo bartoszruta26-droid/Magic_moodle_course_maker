@@ -625,6 +625,28 @@ W rehabilitacji przewlekłych zaburzeń neurologicznych wspólnie uzgodniony cel
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Punkty 1.9.4–1.9.5](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=27). Odczyt: 10 XII 2026.
 
 
+<a id="udzial-osoby-wspierajacej-w-ocenie"></a>
+
+### 2.2.34. Udział osoby wspierającej: kogo wybrano, do jakiej roli i czy ją przyjęto
+
+W ocenie potrzeb rehabilitacyjnych osoba badana może chcieć udziału kogoś bliskiego, ale decyzja nie sprowadza się do wpisania nazwiska opiekuna. Ustal osobno, **czy i kogo** osoba chce włączyć, **jaką rolę** ta osoba ma pełnić i **czy ją przyjmuje**. Zapytaj w dostępnej dla osoby formie komunikacji. Pomoc w obsłudze tablicy, relacja o codziennym funkcjonowaniu i wykonywanie ustalonych zadań wsparcia to różne role. Udział w jednej nie oznacza zobowiązania do pozostałych.
+
+**Ćwiczenie:** dla każdej karty zapisz jedno zdanie o preferencji osoby badanej oraz drugie o uzgodnionym zakresie pomocy lub brakującym ustaleniu. Jeśli wypowiadają się dwie osoby, zanotuj, kto jest autorem każdej obserwacji. Nie wyprowadzaj z rozbieżności w relacjach lub samej potrzeby pomocy w komunikacji wniosku o wyniku testu poznawczego.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| ZWO1 | Osoba wybiera siostrę do pomocy w opisaniu drogi do sklepu. Siostra zgadza się opisać dwa wspólne wyjścia, lecz nie może towarzyszyć w kolejnych próbach. | Zapisz udział siostry tylko jako źródło dwóch obserwacji. Nie wpisuj siostry jako wykonawczyni przyszłego wsparcia. |
+| ZWO2 | Partner jest obecny przy wejściu. Po zapytaniu w odpowiedniej dla siebie formie komunikacji osoba chce omówić sam na sam trudności z planowaniem zakupów. | Uszanuj preferowany skład tej części rozmowy. Sama obecność partnera nie przesądza o jego udziale. |
+| ZWO3 | Osoba chce, by znajomy pomógł jej obsłużyć kartę obrazkową, ale chce samodzielnie wybierać odpowiedzi. Znajomy zgadza się pokazywać planszę. | Zapisz oddzielnie techniczną pomoc i odpowiedź osoby. Nie proś znajomego o wybór odpowiedzi za nią. |
+| ZWO4 | Osoba chce zaprosić kuzynkę do ustalenia planu przypomnień. Kuzynka może wyjaśnić układ kalendarza podczas jednej wizyty, ale nie potwierdza codziennych telefonów. | Potwierdź jednorazową rolę. Uzgodnij oddzielnie, kto może pomóc z regularnymi przypomnieniami, zamiast zakładać udział kuzynki. |
+| ZWO5 | Osoba chce, aby partner potwierdził liczbę wyjść w ostatnim tygodniu. W swoich odpowiedziach wymienia trzy wyjścia, partner pamięta dwa. | Odnotuj odpowiedzi z podaniem źródeł oraz możliwość różnych sposobów liczenia. Nie zamieniaj rozbieżności w rozpoznanie zaburzenia pamięci. |
+| ZWO6 | Wcześniej wybrana osoba wspierająca zgodziła się opisać czynności domowe. Podczas nowej wizyty pacjentka wybiera inną osobę do rozmowy o powrocie do pracy. | Sprawdź zakres udziału i gotowość nowej osoby. Nie przenoś wcześniejszego ustalenia na nową rozmowę lub nową rolę. |
+
+[Karty ZWO (CSV)](materialy/16_3_karta_zakresu_wsparcia.csv). Zaproponuj dostępne pytanie otwierające, np. „Czy chcesz, żeby ktoś był przy tej części rozmowy? W czym ma Ci pomóc?”. Przydatny zapis: „Osoba wybrała … do …; uzgodniono …; nie potwierdzono …”. To warsztat dokumentacyjny, nie instrukcja prawna dotycząca zgody, dostępu do danych lub zastępowania decyzji osoby. NICE dotyczy brytyjskiego kontekstu rehabilitacji; przy rzeczywistej ocenie stosuje się też obowiązujące zasady placówki i prawo lokalne.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Punkty 1.8.6–1.8.7](https://www.nice.org.uk/guidance/ng252/chapter/Assessing-rehabilitation-needs-and-goal-setting). Odczyt: 10 XII 2026.
+
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
