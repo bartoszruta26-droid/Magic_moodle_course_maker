@@ -499,6 +499,23 @@ W ocenie potrzeb rehabilitacyjnych NICE NG252 zaleca ustalić, jak funkcjonowani
 
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252; 2025. [Zalecenie 1.8.18](https://www.nice.org.uk/guidance/NG252/chapter/assessing-rehabilitation-needs-and-goal-setting#holistic-rehabilitation-needs-assessment). Odczyt 9 XII 2026. Wytyczne brytyjskie nie określają uprawnień w Polsce.
 
+<a id="zmysly-a-warunki-proby"></a>
+
+### 2.2.28. Niedostępny bodziec nie jest wynikiem pomiaru poznawczego
+
+W wytycznych NICE NG252 zalecenie 1.8.17 uwzględnia ocenę trudności widzenia i słyszenia oraz ich znaczenie dla rehabilitacji. W opisie dydaktycznym odróżnij zgłoszoną trudność, zaobserwowaną barierę w dostępie do zadania i ustalony wynik badania danej funkcji. Odnotuj, co było widoczne lub słyszalne według dostępnych danych, jakie pomoce były w użyciu oraz czy zmienił się sposób prezentacji instrukcji. Odpowiedź uzyskana po zmianie warunków może wyjaśnić udział w zadaniu, ale nie rozstrzyga sama o przyczynie trudności ani nie przywraca automatycznie porównywalności ze standardem testu.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| ZSW1 | W hałaśliwym pomieszczeniu osoba nie powtarza instrukcji ustnej; nie ustalono, czy ją usłyszała. | Opisz warunki i ograniczenie interpretacji. Nie zapisuj wyniku jako deficytu pamięci lub uwagi. |
+| ZSW2 | Osoba potrafi wykonać czynność po przeczytaniu instrukcji, ale nie odpowiedziała na jej wersję ustną. | Odnotuj kanał i sposób wykonania osobno. Nie orzekaj z tego pojedynczego porównania, jaki jest stan słuchu. |
+| ZSW3 | Materiał zawiera drobny tekst, a osoba zgłasza, że nie może go odczytać bez zwykle używanej pomocy. | Zapisz zgłoszoną barierę, odróżnij ją od ustalonego wyniku oceny wzroku i nie porównuj zmienionej próby z normą bez podstawy. |
+| ZSW4 | W zadaniu z przedmiotami osoba dobrze powtarza polecenie, ale nie może rozróżnić oznaczeń; nie określono powodu. | Zapisz wykonanie czynności i dostępność oznaczeń jako osobne dane. Pozostaw przyczynę otwartą. |
+
+**Ćwiczenie:** [karta ZSW (CSV)](materialy/16_3_karta_zsw.csv). Przypisz każdej obserwacji warunki i granicę wniosku. Materiał nie stanowi rozpoznania ani indywidualnego zalecenia.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252; 2025. [Zalecenie 1.8.17](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=25). Odczyt 10 XII 2026. Wytyczne brytyjskie nie określają uprawnień w Polsce.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
