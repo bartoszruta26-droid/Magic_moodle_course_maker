@@ -603,6 +603,28 @@ W zapisie rozdziel trzy informacje: **co osoba chce robić**, **w czym jest mocn
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Punkty 1.9.9–1.9.12, For education, training and work](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=28). Odczyt: 10 XII 2026.
 
 
+<a id="utrzymanie-funkcji-a-brak-oceny"></a>
+
+### 2.2.33. Utrzymanie funkcjonowania jest celem, a nie brakiem zmiany w teście
+
+W rehabilitacji przewlekłych zaburzeń neurologicznych wspólnie uzgodniony cel może dotyczyć poprawy, utrzymania funkcjonowania lub ograniczenia jego pogarszania. NICE NG252 wiąże cel z tym, co jest ważne dla osoby, a nie z samą punktacją poznawczą. Przed oceną uzgodnij czynność, warunki i zakres wsparcia, a także to, co ma stanowić dowód w określonym czasie. O zmianach i niepewności rozmawiaj oddzielnie od formalnego wyniku testu.
+
+**Ćwiczenie:** odróżnij wynik obserwacji od wniosku przyczynowego. Utrzymanie udziału w opisanym zadaniu nie dowodzi automatycznie spowolnienia pogarszania się choroby, a niezmieniony wynik przesiewu nie oznacza, że osoba utrzymała wszystkie ważne czynności.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| UFC1 | Celem jest utrzymać samodzielny wybór posiłku z tym samym menu obrazkowym. Przy dwóch uzgodnionych okazjach osoba dokonuje wyboru z takim samym wsparciem. | Zapisz utrzymanie udziału w obserwowanych sytuacjach. Nie przypisuj efektu terapii na podstawie dwóch okazji. |
+| UFC2 | Wynik przesiewu pozostaje ten sam, lecz osoba częściej rozpoczyna rozmowę w wybranej grupie. To był jej cel. | Osobno zapisz zmianę udziału i stabilny wynik testu. Jeden nie znosi drugiego. |
+| UFC3 | W obu wizytach osoba samodzielnie wybiera pozycję z menu. W drugiej wizycie wcześniej uporządkowano ekran i usunięto hałas. | Opisz wykonanie w nowych warunkach. Nie nazywaj go utrzymaniem zdolności w niezmienionych warunkach. |
+| UFC4 | Nie odbyła się druga obserwacja przy uzgodnionym zadaniu; w dokumentacji nie ma innego odpowiedniego zapisu. | Oznacz brak podstaw do oceny utrzymania. Nie uzupełniaj pustego pola wynikiem z pierwszej wizyty. |
+| UFC5 | W notatce wpisano «spowolniono pogorszenie» po jednym porównaniu przed i po, bez wiarygodnego przebiegu odniesienia. | Opisz to, co zmierzono. Z dwóch punktów nie wynika, że bez wsparcia pogorszenie byłoby szybsze. |
+| UFC6 | Utrzymano udział w spotkaniu, ale osoba prosi o krótsze spotkania, bo obecna forma jest zbyt męcząca. | Zachowaj obserwację udziału i zapisz zastrzeżenie osoby. Wróć do wspólnego ustalania celu zamiast ogłaszać pełny sukces. |
+
+[Karty UFC (CSV)](materialy/16_3_karta_utrzymania_funkcji.csv). Dopisz do każdej karty jedno pole, które pozwoli kolejnemu obserwatorowi rozpoznać, czy porównywane warunki były zgodne. To fikcyjny warsztat dokumentacyjny, nie indywidualny plan rehabilitacji ani polska procedura.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Punkty 1.9.4–1.9.5](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=27). Odczyt: 10 XII 2026.
+
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
