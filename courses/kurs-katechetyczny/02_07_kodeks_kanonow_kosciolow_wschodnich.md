@@ -1690,6 +1690,36 @@ Kan. 720 §2 opisuje dwa przypadki absolucji ogólnej bez uprzedniej indywidualn
 
 **Ćwiczenie:** [karty WDA (CSV)](assets/02_07_karta_wiezi_duchowej_i_adopcji.csv). Odczyt łacińskiego źródła: 10 XII 2026 czasu polskiego. Parafraza dydaktyczna, nie urzędowy przekład ani rozstrzygnięcie.
 
+<a id="cceo-malzenstwo-mieszane-zezwolenie"></a>
+
+### 5.99. Małżeństwo mieszane: ustalenie chrztu i zezwolenie
+
+Kan. 813 dotyczy dwojga ochrzczonych, spośród których jedna osoba jest katolikiem, a druga nie. Wymaga uprzedniego zezwolenia właściwej władzy. Zgodnie z kan. 814 może go udzielić hierarcha miejsca dla słusznej przyczyny po spełnieniu określonych warunków. Nie zastępuj tego zezwolenia dyspensą od przeszkody różnicy religii z kan. 803 i nie rozstrzygaj na podstawie samego braku zezwolenia o ważności. Jeśli chrzest pozostaje nieustalony, najpierw ustal stan faktyczny w ramach badania przedślubnego.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| MZZ1 | W przykładzie potwierdzono chrzest obojga; tylko jedna osoba jest katolikiem. | Rozpoznaj zakres kan. 813 i sprawdź uprzednie zezwolenie; nie stosuj automatycznie kan. 803. |
+| MZZ2 | Nie wiadomo, czy druga osoba przyjęła chrzest. | Nie zakładaj ani chrztu, ani jego braku; oddziel ustalenie faktu od wyboru właściwego trybu. |
+| MZZ3 | W fikcyjnym przykładzie ustalono, że druga osoba nie jest ochrzczona. | Oceń kan. 803; zezwolenie z kan. 813 nie zastępuje postępowania dotyczącego przeszkody. |
+| MZZ4 | Jest wpis o ukończeniu przygotowania, brak potwierdzenia zezwolenia. | Przygotowanie nie jest zezwoleniem. Ustal decyzję właściwej władzy; nie wydawaj orzeczenia o ważności. |
+
+**Ćwiczenie:** [karty MZZ (CSV)](assets/02_07_karta_malzenstwa_mieszanego.csv). Źródło: [CCEO, kan. 813–814 oraz 803](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt 10 XII 2026. Parafraza dydaktyczna; nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
+<a id="cceo-malzenstwo-mieszane-przyrzeczenie"></a>
+
+### 5.100. Przyrzeczenie, poinformowanie i dalsza pomoc duszpasterska
+
+Kan. 814 rozróżnia trzy warunki: strona katolicka deklaruje gotowość usunięcia zagrożeń dla wiary i szczerze przyrzeka zrobić wszystko, co w jej mocy, by dzieci zostały ochrzczone i wychowane w Kościele katolickim; drugą stronę należy w porę poinformować, aby znała to przyrzeczenie i obowiązek; obie strony mają otrzymać pouczenie o celach i istotnych przymiotach małżeństwa, których żadna nie może wykluczać. Przyrzeczenie nie jest gwarancją wyniku ani analogicznym zobowiązaniem drugiej strony. Kan. 815 pozostawia prawu partykularnemu danej wspólnoty sui iuris określenie formy oraz sposobu wykazania czynności na forum zewnętrznym i poinformowania drugiej strony. Kan. 816 dotyczy pomocy duchowej i wspierania jedności rodziny po zawarciu małżeństwa.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| PDP1 | Fikcyjna karta wymaga identycznego przyrzeczenia od obu osób. | Przyrzeczenie składa strona katolicka. Drugą stronę należy w porę poinformować; nie podstawiaj przymusowego przyrzeczenia. |
+| PDP2 | Pouczenie przekazano tylko osobie katolickiej, ponieważ druga zna już treść przyrzeczenia. | Poinformowanie o przyrzeczeniu nie zastępuje odrębnego pouczenia obojga o małżeństwie. |
+| PDP3 | Prowadzący uznał, że formularz z innej wspólnoty musi obowiązywać wszędzie. | Sprawdź właściwe prawo partykularne; wymagane czynności i sposób ich dokumentowania to różne kwestie. |
+| PDP4 | Po ślubie małżonkowie pytają o pomoc w rozmowie o praktykach rodzinnych. | Kan. 816 wskazuje na dalsze wsparcie duchowe i pomoc w budowaniu wspólnoty rodzinnej. |
+
+**Ćwiczenie:** [karty PDP (CSV)](assets/02_07_karta_przyrzeczenia_i_pomocy.csv). Źródło: [CCEO, kan. 814–816](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt 10 XII 2026. Parafraza dydaktyczna; nie urzędowy przekład ani rozstrzygnięcie sprawy.
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.
