@@ -2650,3 +2650,45 @@ def test_invalid_unicode_in_source_name_or_body_is_reported_before_write(tmp_pat
     assert not validate_course(valid).errors
     snapshot = export_course_json(valid, dest).read_text(encoding="utf-8")
     assert '"Żółć.md": "Treść 🍀"' in snapshot
+
+
+def test_invalid_display_text_is_reported_by_validation_and_manifest(tmp_path):
+    from dataclasses import replace
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path / "course")
+    dest = tmp_path / "manifest.json"
+    baseline = export_course_json(course, dest).read_bytes()
+    section = course.sections[0]
+    activity = section.activities[0]
+    bad = chr(0xD800)
+    probes = [
+        (replace(course, **{field: bad}), "COURSE_TEXT_ENCODING_INVALID", field)
+        for field in ("full_name", "short_name", "description")
+    ] + [
+        (replace(course, sections=(replace(section, **{field: bad}),)),
+         "SECTION_TEXT_ENCODING_INVALID", field)
+        for field in ("name", "summary_markdown")
+    ] + [
+        (replace(course, sections=(replace(section, activities=(replace(activity, name=bad),)),)),
+         "ACTIVITY_TEXT_ENCODING_INVALID", "name")
+    ]
+    for candidate, code, field in probes:
+        issue, = validate_course(candidate).errors
+        assert issue.code == code and field in issue.message and "UTF-8" in issue.message
+        with pytest.raises(ValueError, match="UTF-8") as exc:
+            course_manifest(candidate)
+        assert field in str(exc.value) and bad not in str(exc.value)
+        with pytest.raises(ValueError, match="UTF-8"):
+            export_course_json(candidate, dest)
+        assert dest.read_bytes() == baseline
+
+    valid = replace(course, full_name="Żółć 🍀", sections=(replace(
+        section, summary_markdown="Ćwiczenie 🍀", activities=(replace(activity, name="Łódź 🍀"),),
+    ),))
+    assert not validate_course(valid).errors
+    snapshot = json.loads(export_course_json(valid, dest).read_text(encoding="utf-8"))
+    assert snapshot["course"]["full_name"] == "Żółć 🍀"
+    assert snapshot["sections"][0]["summary_markdown"] == "Ćwiczenie 🍀"
+    assert snapshot["sections"][0]["activities"][0]["name"] == "Łódź 🍀"

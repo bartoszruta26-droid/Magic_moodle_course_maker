@@ -12,7 +12,7 @@ from .activity_urls import resolve_activity_url
 from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_source_id
 from .gift import LEGACY_MED10_COURSE
 from .glossary_options import glossary_issue
-from .manifest_values import manifest_json_value
+from .manifest_values import manifest_json_value, manifest_text_is_utf8
 from .models import Activity, Course, Section
 from .quiz_options import EMPTY, INVALID, quiz_bank_issue
 from .visibility import has_invalid_explicit_visibility, valid_visibility_flag
@@ -58,10 +58,16 @@ def validate_course(course: Course) -> ValidationReport:
         if not isinstance(value, str) or not value.strip():
             report.add("error", "COURSE_NAME_INVALID", root / "course.yaml",
                        f"Pole {field} kursu musi być niepustym tekstem.")
+        elif not manifest_text_is_utf8(value):
+            report.add("error", "COURSE_TEXT_ENCODING_INVALID", root / "course.yaml",
+                       f"Pole {field} kursu musi dać się zapisać jako UTF-8.")
 
     if not isinstance(course.description, str):
         report.add("error", "COURSE_DESCRIPTION_INVALID", root / "course.yaml",
                    "Opis kursu musi być tekstem.")
+    elif not manifest_text_is_utf8(course.description):
+        report.add("error", "COURSE_TEXT_ENCODING_INVALID", root / "course.yaml",
+                   "Pole description kursu musi dać się zapisać jako UTF-8.")
 
     metadata = course.metadata
     if not isinstance(metadata, dict):
@@ -112,6 +118,9 @@ def validate_course(course: Course) -> ValidationReport:
         if section.summary_markdown is not None and not isinstance(section.summary_markdown, str):
             report.add("error", "SECTION_SUMMARY_INVALID", section_root / "section.md",
                        "Wczytane podsumowanie sekcji musi być tekstem.")
+        elif section.summary_markdown is not None and not manifest_text_is_utf8(section.summary_markdown):
+            report.add("error", "SECTION_TEXT_ENCODING_INVALID", section_root / "section.md",
+                       "Pole summary_markdown sekcji musi dać się zapisać jako UTF-8.")
         if section.visible is not None and not valid_visibility_flag(section.visible, allow_boolean=False):
             report.add("error", "SECTION_VISIBILITY_INVALID", config,
                        "Znormalizowane pole visible sekcji musi mieć wartość 0 albo 1.")
@@ -126,6 +135,9 @@ def validate_course(course: Course) -> ValidationReport:
         if not isinstance(section.name, str) or not section.name.strip():
             report.add("error", "SECTION_NAME_INVALID", config,
                        "Nazwa sekcji musi być niepustym tekstem.")
+        elif not manifest_text_is_utf8(section.name):
+            report.add("error", "SECTION_TEXT_ENCODING_INVALID", config,
+                       "Pole name sekcji musi dać się zapisać jako UTF-8.")
 
         summary = section.path / "section.md"
         if not summary.is_file():
@@ -154,6 +166,9 @@ def validate_course(course: Course) -> ValidationReport:
             if not isinstance(activity.name, str) or not activity.name.strip():
                 report.add("error", "ACTIVITY_NAME_INVALID", config,
                            f"Nazwa aktywności {activity.ref!r} musi być niepustym tekstem.")
+            elif not manifest_text_is_utf8(activity.name):
+                report.add("error", "ACTIVITY_TEXT_ENCODING_INVALID", config,
+                           "Pole name aktywności musi dać się zapisać jako UTF-8.")
             map_issue = activity_map_issue(activity)
             if map_issue is not None:
                 code, message = map_issue

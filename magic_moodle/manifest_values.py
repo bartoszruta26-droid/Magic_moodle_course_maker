@@ -15,6 +15,15 @@ def manifest_json_value(value: Any) -> Any:
         raise ValueError("Struktura manifestu JSON jest zbyt głęboka.") from error
 
 
+def manifest_text_is_utf8(value: str) -> bool:
+    """Check that the original text can be written without substitutions."""
+    try:
+        value.encode("utf-8")
+    except UnicodeEncodeError:
+        return False
+    return True
+
+
 def _utf8_text(value: str) -> str:
     try:
         value.encode("utf-8")

@@ -17,7 +17,7 @@ from .book_options import MAX_BOOK_CHAPTERS, is_book_numbering, normalized_book_
 from .gift import LEGACY_MED10_COURSE
 from .io_utils import atomic_write_text
 from .glossary_options import glossary_issue
-from .manifest_values import manifest_json_value
+from .manifest_values import manifest_json_value, manifest_text_is_utf8
 from .models import Activity, Course, Section
 from .quiz_options import EMPTY, INVALID, quiz_bank_issue
 from .visibility import has_invalid_explicit_visibility, valid_visibility_flag
@@ -160,8 +160,12 @@ def course_manifest(course: Course) -> dict[str, Any]:
         value = getattr(course, field)
         if not isinstance(value, str) or not value.strip():
             raise ValueError(f"course.{field} musi być niepustym tekstem.")
+        if not manifest_text_is_utf8(value):
+            raise ValueError(f"course.{field}: tekst musi dać się zapisać jako UTF-8.")
     if not isinstance(course.description, str):
         raise ValueError("course.description musi być tekstem.")
+    if not manifest_text_is_utf8(course.description):
+        raise ValueError("course.description: tekst musi dać się zapisać jako UTF-8.")
     if not isinstance(course.sections, (list, tuple)):
         raise ValueError("course.sections musi być listą sekcji.")
     section_ids: set[str] = set()
@@ -175,6 +179,8 @@ def course_manifest(course: Course) -> dict[str, Any]:
         section_ids.add(section.id)
         if not isinstance(section.name, str) or not section.name.strip():
             raise ValueError(f"Sekcja {section.id!r}: pole 'name' musi być niepustym tekstem.")
+        if not manifest_text_is_utf8(section.name):
+            raise ValueError(f"sections[{section_index}].name: tekst musi dać się zapisać jako UTF-8.")
         if not isinstance(section.activities, (list, tuple)):
             raise ValueError(f"Sekcja {section.id!r}: pole 'activities' musi być listą aktywności.")
         activity_keys: set[tuple[str, str]] = set()
@@ -194,8 +200,17 @@ def course_manifest(course: Course) -> dict[str, Any]:
                 raise ValueError(
                     f"Aktywność {activity.ref!r} w sekcji {section.id!r}: pole 'name' musi być niepustym tekstem."
                 )
+            if not manifest_text_is_utf8(activity.name):
+                raise ValueError(
+                    f"sections[{section_index}].activities[{activity_index}].name: "
+                    "tekst musi dać się zapisać jako UTF-8."
+                )
         if section.summary_markdown is not None and not isinstance(section.summary_markdown, str):
             raise ValueError(f"Sekcja {section.id!r}: pole 'summary_markdown' musi być tekstem.")
+        if section.summary_markdown is not None and not manifest_text_is_utf8(section.summary_markdown):
+            raise ValueError(
+                f"sections[{section_index}].summary_markdown: tekst musi dać się zapisać jako UTF-8."
+            )
         visible = section.visible
         if visible is not None and not valid_visibility_flag(visible, allow_boolean=False):
             raise ValueError(f"Sekcja {section.id!r}: pole 'visible' musi mieć wartość 0 albo 1.")
