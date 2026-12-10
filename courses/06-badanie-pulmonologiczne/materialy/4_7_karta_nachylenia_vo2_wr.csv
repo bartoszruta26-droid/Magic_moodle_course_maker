@@ -1,0 +1,7 @@
+"Karta","Moc WR (W)","Pobór V̇O₂ (mL/min)","P1→P2","P2→P3","P1→P3","Odczyt"
+"NSW1","20 / 40 / 60","600 / 800 / 1000","10","10","10","W obu oknach pobór tlenu narasta w takim samym tempie na wat."
+"NSW2","20 / 40 / 60","600 / 920 / 1000","16","4","10","Punkty skrajne są takie jak w NSW1, ale przyrost w końcowym oknie jest mniejszy. Sprawdź przebieg i jakość sygnału."
+"NSW3","20 / 30 / 60","600 / 700 / 1000","10","10","10","Większy drugi przyrost poboru tlenu odpowiada większemu przyrostowi mocy. Nachylenia są jednakowe."
+"NSW4","20 / 40 / 60","600 / — / 1000","—","—","10","Można policzyć przyrost między skrajnymi punktami. Bez punktu pośredniego nie da się porównać okien."
+"NSW5","20 / 40 / 40","600 / 800 / 850","10","—","12,5","W drugim oknie moc się nie zmieniła. Nie dziel przez zero i nie opisuj tego okna jako końca narastania mocy."
+"NSW6","20 / 40 / 60","600 / 800 / 810","10","0,5","5,25","Jeżeli ostatnia wartość ma niepotwierdzoną jakość, wyliczone z niej nachylenie jest tylko przykładem rachunku, nie potwierdzeniem spłaszczenia."
