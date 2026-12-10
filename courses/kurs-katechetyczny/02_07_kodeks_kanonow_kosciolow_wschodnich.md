@@ -1773,6 +1773,42 @@ Kan. 821 odróżnia zwykłą rozbieżność informacji od sytuacji, w której kt
 
 **Źródło:** [CCEO, kan. 821](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt tekstu łacińskiego 10 XII 2026; parafraza dydaktyczna.
 
+<a id="cceo-blad-a-wola"></a>
+
+### 5.104. Błąd dotyczący małżeństwa a treść woli
+
+Kan. 822 dotyczy błędu co do jedności małżeństwa, jego nierozerwalności albo godności sakramentalnej. Błąd w tych sprawach nie narusza zgody, o ile nie determinuje woli. Dlatego nie wystarczy stwierdzić, że dana osoba miała błędne przekonanie: trzeba jeszcze odróżnić, co uważała za prawdziwe, od tego, jakie małżeństwo rzeczywiście zamierzała zawrzeć. Samo wskazanie możliwego związku wymaga dalszego sprawdzenia, nie rozstrzyga ważności.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| BCW1 | Osoba błędnie opisuje nierozerwalność, lecz notatka nie mówi, jaki związek chciała zawrzeć. | Zapisz, którego pojęcia dotyczy błąd. Brak danych, czy kształtował on wolę wyrażoną w zgodzie. |
+| BCW2 | Fikcyjna relacja opisuje rozbieżne poglądy na sakramentalność i jednocześnie wskazuje, że osoba nie czyniła z tego warunku swojego wyboru. | Pogląd i wybór odnotuj osobno. Sam opis błędu nie wystarcza do przypisania mu wpływu na zgodę. |
+| BCW3 | Wypowiedź sprzed obrzędu wskazuje, że osoba zamierzała zawrzeć wyłącznie małżeństwo pojmowane jako związek z założenia rozwiązywalny. | Wskaż pytanie o treść woli, a nie tylko wiedzę. Pojedynczy cytat w ćwiczeniu nie zastępuje ustaleń właściwego organu. |
+| BCW4 | Po latach strony inaczej wyjaśniają swoje przekonania o jedności małżeństwa. | Oddziel późniejsze stanowiska od tego, co wiadomo o chwili wyrażenia zgody. Zachowaj źródło i czas każdej relacji. |
+
+**Ćwiczenie:** [karty BCW (CSV)](assets/02_07_karta_bledu_i_woli.csv). Wskaż osobno opis przekonania, dane odnoszące się do chwili zgody i informację, której brakuje. Przypadki są fikcyjne i nie służą ocenie ważności rzeczywistego małżeństwa.
+
+**Źródło:** [CCEO, kan. 822](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt tekstu łacińskiego 10 XII 2026; parafraza dydaktyczna.
+
+
+<a id="cceo-opinia-niewaznosc-a-zgoda"></a>
+
+### 5.105. Opinia o nieważności nie zastępuje ustalenia woli
+
+Kan. 823 mówi, że wiedza lub opinia o nieważności małżeństwa niekoniecznie wyklucza zgodę małżeńską. W ćwiczeniu rozróżnij przekonanie o ważności, rzeczywisty akt zgody oraz inne przesłanki ważności. Nie wyprowadzaj z tego kanonu wniosku, że zgoda zawsze istniała, że nie było przeszkody albo że małżeństwo stało się ważne mimo innych braków.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| ONZ1 | Fikcyjna osoba uważała, że obrzęd może być nieskuteczny; nie opisano jej zamiaru. | Odnotuj opinię i brak danych o zamiarze. Nie traktuj jej jako dowodu wykluczenia zgody. |
+| ONZ2 | W fikcyjnym opisie osoba zna fakt wskazywany jako przeszkoda, a osobno deklaruje wolę zawarcia małżeństwa. | Dwa twierdzenia mogą współistnieć. Ocena przeszkody i ocena zgody pozostają odrębne. |
+| ONZ3 | Dopiero po uroczystości ktoś przekazuje jednej stronie opinię o nieważności. | Nie przenoś późniejszej informacji do chwili zgody. Odnotuj, kiedy i od kogo ją uzyskano. |
+| ONZ4 | Oprócz opinii o nieskuteczności fikcyjny zapis zawiera odrębny opis niechęci do wyrażenia zgody. | Zaznacz, że druga informacja wymaga osobnego sprawdzenia. Ani opinia, ani pojedynczy opis nie rozstrzygają rzeczywistej sprawy. |
+
+**Ćwiczenie:** [karty ONZ (CSV)](assets/02_07_karta_opinii_i_zgody.csv). Wskaż osobno opis przekonania, dane odnoszące się do chwili zgody i informację, której brakuje. Przypadki są fikcyjne i nie służą ocenie ważności rzeczywistego małżeństwa.
+
+**Źródło:** [CCEO, kan. 823](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [7]. Odczyt tekstu łacińskiego 10 XII 2026; parafraza dydaktyczna.
+
+
 ## 6. Źródła i dalsza praca
 
 1. Ioannes Paulus II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). 18 X 1990. Kan. 1, 27, 28 §1, 36–41, 106, 126, 152 i 296 §2 (ostatni sprawdzono 8 XII 2026). Dla 106 i 126 por. nowelizacja [9]. Tekst łaciński w serwisie Stolicy Apostolskiej, odczyt 4 XII 2026. Parafrazy polskie w lekcji są opracowaniem dydaktycznym, nie urzędowym przekładem.

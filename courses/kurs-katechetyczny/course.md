@@ -173,6 +173,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Warsztat 5.101: Zgoda małżeńska jest aktem woli, a nie wpisem w dokumentacji](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-zgoda-osoby-a-potwierdzenie) · [Karty ZOP (CSV)](assets/02_07_karta_zgody_malzenskiej.csv).
 - [Warsztat 5.102: Błąd co do osoby a błąd co do jej cechy](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-blad-osoba-a-cecha) · [Karty BOC (CSV)](assets/02_07_karta_bledu_co_do_osoby.csv).
 - [Warsztat 5.103: Podstęp w celu uzyskania zgody a późniejsze odkrycie rozbieżności](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-podstep-do-uzyskania-zgody) · [Karty PZG (CSV)](assets/02_07_karta_podstepu_i_zgody.csv).
+- [Warsztat 5.104: Błąd dotyczący małżeństwa a treść woli](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-blad-a-wola) · [Karty BCW (CSV)](assets/02_07_karta_bledu_i_woli.csv).
+- [Warsztat 5.105: Opinia o nieważności nie zastępuje ustalenia woli](02_07_kodeks_kanonow_kosciolow_wschodnich.md#cceo-opinia-niewaznosc-a-zgoda) · [Karty ONZ (CSV)](assets/02_07_karta_opinii_i_zgody.csv).
 - [Warsztat 5.37: role w Boskiej Liturgii](02_07_kodeks_kanonow_kosciolow_wschodnich.md#celebracja-a-uczestnictwo-w-liturgii) · [Karta ćwiczeń CSV](assets/02_07_karta_rol_w_boskiej_liturgii.csv).
 
 #### 2.8. Encykliki, adhortacje i listy apostolskie Jana Pawła II
