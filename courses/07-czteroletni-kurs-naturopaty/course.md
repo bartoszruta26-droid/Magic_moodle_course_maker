@@ -189,6 +189,7 @@
 - [Czas utracony przy zdarzeniach konkurujących](1_7_medycyna_oparta_na_dowodach_naukowych.md#rmtl-zdarzenia-konkurujace) · [Karta RZK (CSV)](media/1_7_karta_rmtl_zdarzenia_konkurujace.csv).
 - [Skumulowana częstość a dopełnienie Kaplana–Meiera](1_7_medycyna_oparta_na_dowodach_naukowych.md#cif-a-dopelnienie-kaplana-meiera) · [Karty CKM (CSV)](media/1_7_karta_cif_i_km.csv).
 - [CIF przy niepełnej obserwacji](1_7_medycyna_oparta_na_dowodach_naukowych.md#cif-przy-niepelnej-obserwacji) · [Karty CNO (CSV)](media/1_7_karta_cif_i_cenzorowania.csv).
+- [Zbiór ryzyka a skumulowana częstość zdarzenia](1_7_medycyna_oparta_na_dowodach_naukowych.md#ryzyko-warunkowe-a-zdarzenie-konkurujace) · [Karty WZK (CSV)](media/1_7_karta_zbioru_ryzyka_i_cif.csv).
 - **1.8.** Medycyna oparta na doświadczeniu klinicznym — [50 podrozdziałów, recenzja otwarta](1_8_medycyna_oparta_na_doswiadczeniu_klinicznym.md)
 - **1.9.** Medycyna spersonalizowana — [50 podrozdziałów, pogłębienie i recenzja otwarte](1_9_medycyna_spersonalizowana.md)
 - **1.10.** Medycyna holistyczna — [50 podrozdziałów, 9. przebieg redakcyjny obejmuje audyt; recenzja kliniczna otwarta](1_10_medycyna_holistyczna.md)

@@ -2255,6 +2255,28 @@ W każdym fikcyjnym przykładzie obserwację zaczyna pięć osób, a horyzont wy
 **Źródło:** Allignol A, Beyersmann J, Schmoor C. Statistical issues in the analysis of adverse events in time-to-event data. Pharm Stat. 2016;15(4):297–305. [doi:10.1002/pst.1739, rycina 2](https://www.uni-ulm.de/fileadmin/website_uni_ulm/mawi.inst.105/News/Allignol_et_al-2016-Pharmaceutical_Statistics.pdf#page=4). Odczyt: 10 XII 2026.
 
 
+<a id="ryzyko-warunkowe-a-zdarzenie-konkurujace"></a>
+
+### 1.7.49.63. Ten sam odsetek warunkowy, inne ryzyko w grupie wyjściowej
+
+**Cel:** rozdziel pytanie „jaki odsetek osób wciąż zagrożonych ma zdarzenie w tym kroku?” od pytania „jaki odsetek całej grupy miał to zdarzenie do wspólnej daty?”. Zdarzenie konkurujące Z2 wyklucza późniejszy zapis Z1 jako pierwszego zdarzenia. Wcześniejsze Z2 może zmienić liczebność zbioru ryzyka, nawet gdy odsetek Z1 wśród osób pozostających w tym zbiorze jest taki sam.
+
+W każdym fikcyjnym przebiegu jest **6 osób na początku i pełna obserwacja**. W pierwszym kroku zapisujemy tylko Z2, w drugim tylko Z1. Nie ma utraty obserwacji ani wcześniejszych Z1. Odsetek warunkowy obliczamy wśród osób bez obu zdarzeń na początku drugiego kroku. Skumulowana częstość Z1 (CIF) do końca drugiego kroku odnosi się do wszystkich sześciu osób. Można ją tu policzyć również jako udział osób pozostających bez zdarzenia po pierwszym kroku pomnożony przez odsetek warunkowy Z1 w kroku drugim. To model dyskretny, nie obliczenie ciągłego hazardu ani ilorazu hazardów.
+
+| Karta | Z2 w pierwszym kroku | W zbiorze ryzyka przed drugim krokiem | Z1 w drugim kroku | Odsetek warunkowy Z1 | CIF Z1 |
+| --- | --- | --- | --- | --- | --- |
+| WZK1 | 0 | 6 | 3 | 3/6 | 3/6 |
+| WZK2 | 2 | 4 | 2 | 2/4 | 2/6 |
+| WZK3 | 0 | 6 | 2 | 2/6 | 2/6 |
+| WZK4 | 3 | 3 | 1 | 1/3 | 1/6 |
+| WZK5 | 2 | 4 | 2 | 2/4 | 2/6 |
+| WZK6 | 4 | 2 | 1 | 1/2 | 1/6 |
+
+**Ćwiczenie:** [karty WZK (CSV)](media/1_7_karta_zbioru_ryzyka_i_cif.csv). Porównaj WZK1 i WZK2, następnie WZK3 i WZK4 oraz WZK5 i WZK6. W każdej parze wskaż, który mianownik zmienia się z powodu zdarzenia konkurującego, a który pozostaje stały. Niższa obserwowana CIF Z1 to nadal informacja o ryzyku populacyjnym w opisanych warunkach, ale sama nie dowodzi korzystnego działania na Z1 ani ogólnej korzyści. Spróbuj podać oba wyniki Z1 i Z2, zanim sformułujesz porównanie. Ćwiczenie nie dotyczy skuteczności ani bezpieczeństwa konkretnego preparatu.
+
+**Źródło:** Troendle JF, Leifer ES, Kunz L. Dealing with competing risks in clinical trials: How to choose the primary efficacy analysis? Stat Med. 2018. [doi:10.1002/sim.7800, sekcja 3.1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7371251/). Odczyt: 10 XII 2026.
+
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
