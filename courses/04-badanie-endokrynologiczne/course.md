@@ -479,6 +479,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Potwierdzenie uACR a przewlekłość](4_3_diagnostyka_metaboliczna.md#uacr-potwierdzenie-a-przewleklosc) · [Karta ćwiczeń CSV](materialy/4_3_karta_potwierdzenia_uacr.csv)
 - [Co może zmienić marker bez odpowiadającej zmiany filtracji?](4_3_diagnostyka_metaboliczna.md#egfr-czynniki-pozanerkowe) · [Karty ECP (CSV)](materialy/4_3_karta_egfr_czynniki_pozanerkowe.csv)
 - [Rozbieżność eGFR nie jest średnią dwóch pomiarów](4_3_diagnostyka_metaboliczna.md#egfr-rozbieznosc-a-rownanie) · [Karty ERR (CSV)](materialy/4_3_karta_egfr_rozbieznosc.csv)
+- [Kategoria eGFR, marker uszkodzenia i dowód czasu](4_3_diagnostyka_metaboliczna.md#gfr-kategoria-a-kryteria-pchn) · [Karty GKP (CSV)](materialy/4_3_karta_GFR_a_kryteria_PChN.csv)
 - Hemoglobina glikowana (HbA1c)
 - Fruktozamina i albumina glikowana
 - Profil lipidowy: cholesterol całkowity, LDL-C, HDL-C i triglicerydy · [Karta metody LDL-C (CSV)](materialy/4_3_karta_metody_ldlc.csv)

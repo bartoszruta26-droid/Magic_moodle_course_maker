@@ -864,7 +864,26 @@ eGFR jest podawany zwykle w ml/min/1,73 m². Należy pamiętać, że:
 | G4 | 15–29 | Znacznie obniżona |
 | G5 | <15 | Niewydolność nerek |
 
-Kategorie G1 i G2 same w sobie nie rozpoznają przewlekłej choroby nerek. Konieczne są inne markery uszkodzenia nerek lub dowód przewlekłości zgodnie z kryteriami. Rozpoznanie przewlekłej choroby nerek wymaga nieprawidłowości utrzymujących się co najmniej 3 miesiące albo innych wiarygodnych dowodów przewlekłego uszkodzenia.
+Kategorie G1 i G2 **nie wystarczą do rozpoznania PChN**, nawet jeśli podobne eGFR udokumentowano wielokrotnie. Dla tej ścieżki trzeba wykazać marker uszkodzenia nerek i jego przewlekłość. Odrębną ścieżką jest utrzymywanie się GFR poniżej 60 ml/min/1,73 m². W obu przypadkach nieprawidłowość powinna trwać co najmniej trzy miesiące. Wcześniejsze wyniki, obraz przewlekłych zmian strukturalnych i inne wiarygodne dowody mogą dokumentować czas; pojedynczego nieprawidłowego wyniku nie należy automatycznie uznawać za przewlekły.
+
+<a id="gfr-kategoria-a-kryteria-pchn"></a>
+
+#### 7.3.1. Kategoria eGFR, marker uszkodzenia i dowód czasu to trzy osobne informacje
+
+W każdym przypadku zaznacz osobno: zakres eGFR, potwierdzony marker (albo brak dowodu na marker) i dowód przewlekłości. Jeżeli jeden element jest nieznany, nazwij brak zamiast dopowiadać dane. Przykłady uczą odczytywania dokumentacji, nie stanowią rozpoznania osób ani wskazań leczniczych.
+
+| Karta | Fikcyjna dokumentacja | Co potwierdza i czego nie potwierdza |
+| --- | --- | --- |
+| GKP1 | eGFR 96 i 94 w odstępie czterech miesięcy; w karcie brak wykazanych markerów uszkodzenia. | Dwa wyniki G1 nie spełniają kryteriów PChN same przez się; czas obserwacji nie zastępuje markera. |
+| GKP2 | eGFR 76 i 78 w odstępie czterech miesięcy; nie udokumentowano markerów uszkodzenia. | Utrzymywanie się G2 nie wystarcza do PChN. Nie wnioskuj też, że nerek na pewno nic nie dotyczy, skoro opis jest niepełny. |
+| GKP3 | eGFR 84; potwierdzona nieprawidłowość strukturalna jest opisana w porównywalnych badaniach obrazowych w odstępie pięciu miesięcy. | G2 nie wyklucza PChN. Rozpoznana nieprawidłowość może być markerem; dawne badanie dostarcza odrębnego dowodu czasu. |
+| GKP4 | eGFR 93; udokumentowano utrzymywanie się przez cztery miesiące nieprawidłowego osadu moczu przypisanego chorobie nerek. | G1 nie wyklucza spełnienia kryterium trwałego markera; filtracja i uszkodzenie to różne informacje. |
+| GKP5 | eGFR 54, pierwszy pomiar wykonany w trakcie ostrej choroby; nie ma wcześniejszej dokumentacji. | Wartość mieści się w przedziale G3a, ale pojedynczy wynik nie ustala przewlekłości ani nie rozstrzyga przyczyny. |
+| GKP6 | eGFR 54 i 56 w stabilnym stanie, odstęp cztery miesiące; nie stwierdzono udokumentowanych markerów uszkodzenia. | Utrwalone GFR poniżej 60 jest odrębnym kryterium. W tym ćwiczeniu nie trzeba dopisywać markera, by wyjaśnić logikę kryteriów. |
+
+**Ćwiczenie:** [karty GKP (CSV)](materialy/4_3_karta_GFR_a_kryteria_PChN.csv).
+
+1. Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117–S314. [Tabele 1–2](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=22) oraz [punkty praktyczne 1.1.3.1–2](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2024-CKD-Guideline.pdf#page=57). Odczyt: 10 XII 2026.
 
 ### 7.4. Cystatyna C
 
