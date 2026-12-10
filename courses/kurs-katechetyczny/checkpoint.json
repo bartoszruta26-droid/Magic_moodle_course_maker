@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "course": "kurs-katechetyczny",
-  "lastUpdatedUtc": "2026-12-09T23:27:47.306Z",
+  "lastUpdatedUtc": "2026-12-10T00:27:59.451Z",
   "branch": "katecheza-0111-0201-20261201",
   "pr": 122,
-  "verifiedContentHead": "06f8683f320295ed18b482e689c42f8a6d37d245",
+  "verifiedContentHead": "ba2183b3af73c493f1422014039554a780be7ff6",
   "run": {
     "mode": "DIRECT_GITHUB",
     "autopilotVersion": null,
@@ -99,7 +99,7 @@
         "videos": 2,
         "state": "draft; workshop distinguishes gaps and canon-law referrals with four cases; CSV and links checked; Moodle and independent review pending"
       },
-      "2.7": "§§5.95–5.96: 8 przypadków w 2 CSV, 2 kotwice HTML, bank 20/60 bez zmian; recenzja i Moodle otwarte.",
+      "2.7": "§§5.97–5.98: 8 przypadków w 2 CSV, 2 kotwice i linki HTML, bank 20/60 bez zmian; recenzja i Moodle otwarte.",
       "2.8": {
         "chars": 76361,
         "beforeSources": 61878,
@@ -134,12 +134,12 @@
     },
     "contentCi": "NOT_OBSERVED",
     "giftValidatedBankScope": "2.7: 20 questions, 60 answer feedback",
-    "startedAtUtc": "2026-12-09T23:26:48.124Z",
-    "deadlineAtUtc": "2026-12-10T00:01:48.124Z",
+    "startedAtUtc": "2026-12-10T00:25:49.779Z",
+    "deadlineAtUtc": "2026-12-10T01:00:49.779Z",
     "mediaMetadataLevel": "catalog metadata only; no playback, captions or reuse confirmed",
     "completedWorkItems": 2,
     "lessonLastVerified": {
-      "2.7": "2026-12-09T23:27:47.306Z"
+      "2.7": "2026-12-10T00:27:59.451Z"
     }
   },
   "next": [
@@ -292,7 +292,8 @@
     "ccbfc3a34d90f4abcea06b5f921e26318d4b1ac9",
     "b96b3b078ff75f67ff9d0cd2d5b5483c45cbf757",
     "22e5d182b57de94bf60e4e4144293cdca2e94172",
-    "06f8683f320295ed18b482e689c42f8a6d37d245"
+    "06f8683f320295ed18b482e689c42f8a6d37d245",
+    "ba2183b3af73c493f1422014039554a780be7ff6"
   ],
   "references": [
     "course.md",
@@ -304,7 +305,7 @@
   "blobs": {
     "courses/kurs-katechetyczny/02_08_encykliki_adhortacje_i_listy_apostolskie_jana_pawla_ii.md": "a7a1f24f647cc9266298092d1a283ca449b8b1ac",
     "courses/kurs-katechetyczny/audit/rejestr_multimediow.md": "90e2a30cf3172b919d7dd9ab468c30340ce1c5a7",
-    "courses/kurs-katechetyczny/course.md": "61a8800e8b6cba4b39358349cf4f7faf0679cc7b",
+    "courses/kurs-katechetyczny/course.md": "ffaeda43dc28b6089ee46a2d8db7967680936865",
     "courses/kurs-katechetyczny/assets/02_08_karta_bloni_1979.csv": "fb12907f063ce7706b31bdb30f0f5f6802174db5",
     "courses/kurs-katechetyczny/02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md": "6f1dbd8433bfee599efd4c79d990d08c4e205df9",
     "courses/kurs-katechetyczny/assets/02_09_karta_decyzji_spolecznej.csv": "ab8cad7edc8c1da64f80032c3ed4e0c0fd8a82e4",
@@ -348,7 +349,7 @@
     "courses/kurs-katechetyczny/assets/02_05_karta_miejsca_liturgii.csv": "efa4f4c4eb2b11a7ac7de88b97993d9f782db30d",
     "courses/kurs-katechetyczny/assets/02_05_karta_prog_chrzest_pojednanie.csv": "6681f6ad034e55cbb11ef8450cc5f87d641f8e85",
     "courses/kurs-katechetyczny/assets/02_05_karta_jednosci_i_rytow.csv": "1dedf360ca9d30ffb335e231b77467683ea83310",
-    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "e526c0c57bde838c9bc70a700cea0701310d9a0c",
+    "courses/kurs-katechetyczny/02_07_kodeks_kanonow_kosciolow_wschodnich.md": "22122f82cc67dc8514225decac3caae1da2c2ed7",
     "courses/kurs-katechetyczny/assets/02_07_karta_wychowania_i_wsparcia.csv": "cdd9e801605be4f106ad0be433cd9dd0d8012a0c",
     "courses/kurs-katechetyczny/assets/02_07_karta_statusu_szkoly.csv": "ddcfb0e4a8369623c4b4cab57ccd89b344bf2549",
     "courses/kurs-katechetyczny/assets/02_07_karta_nadzoru_i_wizytacji.csv": "abb25b826a81b2098f41c75f95554bc4a5a9e4c3",
@@ -429,8 +430,10 @@
     "courses/kurs-katechetyczny/assets/02_07_karta_wiek_waznosc_godziwosc.csv": "468ace28441153011003f9ccd90d1ae5614cd396",
     "courses/kurs-katechetyczny/assets/02_07_karta_nieplodnosc_i_wezel.csv": "82a8e06f17e7d4e1fadca2e3d1b154e86e3b8052",
     "courses/kurs-katechetyczny/assets/02_07_karta_chrzest_i_domniemanie.csv": "5dfb155069387ee59a5c51ce7eccdfb4a80c1580",
-    "courses/kurs-katechetyczny/assets/02_07_karta_swiecenia_slub_wolnosc.csv": "4e438c1f9d76cfe50ce8fdcd982a2c9893b58f3a"
+    "courses/kurs-katechetyczny/assets/02_07_karta_swiecenia_slub_wolnosc.csv": "4e438c1f9d76cfe50ce8fdcd982a2c9893b58f3a",
+    "courses/kurs-katechetyczny/assets/02_07_karta_pokrewienstwa_i_powinowactwa.csv": "d806fcd9542db9e95fbf2c2f363b85249040d010",
+    "courses/kurs-katechetyczny/assets/02_07_karta_wiezi_duchowej_i_adopcji.csv": "3fcc9b15fb466bc2658254c90e2e9e4a1666de33"
   },
-  "operationKey": "KAT-02-07-DRAFT/2026-12-09T23:30:00Z",
+  "operationKey": "KAT-2026-12-10T00:30Z",
   "baseMain": "b480300c092d57b696d8f0c6da53846d277e1c3e"
 }
