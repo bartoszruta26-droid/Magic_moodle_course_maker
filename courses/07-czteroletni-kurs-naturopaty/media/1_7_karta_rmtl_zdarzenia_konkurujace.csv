@@ -1,0 +1,7 @@
+"ID";"Z1: liczba × czas (mies.)";"Z2: liczba × czas (mies.)";"RMTL Z1 (mies.)";"RMTL Z2 (mies.)";"RMTL ogółem (mies.)";"RMST bez obu zdarzeń (mies.)";"Interpretacja"
+"RZK-01";"1 × 6";"1 × 4";"1,5";"2";"3,5";"8,5";"Oba typy wystąpiły u 25% osób, ale Z2 pojawiło się wcześniej i wnosi więcej czasu utraconego."
+"RZK-02";"1 × 4";"1 × 8";"2";"1";"3";"9";"Z1 wnosi 2 mies. na uczestnika. Pozostały miesiąc przypisano Z2."
+"RZK-03";"2 × 8";"1 × 8";"2";"1";"3";"9";"Przy wspólnym momencie zdarzeń rozkład czasu utraconego zależy od liczby zdarzeń każdego typu."
+"RZK-04";"brak";"1 × 0";"0";"3";"3";"9";"Nie zaobserwowano Z1. Cały czas utracony przypada na Z2. Czas 0 oznacza zdarzenie w chwili wejścia, nie brak zdarzenia."
+"RZK-05";"1 × 6";"1 × 12";"1,5";"0";"1,5";"10,5";"Z2 na granicy horyzontu zwiększa częstość do 12. miesiąca, ale nie wnosi czasu utraconego do tej daty."
+"RZK-06";"brak";"brak";"0";"0";"0";"12";"Do 12. miesiąca nikt nie miał zdarzenia. Wynik nie wyklucza zdarzeń później."

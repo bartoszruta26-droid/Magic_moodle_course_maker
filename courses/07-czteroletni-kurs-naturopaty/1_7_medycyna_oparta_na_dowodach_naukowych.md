@@ -2181,6 +2181,32 @@ W modelu z jednym rozpatrywanym zdarzeniem RMST to pole pod krzywą prawdopodobi
 
 **Źródło:** Zhao L, Tian L, Uno H, Solomon SD, Pfeffer MA, Schindler JS, et al. On the restricted mean survival time curve in survival analysis. Biometrics. 2016;72(1):215–221. [doi:10.1111/biom.12384](https://doi.org/10.1111/biom.12384).
 
+<a id="rmtl-zdarzenia-konkurujace"></a>
+
+### 1.7.49.60. Czas utracony przy zdarzeniach konkurujących
+
+**Cel:** rozdziel czas utracony z powodu zdarzenia pierwszego typu od czasu utraconego z powodu dowolnego pierwszego zdarzenia. W tym ćwiczeniu typy Z1 i Z2 są rozłączne: wystąpienie jednego wyklucza przypisanie drugiego jako pierwszego zdarzenia.
+
+Dla każdego typu pola liczymy osobno: **RMTL typu k** to pole pod krzywą skumulowanej częstości pierwszego zdarzenia tego typu do wspólnego horyzontu. Dla dowolnego pierwszego zdarzenia dolicz wszystkie typy. Z definicji otrzymujemy **RMTL(Z1) + RMTL(Z2) = h − RMST bez obu typów zdarzenia**, jeśli Z1 i Z2 wyczerpują kategorie. Samo odjęcie RMST od h nie odpowiada więc na pytanie o jeden typ. W rzeczywistym badaniu z cenzurowaniem nie traktuj zdarzeń konkurujących jak zwykłej utraty obserwacji w celu oszacowania skumulowanej częstości.
+
+**Procedura obliczeń:** dla każdego wiersza h = 12 miesięcy i cztery osoby mają pełną obserwację do pierwszego zdarzenia albo do h. Zapis „2 × 8” to dwie osoby z pierwszym zdarzeniem w 8. miesiącu. Osoba ze zdarzeniem danego typu w chwili t wnosi do licznika tego typu 12 − t miesięcy. Suma wkładów dzielona jest przez cztery, nie przez liczbę osób z danym typem. Dane są fikcyjne. W ostatniej kolumnie sprawdź, czy podany wniosek nie wychodzi poza zaprojektowane okno.
+
+| ID | Z1: liczba × czas (mies.) | Z2: liczba × czas (mies.) | RMTL Z1 (mies.) | RMTL Z2 (mies.) | RMTL ogółem (mies.) | RMST bez obu zdarzeń (mies.) | Interpretacja |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RZK-01 | 1 × 6 | 1 × 4 | 1,5 | 2 | 3,5 | 8,5 | Oba typy wystąpiły u 25% osób, ale Z2 pojawiło się wcześniej i wnosi więcej czasu utraconego. |
+| RZK-02 | 1 × 4 | 1 × 8 | 2 | 1 | 3 | 9 | Z1 wnosi 2 mies. na uczestnika. Pozostały miesiąc przypisano Z2. |
+| RZK-03 | 2 × 8 | 1 × 8 | 2 | 1 | 3 | 9 | Przy wspólnym momencie zdarzeń rozkład czasu utraconego zależy od liczby zdarzeń każdego typu. |
+| RZK-04 | brak | 1 × 0 | 0 | 3 | 3 | 9 | Nie zaobserwowano Z1. Cały czas utracony przypada na Z2. Czas 0 oznacza zdarzenie w chwili wejścia, nie brak zdarzenia. |
+| RZK-05 | 1 × 6 | 1 × 12 | 1,5 | 0 | 1,5 | 10,5 | Z2 na granicy horyzontu zwiększa częstość do 12. miesiąca, ale nie wnosi czasu utraconego do tej daty. |
+| RZK-06 | brak | brak | 0 | 0 | 0 | 12 | Do 12. miesiąca nikt nie miał zdarzenia. Wynik nie wyklucza zdarzeń później. |
+
+**Sprawdzenie rozumienia:** zasłoń wyniki w wierszach RZK-02 i RZK-03. Oblicz oba pola i wyjaśnij, dlaczego identyczny wynik nie oznacza identycznej częstości ani czasu wystąpienia zdarzenia. Materiał nie służy do prognozowania wyniku u konkretnej osoby.
+
+[Karta RZK do ćwiczeń (CSV)](media/1_7_karta_rmtl_zdarzenia_konkurujace.csv).
+
+**Źródło:** Conner SC, Trinquart L. Estimation and modeling of the restricted mean time lost in the presence of competing risks. Stat Med. 2021;40(9):2177–2196. [Artykuł źródłowy, doi:10.1002/sim.8896](https://pubmed.ncbi.nlm.nih.gov/33567477/). Odczyt: 10 XII 2026.
+
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
