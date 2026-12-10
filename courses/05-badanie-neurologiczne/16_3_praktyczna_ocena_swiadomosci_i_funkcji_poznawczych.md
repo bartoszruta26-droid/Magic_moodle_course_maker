@@ -556,6 +556,27 @@ W notatce zapisz, **kto opisał potrzebę, jakiej czynności ona dotyczy i jaki 
 
 1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Punkt 1.8.23, Related assessments](https://www.nice.org.uk/guidance/NG252/chapter/assessing-rehabilitation-needs-and-goal-setting). Odczyt: 10 XII 2026.
 
+<a id="termin-celu-a-powtorzenie-testu"></a>
+
+### 2.2.31. Termin przeglądu celu nie jest terminem powtórzenia testu
+
+W planowej rehabilitacji ustal osobno **co osoba chce osiągnąć, kiedy i na jakiej podstawie wspólnie ocenicie postęp** oraz czy w ogóle zaplanowano powtórzenie miernika. NICE NG252, pkt 1.9.7, zaleca dostosowanie terminu przeglądu do stanu i sytuacji osoby oraz charakteru celu. Wytyczna brytyjska nie podaje tutaj uniwersalnej liczby dni ani nie ustanawia polskiej procedury. Przykładowe terminy poniżej są fikcyjne.
+
+Ocena celu może się opierać np. na rozmowie o powrocie do ważnej czynności. Powtórzenie testu odpowiada na inne pytanie: jak w określonych warunkach zmienił się wynik pomiaru. Obie czynności można zaplanować w jednym terminie, ale ustalenia dokumentuje się oddzielnie. Braku obserwacji nie zapisuj jako braku postępu.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie |
+| --- | --- | --- |
+| TCR1 | Osoba chce ponownie samodzielnie przygotować śniadanie. Ustalono rozmowę po tygodniu prób. | Sprawdź, co udało się zrobić w kuchni oraz jakie bariery zostały. Nie utożsamiaj rozmowy z terminem powtórzenia przesiewu. |
+| TCR2 | Zaplanowano ponowny pomiar testowy, lecz cel dotyczy powrotu do spotkań z przyjaciółmi. | Oceń oddzielnie wynik testu i udział w spotkaniach. Sam pomiar nie dokumentuje osiągnięcia celu. |
+| TCR3 | Wyznaczono termin omówienia celu, ale osoba sygnalizuje zmianę dostępności wsparcia. | Ponownie uzgodnij termin i podstawę oceny celu; zapisz zmianę warunków bez przypisywania jej pogorszeniu funkcji. |
+| TCR4 | Cel długoterminowy nie zmienił się, ale krótki krok okazał się niepraktyczny. | Zapisz zmianę kroku i termin jego przeglądu, nie oznaczając celu długoterminowego jako odrzuconego. |
+| TCR5 | W notatce wpisano datę następnego spotkania, ale bez wskazania co będzie oceniane. | Uzupełnij, czy termin dotyczy celu, pomiaru lub obu. Dla każdej czynności podaj osobno podstawę oceny. |
+| TCR6 | Osoba i zespół planują omówienie celu w dniu powtórnego pomiaru. | Wspólny termin jest możliwy. Zapisz dwa wyniki, zamiast uznawać samą zmianę punktacji za ocenę celu. |
+
+**Ćwiczenie:** [karty TCR (CSV)](materialy/16_3_karta_tcr.csv). Dopisz do każdej karty osobno datę lub warunek przeglądu oraz dowód, który będzie adekwatny do celu. To ćwiczenie dokumentacyjne, nie zalecenie doboru testu ani indywidualny plan kliniczny.
+
+1. National Institute for Health and Care Excellence. Rehabilitation for chronic neurological disorders including acquired brain injury. NICE guideline NG252. London: NICE; 2025. [Punkt 1.9.7, Goal setting](https://www.nice.org.uk/guidance/NG252/chapter/assessing-rehabilitation-needs-and-goal-setting). Odczyt: 10 XII 2026.
+
 ### 2.3. Jak odnotować wykonanie polecenia
 
 1. **Zapisz treść lub typ polecenia.** Przykład: „Po słownym poleceniu »proszę spojrzeć na kartkę« skierował wzrok na kartkę”. Nie zastępuj tego zwrotem „prawidłowy kontakt” bez kontekstu.
