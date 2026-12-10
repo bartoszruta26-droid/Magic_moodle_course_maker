@@ -263,6 +263,7 @@
 - [Przebieg V̇O₂ względem mocy w CPET](4_7_proby_wysilkowe_i_testy_funkcjonalne.md#cpet-nachylenie-a-splaszczanie) · [Karty NSW (CSV)](materialy/4_7_karta_nachylenia_vo2_wr.csv)
 - [Odstęp przed powtórnym testem marszowym](4_7_proby_wysilkowe_i_testy_funkcjonalne.md#test-marszowy-odstep-i-powrot) · [Karty PTM (CSV)](materialy/4_7_karta_odstepu_testu_marszowego.csv)
 - [Pomoc do chodzenia w raportach 6MWT](4_7_proby_wysilkowe_i_testy_funkcjonalne.md#6mwt-pomoc-do-chodzenia) · [Karty PCH (CSV)](materialy/4_7_karta_pomocy_do_chodzenia.csv)
+- [Pora dnia i przygotowanie w raportach 6MWT](4_7_proby_wysilkowe_i_testy_funkcjonalne.md#6mwt-pora-dnia-i-przygotowanie) · [Karty PDP (CSV)](materialy/4_7_karta_pory_i_przygotowania_6mwt.csv)
 
 - Test 6-minutowego marszu
 - Próba wahadłowa i próby na ergometrze
