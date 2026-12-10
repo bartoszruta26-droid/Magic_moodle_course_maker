@@ -484,6 +484,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Kategorie G i A nie ustalają przyczyny](4_3_diagnostyka_metaboliczna.md#cga-nie-ustala-przyczyny) · [Karty CNP (CSV)](materialy/4_3_karta_CGA_a_przyczyna.csv)
 - [Model ryzyka niewydolności nerek: populacja, punkt końcowy i horyzont](4_3_diagnostyka_metaboliczna.md#ryzyko-nerkowe-model-i-horyzont) · [Karty MRN (CSV)](materialy/4_3_karta_modelu_ryzyka_nerkowego.csv)
 - [Albumina i białko całkowite w jednej próbce: uACR i uPCR](4_3_diagnostyka_metaboliczna.md#uacr-upcr-ta-sama-probka) · [Karty APP (CSV)](materialy/4_3_karta_uacr_upcr.csv)
+- [Mianownik uACR a dobowe wydalanie albuminy](4_3_diagnostyka_metaboliczna.md#uacr-mianownik-a-wydalanie) · [Karty MKU (CSV)](materialy/4_3_karta_mianownika_uacr.csv)
 - Hemoglobina glikowana (HbA1c)
 - Fruktozamina i albumina glikowana
 - Profil lipidowy: cholesterol całkowity, LDL-C, HDL-C i triglicerydy · [Karta metody LDL-C (CSV)](materialy/4_3_karta_metody_ldlc.csv)

@@ -1039,6 +1039,26 @@ W obu stosunkach mianownikiem jest kreatynina w moczu. Liczniki jednak się ró�
 **Źródło:** Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117–S314. [Punkty praktyczne 1.3.1.1–1.3.1.3 oraz tabela 16](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=39). Odczyt: 10 XII 2026.
 
 
+<a id="uacr-mianownik-a-wydalanie"></a>
+
+#### 8.4.2. Zmiana mianownika uACR a dobowe wydalanie albuminy
+
+**Cel:** rozdziel stężenie albuminy w pojedynczej próbce, iloraz do stężenia kreatyniny z tej próbki oraz wydalanie albuminy w określonym czasie. uACR uwzględnia stopień zagęszczenia moczu, ale kreatynina w mianowniku też podlega zmienności. Tabela 16 KDIGO opisuje, że różnice wydalania kreatyniny mogą przesuwać uACR w górę lub w dół względem wyniku ze zbiórki czasowej. W dokumentacji nie utożsamiaj stężenia kreatyniny z próbki z jej dobowym wydalaniem ani nie przypisuj zmiany wskaźnika jednej przyczynie bez danych.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| MKU1 | Dwie próbki: w obu albumina 24 mg/l; kreatynina odpowiednio 0,8 i 1,6 g/l. | uACR wynosi 30 i 15 mg/g. Różnicę w tym ćwiczeniu daje mianownik; z próbek nie wyliczysz dobowego wydalania. |
+| MKU2 | Albumina zmienia się z 16 na 32 mg/l, kreatynina z 0,8 na 1,6 g/l. | uACR wynosi 20 mg/g w obu próbkach. Dwukrotnie większe stężenie albuminy nie oznacza tu dwukrotnie większego uACR. |
+| MKU3 | Pierwsza próbka: 20 mg/l albuminy i 1,0 g/l kreatyniny. Druga: 18 mg/l i 0,6 g/l. | uACR wynosi 20 i 30 mg/g. Iloraz rośnie pomimo niższego stężenia albuminy; sam nie wskazuje przyczyny zmiany. |
+| MKU4 | uACR 45 mg/g w próbce przygodnej i albumina 45 mg/24 h ze zbiórki. | Zachowaj oba wyniki z jednostkami i rodzajem pobrania. Równe liczby nie oznaczają równych wielkości. |
+| MKU5 | Na wydruku uACR podano 28 mg/g, ale nie ma na nim stężeń składowych. | Wynik można przepisać jako raportowany iloraz. Nie da się na tej podstawie ustalić, czy zmienił się licznik lub mianownik. |
+| MKU6 | Dwa uACR po 25 mg/g pochodzą z próbek o różnych warunkach pobrania. Nie ma informacji o wydalaniu kreatyniny. | Zgodność ilorazów nie dowodzi zgodnego dobowego wydalania albuminy. Oddziel porównanie wyniku od ograniczeń próbek. |
+
+**Ćwiczenie:** [karty MKU (CSV)](materialy/4_3_karta_mianownika_uacr.csv). W MKU1–MKU3 podziel mg/l przez g/l i podaj wynik w mg/g. W MKU4–MKU6 zaznacz, gdzie brakuje porównywalnego pomiaru lub danych składowych. Karty uczą czytania jednostek i ograniczeń; fikcyjne liczby nie rozpoznają choroby, nie wyznaczają jej stadium i nie wskazują leczenia.
+
+**Źródło:** Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117–S314. [Punkt praktyczny 1.3.1.3 i tabela 16](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=39). Odczyt: 10 XII 2026.
+
+
 <a id="uacr-potwierdzenie-a-przewleklosc"></a>
 
 ### 8.5. Potwierdzenie wyniku uACR a udokumentowanie przewlekłości
