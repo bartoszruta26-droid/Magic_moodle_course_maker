@@ -1,0 +1,7 @@
+"Karta","Fikcyjne dane","Odpowiedź i granica interpretacji"
+"RPR1","W obu grupach horyzont 8 mies.; A = 5,00, B = 5,65 mies.; błędy standardowe po 0,20 mies. Grupy niezależne.","B−A = 0,65 mies., 95% PU [0,096; 1,204]. Przedziały obu ramion nachodzą na siebie, a przedział różnicy nie obejmuje zera."
+"RPR2","W obu grupach horyzont 8 mies.; A = 5,00, B = 5,35 mies.; błędy standardowe po 0,20 mies. Grupy niezależne.","B−A = 0,35 mies., 95% PU [−0,204; 0,904]. Niepewność obejmuje zero; to nie dowodzi równoważności."
+"RPR3","Punkty jak w RPR1, ale raport nazywa efektem A−B.","A−B = −0,65 mies., 95% PU [−1,204; −0,096]. Zapisz poprawną kolejność i odwróć obie granice oraz ich porządek."
+"RPR4","Porównano A przy horyzoncie 6 mies. z B przy 8 mies.; podano oddzielne błędy standardowe.","Nie obliczaj z tych liczb kontrastu RMST o wspólnym horyzoncie. Potrzebne oszacowania dla tego samego punktu końcowego i tej samej daty od początku obserwacji."
+"RPR5","Dwa przewidywania RMST przy horyzoncie 8 mies. pochodzą z jednego wspólnego modelu; ich kowariancji nie podano.","Nie zakładaj niezależności. Potrzebny błąd standardowy kontrastu z modelu albo informacja o zależności oszacowań."
+"RPR6","Fikcyjny projekt określił oczekiwaną minimalną korzyść jako 1 miesiąc. Odczyt kontrastu jak w RPR1.","Przedział nie obejmuje zera, ale obejmuje wartości poniżej i powyżej jednego miesiąca. Wynik nie potwierdza jednoznacznie przekroczenia progu."

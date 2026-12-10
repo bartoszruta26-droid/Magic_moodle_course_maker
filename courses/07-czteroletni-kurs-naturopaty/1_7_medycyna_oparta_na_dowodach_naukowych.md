@@ -2137,6 +2137,25 @@ Między kolejnymi zdarzeniami wysokość krzywej schodkowej jest stała. Do usta
 
 1. Royston P, Parmar MKB. Restricted mean survival time: an alternative to the hazard ratio for the design and analysis of randomized trials with a time-to-event outcome. BMC Med Res Methodol. 2013;13:152. [Artykuł źródłowy](https://link.springer.com/article/10.1186/1471-2288-13-152). Odczyt: 10 XII 2026.
 
+<a id="rmst-przedzial-dla-roznicy"></a>
+
+### 1.7.49.58. Przedział dla różnicy RMST a przedziały osobnych grup
+
+Odczytaj **przedział ufności kontrastu**, a nie nakładanie się dwóch osobnych przedziałów. Najpierw potwierdź wspólny horyzont i punkt końcowy, kolejność odejmowania i jednostkę. W tym ćwiczeniu używamy przybliżenia normalnego: gdy oszacowania A i B są niezależne, błąd standardowy B−A wynosi `sqrt(SE_A² + SE_B²)`, a 95% przedział ufności to `(B−A) ± 1,96 × SE`. Przy oszacowaniach zależnych użyj niepewności bezpośrednio dla kontrastu; nie zgaduj kowariancji. Są to przykłady statystyczne o fikcyjnych danych, a nie wyniki badań nad terapią.
+
+| Karta | Fikcyjne dane | Odpowiedź i granica interpretacji |
+| --- | --- | --- |
+| RPR1 | W obu grupach horyzont 8 mies.; A = 5,00, B = 5,65 mies.; błędy standardowe po 0,20 mies. Grupy niezależne. | B−A = 0,65 mies., 95% PU [0,096; 1,204]. Przedziały obu ramion nachodzą na siebie, a przedział różnicy nie obejmuje zera. |
+| RPR2 | W obu grupach horyzont 8 mies.; A = 5,00, B = 5,35 mies.; błędy standardowe po 0,20 mies. Grupy niezależne. | B−A = 0,35 mies., 95% PU [−0,204; 0,904]. Niepewność obejmuje zero; to nie dowodzi równoważności. |
+| RPR3 | Punkty jak w RPR1, ale raport nazywa efektem A−B. | A−B = −0,65 mies., 95% PU [−1,204; −0,096]. Zapisz poprawną kolejność i odwróć obie granice oraz ich porządek. |
+| RPR4 | Porównano A przy horyzoncie 6 mies. z B przy 8 mies.; podano oddzielne błędy standardowe. | Nie obliczaj z tych liczb kontrastu RMST o wspólnym horyzoncie. Potrzebne oszacowania dla tego samego punktu końcowego i tej samej daty od początku obserwacji. |
+| RPR5 | Dwa przewidywania RMST przy horyzoncie 8 mies. pochodzą z jednego wspólnego modelu; ich kowariancji nie podano. | Nie zakładaj niezależności. Potrzebny błąd standardowy kontrastu z modelu albo informacja o zależności oszacowań. |
+| RPR6 | Fikcyjny projekt określił oczekiwaną minimalną korzyść jako 1 miesiąc. Odczyt kontrastu jak w RPR1. | Przedział nie obejmuje zera, ale obejmuje wartości poniżej i powyżej jednego miesiąca. Wynik nie potwierdza jednoznacznie przekroczenia progu. |
+
+**Ćwiczenie:** [karty RPR (CSV)](media/1_7_karta_rmst_przedzial_roznicy.csv). Wyjaśnij różnicę między granicą zera a umownym progiem praktycznej ważności. Ten drugi powinien wynikać z kontekstu badania, nie z liczby uzyskanej po analizie.
+
+1. Royston P, Parmar MKB. Restricted mean survival time: an alternative to the hazard ratio for the design and analysis of randomized trials with a time-to-event outcome. BMC Med Res Methodol. 2013;13:152. [Artykuł źródłowy](https://link.springer.com/article/10.1186/1471-2288-13-152). Odczyt: 10 XII 2026.
+
 ## 1.7.50. Walidacja kompetencji
 
 Pytania kontrolne: czym różni się randomizacja od zaślepienia? Jak obliczyć NNT? Dlaczego wartość predykcyjna zależy od częstości choroby? Czym różni się mediator od czynnika zakłócającego? Jak interpretować przedział ufności? Jak rozpoznać selektywne raportowanie? Kiedy wynik zastępczy jest niewystarczający? Jak ocenić bezpieczeństwo preparatu? Jak sprawdzić twierdzenie z filmu? Jak przedstawić niepewność pacjentowi?
