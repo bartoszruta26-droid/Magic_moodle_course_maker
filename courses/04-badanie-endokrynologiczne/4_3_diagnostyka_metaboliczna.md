@@ -999,6 +999,27 @@ Albuminuria dotyczy albuminy. Białkomocz całkowity obejmuje różne białka, w
 
 **Źródło i zakres:** pozycja 10 w bibliografii, [KDIGO 2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf), punkty praktyczne 1.1.1.2, 1.1.3.1–2, 1.3.1.1–3 oraz tabela 16. Międzynarodowe wytyczne wykorzystano do nauki czytania wyników, nie jako protokół indywidualnej diagnostyki.
 
+<a id="zmiana-egfr-i-uacr-w-monitorowaniu"></a>
+
+### 8.6. Zmiana eGFR i zmiana uACR: dwa różne porównania
+
+Poniższe zasady dotyczą **monitorowania osób z już rozpoznaną przewlekłą chorobą nerek (PChN)**. KDIGO 2024, punkt 2.1.3, wskazuje, że zmiana eGFR większa niż 20% w kolejnym badaniu przekracza oczekiwaną zmienność i uzasadnia ocenę. Punkt 2.1.5 wskazuje na podwojenie ACR w kolejnym badaniu jako zmianę przekraczającą zmienność laboratoryjną i również uzasadniającą ocenę. Nie są to kryteria samodzielnego rozpoznania, dowód trwałej progresji ani instrukcja zmiany leczenia.
+
+W porównywalnej parze eGFR zanotuj wartość bezwzględną zmiany względnej: `|nowy − wyjściowy| / wyjściowy × 100%`, oraz osobno kierunek. Przy uACR porównaj iloraz nowej i wyjściowej wartości po upewnieniu się, że dotyczą tego samego wskaźnika, zgodnych jednostek i porównywalnych warunków pobrania. Próg 20% nie jest tożsamy z przejściem do innego przedziału G, a podwojenie uACR może nastąpić bez zmiany kategorii A. Jeżeli nie jest znana porównywalność metod lub próbek, zaznacz to zamiast wnioskować o biologicznej zmianie.
+
+| Karta | Fikcyjna dokumentacja | Rozróżnienie |
+| --- | --- | --- |
+| ZEU1 | eGFR 50 → 40 ml/min/1,73 m²; ta sama metoda obliczenia. | Spadek 20%, nie więcej niż 20%. Nie wnioskuj z samego progu, że zmiana jest nieistotna. |
+| ZEU2 | eGFR 50 → 39 ml/min/1,73 m²; ta sama metoda obliczenia. | Spadek 22%, czyli więcej niż 20%. To sygnał do oceny wyniku i warunków, nie dowód przyczyny ani trwałości. |
+| ZEU3 | eGFR 40 → 49 ml/min/1,73 m²; ta sama metoda obliczenia. | Wzrost 22,5%. Punkt 2.1.3 mówi o zmianie; sygnału nie ograniczaj do spadku i nie utożsamiaj wzrostu z pewną poprawą. |
+| ZEU4 | uACR 35 → 70 mg/g w porównywalnych próbkach; w obu przypadkach kategoria A2. | Iloraz 2. Podwojenie uzasadnia ocenę mimo pozostania w tej samej kategorii. |
+| ZEU5 | uACR 35 mg/g, a kolejny wynik 70 mg/l oznacza stężenie albuminy bez kreatyniny. | Nie dziel liczb o różnych jednostkach i definicjach. Nie ustalono podwojenia uACR. |
+| ZEU6 | Zestawiono eGFRcr 50 i eGFRcys 39 z dwóch wizyt bez informacji, czy wyniki są porównywalne. | Surowy rachunek daje 22%, ale nie udokumentowano porównywalności metody. Nie przypisuj różnicy wyłącznie zmianie filtracji. |
+
+**Ćwiczenie:** [karty ZEU (CSV)](materialy/4_3_karta_zmian_egfr_i_uacr.csv). Fikcyjne rachunki służą interpretacji dokumentacji; decyzje kliniczne wymagają pełnego kontekstu.
+
+1. Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117–S314. [Punkty praktyczne 2.1.3 i 2.1.5, s. S155](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=40). Odczyt: 10 XII 2026.
+
 ## 9. Próby wątrobowe i metabolizm wątrobowy
 
 ### 9.1. Zakres podstawowych badań
