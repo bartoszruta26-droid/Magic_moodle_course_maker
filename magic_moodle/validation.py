@@ -127,6 +127,10 @@ def validate_course(course: Course) -> ValidationReport:
         if not isinstance(section.id, str) or not section.id.strip():
             report.add("error", "SECTION_ID_INVALID", config,
                        "Identyfikator sekcji musi być niepustym tekstem.")
+        elif not manifest_text_is_utf8(section.id):
+            report.add("error", "SECTION_ID_ENCODING_INVALID", config,
+                       "Identyfikator sekcji (id) musi dać się zapisać jako UTF-8.")
+            continue
         elif section.id in seen_ids:
             report.add("error", "DUPLICATE_SECTION_ID", config,
                        f"Powtórzony identyfikator sekcji: {section.id}.")
@@ -157,6 +161,13 @@ def validate_course(course: Course) -> ValidationReport:
             ):
                 report.add("error", "ACTIVITY_IDENTITY_INVALID", config,
                            "Typ i odwołanie aktywności muszą być niepustym tekstem.")
+                continue
+            invalid_identity_fields = [field for field in ("kind", "ref")
+                                       if not manifest_text_is_utf8(getattr(activity, field))]
+            if invalid_identity_fields:
+                for field in invalid_identity_fields:
+                    report.add("error", "ACTIVITY_IDENTITY_ENCODING_INVALID", config,
+                               f"Pole {field} aktywności musi dać się zapisać jako UTF-8.")
                 continue
             key = (activity.kind, activity.ref)
             if key in seen_activity_keys:

@@ -174,6 +174,8 @@ def course_manifest(course: Course) -> dict[str, Any]:
             raise ValueError(f"course.sections[{section_index}] musi być sekcją.")
         if not isinstance(section.id, str) or not section.id.strip():
             raise ValueError("Identyfikator sekcji musi być niepustym tekstem.")
+        if not manifest_text_is_utf8(section.id):
+            raise ValueError(f"sections[{section_index}].id: tekst musi dać się zapisać jako UTF-8.")
         if section.id in section_ids:
             raise ValueError(f"Powtórzony identyfikator sekcji: {section.id!r}.")
         section_ids.add(section.id)
@@ -190,6 +192,12 @@ def course_manifest(course: Course) -> dict[str, Any]:
             if any(not isinstance(value, str) or not value.strip()
                    for value in (activity.kind, activity.ref)):
                 raise ValueError(f"Sekcja {section.id!r}: typ i odwołanie aktywności muszą być niepustym tekstem.")
+            for field in ("kind", "ref"):
+                if not manifest_text_is_utf8(getattr(activity, field)):
+                    raise ValueError(
+                        f"sections[{section_index}].activities[{activity_index}].{field}: "
+                        "tekst musi dać się zapisać jako UTF-8."
+                    )
             key = (activity.kind, activity.ref)
             if key in activity_keys:
                 raise ValueError(

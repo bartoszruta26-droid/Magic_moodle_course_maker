@@ -2692,3 +2692,41 @@ def test_invalid_display_text_is_reported_by_validation_and_manifest(tmp_path):
     assert snapshot["course"]["full_name"] == "Żółć 🍀"
     assert snapshot["sections"][0]["summary_markdown"] == "Ćwiczenie 🍀"
     assert snapshot["sections"][0]["activities"][0]["name"] == "Łódź 🍀"
+
+def test_invalid_identity_encoding_is_reported_before_path_lookup_or_export(tmp_path):
+    from dataclasses import replace
+    import pytest
+    from magic_moodle.validation import validate_course
+
+    course = _course(tmp_path / "course")
+    dest = tmp_path / "manifest.json"
+    baseline = export_course_json(course, dest).read_bytes()
+    section = course.sections[0]
+    activity = section.activities[0]
+    bad = chr(0xD800)
+    probes = [
+        (replace(section, id=bad), "SECTION_ID_ENCODING_INVALID", "id"),
+        *[(replace(section, activities=(replace(activity, **{field: bad}),)),
+           "ACTIVITY_IDENTITY_ENCODING_INVALID", field) for field in ("kind", "ref")],
+    ]
+    for broken, code, field in probes:
+        candidate = replace(course, sections=(broken,))
+        issue, = validate_course(candidate).errors
+        assert issue.code == code and field in issue.message and "UTF-8" in issue.message
+        assert bad not in issue.message
+        with pytest.raises(ValueError, match="UTF-8") as exc:
+            course_manifest(candidate)
+        assert type(exc.value) is ValueError and field in str(exc.value) and bad not in str(exc.value)
+        with pytest.raises(ValueError, match="UTF-8"):
+            export_course_json(candidate, dest)
+        assert dest.read_bytes() == baseline
+
+    actual_name = "Żółć 🍀.md"
+    (section.path / "page.md").rename(section.path / actual_name)
+    valid = replace(course, sections=(replace(section, id="dział-🍀", activities=(
+        replace(activity, ref=actual_name, content={actual_name: "# Treść"}),
+    )),))
+    assert not validate_course(valid).errors
+    snapshot = json.loads(export_course_json(valid, dest).read_text(encoding="utf-8"))
+    assert snapshot["sections"][0]["id"] == "dział-🍀"
+    assert snapshot["sections"][0]["activities"][0]["ref"] == actual_name
