@@ -398,6 +398,26 @@ W materiale do nauki odczytuj te dowody osobno. Sam czas nie potwierdza powrotu 
 **Źródło:** Holland AE, Spruit MA, Troosters T, Puhan MA, Pepin V, Saey D, et al. An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease. Eur Respir J. 2014;44(6):1428–46. [doi:10.1183/09031936.00150314](https://doi.org/10.1183/09031936.00150314), część dotycząca powtarzanych prób tego samego dnia. Odczyt: 10 XII 2026.
 
 
+<a id="6mwt-pomoc-do-chodzenia"></a>
+
+### 4.7.3.24. Pomoc do chodzenia: element metodyki, nie domyślny warunek
+
+**Cel:** w dwóch raportach 6MWT odczytaj osobno dystans, rzeczywiście zapisaną pomoc do chodzenia oraz stopień porównywalności warunków. Standard ERS/ATS [1] opisuje stosowanie zwykle używanej pomocy przy próbie marszowej i jej odnotowanie w formularzu. Zapis „chodzi z laską” z wywiadu nie jest jednak dowodem, że laska była użyta w konkretnym teście. Metodyka marszu może wpływać na wynik w metrach; dwóch wartości nie należy traktować jako czystej miary zmiany wydolności, jeśli warunki się różniły lub ich nie opisano.
+
+| Karta | Fikcyjna dokumentacja | Odczyt zapisu |
+| --- | --- | --- |
+| PCH1 | 360 m; w obu protokołach ten sam opis chodzika; przy pierwszej próbie 345 m. | Odnotuj zgodność zapisu o pomocy. Sama nie potwierdza zgodności trasy, zachęt i pozostałych warunków. |
+| PCH2 | 295 m z laską w raporcie pierwszym; 332 m z chodzikiem w drugim. | Zapisz oba dystanse i zmianę pomocy. Nie przypisuj całej różnicy zmianie wydolności. |
+| PCH3 | W obu raportach wpisano 310 m. Pierwszy zapis: bez pomocy. Drugi: chodzik. | Równe dystanse nie oznaczają równych warunków wykonania ani nie rozstrzygają o zmianie wydolności. |
+| PCH4 | W pierwszym raporcie wyraźnie zapisano marsz z chodzikiem. W drugim rubryka pomocy jest pusta. | Oznacz brak dokumentacji rodzaju pomocy w drugiej próbie. Nie wpisuj «bez pomocy». |
+| PCH5 | Wywiad wymienia zwykle używaną laskę. Protokół próby 6MWT nie podaje, czy użyto jej na trasie. | Nie przepisuj wywiadu jako zaobserwowanego warunku próby. Oddziel zwykłe użytkowanie od tego, co zapisano w badaniu. |
+| PCH6 | W obu formularzach zaznaczono «z pomocą do chodzenia», ale tylko drugi podaje chodzik. | Obecność pomocy udokumentowano w obu. Rodzaju pomocy w pierwszej próbie nie potwierdzono, więc nie wiadomo, czy była taka sama. |
+
+**Ćwiczenie:** [karty PCH (CSV)](materialy/4_7_karta_pomocy_do_chodzenia.csv). Zaproponuj krótkie zdanie przekazania w układzie „dystans; pomoc do chodzenia; co w porównaniu jest zgodne lub nieustalone”. Dla PCH2 można wyliczyć różnicę arytmetyczną 37 m, ale nawet poprawnie policzona różnica nie przypisuje przyczyny. Karty nie służą wyborowi pomocy, kwalifikacji ani zmienianiu warunków prawdziwej próby.
+
+**Źródło:** Holland AE, Spruit MA, Troosters T, Puhan MA, Pepin V, Saey D, et al. An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease. Eur Respir J. 2014;44(6):1428–46. [doi:10.1183/09031936.00150314](https://doi.org/10.1183/09031936.00150314), zalecenia dotyczące pomocy do chodzenia. Odczyt: 10 XII 2026. Standard dotyczy prób marszowych u dorosłych z przewlekłą chorobą układu oddechowego, nie zastępuje procedury polskiej pracowni.
+
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.
