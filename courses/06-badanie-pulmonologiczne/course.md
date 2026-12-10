@@ -253,6 +253,7 @@
 - [Wersja odniesienia GLI](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#4639-czy-raport-używa-właściwej-wersji-odniesienia-gli) · [Karta CSV](materialy/4_6_karta_wersji_odniesienia_gli.csv)
 - [Ciśnienie i status korekty DLCO](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#dlco-cisnienie-z-czasu-badania) · [Karta CSV](materialy/4_6_karta_cisnienia_barometrycznego.csv)
 - [Pochodzenie Hb we wnioskowaniu z DLCO](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#dlco-pochodzenie-wartosci-hemoglobiny) · [Karta CSV](materialy/4_6_karta_pochodzenia_hb.csv)
+- [Średnie parametrów DLCO muszą odnosić się do właściwego zestawu manewrów](4_6_ocena_zdolnosci_dyfuzyjnej_pluc.md#dlco-parametry-z-tego-samego-zestawu) · [Karty ZMD (CSV)](materialy/4_6_karta_zestawu_manewrow_dlco.csv)
 
 ### 4.7. Próby wysiłkowe i testy funkcjonalne
 

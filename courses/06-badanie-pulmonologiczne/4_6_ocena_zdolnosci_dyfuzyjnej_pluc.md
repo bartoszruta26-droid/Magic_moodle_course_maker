@@ -223,6 +223,23 @@ Jeżeli znaczniki odczytano na tej samej osi czasu, której zero oznacza począt
 
 **Ćwiczenie:** [karta CTJ (CSV)](materialy/4_6_karta_czasu_jonesa_i_meadea.csv). Wskaż, której wartości brakuje w CTJ4 i dlaczego czas do końca okna nie jest szukanym czasem. Liczby są fikcyjne. Międzynarodowy standard techniczny nie wyznacza samodzielnych uprawnień klinicznych ani ustawień aparatu w pracowni. Źródło sprawdzono 9 XII 2026.
 
+<a id="dlco-parametry-z-tego-samego-zestawu"></a>
+
+### 4.6.2.15. Średnie parametrów DLCO muszą odnosić się do właściwego zestawu manewrów
+
+Tabela 4 standardu ERS/ATS [1] opisuje raportowanie średnich z akceptowalnych i powtarzalnych manewrów. Odnosi to m.in. do DLCO, VA i KCO, a także do czasu zatrzymania oddechu i objętości wdechu. Poniższe ćwiczenie zaczyna się po dokonanej przez pracownię kwalifikacji prób; same liczby nie służą do potwierdzenia ich jakości. Odróżnij średnią KCO poszczególnych manewrów od ilorazu dwóch średnich. Równość DLCO = KCO × VA dotyczy powiązanych wartości, nie narzuca równości między średnią ilorazów a ilorazem średnich.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+| --- | --- | --- |
+| ZMD1 | Zaakceptowana, powtarzalna para ma DLCO 18 i 19 mL/min/mmHg oraz VA 4,0 i 5,0 L. | Podaj średnią DLCO 18,5 i średnią VA 4,5 L z tej pary; nie dołączaj VA z innego manewru. |
+| ZMD2 | W parze z ZMD1 KCO w poszczególnych manewrach wynosi 4,50 i 3,80 mL/min/mmHg/L. | Średnia KCO to 4,15. Iloraz średniej DLCO i średniej VA wynosi około 4,11 i nie zastępuje średniej z raportowanych KCO. |
+| ZMD3 | Obok zaakceptowanej pary zapisano dodatkową, nieakceptowalną próbę o większym VA. | Nie podstawiaj największej objętości z dodatkowej próby do raportu z pary. Zostaw zaznaczoną kwalifikację tej próby. |
+| ZMD4 | Skrócony wydruk podaje DLCO, VA i KCO, ale nie dokumentuje, które manewry je zasiliły. | Zaznacz, że doboru nie można zweryfikować. Nie przypisuj wynikom wspólnej podstawy tylko dlatego, że występują w jednym wierszu. |
+
+**Ćwiczenie:** [karty ZMD (CSV)](materialy/4_6_karta_zestawu_manewrow_dlco.csv). Sprawdź najpierw, czy wiadomo, które manewry włączono. Zapisz wyniki przykładu wraz z jednostkami i nie zmieniaj danych źródłowych. Gdy para nie jest akceptowalna i powtarzalna, przejdź do §4.6.2.4–5 zamiast stosować ten przykład jako receptę. Wartości fikcyjne, bez rozpoznań lub decyzji o powtórzeniu badania.
+
+1. Graham BL, Brusasco V, Burgos F, Cooper BG, Jensen R, Kendrick A, et al. 2017 ERS/ATS standards for single-breath carbon monoxide uptake in the lung. Eur Respir J. 2017;49(1):1600016. [Tabela 4](https://publications.ersnet.org/content/erj%3A%3A%3A49%3A%3A%3A1%3A%3A%3A1600016.full.pdf#page=26). Odczyt 10 XII 2026.
+
 ## 4.6.3. Jak przekazać wynik obniżony lub podwyższony
 
 Określenia „obniżony” i „podwyższony” mają odnosić się do właściwego zakresu odniesienia raportu, nie do porównania samych liczb. Przykładowo niższa DLCO może współwystępować z różnymi wzorcami VA i KCO oraz wynikać z różnych mechanizmów. Jeśli wynik jest podwyższony, również sprawdź jego jakość oraz podstawę porównania, w tym udokumentowane korekty. Wyniku opisywanego jako wyższy od poprzedniego nie utożsamiaj z wynikiem ponad górną granicą odniesienia. Standard ERS/ATS [2] proponuje analizę wzorca, nie ustalenie rozpoznania z jednego parametru.

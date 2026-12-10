@@ -1,0 +1,5 @@
+"Karta","Fikcyjna sytuacja","Klucz"
+"ZMD1","Zaakceptowana, powtarzalna para ma DLCO 18 i 19 mL/min/mmHg oraz VA 4,0 i 5,0 L.","Podaj średnią DLCO 18,5 i średnią VA 4,5 L z tej pary; nie dołączaj VA z innego manewru."
+"ZMD2","W parze z ZMD1 KCO w poszczególnych manewrach wynosi 4,50 i 3,80 mL/min/mmHg/L.","Średnia KCO to 4,15. Iloraz średniej DLCO i średniej VA wynosi około 4,11 i nie zastępuje średniej z raportowanych KCO."
+"ZMD3","Obok zaakceptowanej pary zapisano dodatkową, nieakceptowalną próbę o większym VA.","Nie podstawiaj największej objętości z dodatkowej próby do raportu z pary. Zostaw zaznaczoną kwalifikację tej próby."
+"ZMD4","Skrócony wydruk podaje DLCO, VA i KCO, ale nie dokumentuje, które manewry je zasiliły.","Zaznacz, że doboru nie można zweryfikować. Nie przypisuj wynikom wspólnej podstawy tylko dlatego, że występują w jednym wierszu."
