@@ -1,0 +1,18 @@
+// Fikcyjne pytania przekrojowe. Źródła dydaktyczne: GOLD 2026 i standard ERS/ATS interpretacji badań czynnościowych 2022.
+::PUL_12_10_EVID_01::W opisie TK wspomniano o cechach rozedmy, ale dostępny wynik spirometrii pochodzi tylko sprzed leku rozszerzającego oskrzela. Jak przekazać wynik w tej symulacji? {
+~Wpisać potwierdzoną POChP na podstawie obrazu.#Opis struktury nie zastępuje wymaganego potwierdzenia czynnościowego.
+=Przekazać opis TK i warunek pomiaru, zaznaczając brak wyniku po leku.#Zapis nie zamienia brakujących danych w rozpoznanie.
+~Oznaczyć brak wyniku po leku jako wynik prawidłowy.#Brak informacji nie jest wynikiem pomiaru.
+}
+
+::PUL_12_10_EVID_02::Dwa fikcyjne raporty wskazują 80 procent wartości należnej TLC, ale mają różne dolne granice odniesienia. Co porównać? {
+~Tylko procenty, bo równość procentów dowodzi takiej samej klasyfikacji.#Granica może zależeć od zestawu referencyjnego.
+~Zastąpić nieznaną granicę liczbą z drugiego raportu.#Nie przenoś granicy między raportami.
+=Wartość mierzoną z granicą odniesienia podaną dla danego raportu.#Sam procent nie rozstrzyga, czy wartość leży poniżej dolnej granicy.
+}
+
+::PUL_12_10_EVID_03::Na karcie oceniania brakuje krzywych i oceny jakości spirometrii. Który zapis jest właściwy? {
+=Można odnotować liczbę z wydruku, lecz z tego materiału nie potwierdzono jakości pomiaru.#Rozdziel odczyt liczby od kwalifikowanej interpretacji.
+~Skoro liczba została wydrukowana, pomiar jest z definicji wiarygodny.#Wydruk nie dowodzi jakości wykonania.
+~Brak krzywych dowodzi konkretnej przyczyny klinicznej.#Brak dokumentacji nie jest ustaleniem przyczyny.
+}
