@@ -1,0 +1,17 @@
+::ENDO_OCENA_PRZEKROJOWA_01::W fikcyjnej stacji ktoś prawidłowo przepisał liczbę, lecz opisał wynik jako ostateczny. Raport ma oznaczenie wersji roboczej. Jak ocenić zadanie? {
+=Zaliczyć wierny odczyt liczby, lecz nie kryterium identyfikacji statusu wyniku.#W ramach rubryki to dwa odrębne osiągnięcia.
+~Zaliczyć obydwa kryteria, skoro wartość się zgadza.#Status raportu nie wynika z wartości liczbowej.
+~Nie zaliczyć żadnego kryterium, mimo poprawnego odczytu.#Oddzielna ocena pozwala trafnie wskazać, co poprawić.
+}
+
+::ENDO_OCENA_PRZEKROJOWA_02::W odpowiedzi zaliczeniowej zapisano, że dane z opisu przemawiają za dalszą oceną. Nie wskazano jednak, którą informację należy przekazać i czego jeszcze nie wiadomo. Jaka informacja zwrotna jest najtrafniejsza? {
+=Wskaż konkretny brak w przekazaniu i poproś o zapisanie potwierdzonej obserwacji oraz jednej istotnej niewiadomej.#Informacja zwrotna dotyczy ocenianego działania, nie wymyślonego rozpoznania.
+~Poproś o dopisanie rozpoznania zamiast brakujących informacji.#To nie rozwiązuje problemu niepełnego przekazania.
+~Oceń wyłącznie, czy tekst mieści się w dwóch zdaniach.#Długość nie rozstrzyga, czy zawarto potrzebne informacje.
+}
+
+::ENDO_OCENA_PRZEKROJOWA_03::W fikcyjnej stacji uczestnik otrzymał dwa dokumenty z różnymi oznaczeniami dat. Kryterium wymaga podania daty wykonania badania, której nie ma w żadnym dokumencie. Co ma wykazać poprawna odpowiedź? {
+=Wyraźnie wskazać brak daty wykonania i nie zastępować jej datą wystawienia raportu.#Brak danych jest obserwacją, nie powodem do uzupełniania domysłem.
+~Wybrać wcześniejszą datę jako datę wykonania.#Kolejność dat nie ustala ich znaczenia.
+~Wpisać dzisiejszą datę bez oznaczenia źródła.#Taki zapis nie odnosi się do dokumentu.
+}
