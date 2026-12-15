@@ -1,0 +1,17 @@
+::NAT_OCENA_WSPOLNA_01::W quizie odnotowano osiem rozpoczęć i pięć ukończonych prób. Trzy osoby z ukończoną próbą zaliczyły. Który raport zachowuje właściwy mianownik? {
+=Trzy zaliczenia na pięć ukończonych prób, a liczba rozpoczętych prób to osiem.#Dwa mianowniki odpowiadają na różne pytania.
+~Trzy zaliczenia na osiem ukończonych prób.#Osiem to liczba rozpoczęć, nie ukończeń.
+~Pięć zaliczeń na osiem rozpoczętych prób.#Liczba ukończeń nie jest liczbą zaliczeń.
+}
+
+::NAT_OCENA_WSPOLNA_02::Dwie osoby stosują tę samą rubrykę do fikcyjnej odpowiedzi, ale każda zalicza inne kryterium. Co sprawdzić przed zmianą punktacji? {
+=Niech każda wskaże fragment odpowiedzi i zapis kryterium, na którym oparła ocenę.#Pozwala to oddzielić różnicę w lekturze od niejasności rubryki.
+~Uśrednij punkty bez omówienia przyczyny.#Średnia nie mówi, czy rubryka była jednoznaczna.
+~Zastąp rubrykę po przejrzeniu wyników, nie zapisując zmiany.#Zmiana bez śladu utrudnia sprawdzenie decyzji i porównanie ocen.
+}
+
+::NAT_OCENA_WSPOLNA_03::W banku pytań trzeba poprawić informację zwrotną w jednym pytaniu już użytym w quizie. Jaki ślad zostawić? {
+=Zachowaj identyfikator pytania, opisz datę i zakres zmiany oraz odnotuj, czy dotyczy punktacji.#Można wtedy odróżnić korektę komentarza od zmiany wyniku.
+~Utwórz duplikat o tej samej nazwie bez opisu zmian.#Taka kopia utrudnia ustalenie, której wersji użyto.
+~Zmień wyniki wszystkich prób niezależnie od treści poprawki.#Korekta informacji zwrotnej sama nie dowodzi błędu punktacji.
+}
