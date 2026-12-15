@@ -1,0 +1,17 @@
+::PUL_OCENA_PRAKTYCZNA_01::Na symulowanej stacji polecono opisać dwa nagrania z badania. Drugie nagranie nie odtwarza się u żadnej osoby. Co jest najuczciwszym zapisem w arkuszu? {
+=Oceń zadanie na podstawie dostępnego nagrania, a drugie kryterium oznacz jako nieocenione z przyczyny technicznej i zaplanuj odrębną próbę.#Awaria stanowiska nie jest dowodem braku kompetencji.
+~Wpisz zero z drugiego nagrania każdej osobie.#Zero za niewykonaną obserwację myli awarię z wynikiem oceny.
+~Przepisz ocenę z pierwszego nagrania do obu pól.#Pierwsze nagranie nie dostarcza drugiej obserwacji.
+}
+
+::PUL_OCENA_PRAKTYCZNA_02::W rubryce stacji zapisano punkt za samodzielne zauważenie ograniczenia fikcyjnego badania. Oceniający wskazał ograniczenie przed odpowiedzią. Co odnotować? {
+=Odpowiedź po podpowiedzi i osobno brak dowodu samodzielnego rozpoznania ograniczenia.#Oba zdarzenia są przydatne, ale nie są tą samą obserwacją.
+~Samodzielne rozpoznanie, bo uczestnik poprawnie powtórzył podpowiedź.#Powtórzenie nie dowodzi samodzielnego rozpoznania.
+~Nie zapisuj podpowiedzi, jeśli treść odpowiedzi była poprawna.#Bez tej informacji ocena samodzielności nie jest sprawdzalna.
+}
+
+::PUL_OCENA_PRAKTYCZNA_03::Uczestnik prawidłowo zauważył, że wydruk ze stacji nie pozwala rozstrzygnąć pytania. Egzaminator chce sprawdzić, czy to uzasadniona ostrożność. Jaki dowód poprosić podać? {
+=Której informacji brakuje, do jakiego wniosku byłaby potrzebna i gdzie można ją zweryfikować.#Tak można ocenić rozumowanie bez wymuszania zgadywania.
+~Wymuś wybór jednego rozpoznania niezależnie od danych.#To zastępuje ocenę ograniczeń zgadywaniem.
+~Zalicz bez uzasadnienia każdą odpowiedź, która mówi o niepewności.#Samo słowo nie pokazuje, czy powód niepewności rozpoznano.
+}
