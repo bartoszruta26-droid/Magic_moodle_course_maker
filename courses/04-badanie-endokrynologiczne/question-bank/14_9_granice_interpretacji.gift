@@ -1,0 +1,18 @@
+// Fikcyjne pytania modułu 14.9. Źródła dydaktyczne: MedlinePlus lab results, NIDDK Appendix 1 oraz Pituitary Society 2025.
+::END_14_09_EVID_01::Dwie liczby dla glukozy zgadzają się po przeliczeniu jednostek. Jedna pochodzi z osocza żylnego, druga z glukometru, bez godziny pomiaru. Co wykazano? {
+~Wyniki są wymienne, bo liczby się zgadzają.#Nie potwierdzono warunków ani porównywalności metod.
+=Zgodność liczbową po przeliczeniu, ale nie porównywalność kliniczną.#Zachowaj jednostki, źródła i rozpoznane braki.
+~Ustalono rozpoznanie bez wywiadu i powtórzeń.#Przeliczenie nie stanowi rozpoznania.
+}
+
+::END_14_09_EVID_02::W fikcyjnym opisie MRI nie podano położenia zmiany względem dróg wzrokowych. Który wpis oddaje to najwierniej? {
+~Brak ucisku dróg wzrokowych.#Raport nie zawiera takiego wniosku.
+~Zmiana wpływa na widzenie.#Nie podano wyniku oceny widzenia.
+=Nie opisano relacji zmiany do dróg wzrokowych.#Brak opisu zachowaj jako niepewność do dalszej oceny.
+}
+
+::END_14_09_EVID_03::Pacjent w symulacji opisuje dolegliwość występującą wieczorami. Podczas krótkiej obserwacji w dzień nie było jej widać. Który zapis jest właściwy? {
+=Zapisać oddzielnie relację o wieczorach i brak obserwacji podczas dzisiejszego badania.#Różne źródła i godziny nie są wzajemnym zaprzeczeniem.
+~Skreślić relację po krótkiej obserwacji bez objawu.#Jedna obserwacja nie wyklucza dolegliwości w innym czasie.
+~Wpisać, że objaw był bezpośrednio widoczny wieczorem.#W scenariuszu nie było wieczornej obserwacji.
+}
