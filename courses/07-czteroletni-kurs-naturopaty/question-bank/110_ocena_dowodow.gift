@@ -1,0 +1,18 @@
+// Fikcyjne pytania przekrojowe. Kontekst dydaktyczny: Cochrane Handbook, rozdziały 8 i 19.
+::NAT_110_EVID_01::W raporcie pozostawiono 18 ankiet bez odpowiedzi. Co należy przedstawić obok wyniku osób odpowiadających? {
+~Założyć, że każda brakująca odpowiedź oznacza brak efektu.#Takie założenie wymaga uzasadnienia i nie jest obserwacją.
+=Opisać liczebność i przyczyny braków oraz sprawdzić wrażliwość wniosku na odmienne założenia.#Oddziel dane obserwowane od założeń o brakujących wynikach.
+~Usunąć informację o liczbie przydzielonych osób.#Ukryłoby to skalę braków.
+}
+
+::NAT_110_EVID_02::W badaniu zapisano, że nikt nie zgłosił dyskomfortu samodzielnie. Jaki wniosek jest obroniony? {
+=Nie odnotowano spontanicznych zgłoszeń; nie wiadomo, czego nie wykryto bez aktywnego pytania.#Brak zgłoszeń nie jest równoznaczny z brakiem zdarzeń.
+~U każdej badanej osoby potwierdzono brak dyskomfortu.#Nie było systematycznego pytania.
+~Każdy podobny zabieg jest bezpieczny.#Raport nie uzasadnia takiego uogólnienia.
+}
+
+::NAT_110_EVID_03::Który zapis oddziela zakres badania od obietnicy dla odbiorcy? {
+~Skoro artykuł opisuje produkt o podobnej nazwie, nasza wersja działa tak samo.#Nazwa nie wystarcza do ustalenia porównywalności.
+~Wynik był korzystny, więc pominę różnicę w składzie.#Ta różnica może ograniczać zastosowanie wyniku.
+=Wynik dotyczy badanej wersji. Różnice utrudniają zastosowanie go do naszego przykładu.#Wniosek pozostaje w zakresie dostępnego dowodu.
+}
