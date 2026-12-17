@@ -34,6 +34,7 @@
 - **Moduł 2:** Antropologia medyczna i filozofia człowieka
 - **Moduł 3:** Etyka medyczna, bioetyka i deontologia zawodowa
 - **Moduł 4:** Biologia medyczna i cytologia
+  - [Ćwiczenia: dyfuzja i odczyt danych](media/modul-4-indeks-cwiczen.md)
 - **Moduł 5:** Genetyka, epigenetyka i biologia molekularna
 - **Moduł 6:** Histologia i embriologia
 - **Moduł 7:** Anatomia prawidłowa człowieka
