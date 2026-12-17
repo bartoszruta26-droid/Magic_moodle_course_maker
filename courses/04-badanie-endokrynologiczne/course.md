@@ -627,6 +627,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Badania genetyczne w nowotworach endokrynnych
 
 ### 4.12. Dokumentacja i interpretacja wyników badań laboratoryjnych
+[Ćwiczenia: granice wnioskowania i niepewność wyniku](materialy/4_12_indeks_kart_niepewnosci.md)
 - Ocena wiarygodności i kompletności wyniku
 - Interpretacja w kontekście klinicznym
 - Uwzględnianie wieku, płci, ciąży i pory pobrania
