@@ -60,6 +60,7 @@
 - Ocena wiarygodności informacji
 - Bariery komunikacyjne i udział opiekuna
 ### 2.2. Duszność
+- [Ćwiczenia: źródła i czas zapisu wywiadu](materialy/2_2_indeks_zrodel_wywiadu.md)
 - Początek, czas trwania i dynamika duszności
 - Duszność spoczynkowa, wysiłkowa, ortopnoë i duszność napadowa nocna
 - Skale oceny nasilenia duszności
