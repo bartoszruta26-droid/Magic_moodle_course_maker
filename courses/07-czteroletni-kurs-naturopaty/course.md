@@ -117,6 +117,7 @@
 - **Moduł 70:** Biofeedback i neurofeedback
 - **Moduł 71:** Terapia zajęciowa – MED.13
 - **Moduł 72:** Muzykoterapia medyczna i terapia dźwiękiem
+  - [Karty krytycznej analizy dowodów do modułu 72](media/modul-72-indeks-kart-analizy.md)
 - **Moduł 73:** Arteterapia i terapia ekspresyjna
 - **Moduł 74:** Integracja sensoryczna i terapia neurorozwojowa
 - **Moduł 75:** Tradycyjna medycyna chińska
