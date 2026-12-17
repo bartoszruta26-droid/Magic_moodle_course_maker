@@ -45,6 +45,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Mechanizmy oporności na hormony
 
 ### 1.4. Klasyfikacja i funkcje hormonów
+- [Ćwiczenia: porównywanie odczytów i granice wnioskowania](materialy/1_4_indeks_porownywania_odczytow.md)
 - Hormony steroidowe
 - Hormony peptydowe i białkowe
 - Hormony pochodne aminokwasów
