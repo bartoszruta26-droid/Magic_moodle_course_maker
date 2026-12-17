@@ -659,6 +659,7 @@
 - Plan działania w razie pogorszenia
 - Współpraca terapeutyczna i przestrzeganie zaleceń
 ### 12.6. Organizacja opieki pulmonologicznej
+[Ćwiczenia: potwierdzenie odbioru dokumentacji](materialy/12_6_indeks_potwierdzen.md)
 - Ścieżka diagnostyczno-terapeutyczna
 - Opieka ambulatoryjna, szpitalna i domowa
 - Konsylia i współpraca interdyscyplinarna
