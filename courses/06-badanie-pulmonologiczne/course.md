@@ -407,6 +407,8 @@
 - Choroby nerwowo-mięśniowe
 - Niewydolność pompy oddechowej
 ### 7.6. Zaburzenia oddychania podczas snu
+
+[Ćwiczenia: porównywanie fikcyjnych rejestrów snu](materialy/7_6_indeks_fikcyjnych_rejestrow.md)
 - Obturacyjny i centralny bezdech senny
 - Zespół hipowentylacji otyłych
 - Polisomnografia i poligrafia
