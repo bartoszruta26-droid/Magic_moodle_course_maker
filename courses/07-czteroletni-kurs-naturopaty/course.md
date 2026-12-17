@@ -160,6 +160,7 @@
 - **Moduł 107:** Pedagogika medyczna i edukacja zdrowotna
 - **Moduł 108:** Praktyki zawodowe i kliniczne
 - **Moduł 109:** Seminarium dyplomowe i projekt końcowy
+  - [Ćwiczenia: dowody oddania projektu końcowego](media/modul-109-indeks-dowodow-oddania.md)
 - **Moduł 110:** Egzaminy końcowe i walidacja kompetencji
 
 ### Ścieżki specjalizacyjne
