@@ -69,6 +69,7 @@
 - **Moduł 31:** Diagnostyka nefrologiczna, urologiczna i ginekologiczna
 - **Moduł 32:** Diagnostyka ortopedyczna i reumatologiczna
 - **Moduł 33:** Diagnostyka funkcjonalna i klasyfikacja ICF
+  - [Ćwiczenia: czas i warunki obserwacji](media/modul-33-indeks-warunkow-obserwacji.md)
 - **Moduł 34:** Diagnostyka laboratoryjna
 - **Moduł 35:** Diagnostyka obrazowa i elektroradiologia
 - **Moduł 36:** Diagnostyka biofizyczna, psychofizjologiczna i komplementarna
