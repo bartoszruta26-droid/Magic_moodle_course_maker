@@ -267,6 +267,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Wywiad w osteoporozie i zaburzeniach mineralizacji kości
 
 ### 2.11. Dokumentacja medyczna i analiza zebranych danych
+- [Ćwiczenia: dokumentowanie i źródła wywiadu](materialy/2_11_indeks_kart_wywiadu.md)
 - Prawidłowe zapisywanie wywiadu lekarskiego
 - Rozróżnianie objawów zgłaszanych i ustaleń obiektywnych
 - Porządkowanie danych według osi hormonalnych
