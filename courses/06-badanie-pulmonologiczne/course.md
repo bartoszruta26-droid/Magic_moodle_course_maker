@@ -287,6 +287,7 @@
 
 ## Moduł 5. Diagnostyka laboratoryjna i obrazowa w pulmonologii
 ### 5.1. Gazometria krwi
+- [Ćwiczenia: czas zdarzenia i źródła zapisu](materialy/5_1_indeks_czasu_i_zrodel.md)
 - Wskazania do gazometrii tętniczej i włośniczkowej
 - pH, PaO2, PaCO2, HCO3− i nadmiar zasad
 - Ocena utlenowania i wentylacji
