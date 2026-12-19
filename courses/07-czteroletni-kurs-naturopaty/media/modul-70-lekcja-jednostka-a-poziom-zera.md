@@ -14,6 +14,8 @@ W karcie A zapisano 0,25 mV później i 0,20 mV na początku, względem tego sam
 
 ## Ćwiczenie samodzielne
 
+Przyjmij, że początki podane w C i D są zapisane względem wspólnego zera.
+
 | Karta | Początek | Późniejszy odczyt lub zmiana |
 | --- | --- | --- |
 | C | 0,30 mV | odczyt 280 µV względem tego samego zera |
