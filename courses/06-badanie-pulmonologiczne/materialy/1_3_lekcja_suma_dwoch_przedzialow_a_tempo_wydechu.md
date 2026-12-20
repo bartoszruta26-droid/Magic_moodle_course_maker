@@ -36,4 +36,4 @@ W nowym modelu A i B zaczynają z nadwyżkami 4 i 12 jednostek; okresy połowicz
 2. Najpierw zostaje **7/16 = 43,75%**, a potem **3,25/7 ≈ 46,4%**. Wolniejszy przedział dostarcza coraz większą część pozostałej objętości.
 3. **Nie.** Jedna suma nie mówi, jak rozkłada się pomiędzy dwie składowe. Model pomaga zrozumieć ograniczenie wnioskowania, a nie odróżnia przyczyn klinicznych.
 
-**Źródła:** [Otis i wsp., mechaniczny model rozkładu wentylacji](https://doi.org/10.1152/jappl.1956.8.4.427) oraz [Beydon i wsp., pomiary i modele biernego wydechu](https://pubmed.ncbi.nlm.nih.gov/12905047/).
+**Źródła:** [Otis i wsp., mechaniczny model rozkładu wentylacji](https://doi.org/10.1152/jappl.1956.8.4.427) oraz [Locchi, Chelucci i Zin, pomiary i modele biernego wydechu](https://pubmed.ncbi.nlm.nih.gov/12905047/).
