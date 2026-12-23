@@ -1,0 +1,90 @@
+# Forum 01. Czy różnica sposobów poznania musi oznaczać konflikt?
+
+**Kurs Wiara i Rozum · sekcja 01 · forum merytoryczne planowane w programie.** Materiał przeznaczony do osobnego zasobu Forum; konfiguracja i import pozostają do wykonania. Proponowany czas pracy: dwa tygodnie, w tym 60–90 minut lektury i cztery merytoryczne wypowiedzi. Wszystkie sytuacje są fikcyjne. Nie trzeba ujawniać osobistej wiary ani historii rodzinnej; ocena obejmuje jakość rozumowania, źródeł i dialogu.
+
+## 1. Wprowadzenie dla uczestników
+
+W pierwszej sekcji poznaliśmy cztery współczesne modele dydaktyczne relacji wiary i rozumu: konflikt, odrębność, dialog i integrację. Przeczytaliśmy też materiały o Augustynie, Tomaszu z Akwinu, Janie Pawle II i Benedykcie XVI. Teraz spróbujemy zastosować je do dyskusji o konkretnych twierdzeniach, a nie do oceniania światopoglądu innych uczestników.
+
+Wyobraźmy sobie spotkanie interdyscyplinarne. Historyczka przedstawia wyniki badań nad powstaniem pewnego tekstu religijnego, filozof pyta o znaczenie słów i prawomocność wniosków, a teolog zastanawia się nad treścią wyznania wiary i jego interpretacją. Jeden z obserwatorów uważa, że każda różnica metody dowodzi sprzeczności. Drugi twierdzi, że dyscypliny nie mogą mieć ze sobą żadnych punktów stycznych. Trzeci proponuje wspólne badanie ich przesłanek. Czwarty dodaje, że trzeba koniecznie zastąpić wszystkie metody jedną.
+
+Zadaniem forum jest ustalenie, co można wnioskować z tych różnych stanowisk. Nie utożsamiamy każdego poważnego sporu z konfliktem wszystkich dziedzin poznania. Nie uznajemy również, że świadomość odrębnych metod wystarcza do uniknięcia każdego sporu. Dialog potrzebuje rzetelnego sformułowania pytań, jasności terminów i kontroli argumentacji.
+
+## 2. Wybór jednego wątku
+
+Wybierz jeden z poniższych trzech tematów. W pierwszej wypowiedzi przedstaw własną rekonstrukcję, a w kolejnych odpowiadaj na argumenty innych.
+
+### Wątek A. Augustyn i wiedza uzyskana poza własną wspólnotą
+
+W fikcyjnej bibliotece parafialnej odrzucono podręcznik opracowany przez osobę o innym światopoglądzie bez sprawdzenia jego zawartości. W dyskusji ktoś powołuje się na Augustyna i uważa, że wolno przyjmować każdą wiedzę bez względu na jej jakość. Przeczytaj wskazany fragment *De doctrina christiana* II, 40 [1]. Ustal kontekst zastosowanej analogii. Czy argument pozwala korzystać z wartościowej wiedzy spoza wspólnoty? Czy z tej możliwości wynika uprawnienie do bezkrytycznego uznania wszystkich twierdzeń albo pomijania cudzych praw? Zaproponuj trzy kryteria oceny przydatności podręcznika i uzasadnij każde z nich.
+
+### Wątek B. Tomasz i rozpoznawanie sprzeczności
+
+Fikcyjny uczestnik uznaje pewne P za fakt naukowy, drugi formułuje nie-P jako konieczną interpretację wypowiedzi teologicznej. Nie wiadomo jednak, czy obaj w ten sam sposób definiują P, ani czy przedstawili dostateczne uzasadnienie. Przeczytaj *Summa contra Gentiles* I, 3 i 7 [2]. Odtwórz dwie przesłanki argumentu Tomasza dotyczącego niesprzeczności poznania prawdy. Następnie podaj, jak krok po kroku rozpoznać rzeczywistą lub pozorną niezgodność fikcyjnych twierdzeń. Wyjaśnij, dlaczego powołanie się na tezę o niesprzeczności prawdy nie przesądza automatycznie, która z interpretacji jest poprawna.
+
+### Wątek C. Odpowiedzialne korzystanie z autorytetu
+
+W fikcyjnym artykule o relacji wiary i filozofii połączono wypowiedzi Augustyna, późniejsze omówienie Jana Pawła II i komentarz współczesnego autora bez wskazania granic cytatów. Przeczytaj *Fides et ratio* 38–43 [3] i wskaż, jak rozdzielić trzy poziomy autorstwa. Jeśli chcesz, porównaj wykład Benedykta XVI w Ratyzbonie z jego audiencją z 20 września 2006 [4,5], skupiając się wyłącznie na funkcji cytatu oraz kontekście. Przygotuj sprostowanie fikcyjnej atrybucji. Nie trzeba powielać obraźliwych fragmentów historycznych, by przeprowadzić rzetelną analizę ich funkcji.
+
+## 3. Cztery wypowiedzi — przebieg pracy
+
+| Wypowiedź | Zakres | Proponowana długość |
+|---|---|---:|
+| 1. Własne stanowisko | Wskaż tezę, dwie przesłanki, konkretne źródło i jedno ograniczenie wniosku | 220–300 słów |
+| 2. Pytanie do innej osoby | Streść jej argument bez karykatury, zapytaj o jedną przesłankę | 100–150 słów |
+| 3. Kontrargument lub rozwinięcie | Podaj rzeczowy argument, który testuje określony wniosek, i wskaż jego podstawę | 150–220 słów |
+| 4. Synteza po rozmowie | Wskaż, co zmieniło się w Twojej argumentacji, co pozostaje otwarte i co można sprawdzić dalej | 200–280 słów |
+
+Nie wystarczy napisać „zgadzam się” lub „nie zgadzam się”. Można zachować własne stanowisko, a jednocześnie poprawić sposób jego uzasadniania. Nie wymaga się porzucenia przekonań religijnych ani ich przyjęcia. Jeżeli wątek pozostaje bez odpowiedzi, uczestnik może odnieść się do fikcyjnego kontrargumentu z materiału, zaznaczając, że jest to symulacja.
+
+## 4. Karta rozumowania przed wysłaniem wypowiedzi
+
+- Które konkretne zdanie próbuję uzasadnić?
+- Co w moim tekście jest cytatem, co parafrazą, a co własnym wnioskiem?
+- Czy przywołuję właściwego autora i numer fragmentu?
+- Czy moje przesłanki prowadzą do wniosku, czy wprowadzam dodatkową tezę bez uzasadnienia?
+- Jakie znaczenie mają tutaj określenia „wiara”, „rozum”, „dowód”, „prawda”?
+- Czy adresuję rzeczywisty argument rozmówcy zamiast przypisywać mu pogląd?
+- Która część sprawy pozostaje nierozstrzygnięta?
+- Czy wypowiedź zachowuje szacunek dla osoby niezależnie od poprawności jej argumentu?
+
+### Przykład poprawnej reakcji na sprzeciw
+
+„Rozumiem Twoje stanowisko tak, że chcesz oddzielić sposób uzasadnienia tez naukowych i teologicznych. Zgadzam się, że te metody nie są identyczne. Nie widzę jednak jeszcze podstawy do dalszego wniosku, iż nigdy nie mogą odnosić się do tego samego problemu. Czy wyjaśnisz, czy chodzi Ci o niezależność metod, czy całkowicie niezależny przedmiot poznania? Od tego zależy moja odpowiedź”.
+
+Przykład odpowiedzi nie zakłada, że rozmówca jest fideistą albo racjonalistą. Ustala znaczenie jego tezy. Jeżeli omyłkowo zrekonstruowaliśmy cudzy pogląd, po jego wyjaśnieniu należy skorygować streszczenie, nie bronić błędu jako własnej interpretacji.
+
+## 5. Reguły dyskusji oraz wskazówki dla moderatora
+
+Oceniamy argumenty i teksty, nie osobistą wartość uczestników, ich rodzinę ani przynależność do wspólnoty. Nie wymuszamy świadectwa wiary ani nie wyciągamy wniosków o osobistej moralności na podstawie pojedynczej wypowiedzi. Uczestnicy mogą zgłosić potrzebę dostępnego formatu tekstu, dodatkowego czasu lub alternatywnego zadania zgodnego z kryteriami. Nie publikujemy prywatnych wiadomości bez podstawy.
+
+Moderator może zaproponować pytania pomocnicze:
+- **Przypisanie:** który fragment źródła odpowiada przytoczonej tezie?
+- **Logika:** czy wniosek zachodzi także wtedy, gdy odrzucimy jedną przesłankę?
+- **Zakres:** czego ten argument nie rozstrzyga?
+- **Dialog:** czy druga osoba potwierdziłaby, że tak brzmi jej stanowisko?
+- **Korekta:** jaki wynik kontroli skłoniłby autora do zmiany uzasadnienia?
+
+Gdy pojawi się obrażanie osoby lub niepotwierdzone twierdzenie o jej życiu, moderator przerywa personalny spór, prosi o powrót do argumentu i stosuje właściwe zasady ochrony. Nie usuwa merytorycznej krytyki tylko dlatego, że odbiega od opinii wykładowcy. Sprostowanie błędnego cytatu powinno być widoczne dla uczestników, którzy mogli opierać się na błędzie.
+
+## 6. Kryteria oceny
+
+| Kryterium | Maksimum |
+|---|---:|
+| Cztery merytoryczne wypowiedzi zgodne z przebiegiem zadania | 4 |
+| Rzetelne cytowanie i rozróżnienie poziomów autorstwa | 4 |
+| Poprawność rekonstrukcji i logiki | 4 |
+| Uwzględnienie kontrargumentów i doprecyzowanie stanowiska | 4 |
+| Szacunek dla rozmówców i przejrzystość końcowej syntezy | 4 |
+
+Łącznie 20 punktów. Forum jest częścią planowanej kategorii aktywności forum o wadze 15% w kursie; niniejsza rubryka nie ustala samodzielnie wagi pojedynczego forum w Moodle. Proponowane oczekiwanie: cztery merytoryczne posty zgodnie z programem. Nie przyznaje się punktów za deklarowany światopogląd. Błędny cytat wymaga poprawy nawet przy wysokiej liczbie punktów w innych rubrykach.
+
+## Źródła
+
+1. Augustyn z Hippony. De doctrina christiana, II, 40. https://www.newadvent.org/fathers/12022.htm
+2. Tomasz z Akwinu. Summa contra Gentiles, I, 3 i 7. https://www.corpusthomisticum.org/scg1001.html
+3. Jan Paweł II. Fides et ratio. 1998, 38–43. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+4. Benedykt XVI. Meeting with the representatives of science, University of Regensburg. 12.09.2006. https://www.vatican.va/content/benedict-xvi/en/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html
+5. Benedykt XVI. General Audience. 20.09.2006. https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html
+
+Źródła sprawdzono podczas opracowywania sekcji 01; kontrola adresu wykładu podczas tego przebiegu. Materiał forum wymaga jeszcze recenzji i próby importu.
