@@ -12,3 +12,6 @@ modules:
   - type: book
     ref: book-02-harmonogram-i-terminarz
     name: "Harmonogram i terminarz kursu"
+  - type: book
+    ref: book-03-czesc-wstepna-i-ramowa
+    name: "Część wstępna i ramowa kursu MED.10"
