@@ -1,0 +1,123 @@
+# Zadanie zaliczeniowe 02.01 — analiza tekstu źródłowego: wiara i rozum u Tomasza z Akwinu
+
+**Sekcja 02 · przewidziane w programie Assignment · praca analityczna 1000 słów · 25% oceny końcowej kursu.** Instrukcja i rubryka do recenzji dydaktycznej. Nie nadano terminów ani automatycznej konfiguracji ocen w Moodle. Prowadzący potwierdzi termin i sposób oddania przed rozpoczęciem zadania.
+
+## 1. Cel i rezultat pracy
+
+Twoim zadaniem jest zrekonstruowanie określonego argumentu Tomasza z Akwinu, wyjaśnienie, co autor chce uzasadnić, jakie przesłanki przyjmuje i jak dochodzi do wniosku. Następnie porównaj rekonstrukcję z interpretacją Jana Pawła II i przedstaw własną ocenę argumentu. Nie chodzi o streszczenie całej filozofii tomistycznej ani o deklarację, że zgadzasz się z autorem. Oceniamy uczciwość intelektualną, pracę na tekście i siłę argumentacji.
+
+Efekty: identyfikacja źródła i kontekstu; rozróżnienie przesłanek filozoficznych i teologicznych; ocena, czy wniosek rzeczywiście wynika z przesłanek; trafne sformułowanie kontrargumentu; rozpoznanie granicy rozstrzygnięcia. Każdy student, niezależnie od światopoglądu, może uzyskać pełną ocenę.
+
+## 2. Wybierz jeden temat
+
+### A. Czy rozum może dojść do wszystkich prawd o Bogu?
+
+Odczytaj *Summa contra Gentiles*, I, 3–4 [1], następnie *Fides et ratio* 43–44 [3]. Rozróżnij prawdy, do których według Tomasza możliwe jest dojście rozumem naturalnym, od tych, które zachowują odrębny status w wierze. Wyjaśnij, dlaczego stwierdzenie ograniczeń rozumu nie jest tożsame z odrzuceniem jego wartości. W kontrargumencie rozważ problem dostępności uzasadnienia dla osoby, która nie przyjmuje przesłanek objawienia.
+
+### B. Czy prawda może przeczyć prawdzie?
+
+Odczytaj *Summa contra Gentiles*, I, 7 [1], i porównaj z *Fides et ratio* 34 [3]. Zrekonstruuj powiązanie zasady niesprzeczności z teologicznym przekonaniem autora o wspólnym źródle prawdy. Rozróżnij formalną sprzeczność zdań od pozornej rozbieżności terminów i od sporu o prawdziwość przesłanki. Rozważ, co można ocenić wspólnie w rozmowie z osobą o innym światopoglądzie.
+
+### C. Jak teologia korzysta z rozumu?
+
+Odczytaj *Summa theologiae*, I, q. 1, a. 8 [2] i *Fides et ratio* 43–44 [3]. Rozróżnij argumentację przyjmującą artykuły wiary jako przesłanki od argumentu skierowanego do rozmówcy, który tych przesłanek nie przyjmuje. Ustal, kiedy autor używa rozumu do wyjaśniania treści bądź odpierania zarzutów i czego taka procedura nie dowodzi bez dalszych danych.
+
+Nie łącz tematów w jedną szeroką pracę. Ogranicz analizę do określonego fragmentu i zagadnienia.
+
+## 3. Procedura krok po kroku
+
+### Krok 1. Metryka źródłowa
+
+Wpisz autora, tytuł, księgę, problem, artykuł lub numer, język, wydanie albo witrynę i datę dostępu. Zapisuj adres odczytanego tekstu. Jeśli używasz tłumaczenia, wskazuj tekst użytego przekładu. Samodzielną parafrazę na polski oznacz jako parafrazę, nie jako gotowy przekład filologiczny. W pracy użyj krótkich cytatów tylko tam, gdzie ich brzmienie ma znaczenie dla analizy, z odpowiednim przypisem. Nie wklejaj długich fragmentów zamiast własnej argumentacji.
+
+### Krok 2. Karta rekonstrukcji
+
+| Pole | Co wpisujesz |
+|---|---|
+| Problem | Jedno zdanie pytające, na które odpowiada wybrany fragment. |
+| Teza autora | Wniosek zapisany własnymi słowami, bez rozszerzania zakresu. |
+| P1 | Pierwsza przesłanka oraz jej źródło. |
+| P2 i następne | Wszystkie istotne przesłanki w oddzielnych wierszach. |
+| Reguła przejścia | Dlaczego autor przechodzi od przesłanek do wniosku? |
+| Status poznawczy | Rozumowanie, przesłanka filozoficzna, twierdzenie wiary albo inne. |
+| Kontrargument | Najpoważniejszy uzasadniony zarzut odnoszący się do wniosku lub przesłanki. |
+| Odpowiedź | Co można odpowiedzieć i jakie pytanie pozostaje otwarte? |
+
+Przy rozpoznawaniu przesłanek nie przyjmuj, że wyrażenia „rozum”, „wiara”, „dowód”, „tajemnica”, „nauka” mają w każdym dziele dokładnie współczesne znaczenia. Zdefiniuj je w kontekście fragmentu. Wskaż, jeśli używasz własnej kategorii porównawczej.
+
+### Krok 3. Napisz jednozdaniową tezę własnej pracy
+
+Przykład tezy do dalszego rozwinięcia: „Rozróżnienie rodzajów uzasadnienia pozwala Tomaszowi twierdzić, że rozum służy wierze, bez sprowadzania całego poznania teologicznego do demonstracji filozoficznej”. Nie kopiuj tej tezy i nie ograniczaj pracy do potwierdzenia jej słów. Możesz ją skorygować, odrzucić lub rozwinąć na podstawie źródła i argumentacji.
+
+### Krok 4. Sprawdź kontrargument
+
+Napisz taki zarzut, jaki rzeczywisty rozmówca mógłby sformułować uczciwie. Przykład: filozof nieprzyjmujący założenia teologicznego o wspólnym źródle prawdy może poprosić o niezależne uzasadnienie tego założenia. Odpowiedź nie polega na powtórzeniu założenia w innych słowach. Można osobno wskazać, co wynika dla kogoś, kto je przyjmuje, a co pozostaje wspólnym terenem rozmowy. Wskaż możliwość dalszego rozważania zamiast ogłaszać zwycięstwo w debacie.
+
+### Krok 5. Porównaj dwa teksty
+
+Wykorzystaj encyklikę Jana Pawła II jako późniejsze źródło interpretujące relację wiary i rozumu. Nie przypisuj Tomaszowi zdań sformułowanych przez papieża. Wyjaśnij podobieństwo, różnicę gatunku i kontekst historyczny. Oznacz własne wnioski wyraźnie, np. „Na podstawie tych fragmentów wnioskuję…”.
+
+## 4. Proponowana struktura około 1000 słów
+
+| Część | Orientacyjny rozmiar | Cel |
+|---|---:|---|
+| Wprowadzenie i wskazany fragment | 120 słów | Problem, teza, granica materiału. |
+| Rekonstrukcja argumentu Tomasza | 280 słów | Przesłanki, wniosek, sens terminów. |
+| Porównanie z drugim źródłem | 180 słów | Kontekst i zbieżności oraz ewentualne różnice. |
+| Kontrargument i odpowiedź | 280 słów | Poważny zarzut, odpowiedź i zakres jej uzasadnienia. |
+| Zakończenie | 140 słów | Własny uzasadniony sąd i pytanie otwarte. |
+
+Suma orientacyjna 1000 słów. Rozmiary części są wskazówką do organizacji pracy, nie dodatkowymi osobnymi limitami. Bibliografia oraz karta źródłowa nie zastępują argumentacji.
+
+```mermaid
+flowchart TD
+ A[Odczytaj tekst i wskaż miejsce] --> B[Ustal tezę i przesłanki]
+ B --> C[Sprawdź logikę i status przesłanek]
+ C --> D[Porównaj z drugim tekstem]
+ D --> E[Sformułuj możliwie mocny zarzut]
+ E --> F[Odpowiedz i wskaż granicę]
+ F --> G[Własna synteza i weryfikacja źródeł]
+```
+
+Opis alternatywny: od identyfikacji tekstu przejdź do argumentu, oceń jego przesłanki, porównaj z innym źródłem, a potem rozważ kontrargument, zakres odpowiedzi i sformułuj własny wniosek.
+
+## 5. Próba recenzji koleżeńskiej
+
+Partner czyta krótki fragment roboczy. Nie pyta, czy jesteś osobą wierzącą, lecz:
+1. Czy wniosek autora został poprawnie przypisany?
+2. Która przesłanka wymaga uzasadnienia?
+3. Czy kontrargument odpowiada rzeczywistemu stanowisku, czy jest jego uproszczeniem?
+4. Czy tekst jest samodzielny i zawiera odsyłacze?
+5. Czy można wskazać zdanie, które ma zbyt szeroki zakres?
+
+Zadanie korekty: uproszczenie „Tomasz uważa, że wszystko można udowodnić religią” zmień na precyzyjną rekonstrukcję zgodną z wybranym artykułem. „Jan Paweł II potwierdza, że nauka nie jest potrzebna” zastąp odczytem właściwego fragmentu encykliki; nie przypisuj autorowi tezy przeciwnej jego rozważaniom o roli rozumu. Pokaż w krótkiej notatce dwie poprawki dokonane po recenzji. Nie oceniaj partnera na podstawie prywatnego światopoglądu ani historii życia.
+
+## 6. Rubryka oceny (20 pkt)
+
+| Kryterium | 4 pkt | 2 pkt | 0 pkt |
+|---|---|---|---|
+| Źródło | Precyzyjna identyfikacja i poprawne przypisanie. | Częściowa identyfikacja, bez istotnego zniekształcenia. | Brak wiarygodnego źródła lub fikcyjne przypisanie. |
+| Rekonstrukcja | Jasne przesłanki i wniosek, zrozumiały zakres. | Teza rozpoznana, część przesłanek lub kroków pominięta. | Brak argumentu lub zasadnicza nadinterpretacja. |
+| Analiza poznawcza | Poprawnie rozdzielone rodzaje twierdzeń i uzasadnień. | Rozróżnienie częściowe. | Mylenie wiary, rozumu, danych i dowodów. |
+| Kontrargument | Trafny, silny i uczciwie omówiony wraz z ograniczeniem. | Zasadny, lecz mało rozwinięty albo niepełna odpowiedź. | Nie dotyczy stanowiska lub jest atakiem personalnym. |
+| Samodzielność i komunikacja | Własna argumentacja, rzetelne przypisy, jasny język. | Niejasności i drobne braki źródłowe. | Brak samodzielnego wywodu, nieuczciwe przypisanie cudzej pracy. |
+
+Oceny pośrednie 1 lub 3 można zastosować na podstawie konkretnych cech pracy. Wynik procentowy to zdobyte punkty podzielone przez 20, pomnożone przez 100. Wkład do oceny końcowej wynika z wagi 25% ustalonej w programie; np. 16/20 daje 80% i 20 punktów procentowych w całym kursie. Reguły postępowania w przypadku plagiatu pozostają zgodne z obowiązującym regulaminem, nie ustalamy na nowo sankcji.
+
+## 7. Przed oddaniem
+
+- Odczytałem wskazany fragment, a nie tylko komentarz.
+- Odróżniłem cytaty, parafrazy i argument własny.
+- Przypisy pozwalają odnaleźć miejsce w źródle.
+- Wskazałem przesłanki i zakres wniosku.
+- Przedstawiłem realny kontrargument.
+- Nie wymagamy ujawnienia światopoglądu ani cudzych danych osobowych.
+- Nie mylę tej pracy z końcowym esejem syntetycznym o długości 2000 słów.
+
+## Źródła
+
+1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
+2. Tomasz z Akwinu. Summa theologiae, I, q. 1, a. 8. Przekład angielski [Internet; dostęp 2026-12-23]. https://www.newadvent.org/summa/1001.htm
+3. Jan Paweł II. Fides et ratio. 14 IX 1998, nr 34, 43–44 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+
+**Status:** brak niezależnej recenzji i testu importu Moodle; diagram ma opis alternatywny.
