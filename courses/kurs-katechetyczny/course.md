@@ -1936,7 +1936,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 35.2. Natchnienie prorockie
 - Plik: `35_02_natchnienie_prorockie.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, siedem źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](35_02_natchnienie_prorockie.md).
 
 #### 35.3. Zapowiedź wylania Ducha
 - Plik: `35_03_zapowiedz_wylania_ducha.md`
