@@ -101,6 +101,7 @@
 ### Rok III · Semestr V
 
 - **Moduł 51:** Medycyna sercowo-naczyniowa
+  - [51.1. Ciągłość opieki i praktyka wspierania pacjenta](51_1_medycyna_sercowo_naczyniowa.md) — szkic do recenzji.
 - **Moduł 52:** Medycyna pulmonologiczna
 - **Moduł 53:** Medycyna neurologiczna
 - **Moduł 54:** Medycyna endokrynologiczna i metaboliczna
