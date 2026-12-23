@@ -1,0 +1,18 @@
+# Część wstępna i ramowa programu MED.10 – autorskie materiały dydaktyczne.
+book:
+  name: "Część wstępna i ramowa kursu MED.10"
+  intro: |
+    Wprowadzenie do odpowiedzialnej nauki masażu: etyka, przygotowanie
+    i granice kompetencji. Materiał rozwijany zgodnie ze spisem kursu.
+  intro_format: markdown
+  numbering: 1
+  customtitles: 0
+  revision: 1
+  chapters:
+    - title: "Przedmowa – służba bliźniemu w prawdzie, pięknie i sprawiedliwości"
+      subchapter: false
+      content_file: "chapters/01-przedmowa-sluzba-blizniemu.md"
+      hidden: false
+  completion:
+    enabled: true
+    type: view
