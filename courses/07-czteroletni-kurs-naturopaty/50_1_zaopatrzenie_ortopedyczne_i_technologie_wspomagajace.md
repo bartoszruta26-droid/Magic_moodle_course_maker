@@ -1,0 +1,97 @@
+# 50.1. Zaopatrzenie ortopedyczne i technologie wspomagające — od potrzeb funkcjonalnych do bezpiecznego użytkowania
+
+**Moduł 50 · Rok II, semestr IV.** Materiał praktyczny do recenzji klinicznej i technicznej, 4 godziny dydaktyczne. Symulacje na kartach fikcyjnych, z wykorzystaniem nieobciążonych przykładowych produktów lub schematów. Uczestnicy nie dopasowują protez i ortez do osób, nie wykonują transferów z obciążeniem, nie testują schodów ani nie zmieniają ograniczeń obciążania kończyn. Rzeczywisty dobór, dopasowanie i trening należą do kompetentnego zespołu.
+
+## 1. Efekty uczenia się
+
+Po zakończeniu zajęć uczestnik rozróżnia główne grupy wyrobów wspomagających mobilność i funkcjonowanie, umie zebrać opis potrzeby oraz warunków środowiskowych, potrafi wskazać etapy indywidualnego doboru, kontroli i edukacji użytkownika. Ocenia kompletność dokumentacji, rozpoznaje sygnały nieprawidłowego dopasowania, usterki oraz sytuacje wymagające ponownej konsultacji. Potrafi wyjaśnić drogę uzyskania informacji o zaopatrzeniu w polskim systemie bez obiecywania refundacji i bez wystawiania zleceń poza uprawnieniami.
+
+## 2. Różne produkty odpowiadają na różne potrzeby
+
+| Kategoria | Możliwy cel funkcjonalny | O co trzeba zapytać osobę kwalifikującą |
+|---|---|---|
+| Laska, kule, chodzik, balkonik | Wsparcie bezpiecznego poruszania się. | Jaki rodzaj i sposób użytkowania odpowiada ograniczeniom, zdolności chwytu, równowadze i warunkom? |
+| Orteza kończyny lub tułowia | Wsparcie określonej funkcji lub stabilizacji zgodnie ze wskazaniem. | Jaki jest cel, zakres dopuszczalnego ruchu, zasady użytkowania i kontroli skóry? |
+| Proteza | Wspomaganie funkcji związanej z brakiem części kończyny. | Czy wykonano ocenę, dopasowanie, trening i plan kontroli? |
+| Wózek manualny lub elektryczny | Mobilność, pozycjonowanie i uczestnictwo. | Potrzeby posturalne, środowisko, transport, ergonomia oraz szkolenie. |
+| Siedziska, poduszki, podpory | Wsparcie pozycji i indywidualnych potrzeb w odciążaniu. | Ryzyko ucisku, dopasowanie, integracja z pozostałymi elementami i kontrola. |
+| Technologie komunikacyjne i sterowanie | Dostęp do komunikacji, sterowania lub informacji. | Wymagania wzrokowe, słuchowe, poznawcze, ruchowe i prywatność. |
+
+Produkt nie jest pełnym świadczeniem samoistnie. Wytyczne WHO z 2023 r. dla wózków opisują znaczenie indywidualnego procesu obejmującego dobór, dopasowanie, szkolenie i kontrolę [1]. Ta zasada jest też przydatna jako struktura rozmowy o innych produktach, lecz nie należy stosować parametrów jednej kategorii do innej. WHO udostępnia materiały Learning on TAP dotyczące technologii wspomagających [2]; ukończenie e-learningu nie jest automatycznym potwierdzeniem uprawnień klinicznych.
+
+## 3. Stacja I. Potrzeba funkcjonalna i warunki środowiskowe
+
+Prowadzący przekazuje opis fikcyjnej osoby, która po chorobie zgłasza trudność w przemieszczaniu się po mieszkaniu. Uczestnik nie wybiera od razu modelu urządzenia. Najpierw ustala, do jakich czynności osoba chce wrócić i na jakich dystansach. Pyta o obecny rodzaj pomocy, wcześniejsze upadki, trudności wzrokowe, słuchowe i komunikacyjne, możliwości chwytu, tolerancję wysiłku i potrzebę pomocy drugiej osoby. Informacje o rozpoznaniu, aktualnych ograniczeniach po zabiegu, dopuszczalnym obciążaniu kończyn oraz planie leczenia pozyskuje od uprawnionego zespołu. Nie wymyśla ich na podstawie wyglądu lub jednego objawu.
+
+Zaznacz na fikcyjnym planie mieszkania miejsca, w których ma być wykonywana czynność: łóżko, wejście do łazienki, przestrzeń między meblami, próg i droga do windy. Porównaj sytuację w pomieszczeniu z drogą na zewnątrz. Zwróć uwagę na nawierzchnię, oświetlenie, możliwy odpoczynek, śliskość, przeszkody, warunki pogodowe i dostępność transportu. Ustal, czy użytkownik chce i może bezpiecznie obsługiwać dane rozwiązanie oraz czy potrzebuje przeszkolenia opiekuna.
+
+**Karta potrzeb:**
+- Czynność i cel wyrażone przez osobę: ...
+- Obecne możliwości, bariery i urządzenia: ...
+- Ograniczenia kliniczne potwierdzone przez zespół: ...
+- Otoczenie i transport, w tym dostęp do zasilania w przypadku urządzeń elektrycznych: ...
+- Potrzeba dopasowania i szkolenia, odpowiedni specjalista: ...
+- Kryterium, po którym osoba pozna, że produkt pomaga: ...
+- Zgoda, wybór i preferencje: ...
+
+Cel „powinien chodzić bez pomocy” może być oczekiwaniem otoczenia, a nie celem osoby. Bardziej precyzyjny opis to np. bezpieczne dotarcie do łazienki z ustalonym wsparciem. Nie uznawaj korzystania ze sprzętu za niepowodzenie terapii ani za dowód braku samodzielności.
+
+## 4. Stacja II. Cztery etapy świadczenia według WHO
+
+```mermaid
+flowchart TD
+ A[Indywidualna ocena i preferencje] --> B[Dobór przez kompetentnego specjalistę]
+ B --> C[Dopasowanie i kontrola produktu]
+ C --> D[Szkolenie użytkownika i ewentualnie opiekuna]
+ D --> E[Ponowna ocena funkcji i bezpieczeństwa]
+ E --> F{Zmiana potrzeb lub problem?}
+ F -- Tak --> A
+ F -- Nie --> G[Ustalona obserwacja i kontakt do serwisu]
+```
+
+**Opis alternatywny:** proces zaczyna się od oceny potrzeb, następnie następuje dobór i dopasowanie produktu przez kompetentny zespół. Użytkownik otrzymuje szkolenie i instrukcję, po czym ocenia się bezpieczeństwo i realizację celu. W razie problemu lub zmiany potrzeb proces należy odpowiednio ponowić.
+
+Zadanie: uporządkuj fikcyjne dokumenty od skierowania po kontrolę. Brakuje karty potwierdzającej dopasowanie. Czy sam zakup produktu wystarcza do pilotażu użytkowania? Nie; wyjaśnij brak z odpowiedzialną osobą. W innym przypadku jest karta dopasowania, ale użytkownik nie otrzymał instrukcji i nie potrafi wyjaśnić, jak uzyskać pomoc po awarii. Uzupełnij potrzebę szkolenia i kontaktu, zamiast uznać zakup za ukończenie świadczenia.
+
+## 5. Stacja III. Wstępny przegląd produktu i instrukcji
+
+Na nieobciążonym przykładowym produkcie wskaż miejsca, których stan należałoby sprawdzić zgodnie z instrukcją producenta: kompletność części, widoczne uszkodzenia, elementy regulowane, stan powierzchni kontaktu z ciałem, zabezpieczenia i etykietę identyfikującą. Nie rozkręcaj napędu elektrycznego, nie przerabiaj blokad, nie wykonuj samodzielnie napraw konstrukcyjnych i nie zmieniaj ustawień ortezy. Zgłoszenie usterki do odpowiedniej osoby ma pierwszeństwo przed improwizowanym naprawianiem.
+
+| Element wymagający kontroli | Sygnał problemu | Postępowanie organizacyjne |
+|---|---|---|
+| Dokumentacja wyrobu | Brak identyfikacji i instrukcji | Ustal produkt i źródło dokumentów. |
+| Elementy nośne | Pęknięcie, odkształcenie lub luz | Nie dopuszczaj do użytkowania bez oceny serwisowej; pomóż zapewnić bezpieczną alternatywę z zespołem. |
+| Dopasowanie | Nowy ból, ślizganie, ucisk, zmiana funkcji | Zgłoś do oceny dopasowania, nie przerabiaj na własną rękę. |
+| Powierzchnia kontaktu | Zgłaszane uszkodzenie skóry lub utrzymujące się zaczerwienienie | Potrzebna właściwa ocena i decyzja o dalszym użytkowaniu; nie bagatelizuj u osób z zaburzeniami czucia. |
+| Urządzenie elektryczne | Alarm, nieoczekiwany ruch, problemy z ładowaniem | Przerwij używanie, jeśli niebezpieczne; postępuj według instrukcji i skontaktuj się z serwisem. |
+
+W realnej sytuacji stanowisko powinno zapewnić bezpieczeństwo, dostępność i prywatność. Nie proponuj osobie poruszania się bez potrzebnego sprzętu, jeżeli sprzęt uległ awarii; wspólnie z właściwą osobą zorganizuj bezpieczne rozwiązanie zastępcze.
+
+## 6. Stacja IV. Edukacja, kontrola efektów i organizacja zaopatrzenia
+
+Ćwiczenie teach-back: wyjaśnij fikcyjnemu użytkownikowi, gdzie znajdzie instrukcję, jak skontaktować się z serwisem, jakie sygnały zgłosić oraz kiedy odbędzie się kontrola. Następnie poproś o odtworzenie tych informacji własnymi słowami. Jeśli uczestnik nie potrafi czegoś powtórzyć, zmień formę wyjaśnienia. Nie wystarczy pytanie „Czy wszystko jasne?”. W rzeczywistym szkoleniu praktycznych umiejętności transferu, chodzenia i obsługi określonego urządzenia należy przestrzegać nadzoru oraz zaleceń indywidualnych.
+
+W polskim systemie NFZ publikuje informacje o zaopatrzeniu w wyroby medyczne na zlecenie [3]. Zlecenia wystawiają osoby uprawnione, w zależności od konkretnego produktu i podstawy prawnej. Nie każda osoba związana z rehabilitacją ma kompetencję do wystawienia każdego zlecenia. W ćwiczeniu odnajdź oficjalną stronę NFZ, datę, wymagany dokument, miejsce realizacji i sposób sprawdzenia aktualnych zasad. Nie obiecuj konkretnej kwoty, okresu lub refundacji bez potwierdzenia aktualnych przepisów i danych osoby.
+
+## 7. Sześć przypadków i klucz
+
+| Fikcyjna sytuacja | Rozwiązanie |
+|---|---|
+| A. Osoba po operacji otrzymała propozycję kul, ale nie ma danych o dozwolonym obciążeniu | Zgłoś potrzebę uzupełnienia zaleceń przez właściwy zespół; nie ustalaj obciążenia. |
+| B. Wózek mieści się w salonie, lecz użytkownik nie ma możliwości dojazdu do łazienki | Uwzględnij środowisko, uzgodnij ocenę pomieszczeń i funkcjonalny dobór, nie nakazuj ryzykownych manewrów. |
+| C. Nowy ból i uszkodzenie skóry pod ortezą | Zorganizuj właściwą ocenę i bezpieczną decyzję co do użytkowania; nie przecinaj ani nie doginaj ortezy. |
+| D. Użytkownik zgłasza uszkodzenie elementu nośnego balkonika | Wyłącz niebezpieczny produkt z użytkowania w bezpieczny sposób, zapewnij kontakt z zespołem i serwisem. |
+| E. Osoba potrzebuje urządzenia komunikacyjnego, opiekun wybiera ustawienia bez jej udziału | Włącz użytkownika do oceny zgodnie z możliwościami, chroniąc wolę, prywatność i dostępność komunikacji. |
+| F. Sprzedawca obiecuje pełną refundację bez sprawdzenia zlecenia | Poproś o zweryfikowanie uprawnień i aktualnych zasad NFZ; nie potwierdzaj obietnicy. |
+
+Przy nowym silnym bólu, nagłych zaburzeniach neurologicznych, poważnym urazie lub ciężkiej duszności podczas użytkowania sprzętu należy przerwać planowe czynności i zapewnić właściwą pomoc, przy zagrożeniu życia 112. Nie wykorzystuj produktu do sprawdzania, czy objawy ustąpią.
+
+Ocena: 20 pkt (4 potrzeba, 4 etapy świadczenia, 4 kontrola, 4 edukacja, 4 dokumentacja i bezpieczeństwo). Minimum 16/20 oraz brak krytycznego błędu: dopuszczenia uszkodzonego produktu, samodzielnej zmiany ograniczeń klinicznych, wykonania ryzykownego transferu bez kompetencji lub ignorowania zagrożenia.
+
+## Bibliografia
+
+1. World Health Organization. Wheelchair provision guidelines. Geneva: WHO; 2023. https://www.who.int/publications/i/item/9789240074521
+2. World Health Organization. Learning on TAP [Internet; dostęp 2026-12-23]. https://www.who.int/teams/health-product-policy-and-standards/assistive-and-medical-technology/assistive-technology/learning-on-tap
+3. Narodowy Fundusz Zdrowia. Zaopatrzenie w wyroby medyczne [Internet; dostęp 2026-12-23]. https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/zaopatrzenie-w-wyroby-medyczne/
+
+**Status:** praktyczne wprowadzenie do modułu. Przed wykorzystaniem konieczna niezależna weryfikacja kliniczna, techniczna i prawna, w tym aktualnych zasad zaopatrzenia, oraz pilotaż Moodle. Diagram posiada tekstową alternatywę; nie potwierdzono renderowania.
