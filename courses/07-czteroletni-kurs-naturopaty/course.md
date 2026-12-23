@@ -75,6 +75,7 @@
 - **Moduł 28:** Diagnostyka neurologiczna
   - [28.1. Uporządkowanie obserwacji i bezpieczne przekazywanie informacji](28_1_diagnostyka_neurologiczna.md) — szkic do recenzji.
 - **Moduł 29:** Diagnostyka endokrynologiczna
+  - [29.1. Diagnostyka endokrynologiczna – praktyczne rozpoznawanie potrzeb i granic interpretacji](29_1_diagnostyka_endokrynologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 30:** Diagnostyka gastroenterologiczna
 - **Moduł 31:** Diagnostyka nefrologiczna, urologiczna i ginekologiczna
 - **Moduł 32:** Diagnostyka ortopedyczna i reumatologiczna
