@@ -93,6 +93,7 @@
 - **Moduł 49:** Balneologia, hydroterapia, termoterapia i klimatoterapia
   - [49.1. Kwalifikacja, organizacja i ocena bezpieczeństwa](49_1_balneologia_hydroterapia_termoterapia_i_klimatoterapia.md) — szkic do recenzji.
 - **Moduł 50:** Zaopatrzenie ortopedyczne i technologie wspomagające
+  - [50.1. Od potrzeb funkcjonalnych do bezpiecznego użytkowania](50_1_zaopatrzenie_ortopedyczne_i_technologie_wspomagajace.md) — szkic do recenzji.
 
 ### Rok III · Semestr V
 
