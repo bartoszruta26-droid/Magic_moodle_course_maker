@@ -110,6 +110,7 @@
 - **Moduł 52:** Medycyna pulmonologiczna
   - [52.1. Praktyczne wsparcie ciągłości opieki](52_1_medycyna_pulmonologiczna.md) — szkic do recenzji.
 - **Moduł 53:** Medycyna neurologiczna
+  - [53.1. Medycyna neurologiczna – współpraca, bezpieczeństwo i funkcjonowanie pacjenta](53_1_medycyna_neurologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 54:** Medycyna endokrynologiczna i metaboliczna
 - **Moduł 55:** Medycyna gastroenterologiczna i hepatologiczna
 - **Moduł 56:** Medycyna nefrologiczna i urologiczna
