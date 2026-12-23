@@ -1,0 +1,101 @@
+# 97.1. Interdyscyplinarne kompetencje zawodów medycznych — integracja kwalifikacji MED w praktyce współpracy
+
+**Moduł 97 · Rok IV, semestr VIII.** Materiał praktyczny do recenzji prawnej, klinicznej i dydaktycznej; 4 godziny dydaktyczne. Stan źródeł sprawdzony 23.12.2026. Wszystkie przypadki, osoby i formularze są fikcyjne. Kurs czteroletni jest projektem autorskim, nie nadaje automatycznie państwowych kwalifikacji, uprawnień do zawodów medycznych ani wpisu do rejestru. W ćwiczeniach nie wykonujemy czynności medycznych na uczestnikach.
+
+## 1. Efekty i przygotowanie
+
+Uczestnik odróżnia efekt uczenia się, państwową kwalifikację w szkolnictwie branżowym, dyplom zawodowy, warunki wykonywania zawodu oraz upoważnienia w konkretnej sytuacji. Umie sprawdzić nazwę kwalifikacji w źródle urzędowym, ustalić datę i wersję regulacji, zidentyfikować osobę uprawnioną i warunki czynności. Potrafi zaprojektować ścieżkę współpracy kilku zawodów, bez sztucznego sumowania uprawnień lub zastępowania leczenia działaniami spoza kompetencji. Rozpoznaje sytuację, w której pierwszeństwo ma bezpieczeństwo pacjenta i przekazanie sprawy do odpowiedniego specjalisty.
+
+Do zajęć potrzebujemy tekstu ustawy o niektórych zawodach medycznych, rozporządzenia o wykazie czynności zawodowych, informacji o rejestrze zawodów medycznych, kart kwalifikacji szkolnych i arkusza współpracy. Korzystaj z witryn oficjalnych, nie z reklamy prywatnej szkoły. Jeżeli źródło jest archiwalne, odczytaj status aktu, tekst jednolity i akty zmieniające.
+
+## 2. Stacja I. Rozróżnienie kwalifikacji i zakresów zawodowych
+
+| Pojęcie | Pytanie kontrolne | Przykład |
+|---|---|---|
+| Efekt uczenia się | Co słuchacz powinien wiedzieć lub potrafić w warunkach dydaktycznych? | Poprawny opis źródła i metody pomiaru. |
+| Kwalifikacja szkolnictwa branżowego | Jaki symbol, nazwa i wymagania zostały określone urzędowo? | MED.10 w zawodzie technik masażysta. |
+| Dyplom zawodowy | Czy zostały spełnione wymagania edukacyjne i egzaminacyjne? | Dokument państwowy, a nie zaświadczenie autorskiego kursu. |
+| Warunki wykonywania zawodu medycznego | Jakie wymagania ustawowe są właściwe dla danego zawodu? | Weryfikacja dokumentów i wymaganego wpisu do rejestru. |
+| Zakres konkretnego działania | Czy zawód, kwalifikacje, stan pacjenta i warunki pozwalają wykonać czynność? | Opis podstawy prawnej, zlecenia jeśli wymagane i oceny klinicznej. |
+
+Ustawa o niektórych zawodach medycznych z 17 sierpnia 2023 r., tekst jednolity ogłoszony w 2025 r. [1], wymienia m.in. technika masażystę, opiekuna medycznego, terapeutę zajęciowego i podiatrę. Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. określa szczegółowy wykaz czynności [2]. Samo rozpoznanie nazwy zawodu na liście nie wystarcza do ustalenia uprawnienia do konkretnej czynności. W niektórych przypadkach istotne są szczegółowe warunki zależne od sposobu uzyskania kwalifikacji, zlecenia, miejsca wykonywania działania lub współpracy z innym specjalistą. Ministerstwo Zdrowia opisuje również procedurę wpisu do centralnego rejestru osób uprawnionych [3].
+
+**Ważna korekta terminologiczna programu autorskiego:** występujące w spisie programu powiązanie podologii z MED.06 nie odpowiada urzędowemu przypisaniu kwalifikacji. MED.06 dotyczy prac w zakresie protetyki dentystycznej, ortodoncji i epitez twarzy (technik dentystyczny) [4]. Podolog w szkolnictwie branżowym ma kwalifikację FRK.05 [5]. Podiatra jest natomiast odrębnym zawodem wymienionym w ustawie o niektórych zawodach medycznych [1]. Nie wolno utożsamiać tych nazw ani przedstawiać kursu autorskiego jako uzyskania którejkolwiek z tych kwalifikacji.
+
+### Porównanie pięciu kart źródłowych
+
+| Symbol lub zawód | Źródło identyfikacji | Wniosek praktyczny dla kursu |
+|---|---|---|
+| MED.10 | Materiały urzędowe ZPE dotyczące technika masażysty [6] | Tematy masażu służą nauce; dyplom i formalne warunki są odrębne. |
+| MED.13 | Materiały urzędowe ZPE dotyczące terapeuty zajęciowego [7] | Zajęcia z terapii zajęciowej nie nadają automatycznie tytułu zawodowego. |
+| MED.14 | Informator egzaminu zawodowego dla określonego okresu kształcenia [8] | Należy sprawdzić wersję właściwą dla daty rozpoczęcia kształcenia. |
+| MED.06 | Rejestr kwalifikacji [4] | Jest to kwalifikacja związana z techniką dentystyczną, nie podologią. |
+| FRK.05 oraz podiatra | Klasyfikacja szkolna [5] oraz ustawa medyczna [1] | Odrębne podstawy i wymagania; nie utożsamiać. |
+
+Uczestnik przygotowuje trzy własne karty na podstawie źródeł. W każdej wpisuje pełną nazwę, datę, podstawę, zakres, wymagany dokument i co pozostaje do sprawdzenia. Jeżeli informator zmienia się zależnie od rocznika, oznacza rocznik w karcie. Nie składa dokumentów urzędowych i nie posługuje się danymi rzeczywistych osób.
+
+## 3. Stacja II. Matryca odpowiedzialności przy wspólnym celu
+
+Fikcyjna osoba po leczeniu szpitalnym ma ograniczoną samodzielność i potrzebuje pomocy w organizacji powrotu do życia domowego. Nie ustalono aktualnych ograniczeń klinicznych ani zleceń. Zamiast budować uniwersalny pakiet „leczenie, rehabilitacja, podologia i masaż”, grupa identyfikuje cele oraz zadania i wskazuje, które informacje powinny przede wszystkim pochodzić od lekarza lub innego uprawnionego specjalisty.
+
+| Zadanie do zaplanowania | Informacja potrzebna przed działaniem | Odpowiedzialność |
+|---|---|---|
+| Ocena nowych objawów | Aktualny stan, objawy i czas ich pojawienia się | Właściwa ocena medyczna, pilna gdy potrzebna. |
+| Wsparcie czynności codziennych | Funkcja, preferencje, bezpieczeństwo i zakres zlecenia, jeśli wymagany | Osoby odpowiednio kompetentne w opiece lub terapii zajęciowej. |
+| Dobór planu ruchowego | Rozpoznanie, przeciwwskazania, stan i cel | Uprawniony zespół realizujący odpowiednie świadczenia. |
+| Zaplanowanie masażu | Kwalifikacja, przeciwwskazania, cel i warunki | Osoba uprawniona, w ramach aktualnych czynności zawodowych. |
+| Problem w obrębie stopy | Charakter zmiany, objawy alarmowe, ryzyko, granice usługi | Odpowiedni specjalista, w razie potrzeby lekarz. |
+| Edukacja | Zalecenia zespołu, potrzeby komunikacyjne i zrozumienie | Członkowie zespołu w granicach właściwych kompetencji. |
+
+Nie należy traktować ogólnej tabeli jako wykazu czynności dopuszczonych ustawowo. Do każdej konkretnej czynności należy powrócić do właściwego załącznika rozporządzenia [2] i innych przepisów dotyczących danego zawodu. Jeżeli brak jasności, wstrzymaj niepilne działanie i skonsultuj.
+
+```mermaid
+flowchart TD
+ A[Wspólny cel osoby] --> B[Weryfikacja potrzeb i bezpieczeństwa]
+ B --> C{Obecne zagrożenie?}
+ C -- Tak --> D[Właściwa pilna pomoc]
+ C -- Nie --> E[Rozpisz konkretne czynności]
+ E --> F[Sprawdź kwalifikacje, zakres, warunki i zlecenie]
+ F --> G{Warunki spełnione?}
+ G -- Nie --> H[Przekazanie do kompetentnego zespołu]
+ G -- Tak --> I[Wykonanie przez osobę uprawnioną]
+ I --> J[Dokumentacja i ponowna ocena celu]
+```
+
+**Opis alternatywny:** zacznij od celu i bezpieczeństwa osoby. Przy zagrożeniu uruchom pilną pomoc. W pozostałych sytuacjach rozdziel czynności, sprawdź kompetencje i warunki. Brak uprawnienia oznacza przekazanie do właściwej osoby, nie samodzielne poszerzenie zakresu działania. Udokumentuj rezultat.
+
+## 4. Stacja III. Współpraca i przekazywanie informacji
+
+Przygotuj przekazanie fikcyjnej osoby między dwoma członkami zespołu. Zapis: sytuacja i aktualny stan, istotne informacje tła potwierdzone w dokumentacji, obserwacje bez rozpoznawania przyczyny, pytanie do adresata i oczekiwany następny krok. Nie kopiujesz całej dokumentacji do prywatnego komunikatora ani nie wykorzystujesz informacji medycznych w materiałach dydaktycznych. Na potrzeby symulacji używaj jedynie neutralnych identyfikatorów.
+
+Jeżeli osoba odmawia określonej czynności lub potrzebuje pomocy komunikacyjnej, należy to uwzględnić, bez nacisku i bez przypisywania jej złej woli. Członkowie zespołu nie uzależniają udzielenia pomocy od przyjęcia przekonań, wyboru określonej komplementarnej metody lub zgody na reklamowe wykorzystanie historii.
+
+## 5. Stacja IV. Sześć przypadków i klucz
+
+| Fikcyjna sytuacja | Rozwiązanie |
+|---|---|
+| A. Absolwent prywatnego kursu nazywa zaświadczenie dyplomem technika masażysty | Sprawdź rodzaj dokumentu, formalne warunki i rejestr; nie potwierdzaj tytułu bez podstaw. |
+| B. W spisie programu podolog ma symbol MED.06 | Skonfrontuj z rejestrem [4] i podstawą szkolną [5]; oznacz niezgodność, nie rozpowszechniaj tej identyfikacji. |
+| C. Dwie osoby posiadają odmienne ścieżki uzyskania kwalifikacji opiekuna medycznego | Sprawdź właściwe postanowienia wykazu i warunki dla każdej osoby; nie przyjmuj, że zakres jest identyczny. |
+| D. Pacjent w trakcie planowej opieki ma nagłą ciężką duszność | Przerwij niepilne czynności, uruchom odpowiednią pomoc (112 przy zagrożeniu). Nie opóźniaj jej dyskusją o uprawnieniach. |
+| E. Zespół chce powierzyć osobie bez właściwego przygotowania czynność, ponieważ jest niedobór personelu | Brak kadry nie nadaje kompetencji. Przekaż problem odpowiedzialnej osobie i zapewnij bezpieczne rozwiązanie. |
+| F. Uczestnik chce publikować dokumentację rzeczywistego pacjenta jako przykład portfolio | Nie publikuj; użyj danych syntetycznych, respektując obowiązki ochrony danych i poufności. |
+
+## 6. Ocena uczestnika i plan rozwoju
+
+20 pkt: poprawność identyfikacji źródeł 4, odróżnienie kwalifikacji od uprawnień 4, matryca czynności 4, przekazywanie informacji 4, bezpieczeństwo 4. Minimum 16/20 i brak błędu krytycznego (fałszywe przypisanie uprawnienia, ryzykowna czynność bez kompetencji, naruszenie poufności lub opóźnianie pomocy). Wynik jest oceną dydaktyczną w autorskim kursie, nie certyfikatem państwowym. 
+
+Plan rozwoju indywidualnego: wskaż, w jakim zakresie chcesz rozwijać kompetencje, jakie kwalifikacje rzeczywiście posiadasz, które działania wymagają dalszej formalnej edukacji i jakie źródło potwierdza wymagania. Weryfikuj aktualność przepisów przed zastosowaniem, a nie tylko przy pierwszym czytaniu rozdziału. W razie wątpliwości co do uprawnień skorzystaj z kompetentnej porady prawnej lub właściwej instytucji.
+
+## Bibliografia
+
+1. Obwieszczenie Marszałka Sejmu RP z 7 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o niektórych zawodach medycznych. Dz.U. 2025 poz. 1730. https://eli.gov.pl/eli/DU/2025/1730/ogl
+2. Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. w sprawie szczegółowego wykazu czynności zawodowych osób wykonujących niektóre zawody medyczne. Dz.U. 2025 poz. 626. https://eli.gov.pl/eli/DU/2025/626/ogl
+3. Ministerstwo Zdrowia. Centralny Rejestr Osób Uprawnionych do Wykonywania Zawodu Medycznego [Internet; dostęp 2026-12-23]. https://www.gov.pl/web/zdrowie/centralny-rejestr-osob-uprawnionych-do-wykonywania-zawodu-medycznego
+4. Zintegrowany Rejestr Kwalifikacji. MED.06, wykonywanie i naprawa wyrobów z zakresu techniki dentystycznej [Internet; dostęp 2026-12-23]. https://rejestr.kwalifikacje.gov.pl/frontend/index.php?id=13382&r=kwalifikacja%2Fview&sort=numer
+5. Rozporządzenie Ministra Edukacji i Nauki z 27 stycznia 2021 r. zmieniające klasyfikację zawodów szkolnictwa branżowego. Dz.U. 2021 poz. 211. https://api.sejm.gov.pl/eli/acts/DU/2021/211/text.html
+6. Zintegrowana Platforma Edukacyjna. Egzamin zawodowy – Technik masażysta MD [Internet; dostęp 2026-12-23]. https://zpe.gov.pl/a/egzamin-zawodowy/DguU25Xdv
+7. Zintegrowana Platforma Edukacyjna. Egzamin zawodowy – Terapeuta zajęciowy MD [Internet; dostęp 2026-12-23]. https://zpe.gov.pl/a/egzamin-zawodowy/DGjj49QcI
+8. Centralna Komisja Egzaminacyjna. Opiekun medyczny (MED.14) – informator dla kształcenia rozpoczętego od 1 lutego 2025 r. [Internet; dostęp 2026-12-23]. https://egzaminy.gov.pl/cke/arkusze/2026-2027/egzamin-zawodowy/opiekun-medyczny-med14-obowiazuje-dla-ksztalcenia-rozpoczetego-od-1-lutego-2025-r/opiekun-medyczny-kwalifikacja-med-14-po-01-02-25
+
+**Przed publikacją:** niezależna recenzja prawna i kliniczna, weryfikacja aktualnych aktów i warunków szczególnych, recenzja dydaktyczna i import Moodle. Diagram ma alternatywę tekstową; nie potwierdzono renderowania.
