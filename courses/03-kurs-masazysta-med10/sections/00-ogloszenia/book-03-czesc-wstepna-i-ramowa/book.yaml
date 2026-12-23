@@ -7,11 +7,15 @@ book:
   intro_format: markdown
   numbering: 1
   customtitles: 0
-  revision: 1
+  revision: 2
   chapters:
     - title: "Przedmowa – służba bliźniemu w prawdzie, pięknie i sprawiedliwości"
       subchapter: false
       content_file: "chapters/01-przedmowa-sluzba-blizniemu.md"
+      hidden: false
+    - title: "Status prawny kursu i pojęcie masażysty certyfikowanego"
+      subchapter: false
+      content_file: "chapters/02-status-prawny-kursu.md"
       hidden: false
   completion:
     enabled: true
