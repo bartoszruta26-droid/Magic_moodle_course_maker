@@ -931,7 +931,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 16.3. Rozum
 - Plik: `16_03_rozum.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, cztery źródła i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](16_03_rozum.md).
 
 #### 16.4. Rada
 - Plik: `16_04_rada.md`
