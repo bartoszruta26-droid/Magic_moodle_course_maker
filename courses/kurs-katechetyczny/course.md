@@ -4313,7 +4313,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 79.4. Prawo wewnętrzne wspólnoty
 - Plik: `79_04_prawo_wewnetrzne_wspolnoty.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, siedem źródeł i Mermaid. Rekonstrukcja do porównania z oryginałem, pełny standard, recenzja i Moodle otwarte. [Materiał](79_04_prawo_wewnetrzne_wspolnoty.md).
 
 #### 79.5. Prawo kanoniczne
 - Plik: `79_05_prawo_kanoniczne.md`
