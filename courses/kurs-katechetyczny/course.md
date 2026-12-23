@@ -1932,7 +1932,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 35.1. Duch Boży w Starym Testamencie
 - Plik: `35_01_duch_bozy_w_starym_testamencie.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć stacji, osiem źródeł, Mermaid. Standard pełnej lekcji, recenzja i Moodle otwarte. [Materiał](35_01_duch_bozy_w_starym_testamencie.md).
 
 #### 35.2. Natchnienie prorockie
 - Plik: `35_02_natchnienie_prorockie.md`
