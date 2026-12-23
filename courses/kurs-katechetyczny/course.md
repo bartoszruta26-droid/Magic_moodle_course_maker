@@ -4305,7 +4305,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 79.2. Godność i wolność osoby
 - Plik: `79_02_godnosc_i_wolnosc_osoby.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, cztery źródła. Rekonstrukcja do porównania z oryginałem, recenzja i Moodle otwarte. [Materiał](79_02_godnosc_i_wolnosc_osoby.md).
 
 #### 79.3. Prawa rodziny i Rodu
 - Plik: `79_03_prawa_rodziny_i_rodu.md`
