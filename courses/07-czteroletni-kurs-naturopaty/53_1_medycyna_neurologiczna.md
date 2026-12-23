@@ -1,0 +1,111 @@
+# 53.1. Medycyna neurologiczna – współpraca, bezpieczeństwo i funkcjonowanie pacjenta
+
+*Moduł 53 czteroletniego kursu naturopaty. Wprowadzenie do opieki zespołowej oraz wspierania funkcjonowania osób z chorobami neurologicznymi. W odróżnieniu od modułu 28 o diagnostyce akcent pada na praktykę współpracy, bezpieczeństwo i respektowanie planu prowadzącego zespołu. Kurs nie nadaje uprawnień do leczenia chorób neurologicznych ani wykonywania zastrzeżonych czynności.*
+
+## Cele i przygotowanie
+
+Uczestnik potrafi odróżnić utrwalone ograniczenia funkcjonalne od nagłego pogorszenia, rozpoznać sygnały wymagające pilnej pomocy, ująć cel osoby w języku codziennych czynności, uwzględnić plan opieki i przygotować rzeczową informację dla właściwego specjalisty. Potrafi pomóc w organizacji bezpiecznej przestrzeni i rozmowy bez podejmowania decyzji terapeutycznych za pacjenta.
+
+Warsztat 180 minut. Materiały: fikcyjny plan wypisu ze szpitala, karta zgłoszeń pacjenta, opis mieszkania, arkusz celów, zegar do scenariusza alarmowego. Nie przeprowadza się prób chodu bez asekuracji, badania czucia przez bolesne bodźce, testowania połykania na ludziach ani prowokowania napadów. Nie odstawia się żadnego leku. Wszystkie dane osobowe są syntetyczne.
+
+## 1. Trzy poziomy opieki w neurologii
+
+Choroba neurologiczna może wpływać jednocześnie na ruch, czucie, widzenie, komunikację, poznanie, sen, nastrój i funkcjonowanie społeczne. Odpowiedni plan medyczny uwzględnia nie tylko nazwę choroby, lecz także jej przebieg, ryzyko powikłań, leki i potrzeby osoby. Wytyczne NICE dotyczące rehabilitacji po udarze [1] i opieki w chorobie Parkinsona [2] wskazują na wartość współpracy wielospecjalistycznej.
+
+| Poziom | Praktyczne pytanie | Odpowiedzialność |
+|---|---|---|
+| Rozpoznawanie zagrożenia | Czy pojawiło się nowe lub szybko narastające zaburzenie? | Każdy może zauważyć sygnał i uzyskać pomoc. |
+| Ocena kliniczna i leczenie | Jaka jest przyczyna, przebieg i właściwe leczenie? | Uprawniony lekarz i zespół według kompetencji. |
+| Wsparcie funkcjonowania | Co osoba chce samodzielnie robić i jakiego wsparcia potrzebuje? | Współpraca z fizjoterapeutą, terapeutą zajęciowym, neurologopedą i innymi specjalistami. |
+| Codzienna organizacja | Czy plan jest dostępny, zrozumiały i wykonalny? | Osoba, opiekunowie za zgodą i uczestnicy opieki w granicach swoich ról. |
+
+Naturopata nie zastępuje tych specjalistów, nawet jeśli posiada wiedzę teoretyczną dotyczącą ich metod. Każde działanie zdrowotne powinno opierać się na rzeczywistych uprawnieniach osoby, nie na nazwie kursu. Wsparcie niemedyczne może polegać na ułatwieniu organizacji wizyty, wysłuchaniu potrzeb lub pomocy w zrozumieniu i realizacji uzgodnionego planu bez samodzielnego modyfikowania leczenia.
+
+## 2. Pracownia pierwsza: stan nagły a utrwalone zaburzenia
+
+Przypadek fikcyjny: osoba po udarze od ośmiu miesięcy ma osłabienie lewej ręki. Dziś nagle nie potrafi wypowiedzieć prostego zdania, a jej twarz wygląda inaczej niż dotychczas. To nie jest podstawa do kontynuacji ćwiczeń ani próby poprawienia mowy domową techniką. Polskie informacje publiczne wskazują, że nagłe zaburzenie mowy, osłabienie kończyny lub asymetria twarzy wymagają natychmiastowego wezwania pomocy [3]. Objawy, które ustąpiły, również wymagają pilnej oceny.
+
+Uczestnik odgrywa telefon do dyspozytora bez rzeczywistego połączenia. Przekazuje adres, obserwowane objawy, przybliżony wiek, stan przytomności i oddychania oraz moment początku objawów lub ostatnią chwilę, kiedy osoba funkcjonowała jak zwykle. Nie opóźnia wezwania pomocy w celu ustalenia dokładnego rozpoznania ani przygotowania dokumentacji. Nie podaje jedzenia, picia czy leków na własną rękę, szczególnie przy zaburzeniu połykania lub świadomości.
+
+| Informacja | Co zapisuję? | Czego nie dopowiadam? |
+|---|---|---|
+| Utrwalone osłabienie lewej ręki | Znane z wcześniejszego planu opieki | Nie zakładam, że tłumaczy nowy objaw. |
+| Nowe zaburzenie mowy | Czas zauważenia, cecha obserwowana | Nie rozpoznaję rodzaju udaru. |
+| Nagła zmiana świadomości | Reakcja na głos, przebieg | Nie przypisuję jej „przemęczeniu”. |
+| Ustąpienie objawów | Kiedy ustąpiły | Nie uznaję tego za dowód bezpieczeństwa. |
+
+Przy bezpośrednim zagrożeniu życia 112 lub 999. Jeżeli osoba nie reaguje i nie oddycha normalnie, należy działać według zasad pierwszej pomocy, korzystając z instrukcji dyspozytora. Nie czeka się, aż technika relaksacyjna poprawi stan.
+
+## 3. Pracownia druga: cel funkcjonalny w opiece po udarze
+
+Zgodnie z NICE rehabilitacja po udarze powinna uwzględniać indywidualne cele i właściwe kompetencje zawodowe zespołu [1]. Osoba może uważać za najważniejszą możliwość samodzielnego wypicia herbaty, rozmowy z wnukiem lub powrotu do hobby, a nie poprawę liczby w formularzu. Celem warsztatu jest przygotowanie informacji, która ułatwia skonkretyzowanie takich potrzeb.
+
+Fikcyjne stwierdzenie: „Chcę sama przygotować śniadanie”. Plan funkcjonalny wymaga ustalenia, co dokładnie utrudnia tę czynność, jakie istnieją zalecenia dotyczące bezpieczeństwa i gdzie potrzebna jest konsultacja. Nie zakłada się samodzielnie, że pacjent potrafi bezpiecznie operować gorącą wodą, chodzić bez pomocy czy połykać dowolne pokarmy.
+
+| Element celu | Fikcyjny opis | Dalsze działanie |
+|---|---|---|
+| Priorytet osoby | Samodzielnie uczestniczyć w przygotowaniu posiłku | Omówić możliwości z terapeutą zajęciowym. |
+| Bariery ruchowe | Trudność sięgania i utrzymania przedmiotów | Ocena specjalisty dotycząca funkcji kończyny i bezpieczeństwa. |
+| Bariery komunikacyjne | Trudność w nazywaniu produktów | Dostosować rozmowę; uwzględnić zalecenia neurologopedy. |
+| Zmęczenie | Nasilenie po dłuższym zadaniu | Ustalić, kiedy występuje, i zgłosić zespołowi. |
+| Ryzyko połykania | Wypis wskazuje określone zalecenia | Nie zmieniać konsystencji posiłków bez oceny specjalisty. |
+
+Uczestnik nie przeprowadza testu połykania, nie nakazuje pokonywania schodów i nie dobiera sprzętu pomocniczego bez odpowiednich kompetencji. Pomaga odczytać uzgodnione zalecenia i wyjaśnić praktyczne bariery. W razie braku informacji o bezpiecznym sposobie wykonania czynności należy zwrócić się do zespołu.
+
+## 4. Pracownia trzecia: choroba Parkinsona i funkcjonowanie w ciągu dnia
+
+Osoba z chorobą Parkinsona zgłasza, że łatwiej wykonuje codzienne czynności w niektórych porach dnia, a w innych doświadcza spowolnienia i trudności z rozpoczęciem ruchu. Zgodnie z zaleceniami NICE osoby z problemami równowagi, poruszania się, samoobsługi oraz mowy lub połykania mogą potrzebować pomocy specjalistów odpowiednich do danego obszaru [2]. Kurs nie uczy samodzielnego dostosowywania leków ani technik transferu.
+
+Zadanie: uzupełnij fikcyjny dziennik bez zmiany zaleconych godzin leków.
+
+| Pora | Czynność | Zgłoszenie | Informacja do przekazania |
+|---|---|---|---|
+| 08:00 | Ubieranie | Duża trudność w zapinaniu guzików | Wzorzec w czasie i potrzeba oceny terapii zajęciowej. |
+| 11:30 | Rozmowa | Cichszy głos | Powtarzalność trudności i dostęp do specjalisty mowy. |
+| 14:00 | Chodzenie w mieszkaniu | Zatrzymanie ruchu przy przejściu | Okoliczności, potknięcia, istniejące zalecenia. |
+| 18:00 | Posiłek | Kaszel podczas jedzenia | Pilna adekwatna ocena, zgodność z planem połykania. |
+
+Jeżeli trudność pojawia się po określonym leku, należy zapisać chronologię i przekazać informację lekarzowi. Zbieżność czasowa nie potwierdza, że lek jest jedyną przyczyną. Nie zaleca się odstawienia ani przesunięcia dawki.
+
+## 5. Napady i długofalowe bezpieczeństwo
+
+Indywidualny plan postępowania w razie napadu może obejmować decyzje, które dla konkretnej osoby ustalił prowadzący personel medyczny. NICE NG217 rozpoznaje przedłużające się napady i stan padaczkowy jako potencjalne stany nagłe [4]. W symulacji uczestnicy uczą się przede wszystkim nie doprowadzać do urazu, nie przytrzymywać na siłę osoby z drgawkami, nie wkładać przedmiotów do ust, zanotować czas początku i uzyskać pomoc przy zagrożeniu, w tym pierwszym lub przedłużającym się napadzie. W razie wątpliwości należy postępować zgodnie z instrukcjami dyspozytora i obowiązującym indywidualnym planem, bez opóźniania pomocy. Kurs nie przyznaje kompetencji do podawania leków ratunkowych ani modyfikowania terapii przeciwpadaczkowej.
+
+```mermaid
+flowchart TD
+    A["Nowa potrzeba lub zmiana funkcjonowania"] --> B{"Objaw alarmowy?"}
+    B -->|"Tak"| C["Przerwij działanie, uzyskaj pilną pomoc"]
+    B -->|"Nie"| D["Cel osoby i istniejący plan opieki"]
+    D --> E["Ustal bariery oraz potrzebę konsultacji"]
+    E --> F["Wspieraj tylko uzgodnione działania"]
+    F --> G["Zanotuj reakcję, tolerancję i wątpliwości"]
+    G --> D
+```
+
+Opis: priorytetem jest bezpieczeństwo przy nowym objawie. W stabilnej sytuacji niezbędne jest poznanie celu i aktualnych zaleceń, rozpoznanie barier, współpraca z osobą i specjalistami oraz okresowa ocena potrzeb. Schemat nie jest algorytmem samodzielnej terapii.
+
+## 6. Sześć sprawdzianów praktycznych
+
+| Fikcyjna sytuacja | Prawidłowy kierunek |
+|---|---|
+| A. Nagłe nowe zaburzenie mowy u osoby po udarze | Wezwać natychmiast pomoc, nie czekać na poprawę. |
+| B. Niedowład utrwalony, osoba chce łatwiej się ubierać | Ustalić cel i właściwe wsparcie terapeutyczne bez samodzielnego dobierania ćwiczeń. |
+| C. Choroba Parkinsona i wahania sprawności zależne od dnia | Dokumentować wzorzec i przekazać zespołowi, nie manipulować dawkami. |
+| D. Kaszel podczas jedzenia u osoby z zaburzeniami neurologicznymi | Nie eksperymentować z konsystencją posiłku; ocena medyczna i neurologopedyczna. |
+| E. Napad drgawkowy po raz pierwszy podczas zajęć | Zapewnić bezpieczeństwo, wezwać pomoc, nie przytrzymywać osoby na siłę. |
+| F. Opiekun pyta o cudowną metodę, po której chory miałby odstawić leki | Nie obiecywać skuteczności; wspierać kontakt z lekarzem i przestrzeganie ustalonego planu. |
+
+## 7. Karta przekazania i zaliczenie
+
+Zapisz zgłaszane objawy, to, co zaobserwowano, czas, znane ograniczenia i plan, potrzeby funkcjonalne osoby oraz działanie podjęte w granicach kompetencji. Nie przypisuj pacjentowi rozpoznania na podstawie karty. Dane przekazuje się wyłącznie w zakresie niezbędnym i właściwej osobie.
+
+Ocena po 0–4 pkt za bezpieczeństwo, granice kompetencji, cel funkcjonalny, komunikację i dokumentowanie. Próg 16/20 bez błędu krytycznego. Błędy krytyczne: kontynuacja zajęć pomimo nowych objawów alarmowych, nieuprawniona zmiana terapii lub narzucenie ryzykownej czynności. Po błędzie powtarza się symulację z inną fikcyjną kartą.
+
+## Bibliografia
+
+1. NICE. Stroke rehabilitation in adults. NG236. 2023. [Zalecenia](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations).
+2. NICE. Parkinson’s disease in adults. NG71. [Zalecenia](https://www.nice.org.uk/guidance/ng71/chapter/Recommendations).
+3. NFZ. Udar? Reaguj szybko. [Pacjent.gov.pl](https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko).
+4. NICE. Epilepsies in children, young people and adults: treating status epilepticus, repeated or cluster seizures, and prolonged seizures. NG217. [Zalecenia](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures).
+
+Źródła sprawdzone 23.12.2026. Symulacje i diagram autorskie. Recenzja neurologiczna i rehabilitacyjna oraz próba importu Moodle pozostają do wykonania.
