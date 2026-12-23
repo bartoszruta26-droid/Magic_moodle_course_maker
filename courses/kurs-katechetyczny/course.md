@@ -923,7 +923,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 16.1. Siedem darów Ducha Świętego
 - Plik: `16_01_siedem_darow_ducha_swietego.md`
-- Status: do opracowania
+- Status: szkic praktyczny, cztery warsztaty, siedem przypadków, cztery źródła. Recenzja i Moodle otwarte. [Materiał](16_01_siedem_darow_ducha_swietego.md).
 
 #### 16.2. Mądrość
 - Plik: `16_02_madrosc.md`
