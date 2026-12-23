@@ -1940,7 +1940,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 35.3. Zapowiedź wylania Ducha
 - Plik: `35_03_zapowiedz_wylania_ducha.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, siedem źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](35_03_zapowiedz_wylania_ducha.md).
 
 #### 35.4. Duch Święty w życiu Syna Bożego
 - Plik: `35_04_duch_swiety_w_zyciu_syna_bozego.md`
