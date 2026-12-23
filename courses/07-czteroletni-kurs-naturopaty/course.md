@@ -154,6 +154,7 @@
 - **Moduł 95:** Podstawy audiologii, protetyki słuchu i medycyny narządów zmysłów
 - **Moduł 96:** Farmacja praktyczna i organizacja zaopatrzenia medycznego
 - **Moduł 97:** Interdyscyplinarne kompetencje zawodów medycznych – integracja kwalifikacji MED
+  - [97.1. Integracja kwalifikacji MED w praktyce współpracy](97_1_interdyscyplinarne_kompetencje_zawodow_medycznych.md) — szkic do recenzji; zawiera urzędową weryfikację oznaczeń MED.06 i FRK.05.
 - **Moduł 98:** Medycyna integracyjna – planowanie kompleksowej opieki
 - **Moduł 99:** Integracyjne programy leczniczo-wspomagające
 - **Moduł 100:** Integracyjne programy pielęgnacyjne i higieniczne
