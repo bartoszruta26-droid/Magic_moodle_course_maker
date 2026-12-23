@@ -67,6 +67,7 @@
 - **Moduł 26:** Diagnostyka kardiologiczna
   - [26.1. Wywiad, pomiar, rozpoznawanie zagrożenia i czytanie dokumentacji](26_1_diagnostyka_kardiologiczna.md) — szkic do recenzji.
 - **Moduł 27:** Diagnostyka pulmonologiczna
+  - [27.1. Wywiad, dobór informacji i odczyt podstawowych raportów](27_1_diagnostyka_pulmonologiczna.md) — szkic do recenzji.
 - **Moduł 28:** Diagnostyka neurologiczna
 - **Moduł 29:** Diagnostyka endokrynologiczna
 - **Moduł 30:** Diagnostyka gastroenterologiczna
