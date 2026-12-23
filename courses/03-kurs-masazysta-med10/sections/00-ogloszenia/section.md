@@ -8,6 +8,7 @@
 |---|---|
 | `book-01-regulamin-zajec-i-zasad-oceny` | Materiał organizacyjny: 01 regulamin zajec i zasad oceny. |
 | `book-02-harmonogram-i-terminarz` | Materiał organizacyjny: 02 harmonogram i terminarz. |
+| `book-03-czesc-wstepna-i-ramowa` | Wprowadzenie do odpowiedzialnej nauki masażu: służba bliźniemu, praktyka komunikacji i granice kompetencji. |
 
 ## Tryb komunikacji
 
