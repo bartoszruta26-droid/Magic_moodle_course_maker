@@ -32,6 +32,7 @@
 
 - **Moduł 1:** Wprowadzenie do zawodu naturopaty
 - **Moduł 2:** Antropologia medyczna i filozofia człowieka
+  - [2.1. Od rozumienia osoby do praktyki spotkania](2_1_antropologia_medyczna_i_filozofia_czlowieka.md) — szkic do recenzji.
 - **Moduł 3:** Etyka medyczna, bioetyka i deontologia zawodowa
 - **Moduł 4:** Biologia medyczna i cytologia
 - **Moduł 5:** Genetyka, epigenetyka i biologia molekularna
