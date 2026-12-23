@@ -142,6 +142,7 @@
 - **Moduł 76:** Ajurweda i tradycyjna medycyna indyjska
   - [76.1. Interpretacja, dowody i bezpieczna praktyka](76_1_ajurweda_i_tradycyjna_medycyna_indyjska.md) — szkic do recenzji.
 - **Moduł 77:** Tradycyjna medycyna europejska i słowiańska
+  - [77.1. Tradycyjna medycyna europejska i słowiańska – dokumentowanie dziedzictwa i ocena bezpieczeństwa](77_1_tradycyjna_medycyna_europejska_i_slowianska.md) – opracowanie praktyczne do recenzji.
 - **Moduł 78:** Pozostałe tradycyjne systemy medyczne świata
 - **Moduł 79:** Pozostałe metody medycyny komplementarnej
 
