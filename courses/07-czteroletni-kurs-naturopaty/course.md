@@ -61,6 +61,7 @@
 ### Rok II · Semestr III
 
 - **Moduł 25:** Propedeutyka medycyny klinicznej i wiedzy felczerskiej
+  - [25.1. Przygotowanie kontaktu klinicznego, bezpieczeństwo i przekazywanie informacji](25_1_propedeutyka_medycyny_klinicznej_i_wiedzy_felczerskiej.md) — szkic do recenzji.
 - **Moduł 26:** Diagnostyka kardiologiczna
 - **Moduł 27:** Diagnostyka pulmonologiczna
 - **Moduł 28:** Diagnostyka neurologiczna
