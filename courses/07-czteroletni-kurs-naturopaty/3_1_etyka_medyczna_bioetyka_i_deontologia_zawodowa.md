@@ -1,0 +1,110 @@
+# 3.1. Etyka medyczna, bioetyka i deontologia zawodowa – warsztat odpowiedzialnej praktyki
+
+*Moduł 3 czteroletniego kursu naturopaty. Materiał otwierający moduł, poświęcony decyzjom etycznym i komunikacji. Nie jest ustawowym kodeksem zawodu medycznego ani nadaniem uprawnień do udzielania świadczeń zdrowotnych.*
+
+## Cele i przygotowanie
+
+Uczestnik potrafi przyjąć perspektywę osoby poszukującej pomocy, rozróżnić zasadę etyczną od obowiązku prawnego, rozpoznać konflikt interesów, zapewnić dobrowolność udziału w usłudze, uczciwie przekazać ograniczenia swoich kompetencji i proponowanej metody, a także zareagować na naruszenie prywatności albo niepokojący stan zdrowia. Uczy się dokumentowania decyzji bez piętnowania człowieka i bez zastępowania lekarza.
+
+Czas ćwiczeń: 180 minut. Potrzebne będą karty fikcyjnych rozmów, formularz świadomej decyzji, wydruk deklaracji UNESCO, aktualny tekst ustawy o prawach pacjenta i tekst RODO. Nie wykorzystuje się realnych historii zdrowotnych ani danych uczestników; nie wykonuje się niesprawdzonych metod terapeutycznych. Uczestnicy odgrywają role dobrowolnie; mogą wybrać rolę obserwatora.
+
+## 1. Trzy poziomy odpowiedzialności
+
+Etyka rozważa dobro człowieka i uzasadnienie decyzji. Bioetyka obejmuje m.in. moralne problemy związane ze zdrowiem, technologią medyczną, badaniami i opieką nad osobami szczególnie narażonymi na krzywdę. Deontologia zawodowa dotyczy powinności związanych z określoną rolą zawodową, wynikających z właściwych norm i standardów. Nie jest wystarczające powoływanie się na nazwę zawodu czy osobisty kodeks, aby przypisać sobie ustawowy zakres działania.
+
+Deklaracja UNESCO o bioetyce i prawach człowieka [1] stanowi ramę rozważań o godności, autonomii, korzyściach i krzywdzie, sprawiedliwości oraz ochronie osób narażonych. Nie jest tym samym co polska ustawa ani nie ustanawia kwalifikacji medycznej. Ustawa o prawach pacjenta [2] określa prawa w kontekście świadczeń zdrowotnych i obowiązki podmiotów oraz osób uczestniczących w ich udzielaniu. Działalność niemedyczna również musi respektować właściwe przepisy, prywatność, bezpieczeństwo i prawdziwość informacji, ale nie uzyskuje przez to zakresu zawodu medycznego.
+
+| Zasada | Pytanie w praktyce | Przykład wymaganego działania |
+|---|---|---|
+| Godność | Czy traktuję osobę jako podmiot, a nie przypadek do pokazania? | Umożliwić prywatną rozmowę bez wymuszania ujawnień. |
+| Autonomia | Czy osoba rozumie wybór i może odmówić? | Omówić alternatywy oraz możliwość przerwania. |
+| Działanie dla dobra | Czy proponowane działanie ma rzetelnie uzasadniony cel? | Ustalić potrzeby, nie obiecywać nierealnych efektów. |
+| Nieszkodzenie | Jakie ryzyko może wynikać z działania lub zwłoki? | Zaniechać czynności poza zakresem kompetencji. |
+| Sprawiedliwość | Czy kryteria dostępu i ceny są uczciwe? | Zastosować przejrzyste zasady, nie wykorzystywać lęku. |
+| Poufność | Kto naprawdę potrzebuje tych informacji i na jakiej podstawie? | Przetwarzać tylko niezbędne dane. |
+
+## 2. Pracownia pierwsza: świadoma decyzja, która nie jest samym podpisem
+
+Zgoda powinna dotyczyć określonej czynności, następować po zrozumiałym przekazaniu informacji i być wolna od nacisku. Rzecznik Praw Pacjenta omawia prawa do informacji, zgody i odmowy w odniesieniu do świadczeń zdrowotnych [3,4]. Szczególne sytuacje dotyczące małoletnich, reprezentacji lub pomocy bez zgody regulują przepisy; nie są podstawą do samodzielnego rozszerzania uprawnień uczestnika kursu.
+
+Fikcyjna oferta dotyczy spotkania edukacyjnego o codziennych nawykach wspomagających zdrowie. Osoba A odgrywa zainteresowanego klienta, osoba B prowadzącego, osoba C obserwatora. Prowadzący informuje o zakresie spotkania, możliwych korzyściach bez gwarancji, ograniczeniach, czasie, cenie i prawie do rezygnacji. Następnie pyta osobę, jak rozumie cel, zamiast egzaminować ją z definicji.
+
+Karta obserwacji:
+
+- zakres usługi przedstawiono bez przypisywania sobie kwalifikacji medycznych;
+- potencjalna korzyść nie została pomylona z pewnym wynikiem;
+- osoba wie, że nie musi ujawniać wszystkich swoich doświadczeń;
+- osoba zna koszt i rzeczywiste warunki rezygnacji;
+- prowadzący potwierdził dobrowolność przed rozpoczęciem;
+- przy wycofaniu zgody czynność zostaje przerwana bez nacisku.
+
+**Przykładowa odpowiedź na odmowę:** „Rozumiem. Nie będziemy tego wykonywać. Możemy zakończyć spotkanie albo omówić inne dostępne możliwości bez tej czynności, jeśli Pani/Pan chce.” Nie nazywa się odmowy brakiem motywacji, odpornością na uzdrowienie czy powodem do zastraszania skutkami zdrowotnymi.
+
+## 3. Pracownia druga: konflikt interesów
+
+Osoba prowadząca edukację zdrowotną sprzedaje preparat, którego zakup przynosi jej prowizję. Klient pyta, czy preparat zastąpi leczenie choroby. Powstaje konflikt pomiędzy możliwą korzyścią finansową prowadzącego a potrzebą przekazania rzetelnej informacji. Rozwiązanie wymaga ujawnienia interesu, nieprzedstawiania produktu jako sprawdzonego leczenia, niewymuszania zakupu i kierowania do właściwego specjalisty w kwestiach medycznych.
+
+| Zachowanie | Ocena | Uzasadnienie |
+|---|---|---|
+| Informacja o własnym interesie finansowym przed decyzją klienta | Potrzebna | Ułatwia ocenę wiarygodności rekomendacji. |
+| Sprzedaż pakietu z obietnicą wyleczenia niezależnie od stanu | Niedopuszczalne | Brak rzetelnej podstawy i możliwość krzywdy. |
+| Przedstawienie dowodów, ograniczeń i alternatyw bez nacisku | Odpowiedzialne | Wspiera autonomię i prawdziwą informację. |
+| Polecenie, by zaniedbać dotychczasową opiekę | Niebezpieczne | Ryzyko pogorszenia zdrowia i przekroczenie kompetencji. |
+
+Pracownia polega na poprawieniu trzech fikcyjnych ogłoszeń. Zdanie „U mnie każdy wyzdrowieje bez lekarza” należy zastąpić opisem faktycznej usługi. Zdanie „Zgłaszane korzyści oznaczają potwierdzenie skuteczności” wymaga wyjaśnienia, że doświadczenie jednostkowe nie zastępuje badań. Zdanie „Tylko dziś można uniknąć choroby dzięki zakupowi” jest przykładem nacisku, którego nie należy stosować.
+
+## 4. Pracownia trzecia: dane, prywatność i dokumentowanie
+
+RODO nakłada wymagania dotyczące celu, minimalizacji, zabezpieczeń i podstaw przetwarzania, a informacje dotyczące zdrowia stanowią szczególną kategorię danych [5]. Zgoda na usługę nie oznacza automatycznej zgody na dowolne przetwarzanie ani przekazanie informacji osobom trzecim. Prawo do tajemnicy w opiece zdrowotnej [2,6] ma określony zakres, z wyjątkami wynikającymi z prawa. W pozostałych formach działalności obowiązki ochrony danych i prywatności nadal mają znaczenie.
+
+Fikcyjny formularz zawiera nazwisko, numer kontaktowy, listę leków, problem zdrowotny, zdjęcie twarzy i preferencje religijne. Uczestnik nie wypełnia tych pól danymi osobistymi, tylko określa, czy dane są potrzebne w konkretnej usłudze, kto je może widzieć oraz czy istnieje właściwa podstawa do ich przetwarzania. W kontekście niemedycznego spotkania edukacyjnego szczegółowa dokumentacja zdrowia i przekonań osobistych może być zbędna. Nie gromadzi się jej na zapas.
+
+Przykład incydentu: nieprawidłowy adres e-mail spowodował wysłanie prywatnej notatki osobie nieuprawnionej. Prowadzący zatrzymuje dalsze przesyłanie, nie usuwa śladów zdarzenia, nie przekazuje dodatkowych danych i powiadamia odpowiedzialną osobę zgodnie z procedurą. Administrator ocenia obowiązki związane z naruszeniem ochrony danych. Uczestnik nie podejmuje osobistej decyzji o ukrywaniu zdarzenia, nawet gdy błąd wydaje się mały.
+
+## 5. Karta decyzji etycznej
+
+```mermaid
+flowchart TD
+    A["Potrzeba osoby i fakty"] --> B["Zakres kompetencji i ryzyko"]
+    B --> C{"Czy potrzebna jest pilna pomoc?"}
+    C -->|"Tak"| D["Zaniechaj planowanej czynności; uzyskaj odpowiednią pomoc"]
+    C -->|"Nie"| E["Przedstaw możliwości i ograniczenia"]
+    E --> F{"Dobrowolna, zrozumiana decyzja?"}
+    F -->|"Nie"| G["Nie wykonuj; wyjaśnij lub zakończ"]
+    F -->|"Tak"| H["Działaj wyłącznie w dozwolonym zakresie"]
+    H --> I["Oceń rezultat i udokumentuj fakty"]
+```
+
+Opis: pierwszeństwo mają rzeczywiste potrzeby, bezpieczeństwo oraz granice kompetencji. Zgoda jest konieczna, ale nie tworzy uprawnień i nie usuwa przeciwwskazań. W przypadku stanu nagłego nie opóźnia się uzyskania pomocy z powodu procedur administracyjnych.
+
+Karta do zapisania na papierze: fakty, osoby potencjalnie narażone, dostępne alternatywy, odpowiednie normy prawne i etyczne, niepewność, możliwa krzywda, decyzja i jej uzasadnienie, konsultacja, sposób dokumentacji. Prowadzący powinien być gotowy zmienić decyzję, jeśli pojawią się nowe wiarygodne informacje.
+
+## 6. Sześć przypadków z rozwiązaniami
+
+| Fikcyjny przypadek | Oczekiwana odpowiedź |
+|---|---|
+| A. Osoba odmawia zaproponowanej techniki, ale rodzina naciska. | Szanuj decyzję osoby w granicach obowiązującego prawa; nie kontynuuj pod presją rodziny. |
+| B. Klient zgłasza nagłą duszność i silny ból w klatce. | Przerwać czynności, wezwać niezwłoczną pomoc; nie przypisywać objawów reakcjom oczyszczania. |
+| C. Osoba chce odłożyć konsultację onkologiczną, bo usłyszała poradę o cudownym środku. | Nie potwierdzać obietnicy; zachęcić do możliwie szybkiej właściwej konsultacji, nie zalecać rezygnacji z leczenia. |
+| D. Organizator chce opublikować wypowiedź i zdjęcie klienta z jego historią choroby. | Oddzielić cel publikacji od usługi; sprawdzić właściwą podstawę i dobrowolność, nie publikować bez spełnienia wymogów. |
+| E. Osoba nie rozumie żargonu używanego w formularzu. | Wyjaśnić prostym językiem, sprawdzić zrozumienie i umożliwić odmowę. |
+| F. Prowadzący zauważa przekroczenie kompetencji przez współpracownika. | Zatrzymać możliwą szkodę, udokumentować fakty, zgłosić odpowiedzialnej osobie zgodnie z procedurą. |
+
+W przypadku A należy odróżnić zwykłą sytuację dobrowolnej usługi od szczególnych przypadków ustawowej reprezentacji lub nagłej pomocy medycznej. Kurs nie przyznaje uprawnień do samodzielnego rozstrzygania takich sytuacji prawnych. W przypadku C rozmowa ma być spokojna; nie zawstydza się osoby poszukującej nadziei.
+
+## 7. Kryteria oceny i informacja zwrotna
+
+Ocena po 0–4 pkt za rozpoznanie problemu etycznego, ocenę granic kompetencji, jasną informację, ochronę danych i decyzję bezpieczną. Próg kursowy 16/20 oraz brak błędu krytycznego: opóźniania pomocy, fałszywego zapewnienia o kwalifikacjach, kontynuacji czynności mimo odmowy albo ujawnienia poufnych informacji nieuprawnionemu odbiorcy. Po błędzie uczestnik poprawia komunikat oraz przepracowuje nowy przypadek.
+
+Ostateczny rezultat zajęć nie polega na opanowaniu retoryki, ale na nawyku sprawdzania czynu w świetle godności człowieka, prawdy, bezpieczeństwa i sprawiedliwości. Wartości duchowe można traktować jako osobistą motywację do służby, jeśli nie narzuca się ich osobie korzystającej z pomocy i nie zastępuje nimi oceny klinicznej.
+
+## Bibliografia
+
+1. UNESCO. Universal Declaration on Bioethics and Human Rights. 2005, art. 3–10. [UNESCO](https://www.unesco.org/en/legal-affairs/universal-declaration-bioethics-and-human-rights).
+2. Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta, tekst ujednolicony z późn. zm. [ELI](https://eli.gov.pl/eli/DU/2009/417/ogl).
+3. Rzecznik Praw Pacjenta. Prawa Pacjenta – Nawigator Pacjenta. [RPP](https://nawigatorpacjenta.rpp.gov.pl/nawigator/prawa-pacjenta/).
+4. Rzecznik Praw Pacjenta. Poznaj prawa pacjenta – prawo do informacji. [Gov.pl](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji).
+5. Parlament Europejski, Rada UE. Rozporządzenie (UE) 2016/679, art. 5, 6, 9, 32–34. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL).
+6. Rzecznik Praw Pacjenta. Prawo do tajemnicy informacji. [Gov.pl](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji).
+
+Źródła sprawdzone 23.12.2026. Autorskie przypadki, formularze i diagram. Niezależna recenzja bioetyczno-prawna, render diagramu i import Moodle pozostają otwarte.
