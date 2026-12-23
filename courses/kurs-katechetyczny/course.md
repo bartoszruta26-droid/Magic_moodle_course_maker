@@ -4301,7 +4301,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 79.1. Prawo Boże i naturalne
 - Plik: `79_01_prawo_boze_i_naturalne.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: szkic praktyczny, sześć symulacji, karta decyzji i klucz pytań, sześć pozycji źródłowych. Rekonstrukcja do porównania z oryginałem, recenzja i Moodle otwarte. [Materiał](79_01_prawo_boze_i_naturalne.md).
 
 #### 79.2. Godność i wolność osoby
 - Plik: `79_02_godnosc_i_wolnosc_osoby.md`
