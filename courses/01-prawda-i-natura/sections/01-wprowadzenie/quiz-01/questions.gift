@@ -1,0 +1,115 @@
+// Quiz sekcji 01: Prawda i Natura. 16 pytań sytuacyjnych, po jednej odpowiedzi poprawnej.
+// Źródła: KKK 1954–1960, 2468–2469, 2477–2478, 2488–2491; Dignitatis humanae 2.
+// Zgodność syntaktyczna sprawdzona lokalnie w zakresie podstawowych znaczników; import Moodle do wykonania.
+
+::PN01-01 Fakt i domysł::Na forum podano, że uczestnik nie przyszedł na dwie lekcje, a zatem jest leniwy. Jak należy postąpić? {
+=Oddzielić nieobecność od przypuszczenia o jej przyczynie, a następnie sprawdzić informacje.#Fakt i przypisanie intencji wymagają odrębnego uzasadnienia. KKK 2477–2478 ostrzega przed pochopnym osądem.
+~Powtórzyć ocenę, bo nieobecność dowodzi motywacji.#Nieobecność nie dowodzi intencji.
+~Uznać, że żadnego faktu nie można stwierdzić.#Ostrożność epistemiczna nie oznacza całkowitego sceptycyzmu.
+~Zapytać publicznie o wszystkie jego prywatne sprawy.#Sprawdzenie faktu nie usprawiedliwia naruszania prywatności.
+}
+
+::PN01-02 Szczerość a prawda::Koleżanka szczerze przekazuje nieaktualną godzinę spotkania. Które stwierdzenie jest uzasadnione? {
+~Szczerość czyni każdą wypowiedź prawdziwą.#Należy zweryfikować rzeczywistą godzinę.
+~Błąd zawsze dowodzi zamierzonego kłamstwa.#Pomyłka nie jest tym samym co świadome wprowadzanie w błąd.
+~Nie ma różnicy między faktem a opinią.#Zgodność sądu można sprawdzić.
+=Może być szczera, ale jej sąd o godzinie jest błędny.#Prawdziwość zależy od zgodności z rzeczywistością, szczerość zależy od postawy mówiącego.
+}
+
+::PN01-03 Sprostowanie::Organizator publicznie podał błędną informację o osobie. Który krok najlepiej chroni prawdę i godność? {
+~Przypisać winę osobie, której dotyczyła informacja.#Nie należy przerzucać winy bez podstaw.
+~Obronić swój autorytet, twierdząc, że błąd nie ma znaczenia.#Autorytet nie zastępuje prawdy.
+=Sprostować konkretny błąd w odpowiednim gronie, bez ponownego ujawniania zbędnych danych.#Prawdomówność obejmuje odpowiedzialność za skutki błędnej komunikacji.
+~Usunąć wiadomość bez żadnego wyjaśnienia mimo jej dalszego obiegu.#Samo usunięcie może nie dotrzeć do odbiorców błędu.
+}
+
+::PN01-04 Prywatność::Wolontariusz chce opublikować na stronie szczegóły zdrowia podopiecznego, ponieważ są prawdziwe. Jak ocenić tę propozycję? {
+~Lepiej zmienić fakty bez zaznaczania fikcji.#Zmiana faktów bez ujawnienia fikcyjności wprowadza w błąd.
+=Prawdziwość informacji nie znosi obowiązku ochrony prywatności i oceny zasadności udostępnienia.#KKK 2488–2491 rozróżnia prawdę i warunki jej komunikowania, z uwzględnieniem ochrony osoby.
+~Każdą prawdziwą informację należy upublicznić.#Nie każde prawdziwe zdanie jest właściwe do publikacji.
+~Jeżeli historia wzrusza odbiorców, prywatność nie ma znaczenia.#Dobry cel nie znosi poszanowania osoby.
+}
+
+::PN01-05 Domysł o motywie::Współpracownik nie odpowiedział na wiadomość. Która odpowiedź jest najbardziej rzetelna? {
+=Nie znam przyczyny; sprawdzę, czy wiadomość dotarła, i zaproponuję odpowiedni kontakt.#Nie przypisuj motywu bez podstaw. Zbierz proporcjonalne informacje.
+~Na pewno celowo ignoruje mnie i innych.#Niepotwierdzona intencja nie jest faktem.
+~Brak odpowiedzi dowodzi nieuczciwości.#To pochopny i krzywdzący wniosek.
+~Nie należy już nigdy z nim rozmawiać.#Nie jest to konieczne następstwo niepełnych danych.
+}
+
+::PN01-06 Prawo naturalne::Grupa twierdzi, że powszechność wyśmiewania słabszych dowodzi, iż jest ono naturalnie dobre. Jak odpowiedzieć? {
+~Każdy zwyczaj większości jest prawem naturalnym.#Powszechność nie dowodzi moralnej słuszności.
+~Każde zachowanie biologicznie możliwe jest moralnie właściwe.#Opis biologicznej możliwości nie jest sam w sobie normą etyczną.
+~Nie można oceniać żadnego zachowania.#Można oceniać czyny, szanując osobę.
+=Prawo naturalne w tradycji tomistycznej wymaga rozumnego rozeznania dobra, nie utożsamienia zwyczaju z normą.#KKK 1954–1960 odnosi prawo naturalne do rozumnego poznania moralnego.
+}
+
+::PN01-07 Norma i regulamin::Który przykład jest konkretną regułą organizacyjną, a nie samą ogólną zasadą prawa naturalnego? {
+~Dążenie do prawdy.#Prawda jest ogólnym dobrem, a nie datą czy godziną.
+~Unikanie nieuzasadnionej krzywdy.#Unikanie krzywdy jest zasadą moralną.
+=Ustalenie, że spotkanie rozpoczyna się o godzinie 17.#Godzina spotkania to uzgodnienie zależne od okoliczności i kompetencji organizatora.
+~Uznanie innych ludzi za osoby o niezbywalnej godności.#Godność nie zależy od ustalonego terminu.
+}
+
+::PN01-08 Dostępność poznania::Dwie osoby odmiennie oceniają ten sam przypadek etyczny. Co wynika z możliwości rozumnego poznania prawa naturalnego? {
+~Każda odmienna ocena dowodzi złej woli.#Różnica oceny może mieć różne przyczyny.
+=Należy sprawdzić fakty i przesłanki, ponieważ dostępność rozumowi nie oznacza bezbłędności każdego sądu.#KKK 1960 uwzględnia trudności i ograniczenia poznawania zasad moralnych.
+~Pierwsza osoba, która odpowie, ma zawsze rację.#Szybkość wypowiedzi nie rozstrzyga jej prawdziwości.
+~Skoro istnieje spór, prawda nie istnieje.#Spór nie dowodzi braku prawdy.
+}
+
+::PN01-09 Godny szacunek::Osoba zalega z wykonaniem zadania. Który sposób rozmowy rozróżnia jej czyn od wartości osoby? {
+=Wskazać konkretne niewykonane zadanie, wysłuchać wyjaśnienia i uzgodnić sposób naprawy.#Godność nie wyklucza rzeczowej oceny czynu i odpowiedzialności.
+~Nazwać ją bezwartościową przed innymi.#Upokorzenie osoby nie służy rozwiązaniu problemu.
+~Pominąć wszystkie uzgodnienia, bo krytyka zawsze obraża godność.#Ochrona godności nie oznacza rezygnacji z odpowiedzialności.
+~Uzależnić szacunek od miejsca w rankingu.#Godność nie zależy od wyniku.
+}
+
+::PN01-10 Dobry cel::Wolontariusz proponuje zmyślić historię, żeby zebrać więcej pieniędzy dla potrzebujących. Który wybór jest właściwy? {
+~Zmyślić historię, jeżeli zbiórka jest słuszna.#Dobry cel nie zmienia fałszu w prawdę.
+~Dopisać niepotwierdzone liczby, jeśli poprawia to zasięg.#Niepotwierdzone liczby nie są danymi.
+~Uznać, że prawdomówność nie dotyczy działań charytatywnych.#Odpowiedzialność za prawdę dotyczy również dobroczynności.
+=Przedstawić prawdziwy, sprawdzony cel zbiórki albo jawnie oznaczony przykład fikcyjny.#Cel pomocy nie usprawiedliwia wprowadzania darczyńców w błąd.
+}
+
+::PN01-11 Wolność religijna::Osoba przychodzi na spotkanie otwarte, lecz nie chce uczestniczyć w modlitwie. Jak postąpić? {
+~Wymusić deklarację przekonań przed rozmową.#Wyrażanie poglądu nie powinno być wymuszane.
+~Wypytywać grupę o jej motywacje bez zgody.#Prywatne motywy nie są tematem publicznej kontroli.
+=Wyjaśnić charakter spotkania, zaprosić bez przymusu i pozwolić odmówić.#Dignitatis humanae nr 2 podkreśla wolność od przymusu w sprawach religijnych.
+~Odebrać jej dostęp do pomocy za odmowę.#Uzależnienie pomocy od aktu religijnego może wywierać nacisk.
+}
+
+::PN01-12 Praca źródłowa::Ktoś przypisał autorowi zdanie bez podania dokumentu i numeru. Co należy zrobić przed cytowaniem? {
+~Nie odczytywać źródła, jeżeli treść brzmi przekonująco.#Przekonujące brzmienie nie dowodzi prawdziwości przypisania.
+=Odszukać źródło, sprawdzić kontekst i oznaczyć, czy użyto cytatu czy parafrazy.#Wierność źródłom wymaga sprawdzenia autorstwa i kontekstu.
+~Uznać podpis pod obrazkiem za wystarczający dowód.#Podpis może być błędny.
+~Przypisać zdanie najpopularniejszemu autorowi.#Popularność nie jest dowodem autorstwa.
+}
+
+::PN01-13 Sprawiedliwa pomoc::Środków nie wystarcza dla wszystkich. Jakiego kryterium wyboru należy użyć w fikcyjnej grupie? {
+=Uzgodnić jawne i uzasadnione kryteria związane z potrzebami, zakresem pomocy oraz bezpieczeństwem.#Kryteria powinny służyć rzeczywistemu dobru i nie instrumentalizować osoby.
+~Przydzielić pomoc tylko osobom chwalącym organizatora.#Pomoc nie powinna służyć wymuszaniu pochwał.
+~Wykluczyć osoby o odmiennym światopoglądzie.#Różnica przekonań nie uzasadnia takiego wykluczenia.
+~Zastosować niejawne kryterium osobistej sympatii.#Sympatia nie zapewnia sprawiedliwego procesu.
+}
+
+::PN01-14 Niepewność i bezpieczeństwo::Ktoś sygnalizuje sytuację zagrożenia, lecz wiele szczegółów pozostaje nieustalonych. Co jest właściwe? {
+~Zachować milczenie aż do uzyskania absolutnej pewności.#W bezpośrednim zagrożeniu zwłoka może zaszkodzić.
+~Rozpowszechnić w mediach wszystkie podejrzenia jako fakty.#Publiczne rozpowszechnienie podejrzeń nie zastępuje właściwego przekazania.
+~Samodzielnie ogłosić winę podejrzanej osoby.#Podejrzenie nie jest orzeczeniem.
+=Przekazać wiarygodnie znane informacje i ich ograniczenia odpowiedniej osobie lub służbie, nie opóźniając pilnej pomocy.#Uczciwość i odpowiedzialność za bezpieczeństwo można połączyć bez fałszywego przesądzania faktów.
+}
+
+::PN01-15 Prawda i wolność::W jaki sposób przyznanie się do własnego błędu może wspierać wolność? {
+~Dowodzi, że wszystkie pozostałe twierdzenia były fałszywe.#Każdą tezę trzeba ocenić odrębnie.
+~Sprawia, że należy zrezygnować z samodzielnego myślenia.#Korekta jest częścią odpowiedzialnego namysłu.
+=Umożliwia podjęcie dalszych decyzji na podstawie poprawionych informacji.#Korekta poprawia podstawy rozumnego, odpowiedzialnego działania.
+~Pozbawia człowieka godności na zawsze.#Błąd nie odbiera niezbywalnej godności.
+}
+
+::PN01-16 Granice argumentu::Dwie osoby różnią się poglądami religijnymi, ale chcą wspólnie pomagać osobom samotnym. Która zasada sprzyja współpracy? {
+~Uznawać wkład jednej osoby za bezwartościowy wyłącznie ze względu na przekonania.#Ocena działania wymaga adekwatnych kryteriów.
+=Uzgodnić wspólny konkretny cel i uczciwe środki, bez wymogu pozornej zgody doktrynalnej.#Uczciwy dialog może respektować różnicę i wspierać wspólne dobro.
+~Żądać od każdej osoby przyjęcia wszystkich przekonań drugiej strony.#Przymus nie tworzy rzeczywistej zgody.
+~Unikać przyznania, że w ogóle istnieją różnice.#Szacunek nie wymaga ukrywania różnic.
+}
