@@ -119,6 +119,7 @@
 - **Moduł 71:** Terapia zajęciowa – MED.13
 - **Moduł 72:** Muzykoterapia medyczna i terapia dźwiękiem
 - **Moduł 73:** Arteterapia i terapia ekspresyjna
+  - [73.1. Bezpieczne zajęcia twórcze oraz granice arteterapii klinicznej](73_1_arteterapia_i_terapia_ekspresyjna.md) — szkic do recenzji.
 - **Moduł 74:** Integracja sensoryczna i terapia neurorozwojowa
 - **Moduł 75:** Tradycyjna medycyna chińska
 - **Moduł 76:** Ajurweda i tradycyjna medycyna indyjska
