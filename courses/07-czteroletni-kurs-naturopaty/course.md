@@ -64,6 +64,7 @@
 - **Moduł 25:** Propedeutyka medycyny klinicznej i wiedzy felczerskiej
   - [25.1. Przygotowanie kontaktu klinicznego, bezpieczeństwo i przekazywanie informacji](25_1_propedeutyka_medycyny_klinicznej_i_wiedzy_felczerskiej.md) — szkic do recenzji.
 - **Moduł 26:** Diagnostyka kardiologiczna
+  - [26.1. Wywiad, pomiar, rozpoznawanie zagrożenia i czytanie dokumentacji](26_1_diagnostyka_kardiologiczna.md) — szkic do recenzji.
 - **Moduł 27:** Diagnostyka pulmonologiczna
 - **Moduł 28:** Diagnostyka neurologiczna
 - **Moduł 29:** Diagnostyka endokrynologiczna
