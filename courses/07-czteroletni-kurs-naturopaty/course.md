@@ -136,6 +136,7 @@
 - **Moduł 75:** Tradycyjna medycyna chińska
   - [75.1. Granice zastosowania, ocena dowodów i bezpieczeństwo praktyki](75_1_tradycyjna_medycyna_chinska.md) — szkic do recenzji.
 - **Moduł 76:** Ajurweda i tradycyjna medycyna indyjska
+  - [76.1. Interpretacja, dowody i bezpieczna praktyka](76_1_ajurweda_i_tradycyjna_medycyna_indyjska.md) — szkic do recenzji.
 - **Moduł 77:** Tradycyjna medycyna europejska i słowiańska
 - **Moduł 78:** Pozostałe tradycyjne systemy medyczne świata
 - **Moduł 79:** Pozostałe metody medycyny komplementarnej
