@@ -125,6 +125,7 @@
 - **Moduł 73:** Arteterapia i terapia ekspresyjna
   - [73.1. Bezpieczne zajęcia twórcze oraz granice arteterapii klinicznej](73_1_arteterapia_i_terapia_ekspresyjna.md) — szkic do recenzji.
 - **Moduł 74:** Integracja sensoryczna i terapia neurorozwojowa
+  - [74.1. Obserwacja uczestnictwa, dostosowanie otoczenia i ocena dowodów](74_1_integracja_sensoryczna_i_terapia_neurorozwojowa.md) — szkic do recenzji.
 - **Moduł 75:** Tradycyjna medycyna chińska
 - **Moduł 76:** Ajurweda i tradycyjna medycyna indyjska
 - **Moduł 77:** Tradycyjna medycyna europejska i słowiańska
