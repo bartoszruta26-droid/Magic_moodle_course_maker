@@ -927,7 +927,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 16.2. Mądrość
 - Plik: `16_02_madrosc.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, pięć źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](16_02_madrosc.md).
 
 #### 16.3. Rozum
 - Plik: `16_03_rozum.md`
