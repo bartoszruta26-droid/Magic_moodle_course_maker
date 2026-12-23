@@ -1,0 +1,106 @@
+# 5.2. Badania laboratoryjne w pulmonologii
+
+> Materiał praktyczny do kursu badania pulmonologicznego. Wszystkie wyniki są fikcyjne i przeznaczone do nauki odczytu dokumentacji. Nie zastępują decyzji klinicznej, zlecenia badań, procedury pobierania krwi ani zaleceń dotyczących farmakoterapii. Gazometria została omówiona w 5.1, a mikrobiologia materiału oddechowego należy do 5.3.
+
+## 5.2.1. Cel badania i przygotowanie
+
+Badania krwi i moczu mogą uzupełniać informacje uzyskane w wywiadzie, badaniu fizykalnym, ocenie funkcji układu oddechowego i obrazowaniu. W pulmonologii pomaga się za ich pomocą rozpoznawać zaburzenia współistniejące, oceniać bezpieczeństwo planowanych czynności i leczenia oraz obserwować przebieg choroby. Parametr laboratoryjny rzadko samodzielnie rozstrzyga etiologię duszności, kaszlu czy nieprawidłowości radiologicznej. Najpierw należy ustalić, jakie pytanie kliniczne ma rozstrzygnąć badanie.
+
+Po zajęciach słuchacz potrafi:
+- rozpoznać rodzaj materiału, datę, jednostkę, metodę i zakres odniesienia w raporcie;
+- obliczyć liczbę bezwzględną komórek na podstawie odsetka i całkowitej liczby leukocytów;
+- odróżnić wskaźniki reakcji zapalnej od badań identyfikujących drobnoustrój;
+- ocenić porównywalność seriowych wyników CRP, PCT i kreatyniny;
+- wyjaśnić znaczenie raportów o elektrolitach, funkcji nerek i wątroby oraz markerach kardiologicznych;
+- odróżnić potrzebę dalszej oceny od sytuacji alarmowej, której nie wolno opóźniać oczekiwaniem na wyniki.
+
+## 5.2.2. Pracownia A: morfologia i kontrola jednostek
+
+**Czas:** 45 minut. Materiały: wydruk dwóch fikcyjnych raportów, karta obliczeń, kalkulator. Nie wykonuje się pobierania materiału.
+
+| Parametr | Znaczenie w kontekście oddechowym | Ważne ograniczenie |
+|---|---|---|
+| Hemoglobina (Hb) | Informacja o jednym z czynników wpływających na zdolność przenoszenia tlenu | Saturacja nie określa ilości hemoglobiny |
+| Leukocyty (WBC) i rozmaz | Informacja o liczebności i rozkładzie populacji komórek | Zmiany mogą mieć przyczyny infekcyjne i nieinfekcyjne |
+| Eozynofile | Pomocnicza informacja przy różnych fenotypach chorób oddechowych | Liczba nie ustanawia rozpoznania astmy ani POChP |
+| Płytki | Informacja przy ocenie zaburzeń krzepnięcia i chorób ogólnoustrojowych | Prawidłowa liczba nie wyklucza zatorowości płucnej |
+| Hematokryt | Uzupełniająca informacja o udziale objętościowym erytrocytów | Zależy m.in. od warunków nawodnienia |
+
+### Przykład obliczeniowy
+
+| Raport | WBC [×10⁹/l] | Eozynofile [%] | Bezwzględna liczba eozynofilów [komórki/µl] |
+|---|---:|---:|---:|
+| A | 8,0 | 5 | 400 |
+| B | 12,0 | 3 | 360 |
+| C | 4,0 | 6 | 240 |
+
+Wzór dydaktyczny: WBC [×10⁹/l] × 1000 × odsetek/100 = liczba komórek/µl. Rachunek A: 8 × 1000 × 0,05 = 400. W B niższy procent odpowiada podobnej, lecz niższej liczbie bezwzględnej; w C wyższy procent odpowiada mniejszej liczbie. Nie porównuj samego procentu bez wartości WBC.
+
+GOLD 2027 uwzględnia liczbę eozynofilów w kontekście oceny ryzyka zaostrzeń i odpowiedzi na określone strategie leczenia POChP [1]. Nie należy przekładać pojedynczej wartości na zalecenie włączenia lub odstawienia wziewnego glikokortykosteroidu. W praktyce potrzebne są potwierdzone rozpoznanie, przebieg zaostrzeń, stosowana farmakoterapia, czas oznaczenia i decyzja kliniczna. Eozynofilia może też występować w innych stanach.
+
+**Ćwiczenie:** pacjent ma Hb 8,5 g/dl i SpO₂ 97%. Wyjaśnij, dlaczego prawidłowa lub zbliżona do prawidłowej saturacja nie usuwa problemu niedokrwistości. Odpowiedź: SpO₂ odnosi się do procentowego wysycenia hemoglobiny tlenem, nie do całkowitej ilości hemoglobiny. Zgłaszane objawy, stan kliniczny i raport Hb wymagają odrębnego rozważenia przez lekarza; nie próbujemy „korygować” wyniku samą tlenoterapią.
+
+## 5.2.3. Pracownia B: CRP i prokalcytonina w obserwacji
+
+CRP jest białkiem ostrej fazy, a PCT stanowi marker wykorzystywany w wybranych sytuacjach podejrzenia zakażenia i monitorowania przebiegu. Ich interpretacja zależy od czasu względem początku objawów, reakcji organizmu, chorób współistniejących, stosowanych leków i rodzaju pytania klinicznego. Nie zastępują badania mikrobiologicznego ani oceny ciężkości. Niskie CRP we wczesnej fazie lub u niektórych osób z immunosupresją nie może stanowić samodzielnej podstawy wykluczenia zakażenia.
+
+NICE NG250 (2025) przewiduje zastosowanie markerów w określonym kontekście szpitalnym: między innymi wyjściowe CRP przy przyjęciu dorosłego z pozaszpitalnym zapaleniem płuc oraz rozważenie kolejnego oznaczenia CRP lub PCT, jeżeli w trzeciej lub czwartej dobie od rozpoczęcia terapii istnieje obawa jej niepowodzenia [2]. To nie jest zalecenie wykonywania codziennego pomiaru u każdej osoby ani algorytm automatycznego włączania lub odstawiania antybiotyku. Program badania i interpretacji zależy od aktualnych wytycznych, lokalnej procedury i stanu chorego.
+
+### Dwa fikcyjne przebiegi
+
+| Osoba | CRP początkowe [mg/l] | CRP w 4. dobie [mg/l] | Zgłaszana zmiana |
+|---|---:|---:|---|
+| A | 120 | 60 | Ogólna poprawa podczas opieki |
+| B | 70 | 110 | Narastająca duszność i osłabienie |
+
+Dla A różnica bezwzględna wynosi −60 mg/l, a względna −50%. Dla B odpowiednio +40 mg/l i około +57,14%. Nie należy przypisywać pierwszej zmianie działania konkretnego leku bez odpowiedniego kontekstu. Druga sytuacja wskazuje na potrzebę szybkiej oceny klinicznej pogorszenia, niezależnie od wyliczonego procentu. Nie czekamy na następny wynik, jeżeli stan osoby się pogarsza.
+
+Uwaga na jednostki: CRP 6 mg/dl odpowiada 60 mg/l; 1 mg/dl = 10 mg/l. PCT w ng/ml i µg/l ma równą wartość liczbową, ale nie jest tym samym parametrem co CRP. Przed porównaniem wyniku upewnij się, że oba raporty dotyczą tego samego analitu, metody i materiału. Pomylenie zakresów odniesienia różnych badań może prowadzić do nieprawidłowej oceny.
+
+### Zadanie interpretacyjne
+
+W trzech zdaniach podaj: (1) liczbową zmianę CRP po konwersji jednostek, (2) opis zgłoszonej zmiany klinicznej, (3) zakres tego, czego z danych nie można ustalić. Przykład: „CRP zmieniło się z 9 mg/dl do 70 mg/l, czyli z 90 na 70 mg/l, spadek 20 mg/l. Osoba mówi o większej duszności. Sam spadek CRP nie wyjaśnia pogorszenia i nie pozwala zakończyć oceny”. 
+
+## 5.2.4. Elektrolity, nerki i wątroba
+
+| Parametr | Pytanie praktyczne | Zastrzeżenie |
+|---|---|---|
+| Sód | Czy istnieje zaburzenie gospodarki wodno-elektrolitowej? | Nie ustalać przyczyny ani podaży płynów z samego wyniku |
+| Potas | Czy wynik wymaga oceny pod kątem ryzyka zaburzeń rytmu i leczenia? | Sprawdzić flagę hemolizy; nie odrzucać automatycznie wartości krytycznej |
+| Kreatynina i eGFR | Czy funkcja nerek lub jej zmiana ma znaczenie dla dalszej diagnostyki? | Szacunek filtracji jest ograniczony przy szybko zmieniającej się kreatyninie |
+| Mocznik | Czy istnieją informacje przydatne do oceny ciężkości i metabolizmu? | Zależy m.in. od stanu nawodnienia, wydolności nerek i katabolizmu |
+| ALT, AST, bilirubina | Czy raport wskazuje na potrzebę oceny współistniejącego problemu? | Pojedynczy marker nie jest pełną oceną funkcji wątroby |
+| Glukoza | Czy występuje metaboliczny problem mogący mieć znaczenie w przebiegu choroby? | Okoliczności pobrania i leczenie mogą wpływać na wynik |
+
+Fikcyjny odczyt kreatyniny: 80 µmol/l w dniu pierwszym, 120 µmol/l w dniu trzecim. Zmiana wynosi +40 µmol/l, czyli +50% względem pierwszego odczytu. Bez oceny czasu, stanu wyjściowego i obrazu klinicznego nie należy samodzielnie rozstrzygać, czy spełniono kryteria konkretnej choroby nerek. Zmiana jest istotną informacją do przekazania zespołowi. Nie należy wyciągać wniosku, że eGFR wyliczone w ostro zmiennym stanie jest równoważne stabilnemu pomiarowi filtracji.
+
+W innym fikcyjnym raporcie potas jest oznaczony przez laboratorium jako wynik krytyczny, a próbka jako hemolizowana. Właściwa reakcja to terminowe przekazanie wyniku zgodnie z procedurą, ocena stanu przez zespół i decyzja o weryfikacji pobrania, nie czekanie na samodzielną interpretację. Hemoliza może zafałszować oznaczenie, ale nie usprawiedliwia ignorowania możliwego zagrożenia.
+
+## 5.2.5. Pracownia C: markery sercowe w różnicowaniu duszności
+
+Duszność może mieć przyczynę płucną, sercową lub mieszaną. BNP i NT-proBNP są różnymi analitami związanymi z obciążeniem mięśnia sercowego; nie wolno ich traktować jako wymiennych liczbowo. Interpretacja zależy m.in. od funkcji nerek, wieku, rytmu serca, masy ciała, sytuacji ostrej lub przewlekłej. W 2026 r. opublikowano nowe wytyczne ESC dotyczące niewydolności serca [3]; należy stosować aktualne lokalne algorytmy, a niniejsze ćwiczenie nie ustala progów diagnostycznych.
+
+Troponina sercowa informuje o uszkodzeniu mięśnia sercowego, lecz stwierdzenie wzrostu markera nie jest samoistnym rozpoznaniem zawału. Konieczne jest rozróżnienie uszkodzenia od mechanizmu niedokrwiennego w kontekście oceny klinicznej. Aktualna piąta uniwersalna definicja zawału została ogłoszona w 2026 r. [4]. Nie przepisujemy do ćwiczenia progów liczbowych ani klasyfikacji bez odniesienia do metody oznaczenia i sytuacji klinicznej.
+
+Trzy fikcyjne raporty:
+
+| Osoba | Raport | Czego brakuje do rozstrzygnięcia |
+|---|---|---|
+| D | BNP 180 pg/ml | Kontekst ostry/przewlekły, pełne badanie, metoda |
+| E | NT-proBNP 180 pg/ml | Inny analit; nie porównywać bezpośrednio z D |
+| F | hs-cTn oznaczona jako podwyższona, duszność | Czas objawów, seria oznaczeń, EKG, obraz kliniczny, metoda |
+
+Student ma wskazać, dlaczego równa liczba D i E nie oznacza równego nasilenia choroby. Przy F nie wolno odkładać oceny ostrej duszności w celu uzupełnienia tabeli. W razie nagłej ciężkiej duszności, bólu w klatce piersiowej, sinicy, utraty przytomności lub innych objawów zagrożenia należy uruchomić właściwą pomoc ratunkową, w Polsce 112 albo 999, postępując według instrukcji dyspozytora.
+
+## 5.2.6. Karta odczytu dokumentacji i zaliczenie
+
+Zapisz identyfikator symulacji, datę, analit, jednostkę, zakres odniesienia, flagi analityczne, pomiary porównawcze, warunki pobrania, zgłoszone objawy i osobę, której przekazano informację. Oddziel wartość liczbową od interpretacji i od zaleceń medycznych. Ocena obejmuje pięć kryteriów po 4 pkt: poprawność jednostek, rachunek, ocena porównywalności, adekwatna reakcja na pogorszenie i przestrzeganie kompetencji. Proponowany próg 16/20; ignorowanie alarmu lub samodzielna zmiana leku w oparciu o pojedynczy parametr wymaga ponownego zaliczenia stacji.
+
+## Bibliografia
+
+1. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for prevention, diagnosis and management of COPD: 2027 report. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
+2. National Institute for Health and Care Excellence. Pneumonia: diagnosis and management. NG250. 2025, 1.4.3, 1.11.7–1.11.8. https://www.nice.org.uk/guidance/NG250/chapter/recommendations
+3. European Society of Cardiology. 2026 ESC Guidelines for the management of heart failure. 28.08.2026. https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/heart-failure
+4. ESC, ACC, AHA, WHF. Fifth Universal Definition of Myocardial Infarction. 2026. https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/universal-definition-of-myocardial-infarction/
+
+Dostęp do źródeł 23.12.2026. Materiał przed publikacją wymaga niezależnej recenzji pulmonologicznej, laboratoryjnej i kardiologicznej oraz próby importu Moodle. Przykłady liczbowe są autorskie i nie stanowią algorytmu leczenia.
