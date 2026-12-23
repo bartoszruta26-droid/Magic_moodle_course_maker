@@ -53,6 +53,7 @@
 - **Moduł 15:** Higiena medyczna i zdrowie środowiskowe
   - [15.1. Praktyczny audyt ekspozycji](15_1_higiena_medyczna_i_zdrowie_srodowiskowe.md) — szkic do recenzji.
 - **Moduł 16:** Aseptyka, antyseptyka i sterylizacja
+  - [16.1. Aseptyka, antyseptyka i sterylizacja – praktyczna kontrola bezpieczeństwa](16_1_aseptyka_antyseptyka_i_sterylizacja.md) – opracowanie praktyczne do recenzji.
 - **Moduł 17:** Pierwsza pomoc i podstawy ratownictwa medycznego
 - **Moduł 18:** Medyczna pielęgnacja człowieka
 - **Moduł 19:** Opieka medyczna i czynności opiekuńczo-medyczne
