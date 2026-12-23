@@ -89,6 +89,7 @@
 - **Moduł 47:** Fizykoterapia – elektroterapia
 - **Moduł 48:** Fizykoterapia – światłolecznictwo, magnetoterapia i sonoterapia
 - **Moduł 49:** Balneologia, hydroterapia, termoterapia i klimatoterapia
+  - [49.1. Kwalifikacja, organizacja i ocena bezpieczeństwa](49_1_balneologia_hydroterapia_termoterapia_i_klimatoterapia.md) — szkic do recenzji.
 - **Moduł 50:** Zaopatrzenie ortopedyczne i technologie wspomagające
 
 ### Rok III · Semestr V
