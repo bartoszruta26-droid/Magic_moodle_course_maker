@@ -51,6 +51,7 @@
 - **Moduł 14:** Semiologia medyczna
   - [14.1. Wywiad, precyzyjny opis objawów i przekazywanie informacji](14_1_semiologia_medyczna.md) — szkic do recenzji.
 - **Moduł 15:** Higiena medyczna i zdrowie środowiskowe
+  - [15.1. Praktyczny audyt ekspozycji](15_1_higiena_medyczna_i_zdrowie_srodowiskowe.md) — szkic do recenzji.
 - **Moduł 16:** Aseptyka, antyseptyka i sterylizacja
 - **Moduł 17:** Pierwsza pomoc i podstawy ratownictwa medycznego
 - **Moduł 18:** Medyczna pielęgnacja człowieka
