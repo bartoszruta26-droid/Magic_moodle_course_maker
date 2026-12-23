@@ -71,6 +71,7 @@
 - **Moduł 27:** Diagnostyka pulmonologiczna
   - [27.1. Wywiad, dobór informacji i odczyt podstawowych raportów](27_1_diagnostyka_pulmonologiczna.md) — szkic do recenzji.
 - **Moduł 28:** Diagnostyka neurologiczna
+  - [28.1. Uporządkowanie obserwacji i bezpieczne przekazywanie informacji](28_1_diagnostyka_neurologiczna.md) — szkic do recenzji.
 - **Moduł 29:** Diagnostyka endokrynologiczna
 - **Moduł 30:** Diagnostyka gastroenterologiczna
 - **Moduł 31:** Diagnostyka nefrologiczna, urologiczna i ginekologiczna
