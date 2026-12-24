@@ -3204,7 +3204,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 57.6. Urazy psychiczne i pamięć krzywdy
 - Plik: `57_06_urazy_psychiczne_i_pamiec_krzywdy.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (967 słów, 3 pracownie, 6 przypadków i Mermaid). Recenzja i Moodle otwarte. [Materiał](57_06_urazy_psychiczne_i_pamiec_krzywdy.md).
 
 #### 57.7. Przemoc religijna i duchowa
 - Plik: `57_07_przemoc_religijna_i_duchowa.md`
