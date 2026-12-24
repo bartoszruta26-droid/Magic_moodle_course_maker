@@ -4801,7 +4801,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 88.9. Solidarność z potrzebującymi
 - Plik: `88_09_solidarnosc_z_potrzebujacymi.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (859 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](88_09_solidarnosc_z_potrzebujacymi.md)
 
 #### 88.10. Etyka gospodarowania dobrami
 - Plik: `88_10_etyka_gospodarowania_dobrami.md`
