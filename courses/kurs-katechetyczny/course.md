@@ -1010,7 +1010,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 17.4. Rok liturgiczny
 - Plik: `17_04_rok_liturgiczny.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (896 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](17_04_rok_liturgiczny.md)
 
 #### 17.5. Niedziela i świętowanie
 - Plik: `17_05_niedziela_i_swietowanie.md`
