@@ -65,6 +65,7 @@
 - **Moduł 19:** Opieka medyczna i czynności opiekuńczo-medyczne
   - [19.1. Opieka medyczna i czynności opiekuńczo-medyczne – odpowiedzialność, zlecenie i ciągłość opieki](19_1_opieka_medyczna_i_czynnosci_opiekunczo_medyczne.md) – opracowanie praktyczne do recenzji.
 - **Moduł 20:** Dermatologia pielęgnacyjna i podstawy leczenia ran
+  - [20.1. Dermatologia pielęgnacyjna i podstawy leczenia ran – bezpieczna obserwacja, profilaktyka i przekazanie do opieki](20_1_dermatologia_pielegnacyjna_i_podstawy_leczenia_ran.md) – opracowanie praktyczne do recenzji.
 - **Moduł 21:** Farmakologia i farmakoterapia
 - **Moduł 22:** Toksykologia medyczna
 - **Moduł 23:** Dietetyka medyczna i żywienie człowieka
