@@ -4321,7 +4321,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 79.6. Prawo państwowe
 - Plik: `79_06_prawo_panstwowe.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, siedem źródeł i Mermaid. Rekonstrukcja do porównania z oryginałem, pełny standard, recenzja i Moodle otwarte. [Materiał](79_06_prawo_panstwowe.md).
 
 #### 79.7. Granice jurysdykcji
 - Plik: `79_07_granice_jurysdykcji.md`
