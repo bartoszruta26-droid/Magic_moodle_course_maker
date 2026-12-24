@@ -1979,7 +1979,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 36.2. Umocnienie łaski chrzcielnej
 - Plik: `36_02_umocnienie_laski_chrzcielnej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (966 słów, 3 pracownie, 6 przypadków i Mermaid). Recenzja i Moodle otwarte. [Materiał](36_02_umocnienie_laski_chrzcielnej.md).
 
 #### 36.3. Charakter sakramentalny
 - Plik: `36_03_charakter_sakramentalny.md`
