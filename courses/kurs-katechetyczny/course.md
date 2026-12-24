@@ -2054,7 +2054,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 37.1. Dar mądrości — poznawanie wartości i celu życia
 - Plik: `37_01_dar_madrosci_poznawanie_wartosci_i_celu_zycia.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (641 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](37_01_dar_madrosci_poznawanie_wartosci_i_celu_zycia.md)
 
 #### 37.2. Dar rozumu — zgłębianie prawd wiary
 - Plik: `37_02_dar_rozumu_zglebianie_prawd_wiary.md`
