@@ -1,0 +1,71 @@
+# 68.1. Medycyna psychosomatyczna i psychofizjologia
+
+## Cel dydaktyczny
+
+Psychofizjologia bada związki procesów psychicznych z funkcjami organizmu. Medycyna psychosomatyczna zajmuje się ich znaczeniem w kontekście zdrowia, choroby i opieki. Nie oznacza to, że wszystkie objawy cielesne są wynikiem stresu, że pacjent sam wywołuje chorobę lub że prawidłowy wynik jednego badania wyklucza potrzebę dalszej diagnostyki. Dolegliwości osoby są rzeczywiste i wymagają adekwatnej oceny.
+
+Uczestnik nauczy się porządkować dane o doświadczeniu objawu, warunkach pomiaru i codziennym funkcjonowaniu, rozróżniać korelację od wniosku przyczynowego, oceniać ograniczenia narzędzi pomiarowych oraz rozpoznawać, kiedy potrzebna jest profesjonalna pomoc. Nie diagnozuje zaburzeń psychosomatycznych, nie prowadzi psychoterapii, nie wywołuje stresu i nie wykonuje pomiarów na uczestnikach. Pracujemy wyłącznie z fikcyjnymi danymi.
+
+## 1. Wzajemne relacje procesów psychicznych i somatycznych
+
+WHO opisuje stres jako naturalną reakcję na wyzwania. Nadmierne lub długotrwałe napięcie może mieć konsekwencje dla samopoczucia, snu i funkcjonowania [1]. Związki te są wielokierunkowe: stres może współwystępować z nasileniem objawów, a choroba, niepewność diagnozy, ból lub trudności finansowe mogą zwiększać stres. NICE NG193 wskazuje potrzebę kompleksowej i skoncentrowanej na osobie oceny przewlekłego bólu, uwzględniającej objawy, ich wpływ na życie oraz różne czynniki [2].
+
+| Obszar | Przykład potencjalnego związku | Czego nie wolno wywnioskować |
+|---|---|---|
+| Układ autonomiczny | Zmiana częstości serca w reakcji na wyzwanie | Pewnej przyczyny kołatania na podstawie tętna |
+| Sen | Napięcie i zmęczenie mogą współwystępować | Że każdy problem snu ma psychiczne źródło |
+| Mięśnie | Napięcie bywa zgłaszanym elementem stresu | Że ból nie wymaga oceny somatycznej |
+| Układ pokarmowy | Objawy mogą zmieniać się w zależności od stresorów | Że choroby narządowe zostały wykluczone |
+| Codzienne funkcjonowanie | Ból, stres i ograniczenia mogą działać wzajemnie | Że osoba jest winna dolegliwościom |
+
+Nowy silny ból klatki piersiowej, ciężka duszność, omdlenie, zaburzenia świadomości, nagły niedowład lub ostre zagrożenie własnego życia wymagają pilnej oceny, w zagrożeniu życia wezwania pomocy pod 112/999. Nie rozpoznajemy ataku paniki jako przyczyny na podstawie podobieństwa objawów.
+
+## 2. Pomiary i ograniczenia
+
+| Wskaźnik | Dokumentowanie | Ograniczenie |
+|---|---|---|
+| Tętno | Czas, pozycja, ruch, jednostka, źródło | Zależy także od wysiłku, leków i zdrowia |
+| HRV | Metoda, długość rejestracji, jakość sygnału | Różne wskaźniki i warunki nie są równoważne |
+| Samoocena napięcia | Wartość wraz z pytaniem i kontekstem | Nie jest rozpoznaniem |
+| Sen | Dziennik z okresem obserwacji | Nie stanowi samodzielnej diagnostyki |
+| Ból | Oddzielny opis, nasilenie i wpływ na funkcję | Nie wyjaśnia przyczyny |
+
+Biofeedback oznacza przekazywanie informacji o mierzonej wielkości w ramach określonej metody szkoleniowej lub klinicznej. NCCIH omawia zróżnicowane dane dotyczące interwencji psychofizycznych i biofeedbacku, podkreślając różnice jakości i siły dowodów zależnie od wskazania [3]. Obiecujące wyniki w pojedynczym zastosowaniu nie dowodzą skuteczności we wszystkich zaburzeniach. Urządzenie konsumenckie nie staje się narzędziem diagnostycznym przez wyświetlenie liczby. Żaden wskaźnik nie uzasadnia samodzielnego odstawienia leków lub rezygnacji z oceny lekarskiej.
+
+## 3. Trzy pracownie
+
+### A. Dziennik obserwacji (25 minut)
+
+Karta syntetyczna zawiera cztery wartości napięcia (0–10): 4, 7, 5, 6 oraz czas snu 7, 5, 6 i 6 godzin. Średnie to odpowiednio 5,5 i 6 godzin. W drugim dniu odnotowano więcej zadań, inną porę pomiaru i krótszy sen. Uczestnik opisuje współwystępowanie, nie ustala przyczyny. Nie przelicza punktacji na rozpoznanie zaburzenia. Zapisuje pytania o wpływ na codzienne czynności i potrzebę oceny specjalisty.
+
+### B. Kontrola danych psychofizjologicznych (25 minut)
+
+W fikcyjnym zapisie tętna: 72/min w spoczynku i 90/min po przemieszczaniu się. Różnica to 18/min, względnie 25% pierwszej wartości. Nie można przypisać wzrostu wyłącznie emocjom, skoro zmienił się poziom ruchu. Druga karta podaje tylko „HRV 45”, bez nazwy wskaźnika i jednostki. Wniosek: brak danych umożliwiających interpretację. Przygotuj poprawioną tabelę z metodą, jednostką, kontekstem i obserwacją, ale nie wymyślaj brakujących wartości.
+
+### C. Komunikacja wspierająca (20 minut)
+
+Fikcyjna osoba słyszała, że ból „jest tylko w głowie”. Uczestnik opracowuje odpowiedź, uznając doświadczenie i pomagając zorganizować właściwą ocenę. Nie obiecuje usunięcia przyczyny metodą relaksacji. Jeśli osoba zgłasza długotrwałe cierpienie psychiczne utrudniające funkcjonowanie, można wesprzeć uzyskanie profesjonalnej konsultacji [1,4]. Nie naciska się na ujawnianie osobistych wydarzeń ani odtwarzanie traumatycznych przeżyć.
+
+## 4. Sześć przypadków z kluczem
+
+| Sytuacja | Odpowiedź |
+|---|---|
+| Tętno rośnie w dniu egzaminu | Opisać kontekst, bez klinicznej diagnozy |
+| Nowy ból w klatce podczas stresu | Pilna ocena; nie przypisywać stresowi |
+| Nasilone objawy bólowe i pogorszenie snu | Przekazać obydwa wymiary zespołowi |
+| Aplikacja zgłasza „wysoki stres” bez opisu metody | Sprawdzić ograniczenia i nie wyciągać wniosku diagnostycznego |
+| Pacjent chce odstawić leczenie dzięki biofeedbackowi | Odrzucić samodzielną zmianę; konsultacja z lekarzem |
+| Uczestnik nie chce omawiać prywatnych doświadczeń | Zapewnić równorzędne zadanie na danych syntetycznych |
+
+## 5. Ocena
+
+20 punktów za rozróżnienie mechanizmów, zapis danych, obliczenia, krytyczną ocenę dowodów i bezpieczeństwo (po 4). Minimum 15/20 oraz brak błędu krytycznego: zignorowania stanu alarmowego, obarczenia osoby winą za chorobę, diagnozowania bez kwalifikacji lub nakazania zmiany leczenia. Wynik lekcji nie jest oceną zdrowia psychicznego uczestnika.
+
+## Bibliografia
+
+1. WHO. Stress. https://www.who.int/news-room/questions-and-answers/item/stress
+2. NICE. Chronic pain (primary and secondary) in over 16s: assessment and management. NG193. https://www.nice.org.uk/guidance/ng193
+3. NCCIH. Mind and Body Approaches for Stress and Anxiety: What the Science Says. https://www.nccih.nih.gov/health/providers/digest/mind-and-body-approaches-for-stress-science
+4. National Institute of Mental Health. I'm So Stressed Out! https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet
+
+Sprawdzenie źródeł: 24.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
