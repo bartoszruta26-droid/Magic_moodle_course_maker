@@ -1,0 +1,100 @@
+# 8.6. Ostre zaostrzenie POChP – rozpoznawanie pogorszenia i bezpieczne przekazanie opieki
+
+> Materiał edukacyjny do niezależnej recenzji pulmonologa i specjalisty medycyny ratunkowej. Wszystkie przypadki są fikcyjne. Uczestnik nie zmienia dawek leków, przepływu tlenu, parametrów wentylacji ani nie wykonuje wysiłkowych testów w ostrym stanie. W razie ciężkiej duszności, zaburzeń świadomości, bólu w klatce piersiowej lub innych oznak zagrożenia życia należy uzyskać natychmiastową pomoc pod 112 lub 999.
+
+## Cele praktyczne
+
+Uczestnik odróżnia stan stabilny od ostrej zmiany, opisuje czas i dynamikę objawów, rozpoznaje potrzebę eskalacji oraz wskazuje istotne informacje o tlenoterapii i dokumentacji. Rozumie, że pogorszenie u osoby z POChP nie jest automatycznie zaostrzeniem tej choroby; może oznaczać inne lub współistniejące poważne schorzenie. Umie przygotować syntetyczny komunikat dla zespołu medycznego bez samodzielnego wykonywania decyzji klinicznych.
+
+## 1. Punkt wyjścia – odniesienie do własnego stanu pacjenta
+
+GOLD 2027, rozdział 4, opisuje zaostrzenie jako ostre pogorszenie objawów (duszności, kaszlu lub odkrztuszania) rozwijające się w ciągu kilku dni, do 14 dni, z możliwymi zmianami czynności układu oddechowego i krążenia [1]. NICE NG115 również akcentuje zmianę względem zwykłego stanu stabilnego [2]. Nie należy utożsamiać nieprawidłowej spirometrii w historii choroby z potwierdzeniem każdego kolejnego zaostrzenia ani wymuszać wykonywania spirometrii podczas ostrego pogorszenia.
+
+| Informacja | Przykład opisu stanu stabilnego | Pytanie po zmianie |
+|---|---|---|
+| Duszność | Zwykle konieczność przerwy po wejściu na schody | Czy obecnie występuje także w spoczynku? |
+| Kaszel | Codzienny poranny kaszel | Czy zmienił się charakter lub częstość? |
+| Wydzielina | Niewielka zwykle ilość | Czy występuje zmiana ilości lub wyglądu? |
+| Aktywność | Samodzielne czynności codzienne | Czy pojawiło się nowe ograniczenie? |
+| Dotychczasowa opieka | Uzgodniony plan leczenia i kontakt | Czy jest dostępny i zrozumiały aktualny plan? |
+
+Uczestnik nie powinien odpowiadać: „Ten człowiek ma duszność od lat, więc dzisiejsza duszność nie jest nowa”. Należy pytać o to, co konkretnie zmieniło się w stosunku do zwykłego stanu, w jakim czasie i czy osoba jest zdolna wykonać czynności, które dotychczas wykonywała.
+
+## 2. Ocena pilności przed zbieraniem dokumentacji
+
+| Obserwacja w scenariuszu | Działanie organizacyjne |
+|---|---|
+| Ciężka duszność w spoczynku, trudność wypowiadania zdań | Przerwać czynności i uruchomić pilną pomoc |
+| Zmiana świadomości lub narastająca senność | Nie rozpoczynać rehabilitacji, natychmiastowa ocena stanu |
+| Nowy ból w klatce piersiowej albo nagłe pogorszenie | Nie przypisywać objawów od razu POChP |
+| Znaczne pogorszenie mimo realizacji dotychczasowego planu | Pilna konsultacja adekwatna do stanu |
+| Nowe krwioplucie | Wstrzymać ćwiczenia i uzyskać odpowiednią pomoc |
+| Niezdolność do bezpiecznej samoopieki | Przekazać tę informację przy organizowaniu pomocy |
+
+Przy zagrożeniu życia nie wolno odraczać alarmu w celu zebrania wszystkich wymienionych danych. W przypadku utraty przytomności i braku prawidłowego oddychania stosuje się zasady pierwszej pomocy według przeszkolenia i poleceń dyspozytora.
+
+## 3. Pracownia A – sporządzenie karty zaostrzenia
+
+Instruktor rozdaje dwie karty fikcyjnej osoby w odstępie tygodnia. Pierwsza przedstawia stabilne funkcjonowanie, druga nowe pogorszenie po przebytej infekcji. Zadaniem uczestnika jest wyodrębnienie zmiany, warunków i braków danych.
+
+| Pole | Karta stabilna | Karta aktualna |
+|---|---|---|
+| Data | 10 marca | 17 marca |
+| Funkcjonowanie | Samodzielny krótki spacer | Duszność przy zwykłych czynnościach |
+| Kaszel | Zwykły poranny | Częstszy, także wieczorem |
+| Wydzielina | Zwykła ilość | Zgłoszona zmiana ilości |
+| Ból, gorączka | Nie zgłoszono | Nie ustalono |
+| Plan leczenia | W dokumentacji | Należy potwierdzić aktualność |
+
+Rozwiązanie: obserwuje się ostre pogorszenie wykraczające poza zgłaszany stan stabilny, ale nie ustalono przyczyny ani nasilenia medycznego. Sytuacja wymaga oceny. Należy zadać pytania o objawy alarmowe, o ile nie spowoduje to zwłoki w pomocy, i przekazać aktualną informację. W notatce „nie ustalono” nie zastępuje się wpisem „nie występuje”.
+
+## 4. Różnicowanie bez przypisywania diagnozy
+
+GOLD 2027 w rozdziale 4 wskazuje m.in. zapalenie płuc, choroby układu krążenia, zatorowość płucną i odmę jako stany mogące naśladować lub nasilać objawy zaostrzenia [1,3]. W praktyce to ważna wskazówka, aby nie prowadzić pracy z pacjentem według starego rozpoznania bez ponownej oceny stanu.
+
+| Możliwe znaczenie dodatkowej informacji | Co pytać lub przekazać |
+|---|---|
+| Objawy infekcji dolnych dróg oddechowych | Czas, temperatura jeśli faktycznie zmierzona, kaszel i wydzielina |
+| Ból zamostkowy, kołatania, omdlenie | Nowe objawy sercowo-naczyniowe wymagające właściwej oceny |
+| Nagły ból opłucnowy, nowa duszność | Możliwa inna przyczyna wymagająca pilnej diagnostyki |
+| Zmiana stanu po zabiegu albo okresie unieruchomienia | Ważny kontekst do przekazania zespołowi |
+| Narastające obrzęki kończyn i duszność | Należy uwzględnić możliwość współistniejącej choroby serca |
+
+Uczestnik nie zastępuje decyzji lekarza kalkulatorem ryzyka, nie dobiera samodzielnie badań w stanie nagłym i nie uznaje pojedynczego objawu za potwierdzenie konkretnej patologii.
+
+## 5. Pracownia B – saturacja i dokumentacja tlenoterapii
+
+Pulsoksymetr szacuje wysycenie hemoglobiny tlenem. Wynik może podlegać zakłóceniom, a sam odczyt nie określa stężenia dwutlenku węgla ani pH. NICE NG115 ostrzega przed możliwą niedokładnością urządzeń, dlatego pomiar należy odczytywać w kontekście stanu [2].
+
+| Raport | SpO₂ | Warunki | Wniosek organizacyjny |
+|---|---:|---|---|
+| R1 | 94% | Powietrze atmosferyczne, stan stabilny | Punkt odniesienia, nie uniwersalny cel |
+| R2 | 92% | Tlen według zaleconego planu; brak informacji o urządzeniu i przepływie | Brak porównywalności warunków i potrzeba uzupełnienia dokumentacji |
+| R3 | 95% | Nieznane warunki; osoba bardzo senna | Sama liczba nie uzasadnia odroczenia pilnej oceny |
+
+Różnica R1–R2 wynosi 2 punkty procentowe. Nie jest to procentowe pogorszenie wentylacji, a dwa różne warunki pomiaru wykluczają proste porównanie. W ostrym stanie personel medyczny może potrzebować gazometrii i innych badań. Odpowiedni cel oraz sposób podawania tlenu ustala właściwy zespół; nie można zmieniać przepływu wyłącznie na podstawie tabeli kursowej. Nie należy również odmawiać tlenu w sytuacji ratunkowej z powodu ogólnego przekonania, że każda osoba z POChP jest zagrożona hiperkapnią – postępowanie wyznacza sytuacja kliniczna i polecenia medyczne.
+
+## 6. Sześć przypadków praktycznych
+
+| Przypadek | Rozwiązanie modelowe |
+|---|---|
+| 8.6-A. Nowa ciężka duszność w spoczynku | Zatrzymać zajęcia, wezwać pilną pomoc, nie przeprowadzać testu marszowego. |
+| 8.6-B. Osoba z POChP ma nowy ból zamostkowy | Nie uznawać automatycznie za typowe zaostrzenie, zapewnić pilną ocenę. |
+| 8.6-C. Zwiększone odkrztuszanie i gorączka | Przekazać dane o zmianie i stanie ogólnym, nie przepisywać antybiotyku. |
+| 8.6-D. Odczyt SpO₂ wygląda akceptowalnie, ale występuje narastająca senność | Wymagana pilna ocena; pulsoksymetr nie wyklucza zaburzeń wentylacji. |
+| 8.6-E. Po wypisie osoba nadal nie wróciła do zwykłej sprawności | Zgłosić utrzymujące się ograniczenie i potrzebę uzgodnienia dalszej opieki. |
+| 8.6-F. Pacjent przynosi dwa odmienne plany inhalacji | Potwierdzić aktualny plan u zespołu prowadzącego, nie wybierać schematu samodzielnie. |
+
+## 7. Przekazywanie informacji i zaliczenie
+
+Notatka SBAR zawiera sytuację, tło, obserwacje i potrzebę dalszego działania. Przykład: „Osoba ze znanym POChP, od dwóch dni znaczna zmiana w tolerancji czynności i kaszlu; dziś duszność spoczynkowa. Brak pełnej dokumentacji tlenoterapii. Uruchomiono pomoc, przekazano dane i obserwowano zmiany”. Nie opóźnia się pomocy na rzecz sporządzenia notatki.
+
+Oceniamy sześć kryteriów od 0 do 2: odtworzenie stanu bazowego, rozpoznanie pilności, chronologia, uwzględnienie odmiennych przyczyn, odczyt warunków pomiaru i przekazanie informacji. Autorski próg 10/12 bez błędu krytycznego. Błąd krytyczny to odroczenie alarmu, prowokowanie wysiłku przy ciężkim pogorszeniu lub samodzielna zmiana medycznej terapii. Po instruktażu uczestnik rozwiązuje nowy przypadek.
+
+## Bibliografia
+
+1. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for Prevention, Diagnosis and Management of COPD. 2027 Report, version 1.1, 20.11.2026, chapter 4 [Internet]. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
+2. National Institute for Health and Care Excellence. Chronic obstructive pulmonary disease in over 16s: diagnosis and management. NG115 [Internet]. https://www.nice.org.uk/guidance/ng115/chapter/Recommendations
+3. Global Initiative for Chronic Obstructive Lung Disease. GOLD 2027 Pocket Guide, version 1.1, 20.11.2026 [Internet]. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf
+
+Źródła sprawdzono 24.12.2026. **Status:** wymagana niezależna recenzja kliniczna, sprawdzenie lokalnych ścieżek ratunkowych oraz próbny import Moodle.
