@@ -4356,7 +4356,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 80.3. Przygotowanie homilii jako ćwiczenia dydaktycznego
 - Plik: `80_03_przygotowanie_homilii_jako_cwiczenia_dydaktycznego.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (873 słów, 3 pracownie, 6 przypadków i Mermaid); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte. [Materiał](80_03_przygotowanie_homilii_jako_cwiczenia_dydaktycznego.md).
 
 #### 80.4. Rozmowa duszpasterska
 - Plik: `80_04_rozmowa_duszpasterska.md`
