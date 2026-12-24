@@ -158,7 +158,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 3.6. Słowo Boże i teologia Logosu
 - Plik: `03_06_slowo_boze_i_teologia_logosu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (878 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](03_06_slowo_boze_i_teologia_logosu.md)
 
 #### 3.7. Wcielenie Syna Bożego
 - Plik: `03_07_wcielenie_syna_bozego.md`
