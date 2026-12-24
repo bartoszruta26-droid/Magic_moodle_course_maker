@@ -980,7 +980,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 16.15. Kryteria odpowiedzialnego rozeznawania darów i doświadczeń religijnych
 - Plik: `16_15_kryteria_odpowiedzialnego_rozeznawania_darow_i_doswiadczen_religijnych.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (896 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](16_15_kryteria_odpowiedzialnego_rozeznawania_darow_i_doswiadczen_religijnych.md)
 
 ## Moduł 5. Liturgia i duchowość
 
