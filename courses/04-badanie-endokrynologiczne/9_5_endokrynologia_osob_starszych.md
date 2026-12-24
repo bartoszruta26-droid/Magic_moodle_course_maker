@@ -1,0 +1,85 @@
+# 9.5. Endokrynologia osób starszych – praktyczna ocena funkcjonowania i bezpieczeństwa
+
+> Materiał edukacyjny do niezależnej recenzji klinicznej. Przypadki są fikcyjne. Kurs nie uprawnia do samodzielnej diagnostyki, ordynowania leków, zmiany dawek ani interpretowania wyników zamiast lekarza. Nagłe zaburzenia świadomości, ciężka duszność lub objawy udaru wymagają pilnej pomocy.
+
+## Cele praktyczne
+
+Uczestnik rozpoznaje znaczenie sprawności, odżywienia, chorób współistniejących i stosowanych leków w interpretacji wyników hormonalnych. Rozróżnia fizjologiczną zmienność związaną z wiekiem od objawu wymagającego wyjaśnienia. Potrafi sporządzić uporządkowany wywiad dotyczący ryzyka hipoglikemii, upadków i trudności w samoopiece, przygotować informacje do konsultacji oraz sprawdzić ich kompletność. Nie uznaje wieku metrykalnego za wystarczające kryterium wyboru leczenia.
+
+## 1. Wiek jako kontekst, nie rozpoznanie
+
+U osób starszych zmiany czynności osi hormonalnych współwystępują z chorobami przewlekłymi, epizodami ostrej choroby, mniejszą rezerwą funkcjonalną, zmianami masy mięśniowej i różnorodnym działaniem leków. Stanowisko Endocrine Society z 2023 r. omawia te zależności w odniesieniu do wielu osi oraz metabolizmu kości, gospodarki wodnej i cukrzycy, wskazując zarazem istotne obszary niepewności badawczej [1]. Nie jest ono podstawą do rutynowego stosowania hormonów w celu odmłodzenia.
+
+Dwie osoby w wieku 78 lat mogą mieć zupełnie różne potrzeby. Jedna samodzielnie przyjmuje leki i chodzi na zakupy, druga nie jest w stanie odczytać etykiety, a po zmianie miejsca zamieszkania regularnie pomija posiłki. Te różnice mają znaczenie dla bezpieczeństwa, nawet gdy wyniki HbA1c są identyczne.
+
+| Obserwacja | Informacja, której brakuje | Właściwy dalszy krok |
+|---|---|---|
+| Zmęczenie | Początek, dynamika, sen, choroby i lista leków | Uporządkować wywiad; nie przypisywać przyczyny samemu starzeniu |
+| Utrata masy ciała | Pomiary z datami, apetyt, dostęp do żywności, objawy | Przekazać lekarzowi trend, ocenić pilność według stanu |
+| Upadki | Okoliczności, urazy, zawroty, stan wzroku, leki | Zgłosić potrzebę wieloczynnikowej oceny |
+| Zmiana zachowania | Ostre czy przewlekłe, leki, żywienie, objawy infekcji | Przy nagłym pogorszeniu nie podejmować rutynowej terapii |
+| Trudność z dawkowaniem leków | Zdolność czytania, pamięć, sprawność dłoni, dostępna pomoc | Ustalić potrzebę wsparcia, nie zmieniać samodzielnie schematu |
+
+## 2. Wywiad gerontoendokrynologiczny – karta praktyczna
+
+Przed rozmową należy zapewnić wygodną pozycję, odpowiednie oświetlenie, możliwość użycia okularów lub aparatu słuchowego oraz czas na odpowiedź. Nie należy automatycznie zwracać się do opiekuna zamiast do osoby badanej. Jego udział ustala się z poszanowaniem woli i praw pacjenta.
+
+| Dziedzina | Pytanie do rozmowy | Co dokumentować |
+|---|---|---|
+| Zmiana funkcjonowania | Co było możliwe pół roku temu, a teraz jest trudniejsze? | Konkretne czynności i moment zmiany |
+| Żywienie i nawodnienie | Czy posiłki są regularne i czy ktoś pomaga w zakupach? | Powtarzające się trudności, nie przypuszczenia |
+| Leki i suplementy | Czy można porównać listę z rzeczywistymi opakowaniami? | Nazwa, deklarowany sposób przyjmowania i rozbieżności |
+| Glikemia | Czy pojawiały się epizody wymagające pomocy drugiej osoby? | Okoliczności, potwierdzone pomiary, zastosowany plan |
+| Mobilność | Czy wystąpiły upadki lub strach przed chodzeniem? | Czas, miejsce, uraz, następstwa |
+| Własne cele | Co najbardziej chciałaby Pani/Pan móc dalej robić? | Sformułowanie celu w słowach pacjenta |
+
+W ćwiczeniu uczestnik otrzymuje dwie listy leków sporządzone w odstępie miesiąca. Nie uzgadnia ich poprzez samodzielne wykreślenie jednego preparatu. Sporządza listę niejasności, ustala źródło i datę każdego dokumentu, a rozbieżności przekazuje właściwemu profesjonaliście.
+
+## 3. Cukrzyca i ryzyko hipoglikemii
+
+Wydane 14 grudnia 2026 r. standardy ADA 2027 obejmują osobny rozdział dotyczący osób starszych [2]. Wskazują znaczenie możliwości samoopieki, czynników poznawczych oraz ryzyka niedocukrzenia przy indywidualizacji leczenia. W wywiadzie istotne są szczególnie pomijane posiłki, trudność przyjmowania leków, pogorszenie czynności nerek i epizody wymagające pomocy. Ocenę korzyści, ryzyka i złożoności schematu prowadzi zespół medyczny z pacjentem.
+
+**Pracownia odczytu raportu CGM.** Dwa fikcyjne raporty zawierają po 14 dni obserwacji przy identycznej średniej; A wykazuje 1% czasu poniżej zakresu, B 5%. Uczestnik przelicza odsetki na średni czas dobowy: 1440 × 0,01 = 14,4 min i 1440 × 0,05 = 72 min. Różnica wynosi 57,6 min na dobę. Jest to obliczenie teoretyczne przy pełnej reprezentatywnej obserwacji, nie wskazanie do modyfikacji dawki ani dowód, że każdy dzień wyglądał tak samo. Jeśli dostępnych danych brakuje, trzeba podać pokrycie pomiarem, sposób wyznaczenia zakresu i fakt, że wynik dotyczy zarejestrowanego czasu.
+
+| Element | Raport A | Raport B |
+|---|---:|---:|
+| Okres kalendarzowy | 14 dni | 14 dni |
+| Przykładowa średnia | 150 mg/dl | 150 mg/dl |
+| Czas poniżej przyjętego zakresu | 1% | 5% |
+| Średni ekwiwalent pełnej doby | 14,4 min | 72 min |
+
+Do konsultacji należy przekazać rozkład epizodów, dane o objawach, posiłkach oraz kontekst pomiaru. Nie wolno traktować samego HbA1c jako informacji o wszystkich epizodach hipoglikemii. ADA 2027 odrębnie omawia ocenę celów glikemii i zagrożenia [3]. W realnym nagłym stanie trzeba działać zgodnie z przeszkoleniem, planem pacjenta i instrukcjami służb, a nie próbować wykonywać dalszej diagnostyki w gabinecie.
+
+## 4. Tarczyca, kości i ryzyko nadinterpretacji
+
+Zmęczenie, spowolnienie, zaburzenia apetytu lub osłabienie mogą mieć wiele przyczyn. Wynik TSH i FT4 należy odczytywać z uwzględnieniem zakresów konkretnego laboratorium, ostrej choroby, leków i poprzednich pomiarów. NICE NG145 opisuje ocenę chorób tarczycy oraz szczególne uwzględnienie wieku i chorób układu sercowo-naczyniowego; leczenie i jego monitorowanie pozostają w gestii lekarza [4].
+
+Na stanowisku ćwiczeniowym przedstawia się raport z TSH poza zakresem i FT4 w zakresie, bez informacji o stanie klinicznym. Uczestnik ma wymienić brakujące informacje, nie stawiać diagnozy ani ustalać dawki. Kolejna karta zawiera opis hospitalizacji. Zmiana kontekstu ma skłonić do ostrożniejszej interpretacji, a nie automatycznego zaliczenia wyniku do „normalnych dla seniora”.
+
+W zakresie kości i mięśni celem jest powiązanie wyniku badania, historii złamań i praktycznych ograniczeń. Ocena niskiej gęstości kości nie opisuje samodzielnie wszystkich przyczyn upadków. Z drugiej strony sprawne chodzenie nie wyklucza ryzyka złamania. Stanowisko Endocrine Society omawia wzrost znaczenia osteoporozy i innych zaburzeń endokrynnych z wiekiem [1]. Należy przekazywać informacje o wcześniejszych złamaniach, upadkach, stosowanych lekach, ograniczeniach ruchu i dostępnych wynikach, nie zalecać samodzielnie leczenia hormonalnego lub wysokich dawek suplementów.
+
+## 5. Sześć przypadków symulacyjnych
+
+| Przypadek | Odpowiedź i jej uzasadnienie |
+|---|---|
+| 9.5-A. Osoba z cukrzycą ma podobną średnią glikemii jak wcześniej, ale kilka razy wymagała pomocy bliskiego. | Historia zdarzeń jest istotnym niezależnym sygnałem ryzyka. Przekazać zespołowi fakty, nie uznać średniej za dowód bezpieczeństwa. |
+| 9.5-B. Kobieta po upadku ma nowy silny ból biodra i nie może obciążyć kończyny. | Pilna ocena medyczna; nie wymuszać chodzenia ani manualnych testów i nie rozpoczynać masażu. |
+| 9.5-C. Mężczyzna zmęczony od pół roku przynosi reklamę hormonu wzrostu jako terapii przeciwstarzeniowej. | Nie potwierdzać obietnicy. Wysłuchać objawów, ustalić dotychczasową diagnostykę i skierować do odpowiedniej konsultacji. |
+| 9.5-D. Osoba z trudnością odczytuje etykiety leków, chociaż dobrze radzi sobie z rozmową. | Rozpoznać barierę sensoryczną i potrzebę bezpiecznego wsparcia; nie wnioskować na tej podstawie o otępieniu. |
+| 9.5-E. Po infekcji obserwuje się nagłe splątanie i znaczne pogorszenie sprawności. | Pilna ocena stanu; nie traktować nagłej zmiany jako naturalnego starzenia lub „braku hormonów”. |
+| 9.5-F. Po wypisie ze szpitala dwie listy leków nie są zgodne. | Zgłosić potrzebę uzgodnienia rozbieżności przez uprawniony zespół, przekazać daty i aktualne opakowania. |
+
+## 6. Przekazywanie informacji i kryteria zaliczenia
+
+Uczestnik przygotowuje notatkę SBAR: sytuacja, tło, obserwacja i prośba o dalsze działanie. Przykład: „Osoba 79-letnia, leczenie cukrzycy, w ostatnich dwóch tygodniach dwa zgłoszone przez nią epizody wymagające pomocy. Od tygodnia nieregularne posiłki. Nie mam pełnej listy leków. Proszę o ocenę bezpieczeństwa schematu oraz uzgodnienie dokumentacji”. Nie zapisuje się w niej jako faktu rozpoznania, którego nie potwierdzono.
+
+Karta oceny zawiera sześć kryteriów 0–2: odróżnienie faktu od hipotezy, rozpoznanie pilności, uzyskanie informacji o lekach, uwzględnienie funkcjonowania, poprawne obliczenie czasu CGM oraz przekazanie informacji z poszanowaniem autonomii. Autorski próg zaliczenia symulacji to 10/12 bez błędu krytycznego. Błędem krytycznym jest m.in. opóźnienie pomocy w stanie nagłym lub samodzielna zmiana dawkowania. Po błędzie następuje omówienie i ponowne zadanie o innych danych.
+
+## Bibliografia
+
+1. Endocrine Society. Hormones and Aging: An Endocrine Society Scientific Statement. J Clin Endocrinol Metab. 2023;108(8):1835. https://academic.oup.com/jcem/article/108/8/1835/7192004
+2. American Diabetes Association Professional Practice Committee. 13. Older Adults: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S311. https://diabetesjournals.org/care/article/50/Supplement_1/S311/173026/13-Older-Adults-Standards-of-Care-in-Diabetes-2027
+3. American Diabetes Association Professional Practice Committee. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S144. https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic
+4. National Institute for Health and Care Excellence. Thyroid disease: assessment and management. NG145 [Internet]. [dostęp 24.12.2026]. https://www.nice.org.uk/guidance/ng145/chapter/recommendations
+
+**Bramka jakości:** materiał nie jest protokołem decyzji klinicznych. Wymaga niezależnego przeglądu endokrynologicznego i geriatrycznego oraz próbnego importu Moodle.
