@@ -1964,7 +1964,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 35.9. Tradycja bierzmowania na Wschodzie i Zachodzie
 - Plik: `35_09_tradycja_bierzmowania_na_wschodzie_i_zachodzie.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, osiem źródeł i Mermaid. Recenzja i Moodle otwarte. [Materiał](35_09_tradycja_bierzmowania_na_wschodzie_i_zachodzie.md).
 
 #### 35.10. Chryzmacja w Kościołach wschodnich
 - Plik: `35_10_chryzmacja_w_kosciolach_wschodnich.md`
