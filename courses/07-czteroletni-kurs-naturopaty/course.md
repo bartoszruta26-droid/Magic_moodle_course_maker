@@ -235,6 +235,7 @@
 - **Moduł 107:** Pedagogika medyczna i edukacja zdrowotna
   - [107.1. Pedagogika medyczna i edukacja zdrowotna – planowanie, teach-back i ocena zrozumienia](107_1_pedagogika_medyczna_i_edukacja_zdrowotna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 108:** Praktyki zawodowe i kliniczne
+  - [108.1. Praktyki zawodowe i kliniczne – organizacja, bezpieczeństwo i walidacja umiejętności](108_1_praktyki_zawodowe_i_kliniczne.md) – opracowanie praktyczne do recenzji.
 - **Moduł 109:** Seminarium dyplomowe i projekt końcowy
 - **Moduł 110:** Egzaminy końcowe i walidacja kompetencji
 
