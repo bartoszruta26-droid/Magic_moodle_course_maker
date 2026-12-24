@@ -119,6 +119,7 @@
 - **Moduł 40:** Drenaż limfatyczny i terapia przeciwobrzękowa
   - [40.1. Drenaż limfatyczny i terapia przeciwobrzękowa – kwalifikacja i bezpieczeństwo](40_1_drenaz_limfatyczny_i_terapia_przeciwobrzekowa.md) — opracowanie praktyczne do recenzji.
 - **Moduł 41:** Terapia manualna i techniki pracy z tkankami miękkimi
+  - [41.1. Terapia manualna i techniki pracy z tkankami miękkimi – kwalifikacja, komunikacja i ocena efektu](41_1_terapia_manualna_i_techniki_pracy_z_tkankami_miekkimi.md) — opracowanie praktyczne do recenzji.
 - **Moduł 42:** Kinezyterapia – ćwiczenia miejscowe proste
 - **Moduł 43:** Kinezyterapia – ćwiczenia miejscowe złożone
 - **Moduł 44:** Kinezyterapia ogólnoustrojowa
