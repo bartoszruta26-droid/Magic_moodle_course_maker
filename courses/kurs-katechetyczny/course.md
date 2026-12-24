@@ -5863,7 +5863,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 111.3. Prawo wewnętrzne
 - Plik: `111_03_prawo_wewnetrzne.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (728 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](111_03_prawo_wewnetrzne.md)
 
 #### 111.4. Liturgia i formacja
 - Plik: `111_04_liturgia_i_formacja.md`
