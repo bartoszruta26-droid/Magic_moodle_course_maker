@@ -998,7 +998,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 17.2. Liturgia słowa i kult sakramentalny
 - Plik: `17_02_liturgia_slowa_i_kult_sakramentalny.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (826 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](17_02_liturgia_slowa_i_kult_sakramentalny.md)
 
 #### 17.3. Znak, symbol, gest i materia liturgiczna
 - Plik: `17_03_znak_symbol_gest_i_materia_liturgiczna.md`
