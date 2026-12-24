@@ -1,0 +1,114 @@
+# 6.4. Gruźlica płuc
+
+> Opracowanie dydaktyczne do recenzji pulmonologicznej i epidemiologicznej. Przypadki i dane są fikcyjne. Zajęcia nie obejmują kontaktu z osobami zakaźnymi, zbierania plwociny, posiewów, prób prowokacyjnych ani ustalania schematu leczenia.
+
+## 1. Cel i przygotowanie praktyczne
+
+Gruźlica jest chorobą zakaźną wywoływaną przez prątki kompleksu Mycobacterium tuberculosis. Najczęściej zajmuje płuca, ale może mieć również lokalizacje pozapłucne. Trzeba odróżnić zakażenie od aktywnej choroby; osoba z zakażeniem bez aktywnej choroby nie stanowi typowego źródła transmisji. Zakaźna gruźlica płuc lub krtani może szerzyć się drogą powietrzną. Wczesna identyfikacja podejrzenia, szybka diagnostyka, odpowiednia ochrona i skuteczne leczenie mają znaczenie zarówno dla pacjenta, jak i zdrowia publicznego [1–4].
+
+Uczestnik po zajęciach rozpoznaje elementy wywiadu wskazujące na potrzebę konsultacji, potrafi odczytać różnice między testem zakażenia a testem aktywnej choroby, porządkuje wyniki według czasu i przekazuje informacje bez stygmatyzacji. W scenariuszu zgłasza objawy alarmowe oraz możliwe działania niepożądane leczenia do właściwego zespołu.
+
+Przygotuj sześć kart przypadków, arkusz osi czasu, pustą kartę przekazu i wydruk tabeli badań. Praca odbywa się przy stole, wyłącznie na danych syntetycznych.
+
+## 2. Pracownia A: wywiad i bezpieczeństwo środowiskowe
+
+Gruźlica może przebiegać skąpoobjawowo. Przewlekły kaszel, krwioplucie, gorączka, nocne poty, utrata masy ciała, osłabienie i duszność są ważnymi informacjami, ale nie są swoiste. Znaczenie mają także kontakt z osobą z zakaźną gruźlicą, przebyta choroba, warunki zwiększające ekspozycję i stany osłabienia odporności. Świadomy wywiad nie może zmienić się w ocenę moralną osoby, jej pochodzenia czy sytuacji ekonomicznej.
+
+| Pole wywiadu | Przykładowe pytanie | Cel |
+|---|---|---|
+| Czas objawów | Od kiedy występuje kaszel i czy się zmienia? | Chronologia, nie arbitralne rozpoznanie |
+| Objawy ogólne | Czy wystąpiła gorączka, nocne poty lub niezamierzona utrata masy? | Ocena kontekstu |
+| Ekspozycja | Czy zespół medyczny poinformował o możliwym kontakcie? | Ustalenie potrzebnej konsultacji |
+| Odporność | Czy lekarz zalecił leki wpływające na odporność? | Ocena ryzyka przez lekarza |
+| Dotychczasowe badania | Jakie badanie wykonano i kiedy? | Unikanie powtarzania niesprawdzonych informacji |
+| Stan aktualny | Czy występuje nasilona duszność, krwioplucie lub osłabienie? | Ocena pilności |
+
+Przy podejrzeniu zakaźnej gruźlicy w rzeczywistej placówce postępuje się zgodnie z procedurą ochrony przed zakażeniami przenoszonymi drogą powietrzną: organizacja kontaktu, odpowiednia separacja, wentylacja i środki ochrony personelu według zasad placówki [4]. Nie przeprowadzaj samodzielnie badania wymagającego kaszlu czy bliskiego kontaktu. Przy nagłym zagrożeniu życia (nasilona duszność, znaczne krwioplucie, utrata świadomości) wezwij pomoc 112/999; poinformuj dyspozytora o podejrzeniu zakażenia, jeśli jest znane. Nie odraczaj ratowania życia.
+
+Ćwiczenie: odegraj rozmowę telefoniczną z fikcyjną poradnią. Przygotuj jedno zdanie o objawach, jedno o ryzyku ekspozycji i pytanie, jak bezpiecznie zorganizować ocenę. Nie przekazuj prawdziwych danych ani nie dzwoń podczas warsztatu.
+
+## 3. Pracownia B: czytanie dokumentacji diagnostycznej
+
+WHO w aktualnym module 3 rozróżnia testy zakażenia, rozpoznawania choroby i oceny oporności. Szybkie testy molekularne rekomendowane przez WHO mają istotne miejsce w diagnostyce, lecz interpretacja zależy od rodzaju materiału, populacji i zastosowanego testu [1].
+
+| Badanie | Co może wnieść | Czego nie dowodzi samo |
+|---|---|---|
+| RTG klatki piersiowej | Obraz zmian wymagających dalszej oceny | Etiologii ani oporności prątków |
+| TK klatki piersiowej | Charakterystyka zmian, powikłań i różnicowanie | Potwierdzenia gatunku drobnoustroju |
+| Mikroskopia materiału | Obecność prątków kwasoopornych w badanym materiale | Pełnej identyfikacji kompleksu i lekowrażliwości |
+| Badanie molekularne | Wykrywanie materiału genetycznego i, zależnie od testu, markerów oporności | Pełnego profilu lekowrażliwości lub żywotności każdego wykrytego prątka |
+| Hodowla i badanie lekowrażliwości | Potwierdzenie wzrostu i ocena wrażliwości według właściwej metody | Natychmiastowego wyniku |
+| IGRA i próba tuberkulinowa | Odpowiedź immunologiczna związana z zakażeniem | Samodzielnego rozpoznania czynnej gruźlicy lub zakaźności |
+
+Ujemny pojedynczy wynik nie wyklucza aktywnej choroby, zwłaszcza gdy utrzymuje się podejrzenie kliniczne, jakość materiału jest niewystarczająca albo osoba ma zaburzoną odporność. Wynik dodatni IGRA nie jest dowodem aktywnej gruźlicy płuc. Wcześniejsze leczenie i sposób uzyskania próbki mogą wpływać na znaczenie wyników. Wątpliwości należy przekazać lekarzowi i laboratorium.
+
+### 3.1. Oś czasu fikcyjnego przypadku
+
+- Poniedziałek 08:00: pierwsza konsultacja i decyzja specjalisty o dalszej diagnostyce.
+- Poniedziałek 11:00: materiał przyjęty przez laboratorium.
+- Wtorek 09:00: wynik szybkiego badania molekularnego z informacją o zakresie oznaczonych markerów.
+- Piątek 12:00: raport hodowli jeszcze nieostateczny.
+
+Czas od przyjęcia materiału do wyniku molekularnego wynosi 22 godziny, a od pierwszej konsultacji 25 godzin. W piątek od przyjęcia materiału upłynęło 97 godzin; brak ostatecznego raportu nie oznacza wyniku ujemnego. Zapisz osobne znaczniki czasu i status „w toku”. Nie przypisuj przedstawionych czasów jako wymaganego terminu laboratoryjnego.
+
+```mermaid
+flowchart TD
+ A["Objawy lub ryzyko ekspozycji"] --> B["Ocena pilności i kontrola zakażeń"]
+ B --> C["Diagnostyka według zespołu"]
+ C --> D["Obrazowanie i badania mikrobiologiczne"]
+ D --> E["Interpretacja aktywności choroby oraz oporności"]
+ E --> F["Uzgodniony plan i monitorowanie"]
+ C --> G["Ocena zakażenia bez choroby, jeśli właściwa"]
+ G --> F
+```
+
+Opis alternatywny: podejrzenie gruźlicy prowadzi do oceny pilności i właściwych zabezpieczeń, następnie do celowanej diagnostyki. Plan opieki zależy od rozróżnienia zakażenia, aktywnej choroby i oporności.
+
+## 4. Pracownia C: leczenie i monitorowanie
+
+W leczeniu aktywnej gruźlicy stosuje się skojarzone schematy przeciwprątkowe dobrane przez specjalistów. Ich skład i długość zależą m.in. od wrażliwości prątków, lokalizacji i ciężkości choroby, wieku oraz współistniejących problemów. WHO module 4 zawiera odrębne zalecenia dla gruźlicy lekowrażliwej i lekoopornej, z uwzględnieniem wsparcia pacjenta [2]. Nie uczymy jednego schematu jako uniwersalnego, nie zamieniamy leku i nie przerywamy terapii na podstawie samopoczucia. Zespół ocenia również ustąpienie zakaźności; nie zakładaj, że sam fakt rozpoczęcia leczenia wystarcza do zniesienia środków ochronnych.
+
+| Pole karty obserwacji | Przykład edukacyjny |
+|---|---|
+| Czas rozpoczęcia leczenia | Dzień 0, według dokumentacji |
+| Uzgodnione wizyty | Data i miejsce kontroli |
+| Objawy zgłaszane | Zmęczenie, nudności, zaburzenia widzenia |
+| Badania kontrolne | Data, status, jednostki i metoda |
+| Bariery | Trudności w transporcie, zapamiętaniu planu |
+| Odpowiedź zespołu | Termin konsultacji, uzgodniony sposób postępowania |
+
+Objawy takie jak żółtaczka, ciemny mocz z towarzyszącymi objawami ogólnymi, zaburzenia widzenia, nasilona wysypka czy zaburzenia słuchu mogą wymagać pilnej oceny w zależności od stosowanego schematu. Nie rozstrzygaj ich przyczyny na podstawie karty. W razie duszności lub objawów ciężkiej reakcji alergicznej uruchom procedurę ratunkową.
+
+## 5. Sześć scenariuszy
+
+| Karta | Opis fikcyjny | Oczekiwane rozumowanie |
+|---|---|---|
+| A | Kaszel od kilku tygodni, nocne poty i spadek masy | Nie stawiaj rozpoznania; szybka konsultacja i bezpieczna organizacja kontaktu. |
+| B | Dodatni IGRA, brak objawów, kontakt udokumentowany przez zespół | Wynik nie rozstrzyga aktywnej choroby; specjalistyczna ocena. |
+| C | Nieprawidłowy RTG, ujemna mikroskopia | Nie wykluczaj gruźlicy; oczekiwanie na dalszą diagnostykę według lekarza. |
+| D | Test wykrywa prątki i marker oporności na rifampicynę | Przekaż wynik niezwłocznie, nie interpretuj go jako kompletnego profilu oporności. |
+| E | Po rozpoczęciu leczenia pacjent zgłasza pogorszenie widzenia | Pilny kontakt z zespołem, bez samodzielnej modyfikacji kuracji. |
+| F | Nasilone krwioplucie, duszność i osłabienie | Natychmiastowa pomoc; nie wykonuj ćwiczeń oddechowych. |
+
+Dla każdej karty zapisz kategorię informacji, stopień pilności, brakujące dane i odbiorcę przekazu. W sprawach nadzoru epidemiologicznego i obowiązkowych zgłoszeń postępuje się zgodnie z aktualnymi polskimi przepisami i rolą zawodową; nie organizuj samodzielnego śledzenia osób ani publicznego ujawniania danych [3,5].
+
+## 6. Kontrola wiedzy i kryteria oceny
+
+1. Czy dodatni IGRA potwierdza czynną gruźlicę? **Nie.**
+2. Czy prawidłowa lub nieswoista obserwacja obrazowa zastępuje badanie mikrobiologiczne? **Nie.**
+3. Co oznacza brak ostatecznego wyniku hodowli? **Status w toku, nie wynik ujemny.**
+4. Czy marker oporności na rifampicynę wystarcza do samodzielnego wyboru leczenia? **Nie.**
+5. Czy rozpoczęcie leczenia automatycznie znosi zakaźność? **Nie, wymaga właściwej oceny.**
+6. Czy BCG zapobiega wszystkim przypadkom gruźlicy? **Nie, szczególnie chroni dzieci przed ciężkimi postaciami [3].**
+
+Rubryka: wywiad i bezpieczeństwo 4 pkt, interpretacja badań 4 pkt, chronologia 4 pkt, obserwacja leczenia 4 pkt, komunikacja i poufność 4 pkt. Minimum 16/20 i brak błędu krytycznego: zaniechanie pilnej pomocy, prowokowanie kaszlu przy podejrzeniu zakaźności lub zachęcanie do samodzielnej zmiany terapii. Zaliczenie oznacza wyłącznie opanowanie umiejętności edukacyjnych.
+
+## 7. Bibliografia
+
+1. World Health Organization. WHO consolidated guidelines on tuberculosis: module 3: diagnosis. 2nd ed. Geneva: WHO; 2026. [Wytyczne](https://www.who.int/publications/i/item/9789240125421).
+2. World Health Organization. WHO consolidated guidelines on tuberculosis: module 4: treatment and care. 2nd ed. Geneva: WHO; 2026. [Wytyczne](https://www.who.int/publications/i/item/9789240125124).
+3. Główny Inspektorat Sanitarny. Gruźlica. [Informacje publiczne](https://www.gov.pl/web/gis/gruzlica).
+4. World Health Organization. WHO guidelines on tuberculosis infection prevention and control. Geneva: WHO; 2019. [Wytyczne](https://iris.who.int/bitstream/handle/10665/311259/9789241550512-eng.pdf).
+5. Wojewódzka Stacja Sanitarno-Epidemiologiczna w Szczecinie. Gruźlica. [Informacje o nadzorze w Polsce](https://www.gov.pl/web/wsse-szczecin/gruzlica).
+
+Źródła sprawdzono 24.12.2026. Niezależna recenzja kliniczna, aktualizacja lokalnych procedur i próba importu Moodle pozostają wymagane. Następny punkt programu: 6.5. Rak płuca.
