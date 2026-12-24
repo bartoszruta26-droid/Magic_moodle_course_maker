@@ -178,6 +178,7 @@
 - **Moduł 68:** Medycyna psychosomatyczna i psychofizjologia
   - [68.1. Medycyna psychosomatyczna i psychofizjologia – materiał praktyczny](68_1_medycyna_psychosomatyczna_i_psychofizjologia.md) (do recenzji)
 - **Moduł 69:** Relaksacja, medytacja i terapia oddechowa
+  - [69.1. Relaksacja, medytacja i terapia oddechowa – materiał praktyczny](69_1_relaksacja_medytacja_i_terapia_oddechowa.md) (do recenzji)
 - **Moduł 70:** Biofeedback i neurofeedback
 - **Moduł 71:** Terapia zajęciowa – MED.13
 - **Moduł 72:** Muzykoterapia medyczna i terapia dźwiękiem
