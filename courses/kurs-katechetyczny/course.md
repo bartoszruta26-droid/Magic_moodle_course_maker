@@ -3842,7 +3842,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 68.8. Sytuacje krytyczne i organizacja pomocy
 - Plik: `68_08_sytuacje_krytyczne_i_organizacja_pomocy.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (955 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](68_08_sytuacje_krytyczne_i_organizacja_pomocy.md)
 
 #### 68.9. Poszanowanie decyzji chorego
 - Plik: `68_09_poszanowanie_decyzji_chorego.md`
