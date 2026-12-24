@@ -1952,7 +1952,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 35.6. Duch Święty w Dziejach Apostolskich
 - Plik: `35_06_duch_swiety_w_dziejach_apostolskich.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, osiem źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](35_06_duch_swiety_w_dziejach_apostolskich.md).
 
 #### 35.7. Udzielanie Ducha przez modlitwę i włożenie rąk
 - Plik: `35_07_udzielanie_ducha_przez_modlitwe_i_wlozenie_rak.md`
