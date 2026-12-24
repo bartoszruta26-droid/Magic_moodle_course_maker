@@ -181,6 +181,7 @@
 - **Moduł 82:** Medycyna wieku młodzieńczego
   - [82.1. Medycyna wieku młodzieńczego – bezpieczne wsparcie zdrowia i samodzielności](82_1_medycyna_wieku_mlodzienczego.md) – opracowanie praktyczne do recenzji.
 - **Moduł 83:** Medycyna człowieka dorosłego i medycyna pracy
+  - [83.1. Medycyna człowieka dorosłego i medycyna pracy – profilaktyka i funkcjonowanie](83_1_medycyna_czlowieka_doroslego_i_medycyna_pracy.md) – opracowanie praktyczne do recenzji.
 - **Moduł 84:** Geriatria i gerontologia
 - **Moduł 85:** Medycyna rehabilitacyjna i opieka nad osobami z niepełnosprawnością
 - **Moduł 86:** Medycyna paliatywna, hospicyjna i opieka długoterminowa
