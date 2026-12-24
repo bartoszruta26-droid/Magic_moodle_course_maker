@@ -1,0 +1,96 @@
+# 6.7. Sumienie jako sąd rozumu praktycznego
+
+**Status: opracowanie praktyczne do niezależnej recenzji teologicznej i filozoficznej.** Ćwiczenia dotyczą fikcyjnych decyzji etycznych. Nie są spowiedzią, terapią, badaniem psychologicznym ani orzekaniem o indywidualnej winie. Uczestnicy nie muszą ujawniać osobistych przeżyć, aby zaliczyć warsztat.
+
+## 1. Cele kształcenia
+
+Uczestnik potrafi wyjaśnić, w jakim sensie sumienie jest osądem rozumu praktycznego, odróżnia je od emocji, impulsu, opinii większości i arbitralnego ustanawiania norm. Rozpoznaje różnicę pomiędzy znajomością ogólnej zasady moralnej a jej zastosowaniem w danej sytuacji. Potrafi uporządkować przesłanki, zbadać ich wiarygodność i sformułować sąd dotyczący czynu. Rozumie potrzebę formacji sumienia i możliwość jego błędu. Umie proponować działanie służące prawdzie, dobru osoby oraz odpowiedzialności, bez wywierania przymusu na rozmówców.
+
+## 2. Rozum spekulatywny i praktyczny
+
+Rozum spekulatywny podejmuje pytania o to, co jest prawdziwe, natomiast rozum praktyczny rozważa, co należy uczynić. Rozróżnienie dotyczy kierunku aktywności poznawczej, nie dwóch niezależnych osób czy całkowicie odrębnych zdolności. W tradycji tomistycznej rozum praktyczny posługuje się zasadami i poznaniem rozpatrywanej sytuacji, aby formułować sąd dotyczący czynu.
+
+Święty Tomasz z Akwinu w Summa theologiae I, q. 79, a. 12–13, rozróżnia *synderesis*, czyli naturalną sprawność poznawania pierwszych zasad praktycznych, i *conscientia*, czyli akt zastosowania poznania do konkretnej sytuacji [1]. Nie jest to koncepcja dwóch „głosów” ani dowód, że każde spontaniczne przeświadczenie stanowi nieomylne rozpoznanie dobra.
+
+Katechizm Kościoła Katolickiego (KKK) 1778 ujmuje sumienie jako osąd rozumu dotyczący moralnej jakości czynu, który człowiek zamierza wykonać, wykonuje lub wykonał [2]. Sobór Watykański II w Gaudium et spes 16 podkreśla godność sumienia i jego ukierunkowanie na prawdę moralną [3]. Stąd w katechezie nie utożsamiamy sumienia z uczuciem pewności. Sąd musi uwzględniać prawdę o osobie oraz konkretne okoliczności.
+
+## 3. Od zasady ogólnej do konkretnej decyzji
+
+Rozpatrzmy fikcyjny przypadek: uczestnik grupy zauważa błąd w opublikowanym ogłoszeniu o akcji charytatywnej. Ogłoszenie zawiera nieprawdziwą datę i może doprowadzić do niepotrzebnej podróży kilku osób. Wie o możliwości skontaktowania się z odpowiedzialnym organizatorem.
+
+- Zasada ogólna: należy szanować prawdę i chronić dobro bliźniego.
+- Przesłanka faktyczna: dokument zawiera błąd, który może wywołać realną szkodę.
+- Zakres kompetencji: uczestnik może zgłosić nieprawidłowość odpowiedzialnej osobie, lecz nie ma autonomicznego prawa do edytowania cudzej publikacji.
+- Sąd praktyczny: należy możliwie szybko zweryfikować informację i przekazać ją organizatorowi.
+- Weryfikacja: czy organizator otrzymał wiadomość i czy sprostowanie jest dostępne dla zainteresowanych?
+
+Sąd praktyczny nie polega tylko na przypomnieniu ogólnego hasła. Musi rozpoznać fakty, dobra i możliwości działania. Jeżeli nowa informacja ujawni, że ogłoszenie było prawidłowe, należy skorygować własny sąd, zamiast upierać się przy wcześniejszej ocenie.
+
+| Pojęcie | Pytanie pomocnicze | Przykład |
+|---|---|---|
+| Zasada | Jakie dobro i obowiązek są istotne? | Prawda i szacunek dla innych. |
+| Fakt | Co rzeczywiście wiem? | Oryginał ogłoszenia i jego wersja. |
+| Ocena czynu | Co osoba wybiera i po co? | Zgłoszenie błędu bez oskarżania ludzi. |
+| Sąd sumienia | Co należy uczynić w tych okolicznościach? | Skontaktować się z odpowiedzialnym organizatorem. |
+| Uczucie | Co przeżywam w związku z decyzją? | Niepokój, który może pobudzać do refleksji, ale nie jest argumentem. |
+
+## 4. Prawda moralna, wolność i możliwość błędu
+
+Veritatis splendor 59–60 przedstawia osąd sumienia w odniesieniu do prawa moralnego, jego praktycznej aplikacji i odpowiedzialnej wolności [4]. Nie sprowadza sumienia do autonomicznego ustalania, co jest dobre lub złe wyłącznie według osobistych preferencji. Samą pewność sądu należy odróżnić od jego prawdziwości.
+
+KKK 1783–1785 wskazuje na potrzebę formacji sumienia przy pomocy rozumu, Pisma Świętego, modlitwy, nauczania Kościoła i rady innych [5]. KKK 1790–1794 omawia również sąd błędny oraz różnicę między błędem obiektywnym i przypisywalnością moralną [6]. Nie wolno rozstrzygać tej drugiej kwestii na podstawie fragmentu czyjegoś zachowania, zwłaszcza w otwartej dyskusji katechetycznej.
+
+Szacunek dla sumienia innych nie wymaga zgadzania się z każdym ich twierdzeniem. Oznacza, że rozmowę prowadzimy bez przemocy i publicznego zawstydzania. Jeżeli decyzja dotyczy rzeczywistego zagrożenia, zdrowia lub kwestii prawnej, należy korzystać z właściwej pomocy i kompetentnej konsultacji, nie opierać działania tylko na subiektywnym przekonaniu.
+
+## 5. Procedura refleksji przed działaniem
+
+```mermaid
+flowchart TD
+ A["Sytuacja wymagająca decyzji"] --> B["Fakty i niepewności"]
+ B --> C["Zasady moralne i dobro osoby"]
+ C --> D["Możliwe czyny oraz ich intencje"]
+ D --> E["Ocena okoliczności i kompetencji"]
+ E --> F["Sąd praktyczny oraz uzasadnienie"]
+ F --> G["Działanie i ponowna ocena"]
+```
+
+1. Zatrzymaj się i nazwij problem, bez pochopnego obwiniania osób.
+2. Określ potwierdzone fakty oraz informacje brakujące.
+3. Wskaż istotne dobra moralne i normy; sprawdź ich źródła.
+4. Rozważ dostępne sposoby działania, w tym najmniej krzywdzące i zgodne z kompetencją.
+5. Ustal, czy potrzebujesz rady właściwej osoby.
+6. Wybierz uzasadniony czyn; jeśli pojawiła się nowa informacja, wróć do przesłanek.
+
+Procedura nie jest kalkulatorem dobra moralnego. Nie gwarantuje bezbłędności ani nie pozwala zastąpić człowieka w jego odpowiedzialnym wyborze. Pozwala jednak ujawnić, dlaczego doszliśmy do określonej konkluzji.
+
+## 6. Trzy pracownie praktyczne
+
+**A. Rozbiór argumentu (15 minut).** Na karcie fikcyjnej sytuacji zaznacz zasadę ogólną, przesłankę faktyczną, konkluzję oraz brakujące dane. Inny uczestnik sprawdza, czy wniosek wynika z przesłanek. Jeśli fakt pozostaje niezweryfikowany, sformułuj sąd warunkowy.
+
+**B. Zmiana okoliczności (15 minut).** W pierwszej wersji przypadku osoba ma pewność, że informacja jest nieprawdziwa, a w drugiej zna wyłącznie pogłoskę. Uczestnicy porównują odpowiedni sposób postępowania w obu sytuacjach. Nie zmieniają zasady prawdy; zmienia się ocena faktów oraz dostępne działanie.
+
+**C. Dialog nad sądem (15 minut).** Dwie osoby różnie oceniają fikcyjny konflikt. Każda przedstawia argument drugiej strony tak, aby ta uznała go za wierne streszczenie. Moderator prosi o wskazanie przesłanek, nie o wyznanie osobistych win. Zadaniem jest szukanie prawdy bez zawstydzania.
+
+## 7. Sześć scenariuszy z rozwiązaniem
+
+1. „Czuję się spokojnie, więc moje działanie było dobre”. **Klucz:** uczucie samo nie stanowi oceny moralnej; zbadaj czyn, intencję i okoliczności.
+2. „Wszyscy tak robią, więc to właściwe”. **Klucz:** aprobata większości nie zastępuje uzasadnienia.
+3. Osoba nie jest pewna wiarygodności skargi. **Klucz:** przed oskarżeniem zweryfikuj dostępne dane, bez ignorowania zagrożenia.
+4. Dwie osoby potwierdzają różne wersje zdarzenia. **Klucz:** zaznacz niepewność, porównaj źródła.
+5. Uczestnik zauważa błąd wcześniejszego wniosku. **Klucz:** korekta jest elementem formacji, a nie powodem do poniżenia.
+6. Rozmówca wymaga posłuszeństwa jego prywatnemu sądowi. **Klucz:** respektuj wolność, kompetencje i poszukuj rzetelnego uzasadnienia.
+
+## 8. Karta zaliczenia
+
+Opis fikcyjny; fakty; niepewności; zasada; rozpatrywany czyn; intencja i istotne okoliczności; argumentacja; następny krok; sposób sprawdzenia. Punktacja: po 0–2 pkt za rozróżnienie faktów, poprawne odczytanie źródeł, konstrukcję sądu, szacunek dla wolności i gotowość do korekty. Minimum 8/10 bez błędu krytycznego, np. wymuszania osobistych wyznań lub usprawiedliwiania krzywdy samą intencją.
+
+## 9. Źródła
+
+1. Tomasz z Akwinu. Summa theologiae I, q. 79, a. 12–13. https://www.corpusthomisticum.org/sth1077.html
+2. KKK 1776–1782, osąd sumienia. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html
+3. Sobór Watykański II. Gaudium et spes 16. https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html
+4. Jan Paweł II. Veritatis splendor 59–60. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+5. KKK 1783–1785. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/ii_the_formation_of_conscience.html
+6. KKK 1790–1794. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iv_erroneous_judgment.html
+
+Dostęp 24.12.2026. Do niezależnej recenzji i walidacji importu Moodle.
