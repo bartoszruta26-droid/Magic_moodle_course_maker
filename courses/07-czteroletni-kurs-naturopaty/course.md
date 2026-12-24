@@ -68,6 +68,7 @@
 - **Moduł 20:** Dermatologia pielęgnacyjna i podstawy leczenia ran
   - [20.1. Dermatologia pielęgnacyjna i podstawy leczenia ran – bezpieczna obserwacja, profilaktyka i przekazanie do opieki](20_1_dermatologia_pielegnacyjna_i_podstawy_leczenia_ran.md) – opracowanie praktyczne do recenzji.
 - **Moduł 21:** Farmakologia i farmakoterapia
+  - [21.1. Farmakologia i farmakoterapia – rozpoznawanie ryzyka lekowego, edukacja i współpraca](21_1_farmakologia_i_farmakoterapia.md) – opracowanie praktyczne do recenzji.
 - **Moduł 22:** Toksykologia medyczna
 - **Moduł 23:** Dietetyka medyczna i żywienie człowieka
 - **Moduł 24:** Profilaktyka medyczna i promocja zdrowia
