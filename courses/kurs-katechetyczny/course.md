@@ -5096,7 +5096,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 96.5. Komunia i pojednanie
 - Plik: `96_05_komunia_i_pojednanie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (898 słów, 3 pracownie, 6 przypadków i Mermaid); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte. [Materiał](96_05_komunia_i_pojednanie.md).
 
 #### 96.6. Solidarność z głodnymi
 - Plik: `96_06_solidarnosc_z_glodnymi.md`
