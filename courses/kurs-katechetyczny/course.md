@@ -5554,7 +5554,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 106.7. Informacja zwrotna
 - Plik: `106_07_informacja_zwrotna.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (840 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](106_07_informacja_zwrotna.md)
 
 #### 106.8. Kryteria zaliczenia
 - Plik: `106_08_kryteria_zaliczenia.md`
