@@ -183,6 +183,7 @@
 - **Moduł 69:** Relaksacja, medytacja i terapia oddechowa
   - [69.1. Relaksacja, medytacja i terapia oddechowa – materiał praktyczny](69_1_relaksacja_medytacja_i_terapia_oddechowa.md) (do recenzji)
 - **Moduł 70:** Biofeedback i neurofeedback
+  - [70.1. Biofeedback i neurofeedback – materiał praktyczny](70_1_biofeedback_i_neurofeedback.md) (do recenzji)
 - **Moduł 71:** Terapia zajęciowa – MED.13
 - **Moduł 72:** Muzykoterapia medyczna i terapia dźwiękiem
 - **Moduł 73:** Arteterapia i terapia ekspresyjna
