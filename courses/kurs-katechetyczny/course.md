@@ -2078,7 +2078,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 37.4. Dar męstwa — wytrwałość wobec zagrożeń
 - Plik: `37_04_dar_mestwa_wytrwalosc_wobec_zagrozen.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (601 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](37_04_dar_mestwa_wytrwalosc_wobec_zagrozen.md)
 
 #### 37.5. Dar umiejętności — rozeznawanie rzeczywistości stworzonej
 - Plik: `37_05_dar_umiejetnosci_rozeznawanie_rzeczywistosci_stworzonej.md`
