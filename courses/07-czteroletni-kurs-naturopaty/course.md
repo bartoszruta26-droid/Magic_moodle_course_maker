@@ -123,6 +123,7 @@
 - **Moduł 55:** Medycyna gastroenterologiczna i hepatologiczna
   - [55.1. Medycyna gastroenterologiczna i hepatologiczna – ciągłość opieki, edukacja i wsparcie funkcjonalne](55_1_medycyna_gastroenterologiczna_i_hepatologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 56:** Medycyna nefrologiczna i urologiczna
+  - [56.1. Medycyna nefrologiczna i urologiczna – ciągłość opieki, samoopieka i bezpieczeństwo](56_1_medycyna_nefrologiczna_i_urologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 57:** Medycyna hematologiczna, immunologiczna i onkologiczna
 - **Moduł 58:** Medycyna ortopedyczna, traumatologiczna i reumatologiczna
 - **Moduł 59:** Medycyna dermatologiczna i kosmetologia medyczna
