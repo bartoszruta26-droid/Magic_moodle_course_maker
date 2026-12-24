@@ -4337,7 +4337,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 79.10. Rozwiązywanie konfliktów norm
 - Plik: `79_10_rozwiazywanie_konfliktow_norm.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, sześć pozycji bibliograficznych i Mermaid; rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte. [Materiał](79_10_rozwiazywanie_konfliktow_norm.md).
 
 #### 79.11. Księga XIII i zasady rozeznawania
 - Plik: `79_11_ksiega_xiii_i_zasady_rozeznawania.md`
