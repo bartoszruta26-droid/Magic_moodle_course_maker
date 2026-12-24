@@ -3280,7 +3280,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 58.3. Miejsce sprawowania spowiedzi
 - Plik: `58_03_miejsce_sprawowania_spowiedzi.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (676 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](58_03_miejsce_sprawowania_spowiedzi.md)
 
 #### 58.4. Tajemnica sakramentalna
 - Plik: `58_04_tajemnica_sakramentalna.md`
