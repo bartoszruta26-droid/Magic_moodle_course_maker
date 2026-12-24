@@ -5164,7 +5164,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 97.2. Praktyka przebaczenia
 - Plik: `97_02_praktyka_przebaczenia.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (762 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](97_02_praktyka_przebaczenia.md)
 
 #### 97.3. Naprawianie szkód
 - Plik: `97_03_naprawianie_szkod.md`
