@@ -1,0 +1,103 @@
+# 103.1. Aparatura medyczna i organizacja pracowni terapeutycznych — ewidencja, bezpieczeństwo i audyt
+
+**Czteroletni kurs naturopaty, moduł 103.** Materiał praktyczny do recenzji przez osobę odpowiedzialną za aparaturę, bezpieczeństwo kliniczne i zgodność prawną. Ćwiczymy na dokumentacji syntetycznej, nie na podłączonej aparaturze. Kurs nie nadaje uprawnień do diagnostyki, zabiegów medycznych, instalowania urządzeń, wykonywania pomiarów elektrycznych, napraw ani kalibracji.
+
+## 1. Cele i przygotowanie
+
+Urządzenie jest bezpieczne tylko w określonych warunkach użycia, utrzymania i kompetencji użytkownika. Oznakowanie zgodności nie jest obietnicą skuteczności dowolnego zastosowania, a sprawne włączenie nie potwierdza dokładności pomiarowej ani bezpieczeństwa. Zarządzanie technologią medyczną obejmuje całe życie urządzenia: od rozpoznania potrzeby i zakupu, przez odbiór, szkolenie, użytkowanie, utrzymanie aż po wycofanie [1,2].
+
+Po zajęciach uczestnik:
+- tworzy kartę inwentaryzacyjną, rozpoznaje brakujący dokument i wskazuje odpowiedzialnego;
+- odróżnia kontrolę użytkownika od przeglądu, wzorcowania, kalibracji i naprawy przez właściwy podmiot;
+- rozpoznaje powody wycofania urządzenia z eksploatacji;
+- przygotowuje plan organizacyjny pracowni uwzględniający higienę, dostępność, prywatność i bezpieczeństwo;
+- oblicza wskaźniki przeterminowanych przeglądów i kompletności rejestru bez przedstawiania ich jako dowodu sprawności.
+
+Czas: 150 minut. Materiały: fikcyjne karty wyposażenia, skrócone przykładowe wymagania instrukcji, plan pomieszczenia, formularz zgłoszenia usterki. Nie podłączamy urządzeń do prądu ani do człowieka.
+
+## 2. Pracownia A — przyjęcie i rejestr urządzenia (35 min)
+
+Rozporządzenie (UE) 2017/745 (MDR) odnosi się m.in. do przeznaczenia wyrobu, informacji producenta, bezpieczeństwa i działania. Aktualny tekst skonsolidowany dostępny w EUR-Lex na dzień opracowania obejmuje wersję z 19.07.2026 r. [3]. Dane na etykiecie i instrukcje należy zweryfikować dla konkretnego egzemplarza i wersji, nie tylko nazwy handlowej.
+
+Art. 63 polskiej ustawy o wyrobach medycznych zawiera zasady prawidłowego użytkowania i utrzymywania wyrobów, zakaz uruchamiania wyrobu, którego wady mogą stwarzać ryzyko, a także obowiązki dokumentowania określonych czynności i kolejnych terminów [4]. Właściwą osobę, procedurę i okres przechowywania dokumentacji trzeba ustalić w zgodzie z aktualnymi przepisami; art. 63 ust. 5 przewiduje co najmniej pięć lat od zaprzestania użytkowania dla dokumentacji wskazanej w ust. 3–4. Odrębne zasady mogą dotyczyć innej dokumentacji, np. medycznej.
+
+| Pole karty | Przykład syntetyczny |
+|---|---|
+| Identyfikator wewnętrzny | EDU-103-A |
+| Rodzaj, model, numer seryjny | Wyrób szkoleniowy, fikcyjny model X, numer TEST-001 |
+| Przeznaczenie producenta | Do sprawdzenia z instrukcji danego wyrobu |
+| Lokalizacja i opiekun | Pracownia 1, osoba wyznaczona |
+| Dokumentacja | Instrukcja, stan odbioru, wymagania czyszczenia i ograniczenia |
+| Utrzymanie | Data ostatniej potwierdzonej czynności, wykonawca, wynik |
+| Kolejny termin | Według instrukcji albo zalecenia właściwego serwisu |
+| Status | Dopuszczony / oczekuje na ocenę / wyłączony / wycofany |
+
+W praktyce dopuszczenie wymaga właściwych dowodów. Nie ustawiaj statusu „dopuszczony” przy braku informacji o wymaganym przeglądzie albo niejasnym wyniku. Dokument serwisu powinien dotyczyć tego samego identyfikowalnego egzemplarza.
+
+## 3. Kontrola użytkownika i granice serwisu
+
+WHO rozróżnia m.in. sprawdzanie działania, bezpieczeństwa i planowane utrzymanie zapobiegawcze [2]. W zakresie użytkownika mogą istnieć kontrole określone w instrukcji, takie jak odczyt etykiety, sprawdzenie kompletności akcesoriów lub widocznych uszkodzeń. Nie oznacza to prawa do otwierania obudowy, pomiarów instalacji elektrycznej, regulacji, omijania alarmów ani uruchamiania urządzenia z widoczną wadą. W tej lekcji wszystkie kontrole mają postać audytu dokumentów i fikcyjnego opisu.
+
+| Stan | Reakcja szkoleniowa |
+|---|---|
+| Widoczna wada kabla lub obudowy | Nie uruchamiać, wycofać z użycia i przekazać do właściwego serwisu. |
+| Niezgodna wersja instrukcji | Wyjaśnić zgodność przed użytkowaniem. |
+| Brak potwierdzenia wymaganego przeglądu | Wstrzymać użycie do weryfikacji. |
+| Nieprawidłowy wynik podczas świadczenia | Przerwać czynność, zabezpieczyć osobę, wyłączyć dostęp do urządzenia i zgłosić problem. |
+| Aktualizacja programu | Ustalić procedurę zatwierdzenia, dokumentację i wymagane sprawdzenia przez odpowiedzialny zespół. |
+
+Nie wykorzystuj pacjenta jako obiektu testu po naprawie. Powrót do eksploatacji następuje po właściwej ocenie technicznej i udokumentowaniu wyniku przez uprawniony podmiot.
+
+```mermaid
+flowchart TD
+ A["Urządzenie i dokumentacja"] --> B["Identyfikacja i przeznaczenie"]
+ B --> C{"Dowody dopuszczenia i utrzymania?"}
+ C -->|Kompletne| D["Dopuszczenie przez odpowiedzialną osobę"]
+ C -->|Brak lub wada| E["Wstrzymanie i oznaczenie"]
+ E --> F["Właściwa ocena serwisowa"]
+ F --> G{"Udokumentowany wynik pozytywny?"}
+ G -->|Tak| D
+ G -->|Nie| E
+ D --> H["Użytkowanie w granicach instrukcji i kompetencji"]
+```
+
+Opis: brak dowodu lub wada powoduje wstrzymanie urządzenia, a nie wykonanie eksperymentalnego testu na człowieku. Schemat jest organizacyjny, nie jest protokołem serwisowym.
+
+## 4. Pracownia B — organizacja pomieszczenia i przepływu (35 min)
+
+Na szkicu fikcyjnej pracowni wyznacz miejsce przechowywania sprzętu dopuszczonego i wyłączonego z użycia, punkt higieny rąk, obszar dokumentacji oraz miejsce rozmowy zapewniające prywatność. Uwzględnij bezpieczne przemieszczanie się osób z ograniczoną mobilnością, przejścia, dostęp do pomocy, dostępność informacji i właściwe warunki użytkowania wyrobu. Nie wymyślaj uniwersalnych parametrów instalacji elektrycznej lub wentylacji; odpowiednie wymagania wynikają z rodzaju sprzętu, prawa i projektu placówki.
+
+Przygotuj listę kontroli:
+- instrukcja i ostrzeżenia dostępne dla właściwego użytkownika;
+- czyszczenie oraz ponowne użycie zgodne z przeznaczeniem i instrukcją;
+- brak zamiany wyposażenia jednorazowego na wielorazowe z powodu oszczędności;
+- jasne oznaczenie urządzeń niedopuszczonych i bezpieczna izolacja od bieżącej pracy;
+- dostęp do danych serwisowych ograniczony zgodnie z rolą;
+- procedura zgłoszenia szkody i osoby odpowiedzialne za reakcję.
+
+### Trzy wskaźniki organizacyjne
+
+Na fikcyjnym spisie 24 wyrobów 21 ma kompletną kartę: 21/24 = 87,5%. Spośród 18 wyrobów wymagających okresowego sprawdzenia 2 mają przeterminowany termin: 2/18 ≈ 11,1%. W okresie ćwiczenia zarejestrowano 5 usterek, z których zamknięto i zweryfikowano 4: 4/5 = 80%. Raport zawsze podaje mianownik i zakres. Wskaźnik 87,5% kompletności nie potwierdza bezpieczeństwa 87,5% sprzętu. Braki należy rozwiązać indywidualnie, niezależnie od wyniku zbiorczego.
+
+## 5. Pracownia C — sześć fikcyjnych scenariuszy
+
+1. Odczyt urządzenia jest niespójny z objawami osoby. Przerwij czynność, zabezpiecz osobę i zgłoś rozbieżność; nie reguluj urządzenia samodzielnie.
+2. Przegląd jest przeterminowany i kierownik chce przyjąć jeszcze jedną osobę. Wstrzymaj użycie do wyjaśnienia przez kompetentny zespół.
+3. Dokumentacja naprawy ma inny numer seryjny niż wyrób. Nie uznawaj naprawy za potwierdzoną dla tego egzemplarza.
+4. W ofercie sprzętu widnieje obietnica leczenia chorób poza przeznaczeniem producenta. Zweryfikuj dokumentację i nie powielaj obietnicy.
+5. Przy użyciu sprzętu wystąpiło możliwe zdarzenie poważne. Najpierw pomoc osobie, zabezpieczenie urządzenia, zapis faktów i zgłoszenie odpowiednim kanałem. URPL udostępnia procedury zgłaszania incydentów; obowiązki producenta i użytkownika nie są zamienne [5].
+6. Aktualizacja oprogramowania wprowadza nowe wymagania. Odszukaj aktualną instrukcję i dokumentację, organizuj właściwą weryfikację i przeszkolenie przed użyciem.
+
+### Ocena
+
+Po 0–4 punkty za kompletność rejestru, granice kontroli, decyzję o wycofaniu, rachunki i plan bezpiecznej organizacji. Błędy krytyczne: uruchomienie wyrobu z potencjalnie niebezpieczną wadą, fałszowanie przeglądu, testowanie na pacjencie bez właściwej kwalifikacji, ignorowanie zagrożenia dla zdrowia.
+
+## Bibliografia
+
+1. WHO. [Inventory and maintenance management information system for medical devices](https://www.who.int/publications/i/item/9789240111257). 2025.
+2. WHO. [Medical equipment maintenance programme overview](https://www.who.int/publications/i/item/9789241501538). 2011.
+3. Rozporządzenie UE 2017/745. [Tekst skonsolidowany 19.07.2026](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A02017R0745-20260719).
+4. Ustawa z 7.04.2022 o wyrobach medycznych, art. 63. [ELI – akt i tekst ujednolicony](https://eli.gov.pl/eli/DU/2022/974/ogl).
+5. URPL. [Zgłoś incydent medyczny](https://www.gov.pl/web/urpl/zgloszenie-incydentu-medycznego).
+
+Źródła sprawdzono 24.12.2026. Karta, schemat i przykłady autorskie, nie zastępują instrukcji konkretnych urządzeń. Przed wdrożeniem sprawdzić aktualne przepisy i wszystkie wymagania stanowiskowe. Recenzja, rozwinięcie modułu i import Moodle pozostają otwarte.
