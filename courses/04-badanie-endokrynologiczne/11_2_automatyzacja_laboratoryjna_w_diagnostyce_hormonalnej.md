@@ -1,0 +1,93 @@
+# 11.2. Automatyzacja laboratoryjna w diagnostyce hormonalnej
+
+*Materiał dydaktyczny do recenzji diagnosty laboratoryjnego i lekarza. Wszystkie dane są syntetyczne. Nie wykonujemy pobrania, oznaczeń ani obsługi rzeczywistych analizatorów.*
+
+## Cele
+
+Po zajęciach uczestnik wyjaśnia przebieg zautomatyzowanego oznaczenia hormonalnego, odróżnia analizator immunochemiczny od LC-MS/MS, identyfikuje źródła błędów i oblicza podstawowe wskaźniki jakości. Potrafi rozpoznawać sytuacje, w których raport wymaga wyjaśnienia przez laboratorium. Nie zatwierdza wyników klinicznych, nie ustala rozpoznania i nie zaleca modyfikacji terapii.
+
+## 1. Proces i znaczenie automatyzacji
+
+Automatyzacja umożliwia powtarzalny przepływ wielu próbek, kontrolę identyfikacji, dokumentowanie kolejnych zdarzeń oraz szybsze przekazywanie danych. Nie usuwa błędów początkowych; może je nawet powielać w dużej serii. WHO wyróżnia etap przedanalityczny, analityczny i poanalityczny, które wymagają odrębnych kontroli [1–2].
+
+| Etap | Przykładowa funkcja systemu | Ryzyko i odpowiedź jakościowa |
+|---|---|---|
+| Zlecenie | Import z systemu laboratoryjnego LIS | Błędne przypisanie testu; weryfikacja identyfikacji |
+| Przyjęcie | Odczyt kodów, rejestracja czasu | Identyfikator nieczytelny; nie zgadywać zgodności |
+| Przygotowanie | Sortowanie, dzielenie i transport próbek | Niewłaściwy typ materiału, stabilność, zanieczyszczenie |
+| Oznaczenie | Automatyczny pomiar i kontrola odczynników | Zmiana serii, interferencja, awaria |
+| Kontrola | Ocena materiałów kontrolnych, flagi aparatu | Odrzucona kontrola; przekazanie do odpowiedzialnego personelu |
+| Raport | Przesył danych do LIS i autoryzacja | Jednostka, zakres, niezgodność metadanych |
+
+```mermaid
+flowchart TD
+ A["Zlecenie i identyfikacja"] --> B["Przygotowanie materiału"]
+ B --> C["Oznaczenie"]
+ C --> D["Kontrola jakości"]
+ D --> E{"Kryteria spełnione?"}
+ E -->|Tak| F["Autoryzacja przez uprawniony personel"]
+ E -->|Nie| G["Wyjaśnienie niezgodności według SOP"]
+ G --> D
+```
+
+Opis diagramu: od zlecenia do autoryzacji przechodzi się przez udokumentowane etapy kontroli. Rzeczywiste procedury określa laboratorium; schemat jest ćwiczeniem, nie instrukcją obsługi.
+
+## 2. Immunochemia i LC-MS/MS
+
+Metody immunochemiczne wykorzystują swoiste oddziaływanie antygenu z przeciwciałem. Zależnie od konstrukcji testu sygnał może rosnąć albo maleć wraz ze stężeniem analitu. Nie należy przenosić mechanizmu jednego testu na inny. Do ograniczeń należą reaktywność krzyżowa, wpływ składu próbki, przeciwciała interferujące i w niektórych systemach nadmiar biotyny. FDA opisuje możliwość zarówno zawyżania, jak i zaniżania wyników zależnie od zasady oznaczenia [3].
+
+LC-MS/MS łączy rozdział chromatograficzny z selektywną analizą masową. Jest przydatna w oznaczaniu wybranych steroidów, zwłaszcza gdy znaczenie ma rozróżnienie substancji podobnych strukturalnie. Wymaga jednak właściwej walidacji, odniesienia metrologicznego, kontroli matrycy, sprawdzania stabilności i odpowiedniego przygotowania personelu. Nie każda metoda LC-MS/MS jest dokładniejsza od każdego testu immunochemicznego; zależy to od analitu i sprawności metody. CDC stosuje referencyjne metody HPLC-MS/MS dla całkowitego testosteronu i estradiolu w programie standaryzacji [4–5].
+
+| Cecha | Immunochemia | LC-MS/MS |
+|---|---|---|
+| Podstawa pomiaru | Rozpoznawanie immunologiczne | Rozdział i analiza masy/jonów |
+| Zaleta | Duża przepustowość wielu rutynowych testów | Selektywność dla odpowiednio zwalidowanych analitów |
+| Ograniczenia | Zależne od testu zakłócenia immunochemiczne | Efekt matrycy, wymagania walidacji i kalibracji |
+| Porównanie wyników | Metoda i populacja referencyjna mają znaczenie | Nie zakładać zamienności bez danych porównawczych |
+
+## 3. Pracownia A: kontrola jakości na danych fikcyjnych (25 minut)
+
+Dane w jednostkach umownych: materiał kontrolny ma średnią docelową 100, odchylenie standardowe 4. Dla potrzeb zadania przyjmujemy fikcyjną regułę zatrzymania serii, jeśli pojedyncza kontrola przekracza ±3 SD. Nie jest to uniwersalna reguła zatwierdzania wyników klinicznych.
+
+| Kontrola | Wynik | Odchylenie od średniej | z | Decyzja w ćwiczeniu |
+|---|---:|---:|---:|---|
+| A | 96 | −4 | −1 | W granicach badanej reguły |
+| B | 108 | +8 | +2 | W granicach badanej reguły; obserwuj trend |
+| C | 114 | +14 | +3,5 | Zatrzymać symulowaną serię, udokumentować |
+| D | 100 | 0 | 0 | W granicach, nie unieważnia automatycznie C |
+
+Wzór: z = (wynik − średnia docelowa)/SD. Współczynnik zmienności przy średniej 100 i SD 4 wynosi 4%. Oba wskaźniki opisują wybrane właściwości kontroli, a nie trafność diagnozy. Po wyniku C nie wolno wielokrotnie powtarzać kontroli aż do uzyskania dogodnej wartości bez analizy przyczyny. WHO zaleca udokumentowane postępowanie w razie niepowodzenia kontroli [2,6].
+
+## 4. Pracownia B: analiza różnic między metodami (25 minut)
+
+Syntetyczny zestaw porównawczy: wartość odniesienia 80, metoda A 88, metoda B 76. Różnica względna A: (88−80)/80 ×100% = +10%; B: (76−80)/80 ×100% = −5%. Wynik pojedynczej próbki nie wystarczy do udowodnienia przewagi metody. Do oceny potrzebne są odpowiednio dobrane próbki, zakresy stężeń i kryteria dla danego analitu. Nie należy wykorzystywać liczbowych przykładów jako dopuszczalnych progów dla rzeczywistych badań.
+
+Drugi przykład: 240 z 250 raportów zostało przekazanych bez flagi technicznej. Odsetek wynosi 96%; pozostałe 10/250 = 4%. Brak flagi nie dowodzi braku błędu. Karta porównania powinna zawierać identyfikację metody, jednostki, rodzaj matrycy, datę kalibracji, kontrolę jakości, ograniczenia oraz status konsultacji.
+
+## 5. Pracownia C: sześć zdarzeń niezgodnych (30 minut)
+
+| Zdarzenie fikcyjne | Rozpoznanie i właściwy kolejny krok |
+|---|---|
+| Materiał nie ma zgodnego identyfikatora | Nie zgadywać przypisania; zgłosić do laboratorium zgodnie z SOP. |
+| Wyniki tarczycowe są niezgodne z obrazem klinicznym, osoba stosuje biotynę | Zgłosić możliwą interferencję; laboratorium i lekarz ustalają weryfikację; nie odstawiać samodzielnie preparatów. |
+| Zmiana odczynnika powoduje przesunięcie kontroli | Nie akceptować bez wyjaśnienia; sprawdzić dokumentację zmiany i kontrolę przez uprawniony personel. |
+| LC-MS/MS ma flagę związaną z matrycą | Nie traktować wyniku jako prawidłowego wyłącznie ze względu na nazwę metody. |
+| Raport ma zmienione jednostki po transmisji | Porównać źródłowe metadane, przekazać do autoryzowanego wyjaśnienia. |
+| W dużej serii powtarza się niezgodność identyfikacyjna | Wstrzymać w symulacji propagację danych, ustalić zasięg i przekazać odpowiedzialnym osobom. |
+
+W rzeczywistej opiece nie należy opóźniać pomocy osobie w nagłym stanie zagrożenia z powodu oczekiwania na powtórne oznaczenie. Decyzje podejmują właściwi profesjonaliści.
+
+## 6. Dokumentacja i ocena
+
+Karta zdarzenia: identyfikator syntetyczny, etap procesu, obserwacja, potencjalny wpływ, osoba odpowiedzialna, proponowana weryfikacja, status. Nie zawiera danych pacjenta. Ocena 0–2 pkt za: identyfikację etapów, obliczenia, rozróżnienie metod, rozpoznanie interferencji, prawidłową eskalację i zabezpieczenie danych. Próg 10/12 z zaliczonym bezpieczeństwem. Nie zastępuje szkolenia stanowiskowego ani uprawnień laboratoryjnych.
+
+## Bibliografia
+
+1. WHO. [Laboratory Quality Stepwise Implementation: Quality Management](https://extranet.who.int/lqsi/content/quality-management).
+2. WHO. [Manual for organizing a national external quality assessment programme](https://www.who.int/publications/i/item/9789241549677). 2016.
+3. FDA. [Testing for Biotin Interference in In Vitro Diagnostic Devices](https://www.fda.gov/media/127915/download). 2020.
+4. CDC. [Steroid Hormones Standardization Programs](https://www.cdc.gov/clinical-standardization-programs/php/hormones/index.html). 2024.
+5. CDC. [Hormones Reference Laboratory](https://www.cdc.gov/clinical-standardization-programs/php/hormones/hormone-reference-laboratory.html). 2024.
+6. WHO. [Formulate and start monitoring internal quality controls](https://extranet.who.int/lqsi/content/formulate-and-start-monitoring-internal-quality-controls).
+
+*Przed publikacją wymagana niezależna recenzja laboratoryjna i kliniczna oraz próba importu Moodle.*
