@@ -3824,7 +3824,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 68.6. Modlitwa przy łóżku chorego
 - Plik: `68_06_modlitwa_przy_lozku_chorego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (904 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](68_06_modlitwa_przy_lozku_chorego.md)
 
 #### 68.7. Studium przypadków chorób przewlekłych
 - Plik: `68_07_studium_przypadkow_chorob_przewleklych.md`
