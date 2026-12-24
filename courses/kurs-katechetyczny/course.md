@@ -336,8 +336,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji
 
 #### 6.5. Prawo pozytywne i jego społeczna funkcja
-- Plik: `06_05_prawo_pozytywne_i_jego_spoleczna_funkcja.md`
-- Status: do opracowania
+- Plik: [06_05_prawo_pozytywne_i_jego_spoleczna_funkcja.md](06_05_prawo_pozytywne_i_jego_spoleczna_funkcja.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 6.6. Relacja prawa, dobra, wolności i sprawiedliwości
 - Plik: `06_06_relacja_prawa_dobra_wolnosci_i_sprawiedliwosci.md`
