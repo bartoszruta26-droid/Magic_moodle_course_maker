@@ -1045,7 +1045,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 17.10. Modlitwa rodzinna
 - Plik: `17_10_modlitwa_rodzinna.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (671 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](17_10_modlitwa_rodzinna.md)
 
 #### 17.11. Liturgia godzin
 - Plik: `17_11_liturgia_godzin.md`
