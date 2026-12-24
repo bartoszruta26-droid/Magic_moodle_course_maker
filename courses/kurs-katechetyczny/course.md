@@ -3833,7 +3833,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 68.7. Studium przypadków chorób przewlekłych
 - Plik: `68_07_studium_przypadkow_chorob_przewleklych.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (966 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](68_07_studium_przypadkow_chorob_przewleklych.md)
 
 #### 68.8. Sytuacje krytyczne i organizacja pomocy
 - Plik: `68_08_sytuacje_krytyczne_i_organizacja_pomocy.md`
