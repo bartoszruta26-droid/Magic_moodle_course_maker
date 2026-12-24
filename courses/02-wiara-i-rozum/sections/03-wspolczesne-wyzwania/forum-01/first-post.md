@@ -1,0 +1,73 @@
+# Forum 3. Współczesny dialog nauki i wiary – warsztat dyskusji o ewolucji i kosmologii
+
+## Cel dyskusji
+
+W tym forum ćwiczymy rozmowę, która nie redukuje ani wiedzy naukowej do poglądu, ani wiary do konkurencyjnego modelu fizycznego. Celem jest sformułowanie argumentu z określonym zakresem, wskazanie danych, które go wspierają, uczciwe oddzielenie wniosku filozoficznego od wyniku badania i przedstawienie najmocniejszej racji drugiej strony. Nie jest wymagane deklarowanie osobistych przekonań religijnych; oceniana jest wyłącznie argumentacja, znajomość źródeł i jakość rozmowy.
+
+Zadanie odpowiada zaplanowanej aktywności Discussion w sekcji 03. Jest częścią przewidzianego w programie udziału w forum, nie zmienia jego wagi 15% ani innych zasad oceniania kursu. Konfiguracja aktywności i import Moodle wymagają dalszego sprawdzenia.
+
+## 1. Lektura przed udziałem
+
+Przeczytaj stronę sekcji 03: [Nauka, ewolucja i kosmologia](../page-01-nauka-ewolucja-i-kosmologia.md). Następnie wybierz jeden temat z poniższych i odczytaj co najmniej dwa podane źródła: jedno naukowe i jedno teologiczne. Nie ograniczaj się do streszczenia nagłówka. Wskaż, czy tekst przedstawia dane, model, normę metodologiczną, stanowisko filozoficzne czy interpretację teologiczną.
+
+Poniższe źródła mają określone role:
+
+| Źródło | Pytanie do lektury |
+|---|---|
+| [NASA – badania COBE](https://science.nasa.gov/mission/cobe/science/) | Jakie obserwacje wykorzystano do badania wczesnego Wszechświata? |
+| [NASA – pytania do Johna Mathera](https://science.nasa.gov/mission/webb/big-bang-q-and-a/) | Co badacze mogą ustalić na podstawie promieniowania i odległych galaktyk? |
+| [NHGRI – słownik genetyczny](https://www.genome.gov/genetics-glossary) | Co oznacza ewolucja w kontekście zmian genetycznych między pokoleniami? |
+| [Sobór Watykański II, Gaudium et spes 36](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html.) | Na czym polega autonomia badań rzeczywistości stworzonej? |
+| [Jan Paweł II, przesłanie do Papieskiej Akademii Nauk, 22.10.1996](https://www.vatican.va/content/john-paul-ii/fr/messages/pont_messages/1996/documents/hf_jp-ii_mes_19961022_pont-accad-scienze.html) | Jak papież odróżnia rozwój wiedzy o ewolucji od pytań filozoficznych o człowieka? |
+| [Jan Paweł II, przesłanie o kosmologii, 29.11.1996](https://www.vatican.va/content/john-paul-ii/en/messages/pont_messages/1996/documents/hf_jp-ii_mes_19961129_pont-accad-scienze.html) | Jakie znaczenie ma kompetencja naukowa i odróżnienie płaszczyzn wyjaśniania? |
+
+Źródła anglojęzyczne lub francuskojęzyczne można czytać z pomocą przekładu roboczego, oznaczając tłumaczenie jako własne. Nie przypisuj polskiej wersji urzędowej tekstowi przetłumaczonemu samodzielnie.
+
+## 2. Trzy tematy do wyboru
+
+### A. Obserwacja i wniosek metafizyczny
+
+Fikcyjny rozmówca mówi: „Zmapowaliśmy promieniowanie tła kosmicznego, więc eksperyment udowodnił, że istnieje Stwórca”. Drugi odpowiada: „W takim razie nauka dowiodła, że Stwórca nie istnieje”. Wskaż, co w opisie jest wynikiem naukowym, a co jest dodatkowym twierdzeniem metafizycznym. Zrekonstruuj argument każdego rozmówcy możliwie życzliwie. Jakich dodatkowych przesłanek wymagałoby przejście od obserwacji do któregokolwiek wniosku?
+
+Przywołaj misję COBE albo odpowiedzi naukowca NASA. Nie wymagaj od kosmologii rozstrzygnięcia wszystkich pytań o ostateczne racje istnienia; nie traktuj też nieustalonych szczegółów modelu jako dowodu którejkolwiek metafizyki.
+
+### B. Ewolucja i człowiek
+
+Fikcyjna studentka przyjmuje współczesną wiedzę o zmianach genetycznych między pokoleniami. Kolega twierdzi, że to oznacza wyższość ludzi o określonej sprawności nad innymi. Wskaż, gdzie twierdzenie empiryczne zostało zastąpione sądem moralnym; zrekonstruuj brakującą przesłankę i oceń ją w świetle godności osoby. Nie podważaj wyników genetyki dlatego, że rozmówca wyprowadził z nich nieuprawniony wniosek.
+
+### C. Autonomia nauki
+
+Fikcyjna grupa wykładowa rozważa, czy przekonanie religijne może zwolnić badacza z obowiązku sprawdzenia danych albo czy metoda badawcza zakłada bezwyznaniowość jej użytkownika. Przeczytaj *Gaudium et spes* nr 36. Wyjaśnij, w jaki sposób nauka posługuje się właściwymi sobie metodami, a osobiste przekonania osoby prowadzącej badanie nie zastępują rzetelności tych metod. Rozróżnij zasady metodologiczne od całościowego światopoglądu.
+
+## 3. Format wypowiedzi
+
+Przygotuj własny post liczący 220–320 słów, zbudowany z pięciu elementów:
+1. Pytanie i krótkie wskazanie wybranego przypadku.
+2. Odtworzenie stanowiska rozmówcy bez karykatury.
+3. Wyjaśnienie właściwego źródła naukowego i zakresu jego twierdzenia.
+4. Właściwe źródło filozoficzne lub teologiczne, argument oraz granica wniosku.
+5. Jedno uczciwe pytanie otwarte, które może pomóc w dalszej rozmowie.
+
+W kolejnych dniach odpowiedz na trzy wypowiedzi innych osób. Każda odpowiedź powinna mieć około 70–120 słów i zawierać jedną rzeczową uwagę lub pytanie, nie samą deklarację zgody. Jeśli z powodu małej liczby uczestników nie ma trzech odpowiednich wypowiedzi, prowadzący zapewnia przykłady fikcyjne do analizy, bez wymuszania ujawniania osobistych przeżyć.
+
+## 4. Skrócony przykładowy post do omówienia, nie do kopiowania
+
+Wybieram przypadek A. Obaj rozmówcy uznają obserwację promieniowania tła za istotną, różnią się jednak przekonaniem, że wystarcza ona do rozstrzygnięcia pytania o Boga. Rozumiem atrakcyjność obu odpowiedzi: pierwsza może wyrażać zdumienie ładem świata, druga przekonanie o skuteczności wyjaśnienia fizycznego.
+
+Opis NASA dotyczący COBE pokazuje, że pomiary dostarczają informacji o wczesnym Wszechświecie i pomagają ocenić modele kosmologiczne. Nie jest to bezpośredni test istnienia Stwórcy. W *Gaudium et spes* nr 36 odnajduję rozróżnienie właściwej autonomii rzeczy stworzonych i ich odniesienia do Boga. Przyjmuję zatem, że fizyczne wyjaśnienie obserwacji nie jest jeszcze pełnym argumentem metafizycznym. To nie znaczy, że pytania metafizyczne nie mają żadnej wartości; wymagają jednak własnego uzasadnienia, które należy przedstawić oddzielnie.
+
+Moje pytanie do dyskusji brzmi: jak odróżnić wyjaśnienie mechanizmu powstawania zjawiska w ramach modelu od pytania o rację istnienia całego porządku rzeczywistości? Kiedy odpowiedź na pierwsze może mieć znaczenie dla drugiego, a kiedy nie wystarcza?
+
+## 5. Wskazówki moderatora i kryteria oceny
+
+| Kryterium | 0 pkt | 1 pkt | 2 pkt | 3 pkt |
+|---|---|---|---|---|
+| Rekonstrukcja | Brak | Zniekształcenie | Zasadniczo trafna | Trafna, z uczciwą racją drugiej strony |
+| Źródła | Brak | Ogólny tytuł | Trafny odsyłacz | Trafny odsyłacz i zakres twierdzenia |
+| Rozróżnienie płaszczyzn | Brak | Niejasne | Poprawne | Poprawne z wyjaśnieniem granicy i przesłanek |
+| Odpowiedzi w dialogu | Brak | Powierzchowne | Rzeczowe | Trzy rzeczowe, rozwijające dyskusję |
+| Szacunek i korekta | Atak osobisty | Brak korekty | Szacunek | Szacunek i gotowość do sprostowania |
+
+Prowadzący nie ocenia wyznawanej religii ani stopnia pewności wiary. Jeśli uczestnik wyśmiewa rozmówcę, prosi o poprawienie sformułowania i powrót do argumentu. Jeśli cytat nie odpowiada źródłu, należy wskazać miejsce i umożliwić jego korektę. Pytanie egzystencjalne może pozostać otwarte; jego nierozstrzygnięcie nie jest błędem, jeśli uczestnik jasno wskazuje granice swoich racji.
+
+*Materiał i przypadki autorskie. Źródła sprawdzone 24.12.2026. Niezależna recenzja merytoryczna i import Moodle pozostają otwarte.*
