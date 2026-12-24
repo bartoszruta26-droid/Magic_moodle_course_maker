@@ -1960,7 +1960,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 35.8. Duch Święty a misja Kościoła
 - Plik: `35_08_duch_swiety_a_misja_kosciola.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, sześć źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](35_08_duch_swiety_a_misja_kosciola.md).
 
 #### 35.9. Tradycja bierzmowania na Wschodzie i Zachodzie
 - Plik: `35_09_tradycja_bierzmowania_na_wschodzie_i_zachodzie.md`
