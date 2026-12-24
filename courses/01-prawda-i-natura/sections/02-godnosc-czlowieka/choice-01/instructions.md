@@ -1,0 +1,55 @@
+# Godność człowieka: co należy zrobić najpierw?
+
+> Projekt treści aktywności Moodle Choice dla sekcji 02. Do recenzji i konfiguracji; nie jest to zaimportowany moduł.
+
+## Cel i wprowadzenie dla uczestnika
+
+Przećwicz wybór pierwszego działania, gdy trzeba pogodzić sprawiedliwe zasady wspólnoty z szacunkiem wobec konkretnej osoby. Zapoznaj się z [materiałem głównym](../page-01-godnosc-czlowieka-w-praktyce.md) i [stroną lekcji](../lesson-01/pages/01-start.md). W tym zadaniu nie zdobywasz punktów za odpowiedź większości: chodzi o ujawnienie sposobu rozumowania, a następnie jego przemyślenie. Przewidywany czas: 15–25 minut. Wybór dotyczy wyłącznie przypadku fikcyjnego. Nie wpisuj nazwisk ani informacji o własnym zdrowiu, sytuacji materialnej, rodzinie czy przekonaniach.
+
+Godność podstawowa osoby nie jest nagrodą za określone osiągnięcia [1]. W tradycji prawa naturalnego rozum praktyczny pozwala szukać dobra i dostrzegać zobowiązania wobec drugiego człowieka [2]. Nie sprowadza się to do bezwarunkowej akceptacji wszystkich zachowań. Możemy rozliczać konkretne czyny, jednocześnie unikając publicznego upokarzania człowieka.
+
+## Sytuacja i pytanie do głosowania
+
+Grupa prowadzi otwarte warsztaty. Uczestnik, który często prosi o dodatkowe wyjaśnienia, spóźnił się z wykonaniem wspólnej pracy. Jedna osoba wnioskuje o natychmiastowe usunięcie go z zajęć i publiczne uzasadnienie decyzji. Nie wiadomo, czy przyczyną trudności był brak zrozumienia polecenia, niedostępny format materiału, zaniedbanie czy inne okoliczności. Prowadzący ma zadbać zarówno o tę osobę, jak i o pozostałych uczestników.
+
+**Które działanie jako pierwsze uważasz za najbardziej uzasadnione?**
+
+- A. Usunąć uczestnika natychmiast, aby pokazać, że reguły dotyczą każdego.
+- B. Zrezygnować z wymagań wobec uczestnika bez rozmowy i bez ustalenia, jak zrealizuje cel pracy.
+- C. Zaproponować prywatną rozmowę o trudnościach, sprawdzić dostępność zadania i ustalić sprawiedliwy sposób dokończenia pracy.
+- D. Przeprowadzić publiczne głosowanie, czy uczestnik zasługuje na pozostanie w grupie.
+- E. Nie mam jeszcze wystarczających informacji, aby rozstrzygnąć; chcę wskazać, jakiej informacji potrzeba.
+
+Wybierz jedną pozycję. Jeśli nie chcesz oddawać głosu, możesz wykonać analizę pisemną dla siebie. Przed omówieniem zapisz dwa argumenty oraz jedną informację, która mogłaby zmienić twój wybór.
+
+## Omówienie po głosowaniu
+
+Prowadzący udostępnia poniższą część po zakończeniu indywidualnego wyboru; w wersji samodzielnej przeczytaj ją dopiero po zapisaniu odpowiedzi.
+
+| Wybór | Co warto rozpoznać | Następny krok |
+|---|---|---|
+| A | Troska o równość wymagań jest zrozumiała, lecz natychmiastowa sankcja bez ustalenia faktów może być niesprawiedliwa. | Sprawdź rzeczywisty zakres obowiązku i przyczynę opóźnienia. |
+| B | Chęć pomocy nie musi oznaczać rezygnacji z celów dydaktycznych. | Zaproponuj dostępne narzędzia, termin lub równoważną formę pracy. |
+| C | W tym opisie rozmowa, rzetelne rozpoznanie i proporcjonalne działanie najlepiej łączą godność ze sprawiedliwością. | Zapisz konkretne ustalenie: kto, co i do kiedy wykona. |
+| D | Większość nie ustanawia wartości człowieka. Publiczne głosowanie może naruszyć prywatność i godność. | Rozpatrz kwestie organizacyjne bez osądzania osoby. |
+| E | Uznanie braku wiedzy jest poprawnym początkiem rozumowania, jeśli prowadzi do bezpiecznego zbierania faktów. | Wskaż jedno neutralne pytanie i działanie tymczasowe. |
+
+Nie należy automatycznie rozstrzygać każdego realnego konfliktu tak samo. Jeżeli pojawia się zagrożenie przemocą, pierwszą sprawą jest bezpieczeństwo i właściwe procedury. Tutaj nie ma informacji o takim zagrożeniu.
+
+## Ćwiczenie uzupełniające
+
+Napisz krótką odpowiedź prowadzącego do grupy (maksymalnie cztery zdania). Nie ujawniaj przyczyn trudności uczestnika, nie określaj go przez ocenę moralną i nie ogłaszaj wyjątku bez uzasadnienia. Przykładowe rozwiązanie: grupa zachowuje wspólne cele, a prowadzący indywidualnie ustali z zainteresowaną osobą sposób wykonania zadania. Jeśli istnieje problem dostępności, sprawdzi go także dla pozostałych. Wróci do ustaleń w określonym terminie.
+
+W parach porównajcie propozycje według trzech kryteriów: poszanowanie osoby, zgodność z ustalonymi faktami, wykonalność. Każde kryterium oceńcie jako spełnione, częściowo spełnione lub wymagające poprawy.
+
+## Wskazówki dla przyszłego wdrożenia Moodle
+
+Choice służy do zebrania jednej odpowiedzi, a nie do automatycznej oceny moralnej uczestnika. Proponuje się pojedynczy wybór, bez limitów liczby głosów na daną odpowiedź, bez publicznej listy nazwisk i bez punktacji za wybranie opcji C. Uczestnicy powinni wiedzieć, kto ma dostęp do indywidualnych odpowiedzi. Moodle pozwala uprawnionym prowadzącym zobaczyć wyniki, dlatego nie obiecujemy pełnej anonimowości [3]. Przy bardzo małej grupie nawet zbiorcze odsetki mogą ujawniać odpowiedzi; wtedy nie publikować zestawienia. Prowadzący sprawdza dostępność klawiatury i czytnika ekranu podczas próby importu.
+
+## Źródła
+
+1. Dykasteria Nauki Wiary. Dignitas infinita. 2024. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
+2. Katechizm Kościoła Katolickiego, 1954–1960. [Prawo naturalne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html).
+3. MoodleDocs 4.0.3. [Choice activity](https://docs.moodle.org/403/en/Choice_activity).
+
+Źródła sprawdzone 24.12.2026. Scenariusz i informacja zwrotna są autorskie. Konfiguracja i próba importu pozostają otwarte.
