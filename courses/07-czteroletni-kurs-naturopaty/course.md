@@ -77,6 +77,7 @@
 - **Moduł 23:** Dietetyka medyczna i żywienie człowieka
   - [23.1. Dietetyka medyczna i żywienie człowieka – praktyka edukacyjna i bezpieczeństwo](23_1_dietetyka_medyczna_i_zywienie_czlowieka.md) – opracowanie praktyczne do recenzji.
 - **Moduł 24:** Profilaktyka medyczna i promocja zdrowia
+  - [24.1. Profilaktyka medyczna i promocja zdrowia – planowanie działań, dostępność i ocena efektów](24_1_profilaktyka_medyczna_i_promocja_zdrowia.md) – opracowanie praktyczne do recenzji.
 
 ### Rok II · Semestr III
 
