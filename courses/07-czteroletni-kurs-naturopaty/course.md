@@ -129,6 +129,7 @@
 - **Moduł 45:** Medyczny trening personalny
   - [45.1. Medyczny trening personalny – materiał praktyczny](45_1_medyczny_trening_personalny.md) (do recenzji)
 - **Moduł 46:** Medyczne systemy ćwiczeń psychofizycznych
+  - [46.1. Medyczne systemy ćwiczeń psychofizycznych – materiał praktyczny](46_1_medyczne_systemy_cwiczen_psychofizycznych.md) (do recenzji)
 - **Moduł 47:** Fizykoterapia – elektroterapia
 - **Moduł 48:** Fizykoterapia – światłolecznictwo, magnetoterapia i sonoterapia
 - **Moduł 49:** Balneologia, hydroterapia, termoterapia i klimatoterapia
