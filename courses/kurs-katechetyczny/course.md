@@ -3808,7 +3808,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 68.4. Przygotowanie miejsca celebracji
 - Plik: `68_04_przygotowanie_miejsca_celebracji.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (1026 słów, 3 pracownie, 6 przypadków i Mermaid). Recenzja i Moodle otwarte. [Materiał](68_04_przygotowanie_miejsca_celebracji.md).
 
 #### 68.5. Wsparcie rodziny
 - Plik: `68_05_wsparcie_rodziny.md`
