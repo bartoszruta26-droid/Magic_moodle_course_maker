@@ -56,6 +56,7 @@
 - **Moduł 16:** Aseptyka, antyseptyka i sterylizacja
   - [16.1. Aseptyka, antyseptyka i sterylizacja – praktyczna kontrola bezpieczeństwa](16_1_aseptyka_antyseptyka_i_sterylizacja.md) – opracowanie praktyczne do recenzji.
 - **Moduł 17:** Pierwsza pomoc i podstawy ratownictwa medycznego
+  - [17.1. Pierwsza pomoc i podstawy ratownictwa medycznego – przygotowanie do działania i symulacja](17_1_pierwsza_pomoc_i_podstawy_ratownictwa_medycznego.md) – opracowanie praktyczne do recenzji.
 - **Moduł 18:** Medyczna pielęgnacja człowieka
 - **Moduł 19:** Opieka medyczna i czynności opiekuńczo-medyczne
 - **Moduł 20:** Dermatologia pielęgnacyjna i podstawy leczenia ran
