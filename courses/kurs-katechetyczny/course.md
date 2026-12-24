@@ -2939,7 +2939,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 51.14. Dykcja, oddech, akcent, interpretacja i proklamacja słowa Bożego
 - Plik: `51_14_dykcja_oddech_akcent_interpretacja_i_proklamacja_slowa_bozego.md`
-- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+- Status: opracowanie praktyczne (655 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: ministranta słowa – lektora. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](51_14_dykcja_oddech_akcent_interpretacja_i_proklamacja_slowa_bozego.md)
 
 
 #### 51.15. Posługa lektora podczas liturgii i poza nią – granice kompetencji
