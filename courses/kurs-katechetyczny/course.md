@@ -5122,7 +5122,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 96.7. Niedziela w rodzinie
 - Plik: `96_07_niedziela_w_rodzinie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (820 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](96_07_niedziela_w_rodzinie.md)
 
 #### 96.8. Rozwój duchowości eucharystycznej
 - Plik: `96_08_rozwoj_duchowosci_eucharystycznej.md`
