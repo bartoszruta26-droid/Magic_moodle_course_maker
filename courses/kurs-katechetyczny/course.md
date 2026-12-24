@@ -4704,7 +4704,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 88.2. Wspólne i osobiste środki finansowe
 - Plik: `88_02_wspolne_i_osobiste_srodki_finansowe.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (1121 słów, 3 pracownie, 6 przypadków, obliczenia i Mermaid); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte. [Materiał](88_02_wspolne_i_osobiste_srodki_finansowe.md).
 
 #### 88.3. Oszczędzanie
 - Plik: `88_03_oszczedzanie.md`
