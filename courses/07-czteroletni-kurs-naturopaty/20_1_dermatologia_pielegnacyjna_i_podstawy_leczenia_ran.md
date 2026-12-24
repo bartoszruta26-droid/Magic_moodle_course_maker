@@ -1,0 +1,89 @@
+# 20.1. Dermatologia pielęgnacyjna i podstawy leczenia ran — bezpieczna obserwacja, profilaktyka i przekazanie do opieki
+
+**Czteroletni kurs naturopaty, moduł 20.** Pierwsze opracowanie praktyczne do recenzji klinicznej. Zajęcia mają charakter edukacyjny i nie nadają kwalifikacji medycznych. Wszystkie opisy są fikcyjne. Nie wykonujemy diagnostyki, oczyszczania chirurgicznego ran, zabiegów inwazyjnych ani doboru leczenia rzeczywistemu pacjentowi. Uczestnicy uczą się granic kompetencji, rozpoznawania zagrożeń i wspierania bezpiecznej pielęgnacji skóry.
+
+## 1. Cele i wyposażenie pracowni
+
+Po zakończeniu uczestnik potrafi przedstawić podstawowe funkcje bariery naskórkowej, odróżnić prostą pielęgnację nieuszkodzonej skóry od postępowania przy podejrzeniu choroby, przygotować opis obserwacji i zgłoszenie do osoby uprawnionej, wyjaśnić znaczenie profilaktyki uszkodzeń od ucisku oraz rozpoznać sytuację wymagającą natychmiastowej pomocy.
+
+Materiały: syntetyczne karty zmian skórnych, schemat warstw skóry, sylwetka na papierze, etykiety kosmetyków, szkoleniowe opatrunki i fantom. Czas: 120–150 minut. Oceniamy jakość decyzji i dokumentacji, a nie wykonywanie procedur na osobach.
+
+## 2. Od bariery skórnej do praktycznej pielęgnacji
+
+Nienaruszona skóra ogranicza utratę wody, chroni przed oddziaływaniem środowiska i uczestniczy w odbieraniu bodźców. Warstwa rogowa naskórka jest istotną częścią bariery; nadmierne tarcie, wielokrotne stosowanie drażniących substancji oraz przesuszenie mogą zaburzać jej funkcję. Zwykła pielęgnacja może obejmować łagodne mycie, delikatne osuszanie, stosowanie tolerowanego bezzapachowego produktu nawilżającego na nieuszkodzoną skórę i ochronę przed promieniowaniem UV [1]. Skóra objęta chorobą lub rana wymagają odrębnej oceny.
+
+| Potrzeba | Bezpieczna rozmowa edukacyjna | Granica |
+|---|---|---|
+| Suchość nieuszkodzonej skóry | Omówić łagodne mycie, krótką kąpiel i prostą pielęgnację. | Nawracająca, bolesna lub pękająca skóra wymaga konsultacji. |
+| Nowy świąd | Ustalić czas, okoliczności i stosowane produkty. | Nie rozpoznawać alergii ani nie ordynować leków. |
+| Ochrona słoneczna | Omówić cień, ubiór i preparaty przeciwsłoneczne o szerokim spektrum. | Nie obiecywać pełnej ochrony ani rozpoznawać zmian pigmentowych. |
+| Rana otwarta | Rozpoznać potrzebę pomocy i zabezpieczenia. | Nie traktować rany jak skóry do masażu lub zabiegu kosmetycznego. |
+| Ucisk i ograniczona mobilność | Wspierać ustalony plan profilaktyki i zgłaszać zmiany. | Nie ustalać indywidualnego harmonogramu repozycjonowania bez odpowiedniej oceny. |
+
+### Pracownia A — audyt etykiet (30 minut)
+
+Zespół otrzymuje trzy fikcyjne etykiety: produkt łagodnie myjący, silnie perfumowany peeling oraz krem nawilżający. Dla każdego określa miejsce stosowania, przeznaczenie, ostrzeżenia, ryzyko podrażnienia i pytania do specjalisty. Nie testujemy produktów na kursantach. Wskaż, dlaczego określenie „naturalny” nie dowodzi hipoalergiczności ani bezpieczeństwa na ranie. Zapisz informację o znanej nietolerancji składnika jako zgłoszenie, nie jako samodzielne rozpoznanie.
+
+## 3. Opis zmiany przed przekazaniem
+
+Pracuj na karcie, nie na ciele uczestnika. W polu opisu rozróżniaj to, co widać, od tego, co zgłasza osoba. Jeśli informacja nie jest dostępna, zaznacz brak. Nie wnioskuj o rodzaju zakażenia z koloru wysięku ani o głębokości rany z niewyraźnego zdjęcia. Używaj neutralnego języka. W rzeczywistym kontakcie oglądanie skóry wymaga zgody, ochrony intymności i odpowiednich kompetencji.
+
+| Pole formularza | Przykład fikcyjny |
+|---|---|
+| Data i czas | 14:20, dzień ćwiczenia |
+| Lokalizacja | Lewa pięta |
+| Początek | Osoba zauważyła zmianę rano |
+| Obserwacja | Miejscowa zmiana zabarwienia, skóra w opisie nienaruszona |
+| Zgłoszone objawy | Dyskomfort przy obciążaniu |
+| Czynniki wymagające uwagi | Ograniczona mobilność, niepełne informacje kliniczne |
+| Decyzja | Przerwać działanie powodujące dodatkowy ucisk, powiadomić zespół |
+| Dalszy krok | Ocena przez właściwego profesjonalistę i aktualizacja planu opieki |
+
+U osób o różnych odcieniach skóry sama obserwacja zaczerwienienia nie wystarcza. Zmiana odcienia, temperatura, obrzęk, zmiana konsystencji tkanek i zgłaszany dyskomfort mogą wymagać oceny, a zaburzenia czucia mogą ograniczać odczuwanie bólu [2]. Nie wykonuj uciskania tkanek w celu samodzielnego ustalenia stopnia odleżyny. Nie uznawaj braku bólu za dowód bezpieczeństwa.
+
+## 4. Rana drobna, rana przewlekła i zagrożenie
+
+Niewielkie powierzchowne otarcie może wymagać podstawowej pierwszej pomocy i czystego zabezpieczenia. To nie jest model leczenia wszystkich ran. Głębokie uszkodzenia, ciała obce, ukąszenia, zakażenia, rany przewlekłe oraz rany u osób obciążonych chorobą wymagają właściwej oceny medycznej. Nie nakładaj na nie preparatów kosmetycznych, olejków eterycznych ani niesprawdzonych mieszanin. Nie usuwaj wbitych przedmiotów. W przypadku intensywnego nieopanowanego krwawienia wezwij 112/999, uciskaj bezpośrednio ranę czystym materiałem, jeśli nie ma w niej wbitego przedmiotu, i zastosuj się do instrukcji dyspozytora [3]. Przećwicz to wyłącznie na fantomie.
+
+NICE NG19 zaleca odpowiednio szybką ścieżkę specjalistyczną przy aktywnym problemie stopy cukrzycowej; zagrożenie kończyny lub życia wymaga natychmiastowego skierowania do ostrej opieki [4]. Na przykład nowa rana stopy u osoby z cukrzycą nie powinna być odkładana do kolejnej sesji kosmetycznej. Narastający ból, nasilające się objawy miejscowe, gorączka lub pogorszenie stanu ogólnego wymagają pilnej oceny, a gwałtowne pogorszenie, zaburzenia świadomości lub ciężka duszność są wskazaniem do wezwania pomocy ratunkowej. Brak gorączki nie wyklucza poważnego zakażenia [5].
+
+```mermaid
+flowchart TD
+ A["Zmiana skórna lub rana"] --> B{"Pilne zagrożenie życia lub kończyny?"}
+ B -->|Tak, podejrzenie| C["Natychmiastowa właściwa pomoc"]
+ B -->|Brak oczywistych cech| D{"Rana, zmiana niepokojąca, czynnik ryzyka?"}
+ D -->|Tak| E["Wstrzymanie zabiegu, właściwa konsultacja"]
+ D -->|Nie, skóra nieuszkodzona| F["Podstawowa edukacja pielęgnacyjna"]
+ E --> G["Dokumentacja i kontrola przekazania"]
+ F --> G
+ C --> G
+```
+
+Opis: priorytetem jest wychwycenie zagrożenia, następnie odróżnienie pielęgnacji od konieczności konsultacji. Schemat nie jest algorytmem diagnostycznym ani podstawą do wykluczenia choroby.
+
+## 5. Pracownia B — sześć przypadków i odpowiedzi (45 minut)
+
+1. **Suchość po intensywnym myciu.** Osoba bez otwartych ran stosuje silnie zapachowy peeling kilka razy dziennie. Zaproponuj rezygnację z drażniących zabiegów i rozmowę o łagodnej pielęgnacji; przy utrzymujących się zmianach konsultację. Nie rozpoznawaj choroby.
+2. **Zmiana na pięcie.** Osoba o ograniczonej mobilności ma nową zmianę zabarwienia pięty. Zgłoś ją pielęgniarce lub właściwemu zespołowi, nie masuj obszaru. Plan odciążenia i przemieszczania powinien być dobrany indywidualnie przez uprawniony zespół [2,6].
+3. **Stopa osoby z cukrzycą.** Nowa rana bez znacznego bólu. Brak bólu nie uspokaja; zaniechaj zabiegu, zorganizuj pilną ocenę według lokalnej ścieżki opieki nad stopą cukrzycową. Nie usuwaj zrogowaceń ani tkanek.
+4. **Narastający stan zapalny.** W karcie rany zapisano narastający ból, obrzęk i złe samopoczucie. Zgłoś potrzebę pilnej oceny medycznej, przy cechach zagrożenia życia wezwij pomoc. Nie dobieraj antybiotyku ani opatrunku leczniczego.
+5. **Zmiana pigmentowa.** Opis wskazuje zmieniający się kształt i kolor znamienia. Zaproponuj ocenę dermatologiczną; zasada ABCDE to pomoc w rozpoznawaniu zmian wymagających konsultacji, nie potwierdzenie ani wykluczenie nowotworu [7]. Nie usuwaj zmiany.
+6. **Głębokie skaleczenie z krwotokiem.** Zespół symuluje zgłoszenie na numer alarmowy, ochronę ratownika i bezpieczną pierwszą pomoc na fantomie. Nie wykonuje szycia ani oczyszczania głębokiej rany.
+
+## 6. Przekazanie i zaliczenie
+
+W symulacji użyj formatu SBAR: sytuacja, tło, obserwacja w granicach kompetencji i prośba o ocenę. Odbiorca powtarza najistotniejszy fakt oraz uzgodniony krok. Zapisz czas zgłoszenia i odbiorcę. W rzeczywistej opiece chroni się prywatność, a zdjęcia pacjenta przetwarza tylko na właściwej podstawie przez upoważnione osoby. W kursie obowiązują wyłącznie dane fikcyjne.
+
+Rubryka (0–4 punkty za każde kryterium): jakość opisu, rozpoznanie granicy kompetencji, pilność adekwatna do zagrożenia, bezpieczna komunikacja, weryfikowalne źródła. Błędem krytycznym jest odkładanie pomocy w zagrożeniu życia, wykonywanie nieuprawnionych zabiegów albo masowanie podejrzanej rany. Prowadzący omawia alternatywny bezpieczny krok po każdej błędnej odpowiedzi.
+
+## Bibliografia
+
+1. American Academy of Dermatology. [Dermatologists' tips for dry skin](https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin).
+2. International Guideline. [Skin and Tissue Assessment](https://www.internationalguideline.com/assessment).
+3. Gov.pl. [Pierwsza pomoc](https://www.gov.pl/web/poradnikbezpieczenstwa/pierwsza-pomoc).
+4. NICE. NG19. [Diabetic foot problems](https://www.nice.org.uk/guidance/ng19/chapter/Recommendations).
+5. NICE. NG253. [Could this be sepsis?](https://www.nice.org.uk/guidance/NG253/chapter/could-this-be-sepsis).
+6. International Guideline. [Repositioning](https://www.internationalguideline.com/repositioning).
+7. American Academy of Dermatology. [ABCDEs of melanoma](https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma).
+
+Źródła sprawdzone 24.12.2026. Diagram, stacje i karty są autorskie. Niezależna recenzja, uzupełnienie całego modułu oraz test importu Moodle pozostają otwarte.
