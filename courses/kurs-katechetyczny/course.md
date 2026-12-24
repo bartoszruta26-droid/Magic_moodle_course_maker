@@ -4780,7 +4780,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 88.8. Zabezpieczenie potrzeb dziecka
 - Plik: `88_08_zabezpieczenie_potrzeb_dziecka.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (915 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](88_08_zabezpieczenie_potrzeb_dziecka.md)
 
 #### 88.9. Solidarność z potrzebującymi
 - Plik: `88_09_solidarnosc_z_potrzebujacymi.md`
