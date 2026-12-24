@@ -7,7 +7,7 @@ book:
   intro_format: markdown
   numbering: 1
   customtitles: 0
-  revision: 3
+  revision: 4
   chapters:
     - title: "Przedmowa – służba bliźniemu w prawdzie, pięknie i sprawiedliwości"
       subchapter: false
@@ -20,6 +20,10 @@ book:
     - title: "Cele kształcenia zgodne z kwalifikacją MED.10"
       subchapter: false
       content_file: "chapters/03-cele-ksztalcenia-med10.md"
+      hidden: false
+    - title: "Efekty kształcenia i kryteria weryfikacji – mapa kursu"
+      subchapter: false
+      content_file: "chapters/04-efekty-ksztalcenia-i-kryteria-weryfikacji.md"
       hidden: false
   completion:
     enabled: true
