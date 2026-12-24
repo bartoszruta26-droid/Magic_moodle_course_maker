@@ -103,6 +103,7 @@
 - **Moduł 35:** Diagnostyka obrazowa i elektroradiologia
   - [35.1. Diagnostyka obrazowa i elektroradiologia – czytanie opisu i bezpieczeństwo](35_1_diagnostyka_obrazowa_i_elektroradiologia.md) – opracowanie praktyczne do recenzji.
 - **Moduł 36:** Diagnostyka biofizyczna, psychofizjologiczna i komplementarna
+  - [36.1. Diagnostyka biofizyczna, psychofizjologiczna i komplementarna – ocena wiarygodności pomiaru](36_1_diagnostyka_biofizyczna_psychofizjologiczna_i_komplementarna.md) – opracowanie praktyczne do recenzji.
 
 ### Rok II · Semestr IV
 
