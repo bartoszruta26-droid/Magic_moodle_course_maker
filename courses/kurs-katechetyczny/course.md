@@ -5490,7 +5490,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 106.2. Ocena wiedzy
 - Plik: `106_02_ocena_wiedzy.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (1033 słowa, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](106_02_ocena_wiedzy.md)
 
 #### 106.3. Ocena umiejętności
 - Plik: `106_03_ocena_umiejetnosci.md`
