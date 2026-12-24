@@ -104,7 +104,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.9. Społeczna nauka Kościoła i jej źródła
 - Plik: `02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, sześć źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](02_09_spoleczna_nauka_kosciola_i_jej_zrodla.md).
 
 #### 2.10. Teologia systematyczna, moralna, pastoralna i duchowości
 - Plik: `02_10_teologia_systematyczna_moralna_pastoralna_i_duchowosci.md`
