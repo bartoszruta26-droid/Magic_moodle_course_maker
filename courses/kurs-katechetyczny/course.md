@@ -4352,7 +4352,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 80.2. Przygotowanie katechezy
 - Plik: `80_02_przygotowanie_katechezy.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (974 słowa, 3 pracownie, 6 przypadków i Mermaid); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte. [Materiał](80_02_przygotowanie_katechezy.md).
 
 #### 80.3. Przygotowanie homilii jako ćwiczenia dydaktycznego
 - Plik: `80_03_przygotowanie_homilii_jako_cwiczenia_dydaktycznego.md`
