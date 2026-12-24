@@ -5486,7 +5486,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 106.1. Diagnoza początkowa
 - Plik: `106_01_diagnoza_poczatkowa.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (1026 słów, 3 pracownie, 6 przypadków i Mermaid); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte. [Materiał](106_01_diagnoza_poczatkowa.md).
 
 #### 106.2. Ocena wiedzy
 - Plik: `106_02_ocena_wiedzy.md`
