@@ -153,6 +153,7 @@
 - **Moduł 61:** Botanika medyczna i farmakognozja
   - [61.1. Botanika medyczna i farmakognozja – tożsamość surowca, jakość i ocena dowodów](61_1_botanika_medyczna_i_farmakognozja.md) – opracowanie praktyczne do recenzji.
 - **Moduł 62:** Zielarstwo praktyczne i technologia preparatów roślinnych
+  - [62.1. Zielarstwo praktyczne i technologia preparatów roślinnych – od surowca do dokumentacji jakości](62_1_zielarstwo_praktyczne_i_technologia_preparatow_roslinnych.md) – opracowanie praktyczne do recenzji.
 - **Moduł 63:** Fitoterapia kliniczna i zielarstwo medyczne
 - **Moduł 64:** Aromaterapia medyczna, apiterapia i mykoterapia
 
