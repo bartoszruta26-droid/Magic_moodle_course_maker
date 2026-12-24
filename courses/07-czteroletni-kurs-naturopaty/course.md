@@ -170,6 +170,7 @@
 - **Moduł 65:** Psychologia ogólna, rozwojowa i kliniczna
   - [65.1. Psychologia ogólna, rozwojowa i kliniczna – obserwacja, komunikacja i granice wsparcia](65_1_psychologia_ogolna_rozwojowa_i_kliniczna.md) — opracowanie praktyczne do recenzji.
 - **Moduł 66:** Psychopatologia i psychiatria
+  - [66.1. Psychopatologia i psychiatria – rozpoznawanie potrzeby pomocy, komunikacja i granice kompetencji](66_1_psychopatologia_i_psychiatria.md) — opracowanie praktyczne do recenzji.
 - **Moduł 67:** Podstawy psychoterapii i pomocy psychologicznej
 - **Moduł 68:** Medycyna psychosomatyczna i psychofizjologia
 - **Moduł 69:** Relaksacja, medytacja i terapia oddechowa
