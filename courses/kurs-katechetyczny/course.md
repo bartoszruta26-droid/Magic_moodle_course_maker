@@ -4734,7 +4734,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 88.5. Praca zarobkowa i opiekuńcza
 - Plik: `88_05_praca_zarobkowa_i_opiekuncza.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (1118 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](88_05_praca_zarobkowa_i_opiekuncza.md)
 
 #### 88.6. Podział obowiązków
 - Plik: `88_06_podzial_obowiazkow.md`
