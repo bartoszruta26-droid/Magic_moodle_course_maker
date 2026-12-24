@@ -222,6 +222,7 @@
 - **Moduł 105:** Prawo medyczne i organizacja ochrony zdrowia
   - [105.1. Prawo medyczne i organizacja ochrony zdrowia – odpowiedzialne postępowanie](105_1_prawo_medyczne_i_organizacja_ochrony_zdrowia.md) – opracowanie praktyczne do recenzji.
 - **Moduł 106:** Organizacja gabinetu naturopaty i działalności społecznie użytecznej
+  - [106.1. Organizacja gabinetu naturopaty i działalności społecznie użytecznej – planowanie, bezpieczeństwo i odpowiedzialność](106_1_organizacja_gabinetu_naturopaty_i_dzialalnosci_spolecznie_uzytecznej.md) – opracowanie praktyczne do recenzji.
 - **Moduł 107:** Pedagogika medyczna i edukacja zdrowotna
 - **Moduł 108:** Praktyki zawodowe i kliniczne
 - **Moduł 109:** Seminarium dyplomowe i projekt końcowy
