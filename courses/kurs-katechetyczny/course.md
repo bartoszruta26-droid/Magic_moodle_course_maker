@@ -3299,7 +3299,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 58.5. Zakaz wykorzystywania wiedzy ze spowiedzi
 - Plik: `58_05_zakaz_wykorzystywania_wiedzy_ze_spowiedzi.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (654 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](58_05_zakaz_wykorzystywania_wiedzy_ze_spowiedzi.md)
 
 #### 58.6. Warunki rozgrzeszenia
 - Plik: `58_06_warunki_rozgrzeszenia.md`
