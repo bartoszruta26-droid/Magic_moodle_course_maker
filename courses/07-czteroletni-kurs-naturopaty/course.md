@@ -82,6 +82,7 @@
 - **Moduł 30:** Diagnostyka gastroenterologiczna
   - [30.1. Diagnostyka gastroenterologiczna – wywiad, rozpoznawanie zagrożenia i przygotowanie do konsultacji](30_1_diagnostyka_gastroenterologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 31:** Diagnostyka nefrologiczna, urologiczna i ginekologiczna
+  - [31.1. Diagnostyka nefrologiczna, urologiczna i ginekologiczna – praktyczny wywiad, dokumentacja i rozpoznawanie zagrożeń](31_1_diagnostyka_nefrologiczna_urologiczna_i_ginekologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 32:** Diagnostyka ortopedyczna i reumatologiczna
 - **Moduł 33:** Diagnostyka funkcjonalna i klasyfikacja ICF
 - **Moduł 34:** Diagnostyka laboratoryjna
