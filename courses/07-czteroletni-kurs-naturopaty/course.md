@@ -225,6 +225,7 @@
 - **Moduł 92:** Bioenergoterapia praktyczna i dotyk wspierający
   - [92.1. Bioenergoterapia praktyczna i dotyk wspierający – materiał praktyczny](92_1_bioenergoterapia_praktyczna_i_dotyk_wspierajacy.md) (do recenzji)
 - **Moduł 93:** Medycyna stylu życia i długowieczność
+  - [93.1. Medycyna stylu życia i długowieczność – materiał praktyczny](93_1_medycyna_stylu_zycia_i_dlugowiecznosc.md) (do recenzji)
 
 ### Rok IV · Semestr VIII
 
