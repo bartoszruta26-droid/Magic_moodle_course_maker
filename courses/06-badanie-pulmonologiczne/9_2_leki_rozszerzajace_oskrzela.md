@@ -1,0 +1,91 @@
+# 9.2. Leki rozszerzające oskrzela – rozpoznawanie klas, bezpieczeństwo i edukacja pacjenta
+
+Kurs badania pulmonologicznego. Opracowanie do niezależnej recenzji pulmonologa i farmaceuty. Ćwiczenia dotyczą fikcyjnych list leków, raportów i instrukcji, nie podawania leków, wykonywania prób rozkurczowych ani samodzielnej zmiany leczenia. Nie ustalamy dawkowania i nie udzielamy indywidualnych zaleceń farmakologicznych.
+
+## 1. Cele praktyczne
+
+Uczestnik potrafi zidentyfikować klasę leku na podstawie substancji czynnej i odróżnić preparat rozszerzający oskrzela od przeciwzapalnego. Rozumie różnice pomiędzy leczeniem doraźnym i podtrzymującym oraz między zastosowaniem leków w astmie i przewlekłej obturacyjnej chorobie płuc (POChP). Potrafi uporządkować listę preparatów, wskazać potencjalną rozbieżność w dokumentacji, ocenić bariery właściwego użycia inhalatora i rozpoznać potrzebę pomocy w razie pogorszenia.
+
+Leki rozszerzające oskrzela zmniejszają napięcie mięśni gładkich dróg oddechowych, ale nie wszystkie działają przez ten sam mechanizm ani nie mają takiej samej roli. Poprawa odczuwania duszności nie jest automatycznie kontrolą stanu zapalnego. Znaczenie leku zależy od rozpoznania, preparatu, urządzenia i uzgodnionej strategii leczenia.
+
+## 2. Mapa grup leków
+
+| Klasa | Ogólny mechanizm | Przykładowe substancje | Główne zagadnienie bezpieczeństwa |
+|---|---|---|---|
+| SABA | Krótko działający agonista receptora beta-2; rozkurcz mięśni gładkich. | Salbutamol. | Działanie doraźne nie zastępuje leczenia przeciwzapalnego astmy. |
+| LABA | Długo działający agonista receptora beta-2. | Formoterol, salmeterol. | Różnice początku działania i wskazań; nie stosować LABA w monoterapii astmy. |
+| SAMA | Krótko działający antagonista receptorów muskarynowych. | Ipratropium. | Właściwy kontekst kliniczny, uwzględnienie niepożądanych działań antycholinergicznych. |
+| LAMA | Długo działający antagonista receptorów muskarynowych. | Tiotropium, umeklidynium. | Rola podtrzymująca, wskazania zależne od choroby i produktu. |
+| Preparat złożony | Łączy substancje o różnych mechanizmach. | LABA+LAMA, ICS+LABA, ICS+LABA+LAMA. | Nie zamieniać kombinacji na podstawie podobnej nazwy lub koloru opakowania. |
+| Metyloksantyny | Odrębny mechanizm, działanie ogólnoustrojowe. | Teofilina. | Ograniczone korzyści, interakcje i wąski margines bezpieczeństwa; decyzja lekarska. |
+
+ICS oznacza glikokortykosteroid wziewny – substancję przeciwzapalną, a nie lek rozszerzający oskrzela. GINA 2026 wskazuje znaczenie leczenia zawierającego ICS w astmie i opisuje rolę leku doraźnego o działaniu także przeciwzapalnym w odpowiednich schematach [1]. W POChP długo działające leki rozszerzające oskrzela stanowią ważną podstawę farmakoterapii; GOLD 2027 v1.1 uzależnia jej dobór od objawów, zaostrzeń, ryzyka, odpowiedzi i współchorobowości [2]. U pacjenta ze współistniejącą astmą nie wolno automatycznie przenosić schematu leczenia samej POChP.
+
+## 3. Warsztat A – uzgodnienie listy inhalatorów
+
+Fikcyjna osoba A przynosi trzy kartki: listę z poradni, wypis szpitalny i własną notatkę. Na jednej umieszczono nazwę handlową, na innej wyłącznie skrót klasy, a trzecia nie ma daty. Zespół nie odstawia preparatów. Uporządkowuje dane oraz przekazuje rozbieżności lekarzowi lub farmaceucie.
+
+| Pole karty | Wymagana informacja |
+|---|---|
+| Preparat | Nazwa handlowa i substancje czynne odczytane z dostępnego dokumentu. |
+| Postać i urządzenie | Typ inhalatora, dostępne instrukcje producenta. |
+| Moc | Dokładna wartość z jednostką i informacją, czy chodzi o dawkę odmierzoną lub dostarczaną. |
+| Zalecona funkcja | Leczenie podtrzymujące, doraźne lub obie funkcje w konkretnym schemacie. |
+| Źródło zalecenia | Kto zalecił, kiedy, czy dokument jest aktualny. |
+| Deklarowane użycie | Jak opisuje je osoba, co sprawia trudność. |
+| Niewiadome | Sprzeczności, brak aktualnego schematu, możliwe zdublowanie substancji. |
+
+Nie wnioskuj o dwóch identycznych dawkach tylko dlatego, że liczby na opakowaniu są takie same. Wieloskładnikowy preparat wymaga odczytania wszystkich substancji. Moc jednego produktu nie jest automatycznie równoważna z mocą innego.
+
+## 4. Warsztat B – porównanie astmy i POChP na dokumentach
+
+| Fikcyjny raport | Pytanie weryfikacyjne |
+|---|---|
+| Astma, w dokumentacji jedynie LABA | Czy lista jest kompletna? Czy brakuje ICS? Wymaga pilnego wyjaśnienia z lekarzem, bez samodzielnego odstawienia. |
+| POChP, LABA+LAMA w jednym urządzeniu | Czy rozpoznanie i wskazanie są potwierdzone? Jak oceniana jest odpowiedź? |
+| Astma i POChP współistnieją | Czy leczenie uwzględnia zasady bezpieczeństwa astmy? |
+| Przy nasileniu objawów stosowany „niebieski inhalator” | Jaki jest rzeczywisty skład i schemat? Kolor nie jest miarą działania. |
+
+GINA 2026 i GOLD 2027 nie stanowią instrukcji samodzielnego wyboru leku na podstawie skróconej tabeli. AIR to strategia doraźnej terapii przeciwzapalnej z odpowiednim połączeniem ICS i leku szybko rozszerzającego oskrzela; MART odnosi się do konkretnego schematu leczenia podtrzymującego i doraźnego. Nie wszystkie kombinacje ICS+LABA są przeznaczone do stosowania doraźnego ani nie każdy preparat z formoterolem ma identyczne wskazanie. Przy niejasnej funkcji inhalatora trzeba odczytać indywidualne zalecenie i aktualną charakterystykę produktu, skonsultowaną z właściwym specjalistą [1, 3].
+
+## 5. Warsztat C – jakość użycia i ocena ryzyka
+
+W symulacji tekstowej osoba mówi, że nie wie, kiedy inhalator jest pusty ani jak korzystać z nowego urządzenia. Nie wykonujemy inhalacji, nie testujemy leków na uczniach i nie udzielamy ujednoliconej instrukcji dla wszystkich inhalatorów. Proponujemy konsultację techniki użycia właściwego modelu z uprawnionym personelem, korzystając z oficjalnej instrukcji. NICE NG245 zwraca uwagę na informowanie o zawartości, funkcji i prawidłowej technice urządzenia [3].
+
+Możliwe zgłaszane problemy obejmują m.in. drżenie i kołatanie przy agonistach beta-2 oraz suchość w ustach przy lekach antycholinergicznych. Wymagają rozważenia konkretnego preparatu i sytuacji klinicznej. Nie przypisuj każdego objawu lekowi, nie polecaj dodatkowej dawki, a znaczne pogorszenie lub alarm kieruj do pilnej pomocy.
+
+```mermaid
+flowchart TD
+ A[Zgłoszenie trudności z leczeniem] --> B{Objawy ciężkiego stanu?}
+ B -->|Tak| C[Natychmiastowa pomoc]
+ B -->|Nie| D[Sprawdź listę preparatów i zalecenia]
+ D --> E[Ustal funkcję oraz bariery użycia]
+ E --> F{Niejasność lub działania niepożądane?}
+ F -->|Tak| G[Wyjaśnienie z właściwym personelem]
+ F -->|Nie| H[Uzgodnione wsparcie i przegląd]
+```
+
+Opis: priorytetem jest bezpieczeństwo, następnie poprawność dokumentacji i edukacji bez samodzielnej zmiany farmakoterapii.
+
+## 6. Ćwiczenia z danych syntetycznych i przypadki
+
+Przykład 1: zaplanowano 14 wpisów w tygodniowym dzienniku, zapisano 10; udokumentowane pokrycie 10/14 = 71,4%. Brak wpisów nie dowodzi pominiętych dawek. Przykład 2: w fikcyjnej tabeli było pięć epizodów duszności w poprzednim tygodniu i trzy w obecnym; różnica wynosi dwa epizody (40%), lecz nie dowodzi skuteczności konkretnego preparatu bez innych informacji.
+
+| Karta | Oczekiwane działanie |
+|---|---|
+| U osoby z astmą nasilają się objawy, potrzebuje coraz częściej leku doraźnego. | Pilna odpowiednia ocena kontroli i indywidualnego planu, nie samodzielna eskalacja. |
+| Nowa ciężka duszność i splątanie lub niemożność mówienia pełnymi zdaniami. | Natychmiastowa pomoc 112/999, nie opóźniaj jej analizą opakowań. |
+| Dwa różne preparaty zawierają tę samą substancję. | Odnotuj możliwą rozbieżność i skonsultuj listę przed zmianą. |
+| Osoba zgłasza kołatania po leku. | Przekaż czas, nasilenie, nazwę preparatu; alarm wymaga pilnej pomocy. |
+| Inhalator zmieniono na nowy typ. | Ustal potrzebę profesjonalnej edukacji techniki. |
+| Obawa przed ICS skłania osobę z astmą do rezygnacji. | Nie nakazuj samodzielnego odstawienia; ułatw kontakt z lekarzem i wyjaśnienie roli leczenia. |
+
+Ocena po 0–4 pkt w pięciu kategoriach: klasyfikacja, poprawność listy, odróżnienie astmy i POChP, dokumentacja, bezpieczeństwo. Minimum 16/20 bez błędu krytycznego – zalecenia zmiany dawki, ignorowania alarmu lub zrównania roli wszystkich inhalatorów.
+
+## 7. Bibliografia (Vancouver)
+
+1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
+2. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for prevention, diagnosis and management of COPD. 2027, v1.1, 20.11.2026. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
+3. BTS; NICE; SIGN. Asthma: diagnosis, monitoring and chronic asthma management. NG245. https://www.nice.org.uk/guidance/ng245/chapter/Recommendations
+
+Źródła sprawdzono 24.12.2026. Materiał do recenzji klinicznej i testu importu Moodle. Żadne rzeczywiste leki nie zostały podane.
