@@ -5672,7 +5672,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 107.5. Teksty o pojednaniu
 - Plik: `107_05_teksty_o_pojednaniu.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (636 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](107_05_teksty_o_pojednaniu.md)
 
 #### 107.6. Teksty o chorobie i uzdrowieniu
 - Plik: `107_06_teksty_o_chorobie_i_uzdrowieniu.md`
