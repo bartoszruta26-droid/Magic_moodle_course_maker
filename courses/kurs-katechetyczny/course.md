@@ -943,7 +943,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 16.6. Umiejętność
 - Plik: `16_06_umiejetnosc.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, cztery źródła i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](16_06_umiejetnosc.md).
 
 #### 16.7. Pobożność
 - Plik: `16_07_poboznosc.md`
