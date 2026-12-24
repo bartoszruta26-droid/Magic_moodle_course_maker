@@ -206,6 +206,7 @@
 - **Moduł 87:** Medycyna rodzinna, domowa i środowiskowa
   - [87.1. Medycyna rodzinna, domowa i środowiskowa – koordynacja wsparcia i ciągłość opieki](87_1_medycyna_rodzinna_domowa_i_srodowiskowa.md) – opracowanie praktyczne do recenzji.
 - **Moduł 88:** Medycyna społeczna, zdrowie publiczne i epidemiologia
+  - [88.1. Medycyna społeczna, zdrowie publiczne i epidemiologia](88_1_medycyna_spoleczna_zdrowie_publiczne_i_epidemiologia.md) — opracowanie praktyczne do recenzji.
 - **Moduł 89:** Medycyna duchowa, antropologia chrześcijańska i duszpasterstwo zdrowia
 - **Moduł 90:** Chrześcijańskie praktyki duchowe wspierające dobrostan człowieka
 - **Moduł 91:** Bioenergoterapia – podstawy historyczne, teoretyczne i krytyczne
