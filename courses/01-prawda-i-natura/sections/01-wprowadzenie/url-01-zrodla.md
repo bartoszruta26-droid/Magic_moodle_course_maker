@@ -1,0 +1,43 @@
+# Źródła i materiały – pracownia czytania tekstów o prawdzie i prawie naturalnym
+
+> Materiał towarzyszący sekcji 01 „Wprowadzenie: Czym jest prawda?”. Przewodnik prowadzi do konkretnych fragmentów dokumentów i dzieł. Nie zastępuje tekstów źródłowych, nie zmienia zasad oceniania kursu ani jego statusu akademickiego. Wskazane poniżej miejsca sprawdzono 24.12.2026; wymagają niezależnego przeglądu redakcyjnego przed publikacją.
+
+## 1. Jak czytać źródła w kursie
+
+Porównujemy trzy rodzaje wypowiedzi: argument filozoficzny, nauczanie Kościoła oraz własne zastosowanie argumentu do codziennych sytuacji. Nie mają identycznej funkcji. W filozofii pytamy, w jaki sposób autor wyprowadza wniosek. W dokumencie Magisterium rozpoznajemy zarówno treść, jak i przedmiot oraz kontekst wypowiedzi. W przypadku własnego wniosku wyjaśniamy, z jakich przesłanek wynika i dlaczego nie jest dosłownym cytatem.
+
+Cel pracy: odszukać właściwe miejsce źródłowe, rozróżnić tłumaczenie i parafrazę, przypisać przesłankę do właściwego fragmentu oraz zastosować ją do fikcyjnego dylematu. W podstawowym wariancie 10 minut wystarcza na przejście przez dwa odsyłacze i zapisanie jednego wniosku; rozszerzona pracownia zajmuje około 40–60 minut. Nie wymaga udostępniania osobistych przekonań.
+
+## 2. Zweryfikowana mapa lektur
+
+| Zagadnienie | Dokładne miejsce i link | Pytanie do czytelnika |
+|---|---|---|
+| Prawda jako zgodność sądu z rzeczywistością | Tomasz z Akwinu, *Summa theologiae*, I, q. 16, a. 1–2. [Tekst łaciński](https://www.corpusthomisticum.org/sth1015.html) | Jaką rolę pełni rzecz poznawana, a jaką sąd umysłu? |
+| Pojęcie prawa naturalnego | Tomasz z Akwinu, *Summa theologiae*, I–II, q. 91, a. 2–3. [Tekst łaciński](https://www.corpusthomisticum.org/sth2090.html) | Czym różni się ogólna zasada od jej szczegółowego prawniczego określenia? |
+| Prawo naturalne w ujęciu katolickim | KKK 1954–1960. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html) | Dlaczego rozpoznanie dobra przez rozum nie jest dowolną opinią? |
+| Prawdomówność | KKK 2465–2470. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.index.html) | Jak połączyć uczciwość z dyskrecją? |
+| Prawda, wolność i moralność | Jan Paweł II, *Veritatis splendor*, zwłaszcza 35–41 i 46–53. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html) | Dlaczego fakt dokonania wyboru nie przesądza o jego moralnej słuszności? |
+| Godność osoby | KKK 1700–1706. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_1.html) | Jak godność człowieka wpływa na ocenę środków stosowanych dla osiągania celów? |
+
+**Wskazówka bibliograficzna:** zagadnienie prawdy w *Sumie teologii* znajduje się w części I, q. 16, nie w I–II, q. 16. Cytowane w sekcji rozważania prawa naturalnego odwołują się do części I–II. Przed przypisaniem autorowi dosłownego cytatu w języku polskim trzeba sprawdzić wydanie i tłumaczenie. Powyższe wskazania pozwalają wrócić do rzeczywistych miejsc źródłowych; nie potwierdzają automatycznie wszystkich sformułowań w starszym konspekcie kursu.
+
+## 3. Pracownia: karta lektury i zastosowania
+
+Wybierz jeden tekst z tabeli. Zanotuj autora, tytuł, numer zagadnienia lub paragrafu, język, datę dostępu i krótką parafrazę. Następnie opisz w dwóch zdaniach przesłankę i wniosek, oznaczając tekst źródłowy i własną interpretację. Zapisz pytanie, którego źródło nie rozstrzyga wprost.
+
+| Fikcyjna sytuacja | Praca ze źródłem | Przykładowe rozwiązanie |
+|---|---|---|
+| Student twierdzi, że przekonanie większości czyni zdanie prawdziwym | I, q. 16, a. 1–2 | Popularność nie wystarcza; należy wykazać zgodność sądu z rzeczywistością |
+| Ktoś chce utożsamić prawo naturalne z dowolnym regulaminem grupy | I–II, q. 91, a. 2–3 | Odróżnić zasady rozumu praktycznego od konkretnej regulacji ludzkiej |
+| Opiekun chce udokumentować nieprawdziwy wynik dla „dobra” podopiecznego | KKK 2465–2470 i *Veritatis splendor* | Nie fałszować faktów; wskazać bezpieczny sposób rozwiązania problemu |
+| Osoba powołuje się na prawdomówność, chcąc upublicznić cudzą historię | KKK 2469 | Prawdomówność wymaga także dyskrecji, nie daje dowolnego prawa do ujawniania |
+| Uczestnik nie zgadza się z wnioskiem autora | KKK 1700–1706 | Rozpatrzyć argument bez umniejszania godności rozmówcy |
+| Autor przypisuje Akwinacie nowoczesne sformułowanie bez odsyłacza | I, q. 16 i I–II, q. 91 | Zweryfikować miejsce; jeśli nie znaleziono odpowiednika, oznaczyć własną parafrazę |
+
+## 4. Sprawdzenie i samoocena
+
+Pytania: co różni cytat od parafrazy? Dlaczego dokument Magisterium i argument filozoficzny trzeba czytać z uwzględnieniem odrębnych funkcji? Czy reguła moralna automatycznie rozstrzyga każdy przypadek prawny? W rozwiązaniu cytat odtwarza dokładny tekst z oznaczeniem źródła, parafraza oddaje sens własnymi słowami; rodzaj źródła wpływa na zakres jego twierdzeń; konkretna sytuacja prawna wymaga ustalenia właściwych przepisów i kompetentnej oceny.
+
+Rubryka pomocnicza: po 0–2 za prawidłową lokalizację źródła, wierne objaśnienie, odróżnienie wniosku, zastosowanie do przypadku i uczciwe wskazanie niepewności (10 pkt). Wynik ma charakter formacyjny i nie zmienia ocen kursu. W przypadku niedostępności strony korzystaj z innego zweryfikowanego wydania za zgodą prowadzącego. Nie cytuj niezweryfikowanej treści.
+
+Powiązane materiały: [Czym jest prawda?](page-01-czym-jest-prawda.md), [Prawo naturalne](page-02-prawo-naturalne.md), [arkusz analizy twierdzeń](file-01-dokument.md).
