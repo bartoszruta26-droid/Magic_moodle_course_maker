@@ -413,8 +413,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (694 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 7.9. Prawo do własności i odpowiedzialnego korzystania z dóbr
-- Plik: `07_09_prawo_do_wlasnosci_i_odpowiedzialnego_korzystania_z_dobr.md`
-- Status: do opracowania
+- Plik: [07_09_prawo_do_wlasnosci_i_odpowiedzialnego_korzystania_z_dobr.md](07_09_prawo_do_wlasnosci_i_odpowiedzialnego_korzystania_z_dobr.md)
+- Status: opracowanie praktyczne do recenzji (655 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 7.10. Prawo do prywatności i ochrony dobrego imienia
 - Plik: `07_10_prawo_do_prywatnosci_i_ochrony_dobrego_imienia.md`
