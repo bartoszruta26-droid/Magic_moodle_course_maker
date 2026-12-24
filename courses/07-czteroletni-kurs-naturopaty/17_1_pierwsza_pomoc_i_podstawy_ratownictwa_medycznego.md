@@ -1,0 +1,107 @@
+# 17.1. Pierwsza pomoc i podstawy ratownictwa medycznego – przygotowanie do działania i symulacja
+
+**Moduł 17 · Rok I, semestr II · Materiał praktyczny do recenzji instruktora pierwszej pomocy.**
+
+Pierwsza pomoc w gabinecie nie jest dodatkową metodą naturopatyczną, lecz elementem odpowiedzialności za bezpieczeństwo drugiego człowieka. Może być potrzebna przed rozpoczęciem wizyty, w trakcie zabiegu, na schodach lub w poczekalni. Jej skuteczność zależy nie tylko od wiedzy o objawach, ale również od rozpoznawania zagrożeń, szybkiego wezwania pomocy, organizacji przestrzeni i współpracy z dyspozytorem. Aktualne wytyczne ERC 2025 obejmują osobne zalecenia dotyczące podstawowych zabiegów resuscytacyjnych, pierwszej pomocy i nauczania ratownictwa [1–4].
+
+> **Granica zastosowania:** ten podrozdział nie zastępuje szkolenia praktycznego z instruktorem, kursu kwalifikowanej pierwszej pomocy ani kwalifikacji ratownika medycznego. Ćwiczenia fizyczne prowadzi się wyłącznie na przeznaczonych do tego fantomach i z treningowym AED, pod nadzorem instruktora. W rzeczywistym zagrożeniu życia dzwoń pod 112 lub 999, działaj zgodnie z poleceniami dyspozytora i dostępnymi umiejętnościami. Nigdy nie opóźniaj wezwania pomocy z powodu wykonywania pomiaru albo szukania rozpoznania.
+
+## Cele i sprawdzalne efekty
+
+Po zajęciach uczestnik odróżnia sytuację wymagającą natychmiastowego wezwania służb od sytuacji umożliwiającej konsultację; wskazuje zagrożenia dla świadka i poszkodowanego; w symulacji przekazuje lokalizację, stan osoby i najważniejsze okoliczności; rozpoznaje brak reakcji oraz brak prawidłowego oddechu w scenariuszu szkoleniowym; organizuje dostęp do AED i przekazanie opieki; dokumentuje zdarzenie bez udawania rozpoznania lekarskiego; ocenia własne granice oraz wyciąga wnioski organizacyjne.
+
+## 1. Przygotowanie miejsca przed przyjęciem pierwszej osoby
+
+Zespół powinien znać rzeczywisty adres gabinetu, wejście, piętro, kod dostępu dla służb i drogę od parkingu lub ulicy. Adres korespondencyjny może różnić się od wejścia używanego przez pacjentów. Uczestnik sporządza plan dojścia z perspektywy osoby, która nigdy wcześniej nie była w budynku. Na planie oznacza dostępność windy, alternatywną drogę i strefy, których nie wolno zastawiać sprzętem.
+
+| Obszar audytu | Zadanie praktyczne | Dowód wykonania |
+|---|---|---|
+| Łączność | Ustalić działający telefon i adres do przekazania służbom | Karta lokalizacji przy stanowisku |
+| Apteczka | Sprawdzić dostęp, wykaz wyposażenia, terminy i stan opakowań | Lista braków z osobą odpowiedzialną |
+| AED | Ustalić lokalizację najbliższego dostępnego urządzenia i godziny dostępu | Data potwierdzenia dostępności |
+| Droga dojścia | Przejść trasę od wejścia do gabinetu bez przesuwania osoby | Schemat drogi i wykaz przeszkód |
+| Zespół | Przypisać odpowiedzialność za telefon, AED, wejście oraz wsparcie | Karta ról i zastępstw |
+
+Nie wolno zakładać, że AED widoczne w aplikacji mapowej jest dostępne całodobowo. W pracowni instruktor wprowadza przypadek urządzenia znajdującego się za zamkniętymi drzwiami: ocenia się, czy uczestnik zorganizuje alternatywę, nie odchodząc bez potrzeby od poszkodowanego. Kontrolę faktycznego sprzętu prowadzi osoba odpowiedzialna według instrukcji producenta; podczas ćwiczeń nie uruchamia się ratunkowej funkcji rzeczywistego urządzenia.
+
+## 2. Od pierwszego sygnału do decyzji
+
+W symulacji uczestnik rozpoczyna od oceny otoczenia. Jeżeli istnieje zagrożenie pożarem, elektrycznością, ruchem drogowym lub agresją, nie wchodzi do niebezpiecznej strefy [2,5]. Następnie ustala, czy osoba reaguje. Rozpoznanie braku reakcji wymaga szybkiej aktywacji pomocy; ocenę oddychania i dalsze postępowanie prowadzi się zgodnie z aktualnym algorytmem ERC, instrukcją dyspozytora i umiejętnościami wyniesionymi ze szkolenia. Nieregularne westchnienia agonalne nie są prawidłowym oddychaniem. Nie czeka się na pomiar tętna, saturacji ani potwierdzenie przyczyny.
+
+| Obserwacja szkoleniowa | Priorytet decyzji | Pułapka |
+|---|---|---|
+| Brak reakcji i brak prawidłowego oddechu | Podejrzenie zatrzymania krążenia; alarm, RKO i AED | Przyjęcie pojedynczego westchnienia za normalny oddech |
+| Brak reakcji przy prawidłowym oddechu | Wezwanie pomocy, zabezpieczenie drożności i obserwacja oddechu według szkolenia | Pozostawienie osoby samej |
+| Nagła asymetria twarzy, zaburzenie mowy lub niedowład | Podejrzenie udaru; pilna pomoc, czas początku objawów | Czekanie na zakończenie wizyty |
+| Nagły ból lub ucisk w klatce piersiowej, znaczna duszność | Przerwanie czynności, alarm i obserwacja | Uznanie objawów za napięcie mięśniowe |
+| Duży krwotok | Alarm i natychmiastowa pomoc w granicach umiejętności | Szukanie opatrunku kosztem opóźnienia wezwania |
+| Obrzęk języka z trudnością w oddychaniu, gwałtowne pogorszenie po ekspozycji | Podejrzenie ciężkiej reakcji alergicznej; pilna pomoc | Podanie przypadkowego preparatu z gabinetu |
+
+Tabela nie służy rozpoznawaniu wszystkich chorób. Uczy sytuacji, w których opis faktów jest wystarczający do eskalacji. Nie należy na siłę dopasowywać obserwacji do nazwy zespołu klinicznego.
+
+## 3. Pracownia A – wezwanie pomocy i podział ról
+
+Stanowisko składa się z kart fikcyjnego adresu, atrap telefonu, zegara symulacji, schematu budynku i karty obserwatora. Jedna osoba gra świadka, druga dyspozytora według przygotowanego przez instruktora scenariusza, trzecia członka zespołu. Nie wybiera się podczas zajęć prawdziwego numeru alarmowego.
+
+1. Świadek określa, czy może bezpiecznie podejść i jaki jest stan osoby.
+2. Wskazuje konkretną osobę do wezwania pomocy i potwierdza, że polecenie zostało przyjęte. Przy pracy samodzielnej kontaktuje się bezpośrednio z numerem alarmowym.
+3. Przekazuje dokładne miejsce, liczbę osób wymagających pomocy, reakcję, oddech oraz istotne okoliczności.
+4. Jeżeli jest dodatkowy świadek, przydziela mu zadanie sprowadzenia służb do właściwego wejścia lub dostarczenia AED.
+5. Kontynuuje działania stosownie do informacji dyspozytora, nie kończy połączenia samowolnie i aktualizuje informacje, gdy stan się zmienia.
+
+**Przykład komunikatu ćwiczeniowego:** „Gabinet szkoleniowy przy ulicy Fikcyjnej 12, wejście od dziedzińca, pierwsze piętro. Jedna dorosła osoba nie reaguje, oddech nie wygląda prawidłowo. Jesteśmy we dwoje, proszę kierować naszym postępowaniem.” Nie trzeba używać specjalistycznego słownictwa. Osoba odgrywająca dyspozytora ma prawo dopytywać, a zgłaszający nie zgaduje odpowiedzi.
+
+Po ćwiczeniu wykładowca wprowadza trudność: drzwi są zamknięte, telefon ma niski poziom baterii albo uczestnik nie zna numeru piętra. Ocenia się, czy potrafi odwołać się do przygotowanej karty lokalizacji i utrzymać ciągłość komunikacji.
+
+## 4. Pracownia B – podstawowe zabiegi resuscytacyjne i AED
+
+Instruktor dobiera aktualne pomoce ERC 2025 i prowadzi pokaz na fantomie osoby dorosłej. Uczestnicy trenują rozpoznawanie zatrzymania krążenia, wezwanie pomocy, uciśnięcia klatki piersiowej, oddechy ratownicze odpowiednio do przeszkolenia oraz współpracę z AED. W rzeczywistym zdarzeniu, gdy świadek nie umie lub nie może wykonywać oddechów, nie powinien z tego powodu rezygnować z uciśnięć; dyspozytor udziela wskazówek. Algorytmy pediatryczne i szczególne okoliczności wymagają osobnego szkolenia [1,3].
+
+Ocena umiejętności nie sprowadza się do liczby uciśnięć. Fantom z informacją zwrotną umożliwia ocenę poprawności techniki, tempa, głębokości, odciążenia klatki piersiowej oraz przerw. Kryteria ilościowe instruktor pobiera z aktualnych materiałów ERC, a nie z przypadkowych filmów internetowych. Pracownia nie polega na ćwiczeniu uciśnięć na drugim uczestniku.
+
+W symulacji pracy z AED uczestnik reaguje na polecenia urządzenia treningowego, upewnia się, że podczas analizy i symulowanego wyładowania nikt nie dotyka fantomu, oraz organizuje dalsze czynności zgodnie z algorytmem. Nie dokonuje samodzielnej interpretacji rytmu z ekranu ani nie próbuje zmieniać ustawień rzeczywistego defibrylatora. Obserwator zaznacza, czy uczestnicy komunikują się jednoznacznie, czy nie przerywają działań z powodu rozmów i czy przekazują rolę bez dezorganizacji.
+
+## 5. Sześć przypadków do analizy przy stole
+
+| Przypadek | Odpowiedź modelowa i uzasadnienie |
+|---|---|
+| 17-A: osoba po masażu nagle traci kontakt; słyszalne są tylko pojedyncze westchnienia | Nie przypisywać zdarzenia relaksacji. Aktywować pomoc, traktować oddech jako nieprawidłowy, zastosować przeszkolenie BLS/AED i polecenia dyspozytora. |
+| 17-B: klient skarży się na nowy ucisk zamostkowy i duszność | Zakończyć zabieg, wezwać pomoc, obserwować; nie proponować rozcierania, wysiłku ani samodzielnej jazdy do szpitala. |
+| 17-C: w poczekalni jest osoba z nagłym zaburzeniem mowy | Nie prowadzić dalszych testów neurologicznych przed alarmem. Odnotować, kiedy po raz ostatni była bez objawów, jeśli informacja jest dostępna. |
+| 17-D: po upadku człowiek odpowiada, ale krwawienie jest bardzo obfite | Uruchomić pomoc i działania przeciwkrwotoczne zgodne ze szkoleniem; nie manipulować urazem dla uzyskania rozpoznania. |
+| 17-E: osoba ma drgawki; świadek chce przytrzymać ją i włożyć coś do ust | Chronić przed urazem bez krępowania ruchów, niczego nie wkładać do ust, obserwować czas i oddech oraz uzyskać pilną pomoc zgodnie z sytuacją. |
+| 17-F: pracownik widzi nieprzytomną osobę w pomieszczeniu z podejrzeniem ulatniania się gazu | Nie wchodzić do zagrożonej strefy, powiadomić służby z bezpiecznego miejsca i przekazać informację o zagrożeniu. |
+
+Każdej parze przydziela się jeden przypadek oraz dodatkową kartę zmieniającą sytuację. Przykładowo w A druga osoba przestaje być dostępna, w B klient odmawia kontaktu z pomocą, w C czas początku objawów nie jest znany. Uczestnik nie wymyśla daty ani nie obiecuje bezpieczeństwa. Instruktor prowadzi omówienie komunikacji z osobą przytomną, zasad poszanowania autonomii i postępowania w granicach kompetencji przy nagłym zagrożeniu.
+
+## 6. Dokumentacja i przekazanie zdarzenia
+
+Po przejęciu opieki przez służby, nie przed wezwaniem, zespół uzupełnia dokumentację według procedury placówki oraz właściwych zasad poufności. W ćwiczeniu zapisuje wyłącznie dane symulacyjne.
+
+| Pole | Przykład zapisu fikcyjnego |
+|---|---|
+| Czas i źródło informacji | Godz. 10:04, obserwacja pracownika A |
+| Stan | Osoba nie odpowiadała na głos; obserwowano pojedyncze nieregularne westchnienia |
+| Pomoc | Godz. 10:05 nawiązano kontakt z dyspozytorem; dalsze działania według wskazówek |
+| Sprzęt | AED dostarczono do stanowiska; zapisać faktyczny przebieg bez domysłów |
+| Przekazanie | Stan i zmiany przekazane przybyłemu zespołowi |
+| Usprawnienie | Przeorganizować dostęp do wejścia, uzupełnić przegląd apteczki |
+
+Nie wpisuje się przypuszczalnego „zawału”, „udaru” lub „omdlenia” jako potwierdzonej diagnozy, jeżeli nie została postawiona przez uprawnionego specjalistę. Nie nagrywa się nieprzytomnego człowieka na potrzeby szkolenia. Wydarzenie może być obciążające również dla osoby udzielającej pomocy. Po zabezpieczeniu sytuacji należy umożliwić odpoczynek, spokojne omówienie zdarzenia i dostęp do odpowiedniego wsparcia [2,4].
+
+## 7. Karta zaliczenia i informacja zwrotna
+
+Każdy z sześciu obszarów otrzymuje od 0 do 2 punktów: bezpieczeństwo miejsca, rozpoznanie stanu, komunikacja alarmowa, organizacja pomocy, adekwatne działania szkoleniowe, przekazanie informacji i granice kompetencji. Dwa punkty oznaczają samodzielne poprawne wykonanie w symulacji, jeden wykonanie po podpowiedzi, zero brak lub istotny błąd. Dla tego zadania dydaktycznego proponuje się próg 10/12 i brak błędu krytycznego. Jest to autorska rubryka, nie certyfikat ERC.
+
+Błąd krytyczny oznacza m.in. świadome wejście w niebezpieczną strefę, opóźnianie alarmu w sytuacji zagrożenia życia, uznanie oddechu agonalnego za prawidłowy i zaniechanie resuscytacji w scenariuszu zatrzymania krążenia lub kontakt z fantomem podczas symulowanego wyładowania AED. Po błędzie uczestnik otrzymuje instruktaż i ponownie wykonuje odmienny przypadek, nie tylko recytuje wyuczoną odpowiedź. Ankieta po zajęciach sprawdza, czy potrafi również wskazać działania poza własnym zakresem kompetencji. Zgodnie z ERC nauczanie obejmuje ćwiczenie, informację zwrotną i omówienie, a nie jedynie samodzielną lekturę [4].
+
+## Bibliografia
+
+1. European Resuscitation Council. Guidelines 2025 [Internet]. 2025 [dostęp 24.12.2026]. https://www.erc.edu/science-research/guidelines/guidelines-2025
+2. European Resuscitation Council. European Resuscitation Council Guidelines 2025 First Aid [Internet]. 2025 [dostęp 24.12.2026]. https://www.erc.edu/media/i2vllpae/gl2025-12-faid-e.pdf
+3. European Resuscitation Council. European Resuscitation Council Guidelines 2025 Executive Summary [Internet]. 2025 [dostęp 24.12.2026]. https://www.erc.edu/media/ad5dtph1/gl2025-01-exec-e.pdf
+4. European Resuscitation Council. European Resuscitation Council Guidelines 2025 Education for Resuscitation. Resuscitation [Internet]. 2025 [dostęp 24.12.2026]. https://www.sciencedirect.com/science/article/pii/S0300957225002515
+5. Ministerstwo Zdrowia. Sposób postępowania na miejscu zdarzenia [Internet]. [dostęp 24.12.2026]. https://www.gov.pl/web/zdrowie/sposob-postepowania-na-miejscu-zdarzenia
+6. Ministerstwo Zdrowia. Pierwsza pomoc [Internet]. [dostęp 24.12.2026]. https://www.gov.pl/web/zdrowie/pierwsza-pomoc
+
+**Bramka jakości:** sprawdzenie przez instruktora zgodności z aktualnym algorytmem ERC/Polskiej Rady Resuscytacji, przygotowanie scenariuszy i fantomów, niezależna recenzja oraz próba importu do Moodle pozostają do wykonania. Nie przeprowadzono zajęć z rzeczywistymi pacjentami.
