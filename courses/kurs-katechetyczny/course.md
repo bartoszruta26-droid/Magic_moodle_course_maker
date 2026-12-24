@@ -1956,7 +1956,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 35.7. Udzielanie Ducha przez modlitwę i włożenie rąk
 - Plik: `35_07_udzielanie_ducha_przez_modlitwe_i_wlozenie_rak.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, osiem źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](35_07_udzielanie_ducha_przez_modlitwe_i_wlozenie_rak.md).
 
 #### 35.8. Duch Święty a misja Kościoła
 - Plik: `35_08_duch_swiety_a_misja_kosciola.md`
