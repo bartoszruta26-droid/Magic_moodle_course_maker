@@ -3919,7 +3919,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 69.5. Prawo rodowe i osobowe
 - Plik: `69_05_prawo_rodowe_i_osobowe.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (647 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](69_05_prawo_rodowe_i_osobowe.md)
 
 #### 69.6. Powołanie do pasterzowania Ludowi Bożemu
 - Plik: `69_06_powolanie_do_pasterzowania_ludowi_bozemu.md`
