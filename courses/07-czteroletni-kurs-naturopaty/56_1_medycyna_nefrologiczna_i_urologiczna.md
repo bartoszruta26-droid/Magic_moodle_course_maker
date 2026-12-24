@@ -1,0 +1,83 @@
+# 56.1. Medycyna nefrologiczna i urologiczna – ciągłość opieki, samoopieka i bezpieczeństwo
+
+> Materiał praktyczny do niezależnej recenzji klinicznej. Wszystkie osoby, wyniki i formularze są fikcyjne. Kurs nie nadaje kwalifikacji medycznych. W odróżnieniu od rozdziału o diagnostyce nefrologicznej i urologicznej zajmujemy się tutaj organizowaniem wsparcia po rozpoznaniu, stosowaniem aktualnego planu klinicznego oraz rozpoznawaniem sytuacji wymagających pomocy. Nie wykonujemy cewnikowania, nakłuwania przetok, obsługi dializy ani innych procedur medycznych.
+
+## 1. Cele i rozróżnienia
+
+Nefrologia zajmuje się chorobami nerek, ich funkcją i powikłaniami; urologia obejmuje między innymi choroby dróg moczowych i określone problemy wymagające oceny zabiegowej. Zakresy współdziałają, np. w przypadku przeszkody w odpływie moczu z pogorszeniem czynności nerek. Nie każdy problem z oddawaniem moczu oznacza chorobę miąższu nerek, a przewlekła choroba nerek (PChN, CKD) może długo nie powodować wyraźnych objawów.
+
+Po zajęciach słuchacz rozpoznaje różnicę między przewlekłym planem opieki a nową sytuacją alarmową, umie zorganizować dostęp do kontroli, przygotować wykaz pytań dotyczących leków i żywienia, zrozumieć cel monitorowania, wspierać prywatność w rozmowie o wydalaniu i wezwać odpowiednią pomoc. Słuchacz nie rozpoznaje ani nie wyklucza ostrego uszkodzenia nerek (AKI) na podstawie domowych obserwacji.
+
+## 2. Pracownia A: indywidualny plan opieki w PChN
+
+KDIGO 2024 podkreśla opiekę skoncentrowaną na pacjencie, monitorowanie ryzyka, współpracę interdyscyplinarną i bezpieczeństwo lekowe [1]. W grudniu 2026 r. na stronie KDIGO projekt ukierunkowanej aktualizacji lekowej na 2027 r. pozostaje na etapie opracowania po konsultacjach; nie traktujemy projektu jako opublikowanych zaleceń końcowych [2].
+
+Przygotuj fikcyjny wypis osoby z PChN, wykaz badań zaplanowanych przez lekarza, listę stosowanych preparatów i kartę codziennego funkcjonowania. Zadaniem jest uporządkowanie tego, co faktycznie uzgodniono, a nie konstruowanie własnej diety leczniczej.
+
+1. Zapytaj, co pacjent uważa za najtrudniejsze: dojazd na kontrolę, zmęczenie, zrozumienie dokumentacji, posiłki, dostęp do toalety lub organizację leków.
+2. Odczytaj plan i datę dokumentu. Rozdziel informacje o rozpoznaniu, badaniach kontrolnych i sposobie kontaktu przy pogorszeniu.
+3. Ustal, czy osoba ma indywidualne zalecenia dotyczące płynów, żywienia i aktywności; nie zmieniaj ich bez odpowiedniego uzgodnienia.
+4. Zapisz trudności ze stosowaniem uzgodnionego planu, np. brak transportu lub problem odczytania etykiety. Pomóż w organizacji kontaktu z zespołem.
+5. Poproś o własne wyjaśnienie następnego kroku (teach-back). Jeżeli instrukcja jest niejasna, pomóż znaleźć jej autora i uzyskać potwierdzenie.
+6. Zaproponuj termin sprawdzenia, czy kontakt i wizyta faktycznie doszły do skutku. Nie przedstawiaj samego przygotowania listy pytań jako zakończonej konsultacji.
+
+| Obszar | Praktyczne wsparcie | Granica |
+|---|---|---|
+| Badania kontrolne | Kalendarz, kopia wyniku we właściwym kanale, lista pytań | Rozpoznanie i częstość badań ustala zespół |
+| Odżywianie | Dostęp do zaleconych produktów i konsultacji dietetycznej | Nie stosować uniwersalnego ograniczenia białka, potasu lub płynów |
+| Leki i suplementy | Spis wszystkich stosowanych preparatów, zgłoszenie wątpliwości | Nie odstawiać i nie zmieniać dawkowania samodzielnie |
+| Objawy | Opis zmiany apetytu, funkcjonowania, obrzęków lub oddawania moczu | Nie przypisywać objawu automatycznie PChN |
+| Plan przyszłej opieki | Pomoc w uzyskaniu zrozumiałej informacji o możliwościach leczenia | Nie wybierać dializy, transplantacji czy leczenia zachowawczego za pacjenta |
+
+W szczególności „oczyszczanie nerek” poprzez wymuszanie wypijania dużej ilości wody lub stosowanie preparatów moczopędnych nie jest bezpiecznym zaleceniem dla wszystkich osób z chorobą nerek. Przyjmowane płyny i ograniczenia muszą być ustalane indywidualnie. Preparaty ziołowe, suplementy i leki dostępne bez recepty mogą mieć znaczenie dla bezpieczeństwa i interakcji. Pomóż zebrać informację dla lekarza/farmaceuty zamiast wydawać własne zalecenie.
+
+## 3. Pracownia B: dolegliwości urologiczne i pomiar kontekstu
+
+EAU 2026 rozróżnia zakażenia miejscowe i układowe układu moczowego, oceniając również czynniki ryzyka [3]. Bezobjawowy bakteriomocz nie jest tożsamy z objawowym zakażeniem. Są określone wskazania, np. w związku z ciążą lub niektórymi procedurami urologicznymi, które wymagają odrębnej oceny; nie stosuje się automatycznego antybiotyku przy każdym dodatnim wyniku. 
+
+Karta wywiadu omawiana na pacjencie fikcyjnym zawiera: co się zmieniło, od kiedy, jak zmiana wpływa na funkcjonowanie, czy występują objawy ogólne, czy osoba ma ustalony plan opieki, jakie są dotychczasowe rozpoznania i leczenie. Nie żądaj informacji intymnych niepotrzebnych do organizacji pomocy. Pacjent może wybrać, czy chce rozmawiać z obecnym członkiem rodziny.
+
+| Obserwacja | Wniosek organizacyjny |
+|---|---|
+| Pieczenie przy oddawaniu moczu | Ustalić kontakt medyczny i pilność według objawów; nie rozpoznawać drobnoustroju |
+| Gorączka z bólem okolicy lędźwiowej | Potrzebna szybka ocena kliniczna, a ciężki stan wymaga pomocy ratunkowej |
+| Niemożność oddania moczu z bólem | Pilna ocena medyczna; nie podejmować cewnikowania |
+| Widoczna krew w moczu | Wymaga oceny, także bez bólu; obfite krwawienie i ciężkie objawy alarmowo |
+| Nowa dezorientacja u osoby starszej | Pilna ocena zależna od stanu; nie utożsamiać automatycznie z zakażeniem moczu |
+
+EAU wskazuje, że zakażona nerka z przeszkodą odpływu moczu i/lub bezmocz w tym kontekście stanowią stan nagły urologiczny [4]. Nie wolno opóźniać pomocy w oczekiwaniu na efekt naparu, forsowania płynów czy masażu. AKI może rozwinąć się w przebiegu choroby ostrej i przy wielu czynnikach ryzyka; NICE NG148 omawia zapobieganie, wykrycie oraz opiekę [5]. Domowa karta objawów nie zastępuje diagnostyki.
+
+## 4. Ciągłość opieki przy dializie
+
+Osoba dializowana może mieć indywidualny rozkład sesji, plan transportu i instrukcje dotyczące dostępu dializacyjnego. Nie zmieniamy tych ustaleń. Wspieramy uczestnictwo poprzez dostępny kalendarz, zapewnienie czasu dojścia i możliwość zgłaszania problemów. Nie obsługujemy przetoki, graftu, cewnika ani aparatu; nie usuwamy opatrunku i nie manipulujemy w dostępie naczyniowym.
+
+CDC opisuje ryzyko zakażeń krwi związane z hemodializą oraz potrzebę zgłaszania personelowi nowych zaczerwienień, obrzęku lub nietypowego wysięku w okolicy dostępu [6]. Uczestnik może pomóc w kontakcie z ośrodkiem, nie bada miejsca manualnie ani nie stosuje preparatu na własną rękę. Znaczne krwawienie, zaburzenia świadomości, ciężka duszność lub gwałtowne pogorszenie wymagają natychmiastowej pomocy 112/999. Nie czeka się na następną planowaną sesję.
+
+## 5. Sześć scenariuszy i rozwiązania
+
+**A.** Osoba z PChN otrzymała poradę, by codziennie pić jak najwięcej wody. Wyjaśnij ryzyko uniwersalnej rady, odszukaj aktualny indywidualny plan i pomóż w konsultacji.
+
+**B.** Pacjent mówi, że lekarz czasowo przerwał jeden lek podczas ostrej choroby, ale nie wie, kiedy wrócić do jego stosowania. Nie rozstrzygaj dawki. Zbierz dokumenty i pomóż uzyskać od zespołu jednoznaczne warunki dalszego postępowania.
+
+**C.** U osoby bez objawów wykryto bakterie w moczu i proponuje ona użycie pozostałego antybiotyku. Wyjaśnij różnicę między wynikiem i rozpoznaniem klinicznym. Pomóż w odpowiedniej konsultacji, nie zalecaj samoleczenia.
+
+**D.** Pacjent z rozpoznaną kamicą ma gorączkę, silny ból oraz znacznie pogorszony stan. Zorganizuj natychmiastową pomoc. Nie próbuj „wypłukiwać” złogu ani przeprowadzać masażu.
+
+**E.** Osoba dializowana zauważa nowy wysięk przy dostępie. Zgłoś do ośrodka zgodnie z pilnością. Nie zdejmuj opatrunku i nie stosuj środków na własną rękę.
+
+**F.** Rodzina otrzymuje sprzeczne rady dotyczące jadłospisu osoby z PChN. Pomóż sporządzić listę pytań, sprawdź aktualny plan i poproś o konsultację z odpowiednim dietetykiem i zespołem. Nie rozszerzaj restrykcji bez uzasadnienia.
+
+## 6. Ocena
+
+Student tworzy kartę przypadku z sześcioma polami: fakt i jego źródło; zmiana względem stanu zwykłego; potrzeba pacjenta; działanie w zakresie roli; adresat przekazania; weryfikacja odpowiedzi. Obserwator przyznaje 0–2 pkt w każdym polu. Próg roboczy 10/12. Zignorowanie objawu alarmowego, naruszenie prywatności lub samodzielne zalecenie zmiany leków wymaga ponownego ćwiczenia niezależnie od punktów.
+
+## Bibliografia
+
+1. KDIGO. Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. 2024. https://kdigo.org/guidelines/ckd-evaluation-and-management/
+2. KDIGO. CKD Evaluation and Management: status aktualizacji 2027 [cyt. 24 XII 2026]. https://kdigo.org/guidelines/ckd--evaluation-and-management/
+3. EAU Guidelines on Urological Infections. Wersja 2026. https://uroweb.org/guidelines/urological-infections/chapter/the-guideline
+4. EAU Guidelines on Urolithiasis. https://uroweb.org/guidelines/urolithiasis/chapter/guidelines
+5. NICE. Acute kidney injury: prevention, detection and management. NG148. https://www.nice.org.uk/guidance/ng148/chapter/Recommendations
+6. Centers for Disease Control and Prevention. Infections and Patients on Dialysis. https://www.cdc.gov/dialysis-safety/about/
+
+Status: pierwsze praktyczne opracowanie podrozdziału 56.1, do recenzji klinicznej i próbnego importu Moodle.
