@@ -3188,7 +3188,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 57.2. Moralne poczucie odpowiedzialności
 - Plik: `57_02_moralne_poczucie_odpowiedzialnosci.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, sześć źródeł i Mermaid. Recenzja i Moodle otwarte. [Materiał](57_02_moralne_poczucie_odpowiedzialnosci.md).
 
 #### 57.3. Zaburzenia lękowe a skrupuły religijne
 - Plik: `57_03_zaburzenia_lekowe_a_skrupuly_religijne.md`
