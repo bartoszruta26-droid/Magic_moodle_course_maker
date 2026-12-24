@@ -1,0 +1,86 @@
+# 10.1. Wpływ hormonów na zdrowie psychiczne – wywiad, różnicowanie i współpraca kliniczna
+
+Kurs badania endokrynologicznego. Materiał praktyczny do recenzji endokrynologa i psychiatry. Wszystkie dane, dzienniki i wyniki są fikcyjne. Nie stanowi narzędzia samodzielnego rozpoznawania zaburzeń hormonalnych lub psychicznych, zlecania badań ani zmiany farmakoterapii. Zajęcia nie wymagają podawania własnych informacji zdrowotnych.
+
+## 1. Cele i model kliniczny
+
+Uczestnik potrafi opisać powiązania osi hormonalnych z funkcjonowaniem układu nerwowego, snem, energią i nastrojem oraz odróżnić współwystępowanie od przyczynowości. Rozpoznaje, kiedy objaw wymaga oceny somatycznej, psychologicznej, psychiatrycznej lub ich połączenia. Potrafi przekazać uporządkowaną informację, rozpoznać sygnały alarmowe i uwzględnić ryzyko działań niepożądanych leków.
+
+Funkcjonowanie psychiczne nie polega na prostym bilansie jednego hormonu. Na samopoczucie wpływają m.in. choroby somatyczne, relacje, stresory, sen, leczenie, warunki życia i indywidualna podatność. Objaw utrzymujący się pomimo normalizacji parametrów laboratoryjnych nie staje się przez to nierzeczywisty. Osoba może mieć jednocześnie chorobę endokrynologiczną i niezależne zaburzenie psychiczne.
+
+## 2. Mapa możliwych powiązań
+
+| Obszar | Przykładowa zależność kliniczna | Granica interpretacji |
+|---|---|---|
+| Tarczyca | Niedoczynność i nadczynność mogą współwystępować ze zmianami energii, koncentracji, snu i nastroju. | Nie rozpoznajemy choroby na podstawie samych objawów; konieczna ocena kliniczna. |
+| Oś podwzgórze–przysadka–nadnercza | Przewlekły stres, choroby nadnerczy i stosowanie glikokortykosteroidów mogą wiązać się ze zmianami psychofizycznymi. | Pojedynczy wynik kortyzolu bez czasu i warunków pobrania nie rozpoznaje przyczyny stresu. |
+| Regulacja glikemii | Hipoglikemia może powodować objawy autonomiczne i zaburzenia funkcji poznawczych, a leczenie cukrzycy wiąże się z obciążeniem psychicznym. | Nie utożsamiaj każdego lęku z hipoglikemią ani wyniku CGM z pełną oceną kliniczną. |
+| Układ rozrodczy | Okres okołomenopauzalny może wiązać się z zaburzeniami snu i nastroju. | Nie wszystkie objawy wynikają z menopauzy; należy rozważyć inne przyczyny. |
+| Leki | Zmiany nastroju mogą pojawiać się w związku czasowym z leczeniem, jego zmianą lub odstawieniem. | Nie ustalaj związku przyczynowego samodzielnie ani nie zmieniaj dawkowania. |
+
+NICE NG145 zaleca rozważenie badań funkcji tarczycy przy depresji lub niewyjaśnionym lęku; jednocześnie pojedynczy objaw nie przesądza o chorobie tarczycy, a przebieg ostrej choroby może wpływać na wyniki [1]. Ocena psychiatryczna nie powinna być odraczana tylko z powodu oczekiwania na badania hormonalne.
+
+## 3. Warsztat A – wywiad i oś czasu
+
+Fikcyjna osoba A, lat 46, od sześciu tygodni gorzej śpi, zgłasza kołatania i trudności z koncentracją. W ciągu tego okresu zmienił się grafik pracy i stosowanie jednego leku. Uczestnik przygotowuje uporządkowane pytania:
+
+- stan zwykły, początek i tempo zmian, w jakich sytuacjach objawy nasilają się lub ustępują;
+- sen, apetyt, zmiana masy ciała, aktywność, wpływ na codzienne funkcjonowanie;
+- znane choroby endokrynologiczne, psychiatryczne i inne choroby przewlekłe;
+- pełna lista leków, suplementów i istotnych zmian, także preparatów dostępnych bez recepty;
+- dostępne wyniki badań z datą, jednostką, zakresem i kontekstem;
+- aktualne obawy, zasoby wsparcia, pytanie, które osoba chce zadać lekarzowi.
+
+Nie oznaczamy objawu jako „hormonalny” lub „psychiczny” przed oceną. Opracuj oś czasu z czterema zdarzeniami, zaznacz brakujące informacje i rozróżnij datę zgłoszenia od daty rozpoczęcia objawów. Nie wykorzystuj prawdziwych dzienników ani nie przeprowadzaj badań u innych uczestników.
+
+## 4. Warsztat B – jakość danych i rachunek kliniczny
+
+Na syntetycznych kartach analizuj jednostkę, metodę, porę pobrania, zakres referencyjny i sekwencję wyników. Nie porównuj mechanicznie pojedynczych pomiarów z różniących się metod ani nie utożsamiaj zakresu referencyjnego z indywidualnym celem leczenia.
+
+1. Fikcyjny raport glukozy podaje 54 mg/dl, a druga tabela 3,0 mmol/l. Przy dzielniku około 18 wyniki są zgodne liczbowo: 54/18 = 3. Jest to przykład konwersji, a nie instrukcja rozpoznania i leczenia u osoby rzeczywistej. Gdy osoba z cukrzycą ma objawy ciężkiego niedocukrzenia lub zaburzenie świadomości, potrzebna jest natychmiastowa pomoc zgodnie z jej planem leczenia i zasadami ratunkowymi.
+2. Z siedmiodniowego dziennika zebrano dane przez pięć dni. Udokumentowane pokrycie 5/7 = 71,43%. Dwa dni bez danych nie są dniami bez objawów.
+3. W fikcyjnym dzienniku cztery godziny snu jednego dnia i osiem godzin drugiego dają średnią sześć godzin; średnia nie opisuje zmienności ani nie wskazuje jej przyczyny. Nie przypisuj wartości do „poziomu kortyzolu”.
+4. Hipotetyczny przesiew objawów w dwudziestoosobowej grupie wykazał 6 dodatnich wyników. Odsetek wynosi 30%; nie oznacza to rozpoznania depresji u sześciu osób.
+
+ADA Standards of Care 2027, rozdział 5, rozpatrują obciążenia psychospołeczne związane z cukrzycą i odrębnie depresję, lęk, distress związany z cukrzycą oraz potrzebę dostosowania wsparcia [2]. Dodatni przesiew objawów depresyjnych wymaga oceny diagnostycznej; nie interpretujemy go jako samodzielnego rozpoznania.
+
+## 5. Warsztat C – przekazanie i współpraca
+
+```mermaid
+flowchart TD
+ A[Nowa zmiana nastroju lub funkcji] --> B{Bezpośrednie zagrożenie?}
+ B -->|Tak| C[Natychmiastowa pomoc]
+ B -->|Nie| D[Wywiad i oś czasu]
+ D --> E[Źródła danych i lista leków]
+ E --> F[Ocena somatyczna oraz psychiczna]
+ F --> G[Uzgodniony plan z zespołem]
+ G --> H[Przegląd i działania w razie pogorszenia]
+```
+
+Opis: pierwszeństwo mają stany alarmowe, następnie równoległe rozważenie czynników somatycznych i psychicznych. Przekazujemy tylko dane niezbędne do opieki. Zmiany leczenia należą do właściwego zespołu.
+
+W przypadku przyjmowania lub niedawnego odstawienia glikokortykosteroidów nie wolno interpretować nowego osłabienia czy zmian samopoczucia jedynie psychologicznie. Wytyczne ESE/Endocrine Society 2024 wskazują ryzyko niewydolności nadnerczy i konieczność pilnej oceny przy niestabilności krążenia, wymiotach czy biegunce w odpowiednim kontekście [3]. Nie ustalaj dawek leku, a przy alarmie kieruj do pomocy medycznej.
+
+## 6. Sześć scenariuszy i odpowiedzi
+
+| Przypadek | Oczekiwany kierunek |
+|---|---|
+| Osoba z nieustalonym lękiem, kołataniami i spadkiem masy ciała. | Ocena medyczna i psychologiczna według potrzeb; rozważenie tarczycy przez lekarza. |
+| Osoba z cukrzycą doświadcza nocnego lęku przed hipoglikemią. | Zbadać problem z zespołem diabetologicznym, uwzględnić distress i bezpieczeństwo. |
+| Wahania nastroju oraz uderzenia gorąca w okresie okołomenopauzalnym. | Ocena całościowa; nie przypisywać wszystkich objawów menopauzie [4]. |
+| Nowe wymioty i omdlenie po niedawnej zmianie glikokortykosteroidów. | Natychmiastowa pomoc przy zagrożeniu; podanie historii leczenia właściwym służbom. |
+| Osoba ma myśli o zrobieniu sobie krzywdy. | Potraktować poważnie; w bezpośrednim zagrożeniu natychmiastowa pomoc 112/999. Nie czekać na wyniki hormonalne. |
+| Wyniki hormonalne bez odchyleń, ale istotne trudności w codzienności. | Nie bagatelizować problemu; dalsza ocena zgodna z objawami i potrzebami osoby. |
+
+## 7. Dokumentacja i ocena
+
+Zapisz identyfikator fikcyjny, czas objawów, wpływ na funkcje, listę źródeł i niewiadomych, przekazane informacje oraz właściwy kolejny krok. Nie wprowadzaj rozpoznania, jeśli nie zostało ustalone. Ocena 0–4 pkt w pięciu kategoriach: precyzja wywiadu, odróżnienie współwystępowania od przyczynowości, poprawność obliczeń, współpraca z zespołem i rozpoznanie alarmu. Próg 16/20, bez błędu krytycznego (zignorowanie alarmu, samodzielna zmiana leczenia lub przypisanie diagnozy na podstawie pojedynczej cechy).
+
+## 8. Bibliografia (Vancouver)
+
+1. NICE. Thyroid disease: assessment and management. NG145. https://www.nice.org.uk/guidance/ng145/chapter/recommendations
+2. American Diabetes Association. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well
+3. European Society of Endocrinology; Endocrine Society. Diagnosis and therapy of glucocorticoid-induced adrenal insufficiency. 2024. https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency
+4. NICE. Menopause: identification and management. NG23. https://www.nice.org.uk/guidance/ng23/chapter/Recommendations
+
+Źródła sprawdzono 24.12.2026. Materiał do recenzji klinicznej oraz próby importu Moodle. Nie wykonano rzeczywistych badań ani leczenia.
