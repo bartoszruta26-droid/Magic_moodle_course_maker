@@ -1,0 +1,69 @@
+# 70.1. Biofeedback i neurofeedback
+
+> Materiał dydaktyczny do recenzji klinicznej. Ćwiczenia wykorzystują wyłącznie sztuczne szeregi liczb i fikcyjne opisy. Nie prowadzą do diagnozowania, modyfikacji terapii, treningu klinicznego EEG ani podłączania osób do urządzeń.
+
+## 1. Cele i przygotowanie
+
+Uczestnik potrafi opisać pętlę sprzężenia zwrotnego, odróżnić pomiar fizjologiczny od interpretacji klinicznej i rozpoznać artefakty. Umie przełożyć obietnicę marketingową na pytanie badawcze, wskazać mierzalny cel funkcjonalny i dokumentować wyniki bez nadinterpretacji. Przygotuj fikcyjne przebiegi liczbowe, wydruki opisów badań kontrolowanych, karty oceny jakości i formularz świadomej zgody w formie dydaktycznej.
+
+## 2. Rozróżnienia
+
+Biofeedback udostępnia informację o wybranym sygnale fizjologicznym, aby wspierać uczenie samoregulacji. Neurofeedback dotyczy sygnałów związanych z aktywnością układu nerwowego, często EEG. Oba pojęcia obejmują różne techniki i cele. Samo wyświetlanie sygnału nie potwierdza skuteczności leczenia, rozpoznania choroby ani nawet przydatności sygnału do określonej decyzji.
+
+| Sygnał | Co odzwierciedla w przybliżeniu | Ryzyko błędnej interpretacji |
+|---|---|---|
+| EMG powierzchniowe | Aktywność elektryczną w obszarze pomiaru | Ruch, zakłócenia, nieporównywalne warunki |
+| Zmienność odstępów między uderzeniami serca | Charakter zmian rytmu | Artefakty, arytmia, oddech i metoda |
+| Przewodnictwo skóry | Zmiany związane m.in. z aktywnością gruczołów potowych | Temperatura, ruch, niewłaściwy kontakt |
+| EEG | Potencjały elektryczne mierzone na powierzchni głowy | Mruganie, aktywność mięśni, zakłócenia; nie jest odczytem myśli |
+
+Użycie sygnału jako informacji zwrotnej nie jest równoznaczne ze stymulacją tkanek. W zastosowaniach medycznych należy zapewnić właściwy sprzęt, kwalifikacje, dokumentację i ochronę danych. Kurs nie nadaje samodzielnych kompetencji diagnostycznych.
+
+## 3. Pracownia I: pętla informacyjna i jakość danych
+
+```mermaid
+flowchart LR
+ A["Sygnał syntetyczny"] --> B["Sprawdzenie jakości"]
+ B --> C["Czytelna informacja"]
+ C --> D["Fikcyjna decyzja uczestnika"]
+ D --> A
+ B --> E["Niewiarygodne dane: nie interpretuj"]
+```
+
+Opis: model ćwiczebny przekazuje dane przez sprawdzenie jakości do informacji, a wadliwe dane kieruje do odrębnej gałęzi. Schemat nie określa protokołu terapeutycznego.
+
+Fikcyjny szereg wartości w jednostkach umownych: 4, 5, 4, 25, 5, 4. Średnia wszystkich sześciu wynosi 47/6 ≈ 7,83. Jeżeli czujnik w makietowym dzienniku zgłasza utratę kontaktu przy wartości 25, oznacz ją jako podejrzaną i nie traktuj automatycznie jako fizjologicznej reakcji. Średnia pozostałych pięciu wynosi 22/5 = 4,4. Zachowaj oryginalny rekord i przyczynę wyłączenia. Nie usuwaj realnych wyników tylko dlatego, że są niekorzystne. Bez niezależnego znacznika różnica nie dowodzi artefaktu.
+
+## 4. Pracownia II: wynik na ekranie a cel życiowy
+
+Fikcyjna osoba z dolegliwościami opisuje 8 dni z bólem głowy w 28 dniach, następnie 6 przy podobnym okresie obserwacji. Bezwzględna zmiana to −2 dni, względna −25%. Nie wiemy, czy zmieniły się leki, sen, obciążenie i spontaniczny przebieg; nie przypisujemy całej różnicy treningowi. Porównuj okresy o podobnej długości i raportuj niekompletność dziennika.
+
+NCCIH wskazuje na możliwą wartość technik biofeedback w niektórych bólach głowy, ale wyniki nie są jednolite. Ocena przydatności musi odnosić się do konkretnego wskazania, wyniku i jakości badania. W przypadku ADHD nie należy przedstawiać neurofeedbacku jako niezależnie potwierdzonego zamiennika leczenia: kontrolowane badania z zaślepieniem i metaanaliza z 2024/2025 r. wskazują na istotne ograniczenia dowodów. Zaplanuj wyszukanie porównania z procedurą kontrolną, ocenę wyników przez osoby nieznające przydziału i ocenę funkcjonowania.
+
+## 5. Pracownia III: komunikacja, odpowiedzialność i prywatność
+
+Utwórz fikcyjną kartę konsultacji: cel i uzasadnienie, źródło dowodów, preferencje osoby, inna dostępna pomoc, możliwe ograniczenia, informacja o sposobie przetwarzania danych, warunki zakończenia. Wytłumacz, że niepowodzenie zmiany sygnału nie jest winą człowieka. Nie odczytuj z EEG emocji ani nie obiecuj zmiany osobowości. Nie zbieraj danych uczestników i nie przesyłaj zapisów fizjologicznych do serwisów zewnętrznych. W przypadku znacznego pogorszenia samopoczucia, objawów neurologicznych o nagłym początku lub zaburzeń świadomości należy uruchomić właściwą medyczną ścieżkę pomocy, nie testować kolejnego treningu.
+
+## 6. Sześć przypadków z rozwiązaniami
+
+| Przypadek fikcyjny | Reakcja |
+|---|---|
+| Wykres wskazuje nagły skok, w dzienniku utrata kontaktu | Oznacz możliwy artefakt, nie rozpoznawaj choroby. |
+| Mniejszy wynik podczas sesji, bez poprawy aktywności życiowej | Oddziel pomiar pośredni od wyniku ważnego dla osoby. |
+| Rodzic chce odstawić leki dziecku z ADHD | Wyjaśnij ograniczenia dowodów, skieruj do prowadzącego lekarza. |
+| Oferta obiecuje rozpoznanie depresji na podstawie EEG | Zweryfikuj dowody i zakres kompetencji, nie obiecuj diagnozy. |
+| Osoba odczuwa przymus śledzenia każdej zmiany sygnału | Wstrzymaj proponowane ćwiczenie, omów potrzebę wsparcia klinicznego. |
+| Nie wiadomo, kto ma dostęp do zapisu | Nie przekazuj danych do czasu wyjaśnienia zasad ochrony informacji. |
+
+## 7. Karta wyników i ocena
+
+Data | sygnał i jednostka | jakość | powód nieinterpretowania | kontekst | cel funkcjonalny | ograniczenie | dalsza konsultacja. Punktacja 12: poprawne rozróżnienia 2, rozpoznanie jakości 2, rachunki 3, ocena dowodów 2, prywatność 1, bezpieczne skierowanie 2. Krytyczny błąd: diagnoza na podstawie pojedynczego wykresu albo obietnica zastąpienia terapii.
+
+## 8. Źródła
+
+1. NCCIH. Headaches: What You Need To Know. [NIH](https://www.nccih.nih.gov/health/headaches-what-you-need-to-know).
+2. NCCIH. ADHD and Complementary Health Approaches: What the Science Says. [NIH](https://www.nccih.nih.gov/health/providers/digest/adhd-and-complementary-health-approaches-science).
+3. Neurofeedback for Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-Analysis. [PubMed PMID 39661381](https://pubmed.ncbi.nlm.nih.gov/39661381/).
+4. Neurofeedback, sham neurofeedback, and cognitive-behavioural group therapy in adults with attention deficit hyperactivity disorder: a triple-blind, randomised, controlled trial. [PubMed PMID 28803030](https://pubmed.ncbi.nlm.nih.gov/28803030/).
+
+Recenzja kliniczna i próbny import Moodle pozostają otwarte.
