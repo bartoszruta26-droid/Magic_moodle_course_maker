@@ -193,7 +193,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 3.13. Obrazy Boga i ich znaczenie wychowawcze
 - Plik: `03_13_obrazy_boga_i_ich_znaczenie_wychowawcze.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (635 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](03_13_obrazy_boga_i_ich_znaczenie_wychowawcze.md)
 
 #### 3.14. Antropomorfizmy, symbole i granice języka teologicznego
 - Plik: `03_14_antropomorfizmy_symbole_i_granice_jezyka_teologicznego.md`
