@@ -153,7 +153,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 3.5. Relacje trynitarne w tradycji łacińskiej i wschodniej
 - Plik: `03_05_relacje_trynitarne_w_tradycji_lacinskiej_i_wschodniej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (1065 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](03_05_relacje_trynitarne_w_tradycji_lacinskiej_i_wschodniej.md)
 
 #### 3.6. Słowo Boże i teologia Logosu
 - Plik: `03_06_slowo_boze_i_teologia_logosu.md`
