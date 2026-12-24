@@ -1,0 +1,104 @@
+# 6.11. Relacja prawa kanonicznego, cywilnego i wewnętrznych norm religijnych
+
+> Materiał praktyczny kursu do recenzji teologicznej i prawnej. Przypadki są fikcyjne. Nie zastępuje pomocy prawnika, kanonisty ani rozstrzygnięcia właściwego organu. Autorskie normy wspólnotowe omawiamy jako propozycje wewnętrzne, nie jako prawo państwowe lub promulgowane prawo Kościoła katolickiego.
+
+## 1. Cele i podstawowe rozróżnienia
+
+Uczestnik potrafi określić, z jakiego porządku wynika dana norma, kto jest jej adresatem, kto posiada kompetencję do rozstrzygnięcia oraz jakie skutki może wywołać określona czynność. W praktyce katechezy najważniejsze jest poszanowanie sumienia, wolności człowieka i granic kompetencji. Nie wystarczy powiedzieć: „tak stanowi prawo”; trzeba ustalić, jakie prawo, w jakiej sprawie, na podstawie którego przepisu i wobec kogo.
+
+| Porządek | Źródło | Przykładowa dziedzina |
+|---|---|---|
+| Kanoniczny Kościoła łacińskiego | Promulgowane prawo kościelne, m.in. CIC | Status kanoniczny, struktury, sakramenty |
+| Państwowy | Konstytucja, ustawy i inne właściwe akty | Umowy, ochrona ludzi, własność, skutki cywilne |
+| Wewnętrzny | Ważnie ustanowiony statut lub regulamin w granicach właściwego porządku | Organizacja spotkań, zadania, procedury grupy |
+| Moralny i duchowy | Nauczanie religijne, refleksja etyczna, sumienie | Motywacja i odpowiedzialność za własny czyn |
+
+Prawo naturalne i prawo moralne nie są po prostu kolejnym regulaminem. Refleksja moralna może ukazywać, dlaczego norma pozytywna jest sprawiedliwa lub budzi wątpliwości. Samo przekonanie o słuszności działania nie wystarcza jednak do uzyskania uprawnień urzędowych czy uchylenia obowiązków prawnych.
+
+Dla katolickich Kościołów wschodnich właściwy jest odrębny zbiór norm kanonicznych (CCEO) i ich własne prawo partykularne. Nie należy stosować CIC automatycznie do każdego Kościoła i każdego obrządku.
+
+## 2. Pracownia A: mapa kompetencji
+
+Konstytucja RP, art. 25, określa zasady stosunków państwa z kościołami i związkami wyznaniowymi, m.in. równouprawnienie, autonomię oraz współdziałanie dla dobra człowieka. Art. 53 chroni wolność sumienia i religii, także przed przymusem religijnym [1]. Konkordat w art. 1 i 5 odnosi te zasady do stosunków Rzeczypospolitej Polskiej i Kościoła katolickiego [2]. Autonomia nie oznacza wyłączenia spod norm chroniących życie, zdrowie i prawa innych osób [3].
+
+Przygotuj kartę fikcyjnego zarządzenia kierownika grupy i trzy kolumny: treść, podstawa, kompetencja. Uczestnicy w parach przyporządkowują każdą propozycję do właściwego porządku.
+
+1. Ustal, kto i w jakim charakterze wypowiada normę. Czy jest to ustawodawca, właściwa władza kościelna, osoba zarządzająca spotkaniem, czy prywatny autor?
+2. Odszukaj podstawę w oficjalnym źródle. Sprawdź datę, wersję, zakres i adresatów.
+3. Wypisz skutek wewnętrzny oraz ewentualny skutek cywilny. Nie zakładaj, że zachodzą automatycznie razem.
+4. Wyznacz osobę lub instytucję właściwą do wyjaśnienia wątpliwości.
+5. Zaznacz pytania wymagające opinii specjalisty przed jakimkolwiek rozstrzygnięciem.
+
+```mermaid
+flowchart TD
+ A["Treść normy i konkretna sytuacja"] --> B["Źródło i zakres obowiązywania"]
+ B --> C["Skutek kanoniczny"]
+ B --> D["Skutek państwowy"]
+ B --> E["Skutek organizacyjny"]
+ C --> F["Właściwy organ i prawa osoby"]
+ D --> F
+ E --> F
+ F --> G["Udokumentowane wyjaśnienie lub konsultacja"]
+```
+
+Opis alternatywny: z jednej sytuacji mogą wynikać różne skutki; każdy należy badać w swoim porządku, z uwzględnieniem właściwości organu i praw osoby.
+
+## 3. Pracownia B: czytanie przepisów bez nadinterpretacji
+
+Kan. 22 CIC dotyczy tych norm prawa państwowego, do których odsyła prawo kościelne, przy spełnieniu warunków określonych w kanonie [4]. Nie jest ogólną zasadą zamiany każdej ustawy państwowej w normę kanoniczną. Kan. 220 CIC chroni dobre imię i prywatność, kan. 221 przewiduje ochronę praw wiernych we właściwym forum, a kan. 223 wskazuje na dobro wspólne, prawa innych i własne obowiązki [5].
+
+Ćwiczenie: rozdaj trzy krótkie streszczenia tych kanonów, a następnie poproś o znalezienie tekstu urzędowego. Każda grupa odpowiada na pytania:
+
+- Czy przepis ustanawia uprawnienie, obowiązek, ograniczenie czy odesłanie?
+- Kogo i jakiej czynności dotyczy?
+- Czy wymaga działania organu właściwego?
+- Czy podana interpretacja wykracza poza treść przepisu?
+
+Przykład błędnej interpretacji: „Wspólnota ma autonomię, zatem może wyłączyć odpowiedzialność prawną organizatora”. Poprawa: autonomia w sprawach religijnych nie znosi obowiązku przestrzegania właściwych przepisów państwowych. Konkretna odpowiedzialność wymaga zbadania czynności i stanu faktycznego.
+
+## 4. Pracownia C: sześć sytuacji praktycznych
+
+| Sytuacja | Rozróżnienie | Oczekiwana decyzja edukacyjna |
+|---|---|---|
+| 1. Regulamin nakazuje udział w modlitwie wszystkim gościom | Organizacja spotkania a wolność sumienia | Zapewnij możliwość nieuczestniczenia; nie wykluczaj ani nie zawstydzaj. |
+| 2. Grupa nadaje wewnętrzny tytuł organizacyjny | Nazwa funkcji a urząd kanoniczny | Opisz funkcję zgodnie z faktycznym statusem; nie przedstawiaj jej jako oficjalnego urzędu Kościoła katolickiego. |
+| 3. Organizator podpisuje umowę w imieniu wspólnoty | Umocowanie cywilne a funkcja duszpasterska | Ustal osobowość prawną, reprezentację i zakres upoważnienia; skieruj do prawnika. |
+| 4. Wierny wskazuje naruszenie dobrej sławy | Prawa w kan. 220–221 i ewentualna ochrona państwowa | Zachowaj poufność, wyjaśnij dostępne drogi bez udzielania wiążącej opinii. |
+| 5. Regulamin zabrania zgłaszania krzywdy organom zewnętrznym | Wewnętrzna procedura a bezpieczeństwo i prawo państwowe | Nie egzekwuj zakazu; priorytetem jest ochrona osoby oraz właściwa pomoc i zgłoszenie. |
+| 6. Zaświadczenie z kursu jest przedstawiane jako nadanie uprawnień kanonicznych | Ukończenie szkolenia a mandat i urząd | Popraw opis dokumentu; upewnij się, że nie sugeruje nieistniejącej kompetencji. |
+
+Zadanie dla każdej trójki: jedna osoba odczytuje sytuację, druga wskazuje porządki i źródła, trzecia sprawdza kompetencję. Wypełnij kartę decyzji. Nie podejmuj rzeczywistych czynności prawnych ani kontaktów z instytucjami podczas symulacji.
+
+## 5. Karta weryfikacji normy
+
+| Pole | Przykład roboczy |
+|---|---|
+| Norma | Regulamin określa godziny spotkania |
+| Autor i podstawa | Organizator; sprawdzić statut |
+| Adresat | Dobrowolni uczestnicy |
+| Granice | Dostępność, bezpieczeństwo, poszanowanie praw |
+| Wątpliwość | Czy zasada dyskryminuje osobę niepełnosprawną? |
+| Osoba właściwa | Organizator, w razie potrzeby specjalista |
+| Status | Propozycja do weryfikacji, nie wiążące orzeczenie |
+
+Rozróżnij zapis faktów od oceny. Jeżeli autor proponuje formułę teologiczną dla wspólnoty, oznacz ją jako pogląd autorski, podaj jej źródło i unikaj przypisywania jej skutku publicznoprawnego lub kanonicznego bez odpowiedniej podstawy.
+
+## 6. Kontrola wiedzy i ocena
+
+1. Czy autonomia oznacza brak odpowiedzialności wobec państwa? **Nie.**
+2. Czy każde prawo cywilne staje się normą CIC? **Nie; kan. 22 dotyczy odpowiednich odesłań.**
+3. Czy wewnętrzna funkcja organizacyjna nadaje urząd kanoniczny? **Nie automatycznie.**
+4. Czy można wymusić udział w praktyce religijnej? **Nie; należy szanować wolność sumienia.**
+5. Czy osoba prowadząca katechezę może rozstrzygać każdą sprawę prawną? **Nie; rozpoznaje granice i właściwą drogę konsultacji.**
+
+Rubryka: źródła 4 pkt, zakres i adresat 4 pkt, rozróżnienie skutków 4 pkt, właściwość organu 4 pkt, ochrona godności 4 pkt. Minimum 16/20 w symulacji, bez błędu krytycznego polegającego na wymuszaniu praktyk religijnych, ukrywaniu krzywdy lub sugerowaniu nieistniejącego urzędu. Zaliczenie nie skutkuje nadaniem kompetencji prawnej ani kanonicznej.
+
+## 7. Źródła
+
+1. Konstytucja Rzeczypospolitej Polskiej z 2 kwietnia 1997 r., art. 25, 53. [Tekst urzędowy](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19970780483/U/D19970483Lj.pdf).
+2. Konkordat między Stolicą Apostolską i Rzecząpospolitą Polską, podpisany 28 lipca 1993 r. Dz.U. 1998 nr 51 poz. 318, art. 1, 5. [Tekst urzędowy](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19980510318/O/D19980318.pdf).
+3. Ustawa z 17 maja 1989 r. o gwarancjach wolności sumienia i wyznania. Tekst jednolity Dz.U. 2023 poz. 265. [Tekst aktu](https://api.sejm.gov.pl/eli/acts/DU/2023/265/text.html).
+4. Codex Iuris Canonici. Liber I, can. 7–22. [Stolica Apostolska](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html).
+5. Codex Iuris Canonici. Liber II, can. 208–223. [Stolica Apostolska](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html).
+
+Źródła sprawdzono 24.12.2026. Następny punkt programu: 6.12. Zasady rozwiązywania konfliktów norm. Przed publikacją wymagane są recenzja merytoryczna i próba importu Moodle.
