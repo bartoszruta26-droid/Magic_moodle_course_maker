@@ -3796,7 +3796,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 68.1. Rozmowa z osobą chorą
 - Plik: `68_01_rozmowa_z_osoba_chora.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, cztery źródła i Mermaid. Recenzja i Moodle otwarte. [Materiał](68_01_rozmowa_z_osoba_chora.md).
 
 #### 68.2. Podstawy komunikacji empatycznej
 - Plik: `68_02_podstawy_komunikacji_empatycznej.md`
