@@ -4333,7 +4333,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 79.9. Odpowiedzialność za szkody
 - Plik: `79_09_odpowiedzialnosc_za_szkody.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, sześć źródeł i Mermaid. Rekonstrukcja do porównania z oryginałem, pełny standard, recenzja i Moodle otwarte. [Materiał](79_09_odpowiedzialnosc_za_szkody.md).
 
 #### 79.10. Rozwiązywanie konfliktów norm
 - Plik: `79_10_rozwiazywanie_konfliktow_norm.md`
