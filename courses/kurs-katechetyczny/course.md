@@ -2905,7 +2905,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 51.11. Tożsamość ministranta słowa i ustanowionego lektora
 - Plik: `51_11_tozsamosc_ministranta_slowa_i_ustanowionego_lektora.md`
-- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+- Status: opracowanie praktyczne (753 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: ministranta słowa – lektora. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](51_11_tozsamosc_ministranta_slowa_i_ustanowionego_lektora.md)
 - Ramy doktrynalne i kanoniczne: KPK kan. 230; OWMR 99, 194–198; Spiritus Domini. Pierwsza Komunia nie ustanawia lektora; odróżnić czasowe powierzenie czytania od ustanowienia do posługi.
 
 
