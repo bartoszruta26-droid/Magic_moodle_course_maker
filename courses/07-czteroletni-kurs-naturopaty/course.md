@@ -110,6 +110,7 @@
 ### Rok II · Semestr IV
 
 - **Moduł 37:** Teoria masażu medycznego – MED.10
+  - [37.1. Teoria masażu medycznego – bezpieczeństwo, planowanie i ocena](37_1_teoria_masazu_medycznego_med10.md) – opracowanie praktyczne do recenzji.
 - **Moduł 38:** Masaż klasyczny i masaż leczniczy
 - **Moduł 39:** Masaż specjalistyczny
 - **Moduł 40:** Drenaż limfatyczny i terapia przeciwobrzękowa
