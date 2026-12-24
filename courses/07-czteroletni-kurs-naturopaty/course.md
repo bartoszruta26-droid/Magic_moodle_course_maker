@@ -198,6 +198,7 @@
 - **Moduł 85:** Medycyna rehabilitacyjna i opieka nad osobami z niepełnosprawnością
   - [85.1. Medycyna rehabilitacyjna i opieka nad osobami z niepełnosprawnością – cele funkcjonalne, dostępność i współpraca](85_1_medycyna_rehabilitacyjna_i_opieka_nad_osobami_z_niepelnosprawnoscia.md) – opracowanie praktyczne do recenzji.
 - **Moduł 86:** Medycyna paliatywna, hospicyjna i opieka długoterminowa
+  - [86.1. Medycyna paliatywna, hospicyjna i opieka długoterminowa – praktyka towarzyszenia i koordynacji](86_1_medycyna_paliatywna_hospicyjna_i_opieka_dlugoterminowa.md) – opracowanie praktyczne do recenzji.
 - **Moduł 87:** Medycyna rodzinna, domowa i środowiskowa
 - **Moduł 88:** Medycyna społeczna, zdrowie publiczne i epidemiologia
 - **Moduł 89:** Medycyna duchowa, antropologia chrześcijańska i duszpasterstwo zdrowia
