@@ -3815,7 +3815,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 67.13. Szafarz sakramentu namaszczenia a nadzwyczajny szafarz Komunii Świętej
 - Plik: `67_13_szafarz_sakramentu_namaszczenia_a_nadzwyczajny_szafarz_komunii_swietej.md`
-- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+- Status: opracowanie praktyczne (753 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](67_13_szafarz_sakramentu_namaszczenia_a_nadzwyczajny_szafarz_komunii_swietej.md)
 - Ramy doktrynalne i kanoniczne: KPK kan. 230 §3, 910, 911, 921–922, 1003 §1. Nie istnieje świecki nadzwyczajny szafarz namaszczenia chorych w prawie katolickim; autorskie ujęcie omawiać odrębnie.
 
 
