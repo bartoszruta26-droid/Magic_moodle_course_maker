@@ -232,6 +232,7 @@
 ### Rok IV · Semestr VIII
 
 - **Moduł 94:** Podstawy stomatologii, profilaktyki i higieny jamy ustnej
+  - [94.1. Podstawy stomatologii, profilaktyki i higieny jamy ustnej – materiał praktyczny](94_1_podstawy_stomatologii_profilaktyki_i_higieny_jamy_ustnej.md) (do recenzji)
 - **Moduł 95:** Podstawy audiologii, protetyki słuchu i medycyny narządów zmysłów
 - **Moduł 96:** Farmacja praktyczna i organizacja zaopatrzenia medycznego
 - **Moduł 97:** Interdyscyplinarne kompetencje zawodów medycznych – integracja kwalifikacji MED
