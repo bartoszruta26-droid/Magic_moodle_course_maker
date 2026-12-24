@@ -108,7 +108,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.10. Teologia systematyczna, moralna, pastoralna i duchowości
 - Plik: `02_10_teologia_systematyczna_moralna_pastoralna_i_duchowosci.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, sześć źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](02_10_teologia_systematyczna_moralna_pastoralna_i_duchowosci.md).
 
 #### 2.11. Pisma Ojców i Doktorów Kościoła
 - Plik: `02_11_pisma_ojcow_i_doktorow_kosciola.md`
