@@ -292,6 +292,7 @@
 - **Moduł 119:** Specjalizacja – naturopatia duchowo-relaksacyjna
   - [119.1. Specjalizacja – naturopatia duchowo-relaksacyjna – materiał praktyczny](119_1_specjalizacja_naturopatia_duchowo_relaksacyjna.md) (do recenzji)
 - **Moduł 120:** Specjalizacja – naturopatia rodzinna, środowiskowa i społeczna
+  - [120.1. Specjalizacja – naturopatia rodzinna, środowiskowa i społeczna – materiał praktyczny](120_1_specjalizacja_naturopatia_rodzinna_srodowiskowa_i_spoleczna.md) (do recenzji)
 
 ## Moduł 1 — szczegółowy spis treści i postęp
 
