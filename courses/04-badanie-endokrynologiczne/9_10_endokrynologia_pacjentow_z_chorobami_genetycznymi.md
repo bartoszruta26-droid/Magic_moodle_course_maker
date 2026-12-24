@@ -1,0 +1,109 @@
+# 9.10. Endokrynologia pacjentów z chorobami genetycznymi
+
+> Materiał praktyczny do recenzji endokrynologa dziecięcego i dorosłych oraz genetyka klinicznego. Wszystkie historie, pomiary i raporty są fikcyjne. Nie wykonujemy badań genetycznych, nie interpretujemy rzeczywistych wariantów ani nie zalecamy leczenia hormonalnego.
+
+## Cele kształcenia
+
+Uczestnik wyjaśnia, dlaczego osoby z określonymi zespołami genetycznymi mogą wymagać nadzoru endokrynologicznego przez całe życie. Odróżnia rozpoznanie genetyczne od aktualnej funkcji narządu, rozumie znaczenie indywidualnego fenotypu oraz charakteru raportu laboratoryjnego. Potrafi odczytać plan opieki, zidentyfikować nieuzgodniony element kontroli, rozpoznać sytuację alarmową i przygotować przekazanie do właściwego zespołu. Materiał szanuje samodzielność, prywatność i różnorodność osób.
+
+## 1. Genotyp, fenotyp i kontekst kliniczny
+
+Rozpoznanie zespołu genetycznego jest ważną informacją o potencjalnych problemach zdrowotnych, ale nie przesądza, jakie powikłania wystąpią u konkretnej osoby. Zmienność fenotypu, wiek, wcześniejsza terapia, choroby współistniejące i środowisko wpływają na sposób organizowania opieki. Nie należy przypisywać wszystkich nowych objawów znanemu zespołowi. Przykładowo zmęczenie osoby z zespołem Downa wymaga oceny różnych przyczyn, nie tylko tarczycy.
+
+| Zespół lub grupa chorób | Obszary ważne dla nadzoru specjalistycznego | Granica wnioskowania |
+|---|---|---|
+| Downa | Tarczyca, wzrastanie, gospodarka metaboliczna, dojrzewanie w kontekście wielochorobowości [1] | Nie rozpoznawać niedoczynności na podstawie samego zespołu |
+| Turnera | Wzrastanie, funkcja jajników, dojrzewanie, kości, tarczyca; szczególna opieka sercowo-naczyniowa [2] | Nie zakładać identycznej funkcji jajników u każdej osoby |
+| Klinefeltera | Funkcja jąder, dojrzewanie, płodność, zdrowie metaboliczne i kostne [3] | Nie wnioskować o płodności lub funkcji hormonalnej na podstawie wyglądu |
+| Pradera–Williego | Wzrastanie, oś podwzgórzowo-przysadkowa, regulacja apetytu, masa i powikłania oddechowe [4] | Nie sprowadzać zaburzeń apetytu do winy osoby lub opiekuna |
+| Noonan | Wzrastanie, dojrzewanie, współistniejące wady serca i inne cechy zespołowe [5] | Nie kwalifikować do leczenia wzrostu wyłącznie na podstawie wzrostu |
+| Wrodzone defekty syntezy hormonów, CAH | Odpowiednie osie hormonalne, kontrola kliniczna i bezpieczeństwo leczenia [6–7] | Nie przypisywać każdemu wariantowi genetycznemu tego samego deficytu |
+| MEN i inne predyspozycje dziedziczne | Rodzaj zespołu, narządy objęte ryzykiem, rodzinny plan nadzoru [8–9] | Genetyczne ryzyko nie jest dowodem obecności nowotworu |
+
+## 2. Pracownia A – odczyt indywidualnego planu nadzoru
+
+Przygotuj fikcyjne karty osób z rozpoznaniem zespołu Downa, Turnera i Noonan. Na każdej umieść daty poprzednich wizyt, informacje o wzrastaniu i listę zadań zdrowotnych zatwierdzonych przez fikcyjny zespół. Uczestnik nie przeprowadza badania fizykalnego, nie ocenia stopnia dojrzewania na osobach ani nie zleca testów.
+
+1. Ustal, czy rozpoznanie jest potwierdzone w dokumentacji, czy dopiero podejrzewane. Nie wpisuj niepotwierdzonych rozpoznań jako faktów.
+2. Odczytaj wiek, trajektorię wzrastania, zgłaszane objawy oraz plan kontroli z uwzględnieniem właściwej populacji odniesienia. 
+3. Oddziel plan genetyczny od planu monitorowania funkcji hormonalnej. Wykryty wariant nie jest miarą stężenia hormonu.
+4. Zidentyfikuj datę i warunki pobrania każdego wyniku, jednostkę i zakres referencyjny. Zapisuj „brak wyniku” zamiast domyślnie „prawidłowy”.
+5. Sprawdź, kto odpowiada za nadzór serca, rozwój, żywienie, kości i zdrowie psychiczne. Nie zawężaj opieki do jednej specjalności.
+6. Przygotuj pytania do zespołu i potwierdź termin kontroli. Jeśli występuje istotne nowe pogorszenie, reaguj zgodnie z pilnością, nie tylko według terminarza.
+
+Raport AAP dotyczący dzieci i młodzieży z zespołem Downa zawiera zalecenia monitorowania funkcji tarczycy, w tym pomiar TSH według harmonogramu zależnego od wieku i sytuacji [1]. Wytyczne dotyczące zespołu Turnera z 2024 r. obejmują wzrastanie, dojrzewanie, płodność, ryzyko sercowo-naczyniowe, współchorobowość i przejście do opieki dla dorosłych [2]. Nie przenosimy harmonogramu opracowanego dla jednego zespołu na inny.
+
+**Rachunek na fikcyjnych danych:** w karcie zapisano wzrost 136 cm oraz po pięciu miesiącach 138 cm. Różnica wynosi 2 cm; prosta ekstrapolacja roczna = 2 × 12/5 = 4,8 cm/rok. Jest to przybliżenie rachunkowe, nie rzeczywista obserwacja roczna. Interpretacja wymaga porównywalnych pomiarów, wieku, fazy rozwoju i odpowiednich norm.
+
+## 3. Złożone potrzeby PWS i zespołu Klinefeltera
+
+W PWS opisuje się m.in. trudności żywieniowe w niemowlęctwie, a w późniejszym wieku zaburzenia regulacji apetytu, ryzyko przyrostu masy i inne problemy endokrynologiczne; znaczenie mają także oddychanie podczas snu, rozwój psychospołeczny i wsparcie opiekunów [4]. Plan powinien łączyć różne dziedziny opieki. Nie oceniamy osoby na podstawie masy ciała ani nie narzucamy restrykcyjnej diety w ramach ćwiczenia.
+
+Zespół Klinefeltera może wiązać się z nieprawidłową funkcją gonad i różnymi potrzebami dotyczącymi dojrzewania, płodności, kości oraz metabolizmu [3]. O kwestiach reprodukcyjnych rozmawiamy w warunkach prywatności i według preferencji osoby. Nie przesądzamy zdolności rozrodczej ani nie zalecamy testosteronu. Wytyczne Endo-ERN dotyczące wrodzonych zaburzeń funkcji przysadkowej i gonadalnej wskazują na potrzebę odpowiednio prowadzonej oceny dojrzewania i przejścia do opieki dorosłych [7].
+
+## 4. Wrodzone zaburzenia syntezy hormonów i wrodzony przerost nadnerczy
+
+Wrodzone uwarunkowania zaburzeń hormonalnych mogą obejmować defekt enzymu syntezy, zaburzenie sekrecji, rozwoju gruczołu lub działania receptora. Wrodzony przerost nadnerczy (CAH) jest grupą chorób, a najczęstszą postacią jest niedobór 21-hydroksylazy. Zależnie od postaci mogą występować zaburzenia wydzielania kortyzolu, mineralokortykoidów i androgenów. Wytyczne Endocrine Society opisują rozpoznawanie, monitorowanie i długoterminową opiekę [6]. 
+
+W pracowni odczytujemy informację o rozpoznanym CAH i obecności planu awaryjnego. Nie wykonujemy prób stymulacyjnych ani nie obliczamy dawek leków. Jeżeli osoba z rozpoznaną niewydolnością nadnerczy ma uporczywe wymioty, nasilone osłabienie, zaburzenie świadomości lub objawy ciężkiego pogorszenia, istnieje ryzyko stanu zagrożenia życia. Należy uruchomić pilną pomoc i przekazać informację o rozpoznaniu oraz indywidualnym planie ratunkowym. Uprawnione działania ratunkowe wykonuje się zgodnie z istniejącym planem, kompetencją i instrukcjami dyspozytora. Nie wolno odkładać wezwania pomocy dla dodatkowego pomiaru.
+
+## 5. MEN, genetyka kliniczna i badania rodzinne
+
+MEN1 i MEN2 to różne zespoły dziedzicznej predyspozycji do określonych nowotworów i zmian endokrynnych. W MEN1 istotne są m.in. przytarczyce, przysadka oraz nowotwory neuroendokrynne układu trzustkowo-dwunastniczego. MEN2 obejmuje ryzyko raka rdzeniastego tarczycy i w zależności od postaci inne powikłania, związane z wariantami RET. AACE w konsensusie 2025 opisuje wielospecjalistyczny nadzór MEN1 [8], a ATA omawia dziedziczny i sporadyczny rak rdzeniasty tarczycy [9]. Inne dziedziczne zespoły wymagają własnych protokołów. Nie stosujemy jednego panelu badań do wszystkich pacjentów.
+
+Przed interpretacją wyniku genetycznego trzeba rozróżnić metodę, badany materiał, zakres testu, wersję raportu, kliniczne znaczenie klasyfikacji i ograniczenia metody. ACMG/AMP zaleca, aby wariant o nieustalonym znaczeniu (VUS) nie stanowił podstawy decyzji klinicznej [10]. Nie jest on ani potwierdzonym rozpoznaniem, ani dowodem braku choroby. Badania rodzinne i ich zakres uzgadnia genetyk kliniczny z zainteresowanymi osobami. Wynik jednej osoby nie jest zgodą na udostępnienie jej danych krewnym lub wykonywanie badań u kolejnych osób.
+
+## 6. Pracownia B – przejście do opieki dorosłych
+
+| Pole karty przejściowej | Przykładowy fikcyjny zapis |
+|---|---|
+| Rozpoznanie i źródło | Zespół potwierdzony w raporcie genetycznym |
+| Aktualne leczenie | Lista z dokumentacji, bez modyfikacji |
+| Wyniki i monitorowanie | Data, jednostka, cel kontroli, kolejny termin |
+| Sytuacje alarmowe | Rozpoznane ryzyka, indywidualna instrukcja zespołu |
+| Właściwy specjalista | Endokrynolog, genetyk, inne specjalności wg planu |
+| Preferencje | Dostępna forma informacji i wsparcie decyzyjne |
+| Potwierdzenie | Odbiorca przyjął odpowiedzialność albo status oczekujący |
+
+Jeśli na fikcyjnej karcie potwierdzono sześć z ośmiu elementów, kompletność = 6/8 × 100% = 75%. Pozostałe elementy oznacz jako otwarte. To wskaźnik kompletności dokumentacji, nie ocena skuteczności opieki.
+
+## 7. Pracownia C – sześć scenariuszy
+
+| Przypadek | Oczekiwane postępowanie |
+|---|---|
+| A. Osoba z zespołem Downa ma nowe spowolnienie i zmęczenie | Przekazać do oceny różnych przyczyn, sprawdzić aktualność nadzoru tarczycy. |
+| B. Nastolatka z zespołem Turnera przechodzi do opieki dorosłych | Uzgodnić odpowiedzialność za kontrolę endokrynną, sercowo-naczyniową i kwestie reprodukcyjne. |
+| C. Pacjent z zespołem Klinefeltera obawia się o płodność | Zaproponować poufną konsultację specjalistyczną; nie przesądzać wyniku. |
+| D. Opiekun interpretuje hiperfagię w PWS jako nieposłuszeństwo | Wyjaśnić złożone uwarunkowania, zorganizować wsparcie zespołu bez stygmatyzacji. |
+| E. Osoba z rozpoznanym CAH i niewydolnością ma uporczywe wymioty, pogarsza się świadomość | Natychmiast uruchomić pomoc, przekazać rozpoznanie i plan awaryjny. |
+| F. Krewny chorego na MEN przedstawia niejednoznaczny wynik VUS | Skierować do poradnictwa genetycznego; nie ustalać nadzoru ani zabiegów wyłącznie na tej podstawie. |
+
+```mermaid
+flowchart TD
+ A[Rozpoznanie lub podejrzenie choroby genetycznej] --> B[Odczyt raportu i planu opieki]
+ B --> C{Nowe objawy alarmowe?}
+ C -->|Tak| D[Pilna pomoc i przekazanie danych]
+ C -->|Nie| E[Ocena funkcji i ryzyka przez zespół]
+ E --> F[Opieka indywidualna i plan przejścia]
+```
+
+Opis: nadzór opiera się na aktualnych danych i potrzebach, a nie na samym rozpoznaniu genetycznym.
+
+## Zaliczenie
+
+Uczestnik oddaje kartę nadzoru, dwa rachunki, opis sześciu scenariuszy i plan przekazania do opieki dorosłych. Kryteria (każde 0–4): rozróżnienie genotypu i fenotypu, jakość danych, bezpieczeństwo, komunikacja i ciągłość opieki. Próg 16/20, obowiązkowo rozpoznanie alarmu E i brak samodzielnego zmieniania terapii.
+
+## Piśmiennictwo
+
+1. American Academy of Pediatrics. Health Supervision for Children and Adolescents With Down Syndrome. Pediatrics. 2022;149(5):e2022057010. https://publications.aap.org/pediatrics/article/149/5/e2022057010/186778/Health-Supervision-for-Children-and-Adolescents
+2. Gravholt CH, et al. Clinical practice guidelines for the care of girls and women with Turner syndrome. Eur J Endocrinol. 2024. https://pubmed.ncbi.nlm.nih.gov/38748847/
+3. European Academy of Andrology. Guidelines on Klinefelter Syndrome, endorsed by ESE. 2020. https://pubmed.ncbi.nlm.nih.gov/32959490/
+4. Prader-Willi syndrome: guidance for children and transition into adulthood. 2024. https://pubmed.ncbi.nlm.nih.gov/38838713/
+5. Romano AA, et al. Noonan syndrome: clinical features, diagnosis, and management guidelines. Pediatrics. 2010;126(4):746–759. https://pubmed.ncbi.nlm.nih.gov/20876176/
+6. Endocrine Society. Congenital Adrenal Hyperplasia Guideline Resources. 2018. https://www.endocrine.org/clinical-practice-guidelines/congenital-adrenal-hyperplasia-guideline-resources
+7. Endo-ERN. Pubertal induction and transition to adult sex hormone replacement in patients with congenital pituitary or gonadal reproductive hormone deficiency. 2022. https://pubmed.ncbi.nlm.nih.gov/35353710/
+8. AACE Consensus Statement on Management of Multiple Endocrine Neoplasia Type 1. 2025. https://pubmed.ncbi.nlm.nih.gov/40232217/
+9. American Thyroid Association. Revised guidelines for management of medullary thyroid carcinoma. 2015. https://pubmed.ncbi.nlm.nih.gov/25810047/
+10. Richards S, et al. Standards and guidelines for interpretation of sequence variants: ACMG/AMP joint consensus recommendation. Genet Med. 2015. https://pubmed.ncbi.nlm.nih.gov/25741868/
+
+**Status:** materiał do niezależnej recenzji endokrynologicznej i genetycznej oraz testu importu Moodle.
