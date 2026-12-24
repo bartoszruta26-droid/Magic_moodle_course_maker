@@ -215,6 +215,7 @@
 - **Moduł 104:** Metodologia badań naukowych i medycyna oparta na dowodach
   - [104.1. Metodologia badań naukowych i medycyna oparta na dowodach – od pytania do odpowiedzialnej decyzji](104_1_metodologia_badan_naukowych_i_medycyna_oparta_na_dowodach.md) – opracowanie praktyczne do recenzji.
 - **Moduł 105:** Prawo medyczne i organizacja ochrony zdrowia
+  - [105.1. Prawo medyczne i organizacja ochrony zdrowia – odpowiedzialne postępowanie](105_1_prawo_medyczne_i_organizacja_ochrony_zdrowia.md) – opracowanie praktyczne do recenzji.
 - **Moduł 106:** Organizacja gabinetu naturopaty i działalności społecznie użytecznej
 - **Moduł 107:** Pedagogika medyczna i edukacja zdrowotna
 - **Moduł 108:** Praktyki zawodowe i kliniczne
