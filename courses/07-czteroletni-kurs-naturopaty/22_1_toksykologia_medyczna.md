@@ -1,0 +1,99 @@
+# 22.1. Toksykologia medyczna – rozpoznawanie podejrzenia zatrucia i zapobieganie ekspozycjom
+
+> Czteroletni kurs naturopaty. Szkic praktyczny do recenzji toksykologa klinicznego. Wszystkie scenariusze są fikcyjne; używa się kart, makiet i neutralnych symboli. Nie wykorzystujemy substancji niebezpiecznych, nie przeprowadzamy prób ekspozycji ani nie przygotowujemy odtrutek. 
+
+## Cele kształcenia
+
+Uczestnik odróżnia zagrożenie właściwe substancji od ryzyka wynikającego z warunków narażenia, identyfikuje możliwe drogi kontaktu i umie przekazać informacje potrzebne zespołowi medycznemu. Potrafi zapobiegać przypadkowym zatruciom, rozpoznać konieczność natychmiastowej pomocy i powstrzymać się od niesprawdzonych „metod odtruwania”. Nie uznaje braku objawów za dowód bezpieczeństwa.
+
+## 1. Pojęcia istotne dla bezpiecznej praktyki
+
+Toksykologia medyczna bada niekorzystne skutki ekspozycji na substancje i pomaga ustalać postępowanie kliniczne. Ocena ryzyka uwzględnia charakter produktu, drogę narażenia, czas, okoliczności, cechy osoby i inne przyjmowane preparaty. Działanie toksyczne może być miejscowe lub ogólnoustrojowe, ostre lub rozwijające się stopniowo. Podobieństwo objawów różnych zatruć ogranicza możliwość rozpoznawania ich na podstawie samopoczucia i wyglądu osoby.
+
+Nie istnieje uniwersalne domowe postępowanie, które neutralizowałoby każdą substancję. Nie wykonujemy obliczeń toksycznych lub śmiertelnych dawek, ani nie próbujemy określać „bezpieczności” ekspozycji bez właściwej konsultacji. Podejrzenie zatrucia jest sytuacją wymagającą szybkiej pomocy. WHO podkreśla rolę wyspecjalizowanych ośrodków informacji toksykologicznej w doradztwie dotyczącym rozpoznawania, leczenia i profilaktyki [1].
+
+| Pojęcie | Znaczenie edukacyjne | Błąd |
+|---|---|---|
+| Zagrożenie | Właściwości mogące powodować szkodę | „Naturalne produkty są zawsze bezpieczne” |
+| Droga narażenia | Kontakt z układem oddechowym, przewodem pokarmowym, skórą lub oczami | „Brak połknięcia wyklucza zatrucie” |
+| Czas zdarzenia | Informacja potrzebna do oceny pilności | Oczekiwanie na objawy w razie podejrzenia |
+| Produkt złożony | Więcej niż jedna substancja; identyfikacja z opakowania | Ustalanie składu na podstawie koloru lub zapachu |
+| Objawy | Opis rzeczywistego stanu, nie rozpoznanie etiologiczne | „Jeden objaw wskazuje dokładnie tę substancję” |
+| Ośrodek toksykologiczny | Specjalistyczna konsultacja według procedury | Zastępowanie służb ratunkowych zwykłą infolinią |
+
+## 2. Pracownia A – audyt zapobiegania przypadkowemu zatruciu
+
+Grupa otrzymuje makietę domu z symbolami leków, środków czystości i produktów spożywczych. Każda etykieta jest fikcyjna. Zadanie polega na wykryciu błędów przechowywania, nie na poznawaniu niebezpiecznych kombinacji chemicznych.
+
+1. Sprawdź, czy preparaty znajdują się w oryginalnych, opisanych opakowaniach. Wskaż nieoznaczone pojemniki jako problem bezpieczeństwa; nie otwieraj ich ani nie próbuj identyfikować zapachem.
+2. Oddziel środki gospodarcze od żywności i produktów przeznaczonych do spożycia. Wprowadź zabezpieczenia przed dostępem dzieci oraz osób, które mogą mieć problem z rozróżnieniem produktów.
+3. Zaplanuj, kto będzie odpowiedzialny za kontrolę opakowań, dat i instrukcji oraz za przekazanie niepotrzebnych preparatów do właściwego punktu.
+4. Odczytaj symboliczne etykiety i karty instrukcji. W razie braku danych nie dopuszczaj produktu do użycia do czasu identyfikacji przez odpowiednią osobę.
+5. Ustal sposób przekazania zasad domownikom i gościom. Nie przechowuj preparatów w pojemnikach po napojach lub żywności.
+
+Portal pacjent.gov.pl wskazuje m.in. na zabezpieczanie leków i chemikaliów przed dostępem dzieci oraz korzystanie z oryginalnych opakowań [2]. Audyt nie stanowi urzędowej certyfikacji bezpieczeństwa pomieszczenia.
+
+| Pozycja kontrolna | Fikcyjny stan | Działanie |
+|---|---|---|
+| Opakowania | Jedno bez oznakowania | Wstrzymać użycie, wyjaśnić z osobą odpowiedzialną |
+| Dostęp dzieci | Szafka łatwo dostępna | Zabezpieczyć dostęp zgodnie z potrzebami domu |
+| Instrukcja produktu | Brak | Nie używać do czasu uzyskania właściwych zaleceń |
+| Informacja alarmowa | Brak widocznego numeru | Umieścić 112/999 i aktualną procedurę |
+| Leki wielu osób | Pudełka pomieszane | Uprawniony opiekun porządkuje opakowania i listy |
+
+Jeśli w symulacji 8 spośród 10 pozycji ma potwierdzone oznakowanie, kompletność wynosi 80%. Nie jest to wskaźnik aktualnego ryzyka zatrucia ani uzasadnienie dopuszczenia dwóch pozostałych produktów.
+
+## 3. Pracownia B – rozpoznanie zagrożenia i przekazywanie danych
+
+Podejrzenie kontaktu z niebezpieczną substancją wymaga szybkiego działania. Najpierw zadbaj o bezpieczeństwo własne i otoczenia. Nie wchodź do pomieszczenia, w którym może występować niebezpieczna atmosfera, ani nie podejmuj prób neutralizacji. Wezwij pomoc pod numerem 112 lub 999 i realizuj polecenia dyspozytora. Nie czekaj na objawy [2]. Przy utracie świadomości, ciężkiej duszności, drgawkach lub innym ciężkim pogorszeniu szczególnie ważna jest natychmiastowa interwencja. Pierwszą pomoc wykonuj zgodnie z aktualnym szkoleniem i wskazówkami dyspozytora [3].
+
+Nie wywołuj wymiotów, nie podawaj samodzielnie węgla aktywowanego, leków, preparatów „oczyszczających”, neutralizatorów ani innych środków bez odpowiedniej instrukcji medycznej. Nie wykonuj płukania żołądka. W razie kontaktu miejscowego postępuj zgodnie z instrukcjami służb dla danego zdarzenia. Przekazuj posiadane informacje, nie przedkładając zbierania danych nad bezpieczeństwo.
+
+| Informacja | Przykład fikcyjny |
+|---|---|
+| Lokalizacja | Adres ćwiczebny X, miejsce bezpieczne do kontaktu |
+| Osoba | Dorosły, objawy z opisu |
+| Produkt | Nazwa nieznana, etykieta dostępna jedynie na karcie |
+| Okoliczności | Zgłoszono możliwe przypadkowe narażenie |
+| Stan | Stan świadomości i oddychania według opisu |
+| Działanie | Pomoc wezwana w symulacji, bez samodzielnego leczenia |
+
+Zachowaj dostępne opakowanie lub zdjęcie, tylko jeśli jest to bezpieczne; nie dotykaj nieznanej substancji specjalnie dla identyfikacji. Jeżeli informacji brakuje, powiedz o tym. Nie wymyślaj rodzaju substancji, ilości ani sposobu narażenia.
+
+## 4. Pracownia C – sześć przypadków
+
+| Fikcyjna sytuacja | Właściwe działanie |
+|---|---|
+| A. Dziecko znalazło nieoznaczony preparat, nie wiadomo czy miało z nim kontakt | Pilny kontakt z pomocą ratunkową, nie czekać na dolegliwości i nie podawać domowych środków. |
+| B. Osoba ma nowe objawy po nieznanym produkcie | Wezwać odpowiednią pomoc, przekazać dostępne oznakowanie i okoliczności; nie ustalać dawki bezpiecznej. |
+| C. Podejrzenie niebezpieczeństwa w pomieszczeniu | Nie wchodzić, zabezpieczyć się i wezwać służby; bez samodzielnego ratowania w niebezpiecznej atmosferze. |
+| D. Po podejrzanej ekspozycji występują zaburzenia świadomości | Natychmiastowa pomoc, realizacja poleceń dyspozytora, nie podawać niczego doustnie. |
+| E. Osoba chce „odtruć się” preparatem z reklamy po możliwym kontakcie z nieznaną substancją | Nie podejmować domowych prób, uzyskać właściwą ocenę medyczną. |
+| F. Zgłoszenie możliwego zatrucia produktem biobójczym | Najpierw pomoc i bezpieczeństwo, następnie właściwy personel rozważa obowiązki dokumentacyjne. |
+
+URPL publikuje listę ośrodków informacji toksykologicznej [4]. Zatrucia produktami biobójczymi obejmują w Polsce szczególne zasady zgłaszania przez określone osoby zawodowo uprawnione [5]. Uczestnik nie występuje w roli obowiązanego zgłaszającego bez podstawy; uczy się jedynie rozpoznawać właściwy kanał i znaczenie dokumentacji.
+
+```mermaid
+flowchart TD
+ A[Podejrzenie zatrucia] --> B[Bezpieczeństwo osoby i ratującego]
+ B --> C[Wezwanie pomocy i polecenia dyspozytora]
+ C --> D[Przekazanie dostępnych danych bez opóźnień]
+ D --> E[Ocena przez kompetentny zespół]
+ E --> F[Dokumentacja i profilaktyka powtórzenia]
+```
+
+Opis: każda próba wyjaśnienia przyczyny następuje bez narażania ratującego i bez opóźniania wezwania pomocy. Model nie przedstawia leczenia toksykologicznego.
+
+## Zaliczenie
+
+Oddaj kartę audytu prewencji i symulowany raport przekazania. Oceń pięć obszarów (0–4): identyfikacja zagrożenia, profilaktyka, prawidłowe wezwanie pomocy, dokładność informacji oraz granice kompetencji. Próg 16/20; czekanie na ciężkie objawy przy podejrzeniu zatrucia, wejście w niebezpieczne środowisko lub próba domowego odtruwania wymagają powtórzenia ćwiczenia. Nie kontaktujemy się z prawdziwymi numerami alarmowymi podczas odgrywania scenariuszy.
+
+## Piśmiennictwo
+
+1. World Health Organization. Guidelines for establishing a poison centre [Internet]. 2020 [cyt. 24.12.2026]. https://www.who.int/publications/i/item/9789240009523
+2. Pacjent.gov.pl. Co robić w przypadku zatrucia? [Internet]. [cyt. 24.12.2026]. https://pacjent.gov.pl/aktualnosc/co-robic-w-przypadku-zatrucia
+3. European Resuscitation Council. Guidelines 2025, First Aid [Internet]. [cyt. 24.12.2026]. https://www.erc.edu/science-research/guidelines/guidelines-2025
+4. Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych. Adresy ośrodków informacji toksykologicznej [Internet]. [cyt. 24.12.2026]. https://www.gov.pl/web/urpl/adresy-osrodkow-informacji-toksykologicznej
+5. Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych. Zgłaszanie zatrucia produktem biobójczym [Internet]. [cyt. 24.12.2026]. https://www.gov.pl/web/urpl/zglos-zatrucie-produktem-biobojczym
+
+**Status:** opracowanie szkoleniowe do niezależnej recenzji toksykologicznej i testu importu Moodle.
