@@ -4447,7 +4447,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 81.1. Stworzenie człowieka i wspólnota małżeńska
 - Plik: `81_01_stworzenie_czlowieka_i_wspolnota_malzenska.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (694 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](81_01_stworzenie_czlowieka_i_wspolnota_malzenska.md)
 
 #### 81.2. Małżeństwo patriarchów
 - Plik: `81_02_malzenstwo_patriarchow.md`
