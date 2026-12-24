@@ -935,7 +935,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 16.4. Rada
 - Plik: `16_04_rada.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, sześć źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](16_04_rada.md).
 
 #### 16.5. Męstwo
 - Plik: `16_05_mestwo.md`
