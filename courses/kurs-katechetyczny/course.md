@@ -1948,7 +1948,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 35.5. Zesłanie Ducha Świętego w Pięćdziesiątnicę
 - Plik: `35_05_zeslanie_ducha_swietego_w_piecdziesiatnice.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, pięć źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](35_05_zeslanie_ducha_swietego_w_piecdziesiatnice.md).
 
 #### 35.6. Duch Święty w Dziejach Apostolskich
 - Plik: `35_06_duch_swiety_w_dziejach_apostolskich.md`
