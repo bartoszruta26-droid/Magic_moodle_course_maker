@@ -4401,7 +4401,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 80.8. Organizacja pomocy społecznej
 - Plik: `80_08_organizacja_pomocy_spolecznej.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (915 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](80_08_organizacja_pomocy_spolecznej.md)
 
 #### 80.9. Analiza przypadków etycznych
 - Plik: `80_09_analiza_przypadkow_etycznych.md`
