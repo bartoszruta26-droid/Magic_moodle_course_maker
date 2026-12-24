@@ -344,8 +344,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji
 
 #### 6.7. Sumienie jako sąd rozumu praktycznego
-- Plik: `06_07_sumienie_jako_sad_rozumu_praktycznego.md`
-- Status: do opracowania
+- Plik: [06_07_sumienie_jako_sad_rozumu_praktycznego.md](06_07_sumienie_jako_sad_rozumu_praktycznego.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 6.8. Godność człowieka jako fundament praw
 - Plik: `06_08_godnosc_czlowieka_jako_fundament_praw.md`
