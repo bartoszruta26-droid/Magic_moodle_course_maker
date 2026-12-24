@@ -120,7 +120,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.13. Wewnętrzne kodeksy i tradycje poszczególnych wspólnot chrześcijańskich
 - Plik: `02_13_wewnetrzne_kodeksy_i_tradycje_poszczegolnych_wspolnot_chrzescijanskich.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, siedem źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](02_13_wewnetrzne_kodeksy_i_tradycje_poszczegolnych_wspolnot_chrzescijanskich.md).
 
 #### 2.14. Kodeks Kościoła Domowego i Królestwa Niebieskiego jako przedmiot analizy porównawczej
 - Plik: `02_14_kodeks_kosciola_domowego_i_krolestwa_niebieskiego_jako_przedmiot_analizy_porownawczej.md`
