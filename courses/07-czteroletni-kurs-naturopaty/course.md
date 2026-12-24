@@ -194,6 +194,7 @@
 - **Moduł 101:** Integracyjne programy profilaktyczne i prehabilitacyjne
   - [101.1. Integracyjne programy profilaktyczne i prehabilitacyjne – projektowanie, dostępność i pomiar efektów](101_1_integracyjne_programy_profilaktyczne_i_prehabilitacyjne.md) – opracowanie praktyczne do recenzji.
 - **Moduł 102:** Technologie cyfrowe i sztuczna inteligencja w naturopatii
+  - [102.1. Technologie cyfrowe i sztuczna inteligencja w naturopatii – weryfikacja treści, danych i bezpieczeństwa](102_1_technologie_cyfrowe_i_sztuczna_inteligencja_w_naturopatii.md) – opracowanie praktyczne do recenzji.
 - **Moduł 103:** Aparatura medyczna i organizacja pracowni terapeutycznych
 - **Moduł 104:** Metodologia badań naukowych i medycyna oparta na dowodach
 - **Moduł 105:** Prawo medyczne i organizacja ochrony zdrowia
