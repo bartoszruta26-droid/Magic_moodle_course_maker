@@ -1,0 +1,71 @@
+# 6.10. Prawa i obowiązki jako elementy wzajemnej odpowiedzialności
+
+> Opracowanie praktyczne do recenzji merytorycznej i prawnej. Przykłady są fikcyjne; materiał nie rozstrzyga indywidualnych spraw ani nie ustanawia uprawnień władczych dla wspólnoty.
+
+## 1. Cele i zasada wzajemności
+
+Odpowiedzialność społeczna wymaga zarówno uznawania praw osób, jak i wykonywania własnych obowiązków. Nie można jednak traktować godności jako nagrody za posłuszeństwo, członkostwo w grupie czy spełnienie oczekiwań. Dignitas jest przymiotem osoby, a nie przywilejem przyznawanym przez organizatora. Katolicka nauka o dobru wspólnym łączy rozwój społeczności z ochroną osoby oraz warunkami jej rozwoju (KKK 1905–1912); uczestnictwo w życiu społecznym odbywa się odpowiednio do możliwości i odpowiedzialności człowieka (KKK 1913–1917) [1,2].
+
+Po zajęciach uczestnik potrafi rozpoznać uprawnionego i zobowiązanego, wskazać podstawę normy, odróżnić zobowiązanie moralne od obowiązku prawnego, przewidzieć skutki nieproporcjonalnej reakcji i zaproponować drogę naprawy. Przygotowanie: wydruki wybranych przepisów Konstytucji RP, Kodeksu Prawa Kanonicznego (CIC) oraz fikcyjnego regulaminu wspólnoty. Nie zbieramy rzeczywistych skarg, dokumentacji rodzinnej, danych zdrowotnych ani materiałów z prywatnych rozmów.
+
+## 2. Pracownia A: macierz praw i odpowiedzialności
+
+Wspólnota może ustanawiać zasady organizacyjne w granicach właściwego prawa i swoich kompetencji. Nie jest ustawodawcą państwowym. W Kościele katolickim prawa i obowiązki wiernych określa między innymi CIC, kan. 208–223; regulacje dotyczące Kościoła łacińskiego nie są identyczne z prawem cywilnym ani z prawem wszystkich innych wspólnot religijnych [3]. W państwie polskim Konstytucja chroni godność, wolność, równość i wolność sumienia oraz religii (art. 30–32, 53), wskazuje obowiązek troski obywateli o dobro wspólne i powszechny obowiązek przestrzegania prawa (art. 82–83) [4].
+
+| Sytuacja | Uprawniony | Odpowiedzialność innych | Ograniczenie |
+|---|---|---|---|
+| Udział w spotkaniu religijnym | Osoba zaproszona | Umożliwić dobrowolny udział i odmowę | Nie przymuszać do praktyk i deklaracji |
+| Ochrona dobrego imienia i prywatności | Uczestnik, wierny | Nie ujawniać bezpodstawnie informacji, sprostować krzywdzący błąd | Chronić osobę z poszanowaniem właściwego prawa |
+| Wyrażenie potrzeb i opinii we wspólnocie katolickiej | Wierny (m.in. kan. 212) | Wysłuchać, rozpatrzyć właściwym trybem | Uwzględnić kompetencje, dobro wspólne i godność innych |
+| Naprawienie szkody | Osoba pokrzywdzona | Przyjąć odpowiedzialność, ustalić sposób naprawy zgodnie z prawem | Nie wymierzać samozwańczych sankcji |
+| Współpraca przy zadaniach | Osoby uzgodniwszy konkretną rolę | Terminowa realizacja lub uprzedzenie o trudności | Dobrowolność, dostępność i bezpieczeństwo |
+
+Ćwiczenie: przyporządkuj do każdej sytuacji normę nadrzędną, możliwą regułę organizacyjną i czynność praktyczną. Przykład: wspólnota może poprosić wolontariusza o wcześniejsze zgłoszenie nieobecności, ale taki zwyczaj nie daje jej prawa do ujawniania jego choroby. Rozróżnij, czy wniosek wynika ze źródła prawnego, zasad moralnych czy ustalonego harmonogramu.
+
+## 3. Pracownia B: projekt regulaminu
+
+Grupa dostaje szkic fikcyjnego regulaminu: „Członkowie mają obowiązek pomagać przy wszystkich spotkaniach. Kierownik może sprawdzić prywatne rozmowy, aby ocenić lojalność. Skargi rozpatruje sam, a odmowa oznacza publiczną naganę”. Zadanie polega na znalezieniu czterech problemów, a następnie napisaniu reguł bardziej proporcjonalnych.
+
+| Problem | Proponowana poprawa |
+|---|---|
+| Nieograniczone obowiązki i brak uwzględnienia możliwości | Uzgodnić konkretne, dobrowolnie przyjęte zadania i zastępstwa |
+| Dostęp do prywatnych rozmów bez podstawy | Nie żądać dostępu; zbierać jedynie informacje potrzebne do rozpatrzenia sprawy |
+| Ocena własnej decyzji przez tę samą osobę | Przewidzieć konsultację, wyłączenie przy konflikcie interesów i dostępny tryb skargi |
+| Publiczne sankcje bez procedury | Wyjaśnić fakty na poufnym spotkaniu, zapewnić możliwość odpowiedzi i przekazać sprawę właściwemu organowi |
+
+Nie jest to gotowy prawnie statut. Przy rzeczywistej decyzji należy sprawdzić charakter organizacji, jej przepisy statutowe, wymogi ochrony danych i właściwą procedurę. W katolickim porządku kanonicznym kan. 220 chroni dobre imię i prywatność, a kan. 221 określa gwarancje dochodzenia praw i obrony. Kan. 223 wymaga uwzględniania dobra Kościoła, praw innych i własnych obowiązków. Nie stanowi podstawy do dowolnej kontroli prywatnego życia.
+
+```mermaid
+flowchart TD
+ A["Fakty i potrzeby osoby"] --> B["Właściwa norma i kompetencja"]
+ B --> C["Prawa zainteresowanych"]
+ C --> D["Obowiązki i możliwe rozwiązania"]
+ D --> E["Proporcjonalna decyzja i możliwość skargi"]
+ E --> F["Sprawdzenie rezultatu i naprawa"]
+```
+
+Opis alternatywny: najpierw ustala się fakty i kompetencje, następnie prawa, obowiązki i środki; na końcu sprawdza się rezultat i możliwość jego zakwestionowania.
+
+## 4. Pracownia C: sześć sytuacji decyzyjnych
+
+1. **Niedostępne spotkanie.** Organizator wymaga obecności w sali bez dostępu dla osoby poruszającej się na wózku. Rozwiązanie: wspólnie ustalić dostępne miejsce albo odpowiednią alternatywę; nie obwiniać za przeszkodę.
+2. **Odmowa uczestnictwa.** Nastolatek nie chce publicznej deklaracji religijnej. Uszanować wolność sumienia i nie stosować upokorzenia. Wychowawca może wyjaśnić cel zajęć i zaproponować zadanie edukacyjne.
+3. **Nieobecność wolontariusza.** Nie przychodzi na uzgodniony dyżur. Ustalić, czy mógł poinformować o przeszkodzie, przygotować zastępstwo i korektę grafiku; nie żądać ujawnienia diagnozy medycznej.
+4. **Zgłoszenie nieprawidłowości.** Osoba obawia się odwetu. Zaproponować poufną, bezpieczną ścieżkę do właściwej instancji. Nie obiecywać absolutnej tajemnicy, jeśli zachodzi prawny obowiązek działania.
+5. **Ochrona dziecka.** Zgłoszono możliwe krzywdzenie. Priorytetem jest bezpieczeństwo, adekwatna pomoc i przewidziane prawem postępowanie; nie zastępować go wewnętrznym pojednaniem ani własnym śledztwem.
+6. **Konflikt kompetencji.** Lider grupy twierdzi, że jego autorska norma pozwala anulować obowiązek cywilny członka. Ustalić właściwe prawo i status normy, skierować do kompetentnej osoby; nie zakładać, że reguła religijna znosi obowiązki ustawowe.
+
+## 5. Karta decyzji i ocena
+
+Karta: opis zdarzenia, zainteresowana osoba, uprawnienie i źródło, obowiązek i jego adresat, kompetencja organizatora, możliwe warianty, ryzyko krzywdy, plan naprawczy i sposób przeglądu. Każde kryterium grupujemy w pięć obszarów ocenianych od 0 do 2: rozpoznanie osoby i faktów, podstawa normy, granice kompetencji, proporcjonalność, bezpieczna droga naprawy. Próg 8/10; naruszenie godności lub bezpieczeństwa wymaga poprawy.
+
+Pytania z kluczem: czy prawo do godności zależy od spełnienia obowiązków organizacyjnych? Nie. Czy regulamin wewnętrzny znosi konstytucyjne wolności? Nie. Czy wszystkie obowiązki mają charakter prawny? Nie; należy wskazać rodzaj normy. W jaki sposób naprawić nieporozumienie? Ustalić fakty, wysłuchać zainteresowanych i uzgodnić wykonalne, proporcjonalne działanie.
+
+## Bibliografia
+
+1. Katechizm Kościoła Katolickiego. Dobro wspólne, 1905–1912. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
+2. Katechizm Kościoła Katolickiego. Odpowiedzialność i uczestnictwo, 1913–1917. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/iii_responsibility_and_participation.html).
+3. Kodeks Prawa Kanonicznego, kan. 208–223. [Tekst oficjalny](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html).
+4. Konstytucja Rzeczypospolitej Polskiej z 2 kwietnia 1997 r., rozdział II. [Sejm RP](https://www.sejm.gov.pl/prawo/konst/polski/2.htm).
+
+Dostęp: 24.12.2026. Wymagane niezależna recenzja, dalsza rozbudowa do standardu pełnej lekcji i próba importu Moodle.
