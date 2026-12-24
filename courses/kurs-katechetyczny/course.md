@@ -365,8 +365,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (1165 słów, 3 pracownie, 6 przypadków)
 
 #### 6.12. Zasady rozwiązywania konfliktów norm
-- Plik: `06_12_zasady_rozwiazywania_konfliktow_norm.md`
-- Status: do opracowania
+- Plik: [06_12_zasady_rozwiazywania_konfliktow_norm.md](06_12_zasady_rozwiazywania_konfliktow_norm.md)
+- Status: opracowanie praktyczne do recenzji (1038 słów, 3 pracownie, 6 przypadków)
 
 ### Rozdział 7. Prawo naturalne i integralna godność człowieka
 - Plik: `07_00_prawo_naturalne_i_integralna_godnosc_czlowieka.md`
