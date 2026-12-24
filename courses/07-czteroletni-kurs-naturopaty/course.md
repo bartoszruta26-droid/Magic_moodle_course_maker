@@ -120,6 +120,7 @@
 - **Moduł 54:** Medycyna endokrynologiczna i metaboliczna
   - [54.1. Medycyna endokrynologiczna i metaboliczna – ciągłość opieki, edukacja i wsparcie funkcjonalne](54_1_medycyna_endokrynologiczna_i_metaboliczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 55:** Medycyna gastroenterologiczna i hepatologiczna
+  - [55.1. Medycyna gastroenterologiczna i hepatologiczna – ciągłość opieki, edukacja i wsparcie funkcjonalne](55_1_medycyna_gastroenterologiczna_i_hepatologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 56:** Medycyna nefrologiczna i urologiczna
 - **Moduł 57:** Medycyna hematologiczna, immunologiczna i onkologiczna
 - **Moduł 58:** Medycyna ortopedyczna, traumatologiczna i reumatologiczna
