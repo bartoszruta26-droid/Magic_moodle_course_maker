@@ -239,6 +239,7 @@
 - **Moduł 108:** Praktyki zawodowe i kliniczne
   - [108.1. Praktyki zawodowe i kliniczne – organizacja, bezpieczeństwo i walidacja umiejętności](108_1_praktyki_zawodowe_i_kliniczne.md) – opracowanie praktyczne do recenzji.
 - **Moduł 109:** Seminarium dyplomowe i projekt końcowy
+  - [109.1. Seminarium dyplomowe i projekt końcowy – planowanie, dowody i obrona](109_1_seminarium_dyplomowe_i_projekt_koncowy.md) – opracowanie praktyczne do recenzji.
 - **Moduł 110:** Egzaminy końcowe i walidacja kompetencji
 
 ### Ścieżki specjalizacyjne
