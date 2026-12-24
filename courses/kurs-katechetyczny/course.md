@@ -1995,7 +1995,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 36.5. Świadectwo wiary
 - Plik: `36_05_swiadectwo_wiary.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (907 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](36_05_swiadectwo_wiary.md)
 
 #### 36.6. Znaczenie krzyżma świętego
 - Plik: `36_06_znaczenie_krzyzma_swietego.md`
