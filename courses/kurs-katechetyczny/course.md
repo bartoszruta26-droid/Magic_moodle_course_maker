@@ -140,7 +140,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 3.2. Bóg jako źródło bytu, dobra, prawdy i miłości
 - Plik: `03_02_bog_jako_zrodlo_bytu_dobra_prawdy_i_milosci.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (1004 słowa, 3 pracownie, 6 przypadków i Mermaid). Recenzja i Moodle otwarte. [Materiał](03_02_bog_jako_zrodlo_bytu_dobra_prawdy_i_milosci.md).
 
 #### 3.3. Jedność natury Bożej
 - Plik: `03_03_jednosc_natury_bozej.md`
