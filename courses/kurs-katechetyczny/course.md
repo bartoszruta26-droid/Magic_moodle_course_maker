@@ -2436,7 +2436,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 43.13. Mszał, lekcjonarz i księgi liturgiczne – przygotowanie i obsługa
 - Plik: `43_13_mszal_lekcjonarz_i_ksiegi_liturgiczne_przygotowanie_i_obsluga.md`
-- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+- Status: opracowanie praktyczne (687 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: ministranta księgi – akolity. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](43_13_mszal_lekcjonarz_i_ksiegi_liturgiczne_przygotowanie_i_obsluga.md)
 
 
 #### 43.14. Służba przy ołtarzu, przygotowanie darów i naczyń liturgicznych
