@@ -79,6 +79,7 @@
 - **Moduł 29:** Diagnostyka endokrynologiczna
   - [29.1. Diagnostyka endokrynologiczna – praktyczne rozpoznawanie potrzeb i granic interpretacji](29_1_diagnostyka_endokrynologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 30:** Diagnostyka gastroenterologiczna
+  - [30.1. Diagnostyka gastroenterologiczna – wywiad, rozpoznawanie zagrożenia i przygotowanie do konsultacji](30_1_diagnostyka_gastroenterologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 31:** Diagnostyka nefrologiczna, urologiczna i ginekologiczna
 - **Moduł 32:** Diagnostyka ortopedyczna i reumatologiczna
 - **Moduł 33:** Diagnostyka funkcjonalna i klasyfikacja ICF
