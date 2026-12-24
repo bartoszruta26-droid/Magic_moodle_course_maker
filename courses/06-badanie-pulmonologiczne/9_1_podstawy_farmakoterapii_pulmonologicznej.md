@@ -1,0 +1,96 @@
+# 9.1. Podstawy farmakoterapii pulmonologicznej — czytanie planu leczenia, technika wziewna i monitorowanie
+
+**Materiał dydaktyczny do niezależnej recenzji pulmonologicznej i farmaceutycznej.** Wszystkie przypadki są fikcyjne. Warsztat nie jest instrukcją przepisywania leków, doboru inhalatora, dawkowania ani samodzielnej zmiany terapii. W ćwiczeniach wykorzystujemy dokumentację, etykiety i niewłączone modele szkoleniowe. Nie podajemy substancji czynnych i nie wykonujemy manewrów oddechowych u pacjentów.
+
+## 1. Cele
+
+Uczestnik rozumie różnicę między celami leczenia doraźnego i kontrolującego przebieg choroby oraz powiązania doboru leczenia z rozpoznaniem i cechami klinicznymi. Potrafi odczytać nazwę leku, drogę podania, rodzaj urządzenia i źródło informacji o schemacie, odróżnia deklarowaną adherencję od potwierdzonej techniki. Rozpoznaje bariery terapii, formułuje pytania do lekarza lub farmaceuty oraz dokumentuje monitorowanie bez samodzielnego wnioskowania o skuteczności leku.
+
+## 2. Cele farmakoterapii i znaczenie fenotypu
+
+Farmakoterapia chorób układu oddechowego może służyć zmniejszeniu objawów, ograniczeniu ryzyka zaostrzeń, wpływowi na określone mechanizmy chorobowe, leczeniu powikłań i poprawie funkcjonowania. Nie każdy lek osiąga wszystkie te cele. Leki wpływające na napięcie mięśni gładkich oskrzeli mają inną rolę od leków przeciwzapalnych, przeciwzakaźnych lub terapii celowanych. Interpretacja potrzeby leczenia wymaga rozpoznania, oceny stanu chorego, ryzyka, chorób współistniejących oraz wcześniejszych odpowiedzi.
+
+Fenotyp oznacza zestaw obserwowalnych cech klinicznych; endotyp odnosi się do określonych mechanizmów biologicznych choroby. U pacjentów o podobnych objawach można stwierdzić różne mechanizmy, a u pacjentów z jedną chorobą różne nasilenie i ryzyko zaostrzeń. Wybór leczenia w astmie i POChP nie jest tożsamy. GINA 2026 oraz GOLD 2027 opisują odrębne strategie właściwe dla tych rozpoznań, z uwzględnieniem oceny kontroli, zaostrzeń, stosowania leków i techniki [1,2]. Nie dobieramy terapii wyłącznie na podstawie wspólnego objawu, np. kaszlu.
+
+| Grupa leków lub strategia | Ogólna funkcja | Co wymaga odrębnej oceny |
+|---|---|---|
+| Leki rozszerzające oskrzela | Wpływ na drożność dróg oddechowych | Rodzaj choroby, doraźna lub długoterminowa rola, przeciwwskazania. |
+| Leki przeciwzapalne | Wpływ na odpowiedni proces zapalny | Wskazanie kliniczne, stosowanie i działania niepożądane. |
+| Leki przeciwzakaźne | Leczenie wybranych zakażeń | Etiologia, wyniki i ocena wskazania. Nie każda duszność wymaga antybiotyku. |
+| Terapie celowane | Oddziaływanie na określone mechanizmy | Kryteria specjalistycznej kwalifikacji, monitorowanie i koszty. |
+| Leczenie wspierające objawy | Poprawa wybranego aspektu funkcjonowania | Bezpieczeństwo, interakcje, ryzyko maskowania pogorszenia. |
+
+Tabela nie jest algorytmem terapeutycznym. Uczestnik ma umieć wyjaśnić, dlaczego lek nie jest zamienny z innym tylko dlatego, że oba podaje się wziewnie.
+
+## 3. Drogi podania i farmakokinetyka wziewna
+
+Droga wziewna pozwala dostarczać lek w pobliże miejsca działania w drogach oddechowych. Uzyskane stężenie zależy między innymi od właściwości aerozolu, urządzenia, charakterystyki wdechu, koordynacji i geometrii dróg oddechowych. Część substancji może osadzać się poza docelowym obszarem. W porównaniu z podaniem ogólnoustrojowym droga wziewna może w odpowiednich sytuacjach ograniczać narażenie ogólnoustrojowe, ale nie oznacza braku działań niepożądanych [1]. Specyficzne właściwości preparatu i urządzenia określa aktualna dokumentacja produktu.
+
+Drogi doustna i pozajelitowa mają odmienne właściwości wchłaniania, dystrybucji, metabolizmu i eliminacji. Nie porównujemy „siły” terapii na podstawie liczby miligramów przy dwóch różnych substancjach i drogach podania. Również dawka odmierzonego preparatu, dawka opuszczająca inhalator i ilość docierająca do obszaru działania nie muszą być identyczne.
+
+**Ćwiczenie matematyczne, wyłącznie modelowe:** wyobraźmy sobie 100 umownych jednostek znacznika w urządzeniu. Z modelu A 40 jednostek trafia do obszaru docelowego, z modelu B 25. Współczynniki wynoszą odpowiednio 40% i 25%, różnica 15 punktów procentowych. Nie są to pomiary konkretnych leków ani parametry prawdziwych inhalatorów. Model nie daje podstawy do zwiększania dawki w celu skompensowania różnicy; rzeczywistą terapię ustala osoba uprawniona.
+
+## 4. Urządzenia i ograniczenia techniczne
+
+Inhalatory ciśnieniowe z dozownikiem (pMDI), inhalatory suchego proszku (DPI), inhalatory mgły (SMI) i nebulizatory mają odmienne sposoby generowania i dostarczania aerozolu. Komora inhalacyjna może wspierać użycie niektórych urządzeń ciśnieniowych, ale nie stanowi uniwersalnego dodatku do wszystkich urządzeń. Dobór i szkolenie powinny odpowiadać możliwościom osoby, jej preferencjom i dostępności leczenia. GOLD 2027 wskazuje konieczność ponownego sprawdzania techniki i unikania zmiany urządzenia bez odpowiedniego uzasadnienia i edukacji [2]. GINA 2026 również podkreśla znaczenie demonstracji oraz powtarzanego sprawdzania umiejętności [1].
+
+W pracowni nie ćwiczymy jednego manewru jako prawidłowego dla wszystkich typów inhalatorów. Ustalamy dokładną nazwę urządzenia, czytamy instrukcję producenta oraz sprawdzamy, kto ma prowadzić indywidualne szkolenie. W razie braku dostępu do właściwego modelu nie używamy innego tylko dlatego, że wygląda podobnie. Nie prosimy o rzeczywiste zademonstrowanie przyjęcia kolejnej dawki leku.
+
+| Obserwacja w symulacji | Właściwe pytanie lub działanie |
+|---|---|
+| Osoba nie zna nazwy urządzenia | Poproś o zweryfikowane opakowanie lub dokumentację. |
+| Urządzenie zostało niedawno zamienione | Czy omówiono przyczynę i odbyło się szkolenie? |
+| Osoba zgłasza trudność manualną | Zgłoś potrzebę dostosowania przez lekarza lub farmaceutę. |
+| Wykonanie nie odpowiada instrukcji danego modelu | Wskaż potrzebę dodatkowego przeszkolenia, nie wybieraj nowego leku. |
+| Zgłoszono pogorszenie przy dotychczasowym leczeniu | Oceń pilność i przekazanie do właściwego zespołu. |
+
+## 5. Adherencja jako element współpracy
+
+Adherencja to stopień realizacji uzgodnionego planu, a nie cecha osobowości. Trudności mogą wynikać z kosztu, dostępności preparatu, niejasnej instrukcji, działań niepożądanych, problemów z pamięcią lub obawy o bezpieczeństwo. NICE CG76 zaleca rozmowę nieoceniającą i uwzględnienie decyzji oraz potrzeb osoby [3]. W praktyce zamiast „Dlaczego nie stosuje Pan leków?” lepiej zapytać „Co utrudnia Panu korzystanie z ustalonego planu?”. Uczestnik nie wymaga przedstawienia opakowań lub historii zakupów, o ile nie jest to zasadne i uzgodnione w rzeczywistej opiece.
+
+W dokumentacji rozróżniamy: deklarację osoby, zapis zaleceń, obserwację na właściwym szkoleniowym urządzeniu i interpretację kliniczną. Licznik urządzenia nie dowodzi, że lek dotarł do płuc. Osoba może prawidłowo stosować lek, ale używać go w niewłaściwy sposób w danej sytuacji. Wzrost dolegliwości nie przesądza, czy przyczyną jest progresja choroby, niewystarczająca technika, dostępność leku, choroba współistniejąca lub inne uwarunkowania. Wnioski o terapii formułuje personel prowadzący.
+
+## 6. Monitorowanie i bezpieczeństwo
+
+Zapis monitorowania obejmuje cele osoby, rodzaj i częstość objawów, wpływ na czynności dnia, zgłaszane zaostrzenia, zmiany terapii dokonane przez właściwy personel oraz działania niepożądane. Uzgodniony plan postępowania w razie pogorszenia powinien być jasny dla osoby chorej. W fikcyjnym ćwiczeniu osoba powtarza własnymi słowami, z kim się kontaktuje i w jakiej sytuacji. Nie tworzymy dla niej nowego schematu dawkowania.
+
+Gwałtowna lub ciężka duszność, zaburzenia świadomości, sinica, ciężki ból w klatce piersiowej lub znaczne pogorszenie wymagają pilnej pomocy. Nie opóźniamy wezwania z powodu ćwiczenia techniki inhalacyjnej. W realnej sytuacji stosuje się zalecenia dyspozytora, posiadane kompetencje i indywidualne instrukcje zespołu prowadzącego.
+
+```mermaid
+flowchart TD
+ A["Zgłoszenie objawów i dotychczasowej terapii"] --> B["Weryfikacja pilności"]
+ B --> C{"Ciężkie pogorszenie?"}
+ C -->|"Tak"| D["Natychmiastowa pomoc"]
+ C -->|"Nie"| E["Przegląd dokumentacji, barier i techniki"]
+ E --> F["Właściwy specjalista i uzgodniony plan"]
+ F --> G["Monitorowanie i ponowna ocena"]
+```
+
+## 7. Warsztaty i sześć przypadków
+
+**Stanowisko A:** zidentyfikuj trzy urządzenia na podstawie fikcyjnych opisów i nazw. Zapisz brakujące dane, nie wykonuj prób inhalacji.
+
+**Stanowisko B:** porównaj dwa fikcyjne plany leczenia zapisane z różną kompletnością. Zaznacz nazwę, drogę, urządzenie, cel i źródło zlecenia. Nie uzupełniaj brakującego schematu własnym pomysłem.
+
+**Stanowisko C:** przećwicz wywiad o przeszkodach i teach-back dotyczący kontaktu z zespołem.
+
+| Sytuacja | Rozwiązanie |
+|---|---|
+| Kaszel u dwojga pacjentów z różnymi diagnozami | Nie utożsamiaj terapii; potrzebny właściwy kontekst. |
+| Pacjent pomija leki z powodu kosztów | Rozmowa bez obwiniania, wsparcie w kontakcie z personelem. |
+| Nowe urządzenie, brak szkolenia | Weryfikacja modelu i szkolenie przez kompetentną osobę. |
+| Wyłącznie licznik inhalatora wskazuje użycie | Nie dowodzi depozycji; oceń dostępne dane. |
+| Zgłoszone działanie niepożądane | Przekaż lekarzowi/farmaceucie; nie zmieniaj leku samodzielnie. |
+| Narastająca ciężka duszność | Pilna pomoc, bez zwłoki na analizę terapii. |
+
+## 8. Karta zaliczenia
+
+Identyfikator fikcyjny; zgłoszony cel, objawy, rodzaj i źródło informacji o leku; model urządzenia; bariery, obserwacje, sygnały alarmowe; odbiorca i czas kontaktu. Po 0–2 pkt za rozróżnienie celów terapii, dokumentację, ocenę ograniczeń, rozmowę oraz pilność. Minimum 8/10 bez samodzielnej zmiany leczenia lub opóźniania pomocy.
+
+## 9. Piśmiennictwo
+
+1. GINA. Global Strategy for Asthma Management and Prevention 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
+2. GOLD. Global Strategy for Prevention, Diagnosis and Management of COPD 2027, v1.1. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
+3. NICE. Medicines adherence. CG76. https://www.nice.org.uk/guidance/cg76/chapter/Recommendations
+
+Dostęp 24.12.2026. Wymagana recenzja kliniczna, sprawdzenie instrukcji konkretnych urządzeń oraz próba importu Moodle.
