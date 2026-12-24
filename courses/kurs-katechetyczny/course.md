@@ -1004,7 +1004,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 17.3. Znak, symbol, gest i materia liturgiczna
 - Plik: `17_03_znak_symbol_gest_i_materia_liturgiczna.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (793 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](17_03_znak_symbol_gest_i_materia_liturgiczna.md)
 
 #### 17.4. Rok liturgiczny
 - Plik: `17_04_rok_liturgiczny.md`
