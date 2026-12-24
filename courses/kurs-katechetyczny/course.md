@@ -4423,7 +4423,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 80.10. Plan formacji permanentnej
 - Plik: `80_10_plan_formacji_permanentnej.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (820 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](80_10_plan_formacji_permanentnej.md)
 
 ## Tom 8
 
