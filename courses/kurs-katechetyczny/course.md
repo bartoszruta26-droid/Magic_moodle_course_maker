@@ -1015,7 +1015,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 17.5. Niedziela i świętowanie
 - Plik: `17_05_niedziela_i_swietowanie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (772 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](17_05_niedziela_i_swietowanie.md)
 
 #### 17.6. Przestrzeń sakralna
 - Plik: `17_06_przestrzen_sakralna.md`
