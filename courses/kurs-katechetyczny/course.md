@@ -967,7 +967,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 16.12. Błogosławieństwa z Kazania na Górze
 - Plik: `16_12_blogoslawienstwa_z_kazania_na_gorze.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (1048 słów, 3 pracownie, 6 przypadków i Mermaid). Recenzja i Moodle otwarte. [Materiał](16_12_blogoslawienstwa_z_kazania_na_gorze.md).
 
 #### 16.13. Siedem cnót domowych w Księdze IVa
 - Plik: `16_13_siedem_cnot_domowych_w_ksiedze_iva.md`
