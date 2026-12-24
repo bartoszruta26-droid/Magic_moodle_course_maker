@@ -3897,7 +3897,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 69.3. Prawo Boże
 - Plik: `69_03_prawo_boze.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (686 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](69_03_prawo_boze.md)
 
 #### 69.4. Prawo naturalne
 - Plik: `69_04_prawo_naturalne.md`
