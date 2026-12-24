@@ -939,7 +939,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 16.5. Męstwo
 - Plik: `16_05_mestwo.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, pięć źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](16_05_mestwo.md).
 
 #### 16.6. Umiejętność
 - Plik: `16_06_umiejetnosc.md`
