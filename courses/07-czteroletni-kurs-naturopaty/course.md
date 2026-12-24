@@ -149,6 +149,7 @@
 - **Moduł 60:** Podologia medyczna – MED.06
   - [60.1. Podologia medyczna – profilaktyka, bezpieczeństwo i przekazywanie do właściwej opieki](60_1_podologia_medyczna.md) – opracowanie praktyczne do recenzji (uwaga o kwalifikacji FRK.05 w treści).
 - **Moduł 61:** Botanika medyczna i farmakognozja
+  - [61.1. Botanika medyczna i farmakognozja – tożsamość surowca, jakość i ocena dowodów](61_1_botanika_medyczna_i_farmakognozja.md) – opracowanie praktyczne do recenzji.
 - **Moduł 62:** Zielarstwo praktyczne i technologia preparatów roślinnych
 - **Moduł 63:** Fitoterapia kliniczna i zielarstwo medyczne
 - **Moduł 64:** Aromaterapia medyczna, apiterapia i mykoterapia
