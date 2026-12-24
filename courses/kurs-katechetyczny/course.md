@@ -173,7 +173,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 3.9. Duch Święty jako Dawca życia i uświęcenia
 - Plik: `03_09_duch_swiety_jako_dawca_zycia_i_uswiecenia.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (793 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](03_09_duch_swiety_jako_dawca_zycia_i_uswiecenia.md)
 
 #### 3.10. Opatrzność Boża, łaska i wolna wola
 - Plik: `03_10_opatrznosc_boza_laska_i_wolna_wola.md`
