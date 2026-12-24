@@ -159,6 +159,7 @@
 - **Moduł 63:** Fitoterapia kliniczna i zielarstwo medyczne
   - [63.1. Fitoterapia kliniczna i zielarstwo medyczne – krytyczna ocena preparatów](63_1_fitoterapia_kliniczna_i_zielarstwo_medyczne.md) – opracowanie praktyczne do recenzji.
 - **Moduł 64:** Aromaterapia medyczna, apiterapia i mykoterapia
+  - [64.1. Aromaterapia, apiterapia i mykoterapia – ocena dowodów i bezpieczeństwa](64_1_aromaterapia_apiterapia_i_mykoterapia.md) — opracowanie praktyczne do recenzji.
 
 ### Rok III · Semestr VI
 
