@@ -1,0 +1,88 @@
+# 5.6. Tomografia komputerowa klatki piersiowej
+
+> Materiał praktyczny do niezależnej recenzji pulmonologa i radiologa. Wszystkie opisy i wyniki są fikcyjne. Ćwiczymy czytanie opisu oraz komunikowanie pytania klinicznego, nie samodzielne interpretowanie prawdziwych obrazów, zlecanie TK, ustawianie skanera ani podawanie środka kontrastowego.
+
+## 1. TK standardowa, HRCT i angio-TK
+
+Tomografia komputerowa wykorzystuje promieniowanie rentgenowskie do odtworzenia przekrojowego obrazu ciała, w odróżnieniu od projekcyjnego RTG. Protokoły dobiera się do pytania klinicznego, nie według zasady, że więcej faz i większa dawka zawsze dają lepszą odpowiedź. Badanie uzasadnione klinicznie daje ważne korzyści, ale wiąże się z ekspozycją na promieniowanie, a przy podaniu środka kontrastowego także z odpowiednimi ryzykami [1].
+
+Po lekcji student umie odróżnić TK klatki piersiowej od angio-TK tętnic płucnych i badania wysokiej rozdzielczości (HRCT); poznaje słownictwo opisu śródmiąższu i guzków; potrafi odczytać ograniczenia techniczne, sprawdzić zakres wcześniejszej dokumentacji i zaproponować właściwe pytanie do zespołu; nie wydaje niezależnego rozpoznania na podstawie pojedynczego terminu.
+
+| Rodzaj badania | Przykładowe pytanie | Ograniczenia |
+|---|---|---|
+| TK klatki bez kontrastu | Ocena określonych zmian miąższowych i guzków | Nie zastępuje dedykowanego protokołu naczyniowego |
+| HRCT | Charakterystyka wzorca choroby rozlanej śródmiąższu, szczegółowa ocena architektury płuc | Wymaga odpowiedniego protokołu, jakości i kompetentnej interpretacji |
+| TK z kontrastem dożylnym | Wybrane pytania dotyczące śródpiersia, zmian nowotworowych i innych struktur | Nie każdy protokół kontrastowy ma ten sam cel |
+| Angio-TK tętnic płucnych (CTPA) | Ocena tętnic płucnych w odpowiednio dobranej diagnostyce zatorowości | Zależy m.in. od wzmocnienia naczyniowego, artefaktów i zakresu |
+| Niskodawkowa TK | Wybrane zastosowania, w tym właściwie kwalifikowany przesiew raka płuca lub określone kontrole | Nie jest uniwersalnym zamiennikiem wszystkich badań diagnostycznych |
+
+HRCT to dostosowane techniki pozyskania i rekonstrukcji obrazu o wysokiej rozdzielczości przestrzennej; współczesne badania mogą obejmować objętościową akwizycję i odpowiednie serie, a nie osobny rodzaj aparatu. ACR wskazuje TK bez kontrastu jako właściwą metodę obrazowania przy określonych pytaniach o chorobę rozlaną płuc [2]. To klinicysta i radiolog dobierają konkretny protokół.
+
+## 2. Pracownia A: pytanie kliniczne przed wynikiem
+
+Przygotuj trzy karty skierowania: postępująca duszność z podejrzeniem choroby śródmiąższowej; nagła duszność z podejrzeniem zatorowości; przypadkowo wykryty guzek. Na osobnych kartach umieść fikcyjne informacje o rodzaju wykonanej TK. Uczestnik porównuje pytanie i badanie, bez podejmowania decyzji o rzeczywistym skierowaniu.
+
+1. Odczytaj wskazanie i datę; sprawdź, czy opis dotyczy tego samego epizodu chorobowego.
+2. Ustal, czy podano kontrast, jaki rodzaj struktur miał zostać oceniony i jakie ograniczenia odnotował radiolog.
+3. Sprawdź, czy badanie porównano z wcześniejszymi, i czy opis zawiera identyfikowalną datę porównania.
+4. Odczytaj najpierw wnioski i zalecenia, następnie szczegółowe ustalenia i zastrzeżenia.
+5. Wypisz pytania, które pozostały nierozstrzygnięte. Nie zmieniaj badania o ograniczonej wartości w pewne wykluczenie choroby.
+6. Jeśli sytuacja jest pilna, przekaż informację do właściwego zespołu bez oczekiwania na pełną interpretację przez słuchacza.
+
+W diagnostyce zatorowości płucnej dobór obrazowania jest powiązany z klinicznym prawdopodobieństwem i wynikami właściwie zastosowanych testów. ACR w kryteriach z 2022 r. rozróżnia m.in. małe/pośrednie prawdopodobieństwo z ujemnym D-dimerem od sytuacji, w której obrazowanie jest uzasadnione [3]. Nie stosujemy tych wariantów mechanicznie w domu ani nie wykluczamy zatorowości na podstawie prawidłowej rutynowej TK. W stanie ciężkim, przy nagłej ciężkiej duszności, omdleniu lub bólu w klatce piersiowej, konieczne jest natychmiastowe zorganizowanie pomocy 112/999.
+
+## 3. Śródmiąższ, guzki, zmiany nowotworowe
+
+W opisie HRCT znaczenie mają rodzaj zmiany, rozkład, obecność zmian współistniejących i ich relacja do wcześniejszych badań. Termin opisowy nie jest samodzielną etiologiczną diagnozą.
+
+| Termin | Sens opisowy | Pułapka |
+|---|---|---|
+| Obraz matowej szyby (GGO) | Zwiększona gęstość z zachowaniem widoczności struktur naczyniowych i oskrzelowych | Przypisanie zawsze jednemu zakażeniu |
+| Konsolidacja | Zwiększone zacienienie przesłaniające granice części struktur w zajętym obszarze | Automatyczne rozpoznanie zapalenia bakteryjnego |
+| Zmiany siateczkowate | Układ linii i przegród w miąższu | Uznanie każdej siateczki za idiopatyczne włóknienie |
+| Rozstrzenie z pociągania | Poszerzenie dróg oddechowych związane z przebudową otaczającego miąższu | Utożsamienie wszystkich rozstrzeni oskrzeli z tym mechanizmem |
+| Obraz plastra miodu | Określony obraz przestrzeni torbielowatych związany z przebudową | Samodzielne rozpoznanie IPF bez kontekstu |
+| Guzek płuca | Ograniczona zmiana wymagająca charakterystyki | „Guzek” równa się rak lub pewna łagodność |
+
+Wytyczne ATS/ERS/JRS/ALAT z 2022 r. zachowują rozróżnienie wzorców HRCT UIP, prawdopodobnego UIP, nieokreślonego UIP i cech sugerujących alternatywne rozpoznanie [4]. Rozpoznanie idiopatycznego włóknienia płuc wymaga odpowiedniego kontekstu, uwzględnienia innych przyczyn i często dyskusji multidyscyplinarnej. 
+
+Przy guzku należy zanotować wymiary i metodę pomiaru, charakter (lity lub podlity), liczbę zmian, położenie, wcześniejsze obrazy i czynniki ryzyka. Wytyczne Fleischner Society 2017 dotyczą określonych przypadkowo wykrytych guzków i nie mogą być automatycznie stosowane jako protokół przesiewu, postępowania onkologicznego lub dla każdej grupy pacjentów [5]. Nie ustalamy terminów kontroli na podstawie samej średnicy; to zadanie prowadzącego zespołu.
+
+## 4. Pracownia B: porównanie opisów
+
+Dwa fikcyjne raporty określają zmianę jako 6 mm i 7 mm, wykonano je różnymi protokołami i w różnej grubości rekonstrukcji. Różnica zapisanych długości wynosi 1 mm, ale nie dowodzi biologicznego wzrostu. Należy ustalić rzeczywistą porównywalność obrazów, pomiar, płaszczyznę i warunki techniczne. Nie obliczaj tempa podwojenia objętości z tych dwóch długości bez właściwej podstawy; nie wyciągaj wniosku nowotworowego.
+
+Drugi raport opisuje „ocena obwodowych tętnic płucnych ograniczona przez artefakty ruchowe”. Nie przepisuj go do dokumentacji jako „zatorowość wykluczona”. Zapisz ograniczenie i wskazaną przez radiologa drogę dalszej oceny.
+
+## 5. Kontrast i bezpieczeństwo
+
+Przed badaniem z dożylnym jodowym środkiem kontrastowym zespół ocenia wskazanie, wcześniejsze reakcje na środki kontrastowe, czynność nerek i ryzyko ostrego uszkodzenia, istotne leki oraz inne indywidualne okoliczności, w tym ewentualną ciążę. ACR Manual on Contrast Media obejmuje ocenę bezpieczeństwa i postępowanie w reakcjach niepożądanych [6]. Przeprowadzenie procedur i decyzje o ewentualnym przygotowaniu należą do personelu medycznego. Nie zalecaj rutynowego odstawiania leków, nawodnienia o ustalonej ilości lub premedykacji na własną rękę. Nie traktuj nieswoistego określenia „alergia na jod” jako pełnej charakterystyki reakcji; istotny jest konkretny wywiad i wcześniejszy środek, jeśli go ustalono.
+
+Uzasadnienie badania i optymalizacja dawki mają zapewnić odpowiednią jakość potrzebną do odpowiedzi na konkretne pytanie. W przypadku ciężkiej reakcji po podaniu kontrastu natychmiast zawiadom odpowiedni personel; poza placówką przy objawach zagrożenia życia wezwij pomoc ratunkową. Nie wykonuj procedury dożylnej w ramach pracowni.
+
+## 6. Sześć przypadków do omówienia
+
+**A.** Osoba z przewlekłą dusznością ma opis rutynowego TK, które nie odpowiada wprost na pytanie o wzorzec ILD. Zaznacz brak odpowiedzi i pomóż przekazać dokument radiologowi/pulmonologowi.
+
+**B.** Uczestnik uważa, że zwykła TK z kontrastem wyklucza każdą zatorowość. Wyjaśnij różnicę protokołów oraz ograniczenia i konieczność uwzględnienia prawdopodobieństwa klinicznego.
+
+**C.** Osoba z raportem „matowa szyba” sama rozpoznaje zakażenie. Podkreśl nieswoistość obrazu; nie proponuj leczenia na podstawie terminu.
+
+**D.** Pacjent z przypadkowym guzkiem nie wie, kto ustala kontrolę. Wskaż potrzebę uzgodnionego planu z prowadzącym, zachowaj wcześniejsze obrazy.
+
+**E.** Osoba zgłasza poważną wcześniejszą reakcję po kontraście. Zanotuj informację i przekaż personelowi przed badaniem, nie podejmuj decyzji o przygotowaniu.
+
+**F.** Podczas konsultacji pojawia się ciężka duszność i omdlenie. Wezwij pomoc; planowe badanie nie zastępuje ratunkowej oceny.
+
+Kryteria zaliczenia: po 0–2 punkty za właściwe pytanie, protokół, ograniczenia, porównanie, bezpieczeństwo kontrastu i eskalację. Próg 10/12; błąd alarmowy wymaga ponownego ćwiczenia.
+
+## Bibliografia
+
+1. U.S. FDA. Computed Tomography (CT). https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/computed-tomography-ct
+2. American College of Radiology. ACR Appropriateness Criteria: Diffuse Lung Disease. https://acsearch.acr.org/docs/3157911/Narrative/
+3. American College of Radiology. ACR Appropriateness Criteria: Suspected Pulmonary Embolism. 2022. https://acsearch.acr.org/docs/69404/narrative/
+4. Raghu G, et al. Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults. 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/
+5. MacMahon H, et al. Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the Fleischner Society 2017. https://pubmed.ncbi.nlm.nih.gov/28240562/
+6. American College of Radiology. Manual on Contrast Media [cyt. 24 XII 2026]. https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual
+
+Status: opracowanie praktyczne; do niezależnej recenzji klinicznej i próbnego importu Moodle. Nie przeprowadzono rzeczywistych badań ani interpretacji obrazów pacjentów.
