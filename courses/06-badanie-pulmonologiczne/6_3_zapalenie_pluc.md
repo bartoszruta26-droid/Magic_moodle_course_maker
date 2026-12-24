@@ -1,0 +1,83 @@
+# 6.3. Zapalenie płuc
+
+> Materiał dydaktyczny do recenzji klinicznej. Wszystkie przypadki i wyniki są syntetyczne. Zajęcia dotyczą odczytu raportów, oceny jakości danych i przekazu informacji, bez pobierania próbek, wykonywania obrazowania, podawania leków czy ustawiania parametrów wsparcia oddechowego.
+
+## 1. Cele i kontekst
+
+Zapalenie płuc jest zakażeniem obejmującym tkankę płucną. Etiologia może być bakteryjna, wirusowa, rzadziej inna; współzakażenia są możliwe. Objawy różnych przyczyn nakładają się, dlatego nie należy utożsamiać ropnej plwociny z potwierdzonym zakażeniem bakteryjnym ani kaszlu suchego z wyłącznie wirusowym. Pojęcie „atypowy patogen” nie oznacza automatycznie łagodniejszej choroby. Ważne jest rozróżnienie okoliczności nabycia zakażenia, chorób współistniejących, immunosupresji i ryzyka aspiracji [1].
+
+Uczestnik potrafi zebrać opisowy wywiad, rozpoznać niepokojący przebieg, odróżnić opis radiologiczny od etiologii, przeanalizować fikcyjne CRB65 i CURB65 oraz wskazać, które dane trzeba przekazać lekarzowi. Nie uzyskuje kompetencji do samodzielnego rozpoznawania zapalenia płuc, kwalifikowania do leczenia domowego, doboru antybiotyku czy tlenu.
+
+## 2. Stacja A: różnicowanie i przekaz informacji
+
+| Obszar danych | Znaczenie w rozmowie | Ograniczenia |
+|---|---|---|
+| Początek gorączki, kaszel, duszność | Charakter i zmiana objawów, kontakt z chorymi | Gorączka może nie występować, zwłaszcza u osób starszych |
+| Ból w klatce piersiowej | Czas wystąpienia, związek z oddychaniem | Możliwe również inne pilne przyczyny, m.in. zatorowość |
+| Zaburzenia świadomości | Zmiana względem stanu wyjściowego | Nie przypisywać automatycznie wiekowi lub infekcji |
+| Ekspozycje, hospitalizacja, aspiracja | Pomagają lekarzowi ustalić kontekst i ryzyko | Nie ustalają drobnoustroju bez odpowiedniej diagnostyki |
+| Leczenie i choroby towarzyszące | Alergie, wcześniejsza antybiotykoterapia, immunosupresja | Nie zmieniać terapii w trakcie ćwiczenia |
+
+W modelu fikcyjnym pacjent zgłasza narastającą duszność w trzecim dniu gorączki. Student ustala czas początku, dynamikę, stan wyjściowy oraz dostępne dane z pomiarów. Zapisuje również informację o tym, czy pomiar saturacji wykonano na powietrzu atmosferycznym, czy przy zleconym przez personel wsparciu tlenowym. Nie wyciąga wniosku o przyczynie na podstawie samego koloru wydzieliny. W nasilonej duszności, sinicy, zaburzeniach świadomości, niestabilności krążeniowej lub podejrzeniu sepsy organizuje się pilną pomoc, bez oczekiwania na pełen wywiad, obrazowanie czy wynik punktacji.
+
+```mermaid
+flowchart TD
+ A["Objawy i kontekst"] --> B["Czy występują cechy zagrożenia?"]
+ B -->|Tak| C["Pilna pomoc i informacja dla personelu"]
+ B -->|Nie| D["Ocena kliniczna i potrzebne badania"]
+ D --> E["Właściwa ocena ciężkości po rozpoznaniu"]
+ E --> F["Plan lekarza i obserwacja odpowiedzi"]
+ F --> G["Ponowna ocena przy pogorszeniu"]
+```
+
+Opis alternatywny: ocena zagrożenia poprzedza obliczenia i dalsze badania. Wynik skali nie zastępuje decyzji klinicznej.
+
+## 3. Stacja B: odczyt skali prognostycznej
+
+NICE NG250 rozróżnia CRB65 dla dorosłych z klinicznym rozpoznaniem pozaszpitalnego zapalenia płuc w opiece podstawowej i CURB65 w szpitalu [2]. Punktowane są nowe splątanie, RR ≥30/min, ciśnienie skurczowe <90 mmHg lub rozkurczowe ≤60 mmHg oraz wiek ≥65 lat. CURB65 dodatkowo uwzględnia stężenie mocznika >7 mmol/l. Każde kryterium to jeden punkt; nie oblicza się skali przy nieznanych danych przez automatyczne przypisanie zera. Skale te odnoszą się do ryzyka i nie rozpoznają zakażenia, jego etiologii ani samodzielnie nie wykluczają konieczności hospitalizacji. Nie stosujemy ich w tym ćwiczeniu u dzieci.
+
+| Fikcyjny raport | Wiek | Splątanie nowe | Oddechy/min | Ciśnienie mmHg | Mocznik mmol/l | CRB65 | CURB65 |
+|---|---:|---|---:|---|---:|---:|---:|
+| A | 54 | nie | 28 | 112/72 | 6 | 0 | 0 |
+| B | 67 | nie | 30 | 104/61 | 8 | 2 | 3 |
+| C | 64 | tak | 24 | 98/60 | 7 | 2 | 2 |
+| D | 70 | nie | 26 | 89/68 | nieznany | 2 | niepełny |
+
+W rozwiązaniu B otrzymuje punkty za wiek i częstość oddechów oraz, w CURB65, za mocznik. C otrzymuje dwa punkty za splątanie i ciśnienie rozkurczowe; mocznik równy 7 nie przekracza progu. D ma dwa znane punkty i brak wyniku mocznika, więc pełny CURB65 nie jest rozstrzygnięty (możliwy 2 albo 3). W A punktacja jest niska, ale gdyby wystąpiła nasilona hipoksemia albo podejrzenie sepsy, wymagałoby to osobnej pilnej oceny. Wiek i progi liczbowe nie zastępują oceny współchorobowości czy ciąży.
+
+## 4. Stacja C: raport obrazowania i mikrobiologii
+
+| Dane syntetyczne | Co można stwierdzić opisowo | Pytanie do zespołu |
+|---|---|---|
+| RTG: zagęszczenie w części dolnej płuca | Opis wymaga korelacji z kliniką; nie rozpoznaje drobnoustroju | Czy obraz odpowiada aktualnym objawom i czy istnieją alternatywy? |
+| USG płuc: obszar konsolidacji podopłucnowej | Obraz zależy od lokalizacji zmiany, okna i doświadczenia | Czy badanie przeprowadziła osoba przeszkolona? Czy jest podejrzenie powikłania? |
+| Dodatni test wirusowy | Wykryto określony wirus w pobranym materiale | Czy istnieją przesłanki współzakażenia lub ciężkiego przebiegu? |
+| Plwocina o wątpliwej jakości | Interpretację może ograniczać zanieczyszczenie próbki | Czy próbka spełnia kryteria laboratorium i czy pobrano ją przed leczeniem? |
+| Wynik CRP z datą sprzed czterech dni | Punkt odniesienia w określonym czasie | Jaki jest obecny stan i plan powtórzenia badania przez personel? |
+
+NICE uwzględnia RTG i USG w diagnostyce szpitalnej; aktualizacja ATS opublikowana w 2025 r. dopuszcza USG jako alternatywę dla RTG w ośrodkach z odpowiednimi kompetencjami, z zaleceniem warunkowym [2,3]. Nie traktujemy USG jako prostego aparatu do domowego wykluczania zapalenia płuc. Dobór mikrobiologii zależy od ciężkości i ryzyka; nie wszystkie osoby wymagają posiewów. Wynik wirusowy nie przesądza jednoznacznie o wszystkich decyzjach dotyczących antybiotyków. ATS wskazuje odrębne zalecenia dla różnych grup, a jego aktualizacji nie poparła IDSA ze względu na rozbieżności m.in. w tej kwestii [4]. Lekarz stosuje aktualne lokalne wytyczne i indywidualną ocenę.
+
+## 5. Stacja D: wsparcie i sześć scenariuszy
+
+1. **Gorączka i kaszel u dorosłego po infekcji wirusowej.** Zbierz chronologię i objawy, skieruj do właściwej oceny. Nie zakładaj etiologii na podstawie plwociny.
+2. **Nagłe splątanie u osoby starszej.** Zmiana świadomości i pogarszanie ogólnego stanu wymagają szybkiej oceny; nie czekaj na wystąpienie gorączki.
+3. **Dodatni PCR grypy i zagęszczenie na RTG.** Zapisz wynik i okoliczności. Nie odstawiaj zaleconych leków; zespół rozważa możliwość współzakażenia.
+4. **Wolniejsza poprawa, ból opłucnowy.** Przekaż nową dynamikę, nie wymuszaj ćwiczeń. Lekarz ocenia możliwość powikłań, w tym płynu opłucnowego, ropniaka lub innej przyczyny.
+5. **Nasilająca się duszność i sinica.** Przerwij zajęcia, zapewnij pilną pomoc zgodnie z lokalną procedurą. Nie opóźniaj jej liczeniem CRB65 ani samodzielnym ustawianiem tlenu.
+6. **Osoba po leczeniu pyta o powrót do aktywności.** Uwzględnij stopniowy powrót po ocenie stanu, uzgodniony plan i instrukcję zgłoszenia pogorszenia. Nie gwarantuj określonej daty ustąpienia kaszlu.
+
+Wsparcie oddechowe, antybiotykoterapia, płyny i leczenie powikłań wymagają kwalifikacji klinicznej. Uczestnik pomaga zrozumieć plan otrzymany od personelu, nie zmienia dawkowania ani czasu leczenia. Wyjaśnia potrzebę ponownego kontaktu w razie pogorszenia, nowych niepokojących objawów lub braku oczekiwanej poprawy [5]. W edukacji profilaktycznej można omówić higienę rąk, szczepienia zgodne z zaleceniami i unikanie dymu, bez obiecywania całkowitej ochrony.
+
+## 6. Karta oceny kompetencji
+
+Przygotuj SBAR: sytuacja z godziną, istotne tło, aktualna obserwacja (dane i ich ograniczenia), prośba o określony następny krok. Punktacja 0–2 za kontekst i objawy, poprawność skal, poprawny odczyt badań, granice uprawnień oraz adekwatną reakcję alarmową. Próg 8/10; pominięcie zagrożenia wymaga powtórzenia stacji bez względu na wynik. Zaliczenie nie daje uprawnień klinicznych.
+
+## Bibliografia
+
+1. CDC. About Pneumonia. Aktualizacja 2026. [Źródło](https://www.cdc.gov/pneumonia/about/).
+2. NICE. Pneumonia: diagnosis and management. NG250, 2025. [Zalecenia](https://www.nice.org.uk/guidance/NG250/chapter/recommendations).
+3. American Thoracic Society. Treatment with Antibiotics and Steroids in Adults with Pneumonia Addressed in Latest Clinical Practice Guideline. 2025. [Oficjalne omówienie zaleceń](https://site.thoracic.org/press-releases/treatment-with-antibiotics-and-steroids-in-adults-with-pneumonia-addressed-in-latest-clinical-practice-guideline).
+4. American Thoracic Society. ATS Adult Reading List, dział Pneumonia: aktualizacja wytycznych i stanowisko IDSA. [Źródło](https://site.thoracic.org/learning/professional-development-for-early-and-mid-career-professionals/ats-adult-reading-list).
+5. NICE. Pneumonia: diagnosis and management, QS110, Quality statement 4: Information about community-acquired pneumonia. [Źródło](https://www.nice.org.uk/guidance/qs110/chapter/Quality-statement-4-Information-about-community-acquired-pneumonia).
+
+Dostęp: 24.12.2026. Do niezależnej recenzji pulmonologicznej i próby importu Moodle.
