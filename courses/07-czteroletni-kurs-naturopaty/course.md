@@ -87,6 +87,7 @@
 - **Moduł 31:** Diagnostyka nefrologiczna, urologiczna i ginekologiczna
   - [31.1. Diagnostyka nefrologiczna, urologiczna i ginekologiczna – praktyczny wywiad, dokumentacja i rozpoznawanie zagrożeń](31_1_diagnostyka_nefrologiczna_urologiczna_i_ginekologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 32:** Diagnostyka ortopedyczna i reumatologiczna
+  - [32.1. Diagnostyka ortopedyczna i reumatologiczna – praktyczny wywiad, dokumentacja i rozpoznawanie zagrożeń](32_1_diagnostyka_ortopedyczna_i_reumatologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 33:** Diagnostyka funkcjonalna i klasyfikacja ICF
 - **Moduł 34:** Diagnostyka laboratoryjna
 - **Moduł 35:** Diagnostyka obrazowa i elektroradiologia
