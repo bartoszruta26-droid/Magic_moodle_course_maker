@@ -1051,7 +1051,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 17.11. Liturgia godzin
 - Plik: `17_11_liturgia_godzin.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (637 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](17_11_liturgia_godzin.md)
 
 #### 17.12. Nabożeństwa i sakramentalia
 - Plik: `17_12_nabozenstwa_i_sakramentalia.md`
