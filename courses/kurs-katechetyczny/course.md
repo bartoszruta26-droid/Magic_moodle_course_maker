@@ -4758,7 +4758,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 88.7. Majątek i dziedziczenie
 - Plik: `88_07_majatek_i_dziedziczenie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (948 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](88_07_majatek_i_dziedziczenie.md)
 
 #### 88.8. Zabezpieczenie potrzeb dziecka
 - Plik: `88_08_zabezpieczenie_potrzeb_dziecka.md`
