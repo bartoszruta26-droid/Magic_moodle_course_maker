@@ -221,6 +221,7 @@
 - **Moduł 91:** Bioenergoterapia – podstawy historyczne, teoretyczne i krytyczne
   - [91.1. Bioenergoterapia – podstawy historyczne, teoretyczne i krytyczne](91_1_bioenergoterapia.md) — opracowanie praktyczne do recenzji.
 - **Moduł 92:** Bioenergoterapia praktyczna i dotyk wspierający
+  - [92.1. Bioenergoterapia praktyczna i dotyk wspierający – materiał praktyczny](92_1_bioenergoterapia_praktyczna_i_dotyk_wspierajacy.md) (do recenzji)
 - **Moduł 93:** Medycyna stylu życia i długowieczność
 
 ### Rok IV · Semestr VIII
