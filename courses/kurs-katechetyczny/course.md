@@ -3886,7 +3886,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 69.2. Kapłaństwo Syna Bożego
 - Plik: `69_02_kaplanstwo_syna_bozego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (700 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](69_02_kaplanstwo_syna_bozego.md)
 
 #### 69.3. Prawo Boże
 - Plik: `69_03_prawo_boze.md`
