@@ -7,7 +7,7 @@ book:
   intro_format: markdown
   numbering: 1
   customtitles: 0
-  revision: 4
+  revision: 5
   chapters:
     - title: "Przedmowa – służba bliźniemu w prawdzie, pięknie i sprawiedliwości"
       subchapter: false
@@ -24,6 +24,10 @@ book:
     - title: "Efekty kształcenia i kryteria weryfikacji – mapa kursu"
       subchapter: false
       content_file: "chapters/04-efekty-ksztalcenia-i-kryteria-weryfikacji.md"
+      hidden: false
+    - title: "Minimalna liczba godzin i organizacja nauczania"
+      subchapter: false
+      content_file: "chapters/05-minimalna-liczba-godzin-i-organizacja-nauczania.md"
       hidden: false
   completion:
     enabled: true
