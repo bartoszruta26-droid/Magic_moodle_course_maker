@@ -59,6 +59,7 @@
 - **Moduł 17:** Pierwsza pomoc i podstawy ratownictwa medycznego
   - [17.1. Pierwsza pomoc i podstawy ratownictwa medycznego – przygotowanie do działania i symulacja](17_1_pierwsza_pomoc_i_podstawy_ratownictwa_medycznego.md) – opracowanie praktyczne do recenzji.
 - **Moduł 18:** Medyczna pielęgnacja człowieka
+  - [18.1. Medyczna pielęgnacja człowieka – warsztat bezpiecznej pomocy w codziennej higienie](18_1_medyczna_pielegnacja_czlowieka.md) – opracowanie praktyczne do recenzji.
 - **Moduł 19:** Opieka medyczna i czynności opiekuńczo-medyczne
 - **Moduł 20:** Dermatologia pielęgnacyjna i podstawy leczenia ran
 - **Moduł 21:** Farmakologia i farmakoterapia
