@@ -320,8 +320,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `06_00_pojecie_prawa_w_teologii_i_filozofii.md`
 
 #### 6.1. Prawo wieczne (lex aeterna)
-- Plik: `06_01_prawo_wieczne_lex_aeterna.md`
-- Status: do opracowania
+- Plik: [06_01_prawo_wieczne_lex_aeterna.md](06_01_prawo_wieczne_lex_aeterna.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 6.2. Prawo Boże objawione (lex divina)
 - Plik: `06_02_prawo_boze_objawione_lex_divina.md`
