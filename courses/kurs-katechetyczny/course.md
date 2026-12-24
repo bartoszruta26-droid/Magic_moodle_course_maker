@@ -4484,7 +4484,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 81.4. Pieśń nad Pieśniami
 - Plik: `81_04_piesn_nad_piesniami.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](81_04_piesn_nad_piesniami.md)
 
 #### 81.5. Wesele w Kanie
 - Plik: `81_05_wesele_w_kanie.md`
