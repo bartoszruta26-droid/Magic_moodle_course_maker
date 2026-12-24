@@ -393,8 +393,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (827 słów, 3 pracownie, 6 przypadków)
 
 #### 7.5. Wolność sumienia i religii
-- Plik: `07_05_wolnosc_sumienia_i_religii.md`
-- Status: do opracowania
+- Plik: [07_05_wolnosc_sumienia_i_religii.md](07_05_wolnosc_sumienia_i_religii.md)
+- Status: opracowanie praktyczne do recenzji (921 słów, 3 pracownie, 6 przypadków)
 
 #### 7.6. Prawo do edukacji i rozwoju
 - Plik: `07_06_prawo_do_edukacji_i_rozwoju.md`
