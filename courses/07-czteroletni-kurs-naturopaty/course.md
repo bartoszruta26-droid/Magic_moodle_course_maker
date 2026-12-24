@@ -36,6 +36,7 @@
 - **Moduł 3:** Etyka medyczna, bioetyka i deontologia zawodowa
   - [3.1. Etyka medyczna, bioetyka i deontologia zawodowa – warsztat odpowiedzialnej praktyki](3_1_etyka_medyczna_bioetyka_i_deontologia_zawodowa.md) – opracowanie praktyczne do recenzji.
 - **Moduł 4:** Biologia medyczna i cytologia
+  - [4.1. Biologia medyczna i cytologia – od modelu komórki do krytycznej oceny obserwacji](4_1_biologia_medyczna_i_cytologia.md) – opracowanie praktyczne do recenzji.
 - **Moduł 5:** Genetyka, epigenetyka i biologia molekularna
 - **Moduł 6:** Histologia i embriologia
 - **Moduł 7:** Anatomia prawidłowa człowieka
