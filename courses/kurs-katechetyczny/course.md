@@ -3210,7 +3210,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 57.7. Przemoc religijna i duchowa
 - Plik: `57_07_przemoc_religijna_i_duchowa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (962 słowa, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](57_07_przemoc_religijna_i_duchowa.md)
 
 #### 57.8. Bezpieczna rozmowa duszpasterska
 - Plik: `57_08_bezpieczna_rozmowa_duszpasterska.md`
