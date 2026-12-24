@@ -168,7 +168,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 3.8. Odkupienie, zmartwychwstanie i zbawienie
 - Plik: `03_08_odkupienie_zmartwychwstanie_i_zbawienie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (927 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](03_08_odkupienie_zmartwychwstanie_i_zbawienie.md)
 
 #### 3.9. Duch Święty jako Dawca życia i uświęcenia
 - Plik: `03_09_duch_swiety_jako_dawca_zycia_i_uswiecenia.md`
