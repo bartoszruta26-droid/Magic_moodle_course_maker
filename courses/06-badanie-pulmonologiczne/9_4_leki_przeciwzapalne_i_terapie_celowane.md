@@ -1,0 +1,87 @@
+# 9.4. Leki przeciwzapalne i terapie celowane
+
+> Materiał dydaktyczny do recenzji klinicznej. Dane są fikcyjne. Uczestnicy analizują dokumentację i ćwiczą komunikację, nie kwalifikują rzeczywistych chorych do terapii biologicznej, nie wykonują iniekcji, nie zmieniają leków ani nie prowadzą immunosupresji.
+
+## 1. Cel i punkt wyjścia
+
+Zapalenie dróg oddechowych w astmie oraz zmiany zapalne i włókniste w chorobach śródmiąższowych płuc (ILD) mają odmienne mechanizmy. Określenie „lek przeciwzapalny” nie przesądza o wskazaniu ani bezpieczeństwie w konkretnym rozpoznaniu. Terapia celowana zwykle odnosi się do wybranego mechanizmu lub grupy pacjentów; nie jest uniwersalnym rozwiązaniem przy każdej duszności.
+
+Uczestnik potrafi porównać klasy leków, odróżnić kontrolę objawów i ryzyka zaostrzeń od doraźnego leczenia ostrego napadu, określić, jakie informacje są potrzebne do oceny skuteczności i bezpieczeństwa, oraz rozpoznać sytuację wymagającą pilnej konsultacji. Materiał uzupełnia rozdziały 9.2 i 9.3, bez zastępowania ich zasad terapii wziewnej.
+
+## 2. Stacja A: karta porównania leków
+
+| Klasa lub cel | Przykład | Znaczenie w odpowiednim kontekście | Na co zwrócić uwagę w dokumentacji |
+|---|---|---|---|
+| Antagonista receptora leukotrienowego | Montelukast | Wybrana terapia kontrolująca, nie lek ratunkowy | Zgłoszone objawy neuropsychiatryczne, inne leki, stosowanie zgodne z planem |
+| Stabilizatory komórek tucznych (kromony) | Kromoglikan i nedokromil | Znaczenie historyczne w leczeniu astmy; nie aktualny podstawowy tor GINA | Odróżnić starsze źródło od aktualnej dostępności i wskazań |
+| Anti-IgE | Omalizumab | Leczenie dodatkowe wybranych chorych z ciężką astmą alergiczną | Udokumentowane uczulenie, przebieg, kwalifikacja specjalisty |
+| Anti-IL-5 lub anti-IL-5R | Mepolizumab, benralizumab | Leczenie wybranych chorych z ciężką astmą o fenotypie eozynofilowym | Historia eozynofilii, steroidy, zaostrzenia, kryteria programu |
+| Anti-IL-4Rα | Dupilumab | Wybrana terapia ciężkiej astmy z zapaleniem typu 2 | Biomarkery, choroby współistniejące, wskazanie |
+| Anti-TSLP | Tezepelumab | Wybrana dodatkowa terapia ciężkiej astmy | Kontrola astmy, zaostrzenia, bezpieczeństwo i kwalifikacja |
+
+GINA 2026 wskazuje mniejszą skuteczność LTRA w porównaniu z ICS, szczególnie w ograniczaniu zaostrzeń; wskazuje też wycofanie kromonów z globalnych schematów leczenia astmy [1]. Nie przenosimy tej informacji mechanicznie na wszystkie drogi podania i wskazania innych produktów. Dla montelukastu FDA wydała ostrzeżenie dotyczące ciężkich działań neuropsychiatrycznych [2]. W warunkach polskich lekarz i farmaceuta odnoszą się również do aktualnej Charakterystyki Produktu Leczniczego. Nie zastępujemy nimi glikokortykosteroidu wziewnego bez decyzji lekarza.
+
+Zadanie: w fikcyjnej liście leków zaznacz „leczenie bazowe”, „leczenie dodatkowe”, „lek na nagłe objawy zgodnie z planem” oraz „nieznana rola bez dokumentacji”. Nie wystarczy nazwa handlowa; potrzebne są substancja czynna, wskazanie i zalecenie prowadzącego.
+
+## 3. Stacja B: przygotowanie informacji do konsultacji astmy ciężkiej
+
+GINA 2026 podkreśla konieczność zweryfikowania rozpoznania, techniki inhalacyjnej, regularności leczenia, ekspozycji i współchorobowości przed rozważeniem terapii biologicznej [3]. Fenotyp i biomarkery, takie jak eozynofile i FeNO, pomagają specjaliście, ale pojedynczy wynik nie jest uniwersalnym kryterium dla każdego leku. Aktualne warunki rejestracyjne i refundacyjne są odrębnymi zbiorami kryteriów. EMA publikuje informacje o m.in. omalizumabie i tezepelumabie [4,5].
+
+```mermaid
+flowchart TD
+ A["Astma z utrzymującymi się problemami"] --> B["Sprawdzenie danych o rozpoznaniu i leczeniu"]
+ B --> C["Technika, regularność i czynniki towarzyszące"]
+ C --> D["Ocena fenotypu i ryzyka przez specjalistę"]
+ D --> E["Plan leczenia i cele uzgodnione z pacjentem"]
+ E --> F["Ocena objawów, zaostrzeń i bezpieczeństwa"]
+ F --> G["Decyzja zespołu o dalszym postępowaniu"]
+```
+
+Opis alternatywny: najpierw potwierdzenie jakości wcześniejszego leczenia, następnie specjalistyczne rozeznanie i ocena odpowiedzi. Schemat nie służy samodzielnej kwalifikacji.
+
+Fikcyjna karta X: trzy zaostrzenia w ciągu 12 miesięcy, zmiany leczenia, brak informacji o rzeczywistej technice inhalacji, eozynofile 420/µl przed i 110/µl po steroidzie ogólnoustrojowym. Uczestnik zapisuje obie daty, jednostki i kontekst terapii; nie traktuje niższej wartości jako jednoznacznego wykluczenia fenotypu ani wyższej jako gwarancji skuteczności leku.
+
+## 4. Stacja C: wskaźniki odpowiedzi
+
+Porównaj syntetyczne raporty tego samego pacjenta w dwóch okresach po sześć miesięcy, stosując tę samą definicję zaostrzenia.
+
+| Wskaźnik | Okres przed zmianą | Okres po zmianie | Zmiana |
+|---|---:|---:|---:|
+| Udokumentowane zaostrzenia | 4 | 2 | −2, względnie −50% |
+| Zgłoszone dni nieobecności w pracy | 12 | 5 | −7 dni |
+| FEV1 (% należnej) | 60 | 67 | +7 punktów procentowych |
+| Udokumentowane wizyty pilne | 2 | 1 | −1 |
+| Działania niepożądane | brak zgłoszeń | świąd po podaniu leku | wymaga opisu i oceny |
+
+Sprawdzenie: (4−2)/4 × 100 = 50%; zmiana FEV1 względna względem wartości wyjściowej wyniosłaby 7/60 × 100 = 11,67%, co jest odmienną wielkością niż 7 punktów procentowych. Nie utożsamiamy „brak zgłoszeń” z potwierdzonym brakiem zdarzeń. W pojedynczym przypadku poprawa po zmianie terapii nie dowodzi przyczynowości; ważne są porównywalne okresy, jakość danych, zmiany ekspozycji i innych leków. Wytyczne GINA opisują wielowymiarowy przegląd odpowiedzi na biologik [1,3]. Nie odstawia się samodzielnie leczenia bazowego po poprawie.
+
+## 5. Stacja D: choroby śródmiąższowe
+
+W ILD należy rozróżnić postać choroby, udział zapalenia i włóknienia, współchorobowości oraz tempo zmian. Immunomodulacja w ILD związanych z układową chorobą autoimmunologiczną i leczenie antyfibrotyczne nie są wymiennymi nazwami. ACR/CHEST 2023 (publikacja 2024) przedstawia zróżnicowane zalecenia, m.in. dla ILD związanej z twardziną układową, i wskazuje przeciwwskazania do rutynowego traktowania glikokortykosteroidów jako pierwszego leczenia SSc-ILD [6]. Wytyczne ATS/ERS/JRS/ALAT opisują progresję włóknienia PPF poza IPF i warunkowo zalecają nintedanib u odpowiednio dobranych chorych [7]. Nie każdy pacjent z włóknieniem wymaga immunosupresji.
+
+Przykład: raport Y wykazuje FVC 78% wartości należnej w styczniu i 72% w lipcu, wraz z nasileniem duszności. Zmiana bezwzględna to −6 punktów procentowych; względna ≈ −7,69%. Nie wyznacza ona rozpoznania PPF w izolacji. Przekaż jakość badań, informacje o objawach i opisie HRCT, chorobach współistniejących, infekcjach oraz tolerancji leczenia. Ocena progresji obejmuje wielowymiarowy obraz i wykluczenie alternatywnej przyczyny. Uczestnik nie zleca immunosupresji ani leczenia antyfibrotycznego.
+
+## 6. Sześć scenariuszy bezpieczeństwa
+
+1. Osoba chce użyć biologiku zamiast leku doraźnego podczas ostrej duszności. Rozpoznaj ryzyko, zastosuj procedurę nagłą i ustalony plan ratunkowy z personelem; biologik nie leczy napadu.
+2. Po montelukaście pojawiają się koszmary i pogorszenie nastroju. Zorganizuj szybki kontakt z personelem odpowiedzialnym za lek; przy bezpośrednim zagrożeniu samobójczym zapewnij pilną pomoc. FDA wskazuje potrzebę niezwłocznej konsultacji przy takich objawach [2].
+3. Po biologiku występują nagle duszność, obrzęk i objawy niestabilności krążenia. Podejrzenie anafilaksji wymaga natychmiastowej procedury ratunkowej, nie dalszego ćwiczenia.
+4. Po poprawie pacjent sam planuje zakończenie leczenia wziewnego. Wyjaśnij potrzebę konsultacji i nie zmieniaj planu; poprawa nie jest dowodem trwałego wyleczenia.
+5. Przy immunomodulacji chory zgłasza gorączkę i narastającą duszność. Potrzebna jest pilna ocena zakażenia lub innej przyczyny pogorszenia, nie automatyczne zwiększanie immunosupresji.
+6. W karcie biologiku brak daty podania i numeru serii. Odtwórz je z autoryzowanej dokumentacji w fikcyjnym ćwiczeniu; nie wymyślaj danych. Identyfikowalność produktu jest elementem bezpieczeństwa [5].
+
+## 7. Ocena
+
+Kryteria po 0–2: rozróżnienie klas i ról, kompletność danych, arytmetyka, ocena możliwych działań niepożądanych oraz przekaz do zespołu. Próg 8/10, niebezpieczna decyzja wymaga powtórzenia stacji. Nie sprawdzamy rzeczywistego podawania leków. Raport obejmuje także datę kolejnego przeglądu wyznaczoną przez lekarza.
+
+## Bibliografia
+
+1. Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2026. [Raport](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf).
+2. FDA. Boxed Warning about serious mental health side effects for montelukast. 2020. [Komunikat bezpieczeństwa](https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug).
+3. GINA. Difficult-to-treat & Severe Asthma Guide, 2026. [Poradnik](https://ginasthma.org/wp-content/uploads/2026/06/GINA-Severe-Asthma-Guide-2026-WEB-WMS.pdf).
+4. EMA. Xolair (omalizumab). [EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/xolair).
+5. EMA. Tezspire (tezepelumab). [Informacja o produkcie](https://www.ema.europa.eu/en/documents/product-information/tezspire-epar-product-information_en.pdf).
+6. ACR/CHEST. Guideline for Treatment of ILD in People with Systemic Autoimmune Rheumatic Diseases. 2023, publ. 2024. [Wytyczne](https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/acr.25348).
+7. ATS/ERS/JRS/ALAT. IPF (an Update) and Progressive Pulmonary Fibrosis in Adults. 2022. [Wytyczne](https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/).
+
+Dostęp: 24.12.2026. Do niezależnej recenzji pulmonologicznej i próby importu Moodle.
