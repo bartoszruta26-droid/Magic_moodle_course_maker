@@ -348,8 +348,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji
 
 #### 6.8. Godność człowieka jako fundament praw
-- Plik: `06_08_godnosc_czlowieka_jako_fundament_praw.md`
-- Status: do opracowania
+- Plik: [06_08_godnosc_czlowieka_jako_fundament_praw.md](06_08_godnosc_czlowieka_jako_fundament_praw.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 6.9. Dobro wspólne i granice kompetencji wspólnot
 - Plik: `06_09_dobro_wspolne_i_granice_kompetencji_wspolnot.md`
