@@ -245,6 +245,7 @@
 - **Moduł 109:** Seminarium dyplomowe i projekt końcowy
   - [109.1. Seminarium dyplomowe i projekt końcowy – planowanie, dowody i obrona](109_1_seminarium_dyplomowe_i_projekt_koncowy.md) – opracowanie praktyczne do recenzji.
 - **Moduł 110:** Egzaminy końcowe i walidacja kompetencji
+  - [110.1. Egzaminy końcowe i walidacja kompetencji](110_1_egzaminy_koncowe_i_walidacja_kompetencji.md) — opracowanie praktyczne do recenzji.
 
 ### Ścieżki specjalizacyjne
 
