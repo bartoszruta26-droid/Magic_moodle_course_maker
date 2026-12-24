@@ -5226,7 +5226,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 97.7. Regularna formacja moralna
 - Plik: `97_07_regularna_formacja_moralna.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (592 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](97_07_regularna_formacja_moralna.md)
 
 #### 97.8. Wsparcie duszpasterskie
 - Plik: `97_08_wsparcie_duszpasterskie.md`
