@@ -4497,7 +4497,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 81.5. Wesele w Kanie
 - Plik: `81_05_wesele_w_kanie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (641 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](81_05_wesele_w_kanie.md)
 
 #### 81.6. Nauczanie Chrystusa o małżeństwie
 - Plik: `81_06_nauczanie_chrystusa_o_malzenstwie.md`
