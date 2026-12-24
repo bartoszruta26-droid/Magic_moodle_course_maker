@@ -257,6 +257,7 @@
 - **Moduł 111:** Specjalizacja – naturopatia lecznicza
   - [111.1. Specjalizacja – naturopatia lecznicza: bezpieczne wspieranie zdrowia i współpraca z opieką medyczną](111_1_specjalizacja_naturopatia_lecznicza.md) — opracowanie praktyczne do recenzji.
 - **Moduł 112:** Specjalizacja – naturopatia pielęgnacyjna
+  - [112.1. Specjalizacja – naturopatia pielęgnacyjna: praktyczne wsparcie codziennego funkcjonowania](112_1_specjalizacja_naturopatia_pielegnacyjna.md) — opracowanie praktyczne do recenzji.
 - **Moduł 113:** Specjalizacja – naturopatia higieniczna
 - **Moduł 114:** Specjalizacja – naturopatia profilaktyczna
 - **Moduł 115:** Specjalizacja – naturopatia diagnostyczno-funkcjonalna
