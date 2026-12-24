@@ -403,8 +403,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (801 słów, 3 pracownie, 6 przypadków)
 
 #### 7.7. Prawo do założenia rodziny
-- Plik: `07_07_prawo_do_zalozenia_rodziny.md`
-- Status: do opracowania
+- Plik: [07_07_prawo_do_zalozenia_rodziny.md](07_07_prawo_do_zalozenia_rodziny.md)
+- Status: opracowanie praktyczne do recenzji (719 słów, 3 pracownie, 6 przypadków)
 
 #### 7.8. Prawo do pracy i godnego wynagrodzenia
 - Plik: `07_08_prawo_do_pracy_i_godnego_wynagrodzenia.md`
