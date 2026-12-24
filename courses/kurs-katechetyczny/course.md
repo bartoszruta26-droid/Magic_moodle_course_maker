@@ -340,8 +340,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji
 
 #### 6.6. Relacja prawa, dobra, wolności i sprawiedliwości
-- Plik: `06_06_relacja_prawa_dobra_wolnosci_i_sprawiedliwosci.md`
-- Status: do opracowania
+- Plik: [06_06_relacja_prawa_dobra_wolnosci_i_sprawiedliwosci.md](06_06_relacja_prawa_dobra_wolnosci_i_sprawiedliwosci.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 6.7. Sumienie jako sąd rozumu praktycznego
 - Plik: `06_07_sumienie_jako_sad_rozumu_praktycznego.md`
