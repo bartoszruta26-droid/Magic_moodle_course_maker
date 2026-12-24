@@ -3908,7 +3908,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 69.4. Prawo naturalne
 - Plik: `69_04_prawo_naturalne.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (645 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](69_04_prawo_naturalne.md)
 
 #### 69.5. Prawo rodowe i osobowe
 - Plik: `69_05_prawo_rodowe_i_osobowe.md`
