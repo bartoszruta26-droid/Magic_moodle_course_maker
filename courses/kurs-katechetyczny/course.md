@@ -2526,7 +2526,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.1. Struktura celebracji
 - Plik: `46_01_struktura_celebracji.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (866 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](46_01_struktura_celebracji.md)
 
 #### 46.2. Obrzędy wstępne
 - Plik: `46_02_obrzedy_wstepne.md`
