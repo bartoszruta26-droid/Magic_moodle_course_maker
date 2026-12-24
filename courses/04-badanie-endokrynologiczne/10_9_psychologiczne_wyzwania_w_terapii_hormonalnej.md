@@ -1,0 +1,80 @@
+# 10.9. Psychologiczne wyzwania w terapii hormonalnej
+
+## Cele praktyczne i bezpieczeństwo
+
+Długotrwałe leczenie hormonalne może wpływać na codzienną organizację życia, poczucie sprawczości, relacje, sen, pracę oraz samopoczucie. Wpływ zależy od rozpoznania, rodzaju leczenia, indywidualnej tolerancji, chorób współistniejących i sytuacji psychospołecznej. Nie należy automatycznie przypisywać każdego objawu psychicznego hormonom lub każdej trudności emocjonalnej brakowi współpracy pacjenta.
+
+Uczestnik nauczy się zbierać uporządkowaną informację o doświadczeniu leczenia, rozpoznawać różne rodzaje barier, porównywać oczekiwania z uzgodnionymi celami, przygotowywać pytania do zespołu oraz monitorować obciążenie i dobrostan w granicach kompetencji. Zajęcia nie obejmują przepisywania leków, samodzielnej zmiany lub odstawiania leczenia hormonalnego, rzeczywistych badań ani diagnozowania zaburzeń psychicznych. Wszystkie karty są fikcyjne.
+
+## 1. Adaptacja do długotrwałej terapii
+
+Osoba może potrzebować czasu, aby zrozumieć cel leczenia, nauczyć się rutyny, zorganizować wizyty i włączyć zalecenia w pracę lub życie rodzinne. NICE CG76 podkreśla konieczność rozpoznawania potrzeb i obaw dotyczących przyjmowania leków oraz regularnego przeglądu tych doświadczeń [1]. ADA 2027, w odniesieniu do cukrzycy, uwzględnia edukację, indywidualne warunki, dobrostan i potrzeby psychospołeczne w opiece [2]. Nie oznacza to przenoszenia zaleceń diabetologicznych na wszystkie terapie hormonalne.
+
+| Obszar | Fikcyjny przykład | Informacja do przekazania zespołowi |
+|---|---|---|
+| Oczekiwania | Osoba przewiduje natychmiastową poprawę wszystkich objawów | Co uzgodniono jako cel i czas kontroli? |
+| Obciążenie | Liczne wizyty i trudność z dojazdem | Kiedy, gdzie i dlaczego powstaje luka? |
+| Wątpliwości | Obawa przed długotrwałym leczeniem | Jakie pytania wymagają wyjaśnienia? |
+| Objawy | Pogorszenie snu po zmianie terapii | Początek, nasilenie, inne możliwe czynniki |
+| Relacje | Obawy przed ujawnieniem choroby w pracy | Poszanowanie prywatności i preferencji |
+| Dostęp | Przerwane zaopatrzenie w lek | Pilna ocena ciągłości z właściwą placówką |
+
+## 2. Oczekiwania, działania niepożądane i zmiana leczenia
+
+Celem rozmowy jest poznanie doświadczeń pacjenta, a nie przekonanie go za wszelką cenę do przyjęcia określonego leku. Wspólne podejmowanie decyzji według NICE NG197 obejmuje rozważanie dostępnych opcji, korzyści, ryzyka, preferencji i terminu przeglądu [3]. Informacja o działaniu preparatu oraz wyborze opcji medycznych należy do uprawnionego zespołu.
+
+Gdy pacjent zgłasza nowe objawy, należy odróżnić ich następstwo czasowe od udowodnionego związku przyczynowego. Nie wolno obiecywać, że wszystkie ustąpią po przestawieniu dawki ani zachęcać do testowego odstawienia leku. W niektórych chorobach przerwanie substytucji, np. glikokortykosteroidów w niewydolności nadnerczy, może mieć poważne konsekwencje; Endocrine Society akcentuje edukację, monitorowanie i przygotowanie na sytuacje nagłe [4]. Insulina w cukrzycy typu 1 jest kolejnym przykładem terapii, której nie wolno bezpiecznie zastąpić prostą decyzją dydaktyczną.
+
+W razie nagłej utraty przytomności, zaburzeń świadomości, ciężkich wymiotów z osłabieniem lub bezpośredniego zagrożenia własnego życia należy organizować pilną pomoc, w stanie zagrożenia życia 112/999. Nie przypisuje się takiego pogorszenia jedynie lękowi. Osoba powinna otrzymać kliniczny plan działania w nagłych sytuacjach odpowiedni do rozpoznania; niniejszy materiał go nie ustanawia.
+
+## 3. Monitorowanie dobrostanu i satysfakcji
+
+| Dane | Sposób zapisu | Interpretacja |
+|---|---|---|
+| Objaw | Kiedy wystąpił i jaki ma charakter | Obserwacja, nie diagnoza |
+| Funkcjonowanie | Czynność, na którą wpływa | Istotny punkt odniesienia |
+| Dobrostan | Samoocena, np. 0–10, z opisem skali | Nie zastępuje narzędzia walidowanego |
+| Obciążenie leczeniem | Czas, koszty, wysiłek organizacyjny | Bariery mogą wynikać z systemu |
+| Przyjmowanie leku | Dane zgłaszane przez osobę, bez osądu | Nie dowodzi skuteczności ani bezpieczeństwa |
+| Kolejny krok | Uzgodniona konsultacja | Sprawdzenie, czy kontakt nastąpił |
+
+Nie kopiujemy chronionych formularzy przesiewowych. ADA 2027 wskazuje znaczenie oceny obciążenia cukrzycą i objawów psychicznych, z odpowiednim dalszym rozpoznaniem i skierowaniem [2]. Sam wynik przesiewowy nie jest diagnozą.
+
+## 4. Trzy pracownie
+
+### A. Dziennik doświadczeń (25 minut)
+
+Fikcyjna osoba zapisuje dobrostan przez pięć dni: 4, 5, 5, 6, 5. Średnia 5,0. Czas przeznaczony na organizację leczenia: 20, 35, 25, 40, 30 minut; razem 150 minut, średnio 30 minut dziennie. Wskaźniki opisują obciążenie i odczucie w tych dniach, nie skuteczność leczenia. Uczestnik wskazuje dwa potencjalne czynniki zakłócające, np. zmianę grafiku i sen, oraz pytanie do lekarza dotyczące nowych objawów.
+
+### B. Bariery i wspólna decyzja (25 minut)
+
+Fikcyjna osoba pominęła część planowanych przyjęć z powodu pracy zmianowej i trudności z realizacją recepty. Grupa rozdziela bariery praktyczne i obawy. Tworzy listę pytań do preskrybenta lub farmaceuty o bezpieczny sposób organizacji i dostępność leku. Nie ustala samodzielnie, czy i kiedy przyjąć pominiętą dawkę. Jeśli odnotowano 24 zgłoszone przyjęcia z 28 przewidzianych okazji, udział wynosi 85,71%. Nie stanowi to progu klinicznego ani podstawy zmiany dawki.
+
+### C. Informacja o dobrostanie (25 minut)
+
+Fikcyjny pacjent obawia się, że powiedzenie o zmęczeniu lub pogorszeniu nastroju doprowadzi do utraty leczenia. Uczestnik przygotowuje neutralną odpowiedź, zapraszając do zgłoszenia obaw i wyjaśniając, że właściwy zespół ocenia medyczne i psychospołeczne potrzeby. Sprawdza, czy ustalono osobę odpowiedzialną, termin przeglądu i sposób uzyskania pilnej pomocy, jeżeli wystąpi pogorszenie.
+
+## 5. Sześć fikcyjnych przypadków
+
+| Przypadek | Praktyczna odpowiedź |
+|---|---|
+| Leczenie tarczycy i nowe trudności ze snem | Odnotować czas i inne okoliczności, przekazać lekarzowi |
+| Cukrzyca i obciążenie codziennymi decyzjami | Zaproponować kontakt z zespołem diabetologicznym i odpowiednim wsparciem |
+| Brak dostępu do substytucji w niewydolności nadnerczy | Pilnie skontaktować się z właściwym zespołem; nie zastępować preparatu samodzielnie |
+| Obawa przed skutkami leczenia hormonami płciowymi | Poszanować wartości i prywatność, omówić pytania z klinicystą |
+| Pogorszenie samooceny mimo prawidłowych wyników | Nie lekceważyć doświadczenia, rozważyć profesjonalne wsparcie |
+| Bezpośrednie zagrożenie życia w kryzysie psychicznym | Natychmiast wezwać pomoc, nie ograniczać się do pouczenia [5] |
+
+## 6. Kryteria zaliczenia
+
+20 punktów: dokumentacja, obliczenia, komunikacja wspierająca, granice kliniczne i bezpieczeństwo (po 4). Minimum 15/20 i brak błędu krytycznego: zachęty do odstawienia hormonalnego leczenia, nieuprawnionej diagnozy, pominięcia pilnego zagrożenia lub naruszenia prywatności. Wyniki ocenia się w kontekście indywidualnym i ponownie ustala potrzeby przy zmianie sytuacji.
+
+## Bibliografia
+
+1. NICE. Medicines adherence: involving patients in decisions about prescribed medicines and supporting adherence. CG76. https://www.nice.org.uk/guidance/cg76
+2. American Diabetes Association. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well
+3. NICE. Shared decision making. NG197. https://www.nice.org.uk/guidance/ng197
+4. Endocrine Society. Primary Adrenal Insufficiency Guideline Resources. https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency
+5. Pacjent.gov.pl. Pomoc psychiatryczna i leczenie uzależnień. https://pacjent.gov.pl/pomoc-psychiatryczna-i-leczenie-uzaleznien
+
+Sprawdzenie źródeł: 24.12.2026. Materiał do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
