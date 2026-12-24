@@ -187,6 +187,7 @@
 - **Moduł 71:** Terapia zajęciowa – MED.13
   - [71.1. Terapia zajęciowa – MED.13 – materiał praktyczny](71_1_terapia_zajeciowa_med13.md) (do recenzji)
 - **Moduł 72:** Muzykoterapia medyczna i terapia dźwiękiem
+  - [72.1. Muzykoterapia medyczna i terapia dźwiękiem – materiał praktyczny](72_1_muzykoterapia_medyczna_i_terapia_dzwiekiem.md) (do recenzji)
 - **Moduł 73:** Arteterapia i terapia ekspresyjna
   - [73.1. Bezpieczne zajęcia twórcze oraz granice arteterapii klinicznej](73_1_arteterapia_i_terapia_ekspresyjna.md) — szkic do recenzji.
 - **Moduł 74:** Integracja sensoryczna i terapia neurorozwojowa
