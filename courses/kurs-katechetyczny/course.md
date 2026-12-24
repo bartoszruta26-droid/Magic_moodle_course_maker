@@ -3932,7 +3932,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 69.6. Powołanie do pasterzowania Ludowi Bożemu
 - Plik: `69_06_powolanie_do_pasterzowania_ludowi_bozemu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (661 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](69_06_powolanie_do_pasterzowania_ludowi_bozemu.md)
 
 #### 69.7. Nauczanie, uświęcanie i pasterzowanie
 - Plik: `69_07_nauczanie_uswiecanie_i_pasterzowanie.md`
