@@ -5503,7 +5503,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 106.3. Ocena umiejętności
 - Plik: `106_03_ocena_umiejetnosci.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (1135 słów, 3 pracownie, 6 stacji); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](106_03_ocena_umiejetnosci.md)
 
 #### 106.4. Samoocena uczestnika
 - Plik: `106_04_samoocena_uczestnika.md`
