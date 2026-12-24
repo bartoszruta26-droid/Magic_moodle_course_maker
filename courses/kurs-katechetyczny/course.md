@@ -5513,7 +5513,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 106.4. Samoocena uczestnika
 - Plik: `106_04_samoocena_uczestnika.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (977 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](106_04_samoocena_uczestnika.md)
 
 #### 106.5. Portfolio
 - Plik: `106_05_portfolio.md`
