@@ -1,0 +1,88 @@
+# 101.1. Integracyjne programy profilaktyczne i prehabilitacyjne – projektowanie, dostępność i pomiar efektów
+
+> Praktyczny podrozdział modułu 101, do recenzji. Ćwiczenia dotyczą fikcyjnych osób dorosłych i symulacji organizacji wsparcia. Nie są instrukcją kwalifikacji do zabiegu, samodzielnego badania wysiłkowego ani zmiany leczenia. Termin operacji, przeciwwskazania, zakres przygotowania oraz kliniczne punkty końcowe ustala zespół medyczny.
+
+## 1. Cele i rozróżnienie dwóch ścieżek
+
+Profilaktyka ogranicza ryzyko choroby lub jej następstw, natomiast prehabilitacja przygotowuje osobę do przewidywanego obciążenia zdrowotnego, szczególnie planowanego leczenia operacyjnego. Nie są to pojęcia zamienne. Program profilaktyczny może dotyczyć osoby bez rozpoznania; prehabilitacja wymaga znajomości planu leczenia i koordynacji z zespołem. Rehabilitacja po zabiegu odpowiada na aktualny stan i zalecenia pooperacyjne. Nie należy zakładać, że wcześniejszy plan może zostać po operacji automatycznie wznowiony.
+
+Po zajęciach słuchacz umie zdefiniować grupę docelową, odróżnić promocję zdrowia od przesiewu i oceny objawów, połączyć działania edukacyjne z autoryzowanymi zadaniami zespołu, wskazać kryteria skierowania oraz zaplanować ocenę wykonania. Potrafi wyjaśnić pacjentowi, że udział jest dobrowolny, nie zastępuje wizyty i nie gwarantuje wyniku.
+
+## 2. Warsztat organizacji programu profilaktycznego
+
+Potrzebne są fikcyjne karty uczestników, dostęp do publicznych informacji o programach NFZ, arkusz kalendarza, formularz zgody na udział w zajęciach oraz pusty rejestr wykonania. Nie logujemy się na cudze konta IKP, nie zbieramy PESEL ani dokumentacji medycznej. Praca z prawdziwymi danymi wymaga odrębnej podstawy, zabezpieczeń i konkretnego zakresu dostępu.
+
+1. Określ adresata i problem: np. osoby dorosłe z utrudnionym dostępem do profilaktyki, a nie „wszyscy potrzebujący detoksu”.
+2. Ustal cel operacyjny, który można zmierzyć: uczestnik umie wskazać właściwą drogę do bilansu zdrowia, przygotowuje listę pytań i zna termin następnego działania.
+3. Sprawdź aktualne kryteria kwalifikacji i zasady programu w źródle oficjalnym. W Polsce program „Moje Zdrowie” jest realizowany przez POZ dla dorosłych zgodnie z warunkami opisanymi na portalu pacjent.gov.pl; obejmuje ankietę, badania według kwalifikacji i omówienie indywidualnego planu zdrowotnego [1]. To personel POZ rozstrzyga kwestie medyczne.
+4. Oceń przeszkody: koszt dojazdu, zmiany robocze, bariera językowa, dostęp cyfrowy, opieka nad dzieckiem, niepełnosprawność. Zaproponuj rozwiązanie organizacyjne zależne od wyboru osoby.
+5. Dopasuj edukację: rozmowa o ruchu, śnie, odżywianiu i zachowaniach zdrowotnych, w granicach otrzymanych zaleceń. WHO ujmuje ruch także jako codzienną aktywność i podkreśla dostosowanie jej do możliwości [2]. Globalne zalecenia populacyjne nie stanowią automatycznego zalecenia treningowego przed operacją.
+6. Oddziel osobę z nowym objawem od grupowej ścieżki przesiewowej. Aktualnych dolegliwości nie odkłada się do terminu bilansu.
+7. Zakończ umówieniem przeglądu: czy uczestnik wie, gdzie się zgłosić, jakie pytanie pozostaje niewyjaśnione, czy potrzebuje dostępnej alternatywy dla rozwiązania cyfrowego?
+
+### Karta planu
+
+| Pole | Przykład |
+|---|---|
+| Grupa | Dorośli mający trudności z dostępem do informacji o profilaktyce |
+| Potrzeba | Niezrozumiały proces zapisania się i odbioru wyników |
+| Cel | Uczestnik potrafi samodzielnie wskazać pierwszy krok |
+| Działanie | Omówienie oficjalnej informacji, wydruk ścieżki |
+| Odpowiedzialność | Edukator pomaga zrozumieć proces; POZ ocenia kwalifikację |
+| Ocena | Teach-back, odnotowany wybór uczestnika, dobrowolny kontakt kontrolny |
+| Ryzyko | Udostępnienie danych logowania; odroczenie wizyty z powodu objawu |
+| Zabezpieczenie | Brak dostępu do konta; osobna ścieżka dla objawów alarmowych |
+
+## 3. Warsztat przygotowania do planowanego zabiegu
+
+Przykład symulacji: osoba oczekuje na zabieg jamy brzusznej. Chirurg ustalił termin za trzy tygodnie, koordynator przekazał dane kontaktowe poradni, lecz indywidualna ocena wysiłkowa i żywieniowa nie została jeszcze przeprowadzona.
+
+Pierwsze zadanie polega na odróżnieniu tego, co można zorganizować od ręki, od tego, co wymaga kwalifikacji. Można pomóc w zaplanowaniu transportu, przygotowaniu listy leków, zidentyfikowaniu wsparcia w domu, zapisaniu kontaktu do zespołu, sformułowaniu pytań o przygotowanie oraz omówieniu dostępnych terminów. Nie wolno wyznaczać obciążeń treningowych ani zalecać samodzielnego przyjmowania preparatów, odstawiania leków, głodzenia lub opóźnienia operacji.
+
+NICE NG180 obejmuje planowanie opieki okołooperacyjnej, wspólne podejmowanie decyzji, ocenę ryzyka i przesiew żywieniowy przed odpowiednimi rodzajami operacji [3]. W praktyce osoba wspierająca sprawdza, czy pacjent ma ustaloną ścieżkę oceny, a nie przejmuje jej prowadzenie.
+
+| Składnik | Przygotowanie organizacyjne | Decyzja kliniczna |
+|---|---|---|
+| Ruch | Dostęp do miejsca, transport, zapis wykonanych uzgodnionych zajęć | Rodzaj, intensywność, przeciwwskazania i progresja |
+| Odżywianie | Zakupy zgodne z planem, pomoc w posiłkach, zgłoszenie trudności | Ocena stanu odżywienia, wskazanie diety i preparatów |
+| Wsparcie psychiczne | Wysłuchanie obaw, ustalenie kontaktu, spokojne wyjaśnienie planu | Ocena i leczenie zaburzeń psychicznych przez odpowiedniego specjalistę |
+| Tytoń i alkohol | Bez stygmatyzacji zapytać o chęć wsparcia, wskazać konsultację | Plan leczenia uzależnienia i bezpieczeństwo odstawienia |
+| Przygotowanie domu | Dostęp do toalety, usunięcie przeszkód na drodze, pomoc rodziny za zgodą | Indywidualna ocena funkcjonalna, dobór urządzeń pomocniczych |
+| Edukacja | Spis pytań, czytelna informacja, teach-back | Ustalenie i zmiana zaleceń przez zespół operacyjny |
+
+W każdej kolejnej rozmowie zapytaj, co się zmieniło od ostatniego kontaktu. Nowe objawy, zmiana terminu, infekcja lub pogorszenie stanu ogólnego wymagają ponownego uzgodnienia planu. Nie wykonuj demonstracyjnego testu maksymalnego wysiłku na pacjencie. W razie bólu w klatce piersiowej, ciężkiej duszności, omdlenia czy nagłych objawów neurologicznych przerwij zwykłą czynność i wezwij pomoc ratunkową 112/999.
+
+## 4. Mierzenie efektu bez nadinterpretacji
+
+Rozdziel mierniki procesu, bezpieczeństwa, wyniku funkcjonalnego i zdarzeń klinicznych. Miernik wykonania nie jest automatycznie dowodem korzyści klinicznej. Przykładowo: w fikcyjnym grupowym programie edukacyjnym zaproszono 40 osób, zgłosiło się 24, warsztat ukończyło 20, a poprawną odpowiedź w teach-back uzyskało 18 osób. Zasięg zgłoszeń wynosi 24/40 = 60%; ukończenie wśród zapisanych 20/24 = 83,3%; poprawne odpowiedzi wśród kończących 18/20 = 90%. W odniesieniu do wszystkich zaproszonych poprawną odpowiedź odnotowano dla 18/40 = 45%, pozostałych nie należy uznać automatycznie za osoby, które odpowiedziały błędnie. Zmienione mianowniki zmieniają znaczenie procentów.
+
+Pierwotne badanie randomizowane PREHAB (2023) porównywało nadzorowany program wieloskładnikowy z opieką standardową u osób zakwalifikowanych do operacji raka jelita grubego [4]. Ciężkie powikłania odnotowano u 21/123 osób wobec 38/128. Różnica surowych odsetków wynosi około 12,6 punktu procentowego na korzyść prehabilitacji. Nie wszystkie wyniki były równie jednoznaczne: różnica dystansu sześciominutowego marszu po czterech tygodniach, skorygowana o stan wyjściowy, miała przedział ufności obejmujący zero. To ćwiczenie interpretacji wyników grupowych, a nie wyliczanie indywidualnej szansy dla pacjenta. Nadzorowany program w określonej populacji nie daje podstaw do samodzielnego odtworzenia intensywnego treningu w domu ani do przesunięcia zabiegu.
+
+Rejestr bezpieczeństwa powinien zawierać zdarzenie, datę, przerwanie aktywności, przekazanie do zespołu i status odpowiedzi. Brak wpisów może oznaczać brak informacji, niekoniecznie brak zdarzeń.
+
+## 5. Sześć przypadków do odegrania
+
+**A.** Osoba nie korzysta z internetu i chce skorzystać z profilaktyki. Pomóż odszukać oficjalną ścieżkę w POZ, wydrukuj informację; nie prosisz o hasło do IKP. Ocenia się, czy uczestnik zna następny krok.
+
+**B.** Pacjent zauważa krew w stolcu i chce czekać na rutynowe badanie przesiewowe. Wyjaśnij, że nowy objaw wymaga oceny medycznej niezależnie od planowanego przesiewu; przy znacznej utracie krwi lub omdleniu potrzebna jest pomoc natychmiastowa.
+
+**C.** Osoba przed zabiegiem planuje rozpoczęcie intensywnych ćwiczeń z internetu. Nie kopiuj programu badawczego. Ustal kontakt z zespołem, pomóż spisać pytania o ocenę, aktywność bezpieczną do czasu kwalifikacji i sposób zgłaszania objawów.
+
+**D.** Pacjent gubi masę ciała i sam wykluczył liczne produkty, ponieważ chce „przygotować organizm”. Zgłoś trudność zespołowi i dietetykowi; pomóż opisać dotychczasowy sposób jedzenia, bez ustalania własnych restrykcji.
+
+**E.** Termin operacji przyspieszono. Pacjent obawia się, że nie zdąży ukończyć programu. Zaktualizuj plan z koordynatorem. Nie zapewniaj, że ukończenie prehabilitacji jest warunkiem takiego samego wyniku, ani nie nakłaniaj do przesunięcia zabiegu.
+
+**F.** Organizator chce pochwalić się „90% redukcją ryzyka choroby” na podstawie ćwiczenia teach-back. Zatrzymaj błędną interpretację: 90% to odsetek poprawnych odpowiedzi wśród kończących. Poproś o rzeczywiste dane kliniczne, jeśli chce ocenić efekty zdrowotne.
+
+## 6. Zaliczenie i pętla poprawy jakości
+
+W parach przygotuj kartę dla jednego z przypadków, odegraj pięciominutową rozmowę wstępną i przekaż sprawę właściwemu członkowi zespołu. Obserwator ocenia 0–2 pkt w sześciu obszarach: cel i grupa; rozdzielenie profilaktyki od diagnostyki i prehabilitacji; dostępność; zakres kompetencji; mierniki; bezpieczeństwo. Roboczy próg 10/12, krytyczny błąd bezpieczeństwa wymaga powtórki niezależnie od punktów. Zapisz jedną zmianę na kolejny przebieg programu, osobę odpowiedzialną i termin sprawdzenia. Nie rozszerzaj zakresu bez ponownej oceny wykonalności i uprawnień.
+
+## 7. Bibliografia
+
+1. Pacjent.gov.pl. Program Moje Zdrowie [Internet; cyt. 24 XII 2026]. Dostępne: https://pacjent.gov.pl/program-moje-zdrowie/
+2. World Health Organization. WHO guidelines on physical activity and sedentary behaviour. Geneva: WHO; 2020. Dostępne: https://www.who.int/publications/i/item/9789240015128
+3. National Institute for Health and Care Excellence. Perioperative care in adults. NG180. 2020 [cyt. 24 XII 2026]. Dostępne: https://www.nice.org.uk/guidance/ng180/chapter/Recommendations
+4. Molenaar CJL, Minnella EM, Coca-Martinez M, et al. Effect of multimodal prehabilitation on reducing postoperative complications and enhancing functional capacity following colorectal cancer surgery: the PREHAB randomized clinical trial. JAMA Surg. 2023. Dostępne: https://jamanetwork.com/journals/jamasurgery/fullarticle/2803109
+
+Status: pierwsze praktyczne opracowanie podrozdziału 101.1; recenzja kliniczna i próba importu Moodle nadal wymagane.
