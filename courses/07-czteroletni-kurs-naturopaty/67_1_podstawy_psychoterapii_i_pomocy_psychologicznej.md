@@ -1,0 +1,79 @@
+# 67.1. Podstawy psychoterapii i pomocy psychologicznej
+
+## 1. Cel i zakres zajęć
+
+Pomoc psychologiczna, psychoterapia oraz leczenie psychiatryczne to pojęcia związane ze zdrowiem psychicznym, lecz nie tożsame. Psychoterapia stanowi ustrukturyzowane postępowanie prowadzone przez odpowiednio przygotowaną osobę; dobór metody i wskazań wynika z oceny klinicznej, celów i sytuacji pacjenta. Codzienne życzliwe wsparcie nie staje się psychoterapią przez zastosowanie fachowego nazewnictwa. Kurs naturopatii nie daje kwalifikacji psychoterapeuty, psychologa ani psychiatry.
+
+Uczestnik potrafi rozpoznać rodzaje pomocy, prowadzić rozmowę wspierającą bez diagnozy i nacisku, ustalić granice odpowiedzialności, wskazać dostępną ścieżkę profesjonalnej pomocy oraz odnotować faktyczne ustalenia. Ćwiczenia wykorzystują wyłącznie fikcyjne karty, nie odtwarzanie własnych urazów, prób samobójczych czy doświadczeń przemocy. Każdy może odstąpić od zajęć bez ujawniania przyczyny.
+
+## 2. Różnice między formami pomocy
+
+| Forma | Charakter | Granice w kursie |
+|---|---|---|
+| Wsparcie społeczne | Życzliwa obecność, pomoc organizacyjna | Nie diagnozować i nie narzucać zwierzeń |
+| Pierwsza pomoc psychologiczna | Humanitarna, doraźna pomoc w następstwie kryzysu | Nie zastępuje pilnej pomocy ani leczenia |
+| Konsultacja psychologiczna | Profesjonalna ocena i wsparcie adekwatne do kwalifikacji | Ułatwiać kontakt, nie podszywać się pod specjalistę |
+| Psychoterapia | Uzgodnione, specjalistyczne oddziaływanie | Nie wykonywać terapii bez właściwego przygotowania |
+| Psychiatria | Lekarska diagnostyka i leczenie | Nie zalecać samodzielnej zmiany farmakoterapii |
+
+Wytyczne WHO dotyczące depresji wymieniają m.in. ustrukturyzowane oddziaływania poznawczo-behawioralne, interpersonalne oraz inne metody z potwierdzonym zastosowaniem w określonym kontekście [1]. Nie oznacza to, że wszystkie metody są równoważne we wszystkich zaburzeniach. Wskazania, bezpieczeństwo, kwalifikacje i preferencje należą do specjalistycznej oceny. Krytycznie analizuje się obietnice wyleczenia wszystkich zaburzeń jedną metodą, gwarancje natychmiastowego rezultatu oraz porady dotyczące rezygnacji z leczenia.
+
+## 3. Rozmowa wspierająca: praktyka i granice
+
+WHO opisuje pierwszą pomoc psychologiczną jako praktyczne, wspierające działanie zachowujące godność i możliwości osoby [2]. W warunkach szkoleniowych można ocenić jakość komunikatu, bez przeprowadzania interwencji w rzeczywistym kryzysie.
+
+| Etap | Możliwe zdanie | Czego unikać |
+|---|---|---|
+| Zgoda | Czy chce Pan/Pani porozmawiać? | Przymuszania |
+| Słuchanie | Co jest w tej chwili najbardziej potrzebne? | Przerywania i oceniania |
+| Nazwanie potrzeb | Rozumiem, że znalezienie właściwej pomocy jest trudne. | Diagnozowania na podstawie opisu |
+| Informacja | Mogę pomóc znaleźć oficjalny kontakt. | Obietnicy wyleczenia |
+| Ustalenie | Czy woli Pan/Pani samodzielny kontakt, czy pomoc w organizacji? | Działania bez zgody |
+| Bezpieczeństwo | W sytuacji zagrożenia życia potrzebna jest natychmiastowa pomoc. | Obietnicy zachowania tajemnicy bez wyjątków |
+
+Nie należy prosić osoby o szczegóły traumatycznych zdarzeń, analizować jej nieświadomych motywów, prowadzić ekspozycji czy oferować leczenia bez kwalifikacji. W przypadku bezpośredniego zagrożenia życia lub zdrowia należy wezwać pomoc ratunkową (112), zadbać o bezpieczeństwo własne i innych oraz postępować zgodnie z dyspozytorem [3]. Nie zastępuje się takiej pomocy technikami relaksacyjnymi.
+
+## 4. Droga do profesjonalnego wsparcia
+
+W Polsce dostępne są m.in. poradnie zdrowia psychicznego, centra zdrowia psychicznego (CZP), świadczenia psychoterapii i pomoc w nagłych sytuacjach. Oficjalny portal Pacjent.gov.pl podaje informacje o organizacji oraz skierowaniach [3–5]. Dostęp do CZP zależy od miejsca zamieszkania i organizacji usług; aktualny adres i godziny trzeba sprawdzić w oficjalnym źródle. Wymogi skierowania mogą zależeć od rodzaju świadczenia, dlatego nie obiecujemy konkretnego terminu ani finansowania bez sprawdzenia.
+
+Karta przekazania: powód kontaktu ujęty słowami osoby, uzgodniona forma wsparcia, źródło aktualnej informacji, zgoda na ewentualne przekazanie informacji, termin sprawdzenia dostępności. Nie zamieszczamy przypuszczalnych rozpoznań, niepotrzebnych danych wrażliwych ani prywatnych wypowiedzi w publicznym systemie kursu.
+
+## 5. Trzy pracownie
+
+### A. Rozróżnienie kompetencji (25 minut)
+
+Grupa otrzymuje trzy karty: prośba o znalezienie poradni, prośba o postawienie diagnozy oraz pytanie o odstawienie leków. Każdą przyporządkowuje do właściwego typu działania. Pierwszą można wesprzeć informacyjnie, drugą skierować do odpowiedniego specjalisty, trzecią do lekarza prowadzącego. Nie wolno udzielać instrukcji odstawienia leku.
+
+### B. Analiza komunikatu (25 minut)
+
+Oceń trzy fikcyjne zdania: „musisz opowiedzieć wszystko”, „wiem, że masz depresję”, „jeżeli chcesz, pomogę znaleźć profesjonalny kontakt”. Dwa pierwsze naruszają granice albo zawierają nieuzasadnione rozpoznanie. Trzecie jest adekwatne do roli wspierającej. Zaprojektuj alternatywę zachowującą dobrowolność, bez wypytywania partnera o jego życie.
+
+### C. Weryfikacja ścieżki pomocy (20 minut)
+
+Uczestnik otrzymuje niepełną, fikcyjną kartę miejsc wsparcia. Na oficjalnych stronach wyszukuje aktualny typ placówki, formę kontaktu, wymagania oraz sposób reakcji w zagrożeniu życia, zapisując datę sprawdzenia. Nie dzwoni do placówki dla celów próbnych. Wynik oceniamy pod kątem aktualności, zrozumiałości i granic pomocy.
+
+## 6. Sześć przypadków z rozwiązaniem
+
+| Przykład | Właściwa odpowiedź |
+|---|---|
+| Osoba przeżywa trudny tydzień i prosi o wysłuchanie | Wspierająca rozmowa za zgodą, bez diagnozowania |
+| Trudności trwają i ograniczają codzienne funkcjonowanie | Zachęcić do profesjonalnej konsultacji |
+| Osoba opisuje bezpośrednie zagrożenie własnego życia | Natychmiast wezwać pomoc, nie prowadzić sesji terapeutycznej |
+| Pytanie o interakcje leków | Przekazać do lekarza lub farmaceuty |
+| Reklama gwarantuje leczenie wszystkich zaburzeń | Sprawdzić dowody, kwalifikacje i unikać obietnic |
+| Uczestnik nie chce omawiać osobistych doświadczeń | Zapewnić równoważne zadanie na fikcyjnych danych |
+
+## 7. Kryteria zaliczenia
+
+20 punktów: kompetencje, komunikacja, bezpieczeństwo, ścieżka kontaktu, dokumentacja (po 4). Minimum 15/20, brak błędu krytycznego (opóźnienie pomocy w zagrożeniu życia, przymus zwierzeń, samodzielna diagnoza, zalecenie zmiany leków). Wynik opisuje osiągnięcie celów lekcji, nie zdolność do udzielania świadczeń psychoterapeutycznych.
+
+## Bibliografia
+
+1. WHO. Brief structured psychological treatment for adults with depression. https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/depression/brief-structured-psychological-treatment
+2. WHO. Psychological first aid: Guide for field workers. 2011. https://www.who.int/publications/i/item/9789241548205
+3. Pacjent.gov.pl. Specjalistyczna pomoc w problemach psychicznych. https://pacjent.gov.pl/specjalistyczna-pomoc-w-problemach-psychicznych
+4. Pacjent.gov.pl. Psychoterapia. https://pacjent.gov.pl/psychoterapia
+5. Pacjent.gov.pl. Centra Zdrowia Psychicznego – zmiany. https://pacjent.gov.pl/aktualnosc/centra-zdrowia-psychicznego-zmiany
+
+Źródła sprawdzono 24.12.2026. Opracowanie czteroletniego kursu, wymagające niezależnej recenzji psychologiczno-klinicznej i próbnego importu Moodle.
