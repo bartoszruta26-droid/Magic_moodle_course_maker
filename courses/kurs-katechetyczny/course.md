@@ -3234,7 +3234,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 57.10. Wskazania do profesjonalnej pomocy psychologicznej lub psychiatrycznej
 - Plik: `57_10_wskazania_do_profesjonalnej_pomocy_psychologicznej_lub_psychiatrycznej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (906 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](57_10_wskazania_do_profesjonalnej_pomocy_psychologicznej_lub_psychiatrycznej.md)
 
 #### 57.11. Duszpasterstwo osób po doświadczeniu traumy
 - Plik: `57_11_duszpasterstwo_osob_po_doswiadczeniu_traumy.md`
