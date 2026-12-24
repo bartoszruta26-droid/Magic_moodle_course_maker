@@ -52,6 +52,7 @@
 - **Moduł 11:** Mikrobiologia medyczna i parazytologia
   - [11.1. Mikrobiologia medyczna i parazytologia – interpretacja raportu, profilaktyka i bezpieczeństwo](11_1_mikrobiologia_medyczna_i_parazytologia.md) – opracowanie praktyczne do recenzji.
 - **Moduł 12:** Immunologia i alergologia
+  - [12.1. Immunologia i alergologia – praktyczna ocena informacji i bezpieczeństwo](12_1_immunologia_i_alergologia.md) – opracowanie praktyczne do recenzji.
 
 ### Rok I · Semestr II
 
