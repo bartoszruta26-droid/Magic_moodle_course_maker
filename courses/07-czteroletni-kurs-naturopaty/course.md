@@ -38,6 +38,7 @@
 - **Moduł 4:** Biologia medyczna i cytologia
   - [4.1. Biologia medyczna i cytologia – od modelu komórki do krytycznej oceny obserwacji](4_1_biologia_medyczna_i_cytologia.md) – opracowanie praktyczne do recenzji.
 - **Moduł 5:** Genetyka, epigenetyka i biologia molekularna
+  - [5.1. Genetyka, epigenetyka i biologia molekularna – praktyczny warsztat krytycznej interpretacji informacji genomowej](5_1_genetyka_epigenetyka_i_biologia_molekularna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 6:** Histologia i embriologia
 - **Moduł 7:** Anatomia prawidłowa człowieka
 - **Moduł 8:** Fizjologia człowieka
