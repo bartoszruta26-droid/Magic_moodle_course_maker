@@ -4951,7 +4951,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 92.1. Kryzys komunikacji
 - Plik: `92_01_kryzys_komunikacji.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (649 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](92_01_kryzys_komunikacji.md)
 
 #### 92.2. Kryzys zaufania
 - Plik: `92_02_kryzys_zaufania.md`
