@@ -1,0 +1,84 @@
+# 23.1. Dietetyka medyczna i żywienie człowieka — praktyka edukacyjna i bezpieczeństwo
+
+Czteroletni kurs naturopatii. **Materiał do recenzji dietetyka klinicznego i lekarza.** Rozdział służy edukacji ogólnej, a nie układaniu diet leczniczych, redukcyjnych, głodówek lub schematów suplementacji. Ćwiczenia na fikcyjnych etykietach i historiach; nie wykorzystujemy realnych danych medycznych, nie prowadzimy pomiarów masy ciała, liczenia kalorii ani szczegółowych dzienników spożycia. Nie wymaga się ujawniania osobistych nawyków lub historii zaburzeń odżywiania.
+
+## 1. Cele
+
+Uczestnik umie wyjaśnić role głównych grup składników pokarmowych, rozróżnia ogólną edukację żywieniową od klinicznej kwalifikacji do leczenia żywieniowego. Potrafi czytać etykiety, uwzględniać dostępność żywności i uwarunkowania kulturowe, omawiać zasady higieny, rozpoznawać sygnały potrzeby konsultacji. W rozmowie szanuje autonomię i nie ocenia moralnie produktów ani sposobu jedzenia osoby. Potrafi wskazać, które twierdzenie reklamowe wymaga mocniejszych dowodów.
+
+## 2. Składniki odżywcze i różnorodność
+
+Żywność dostarcza energii potrzebnej do funkcjonowania oraz składników uczestniczących w budowie i przemianach organizmu. Białka są źródłem aminokwasów; węglowodany pełnią między innymi funkcje energetyczne, tłuszcze są źródłem energii i składników niezbędnych do budowy struktur biologicznych. Witaminy i składniki mineralne pełnią zróżnicowane role, woda uczestniczy w transporcie substancji i termoregulacji. Błonnik występuje w wielu produktach roślinnych i wpływa na funkcjonowanie przewodu pokarmowego.
+
+Nie należy przyjmować, że każdy składnik obecny w danej przemianie biochemicznej staje się lekiem po zwiększeniu jego podaży. Nie każde zmęczenie wynika z niedoboru. Niedobory i ich przyczyny wymagają odpowiedniej oceny, a suplementacja nie jest automatycznie uzasadniona. WHO podkreśla znaczenie wystarczalności, równowagi, różnorodności i odpowiedniego kontekstu indywidualnego w żywieniu [1].
+
+| Grupa składników | Przykładowe produkty | Uwagi edukacyjne |
+|---|---|---|
+| Źródła węglowodanów i błonnika | Kasze, pieczywo, nasiona, warzywa i owoce | Różnorodność i tolerancja są ważniejsze niż kategoryzowanie produktów jako zakazanych. |
+| Źródła białka | Rośliny strączkowe, jaja, ryby, nabiał, mięso | Uwzględnij rzeczywiste preferencje, dostępność oraz alergie. |
+| Źródła tłuszczów | Oleje, orzechy, pestki, ryby | Nie eliminuj bez uzasadnienia całej grupy składników. |
+| Witaminy i składniki mineralne | Różne grupy żywności | Potencjalny niedobór wymaga oceny, nie domyślnej suplementacji. |
+| Płyny | Woda i inne bezpieczne źródła płynów | Potrzeby zależą od sytuacji, a kliniczne ograniczenia ustala personel. |
+
+Narodowe Centrum Edukacji Żywieniowej przedstawia model Talerza Zdrowego Żywienia jako sposób ilustrowania urozmaiconego wyboru produktów, nie narzędzie do rozpoznania choroby [2]. Na zajęciach analizujemy samą ideę różnorodności. Nie wymagamy, by każdy posiłek osoby odpowiadał sztywnemu wzorcowi. Osoby z chorobami, alergiami, trudnościami połykania lub szczególnymi potrzebami wymagają indywidualnego podejścia.
+
+## 3. Rozmowa o funkcjonowaniu i dostępie do jedzenia
+
+Zaczynamy od celu osoby: „Czy chciałaby/chciałby Pan/Pani porozmawiać o dostępności posiłków, komforcie jedzenia lub pytaniach do dietetyka?”. Następnie pytamy o organizację dnia, możliwość przygotowania jedzenia, preferencje, ograniczenia medyczne zgłoszone przez osobę i dostęp do konsultacji. Nie wymagamy ujawniania wagi, wyglądu ani dokładnych ilości spożytych produktów. Nie stosujemy motywowania przez zawstydzanie.
+
+Przykład fikcyjny: osoba wykonuje pracę zmianową i nie ma stałego dostępu do miejsca na spokojny posiłek. Zapisujemy zgłoszoną barierę organizacyjną, ustalamy, czy chce pomocy w znalezieniu właściwego rozwiązania. Nie zakładamy, że przyczyną problemu jest brak dyscypliny. Wsparcie organizacyjne może polegać na rozmowie o dostępności przerw, sklepu i możliwości transportu jedzenia, nie na narzuceniu rygorystycznego menu.
+
+## 4. Etykieta i higiena
+
+Na etykiecie odczytujemy nazwę produktu, skład, informację o alergenach, warunki przechowywania, termin i sposób przygotowania. Rozporządzenie UE 1169/2011 reguluje m.in. informowanie o składnikach i substancjach powodujących reakcje alergiczne lub nietolerancję [3]. W przypadku alergii nie eksperymentujemy z tolerancją produktu. Jeśli lista składników jest nieczytelna albo nie ma pewności dotyczącej alergenu, nie zapewniamy o bezpieczeństwie; ustalenie sytuacji wymaga właściwych danych i w razie potrzeby konsultacji.
+
+Ćwiczenie na fikcyjnej etykiecie A: „skład: płatki owsiane, orzechy laskowe, mleko w proszku”, B: „skład: ryż, warzywa, olej; informacja o alergenach nieczytelna”. Uczestnik wskazuje, które informacje należy przekazać osobie z deklarowaną alergią na orzechy. W przypadku A dostrzega orzechy w składzie; w przypadku B nie przypisuje produktowi statusu bezpiecznego wobec braku pełnych danych. Nie przeprowadza prób spożycia.
+
+WHO w swoich zasadach bezpieczeństwa żywności opisuje higienę, zapobieganie kontaktowi surowej i gotowej żywności, odpowiednią obróbkę i przechowywanie oraz używanie bezpiecznej wody i surowców [4]. Na stanowisku uczestnicy organizują fikcyjną kuchnię na kartach: wyznaczają miejsce świeżej żywności i produktom wymaganą strefę przechowywania na podstawie opakowań. Nie używają realnych próbek skażonych lub produktów po terminie.
+
+## 5. Dietetyka kliniczna i sygnały wymagające konsultacji
+
+Niepokojące zmiany obejmują między innymi utrzymującą się trudność jedzenia, niezamierzone pogorszenie stanu odżywienia, częste wymioty, narastające zaburzenia połykania czy niemożność przyjmowania płynów. W takich sytuacjach zamiast proponować restrykcyjny sposób żywienia należy wspomóc kontakt z właściwym zespołem medycznym. NICE opisuje przesiewową ocenę ryzyka niedożywienia i postępowanie przy dysfagii oraz podkreśla rolę odpowiednio przygotowanego personelu [5]. W razie poważnych objawów, w tym zaburzeń świadomości, duszności lub zadławienia, należy pilnie wezwać pomoc.
+
+W chorobach przewlekłych indywidualny plan dietetyczny może zależeć od rozpoznania, wyników, leczenia i preferencji. Nie wolno posłużyć się jednym planem w przypadku różnych chorób ani zmieniać zaleconej konsystencji pokarmów osobie z dysfagią bez oceny specjalistycznej. Diety eliminacyjne i suplementy wymagają uzasadnienia; nie wdrażamy ich na próbę w celu „oczyszczenia”.
+
+```mermaid
+flowchart TD
+ A["Cel osoby i zgoda na rozmowę"] --> B["Dostęp, preferencje, aktualne zalecenia"]
+ B --> C{"Ciężkie objawy lub trudność bezpiecznego jedzenia?"}
+ C -->|"Tak"| D["Właściwa pilna pomoc lub konsultacja"]
+ C -->|"Nie"| E["Ogólna edukacja i higiena"]
+ E --> F["Uzgodnienie realnego wsparcia"]
+ F --> G["Ocena zrozumienia bez presji"]
+```
+
+## 6. Trzy pracownie
+
+**A. Mapa żywności (15 minut).** Na karcie fikcyjnych produktów zaznacz ich możliwe role żywieniowe. Jeden produkt może należeć do więcej niż jednej funkcjonalnej grupy. Nie licz kalorii, nie ustalaj porcji. Wskaż, które informacje o alergiach i preferencjach trzeba znać przed rozmową.
+
+**B. Etykieta i bezpieczeństwo (15 minut).** Porównaj dwa fikcyjne opakowania. Zapisz dane o składzie, alergenach i warunkach przechowywania. Odróżnij brak danych od potwierdzenia bezpieczeństwa. Nie używaj materiałów biologicznych ani nie wykonuj degustacji.
+
+**C. Uzgadnianie wsparcia (15 minut).** Dorosły odgrywa osobę z problemami organizacyjnymi wokół jedzenia. Uczestnik pyta o cel, wysłuchuje bez wartościowania i pomaga zidentyfikować jeden możliwy krok organizacyjny. Następnie osoba powtarza własnymi słowami, kiedy potrzebuje konsultacji.
+
+## 7. Klucz sześciu przypadków
+
+1. Osoba chce wyeliminować całkowicie jedną grupę składników bez wskazań: nie zalecaj, zaproponuj rzetelną konsultację.
+2. Uczestnik zgłasza utrzymujące się trudności połykania: potrzebna ocena specjalistyczna; nie zmieniaj konsystencji samodzielnie.
+3. Etykieta zawiera deklarowany alergen: nie oferuj produktu do próby.
+4. Osobie trudno korzystać z posiłków w pracy: zapytaj o bariery i możliwość wsparcia, bez obwiniania.
+5. Reklama gwarantuje wyleczenie choroby suplementem: poproś o dowody, nie przedstawiaj deklaracji jako dowodu.
+6. Osoba ma ciężkie zaburzenia oddychania podczas jedzenia: pilna pomoc, nie kontynuuj karmienia.
+
+## 8. Ocena
+
+Karta: cel i zgoda, preferencje, dostępność, potwierdzone ograniczenia, dane z etykiety, sygnały alarmowe, odbiorca konsultacji, rzeczywisty krok. Po 0–2 pkt za neutralność rozmowy, rozpoznanie funkcji składników, bezpieczeństwo żywności, rozpoznanie granic klinicznych oraz komunikację. Minimum 8/10 bez krytycznego błędu, np. polecania próby spożycia alergenu.
+
+## 9. Piśmiennictwo
+
+1. WHO. Healthy diet. https://www.who.int/news-room/fact-sheets/detail/healthy-diet
+2. NCEZ. Talerz Zdrowego Żywienia. https://ncez.pzh.gov.pl/abc-zywienia/zasady-zdrowego-zywienia/talerz-zdrowego-zywienia/
+3. UE. Rozporządzenie 1169/2011, informacja o żywności. https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=pl
+4. WHO. Five keys to safer food manual. https://www.who.int/publications/i/item/9789241594639
+5. NICE. Nutrition support for adults. CG32. https://www.nice.org.uk/guidance/cg32/chapter/Recommendations
+
+Dostęp 24.12.2026. Przed publikacją niezależna recenzja kliniczna i walidacja Moodle.
