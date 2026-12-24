@@ -1,0 +1,61 @@
+# 10.11. Znaczenie wsparcia rodziny w leczeniu endokrynologicznym
+
+> Materiał dydaktyczny do recenzji klinicznej i prawnej. Scenariusze są fikcyjne. Nie zastępują indywidualnego planu leczenia; nie prowadzą do samodzielnej zmiany leków, dawkowania, diagnozowania ani zbierania danych osób bliskich.
+
+## 1. Cele i przygotowanie
+
+Uczestnik rozpoznaje potrzeby osoby leczonej z powodu choroby endokrynologicznej i jej opiekunów, odróżnia wsparcie od kontroli, potrafi opracować plan podziału zadań i sprawdzić zrozumienie zaleceń metodą teach-back. Rozpoznaje bariery komunikacyjne, obciążenie opiekuna i potrzebę eskalacji do zespołu. Przygotuj fikcyjne karty rodzin, arkusz odpowiedzialności, formularz planu bezpieczeństwa i aktualne informacje o prawach pacjenta.
+
+## 2. Rodzina jako zasób i odrębny podmiot potrzeb
+
+Przewlekłe choroby endokrynologiczne mogą wpływać na organizację dnia, posiłki, sen, wizyty, pracę i życie szkolne. Wsparcie może zmniejszać bariery praktyczne, lecz nie zawsze jest dostępne, a w niektórych sytuacjach relacje są źródłem stresu. Standardy ADA 2027 dotyczące cukrzycy podkreślają podejście skoncentrowane na pacjencie, edukację, czynniki psychospołeczne i uwzględnianie opiekunów. W innych chorobach hormonalnych należy korzystać z adekwatnych wytycznych, a nie automatycznie przenosić postępowanie diabetologiczne.
+
+| Wymiar | Przykład wsparcia | Granica |
+|---|---|---|
+| Informacyjny | Pomoc w zapisaniu pytań do lekarza | Nie interpretować wyników poza kompetencją |
+| Praktyczny | Dojazd, odbiór recept zgodnie z uprawnieniami, organizacja | Nie zmieniać schematu leczenia |
+| Emocjonalny | Wysłuchanie bez obwiniania | Nie wymagać ujawnienia wszystkich emocji |
+| Społeczny | Ułatwienie udziału w szkole i pracy | Nie przejmować kontroli nad życiem osoby |
+| Bezpieczeństwo | Znajomość uzgodnionego planu alarmowego | Nie improwizować decyzji medycznych |
+
+Osoba dorosła zachowuje prawo do decydowania o udziale bliskich w opiece i udostępnianiu informacji zgodnie z prawem. W Polsce w przypadku małoletniego, który ukończył 16 lat, co do zasady wymagana jest zgoda zarówno przedstawiciela ustawowego, jak i małoletniego na świadczenie; rozbieżność rozpatruje właściwy sąd przy uwzględnieniu sytuacji szczególnych. Nie rozstrzygaj formularzem ćwiczeniowym rzeczywistych sporów.
+
+## 3. Stacja I: mapa sieci wsparcia
+
+Fikcyjna osoba dorosła z chorobą tarczycy pracuje zmianowo i ma trudność z organizacją wizyt. Zapytaj: jakiego wsparcia oczekuje, kogo chce włączyć, czy obecna pomoc jest wystarczająca, czy korzystanie z aplikacji jest dostępne. Następnie zapisz zadania, odpowiedzialność oraz zgodę na udział każdej osoby. Zespół ma zadbać o możliwy kontakt alternatywny, gdy opiekun nie jest dostępny. Nie ujawniaj wyników badań w grupowym komunikatorze bez właściwej podstawy.
+
+## 4. Stacja II: edukacja rodziny i teach-back
+
+Przypadek: nastolatek z cukrzycą typu 1, rodzic i opiekun szkolny mają różne informacje o indywidualnym planie. Materiał stanowi fikcyjną kartę z nazwą zespołu prowadzącego, zakresem kontaktu i informacją, że plan postępowania opracowali uprawnieni klinicyści. Każdy uczestnik własnymi słowami objaśnia, gdzie znajdzie aktualną instrukcję, komu zgłosi brak informacji i co zrobi w razie nagłego pogorszenia. Nie dopisuj dawek ani progów terapeutycznych. W razie utraty przytomności, nasilonych trudności w oddychaniu lub ciężkiego pogorszenia uruchamia się pilną pomoc (112/999 w Polsce) oraz zatwierdzony plan, w granicach kompetencji.
+
+## 5. Stacja III: odciążenie opiekuna
+
+Modelowy opiekun przeznacza w tygodniu 7 godzin na dojazdy, 5 godzin na organizowanie wizyt i 9 godzin na wsparcie codzienne: razem 21 godzin. Po uzgodnionym przeniesieniu 3 godzin dojazdów i 2 godzin organizacji na inną osobę, pozostaje 16 godzin, czyli o 5 godzin mniej (ok. 23,8% pierwotnego wymiaru). To wskaźnik organizacyjny, nie test wypalenia ani pomiar zdrowia. Sprawdź, czy osoba przejmująca zadanie faktycznie wyraziła zgodę i ma kompetencje. Zaproponuj dobrowolny odpoczynek, wolontariat lub wsparcie socjalne dostępne lokalnie, bez obietnic finansowania.
+
+## 6. Stacja IV: wspólne cele i komunikacja
+
+Fikcyjna rodzina chce poprawić regularność konsultacji. Uczestnik proponuje cel: przygotowanie pytań przed następną wizytą oraz uzgodnienie transportu z wybraną osobą. Zamiast monitorować pacjenta bez przerwy, ustal kontakt zgodnie z jego preferencją. Jeśli z czterech planowych konsultacji odbyły się trzy, wskaźnik realizacji wynosi 75%. Jedna pominięta wizyta nie świadczy o winie pacjenta; może wynikać z niedostępności świadczeń, kosztu lub pogorszenia zdrowia. Dalszy plan uwzględnia rzeczywistą przyczynę.
+
+## 7. Sześć sytuacji z kluczem
+
+| Przypadek | Właściwe działanie |
+|---|---|
+| Rodzic żąda dostępu do wszystkich danych dorosłego dziecka | Zweryfikować zgodę i podstawę udostępnienia, respektować autonomię. |
+| Nastolatek chce stopniowo przejmować odpowiedzialność | Omówić dostosowaną do wieku współpracę z zespołem i opiekunami. |
+| Opiekun jest przemęczony nocnym monitorowaniem | Zgłosić obciążenie zespołowi i uzgodnić plan wsparcia, nie wyłączać samowolnie alertów. |
+| Partner obwinia osobę za wyniki hormonów | Zatrzymać obwinianie, rozróżnić wyniki kliniczne i zachowania. |
+| Rodzina proponuje zmianę dawkowania leku | Skonsultować z prowadzącym lekarzem, nie modyfikować schematu. |
+| Osoba nie ma dostępnego opiekuna | Nie wykluczać z opieki; ustalić odpowiednie wsparcie profesjonalne. |
+
+## 8. Dokumentacja i ocena
+
+Karta: cel osoby | wsparcie preferowane | zgoda | odpowiedzialny | kontakt do zespołu | data przeglądu | obciążenie opiekuna | rezultat. Rubryka (12): autonomia i prywatność 2, plan odpowiedzialności 2, teach-back 2, dwa obliczenia 2, rozpoznanie przeciążenia 2, bezpieczeństwo i eskalacja 2. Krytyczny błąd: samodzielna zmiana leczenia albo naruszenie poufności.
+
+## 9. Źródła
+
+1. American Diabetes Association. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes. Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [Rozdział 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
+2. American Diabetes Association. Children and Adolescents. Standards of Care in Diabetes—2027. [Rozdział 14](https://diabetesjournals.org/care/article/50/Supplement_1/S334/173039/14-Children-and-Adolescents-Standards-of-Care-in).
+3. Rzecznik Praw Pacjenta. Prawo do wyrażenia zgody – pacjent małoletni. [Gov.pl](https://www.gov.pl/web/rpp/prawo-do-wyrazenia-zgody-pacjent-maloletni2).
+4. Rzecznik Praw Pacjenta. Prawa pacjenta. [Nawigator Pacjenta](https://nawigatorpacjenta.rpp.gov.pl/nawigator/prawa-pacjenta/).
+
+Niezależna recenzja endokrynologiczna, psychologiczna i prawna oraz próbny import Moodle pozostają otwarte.
