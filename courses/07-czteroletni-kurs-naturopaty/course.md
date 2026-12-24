@@ -46,6 +46,7 @@
 - **Moduł 8:** Fizjologia człowieka
   - [8.1. Fizjologia człowieka – warsztat homeostazy i integracji układów](8_1_fizjologia_czlowieka.md) – opracowanie praktyczne do recenzji.
 - **Moduł 9:** Biochemia medyczna
+  - [9.1. Biochemia medyczna – zastosowanie praktyczne](9_1_biochemia_medyczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 10:** Biofizyka i bioelektryczność organizmu
 - **Moduł 11:** Mikrobiologia medyczna i parazytologia
 - **Moduł 12:** Immunologia i alergologia
