@@ -163,7 +163,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 3.7. Wcielenie Syna Bożego
 - Plik: `03_07_wcielenie_syna_bozego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (850 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](03_07_wcielenie_syna_bozego.md)
 
 #### 3.8. Odkupienie, zmartwychwstanie i zbawienie
 - Plik: `03_08_odkupienie_zmartwychwstanie_i_zbawienie.md`
