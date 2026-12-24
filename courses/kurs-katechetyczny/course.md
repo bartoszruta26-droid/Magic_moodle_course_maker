@@ -4348,7 +4348,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 80.1. Warsztat interpretacji Pisma Świętego
 - Plik: `80_01_warsztat_interpretacji_pisma_swietego.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (1315 słów, 3 warsztaty, 6 przypadków i Mermaid); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte. [Materiał](80_01_warsztat_interpretacji_pisma_swietego.md).
 
 #### 80.2. Przygotowanie katechezy
 - Plik: `80_02_przygotowanie_katechezy.md`
