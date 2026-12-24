@@ -175,6 +175,7 @@
 - **Moduł 81:** Pediatria i medycyna rozwojowa
   - [81.1. Pediatria i medycyna rozwojowa – obserwacja potrzeb, profilaktyka i bezpieczne wsparcie rodziny](81_1_pediatria_i_medycyna_rozwojowa.md) – opracowanie praktyczne do recenzji.
 - **Moduł 82:** Medycyna wieku młodzieńczego
+  - [82.1. Medycyna wieku młodzieńczego – bezpieczne wsparcie zdrowia i samodzielności](82_1_medycyna_wieku_mlodzienczego.md) – opracowanie praktyczne do recenzji.
 - **Moduł 83:** Medycyna człowieka dorosłego i medycyna pracy
 - **Moduł 84:** Geriatria i gerontologia
 - **Moduł 85:** Medycyna rehabilitacyjna i opieka nad osobami z niepełnosprawnością
