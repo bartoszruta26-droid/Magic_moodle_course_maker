@@ -107,3 +107,6 @@ Ocena warsztatu (20 pkt): analiza faktów 4; rozumowanie moralne 4; uwzględnien
 4. Jan Paweł II. Fides et ratio; 14 IX 1998, nr 26–27 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 
 **Status:** treść i diagram w Markdown, pytania z kluczem tekstowym. Nie zastępuje odrębnego pakietu H5P, ankiety Moodle ani egzaminu. Niezależna recenzja i import nie zostały wykonane.
+
+
+**Ćwiczenie H5P:** [Praktyczna synteza – 10 pytań z komentarzem](h5p-01/instructions.md). Pakiet przygotowany do testu importu.
