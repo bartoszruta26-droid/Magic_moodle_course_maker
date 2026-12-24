@@ -5882,7 +5882,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 111.4. Liturgia i formacja
 - Plik: `111_04_liturgia_i_formacja.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (680 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](111_04_liturgia_i_formacja.md)
 
 #### 111.5. Posługa domowa i triarchia
 - Plik: `111_05_posluga_domowa_i_triarchia.md`
