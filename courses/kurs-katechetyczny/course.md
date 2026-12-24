@@ -5068,7 +5068,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 93.12. Formacja biblijna, teologiczna, moralna i duchowa katechety
 - Plik: `93_12_formacja_biblijna_teologiczna_moralna_i_duchowa_katechety.md`
-- Status: do opracowania — ścieżka formacyjna: katechety.
+- Status: opracowanie praktyczne (702 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: katechety. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](93_12_formacja_biblijna_teologiczna_moralna_i_duchowa_katechety.md)
 
 
 #### 93.13. Pedagogika rodzinna i katecheza międzypokoleniowa
