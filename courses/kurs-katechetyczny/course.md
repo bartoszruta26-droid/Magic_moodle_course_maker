@@ -3800,7 +3800,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 68.2. Podstawy komunikacji empatycznej
 - Plik: `68_02_podstawy_komunikacji_empatycznej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (1172 słowa, 3 pracownie, 6 przypadków i Mermaid). Recenzja i Moodle otwarte. [Materiał](68_02_podstawy_komunikacji_empatycznej.md).
 
 #### 68.3. Rozpoznawanie potrzeb duchowych
 - Plik: `68_03_rozpoznawanie_potrzeb_duchowych.md`
