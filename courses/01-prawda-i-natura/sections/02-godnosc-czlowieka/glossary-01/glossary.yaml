@@ -1,0 +1,60 @@
+# Autorski słownik sekcji 02; zgodny z konwencją repozytorium glossary.yaml, import nieprzetestowany.
+# Źródła sprawdzone 24.12.2026:
+# Dignitas infinita — https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html
+# KKK 1954–1960 — https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html
+# KKK 1804–1809 — https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html
+# KKK 1731–1738 — https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html
+# KKK 1778–1782 — https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html
+# KKK 1905–1912 — https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.html
+# KKK 1939–1942 — https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html
+# KKK 1750–1754 — https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html
+glossary:
+  name: "Godność człowieka i prawo naturalne – słownik praktyczny"
+  intro: |
+    Definicje stanowią autorskie objaśnienia dydaktyczne w kontekście
+    chrześcijańskiej antropologii. Wybierz trzy hasła i użyj ich do analizy
+    jednego fikcyjnego przypadku. Oddziel definicję od przykładu i wskaż
+    ograniczenie własnego wniosku. Nie oceniaj osobistej wiary uczestnika.
+    Materiał do recenzji i próbnego importu.
+  intro_format: markdown
+  entries:
+  - term: "Godność ontologiczna"
+    definition: "W chrześcijańskiej antropologii podstawowa wartość człowieka zakorzeniona w samym jego istnieniu; nie jest nagrodą za przydatność, zdrowie ani sukces. Przykład: osobie wymagającej pomocy przysługuje taki sam szacunek jak samodzielnej. Ocena konkretnego działania nie znosi wartości osoby."
+  - term: "Godność moralna"
+    definition: "Określenie związane z jakością wolnych czynów i sposobem postępowania. Można krytycznie ocenić decyzję, zachowując szacunek dla człowieka. Przykład: nieuczciwe zachowanie wymaga korekty, ale nie usprawiedliwia upokorzenia sprawcy."
+  - term: "Godność społeczna"
+    definition: "Określenie odnoszące się do warunków życia zgodnych lub niezgodnych z wartością osoby. Przykład: brak dostępnego mieszkania może naruszać warunki godnego życia, jednak nie odbiera mieszkańcowi jego podstawowej godności."
+  - term: "Godność egzystencjalna"
+    definition: "W kontekście Dignitas infinita dotyczy m.in. sposobu, w jaki człowiek doświadcza własnego życia i jego ciężarów. Przykład: osoba cierpiąca może odczuwać utratę poczucia sensu. Nie wolno z tego wyprowadzać wniosku, że traci wartość."
+  - term: "Osoba"
+    definition: "Człowiek jako podmiot własnego życia i odpowiedzialności; nie jednostka, którą wolno dowolnie wykorzystać dla celu grupy. Przykład: przed udzieleniem pomocy pytamy o potrzeby osoby, zamiast przypisywać jej cel według własnego uznania."
+  - term: "Prawo naturalne"
+    definition: "W tradycji katolickiej moralne zasady rozpoznawalne rozumem w odniesieniu do dobra człowieka. Nie jest opisem każdej biologicznej skłonności ani przepisem stanowionym w parlamencie. Przykład: uzasadnienie obowiązku poszanowania drugiej osoby."
+  - term: "Rozum praktyczny"
+    definition: "Zdolność rozpoznania dobra i rozważenia sposobu działania. Przykładem jest porównanie środków pomocy z uwzględnieniem ich skutków i godziwości. Sama skuteczność nie rozstrzyga słuszności środka."
+  - term: "Norma moralna"
+    definition: "Wskazanie dotyczące dobra lub zła działania, wymagające praktycznego odniesienia do konkretnej sytuacji. Przykład: obowiązek prawdomówności przypomina, że nie należy celowo fałszować dokumentacji dla wygody."
+  - term: "Sumienie"
+    definition: "Sąd rozumu dotyczący moralnej jakości konkretnego działania. Nie jest wyłącznie uczuciem ani nieomylną intuicją. Przykład: po ustaleniu faktów i rozważeniu norm osoba ocenia swój wybór, pozostając otwarta na formację i korektę."
+  - term: "Formacja sumienia"
+    definition: "Proces pogłębiania zdolności odpowiedzialnego sądu przez lekturę, refleksję, źródła, radę kompetentnych osób i praktykę. Nie polega na przekazywaniu swojego sumienia pod kontrolę innej osoby. Przykład: weryfikacja uprzednio przyjętego twierdzenia."
+  - term: "Wolność"
+    definition: "Możliwość odpowiedzialnego wyboru, zakorzeniona w rozumie i woli. W ujęciu chrześcijańskim dojrzewa poprzez skierowanie ku dobru. Przykład: możliwość odmowy udziału w prywatnej rozmowie bez sankcji za samą odmowę."
+  - term: "Odpowiedzialność"
+    definition: "Zdolność ponoszenia konsekwencji własnych dobrowolnych decyzji z uwzględnieniem rzeczywistego zakresu działania. Nie oznacza przypisywania komuś winy za stan zdrowia. Przykład: organizator przyznaje się do błędu w komunikacie i prostuje informację."
+  - term: "Roztropność"
+    definition: "Cnota pomagająca rozpoznać właściwe dobro i dobrać godziwy środek. Nie jest sprytem służącym omijaniu zasad. Przykład: przed sankcją wobec uczestnika sprawdź fakty, właściwe kompetencje i proporcjonalne rozwiązania."
+  - term: "Sprawiedliwość"
+    definition: "Stała gotowość do oddawania każdemu tego, co mu się należy, z poszanowaniem jego praw. Nie każda identyczna procedura zapewnia sprawiedliwy dostęp. Przykład: równoważna forma zadania dla osoby potrzebującej dostępności."
+  - term: "Dobro wspólne"
+    definition: "Warunki społeczne sprzyjające rozwojowi osób i wspólnoty. Nie oznacza usprawiedliwienia krzywdzenia jednostki przez preferencję większości. Przykład: regulamin dostępnego kursu służy bezpieczeństwu i wspólnemu uczeniu."
+  - term: "Solidarność"
+    definition: "Odpowiedzialna troska o dobro innych, wynikająca z więzi międzyludzkiej. Przykład: pomoc w organizacji dostępu do zajęć osobie z ograniczoną mobilnością, za jej zgodą. Nie wymaga przejęcia wszystkich decyzji za tę osobę."
+  - term: "Intencja"
+    definition: "Cel, ku któremu zmierza działający. Dobra intencja nie usprawiedliwia każdego środka. Przykład: chęć zyskania darowizny na pomoc nie usprawiedliwia przedstawienia fałszywych wyników kampanii."
+  - term: "Proporcjonalność"
+    definition: "W roboczym sensie dydaktycznym dobór działania do wagi sprawy i chronionego dobra, bez niepotrzebnego obciążania osoby. Nie znosi zakazu czynu moralnie niedopuszczalnego. Przykład: wyjaśnienie drobnego błędu bez publicznego upokarzania."
+  - term: "Poszanowanie prywatności"
+    definition: "Ochrona prywatnej sfery człowieka i odpowiedzialne traktowanie powierzonych informacji. Przykład: kierowanie rozmowy o trudności uczestnika do odpowiedniego kanału bez publicznego ujawnienia jego historii. Szczegółowe obowiązki prawne wymagają właściwej oceny."
+  - term: "Uzasadnienie moralne"
+    definition: "Wyjaśnienie, jakie normy, fakty i środki stoją za konkretnym wyborem. Przykład: wskazanie, dlaczego prywatna rozmowa i sprawdzenie dostępności zadania są sprawiedliwsze od arbitralnego usunięcia z grupy. Nie utożsamiaj uzasadnienia z liczbą popierających głosów."
