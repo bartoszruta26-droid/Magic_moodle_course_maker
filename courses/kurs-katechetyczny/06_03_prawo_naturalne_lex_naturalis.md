@@ -1,0 +1,83 @@
+# 6.3. Prawo naturalne (lex naturalis)
+
+**Rozdział 6 · Praktyczny szkic lekcji do niezależnej recenzji.**
+
+## 1. Sens prawa naturalnego w tradycji katolickiej
+
+Prawo naturalne (*lex naturalis*) w klasycznej teologii i filozofii chrześcijańskiej dotyczy zdolności człowieka do rozumnego rozeznawania dobra i zła. Tomasz z Akwinu opisuje je jako uczestnictwo stworzenia rozumnego w prawie wiecznym (ST I-II, q. 91, a. 2) [1]. Nie chodzi o mechaniczne podporządkowanie człowieka procesom fizycznym, lecz o rozumne działanie podmiotu moralnego. Katechizm nr 1954–1960 ujmuje tę zdolność w odniesieniu do Stwórcy oraz wspólnych zasad moralnych [2].
+
+W refleksji Tomasza pierwsza zasada rozumu praktycznego odwołuje się do czynienia dobra i unikania zła, a dalsze zasady związane są z dobrem właściwym człowiekowi (ST I-II, q. 94, a. 2) [3]. Zasada ta nie jest gotową instrukcją rozwiązania każdej sprawy. Trzeba rozpoznać fakty, dobro chronione przez normę, przedmiot działania, jego intencję, okoliczności i odpowiedni zakres kompetencji. Prawo naturalne nie jest tym samym co prawa przyrody ani dowolna aktualna preferencja.
+
+Po lekcji uczestnik potrafi odróżniać zasady od sposobów ich realizacji, wskazywać dobra osoby i wspólnoty, rozpoznawać błędne utożsamienie powszechności zachowania z jego słusznością oraz uzasadnić decyzję zrozumiale dla człowieka o innych przekonaniach. Nie jest to lekcja nadająca kompetencje prawnicze ani kanoniczne.
+
+| Pojęcie | Co oznacza w tym kontekście? | Błąd praktyczny |
+|---|---|---|
+| Prawo wieczne | Boski porządek mądrości i działania | Przypisywanie każdej własnej decyzji nieomylnej sankcji Boga |
+| Prawo naturalne | Uczestnictwo rozumu człowieka w poznaniu moralnego dobra | Utożsamienie moralności z tym, co zdarza się biologicznie lub często |
+| Prawo objawione | Prawo poznawane dzięki Bożemu Objawieniu | Przekonanie, że każda norma moralna jest niedostępna dla niewierzących |
+| Prawo stanowione | Normy określone przez kompetentną władzę w odpowiednim zakresie | Uznanie, że każda norma prywatnej grupy ma moc ustawy |
+| Sumienie | Osąd moralny dotyczący czynu, wymagający formacji | Uznanie intensywnego uczucia za automatycznie poprawny osąd |
+
+## 2. Pracownia A: od faktu do normy
+
+Przygotuj kartę fikcyjnych sytuacji, tekst KKK 1954–1960, fragment *Veritatis splendor* nr 48–51 i tabelę na argumenty. Jan Paweł II ujmuje naturę człowieka w odniesieniu do osoby jako jedności wymiaru duchowego i cielesnego, nie jako samych procesów biologicznych [4]. Wykonaj ćwiczenie polegające na odróżnieniu trzech rodzajów zdań.
+
+| Zdanie | Rodzaj wypowiedzi | Czego jeszcze potrzebujemy? |
+|---|---|---|
+| Większość zespołu ukrywa drobne pomyłki | Opis zachowania wymagający sprawdzenia | Dowodu częstości, nie oceny moralnej |
+| Każdy człowiek zasługuje na poszanowanie | Zasada moralna | Uzasadnienia i rozpoznania jej konsekwencji |
+| Należy poprawić błędny raport | Konkretna decyzja | Ustalenia błędu, odpowiedzialności i procedury korekty |
+| Regulamin wyznacza określony termin | Twierdzenie o normie stanowionej | Sprawdzenia dokumentu i jego zakresu |
+
+W parach wybierz pierwsze i trzecie zdanie. Przedstaw przesłanki: co wiemy o błędzie, jakie dobro chronimy (prawdę, zaufanie, odpowiedzialność), jakie działanie można wykonać i dlaczego. Następnie usuń z argumentu zdanie „wszyscy tak robią” i zastąp je rzeczywistym uzasadnieniem moralnym. Sprawdź, czy wniosek jest nadal uzasadniony.
+
+Nie wymagamy od wszystkich identycznego światopoglądu. Chrześcijanin może wskazać odniesienie dobra osoby do Stwórcy, a zarazem rozmawiać o skutkach, sprawiedliwości i odpowiedzialności w języku dostępnym rozumowi. Wspólne rozpoznanie konkretnej krzywdy może stanowić punkt wyjścia do etycznej współpracy. Dokument Międzynarodowej Komisji Teologicznej o prawie naturalnym z 2009 r. rozwija tę perspektywę dialogu [5]. Jako tekst komisji jest refleksją teologiczną, a nie aktem o tej samej randze co encyklika.
+
+## 3. Pracownia B: zasada i jej konkretyzacja
+
+Załóżmy, że wspólnota prowadzi salę spotkań. Jej zadaniem jest zapewnienie sprawiedliwego dostępu i bezpieczeństwa. Konkretny harmonogram, sposób rezerwacji i liczba miejsc zależą od sytuacji. Akwinata rozróżnia wyprowadzanie wniosków z ogólnych zasad oraz określanie szczegółowych sposobów realizacji norm przez prawodawcę (*ST* I-II, q. 95, a. 2) [6].
+
+```mermaid
+flowchart TD
+ A["Dobro osoby i dobro wspólne"] --> B["Zasada moralna"]
+ B --> C["Fakty i okoliczności"]
+ C --> D["Możliwe środki"]
+ D --> E["Ocena moralna i kompetencje"]
+ E --> F["Wybór rozwiązania"]
+ F --> G["Sprawdzenie skutków i korekta"]
+```
+
+Opis diagramu: zastosowanie zasady wymaga poznania sytuacji i rozważenia środków. Korekta sposobu działania nie oznacza, że godność człowieka staje się zmienna zależnie od wyniku.
+
+Przygotuj dwa warianty regulaminu sali. Pierwszy przewiduje zapisy wyłącznie przez internet, drugi także możliwość zgłoszenia telefonicznego. Porównaj: ile pracy wymaga każdy wariant, kto może zostać pominięty, czy istnieją bariery językowe lub ruchowe, jak ogłosić zasady i w jaki sposób rozpatrzeć skargę. Wybierz wariant adekwatny do rzeczywistych warunków i wyjaśnij, jak chroni wspólne dobro. Nie ogłaszaj prywatnego regulaminu jako powszechnej normy państwowej.
+
+## 4. Pracownia C: sześć sytuacji rozumowania praktycznego
+
+**A.** W grupie popularne jest wyśmiewanie najsłabszych. Uczestnik nazywa to naturalnym zachowaniem i dlatego uznaje za słuszne. Odróżnij opis od normy. Zidentyfikuj zagrożone dobro: godność i bezpieczeństwo. Zaproponuj jawne zasady szacunku oraz możliwość zgłoszenia krzywdy.
+
+**B.** Osoba chce zataić błąd rachunkowy, aby „chronić dobre imię wspólnoty”. Dobrą reputację należy budować zgodnie z prawdą. Ustal fakty, skoryguj wynik, zastosuj właściwy sposób informowania, bez ujawniania zbędnych danych.
+
+**C.** Pracownicy sądzili, że wszyscy korzystają z dostępnej drogi ewakuacyjnej, lecz osoba z niepełnosprawnością nie może jej bezpiecznie użyć. Zasada ochrony życia pozostaje, natomiast konkretny plan wymaga oceny przez właściwe osoby techniczne. Nie improwizuj procedury ratowniczej bez kwalifikacji.
+
+**D.** Rozmówca uważa troskę o zdrowie siłą za zawsze usprawiedliwioną wspólnym dobrem. Rozpoznaj różnicę między słusznym celem a dopuszczalnym środkiem i kompetencją. Respektuj wolność osoby, aktualne prawo i odpowiedzialność profesjonalistów. W rzeczywistym zagrożeniu korzystaj z właściwej procedury.
+
+**E.** Dwie wspólnoty mają odmienne regulaminy przydziału czasu spotkań. Nie oceniaj różnicy automatycznie jako sprzeczności zasad moralnych. Sprawdź okoliczności, sprawiedliwość, jawność i równy dostęp; różne środki mogą służyć temu samemu dobru.
+
+**F.** Osoba uważa swoją intuicję dotyczącą dobra za upoważnienie do narzucenia innym decyzji jako prawa Bożego. Wyjaśnij, że osąd wymaga formacji, znajomości faktów i odpowiednich kompetencji. Zaproponuj konsultację, uzasadnienie i właściwą drogę podejmowania decyzji zamiast przyznawania sobie władzy.
+
+## 5. Ocena i działanie praktyczne
+
+Wypełnij kartę przypadku: (1) co jest potwierdzonym faktem; (2) jakie dobro wymaga ochrony; (3) jaka norma ma zastosowanie; (4) dwa możliwe sposoby działania; (5) uzasadnienie i granice kompetencji; (6) jak sprawdzimy skutek. W parach porównaj karty, wskazując różnice w ocenie faktów oraz w doborze środków. Współrozmówca może zakwestionować uzasadnienie bez bycia ocenianym jako osoba.
+
+Obserwator ocenia 0–2 pkt za każde z sześciu pól. Próg roboczy 10/12. Usprawiedliwienie krzywdzenia przez częstość zachowania, wymuszanie deklaracji wiary albo przypisywanie sobie niepotwierdzonej władzy jest błędem wymagającym poprawy niezależnie od sumy. Zaliczenie oznacza umiejętność analizy w symulacji dydaktycznej, nie formalne uprawnienie do wydawania orzeczeń.
+
+## Bibliografia
+
+1. Tomasz z Akwinu. *Summa theologiae*, I-II, q. 91, a. 2. https://www.newadvent.org/summa/2091.htm
+2. Katechizm Kościoła Katolickiego, nr 1954–1960. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html
+3. Tomasz z Akwinu. *Summa theologiae*, I-II, q. 94, a. 2–4. https://www.newadvent.org/summa/2094.htm
+4. Jan Paweł II. *Veritatis splendor*. 1993, nr 48–51. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+5. Międzynarodowa Komisja Teologiczna. In Search of a Universal Ethic: A New Look at the Natural Law. 2009. https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_en.html
+6. Tomasz z Akwinu. *Summa theologiae*, I-II, q. 95, a. 2. https://www.newadvent.org/summa/2095.htm
+
+Status: opracowanie praktyczne do recenzji; nie spełnia jeszcze całego standardu objętości lekcji, wymaga rozwinięcia, multimediów, walidacji diagramu i próbnego importu Moodle.
