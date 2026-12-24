@@ -203,7 +203,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 3.15. Porównanie trynitologii katolickiej z autorskimi strukturami symbolicznymi Kodeksu Kościoła Domowego
 - Plik: `03_15_porownanie_trynitologii_katolickiej_z_autorskimi_strukturami_symbolicznymi_kodeksu_kosciola_domowego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (677 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](03_15_porownanie_trynitologii_katolickiej_z_autorskimi_strukturami_symbolicznymi_kodeksu_kosciola_domowego.md)
 
 ### Rozdział 4. Chrystologia i historia zbawienia
 - Plik: `04_00_chrystologia_i_historia_zbawienia.md`
