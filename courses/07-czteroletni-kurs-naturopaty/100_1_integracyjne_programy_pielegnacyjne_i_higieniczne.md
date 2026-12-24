@@ -1,0 +1,102 @@
+# 100.1. Integracyjne programy pielęgnacyjne i higieniczne – planowanie, organizacja i kontrola jakości
+
+**Moduł 100 · Rok IV · Opracowanie praktyczne do recenzji pielęgniarskiej i medycznej.**
+
+Integracja działań pielęgnacyjnych nie polega na dodawaniu jak największej liczby zabiegów, lecz na takim uzgodnieniu pomocy, aby odpowiadała potrzebom osoby, respektowała jej wolę, mieściła się w kompetencjach opiekunów i nie tworzyła nowych zagrożeń. Niniejszy materiał uczy projektowania programu oraz jego koordynacji, w odróżnieniu od technicznych czynności pielęgnacyjnych omawianych w module 18 i zagadnień aseptyki z modułu 16.
+
+> Wszystkie zadania wykonywane są na fikcyjnych kartach, bez rzeczywistej opieki nad osobami zależnymi, podnoszenia uczestników, odsłaniania intymnych części ciała i wykonywania procedur leczniczych. Dobór pielęgnacji, ocena skóry, leczenie ran i pomoc wymagająca szczególnych kwalifikacji pozostają w zakresie odpowiednio uprawnionych osób. W nagłym zagrożeniu życia należy uzyskać pomoc ratunkową.
+
+## Cele praktyczne
+
+Uczeń umie przygotować ocenę potrzeb, odróżnić preferencję od konieczności medycznej, uzgodnić zakres pomocy, opracować dzienną kartę z osobami odpowiedzialnymi, rozpoznać zmiany wymagające konsultacji oraz zbierać dane o realizacji i bezpieczeństwie programu. Potrafi ocenić, czy pomoc zachowuje samodzielność, nie narusza godności i nie zwiększa ryzyka zakażenia.
+
+## 1. Rozpoznanie osoby i środowiska
+
+W podejściu WHO ICOPE, w szczególności w drugiej edycji podręcznika z 2025 r., istotne są funkcjonowanie osoby starszej, potrzeby społeczne, cele, spersonalizowany plan oraz wdrożenie i monitorowanie z udziałem zespołu [1]. Model jest użyteczny jako punkt odniesienia dla koordynacji opieki, nie stanowi jednak podstawy do zastąpienia kwalifikacji pielęgniarskiej lub rehabilitacyjnej.
+
+| Dziedzina | Pytanie otwierające | Co należy ustalić |
+|---|---|---|
+| Samodzielność | Co jest możliwe bez pomocy? | Konkretne czynności, nie ogólną ocenę |
+| Preferencje | W jaki sposób osoba chce otrzymywać pomoc? | Pora, intymność, przyzwyczajenia, komunikacja |
+| Mobilność | Czy zmieniło się poruszanie lub transfer? | Potrzeba kwalifikacji, sprzętu i właściwego przeszkolenia |
+| Stan skóry | Czy występuje nowy ból, świąd, wilgoć lub zmiana? | Opis i zgłoszenie do uprawnionej osoby |
+| Higiena otoczenia | Czy wyposażenie jest dostępne i w dobrym stanie? | Ścieżki czyste i zabrudzone, dostępność środków |
+| Wsparcie | Kto jest dostępny i w jakich godzinach? | Rzeczywiste role i zastępstwa |
+| Plan medyczny | Czy są aktualne zalecenia i kontakty? | Data, źródło i granice uprawnień |
+
+Zadanie nie zakłada odbierania osobie samodzielności dlatego, że pomoc byłaby szybsza. Uczestnik pyta, czy dana osoba potrzebuje przygotowania przedmiotów, podpowiedzi, nadzoru czy bezpośredniej pomocy. Nie wykonuje sztucznego testu sprawności przez stawianie osoby w ryzykownej sytuacji.
+
+## 2. Pracownia A – ułożenie planu dobowego
+
+Karta fikcyjna: osoba dorosła po hospitalizacji czuje się słabsza, samodzielnie wykonuje część czynności przy umywalce, ma zalecony plan pomocy przy mobilności i potrzebuje wsparcia w przygotowaniu otoczenia. Zespół nie ustala samodzielnie nowych ćwiczeń, częstotliwości zmiany ułożenia ani opatrunków. Włącza do projektu istniejące zalecenia i uzupełnia organizację.
+
+| Obszar planu | Przykładowy zapis uzgodniony | Odpowiedzialność i kontrola |
+|---|---|---|
+| Poranek | Przygotowanie uzgodnionych przyborów i miejsca do higieny | Osoba wspierająca; potwierdzić dostępność i zgodę |
+| Czynności intymne | Wyłącznie zgodnie z wolą i potrzebą; odpowiednia prywatność | Osoba przeszkolona, zgodnie z kompetencjami |
+| Skóra | Obserwacja niepokojących zmian, plan profilaktyki przekazany przez zespół | Uprawniony personel ocenia stan i modyfikuje plan |
+| Poruszanie | Pomoc według aktualnego planu rehabilitacyjnego | Wyłącznie przeszkolona osoba, właściwe wyposażenie |
+| Otoczenie | Usuwanie zagrożeń i utrzymanie czystości | Wyznaczony domownik lub pracownik |
+| Wieczór | Przygotowanie bezpiecznego dostępu do potrzebnych rzeczy | Zgłoszenie zmian samodzielności i trudności |
+
+Instruktor dodaje kartę z sytuacją losową: osoba wspierająca nie może przyjść rano. Grupa nie zmienia bez konsultacji kolejności medycznych zadań. Ustala, czy można przeorganizować czynności organizacyjne, kto zajmie się wymagającą pomocy czynnością i jak poinformować zespół o niewykonaniu. Jeśli nie ma bezpiecznego zastępstwa, raportuje przerwę w opiece zamiast zaznaczać zadanie jako wykonane.
+
+## 3. Higiena jako integralny element programu
+
+WHO i CDC wskazują na znaczenie higieny rąk, oceny ryzyka, odpowiednich środków ochrony, czyszczenia środowiska i bezpiecznego postępowania z wyposażeniem [2–4]. Środki ostrożności obejmują każdego pacjenta w opiece zdrowotnej, niezależnie od tego, czy rozpoznano zakażenie. W domu lub innym miejscu opieki program powinien uwzględniać konkretne czynności, procedury i ryzyko zamiast bezrefleksyjnie kopiować wszystkie rozwiązania szpitalne.
+
+| Ryzyko organizacyjne | Kontrola |
+|---|---|
+| Przenoszenie zanieczyszczeń między przedmiotami | Oddzielić miejsce odkładania rzeczy użytych od czystych |
+| Brak środków higieny w miejscu wykonywania czynności | Sprawdzić dostęp przed rozpoczęciem |
+| Użycie rękawiczek jako zamiennika higieny rąk | Przypomnieć, że właściwa higiena rąk pozostaje konieczna |
+| Mieszanie preparatów czyszczących | Nie stosować mieszanin; przestrzegać instrukcji i procedur |
+| Wspólne użycie wyposażenia osobistego | Uzgodnić przypisanie do osoby i bezpieczne postępowanie |
+| Objawy mogące wskazywać zakażenie | Powiadomić właściwy personel, nie diagnozować samodzielnie |
+
+W symulacji uczestnicy układają karty przedmiotów w strefie przygotowania, strefie wykorzystania i strefie wymagającej uprzątnięcia. Instruktor wkłada między czyste karty jedną oznaczoną jako użyta. Zadaniem jest zauważenie błędu i ponowne ustalenie procesu, nie udawane przeprowadzenie dezynfekcji preparatem chemicznym.
+
+## 4. Skóra, wilgoć i ryzyko ucisku
+
+W planie integracyjnym uwzględnia się mobilność, niedożywienie, wilgoć, zgłaszany ból i inne czynniki oceniane przez właściwy zespół. NICE CG179 akcentuje ocenę ryzyka, odpowiednią ocenę skóry wykonywaną przez przeszkoloną osobę i indywidualne działania profilaktyczne [5]. W programie nie należy masować miejsc zagrożonych uszkodzeniem ciśnieniowym, dobierać przypadkowych preparatów na zaczerwienienie ani wyznaczać jednego harmonogramu pozycji dla wszystkich osób.
+
+Przykład dokumentacji: „O godz. 14:00 osoba zgłosiła nowy dyskomfort w okolicy pięty podczas leżenia. Zgłoszono zmianę uprawnionemu personelowi; nie wykonano masażu ani zmiany opatrunku”. Wpis nie rozpoznaje stopnia odleżyny. Uczestnik rozróżnia fakt zaobserwowany, powód zgłoszenia i decyzję, którą powinien podjąć właściwy specjalista. Jeśli występuje nagłe pogorszenie stanu, ciężkie objawy ogólne lub zaburzenie świadomości, uzyskuje pilną pomoc zamiast wykonywać zaplanowany zabieg.
+
+## 5. Pracownia B – monitoring realizacji i skutków
+
+Fikcyjna karta tygodniowa przewiduje 21 okazji do działań pielęgnacyjnych. Zapisano 18 wykonanych, 2 odmowy osoby i 1 brak dokumentacji. Wykonanie względem wszystkich zaplanowanych wynosi 85,7%; kompletność dokumentacji 20/21, czyli 95,2%. Odmowa nie jest brakiem dokumentacji i nie powinna być nią zastępowana. Nie wolno jednak wliczyć odmowy do wykonanych działań. Uczeń oblicza odpowiednie wartości i wyjaśnia, czy w dalszych działaniach potrzebna jest rozmowa o preferencjach, przegląd organizacji lub wysłuchanie przyczyny odmowy.
+
+| Wskaźnik | Co mierzy | Ograniczenie |
+|---|---|---|
+| Odsetek wykonania | Realizację uzgodnionych czynności | Nie mierzy bezpośrednio poprawy zdrowia |
+| Kompletność dokumentacji | Możliwość odtworzenia stanu | Nie potwierdza sama jakości wykonania |
+| Zgłaszany komfort | Perspektywę osoby | Wymaga kontekstu i uwzględnienia zmienności |
+| Nowe zmiany skóry | Sygnał do fachowej oceny | Nie jest samodzielnym rozpoznaniem |
+| Niewykonane zadania | Barierę organizacyjną lub decyzję osoby | Nie wolno przypisywać winy bez ustalenia faktów |
+
+Oceny nie służą przymusowi ani tworzeniu pozornie wysokiej realizacji. W kolejnym tygodniu zmienia się plan tylko w uzgodnionym zakresie i monitoruje te same wskaźniki. Jeżeli nie wiadomo, czy działanie wykonano, należy używać oznaczenia „brak informacji”, nie „tak”.
+
+## 6. Sześć przypadków
+
+| Przypadek | Modelowa decyzja |
+|---|---|
+| 100.1-A. Podopieczny chce samodzielnie przygotować się do mycia | Zapewnić bezpieczne warunki zgodnie z planem i pozostawić pożądaną samodzielność. |
+| 100.1-B. Osoba odmawia czynności intymnej przy obecności wielu ludzi | Zagwarantować prywatność i uszanować wolę; uzgodnić alternatywę. |
+| 100.1-C. Nowy ból i zmiana w miejscu narażonym na ucisk | Zgłosić do odpowiedniej oceny, nie wykonywać masażu. |
+| 100.1-D. Brak czystego wyposażenia na kolejne świadczenie | Nie korzystać z nieprzygotowanego sprzętu, uzupełnić zasoby zgodnie z procedurą. |
+| 100.1-E. Pomocnik nie ma przygotowania do zaleconej techniki transferu | Nie przeprowadzać transferu na próbę; uzyskać fachową pomoc. |
+| 100.1-F. Członek zespołu wpisuje czynności wykonane mimo braku potwierdzenia | Poprawić zapis zgodnie z faktami i wyjaśnić brak ciągłości opieki. |
+
+## 7. Zaliczenie praktyczne
+
+Ocenia się sześć dziedzin od 0 do 2: indywidualność planu, poszanowanie zgody i godności, podział odpowiedzialności, higienę i bezpieczeństwo, poprawne wskaźniki oraz reakcję na pogorszenie. Proponowany próg 10/12 plus brak błędu krytycznego. Błędy krytyczne obejmują opóźnienie pomocy w stanie nagłym, wykonanie czynności mimo braku wymaganych kompetencji i zgody, umyślne zafałszowanie dokumentacji oraz świadome użycie nieprzygotowanego wyposażenia. Omówienie błędu kończy się ponowną symulacją na innym zestawie kart.
+
+## Bibliografia
+
+1. World Health Organization. Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care. 2nd ed. Geneva: WHO; 2025. https://www.who.int/publications/i/item/9789240103726
+2. World Health Organization. Hand hygiene [Internet]. https://www.who.int/teams/integrated-health-services/infection-prevention-control/hand-hygiene
+3. Centers for Disease Control and Prevention. Standard Precautions for All Patient Care [Internet]. https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html
+4. Centers for Disease Control and Prevention. Core Infection Prevention and Control Practices for Safe Healthcare Delivery in All Settings [Internet]. https://www.cdc.gov/infection-control/hcp/core-practices/
+5. National Institute for Health and Care Excellence. Pressure ulcers: prevention and management. CG179 [Internet]. https://www.nice.org.uk/guidance/cg179/chapter/Recommendations
+
+Źródła internetowe sprawdzono 24.12.2026. **Status:** niezależna recenzja pielęgniarska i medyczna, weryfikacja lokalnych procedur oraz import próbny Moodle pozostają do wykonania.
