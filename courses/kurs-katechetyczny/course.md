@@ -418,8 +418,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (655 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 7.10. Prawo do prywatności i ochrony dobrego imienia
-- Plik: `07_10_prawo_do_prywatnosci_i_ochrony_dobrego_imienia.md`
-- Status: do opracowania
+- Plik: [07_10_prawo_do_prywatnosci_i_ochrony_dobrego_imienia.md](07_10_prawo_do_prywatnosci_i_ochrony_dobrego_imienia.md)
+- Status: opracowanie praktyczne do recenzji (634 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 7.11. Prawa dzieci, osób starszych i osób z niepełnosprawnościami
 - Plik: `07_11_prawa_dzieci_osob_starszych_i_osob_z_niepelnosprawnosciami.md`
