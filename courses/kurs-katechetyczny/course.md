@@ -2015,7 +2015,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 36.8. Formuła sakramentalna
 - Plik: `36_08_formula_sakramentalna.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (800 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](36_08_formula_sakramentalna.md)
 
 #### 36.9. Rola biskupa w tradycji łacińskiej
 - Plik: `36_09_rola_biskupa_w_tradycji_lacinskiej.md`
