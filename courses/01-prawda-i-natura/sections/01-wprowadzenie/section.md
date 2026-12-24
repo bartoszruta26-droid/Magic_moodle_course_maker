@@ -30,7 +30,7 @@ Po ukończeniu tej sekcji uczestnik będzie potrafił:
 | Czym jest Prawda? | page | 20 min | Definicja klasyczna i wymiar osobowy prawdy |
 | Prawo Naturalne | page | 25 min | Zasady prawa naturalnego i ich zastosowanie |
 | Źródła i materiały | url | 10 min | Linki do dokumentów Kościoła |
-| Dokument PDF | file | 15 min | Materiał do pobrania i przeczytania |
+| [Dokument PDF](file-01-dokument.pdf) | file | 15 min lektury + ćwiczenia | Arkusz analizy twierdzeń, 6 stacji i klucz; [wersja tekstowa](file-01-dokument.md) |
 | Folder z materiałami | folder | 30 min | Dodatkowe zasoby edukacyjne |
 | Quiz sprawdzający | quiz | 20 min | Test wiedzy z sekcji |
 | Lekcja interaktywna | lesson | 20 min | Scenariusz rozgałęziony z pytaniami |
