@@ -1,0 +1,96 @@
+# 10.5. Zaburzenia odżywiania i ich związek z hormonami
+
+> Opracowanie dydaktyczne do recenzji klinicznej. Wszystkie sytuacje są fikcyjne. Nie stanowi narzędzia do samodiagnozy, instrukcji odchudzania, kontroli lub ograniczania spożycia, wywoływania objawów ani samodzielnego zmieniania leczenia. Warsztat nie obejmuje ważenia uczestników, liczenia kalorii, pokazów zachowań kompensacyjnych i ujawniania osobistych historii.
+
+## 1. Cele i przygotowanie
+
+Zaburzenia odżywiania są poważnymi zaburzeniami zdrowia, w których współdziałają czynniki biologiczne, psychologiczne i społeczne. Mogą wystąpić u osób o różnej masie ciała, w różnym wieku i niezależnie od płci. Nie powinny być interpretowane jako brak dyscypliny, charakteru czy wiedzy. Zmiany hormonalne mogą być zarówno następstwem zaburzeń odżywiania, jak i częścią współistniejącej choroby lub reakcji organizmu na leczenie. Nie istnieje pojedyncze stężenie hormonu, które rozpoznaje anoreksję, bulimię lub zaburzenie z napadami objadania się.
+
+Uczestnik nauczy się rozpoznawać niepokojący wzorzec objawów, odróżniać mechanizm fizjologiczny od rozpoznania klinicznego, oceniać granice dokumentacji i prowadzić szanującą rozmowę. W sytuacjach zagrożenia kieruje do odpowiedniej pomocy, nie opracowuje planu żywienia ani leczenia hormonalnego. Przygotuj sześć kart fikcyjnych przypadków, kartę obserwacji funkcjonalnej, diagram i arkusz źródeł. Uczestnik może odmówić udziału w scenariuszu i skorzystać z równoważnego zadania pisemnego.
+
+## 2. Pracownia A: mechanizmy hormonalne i metaboliczne
+
+Regulacja jedzenia obejmuje ośrodkowy układ nerwowy, sygnały z przewodu pokarmowego, tkanki tłuszczowej, stan metaboliczny, rytm snu, emocje i warunki życia. Grelina uczestniczy w sygnalizacji głodu; leptyna dostarcza informacji o zasobach energetycznych; insulina uczestniczy w regulacji przemian glukozy, a także wpływa na sygnały metaboliczne związane z sytością. Nie są to trzy proste „przełączniki” pozwalające sterować masą ciała lub zachowaniem. Ich działanie zależy od stanu organizmu i kontekstu.
+
+| Obszar | Znaczenie dydaktyczne | Ograniczenie interpretacji |
+|---|---|---|
+| Oś podwzgórze–przysadka–gonady | Niedostateczna dostępność energii i stres mogą zaburzać regulację rozrodczą | Brak miesiączki wymaga różnicowania także innych przyczyn. |
+| Oś tarczycowa | W ciężkim niedożywieniu mogą wystąpić zmiany adaptacyjne metabolizmu hormonów | Nie wskazują automatycznie pierwotnej choroby tarczycy ani potrzeby hormonów. |
+| Kości i mięśnie | Długotrwałe zaburzenia odżywiania wpływają na zdrowie kości i sprawność | Nie wyliczamy ryzyka z pojedynczego hormonu. |
+| Elektrolity i serce | Zaburzenia gospodarki wodno-elektrolitowej mogą zagrażać życiu | Nie dokonujemy samodzielnej korekty elektrolitów. |
+| Gospodarka glukozowa | Choroba i leczenie mogą wpływać na odżywianie i poczucie bezpieczeństwa | Nie zmieniamy insuliny ani innych leków podczas warsztatu. |
+
+Endocrine Society opisuje czynnościowy podwzgórzowy brak miesiączki jako rozpoznanie wymagające wykluczenia innych przyczyn, z uwzględnieniem wywiadu, stanu odżywienia, stresu, objawów i oceny specjalistycznej [1]. Nie wolno rozpoznawać go wyłącznie po deklaracji stresu albo wyniku pojedynczego hormonu.
+
+```mermaid
+flowchart TD
+ A["Kontekst biologiczny, psychologiczny i społeczny"] --> B["Regulacja apetytu i odżywiania"]
+ B --> C["Funkcjonowanie hormonalne i metaboliczne"]
+ C --> D["Objawy i ich dynamika"]
+ A --> D
+ D --> E["Ocena medyczna i psychospołeczna"]
+ E --> F["Uzgodnione leczenie i monitorowanie"]
+```
+
+Opis alternatywny: na regulację jedzenia i hormony wpływa wiele czynników, dlatego analiza objawów wymaga oceny całej osoby oraz skoordynowanego wsparcia.
+
+## 3. Pracownia B: różnicowanie problemów bez etykietowania
+
+Anoreksja (jadłowstręt psychiczny) może wiązać się z wielonarządowymi powikłaniami niedożywienia. Bulimia może prowadzić do zaburzeń elektrolitowych i innych powikłań wymagających leczenia, a zaburzenie z napadami objadania się jest związane z nawracającymi epizodami utraty kontroli nad jedzeniem i cierpieniem. W każdym z tych przypadków rozpoznanie wymaga odpowiedniej oceny, a nie przypisania etykiety na podstawie wyglądu czy pojedynczego zachowania. NICE NG69 wskazuje, że ocena powinna uwzględniać szeroki kontekst i że ciężkie zaburzenia elektrolitowe, odwodnienie, niedożywienie lub oznaki zagrożenia niewydolnością narządową wymagają ostrej opieki medycznej [2].
+
+Zaburzenie z napadami objadania się nie oznacza jednorazowego przejedzenia. NIDDK podkreśla wieloczynnikowe podłoże i znaczenie specjalistycznej pomocy [3]. Nie stosuje się zawstydzania ani zakazów żywieniowych jako próby leczenia. NICE NG69 wskazuje również, że sama utrata masy ciała nie jest celem leczenia psychologicznego tego zaburzenia [2].
+
+### 3.1. Fikcyjna karta różnicowania
+
+| Dane zapisane w karcie | Co trzeba jeszcze ustalić |
+|---|---|
+| Zaburzony rytm miesiączkowy i osłabienie | Chronologia, wywiad i różnicowanie medyczne, stan ogólny |
+| Kołatanie serca i powtarzające się omdlenia | Pilna ocena bezpieczeństwa, nie interpretacja psychologiczna |
+| Silny niepokój dotyczący jedzenia | Wpływ na funkcjonowanie, możliwości konsultacji, bezpieczeństwo |
+| Nietypowe wyniki glikemii u osoby z cukrzycą | Indywidualna historia leczenia, możliwe przyczyny, dostęp do zespołu |
+
+W każdej karcie odróżnij obserwację od interpretacji. W razie utraty świadomości, ciężkich zaburzeń stanu ogólnego, zaburzeń oddychania, bólu w klatce piersiowej lub innego bezpośredniego zagrożenia wezwij pomoc 112 lub 999. Nie czekaj na uzupełnienie formularza.
+
+## 4. Pracownia C: cukrzyca, obraz ciała i wsparcie
+
+Zarządzanie cukrzycą może zwiększać obciążenie emocjonalne dotyczące jedzenia, bezpieczeństwa i codziennych decyzji. Standard ADA 2027 zaleca uwzględnianie zaburzonego odżywiania, jego przesiewowej oceny przy odpowiednich sygnałach i współpracę ze specjalistami zdrowia psychicznego [4]. Nie każda trudność w zarządzaniu cukrzycą jest zaburzeniem odżywiania; nie należy zakładać przyczyny nieprawidłowych wyników ani wykonywać samodzielnego wywiadu diagnostycznego.
+
+Osoby z otyłością mogą doznawać stygmatyzacji w ochronie zdrowia. Aktualne zalecenia NICE NG246 wskazują m.in. na uzyskanie zgody przed rozmową o masie ciała, gdy jest to właściwe w danej sytuacji [5]. W kontakcie edukacyjnym skupiamy się na zgłaszanej potrzebie, zdrowiu i funkcjonowaniu, bez komentarzy o wyglądzie, moralizowania lub wymuszania ważenia.
+
+| Zamiast | Powiedz |
+|---|---|
+| „To tylko kwestia silnej woli” | „To trudny problem, przy którym warto skorzystać z fachowego wsparcia.” |
+| „Masz wyglądać zdrowiej” | „Co jest obecnie najtrudniejsze w codziennym funkcjonowaniu?” |
+| „Zmień sama/sam leczenie” | „Skontaktujmy tę kwestię z właściwym zespołem prowadzącym.” |
+| „Prawidłowa masa wyklucza chorobę” | „Sam wygląd nie pozwala ocenić problemu.” |
+
+## 5. Sześć fikcyjnych scenariuszy
+
+| Karta | Sytuacja | Oczekiwany krok |
+|---|---|---|
+| A | Osoba zgłasza ograniczające lęki dotyczące jedzenia i znaczne osłabienie | Empatyczne wysłuchanie, ocena pilności przez specjalistę. |
+| B | Zgłoszono brak miesiączki oraz trudności w codziennym funkcjonowaniu | Skierowanie do oceny medycznej, bez samodzielnego przypisywania przyczyny. |
+| C | Osoba doświadcza nawracającej utraty kontroli nad jedzeniem i wstydu | Uznanie cierpienia, skierowanie do specjalisty zaburzeń odżywiania. |
+| D | Osoba z cukrzycą zgłasza niepokój dotyczący leczenia i jedzenia | Wspólny kontakt z zespołem diabetologicznym i właściwym wsparciem psychologicznym; bez zmiany dawkowania. |
+| E | Osoba obawia się wizyty po publicznych komentarzach o wadze | Zapytaj o preferencje komunikacji i zaproponuj dostępne wsparcie, bez oceniania. |
+| F | Utrata świadomości i ciężki stan ogólny | Natychmiastowa pomoc ratunkowa; nie kontynuuj konsultacji edukacyjnej. |
+
+Zapisz dla każdego przypadku jedno zdanie wspierające, informację do przekazu i właściwego adresata. Nie kwestionuj czyjegoś cierpienia ze względu na wygląd. Nie polecaj samodzielnego leczenia zaburzeń odżywiania przez suplement, restrykcyjną dietę lub intensywny trening. Zmiany odżywienia u osób z ciężkim niedożywieniem wymagają oceny ryzyka i nadzorowanego postępowania, m.in. ze względu na zespół ponownego odżywienia [2].
+
+## 6. Dokumentacja i kryteria
+
+Karta edukacyjna: fikcyjny identyfikator, zgłaszana trudność, wpływ na funkcjonowanie, pilność, plan kontaktu, zgoda na przekaz informacji. Nie zawiera celów masy ciała, liczników kalorii, zdjęć sylwetki ani intymnych wywiadów uczestników.
+
+Pytania z kluczem: Czy same hormony wystarczają do diagnozy zaburzenia odżywiania? **Nie.** Czy wygląd może je wykluczyć? **Nie.** Czy należy automatycznie interpretować wyniki glikemii jako skutek zaburzenia? **Nie.** Czy ciężkie zaburzenia świadomości pozwalają czekać na planową konsultację? **Nie.**
+
+Rubryka: rozumienie mechanizmów 4 pkt, ograniczenia wnioskowania 4, komunikacja 4, granice kompetencji 4, bezpieczeństwo 4. Minimum 16/20 bez błędu krytycznego polegającego na odraczaniu pilnej pomocy, zachęcaniu do restrykcji żywieniowych lub samodzielnej zmiany leczenia.
+
+## 7. Bibliografia
+
+1. Endocrine Society. Functional hypothalamic amenorrhea clinical practice guideline. 2017. [Zalecenia](https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea).
+2. NICE. Eating disorders: recognition and treatment. NG69. [Zalecenia](https://www.nice.org.uk/guidance/ng69/chapter/recommendations).
+3. National Institute of Diabetes and Digestive and Kidney Diseases. Symptoms and causes of binge eating disorder. [Informacja](https://www.niddk.nih.gov/health-information/weight-management/binge-eating-disorder/symptoms-causes).
+4. American Diabetes Association Professional Practice Committee. Facilitating positive health behaviors and well-being to improve health outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [Rozdział 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
+5. NICE. Overweight and obesity management. NG246. [Ocena i komunikacja](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity).
+
+Źródła sprawdzono 24.12.2026. Przed publikacją wymagana recenzja endokrynologiczna i specjalisty zaburzeń odżywiania oraz próba importu Moodle. Następny temat: 10.6. Psychoterapia i interwencje psychologiczne.
