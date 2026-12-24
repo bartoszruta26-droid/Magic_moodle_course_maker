@@ -217,6 +217,7 @@
 - **Moduł 90:** Chrześcijańskie praktyki duchowe wspierające dobrostan człowieka
   - [90.1. Chrześcijańskie praktyki duchowe wspierające dobrostan człowieka – odpowiedzialna organizacja i refleksja](90_1_chrzescijanskie_praktyki_duchowe_wspierajace_dobrostan_czlowieka.md) — opracowanie praktyczne do recenzji.
 - **Moduł 91:** Bioenergoterapia – podstawy historyczne, teoretyczne i krytyczne
+  - [91.1. Bioenergoterapia – podstawy historyczne, teoretyczne i krytyczne](91_1_bioenergoterapia.md) — opracowanie praktyczne do recenzji.
 - **Moduł 92:** Bioenergoterapia praktyczna i dotyk wspierający
 - **Moduł 93:** Medycyna stylu życia i długowieczność
 
