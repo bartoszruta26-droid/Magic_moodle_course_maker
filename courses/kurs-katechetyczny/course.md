@@ -3876,7 +3876,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 69.1. Boże źródło kapłaństwa
 - Plik: `69_01_boze_zrodlo_kaplanstwa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (746 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](69_01_boze_zrodlo_kaplanstwa.md)
 
 #### 69.2. Kapłaństwo Syna Bożego
 - Plik: `69_02_kaplanstwo_syna_bozego.md`
