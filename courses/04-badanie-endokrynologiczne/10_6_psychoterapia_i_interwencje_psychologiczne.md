@@ -1,0 +1,85 @@
+# 10.6. Psychoterapia i interwencje psychologiczne w opiece endokrynologicznej
+
+> Opracowanie dydaktyczne do niezależnej recenzji endokrynologicznej, diabetologicznej i psychologicznej. Wszystkie scenariusze i wyniki są fikcyjne. Zajęcia dotyczą rozpoznawania potrzeb, rozumienia metod i współpracy zespołu, nie przeprowadzania psychoterapii, rozpoznawania zaburzeń psychicznych lub zmiany leczenia. Nie należy ujawniać osobistych doświadczeń uczestników.
+
+## 1. Cele i przygotowanie warsztatów
+
+Uczestnik rozróżnia psychoedukację, rozmowę wspierającą, interwencję motywującą i specjalistyczną psychoterapię. Potrafi opisać, dlaczego choroba endokrynologiczna i jej leczenie mogą wpływać na samopoczucie, zachowanie oraz funkcjonowanie, a jednocześnie dlaczego nie wolno sprowadzać każdego objawu psychicznego do „hormonów”. Potrafi wskazać potrzebę pilnej interwencji, przekazać informację klinicyście, uwzględnić bariery organizacyjne i określić granice monitorowania.
+
+Przygotuj sześć fikcyjnych kart, tabelę porównania metod, kartę potrzeb i możliwości, kartę przekazania informacji oraz kalkulator. Role: osoba odczytująca wypowiedzi z karty, rozmówca edukacyjny i obserwator. Nie wykonuj rzeczywistych badań przesiewowych ani ćwiczeń wywołujących stres, nie wykorzystuj historii zdrowia kursantów.
+
+## 2. Opieka endokrynologiczna a potrzeby psychologiczne
+
+Przewlekła choroba może nakładać liczne zadania związane z leczeniem, monitorowaniem, kontaktami z personelem oraz planowaniem dnia. Zmiany samopoczucia mogą wynikać zarówno z przebiegu choroby somatycznej, działań niepożądanych leczenia, niezależnego zaburzenia psychicznego, jak i obciążenia społecznego. Związek czasowy między zmianą leku i zmianą nastroju jest informacją do weryfikacji, ale nie dowodem związku przyczynowego. Podobnie nieprawidłowy wynik hormonu nie dowodzi, że wszystkie dolegliwości psychiczne mają jedno źródło.
+
+Diabetes distress oznacza obciążenie emocjonalne związane z życiem z cukrzycą i wymaganiami jej leczenia. Nie jest automatycznie rozpoznaniem depresji, choć może z nią współwystępować. ADA 2027 podkreśla potrzebę systematycznej oceny problemów psychospołecznych, zastosowania odpowiednich narzędzi przesiewowych przez przygotowane osoby oraz dalszej oceny i skierowania, gdy jest to wskazane [1]. Zaktualizowany konsensus ADA/EASD dotyczący cukrzycy typu 1 u dorosłych (2026) zaleca uwzględnianie dobrostanu psychicznego w rutynowej opiece [2]. Nie można bez dodatkowych dowodów przenosić wszystkich zaleceń swoistych dla cukrzycy na inne choroby hormonalne.
+
+## 3. Przegląd metod – cel i zakres
+
+| Metoda | Główny punkt zainteresowania | Bezpieczne zadanie na kursie |
+|---|---|---|
+| Terapia poznawczo-behawioralna (CBT) | Związki myśli, emocji i zachowań oraz strukturalna praca nad problemem zgodnie z rozpoznaniem | Odróżnienie twierdzenia klinicznego od oceniania osoby; identyfikacja potrzeby specjalisty. |
+| Dialog motywujący (MI) | Współpraca, ambiwalencja, autonomiczna motywacja | Ćwiczenie pytania otwartego i parafrazy na fikcyjnej karcie. |
+| Terapia akceptacji i zaangażowania (ACT) | Elastyczność psychologiczna, wartości i działania zgodne z nimi | Rozpoznanie różnicy między akceptacją doświadczeń a rezygnacją z właściwej opieki. |
+| Mindfulness | Nieoceniająca uwaga na bieżące doświadczenie w ramach odpowiednio dobranej interwencji | Omówienie ograniczeń, możliwości odmowy i niewywoływania dyskomfortu; bez wykonywania techniki. |
+| Psychoedukacja | Zrozumienie choroby, leczenia i dostępnych sposobów uzyskania pomocy | Przygotowanie listy pytań do personelu i weryfikacja zrozumienia. |
+| Wsparcie organizacji nawyków | Rozpoznanie przeszkód i uzgodnienie realnych działań w ramach planu opieki | Plan kontaktu z poradnią, dostęp do instrukcji przekazanej przez zespół. |
+
+Metody nie są uniwersalnie zamienne. Dobór psychoterapii zależy od rozpoznania, nasilenia objawów, preferencji, bezpieczeństwa, dostępności i kwalifikacji specjalisty. CBT może być elementem leczenia depresji przy przewlekłej chorobie somatycznej zgodnie z właściwą oceną kliniczną [3]. WHO udostępnia poradnik radzenia sobie ze stresem oparty na umiejętnościach wspierających codzienne funkcjonowanie [4]. Sam poradnik nie pozwala rozpoznać ani leczyć zaburzenia psychicznego. Trudność w stosowaniu praktyki nie jest przewinieniem ani dowodem „oporu” pacjenta.
+
+## 4. Pracownia A – rozpoznanie potrzeb i przekazanie problemu
+
+Uczestnicy pracują z poniższymi kartami. Nie dopisują nieobecnych objawów ani nie proponują leczenia. Dla każdego przypadku określają, jakie dane są znane, jaka informacja wymaga weryfikacji przez właściwy zespół i co można zrobić w granicach roli edukacyjnej.
+
+| Karta | Sytuacja fikcyjna | Przykładowa właściwa reakcja |
+|---|---|---|
+| A | Osoba z cukrzycą typu 1 mówi, że zadania związane z opieką są przytłaczające | Uznać obciążenie; ustalić, z czym potrzebuje pomocy, i umożliwić kontakt z zespołem oraz wykwalifikowanym specjalistą zdrowia psychicznego. |
+| B | Po zmianie leczenia choroby tarczycy osoba zgłasza znaczny niepokój i kołatania | Przekazać opis, czas i aktualną listę zleceń do oceny medycznej; nie przypisywać objawów wyłącznie lękowi. |
+| C | Osoba z cukrzycą obawia się hipoglikemii i rezygnuje z wielu aktywności | Potrzebna ocena medyczna i psychologiczna, weryfikacja uzgodnionego planu bezpieczeństwa; bez samodzielnej zmiany terapii. |
+| D | U pacjentki leczonej z powodu choroby endokrynologicznej utrzymuje się utrata zainteresowań i pogorszenie funkcjonowania | Zaproponować kontakt z kompetentnym specjalistą; nie rozstrzygać przyczyny endokrynnej lub psychiatrycznej. |
+| E | Osoba z cukrzycą sygnalizuje poważne trudności w relacji z jedzeniem i leczeniem | Wskazać potrzebę współpracy zespołu diabetologicznego i specjalistów zaburzeń odżywiania; nie omawiać sposobów manipulowania leczeniem. |
+| F | Osoba deklaruje bezpośredni zamiar odebrania sobie życia lub wykazuje nagłe splątanie | Natychmiastowa pomoc zgodna z sytuacją; nie pozostawiać jej bez wsparcia ani nie odkładać interwencji na psychoterapię planową. |
+
+W rzeczywistych sytuacjach alarmowych, np. utracie przytomności, ciężkiej duszności, ostrym splątaniu lub bezpośrednim zagrożeniu życia, należy uruchomić odpowiednią pomoc, poza placówką w Polsce pod numerem 112 lub 999. Nie wolno zwlekać ze względu na interpretację psychologiczną. NICE NG69 omawia potrzebę koordynacji leczenia współistniejących zaburzeń odżywiania oraz chorób takich jak cukrzyca [5].
+
+## 5. Pracownia B – komunikacja bez przymusu
+
+Fikcyjna osoba A: „Mam już dość planowania wszystkiego wokół choroby”. 
+Prowadzący: „To brzmi jak ogromne obciążenie. Która część planu jest teraz najtrudniejsza?”.
+Osoba: „Nie wiem, do kogo zadzwonić, kiedy coś jest niejasne”.
+Prowadzący: „Czy mogę pomóc uporządkować informacje o właściwych kontaktach, żeby omówić problem z zespołem?”.
+Osoba: „Tak, to miałoby sens”.
+
+Obserwator zaznacza, czy odpowiedź jest empatyczna, nie ocenia postępowania chorego, uznaje jego wybór i prowadzi do uzgodnionego działania. Unikaj sformułowań o „braku dyscypliny”, sugestii wyleczenia choroby dzięki odpowiedniej postawie psychicznej oraz coachingowych obietnic konkretnych wyników hormonalnych. Przy odmowie kontaktu respektuj decyzję, chyba że występuje stan wymagający podejmowania działań ochronnych zgodnie z kompetencjami i obowiązującym prawem. 
+
+## 6. Pracownia C – monitorowanie efektów wsparcia
+
+W fikcyjnej poradni ustalono, że 16 osób zgłosiło potrzebę pomocy przy organizacji kontaktu. Spośród nich 12 uzyskało kontakt w uzgodnionym terminie, 2 oczekują, w 2 przypadkach nie potwierdzono rezultatu. W innym ćwiczeniu osoba w fikcyjnym dzienniku opisuje trudność organizacyjną na niewalidowanej skali szkoleniowej 0–10. W pierwszym okresie wartości wynosiły 7, 6, 8, 7; w drugim 5, 6, 4, 5.
+
+- Realizacja ustalonych kontaktów: 12/16 × 100% = 75%.
+- Średnia pierwszego okresu: 28/4 = 7,0.
+- Średnia drugiego okresu: 20/4 = 5,0.
+- Różnica: 5,0 − 7,0 = −2,0 punkty.
+
+Pierwszy wskaźnik dotyczy organizacji opieki, drugi opisu trudności przez osobę w symulacji. Nie należy uznawać ich za wskaźniki skuteczności psychoterapii ani wyliczać z nich zmian stężenia kortyzolu, HbA1c czy innych parametrów. Nie wiadomo, czy zmiana wynika z pomocy, naturalnej zmienności lub innych czynników. Nie zastępuje się brakujących danych wartościami zerowymi. Badania przesiewowe i ocena odpowiedzi klinicznej wymagają właściwych, zwalidowanych narzędzi oraz kompetentnej interpretacji.
+
+## 7. Karta koordynacji i zaliczenie
+
+- Potrzeba opisana przez osobę i jej priorytety: ...
+- Istotne informacje kliniczne pochodzące z karty lub dokumentacji: ...
+- Objawy wymagające pilnej oceny: ...
+- Uzgodniony adresat prośby i zakres przekazywanych danych: ...
+- Termin kontaktu, potwierdzenie lub przeszkoda: ...
+- Następny krok w granicach roli: ...
+
+Ocena warsztatu (20 pkt): zrozumienie metod 4, analiza przypadków 6, rozmowa 4, obliczenia i ograniczenia 4, karta przekazania 2. Pominięcie zagrożenia życia, diagnozowanie bez uprawnień, modyfikacja leczenia albo przymuszanie osoby do ćwiczeń wymaga korekty niezależnie od liczby punktów.
+
+## Bibliografia
+
+1. American Diabetes Association Professional Practice Committee. Facilitating positive health behaviors and well-being to improve health outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [ADA](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
+2. ADA, EASD. The management of type 1 diabetes in adults: updated 2026 consensus report. Diabetes Care. 2026. doi:10.2337/dci26-0122. [Konsensus](https://diabetesjournals.org/care/article/doi/10.2337/dci26-0122/172498/The-Management-of-Type-1-Diabetes-in-Adults-The).
+3. National Institute for Health and Care Excellence. Depression in adults with a chronic physical health problem: recognition and management. CG91. [NICE](https://www.nice.org.uk/guidance/cg91/chapter/recommendations).
+4. World Health Organization. Doing what matters in times of stress: an illustrated guide. Geneva: WHO; 2020. [WHO](https://www.who.int/publications/i/item/9789240003927/).
+5. National Institute for Health and Care Excellence. Eating disorders: recognition and treatment. NG69. [NICE](https://www.nice.org.uk/guidance/ng69/chapter/recommendations).
+
+Źródła sprawdzono 24.12.2026; recenzja kliniczna i próba importu Moodle pozostają otwarte.
