@@ -423,8 +423,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (634 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 7.11. Prawa dzieci, osób starszych i osób z niepełnosprawnościami
-- Plik: `07_11_prawa_dzieci_osob_starszych_i_osob_z_niepelnosprawnosciami.md`
-- Status: do opracowania
+- Plik: [07_11_prawa_dzieci_osob_starszych_i_osob_z_niepelnosprawnosciami.md](07_11_prawa_dzieci_osob_starszych_i_osob_z_niepelnosprawnosciami.md)
+- Status: opracowanie praktyczne do recenzji (649 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 7.12. Prawa kobiet i mężczyzn w życiu rodzinnym
 - Plik: `07_12_prawa_kobiet_i_mezczyzn_w_zyciu_rodzinnym.md`
