@@ -148,7 +148,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 3.4. Ojciec, Syn i Duch Święty — trzy Osoby Boskie
 - Plik: `03_04_ojciec_syn_i_duch_swiety_trzy_osoby_boskie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (960 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](03_04_ojciec_syn_i_duch_swiety_trzy_osoby_boskie.md)
 
 #### 3.5. Relacje trynitarne w tradycji łacińskiej i wschodniej
 - Plik: `03_05_relacje_trynitarne_w_tradycji_lacinskiej_i_wschodniej.md`
