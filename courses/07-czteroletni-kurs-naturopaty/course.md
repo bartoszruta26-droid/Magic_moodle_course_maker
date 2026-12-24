@@ -117,6 +117,7 @@
 - **Moduł 39:** Masaż specjalistyczny
   - [39.1. Masaż specjalistyczny – dobór celu, bezpieczeństwo i ocena efektu](39_1_masaz_specjalistyczny.md) – opracowanie praktyczne do recenzji.
 - **Moduł 40:** Drenaż limfatyczny i terapia przeciwobrzękowa
+  - [40.1. Drenaż limfatyczny i terapia przeciwobrzękowa – kwalifikacja i bezpieczeństwo](40_1_drenaz_limfatyczny_i_terapia_przeciwobrzekowa.md) — opracowanie praktyczne do recenzji.
 - **Moduł 41:** Terapia manualna i techniki pracy z tkankami miękkimi
 - **Moduł 42:** Kinezyterapia – ćwiczenia miejscowe proste
 - **Moduł 43:** Kinezyterapia – ćwiczenia miejscowe złożone
