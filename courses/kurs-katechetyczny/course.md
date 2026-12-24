@@ -1975,7 +1975,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 36.1. Bierzmowanie jako sakrament inicjacji
 - Plik: `36_01_bierzmowanie_jako_sakrament_inicjacji.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (1197 słów, 3 warsztaty, 6 przypadków i Mermaid). Recenzja i Moodle otwarte. [Materiał](36_01_bierzmowanie_jako_sakrament_inicjacji.md).
 
 #### 36.2. Umocnienie łaski chrzcielnej
 - Plik: `36_02_umocnienie_laski_chrzcielnej.md`
