@@ -1,0 +1,80 @@
+# 6.12. Zasady rozwiązywania konfliktów norm
+
+> Opracowanie praktyczne do recenzji teologicznej i prawnej. Przypadki są fikcyjne. Materiał uczy identyfikowania problemu i właściwej drogi rozstrzygnięcia, nie zastępuje opinii prawnika, kanonisty czy orzeczenia kompetentnego organu. Autorskie normy religijne nie są tu przedstawiane jako promulgowane prawo Kościoła katolickiego lub prawo państwowe.
+
+## 1. Cele i przygotowanie
+
+Konflikt norm pojawia się, gdy dwa obowiązujące w określonym zakresie nakazy lub zakazy prowadzą do niezgodnych wymagań. Do rzeczywistej kolizji nie należy zaliczać każdego sporu o preferencje, nieporozumienia terminologicznego lub sytuacji, gdy normy dotyczą różnych osób czy spraw. Wcześniej omówiono odrębność prawa kanonicznego, cywilnego oraz wewnętrznych zasad religijnych. Teraz uczestnicy ćwiczą ustalanie, czy konflikt naprawdę istnieje, jakie wartości i prawa są zagrożone i gdzie należy poszukać kompetentnego rozwiązania.
+
+W katolickiej teologii moralnej ocena działania wymaga prawego sumienia, poszukiwania prawdy i szacunku dla bliźniego. KKK 1786–1789 wskazuje, że nie można posłużyć się złem w celu osiągnięcia dobra [1]. Prawe sumienie nie jest tym samym co dowolna preferencja ani automatycznie nie uchyla konsekwencji prawnych. Trudność moralna i problem prawny mogą wymagać różnych form konsultacji.
+
+Przygotuj karty fikcyjnych norm A–F, dwa teksty urzędowe, kartę analizy oraz osobny arkusz ścieżki konsultacji. Uczestnicy nie udostępniają własnych sporów rodzinnych czy postępowań prawnych.
+
+## 2. Pracownia A: czy konflikt rzeczywiście istnieje?
+
+| Etap | Pytanie | Wynik do dokumentacji |
+|---|---|---|
+| Ustalenie faktów | Co konkretnie ma zostać wykonane? | Opis czynności bez oceny |
+| Źródła | Kto ustanowił obie normy? | Akt, przepis, wersja, zakres |
+| Adresaci | Czy dotyczą tej samej osoby i roli? | Porównanie adresatów |
+| Zakres | Czy odnoszą się do tej samej sprawy, miejsca i czasu? | Wspólny lub odrębny zakres |
+| Możliwość uzgodnienia | Czy istnieje zgodna z prawem interpretacja obu norm? | Rozwiązanie lub brak pewności |
+| Kompetencja | Kto może wydać wiążące rozstrzygnięcie? | Właściwy adresat |
+
+Przykład: grupa religijna organizuje spotkanie w sobotę, a jej członek ma wtedy dyżur zawodowy. Wymóg obecności może być jedynie wewnętrzną zasadą organizacji, a obowiązek pracy wynikać z umowy i prawa. Bez sprawdzenia charakteru regulaminu, wyjątków i możliwości uzgodnienia nie można twierdzić, że zachodzi kolizja porządków prawnych. Pierwszym krokiem jest ustalenie, czy możliwa jest dobrowolna zmiana terminu, przy poszanowaniu warunków pracy.
+
+## 3. Pracownia B: reguły w obrębie właściwego systemu
+
+Konstytucja RP art. 8 określa jej nadrzędne miejsce w systemie państwowym; art. 87–91 dotyczą źródeł prawa i statusu określonych umów międzynarodowych [2]. Nie wszystkie akty mają ten sam poziom, zakres i moc. W prawie kanonicznym Kościoła łacińskiego kan. 17–22 dotyczą m.in. interpretacji, sytuacji braku wyraźnej normy, relacji prawa wcześniejszego i późniejszego oraz odesłań do prawa państwowego [3].
+
+| Reguła | Sens dydaktyczny | Ograniczenie |
+|---|---|---|
+| Lex superior | W odpowiednim porządku uwzględnia się hierarchię źródeł | Nie tworzy jednej hierarchii wszystkich porządków religijnych i państwowych. |
+| Lex specialis | Norma szczególna może rozstrzygać sprawę w swoim zakresie | Trzeba ustalić zakres i właściwą podstawę. |
+| Lex posterior | Znaczenie może mieć późniejsze obowiązujące prawo | Sama późniejsza data nie wystarcza, szczególnie przy relacji do prawa szczególnego. |
+
+Kan. 20–21 CIC nie uzasadniają mechanicznego odrzucania wszystkich starszych przepisów. W razie wątpliwości ważna jest możliwość ich zgodnego rozumienia. Kan. 19 dotyczy postępowania przy braku wyraźnej normy, z wyłączeniem spraw karnych, i nie jest zezwoleniem na tworzenie dowolnych sankcji. Kan. 22 dotyczy prawa państwowego, do którego odsyła prawo kościelne. Uczestnicy zaznaczają w aktualnym tekście jeden warunek dla każdej z wymienionych reguł.
+
+```mermaid
+flowchart TD
+ A["Pozorna kolizja norm"] --> B["Sprawdź źródło, adresata i zakres"]
+ B --> C{"Rzeczywista sprzeczność?"}
+ C -->|Nie| D["Uzgodnij sposób zgodnego działania"]
+ C -->|Tak lub niepewne| E["Sprawdź właściwy porządek i prawa osoby"]
+ E --> F["Konsultacja z kompetentnym organem"]
+ D --> G["Udokumentuj uzasadnienie"]
+ F --> G
+```
+
+Opis alternatywny: ustalenie źródeł poprzedza ocenę, czy normy są sprzeczne. W razie niepewności potrzebna jest konsultacja, nie arbitralne uchylenie przepisów.
+
+## 4. Pracownia C: sześć przypadków
+
+| Przypadek | Problem | Właściwy krok |
+|---|---|---|
+| A. Dwa regulaminy różnie określają godzinę zebrania | Niejasność organizacyjna | Sprawdź, który dokument i decyzja są aktualne. |
+| B. Nowa instrukcja zaprzecza wyraźnej normie wyższego rzędu w tym samym systemie | Kompetencja i hierarchia | Nie przyjmuj instrukcji za automatyczne uchylenie normy. |
+| C. Kierownik nakazuje ujawnić wrażliwe zwierzenia członka grupy | Prawo do prywatności i granice poufności | Nie udostępniaj danych bez właściwej podstawy; skonsultuj sprawę. |
+| D. Regulamin zabrania zgłaszania przemocy | Bezpieczeństwo a nieuprawniona norma wewnętrzna | Uruchom właściwą pomoc i procedury ochronne; nie egzekwuj zakazu. |
+| E. Osoba odczuwa konflikt sumienia wobec obowiązku państwowego | Różnica oceny moralnej i prawnej | Zasięgnij odpowiedniej opinii; nie deklaruj automatycznego zwolnienia z prawa. |
+| F. Autorski tekst opisuje nadanie funkcji, lecz brak właściwego dokumentu urzędowego | Pogląd a skutki prawne | Wyraźnie odróżnij nazwę funkcji od kanonicznego urzędu lub publicznego uprawnienia. |
+
+W kan. 220–223 CIC znajdują się normy o prywatności, ochronie praw wiernych i odpowiedzialności wobec dobra wspólnego [4]. KKK 2242 omawia moralną granicę posłuszeństwa władzy państwowej [5]; nie oznacza to, że każda subiektywna niezgoda uchyla prawo. Przy bezpośrednim zagrożeniu życia lub zdrowia pierwszeństwo ma wezwanie pomocy 112, a kwestie sporne bada właściwy organ.
+
+## 5. Karta analizy i ocena
+
+Karta: identyfikator przypadku, fakty, źródło A, źródło B, zakresy, możliwość harmonizacji, prawa zagrożone, odpowiedni adresat, status rozstrzygnięcia. Jeżeli brak wiążącej decyzji, zapisz „wymaga konsultacji”. Nie zastępuj niewiadomej autorytatywnym stwierdzeniem.
+
+Pytania z kluczem: Czy każda różnica między regulaminami jest konfliktem prawa? **Nie.** Czy późniejsza data zawsze uchyla wcześniejszy przepis? **Nie.** Czy autorska norma może nadać sobie moc państwową lub kanoniczną? **Nie.** Czy dobro celu uzasadnia krzywdzący środek? **Nie.**
+
+Rubryka: źródła 4 pkt, rozpoznanie zakresów 4, znajomość ograniczeń 4, ochrona godności 4, właściwa droga konsultacji 4. Minimum 16/20 bez błędu krytycznego, np. nakazu ukrywania krzywdy, ujawnienia danych bez podstawy lub przypisania sobie kompetencji organu.
+
+## 6. Bibliografia
+
+1. Katechizm Kościoła Katolickiego, 1786–1789. [Wybór zgodny z sumieniem](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html).
+2. Konstytucja Rzeczypospolitej Polskiej z 2.04.1997, art. 8, 25, 53, 87–91. [Tekst urzędowy](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19970780483/U/D19970483Lj.pdf).
+3. Codex Iuris Canonici. Liber I, can. 17–22. [Tekst](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html).
+4. Codex Iuris Canonici. Liber II, can. 220–223. [Tekst](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html).
+5. Katechizm Kościoła Katolickiego, 2238–2243. [Władza i odpowiedzialność obywatelska](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/v_the_authorities_in_civil_society.html).
+
+Źródła sprawdzono 24.12.2026. Materiał wymaga niezależnej recenzji teologicznej i prawnej oraz próby importu Moodle. Kolejny temat: 7.1. Człowiek jako osoba, a nie przedmiot władzy.
