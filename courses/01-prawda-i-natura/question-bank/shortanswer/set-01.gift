@@ -1,0 +1,152 @@
+// Prawda i Natura — bank shortanswer, zestaw 01.
+// Autorskie pytania z krótką odpowiedzią, scenariusze fikcyjne, 20 pytań.
+// Oceniają rozumienie pojęć i proste obliczenia, nie przekonania religijne ani wartość osoby.
+// Odpowiedzi alternatywne zawężono do jednoznacznych form; inne odpowiedzi uczciwie uzasadnione wymagają oceny prowadzącego.
+// Źródła: KKK 1951–1960 i 2465–2470, Fides et ratio (1998), PDPC art. 1, 3, 18, 19 i 29.
+// https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html
+// https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.index.html
+// https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+// https://www.un.org/about-us/universal-declaration-of-human-rights
+// Dokumentacja GIFT: https://docs.moodle.org/en/GIFT_format
+// Import i sprawdzenie sposobu dopasowywania odpowiedzi w Moodle pozostają otwarte.
+
+::PN-SA-01 Metryka dokumentu::[plain]Student odnajduje dwa wydania tego samego tekstu filozoficznego. Chce podać element metryki wskazujący rok lub dzień wydania. Jak nazywa się ten element? {
+=data wydania
+=data publikacji
+=rok wydania
+=rok publikacji
+####Data pozwala odróżniać wydania, ale rzetelna metryka obejmuje też autora, tytuł i miejsce w tekście.
+}
+
+::PN-SA-02 Sąd o rzeczywistości::[plain]W klasycznym ujęciu prawda sądu jest relacją zgodności poznania z rzeczywistością. Podaj termin filozoficzny oznaczający tę zgodność. {
+=adekwacja
+=adekwatność
+=zgodność
+=korespondencja
+####W realizmie klasycznym chodzi o zgodność poznania z tym, jak rzecz się ma, a nie o intensywność przekonania.
+}
+
+::PN-SA-03 Sąd niepotwierdzony::[plain]W relacji o wydarzeniu jedna osoba opisuje to, co widziała, a następnie przypuszcza, co wydarzyło się godzinę wcześniej. Jak nazwać tę drugą część relacji? {
+=domysł
+=przypuszczenie
+=hipoteza
+####To twierdzenie wymaga osobnego sprawdzenia. Nie przedstawiamy go z taką samą pewnością jak bezpośrednią obserwację.
+}
+
+::PN-SA-04 Dowód źródłowy::[plain]Uczestnik przytacza własnymi słowami myśl autora z jego książki, zachowując jej sens i podając źródło. Jak nazywa się taki sposób przytoczenia, odmienny od cytatu dosłownego? {
+=parafraza
+=omówienie
+=parafrazowanie
+####Parafrazę należy uczciwie odróżniać od cytatu dosłownego. W obu przypadkach podajemy źródło.
+}
+
+::PN-SA-05 Uzasadnienie wniosku::[plain]W rozumowaniu Ktoś ustalił, że wszyscy członkowie zespołu mają dostęp do sali, oraz że Anna jest członkiem zespołu. Jak nazywamy każde z dwóch zdań, od których wychodzi wniosek? {
+=przesłanka
+=przesłankę
+=przeslanka
+####Przesłankę oceniamy pod kątem prawdziwości, a następnie sprawdzamy poprawność przejścia do wniosku.
+}
+
+::PN-SA-06 Przeciwna racja::[plain]Podczas dyskusji uczestnik przedstawia rację, która podważa argument przedmówcy, zamiast atakować jego osobę. Jak nazywa się taka racja? {
+=kontrargument
+=argument przeciwny
+####Kontrargument odnosi się do twierdzenia lub jego uzasadnienia, a nie do wartości człowieka.
+}
+
+::PN-SA-07 Moralność i rozum::[plain]W nauczaniu katolickim, według KKK 1954–1956, podstawowe wskazania moralne są dostępne poznaniu dzięki ludzkiej zdolności rozumowania. Podaj nazwę tego rodzaju prawa moralnego. {
+=prawo naturalne
+=naturalne prawo moralne
+=prawo moralne naturalne
+####Jego rozumność nie oznacza, że każda spontaniczna skłonność lub powszechny zwyczaj jest słuszny.
+}
+
+::PN-SA-08 Ustalona norma::[plain]Biblioteka ustala w regulaminie, że wypożyczone wyposażenie zwraca się w terminie siedmiu dni. Jak nazywamy ten konkretny dokument określający zasady funkcjonowania instytucji? {
+=regulamin
+=regulamin biblioteki
+=regulamin wewnętrzny
+####Regulamin jest normą organizacyjną; jego rozwiązania powinny respektować wyższe zasady i właściwe prawo.
+}
+
+::PN-SA-09 Godność osoby::[plain]W rozmowie o osobie tracącej sprawność podkreślono jej niezbywalną wartość niezależną od wyników i majątku. Podaj nazwę tego pojęcia jednym rzeczownikiem. {
+=godność
+=godnosc
+####Godność nie wzrasta ani nie maleje wraz z poziomem sprawności. Funkcjonowanie i potrzeby mogą się natomiast zmieniać.
+}
+
+::PN-SA-10 Podmiot decyzji::[plain]Podczas planowania pomocy organizator rozmawia bezpośrednio z zainteresowaną osobą, zamiast traktować ją jako bierny przedmiot działań. Jakim rzeczownikiem nazwiesz status osoby jako podmiotu? {
+=podmiotowość
+=podmiotowosc
+####Podmiotowość ma praktyczne znaczenie: osoba uczestniczy w decyzjach stosownie do swoich możliwości i potrzeb.
+}
+
+::PN-SA-11 Dobro społeczności::[plain]Organizator proponuje takie zasady dostępu do pracowni, które służą społeczności jako całości i poszczególnym jej członkom. Podaj nazwę tego celu w postaci dwóch słów. {
+=dobro wspólne
+=dobro wspolne
+####Dobro wspólne nie jest uzasadnieniem dla dowolnego krzywdzenia jednostki, lecz wymaga troski o warunki życia osób we wspólnocie.
+}
+
+::PN-SA-12 Dobrowolność zgody::[plain]Osoba otrzymała zrozumiałe informacje o nagraniu, może odmówić bez utraty pomocy i sama wyraża decyzję. Jak nazywa się zgoda wolna od nacisku? {
+=dobrowolna zgoda
+=zgoda dobrowolna
+=swobodna zgoda
+=zgoda swobodna
+####Dobrowolność wymaga realnej możliwości odmowy. Sama obecność podpisu nie wystarcza.
+}
+
+::PN-SA-13 Rozróżnienie etyczne::[plain]Pracownik ma dostęp do prywatnych informacji i nie przekazuje ich osobom nieuprawnionym. Podaj jednym słowem zasadę dotyczącą ochrony tych informacji. {
+=poufność
+=poufnosc
+####Prawdziwość informacji nie oznacza automatycznie prawa do jej ujawnienia. Właściwy zakres ujawniania zależy także od prawa i okoliczności.
+}
+
+::PN-SA-14 Niewiedza wobec pytania::[plain]W dyskusji student oznacza wniosek jako nierozstrzygnięty, ponieważ brakuje potrzebnych danych. Jak nazywa się stan przeciwny pewności poznawczej? {
+=niepewność
+=niepewnosc
+=niepewność wniosku
+=niepewność poznawcza
+####Uczciwe oznaczenie niepewności jest czymś innym niż twierdzenie, że każda opinia jest równie prawdziwa.
+}
+
+::PN-SA-15 Sprawdzenie liczby osób::[plain]Na fikcyjne zebranie zarejestrowano 18 osób, a obecność 15 osób została potwierdzona. Ile osób zarejestrowanych ma jeszcze niepotwierdzoną obecność? Podaj liczbę. {
+=3
+=trzy
+=3 osoby
+=trzy osoby
+####Różnica to 18 minus 15. Nie wiadomo automatycznie, czy te trzy osoby były nieobecne, czy brak potwierdzenia wynika z innej przyczyny.
+}
+
+::PN-SA-16 Różnica punktów procentowych::[plain]W fikcyjnym badaniu odsetek odpowiedzi wzrósł z 40 procent do 55 procent. Ile punktów procentowych wynosi różnica? Podaj liczbę. {
+=15
+=piętnaście
+=15 pp
+=15 p.p.
+=15 punktów procentowych
+####Różnica wynosi 15 punktów procentowych. Nie należy mylić tego z procentową zmianą względną.
+}
+
+::PN-SA-17 Współzależność i przyczyna::[plain]Dwie właściwości w fikcyjnej obserwacji pojawiają się razem, lecz nie jest ustalone, czy jedna powoduje drugą. Jak nazywa się związek statystyczny, którego nie wolno utożsamiać z przyczynowością? {
+=korelacja
+=współzależność statystyczna
+=wspolzaleznosc statystyczna
+####Zaobserwowana zależność może mieć różne przyczyny; potrzebna jest ocena projektu badania i alternatywnych wyjaśnień.
+}
+
+::PN-SA-18 Formacja sądu::[plain]Osoba waży dobro i zło własnego konkretnego działania. W języku katolickiej etyki tę zdolność i sąd moralny odnosi się do którego pojęcia? Odpowiedz jednym słowem. {
+=sumienie
+=sumienia
+####Sumienie wymaga formacji i troski o prawdę. Nie należy utożsamiać go wyłącznie z emocją.
+}
+
+::PN-SA-19 Zmiana stanowiska::[plain]Uczestnik wykładu odkrył, że podana przez niego data była błędna, i kieruje poprawną informację do osób, które otrzymały pierwotny komunikat. Jak nazywa się taka czynność? {
+=sprostowanie
+=korekta
+=poprawienie informacji
+####Rzetelność obejmuje poprawienie błędu tam, gdzie może nadal wpływać na decyzje odbiorców.
+}
+
+::PN-SA-20 Wspólnota poszukujących::[plain]Dwie osoby o odmiennych przekonaniach wymieniają racje, słuchają się i nie uzależniają pomocy od przyjęcia poglądów partnera. Jakim słowem nazwiemy ten sposób rozmowy? {
+=dialog
+=dialogiem
+=dialog filozoficzny
+####Dialog pozwala szukać prawdy i wspólnego dobra z zachowaniem różnic, a nie wymusza przyjęcia poglądu.
+}
