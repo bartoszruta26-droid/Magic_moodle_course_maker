@@ -1,0 +1,82 @@
+# 6.9. Dobro wspólne i granice kompetencji wspólnot
+
+> Opracowanie praktyczne do recenzji. Przywołane źródła nauczania katolickiego i prawa polskiego są rozróżnione od autorskich propozycji warsztatowych. Przypadki są fikcyjne; materiał nie nadaje władzy, jurysdykcji ani uprawnień do podejmowania decyzji za inne osoby.
+
+## 1. Cele
+
+Dobro wspólne nie jest własnością przywódcy ani prostą sumą korzyści większości. Katechizm Kościoła Katolickiego (KKK 1906–1912) opisuje je jako warunki społeczne sprzyjające rozwojowi osób i grup, z poszanowaniem praw człowieka, dobrostanu społecznego, pokoju i bezpieczeństwa [1]. W praktyce wymaga to dostrzegania zarówno potrzeb całej wspólnoty, jak i szczególnych trudności osób, których głos jest mniej słyszalny.
+
+Wspólnoty rodzinne, religijne, stowarzyszeniowe, zawodowe i polityczne mają różne cele oraz podstawy działania. Z faktu członkostwa w jednej nie wynika podporządkowanie jej wszystkim dziedzinom życia. Prawo do organizowania wspólnych spraw nie upoważnia organizatora do przejmowania decyzji osobistych, medycznych, majątkowych czy dotyczących sumienia, których nie powierzono mu na właściwej podstawie.
+
+Po zajęciach uczestnik definiuje dobro wspólne, stosuje zasadę pomocniczości, rozróżnia kompetencję i faktyczną możliwość działania, analizuje ryzyko dla praw osób, przygotowuje uzasadnienie decyzji oraz wskazuje sposób kontroli i odwołania. Ćwiczenia uczą formułowania pytań, nie wydawania wyroków w rzeczywistych sporach.
+
+## 2. Mapa zakresu działania
+
+Według KKK 1883 większa społeczność powinna wspierać mniejsze i pomagać koordynować ich aktywność, zamiast bez uzasadnienia odbierać im własne funkcje [2]. Zasada pomocniczości nie oznacza pozostawienia słabszych bez pomocy. Żądanie dodatkowego wsparcia może być uzasadnione, gdy mniejsza jednostka nie jest zdolna zaspokoić potrzeb albo zapewnić bezpieczeństwa. Zakres pomocy musi mieć właściwą podstawę.
+
+| Przestrzeń | Przykładowe działanie | Granica |
+| --- | --- | --- |
+| Rodzina | Uzgadnianie planu domowych obowiązków | Szacunek dla godności, praw i potrzeb domowników |
+| Dobrowolna grupa | Ustalanie godzin spotkań i zasad korzystania z własnych zasobów | Brak uprawnienia do karania za zachowania poza zakresem grupy |
+| Wspólnota kościelna | Organizacja życia religijnego zgodnie z właściwym prawem | Działanie właściwych osób i organów, ochrona praw wiernych |
+| Instytucja publiczna | Zadania określone przez prawo | Kompetencje, procedury oraz kontrola przewidziana w przepisach |
+| Zespół zawodowy | Realizacja przydzielonych obowiązków | Zakres kwalifikacji, poufność i odpowiedzialność zawodowa |
+
+W Konstytucji RP zasada godności osoby i ochrony jej wolności wynika w szczególności z art. 30–31, a art. 53 odnosi się do wolności sumienia i religii [3]. Dotyczy to porządku prawnego Polski. Nie należy przenosić wymogów odnoszących się do władzy publicznej wprost na każdą prywatną grupę jako uogólnionej normy proceduralnej. W Kościele łacińskim CIC określa między innymi wolność zrzeszania się wiernych, ochronę dobrego imienia i prywatności, ochronę prawną oraz obowiązek uwzględniania dobra wspólnego i praw innych (kan. 215, 220–223) [4]. Zakres kompetencji konkretnej organizacji należy ustalać na podstawie jej statusu i właściwych przepisów, nie wyłącznie deklarowanej misji.
+
+## 3. Procedura oceny propozycji decyzji
+
+1. Zapisz problem i konkretny cel, np. zapewnienie równomiernego dostępu do sali.
+2. Wskaż rzeczywiste źródło kompetencji osoby albo organu, który ma podjąć decyzję.
+3. Określ, kogo decyzja dotknie i jakie dobra lub prawa wymagają ochrony.
+4. Porównaj kilka wykonalnych rozwiązań, w tym mniej obciążającą alternatywę.
+5. Sprawdź możliwość dobrowolnego uzgodnienia oraz wymogi prawne. Jeśli podstawa kompetencji jest niejasna, nie działaj na własną rękę.
+6. Ustal sposób zgłaszania problemów, termin przeglądu i osobę odpowiedzialną.
+7. Jeśli występuje bezpośrednie zagrożenie lub podejrzenie krzywdzenia, priorytetem jest bezpieczeństwo oraz właściwe postępowanie ochronne, nie wymuszanie wewnętrznego pojednania.
+
+Diagram ilustruje dydaktyczny test kompetencji i proporcjonalności decyzji.
+
+```mermaid
+flowchart TD
+ A[Problem i cel] --> B{Rzeczywista kompetencja?}
+ B -->|Niejasna lub brak| C[Zatrzymaj decyzję i skonsultuj]
+ B -->|Tak| D[Ochrona praw i ocena skutków]
+ D --> E{Istnieje mniej obciążające rozwiązanie?}
+ E -->|Tak| F[Porównaj alternatywy]
+ E -->|Nie| G[Uzasadnij propozycję]
+ F --> G
+ G --> H[Przegląd i droga zgłoszenia]
+```
+
+## 4. Trzy pracownie
+
+**A. Przydział ograniczonego zasobu (25 minut).** Fikcyjna wspólnota ma jedną salę, z której korzysta pięć grup. Dwie mają zajęcia wymagające dostępności wejścia, inne korzystają z sali według utrwalonych terminów. Uczestnicy tworzą trzy warianty harmonogramu i oceniają każdy z punktu widzenia dostępności, przejrzystości oraz faktycznego celu działania. Nie uzależniają dostępu od osobistych sympatii czy religijnej deklaracji, jeśli nie wynika to z legalnego charakteru i celu działalności. Omawiają, jak zgłosić konflikt bez upubliczniania informacji o potrzebach zdrowotnych.
+
+**B. Rozszerzenie władzy poza mandat (30 minut).** Koordynator fikcyjnego stowarzyszenia zamierza zażądać dostępu do prywatnych wiadomości członków, powołując się na jedność grupy. Zespół ma wskazać deklarowany cel, ryzyko, granicę kompetencji i bezpieczniejszą alternatywę: dobrowolny kanał zgłoszenia, możliwość konsultacji oraz ochronę poufności. Uczestnicy nie testują żadnych rzeczywistych kont i nie gromadzą danych.
+
+**C. Pomocniczość i ochrona (35 minut).** Fikcyjna mała grupa nie potrafi zapewnić osobie z niepełnosprawnością dostępu do wspólnego wydarzenia. Większa organizacja może zaoferować miejsce, środki i wsparcie. Zaprojektujcie podział odpowiedzialności i procedurę uzgodnienia preferencji z zainteresowanym. Nie zakładajcie, że wsparcie daje organizacji prawo podejmowania wszystkich decyzji za tę osobę.
+
+## 5. Sześć przypadków
+
+| Sytuacja | Odpowiedź wzorcowa |
+| --- | --- |
+| Większość proponuje wykluczenie jednej osoby bez wysłuchania jej argumentów | Zbadaj podstawę działania, prawa osoby i właściwy tryb rozpatrzenia sprawy. |
+| Prowadzący chce narzucić uczestnikom decyzję medyczną | Nie należy do jego roli; skieruj sprawę do uprawnionego specjalisty i respektuj decyzje pacjenta. |
+| Grupa wprowadza zasadę porządku spotkań | Ustal przejrzysty cel, proporcjonalność, sposób zgłoszenia uwag. |
+| Społeczność oczekuje zatajenia przemocy dla zachowania reputacji | Ochrona pokrzywdzonego i właściwe zgłoszenie mają pierwszeństwo. |
+| Większa instytucja oferuje zasoby, nie przejmując decyzji lokalnej wspólnoty | Jest to przykład wsparcia w duchu pomocniczości, jeżeli respektuje podstawę działania. |
+| Osoba powołuje się na autorski dokument religijny jako źródło publicznej jurysdykcji | Rozróżnij przekonanie teologiczne od rzeczywistej kompetencji kanonicznej lub cywilnej. |
+
+## 6. Karta decyzji i ocena
+
+W fikcyjnym formularzu odnotuj cel, podstawę kompetencji, osoby dotknięte decyzją, alternatywy, możliwe szkody, sposób ochrony praw i właściwą drogę zgłoszenia. Przyznaj po 0–4 punkty za poprawne rozpoznanie kompetencji, uzasadnienie dobra wspólnego, ochronę praw, porównanie rozwiązań oraz sposób kontroli. Próg: 16/20 po korekcie błędów naruszających bezpieczeństwo i autonomię. Nie wykorzystuj prywatnych sporów uczestników w zajęciach.
+
+## Bibliografia
+
+1. Kościół katolicki. KKK 1906–1912. [Dobro wspólne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
+2. Kościół katolicki. KKK 1880–1885. [Społeczny charakter powołania](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_1/i_human-vocation.index.html).
+3. Konstytucja RP, art. 30–31, 53. [Sejm RP](https://www.sejm.gov.pl/prawo/konst/polski/2.htm).
+4. Jan Paweł II. Kodeks Prawa Kanonicznego, kan. 215, 220–223. [Tekst Stolicy Apostolskiej](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html).
+5. Sobór Watykański II. *Gaudium et spes*, nr 26 i 74. [Tekst](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html).
+
+Źródła sprawdzono 24.12.2026. Recenzja teologiczna, prawna oraz test Moodle pozostają otwarte.
