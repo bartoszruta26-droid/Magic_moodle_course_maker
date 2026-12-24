@@ -2070,7 +2070,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 37.3. Dar rady — podejmowanie odpowiedzialnych decyzji
 - Plik: `37_03_dar_rady_podejmowanie_odpowiedzialnych_decyzji.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (621 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](37_03_dar_rady_podejmowanie_odpowiedzialnych_decyzji.md)
 
 #### 37.4. Dar męstwa — wytrwałość wobec zagrożeń
 - Plik: `37_04_dar_mestwa_wytrwalosc_wobec_zagrozen.md`
