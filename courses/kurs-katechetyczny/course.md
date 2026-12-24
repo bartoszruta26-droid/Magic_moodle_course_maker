@@ -3262,7 +3262,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 58.1. Szafarz sakramentu
 - Plik: `58_01_szafarz_sakramentu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (772 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](58_01_szafarz_sakramentu.md)
 
 #### 58.2. Wymagane uprawnienie do ważnego rozgrzeszania
 - Plik: `58_02_wymagane_uprawnienie_do_waznego_rozgrzeszania.md`
