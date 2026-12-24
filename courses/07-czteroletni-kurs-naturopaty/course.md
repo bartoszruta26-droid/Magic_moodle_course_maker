@@ -44,6 +44,7 @@
 - **Moduł 7:** Anatomia prawidłowa człowieka
   - [7.1. Anatomia prawidłowa człowieka – orientacja przestrzenna, nazewnictwo i praca z modelem](7_1_anatomia_prawidlowa_czlowieka.md) – opracowanie praktyczne do recenzji.
 - **Moduł 8:** Fizjologia człowieka
+  - [8.1. Fizjologia człowieka – warsztat homeostazy i integracji układów](8_1_fizjologia_czlowieka.md) – opracowanie praktyczne do recenzji.
 - **Moduł 9:** Biochemia medyczna
 - **Moduł 10:** Biofizyka i bioelektryczność organizmu
 - **Moduł 11:** Mikrobiologia medyczna i parazytologia
