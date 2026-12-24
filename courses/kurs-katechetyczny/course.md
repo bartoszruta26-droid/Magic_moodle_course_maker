@@ -3192,7 +3192,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 57.3. Zaburzenia lękowe a skrupuły religijne
 - Plik: `57_03_zaburzenia_lekowe_a_skrupuly_religijne.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, pięć źródeł i Mermaid. Recenzja i Moodle otwarte. [Materiał](57_03_zaburzenia_lekowe_a_skrupuly_religijne.md).
 
 #### 57.4. Natrętne myśli a odpowiedzialność moralna
 - Plik: `57_04_natretne_mysli_a_odpowiedzialnosc_moralna.md`
