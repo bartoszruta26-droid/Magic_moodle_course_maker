@@ -1,0 +1,96 @@
+# 64.1. Aromaterapia medyczna, apiterapia i mykoterapia – ocena dowodów i bezpieczeństwa
+
+> Opracowanie praktyczne czteroletniego kursu naturopatii do recenzji klinicznej. Wszystkie etykiety, historie i wyniki są fikcyjne. Nie stanowi instrukcji przygotowania olejków, stosowania jadu, identyfikacji grzybów do spożycia, dawkowania suplementów ani wykonywania świadczeń medycznych. Zajęcia odbywają się bez ekspozycji na produkty i alergeny.
+
+## 1. Cele i przygotowanie
+
+Aromaterapia opisuje wykorzystanie substancji zapachowych pochodzenia roślinnego w praktykach uzupełniających. Apiterapia obejmuje różnego rodzaju produkty pszczele; mykoterapia jest szerokim określeniem zastosowań produktów pochodzenia grzybowego. Kategorie te nie są równoważne ani pod względem dowodów, ani ryzyka. Żadna z nich nie uzasadnia automatycznie obietnicy leczenia choroby, przypisywania właściwości wszystkim produktom danego rodzaju lub zastępowania terapii zaleconej przez lekarza.
+
+Efekt zajęć: uczestnik identyfikuje produkt i sposób zastosowania w badaniu, ocenia dowody oraz ich ograniczenia, odróżnia informację handlową od wiarygodnego źródła, rozpoznaje sytuacje zagrożenia i prawidłowo formułuje pytanie do lekarza lub farmaceuty.
+
+Przygotuj wydruk trzech fikcyjnych etykiet, kartę oceny badania, kalkulator i sześć scenariuszy. Nie otwieraj opakowań olejków, nie stosuj dyfuzorów, nie przeprowadzaj degustacji ani prób uczuleniowych. Nie przynoś żywych owadów, jadu lub dziko zbieranych grzybów. Osoby z alergią i nadwrażliwością mogą bezpiecznie uczestniczyć wyłącznie w pracy z tekstem.
+
+## 2. Pracownia A: identyfikacja preparatu i dowodu
+
+W przypadku produktów roślinnych Europejska Agencja Leków publikuje monografie dotyczące konkretnych substancji i odpowiednich preparatów. Monografia nie jest zezwoleniem na stosowanie dowolnego produktu i nie zastępuje informacji o konkretnym dopuszczonym produkcie leczniczym [1]. Nie przenoś wyników badań preparatu doustnego na inhalację lub użycie kosmetyczne, ani badań oczyszczonego składnika grzyba na dowolny proszek.
+
+| Pole karty produktu | Co powinno być udokumentowane |
+|---|---|
+| Identyfikacja | Gatunek, skład, forma, producent i numer partii |
+| Status | Żywność, suplement, kosmetyk, produkt leczniczy lub inna kategoria |
+| Badana postać | Dokładna forma użyta w badaniu, nie tylko nazwa zwyczajowa |
+| Cel | Konkretny objaw lub wynik kliniczny |
+| Porównanie | Placebo, odpowiednia standardowa opieka lub inna metoda |
+| Ryzyko | Uczulenia, interakcje, ograniczenia i grupy wymagające konsultacji |
+| Dowody | Typ badania, populacja, czas obserwacji, punkt końcowy |
+| Wniosek | Co jest wykazane, niepewne lub nieuzasadnione |
+
+Przykład A: etykieta „naturalny zapach lawendy; poprawia odporność i leczy bezsenność”. Nie podaje gatunku ani badanej postaci. NCCIH wskazuje, że dowody dotyczące aromaterapii lawendą w wielu wymienianych wskazaniach pozostają niepewne; opisywane są też możliwe działania niepożądane, np. ból głowy, kaszel i reakcje skórne [2]. Sprostuj reklamę neutralnym zdaniem: „Produkt zapachowy; skuteczność leczenia bezsenności nie została wykazana dla tej etykiety”.
+
+Przykład B: etykieta „miód i propolis – zapobiega wszystkim infekcjom”. Miód i inne produkty pszczele nie są jednolitą substancją. Dane o łagodzeniu pewnych objawów nie uzasadniają obietnic profilaktyki każdej infekcji. Nie stosujemy miodu u dzieci poniżej 12. miesiąca życia ze względu na zagrożenie botulizmem [3]. Osoby uczulone wymagają szczególnej ostrożności; próby ekspozycji w gabinecie bez właściwego nadzoru są nieuzasadnione.
+
+Przykład C: etykieta „ekstrakt grzybowy – leczy raka”. NCI omawia badania określonych preparatów grzybowych, w tym wybranych wskaźników immunologicznych, oraz różnice jakości produktów; wynik laboratoryjny lub zmiana markera odporności nie dowodzi wyleczenia nowotworu [4]. Zapisz, że taki przekaz wymaga korekty i że decyzje o produktach uzupełniających należy uzgadniać z zespołem onkologicznym.
+
+## 3. Pracownia B: interpretacja fikcyjnego badania
+
+W syntetycznym badaniu zapachowego otoczenia uczestnicy oceniali komfort w skali 0–10. Nie badano leczenia choroby, nie przeprowadzano ekspozycji w tym kursie.
+
+| Grupa | Liczba osób | Średnia wyjściowa | Średnia po obserwacji |
+|---|---:|---:|---:|
+| A. Standardowe otoczenie | 30 | 5,0 | 5,4 |
+| B. Otoczenie z zapachem | 30 | 5,1 | 5,8 |
+
+Zmiana w A = 0,4 punktu, w B = 0,7 punktu. Różnica zmian wynosi 0,3 punktu na korzyść B. Nie mamy rozrzutu wyników, przedziału ufności ani ustalonej minimalnej zauważalnej zmiany. Nie wiadomo, czy wynik jest wiarygodny lub istotny dla uczestników. To nie jest dowód poprawy choroby. Dodatkowo zapach może ujawnić przydział grupowy, a oczekiwania i współinterwencje wpływać na subiektywne wyniki.
+
+W drugiej fikcyjnej karcie podano, że w grupie 40 osób u 4 wystąpiło podrażnienie. To 10% spośród badanych. Gdy w grupie porównawczej było 2/40 (5%), różnica opisowa to 5 punktów procentowych. Małe liczebności nie pozwalają wnioskować o dokładnej częstości zdarzeń. Nie ignoruj bezpieczeństwa dlatego, że średni komfort wzrósł.
+
+## 4. Pracownia C: sześć scenariuszy kliniczno-edukacyjnych
+
+| Karta | Sytuacja | Właściwa reakcja |
+|---|---|---|
+| 1 | Dziecko w wieku 8 miesięcy, opiekun pyta o miód na kaszel | Nie podawać miodu; skierować do pediatry, pilnie przy objawach zagrożenia. |
+| 2 | Osoba z astmą zgłasza kaszel po kontakcie z intensywnym zapachem | Przerwać ekspozycję i ocenić pilność; nie proponować silniejszego zapachu. |
+| 3 | Osoba uczulona na jad pszczeli pyta o „przyzwyczajenie organizmu” przez użądlenia | Nie przeprowadzać prób; ewentualna immunoterapia należy do alergologa. |
+| 4 | Osoba podczas leczenia onkologicznego chce zastąpić terapię ekstraktem z grzybów | Nie popierać zastępowania leczenia; przekazać pytanie onkologowi i farmaceucie. |
+| 5 | Nieznany olejek został przyjęty doustnie; występują niepokojące objawy | Pilna pomoc medyczna odpowiednio do objawów; nie wywoływać wymiotów na własną rękę. |
+| 6 | Produkt zakupiono bez składu i identyfikacji gatunku | Nie stosować; odnotować brak informacji, weryfikować kategorię i dokumentację. |
+
+Obrzęk języka lub gardła, nasilona duszność, omdlenie lub inne objawy ciężkiej reakcji alergicznej wymagają natychmiastowej pomocy 112/999 [5]. Nie zastępuj procedury ratunkowej produktem naturalnym. Uczestnicy odgrywają jedynie przekaz informacji, bez podawania preparatów i symulacji ekspozycji.
+
+```mermaid
+flowchart TD
+ A["Deklaracja o produkcie"] --> B["Identyfikacja formy i celu"]
+ B --> C["Dowody dla konkretnej postaci"]
+ C --> D["Ryzyko, przeciwwskazania, interakcje"]
+ D --> E{"Bezpieczeństwo i odpowiednie kompetencje?"}
+ E -->|Nie lub niepewne| F["Nie stosuj; konsultacja"]
+ E -->|Tak| G["Wyłącznie uzgodniona opieka w dozwolonym zakresie"]
+```
+
+Opis alternatywny: najpierw sprawdza się tożsamość produktu, dowody i ryzyko; przy niepewności nie podejmuje się ekspozycji. Diagram nie jest algorytmem kwalifikowania do leczenia.
+
+## 5. Dokumentacja i ocena
+
+Karta ograniczeń: opis deklaracji, dokładny produkt, źródło dowodu, rzeczywisty punkt końcowy, możliwe szkody, nieznane informacje i uzgodnione dalsze działanie. Na każdym arkuszu wpisz, czy dana informacja pochodzi z badania, etykiety czy opinii.
+
+Pytania z kluczem:
+
+1. Czy badanie innej postaci produktu pozwala automatycznie rozszerzyć wskazanie? **Nie.**
+2. Czy naturalne pochodzenie wyklucza uczulenie? **Nie.**
+3. Czy miód przed ukończeniem 12 miesięcy jest bezpiecznym środkiem na kaszel? **Nie.**
+4. Czy zmiana wskaźnika immunologicznego oznacza wyleczenie raka? **Nie.**
+5. Czy brak danych o działaniach niepożądanych dowodzi bezpieczeństwa? **Nie.**
+6. Czy osoba prowadząca kurs może zastąpić lekarza w doborze immunoterapii? **Nie.**
+
+Rubryka: identyfikacja 4 pkt, ocena dowodów 4 pkt, obliczenia 4 pkt, bezpieczeństwo 4 pkt, komunikacja 4 pkt. Zaliczenie 16/20 bez błędu krytycznego (np. ekspozycja uczulonej osoby, podanie miodu niemowlęciu, zastępowanie zaleconego leczenia). Ocena nie nadaje uprawnień zawodowych.
+
+## 6. Bibliografia
+
+1. European Medicines Agency. European Union monographs and list entries. [Monografie i ich zakres](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries).
+2. National Center for Complementary and Integrative Health. Lavender: usefulness and safety. [Informacja o dowodach](https://www.nccih.nih.gov/health/lavender/).
+3. Centers for Disease Control and Prevention. Botulism prevention. [Bezpieczeństwo niemowląt](https://www.cdc.gov/botulism/prevention/).
+4. National Cancer Institute. Medicinal Mushrooms (PDQ), health professional version. [Ocena badań](https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq).
+5. Powiatowa Stacja Sanitarno-Epidemiologiczna w Kamieniu Pomorskim. Pierwsza pomoc przy ukąszeniach i użądleniach. [Objawy alarmowe](https://www.gov.pl/web/psse-kamien-pomorski/pierwsza-pomoc-przy-ukaszeniach-i-uzadleniach).
+6. National Center for Complementary and Integrative Health. Seasonal allergies and complementary health approaches. [Ograniczenia dowodów](https://www.nccih.nih.gov/health/seasonal-allergies-and-complementary-health-approaches).
+
+Źródła sprawdzono 24.12.2026. Przed publikacją wymagane niezależna recenzja kliniczna i próba importu Moodle. Następny moduł: 65. Psychologia ogólna, rozwojowa i kliniczna.
