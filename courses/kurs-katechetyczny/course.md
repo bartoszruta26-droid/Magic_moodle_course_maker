@@ -2415,7 +2415,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 43.11. Tożsamość ministranta księgi i akolity – rozróżnienie funkcji liturgicznych
 - Plik: `43_11_tozsamosc_ministranta_ksiegi_i_akolity_rozroznienie_funkcji_liturgicznych.md`
-- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+- Status: opracowanie praktyczne (731 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: ministranta księgi – akolity. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](43_11_tozsamosc_ministranta_ksiegi_i_akolity_rozroznienie_funkcji_liturgicznych.md)
 - Ramy doktrynalne i kanoniczne: KPK kan. 230, 910; OWMR 98, 187–193; Spiritus Domini. Ministrant księgi i ustanowiony akolita nie są tożsamymi funkcjami; bierzmowanie samo nie ustanawia akolity.
 
 
