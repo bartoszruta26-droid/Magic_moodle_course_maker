@@ -260,6 +260,7 @@
 - **Moduł 112:** Specjalizacja – naturopatia pielęgnacyjna
   - [112.1. Specjalizacja – naturopatia pielęgnacyjna: praktyczne wsparcie codziennego funkcjonowania](112_1_specjalizacja_naturopatia_pielegnacyjna.md) — opracowanie praktyczne do recenzji.
 - **Moduł 113:** Specjalizacja – naturopatia higieniczna
+  - [113.1. Specjalizacja – naturopatia higieniczna: bezpieczne nawyki i audyt środowiska domowego](113_1_specjalizacja_naturopatia_higieniczna.md) — opracowanie praktyczne do recenzji.
 - **Moduł 114:** Specjalizacja – naturopatia profilaktyczna
 - **Moduł 115:** Specjalizacja – naturopatia diagnostyczno-funkcjonalna
 - **Moduł 116:** Specjalizacja – naturopatia manualna i ruchowa
