@@ -4700,7 +4700,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 88.1. Budżet domowy
 - Plik: `88_01_budzet_domowy.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (1265 słów, 3 pracownie, 6 przypadków, obliczenia i Mermaid); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte. [Materiał](88_01_budzet_domowy.md).
 
 #### 88.2. Wspólne i osobiste środki finansowe
 - Plik: `88_02_wspolne_i_osobiste_srodki_finansowe.md`
