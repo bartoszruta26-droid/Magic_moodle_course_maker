@@ -113,6 +113,7 @@
 - **Moduł 37:** Teoria masażu medycznego – MED.10
   - [37.1. Teoria masażu medycznego – bezpieczeństwo, planowanie i ocena](37_1_teoria_masazu_medycznego_med10.md) – opracowanie praktyczne do recenzji.
 - **Moduł 38:** Masaż klasyczny i masaż leczniczy
+  - [38.1. Masaż klasyczny i masaż leczniczy – przygotowanie, kwalifikacja i dokumentowanie](38_1_masaz_klasyczny_i_masaz_leczniczy.md) – opracowanie praktyczne do recenzji.
 - **Moduł 39:** Masaż specjalistyczny
 - **Moduł 40:** Drenaż limfatyczny i terapia przeciwobrzękowa
 - **Moduł 41:** Terapia manualna i techniki pracy z tkankami miękkimi
