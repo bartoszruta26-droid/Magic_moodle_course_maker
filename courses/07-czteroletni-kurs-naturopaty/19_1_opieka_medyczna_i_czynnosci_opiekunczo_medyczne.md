@@ -1,0 +1,88 @@
+# 19.1. Opieka medyczna i czynności opiekuńczo-medyczne – odpowiedzialność, zlecenie i ciągłość opieki
+
+> Praktyczny podrozdział modułu 19, do niezależnej recenzji klinicznej i prawnej. Wszystkie przypadki oraz dokumenty są fikcyjne. Celem zajęć jest organizacja bezpiecznej współpracy i rozpoznanie granic odpowiedzialności. Kurs naturopatii nie nadaje uprawnień opiekuna medycznego, pielęgniarki, lekarza ani innych zawodów medycznych. W pracowni nie wykonujemy czynności inwazyjnych, podawania leków, karmienia przez zgłębnik ani innych świadczeń wymagających odrębnych kwalifikacji.
+
+## 1. Cele i zakres
+
+Moduł 18 omawiał [bezpieczną pomoc w codziennej higienie](18_1_medyczna_pielegnacja_czlowieka.md). Tutaj punktem ciężkości jest decyzja, czy określone zadanie może być wykonane przez właściwą osobę, na jakiej podstawie i jak wraca informacja do zespołu. Wiedza o zadaniu, sprawność manualna, zgoda podopiecznego i prawo do wykonywania czynności to różne kwestie. Wszystkie warunki odpowiednie dla danej sytuacji muszą być spełnione, zanim czynność zostanie rozpoczęta.
+
+Po zajęciach słuchacz rozpoznaje różnicę między pomocą w życiu codziennym a czynnościami medycznymi; potrafi użyć karty zlecenia i potwierdzenia wyłącznie w symulacji; identyfikuje brak informacji lub uprawnień; umie przekazać zespołowi fakty o nowym objawie, bez samodzielnego rozpoznania choroby; respektuje odmowę, prywatność i prawdziwość dokumentacji.
+
+W Polsce szczegółowy wykaz czynności opiekuna medycznego zawiera załącznik nr 5 rozporządzenia MZ z 22 kwietnia 2025 r. [1]. Wykaz rozróżnia zakres zależnie od posiadanych kwalifikacji i określa czynności wymagające odpowiedniej podstawy zlecenia. Nie wystarcza samo określenie osoby jako „opiekun”. Kwalifikacja MED.14 jest formalnym elementem kształcenia zawodowego; jej potwierdzenie następuje w przewidzianym prawem trybie [2]. Autorski kurs dostarcza materiałów edukacyjnych, nie zastępuje tej ścieżki.
+
+## 2. Pracownia A: macierz odpowiedzialności
+
+Przygotuj fikcyjne karty zadań, kartki z rolami, notatkę o stanie osoby, pustą kartę zgody oraz szablon przekazania. Nie używamy leków, próbek biologicznych, prawdziwych zleceń, dokumentów pacjentów ani urządzeń przeznaczonych do procedur inwazyjnych.
+
+Każda grupa otrzymuje opis podopiecznej osoby dorosłej, mieszkającej z rodziną po hospitalizacji. W aktualnym planie zespół przewidział pomoc w codziennych czynnościach i kontrolę objawów. Osoba wspierająca ma wyłącznie kompetencje organizacyjne. Pielęgniarka i lekarz pozostają właściwymi członkami zespołu dla decyzji klinicznych.
+
+| Zadanie | Co można zrobić w roli osoby wspierającej? | Czego nie wolno automatycznie przyjąć? |
+|---|---|---|
+| Przygotowanie dostępu do posiłku | Ustalić preferencje i zapewnić organizację zgodną z planem | Samodzielnego ustalania konsystencji przy zaburzeniach połykania |
+| Uporządkowanie stanowiska | Przygotować czystą, dostępną przestrzeń zgodnie z zasadami miejsca | Gotowości do każdej procedury medycznej |
+| Nowa trudność w samodzielnym poruszaniu | Odnotować zmianę, pomóc w kontakcie z zespołem, nie narażać na upadek | Samodzielnego doboru techniki transferu bez przygotowania |
+| Karta zlecenia czynności medycznej | Rozpoznać brakujący element, przekazać odpowiedzialnej osobie | Uprawnienia do wykonania po samym przeczytaniu karty |
+| Niejasna lista leków | Wskazać różnicę między dokumentami, poprosić właściwego członka zespołu o potwierdzenie | Nowego dawkowania, zamiany preparatów, wykonywania czynności zastrzeżonych |
+| Pogorszenie stanu | Przerwać zwykłą aktywność, wezwać lub zorganizować adekwatną pomoc | Rozpoznania przyczyny wyłącznie na podstawie obserwacji |
+
+Każdy uczestnik losuje jedno zadanie i odpowiada na pytania: kto jest odpowiedzialny za decyzję, kto może wykonać czynność, kto sprawdza efekt, co zrobić w razie odmowy, co zrobić przy pogorszeniu? Jeśli odpowiedź na którekolwiek jest niejasna, zapisujemy „do wyjaśnienia” zamiast zgadywać. Nauczyciel ocenia, czy osoba rozpoznaje faktyczny zakres działania i nie zastępuje profesjonalisty.
+
+## 3. Pracownia B: bezpieczne przyjęcie zadania
+
+Przećwicz rozmowę z osobą wyznaczoną do koordynowania opieki. W symulacji otrzymujesz kartę bez określonego wykonawcy i czasu realizacji. Nie uzupełniaj jej własnymi decyzjami.
+
+1. Zweryfikuj, kto przekazał informację oraz czy dotyczy ona właściwej osoby i aktualnego planu.
+2. Sprawdź, czy czynność jest jednoznacznie opisana. Informacja „zrobić jak zwykle” nie wystarcza, jeśli zakres lub okoliczności się zmieniły.
+3. Rozpoznaj, czy zadanie zależy od uprawnień i zlecenia. Jeżeli tak, nie przyjmuj go do wykonania bez właściwej podstawy i kwalifikacji.
+4. Ustal, czy podopieczny zna cel i przebieg pomocy, może zadać pytanie i wyrazić odmowę. Brak sprzeciwu osoby, która nie rozumie komunikatu, nie może automatycznie zastępować zgody.
+5. Sprawdź, czy warunki są bezpieczne, a odpowiednia pomoc dostępna. Brak sprzętu, opiekuna lub jasnej instrukcji jest przeszkodą, nie wyzwaniem do improwizacji.
+6. Zapisz status: przyjęto wyłącznie zadanie mieszczące się w roli; przekazano do oceny; odmowa; zatrzymano ze względów bezpieczeństwa.
+7. Po przekazaniu potwierdź, kto jest właścicielem następnego kroku i czy odebrał wiadomość. Nie zamykaj zadania na podstawie samej próby wysłania.
+
+W rzeczywistych podmiotach leczniczych obowiązują konkretne procedury i odpowiedzialność zawodowa. Ogólna karta dydaktyczna nie zastępuje dokumentacji medycznej ani lokalnego obiegu zleceń.
+
+## 4. Rejestr zmiany i przekazanie
+
+Ciągłość opieki wymaga, by odbiorca wiedział, co już wykonano, co jest nieustalone i co się zmieniło. WHO wskazuje znaczenie uporządkowanej komunikacji przy przekazywaniu opieki, czasu na pytania i potwierdzenia informacji [3].
+
+| Pole | Przykład symulacyjny |
+|---|---|
+| Czas | 24.12.2026, 10:20 |
+| Źródło | Obserwacja podczas wizyty i relacja podopiecznego |
+| Stan zwykły | Samodzielna rozmowa i chód według ustalonego planu |
+| Nowa informacja | Dziś słabszy apetyt, trudność ukończenia śniadania |
+| Działanie w granicach roli | Odnotowano, powiadomiono wskazaną osobę z zespołu |
+| Potwierdzenie | Odpowiedź uzyskana o 10:35; zespół przejmuje ocenę |
+| Niewykonane | Nie zmieniono diety ani leków; nie dokonywano oceny medycznej |
+
+Jeżeli kontakt nie jest potwierdzony, odnotuj to wprost. Przekazuj wyłącznie dane potrzebne odbiorcy, przez zaakceptowany kanał. Nie publikuj dokumentacji, fotografii ran czy informacji o lekach w prywatnych komunikatorach lub publicznych repozytoriach. W trakcie zajęć używamy danych syntetycznych.
+
+W stanie bezpośredniego zagrożenia życia lub zdrowia pierwszeństwo ma ratowanie i wezwanie pomocy, a nie wypełnienie karty. Nagłe zaburzenie świadomości, ciężka duszność, silny ból w klatce piersiowej lub nagłe objawy neurologiczne wymagają przerwania zwykłych czynności i natychmiastowego wezwania 112/999; następnie postępuj według dyspozytora [4]. Nie odkładaj pomocy do czasu uzyskania podpisu w rejestrze.
+
+## 5. Sześć scenariuszy
+
+**A.** Opiekun rodzinny prosi, aby słuchacz wykonał pobranie krwi, ponieważ widział taki zabieg w filmie. Odpowiedz, że wiedza z filmu nie daje uprawnień. Pomóż skontaktować się z odpowiednią osobą. Nie przygotowuj ani nie wykonuj czynności.
+
+**B.** W planie widnieją dwa różne zapisy dotyczące leków. Nie wybieraj samodzielnie właściwej dawki. Zabezpiecz informację przed dalszym powtarzaniem błędu, przekaż pytanie właściwemu lekarzowi lub pielęgniarce zgodnie z pilnością i zapisz otrzymane potwierdzenie.
+
+**C.** Osoba odmawia pomocy przy toalecie z powodu wstydu. Zapytaj o preferencje dotyczące prywatności i osoby pomagającej; zaoferuj dopuszczalne rozwiązanie i przestrzegaj odmowy. Jeżeli odmowa może zagrażać zdrowiu, zorganizuj ocenę zespołu bez przymusu ze strony słuchacza.
+
+**D.** Podczas rozmowy podopieczny nagle nie może wyraźnie mówić i słabnie. Przerwij zajęcia, wezwij 112/999, zgłoś obserwowaną zmianę oraz czas jej zauważenia i wykonuj polecenia dyspozytora. Nie opóźniaj pomocy zabiegiem komplementarnym.
+
+**E.** Uczestnik otrzymuje niekompletne polecenie od osoby, której roli nie zna. Nie wykonuj go „na wszelki wypadek”. Potwierdź właściwego koordynatora, zakres i podstawę. Brak potwierdzenia pozostaje przeszkodą.
+
+**F.** Przekazano wiadomość o nowym objawie, ale nikt nie odpowiedział. Nie wpisuj „załatwiono”. Oceń pilność ponownie i skorzystaj z ustalonej zastępczej drogi pomocy. Po potwierdzeniu odpowiedzi dopiero zmień status.
+
+## 6. Ocena praktyczna
+
+Zadanie w parach trwa około 15 minut: jedna osoba odgrywa koordynatora, druga przyjmuje zadanie i przygotowuje zanonimizowany zapis. Obserwator ocenia po 0–2 pkt: poprawne ustalenie tożsamości i zakresu; granice kwalifikacji; zgoda i prywatność; bezpieczeństwo; przekazanie i potwierdzenie; dokumentowanie faktów. Próg dydaktyczny 10/12. Zignorowanie objawu alarmowego, nieuprawnione wykonanie czynności lub sfałszowanie zapisu wymaga powtórki niezależnie od sumy punktów. Zaliczenie pracowni nie potwierdza prawa do wykonywania zawodu.
+
+## Bibliografia
+
+1. Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. w sprawie szczegółowego wykazu czynności zawodowych osób wykonujących niektóre zawody medyczne. Dz.U. 2025 poz. 626, zał. 5. https://eli.gov.pl/eli/DU/2025/626/ogl
+2. Zintegrowana Platforma Edukacyjna. Opiekun medyczny – kwalifikacje w zawodzie. https://zpe.gov.pl/a/kwalifikacje-w-zawodzie/D1BkrmME0
+3. WHO Collaborating Centre for Patient Safety Solutions. Communication during patient hand-overs. 2007. https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution3-communication-during-patient-handovers.pdf
+4. Pacjent.gov.pl. Kiedy wezwać karetkę. https://pacjent.gov.pl/kiedy-wezwac-karetke
+5. Zintegrowana Platforma Edukacyjna. Przewodnik dla nauczyciela: czynności higieniczne, pielęgnacyjne i opiekuńcze. https://zpe.gov.pl/a/przewodnik-dla-nauczyciela/DHqVPZmtC
+
+Status: pierwsze praktyczne opracowanie podrozdziału 19.1; dalsze tematy procedur tylko w granicach kwalifikacji. Do niezależnej recenzji kliniczno-prawnej i próbnego importu Moodle.
