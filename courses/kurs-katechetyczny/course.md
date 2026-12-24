@@ -3196,7 +3196,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 57.4. Natrętne myśli a odpowiedzialność moralna
 - Plik: `57_04_natretne_mysli_a_odpowiedzialnosc_moralna.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (1132 słowa, 3 pracownie, 6 przypadków i Mermaid). Recenzja i Moodle otwarte. [Materiał](57_04_natretne_mysli_a_odpowiedzialnosc_moralna.md).
 
 #### 57.5. Przebaczenie a proces terapeutyczny
 - Plik: `57_05_przebaczenie_a_proces_terapeutyczny.md`
