@@ -183,7 +183,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 3.11. Królestwo Boże w nauczaniu ewangelicznym
 - Plik: `03_11_krolestwo_boze_w_nauczaniu_ewangelicznym.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (694 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](03_11_krolestwo_boze_w_nauczaniu_ewangelicznym.md)
 
 #### 3.12. Królestwo Niebieskie i jego wymiar eschatologiczny
 - Plik: `03_12_krolestwo_niebieskie_i_jego_wymiar_eschatologiczny.md`
