@@ -3862,7 +3862,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 68.10. Towarzyszenie rodzinie po śmierci bliskiego
 - Plik: `68_10_towarzyszenie_rodzinie_po_smierci_bliskiego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (784 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](68_10_towarzyszenie_rodzinie_po_smierci_bliskiego.md)
 
 ## Tom 7
 
