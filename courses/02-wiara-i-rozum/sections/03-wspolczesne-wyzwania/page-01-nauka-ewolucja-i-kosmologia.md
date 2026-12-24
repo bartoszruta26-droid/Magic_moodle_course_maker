@@ -109,6 +109,8 @@ Przydziel role: biolog, filozof, teolog oraz moderator. Każda osoba ma prawo zg
 
 Przy każdej sytuacji zapisz jedno zdanie, które poprawia język wypowiedzi, i jedno pytanie, które pozwala pogłębić dialog. Przykład: „Badanie dostarcza informacji o procesie biologicznym, nie rozstrzyga samodzielnie całej metafizyki. Jak rozumiesz zależność między tymi dwiema tezami?”.
 
+**Ćwiczenie interaktywne H5P:** [sprawdzian rozumowania — 10 pytań i informacja o wymaganych bibliotekach](h5p-01/instructions.md). Pakiet treści czeka na recenzję oraz próbę importu Moodle.
+
 ## 7. Samodzielne zadanie interpretacyjne
 
 Wybierz jeden fragment Fides et ratio 34 lub Gaudium et spes 36 i jeden z dwóch materiałów przyrodniczych. Opracuj 350–500 słów jako część przygotowawczą pracy analitycznej z programu kursu. Struktura: teza autora, charakter źródła, dwa argumenty, jeden poważny kontrargument, granica rozstrzygnięcia i propozycja dialogu. Nie używaj cytatów jako substytutu uzasadnienia. Przy każdym parafrazowanym fragmencie podaj numer lub rozdział źródła. Jeżeli link nie działa, odnotuj stan zamiast konstruować treść z pamięci.
