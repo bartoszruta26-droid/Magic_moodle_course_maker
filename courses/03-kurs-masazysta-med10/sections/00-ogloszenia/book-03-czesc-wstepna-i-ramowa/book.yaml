@@ -7,7 +7,7 @@ book:
   intro_format: markdown
   numbering: 1
   customtitles: 0
-  revision: 6
+  revision: 7
   chapters:
     - title: "Przedmowa – służba bliźniemu w prawdzie, pięknie i sprawiedliwości"
       subchapter: false
@@ -32,6 +32,10 @@ book:
     - title: "Granice kompetencji masażysty — rozdział prawdy i bezpieczeństwa"
       subchapter: false
       content_file: "chapters/06-granice-kompetencji-masazysty.md"
+      hidden: false
+    - title: "Wymagania lokalowo-sprzętowe wynikające z podstawy programowej"
+      subchapter: false
+      content_file: "chapters/07-wymagania-lokalowo-sprzetowe.md"
       hidden: false
   completion:
     enabled: true
