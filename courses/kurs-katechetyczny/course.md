@@ -408,8 +408,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (719 słów, 3 pracownie, 6 przypadków)
 
 #### 7.8. Prawo do pracy i godnego wynagrodzenia
-- Plik: `07_08_prawo_do_pracy_i_godnego_wynagrodzenia.md`
-- Status: do opracowania
+- Plik: [07_08_prawo_do_pracy_i_godnego_wynagrodzenia.md](07_08_prawo_do_pracy_i_godnego_wynagrodzenia.md)
+- Status: opracowanie praktyczne do recenzji (694 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 7.9. Prawo do własności i odpowiedzialnego korzystania z dóbr
 - Plik: `07_09_prawo_do_wlasnosci_i_odpowiedzialnego_korzystania_z_dobr.md`
