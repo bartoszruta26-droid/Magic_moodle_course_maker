@@ -4470,7 +4470,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 81.3. Przymierze jako obraz wierności
 - Plik: `81_03_przymierze_jako_obraz_wiernosci.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (615 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](81_03_przymierze_jako_obraz_wiernosci.md)
 
 #### 81.4. Pieśń nad Pieśniami
 - Plik: `81_04_piesn_nad_piesniami.md`
