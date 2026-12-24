@@ -4361,7 +4361,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 80.4. Rozmowa duszpasterska
 - Plik: `80_04_rozmowa_duszpasterska.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (942 słowa, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](80_04_rozmowa_duszpasterska.md)
 
 #### 80.5. Rozeznawanie powołania
 - Plik: `80_05_rozeznawanie_powolania.md`
