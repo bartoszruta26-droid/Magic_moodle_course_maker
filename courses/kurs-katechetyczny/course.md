@@ -4391,7 +4391,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 80.7. Towarzyszenie chorym
 - Plik: `80_07_towarzyszenie_chorym.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (840 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](80_07_towarzyszenie_chorym.md)
 
 #### 80.8. Organizacja pomocy społecznej
 - Plik: `80_08_organizacja_pomocy_spolecznej.md`
