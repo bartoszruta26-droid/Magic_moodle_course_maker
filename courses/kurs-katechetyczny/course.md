@@ -1968,7 +1968,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 35.10. Chryzmacja w Kościołach wschodnich
 - Plik: `35_10_chryzmacja_w_kosciolach_wschodnich.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, pięć źródeł i Mermaid. Recenzja i Moodle otwarte. [Materiał](35_10_chryzmacja_w_kosciolach_wschodnich.md).
 
 ### Rozdział 36. Teologia bierzmowania
 - Plik: `36_00_teologia_bierzmowania.md`
