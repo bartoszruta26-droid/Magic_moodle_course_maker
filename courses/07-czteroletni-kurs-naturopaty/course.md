@@ -277,6 +277,7 @@
 - **Moduł 115:** Specjalizacja – naturopatia diagnostyczno-funkcjonalna
   - [115.1. Specjalizacja – naturopatia diagnostyczno-funkcjonalna – materiał praktyczny](115_1_specjalizacja_naturopatia_diagnostyczno_funkcjonalna.md) (do recenzji)
 - **Moduł 116:** Specjalizacja – naturopatia manualna i ruchowa
+  - [116.1. Specjalizacja – naturopatia manualna i ruchowa – materiał praktyczny](116_1_specjalizacja_naturopatia_manualna_i_ruchowa.md) (do recenzji)
 - **Moduł 117:** Specjalizacja – naturopatia zielarsko-dietetyczna
 - **Moduł 118:** Specjalizacja – naturopatia psychologiczno-zajęciowa
 - **Moduł 119:** Specjalizacja – naturopatia duchowo-relaksacyjna
