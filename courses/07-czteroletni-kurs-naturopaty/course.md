@@ -125,6 +125,7 @@
 - **Moduł 43:** Kinezyterapia – ćwiczenia miejscowe złożone
   - [43.1. Kinezyterapia – ćwiczenia miejscowe złożone: analiza zadania, koordynacja i bezpieczeństwo](43_1_kinezyterapia_cwiczenia_miejscowe_zlozone.md) — opracowanie praktyczne do recenzji.
 - **Moduł 44:** Kinezyterapia ogólnoustrojowa
+  - [44.1. Kinezyterapia ogólnoustrojowa – materiał praktyczny](44_1_kinezyterapia_ogolnoustrojowa.md) (do recenzji)
 - **Moduł 45:** Medyczny trening personalny
 - **Moduł 46:** Medyczne systemy ćwiczeń psychofizycznych
 - **Moduł 47:** Fizykoterapia – elektroterapia
