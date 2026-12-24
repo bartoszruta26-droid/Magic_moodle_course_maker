@@ -5105,7 +5105,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 96.6. Solidarność z głodnymi
 - Plik: `96_06_solidarnosc_z_glodnymi.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (853 słowa, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](96_06_solidarnosc_z_glodnymi.md)
 
 #### 96.7. Niedziela w rodzinie
 - Plik: `96_07_niedziela_w_rodzinie.md`
