@@ -124,7 +124,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.14. Kodeks Kościoła Domowego i Królestwa Niebieskiego jako przedmiot analizy porównawczej
 - Plik: `02_14_kodeks_kosciola_domowego_i_krolestwa_niebieskiego_jako_przedmiot_analizy_porownawczej.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, dziewięć źródeł i Mermaid. Recenzja i Moodle otwarte. [Materiał](02_14_kodeks_kosciola_domowego_i_krolestwa_niebieskiego_jako_przedmiot_analizy_porownawczej.md).
 
 #### 2.15. Zasady rozróżniania dogmatu, doktryny, normy prawnej, zwyczaju i interpretacji autorskiej
 - Plik: `02_15_zasady_rozrozniania_dogmatu_doktryny_normy_prawnej_zwyczaju_i_interpretacji_autorskiej.md`
