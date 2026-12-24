@@ -3842,7 +3842,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 67.15. Zanoszenie Komunii Świętej chorym w domu i placówce medycznej
 - Plik: `67_15_zanoszenie_komunii_swietej_chorym_w_domu_i_placowce_medycznej.md`
-- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+- Status: opracowanie praktyczne (627 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](67_15_zanoszenie_komunii_swietej_chorym_w_domu_i_placowce_medycznej.md)
 
 
 #### 67.16. Wiatyk, wezwanie kapłana i współpraca z duszpasterstwem chorych
