@@ -3311,7 +3311,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 58.6. Warunki rozgrzeszenia
 - Plik: `58_06_warunki_rozgrzeszenia.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (729 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](58_06_warunki_rozgrzeszenia.md)
 
 #### 58.7. Rozgrzeszenie indywidualne
 - Plik: `58_07_rozgrzeszenie_indywidualne.md`
