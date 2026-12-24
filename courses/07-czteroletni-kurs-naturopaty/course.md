@@ -208,6 +208,7 @@
 - **Moduł 103:** Aparatura medyczna i organizacja pracowni terapeutycznych
   - [103.1. Aparatura medyczna i organizacja pracowni terapeutycznych – ewidencja, bezpieczeństwo i audyt](103_1_aparatura_medyczna_i_organizacja_pracowni_terapeutycznych.md) – opracowanie praktyczne do recenzji.
 - **Moduł 104:** Metodologia badań naukowych i medycyna oparta na dowodach
+  - [104.1. Metodologia badań naukowych i medycyna oparta na dowodach – od pytania do odpowiedzialnej decyzji](104_1_metodologia_badan_naukowych_i_medycyna_oparta_na_dowodach.md) – opracowanie praktyczne do recenzji.
 - **Moduł 105:** Prawo medyczne i organizacja ochrony zdrowia
 - **Moduł 106:** Organizacja gabinetu naturopaty i działalności społecznie użytecznej
 - **Moduł 107:** Pedagogika medyczna i edukacja zdrowotna
