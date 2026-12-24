@@ -2086,7 +2086,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 37.5. Dar umiejętności — rozeznawanie rzeczywistości stworzonej
 - Plik: `37_05_dar_umiejetnosci_rozeznawanie_rzeczywistosci_stworzonej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (612 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](37_05_dar_umiejetnosci_rozeznawanie_rzeczywistosci_stworzonej.md)
 
 #### 37.6. Dar pobożności — budowanie więzi z Bogiem
 - Plik: `37_06_dar_poboznosci_budowanie_wiezi_z_bogiem.md`
