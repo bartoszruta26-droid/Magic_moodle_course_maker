@@ -1,0 +1,105 @@
+# 9.9. Endokrynologia pacjentów z zaburzeniami psychicznymi
+
+> Materiał praktyczny do recenzji endokrynologa i psychiatry. Wszystkie przypadki, wyniki i dane są fikcyjne. Ćwiczenia polegają na analizie dokumentacji, nie na badaniu chorych ani zmianie leczenia.
+
+## Cele kształcenia
+
+Uczestnik potrafi rozpoznać nakładanie się objawów psychicznych, somatycznych i działań niepożądanych leków; określić, jakie informacje mają znaczenie w ukierunkowanej ocenie endokrynologicznej; odczytać chronologię i jednostki wyników. Umie wskazać brakujące elementy monitorowania metabolicznego i przekazać zespołowi problem bez przesądzania przyczyny. Najważniejszym efektem jest zapobieganie błędowi przypisywania nowych objawów wyłącznie wcześniejszemu rozpoznaniu psychiatrycznemu.
+
+## 1. Wzajemne oddziaływanie stanu psychicznego i endokrynologicznego
+
+Objawy takie jak utrata energii, pogorszenie koncentracji, zaburzenia snu, niepokój, kołatanie serca, zmiana masy ciała lub libido mają szeroką diagnostykę różnicową. Niedoczynność tarczycy może współwystępować z obniżonym nastrojem i spowolnieniem; nadczynność z pobudzeniem, nietolerancją ciepła i kołataniem. Hipoglikemia może powodować drżenie, potliwość czy zaburzenia zachowania. W zaburzeniach gospodarki kortyzolowej ocena psychiczna bywa ważnym elementem obrazu klinicznego. Żaden z tych symptomów w izolacji nie rozpoznaje choroby hormonalnej ani psychicznej.
+
+| Obserwacja | Dane przydatne w ocenie | Nieuprawniony wniosek |
+|---|---|---|
+| Zmęczenie i spowolnienie | Początek, sen, TSH/FT4 jeżeli wskazane, leki, choroby somatyczne | „To na pewno niedoczynność” |
+| Niepokój i kołatanie | Chronologia, tętno z dokumentacji, kofeina/leki, objawy towarzyszące | „To wyłącznie napad lęku” |
+| Wzrost masy | Trend, apetyt, aktywność, obrzęki, glikemia i lipidy według planu | „Pacjent się nie stara” |
+| Brak miesiączki lub zaburzenia seksualne | Chronologia, leki, możliwość ciąży, prolaktyna, inne osie | „Każdy taki objaw jest skutkiem leku” |
+| Dezorientacja | Pilna ocena stanu ogólnego i możliwych przyczyn metabolicznych | „To normalne w psychozie” |
+
+Związek może być dwukierunkowy: ograniczona aktywność, trudność organizacji posiłków, bezsenność, zaburzenia apetytu lub ograniczony dostęp do opieki mogą pogarszać zdrowie metaboliczne. Nie jest to dowód „rozregulowania hormonów stresem”. Zmiany hormonalne i psychiczne interpretujemy z uwzględnieniem rzeczywistej sytuacji klinicznej.
+
+## 2. Pracownia A – wywiad i wskazania do diagnostyki
+
+Przygotuj fikcyjną kartę osoby zgłaszającej utratę energii, dwa wyniki laboratoryjne, listę leków i kartę osi czasu. Uczestnicy najpierw zapisują objawy, daty i wpływ na funkcjonowanie; później rozważają potencjalne przyczyny oraz potrzebę oceny przez lekarza.
+
+1. Ustal początek dolegliwości i ich dynamikę, sen, apetyt, tolerancję wysiłku, pragnienie i oddawanie moczu oraz objawy tarczycowe, jeśli są istotne.
+2. Porównaj daty rozpoczęcia lub zmiany leków, nie sugerując ich odstawienia. Uwzględnij leki doustne, iniekcje, preparaty bez recepty i suplementy.
+3. Zapisz wcześniejsze wyniki, zakres referencyjny, jednostkę oraz kontekst pobrania. Wyjaśnij, czego nie wiadomo, np. czy wynik glukozy był na czczo.
+4. Sprawdź, czy dokumentacja opisuje objawy alarmowe. Przy zaburzeniach świadomości, ciężkiej duszności lub bezpośrednim zagrożeniu samobójczym priorytetem jest pilna pomoc, nie planowane badanie hormonalne.
+5. Przygotuj krótkie pytanie kliniczne do lekarza, np. „Czy w związku z nowym męczeniem się i nietolerancją zimna należy ocenić funkcję tarczycy?”.
+
+NICE NG145 zaleca rozważenie badań tarczycy u osób z depresją lub niewyjaśnionym lękiem [1]. Jest to wskazówka do decyzji klinicznej, a nie nakaz zamawiania szerokich paneli hormonalnych dla każdego. Ostra choroba somatyczna może wpływać na wyniki tarczycowe; nie wykonuje się ich rutynowo podczas ostrej choroby bez odpowiedniego podejrzenia klinicznego. NICE NG222 podkreśla potrzebę kompleksowej oceny depresji, nie jedynie liczenia objawów [2]. 
+
+## 3. Leki psychotropowe i bezpieczeństwo metaboliczne
+
+Leki stosowane w psychiatrii różnią się profilem działań niepożądanych. Niektóre leki przeciwpsychotyczne zwiększają ryzyko wzrostu masy, nieprawidłowej glikemii i dyslipidemii. Nie jest to nieuchronne u wszystkich, a korzyści terapii psychicznej również trzeba brać pod uwagę. Wybór lub modyfikacja leczenia wymaga wspólnej decyzji osoby leczonej i uprawnionego zespołu. 
+
+NICE CG178 dla dorosłych z psychozą lub schizofrenią opisuje ocenę wyjściową przed rozpoczęciem leczenia przeciwpsychotycznego i zaplanowane kontrole [3]. ADA 2027 wskazuje na potrzebę przesiewu w kierunku stanu przedcukrzycowego/cukrzycy w grupach przyjmujących leki o podwyższonym ryzyku zaburzeń glikemii, m.in. leki przeciwpsychotyczne drugiej generacji [4]. Harmonogram w realnej opiece musi uwzględniać wiek, rodzaj leczenia, stan zdrowia i lokalne zasady.
+
+| Element | Przykładowa organizacja według CG178 (dorosły) |
+|---|---|
+| Waga, pomiar talii, ciśnienie, tętno | Wyjściowa dokumentacja; masa ciała co tydzień przez pierwszych 6 tygodni, potem w 12. tygodniu, po roku i corocznie |
+| Glukoza lub HbA1c i lipidy | Wyjściowo, kontrola w 12. tygodniu, po roku i corocznie według planu opieki |
+| Prolaktyna | Pomiar wyjściowy, dalsze badania zależnie od objawów i decyzji klinicznej |
+| Odżywianie i aktywność | Wyjściowa ocena, wsparcie uwzględniające możliwości i preferencje |
+| Odpowiedzialność | Zespół specjalistyczny początkowo, przekazanie do POZ udokumentowane |
+
+Nie należy przenosić tej tabeli bez zmian na dzieci, młodzież ani wszystkie inne wskazania lekowe. W terapii litem znaczenie mają m.in. czynność nerek, tarczycy, stężenie wapnia i monitorowanie stężenia leku zgodnie z właściwym protokołem [2,5]. Nie obliczamy dawki ani nie modyfikujemy jej według ćwiczenia.
+
+## 4. Hiperprolaktynemia związana z lekami
+
+Dopamina hamuje wydzielanie prolaktyny. Działanie niektórych leków na receptor D2 może odwrócić tę regulację. U osób z hiperprolaktynemią trzeba jednak rozważyć również przyczyny niezwiązane z lekami: ciążę, niedoczynność tarczycy, zaburzenia czynności nerek, chorobę przysadki oraz okoliczności pobrania. Międzynarodowy konsensus Pituitary Society z 2023 r. podkreśla ocenę objawów, pomiarów i kontekstu farmakologicznego, szczególnie przy współistniejących zaburzeniach psychicznych [6].
+
+Pytaj z poszanowaniem prywatności o objawy takie jak wydzielina z piersi, zaburzenia cyklu, funkcji seksualnej lub niepłodność. Nie wymuszaj ujawniania informacji w grupie. Nagły silny ból głowy z zaburzeniami widzenia wymaga pilnej oceny klinicznej. Nie rozpoznawaj gruczolaka na podstawie pojedynczego wyniku ani nie zalecaj samodzielnego zastosowania leków wpływających na dopaminę.
+
+## 5. Pracownia B – obliczenia na fikcyjnych danych
+
+| Dane | Obliczenie i interpretacja |
+|---|---|
+| Masa 78 kg, po 12 tygodniach 84 kg | Zmiana +6 kg; 6/78 × 100 = 7,69%. Informacja o trendzie, nie dowód przyczyny. |
+| Wzrost 1,70 m, masa 84 kg | BMI = 84/1,70² = 29,07 kg/m². Wskaźnik nie opisuje samodzielnie składu ciała ani dobrostanu. |
+| Glukoza 126 mg/dl | Orientacyjna konwersja 126/18 = 7,0 mmol/l. Kontekst pobrania i potwierdzenie zgodnie z kryteriami są niezbędne. |
+| Prolaktyna 50 ng/ml, górna granica w raporcie 25 ng/ml | Iloraz 2,0 względem granicy tego raportu. Nie pozwala przypisać etiologii polekowej. |
+
+Po wykonaniu rachunków zaznacz, które dane są pomiarem, które wskaźnikiem pochodnym, a które hipotezą. Porównuj wyniki tylko po sprawdzeniu jednostek i warunków pomiaru. 
+
+## 6. Pracownia C – sześć scenariuszy współpracy
+
+| Sytuacja fikcyjna | Właściwe postępowanie |
+|---|---|
+| A. Obniżony nastrój i nietolerancja zimna | Zebrać dane o tarczycy i chronologii; skierować pytanie do lekarza. Nie negować potrzeby wsparcia psychicznego. |
+| B. Po zmianie antipsychotyku masa wzrosła o 7,69% | Zgłosić trend zespołowi, zaproponować dostępne wsparcie w ramach planu, sprawdzić komplet kontroli. |
+| C. Brak miesiączki, podwyższona prolaktyna | Udokumentować objaw, leki, wynik z jednostką; zorganizować ocenę przyczyn; nie odstawiać leku. |
+| D. Bezpośrednie deklaracje zamiaru zrobienia sobie krzywdy | Zapewnić bezpieczeństwo, pilnie skontaktować się z pomocą ratunkową 112/999, nie pozostawiać osoby bez wsparcia, jeśli jest to bezpieczne. |
+| E. Osoba z zaburzeniami psychicznymi nagle traci przytomność | Wezwać pomoc, postępować zgodnie z dyspozytorem i aktualnym szkoleniem pierwszej pomocy; nie przypisywać tego automatycznie psychiatrii. |
+| F. Osoba przyjmująca lit, brak udokumentowanej kontroli tarczycy i nerek | Przekazać brak informacji zespołowi, ustalić odpowiedzialność i termin kontroli; nie dobierać dawki. |
+
+Endokrynolog ocenia wskazania i wyniki hormonalne; psychiatra prowadzi leczenie psychiatryczne i jego tolerancję; psycholog wspiera ocenę funkcjonowania i interwencje w granicach kompetencji; POZ koordynuje właściwe elementy kontroli. Pacjent jest uczestnikiem decyzji. Przy przekazywaniu informacji stosujemy minimalny niezbędny zakres i zgodne z prawem kanały.
+
+```mermaid
+flowchart TD
+ A[Nowy objaw lub wynik] --> B{Zagrożenie pilne?}
+ B -->|Tak| C[Pilna pomoc i przekazanie danych]
+ B -->|Nie| D[Chronologia, leki, wyniki i kontekst]
+ D --> E[Uzgodnienie z zespołem medycznym]
+ E --> F[Dokumentacja planu i odpowiedzialność za kontrolę]
+```
+
+Opis: alarm wymaga interwencji bez oczekiwania na planową konsultację; w pozostałych sytuacjach zespół ustala ocenę somatyczną i psychiczną oraz monitorowanie.
+
+## 7. Ocena i karta monitorowania
+
+Wypełnij kartę: kod osoby fikcyjnej, data rozpoczęcia terapii, wynik wyjściowy, termin kontroli, uzyskany wynik z jednostką, zmiana, zgłaszane objawy, osoba odpowiedzialna i potwierdzenie kontaktu. Brak wyniku oznacz jako „brak”, nie jako prawidłowy. Zaliczenie: chronologia, jednostki, rachunki, ocena pilności i komunikacja (0–4 za kategorię, próg 16/20). Nierozpoznanie alarmu lub samodzielne zalecanie zmiany leku wymaga powtórzenia zajęć.
+
+## Piśmiennictwo
+
+1. NICE. Thyroid disease: assessment and management. NG145, recommendations [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/ng145/chapter/recommendations
+2. NICE. Depression in adults: treatment and management. NG222 [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/ng222/chapter/Recommendations
+3. NICE. Psychosis and schizophrenia in adults: prevention and management. CG178 [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/cg178/resources/psychosis-and-schizophrenia-inadults-prevention-and-management-35109758952133
+4. American Diabetes Association Professional Practice Committee. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1) [Internet]. [cyt. 24.12.2026]. https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes
+5. NICE. Bipolar disorder: assessment and management. CG185 [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/cg185/chapter/recommendations
+6. Petersenn S, et al. Diagnosis and management of prolactin-secreting pituitary adenomas: a Pituitary Society international Consensus Statement. Nat Rev Endocrinol. 2023. doi:10.1038/s41574-023-00886-5. https://www.nature.com/articles/s41574-023-00886-5
+
+**Status:** materiał dydaktyczny do niezależnej recenzji klinicznej oraz testu importu Moodle.
