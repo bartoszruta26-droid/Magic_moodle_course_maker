@@ -7,7 +7,7 @@ book:
   intro_format: markdown
   numbering: 1
   customtitles: 0
-  revision: 5
+  revision: 6
   chapters:
     - title: "Przedmowa – służba bliźniemu w prawdzie, pięknie i sprawiedliwości"
       subchapter: false
@@ -28,6 +28,10 @@ book:
     - title: "Minimalna liczba godzin i organizacja nauczania"
       subchapter: false
       content_file: "chapters/05-minimalna-liczba-godzin-i-organizacja-nauczania.md"
+      hidden: false
+    - title: "Granice kompetencji masażysty — rozdział prawdy i bezpieczeństwa"
+      subchapter: false
+      content_file: "chapters/06-granice-kompetencji-masazysty.md"
       hidden: false
   completion:
     enabled: true
