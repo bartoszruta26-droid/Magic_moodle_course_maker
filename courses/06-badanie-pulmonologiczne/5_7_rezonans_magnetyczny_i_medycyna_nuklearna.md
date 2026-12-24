@@ -1,0 +1,94 @@
+# 5.7. Rezonans magnetyczny i medycyna nuklearna
+
+**Praktyczna pracownia interpretacji fikcyjnych opisów.** Materiał szkoleniowy do niezależnej recenzji przez radiologa, specjalistę medycyny nuklearnej i pulmonologa. Nie wykonujemy badań, nie ustalamy protokołów ekspozycji ani dawek radiofarmaceutyków, nie kwalifikujemy rzeczywistych pacjentów i nie rozpoznajemy chorób na podstawie szkoleniowych kart.
+
+## 1. Cele i organizacja
+
+W poprzednich rozdziałach rozpatrywano RTG, ultrasonografię i tomografię komputerową klatki piersiowej. Teraz uczestnik porównuje metody dostarczające informacji o tkankach miękkich, regionalnej czynności płuc oraz metabolizmie. Pytanie brzmi, jakiego rodzaju informacji brakuje zespołowi i czy konkretne badanie rzeczywiście pozwoli na jej uzyskanie.
+
+Po ćwiczeniach uczestnik:
+- odróżnia MR od obrazowania z użyciem promieniowania jonizującego;
+- wyjaśnia znaczenie informacji o implantach, ciąży, karmieniu i wcześniejszych reakcjach na kontrast;
+- czyta opis wentylacji i perfuzji (V/Q) bez zastępowania specjalisty interpretującego obrazy;
+- rozpoznaje podstawowe ograniczenia FDG-PET/CT w onkologii;
+- dokumentuje pytanie kliniczne, warunki badania, stopień niepewności i ścieżkę dalszej konsultacji.
+
+Czas: 120 minut. Materiały: karty z opisami badań bez danych osobowych, formularz porównania, oficjalne źródła. Przykłady nie są obrazami prawdziwych pacjentów.
+
+## 2. MR klatki piersiowej — kiedy pytamy o tkanki miękkie?
+
+MR wykorzystuje pole magnetyczne i fale radiowe. Nie wykorzystuje promieniowania jonizującego, lecz nie jest badaniem pozbawionym ryzyka. Dobrze obrazuje wybrane struktury miękkotkankowe; w określonych scenariuszach przydatny bywa w charakterystyce zmian śródpiersia i ocenie stosunku zmiany do ściany klatki piersiowej, przepony lub struktur nerwowo-naczyniowych. ACR podaje MR jako jedną z odpowiednich metod w wybranych wariantach oceny zmian śródpiersia [1]. MR nie jest uniwersalnym zamiennikiem wysokorozdzielczej TK miąższu płuc. Mała gęstość protonów w napowietrzonym płucu, ruch oddechowy, ruch serca oraz artefakty zależne od sekwencji mogą ograniczać obraz.
+
+| Zagadnienie | Co należy rozumieć |
+|---|---|
+| Zmiana śródpiersia | MR może dostarczyć informacji uzupełniającej o składzie i relacjach tkankowych. |
+| Ocena śródmiąższu | TK często dostarcza lepszych danych o drobnych strukturach płuc; dobór zależy od pytania. |
+| Implant | Wymagane jest zweryfikowanie dokładnej identyfikacji oraz warunków bezpieczeństwa MR przez pracownię. |
+| Kontrast | Nie każdy MR wymaga środka kontrastowego. Ocena wskazań i ryzyka należy do zespołu. |
+| Ruch i klaustrofobia | Mogą ograniczyć wykonalność badania; trzeba poinformować pracownię, nie obiecywać sedacji. |
+
+ACR Manual on MR Safety w wydaniu 2026 aktualizuje zasady bezpieczeństwa MR [2]. Nie wolno wchodzić do strefy MR z niezweryfikowanym wyposażeniem. Nazwa „implant tytanowy” albo informacja, że pacjent kiedyś przeszedł MR, nie wystarcza do oceny zgodności urządzenia z konkretnymi warunkami badania. Środki na bazie gadolinu mają inny profil ryzyka niż jodowe środki kontrastowe; w chorobie nerek decyzję opiera się na indywidualnym bilansie i rodzaju preparatu [3]. Nie ustanawiamy jednego laboratoryjnego progu jako bezwzględnego zakazu dla wszystkich zastosowań.
+
+## 3. Scyntygrafia wentylacyjno-perfuzyjna
+
+W obrazowaniu V/Q część wentylacyjna informuje o regionalnym rozkładzie wentylacji, a perfuzyjna o rozkładzie przepływu krwi. Obrazowanie planarne i SPECT różnią się sposobem przedstawiania rozkładu sygnału; SPECT/CT może dostarczyć dodatkowej lokalizacji anatomicznej. Standard SNMMI/EANM/ACNM/ANZSNM opublikowany w 2026 r. uwzględnia te techniki i ich zastosowania [4]. Odmienność metod ma znaczenie dla interpretacji; nie przenosimy mechanicznie kategorii opisów planarnych na SPECT.
+
+Przykładowe połączenie zachowanej wentylacji w regionie i ubytku perfuzji nazywamy niedopasowaniem V/Q. Może występować przy zatorowości płucnej, ale należy uwzględnić anatomię rozkładu i inne przyczyny zaburzeń przepływu. Ubytki w obydwu składowych nie są automatycznie równoznaczne z brakiem zatorowości w każdej sytuacji. Rozpoznanie wymaga interpretacji przez specjalistę wraz z prawdopodobieństwem klinicznym, jakością obrazów i pozostałymi badaniami [4,5].
+
+### Pracownia A — czytanie trzech kart raportów (30 min)
+
+| Karta | Fikcyjny zapis | Oczekiwana odpowiedź uczestnika |
+|---|---|---|
+| V1 | SPECT V/Q: opisano regionalny ubytek perfuzji przy zachowanej wentylacji; wniosek wymaga korelacji. | Wskazać pojęcie niedopasowania i potrzebę oceny klinicznej, nie stawiać rozpoznania samodzielnie. |
+| V2 | Badanie perfuzyjne bez części wentylacyjnej; opis zawiera ograniczenie interpretacji. | Odnotować niepełny zakres i skonsultować potrzebę dodatkowych danych. |
+| V3 | Opis niejednoznaczny z powodu artefaktów, wcześniej wykonano inne badanie klatki. | Nie utożsamiać z wynikiem ujemnym. Przekazać ograniczenie i odszukać wcześniejszy opis. |
+
+Zespół porównuje karty: nazwa metody, zakres, jakość, wniosek specjalisty i pytanie otwarte. W podejrzeniu ostrej zatorowości nie czeka się na ćwiczenie, telefon do pracowni ani rutynową wizytę, jeżeli sytuacja jest nagła. Ciężka duszność, omdlenie, ból klatki piersiowej z cechami zagrożenia wymagają pilnej profesjonalnej pomocy; wezwać 112/999 w stanie nagłym. Wybór CTPA lub V/Q zależy od scenariusza klinicznego i oceny zespołu [5].
+
+## 4. PET/CT w diagnostyce onkologicznej
+
+PET przedstawia rozkład znacznika, a CT dostarcza informacji anatomicznej. W przypadku FDG wynik odnosi się do wychwytu analogu glukozy. W wybranych sytuacjach ACR uwzględnia FDG-PET/CT w ocenie zaawansowania pierwotnego raka płuca [6]. Nie jest to jednak automatyczny dowód histologiczny nowotworu ani badanie przesiewowe dla każdej osoby z kaszlem.
+
+Wychwyt FDG może być zwiększony w procesach zapalnych i zakaźnych [7]. Wynik zależy także m.in. od wielkości zmiany, jej biologii, warunków badania, glikemii oraz wcześniejszego leczenia. Nieobecność wyraźnego wychwytu nie wyklucza wszystkich nowotworów. Wniosek o zaawansowaniu wymaga zintegrowanej oceny, w tym potwierdzenia tkankowego, gdy jest wskazane.
+
+| Pytanie | Czego nie wolno wnioskować z wybranego wyniku? |
+|---|---|
+| Wysoki wychwyt FDG | Że zmiana jest z pewnością przerzutem. |
+| Niski wychwyt FDG | Że nowotwór został definitywnie wykluczony. |
+| Zmiana SUV między badaniami | Że oznacza odpowiedź na leczenie niezależnie od protokołu i innych danych. |
+| CT w PET/CT | Że zawsze jest pełnym diagnostycznym badaniem TK z kontrastem. |
+
+## 5. Pracownia B — sześć scenariuszy doboru i bezpieczeństwa (45 min)
+
+1. **Zmiana śródpiersia niejednoznaczna w TK:** określ brakujące pytanie o charakter tkankowy i relacje anatomiczne; omów MR ze specjalistą.
+2. **Podejrzenie PE i problem z kontrastem jodowym:** przekaż charakter wcześniejszej reakcji, stan kliniczny i aktualne dane; nie wybieraj metody samodzielnie, uwzględnij V/Q w profesjonalnej ocenie.
+3. **Nieznany implant przed MR:** zatrzymaj przygotowanie do wejścia w strefę i poproś uprawnioną pracownię o weryfikację dokumentacji urządzenia.
+4. **Guz płuca i niedawne zakażenie:** w raporcie PET/CT zaznacz niepewność wychwytu zapalnego; nie ogłaszaj przerzutów z samej wartości SUV.
+5. **Osoba w ciąży:** przekaż informację o ciąży przed planowaniem obrazowania. Nie odraczaj opieki w stanie nagłym ani nie deklaruj bezwzględnego zakazu wszystkich badań.
+6. **Dwa różne protokoły obrazowania:** odnotuj ograniczoną porównywalność. Nie formułuj wniosku o poprawie bez profesjonalnej korelacji.
+
+```mermaid
+flowchart TD
+ A["Pytanie kliniczne i aktualny stan"] --> B{"Zagrożenie nagłe?"}
+ B -->|Tak| C["Pilna opieka medyczna"]
+ B -->|Nie| D["Opis brakujących informacji"]
+ D --> E["Weryfikacja bezpieczeństwa i właściwa pracownia"]
+ E --> F["Raport specjalisty z ograniczeniami"]
+ F --> G["Korelacja z zespołem klinicznym"]
+```
+
+Opis: wybór badania następuje po ustaleniu celu i warunków bezpieczeństwa, nie na podstawie samej dostępności urządzenia. Diagram nie jest algorytmem zlecania badań.
+
+## 6. Ocena i źródła
+
+Rubryka (0–4 punkty za każde): opis właściwego pytania, rozróżnienie metod, dostrzeżenie ograniczeń, bezpieczeństwo i przekazanie do pełnej oceny. Błąd krytyczny: wejście do strefy MR bez weryfikacji, utożsamienie niediagnostycznego badania z wynikiem ujemnym, opóźnianie pomocy nagłej lub samodzielne rozpoznanie choroby z pojedynczej wartości obrazowej.
+
+1. ACR. [Imaging of Mediastinal Masses](https://acsearch.acr.org/docs/3157912/Narrative/).
+2. ACR. [Manual on MR Safety, 2026](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/radiology-safety/mr-safety).
+3. ACR. [Manual on Contrast Media](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual).
+4. SNMMI/EANM/ACNM/ANZSNM. Standard/Guideline for Ventilation–Perfusion Pulmonary Scintigraphy. 2026. [Komunikat wydawcy i odsyłacz do standardu](https://snmmi.org/Web/News/Articles/JNMT-Publishes-Procedure-Standard-Procedure-Guideline-for-Ventilation-Perfusion-Pulmonary-Scintigrap.aspx).
+5. ACR. [Suspected Pulmonary Embolism](https://acsearch.acr.org/docs/69404/narrative/).
+6. ACR. [Noninvasive Clinical Staging of Primary Lung Cancer](https://acsearch.acr.org/docs/69456/Narrative/).
+7. EANM. [Technologists' Guide: Nuclear Medicine in Thoracic Malignancies](https://eanm.org/wp-content/uploads/2024/06/EANM20_TechGuide_digital.pdf), rozdział dotyczący obrazowania guzów płuca.
+
+Źródła sprawdzone 24.12.2026. Diagram i opisy autorskie. Niezależna recenzja oraz próbny import Moodle pozostają otwarte.
