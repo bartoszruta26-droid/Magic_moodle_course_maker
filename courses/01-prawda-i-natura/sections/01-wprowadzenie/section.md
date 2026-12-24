@@ -34,6 +34,7 @@ Po ukończeniu tej sekcji uczestnik będzie potrafił:
 | Folder z materiałami | folder | 30 min | [Prawo naturalne w praktyce](folder-01-materialy/material-01.pdf) ([tekst](folder-01-materialy/material-01.md)); [Sumienie i odpowiedzialny wybór](folder-01-materialy/material-02.pdf) ([tekst](folder-01-materialy/material-02.md)) |
 | Quiz sprawdzający | quiz | 20 min | Test wiedzy z sekcji |
 | Lekcja interaktywna | lesson | 20 min | Scenariusz rozgałęziony z pytaniami |
+| [Praktyczna lektura źródeł](h5p-01/instructions.md) | H5P (samokontrola) | 15 min | 10 scenariuszowych pytań, [pakiet](h5p-01/content.h5p); import do sprawdzenia |
 | Zadanie esejowe | assignment | 60 min | Praca pisemna do oceny |
 | Forum dyskusyjne | forum | 30 min | Dyskusja z innymi uczestnikami |
 
