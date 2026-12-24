@@ -40,6 +40,7 @@
 - **Moduł 5:** Genetyka, epigenetyka i biologia molekularna
   - [5.1. Genetyka, epigenetyka i biologia molekularna – praktyczny warsztat krytycznej interpretacji informacji genomowej](5_1_genetyka_epigenetyka_i_biologia_molekularna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 6:** Histologia i embriologia
+  - [6.1. Histologia i embriologia – praktyczny warsztat orientacji w tkankach i rozwoju człowieka](6_1_histologia_i_embriologia.md) – opracowanie praktyczne do recenzji.
 - **Moduł 7:** Anatomia prawidłowa człowieka
 - **Moduł 8:** Fizjologia człowieka
 - **Moduł 9:** Biochemia medyczna
