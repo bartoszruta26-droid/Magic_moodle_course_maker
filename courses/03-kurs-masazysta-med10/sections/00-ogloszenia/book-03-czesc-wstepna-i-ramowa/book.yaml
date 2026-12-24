@@ -7,7 +7,7 @@ book:
   intro_format: markdown
   numbering: 1
   customtitles: 0
-  revision: 2
+  revision: 3
   chapters:
     - title: "Przedmowa – służba bliźniemu w prawdzie, pięknie i sprawiedliwości"
       subchapter: false
@@ -16,6 +16,10 @@ book:
     - title: "Status prawny kursu i pojęcie masażysty certyfikowanego"
       subchapter: false
       content_file: "chapters/02-status-prawny-kursu.md"
+      hidden: false
+    - title: "Cele kształcenia zgodne z kwalifikacją MED.10"
+      subchapter: false
+      content_file: "chapters/03-cele-ksztalcenia-med10.md"
       hidden: false
   completion:
     enabled: true
