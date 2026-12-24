@@ -173,6 +173,7 @@
 - **Moduł 66:** Psychopatologia i psychiatria
   - [66.1. Psychopatologia i psychiatria – rozpoznawanie potrzeby pomocy, komunikacja i granice kompetencji](66_1_psychopatologia_i_psychiatria.md) — opracowanie praktyczne do recenzji.
 - **Moduł 67:** Podstawy psychoterapii i pomocy psychologicznej
+  - [67.1. Podstawy psychoterapii i pomocy psychologicznej – materiał praktyczny](67_1_podstawy_psychoterapii_i_pomocy_psychologicznej.md) (do recenzji)
 - **Moduł 68:** Medycyna psychosomatyczna i psychofizjologia
 - **Moduł 69:** Relaksacja, medytacja i terapia oddechowa
 - **Moduł 70:** Biofeedback i neurofeedback
