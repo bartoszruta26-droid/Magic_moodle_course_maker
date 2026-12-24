@@ -1487,7 +1487,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 26.5. Oczyszczenia rytualne w judaizmie
 - Plik: `26_05_oczyszczenia_rytualne_w_judaizmie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (632 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](26_05_oczyszczenia_rytualne_w_judaizmie.md)
 
 #### 26.6. Działalność Jana Chrzciciela
 - Plik: `26_06_dzialalnosc_jana_chrzciciela.md`
