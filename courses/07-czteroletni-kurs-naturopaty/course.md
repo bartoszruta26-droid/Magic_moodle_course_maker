@@ -123,6 +123,7 @@
 - **Moduł 42:** Kinezyterapia – ćwiczenia miejscowe proste
   - [42.1. Kinezyterapia – ćwiczenia miejscowe proste: rozumienie celu, dokumentacja i bezpieczeństwo](42_1_kinezyterapia_cwiczenia_miejscowe_proste.md) — opracowanie praktyczne do recenzji.
 - **Moduł 43:** Kinezyterapia – ćwiczenia miejscowe złożone
+  - [43.1. Kinezyterapia – ćwiczenia miejscowe złożone: analiza zadania, koordynacja i bezpieczeństwo](43_1_kinezyterapia_cwiczenia_miejscowe_zlozone.md) — opracowanie praktyczne do recenzji.
 - **Moduł 44:** Kinezyterapia ogólnoustrojowa
 - **Moduł 45:** Medyczny trening personalny
 - **Moduł 46:** Medyczne systemy ćwiczeń psychofizycznych
