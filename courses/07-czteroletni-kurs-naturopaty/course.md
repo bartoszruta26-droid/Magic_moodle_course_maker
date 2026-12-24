@@ -280,6 +280,7 @@
 - **Moduł 116:** Specjalizacja – naturopatia manualna i ruchowa
   - [116.1. Specjalizacja – naturopatia manualna i ruchowa – materiał praktyczny](116_1_specjalizacja_naturopatia_manualna_i_ruchowa.md) (do recenzji)
 - **Moduł 117:** Specjalizacja – naturopatia zielarsko-dietetyczna
+  - [117.1. Specjalizacja – naturopatia zielarsko-dietetyczna – materiał praktyczny](117_1_specjalizacja_naturopatia_zielarsko_dietetyczna.md) (do recenzji)
 - **Moduł 118:** Specjalizacja – naturopatia psychologiczno-zajęciowa
 - **Moduł 119:** Specjalizacja – naturopatia duchowo-relaksacyjna
 - **Moduł 120:** Specjalizacja – naturopatia rodzinna, środowiskowa i społeczna
