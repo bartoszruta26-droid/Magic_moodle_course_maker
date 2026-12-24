@@ -2028,7 +2028,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 36.10. Znaczenie szafarstwa prezbiterów w określonych przypadkach
 - Plik: `36_10_znaczenie_szafarstwa_prezbiterow_w_okreslonych_przypadkach.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (801 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](36_10_znaczenie_szafarstwa_prezbiterow_w_okreslonych_przypadkach.md)
 
 #### 36.11. Bierzmowanie a odpowiedzialność moralna
 - Plik: `36_11_bierzmowanie_a_odpowiedzialnosc_moralna.md`
