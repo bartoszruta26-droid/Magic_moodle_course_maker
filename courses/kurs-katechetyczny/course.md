@@ -992,7 +992,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 17.1. Liturgia jako działanie Chrystusa i Kościoła
 - Plik: `17_01_liturgia_jako_dzialanie_chrystusa_i_kosciola.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (921 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](17_01_liturgia_jako_dzialanie_chrystusa_i_kosciola.md)
 
 #### 17.2. Liturgia słowa i kult sakramentalny
 - Plik: `17_02_liturgia_slowa_i_kult_sakramentalny.md`
