@@ -116,7 +116,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.12. Objawienia prywatne, doświadczenia mistyczne i zasady ich rozeznawania
 - Plik: `02_12_objawienia_prywatne_doswiadczenia_mistyczne_i_zasady_ich_rozeznawania.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, sześć źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](02_12_objawienia_prywatne_doswiadczenia_mistyczne_i_zasady_ich_rozeznawania.md).
 
 #### 2.13. Wewnętrzne kodeksy i tradycje poszczególnych wspólnot chrześcijańskich
 - Plik: `02_13_wewnetrzne_kodeksy_i_tradycje_poszczegolnych_wspolnot_chrzescijanskich.md`
