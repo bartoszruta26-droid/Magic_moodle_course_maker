@@ -4341,7 +4341,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 79.11. Księga XIII i zasady rozeznawania
 - Plik: `79_11_ksiega_xiii_i_zasady_rozeznawania.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, sześć źródeł i Mermaid; rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte. [Materiał](79_11_ksiega_xiii_i_zasady_rozeznawania.md).
 
 ### Rozdział 80. Warsztaty przygotowujące do pasterzowania Ludowi Bożemu
 - Plik: `80_00_warsztaty_przygotowujace_do_pasterzowania_ludowi_bozemu.md`
