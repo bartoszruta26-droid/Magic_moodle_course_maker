@@ -3184,7 +3184,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 57.1. Poczucie winy i wstydu
 - Plik: `57_01_poczucie_winy_i_wstydu.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, pięć źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](57_01_poczucie_winy_i_wstydu.md).
 
 #### 57.2. Moralne poczucie odpowiedzialności
 - Plik: `57_02_moralne_poczucie_odpowiedzialnosci.md`
