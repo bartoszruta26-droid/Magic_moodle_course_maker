@@ -4814,7 +4814,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 88.10. Etyka gospodarowania dobrami
 - Plik: `88_10_etyka_gospodarowania_dobrami.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (667 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](88_10_etyka_gospodarowania_dobrami.md)
 
 ### Rozdział 89. Ród i Kościół Domowy
 - Plik: `89_00_rod_i_kosciol_domowy.md`
