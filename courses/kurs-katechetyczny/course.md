@@ -1459,7 +1459,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 26.1. Znaczenie wody w opowiadaniu o stworzeniu
 - Plik: `26_01_znaczenie_wody_w_opowiadaniu_o_stworzeniu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (857 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](26_01_znaczenie_wody_w_opowiadaniu_o_stworzeniu.md)
 
 #### 26.2. Potop i przymierze z Noem
 - Plik: `26_02_potop_i_przymierze_z_noem.md`
