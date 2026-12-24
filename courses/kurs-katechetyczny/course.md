@@ -4381,7 +4381,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 80.6. Ochrona małoletnich
 - Plik: `80_06_ochrona_maloletnich.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (1035 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](80_06_ochrona_maloletnich.md)
 
 #### 80.7. Towarzyszenie chorym
 - Plik: `80_07_towarzyszenie_chorym.md`
