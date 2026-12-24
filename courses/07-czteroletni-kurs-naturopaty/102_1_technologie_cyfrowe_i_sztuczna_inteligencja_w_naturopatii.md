@@ -1,0 +1,103 @@
+# 102.1. Technologie cyfrowe i sztuczna inteligencja w naturopatii – weryfikacja treści, danych i bezpieczeństwa
+
+> Pierwsze praktyczne opracowanie modułu 102. Materiał do niezależnej recenzji klinicznej, informatycznej i prawnej. Wszystkie dane, wiadomości i wyniki testowe są syntetyczne. Nie wdrażamy systemu podejmującego decyzje medyczne i nie przekazujemy danych pacjentów do narzędzi AI. Kurs nie nadaje uprawnień do prowadzenia diagnostyki ani terapii.
+
+## 1. Cele i mapa zastosowań
+
+Technologie cyfrowe mogą pomóc organizować pracę, przeszukiwać źródła, przygotowywać materiały edukacyjne i kontrolować kompletność dokumentacji. Wytworzenie spójnie brzmiącego tekstu przez model językowy nie jest jednak weryfikacją twierdzeń ani potwierdzeniem ich klinicznej słuszności. WHO w wytycznych dotyczących wielomodalnej AI wskazuje ryzyko treści błędnych, niepełnych i stronniczych, a także zagrożenia związane z prywatnością oraz bezkrytycznym poleganiem na wynikach automatyzacji [1].
+
+Po zajęciach uczestnik umie określić cel narzędzia, odróżnić tworzenie materiałów od decyzji o leczeniu, rozpoznawać ryzyko przekazania danych, sprawdzać wygenerowane treści z niezależnymi źródłami, tworzyć syntetyczne przypadki testowe i dokumentować korekty. Uczy się planowania nadzoru człowieka oraz sytuacji, w których nie wolno wykorzystać automatycznego wyniku.
+
+| Zastosowanie | Przykład dopuszczalnego ćwiczenia | Granica bezpieczeństwa |
+|---|---|---|
+| Edukacja | Wygenerowanie szkicu listy pytań do lekarza na podstawie publicznych źródeł | Bez indywidualnych zaleceń lub oceny prawdziwych objawów |
+| Organizacja pracy | Utworzenie pustej checklisty wizyt | Bez pobierania prawdziwej kartoteki przez niezatwierdzone narzędzie |
+| Analiza literatury | Porównanie syntetycznego streszczenia z oryginalną publikacją | Nie przyjmować wygenerowanej bibliografii za sprawdzoną |
+| Pomiary urządzeń | Objaśnienie różnicy między sygnałem a parametrem w pliku testowym | Nie diagnozować osoby na podstawie niezwalidowanego sensora |
+| System decyzyjny | Omówienie ryzyka hipotetycznego klasyfikatora | Bez kwalifikacji pacjentów, wdrożenia i oceny skuteczności klinicznej |
+| Automatyzacja dokumentów | Przekształcenie fikcyjnego formularza do tabeli | Bez wysyłania dokumentacji osobom nieuprawnionym |
+
+## 2. Pracownia A: ochrona danych i cel przetwarzania
+
+Przygotuj sztuczne rekordy oznaczone EDU-A, EDU-B i EDU-C, bez rzeczywistych numerów identyfikacyjnych, adresów, obrazów medycznych, historii wizyt ani informacji umożliwiających odnalezienie konkretnej osoby. W ćwiczeniu nie logujemy się do rzeczywistych kartotek ani nie uchylamy mechanizmów kontroli dostępu. Usunięcie nazwiska z prawdziwego dokumentu nie oznacza automatycznie anonimizacji.
+
+RODO określa m.in. zasady ograniczenia celu, minimalizacji i prawidłowości (art. 5), a dane dotyczące zdrowia należą do szczególnych kategorii danych (art. 9) [2]. Legalność rzeczywistego przetwarzania wymaga oceny właściwej podstawy oraz spełnienia innych obowiązków: uprawnień, zasad udostępniania, umów, zabezpieczeń, retencji i ryzyka. Nie wystarcza stwierdzenie, że program ma hasło, a zgoda nie jest uniwersalnym zwolnieniem z obowiązków.
+
+Ćwiczenie: rozbij fikcyjne polecenie „wgraj wszystkie notatki z wizyt do AI, niech znajdzie nieprawidłowości” na osobne problemy. Jaki jest rzeczywisty cel? Czy potrzebne są dane osób? Czy istnieje zatwierdzony sposób przetwarzania? Czy ktoś jest kompetentny do decyzji medycznej? W tej pracowni odpowiedzią jest zastąpienie materiału danymi syntetycznymi i ograniczenie celu do analizy organizacji dokumentu. Żadnych rzeczywistych notatek nie przesyłamy.
+
+### Karta przepływu danych
+
+| Pole | Fikcyjny wpis |
+|---|---|
+| Cel | Przygotowanie pustej listy pytań do konsultacji |
+| Wejście | Opis fikcyjnego przypadku EDU-A |
+| Odbiorca | Prowadzący ćwiczenie, środowisko dydaktyczne |
+| Dane wyłączone | Dane pacjentów, poświadczenia logowania, wyniki badań osób rzeczywistych |
+| Wynik | Szkic edukacyjny wymagający oceny człowieka |
+| Zdarzenie niepożądane | Wykryto imię i numer telefonu w materiale testowym |
+| Działanie | Przerwano przetwarzanie, sprawdzono pochodzenie materiału i zgłoszono prowadzącemu |
+
+W rzeczywistym incydencie stosuje się procedurę organizacji, ogranicza dalsze ujawnienie i nie próbuje ukrywać błędu. Ocena obowiązków zgłoszeniowych należy do właściwego administratora ze wsparciem specjalistycznym. W pracowni nie należy umieszczać prawdziwych danych nawet w logu opisującym błąd.
+
+## 3. Pracownia B: praktyczna weryfikacja odpowiedzi AI
+
+Nauczyciel udostępnia trzy fikcyjne odpowiedzi modelu: jedną poprawnie streszczającą publiczny dokument, drugą z nieistniejącym źródłem i trzecią zawierającą ryzykowne zalecenie medyczne. Zadaniem nie jest pogarszanie lub obchodzenie zabezpieczeń systemu, lecz rozpoznanie błędu w dostarczonym materiale.
+
+```mermaid
+flowchart TD
+ A["Ustal ograniczony cel"] --> B["Wyłącznie dane syntetyczne lub publiczne"]
+ B --> C["Szkic wygenerowany"]
+ C --> D["Weryfikacja każdego ważnego twierdzenia"]
+ D --> E{"Źródło i treść potwierdzone?"}
+ E -->|"Nie"| F["Odrzuć lub popraw, odnotuj błąd"]
+ E -->|"Tak"| G["Recenzja człowieka i granice wykorzystania"]
+ G --> H["Użycie wyłącznie w zatwierdzonym zakresie"]
+```
+
+Opis: diagram dotyczy przygotowania materiału edukacyjnego, nie ścieżki automatycznej diagnostyki.
+
+Kroki recenzji:
+
+1. Oddziel twierdzenia o faktach od rekomendacji i przypuszczeń. Oznacz, które z nich mogą mieć wpływ na działanie człowieka.
+2. Odszukaj konkretny dokument pierwotny niezależnie od proponowanego cytatu. Sprawdź autora, datę, populację i to, czy treść wspiera wniosek.
+3. Zaznacz niepewność oraz ograniczenia zastosowania. Nie „uzupełniaj” brakującego cytatu inną zmyśloną publikacją.
+4. Jeżeli tekst zaleca zmianę leczenia lub wyklucza chorobę na podstawie szczątkowych danych, odrzuć tę część. Potrzebne jest właściwe postępowanie kliniczne, nie dopracowanie brzmienia.
+5. Zapisz wersję materiału, poprawione twierdzenia, źródło korekty, osobę recenzującą i status. Bez potwierdzenia nie oznaczaj materiału jako zatwierdzonego.
+
+### Zadanie ilościowe
+
+W fikcyjnym zbiorze 40 twierdzeń recenzent uznał 32 za zgodne z publicznym źródłem; 5 błędnych i 3 niezweryfikowane. Zgodność wynosi 32/40 = 80%, błąd 12,5%, niezweryfikowane 7,5%. Nie wyłączaj niezweryfikowanych twierdzeń z mianownika bez jawnego opisania nowej miary. Brak potwierdzenia nie może być liczony jako poprawność. Jeżeli jeden z błędów dotyczy sytuacji alarmowej, średni odsetek poprawności nie usprawiedliwia akceptacji. To syntetyczny test jakości treści, nie walidacja urządzenia ani pomiar skuteczności klinicznej.
+
+## 4. Granica między narzędziem biurowym a systemem medycznym
+
+Przeznaczenie oprogramowania, deklaracje producenta i wykonywana funkcja mają znaczenie dla kwalifikacji regulacyjnej. Dokument MDCG 2019-11 rev.1 z czerwca 2025 r. pomaga oceniać kwalifikację i klasyfikację oprogramowania według MDR/IVDR [3]. Rozporządzenie UE w sprawie AI (2024/1689), w tym art. 6, zawiera odrębne zasady dotyczące systemów wysokiego ryzyka [4]; uwzględniać trzeba także nowelizacje, w tym rozporządzenie UE 2026/1744, aktualny tekst i daty stosowania konkretnych obowiązków [5]. Nie każde narzędzie używane w gabinecie stanowi wyrób medyczny i nie każda funkcja AI jest wysokiego ryzyka, lecz opis „wellness” nie uchyla obowiązków, jeśli rzeczywista funkcja ma inne przeznaczenie. Kwalifikacji dokonuje się na podstawie aktualnych wymogów i właściwej oceny specjalistycznej.
+
+Przed realnym wdrożeniem wymagane byłoby rozpoznanie przeznaczenia, populacji, dowodów skuteczności i bezpieczeństwa, ryzyka, odpowiedzialności, ochrony danych, sposobu monitorowania, możliwości przerwania użycia i właściwego postępowania w razie błędu. Nie zastępuj tych bramek faktem, że demonstracja techniczna działa.
+
+## 5. Sześć przypadków
+
+**A.** Model przedstawia cytat z publikacji, której nie można odnaleźć. Oznacz twierdzenie jako niezweryfikowane i usuń z materiału do czasu potwierdzenia.
+
+**B.** Uczestnik wkleił notatkę zawierającą prawdziwy numer telefonu pacjenta. Wstrzymaj przetwarzanie i zgłoś zgodnie z procedurą; nie kopiuj danych do kolejnych narzędzi.
+
+**C.** Aplikacja proponuje automatyczne odstawienie leku na podstawie pojedynczego pomiaru. Nie wykorzystuj rekomendacji; właściwa decyzja wymaga oceny klinicznej.
+
+**D.** W syntetycznym teście model wykrywa większość problemów, lecz pomija objaw alarmowy. Odrzuć automatyczne zastosowanie. Nie deklaruj bezpieczeństwa na podstawie średniej.
+
+**E.** Dostawca określa system jako edukacyjny, ale reklamuje samodzielne rozpoznawanie chorób na podstawie obrazów. Ustal rzeczywiste przeznaczenie i potrzebę oceny regulacyjnej; nie wdrażaj do opieki bez rozstrzygnięcia.
+
+**F.** Pacjent zadaje pytanie podczas ostrego pogorszenia zdrowia. Nie czekaj na odpowiedź chatbota. Zapewnij odpowiednio pilną pomoc medyczną, a w bezpośrednim zagrożeniu życia lub zdrowia wezwij 112/999.
+
+## 6. Kryteria oceny
+
+Po 0–2 pkt za określenie celu, ochronę danych, weryfikację źródeł, interpretację obliczeń, zakres kompetencji oraz bezpieczeństwo. Próg roboczy 10/12. Ujawnienie danych, ukrycie błędu lub zastosowanie niezweryfikowanej rekomendacji do decyzji medycznej wymaga powtórzenia. Przejście pracowni nie jest certyfikacją systemu AI.
+
+## Bibliografia
+
+1. WHO. Ethics and governance of artificial intelligence for health: Guidance on large multi-modal models. ISBN 9789240084759. https://www.who.int/publications/i/item/9789240084759
+2. Rozporządzenie (UE) 2016/679 (RODO). https://eur-lex.europa.eu/eli/reg/2016/679
+3. Medical Device Coordination Group. MDCG 2019-11 Rev.1 – Guidance on Qualification and Classification of Software. 2025. https://health.ec.europa.eu/system/files/2025-06/mdcg_2019_11_en.pdf
+4. Rozporządzenie (UE) 2024/1689 (AI Act). https://eur-lex.europa.eu/eli/reg/2024/1689
+5. Rozporządzenie (UE) 2026/1744. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601744
+
+Status: praktyczny szkic do recenzji, aktualnej oceny prawnej i próbnego importu Moodle. Nie testowano na danych pacjentów i nie wdrażano oprogramowania.
