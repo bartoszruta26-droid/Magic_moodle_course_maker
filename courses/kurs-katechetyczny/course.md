@@ -2001,7 +2001,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 36.6. Znaczenie krzyżma świętego
 - Plik: `36_06_znaczenie_krzyzma_swietego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (924 słowa, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](36_06_znaczenie_krzyzma_swietego.md)
 
 #### 36.7. Gest włożenia rąk
 - Plik: `36_07_gest_wlozenia_rak.md`
