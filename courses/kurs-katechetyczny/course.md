@@ -356,8 +356,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji
 
 #### 6.10. Prawa i obowiązki jako elementy wzajemnej odpowiedzialności
-- Plik: `06_10_prawa_i_obowiazki_jako_elementy_wzajemnej_odpowiedzialnosci.md`
-- Status: do opracowania
+- Plik: [06_10_prawa_i_obowiazki_jako_elementy_wzajemnej_odpowiedzialnosci.md](06_10_prawa_i_obowiazki_jako_elementy_wzajemnej_odpowiedzialnosci.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 6.11. Relacja prawa kanonicznego, cywilnego i wewnętrznych norm religijnych
 - Plik: `06_11_relacja_prawa_kanonicznego_cywilnego_i_wewnetrznych_norm_religijnych.md`
