@@ -178,7 +178,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 3.10. Opatrzność Boża, łaska i wolna wola
 - Plik: `03_10_opatrznosc_boza_laska_i_wolna_wola.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (767 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](03_10_opatrznosc_boza_laska_i_wolna_wola.md)
 
 #### 3.11. Królestwo Boże w nauczaniu ewangelicznym
 - Plik: `03_11_krolestwo_boze_w_nauczaniu_ewangelicznym.md`
