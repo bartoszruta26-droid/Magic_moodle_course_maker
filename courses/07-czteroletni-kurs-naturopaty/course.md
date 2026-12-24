@@ -186,6 +186,7 @@
 - **Moduł 100:** Integracyjne programy pielęgnacyjne i higieniczne
   - [100.1. Integracyjne programy pielęgnacyjne i higieniczne – planowanie, organizacja i kontrola jakości](100_1_integracyjne_programy_pielegnacyjne_i_higieniczne.md) – opracowanie praktyczne do recenzji.
 - **Moduł 101:** Integracyjne programy profilaktyczne i prehabilitacyjne
+  - [101.1. Integracyjne programy profilaktyczne i prehabilitacyjne – projektowanie, dostępność i pomiar efektów](101_1_integracyjne_programy_profilaktyczne_i_prehabilitacyjne.md) – opracowanie praktyczne do recenzji.
 - **Moduł 102:** Technologie cyfrowe i sztuczna inteligencja w naturopatii
 - **Moduł 103:** Aparatura medyczna i organizacja pracowni terapeutycznych
 - **Moduł 104:** Metodologia badań naukowych i medycyna oparta na dowodach
