@@ -3290,7 +3290,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 58.4. Tajemnica sakramentalna
 - Plik: `58_04_tajemnica_sakramentalna.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (666 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](58_04_tajemnica_sakramentalna.md)
 
 #### 58.5. Zakaz wykorzystywania wiedzy ze spowiedzi
 - Plik: `58_05_zakaz_wykorzystywania_wiedzy_ze_spowiedzi.md`
