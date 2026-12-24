@@ -131,6 +131,7 @@
 - **Moduł 46:** Medyczne systemy ćwiczeń psychofizycznych
   - [46.1. Medyczne systemy ćwiczeń psychofizycznych – materiał praktyczny](46_1_medyczne_systemy_cwiczen_psychofizycznych.md) (do recenzji)
 - **Moduł 47:** Fizykoterapia – elektroterapia
+  - [47.1. Fizykoterapia – elektroterapia – materiał praktyczny](47_1_fizykoterapia_elektroterapia.md) (do recenzji)
 - **Moduł 48:** Fizykoterapia – światłolecznictwo, magnetoterapia i sonoterapia
 - **Moduł 49:** Balneologia, hydroterapia, termoterapia i klimatoterapia
   - [49.1. Kwalifikacja, organizacja i ocena bezpieczeństwa](49_1_balneologia_hydroterapia_termoterapia_i_klimatoterapia.md) — szkic do recenzji.
