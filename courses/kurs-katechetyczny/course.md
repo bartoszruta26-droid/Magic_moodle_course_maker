@@ -360,8 +360,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji
 
 #### 6.11. Relacja prawa kanonicznego, cywilnego i wewnętrznych norm religijnych
-- Plik: `06_11_relacja_prawa_kanonicznego_cywilnego_i_wewnetrznych_norm_religijnych.md`
-- Status: do opracowania
+- Plik: [06_11_relacja_prawa_kanonicznego_cywilnego_i_wewnetrznych_norm_religijnych.md](06_11_relacja_prawa_kanonicznego_cywilnego_i_wewnetrznych_norm_religijnych.md)
+- Status: opracowanie praktyczne do recenzji (1165 słów, 3 pracownie, 6 przypadków)
 
 #### 6.12. Zasady rozwiązywania konfliktów norm
 - Plik: `06_12_zasady_rozwiazywania_konfliktow_norm.md`
