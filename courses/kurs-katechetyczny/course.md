@@ -5901,7 +5901,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 111.5. Posługa domowa i triarchia
 - Plik: `111_05_posluga_domowa_i_triarchia.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (648 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](111_05_posluga_domowa_i_triarchia.md)
 
 #### 111.6. Księga XII — Objawienia
 - Plik: `111_06_ksiega_xii_objawienia.md`
