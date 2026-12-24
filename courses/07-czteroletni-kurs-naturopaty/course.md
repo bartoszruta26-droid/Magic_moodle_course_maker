@@ -74,6 +74,7 @@
 - **Moduł 22:** Toksykologia medyczna
   - [22.1. Toksykologia medyczna – rozpoznawanie podejrzenia zatrucia i zapobieganie ekspozycjom](22_1_toksykologia_medyczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 23:** Dietetyka medyczna i żywienie człowieka
+  - [23.1. Dietetyka medyczna i żywienie człowieka – praktyka edukacyjna i bezpieczeństwo](23_1_dietetyka_medyczna_i_zywienie_czlowieka.md) – opracowanie praktyczne do recenzji.
 - **Moduł 24:** Profilaktyka medyczna i promocja zdrowia
 
 ### Rok II · Semestr III
