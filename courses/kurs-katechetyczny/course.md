@@ -3946,7 +3946,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 69.7. Nauczanie, uświęcanie i pasterzowanie
 - Plik: `69_07_nauczanie_uswiecanie_i_pasterzowanie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (596 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](69_07_nauczanie_uswiecanie_i_pasterzowanie.md)
 
 #### 69.8. Księgi V, XII i XIII
 - Plik: `69_08_ksiegi_v_xii_i_xiii.md`
