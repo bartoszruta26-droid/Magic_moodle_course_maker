@@ -5084,7 +5084,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 96.2. Wdzięczność
 - Plik: `96_02_wdziecznosc.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, pięć źródeł i Mermaid; rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte. [Materiał](96_02_wdziecznosc.md).
 
 #### 96.3. Adoracja
 - Plik: `96_03_adoracja.md`
