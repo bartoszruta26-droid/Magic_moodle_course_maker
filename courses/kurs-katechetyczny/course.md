@@ -4329,7 +4329,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 79.8. Poufność i ochrona danych
 - Plik: `79_08_poufnosc_i_ochrona_danych.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, siedem źródeł i Mermaid. Rekonstrukcja do porównania z oryginałem, pełny standard, recenzja i Moodle otwarte. [Materiał](79_08_poufnosc_i_ochrona_danych.md).
 
 #### 79.9. Odpowiedzialność za szkody
 - Plik: `79_09_odpowiedzialnosc_za_szkody.md`
