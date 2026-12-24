@@ -328,8 +328,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji
 
 #### 6.3. Prawo naturalne (lex naturalis)
-- Plik: `06_03_prawo_naturalne_lex_naturalis.md`
-- Status: do opracowania
+- Plik: [06_03_prawo_naturalne_lex_naturalis.md](06_03_prawo_naturalne_lex_naturalis.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 6.4. Prawo moralne i rozum praktyczny
 - Plik: `06_04_prawo_moralne_i_rozum_praktyczny.md`
