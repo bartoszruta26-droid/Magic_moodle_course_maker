@@ -1,0 +1,80 @@
+# Aktywność typu glossary – zawartość merytoryczna sekcji 04.
+# Schemat zgodny z istniejącym glossary.yaml kursu MED.10; import nieprzetestowany.
+# Wstęp i definicje są autorskimi objaśnieniami dydaktycznymi.
+# Źródła pierwotne:
+# https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html (52–55)
+# https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html (153–159)
+# https://www.newadvent.org/summa/1001.htm (I, q. 1)
+glossary:
+  name: "Słownik krytycznej analizy wiary i rozumu"
+  intro: |
+    Słownik do pracowni krytycznej analizy fideizmu i racjonalizmu.
+    Wybierz dwa hasła i zastosuj je do fikcyjnego argumentu. Podaj definicję,
+    przykład użycia i ograniczenie. Zapisz pytanie, które pomoże rozpoznać
+    rzeczywiste znaczenie terminu w danej wypowiedzi.
+    Nie przypisuj rozmówcom etykiet na podstawie pojedynczego zdania.
+    Pojęcia filozoficzne mają różne użycia historyczne, a definicje dotyczą
+    kontekstu tej sekcji. Przywołuj źródła i odróżniaj stanowisko kościelne
+    od autorskiego objaśnienia. Status: do recenzji i próbnego importu.
+  intro_format: markdown
+  entries:
+  - term: "Fideizm"
+    definition: "W roboczym znaczeniu tej sekcji: stanowisko nieuzasadnienie ograniczające lub wykluczające racjonalne dociekanie dotyczące wiary. Nie jest nim każde zawierzenie Bogu ani uznanie tajemnicy. Przykład: zakaz sprawdzania źródeł na tej tylko podstawie, że pytanie świadczy rzekomo o nielojalności. Sprawdź konkretną wypowiedź, nie etykietuj osoby. Źródło: Fides et ratio, nr 52–55."
+    format: html
+  - term: "Racjonalizm redukcyjny"
+    definition: "Ujęcie, wedle którego naturalny rozum sam wyczerpuje zakres poznawalnej prawdy, także w odniesieniu do Objawienia. Nie należy utożsamiać tego znaczenia z każdym historycznym racjonalizmem ani z samą poprawną argumentacją. Przykład: odrzucenie wszelkich prawd objawionych wyłącznie dlatego, że nie są dedukowalne z przesłanek naturalnych. Źródło: Fides et ratio, nr 52–55."
+    format: html
+  - term: "Wiara teologalna"
+    definition: "W katolickim ujęciu odpowiedź człowieka na objawiającego Boga, możliwa dzięki łasce i angażująca intelekt oraz wolę. Nie jest statystycznym oszacowaniem prawdopodobieństwa ani bezmyślną zgodą na każdą wypowiedź autorytetu. Przykład analizy: odróżnij przedmiot wiary od wiarygodności prywatnej relacji o doświadczeniu. Źródło: KKK 153–159."
+    format: html
+  - term: "Rozum naturalny"
+    definition: "Zdolność poznawania i rozumowania właściwa człowiekowi, niewymagająca przyjęcia konkretnego twierdzenia objawionego jako przesłanki. W filozofii ocenia argumenty według odpowiednich metod. Przykład: badanie, czy z tezy o zmienności wynika wniosek o racji istnienia. Nie utożsamiaj całej racjonalności z metodą pomiaru fizycznego."
+    format: html
+  - term: "Objawienie"
+    definition: "W teologii chrześcijańskiej inicjatywa Boga, który daje się poznać i zaprasza człowieka do wspólnoty życia. Nie jest ogólną nazwą każdej intuicji ani wyjaśnieniem zastępującym nauki przyrodnicze. W ćwiczeniu odróżniaj źródło twierdzenia objawionego od interpretacji katechety i od prywatnej nowej relacji."
+    format: html
+  - term: "Tajemnica wiary"
+    definition: "Prawda objawiona przekraczająca pełne poznawcze możliwości człowieka. Przekraczanie rozumienia nie jest logicznie tym samym co sprzeczność. Przykład: w nauce o Trójcy rozróżniaj jedność natury i troistość Osób, zamiast używać wyrażenia »jeden i trzy« bez określenia aspektu. Źródło: KKK 158–159."
+    format: html
+  - term: "Jedność prawdy"
+    definition: "Zasada, według której rzeczywiście prawdziwe twierdzenia nie mogą sobie zaprzeczać w tym samym znaczeniu i pod tym samym względem. Nie stanowi zgody na wszystkie istniejące przekonania. Gdy pojawia się konflikt, ustal treść, przesłanki, zakres oraz wiarygodność obu wypowiedzi. Źródło: Fides et ratio, nr 53."
+    format: html
+  - term: "Autonomia metodologiczna"
+    definition: "Poszanowanie właściwych pytań, dowodów i metod danej dyscypliny. Nie oznacza zwolnienia jej z rzetelności ani niemożliwości dialogu między dyscyplinami. Przykład: wiek próbki nie jest rozstrzygany przez komentarz teologiczny, a pomiar wieku nie jest sam w sobie odpowiedzią na każde pytanie metafizyczne."
+    format: html
+  - term: "Naturalizm metodologiczny"
+    definition: "W badaniu przyrodniczym ograniczenie wyjaśnień do czynników, które można badać przy użyciu metod danej nauki. Nie przesądza samoistnie wszystkiego, co istnieje. Przykład: model mechanizmu zjawiska fizycznego nie zawiera od razu tezy o nieistnieniu Boga. Ustal metodę i zakres wniosku, zamiast mieszać pojęcia."
+    format: html
+  - term: "Naturalizm metafizyczny"
+    definition: "Rodzina stanowisk filozoficznych dotyczących tego, co istnieje, nie po prostu metoda wykonywania eksperymentu. Przykład: wniosek, że rzeczywistość wyczerpuje się w porządku naturalnym, wymaga argumentacji filozoficznej. Nie należy go przypisywać każdemu badaczowi, który korzysta ze zwyczajnych metod nauk przyrodniczych."
+    format: html
+  - term: "Scjentyzm"
+    definition: "Stanowisko przyznające metodom nauk empirycznych nieuzasadnioną wyłączność w rozstrzyganiu wszystkich sensownych pytań. Nie jest nim uznawanie wartości nauki. Przykład: teza, że powinność prawdomówności jest bezsensowna, ponieważ nie można jej bezpośrednio zmierzyć, wymaga uzasadnienia normatywnego i epistemologicznego."
+    format: html
+  - term: "Argument"
+    definition: "Zespół przesłanek przedstawiony w celu uzasadnienia wniosku. W pracy z tekstem przepisz kluczowe przesłanki własnymi słowami i zaznacz miejsce wnioskowania. Sama zgodność wniosku z poglądami czytelnika nie dowodzi, że argument jest poprawny. Rozpoznaj, czy autor w ogóle oferuje argument, czy tylko twierdzenie."
+    format: html
+  - term: "Ważność dedukcyjna"
+    definition: "Cecha rozumowania, w którym przy założeniu prawdziwości przesłanek wniosek nie może być fałszywy. Nie dowodzi rzeczywistej prawdziwości przesłanek. Przykład: poprawna forma sylogizmu z fikcyjną przesłanką nadal nie gwarantuje prawdziwego wniosku. W recenzji oceń osobno formę i materiał argumentacji."
+    format: html
+  - term: "Ekwiwokacja"
+    definition: "Błąd polegający na zmianie znaczenia terminu podczas rozumowania. Przykład: uznanie, że zaufanie świadkowi i wiara teologalna mają identyczne uzasadnienie tylko dlatego, że w obu sytuacjach użyto słowa »wiara«. W ćwiczeniu podstaw definicje pod każde wystąpienie słowa i sprawdź spójność."
+    format: html
+  - term: "Błędne koło"
+    definition: "Argumentacja, w której uzasadnienie wniosku zależy już od przyjęcia tego wniosku. Przykład: twierdzenie A jest prawdziwe, ponieważ B, a B jest wiarygodne wyłącznie dlatego, że przyjęto A. Ustal, czy istnieje niezależna przesłanka; nie każdy wzajemnie wspierający się zespół twierdzeń jest automatycznie takim błędem."
+    format: html
+  - term: "Fałszywa alternatywa"
+    definition: "Przedstawienie dwóch opcji jako wyczerpujących możliwości bez uzasadnienia. Przykład: albo ktoś przyjmuje literalnie każdą własną interpretację tekstu religijnego, albo odrzuca wszelką wiarę. Poszukaj trzeciej rzeczywistej możliwości, np. weryfikacji interpretacji z uwzględnieniem gatunku i kontekstu tekstu."
+    format: html
+  - term: "Argument z niewiedzy"
+    definition: "Nieuprawnione przejście od braku dowodu jednej tezy do pewności tezy przeciwnej. Przykład: obecnie brak pełnego mechanizmu określonego zjawiska, więc na pewno zachodzi wskazana przyczyna; lub odwrotnie, brak danego rodzaju pomiaru przesądza o nieistnieniu. Określ zakres badań i pozostaw nierozstrzygnięte pytanie otwarte."
+    format: html
+  - term: "Hermeneutyka"
+    definition: "Metodyczna interpretacja tekstu z uwzględnieniem jego gatunku, języka, kontekstu i celu. Nie jest dowolnym dopasowaniem do obecnego poglądu. Przykład: odróżnij metaforę, narrację, twierdzenie doktrynalne i własną analogię. W pracy przywołuj pełny kontekst zamiast pojedynczego wyrwanego zdania."
+    format: html
+  - term: "Zawieszenie sądu"
+    definition: "Wstrzymanie ostatecznego rozstrzygnięcia, gdy dostępne przesłanki nie wystarczają. Nie jest twierdzeniem, że prawda nie istnieje, ani automatycznie niewiarą. Przykład: oznacz cytat przypisywany Tomaszowi jako nieweryfikowany, dopóki nie odnajdziesz dzieła i miejsca. Ustal, co umożliwi powrót do pytania."
+    format: html
+  - term: "Życzliwa rekonstrukcja argumentu"
+    definition: "Przedstawienie stanowiska rozmówcy w możliwie wiernej, sensownej postaci przed krytyką. Nie oznacza zgody na jego tezę. Przykład: poproś autora o potwierdzenie swojej parafrazy; wskaż konkretną przesłankę, z którą się nie zgadzasz, zamiast oceniać motywy osoby. Korekta może zachować stanowisko, zmieniając tylko uzasadnienie."
+    format: html
