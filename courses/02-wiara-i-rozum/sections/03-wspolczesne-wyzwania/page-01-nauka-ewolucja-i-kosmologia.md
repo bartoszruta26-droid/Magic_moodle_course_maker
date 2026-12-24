@@ -67,6 +67,8 @@ Zadaniem studentów jest wskazanie, dlaczego A, B, C nie są wymienne; każda gr
 
 ## 5. Warsztat C. Kosmologia: co widzimy, co wnioskujemy?
 
+**Materiał źródłowy do warsztatu:** [Wywiad z Georges'em Lemaître'em (1964) – karta analizy filmu i transkrypcji](video-01/instructions.md). Nagranie pozostaje na stronie wydawcy; dostępna jest alternatywa tekstowa.
+
 NASA omawia mikrofalowe promieniowanie tła CMB jako podstawowy sposób badania wczesnego wszechświata [4]. Obserwowane promieniowanie pochodzi z okresu około 380 tysięcy lat po rozpoczęciu ekspansji w ramach standardowego obrazu kosmologicznego. Nie jest fotografią chwili powstania rzeczywistości z niczego. Model gorącego, gęstego wczesnego wszechświata tłumaczy między innymi obserwacje CMB i jego dalszą ewolucję. Pytania dotyczące najwcześniejszych etapów, inflacji i granic obowiązywania teorii nadal stanowią obszar badań.
 
 Uczestnik analizuje stronę NASA oraz osobno twierdzenie metafizyczne o stworzeniu. Odpowiada:
