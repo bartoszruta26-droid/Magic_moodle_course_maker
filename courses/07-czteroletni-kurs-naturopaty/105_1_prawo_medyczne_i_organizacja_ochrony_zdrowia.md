@@ -1,0 +1,83 @@
+# 105.1. Prawo medyczne i organizacja ochrony zdrowia — warsztat odpowiedzialnego postępowania
+
+Czteroletni kurs naturopatii. **Materiał edukacyjny do niezależnego przeglądu prawnego i medycznego.** Stan sprawdzanych źródeł: 24 grudnia 2026 r. Nie jest poradą prawną ani potwierdzeniem kwalifikacji zawodowych. Wszystkie dokumenty i osoby w ćwiczeniach są fikcyjne. Uczestnik nie wydaje orzeczeń, nie ocenia prawnie konkretnego świadczeniodawcy i nie uzyskuje uprawnień do leczenia.
+
+## 1. Cele
+
+Uczestnik rozróżnia edukację zdrowotną, świadczenie zdrowotne i inne usługi, rozumie podstawowe role w systemie ochrony zdrowia oraz zasady poszanowania autonomii, prywatności i bezpieczeństwa. Potrafi znaleźć aktualne akty prawne i ustalić, czy tekst jest jednolity, czy ujednolicony, oraz czy trzeba uwzględnić zmiany późniejsze. Rozpoznaje problemy, które należy odnieść do lekarza, odpowiedzialnego administratora danych, prawnika lub właściwej instytucji. Ćwiczy poprawne przekazywanie informacji, nie tworzy interpretacji obowiązujących dla innych.
+
+## 2. Zakres działalności i kwalifikacje
+
+Ustawa o działalności leczniczej zawiera definicje istotne dla organizacji i wykonywania świadczeń zdrowotnych [1]. To, czy dana działalność podlega tym regulacjom, zależy od jej rzeczywistego charakteru i aktualnych przepisów, a nie jedynie od marketingowej nazwy. Działania deklarowane jako profilaktyka albo wellness mogą mieć odmienny charakter zależnie od tego, jakie czynności faktycznie są wykonywane. Nie utożsamiamy uczestnictwa w kursie z prawem do wykonywania zawodu medycznego, wydawania diagnoz, wystawiania skierowań czy wykonywania zabiegów.
+
+W praktyce należy jasno przedstawiać własne kwalifikacje, przewidywany zakres usługi i jej ograniczenia. Pytanie klienta o to, czy może odstawić przepisany lek, nie mieści się w zwykłej edukacji o organizacji opieki. Bezpieczna odpowiedź: „Decyzję o leczeniu omów z lekarzem prowadzącym. Mogę pomóc uporządkować pytania do konsultacji”. Uczestnik nie podaje się za pracownika medycznego, jeśli nie posiada właściwych uprawnień.
+
+## 3. Prawa pacjenta i zgoda
+
+Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta reguluje m.in. dostęp do informacji, zgodę, prywatność, poszanowanie godności, dokumentację i zachowanie tajemnicy przez właściwe osoby [2]. Przed realizacją świadczenia personel powinien udzielić informacji w zakresie swoich uprawnień. Zgoda na jedno działanie nie upoważnia automatycznie do innego działania ani do publikacji wizerunku. Odmowa lub cofnięcie zgody wymaga uszanowania i postępowania w granicach prawa; w nagłej sytuacji uprawniony personel stosuje właściwe przepisy dotyczące ratowania zdrowia i życia.
+
+W szczególnych sytuacjach, np. przy udzielaniu świadczeń małoletnim, trzeba uwzględniać przedstawicielstwo ustawowe, wiek oraz uprawnienia małoletniego. Nie zastępujemy ustawowego trybu zgodą dowolnego opiekuna ani kartą przygotowaną na kursie. W razie wątpliwości kierujemy sprawę do personelu prowadzącego i prawnika. Używanie zrozumiałego języka i możliwość zadania pytania są praktyczną częścią szacunku dla autonomii osoby.
+
+| Temat | Przykład prawidłowej praktyki edukacyjnej | Błąd |
+|---|---|---|
+| Informacja | Wyjaśnij zakres, ograniczenia i dalszy kontakt. | Obietnica gwarantowanej poprawy zdrowia. |
+| Dobrowolność | Potwierdź zgodę na konkretną rzecz, pozwól odmówić. | Presja, ponieważ klient zapłacił za usługę. |
+| Tożsamość i zakres | Podaj rzeczywiste kwalifikacje. | Przedstawianie kursu jako licencji medycznej. |
+| Poufność | Przekazuj potrzebne informacje wyłącznie uprawnionemu odbiorcy. | Udostępnienie rozmowy rodzinie bez podstawy. |
+| Dokumentacja | Zapisz fakty i źródło informacji. | Dopisywanie fikcyjnego przebiegu badania. |
+
+## 4. Ochrona danych i dokumentacja
+
+RODO zalicza informacje o zdrowiu do szczególnych kategorii danych, a ich przetwarzanie wymaga spełnienia odpowiednich warunków prawnych; art. 5 obejmuje zasady takie jak minimalizacja i ograniczenie celu [3]. Zgoda nie jest uniwersalnym rozwiązaniem wszystkich problemów przetwarzania. Należy rozróżnić zgodę na czynność medyczną, zgodę na komunikację, wizerunek i ewentualną podstawę przetwarzania danych. Administrator musi ustalić właściwą podstawę i zabezpieczenia w konkretnym kontekście.
+
+Na ćwiczeniach korzystamy wyłącznie z fikcyjnych kart. Nie kopiujemy informacji z dokumentacji pacjenta do ogólnodostępnego arkusza, repozytorium kodu, komunikatora lub narzędzia AI. Sama zmiana imienia nie gwarantuje anonimizacji, jeśli inne szczegóły umożliwiają identyfikację. Prowadzenie dokumentacji medycznej w sensie prawnym należy odróżnić od notatki edukacyjnej lub organizacyjnej. Tryb dostępu, okres przechowywania i zakres dokumentowania wymagają oceny, czy podmiot podlega konkretnym przepisom. Uczestnik nie udziela interpretacji dotyczącej podstawy prawnej innej placówki.
+
+## 5. Jak działa system ochrony zdrowia
+
+Podstawowa opieka zdrowotna stanowi ważny punkt kontaktu w sprawach profilaktyki, chorób przewlekłych i diagnostyki zależnej od sytuacji. Ambulatoryjna opieka specjalistyczna służy dalszej ocenie problemów wymagających wiedzy specjalistycznej; zasady dostępności i skierowań zależą od przepisów i rodzaju świadczeń. Leczenie szpitalne obejmuje przypadki wymagające takich warunków. W nagłym zagrożeniu nie czekamy na planowaną wizytę ani na rozpatrzenie e-skierowania.
+
+Nocna i świąteczna opieka zdrowotna działa poza typowymi godzinami pracy POZ, w przypadkach odpowiednich dla tej formy opieki. Natomiast SOR służy stanom nagłego zagrożenia zdrowia lub życia; kolejność oceny uwzględnia pilność, a nie wyłącznie kolejność przybycia [4]. W Polsce przy bezpośrednim zagrożeniu należy wezwać pomoc pod 112 lub 999 i stosować się do instrukcji dyspozytora. Uczestnik nie przyznaje samodzielnie kategorii triażu ani nie odsyła osoby z ciężkimi objawami do odległej planowej wizyty.
+
+```mermaid
+flowchart TD
+ A["Pytanie o dostęp do opieki"] --> B{"Nagłe zagrożenie życia lub zdrowia?"}
+ B -->|"Tak"| C["Pilna pomoc"]
+ B -->|"Nie"| D["Kontakt z odpowiednim punktem opieki"]
+ D --> E["Uzgodnienie dalszej diagnostyki przez personel"]
+ E --> F["Zrozumiała informacja i dalszy kontakt"]
+```
+
+## 6. Praktyka korzystania z aktów prawnych
+
+Tworzymy kartę źródła: tytuł aktu, numer Dziennika Ustaw, data ogłoszenia, data wejścia w życie właściwego przepisu, numer artykułu, wersja i zmiany. Tekst jednolity ułatwia odczyt regulacji na określony moment, ale nie zastępuje sprawdzenia zmian opublikowanych później. Tekst ujednolicony na portalu ELI należy odczytywać wraz z informacjami o jego stanie i przypisami. Na przykład tekst jednolity ustawy o działalności leczniczej ogłoszono w Dz.U. 2026 poz. 156, a później opublikowano ustawę zmieniającą w Dz.U. 2026 poz. 1607 [1,5]. Należy sprawdzić osobno skutki i terminy wejścia w życie zmian. W przypadku prawa pacjenta używamy tekstu uwzględniającego późniejsze nowelizacje [2].
+
+## 7. Warsztat i sześć przypadków
+
+**A. Audyt informacji (15 minut):** wybierz trzy fikcyjne reklamy usług i wskaż sformułowania sugerujące nieposiadane kwalifikacje albo gwarancję skuteczności. Zastąp je neutralnym opisem rzeczywistego zakresu usług.
+
+**B. Mapa dostępu (15 minut):** dopasuj fikcyjne pytania do możliwego punktu kontaktu. Nie orzekaj wskazania medycznego. Wskaż sytuacje wymagające pilnej pomocy zamiast planowania wizyty.
+
+**C. Przegląd prawny (15 minut):** odnajdź dwa wskazane akty w ELI, zapisz numer i status, sprawdź zmiany, wskaż, jakie pytanie wymaga prawnika. Nie wpisuj odpowiedzi prawnej na podstawie samego tytułu aktu.
+
+| Scenariusz | Oczekiwane rozumowanie |
+|---|---|
+| Uczestnik chce wystawić diagnozę po kursie | Nie przypisuj uprawnień; skieruj do właściwego specjalisty. |
+| Zgoda na rozmowę, ale brak zgody na zdjęcie | Uszanuj odmowę, nie wykonuj zdjęcia. |
+| Rodzina prosi o wyniki osoby dorosłej | Sprawdzenie podstawy i upoważnienia przez odpowiedzialny podmiot. |
+| Raport medyczny ma trafić do publicznego repozytorium | Nie udostępniaj; w kursie wyłącznie fikcyjne dane. |
+| Ciężkie, nagłe objawy przed wizytą | Pilna pomoc, bez opóźnienia. |
+| Poradnik z 2024 r. cytuje zmienioną ustawę | Sprawdź wersję aktualną i zakres nowelizacji. |
+
+## 8. Karta zaliczenia
+
+Fikcyjny identyfikator sprawy, pytanie, zakres kompetencji, wersja aktu i artykuł, dane niezbędne, ryzyko, właściwy odbiorca, następny krok. Punktacja 0–2 pkt za poprawność źródła, poszanowanie zgody, ochronę danych, rozróżnienie kompetencji i komunikację. Zaliczenie 8/10 bez krytycznego naruszenia praw, bezpieczeństwa lub prywatności.
+
+## 9. Źródła
+
+1. Ustawa o działalności leczniczej, tekst jednolity Dz.U. 2026 poz. 156. https://eli.gov.pl/eli/DU/2026/156
+2. Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, tekst ujednolicony z uwzględnieniem zmian. https://eli.gov.pl/api/acts/DU/2009/417/text/U/D20090417Lj.pdf
+3. Rozporządzenie (UE) 2016/679 (RODO), art. 5, 6 i 9. https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=celex%3A32016R0679
+4. Portal Pacjent.gov.pl. Szpitalny oddział ratunkowy. https://pacjent.gov.pl/szpitalny-oddzial-ratunkowy-sor
+5. Ustawa z 22.10.2026 r. o zmianie ustawy o działalności leczniczej oraz ustawy o systemie informacji w ochronie zdrowia, Dz.U. 2026 poz. 1607. https://eli.gov.pl/eli/DU/2026/1607
+
+Przed publikacją konieczne sprawdzenie aktualności przepisów, recenzja prawna i walidacja importu Moodle.
