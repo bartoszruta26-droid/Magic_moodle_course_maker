@@ -2917,7 +2917,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 51.12. Formacja biblijna, duchowa i liturgiczna lektora
 - Plik: `51_12_formacja_biblijna_duchowa_i_liturgiczna_lektora.md`
-- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+- Status: opracowanie praktyczne (791 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: ministranta słowa – lektora. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](51_12_formacja_biblijna_duchowa_i_liturgiczna_lektora.md)
 
 
 #### 51.13. Lekcjonarz, rok liturgiczny i przygotowanie czytań
