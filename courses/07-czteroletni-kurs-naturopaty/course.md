@@ -157,6 +157,7 @@
 - **Moduł 62:** Zielarstwo praktyczne i technologia preparatów roślinnych
   - [62.1. Zielarstwo praktyczne i technologia preparatów roślinnych – od surowca do dokumentacji jakości](62_1_zielarstwo_praktyczne_i_technologia_preparatow_roslinnych.md) – opracowanie praktyczne do recenzji.
 - **Moduł 63:** Fitoterapia kliniczna i zielarstwo medyczne
+  - [63.1. Fitoterapia kliniczna i zielarstwo medyczne – krytyczna ocena preparatów](63_1_fitoterapia_kliniczna_i_zielarstwo_medyczne.md) – opracowanie praktyczne do recenzji.
 - **Moduł 64:** Aromaterapia medyczna, apiterapia i mykoterapia
 
 ### Rok III · Semestr VI
