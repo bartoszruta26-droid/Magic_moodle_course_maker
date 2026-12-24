@@ -5212,7 +5212,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 97.6. Odbudowa zaufania
 - Plik: `97_06_odbudowa_zaufania.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (642 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](97_06_odbudowa_zaufania.md)
 
 #### 97.7. Regularna formacja moralna
 - Plik: `97_07_regularna_formacja_moralna.md`
