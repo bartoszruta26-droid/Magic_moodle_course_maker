@@ -5243,7 +5243,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 97.8. Wsparcie duszpasterskie
 - Plik: `97_08_wsparcie_duszpasterskie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (695 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](97_08_wsparcie_duszpasterskie.md)
 
 ### Rozdział 98. Mistagogia namaszczenia chorych
 - Plik: `98_00_mistagogia_namaszczenia_chorych.md`
