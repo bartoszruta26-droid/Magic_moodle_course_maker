@@ -94,6 +94,7 @@
 - **Moduł 33:** Diagnostyka funkcjonalna i klasyfikacja ICF
   - [33.1. Diagnostyka funkcjonalna i klasyfikacja ICF – od opisu potrzeb do celu współpracy](33_1_diagnostyka_funkcjonalna_i_klasyfikacja_icf.md) – opracowanie praktyczne do recenzji.
 - **Moduł 34:** Diagnostyka laboratoryjna
+  - [34.1. Diagnostyka laboratoryjna – jakość danych, odczyt wyników i przekazywanie informacji](34_1_diagnostyka_laboratoryjna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 35:** Diagnostyka obrazowa i elektroradiologia
 - **Moduł 36:** Diagnostyka biofizyczna, psychofizjologiczna i komplementarna
 
