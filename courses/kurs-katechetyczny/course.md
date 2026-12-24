@@ -3829,7 +3829,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 67.14. Formacja duchowa i kanoniczne warunki powierzenia posługi eucharystycznej
 - Plik: `67_14_formacja_duchowa_i_kanoniczne_warunki_powierzenia_poslugi_eucharystycznej.md`
-- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+- Status: opracowanie praktyczne (700 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](67_14_formacja_duchowa_i_kanoniczne_warunki_powierzenia_poslugi_eucharystycznej.md)
 
 
 #### 67.15. Zanoszenie Komunii Świętej chorym w domu i placówce medycznej
