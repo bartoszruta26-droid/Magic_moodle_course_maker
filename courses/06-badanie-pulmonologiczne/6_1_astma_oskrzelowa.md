@@ -1,0 +1,85 @@
+# 6.1. Astma oskrzelowa – praktyczne rozumowanie diagnostyczne i ocena ryzyka
+
+Kurs badania pulmonologicznego. Materiał praktyczny do recenzji pulmonologa. Wszystkie wyniki są fikcyjne, przeznaczone do analizy dokumentów. Nie wykonywać samodzielnie prób rozkurczowych, prowokacji oskrzeli, forsownych manewrów, odstawiania leków ani testów u rzeczywistych pacjentów. Rozpoznanie i leczenie wymagają odpowiednich kwalifikacji klinicznych.
+
+## 1. Efekty kształcenia
+
+Uczestnik potrafi wskazać typowe cechy wywiadu w astmie, rozpoznać potrzebę obiektywnego udokumentowania zmienności przepływu wydechowego, obliczyć zmianę FEV1 i FVC, ocenić wiarygodność danych oraz odróżnić kontrolę bieżących objawów od ryzyka przyszłych zaostrzeń. W razie alarmu umie nadać pierwszeństwo pomocy medycznej nad analizą planowych badań.
+
+Astma jest niejednorodną chorobą, najczęściej związaną z przewlekłym zapaleniem dróg oddechowych. GINA 2026 określa jej zasadnicze cechy przez występowanie zmiennych w czasie objawów oddechowych i zmienne ograniczenie przepływu wydechowego [1]. Same świsty lub obecność alergii nie są wystarczającym dowodem choroby. Pojedynczy wynik prawidłowy może wystąpić między epizodami, a zastosowane leczenie może zmieniać wyniki.
+
+## 2. Warsztat A – wywiad ukierunkowany na zmienność
+
+Osoba A, lat 29, zgłasza epizody kaszlu, ucisku w klatce i świstów. Kiedy nie występują objawy, zwykle chodzi na spacery. W ostatnich tygodniach zgłasza nasilony kaszel w pracy, ale nie zna przyczyny. Nie przedstawiono wyników spirometrii.
+
+| Element rozmowy | Praktyczne pytanie | Znaczenie dla dalszej oceny |
+|---|---|---|
+| Czas | Kiedy pojawiły się pierwsze objawy? Czy są dni bez dolegliwości? | Ustalenie wzorca i zmienności. |
+| Noc i wysiłek | Czy objawy budzą w nocy lub ograniczają aktywność? | Ocena funkcjonowania, bez prowokowania objawów. |
+| Środowisko | Czy dolegliwości zmieniają się w pracy, domu, podczas urlopu? | Wskazówki do dalszej oceny, nie dowód przyczyny. |
+| Leczenie | Jakie leki zalecono i kiedy przyjęto ostatnią dawkę? | Interpretacja wyniku w kontekście leczenia. |
+| Ryzyko | Czy były ciężkie zaostrzenia, hospitalizacje lub pilne konsultacje? | Ustalenie potrzeby odpowiedniego nadzoru. |
+
+Zadanie: stwórz oś objawów na podstawie fikcyjnego wywiadu i zaznacz dane brakujące. Zapisz, które informacje są wypowiedzią osoby, które udokumentowano w raporcie, a które są hipotezą. Nie sugeruj przeprowadzania prób w pracy lub celowego kontaktu z podejrzanym czynnikiem. Jeśli występuje podejrzenie astmy zawodowej, właściwa ścieżka oceny wymaga współpracy z pulmonologiem i medycyną pracy.
+
+## 3. Warsztat B – czytanie spirometrii po leku rozkurczowym
+
+GINA 2026, Box 1-2, w diagnostyce dorosłych z typowym wywiadem wskazuje m.in. wzrost FEV1 lub FVC o co najmniej 12% i 200 ml od wartości początkowej; większy wzrost może zwiększać pewność w odpowiednim kontekście [1]. U dzieci zasada procentowa odnosi się do wartości należnej FEV1, nie do identycznej miary procentowej jak dla dorosłych. Wynik wymaga uwzględnienia jakości manewrów, wcześniejszego leczenia oraz wskazania i populacji. Nie stosuj dowolnie progów z innych standardów bez podania celu.
+
+| Raport fikcyjny | FEV1 przed -> po | Zmiana | Wniosek dydaktyczny |
+|---|---|---|---|
+| A, dorosły, manewry zaakceptowane | 2,00 -> 2,32 l | 0,32 l = 320 ml; 16% | Spełnia podane kryterium liczbowe GINA dla FEV1. |
+| B, dorosły | 3,00 -> 3,27 l | 270 ml; 9% | Nie spełnia obu warunków FEV1; nie rozstrzyga całego badania ani nie wyklucza astmy. |
+| C, dziecko, FEV1 należne 2,50 l | 1,65 -> 1,95 l | 0,30/2,50 × 100 = 12% należnej | Obliczono miarę odnoszącą się do należnej, nie do wyjściowej. |
+| D, dorosły, raport z kaszlem i niepełną próbą | 1,80 -> 2,20 l | 400 ml; 22,22% | Obliczenie nie naprawia niewiarygodnego pomiaru; potrzebna ocena jakości. |
+
+W każdym przypadku oddziel FEV1, FVC i FEV1/FVC. Nie obliczaj wskaźnika z brakującej lub niezidentyfikowanej wartości. W kryterium GINA dla dorosłych wzrost jednej z odpowiednich wielkości należy analizować indywidualnie. Nie wolno łączyć różnicy bezwzględnej FVC z procentem FEV1, by uzyskać pozorne spełnienie progu. Równocześnie wynik dodatniej odpowiedzi rozkurczowej samodzielnie nie rozróżnia wszystkich przyczyn obturacji.
+
+## 4. Warsztat C – PEF i biomarkery typu 2
+
+Dla fikcyjnego dziennika PEF: wartości rano 300 l/min, wieczorem 360 l/min. Dzienna zmienność jako amplituda względem średniej to (360−300)/((360+300)/2) × 100 ≈ 18,18%. Nie jest to średnia z dwóch tygodni. GINA wykorzystuje średnią dzienną zmienność w dłuższej obserwacji, z zachowaniem odpowiedniego sposobu pomiaru, oraz różne kryteria zależnie od wieku [1]. W ćwiczeniu celowo otrzymujemy tylko jeden dzień; wynik jest opisem danych, nie rozpoznaniem.
+
+Jeżeli drugi dzień brakuje, nie podstawiaj zera ani wyniku poprzedniego dnia. Zanotuj brak i sprawdź kompletność dziennika. PEF zależy od wysiłku i urządzenia, a jego wartość jest mniej wiarygodna niż prawidłowo wykonana spirometria. Nie zlecaj dodatkowych pomiarów osobie, która ma obecnie ciężkie objawy zamiast zapewnienia odpowiedniej pomocy.
+
+FeNO i eozynofilia mogą wspierać rozpoznanie astmy typu 2 w odpowiednim kontekście, ale podwyższenie występuje również w innych stanach, a niski wynik nie wyklucza astmy [1]. Wytyczne BTS/NICE/SIGN NG245 przewidują własne ścieżki obiektywnego potwierdzania diagnozy zależne od wieku i wyników [2]. Nie mieszaj elementów z różnych algorytmów, aby stworzyć niezwalidowaną regułę.
+
+## 5. Kontrola a ryzyko zaostrzeń
+
+W dokumentacji pytamy o ograniczenia aktywności, objawy nocne, dolegliwości dzienne, zalecone leczenie doraźne, przebyte zaostrzenia i trudności w korzystaniu z inhalatora. Ocena użycia leku doraźnego wymaga znajomości konkretnego schematu leczenia, ponieważ różne preparaty i strategie mają odmienne funkcje. GINA 2026 akcentuje leczenie zawierające wziewny glikokortykosteroid (ICS) i ograniczanie ryzyka ciężkich zaostrzeń [3]. Nie przekładamy tej informacji na samodzielny dobór inhalatora, dawki lub zmianę terapii.
+
+```mermaid
+flowchart TD
+ A[Zmienny objaw oddechowy] --> B{Objawy ciężkiego stanu?}
+ B -->|Tak| C[Natychmiastowa pomoc medyczna]
+ B -->|Nie| D[Wywiad i jakość dokumentacji]
+ D --> E[Obiektywne dane ocenione przez właściwego specjalistę]
+ E --> F{Niepewność lub rozbieżność?}
+ F -->|Tak| G[Dalsza kliniczna weryfikacja]
+ F -->|Nie| H[Plan opieki i monitorowania przez zespół]
+```
+
+Opis: najpierw bezpieczeństwo, potem dokumentacja i obiektywna ocena przez uprawniony personel. Uczestnik kursu nie potwierdza rozpoznania samodzielnie.
+
+## 6. Sześć kart przypadków
+
+| Przypadek | Dalszy właściwy krok |
+|---|---|
+| Świsty epizodyczne, normalna spirometria między objawami. | Nie wykluczaj astmy; konsultacja w sprawie dalszej obiektywnej oceny. |
+| Dodatni wynik liczbowy po leku, nieprawidłowa jakość badania. | Nie wnioskuj o rozpoznaniu z niewiarygodnego zapisu. |
+| Nocne objawy i niedawne ciężkie zaostrzenie. | Ocena ryzyka i bieżącego leczenia przez zespół, nie samo podsumowanie objawów. |
+| Nowa ciężka duszność, trudność wypowiedzenia zdania i splątanie. | Natychmiastowa pomoc 112/999; nie opóźniaj jej spirometrią. |
+| Podwyższone FeNO, nietypowy wywiad. | Oceń ograniczenia i inne przyczyny z lekarzem. |
+| Osoba chce odstawić leki przed planowym testem. | Postępuje tylko według indywidualnych zaleceń pracowni/lekarza; nie zalecaj samodzielnego odstawienia. |
+
+## 7. Ocena i dokumentacja
+
+Wpisz oznaczenie fikcyjnego raportu, wiek grupy, metodę i jednostki, informację o jakości, wybrany standard, obliczenia, ograniczenia i następny krok. Ocena 0–4 pkt w pięciu kryteriach: wywiad, rachunek, jakość danych, rozumienie ograniczeń, bezpieczeństwo i komunikacja. Próg 16/20 bez błędu krytycznego (przeoczenie alarmu, nieuprawniona zmiana leczenia, samodzielna próba prowokacyjna lub stwierdzenie diagnozy na podstawie pojedynczego wyniku). Ciężkie zaostrzenia astmy są stanami zagrażającymi życiu; pierwszeństwo ma właściwa opieka ostra [1].
+
+## 8. Bibliografia (Vancouver)
+
+1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026, Box 1-2, rozdziały 1, 7 i 9. https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
+2. BTS; NICE; SIGN. Asthma: diagnosis, monitoring and chronic asthma management. NG245. 2024. https://www.nice.org.uk/guidance/ng245/chapter/Recommendations
+3. Global Initiative for Asthma. World Asthma Day 2026. https://ginasthma.org/world-asthma-day-may-5-2026/
+4. Global Initiative for Asthma. Summary guide for asthma management and prevention. 2026. https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf
+
+Źródła sprawdzono 24.12.2026. Materiał do recenzji klinicznej i próby importu Moodle; nie wykonano żadnych rzeczywistych badań.
