@@ -32,6 +32,7 @@ Po ukończeniu tej sekcji uczestnik będzie potrafił:
 | [Źródła i materiały](url-01-zrodla.md) | przewodnik źródłowy (plan: url) | 10 min; pracownia 40–60 min | Zweryfikowane odsyłacze, 6 przypadków i karta lektury; konfiguracja URL Moodle do sprawdzenia |
 | [Dokument PDF](file-01-dokument.pdf) | file | 15 min lektury + ćwiczenia | Arkusz analizy twierdzeń, 6 stacji i klucz; [wersja tekstowa](file-01-dokument.md) |
 | Folder z materiałami | folder | 30 min | [Prawo naturalne w praktyce](folder-01-materialy/material-01.pdf) ([tekst](folder-01-materialy/material-01.md)); [Sumienie i odpowiedzialny wybór](folder-01-materialy/material-02.pdf) ([tekst](folder-01-materialy/material-02.md)) |
+| [Słownik pojęć wprowadzających](glossary-01/entries.yaml) | materiał źródłowy słownika | samokontrola | 18 haseł, przykłady i źródła; konfiguracja aktywności i import Moodle do sprawdzenia; dopełnia [słownik godności i prawa naturalnego](../02-godnosc-czlowieka/glossary-01/glossary.yaml) |
 | Quiz sprawdzający | quiz | 20 min | Test wiedzy z sekcji |
 | Lekcja interaktywna | lesson | 20 min | Scenariusz rozgałęziony z pytaniami |
 | [Praktyczna lektura źródeł](h5p-01/instructions.md) | H5P (samokontrola) | 15 min | 10 scenariuszowych pytań, [pakiet](h5p-01/content.h5p); import do sprawdzenia |
