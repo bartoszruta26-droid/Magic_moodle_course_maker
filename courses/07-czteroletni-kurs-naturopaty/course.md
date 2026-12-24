@@ -167,6 +167,7 @@
 ### Rok III · Semestr VI
 
 - **Moduł 65:** Psychologia ogólna, rozwojowa i kliniczna
+  - [65.1. Psychologia ogólna, rozwojowa i kliniczna – obserwacja, komunikacja i granice wsparcia](65_1_psychologia_ogolna_rozwojowa_i_kliniczna.md) — opracowanie praktyczne do recenzji.
 - **Moduł 66:** Psychopatologia i psychiatria
 - **Moduł 67:** Podstawy psychoterapii i pomocy psychologicznej
 - **Moduł 68:** Medycyna psychosomatyczna i psychofizjologia
