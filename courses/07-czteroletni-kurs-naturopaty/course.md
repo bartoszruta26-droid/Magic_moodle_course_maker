@@ -99,6 +99,7 @@
 - **Moduł 34:** Diagnostyka laboratoryjna
   - [34.1. Diagnostyka laboratoryjna – jakość danych, odczyt wyników i przekazywanie informacji](34_1_diagnostyka_laboratoryjna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 35:** Diagnostyka obrazowa i elektroradiologia
+  - [35.1. Diagnostyka obrazowa i elektroradiologia – czytanie opisu i bezpieczeństwo](35_1_diagnostyka_obrazowa_i_elektroradiologia.md) – opracowanie praktyczne do recenzji.
 - **Moduł 36:** Diagnostyka biofizyczna, psychofizjologiczna i komplementarna
 
 ### Rok II · Semestr IV
