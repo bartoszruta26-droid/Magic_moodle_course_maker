@@ -2043,7 +2043,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 36.12. Bierzmowanie a dojrzałość chrześcijańska
 - Plik: `36_12_bierzmowanie_a_dojrzalosc_chrzescijanska.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (681 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](36_12_bierzmowanie_a_dojrzalosc_chrzescijanska.md)
 
 ### Rozdział 37. Siedem darów Ducha Świętego
 - Plik: `37_00_siedem_darow_ducha_swietego.md`
