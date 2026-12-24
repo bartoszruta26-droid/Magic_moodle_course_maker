@@ -971,7 +971,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 16.13. Siedem cnót domowych w Księdze IVa
 - Plik: `16_13_siedem_cnot_domowych_w_ksiedze_iva.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (1062 słów, 3 pracownie, 6 przypadków i Mermaid); IVa do porównania z pełnym tekstem. Recenzja i Moodle otwarte. [Materiał](16_13_siedem_cnot_domowych_w_ksiedze_iva.md).
 
 #### 16.14. Siedem charyzmatów w Księdze XII
 - Plik: `16_14_siedem_charyzmatow_w_ksiedze_xii.md`
