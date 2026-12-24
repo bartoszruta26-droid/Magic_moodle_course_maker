@@ -229,6 +229,7 @@
 - **Moduł 106:** Organizacja gabinetu naturopaty i działalności społecznie użytecznej
   - [106.1. Organizacja gabinetu naturopaty i działalności społecznie użytecznej – planowanie, bezpieczeństwo i odpowiedzialność](106_1_organizacja_gabinetu_naturopaty_i_dzialalnosci_spolecznie_uzytecznej.md) – opracowanie praktyczne do recenzji.
 - **Moduł 107:** Pedagogika medyczna i edukacja zdrowotna
+  - [107.1. Pedagogika medyczna i edukacja zdrowotna – planowanie, teach-back i ocena zrozumienia](107_1_pedagogika_medyczna_i_edukacja_zdrowotna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 108:** Praktyki zawodowe i kliniczne
 - **Moduł 109:** Seminarium dyplomowe i projekt końcowy
 - **Moduł 110:** Egzaminy końcowe i walidacja kompetencji
