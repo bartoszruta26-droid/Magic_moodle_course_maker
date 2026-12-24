@@ -1,0 +1,50 @@
+// Prawda i Natura — bank prawda/fałsz, zestaw 01.
+// Autorskie sytuacje fikcyjne. 20 pytań z dwiema informacjami zwrotnymi: błędna, poprawna.
+// Źródła sprawdzone 24.12.2026: KKK 1954–1960, 2465–2492; PDPC art. 1, 2, 29.
+// https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html
+// https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.index.html
+// https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.index.html
+// https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html
+// https://www.un.org/en/about-us/universal-declaration-of-human-rights
+// Format: https://docs.moodle.org/500/en/GIFT
+// Ocenia argumentację, nie wartość osoby ani jej przekonania. Próbny import pozostaje do wykonania.
+
+::PN-TF-01 Wycinek tabeli::Redaktor widzi wyłącznie wiersze od 20 do 30 z zestawienia, które ma 200 pozycji. Może na tej podstawie uczciwie oznajmić, że cały zbiór zawiera dokładnie 11 pozycji. {FALSE#Widzimy tylko zakres wyświetlony, nie pełną zawartość zbioru.#Dobrze. Liczba widocznych wierszy nie oznacza liczebności całego zbioru; należy sprawdzić metadane lub pełną tabelę.}
+
+::PN-TF-02 Tytuł a materiał::W katalogu dokument figuruje jako aktualny regulamin, ale ma pustą treść. Sama nazwa pliku nie jest wystarczającym dowodem, że znamy jego zasady. {TRUE#Nazwa dokumentu nie zastępuje treści. Brak danych uniemożliwia rzetelne odczytanie normy.#Tak. Przed przypisaniem normy dokumentowi należy uzyskać jego rzeczywistą treść.}
+
+::PN-TF-03 Interpretacja sondażu::W ankiecie dobrowolnej odpowiedziało 15 spośród 60 zaproszonych. Jeżeli wszystkie odpowiedzi są pozytywne, można stwierdzić, że wszyscy zaproszeni są zadowoleni. {FALSE#Znamy odpowiedzi tylko tych 15 osób. Nie znamy stanowiska 45 pozostałych.#Właśnie tak. Uczciwy zapis określa zarówno wynik odpowiedzi, jak i stopę udziału 25 procent.}
+
+::PN-TF-04 Przypisanie motywu::Ktoś spóźnił się na spotkanie. Zanim poznamy przyczynę, należy odróżnić stwierdzenie spóźnienia od oceny intencji tej osoby. {TRUE#Sam fakt spóźnienia nie dowodzi zamiaru zlekceważenia innych; por. KKK 2477.#Tak. Wniosek o intencji wymaga dodatkowych danych i nie powinien uprzedzać sprawdzenia okoliczności.}
+
+::PN-TF-05 Zmiana jednostki::Porównano odległość 2 km z wartością 1500 m. Po sprowadzeniu do tej samej jednostki pierwsza odległość jest większa o 500 m. {TRUE#Dwa kilometry to 2000 metrów. Różnica wynosi 500 metrów.#Dobrze. Zgodność jednostek pozwala uczciwie porównać wartości, nawet gdy zapis liczbowy wygląda inaczej.}
+
+::PN-TF-06 Pomylenie skali::Dwa wykresy pokazują takie same wartości, lecz używają różnego pionowego zakresu osi. Wyższy słupek na węższej skali zawsze oznacza większą rzeczywistą wartość. {FALSE#Wysokość wizualna zależy od zakresu osi. Porównaj liczby i jednostki, a nie sam wygląd.#Prawidłowo. Grafika może zmieniać wrażenie odbiorcy bez zmiany danych.}
+
+::PN-TF-07 Rzetelność korekty::Jeżeli autor poprawił błędne dane, warto odnotować, co zmienił i dlaczego, aby czytelnik mógł odróżnić poprzednią informację od aktualnej. {TRUE#Uczciwość obejmuje możliwość prześledzenia istotnej korekty informacji.#Tak. Korekta jest działaniem na rzecz prawdy, a nie powodem do ukrywania wcześniejszej wersji.}
+
+::PN-TF-08 Pozorna anonimowość::Usunięcie nazwiska z opisu zawierającego dokładny adres i szczegółową historię osobistą zawsze wystarcza, by wykluczyć rozpoznanie osoby. {FALSE#Pozostałe szczegóły mogą identyfikować człowieka. Nie wystarcza mechaniczne usunięcie nazwiska.#Dobrze. Ochrona prywatności wymaga oceny całości informacji i ich możliwego połączenia.}
+
+::PN-TF-09 Dyskrecja::W ujęciu KKK 2488–2489 prawdomówność nie oznacza obowiązku ujawniania każdej posiadanej informacji każdemu pytającemu. {TRUE#Prawo do informacji nie jest bezwarunkowe; trzeba uwzględniać dobro i prywatność osób.#Tak. Dyskrecja i prawdomówność mogą współistnieć; nie jest to zgoda na wprowadzanie w błąd.}
+
+::PN-TF-10 Koloryt relacji::Fotografia powstała podczas spotkania grupowego. Sam fakt uczestnictwa osoby nie dowodzi, że zgodziła się na nieograniczone publikowanie jej wizerunku. {TRUE#Obecność i zakres zgody na wykorzystanie danych lub obrazu to różne sprawy.#Tak. W praktyce trzeba sprawdzić właściwe podstawy i uzgodniony zakres wykorzystania wizerunku.}
+
+::PN-TF-11 Wynik a wartość człowieka::Dwaj uczniowie uzyskali różne wyniki sprawdzianu. Niższy wynik oznacza niższą przyrodzoną godność człowieka. {FALSE#Sprawdzian ocenia określoną wiedzę lub umiejętność, a nie wartość osoby; por. PDPC art. 1.#Prawidłowo. Godność nie zależy od bieżącej sprawności ani od oceny szkolnej.}
+
+::PN-TF-12 Skuteczność jako jedyna zasada::Jeżeli kłamstwo pozwala szybciej zdobyć pieniądze na dobry cel, jego skuteczność wystarcza do uznania czynu za moralnie dobry według katolickiej etyki. {FALSE#Dobry cel nie usuwa oceny moralnej samego środka; por. KKK 2484–2486.#Dobrze. Wybór środków wymaga osobnej oceny moralnej, również gdy zamierzony cel jest dobry.}
+
+::PN-TF-13 Norma i zwyczaj::Grupa przez wiele lat stosowała konkretny sposób podziału zadań. Długa praktyka sama nie przesądza, że sposób ten jest moralnie sprawiedliwy. {TRUE#Trwałość zwyczaju nie zastępuje oceny jego racji i skutków dla ludzi.#Tak. W rozumowaniu praktycznym można badać również zwyczaje utrwalone przez długi czas.}
+
+::PN-TF-14 Prawa i odmienność::Uzależnienie dostępu do pomocy od pochodzenia osoby można uzasadnić wyłącznie tym, że większość członków grupy ma inne pochodzenie. {FALSE#Sama odmienność pochodzenia nie jest wystarczającą racją odmowy pomocy; por. PDPC art. 2.#Dobrze. Kryteria pomocy powinny mieć rzeczywiste uzasadnienie związane z potrzebami i celem działania.}
+
+::PN-TF-15 Argument ad personam::Pogląd może być oceniany na podstawie argumentów niezależnie od tego, czy osoba go wyrażająca jest popularna w grupie. {TRUE#Popularność mówcy nie rozstrzyga prawdziwości jego tez.#Tak. Należy oceniać racje i fakty, zachowując szacunek wobec człowieka.}
+
+::PN-TF-16 Odsetek i liczebność::Jedna grupa ma 5 poprawnych odpowiedzi na 10, a druga 20 na 40. Obie uzyskały taki sam odsetek odpowiedzi poprawnych. {TRUE#Oba ilorazy to 0,5, choć liczby poprawnych odpowiedzi są różne.#Dobrze. Rozróżniasz odsetek od liczby bezwzględnej; w raporcie warto podać także mianownik.}
+
+::PN-TF-17 Warunek wnioskowania::Jeżeli dwie osoby w podobnej sytuacji proponują różne rozwiązania organizacyjne zgodne z zasadami moralnymi, z samej różnicy propozycji nie wynika jeszcze, że jedna odrzuca dobro. {TRUE#Zastosowanie zasady może dopuszczać różne roztropne środki zależnie od faktów.#Tak. Ocena wymaga porównania racji i skutków, a nie samej zgodności szczegółowych wyborów.}
+
+::PN-TF-18 Dowód wiary::Wysoka ocena w quizie o antropologii chrześcijańskiej dowodzi bezpośrednio, że uczeń żyje według wszystkich poznanych zasad. {FALSE#Quiz ocenia odpowiedź na pytania, a nie całość postaw i czynów osoby.#Prawidłowo. Wiedza i realizacja zasad są powiązane, ale wymagają różnych sposobów oceny.}
+
+::PN-TF-19 Pytanie egzystencjalne::Osoba przeżywająca żałobę jest zobowiązana przyjąć każdą zaproponowaną przez rozmówcę interpretację przyczyn jej cierpienia. {FALSE#Towarzyszenie wymaga szacunku i nie uprawnia do narzucania niepotwierdzonych wyjaśnień.#Dobrze. Można dzielić się nadzieją, nie przypisując innemu człowiekowi obowiązku przyjęcia własnego wyjaśnienia zdarzeń.}
+
+::PN-TF-20 Wspólnota i jawne kryteria::Jeśli grupa rozdziela ograniczone środki według uzgodnionych sprawiedliwych kryteriów, powinna przewidzieć możliwość zgłoszenia błędu i jego rozpatrzenia. {TRUE#Odpowiedzialna organizacja potrzebuje sposobu poprawienia pomyłek i wysłuchania zainteresowanych.#Tak. Uczciwość procedury obejmuje możliwość korekty, a nie wyłącznie ogłoszenie początkowej decyzji.}
