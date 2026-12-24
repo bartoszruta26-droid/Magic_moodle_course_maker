@@ -212,7 +212,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 4.1. Stworzenie i godność człowieka
 - Plik: `04_01_stworzenie_i_godnosc_czlowieka.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (651 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](04_01_stworzenie_i_godnosc_czlowieka.md)
 
 #### 4.2. Przymierza starotestamentowe
 - Plik: `04_02_przymierza_starotestamentowe.md`
