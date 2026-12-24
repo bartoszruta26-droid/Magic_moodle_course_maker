@@ -5540,7 +5540,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 106.6. Studium przypadku
 - Plik: `106_06_studium_przypadku.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (868 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](106_06_studium_przypadku.md)
 
 #### 106.7. Informacja zwrotna
 - Plik: `106_07_informacja_zwrotna.md`
