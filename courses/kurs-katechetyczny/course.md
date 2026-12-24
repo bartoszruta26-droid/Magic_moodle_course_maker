@@ -4458,7 +4458,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 81.2. Małżeństwo patriarchów
 - Plik: `81_02_malzenstwo_patriarchow.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (678 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](81_02_malzenstwo_patriarchow.md)
 
 #### 81.3. Przymierze jako obraz wierności
 - Plik: `81_03_przymierze_jako_obraz_wiernosci.md`
