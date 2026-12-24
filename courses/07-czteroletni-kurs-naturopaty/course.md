@@ -127,6 +127,7 @@
 - **Moduł 44:** Kinezyterapia ogólnoustrojowa
   - [44.1. Kinezyterapia ogólnoustrojowa – materiał praktyczny](44_1_kinezyterapia_ogolnoustrojowa.md) (do recenzji)
 - **Moduł 45:** Medyczny trening personalny
+  - [45.1. Medyczny trening personalny – materiał praktyczny](45_1_medyczny_trening_personalny.md) (do recenzji)
 - **Moduł 46:** Medyczne systemy ćwiczeń psychofizycznych
 - **Moduł 47:** Fizykoterapia – elektroterapia
 - **Moduł 48:** Fizykoterapia – światłolecznictwo, magnetoterapia i sonoterapia
