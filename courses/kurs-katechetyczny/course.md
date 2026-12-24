@@ -383,8 +383,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (910 słów, 3 pracownie, 6 przypadków)
 
 #### 7.3. Prawo do życia i bezpieczeństwa
-- Plik: `07_03_prawo_do_zycia_i_bezpieczenstwa.md`
-- Status: do opracowania
+- Plik: [07_03_prawo_do_zycia_i_bezpieczenstwa.md](07_03_prawo_do_zycia_i_bezpieczenstwa.md)
+- Status: opracowanie praktyczne do recenzji (913 słów, 3 pracownie, 6 przypadków)
 
 #### 7.4. Prawo do ochrony zdrowia
 - Plik: `07_04_prawo_do_ochrony_zdrowia.md`
