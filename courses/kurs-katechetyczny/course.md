@@ -398,8 +398,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (921 słów, 3 pracownie, 6 przypadków)
 
 #### 7.6. Prawo do edukacji i rozwoju
-- Plik: `07_06_prawo_do_edukacji_i_rozwoju.md`
-- Status: do opracowania
+- Plik: [07_06_prawo_do_edukacji_i_rozwoju.md](07_06_prawo_do_edukacji_i_rozwoju.md)
+- Status: opracowanie praktyczne do recenzji (801 słów, 3 pracownie, 6 przypadków)
 
 #### 7.7. Prawo do założenia rodziny
 - Plik: `07_07_prawo_do_zalozenia_rodziny.md`
