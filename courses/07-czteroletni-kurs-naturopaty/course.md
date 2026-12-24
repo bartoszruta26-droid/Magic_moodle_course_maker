@@ -176,6 +176,7 @@
 - **Moduł 67:** Podstawy psychoterapii i pomocy psychologicznej
   - [67.1. Podstawy psychoterapii i pomocy psychologicznej – materiał praktyczny](67_1_podstawy_psychoterapii_i_pomocy_psychologicznej.md) (do recenzji)
 - **Moduł 68:** Medycyna psychosomatyczna i psychofizjologia
+  - [68.1. Medycyna psychosomatyczna i psychofizjologia – materiał praktyczny](68_1_medycyna_psychosomatyczna_i_psychofizjologia.md) (do recenzji)
 - **Moduł 69:** Relaksacja, medytacja i terapia oddechowa
 - **Moduł 70:** Biofeedback i neurofeedback
 - **Moduł 71:** Terapia zajęciowa – MED.13
