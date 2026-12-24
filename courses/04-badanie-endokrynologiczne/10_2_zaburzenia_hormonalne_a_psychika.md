@@ -1,0 +1,90 @@
+# 10.2. Zaburzenia hormonalne a psychika
+
+> Opracowanie dydaktyczne do recenzji klinicznej. Wszystkie przypadki i dane są fikcyjne. Materiał nie stanowi narzędzia do samodzielnej diagnozy psychiatrycznej lub endokrynologicznej i nie zastępuje konsultacji. Nie wykonuje się oznaczeń, prób dynamicznych ani zmian leczenia podczas warsztatu.
+
+## 1. Cel i wprowadzenie
+
+Objawy psychiczne i somatyczne mogą współwystępować w chorobach endokrynologicznych. Zmiana nastroju, lęk, trudności z koncentracją, zaburzenie snu i zmęczenie nie wskazują jednak jednoznacznie na zaburzenie jednego hormonu. Problem kliniczny wymaga uwzględnienia chorób somatycznych, zdrowia psychicznego, leków, sytuacji społecznej, snu i zmienności objawów w czasie. Przypisanie każdej trudności emocjonalnej hormonom jest równie niebezpieczne jak lekceważenie możliwej choroby somatycznej u osoby z rozpoznaniem psychiatrycznym.
+
+Uczestnik zajęć nauczy się zebrać podstawowe dane opisowe, odróżniać objawy od rozpoznań, analizować zgodność czasową zdarzeń bez przypisywania im automatycznie związku przyczynowego, rozpoznawać pilne potrzeby i przekazywać informację właściwemu specjaliście. Wykona ćwiczenia na syntetycznym dzienniku funkcjonowania. Zaliczenie nie potwierdza kompetencji do rozpoznawania chorób ani prowadzenia terapii.
+
+## 2. Mapa problemów i ograniczeń
+
+| Obszar | Możliwe trudności w obrazie klinicznym | Dane potrzebne do konsultacji |
+| --- | --- | --- |
+| Niedoczynność tarczycy | Spowolnienie, zmęczenie, obniżony nastrój | Przebieg, objawy somatyczne, wyniki i jednostki, leki |
+| Nadczynność / tyreotoksykoza | Niepokój, pobudzenie, bezsenność, kołatania serca | Oś czasu, stan ogólny, ocena tarczycy i układu krążenia |
+| Zespół Cushinga | Zmiany nastroju, funkcji poznawczych i snu | Kontekst kliniczny, ekspozycja na glikokortykosteroidy |
+| Niewydolność nadnerczy | Zmęczenie, osłabienie, pogorszenie funkcji | Rozpoznanie, leczenie, pogorszenie somatyczne i ryzyko stanów nagłych |
+| PCOS | Objawy depresyjne lub lękowe, obciążenie związane z obrazem ciała | Preferencje osoby, kontekst społeczny, zdrowie somatyczne i psychiczne |
+| Hipogonadyzm | Zmiana energii, libido, samopoczucia | Wywiad, choroby współistniejące, właściwe oznaczenia zlecone przez lekarza |
+| Choroby przysadki | Trudności poznawcze, zmęczenie, objawy niedoborów wielu osi | Historia choroby, leki, wyniki, ew. zaburzenie widzenia |
+
+Tabela wskazuje obszary współwystępowania, nie swoiste kryteria rozpoznania. NICE zaleca rozważenie badania czynności tarczycy przy depresji lub niewyjaśnionym lęku, jednocześnie ostrzegając przed interpretacją pojedynczego objawu jako dowodu choroby tarczycy [1]. Zaburzenia hormonalne i niezależna choroba psychiczna mogą istnieć jednocześnie. Uzyskanie prawidłowego wyniku hormonalnego nie unieważnia problemów psychicznych ani automatycznie nie wyjaśnia ich przyczyny.
+
+W PCOS zalecenia międzynarodowe uwzględniają przesiewową ocenę objawów depresyjnych i lękowych odpowiednio do wieku i sytuacji klinicznej oraz dalsze postępowanie po dodatnim przesiewie [2]. Nie należy szacować ryzyka konkretnej osoby na podstawie wyglądu, masy ciała czy płodności. W hipogonadyzmie u mężczyzn rozpoznanie według Endocrine Society wymaga zgodności objawów z powtarzalnie niskimi, prawidłowo oznaczonymi stężeniami testosteronu [3]. Obniżony nastrój sam w sobie nie stanowi wskazania do podawania hormonów.
+
+## 3. Pracownia A. Oś czasu i rozmowa
+
+Fikcyjny opis: osoba dorosła od sześciu tygodni odczuwa niepokój, trudniej zasypia i zgłasza kołatania serca. W tym okresie zmieniła grafik pracy. W dokumentacji znajduje się jeden wynik TSH bez daty pobrania, a lista leków jest niekompletna. Nie wiadomo, czy objawy rozpoczęły się przed zmianą pracy.
+
+Uczestnik sporządza trzy kolumny: fakty, hipotezy i braki. Pytania opisowe powinny dotyczyć początku objawów, zmian w funkcjonowaniu, wypoczynku, objawów somatycznych, istotnej historii leczenia i suplementów. Nie przeprowadzaj rzeczywistego kwestionariusza psychiatrycznego ani nie żądaj ujawnienia prywatnych przeżyć. Zwróć uwagę na możliwość interferencji w oznaczeniach tarczycy i na konieczność odczytania rzeczywistej wartości, jednostki oraz zakresu.
+
+Przykładowy komunikat: „W fikcyjnej dokumentacji występują nowe objawy lękowe, kołatanie serca i niekompletna historia badań. Przyczyna nie została ustalona. Potrzebna jest ocena kliniczna obejmująca przyczyny somatyczne i psychiczne”. Nie przedstawiaj lęku jako dowodu nadczynności tarczycy.
+
+## 4. Pracownia B. Dziennik funkcjonowania i ograniczenia danych
+
+Fikcyjna osoba prowadzi czterodniową obserwację snu i sprawności w zwykłych czynnościach. Skala sprawności od 0 do 4 została przyjęta wyłącznie na potrzeby ćwiczenia; 0 oznacza bardzo duże utrudnienie, 4 brak odczuwanych utrudnień. Nie jest walidowanym narzędziem klinicznym.
+
+| Dzień | Czas snu (h) | Sprawność (0–4) | Uwagi |
+| --- | ---: | ---: | --- |
+| 1 | 5 | 1 | Zmiana nocna |
+| 2 | 6 | 2 | Obciążenie pracą |
+| 3 | 8 | 3 | Dzień wolny |
+| 4 | 7 | 3 | Dzień wolny |
+
+Średni czas snu: (5 + 6 + 8 + 7) ÷ 4 = 6,5 h. W dniach pracy średnia wynosi 5,5 h, w dwóch dniach wolnych 7,5 h; różnica wynosi 2 h. Nie jest to dowód, że którakolwiek choroba lub poprawa funkcjonowania wynika z zaburzenia konkretnego hormonu. Cztery obserwacje z równoczesną zmianą obciążenia nie pozwalają ustalić przyczynowości. Zapisz trzy ograniczenia i zaproponuj, jakie informacje byłyby użyteczne dla specjalisty, uwzględniając preferencje osoby i obciążenie monitorowaniem.
+
+## 5. Pracownia C. Wielospecjalistyczna ocena i bezpieczeństwo
+
+Fikcyjna osoba z PCOS zgłasza obniżenie nastroju i obawę przed wizytą z powodu wcześniejszych komentarzy o masie ciała. Prowadzący przygotowuje dwa neutralne pytania o funkcjonowanie i potrzebę wsparcia. Nie nakazuje odchudzania jako warunku uzyskania opieki psychologicznej i nie sprowadza trudności osoby do jej wyglądu. Wskazuje możliwość konsultacji z endokrynologiem/ginekologiem oraz specjalistą zdrowia psychicznego. Jeżeli człowiek zgłasza bezpośredni zamiar samouszkodzenia, priorytetem jest pilna pomoc, niezależnie od podejrzewanej przyczyny hormonalnej.
+
+Drugi wariant: osoba z rozpoznaną niewydolnością nadnerczy wykazuje nagłe pogorszenie ogólne, wymioty i znaczne osłabienie. Nie kwalifikuj tego jako „reakcji na stres” ani nie odkładaj pomocy do czasu ustalenia pełnej etiologii. Endocrine Society podkreśla konieczność pilnego postępowania medycznego w przełomie nadnerczowym [4]. Poza placówką przy bezpośrednim zagrożeniu życia wzywa się pomoc ratunkową. Zadanie jest symulacją komunikacji, bez dawkowania czy podawania leków.
+
+Diagram przedstawia kolejność organizowania wsparcia, nie algorytm rozpoznania.
+
+```mermaid
+flowchart TD
+ A[Objawy i funkcjonowanie] --> B{Bezpośrednie zagrożenie?}
+ B -->|Tak| C[Pilna profesjonalna pomoc]
+ B -->|Nie| D[Kontekst somatyczny i psychiczny]
+ D --> E[Braki informacji i możliwe współwystępowanie]
+ E --> F[Konsultacja właściwych specjalistów]
+ F --> G[Uzgodniony przegląd sytuacji]
+```
+
+## 6. Sześć sytuacji kontrolnych
+
+| Sytuacja | Klucz |
+| --- | --- |
+| Pojedynczy wynik TSH i obniżony nastrój | Nie przypisuj przyczyny; zbadaj kompletność danych, skieruj do lekarza. |
+| Znane PCOS i lęk przed oceną wyglądu | Rozmawiaj bez stygmatyzacji; wspieraj dostęp do oceny zdrowia psychicznego. |
+| Długotrwała ekspozycja na glikokortykosteroidy i zmiana nastroju | Odnotuj czas i leki; nie rozpoznawaj zespołu Cushinga i nie odstawiaj leczenia. |
+| Niski pojedynczy wynik testosteronu i zmęczenie | Brak podstaw do decyzji terapeutycznej; potrzebna właściwa ocena. |
+| Choroba przysadki z nowym nagłym pogorszeniem widzenia lub silnym bólem głowy | Pilna ocena medyczna; nie przypisuj objawu stresowi. |
+| Uporczywe trudności mimo stabilnych wyników hormonalnych | Uwzględnij niezależne przyczyny i zdrowie psychiczne, nie bagatelizuj objawów. |
+
+## 7. Zaliczenie
+
+Pięć kryteriów po 0–4 punkty: odróżnienie objawów i rozpoznań; poprawność obliczeń; uwzględnienie kontekstu somatycznego i psychicznego; rozpoznanie priorytetów bezpieczeństwa; empatyczna komunikacja i granice roli. Próg 16/20, po poprawieniu błędów alarmowych. Zapisuj wyłącznie dane fikcyjne; nie przekazuj osobistych informacji uczestników grupie.
+
+## Bibliografia
+
+1. NICE. *Thyroid disease: assessment and management*, NG145. [Zalecenia](https://www.nice.org.uk/guidance/ng145/chapter/recommendations).
+2. International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome 2023. Monash University. [Algorytm oceny zdrowia psychicznego](https://www.monash.edu/__data/assets/pdf_file/0003/3379521/Evidence-Based-Guidelines-2023.pdf#page=237).
+3. Endocrine Society. *Testosterone Therapy for Hypogonadism*. 2018. [Wytyczna](https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy).
+4. Endocrine Society. *Primary Adrenal Insufficiency*. 2016. [Wytyczna](https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency).
+5. Endocrine Society. *Cushing’s Syndrome and Cushing Disease*. [Informacja kliniczna](https://www.endocrine.org/patient-engagement/endocrine-library/cushings-syndrome-and-cushing-disease).
+6. Endocrine Society. *Hypopituitarism*. [Informacja kliniczna](https://www.endocrine.org/patient-engagement/endocrine-library/hypopituitarism).
+
+Źródła sprawdzono 24.12.2026. Niezależna recenzja endokrynologiczna i psychiatryczna oraz import Moodle pozostają do wykonania.
