@@ -121,6 +121,7 @@
 - **Moduł 41:** Terapia manualna i techniki pracy z tkankami miękkimi
   - [41.1. Terapia manualna i techniki pracy z tkankami miękkimi – kwalifikacja, komunikacja i ocena efektu](41_1_terapia_manualna_i_techniki_pracy_z_tkankami_miekkimi.md) — opracowanie praktyczne do recenzji.
 - **Moduł 42:** Kinezyterapia – ćwiczenia miejscowe proste
+  - [42.1. Kinezyterapia – ćwiczenia miejscowe proste: rozumienie celu, dokumentacja i bezpieczeństwo](42_1_kinezyterapia_cwiczenia_miejscowe_proste.md) — opracowanie praktyczne do recenzji.
 - **Moduł 43:** Kinezyterapia – ćwiczenia miejscowe złożone
 - **Moduł 44:** Kinezyterapia ogólnoustrojowa
 - **Moduł 45:** Medyczny trening personalny
