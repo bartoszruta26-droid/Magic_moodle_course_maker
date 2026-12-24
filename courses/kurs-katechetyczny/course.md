@@ -112,7 +112,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.11. Pisma Ojców i Doktorów Kościoła
 - Plik: `02_11_pisma_ojcow_i_doktorow_kosciola.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, dziewięć źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](02_11_pisma_ojcow_i_doktorow_kosciola.md).
 
 #### 2.12. Objawienia prywatne, doświadczenia mistyczne i zasady ich rozeznawania
 - Plik: `02_12_objawienia_prywatne_doswiadczenia_mistyczne_i_zasady_ich_rozeznawania.md`
