@@ -4512,7 +4512,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 81.6. Nauczanie Chrystusa o małżeństwie
 - Plik: `81_06_nauczanie_chrystusa_o_malzenstwie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (609 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](81_06_nauczanie_chrystusa_o_malzenstwie.md)
 
 #### 81.7. Małżeństwo w listach apostolskich
 - Plik: `81_07_malzenstwo_w_listach_apostolskich.md`
