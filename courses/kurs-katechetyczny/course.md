@@ -5654,7 +5654,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 107.4. Teksty eucharystyczne
 - Plik: `107_04_teksty_eucharystyczne.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (638 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](107_04_teksty_eucharystyczne.md)
 
 #### 107.5. Teksty o pojednaniu
 - Plik: `107_05_teksty_o_pojednaniu.md`
