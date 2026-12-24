@@ -2534,7 +2534,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.2. Obrzędy wstępne
 - Plik: `46_02_obrzedy_wstepne.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (876 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](46_02_obrzedy_wstepne.md)
 
 #### 46.3. Akt pokuty
 - Plik: `46_03_akt_pokuty.md`
