@@ -2426,7 +2426,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 43.12. Powołanie, formacja duchowa i kryteria dopuszczenia do posługi akolity
 - Plik: `43_12_powolanie_formacja_duchowa_i_kryteria_dopuszczenia_do_poslugi_akolity.md`
-- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+- Status: opracowanie praktyczne (733 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: ministranta księgi – akolity. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](43_12_powolanie_formacja_duchowa_i_kryteria_dopuszczenia_do_poslugi_akolity.md)
 
 
 #### 43.13. Mszał, lekcjonarz i księgi liturgiczne – przygotowanie i obsługa
