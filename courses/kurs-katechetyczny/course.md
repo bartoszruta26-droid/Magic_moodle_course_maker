@@ -2035,7 +2035,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 36.11. Bierzmowanie a odpowiedzialność moralna
 - Plik: `36_11_bierzmowanie_a_odpowiedzialnosc_moralna.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (735 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](36_11_bierzmowanie_a_odpowiedzialnosc_moralna.md)
 
 #### 36.12. Bierzmowanie a dojrzałość chrześcijańska
 - Plik: `36_12_bierzmowanie_a_dojrzalosc_chrzescijanska.md`
