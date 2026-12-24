@@ -1,0 +1,58 @@
+<!--
+Typ modułu: Choice
+Sekcja 02: Św. Tomasz z Akwinu – synteza wiary i rozumu
+Materiał treściowy: pytanie, opcje i omówienie do konfiguracji aktywności.
+Nie jest to plik konfiguracji Moodle.
+-->
+
+# Które pytanie zadasz jako pierwsze?
+
+## Cel i instrukcja dla uczestnika
+
+Po pracy ze [stroną główną sekcji](../page-01-synteza-wiary-i-rozumu.md) wybierz pierwsze pytanie, którym rozpoczniesz analizę fikcyjnego sporu. Głosowanie ma ujawnić, na jaki element argumentu zwracasz uwagę, nie badać Twoich przekonań religijnych. Nie istnieje obowiązek deklarowania wiary ani niewiary. Możesz wskazać pytanie, które uważasz za najbardziej użyteczne, nawet jeśli sam nie zajmujesz stanowiska w sporze.
+
+**Sytuacja:** w klubie dyskusyjnym jedna z osób mówi: „Jeżeli nauka opisze powstawanie Wszechświata, nie będzie potrzebne żadne pytanie o jego zależność od Stwórcy”. Druga odpowiada: „Skoro wierzymy w stworzenie, nie powinniśmy przyjmować żadnych wyjaśnień naukowych dotyczących powstawania Wszechświata”. Obie strony używają słowa „wyjaśnienie”, ale nie precyzują jego znaczenia.
+
+**Pytanie do głosowania:** Które pytanie zadałbyś jako pierwsze, by rozjaśnić przedmiot sporu, zgodnie z metodą odróżniania kompetencji wiary i rozumu?
+
+- A. Co każda strona rozumie przez „wyjaśnienie” i jaki rodzaj zależności ma na myśli?
+- B. Jakie źródła i dowody wspierają twierdzenia obu stron?
+- C. Czy z przesłanek każdej strony wynika naprawdę jej końcowy wniosek?
+- D. Czy możemy wskazać przykład, w którym wyjaśnienie filozoficzne i przyrodnicze rozpatrują różne aspekty jednego zjawiska?
+- E. Nie potrafię jeszcze wybrać pytania; potrzebuję doprecyzowania pojęć.
+
+Wybierz jedną odpowiedź. Na osobnej kartce zapisz, czego spodziewasz się dowiedzieć po jej zadaniu. Nie wpisuj danych osobowych, informacji o własnym życiu duchowym ani deklaracji dotyczących innych uczestników. Wybór możesz uzasadnić przez jedno zdanie dotyczące wyłącznie przedstawionego argumentu.
+
+## Omówienie dla prowadzącego (po głosowaniu)
+
+Każda z odpowiedzi A–D identyfikuje sensowną czynność analityczną. A jest szczególnie użyteczna na początku, ponieważ dwuznaczność języka może uniemożliwić interpretację dowodów i ocenę wniosku. Nie ustanawiaj jej jednak jedyną „poprawną” odpowiedzią w głosowaniu; porównaj uzasadnienia i pomóż odróżnić kolejność czynności od prawdziwości przekonań.
+
+| Wybór | Dalsze pytanie pomocnicze | Ryzyko wymagające korekty |
+|---|---|---|
+| A | Czy chodzi o mechanizm fizyczny, historię czasową czy zależność metafizyczną? | Przyjęcie, że jedno słowo oznacza u obu rozmówców to samo |
+| B | Czy źródło należy do właściwej dziedziny i rzeczywiście dotyczy tego twierdzenia? | Ocenianie argumentu tylko według autorytetu autora |
+| C | Jaką dodatkową przesłankę trzeba dopowiedzieć, żeby wniosek był poprawny? | Mylenie prawdziwości przesłanek z ważnością wnioskowania |
+| D | Czy analogia pokazuje różnicę aspektów, czy przemyca wniosek o istnieniu Boga? | Uznawanie analogii za dowód rozstrzygający każdy spór |
+| E | Który termin wymaga wyjaśnienia? | Traktowanie niepewności jako porażki zamiast początku uczenia |
+
+Po głosowaniu rozdaj fikcyjnym grupom dwie kartki: „wyjaśnienie mechanizmu” i „pytanie o podstawę istnienia”. Poproś o ułożenie po jednym zdaniu, które rzeczywiście należy do każdej z kategorii. Następnie uczniowie wskazują, kiedy zdanie przekracza granicę swojej metody. Nie wnioskuj z samego faktu rozróżnienia pytań, że dowolne twierdzenia naukowe i teologiczne są zgodne. Potrzebna jest analiza ich rzeczywistej treści.
+
+W *Summa theologiae* I, q. 1, a. 1 i 8 Tomasz rozróżnia zasady nauki świętej oraz rolę argumentacji [1]. Jan Paweł II w *Fides et ratio* nr 43–44 podkreśla znaczenie dokonanej przez Tomasza syntezy wiary i rozumu [2]. Przedstawione ćwiczenie stanowi autorskie zastosowanie dydaktyczne, nie dosłowne odtworzenie argumentu Akwinaty.
+
+### Przykładowe dane do omówienia
+
+W fikcyjnej grupie odpowiada 20 osób: A – 9, B – 4, C – 3, D – 2, E – 2. Odsetki to 45%, 20%, 15%, 10%, 10%. Najczęstszy wybór nie dowodzi słuszności tezy filozoficznej. Rozkład odpowiedzi może pomóc prowadzącemu zaplanować kolejny warsztat; 2 osoby wybierające E mogą potrzebować wyjaśnienia terminów, ale nie należy na tej podstawie wnioskować o ich przekonaniach czy zdolnościach.
+
+**Ocena formacyjna:** uczestnik uzasadnia pierwszy krok, poprawnie odróżnia rodzaj pytania i wskazuje granicę wniosku. Nie oceniaj wybranej litery jako wyznania wiary. Głosowanie jest ćwiczeniem, nie egzaminem punktowanym.
+
+## Uwagi wdrożeniowe
+
+Treść jest przygotowana jako jedna aktywność Choice z pięcioma opcjami. Przy rzeczywistej konfiguracji nie publikować nazw osób przy odpowiedziach, nie obiecywać pełnej anonimowości wobec prowadzących; sposób dostępu do wyników zależy od ustawień i ról Moodle [3]. Omówienie udostępnić po oddaniu odpowiedzi. Test importu i konfiguracja nie zostały wykonane.
+
+## Źródła
+
+1. Tomasz z Akwinu. *Summa theologiae*, I, q. 1, a. 1, 8. [Tekst źródłowy w przekładzie angielskim](https://www.newadvent.org/summa/1001.htm).
+2. Jan Paweł II. Encyklika *Fides et ratio*, 1998, nr 43–44. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
+3. MoodleDocs. Choice activity, dokumentacja 5.0.3. [Opis aktywności](https://docs.moodle.org/503/en/mod/choice/view).
+
+Status: treść do recenzji i wdrożenia; bez deklaracji istniejącej konfiguracji ani importu Moodle.
