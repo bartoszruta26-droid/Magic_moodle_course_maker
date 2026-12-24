@@ -201,6 +201,7 @@
 - **Moduł 102:** Technologie cyfrowe i sztuczna inteligencja w naturopatii
   - [102.1. Technologie cyfrowe i sztuczna inteligencja w naturopatii – weryfikacja treści, danych i bezpieczeństwa](102_1_technologie_cyfrowe_i_sztuczna_inteligencja_w_naturopatii.md) – opracowanie praktyczne do recenzji.
 - **Moduł 103:** Aparatura medyczna i organizacja pracowni terapeutycznych
+  - [103.1. Aparatura medyczna i organizacja pracowni terapeutycznych – ewidencja, bezpieczeństwo i audyt](103_1_aparatura_medyczna_i_organizacja_pracowni_terapeutycznych.md) – opracowanie praktyczne do recenzji.
 - **Moduł 104:** Metodologia badań naukowych i medycyna oparta na dowodach
 - **Moduł 105:** Prawo medyczne i organizacja ochrony zdrowia
 - **Moduł 106:** Organizacja gabinetu naturopaty i działalności społecznie użytecznej
