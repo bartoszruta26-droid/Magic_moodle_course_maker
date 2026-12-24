@@ -2542,7 +2542,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.3. Akt pokuty
 - Plik: `46_03_akt_pokuty.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (738 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](46_03_akt_pokuty.md)
 
 #### 46.4. Hymn Gloria
 - Plik: `46_04_hymn_gloria.md`
