@@ -48,6 +48,7 @@
 - **Moduł 9:** Biochemia medyczna
   - [9.1. Biochemia medyczna – zastosowanie praktyczne](9_1_biochemia_medyczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 10:** Biofizyka i bioelektryczność organizmu
+  - [10.1. Biofizyka i bioelektryczność organizmu – pomiary, jednostki i interpretacja](10_1_biofizyka_i_bioelektrycznosc_organizmu.md) – opracowanie praktyczne do recenzji.
 - **Moduł 11:** Mikrobiologia medyczna i parazytologia
 - **Moduł 12:** Immunologia i alergologia
 
