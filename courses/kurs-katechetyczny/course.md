@@ -1983,7 +1983,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 36.3. Charakter sakramentalny
 - Plik: `36_03_charakter_sakramentalny.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (916 słów, 3 pracownie, 6 przypadków i Mermaid). Recenzja i Moodle otwarte. [Materiał](36_03_charakter_sakramentalny.md).
 
 #### 36.4. Więź z Kościołem i jego misją
 - Plik: `36_04_wiez_z_kosciolem_i_jego_misja.md`
