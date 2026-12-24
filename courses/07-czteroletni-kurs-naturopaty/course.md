@@ -154,6 +154,7 @@
 - **Moduł 78:** Pozostałe tradycyjne systemy medyczne świata
   - [78.1. Pozostałe tradycyjne systemy medyczne świata – warsztat porównawczy, szacunek kulturowy i bezpieczeństwo](78_1_pozostale_tradycyjne_systemy_medyczne_swiata.md) – opracowanie praktyczne do recenzji.
 - **Moduł 79:** Pozostałe metody medycyny komplementarnej
+  - [79.1. Pozostałe metody medycyny komplementarnej – krytyczna ocena, rozmowa i bezpieczeństwo](79_1_pozostale_metody_medycyny_komplementarnej.md) – opracowanie praktyczne do recenzji.
 
 ### Rok IV · Semestr VII
 
