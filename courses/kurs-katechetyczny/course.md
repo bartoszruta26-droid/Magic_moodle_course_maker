@@ -352,8 +352,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji
 
 #### 6.9. Dobro wspólne i granice kompetencji wspólnot
-- Plik: `06_09_dobro_wspolne_i_granice_kompetencji_wspolnot.md`
-- Status: do opracowania
+- Plik: [06_09_dobro_wspolne_i_granice_kompetencji_wspolnot.md](06_09_dobro_wspolne_i_granice_kompetencji_wspolnot.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 6.10. Prawa i obowiązki jako elementy wzajemnej odpowiedzialności
 - Plik: `06_10_prawa_i_obowiazki_jako_elementy_wzajemnej_odpowiedzialnosci.md`
