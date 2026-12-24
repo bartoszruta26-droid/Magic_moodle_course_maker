@@ -4708,7 +4708,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 88.3. Oszczędzanie
 - Plik: `88_03_oszczedzanie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (1051 słów, 3 pracownie, 6 przypadków, obliczenia i Mermaid); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte. [Materiał](88_03_oszczedzanie.md).
 
 #### 88.4. Zadłużenie
 - Plik: `88_04_zadluzenie.md`
