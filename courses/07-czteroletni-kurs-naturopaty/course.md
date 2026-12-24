@@ -267,6 +267,7 @@
 - **Moduł 113:** Specjalizacja – naturopatia higieniczna
   - [113.1. Specjalizacja – naturopatia higieniczna: bezpieczne nawyki i audyt środowiska domowego](113_1_specjalizacja_naturopatia_higieniczna.md) — opracowanie praktyczne do recenzji.
 - **Moduł 114:** Specjalizacja – naturopatia profilaktyczna
+  - [114.1. Specjalizacja – naturopatia profilaktyczna – materiał praktyczny](114_1_specjalizacja_naturopatia_profilaktyczna.md) (do recenzji)
 - **Moduł 115:** Specjalizacja – naturopatia diagnostyczno-funkcjonalna
 - **Moduł 116:** Specjalizacja – naturopatia manualna i ruchowa
 - **Moduł 117:** Specjalizacja – naturopatia zielarsko-dietetyczna
