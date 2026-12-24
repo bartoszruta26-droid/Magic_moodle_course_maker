@@ -136,7 +136,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 3.1. Istnienie Boga i drogi poznania Boga
 - Plik: `03_01_istnienie_boga_i_drogi_poznania_boga.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, cztery źródła i Mermaid. Recenzja i Moodle otwarte. [Materiał](03_01_istnienie_boga_i_drogi_poznania_boga.md).
 
 #### 3.2. Bóg jako źródło bytu, dobra, prawdy i miłości
 - Plik: `03_02_bog_jako_zrodlo_bytu_dobra_prawdy_i_milosci.md`
