@@ -128,7 +128,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 2.15. Zasady rozróżniania dogmatu, doktryny, normy prawnej, zwyczaju i interpretacji autorskiej
 - Plik: `02_15_zasady_rozrozniania_dogmatu_doktryny_normy_prawnej_zwyczaju_i_interpretacji_autorskiej.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, pięć źródeł i Mermaid. Recenzja i Moodle otwarte. [Materiał](02_15_zasady_rozrozniania_dogmatu_doktryny_normy_prawnej_zwyczaju_i_interpretacji_autorskiej.md).
 
 ### Rozdział 3. Nauka o Bogu i Trójcy Świętej
 - Plik: `03_00_nauka_o_bogu_i_trojcy_swietej.md`
