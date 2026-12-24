@@ -388,8 +388,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (913 słów, 3 pracownie, 6 przypadków)
 
 #### 7.4. Prawo do ochrony zdrowia
-- Plik: `07_04_prawo_do_ochrony_zdrowia.md`
-- Status: do opracowania
+- Plik: [07_04_prawo_do_ochrony_zdrowia.md](07_04_prawo_do_ochrony_zdrowia.md)
+- Status: opracowanie praktyczne do recenzji (827 słów, 3 pracownie, 6 przypadków)
 
 #### 7.5. Wolność sumienia i religii
 - Plik: `07_05_wolnosc_sumienia_i_religii.md`
