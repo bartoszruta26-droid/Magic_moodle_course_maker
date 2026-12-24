@@ -2062,7 +2062,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 37.2. Dar rozumu — zgłębianie prawd wiary
 - Plik: `37_02_dar_rozumu_zglebianie_prawd_wiary.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (601 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](37_02_dar_rozumu_zglebianie_prawd_wiary.md)
 
 #### 37.3. Dar rady — podejmowanie odpowiedzialnych decyzji
 - Plik: `37_03_dar_rady_podejmowanie_odpowiedzialnych_decyzji.md`
