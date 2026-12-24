@@ -29,7 +29,7 @@ Po ukończeniu tej sekcji uczestnik będzie potrafił:
 | Etykieta powitalna | label | 1 min | Powitanie i informacje organizacyjne |
 | Czym jest Prawda? | page | 20 min | Definicja klasyczna i wymiar osobowy prawdy |
 | Prawo Naturalne | page | 25 min | Zasady prawa naturalnego i ich zastosowanie |
-| Źródła i materiały | url | 10 min | Linki do dokumentów Kościoła |
+| [Źródła i materiały](url-01-zrodla.md) | przewodnik źródłowy (plan: url) | 10 min; pracownia 40–60 min | Zweryfikowane odsyłacze, 6 przypadków i karta lektury; konfiguracja URL Moodle do sprawdzenia |
 | [Dokument PDF](file-01-dokument.pdf) | file | 15 min lektury + ćwiczenia | Arkusz analizy twierdzeń, 6 stacji i klucz; [wersja tekstowa](file-01-dokument.md) |
 | Folder z materiałami | folder | 30 min | [Prawo naturalne w praktyce](folder-01-materialy/material-01.pdf) ([tekst](folder-01-materialy/material-01.md)); [Sumienie i odpowiedzialny wybór](folder-01-materialy/material-02.pdf) ([tekst](folder-01-materialy/material-02.md)) |
 | Quiz sprawdzający | quiz | 20 min | Test wiedzy z sekcji |
