@@ -1,0 +1,195 @@
+# Autorskie hasła wprowadzające: Prawda i Natura, sekcja 01.
+# Zgodnie z docs/02-CONTENT-FORMATS.md, sekcja 10 (glossary_entries/concept).
+# Źródła zweryfikowane 24.12.2026:
+# ST I, q. 16: https://www.newadvent.org/summa/1016.htm
+# ST I–II, q. 91: https://www.newadvent.org/summa/2091.htm
+# ST I–II, q. 93: https://www.newadvent.org/summa/2093.htm
+# ST I–II, q. 97: https://www.newadvent.org/summa/2097.htm
+# KKK 1951–1952: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/the_moral_law.index.html
+# ST I–II, q. 94: https://www.newadvent.org/summa/2094.htm
+# KKK 2465–2470: https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.index.html
+# KKK 2475–2487: https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html
+# KKK 2488–2489: https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html
+# Fides et ratio: https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+# Opracowanie do recenzji; nie potwierdzono importu ani konfiguracji aktywności.
+glossary_entries:
+  - concept: "Prawda"
+    definition: "W klasycznym ujęciu prawdziwość sądu polega na jego zgodności z rzeczywistością, a nie na sile przekonania mówiącego. W chrześcijaństwie prawda ma również wymiar osobowy, związany z Chrystusem. Przykład: dwie osoby opisują termin spotkania odmiennie; aktualne ogłoszenie pozwala ocenić ich twierdzenia. Nie oznacza to, że na wszystkie pytania odpowiedź jest równie łatwo dostępna. Źródło: ST I, q. 16, a. 1–2; KKK 2465–2467."
+    definition_format: "html"
+    categories:
+      - "Filozofia"
+    aliases:
+      - "Veritas"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Adekwacja"
+    definition: "Zgodność poznania z jego przedmiotem, w klasycznej teorii prawdy. Przykład: zdanie o liczbie uczestników porównuje się z rzetelnym rejestrem z tego samego dnia. Nie wystarcza zgodność z oczekiwaniem organizatora. Należy ustalić także, czy rejestr obejmuje wszystkich uczestników, a nie tylko obecnych. Źródło: ST I, q. 16, a. 1–2."
+    definition_format: "html"
+    categories:
+      - "Filozofia"
+    aliases:
+      - "Adaequatio"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Prawda obiektywna"
+    definition: "W odniesieniu do twierdzenia o rzeczywistości jego prawdziwość nie zależy wyłącznie od czyjejś opinii. Przykład: godzina rozpoczęcia zajęć może być sprawdzona, nawet kiedy uczestnicy pamiętają ją różnie. Nie należy mylić możliwości obiektywnej oceny z posiadaniem pełnej, niewątpliwej wiedzy. Źródło: ST I, q. 16; Fides et ratio 25–27."
+    definition_format: "html"
+    categories:
+      - "Filozofia"
+    aliases:
+      - "Obiektywność"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Fakt"
+    definition: "Coś, co rzeczywiście zachodzi lub zaszło. Dydaktycznie rozróżniamy fakt i opis faktu. Przykład: spotkanie się odbyło; protokół może je dokumentować rzetelnie lub nierzetelnie. Nawet wielokrotnie powtórzony opis wymaga weryfikacji odpowiednim sposobem. Źródło: Autorskie objaśnienie epistemologiczne, por. ST I, q. 16."
+    definition_format: "html"
+    categories:
+      - "Filozofia"
+    aliases:
+      - "Stan rzeczy"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Twierdzenie"
+    definition: "W sensie warsztatowym wypowiedź, która coś stwierdza i którą można rozpatrywać pod kątem prawdziwości oraz uzasadnienia. Przykład: 'wszystkie zadania wykonano' jest twierdzeniem sprawdzalnym w rejestrze zadań. Pytanie o trudności i polecenie otwarcia książki nie mają tej samej funkcji. Źródło: Autorskie objaśnienie, por. ST I, q. 16, a. 2."
+    definition_format: "html"
+    categories:
+      - "Filozofia"
+    aliases:
+      - "Sąd"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Przekonanie"
+    definition: "Uznanie pewnej treści za prawdziwą. Stopień pewności nie stanowi samodzielnego dowodu prawdziwości. Przykład: ktoś jest szczerze przekonany, że tekst pochodzi od Tomasza z Akwinu, lecz po sprawdzeniu odkrywa, że to współczesna parafraza. Można poprawić przekonanie bez oskarżania osoby o kłamstwo. Źródło: Autorskie objaśnienie, por. Fides et ratio 25–32."
+    definition_format: "html"
+    categories:
+      - "Filozofia"
+    aliases:
+      - "Przeświadczenie"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Doświadczenie subiektywne"
+    definition: "To, co osoba odczuwa lub przeżywa z własnej perspektywy. Nie należy negować przeżycia, ale też nie jest ono automatycznym dowodem na przypisywaną mu przyczynę. Przykład: uczestnik czuje się pominięty; jego uczucie zasługuje na wysłuchanie, a okoliczności wykluczenia trzeba odrębnie sprawdzić. Źródło: Autorskie objaśnienie dydaktyczne."
+    definition_format: "html"
+    categories:
+      - "Filozofia"
+    aliases:
+      - "Przeżycie"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Błąd poznawczy"
+    definition: "Niezgodny z rzeczywistością sąd albo nietrafna interpretacja danych. Może powstać bez zamiaru wprowadzenia kogokolwiek w błąd. Przykład: ktoś nie zauważył zmienionej daty i podał starą. Właściwa reakcja to sprostowanie i ustalenie, skąd wzięła się pomyłka, nie przypisanie złej woli bez dowodów. Źródło: Por. ST I, q. 16, a. 8; KKK 2477."
+    definition_format: "html"
+    categories:
+      - "Filozofia"
+    aliases:
+      - "Błąd"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Prawdomówność"
+    definition: "Cnota wyrażająca się w zgodności słów i czynów z prawdą oraz w unikaniu celowego wprowadzania w błąd. Obejmuje także dyskrecję. Przykład: autor raportu odróżnia pracę wykonaną od zaplanowanej, ale nie ujawnia zbędnych danych osobowych. Prawdomówność nie wymaga podania każdemu wszystkich informacji. Źródło: KKK 2468–2470, 2488–2489."
+    definition_format: "html"
+    categories:
+      - "Teologia"
+    aliases:
+      - "Szczerość"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Kłamstwo"
+    definition: "Świadome przekazywanie nieprawdy z zamiarem zwiedzenia drugiego. Nie jest to to samo, co niezamierzona pomyłka. Przykład: autor wymyśla liczbę ukończonych zadań, aby otrzymać zaliczenie. W razie szkody nie wystarczy obietnica poprawy, trzeba ustalić sposób sprostowania i naprawy. Źródło: KKK 2482–2487."
+    definition_format: "html"
+    categories:
+      - "Teologia"
+    aliases:
+      - "Celowe wprowadzenie w błąd"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Przesłanka"
+    definition: "Twierdzenie przyjmowane jako podstawa rozumowania. W analizie warto jawnie oznaczyć, które przesłanki są potwierdzone, które przyjęte roboczo, a które wymagają zbadania. Przykład: w argumentacji przeciw zmianie terminu trzeba sprawdzić, czy nowy termin naprawdę uniemożliwi uczestnictwo zainteresowanym. Źródło: Autorskie objaśnienie logiczne."
+    definition_format: "html"
+    categories:
+      - "Filozofia"
+    aliases:
+      - "Założenie argumentu"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Wniosek"
+    definition: "Twierdzenie, do którego zmierza argument. Ocenia się oddzielnie prawdziwość przesłanek i sposób przejścia do wniosku. Przykład: fakt, że jedna osoba ukończyła kurs, nie pozwala bez dalszych danych wnioskować, że ukończyli go wszyscy. Wniosek powinien odpowiadać zakresowi dostępnych danych. Źródło: Autorskie objaśnienie logiczne."
+    definition_format: "html"
+    categories:
+      - "Filozofia"
+    aliases:
+      - "Konkluzja"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Uzasadnienie"
+    definition: "Przedstawienie podstaw, na których opiera się twierdzenie. Dobre uzasadnienie zależy od rodzaju pytania: dokument może potwierdzić datę, argument filozoficzny wyjaśnić zakres pojęcia, a dane empiryczne służyć ocenie obserwowalnego zjawiska. Sama aprobata większości nie wystarcza. Źródło: Autorskie objaśnienie, por. Fides et ratio 25–32."
+    definition_format: "html"
+    categories:
+      - "Filozofia"
+    aliases:
+      - "Racja"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Źródło pierwotne"
+    definition: "Materiał pochodzący bezpośrednio od badanego autora, organu lub procesu badawczego. Przykład: przy ustalaniu nauczania encykliki korzystaj z opublikowanego dokumentu zamiast anonimowego streszczenia. Pierwotność nie gwarantuje bezbłędności; nadal sprawdzamy wersję, kontekst i zakres. Źródło: Autorskie objaśnienie metodologiczne."
+    definition_format: "html"
+    categories:
+      - "Filozofia"
+    aliases:
+      - "Tekst źródłowy"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Parafraza"
+    definition: "Własne sformułowanie sensu tekstu, odróżnione od cytatu. Podaj źródło i nie przypisuj autorowi dodatkowego wniosku. Przykład: streszczając KKK 2468, wyjaśnij związek prawdomówności z uczciwością i dyskrecją, zamiast nazywać własne zdanie dosłownym cytatem. Źródło: Autorskie objaśnienie, przykład: KKK 2468."
+    definition_format: "html"
+    categories:
+      - "Filozofia"
+    aliases:
+      - "Omówienie"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Prawo wieczne"
+    definition: "W tomistycznej filozofii prawa rozumny porządek Bożego rządzenia stworzeniem. Nie jest to przepis państwowy ani zbiór praw układanych w czasie. Przykład: w wyjaśnieniu prawa naturalnego określamy jego relację do prawa wiecznego, nie wyprowadzamy z niego dowolnego szczegółowego regulaminu. Źródło: ST I–II, q. 93; KKK 1951–1952."
+    definition_format: "html"
+    categories:
+      - "Teologia"
+    aliases:
+      - "Lex aeterna"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Pierwsza zasada rozumu praktycznego"
+    definition: "W teorii prawa naturalnego Tomasza z Akwinu podstawowe rozpoznanie, że należy zmierzać do dobra i unikać zła. Sama zasada nie daje gotowej odpowiedzi na każdą sytuację. Przykład: chęć niesienia pomocy wymaga ustalenia rzeczywistych potrzeb oraz doboru moralnie godziwych środków. Źródło: ST I–II, q. 94, a. 2."
+    definition_format: "html"
+    categories:
+      - "Filozofia"
+    aliases:
+      - "Dobro i zło"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
+  - concept: "Prawo stanowione"
+    definition: "Prawo ustanowione przez właściwą władzę ludzką. W klasycznej refleksji moralnej można rozważać jego zgodność z dobrem człowieka i prawem naturalnym. Nie każdy sprzeciw moralny automatycznie zmienia obowiązujący stan prawny. Przykład: w analizie regulaminu oddzielamy treść normy, jej podstawę oraz ocenę etyczną. Źródło: ST I–II, q. 91, 97; autorska uwaga dydaktyczna."
+    definition_format: "html"
+    categories:
+      - "Prawo"
+    aliases:
+      - "Lex humana"
+    usedynalink: false
+    casesensitive: false
+    fullmatch: true
