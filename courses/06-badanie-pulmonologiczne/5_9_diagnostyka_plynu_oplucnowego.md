@@ -1,0 +1,101 @@
+# 5.9. Diagnostyka płynu opłucnowego
+
+**Materiał dydaktyczny do recenzji specjalistycznej.** Warsztat polega na czytaniu fikcyjnych raportów laboratoryjnych i obrazowych. Nie obejmuje nakłuwania opłucnej, pobierania krwi czy innych procedur inwazyjnych, ćwiczeń na pacjentach ani podejmowania decyzji o leczeniu. Uczestnik nie uzyskuje uprawnień do samodzielnej diagnostyki.
+
+## 1. Cele
+
+Uczestnik rozumie cel diagnostycznego pobrania płynu, odróżnia podstawowe grupy analiz wykonywanych w płynie opłucnowym, potrafi sprawdzić materiał i jednostki w raporcie oraz policzyć kryteria Lighta. Rozdziela klasyfikację biochemiczną od rozpoznania przyczyny, zauważa niespójność danych, rozpoznaje sytuacje wymagające szybkiego przekazania wyniku lekarzowi i dokumentuje ograniczenia interpretacji.
+
+## 2. Dlaczego bada się płyn w jamie opłucnej?
+
+W warunkach fizjologicznych niewielka ilość płynu ułatwia przesuwanie się blaszek opłucnej względem siebie. Nadmierne gromadzenie płynu może mieć związek ze zmianami ciśnienia hydrostatycznego i onkotycznego, procesem zapalnym, chorobą nowotworową, zaburzeniem odpływu chłonki lub innymi przyczynami. Objawy nie muszą być proporcjonalne do ilości płynu. Nasilenie duszności, dynamika objawów i choroby współistniejące mają znaczenie.
+
+Wywiad w pracowni symulacyjnej obejmuje czas wystąpienia duszności, ból, gorączkę, wcześniejsze rozpoznania, narażenia, przebieg zakażenia, leki oraz dotychczasowe wyniki obrazowe. Nie wybieramy metody leczenia na podstawie samej strony występowania płynu. W opisie radiologicznym odnotowujemy, czy płyn jest jednostronny lub obustronny, czy opisano jego rozmieszczenie i zmiany towarzyszące. Dane te wymagają integracji przez specjalistę.
+
+## 3. Torakocenteza diagnostyczna — dokumentacja i organizacja
+
+Torakocenteza to procedura pobrania płynu z jamy opłucnej, wykonywana przez przygotowany i uprawniony personel po ocenie wskazań, przeciwwskazań i ryzyka. Opracowanie BTS dotyczące zabiegów opłucnowych omawia bezpieczeństwo, dobór pacjentów i przygotowanie; diagnostyczne nakłucie opłucnej wymaga odpowiedniej kontroli ultrasonograficznej [1,2]. Procedurę omawiamy wyłącznie jako etap procesu diagnostycznego. Nie demonstrujemy toru nakłucia, doboru igły, miejsca wkłucia ani sposobu odprowadzania płynu.
+
+Zadanie uczestnika obejmuje weryfikację fikcyjnej dokumentacji: czy wskazano datę pobrania, pochodzenie próbki, identyfikator, zamówione analizy i osobę odpowiedzialną za wynik. Zapis o braku potwierdzenia zgody lub oceny ryzyka nie oznacza automatycznie, że ich nie było; wymaga wyjaśnienia z zespołem. Ewentualne powikłania, takie jak odma, krwawienie czy pogorszenie oddychania, wymagają właściwej oceny medycznej. Nagła duszność, ciężki ból w klatce piersiowej lub zaburzenie świadomości nie są powodem do kontynuowania ćwiczenia: w realnym zdarzeniu trzeba natychmiast wezwać pomoc.
+
+## 4. Badania biochemiczne, cytologiczne i mikrobiologiczne
+
+| Rodzaj analizy | Na jakie pytanie odpowiada | Ograniczenie |
+|---|---|---|
+| Białko całkowite i LDH | Jak sklasyfikować płyn w odniesieniu do surowicy? | Potrzebne są porównywalne dane z właściwych próbek. |
+| pH i glukoza | Czy w kontekście klinicznym występują cechy procesu mogącego wymagać pilnej oceny? | Wynik zależy również od jakości i czasu analizy; nie wskazuje samodzielnie przyczyny. |
+| Liczba komórek i rozmaz | Jaki typ komórek dominuje i czy wynik jest zgodny z pozostałymi danymi? | Nieswoistość; przewaga limfocytów nie jest rozpoznaniem gruźlicy. |
+| Cytologia | Czy opisano komórki podejrzane lub nowotworowe? | Ujemne badanie nie wyklucza wszystkich nowotworów. |
+| Mikrobiologia | Czy wykryto drobnoustroje, jak opisano wynik i metodę? | Wynik negatywny nie wyklucza zakażenia, m.in. po wcześniejszym leczeniu. |
+| Analizy celowane | Czy istnieją wskazania do dodatkowej oceny np. pod kątem gruźlicy czy obecności chłonki? | Dobór i interpretacja zależą od pytania klinicznego oraz lokalnych metod. |
+
+Zgodnie z BTS cytologia jest jednym z początkowych testów przy podejrzeniu wtórnego zajęcia nowotworowego opłucnej; utrzymujące się podejrzenie pomimo wyniku ujemnego wymaga dalszej oceny [1]. Informacja „nie wykryto” dotyczy konkretnego materiału i metody, nie całej choroby. Przy podejrzeniu zakażenia opłucnej analiza pH może wpłynąć na pilne decyzje specjalistyczne. Zanieczyszczenie materiału i opóźnienie analizy mogą zmienić wynik; uczestnik identyfikuje te informacje w raporcie i nie stosuje samodzielnych korekt matematycznych.
+
+## 5. Kryteria Lighta — ćwiczenie arytmetyczne
+
+Współczesna postać kryteriów przytoczona w wytycznych BTS [1] ma trzy niezależne warunki. Oznaczmy symbolem P stężenie białka, L aktywność LDH, F płyn opłucnowy, S surowicę, U górną granicę zakresu referencyjnego LDH w surowicy. Klasyfikacja biochemiczna w kierunku wysięku występuje, gdy spełniona jest **przynajmniej jedna** nierówność:
+
+- P(F)/P(S) > 0,50
+- L(F)/L(S) > 0,60
+- L(F) > (2/3) × U
+
+Jeżeli żadna nie jest spełniona i wszystkie dane są wiarygodne, płyn nie spełnia biochemicznych kryteriów wysięku. Wartość równa progowi nie jest większa od progu. Liczby zaokrąglone do małej liczby cyfr mogą jednak ukrywać rzeczywistą różnicę. Nie wolno zastępować U rzeczywistym wynikiem LDH pacjenta w trzecim kryterium. Używamy porównywalnych jednostek, dodatnich mianowników i próbek z odpowiedniego kontekstu czasowego.
+
+Tabela fikcyjna: białko g/L, LDH U/L, wszystkie pary są porównywalne, chyba że zaznaczono inaczej.
+
+| Raport | P(F) | P(S) | L(F) | L(S) | U | Wynik obliczeń i klasyfikacja |
+|---|---:|---:|---:|---:|---:|---|
+| A | 36 | 60 | 100 | 200 | 240 | 0,60; 0,50; 100 < 160. Wysięk według pierwszego warunku. |
+| B | 24 | 60 | 130 | 200 | 240 | 0,40; 0,65; 130 < 160. Wysięk według drugiego. |
+| C | 20 | 60 | 170 | 300 | 240 | 0,333…; 0,566…; 170 > 160. Wysięk według trzeciego. |
+| D | 24 | 60 | 100 | 200 | 240 | 0,40; 0,50; 100 < 160. Żaden warunek. |
+| E | 30 | 60 | 120 | 200 | 180 | 0,50; 0,60; 120 = 120. Żaden warunek w dokładnej arytmetyce modelu. |
+| F | 24 | brak | 100 | 200 | 240 | Nieznany pierwszy warunek; drugi i trzeci ujemne. Niepełna klasyfikacja. |
+
+Dodatkowe ćwiczenie: w raporcie G płyn ma białko 3,6 g/dL, surowica 60 g/L. Przeliczenie 3,6 × 10 = 36 g/L daje 36/60 = 0,60. Bez konwersji otrzymalibyśmy mylące 0,06. Porównanie to jest możliwe wyłącznie po potwierdzeniu poprawności jednostek i pochodzenia próbki.
+
+Klasyfikacja Lighta nie jest testem etiologicznym. Wysięk nie oznacza automatycznie raka ani zakażenia; przesącz nie wyklucza chorób współistniejących. Wyniki u osób leczonych diuretykami mogą tworzyć rozbieżności z klinicznym obrazem płynu, co wykazywano również w badaniach porównawczych [4]. Nie modyfikujemy progów dla konkretnego pacjenta; konsultujący lekarz ocenia potrzebę dalszych badań.
+
+## 6. Interpretacja i przekazanie wyniku
+
+```mermaid
+flowchart TD
+ A["Raport płynu oraz dane surowicy"] --> B["Identyfikacja próbek, czasu i jednostek"]
+ B --> C{"Czy dane pozwalają policzyć kryteria?"}
+ C -->|"Nie"| D["Zgłoś brak lub niezgodność"]
+ C -->|"Tak"| E["Klasyfikacja biochemiczna"]
+ E --> F["Korelacja z wywiadem, obrazowaniem i innymi testami"]
+ F --> G["Ocena specjalistyczna i dalszy plan"]
+```
+
+**Stanowisko A (15 min):** uczestnik oznacza wyniki A–G, sprawdza nierówności z drugim uczestnikiem i zaznacza, w jakich przypadkach występuje ryzyko błędu przy zaokrągleniu.
+
+**Stanowisko B (15 min):** porównuje dwa wyniki cytologii, jeden ujemny, drugi niediagnostyczny z uwagi na ograniczenie materiału. Tworzy dwa osobne komunikaty, nie utożsamiając nieinformatywnego wyniku z wykluczeniem choroby.
+
+**Stanowisko C (15 min):** ćwiczy przekazanie pilnego raportu z podejrzeniem infekcji i nieprawidłowym pH. Podaje identyfikator fikcyjny, czas pobrania i analizy, jednostki, opis stanu oraz powód pilnej oceny, nie podejmując decyzji o drenażu.
+
+## 7. Sześć scenariuszy z kluczem odpowiedzi
+
+| Sytuacja | Wniosek dydaktyczny |
+|---|---|
+| Płyn obustronny, jeden warunek Lighta nieznacznie dodatni, stosowane diuretyki | Zapis klasyfikacji i rozbieżności; ocena specjalistyczna uwzględniająca cały obraz. |
+| Brak surowicy, żaden dostępny warunek nie jest dodatni | Klasyfikacja niepełna; nie wpisywać „przesącz”. |
+| Podejrzenie zakażenia i raport pH z adnotacją o opóźnieniu | Pilnie przekazać stan i ograniczenie wyniku, nie obliczać korekty. |
+| Cytologia ujemna przy utrzymującym się podejrzeniu nowotworu | Nie zamykać diagnostyki na podstawie ujemnego wyniku. |
+| Przewaga limfocytów w rozmazie | Cecha nieswoista; nie rozpoznawać gruźlicy. |
+| Gwałtowne pogorszenie po pobraniu płynu | Pilna pomoc medyczna, nie oczekiwanie na wynik laboratorium. |
+
+## 8. Karta i kryteria zaliczenia
+
+Fikcyjny identyfikator; rodzaj i czas próbek; jednostki; trzy obliczenia; wynik klasyfikacji lub powód niekompletności; inne analizy i ograniczenia; ważne objawy; odbiorca informacji i czas eskalacji.
+
+Ocena po 0–2 pkt za poprawność danych, rachunki, rozdzielenie klasyfikacji od etiologii, komunikację oraz bezpieczeństwo. Zaliczenie 8/10 bez krytycznego błędu: np. zalecenie samodzielnej torakocentezy, opóźnienie pilnej pomocy lub uznanie ujemnej cytologii za wykluczenie choroby.
+
+## 9. Źródła
+
+1. Roberts ME i wsp. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1–s42. https://thorax.bmj.com/content/78/Suppl_3/s1
+2. BTS. Clinical Statement on Pleural Procedures. 2023. https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/pleural-procedures/
+3. Light RW, Macgregor MI, Luchsinger PC, Ball WC. Pleural effusions: the diagnostic separation of transudates and exudates. Ann Intern Med. 1972;77:507–513. https://pubmed.ncbi.nlm.nih.gov/4642731/
+4. Is it meaningful to use biochemical parameters to discriminate between transudative and exudative pleural effusions? Badanie porównawcze, 2002. https://pubmed.ncbi.nlm.nih.gov/12426248/
+
+Dostęp: 24.12.2026. Wymagana recenzja kliniczna, weryfikacja lokalnych procedur i próba importu Moodle.
