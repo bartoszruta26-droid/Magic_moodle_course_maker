@@ -5080,7 +5080,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 96.1. Regularne uczestnictwo w Eucharystii
 - Plik: `96_01_regularne_uczestnictwo_w_eucharystii.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, sześć źródeł i Mermaid; rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte. [Materiał](96_01_regularne_uczestnictwo_w_eucharystii.md).
 
 #### 96.2. Wdzięczność
 - Plik: `96_02_wdziecznosc.md`
