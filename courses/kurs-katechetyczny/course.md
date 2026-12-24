@@ -3218,7 +3218,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 57.8. Bezpieczna rozmowa duszpasterska
 - Plik: `57_08_bezpieczna_rozmowa_duszpasterska.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (980 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](57_08_bezpieczna_rozmowa_duszpasterska.md)
 
 #### 57.9. Odróżnienie spowiedzi od psychoterapii
 - Plik: `57_09_odroznienie_spowiedzi_od_psychoterapii.md`
