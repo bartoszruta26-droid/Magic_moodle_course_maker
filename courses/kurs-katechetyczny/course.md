@@ -5262,7 +5262,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 98.1. Towarzyszenie choremu
 - Plik: `98_01_towarzyszenie_choremu.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (672 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](98_01_towarzyszenie_choremu.md)
 
 #### 98.2. Modlitwa i nadzieja
 - Plik: `98_02_modlitwa_i_nadzieja.md`
