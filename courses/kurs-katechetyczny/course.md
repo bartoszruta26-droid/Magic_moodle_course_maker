@@ -3225,7 +3225,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 57.9. Odróżnienie spowiedzi od psychoterapii
 - Plik: `57_09_odroznienie_spowiedzi_od_psychoterapii.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (1042 słowa, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](57_09_odroznienie_spowiedzi_od_psychoterapii.md)
 
 #### 57.10. Wskazania do profesjonalnej pomocy psychologicznej lub psychiatrycznej
 - Plik: `57_10_wskazania_do_profesjonalnej_pomocy_psychologicznej_lub_psychiatrycznej.md`
