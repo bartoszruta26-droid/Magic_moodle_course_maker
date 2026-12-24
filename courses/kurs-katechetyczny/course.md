@@ -5049,7 +5049,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 93.11. Powołanie katechety i misja wychowawcza małżonków w Kościele domowym
 - Plik: `93_11_powolanie_katechety_i_misja_wychowawcza_malzonkow_w_kosciele_domowym.md`
-- Status: do opracowania — ścieżka formacyjna: katechety.
+- Status: opracowanie praktyczne (751 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: katechety. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](93_11_powolanie_katechety_i_misja_wychowawcza_malzonkow_w_kosciele_domowym.md)
 - Ramy doktrynalne i kanoniczne: KPK kan. 226, 774, 776, 780, 804–805; Antiquum ministerium. Małżeństwo nie nadaje automatycznie ustanowionej posługi ani kwalifikacji zawodowych.
 
 
