@@ -3252,7 +3252,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 57.12. Poszanowanie autonomii osoby w kryzysie
 - Plik: `57_12_poszanowanie_autonomii_osoby_w_kryzysie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (818 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](57_12_poszanowanie_autonomii_osoby_w_kryzysie.md)
 
 ### Rozdział 58. Prawo kanoniczne sakramentu pokuty
 - Plik: `58_00_prawo_kanoniczne_sakramentu_pokuty.md`
