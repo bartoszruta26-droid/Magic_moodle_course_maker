@@ -1,0 +1,81 @@
+# 10.8. Hormony a płeć psychologiczna i tożsamość płciowa
+
+> Materiał praktyczny do niezależnej recenzji endokrynologicznej, psychiatrycznej, psychologicznej i prawnej. Wszystkie przykłady są fikcyjne. Nie przeprowadza się badań intymnych, oznaczeń hormonów na uczestnikach, oceny ich tożsamości ani kwalifikacji do leczenia. Rozdział nie zawiera schematów farmakoterapii.
+
+## Cele i efekty uczenia się
+
+Uczestnik rozróżnia cechy płciowe, płeć metrykalną, tożsamość płciową, ekspresję płciową i orientację seksualną. Potrafi objaśnić udział sygnałów hormonalnych w rozwoju cech płciowych bez deterministycznych wniosków o tożsamości. Rozumie odmienność potrzeb osób z wariantami rozwoju płci (DSD) i osób transpłciowych, umie zaplanować szanującą prywatność komunikację oraz wskazać kompetentną drogę opieki endokrynologicznej i psychospołecznej.
+
+## 1. Pojęcia i ich znaczenie kliniczne
+
+Termin „płeć psychologiczna”, użyty w programie kursu, bywa rozumiany różnie. W praktyce najlepiej ustalić, czy chodzi o tożsamość płciową, poczucie własnej płci, ekspresję czy role społeczne. WHO rozróżnia płeć biologiczną, gender i tożsamość płciową [1]. Cechy biologiczne obejmują m.in. chromosomy, gonady, budowę narządów, profil hormonów i odpowiedź tkanek. Konfiguracja tych cech może różnić się u poszczególnych osób.
+
+| Pojęcie | Informacja przydatna klinicznie | Czego nie można z niej wywnioskować |
+|---|---|---|
+| Cechy płciowe | Dane fizjologiczne istotne dla konkretnego problemu | Tożsamości, orientacji ani wartości osoby |
+| Płeć przypisana przy urodzeniu | Element historii medycznej | Aktualnych potrzeb wszystkich osób |
+| Tożsamość płciowa | Sposób, w jaki osoba doświadcza swojej płci | Wyniku badań hormonalnych |
+| Ekspresja płciowa | Sposób prezentowania siebie | Pojedyncza cecha wyglądu nie dowodzi tożsamości |
+| Orientacja seksualna | Odrębny aspekt życia osoby | Rozpoznania DSD lub wskazania do terapii hormonalnej |
+
+W ICD-11 WHO przeniosła niezgodność płciową z rozdziału zaburzeń psychicznych i zachowania do kategorii związanych ze zdrowiem seksualnym [2]. Transpłciowość i różnorodność tożsamości same w sobie nie są chorobą psychiczną. Nie każda osoba różnorodna płciowo doświadcza cierpienia lub potrzebuje interwencji. Jeżeli występuje cierpienie psychiczne, potrzebna może być niezależna profesjonalna ocena, z uwzględnieniem zdrowia somatycznego, bezpieczeństwa, warunków życia i doświadczeń dyskryminacji.
+
+## 2. Różnicowanie płciowe i rola endokrynologii
+
+Rozwój płciowy obejmuje współdziałanie mechanizmów genetycznych, rozwoju gonad, produkcji hormonów i wrażliwości tkanek na sygnały hormonalne. Zmiany w którymkolwiek z tych obszarów mogą wpływać na rozwój cech biologicznych. W okresie dojrzewania istotne znaczenie ma aktywacja osi podwzgórze–przysadka–gonady. Rozpoznanie przyczyny nietypowego przebiegu wymaga kontekstu rozwojowego oraz odpowiedniej diagnostyki, nie pojedynczego oznaczenia testosteronu, estradiolu lub kariotypu.
+
+DSD obejmuje niejednorodną grupę wrodzonych wariantów rozwoju płci. Nie można traktować wszystkich wariantów jako jednego zaburzenia ani utożsamiać DSD z transpłciowością. Konsensus europejskiego zespołu ekspertów i przedstawicieli pacjentów (2018) wskazuje potrzebę opieki interdyscyplinarnej w całym cyklu życia, z uwzględnieniem przechodzenia do opieki dla dorosłych [3]. Stanowisko wielostronne z 2024/2025 r. dodatkowo podkreśla potrzebę współpracy [4]. Wrodzony przerost nadnerczy (CAH) jest przykładem konkretnego schorzenia, które może wymagać monitorowania endokrynologicznego i wsparcia psychospołecznego. Nie każda osoba z CAH ma DSD ani potrzebę identycznej opieki.
+
+```mermaid
+flowchart TD
+ A["Rozwój biologicznych cech płciowych"] --> B["Genetyka, gonady, hormony i wrażliwość tkanek"]
+ B --> C["Indywidualna ocena medyczna"]
+ D["Tożsamość, doświadczenie i środowisko"] --> E["Potrzeby zgłaszane przez osobę"]
+ C --> F["Interdyscyplinarny plan opieki"]
+ E --> F
+ F --> G["Świadoma zgoda, prywatność, przegląd potrzeb"]
+```
+
+Opis: cechy biologiczne i potrzeby psychospołeczne są uwzględniane w opiece, ale nie istnieje prosta reguła wyznaczająca tożsamość osoby na podstawie stężenia hormonu.
+
+## 3. Psychologiczne aspekty opieki afirmującej i wsparcia DSD
+
+Afirmująca komunikacja oznacza m.in. szacunek dla osoby, słuchanie potrzeb, ochronę prywatności i brak narzucania rozstrzygnięcia. Nie jest to automatyczna kwalifikacja do jakiejkolwiek interwencji medycznej. Endocrine Society opisuje potrzebę kompetentnych zespołów obejmujących w razie potrzeby endokrynologię, zdrowie psychiczne i inne specjalności [5]. Zalecenia dotyczące interwencji, szczególnie osób małoletnich, różnią się według wieku i jurysdykcji i są przedmiotem dalszej oceny dowodów. Nie przenosimy zaleceń dla dorosłych na dzieci. Decyzje wymagają odpowiedniej specjalistycznej oceny, informacji o korzyściach, ryzykach i niepewności oraz świadomej zgody zgodnie z obowiązującym prawem.
+
+W DSD należy rozmawiać o konkretnym rozpoznaniu, potrzebach zdrowotnych i możliwościach opieki, z udziałem osoby korzystającej ze świadczeń i rodziny w odpowiednim zakresie. W CAH wytyczne Endocrine Society wskazują potrzebę dostępu do wsparcia psychologicznego i poradnictwa genetycznego w określonych sytuacjach [6]. Nie wolno narzucać określonej tożsamości ani podejmować decyzji o leczeniu na podstawie stereotypów.
+
+## 4. Pracownia A: klasyfikacja danych (25 minut)
+
+Zespół otrzymuje sześć neutralnych kart: wynik kariotypu, wynik oznaczenia hormonalnego, informacja o dojrzewaniu, samoopis tożsamości, zgłoszona dyskryminacja, potrzeba konsultacji dotyczącej płodności. Każdą przyporządkowuje do właściwej domeny i wyjaśnia jej ograniczenie. Nie pyta uczestników o ich własne cechy biologiczne, orientację ani tożsamość. Wynik hormonalny może być przydatny dla oceny określonego problemu metabolicznego lub rozwojowego; nie stanowi testu tożsamości płciowej.
+
+## 5. Pracownia B: sześć przypadków fikcyjnych (35 minut)
+
+| Karta | Zgłoszenie | Rozwiązanie wzorcowe |
+|---|---|---|
+| 1 | Dorosła osoba transpłciowa obawia się ujawnienia prywatnych informacji podczas wizyty | Zapewnić prywatność, zapytać o preferowany sposób zwracania się; zbierać tylko dane związane z powodem konsultacji. |
+| 2 | Rodzina dziecka z rozpoznanym wariantem DSD prosi o wyjaśnienie wyniku genetycznego | Kierować do zespołu DSD i poradnictwa genetycznego. Nie prognozować tożsamości ani podejmować decyzji za dziecko. |
+| 3 | Osoba przyjmująca terapię hormonalną ma nowe objawy somatyczne | Przekazać potrzebę oceny lekarzowi prowadzącemu. Nie zmieniać dawki ani nie przypisywać objawów automatycznie konkretnej przyczynie. |
+| 4 | Nastolatek zgłasza przemoc rówieśniczą związaną z ekspresją płciową | Chronić bezpieczeństwo i prywatność, uruchomić właściwą pomoc psychologiczną i standardy ochrony małoletnich. |
+| 5 | Rodzina osoby z CAH pyta o długoterminowe wsparcie | Omówić potrzebę ciągłości opieki i dostępu do zespołu specjalistycznego; nie modyfikować istniejących procedur leczenia. |
+| 6 | Rozmówca zgłasza bezpośrednie zagrożenie własnego życia | Natychmiastowa pomoc, w Polsce 112 lub 999 przy nagłym zagrożeniu medycznym. Nie sprowadzać kryzysu do tożsamości. |
+
+## 6. Pracownia C: karta przygotowania konsultacji (25 minut)
+
+Przygotuj dla fikcyjnej osoby kartę obejmującą powód wizyty, pytania medyczne dotyczące rozwoju lub terapii, potrzeby komunikacyjne, preferencje dotyczące obecności bliskiej osoby oraz uzgodnioną ścieżkę kontaktu. Informacje wrażliwe zbiera wyłącznie uprawniony personel, zgodnie z celem i prawem. Rzecznik Praw Pacjenta podkreśla prawo do intymności, godności i prywatnej rozmowy [7]. Nie wolno publikować kart w repozytorium kursu, wykorzystywać zdjęć intymnych do ćwiczeń ani ujawniać danych bez podstawy.
+
+### Rubryka
+
+Rozróżnienie pojęć 0–3, rozumienie biologii bez determinizmu 0–2, właściwa ścieżka pomocy 0–3, prywatność i autonomia 0–2. Próg 8/10. Stygmatyzujące rozpoznanie, przymuszanie do zmiany tożsamości, samodzielny dobór leków lub zaniedbanie zagrożenia wymagają poprawy niezależnie od wyniku.
+
+## Bibliografia
+
+1. WHO. [Gender and health](https://www.who.int/news-room/questions-and-answers/item/gender-and-health).
+2. WHO. [Gender incongruence and transgender health in ICD-11](https://www.who.int/standards/classifications/frequently-asked-questions/gender-incongruence-and-transgender-health-in-the-icd).
+3. Cools M, et al. Caring for individuals with a difference of sex development (DSD): a Consensus Statement. 2018. [PMID 29769693](https://pubmed.ncbi.nlm.nih.gov/29769693/).
+4. Multi-Stakeholder Opinion Statement on the Care of Individuals Born with Differences of Sex Development. 2025. [PMID 38310850](https://pubmed.ncbi.nlm.nih.gov/38310850/).
+5. Endocrine Society. [Gender Dysphoria/Gender Incongruence Guideline Resources](https://www.endocrine.org/clinical-practice-guidelines/gender-dysphoria-gender-incongruence).
+6. Endocrine Society. [Congenital Adrenal Hyperplasia Guideline Resources](https://www.endocrine.org/clinical-practice-guidelines/congenital-adrenal-hyperplasia-guideline-resources).
+7. Rzecznik Praw Pacjenta. [Prawa pacjenta: godność i intymność](https://nawigatorpacjenta.rpp.gov.pl/nawigator/prawa-pacjenta/).
+8. Pacjent.gov.pl. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
+
+Źródła sprawdzone 24.12.2026. Materiał wymaga niezależnej recenzji. Aktualne warunki prawne i kliniczne muszą zostać zweryfikowane przed zastosowaniem w opiece nad konkretną osobą.
