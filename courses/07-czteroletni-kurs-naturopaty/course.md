@@ -209,6 +209,7 @@
 - **Moduł 88:** Medycyna społeczna, zdrowie publiczne i epidemiologia
   - [88.1. Medycyna społeczna, zdrowie publiczne i epidemiologia](88_1_medycyna_spoleczna_zdrowie_publiczne_i_epidemiologia.md) — opracowanie praktyczne do recenzji.
 - **Moduł 89:** Medycyna duchowa, antropologia chrześcijańska i duszpasterstwo zdrowia
+  - [89.1. Medycyna duchowa, antropologia chrześcijańska i duszpasterstwo zdrowia – praktyka towarzyszenia](89_1_medycyna_duchowa_antropologia_chrzescijanska_i_duszpasterstwo_zdrowia.md) — opracowanie praktyczne do recenzji.
 - **Moduł 90:** Chrześcijańskie praktyki duchowe wspierające dobrostan człowieka
 - **Moduł 91:** Bioenergoterapia – podstawy historyczne, teoretyczne i krytyczne
 - **Moduł 92:** Bioenergoterapia praktyczna i dotyk wspierający
