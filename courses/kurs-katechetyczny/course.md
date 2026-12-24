@@ -5084,7 +5084,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 93.13. Pedagogika rodzinna i katecheza międzypokoleniowa
 - Plik: `93_13_pedagogika_rodzinna_i_katecheza_miedzypokoleniowa.md`
-- Status: do opracowania — ścieżka formacyjna: katechety.
+- Status: opracowanie praktyczne (650 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: katechety. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](93_13_pedagogika_rodzinna_i_katecheza_miedzypokoleniowa.md)
 
 
 #### 93.14. Metodyka katechezy sakramentalnej i opracowywanie konspektów
