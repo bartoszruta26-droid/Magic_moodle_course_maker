@@ -145,6 +145,7 @@
 - **Moduł 59:** Medycyna dermatologiczna i kosmetologia medyczna
   - [59.1. Medycyna dermatologiczna i kosmetologia medyczna – bezpieczeństwo i edukacja](59_1_medycyna_dermatologiczna_i_kosmetologia_medyczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 60:** Podologia medyczna – MED.06
+  - [60.1. Podologia medyczna – profilaktyka, bezpieczeństwo i przekazywanie do właściwej opieki](60_1_podologia_medyczna.md) – opracowanie praktyczne do recenzji (uwaga o kwalifikacji FRK.05 w treści).
 - **Moduł 61:** Botanika medyczna i farmakognozja
 - **Moduł 62:** Zielarstwo praktyczne i technologia preparatów roślinnych
 - **Moduł 63:** Fitoterapia kliniczna i zielarstwo medyczne
