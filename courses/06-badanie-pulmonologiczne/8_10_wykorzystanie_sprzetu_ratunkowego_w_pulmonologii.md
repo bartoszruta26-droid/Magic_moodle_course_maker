@@ -1,0 +1,90 @@
+# 8.10. Wykorzystanie sprzętu ratunkowego w pulmonologii
+
+**Charakter materiału:** praktyczna symulacja organizacyjna i analiza dokumentacji, do recenzji lekarza medycyny ratunkowej oraz pulmonologa. Nie jest instrukcją intubacji, wykonywania dostępu do dróg oddechowych, regulowania respiratora ani prowadzenia samodzielnej tlenoterapii. Zajęcia odbywają się na kartach przypadków, fotografiach szkoleniowych lub wyłączonych modelach pod nadzorem instruktora. Nie podłącza się sprzętu do człowieka, nie otwiera źródeł gazu i nie wprowadza zmian w działających urządzeniach klinicznych.
+
+## 1. Cele i kompetencje
+
+Uczestnik rozpoznaje klasy urządzeń służących do podaży tlenu, wspomagania oddychania, zabezpieczenia dróg oddechowych oraz nadzoru nad pacjentem. Rozróżnia ich funkcje, ograniczenia i zależności od infrastruktury. Potrafi zgłosić pogorszenie stanu, zorganizować wezwanie zespołu, przekazać istotne informacje i sprawdzić na dokumentacji szkoleniowej, czy odpowiedzialna osoba wykonała kontrolę gotowości. Koniec warsztatu nie oznacza nabycia kompetencji do samodzielnego prowadzenia terapii.
+
+Najważniejsza zasada: działania przy sprzęcie nie mogą opóźniać rozpoznania stanu zagrożenia życia i wezwania pomocy. W realnym zdarzeniu obowiązują kwalifikacje, procedury miejsca udzielania świadczeń oraz aktualne algorytmy ratunkowe. Jeśli osoba poszkodowana nie reaguje i nie oddycha prawidłowo, należy natychmiast wezwać pomoc i postępować zgodnie z instrukcjami dyspozytora oraz posiadanym przeszkoleniem BLS/AED [1].
+
+## 2. Rozpoznawanie funkcji sprzętu
+
+Wyróżniamy źródło gazu, system jego dystrybucji, urządzenie dostarczające gaz pacjentowi, system monitorowania oraz odpowiednie zaplecze techniczne. WHO opisuje tlen medyczny jako element całego systemu opieki, zależnego od dostępu, jakości, utrzymania i bezpiecznego użytkowania [2]. Tlen przemysłowy nie jest zamiennikiem tlenu medycznego.
+
+| Kategoria | Przykłady | Funkcja i ograniczenie |
+|---|---|---|
+| Źródło tlenu medycznego | Instalacja centralna, butla, koncentrator właściwie dopuszczony do zastosowania | Dostępność zależy od źródła, zasilania i instalacji; rodzaje źródeł nie są dowolnie wymienne. |
+| Urządzenie podające tlen | Kaniula nosowa, maska, system wysokoprzepływowy | Dostarcza mieszaninę oddechową; nie każde urządzenie zapewnia kontrolę ciśnienia lub wentylacji. |
+| Nadzór | Pulsoksymetr, monitor, kapnograf, dokumentacja gazometrii | Umożliwia obserwację różnych parametrów; odczyt nie zastępuje badania chorego. |
+| Wsparcie oddychania | CPAP, NIV dwupoziomowa, respirator | Urządzenia mają odmienne funkcje; kwalifikacja i ustawienia wymagają kompetencji i zlecenia. |
+| Zabezpieczenie dróg oddechowych | Sprzęt do intubacji, przyrządy nadgłośniowe, zestaw do dostępu ratunkowego | Procedury specjalistyczne; nie są wykonywane przez uczestników warsztatu. |
+| Zaplecze | Odsysanie medyczne, zasilanie awaryjne, środki ochrony, zestaw transportowy | Dostępność i sprawność potwierdza właściwy personel zgodnie z procedurą. |
+
+Uczestnik otrzymuje sześć kart katalogowych. Na każdej zaznacza nazwę klasy urządzenia, przeznaczenie, wymagane środowisko użycia oraz osobę uprawnioną do jego obsługi. W razie niejasnego oznakowania nie identyfikuje sprzętu na podstawie samego kształtu złącza.
+
+## 3. Tlenoterapia: analiza wskazań i dokumentacji
+
+Hipoksemia dotyczy niedostatecznego utlenowania krwi, natomiast niewydolność wentylacji obejmuje problemy z usuwaniem dwutlenku węgla. Oba zaburzenia mogą współistnieć, ale wartość SpO₂ nie informuje bezpośrednio o PaCO₂ ani pH. Saturacja w trakcie tlenoterapii musi być interpretowana razem z informacją o zastosowanym wsparciu, jakości sygnału, stanie klinicznym oraz w razie wskazań gazometrią.
+
+BTS zaleca dostosowanie podaży tlenu do ustalonego celu klinicznego, a nie stosowanie jednakowej intensywności u wszystkich pacjentów. Szczególnego uwzględnienia wymagają osoby zagrożone hiperkapniczną niewydolnością oddechową. W grudniu 2026 BTS udostępnia również informację o trwających pracach nad nowymi wytycznymi dotyczącymi docelowego utlenowania oraz o potrzebie poprawy bezpieczeństwa monitorowania [3,4]. Nie zastępuje to aktualnych lokalnych procedur i indywidualnej decyzji.
+
+Na stanowisku dydaktycznym porównujemy dwie fikcyjne karty: A zawiera SpO₂, lecz nie ma opisu, czy pacjent otrzymywał tlen; B zawiera SpO₂, nazwę rodzaju wsparcia, czas odczytu i opis stanu. Zadaniem jest wykrycie braku kontekstu w A. Nie dobieramy terapii ani nie ustalamy wartości przepływu.
+
+Zasady organizacyjne: źródła tlenu i wyposażenie muszą być identyfikowalne, odpowiednio przechowywane i serwisowane; ekspozycja na ogień i materiały palne wymaga kontroli zgodnie z zasadami bezpieczeństwa placówki. W razie alarmu lub podejrzenia uszkodzenia nie podejmuje się samodzielnych napraw ani nie stosuje improwizowanych połączeń. Wzywa się personel właściwy dla stanu pacjenta i służby techniczne.
+
+## 4. CPAP, NIV i respiratory
+
+CPAP zapewnia dodatnie ciśnienie w drogach oddechowych w cyklu oddechowym. Dwupoziomowy tryb nieinwazyjny wykorzystuje różnice poziomów ciśnienia w celu wspomagania oddychania. Termin NIV opisuje wentylację przez interfejs niewymagający wprowadzenia rurki dotchawiczej. Respiratory mogą realizować różne tryby wentylacji i pracują w określonym środowisku monitorowania.
+
+Rekomendacje ERS/ATS różnicują zastosowania NIV zależnie od przyczyny niewydolności oddechowej, stanu klinicznego oraz warunków opieki [5]. Nie każda duszność jest wskazaniem do NIV; niewłaściwe przedłużanie nieskutecznego wsparcia może opóźnić konieczną eskalację. Decyzje o kwalifikacji, kontynuacji czy zmianie metody podejmuje uprawniony zespół.
+
+Uczestnik analizuje wyłącznie symulowany raport: pacjent zgłasza narastające zmęczenie, ma pogarszający się kontakt i powtarzające się alarmy urządzenia. W dokumentacji brak oceny przez lekarza. Prawidłowa odpowiedź to natychmiastowa eskalacja i przekazanie czasu oraz objawów; nie wyciszanie alarmu i nie manipulowanie ustawieniami. Wykres monitorowania może pomagać w ocenie trendu, ale nie stanowi samodzielnego rozpoznania przyczyny.
+
+## 5. Intubacja i ratunkowy dostęp do dróg oddechowych
+
+Intubacja dotchawicza jest specjalistycznym sposobem zabezpieczenia dróg oddechowych. Ratunkowy dostęp w sytuacji niemożności zapewnienia odpowiedniego utlenowania innymi sposobami wymaga zaawansowanych kwalifikacji i organizacji zespołu. ERC 2025 omawia strategie udrażniania dróg oddechowych w ALS i podkreśla znaczenie wyszkolenia zespołu oraz ochrony ciągłości resuscytacji [1]. Uczestnik powinien rozumieć pojęcie potwierdzania położenia rurki przez odpowiednio wyszkolony personel, w tym monitorowania kapnograficznego, lecz nie wykonuje żadnego z tych zabiegów.
+
+W ćwiczeniu logistycznym uczestnik wskazuje, czy wezwanie zespołu anestezjologicznego lub ratunkowego zostało odnotowane i czy ktoś przejął odpowiedzialność za dokumentację. Przygotowanie fizyczne zestawu i czynności medyczne pozostają w gestii uprawnionych osób. W sytuacji niepewności co do kompetencji uczestnik nie podejmuje procedury inwazyjnej.
+
+## 6. Organizacja symulacji i komunikacja
+
+```mermaid
+flowchart TD
+ A["Zaobserwowane pogorszenie"] --> B["Natychmiastowe wezwanie właściwej pomocy"]
+ B --> C["Przekazanie objawów i czasu"]
+ C --> D["Uprawniony zespół ocenia pacjenta"]
+ D --> E["Zlecenie, wsparcie i monitorowanie przez zespół"]
+ E --> F["Ponowna ocena i udokumentowanie"]
+```
+
+**Stanowisko 1 (15 minut): identyfikacja i gotowość.** Na podstawie kart wyposażenia zaznacz brak etykiety, brak potwierdzenia przeglądu i nieznany status urządzenia. Wskaż odbiorcę zgłoszenia. Instruktor wyjaśnia różnicę między obserwacją braku danych i stwierdzeniem awarii.
+
+**Stanowisko 2 (15 minut): dokumentacja utlenowania i wentylacji.** Porównaj dwa raporty o identycznej saturacji, lecz różniące się czasem pomiaru oraz rodzajem wsparcia. Zapisz, dlaczego nie da się na ich podstawie stwierdzić identycznego stanu wentylacyjnego. Określ, jakiej informacji brakuje.
+
+**Stanowisko 3 (15 minut): eskalacja metodą SBAR.** Przygotuj 30-sekundowy komunikat: sytuacja, tło, obserwacja stanu, prośba o natychmiastową ocenę. Obserwator ocenia, czy nadawca mówi o faktach zamiast o niezweryfikowanej diagnozie. Odbiorca potwierdza odebranie informacji; zapisujemy godzinę.
+
+## 7. Sześć przypadków i rozwiązania
+
+| Przypadek | Właściwe działanie w ćwiczeniu |
+|---|---|
+| Pacjent ma zadowalający odczyt SpO₂, ale narastającą senność | Nie uspokajaj się samym wynikiem; wezwij pomoc, przekaż zmianę kontaktu i wsparcie oddechowe. |
+| Brak opisu gazu w karcie pomiaru | Uzupełnia go osoba znająca rzeczywisty przebieg; nie wpisuj wartości domyślnej. |
+| Nieznana data przeglądu urządzenia | Zgłoś brak do osoby odpowiedzialnej; nie deklaruj sprzętu sprawnym. |
+| Alarm powtarza się podczas NIV | Natychmiast wezwij personel i zgłoś stan chorego; nie wyciszaj alarmu. |
+| Przyrząd do intubacji jest dostępny, ale brak uprawnionego operatora | Wezwij odpowiedni zespół, realizuj wyłącznie posiadane kompetencje ratunkowe. |
+| Wynik pulsoksymetru nie pasuje do stanu chorego | Zgłoś rozbieżność, nie opóźniaj oceny klinicznej; personel weryfikuje jakość sygnału i inne dane. |
+
+## 8. Karta zaliczenia
+
+Karta fikcyjnego zdarzenia: identyfikator scenariusza; godzina zauważenia pogorszenia; obserwowane objawy; sprzęt i stan danych; zgłoszenie do zespołu; godzina potwierdzenia; odpowiedzialna osoba; brakujące informacje; wynik symulacji. Ocena 0–2 pkt za pięć elementów: rozpoznanie alarmu, identyfikacja sprzętu, rozróżnienie wentylacji i utlenowania, komunikacja, zachowanie granic kompetencji. Zaliczenie 8/10 bez błędu krytycznego. Błędem krytycznym jest opóźnienie wezwania pomocy lub próba samodzielnego wykonania procedury specjalistycznej.
+
+## 9. Piśmiennictwo
+
+1. European Resuscitation Council. Guidelines 2025, w tym Adult Advanced Life Support i First Aid. https://www.erc.edu/science-research/guidelines/guidelines-2025
+2. World Health Organization. Oxygen: medical devices and systems. https://www.who.int/teams/health-product-policy-and-standards/assistive-and-medical-technology/medical-devices/oxygen
+3. British Thoracic Society. Guideline: oxygen use in healthcare and emergency settings. https://www.brit-thoracic.org.uk/clinical-resources/guidelines/emergency-oxygen/
+4. British Thoracic Society. Recommendations on oxygen toxicity and patient safety. 2026. https://www.brit-thoracic.org.uk/about-us/news/2026/bts-recommends-a-suite-of-patient-safety-measures-in-light-of-oxygen-toxicity-review/
+5. Rochwerg B i wsp. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50:1602426. https://www.thoracic.org/statements/resources/cc/niv-guidelines.pdf
+
+Dostęp do źródeł: 24.12.2026. Nie przeprowadzono rzeczywistych ćwiczeń z urządzeniami ani walidacji klinicznej.
