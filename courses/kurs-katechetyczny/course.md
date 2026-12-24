@@ -3804,7 +3804,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 68.3. Rozpoznawanie potrzeb duchowych
 - Plik: `68_03_rozpoznawanie_potrzeb_duchowych.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (971 słów, 3 pracownie, 6 przypadków i Mermaid). Recenzja i Moodle otwarte. [Materiał](68_03_rozpoznawanie_potrzeb_duchowych.md).
 
 #### 68.4. Przygotowanie miejsca celebracji
 - Plik: `68_04_przygotowanie_miejsca_celebracji.md`
