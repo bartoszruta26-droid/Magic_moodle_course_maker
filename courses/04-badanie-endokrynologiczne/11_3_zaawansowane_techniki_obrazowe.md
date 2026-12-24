@@ -1,0 +1,74 @@
+# 11.3. Zaawansowane techniki obrazowe
+
+*Materiał edukacyjny do recenzji radiologa i endokrynologa. Używamy wyłącznie fikcyjnych opisów i obliczeń; bez wykonywania badań, narażenia na promieniowanie, podawania kontrastu i samodzielnego rozpoznawania chorób.*
+
+## Cele
+
+Uczestnik porównuje USG wysokiej rozdzielczości, elastografię, wybrane badania kontrastowe, MRI, SPECT/CT, PET/CT i PET/MR. Potrafi określić pytanie diagnostyczne, rozpoznać ograniczenia metody, sprawdzić metadane jakości i wykonać proste obliczenia na syntetycznych danych. Rozróżnia ocenę morfologii, aktywności hormonalnej i charakterystykę molekularną. Nie kwalifikuje pacjentów do badań, nie ustala protokołów ani leczenia.
+
+## 1. Jak dobiera się metodę?
+
+Zaawansowana technika nie musi być najlepszą metodą początkową. W diagnostyce endokrynologicznej istotne jest, czy bada się budowę narządu, lokalizację źródła wydzielania, zmianę wielkości, funkcję albo cechę molekularną. Wynik obrazu należy zestawiać z wywiadem, badaniami hormonalnymi i celem konsultacji. Wybór metody zależy też od ryzyka, dostępności oraz możliwości uzyskania informacji zmieniającej postępowanie.
+
+| Technika | Przykładowy cel | Ograniczenie |
+|---|---|---|
+| USG wysokiej rozdzielczości | Ocena budowy tarczycy i węzłów szyi | Zależność od operatora, lokalizacji i warunków |
+| Elastografia | Ocena cech mechanicznych tkanki | Wynik zależy od metody, ucisku, rodzaju zmiany; nie stanowi rozpoznania histologicznego |
+| CEUS | Ocena wzorca wzmocnienia w wybranym wskazaniu | Ograniczenia wskazań, dostępności i dopuszczenia środka kontrastowego |
+| MRI | Ocena tkanek miękkich, np. okolicy siodła tureckiego | Bezpieczeństwo implantów, ruch, dobór sekwencji |
+| PET/CT, PET/MR | Połączenie informacji ze znacznika z anatomią | Wychwyt zależny od znacznika i biologii; PET wykorzystuje promieniowanie jonizujące |
+| SPECT/CT | Lokalizacja rozkładu radiofarmaceutyku z korelacją anatomiczną | Ograniczona rozdzielczość, artefakty, narażenie |
+| Obrazowanie śródoperacyjne | Wsparcie doświadczonego zespołu operacyjnego | Nie jest samodzielnym narzędziem kwalifikacji ani dowodem usunięcia całej choroby |
+
+Wytyczne ETA dotyczące guzków tarczycy podkreślają znaczenie USG, oceny ryzyka oraz korelacji z innymi danymi [1]. Elastografia i kontrastowe USG mogą być technikami uzupełniającymi w odpowiednim kontekście, lecz nie zamieniają podstawowej oceny ultrasonograficznej na pewny wynik histopatologiczny. W przypadkach podejrzenia gruczolaka przysadki ACR opisuje znaczenie odpowiednio dobranego MRI [2]. Wytyczne ESE dla przypadkowo wykrytych zmian nadnerczy rozróżniają cechy obrazowe od oceny czynności hormonalnej [3]. SSTR PET w guzach neuroendokrynnych ma zastosowania określone w standardzie SNMMI/EANM [4]; wychwyt znacznika nie jest sam w sobie dowodem wydzielania konkretnego hormonu.
+
+## 2. Pracownia A: pytanie diagnostyczne (25 minut)
+
+Na fikcyjnych kartach wybierz kluczowe pytanie, opisz informacje brakujące oraz wskaż specjalistę odpowiedzialnego za dobór badania. Nie wybieraj dawki, radiofarmaceutyku, parametrów skanowania ani czynności śródoperacyjnych.
+
+```mermaid
+flowchart TD
+ A["Pytanie diagnostyczne"] --> B["Dane hormonalne i kliniczne"]
+ B --> C["Dobór badania przez właściwy zespół"]
+ C --> D["Ocena bezpieczeństwa i jakości"]
+ D --> E["Korelacja wyników i ograniczeń"]
+```
+
+Opis: technikę dobiera się do pytania klinicznego, z uwzględnieniem bezpieczeństwa i innych danych.
+
+## 3. Pracownia B: obliczenia i porównywalność (25 minut)
+
+**Przykład 1:** syntetyczny guzek ma wymiary 10 × 8 × 6 mm. Przy założeniu elipsoidy, objętość szacunkowa wynosi π/6 × 10 × 8 × 6 = około 251,3 mm³, czyli 0,251 mL. Dla wymiarów 11 × 8 × 6 mm objętość wynosi około 276,5 mm³ (0,276 mL). Wzrost szacunkowy wynosi 10%, ale nie dowodzi klinicznie istotnego wzrostu. Mała różnica wymiaru może wynikać z płaszczyzny i błędu pomiaru; kryteria zmian powinny wynikać z właściwych wytycznych.
+
+**Przykład 2:** fikcyjna zmiana nadnercza opisana na CT w fazie bez kontrastu ma 8 HU; inny opis podaje 45 HU po kontraście. Nie wolno porównywać tych wartości jako dwóch pomiarów tej samej cechy bez rozpoznania fazy badania. Wytyczne ESE 2023 odnoszą kryterium ≤10 HU do jednorodnej zmiany w CT bez kontrastu [3]. Nie oznacza to automatycznego zwolnienia z oceny hormonalnej ani możliwości wnioskowania z obrazu po kontraście.
+
+**Przykład 3:** fikcyjny wskaźnik ilościowy obrazu wynosi 40 jednostek, później 44. Zmiana względna 4/40 ×100% = 10%. Należy sprawdzić tę samą metodę, rekonstrukcję i segmentację. Radiomika wykorzystuje ilościowe cechy obrazu; IBSI opisuje ich standaryzację [5]. Sama obecność algorytmu ani zmiana wskaźnika nie dowodzą poprawy rozpoznania; potrzebna jest niezależna walidacja kliniczna.
+
+## 4. Pracownia C: sześć przypadków (30 minut)
+
+| Fikcyjna sytuacja | Rozwiązanie dydaktyczne |
+|---|---|
+| Guzek tarczycy ma opis sztywności, lecz brak klasyfikacji ryzyka USG | Zaznaczyć ograniczenie i potrzebę pełnej oceny przez specjalistę. |
+| Podejrzenie zaburzeń przysadki, nieznany typ implantu | Nie kwalifikować samodzielnie do MRI; zgłosić potrzebę weryfikacji bezpieczeństwa. |
+| Zmiana nadnercza ma opis HU bez fazy | Ustalić metadane; nie stosować kryterium CT bez kontrastu do dowolnego obrazu. |
+| Wynik PET wykazuje wychwyt znacznika | Nie utożsamiać z wydzielaniem hormonu; odnieść do rodzaju znacznika i danych klinicznych. |
+| Osoba zgłasza przebytą reakcję na kontrast | Przekazać zespołowi radiologicznemu; nie proponować samodzielnej premedykacji. |
+| Model radiomiczny zwraca prawdopodobieństwo 90% | Sprawdzić populację, kalibrację i walidację; nie utożsamiać wyniku z pewnością rozpoznania. |
+
+## 5. Bezpieczeństwo i dokumentacja
+
+W realnych badaniach bezpieczeństwo pola magnetycznego, implantów i kontrastu wymaga specjalistycznej kwalifikacji [6–7]. Nie wprowadzamy osób ani urządzeń do pracowni MRI, nie podajemy kontrastu, nie wykonujemy żadnych pomiarów na pacjencie. Przy nagłym ciężkim pogorszeniu, np. nagłym bólu głowy z zaburzeniami widzenia lub świadomości, konieczna jest pilna ocena medyczna, nie samodzielne planowanie badań.
+
+Karta raportu EDU: identyfikator, narząd, pytanie, technika, faza, jednostki, ograniczenia, brakujące metadane, wskazanie osoby odpowiedzialnej. Punktacja 0–2 za dobór pytania, metodę, poprawność rachunków, ograniczenia, bezpieczeństwo i eskalację. Próg 10/12 z zaliczonym bezpieczeństwem. Materiał nie nadaje kwalifikacji do obrazowania.
+
+## Bibliografia
+
+1. ETA. [Clinical Practice Guidelines for thyroid nodule management](https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/). 2023.
+2. ACR. [Appropriateness Criteria: Neuroendocrine Imaging](https://acsearch.acr.org/docs/69485/Narrative/).
+3. ESE/ENSAT. [Clinical practice guidelines on management of adrenal incidentalomas](https://academic.oup.com/ejendo/article/189/1/G1/7198474). 2023.
+4. Hope TA i wsp. [SNMMI/EANM Practice Guideline for SSTR PET](https://pubmed.ncbi.nlm.nih.gov/36725249/). J Nucl Med. 2023;64:204–210.
+5. [Image Biomarker Standardisation Initiative](https://ibsi.readthedocs.io/en/latest/).
+6. ACR. [MR Safety Resources](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/radiology-safety/mr-safety).
+7. ACR. [Manual on Contrast Media](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual).
+
+*Przed publikacją: niezależna recenzja kliniczna i radiologiczna oraz próba importu Moodle.*
