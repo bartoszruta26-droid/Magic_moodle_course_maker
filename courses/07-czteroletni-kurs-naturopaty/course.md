@@ -284,6 +284,7 @@
 - **Moduł 117:** Specjalizacja – naturopatia zielarsko-dietetyczna
   - [117.1. Specjalizacja – naturopatia zielarsko-dietetyczna – materiał praktyczny](117_1_specjalizacja_naturopatia_zielarsko_dietetyczna.md) (do recenzji)
 - **Moduł 118:** Specjalizacja – naturopatia psychologiczno-zajęciowa
+  - [118.1. Specjalizacja – naturopatia psychologiczno-zajęciowa – materiał praktyczny](118_1_specjalizacja_naturopatia_psychologiczno_zajeciowa.md) (do recenzji)
 - **Moduł 119:** Specjalizacja – naturopatia duchowo-relaksacyjna
 - **Moduł 120:** Specjalizacja – naturopatia rodzinna, środowiskowa i społeczna
 
