@@ -2565,7 +2565,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.5. Kolekta
 - Plik: `46_05_kolekta.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (619 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](46_05_kolekta.md)
 
 #### 46.6. Pierwsze czytanie
 - Plik: `46_06_pierwsze_czytanie.md`
