@@ -115,6 +115,7 @@
 - **Moduł 38:** Masaż klasyczny i masaż leczniczy
   - [38.1. Masaż klasyczny i masaż leczniczy – przygotowanie, kwalifikacja i dokumentowanie](38_1_masaz_klasyczny_i_masaz_leczniczy.md) – opracowanie praktyczne do recenzji.
 - **Moduł 39:** Masaż specjalistyczny
+  - [39.1. Masaż specjalistyczny – dobór celu, bezpieczeństwo i ocena efektu](39_1_masaz_specjalistyczny.md) – opracowanie praktyczne do recenzji.
 - **Moduł 40:** Drenaż limfatyczny i terapia przeciwobrzękowa
 - **Moduł 41:** Terapia manualna i techniki pracy z tkankami miękkimi
 - **Moduł 42:** Kinezyterapia – ćwiczenia miejscowe proste
