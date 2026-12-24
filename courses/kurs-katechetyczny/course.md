@@ -4746,7 +4746,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 88.6. Podział obowiązków
 - Plik: `88_06_podzial_obowiazkow.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (958 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](88_06_podzial_obowiazkow.md)
 
 #### 88.7. Majątek i dziedziczenie
 - Plik: `88_07_majatek_i_dziedziczenie.md`
