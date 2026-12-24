@@ -959,7 +959,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 16.10. Odróżnienie charyzmatu od urzędu
 - Plik: `16_10_odroznienie_charyzmatu_od_urzedu.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, sześć źródeł i Mermaid. Recenzja i Moodle otwarte. [Materiał](16_10_odroznienie_charyzmatu_od_urzedu.md).
 
 #### 16.11. Owoce Ducha Świętego
 - Plik: `16_11_owoce_ducha_swietego.md`
