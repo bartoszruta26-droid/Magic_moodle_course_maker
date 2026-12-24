@@ -5184,7 +5184,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 97.4. Rozwój cnót
 - Plik: `97_04_rozwoj_cnot.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (710 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](97_04_rozwoj_cnot.md)
 
 #### 97.5. Ochrona przed skrupułami
 - Plik: `97_05_ochrona_przed_skrupulami.md`
