@@ -951,7 +951,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 16.8. Bojaźń Boża i jej właściwe rozumienie
 - Plik: `16_08_bojazn_boza_i_jej_wlasciwe_rozumienie.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, siedem źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](16_08_bojazn_boza_i_jej_wlasciwe_rozumienie.md).
 
 #### 16.9. Charyzmaty zwyczajne i nadzwyczajne
 - Plik: `16_09_charyzmaty_zwyczajne_i_nadzwyczajne.md`
