@@ -3322,7 +3322,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 58.7. Rozgrzeszenie indywidualne
 - Plik: `58_07_rozgrzeszenie_indywidualne.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (648 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](58_07_rozgrzeszenie_indywidualne.md)
 
 #### 58.8. Rozgrzeszenie ogólne w przypadkach przewidzianych prawem
 - Plik: `58_08_rozgrzeszenie_ogolne_w_przypadkach_przewidzianych_prawem.md`
