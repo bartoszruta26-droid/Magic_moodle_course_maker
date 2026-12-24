@@ -148,6 +148,7 @@
 - **Moduł 77:** Tradycyjna medycyna europejska i słowiańska
   - [77.1. Tradycyjna medycyna europejska i słowiańska – dokumentowanie dziedzictwa i ocena bezpieczeństwa](77_1_tradycyjna_medycyna_europejska_i_slowianska.md) – opracowanie praktyczne do recenzji.
 - **Moduł 78:** Pozostałe tradycyjne systemy medyczne świata
+  - [78.1. Pozostałe tradycyjne systemy medyczne świata – warsztat porównawczy, szacunek kulturowy i bezpieczeństwo](78_1_pozostale_tradycyjne_systemy_medyczne_swiata.md) – opracowanie praktyczne do recenzji.
 - **Moduł 79:** Pozostałe metody medycyny komplementarnej
 
 ### Rok IV · Semestr VII
