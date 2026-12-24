@@ -975,7 +975,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 16.14. Siedem charyzmatów w Księdze XII
 - Plik: `16_14_siedem_charyzmatow_w_ksiedze_xii.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (938 słów, 3 pracownie, 7 przypadków i Mermaid). Katalog XII zweryfikowany; recenzja i Moodle otwarte. [Materiał](16_14_siedem_charyzmatow_w_ksiedze_xii.md).
 
 #### 16.15. Kryteria odpowiedzialnego rozeznawania darów i doświadczeń religijnych
 - Plik: `16_15_kryteria_odpowiedzialnego_rozeznawania_darow_i_doswiadczen_religijnych.md`
