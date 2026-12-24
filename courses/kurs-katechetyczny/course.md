@@ -1033,7 +1033,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 17.8. Słowo Boże w obrzędach
 - Plik: `17_08_slowo_boze_w_obrzedach.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (616 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](17_08_slowo_boze_w_obrzedach.md)
 
 #### 17.9. Rola zgromadzenia wiernych
 - Plik: `17_09_rola_zgromadzenia_wiernych.md`
