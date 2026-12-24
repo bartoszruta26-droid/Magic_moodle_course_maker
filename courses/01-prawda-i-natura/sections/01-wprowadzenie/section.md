@@ -31,7 +31,7 @@ Po ukończeniu tej sekcji uczestnik będzie potrafił:
 | Prawo Naturalne | page | 25 min | Zasady prawa naturalnego i ich zastosowanie |
 | Źródła i materiały | url | 10 min | Linki do dokumentów Kościoła |
 | [Dokument PDF](file-01-dokument.pdf) | file | 15 min lektury + ćwiczenia | Arkusz analizy twierdzeń, 6 stacji i klucz; [wersja tekstowa](file-01-dokument.md) |
-| Folder z materiałami | folder | 30 min | Dodatkowe zasoby edukacyjne |
+| Folder z materiałami | folder | 30 min | [Prawo naturalne w praktyce](folder-01-materialy/material-01.pdf) ([tekst](folder-01-materialy/material-01.md)); [Sumienie i odpowiedzialny wybór](folder-01-materialy/material-02.pdf) ([tekst](folder-01-materialy/material-02.md)) |
 | Quiz sprawdzający | quiz | 20 min | Test wiedzy z sekcji |
 | Lekcja interaktywna | lesson | 20 min | Scenariusz rozgałęziony z pytaniami |
 | Zadanie esejowe | assignment | 60 min | Praca pisemna do oceny |
