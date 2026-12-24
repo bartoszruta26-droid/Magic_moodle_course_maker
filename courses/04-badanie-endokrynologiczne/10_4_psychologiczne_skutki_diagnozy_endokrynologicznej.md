@@ -1,0 +1,122 @@
+# 10.4. Psychologiczne skutki diagnozy endokrynologicznej
+
+> Opracowanie dydaktyczne do recenzji klinicznej. Wszystkie historie i karty są fikcyjne. Ćwiczenia dotyczą komunikacji, obserwacji funkcjonowania i organizacji wsparcia, nie diagnozowania zdrowia psychicznego ani samodzielnego leczenia.
+
+## 1. Cele i przygotowanie
+
+Rozpoznanie choroby hormonalnej zmienia nie tylko sposób opieki nad organizmem, lecz także wyobrażenia o przyszłości, poczucie bezpieczeństwa, relacje i codzienne zadania. Może przynosić ulgę po długim okresie niepewności, a równocześnie lęk przed leczeniem lub utratą samodzielności. Reakcje są zróżnicowane: nie istnieje obowiązkowa kolejność etapów adaptacji ani termin, po którym osoba powinna już zaakceptować rozpoznanie. Żal po utracie dotychczasowego zdrowia nie jest sam przez się dowodem zaburzenia psychicznego.
+
+Uczestnik nauczy się rozpoznawać potrzeby informacyjne, emocjonalne i organizacyjne; odróżniać obciążenie związane z chorobą od podejrzenia współistniejącego zaburzenia; formułować nieoceniające pytania; dokumentować priorytety pacjenta i organizować przekaz do odpowiedniego specjalisty.
+
+Przygotuj trzy wydrukowane karty przypadków, zegar, kartę planu oraz kartkę dla obserwatora. W trójkach uczestnicy zmieniają role osoby z fikcyjnym rozpoznaniem, rozmówcy i obserwatora. Nikt nie ujawnia własnej historii choroby. Każdy może zrezygnować z odgrywania trudnego scenariusza i przeanalizować go pisemnie.
+
+## 2. Pracownia A: pierwsza rozmowa po rozpoznaniu
+
+W pierwszej rozmowie celem nie jest przekazanie całego podręcznika medycznego, lecz sprawdzenie, co osoba rozumie, czego się obawia i jakiego rodzaju wsparcia potrzebuje. NICE podkreśla znaczenie uzgadniania decyzji i sprawdzania zrozumienia informacji [1]. 
+
+| Obszar | Przykładowe pytanie | Co dokumentować |
+|---|---|---|
+| Rozumienie | Co zostało Pani/Panu wyjaśnione? | Treść zrozumiana, pytania otwarte |
+| Emocje | Co jest teraz najtrudniejsze? | Wypowiedź osoby, bez etykiety diagnostycznej |
+| Codzienność | Co może utrudnić realizację uzgodnionego planu? | Konkretna przeszkoda i jej kontekst |
+| Sprawczość | Od czego chce Pani/Pan zacząć? | Priorytet wybrany przez osobę |
+| Wsparcie | Czy chce Pani/Pan zaprosić kogoś do rozmowy? | Zgoda i granice przekazywania informacji |
+
+Przebieg symulacji (12 minut):
+
+1. Zaproponuj spokojne miejsce i uzgodnij cel kontaktu. Zapytaj o gotowość do rozmowy.
+2. Pozwól osobie odpowiedzieć bez przerywania. Odzwierciedl konkretną emocję, nie interpretując jej przyczyny.
+3. Oddziel informacje przekazane przez lekarza od informacji, które dopiero wymagają wyjaśnienia. Nie dopowiadaj rokowania ani nie obiecuj uniknięcia powikłań.
+4. Zapisz najwyżej dwa pytania do zespołu prowadzącego. Ustal, gdzie uzyskać odpowiedź i kiedy wrócić do sprawy.
+5. Zastosuj teach-back: poproś osobę, aby własnymi słowami opowiedziała, co zrobi w następnej kolejności. Jeżeli nie rozumie, popraw sposób wyjaśnienia zamiast oceniać jej pamięć.
+6. Zapytaj, czy chce mieć plan na piśmie. Ustal, komu wolno go przekazać.
+
+Przykład: „Rozumiem, że obawia się Pan utraty możliwości pracy. Nie mogę przewidzieć przebiegu choroby, ale możemy zapisać to pytanie do lekarza i zastanowić się, jakie obowiązki już dziś są dla Pana trudne”.
+
+## 3. Pracownia B: mapa obciążenia i zasobów
+
+W cukrzycy odrębnie analizuje się m.in. obciążenie codziennym zarządzaniem chorobą, obawy przed hipoglikemią, nastrój i dostęp do wsparcia. Wynik przesiewowy nie zastępuje oceny klinicznej. Standard ADA podkreśla potrzebę rozpoznawania problemów psychospołecznych oraz kierowania do odpowiednio przygotowanych specjalistów [2,3]. W innych chorobach nie wolno mechanicznie stosować narzędzi opracowanych wyłącznie dla cukrzycy.
+
+| Domena | Przykład trudności | Możliwy zasób organizacyjny |
+|---|---|---|
+| Informacyjna | Niejasne pojęcia w karcie leczenia | Lista pytań, edukator diabetologiczny |
+| Zawodowa | Zmianowy czas pracy | Rozmowa z zespołem o wykonalności planu |
+| Społeczna | Ukrywanie choroby wobec znajomych | Zaufana osoba, wsparcie rówieśnicze według preferencji |
+| Emocjonalna | Obawa przed przyszłością | Konsultacja psychologiczna |
+| Materialna | Trudność w transporcie do poradni | Informacja o dostępnych formach pomocy |
+| Obraz ciała | Wstyd w związku ze zmianą wyglądu | Rozmowa bez ocen i konsultacja specjalistyczna |
+
+Wpisz w kartę jedno zdanie pacjenta, jego własny cel i jeden możliwy zasób. Nie zakładaj, że obecność rodziny oznacza dostępność wsparcia, ani że trudność w leczeniu wynika z braku motywacji. Przy rozpoznaniu PCOS można spotkać problemy związane z obrazem ciała, stygmatyzacją masy ciała i zdrowiem psychicznym; międzynarodowe wytyczne zalecają uwzględnianie tych obszarów [4]. Nie redukuj osoby do masy ciała, płodności czy wyglądu.
+
+```mermaid
+flowchart TD
+ A["Nowe rozpoznanie"] --> B["Potrzeby i priorytety osoby"]
+ B --> C["Informacja i uzgodnienie kolejnego kroku"]
+ B --> D["Bariery codzienne i dostępne zasoby"]
+ B --> E["Objawy wymagające oceny specjalistycznej"]
+ C --> F["Zapis planu i termin przeglądu"]
+ D --> F
+ E --> G["Przekaz do odpowiedniego zespołu"]
+ G --> F
+```
+
+Opis alternatywny: po rozpoznaniu identyfikuje się trzy równoległe obszary potrzeb: informację, organizację codzienności i wskazania do oceny specjalistycznej. Plan obejmuje dalszy kontakt i przegląd uzgodnień.
+
+## 4. Pracownia C: sześć fikcyjnych sytuacji
+
+| Przypadek | Informacja kluczowa | Odpowiedź oczekiwana |
+|---|---|---|
+| A. Nowa cukrzyca typu 1 | „Boję się zasnąć, bo nie wiem, co zrobić przy alarmie urządzenia” | Uznaj obawę; zorganizuj edukację według indywidualnego planu zespołu, nie ustalaj własnych progów ani dawek. |
+| B. Niedoczynność tarczycy | Osoba nadal czuje znużenie i obniżenie nastroju po rozpoznaniu | Nie przypisuj wszystkich objawów tarczycy; zaproponuj ocenę medyczną i psychospołeczną. |
+| C. PCOS | Pacjentka unika wizyt po komentarzach o wyglądzie | Zapytaj o preferowany sposób omawiania zdrowia; nie żądaj ważenia podczas warsztatu. |
+| D. Choroba przysadki | Niepewność co do możliwości powrotu do pracy | Zapisz ograniczenia zgłaszane przez osobę, skieruj pytania o zdolność do pracy do właściwych specjalistów. |
+| E. Niedoczynność nadnerczy | Nasilone wymioty, osłabienie i zaburzenia świadomości | Podejrzenie stanu pilnego; wezwij pomoc ratunkową. Nie tłumacz objawów stresem i nie odraczaj pomocy. |
+| F. Przewlekła choroba hormonalna | Osoba mówi o zamiarze odebrania sobie życia | Potraktuj wypowiedź poważnie, zapewnij pilny kontakt ze służbami; przy bezpośrednim zagrożeniu 112 lub 999. Nie pozostawiaj osoby samej, jeżeli można przy niej bezpiecznie pozostać [5,6]. |
+
+Zadanie: dla każdego przypadku zapisz jedno zdanie empatycznej odpowiedzi, jedną informację niezbędną do dalszego przekazu oraz następny krok. W A i E nie wolno prowadzić prób klinicznych. W F wykorzystaj pisemny scenariusz; nie symuluj czynności samouszkadzających i nie pytaj uczestników o ich doświadczenia osobiste.
+
+### 4.1. Przykładowy przekaz
+
+Sytuacja: fikcyjna osoba po rozpoznaniu cukrzycy zgłasza trudności ze snem z powodu obaw o bezpieczeństwo.
+
+Tło: nie rozumie udostępnionej instrukcji alarmów i nie wie, do kogo zadzwonić z pytaniem.
+
+Ocena opisowa: przekazuje, że obawa utrudnia odpoczynek; nie stawiamy rozpoznania lęku ani nie oceniamy poprawności dawek.
+
+Prośba: edukator lub lekarz powinien przejrzeć z osobą jej indywidualny plan, omówić pytania i ustalić dalsze wsparcie.
+
+## 5. Karta przeglądu adaptacji
+
+| Pole | Wypełnienie przykładowe |
+|---|---|
+| Priorytet osoby | Chcę wrócić do spokojnego snu |
+| Zadanie wybrane wspólnie | Zapisać trzy pytania o obsługę urządzenia |
+| Odpowiedzialność | Osoba zapisuje pytania; zespół omawia odpowiedzi |
+| Termin | Uzgodniona konsultacja |
+| Bariera | Niedostępność instrukcji w zrozumiałej formie |
+| Sygnał zmiany planu | Nasilenie objawów lub zagrożenie bezpieczeństwa |
+| Przegląd | Czy uzgodnione pytania zostały omówione? Co nadal pozostaje trudne? |
+
+Praktyczna ocena postępu może obejmować realizację uzgodnionych działań, nie wymaga jednak śledzenia prywatnych informacji o nastroju poza celem opieki. Przykład obliczeniowy: z czterech uzgodnionych pytań zespół wyjaśnił trzy. To 3/4 = 75% pytań, nie 75% poprawy zdrowia. Pozostałe pytanie trzeba zachować do dalszej rozmowy.
+
+## 6. Pytania kontrolne, klucz i kryteria
+
+1. Czy ulga i lęk mogą wystąpić równocześnie? **Tak**, emocje nie muszą przebiegać etapami.
+2. Co odróżnia wynik przesiewowy od rozpoznania? **Rozpoznanie wymaga odpowiedniej oceny specjalistycznej.**
+3. Pacjent nie rozumie instrukcji. Czy należy poprosić go o ponowne odczytanie bez wyjaśnienia? **Nie**, zmień sposób komunikacji, potem sprawdź rozumienie.
+4. Czy wolno informować rodzinę bez uzgodnienia? **Nie jako rutynę**; respektuj zgodę, poufność i obowiązujące wyjątki prawne.
+5. Jak udokumentować obawę bez nadinterpretacji? **Zapisz wypowiedź, wpływ na funkcjonowanie i uzgodniony krok.**
+6. Jak reagować na nagłe zaburzenia świadomości? **Przerwij rozmowę i uruchom właściwą procedurę ratunkową.**
+
+Ocena: komunikacja 4 pkt, rozpoznanie granic kompetencji 4 pkt, identyfikacja barier i zasobów 4 pkt, dokumentacja 4 pkt, bezpieczne przekazanie do zespołu 4 pkt. Wynik 16/20 i brak błędu krytycznego stanowią zaliczenie edukacyjnej symulacji. Błędem krytycznym jest zignorowanie zagrożenia życia, samodzielne zmienianie leczenia lub wywieranie presji na ujawnienie wrażliwych danych. W razie błędu prowadzący omawia sytuację i umożliwia powtórzenie ćwiczenia.
+
+## 7. Bibliografia
+
+1. National Institute for Health and Care Excellence. Shared decision making. NICE guideline NG197. 2021. [Wytyczne](https://www.nice.org.uk/guidance/ng197).
+2. American Diabetes Association Professional Practice Committee. Facilitating positive health behaviors and well-being to improve health outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [Rozdział 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
+3. American Diabetes Association Professional Practice Committee. Comprehensive medical evaluation and assessment of comorbidities: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [Rozdział 4](https://diabetesjournals.org/care/article/50/Supplement_1/S64/173036/4-Comprehensive-Medical-Evaluation-and-Assessment).
+4. Monash University i partnerzy. International evidence-based guideline for the assessment and management of polycystic ovary syndrome 2023. [Wytyczne, część psychospołeczna](https://www.monash.edu/__data/assets/pdf_file/0003/3379521/Evidence-Based-Guidelines-2023.pdf).
+5. World Health Organization, War Trauma Foundation, World Vision International. Psychological first aid: guide for field workers. Geneva: WHO; 2011. [Podręcznik](https://www.who.int/publications/i/item/9789241548205). Zasady wsparcia kryzysowego, nie protokół terapii chorób hormonalnych.
+6. Ministerstwo Zdrowia. Pogotowie i numer alarmowy. [Pacjent.gov.pl](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
+
+Źródła sprawdzono 24.12.2026. Następny temat programu: 10.5. Zaburzenia odżywiania i ich związek z hormonami. Przed publikacją wymagane są niezależna recenzja kliniczna i kontrola importu Moodle.
