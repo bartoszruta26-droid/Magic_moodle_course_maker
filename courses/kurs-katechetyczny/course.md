@@ -373,8 +373,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `07_00_prawo_naturalne_i_integralna_godnosc_czlowieka.md`
 
 #### 7.1. Człowiek jako osoba, a nie przedmiot władzy
-- Plik: `07_01_czlowiek_jako_osoba_a_nie_przedmiot_wladzy.md`
-- Status: do opracowania
+- Plik: [07_01_czlowiek_jako_osoba_a_nie_przedmiot_wladzy.md](07_01_czlowiek_jako_osoba_a_nie_przedmiot_wladzy.md)
+- Status: opracowanie praktyczne do recenzji (981 słów, 3 pracownie, 6 przypadków)
 
 #### 7.2. Przyrodzona wartość życia ludzkiego
 - Plik: `07_02_przyrodzona_wartosc_zycia_ludzkiego.md`
