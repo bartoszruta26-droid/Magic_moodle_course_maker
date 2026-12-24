@@ -42,6 +42,7 @@
 - **Moduł 6:** Histologia i embriologia
   - [6.1. Histologia i embriologia – praktyczny warsztat orientacji w tkankach i rozwoju człowieka](6_1_histologia_i_embriologia.md) – opracowanie praktyczne do recenzji.
 - **Moduł 7:** Anatomia prawidłowa człowieka
+  - [7.1. Anatomia prawidłowa człowieka – orientacja przestrzenna, nazewnictwo i praca z modelem](7_1_anatomia_prawidlowa_czlowieka.md) – opracowanie praktyczne do recenzji.
 - **Moduł 8:** Fizjologia człowieka
 - **Moduł 9:** Biochemia medyczna
 - **Moduł 10:** Biofizyka i bioelektryczność organizmu
