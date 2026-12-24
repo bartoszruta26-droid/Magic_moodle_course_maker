@@ -5619,7 +5619,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 107.2. Teksty chrzcielne
 - Plik: `107_02_teksty_chrzcielne.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (680 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](107_02_teksty_chrzcielne.md)
 
 #### 107.3. Teksty o Duchu Świętym
 - Plik: `107_03_teksty_o_duchu_swietym.md`
