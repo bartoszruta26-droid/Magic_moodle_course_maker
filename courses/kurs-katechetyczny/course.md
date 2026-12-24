@@ -1988,7 +1988,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 36.4. Więź z Kościołem i jego misją
 - Plik: `36_04_wiez_z_kosciolem_i_jego_misja.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (944 słowa, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](36_04_wiez_z_kosciolem_i_jego_misja.md)
 
 #### 36.5. Świadectwo wiary
 - Plik: `36_05_swiadectwo_wiary.md`
