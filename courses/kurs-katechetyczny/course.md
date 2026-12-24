@@ -955,7 +955,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 16.9. Charyzmaty zwyczajne i nadzwyczajne
 - Plik: `16_09_charyzmaty_zwyczajne_i_nadzwyczajne.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, pięć źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](16_09_charyzmaty_zwyczajne_i_nadzwyczajne.md).
 
 #### 16.10. Odróżnienie charyzmatu od urzędu
 - Plik: `16_10_odroznienie_charyzmatu_od_urzedu.md`
