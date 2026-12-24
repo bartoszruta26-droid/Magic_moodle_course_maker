@@ -378,8 +378,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (981 słów, 3 pracownie, 6 przypadków)
 
 #### 7.2. Przyrodzona wartość życia ludzkiego
-- Plik: `07_02_przyrodzona_wartosc_zycia_ludzkiego.md`
-- Status: do opracowania
+- Plik: [07_02_przyrodzona_wartosc_zycia_ludzkiego.md](07_02_przyrodzona_wartosc_zycia_ludzkiego.md)
+- Status: opracowanie praktyczne do recenzji (910 słów, 3 pracownie, 6 przypadków)
 
 #### 7.3. Prawo do życia i bezpieczeństwa
 - Plik: `07_03_prawo_do_zycia_i_bezpieczenstwa.md`
