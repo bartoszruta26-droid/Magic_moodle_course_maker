@@ -1027,7 +1027,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 17.7. Muzyka i śpiew liturgiczny
 - Plik: `17_07_muzyka_i_spiew_liturgiczny.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (709 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](17_07_muzyka_i_spiew_liturgiczny.md)
 
 #### 17.8. Słowo Boże w obrzędach
 - Plik: `17_08_slowo_boze_w_obrzedach.md`
