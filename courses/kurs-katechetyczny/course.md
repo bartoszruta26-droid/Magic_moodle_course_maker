@@ -5088,7 +5088,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 96.3. Adoracja
 - Plik: `96_03_adoracja.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (977 słów, 3 pracownie, 6 przypadków i Mermaid); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte. [Materiał](96_03_adoracja.md).
 
 #### 96.4. Rozważanie słowa Bożego
 - Plik: `96_04_rozwazanie_slowa_bozego.md`
