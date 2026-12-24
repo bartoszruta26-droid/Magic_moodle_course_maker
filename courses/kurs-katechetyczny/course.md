@@ -5605,7 +5605,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 107.1. Stworzenie i przymierza
 - Plik: `107_01_stworzenie_i_przymierza.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (670 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](107_01_stworzenie_i_przymierza.md)
 
 #### 107.2. Teksty chrzcielne
 - Plik: `107_02_teksty_chrzcielne.md`
