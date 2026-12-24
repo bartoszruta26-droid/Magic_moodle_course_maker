@@ -130,6 +130,7 @@
 - **Moduł 56:** Medycyna nefrologiczna i urologiczna
   - [56.1. Medycyna nefrologiczna i urologiczna – ciągłość opieki, samoopieka i bezpieczeństwo](56_1_medycyna_nefrologiczna_i_urologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 57:** Medycyna hematologiczna, immunologiczna i onkologiczna
+  - [57.1. Medycyna hematologiczna, immunologiczna i onkologiczna – ciągłość opieki i rozpoznawanie zagrożeń](57_1_medycyna_hematologiczna_immunologiczna_i_onkologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 58:** Medycyna ortopedyczna, traumatologiczna i reumatologiczna
 - **Moduł 59:** Medycyna dermatologiczna i kosmetologia medyczna
 - **Moduł 60:** Podologia medyczna – MED.06
