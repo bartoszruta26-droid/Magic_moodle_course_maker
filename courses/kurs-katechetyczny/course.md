@@ -963,7 +963,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 16.11. Owoce Ducha Świętego
 - Plik: `16_11_owoce_ducha_swietego.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, pięć źródeł i Mermaid. Recenzja i Moodle otwarte. [Materiał](16_11_owoce_ducha_swietego.md).
 
 #### 16.12. Błogosławieństwa z Kazania na Górze
 - Plik: `16_12_blogoslawienstwa_z_kazania_na_gorze.md`
