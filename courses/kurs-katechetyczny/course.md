@@ -1944,7 +1944,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 35.4. Duch Święty w życiu Syna Bożego
 - Plik: `35_04_duch_swiety_w_zyciu_syna_bozego.md`
-- Status: do opracowania
+- Status: szkic praktyczny, trzy pracownie, sześć przypadków, sześć źródeł i Mermaid. Pełny standard, recenzja i Moodle otwarte. [Materiał](35_04_duch_swiety_w_zyciu_syna_bozego.md).
 
 #### 35.5. Zesłanie Ducha Świętego w Pięćdziesiątnicę
 - Plik: `35_05_zeslanie_ducha_swietego_w_piecdziesiatnice.md`
