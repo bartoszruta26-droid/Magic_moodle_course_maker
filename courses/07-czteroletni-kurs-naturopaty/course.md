@@ -139,6 +139,7 @@
 - **Moduł 58:** Medycyna ortopedyczna, traumatologiczna i reumatologiczna
   - [58.1. Medycyna ortopedyczna, traumatologiczna i reumatologiczna – opieka wspierająca i powrót do funkcjonowania](58_1_medycyna_ortopedyczna_traumatologiczna_i_reumatologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 59:** Medycyna dermatologiczna i kosmetologia medyczna
+  - [59.1. Medycyna dermatologiczna i kosmetologia medyczna – bezpieczeństwo i edukacja](59_1_medycyna_dermatologiczna_i_kosmetologia_medyczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 60:** Podologia medyczna – MED.06
 - **Moduł 61:** Botanika medyczna i farmakognozja
 - **Moduł 62:** Zielarstwo praktyczne i technologia preparatów roślinnych
