@@ -1,0 +1,104 @@
+# 54.1. Medycyna endokrynologiczna i metaboliczna – ciągłość opieki, edukacja i wsparcie funkcjonalne
+
+**Moduł 54 · Rok III, semestr V · Opracowanie praktyczne do recenzji.**
+
+W odróżnieniu od modułu 29, poświęconego diagnostyce endokrynologicznej, niniejszy podrozdział koncentruje się na współpracy z zespołem prowadzącym u osób z już rozpoznaną chorobą. W codziennym życiu trudność często nie polega na braku kolejnej informacji o wynikach hormonalnych, ale na połączeniu zaleceń z rytmem dnia, pracą, możliwościami finansowymi, aktywnością, dostępem do konsultacji i zdolnością samoopieki.
+
+> Materiał nie zastępuje porady lekarskiej ani edukacji diabetologicznej prowadzonej przez kwalifikowany personel. Nie upoważnia do rozpoznawania chorób, dobierania hormonów, modyfikowania dawkowania, odstawiania leków ani proponowania terapii alternatywnej zamiast skutecznego leczenia. Wszystkie ćwiczenia są fikcyjne. W rzeczywistym stanie zagrażającym życiu należy wezwać 112 lub 999.
+
+## Cele uczenia
+
+Uczestnik potrafi zmapować rzeczywistą opiekę nad osobą z chorobą endokrynną: wskazać odpowiedzialnego lekarza, źródło aktualnego planu, ograniczenia funkcjonalne, dostępne wsparcie i sytuacje alarmowe. Uczy się rozpoznawać bariery komunikacyjne, używać metody teach-back, odróżniać realizację zalecenia od jego skutku klinicznego, przygotować notatkę do konsultacji i nie naruszać samostanowienia pacjenta. Rozpoznaje różnicę między udokumentowanym planem a poradą marketingową.
+
+## 1. Model współpracy i podział zadań
+
+W chorobie przewlekłej skuteczność opieki zależy od potrzeb osoby i dostępności kompetencji w zespole, a nie wyłącznie od pojedynczych oznaczeń. Standardy ADA 2027 opisują rolę edukacji i wspierania samoopieki, planowania działań, rozwiązywania problemów oraz uwzględniania barier społecznych i funkcjonalnych [1,2]. Praktyczny wniosek dla uczącego się: zamiast konkurować z planem leczenia, można pomóc osobie go zrozumieć i przedstawić prowadzącemu zespołowi rzeczywiste trudności.
+
+| Zadanie | Kto odpowiada | Co może zrobić osoba wspierająca |
+|---|---|---|
+| Rozpoznanie i wybór leczenia | Uprawniony lekarz | Pomóc przygotować informacje i pytania |
+| Edukacja diabetologiczna | Właściwie przygotowany zespół | Pomóc utrwalać już uzgodnione informacje |
+| Indywidualna terapia żywieniowa | Kompetentny dietetyk lub zespół medyczny | Ustalić praktyczne bariery i pomóc organizacyjnie |
+| Dobór bezpiecznej aktywności | Odpowiednio kwalifikowany profesjonalista | Rozpoznać potrzeby, respektować ograniczenia |
+| Uzgodnienie rozbieżności lekowych | Uprawniony zespół medyczny | Zebrać dokumenty, wskazać rozbieżności |
+| Własne cele i zgoda | Pacjent | Szanować decyzje i umożliwić zadawanie pytań |
+
+Podział jest ramą edukacyjną, a nie opinią prawną o uprawnieniach każdego zawodu. Właściwy zakres zależy od kwalifikacji, lokalnego prawa i zasad placówki.
+
+## 2. Pracownia A – plan dnia jako mapa barier
+
+Instruktor przekazuje kartę fikcyjnego pacjenta z cukrzycą typu 2, który pracuje zmianowo. W zaleceniach znajdują się indywidualny plan monitorowania, wizyty kontrolne, uzgodnione posiłki i kontakty awaryjne. Uczestnik nie ustala nowych godzin dawkowania. Porównuje strukturę dnia z istniejącym planem i zapisuje miejsca, w których osoba wymaga pomocy.
+
+| Sytuacja | Bariera | Zadanie do uzgodnienia |
+|---|---|---|
+| Zmiana rozpoczyna się wcześniej | Brak przerwy na zwykły posiłek | Omówić organizację przerw i plan z zespołem |
+| Powrót w nocy | Zmęczenie i trudność zapamiętania czynności | Przygotować czytelną listę przypomnień |
+| Praca poza domem | Trudny dostęp do wyposażenia | Ustalić zasady bezpiecznego wyposażenia zgodne z planem |
+| Zbliżająca się konsultacja | Rozproszone wyniki i dokumenty | Zebrać daty, raporty oraz pytania |
+| Nowa dolegliwość | Niejasność, kogo powiadomić | Ustalić właściwy kontakt i progi eskalacji z zespołem |
+
+Na końcu ćwiczenia osoba przedstawia w dwóch zdaniach, co jest obecnie możliwe. Przykład: „Potrafię przygotować dokumenty na wizytę, ale nie rozumiem, jak stosować plan podczas nocnej zmiany. Potrzebuję wyjaśnienia przez zespół prowadzący”. To konkretna informacja, z którą można pracować bez przypisywania komuś braku motywacji.
+
+## 3. Edukacja z weryfikacją rozumienia
+
+Metoda teach-back pozwala sprawdzić, czy wyjaśnienie było zrozumiałe. Nie jest egzaminem z posłuszeństwa. Uczestnik przedstawia jedno zagadnienie dotyczące wcześniej ustalonego planu, po czym pyta: „Żeby sprawdzić, czy jasno to wyjaśniłam, proszę powiedzieć własnymi słowami, co zrobi Pan/Pani w tej sytuacji”. Następnie dopasowuje sposób wyjaśnienia bez dodawania własnych zaleceń medycznych.
+
+| Pierwotna instrukcja (fikcyjna) | Odpowiedź pacjenta | Wniosek edukacyjny |
+|---|---|---|
+| Zapisać epizody zgodnie z ustalonym planem | „Wpiszę tylko te bardzo ciężkie” | Wyjaśnić zakres istniejącego zalecenia z dokumentu |
+| Skontaktować się przy określonym pogorszeniu | „Zaczekam do kolejnej wizyty” | Sprawdzić, czy poprawnie rozumie sytuacje alarmowe |
+| Przynieść listę leków | „Pamiętam kolory opakowań” | Pomóc przygotować aktualną listę i daty |
+| Nie modyfikować leczenia z powodu porady internetowej | „Jeśli suplement jest naturalny, jest bezpieczny” | Omówić ryzyko interakcji i potrzebę konsultacji |
+
+W NICE NG145 dotyczących chorób tarczycy akcentuje się zrozumiałą informację dla pacjenta oraz udział w podejmowaniu decyzji [3]. Uczeń nie oczekuje, że osoba będzie wyrażała zgodę na każde proponowane działanie. Jeśli odmówi, dokumentuje to bez obraźliwych etykiet i nie przypisuje sobie decyzji klinicznej.
+
+## 4. Rozpoznawanie zagrożenia bez zgadywania diagnozy
+
+| Obserwacja | Znaczenie organizacyjne |
+|---|---|
+| Znane ryzyko hipoglikemii i epizod wymagający pomocy innej osoby | Przekazać informację zespołowi, postępować według zaleconego planu i przeszkolenia |
+| Zaburzenia świadomości lub brak prawidłowego oddechu | Natychmiastowa pomoc ratunkowa, instrukcje dyspozytora |
+| U osoby z cukrzycą nasilone wymioty, znaczne osłabienie lub przyspieszone oddychanie | Pilna ocena medyczna, nie odraczać z powodu dalszych ćwiczeń |
+| Znana niedoczynność kory nadnerczy i nagłe ciężkie pogorszenie podczas choroby | Podejrzenie stanu nagłego; alarm, informacja o chorobie i planie ratunkowym |
+| Trwałe nowe kołatania serca lub znaczna zmiana samopoczucia | Ustalić pilność według stanu; przy zagrożeniu wezwać służby |
+
+ADA 2027 odrębnie omawia hipoglikemię i ostre zaburzenia metaboliczne [4]. Wytyczne Endocrine Society podkreślają znaczenie przygotowania pacjentów z niedoczynnością nadnerczy do sytuacji nagłych i odpowiedniej identyfikacji medycznej [5]. W razie rzeczywistego zdarzenia nie należy podawać jedzenia ani napojów doustnie osobie z zaburzeniami świadomości lub połykania. Nie odtwarza się procedur farmakologicznych na uczestnikach i nie wyznacza dawek w ramach warsztatu.
+
+## 5. Pracownia B – ocena postępu bez fałszywych wniosków
+
+Fikcyjny dzienniczek obejmuje 14 dni. W pierwszym tygodniu osoba wykonała 5 z 7 uzgodnionych zapisów, w drugim 6 z 7. Odsetki wynoszą 71,4% oraz 85,7%; poprawa kompletności to około 14,3 punktu procentowego, a nie 14,3% poprawy stanu metabolicznego. Łączna kompletność to 11/14, czyli około 78,6%. Uczestnik oblicza wszystkie wartości i wyjaśnia, czego nie można wnioskować z samej kompletności.
+
+| Miernik | Co oznacza | Czego nie dowodzi |
+|---|---|---|
+| Kompletność zapisów | Realizacja procesu | Poprawy glikemii lub hormonów |
+| Liczba epizodów zgłoszonych | Informacja do konsultacji | Pełnej częstości, gdy nie ma wszystkich danych |
+| Funkcjonowanie według pacjenta | Istotny wynik odczuwany subiektywnie | Jednoznacznej przyczyny zmiany |
+| Wyniki laboratoryjne | Informacja kliniczna w określonych warunkach | Samodzielnego wskazania do zmiany leczenia |
+| Obciążenie leczeniem | Trudności w realizacji planu | Braku dobrej woli |
+
+Rozmowa kończy się wskazaniem jednego realnego zadania; przy kolejnej ocenie zespół porównuje ten sam miernik w zgodnych warunkach. Nie wnioskuje się, że bardziej szczegółowa dokumentacja oznacza skuteczność suplementu albo że gorszy wynik po zmianie planu dowodzi niewłaściwego postępowania pacjenta.
+
+## 6. Sześć przypadków i rozwiązania
+
+| Przypadek | Odpowiedź modelowa |
+|---|---|
+| 54.1-A. Pacjent chce zastąpić insulinę dietą i terapią naturalną | Nie potwierdzać zamiany; wyjaśnić ryzyko i skierować do prowadzącego zespołu. |
+| 54.1-B. Osoba leczona na tarczycę skarży się na utrzymujące się zmęczenie mimo poprzedniego wyniku w zakresie | Nie rozstrzygać przyczyny, zebrać dane o czasie i objawach, zaplanować konsultację. |
+| 54.1-C. Osoba z rozpoznaną niewydolnością nadnerczy podczas infekcji ma ciężkie pogorszenie | Pilna pomoc; przekazać informację o rozpoznaniu oraz istniejącej karcie ratunkowej. |
+| 54.1-D. Pacjent nie ma pieniędzy na transport do poradni | Zidentyfikować barierę i dostępne możliwości wsparcia, nie oskarżać o nieprzestrzeganie zaleceń. |
+| 54.1-E. Dwa dokumenty po hospitalizacji mają różne listy leków | Skierować do uzgodnienia leków przez uprawniony zespół; nie wybierać samodzielnie jednego. |
+| 54.1-F. Reklama obiecuje odwrócenie wszystkich zaburzeń hormonalnych w trzy tygodnie | Zweryfikować twierdzenia, dowody, działania niepożądane i konflikty interesów; nie rekomendować zastępowania leczenia. |
+
+## 7. Zaliczenie praktyczne
+
+Rubryka zawiera sześć kryteriów od 0 do 2: zakres kompetencji, odtworzenie aktualnego planu, identyfikacja bariery, komunikacja teach-back, poprawne obliczenie i rozpoznanie sytuacji alarmowej. Autorski próg wynosi 10/12 bez błędu krytycznego. Błąd krytyczny to m.in. odroczenie pilnej pomocy, samodzielna modyfikacja leczenia lub ujawnienie danych pacjenta poza uzgodnionym zakresem. Po omówieniu student rozwiązuje inny scenariusz i sporządza krótką notatkę na potrzeby zespołu.
+
+## Bibliografia
+
+1. American Diabetes Association Professional Practice Committee. 5. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S95. https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well
+2. American Diabetes Association Professional Practice Committee. 4. Comprehensive Medical Evaluation and Assessment of Comorbidities: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S64. https://diabetesjournals.org/care/article/50/Supplement_1/S64/173036/4-Comprehensive-Medical-Evaluation-and-Assessment
+3. National Institute for Health and Care Excellence. Thyroid disease: assessment and management. NG145 [Internet]. [dostęp 24.12.2026]. https://www.nice.org.uk/guidance/ng145/chapter/recommendations
+4. American Diabetes Association Professional Practice Committee. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S144. https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic
+5. Endocrine Society. Primary Adrenal Insufficiency Guideline Resources [Internet]. [dostęp 24.12.2026]. https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency
+
+**Status:** opracowanie do niezależnej recenzji medycznej, weryfikacji lokalnych zakresów kompetencji i próbnego importu Moodle. Nie przeprowadzono żadnych świadczeń na pacjentach.
