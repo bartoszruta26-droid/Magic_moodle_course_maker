@@ -3814,7 +3814,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 68.5. Wsparcie rodziny
 - Plik: `68_05_wsparcie_rodziny.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (1017 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](68_05_wsparcie_rodziny.md)
 
 #### 68.6. Modlitwa przy łóżku chorego
 - Plik: `68_06_modlitwa_przy_lozku_chorego.md`
