@@ -289,6 +289,7 @@
 - **Moduł 118:** Specjalizacja – naturopatia psychologiczno-zajęciowa
   - [118.1. Specjalizacja – naturopatia psychologiczno-zajęciowa – materiał praktyczny](118_1_specjalizacja_naturopatia_psychologiczno_zajeciowa.md) (do recenzji)
 - **Moduł 119:** Specjalizacja – naturopatia duchowo-relaksacyjna
+  - [119.1. Specjalizacja – naturopatia duchowo-relaksacyjna – materiał praktyczny](119_1_specjalizacja_naturopatia_duchowo_relaksacyjna.md) (do recenzji)
 - **Moduł 120:** Specjalizacja – naturopatia rodzinna, środowiskowa i społeczna
 
 ## Moduł 1 — szczegółowy spis treści i postęp
