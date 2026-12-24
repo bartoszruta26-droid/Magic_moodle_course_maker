@@ -1,0 +1,102 @@
+# 104.1. Metodologia badań naukowych i medycyna oparta na dowodach – od pytania do odpowiedzialnej decyzji
+
+> Czteroletni kurs naturopaty. Warsztat zaawansowany, wykorzystujący fikcyjne dane i dokumenty. Opracowanie do recenzji metodologicznej; nie jest badaniem z udziałem ludzi ani rekomendacją leczenia.
+
+## Cele kształcenia
+
+Uczestnik potrafi zdefiniować praktyczne pytanie badawcze, rozróżnić protokół, raport wyników i przegląd systematyczny, odtworzyć podstawowe miary efektu z danych źródłowych, wskazać ryzyko błędu systematycznego w konkretnym wyniku oraz sformułować ostrożny wniosek dla odpowiedniego zespołu. Rozdział integruje wcześniejszą naukę krytycznej analizy publikacji w formie audytu fikcyjnego dossier; nie powtarza ogólnej charakterystyki metod badawczych.
+
+## 1. Problem praktyczny i pytanie PICO
+
+Fikcyjny ośrodek rozważa dodanie programu edukacyjnego do zwykłej opieki. Reklama obiecuje mniej dolegliwości, ale nie wskazuje populacji, czasu obserwacji ani porównania. Zanim zaczniemy czytać wyniki, definiujemy PICO:
+
+| Pole | Pytanie | Fikcyjny przykład |
+|---|---|---|
+| P (populacja) | U kogo? | Dorośli uczestnicy określonego programu opieki |
+| I (interwencja) | Co jest dodawane? | Ustandaryzowany moduł edukacyjny |
+| C (porównanie) | Względem czego? | Ta sama zwykła opieka bez modułu |
+| O (wynik) | Co i kiedy mierzymy? | Ustalony problem funkcjonalny w 12. tygodniu; osobno działania niepożądane |
+
+Nie zmieniaj pytania po zapoznaniu się z wynikami po to, by „uzyskać” korzystną odpowiedź. W badaniu skuteczności interwencji randomizacja ogranicza ryzyko systematycznych różnic, ale nie eliminuje wszystkich błędów: wynik nadal może być obciążony brakami obserwacji, sposobem pomiaru lub wybiórczym raportowaniem. Badania obserwacyjne mogą być istotne np. przy rzadkich szkodach i długim czasie obserwacji, lecz przy ocenie przyczynowości trzeba uwzględnić czynniki zakłócające. 
+
+SPIRIT i CONSORT 2025 służą przejrzystemu raportowaniu odpowiednio protokołów i wyników badań randomizowanych [1]. Spełnienie listy raportowej ułatwia audyt, ale samo nie gwarantuje poprawnego przeprowadzenia badania. 
+
+## 2. Pracownia A – odzyskanie mianowników
+
+Grupa otrzymuje dwa fikcyjne dokumenty: plan randomizacji po 100 osób do każdego ramienia i raport: „w grupie interwencji wystąpiło 10 niekorzystnych zdarzeń u 10 osób, w grupie kontrolnej 20 u 20 osób”. W pierwszej wersji wszyscy ukończyli obserwację. Uczestnicy budują tabelę, z której można policzyć ryzyko:
+
+| Ramię | Osoby ze zdarzeniem | Osoby bez zdarzenia | Ogółem |
+|---|---:|---:|---:|
+| Interwencja | 10 | 90 | 100 |
+| Kontrola | 20 | 80 | 100 |
+
+- Ryzyko w grupie interwencji 10/100 = 0,10, w kontroli 20/100 = 0,20.
+- Ryzyko względne (RR) = 0,10/0,20 = 0,50. Punktowe oszacowanie względnego zmniejszenia ryzyka = 50%.
+- Różnica ryzyka (interwencja − kontrola) = 0,10 − 0,20 = −0,10, czyli o 10 punktów procentowych mniej.
+- Liczba potrzebna do leczenia dla uniknięcia jednego zdarzenia w tym fikcyjnym okresie (NNT) = 1/0,10 = 10.
+- Iloraz szans (OR) = (10/90)/(20/80) ≈ 0,444. OR nie jest tym samym co RR.
+
+Gdy ryzyko wyjściowe jest inne, identyczny efekt względny może odpowiadać innej korzyści bezwzględnej. Przykładowo przy ryzyku kontrolnym 2% i RR 0,5 modelowe ryzyko interwencji wynosi 1%, różnica 1 punkt procentowy, NNT 100. Cochrane opisuje różne miary zależnie od rodzaju wyniku oraz potrzebę poprawnego ustalenia jednostki analizy [2]. Nie przenoś fikcyjnych NNT na realnego pacjenta, inną populację lub okres obserwacji. 
+
+## 3. Pracownia B – brakujące wyniki zmieniają odpowiedź
+
+W drugiej wersji dossier z grupy interwencji utracono 20 uczestników, z grupy kontrolnej nie utracono nikogo. Wśród 80 osób z dostępnym wynikiem interwencji 10 miało zdarzenie, w kontroli 20/100. 
+
+| Założenie szkoleniowe | Ryzyko I | Ryzyko C | RR |
+|---|---:|---:|---:|
+| Tylko dostępne dane | 10/80 = 12,5% | 20% | 0,625 |
+| Żadna z 20 brakujących osób I nie miała zdarzenia | 10/100 = 10% | 20% | 0,50 |
+| Wszystkie 20 brakujących osób I miało zdarzenie | 30/100 = 30% | 20% | 1,50 |
+
+Skrajne scenariusze nie są oszacowaniem tego, co rzeczywiście się wydarzyło. Pokazują, że brakujące dane mogą zmienić nawet kierunek efektu. Grupa zapisuje: powody utraty obserwacji nieznane; potrzebny opis analizy, założeń i prób weryfikacji. Niedopuszczalne jest zastąpienie braków zerami bez uzasadnienia. Różnice liczby uczestników, zdarzeń i czasu obserwacji trzeba rozpatrywać oddzielnie.
+
+## 4. Ryzyko błędu systematycznego – audyt wyniku, nie marki publikacji
+
+Cochrane RoB 2 dotyczy określonego wyniku z badania randomizowanego i wymaga uzasadnionej oceny konkretnych domen [3]. Badanie może lepiej chronić jeden wynik przed błędem niż inny. W warsztacie uczestnik tworzy notatkę z lokalizacją dowodu w protokole lub raporcie.
+
+| Obszar | Pytanie do dossier | Co się stanie, gdy brakuje informacji? |
+|---|---|---|
+| Przydział do grup | Czy metoda przydziału ograniczała możliwość przewidywania decyzji? | Odnotuj niepewność, nie zakładaj poprawności z samego słowa randomizacja |
+| Realizacja interwencji | Czy grupy różniły się dodatkowymi działaniami? | Rozważ wpływ różnic na dany efekt |
+| Braki wyniku | Kogo utracono i dlaczego? | Przeanalizuj wrażliwość wniosku |
+| Pomiar | Czy mierzono obie grupy w porównywalny sposób? | Rozważ możliwy błąd pomiaru |
+| Raportowanie | Czy publikowany wynik odpowiada wcześniej ustalonemu? | Sprawdź protokół, rejestr i daty zmian |
+
+Karta stanowi uproszczony warsztat, a nie zastępstwo pełnej oceny wykonanej narzędziem RoB 2. Konflikty interesów i finansowanie dokumentujemy osobno; ani finansowanie, ani jego brak nie rozstrzyga automatycznie o prawdziwości wyniku.
+
+## 5. Pracownia C – synteza i zastosowanie
+
+PRISMA 2020 opisuje przejrzyste raportowanie przeglądów systematycznych, w tym wyszukiwanie, selekcję, kryteria, ryzyko błędu, wyniki i ich ograniczenia [4]. Przegląd z przejrzystym diagramem selekcji nie jest automatycznie dowodem wysokiej pewności, a przegląd zbiorczy nie usprawiedliwia łączenia nieporównywalnych wyników. W ćwiczeniu wybierz dwa fikcyjne raporty o odmiennych populacjach i terminach pomiaru; udokumentuj, dlaczego nie można ich bez dodatkowej oceny zsumować.
+
+```mermaid
+flowchart TD
+ A[Pytanie PICO i plan analizy] --> B[Identyfikacja źródeł]
+ B --> C[Odczyt mianowników, wyników i szkód]
+ C --> D[Ocena błędów i niepewności]
+ D --> E[Wniosek ograniczony do danych]
+ E --> F[Ocena zgodności z potrzebami oraz standardem opieki]
+```
+
+Opis: dowody są oceniane, zanim zostaną wykorzystane w decyzji. Nie omija się oceny szkód ani niepewności.
+
+## 6. Sześć przypadków sprawdzających
+
+1. Reklama mówi „ryzyko spadło o 50%”, bez ryzyka wyjściowego. **Odpowiedź:** uzupełnić ryzyko bezwzględne oraz czas.
+2. W raporcie jest 30 zdarzeń, lecz nie wiadomo u ilu uczestników. **Odpowiedź:** nie obliczać ryzyka osób z liczby powtarzalnych zdarzeń.
+3. Badanie ma znaczne różnice w utracie obserwacji. **Odpowiedź:** zbadać możliwe przyczyny i wpływ na wynik; nie dopisać braków jako zer.
+4. Przedział ufności RR obejmuje 1. **Odpowiedź:** uwzględnić niepewność; nie ogłaszać równoważności na podstawie samego braku istotności.
+5. Raport nie omawia działań niepożądanych. **Odpowiedź:** brak raportu nie jest dowodem braku szkód.
+6. Mała poprawa wyniku zastępczego z jednej populacji zostaje użyta do zalecenia zastąpienia standardowej terapii u innej. **Odpowiedź:** odrzucić taką ekstrapolację bez odpowiednich danych i decyzji klinicznej.
+
+## 7. Zaliczenie praktyczne
+
+Oddaj pytanie PICO, dwie tabele obliczeń, notatkę o ryzyku błędu, dwa ograniczenia zastosowania oraz streszczenie wniosku w języku zrozumiałym dla pacjenta. Ocena 0–4 za każdy obszar; próg 16/20. Niezaliczenie następuje niezależnie od punktów, jeśli uczestnik wymyśla dane, ukrywa szkody lub proponuje odstawienie standardowej terapii na podstawie ćwiczenia.
+
+## Piśmiennictwo
+
+1. SPIRIT–CONSORT. SPIRIT 2025 and CONSORT 2025 Statements [Internet]. [cyt. 24.12.2026]. https://www.consort-spirit.org/published-statements
+2. Higgins JP, Li T, Deeks JJ, eds. Chapter 6: Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane; 2024. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06
+3. Higgins JP, Savović J, Page MJ, Elbers RG, Sterne JAC. Chapter 8: Assessing risk of bias in a randomized trial. In: Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane; 2024. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08
+4. Page MJ, McKenzie JE, Bossuyt PM, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ. 2021;372:n71. doi:10.1136/bmj.n71. https://www.prisma-statement.org/prisma-2020-statement
+
+**Status:** opracowanie praktyczne do niezależnego audytu metodologicznego i importu Moodle.
