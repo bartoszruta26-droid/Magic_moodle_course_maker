@@ -1473,7 +1473,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 26.3. Przejście Izraelitów przez Morze Czerwone
 - Plik: `26_03_przejscie_izraelitow_przez_morze_czerwone.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (668 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](26_03_przejscie_izraelitow_przez_morze_czerwone.md)
 
 #### 26.4. Przejście przez Jordan jako symbol nowego etapu życia
 - Plik: `26_04_przejscie_przez_jordan_jako_symbol_nowego_etapu_zycia.md`
