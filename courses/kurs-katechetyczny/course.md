@@ -4832,7 +4832,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 89.1. Rodzina jako Kościół domowy
 - Plik: `89_01_rodzina_jako_kosciol_domowy.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (669 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](89_01_rodzina_jako_kosciol_domowy.md)
 
 #### 89.2. Ród i pamięć pokoleń
 - Plik: `89_02_rod_i_pamiec_pokolen.md`
