@@ -188,7 +188,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 3.12. Królestwo Niebieskie i jego wymiar eschatologiczny
 - Plik: `03_12_krolestwo_niebieskie_i_jego_wymiar_eschatologiczny.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (642 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](03_12_krolestwo_niebieskie_i_jego_wymiar_eschatologiczny.md)
 
 #### 3.13. Obrazy Boga i ich znaczenie wychowawcze
 - Plik: `03_13_obrazy_boga_i_ich_znaczenie_wychowawcze.md`
