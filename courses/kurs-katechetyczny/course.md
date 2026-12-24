@@ -5573,7 +5573,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 106.8. Kryteria zaliczenia
 - Plik: `106_08_kryteria_zaliczenia.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (705 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](106_08_kryteria_zaliczenia.md)
 
 #### 106.9. Rozróżnienie zaliczenia kursu i dopuszczenia do sakramentu
 - Plik: `106_09_rozroznienie_zaliczenia_kursu_i_dopuszczenia_do_sakramentu.md`
