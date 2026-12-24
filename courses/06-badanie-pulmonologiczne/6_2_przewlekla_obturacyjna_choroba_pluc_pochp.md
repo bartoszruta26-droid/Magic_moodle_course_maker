@@ -1,0 +1,96 @@
+# 6.2. Przewlekła obturacyjna choroba płuc (POChP)
+
+> Materiał praktyczny do recenzji klinicznej. Wszystkie wyniki i sytuacje są syntetyczne. Ćwiczenia polegają na analizie raportów i planowaniu komunikacji; nie obejmują wykonywania spirometrii u uczestników, podawania leków, gazometrii ani regulowania tlenoterapii.
+
+## Cele
+
+Uczestnik rozpoznaje typowe elementy obrazu klinicznego POChP, odczytuje dane spirometryczne i odróżnia potwierdzenie obturacji od stopnia ograniczenia przepływu oraz od obciążenia objawami i ryzyka zaostrzeń. Potrafi wskazać ograniczenia odczytu gazometrii, zaproponować pytania dotyczące współchorobowości i przekazać sygnały alarmowe właściwemu personelowi. Nie uzyskuje uprawnień do rozpoznawania choroby, ordynowania leczenia ani ustalania parametrów tlenu.
+
+Według GOLD 2027, wersja 1.1 z 20 listopada 2026 r., POChP należy brać pod uwagę w kontekście objawów i ekspozycji na czynniki ryzyka; potwierdzenie rozpoznania wymaga właściwej spirometrii po podaniu leku rozszerzającego oskrzela, ze stosunkiem FEV1/FVC poniżej 0,7 [1]. Sam stosunek poniżej tego progu nie rozstrzyga etiologii wszystkich zaburzeń obturacyjnych. Wyniki graniczne wymagają ostrożności, oceny adekwatności i w razie potrzeby powtórzenia przez wykwalifikowany personel. Interpretacja musi uwzględniać między innymi wiek, jakość pomiaru i kontekst kliniczny.
+
+## 1. Przygotowanie i obraz kliniczny
+
+Do ćwiczeń potrzebne są syntetyczne raporty spirometryczne z oznaczeniem pre/post, wartością należną FEV1 i oceną jakości; fikcyjne opisy duszności oraz historii zaostrzeń, tabela gazometryczna z jednostkami i warunkami pobrania. Prowadzący omawia każdą kartę bez angażowania realnych pacjentów. Nie zakładaj, że POChP występuje wyłącznie u osób palących tytoń. W wywiadzie należy uwzględniać rozmaite ekspozycje środowiskowe i zawodowe; objawy mogą mieć więcej niż jedną przyczynę.
+
+| Obserwacja | Informacja wymagająca uzupełnienia |
+| --- | --- |
+| Przewlekła duszność | Zmiana tolerancji wysiłku, początek i dynamika, objawy sercowe |
+| Kaszel i odkrztuszanie | Czas trwania, zmienność, cechy zakażenia i alarmowe |
+| Ekspozycja na dym lub pyły | Rodzaj i czas narażenia, warunki pracy, profilaktyka |
+| Powtarzające się pogorszenia | Liczba, ciężkość, czas i rzeczywiście udokumentowane interwencje |
+| Ograniczenie funkcji | Codzienne czynności, preferencje i bariery w rehabilitacji |
+
+Kluczowe jest oddzielenie przebiegu stabilnego od ostrego pogorszenia. Nagła ciężka duszność, zaburzenia świadomości, silny ból klatki piersiowej, sinica lub znaczne pogorszenie stanu wymagają pilnej oceny medycznej. Nie należy automatycznie przypisywać ich znanemu POChP.
+
+## 2. Pracownia A. Odczyt spirometrii i klasyfikacja
+
+W fikcyjnym zestawieniu wszystkie dane poza przypadkiem C pochodzą z raportów ocenionych w symulacji jako technicznie poprawne.
+
+| Przypadek | FEV1 post (l) | FVC post (l) | FEV1 należna (l) | Kontekst |
+| --- | ---: | ---: | ---: | --- |
+| A | 1,50 | 2,50 | 3,00 | Przewlekłe objawy i ekspozycja |
+| B | 2,80 | 3,50 | 3,20 | Duszność, brak ustalonej przyczyny |
+| C | 1,70 | 2,50 | 2,80 | Brak oceny jakości, niejasny etap pomiaru |
+| D | 0,86 | 2,00 | 3,00 | Znane POChP, stabilny stan |
+
+Obliczenia:
+- A: FEV1/FVC = 1,50/2,50 = 0,60; FEV1 = 1,50/3,00 × 100% = 50% należnej. Przy potwierdzonym POChP odpowiada to GOLD 2.
+- B: 2,80/3,50 = 0,80; 2,80/3,20 × 100% = 87,5%. Nie spełnia kryterium obturacji GOLD, co nie wyjaśnia przyczyny duszności.
+- C: surowy iloraz 1,70/2,50 = 0,68; nie można użyć go do pewnego potwierdzenia POChP bez ustalenia etapu i jakości.
+- D: 0,86/2,00 = 0,43; 0,86/3,00 × 100% ≈ 28,7%. W potwierdzonym POChP odpowiada to GOLD 4.
+
+GOLD 1–4 opisuje nasilenie obturacji na podstawie FEV1 po leku rozszerzającym oskrzela w stosunku do wartości należnej: odpowiednio co najmniej 80%, 50–<80%, 30–<50% i <30% [1]. Nie utożsamiaj tej klasyfikacji z całościową ciężkością choroby. Osobno rozpatruje się nasilenie objawów, historię umiarkowanych lub ciężkich zaostrzeń i inne dane kliniczne.
+
+## 3. Pracownia B. Objawy, zaostrzenia oraz współchorobowość
+
+Korzystając z GOLD ABE 2027 [2], odczytaj trzy fikcyjne karty osób z już potwierdzonym POChP ocenianych przed doborem początkowego leczenia farmakologicznego. Wyniki mMRC podano jako gotowe wartości, nie jako ćwiczenie klinicznego przeprowadzania skali.
+
+| Karta | mMRC | Umiarkowane/ciężkie zaostrzenia w poprzednim roku | Grupa dydaktyczna |
+| --- | ---: | ---: | --- |
+| E1 | 1 | 0 | A |
+| E2 | 3 | 0 | B |
+| E3 | 1 | 1 | E |
+
+W aktualnej klasyfikacji E obejmuje co najmniej jedno umiarkowane lub ciężkie zaostrzenie w poprzednim roku. Nie stosuj dawnych progów bez oznaczenia wersji źródła. Karty E1–E3 nie zawierają innych sprzecznych danych o obciążeniu objawami; w rzeczywistej praktyce należy ocenić pełny obraz, w tym narzędzie CAAT i preferencje pacjenta. Klasyfikacja jest fragmentem wstępnej oceny, nie samodzielnym algorytmem leczenia.
+
+Współistniejąca niewydolność serca, niedokrwistość, zaburzenia snu, osłabienie mięśni lub lęk mogą wpływać na tolerancję wysiłku. Zadanie: przygotuj listę danych do konsultacji, nie rozpoznając tych chorób samodzielnie. Wskaż, jak brak jednej informacji wpływa na pewność klasyfikacji.
+
+## 4. Pracownia C. Gazometria, leczenie i rehabilitacja
+
+Fikcyjny raport gazometryczny zawiera pH 7,30, PaCO2 60 mmHg, PaO2 55 mmHg, HCO3− zapisane jako 29 mmol/l oraz informację „warunki pobrania nieznane”. Nie wolno potraktować tych danych jako samodzielnej podstawy do wyboru przepływu tlenu ani ustawień wentylacji. Obniżone pH przy wysokim PaCO2 wymaga pilnej oceny w odpowiednim kontekście klinicznym. Nie ustalaj przewlekłości zaburzenia bez danych wcześniejszych. Sprawdź, czy to materiał tętniczy, czas pobrania, podawanie tlenu i warunki transportu próbki. W symulacji przekazuje się raport wykwalifikowanemu lekarzowi.
+
+W stabilnym POChP postępowanie jest wieloelementowe. GOLD opisuje między innymi farmakoterapię wziewną, edukację techniki inhalacyjnej, wsparcie zaprzestania palenia, profilaktykę, odpowiednio dobraną aktywność i postępowanie wobec współchorobowości [1]. ATS rekomenduje rehabilitację oddechową u dorosłych ze stabilnym POChP [3]. Tlenoterapia ma wskazania określone przez kwalifikowanego klinicystę na podstawie oceny utlenowania [4]; duszność nie jest tożsama z hipoksemią. Uczestnik przygotowuje pytania o plan leczenia i bariery stosowania, ale nie zmienia recept, nie ustala treningu dla rzeczywistego pacjenta i nie dotyka urządzeń tlenowych.
+
+Diagram przedstawia edukacyjną sekwencję od oceny bezpieczeństwa do konsultacji.
+
+```mermaid
+flowchart TD
+ A[Objawy i ekspozycje] --> B{Nagłe pogorszenie?}
+ B -->|Tak| C[Pilna pomoc medyczna]
+ B -->|Nie| D[Sprawdzenie jakości spirometrii]
+ D --> E[Odrębna ocena obturacji i objawów]
+ E --> F[Zaostrzenia i współchorobowość]
+ F --> G[Plan ustalany przez zespół]
+```
+
+## 5. Sześć przypadków kontrolnych
+
+| Sytuacja | Klucz |
+| --- | --- |
+| Iloraz pre poniżej 0,7, brak post | Nie potwierdzaj samodzielnie POChP; ustal brakujący etap. |
+| Iloraz bliski progowi, raport bez jakości | Weryfikacja raportu i konsultacja, nie zaokrąglanie do rozpoznania. |
+| FEV1 85% należnej, nasilona duszność | Oceń obciążenie objawami niezależnie od samego FEV1. |
+| Wcześniejsze umiarkowane zaostrzenie potwierdzone w dokumentacji | Uwzględnij aktualne GOLD ABE, nie stare progi. |
+| Osoba pyta, czy zwiększyć przepływ tlenu | Skieruj do ustalonego planu i kompetentnego zespołu; nie zmieniaj ustawień. |
+| Nagła ciężka duszność i zaburzenia świadomości | Pilna pomoc medyczna, nie rutynowa rehabilitacja. |
+
+Ocena: po 0–4 punkty za jakość odczytu, poprawność obliczeń, rozdzielenie klasyfikacji, bezpieczeństwo i komunikację. Próg 16/20 po korekcie błędów krytycznych. 
+
+## Bibliografia
+
+1. GOLD. *Global Strategy for Prevention, Diagnosis and Management of COPD. 2027 Report*, v1.1, 20.11.2026. [Rozdział 2, aktualna wersja](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf).
+2. GOLD. *2027 Pocket Guide*, v1.0, 15.11.2026. [ABE assessment tool](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.0-15Nov2026_WMV.pdf#page=21).
+3. American Thoracic Society. *Pulmonary Rehabilitation Earns Strong Recommendation in New Clinical Practice Guideline*. 2023. [Komunikat ATS](https://site.thoracic.org/about-us/news/pulmonary-rehabilitation-earns-strong-recommendation-in-new-clinical-practice-guideline).
+4. American Thoracic Society. *Oxygen Therapy*. [Informacje ATS](https://site.thoracic.org/advocacy-patients/patient-resources/oxygen-therapy).
+
+Źródła sprawdzono 24.12.2026. Wymagane pozostają niezależna recenzja pulmonologiczna i próba importu Moodle.
