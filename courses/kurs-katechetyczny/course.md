@@ -1480,7 +1480,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 26.4. Przejście przez Jordan jako symbol nowego etapu życia
 - Plik: `26_04_przejscie_przez_jordan_jako_symbol_nowego_etapu_zycia.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (635 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](26_04_przejscie_przez_jordan_jako_symbol_nowego_etapu_zycia.md)
 
 #### 26.5. Oczyszczenia rytualne w judaizmie
 - Plik: `26_05_oczyszczenia_rytualne_w_judaizmie.md`
