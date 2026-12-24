@@ -3200,7 +3200,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 57.5. Przebaczenie a proces terapeutyczny
 - Plik: `57_05_przebaczenie_a_proces_terapeutyczny.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (945 słów, 3 pracownie, 6 przypadków i Mermaid). Recenzja i Moodle otwarte. [Materiał](57_05_przebaczenie_a_proces_terapeutyczny.md).
 
 #### 57.6. Urazy psychiczne i pamięć krzywdy
 - Plik: `57_06_urazy_psychiczne_i_pamiec_krzywdy.md`
