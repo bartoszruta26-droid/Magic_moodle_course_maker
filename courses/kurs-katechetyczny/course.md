@@ -1466,7 +1466,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 26.2. Potop i przymierze z Noem
 - Plik: `26_02_potop_i_przymierze_z_noem.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (694 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](26_02_potop_i_przymierze_z_noem.md)
 
 #### 26.3. Przejście Izraelitów przez Morze Czerwone
 - Plik: `26_03_przejscie_izraelitow_przez_morze_czerwone.md`
