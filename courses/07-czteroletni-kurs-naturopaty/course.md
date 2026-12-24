@@ -169,6 +169,7 @@
 - **Moduł 80:** Medycyna prenatalna, perinatalna i opieka nad kobietą
   - [80.1. Medycyna prenatalna, perinatalna i opieka nad kobietą – bezpieczne wsparcie przed porodem i po porodzie](80_1_medycyna_prenatalna_perinatalna_i_opieka_nad_kobieta.md) – opracowanie praktyczne do recenzji.
 - **Moduł 81:** Pediatria i medycyna rozwojowa
+  - [81.1. Pediatria i medycyna rozwojowa – obserwacja potrzeb, profilaktyka i bezpieczne wsparcie rodziny](81_1_pediatria_i_medycyna_rozwojowa.md) – opracowanie praktyczne do recenzji.
 - **Moduł 82:** Medycyna wieku młodzieńczego
 - **Moduł 83:** Medycyna człowieka dorosłego i medycyna pracy
 - **Moduł 84:** Geriatria i gerontologia
