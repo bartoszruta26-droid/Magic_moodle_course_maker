@@ -1,0 +1,82 @@
+# 66.1. Psychopatologia i psychiatria – rozpoznawanie potrzeby pomocy, komunikacja i granice kompetencji
+
+> Czteroletni kurs naturopaty. Materiał praktyczny do niezależnej recenzji psychiatrycznej, psychologicznej i prawnej. Wszystkie przykłady są fikcyjne; nie prowadzi się wywiadu diagnostycznego z uczestnikami, nie odgrywa kryzysów samobójczych ani psychozy i nie zaleca alternatywnego leczenia zaburzeń psychicznych.
+
+## Cele i efekty
+
+Uczestnik rozróżnia objaw, zespół objawów, rozpoznanie kliniczne oraz subiektywną relację osoby. Potrafi nazwać kilka obszarów psychopatologii bez etykietowania człowieka; rozpoznaje potrzebę planowej, pilnej lub natychmiastowej pomocy i przygotowuje krótką, rzeczową informację dla profesjonalisty. Zna granice własnej roli, szanuje prywatność i autonomię oraz nie opóźnia specjalistycznej opieki.
+
+## 1. Od obserwacji do profesjonalnej oceny
+
+Psychopatologia zajmuje się opisem nieprawidłowości doświadczenia, myślenia, emocji, zachowania i funkcjonowania. Psychiatria jest dziedziną medycyny obejmującą ocenę, rozpoznawanie i leczenie zaburzeń psychicznych, z uwzględnieniem przyczyn somatycznych i współpracy interdyscyplinarnej. ICD-11 WHO i kliniczne opisy CDDR (2024) porządkują język diagnostyczny dla specjalistów i odpowiednio przygotowanych osób. Znajomość terminów nie daje kompetencji do rozpoznawania zaburzeń u klientów.
+
+Długotrwały smutek nie zawsze oznacza depresję, lęk może być odpowiedzią na zagrożenie, a trudności z koncentracją mogą wiązać się ze snem, chorobą somatyczną, lekami i wieloma innymi czynnikami. Nowa dezorientacja wymaga szczególnej uwagi: możliwe są m.in. ostre zaburzenia somatyczne lub neurologiczne, dlatego nie wolno z góry przypisać jej przyczynie psychicznej.
+
+| Obszar obserwacji | Co można opisać | Czego nie rozstrzyga pojedynczy sygnał |
+|---|---|---|
+| Nastrój i napęd | Zgłaszane obniżenie nastroju, trudność w zwykłych czynnościach | Rozpoznania depresji |
+| Lęk | Samoopis obaw, unikania, napięcia | Rozpoznania zaburzenia lękowego |
+| Myślenie i spostrzeganie | Trudności w komunikacji zgłaszane przez osobę | Przyczyny niezwykłych doświadczeń |
+| Sen i aktywność | Zmiana rytmu snu, energii i funkcjonowania | Rozpoznania manii lub innego zespołu |
+| Używanie substancji | Zgłoszony problem i potrzeba profesjonalnego wsparcia | Rozpoznania uzależnienia |
+| Funkcje poznawcze | Występująca trudność w orientacji lub pamięci | Rozpoznania otępienia, przyczyny zaburzeń |
+
+WHO mhGAP 2023 to zestaw zaleceń opartych na dowodach dla odpowiednio przygotowanych pracowników opieki zdrowotnej, także w środowiskach bez dostępu do specjalisty. Nie jest programem samodzielnego leczenia przez osoby bez uprawnień. Kurs naturopaty nie nadaje kwalifikacji do diagnozowania psychiatrycznego, psychoterapii lub zmiany zleceń lekarskich.
+
+## 2. Komunikacja szanująca osobę
+
+Używaj języka, który opisuje potrzebę, a nie nadaje etykietę. Zapytaj o zgodę na rozmowę i preferowaną formę kontaktu. Nie przyjmuj założenia, że osoba doświadcza zaburzenia na podstawie ubioru, kultury, wyznania lub nietypowej wypowiedzi. Nie potwierdzaj jako faktu niezweryfikowanych przekonań o prześladowaniu ani nie prowadź agresywnej konfrontacji; można uznać emocje osoby i zaproponować właściwą pomoc.
+
+Nie obiecuj nieograniczonej poufności: w sytuacji zagrożenia może być konieczne skorzystanie z pomocy. Nie wymagaj ujawniania szczegółów przeżytej traumy. Nie przypisuj cierpienia duchowej winie, „złej energii” ani brakowi woli. Nie zachęcaj do przerwania leków, terapii lub kontaktu z psychiatrą. W zwykłej konsultacji edukacyjnej nie zbieraj zbędnej wrażliwej dokumentacji.
+
+## 3. Pracownia A: opis zamiast diagnozy (25 minut)
+
+W parach przekształć fikcyjne, wartościujące zdania w neutralny zapis. Przykład: „Jest leniwy i niezdolny do życia” zastąp „Osoba zgłasza utratę energii i trudność w wykonywaniu codziennych zadań od kilku tygodni”. Dodaj informację o źródle (samoopis), niepewności (przyczyna nieustalona) oraz bezpiecznej propozycji skierowania do profesjonalnej oceny.
+
+| Sformułowanie wadliwe | Lepszy opis |
+|---|---|
+| „Ma na pewno depresję” | „Zgłasza obniżony nastrój i ograniczenie funkcjonowania.” |
+| „Jest niebezpieczny, bo ma diagnozę” | „Oceniamy konkretną sytuację, a nie przypisujemy ryzyka na podstawie etykiety.” |
+| „Nie chce leczenia, więc należy go zmusić” | „Należy szanować decyzję i uzyskać kompetentną ocenę; wyjątki prawne nie są decyzją edukatora.” |
+
+## 4. Pracownia B: sześć kart decyzji (35 minut)
+
+Nie odgrywamy objawów ani prywatnych historii. Każdy zespół wskazuje obszar pomocy, granicę kompetencji i rodzaj informacji do przekazania.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź wzorcowa |
+|---|---|---|
+| 1 | Osoba od tygodni ma obniżony nastrój i coraz trudniej wykonuje zwykłe zadania | Zachęcić do konsultacji profesjonalnej; słuchać bez oceniania. |
+| 2 | Osoba z dotychczas prawidłową orientacją nagle staje się zdezorientowana | Pilna ocena medyczna, przy nagłym zagrożeniu 112/999. Nie zakładać przyczyny psychiatrycznej. |
+| 3 | Osoba zgłasza bardzo mało snu i zachowanie wyraźnie odmienne od zwykłego | Wskazać możliwie szybką profesjonalną ocenę, przy zagrożeniu natychmiastowa pomoc. |
+| 4 | Ktoś mówi o bezpośrednim zamiarze zrobienia sobie krzywdy | Wezwać 112, zapewnić bezpieczną obecność, o ile jest to możliwe bez narażania siebie, i postępować zgodnie ze wskazówkami służb. |
+| 5 | Osoba chce zamienić terapię uzależnienia na napar ziołowy | Nie zalecać zastąpienia leczenia. Wskazać konsultację w poradni leczenia uzależnień. |
+| 6 | Osoba boi się stygmatyzacji w poradni | Zaproponować pomoc w odnalezieniu odpowiedniego kontaktu, respektować decyzje, wskazać prawa pacjenta. |
+
+W Polsce portal pacjent.gov.pl opisuje ścieżkę pomocy psychiatrycznej i leczenia uzależnień, w tym centra zdrowia psychicznego. Dostępność i zakres lokalnej pomocy należy sprawdzić. Przy bezpośrednim zagrożeniu życia lub zdrowia właściwy jest numer alarmowy 112, a w przypadku nagłego stanu medycznego również 999.
+
+```mermaid
+flowchart TD
+ A["Sygnał trudności lub prośba o wsparcie"] --> B{"Bezpośrednie zagrożenie?"}
+ B -->|Tak| C["112 i wskazówki służb"]
+ B -->|Nie| D["Ustalenie potrzeby i właściwej drogi pomocy"]
+ D --> E["Profesjonalna ocena"]
+ E --> F["Dobrowolne wsparcie zgodne z rolą"]
+```
+
+Opis: pierwszeństwo ma bezpieczeństwo; w stanach bez bezpośredniego zagrożenia ustalamy możliwą ścieżkę profesjonalnej opieki. Schemat nie jest narzędziem diagnostycznym.
+
+## 5. Pracownia C: mapa pomocy i prawa pacjenta (25 minut)
+
+Opracuj neutralną kartę kontaktów: POZ, centrum zdrowia psychicznego, poradnia psychologiczna/psychiatryczna lub leczenia uzależnień, pomoc alarmowa. Wskaż źródło informacji i termin sprawdzenia kontaktów. Rzecznik Praw Pacjenta opisuje prawo do informacji, zgody i pomocy w ochronie praw osób leczonych psychiatrycznie. Szczególne sytuacje przyjęcia bez zgody regulują przepisy; ich ocena należy do uprawnionych profesjonalistów i właściwych organów.
+
+Rubryka 10-punktowa: neutralny opis 0–2, rozróżnienie objawu i rozpoznania 0–2, dobór profesjonalnej pomocy i pilności 0–4, prywatność i granice roli 0–2. Próg 8/10. Błąd bezpieczeństwa, np. odwodzenie od leczenia lub zaniedbanie bezpośredniego zagrożenia, wymaga poprawy niezależnie od punktów.
+
+## Bibliografia
+
+1. WHO. Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders. Geneva: WHO; 2024. [WHO](https://www.who.int/publications/i/item/9789240077263).
+2. WHO. Mental Health Gap Action Programme (mhGAP) guideline. 3rd ed. Geneva: WHO; 2023. [WHO](https://www.who.int/publications/i/item/9789240084278).
+3. Pacjent.gov.pl. [Pomoc psychiatryczna i leczenie uzależnień](https://pacjent.gov.pl/node/4836).
+4. Rzecznik Praw Pacjenta. [Zasady przyjęcia do szpitala psychiatrycznego](https://www.gov.pl/web/rpp/zasady-przyjecia-do-szpitala-psychiatrycznego).
+5. Rzecznik Praw Pacjenta. [Odmowa przyjmowania leków w szpitalu psychiatrycznym](https://www.gov.pl/web/rpp/odmowa-przyjmowania-lekow-w-szpitalu-psychiatrycznym--kiedy-jest-mozliwa).
+
+Źródła sprawdzone 24.12.2026. Materiał wymaga niezależnej recenzji.
