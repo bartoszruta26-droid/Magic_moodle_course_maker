@@ -5830,7 +5830,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 111.1. Preambuła i normy ogólne
 - Plik: `111_01_preambula_i_normy_ogolne.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji (743 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](111_01_preambula_i_normy_ogolne.md)
 
 #### 111.2. Lud Boży
 - Plik: `111_02_lud_bozy.md`
