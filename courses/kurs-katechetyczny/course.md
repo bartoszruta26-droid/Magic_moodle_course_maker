@@ -144,7 +144,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 3.3. Jedność natury Bożej
 - Plik: `03_03_jednosc_natury_bozej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (996 słów, 3 pracownie, 6 przypadków i Mermaid). Recenzja i Moodle otwarte. [Materiał](03_03_jednosc_natury_bozej.md).
 
 #### 3.4. Ojciec, Syn i Duch Święty — trzy Osoby Boskie
 - Plik: `03_04_ojciec_syn_i_duch_swiety_trzy_osoby_boskie.md`
