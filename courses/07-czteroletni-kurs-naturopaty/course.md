@@ -202,6 +202,7 @@
 - **Moduł 86:** Medycyna paliatywna, hospicyjna i opieka długoterminowa
   - [86.1. Medycyna paliatywna, hospicyjna i opieka długoterminowa – praktyka towarzyszenia i koordynacji](86_1_medycyna_paliatywna_hospicyjna_i_opieka_dlugoterminowa.md) – opracowanie praktyczne do recenzji.
 - **Moduł 87:** Medycyna rodzinna, domowa i środowiskowa
+  - [87.1. Medycyna rodzinna, domowa i środowiskowa – koordynacja wsparcia i ciągłość opieki](87_1_medycyna_rodzinna_domowa_i_srodowiskowa.md) – opracowanie praktyczne do recenzji.
 - **Moduł 88:** Medycyna społeczna, zdrowie publiczne i epidemiologia
 - **Moduł 89:** Medycyna duchowa, antropologia chrześcijańska i duszpasterstwo zdrowia
 - **Moduł 90:** Chrześcijańskie praktyki duchowe wspierające dobrostan człowieka
