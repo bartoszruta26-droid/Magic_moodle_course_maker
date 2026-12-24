@@ -2008,7 +2008,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 36.7. Gest włożenia rąk
 - Plik: `36_07_gest_wlozenia_rak.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (811 słów, 3 pracownie, 6 przypadków)
+- [Materiał praktyczny](36_07_gest_wlozenia_rak.md)
 
 #### 36.8. Formuła sakramentalna
 - Plik: `36_08_formula_sakramentalna.md`
