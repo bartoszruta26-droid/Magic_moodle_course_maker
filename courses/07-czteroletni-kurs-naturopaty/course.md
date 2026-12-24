@@ -62,6 +62,7 @@
 - **Moduł 18:** Medyczna pielęgnacja człowieka
   - [18.1. Medyczna pielęgnacja człowieka – warsztat bezpiecznej pomocy w codziennej higienie](18_1_medyczna_pielegnacja_czlowieka.md) – opracowanie praktyczne do recenzji.
 - **Moduł 19:** Opieka medyczna i czynności opiekuńczo-medyczne
+  - [19.1. Opieka medyczna i czynności opiekuńczo-medyczne – odpowiedzialność, zlecenie i ciągłość opieki](19_1_opieka_medyczna_i_czynnosci_opiekunczo_medyczne.md) – opracowanie praktyczne do recenzji.
 - **Moduł 20:** Dermatologia pielęgnacyjna i podstawy leczenia ran
 - **Moduł 21:** Farmakologia i farmakoterapia
 - **Moduł 22:** Toksykologia medyczna
