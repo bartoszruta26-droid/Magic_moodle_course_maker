@@ -133,6 +133,7 @@
 - **Moduł 57:** Medycyna hematologiczna, immunologiczna i onkologiczna
   - [57.1. Medycyna hematologiczna, immunologiczna i onkologiczna – ciągłość opieki i rozpoznawanie zagrożeń](57_1_medycyna_hematologiczna_immunologiczna_i_onkologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 58:** Medycyna ortopedyczna, traumatologiczna i reumatologiczna
+  - [58.1. Medycyna ortopedyczna, traumatologiczna i reumatologiczna – opieka wspierająca i powrót do funkcjonowania](58_1_medycyna_ortopedyczna_traumatologiczna_i_reumatologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 59:** Medycyna dermatologiczna i kosmetologia medyczna
 - **Moduł 60:** Podologia medyczna – MED.06
 - **Moduł 61:** Botanika medyczna i farmakognozja
