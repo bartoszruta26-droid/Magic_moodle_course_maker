@@ -1,0 +1,71 @@
+::PULM_6_7_k::Który zestaw spełnia warunek niegorszości w modelu? {
+=K#Cały podany przedział K jest powyżej granicy.
+~L#Dolny koniec leży poniżej granicy.
+~M#Cały przedział jest poniżej granicy.
+}
+
+::PULM_6_7_roznica::Ile wynosi różnica A minus B dla K? {
+=Minus 2 punkty procentowe#Odejmujemy 90 od 88.
+~Plus 2 punkty procentowe#Odwrócono kolejność.
+~Minus 2 procent wartości B#Pomyłka jednostki.
+}
+
+::PULM_6_7_l::Dlaczego L nie potwierdza niegorszości? {
+=Dolny koniec przedziału jest poniżej granicy#Dodatnia wartość punktowa nie wystarcza.
+~Wartość punktowa jest ujemna#Wynosi plus 2.
+~Wyniki A i B są identyczne#Wyniki wynoszą 91 i 89.
+}
+
+::PULM_6_7_m::Jak M odnosi się do granicy modelowej? {
+=Cały przedział jest poniżej granicy#Nawet górny koniec to minus 6.
+~Cały przedział jest powyżej granicy#Znak ma znaczenie.
+~Przedział obejmuje zero#Oba końce są ujemne.
+}
+
+::PULM_6_7_identycznosc::Co oznacza spełnienie warunku niegorszości? {
+=Nie dowodzi identyczności metod#Wniosek dotyczy granicy i wyniku.
+~Dowodzi identyczności metod#Takiego wniosku nie testowano.
+~Dowodzi przewagi we wszystkich wynikach#Zakres jest węższy.
+}
+
+::PULM_6_7_brak::Jaki status ma T3? {
+=Nieustalony#Nie znamy warunku S.
+~Potwierdzony zgodny#Brakuje informacji.
+~Potwierdzony niezgodny#Brak informacji nie jest zaprzeczeniem.
+}
+
+::PULM_6_7_dostep::Który rekord ma wyraźnie nieautoryzowany dostęp? {
+=T4#Warunek D ma wartość nie.
+~T1#Wszystkie warunki spełnione.
+~T3#Brak dotyczy S.
+}
+
+::PULM_6_7_granice::Jakie są granice logiczne liczby zgodnych rekordów? {
+=Od 2 do 3#T3 może spełniać warunek albo nie.
+~Od 0 do 5#Cztery statusy są znane.
+~Dokładnie 5#Dwa rekordy mają niezgodność.
+}
+
+::PULM_6_7_poprawnosc::Jaki odsetek poprawności ma A w zadaniu C? {
+=75 procent#Trzy z czterech.
+~100 procent#To czytelność A.
+~50 procent#To czytelność B.
+}
+
+::PULM_6_7_czytelnosc::Jaka jest różnica czytelności A minus B? {
+=Plus 50 punktów procentowych#100 minus 50.
+~Minus 50 punktów procentowych#Odwrócono kierunek.
+~Minus 25 punktów procentowych#To różnica poprawności.
+}
+
+::PULM_6_7_wagi::Dlaczego nie sumujemy automatycznie dwóch różnic? {
+=Nie ustalono sposobu wartościowania odmiennych wyników#Sumowanie narzuca arbitralną wagę.
+~Wyniki są zawsze identyczne#W tabeli różnią się.
+~Brak autoryzacji znika po sumowaniu#Uprawnienia są niezależnym warunkiem.
+}
+
+::PULM_6_7_zakres::Jak stosować papierowy próg do odmy? {
+=Nie przenosić go do kliniki#To fikcyjna granica dla katalogu.
+~Użyć jako progu medycznego#Nie ma podstaw.
+~Przypisać mu status wytycznej ERS#Model nie pochodzi z wytycznej.
+}
