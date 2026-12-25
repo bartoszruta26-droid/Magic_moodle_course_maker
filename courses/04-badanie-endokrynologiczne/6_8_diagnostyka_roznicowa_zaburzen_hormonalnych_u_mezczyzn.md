@@ -1134,3 +1134,91 @@ W części dotyczącej niepłodności warto podkreślić, że pacjent nie powini
 W części dotyczącej androgenów egzogennych należy zapewnić bezpieczną, nieoceniającą atmosferę. Pacjent może obawiać się ujawnienia stosowania substancji anabolicznych. Celem wywiadu jest ustalenie ekspozycji i ograniczenie szkód, a nie moralna ocena.
 
 Wszystkie przykłady są dydaktyczne i nie stanowią zaleceń terapeutycznych dla konkretnego pacjenta. W razie rozbieżności pomiędzy materiałem a aktualnymi wytycznymi należy stosować aktualne, właściwe dla danej populacji zalecenia oraz lokalne procedury.
+
+## 27. 🔍 Pracownia dokumentacyjna: odsetek cechy, liczba komórek i współwystępowanie cech w seminogramie
+
+**Czas pracy: 90 minut.** Uzupełnienie rozdziału 6.8 poświęcone interpretacji papierowych kart wyników. Wszystkie dane, numery raportów i osoby są fikcyjne. Nie pobieramy materiału biologicznego, nie wykonujemy oceny laboratoryjnej, badań fizykalnych ani prób leczniczych. Uczestnik nie opowiada o własnej płodności czy życiu intymnym. Nie rozpoznajemy niepłodności, nie kwalifikujemy do żadnej procedury medycznej i nie zalecamy leczenia. Cel to rozróżnienie wielkości raportowanych oraz bezpieczne przekazanie ich specjalistom bez nadinterpretacji.
+
+### 27.1. Dlaczego właściwości komórek wymagają osobnych pól?
+
+W części 11 rozdziału przedstawiono seminogram jako element diagnostyki reprodukcyjnej. Podręcznik WHO z 2021 r. [27A] standaryzuje pojęcia i zasady jakości laboratoryjnego badania nasienia. Wytyczne Europejskiego Towarzystwa Urologicznego [27B] zwracają uwagę na znaczenie zarówno liczby komórek w całym ejakulacie, jak i ich koncentracji oraz odsetków cech. Parametry laboratoryjne mają charakter wskaźników pośrednich i pojedynczy parametr nie rozpoznaje samodzielnie niepłodności. Warsztat stosuje czysto arytmetyczny model, aby pokazać, jak nie pomylić tych danych.
+
+**Stężenie** zapisane jako liczba milionów komórek w mililitrze odpowiada na pytanie o ilość w jednostce objętości. **Liczba całkowita** w raporcie dotyczy całej objętości materiału, którą określono. **Odsetek** dotyczący określonej cechy informuje o udziale komórek o tej cesze w populacji uwzględnionej w ocenie. Jeżeli liczba całkowita jest inna, identyczny odsetek może oznaczać inną szacowaną liczbę komórek. Również odrębne cechy nie są synonimami. Ruchliwość całkowita, ruchliwość postępowa, żywotność i morfologia odpowiadają na różne pytania. Nie należy traktować dowolnej z nich jako pełnego wskaźnika czynności gonad.
+
+W dokumentacji należy zachować nazwy i jednostki dokładnie tak, jak podano w raporcie. W rzeczywistej praktyce wyniki mogą pochodzić z różnych części materiału, zostać ocenione różnymi metodami i mieć odrębną niepewność. Nieprzekazana informacja o objętości albo liczbie ocenianych obiektów ogranicza możliwość wnioskowania. Nie należy jej zastępować orientacyjną wartością z innego raportu, nawet jeżeli dotyczy tej samej osoby. Dwie objętości zapisane w różnych badaniach nie są automatycznie wymienne.
+
+### 27.2. Prosty model arytmetyczny i jego ograniczenia
+
+W abstrakcyjnym modelu, w którym stężenie C oraz objętość V dotyczą tej samej całej populacji materiału, liczba całkowita T wynosi C × V. Jeśli udział kategorii P wynosi p procent, liczba w tej kategorii jest szacowana jako T × p/100. Przykład: przy 20 milionach na mililitr i objętości 2 ml całkowita liczba modelowa wynosi 40 mln. Jeśli udział wybranej kategorii jest 30%, szacujemy 12 mln w kategorii. To nie jest bezpośrednio przeliczenie prawdopodobieństwa zapłodnienia, ocena płodności ani sposób kwalifikacji do leczenia. Rzeczywiste wymagania laboratoryjne dotyczące oznaczeń, zaokrągleń i sposobu raportowania pozostają po stronie laboratorium.
+
+Pomyłka może powstać także wtedy, gdy wszystkie liczby są wyrażone procentowo. Ruchliwość postępowa jest częścią kategorii obejmującej ruchliwość całkowitą; ruchliwość całkowita uwzględnia również kategorie ruchu niepostępowego. Jeżeli hipotetyczny raport podaje łącznie 60% ruchliwych, z czego 40% wszystkich ocenianych komórek ma ruch postępowy, różnica wynosi 20 punktów procentowych wszystkich komórek. Nie odejmujemy 40% od 60% jako względnego ubytku w jednej grupie. Gdy raport zamiast tego mówi o 40% **wśród ruchliwych**, mianownik jest inny. W modelowej setce byłoby wówczas 24 komórek z ruchem postępowym. Oba zdania brzmią podobnie, ale odpowiadają na odmienne pytania.
+
+Najważniejszą umiejętnością jest zatem zaznaczenie mianownika każdej liczby. Gdy czytasz tabelę, pytaj: czy procent odnosi się do wszystkich ocenionych obiektów, czy do podzbioru? Czy liczba dotyczy całego materiału, czy jednego mililitra? Czy porównywane pola pochodzą z tego samego raportu i z tego samego etapu? Nie uzupełniaj dokumentacji interpretacją, której źródło nie zawiera.
+
+### 27.3. Dwa odsetki nie wyznaczają ich współwystępowania
+
+Wyobraźmy sobie kartę ze 100 papierowymi kwadratami, które mają dwie cechy: znacznik P i znacznik M. Załóżmy, że znacznik P ma 40 kwadratów, a znacznik M 10. Nie wiemy, które mają oba znaczniki. Największa możliwa część wspólna to 10 kwadratów, gdy wszystkie kwadraty M znajdują się w grupie P. Najmniejsza to 0, gdy grupy są rozłączne. Nie mamy podstaw automatycznie mnożyć 40% przez 10% i twierdzić, że oba znaczniki posiadają cztery kwadraty. Wynik cztery byłby oczekiwaną liczbą w modelu niezależności cech, której tu nie założono.
+
+Ten przykład pokazuje logiczne ograniczenie odsetków brzegowych. W prawdziwych raportach ruchliwość i morfologia mogą dodatkowo pochodzić z oddzielnych ocen, o różnej charakterystyce i z różnych podpróbek. Dlatego nie wolno traktować przedstawionego modelu dwóch znaczników jako metody wyliczania indywidualnej liczby komórek jednocześnie o określonej ruchliwości i morfologii. Papierowe kwadraty mają wspólną, znaną populację i tylko w tym modelu stosujemy rachunek części wspólnej. W raporcie medycznym wymagamy rzeczywistego wspólnego mianownika i odpowiednich danych o obu cechach. Sam fakt, że dwa odsetki są dostępne, nie dowodzi ich niezależności ani współwystępowania.
+
+### 27.4. 🧪 Przykład rozwiązany: fikcyjny zestaw kart S
+
+| Karta | C, mln/ml | V, ml | Ruchliwość całkowita, % wszystkich | Ruch postępowy, % wszystkich | Uwagi |
+|---|---:|---:|---:|---:|---|
+| S1 | 25 | 2 | 60 | 40 | dane modelowe z jednego raportu |
+| S2 | 25 | 3 | 60 | 40 | dane modelowe z jednego raportu |
+| S3 | 50 | 1 | 70 | 30 | dane modelowe z jednego raportu |
+| S4 | 25 | brak | 60 | 40 | objętości nie przekazano |
+| S5 | 25 | 2 | 60 | brak | nie podano ruchu postępowego |
+
+S1: 25 × 2 = 50 mln, szacowana liczba ruchliwych 30 mln, szacowana liczba o ruchu postępowym 20 mln. Różnica udziałów wynosi 20 punktów procentowych, co w modelu odpowiada 10 mln komórek ruchliwych niepostępowo. S2: liczba całkowita 75 mln, ruchliwych 45 mln, o ruchu postępowym 30 mln. Odsetki identyczne jak w S1 nie oznaczają identycznych liczb. S3: mimo podwojenia stężenia względem S1 całkowita liczba wynosi również 50 mln, ponieważ objętość zmniejszyła się o połowę. Szacowana liczba ruchliwych to 35 mln, w ruchu postępowym 15 mln. Ruchliwość całkowita jest procentowo większa niż w S1, ale kategoria ruchu postępowego mniejsza. Nie oznacza to rozstrzygnięcia, który raport opisuje większą szansę na ciążę.
+
+S4: stężenie i odsetki są znane, nieznana jest objętość. Nie wyliczamy liczby całkowitej ani szacowanych liczb dla kategorii. S5: można obliczyć modelową liczbę całkowitą 50 mln i ruchliwych 30 mln, lecz nie liczbę o ruchu postępowym. „Brak wyniku” nie oznacza 0%. W każdym przypadku zapis powinien wskazywać, które wielkości były przekazane, które są obliczeniami kursanta, oraz jakie dane są niezbędne do następnego wniosku.
+
+### 27.5. 🗺️ Diagram interpretacji dokumentu
+
+```mermaid
+flowchart TD
+  A["Raport z fikcyjnymi wynikami"] --> B["Zachowaj nazwy cech, jednostki i identyfikator"]
+  B --> C{"Znane objętość i stężenie tego samego materiału?"}
+  C -->|Tak| D["W modelu oblicz liczbę całkowitą"]
+  C -->|Nie| E["Zaznacz brak danych do obliczenia"]
+  D --> F{"Znany udział cechy i jego mianownik?"}
+  F -->|Tak| G["Oszacuj liczbę w tej kategorii"]
+  F -->|Nie| E
+  G --> H["Nie domniemuj części wspólnej cech"]
+  E --> I["Przekaz bez rozpoznawania przyczyny"]
+  H --> I
+```
+
+**Alternatywa tekstowa:** zapisz źródło i znaczenie każdej wielkości. Obliczaj liczbę całkowitą tylko dla znanej objętości i stężenia z właściwego raportu. Szacuj liczebność kategorii wyłącznie po ustaleniu jej mianownika. Braki pozostaw jawne. Nie wyznaczaj liczby obiektów spełniających dwie cechy na podstawie dwóch osobnych odsetków. Przekaż dokument ze wskazaniem ograniczeń i pozostaw ocenę medyczną specjaliście.
+
+### 27.6. Komunikacja z szacunkiem do osoby
+
+Przy przekazywaniu informacji o badaniu płodności zachowujemy neutralny język. „Raport zawiera 25 mln/ml” to opis wyniku; „ta osoba nie może mieć dzieci” jest nieuprawnionym wnioskiem. Wynik laboratoryjny nie określa godności, wartości partnera ani zdolności do tworzenia rodziny. To szczególnie ważne, ponieważ niepłodność może dotyczyć obojga partnerów i mieć wiele przyczyn. W ocenie medycznej znaczenie mają również dane o osi hormonalnej, kontekst wywiadu i inne badania dobierane przez uprawniony zespół. Kursant nie wyprowadza z pojedynczego odsetka wskazań do leczenia, nie proponuje suplementacji lub hormonów ani nie interpretuje braku danej jako wyniku negatywnego.
+
+### 27.7. ✍️ Praca własna i klucz
+
+1. Fikcyjna karta X: stężenie 30 mln/ml i objętość 2 ml. Karta Y: 15 mln/ml i 4 ml. Porównaj liczby całkowite. Co pozostaje nieznane?
+2. W obu kartach całkowita liczba wynosi 60 mln. X ma 30% wybranej cechy, Y ma 50%. Wylicz modelowe liczby dla kategorii i odróżnij różnicę punktów procentowych od różnicy liczby obiektów.
+3. W abstrakcyjnym modelu 100 kwadratów 70 ma znacznik A, 40 znacznik B. Jakie są skrajne możliwe liczby z oboma znacznikami? Czy wiadomo, ile posiada je w rzeczywistości?
+4. Fikcyjny raport podaje 50% ruchliwych, wśród których 40% ma ruch postępowy. Ile na 100 wszystkich komórek odpowiada drugiej kategorii w modelu? Jak różni się to od zdania „40% wszystkich ma ruch postępowy”?
+5. W karcie Z jest liczba 20 mln/ml i 60% pewnej cechy, a objętości nie przekazano. Autor chce skopiować objętość 3 ml z poprzedniego raportu. Wyjaśnij błąd.
+6. S3 z przykładu rozwiązano prawidłowo arytmetycznie. W notatce dopisano „wynik dowodzi większej płodności niż S1”. Zredaguj krótkie zdanie zastępcze, bez diagnozy i stygmatyzacji.
+
+**Klucz:** 1. X = 60 mln, Y = 60 mln, nie znamy udziałów cech ani przyczyny różnic stężenia i objętości. 2. X = 18 mln, Y = 30 mln; różnica udziałów 20 punktów procentowych i liczebności 12 mln. 3. Maksimum 40, minimum 70+40−100 = 10. Dokładna część wspólna pozostaje nieznana. 4. 50% × 40% = 20% wszystkich, czyli 20 na 100; odsetek 40% wszystkich odnosiłby się do 40 na 100. 5. Brak objętości dla aktualnego materiału nie jest podstawą do skopiowania innego wyniku; liczebność całkowita i w kategorii pozostaje nieznana. 6. „S3 ma w modelu większy odsetek ruchliwości całkowitej, lecz mniejszy odsetek ruchu postępowego niż S1; te różnice nie rozstrzygają płodności ani przyczyny.”
+
+**Rubryka formacyjna 12 punktów:** po 0–2 za każde zadanie. 2 pkt za poprawne obliczenie lub rozróżnienie wraz z granicą wnioskowania, 1 pkt za odpowiedź częściową, 0 za błąd zasadniczy. Należy poprawić odpowiedzi przypisujące na podstawie modelu rozpoznanie niepłodności albo zalecenie leczenia. Warsztat nie zmienia systemu oceny kursu i nie dodaje pytań do banku GIFT.
+
+### 27.8. 🌍 Źródła i materiały wielojęzyczne
+
+- 27A. [WHO laboratory manual for the examination and processing of human semen, 6th ed., 2021](https://www.who.int/publications/i/item/9789240030787/), dokument referencyjny jakości i terminologii.
+- 27B. [EAU, Male Infertility](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-infertility), oficjalna aktualizowana wytyczna, rozróżnienia parametrów i granice pojedynczego wskaźnika.
+- 27C. [WHO, Guideline for prevention, diagnosis and treatment of infertility, 2025](https://www.who.int/publications/i/item/9789240115774), zawiera również oficjalny materiał wideo o wykorzystaniu wytycznych. Czytać w kontekście całego dokumentu.
+- 27D. [Pacjent.gov.pl, Seminogram (PL)](https://pacjent.gov.pl/seminogram-badanie-plodnosci-mezczyzny), edukacja o odrębnych parametrach raportu.
+- 27E. [NZIP, spermiogram (CZ)](https://www.nzip.cz/rejstrikovy-pojem/3742), słownik publiczny.
+- 27F. [Ministerstwo Zdrowia FR, dokument kliniczny o niepłodności męskiej (RU)](https://apicr.minzdrav.gov.ru/api.ashx?id=5_3&op=GetClinrecPdf), materiał do porównania terminologii, nie przejmowania zaleceń klinicznych.
+- 27G. [Portal administracji Pekinu, materiał zdrowotny o przygotowaniu do rodzicielstwa (ZH)](https://www.beijing.gov.cn/fuwu/bmfw/jhsyfwzdzx/2021nxjkr/bycs/202110/t20211021_2517863.html), publiczna edukacja, nie źródło obliczeń.
+- 27H. [Ciencia al día — webinar ekspertów o podręczniku WHO, YouTube, EN z napisami ES](https://www.youtube.com/watch?v=emUBdCV2ixo), 20.06.2022. Według opisu wydawcy uczestniczyli eksperci opracowujący podręcznik; materiał społecznościowy nie jest samą wytyczną i nie zastępuje źródła 27A.
+
+Zweryfikowano publiczne opisy tekstowe 25.12.2026, bez odtwarzania nagrań. Nie potwierdzono słowackojęzycznego źródła o wspólnych mianownikach cech; nie podajemy fikcyjnego adresu. Przykłady liczbowe są wyłącznie autorskim modelem i nie stanowią norm referencyjnych WHO, EAU ani innych wydawców.
