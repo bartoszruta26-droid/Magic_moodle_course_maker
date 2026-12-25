@@ -3780,7 +3780,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.15. Granice kompetencji duszpasterza
 - Plik: `63_15_granice_kompetencji_duszpasterza.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](63_15_granice_kompetencji_duszpasterza.md)
 
 #### 63.16. Etyka informowania o rokowaniu
 - Plik: `63_16_etyka_informowania_o_rokowaniu.md`
