@@ -95,3 +95,120 @@ Ocena: 20 pkt (4 potrzeba, 4 etapy świadczenia, 4 kontrola, 4 edukacja, 4 dokum
 3. Narodowy Fundusz Zdrowia. Zaopatrzenie w wyroby medyczne [Internet; dostęp 2026-12-23]. https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/zaopatrzenie-w-wyroby-medyczne/
 
 **Status:** praktyczne wprowadzenie do modułu. Przed wykorzystaniem konieczna niezależna weryfikacja kliniczna, techniczna i prawna, w tym aktualnych zasad zaopatrzenia, oraz pilotaż Moodle. Diagram posiada tekstową alternatywę; nie potwierdzono renderowania.
+
+## 8. 🧭 Pracownia V: czy pomoc jest dostępna wtedy, gdy jest potrzebna?
+
+**105 minut, rok II, semestr IV, moduł 50.** Materiały: papierowe osie czasu, kartoniki P, W, A, B i U, tabela fikcyjnych okazji do uczestnictwa. Nie używamy rzeczywistych wyrobów, nie dopasowujemy ich, nie badamy osób, nie wykonujemy transferów, napraw ani instruktażu obsługi urządzeń. Symulacja dotyczy organizacji świadczenia oraz komunikacji o dostępie. Nie służy wyznaczaniu czasu bezpiecznego stosowania wyrobu ani kwalifikowaniu do świadczeń.
+
+### 8.1. Cele i teoria: dostępność strukturalna oraz czasowa
+
+Po zajęciach uczestnik rozróżnia czas posiadania produktu, czas potwierdzonej gotowości, czas rzeczywistej potrzeby i potwierdzony udział w czynności. Potrafi wyznaczyć część wspólną fikcyjnych przedziałów, zinterpretować tę samą liczbę godzin w odmiennych kontekstach, udokumentować warunki zastosowania rozwiązania zastępczego, a także przekazać problem bez obwiniania użytkownika. Samodzielnie oblicza pokrycie potrzeby i rozpoznaje brak danych.
+
+WHO definiuje technologie wspomagające szerzej niż same urządzenia: obejmują one również systemy i usługi wspierające korzystanie z produktów [4]. Raport WHO i UNICEF wskazuje na bariery ekonomiczne, organizacyjne i środowiskowe oraz potrzebę dostępu do odpowiedniego wsparcia [5]. Nie wystarczy policzyć zakupionych produktów. Możliwe jest bowiem posiadanie produktu, którego nie można użyć do wybranej czynności lub w wybranym kontekście. Ogólna dostępność usługi nie oznacza dostępności w chwili, gdy człowiek chce z niej skorzystać.
+
+Kolejnym zagadnieniem jest ciągłość. Dostarczenie produktu, potwierdzone przygotowanie, dostępne wsparcie i ponowna ocena różnych potrzeb mogą odbywać się w różnych terminach. Informacji o wysłaniu sprzętu nie należy mylić z jego otrzymaniem, a otrzymania z dopasowaniem. Informacja o rozpoczęciu naprawy nie jest potwierdzeniem zakończenia naprawy ani przygotowania produktu do ponownego używania. Potrzeba osoby nie znika podczas przerwy w dostawie lub niedostępności produktu.
+
+W planowaniu zorientowanym na osobę interesuje nas, czy rozwiązanie umożliwia osiąganie określonych przez nią celów. Nie wymagamy używania produktu w każdej wolnej chwili ani nie zakładamy, że większa liczba godzin jego użytkowania zawsze oznacza większą korzyść. Osoba może potrzebować rozwiązania na krótki czas w bardzo konkretnym miejscu, a w innym kontekście preferować inną formę wsparcia. Samodzielność i udział nie muszą oznaczać wykonania czynności bez pomocy. Wybór użytkownika jest elementem oceny, a nie przeszkodą w uzyskaniu dobrego wyniku.
+
+### 8.2. Język kart i reguły rachunku
+
+W tej grze T oznacza abstrakcyjną jednostkę czasu, a przedział [a,b) obejmuje moment a, ale nie obejmuje b. Długość przedziału wynosi b−a. Dwa sąsiednie przedziały [1,3) i [3,5) nie nakładają się. Wspólna granica nie jest dodatkową jednostką czasu. Przedziały nie odpowiadają rzeczywistym godzinom używania ortopedycznych środków pomocniczych, wymaganiom klinicznym lub procedurom serwisowym.
+
+| Symbol | Znaczenie w modelu | Czego nie oznacza |
+|---|---|---|
+| P | Przedział zadeklarowanej potrzeby wybranej przez fikcyjną osobę | Obowiązku wykonania czynności |
+| W | Przedział posiadania produktu w miejscu określonym na karcie | Potwierdzenia gotowości do używania |
+| A | Przedział dostępności głównego rozwiązania w konkretnej sytuacji, potwierdzony na kartach gry | Zrealizowanej czynności lub rzeczywistego dopuszczenia technicznego |
+| B | Potwierdzona, zaakceptowana alternatywa w tej samej sytuacji | Dowolnego zamiennika o zbliżonym wyglądzie |
+| U | Brak informacji o statusie w konkretnym przedziale | Udowodnionej niedostępności albo udowodnionej dostępności |
+
+**Dostępność względem potrzeby** w modelu = długość części wspólnej P i sumy zbiorów A oraz B, podzielona przez długość P. Przy braku potrzeby w wybranym okresie mianownik jest zerowy, a wynik nieokreślony. Nie zastępujemy go automatycznie wynikiem 100%. Jeśli obydwa rozwiązania są jednocześnie dostępne przez jednostkę T, tę jednostkę liczymy raz. Jeśli potrzebę podzielono na kilka rozłącznych przedziałów, dodajemy długości tych przedziałów. Pomijamy czas pomiędzy nimi, chyba że jest potwierdzoną częścią potrzeby.
+
+Odrębnie rejestrujemy rzeczywiste uczestnictwo, rozumiane tu jako potwierdzenie na papierowej karcie czynności. Dostępność jest warunkiem możliwości, ale nie dowodem korzystania. Nie oczekujemy sztucznego zwiększania użytkowania w celu poprawienia wskaźnika. Odróżniamy brak możliwości od decyzji osoby o zmianie planów.
+
+### 8.3. 📊 Rozwiązany przykład: dwie identyczne wartości dostępności
+
+Fikcyjna Ada chce mieć możliwość uczestniczenia w zajęciach na łącznym odcinku P = [2,6). Obserwacja obejmuje cały przedział [0,12). Karty X i Y są dwoma alternatywnymi światami opisującymi ten sam model potrzeby. W obu przypadkach karta posiadania W = [0,12), bez żadnych informacji o rzeczywistych wyrobach.
+
+| Świat | Potwierdzone A | Długość A | Część wspólna P i A | Pokrycie P |
+|---|---|---:|---|---:|
+| X | [0,8) | 8 T | [2,6) | 4/4 = 100% |
+| Y | [4,12) | 8 T | [4,6) | 2/4 = 50% |
+
+W obu światach produkt jest posiadany przez 12 T i gotowość jest potwierdzona przez 8 T, czyli 66,7% obserwacji. Jednak dla potrzeby występującej w odcinku [2,6) jeden model daje pełne pokrycie, drugi połowę. W Y brakuje potwierdzonego rozwiązania przez [2,4). Informacja, że produkt był dostępny później, nie dowodzi dostępności wcześniej. Nie należy mówić Adzie, że jej potrzeba została w pełni zaspokojona tylko dlatego, że produkt przez większość okresu znajdował się w jej dyspozycji.
+
+Prowadzący układa na stole linię od 0 do 12. Uczestnik zaznacza P kreskowaniem, zaś odcinki A opisuje literą A, bez kodowania wyłącznie kolorem. Następnie odczytuje całkowitą długość każdego odcinka i część wspólną. Zamiast stawiać pytanie, ile czasu Ada „powinna” korzystać z rozwiązania, pyta: czy organizacja pozwalała na wybraną przez nią czynność wtedy, kiedy tego oczekiwała?
+
+### 8.4. Alternatywa, nakładanie i pozostawiona luka
+
+Świat Y-v2 zawiera dodatkową kartę B = [3,5), potwierdzoną jako adekwatna alternatywa dla tej samej czynności oraz akceptowaną przez fikcyjną osobę. A nadal obowiązuje w [4,12). Wewnątrz P główne rozwiązanie pokrywa [4,6), czyli 2 T; alternatywa pokrywa [3,5), także 2 T. Ich wspólny fragment wynosi 1 T, od 4 do 5. Łączna dostępność wynosi 2 + 2 − 1 = 3 T, odpowiadając zbiorowi [3,6). Pokrycie P wynosi 75%, a luka pozostaje w [2,3).
+
+Błędne dodanie dwóch długości bez odjęcia wspólnego fragmentu daje 4/4 = 100%. Pokazujemy w ten sposób, jak dwie prawdziwe informacje o dostępie do różnych form wsparcia mogą razem dać nieprawdziwy wniosek. Uczestnik powinien potrafić przygotować zapis z dokładnym wskazaniem luki. Zapis „zapewniono dwa rozwiązania” nie określa, czy każde z nich jest użyteczne w tym samym czasie, czy też nie pokrywają pierwszego odcinka potrzeby.
+
+W wersji Y-v3 pojawia się informacja: dodatkowe rozwiązanie C zostało zamówione, ale nie ma potwierdzenia jego przygotowania ani przyjęcia przez użytkowniczkę. Nie zwiększamy licznika. Jeżeli C zostanie potwierdzone później, sprawdzimy jego okres i zastosowanie; nie przypiszemy automatycznie daty zamówienia do okresu rzeczywistej dostępności. Nie proponujemy żadnych technicznych modyfikacji czy improwizowanego zamiennika. W rzeczywistej sytuacji alternatywę ocenia kompetentny zespół wspólnie z osobą, szczególnie gdy produkt wpływa na bezpieczeństwo.
+
+### 8.5. Dostęp nie jest wykonaniem, brak danych nie jest odmową
+
+Fikcyjna karta R opisuje trzy zaplanowane przez uczestnika okazje. Dwie z nich mają pełne pokrycie potrzebnego przedziału, trzecia ma lukę. Dla pierwszej okazji uczestnik potwierdził udział. Dla drugiej wybrał inną czynność, choć dostęp był potwierdzony. Informacja o rzeczywistym udziale w trzeciej okazji nie została przekazana. Wniosek: 2/3 okazji miały potwierdzony pełny dostęp, a 1/3 miała potwierdzone uczestnictwo. Jedna osoba świadomie zmieniła decyzję w odniesieniu do drugiej okazji; brak wpisu przy trzeciej pozostaje niewiadomą. Nie wprowadzamy kategorii „nie współpracuje”. Nie wiemy, czy nieobecność w trzeciej sytuacji wynikała z przestoju, zmiany planu, innego wsparcia czy tylko z niekompletnej dokumentacji.
+
+Ważny przypadek: jeżeli znany jest jedynie status w części okresu, podajemy dolną granicę potwierdzonego pokrycia. Na przykład w potrzebie P = [0,6) dostęp potwierdzono w [0,2), niedostępność w [2,4), a [4,6) oznaczono U. Potwierdzone pokrycie to 2/6 = 33,3%; możliwe pełne pokrycie w granicach tych danych wynosi od 2/6 do 4/6, czyli od 33,3% do 66,7%. To granice logiczne dla gry, nie przedział ufności. Nie wolno deklarować 100% ani wymusić od użytkownika wykazania, że faktycznie pozostawał bez pomocy.
+
+### 8.6. Diagram i dokumentacja organizacyjna
+
+```mermaid
+flowchart TD
+    A["Ustal cel i przedzial potrzeby"] --> B["Sprawdz kontekst i potwierdzenie A"]
+    B --> C{"Czy zaakceptowane B jest potwierdzone?"}
+    C -->|Tak| D["Polacz okresy A i B bez podwojenia"]
+    C -->|Nie| E["Zapisz wylacznie potwierdzone A oraz brak"]
+    D --> F["Porownaj z okresem potrzeby"]
+    E --> F
+    F --> G["Opisz luke i status nieznany"]
+    G --> H["Oddzielnie odnotuj wybor i udzial"]
+    H --> I["Przekaz problem odpowiedzialnemu zespolowi"]
+```
+
+**Alternatywa tekstowa:** zapisz cel, czas i kontekst potrzeby. Sprawdź potwierdzony dostęp A i ewentualną zaakceptowaną alternatywę B. Połącz okresy bez podwójnego liczenia i porównaj z potrzebą. Odnotuj luki oraz niewiadome, oddziel je od udziału i wyboru użytkownika. Przekaż problem odpowiedzialnemu zespołowi.
+
+W ćwiczeniu ze zgłaszania problemu uczestnik sporządza kartę: identyfikator sytuacji, cel osoby, potrzeba i jej czas, informacja o głównym rozwiązaniu, potwierdzona alternatywa, źródło potwierdzenia, luka, status rozwiązania organizacyjnego. Przy zmianie karty dokumentuje numer wersji i czas otrzymania informacji, a nie zastępuje wcześniejszego zapisu. Nie umieszcza prawdziwych danych medycznych ani kontaktowych w materiałach dydaktycznych. Przykład bezpiecznego komunikatu: „W modelu Y-v2 pozostaje luka [2,3) dla wybranej czynności. Potrzebne jest potwierdzenie sposobu zapewnienia dostępności przez odpowiedzialny zespół. Nie ustalono, czy czynność rzeczywiście się odbyła”.
+
+Zwróć uwagę, że wskaźniki postępu WHO służą monitorowaniu dostępu na określonych poziomach systemu [6]. Nasz autorski wskaźnik czasu nie jest oficjalnym wskaźnikiem WHO, kryterium klinicznym, zasadą refundacji czy miernikiem jakości konkretnego wyrobu. W rzeczywistym systemie stwierdzenie awarii nie może prowadzić do niebezpiecznego pozostawienia osoby bez potrzebnego wsparcia. W przypadku bezpośredniego zagrożenia priorytetem jest bezpieczeństwo i właściwa pomoc, niezależnie od kompletności tabeli.
+
+### 8.7. ✍️ Samodzielny warsztat — pięć zadań
+
+**1 (2 pkt).** P = [1,5), A = [3,9), okres obserwacji [0,10). Oblicz długość A, odsetek okresu obserwacji pokryty przez A i pokrycie P. Wyjaśnij różnicę między odsetkami.
+
+**2 (3 pkt).** P = [0,8), A = [1,5), B = [4,7). Oblicz długości obu dostępności w obrębie P, ich przecięcia, łączną dostępność i pokrycie. Podaj oba odcinki luki.
+
+**3 (3 pkt).** Potrzeba składa się z [1,3) oraz [6,8), A = [2,7). Ile wynosi pokrycie czasowe całej potrzeby? Ile okazji jest pokrytych całkowicie? Dlaczego nie wolno włączać [3,6) do mianownika?
+
+**4 (2 pkt).** P = [0,5), dostęp potwierdzony w [0,1), potwierdzona niedostępność w [1,3), U w [3,5). Wyznacz potwierdzone pokrycie i możliwy zakres po uzupełnieniu U.
+
+**5 (2 pkt).** W karcie E dostęp jest potwierdzony w całym P, jednak osoba świadomie odwołuje czynność. Karta F dokumentuje jedynie przyjęcie zgłoszenia przez serwis. Napisz dwa zdania oddzielające wybór osoby od statusu serwisowego, bez oceniania zachowania oraz bez deklarowania gotowości po samym zgłoszeniu.
+
+### 8.8. Klucz i rubryka 12 pkt
+
+- **1:** A = 6 T, 60% obserwacji (1 pkt); pokrycie P = 2/4 = 50%, ponieważ część wspólna to [3,5) (1 pkt).
+- **2:** A = 4 T, B = 3 T, przecięcie = 1 T (1 pkt); łączna dostępność 6 T, pokrycie 75% (1 pkt); luki [0,1) i [7,8) (1 pkt).
+- **3:** obie potrzeby mają długość 2 T, wspólne odcinki z A to [2,3) i [6,7), razem 2/4 = 50% (1 pkt); żadna z dwóch okazji nie jest w pełni pokryta, 0/2 (1 pkt); odcinek przerwy nie jest częścią zdefiniowanej potrzeby (1 pkt).
+- **4:** potwierdzone 1/5 = 20% (1 pkt); możliwe od 1/5 do 3/5 = 20–60% (1 pkt).
+- **5:** w E dostęp i dobrowolny brak uczestnictwa są dwiema osobnymi informacjami (1 pkt); w F zgłoszenie przyjęto, bez potwierdzenia naprawy i gotowości (1 pkt).
+
+Proponowany próg ćwiczeniowy 9/12, bez krytycznego błędu utożsamiania zamówienia z gotowością lub wprowadzania niezaakceptowanego zamiennika. Wynik nie daje uprawnień klinicznych ani technicznych. Prowadzący pozwala rozwiązać zadania pisemnie, ustnie lub na kartach dotykowych z wypukłymi symbolami.
+
+### 8.9. 🔗 Zweryfikowane odnośniki do nauki
+
+4. WHO, [Assistive technology](https://www.who.int/news-room/fact-sheets/detail/assistive-technology), EN, 2024 — definicje i bariery dostępu.
+5. UNICEF/WHO, [Global report on assistive technology](https://www.unicef.org/reports/global-report-assistive-technology), EN, 2022 — systemy wsparcia i uczestnictwo.
+6. WHO, [Assistive technology progress assessment questionnaire](https://www.who.int/publications/i/item/9789240117006), EN, 2026 — wskaźniki systemowe, nie nasze autorskie rachunki.
+7. PFRON, [Program wypożyczania i nieodpłatnego przekazania technologii wspomagających](https://www.pfron.gov.pl/o-funduszu/programy-i-zadania-pfron/programy-i-zadania-real/wypozyczalnia-technologii-wspomagajacych-dla-osob-z-niepelnosprawnoscia/sprawdz-jak-skorzystac-z-wypozyczalni/), PL — oficjalny punkt informacji, warunki trzeba sprawdzić w dniu zainteresowania.
+8. Digitální a informační agentura, [Najczęstsze pytania o dostępność](https://www.dia.gov.cz/media/2142/download/Nej%C4%8Dast%C4%9Bj%C5%A1%C3%AD%20dotazy.pdf?v=1#page=3), Czechy, CS — przykłady technologii wspomagających w komunikacji cyfrowej.
+9. ÚPSVaR, [Čo sú kompenzačné pomôcky a na čo slúžia?](https://www.upsvr.gov.sk/obcan-so-zdravotnym-postihnutim/obcan-so-zdravotnym-postihnutim/tazko-zdravotne-postihnuty-s-potrebou-pomocok/co-su-kompenzacne-pomocky-a-na-co-sluzia.html?page_id=308651), Słowacja, SK — znaczenie funkcjonalnej kompensacji.
+10. WHO, [Ассистивные технологии](https://www.who.int/ru/news-room/fact-sheets/detail/assistive-technology), RU, 2.01.2024 — rosyjskojęzyczny materiał informacyjny.
+11. WHO, [辅助技术快速筛查/评估工具](https://www.who.int/zh/publications/i/item/WHO-MHP-HPS-ATM-2021.1), ZH, 14.06.2021 — narzędzie ankietowe dotyczące potrzeb, użycia i satysfakcji na poziomie populacji.
+12. NDIS, [How to maintain assistive technology](https://www.ndis.gov.au/participants/assistive-technology/repairs-and-replacements/how-maintain-assistive-technology), Australia, EN, 2026 — organizacja wsparcia, napraw i utrzymania w tamtejszym systemie, nie zalecenia refundacji w PL.
+13. WHO, [Assistive technology changes lives](https://www.youtube.com/watch?v=G8R92IQH0h8), YouTube, EN, 2022 — materiał edukacyjny o różnych celach użytkowników. Potwierdzono publiczny opis i powiązanie z raportem WHO/UNICEF, nie odtwarzano nagrania i nie kopiowano treści ani muzyki.
+
+Data sprawdzenia odnośników: 25.12.2026. Przy porównaniu międzynarodowym zapisuj instytucję i datę dokumentu; odmienny model organizacyjny nie jest przepisem polskim. Materiał pozostaje edukacyjną symulacją przed recenzją.
+
+**Minisłownik:** pokrycie potrzeby — część jej okresu objęta potwierdzonym dostępem; alternatywa — rozwiązanie odpowiednie dla tego celu i przyjęte przez osobę; luka — okres pozostający bez potwierdzonego pokrycia; status U — informacja nieznana; udział — potwierdzona realizacja wybranej czynności; ciągłość — dostępność właściwej pomocy w kolejnych potrzebnych kontekstach.
