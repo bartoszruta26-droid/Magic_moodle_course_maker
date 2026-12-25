@@ -170,6 +170,123 @@ W praktyce najczęściej oznacza się intact PTH (iPTH). Testy różnią się pr
 
 PTH zawsze należy interpretować **równocześnie z wapniem**. Samo stwierdzenie PTH w granicach zakresu referencyjnego nie oznacza prawidłowej odpowiedzi fizjologicznej.
 
+#### 3.1.1. 🧪 Pracownia porównywalności PTH — ta sama nazwa nie gwarantuje identycznego analitu
+
+**Cel:** wyjaśnić znaczenie niejednorodności molekularnej parathormonu, rozróżnić wyniki dwóch generacji oznaczeń immunochemicznych i udokumentować zmianę metody pomiędzy kolejnymi raportami. Wszystkie dane w tej pracowni są symboliczne, mają umowne jednostki i nie pochodzą z rzeczywistych badań. Nie wykonuje się pobrania ani obróbki materiału, nie stosuje odczynników, nie ustala rzeczywistych progów, nie kwalifikuje do leczenia ani nie zaleca zmiany leków. Analiza dotyczy jedynie pojęć oraz gotowych fikcyjnych rekordów.
+
+##### 🧠 Co właściwie rozpoznają przeciwciała?
+
+Parathormon jest hormonem peptydowym; pełna cząsteczka ludzkiego PTH zawiera 84 aminokwasy. W krążeniu mogą występować również różne jego formy oraz fragmenty. Dwa testy opisane ogólnie jako „PTH” mogą wykazywać odmienną zdolność do rozpoznawania tych form. W immunochemii wynik zależy nie tylko od stężenia wybranej cząsteczki, ale również od swoistości zastosowanych przeciwciał i sposobu kalibracji. Przykładowo test rozpoznający dwa określone obszary białka może wykryć więcej niż jedną formę molekularną, jeżeli każda zachowała rozpoznawane obszary.
+
+Oznaczenia drugiej generacji, często opisywane jako intact PTH (iPTH), rozpoznają pełną cząsteczkę PTH oraz pewne dłuższe fragmenty pozbawione części końca aminowego. Nie oznacza to, że każdy test drugiej generacji dokładnie mierzy sumę dwóch konkretnych cząsteczek albo że wszystkie te oznaczenia są równoważne. Oznaczenia trzeciej generacji, opisywane m.in. jako whole PTH lub PTH(1–84), projektowano z uwzględnieniem bardziej wybiórczego rozpoznawania obszaru końca aminowego. Mogą wykazywać inne reakcje krzyżowe niż oznaczenia drugiej generacji, lecz nie należy zapewniać, że każdy test whole PTH jest bezwzględnie swoisty lub pozbawiony interferencji. W rzeczywistej pracy parametry danego oznaczenia trzeba ustalić na podstawie dokumentacji używanej metody.
+
+Porównania różnych oznaczeń przeprowadzone na próbkach osób z przewlekłą chorobą nerek wskazują różnice wyników zależne od metody i kontekstu nerkowego [P1–P2]. Jednocześnie badania nad nieoczekiwanymi profilami u części osób z pierwotną nadczynnością przytarczyc pokazują, że nie można uniwersalnie zakładać kierunku różnicy między testami [P3]. Te publikacje są ważne jako dowód ograniczeń prostego porównania, nie jako źródło jednego współczynnika przeliczeniowego dla wszystkich metod. Nie wnioskujemy, że każdy wyższy wynik iPTH jest błędem ani że w każdym przypadku oznaczenie nowszej generacji dostarcza jednoznacznego rozpoznania.
+
+Przewlekła choroba nerek stanowi szczególny kontekst, gdyż zmiany czynności nerek wpływają na metabolizm i usuwanie fragmentów hormonu oraz na cały układ gospodarki mineralnej. Zmiana procesu biologicznego i zmiana sposobu pomiaru mogą wystąpić równocześnie. W aktualnie udostępnianej wytycznej KDIGO 2017 dotyczącej CKD-MBD, zalecenie 3.1.6 podkreśla potrzebę informowania o rzeczywistej metodzie oznaczenia oraz zmianach metody, źródła próbki lub jej obsługi [P4]. KDIGO wskazuje także znaczenie trendów i oceny wielu parametrów łącznie. Nie przekazujemy tutaj docelowych stężeń ani decyzji terapeutycznych. Raport konferencji KDIGO 2025 opisuje dalszy rozwój wiedzy i kwestie wymagające przyszłej rewizji [P5]; nie jest to automatycznie nowa wytyczna zastępująca wszystkie wcześniejsze zalecenia.
+
+##### 📦 Model znaczeń: A i B, nie rzeczywiste testy
+
+Wprowadzamy dwa rodzaje papierowych znaczników: F, odpowiadający umownie pełnej cząsteczce, i R, odpowiadający umownie fragmentom. Sygnały fikcyjnych metod są określone następująco:
+
+- Metoda A: wynik = F + R.
+- Metoda B: wynik = F.
+
+Jednostka j.u. to jednostka umowna, nie pg/ml, pmol/l ani rzeczywista kalibracja. W tych dwóch równaniach idealizujemy odpowiedź metod: w rzeczywistych oznaczeniach swoistość, kalibracja, odpowiedź na konkretne formy i niepewność nie są tak proste. Różnicy między rzeczywistymi wynikami iPTH i whole PTH nie można po prostu nazywać stężeniem fragmentu PTH(7–84). Symbol R w modelu jest zdefiniowany przez autora, nie zmierzony biologicznie. Odejmowanie, które działa w tej grze, nie staje się metodą laboratoryjną.
+
+| Karta modelu | F | R | A = F+R | B = F |
+|---|---:|---:|---:|---:|
+| M1 | 40 | 10 | 50 | 40 |
+| M2 | 40 | 30 | 70 | 40 |
+| M3 | 50 | 20 | 70 | 50 |
+
+M1 i M2 mają w modelu tę samą pulę F, ale odmienne A, ponieważ R się różni. W M2 i M3 A jest takie samo, natomiast B różne. To przykład sytuacji, w której identyczny wynik złożony nie oznacza identycznych składowych, a różnica wyników nie zawsze wskazuje zmianę tej samej wielkości. Nie zakładamy, że model M2 reprezentuje konkretną osobę z pogorszeniem funkcji nerek ani że liczba 70 jest klinicznie wysoka. Mechanizm matematyczny ilustruje wyłącznie znaczenie definicji mierzonej wielkości.
+
+Przykład rachunkowy: dla M2 różnica A−B wynosi 70−40 = 30 j.u., a dla M3 70−50 = 20 j.u. To modelowy R, ponieważ równanie zostało tak zdefiniowane. W rzeczywistym raporcie różnica dwóch testów może uwzględniać inne składniki interferencji, kalibracji i błędu pomiarowego; nie ma podstawy do automatycznego identyfikowania jednego fragmentu. Stosunek B/A w M2 wynosi 40/70 ≈ 57,1%, w M3 50/70 ≈ 71,4%. Są to udziały modelowe, nie normy kliniczne ani wskaźnik biologicznie czynnego PTH w organizmie.
+
+```mermaid
+flowchart TD
+ A["Raport PTH: nazwa i jednostka"] --> B["Sprawdź metodę, generację, zakres"]
+ B --> C{"Czy metoda i kontekst są zgodne?"}
+ C -->|Tak| D["Opisz różnicę w obrębie metody"]
+ C -->|Nie lub brak| E["Oznacz zmianę lub brak metadanych"]
+ E --> F["Zestaw istniejące pary metod, jeśli są"]
+ D --> G["Zachowaj kontekst wapnia i funkcji nerek"]
+ F --> G
+ G --> H["Przekaż ograniczenia specjaliście; bez rozpoznania"]
+```
+
+**Tekst alternatywny:** zacznij od nazwy i jednostki raportu, sprawdź metodę, generację i zakres referencyjny. Przy zgodności metody i kontekstu opisz różnicę w obrębie metody; jeśli wystąpiła zmiana albo brakuje metadanych, zaznacz to. Jeżeli istnieją raporty z parą metod z tej samej próbki, zestaw je osobno. Zachowaj kontekst wapnia i funkcji nerek. Przekaż ograniczenia specjaliście bez własnego rozpoznania lub decyzji o leczeniu. Schemat porządkuje dokumenty, nie rozstrzyga wskazań do badań.
+
+##### 📐 Przykład rozwiązany — przejście między metodami w historii raportu
+
+Fikcyjna dokumentacja Z zawiera cztery wpisy. Wszystkie dotyczą tej samej postaci modelowej, ale różnych chwil i w jednym przypadku dwóch raportów tej samej karty materiału. Symbole t0, t1, t2 nie określają klinicznych terminów kontroli. Jednostki j.u. są arbitralne.
+
+| Moment | Id karty | Metoda | Wynik |
+|---|---|---|---:|
+| t0 | Z0 | A | 60 |
+| t1 | Z1 | A | 72 |
+| t1 | Z1 | B | 45 |
+| t2 | Z2 | B | 54 |
+
+Krok 1 — w ramach A liczba wzrosła z 60 do 72, różnica 12 j.u., wzrost względny 12/60 = 20%. Nie znamy klinicznego znaczenia tej zmiany, niepewności ani parametrów równoczesnych. Można opisać porównanie liczb w obrębie metody.
+
+Krok 2 — na tej samej karcie Z1 w t1 raport A wynosi 72, B wynosi 45. Różnica B−A = −27. Nie jest to zmiana w czasie, ponieważ porównujemy tę samą kartę w tej samej chwili. To odmienna odpowiedź metod w modelu. Różnica −27/72 = −37,5% podaje zmianę względną względem A, ale nie jest automatycznie metodą przeliczania innych wyników. Gdyby podstawą było B, odsetek różnicy wyniósłby 27/45 = 60% w przeciwnym kierunku. W protokole zapisu podajemy zarówno licznik, jak i mianownik.
+
+Krok 3 — w obrębie B od t1 do t2 wynik wzrasta z 45 do 54, o 9 j.u., czyli 9/45 = 20%. To nowa para czasowa w obrębie B. Proste porównanie ostatniej wartości A=72 z B=54 w t2 dałoby spadek o 18, ale obejmowałoby zmianę metody i czasu naraz. Nie rozstrzyga to kierunku zmiany biologicznej. W obydwu fragmentach serii obserwujemy rosnące liczby w obrębie odpowiedniej metody, mimo że na niezróżnicowanej liście wartości pojawiłby się spadek. Nie łączymy tych dwóch przyrostów w jeden procent zmiany klinicznej. Z1 jest wspólną kartą porównania metod, nie drugim niezależnym pomiarem w czasie.
+
+Krok 4 — poprawne przekazanie do specjalisty: „A: 60 w t0 i 72 w t1. Z1 w t1 opisano równolegle metodami A i B (72 i 45). B: 45 w t1, 54 w t2. Zmiana metody utrudnia interpretację wspólnego trendu. Brak danych o niepewności pomiaru, równoczesnym wapniu, funkcji nerek i pozostałym kontekście”. Nie stwierdzamy poprawy, pogorszenia, nadczynności przytarczyc ani skuteczności leczenia.
+
+##### 🔎 Zakres referencyjny jest częścią wyniku, nie uniwersalną miarą
+
+Jeżeli laboratorium dla A podaje umowny przedział od 10 do 50, a dla B od 8 do 35, to wartość 48 w A i 34 w B może mieścić się w obu przedziałach. Mimo to liczby i górne granice są różne. Sam fakt, że obie wartości mieszczą się w swoich przedziałach, nie oznacza jednakowej aktywności biologicznej. To samo dotyczy sytuacji, gdy oba wyniki przekraczają granicę własnej metody. W rzeczywistości interpretacja PTH wymaga kontekstu równoczesnego stężenia wapnia i innych informacji. Nie przenosimy fikcyjnych przedziałów na praktykę. Nie tworzymy też z wyniku i górnej granicy własnego wskaźnika klinicznego: względna pozycja w przedziale nie rozwiązuje problemu różnej swoistości, kalibracji i niepewności metod.
+
+| Pole dokumentacji | Bezpieczny zapis |
+|---|---|
+| Id karty, data | Z1, t1; dwa raporty dotyczą tej samej karty |
+| Metoda | A i B, z zachowaniem nazw |
+| Jednostka i zakres | j.u.; osobne zakresy, jeżeli podane |
+| Kontekst | Równoczesny wapń i funkcja nerek: nieustalone w tym modelu |
+| Zmiana | Osobno A t0–t1, osobno B t1–t2 |
+| Ograniczenia | Brak podstaw do uniwersalnego przeliczenia lub diagnozy |
+| Następny krok | Przekazanie materiału i pytania właściwemu specjaliście |
+
+W rzeczywistym obiegu dokumentacji zmianę metody ustala się na podstawie raportu laboratorium i informacji od jego autorów. Nie wolno zamieniać nazwy testu na inną na podstawie podobnej wartości lub domysłu. Nie wykonuje się we własnym zakresie porównania odczynników ani przeliczenia wyników przy użyciu tabeli znalezionej w mediach społecznościowych. Przy zagrożeniu zdrowia i życia odpowiednia pilna pomoc ma pierwszeństwo, nie odracza się jej z powodu ustalania metadanych.
+
+##### 📝 Ćwiczenia
+
+1. Na potrzeby modelu Q1: F=30, R=20; Q2: F=35, R=15. Oblicz A i B dla obu kart oraz odsetek B/A. Wyjaśnij, dlaczego identyczne A nie dowodzi identycznej puli F.
+2. Fikcyjna seria W: t0 metoda A=80; t1 A=100 oraz B=60 na jednej karcie; t2 B=75. Wyznacz względną zmianę w każdej metodzie i różnicę B−A w t1. Czy porównanie A t1 z B t2 pokazuje rzeczywisty spadek produkcji hormonu?
+3. Fikcyjna karta X zawiera dwa wpisy „PTH 50 j.u.” bez nazwy metod; drugi ma inny podany przedział. Wskaż informacje wymagające ustalenia. Napisz zdanie, które nie zakłada, że pomiary miały tę samą metodę ani że wynik stabilny oznacza niezmienny stan.
+4. W fikcyjnym komentarzu o Z1 zapisano: „Różnica testów dowodzi dokładnej ilości fragmentu 7–84 i pozwala dobrać dawkę”. Skoryguj komentarz. Wskaż, czym różnią się idealne modelowe równania od realnych testów i jakie są granice roli ucznia.
+
+##### ✅ Odpowiedzi i kryteria
+
+1. Q1: A=50, B=30, B/A=60%. Q2: A=50, B=35, B/A=70%. Obie sumy A równe, składowe różne; stosunki są umownymi wynikami modelu.
+2. A: (100−80)/80=25%; B: (75−60)/60=25%. W t1 B−A=−40 j.u.; wobec A −40%. Porównanie 100 do 75 miesza metodę i czas; nie rozstrzyga zmiany produkcji ani odpowiedzi tkanek.
+3. Potwierdź autora i datę raportu, identyfikator próbki, nazwę i generację metody, jednostkę, zakres referencyjny, warunki oraz kontekst równoczesnych parametrów. „Dwa wpisy mają identyczne liczby, jednak metody nie potwierdzono i zakresy różnią się. Nie można ustalić porównywalności ani wnioskować o trendzie”.
+4. „Różnica w porównaniu metod może odzwierciedlać ich odmienne właściwości, nie stanowi bezpośrednio oznaczonego analitu 7–84 i nie jest podstawą do doboru leczenia”. W idealnym modelu odpowiedź jest znana i jednoznaczna; w praktyce różnice zależą również od czynników analitycznych i biologicznych. Uczeń porządkuje dokumenty, nie diagnozuje i nie modyfikuje leczenia.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Rachunek modelowy | Wszystkie wartości i udziały poprawne | Jeden błąd | Miesza metody lub mianowniki |
+| Seria i para metod | Rozróżnia czas od porównania tej samej karty | Częściowe rozróżnienie | Traktuje zmianę metody jako biologiczny trend |
+| Metadane i kontekst | Ustalone braki i ostrożne przekazanie | Niepełna lista | Domyśla się danych |
+| Granice modelu | Nie utożsamia R z rzeczywistym fragmentem | Wymaga doprecyzowania | Tworzy kliniczny współczynnik przeliczeniowy |
+| Bezpieczeństwo | Papier, brak diagnozy i zmian leczenia | Niepełna granica | Samodzielna kwalifikacja, zlecenie lub leczenie |
+
+Próg samosprawdzenia 8/10 i brak niebezpiecznego błędu. Dotyczy wyłącznie pracowni, nie zastępuje ocen rozdziału. Powtórzenie oznacza nowe karty syntetyczne, nie badania u ludzi.
+
+##### 📚 Źródła pracowni
+
+- [P1] [A method comparison of Roche intact PTH and whole PTH (1–84), differences based on eGFR](https://pubmed.ncbi.nlm.nih.gov/40551390/), 2025, ang., publikacja pierwotna porównująca konkretne oznaczenia, nie uniwersalny przelicznik.
+- [P2] Wójtowicz M i wsp. [Comparison of Second- and Third-Generation PTH Test Results in Patients with CKD](https://pubmed.ncbi.nlm.nih.gov/33361742/), 24.12.2020, Medical Science Monitor; doi:10.12659/MSM.928301, ang., badanie porównawcze WIM Warszawa (Polska). Wyniki są zależne od zastosowanych metod i grupy.
+- [P3] [Unexpected serum parathyroid hormone profiles in some patients with primary hyperparathyroidism](https://pubmed.ncbi.nlm.nih.gov/16497941/), 2006, ang., badanie pierwotne wskazujące ograniczenia założenia o jednolitym kierunku różnicy metod.
+- [P4] [KDIGO CKD-MBD, 2017 Guideline Update](https://kdigo.org/guidelines/ckd-mbd/), ang., oficjalna strona wytycznej. [Dokument 2017, zalecenie 3.1.6](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2017-CKD-MBD-Guideline.pdf#page=16) (nazwa katalogu zawiera rok udostępnienia kopii, nie nowej wersji). Informacja o aktualnej metodzie i zmianach jest przedmiotem lekcji.
+- [P5] [KDIGO Controversies Conference conclusions](https://kdigo.org/wp-content/uploads/2025/02/KDIGO-2025-CKD-MBD-Controversies-Conference-Report_Final.pdf), 2025, ang., międzynarodowy raport dyskusji, w tym uczestniczyli badacze z Brazylii; nie zastępuje formalnie wcześniejszej wytycznej.
+- 🎬 [P6] [KDIGO CKD-MBD Guideline: 4 Years On and Time for Change?](https://www.youtube.com/watch?v=asbJo5nMf70), instytucjonalne nagranie dyskusji z 2021 r., ang., m.in. Markus Ketteler (Niemcy): omówienie PTH i metabolizmu witaminy D. Zadanie krytyczne: oddziel treści dyskusji od formalnych zaleceń [P4]. Nie stosuj klinicznych instrukcji z materiału; alternatywa tekstowa [P5].
+
+Adresy i metadane odczytano 25.12.2026 w dostępnych źródłach lub indeksach. Nie potwierdzono pełnego odtwarzania i praw licencyjnych filmu oraz nie kopiowano materiału. Pozostałe regiony i platformy pominięto bez zweryfikowanego odpowiednika. Pracownia wymaga niezależnej recenzji endokrynologicznej i laboratoryjnej przed wykorzystaniem w nauczaniu klinicznym.
+
 ### 3.2. Wzorce interpretacyjne
 
 | Wapń | PTH | Najważniejsze kierunki różnicowania |
