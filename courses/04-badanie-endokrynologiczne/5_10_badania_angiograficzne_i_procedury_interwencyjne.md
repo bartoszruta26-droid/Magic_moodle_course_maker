@@ -92,6 +92,94 @@ Cyfrowa angiografia subtrakcyjna (DSA) polega na porównaniu obrazu przed i po p
 
 DSA jest badaniem inwazyjnym. Wymaga dostępu naczyniowego, użycia cewnika, fluoroskopii i zwykle jodowego środka kontrastowego. Nie powinno być wykonywane wyłącznie dlatego, że jest technicznie dostępne. Wskazanie musi wynikać z konkretnego problemu klinicznego i przewidywanej korzyści.
 
+#### 2.4.1. 🧩 Pracownia DSA: ślad odejmowania, położenie maski i rozbieżność obrazu źródłowego
+
+**Czas:** 105 minut. **Materiały:** wyłącznie wydrukowane paski liczb A–F, kartka z osią indeksów, kalkulator i karty wersji. Nie wykorzystujemy rzeczywistych obrazów pacjentów, aparatury, źródeł promieniowania, środków kontrastowych ani danych zabiegowych. Nie uczymy wykonywania angiografii, pozycjonowania pacjenta, obsługi aparatu, parametrów ekspozycji czy korekcji obrazów klinicznych. Zadanie dotyczy rozumienia przekształcenia matematycznego i ograniczeń wnioskowania z już opisanego obrazu.
+
+**Efekty uczenia:** uczestnik objaśnia różnicę między klatką źródłową, maską i wynikiem odejmowania; odróżnia rejestrację przestrzenną od podobieństwa średnich wartości; rozpoznaje sytuację, w której sam obraz różnicowy nie pozwala ustalić pochodzenia widocznej zmiany. Umie zapisać metrykę wersji, znak wartości i obszar wspólnego pokrycia. Przekazuje nierozstrzygnięte ograniczenie uprawnionemu zespołowi zamiast próbować samodzielnie poprawić kliniczny obraz.
+
+##### Teoria: obraz różnicowy jest reprezentacją, nie pierwotną obserwacją
+
+W angiografii subtrakcyjnej porównuje się dane obrazowe uzyskane w różnych chwilach. Założenie odpowiedniej zgodności przestrzennej ma znaczenie, ponieważ zmiana położenia struktur może pozostawić ślad w obrazie różnicowym. Podręczniki MAEA dotyczące jakości obrazowania i radiologii zabiegowej omawiają artefakty wynikające z niedopasowania obrazów i niepewność jakości obrazów subtrakcyjnych. Badania nad metodami rejestracji obrazów opisują, że ruch pomiędzy klatką maski a klatką z kontrastem może istotnie utrudniać interpretację [A1–A3]. Nie dowodzi to, że każdy artefakt daje się wiarygodnie usunąć ani że przekształcony obraz zawsze odpowiada rzeczywistej anatomii. 
+
+W uproszczonym modelu edukacyjnym mamy dwie tablice A oraz B z równą liczbą pól. Każde pole zawiera wymyśloną liczbę w umownym obszarze wartości umożliwiającym odejmowanie. Liczby nie są intensywnościami promieniowania, grubością tkanek, kalibrowanymi wartościami, rzeczywistymi pikselami ani stężeniem kontrastu. Definiujemy D(i) = B(i) − A(i). Przy poprawnym przypisaniu indeksów D informuje o arytmetycznej różnicy w polu i. Nie mówi, czy zmiana została spowodowana przez obiekt, ruch, szum, odmienną prezentację wartości czy inne warunki.
+
+Rzeczywista DSA nie jest po prostu odejmowaniem dowolnych wartości ekranowych. Standard DICOM w części dotyczącej transformacji skali szarości opisuje zależność odejmowania od odpowiedniej przestrzeni wartości logarytmicznych. Odrębnie definiuje maski, ich związek z klatkami oraz metadane przemieszczeń [A4–A5]. W tym warsztacie nie implementujemy tych operacji ani nie kopiujemy parametrów z urządzeń. Znajomość istnienia metadanych pomaga jedynie zrozumieć, dlaczego samo porównanie obrazów z dwóch zrzutów ekranu nie wystarcza do ustalenia ich relacji. 
+
+Istotna jest także różnica między indeksem pozycji w tablicy a położeniem obiektu. Jeżeli indeks 3 w A i indeks 3 w B nie oznaczają tego samego fragmentu przestrzeni, uzyskana różnica porównuje różne obszary. Dwie tablice mogą mieć identyczną średnią, a mimo to struktury w poszczególnych polach mogą się różnić. Podobieństwo średniej nie dowodzi zgodności przestrzennej; zgodność wartości w pojedynczym polu nie dowodzi natomiast zgodności całej reprezentacji. W rzeczywistej medycynie ustalenie jakości i statusu obrazu należy do uprawnionych specjalistów.
+
+##### Przykład rozwiązany 1: średnia nie wykrywa przesunięcia
+
+Pracujemy na pasku sześciu pól. Rozważmy A i B, które w opisie zadania przedstawiają dokładnie tę samą abstrakcyjną strukturę, ale inne umiejscowienie dwóch jej pól. To informacja nadana w modelu, a nie wniosek, który można bez dodatkowych danych wyprowadzić z tabeli.
+
+| Pole | 1 | 2 | 3 | 4 | 5 | 6 | Suma |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A, maska | 0 | 10 | 10 | 0 | 0 | 0 | 20 |
+| B, inna pozycja | 0 | 0 | 10 | 10 | 0 | 0 | 20 |
+| D = B − A | 0 | −10 | 0 | 10 | 0 | 0 | 0 |
+
+Średnia A i B jest identyczna: 20/6 ≈ 3,33. Średnia D wynosi zero. Nie oznacza to jednak, że wszystkie różnice są zerowe. Pola 2 i 4 mają wartości o przeciwnych znakach, które w sumie się znoszą. Suma wartości bezwzględnych D wynosi 20. Nie jest to miara klinicznej wagi artefaktu, lecz liczba pokazująca, że niezerowe zmiany pól mogą dać zerowy wynik sumaryczny.
+
+Przykład jest ważny również z drugiego powodu. Jeżeli znak wartości różnicowych zostanie utracony, np. w tabeli opisującej jedynie moduł liczby, pola 2 i 4 będą miały tę samą wartość 10. Utraciliśmy informację o kierunku różnicy względem A. W raporcie należy wówczas wskazać, że przedstawiony jest moduł, a nie podpisana różnica. Znak w tym abstrakcyjnym modelu nie jest oznaczeniem konkretnej struktury, stopnia zwężenia czy biologicznego procesu.
+
+##### Przykład rozwiązany 2: to samo D z różnych par
+
+Druga karta C zawiera zapis A1 = [2, 2, 2, 2], B1 = [2, 5, 2, 2]. Wynik D1 = [0, 3, 0, 0]. Karta D zawiera A2 = [8, 1, 6, 9], B2 = [8, 4, 6, 9]. Wynik D2 jest identyczny. Z D nie można odtworzyć, czy pochodzi ono z A1, czy A2, bez posiadania właściwej informacji źródłowej. Ogólniej jeśli do obu tablic dodano taki sam wektor K, ich różnica nie zmieni się: (B + K) − (A + K) = B − A. Wyjaśnia to niejednoznaczność utraty części informacji w procesie odejmowania.
+
+Nie należy z tego wnioskować, że w rzeczywistych obrazach dowolna zmiana tła jest bez znaczenia. Model pomija nieliniowości, charakterystykę urządzenia i warunki akwizycji. Różnicowa reprezentacja może być klinicznie wartościowa, ale jej przydatność zależy od kontekstu i pytania diagnostycznego. Pracownia nie sprawdza poprawności wskazania do obrazowania ani konkretnego postępowania.
+
+##### Przykład rozwiązany 3: wspólny obszar i osobne przyczyny zmiany metryki
+
+W trzeciej karcie A i B zawierają po cztery indeksy. A = [2, 7, 7, 2], B = [2, U, 10, 2]. U oznacza nieznaną wartość pola 2, nie zero. Wspólne rozstrzygnięte indeksy to 1, 3 i 4. Wartości D wynoszą odpowiednio 0, 3, 0. Pokrycie rozstrzygniętych pól wynosi 3/4 = 75%. Średnia podpisanej różnicy w rozstrzygniętych polach wynosi 3/3 = 1. Nie wolno przedstawiać 0,75 jako średniej wszystkich czterech pól bez potwierdzenia wartości B2.
+
+W kopercie v2 pojawia się potwierdzona wartość B2 = 4, pochodząca z właściwej karty archiwalnej, nie rezultat ponownego pomiaru. Teraz D = [0, −3, 3, 0]. Pokrycie wynosi 100%, średnia D wynosi zero, średnia wartości bezwzględnych wynosi 6/4 = 1,5. Różnica pomiędzy średnią v1 i v2 wynika z uzupełnienia poprzednio nieznanego pola oraz zmiany mianownika. Nie jest dowodem zmiany obiektu w czasie. Oba raporty są potrzebne, aby odróżnić stan wiedzy przy pierwszym odczycie od późniejszej korekty.
+
+```mermaid
+flowchart TD
+ A["Karta maski i karta porównawcza"] --> B["Sprawdź identyfikatory źródeł i zgodność indeksów"]
+ B --> C{"Czy oba pola są znane i porównywalne?"}
+ C -->|Nie| D["Oznacz brak lub nierozstrzygniętą zgodność"]
+ C -->|Tak| E["Odejmowanie w abstrakcyjnym modelu"]
+ E --> F["Zachowaj znak, zakres i mianownik"]
+ D --> F
+ F --> G["Osobno zapisz sumę i zmianę lokalną"]
+ G --> H["Przekaż ograniczenia bez interpretacji klinicznej"]
+```
+
+**Alternatywa tekstowa:** zacznij od identyfikacji dwóch kart i zgodności indeksów. Pole jest użyteczne w porównaniu wyłącznie wtedy, gdy obie wartości są znane i porównywalne. W pozostałych przypadkach zapisz brak lub wątpliwość. W modelu oblicz podpisaną różnicę, zachowaj zakres i mianownik. Oddziel wynik sumaryczny od lokalnych zmian. Przekaż ograniczenia osobie uprawnionej do rzeczywistej oceny.
+
+##### 📝 Ćwiczenia — 40 minut
+
+1. **Znoszenie znaków.** Karta M: A = [1, 8, 8, 1], B = [1, 1, 8, 8]. Oblicz D, sumę D, liczbę niezerowych pól i sumę modułów D. Wyjaśnij dlaczego zerowa suma nie dowodzi identyczności kart.
+2. **Utrata źródła.** P: A = [2, 4, 2], B = [4, 4, 1]. Q: A = [5, 7, 5], B = [7, 7, 4]. Oblicz oba D i wskaż, czy da się ustalić źródłową parę z samego wyniku. Dlaczego identyfikatory kart należy zachować niezależnie od obrazu wynikowego?
+3. **Niepełna zgodność.** Przygotowany opis stwierdza, że indeksy 1, 2 i 4 odnoszą się do wspólnego obszaru, a indeks 3 nie ma potwierdzonego odpowiednika. A = [3, 5, 8, 4], B = [4, 7, 2, 3]. Oblicz wyłącznie różnice porównywalne, pokrycie i ich średnią. Dlaczego nie należy włączać pola 3 tylko dlatego, że wartości liczbowe są dostępne?
+4. **Nowe źródło, nie nowy obraz.** Dla zadania 3 w nowej wersji metryki potwierdzono, że indeks 3 był porównywalny zgodnie z przyjętą abstrakcyjną regułą. Oblicz nową średnią i pokrycie. Zapisz datę zmiany metryki, datę kopii obrazu i przyczynę korekty jako odrębne pola. Nie wymyślaj historii powstania obrazu.
+5. **Raport i granice.** Przygotuj 100–150 słów opisujących przykłady 1–3. Uwzględnij dwa typy niejednoznaczności, rolę identyfikatora oraz pokrycie. Oceń twierdzenia: „suma zero dowodzi braku zmiany”; „taki sam obraz różnicowy dowodzi tych samych obrazów źródłowych”; „uzupełnienie metryki musi oznaczać zmianę kliniczną”. Wskaż, komu należy przekazać niezrozumiałe ograniczenie. Nie proponuj przeprowadzenia kolejnego badania ani zmiany parametrów.
+
+##### 🔑 Klucz i rubryka
+
+1. D = [0, −7, 0, 7]; suma 0, dwa niezerowe pola, suma modułów 14. Przeciwne znaki znoszą się w sumie; rozkłady miejscowe nadal są różne.
+2. D w obu przypadkach [2, 0, −1]. Pary nie są identyczne, choć różnice są identyczne. W tym przykładzie Q jest P powiększonym o 3 w każdym polu obydwu tablic. Bez źródła nie można jednoznacznie odtworzyć pary.
+3. D w indeksach 1, 2, 4 to odpowiednio 1, 2, −1. Pokrycie 3/4 = 75%, średnia 2/3 ≈ 0,667. Indeks 3 jest liczbowo dostępny, ale brak podstawy przestrzennej do odjęcia; nie jest potwierdzonym zerem.
+4. Po udokumentowaniu zgodności indeks 3 daje 2 − 8 = −6. Średnia wszystkich różnic wynosi (1 + 2 − 6 − 1)/4 = −1, pokrycie 4/4. Zmiana wynika z nowej informacji o porównywalności, nie z nowego pomiaru. Należy zachować wcześniejsze obliczenie wraz z uzasadnieniem jego zakresu.
+5. Wszystkie trzy twierdzenia są błędne. Raport powinien zawierać różnice lokalne mimo zerowej sumy, identyczne D z odrębnych par, stan nierozstrzygniętej porównywalności oraz zmianę mianownika. Ograniczenia rzeczywistego obrazu należy przekazać odpowiedzialnemu radiologowi i, jeśli dotyczy fizyki obrazowania, właściwemu specjaliście fizyki medycznej.
+
+**Rubryka (12 pkt):** zadanie 1 — 2; 2 — 2; 3 — 3; 4 — 2; 5 — 3. Pełne punkty wymagają jednostek umownych, jawnego mianownika i uzasadnienia. Proponowane zaliczenie od 9/12, po korekcie błędów krytycznych związanych z myleniem modelu z rzeczywistym badaniem, próbą samodzielnej interpretacji klinicznej lub procedurą. Nie nadaje kompetencji zabiegowych.
+
+##### 🌍 Literatura i linki do dyskusji międzynarodowej
+
+- [A1] IAEA, [Handbook of Basic Quality Control Tests for Diagnostic Radiology](https://www-pub.iaea.org/MTCD/publications/PDF/PUB2021_web.pdf#page=90), EN, seria Human Health 47; jakość obrazu DSA, wyłącznie kontekst teoretyczny.
+- [A2] IAEA, [Human Health Series 48](https://www-pub.iaea.org/MTCD/publications/PDF/p15730-PUB2101_web.pdf#page=41), EN; znaczenie ruchu i niepewności obrazu różnicowego.
+- [A3] [Nonrigid Image Registration in Digital Subtraction Angiography Using Multilevel B-Spline](https://pmc.ncbi.nlm.nih.gov/articles/PMC3736499/), EN, 2013; badania nad artefaktami ruchowymi, nie instrukcja korekcji klinicznej.
+- [A4] DICOM PS3.4, [Angiography Grayscale Transformations](https://dicom.nema.org/medical/dicom/2022b/output/chtml/part04/sect_N.2.5.html), EN, edycja 2022b; odniesienie do przestrzeni wartości.
+- [A5] DICOM PS3.3, [Mask Module](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.10.html), EN; opis relacji maski do klatek.
+- Polska, NIO Gliwice, [Pracownia Radiologii Zabiegowej i Interwencyjnej](https://gliwice.nio.gov.pl/dla-pacjenta/lecznictwo-i-diagnostyka/diagnostyka/zaklad-radiologii-i-diagnostyki-obrazowej/pracownia-radiologii-zabiegowej-i-interwencyjnej/), PL; kontekst specjalistycznej organizacji, bez nauki procedur.
+- Czechy, NZIP, [digitální subtrakční angiografie](https://www.nzip.cz/rejstrikovy-pojem/785), CS; definicja dydaktyczna.
+- IAEA, [rosyjskojęzyczny plakat o ochronie radiologicznej](https://nucleus.iaea.org/sites/orpnet/resources/posters/Shared%20Documents/poster-diagnostic-radiology-ru.pdf), RU; do rozpoznania ról specjalistów, nie do wdrażania instrukcji przedstawionych w plakacie.
+- Olympic Health Physics, [Fluoroscopy Safety Part 2 – Protecting Your Patients](https://www.youtube.com/watch?v=TmnyLJe5-io), EN, 2022; materiał społecznościowy z USA. Zweryfikowano metadane i opis odwołujący się do IAEA, nie oglądano filmu i nie potwierdzono praw kopiowania ani użycia nagrania. Link nie jest źródłem ustawień aparatu; na kursie nie wykonujemy prezentowanych czynności.
+
+Dostęp 25.12.2026. Model wymaga recenzji radiologa, fizyka medycznego i prowadzącego przed wykorzystaniem w nauczaniu. Źródła normatywne należy odnosić do ich aktualnej wersji, materiał społecznościowy nie zastępuje standardów.
+
 ### 2.5. Selektywne pobieranie próbek krwi
 
 Selektywne pobieranie próbek polega na wprowadzeniu cewnika do wybranych żył, tętnic lub ich odgałęzień i pobraniu krwi do oznaczenia określonego hormonu lub metabolitu. Ocenia się stężenia w próbkach pobranych w różnych lokalizacjach, czasem przed i po podaniu bodźca.
