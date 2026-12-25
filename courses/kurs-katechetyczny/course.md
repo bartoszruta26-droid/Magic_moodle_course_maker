@@ -738,7 +738,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 12.4. Obowiązki rodzin względem osób starszych
 - Plik: `12_04_obowiazki_rodzin_wzgledem_osob_starszych.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](12_04_obowiazki_rodzin_wzgledem_osob_starszych.md)
 
 #### 12.5. Państwo a prawa rodziny
 - Plik: `12_05_panstwo_a_prawa_rodziny.md`
