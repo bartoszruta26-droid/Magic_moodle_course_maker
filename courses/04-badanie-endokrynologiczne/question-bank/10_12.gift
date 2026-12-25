@@ -1,0 +1,71 @@
+::ENDO_10_12_mianownik::W grupie 40 kart wynik dostępny jest na 30 kartach, X stwierdzono na 18. Jaki odsetek X opisuje karty z wynikiem? {
+=60 procent#18 dzielone przez 30
+~45 procent#18 dzielone przez 40 opisuje dolną granicę całej grupy
+~75 procent#To udział kart z wynikiem, nie odsetek X
+}
+
+::ENDO_10_12_braki::Na 40 włączonych kart wynik jest dostępny na 30. Ile wyników brakuje? {
+=10#Różnica N minus O
+~30#To liczba kart obserwowanych
+~40#To liczba wszystkich włączonych kart
+}
+
+::ENDO_10_12_granica_dolna::Na 40 kart X stwierdzono na 18 obserwowanych, 10 kart nie ma wyniku. Jaka jest dolna granica odsetka X w całej grupie modelowej? {
+=45 procent#18 na 40 przy braku dodatkowych przypadków X
+~60 procent#To odsetek wśród obserwowanych
+~70 procent#To górna granica
+}
+
+::ENDO_10_12_granica_gorna::Na 40 kart X stwierdzono na 18 obserwowanych, 10 kart nie ma wyniku. Jaka jest górna granica odsetka X? {
+=70 procent#28 na 40 przy hipotetycznym X we wszystkich brakach
+~45 procent#To dolna granica
+~100 procent#Znane karty bez X ograniczają możliwy wynik
+}
+
+::ENDO_10_12_rowne::Dwie grupy mają po 60 procent X wśród obserwowanych, ale różnią się liczbą braków. Co można stwierdzić? {
+=Równość dotyczy obserwowanych, nie dowodzi równości całych grup#Brakujące wyniki są nieznane
+~Odsetki w całych grupach na pewno są identyczne#Nie znamy wszystkich obserwacji
+~Braki zawsze oznaczają brak X#Nie ma podstaw do takiej imputacji
+}
+
+::ENDO_10_12_roznica::C może mieć od 52,5 do 77,5 procent X, D od 45 do 55 procent. Najmniejsza możliwa różnica C minus D wynosi ile? {
+=Minus 2,5 punktu procentowego#52,5 minus 55
+~Plus 7,5 punktu procentowego#To różnica dolnych granic, nie skrajna różnica dwóch grup
+~Plus 32,5 punktu procentowego#To największa możliwa różnica
+}
+
+::ENDO_10_12_kierunek::E ma zakres od 65 do 70 procent X, F od 30 do 42,5 procent. Czy kierunek różnicy jest odporny na dopuszczalne kombinacje braków w modelu? {
+=Tak, nawet dolna granica E przewyższa górną F#Wszystkie dopuszczalne różnice E minus F są dodatnie
+~Nie, zakresy się przecinają#Zakresy są rozłączne
+~Tak, więc wykazano przyczynę i skuteczność leczenia#Model tego nie rozstrzyga
+}
+
+::ENDO_10_12_ufnosc::Czym są skrajne granice X obliczone przy nieznanych wynikach w modelu? {
+=Logicznymi granicami dopuszczalnych odsetków#Wynikają z liczebności i założeń modelu
+~Przedziałem ufności 95 procent#Nie opisują losowej precyzji oszacowania
+~Dokładnym zmierzonym odsetkiem#Żadna granica nie jest pomiarem brakujących wyników
+}
+
+::ENDO_10_12_wspolne::Z 50 kart 42 mają wynik X, a 40 ma wynik Y. Jaka jest najmniejsza możliwa liczba kart z oboma wynikami? {
+=32#42 plus 40 minus 50
+~40#To największa możliwa liczba wspólnych kart
+~0#Zbiory tej liczebności nie mogą być rozłączne w zbiorze 50
+}
+
+::ENDO_10_12_zdarzenia::W grupie X stwierdzono 21 wyników dodatnich, Y 12, bez informacji o przyporządkowaniu do kart. Czy można obliczyć dokładną liczbę kart z oboma zdarzeniami? {
+=Nie, brak informacji o wspólnym przyporządkowaniu#Liczebności marginalne nie identyfikują wspólnych zdarzeń
+~Tak, jest to 12#Mniejsza liczebność jest tylko możliwym ograniczeniem
+~Tak, jest to 33#Suma nie określa przecięcia
+}
+
+::ENDO_10_12_raport::Jak poprawnie przekazać wynik grupy z nieznanymi obserwacjami? {
+=Podać liczebność włączonych i obserwowanych oraz braki i ograniczenia#Odbiorca może sprawdzić właściwy mianownik
+~Podać wyłącznie najwyższy odsetek#Ukrywa istotną część informacji
+~Oznaczyć wszystkie braki jako ujemne#To przypisanie bez potwierdzenia
+}
+
+::ENDO_10_12_etyka::Co jest właściwe, gdy fikcyjny raport opisuje zależność między kategorią biomarkera i X, ale nie rozstrzyga przyczyny? {
+=Opisać zależność oraz ograniczenia bez diagnozy albo terapii#Wniosek pozostaje w zakresie danych
+~Zalecić rzeczywistym osobom zmianę leczenia#Przekracza zakres i kompetencje zadania
+~Pozyskać dane zdrowotne uczestników kursu bez zgody#Narusza etykę i zakres zadania
+}
