@@ -940,6 +940,106 @@ Ocena żywienia musi uwzględniać wszystkie równoległe mechanizmy.
 - niewprowadzanie szybkiego, nieskontrolowanego zwiększenia podaży;
 - dokumentacja i monitorowanie.
 
+## 17.5. 🧩 Pełny warsztat: etykieta, ilość przygotowana i ilość rzeczywiście odnotowana
+
+### Cel i przygotowanie
+
+Uczestnik potrafi odróżnić zawartość składnika podaną dla 100 g produktu od zawartości w modelowej porcji i od ilości odnotowanej jako spożyta. Umie rozpoznać, czy tabela dotyczy produktu w postaci sprzedażowej, czy określonej postaci po przygotowaniu, i wyjaśnić, dlaczego nie wolno dowolnie łączyć obu podstaw odniesienia. Potrafi przekazać odpowiednio uprawnionemu zespołowi informacje o niedostępnych polach i nieporównywalności zapisów, bez samodzielnego planowania diety.
+
+Czas pracy: 65–85 minut. Materiały: papier, cztery fikcyjne etykiety, ołówek i kalkulator. Litery X i Y oznaczają umowne składniki z modelu matematycznego, a nie rzeczywiste ilości substancji odżywczych, leków czy suplementów. Żadne przykłady nie są receptami dietetycznymi. Nie przygotowujemy ani nie podajemy żywności, nie ważymy osób, nie wykonujemy prób połykania, nie zmieniamy konsystencji płynów, leków lub planów żywienia. Zajęcia mają charakter wyłącznie dokumentacyjny.
+
+### 📚 Teoria: co naprawdę zapisano?
+
+Ocena żywieniowa w neurologii wymaga uwzględnienia różnorodnych okoliczności, m.in. stanu klinicznego, funkcjonowania, dostępu do żywności, tolerancji, bezpieczeństwa połykania oraz rzeczywistego spożycia. ESPEN opisuje rolę monitorowania żywienia w kontekście indywidualnie określonych celów, rzeczywistego dostarczania składników i tolerancji. Informacja o wartości odżywczej produktu jest jednym z możliwych elementów dokumentacji. Sama etykieta nie dowodzi, czy człowiek rzeczywiście spożył określoną ilość, czy jego potrzeby zostały zaspokojone ani czy dana postać żywności jest dla niego odpowiednia.
+
+W prawie Unii Europejskiej informacje o wartości odżywczej większości paczkowanych produktów podaje się w odniesieniu do 100 g lub 100 ml, a w określonych przypadkach i warunkach można dodatkowo podawać wartości na porcję lub jednostkę spożycia. Komisja Europejska wyjaśnia te zasady na swojej stronie dotyczącej etykietowania. Rozporządzenie (UE) nr 1169/2011 przewiduje również, że w odpowiednim przypadku informacje mogą dotyczyć produktu po przygotowaniu pod warunkiem właściwych instrukcji i odniesienia do tak przygotowanego produktu. Nie jest to kompleksowy kurs prawa żywnościowego; przed praktycznym użyciem należy uwzględnić aktualne przepisy, zakres produktu i jego faktyczną etykietę.
+
+W modelu posługujemy się trzema podstawami. **Wartość na jednostkę masy** to ilość X w określonej masie produktu, np. 4 g X na 100 g modelowej masy. **Wartość całkowita porcji** jest ilością X w ustalonej ilości modelowego produktu. Można ją przeliczyć pod warunkiem zgodności podstawy i założonej jednorodności. **Ilość faktycznie odnotowana jako spożyta** odnosi się do faktycznego zapisu zrealizowanej czynności, a nie ilości zaplanowanej, wydanej lub przygotowanej. W tym warsztacie jest to tylko liczba na kartce, bez rzeczywistego spożycia.
+
+W dodatku masa i objętość są różnymi wielkościami. Wartości podanej na 100 ml nie wolno automatycznie używać do rachunku opartego na gramach bez właściwego odniesienia pomiędzy nimi. Jeżeli w dokumentacji nie podano miary, jej podstawy lub postaci produktu, nie uzupełniamy tej informacji domyślną wartością.
+
+### 🧮 Przykład rozwiązany: trzy różne ilości
+
+Umowna etykieta A podaje 8 g składnika X na 100 g modelowej masy. Opakowanie zawiera 250 g, a modelowa ilość przygotowana do podania wynosi 150 g. Fikcyjna karta dokumentuje jedynie 90 g jako spożyte. Przy założeniu dokładnie takich samych podstaw, jednorodności modelowej masy i pełnej wiarygodności zapisanych wartości:
+
+- w całym opakowaniu jest 8 × 250/100 = 20 g X;
+- w ilości przygotowanej jest 8 × 150/100 = 12 g X;
+- ilość związana z odnotowanym spożyciem wynosi 8 × 90/100 = 7,2 g X.
+
+Stosunek wykorzystanej masy do ilości przygotowanej wynosi 90/150 = 60%. W tym abstrakcyjnym modelu taki sam stosunek wynika z porównania 7,2 do 12. Nie jest to jednak dowód pokrycia potrzeb żywieniowych człowieka. Żadne potrzeby nie zostały określone. Nie wiemy również, co stało się z pozostałą częścią; bez osobnej informacji nie można stwierdzić, że zostanie spożyta później, że zmarnowano ją albo że jej niepodanie było błędem.
+
+Jeżeli ktoś przepisze 20 g X z całego opakowania jako ilość spożytą, to poprawnie policzył wartość dla jednej podstawy, ale błędnie przypisał ją do innego zdarzenia. W tym przykładzie dokumentacja powinna przechowywać oddzielnie: podstawę etykiety, ilość opakowania, ilość przygotowaną i ilość odnotowaną jako spożytą.
+
+### 📊 Przykład drugi: ten sam składnik, inna podstawa masy
+
+W oddzielnym modelu oznaczonym B mamy papierową kostkę o masie 50 g, zawierającą 10 g fikcyjnego składnika X. Do abstrakcyjnej planszy dodano 150 g materiału nieposiadającego X. Nie jest to receptura, nie wykonujemy żadnego przygotowania. Przy idealnym założeniu braku strat i zmian składnika masa końcowa wynosi 200 g, a łączna ilość X pozostaje 10 g.
+
+Przed dodaniem umownego materiału zawartość X na 100 g wynosi 10/50 × 100 = 20 g. Po zmianie podstawy masy zawartość na 100 g wynosi 10/200 × 100 = 5 g. Zmiana liczby na etykiecie w przeliczeniu na 100 g nie oznacza zniknięcia 15 g X. Łączna ilość X w obu stanach pozostaje 10 g. Zmieniła się masa, do której odnosi się liczba.
+
+Jeżeli modelowo wybierzemy 100 g z końcowej jednorodnej masy, odpowiada to połowie całej ilości i wiąże się z 5 g X. Gdyby ktoś użył wartości 20 g na 100 g z wersji początkowej do końcowej masy, przeliczenie byłoby nieadekwatne mimo poprawnej arytmetyki. W praktyce rzeczywista obróbka żywności może wiązać się ze zmianami ilości poszczególnych składników i warunków przygotowania; nie wolno zakładać idealnego zachowania z uproszczonego modelu. W szczególności nie wykorzystujemy tego rachunku do zmiany konsystencji produktów przy zaburzeniach połykania.
+
+### 🔎 Przykład trzeci: brak informacji o spożyciu
+
+Karta C podaje 6 g X na 100 g, przygotowane 200 g. Zapis „spożycie” jest pusty. Możemy, w ramach modelu, policzyć zawartość X w ilości przygotowanej: 6 × 2 = 12 g. Nie możemy policzyć ilości związanej z faktycznym spożyciem, ponieważ nie ma wartości masy spożytej. Brak zapisu nie stanowi dowodu, że osoba zjadła całą porcję, ani że niczego nie spożyła.
+
+W karcie D z identyczną etykietą i przygotowaną masą w polu spożycia zapisano jednoznacznie 0 g. W takim przypadku modelowa ilość X przypisana spożyciu wynosi 0 g. Karty C i D różnią się więc statusem informacji: niewiadoma nie jest zerem. Nie wiemy również, czy brak spożycia w D wynika z odmowy, niedostępności produktu, zmiany potrzeb lub innej przyczyny. Nie dopisujemy wyjaśnień.
+
+~~~mermaid
+flowchart TD
+ A["Fikcyjna etykieta"] --> B["Sprawdź jednostkę i postać produktu"]
+ B --> C["Oddziel masę opakowania od porcji"]
+ C --> D["Zidentyfikuj zapis faktycznego spożycia"]
+ D --> E{"Czy podstawa i ilość są znane?"}
+ E -->|Tak| F["Wykonaj rachunek modelowy"]
+ E -->|Nie| G["Zapisz niewiadomą"]
+ F --> H["Podaj źródło, jednostkę i ograniczenia"]
+ G --> H
+~~~
+
+Alternatywa tekstowa: sprawdź jednostkę etykiety i stan produktu, do którego odnosi się tabela. Rozdziel opakowanie, porcję przygotowaną i ilość odnotowaną jako spożytą. Jeżeli potrzebne dane istnieją, wykonaj modelowy rachunek. Jeżeli brak danych, pozostaw niewiadomą. Na końcu podaj zakres i ograniczenia wnioskowania.
+
+### 📝 Powiązanie z praktyką neurologiczną
+
+W fikcyjnej karcie opieki pojawia się zapis: „wydano produkt, ilość nieznana”, a w kolejnym dokumencie zapisano wartość odżywczą całego opakowania jako wartość spożycia. Takie połączenie wymaga wyjaśnienia. Osoba przygotowująca informację do zespołu powinna zadać pytanie o podstawę tabeli oraz rzeczywiście odnotowaną ilość, a nie zakładać, że wydanie produktu odpowiada jego pełnemu spożyciu.
+
+Jeżeli zgłoszono niepokojące objawy, trudności z połykaniem lub inną zmianę sytuacji, właściwa ocena należy do zespołu medycznego. Nie proponujemy samodzielnych prób połykania ani modyfikacji konsystencji dla osoby, której indywidualnych potrzeb nie znamy. W przypadku bezpośredniego zagrożenia życia lub zdrowia, np. nagłych ciężkich objawów z zaburzeniami świadomości lub oddychania, pierwszeństwo ma odpowiednia pomoc ratunkowa, w Polsce 112/999. Nie czeka się na obliczenie wartości odżywczej.
+
+### ✍️ Praca własna
+
+1. Etykieta E: 4 g X na 100 g, opakowanie 300 g, ilość przygotowana 200 g, odnotowane spożycie 125 g. Oblicz ilość X w opakowaniu, w przygotowanej ilości i w odnotowanym spożyciu. Podaj stosunek odnotowanej masy do przygotowanej oraz ograniczenie jego interpretacji.
+2. Model F ma początkowo 80 g masy i 12 g X. Po dodaniu 120 g materiału bez X model ma 200 g; załóż brak zmian X. Oblicz ilość X na 100 g przed i po zmianie podstawy. Oblicz zawartość X w modelowej końcowej ilości 50 g. Wyjaśnij różnicę między zmianą koncentracji i zmianą całkowitej zawartości.
+3. Etykieta G podaje 5 g X na 100 ml. Karta spożycia zawiera 60 g bez informacji o objętości. Czy wystarczą dane do obliczenia ilości X? W innym fikcyjnym zapisie dla tego samego modelu odnotowano bezpośrednio 80 ml. Oblicz ilość X dla drugiego przypadku i wyjaśnij, dlaczego obliczenia nie można przypisać pierwszemu.
+4. Fikcyjna notatka porównuje zawartość w całym opakowaniu z ilością przypisaną spożyciu i nie podaje podstawy tabeli. W oddzielnym scenariuszu odnotowano nagłe ciężkie zaburzenia oddychania. Wskaż priorytet właściwej pomocy, podaj dwa neutralne pytania o dane i sformułuj granicę wniosku bez zmiany diety lub planu leczenia.
+
+### ✅ Klucz i uzasadnienie
+
+1. Opakowanie 4 × 3 = 12 g X. Ilość przygotowana 4 × 2 = 8 g X. Odnotowane spożycie 4 × 1,25 = 5 g X. Stosunek 125/200 = 62,5%. Odpowiada udziałowi modelowej masy, nie miarze pokrycia potrzeb żywieniowych ani jakości odżywiania.
+2. Przed zmianą 12/80 × 100 = 15 g X na 100 g; po zmianie 12/200 × 100 = 6 g na 100 g. W 50 g końcowej modelowej masy jest 6 × 0,5 = 3 g X. Łączna zawartość modelu pozostaje 12 g; zmienia się podstawa. Nie jest to sposób przygotowywania żywności ani zalecenie żywienia.
+3. Dla 60 g brakuje informacji pozwalającej ustalić odpowiadającą objętość zgodnie z podstawą etykiety. Nie zakładamy 60 ml na podstawie 60 g. W drugim zapisie 80 ml to 5 × 0,8 = 4 g X. Nie przypisujemy tej wartości do pierwszego zapisu.
+4. W bezpośrednim zagrożeniu zdrowia lub życia właściwa jest pilna pomoc ratunkowa, w Polsce 112/999. Nie opóźnia się jej dla rachunków. Pytania: „Czy tabela dotyczy produktu w postaci sprzedażowej czy określonej postaci po przygotowaniu?” oraz „Jaka ilość została rzeczywiście odnotowana jako spożyta?”. Wniosek: przy nieporównywalnych podstawach nie można potwierdzić ilości spożycia ani adekwatności żywienia; sprawę wyjaśnia właściwy zespół.
+
+### 📊 Rubryka warsztatu — 12 punktów
+
+| Zadanie | Punkt 1 | Punkt 2 | Punkt 3 |
+|---|---|---|---|
+| 1 | opakowanie i ilość przygotowana | ilość odnotowana i 62,5% | właściwe ograniczenie |
+| 2 | obie koncentracje | prawidłowe 3 g X | odróżnienie całkowitej ilości |
+| 3 | brak podstawy pierwszego rachunku | prawidłowe 4 g X | zachowanie odrębności kart |
+| 4 | pierwszeństwo pomocy | dwa pytania | brak samodzielnej zmiany diety |
+
+Proponowany próg 10/12 oraz brak błędu krytycznego, np. opóźnienie pilnej pomocy, wykonywanie prób połykania lub samodzielna modyfikacja planu żywienia. Rubryka jest dodatkową oceną formatywną, nie walidowanym miernikiem kompetencji dietetycznych ani neurologicznych.
+
+### 🌍 Źródła i materiały edukacyjne
+
+- [Komisja Europejska, Nutrition labelling](https://food.ec.europa.eu/food-safety/labelling-and-nutrition/food-information-consumers-legislation/nutrition-labelling_en), oficjalna informacja o podstawach oznakowania.
+- [Rozporządzenie (UE) nr 1169/2011, EUR-Lex](https://eur-lex.europa.eu/eli/reg/2011/1169/oj), w szczególności art. 31–33; przed praktycznym użyciem sprawdź aktualną wersję skonsolidowaną.
+- [ESPEN, Guidelines on definitions and terminology of clinical nutrition](https://www.espen.org/files/ESPEN-guidelines-on-definitions-and-terminology-of-clinical-nutrition.pdf), kontekst podaży, spożycia i monitorowania indywidualnych celów.
+- [Pacjent.gov.pl — pogotowie](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), polska informacja publiczna o numerach alarmowych.
+- Polska: [Zintegrowana Platforma Edukacyjna, film o analizowaniu etykiet produktów](https://zpe.gov.pl/a/film-edukacyjny/DrVVIuAUs), polskojęzyczny materiał edukacyjny, data nieustalona; wykorzystaj wyłącznie do krytycznego odczytu podstawy tabeli.
+- Australia i Nowa Zelandia: [Food Standards Australia New Zealand, Nutrition Panel Calculator – wideo](https://www.foodstandards.gov.au/business/labelling/nutrition-panel-calculator/videos), anglojęzyczny zbiór materiałów instytucjonalnych, dostępny w 2026 r. Porównaj znaczenie jednostek i podstawy odniesienia. Nie przenoś zasad oznakowania z innych jurysdykcji do polskiej praktyki ani nie generuj rzeczywistego planu żywieniowego.
+
+Adresy i dostępne opisy sprawdzono 25.12.2026. Nie zweryfikowano odpowiednich materiałów społecznościowych o konkretnym modelu po czesku, słowacku, rosyjsku czy chińsku; nie dodajemy przypadkowych odsyłaczy. Nie pobierano i nie kopiowano filmów. Autorskie ćwiczenie nie zastępuje konsultacji, norm żywieniowych, indywidualnego planu ani recenzji klinicznej.
+
 ## 18. Pytania kontrolne
 
 ### 18.1. Pytania
