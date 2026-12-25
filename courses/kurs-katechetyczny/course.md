@@ -5135,7 +5135,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 90.7. Różnica religii
 - Plik: `90_07_roznica_religii.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](90_07_roznica_religii.md)
 
 #### 90.8. Dyspensy
 - Plik: `90_08_dyspensy.md`
