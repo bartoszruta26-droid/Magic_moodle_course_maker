@@ -343,6 +343,143 @@ W zależności od populacji i celu można korzystać z narzędzi oceniających:
 
 Narzędzie powinno być dobrane do wieku, stanu pacjenta, języka i celu oceny. Kwestionariusz nie zastępuje rozmowy ani badania klinicznego.
 
+
+#### 2.1.31a. 📋 Warsztat interpretacji wyników zgłaszanych przez pacjenta (PRO): domena, kierunek skali i istotność zmiany
+
+**Zakres i czas zajęć:** 80 minut, materiał uzupełniający do rozdziału 2.1.31 o narzędziach oceny funkcjonalnej. Zajęcia uczą wywiadu, krytycznego odczytu już sporządzonych fikcyjnych raportów i dokumentowania wyników. Nie są badaniem pacjentów, szkoleniem z samodzielnego rozpoznawania zaburzeń hormonalnych ani poradą terapeutyczną. Wszystkie dane tabelaryczne oraz scenariusze są wymyślone. Nie reprodukujemy treści chronionych kwestionariuszy, nie przeprowadzamy rzeczywistych ankiet, testów wysiłkowych ani innych procedur i nie prosimy uczestników o ujawnienie osobistych informacji o zdrowiu.
+
+Po zajęciach osoba ucząca się powinna:
+
+- rozróżniać wynik zgłoszony przez pacjenta (PRO) i narzędzie służące do jego pomiaru (PROM);
+- wskazywać, czym różnią się samoopis pacjenta, obserwacja opiekuna, ocena klinicysty oraz standaryzowana ocena wykonania zadania;
+- określić domenę, źródło, skalę, wersję, język i okres odniesienia raportu;
+- odczytać znaczenie kierunku skali, a w przykładzie punktacji T-score odróżnić wynik standaryzowany od procentu i odsetka choroby;
+- obliczyć różnicę w punktach oraz odróżnić ją od znaczenia klinicznego i subiektywnego znaczenia zmiany;
+- przygotować zwięzłe podsumowanie, w którym perspektywa pacjenta i ograniczenia danych pozostają wyraźnie zapisane.
+
+##### 🧠 Podstawy teoretyczne: dlaczego pytamy o funkcjonowanie?
+
+W endokrynologii warto odróżniać biologiczny proces zachodzący w organizmie od tego, jak dana osoba doświadcza zdrowia i jak radzi sobie z codziennymi zadaniami. Wynik hormonalny informuje o określonej właściwości biologicznej, w warunkach danego oznaczenia. Relacja o trudnościach w pracy lub nauce mówi natomiast o odczuwanym funkcjonowaniu. Te dwa źródła wiedzy mogą być ze sobą powiązane, ale nie są wymienne. Ani prawidłowy wynik laboratoryjny nie unieważnia zgłoszonej dolegliwości, ani nasilenie dolegliwości nie daje samo w sobie wartości stężenia hormonu czy rozpoznania przyczyny.
+
+Dane o funkcjonowaniu bywają wielowymiarowe. Przykładowo osoba może zgłaszać nieduże zmęczenie w dni wolne, ale znaczną trudność utrzymania aktywności zawodowej ze względu na wymagania organizacyjne. Inna osoba o podobnym odczuciu zmęczenia może korzystać ze wsparcia otoczenia i zauważać mniejszy wpływ na wykonywanie codziennych czynności. Różnice nie oznaczają, że jedno świadectwo jest mniej wiarygodne. Uzasadniają rozdzielenie nasilenia objawu, ograniczeń funkcjonalnych, środowiska życia i ważnych dla danej osoby celów.
+
+Domena pomiaru jest nazwą konstruktu, czyli dziedziny, którą narzędzie ma opisywać. Termin „jakość życia” jest szeroki. Może obejmować dobrostan, możliwości aktywności, relacje społeczne, autonomię, odczucia psychiczne i inne aspekty. Nie jest synonimem samego natężenia zmęczenia. Wybrany miernik ma odpowiadać na konkretne pytanie, zamiast sprowadzać wszystkie aspekty do jednej liczby. Wynik w domenie „funkcjonowanie fizyczne” nie może zastępować wyniku w domenie „zmęczenie” tylko dlatego, że oba znalazły się w jednym pliku.
+
+Przydatność pojęć jest szczególnie widoczna w obserwacji długoterminowej. Właściwe pytanie do dokumentacji nie brzmi jedynie „czy jest lepiej?”, lecz dotyczy tego, która właściwość się zmieniła, kto o tym mówi, w jakim okresie, jaką metodą to uporządkowano i jak ta zmiana odnosi się do ważnego celu. W ten sposób nie tracimy informacji o tym, że niektóre aspekty mogły się poprawić, a inne pogorszyć.
+
+##### 👥 Cztery perspektywy pomiaru
+
+W dokumentacji edukacyjnej stosujemy rozróżnienie zgodne z terminologią ocen wyników klinicznych opisywaną przez FDA [W1]. Źródło przeznaczone jest przede wszystkim do kontekstu badań i oceny produktów medycznych; definicje pomagają w nauce porządkowania danych, ale nie są algorytmem prowadzenia zwykłej konsultacji.
+
+| Typ | Kto lub co stanowi źródło informacji? | Przykład fikcyjny | Granica wnioskowania |
+|---|---|---|---|
+| PRO | Sama osoba opisująca własne doświadczenie. | E21 opowiada o zmęczeniu w ostatnim tygodniu. | Nie określa automatycznie jego przyczyny. |
+| ObsRO | Osoba obserwująca zachowania lub możliwe do zauważenia zdarzenia. | Opiekun zauważa przerwy w aktywności E21. | Nie mierzy bezpośrednio wewnętrznych doznań. |
+| ClinRO | Specjalista oceniający zaobserwowane cechy w ramach swojej kompetencji. | W dokumentacji ćwiczebnej specjalista opisuje obserwowany poziom aktywności. | Ocena ma własny zakres i metodę, nie jest automatycznie samoopisem. |
+| PerfO | Wynik wykonania określonego, standaryzowanego zadania. | Otrzymujemy już przygotowany raport z fikcyjnego testu sprawności. | Opis wykonania nie rozstrzyga wszystkich doznań ani ich przyczyn. |
+
+PROM, czyli *patient-reported outcome measure*, oznacza narzędzie pomiaru PRO. Samo opowiedzenie o trudnościach jest ważną relacją; nie staje się jednak wynikiem walidowanego PROM, jeśli nie użyto właściwej metody. Z kolei liczba z formularza nie zwalnia z rozumienia, jak została uzyskana. Osoba z ograniczoną sprawnością manualną może dyktować własną odpowiedź pomocnikowi, który zapisuje ją bez ingerencji. Źródłem odpowiedzi nadal jest ta osoba. Jeżeli pomocnik zamiast niej wybiera odpowiedź o jej subiektywnym stanie, nie należy przedstawiać tego jako bezpośredniego samoopisu. Można zachować informację jako odrębne źródło, z odpowiednią adnotacją.
+
+Ten podział ma znaczenie także w wywiadzie z dziećmi. Opis zabawy przez rodzica i relacja dziecka o jego samopoczuciu mogą być wartościowe równocześnie, ale nie oznaczają identycznego pomiaru. Właściwy dobór narzędzia zależy między innymi od wieku, możliwości komunikacyjnych i celu badania. Nie łączymy automatycznie obu odpowiedzi w średnią oraz nie nadpisujemy głosu dziecka oceną dorosłego. Na zajęciach pracujemy jedynie z dostarczonymi fikcyjnymi zapisami.
+
+##### 📏 Dwie liczby na tej samej skali: dlaczego kierunek ma znaczenie?
+
+Przykładem rodziny narzędzi opisującej różne domeny jest Patient Reported Outcomes Measurement Information System (PROMIS). Materiały HealthMeasures [W2–W4] wyjaśniają zastosowaną konwencję wyników standaryzowanych oraz znaczenie populacji odniesienia. Wskaźnik T-score uzyskuje interpretację dzięki ustaleniu średniej 50 i odchylenia standardowego 10 w określonej grupie odniesienia. Oznacza to, że 60 leży o jedno odchylenie standardowe powyżej zapisanej średniej tej grupy. Nie jest to 60% zdrowia, nie wskazuje też, że 60% osób doświadcza choroby.
+
+Wynik wyższy w PROMIS odpowiada większemu nasileniu mierzonej właściwości. W domenie zmęczenia oznacza to większe obciążenie zmęczeniem, podczas gdy w domenie funkcjonowania fizycznego większą zdolność funkcjonowania. Nie można stosować reguły „każdy wyższy wynik jest poprawą” ani reguły odwrotnej. Dokument bez nazwy domeny traci więc istotną część informacji, nawet jeżeli zachował prawidłową liczbę.
+
+T-score w tej konwencji nie ma zera absolutnego utożsamianego z całkowitym brakiem mierzonego zjawiska. Dlatego dzielenie wyniku 60 przez 50 i ogłaszanie dwudziestoprocentowego wzrostu zdrowia jest niewłaściwe. Pomiar psychometryczny nie jest tym samym co pomiar masy czy objętości. Różnicę w punktach można opisać wraz z kierunkiem i niepewnością, ale interpretacja w kategoriach ilorazu wymaga właściwości skali, których tu nie zakładamy.
+
+Pojęcie T-score występuje również w innych dziedzinach medycyny, np. w ocenie gęstości mineralnej kości, gdzie dotyczy innej skali, innego punktu odniesienia i znaczenia. Nie wolno stosować wartości i reguł jednej skali do drugiej. W raporcie należy zachować pełną nazwę miernika. Sam napis „T = 48” bez kontekstu nie wystarcza do ustalenia, jaki rodzaj wyniku mamy przed sobą.
+
+Wyniki PROMIS wyznacza się na podstawie właściwych procedur psychometrycznych i dokumentacji narzędzia. Poniższe liczby są gotowymi wynikami fikcyjnego raportu; nie przeliczamy odpowiedzi autentycznego instrumentu. Do wykorzystania rzeczywistej wersji konieczne byłoby sprawdzenie uprawnień, dostępności odpowiedniej wersji językowej, kompatybilnych instrukcji punktacji i przeznaczenia narzędzia.
+
+##### 🌐 Kwestionariusze swoiste i ogólne oraz pułapka tłumaczenia
+
+Jednym ze swoistych narzędzi opracowanych z myślą o jakości życia w łagodnych chorobach tarczycy jest ThyPRO. Badanie konstruktu [W5] i polska publikacja dotycząca adaptacji językowej ThyPROpl [W6] pokazują, że opracowanie kwestionariusza nie polega na napisaniu dowolnej listy pytań. Trzeba określić znaczenie domen, sprawdzić, czy pytania są rozumiane w zamierzony sposób, i przeprowadzić właściwą ocenę pomiarową. Nie należy samodzielnie przeredagowywać pytań ani stosować punktowania zapożyczonego z innego narzędzia.
+
+Tłumaczenie językowe może wpływać na to, jakie doświadczenie osoba rozpoznaje jako odpowiadające pytaniu. Prosty przykład dydaktyczny niebędący częścią żadnego kwestionariusza: „trudność zakończenia obowiązku” i „niechęć do rozpoczęcia obowiązku” to dwa różne pojęcia. Przy zmianie języka spontaniczne zastąpienie jednego drugim może niepostrzeżenie zmienić mierzoną właściwość. Badanie w Czechach dotyczące WHOQOL-BREF [W7] zwraca uwagę właśnie na problemy różnic pomiędzy dostępnymi przekładami i kierunkiem niektórych skal. Natomiast polska publikacja ThyPROpl [W6] opisuje wieloetapowe sprawdzanie odpowiednika językowego. Samo istnienie pliku w języku polskim nie dowodzi pełnej równoważności jego wszystkich zastosowań.
+
+Kwestionariusz ogólny może pomagać w porównaniach szerszego funkcjonowania, natomiast narzędzie swoiste może koncentrować się na obciążeniu związanym z określonym obszarem chorób. Żaden wybór nie jest automatycznie lepszy w każdej sytuacji. W warsztacie nie zastępujemy wyniku ogólnego wynikiem swoistym i nie przeliczamy ich przez prostą zamianę zakresu wartości. Zachowujemy nazwę domeny, wersję językową i zakres zastosowania. Jeżeli funkcjonowanie mierzono inną metodą w drugiej wizycie, zaznaczamy nieporównywalność albo potrzebę specjalistycznej weryfikacji zgodności.
+
+```mermaid
+flowchart TD
+ A["Wybrana domena i cel wywiadu"] --> B["Źródło: samoopis, obserwacja albo inny wynik"]
+ B --> C["Nazwa, wersja, język i czas odniesienia"]
+ C --> D{"Czy porównujemy tę samą domenę i skalę?"}
+ D -->|"Nie"| E["Zapisz osobno i wyjaśnij różnicę"]
+ D -->|"Tak"| F["Odczytaj kierunek skali i niepewność"]
+ F --> G["Oblicz różnicę, nie procent choroby"]
+ E --> H["Zachowaj znaczenie dla pacjenta i ograniczenia"]
+ G --> H
+ H --> I["Przekaż do specjalistycznej interpretacji"]
+```
+
+Alternatywa tekstowa: wybierz właściwość, ustal źródło i identyfikację narzędzia, zweryfikuj zgodność domen i skal, odczytaj kierunek i niepewność, zachowaj znaczenie dla pacjenta i przekaż informację bez samodzielnej interpretacji klinicznej.
+
+##### 🧮 Przykład rozwiązany: te same różnice liczbowe, odmienne znaczenie
+
+Fikcyjna karta E31 przedstawia dwa terminy pomiaru dwóch domen, oba zapisane jako wynik T. Nauczyciel potwierdził zgodną wersję, język, sposób raportowania i okres odniesienia w obrębie każdej domeny. Nie oznacza to, że wolno łączyć domeny.
+
+| Domena | Termin A | Termin B | Różnica B – A |
+|---|---:|---:|---:|
+| Zmęczenie | 58 | 65 | +7 |
+| Funkcjonowanie fizyczne | 45 | 52 | +7 |
+
+Obliczenie jest w obu wierszach identycznego rodzaju, lecz opis musi zachować inne znaczenie. W pierwszej domenie przybyło siedem punktów mierzonego obciążenia, w drugiej siedem punktów mierzonej zdolności funkcjonowania. Nie stwierdzamy ogólnej poprawy ani pogorszenia, ponieważ dwa wyniki nie opisują jednej właściwości. Średnia różnic równa siedem też tego nie zmienia. Nawet przy hipotetycznej możliwości tworzenia złożonego wskaźnika trzeba by używać metody przewidzianej przez autora danego narzędzia, nie zwykłej średniej dwóch przypadkowych domen.
+
+Druga karta E32: zmęczenie T = 60 w A i T = 55 w B; funkcjonowanie fizyczne T = 50 w A i T = 46 w B. Różnice wynoszą odpowiednio –5 oraz –4 punkty. Kierunek pierwszego wyniku odpowiada mniejszemu zmęczeniu, kierunek drugiego mniejszej zdolności funkcjonowania. Danych nie używamy jako dowodu, że doszło do zmiany stężenia hormonu, że konkretny lek jest skuteczny lub że określona procedura jest konieczna.
+
+Aby rozważać znaczenie obserwowanej zmiany, trzeba odróżnić trzy pytania:
+
+1. **Różnica arytmetyczna:** ile punktów zmieniła się wartość, jeśli porównanie jest zgodne?
+2. **Wiarygodność pomiarowa:** czy zmiana może być związana z niepewnością, cechami pomiaru lub zmianą warunków?
+3. **Znaczenie dla pacjenta:** jak zmiana odnosi się do odczuć, planów i funkcjonowania osoby w jej warunkach życia?
+
+Materiały HealthMeasures dotyczące znaczenia zmiany [W4] rozróżniają ocenę różnic grupowych i zmian u poszczególnych osób. Nie stosujemy jednego uniwersalnego progu dla każdej domeny, osoby czy sytuacji i nie wykorzystujemy tych liczb do decyzji terapeutycznych. Zapisujemy jedynie, że w fikcyjnym raporcie różnica ma określony kierunek, a ocena jej znaczenia wymaga kontekstu. Brak podanej niepewności nie oznacza, że niepewność wynosi zero.
+
+##### 🗣️ Mikroprzypadek: co zapisać z rozmowy?
+
+E31, fikcyjna osoba, mówi: „łatwiej mi skończyć pracę przy komputerze, ale po południu szybko tracę energię”. Opiekun relacjonuje: „rzadziej prosi o pomoc przy zakupach”. W tabeli istnieją dwa zgodne wyniki T, których zmianę obliczyliśmy w poprzednim przykładzie. Proponowany zapis edukacyjny: „E31 relacjonuje łatwiejsze ukończenie pracy przy komputerze oraz utrzymującą się lub zgłaszaną po południu utratę energii. W fikcyjnym zestawieniu PROMIS zmęczenie 58→65 (+7 pkt), funkcjonowanie fizyczne 45→52 (+7 pkt); większe wartości mają odmienne znaczenie zależne od domeny. Opiekun zgłasza mniej próśb o pomoc przy zakupach (odrębne źródło). Znaczenie zmian klinicznych nieustalone”. Nie nadajemy relacji osoby etykiety zaburzenia psychicznego, nie sugerujemy niespójności charakteru ani nie stawiamy rozpoznania.
+
+Na zajęciach uczestnicy mogą na papierze zrobić kartę opisu, nie wprowadzając danych osobowych do systemu. W pierwszej kolumnie zapisują wartość; w drugiej domenę; w trzeciej źródło; w czwartej okres odniesienia; w piątej wersję i język; w szóstej zgodność porównania; w siódmej obliczenie; w ósmej znaczenie dla osoby i ograniczenie. Gdy w udostępnionym raporcie brakuje istotnego pola, zapisują „nie podano”. Przy zmienionym formularzu nie wstawiają domyślnej nazwy poprzedniego narzędzia.
+
+##### ✍️ Samodzielna praktyka i klucz odpowiedzi
+
+**Zadanie 1.** E41: wynik zmęczenia 64→59, fizycznego funkcjonowania 42→47. Oblicz i opisz obie różnice. Czy wyniki dowodzą poprawy czynności tarczycy?
+
+**Zadanie 2.** E42: w pierwszym raporcie jest T = 55 opisany jako zmęczenie, w drugim 55 bez nazwy domeny. Czy można powiedzieć, że zmęczenie pozostało takie samo?
+
+**Zadanie 3.** E43 podaje własną odpowiedź, którą zapisuje asystent bez zmieniania znaczenia. E44 ma odpowiedź wybraną za niego przez opiekuna. Nazwij źródła informacji. Czy osoba pomagająca manualnie zawsze zmienia źródło na obserwacyjne?
+
+**Zadanie 4.** W raporcie E45 podano T = 70 w domenie zmęczenia. W fikcyjnej karcie populacja odniesienia ma średnią 50 i SD 10. Ustal odległość od średniej w jednostkach odchylenia standardowego. Czy liczba 70 oznacza 70% zmęczenia?
+
+**Zadanie 5.** W raporcie E46 zmieniono język formularza; nie podano informacji o zgodności zastosowanych wersji. Napisz bezpieczny opis porównania i jedno pytanie wyjaśniające przeznaczone do dokumentacji.
+
+**Zadanie 6.** Dwa syntetyczne raporty zawierają różnice +3 i +6 punktów w zgodnych skalach. Uczestnik ma wykazać, dlaczego na podstawie samych liczb nie wolno podać uniwersalnego progu klinicznej istotności. Znajdź w [W4] omówienie pomiaru u osoby i porównania grup, a następnie opisz różnicę własnymi słowami.
+
+Klucz: (1) –5 pkt dla zmęczenia i +5 pkt dla funkcjonowania; zgodne kierunki domen, bez wnioskowania o czynności tarczycy. (2) Nie, drugiej domeny nie ustalono. (3) E43 – samoopis z pomocą techniczną, E44 – odpowiedź zastępcza opiekuna, opisać oddzielnie. Pomoc manualna nie zmienia sama źródła. (4) (70–50)/10 = 2 SD powyżej średniej fikcyjnej populacji, nie procent. (5) Zapisać wersje i języki, zaznaczyć brak potwierdzenia ich porównywalności; sprawdzić, czy obie wersje zostały zweryfikowane dla danego zastosowania. (6) Różnice punktowe to nie gotowe progi kliniczne; ocena zależy od domeny, właściwości narzędzia, celu i kontekstu. Porównanie średnich grupowych nie stanowi dowodu, że taka sama zmiana u jednego pacjenta ma identyczne znaczenie.
+
+Rubryka: 0–2 pkt za identyfikację źródeł, 0–2 za kierunek domen, 0–2 za poprawne liczby, 0–2 za ocenę porównywalności oraz 0–2 za neutralny zapis i oddzielenie znaczenia klinicznego. Zaliczenie 8/10 bez krytycznego błędu: zmiany leczenia lub rozpoznawanie zaburzenia hormonalnego na podstawie rezultatów tego ćwiczenia. Błąd oznacza powrót do analizy różnicy między opisem funkcjonowania i wnioskiem klinicznym.
+
+##### 🌍 Źródła i materiały wielojęzyczne
+
+- W1. [FDA — Patient-Focused Drug Development Glossary](https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary) — rozróżnienie rodzajów ocen.
+- W2. [HealthMeasures — Interpret Scores](https://healthmeasures.net/interpret-scores/) — konwencja wyników standaryzowanych i kierunek domen.
+- W3. [HealthMeasures — Reference Populations](https://healthmeasures.net/interpret-scores/reference-populations/) — ważność populacji odniesienia.
+- W4. [HealthMeasures — Meaningful Change](https://healthmeasures.net/interpret-scores/meaningful-change/) — odróżnienie porównań grupowych i zmian indywidualnych.
+- W5. 🇩🇰 [Establishing construct validity for ThyPRO: an initial examination](https://pubmed.ncbi.nlm.nih.gov/19288224/) — pierwotna praca dotycząca trafności konstruktu.
+- W6. 🇵🇱 [ThyPROpl — polska wersja kwestionariusza, publikacja z 2015 r.](https://pubmed.ncbi.nlm.nih.gov/26323475/) — adaptacja językowa; nie reprodukujemy pytań.
+- W7. 🇨🇿 [Charles University — WHOQOL-BREF w środowisku czeskim](https://nomos.is.cuni.cz/publication/534849?lang=en) — problemy wersji językowych i kierunku skal.
+- W8. 🇸🇰 [Univerzita Komenského — zbiór abstraktów SVK 2018, pilotaż słowacki ThyPRO-39](https://www.jfmed.uniba.sk/fileadmin/jlf/Pracoviska/ustav-lekarskej-biofyziky/SVOC/ZBORNIK_SVK2018.pdf#page=31) — przykład badania pilotażowego, nie pełna uniwersalna walidacja.
+- W9. 🇨🇳 [Walidacja chińskiej wersji PROMIS-57 w określonej populacji](https://pubmed.ncbi.nlm.nih.gov/35706033/) — odróżnij walidację w populacji onkologicznej od dowodu przydatności we wszystkich chorobach hormonalnych.
+- W10. 🇷🇺 [WHOQOL-BREF — rosyjskojęzyczny plik udostępniany przez WHO](https://www.who.int/tools/whoqol/whoqol-bref/docs/default-source/publishing-policies/whoqol-bref/russian-whoqol-bref) — WHO zaznacza, że nie stworzyła tego tłumaczenia i nie odpowiada za jego poprawność; przykład konieczności weryfikacji wersji, nie zalecenie do stosowania.
+- W11. 🇺🇸 [HealthMeasures: Interpreting PROMIS Scores, YouTube](https://www.youtube.com/watch?v=1DUzpqqcdyo) — materiał edukacyjny znaleziony na kanale HealthMeasures; prowadzący powinien sprawdzić pełną treść oraz napisy przed zajęciami.
+- W12. 🇬🇧 [Welsh Value in Health Centre: Introduction to PROMs Analysis, YouTube](https://www.youtube.com/watch?v=KQ9VN31-taQ) — opis szkolenia o narzędziach ogólnych i swoistych oraz analizie; zapoznanie się z pełnym materiałem pozostaje zadaniem prowadzącego.
+
+Adresy i dostępne opisy sprawdzono 25.12.2026. Nagrania nie zostały obejrzane, nie przypisuje się im szczegółowych twierdzeń ani sygnatur czasowych. Źródła stanowią uzupełnienie dydaktyczne, bez kopiowania formularzy. Przed wykorzystaniem kursu wymagana recenzja specjalistyczna oraz próba importu w uprawnionym środowisku Moodle.
+
+
 ## 10. Holistyczny i zorientowany na pacjenta wywiad
 
 ### 2.1.32. Perspektywa pacjenta
