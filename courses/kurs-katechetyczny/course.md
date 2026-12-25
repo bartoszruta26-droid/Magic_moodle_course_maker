@@ -1666,7 +1666,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.5. Budowanie więzi emocjonalnej rodzic–dziecko
 - Plik: `28_05_budowanie_wiezi_emocjonalnej_rodzic_dziecko.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](28_05_budowanie_wiezi_emocjonalnej_rodzic_dziecko.md)
 
 #### 28.6. Miłość bezwarunkowa i poczucie bezpieczeństwa
 - Plik: `28_06_milosc_bezwarunkowa_i_poczucie_bezpieczenstwa.md`
