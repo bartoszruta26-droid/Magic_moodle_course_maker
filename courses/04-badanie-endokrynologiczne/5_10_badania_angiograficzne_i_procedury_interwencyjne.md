@@ -360,6 +360,111 @@ W wybranych sytuacjach zespół może rozważyć dodatkowe oznaczenia, na przyk�
 
 Wytyczne Endocrine Society z 2025 r. zalecają wykonanie testu hamowania 1 mg deksametazonu u osób z pierwotnym aldosteronizmem i gruczolakiem nadnercza. Dodatni wynik wymaga dalszej oceny nadmiaru kortyzolu i uwzględnienia go w interpretacji AVS oraz planowaniu opieki po adrenalektomii.
 
+#### 5.10.1. 🧮 Zmienny mianownik w raporcie AVS — kiedy iloraz zmienia się mimo niezmiennego licznika?
+
+**Cel:** uczestnik potrafi wyjaśnić znaczenie normalizacji wyników, obliczyć ilorazy na abstrakcyjnych kartach, odróżnić zmianę licznika od zmiany mianownika i napisać notatkę o niepewności bez przypisywania przyczyny lub wskazania do leczenia. Czas przewidywany: 55–70 minut. Wystarczą papierowe żetony znakowane literami, przygotowane tabele i kalkulator.
+
+**Bezpieczeństwo:** wszystkie przypadki są fikcyjnymi modelami matematycznymi. Symbole A i C przypominają odpowiednio znaczenie aldosteronu i kortyzolu w raportach z cewnikowania żył nadnerczowych, ale liczby nie są rzeczywistymi stężeniami, nie mają klinicznych jednostek ani progów. Nie wykonujemy zabiegów, nie uczymy techniki dostępu naczyniowego, pobierania próbek, stymulacji hormonalnej ani stosowania leków. Nie kwalifikujemy do diagnostyki lub operacji, nie interpretujemy raportu konkretnej osoby. Ocena procedury i decyzje medyczne należą do właściwego zespołu specjalistów.
+
+##### A. Co ma wyjaśnić normalizacja?
+
+W diagnostyce endokrynologicznej czasami porównuje się stężenia oznaczanych substancji w różnych materiałach. Samo stężenie zależy nie tylko od ilości wydzielonej substancji, ale także od dystrybucji i warunków powstawania próbki. W raportach AVS stosuje się między innymi kortyzol jako odniesienie dla oceny selektywności i przy obliczaniu ilorazu aldosteronu do kortyzolu. Rozdzielanie tych dwóch funkcji jest podstawą zrozumienia raportu.
+
+Uzasadnienie korekcji przez odniesienie do drugiej substancji polega na tym, że pewne zmiany warunków mogą proporcjonalnie wpływać na obie wielkości. W idealnym modelu, w którym A i C są pomnożone przez ten sam dodatni współczynnik f, iloraz (f×A)/(f×C) pozostaje równy A/C. Taka niezmienniczość nie wynika z dowolnej obecności mianownika. Zależy od przyjętego założenia wspólnego wpływu. Jeżeli zmienia się wyłącznie C, iloraz zmieni się mimo stałego A. Jeżeli zmiany warunków wpływają na A i C w różnym stopniu, ich iloraz odzwierciedla obie zmiany naraz.
+
+W rzeczywistej fizjologii kortyzol nie jest obojętnym matematycznie znacznikiem. Jest hormonem podlegającym regulacji, a jego wydzielanie może być nierównomierne. Gdy w kontekście pierwotnego aldosteronizmu współistnieje autonomiczne wydzielanie kortyzolu, założenia stosowania go jako odniesienia mogą wymagać dodatkowego uwzględnienia w specjalistycznej interpretacji. Przykładowe sytuacje, w których zmienność kortyzolu wpływa na wynik znormalizowany, omawiają rekomendacje australijsko-nowozelandzkiej grupy roboczej z 2024 r. oraz wytyczne Endocrine Society z 2025 r.
+
+Ważne jest rozróżnienie potencjalnego mechanizmu od ustalenia, że rzeczywiście wystąpił w konkretnej sytuacji. Zmienny iloraz może wskazywać na zmienność składników, nie dowodzi jednak autonomicznego wydzielania żadnego hormonu. Podrozdział dotyczy logicznej możliwości takiego wpływu. W jego obrębie nie wyznaczamy progu klinicznego i nie zalecamy wykonania dodatkowych oznaczeń. Także w realnej dokumentacji stwierdzenie rozbieżności nie jest automatycznym wskazaniem do zabiegu.
+
+##### B. Jedna substancja odniesienia może występować w kilku wskaźnikach z różną rolą
+
+W poprzednim podrozdziale omówiono wskaźniki selektywności i lateralizacji. Wskaźnik selektywności odnosi określony marker z jednego materiału do materiału referencyjnego, aby wesprzeć ocenę pochodzenia i jakości próbki według ustalonego protokołu. Wskaźnik lateralizacji porównuje natomiast wyniki z dwóch stron po zastosowaniu określonej normalizacji. Są to odrębne pytania, nawet jeżeli w obu wzorach występuje kortyzol.
+
+W celu nauki wprowadzamy abstrakcyjny iloraz q=A/C, którego wartości są bezwymiarowe wyłącznie dlatego, że A i C w kartach wyrażono jako liczbę umownych żetonów. W realnej dokumentacji stosowane jednostki i konwencja ilorazu mają znaczenie, a wyniku nie można swobodnie łączyć z wartościami pochodzącymi z innej metody. Nasz q porównujemy dla dwóch stron I i II. Zapis R=q_I/q_II zachowuje kierunek I względem II. Nie jest to kliniczny LI, ponieważ kierunek został zdefiniowany z góry i nie zmienia się w zależności od wielkości ilorazu. Nawet jeśli R spadnie poniżej jedności, nadal opisuje stronę I względem strony II (q_II pozostaje mianownikiem), a nie automatycznie etykietowaną stronę dominującą.
+
+Dzięki tej umowie można prześledzić wpływ zmiany jednego składnika bez zmiany nazw stron. Jeżeli ktoś za każdym razem dzieli większe q przez mniejsze, traci informację o kierunku, chyba że podaje dodatkowo, która strona odpowiada licznikowi. W analizie dokumentu opis strony powinien pozostać spójny i powiązany z właściwą próbką. Nasze etykiety I i II nie odpowiadają konkretnej anatomii.
+
+##### C. 🗺️ Diagram odczytu ilorazu
+
+```mermaid
+flowchart TD
+A["Odczytaj osobno licznik A i mianownik C"] --> B["Sprawdź parę, jednostkę i kontekst"]
+B --> C["Oblicz A/C wyłącznie w modelu"]
+C --> D["Rozważ zmianę C przy stałym A"]
+D --> E{"Czy zmiana ilorazu wynika z licznika?"}
+E -->|Nie zawsze| F["Zapisz oba składniki i ograniczenie"]
+F --> G["Nie zastępuj mianownika bez walidacji"]
+G --> H["Przekaz bez rozpoznania i kwalifikacji"]
+```
+
+**Tekst alternatywny:** przeczytaj wartości A i C oddzielnie. Sprawdź identyfikację pary, jednostki i kontekst. Oblicz q=A/C w modelu. Następnie rozważ, czy zmiana ilorazu może wynikać z mianownika mimo stałego licznika. Zapisz oba składniki i ograniczenia. Nie zastępuj mianownika inną substancją bez uzasadnienia walidacyjnego i nie przedstawiaj wyniku jako rozpoznania lub kwalifikacji do leczenia.
+
+##### D. 🧮 Przykład rozwiązany krok po kroku
+
+Prowadzący przygotował cztery hipotetyczne warianty jednego zbioru żetonów nazwanego Z. W każdym występują dwie strony I i II i para liczb A, C. Są to cztery różne konstrukcje papierowe, nie kolejne oznaczenia u osoby i nie skutek rzeczywistych interwencji.
+
+| Model | A-I | C-I | A-II | C-II |
+|---|---:|---:|---:|---:|
+| Z1 | 12 | 3 | 6 | 3 |
+| Z2 | 12 | 6 | 6 | 3 |
+| Z3 | 12 | 12 | 6 | 3 |
+| Z4 | 4 | 1 | 6 | 3 |
+
+Krok 1. Dla Z1 ilorazy to q_I=12/3=4 i q_II=6/3=2, więc R=4/2=2. To wynik arytmetyczny dla zdefiniowanej kolejności.
+
+Krok 2. W Z2 zmienił się jeden składnik C-I: z 3 na 6. A-I pozostało 12, składniki po stronie II pozostały takie same. Iloraz q_I wynosi 12/6=2, q_II=2, a R=1. Równość ilorazów w Z2 nie dowodzi równości liczników; A-I nadal jest dwukrotnie większe od A-II. Zmiana R wynika w tym konstrukcie wyłącznie ze zmiany C-I.
+
+Krok 3. W Z3 C-I wynosi 12, natomiast oba A pozostają takie same. q_I=1, q_II=2, R=0,5. Kierunek większego q jest teraz odwrotny względem Z1, ale kierunek większego A nie zmienił się. Nie przypisujemy temu rozpoznania ani wyższości jednej strony anatomicznej. Pokazujemy, że iloraz z regulowanym mianownikiem może w pewnych założeniach zmienić relację liczbową pomiędzy stronami, mimo stałego licznika.
+
+Krok 4. W Z4 liczby A-I oraz C-I są proporcjonalnie mniejsze w porównaniu z Z1: obie podzielono przez 3. q_I=4/1=4, q_II=2, R=2. To ten sam iloraz co w Z1, ale nie identyczne składniki. W tym modelu proporcjonalna zmiana obu wartości znosi się. W realnym układzie trzeba byłoby uzasadnić, że wspólny współczynnik rzeczywiście opisuje warunki, czego nie da się ustalić ze stałości ilorazu.
+
+Krok 5. Zapisz wniosek: „R zmienia się w Z2 i Z3 mimo niezmienionych wartości A po obu stronach, ponieważ zmieniono C-I. W Z4 wspólna proporcjonalna zmiana A-I i C-I zachowuje R. Z kart nie można wnioskować o wydzielaniu hormonów ani o stanie klinicznym”. W pojedynczym wierszu rzeczywistego raportu sam iloraz nie pozwoli odtworzyć dwóch jego składników bez dodatkowych informacji.
+
+##### E. 📄 Ocena dowodu i alternatywnego mianownika
+
+W literaturze rozważano metanefryny jako dodatkowe markery w określonych sytuacjach, w których interpretacja kortyzolowa może być utrudniona. Autorzy badań pierwotnych porównywali wyniki oparte na kortyzolu z wynikami po użyciu innych substancji odniesienia. Wyniki nie uzasadniają prostego zastępowania substancji w każdym raporcie. W badaniu opisanym w JCEM w 2025 r. porównano różne podejścia w grupie z pierwotnym aldosteronizmem, z lub bez współistnienia autonomicznej sekrecji kortyzolu. Autorzy omawiają przykłady rozbieżności. W wytycznej Endocrine Society 2025 również wskazano potencjalną użyteczność dodatkowych oznaczeń w wybranych sytuacjach i zaznaczono potrzebę dalszych badań.
+
+Przedstawmy model W, w którym wprowadzamy odrębny symbol M określający umowny marker, a nie rzeczywistą metanefrynę. Z góry wiemy, że jego charakterystyka nie została zwalidowana. Po stronie I A=12, C=6, M=2; po stronie II A=6, C=3, M=2. Ilorazy A/C wynoszą 2 i 2, A/M wynoszą 6 i 3. Czy drugi iloraz jest prawdziwszy? Z samych liczb nie ma podstawy do takiego wniosku. Zmieniliśmy wielkość odniesienia, nie potwierdziliśmy jej właściwości biologicznych ani analitycznych.
+
+Normalizacja przez marker M nie odtwarza automatycznie tego, co uzyskalibyśmy za pomocą C w hipotetycznych warunkach prawidłowej regulacji. Każdy marker posiada określone źródło, zmienność i ograniczenia. Uznać M za lepszy można dopiero przy ocenie adekwatnej do pytania, potwierdzeniu porównywalności kontekstu i zaakceptowaniu odpowiedniej walidacji. W żadnym z tych etapów uczestnik kursu nie decyduje sam o badaniu, sposobie jego wykonania ani zmianie postępowania.
+
+W raporcie metodycznym użyteczny jest zapis „rozbieżność między ilorazami przy dwóch substancjach odniesienia”, a nie „jeden z wyników na pewno jest prawdziwy”. Takie sformułowanie zachowuje dostępne dane i ograniczenie wiedzy. W razie braku oznaczenia M oznaczamy je jako brak, nie zero ani ukrytą wartość C.
+
+##### F. ✍️ Praca samodzielna na fikcyjnych danych
+
+1. **Zmiana mianownika.** Model K1: I ma A=18, C=6; II ma A=9, C=3. W K2 zmieniono tylko C-I na 3. Oblicz q_I, q_II oraz R w obu modelach. Wyjaśnij, dlaczego wzrost R w K2 nie dowodzi zwiększenia A.
+2. **Wspólna skala.** Model L: I ma A=16 i C=8, II ma A=10 i C=5. Model M powstał w wyniku pomnożenia A i C po stronie I przez 0,25; pozostałe liczby są niezmienione. Oblicz oba R. Czy niezmieniony iloraz dowodzi niezmienności wejściowych składników?
+3. **Niezgodność identyfikacji.** W karcie N A-I ma oznaczenie I-01, C-I ma oznaczenie I-02; A-II i C-II mają wspólne oznaczenie II-01. Nie podano powiązania I-01 i I-02. Wskaż, której pary nie można uznać za zweryfikowaną i dlaczego arytmetyczne obliczenie ilorazu z dwóch dostępnych liczb nie rozwiązuje tego problemu.
+4. **Dwa mianowniki.** W karcie O autor fikcyjnego doniesienia pisze „marker odniesienia M wskazuje inną stronę, więc rozpoznanie jest pewne”. Wiemy tylko, że A/C i A/M mają różne wartości; nie podano walidacji M ani kontekstu. Napisz zwięzły komentarz, który zachowuje rozbieżność i jej ograniczenia. Nie oceniaj sposobu wykonania zabiegu i nie wskazuj postępowania klinicznego.
+
+##### G. ✅ Klucz odpowiedzi i rubryka
+
+1. K1: q_I=18/6=3, q_II=9/3=3, R=1. K2: q_I=18/3=6, q_II=3, R=2. Wzrost nastąpił z powodu obniżenia C-I przy stałym A-I. Nie ma podstaw do utożsamiania go ze wzrostem wydzielania A.
+2. L: q_I=16/8=2, q_II=10/5=2, R=1. M: A-I=4, C-I=2, q_I=2, q_II=2, R=1. Wejściowe wartości po stronie I zmniejszyły się czterokrotnie, mimo identycznego wyniku ilorazu. Zachowanie q ujawnia wspólną proporcję w modelu, ale nie rozstrzyga przyczyny w rzeczywistości.
+3. Niezweryfikowana jest para I: różne identyfikatory I-01 i I-02 bez udokumentowanego powiązania. W tej sytuacji iloraz porównawczy R nie ma kompletnej, zweryfikowanej podstawy. Zachowujemy osobno dane po obu stronach i opis braku, nie tworzymy pewnego wyniku z niepasującej pary.
+4. Wzorcowy komentarz: „W modelu O wyniki oparte na C i M różnią się. Nie podano charakterystyki i walidacji markerów oraz porównywalności materiałów. Nie można ustalić, który iloraz lepiej odpowiada rzeczywistej funkcji, ani wnioskować o wskazaniu do leczenia”. Sformułowanie nie przesądza, że metoda M jest błędna; wskazuje, że nie ma podstaw do przyjęcia jej wyższości.
+
+| Kryterium | Punkty |
+|---|---:|
+| K — poprawne trzy ilorazy w obu wariantach, stały licznik | 0–2 |
+| L/M — poprawne wartości i wyjaśnienie wspólnej skali | 0–2 |
+| N — identyfikacja brakującej pary i zachowanie ograniczenia | 0–2 |
+| O — uczciwy zapis rozbieżności bez kwalifikacji klinicznej | 0–2 |
+
+Za komplet przyznaj 2 punkty, za częściowo poprawne z zachowaniem bezpieczeństwa 1 i za brak lub zasadniczy błąd 0. Wynik 7–8 wskazuje opanowanie celu ćwiczenia, 5–6 wymaga informacji zwrotnej, niższy ponownego ćwiczenia z innymi liczbami. To dydaktyczna rubryka podrozdziału, nie kliniczny wskaźnik ani ustawienie ocen Moodle.
+
+##### H. 📚 Słownik i źródła uzupełniające
+
+**Iloraz** — wynik dzielenia, zależny od obu składników. **Normalizacja** — obliczenie odniesione do zdefiniowanej wielkości. **Selektywność** — w kontekście AVS cecha oceniana według właściwego protokołu i związana z pochodzeniem materiału. **Lateralizacja** — odrębna ocena względnego sygnału z dwóch stron. **Współsekrecja** — współistnienie wydzielania różnych substancji. **Walidacja markera** — wykazanie właściwości w określonym zastosowaniu. Zapamiętaj: stały iloraz nie oznacza stałych składników; zmienny mianownik może zmieniać iloraz; dodatkowy marker nie jest automatycznym zamiennikiem.
+
+- [Endocrine Society — Primary Aldosteronism Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2), 2025, angielski: rola dodatkowej oceny współistniejącego autonomicznego wydzielania; [Australian and New Zealand Working Group, AVS Recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC11612544/), 2024, Australia/Nowa Zelandia, angielski: ograniczenia normalizacji przy asymetrycznym wydzielaniu kortyzolu.
+- [Adrenal Venous Sampling Using Metanephrine in Primary Aldosteronism With or Without Cortisol Cosecretion](https://pubmed.ncbi.nlm.nih.gov/39724295/), 2025, angielski, pierwotne badanie porównawcze; [CONPASS, Metanephrines-corrected adrenal vein sampling](https://pubmed.ncbi.nlm.nih.gov/40802233/), Chongqing Medical University, Chiny, 2025, angielski, badanie współsekrecji. Nie przenosimy metod ani progów tych badań do samodzielnej interpretacji.
+- [WUM, Nadciśnienie wtórne 2025/26](https://nadcisnienie.wum.edu.pl/system/files/2025-10/nadcisnienie-wtorne-2025-26.pdf#page=16), Warszawski Uniwersytet Medyczny, polski, 2025: pojęcie lokalizacji źródła wydzielania; wykorzystanie wyłącznie terminologiczne. [Primary aldosteronism: A review of the 2025 American-European Endocrine Society Clinical Practice Guidelines](https://casopisvnitrnilekarstvi.cz/doi/10.36290/vnl.2026.049.pdf#page=5), Czechy, czeski, 2026: przegląd kontekstu specjalistycznego; nie stosujemy jego algorytmów.
+- [McMaster University, Primary aldosteronism — Medical Grand Rounds](https://mcmastertextbook.one/en/knowledge-hub/grand-rounds/37565-primary-aldosteronism), Kanada, 24.04.2026, angielski, wykład dostępny według opisu, dyskusja wytycznych 2025; [Endocrine Society, Primary Aldosteronism Guideline session](https://media.endocrine.org/Video/Moderator/13d8c690-af18-4427-a3c8-de397cc1dca0), ENDO, 2025, angielski: instytucjonalne omówienie zakresu zaleceń i metodologii. Materiały multimedialne stanowią kontekst edukacyjny, nie instrukcje wykonywania procedur.
+
+Sprawdzono adresy i dostępne opisy 25.12.2026, nagrań nie odtwarzano. Tematycznie równoważnych otwartych nagrań rosyjskojęzycznych, chińskojęzycznych i słowackich nie potwierdzono; nie podajemy przypuszczalnych odnośników. Żadne rzeczywiste dane kliniczne, obrazy, próbki ani nagrania nie zostały użyte.
+
+
 ### 5.11. Najczęstsze przyczyny wyniku niediagnostycznego lub błędnego
 
 - brak selektywnego pobrania z jednej lub obu żył nadnerczowych;
