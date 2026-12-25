@@ -1,0 +1,92 @@
+# 11.4. Nowoczesne biomarkery w diagnostyce endokrynologicznej
+
+**Materiał warsztatowy.** Wszystkie raporty i liczby są syntetyczne. Uczestnicy analizują wiarygodność wyników, nie pobierają próbek, nie wykonują badań genetycznych, nie ustalają rozpoznań ani nie zlecają leczenia. Każde rzeczywiste zastosowanie wymaga oceny lekarza, diagnosty laboratoryjnego i odpowiedniego poradnictwa genetycznego.
+
+## Cele i przygotowanie
+
+Po czterech stacjach uczestnik rozróżnia pomiar biomarkera, walidację analityczną, walidację kliniczną oraz zastosowanie kliniczne. Umie rozpoznać typ raportu omicznego i jego ograniczenia, przeliczyć wskaźniki dokładności, zidentyfikować brakujące informacje i przekazać je uprawnionemu zespołowi. Materiały: fikcyjne raporty A–F, arkusz obliczeń, dokumenty FDA/NIH BEST, wytyczne ETA i ADA.
+
+## 1. Stacja pojęć i porównania metod
+
+Biomarker to mierzalna cecha informująca o zjawisku biologicznym w określonym kontekście. BEST [1] wyróżnia m.in. biomarkery diagnostyczne, prognostyczne, predykcyjne, monitorujące i bezpieczeństwa. Marker prognostyczny opisuje przewidywany przebieg, a predykcyjny wiąże się z różnicą odpowiedzi na określoną interwencję. Nie należy utożsamiać tych zastosowań.
+
+| Obszar | Przedmiot pomiaru | Przykład zastosowania lub badań | Ograniczenia |
+|---|---|---|---|
+| Markery molekularne | Zmiany sekwencji lub ekspresji | Wybrane testy tkankowe w guzkach tarczycy o niejednoznacznej cytologii | Znaczenie zależy od panelu, populacji, USG i cytologii |
+| Genomika | Warianty DNA | Diagnostyka wybranych dziedzicznych zespołów endokrynnych | Wariant germinalny różni się od somatycznego; wariant niepewny nie potwierdza choroby |
+| Epigenetyka | Regulacja ekspresji niezwiązana ze zmianą sekwencji | Badania metylacji i różnicowania tkanek | Skład komórek, wiek, zmienność metod, etap walidacji |
+| Proteomika | Profile białek | Badania nad panelami wielu białek | Interferencje, porównywalność platform, niezależna walidacja |
+| Metabolomika | Małe cząsteczki | Badania profili metabolicznych | Dieta, czas, leki, stan chorobowy i obsługa próbki |
+| Lipidomika | Gatunki i profile lipidów | Badania nad fenotypem metabolicznym | Wynik zależy od metody; nie zastępuje rutynowych lipidów bez dowodów |
+| Immunologia | Przeciwciała i inne cechy odpowiedzi immunologicznej | Przeciwciała wyspowe w odpowiednim kontekście klasyfikacji cukrzycy | Znaczenie zależy od metody, liczby markerów i sytuacji klinicznej |
+
+Każda grupa klasyfikuje raport jako badanie rutynowe, uzupełniające w określonym wskazaniu, eksperymentalne albo niedające się zaklasyfikować z powodu brakujących danych. Ostatnia odpowiedź jest właściwa przy braku opisu metody. Nie przedstawiać wieloomicznych paneli oraz krążącego DNA nowotworowego jako powszechnie zwalidowanych testów przesiewowych całej endokrynologii.
+
+## 2. Stacja weryfikacji raportu
+
+Rozważamy hipotetyczny panel oznaczający białko X: wynik 7,2 jednostki względnej, próg 6,0, brak opisu metody i niewiadomy cel zastosowania. Nie interpretujemy wyniku jako rozpoznania. Wypełniamy kartę:
+
+| Pole | Pytanie |
+|---|---|
+| Cel i populacja | Dla kogo, w jakim stanie i w jakim celu opracowano test? |
+| Próbka | Co oznaczano, w jakiej matrycy, jak opisano jakość? |
+| Walidacja analityczna | Czy dokładność, precyzja, zakres i interferencje są opisane? |
+| Walidacja kliniczna | Czy test odzwierciedla wskazane zjawisko w odpowiedniej populacji? |
+| Użyteczność | Czy zastosowanie poprawia decyzje i wyniki bez nieakceptowalnych szkód? |
+| Raport | Czy podano metodę, jednostki, ograniczenia, próg i wersję algorytmu? |
+
+FDA [2] rozróżnia kwalifikację biomarkera do określonego celu w rozwoju leków od dopuszczenia konkretnego wyrobu do użycia klinicznego. Nie przenosić kwalifikacji jednego zastosowania na całkowicie inne. Odrębnie weryfikować status testu i dostępne wytyczne.
+
+W hipotetycznym raporcie genomowym wariant opisany jako VUS nie jest samodzielną podstawą zmiany postępowania. Wskazać niepewność, rozróżnić materiał tkankowy od danych germinalnych, unikać nieautoryzowanego udostępniania informacji o krewnych i przekazać do odpowiedniego zespołu. Uczestnik nie pobiera próbek ani nie interpretuje rzeczywistych danych genetycznych.
+
+## 3. Stacja obliczeniowa: od wyniku do prawdopodobieństwa
+
+W sztucznej grupie 1000 osób chorobę według niezależnego standardu odniesienia ma 100 osób. Test dodatni otrzymało 80 chorych oraz 90 osób bez choroby.
+
+| Wynik testu | Choroba obecna | Choroba nieobecna |
+|---|---:|---:|
+| Dodatni | 80 | 90 |
+| Ujemny | 20 | 810 |
+
+- Czułość: 80/(80+20) = 80%.
+- Swoistość: 810/(810+90) = 90%.
+- PPV: 80/(80+90) = 47,1%.
+- NPV: 810/(810+20) = 97,6%.
+- LR+: 0,80/(1−0,90) = 8.
+
+**Zmiana populacji:** hipotetycznie przy tych samych czułości i swoistości oraz rozpowszechnieniu 1% w 1000 osób oczekujemy 8 prawdziwie dodatnich i 99 fałszywie dodatnich, czyli PPV = 8/107 ≈ 7,5%. Stałość parametrów jest założeniem dydaktycznym, nie obietnicą sprawności testu w innej populacji. Podany test jest całkowicie fikcyjny i nie wyznacza klinicznego progu.
+
+## 4. Stacja zastosowań i komunikacji
+
+ETA 2023 [3] omawia uzupełniające testy molekularne przy wybranych guzkach tarczycy o niejednoznacznej cytologii z uwzględnieniem badań klinicznych i USG. ADA 2027 [4] opisuje standaryzowane przeciwciała wyspowe w klasyfikacji cukrzycy w określonych sytuacjach; nie należy automatycznie rozpoznawać typu choroby na podstawie pojedynczego wyniku. ENETS [5] prowadzi wytyczne zależne od rodzaju nowotworu neuroendokrynnego; nieswoistego markera nie stosuje się jako samodzielnego dowodu choroby. W przypadku objawów nagłego ciężkiego pogorszenia nie opóźniać pilnej oceny medycznej w oczekiwaniu na panel omiczny.
+
+```mermaid
+flowchart TD
+ A[Pytanie kliniczne] --> B[Zweryfikowany cel i metoda testu]
+ B --> C[Ocena jakości i walidacji]
+ C --> D[Znaczenie wyniku w danej populacji]
+ D --> E[Przekazanie do uprawnionego zespołu]
+```
+
+Opis alternatywny: interpretację poprzedza sprawdzenie pytania, metody, walidacji i populacji; decyzję podejmuje właściwy zespół.
+
+### Sześć przypadków z odpowiedziami
+
+1. A: dodatni test X bez informacji o częstości choroby. **Klucz:** nie wnioskować o PPV bez kontekstu.
+2. B: niejednoznaczna cytologia tarczycy i wynik panelu genowego. **Klucz:** potrzebna łączna ocena przez specjalistów.
+3. C: VUS w raporcie germinalnym. **Klucz:** nie traktować jako rozpoznania ani podstawy profilaktycznego działania.
+4. D: reklamowany panel metabolomiczny ma oceniać wszystkie zaburzenia hormonalne. **Klucz:** zażądać dowodów określonego zastosowania i statusu metody.
+5. E: niski wynik przeciwciał wyspowych w izolacji. **Klucz:** uwzględnić kontekst, metodę, skierować do lekarza.
+6. F: wyniki lipidomiczne z różnych platform przedstawione jako trend. **Klucz:** najpierw sprawdzić porównywalność pomiarów; nie interpretować różnicy bez potwierdzenia.
+
+Ocena: po 5 pkt za klasyfikację, walidację, poprawność obliczeń i komunikację. Samodzielne rozpoznanie lub zalecenie leczenia z panelu jest błędem wymagającym powtórzenia zadania.
+
+## Bibliografia
+
+1. FDA/NIH Biomarker Working Group. [BEST: Validation](https://www.ncbi.nlm.nih.gov/books/NBK464453/).
+2. FDA. [Biomarker Qualification: What it does and does not do](https://www.fda.gov/drugs/biomarker-qualification-program/what-does-biomarker-qualification-do-and-not-do-transcript).
+3. ETA. [2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management](https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/).
+4. ADA. [Diagnosis and Classification of Diabetes: Standards of Care in Diabetes 2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes).
+5. ENETS. [Guidelines and Standards of Care](https://www.enets.org/guidelines.html).
+
+Dostęp 25.12.2026. Do recenzji klinicznej i próby importu Moodle.
