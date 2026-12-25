@@ -1501,7 +1501,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 26.7. Chrzest Syna Bożego w Jordanie
 - Plik: `26_07_chrzest_syna_bozego_w_jordanie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (586 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](26_07_chrzest_syna_bozego_w_jordanie.md)
 
 #### 26.8. Nakaz chrzcielny w Ewangelii według Mateusza
 - Plik: `26_08_nakaz_chrzcielny_w_ewangelii_wedlug_mateusza.md`
