@@ -6300,7 +6300,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 113.1. Podręcznik uczestnika
 - Plik: `113_01_podrecznik_uczestnika.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](113_01_podrecznik_uczestnika.md)
 
 #### 113.2. Słownik pojęć
 - Plik: `113_02_slownik_pojec.md`
