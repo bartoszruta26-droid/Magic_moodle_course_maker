@@ -521,6 +521,99 @@ W praktyce i badaniach spotyka się warianty, między innymi:
 
 Warianty te nie są zamienne ze standardowym TUG. Należy zapisać nazwę wersji, dodatkowe zadanie, instrukcję i sposób punktowania. Wyniku TUG-cognitive nie wolno porównywać bezpośrednio z wynikiem standardowego TUG.
 
+#### 8.7.1. 🧠 Warsztat: koszt podwójnego zadania, kierunek wyniku i kompromis ruchowo-poznawczy
+
+**Cel:** rozwinąć zwięzłe omówienie wariantów TUG przez naukę porównywania wyników dwóch równoczesnych zadań, bez przeprowadzania testu. Uczestnik rozróżni wykonanie zadania pojedynczego i podwójnego, obliczy osobno względną zmianę czasu oraz poprawności, dopasuje znak wyniku do jasno podanej konwencji, a następnie opisze wzorzec zmian bez rozpoznawania przyczyny. Zrozumie, dlaczego samo przyspieszenie ruchu może nie odzwierciedlać poprawy wykonania całego zadania.
+
+**Bezpieczeństwo:** wszystkie dane dotyczą wymyślonych kart i umownych żetonów. Nie wykonujemy TUG, nie chodzimy, nie wstajemy z krzesła, nie łączymy ruchu z zadaniem poznawczym, nie wykorzystujemy realnych danych pacjentów. Nie przeprowadzamy interwencji rehabilitacyjnej ani treningu ryzyka upadku. Uczestnik potrzebuje jedynie kartki lub dostępnej tabeli tekstowej i kalkulatora. Zajęcia zajmują około 60 minut. Liczby nie są wartościami referencyjnymi, skalą medyczną, stopniami niepełnosprawności ani oceną zdolności jakiejkolwiek osoby.
+
+##### 📚 Dlaczego opis dwóch zadań wymaga dwóch wyników?
+
+Codzienne funkcjonowanie często wymaga jednoczesnego angażowania różnych zdolności: orientowania się w przestrzeni, odbioru informacji, pamięci roboczej, kierowania uwagi i kontroli posturalnej. Poszczególne procesy nie są od siebie całkowicie niezależne. Gdy sytuacja wymaga więcej niż jednego rodzaju działania, sposób przydziału uwagi może się zmieniać. W niektórych warunkach wykonanie jednego zadania zmienia się niewiele, a drugiego w znaczny sposób. W innych obserwuje się pogorszenie w obu obszarach. Wynik może zależeć od tego, jaki dodatkowy problem trzeba rozwiązać, jaki priorytet nadano każdej czynności i w jaki sposób zdefiniowano sukces.
+
+W literaturze używa się terminu *interferencja poznawczo-ruchowa* dla opisania sytuacji, w której równoczesne wykonywanie zadań wpływa niekorzystnie na wykonanie jednego lub obu. Ogólniejszy efekt podwójnego zadania może obejmować także brak zmiany albo poprawę określonej miary. Wzorzec liczbowy nie mówi automatycznie, który mechanizm jest odpowiedzialny, czy dana osoba świadomie zmieniła strategię ani czy jest to trwała cecha. Na wartość mogą oddziaływać różnice w poleceniach, znajomość języka, sposób odpowiedzi, powtarzanie próby, zmęczenie oraz warunki otoczenia.
+
+Plummer i Eskes (2015) opisali ramy porównywania obu obszarów wykonania w analizach danych z podwójnym zadaniem. Ich zasadnicze rozróżnienie jest ważne dla kursanta: wynik dotyczący samego ruchu nie pozwala ocenić relacji między wykonaniem zadania ruchowego i poznawczego. Nie korzystamy jednak z tego opracowania jako z instrukcji prowadzenia rzeczywistej rehabilitacji. Metaanaliza dotycząca właściwości pomiarowych wskaźników kosztów podwójnego zadania (2023) pokazuje z kolei, że względne koszty nie muszą cechować się taką samą rzetelnością i trafnością w różnych zastosowaniach. Zatem dokładny rachunek matematyczny nie likwiduje błędu pomiarowego.
+
+##### 🔎 ST i DT: cztery pola tabeli, a nie dwa
+
+ST (single task) oznacza zapis wyniku wtedy, gdy analizowano jedno zadanie. DT (dual task) oznacza zapis tego samego rodzaju wyniku w sytuacji dwóch zadań. Aby porównać obie domeny, potrzebujemy co najmniej czterech danych: pojedynczego wyniku ruchowego, podwójnego wyniku ruchowego, pojedynczego wyniku poznawczego i podwójnego wyniku poznawczego. Każda para powinna zachować wspólną definicję danej wielkości. Nie trzeba, by obie domeny miały te same jednostki; przeciwnie, ich znaczenie jest odmienne i nie wolno sumować bezpośrednio wartości wyrażonych w sekundach i punktach poprawności.
+
+W karcie edukacyjnej oznaczymy domenę ruchową symbolem R, a poznawczą P. R odpowiada umownemu czasowi wykonania opisanego zadania: krótszy czas jest korzystniejszy wyłącznie w abstrakcyjnym modelu, w którym jakość i bezpieczeństwo są z góry jednakowe. P odpowiada liczbie poprawnych odpowiedzi na taką samą liczbę okazji w obu warunkach: wyższy wynik jest korzystniejszy według przyjętej definicji. W rzeczywistej dokumentacji sam krótszy czas nie wystarcza do oceny jakości ani bezpieczeństwa, a odmienna liczba okazji do odpowiedzi może uniemożliwić bezpośrednie porównanie liczby poprawnych odpowiedzi.
+
+| Domena | ST | DT | Kierunek gorszego wyniku w modelu |
+|---|---|---|---|
+| R, czas umowny | R-ST | R-DT | Wzrost czasu |
+| P, poprawne odpowiedzi przy jednakowym mianowniku | P-ST | P-DT | Spadek liczby poprawnych odpowiedzi |
+
+##### 🧮 Konwencja znaku i mianownika
+
+Wybieramy dla ćwiczenia konwencję dodatniego kosztu: liczba dodatnia oznacza gorszy wynik w DT, zero brak różnicy, a liczba ujemna lepszy wynik w DT według danej miary. W publikacjach można spotkać również zapis efektu, w którym ujemny znak wskazuje pogorszenie. Nie ma sprzeczności, dopóki autor wyjaśnia konwencję. Porównanie dwóch procentów bez rozpoznania przyjętego znaku może jednak prowadzić do przeciwstawnego wniosku.
+
+Dla czasu: koszt R = 100 × (R-DT − R-ST)/R-ST.
+
+Dla poprawności: koszt P = 100 × (P-ST − P-DT)/P-ST.
+
+Oba mianowniki odnoszą się do odpowiedniej wartości z warunku pojedynczego. Nie stosujemy wspólnego mianownika dla R i P; wartości mają inne jednostki i znaczenia. Jeżeli wartość ST jest zerowa, koszt względny jest niezdefiniowany w tej konwencji. Nie zamieniamy go na zero ani nieskończoność w tabeli dla kursanta. Można wtedy opisać różnicę bezwzględną, jeżeli oba pomiary są dostępne, podając pełen kontekst. Jeżeli ST lub DT brakuje, nie znamy także różnicy bezwzględnej i należy to jawnie zaznaczyć.
+
+Zauważmy też, że dwie miary poznawcze mogą mieć przeciwne preferowane kierunki: liczba poprawnych odpowiedzi wzrasta przy poprawie, podczas gdy liczba błędów maleje. To, że obie dotyczą odpowiedzi, nie uprawnia do automatycznego stosowania identycznego wzoru. Najpierw nazywamy wielkość, potem ustalamy jej kierunek, dopiero na końcu obliczamy koszt.
+
+##### ✏️ Przykład rozwiązany: trzy karty o podobnym czasie
+
+Wszystkie liczby poniżej są umownymi wynikami fikcyjnego papierowego modelu. W P dostępnych jest zawsze 12 żetonów odpowiedzi, a sposób punktowania jest ten sam.
+
+| Karta | R-ST | R-DT | P-ST | P-DT |
+|---|---:|---:|---:|---:|
+| A | 10 | 12 | 10 | 8 |
+| B | 10 | 12 | 10 | 10 |
+| C | 10 | 12 | 10 | 12 |
+
+Koszt ruchowy każdej karty wynosi 100 × (12 − 10)/10 = 20%. W A koszt poznawczy wynosi 100 × (10 − 8)/10 = 20%, w B 0%, w C −20%. Liczby ruchowe są identyczne, lecz wzorce wykonania całego zestawu różne. Karta A wskazuje pogorszenie w obydwu wymiarach, karta B pogorszenie jedynie w R zgodnie z zapisem, a karta C pogorszenie w R przy korzystniejszej wartości P. Nie nazywamy C dowodem celowej strategii, bo nie znamy intencji hipotetycznego wykonawcy. Obliczony rezultat pokazuje jedynie relatywne zmiany w dwóch domenach.
+
+W drugim fikcyjnym zestawie, dotyczącym dwóch dat, R-ST ma w obu wartość 10, P-ST ma w obu wartość 10. W pierwszej dacie R-DT wynosi 14 i P-DT 9. W drugiej dacie R-DT wynosi 12 i P-DT 7. Koszt R zmienia się z 40% do 20%, natomiast koszt P z 10% do 30%. Nie wolno więc podsumować wyniku słowem „poprawa” tylko dlatego, że zmniejszył się koszt ruchowy. Nastąpiła równocześnie zmiana w przeciwnym kierunku w mierze poznawczej. Bez wiadomości o porównywalności warunków oraz istotności pomiarowej nie wyciągamy nawet wniosku o przyczynie tej zmiany.
+
+Przykładowy komentarz: „Pomiędzy fikcyjnymi datami koszt umownego czasu zmniejszył się o 20 punktów procentowych, a koszt poprawności wzrósł o 20 punktów procentowych. Wzorzec wykonania stał się inny, ale z danych nie wynika poprawa obu domen”. Zauważmy słowa „punkty procentowe”, nie „procent”: zmiana z 40% do 20% to spadek o 20 punktów procentowych, czyli względne zmniejszenie o połowę wartości początkowej. Oba opisy są poprawne pod warunkiem właściwego nazwania mianownika.
+
+##### 🗺️ Diagram analizy danych
+
+```mermaid
+flowchart TD
+ A["Karty ST i DT dla obu domen"] --> B{"Wspólne definicje i kompletne dane?"}
+ B -->|Nie| C["Zapisz ograniczenie bez obliczenia brakującego kosztu"]
+ B -->|Tak| D["Określ kierunek gorszego wyniku i mianownik ST"]
+ D --> E["Oblicz dwa koszty osobno"]
+ E --> F["Porównaj parę wyników, nie tylko czas"]
+ F --> G["Opisz zmianę oraz niepewność bez diagnozy"]
+```
+
+Alternatywa tekstowa: najpierw ustalamy, czy dostępne są karty ST i DT dla obu domen. Jeżeli nie są kompletne lub definicje są odmienne, zaznaczamy ograniczenie. Jeżeli dane są porównywalne, ustalamy kierunek gorszego wyniku i mianownik ST osobno dla obu wielkości. Wyznaczamy dwa koszty, porównujemy ich parę i zapisujemy wniosek ograniczony do danych. Diagram nie stanowi algorytmu klinicznego i nie wymaga rozpoznawania kolorów.
+
+##### 📝 Ćwiczenia samodzielne na fikcyjnych rekordach
+
+1. **Oblicz dwa koszty.** Karta D zawiera R-ST = 15, R-DT = 18, P-ST = 8, P-DT = 6 przy dziesięciu okazjach w obu warunkach. Podaj oba koszty i opisz, czy któraś miara pozostaje niezmieniona.
+2. **Odmienny kierunek.** W karcie E zamiast poprawnych odpowiedzi zapisano liczbę błędów: ST = 2, DT = 3. W obu warunkach było dziesięć okazji, odpowiedzi są wyłącznie poprawne lub błędne. Wyznacz koszt liczby błędów według zasady, że wzrost jest niekorzystny. Następnie oblicz koszt poprawności z tych samych danych. Dlaczego procenty różnią się, chociaż opisują ten sam zestaw żetonów?
+3. **Zero i brak.** W karcie F liczba błędów ST wynosi zero, DT wynosi 2, natomiast P-ST nie zostało zapisane. Kolega twierdzi, że koszt błędów jest równy 100%, a brak P-ST wolno uznać za zero. Wyjaśnij oba błędy.
+4. **Różne możliwości odpowiedzi.** W G zapis poprawności ST ma postać 8 z 10, a DT 8 z 12. Czy liczba poprawnych odpowiedzi daje wystarczający opis? Oblicz odsetek poprawności dla obu warunków. Wskaż, dlaczego mimo przeliczenia porównywalność nadal zależy od zakresu i trudności zadania.
+5. **Raportuj kompromis.** W H na obu wizytach R-ST = 20 i P-ST = 10. R-DT zmienia się z 26 do 22, P-DT z 9 do 8. Oblicz zmiany kosztów i napisz dwuzdaniowy raport bez stwierdzania poprawy całej sprawności.
+
+##### ✅ Klucz odpowiedzi i rubryka
+
+1. R: 20%, P: 25%. W obu obszarach umowna miara jest gorsza w DT; nie ma podstawy do diagnozy ani oceny bezpieczeństwa.
+2. Koszt błędów wynosi 50%; poprawnych odpowiedzi jest 8 w ST i 7 w DT, a więc koszt poprawności wynosi 12,5%. Pierwszy mianownik wynosi 2 błędy, drugi 8 poprawnych odpowiedzi. Dwie wartości procentowe nie są sprzeczne, lecz odnoszą się do innych wielkości. Nie należy ich dodawać.
+3. Koszt względny przy zerowej wartości ST jest niezdefiniowany, natomiast bezwzględna różnica wynosi dwa błędy. Brak P-ST pozostaje brakiem; nie uzupełniamy go zerem, nawet jeśli znamy inną miarę, o ile nie ma udokumentowanego pełnego mianownika i definicji.
+4. ST = 80%, DT = około 66,7%. Różnica wynosi około −13,3 punktu procentowego mimo identycznej liczby poprawnych odpowiedzi. Odsetek nie uwzględnia sam z siebie różnic w trudnościach, czasie i rodzaju okazji do odpowiedzi.
+5. R: koszt zmienia się z 30% do 10%, P: z 10% do 20%. Raport: „W H zmalał koszt czasu o 20 punktów procentowych, lecz wzrósł koszt poprawności o 10 punktów procentowych. Nie można zatem opisać zmiany jako poprawy obu domen, a jej mechanizm pozostaje nieustalony”.
+
+**Ocena dydaktyczna 10 punktów:** po dwa punkty za ćwiczenie. Jeden punkt za poprawne obliczenie lub rozpoznanie braku, drugi za uzasadnienie i zachowanie odpowiedniej konwencji. Prowadzący nie zalicza bez korekty wypowiedzi przypisującej na tej podstawie rozpoznanie, ryzyko upadku lub zalecenie samodzielnego treningu. Dopuszczalne są odpowiedzi ustne, pisemne, odczytane przez technologię wspomagającą. Nie wymaga się żadnego wykonania ruchowego ani ujawniania osobistych trudności poznawczych.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+**Nauka:** Plummer P., Eskes G., 2015, [ramy analizy zmian wykonania podwójnego zadania](https://pubmed.ncbi.nlm.nih.gov/25972801/), Frontiers in Human Neuroscience, język angielski. [Motor-cognitive dual-task performance, 2017/2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5816117/), oryginalne badanie zawierające jawną normalizację kosztu zależnie od kierunku miary. [How Reliable and Valid are Dual-Task Cost Metrics?, 2023](https://pubmed.ncbi.nlm.nih.gov/35940246/), metaanaliza właściwości pomiarowych z udziałem australijskich badaczy; warto przeczytać w kontekście ograniczeń porównań. [Task matters, 2014](https://pubmed.ncbi.nlm.nih.gov/25150667/), badanie pierwotne wpływu rodzaju zadania poznawczego na miary interferencji, język angielski. Żadne z tych źródeł nie upoważnia kursanta do samodzielnego testowania innych osób.
+
+**Materiały społecznościowe:** Parkinson's Europe, Josefa Domingos, 03.06.2021, anglojęzyczny materiał [Dual task training in Parkinson's](https://www.youtube.com/watch?v=DFTiRpqxR-Q). Opis akcentuje potrzebę wiedzy profesjonalistów i uwzględnienia informacji zwrotnej. NUS Medicine (Singapur), Anna Milani i Andrea Maier, 14.11.2024, anglojęzyczny webinar [Physical and Cognitive Motor Training for Optimal Health and Longevity](https://www.youtube.com/watch?v=J1sv9SVZ-SQ). Materiał zawiera wypowiedzi zaproszonego gościa i nie stanowi oficjalnej rekomendacji uczelni; służy analizie słownictwa, nie protokołów. Bettina Wollesen, indeksowany wykład z 2022 r. [Dual-task managing training for older adults](https://www.youtube.com/watch?v=dsFX6CpLM3g), angielski, kontekst badań europejskich nad interferencją. Sprawdzono indeksowane opisy i adresy 25.12.2026; nie odtworzono filmów ani nie skopiowano ich treści. Nie znaleziono w tym przebiegu dostatecznie sprawdzonych filmów w językach polskim, czeskim, słowackim, rosyjskim czy chińskim, dlatego nie wpisujemy niesprawdzonych adresów.
+
+**Podsumowanie:** wynik jednego zadania może wyglądać lepiej kosztem drugiego. Przejrzysta tabela z dwoma niezależnymi miarami i jawnie zdefiniowanym kierunkiem wartości daje więcej informacji niż pojedynczy czas lub nieopisany procent.
+
 ### 8.8. Ograniczenia
 
 - Nie określa przyczyny spowolnienia.
