@@ -5021,7 +5021,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 90.1. Zdolność do zawarcia małżeństwa
 - Plik: `90_01_zdolnosc_do_zawarcia_malzenstwa.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](90_01_zdolnosc_do_zawarcia_malzenstwa.md)
 
 #### 90.2. Zgoda małżeńska
 - Plik: `90_02_zgoda_malzenska.md`
