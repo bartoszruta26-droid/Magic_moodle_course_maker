@@ -4886,7 +4886,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ### Rozdział 88. Gospodarstwo domowe i ekonomia rodziny
-- Plik: `88_00_gospodarstwo_domowe_i_ekonomia_rodziny.md`
+- Plik: [88_00_gospodarstwo_domowe_i_ekonomia_rodziny.md](88_00_gospodarstwo_domowe_i_ekonomia_rodziny.md)
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
 
 #### 88.1. Budżet domowy
 - Plik: `88_01_budzet_domowy.md`
