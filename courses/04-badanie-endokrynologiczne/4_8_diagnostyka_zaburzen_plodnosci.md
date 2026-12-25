@@ -298,6 +298,136 @@ Wytyczne ASRM 2026 podkreślają, że testy rezerwy jajnikowej należy interpret
 
 Stężenie AMH przeciętnie zmniejsza się wraz z wiekiem, ale wartości między osobami w tym samym wieku mogą znacznie się różnić. Wynik niski nie oznacza automatycznie braku możliwości spontanicznej ciąży, a wysoki nie gwarantuje wysokiej płodności. Nie istnieje jeden uniwersalny próg AMH, który samodzielnie rozpoznawałby niepłodność lub wyznaczał szanse na ciążę naturalną.
 
+#### 7.3.1. 🧪 Warsztat laboratoryjny: porównywalność AMH, zmiana metody i granice prognozowania
+
+**Cel operacyjny:** po zakończeniu lekcji uczestnik potrafi sporządzić uzasadnioną notatkę o porównywalności dwóch wyników AMH, zachowując jednostki, metodę i okoliczności badania, oraz rozdzielić pytanie o marker rezerwy jajnikowej od pytania o przyszłą ciążę.
+
+**Czas:** 60–75 minut (25 minut teorii, 20 minut analizy przykładów, 20–30 minut pracy własnej). Potrzebne są wydruki fikcyjnych raportów zamieszczonych niżej, kartka, kalkulator i dostęp do wskazanych źródeł. Lekcja nie obejmuje pobierania krwi, badania ultrasonograficznego, ordynowania leków ani wykonywania testów stymulacyjnych. Wszystkie osoby, wyniki, metody A/B oraz zakresy w zadaniach są wymyślone. Nie są wzorcem rozpoznania ani normami dla rzeczywistych pacjentek. Wątpliwości kliniczne przekazuje się osobie uprawnionej; nie należy samodzielnie zmieniać leczenia, antykoncepcji ani zalecać kolejnych oznaczeń.
+
+**Dlaczego to ważne?** Oznaczenie hormonu antymüllerowskiego (AMH) jest dostępne w wielu laboratoriach. W systemie dokumentacji mogą znaleźć się wyniki wykonane w odstępie kilku miesięcy, na różnych platformach i w odmiennych jednostkach. Wykres automatycznie połączy punkty linią, lecz linia nie gwarantuje porównywalności. Nawet przy dwóch pomiarach wykonanych tą samą metodą nie wolno utożsamiać wielkości zmiany z liczbą utraconych oocytów. Uczestnik nauczy się najpierw sprawdzać, co rzeczywiście zmierzono, następnie analizować, co wolno opisać, i dopiero na końcu oddzielnie rozważać znaczenie kliniczne.
+
+##### 📚 A. Co mierzymy, a czego nie mierzymy?
+
+AMH, należący do rodziny czynników wzrostu TGF-β, w jajnikach powstaje głównie w komórkach ziarnistych preantralnych i małych antralnych pęcherzyków. Oznaczenie stężenia we krwi jest pośrednią informacją o ich puli. Nie polega na zliczeniu wszystkich komórek jajowych ani na ocenie ich jakości. Wynik może odzwierciedlać także różnice w aktywności wydzielniczej komórek i składzie populacji pęcherzyków. Zatem nie istnieje prosty przelicznik: jeden nanogram hormonu oznacza określoną liczbę pęcherzyków lub oocytów.
+
+Przydatność wskaźnika zależy od celu. W przewidywaniu odpowiedzi na stymulację jajników wytyczne ESHRE z aktualizacji 2025 uwzględniają AMH lub liczbę pęcherzyków antralnych (AFC), natomiast nie zalecają używać ich do przewidywania samej ciąży lub urodzenia żywego dziecka [AMH-1]. Odpowiedź jajników oraz wynik rozrodu to różne punkty końcowe: można uzyskać informację o spodziewanym zakresie odpowiedzi, ale nie znać wyników kolejnych etapów. Amerykańskie ASRM w opinii z 2026 r. zwraca uwagę na ograniczoną zdolność AMH do prognozowania spontanicznego poczęcia i na konieczność uwzględniania kontekstu klinicznego [AMH-2]. Nie oznacza to, że wskaźnik nie ma zastosowania, lecz że jego użyteczność ma określone granice.
+
+Zwykle zmienność AMH w cyklu jest mniejsza niż zmienność niektórych innych markerów hormonalnych, ale nie jest zerowa. Również w kolejnych cyklach mogą występować różnice. Wynik zależy od wieku, czynników biologicznych, kontekstu hormonalnego oraz metody pomiaru. ASRM nie rekomenduje rutynowego, seryjnego sprawdzania AMH po to, aby indywidualnie wyznaczać trajektorię rezerwy [AMH-2]. Uczestnik może analizować istniejące raporty, lecz nie powinien zlecać nowych badań tylko na potrzeby uzyskania ładniejszego wykresu.
+
+Warto odnotować, że większa lub mniejsza wartość liczbowa może odpowiadać różnym sytuacjom, a nie jednej przyczynie. W dokumentacji należy wyraźnie odróżniać informację udokumentowaną, przypuszczenie i fakt nieustalony. Nie wolno przypisać automatycznie zmiany AMH antykoncepcji, operacji, starzeniu ani zmianie laboratorium. Można wskazać te czynniki jako kontekst wymagający oceny, a nie potwierdzone wyjaśnienie.
+
+| Pytanie | Jaka informacja jest potrzebna? | Czego sam AMH nie rozstrzyga? |
+|---|---|---|
+| Czy dwa raporty dotyczą tej samej wielkości? | Nazwa analitu, materiał, rodzaj oznaczenia, jednostki | Samo podobieństwo nazwy laboratorium nie dowodzi identyczności metody |
+| Czy oba wyniki są porównywalne? | Metoda, kalibracja, zakres pomiarowy, okoliczności | Nie znamy automatycznie rozmiaru błędu ani zgodności różnych platform |
+| Jakiej odpowiedzi na stymulację można się spodziewać? | AMH lub AFC i kontekst specjalistyczny | Nie jest to liczba oocytów, które na pewno zostaną uzyskane |
+| Czy dojdzie do naturalnego poczęcia? | Ocena wielu czynników rozrodczych | AMH nie daje indywidualnej, wiarygodnej odpowiedzi procentowej |
+| Czy występuje POI albo PCOS? | Właściwe kryteria kliniczne i dodatkowe dane | Pojedynczy AMH nie stanowi rozpoznania |
+
+##### 🔬 B. Jednostki, metoda, granica oznaczalności
+
+Jednostka to sposób przedstawienia wyniku, metoda to sposób uzyskania wartości. Zmiana jednostki nie naprawia różnicy kalibracji, swoistości przeciwciał, interferencji ani innych właściwości oznaczenia. Przykładowo 1 ng/ml = 1 µg/l, ponieważ jeden litr zawiera tysiąc mililitrów, a mikrogram tysiąc nanogramów. Wyniki 2,10 ng/ml i 2,10 µg/l mają tę samą wartość koncentracji masowej. Jeśli oba dotyczą tego samego materiału i tej samej analitycznej wielkości, przeliczenie jest arytmetycznie dokładne. Jednostki molowe, np. pmol/l, wymagają odpowiedniego współczynnika przeliczeniowego dla AMH określonego przez laboratorium; gdy go nie potwierdzono, pozostawiamy oryginalną jednostkę i zgłaszamy brak. Nie można pomylić współczynnika zmiany jednostki ze współczynnikiem porównania dwóch metod.
+
+Laboratoria najczęściej wykorzystują metody immunochemiczne, w których oznaczenie zależy od wiązania analizowanej substancji przez określone przeciwciała i od kalibracji sygnału. Dwie platformy mogą porządkować próbki podobnie, a jednocześnie raportować odmienne wartości liczbowe. Badanie porównawcze czterech oznaczeń AMH, opisane pod PMID 39675655, stwierdziło różnice między metodami nawet przy bardzo dobrej korelacji wyników [AMH-3]. Taka obserwacja jest ważna dla osoby przepisującej wyniki do dokumentacji, ale nie pozwala obliczać uniwersalnej korekty dla każdej pacjentki. Do porównań określonych platform potrzebne są informacje laboratorium, a nie współczynnik wymyślony na podstawie dwóch rachunków.
+
+WHO opublikowała w 2019 r. ocenę kandydata na wspólny materiał odniesienia dla immunoassay AMH [AMH-4]. Pokazuje ona, dlaczego harmonizacja jest przedmiotem pracy metrologicznej. Sama dostępność materiału odniesienia nie daje uczestnikowi podstaw, aby założyć, że każda metoda w dowolnym miejscu jest wymienna. Nie wyprowadza się w tym warsztacie żadnej poprawki z raportu WHO.
+
+Osobną sprawą jest wartość raportowana jako „< 0,10”. W przykładowym raporcie oznacza ona, że wynik podano poniżej granicy ilościowego raportowania danej metody. Nie jest liczbą 0,10 ani zerem. Nie wiadomo, czy dokładna koncentracja wynosiła 0,01, 0,05, czy inną wartość poniżej granicy. Laboratorium może stosować różne określenia dotyczące granic wykrywania i oznaczania ilościowego, dlatego czytamy komentarz metody, zamiast przyjmować, że pojęcia te są równoważne. Zapis ze znakiem nierówności przechowujemy bez modyfikacji i nie wykorzystujemy podstawionej liczby do obliczenia dokładnej zmiany procentowej.
+
+##### 🗂️ C. Procedura pracy: jak uporządkować dokumenty
+
+1. **Ustalenie tożsamości rekordu.** W ćwiczeniu sprawdź kod dydaktyczny osoby, identyfikatory raportów, daty pobrania i daty autoryzacji. Nie myl ponownego wydruku tej samej analizy z drugim oznaczeniem. W rzeczywistej pracy stosuje się lokalne zasady ochrony danych; do zeszytu kursu wpisujemy wyłącznie kody fikcyjne.
+2. **Odczyt wyniku.** Przepisz analit, jednostkę, znak nierówności, wartość i zakres właściwy dla danego raportu. Jeśli raport skorygowano, zachowaj informację o wersji; nie traktuj korekty jako nowego pomiaru.
+3. **Zgodność rodzaju wielkości.** Oceń możliwość samego przeliczenia jednostek. Zostaw oryginalne wartości, a obok wpisz kolumnę pomocniczą. Nie zastępuj nieznanej jednostki domyślną.
+4. **Sprawdzenie metody.** Ustal, czy raport podaje platformę lub metodę. Brak takiej informacji oznacza „nie ustalono”, nie „identyczna”. Jeżeli platformy są różne lub brak potwierdzenia ich porównywalności, nie oznaczaj strzałką biologicznego wzrostu ani spadku.
+5. **Kontekst.** Zapisz datę względem drugiego badania, zgłoszone okoliczności hormonalne, istotne informacje o wywiadzie i celu zlecenia, o ile znajdują się w fikcyjnych kartach. Nie wymyślaj brakujących informacji o lekach, fazie cyklu czy wcześniejszych zabiegach.
+6. **Oddziel działanie matematyczne od wniosku.** Można policzyć różnicę prawidłowo zapisanych liczb, jeśli jednostka jest wspólna. Gdy porównywalność metod jest nieustalona, opisz ją jedynie jako różnicę raportowanych wartości, nie jako ubytek funkcji jajnika.
+7. **Przekazanie wątpliwości.** Sporządź krótką notatkę do uprawnionego zespołu. Zawrzyj pytanie o metodę, powód niepewności i ograniczenie wnioskowania. Nie zalecaj automatycznie odstawiania terapii hormonalnej, badania w innym terminie lub leczenia na podstawie ćwiczenia.
+
+```mermaid
+flowchart TD
+ A["Odczytaj raporty AMH"] --> B{"Ta sama wielkość i jednostka?"}
+ B -->|Nie| C["Ujednolić jednostki, zachować oryginały"]
+ B -->|Tak| D{"Metoda i warunki porównywalne?"}
+ C --> D
+ D -->|Nie lub brak danych| E["Porównanie biologiczne zawieszone; konsultacja laboratoryjna"]
+ D -->|Tak| F["Opisać różnicę wraz z ograniczeniami"]
+ E --> G["Ocena kliniczna w kontekście wieku i wywiadu"]
+ F --> G
+ G --> H["Oddzielić rezerwę, odpowiedź na stymulację i płodność"]
+```
+
+**Tekst alternatywny diagramu:** po odczytaniu raportów sprawdza się, czy dotyczą jednej wielkości w porównywalnych jednostkach; w razie potrzeby przelicza się jednostki i zachowuje oryginalne wartości. Następnie bada się porównywalność metod i okoliczności. Brak danych lub różna metoda wstrzymuje wniosek o zmianie biologicznej, a zgodność pozwala jedynie opisać różnicę z zastrzeżeniami. W obu przypadkach interpretacja wymaga kontekstu, zaś ocena rezerwy, odpowiedź na stymulację i płodność pozostają odrębnymi pytaniami. Diagram nie jest algorytmem zlecania badań ani leczenia.
+
+##### 🧮 D. Przykłady rozwiązane krok po kroku
+
+**Przykład 1: to samo stężenie w różnych jednostkach.** Raport Y01: AMH 2,40 ng/ml, metoda A, 3 marca; Y02: 2,40 µg/l, metoda A, 12 kwietnia. Obie karty fikcyjnie wskazują materiał surowica. Cel: uporządkowanie dokumentacji. Przeliczenie daje 2,40 ng/ml w obu raportach, a różnica wyświetlanych wartości wynosi 0. Uwaga: identyczne wartości po zaokrągleniu nie oznaczają idealnej równości rzeczywistych stężeń. Poprawna notatka brzmi: „Obie raportowane wartości są równe po zmianie jednostki. Nie wnioskujemy o dokładnej niezmienności biologicznej ani o płodności”.
+
+**Przykład 2: różna platforma.** Y03: 2,40 ng/ml, metoda A, 3 marca; Y04: 1,80 ng/ml, metoda B, 12 kwietnia. Arytmetycznie różnica wynosi −0,60 ng/ml; względem pierwszej raportowanej wartości to −25%. Nie ustalono jednak zgodności platform. Wniosek „rezerwa spadła o jedną czwartą” jest nieuprawniony. Nawet gdyby obie metody były identyczne, procentowa zmiana stężenia nie byłaby procentem utraconych oocytów. Prawidłowa notatka: „Raportowana wartość B jest niższa od A o 0,60 ng/ml; odmienne metody ograniczają porównanie. Brak podstaw do określenia zmiany biologicznej”. Zespół laboratoryjny może wyjaśnić znaczenie różnicy, a uprawniony klinicysta ocenić potrzebę dalszych działań.
+
+**Przykład 3: granica ilościowego raportowania.** Y05: 0,12 ng/ml; Y06: < 0,10 ng/ml; metoda A w obu. Zakres w ćwiczeniu jest fikcyjny, komentarz mówi o granicy raportowania ilościowego 0,10 ng/ml. Nie wpisujemy 0,10 do pola przeznaczonego na dokładną wartość. Można odnotować, że kolejny raport podaje stężenie poniżej wskazanej granicy, lecz nie można obliczyć dokładnej procentowej różnicy ani przyjąć braku hormonu. Wykres powinien oznaczyć drugi punkt jako wartość ograniczoną od góry, nie kropkę na osi zero.
+
+**Przykład 4: brak danych o metodzie.** Y07: 1,10 ng/ml, metoda A; Y08: 1,40 ng/ml, metoda niepodana. Oba raporty są z jednego laboratorium. Nazwa instytucji nie dowodzi, czy nie zmieniła ona odczynników, platformy albo podwykonawcy. Poprawna karta zawiera „nie ustalono metody Y08”, różnicę opisową 0,30 ng/ml oraz pytanie o możliwość zestawienia wyników. Nie uzupełniamy brakującego pola kopiując metodę z Y07.
+
+**Przykład 5: ten sam marker, inny cel.** Dwie fikcyjne karty K11 i K12 mają AMH 1,70 ng/ml metodą A. W pierwszej zapisano ocenę przewidywanej odpowiedzi na stymulację w ośrodku rozrodu, w drugiej wyłącznie pytanie o możliwość spontanicznego poczęcia. Liczby są identyczne. Użyteczność informacji nie jest identyczna, bo różne są cele. Nie wolno przewidywać jednakowego prawdopodobieństwa ciąży. W pierwszej sytuacji marker może wspierać ocenę odpowiedzi jajników przez specjalistę, w drugiej potrzebna jest rozmowa o ograniczeniach wskaźnika oraz pozostałych istotnych czynnikach bez jednoznacznego rokowania [AMH-1, AMH-2].
+
+##### 📝 E. Samodzielna praktyka: trzy role i karta zadania
+
+W parach jedna osoba pełni rolę osoby porządkującej raporty, druga oceniającej zgodność dokumentacyjną. Trzecia, jeśli obecna, wciela się w osobę zadającą pytanie o znaczenie wyniku. Nie używa się prawdziwych danych, nie odbywa się rozmowa kliniczna z rzeczywistym pacjentem. Przez 8 minut uczestnik przepisuje raporty; przez 6 minut kolega sprawdza zgodność. Następnie przez 5 minut przygotowują zrozumiałe wyjaśnienie i przez 5 minut porównują rozwiązania z kluczem.
+
+| Raport | Fikcyjna karta | Data pobrania | Wynik AMH | Metoda | Uwaga |
+|---|---|---|---|---|---|
+| R1 | J01 | 4.02 | 1,60 ng/ml | A | surowica |
+| R2 | J01 | 3.04 | 1,60 µg/l | A | surowica |
+| R3 | J02 | 4.02 | 2,00 ng/ml | A | surowica |
+| R4 | J02 | 3.04 | 1,50 ng/ml | B | surowica |
+| R5 | J03 | 4.02 | 0,11 ng/ml | A | surowica |
+| R6 | J03 | 3.04 | < 0,10 ng/ml | A | surowica, granica raportowania |
+| R7 | J04 | 3.04 | 1,20 ng/ml | brak danych | bez potwierdzenia platformy |
+
+**Zadania:**
+
+1. Zapisz R1/R2 w jednej jednostce, nie zmieniając oryginalnych wartości. Czy identyczność raportów dowodzi dokładnej równości rzeczywistych stężeń?
+2. Oblicz różnicę R4−R3 oraz procentową różnicę raportowanych wartości. Wyjaśnij dlaczego nie wolno przypisać jej wprost zmianie rezerwy.
+3. Co można odnotować przy R5/R6, a czego nie obliczać? Czy można wykres R6 zacząć od zera?
+4. Czy R7 należy połączyć z R3 w jedną serię, gdy jednostki są takie same? Podaj dwa niezależne powody odmowy.
+5. Fikcyjna osoba mówi: „Mój wynik jest niższy, więc pozostało mi dokładnie 25% mniej komórek jajowych”. Napisz zrozumiałą odpowiedź w 2–3 zdaniach, nie wyznaczając prognozy i nie doradzając leczenia.
+6. Napisz trzyzdaniową notatkę do osoby uprawnionej w sprawie R3/R4: fakt, ograniczenie, pytanie do laboratorium. Zachowaj neutralność i nie proponuj samodzielnego powtarzania badań.
+
+##### ✅ F. Klucz odpowiedzi i ocena
+
+1. R1=R2=1,60 ng/ml po przeliczeniu jednostek. Obie wartości należy zachować; wynik nie dowodzi identyczności rzeczywistych stężeń z uwagi na niepewność pomiaru i zaokrąglenie.
+2. R4−R3 = −0,50 ng/ml, czyli −25% względem R3. To różnica danych w raportach. Nie ustalono, czy metoda B jest zgodna z A; ponadto AMH nie jest bezpośrednim licznikiem oocytów.
+3. R6 to wartość raportowana poniżej granicy 0,10 ng/ml. Nie podstawia się 0 ani 0,10 do rachunku i nie oblicza dokładnego procentu. Na wykresie można zaznaczyć ograniczony wynik opisowo, bez przypisywania mu współrzędnej odpowiadającej dokładnej wartości.
+4. J04 i J02 to odmienne fikcyjne osoby; nie wolno łączyć ich jako serii tej samej osoby. Dodatkowo brak informacji o metodzie R7. Jednostka nie rozwiązuje żadnego z obu problemów.
+5. Przykład: „Stężenie AMH opisuje pośrednio pewne cechy puli pęcherzyków, ale nie pozwala policzyć pozostałych komórek jajowych. Zmiana wyniku nie oznacza takiego samego procentowego ubytku; interpretacja zależy także od metody i kontekstu”.
+6. Przykład: „W karcie J02 odnotowano AMH 2,00 ng/ml metodą A i 1,50 ng/ml metodą B. Nie potwierdzono, że metody są wymienne; różnica nie jest dowodem zmiany rezerwy. Proszę o wyjaśnienie, czy można zestawić oba wyniki w jednej serii”.
+
+**Rubryka (12 punktów):** 2 pkt poprawne przeliczenie i ograniczenie równości; 2 pkt rachunek R4/R3 oraz rozróżnienie metody od biologii; 2 pkt zachowanie nierówności i odmowa obliczenia dokładnej zmiany; 2 pkt rozpoznanie obu przeszkód dla R7; 2 pkt neutralne rozróżnienie AMH i oocytów; 2 pkt pełna rzeczowa notatka. Uznaje się odpowiedź równoważną znaczeniowo. Błąd krytyczny to przypisywanie rozpoznania, dokładnej indywidualnej prognozy lub zachęcanie do samodzielnej zmiany terapii — niezależnie od punktów wymaga omówienia i ponownej próby. Próg 10/12 jest wyłącznie propozycją zaliczenia ćwiczenia kursowego, nie uprawnieniem zawodowym.
+
+##### 🌍 G. Źródła i materiały międzynarodowe
+
+- **[AMH-1] ESHRE**, aktualizacja wytycznych stymulacji jajników IVF/ICSI z 2025 r. [Strona aktualizacji](https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Ovarian-Stimulation-in-IVF-ICSI/Update-information), ang., oficjalny rejestr wersji; [ulotka dla pacjentów](https://www.eshre.eu/-/media/sitecore-files/Guidelines/COS/2025/OS-guideline-update-2025_patient-leaflet.pdf), ang., materiał edukacyjny. Dodatkowo [publikacja grupy wytycznych](https://academic.oup.com/humrep/article/41/4/498/8495097?login=true) — użyty dostępny fragment rekomendacji. Zadanie: znajdź dwa różne punkty końcowe, dla których wartość prognostyczna AMH jest różna.
+- **[AMH-2] ASRM Practice Committee**, [Fertility evaluation of infertile women: committee opinion (2026)](https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/), USA, ang., wytyczne. Zwróć uwagę na ograniczenia prognozy naturalnego poczęcia i rutynowego monitorowania AMH.
+- **[AMH-3] Badanie pierwotne zespołu laboratoryjnego**, [Evaluation of Siemens Atellica AMH assay and comparison with Roche, Beckman and Ansh Labs](https://pubmed.ncbi.nlm.nih.gov/39675655/), 2024, ang., abstrakt badania porównawczego (120 próbek). Sprawdź dlaczego korelacja i zgodność wyników nie są tym samym; nie przenoś parametrów badanych platform do fikcyjnej metody A/B.
+- **[AMH-4] WHO**, [WHO/BS/2019.2363](https://www.who.int/publications/m/item/WHO-BS-2019.2363), 25.10.2019, ang., raport o kandydacie na materiał odniesienia. Pokazuje zagadnienie kalibracji; nie jest instrukcją rozpoznawania przyczyn niepłodności.
+- **[AMH-5] Uniwersytet Karola w Pradze, ÚLBLD**, [Anti-Müllerian hormon — karta laboratorium](https://ulbld.lf1.cuni.cz/seznam-lab-vysetreni?vysetreni=2407), czeski, rewizja 09/2023. Uczestnik wyszukuje pole metody, jednostki i zakresu; lokalne zakresy nie stają się normą innych laboratoriów.
+- **[AMH-6] Dr Eve Feinberg, ASRM Academy**, [Is There a Test for Fertility?](https://www.asrm.org/asrm-academy/asrm-academy-on-the-go/asrmed-talks/is-there-a-test-for-fertility), USA, ang., 4:29, data nagrania niepodana. Otwarty wykład z automatyczną transkrypcją. Zadanie: wskaż, w którym miejscu różni się pytanie o rezerwę od pytania o płodność; terminologię z transkrypcji konfrontuj z wytycznymi.
+- **[AMH-7] Fundacja PoMOC dla Płodności, dr Monika Szymańska**, [AMH — rozmowa](https://www.youtube.com/watch?v=P1o4VfcVWd8), Polska, pol., 04.11.2020, wywiad w serwisie YouTube. Opis materiału wskazuje finansowe wsparcie edukacyjne producenta farmaceutycznego. W ramach krytycznej edukacji medialnej można porównać pytania z opisu wywiadu z aktualnymi zaleceniami ESHRE/ASRM; nie traktować wypowiedzi promocyjnych i starszych propozycji jako dowodów skuteczności.
+
+Dostępność stron i opisy zweryfikowano 25.12.2026 w wyszukiwarce i na stronach źródłowych w zakresie możliwym do odczytu. Nie pobierano filmów ani materiałów z blokadą dostępu; odtwarzanie YouTube, komplet materiału płatnego, tłumaczenia automatyczne oraz licencja na ponowną publikację nie zostały potwierdzone. Linki służą do samodzielnego zapoznania się ze źródłami, a nie do kopiowania nagrań. Nie znaleziono odpowiednio zweryfikowanych otwartych nagrań w innych językach do tej lekcji; nie dodano przypadkowych odnośników. Stan wytycznych i lokalne procedury należy sprawdzić ponownie przed zastosowaniem klinicznym.
+
+##### 🔑 H. Słownik i podsumowanie
+
+- **AMH:** hormon antymüllerowski, pośredni wskaźnik puli rosnących pęcherzyków.
+- **AFC:** liczba pęcherzyków antralnych widocznych w odpowiednim badaniu ultrasonograficznym; nie to samo co liczba wszystkich oocytów.
+- **Kalibracja:** powiązanie sygnału metody z wielkością raportowaną.
+- **Zgodność metod:** stopień, w jakim wyniki metod można zestawić w konkretnym zastosowaniu; wysoka korelacja sama tego nie rozstrzyga.
+- **Granica raportowania ilościowego:** dolna wartość, od której dana metoda podaje ilość zgodnie ze swoimi wymaganiami; znak „<” nie oznacza zera.
+- **Punkt końcowy:** rezultat, do którego odnosi się prognoza lub badanie, np. odpowiedź na stymulację, ciąża albo urodzenie dziecka.
+
+**Zapamiętaj:** prawidłowo przepisana liczba nie jest jeszcze prawidłową interpretacją. Zachowaj oryginalny raport, ustal metodę, określ granicę oznaczania i cel badania. Nie wyliczaj z AMH dokładnej liczby pozostałych komórek jajowych ani szansy na ciążę. Oceniając źródła, sprawdzaj rok, kontekst kliniczny i punkt końcowy, a przy braku danych pozostaw uzasadnioną niepewność.
+
 ### 7.4. Liczba pęcherzyków antralnych
 
 Liczbę pęcherzyków antralnych (AFC) ocenia się w badaniu ultrasonograficznym, najczęściej przezpochwowym, w odpowiednich warunkach. AFC i AMH są komplementarnymi markerami przewidywanej odpowiedzi jajników na stymulację. Wynik zależy od jakości aparatu, doświadczenia badającego, definicji pęcherzyka i fazy cyklu.
