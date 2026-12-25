@@ -4247,7 +4247,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 74.5. Prezbiterat
 - Plik: `74_05_prezbiterat.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](74_05_prezbiterat.md)
 
 #### 74.6. Święcenia biskupie
 - Plik: `74_06_swiecenia_biskupie.md`
