@@ -4314,7 +4314,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 74.9. Hierarchiczna komunia Kościoła katolickiego
 - Plik: `74_09_hierarchiczna_komunia_kosciola_katolickiego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](74_09_hierarchiczna_komunia_kosciola_katolickiego.md)
 
 #### 74.10. Rozróżnienie święceń, urzędu i jurysdykcji
 - Plik: `74_10_rozroznienie_swiecen_urzedu_i_jurysdykcji.md`
