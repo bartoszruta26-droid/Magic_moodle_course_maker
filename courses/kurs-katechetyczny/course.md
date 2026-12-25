@@ -1842,7 +1842,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 32.1. Materia i forma sakramentu
 - Plik: `32_01_materia_i_forma_sakramentu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](32_01_materia_i_forma_sakramentu.md)
 
 #### 32.2. Zwyczajny szafarz chrztu
 - Plik: `32_02_zwyczajny_szafarz_chrztu.md`
