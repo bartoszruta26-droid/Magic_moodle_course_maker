@@ -5908,7 +5908,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 108.9. Pokuta 1422–1498
 - Plik: `108_09_pokuta_1422_1498.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](108_09_pokuta_1422_1498.md)
 
 #### 108.10. Namaszczenie 1499–1532
 - Plik: `108_10_namaszczenie_1499_1532.md`
