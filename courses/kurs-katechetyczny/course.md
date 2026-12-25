@@ -262,7 +262,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 4.11. Chrystus jako Nauczyciel, Kapłan i Król
 - Plik: `04_11_chrystus_jako_nauczyciel_kaplan_i_krol.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](04_11_chrystus_jako_nauczyciel_kaplan_i_krol.md)
 
 #### 4.12. Chrystus jako wzór życia rodzinnego, wspólnotowego i społecznego
 - Plik: `04_12_chrystus_jako_wzor_zycia_rodzinnego_wspolnotowego_i_spolecznego.md`
