@@ -1,0 +1,71 @@
+::NAT24_1_Q01::Jaki jest mianownik udziału w grupie docelowej? {
+=N#N określa całą grupę docelową.
+~I#I dotyczy dostępu.
+~D#D obejmuje potwierdzone decyzje.
+}
+
+::NAT24_1_Q02::W M udział wśród osób z dostępem wynosi {
+=60 procent#30 podzielone przez 50.
+~30 procent#30 procent dotyczy N.
+~80 procent#80 procent dotyczy D podzielonego przez I.
+}
+
+::NAT24_1_Q03::Udział w grupie docelowej W wynosi {
+=40 procent#60 podzielone przez 150.
+~50 procent#50 procent dotyczy I.
+~80 procent#80 procent to pokrycie informacją.
+}
+
+::NAT24_1_Q04::Ile osób w M nie ma potwierdzonego dostępu? {
+=50#N minus I wynosi 50.
+~10#10 to brak decyzji wśród dostępów.
+~40#40 to decyzje.
+}
+
+::NAT24_1_Q05::Ile osób w W ma dostęp bez potwierdzonej decyzji? {
+=30#120 minus 90.
+~90#90 to wszystkie potwierdzone decyzje.
+~60#60 to uczestnicy.
+}
+
+::NAT24_1_Q06::Łączny udział wśród osób z dostępem wynosi około {
+=52,9 procent#90 podzielone przez 170.
+~55 procent#To prosta średnia odsetków.
+~36 procent#36 procent dotyczy całej grupy.
+}
+
+::NAT24_1_Q07::Czy 90 wysłanych wiadomości w M oznacza 90 potwierdzonych dostępów? {
+=Nie, dostęp potwierdzono dla 50#Wysłanie nie potwierdza możliwości zapoznania się.
+~Tak, wiadomość zawsze jest dostępna#Kanał może być niedostępny.
+~Tak, jeśli osoba jest w N#Przynależność do grupy nie potwierdza dostępu.
+}
+
+::NAT24_1_Q08::Co oznacza brak potwierdzonej decyzji? {
+=Decyzja nieustalona#Nie przypisujemy intencji bez danych.
+~Świadoma odmowa#Odmowa wymaga odrębnego potwierdzenia.
+~Potwierdzony udział#Brak decyzji nie jest udziałem.
+}
+
+::NAT24_1_Q09::Które działanie wspiera dostępność bez przymusu? {
+=Czytelna informacja w kilku formatach i możliwość odmowy#Dostępność służy świadomej decyzji.
+~Uzależnienie pomocy od udziału#Nie respektuje dobrowolności.
+~Przymusowa ankieta o chorobach#Nie jest potrzebna do papierowego zadania.
+}
+
+::NAT24_1_Q10::Czy frekwencja dowodzi zmiany zachorowalności? {
+=Nie, to wskaźnik procesu#Nie mierzono efektów zdrowotnych.
+~Tak, gdy przekracza połowę#Nie ma takiej reguły.
+~Tak, gdy wysłano dużo wiadomości#Liczba wiadomości nie mierzy choroby.
+}
+
+::NAT24_1_Q11::Kto rozstrzyga indywidualną kwalifikację do konkretnego badania? {
+=Właściwy uprawniony personel#Kwalifikacja wymaga odpowiedniej kompetencji.
+~Autor karty kursowej#Karta kursowa nie daje uprawnień.
+~Organizator na podstawie frekwencji#Frekwencja nie określa ryzyka.
+}
+
+::NAT24_1_Q12::Co zapisać dla wskaźnika U/I, gdy I wynosi zero? {
+=Wskaźnik nieobliczalny#Dzielenie przez zero nie jest możliwe.
+~Zero procent#Brak mianownika nie jest odsetkiem zero.
+~Sto procent#Nie ma podstaw do maksymalnego wyniku.
+}
