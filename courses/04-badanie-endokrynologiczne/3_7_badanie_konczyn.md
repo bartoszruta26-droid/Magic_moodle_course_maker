@@ -393,6 +393,152 @@ Nagły ból, bladość, brak tętna, parestezje, porażenie i ochłodzenie końc
 
 W przypadku podejrzenia choroby tętnic obwodowych dalsza ocena może obejmować wskaźnik kostka–ramię (ABI), ciśnienie paluchowe, badanie dopplerowskie i inne badania naczyniowe. U osób z cukrzycą i zwapnieniem ściany tętnic ABI może być fałszywie wysoki lub trudny do interpretacji; w takich sytuacjach pomocne mogą być ciśnienia paluchowe i badania fali przepływu. Badania te zleca i interpretuje osoba uprawniona.
 
+
+#### 11.4a. 🩺 Warsztat interpretacji wskaźników kostka–ramię (ABI) i paluch–ramię (TBI): konwencja, mianownik oraz ograniczenia w cukrzycy
+
+##### 🎯 Cele i organizacja
+
+Podrozdział rozwija część 11.4, która jedynie wprowadza badania uzupełniające krążenia obwodowego. Celem jest nauczenie uczestnika świadomego odczytu gotowego raportu, rozróżnienia dwóch konwencji obliczania ABI, rozumienia nieściśliwości tętnic i właściwego dokumentowania ograniczeń badań w cukrzycy. Wszystkie osoby, wartości i raporty w zadaniach są fikcyjne. Zajęcia trwają około 85 minut. Wystarczą kartka, kalkulator i przygotowane przez nauczyciela karty. Nie przeprowadzamy rzeczywistych pomiarów ciśnienia, nie uciskamy kończyn, nie używamy mankietów, nie prowokujemy objawów wysiłkiem i nie wykonujemy USG ani innych procedur. Nie ustalamy rozpoznania, stopnia niedokrwienia, kwalifikacji do leczenia ani przewidywanego gojenia rany u konkretnej osoby.
+
+Po ukończeniu warsztatu uczestnik:
+
+- objaśnia podstawową funkcję tętnic, znaczenie przepływu i różnicę między ciśnieniem a perfuzją;
+- odczytuje nazwę badanej tętnicy, stronę i jednostki w gotowym raporcie;
+- rozpoznaje, że użycie większej lub mniejszej z dwóch wartości przy kostce może prowadzić do różnych wyników ABI;
+- oblicza arytmetyczny ABI i TBI w dokładnie określonych, fikcyjnych danych;
+- wyjaśnia, dlaczego na podstawie pojedynczej wysokiej wartości ABI nie wolno przyjąć prawidłowej perfuzji;
+- oddziela brak danych od wartości zerowej, raport pomiarowy od obserwacji i obserwację od specjalistycznego wniosku;
+- przygotowuje modelowy przekaz, który zachowuje oznaczenia, warunki i ograniczenia, bez opóźniania fachowej pomocy.
+
+##### 🧠 Podstawy: ciśnienie, perfuzja i mikrokrążenie
+
+Tętnice prowadzą krew od serca do tkanek. W kończynie dolnej większe naczynia rozgałęziają się na mniejsze, a perfuzja tkankowa zachodzi dzięki rozbudowanej sieci naczyń. Ciśnienie tętnicze jest jedną z wielkości fizycznych związanych z funkcjonowaniem tego układu, ale nie jest tym samym co objętość krwi przepływająca w jednostce czasu. Również prawidłowa lub podwyższona wartość ciśnienia w wybranym punkcie nie gwarantuje prawidłowego zaopatrzenia wszystkich struktur stopy. Dostarczanie tlenu tkankom zależy nie tylko od samego ciśnienia, lecz także od przepływu krwi, jego rozkładu oraz właściwości krwi i tkanek.
+
+Choroba tętnic obwodowych (PAD, w kontekście kończyn dolnych również określana jako LEAD) może wpływać na przepływ krwi w kończynach. W cukrzycy ocena stóp jest szczególnie istotna ze względu na możliwość współwystępowania zmian naczyniowych, zaburzeń czucia oraz problemów skóry i tkanek miękkich. Brak nasilonego bólu nie świadczy automatycznie o braku uszkodzenia lub niedokrwienia, ponieważ zaburzenia odczuwania mogą ograniczać zgłaszane objawy. Z drugiej strony ból stopy może mieć także inne przyczyny. Nie wolno przypisywać wszystkich dolegliwości osobie z cukrzycą jedynie na podstawie rozpoznania choroby metabolicznej.
+
+Wytyczne American Diabetes Association (ADA) na 2026 rok [W1] przedstawiają ocenę stóp jako proces obejmujący między innymi stan skóry, deformacje, czucie oraz aspekty krążenia. Każdy z tych elementów odpowiada na odrębne pytanie. Zachowanie czucia ochronnego nie dowodzi automatycznie właściwej perfuzji, a zapis tętna nie zastąpi oceny czułości zakończeń nerwowych ani obserwacji skóry. W edukacyjnej karcie zapisujemy więc osobno źródła i zakres każdej informacji.
+
+Istnieje istotna różnica między badaniem fizykalnym i uzupełniającą oceną naczyniową. Pierwsze może dostarczyć obserwacji związanych z wyglądem, temperaturą czy stwierdzanym tętnem. Wyniki raportowane przez laboratorium naczyniowe dostarczają innych danych liczbowych i opisowych. Przekazywane dalej informacje powinny zawierać obie warstwy, nie pozwalając, aby jedno pole automatycznie nadpisało drugie. Poniższe ćwiczenie koncentruje się wyłącznie na gotowej dokumentacji, nie na wykonywaniu jakiegokolwiek badania.
+
+##### 📏 Pojęcie ABI i TBI
+
+Wskaźnik kostka–ramię (ankle-brachial index, ABI) jest ilorazem odpowiednio określonej wartości skurczowego ciśnienia w rejonie kostki i odpowiedniego odniesienia ramiennego. Jednostki ciśnienia są w liczniku i mianowniku takie same, dlatego sam wskaźnik jest bezwymiarowy. Podobnie TBI (toe-brachial index) wykorzystuje ciśnienie odnoszące się do palca stopy, w typowym raporcie palucha, oraz odniesienie ramienne.
+
+Warto zauważyć różnicę między samym ciśnieniem paluchowym a TBI. Pierwsza wielkość ma jednostkę ciśnienia, druga nie ma jednostki. Jeżeli w raporcie występuje liczba 72 mmHg jako ciśnienie paluchowe i 0,60 jako TBI, nie są to dwie konkurencyjne wartości tej samej wielkości; jedna może zostać użyta do obliczenia drugiej w określonym kontekście. Ciśnienia paluchowe nie należy zastępować procentem, a TBI nie jest procentowym pomiarem objętości przepływającej krwi.
+
+W raporcie liczbowym istotne jest wskazanie miejsca i strony. Ciśnienie skurczowe tętnicy grzbietowej stopy (dorsalis pedis, DP) oraz tętnicy piszczelowej tylnej (posterior tibial, PT) to odrębne wyniki. Nie można złączyć ich z dwiema wartościami przeciwnej stopy, aby uzyskać „najlepszy wskaźnik”. Wybrana metoda obliczenia mówi, jak dobrać wartości; nie mówi, że inne otrzymane wyniki można pominąć bez zapisania. W typowej konwencji opisanej w wytycznej amerykańskich towarzystw kardiologicznych i naczyniowych ACC/AHA (2024) [W2] odniesieniem ramiennym jest większe skurczowe ciśnienie z obu ramion. W danej sytuacji szczegółowe zasady prawidłowego pomiaru, wybór danych i interpretacja należą do profesjonalnego zespołu.
+
+Dwa ilorazy o tej samej wartości mogą pochodzić z różnych wartości bezwzględnych. Przykładowo 84/120 = 0,70 i 105/150 również = 0,70. Nie oznacza to identycznego ciśnienia w palcu ani na ramieniu. Te liczby nie są rzeczywistymi zapisami medycznymi, są ćwiczeniem ilorazu. Tym samym w dokumentacji przydatne bywa zachowanie liczby i mianownika, a nie tylko gotowego wskaźnika. W przeciwnym razie trudno ocenić, co dokładnie zmieniło się między dwoma terminami.
+
+##### 🔍 Istotny szczegół: dwie różne konwencje obliczania ABI
+
+W wielotowarzystwowej wytycznej ACC/AHA z 2024 roku [W2] opisano obliczanie ABI przy użyciu większej wartości skurczowego ciśnienia z dwóch tętnic danego poziomu przy kostce, odniesionej do większego skurczowego ciśnienia ramiennego.
+
+W praktycznych wytycznych International Working Group on the Diabetic Foot (IWGDF) z 2023 roku [W3] dla celu oceny PAD u osób z cukrzycą opisano użycie niższej z dwóch wartości na stopie, z odpowiednim odniesieniem ramiennym. Autorzy wskazują na znaczenie tego rozróżnienia przy zmianach w tętnicach poniżej kolana, które mogą nie dotyczyć jednakowo obu naczyń. Równocześnie odnoszą się do tradycyjnej konwencji wyboru większej wartości.
+
+Nie jest to zezwolenie na dowolny wybór tego licznika, który daje pożądaną wartość. Raport powinien zawierać zastosowaną konwencję. Jeżeli ktoś otrzyma pomiar obliczony metodą „większa wartość” i później wynik opisany jako „mniejsza wartość”, różnica pomiędzy nimi może wynikać z metody arytmetycznej, a nie ze zmiany w organizmie. To szczególnie ważne, gdy ktoś przenosi wartości do podsumowania elektronicznego lub wykorzystuje przykładowe progi z publikacji. Nie wolno stosować progu z jednej konwencji do wartości uzyskanej bez potwierdzenia innej konwencji.
+
+W kursie oba warianty obliczamy wyłącznie na fikcyjnych tabelach. Uczymy się ich rozpoznawania, a nie wyboru metody dla pacjenta. Poniższe symbole pomagają w sprawdzaniu arytmetyki:
+
+- R = większe z dwóch dostępnych ciśnień ramiennych (w założonym przez nauczyciela kompletnym i spójnym raporcie);
+- A = większe z dwóch dostępnych fikcyjnych ciśnień DP i PT danej stopy;
+- B = mniejsze z tych samych dwóch wartości;
+- ABI według wariantu A = A/R, ABI według wariantu B = B/R;
+- TBI w przyjętym modelu = ciśnienie palucha danej stopy / R.
+
+Mianownik musi być dodatni, a jednostki porównywalne. Jeżeli w fikcyjnej karcie którejś wartości nie ma, nie zastępujemy jej zerem ani nie wybieramy w sekrecie wartości z innego terminu. Zapisujemy niepełność danych i nie dokonujemy obliczenia zgodnie z konwencją, której założeń nie można wykazać.
+
+##### 🧮 Przykład rozwiązany krok po kroku
+
+Nauczyciel przekazuje kartę E37-A. Raport fikcyjny, wszystkie wartości w mmHg, jedna sesja. Ich wiarygodność została przyjęta wyłącznie na potrzeby obliczeń modelowych; nie stanowimy o prawidłowości rzeczywistej metody pomiarowej.
+
+| Miejsce | Strona prawa | Strona lewa |
+|---|---:|---:|
+| Ramię | 112 | 120 |
+| Tętnica grzbietowa stopy DP | 114 | 108 |
+| Tętnica piszczelowa tylna PT | 84 | 96 |
+| Paluch | 72 | 84 |
+
+Krok 1. Odniesienie: max(112, 120) = 120 mmHg. W modelu właśnie tę liczbę wykorzystuje się dla obu stron.
+
+Krok 2. Strona prawa: większa wartość przy kostce to 114, mniejsza 84. W konwencji A wskaźnik wynosi 114/120 = 0,95. W konwencji B wynosi 84/120 = 0,70. Różnica pomiędzy wartościami to 0,25. Nie wynika z upływu czasu ani z nowego pomiaru w tym zadaniu. Oba obliczenia wykorzystują tę samą tabelę, różniąc się wyborem licznika.
+
+Krok 3. Strona lewa: wariant A to 108/120 = 0,90, wariant B to 96/120 = 0,80. Różnica 0,10. Nie zamieniamy stron i nie wybieramy danych z przeciwnej stopy.
+
+Krok 4. TBI: prawa strona 72/120 = 0,60, lewa strona 84/120 = 0,70. Nie zastępujemy tych wartości obliczonym ABI. Również z TBI nie wyliczamy stopnia zwężenia konkretnej tętnicy ani procentowego ukrwienia stopy. Wyniki w tym zadaniu nie są rozpoznaniem, mają pokazać konsekwencje wyboru licznika.
+
+Krok 5. Wzorcowy zapis: „E37-A, strona prawa: ABI metodą większej wartości 0,95, metodą mniejszej wartości 0,70; strona lewa odpowiednio 0,90 i 0,80; TBI 0,60 i 0,70. Wszystkie liczby z tej samej fikcyjnej sesji, różnica konwencji arytmetyczna. Oceny klinicznej nie przeprowadzono”.
+
+Nie przedstawiamy tych wartości jako dwóch wizyt z postępującym pogorszeniem. Nie uśredniamy metod (np. 0,825 dla prawej stopy), ponieważ średnia nie odpowiada żadnej ze wskazanych konwencji. Nie dobieramy konwencji ze względu na wynik i nie przenosimy fikcyjnych wartości do dokumentacji innej osoby.
+
+##### 🧱 Dlaczego nieściśliwe tętnice ograniczają interpretację?
+
+Pojęcie ściśliwości odnosi się do mechanicznych właściwości naczynia w warunkach danej metody pomiarowej. Zwiększona sztywność ściany tętnicy może utrudniać określenie ciśnienia metodą zależną od możliwości jej uciśnięcia. Wytyczna ACC/AHA [W2] zwraca uwagę, że w cukrzycy oraz przewlekłej chorobie nerek częściej występują tętnice o ograniczonej ściśliwości. W tej sytuacji wynik może być sztucznie zawyżony pomimo obecności istotnych zmian naczyniowych. W konwencji tej wytycznej wartości ABI powyżej 1,40 są opisywane jako nieściśliwość, a nie jako wyjątkowo dobra perfuzja. Sam odczyt takiej liczby nie pozwala uczestnikowi ustalić jej przyczyny u osoby.
+
+Zjawisko ilustruje bezpieczny model kartonowy. Narysuj dwie odrębne linie symbolizujące naczynia oraz dwa prostokąty symbolizujące odczyty. Na jednym prostokącie napisz „odczyt zgodny z założeniem modelu”, na drugim „odczyt zawyżony przez ograniczenie metody”. Nauczyciel umieszcza na obu kartach tę samą liczbę. Czy identyczna liczba rozstrzyga, że warunki pomiaru były takie same? Nie. Druga karta ma dodatkową informację, której nie wolno usunąć. W symulacji niczego fizycznie nie ściskamy, nie używamy płynów, mankietów, ucisków ani prób na uczestnikach. Karty przedstawiają tylko relację pomiędzy odczytem i informacją o jego ograniczeniu.
+
+W praktyce specjalistycznej w określonych sytuacjach można spotkać udokumentowaną ocenę ciśnienia paluchowego, TBI, charakterystyki fali dopplerowskiej lub innych danych dotyczących perfuzji. Tętnice w różnych obszarach mają odmienne właściwości, dlatego metoda wykorzystująca inne miejsce może wnieść użyteczną informację. Nie oznacza to, że każdy pomiar paluchowy jest wolny od ograniczeń. Sam TBI nie zastępuje oceny klinicznej ani nie wyklucza wszystkich problemów naczyniowych. Wspólna wytyczna IWGDF/ESVS/SVS [W4] wskazuje, że nie istnieje pojedynczy wynik, powyżej którego można bezwarunkowo wykluczyć PAD u osoby z cukrzycą. W ocenie uwzględnia się różne źródła informacji. 
+
+Warto także zachować opis fali odrębnie od wartości ciśnienia. Raport może zawierać słowny opis np. jedno-, dwu- lub trójfazowości fali. Na tej podstawie uczestnik nie przypisuje samodzielnie rodzaju zmiany anatomicznej i nie próbuje wykonywać badania. Zachowuje terminologię raportu, stronę, wskazane naczynie i informację o przydatności technicznej, gdy została podana. Niezarejestrowana fala nie oznacza automatycznie braku przepływu, jeżeli przyczyna niedostępności nie została określona.
+
+```mermaid
+flowchart TD
+ A["Fikcyjny raport badania kończyn"] --> B["Sprawdź stronę, punkty i jednostki"]
+ B --> C["Ustal konwencję obliczenia wskaźnika"]
+ C --> D{"Czy wszystkie wartości są dostępne i wiarygodne?"}
+ D -->|"Nie"| E["Zapisz brak lub ograniczenie"]
+ D -->|"Tak"| F["Odczytaj ABI według podanej metody"]
+ F --> G["Zachowaj oddzielnie TBI i opis fal"]
+ E --> H["Powiąż z opisem klinicznym bez diagnozy"]
+ G --> H
+ H --> I["Przekaż odpowiedniemu specjaliście"]
+```
+
+Alternatywa tekstowa: sprawdź nazwę wielkości, stronę, jednostkę, konwencję i kompletność. Odczytaj ABI według podanej metody, zachowaj TBI i opis fal odrębnie. Przy niepełnym raporcie zaznacz brak. Przekaż kompletne informacje do właściwego specjalisty, nie stawiając rozpoznania. Diagram służy wyłącznie dokumentacji.
+
+##### 🗂️ Przypadek integracyjny i zasady bezpieczeństwa
+
+Fikcyjna karta E37-B zawiera gotowy raport: prawa strona ABI 1,62 z flagą ograniczonej ściśliwości, lewa strona ABI 1,08 bez sposobu obliczenia, odczyt TBI niedostępny, a opis skóry dotyczy poprzedniej wizyty. Na osobnej karcie figuruje opis nowej zmiany skórnej. Nie wolno zapisać „prawidłowe ukrwienie obu kończyn” ani uznać, że TBI = 0. Raport po prawej stronie ma jawne ograniczenie, po lewej brakuje konwencji, a zmiana skórna nie była opisana równocześnie z poprzednim badaniem. Opis tych rozbieżności pozostaje użyteczny bez samodzielnego rozstrzygania przyczyny.
+
+W rzeczywistej sytuacji nagła zmiana z silnym bólem kończyny, wyraźnym ochłodzeniem, nowym zaburzeniem czucia lub ruchu wymaga pilnej profesjonalnej oceny, a przy bezpośrednim zagrożeniu zdrowia i życia wezwania pomocy [W2,W5]. Nie czeka się na samodzielne obliczenia z dawnego raportu. Nowe problemy stóp w cukrzycy wymagają właściwej oceny, nawet gdy wcześniejsze liczby wydawały się uspokajające. Kurs nie obejmuje oceny rzeczywistych ran, instrukcji uciskania kończyn ani kwalifikowania terapii.
+
+##### ✍️ Praktyka samodzielna
+
+1. Fikcyjne ciśnienia ramienne 130 i 120, DP po prawej 104, PT po prawej 78. Oblicz oba warianty ABI z opisanej konwencji. Czy różnica oznacza upływ czasu?
+2. W E37-C podano TBI = 0,75 i ciśnienie palucha 90 mmHg, ale nie podano ramienia. Wylicz mianownik w czysto arytmetycznym modelu; czy ta odtworzona liczba może być zapisana jako rzeczywiście zmierzona wartość?
+3. Pierwszy raport dostarczył 1,00 metodą większego licznika, drugi 0,75 metodą mniejszego. Nie ma surowych wartości. Czy można obliczyć rzeczywistą zmianę perfuzji? Napisz jedno zdanie wyjaśnienia.
+4. W tabeli TBI ma puste pole, a opis krążenia zawiera „nie udało się potwierdzić przydatności technicznej”. Zapisz poprawną adnotację. Czy wynik jest równy zero?
+5. Raport zawiera wysoki ABI i komentarz o nieściśliwości. Wyjaśnij różnicę między wysoką wartością liczbową a dowodem dobrej perfuzji, wykorzystując model kartonowy.
+6. Z [W1] i [W4] przygotuj własne podsumowanie, dlaczego ocena stopy łączy niezależne obszary. Nie kopiuj treści źródeł i nie wpisuj instrukcji medycznych.
+
+##### ✅ Klucz odpowiedzi i rubryka
+
+1. R = 130; A = 104/130 = 0,80; B = 78/130 = 0,60. Różnica 0,20 pochodzi z konwencji na tej samej karcie, nie ze zmiany w czasie.
+2. 90/0,75 = 120 mmHg, przy założeniu dokładnych liczb. Jest to arytmetycznie wywnioskowana wartość z modelu, nie potwierdzony pomiar ramienny. Rzeczywiste zaokrąglenie może jeszcze ograniczać odtwarzanie.
+3. Nie. Wskaźniki różnią się konwencją, brak wartości źródłowych i odpowiednich danych o porównywalności; dodatkowo ABI nie jest bezpośrednią miarą przepływu tkankowego.
+4. „TBI: brak wynikowej wartości; przydatność techniczna niepotwierdzona”. Nie wpisywać 0 ani interpretować jako prawidłowy.
+5. Ograniczona ściśliwość może utrudnić prawidłowe określenie ciśnienia i zawyżyć odczyt, dlatego wysoka liczba nie gwarantuje dobrej perfuzji. Model nie ustala przyczyny.
+6. Ocena m.in. skóry, kształtu, czucia oraz krążenia dotyczy różnych zagadnień. Raport dodatkowy należy zestawiać z innymi informacjami, nie zastępować całości pojedynczym pomiarem. Odczyt nie nadaje uprawnień do rozpoznania.
+
+Rubryka: 0–2 za prawidłową identyfikację strony i wielkości; 0–2 za obliczenia; 0–2 za konwencję i porównywalność; 0–2 za opis ograniczeń oraz 0–2 za bezpieczeństwo i neutralny przekaz. Próg 8/10 bez krytycznego błędu: samodzielne kwalifikowanie leczenia, nakazywanie badań na uczestniku, nieuzasadnione wykluczenie niedokrwienia lub zignorowanie pilnych objawów. Wynik zaliczenia nie jest certyfikatem kompetencji medycznych.
+
+##### 🌍 Źródła i materiały wielojęzyczne
+
+- W1. [ADA: Standards of Care in Diabetes—2026, Retinopathy, Neuropathy, and Foot Care](https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S012) — kontekst wielowymiarowej oceny stóp.
+- W2. [ACC/AHA: 2024 Guideline for Lower Extremity Peripheral Artery Disease](https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001251) — definicja wskaźnika, ograniczenia i nieściśliwość naczyń.
+- W3. [IWGDF Practical Guidelines 2023](https://onlinelibrary.wiley.com/doi/full/10.1002/dmrr.3657) — konwencje obliczeń ABI; korzystać z dokumentu wyłącznie po recenzji prowadzącego, nie odtwarzać procedur.
+- W4. [IWGDF/ESVS/SVS, Intersocietal PAD guideline (2023)](https://iwgdfguidelines.org/pad-guideline-2023/) — ograniczenia pojedynczych metod i kontekst specjalistycznej oceny.
+- W5. 🇵🇱 [Pacjent.gov.pl: Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke) — zakres pilnego reagowania.
+- W6. 🇵🇱 [Polskie Towarzystwo Diabetologiczne, zalecenia 2026](https://ptdiab.pl/zalecenia-ptd/zalecenia-kliniczne-dotyczace-postepowania-u-osob-z-cukrzyca-2026) — portal aktualnej edycji krajowej, konieczna recenzja szczegółów przed stosowaniem.
+- W7. 🇨🇿 [Czeski dokument o cukrzycy i chorobach sercowo-naczyniowych, UZIS](https://kdp.uzis.cz/res/guideline/8-diabetes-cvs-onemocneni-final.pdf#page=61) — terminologia oceny tętnic; nie kopiować algorytmu.
+- W8. 🇸🇰 [Slovenská kardiologická spoločnosť — publikacja wytycznych ESC 2024](https://www.sks.sk/system/files/documents/periferne_arteriove_ochorenia_a_ochorenia_aorty_2024_guildlines.pdf#page=24) — przykład regionalnego udostępnienia profesjonalnego źródła, dokument po angielsku.
+- W9. 🇷🇺 [Синдром диабетической стопы — publikacja specjalistyczna](https://www.dia-endojournals.ru/jour/article/download/5413/3212#page=2) — rosyjskojęzyczne słownictwo i historyczny kontekst ograniczeń ABI; nie stosować starszych wartości progowych samodzielnie.
+- W10. 🇨🇳 [Practical guidelines for the prevention and management of diabetic foot disease in China](https://academic.oup.com/burnstrauma/article/doi/10.1093/burnst/tkaf064/8320484) — chińskie wytyczne z określonym kontekstem systemowym, publikacja w języku angielskim.
+- W11. 🌐 [D-Foot International — Toe and Flow: PAD and Diabetes, YouTube](https://www.youtube.com/watch?v=91VNWqq_6ng) — materiał organizacji edukacyjnej związany z tematyką IWGDF; przed zajęciami prowadzący weryfikuje pełną treść oraz napisy.
+
+Sprawdzono adresy i dostępne opisy 25.12.2026. Pełne nagranie nie zostało obejrzane; nie przypisuje się mu twierdzeń ani sygnatur czasowych. Źródła wielojęzyczne służą orientacji w terminologii, nie wyborowi leczenia. Wymagana niezależna recenzja specjalisty diabetologii i diagnostyki naczyniowej oraz próba importu w uprawnionym środowisku testowym Moodle.
+
+
 ## 12. Temperatura i wilgotność skóry kończyn
 
 Temperaturę należy oceniać porównawczo, najlepiej grzbietową powierzchnią dłoni, uwzględniając temperaturę pomieszczenia, wcześniejsze ogrzanie lub schłodzenie kończyn i miejscowe czynniki. Różnica temperatur może towarzyszyć niedokrwieniu, zapaleniu, zakażeniu, neuropatii autonomicznej lub zespołowi Charcota.
