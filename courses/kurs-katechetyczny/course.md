@@ -3354,7 +3354,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 58.10. Odpusty
 - Plik: `58_10_odpusty.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (613 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](58_10_odpusty.md)
 
 #### 58.11. Granice kompetencji duchownego
 - Plik: `58_11_granice_kompetencji_duchownego.md`
