@@ -227,7 +227,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 4.4. Prorocy i zapowiedzi mesjańskie
 - Plik: `04_04_prorocy_i_zapowiedzi_mesjanskie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (574 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](04_04_prorocy_i_zapowiedzi_mesjanskie.md)
 
 #### 4.5. Narodzenie i życie Syna Bożego
 - Plik: `04_05_narodzenie_i_zycie_syna_bozego.md`
