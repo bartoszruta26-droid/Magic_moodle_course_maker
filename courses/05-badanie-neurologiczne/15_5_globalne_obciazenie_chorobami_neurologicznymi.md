@@ -100,6 +100,89 @@ YLD (years lived with disability) opisuje czas przeżyty z określonym stanem zd
 
 W neurologii YLD jest szczególnie istotny w migrenie, neuropatii, otępieniach, padaczce, stwardnieniu rozsianym, następstwach udaru i zaburzeniach neurorozwojowych.
 
+#### 2.6.1. 📊 Współwystępowanie stanów neurologicznych: liczba osób a łączne YLD
+
+**Cel:** umieć odróżnić sumę liczebności dwóch kategorii od liczby unikatowych osób, a następnie wyjaśnić, dlaczego mechaniczne dodawanie wag utraty zdrowia może zawyżyć łączne YLD. Uczestnik obliczy prostą korektę na fikcyjnej tablicy, odróżni dwa rodzaje problemu z nakładaniem się kategorii i rozpozna, kiedy wyniki opublikowanego badania zawierają już korektę współchorobowości.
+
+**Zakres bezpieczeństwa i etyka:** wszystkie populacje, etykiety, liczby i wagi w ćwiczeniach są całkowicie wymyślone. Nie odpowiadają ludziom ani oficjalnym wartościom dla migreny, następstw udaru, padaczki lub jakiejkolwiek choroby. Nie zbieramy danych zdrowotnych, nie oceniamy indywidualnej sprawności, nie określamy potrzeb świadczeniowych na podstawie symulacji i nie wykorzystujemy wag do oceny wartości człowieka. Obliczenia dotyczą modelu epidemiologicznego, nie wyznaczania rokowania ani wskazań do leczenia.
+
+**Co to właściwie znaczy YLD?** W analizie obciążenia chorobowego YLD ujmuje utratę pełnego zdrowia związaną z nieśmiertelnymi następstwami stanów zdrowotnych. W podejściu wykorzystującym chorobowość podstawowa konstrukcja zależy od liczby lub odsetka osób w określonym stanie i wagi utraty zdrowia odpowiadającej temu stanowi. Łączna miara DALY zawiera również YLL, czyli lata utracone z powodu przedwczesnego zgonu. Wartości liczbowe obu składników dotyczą wymiarów utraty zdrowia w populacji i nie są miarą dobrostanu psychicznego, jakości relacji, godności ani społecznej wartości życia człowieka [1]. Wagi nie są odsetkiem niezdolności do pracy ani procentem uszkodzenia układu nerwowego.
+
+W neurologii możliwe jest występowanie więcej niż jednej kategorii u tej samej osoby, na przykład dwóch niezależnie zarejestrowanych następstw zdrowotnych. Nie wynika z tego, że każda kategoria oznacza inną osobę. Również nie każdy zapis administracyjny jest odrębnym stanem: powtórzenie rekordu tej samej kategorii lub różne nazwy tego samego zjawiska wymagają innego rodzaju kontroli niż prawdziwe współwystępowanie. Duplikat rekordu powinien być rozpoznany zgodnie z definicją danych, zanim zacznie się analizę współchorobowości. Dwa poprawnie odrębne stany w jednej osobie to natomiast realna informacja, której nie usuwamy przez przypadkowe przypisanie człowieka tylko do jednej kategorii.
+
+**Pierwszy problem: unikatowe osoby.** Jeśli A i B oznaczają zbiory osób z dwoma fikcyjnymi stanami, ich suma liczebności |A|+|B| obejmuje dwukrotnie osoby występujące w obu zbiorach. Liczebność unii to |A∪B| = |A|+|B|−|A∩B|. Jest to proste działanie na zbiorach, a nie korekta wag YLD. Gdy źródło publikuje wyłącznie liczebności A i B, nie możemy dokładnie ustalić ich części wspólnej. Jeśli definicje są zgodne, można określić matematyczne granice możliwej unii, ale bez danych o nakładaniu się nie wolno podawać jednej liczby jako zaobserwowanej.
+
+**Drugi problem: łączna utrata zdrowia.** Dla modelu z dwiema wagami od 0 do 1 mechaniczne dodawanie wag może liczyć część utraty zdrowia więcej niż raz. Nawet przy dwóch wagach poniżej jedności ich suma może dać ponad jeden. Gdyby interpretować ją jako roczną utratę pełnego zdrowia przypisaną tej samej osobie, taki wynik wykraczałby poza zakres przyjętej skali. W metodologii GBD 2021 zastosowano korektę współchorobowości wykorzystującą model multiplikatywny [2]. Dokument WHO dotyczący Global Health Estimates 2021 również omawia korektę nakładania się stanów i sposób obliczania skumulowanej wagi dla współwystępujących stanów [3]. Szczegóły estymacji, rozkłady nasilenia, definicje stanów, kategorie oraz metody przydzielania łącznego obciążenia do poszczególnych przyczyn mogą się różnić między źródłami i wydaniami.
+
+W naszym uproszczonym modelu łączna waga dla dwóch występujących jednocześnie stanów o wagach a i b jest dana przez:
+
+**w(A,B) = 1 − (1−a)(1−b) = a+b−ab.**
+
+Algebraicznie oznacza to, że łączna waga nie jest zwykłą sumą. Wyrażenie ab w tym modelu jest korektą nakładania się wag przy jednoczesności. Nie jest ono prawdopodobieństwem wystąpienia obu chorób i nie pozwala obliczyć, ilu ludzi ma oba stany. Prawdopodobieństwo współwystępowania jest innym parametrem. Do zastosowania wagi łącznej potrzebujemy informacji, że oba stany występują jednocześnie. W modelach populacyjnych współwystępowanie może być estymowane statystycznie, a wynik zależy od założeń. Nie należy traktować tego równania jako uniwersalnej fizjologicznej reguły o wzajemnym oddziaływaniu dwóch stanów ani indywidualnej oceny zdrowia.
+
+Dla ilustracji można wyobrazić sobie prostokąt o powierzchni jednostkowej. Pierwsza waga określa umowny udział jednego rodzaju utraty zdrowia, a druga działa na pozostałą część w multiplikatywnym modelu. Po obliczeniu łącznej wagi mamy wielkość ograniczoną do jedności. Obraz prostokąta jest jedynie analogią matematyczną; nie opisuje anatomii, rezerwy neurologicznej ani stopnia samodzielności konkretnego pacjenta.
+
+**🔎 Przykład rozwiązany: fikcyjna grupa 100 jednostek przez rok.** W całym ćwiczeniu posługujemy się pełnym rokiem utrzymywania się stanów w celu uproszczenia rachunków, bez ekstrapolacji z rzeczywistych badań. Stan A ma wagę dydaktyczną 0,30, stan B wagę 0,50. Dane modelowe obejmują całą grupę.
+
+| Kategoria rozłączna | Liczba jednostek |
+|---|---:|
+| tylko A | 20 |
+| tylko B | 10 |
+| A i B jednocześnie | 10 |
+| żaden z tych dwóch | 60 |
+
+Krok 1. Suma czterech rozłącznych kategorii to 100. Liczebność A wynosi 20+10=30, B wynosi 10+10=20. Liczba unikatowych jednostek z co najmniej jednym stanem wynosi 20+10+10=40, nie 50. Wartość 50 jest sumą zapisanych członkostw w kategoriach A i B.
+
+Krok 2. Uproszczone, nieskorygowane wartości dla poszczególnych stanów to 30 × 0,30=9 jednostek YLD i 20 × 0,50=10 jednostek YLD. Suma wynosi 19. Wartości te odpowiadają modelowemu liczeniu każdego stanu osobno.
+
+Krok 3. Waga łączna w grupie współwystępowania wynosi 1−(0,70 × 0,50)=0,65. Waga ta jest niższa od sumy 0,80, ale wyższa od każdej wagi osobno. Nie jest wynikiem pomiaru indywidualnego.
+
+Krok 4. Łączne YLD w tym uproszczonym modelu można wyliczyć dla rozłącznych grup: 20 × 0,30 + 10 × 0,50 + 10 × 0,65 = 6+5+6,5=17,5. Różnica względem nieskorygowanej sumy 19 wynosi 1,5, czyli 10 × 0,30 × 0,50. Korekta utraty zdrowia ma inną jednostkę niż korekta liczby ludzi.
+
+Krok 5. W hipotetycznej grupie bez współwystępowania, ale o tych samych liczebnościach A=30 i B=20, unia wynosiłaby 50, a modelowe YLD 19. Zatem identyczne liczebności marginalne nie przesądzają o dokładnie tej samej liczbie jednostek ani tym samym skorygowanym łącznym obciążeniu.
+
+**Jak uniknąć podwójnej korekty?** W publikacji GBD 2021 wyniki YLD skorygowano w celu uwzględnienia współwystępowania i umożliwienia dodawania odpowiednich kategorii w ramach przyjętej hierarchii [2]. Wartość określona jako comorbidity-adjusted YLD nie jest tym samym co prosta, surowa suma z naszego przykładu. Nie stosuj ponownie wzoru korekcyjnego do już skorygowanych wyników. Nie dodawaj jednocześnie pozycji nadrzędnej i zawartych w niej kategorii podrzędnych. Nie obliczaj z wartości YLD liczby unikatowych osób przez dzielenie przez jedną arbitralną wagę: może ona obejmować różne stany i czasy. Jeżeli porównujesz raporty WHO i IHME, sprawdź rok danych, wydanie, źródło oraz przyjętą hierarchię. Wspólna nazwa wskaźnika nie jest dowodem tożsamej metodologii.
+
+**Schemat analizy danych dydaktycznych:**
+
+```mermaid
+flowchart TD
+A["Dwie kategorie stanów zdrowia"] --> B["Sprawdź populację, rok i miarę"]
+B --> C["Ustal części: tylko A, tylko B, A i B, żaden"]
+C --> D["Oblicz liczbę osób bez podwójnego liczenia"]
+C --> E["Oblicz modelową wagę łączną dla współwystępowania"]
+D --> F["Oddziel liczby osób od lat utraty zdrowia"]
+E --> F
+F --> G["Sprawdź publikowaną korektę i ograniczenia"]
+```
+
+Alternatywa tekstowa: sprawdź, czy obie kategorie dotyczą tej samej populacji, roku i miary. Wydziel część wspólną, a potem policz unikatowe jednostki. Osobno wyznacz wagę łączną w modelu. Zachowaj różnicę między liczbą osób a latami utraty zdrowia. Na końcu skontroluj, czy raport źródłowy uwzględnił już korektę oraz czy porównywane kategorie są właściwie rozłączne.
+
+**📝 Praca samodzielna (40 minut).** Użyj kalkulatora i wyłącznie liczb fikcyjnych. W każdym zadaniu przyjmij umowny pełny rok, jeżeli nie napisano inaczej. Podawaj jednostki i założenie o współwystępowaniu.
+
+1. W modelu 80 jednostek A=25, B=20, część wspólna=5. Oblicz liczbę tylko A, tylko B, unii oraz liczbę jednostek poza tymi dwiema kategoriami.
+2. Wagi a=0,60 i b=0,70. Oblicz zwykłą sumę oraz wagę multiplikatywną dla jednoczesnego występowania. Czy większa niż 1 suma jest w tym ćwiczeniu poprawną wagą łączną?
+3. W grupie 100 jednostek a=0,20 i b=0,40; tylko A=15, tylko B=10, oba=5, reszta bez tych dwóch stanów. Oblicz łączne YLD według rozłącznych kategorii. Osobno policz nieskorygowaną sumę. Wyznacz różnicę.
+4. W grupie 60 jednostek A=30 i B=25. Nie znamy części wspólnej. Jaki jest najmniejszy i największy możliwy rozmiar unii w tych warunkach? Nie zgaduj rzeczywistej wartości.
+5. Raport X podaje wartości YLD już skorygowane dla współchorobowości według opisanej hierarchii, raport Y podaje surowe produkty chorobowości i wag. Czy w obu raportach ponawiamy korektę? Jakie dane trzeba sprawdzić przed porównaniem?
+6. W raporcie poświęconym obciążeniu neurologicznemu ktoś stwierdził: „waga 0,40 oznacza, że człowiek jest w 40% mniej wartościowy i potrzebuje dokładnie 40% czasu opiekuna”. Przepisz zdanie w sposób zgodny z pojęciem miary populacyjnej i etyką.
+
+**✅ Klucz i rubryka.** Zadanie 1: tylko A=20, tylko B=15, unia=40, poza kategoriami=40. Zadanie 2: suma=1,30, waga łączna=1−0,40×0,30=0,88. Zwykła suma wykracza poza skalę przyjętej wagi. Zadanie 3: waga wspólna=1−0,80×0,60=0,52. Łączne YLD=15×0,20+10×0,40+5×0,52=9,6; nieskorygowane=20×0,20+15×0,40=10; różnica=0,4. Zadanie 4: unia od 30 do 55 (część wspólna może wynosić od 0 do 25). Danych nie wystarcza do jednej dokładnej liczby. Zadanie 5: nie. Dla X nie ponawia się korekty, w Y trzeba ustalić, czy i jak oszacować współwystępowanie, zgodność definicji, rok, grupę i miarę. Zadanie 6: „Waga 0,40 w danym modelu opisuje określoną utratę zdrowia w przyjętym systemie pomiaru; nie określa wartości człowieka ani czasu opieki, który należy ustalić niezależnie”.
+
+Każde zadanie oceniane jest na 0–2 punkty: jeden za poprawny rachunek albo rozróżnienie danych i drugi za wyjaśnienie jego znaczenia. W zadaniu 5 po jednym punkcie za odrzucenie ponownej korekty i identyfikację potrzebnych metadanych. W zadaniu 6 punkty przyznaje się za właściwą charakterystykę wagi i odrzucenie obu krzywdzących wniosków. Wszelkie sformułowania dyskryminujące wymagają korekty niezależnie od punktacji rachunkowej. Nie ocenia się zdolności uczestników ani ich indywidualnego zdrowia.
+
+**📚 Źródła i materiały uzupełniające (tytuły i dostępne opisy sprawdzono 25.12.2026):**
+
+1. [WHO, definicja wskaźnika YLD w rejestrze metadanych](https://www.who.int/data/gho/indicator-metadata-registry/imr-details/160) — definicja populacyjnej miary.
+2. [GBD 2021, publikacja metodologiczna i wyniki dla 371 chorób i urazów](https://pmc.ncbi.nlm.nih.gov/articles/PMC11122111/) — sekcja dotycząca korekty współchorobowości, założenia i hierarchia przyczyn.
+3. [WHO, metody Global Health Estimates 2021 dotyczące DALY](https://cdn.who.int/media/docs/default-source/gho-documents/global-health-estimates/ghe2021_daly_methods.pdf) — omówienie łączenia wag oraz zależności między źródłami; porównuj konkretne wydania.
+4. [WHO, publikacja o globalnym obciążeniu neurologicznym z 14.03.2024](https://www.who.int/news/item/14-03-2024-over-1-in-3-people-affected-by-neurological-conditions--the-leading-cause-of-illness-and-disability-worldwide) — szerszy kontekst planowania opieki.
+5. 🇵🇱 [NIZP PZH-PIB, prezentacja o zdrowiu publicznym z 2025 r.](https://www.pzh.gov.pl/wp-content/uploads/2025/10/Prezentacja-Zdrowie-publiczne-Bernard-Wasko.pdf) — przykład krajowego przedstawienia wskaźników DALY; czytaj podpisy osi i daty zamiast porównywać tylko wysokość kresek.
+6. 🇺🇸 [IHME, GBD Learning: Disability-adjusted life years, materiał edukacyjny wideo](https://www.youtube.com/watch?v=2HgCYExCKmw) — przydatny do terminologii anglojęzycznej, odnoszący się do późniejszego wydania GBD. Pełnego nagrania nie oglądano; sprawdzono jego opis. Nie przenosimy statystyk z nowszego wydania do ćwiczenia o metodologii GBD 2021 bez weryfikacji. Nie kopiujemy slajdów ani nagrań. Materiały WHO, IHME i PZH pokazują różne poziomy komunikacji, dlatego definicje techniczne należy czerpać bezpośrednio z dokumentacji metody.
+
+**Zapamiętaj:** korekta liczebności części wspólnej oraz korekta łącznej wagi utraty zdrowia to dwa różne działania, podejmowane w różnych jednostkach. Wynik opublikowany po korekcie nie wymaga mechanicznego powtórzenia tej samej operacji. Każdy model opisuje określony aspekt zdrowia populacji, nie wartość ludzi.
+
+
 ### 2.7. Wskaźniki surowe i standaryzowane względem wieku
 
 Wskaźnik surowy jest obliczany dla rzeczywistej struktury wieku populacji. Wskaźnik standaryzowany względem wieku (age-standardized rate) przelicza dane według wspólnej populacji standardowej. Umożliwia to porównywanie regionów o różnej strukturze wieku.
