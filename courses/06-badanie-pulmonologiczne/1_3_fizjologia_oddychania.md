@@ -62,6 +62,91 @@ flowchart TD
  F --> H
 ~~~
 
+### 3.1. 📊 Dlaczego globalny V/Q nie przedstawia rozkładu regionalnego? Warsztat z trzema komorami papierowymi
+
+**Cel:** rozróżnić iloraz sum od zwykłej średniej ilorazów, wyjaśnić znaczenie wag perfuzji oraz osobno opisać jednostki, w których jedna albo obie wielkości są równe zero. Uczestnik potrafi wskazać, kiedy wspólny globalny iloraz nie pozwala ustalić regionalnej zgodności wentylacji i perfuzji. Ćwiczenie rozwija krótką wzmiankę o globalnym i regionalnym V/Q w rozdziale 3, nie powtarza rachunków częstości oddychania ani wentylacji minutowej z rozdziału 2. Wszystkie liczby są fikcyjnymi żetonami umownych strumieni w tej samej jednostce J/T, a komory K1, K2 i K3 to abstrakcyjne pudełka na papierze. Nie opisują prawdziwej anatomii ani parametrów pacjenta. Nie wykonujemy badań, nie zmieniamy sposobu oddychania, nie podajemy gazów, nie używamy urządzeń, nie wyznaczamy saturacji, nie stawiamy diagnoz i nie podejmujemy indywidualnych decyzji. Przy rzeczywistych dolegliwościach potrzebna jest odpowiednia pomoc profesjonalna, nie eksperyment dydaktyczny.
+
+#### 🧠 Dwie wielkości w jednym miejscu
+
+Wentylacja pęcherzykowa i perfuzja są różnymi strumieniami. Pierwsza opisuje dopływ gazu do jednostek uczestniczących w wymianie, druga dopływ krwi. Wymiana gazowa zależy m.in. od ich regionalnej współpracy i właściwości bariery. Nie każda jednostka ma taki sam stosunek V/Q. Badania fizjologiczne dotyczące rozkładów wentylacji do perfuzji, w tym klasyczne prace Wagnera i Westa, pokazały, że opis heterogeniczności wymaga więcej niż podania jednej liczby opisującej całość. W niniejszym kursie nie odtwarzamy metod badawczych, nie stosujemy rzeczywistych gazów i nie wykorzystujemy historycznych wartości populacyjnych jako norm. Z ich koncepcji korzystamy tylko dla wyjaśnienia różnicy między ilością podzieloną przez ilość a rozkładem różnych ilorazów.
+
+W modelu każdej komorze przypisujemy V_i, czyli umowny strumień wentylacyjny, oraz Q_i, czyli umowny strumień perfuzyjny. Oba są wyrażone w tej samej jednostce strumienia, choć opisują różny rodzaj transportu. R_i = V_i/Q_i jest wartością bezwymiarową, jeśli Q_i jest dodatnie. Do globalnego ilorazu używamy wszystkich objętych modelem komór, sumując V osobno i Q osobno. Nie dodajemy V i Q do wspólnej wielkości fizjologicznej, ponieważ reprezentują różne strumienie. W rzeczywistej fizjologii trzeba ponadto zachować spójność definicji wentylacji w liczniku: czy chodzi o wentylację docierającą do jednostek pęcherzykowych, inne oszacowanie, czy o wartość minutową uzyskaną odrębną metodą. Nie przenosimy konwencji naszego modelu na rzeczywiste raporty.
+
+W modelu z dodatnim Q_i można zapisać V_i = Q_i × R_i. Kiedy wszystkie Q_i są dodatnie, suma V jest sumą takich iloczynów, a globalny R = suma V / suma Q staje się średnią ilorazów z wagami odpowiadającymi udziałom perfuzji Q_i/suma Q. Jeśli każda komora ma taką samą dodatnią perfuzję, wagi są równe; wtedy globalny iloraz jest zwykłą średnią arytmetyczną regionalnych R_i. Gdy perfuzje różnią się, nie jest to regułą. Duży iloraz w komorze o małej perfuzji nie musi dominować nad mniejszym ilorazem w mocniej perfundowanej części. Odwrotnie, samo podanie średniej regionalnych ilorazów bez wag nie umożliwia obliczenia globalnego ilorazu. Dwa różne modele mogą mieć te same sumy, ale odmienną współpracę strumieni w poszczególnych komorach.
+
+#### ⚖️ Zera i nieobserwowane pola
+
+Skrajne sytuacje w idealnym modelu mają odrębne opisy. Jeżeli V_i wynosi zero, a Q_i jest dodatnie, R_i = 0. Matematycznie ilustruje to komorę z perfuzją bez wentylacji, analogię do przecieku omawianą wcześniej w rozdziale. Jeżeli Q_i wynosi zero, a V_i jest dodatnie, nie istnieje skończona wartość ilorazu. W opisie koncepcyjnym fizjologii mówi się o granicy dążącej do nieskończoności, gdy perfuzja zbliża się do zera od strony dodatniej, ale w karcie z dokładnym zerem nie wpisujemy arbitralnej liczby. Jest to analogia do wentylacji nieperfundowanej jednostki. Jeżeli V_i i Q_i są jednocześnie równe zero, iloraz 0/0 jest nieokreślony. Nie odpowiada to żadnej ustalonej proporcji, również nie świadczy automatycznie o rzeczywistym typie zaburzenia u osoby.
+
+Komora z dodatnim V i zerowym Q pozostaje częścią sumy V. Nie można jej pominąć w sumie tylko dlatego, że nie potrafimy przypisać jej skończonego R_i. W modelu z taką komorą i dodatnią sumą Q, globalny iloraz nadal istnieje. Nie można jednak odzyskać go wyłącznie jako średniej ważonej skończonych regionalnych ilorazów, ponieważ część wentylacji należy do komór o zerowej perfuzji. Różnicę stanowi suma takiej wentylacji podzielona przez całą sumę Q. To ważne matematyczne rozróżnienie: mnożenie nieokreślonej wartości przez zerową wagę nie daje automatycznie poprawnej liczby zero. Można natomiast obliczyć oddzielnie iloraz w podzbiorze komór o dodatnim Q, jawnie oznaczając zakres.
+
+Gdy w tabeli widnieje znak „?”, nie wiadomo, czy V albo Q są zerowe, dodatnie lub w ogóle ustalone. Brak zapisu nie nadaje wartości zero. Nie wolno obliczać globalnego ilorazu z niepełnej sumy i oznaczać go jako pełny wynik. Jeżeli istnieją kompletne pary w podzbiorze, można pokazać odrębny rachunek jedynie dla tego podzbioru. Nie jest to wniosek o całym narządzie. W pracy rzeczywistej nawet pozornie kompletna tabela wymaga weryfikacji metody, czasu, zakresu i niepewności. Nie znamy ich w fikcyjnym ćwiczeniu i nie udajemy, że odtworzyliśmy fizjologię pacjenta.
+
+```mermaid
+flowchart TD
+A[Fikcyjne komory i wartości V oraz Q] --> B{Czy wszystkie pola kompletne}
+B -->|Nie| C[Zachowaj brak nie podstawiaj zera]
+B -->|Tak| D[Sumuj V i Q osobno]
+D --> E{Czy suma Q dodatnia}
+E -->|Nie| F[Iloraz globalny nieokreślony]
+E -->|Tak| G[Iloraz sum]
+G --> H[Opisz rozkład regionalny i wagi Q]
+H --> I[Osobno komory Q równe zero]
+C --> J[Opis modelu bez diagnozy]
+F --> J
+I --> J
+```
+
+**Tekstowy odpowiednik:** rozpoznaj wszystkie komory, sprawdź kompletność. Sumuj osobno V i Q, a przy dodatniej sumie Q oblicz iloraz sum. Regionalne ilorazy i wagi oblicz osobno, jeśli mają odpowiednie mianowniki. Zaznacz komory bez perfuzji i nie pomijaj ich wkładu do sumy wentylacji. Przy brakach lub nieokreśloności nie dopisuj wyniku. Końcowy opis dotyczy modelu, nie diagnozy.
+
+#### 🧩 Rozwiązany przykład
+
+| Model | Komora | V (J/T) | Q (J/T) | R_i |
+|---|---|---:|---:|---:|
+| A | K1 | 2 | 2 | 1 |
+| A | K2 | 4 | 4 | 1 |
+| A | K3 | 6 | 6 | 1 |
+| B | K1 | 8 | 2 | 4 |
+| B | K2 | 3 | 4 | 0,75 |
+| B | K3 | 1 | 6 | 1/6 |
+| C | K1 | 6 | 0 | nieokreślony |
+| C | K2 | 0 | 6 | 0 |
+| C | K3 | 6 | 6 | 1 |
+
+A: suma V=12, suma Q=12, R_global=1. Każdy regionalny iloraz również wynosi 1. B: sumy nadal 12 i 12, globalny iloraz 1. Regionalnie jednak liczby wynoszą 4, 0,75 oraz 1/6. Zwykła średnia to około 1,639. Średnia ważona perfuzją: (2×4 + 4×0,75 + 6×1/6)/12 = 12/12 = 1. Udziały perfuzji w B to 2/12, 4/12 i 6/12. K1 ma najwyższy iloraz, ale najniższą wagę. W K3 jest najwięcej perfuzji w tym modelu, lecz najmniej wentylacji. Identyczność globalnych ilorazów nie dowodzi identyczności regionalnego dopasowania.
+
+C: globalny iloraz nadal 1 (12/12), ale w K1 Q wynosi zero, w K2 V wynosi zero. W podzbiorze z dodatnim Q, czyli K2 i K3, suma V wynosi 6 i suma Q 12, iloraz 0,5. Brakująca do całego ilorazu część wynosi 6/12, co reprezentuje wkład V w K1 z nieokreślonym regionalnym ilorazem. Nie wpisujemy R_i=0 w K1, gdyż oznaczałoby to inną sytuację. K2 ma R_i=0 i rzeczywiście występującą w modelu perfuzję, a K1 nie ma perfuzji, mimo wentylacji. To dwa różne krańcowe przypadki. Globalne 1 w A, B i C nie może przesądzać o wymianie gazowej. Nie obliczamy z tych danych rzeczywistej wartości utlenowania, ponieważ nie ma informacji o właściwościach krwi, ciśnieniach, dyfuzji ani innych elementach fizjologii.
+
+#### ✍️ Praca własna
+
+1. Dwie komory D: (V,Q) = (3,1) i (3,5). Oblicz oba regionalne R, ich zwykłą średnią i iloraz sum. Uzasadnij różnicę.
+2. Karty E zawierają trzy pary: (6,3), (3,3), (0,3). Oblicz regionalne ilorazy i globalny. Kiedy zwykła średnia z ilorazów jest równa globalnemu?
+3. Karta F: (5,0), (0,5), (5,5). Rozpoznaj przypadek z nieokreślonym R, przypadek z R=0, oblicz globalny iloraz i oddzielny iloraz podzbioru z dodatnim Q.
+4. Karta G: (0,0), (4,4). Opisz pierwszą komorę i globalny iloraz. Czy w tej komorze można przyjąć R=1 dlatego, że cały model ma R=1?
+5. Karta H: (4,4), (?,2). Czy globalny iloraz jest ustalony? Co wolno powiedzieć o podzbiorze z pełnymi parami, bez zastępowania brakującej wartości zerem?
+6. Przygotuj krótkie neutralne podsumowanie A i C. Podaj sumy, wskaż odmienność regionalną i jedną granicę wnioskowania dotyczącą wymiany gazowej. Nie rozpoznawaj chorób i nie proponuj działań medycznych.
+
+#### ✅ Klucz i rubryka
+
+1. R_i wynoszą 3 oraz 0,6. Zwykła średnia 1,8; iloraz sum 6/6 = 1. Wagi Q wynoszą odpowiednio 1/6 i 5/6. Nie są równe.
+2. R_i to 2, 1 i 0. Globalny R = 9/9 = 1; zwykła średnia też 1. Wszystkie Q są równe i dodatnie, co gwarantuje równe wagi. Równość średnich może w szczególnych przypadkach wystąpić również przypadkowo przy innych wagach.
+3. Pierwszy R nieokreślony (dodatnie V, zerowe Q), drugi R=0 (zerowe V, dodatnie Q), trzeci 1. R_global=10/10=1, R dla dodatnich Q=5/10=0,5. Wkład pierwszego V należy do sumy globalnej, choć jego własny iloraz nie istnieje.
+4. Pierwszy iloraz 0/0 nieokreślony, druga komora ma R=1; globalny R=4/4=1. Nie wstawiamy 1 w pierwsze pole, ponieważ jest to iloraz sum, a nie regionalna dana.
+5. Druga wartość V jest nieznana. Iloraz globalny nie może zostać obliczony dokładnie. Podzbiór K1 ma R=1, ale ten rachunek nie opisuje całego modelu.
+6. „A i C mają te same sumy V i Q, obie 12, oraz globalny R=1. A ma jednakowy stosunek w każdej komorze, C zawiera odrębne komory bez Q i bez V. Nie ustalono rzeczywistej wymiany gazowej ani stanu zdrowia.” Wersje o tej samej treści są poprawne.
+
+Rubryka: 12 punktów, po dwa na zadanie (rachunek i uzasadnienie ograniczenia). Warunek bezpieczeństwa: żadnych rzeczywistych wyników, ćwiczeń oddechowych, urządzeń lub indywidualnych rekomendacji. W razie ich proponowania prowadzący przerywa zajęcia i przywraca papierowe karty. Nie ocenia tempa liczenia, dopuszcza kalkulator i opis tekstowy zamiast diagramu.
+
+#### 🌍 Źródła i materiały uzupełniające
+
+- P. D. Wagner, R. B. Laravuso, R. R. Uhl, J. B. West, [Continuous distributions of ventilation-perfusion ratios in normal subjects](https://pubmed.ncbi.nlm.nih.gov/4601004/), 1974, USA, angielski, pierwotne badanie rozkładów V/Q. Wykorzystano wyłącznie pojęcie rozkładu, nie metody badawcze, wartości lub warunki doświadczenia.
+- J. W. Evans i P. D. Wagner, [Limits on VA/Q distributions from analysis of experimental inert gas elimination](https://pubmed.ncbi.nlm.nih.gov/195926/), 1977, angielski, opracowanie metodologii ograniczeń odzyskiwania rozkładu. Uzasadnia ostrożność w odtwarzaniu rozkładu z ograniczonych informacji.
+- OpenStax, [Gas Exchange](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange), angielski, akademicki materiał dydaktyczny z podstaw współdziałania wentylacji i perfuzji.
+- American Thoracic Society, John West (University of California, San Diego), [Respiratory Physiology: Airway Structure](https://www.youtube.com/watch?v=jYZNWncgBDc), 11.05.2016, angielski, edukacyjny materiał wprowadzający dotyczący struktury dróg oddechowych, pomocne tło poprzedniego rozdziału. Zweryfikowano autora, datę i publiczny opis, nie odtwarzano materiału i nie ustalono licencji. Nie kopiujemy nagrania; nie jest to źródło progów klinicznych. Innych mediów bez potwierdzonego dopasowania nie dodano.
+
+**Zapamiętaj:** iloraz sum nie jest automatycznie średnią regionalnych ilorazów. Zmiany rozkładu i komory ze skrajnymi wartościami mogą pozostać ukryte przy identycznym wyniku globalnym. Model papierowy nie przewiduje stanu pacjenta.
+
+
 ## 4. Dyfuzja i ciśnienia parcjalne
 
 Prawo Daltona opisuje sumowanie ciśnień parcjalnych, a prawo Henry'ego zależność ilości rozpuszczonego gazu od jego ciśnienia i rozpuszczalności. W uproszczonym prawie Ficka szybkość dyfuzji rośnie wraz z powierzchnią i gradientem ciśnień, a maleje ze wzrostem grubości bariery. Włóknienie zwiększa drogę dyfuzji; rozedma zmniejsza powierzchnię wymiany. Podczas wysiłku skraca się czas kontaktu krwi z powierzchnią wymiany, co może ujawniać ograniczenia niewidoczne w spoczynku.
