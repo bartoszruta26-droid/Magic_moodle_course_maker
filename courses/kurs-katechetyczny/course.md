@@ -4065,7 +4065,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 71.1. Istota sakramentu kapłaństwa
 - Plik: `71_01_istota_sakramentu_kaplanstwa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (623 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](71_01_istota_sakramentu_kaplanstwa.md)
 
 #### 71.2. Boże nadanie
 - Plik: `71_02_boze_nadanie.md`
