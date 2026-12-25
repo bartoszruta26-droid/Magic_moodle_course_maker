@@ -324,6 +324,97 @@ Wartości te należy traktować jako element zwalidowanego algorytmu, a nie uniw
 
 Jeśli spontaniczny epizod nie pozwala na uzyskanie odpowiedniego materiału, specjalista może zlecić nadzorowany test głodowy do 72 godzin w warunkach szpitalnych. Nie jest to test do samodzielnego wykonywania w domu. U pacjentów z objawami poposiłkowymi może być właściwy standaryzowany test z posiłkiem mieszanym. Ciągłe monitorowanie glikemii może wspierać obserwację, ale nie zastępuje laboratoryjnego potwierdzenia hipoglikemii.
 
+#### 6.4.1. 🧪 Immunoreaktywność, tożsamość analitu i granice wykrywania
+
+**Cel:** po warsztacie uczestnik rozróżnia molekularną tożsamość substancji od sygnału badanego metodą immunochemiczną; umie odczytywać zakres udokumentowanej swoistości, zapisać nieporównywalność dwóch wyników i wskazać brakujące informacje bez przypisywania osobie zachowań, choroby ani źródła ekspozycji. Praktyka wyłącznie na papierowych modelach fikcyjnych cząsteczek oznaczonych literami. Przewidziany czas 80 minut. Nie używamy preparatów, próbek biologicznych, rzeczywistych instrukcji analitycznych, dawek ani procedur prowokacyjnych; nie wybieramy metody według jej zdolności niewykrywania konkretnego preparatu. Żadna wartość niżej nie jest klinicznym punktem odcięcia.
+
+##### A. Teoria: co właściwie opisuje liczba na wydruku?
+
+Insulina jest peptydem, którego działanie biologiczne zależy od interakcji z receptorem. Oznaczenie jej w laboratorium nie polega na sprawdzaniu efektu biologicznego w tkance. Metody immunochemiczne wykorzystują zdolność przeciwciał do rozpoznawania określonych fragmentów cząsteczki. Właściwość biologiczna i właściwość analityczna nie są synonimami. Zmiana budowy peptydu może zmieniać sposób rozpoznania przez przeciwciało, nawet gdy związek nadal należy do tej samej rodziny biologicznej. W drugim kierunku: rozpoznanie fragmentu przez przeciwciało nie musi oznaczać, że wszystkie pozostałe fragmenty peptydu są identyczne.
+
+Dokumentacja testu powinna określać badaną substancję, rodzaj materiału i metodę. W przypadku insuliny rzeczywistym problemem jest zróżnicowana reaktywność metod wobec analogów. Jest to zagadnienie jakości pomiaru, nie podstawa wyboru leków ani oceny intencji osoby. W badaniach porównawczych różnych metod immunochemicznych opisywano znaczne różnice reaktywności, nawet dla tego samego analitu pokrewnego. Nie można zatem wnioskować o zakresie pomiaru z samego napisu „insulina” na raporcie. Wynik może obejmować reakcję na różne cząsteczki w stopniu określonym przez właściwości testu, jego kalibrację i charakter badanego materiału.
+
+W tym rozdziale odróżniamy trzy cechy. **Swoistość analityczna** dotyczy tego, w jakim stopniu metoda rozróżnia badany analit od innych substancji. **Reaktywność krzyżowa** opisuje odpowiedź na substancję inną niż właściwy analit metody. **Czułość analityczna i granice oznaczenia** dotyczą możliwości uzyskania rozpoznawalnego lub ilościowo wiarygodnego sygnału w określonym zakresie. Te pojęcia nie są odpowiednikami klinicznej czułości i swoistości diagnostycznej, które odnoszą się do klasyfikacji stanów przy danym zastosowaniu testu. Nie da się zastąpić jednej grupy pojęć drugą.
+
+Wynik uzyskany metodą wykorzystującą inną właściwość cząsteczki, na przykład odpowiednio zwalidowaną analizę masową, może dostarczyć innego rodzaju informacji. Metody rozdzielające i identyfikujące konkretne cząsteczki nie są jednak automatycznie pozbawione ograniczeń. Każda posiada zakres walidacji, uwarunkowania matrycy, kryteria jakości i własny sposób raportowania. Publikacja naukowa opisująca jedną metodę nie oznacza, że każdy ośrodek dysponuje identycznym badaniem. Odczytujemy opis konkretnej metody, a nie przypisujemy możliwości konkretnego sprzętu na podstawie ogólnej nazwy techniki.
+
+Wytyczne ENETS 2023 dotyczące czynnościowych zespołów guzów neuroendokrynnych trzustki przypominają, że obraz kliniczny i odpowiednie dane biochemiczne wymagają łącznej oceny. W kontekście tego warsztatu ważna jest spójność materiału i czasu raportu, a nie przyjmowanie progów diagnostycznych. Insulina, peptyd C i proinsulina są odrębnymi analitami. Ich współwystępowanie w zestawie wyników nie uprawnia do mechanicznego dodawania liczb ani do przyjęcia, że każda metoda mierzy ten sam zbiór molekuł. Peptyd C nie jest uniwersalnym przelicznikiem odczytu insuliny; ma własną kinetykę i warunki oznaczania.
+
+##### B. Model papierowy: trzy różne języki opisu
+
+Stwórzmy karty reprezentujące abstrakcyjne obiekty Z i W. Nie są to nazwy ani modele konkretnych preparatów, rzeczywistej insuliny lub jej analogów. Jeden język opisuje liczbę obiektów, drugi rozpoznawalną cechę, trzeci wskazuje tożsamość w ramach określonego zbioru. Na karcie A znajduje się 8 obiektów Z i 4 W, na karcie B 4 Z i 8 W. Obydwie karty mają 12 elementów. Umowny system P raportuje liczbę wszystkich symboli mających znak koła, a w tym modelu każdy Z i W ma taki znak. System T na ilustracji rozróżnia litery Z i W i podaje je oddzielnie. P i T są abstrakcyjnymi funkcjami zbioru, a nie odpowiednikami klinicznych testów. W żadnym przypadku nie odtwarzają parametrów rzeczywistych metod.
+
+Wyniki P dla A i B to odpowiednio 12 i 12. Wyniki T to para (8,4) i (4,8). Równe liczby P nie oznaczają równego składu. Nie można z liczby 12 wyprowadzić pary (8,4) bez wiedzy o tożsamości elementów. Istnieją także inne pary o sumie 12, których model P nie rozróżnia. Różne T nie przeczą równym P, gdyż każda metoda odpowiada na inne pytanie. Nie mamy konfliktu logicznego, dopóki nie przyjmiemy nieuzasadnionego równania zakresów.
+
+Inna karta C jest opisana wartościami T(Z) = 5 i T(W) = „nie badano”. To nie jest para (5,0). Wartość T(Z) została podana, lecz dla W nie wykonano umownego odczytu. Nie wolno pisać, że cała karta zawiera pięć obiektów, bo nie znamy liczebności pozostałej kategorii. Jeśli raport P(C) wynosi 5, potrzebujemy dodatkowego opisu, czy dotyczy tej samej karty, wersji i kompletnego zbioru. Samo podobieństwo liczby nie jest uzasadnieniem połączenia zapisów. Ten model uczy poprawnego opisu raportu, a nie wyliczania składu biologicznego rzeczywistej próbki.
+
+**Mermaid – mapa rozumowania:**
+
+```mermaid
+flowchart TD
+A["Raport: nazwa analitu i metoda"] --> B["Sprawdz material, epizod i wersje"]
+B --> C["Odczyt sygnalu to nie tozsamosc czasteczki"]
+C --> D{"Czy zakres walidacji jest udokumentowany?"}
+D -->|Tak| E["Opisuj tylko zakres potwierdzony"]
+D -->|Nie| F["Zachowaj niepewnosc"]
+E --> G["Porownaj bez automatycznego przeliczenia"]
+F --> G
+G --> H["Przekaz sprzecznosc do specjalisty bez rozpoznania"]
+```
+
+**Alternatywa tekstowa:** zacznij od nazwy analitu i metody oraz identyfikacji materiału, zdarzenia i wersji. Oddziel sygnał od tożsamości molekularnej. Gdy zakres walidacji opisano, ogranicz twierdzenie do tego zakresu. Gdy go brakuje, oznacz niepewność. Nie przeliczaj automatycznie odmiennych metod; niezgodność przekaż wykwalifikowanemu specjaliście.
+
+##### C. Warsztat rozwiązany – porównanie czterech raportów
+
+Prowadzący rozdaje następujące wymyślone raporty. Liczby są wyłącznie symbolami modelu; raport X nie odpowiada krwi ani żadnej substancji. Nazwa „wspólny znacznik” została celowo użyta w kilku raportach, aby pokazać, że etykieta nie wystarcza do zapewnienia zgodności metody.
+
+| Raport | Karta i czas dokumentacji | Opis metody | Wynik |
+|---|---|---|---|
+| R1 | K11, t1, wersja 1 | P, zlicza znaki koła | 12 |
+| R2 | K11, t1, wersja 1 | T, rozróżnia Z i W | Z 8, W 4 |
+| R3 | K12, t1, wersja 1 | T, zakres Z udokumentowany, W nie badano | Z 8, W — |
+| R4 | K11, t2, wersja 2 | P, opis skopiowany z wersji 1; stan ponownej obserwacji nie podany | 12 |
+
+Najpierw można zestawić R1 i R2 jako dwa opisy K11 w tym samym oknie i tej samej wersji karty. Wynik R1 jest zgodny z sumą 8 + 4 = 12 według wprost podanych reguł modelu. R1 nie zamienia się w R2 i nie daje niezależnego pomiaru każdej z liter. R2 rozdziela dwa składniki, natomiast R1 streszcza wspólną cechę. Zgodność całkowitej liczby w tym przykładzie nie waliduje metody: sprawdziliśmy arytmetykę pojedynczej karty, nie całą populację obiektów, nie zakres stężeń i nie powtarzalność.
+
+Następnie R2 i R3. Obydwa zawierają liczbę Z równą 8, ale odnoszą się do różnych kart. Nie uzasadnia to równości składu. Dla R3 nie znamy W; należy pozostawić znak braku danych wraz z wyjaśnieniem. Nawet przy równym wyniku Z nie można powiedzieć, że stosunek Z do W jest identyczny. Jest to przykład utraty informacji przez nieuprawnione zastąpienie nieznanej wartości zerem.
+
+Wreszcie R1 i R4. Dwie wartości 12 są takie same, lecz drugie zdarzenie nie jest potwierdzone. R4 może przedstawiać nową obserwację, korektę lub powtórzenie istniejącego zapisu; metadane nie pozwalają wybrać. Nie oznaczamy szeregu jako stabilnego ani nie liczymy dwóch niezależnych obserwacji. Przykład poprawnego przekazu: „R4 ma późniejszą datę dokumentacji, ale nie potwierdzono ponownego odczytu karty. Liczby wyglądają podobnie; zakres porównania i pochodzenie zapisu wymagają wyjaśnienia”. W realnej interpretacji medycznej takie informacje powinny trafić do odpowiedniego laboratorium i zespołu klinicznego bez prób samodzielnego rozstrzygnięcia.
+
+##### D. Dokumentacja przydatna w praktyce zawodowej
+
+Przygotuj pustą tabelę audytową na papierze. Każdy wiersz odpowiada jednemu raportowi, nie jednej osobie i nie jednej chorobie. Kolumny obejmują identyfikator dokumentu, zdarzenie, typ materiału, nazwę analitu, metodę wraz z wersją, jednostkę, zakres raportowania, status jakości, informację o zakresie swoistości, źródło dokumentacji i jedno ograniczenie. W osobnej kolumnie wpisz treść wyniku dokładnie tak, jak wystąpiła w raporcie, uwzględniając nierówność i brak. Nie pozwól, aby miejsce na interpretację zastąpiło pole oryginalnego zapisu. Nie wolno usuwać adnotacji tylko dlatego, że utrudnia obliczenie.
+
+Wniosek edukacyjny ma trzy części: **obserwacja – ograniczenie – adresat**. Obserwacja mówi o tym, co rzeczywiście zapisano. Ograniczenie wskazuje, dlaczego proste zestawienie nie odpowiada na pełne pytanie. Adresat określa, kto jest właściwy do rozwiązania niepewności, bez samodzielnego zlecania badania. Komunikat nie powinien przypisywać osoby do kategorii na podstawie nieoczekiwanej różnicy metod. Nie jest dopuszczalne wnioskowanie, że ktoś coś zataja, że przyjął konkretną substancję lub że jej nie przyjął, wyłącznie z jednego wyniku analitycznego. Podejrzenie kliniczne i ocena zachowań są innymi kwestiami niż udokumentowany zakres danego testu.
+
+##### E. Ćwiczenia samodzielne i odpowiedzi
+
+1. Karta E zawiera 3 Z i 7 W; karta F zawiera 7 Z i 3 W. Oblicz wyniki P i T według modelu z części B. Wyjaśnij, dlaczego wartość P nie odpowiada na pytanie o tożsamość obiektów. Podaj jeszcze jedną inną możliwą parę z tą samą sumą.
+
+2. Na karcie G zapisano T(Z) = 6, T(W) = „nie badano”. Na karcie H zapisano T(Z) = 6, T(W) = 0 potwierdzone w modelu. Czy karty mają ten sam status informacyjny? Czy dla G i H można podać taką samą sumę? Uzasadnij bez zastępowania braku wartości średnią z innych kart.
+
+3. Dwa dokumenty z etykietą „wspólny znacznik” zawierają liczby 9 i 14. Pierwszy dotyczy karty M, a drugi karty N. Brakuje opisu metody drugiego dokumentu oraz zakresu grupowania. Wypisz trzy informacje wymagające ustalenia przed porównaniem. Sporządź krótkie zdanie do odbiorcy o stanie wiedzy, bez opinii o powodach różnicy.
+
+4. Raport K ma nową datę wydruku i identyczny identyfikator obserwacji jak raport J. Pole korekty zawiera informację „zmieniono nazwę kolumny”. Czy to dwa pomiary? Jak zachować oba dokumenty, aby kolejny czytelnik mógł odróżnić historię wersji od liczby zdarzeń?
+
+5. Kolega twierdzi, że metoda opisana jako „bardziej swoista” musi być złotym standardem każdej sytuacji. Wskaż dwa odrębne warunki potrzebne do oceny takiego twierdzenia. Wyjaśnij również, dlaczego inna technika analityczna nie zwalnia z oceny jakości i zakresu raportu.
+
+**Klucz:** 1. P(E) = P(F) = 10, T(E) = (3,7), T(F) = (7,3); przykładowa inna para (5,5). 2. G ma nieznaną drugą kategorię, H ma potwierdzone zero w granicach zabawy papierowej; sumę 6 można obliczyć wyłącznie dla H przy założeniu pełnej listy. 3. Potrzebne są m.in. metoda, zakres badanych klas, jednostka, znaczenie liczby, wersja dokumentu i zgodność modelu; komunikat np. „Dwie liczby mają podobną etykietę, lecz brak identyfikacji drugiej metody, dlatego nie ustalono zgodności zakresu”. 4. To historia dwóch wersji jednego zdarzenia, o ile identyfikator oraz treść korekty są wiarygodne. Zachowujemy oba dokumenty i relację między nimi. 5. Należy określić pytanie analityczne i zakres walidacji, warunki materiału oraz kryteria jakości; sama swoistość nie wykazuje wszystkich właściwości testu.
+
+**Rubryka (10 pkt):** 2 pkt za poprawne pary i sumy; 2 za odróżnianie braku od zera; 2 za wskazanie zakresu i metadanych; 2 za wersjonowanie bez podwójnego liczenia; 2 za wyjaśnienie swoistości bez absolutyzacji i bez osądu osoby. Prowadzący nie zalicza ćwiczenia jako umiejętności klinicznego różnicowania stanów hipoglikemii; to kompetencja czytania dokumentów. Jeśli pojawia się rzeczywista sytuacja zagrożenia zdrowia, warsztat przerywa się na rzecz pomocy profesjonalnej.
+
+##### F. 📚 Źródła i materiały uzupełniające
+
+- [ENETS 2023, czynnościowe zespoły NET trzustki](https://onlinelibrary.wiley.com/doi/10.1111/jne.13318) – europejskie stanowisko specjalistyczne, angielski; znaczenie połączonych danych klinicznych i biochemicznych.
+- [Commercial insulin immunoassays fail to detect commonly prescribed insulin analogues](https://pubmed.ncbi.nlm.nih.gov/26171976/) – badanie porównawcze brytyjskich laboratoriów, 2015, angielski; dowód zmiennej reaktywności, nie katalog do wyboru preparatu.
+- [Quantification of Insulin Analogs by Liquid Chromatography-High-Resolution Mass Spectrometry](https://pubmed.ncbi.nlm.nih.gov/36127592/) – badanie metody, angielski; zakres analitycznej identyfikacji jako odrębne pojęcie.
+- [Mayo Clinic, Hypoglycemia: Overcoming a diagnostic limitation](https://www.mayoclinic.org/medical-professionals/endocrinology/news/hypoglycemia-overcoming-a-diagnostic-limitation/mac-20543490) – instytucjonalny materiał specjalistyczny, USA, angielski; ograniczenia metod i interdyscyplinarna interpretacja.
+- [Uniwersytet Palackiego w Ołomuńcu – Základy imunochemie](https://old.lgr.upol.cz/pro-studenty/materialy/zaklady-imunochemie-lrr-zich/) – czeski, materiały akademickie; porównanie terminologii swoistości i reakcji krzyżowych, bez odtwarzania technik.
+- 🎬 [ADLM – katalog Pearl of Laboratory Medicine](https://myadlm.org/science-and-research/clinical-chemistry/clinical-chemistry-trainee-council/preview-videos) oraz [Pearls of Laboratory Medicine: Immunoassays](https://www.youtube.com/watch?v=VRYAEhzr7MU) – publiczny materiał edukacji laboratoryjnej Association for Diagnostics & Laboratory Medicine, angielski, około 2014 r.; indeks wskazuje recenzowane prezentacje szkoleniowe. Wykorzystanie wyłącznie do porównania terminologii przeciwciał i analitu. Sprawdzono publiczny opis zasobu, nie odtwarzano filmu, nie potwierdzono licencji na reprodukcję; link jest odsyłaczem, nie dowodem klinicznym.
+
+Źródła zweryfikowane wyszukiwaniem 25 grudnia 2026 r.; materiały medialne nie zastępują publikacji. Nie udostępniamy nagrań ani instrukcji rzeczywistych badań. Przed wykorzystaniem w nauczaniu klinicznym potrzebna jest recenzja specjalisty diagnostyki laboratoryjnej.
+
+
 ### 6.5. Gastryna w podejrzeniu gastrinoma
 
 Gastrinoma jest guzem wydzielającym gastrynę, który może powodować zespół Zollingera–Ellisona. Typowe objawy obejmują nawracające lub oporne chorobę wrzodową, ciężki refluks, mnogie lub nietypowo położone wrzody oraz biegunkę reagującą na inhibitory pompy protonowej.
