@@ -5952,7 +5952,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 108.11. Katolicka nauka o święceniach 1536–1600 w zestawieniu z autorskim ujęciem kapłaństwa
 - Plik: `108_11_katolicka_nauka_o_swieceniach_1536_1600_w_zestawieniu_z_autorskim_ujeciem_kaplanstwa.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](108_11_katolicka_nauka_o_swieceniach_1536_1600_w_zestawieniu_z_autorskim_ujeciem_kaplanstwa.md)
 
 #### 108.12. Małżeństwo 1601–1666
 - Plik: `108_12_malzenstwo_1601_1666.md`
