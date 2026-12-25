@@ -107,6 +107,103 @@ Przykład: wzrost glikemii po posiłku pobudza komórki beta wysp trzustkowych. 
 
 ---
 
+### 1.3.7.1. 🧩 Pracownia — dwie informacje, wspólne wyjście i nietrafna zapowiedź zmiany
+
+**Czas:** 105 minut. **Forma:** teoria regulacji i papierowa gra w bilans znaczników. Materiały: kartki z umownymi stanami X, kartami zapowiedzi P i zakłócenia D oraz kartoniki z wartościami dodatnimi i ujemnymi. Nie wykonuje się żadnych prób fizjologicznych, pobrań, manipulacji snem, pożywieniem, płynami, lekami czy aktywnością. Liczby i kroki poniżej dotyczą wyłącznie żetonów, nie stężenia hormonów, osmolalności, czasu biologicznego ani reguł leczenia.
+
+#### Cele i podstawa teoretyczna
+
+Uczestnik potrafi rozpoznać, czy sygnał regulacyjny odnosi się do dostępnej informacji o stanie już zmienionym, czy do zapowiedzi spodziewanego zakłócenia. Rozumie, że obie drogi mogą działać w jednym układzie, a ich oddziaływania mogą się sumować, osłabiać lub nie wykonywać przewidzianego zadania, jeśli zapowiedź okaże się nietrafna. Rozpoznaje sytuację, kiedy różne mechanizmy doprowadzają do identycznego końcowego wyniku i dlaczego ten wynik sam nie pozwala określić drogi regulacji.
+
+Sprzężenie zwrotne ujemne wykorzystuje informację o stanie układu i uruchamia odpowiedź przeciwdziałającą odchyleniu. Nie jest to synonim zmniejszenia wszystkich wielkości. Jeżeli regulowana cecha ma wartość niższą od uzgodnionego poziomu w uproszczonym modelu, odpowiedź może prowadzić do jej wzrostu. Jeżeli wartość jest wyższa, kierunek korekty może być przeciwny. Znak sprzężenia opisuje relację między zmianami w pętli, a nie sam znak jednego odczytu. Podstawy regulacji i znaczenie informacji zwrotnej przedstawiono m.in. w rozdziale OpenStax [F1]. Regulacja hormonalna wykorzystuje również sygnały nerwowe, chemiczne i inne drogi regulacyjne; ich działanie nie musi być sprowadzone do jednego prostego bloku.
+
+**Regulacja wyprzedzająca (feedforward)** może korzystać z informacji o zdarzeniu, które nie wpłynęło jeszcze na daną obserwowaną cechę, aby uwzględnić spodziewaną zmianę. Informacja wyprzedzająca nie jest tym samym co informacja o przyszłości całkowicie pewnej. Jeżeli sygnał nie odpowiada późniejszemu zdarzeniu albo jego wielkość jest niewłaściwa, odpowiedź może nie zrównoważyć zakłócenia; może się także pojawić odchylenie w kierunku, którego sam bodziec rzeczywisty nie wywołał. Kolejna odpowiedź zwrotna może uwzględniać stan faktycznie zaistniały, ale w biologii nie ma gwarancji pełnej, natychmiastowej kompensacji. Właśnie tę różnicę między zapowiedzią, rzeczywistym zakłóceniem i pośrednim odchyleniem ćwiczymy na żetonach.
+
+Badania podstawowe nad regulacją wodną pokazują, że sygnały z układu nerwowego mogą wpływać na aktywność obwodów neuroendokrynnych przed obserwowalną zmianą stanu, który jest regulowany. Mandelblat-Cerf i współautorzy [F2], a następnie Kim i współautorzy [F3] analizowali u myszy m.in. reakcje neuronów związanych z wydzielaniem wazopresyny na sygnały związane z przewidywanymi zaburzeniami osmotycznymi. Wyniki pozwalają opisywać istnienie wielu dróg informacji, ale nie są podstawą do wyliczania reakcji konkretnego człowieka. W ogólnej teorii endokrynologii warto odróżniać sygnał przewidywanego zdarzenia od rzeczywistej zmiany środowiska wewnętrznego, a wyniki badań zwierzęcych od dowodów klinicznych. Nie analizujemy technik przeprowadzonych doświadczeń ani nie próbujemy ich odtwarzać. Pracownia dotyczy nie samej kolejności zmian, lecz konsekwencji rozbieżności między dwoma źródłami informacji.
+
+#### Model papierowy: zapowiedź P i zmiana D
+
+Początkowy stan wszystkich kart w modelu wynosi X0=10 umownych żetonów. Wartość 10 to parametr gry, nie norma fizjologiczna. Karta P opisuje zapowiedzianą zmianę, karta D rzeczywiste zakłócenie w następnym kroku. W pierwszej wersji gry przewidziano idealnie symetryczną korektę wyprzedzającą F=−P. Następnie odnotowuje się pośredni stan X1=10+F+D; po jego poznaniu reguła zwrotna R=−(X1−10) koryguje odchylenie. Efekt końcowy X2=X1+R. To celowo uproszczona, dokładnie zdefiniowana arytmetyka. Nie opisuje rzeczywistej dynamiki wydzielania, transportu, wiązania, eliminacji ani odpowiedzi tkanek. Nie ma w niej medycznych wartości, dawek i czasów.
+
+| Karta | P: zapowiedź | D: rzeczywiste zakłócenie | F: korekta wyprzedzająca | X1 po F i D | R: korekta zwrotna | X2 |
+|---|---:|---:|---:|---:|---:|---:|
+| A | +4 | +4 | ? | ? | ? | ? |
+| B | 0 | +4 | ? | ? | ? | ? |
+| C | +4 | 0 | ? | ? | ? | ? |
+| D | −2 | +4 | ? | ? | ? | ? |
+| E | +2 | +4 | ? | ? | ? | ? |
+
+**Krok 1 — A.** Zapowiedź +4 odpowiada rzeczywistemu zakłóceniu +4. F wynosi −4, a X1=10−4+4=10. R wynosi 0, więc X2=10. Korekta zwrotna w tym kroku nie jest potrzebna według reguły gry. Nie można z R=0 wnioskować, że żadna wcześniejsza regulacja nie wystąpiła: F=−4 uczestniczyło w bilansie. Nie wolno też uznać, że mechanizm zwrotny został usunięty z układu; jego reguła jest nadal obecna.
+
+**Krok 2 — B.** Nie ma zapowiedzi, czyli P=0 w tym zdefiniowanym modelu; F=0. Rzeczywisty D=+4 powoduje X1=14. R wynosi −4, X2=10. Końcowy wynik jest taki sam jak w A, lecz różni się moment korekty i pośredni stan. Stwierdzenie „obie karty przeszły identyczny proces, bo kończą na 10” jest nieprawdziwe.
+
+**Krok 3 — C.** Wystąpiła zapowiedź +4, ale rzeczywiste zakłócenie ma wartość 0. F=−4, X1=6, następnie R=+4, X2=10. Dwie korekty mają przeciwne znaki; ich suma wynosi zero. Nie oznacza to, że żadna korekta nie wystąpiła. W tym modelu to odpowiedź na nietrafną zapowiedź, a nie rzeczywisty D wywołała odchylenie pośrednie. Nie interpretujemy tego jako patologii; jest to cecha wybranego przykładu matematycznego.
+
+**Krok 4 — D.** P=−2, lecz D=+4. F=+2, X1=16, R=−6, X2=10. Zapowiedź miała przeciwny znak do rzeczywistej zmiany, więc w tym modelu odpowiedź wyprzedzająca zwiększyła pośrednie odchylenie zamiast je ograniczyć. Karta E opisuje niedoszacowanie D: P=+2 przy D=+4. F=−2, X1=12, R=−2, X2=10. Zapowiedź jest zgodna co do kierunku, ale niewystarczająca co do wielkości. Ponownie końcowy wynik nie identyfikuje mechanizmu.
+
+| Karta | F | X1 | R | X2 | Odchylenie X1 od 10 |
+|---|---:|---:|---:|---:|---:|
+| A | −4 | 10 | 0 | 10 | 0 |
+| B | 0 | 14 | −4 | 10 | +4 |
+| C | −4 | 6 | +4 | 10 | −4 |
+| D | +2 | 16 | −6 | 10 | +6 |
+| E | −2 | 12 | −2 | 10 | +2 |
+
+Uczestnik może obliczyć sumę modułów korekt |F|+|R| jako dodatkową informację w grze: A=4, B=4, C=8, D=8, E=4. Nie utożsamiamy tej sumy z wydatkiem energii, ilością wydzielonego hormonu, kosztem fizjologicznym ani jakością działania organizmu. Widać, że udział poszczególnych dróg może być różny przy takim samym wyniku końcowym lub nawet przy identycznej sumie modułów. Aby zinterpretować biologiczną odpowiedź, trzeba znać właściwe wielkości, sposób ich oznaczenia, źródła i ograniczenia. Matematyczne wyniki gry nie są pomiarami żadnego z tych parametrów.
+
+#### Rozszerzenie: niepełna korekta zwrotna i utracona informacja
+
+Prowadzący zmienia wyłącznie regułę drugiego kroku gry. Zamiast idealnego R=−(X1−10) przyjmuje się R'=−0,5×(X1−10). Nie jest to lek, manipulacja ani proporcja rzeczywistej odpowiedzi. Jest to alternatywna funkcja matematyczna, pozwalająca zobaczyć, jak wynik końcowy może zależeć od pośredniego odchylenia. Dla A X1=10, R'=0 i X2'=10. Dla B X1=14, R'=−2, X2'=12. Dla C X1=6, R'=+2, X2'=8. Dla D X1=16, R'=−3, X2'=13. Dla E X1=12, R'=−1, X2'=11. Reguła nie kompensuje odchyleń w pełni w obrębie jednego kroku. Nie oznacza to trwałego stanu; model nie podaje, co nastąpi po następnym zdarzeniu.
+
+Czy X2'=12 mówi jednoznacznie, że nie było zapowiedzi? Nie. Można stworzyć kartę P=+2, D=+6; F=−2, X1=14, R'=−2, X2'=12. To identyczne X1 i X2' jak w B, ale inne P, D i F. Czytelnik otrzymujący sam wynik X2', nawet wraz z X1, nie potrafi bez dodatkowych informacji odtworzyć pełnej historii. Wartość P=0 na karcie B jest podanym faktem gry. Brak zapisu P w realnej dokumentacji nie jest informacją o braku sygnału zapowiadającego. Oznakujemy go U.
+
+W zadaniu końcowym grupa otrzymuje kartę V: X0=10, X1=14, X2'=12, P=U, D=U. Rozpoznaje, że liczby są zgodne z przykładem B i z alternatywną kartą P=2, D=6, ale nie dowodzą, który przebieg wystąpił. Jeżeli instruktor dostarczy dokument zatwierdzający D=6 dla tego samego zdarzenia, w ramach zdefiniowanego modelu można z równania ustalić P=2. Wtedy należy oznaczyć P jako **wyliczone przy założeniu modelu**, a nie jako wartość bezpośrednio odczytaną. W rzeczywistej endokrynologii nie stosujemy naszej fikcyjnej funkcji do wyliczania nieznanego bodźca z oznaczenia hormonalnego. Biologiczne układy są złożone, różne czynniki mogą działać jednocześnie, a przyjęte założenie o pełnej znajomości funkcji byłoby nieuprawnione.
+
+```mermaid
+flowchart TD
+  A["P: zapowiedź"] --> B["F: odpowiedź wyprzedzająca w grze"]
+  C["D: rzeczywiste zakłócenie"] --> M["X1: stan pośredni"]
+  B --> M
+  X["X0: stan początkowy"] --> M
+  M --> R["R: korekta na podstawie X1"]
+  M --> Z["X2: stan końcowy"]
+  R --> Z
+  Z --> U["Nie odtwarzaj mechanizmu z samego wyniku"]
+```
+
+**Alternatywa tekstowa:** zapowiedź P wyznacza umowną korektę F. Początkowy stan X0, F i rzeczywiste zakłócenie D tworzą X1. Informacja o X1 wyznacza korektę zwrotną według reguły gry. X1 i korekta tworzą X2. Z końcowego X2 nie odtwarzać nieznanej historii bez niezależnej informacji. Schemat nie stanowi biologicznego modelu leczenia.
+
+#### 📝 Ćwiczenia, omówienie i kryteria zaliczenia
+
+Czas: 15 minut teorii, 25 minut modelu A–E, 20 minut analizy niepełnej korekty, 20 minut zadań samodzielnych, 15 minut dyskusji, 10 minut informacji zwrotnej. Karty mają pełny opis słowny i cyfrowy, nie wymagają rozpoznawania kolorów.
+
+1. W modelu idealnym P=−3, D=−3. Oblicz F, X1, R i X2. Czy R=0 oznacza brak regulacji?
+2. P=+5, D=+1. Oblicz F, X1 i R; wyjaśnij różnicę pomiędzy zapowiedzią o niewłaściwej wielkości i brakiem prawdziwego zakłócenia.
+3. Dla P=0, D=−6 oblicz X2 w pierwszej wersji i X2' w drugiej. Dlaczego identyczne X0 i D nie oznaczają identycznego X2?
+4. Otrzymujesz kartę W z X0=10, X1=12, P=U, D=U. Zbuduj dwa przykłady par P/D dopuszczających ten sam X1 w modelu i opisz, czego nie dowodzi odczyt X1.
+5. Przygotuj krótkie zdanie do fikcyjnego odbiorcy, który uważa, że jedno niezmienne oznaczenie hormonalne dowodzi, iż żaden sygnał regulacyjny się nie zmienił. Podaj ograniczenia wnioskowania oraz właściwe granice kompetencji.
+
+**Klucz:** 1. F=+3, X1=10+3−3=10, R=0, X2=10; R=0 nie unieważnia wcześniejszego działania wyprzedzającego. 2. F=−5, X1=6, R=+4. Rzeczywisty D nie był zerem; zapowiedź była zbyt duża. 3. F=0, X1=4, R=+6, X2=10. Przy drugiej regule R'=+3, X2'=7. Zmiana funkcji modelu wpływa na wynik mimo identycznego zakłócenia początkowego. 4. Przykładowo P=0, D=+2 oraz P=+3, D=+5 dają X1=12. Nie znamy rzeczywistego bodźca i korekty F. 5. „Stała wartość w dostępnej obserwacji nie oznacza braku procesów regulacyjnych. Możliwe są różne przebiegi i warunki, których pojedynczy wynik nie pozwala odróżnić; interpretacja rzeczywistych badań wymaga pełnego kontekstu i właściwej oceny klinicznej.” Przy objawach nagłego zagrożenia nie czeka się na ćwiczenie lub uzupełnienie danych.
+
+**Rubryka (12 pkt):** 0–2 za teorię dwóch źródeł informacji, 0–2 za rachunek zadania 1, 0–2 za rozpoznanie nietrafnej zapowiedzi, 0–2 za porównanie dwóch funkcji, 0–2 za kontrprzykłady i brakujące dane, 0–2 za granice wnioskowania i komunikację. Dwa punkty — poprawne rozwiązanie z uzasadnieniem; jeden częściowe; zero istotny błąd. Próg 10/12 bez odnoszenia wartości gry do leczenia, diagnozy czy zalecenia wpływania na gospodarkę wodno-elektrolitową jako błędu krytycznego. Ma to być wyłącznie zaliczenie rozumienia pojęć.
+
+#### 🌍 Literatura i materiały uzupełniające
+
+Sprawdzono adresy i dostępne opisy 25.12.2026. Wyniki badań zwierzęcych nie są wskazówką dotyczącą indywidualnej opieki. W materiałach wielojęzycznych porównujemy wyłącznie definicje i pojęcia regulacji.
+
+- F1. [OpenStax – Anatomy and Physiology 2e, Homeostasis](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis) (USA, EN, 2022).
+- F2. [Mandelblat-Cerf et al. Bidirectional Anticipation of Future Osmotic Challenges by Vasopressin Neurons](https://pmc.ncbi.nlm.nih.gov/articles/PMC5215952/) (USA, EN, 2017, badanie podstawowe).
+- F3. [Kim et al. Neural basis for regulation of vasopressin secretion by anticipated disturbances in osmolality](https://elifesciences.org/articles/66609) (USA, EN, 2021, badanie podstawowe; nie odtwarzamy procedur).
+- F4. [Warszawski Uniwersytet Medyczny – blok fizjologii, systemy kontroli hormonalnej, s. 3](https://fizjologia.wum.edu.pl/media/public/2021/blok3_wl.pdf#page=3) (PL).
+- F5. [Masarykova univerzita – Homeostasa](https://www2.med.muni.cz/patfyz/nut1011/10_1_7_1.pdf#page=1) (Czechy, CS, materiał historyczny).
+- F6. [Univerzita Komenského – Biokybernetika, s. 6](https://www.jfmed.uniba.sk/fileadmin/jlf/Pracoviska/ustav-lekarskej-biofyziky/Dokumenty_vyucba/Biokybernetika_-_ucebne_texty_2017.pdf#page=6) (Słowacja, SK, 2017).
+- F7. [Uniwersytet Medyczny w Woroneżu – program fizjologii, s. 73](https://vrngmu.ru/vikon/sveden/files/zir/RP_31.05.01_Normalynaya_fiziologiya_2024.pdf#page=73) (Rosja, RU, 2024).
+- F8. [Tianjin Medical University – program fizjologii i pojęcie 前馈](https://jcyxy.tjmu.edu.cn/slx/jxgz/jxdg.htm) (Chiny, ZH).
+- 🎬 F9. [Khan Academy – Physiological concept of positive and negative feedback](https://www.youtube.com/watch?v=zv8LHyH7_rI) (USA, EN, 2014, oficjalny kanał edukacyjny). Zweryfikowano publiczny opis i metadane, bez odtwarzania. Fakultatywnie porównaj tytuł i opis z F1 i pojęciem regulacji wyprzedzającej w F5. Nie kopiować filmu ani transkryptu; ćwiczenie zaliczalne na podstawie tekstów.
+
+**Słownik:** zapowiedź — informacja o potencjalnym przyszłym zakłóceniu; zakłócenie — rzeczywista zmiana w zdefiniowanym modelu; wyprzedzenie — odpowiedź korzystająca z zapowiedzi; sprzężenie zwrotne — odpowiedź zależna od informacji o stanie; X1 — stan pośredni; X2 — stan końcowy; U — informacja nieustalona. Materiał do recenzji dydaktycznej i klinicznej; bez wykorzystania do terapii i bez importu Moodle.
+
+
 ## 3. Sprzężenie zwrotne ujemne
 
 ### 1.3.8. Definicja i znaczenie
