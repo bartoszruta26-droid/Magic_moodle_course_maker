@@ -317,6 +317,117 @@ Zmiana rytmu wypróżnień obejmuje zarówno zaparcia, jak i zwiększoną częst
 
 Zaburzenia wypróżnień mają jednak wiele częstszych przyczyn pozahormonalnych. Krew w stolcu, smoliste stolce, uporczywe wymioty, silny ból brzucha, gorączka z odwodnieniem, nagła zmiana rytmu wypróżnień u osoby starszej lub niewyjaśniona utrata masy wymagają odpowiedniej oceny, a nie przypisywania objawów tarczycy.
 
+
+### 8.4. 🧩 Pełny warsztat wywiadu: częstość, konsystencja i dni z objawem
+
+#### Cel i organizacja
+
+Po 80 minutach uczestnik potrafi odróżnić liczbę zgłoszonych wypróżnień od liczby dni, w których wystąpiła opisana cecha, i od udziału zdarzeń określonej kategorii. Rozpoznaje, kiedy relacja obejmuje pełny okres, a kiedy tylko wybrane dni. Potrafi zachować informację o zmianie względem zwykłego rytmu, opisie trudności i źródle danych, bez przypisywania przyczyny endokrynologicznej na podstawie pojedynczej liczby. Wcześniejsze podrozdziały 8.1–8.3 wprowadzają pytania oraz związki kliniczne, lecz nie pokazują, jak odrębne liczniki wpływają na znaczenie odpowiedzi. Niniejsze ćwiczenie uzupełnia tę lukę.
+
+Pracujemy na fikcyjnych papierowych znacznikach, umownych dniach i neutralnych kategoriach A, B i C. Kategorie nie są odpowiednikami typów skali klinicznej. Nie pytamy uczestników o ich własne wypróżnienia, nie zbieramy zdjęć, danych osobowych ani rzeczywistych dzienniczków. Nie wykonujemy badań przewodu pokarmowego i nie zalecamy zmian diety, leków ani preparatów przeczyszczających. Uczymy się porządkowania informacji w wywiadzie i komunikowania jej granic. W przypadku sygnałów alarmowych w realnej sytuacji pierwszeństwo ma odpowiednia profesjonalna pomoc.
+
+#### 📚 Teoria: różne wymiary wywiadu
+
+Częstość wypróżnień jest tylko jedną z cech opisu. Konsystencja, trudność, uczucie niepełnego wypróżnienia, nagłość potrzeby, nowe dolegliwości to osobne zagadnienia. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) przedstawia zaparcie jako problem mogący obejmować kilka różnych cech, uwzględniając indywidualny zwykły rytm [1]. Materiał NIDDK dotyczący biegunki także rozróżnia konsystencję oraz zmianę częstości względem zwykłego stanu [2]. Sam licznik nie wystarcza do rozpoznania przyczyny. Związki z chorobami tarczycy istnieją, lecz objawy te są nieswoiste i wymagają profesjonalnej oceny, a nie mechanicznego przypisania do osi hormonalnej [3].
+
+W opisach klinicznych spotyka się skalę formy stolca Bristol, która porządkuje konsystencję w siedmiu kategoriach. Historyczne badanie Lewis i Heaton [4] oceniało jej związek z zmianami czasu pasażu jelitowego. Późniejsze badanie walidacyjne [5] wskazuje, że przypisanie formy do kategorii jest użyteczne, lecz nie daje idealnej informacji o każdej właściwości biologicznej. Kategoria skali jest zmienną uporządkowaną, a nie pomiarem czasu pasażu w godzinach ani ilości wody. Nie należy przenosić liczbowego oznaczenia kategorii na taką wielkość fizyczną. W naszym warsztacie umyślnie nie reprodukujemy obrazów skali i posługujemy się innymi, abstrakcyjnymi symbolami.
+
+Rozróżnijmy trzy pytania. Pierwsze: ile wszystkich zdarzeń zapisano? Drugie: ile zdarzeń ma cechę C spośród tych, których kategorię znamy? Trzecie: w ilu dniach wystąpiło co najmniej jedno zdarzenie C? Ich wyniki mogą się różnić. Jedno zdarzenie należy tutaj do jednej kategorii głównej; inne cechy, np. trudność, opisujemy osobno. Dzień może zawierać wiele zdarzeń z różnymi oznaczeniami. Nie wolno więc dodawać liczby dni z kategorią A, B i C, jakby były grupami rozłącznymi.
+
+Przykład: w jednym dniu zapisano A, B i C, a w drugim tylko C. Łącznie są cztery zdarzenia, dwa z nich C, czyli 2/4 = 50%. Dni z wystąpieniem C są dwa z dwóch, czyli 100%. Procent odnosi się za każdym razem do innego zbioru. Odpowiedź „cecha C wystąpiła w połowie dni” byłaby błędna, bo 50% obliczono dla zdarzeń, nie dni. Nie interpretuje się żadnej z tych wartości jako klinicznego progu.
+
+Dodatkowo ważne jest źródło relacji. Zapis „w niedzielę nic nie zanotowano” może oznaczać, że osoba nie pamięta, zapomniała wpisać informację, nie uczestniczyła w obserwacji albo świadomie nie chciała odpowiedzieć. W żadnym z tych przypadków brak wpisu nie jest potwierdzonym zerem. Jeżeli natomiast w zamkniętym zakresie umownego dnia autor wyraźnie zaznaczył, że zdarzeń nie było, jest to obserwacja zerowa w granicach jego relacji. Rozróżnienie powinno zostać zachowane w podsumowaniu.
+
+#### 📝 Słownictwo neutralne i szacunek
+
+Wywiad dotyczący intymnych czynności wymaga wyjaśnienia celu i warunków rozmowy. W praktyce dydaktycznej używamy neutralnych sformułowań, które pozostawiają rozmówcy możliwość nieudzielenia odpowiedzi i wyboru bezpiecznego kanału komunikacji. Nie komentujemy czyjejś higieny, wartości moralnej ani sposobu życia na podstawie opisu objawu. Nie wyśmiewamy słownictwa potocznego. Jeżeli osoba opisuje trudność własnymi słowami, najpierw ustalamy jej znaczenie, zamiast zakładać, że słowo „zaparcie” albo „biegunka” przesądza o konkretnej częstości.
+
+W papierowym modelu autor zgłasza: „Zwykle było łatwiej, teraz kilka dni jest trudnych”. Uczestnik może zapytać: „Gdy mówisz o trudności, chodzi o częstość, konsystencję, uczucie niepełnego zakończenia czy jeszcze inną rzecz?”. To pytanie nie wymusza jednej odpowiedzi. Następne pytania obejmują zakres czasu i punkt odniesienia: „Którego okresu dotyczy ta zmiana?”, „Czy dotyczy każdego dnia, czy wybranych?”. W rzeczywistym wywiadzie pytania dobiera się w granicach roli i celu klinicznego. W zajęciach odpowiedzi są gotowymi fikcyjnymi kartami.
+
+| Pytanie modelowe | Pole odpowiedzi | Błąd, którego unikamy |
+|---|---|---|
+| Ile zdarzeń zapisano? | Licznik zdarzeń | Zamiana na liczbę dni |
+| W ilu dniach wystąpiło C? | Licznik dni z co najmniej jednym C | Podwójne liczenie dnia |
+| Co wiadomo o kategorii? | A, B, C albo nieustalona | Wpisanie kategorii na podstawie liczby zdarzeń |
+| Czy dzień został opisany? | Pełny, częściowy, brak danych | Przyjęcie braku wpisu za zero |
+| Czy wystąpiła trudność? | Osobne pole opisowe | Utożsamianie wszystkich cech z konsystencją |
+
+#### 🗺️ Diagram interpretacji dzienniczka
+
+~~~mermaid
+flowchart TD
+ A["Stan obecny i bezpieczeństwo"] --> B{"Czy nagłe zagrożenie?"}
+ B -->|Tak| C["Natychmiastowa pomoc"]
+ B -->|Nie w modelu| D["Rozpoznaj zakres dni i źródło"]
+ D --> E["Oddziel zdarzenia i kategorie"]
+ E --> F["Policz dni z co najmniej jednym zdarzeniem"]
+ F --> G["Nazwij mianownik oraz braki"]
+ G --> H["Przekaż opis bez diagnozy"]
+~~~
+
+Alternatywa tekstowa: najpierw bierze się pod uwagę bieżący stan oraz możliwość zagrożenia. W modelu, w którym nie ma alarmu, ustala się zakres dni i źródło. Licznik zdarzeń i kategorii oddziela się od liczby dni z cechą. Następnie nazywa się właściwe mianowniki i brakujące informacje. Wyniku nie zamienia się w rozpoznanie choroby.
+
+#### ✍️ Przykład rozwiązany krok po kroku
+
+Prowadzący przygotował cztery umowne dni, z czego tylko trzy mają pełną relację. W jednym z zapisanych dni kategoria jednego zdarzenia pozostaje nieznana. Dane są neutralną reprezentacją organizacji zapisu, nie stanem zdrowia.
+
+| Dzień | Pełność dnia | Zapis symboliczny | Informacja o trudności |
+|---|---|---|---|
+| 1 | Pełny | A, C, C | Zgłoszona przy pierwszym zdarzeniu |
+| 2 | Pełny | B, ? | Nie ustalono |
+| 3 | Pełny | Brak zdarzeń, wyraźnie zaznaczony | Nie zgłoszono |
+| 4 | Brak relacji | Nie wiadomo | Nie wiadomo |
+
+Krok 1. Mamy pięć potwierdzonych zdarzeń w pełnych dniach 1–3. Dzień 3 ma świadomie zapisane zero zdarzeń. Dzień 4 jest nieopisany, nie zerowy. Pokrycie pełnych dni wynosi 3/4 = 75%. Nie znamy całkowitej liczby zdarzeń w pełnym czterodniowym okresie.
+
+Krok 2. Kategorie A, C, C, B są znane, kategoria piątego zdarzenia pozostaje niewiadomą. Dwa spośród czterech znanych oznaczeń są C, czyli 2/4 = 50%. Wśród wszystkich pięciu potwierdzonych zdarzeń mamy co najmniej dwa C. Jeśli przyjmiemy w modelu, że nieznana kategoria musi być jedną z A, B lub C, udział C w pięciu zdarzeniach może mieścić się między 2/5 i 3/5, czyli między 40% a 60%. To granice logiczne dla odnotowanych zdarzeń, nie przedział ufności i nie informacja o dniu 4.
+
+Krok 3. Dzień 1 zawiera C, dzień 2 może zawierać C w zdarzeniu z nieznaną kategorią, dzień 3 potwierdzono jako dzień bez zdarzeń. Dzień 4 pozostaje nieznany. Wśród trzech pełnych dni liczba dni z C może wynosić od jednego do dwóch, a udział między 1/3 i 2/3. Nie jest to ta sama wielkość co udział zdarzeń C wśród znanych kategorii. Nie nazywamy dnia 2 ujemnym wyłącznie dlatego, że jednym z zapisów jest B.
+
+Krok 4. Trudność zgłoszono dla pierwszego zdarzenia w dniu 1, czyli dla A, ale nie znamy jej występowania dla wszystkich pozostałych zdarzeń. Nie należy przypisywać tej cechy każdemu C ani stwierdzać, że C nie może współwystępować z trudnością. Zapis o odczuciu i zapis konsystencji opisują odrębne aspekty.
+
+Krok 5. Krótki przekaz: „Pięć zapisanych zdarzeń w trzech pełnych dniach z czterech, dwa mają potwierdzoną kategorię C, jedna kategoria nieznana. Dzień 4 nieopisany. Kategoria C potwierdzona w jednym pełnym dniu; drugi może ją zawierać. Zgłoszono trudność przy zdarzeniu A; pozostałych informacji nie ustalono.” Taka notatka wyraźnie ogranicza rozumowanie do zakresu obserwacji i nie określa choroby.
+
+#### 🧑‍🏫 Zadania samodzielne
+
+1. Trzy pełne dni: A, C, C; B; A, C. Policz wszystkie zdarzenia, udział C w zdarzeniach i udział dni z co najmniej jednym C. Wyjaśnij różne mianowniki.
+2. Trzy pełne dni: C, ?; B, ?; potwierdzony brak zdarzeń. Oblicz udział C pośród znanych kategorii oraz logiczne granice udziału C pośród wszystkich potwierdzonych zdarzeń, zakładając kategorie A, B, C.
+3. Dziennik ma pięć dni: pierwszy zawiera dwa A, drugi jeden C, trzeci to potwierdzone zero, czwarty i piąty nieopisane. Oblicz pokrycie dni i odnotowaną liczbę zdarzeń. Czy znasz liczbę zdarzeń w całym okresie? Zaproponuj neutralne pytanie o zakres odpowiedzi.
+4. Fikcyjna relacja opisuje zmianę rytmu, nagły silny ból brzucha, znaczne krwawienie oraz utratę przytomności. Kolega chce najpierw dokładnie policzyć kategorie i stwierdzić, czy przyczyną jest tarczyca. Wyjaśnij, dlaczego takie postępowanie jest nieodpowiednie. Nie diagnozuj i nie wybieraj leczenia.
+
+#### ✅ Klucz odpowiedzi i rubryka formacyjna
+
+1. Sześć zdarzeń, trzy C, czyli 3/6 = 50%. Dni z C dwa z trzech, czyli 2/3 ≈ 66,7%. Jednego dnia występują dwa C, ale dzień w drugim liczniku pozostaje jednym dniem.
+2. Znane oznaczenia C i B dają 1/2 = 50% C wśród znanych kategorii. Łącznie cztery potwierdzone zdarzenia, w tym dwie kategorie nieznane. Minimum C to 1/4 = 25%, maksimum 3/4 = 75% przy założeniu, że każda brakująca kategoria może być C. Nie wyprowadzamy prawdopodobieństwa konkretnej wartości.
+3. Pokrycie 3/5 = 60%. Odnotowano trzy zdarzenia. Nie znamy liczby w pozostałych dwóch dniach. Pytanie: „Czy dni czwarty i piąty nie zostały zapisane, czy też masz informację o ich przebiegu? Jeśli nie pamiętasz lub nie chcesz odpowiadać, zachowamy brak.” Nie należy zamieniać nieopisanych dni w dni bez zdarzeń.
+4. Nagły silny ból, znaczne krwawienie i utrata przytomności wymagają natychmiastowej pomocy w rzeczywistym stanie zagrożenia; w Polsce 112/999 [6]. Nie czeka się na rachunek ani wyjaśnienie rodzaju objawu. Zmiana rytmu jest informacją nieswoistą, nie dowodem przyczyny endokrynologicznej. Nie wykonujemy żadnej procedury w ćwiczeniu.
+
+| Kryterium | Punkty |
+|---|---:|
+| Licznik zdarzeń i licznik dni, właściwe mianowniki | 0–3 |
+| Granice brakujących kategorii bez zgadywania | 0–3 |
+| Pokrycie oraz neutralne pytanie o zakres | 0–3 |
+| Bezpieczeństwo i nieprzekraczanie granic interpretacji | 0–3 |
+
+Trzy punkty oznaczają kompletną poprawną odpowiedź z uzasadnieniem; dwa – odpowiedź poprawną z drobnym brakiem; jeden – częściowe rozpoznanie, zero – brak prawidłowego rozpoznania. Błąd krytyczny to odraczanie pomocy w opisanym alarmie, rzeczywiste badanie lub zalecanie terapii na podstawie papierowych kategorii. Wymaga powtórki części dotyczącej bezpieczeństwa niezależnie od punktów. Ocena jest formacyjna, nie zmienia konfiguracji ocen w Moodle.
+
+#### 🌐 Źródła i materiały uzupełniające
+
+1. NIDDK, USA, angielski, publiczna informacja [Definition & Facts for Constipation](https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/definition-facts), rozróżnienie cech i indywidualnego wzorca.
+2. NIDDK, [Symptoms & Causes of Diarrhea](https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/symptoms-causes), USA, angielski, kontekst objawów i ograniczeń wnioskowania.
+3. NHS, [Overactive thyroid: symptoms](https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/) oraz [Underactive thyroid](https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/), Wielka Brytania, angielski, materiały o nieswoistości objawów.
+4. Lewis SJ, Heaton KW. [Stool form scale as a useful guide to intestinal transit time](https://pubmed.ncbi.nlm.nih.gov/9299672/), 1997, angielski, badanie pierwotne. Kontekst użyteczności skali, nie instrukcja pomiaru.
+5. [Validity and reliability of the Bristol Stool Form Scale](https://pubmed.ncbi.nlm.nih.gov/27492648/), 2016, angielski, badanie walidacyjne; ograniczenie interpretacji kategorii.
+6. [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke), Polska, polski, strona administracji publicznej, organizacja pomocy w sytuacjach nagłych.
+7. NZIP, [Zácpa](https://www.nzip.cz/rejstrikovy-pojem/54), Czechy, czeski, portal publiczny; próba porównania nazewnictwa i różnych aspektów relacji.
+8. Hunter Medical Research Institute, [Know your poo: What the numbers of the Bristol Stool Chart really mean](https://www.youtube.com/watch?v=9zfECZGhyKM), Australia, angielski, film na YouTube z 12.08.2025. Materiał do omówienia celu skali i jej ograniczeń; nie kopiujemy obrazów, nie oceniamy na jego podstawie realnej osoby.
+
+Dostępne wyniki źródłowe i opisy zweryfikowano 25.12.2026; nie odtworzono filmu ani nie przedrukowano jego zawartości. Brak w tym przebiegu dostatecznie sprawdzonych bezpośrednio związanych materiałów słowackich, rosyjskojęzycznych, chińskich, afrykańskich i z Ameryki Południowej. Symbole i wszystkie obliczenia są autorskimi modelami, a materiały zdrowotne nie są instrukcjami samodzielnego leczenia.
+
+#### 📌 Słownik
+
+Zdarzenie: pojedynczy wpis w określonym zakresie. Dzień z cechą: dzień, w którym potwierdzono co najmniej jedno takie zdarzenie. Pokrycie: stosunek pełnych dni do planowanego zakresu. Kategoria nieznana: stwierdzono zdarzenie, ale nie ustalono jego rodzaju. Brak dnia: nie ustalono nawet pełności obserwacji. Rozkład kategorii: częstości poszczególnych oznaczeń w jawnie określonym zbiorze. Dobre podsumowanie odpowiada na pytania, co zapisano, czego nie wiadomo i czego nie można wywnioskować, zachowując szacunek i bezpieczeństwo osoby.
+
 ## 9. Zaburzenia snu
 
 ### 9.1. Zakres wywiadu
