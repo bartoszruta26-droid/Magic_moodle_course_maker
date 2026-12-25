@@ -3589,7 +3589,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.1. Zdrowie fizyczne
 - Plik: `63_01_zdrowie_fizyczne.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (624 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](63_01_zdrowie_fizyczne.md)
 
 #### 63.2. Zdrowie psychiczne
 - Plik: `63_02_zdrowie_psychiczne.md`
