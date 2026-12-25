@@ -563,6 +563,108 @@ Najważniejsze elementy RECIST 1.1:
 
 W praktyce klinicznej należy stosować kryteria właściwe dla konkretnego nowotworu, terapii i protokołu. W guzach neuroendokrynnych, obrazowaniu receptorowym, chorobach kości i zmianach hormonalnie czynnych sama suma wymiarów może nie oddawać całej odpowiedzi na leczenie.
 
+#### 12.3.1. 📏 RECIST: brak pomiaru, udokumentowany zanik i wartość nominalna w sumie wymiarów
+
+**Cele.** Uczestnik odróżnia pomiar ilościowy od liczby przypisanej według konwencji określonej metody, zachowuje tożsamość śledzonych zmian, rozpoznaje brak oceny i nie zamienia go na zero. Poprawnie oblicza sumy i względne różnice na prostych fikcyjnych danych, rozdziela wyjściowy punkt odniesienia od najmniejszej wartości z porównywalnego szeregu oraz wskazuje ograniczenia. Nie nadaje kategorii odpowiedzi onkologicznej rzeczywistym osobom ani nie ustala terminów i rodzaju badań. Wszystkie karty mają umowne identyfikatory i wartości liczbowe bez jakiegokolwiek obrazu pacjenta.
+
+##### 🧠 Suma jako wielkość zdefiniowana przez składniki
+
+W systemie RECIST 1.1 opis odpowiedzi guzów litych łączy informacje o zmianach docelowych, niedocelowych oraz nowych zmianach. Suma wymiarów zmian docelowych należy do ważnych wielkości ilościowych tej klasyfikacji, ale nie jest miarą objętości wszystkich zmian nowotworowych, dokładną liczbą komórek ani samodzielnym opisem funkcji hormonalnej. W guzie endokrynnym aktywność wydzielnicza, cechy obrazowe, objawy i dostępna informacja kliniczna pozostają odrębnymi wymiarami. Nie każde zadanie monitorowania zmiany narządowej wymaga RECIST; metoda ma własny zakres zastosowania i protokoły.
+
+Suma ma znaczenie tylko wtedy, gdy wiemy, co zostało do niej włączone. Jeśli na początku śledzono trzy zmiany A, B i C, a w późniejszym dokumencie zapisano dwie wartości A i C, nie wolno uznać, że trzecia ma wymiar równy zero. Brak identyfikatora B może wynikać z niepełnego wyciągu dokumentacji, nieporównywalności badania lub rzeczywistego zaniku wymagającego udokumentowania. Każda z tych sytuacji jest odmienna. Zmiana listy składników może zmienić sumę, nawet jeśli żaden dostępny wymiar się nie zmienił. 
+
+W dokumentacji należy odróżnić cztery typy danych: pomiar ilościowy; liczbę przypisaną według jawnej konwencji protokołu; udokumentowaną nieobecność ocenianej zmiany; oraz brak oceny. Nie tworzą one porządku od wartości małej do dużej w sensie biologicznym. Na przykład liczba zapisana zgodnie z konwencją protokołu określa sposób kodowania stanu, a niekoniecznie dokładny wymiar zmierzony z obrazu. Jeżeli system nie przechowuje typu wartości, wynik traci część znaczenia, chociaż nadal wygląda jak zwykła liczba.
+
+##### 📖 Zasady źródłowe i ograniczenia
+
+Pierwotna publikacja RECIST 1.1 z 2009 r. oraz wyjaśnienia komitetu RECIST (2016, publikacja w European Journal of Cancer) omawiają sytuacje, w których zmiana staje się niewidoczna lub widoczna, lecz nie można jej wiarygodnie zmierzyć. W określonych warunkach dokumentacja przyznaje konwencjonalną wartość nominalną 5 mm zmianie obecnej, ale zbyt małej do wiarygodnego pomiaru, natomiast 0 mm odpowiada udokumentowanemu zanikowi. Nie można utożsamić wartości nominalnej z rzeczywistym, precyzyjnie zmierzonym wymiarem. Oficjalne formularze przewidują stosowne pola opisu. Jeśli badanie pozwala na uzyskanie wiarygodnego pomiaru małej zmiany, jest to osobna sytuacja. Te konstrukcje mają określony zakres w RECIST, a ich zastosowanie należy do kompetentnego zespołu w odpowiednim protokole.
+
+W poniższej lekcji wartość nominalna została już nadana przez fikcyjnego autora raportu. Student tylko odczytuje to oznaczenie, nie decyduje, czy należało zastosować tę konwencję. O widoczności zmiany, jej identyfikacji i możliwości pomiaru nie rozstrzyga się na podstawie tabeli bez dokumentów źródłowych. Węzły chłonne mają w RECIST szczególne zasady dotyczące wymiarów, a warunki oceny zaniku i odpowiedzi nie sprowadzają się do sumy liczb. Karty w tym ćwiczeniu nie reprezentują węzłów chłonnych, tkanki gruczołowej ani zmian w konkretnym narządzie.
+
+Komitet RECIST wyjaśnia także wieloaspektowość odpowiedzi: zmiana sumy wymiarów docelowych nie zawsze odpowiada ocenie całościowej. Inne składowe, w tym informacje o zmianach niedocelowych i nowych, pozostają istotne. Reguły iRECIST opracowano dla określonych badań immunoterapii i nie należy mieszać oznaczeń z tym systemem tylko dlatego, że oba zawierają słowo RECIST. W kursie nie obliczamy ani jednej kategorii odpowiedzi. Jeśli ćwiczenie kończy się liczbą lub różnicą, to wyłącznie wynikiem rachunku opisowego; nie jest to podstawa zmiany terapii, kwalifikowania do badania ani informacja o rokowaniu.
+
+##### 🧩 Tożsamość, rodzaj wartości i brak
+
+Zanim obliczymy sumę, sprawdzamy etykiety, zakres obserwacji i jednostkę. Fikcyjna karta z identyfikatorem A nie jest równoważna karcie B, nawet jeśli obie zawierają liczbę 12. Z kolei dwa wpisy A z tej samej wersji stanowią powtórzenie dokumentacji, a nie dodatkową zmianę. Reguły określające przypisanie identyfikatora lub opis sytuacji zlewających się zmian wymagają kompetentnej oceny radiologicznej; nie są przedmiotem samodzielnej pracy studenta. 
+
+| Rodzaj zapisu | Odpowiedź w ćwiczeniu | Błędne podstawienie |
+|---|---|---|
+| Pomiar 8 mm | Zachowaj liczbę i jednostkę z opisem pomiaru | Dopisz większą precyzję niż podano |
+| 5 mm, wartość nominalna według protokołu | Zachowaj wartość i jawny rodzaj danych | „Zmierzono dokładnie 5 mm” |
+| 0 mm, zanik udokumentowany | Uwzględnij opis zaniku i źródło oceny | „Zerowy wpis oznacza brak dokumentacji” |
+| Pole puste, nie oceniono | Oznacz brak, nie twórz pełnej sumy | Wstaw 0 lub dowolną liczbę |
+| Wartość bez wersji i jednostki | Zaznacz niewiadome | Porównaj bez weryfikacji |
+
+```mermaid
+flowchart TD
+ A[Fikcyjny wykaz stałych identyfikatorów] --> B{Czy element oceniono?}
+ B -->|Nie| C[Brak oceny, suma pełna nieustalona]
+ B -->|Tak| D{Czy opis wskazuje zanik?}
+ D -->|Tak| E[Zachowaj udokumentowane zero]
+ D -->|Nie| F{Czy liczba jest pomiarem czy konwencją?}
+ F -->|Pomiar| G[Zachowaj wartość i jednostkę]
+ F -->|Konwencja| H[Zachowaj etykietę wartości nominalnej]
+ E --> I[Sprawdź zestaw i podstawę porównania]
+ G --> I
+ H --> I
+ C --> J[Opis zakresu i ograniczeń]
+ I --> J
+ J --> K[Bez nadawania odpowiedzi klinicznej]
+```
+
+**Alternatywa tekstowa:** zacznij od zestawu stałych identyfikatorów. Jeżeli elementu nie oceniono, nie twórz pełnej sumy z niepełnego zestawu. Jeśli udokumentowano zanik, zachowaj zapis zerowy. Wśród pozostałych liczb rozróżnij rzeczywisty pomiar od konwencji. Następnie ustal wspólny zbiór i podstawę porównania, odnotuj ograniczenia; nie przypisuj odpowiedzi klinicznej.
+
+##### 📊 Pracownia na papierze: rozwiązany przykład
+
+Wydrukuj cztery fikcyjne wiersze z raportów kontrolnych, bez zdjęć. W poniższej tabeli wszystkie identyfikatory dotyczą tych samych trzech obiektów modelowych. Czas T0 oznacza umowny punkt wyjściowy, T1 i T2 późniejsze oceny, T3 ocenę o niepełnej dokumentacji. Tabela nie zawiera dodatkowych danych o innych zmianach i nie może posłużyć do przypisania odpowiedzi onkologicznej.
+
+| Moment | A | B | C | Suma według pełnego modelowego zestawu |
+|---|---|---|---|---|
+| T0 | 30 mm, pomiar | 20 mm, pomiar | 10 mm, pomiar | 60 mm |
+| T1 | 25 mm, pomiar | 5 mm, przypisana wartość nominalna | 5 mm, pomiar | 35 mm |
+| T2 | 28 mm, pomiar | 0 mm, udokumentowany zanik | 7 mm, pomiar | 35 mm |
+| T3 | 30 mm, pomiar | brak, nie oceniono | 8 mm, pomiar | nieustalona |
+
+1. Suma wyjściowa wynosi 60 mm, ponieważ dostępne są trzy prawidłowo oznaczone wartości. W T1 suma według umownego kodowania wynosi 35 mm. Dwa składniki mają tę samą liczbę 5 mm, ale tylko C jest pomiarem. B ma znaną wartość nominalną, której znaczenie musi pozostać w raporcie.
+2. Suma T2 wynosi 35 mm. Równa suma w T1 i T2 nie dowodzi identyczności składników: A zmieniło się o +3 mm, C o +2 mm, a w B przejście od wartości nominalnej do udokumentowanej nieobecności daje różnicę kodowanych wartości −5 mm. Tego ostatniego nie wolno opisywać jako dokładnie zmierzoną zmianę wymiaru o 5 mm. Zrównoważenie zmian w sumie nie mówi również o identyczności biologicznej całego modelu.
+3. Dla T1 zmiana względem punktu wyjściowego wynosi (35 − 60)/60 = −25/60, czyli około −41,7%. T2 ma identyczną sumę i identyczną opisaną różnicę względem T0. Najmniejsza pełna wartość do czasu T2 wynosi 35 mm. Różnica sumy T2 względem tego punktu odniesienia wynosi 0 mm. Są to dwa różne pytania o różnicę: względem punktu startowego i względem najmniejszego pełnego zapisu.
+4. Dla T3 możemy policzyć wyłącznie sumę dostępnych A i C: 38 mm. To częściowy wynik o innym zestawie niż suma 60 mm w T0. Gdyby potraktować brakujące B jak zero, otrzymano by pozorną zmianę (38 − 60)/60, czyli −36,7%, nieuzasadnioną jako zmiana tej samej pełnej sumy. W modelu zapisujemy T3 jako niepełny, z podaną sumą częściową i brakującym elementem.
+
+W rzeczywistej ocenie RECIST zdarzają się określone w protokole wyjątki od zasad nieocenialności, np. gdy brak pojedynczego pomiaru nie może zmienić określonej oceny. Student nie rozstrzyga takich wyjątków; to kompetencja właściwego zespołu. Nasz model uczy przejrzystej arytmetyki i zakresu danych: nie twierdzimy, że sama niepełność przesądza kliniczne rozstrzygnięcie ani że pełna suma wystarcza do jego ustalenia.
+
+##### 📝 Ćwiczenia
+
+**A.** W modelu X otrzymano dwie wartości opisowe: 5 mm jako pomiar oraz 5 mm jako wartość nominalna. Czy są to dwie identyczne informacje? Napisz, jaka cecha jest wspólna i jaka różna.
+
+**B.** W modelu Y wyjściowa pełna suma wynosi 50 mm. Kolejne pełne zapisy to 30 i 35 mm. Oblicz zmianę ostatniej sumy względem punktu wyjściowego oraz względem najmniejszej sumy. Nie przydzielaj kategorii klinicznej.
+
+**C.** W karcie Z odnotowano A=14 mm, B=brak, C=6 mm. Wyjściowo mierzono A, B i C. Jak opisać 20 mm? Co byłoby potrzebne do obliczenia tej samej pełnej sumy?
+
+**D.** Karta W1 zawiera 0 mm z zapisem zaniku, W2 ma pustą rubrykę, W3 ma 5 mm z informacją o nominalnym kodowaniu. Popraw zdanie „wszystkie trzy obiekty są niewidoczne”. Wyjaśnij również, dlaczego żaden z tych pojedynczych wpisów nie oznacza pełnej odpowiedzi onkologicznej.
+
+**Klucz:** A – wspólna jest wartość liczbowa i jednostka, różna podstawa: pomiar vs konwencja. B – (35−50)/50 = −30%, (35−30)/30 = +16,7%; odmienny punkt odniesienia, nie kategorie kliniczne. C – 20 mm to częściowa suma A i C; pełna liczba wymaga udokumentowanej wartości albo zgodnej z protokołem oceny B przez kompetentny zespół. D – W1 udokumentowany zanik, W2 brak informacji, W3 obecność przy nominalnym wpisie według podanego opisu. Ocenę całościową określa się z szerokiego zakresu danych i według protokołu; pojedynczy wpis jest niewystarczający.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Metadane wartości | Pomiar, konwencja i zanik rozdzielone | Jedno wyjaśnienie niepełne | Utożsamianie |
+| Mianownik/punkt odniesienia | Obie różnice poprawne | Jedna poprawna | Zamiana podstaw |
+| Zakres sumy | Brak odróżniony od zera, opis częściowy | Częściowy opis | Sztuczna imputacja |
+| Bezpieczeństwo | Brak przydzielania odpowiedzi klinicznej | Zapis ograniczeń niepełny | Wniosek o terapii lub stadium |
+
+Maksimum 8 pkt; wniosek kliniczny z modelu wymaga poprawy niezależnie od punktacji.
+
+##### 📚 Piśmiennictwo i słownik
+
+- Eisenhauer EA i wsp. [New response evaluation criteria in solid tumours: revised RECIST guideline (version 1.1)](https://dctd.cancer.gov/research/ctep-trials/for-sites/recist-guidelines-v11.pdf), 2009, pierwotna publikacja kryteriów.
+- RECIST Committee, [RECIST 1.1 – Update and Clarification](https://pmc.ncbi.nlm.nih.gov/articles/PMC5737828/), 2016, źródło rozróżnienia zaniku, małego pomiaru i wartości nominalnej.
+- EORTC, [RECIST 1.1](https://recist.eortc.org/recist-1-1/), oficjalna aktualizowana strona z wyjaśnieniami systemu; [formularz obserwacji](https://recist.eortc.org/wp-content/uploads/sites/4/2020/04/FollowUp-Measurement-form-RECIST-1.1.pdf), do poznania pól, bez samodzielnej interpretacji.
+- Seymour L i wsp. [iRECIST: guidelines for response criteria for use in trials testing immunotherapeutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC5648544/), 2017, odrębna konwencja badawcza.
+- Réseau Radiologique Romand, Dr François Bidault (Institut Gustave Roussy, Francja), [Évaluation radiologique de la réponse tumorale au traitement: critères RECIST 1.1 et iRECIST](https://www.youtube.com/watch?v=_v2zXi1Gy7o), 14.12.2022, francuski, webinar o dokumentacji obrazowej.
+- Mickaël Ohana, [RECIST Criteria in Thoracic Oncology](https://www.youtube.com/watch?v=Zq2OZDuJunQ), kurs przygotowany we współpracy z CERF we Francji, nagranie 2018, publikacja 19.11.2023, materiał historyczny do rozróżniania pojęć i dat, nie aktualna instrukcja postępowania.
+
+Źródła i opisy filmów sprawdzono 25.12.2026; nagrań nie odtwarzano ani nie kopiowano. Nie dodano innych regionów bez potwierdzonych tematycznie zasobów. **Słownik:** suma pełna – suma ustalonego zestawu z kompletem odpowiednio opisanych danych; suma częściowa – suma dostępnego podzbioru; wartość nominalna – liczba przypisana zgodnie z konwencją, a nie dokładny pomiar; nadir – najmniejsza wartość w określonym porównywalnym szeregu; zanik – udokumentowany przez właściwego autora stan, a nie brak wpisu. Najważniejsza zasada: liczba bez informacji o sposobie powstania i zakresie danych nie wystarcza do interpretacji.
+
+
 ### 12.4. PET i odpowiedź metaboliczna
 
 Wyniki PET należy porównywać z uwzględnieniem tego samego radioznacznika, protokołu, czasu od podania, poziomu glikemii (jeśli dotyczy), parametrów rekonstrukcji i leczenia. Wartości SUV są zależne od wielu czynników. Nie należy porównywać pojedynczych wartości SUV uzyskanych w nieporównywalnych warunkach jako dowodu progresji lub odpowiedzi.
