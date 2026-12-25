@@ -1,0 +1,71 @@
+::ENDO_08_11_01::Fikcyjna osoba mówi tylko: Tak, rozumiem. Jaki następny krok najtrafniej sprawdzi zrozumienie? {
+=Poprosić, by własnymi słowami opisała jeden uzgodniony krok.#Teach-back sprawdza skuteczność wyjaśnienia.
+~Wpisać pełne zrozumienie wszystkich informacji.#Samo potwierdzenie słowne nie wystarcza.
+~Zapytać: Wszystko jest jasne, prawda?#To pytanie podsuwa odpowiedź.
+}
+
+::ENDO_08_11_02::Osoba mylnie wskazuje miejsce zgłoszenia pytania. Co należy zrobić? {
+=Wyjaśnić informację inaczej i ponownie sprawdzić jej zrozumienie.#Nieporozumienie wskazuje potrzebę lepszej komunikacji.
+~Przypisać jej brak motywacji.#Nie ustalono przyczyny.
+~Oznaczyć edukację jako zaliczoną.#Nie potwierdzono poprawnego zrozumienia.
+}
+
+::ENDO_08_11_03::Osoba dobrze opisuje plan, ale nie może odczytać dokumentu na swoim urządzeniu. Co stanowi udokumentowaną przeszkodę? {
+=Brak dostępnej formy cyfrowej, mimo zrozumienia sprawdzanego zakresu.#Zrozumienie i możliwość wykonania to różne kwestie.
+~Nieznajomość wszystkich zaleceń.#Nie wynika to z relacji.
+~Na pewno brak chęci współpracy.#Bariery techniczne nie są miarą motywacji.
+}
+
+::ENDO_08_11_04::Ustalono pięć celów edukacyjnych. Cztery sprawdzono, trzy odtworzono poprawnie. Jaki odsetek wszystkich celów potwierdzono? {
+=60%, trzy z pięciu.#Mianownik obejmuje wszystkie założone cele.
+~75%, trzy z czterech.#To odsetek wśród sprawdzonych, inny wskaźnik.
+~80%, cztery z pięciu.#To odsetek celów sprawdzonych, nie poprawnych.
+}
+
+::ENDO_08_11_05::W tej samej fikcyjnej karcie trzy z czterech sprawdzonych celów są poprawne. Co oznacza 75%? {
+=Odsetek poprawnych wśród czterech sprawdzonych celów.#Nie rozstrzyga piątego celu.
+~Odsetek realnie wykonanych czynności.#Nie podano wykonania.
+~Potwierdzenie całego planu.#Jeden sprawdzony i jeden niesprawdzony cel pozostają otwarte.
+}
+
+::ENDO_08_11_06::W grupie 20 osób 15 potwierdziło zrozumienie, pozostałych pięciu nie sprawdzono. Jaki jest status tych pięciu? {
+=Niezweryfikowane zrozumienie.#Brak weryfikacji nie jest potwierdzeniem niezrozumienia.
+~Na pewno nie rozumieją.#Nie wykonano sprawdzenia.
+~Na pewno rozumieją.#Również tego nie ustalono.
+}
+
+::ENDO_08_11_07::Sześć osób zgłasza wykonanie czynności organizacyjnej, cztery inne mają niezależny zapis, a dwie mają nieznany status. Ile osób ma niezależnie udokumentowane wykonanie? {
+=Cztery.#Zapis niezależny od relacji dotyczy czterech osób.
+~Dziesięć.#To liczba dostępnych relacji lub niezależnych zapisów łącznie.
+~Dwanaście.#Dwa statusy są nieznane.
+}
+
+::ENDO_08_11_08::W rejestrze 10 osób poprawnie wyjaśniło plan, a 10 potwierdzono wykonanie. Nie podano powiązania rekordów. Co można odnotować? {
+=Dwie równe liczebności bez potwierdzenia, że dotyczą tych samych osób.#Nie znamy przecięcia zbiorów.
+~Te same osoby zrozumiały i wykonały.#Równe liczebności nie określają tożsamości.
+~Na pewno żadna z osób nie należy do obu zbiorów.#Brak informacji nie wyklucza przecięcia.
+}
+
+::ENDO_08_11_09::Dwa dokumenty zawierają różne instrukcje terapii. Jakie działanie pozostaje w zakresie kursanta? {
+=Zachować obie wersje i przekazać pytanie właściwemu zespołowi.#Nie rozstrzygać leczenia bez uprawnień.
+~Wybrać nowszy bez sprawdzenia.#Data sama nie potwierdza aktualności decyzji.
+~Uśrednić obie instrukcje.#Nie jest to bezpieczna metoda uzgadniania planu.
+}
+
+::ENDO_08_11_10::Osoba prawidłowo wyjaśnia plan w symulacji. Czy jest to dowód, że leczenie klinicznie działa? {
+=Nie, to potwierdzenie sprawdzonego zrozumienia.#Skuteczność leczenia wymaga właściwej oceny.
+~Tak, poprawna wypowiedź dowodzi efektu leczenia.#To różne wyniki.
+~Tak, jeśli osoba szybko odpowiedziała.#Szybkość odpowiedzi nie jest wynikiem klinicznym.
+}
+
+::ENDO_08_11_11::Osoba preferuje większy druk i wolniejszą rozmowę. Jaka jest odpowiedź zgodna z dostępnością? {
+=Sprawdzić możliwość czytelnej formy i dostosować tempo wyjaśniania.#Uwzględniamy rzeczywiste potrzeby.
+~Przekazać wyłącznie mały wydruk.#To pomija zgłoszoną barierę.
+~Zrezygnować z edukacji.#Preferencja nie wyklucza uczenia.
+}
+
+::ENDO_08_11_12::Film z internetu przedstawia ogólną edukację o chorobie. Jak ocenić sprzeczny z nim indywidualny plan w fikcyjnej karcie? {
+=Zachować pytanie do uprawnionego zespołu i nie zmieniać planu na podstawie filmu.#Materiał ogólny nie zastępuje indywidualnej oceny.
+~Przyjąć film, jeśli ma dużo odsłon.#Popularność nie jest dowodem właściwości dla danej osoby.
+~Wykreślić oba źródła z dokumentacji.#Zachowujemy informacje i niepewność.
+}
