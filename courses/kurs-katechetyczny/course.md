@@ -4907,7 +4907,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 89.6. Tradycje rodzinne
 - Plik: `89_06_tradycje_rodzinne.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (685 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](89_06_tradycje_rodzinne.md)
 
 #### 89.7. Błogosławieństwa domowe
 - Plik: `89_07_blogoslawienstwa_domowe.md`
