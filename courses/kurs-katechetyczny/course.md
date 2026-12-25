@@ -1162,7 +1162,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 19.4. Nauczanie, misja i budowanie wspólnoty
 - Plik: `19_04_nauczanie_misja_i_budowanie_wspolnoty.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](19_04_nauczanie_misja_i_budowanie_wspolnoty.md)
 
 #### 19.5. Obrządek Tomaszowy — interpretacja źródłowa
 - Plik: `19_05_obrzadek_tomaszowy_interpretacja_zrodlowa.md`
