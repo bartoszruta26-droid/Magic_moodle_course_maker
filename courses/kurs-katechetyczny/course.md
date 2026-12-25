@@ -2779,7 +2779,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.22. Znak pokoju
 - Plik: `46_22_znak_pokoju.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](46_22_znak_pokoju.md)
 
 #### 46.23. Łamanie chleba
 - Plik: `46_23_lamanie_chleba.md`
