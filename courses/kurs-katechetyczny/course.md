@@ -2767,7 +2767,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.21. Modlitwa Pańska
 - Plik: `46_21_modlitwa_panska.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](46_21_modlitwa_panska.md)
 
 #### 46.22. Znak pokoju
 - Plik: `46_22_znak_pokoju.md`
