@@ -74,6 +74,113 @@ Są to odrębne funkcje:
 
 Pacjent może wykrywać zapach, ale nie umieć go nazwać. Przyczyną może być zaburzenie funkcji węchowej, ograniczone doświadczenie z danym zapachem, bariera językowa, afazja, zaburzenia pamięci semantycznej lub ogólne zaburzenia poznawcze. Sama niezdolność nazwania zapachu nie dowodzi anosmii.
 
+#### 2.4.1. 🧠 Wykryć sygnał, rozróżnić wzorzec, nazwać kategorię — różne zadania, różne ograniczenia
+
+**Cel:** uczestnik potrafi odróżnić trzy składowe oceny węchu, wskazać wpływ znajomości etykiet oraz formatu odpowiedzi na liczbę poprawnych wyborów i przygotować przejrzystą notatkę o nieporównywalności dwóch wersji zadania. Uczy się także odróżniać wynik bliski poziomowi przypadkowych odpowiedzi od dowodu całkowitej utraty funkcji. Czas przewidywany: 55–70 minut.
+
+**Zakres bezpieczeństwa:** wszystkie poniższe próby są papierowym modelem pojęciowym, a nie testem węchu u ludzi. Wykorzystujemy wyłącznie litery, figury lub gotowe fikcyjne tabele. Nie stosujemy rzeczywistych substancji zapachowych, drażniących ani chemicznych, nie zbliżamy niczego do twarzy, nie wykonujemy badania drożności nosa, nie oceniamy innych uczestników i nie ustalamy rozpoznania. Papierowy model nie zastępuje walidowanego narzędzia klinicznego i nie uprawnia do interpretacji wyniku konkretnej osoby.
+
+##### A. Dlaczego odpowiedzi w zadaniach węchowych dotyczą różnych funkcji
+
+Węch obejmuje nie tylko odbiór bodźca chemicznego. W procesie świadomego postrzegania sygnał zostaje przetworzony, zintegrowany z doświadczeniem oraz porównany z reprezentacjami w pamięci. Wynik zadania psychofizycznego odzwierciedla zarówno informację sensoryczną, jak i wymagania stawiane przez zadanie. Można zatem wykonać poprawnie jedno zadanie, a mieć trudność z innym, bez konieczności przyjmowania jednego wyjaśnienia wszystkich obserwacji.
+
+Wykrywanie dotyczy tego, czy sygnał jest odczuwany. W rzeczywistej ocenie progu wykrywania bada się zdolność reagowania na bodźce o zróżnicowanej intensywności w warunkach określonych przez konkretne narzędzie. W naszym modelu jedynie rozpoznajemy, czy karta zawiera ustalony umowny znacznik. Nie wyznaczamy progu klinicznego.
+
+Dyskryminacja wymaga rozróżnienia wzorców. Nie trzeba koniecznie znać ich zwyczajowej nazwy. W modelu uczestnik może rozróżnić dwie figury geometryczne i wskazać odmienny wzorzec bez wiedzy, jak nazywa go autor słownika. W prawdziwych badaniach również to zadanie może być uwarunkowane uwagą, pamięcią roboczą, zrozumieniem instrukcji, zmęczeniem i wcześniejszym doświadczeniem. Nie jest więc czystą miarą jednej izolowanej funkcji nerwowej.
+
+Identyfikacja wiąże postrzegany wzorzec z nazwą lub kategorią. Jeżeli nazwy są proponowane, dochodzi wymaganie wyboru spośród określonych odpowiedzi. Jeżeli odpowiedź ma być otwarta, uczestnik musi sam odnaleźć właściwe słowo. Osoba może rozpoznawać coś jako znajome, lecz nie pamiętać nazwy. Może również przypisać kategorię na podstawie części informacji, chociaż dokładne źródło pozostaje nieznane. Różne formy zadań nie są wymienne.
+
+Nie należy utożsamiać słabego wyniku identyfikacji z całkowitym brakiem węchu. Współczesne opracowania dotyczące zaburzeń węchu, w tym konsensus ICAR:Olfaction z 2022 r. i stanowisko z 2023 r., omawiają zastosowanie standaryzowanych metod psychofizycznych oraz rolę kontekstu i wcześniejszego doświadczenia w rozpoznawaniu nazw. W dalszej ocenie klinicznej wynik takiego narzędzia jest interpretowany wraz z jego zakresem, normami, wywiadem i innymi danymi. Papierowa ilustracja pomaga zrozumieć rozbieżności, lecz nie wyznacza sposobu dalszego postępowania u konkretnego pacjenta.
+
+##### B. Format odpowiedzi wpływa na prawdopodobieństwo trafienia
+
+Porównajmy dwa rodzaje arkuszy. Arkusz O wymaga wpisania dowolnego słowa, a arkusz W zawiera cztery konkretne możliwości, z których dokładnie jedna jest poprawna. W O uczestnik musi wytworzyć odpowiedź, w W może ją rozpoznać wśród podpowiedzianych kategorii. Zmiana formatu może wpłynąć na wynik nawet wtedy, gdy informacja sensoryczna i jej rozpoznawanie są w danym modelu takie same.
+
+W czysto matematycznym modelu, w którym losujemy jedną z czterech jednakowo prawdopodobnych odpowiedzi, niezależnie w każdym pytaniu, prawdopodobieństwo przypadkowego trafienia wynosi 1/4. Dla ośmiu takich niezależnych zadań wartość oczekiwana liczby trafień wynosi 8×1/4=2. Dla analogicznej wersji z dwiema możliwościami wynosi 8×1/2=4. Wartość oczekiwana nie jest gwarantowanym wynikiem każdej serii. Jednemu losowaniu może towarzyszyć zero trafień, innemu kilka albo wszystkie.
+
+Nie wolno interpretować różnicy między wynikiem 5/8 i oczekiwaną liczbą 2 jako dokładnej liczby wykrytych bodźców. Nie wiemy, które pozycje zostały rozwiązane dzięki rozpoznaniu, a które przypadkiem. W prawdziwym zadaniu znane etykiety, częściowa wiedza, preferencje odpowiedzi i podobieństwo kategorii mogą naruszać idealizujące założenia jednakowego prawdopodobieństwa opcji. Na podstawie takiej prostej symulacji nie rozpoznajemy anosmii, nie orzekamy o intencjach odpowiadającego i nie ustalamy klinicznych wartości granicznych.
+
+W odpowiedzi otwartej nie ma z góry czterech ustalonych możliwości. Prawdopodobieństwo losowego trafienia nie ma więc prostej wartości 1/4. Może również istnieć kilka poprawnych określeń synonimicznych, zależnie od zasad konkretnego arkusza. Zmiana listy odpowiedzi lub sposobu punktowania synonimów oznacza zmianę zadania, a nie jedynie zmianę czcionki lub prezentacji.
+
+##### C. 🌍 Znajomość kategorii i adaptacja językowa
+
+Dwa arkusze mogą posługiwać się poprawnie przetłumaczonymi słowami, lecz różnić się tym, jak często dane kategorie występują w doświadczeniu życiowym osób odpowiadających. Przykład bez rzeczywistych zapachów: w fikcyjnej społeczności P zbiory kształtów określa się jako „klin”, „obręcz”, „most” i „wachlarz”. W społeczności Q używa się dla identycznych kształtów innych nazw. Osoba z Q może poprawnie grupować symbole i jednocześnie nie znać przypisań słownikowych P. Błąd w odpowiedzi nie jest dowodem niewidzenia symbolu.
+
+W polskim badaniu Sorokowskiej i Hummela z 2014 r. oceniano przydatność baterii Sniffin' Sticks i dostosowano część identyfikacyjną, uwzględniając dane normatywne. Opracowanie to pokazuje, że przygotowanie wersji kulturowej jest zadaniem badawczym, nie zwykłą zamianą słów przez tłumacza. W Chinach opracowano m.in. narzędzie CSIT (publikacja 2019) i COIT (2021), wykorzystując znajomość kategorii oraz badania walidacyjne. Wyniki nie uzasadniają przewagi jednej populacji nad inną: narzędzia mogą w różnym stopniu odpowiadać posiadanemu doświadczeniu. Nie przepisujemy ich pozycji ani wartości progowych do naszego arkusza.
+
+Nawet dyskryminacja pozbawiona otwartego nazywania może zależeć od innych czynników. Odrębne badanie porównawcze udziału polskiej i boliwijskiej społeczności, opublikowane w 2014 r., wskazuje na znaczenie kontekstu poznawczego, doświadczeń oraz warunków zadania. Nie wolno przedstawiać tego wyniku w sposób stereotypizujący. Używając dowolnego narzędzia, należy oddzielić dostosowanie komunikacyjne od udokumentowanej walidacji psychometrycznej. Wersja przyjazna językowo jest ważna dla dostępności, lecz fakt, że uczestnik rozumie słowa, nie potwierdza jeszcze porównywalności wyników z pierwotną wersją.
+
+##### D. 🗺️ Diagram: od celu zadania do ograniczeń interpretacji
+
+```mermaid
+flowchart TD
+A["Zadanie: co ma zostać ocenione?"] --> B["Wykrywanie: czy jest sygnał?"]
+A --> C["Dyskryminacja: czy różni się wzorzec?"]
+A --> D["Identyfikacja: jaka etykieta pasuje?"]
+D --> E["Język, znajomość kategorii, pamięć i format odpowiedzi"]
+B --> F["Zapis wyniku, wersji i warunków"]
+C --> F
+E --> F
+F --> G["Zastrzeżenia: bez rozpoznania z pojedynczego wyniku"]
+```
+
+**Tekst alternatywny:** zacznij od celu zadania. Wykrywanie dotyczy obecności sygnału, dyskryminacja rozróżnienia wzorca, a identyfikacja przypisania odpowiedniej etykiety. Przy identyfikacji zwróć uwagę na język, znajomość kategorii, pamięć i format odpowiedzi. We wszystkich wariantach zapisz typ zadania, wersję, warunki oraz ograniczenia. Nie zamieniaj pojedynczego wyniku w rozpoznanie.
+
+##### E. 🧮 Przykład rozwiązany krok po kroku
+
+Prowadzący przygotował osiem fikcyjnych pozycji z symbolami oraz umowny słownik czterech kategorii. Wyniki dwóch modeli zapisano z jednego środowiska dydaktycznego. A i B nie są osobami; to dwa wymyślone zestawy odpowiedzi. Zakładamy na potrzeby przykładu, że liczba wykonanych pozycji w każdym wariancie wynosi 8.
+
+| Typ zadania | Model A | Model B |
+|---|---:|---:|
+| Wykrywanie znacznika | 8/8 | 8/8 |
+| Dyskryminacja wzorca | 7/8 | 7/8 |
+| Nazwa bez podpowiedzi | 3/8 | 6/8 |
+| Nazwa spośród czterech możliwości | 6/8 | 7/8 |
+
+Krok 1. Przeczytaj wyniki osobno. Wykrywanie i dyskryminacja w tym modelu mają takie same wyniki, różnią się zadania identyfikacji. Nie sumuj czterech wierszy w jeden wskaźnik ogólnej funkcji.
+
+Krok 2. Porównaj wyniki nazewnicze A: 3/8 bez podpowiedzi, 6/8 z opcjami. Różnica arytmetyczna wynosi trzy trafienia albo 37,5 punktu procentowego. To jednak porównanie dwóch formatów, nie pomiar zmiany funkcji w czasie. A nie został oceniony w ponownej identycznej próbie. W modelu nie znamy przyczyn rozbieżności.
+
+Krok 3. Oblicz oczekiwany poziom trafień w ośmiu idealizowanych czteroopcyjnych losowaniach: 2. Wynik 6 nie oznacza, że dokładnie cztery odpowiedzi były „prawdziwie rozpoznane”, a dwie zgadnięte. Matematyczna średnia hipotetycznych losowań nie jest oznaczeniem poszczególnych odpowiedzi.
+
+Krok 4. Opisz różnicę: „W modelu A wykrywanie, dyskryminacja oraz identyfikacja mają odrębne wyniki. Identyfikacja jest wyższa przy odpowiedziach z listy niż przy nazwach otwartych. Znajomość etykiet i wymagania zadania nie są w pełni opisane, a dwóch formatów nie można utożsamiać. Model nie jest klinicznym testem węchu”. Zapisuj źródło różnicy jako hipotezę o zadaniu, nie pewnik o funkcji nerwowej.
+
+##### F. ✍️ Praktyka samodzielna na modelach
+
+1. **Losowanie.** Arkusz C zawiera 12 pozycji o trzech jednakowo prawdopodobnych opcjach, arkusz D 12 pozycji o czterech. Zakładamy niezależne, czysto losowe wybory. Oblicz obie wartości oczekiwane liczby trafień. Czy 4 poprawne wybory w C dowodzą, że wszystkie odpowiedzi zgadnięto?
+2. **Zmiana etykiet.** Arkusz E ma 10 pozycji, a punktacja wynosi 5/10 dla słownika X i 8/10 dla słownika Y. W obu wariantach fikcyjny model poprawnie rozróżnia wszystkie figury. Słownik Y zawiera określenia bardziej znajome danemu hipotetycznemu odbiorcy. Wyjaśnij różnicę między wynikiem zadania a twierdzeniem o poprawie zdolności rozróżniania wzorców.
+3. **Niepełny zapis.** W wersji F udokumentowano sześć poprawnych odpowiedzi, dwie błędne i cztery pozycje niewykonane. Ustal, ile pozycji z 12 było wykonanych; oblicz udział poprawnych w wykonanych. Wyjaśnij, dlaczego nie wolno bez znajomości reguł oceny przypisać czterem niewykonanym pozycjom klinicznego znaczenia „braku węchu”.
+4. **Notatka metodyczna.** Model G ma niską liczbę prawidłowych nazw w odpowiedzi otwartej, lecz brak zapisu z zadania wykrywania. Opracuj zwięzły komentarz zawierający typ zadania, brakujący wynik, co najmniej dwa czynniki inne niż sam odbiór bodźca i ograniczenie wnioskowania. Nie proponuj przeprowadzania rzeczywistego testu ani diagnozy.
+
+##### G. ✅ Odpowiedzi i rubryka
+
+1. C: 12×1/3=4, D: 12×1/4=3. Są to wartości oczekiwane, a nie przypisanie źródła odpowiedzi. Cztery poprawne odpowiedzi w C mogą wystąpić przy wielu sposobach udzielania odpowiedzi. Nie istnieje podstawa do przypisania każdej odpowiedzi przypadkowemu wyborowi.
+2. Różnica wynosi 3 poprawne odpowiedzi, czyli 30 punktów procentowych. Arkusz Y zmienia dostępny słownik, a model dyskryminuje wszystkie figury w obu warunkach. Większy wynik identyfikacji nie dowodzi poprawy zdolności rozróżniania. Znajomość etykiet może stanowić wyjaśnienie, ale towarzyszące warunki i kolejność pozostają istotne.
+3. Wykonano 8/12 pozycji. Wśród wykonanych 6/8=75% poprawnych. Udział 6/12=50% wszystkich zaplanowanych pozycji odpowiada innemu pytaniu; nie jest automatycznie wynikiem walidowanego testu. Cztery niewykonane pozycje mają nieustalony status odpowiedzi, nie udokumentowany brak percepcji.
+4. Przykład: „Zapis dotyczy otwartego nazywania kategorii i nie obejmuje wyniku wykrywania. Na odpowiedź mogą wpływać znajomość kategorii i dostęp do słownictwa; sposób zadania i stan funkcji nie są tożsame. Nie można ustalić braku węchu na podstawie tej karty”. Nie należy przesądzać, że czynniki te rzeczywiście były przyczyną.
+
+| Kryterium | Punkty |
+|---|---:|
+| Oczekiwane trafienia i rozpoznanie ograniczenia modelu losowego | 0–2 |
+| Rozróżnienie zmiany słownika i zdolności dyskryminacji | 0–2 |
+| Prawidłowy mianownik i zachowanie statusu niewykonanych | 0–2 |
+| Komentarz oddzielający obserwację, ograniczenie, hipotezę i rozpoznanie | 0–2 |
+
+Przyznaj 2 punkty za kompletne wykonanie kryterium, 1 za częściowo poprawne z zachowaniem bezpieczeństwa interpretacji i 0 za brak lub zasadniczy błąd. Wynik 7–8 wskazuje opanowanie celu ćwiczenia, 5–6 wymaga informacji zwrotnej, niższy wynik powtórzenia na nowym zestawie figur. Nie jest to kliniczna klasyfikacja funkcji węchu ani ustawienie ocen Moodle. 
+
+##### H. 📚 Słownik i źródła
+
+**Wykrywanie** — odpowiedź o obecności sygnału. **Dyskryminacja** — rozróżnienie wzorców. **Identyfikacja** — przypisanie nazwy/kategorii. **Odpowiedź wymuszona wyborem** — zadanie z ustalonymi opcjami. **Wartość oczekiwana** — średnia teoretyczna przy powtarzanych doświadczeniach z określonymi prawdopodobieństwami. **Adaptacja kulturowa** — przygotowanie wariantu narzędzia odpowiedniego dla danej populacji, wymagające zbadania jego właściwości. **Walidacja** — ocena podstaw do interpretacji wyniku w zamierzonym zastosowaniu. Zapamiętaj: nazwać nie znaczy jedynie wykryć; lepiej nazwać w innym formacie nie znaczy wyzdrowieć; brak wykonanego zadania nie jest wynikiem ujemnym.
+
+- [ICAR:Olfaction 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC12261282/) — międzynarodowy konsensus, angielski, przegląd narzędzi i ograniczeń oceny; [Position paper on olfactory dysfunction: 2023](https://www.research.unipd.it/retrieve/74e71f3f-e0c3-4e21-911e-25ae14e174f9/position.pdf#page=43), wielonarodowy zespół, angielski, zakres psychofizycznej oceny i znajomości bodźców.
+- [Sorokowska i Hummel, Polska wersja testu Sniffin' Sticks](https://pubmed.ncbi.nlm.nih.gov/25168274/), Polska/Niemcy, publikacja 2014, polski, dostępne angielskie streszczenie; adaptacja i normalizacja.
+- [Development of the Chinese Smell Identification Test](https://pubmed.ncbi.nlm.nih.gov/30715263/), Chińska Akademia Nauk, 2019, angielski; [Development of Chinese odor identification test](https://pmc.ncbi.nlm.nih.gov/articles/PMC8039711/), Capital Medical University, 2021, angielski; obie prace są źródłami przykładu adaptacji, nie podstawą domowego badania.
+- [Cross-Cultural Administration of an Odor Discrimination Test](https://pmc.ncbi.nlm.nih.gov/articles/PMC4037584/), polsko-boliwijskie badanie porównawcze, 2014, angielski; przykład ograniczeń dyskryminacji. [Normative Data of Subjective Olfactory Tests for the Czech Population](https://www.orlaf.cz/en/journals/otorhinolaryngology-and-phoniatrics/2011-3/normative-data-of-subjective-olfactory-tests-for-the-czech-population-36155?hl=cs), Czechy, 2011, czeski, badanie normatywne.
+- [Harvard Museum of Natural History / Harvard Brain Science Initiative, Olfaction in Science and Society](https://www.youtube.com/watch?v=J-LQoqBQ8T4), USA, około 2020, angielski, rozmowa Catherine Dulac, Venkatesha Murthy'ego i Dawn Goldworm o percepcji i doświadczeniu. [European Rhinologic Society, Smell and Taste Disorders](https://www.youtube.com/watch?v=etARWy_tEWU), 20.04.2023, angielski, webinar towarzystwa; wyłącznie kontekst rozróżniania problemów. [ROSE H2020, Outreach videos](https://rose-h2020.eu/outreach/), UE, lista międzynarodowych wystąpień, w tym Thomasa Hummela z TU Dresden; dalsza edukacja, nie instrukcja postępowania.
+
+Sprawdzono adresy i dostępne opisy 25.12.2026, nagrań nie odtwarzano. Nie potwierdzono trafnego otwartego filmu w językach rosyjskim i słowackim; nie podano przypuszczalnych odnośników. Żadne pozycje komercyjnego testu, chronione materiały ani rzeczywiste dane osób nie zostały skopiowane. Materiały edukacyjne pozostają oddzielone od źródeł dowodów klinicznych.
+
+
 ### 2.5. Węch a smak
 
 W codziennym języku pacjenci często mówią o „utracie smaku”, gdy w rzeczywistości utracili węch. Smak właściwy (gustacja) obejmuje przede wszystkim rozpoznawanie jakości słodkiej, słonej, kwaśnej, gorzkiej i umami. Pełne doznanie smaku potrawy, określane jako smakowitość lub profil aromatyczno-smakowy, powstaje przy współudziale węchu retronazalnego, czucia w jamie ustnej, temperatury i konsystencji.
