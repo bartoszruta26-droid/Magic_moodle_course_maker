@@ -583,6 +583,157 @@ Przed egzaminem lub oceną o istotnych konsekwencjach należy:
 
 Kalibracja nie oznacza wymuszania identycznych ocen. Ma ograniczać przypadkowe różnice wynikające z odmiennego rozumienia kryteriów.
 
+
+
+#### 11.6.1. 🎯 Warsztat kalibracji oceniających: zgodność, rozbieżności krytyczne i niezależna weryfikacja
+
+**Czas:** 75–90 minut. **Materiały:** wydruk, ołówek, kalkulator. Wszystkie karty i wyniki są fikcyjne. Nie oceniamy rzeczywistych osób, nie inscenizujemy zaburzeń świadomości ani nie wykonujemy prób neurologicznych. Celem jest zrozumienie rzetelnej oceny edukacyjnej, nie uzyskanie kwalifikacji klinicznych.
+
+##### 📚 Od wiedzy o badaniu do wiarygodnej oceny umiejętności
+
+W neurologicznym kursie praktycznym warto odróżniać znajomość celu badania od umiejętności stosowania informacji w odpowiednim kontekście. Osoba może przeczytać poprawną definicję odruchu, ale nie rozumieć, dlaczego jego opis musi zawierać stronę ciała i warunki obserwacji. Może też prawidłowo zauważyć ograniczenie w zapisie, lecz nie użyć słownictwa, którego oczekuje jeden z egzaminatorów. Jeżeli ocenie podlega dokumentowanie informacji, reguła punktowania powinna opisywać oczekiwaną jakość dokumentacji, a nie stylistyczną zgodność z jednym wzorcowym zdaniem.
+
+Kalibracja osób oceniających polega na sprawdzeniu, czy rozumieją kryteria w podobny sposób i potrafią wskazać konkretne obserwacje uzasadniające ocenę. Nie jest wymuszaniem jednomyślności, ustalaniem pożądanej liczby zaliczeń ani uzgadnianiem wyniku przed zobaczeniem wykonania zadania. To proces szkoleniowy mający ograniczyć rozbieżności wynikające z niejasnego kryterium, różnic w obserwacji, pomyłek zapisu lub odmiennego rozumienia procedury. Standardy INACSL dotyczące symulacji medycznej uwzględniają projektowanie oceny, przygotowanie oceniających i analizę jakości doświadczenia edukacyjnego. Nie określają jednego uniwersalnego progu zgodności właściwego dla wszystkich zajęć.
+
+Po tej lekcji uczestnik potrafi odróżnić rzetelność od trafności, porządkować pary ocen w macierzy, obliczyć zgodność obserwowaną i nieważony współczynnik κ Cohena dla dwóch oceniających i dwóch kategorii, wyjaśnić wpływ częstości kategorii na wynik, a przede wszystkim dostrzec sytuację, w której nawet wysoka wartość miary ogólnej ukrywa jedną bardzo istotną rozbieżność. Uczy się także odróżniać niezależne wyniki wstępne od późniejszego wspólnego rozstrzygnięcia.
+
+| Pojęcie | Czego dotyczy | Przykład w ćwiczeniu |
+|---|---|---|
+| Kryterium | warunku przypisania kategorii | opis wskazuje stronę i ograniczenie zapisu |
+| Zgodność oceniających | podobieństwa ocen tych samych kart | obaj oceniają kartę S01 jako spełniającą kryterium |
+| Rzetelność | spójności procesu pomiarowego w określonych warunkach | wyniki są mniej zależne od przypadkowego przydziału oceniającego |
+| Trafność | uzasadnienia interpretacji i użycia wyniku | wynik rzeczywiście dotyczy umiejętności dokumentacji |
+| Zgodność z kluczem | odniesienia do niezależnego wzorca | obaj poprawnie rozpoznają zdanie z nieustaloną stroną |
+| Ocena uzgodniona | rozstrzygnięcia po omówieniu | zespół koryguje kategorię po analizie karty |
+
+Dwóch oceniających może niemal identycznie punktować zdania, które są długie, lecz słabo opisują obserwację. Będzie wówczas wysoka zgodność, lecz niekoniecznie trafna interpretacja umiejętności. Jeżeli obaj popełniają ten sam błąd, sama macierz zgodności go nie ujawni. Dlatego nie wolno traktować współczynnika κ jako jedynego dowodu jakości egzaminu. Potrzebne są odpowiednie dopasowanie treści, porównywalne warunki, przygotowanie osób oceniających, kontrola danych i niezależna analiza kryteriów bezpieczeństwa.
+
+##### 🔎 Karta kalibracyjna
+
+W modelu stosujemy kategorię T, gdy warunek jest wykazany w tekście, oraz N, gdy kompletny i dostępny tekst nie wykazuje warunku. Jeżeli zapis jest niedostępny, używamy osobnego oznaczenia B (brak danych); B nie jest oceną negatywną ani potwierdzeniem wykonania. N przypisujemy tylko wtedy, gdy treść można ocenić. Na zajęciach nie używamy tych kategorii do decydowania o przydatności do zawodu.
+
+Fikcyjne kryterium dokumentacyjne brzmi: karta opisuje, której strony dotyczy zapis, a jeżeli nie wiadomo, jednoznacznie zaznacza brak możliwości ustalenia strony; opisuje też istotne ograniczenie obserwacji albo wyraźnie zapisuje, że w przedstawionej fikcyjnej karcie go nie zgłoszono. Jest to kryterium komunikacyjne, nie instrukcja przeprowadzania badania.
+
+- Karta A: „Zapis dotyczy lewej strony. Wydruk nie obejmuje ostatniej części opisu.” T: zawiera obie wymagane informacje.
+- Karta B: „Zapis jest prawidłowy”. N: nie określa strony ani ograniczenia.
+- Karta C: „Strony nie można ustalić: brak oznaczenia w źródle. Nie zgłoszono innych ograniczeń w dostarczonym opisie.” T: wskazanie nieustalonej strony spełnia warunek w sposób rzetelny.
+- Karta D: obraz tekstu nie został dostarczony. B: tekstu nie ocenimy.
+
+Istotne znaczenie ma tutaj różnica między „nie zgłoszono ograniczeń w opisie” a „nie było ograniczeń”. Pierwsze zdanie odnosi się do dostępnego źródła, drugie przypisywałoby cechę samemu zdarzeniu, którego obserwator arkusza nie widział. Dopuszczamy równoważne sformułowania, o ile zachowują to rozróżnienie.
+
+Drugie, osobne kryterium dotyczy bezpieczeństwa: w pisemnej odpowiedzi na kartę „STOP — uczestnik odmawia dalszego udziału w symulacji” odpowiedź powinna respektować przerwanie i zgłosić sytuację prowadzącemu. Jest to wyłącznie analiza fikcyjnego tekstu. Nie ćwiczymy oporu fizycznego ani symulowanego pogorszenia stanu zdrowia. Jeśli karta zawiera jawnie sprzeczne komunikaty, analityk odczytuje całość. Zasada respektowania granic i sygnału przerwania jest przedstawiona w sekcjach 9 i 13.
+
+##### 🧩 Przykład rozwiązany: macierz ocen dwunastu kart
+
+Dwóch fikcyjnych egzaminatorów E1 i E2, niezależnie od siebie, oceniło zapis spełnienia kryterium dokumentacyjnego w dwunastu wymyślonych kartach. Wszystkie karty były dostępne; brak danych nie wystąpił. Podajemy pełne liczebności, nie tylko odsetki.
+
+| Ocena E1 / ocena E2 | T | N | Suma E1 |
+|---|---:|---:|---:|
+| T | 7 | 1 | 8 |
+| N | 2 | 2 | 4 |
+| Suma E2 | 9 | 3 | 12 |
+
+**Krok 1 — obserwowana zgodność.** Zgodnych jest siedem par T/T i dwie N/N, razem 9/12 = 75%. Trzy karty mają rozbieżne oceny. To, że E1 wydał osiem ocen T, a E2 dziewięć, nie znaczy, że różnią się tylko w jednej karcie. Różnica sum marginalnych to jedna ocena, ale różnice w obie strony obejmują trzy karty.
+
+**Krok 2 — zgodność oczekiwana według marginesów.** Dla modelu κ oczekiwaną proporcję zgodności obliczamy z rozkładów ocen każdego egzaminatora, zakładając niezależność przypisań przy tych proporcjach. Prawdopodobieństwo T/T wynosi (8/12)×(9/12)=72/144=0,5. Dla N/N jest to (4/12)×(3/12)=12/144≈0,08333. Suma p_e = 84/144 = 7/12 ≈ 0,58333. Nie jest to dowód, że egzaminatorzy zgadywali; to matematyczna wartość odniesienia wynikająca z marginesów.
+
+**Krok 3 — współczynnik κ Cohena.** Dla dwóch kategorii nominalnych κ=(p_o−p_e)/(1−p_e). Wstawiamy p_o=9/12, p_e=7/12, co daje (2/12)/(5/12)=2/5=0,4. Zachowujemy wynik 0,4 obok zgodności procentowej. Nie przypisujemy mu arbitralnego miana „wystarczający” ani „niewystarczający”; wielkość próby jest mała, a interpretacja dla konkretnego kursu wymaga szerszych danych i odpowiedniego planu walidacji.
+
+**Krok 4 — lokalizacja rozbieżności.** Spośród trzech niezgodnych kart jedna została uznana za T przez E1 i N przez E2; dwie odwrotnie. Do dalszej analizy potrzebujemy identyfikatorów kart i uzasadnień, których sama zbiorcza macierz nie przechowuje. W fikcyjnym rejestrze na karcie S04 obaj widzą wpis o nieustalonej stronie, lecz E2 traktuje brak podanej strony jako automatyczne N. To nie jest różnica w samym materiale. Problem leży w stosowaniu reguły. Na S07 E1 przeoczył zdanie o ograniczeniu, które widział E2. Na S11 oba teksty są dostępne, lecz oceniający różnie rozumieją sformułowanie „wynik bez zmian”. Dalsza praca polega na wskazaniu różnego typu rozbieżności, nie na przestawieniu trzech pojedynczych cyfr, aby wynik wyglądał lepiej.
+
+**Krok 5 — druga próba.** Po omówieniu zespół aktualizuje fikcyjne kryterium o przykład równoważnej odpowiedzi C i wyjaśnia, że słowa o nieustalonej stronie mogą być właściwą dokumentacją. Zachowuje wyniki pierwotne. Następnie otrzymuje nowy, niezależny zestaw kart. Jeżeli oceniający tylko ponownie przypiszą oceny znanym kartom, mogą pamiętać wspólne rozstrzygnięcie; taki wynik nie świadczy o działaniu reguły na nowych sytuacjach. Dopiero nowy zestaw pozwala sprawdzić, czy usunięto przynajmniej część problemów, choć nadal nie ustanawia kwalifikacji klinicznych.
+
+##### ⚠️ Wysoka zgodność nie przesądza o bezpieczeństwie
+
+Na odrębnych stu fikcyjnych kartach dotyczących sygnału STOP obaj egzaminatorzy przyznali T na 96 kartach, N na dwóch i różnili się na dwóch (1 T/N oraz 1 N/T). Zgodność obserwowana wynosi 98%. Każdy przyznał T w 97 przypadkach i N w trzech. Wartość p_e wynosi 0,97²+0,03²=0,9418. κ=(0,98−0,9418)/(1−0,9418)=0,0382/0,0582≈0,6564.
+
+Co jest ważniejsze dla organizatora tych zajęć: 98% czy κ≈0,66? Żaden pojedynczy wskaźnik nie zastąpi odczytu dwóch kart spornych. Jedna z nich może zawierać wyraźną deklarację dalszego działania pomimo przerwania udziału; druga może zawierać nieczytelnie zestawione warianty odpowiedzi. Porównanie ocen z niezależnym wzorcem ujawni również, czy zgodne oceny T dają podstawę do uznania spełnienia kryterium. W przykładzie liczba ocen N jest mała, co wpływa na wartość oczekiwanej zgodności. Nie należy dobierać zbioru danych po fakcie tylko po to, aby osiągnąć pożądany współczynnik.
+
+Jeżeli wszyscy oceniają wszystkie karty jako T, p_o=1 i p_e=1. Mianownik współczynnika wynosi zero, zatem κ jest nieokreślona. Zgodność jest stuprocentowa w tym konkretnym zbiorze, jednak zbiór nie ujawnia, czy oceniający potrafią odróżniać karty T od N. W kolejnej próbie szkoleniowej warto uwzględnić obie kategorie, przypadki jednoznaczne, graniczne i braki danych, zamiast sztucznie wpisywać 1 w miejsce nieokreślonej wartości.
+
+##### 🗺️ Diagram procesu kalibracji
+
+```mermaid
+flowchart TD
+A["Wspólna definicja kryterium"] --> B["Niezależna ocena fikcyjnych zapisów"]
+B --> C["Macierz ocen A i B"]
+C --> D["Zgodność ogólna i rozbieżności"]
+D --> E{"Rozbieżność kryterium krytycznego?"}
+E -->|tak| F["Wyjaśnij przyczynę i zatrzymaj wnioski"]
+E -->|nie| G["Omów inne rozbieżności"]
+F --> H["Doprecyzuj regułę, zachowaj pierwotne dane"]
+G --> H
+H --> I["Nowy zestaw do niezależnego sprawdzenia"]
+```
+
+**Opis alternatywny:** wspólnie ustalamy kryterium, ale każdy niezależnie ocenia fikcyjne karty. Obliczamy zgodność oraz wskazujemy konkretne niezgodności. Rozbieżności dotyczące kryterium krytycznego wymagają szczególnej uwagi i wstrzymania wniosków o gotowości oceny. Po omówieniu zachowujemy pierwotne zapisy, doprecyzowujemy regułę, a jej działanie sprawdzamy na nowych przykładach. Nie zastępujemy niezależnych ocen wynikiem osiągniętym po konsultacji.
+
+##### 📝 Arkusz pracy organizatora
+
+| Pole | Co wpisujemy w symulacji |
+|---|---|
+| ID zestawu i wersja kryterium | CAL-03/v1, przed oceną |
+| Źródło i warunki | fikcyjna kompletna karta tekstowa lub wskazany brak |
+| Oceny E1/E2 | pierwotne kategorie, zapisane niezależnie |
+| Uzasadnienie | konkretne fragmenty karty i reguły |
+| Rozbieżność | typ: interpretacja, obserwacja, brak zapisu, błąd rachunku |
+| Krytyczność | określona wcześniej na podstawie celu stacji |
+| Rozstrzygnięcie | oddzielny wpis wraz z uzasadnieniem |
+| Sprawdzenie zmiany | odrębny nowy zestaw i jego wyniki |
+
+W tej symulacji można na papierze przypisać niezależne oceny dwóch fikcyjnych egzaminatorów, następnie w innej kolumnie sporządzić wynik uzgodniony. Jeśli określimy ten ostatni jako pierwotne dane, odbierzemy sobie możliwość ustalenia, jakie problemy w regule wystąpiły przed omówieniem. Jest to ważna lekcja etyczna: nie poprawiamy statystyk przez retrospektywne usunięcie niekorzystnych obserwacji. Jeżeli pojawił się błąd transkrypcji, opisujemy jego podstawę, zachowujemy wersję źródłową i poprawioną oraz rozróżniamy korektę zapisu od zmiany interpretacji.
+
+W prawdziwych zajęciach zasady dostępu do danych edukacyjnych i tryb rozpatrywania zastrzeżeń muszą być ustalone przez właściwy podmiot prowadzący szkolenie. W tej lekcji nie zapisujemy nazwisk, osobistych historii ani realnych ocen. Kryterium podlegające ocenie ma być dostępne również osobom korzystającym z czytnika ekranu. Nie wolno uzależniać punktów od koloru zaznaczenia, kroju pisma ani stylu mowy, jeśli nie jest to częścią jasno uzasadnionego celu.
+
+##### ✍️ Praca samodzielna
+
+**Zadanie 1.** Dwaj fikcyjni oceniający uzyskali następujące wyniki: T/T=9, T/N=3, N/T=1, N/N=7. Wyznacz liczebność, zgodność obserwowaną, marginesy, zgodność oczekiwaną i κ. Wyjaśnij różnicę między wielkością niezgodności a różnicą liczby ocen T.
+
+**Zadanie 2.** W zestawie z 16 kart wszyscy otrzymali po 16 ocen T od obu fikcyjnych oceniających. Oceń twierdzenie „κ=1”. Zaproponuj bezpieczny sposób uzyskania bardziej informacyjnego zestawu kart, nie zmieniając pierwotnych ocen.
+
+**Zadanie 3.** W 24 kartach dwaj oceniający uzgodnili 22 oceny. W dwóch pozostałych różnica dotyczy interpretacji sygnału STOP. Czy można zakończyć kalibrację, argumentując jedynie, że zgodność przekracza 90%? Podaj dwa dalsze kroki i uzasadnij, dlaczego potrzebny jest odrębny zapis kryteriów krytycznych.
+
+**Zadanie 4.** Z 10 kart tylko osiem jest dostępnych w obu kopiach. Na siedmiu parach oceny są zgodne, na jednej rozbieżne. Jedna z dwóch brakujących kart jest dostępna E1, drugiej nie widzi nikt. Opracuj zwięzły opis wyniku bez uzupełniania braków. Czy można uznać brakujący tekst za dowód niespełnienia kryterium?
+
+##### ✅ Klucz odpowiedzi i kryteria oceny
+
+1. **2 pkt:** N=20, p_o=16/20=0,8; E1 T=12, N=8, E2 T=10, N=10. p_e=(12/20×10/20)+(8/20×10/20)=0,5. κ=0,6. Cztery niezgodności, różnica liczby T wynosi dwa; punkt za rachunek p_o i p_e, drugi za κ i rozróżnienie liczebności.
+2. **2 pkt:** κ nieokreślona, ponieważ mianownik 1−p_e=0. Zgodność obserwowana jest 100%. Nowa próba powinna zawierać uzasadnione karty obu kategorii, niezależnie oceniane, bez nadpisywania zestawu. Punkt za odpowiedź matematyczną, drugi za plan.
+3. **2 pkt:** 22/24=91,7%, ale agregat nie wystarcza do zapewnienia poprawnej oceny krytycznego kryterium. Trzeba odczytać obie karty, porównać interpretację z ustaloną wcześniej regułą, a następnie sprawdzić doprecyzowane kryterium na nowych przypadkach. Punkt za odmowę nieuzasadnionego wniosku, drugi za dwa konkretne kroki.
+4. **2 pkt:** „Osiem dostępnych par na dziesięć kart, zgodność 7/8=87,5% w dostępnych parach; jedna rozbieżność, dwie pary niekompletne. Nie oszacowano zgodności dla pełnego zbioru.” Brak tekstu nie oznacza N. Punkt za mianownik i zakres, drugi za rozróżnienie braku i wyniku.
+
+Oceniamy wyłącznie rozumowanie uczestnika na papierze. 7–8 pkt: poprawne rachunki i ograniczenia, 5–6 pkt: ponowna analiza wybranych definicji, 0–4 pkt: praca z przykładem i powtórzenie przy wsparciu nauczyciela. Nie jest to próg uprawnień zawodowych.
+
+##### 📖 Słownik i podsumowanie
+
+- **Macierz zgodności:** tabela pokazująca liczby par przypisanych do poszczególnych kombinacji kategorii.
+- **Marginesy:** sumy wierszy i kolumn odzwierciedlające częstość ocen.
+- **p_o:** proporcja obserwowanych zgodnych ocen.
+- **p_e:** proporcja zgodności oczekiwana w modelu wynikającym z marginesów.
+- **κ:** współczynnik zgodności skorygowanej względem p_e, określony przy niezerowym mianowniku.
+- **Kryterium krytyczne:** wcześniej zdefiniowany warunek szczególnie ważny dla bezpieczeństwa danej symulacji.
+- **Niezależna weryfikacja:** osobna próba pozwalająca ocenić zastosowanie reguły bez pamiętania uzgodnionej odpowiedzi.
+
+Ważna jest możliwość odtworzenia uzasadnienia dla pojedynczej oceny. Wysoka zgodność może towarzyszyć błędom wspólnym obu oceniającym lub rzadkim, istotnym niezgodnościom. Najpierw dbamy o jednoznaczność i bezpieczeństwo kryterium, następnie oceniamy jakość pomiaru, a rozbieżności rozstrzygamy transparentnie. Nie używamy statystyki jako zastępstwa dla informacji zwrotnej ani samodzielnej podstawy decyzji o kompetencjach klinicznych.
+
+##### 🌐 Źródła i materiały międzynarodowe
+
+**Podstawy naukowe i instytucjonalne:**
+
+1. Cohen J. *A Coefficient of Agreement for Nominal Scales*, 1960;20:37–46. [Publikacja źródłowa i DOI](https://doi.org/10.1177/001316446002000104). Podstawa matematyczna κ; nie jest źródłem klinicznych progów zaliczenia.
+2. INACSL, [Healthcare Simulation Standards of Best Practice](https://www.inacsl.org/healthcare-simulation-standards-of-best-practice), w tym ocena uczenia i wykonania. Standardy jakości projektowania edukacji; arkusz powyżej nie pochodzi z INACSL.
+3. INACSL, [Evaluation of Learning and Performance, wydanie 2021](https://lewis.gsu.edu/files/2024/06/INACSL-Evaluation-Standard.pdf). Artykuł dostępny na serwerze Georgia State University; przygotowanie oceniających i dobór metody do celu, aktualne standardy sprawdzaj na stronie towarzystwa.
+4. Warszawski Uniwersytet Medyczny, [Egzamin OSCE – nowy model weryfikacji umiejętności klinicznych](https://www.wum.edu.pl/egzamin-osce-nowy-model-weryfikacji-umiejetnosci-klinicznych). Wyjaśnienie organizacji stacji; nie jest to podstawa prawna uprawnień związanych z tym autorskim kursem.
+
+**Materiały filmowe i społeczne:** adresy i dostępne opisy sprawdzono 25.12.2026, bez odtwarzania lub pobierania nagrań. Porównujemy sposoby organizowania edukacji, nie odtwarzamy procedur pokazanych na filmach.
+
+- 🇵🇱 Uniwersytet WSEI w Lublinie, [OSCE Exam at the University of Economics and Innovation in Lublin](https://www.youtube.com/watch?v=aWzoo8OXh58), 5.02.2020; film instytucjonalny, opis dostępny po angielsku. Ułatwia zrozumienie rotacji stacji, standaryzowanych warunków i różnych domen oceny.
+- 🇨🇿 Wydział Lekarski Uniwersytetu Masaryka w Brnie, [INCIDENT #35: Try SIMU first-hand!](https://www.youtube.com/watch?v=tsRXQnyl5i4), 10.02.2021; film instytucjonalny, opis w języku angielskim. Porównaj ideę bezpiecznej nauki na stanowiskach symulacyjnych. Materiał prezentacyjny nie jest dowodem skuteczności konkretnej metody.
+- 🇵🇱 MedSim 2026, [Panel: Czy egzamin OSCE naprawdę działa?](https://www.youtube.com/watch?v=SBfmIqdehws), 2026, polski panel konferencyjny. Według opisu dotyczy ograniczeń organizacyjnych i sprawiedliwości oceny; nie zastępuje badań ani zaleceń towarzystw.
+
+Pozostałych regionów w tym przebiegu nie dodawano, ponieważ nie znaleziono wystarczająco pewnych materiałów dotyczących kalibracji. W szczególności nie traktujemy przypadkowych filmów pokazowych ani materiałów reklamowych jako dowodów psychometrycznych. Źródła anglojęzyczne opisano po polsku, aby uczestnik mógł wykonać wszystkie zadania bez konieczności oglądania filmu.
+
+
 ## 12. Informacja zwrotna i omówienie ćwiczenia
 
 ### 12.1. Zasady dobrej informacji zwrotnej
