@@ -580,6 +580,96 @@ Historyczne doświadczenia Brown-Séquarda pokazują, jak łatwo efekt subiektyw
 
 Dawne preparaty hormonu wzrostu uzyskiwane z przysadek osób zmarłych wiązały się z ryzykiem przeniesienia czynników zakaźnych, w tym prionów. Rozwój technologii rekombinowanego DNA pozwolił zastąpić tę drogę produkcji preparatami o kontrolowanym pochodzeniu. Przykład ten pokazuje, że skuteczność biologiczna nie wystarcza, jeżeli proces wytwarzania nie zapewnia odpowiedniego bezpieczeństwa.
 
+#### 1.6.17.1. 🗃️ Warsztat historyczny: pochodzenie preparatu a ustalone i możliwe powiązanie archiwalne
+
+**Czas:** 105 minut. Warsztat służy wyłącznie czytaniu tekstów historycznych, fikcyjnych rejestrów i formułowaniu wniosków o kompletności dokumentacji. Nie dotyczy rzeczywistych pacjentów, nie uczy wytwarzania ani przygotowania preparatów, nie opisuje procedur biologicznych, sposobów przenoszenia materiału ani metod diagnostycznych. Żaden identyfikator czy liczba w zadaniach nie odpowiada danym epidemiologicznym. Nie należy wykorzystywać tego materiału do szacowania indywidualnego ryzyka, zmiany leczenia lub samodzielnego rozpoznawania choroby.
+
+**Cele:** uczestnik potrafi odróżnić historyczną nazwę substancji od pochodzenia określonej wersji produktu, zdarzenie logistyczne od potwierdzonego zdarzenia dotyczącego odbiorcy, ścisły związek dokumentów od możliwego dopasowania. Umie zapisać dolną i górną granicę liczebności w skończonym fikcyjnym modelu, ustalić datę źródła i datę ustalenia informacji oraz nie mylić kompletności rejestru z rzeczywistym stanem bezpieczeństwa. Rozumie rolę historii farmakologii, komunikacji bezpieczeństwa i rzetelnej archiwizacji.
+
+##### 1. Kontekst historyczny
+
+Historia endokrynologii obejmuje nie tylko odkrycie aktywnej substancji i poznanie jej funkcji, ale także rozwój metod uzyskiwania odpowiedniej jakości produktów oraz nadzoru po wprowadzeniu nowych terapii. Dwa preparaty o podobnym przeznaczeniu lub podobnej nazwie mogą należeć do bardzo różnych etapów historycznych. W historii hormonu wzrostu istotne jest odróżnienie dawnego produktu pochodzenia przysadkowego od późniejszego produktu rekombinowanego. Instytucjonalne opracowania amerykańskiego NIDDK i wystawa historyczna National Library of Medicine [A, B] opisują tę zmianę technologiczną. W 1985 r. w Stanach Zjednoczonych przerwano dystrybucję preparatów przysadkowych przez omawiany program NHPP po rozpoznaniu związku z ryzykiem jatrogennej choroby Creutzfeldta-Jakoba. Zdarzenie to miało znaczenie dla dalszego nadzoru nad historycznymi odbiorcami.
+
+Warto zauważyć różnicę między wskazaniem dawnego zagrożenia a twierdzeniem dotyczącym aktualnie stosowanych produktów. Samo użycie ogólnego terminu „hormon wzrostu” nie określa sposobu pochodzenia historycznego preparatu. Nie wolno przenosić informacji o konkretnym dawnym doświadczeniu na wszystkie produkty występujące obecnie pod podobną nazwą. W razie pytań dotyczących własnej historii medycznej potrzebna jest weryfikacja dokumentacji przez właściwy zespół medyczny, a nie rekonstrukcja na podstawie ćwiczenia. Ten rozdział nie ocenia indywidualnego narażenia i nie podaje rzeczywistych wartości ryzyka.
+
+Archiwalne raporty CDC z 1985 r. [C] oraz późniejszy materiał komisji koordynacyjnej NIDDK [D] pokazują dwie odrębne warstwy wiedzy: moment, w którym pojawiło się doniesienie o problemie, i dalszy proces analizy informacji. Nie powinno się czytać dokumentu historycznego tak, jakby wszystkie późniejsze ustalenia były już znane jego autorom. Równie ważne jest niepowoływanie się na późniejszą wersję dokumentu jako dowód, że wcześniejsze opracowanie zawierało tę samą treść. W praktyce dydaktycznej analizujemy datę powstania dokumentu, okres, którego dotyczy, i zakres danych, jakie jego autor rzeczywiście mógł zobaczyć.
+
+##### 2. Trzy warstwy powiązań w rejestrze
+
+Wyobraź sobie historyka, który analizuje rejestr zamkniętego muzeum techniki. Nazwijmy fikcyjną rodzinę przedmiotów „M”, a jej odrębne wersje U i V. Magazyn przechowywał obie wersje, ekspedycja przekazywała je placówkom, zaś placówki prowadziły własne papierowe kartoteki. Historyk ma trzy rodzaje informacji: metryki wersji produktu, dokumenty dostarczenia do placówki oraz kartę potwierdzającą przypisanie określonego przedmiotu do odbiorcy. Model nie odnosi się do leków ani rzeczywistych dostaw.
+
+Dokument dostawy oznacza, że określony przedmiot był przekazany placówce, a nie że trafił do każdej osoby związanej z placówką. Lista odbiorców zawiera identyfikatory, których powiązanie z konkretną wersją może być potwierdzone, wykluczone lub nadal niejednoznaczne. Możliwość przypisania wersji U nie oznacza potwierdzenia jej przypisania. Również brak dokumentu o przydziale U nie dowodzi, że takiego przydziału nie było: kartoteka może być niepełna. Te rozróżnienia są ważne szczególnie przy rekonstrukcjach historycznych, kiedy wiele źródeł powstało w różnych instytucjach i w różnych celach.
+
+Do analizy używamy kodów T – potwierdzone przypisanie U, N – potwierdzone przypisanie wyłącznie V (w zakresie ćwiczenia), M – możliwe U lub V bez możliwości rozstrzygnięcia. W sztucznym modelu każdej z sześciu kart przypisano dokładnie jeden przedmiot i istnieją tylko dwie wersje. Te założenia upraszczają rachunek; nie należy uważać ich za prawidłowe w rzeczywistych sytuacjach, gdzie odbiorcy mogli mieć wiele wpisów lub gdzie zakres możliwych wersji pozostaje nieznany.
+
+##### 3. 🔎 Przykład rozwiązany: trzy rejestry
+
+| Karta odbiorcy modelowego | Potwierdzony wpis w kartotece | Możliwe wersje po zestawieniu dostępnych dokumentów | Kod |
+|---|---|---|---|
+| A | U, źródło K1 | U | T |
+| B | V, źródło K2 | V | N |
+| C | przydział bez oznaczenia | U lub V | M |
+| D | przydział bez oznaczenia | U lub V | M |
+| E | U, źródło K5 | U | T |
+| F | V, źródło K6 | V | N |
+
+Potwierdzone przypisanie U dotyczy dwóch z sześciu kart, czyli 33,3%. Jeżeli obie karty niejednoznaczne C i D rzeczywiście dotyczyły wersji U, liczba wyniosłaby cztery z sześciu, czyli 66,7%. Jeżeli obie dotyczyły V, pozostałyby dwie. Liczba kart związanych z U mieści się zatem od dwóch do czterech, a odsetek od 33,3% do 66,7%, przy podanych założeniach. Ten zakres to granica logicznej liczebności w konkretnym rejestrze, nie przedział ufności i nie oszacowanie prawdopodobieństwa. Nie istnieje podstawa do przypisania każdej z niewiadomych kart równego prawdopodobieństwa U i V.
+
+W innej teczce historyk znajduje dwie kopie dokumentu K1, posiadające odmienne daty wykonania. Nie tworzą one dwóch odbiorców ani dwóch niezależnych potwierdzeń. Identyfikator dokumentu, wersja i źródłowy zapis powinny być ujęte oddzielnie. Po zidentyfikowaniu kopii liczba kart nie zmienia się. Gdyby natomiast pojawiła się autentyczna karta źródłowa z oznaczeniem U dla C, liczba potwierdzonych przypisań U wzrosłaby do trzech. To wzrost liczby ustalonych powiązań archiwalnych; nie oznacza, że w dniu odkrycia karty miało miejsce nowe zdarzenie dotyczące przedmiotu.
+
+```mermaid
+flowchart TD
+    A["Metryka wersji U lub V"] --> B["Rejestr placówki"]
+    B --> C["Karta przypisania"]
+    C --> D{"Czy przypisanie jest ustalone?"}
+    D -->|Tak: U| T["Potwierdzone U"]
+    D -->|Tak: V| N["Potwierdzone V"]
+    D -->|Nie| M["Możliwe U lub V"]
+    T --> R["Dolna i górna granica"]
+    N --> R
+    M --> R
+    K["Nowa karta źródłowa"] --> C
+```
+
+**Alternatywa tekstowa:** metryka wersji i rejestr placówki dostarczają informacji, lecz karta przypisania rozstrzyga, czy potwierdzone jest U lub V. Gdy nie rozstrzyga, zachowujemy oba możliwe wyniki. Następnie ustalamy granice liczebności. Nowe źródło może zawęzić niewiadomą, nawet jeżeli nie dokumentuje nowego zdarzenia.
+
+##### 4. 📝 Praca samodzielna
+
+**Zadanie 1.** Fikcyjna kartoteka ośmiu odbiorców ma trzy wpisy T, dwa N i trzy M. Każdy odbiorca ma dokładnie jeden przedmiot, dopuszczalne są tylko U lub V. Policz granice liczby przypisań U oraz ich udziału wśród ośmiu odbiorców. Następnie pojawia się informacja o jednej kopii już znanego rekordu T. Czy trzeba zwiększyć licznik lub mianownik? Uzasadnij.
+
+**Klucz:** minimalnie trzy, maksymalnie sześć, czyli 37,5–75%. Kopia źródłowego dokumentu nie tworzy nowej karty ani nowego potwierdzenia innego odbiorcy. Granice pozostają bez zmiany. Nie należy wyliczać średniej granic jako wiarygodnego przewidywania prawdziwej liczby.
+
+**Zadanie 2.** W przykładzie ośmiu kart pojawiają się dwa nowe dokumenty źródłowe. Jeden rozstrzyga M jako U, drugi rozstrzyga inne M jako V. Pozostałe informacje się nie zmieniają. Podaj nową tabelę liczebności T/N/M i zakres przypisań U. Następnie wyjaśnij różnicę między ustaleniem dokonanym dzisiaj a zdarzeniem opisanym historycznie.
+
+**Klucz:** T=4, N=3, M=1; minimum U to 4, maksimum 5, udział 50–62,5%. Przesunięcie granic wynika z uzyskania danych i przypisania ich do odpowiednich kart. Nie ma informacji, że nowe zdarzenie nastąpiło dzisiaj. W archiwum należy zachować obie daty: czas zdarzenia opisanego w źródle oraz czas poznania dokumentu.
+
+**Zadanie 3.** Oceń trzy zdania fikcyjnego sprawozdawcy: „W placówce znajdowała się wersja U, więc wszyscy jej odbiorcy otrzymali U”; „Nie ma zapisu przydziału U, więc wiadomo, że do niego nie doszło”; „Historyczny dokument pokazał problem w określonym produkcie, zatem wszystkie współczesne produkty o podobnej nazwie mają to samo ryzyko”. Dla każdego podaj brakujące przesłanki i poprawioną wersję.
+
+**Klucz:** pierwsze zdanie wymagałoby źródłowego potwierdzenia przydziałów, nie tylko obecności przedmiotu; drugie wymagałoby wykazania pełności i wiarygodności rejestru dla konkretnego zakresu; trzecie wymagałoby odrębnych aktualnych dowodów dotyczących innych produktów. W każdym przypadku poprawiony opis wskazuje zakres danych i zachowuje niewiadome. Nie dokonujemy oceny ryzyka na podstawie podobieństwa nazw.
+
+##### 5. Rubryka i informacja zwrotna
+
+- 3 pkt: poprawne granice liczby i udziału, z podaniem mianownika.
+- 2 pkt: rozpoznanie kopii jako dokumentu, a nie dodatkowego odbiorcy.
+- 3 pkt: poprawne przeliczenie po uzupełnieniu informacji oraz odróżnienie daty poznania od daty zdarzenia.
+- 2 pkt: rozróżnienie możliwej i ustalonej relacji pomiędzy dokumentami.
+- 2 pkt: prawidłowo ograniczony przekaz historyczny, brak przeniesienia wniosków na indywidualny stan zdrowia i brak nieuprawnionych twierdzeń o obecnym stosowaniu produktów.
+
+Łącznie 12 pkt, lokalny próg zaliczenia ćwiczenia 8 pkt. Praca, która pomimo fikcyjnego modelu przedstawia medyczne rozpoznanie lub zaleca zmianę leczenia, wymaga ponownego przejścia części o ograniczeniach zastosowania.
+
+##### 6. 🌍 Źródła i media
+
+- [A] NIDDK, National Hormone & Pituitary Program, informacja historyczna i instytucjonalna USA, angielski: https://www.niddk.nih.gov/health-information/endocrine-diseases/national-hormone-pituitary-program .
+- [B] National Library of Medicine, wystawa *From DNA to Beer*, USA, angielski: https://www.nlm.nih.gov/exhibition/from-dna-to-beer/index.html . Kontekst historycznych technologii medycznych; nie odtwarzamy procesu produkcji.
+- [C] CDC, historyczny komunikat MMWR z 1985 r.: https://www.cdc.gov/mmwr/preview/mmwrhtml/00000563.htm . Dokument z epoki, nie instrukcja aktualnego postępowania.
+- [D] NIDDK, komisja koordynacyjna hGH i CJD, angielski: https://www.niddk.nih.gov/about-niddk/advisory-coordinating-committees/interagency-coordinating-committee-human-growth-hormone-creutzfeldt-jacob . Kontekst kontynuowania nadzoru i komunikacji.
+- [E] Polska, Portal Choroby Rzadkie, opis Orphanet dotyczący postaci jatrogennej, tekst angielski na polskiej stronie: https://chorobyrzadkie.gov.pl/pl/choroby-rzadkie/576379 . Źródło nazewnictwa, nie narzędzie rozpoznawania.
+- [F] Santé publique France, francuski rejestr i opis nadzoru: https://www.santepubliquefrance.fr/maladie-de-creutzfeldt-jakob/donnees . Dane przedstawione dla określonych kategorii i okresów, nie rozszerzać ich zakresu.
+- [G] University College London, National Prion Clinic, Wielka Brytania, angielski: https://www.ucl.ac.uk/brain-sciences/national-prion-clinic/support-and-information . Perspektywa informacji i wsparcia osób, których dotyczą dawne doświadczenia.
+- [H] National Library of Medicine, media społecznościowe, oficjalny YouTube, „NLM’s Historical Collections”: https://www.youtube.com/watch?v=aWpb0Uc2kig . Zweryfikowany publiczny opis dotyczący historii medycyny i archiwaliów; nie odtwarzano nagrania, nie kopiowano treści ani nie potwierdzano licencji.
+
+Dostęp do źródeł i metadanych sprawdzono 25 grudnia 2026 r. W ramach pracy domowej zestaw tytuł dokumentu pierwotnego z opisem wystawy historycznej. Zapisz osobno datę wydarzenia, datę dokumentu oraz zakres późniejszego komentarza. Nie wprowadzaj rzeczywistych identyfikatorów pacjentów i nie wykonuj badań biologicznych. Nie traktuj danych z dawnych rejestrów jako automatycznego opisu współczesności.
+
 ## 1.6.18. Etyka badań i bezpieczeństwo pacjenta
 
 Wczesna historia endokrynologii obejmowała doświadczenia, których nie można dziś uznać za zgodne ze współczesnymi standardami ochrony uczestników badań. Rozwój medycyny wymagał stopniowego wprowadzenia zasad świadomej zgody, oceny ryzyka, niezależnej kontroli etycznej, ochrony danych i odpowiedzialności badaczy.
