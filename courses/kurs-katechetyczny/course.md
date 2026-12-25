@@ -257,7 +257,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 4.10. Wniebowstąpienie i zesłanie Ducha Świętego
 - Plik: `04_10_wniebowstapienie_i_zeslanie_ducha_swietego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](04_10_wniebowstapienie_i_zeslanie_ducha_swietego.md)
 
 #### 4.11. Chrystus jako Nauczyciel, Kapłan i Król
 - Plik: `04_11_chrystus_jako_nauczyciel_kaplan_i_krol.md`
