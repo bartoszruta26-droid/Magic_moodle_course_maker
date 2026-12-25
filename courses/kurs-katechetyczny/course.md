@@ -4573,7 +4573,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 82.2. Jedność i nierozerwalność
 - Plik: `82_02_jednosc_i_nierozerwalnosc.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (575 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](82_02_jednosc_i_nierozerwalnosc.md)
 
 #### 82.3. Dobro małżonków
 - Plik: `82_03_dobro_malzonkow.md`
