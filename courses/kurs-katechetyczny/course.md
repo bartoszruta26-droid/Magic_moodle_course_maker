@@ -4241,7 +4241,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 72.1. Boże ustanowienie posługi
 - Plik: `72_01_boze_ustanowienie_poslugi.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](72_01_boze_ustanowienie_poslugi.md)
 
 #### 72.2. Natchnienie i uświęcenie
 - Plik: `72_02_natchnienie_i_uswiecenie.md`
