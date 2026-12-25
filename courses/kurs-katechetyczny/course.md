@@ -4780,7 +4780,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 83.4. Rozpoznawanie potrzeb
 - Plik: `83_04_rozpoznawanie_potrzeb.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](83_04_rozpoznawanie_potrzeb.md)
 
 #### 83.5. Zaufanie
 - Plik: `83_05_zaufanie.md`
