@@ -3377,7 +3377,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 58.12. Spowiedź i pojednanie w Księdze XIII Kościoła Domowego
 - Plik: `58_12_spowiedz_i_pojednanie_w_ksiedze_xiii_kosciola_domowego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (550 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](58_12_spowiedz_i_pojednanie_w_ksiedze_xiii_kosciola_domowego.md)
 
 #### 58.13. Porównanie uprawnień wynikających z KPK i wewnętrznego kodeksu
 - Plik: `58_13_porownanie_uprawnien_wynikajacych_z_kpk_i_wewnetrznego_kodeksu.md`
